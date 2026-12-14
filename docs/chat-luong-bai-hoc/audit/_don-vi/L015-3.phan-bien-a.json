@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "bo-cuc-voi-luoi-css",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phần so sánh với phần trăm là đúng: fr chia phần còn lại sau khi trừ gap, nên 3 x 33% + gap tràn còn 3 x 1fr thì không vì lý do đó. Nhưng 'không bao giờ tràn' sai ở dạng tuyệt đối: 1fr có chặn dưới auto (min-content), nên nội dung không co được (khối pre, từ dài, URL) làm cột nở ra, các cột hết đều nhau và lưới có thể tràn. Đã chạy thử trong Chromium. Quiz[0].explanation lặp lại 'không bao giờ'. Bài không nhắc minmax(0, 1fr) ở đâu cả. Lỗi có thật, nhưng ý dạy chính (fr tự trừ gap) vẫn đúng, nên hạ từ High xuống Medium.",
+    "bang_chung": "Playwright/Chromium, lưới rộng 600px, gap 16px: '1fr 1fr 1fr' với một khối pre dài cho cols=569.5px 8px 7.1px, scrollWidth=617 > clientWidth=600 (tràn); một từ dài cho cols=552px 8px 8px (ba cột không còn đều); 'minmax(0,1fr) x3' cho 189.3px x3, không tràn; '33% x3' cho scrollWidth=626 (tràn, đúng như bài nói). Script: scratchpad/verify-run/L015-3-a/t.cjs, đầu ra ở out.txt cùng thư mục."
+  },
+  {
+    "slug": "bo-cuc-voi-luoi-css",
+    "where": "practicePrompt.question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là một dòng auto-fill/minmax không cho đúng 4/2/1 ở mọi bề rộng: số cột là floor((W+g)/(m+g)). Với giá trị mặc định của biểu đồ (m=240, g=16) thì 768px ra 3 cột và 1280px ra 5. Nhưng mặc định đó chỉ là minh hoạ. Đặt m=280 thì ra đúng 1/2/4 ở các mốc điện thoại/máy tính bảng/máy tính tiêu biểu (375/768/1280). Lời giải cũng nói rõ cách làm này 'đúng ở mọi chiều rộng chứ không chỉ ở ba mức bạn nghĩ tới', tức 4/2/1 là các mốc ví dụ chứ không phải yêu cầu cấm số cột ở giữa. Câu hỏi hỏi 'cách gọn nhất'. Phương án theo ngưỡng màn hình làm được, nhưng lời giải đã nói rõ nó dài hơn, nên nó không phải đáp án thứ hai cho 'gọn nhất'. Còn lại một vấn đề nhỏ về câu chữ: đọc chữ thì màn hình rộng sẽ ra hơn 4 cột, trừ khi chặn số cột.",
+    "bang_chung": "Chromium, repeat(auto-fill,minmax(240px,1fr)), gap 16: 375->1, 768->3, 1024->4, 1280->5, 1440->5, 1920->7 cột (out.txt). Tính tay với m=280, g=16: floor(391/296)=1, floor(784/296)=2, floor(1296/296)=4; còn 1024->floor(1040/296)=3 và 1920->floor(1936/296)=6."
+  },
+  {
+    "slug": "bo-cuc-voi-luoi-css",
+    "where": "quiz[2].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc theo nghĩa tự nhiên ('tuỳ theo kích thước màn hình'), phương án nhiễu này mô tả đúng một công dụng chuẩn của vùng có tên: viết lại grid-template-areas trong media query thì phần tử được đặt tên chuyển sang chỗ khác. Lời giải của chính câu hỏi cũng nói 'Đổi bố cục ở màn hình nhỏ cũng chỉ là viết lại mấy dòng hình đó'. Có lẽ người viết định nhắm cách hiểu sai 'một tên vùng xuất hiện ở hai ô rời nhau' (cách đó không hợp lệ, vì vùng phải là hình chữ nhật), nhưng câu chữ không nói vậy. Đáp án khoá (dễ đọc như bản vẽ) vẫn là lợi ích trọng tâm nhất, nên đây là câu có hai phương án bảo vệ được chứ không phải câu khoá sai. Chọn Medium thay vì High.",
+    "bang_chung": "Chromium: grid-template-areas \"h h\" \"s m\" và trong @media(max-width:700px) đổi thành \"m\" \"h\" \"s\". Ở 1000px vùng m@497,18; ở 500px m@0,0 (lên đầu), h@0,18. Cùng một vùng nằm ở hai chỗ khác nhau theo kích thước màn hình (out.txt)."
+  }
+]

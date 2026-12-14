@@ -1,0 +1,122 @@
+{
+  "slug": "doc-lai-hop-dong-dat-coc-de-biet-hoi-gi",
+  "id": 2136,
+  "unit": "L095-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Bản không nêu giá bán nên tỷ lệ 5% là AI tự suy ra, chưa có nguồn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án khẳng định 'bản không nêu giá bán' nhưng đề chỉ trích một điều khoản ('cọc 200 triệu, mất cọc...'), không nói phần còn lại của bản thiếu giá; trên thực tế bản đặt cọc mua bán nhà gần như luôn ghi giá bán, nên người học hiểu nghề có thể cho rằng 5% được tính từ giá trong bản. Khoá vẫn bảo vệ được vì ba nhiễu kia sai rõ, nhưng tiền đề nằm trong đáp án chứ không nằm trong đề.",
+      "nguon": null,
+      "de_xuat": "Đưa tiền đề vào đề: 'Bản đặt cọc (không có dòng nào về giá bán) ghi...' hoặc đổi đáp án thành 'Phải đối chiếu với giá bán ghi trong bản trước khi dùng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì AI luôn tính sai các phép chia nên bạn không dùng được con số nào của nó",
+      "loai": "quiz",
+      "vi_sao": "Hai trong ba nhiễu của câu này ('luôn tính sai', 'không bao giờ xuất hiện trong bất kỳ hợp đồng') là khẳng định tuyệt đối bị loại ngay, biến câu bốn phương án thành câu hai phương án (luật 3–4 AGENTS.md).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì 5% là mức cọc phổ biến nên con số này hợp lý, chỉ cần ghi chú là ước tính'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Mục về số bản in vì nó ghi bằng chữ rõ nhất",
+      "loai": "quiz",
+      "vi_sao": "Cả ba nhiễu của câu 5 chọn mục theo tiêu chí không ai dùng thật (ngắn nhất, dễ kiểm nhất, ghi bằng chữ rõ nhất); người chưa học vẫn chọn đúng. Câu chỉ thật sự kiểm khi nhiễu là mục có vẻ quan trọng nhưng ít rủi ro hơn (ví dụ thông tin bên ký, phương thức thanh toán đợt sau).",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là mục người học thật sự dễ ưu tiên sai, kèm lý do nghe hợp lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bạn nhờ AI gạch bốn nhóm: tiền (cọc bao nhiêu, trả khi nào), thời hạn (bao lâu, ai phải làm gì trước ngày nào), điều kiện mất hoặc hoàn cọc, và tình trạng nhà lúc bàn giao.",
+      "loai": "su-pham",
+      "vi_sao": "Bốn nhóm bỏ qua nhóm rủi ro lớn nhất của đặt cọc mua nhà: tình trạng pháp lý của tài sản và quyền của người ký (giấy chứng nhận, đồng sở hữu, đang thế chấp). Bài cũng chỉ nói trường hợp bên mua mất cọc, không gợi câu hỏi đối xứng 'nếu bên bán đổi ý thì sao' - đúng loại câu hỏi bài muốn người học biết đặt ra.",
+      "nguon": null,
+      "de_xuat": "Thêm nhóm thứ năm 'ai ký và tài sản có đang vướng gì không', và một câu hỏi mẫu về trường hợp bên bán từ chối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[1].text",
+      "quote": "(AI tự thêm điều luật và kết luận, dù bạn không đưa nguồn nào.)",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi này hiện khi người học chọn đúng 'Việc cần làm' (kể cả khi chọn đúng cả 'Nguồn' mà sai 'Khuôn dạng'), nên người đã chọn 'Chỉ dùng nội dung tôi dán' vẫn nhận nhận xét 'bạn không đưa nguồn nào'. Đã mô phỏng đủ 8 tổ hợp: tổ hợp task+source cho phản hồi tự mâu thuẫn; và yêu cầu 'liệt kê mục, mỗi mục một câu hỏi' lại sinh ra một câu kết luận 'Bản này khá cân bằng'.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi riêng cho task+source (danh sách đúng nhưng là đoạn văn liền), và sửa phản hồi task-only thành danh sách có lẫn điều khoản bịa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Bỏ tên và số giấy tờ khỏi bản đặt cọc.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước lặp lại flow ở sections[4] và diagram, rồi đứng sát closing (hai khối liệt kê liền nhau, chuẩn mục 2 luật 1). Cả bài chỉ có một heading ('Bốn nhóm mục nên gạch trước'), nên đọc riêng heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nêu hệ quả; thêm heading dạng mệnh đề cho phần 'vì sao AI không phán được' và phần 'đối chiếu với bản gốc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "AI giúp bạn hỏi đủ; người có chuyên môn giúp bạn biết đúng hay sai.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn với feynman.oneLiner ('AI giúp bạn hỏi đủ; đúng hay sai là việc của người có chuyên môn.') và summary.keyIdea, keyTakeaways[0]: cùng một câu ở bốn trường.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm một góc nhìn, ví dụ cái giá của một câu 'chắc không sao' khi khách đã ký.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Con số hay điều khoản AI nêu mà bản gốc không có: coi là bịa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: AI có thể nêu con số suy ra đúng từ bản (số tiền còn lại phải trả, ngày hết hạn tính từ ngày ký). Cái cần dạy là 'chưa có nguồn thì phải kiểm', như chính quiz[3] nói, chứ không phải mặc định là bịa.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'coi là chưa có nguồn cho tới khi bạn tự đối chiếu được với bản gốc'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] aiLab",
+      "ket_qua": "lech",
+      "ghi_chu": "Mô phỏng 8 tổ hợp chọn bằng python3: tổ hợp task+source tốt nhận phản hồi nói 'bạn không đưa nguồn nào'."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Mọi nhánh tới kết thúc, không vòng lặp, có một kết thúc good."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài đặt đúng vai cho AI (gạch mục thành câu hỏi, không phán) và có tình huống số liệu bịa (tỷ lệ 5%) được dùng nhất quán ở quiz và scenario.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng cả bài một heading và cùng một câu chốt lặp ở bốn trường nên nghe giống khung mẫu hơn là lập luận."
+}

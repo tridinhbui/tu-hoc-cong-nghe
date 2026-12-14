@@ -1,0 +1,111 @@
+{
+  "slug": "nhanh-trong-git",
+  "id": 1304,
+  "unit": "L059-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].code",
+      "quote": "$ git commit -am \"Sửa nút đăng ký\"",
+      "loai": "ma",
+      "vi_sao": "Chạy lại đúng bản ghi trong kho tạm: ngay sau git switch -c chưa sửa tệp nào thì git commit -am in 'nothing to commit, working tree clean' và thoát mã 1, nên dòng git branch -v tiếp theo không thể ra commit 4e8f0a2 như bản ghi. Bản ghi cũng bỏ hết đầu ra của switch/commit và của git log --graph, nên người học không thấy điều caption hứa.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng sửa tệp (vd. echo ... >> index.html) trước commit, ghi đầu ra thật của commit và của git log --oneline --graph --all.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "git stash cất tạm phần chưa commit và trả vùng làm việc về sạch",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã chạy: git stash mặc định không cất tệp chưa theo dõi (untracked) - sau stash, git status vẫn còn '?? u.txt'. Tệp mới tạo đi theo người học sang nhánh khác, đúng tình huống sửa lỗi khẩn mà bài dạy. Quiz[3].explanation lặp lại cùng khẳng định.",
+      "nguon": null,
+      "de_xuat": "Nêu giới hạn: tệp mới chưa add không được cất, dùng git stash -u nếu muốn cất cả chúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Nhờ vậy bản đang phục vụ người dùng không bao giờ phụ thuộc vào việc ai đó có làm xong kịp hay không.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như chép nguyên sections[5] (cùng ba câu, chỉ thêm 'bao giờ'). quiz[1].explanation chép nguyên callout sections[3]; quiz[3].explanation chép sections[9]; quiz[4].explanation chép comparison.right. Ý lặp giữa các trường, không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại realWorldExample bằng một tình huống cụ thể (vd. hotfix tách từ main trong lúc tính năng đang dở) và cho các explanation quiz nói vì sao nhiễu sai thay vì chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Về mặt kỹ thuật, một nhánh trong Git là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bốn trong năm câu hỏi dạng 'là gì / làm gì / dùng khi nào'; bài có khối mã bash nhưng không câu nào đọc mã hay dự đoán kết quả (vd. HEAD trỏ đâu sau chuỗi lệnh, git branch -v in gì). Chuẩn mục 5.1 và T5 mức 4 yêu cầu ≥1 câu đọc mã.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu dự đoán: cho chuỗi switch -c / commit / switch main, hỏi tệp và con trỏ main ở đâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Hai cái bẫy",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề dẫn lập luận (chuẩn mục 2 luật 2); hai heading còn lại ổn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. 'Nhánh tách từ chỗ bạn đứng, và sống càng lâu càng khó gộp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "một nhánh là một tệp văn bản nhỏ chứa mã băm của một commit. Chỉ vậy thôi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với ref rời (đã đo: .git/refs/heads/main 41 byte), nhưng sau git gc hoặc trong kho clone nhiều nhánh nằm chung trong packed-refs. 'Chỉ vậy thôi' không báo trước giới hạn của mô hình đơn giản hoá.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu: 'thường là một tệp nhỏ; Git có thể gom nhiều nhánh vào một tệp, nhưng bản chất vẫn chỉ là tên + mã băm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[1]",
+      "quote": "Bài sau là phần khó chịu nhất và cũng không tránh được: gộp hai nhánh",
+      "loai": "su-pham",
+      "vi_sao": "Nối với bài sau bằng câu giới thiệu, không bằng nội dung (rubric T4 mức 4).",
+      "nguon": null,
+      "de_xuat": "Nối bằng hệ quả: nhánh sống lâu (bẫy thứ hai) chính là nguồn xung đột mà bài sau xử lý.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy trong kho tạm git 2.39.5: commit -am ngay sau switch -c báo 'nothing to commit'; khi có sửa tệp thì git branch -v ra đúng định dạng như bản ghi."
+    },
+    {
+      "where": "sections[9] git stash",
+      "ket_qua": "lech",
+      "ghi_chu": "Tệp untracked vẫn ở vùng làm việc sau git stash (git status: ?? u.txt)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mô hình nhánh-là-con-trỏ được dựng nhất quán từ đoạn văn tới flow có mã băm cụ thể, và bẫy 'tách nhánh nhầm chỗ' được cài vào cả câu mở đầu lẫn câu luyện tập.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ thuật ngữ Git gốc; nhưng nhiều explanation quiz chép nguyên văn thân bài nên đọc lặp."
+}

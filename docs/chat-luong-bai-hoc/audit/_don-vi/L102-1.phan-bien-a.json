@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "bien-tap-cat-ban-tin-dai-thanh-ba-cau",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Bài coi bản gốc là chuẩn đối chiếu duy nhất và sections[4].steps[3].detail dạy chi tiết bị mất thì 'sửa hoặc hỏi người viết' - tức đưa lại con số từ bản gốc là một hành động bài cho phép. Lời giải bác phương án này bằng lý do 'thông tin có thể đã đổi', một tiền đề không có trong đề và không có ở đâu trong bài (bài không hề nói bản gốc có thể lỗi thời). Người học áp đúng bước 4 sẽ thấy phương án 0 hợp lệ. Tuy vậy đáp án khoá (hỏi người viết) vẫn là phương án tốt nhất và cũng nằm trong bước 4, và phương án 0 có chữ tuyệt đối 'chắc chắn' cùng chữ 'ghi tạm' làm nó yếu hơn; nên đây là nhiễu đúng một phần cộng lời giải dựa trên tiền đề lạ, không phải khoá sai - Medium chứ không High.",
+    "bang_chung": "sections[4].steps[3].detail: 'Chi tiết nào lệch hoặc mất thì sửa hoặc hỏi người viết.'; sections[7]: 'chỗ nào AI diễn đạt khác đi thì trả về đúng chữ gốc'; quiz[3].explanation: 'ghi tạm số cũ mà không kiểm là đưa thông tin có thể đã đổi' - đề chỉ nói 'Bản gốc có ba con số', không nói số có thể đã đổi."
+  },
+  {
+    "slug": "bien-tap-sua-loi-chinh-ta-va-giu-y-nguoi-viet",
+    "where": "quiz[1].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án này trả lời đúng câu hỏi 'vì sao' (mục đích của danh sách chỗ đổi), không khoá sai, và các phương án còn lại đều sai rõ. Nhưng có một lỗ hổng thật trong phần dạy: cả bài coi danh sách do chính AI tự liệt kê là đủ để soát ('thay vì đọc lại cả bài', comparison: 'Bạn soát vài chỗ đã đổi thay vì cả bài', bước 5 chỉ gửi người viết 'xem danh sách') mà không nói danh sách có thể thiếu - chỗ AI đổi mà không ghi vào danh sách chính là chỗ sẽ lọt. Điều này trái với bài liền trước, nơi quiz[0].explanation dạy rằng hỏi lại AI thì nó 'thường trả lời tự tin rằng không đổi gì'. Mức nhẹ vì lời giải quiz[1] đã có câu bù 'Người viết gốc vẫn nên đọc lại', và bước 1 giữ bản gốc để so; thiếu sót là một cảnh báo, không phải một khẳng định sai.",
+    "bang_chung": "quiz[1].explanation: 'Danh sách chỗ đổi biến việc soát cả bài thành soát vài chục chỗ nhỏ, và chỗ AI lén đổi ý lộ ra' - chỉ lộ nếu AI ghi chỗ đó vào danh sách; sections[4].steps[4].detail: 'Gửi người viết gốc xem danh sách'; bien-tap-cat-ban-tin-dai-thanh-ba-cau quiz[0].explanation: 'nó thường trả lời tự tin rằng không đổi gì'. Không bài nào nhắc dùng công cụ so khác (diff) để bắt chỗ không được liệt kê."
+  }
+]

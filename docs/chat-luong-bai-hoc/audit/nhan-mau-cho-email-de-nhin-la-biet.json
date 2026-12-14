@@ -1,0 +1,124 @@
+{
+  "slug": "nhan-mau-cho-email-de-nhin-la-biet",
+  "id": 2482,
+  "unit": "L130-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Gấp, vì chữ duyệt thường đi với việc cần làm ngay bây giờ",
+      "loai": "dap-an",
+      "vi_sao": "Câu 'Xin chờ duyệt đơn' từ khách không nói ai phải duyệt; nếu đơn chờ phía bạn duyệt thì đó là việc của bạn. Chính bài này dạy 'chờ xác nhận' là từ khoá cho nhãn Gấp ('đơn cần trả lời' ở aiLab, và nhánh s2 giữ 'chờ xác nhận' cho Gấp), bài 1 cùng chặng xếp 'Hoá đơn tháng 9 chờ xác nhận' vào Cần làm. Người áp dụng đúng bài bảo vệ được phương án Gấp: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong câu hỏi: 'Khách báo đơn đã gửi, đang chờ phòng duyệt bên khách xử lý' - để việc rõ ràng nằm ở phía người khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "\"đã gửi yêu cầu\"",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi cả ba nhãn đều gắn tự động được bằng từ khoá tiêu đề thư đến (flow bước 5 'Bật quy tắc với hành động gắn nhãn'), nhưng 'Chờ người khác' là trạng thái do việc BẠN đã giao đi, thường nằm ở thư bạn gửi chứ không ở tiêu đề thư đến; 'đã gửi yêu cầu' hiếm khi là tiêu đề thư người khác gửi bạn. List 'đi cùng ngày bạn sẽ nhắc lại' cũng không nói làm thế nào trong hộp thư.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: Gấp và Đọc sau gắn tự động được; Chờ người khác thường gắn tay lúc bạn gửi thư giao việc, kèm ngày nhắc (hoặc tính năng hẹn nhắc của hộp thư).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Từ \"gấp\" quá dài nên hộp thư không đọc được như một từ khoá để so khớp",
+      "loai": "quiz",
+      "vi_sao": "Từ 3 chữ cái 'quá dài', 'gấp chỉ dùng được với tiếng Anh', 'AI từ chối vì từ nhạy cảm' - ba nhiễu không phải sai lầm người học thật sự mắc (luật 3, 4), nên câu chỉ còn một phương án đáng cân nhắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Từ gấp quá hẹp, bỏ sót thư viết khẩn hoặc ASAP', 'Gấp nên đặt ở nội dung thay vì tiêu đề để bắt được nhiều hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Nhiều người lập mười mấy nhãn rồi bỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "Lead chép gần nguyên whyItMatters ('Nhiều người lập mười mấy nhãn rồi bỏ dở…'); ý 'ba nhãn theo hành động là đủ' còn lặp ở feynman.oneLiner, summary.keyIdea, keyTakeaways[0] và closing.",
+      "nguon": null,
+      "de_xuat": "Cho lead mở bằng tình huống cụ thể (màu tím ngày thứ ba ở sections[3]) thay vì chép whyItMatters.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Từ khoá là chữ hộp thư dùng để tự gắn nhãn. Hai khái niệm đó là đủ",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có hai đoạn ngắn; không nối với cơ chế quy tắc 'nếu… thì…' của bài trước, không giải thích vì sao ba (ngoài câu 'không nhớ màu tím là gì'), không nói khi nào ba nhãn không đủ. Cơ chế 'nhãn chỉ có ích khi hiếm' chỉ được nêu ở callout.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: gắn nhãn tự động chính là quy tắc của bài 2 với hành động 'gắn nhãn'; nhãn có ích vì nó tách một nhóm nhỏ khỏi phần còn lại - phủ 80% thì không tách được gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Ba nhãn theo hành động: Gấp, Chờ người khác, Đọc sau",
+      "loai": "su-pham",
+      "vi_sao": "'Gấp' là mức khẩn chứ không phải hành động, trong khi bài 1 cùng chặng bác chia theo mức quan trọng vì 'không cho bạn biết làm gì tiếp'; bài 3 cũng bỏ nhóm 'Có thể bỏ' của bài 1 mà không nói vì sao bộ nhãn khác bộ nhóm. Người học gặp hai bộ ba khác nhau ở hai bài liền.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối: nhóm 'Có thể bỏ' của bài 1 thì xử lý xong là dọn, không cần nhãn; 'Gấp' ở đây nghĩa là 'phải làm hôm nay'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Bộ nhãn nào dùng bền nhất?",
+      "loai": "su-pham",
+      "vi_sao": "Lời giải bác nhãn theo khách/dự án vì 'phải nhớ bảng màu', nhưng nhãn theo khách/dự án phục vụ việc khác (lưu trữ, tìm lại) và tồn tại được cạnh nhãn hành động. Quá đơn giản hoá nhẹ.",
+      "nguon": null,
+      "de_xuat": "Ghi trong explanation: nhãn theo khách để lưu trữ thì không cần màu; ba nhãn màu là cho việc nhìn qua.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Nó thay cho thư nhắc vì tự gửi lời nhắc",
+      "loai": "quiz",
+      "vi_sao": "Phương án 39 ký tự cạnh ba phương án 70–80 ký tự (luật 6); tương tự quiz[3].options[0] 'Một bộ nhãn mới để thay cả ba nhãn đã chọn'.",
+      "nguon": null,
+      "de_xuat": "Kéo dài phương án ngắn bằng chính sai lầm, ví dụ 'Nó tự gửi lời nhắc cho người kia khi quá hạn, nên bạn không cần viết thư nhắc'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 48/60 = 0,8 (80%) khớp phương án và lời giải. Bài không có khối mã."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "hộp thư so khớp được tiếng Việt — bộ lọc Gmail/Outlook có phân biệt dấu khi so khớp từ khoá (gấp/gap) không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "hop-thu-dau-tuan-loc-ra-viec-that",
+      "noi_dung": "Bài 1 xếp 'Hoá đơn tháng 9 chờ xác nhận' vào Cần làm và bác chia theo mức quan trọng; bài này xếp 'Xin chờ duyệt đơn' vào Chờ người khác và dùng nhãn Gấp (mức khẩn) như nhãn hành động."
+    }
+  ],
+  "diem_manh": "Bài nắm đúng một ý thực dụng - nhãn chỉ có ích khi hiếm - và cho người học một phép đo cụ thể (48/60 thư) cùng scenario nhãn đỏ phủ hộp thư.",
+  "giong_van": "Câu ngắn, dễ đọc nhưng thân bài rất mỏng, lead chép whyItMatters và ý 'ba nhãn là đủ' lặp ở năm trường."
+}

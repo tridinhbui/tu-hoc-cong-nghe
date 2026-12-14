@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-doc-lai-quy-tac-cung-mot-dong-nghiep-khong-thich-ai",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: nguồn lib/ai-work-lessons/s64-a.ts viết đáp án ở options[0] (correct: 0) nên 'Câu đầu' đúng lúc soạn; balanceLessonQuizzes đưa nó sang options[1] trong lib/lessons-data, và trang bài học hiển thị đúng thứ tự đó (các chỗ Math.random trong LessonRecallWidget/StageMilestoneExamModal chỉ xáo câu hỏi, không xáo phương án). Người học thấy phương án đầu là 'Không dán danh sách khách...' — câu cụ thể — trong khi lời giải nói 'Câu đầu có ba chỗ mơ hồ'. Tuy nhiên lời buộc 'hiểu ngược' bị thổi phồng: lời giải trích nguyên ba từ 'hạn chế', 'nhạy cảm', 'cần thiết' (chỉ có trong options[1]) và liệt kê ba câu còn lại theo nội dung, nên người đọc kỹ vẫn nhận ra đáp án; đây là tham chiếu vị trí gây nhiễu, không phải mis-key. Hạ từ High xuống Medium.",
+    "bang_chung": "lessons-data quiz[1]: options[0]='Không dán danh sách khách và số điện thoại vào công cụ AI', options[1]='Hạn chế đưa thông tin nhạy cảm khi thật sự cần thiết', correct=1; explanation mở đầu 'Câu đầu có ba chỗ mơ hồ'. s64-a.ts dòng ~1095: options[0]='Hạn chế đưa thông tin nhạy cảm...', correct: 0. Sửa: thay 'Câu đầu' bằng 'Câu \"Hạn chế đưa thông tin nhạy cảm...\"' để không phụ thuộc vị trí."
+  }
+]

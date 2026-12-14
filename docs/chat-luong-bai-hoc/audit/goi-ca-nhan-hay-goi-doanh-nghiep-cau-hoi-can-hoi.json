@@ -1,0 +1,113 @@
+{
+  "slug": "goi-ca-nhan-hay-goi-doanh-nghiep-cau-hoi-can-hoi",
+  "id": 2255,
+  "unit": "L107-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Giá trước để loại nhanh những gói ngoài ngân sách, rồi mới hỏi các chuyện còn lại",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: phương án chỉ loại gói NGOÀI ngân sách, mà gói ngoài ngân sách thì không chọn được dù câu trả lời về dữ liệu tốt tới đâu - sàng ngân sách cứng trước là cách mua sắm phổ biến và hợp lý. Lời giải bác bằng 'loại nhầm gói an toàn hơn nhưng đắt hơn chút', tức là đổi sang ngân sách mềm, không phải điều phương án nói. Chính practicePrompt cũng cho chị Lan 'đã so xong ba bảng giá' mà không coi đó là sai.",
+      "nguon": null,
+      "de_xuat": "Sửa nhiễu thành 'Giá trước rồi chọn gói rẻ nhất, các câu về dữ liệu hỏi sau khi đã mua', hoặc đổi đáp án thành 'loại gói vượt ngân sách, rồi hỏi dữ liệu và quyền truy cập trước khi so tính năng và giá'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Công ty không biết ai dán dữ liệu gì vào đâu, và không thu lại được khi người đó nghỉ việc",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dài 90 ký tự, ba nhiễu 48-71 và đều yếu ('gói cá nhân không cho dùng cho việc soạn văn bản', 'mỗi email chỉ được tạo một tài khoản duy nhất'): chọn câu dài nhất là đúng mà không cần hiểu bài (AGENTS.md luật 2, 6).",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu dài ngang có thật: 'Vì gói cá nhân luôn dùng dữ liệu để huấn luyện, còn gói doanh nghiệp thì không bao giờ' (sai vì tuỳ nhà cung cấp và cài đặt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Giao diện có nhiều màu để nhân viên thấy thích dùng không? Có hỗ trợ giờ hành chính không?",
+      "loai": "quiz",
+      "vi_sao": "Hai câu hỏi ghép làm một để kéo dài phương án; không ai coi 'giao diện nhiều màu' là câu quan trọng nhất về dữ liệu, nên đây là nhiễu lấp chỗ (AGENTS.md luật 4 về tinh thần).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có thật về dữ liệu nhưng kém quan trọng hơn, vd. 'Dữ liệu có được mã hoá khi truyền qua mạng không?' (gần như nhà nào cũng có, không phân biệt được gói).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Ghi 3-5 việc cả nhóm định làm với AI và loại dữ liệu đi kèm.",
+      "loai": "bien-tap",
+      "vi_sao": "List cuối chép lại flow sections[5] (cùng các bước, cùng thứ tự) và đứng liền closing - hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1 và 3).",
+      "nguon": null,
+      "de_xuat": "Bỏ list cuối, hoặc đổi thành paragraph nói hệ quả: vì sao thứ tự này loại gói rủi ro trước khi giá kịp kéo quyết định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "có đăng nhập chung của công ty không",
+      "loai": "su-pham",
+      "vi_sao": "Bài liệt kê nhóm câu hỏi nhưng không cho người học tên gọi mà nhà cung cấp dùng (SSO, thời gian lưu giữ dữ liệu, thoả thuận xử lý dữ liệu/DPA, vùng lưu trữ), cũng không giải thích vì sao dữ liệu bị dùng để huấn luyện là rủi ro. Người học sẽ không tìm được câu trả lời trên trang điều khoản vì không biết tìm chữ gì. T2 dừng ở danh sách.",
+      "nguon": null,
+      "de_xuat": "Thêm cột hoặc câu ngắn với thuật ngữ gốc: 'đăng nhập chung của công ty (SSO)', 'văn bản cam kết về dữ liệu (DPA)', và một paragraph nói dữ liệu đi đâu khi được dùng huấn luyện hay được lưu để kiểm duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Giá là câu hỏi cuối, không phải câu hỏi đầu.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý ở explanation, keyTakeaways[0] ('Giá là câu hỏi cuối; dữ liệu, quyền truy cập, người quản trị là câu hỏi đầu.'), lead ('hỏi trước, so giá sau'), closing ('Hỏi trước, so giá sau') và summary.formula; sáu trường không thêm góc nhìn cho nhau.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở explanation; viết lại keyTakeaways[0] và closing theo hệ quả (vd. 'một câu trả lời mơ hồ về dữ liệu loại một gói dù rẻ đến đâu').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].label",
+      "quote": "Không hỏi về luật thì hỏi ai",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn khó hiểu, đọc như 'nếu không hỏi về luật thì hỏi ai'; ý định là 'câu về luật thì hỏi ai'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Câu hỏi về luật: để pháp chế trả lời'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "việc một email có thể đăng ký nhiều dịch vụ khác nhau là bình thường",
+      "loai": "bien-tap",
+      "vi_sao": "Bác một ý khác với phương án: nhiễu nói 'mỗi email chỉ được tạo một tài khoản', tức trong cùng một dịch vụ; chuyện đăng ký nhiều dịch vụ không liên quan.",
+      "nguon": null,
+      "de_xuat": "Viết: 'số tài khoản mỗi email được tạo không phải vấn đề ở đây'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Khi một bạn nghỉ việc, cả lịch sử làm việc nằm trong tài khoản riêng của bạn ấy, công ty không xoá được cũng không lấy lại được. — một số nhà cung cấp AI có tính năng xác minh tên miền cho phép doanh nghiệp đưa tài khoản dùng email công ty vào gói quản trị; còn đúng với tài khoản đăng ký bằng email công ty ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so thuê nhà chung - ai giữ chìa khoá, đồ để trong nhà - làm rõ vì sao vấn đề là quản trị chứ không phải tính năng, và kịch bản loại nhà cung cấp chỉ nói 'yên tâm' rất sát việc thật.",
+  "giong_van": "Câu ngắn, giọng nói chuyện với đồng nghiệp; một heading duy nhất, list cuối chép lại flow và ý 'giá cuối' lặp ở nhiều trường."
+}

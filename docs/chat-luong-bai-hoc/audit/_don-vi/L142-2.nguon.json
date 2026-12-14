@@ -1,0 +1,38 @@
+{
+  "unit": "L142-2",
+  "claims": [
+    {
+      "slug": "bot-tra-loi-sai-gia-vi-lay-tu-tin-cu",
+      "where": "sections[5].steps[2].detail",
+      "quote": "Tin nói 'giảm 20% đến 15/10' chưa bị xoá. Bot không có lịch để biết hôm nay đã qua ngày đó.",
+      "claim": "Chatbot của shop không biết ngày hiện tại nên không tự nhận ra khuyến mãi đã hết hạn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm câu cho đúng mọi nền tảng: 'Bot thường không được cho biết hôm nay là ngày nào, và kể cả khi biết, nó không tự so ngày hết hạn trong tin cũ với hôm nay.' Bảng so sánh trong cùng bài đã viết đúng tinh thần này ('Chỉ biết nếu tài liệu ghi ngày').",
+      "ghi_chu": "Không tra được: hạn mức WebSearch của lượt chạy đã hết ngay ở truy vấn đầu, nên không có nguồn nào được mở. Theo hiểu biết chung (chưa kiểm bằng nguồn): mô hình ngôn ngữ không có đồng hồ riêng; một số sản phẩm chat (vd. ứng dụng chat của các hãng lớn) có chèn ngày hiện tại vào lời dặn hệ thống, còn bot bán hàng dựng qua API/no-code thường chỉ biết ngày nếu nhà phát triển thêm vào. Vì vậy câu tuyệt đối 'không có lịch' có thể sai với một số nền tảng; ngay cả khi có ngày, bot vẫn hay không đối chiếu hạn khuyến mãi."
+    },
+    {
+      "slug": "bot-tra-loi-sai-gia-vi-lay-tu-tin-cu",
+      "where": "whyItMatters",
+      "quote": "Báo giá sai là lỗi bot hay gặp nhất và cũng tốn tiền nhất: khách chụp màn hình và đòi đúng giá bot đã nói.",
+      "claim": "Khách đòi đúng giá bot đã báo (ngầm hỏi: shop ở VN có nghĩa vụ pháp lý giữ giá do chatbot của mình báo không).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Câu này chỉ tả hành vi của khách, không khẳng định luật, nên giữ được. Nhưng quiz[4] và scenario ở sections[7] dạy 'xin lỗi, xác nhận giá đúng' như một việc chắc chắn được phép; nên thêm một câu lưu ý: trách nhiệm với thông tin bot đưa ra có thể thuộc về shop, nên trường hợp khách đã chốt đơn theo giá bot báo thì cần cân nhắc giữ giá hoặc thoả thuận, và tra quy định hiện hành (Bộ luật Dân sự 2015 về đề nghị giao kết hợp đồng; Luật Bảo vệ quyền lợi người tiêu dùng 2023) trước khi từ chối.",
+      "ghi_chu": "Không tra được vì hạn mức WebSearch đã hết; không mở được vbpl.vn/thuvienphapluat.vn. Chưa có nguồn xác nhận hay bác bỏ việc shop VN bắt buộc giữ giá chatbot báo. Đáng kiểm ở lượt sau: điều khoản về đề nghị giao kết hợp đồng trong BLDS 2015 và nghĩa vụ cung cấp thông tin chính xác cho người tiêu dùng trong Luật 19/2023/QH15; tiền lệ nước ngoài thường được nhắc là vụ Moffatt v. Air Canada (2024), nơi hãng phải chịu trách nhiệm cho thông tin chatbot đưa ra (chưa mở nguồn để xác nhận)."
+    },
+    {
+      "slug": "du-an-nho-bot-tra-loi-ba-cau-hoi-hay-nhat",
+      "where": "explanation",
+      "quote": "Ba câu hàng đầu thường chiếm phần lớn số tin lặp lại và bạn kiểm được từng câu bằng mắt chỉ trong vài phút.",
+      "claim": "Ba câu hỏi hay gặp nhất thường chiếm phần lớn số tin nhắn lặp lại của shop nhỏ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không có số liệu công khai đáng tin nào được tìm thấy; nên đổi thành lời khuyên người học tự đo: 'Đếm tin nhắn một tuần của shop bạn; thường vài câu hàng đầu đã chiếm một phần đáng kể số tin lặp lại.' hoặc ghi rõ là kinh nghiệm, không phải số liệu.",
+      "ghi_chu": "Không tra được vì hạn mức WebSearch đã hết. 'Phần lớn' là khẳng định định lượng không kèm nguồn; tỷ lệ thực tuỳ ngành hàng. Phân bố câu hỏi lặp lại thường lệch (kiểu Pareto) nhưng ba câu chiếm >50% chưa có căn cứ."
+    }
+  ]
+}

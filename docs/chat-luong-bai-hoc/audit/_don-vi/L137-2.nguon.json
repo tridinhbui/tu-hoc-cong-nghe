@@ -1,0 +1,25 @@
+{
+  "unit": "L137-2",
+  "claims": [
+    {
+      "slug": "du-an-nho-cong-cu-co-nho-lai-du-lieu-sau-khi-tat-may",
+      "where": "sections[4] (flow 'Vòng thử: nhớ dữ liệu sau khi tắt trình duyệt') .steps[2].detail",
+      "quote": "Đóng cả cửa sổ, không chỉ tab. Nếu được, chờ vài phút hoặc thử lại vào hôm sau: đó là điều xảy ra khi dùng thật.",
+      "claim": "Khi trình duyệt bật khôi phục phiên ('tiếp tục từ nơi bạn đã dừng'), sessionStorage có thể được khôi phục sau khi đóng/mở lại, nên phép thử đóng cả cửa sổ có thể báo 'còn dữ liệu' sai nếu công cụ lỡ dùng sessionStorage.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage",
+          "trich": "A page session lasts as long as the tab or the browser is open, and survives over page reloads and restores."
+        },
+        {
+          "url": "https://www.w3.org/TR/2016/REC-webstorage-20160419/",
+          "trich": "as the user agent may support resuming sessions after a restart."
+        }
+      ],
+      "de_xuat": "Thêm vào bước 'Đóng hẳn trình duyệt' một câu: nếu trình duyệt đang bật mở lại các tab cũ khi khởi động, phiên có thể được khôi phục cùng dữ liệu tạm; để chắc, mở công cụ trong một tab mới bằng cách gõ lại địa chỉ (tab mới luôn có phiên mới) hoặc tạm tắt chế độ đó khi thử.",
+      "ghi_chu": "Bài không nhắc sessionStorage; rủi ro là phép thử cho kết quả dương tính giả nếu công cụ do AI viết dùng sessionStorage. Đặc tả W3C Web Storage (REC 2016) nói rõ phiên duyệt có thể sống qua lần khởi động lại trình duyệt, MDN nói phiên 'survives ... restores'. Hành vi cụ thể của Chrome/Edge không xác nhận được qua tài liệu chính thức của Google/Microsoft vì hết hạn mức tìm kiếm web trong lượt này; kết luận dựa trên đặc tả và MDN. MDN cũng nêu mở trang trong tab mới tạo phiên mới, nên mở tab mới gõ lại URL là cách thử loại được rủi ro này."
+    }
+  ]
+}

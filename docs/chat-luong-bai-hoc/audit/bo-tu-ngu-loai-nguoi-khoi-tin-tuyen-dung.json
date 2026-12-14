@@ -1,0 +1,111 @@
+{
+  "slug": "bo-tu-ngu-loai-nguoi-khoi-tin-tuyen-dung",
+  "id": 2001,
+  "unit": "L082-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "bị người ngoài góp ý",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không nói một lần rằng phân biệt theo giới tính, độ tuổi, tình trạng hôn nhân trong tuyển dụng bị Bộ luật Lao động 2019 cấm (Điều 3 khoản 8 định nghĩa phân biệt đối xử, Điều 8 khoản 1 cấm). Hậu quả chỉ được tả là 'bị góp ý' và 'mất người giỏi', mọi chỗ pháp lý đẩy sang 'hỏi pháp chế' - người học đối mặt trưởng phòng muốn giữ chữ 'nam' thiếu đúng lập luận mạnh nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: tin ghi giới tính, tuổi, tình trạng hôn nhân là phân biệt đối xử mà luật lao động cấm, trừ vài trường hợp luật quy định; pháp chế xác nhận ngoại lệ, không xác nhận quy tắc. Tra số điều trước khi ghi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "còn lịch tăng ca cần nói rõ và cụ thể",
+      "loai": "ky-thuat",
+      "vi_sao": "'Tăng ca bất cứ lúc nào' không chỉ mơ hồ: làm thêm giờ cần người lao động đồng ý và có trần giờ theo luật lao động, nên vế này cũng là một điều kiện không thể ghi như vậy, không chỉ là chuyện nói cho cụ thể.",
+      "nguon": null,
+      "de_xuat": "Thêm vào lời giải: làm thêm giờ cần người lao động đồng ý và có giới hạn, nên ghi lịch tăng ca thật và để pháp chế xem.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Loại người không cố ý",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của cả thân bài, và là nhãn chứ không phải mệnh đề; flow, aiLab, comparison, callout, scenario, list nối nhau không có heading nào (chuẩn mục 2, luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ 'Mỗi dòng phải đo được điều cần cho việc' trước flow và 'AI soát nhanh nhưng cũng tự thêm cam kết' trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Dán tin cho AI, xin danh sách dòng đáng ngờ kèm lý do.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước lặp lại flow năm bước ở sections[4], cùng ý với keyTakeaways và summary.formula; list đứng sát closing - hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph về trường hợp khó chưa nói (khi nào một đặc điểm cá nhân thật sự là điều kiện của việc).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Số năm kinh nghiệm và khả năng giao tiếp kiểm được qua hồ sơ và phỏng vấn.",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án dùng 'giao tiếp rõ ràng' như điều đo được, còn 'phong thái chuyên nghiệp' bị gọi là cảm tính; ranh giới giữa hai thứ (cách biến một kỹ năng mềm thành điều chấm được) là trọng tâm của tiêu chí 'đo được' nhưng thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: kỹ năng mềm chấm được khi gắn với việc kiểm được, ví dụ 'giải thích được chính sách đổi trả cho khách qua điện thoại'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Sau khi AI soát xong và bạn sửa, bước nào chưa được bỏ qua?",
+      "loai": "bien-tap",
+      "vi_sao": "'chưa được bỏ qua' là cách nói không tự nhiên, ý định là 'không được bỏ qua'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'bước nào không được bỏ qua?'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Viết sai chính tả theo cách dùng chuẩn của tiếng Việt",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm người học thật sự mắc ('ưa nhìn' không sai chính tả), bị loại ngay khi đọc - câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Không sao nếu vị trí phải gặp khách trực tiếp nhiều'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_guess.text",
+      "quote": "Bạn đoán sai vì chưa biết quy định của công ty.",
+      "loai": "bien-tap",
+      "vi_sao": "Chỗ cần pháp chế xác nhận là quy định pháp luật, không chỉ quy định nội bộ; câu này làm mờ thêm khía cạnh pháp lý vốn đã không được nêu.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'vì chưa biết quy định pháp luật và của công ty'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu hỏi 'dòng này đo được điều gì cho việc' là một tiêu chí dùng được ngay, và aiLab spotError trộn đúng hai loại lỗi bài dạy: dòng loại người và dòng AI tự bịa.",
+  "giong_van": "Câu ngắn, rõ, ví von tấm biển trước tiệm hợp; nhưng thân bài gần như không có heading, cùng một quy trình lặp ở flow, list, keyTakeaways, và khía cạnh pháp luật bị nói tránh thành 'vô tình loại người'."
+}

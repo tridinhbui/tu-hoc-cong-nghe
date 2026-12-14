@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "bieu-do-cat-cut-truc-so-khong-bat-dau-tu-0",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Với trục từ 48, hai cột 50 và 56 vẽ ra cao 2 và 8, tức gấp 4, không phải 'gần gấp ba'. Lời giải mâu thuẫn với quiz[0], khối feynman, comparison, aiLab và keyTakeaways[1] của chính bài, vốn đều nói gấp 4. Câu mở đầu ghi 'A bằng một phần ba B', ứng với B = 54, nên lời giải ghép nhầm số của hai tình huống. Tôi hạ xuống High: kết luận chính của lời giải (chênh thật 12%, hình phóng đại, phải đọc trục) vẫn đúng, đáp án được chấm vẫn đúng, chỉ bội số minh hoạ là sai.",
+    "bang_chung": "(56-48)/(50-48) = 4.0; để thành gấp 3 cần B = 48 + 3*2 = 54; (56-50)/50 = 0.12. Khối chart sections[5] dùng expr (b - x)/(50 - x), cho 4 tại x=48, b=56. quiz[0] được chấm 'Gấp 4 lần (vì 56 - 48 = 8 và 50 - 48 = 2...)'."
+  },
+  {
+    "slug": "bieu-do-cat-cut-truc-so-khong-bat-dau-tu-0",
+    "where": "sections[10].nodes.b.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nút a viết 'một cột cao gấp ba cột kia' và nút bad2 viết người xem nhớ 'gấp ba', nhưng nút b cho trục từ 48 với hai cột 50 và 56, tức hình phải trông gấp 4. Mâu thuẫn số có thật, cùng lỗi 3 so với 4. Tôi hạ xuống Medium: kịch bản không chấm điểm theo con số này, lựa chọn đúng (vẽ lại từ 0, ghi 12%) vẫn đúng, và 12% khớp với 50/56.",
+    "bang_chung": "nodes.a.text: 'một cột cao gấp ba cột kia'; nodes.b.text: 'trục bắt đầu từ 48 và hai cột là 50 và 56'; (56-48)/(50-48) = 4."
+  },
+  {
+    "slug": "bieu-do-cat-cut-truc-so-khong-bat-dau-tu-0",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Có thật nhưng bị thổi phồng. Câu hỏi giả định có trường hợp biểu đồ cột được bắt đầu khác 0, trong khi keyTakeaways[0] viết 'Biểu đồ cột phải bắt đầu từ 0', và thân bài chỉ nêu ngoại lệ cho biểu đồ đường (callout sections[8]). Lời giải cũng chuyển sang biểu đồ đường. Phương án được chấm vì thế mơ hồ. Tuy vậy, đáp án không bị chấm nhầm: ba phương án còn lại là đúng những sai lầm bài bác bỏ (cắt cho đẹp, người xem đã biết số, phóng to chênh nhỏ, mà bài nói rõ là 'ghi số chênh, đừng cắt trục'). Phương án được chấm cũng nói đúng nguyên lý của callout (mắt so độ dốc chứ không so chiều cao). Người học loại trừ vẫn chọn đúng, nên đây là lỗi diễn đạt chứ không phải lỗi High.",
+    "bang_chung": "keyTakeaways[0]: 'Biểu đồ cột phải bắt đầu từ 0 vì mắt so chiều cao.' sections[8]: 'Biểu đồ đường theo dõi biến động có thể cắt trục vì mắt so độ dốc'. Phương án [2] 'khác biệt thật sự nhỏ nên cần phóng to' bị lời giải bác: 'Muốn thấy khác biệt nhỏ thì ghi số chênh, đừng phóng to.'"
+  },
+  {
+    "slug": "nam-cau-hoi-khi-nhan-bao-cao-tu-nguoi-khac",
+    "where": "sections[8].segments[2].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đề nói tin nhắn thật 'chỉ có ... so với tháng 8 (88%)', không có số khách tháng 8. Vì vậy vế 'khảo sát tháng 8 cũng có 25 khách' là thông tin AI tự thêm, nhưng đoạn này không có trường error nên bị coi là câu đúng. Trong AiLabBlock.tsx, nếu người học đánh dấu nó, đoạn được tính vào falseFlags và hiển thị nhãn spotFalse (đánh dấu nhầm). Tức là người học bị bảo rằng một số gốc bịa ra là có thật, ngay trong bài dạy hỏi số gốc. Tôi hạ từ Critical xuống High vì cổng chấm là falseFlags <= 1: người bắt đúng cả câu này lẫn lỗi segments[4] vẫn qua bài, và khối này là bài tập hình thành, không đưa vào avg_quiz_score.",
+    "bang_chung": "task: 'Tin nhắn thật chỉ có: 23 trên 25 khách ...; so với tháng 8 (88%); ...'. segments[2] không có 'error'. components/lesson-blocks/AiLabBlock.tsx: 'const ok = caught === errorIdx.length && falseFlags <= 1;' và nhánh 'else if (on) ... label: c.spotFalse'."
+  },
+  {
+    "slug": "nam-cau-hoi-khi-nhan-bao-cao-tu-nguoi-khac",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu văn đọc tự nhiên là 23 người trả lời khảo sát. Với 23 người trả lời thì tỷ lệ hài lòng không thể là 92%, còn 92% đúng bằng 23/25. aiLab sections[8] lại viết '23 trên 25 khách trả lời khảo sát là hài lòng', tức 25 người trả lời và 23 người hài lòng, nên hai khối mâu thuẫn nhau đúng ở khái niệm số gốc. Có thể đọc 'trả lời' theo nghĩa rút gọn là trả lời hài lòng, nhưng đó là cách đọc gượng ép. Tôi hạ xuống Medium vì đây là ví dụ minh hoạ không chấm điểm, và kết luận của nó (con số chỉ nói về khách còn ở lại) vẫn đúng.",
+    "bang_chung": "k/23 với k = 20..23 cho 86.96%, 91.3%, 95.65%, 100%, không có 92%; 23/25 = 0.92. sections[8].segments[0]: '23 trên 25 khách trả lời khảo sát là hài lòng.'"
+  }
+]

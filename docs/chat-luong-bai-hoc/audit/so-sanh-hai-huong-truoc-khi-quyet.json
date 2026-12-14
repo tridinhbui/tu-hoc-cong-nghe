@@ -1,0 +1,106 @@
+{
+  "slug": "so-sanh-hai-huong-truoc-khi-quyet",
+  "id": 2071,
+  "unit": "L089-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.s2.text",
+      "quote": "Cả nhóm ước thấy chỉ mất khoảng 40 phút mỗi người mỗi tuần vào việc này. Số thật nhỏ hơn 5 giờ nhiều.",
+      "loai": "ky-thuat",
+      "vi_sao": "So sánh lệch đơn vị: 40 phút là mỗi người, còn 5 giờ là \"cho cả nhóm\". Với nhóm 6 người của aiLab cùng tình huống, tổng là 40 × 6 = 240 phút = 4 giờ - không \"nhỏ hơn 5 giờ nhiều\". Đây lại là thời gian đang tốn, không phải thời gian tiết kiệm. Trong bài dạy soát số AI, nhánh \"đúng\" mắc đúng lỗi so số không cùng đơn vị.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Cộng lại cả nhóm mất khoảng 4 giờ mỗi tuần cho việc cập nhật - nên chuyển công cụ khó tiết kiệm được 5 giờ, vì không thể tiết kiệm nhiều hơn số đang tốn.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Hai hướng, quy mô nhóm, hạn chót và điều cần tránh nhất",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Prompt nào...\" có ba phương án nhiễu viết thành câu prompt, riêng đáp án là danh sách thành phần - khác dạng nên nhận ra được mà không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án thành prompt thật, vd. \"Nhóm 6 người, hạn cuối tháng, sợ nhất sót việc: lập bảng được và mất của hai hướng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Yêu cầu bảng có cột \"được\", \"mất\" và \"AI đang giả định gì\".",
+      "loai": "bien-tap",
+      "vi_sao": "List ba bước và flow năm bước liền sau nói lại cùng quy trình (nêu hướng → đưa hoàn cảnh → lập bảng...), không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Giữ một trong hai; nếu giữ list thì cho nó nội dung khác, vd. ba câu hỏi để cân một dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bảng được và mất: nó giúp gì",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, dạng nhãn. Cơ chế quyết định - cân nặng nhẹ từng dòng thế nào - chỉ được nêu qua callout \"một dòng có thể nặng hơn năm dòng\", không có cách làm (trọng số, câu hỏi \"nếu sai thì mất gì\", quyết định đảo ngược được hay không). Kết thúc tốt của scenario dùng \"thử một tháng... ghi ngày xem lại\" mà thân bài chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề thứ hai, vd. \"Số dòng không phải điểm: cân theo điều nhóm sợ mất nhất\", với một paragraph làm mẫu cân hai dòng và nêu lựa chọn thử có hạn xem lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "AI đưa bảng được và mất chung; bạn thêm hoàn cảnh riêng của nhóm rồi cùng nhóm chốt.",
+      "loai": "bien-tap",
+      "vi_sao": "closing.lines[0] \"AI cho bảng chung; bạn và nhóm cho điều riêng, rồi cùng chốt.\" là cùng câu viết gọn lại; feynman.oneLiner cũng nói đúng ý này.",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc nhìn mới, vd. bảng của AI giá trị nhất ở cột giả định chứ không ở cột được/mất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Bạn cùng nhóm, người chịu trách nhiệm cho kết quả của hướng được chọn",
+      "loai": "bien-tap",
+      "vi_sao": "\"Bạn cùng nhóm\" thường hiểu là \"một đồng đội\", nên đáp án đọc thành \"một đồng đội chịu trách nhiệm\" thay vì \"bạn, cùng với nhóm\".",
+      "nguon": null,
+      "de_xuat": "Viết \"Bạn và nhóm, những người chịu trách nhiệm cho kết quả của hướng được chọn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Ngày mai dashboard sẽ hỏi bạn ba giả định đó là gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Thẻ YesterdayTaskCard chỉ hỏi \"thử chưa / chưa\" về việc Làm ngay của bài hôm trước, không hỏi số lượng cụ thể như câu này hứa.",
+      "nguon": null,
+      "de_xuat": "Viết \"Ngày mai dashboard sẽ hỏi bạn đã thử chưa\" hoặc bỏ câu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9].nodes.s2.text",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại: 40 phút × 6 người = 4 giờ/tuần cho cả nhóm, so với 5 giờ \"cho cả nhóm\" trong s1 - không nhỏ hơn nhiều."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý \"AI không biết hoàn cảnh nhóm, nên chỗ nó đoán chính là chỗ quyết định\" được dựng nhất quán qua câu mở đầu, ví dụ người chuyên trách nghỉ thai sản, cột \"giả định\" trong aiLab và scenario.",
+  "giong_van": "Giọng gần gũi, câu ngắn, ví dụ đời thường; nhưng chỉ một heading nên thân bài đọc như danh sách khối hơn là chuỗi lập luận."
+}

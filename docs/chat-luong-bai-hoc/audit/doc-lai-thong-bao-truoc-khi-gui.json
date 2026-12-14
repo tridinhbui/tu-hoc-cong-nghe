@@ -1,0 +1,122 @@
+{
+ "slug": "doc-lai-thong-bao-truoc-khi-gui",
+ "id": 2076,
+ "unit": "L089-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[1]",
+   "quote": "Đọc như người nhận thư đơn giản hơn bạn nghĩ",
+   "loai": "su-pham",
+   "vi_sao": "Phép so sánh thư cắt nước (mà subtitle nhắc tới) và bảng bốn câu hỏi đầy đủ nhất nằm trong khối feynman, bị gập vào 'Học sâu hơn' ở cuối; phần lớn người học không thấy trực giác chính của bài.",
+   "nguon": null,
+   "de_xuat": "Đưa trực giác thư cắt nước thành một paragraph ngay sau lead; chèn trước aiLab sẽ dời chỉ số khối thực hành nên cần cân nhắc ràng buộc mục 3.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": true
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Hai lỗi AI hay để lại",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ có một heading; đọc riêng các heading không ra được dàn ý. Phần sau (flow, list, comparison, callout) không có heading nào nối lập luận.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề trước flow (vd. 'Bốn câu hỏi biến việc đọc lại thành việc tìm chỗ trống') và trước comparison.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": true
+  },
+  {
+   "where": "sections[5].items[0]",
+   "quote": "Việc đang dở của tôi có bị ảnh hưởng không: phiếu, hồ sơ, đơn đang chờ.",
+   "loai": "bien-tap",
+   "vi_sao": "Khối list đứng ngay sau flow và ngay trước comparison mà không có đoạn nối; không nói list này là gì và liên hệ thế nào với bốn câu hỏi — vi phạm luật hình dạng 1.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph trước list ('khi người nhận có việc đang dở, bốn câu hỏi ấy cụ thể thành...') và một câu nối sang comparison.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": true
+  },
+  {
+   "where": "quiz[3].options[2]",
+   "quote": "Vì thông báo tốt phải có ít nhất một vài lỗi để trông giống người viết",
+   "loai": "quiz",
+   "vi_sao": "Hai nhiễu ('phải có ít nhất một vài lỗi', 'chính tả đúng nghĩa là AI đã viết') là nhiễu vô lý không ai thật sự tin; đáp án đúng lại ngắn hơn hẳn (40 ký tự so với 58–70), nên câu đoán được bằng loại trừ và độ dài.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì thư không lỗi chính tả vẫn có thể quá dài để đọc hết', và để một nhiễu dài hơn đáp án ở mức vừa phải.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[1]",
+   "quote": "Câu nói về việc chưa hề được bạn xác nhận",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng gần như đồng nghĩa với 'chỗ bịa' trong câu hỏi, nên chọn được mà không cần hiểu bài; câu không kiểm được người học có nhận ra loại câu nào (ngày, con số, 'sẽ tự động') là chỗ AI hay lấp.",
+   "nguon": null,
+   "de_xuat": "Đổi đáp án thành loại câu cụ thể: 'Câu có ngày, con số hoặc chữ sẽ tự động mà bạn không đưa', và nhiễu dạng 'Câu tóm tắt lý do thay đổi ở đoạn đầu'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[2]",
+   "quote": "Việc hôm nay: đọc lại một thông báo cũ qua bốn câu hỏi.",
+   "loai": "bien-tap",
+   "vi_sao": "closing chép lại summary.action ('Lấy một thông báo bạn đã gửi trong tháng, đọc lại qua bốn câu hỏi...') và application.message; dòng đầu closing lặp keyTakeaways[0]. closing không thêm góc nhìn nào.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing với một góc mới, vd. vì sao người viết là người kém nhất để soát bản của chính mình.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].task",
+   "quote": "từ thứ Hai 6/10",
+   "loai": "bien-tap",
+   "vi_sao": "6/10/2026 là thứ Ba (đã tính); bài không ghi năm nên chỉ đúng với năm như 2025. Người học đọc ở 2026 có thể vấp đúng loại sai ngày mà bài dạy soát.",
+   "nguon": null,
+   "de_xuat": "Bỏ thứ trong tuần hoặc đổi ngày cho khớp (vd. 'thứ Hai 5/10').",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].segments[2].text",
+   "quote": "Phiếu dưới 5 triệu đồng vẫn dùng cách cũ.",
+   "loai": "su-pham",
+   "vi_sao": "Dữ kiện thật chỉ nói phiếu trên 5 triệu đổi sang biểu mẫu; câu 'dưới 5 triệu vẫn dùng cách cũ' là suy diễn mà chính flow bước 3 dạy phải hỏi 'mình có đưa dữ kiện này cho AI không?'. Người học áp dụng đúng bài có thể đánh dấu nó (khối chịu 1 cờ sai nên vẫn qua).",
+   "nguon": null,
+   "de_xuat": "Thêm vào dữ kiện thật 'phiếu dưới 5 triệu không đổi'.",
+   "muc_do": "Low",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[8].task",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có mã. Đã tính bằng python datetime: 6/10/2026 là thứ Ba, không phải thứ Hai."
+  },
+  {
+   "where": "quiz",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Đo độ dài phương án: đáp án đúng dài nhất ở q0, q1, q2; ngắn nhất rõ rệt ở q3."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Một tình huống thống nhất (phiếu mua hàng, hạn 3/10, chị Hà) xuyên suốt từ câu mở đầu, aiLab spotError tới scenario, nên phần thực hành gắn chặt với lỗi bài dạy.",
+ "giong_van": "Câu ngắn, tiếng Việt tự nhiên, không thuật ngữ dịch gượng; nhưng thân bài chỉ một heading và chuỗi flow-list-comparison liền nhau nghe như danh mục hơn là lập luận."
+}

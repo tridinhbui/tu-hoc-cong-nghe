@@ -1,0 +1,119 @@
+{
+  "slug": "tom-tat-van-ban-dai-va-do-lai-voi-ban-goc",
+  "id": 2261,
+  "unit": "L108-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao nên đưa cho trợ lý cả tài liệu chứ không chỉ dán vài trang đầu?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nói gì về việc chỉ dán vài trang đầu hay về vị trí kết luận/ngoại lệ trong tài liệu; khái niệm chỉ xuất hiện trong lời giải. Đáp án 'kết luận và ngoại lệ thường nằm ở cuối' cũng là khái quát yếu: nhiều báo cáo đặt tóm tắt điều hành ở đầu, và lý do thật hơn là bản tóm tắt chỉ phản ánh phần được đưa vào.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài (paragraph sau heading) về việc tóm tắt chỉ biết phần được đưa vào, rồi sửa đáp án thành 'Vì phần không được đưa vào thì không thể có trong bản tóm tắt, kể cả điều kiện và ngoại lệ'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Dặn mỗi ý ghi nó nằm ở trang hoặc mục nào trong tài liệu, để bạn có địa chỉ mà mở.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi vị trí trợ lý ghi là địa chỉ đáng tin, nhưng không cảnh báo rằng số trang/mục do trợ lý ghi cũng có thể sai hoặc bịa, nhất là khi văn bản được dán vào không còn số trang. Hệ quả: người học 'không tìm thấy ở trang ghi' rồi bỏ một ý thật, hoặc tin một trích dẫn sai chỗ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: vị trí cũng phải dò; không thấy ở trang ghi thì tìm bằng từ khoá trước khi kết luận ý không có trong gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Nó đổi một dự kiến thành cam kết",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 32 ký tự giữa ba nhiễu 62-66 ký tự - lệch xa dải ±20% (luật 6) và là phương án ngắn duy nhất, đoán được bằng độ dài.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu ngắn lại hoặc đáp án đủ ý hơn, ví dụ 'Nó đổi một điều mới dự kiến thành cam kết đã chốt'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].segments[0].text",
+      "quote": "Báo cáo tập trung vào tiến độ hạng mục A.",
+      "loai": "su-pham",
+      "vi_sao": "Gốc liệt kê bốn mục ngang nhau (tiến độ A, ngân sách, rủi ro, chưa có kế hoạch B); 'tập trung vào tiến độ hạng mục A' cũng là một nhận định trợ lý tự gán, nhưng khối không đánh dấu là lỗi. Người học dò cẩn thận đúng như bài dạy sẽ bị coi là sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu thành mô tả trung tính ('Báo cáo nêu tiến độ, ngân sách và rủi ro của dự án.') hoặc đánh dấu là lỗi với giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Tóm tắt do AI viết đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh 'đồng nghiệp đọc giúp rồi kể lại' là trực giác chính của bài nhưng nằm trong feynman, bị gập vào 'Học sâu hơn' ở cuối nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đưa hình ảnh đồng nghiệp kể lại vào paragraph sau heading.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Dò trước những ý có số, ngày và cam kết vì sai ở đó đắt nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "List lặp lại bước 'Dò từng ý' của flow ngay trên nó, rồi đứng liền comparison mà không có paragraph nối: hai khối liệt kê liền nhau. Cả bài chỉ có một heading nên không thấy được mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph giải thích vì sao ưu tiên số/ngày/cam kết, thêm heading mệnh đề trước flow và trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nó thường là một chữ mạnh hơn bản gốc, một con số đọc nhầm dòng, hoặc một ý thêm vào để câu chuyện liền mạch.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ba kiểu lỗi được liệt kê nhưng không giải thích vì sao mô hình hay làm mạnh câu ('dự kiến' thành 'cam kết') hay thêm ý nối - cơ chế chỉ nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một hai câu: khi nén, mô hình ưu tiên câu khẳng định gọn và nối các ý cho liền mạch, nên các rào đón và khoảng trống trong gốc là thứ mất trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Tóm tắt cho bạn biết nhìn vào đâu; tài liệu gốc cho bạn biết điều gì đúng.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing gần trùng summary.keyIdea ('Tóm tắt giúp bạn biết cần đọc chỗ nào; dò với bản gốc mới cho bạn biết ý đó có thật hay không'), và ý 'mục lục, không phải bằng chứng' lặp thêm ở subtitle, lead, keyTakeaways[0], comparison.",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc nhìn mới, ví dụ ai đứng tên câu sai khi chuyển tiếp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; không có phép tính cần kiểm."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "quiz[2].explanation: \"nó không nhớ tài liệu cũ nếu bạn không đưa lại\" — nhiều trợ lý AI đã có tính năng bộ nhớ/dự án lưu tài liệu giữa các phiên; câu này còn đúng ở 2026-11 với công cụ người học dùng không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lỗi 'dự kiến thành cam kết' được dựng thành một mạch nhất quán qua câu mở đầu, ví dụ thật, quiz, aiLab spotError và scenario.",
+  "giong_van": "Giọng gần gũi, câu ngắn và tình huống công sở thật; nhưng chỉ một heading, khối xếp liền và ý 'tóm tắt không phải bằng chứng' lặp ở nhiều trường."
+}

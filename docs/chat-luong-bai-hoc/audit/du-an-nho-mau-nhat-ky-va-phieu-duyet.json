@@ -1,0 +1,111 @@
+{
+  "slug": "du-an-nho-mau-nhat-ky-va-phieu-duyet",
+  "id": 2509,
+  "unit": "L132-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Bộ đồ nghề gồm hai thứ",
+      "loai": "bien-tap",
+      "vi_sao": "Heading nói hai thứ nhưng list ngay dưới có ba mục (phiếu duyệt, bảng nhật ký, danh sách chỗ vướng); keyTakeaways[0] cũng chỉ kể hai. Danh sách chỗ vướng lại là sản phẩm chính của cả bài, nên đếm thiếu nó làm lệch trọng tâm. Đây cũng là heading duy nhất của bài và là một nhãn, không dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Sửa thành ba thứ, hoặc tách danh sách chỗ vướng thành phần riêng; thêm heading dạng mệnh đề cho phần chạy thử (vd. 'Năm yêu cầu khác loại thử năm nhánh của quy trình').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "và AI không học từ ghi chú riêng của bạn",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối về hành vi công cụ AI: nhiều trợ lý có tính năng ghi nhớ giữa các cuộc trò chuyện hoặc dùng dữ liệu hội thoại để huấn luyện nếu không tắt. Nếu người học đã dán ghi chú vào AI thì câu này có thể sai tuỳ cài đặt. Phương án nhiễu sai vì mục đích, không cần dựa vào khẳng định này.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế về AI học; nói lý do sai là mục đích của danh sách chỗ vướng là để chính bạn sửa phiếu, không phải dữ liệu cho AI.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Bỏ hoặc gộp hai ô đó, vì ô không dùng chỉ làm phiếu dài",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nói ô bỏ trống là tín hiệu 'thừa hoặc khó hiểu', nhưng đáp án chỉ xử lý trường hợp thừa. Ô khó hiểu (hoặc ô cần nhưng thiếu hướng dẫn, như ô lý do từ chối ở practicePrompt) thì cách đúng là viết lại nhãn, không phải xoá. Dạy người học xoá ô trống mà không hỏi vì sao trống có thể làm mất một điểm kiểm cần thiết.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Hỏi người điền vì sao bỏ trống, rồi bỏ, gộp hoặc viết lại nhãn ô đó' và giữ độ dài trong dải ±20%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Đừng sửa giữa chừng khi chưa hết năm cái, vì bạn cần thấy mẫu lặp lại, không phải lỗi đơn lẻ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài vừa dặn chọn năm yêu cầu mỗi cái một loại (sections[4].steps[0].detail), nên lỗi gắn với một loại chỉ xuất hiện một lần, không lặp được. Hai mục tiêu 'đủ loại' và 'thấy mẫu lặp' chưa được nối: chỉ lỗi chung của phiếu mới lặp qua năm yêu cầu. Câu 'yêu cầu thứ nhất thường cho thấy lỗi lớn nhất, yêu cầu thứ năm thường cho thấy lỗi tinh tế' cũng là khẳng định không có cơ chế.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: lỗi chung của phiếu (ô khó điền) lặp qua mọi loại, còn lỗi theo loại (ai duyệt thư dữ liệu khách) cần thêm một yêu cầu cùng loại ở vòng chạy lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.title",
+      "quote": "Làm ngay trong 20 phút",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một việc (dựng phiếu, dựng nhật ký, cho AI soạn năm bản, duyệt, ghi chỗ vướng) được nói là 'một buổi chiều' ở subtitle và comparison, 'một buổi' ở lead, 'một buổi sáng' chỉ để dựng phiếu ở realWorldExample, còn application nói 20 phút. Người học nhận ước lượng thời gian mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Chọn một ước lượng; nếu application là phiên bản rút gọn thì nói rõ 20 phút cho phần nào (vd. dựng phiếu và chạy thử hai yêu cầu đầu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Dựng, chạy thử năm yêu cầu, ghi chỗ vướng, sửa rồi mới mở rộng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng chuỗi năm bước xuất hiện gần nguyên văn ở closing, summary.formula, diagram, keyTakeaways và realWorldExample; closing không thêm góc nhìn nào (chuẩn mục 2 luật 3). Dòng closing thứ hai chỉ nối bài sau bằng câu 'Bài sau: ...'.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một ý mới, vd. danh sách chỗ vướng sau vòng hai là thước đo phiếu đã sẵn sàng; nối bài sau bằng nội dung (chỗ vướng 'AI bỏ trống' dẫn sang bước dự phòng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Dừng lại, vì phiếu đã hoàn hảo sau một lần sửa duy nhất",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu gần như vô nghĩa, không ai hiểu bài chọn; tương tự quiz[0].options[3] 'Để người duyệt không bị nhàm chán...' và quiz[2].options[1] 'Để chứng minh quy trình cũ tốt hơn...'. Nhiều câu thực chất còn hai phương án, không phải sai lầm thật (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Chạy lại đúng năm yêu cầu cũ để so trước-sau' (không kiểm được ca mới) hoặc 'Mở cho một nửa nhóm trước mà không chạy lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "người duyệt phàn nàn phiếu thiếu chỗ ghi lý do từ chối",
+      "loai": "su-pham",
+      "vi_sao": "Bộ đồ nghề bài bảo dựng đã có 'ba nút (đồng ý, sửa, từ chối kèm lý do)' (sections[3].items[0]) và application cũng ghi 'ba nút', nên tình huống luyện tập mâu thuẫn với chính phiếu bài vừa dạy dựng. Lời giải còn có câu tối nghĩa 'Bỏ qua mất thông tin để sửa AI'.",
+      "nguon": null,
+      "de_xuat": "Đổi tình huống sang một thiếu sót bài chưa phủ (vd. phiếu không có chỗ ghi bản đã sửa), và viết lại câu lời giải: 'Bỏ qua thì mất lý do để sửa phiếu và prompt'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "AI không học từ ghi chú riêng của bạn — có đúng với các trợ lý AI phổ biến ở 2026-11 khi bật tính năng ghi nhớ hoặc khi dữ liệu hội thoại được dùng để huấn luyện không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nguoi-duyet-met-va-bam-dong-y-mai",
+      "noi_dung": "Bài 8 nói 'Một nhật ký duyệt tốt ghi ít nhất thời điểm và thời gian mỗi phiếu' để phát hiện duyệt máy móc; bộ đồ nghề ở bài này (và bài 9) chỉ có bốn cột người duyệt, thời điểm, mã bản, quyết định, không có thời gian mỗi phiếu, nên không đọc được dấu hiệu bài 8 dạy."
+    }
+  ],
+  "diem_manh": "Dự án nhỏ gắn chặt với việc thật: aiLab có đầu ra phiếu và nhật ký cụ thể, scenario dạy đúng quyết định ghi chỗ vướng rồi chạy tiếp thay vì tự quyết giữa chừng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ một heading dạng nhãn và chuỗi năm bước lặp gần nguyên văn ở năm trường nên đọc như danh mục hơn là một người đang giải thích."
+}

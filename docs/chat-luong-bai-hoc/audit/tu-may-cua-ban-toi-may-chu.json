@@ -1,0 +1,138 @@
+{
+  "slug": "tu-may-cua-ban-toi-may-chu",
+  "id": 289,
+  "unit": "L025-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Ra màn hình dòng lệnh của phiên đang chạy để xem được theo thời gian thực",
+      "loai": "quiz",
+      "vi_sao": "In ra màn hình dòng lệnh chính là ghi ra luồng đầu ra chuẩn (stdout); phương án nhiễu này và đáp án gần như mô tả cùng một hành vi, chỉ khác người đọc. Người hiểu bài có thể bảo vệ nó, và câu hỏi thực chất chỉ kiểm tra cụm 'nền tảng thu thập'.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm khác hẳn, ví dụ 'Vào một tệp nhật ký xoay vòng theo ngày trên ổ đĩa máy chủ để không bao giờ đầy ổ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì tệp người dùng tải lên có thể chứa mã độc nên phải để ở một nơi tách biệt hẳn",
+      "loai": "quiz",
+      "vi_sao": "Tách tệp tải lên khỏi máy chủ ứng dụng để tránh thực thi tệp độc hại là lý do bảo mật có thật (khuyến nghị lưu ngoài thư mục web, tốt nhất ở dịch vụ riêng). Câu hỏi 'Vì sao không nên' không giới hạn ở lý do 'máy chủ có thể vứt đi', nên nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một lý do sai thật, hoặc sửa câu hỏi thành 'Lý do nào xuất phát từ nguyên tắc coi máy chủ có thể vứt đi?'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[3][2]",
+      "quote": "Một đường dẫn báo máy chủ còn sống",
+      "loai": "ky-thuat",
+      "vi_sao": "Hàng feynman mô tả kiểm tra 'còn sống' (liveness), trong khi thân bài và quiz[4] dạy kiểm tra 'sẵn sàng' gồm cả kết nối cơ sở dữ liệu (readiness). Bài không phân biệt hai loại; gắn kiểm tra cơ sở dữ liệu vào liveness probe trên các nền tảng tự khởi động lại sẽ làm mọi bản sao bị khởi động lại hàng loạt khi cơ sở dữ liệu sập.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong comparison ở sections[9]: kiểm tra 'sẵn sàng' quyết định có nhận lưu lượng không, kiểm tra 'còn sống' chỉ nên xem tiến trình có treo không; sửa hàng feynman cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[2]",
+      "quote": "Nhật ký ghi ra luồng đầu ra chuẩn để nền tảng gom lại, không ghi vào tệp trên ổ đĩa.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nêu quy tắc; ba lý do (ổ đầy, mất khi thay máy, phải đăng nhập từng máy) chỉ nằm trong quiz[2].explanation, tức người học gặp lý do sau khi đã bị hỏi. Tương tự, cơ chế tệp khoá phiên bản không được giải thích (vì sao khai báo dải phiên bản vẫn cài ra bản khác).",
+      "nguon": null,
+      "de_xuat": "Chuyển lý do vào một paragraph sau list; nêu một ví dụ ^1.2.0 cài ra 1.3.0 trên máy chủ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "ứng dụng khởi động rồi chết ngay với một thông báo không nói gì về nguyên nhân thật",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample gần như chép nguyên callout ở sections[4]; câu mở đầu explanation chép đoạn sections[3]; closing lặp practicePrompt.explanation và application. Sáu trường nói cùng một câu thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại realWorldExample thành một trường hợp cụ thể (thông báo lỗi thật kiểu 'undefined is not a function' do thiếu biến môi trường) và closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao ứng dụng nên đọc cấu hình từ biến môi trường?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise mã JavaScript nhưng không câu quiz nào đọc mã, dự đoán đầu ra hay tìm lỗi (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: cho hàm sucKhoe của starter và hỏi /health trả gì khi db chết, hoặc câu đọc 'PORT=8080 node app.js' với 'export'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Viết suc_khoe(phuThuoc) trả [mã, thân]",
+      "loai": "bien-tap",
+      "vi_sao": "Đề bài gọi hàm là suc_khoe, còn starter và solution dùng sucKhoe; người học viết đúng theo đề sẽ không được gọi.",
+      "nguon": null,
+      "de_xuat": "Đổi đề thành 'Viết sucKhoe(phuThuoc)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].hints[1]",
+      "quote": "rút máy khỏi vòng quay vì nó là tự làm sập mình",
+      "loai": "bien-tap",
+      "vi_sao": "Câu gợi ý bị gãy ngữ pháp, khó hiểu ý 'rút máy khỏi vòng quay chỉ vì cache chết là tự làm sập mình'.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Cache chết thì chậm hơn nhưng vẫn phục vụ được; trả 503 lúc đó là tự rút máy khỏi vòng quay và tự làm sập dịch vụ.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Kiểm tra sức khoẻ",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; đọc riêng các heading không ra mạch lập luận ở đoạn cuối.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'Điểm kiểm tra sức khoẻ phải nói thật, không chỉ trả chữ ổn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: in 200 \"ok\" cho cả ba kịch bản, không khớp expectedOutput - starter trượt đúng như mong đợi."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: đầu ra khớp đúng expectedOutput ba dòng."
+    },
+    {
+      "where": "sections[11] sim.mission",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission env-export có trong lib/tools/mission-ids.json."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập /health phân biệt phụ thuộc bắt buộc và không bắt buộc, buộc người học nghĩ về 200/503 thay vì trả chữ ổn.",
+  "giong_van": "Câu ngắn, ví dụ bếp nhà và mở quán dễ hiểu, nhưng thân bài phần lớn nêu quy tắc dạng danh sách và lặp nguyên câu giữa nhiều trường."
+}

@@ -1,0 +1,106 @@
+{
+ "slug": "truyen-thong-tom-tat-cuoc-hop-thanh-tin-toan-cong-ty",
+ "id": 2208,
+ "unit": "L102-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[2].options[1]",
+   "quote": "Dùng từ \"ngân sách\" thay cho từ \"kinh phí\" trong biên bản",
+   "loai": "quiz",
+   "vi_sao": "Chính câu hỏi trích biên bản là 'đề xuất tăng ngân sách đào tạo', nên biên bản không có chữ 'kinh phí' và phương án tự mâu thuẫn với đề bài; phương án [3] 'Câu quá dài' cũng bị loại khi nhìn câu AI viết chỉ một dòng. Câu còn hai lựa chọn thật, và explanation ('Thay từ đồng nghĩa không phải lỗi thật') nói về một tình huống không có trong đề.",
+   "nguon": null,
+   "de_xuat": "Sửa phương án thành một sai lầm khớp đề, vd. 'Bỏ mất chữ \"đào tạo\" nên người đọc không biết ngân sách nào' hoặc 'Thiếu tên phòng tài chính là nơi đang xem xét'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "explanation",
+   "quote": "Dán cả biên bản rồi dặn bỏ phần nhạy cảm là đã gửi dữ liệu nhạy cảm ra ngoài",
+   "loai": "ky-thuat",
+   "vi_sao": "Quá đơn giản hoá: bài tự yêu cầu dùng 'công cụ AI công ty cho phép', và với công cụ doanh nghiệp đã duyệt thì dữ liệu không nhất thiết 'ra ngoài' theo nghĩa rò rỉ; rủi ro chắc chắn là vượt phạm vi cần biết và mô hình để lọt ý vào bản viết. Bài không nêu điều kiện này nên người học khó lý giải khi công ty có công cụ nội bộ.",
+   "nguon": null,
+   "de_xuat": "Nói rõ hai rủi ro tách nhau: (1) dữ liệu vượt phạm vi được phép, tuỳ chính sách công cụ; (2) mô hình đã thấy thì có thể để lọt vào bản viết, bất kể công cụ nào.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].explanation",
+   "quote": "AI hay đẩy chữ về phía chắc chắn hơn",
+   "loai": "su-pham",
+   "vi_sao": "Đây là cơ chế cốt lõi của bài (đề xuất bị viết thành đã quyết) nhưng lời giải thích vì sao chỉ xuất hiện trong explanation của quiz; thân bài chỉ yêu cầu 'ghi đúng trạng thái' và 'soát từng câu', không giải thích vì sao lỗi này xảy ra hay dấu hiệu nhận biết (động từ 'thống nhất', 'sẽ').",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph trong thân bài: vì sao viết lại cho 'dễ đọc' hay xoá các chữ rào đón như 'đề xuất', 'chờ', và danh sách từ trạng thái cần soát.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Ba loại nội dung trong một biên bản",
+   "loai": "bien-tap",
+   "vi_sao": "Bài chỉ có một heading và là nhãn; callout, flow, scenario, aiLab sau đó không có heading nào nên không đọc ra được dàn ý lập luận.",
+   "nguon": null,
+   "de_xuat": "Đổi thành mệnh đề và thêm heading cho phần soát trạng thái, vd. 'Lời dặn không phải hàng rào: chọn trước khi dán' → 'AI hay biến đề xuất thành quyết định'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "closing[0]",
+   "quote": "Chọn điều được nói trước; AI viết lại; người chủ trì duyệt.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng summary.keyIdea ('Chọn điều được nói trước; AI chỉ viết lại phần đã được chọn.'), summary.formula, feynman.oneLiner và keyTakeaways[0]; cùng một câu xuất hiện ở năm vị trí.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing để thêm góc nhìn, vd. vì sao người chủ trì là người duy nhất bắt được câu 'lố'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[1]",
+   "quote": "Chỉ liếc qua tiêu đề vì AI đã viết đúng và người chủ trì rất bận việc",
+   "loai": "quiz",
+   "vi_sao": "Phương án mang sẵn giả định 'AI đã viết đúng' mà bài vừa bác bỏ, bị loại ngay; câu này còn hai phương án nhiễu yếu ('Chuyển thẳng ... đăng').",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, vd. 'Duyệt bản viết lại mà không mở biên bản gốc, vì người chủ trì nhớ cuộc họp'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Quý đầu có một câu AI viết \"sẽ điều chỉnh nhân sự\" dù biên bản không có ý đó",
+   "loai": "su-pham",
+   "vi_sao": "Trong ví dụ này AI chỉ nhận các mục 'được nói', vậy câu về nhân sự là AI bịa chứ không phải rò rỉ; scenario bad_paste lại quy cùng loại câu cho việc AI 'đã thấy mục nhân sự'. Hai nguồn lỗi khác nhau bị trình bày như một, người học có thể hiểu chọn trước là đủ.",
+   "nguon": null,
+   "de_xuat": "Nói rõ trong ví dụ: dù đã chọn trước, AI vẫn có thể tự thêm ý, nên khâu duyệt bắt được cả lỗi bịa lẫn lỗi lọt.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; không có mã để chạy."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Thứ tự đúng và có lý do: chọn phần được công bố trước khi dán, lời dặn không phải hàng rào, soát trạng thái đề xuất/đã quyết, người chủ trì duyệt - scenario và aiLab bám sát cả hai lỗi.",
+ "giong_van": "Câu ngắn, tình huống thật (5 giờ chiều, sếp nhắn), nhưng chỉ một heading nhãn và ý chính lặp gần nguyên văn ở năm trường."
+}

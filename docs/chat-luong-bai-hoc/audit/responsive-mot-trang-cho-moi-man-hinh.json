@@ -1,0 +1,136 @@
+{
+  "slug": "responsive-mot-trang-cho-moi-man-hinh",
+  "id": 216,
+  "unit": "L016-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[12].task",
+      "quote": "thêm một khối @media (max-width: 600px) trong style.css đổi cỡ chữ hoặc lề của một phần tử có thật",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài dạy hẹp trước: 'quy tắc mặc định phục vụ màn hẹp, ngưỡng chỉ thêm phần cho màn rộng' (tức min-width). Khối thực hành duy nhất viết CSS thật lại bảo viết max-width ghi đè cho màn hẹp - đúng kiểu rộng trước mà bài vừa bác. Bộ kiểm của mission chấp nhận cả min-width, nên chỉ câu chữ task sai.",
+      "nguon": null,
+      "de_xuat": "Đổi task thành 'thêm một khối @media (min-width: 600px) mở rộng bố cục cho màn rộng' cho khớp tinh thần hẹp trước.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì nội dung bị ẩn vẫn được tải về nên không tiết kiệm được dung lượng dữ liệu nào",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: nội dung ẩn bằng display:none vẫn nằm trong HTML đã tải, và thẻ img bị ẩn vẫn được trình duyệt tải về - đây là lý do thật thường được nêu để không ẩn nội dung 'cho nhẹ'. Lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật (vd. 'Vì CSS không ẩn được phần tử theo ngưỡng màn hình'), hoặc lời giải nói rõ đây là sự thật nhưng không phải lý do chính.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Một dòng bắt buộc",
+      "loai": "su-pham",
+      "vi_sao": "Bài về cú pháp mà không cho thấy chính dòng đó (<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">), không có một truy vấn @media nào, không nêu srcset/sizes ('HTML có cú pháp khai báo nhiều kích thước'). Sim sau đó yêu cầu viết meta viewport và @media mà bài chưa dạy cú pháp.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code html cho thẻ meta viewport và một khối css mobile-first (mặc định một cột, @media (min-width: 600px) hai cột), mỗi khối có caption; nêu tên srcset/sizes.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Chữ bé xíu, và mọi ngưỡng màn hình bạn viết đều không kích hoạt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Không chính xác: thiếu thẻ viewport thì truy vấn được đánh giá trên khung nhìn ảo ~980px, nên ngưỡng cho màn hẹp (max-width: 600px) không kích hoạt nhưng ngưỡng min-width dưới 980 vẫn kích hoạt - điện thoại nhận bố cục máy tính. Câu lặp lại ở quiz[0].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết: 'trang được tính như rộng 980px, nên quy tắc cho màn hẹp không kích hoạt và điện thoại nhận bố cục máy tính thu nhỏ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Xoay bảng lại thành mười hàng hai cột để nó vừa chiều rộng của điện thoại",
+      "loai": "quiz",
+      "vi_sao": "Xếp chồng bảng thành thẻ/hai cột nhãn-giá trị là một mẫu bảng thích ứng phổ biến, nên đây không hiển nhiên sai; lời giải bác hai nhiễu kia nhưng không nói gì về nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Lời giải thêm một câu: xếp chồng hợp với bảng ít hàng, nhưng phá khả năng so sánh giữa các hàng - lý do cuộn ngang tốt hơn ở bảng dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Với phần lớn trang web phổ thông, hơn một nửa lượt truy cập đến từ điện thoại",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này trùng nguyên văn mở đầu lead; comparison chép lại explanation câu mở đầu; callout thẻ khung nhìn và quiz[0].explanation gần như cùng câu; callout 'Đừng ẩn nội dung' và quiz[4].explanation cùng câu.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một ca cụ thể (trang của một cửa hàng, số liệu trước/sau), viết lại lời giải quiz để thêm góc nhìn thay vì chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Ba điều riêng của cảm ứng",
+      "loai": "bien-tap",
+      "vi_sao": "Ý thứ ba trong list ('Mạng di động thường chậm hơn') không phải đặc điểm của cảm ứng.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành 'Ba điều riêng của điện thoại' hoặc tách ý mạng sang đoạn ảnh thích ứng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Thẻ khung nhìn trong phần đầu tài liệu để làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã (exercise soCot) nhưng không có câu quiz đọc mã/dự đoán đầu ra nào, ví dụ hỏi soCot(899) hoặc quy tắc nào áp dụng ở 700px với min-width: 600px.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cho đoạn CSS mobile-first ngắn trong rào ``` và hỏi bố cục ở 599px/600px.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: in 1 cột cho mọi chiều rộng - trượt expectedOutput như mong muốn."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: đầu ra khớp đúng expectedOutput (599→1, 600→2, 900→3)."
+    },
+    {
+      "where": "sections[11] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python: w=2000 cho 97,4% ở 320px, 59% ở 1280px; w=800 về 0 từ 800px - không NaN, max(0,…) chặn âm."
+    },
+    {
+      "where": "sections[12] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission viewport-media: hasResponsiveRule chấp nhận cả max-width lẫn min-width; task text chỉ định max-width."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Với phần lớn trang web phổ thông, hơn một nửa lượt truy cập đến từ điện thoại — tỷ lệ lượt truy cập di động toàn cầu 2026 (StatCounter/Similarweb)?",
+    "Các hướng dẫn thiết kế đưa ra mức tối thiểu khoảng bốn mươi tư tới bốn mươi tám pixel mỗi chiều. — đúng với Apple HIG 44pt, Material 48dp; nên nhắc WCAG 2.2 mục 2.5.8 đặt mức tối thiểu AA là 24 CSS px?",
+    "trình duyệt di động giả vờ màn hình rộng khoảng chín trăm tám mươi pixel — giá trị mặc định khung nhìn ảo của Safari iOS/Chrome Android hiện vẫn là 980px?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lập luận hẹp trước và 'ngưỡng thuộc về nội dung chứ không thuộc về thiết bị' được giải thích có lý do, exercise có ca biên 599/600 thật và chart lãng phí điểm ảnh có caption trung thực về giả định.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thuật ngữ cốt lõi (viewport, media query, breakpoint, srcset) chỉ xuất hiện dạng dịch 'thẻ khung nhìn', 'ngưỡng màn hình' cho tới khối sim cuối bài."
+}

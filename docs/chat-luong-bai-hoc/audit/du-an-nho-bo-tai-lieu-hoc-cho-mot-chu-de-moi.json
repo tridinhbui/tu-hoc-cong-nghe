@@ -1,0 +1,111 @@
+{
+  "slug": "du-an-nho-bo-tai-lieu-hoc-cho-mot-chu-de-moi",
+  "id": 2294,
+  "unit": "L111-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[0].text",
+      "quote": "Bài cuối của chặng gom lại mọi điều đã học thành một dự án nhỏ: bộ tài liệu tự học.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài này là Bài 15 của Chặng 44 (id 2294, chặng chạy 2280-2299 theo lib/track-stages.ts); sau nó còn Bài 16-20 về an toàn. Nó chỉ là bài cuối của phần 'Nhiều tài liệu, âm thanh'. closing ('Chặng này đã dạy bạn đọc tài liệu cùng trợ lý mà vẫn giữ quyền kiểm chứng.') cũng nói như chặng đã hết.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bài cuối của phần này' và viết lại closing[1] để nối sang bài sau về tài liệu không nên tải lên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bước 1: chọn bốn tài liệu",
+      "loai": "bien-tap",
+      "vi_sao": "Heading duy nhất của bài là 'Bước 1' và không có Bước 2-4; cách hỏi từng bước và vòng tự kiểm tra chỉ nằm trong detail của flow, nên heading không tạo mạch lập luận và bài trông như dừng giữa chừng.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần hỏi từng bước và phần tự kiểm tra, mỗi phần một đoạn giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Một tài liệu nhập môn, một chính thức, một của công ty, một ví dụ thực tế",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng mô tả bộ bốn khác với thân bài: sections[3] và flow sections[4].steps[0] dạy 'một nhập môn, một chính thức hay của công ty, một ví dụ thực tế, một về sai lầm hay gặp'. Người học thuộc thân bài sẽ thấy đáp án thiếu tài liệu sai lầm hay gặp.",
+      "nguon": null,
+      "de_xuat": "Sửa phương án cho khớp bộ bốn của thân bài (hoặc sửa thân bài), giữ độ dài trong dải của các nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Câu nào sai thì mở đúng đoạn nguồn, đọc lại và trả lời lại sau một ngày.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dựa trên tự kiểm tra và trả lời lại sau một ngày nhưng không giải thích vì sao (nhớ lại chủ động bộc lộ chỗ chưa hiểu, giãn cách giúp nhớ lâu), cũng không giải thích vì sao hỏi từng bước cho câu trả lời kiểm được; cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau flow nói vì sao tự trả lời trước khi xem đáp án hiệu quả hơn đọc lại câu trả lời của trợ lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Nguồn nhỏ, tin cậy; hỏi từng bước; tự kiểm tra mình.",
+      "loai": "bien-tap",
+      "vi_sao": "closing gần trùng feynman.oneLiner ('Bộ nguồn nhỏ và tốt, hỏi từng bước, rồi tự kiểm tra mình.'), summary.formula, diagram và keyTakeaways — cùng một chuỗi ba ý ở sáu chỗ.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. dấu hiệu biết mình đã học đủ để nói chuyện với trưởng phòng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "sổ tay nội bộ, hướng dẫn của công ty, một bài giảng nội bộ và một tài liệu chính thức",
+      "loai": "su-pham",
+      "vi_sao": "Ba trên bốn tài liệu là nội bộ công ty, trái với lời khuyên 'ít nhưng khác góc nhìn' và bộ bốn mà bài vừa dạy (nhập môn, ví dụ thực tế, sai lầm hay gặp).",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ cho khớp bộ bốn của bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Con số đáng tin vì rất nhiều người xung quanh bạn cũng nghĩ như vậy",
+      "loai": "quiz",
+      "vi_sao": "Tình huống không nhắc ai xung quanh; nhiễu này và 'giọng rất tự tin' là phương án bị loại ngay, không phải sai lầm thật (AGENTS.md luật 3). Tương tự quiz[2].options[3] 'Số lượng câu hỏi nhiều hơn hai mươi'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Tin vì con số nằm trong khoảng hợp lý so với hiểu biết của bạn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "nằm trong khả năng đọc của công cụ",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngụ ý hai mươi bài vượt khả năng đọc của công cụ; giới hạn số nguồn tuỳ công cụ và thường lớn hơn hai mươi, và lý do thật để chọn bốn bài là chất lượng và khả năng đối chiếu, không phải giới hạn.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế này hoặc nói 'dễ kiểm hơn', không gắn với giới hạn công cụ.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab cho thấy ba bản trả lời khác nhau theo cách lắp câu lệnh, kể cả bản bịa '3% giá trị lô hàng', nên người học thấy được hệ quả của việc không giới hạn nguồn.",
+  "giong_van": "Rõ và tự nhiên, nhưng bài gần như là một quy trình liệt kê với một heading 'Bước 1' lơ lửng và một chuỗi ba ý lặp ở nhiều trường."
+}

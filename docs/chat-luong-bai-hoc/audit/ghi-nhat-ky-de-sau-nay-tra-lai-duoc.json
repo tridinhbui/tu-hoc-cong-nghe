@@ -1,0 +1,117 @@
+{
+  "slug": "ghi-nhat-ky-de-sau-nay-tra-lai-duoc",
+  "id": 2508,
+  "unit": "L132-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].steps[3].detail",
+      "quote": "Bản khớp thì quy trình đúng; bản lệch thì bạn biết lỗi ở bước sau duyệt, không phải ở người duyệt hay AI.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bản gửi khớp bản đã duyệt chỉ chứng minh không có sai lệch sau duyệt; nếu khách khiếu nại một lời hứa sai thì chính bản được duyệt đã sai — lỗi ở AI soạn và người duyệt bỏ qua. Kết luận 'quy trình đúng' dẫn người học dừng điều tra đúng lúc phải xem lại bước duyệt.",
+      "nguon": null,
+      "de_xuat": "Viết 'Bản khớp thì lỗi nằm ở nội dung đã được duyệt: xem lại bản AI soạn và vì sao người duyệt đồng ý; bản lệch thì lỗi ở bước sau duyệt.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Bản nào: mã bản hoặc nguyên văn mà người duyệt đã thấy, để đối chiếu với bản đã gửi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không nói mã bản phải trỏ tới một bản không sửa được sau khi duyệt; nếu bản nháp vẫn chỉnh được dưới cùng mã thì cột 'bản nào' không chứng minh gì — đúng điều bài hứa. Cơ chế làm cột này có giá trị bị bỏ qua.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: mỗi lần sửa tạo mã mới (v1, v2), bản đã duyệt được lưu bản sao chỉ đọc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Đừng dán số tài khoản, số giấy tờ của khách vào đó; dùng mã bản và mã khách để liên kết tới nơi lưu an toàn.",
+      "loai": "su-pham",
+      "vi_sao": "Bài khuyên lưu 'nguyên văn' bản được duyệt và cả bản AI soạn lẫn bản sửa ngay trong nhật ký, trong khi những thư đó thường chứa đúng loại dữ liệu callout cấm dán; hai lời khuyên va nhau mà không được hoà giải.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: nhật ký chỉ giữ mã bản, nguyên văn nằm ở kho lưu có phân quyền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn cột tối thiểu",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài là nhãn, theo ngay sau là list; phần nhìn thấy (feynman nằm trong mục gập) không có đoạn trực giác nào trước khi liệt kê, và không heading nào cho phần tra cứu, bản sửa, dữ liệu nhạy cảm.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề ('Mỗi cột trả lời một câu hỏi sẽ tới sau ba tháng') và thêm heading cho flow tra cứu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Bốn cột: ai duyệt, lúc nào, bản nào, quyết định gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu liệt kê bốn cột xuất hiện ở explanation, diagram, list, comparison, quiz[0], keyTakeaways[0], summary.formula, closing — closing chép lại không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Closing thêm ý mới, vd. cột 'bản nào' là cột duy nhất không ai nhớ được bằng trí nhớ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Bốn cột tối thiểu của nhật ký quy trình là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu thuần nhớ định nghĩa; cùng với quiz[3] và quiz[4] có đáp án dễ đoán, bài thiếu câu chẩn đoán (đọc một dòng nhật ký và chỉ ra nó không trả lời được câu hỏi nào).",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu cho một dòng nhật ký cụ thể và hỏi câu khiếu nại nào nó không trả lời được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.bad_memory.text",
+      "quote": "Lời đoán sai làm sếp xin lỗi khách dựa trên thông tin lệch, mất thêm uy tín.",
+      "loai": "bien-tap",
+      "vi_sao": "Bạn đoán thư ghi 3 ngày, tức sếp sẽ cãi lại khách chứ không xin lỗi; thư thật ghi 2 ngày nên xin lỗi là đúng. Hệ quả kể ra không khớp với lời đoán.",
+      "nguon": null,
+      "de_xuat": "Viết 'Sếp trả lời khách rằng thư chỉ hứa 3 ngày, rồi phải rút lại khi khách gửi email ghi 2 ngày.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Bảng có quá nhiều cột nên Excel không mở được file nữa",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu bị loại ngay (Excel mở hàng nghìn cột), gần với nhiễu vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Hai mươi cột làm nhật ký khó lọc theo khách khi tra cứu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] aiLab, sections[10] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã; chạy validateInteractiveBlock trên mọi khối: không lỗi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow tra cứu sau ba tháng và tình huống khách Bình cho thấy đúng chỗ cột 'bản nào' cứu người làm.",
+  "giong_van": "Câu rõ, tiếng Việt tự nhiên, ẩn dụ sổ giao ca hợp; nhưng heading là nhãn và bốn cột được nhắc lại gần như nguyên văn ở tám chỗ."
+}

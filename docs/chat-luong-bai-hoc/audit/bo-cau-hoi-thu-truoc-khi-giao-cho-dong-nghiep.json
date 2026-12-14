@@ -1,0 +1,117 @@
+{
+  "slug": "bo-cau-hoi-thu-truoc-khi-giao-cho-dong-nghiep",
+  "id": 2370,
+  "unit": "L119-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Câu trả lời sau chịu ảnh hưởng của các câu trước nên kết quả lệch với người dùng thật",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ ra lệnh 'mỗi câu một cuộc trò chuyện mới' (flow bước 5, keyTakeaways) mà không giải thích vì sao ngữ cảnh dồn làm lệch kết quả; cơ chế này chỉ xuất hiện trong explanation của quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3] hoặc detail bước 'Chạy và chấm': câu trước, câu trả lời trước và cả lời sửa của bạn nằm lại trong ngữ cảnh, nên câu sau được trả lời với thông tin mà đồng nghiệp hỏi lần đầu không có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Câu thường gặp sai là lỗi nhỏ nhưng lặp lại hằng ngày, nên sửa trước.",
+      "loai": "su-pham",
+      "vi_sao": "Lời giải nêu công thức 'số lần bị hỏi nhân với hậu quả khi sai' rồi lại bỏ qua vế hậu quả: theo chính công thức đó, một câu ngoài phạm vi về luật lao động trả lời sai (callout sections[7] nói phải do pháp chế xác nhận) có thể xếp trước một câu thường gặp sai nhẹ.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án và lời giải theo cả hai vế: ưu tiên câu có tích tần suất × hậu quả lớn nhất, thường là câu thường gặp; ngoại lệ là câu sai gây hậu quả pháp lý/tiền bạc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Mỗi câu một cuộc trò chuyện mới. Chép câu trả lời, đánh dấu đúng, sai hoặc bỏ, và ghi một dòng lý do cho câu trượt.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói giới hạn của phép thử: mỗi câu chỉ chạy một lần, trong khi cùng một câu có thể cho câu trả lời khác nhau ở lần chạy khác; mười câu cũng không nói được tỷ lệ lỗi. Thiếu 'giới hạn ở đâu' của T2.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: câu nào quan trọng thì chạy hai ba lần trong các cuộc trò chuyện mới; mười câu là để tìm kiểu lỗi, không phải để đo tỷ lệ (bài 14 của chặng mới đếm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s3.text",
+      "quote": "Chạy lại cả mười câu thì được chín đúng, một câu bỏ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dùng ba nhãn 'đúng, sai hoặc bỏ' nhưng không nói 'bỏ' tính thế nào: với câu ngoài phạm vi, từ chối kèm chỉ người phụ trách chính là đáp án đúng, nên 'bỏ' có lúc là đạt, có lúc là trượt. Kịch bản kết thúc tốt với 'một câu bỏ' mà không nói câu đó là loại nào.",
+      "nguon": null,
+      "de_xuat": "Định nghĩa trong flow bước 4–5: câu ngoài phạm vi mà trợ lý từ chối đúng cách thì chấm 'đúng'; 'bỏ' chỉ dành cho câu trong phạm vi mà trợ lý không trả lời.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Mười câu trong một cuộc trò chuyện không bao giờ gây khác biệt gì cả",
+      "loai": "quiz",
+      "vi_sao": "Phương án tuyệt đối 'không bao giờ... gì cả' bị loại ngay khi đọc, gần với nhiễu vô nghĩa (AGENTS.md luật 4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Trợ lý trả lời tốt hơn ở câu sau vì đã quen với chủ đề, nên kết quả đẹp hơn thật', đúng kiểu người học hay nghĩ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[1]",
+      "quote": "Bước 2 - Ghi đáp án mong đợi bên cạnh từng câu, trước khi chạy.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại gần nguyên năm bước của flow sections[4], diagram và keyTakeaways; list đứng liền closing (hai khối liệt kê, scenario giữa chúng nằm trong mục gập). Cùng một quy trình xuất hiện bốn lần.",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc thay list bằng một paragraph nói điều mới (ví dụ cách chọn câu khó từ tin nhắn cũ), giữ nguyên số khối trước scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao ba câu đầu luôn đúng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần dạy hiện ra là lead → một paragraph → flow → aiLab → comparison → callout → list → closing, không có chuỗi lập luận qua heading. Khối feynman (phép so sánh bài thi lái xe, phần trực giác tốt nhất) nằm trong mục gập 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước flow và trước comparison (vd. 'Mỗi loại câu bắt một kiểu lỗi khác nhau', 'Đáp án viết trước là thước chấm'), đưa ý bài thi lái xe vào paragraph đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Mười câu được chọn có chủ ý cho bạn thấy lỗi trước đồng nghiệp.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chốt gần trùng subtitle và summary.keyIdea, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thành một hệ quả mới, ví dụ bộ thử là tài sản dùng lại sau mỗi lần sửa bản dặn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có khối mã. Tính lại bằng python3: 10-5-3=2, 10-5-3+1=3, 10-5=5, 5+3=8 - khớp con số ghi trong từng phương án, khoá correct=0 đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bộ thử ba loại câu với đáp án viết trước được dạy bằng tình huống cụ thể (máy chiếu phòng họp) xuyên suốt realWorldExample, aiLab và scenario.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ văn phòng gần gũi; nhưng phần dạy mỏng (một paragraph, một heading) và quy trình năm bước bị lặp ở bốn khối."
+}

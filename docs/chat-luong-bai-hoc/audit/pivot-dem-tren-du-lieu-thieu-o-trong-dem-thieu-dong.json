@@ -1,0 +1,122 @@
+{
+  "slug": "pivot-dem-tren-du-lieu-thieu-o-trong-dem-thieu-dong",
+  "id": 2631,
+  "unit": "L145-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Pivot chỉ đếm dòng nằm trong vùng chọn và có giá trị ở cột gom.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đây là cơ chế trung tâm của bài nhưng không đúng với Excel/Google Sheets mặc định: dòng có ô trống ở trường hàng hiện thành mục '(blank)' / hàng không tên và vẫn được tính vào tổng chung. Chỉ đúng với một số công cụ (pandas pivot_table bỏ khoá NaN — đã chạy), khi mục trống bị lọc, hoặc khi giá trị là 'đếm' chính cột đang trống. Bài trình bày như quy luật chung; realWorldExample tự thừa nhận 'xếp chúng vào một hàng trống hoặc bỏ đi tuỳ cách dựng', nên các trường còn lại mâu thuẫn với chính bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại cơ chế: ô trống ở cột gom thường tạo một hàng '(trống)'; tổng chỉ thấp khi hàng đó bị lọc, hoặc khi phép đếm đếm chính cột có ô trống. Sửa đồng bộ explanation, sections[3].text, keyTakeaways[0], aiLab 'dữ kiện thật'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "ô trống ở cột nhóm hay cột ngày, làm dòng đó biến mất khỏi bảng mà không báo gì",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng khẳng định như keyTakeaways[0] trong lời giải câu mở đầu; với Excel, các dòng này hiện ở mục '(blank)' chứ không biến mất.",
+      "nguon": null,
+      "de_xuat": "Sửa như trên; nêu khi nào thì chúng thật sự mất (mục trống bị lọc, đếm chính cột trống).",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Bạn đặt một tên cột bằng chữ làm giá trị và chọn \"đếm\". Nó đang đếm gì?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm 'đếm theo một cột bỏ qua ô trống' — chính là cơ chế đúng giải thích được 4.820 — chỉ xuất hiện trong lời giải quiz; thân bài không dạy phép đếm của trường giá trị, cũng không phân biệt đếm cột có ô trống với đếm dòng. Câu hỏi diễn đạt lủng củng ('một tên cột bằng chữ').",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[3].text một đoạn: chọn 'đếm' trên một cột có ô trống thì ô trống không được đếm — nên đếm theo cột luôn đủ như Mã đơn. Sửa câu hỏi thành 'một cột chứa chữ'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "vùng dữ liệu của bảng tổng hợp đôi khi vẫn dừng ở dòng cũ",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói vì sao vùng chọn 'đôi khi' dừng ở dòng cũ (nguồn là vùng cố định, không phải Table) và cách phòng tận gốc (định dạng Table, Change Data Source); người học sửa được một lần nhưng lần sau lặp lại.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text: nguồn cố định không tự mở rộng; dùng Table để vùng tự lớn theo dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai chỗ dòng hay lọt ra ngoài",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài chỉ một heading và một paragraph ~70 từ; phần cơ chế rất mỏng, phần lớn trực giác nằm trong feynman bị gập. Heading là nhãn hơn là mệnh đề lập luận.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 callout sections[6] hoặc làm giàu paragraph bằng các đoạn mở bằng cụm in đậm (Vùng cố định / Ô trống / Đếm cột).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vùng chọn của bảng tổng hợp là dòng 2 tới 4.801",
+      "loai": "ky-thuat",
+      "vi_sao": "Vùng nguồn của pivot luôn gồm dòng tiêu đề (A1:…); nói 'dòng 2 tới 4.801' là hình dạng vùng không xảy ra trong thực tế. Phép tính 5.001 − 4.801 = 200 đúng (đã tính lại).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'vùng nguồn là A1:D4801'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "180 đơn, vì đó là số bị thiếu đã báo trong tổng bảng lúc đầu",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu: dựa vào con số của tình huống khác chứ không phải một sai lầm tính toán người học thật sự mắc (luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: '4.801 đơn đã vào, thiếu 199 (= 5.000 − 4.801, quên dòng tiêu đề nằm trong vùng)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 5.001 − 4.801 = 200; dòng 2..4.801 là 4.800 dòng. Khớp lời giải."
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Chạy pandas: pivot_table bỏ khoá None khỏi cả tổng All (đúng với khẳng định); groupby(dropna=False) giữ. Excel/Sheets không chạy được ở máy này; theo hiểu biết chuẩn Excel hiện mục '(blank)'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Pivot chỉ đếm những dòng nằm trong vùng chọn và có giá trị ở cột dùng để gom — Excel PivotTable và Google Sheets có giữ dòng trống ở trường hàng thành mục (blank) và tính vào tổng chung không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "gop-12-bang-thang-thanh-mot-bang-de-tong-hop",
+      "noi_dung": "Bài kia (quiz dòng Tổng cộng) nói phần mềm 'không đổi dấu hay lặng lẽ bỏ dòng' — dòng tổng không có nhóm hàng vẫn bị cộng; bài này nói dòng trống ở cột gom 'biến mất khỏi bảng mà không báo gì'."
+    },
+    {
+      "slug": "bang-tong-hop-pivot-tra-loi-cau-doanh-thu-theo-thang-theo-nhom",
+      "noi_dung": "Bài kia nói 'chỉ cần dán thêm dòng mới và bấm làm mới'; bài này nói vùng dữ liệu đôi khi vẫn dừng ở dòng cũ khi dán thêm."
+    }
+  ],
+  "diem_manh": "Biến con số chênh 180 thành manh mối điều tra, có aiLab soát câu bịa và quiz tính số dòng ngoài vùng chọn.",
+  "giong_van": "Giọng gần gũi, câu ngắn rõ; bài quá mỏng (một heading, một đoạn văn) nên đọc như checklist."
+}

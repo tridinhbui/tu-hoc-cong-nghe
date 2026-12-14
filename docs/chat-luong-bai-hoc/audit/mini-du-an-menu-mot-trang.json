@@ -1,0 +1,96 @@
+{
+ "slug": "mini-du-an-menu-mot-trang",
+ "id": 2084,
+ "unit": "L090-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 3,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 67.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[1].options[0]",
+   "quote": "Liệt kê đầy đủ mọi chất gây dị ứng của từng món cho khách yên tâm",
+   "loai": "quiz",
+   "vi_sao": "Liệt kê các chất gây dị ứng có trong món (đã được bếp xác nhận) là cách làm đúng và ở nhiều nơi là bắt buộc; bài trước (2083) dạy chính việc đó ('Bổ sung tên nguyên liệu', 'Contains fish sauce') và list của bài này cũng cho 'những gì bếp xác nhận'. Lời giải chỉ bác bằng 'đòi hỏi kiểm từng nguyên liệu phụ và dễ sót' — người hiểu bài bảo vệ được phương án này. Điểm sai thật (một danh sách 'đầy đủ' ngầm cam kết món không chứa thứ chưa liệt kê) không được nói ra.",
+   "nguon": null,
+   "de_xuat": "Hoặc đổi nhiễu thành 'Ghi «không chứa đậu phộng, không gluten» cho từng món để khách yên tâm' (cam kết vắng mặt — sai lầm thật), hoặc sửa lời giải nói rõ vì sao danh sách 'đầy đủ' thành lời cam kết ngầm và vẫn khuyến khích nêu chất bếp đã xác nhận.",
+   "muc_do": "High",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].explanation",
+   "quote": "AI không đọc bản in",
+   "loai": "ky-thuat",
+   "vi_sao": "Các công cụ AI phổ biến đọc được ảnh chụp bản in; khẳng định tuyệt đối này sai. Phương án vẫn sai vì không phải mục đích chính của in thử, nhưng lý do đưa ra thì không đúng.",
+   "nguon": null,
+   "de_xuat": "Viết: 'AI có thể đọc ảnh chụp bản in, nhưng không thấy được chữ nhỏ hay dòng khuất như mắt người cầm tờ giấy'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].left.text",
+   "quote": "Có bảng dữ kiện từ bếp, AI viết theo bảng, bạn soát từng dòng, bếp duyệt bản in thử.",
+   "loai": "bien-tap",
+   "vi_sao": "list (sections[6]) → comparison (sections[7]) → callout đứng liền nhau không có đoạn nối; comparison chỉ nhắc lại flow ở sections[4]. Thân bài có một paragraph duy nhất, còn lại là khối liệt kê.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph giữa list và comparison giải thích vì sao bảng dữ kiện làm việc soát nhanh (mỗi chữ trong mô tả phải tìm được trong bảng), bỏ comparison nếu nó chỉ lặp flow.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "summary.keyIdea",
+   "quote": "Menu một trang là dữ kiện thật của bếp, AI viết gọn, bạn soát, bếp chốt.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một chuỗi 'dữ kiện thật → AI viết → soát → bếp chốt' lặp gần nguyên văn ở summary.keyIdea, closing.lines[0], diagram, keyTakeaways[0], explanation câu mở đầu và comparison.",
+   "nguon": null,
+   "de_xuat": "Cho closing và keyIdea mỗi chỗ một góc khác, ví dụ closing nói giá trị của bảng dữ kiện được lưu lại cho lần đổi mùa.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[1]",
+   "quote": "Để chứng minh với chủ quán là bạn đã xong",
+   "loai": "quiz",
+   "vi_sao": "Một số phương án nhiễu là lựa chọn không ai bảo vệ ('chứng minh với chủ quán', 'mực in', 'Ghi «tất cả món đều an toàn»', 'AI, vì nó đã đọc nhiều menu hơn'), nên quiz đo trí nhớ thứ tự quy trình hơn là phán đoán.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Để kiểm phông chữ và màu in có giống màn hình không'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].question",
+   "quote": "Vì sao mini-dự án này chọn 10 món chứ không phải toàn bộ menu?",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi nhắc lại một lựa chọn thiết kế của chính bài (con số 10) chứ không kiểm kỹ năng chuyển giao được; đáp án đúng nằm nguyên văn ở sections[3].",
+   "nguon": null,
+   "de_xuat": "Đổi thành tình huống: 'Quán có 35 món, chỉ còn một buổi tối. Làm gì?'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "Liệt kê đầy đủ mọi chất gây dị ứng của từng món cho khách yên tâm — tại Việt Nam năm 2026 có quy định bắt buộc quán ăn công bố chất gây dị ứng trên thực đơn không? (EU/UK bắt buộc với 14 nhóm chất)"
+ ],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "doi-ten-mon-dich-sang-tieng-anh",
+   "noi_dung": "Bài 2083 dạy bổ sung tên chất gây dị ứng (đậu phộng, 'Contains fish sauce') vào chú thích; quiz[1] bài này coi 'Liệt kê đầy đủ mọi chất gây dị ứng' là sai."
+  }
+ ],
+ "diem_manh": "Scenario ba ngày trước hạn in có nhánh 'thay «thả vườn» bằng «tuyển chọn»' bắt đúng sai lầm thật: đổi chữ mà vẫn giữ lời hứa không ai chứng minh.",
+ "giong_van": "Giọng gần gũi, câu ngắn, tình huống quán ăn cụ thể; thân bài chủ yếu là khối liệt kê với một đoạn giải thích, và chuỗi quy trình lặp ở nhiều trường."
+}

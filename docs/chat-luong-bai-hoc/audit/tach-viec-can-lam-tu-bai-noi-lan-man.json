@@ -1,0 +1,122 @@
+{
+  "slug": "tach-viec-can-lam-tu-bai-noi-lan-man",
+  "id": 2346,
+  "unit": "L116-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Cột câu gốc giúp bạn thấy ngay việc nào do AI thêm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình có thể bịa hoặc diễn đạt lại chính câu gốc, nên một dòng có cột câu gốc trông khớp vẫn có thể là việc AI thêm. Bài không dặn tìm nguyên văn câu gốc trong bản chép; flow sections[4].steps[3] còn viết \"Dòng nào không có câu gốc rõ thì nghi là AI thêm\", ngụ ý dòng có câu gốc là đáng tin. Người học sẽ tin cột câu gốc thay vì dò nó. Bài ai-tom-tat-thay-nguoi-doc-dai dạy đúng bước còn thiếu: tìm câu đó trong bản gốc, không thấy thì coi là bịa.",
+      "nguon": null,
+      "de_xuat": "Ở sections[4].steps[3].detail và keyTakeaways[2]: dò câu gốc bằng tìm kiếm (Ctrl+F) trong bản chép; câu gốc không tìm thấy nguyên văn thì coi cả dòng là AI thêm. Sửa quiz[0] đáp án cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Đối chiếu từng dòng với bản gốc và ghi số việc AI thêm hoặc bỏ sót.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ dạy bắt việc AI thêm (dò từng dòng trả về), không dạy cách bắt việc AI bỏ sót - việc thật có trong bản chép mà không lên bảng, vốn là lỗi hay gặp với bản chép dài. Dò câu gốc của các dòng đã có không bao giờ tìm ra dòng bị thiếu. Chỉ application và practicePrompt chạm tới chuyện này.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph hoặc callout \"Sai lầm thường gặp\": hỏi lại AI theo từng đoạn/từng người nói, hoặc tìm các cụm như \"để em\", \"anh lo\", \"trước thứ\" trong bản chép để bắt việc bị sót.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Hai chỗ đó là chỗ AI hay điền cho trọn, nên ta bắt nó đưa sang mục hỏi lại.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài - vì sao AI tự điền hạn và người khi bản chép không nói - chỉ được nêu, không giải thích (mô hình sinh chữ cho khớp khuôn; khuôn có ô thì nó có xu hướng lấp ô). Thiếu bước này nên người học không suy ra được vì sao câu lệnh \"không có thì để trống\" giúp được và khi nào nó vẫn không đủ.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading giải thích: khuôn bốn cột tạo ô trống, mô hình được huấn luyện để trả lời trọn nên lấp ô bằng giá trị nghe hợp lý; cho phép rõ ràng giá trị \"chưa rõ\" làm giảm nhưng không loại bỏ hành vi này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Tách việc cần làm đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading (sections[2]), nên đọc riêng các heading không ra dàn ý. Khối feynman mang trực giác của bài (bà nội đi chợ) nằm ở sections[1] nhưng hiển thị trong mục gập \"Học sâu hơn\" cuối trang, nên phần lớn người học vào thẳng quy trình mà không có trực giác; khối scenario cũng bị gập.",
+      "nguon": null,
+      "de_xuat": "Đưa trực giác ra một paragraph đầu bài hiển thị được; thêm 2-3 heading dạng mệnh đề (vd. \"Một câu là việc khi có người nhận và thứ phải làm\", \"Câu gốc là thứ để dò, không phải để tin\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Xin bảng bốn cột: việc, người, hạn, câu gốc.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list sections[9] chép lại năm bước của flow sections[4] gần như nguyên ý, rồi đứng liền khối closing (hai khối liệt kê liền nhau không có đoạn nối - luật hình dạng 1). Khuôn bốn cột còn lặp ở paragraph, aiLab, comparison, summary.formula, keyTakeaways[0] và closing.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói điều flow chưa nói (vd. khi nào mục hỏi lại quá dài thì nghĩa là gì).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Để AI có thêm chữ mà viết cho tốt hơn",
+      "loai": "quiz",
+      "vi_sao": "Hai phương án nhiễu \"Để AI có thêm chữ mà viết cho tốt hơn\" và \"Để bảng trông đầy đủ hơn khi gửi sếp xem\" không phải sai lầm người học thật sự mắc, bị loại ngay; đáp án đúng (59 ký tự) lại dài nhất rõ rệt so với 33-40 ký tự, ngoài dải ±20% của luật 6.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật, dài ngang đáp án, vd. \"Để AI tự kiểm tra lại và sửa những việc nó trích sai trước khi trả\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Dò lại ai nói câu đó, nếu không rõ thì hỏi trực tiếp",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài nhất duy nhất (52 ký tự so với 39, 38, 26); \"Ghi cả hai người tên Hương\" chỉ 26 ký tự. openingOptions cũng vậy: đáp án 73 ký tự so với 48-55. Mẹo chọn phương án dài nhất trúng cả hai.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu bằng chính sai lầm (vd. \"Ghi cả hai người tên Hương để ai cũng thấy và tự nhận phần mình\"), không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Chỉ những câu có người nhận và thứ phải làm mới là việc, ý kiến thì không",
+      "loai": "quiz",
+      "vi_sao": "Đáp án nói câu chưa có người nhận không phải việc, nhưng aiLab trong bài đưa chính loại câu đó (\"Đặt lịch giao hàng: chưa rõ ai lo, chưa rõ hạn\") vào mục cần hỏi lại như một việc tiềm năng. Hai chỗ dạy hơi lệch nhau về việc câu thiếu người nhận thì làm gì.",
+      "nguon": null,
+      "de_xuat": "Thêm vào đáp án hoặc lời giải: câu có thứ phải làm mà chưa ai nhận thì chưa là việc, nhưng đáng đưa sang mục hỏi lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[0][2]",
+      "quote": "Ý kiến, chuyện bàn chơi, lời than",
+      "loai": "bien-tap",
+      "vi_sao": "\"Chuyện bàn chơi\" (lặp ở openingQuestion explanation, quiz[4], practicePrompt) không tự nhiên trong văn công sở; \"chuyện ngoài lề\" quen hơn. Cùng khối có \"Đọc list cho cả nhà nghe\" trộn từ Anh không cần thiết; realWorldExample lặp \"Tình huống minh hoạ\" ở cả company và đầu description.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"chuyện ngoài lề\", \"danh sách\"; bỏ nhãn lặp ở đầu description.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài cho một khuôn cụ thể (việc, người, hạn, câu gốc, mục hỏi lại) và aiLab cho thấy rõ ba kiểu đầu ra khác nhau theo từng phần của yêu cầu.",
+  "giong_van": "Câu ngắn, dễ đọc, ví dụ đời thường; vài chữ như \"bàn chơi\", \"list\" chưa tự nhiên, và chỉ một heading nên đọc như quy trình hơn là lập luận."
+}

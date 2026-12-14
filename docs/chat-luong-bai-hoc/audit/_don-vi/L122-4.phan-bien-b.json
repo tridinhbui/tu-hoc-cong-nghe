@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-phieu-thu-mot-trang-cho-moi-cong-cu-moi",
+    "where": "quiz[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc nói thân bài không dạy cân thời gian với lỗi, nhưng chính thân bài đặt 'Số ý sai hoặc bịa trên tổng số ý' thành một trong sáu trường của phiếu, ngang hàng với số phút. Bước 4 của khối flow dặn rõ khi quyết định thì 'Nhìn thời gian, số ý sai và điều khó chịu lặp lại', tức là so cả hai đại lượng. keyTakeaways (người học cũng thấy) nói thẳng 'Nhanh hơn mà sai nhiều thì chưa chắc đã có lợi'. Bài 6 cùng chặng (bài 10 dẫn chiếu tới 'bài 6 đến bài 9') có kịch bản mà lựa chọn 'Thấy nhanh hơn là đủ, quyết định dùng luôn' dẫn tới kết cục xấu. Câu hỏi chỉ hỏi công cụ nào 'nên xem trước', và chênh lệch rất lớn (sai 5/10, tức một nửa, so với 2/10, đổi lấy 3 phút), nên không cần một công thức cân đo chính thức. Đây là câu vận dụng hợp lệ chứ không phải câu chấm điểm một nội dung chưa được dạy. Cùng lắm chỉ có thể góp ý nhẹ là nên thêm một câu nêu rõ 'tiết kiệm ròng = phút tiết kiệm trừ phút sửa' vào thân bài (bài 16 mới định nghĩa khái niệm này), nhưng chuyện đó không đến mức High.",
+    "bang_chung": "sections[3] paragraph: 'Số ý sai hoặc bịa trên tổng số ý' là một trong sáu trường; sections[5] flow bước 4: 'Nhìn thời gian, số ý sai và điều khó chịu lặp lại.'; keyTakeaways[4]: 'Nhanh hơn mà sai nhiều thì chưa chắc đã có lợi.'; lib/lessons-data/thu-mot-cong-cu-trong-ba-muoi-phut-bang-mot-viec-that.json scenario: lựa chọn 'Thấy nhanh hơn là đủ' -> bad_fast. Phép tính: A tiết kiệm 30-12=18 phút, sai 2/10; B tiết kiệm 30-9=21 phút, sai 5/10; B chỉ nhanh hơn 3 phút nhưng có thêm 3 ý sai."
+  }
+]

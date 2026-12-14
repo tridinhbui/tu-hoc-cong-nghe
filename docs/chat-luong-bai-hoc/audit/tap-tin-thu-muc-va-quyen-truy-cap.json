@@ -1,0 +1,137 @@
+{
+  "slug": "tap-tin-thu-muc-va-quyen-truy-cap",
+  "id": 311,
+  "unit": "L028-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Con số ba chữ số quen thuộc chính là ba nhóm ấy viết dưới dạng nhị phân",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai: 644/755 là số bát phân (cơ số 8), mỗi chữ số mã hoá 3 bit rwx. Dạng nhị phân của 644 là 110100100. Đây là nội dung chính của bài (subtitle 'một con số ba chữ số nói hết') và mâu thuẫn với bài nguoi-dung-va-quyen-truy-cap-tep gọi đúng là 'số bát phân'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'viết dưới dạng bát phân - mỗi chữ số gói ba bit đọc, ghi, thực thi'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[1].def",
+      "quote": "Với thư mục: tạo, đổi tên và xoá tệp bên trong - kể cả tệp bạn không sở hữu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu điều kiện: cần cả quyền x trên thư mục, và sticky bit (như /tmp, 1777) chặn xoá/đổi tên tệp của người khác. Callout sections[4] lặp lại khẳng định không kèm ngoại lệ, đúng chỗ người học sẽ gặp /tmp.",
+      "nguon": null,
+      "de_xuat": "Thêm 'cần cả x; thư mục có sticky bit như /tmp thì chỉ chủ tệp mới xoá được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "đổi chủ sở hữu tệp sang đúng người dùng đang chạy dịch vụ, rồi giữ nguyên quyền hẹp",
+      "loai": "ky-thuat",
+      "vi_sao": "Cho dịch vụ sở hữu tệp cấu hình của chính nó cũng cho nó quyền ghi (bit w của chủ trong 644/600), nên dịch vụ bị chiếm có thể sửa cấu hình của mình. Cách hẹp hơn thường dùng là giữ chủ root và cấp nhóm của dịch vụ quyền đọc (640). Đi ngược nguyên tắc 'hẹp nhất' mà chính bài dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'chown root:<nhóm dịch vụ> rồi chmod 640' hoặc nói rõ đánh đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].code",
+      "quote": "$ df -h /                         # còn bao nhiêu chỗ",
+      "loai": "ma",
+      "vi_sao": "Hai dòng df/du về dung lượng đĩa không liên quan gì tới quyền, dưới caption 'Tìm tệp rủi ro trên máy chủ'; hai lệnh find - phần đúng chủ đề - lại không có đầu ra.",
+      "nguon": null,
+      "de_xuat": "Bỏ df/du, thêm đầu ra mẫu cho find và một dòng 'ls -l' đọc chín ký tự rw-r--r--.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "rồi dùng chmod với dạng số để chỉ chủ sở hữu còn quyền trên khoá và trên thư mục ~/.ssh",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có một lệnh chmod hay chown nào (chỉ có 'chmod' trong task của sim); người học được yêu cầu dùng chmod dạng số mà chưa thấy cú pháp, và realWorldExample bảo 'đổi chủ sở hữu' mà không nêu chown.",
+      "nguon": null,
+      "de_xuat": "Thêm vào khối code (sections[5], không phải khối mới) hai dòng 'chmod 600 ~/.ssh/id_ed25519' và 'chown app:app tệp' kèm chú thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Con số 644 mô tả điều gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã bash và bài tập đọc bit quyền nhưng không câu quiz nào đọc mã hay dự đoán (vd. đọc 'drw-r--r--' rồi hỏi vì sao không cd được).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đọc dòng ls -l hoặc đọc lệnh find -perm /044.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hệ điều hành kiểm theo thứ tự và chỉ áp đúng một bộ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Không nói giới hạn: root bỏ qua kiểm quyền đọc/ghi, và ACL có thể thêm quyền theo từng người - đúng thứ phương án nhiễu cuối của câu mở đầu nói tới.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu 'trừ root, và trừ khi có ACL - mô hình cổ điển là thế này'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba cách kia đều làm lỗi biến mất và đều nới quyền rộng hơn mức cần.",
+      "loai": "quiz",
+      "vi_sao": "Chuyển tệp sang thư mục gốc không nhất thiết làm lỗi biến mất hay nới quyền; lời giải còn gọi 'Cách đầu' theo vị trí (practicePrompt không bị đảo nên chỉ là Low).",
+      "nguon": null,
+      "de_xuat": "Nói riêng vì sao từng phương án sai, gọi đáp án bằng nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Không in gì (chỉ xét tầng đầu, so chuỗi 777) - trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node, in đúng 4 dòng expectedOutput."
+    },
+    {
+      "where": "sections[5] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "find -perm -o+w và -perm /044 là cú pháp GNU find hợp lệ; không có đầu ra để đối chiếu."
+    },
+    {
+      "where": "sections[8] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission chmod-key có; kiểm khoá 600 và ~/.ssh 700, khớp task."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nguoi-dung-va-quyen-truy-cap-tep",
+      "noi_dung": "Bài kia gọi con số quyền là 'số bát phân' (bài tập 'Đổi qua lại giữa rwx và số bát phân'); bài này nói 'viết dưới dạng nhị phân'."
+    }
+  ],
+  "diem_manh": "Phân biệt r/x trên thư mục và luật xoá tệp cần quyền ghi trên thư mục được giải thích có lý do, kèm flow từng bước với ví dụ 640 cụ thể.",
+  "giong_van": "Câu gọn, tự nhiên, nhưng toàn bài chỉ một heading nên nội dung chạy liền khối, và vài khẳng định thiếu điều kiện biên."
+}

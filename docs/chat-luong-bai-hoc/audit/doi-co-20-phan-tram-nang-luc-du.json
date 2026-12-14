@@ -1,0 +1,127 @@
+{
+  "slug": "doi-co-20-phan-tram-nang-luc-du",
+  "id": 1023,
+  "unit": "L040-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Quyết định đang chạy theo sự kiện gần nhất, nên dễ làm quá tay vào đúng chỗ vừa hỏng",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm bị hỏi (thiên lệch theo sự kiện gần nhất, gia cố quá tay chỗ vừa hỏng) không có ở thân bài; callout sections[7] chỉ nói gia cố sau sự cố thì đắt hơn. Câu hỏi còn giả định gia cố ngay sau sự cố lớn là có vấn đề, trong khi làm các việc khắc phục sau postmortem là thực hành chuẩn; người học bám thân bài dễ chọn nhiễu 'luôn tốn kém hơn' vì nó lặp lại câu của callout.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một đoạn về rủi ro gia cố theo sự cố gần nhất, và sửa câu hỏi thành 'rủi ro lớn nhất khi chọn việc gia cố ngay sau một sự cố lớn là gì' thay vì 'có vấn đề gì'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Tỷ lệ nợ hai quý nằm trong vùng lành",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài ty-le-no-ky-thuat (id 1014, cùng track) định nghĩa 'Dưới 2 quý là lành; 2-4 quý cần kế hoạch', nên đúng 2 quý thuộc vùng cần kế hoạch chứ không phải vùng lành. Đáp án khoá vẫn đúng nhưng lời giải mâu thuẫn ngưỡng của bài trước.",
+      "nguon": null,
+      "de_xuat": "Đổi đề thành 'nợ kỹ thuật ở mức 1,5 quý', hoặc sửa lời giải thành 'hai quý mới ở ngưỡng cần kế hoạch, chưa phải tín hiệu mạnh nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Tín hiệu đúng để bắt đầu không phải một sự cố, mà là ngân sách lỗi bị tiêu sạch vài kỳ liên tiếp.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dựa vào hai đại lượng không định nghĩa: 'ngân sách lỗi' (không kèm error budget, không nói là phần lỗi cho phép theo SLO) và 'tỷ lệ nợ trên năng lực dọn' tính bằng quý (sections[4]). Cả quiz[1], quiz[2] và practicePrompt đều cần chúng để trả lời.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu định nghĩa ngắn cho mỗi đại lượng, giữ thuật ngữ gốc error budget, và nối nội dung với bài tỷ lệ nợ trước đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Trước hết là nợ có hạn chót bên ngoài, rồi tới đích có lợi ích biên cao nhất",
+      "loai": "quiz",
+      "vi_sao": "Thứ tự 'nợ có hạn chót bên ngoài đi trước mọi so sánh' chỉ có ở keyTakeaways; thân bài chỉ nhắc hạn chót bên ngoài như một trong hai điều kiện ở conceptTable. Câu hỏi còn gọi đây là thứ tự 'phổ biến' mà bài không có căn cứ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[6] nói vì sao việc có hạn chót bên ngoài bị trừ ra trước, và bỏ chữ 'phổ biến' khỏi câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Phần năng lực dư không tự tạo ra giá trị - nó chỉ tạo ra khi được phân bổ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: theo lý thuyết hàng đợi, một đội chạy gần 100% công suất thì thời gian chờ của việc gấp tăng phi tuyến; phần dư chưa gán chính là thứ hấp thụ việc gấp và giữ thời gian phản hồi. realWorldExample coi việc phần dư đi vào hỗ trợ khách hàng là thất thoát, trong khi đó có thể là giá trị thật. Bài không nói giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu phân biệt phần đệm cho việc gấp (cần giữ, nên ước lượng riêng) với phần dư dành cho đầu tư (cần gán việc).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Phần năng lực dư chỉ tạo giá trị khi được gán cho một đích cụ thể trong kế hoạch.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn với summary.keyIdea; cùng ý 'chưa gán thì tan vào việc gấp' lặp ở lead, sections[3].items[0], feynman.oneLiner, keyTakeaways[0], realWorldExample và summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới, ví dụ hệ quả của lợi ích biên giảm dần mà bài tập cho thấy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Ba đích và lúc nào nên chọn",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[3]) và conceptTable (sections[4]) đứng liền nhau không có paragraph nối, vi phạm luật hình dạng 1; list còn nói trước các kết luận mà paragraph sections[6] mới chứng minh.",
+      "nguon": null,
+      "de_xuat": "Chuyển list xuống sau phần lập luận hoặc thay bằng một paragraph nối dẫn sang bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Dư nhiều thì không cần lên kế hoạch nữa",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa (luật 4), cùng với 'Có nên giấu phần dư khỏi các bộ phận khác không'; hai phương án bị loại ngay, câu mở đầu thành câu hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Chia đều phần dư cho ba đích để không ai phản đối'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong đợi: vòng tròn ra 4/4/2 người-ngày."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput 2/6/2; kiểm tay thứ tự tham lam 9 → 5,4 → 5 → 4 → 3,24."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ty-le-no-ky-thuat",
+      "noi_dung": "Bài kia: 'Dưới 2 quý là lành; 2-4 quý cần kế hoạch'. Bài này: 'Tỷ lệ nợ hai quý nằm trong vùng lành'."
+    }
+  ],
+  "diem_manh": "Bài tập lợi ích biên giảm dần cho thấy bằng mã vì sao chia theo lợi ích biên khác chia đều và khác dồn hết vào một đích.",
+  "giong_van": "Câu văn tự nhiên, ví von khoản tiền để dành dễ hiểu; tiêu đề viết hoa từng chữ không theo lối tiếng Việt và một ý được nhắc lại ở gần như mọi trường."
+}

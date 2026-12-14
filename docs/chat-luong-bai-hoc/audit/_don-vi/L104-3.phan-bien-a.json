@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "freelancer-tin-nhac-thanh-toan-khong-lam-mat-long",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Câu 'số tiền chỉ tăng khi hợp đồng có ghi phí trễ hạn' và heading sections[2] là khẳng định tuyệt đối, trái với BLDS 2015 Điều 357 (bên chậm trả tiền phải trả lãi trên số tiền chậm trả tương ứng thời gian chậm trả; không thoả thuận thì theo khoản 2 Điều 468, tức 50% mức trần 20%/năm = 10%/năm) và Luật Thương mại 2005 Điều 306 (quyền đòi tiền lãi chậm thanh toán, trừ khi có thoả thuận khác). Tuy vậy, phần 'phí trễ hạn' theo nghĩa phạt vi phạm thì bài đúng: phạt vi phạm chỉ áp dụng khi có thoả thuận (BLDS Điều 418, LTM Điều 300) - kịch bản sections[7] 'bad_harsh' dùng đúng nghĩa này. Callout sections[6] cũng tách riêng 'nêu lãi suất' ra và bảo hỏi kế toán/luật sư, nên bài không hoàn toàn bỏ qua; nhưng thân bài và chart caption ('Đường 1 là số nợ khi hợp đồng không ghi phí') vẫn dạy rằng số nợ cố định, khiến người học có thể tin mình không có quyền gì với khoản trễ. Mức thiệt thực tế nhỏ (lãi luật định ~31 nghìn đồng trên 8 triệu/14 ngày), nên Medium chứ không High. Sửa: nói rõ hoá đơn không đổi, phí phạt cần hợp đồng ghi, còn lãi chậm trả luật định là chuyện hỏi luật sư.",
+    "bang_chung": "Tính lãi chậm trả luật định không thoả thuận (10%/năm): 8.000.000 × 10% × 14/365 = 30.685 đ; 12.000.000 × 10% × 14/365 = 46.027 đ. Căn cứ: BLDS 2015 Điều 357, Điều 468 khoản 2; LTM 2005 Điều 306; phạt vi phạm cần thoả thuận: BLDS Điều 418, LTM Điều 300-301. Không trích được URL vì đã hết lượt tìm kiếm web trong lượt này; chỉ dựa trên văn bản luật đã biết, không bịa URL."
+  },
+  {
+    "slug": "freelancer-tin-nhac-thanh-toan-khong-lam-mat-long",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng một phần. Đáp án được key (options[2] '8 triệu đồng và trễ 14 ngày') vẫn là phương án tốt nhất: số trên hoá đơn là 8 triệu, ngày trễ 24 − 10 = 14. Nhiễu options[1] vẫn sai vì nó khẳng định cộng 'phí trễ hạn' - phạt vi phạm cần hợp đồng ghi (BLDS Điều 418, LTM Điều 300), nên câu 'Cộng phí tự động là giả định chưa có căn cứ' đúng với 'phí'. Phần sai chỉ là vế 'số nợ vẫn là 8 triệu', kế thừa khẳng định tuyệt đối từ sections[3]: theo BLDS Điều 357 nghĩa vụ trả lãi chậm trả phát sinh không cần hợp đồng ghi. Không sai key, không chấm sai người học hiểu bài; chỉ cần sửa câu lời giải (ví dụ: 'số trên hoá đơn vẫn là 8 triệu; phí phạt chỉ tính khi hợp đồng có ghi'). Lời buộc rằng nhiễu 'đúng một phần' và lời giải 'sai về luật' là thổi phồng, nên Low thay vì High.",
+    "bang_chung": "24 − 10 = 14 ngày (khớp options[2]). Lãi luật định trên 8 triệu/14 ngày ở 10%/năm = 30.685 đ, khoản lãi, không phải 'phí trễ hạn'. Căn cứ: BLDS 2015 Điều 357, 418, 468; LTM 2005 Điều 300, 306. Không có URL vì đã hết lượt tìm kiếm web."
+  }
+]

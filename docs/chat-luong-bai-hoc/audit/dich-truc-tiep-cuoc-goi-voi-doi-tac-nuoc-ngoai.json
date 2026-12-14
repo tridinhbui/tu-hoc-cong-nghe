@@ -1,0 +1,116 @@
+{
+  "slug": "dich-truc-tiep-cuoc-goi-voi-doi-tac-nuoc-ngoai",
+  "id": 2350,
+  "unit": "L117-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Dịch câu của bạn sang ngôn ngữ của người kia bằng công cụ và xem nghĩa có còn giữ nguyên không.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đây là kỹ thuật trung tâm của bài nhưng bị mô tả thiếu vế quay về: dịch một chiều sang ngôn ngữ người kia thì người không đọc được ngôn ngữ đó không thể 'xem nghĩa có còn giữ nguyên không'. Dịch ngược đúng nghĩa là dịch sang ngôn ngữ đích rồi dịch kết quả đó trở lại tiếng Việt (phiên mới, không cho thấy bản gốc) và so với câu ban đầu - như bài ban-dich-nghe-tron-nhung-sai-nghia-mot-tu dạy. Người học làm theo bước này sẽ tưởng đã kiểm mà thực ra chưa kiểm gì.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Dịch câu của bạn sang ngôn ngữ người kia, rồi mở phiên mới dịch kết quả đó trở lại tiếng Việt và so với câu bạn định nói ở số, ngày, chữ không.' Sửa tương ứng ở quiz[1].explanation và keyTakeaways[2].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Dịch ngược là lấy câu bạn định nói hoặc câu bạn hiểu, dịch sang ngôn ngữ của người kia và xem nghĩa có lệch không.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải định nghĩa dịch ngược thành dịch xuôi một chiều, lệch với chính phương án được khoá ('Dịch câu đã hiểu ngược về ngôn ngữ gốc...') và với định nghĩa ở bài khác; người học đọc lời giải sau khi trả lời sẽ nhận một định nghĩa sai của đúng khái niệm vừa được hỏi.",
+      "nguon": null,
+      "de_xuat": "Định nghĩa lại theo vòng đi-về: dịch sang ngôn ngữ kia, dịch lại về tiếng Việt, so hai bản tiếng Việt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_fast.text",
+      "quote": "Thực ra đối tác nói 800 thùng nhưng phụ đề trễ và hiện số cũ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế lỗi nêu ra không đứng được: phụ đề trễ thì hiện chậm, không 'hiện số cũ' thay cho số mới; đồng thời quiz[0].explanation lại nói 'Phụ đề chậm vài giây là bình thường, không phải lý do kiểm'. Thêm nữa, ba khối đảo vai hai con số: realWorldExample (800 bị sửa thành 600), aiLab (thật là 600, bản dịch ghi 800), scenario (phụ đề 600, thật là 800) - người học khó giữ mạch.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'phụ đề nghe nhầm eight hundred thành six hundred' (lỗi nhận dạng giọng nói), và giữ một cặp số nhất quán giữa ba khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đó cũng là những thứ khó nhận ra khi nhìn phụ đề, nên cần một thói quen cố định thay vì trông chờ vào mắt nhìn.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nêu rằng số, ngày, phủ định hay sai nhưng không giải thích vì sao: nhận dạng giọng nói nhầm các số đọc gần nhau (fifteen/fifty), chữ phủ định ngắn và không nhấn dễ rơi, dịch trực tiếp phải dịch khi câu chưa nói xong rồi sửa lại. Thiếu cơ chế nên T2 chỉ ở mức nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích ba nguồn lỗi (nghe nhầm âm, mất từ ngắn, dịch trước khi câu kết thúc) với một ví dụ mỗi loại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Chỗ dịch hay lệch và cách kiểm",
+      "loai": "bien-tap",
+      "vi_sao": "Toàn bài chỉ có một heading dạng nhãn, nên đọc riêng heading không ra mạch lập luận; sau đó list (sections[5]) và comparison (sections[6]) đứng liền nhau không có đoạn nối - vi phạm luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Tách thành 2-3 heading mệnh đề (vd. 'Phụ đề trôi chảy không có nghĩa là đúng' → 'Câu quyết định phải được người nói xác nhận') và thêm paragraph nối giữa list và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Chọn công cụ dịch có giao diện đẹp nhất trong các công cụ có sẵn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (luật 3): giao diện đẹp hay gửi ảnh chụp màn hình (quiz[4].options[0]) không ai chọn như cách chuẩn bị; quiz[0].options[0] 'chậm hơn người nói ít nhất một phút rưỡi' cũng là con số không ai tin. Câu hỏi thành hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Đọc trước tài liệu công cụ về số ngôn ngữ hỗ trợ' hoặc 'Bật chế độ dịch chậm để công cụ chính xác hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Nghe đại ý bằng phụ đề, xác nhận chỗ quyết định bằng lời.",
+      "loai": "bien-tap",
+      "vi_sao": "closing nhắc lại gần nguyên summary.keyIdea ('Dịch trực tiếp giúp hiểu ý chung; câu quyết định phải được xác nhận bằng lời.') và feynman.oneLiner, không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm một góc mới, vd. về việc email tóm tắt là bằng chứng chung của hai bên.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[4]",
+      "quote": "Công cụ hỗ trợ những ngôn ngữ nào thì xem tài liệu chính thức của công cụ, đừng đoán.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý này lạc khỏi chuỗi bước trước-trong-sau cuộc gọi của danh sách.",
+      "nguon": null,
+      "de_xuat": "Chuyển lên phần chuẩn bị hoặc bỏ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ban-dich-nghe-tron-nhung-sai-nghia-mot-tu",
+      "noi_dung": "Bài kia định nghĩa dịch ngược là dịch về ngôn ngữ gốc trong phiên mới rồi so với bản gốc; bài này (sections[4].steps[2].detail, quiz[1].explanation) mô tả nó là dịch một chiều sang ngôn ngữ người kia rồi 'xem nghĩa'."
+    }
+  ],
+  "diem_manh": "Tình huống cuộc gọi thật với aiLab soát bản ghi và scenario phân biệt 'sớm nhất ngày 20' với cam kết ngày 20 dạy đúng sai lầm đắt tiền.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng chỉ một heading dạng nhãn và các trường tổng kết lặp cùng một câu 'nghe đại ý, xác nhận bằng lời'."
+}

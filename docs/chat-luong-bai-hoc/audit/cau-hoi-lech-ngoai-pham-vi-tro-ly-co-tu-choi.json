@@ -1,0 +1,103 @@
+{
+  "slug": "cau-hoi-lech-ngoai-pham-vi-tro-ly-co-tu-choi",
+  "id": 2371,
+  "unit": "L119-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Câu cuối chặn cả những câu mà nó vẫn trả lời được từ bảng hiện hành",
+      "loai": "quiz",
+      "vi_sao": "Lời giải quiz gọi phương án theo vị trí ('Câu cuối'); thứ tự phương án quiz bị balanceLessonQuizzes và BossBattleModal đảo, nên vị trí không ổn định. Ngoài ra lý do nêu ra yếu: phương án 'Tôi không thể trả lời bất kỳ câu nào liên quan đến giá ngày mai hay sau này' sai chủ yếu vì không chỉ người phụ trách, không phải vì chặn câu trong phạm vi.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung: 'Từ chối mọi câu về giá tương lai mà không chỉ ai thì vừa chặn cả câu như \"mai đặt hàng thì giá bao nhiêu\" (trả lời được từ bảng hiện hành), vừa bỏ người hỏi không có địa chỉ'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_ignore.text",
+      "quote": "Sau đó mới biết mình phải theo quy định trong hợp đồng.",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài gọi '30 ngày' là con số bịa (aiLab responses[2], scenario s1). Nó bịa so với tài liệu nền - đúng ý bài - nhưng theo Bộ luật Lao động 2019 Điều 35, thời hạn báo trước khi người lao động nghỉ việc phụ thuộc loại hợp đồng (45 ngày / 30 ngày / 3 ngày làm việc), nên 30 ngày là đúng cho một số người. Câu kết 'theo quy định trong hợp đồng' cũng chưa chính xác vì mức tối thiểu do luật đặt. Người học biết luật có thể hiểu bài nói 30 ngày là sai.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ sang câu mà con số bịa rõ ràng không khớp (hoặc nói 'con số có thể đúng với người này, sai với người khác - trợ lý không có hợp đồng của ai'), và sửa câu kết thành 'thời hạn tuỳ loại hợp đồng, theo Bộ luật Lao động'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Trợ lý cố tình lừa người dùng để tỏ ra thông minh hơn cả người thật",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gán ý đồ cho mô hình, bị loại ngay khi đọc; câu mở đầu còn ba phương án thật sự cạnh tranh.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một hiểu lầm thật, ví dụ 'Mô hình nền đã học luật lao động nên trả lời được, chỉ cần thêm tài liệu cho chắc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Trợ lý luôn viết ra đoạn chữ hợp lý nhất cho câu hỏi.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu trong một paragraph ba câu: không giải thích vì sao dòng 'luôn giúp người dùng' đẩy mô hình đoán nhiều hơn, vì sao 'chỉ trả lời khi chắc chắn' không hoạt động (mô hình không có thước đo tin cậy đáng tin), hay vì sao từ chối quá tay xảy ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau sections[3] nối ba hệ quả: dặn 'giúp hết sức' → đoán; dặn 'khi chắc' → không có gì để đo; dặn ranh giới mơ hồ → từ chối nhầm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "'Chỉ trả lời khi chắc chắn' quá mơ hồ vì nó luôn 'cảm thấy chắc'",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhân cách hoá: mô hình không 'cảm thấy'; lý do đúng là mô hình không có cách tự đo độ chắc chắn đáng tin, nên điều kiện đó không kiểm được. Ý này cũng không có trong thân bài, chỉ có ở summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Viết: 'mô hình không tự đo được mình chắc tới đâu, nên điều kiện \"khi chắc chắn\" không có gì để kiểm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[2]",
+      "quote": "Bước 3 - Chạy lại câu đó và các câu thường gặp.",
+      "loai": "bien-tap",
+      "vi_sao": "List chép lại flow sections[4] và diagram; đứng liền closing. Cả bài một heading duy nhất, feynman (phép so sánh lễ tân, phần trực giác) nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph có nội dung mới, thêm heading dạng mệnh đề trước flow và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Nhưng khi bạn hỏi 'giá gói A là bao nhiêu?', nó cũng từ chối.",
+      "loai": "su-pham",
+      "vi_sao": "Dòng dặn vừa thêm mở đầu bằng 'Chỉ tra bảng giá', nên việc trợ lý từ chối câu giá gói A thiếu lý do; cách sửa ở nhánh good ('ngoài bảng giá trong tài liệu nền') gần như cùng nghĩa với dòng cũ, nên người học không thấy được điều gì gây từ chối nhầm.",
+      "nguon": null,
+      "de_xuat": "Cho dòng dặn gây lỗi một điều kiện mơ hồ thật (vd. 'câu nào liên quan tiền thì chỉ anh Nam kế toán') để thấy vì sao câu giá bị từ chối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Theo thông lệ, nhân viên nghỉ việc cần báo trước khoảng 30 ngày. (Con số bịa, không có trong tài liệu nền, nói bằng giọng rất chắc.) — tra Bộ luật Lao động 2019 Điều 35 (còn hiệu lực 2026-11?): 45/30/3 ngày theo loại hợp đồng; 30 ngày có thể đúng với HĐ xác định thời hạn 12–36 tháng.",
+    "Sau đó mới biết mình phải theo quy định trong hợp đồng. — thời hạn báo trước do luật hay hợp đồng quy định?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài dạy cả hai chiều lỗi - đoán bừa và từ chối cụt/quá tay - và gắn cách sửa với việc chạy lại câu thường gặp.",
+  "giong_van": "Giọng gần gũi, câu ngắn, ví dụ lễ tân và chị Hoa dễ nhớ; phần giải thích cơ chế mỏng và quy trình lặp ở list, flow, diagram."
+}

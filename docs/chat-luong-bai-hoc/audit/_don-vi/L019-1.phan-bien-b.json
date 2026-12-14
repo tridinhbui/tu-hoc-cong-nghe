@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "vi-sao-can-cau-truc-du-lieu",
+    "where": "sections[12].starter",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã chạy lại: dời buoc++ ra ngoài và dùng vip.includes (vẫn quét tuyến tính 500 VIP cho mỗi đơn) in đúng expectedOutput. Biến đếm do chính mã người học tăng nên đầu ra không chứng minh được việc đổi sang Set, trái với quy tắc 'output phụ thuộc vào công việc'. Lỗi có thật nhưng ở mức Medium chứ không phải High: lời giải chuẩn và kết quả đều đúng, không ai bị chấm sai; chỉ là bài tập có thể qua mà không học được điều nó dạy, và includes là đúng cái ngộ nhận phổ biến.",
+    "bang_chung": "node chạy biến thể `return don.filter((d) => { buoc++; return vip.includes(d.khach); });` -> stdout 'Đơn VIP: 500\\nSố bước: 2000', khớp expectedOutput từng ký tự."
+  },
+  {
+    "slug": "mang-va-bo-nho-lien-khoi",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mọi mã trong bài đều là JavaScript, và trong JS mảng hai chiều là mảng chứa các mảng: mỗi hàng là một đối tượng riêng, mảng ngoài giữ tham chiếu tới từng hàng. Java cũng vậy theo JLS. Đáp án được khoá ('vẫn là một khối liền, các hàng nối tiếp nhau') chỉ đúng với mảng tĩnh kiểu C hoặc mảng NumPy theo thứ tự hàng, mà câu hỏi lại không nói rõ ngôn ngữ. Lời buộc vẫn hơi phóng đại: phương án 0 nói 'nằm rải rác' và 'nối với nhau', tức các hàng nối với nhau, trong khi thực ra mảng ngoài trỏ tới từng hàng chứ các hàng không nối với nhau, nên nó cũng không đúng hẳn. Kết luận phần giải thích (duyệt theo hàng nhanh hơn) vẫn đúng ở cả hai mô hình. Dù vậy, người hiểu cách JS hoặc Java cấp phát mảng có cơ sở chính đáng để chọn phương án 0 và bị chấm sai.",
+    "bang_chung": "https://docs.oracle.com/javase/specs/jls/se17/html/jls-10.html : \"The components of such an array may contain references to subarrays.\" ; MDN Array (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) tạo bàn cờ hai chiều bằng một mảng chứa các mảng hàng."
+  },
+  {
+    "slug": "mang-va-bo-nho-lien-khoi",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đã tìm 'hai chiều', 'ma trận', 'theo hàng', 'theo cột' trong toàn bộ sections: chúng chỉ xuất hiện ở sections[14] (closing). Ngoài ra ý này còn nằm ở keyTakeaways[4], summary.action và application. sections[0..13] không nói gì về cách bố trí mảng hai chiều hay thứ tự hàng/cột, nên lời buộc đúng về sự kiện. Nhưng mức High là phóng đại: closing được hiển thị trong thân bài trước quiz và nói rõ 'Duyệt ma trận theo hàng nhanh hơn theo cột... hệ quả trực tiếp của tính liền khối', nên người học suy ra được đáp án. Lỗi thật là ý này chỉ được khẳng định chứ không được giải thích (thứ tự hàng không được dạy), không phải hỏi một điều hoàn toàn chưa nhắc tới.",
+    "bang_chung": "Quét bằng python các từ khoá trong sections: chỉ trúng ở sections[14] type=closing, câu 'Duyệt ma trận theo hàng nhanh hơn theo cột dù số phép tính giống hệt - đó là bộ đệm'."
+  },
+  {
+    "slug": "danh-sach-lien-ket",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đã tìm 'hai đầu' và 'deque' trong sections: chỉ có ở sections[15] (closing), ngoài ra ở keyTakeaways[4]. sections[0..14] không nói gì về hàng đợi hai đầu, và chi tiết 'nhiều khối liền nhau nối lại' chỉ có trong explanation. Lời buộc đúng về sự kiện. Nhưng closing đã nêu đúng tính chất được hỏi ('giữ được lợi thế bộ đệm mà vẫn rẻ ở hai đầu'), nên cả quiz[4] lẫn practicePrompt đều trả lời được từ nội dung hiển thị trước quiz. Lỗi là cấu trúc này chỉ được nhắc tới chứ không được dạy, mức Low chứ không phải High.",
+    "bang_chung": "Quét sections: 'hai đầu' chỉ trúng ở sections[15] type=closing, câu 'Cần chèn ở hai đầu thì hàng đợi hai đầu là lựa chọn thực tế hơn'."
+  }
+]

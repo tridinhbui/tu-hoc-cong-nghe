@@ -1,0 +1,62 @@
+{
+  "unit": "L110-1",
+  "claims": [
+    {
+      "slug": "hoi-mot-tai-lieu-thay-vi-doc-het-30-trang",
+      "where": "sections[3].text (cũng ở sections[4].steps[0].detail)",
+      "quote": "Khi bạn tải tài liệu lên, công cụ chia nó thành nhiều đoạn nhỏ để tìm.",
+      "claim": "Mọi trợ lý đọc tài liệu đều chia tài liệu thành đoạn nhỏ rồi chọn đoạn liên quan (RAG), kể cả tài liệu ngắn.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects", "trich": "RAG automatically activates when your project approaches or exceeds the context window limits."},
+        {"url": "https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects", "trich": "When possible, projects will use in-context processing for optimal performance."},
+        {"url": "https://help.openai.com/en/articles/8555545-file-uploads-faq", "trich": "Text and document files are capped at 2 million tokens per file."}
+      ],
+      "de_xuat": "Viết thành điều kiện: 'Với tài liệu dài, nhiều công cụ chia nó thành đoạn nhỏ rồi chọn đoạn liên quan; tài liệu vừa sức thì có công cụ đọc cả bài.' Giữ bài học chính (câu trả lời buộc vào tài liệu, phải kiểm đoạn gốc) không đổi.",
+      "ghi_chu": "Ít nhất một trợ lý phổ biến (Claude Projects) nói rõ là nó đưa nguyên văn vào ngữ cảnh khi vừa và chỉ bật RAG khi gần chạm giới hạn. Trang FAQ của ChatGPT không mô tả cách xử lý bên trong. Vì vậy câu này là quy luật chung không đúng cho mọi công cụ, nhưng người học làm theo không bị hại gì. Tài liệu 30 trang thường vừa trong ngữ cảnh. Lượt này đã hết hạn mức WebSearch, nên nguồn chỉ lấy bằng cách mở trực tiếp các trang trợ giúp chính thức."
+    },
+    {
+      "slug": "hoi-mot-tai-lieu-thay-vi-doc-het-30-trang",
+      "where": "sections[4].steps[3].detail",
+      "quote": "Câu trả lời dựa trên các đoạn đã chọn, kèm số nhỏ chỉ về nguồn.",
+      "claim": "Câu trả lời của trợ lý đọc tài liệu luôn kèm trích dẫn đánh số, bấm vào được, trỏ về đoạn gốc.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.google.com/notebooklm/answer/16164461", "trich": "clear in-line citations for accuracy, transparency, and trust"},
+        {"url": "https://help.openai.com/en/articles/12628342-company-knowledge-in-chatgpt-business-enterprise-and-edu", "trich": "When an answer includes citations or source links"}
+      ],
+      "de_xuat": "Đổi thành 'thường kèm số nhỏ chỉ về nguồn (tuỳ công cụ)', và thêm một câu: nếu không có trích dẫn thì tự mở tài liệu tìm đoạn gốc trước khi dùng câu trả lời.",
+      "ghi_chu": "Có công cụ hiện trích dẫn ngay trong câu (Google NotebookLM/Gemini notebook). Trang trợ giúp Company Knowledge của OpenAI nói trích dẫn không phải lúc nào cũng có. Trang FAQ về tải tệp của ChatGPT không nhắc tới trích dẫn. Nên đây là tính năng của từng công cụ, không phải bước có sẵn của mọi trợ lý đọc tài liệu. Chưa xác minh được trích dẫn có bấm được và cuộn tới đúng đoạn gốc ở từng sản phẩm hay không."
+    },
+    {
+      "slug": "tro-ly-doc-tai-lieu-khac-chat-thuong-cho-nao",
+      "where": "sections[3].text (cũng ở explanation, sections[4].steps[1].detail)",
+      "quote": "Nhưng nó không biết quy định riêng của công ty bạn, và khi không biết, nó vẫn có thể viết một câu nghe hợp lý.",
+      "claim": "Chat thường không thể biết quy định riêng của công ty, và chỉ trợ lý đọc tài liệu mới dựa vào tài liệu công ty.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/12628342-company-knowledge-in-chatgpt-business-enterprise-and-edu", "trich": "helps ChatGPT answer organization-specific questions"},
+        {"url": "https://help.openai.com/en/articles/11487775-connectors-in-chatgpt", "trich": "In ChatGPT Business, many apps are enabled by default"}
+      ],
+      "de_xuat": "Nói rõ điều kiện: 'Chat thường chưa nối với tài liệu công ty thì không biết quy định riêng...'. Thêm một câu: bản doanh nghiệp có thể nối với Google Drive/SharePoint của công ty; khi đó nó hoạt động như trợ lý đọc tài liệu và vẫn phải kiểm trích dẫn. Câu hỏi quiz[1] vẫn đúng vì đề bài nói rõ 'nội quy công ty mình chưa từng đưa vào'.",
+      "ghi_chu": "ChatGPT Business/Enterprise/Edu có Company Knowledge và các connector (Google Drive, SharePoint, Teams, Box, Notion...), truy cập theo quyền sẵn có của người dùng. Vì vậy ranh giới 'chat thường' và 'trợ lý đọc tài liệu' trong bản doanh nghiệp đã mờ đi. Lời khuyên cốt lõi (tìm nguồn, kiểm điều khoản gốc) vẫn đúng."
+    },
+    {
+      "slug": "tro-ly-doc-tai-lieu-khac-chat-thuong-cho-nao",
+      "where": "sections[9].task (cùng sections[8].nodes.bad1.text, sections[8].nodes.s2.text, sections[9].segments[1].error)",
+      "quote": "Ngày phép không dùng hết sẽ hết hiệu lực vào ngày 31/12.",
+      "claim": "Ví dụ nội quy giả định 'ngày phép không dùng hết sẽ hết hiệu lực vào 31/12, không cho chuyển sang năm sau' không trái Bộ luật Lao động 2019.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://luatvietnam.vn/lao-dong/bo-luat-lao-dong-2019-179015-d1.html", "trich": "nghỉ gộp tối đa 03 năm một lần"},
+        {"url": "https://luatvietnam.vn/lao-dong/bo-luat-lao-dong-2019-179015-d1.html", "trich": "thanh toán tiền lương cho những ngày chưa nghỉ"}
+      ],
+      "de_xuat": "Không bắt buộc sửa. Nếu muốn chặt hơn, thêm một dòng trong phần giải thích: nội quy là nguồn để phân xử trong công ty nhưng không được trái luật. Ví dụ: khi thôi việc, ngày phép chưa nghỉ vẫn được trả lương (Điều 113 khoản 3, BLLĐ 2019).",
+      "ghi_chu": "Theo Điều 113 khoản 4, người sử dụng lao động quy định lịch nghỉ hằng năm. Nghỉ nhiều lần hoặc nghỉ gộp tối đa 3 năm là quyền người lao động thoả thuận với người sử dụng lao động, không phải quyền đương nhiên. Luật không cấm nội quy cho phép hết hạn cuối năm. Khoản 3 chỉ buộc trả lương cho ngày chưa nghỉ khi thôi việc hoặc mất việc. Vì vậy một nội quy 'không cho chuyển' không trái luật một cách hiển nhiên. Bài dùng nó làm ví dụ cho 'nguồn phân xử' là chấp nhận được. Văn bản lấy từ luatvietnam.vn (bản toàn văn), vì vbpl.vn và thuvienphapluat.vn không mở được. Không phải tư vấn pháp lý."
+    }
+  ]
+}

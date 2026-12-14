@@ -1,0 +1,133 @@
+{
+  "slug": "case-lap-trinh-quy-ve-may-y-tuong",
+  "id": 1033,
+  "unit": "L041-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vào chỗ nó khác với ngôn ngữ bạn đã biết",
+      "loai": "su-pham",
+      "vi_sao": "Ý 'học ngôn ngữ thứ hai nên tập trung vào chỗ nó khác' không được dạy trong thân bài: nó chỉ có ở keyTakeaways[2] và ở nút kết của scenario (khối thực hành thứ hai, nằm trong mục gập). Thân bài chỉ nói ngôn ngữ mới 'chọn cách diễn đạt khác cho bốn nhóm cũ'. Câu có chấm điểm hỏi một khái niệm người học chưa được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài giải thích vì sao chỗ khác mới sinh lỗi (giả định cũ sai), kèm một ví dụ cụ thể như sao chép hay tham chiếu ở hai ngôn ngữ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].right.text",
+      "quote": "ngôn ngữ mới rút xuống thành vài giờ tra cứu",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá đơn giản hoá không báo giới hạn: chuyển sang ngôn ngữ đổi mô hình tư duy (ownership của Rust, hàm thuần của Haskell, mô hình đồng thời khác) không phải vài giờ tra cứu. Bài còn tự mâu thuẫn về con số: 'vài giờ' ở đây, 'năm ngày' ở scenario, 'một tuần' ở closing.",
+      "nguon": null,
+      "de_xuat": "Nói rõ giới hạn: khi ngôn ngữ mới đổi cách trả lời một trong bốn câu hỏi (ví dụ ai sở hữu bộ nhớ) thì đó là học ý tưởng mới, không phải tra cú pháp; thống nhất con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba thứ kia phải học lại từ đầu ở mỗi ngôn ngữ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cú pháp if/for/while gần như giống hệt giữa các ngôn ngữ họ C (C, Java, JavaScript, C#), nên 'Cú pháp của các cấu trúc điều khiển cơ bản' phần lớn chuyển giao được giữa nhiều cặp ngôn ngữ. Nhiễu đúng một phần và lời giải khẳng định quá tay.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải: cú pháp chỉ chuyển giao trong cùng một họ ngôn ngữ, còn cách nghĩ thì chuyển giao sang mọi họ; hoặc thay nhiễu bằng một sai lầm rõ hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Vì các ngôn ngữ hiện đại có cú pháp ngày càng giống nhau hơn trước",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu hỏi 'Vì sao' không giới hạn, và hai nhiễu (cú pháp ngày càng giống nhau, quen đọc tài liệu kỹ thuật) đều là yếu tố góp phần có thật; explanation không nói vì sao chúng sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'lý do chính' và thêm vào explanation một câu bác từng nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Bốn nhóm ý tưởng nền lặp lại ở mọi ngôn ngữ là gì?",
+      "loai": "quiz",
+      "vi_sao": "Năm câu quiz đều hỏi lại khẳng định của bài (rẻ nhất, bốn nhóm là gì, chuyển giao được gì - quiz[0] và quiz[4] gần như là một câu hỏi lật mặt). Bài có bài tập Python về sao chép hay tham chiếu nhưng không có câu đọc mã/dự đoán đầu ra nào (chuẩn mục 5 luật 1).",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu đọc mã: đoạn append rồi in 'goc is moi' in ra gì, và nhóm ý tưởng nào giải thích kết quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một ngôn ngữ mới không phát minh ra nhóm thứ năm",
+      "loai": "su-pham",
+      "vi_sao": "Luận điểm trung tâm chỉ được khẳng định, không được giải thích hay minh hoạ: bài không có ví dụ nào cho thấy cùng một ý tưởng được hai ngôn ngữ diễn đạt khác nhau - đúng thứ chứng minh được luận điểm. T2 ở mức 'cơ chế chỉ nêu'.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code (hoặc comparison) đặt cùng một việc, ví dụ báo lỗi, ở Python (ngoại lệ) và Go (giá trị lỗi trả về), rồi paragraph chỉ ra đó là cùng câu hỏi 'lỗi truyền đi bằng cách nào'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn nhóm ý tưởng, lặp lại ở mọi ngôn ngữ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; comparison, exercise, feynman, scenario đứng liền dưới nó, nên không có chuỗi heading tạo mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison (ví dụ 'Cảm giác chạy không kịp đến từ việc học sai tầng') và trước exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Cú pháp là thứ bạn tra. Ý tưởng nền là thứ bạn mang theo.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn sections[6].oneLiner ('Cú pháp là thứ bạn tra; bốn ý tưởng nền là thứ bạn mang theo...') và lặp keyTakeaways[0], summary.keyIdea; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để nói điều mới, ví dụ dấu hiệu nhận biết mình đang học ở tầng cú pháp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "chín phần mười thứ họ cần đã nằm sẵn trong đầu",
+      "loai": "bien-tap",
+      "vi_sao": "Con số 'chín phần mười' và 'làm được việc trong tuần đầu' được trình bày như sự thật, không có nguồn, cũng không ghi là minh hoạ; ví dụ không gắn với ngôn ngữ hay tình huống cụ thể nào.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ là ước lượng minh hoạ, hoặc thay bằng một ví dụ cụ thể (chuyển từ Java sang Go: phần nào mang theo được, phần nào phải học lại).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: gốc bị sửa thành ba phần tử và 'Cùng một danh sách: True'."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập sao chép hay tham chiếu gắn đúng một ý tưởng nền với một lỗi thật, và bảng feynman ví dụ đời thường dễ nhớ.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, nhưng thân bài mỏng (một heading, một list) và khẳng định tuyệt đối như 'toàn bộ lý do' không kèm giới hạn."
+}

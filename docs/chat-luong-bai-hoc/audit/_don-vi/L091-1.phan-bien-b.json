@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "xep-lich-ca-cho-tuan-toi",
+    "where": "sections[5].parts[1].options[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nội dung lời buộc đúng nhưng trích sai điều luật. Mức 12 giờ nằm ở Điều 110 BLLĐ 2019 ('Nghỉ chuyển ca'), không phải Điều 109 khoản 2 (Điều 109 là nghỉ trong giờ làm việc, 30/45 phút). Phương án được đánh 'good' dạy người học ghi 'nghỉ ít nhất 11 tiếng giữa hai ca', thấp hơn mức luật định. Hạ xuống Medium vì bài gọi đây là 'luật quán', và callout sections[7] nói rõ nghỉ giữa ca là quy định pháp luật, dặn hỏi bộ phận nhân sự. Dù vậy, phương án mẫu được khen vẫn nên đổi thành 12 tiếng.",
+    "bang_chung": "Lấy từ hiểu biết sẵn có về Điều 110 BLLĐ 2019 (45/2019/QH14): 'được nghỉ ít nhất 12 giờ trước khi chuyển sang ca làm việc khác'. Không mở lại được văn bản: lượt WebSearch đã hết, thuvienphapluat.vn trả HTTP 403. Bài: sections[5].parts[1].options[1] good=true, '...nghỉ ít nhất 11 tiếng giữa hai ca'. Callout sections[7] dặn hỏi nhân sự."
+  },
+  {
+    "slug": "xep-lich-ca-cho-tuan-toi",
+    "where": "quiz[4].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án này ghi 5 × 7 = 33, trong khi 5 × 7 = 35. Nó còn tự mâu thuẫn: 33 < 35 thì không thể 'thừa 2 lượt', và 'thừa' với 'đã đủ' trong cùng một câu cũng không khớp nhau. Người học thật không mắc kiểu sai này, và chính explanation cũng thừa nhận 'Con số 33 không thể là 5 × 7'. Câu hỏi vẫn đánh đúng đáp án, nên đây là lỗi chất lượng phương án nhiễu (luật 3), không phải lỗi chấm sai. Vì thế Medium chứ không phải High. Phương án 'AI luôn xếp đủ' là một ngộ nhận mà bài nhắm tới (tin AI), không hẳn là nhiễu vô nghĩa. Nhưng cả câu vẫn dễ loại trừ.",
+    "bang_chung": "Phép tính: 7 × (2 + 3) = 35 ≠ 33. Đúng ra người làm sai phải được 35 - 2 = 33, tức là thiếu 2, không phải thừa 2. Explanation quiz[4]: 'Con số 33 không thể là 5 × 7'."
+  },
+  {
+    "slug": "soat-lich-ca-ai-vua-xep",
+    "where": "sections[8].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo bảng ở sections[5].segments[2], ca sáng thứ Tư là 'Hoa ca sáng, Lan ca sáng'. Phản hồi mẫu cho prompt đầy đủ ghi 'Thứ Tư sáng: Hoa -> Lan', nên Lan bị xếp hai lần vào cùng một ca và ca sáng thứ Tư chỉ còn một người thực tế. Đây đúng là kiểu lỗi 'sửa một ô làm sai ô khác' mà flow sections[4].steps[4] dặn phải dò, nhưng ở đây nó lại được trình bày như kết quả tốt. Mức Medium: phản hồi aiLab chỉ để minh hoạ, không chấm điểm người học. Dù vậy, nó dạy người học tin vào một bản sửa sai.",
+    "bang_chung": "segments[2].text: 'Thứ Tư: Hoa ca sáng, Lan ca sáng, Minh ca tối.' và responses[0] (requires scope, rule, check): '1) Thứ Tư sáng: Hoa -> Lan'. Kết quả là ca sáng thứ Tư gồm {Lan, Lan}."
+  },
+  {
+    "slug": "soat-lich-ca-ai-vua-xep",
+    "where": "sections[4].steps[0].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về nội dung nhưng trích sai: mức 12 giờ là Điều 110, không phải Điều 109 khoản 2. Bài lấy 11 tiếng làm ví dụ 'viết luật thành số' và lặp con số đó ở quiz[0], sections[5].task/segments[2].error, cùng phương án 'good' của sections[8]. Như vậy người học được dạy một luật mẫu thấp hơn mức luật định của Việt Nam. Mức Medium vì bài đóng khung đây là luật quán và callout sections[7] dặn hỏi nhân sự về quy định pháp luật.",
+    "bang_chung": "Lấy từ hiểu biết sẵn có về Điều 110 BLLĐ 2019: nghỉ ít nhất 12 giờ trước khi chuyển sang ca khác. Lượt tìm kiếm đã hết, thuvienphapluat.vn trả 403. Bài: steps[0].detail 'nghỉ ít nhất 11 tiếng giữa hai ca'."
+  },
+  {
+    "slug": "nhan-vien-xin-doi-ca-sat-gio",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đã đọc toàn bộ 10 khối sections: không khối nào nói đến quyền riêng tư hay chuyện đưa tin nhân viên vào công cụ AI. Callout sections[6] chỉ bàn về lời hứa và tiền công. Ý này chỉ có ở keyTakeaways[3]. Lời buộc 'bài không dạy' thì hơi quá: keyTakeaways vẫn hiện trên trang bài học (LessonPageClient.tsx, khối 'Key Takeaways' sau FreeRecallCard), và câu hỏi có thể trả lời bằng thường thức. Thiếu sót có thật nhưng nhẹ.",
+    "bang_chung": "Đã kiểm sections[0..9] (lead, feynman, heading, paragraph, flow, comparison, callout, scenario, list, closing): không có từ 'riêng tư' hay chuyện dán tin vào AI. keyTakeaways[3]: 'Chuyện riêng của nhân viên không đưa vào công cụ AI chưa được duyệt.' components/LessonPageClient.tsx có render lesson.keyTakeaways."
+  },
+  {
+    "slug": "nhan-vien-xin-doi-ca-sat-gio",
+    "where": "sections[7].nodes.good.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Luật được dạy là 'báo trước, tự tìm người thay, không dưới mức tối thiểu'. Luật này không chọn được ai trong hai người được nghỉ khi quầy chỉ cho phép một người. Lựa chọn tốt ở s1 cũng chỉ ghi 'cho phép một người nghỉ, người kia tự tìm người thay' mà không nói người nào. Kết cục tốt chọn Hạnh (con ốm), còn bad_first phạt cách chọn theo thứ tự nhắn, trong khi paragraph lại nói 'Không cần so hoàn cảnh ai đáng thương hơn'. Có thể biện hộ phần nào: Kiên xin 'đổi' còn Hạnh xin 'nghỉ', nên 'tự tìm người thay' hợp với Kiên hơn. Nhưng bài không nêu tiêu chí đó. Lỗ hổng có thật, nhưng không có câu nào bị chấm sai, nên Medium chứ không phải High.",
+    "bang_chung": "paragraph sections[3]: 'Không cần so hoàn cảnh ai đáng thương hơn.' s1: 'Hạnh xin nghỉ vì con ốm, bạn Kiên xin đổi vì có hẹn.' good: 'Hạnh được nghỉ, Kiên tự tìm được người đổi.' Subtitle hứa 'luật ưu tiên rõ'."
+  },
+  {
+    "slug": "xep-lich-ca-cho-tuan-toi",
+    "where": "realWorldExample.description; sections[5].parts[1].options[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cách trích Điều 110 (nghỉ chuyển ca, 12 giờ) và Điều 109 (nghỉ giữa giờ 30/45 phút) khớp với hiểu biết của tôi về BLLĐ 2019. Ví dụ chị Thảo và phương án prompt 'good' đều dùng 11 tiếng, thấp hơn mức luật định. Tôi chưa tự mở được VBHN 18/2026, nên không xác minh được chi tiết hiệu lực năm 2026. Điều 110 vốn đã có hiệu lực từ 01/01/2021, và tôi không biết văn bản nào sửa nó. Đề xuất sửa (đổi thành 12 tiếng) là hợp lý. Mức Medium vì bài đóng khung là luật quán, có callout dặn hỏi nhân sự, và là tình huống minh hoạ.",
+    "bang_chung": "Hiểu biết sẵn có về Điều 110 BLLĐ 2019: 'nghỉ ít nhất 12 giờ trước khi chuyển sang ca làm việc khác'. realWorldExample: 'luật quán là nghỉ ít nhất mười một tiếng giữa hai ca'. Không kiểm lại được trên mạng vì hết lượt tìm kiếm và thuvienphapluat.vn trả 403."
+  },
+  {
+    "slug": "soat-lich-ca-ai-vua-xep",
+    "where": "sections[4].steps[0].detail (also quiz[0], sections[5].task, sections[5].segments[2].error, sections[8].parts[1].options[1].text, sections[8].responses[0].text)",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Con số 11 tiếng xuất hiện ở đủ sáu vị trí. Kết luận của quiz[0] vẫn đúng với ngưỡng 12: 23h đến 7h là 8 tiếng nên vẫn vi phạm, và mức thiếu thành 4 tiếng. Lưu ý khi sửa: hai phương án nhiễu của quiz[0] dựa vào ngưỡng 11 ('Vi phạm một tiếng thôi' và '12 tiếng nên còn dư một tiếng'). Đổi ngưỡng sang 12 thì phải viết lại hai phương án này cho khớp, ví dụ đổi 'dư một tiếng' thành 'vừa đủ', và giữ đồng bộ với xep-lich-ca-cho-tuan-toi (luật 5). Mức Medium vì có callout dặn hỏi nhân sự.",
+    "bang_chung": "Phép tính: 23h -> 7h = 8 tiếng; 12 - 8 = 4 (thiếu 4 tiếng), trước đây 11 - 8 = 3. quiz[0].options[2]: 'Không vi phạm, vì 23h đến 7h là 12 tiếng nên còn dư một tiếng', phương án này phụ thuộc vào ngưỡng 11."
+  }
+]

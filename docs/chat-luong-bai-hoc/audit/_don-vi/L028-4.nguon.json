@@ -1,0 +1,97 @@
+{
+  "unit": "L028-4",
+  "claims": [
+    {
+      "slug": "ra-soat-tien-gui-hang-nam",
+      "where": "sections[6] (code, bash) dòng 5",
+      "quote": "$ sudo grep \"Failed password\" /var/log/auth.log | tail -5",
+      "claim": "Trên máy Ubuntu/Debian hiện hành, các lần đăng nhập SSH thất bại được ghi vào /var/log/auth.log.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.debian.org/releases/bookworm/amd64/release-notes/ch-information.en.html", "trich": "From bookworm, rsyslog is no longer installed by default."},
+        {"url": "https://packages.ubuntu.com/resolute/rsyslog", "trich": "rsyslog 8.2512.0-1ubuntu4.2, main, có cho Ubuntu 26.04 LTS"},
+        {"url": "https://packages.ubuntu.com/resolute/amd64/rsyslog/filelist", "trich": "/usr/share/rsyslog/50-default.conf"}
+      ],
+      "de_xuat": "Thêm một dòng dự phòng: nếu /var/log/auth.log không tồn tại (Debian 12+, hoặc máy không cài rsyslog) thì dùng: sudo journalctl -u ssh --since \"-7d\" | grep \"Failed password\" | tail -5.",
+      "ghi_chu": "Debian 12+ chắc chắn không có auth.log mặc định (nguồn chính thức). Với Ubuntu, rsyslog vẫn nằm trong main ở 26.04 LTS và vẫn mang tệp quy tắc mặc định, nhưng tôi không mở được seed của Ubuntu để xác nhận nó có trong bản cài mặc định của 26.04 hay không. Đã hết lượt tìm kiếm web nên chỉ tra được qua các trang mở trực tiếp."
+    },
+    {
+      "slug": "ra-soat-tien-gui-hang-nam",
+      "where": "sections[6] (code, bash) dòng 6; sections[8] flow bước \"Lối vào\"",
+      "quote": "$ last -n 5                                      # ai đã đăng nhập",
+      "claim": "Lệnh last có sẵn mặc định và cho biết ai đã đăng nhập.",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://www.debian.org/releases/trixie/release-notes/issues.en.html", "trich": "The util-linux package no longer provides the last or lastb commands."},
+        {"url": "https://packages.ubuntu.com/resolute/amd64/util-linux/filelist", "trich": "không có /usr/bin/last trong util-linux của Ubuntu 26.04"},
+        {"url": "https://packages.ubuntu.com/resolute/amd64/wtmpdb/filelist", "trich": "/usr/bin/last (gói wtmpdb, section universe)"},
+        {"url": "https://manpages.ubuntu.com/manpages/noble/man1/last.1.html", "trich": "Provided by: util-linux (Version: 2.39.3-9ubuntu6.6)"}
+      ],
+      "de_xuat": "Ghi chú cạnh lệnh: trên Ubuntu 24.04 trở về trước, last đi kèm util-linux; trên Debian 13 và Ubuntu 26.04 nó nằm trong gói wtmpdb (sudo apt install wtmpdb), hoặc thay bằng journalctl -u ssh | grep Accepted.",
+      "ghi_chu": "Đúng tới Ubuntu 24.04 (util-linux có /usr/bin/last). Từ Debian 13 và Ubuntu 26.04 LTS (LTS hiện hành), util-linux không còn ship last; nó chuyển sang gói wtmpdb, mà trên Ubuntu 26.04 nằm ở universe nên gần như chắc chắn không có trong bản cài mặc định. Đây là suy luận từ section của gói, chưa xác nhận bằng seed. Người học trên 26.04 sẽ gặp 'command not found'. Lệnh không gây hại nên tôi xếp High chứ không phải Critical."
+    },
+    {
+      "slug": "ra-soat-tien-gui-hang-nam",
+      "where": "sections[7] (exercise) task",
+      "quote": "in những IP từ 3 lần trở lên - cách fail2ban quyết định chặn",
+      "claim": "fail2ban chặn một IP khi nó có từ 3 lần thất bại trở lên.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://raw.githubusercontent.com/fail2ban/fail2ban/master/config/jail.conf", "trich": "maxretry = 5 ; findtime = 10m ; bantime = 10m"}
+      ],
+      "de_xuat": "Viết lại: 'in những IP từ 3 lần trở lên - fail2ban dùng cùng ý tưởng ngưỡng, mặc định là 5 lần trong 10 phút (maxretry, findtime)'. Có thể giữ ngưỡng 3 của bài tập vì expectedOutput phụ thuộc vào nó.",
+      "ghi_chu": "fail2ban có quyết định chặn theo ngưỡng số lần thất bại, nhưng mặc định trong jail.conf [DEFAULT] là maxretry = 5 trong findtime = 10m, không phải 3. Ngưỡng cũng tính trong một cửa sổ thời gian, còn bài tập thì đếm trên toàn bộ log. Câu hiện tại đọc như thể 3 là cách fail2ban làm. Nó không làm hỏng bài tập."
+    },
+    {
+      "slug": "ra-soat-tien-gui-hang-nam",
+      "where": "sections[6] (code) dòng 3; sections[8] flow bước \"Cổng đang mở\"",
+      "quote": "$ sudo ss -tlnp                                  # cửa đang mở",
+      "claim": "ss -tlnp liệt kê các cổng đang lắng nghe kèm tiến trình đứng sau.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://manpages.ubuntu.com/manpages/noble/man8/ss.8.html", "trich": "-l Display only listening sockets; -p show process using socket"}
+      ],
+      "de_xuat": "Nên cân nhắc dùng -tulnp, vì -t chỉ hiện TCP và cổng UDP đang mở (DNS, WireGuard...) sẽ bị bỏ sót.",
+      "ghi_chu": "Đúng. -t giới hạn ở TCP, nên đây chưa phải toàn bộ bề mặt tấn công."
+    },
+    {
+      "slug": "ra-soat-tien-gui-hang-nam",
+      "where": "sections[6] (code) dòng 4; sections[8] flow bước \"Luật tường lửa\"",
+      "quote": "$ sudo ufw status numbered                       # luật tường lửa còn đúng không",
+      "claim": "ufw status numbered cho danh sách luật tường lửa có đánh số.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://manpages.ubuntu.com/manpages/noble/man8/ufw.8.html", "trich": "To see a list of numbered rules, use: ufw status numbered"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Đúng. Lưu ý thêm: man ufw ghi 'On installation, ufw is disabled', nên trên máy chưa bật ufw lệnh chỉ in 'Status: inactive'. Đây là trường hợp đáng nhắc trong buổi rà soát."
+    },
+    {
+      "slug": "ra-soat-tien-gui-hang-nam",
+      "where": "sections[6] (code) dòng 1",
+      "quote": "$ sudo apt update && apt list --upgradable     # bản vá còn chờ",
+      "claim": "apt list --upgradable liệt kê các gói có bản cập nhật đang chờ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Cú pháp apt chuẩn, chưa mở trang man nào để trích dẫn. Không có dấu hiệu đã thay đổi."
+    },
+    {
+      "slug": "ra-soat-tien-gui-hang-nam",
+      "where": "sections[7] (exercise) starter/solution, dữ liệu log mẫu",
+      "quote": "Failed password for invalid user admin from 198.51.100.7 port 51240 ssh2",
+      "claim": "Định dạng dòng auth.log của sshd khi đăng nhập mật khẩu thất bại, kể cả với user không tồn tại.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Khớp định dạng log quen thuộc của OpenSSH, nhưng chưa mở mã nguồn hay tài liệu để trích dẫn. Từ OpenSSH 9.8, tên tiến trình có thể là sshd-session thay vì sshd; điều đó không ảnh hưởng tới grep \"Failed password\" hay biểu thức chính quy trong lời giải."
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "unit": "L079-3",
+  "ghi_chu_chung": "Hết ngân sách WebSearch của lượt (giới hạn 200 lượt dùng chung cho mọi agent) ngay từ truy vấn đầu tiên; WebFetch thuvienphapluat.vn trả 403, vbpl.vn chỉ trả khung trang đang tải. Không có URL nào được mở thành công nên mọi mục để trống 'nguon' và không mục nào bị hạ thành 'sai'. Ba bài chủ yếu là kỹ năng mềm, gần như không có mức thuế, hạn mức, phí hay giá. Các khẳng định dưới đây là những chỗ có hàm ý pháp lý hoặc số liệu thực nghiệm.",
+  "claims": [
+    {
+      "slug": "ai-xu-ly-khieu-nai-kho-doc-cam-xuc-xin-loi-dung-cho",
+      "where": "sections[10].nodes.bad_promise.text",
+      "quote": "sau đó shop bị buộc thực hiện điều nhân viên chưa có quyền hứa",
+      "claim": "Lời hứa đền bù chưa được duyệt của nhân viên buộc shop phải thực hiện",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm thành 'shop có thể bị ràng buộc, hoặc ít nhất khó rút lại lời hứa mà không mất uy tín'. Bỏ hàm ý là luôn bị buộc về mặt pháp lý.",
+      "ghi_chu": "Không mở được văn bản. Theo hiểu biết (chưa đối chiếu nguồn): BLDS 2015 Điều 142 nói giao dịch do người không có quyền đại diện xác lập không ràng buộc người được đại diện, trừ khi người đó công nhận, biết mà không phản đối, hoặc có lỗi làm bên kia không thể biết người xác lập không có quyền (thẩm quyền bề ngoài). Nhân viên CSKH trả lời trên kênh chính thức có thể rơi vào ngoại lệ đó, nên ràng buộc chỉ có thể xảy ra chứ không chắc chắn. Luật BVQLNTD 2023 (59/2023/QH15) chưa được đối chiếu. Đây là kết cục của một tình huống minh hoạ nên rủi ro thấp."
+    },
+    {
+      "slug": "ai-xu-ly-khieu-nai-kho-doc-cam-xuc-xin-loi-dung-cho",
+      "where": "quiz[2].explanation",
+      "quote": "Hứa trước xin duyệt sau nghĩa là công ty bị ràng buộc bởi điều chưa ai đồng ý.",
+      "claim": "Hứa bù trước khi được duyệt làm công ty bị ràng buộc",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đổi 'bị ràng buộc' thành 'có thể bị ràng buộc, hoặc phải giữ lời để giữ uy tín'. Đáp án đúng của câu hỏi không phải sửa.",
+      "ghi_chu": "Cùng căn cứ với mục trên (BLDS 2015 Điều 142–143, chưa đối chiếu). Đáp án được chấm đúng ('chỉ hứa điều chính sách cho phép') vẫn đúng dù ràng buộc pháp lý có xảy ra hay không."
+    },
+    {
+      "slug": "ai-xu-ly-khieu-nai-kho-doc-cam-xuc-xin-loi-dung-cho",
+      "where": "quiz[4].explanation",
+      "quote": "dữ liệu khách nên ở lại trong hệ thống của công ty",
+      "claim": "Nên xoá số điện thoại, địa chỉ, số đơn trước khi dán thư khiếu nại vào công cụ AI",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể thêm một câu nhắc rằng đây cũng là nghĩa vụ bảo vệ dữ liệu cá nhân, không chỉ là thói quen tốt. Cần đối chiếu văn bản hiện hành trước khi trích.",
+      "ghi_chu": "Lời khuyên giảm thiểu dữ liệu phù hợp với hướng của Nghị định 13/2023/NĐ-CP và Luật Bảo vệ dữ liệu cá nhân 2025 (theo hiểu biết là có hiệu lực 01/01/2026). Chưa mở được văn bản để xác nhận. Bài không nêu số hiệu luật nào nên không có gì hết hạn."
+    },
+    {
+      "slug": "ai-soan-follow-up-sau-bao-gia-va-demo-co-moc-thoi-gian",
+      "where": "sections[4].steps[3].detail",
+      "quote": "Nói bạn sẽ không nhắc thêm, để ngỏ cửa nếu khách cần sau này. Nhiều khách trả lời chính ở tin này.",
+      "claim": "Tin đóng chuỗi (breakup email) có tỷ lệ phản hồi cao",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Hạ xuống thành kinh nghiệm: 'Theo kinh nghiệm của nhiều người bán hàng, tin này hay nhận được hồi âm vì khách không còn bị ép'. Đừng viết như một số liệu.",
+      "ghi_chu": "Không tra được vì hết ngân sách tìm kiếm. Theo hiểu biết, nhận định này phổ biến trên blog của các hãng công cụ bán hàng nhưng chủ yếu là số liệu tự công bố, không có nghiên cứu độc lập. Câu trong bài không nêu con số nên là kinh nghiệm bán hàng chứ không phải số liệu."
+    },
+    {
+      "slug": "ai-soan-follow-up-sau-bao-gia-va-demo-co-moc-thoi-gian",
+      "where": "sections[3].text",
+      "quote": "Đây là mốc gợi ý, không phải luật; nếu khách đã nói ngày họp, lịch theo ngày của khách.",
+      "claim": "Nhịp nhắc ngày 3, 7, 14 là mốc gợi ý",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên. Câu 'explanation' ở đầu bài ('Nhắc hợp lý là có lịch...: ngày thứ ba..., ngày thứ bảy..., ngày thứ mười bốn') đọc như một quy tắc, nên thêm chữ 'khoảng' cho khớp với chỗ này.",
+      "ghi_chu": "Bài nói rõ đây là quy ước thực hành, không phải dữ kiện cần kiểm. Không có nguồn nào cho nhịp 3/7/14 cụ thể."
+    },
+    {
+      "slug": "ai-soan-follow-up-sau-bao-gia-va-demo-co-moc-thoi-gian",
+      "where": "explanation",
+      "quote": "Chờ hai tuần thì khách đã quên và quyết định sang nhà cung cấp khác.",
+      "claim": "Không nhắc trong hai tuần thì khách quên và chuyển sang bên khác",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm thành 'khách dễ quên hoặc đã chọn bên khác'.",
+      "ghi_chu": "Câu này khái quát quá mức, không có dữ liệu. Đáp án được chấm đúng không phụ thuộc vào câu này."
+    },
+    {
+      "slug": "ai-soan-follow-up-sau-bao-gia-va-demo-co-moc-thoi-gian",
+      "where": "quiz[1].explanation",
+      "quote": "Hạn cuối bịa để ép khách là gieo lời hứa sai và mất lòng tin khi khách kiểm lại.",
+      "claim": "Hạn cuối hoặc ưu đãi bịa là sai, vì mất lòng tin",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể thêm rằng thông tin khuyến mại sai sự thật còn có rủi ro pháp lý (cấm cung cấp thông tin gây nhầm lẫn theo Luật BVQLNTD 2023, Luật Cạnh tranh 2018, quy định khuyến mại theo Luật Thương mại). Chỉ thêm sau khi đã đối chiếu điều khoản.",
+      "ghi_chu": "Kết luận của bài đúng hướng. Bài chỉ nêu lý do uy tín mà bỏ lý do pháp lý. Chưa mở được văn bản để dẫn điều khoản cụ thể."
+    },
+    {
+      "slug": "ai-soan-follow-up-sau-bao-gia-va-demo-co-moc-thoi-gian",
+      "where": "quiz[2].explanation",
+      "quote": "Khách nói không thì tiếp tục nhắc là làm phiền và có thể vi phạm sự tin cậy.",
+      "claim": "Khách đã từ chối thì phải dừng nhắc",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu chuỗi tin gửi qua SMS hoặc email mang tính quảng cáo, có thể nêu rằng quy định chống tin nhắn rác (theo hiểu biết là Nghị định 91/2020/NĐ-CP) buộc dừng gửi khi người nhận từ chối. Cần đối chiếu trước khi thêm.",
+      "ghi_chu": "Lời khuyên đúng hướng. Chưa xác minh được văn bản. Tin follow-up một-một sau báo giá có thể không bị coi là tin quảng cáo, nên chỉ nên nêu như một lưu ý."
+    },
+    {
+      "slug": "ai-dung-kho-cau-tra-loi-thuong-gap-co-nguoi-duyet-va-ngay-cap-nhat",
+      "where": "quiz[3].explanation",
+      "quote": "Đáp án về tiền và pháp lý ràng buộc công ty, nên phải do người có thẩm quyền duyệt",
+      "claim": "Câu trả lời FAQ về hoàn tiền hoặc điều khoản ràng buộc công ty",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm thành 'có thể được coi là cam kết của công ty với khách'.",
+      "ghi_chu": "Hướng đúng: thông tin doanh nghiệp công bố cho người tiêu dùng (điều kiện giao dịch chung, chính sách đổi trả) chịu trách nhiệm theo Luật BVQLNTD 2023 và BLDS 2015 Điều 405 (theo hiểu biết, chưa đối chiếu). Một FAQ nội bộ chỉ cho nhân viên đọc chưa chắc đã ràng buộc. Đáp án được chấm đúng không bị ảnh hưởng."
+    },
+    {
+      "slug": "ai-dung-kho-cau-tra-loi-thuong-gap-co-nguoi-duyet-va-ngay-cap-nhat",
+      "where": "sections[7].code",
+      "quote": "Ngày kiểm lại: [ngày, thường sau 3 tháng hoặc khi chính sách đổi]",
+      "claim": "Chu kỳ kiểm lại FAQ thường là 3 tháng",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên, hoặc thêm 'tuỳ đội' để rõ đây là quy ước.",
+      "ghi_chu": "Quy ước quản trị tri thức, không có chuẩn bắt buộc. Rủi ro thấp."
+    },
+    {
+      "slug": "ai-dung-kho-cau-tra-loi-thuong-gap-co-nguoi-duyet-va-ngay-cap-nhat",
+      "where": "sections[3].text",
+      "quote": "Bạn sẽ thấy khoảng chục câu chiếm phần lớn khối lượng",
+      "claim": "Khoảng mười câu hỏi chiếm phần lớn khối lượng câu hỏi của khách",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Thêm 'thường' để hạ thành kinh nghiệm: 'thường chỉ khoảng chục câu...'.",
+      "ghi_chu": "Kiểu nhận định Pareto trong CSKH, không có số liệu kèm theo. Chưa tra được."
+    },
+    {
+      "slug": "ai-dung-kho-cau-tra-loi-thuong-gap-co-nguoi-duyet-va-ngay-cap-nhat",
+      "where": "sections[5].caption",
+      "quote": "Số liệu minh hoạ, không phải thống kê thật.",
+      "claim": "Biểu đồ giờ tiết kiệm là số liệu minh hoạ",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Biểu đồ ghi rõ là minh hoạ, đúng quy tắc 4 của khối chart. Các chính sách đổi trả 7/10 ngày trong bài đều là ví dụ của một shop giả định, không phải quy định pháp luật."
+    }
+  ]
+}

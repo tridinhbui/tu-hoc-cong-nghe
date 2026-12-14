@@ -1,0 +1,124 @@
+{
+  "slug": "am-thanh-tot-hon-truoc-khi-nho-ai-nghe",
+  "id": 2342,
+  "unit": "L116-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 1,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].items[1]",
+      "quote": "Micro: đặt giữa bàn, gần những người sẽ nói, không để trong túi hay dưới tập giấy.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không có một khối paragraph nào; cơ chế vì sao khoảng cách quyết định chất lượng chỉ được nêu ('Micro thu tốt nhất khi gần nguồn tiếng', quiz[1].explanation) chứ không giải thích: giọng nói yếu nhanh theo khoảng cách (mỗi lần xa gấp đôi mất khoảng 6 dB) trong khi tiếng ồn và tiếng vang của phòng gần như không đổi, nên đưa micro lại gần là tăng tỷ lệ giọng/ồn chứ không chỉ 'to hơn'. Thiếu nó, người học không suy ra được vì sao góc phòng tệ và vì sao người ngồi xa bị chép sai nhiều nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau heading: tỷ lệ giọng/ồn và tiếng vang, kèm một con số dễ nhớ (gần gấp đôi thì giọng nổi hơn rõ rệt so với nền), rồi mới tới danh sách ba việc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Chỗ ngồi, khoảng cách micro và tiếng ồn nền: ba việc nhỏ",
+      "loai": "bien-tap",
+      "vi_sao": "Ba việc được định nghĩa khác nhau ở từng chỗ: subtitle nói chỗ ngồi - khoảng cách micro - tiếng ồn nền; list ở sections[3] và keyTakeaways[1] nói chỗ ngồi - micro - thử ghi 10 giây; còn 'Chỗ ngồi' trong list thực chất là chọn phòng và tắt nguồn ồn. Người học không nhớ được 'ba việc' là gì.",
+      "nguon": null,
+      "de_xuat": "Chốt một bộ ba duy nhất (ví dụ: bớt ồn - micro gần - thử 10 giây) và dùng đúng tên đó ở subtitle, list, flow, keyTakeaways, closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Chuẩn bị âm thanh trong 2 phút",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài là heading -> list ba ý -> flow bốn bước nói lại đúng ba ý đó -> comparison, không có đoạn nối nào; list và flow lặp nhau gần từng câu (đặt giữa bàn, không dưới tập giấy, thử 10 giây). Heading duy nhất 'Ba việc trước khi bấm ghi' là nhãn, không phải mệnh đề lập luận.",
+      "nguon": null,
+      "de_xuat": "Giữ một trong hai khối (flow có detail giải thích vì sao từng bước), thay khối kia bằng paragraph cơ chế; đổi heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Nhờ người đó dùng tai nghe có micro, hoặc ghi chú tay phần của họ",
+      "loai": "su-pham",
+      "vi_sao": "Với người tham dự từ xa, cách cho âm thanh tốt nhất thường là ghi trực tiếp bằng phần mềm họp (lấy tín hiệu số, không qua loa và không khí), nhưng bài không nhắc tới họp trực tuyến hay họp lai lần nào - trong khi đó là nơi phần lớn bản chép lời AI ngày nay được tạo ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào thân bài và vào explanation: có người dự từ xa thì ưu tiên ghi qua phần mềm họp (sau khi xin phép), loa ngoài là phương án cuối.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Điện thoại đặt ở đâu trên bàn họp thì thu giọng người tốt hơn?",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi giới hạn 'trên bàn họp' nhưng ba nhiễu là kệ cuối phòng, góc phòng và túi áo - không chỗ nào trên bàn, nên chính câu hỏi loại sẵn ba nhiễu.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'trên bàn họp' khỏi câu hỏi, hoặc đổi nhiễu thành vị trí trên bàn thật (sát chỗ người viết biên bản, dưới tập tài liệu, cạnh máy chiếu).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "So sánh vẫn có giá trị dù đề tài giống nhau.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này đáp lại một nhiễu không tồn tại: nhiễu là 'hai buổi khác nhau nên không so được', không phải 'đề tài giống nhau'. Cùng explanation khẳng định 'Công cụ không tự cải thiện trong một tuần theo cách đó' - dịch vụ chép lời trên mây có thể đổi mô hình bất kỳ lúc nào, nên câu tuyệt đối này không chắc đúng.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Hai buổi khác nhau vẫn so được ở những thứ bạn điều khiển (chỗ ngồi, khoảng cách, tiếng ồn)'; đổi câu về công cụ thành 'đổi công cụ hiếm khi giải thích được chênh lệch lớn như vậy khi cách đặt máy đã khác'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Giữa bàn, gần những người sẽ nói, hướng micro lên trên",
+      "loai": "ky-thuat",
+      "vi_sao": "'Hướng micro lên trên' mơ hồ với điện thoại - thứ duy nhất bài giả định người học có: micro của điện thoại nằm ở cạnh dưới/cạnh trên, không có 'hướng' để quay lên khi máy nằm trên bàn. Người học không biết phải làm gì cụ thể.",
+      "nguon": null,
+      "de_xuat": "Viết cụ thể: 'đặt nằm ngửa giữa bàn, cạnh có lỗ micro quay về phía nhiều người nói nhất, không úp và không che'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Lọc ồn sau ghi giúp một phần nhưng thường làm giọng méo và không khôi phục được chữ đã bị nuốt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tiếng máy lạnh là tiếng ồn đều - loại mà lọc ồn và cả mô hình chép lời xử lý tương đối tốt; 'thường làm giọng méo' đúng với lọc mạnh hoặc ồn không đều hơn là với tiếng ro ro. Đáp án đúng (bỏ nguồn ồn từ đầu) vẫn đúng, nhưng lý do nêu quá tay.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Lọc ồn sau ghi bớt được tiếng ro ro đều, nhưng không lấy lại được chữ đã bị lấn khi tiếng nền to gần bằng giọng nói'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã. scenario: s1 -> bad_corner | s2 -> good | bad_loud; mọi nút tới kết thúc, không vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Công cụ không tự cải thiện trong một tuần theo cách đó. — Cần tra: dịch vụ chép lời trên mây mà người học hay dùng có cập nhật mô hình không báo trước không; nếu có, câu tuyệt đối này nên bỏ."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ghi-am-cuoc-hop-nho-xin-phep-truoc",
+      "noi_dung": "Bài này dạy điện thoại trong túi áo làm tiếng bị bóp nghẹt; quiz[2].explanation của bài kia lại khẳng định chất lượng âm thanh không phụ thuộc chuyện ghi lén hay công khai."
+    }
+  ],
+  "diem_manh": "Lời khuyên làm được ngay và có vòng kiểm tự thân: thử ghi 10 giây rồi nghe lại, và application cho người học tự đo hai bản ghi để thấy khác biệt.",
+  "giong_van": "Ngắn gọn, dễ đọc, nhưng toàn bài là danh sách và quy trình lặp nhau - không có một đoạn văn nào giải thích vì sao micro gần lại tốt hơn."
+}

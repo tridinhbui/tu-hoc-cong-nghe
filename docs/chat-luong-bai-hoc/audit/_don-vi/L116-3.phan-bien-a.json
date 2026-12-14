@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tach-viec-can-lam-tu-bai-noi-lan-man",
+    "where": "keyTakeaways[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu takeaway nói quá: một câu gốc do mô hình bịa hoặc diễn đạt lại không giúp 'thấy ngay' việc AI thêm, và không chỗ nào trong bài cảnh báo rằng câu gốc cũng có thể bị bịa. Nhưng lời buộc nói bài 'không dặn tìm nguyên văn câu gốc trong bản chép' thì phóng đại. diagram[3] ghi 'Bạn kiểm từng việc với đoạn gốc rồi gửi', sections[4].steps[3] ghi 'Mở từng câu gốc, xem người và hạn có khớp', và explanation của quiz[0] nói câu gốc thay cho việc 'đọc lại đoạn đó', tức là dò về bản chép. Quy trình của bài đã có bước đối chiếu với bản gốc, chỉ thiếu một câu nói rõ rằng chính câu gốc phải được tìm thấy nguyên văn. Lỗi có thật nhưng hẹp, không tới mức High.",
+    "bang_chung": "lessons-data/tach-viec-can-lam-tu-bai-noi-lan-man.json: diagram[3].label='Bạn kiểm từng việc với đoạn gốc rồi gửi'; sections[4].steps[3].detail='Mở từng câu gốc, xem người và hạn có khớp. Dòng nào không có câu gốc rõ thì nghi là AI thêm.'; sections[3]: 'cột câu gốc cho phép bạn kiểm từng dòng trong vài giây'. Không tìm thấy chỗ nào trong bài cảnh báo câu gốc có thể bị bịa hoặc diễn đạt lại."
+  },
+  {
+    "slug": "hop-co-noi-dung-nhay-cam-khong-dua-ai-nghe",
+    "where": "quiz[2].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Mâu thuẫn trong bài là có thật. Mệnh đề 'trong lúc chờ chỉ dùng dữ liệu đã che' cho phép đưa dữ liệu đã che vào công cụ trước khi có câu trả lời chính thức, trong khi diagram[3] ('Chỉ khi được phép mới đưa phần còn lại cho AI'), flow steps[4] ('công cụ được duyệt') và nút bad_mask của scenario ('không được đưa khi chưa có chính sách') đều đặt điều kiện phải được phép trước. Explanation cũng không giải thích mệnh đề tạm thời đó. Lời buộc 'dạy ngược quy tắc' thì phóng đại vì hai lý do. Thứ nhất, sections[3] nói 'Nhóm thứ ba không đi qua công cụ nào khi chưa có câu trả lời chính thức', tức chỉ cấm nhóm ba và ngầm cho phép nội dung chung hoặc đã che, nên đáp án được khoá khớp với đoạn đó. Thứ hai, ba phương án còn lại (làm theo số đông, coi như được phép, tự đọc điều khoản) rõ ràng sai, nên câu không bị khoá nhầm và không ai hiểu bài bị chấm sai. Vấn đề thật là hai phần của bài chưa nhất quán với nhau, không phải đáp án sai.",
+    "bang_chung": "lessons-data/hop-co-noi-dung-nhay-cam-khong-dua-ai-nghe.json: sections[3]='Nhóm thứ ba không đi qua công cụ nào khi chưa có câu trả lời chính thức'; diagram[3]='Chỉ khi được phép mới đưa phần còn lại cho AI'; sections[7].nodes.bad_mask='Phần này vốn không được đưa khi chưa có chính sách'; quiz[2].explanation không nhắc tới mệnh đề 'trong lúc chờ'."
+  }
+]

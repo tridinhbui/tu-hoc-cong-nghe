@@ -1,0 +1,161 @@
+{
+  "slug": "ba-lo-hong-pho-bien-nhat",
+  "id": 296,
+  "unit": "L025-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 48.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Ba lỗ hổng, một nguyên nhân: dữ liệu người dùng bị đối xử như lệnh.",
+      "loai": "ky-thuat",
+      "vi_sao": "Luận điểm chính của bài (subtitle, summary.keyIdea, keyTakeaways[0], tiêu đề feynman) nói cả ba lỗ hổng có chung một nguyên nhân là dữ liệu bị đọc như lệnh. Với CSRF thì sai: không có dữ liệu nào bị phân tích thành lệnh. CSRF khai thác việc trình duyệt tự gửi kèm cookie phiên (ambient authority / confused deputy). Chính sections[6] cũng thừa nhận CSRF 'hơi khác', nên bài tự mâu thuẫn và người học mang về mô hình sai về CSRF.",
+      "nguon": null,
+      "de_xuat": "Đổi luận điểm thành 'hai lỗ hổng tiêm nhiễm có chung nguyên nhân, lỗ hổng thứ ba là trình duyệt tự gửi kèm phiên'. Sửa subtitle, summary.keyIdea, keyTakeaways[0], whyItMatters, feynman.title và closing của bài 295 ('cả ba đều có chung một nguyên nhân').",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Ba lỗ hổng này chiếm phần lớn các vụ xâm nhập vào ứng dụng web",
+      "loai": "nguon",
+      "vi_sao": "Không có nguồn, và khó đúng. CSRF đã rời OWASP Top 10 từ bản 2017. Trong Top 10 2021, Broken Access Control đứng đầu, còn Injection (gồm XSS) đứng thứ ba. Các báo cáo vi phạm dữ liệu cho thấy thông tin đăng nhập bị đánh cắp mới là đường vào chính. Tiêu đề 'Ba lỗ hổng phổ biến nhất' cũng dựa vào khẳng định này.",
+      "nguon": null,
+      "de_xuat": "Bỏ con số 'phần lớn', dẫn OWASP Top 10, hoặc đổi tên bài thành 'Ba lỗ hổng kinh điển'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Người dùng bị chuyển hướng sang một trang khác ngay khi họ vừa truy cập vào trang web của bạn",
+      "loai": "quiz",
+      "vi_sao": "Chuyển hướng người dùng (window.location) là một hậu quả có thật của chèn kịch bản, mà câu hỏi 'gây ra hậu quả gì?' không giới hạn ở hậu quả chính. Phương án nhiễu này vì thế cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Ai là nạn nhân trực tiếp…', hoặc thay phương án này bằng một hậu quả phía máy chủ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì lọc sẽ làm hỏng dữ liệu hợp lệ có chứa các ký tự nằm trong danh sách chặn",
+      "loai": "quiz",
+      "vi_sao": "Đây là lý do có thật, và chính scenario node 'loc' của bài dạy nó ('người dùng thật có tên như O'Brien còn bị chặn nhầm'). Phương án options[3] (quy tắc thoát ký tự khác nhau giữa các hệ quản trị) cũng đúng. Một câu có hai phương án nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'lý do căn bản nhất' và explanation thừa nhận A cũng là một nhược điểm; hoặc thay A, D bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "cộng với thuộc tính giới hạn phạm vi gửi kèm của thông tin phiên",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài không có thuật ngữ gốc nào: không SQL injection, XSS, CSRF, CSRF token, SameSite. 'thuộc tính giới hạn phạm vi gửi kèm' là cách dịch tự chế, người học không tra cứu được (chuẩn mục 6).",
+      "nguon": null,
+      "de_xuat": "Giữ thuật ngữ Anh kèm theo, ví dụ 'tiêm nhiễm truy vấn (SQL injection)', 'thuộc tính SameSite của cookie', 'CSRF token'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ở trình duyệt thì là mã hoá đầu ra theo đúng ngữ cảnh nó xuất hiện.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế XSS và cách chặn chỉ được nêu chứ không giải thích: không có ví dụ <script>, không có ví dụ escape (< thành &lt;). CSRF token và SameSite cũng chỉ là một câu. Chỉ SQLi có mã minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn mã nhỏ cho XSS (in chuỗi chứa <script> có và không escape bằng html.escape), kèm đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "không kiểm đơn có thuộc người đang đăng nhập không (đoán id là xem được đơn người khác)",
+      "loai": "su-pham",
+      "vi_sao": "Exercise chấm kiểm soát truy cập (IDOR), mà thân bài không dạy. Đây không phải một trong ba lỗ hổng của bài. Bản thân exercise chặt: chỉ sửa một lỗi không qua được, đã thử.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài về kiểm quyền sở hữu ở máy chủ, hoặc nêu rõ trong task đây là lỗi thứ tư.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Bạn dùng truy vấn tham số hoá khắp nơi trừ một chỗ ghép tên bảng vào chuỗi. An toàn không?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không nói tên bảng có đến từ người dùng hay không. Nếu tên bảng là hằng trong mã thì phương án B ('Có') đúng. Explanation còn gọi kiểm tra 'chỉ chữ cái và dấu gạch dưới' là danh sách chặn, trong khi đó là một danh sách cho phép theo ký tự.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu hỏi: 'ghép tên bảng do người dùng chọn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "nạn nhân là NGƯỜI DÙNG KHÁC, nên nhìn từ phía máy chủ thì không có gì bất thường xảy ra cả",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp gần nguyên văn quiz[1].explanation và keyTakeaways[2]. realWorldExample lặp comparison sections[4], whyItMatters lặp lead. Các heading 'Nguyên nhân chung', 'Lỗ hổng thứ ba', 'Nguyên tắc nền' là nhãn, và trước 'Lỗ hổng thứ ba' không có heading cho lỗ hổng thứ nhất và thứ hai.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn mới; đổi heading thành mệnh đề lập luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Cách chặn tiêm nhiễm truy vấn đúng đắn là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã SQL và exercise, nhưng quiz không có câu đọc mã hay dự đoán đầu ra nào (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm câu: 'Truy vấn ghép chuỗi này với ten = \"' OR '1'='1\" trả về mấy dòng?'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In '4 - ghép chuỗi: lộ cả bảng' và '0 - tham số hoá: chỉ là một cái tên lạ'. Bảng don được tạo mà không dùng."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt: in [(4, 50)] và cả 6 đơn."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp expectedOutput."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Thử thêm AND khach_id bằng ghép chuỗi mà không tham số hoá: vẫn lộ 3 đơn, không qua. Exercise chặt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Ba lỗ hổng này chiếm phần lớn các vụ xâm nhập vào ứng dụng web — tra OWASP Top 10 bản mới nhất và Verizon DBIR 2025/2026."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "luu-mat-khau-nguoi-dung-dung-cach",
+      "noi_dung": "closing bài 295 hứa 'cả ba đều có chung một nguyên nhân', cùng luận điểm sai về CSRF."
+    }
+  ],
+  "diem_manh": "Phần SQLi có mã chạy cho thấy ngay 4 so với 0, exercise vá hai lỗi chặt chẽ, và scenario đi qua tham số hoá, danh sách cho phép rồi mã hoá đầu ra rất liền mạch.",
+  "giong_van": "Câu ngắn và rõ, nhưng thuật ngữ đều là bản dịch tự chế không kèm từ gốc, heading là nhãn, và vài câu lặp nguyên văn giữa các trường."
+}

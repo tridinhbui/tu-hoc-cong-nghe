@@ -1,0 +1,88 @@
+{
+  "slug": "lap-ngan-sach-phong-ban-voi-gia-dinh-ro-rang",
+  "id": 1828,
+  "unit": "L077-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 1, "T2": 2, "T3": 3, "T4": 3, "T5": 3, "T6": 3},
+  "total": 57.5,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "=Giả định!$B$2 * Giả định!$B$3 * (1 + Giả định!$B$4)",
+      "loai": "ma",
+      "vi_sao": "Tên sheet 'Giả định' có dấu cách (và ký tự có dấu), nên cả Excel lẫn Google Sheets đòi đặt trong nháy đơn: ='Giả định'!$B$2. Gõ đúng như câu trả lời mẫu thì bảng tính báo lỗi công thức. Đây là câu trả lời được bài trình bày là kết quả TỐT của prompt đầy đủ, nên người học chép theo sẽ gặp lỗi ngay ở bước bài dạy là kiểm công thức.",
+      "nguon": null,
+      "de_xuat": "Sửa thành ='Giả định'!$B$2 * 'Giả định'!$B$3 * (1 + 'Giả định'!$B$4), hoặc đổi tên sheet thành GiaDinh trong cả code mẫu (sections[6]), aiLab và diagram.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Nhân theo tỷ lệ 9 chia 7 sai vì chỉ phần lương phụ thuộc mức tăng, còn phần khác của bảng thì không.",
+      "loai": "dap-an",
+      "vi_sao": "Lý do đưa ra ngầm nói rằng với phần lương thì nhân 9/7 là đúng. Không phải: lương sau tăng tỷ lệ với 1,09/1,07, không với 9/7. Trên ví dụ của bài, 1.540,8 × 9/7 ≈ 1.981 triệu trong khi đúng là 8 × 15 × 1,09 × 12 = 1.569,6 triệu. Lời giải bỏ qua đúng cái sai số học mà phương án nhiễu được viết ra để bắt, và để lại một quy tắc sai cho người học.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Nhân 9 chia 7 sai ngay cả với phần lương: lương tỷ lệ với 1,09 chia 1,07 chứ không với 9 chia 7 (1.540,8 × 9/7 ≈ 1.981 triệu, đúng là 1.569,6 triệu); và các phần khác của bảng không phụ thuộc mức tăng.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].code",
+      "quote": "Sheet 'Tính' có cột A là tháng từ 1 đến 12.",
+      "loai": "ky-thuat",
+      "vi_sao": "Prompt mẫu đặt tên sheet 'Giả định' và 'Tính' có dấu và dấu cách mà không nhắc tới việc tham chiếu chéo sheet cần nháy đơn; đây là nguồn gốc của công thức lỗi trong aiLab. Bài cũng không nói vì sao cần $ (cố định ô khi kéo công thức xuống 12 tháng), dù câu trả lời mẫu dùng $B$2.",
+      "nguon": null,
+      "de_xuat": "Thêm vào caption hoặc bước kiểm trong list sections[7] một dòng: khi kéo công thức xuống, ô giả định phải cố định bằng $; tên sheet có dấu cách thì đặt trong nháy đơn. Có thể dẫn bài Excel về tham chiếu tuyệt đối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Bạn đã gõ mức tăng lương 7% thẳng vào 40 công thức khác nhau. Hôm sau sếp bảo đổi thành 9%.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở đầu, lead và whyItMatters kể cùng một chuyện (7% rải trong 40 công thức, sếp hỏi mức khác); keyTakeaways[0], summary.keyIdea, feynman.oneLiner và closing[0] lại cùng nói 'giả định ở một chỗ, đổi một ô cả bảng đổi'. Sáu trường không thêm góc nhìn mới cho nhau.",
+      "nguon": null,
+      "de_xuat": "Giữ chuyện 40 công thức ở lead; cho whyItMatters nói về hệ quả khác (người duyệt không biết ngân sách dựa trên gì), và cho closing một góc nhìn mới như danh sách giả định là thứ sếp thật sự duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Chi phí lương 12 tháng (chưa tính bảo hiểm, thuế) là bao nhiêu?",
+      "loai": "ky-thuat",
+      "vi_sao": "Thuế thu nhập cá nhân được khấu trừ từ lương chứ không cộng thêm vào chi phí lương của doanh nghiệp; 'chưa tính thuế' gợi ý sai rằng thuế là một khoản chi cộng thêm. Phần bảo hiểm phía doanh nghiệp đóng thì đúng là cộng thêm. Caption chart và callout sections[9] có cùng cách nói.",
+      "nguon": null,
+      "de_xuat": "Đổi thành '(chưa tính bảo hiểm doanh nghiệp đóng và thưởng)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Chi phí lương cộng dồn theo tháng, với ba giả định",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chính (tách giả định khỏi tính toán) được nêu trong một paragraph rồi chuyển ngay sang chart; bài không nói giới hạn của mô hình như giả định tăng lương áp từ tháng 1 cho mọi người, hay khi nào một giả định cần tách theo người/tháng. Chart là đường thẳng x × hằng số nên chỉ minh hoạ được 'đổi một ô, cả đường đổi'.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] một câu về giới hạn: giả định một ô là mức trung bình; tăng lương từ tháng 4 hay khác nhau theo bậc thì cần thêm ô giả định (tháng áp dụng) chứ không gõ lại vào công thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[1].options", "ket_qua": "khop", "ghi_chu": "python3: 8×15×12 = 1.440; 8×15×1,07×12 = 1.540,8; 1.440 + 7 = 1.447; 8×15×(12+7) = 2.280 - mọi phép tính ghi trong phương án khớp."},
+    {"where": "sections[7].items[0]", "ket_qua": "khop", "ghi_chu": "8 × 15 × 1,07 = 128,4; 8 × 15 × 1,09 = 130,8 khớp aiLab.responses[0]."},
+    {"where": "sections[4] chart.series[0].expr", "ket_qua": "khop", "ghi_chu": "x * nguoi * luong * (1 + tang/100) tại x = 12 với giá trị mặc định cho 1.540,8, khớp quiz[1]."},
+    {"where": "sections[8] aiLab.responses[0].text", "ket_qua": "chi-doc", "ghi_chu": "Công thức bảng tính, không có trình chạy Excel trong môi trường; đọc theo quy tắc tham chiếu sheet: tên sheet có dấu cách phải trong nháy đơn."},
+    {"where": "quiz[4].explanation", "ket_qua": "lech", "ghi_chu": "python3: 1.540,8 × 9/7 = 1.981,03 so với đúng 8×15×1,09×12 = 1.569,6; lý do trong lời giải không nêu sai số này."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phương án nhiễu số mang đúng phép tính sinh ra chúng, và chart có thanh trượt cho thấy trực tiếp 'đổi một ô, cả bảng đổi'.",
+  "giong_van": "Câu ngắn, rõ, heading là mệnh đề; nhưng câu chuyện 7% → 9% trong 40 công thức lặp ở ba trường đầu và ý chính lặp ở bốn trường cuối."
+}

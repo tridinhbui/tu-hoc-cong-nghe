@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "doc-ma-ai-viet-tung-buoc-va-noi-lai-bang-loi-cua-minh",
+    "where": "sections[10].nodes.bad_skip.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lựa chọn dẫn tới bad_skip là 'Bỏ qua dòng đó vì hàm đã in đúng, dùng luôn cho nhanh': chỉ bỏ qua việc hiểu, mã vẫn giữ nguyên dòng '||'. Chính node 'good' của cùng kịch bản và gợi ý 2 của bài tập sections[9] mô tả đúng rằng giỏ rỗng thì '||' lấy vế phải 'giỏ trống'. Vậy kết cục 'giỏ rỗng hiện ô trống' không thể xảy ra với mã đang dùng; ô trống chỉ xuất hiện nếu dòng '||' bị XOÁ, điều kịch bản không hề nói. Kết cục dạy quan hệ nhân quả sai (không hiểu một dòng thì dòng đó chạy sai) và mâu thuẫn với chính bài. Bản Anh dịch sát nên mang cùng lỗi. Hạ xuống Medium thay vì High: đây là khối kịch bản không chấm điểm, không ảnh hưởng quiz/XP; ý dạy chính (không hiểu thì không biết nhìn vào đâu) vẫn đúng, chỉ có hậu quả cụ thể được nêu là sai.",
+    "bang_chung": "Chạy node với đúng hàm tomTatGio trong sections[9]: tomTatGio([]) -> \"giỏ trống\"; tomTatGio([{mon:'banh-mi',soLuong:0}]) -> \"giỏ trống\". Chỉ khi bỏ '|| \"giỏ trống\"' thì [] -> \"\" (ô trống). sections[10].nodes.good.text: 'giỏ rỗng thì vế trái trống nên lấy vế phải, 'giỏ trống''. en:sections[10].nodes.bad_skip.text: 'An empty cart makes the customer's screen show a blank box instead of the words \"empty cart\"'."
+  }
+]

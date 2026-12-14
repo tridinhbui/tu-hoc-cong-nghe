@@ -1,0 +1,111 @@
+{
+  "slug": "tim-thong-tin-thua-trong-mot-bao-cao-loi",
+  "id": 2563,
+  "unit": "L138-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Bản có các bước và thông báo rõ, làm lại được ngay",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không dạy gì về việc chọn bản báo nào xử lý trước; nguyên tắc 'ưu tiên bản làm lại được' chỉ có ở keyTakeaways[3] và quiz. Hơn nữa đây là đơn giản hoá dễ dẫn tới làm sai: trong thực tế mức ảnh hưởng/độ nghiêm trọng quyết định thứ tự xử lý, độ rõ của bản báo chỉ quyết định bản nào bắt đầu được ngay.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout hoặc flow.steps[].detail một câu dạy tiêu chí ưu tiên (ảnh hưởng trước, rồi tới mức làm lại được) và sửa câu hỏi thành 'bản nào bắt đầu sửa ngay được' cho khớp đáp án.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Bạn đã ăn sáng chưa và có bị căng thẳng vì hạn chót không",
+      "loai": "quiz",
+      "vi_sao": "Phương án vô nghĩa (AGENTS.md luật 4): không người học nào chọn, câu mở đầu thành ba lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Bạn đã thử khởi động lại máy chưa' hoặc 'Ai là người cần kết quả này gấp'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì từng câu hỏi lẻ sẽ bị bộ phận hỗ trợ tự động coi là spam",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu trong quiz là điều không ai tin (spam, hài lòng tốc độ mạng, xin đổi máy, ngày giờ đến từng giây), nên câu hỏi đoán được bằng loại trừ; T5 không đạt mức 'mỗi nhiễu là sai lầm thật'.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu từ sai lầm thật: 'hỏi từng câu để người báo đỡ bị quá tải', 'hỏi qua điện thoại cho nhanh', 'tự đoán phần thiếu rồi làm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].segments[5].error",
+      "quote": "mâu thuẫn với chuyện chỉ vừa phát hiện hôm nay",
+      "loai": "ky-thuat",
+      "vi_sao": "Bản báo lỗi không có câu nào nói lỗi 'vừa phát hiện hôm nay'. Mâu thuẫn thật nằm ở chỗ khác: 'suốt một tháng qua' không khớp với 'do bản cập nhật tuần trước' (segments[3]). Phản hồi chỉ ra một lý do không có trong văn bản.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: 'Mâu thuẫn với chính câu trước: lỗi có từ một tháng thì không thể do bản cập nhật tuần trước. Cần hỏi lại và xác nhận với từng người.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Từ khi nào: lỗi có từ bao giờ, có do thay đổi nào gần đây không.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ liệt kê năm mục mà không giải thích vì sao người sửa cần từng mục (để tái hiện, để so kỳ vọng với thực tế, để khoanh vùng thay đổi). Bài không có khối paragraph nào; cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Đổi list thành paragraph nhiều đoạn, mỗi đoạn mở bằng cụm in đậm nêu mục và câu 'thiếu mục này thì người sửa phải làm gì'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm thứ thường thiếu",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, dạng nhãn; đọc riêng heading không ra dàn ý lập luận. Phần nhìn thấy đi thẳng từ lead sang list rồi khối thực hành.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, ví dụ 'Mỗi mục thiếu là một câu người sửa phải hỏi lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows",
+      "quote": "Mong muốn",
+      "loai": "bien-tap",
+      "vi_sao": "Feynman chỉ có bốn hàng trong khi bài dạy năm mục; thiếu 'Từ khi nào'. Hàng 'Bước đã làm' ánh xạ sang 'Đi từ đâu tới đâu' cũng lệch nghĩa (lộ trình muốn đi, không phải việc đã làm).",
+      "nguon": null,
+      "de_xuat": "Thêm hàng 'Từ khi nào' và chỉnh hàng 'Bước đã làm' cho khớp phép so sánh.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Là cái gì + bước đã làm + thông báo + mong muốn + từ khi nào = bản báo đủ dùng.",
+      "loai": "bien-tap",
+      "vi_sao": "Năm mục lặp lại gần nguyên văn ở list, flow.steps[2], scenario, summary.formula, realWorldExample và application; các trường sau không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại summary/closing để thêm một góc nhìn, ví dụ mục nào thiếu thì tốn bao nhiêu lượt hỏi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập spotError tách phỏng đoán khỏi sự kiện bằng một bản báo cụ thể, và scenario cho thấy hậu quả của việc tin phỏng đoán.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài gần như chỉ là list và callout, nghe giống ghi chú hơn là lời giải thích."
+}

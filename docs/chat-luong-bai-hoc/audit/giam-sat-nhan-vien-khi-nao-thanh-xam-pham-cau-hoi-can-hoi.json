@@ -1,0 +1,103 @@
+{
+  "slug": "giam-sat-nhan-vien-khi-nao-thanh-xam-pham-cau-hoi-can-hoi",
+  "id": 2718,
+  "unit": "L153-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Câu cuối là trách móc, dễ khiến cuộc nói chuyện kết thúc sớm.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí. Trong lib/ai-work-lessons/s65-d.ts 'Sao anh không tin nhân viên của mình ạ?' đứng cuối, nhưng sau balanceLessonQuizzes phương án cuối (options[3]) là đáp án đúng 'Anh đang gặp vấn đề cụ thể nào...'; người học đọc lời giải thấy chính đáp án mình chọn bị gọi là trách móc.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: \"Hỏi 'sao anh không tin nhân viên' là trách móc, dễ khiến cuộc nói chuyện kết thúc sớm.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Giám sát có thể chính đáng khi có mục đích rõ, mức vừa đủ và nhân viên được biết trước.",
+      "loai": "nguon",
+      "vi_sao": "Ba điều kiện mục đích–tương xứng–minh bạch là khung kiểu GDPR. Ở Việt Nam, xử lý dữ liệu cá nhân của người lao động dựa chủ yếu vào sự đồng ý của chủ thể (Nghị định 13/2023, Luật Bảo vệ dữ liệu cá nhân 2025), và thư tín, tin nhắn riêng được bảo vệ ở mức hiến định; 'được biết trước' có thể chưa đủ. Bài có hướng người học chuyển pháp chế nên hành động không sai, nhưng điều kiện được trình bày như đủ.",
+      "nguon": null,
+      "de_xuat": "Viết 'nhân viên được biết trước và đồng ý theo chính sách' hoặc thêm câu: điều kiện pháp lý cụ thể ở Việt Nam do pháp chế xác nhận; tra văn bản hiện hành.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Khẳng định 'anh không có quyền' là kết luận pháp lý bạn không được phép đưa ra.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với tin nhắn Zalo cá nhân, việc công ty tự xuất và đọc khi không có đồng ý gần như chắc chắn xâm phạm bí mật thư tín; câu 'mục đích nghi họ nghỉ việc chưa đủ để chạm tới' ngụ ý một mục đích khác thì đủ. Đáp án đúng vẫn đúng, nhưng lời giải làm mờ ranh giới bài muốn dạy.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Tin nhắn cá nhân không thuộc phạm vi giám sát thiết bị công ty; bạn không tự kết luận pháp lý, nhưng cũng không xuất — chuyển nhân sự, pháp chế.'",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Dạ em xuất ngay cho anh",
+      "loai": "quiz",
+      "vi_sao": "Lệch luật 6 nặng: đáp án đúng 88 ký tự cạnh nhiễu 23, 43, 46. quiz[1].options[3] (68 cạnh 39–47) và quiz[4].options[2] (80, dài nhất) cũng là đáp án dài nhất; chọn phương án dài nhất thắng ở cả ba câu.",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu bằng lý lẽ thật của sai lầm (vd. 'Dạ em xuất ngay vì máy và tài khoản Zalo đều cài trên thiết bị công ty'), không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cách ổn hơn là hỏi, vì câu hỏi làm rõ vấn đề thật của sếp và mở ra cách giải quyết nhẹ hơn.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài nêu ba điều kiện nhưng không giải thích vì sao mỗi điều kiện làm giám sát chấp nhận được: vì sao thông báo trước đổi tính chất của việc giám sát, vì sao tài khoản riêng trên máy công ty vẫn là đời sống riêng. Phần gần nhất với giải thích (camera quầy thu ngân và phòng thay đồ) nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list giải thích từng điều kiện bằng hệ quả (thu nhiều hơn mục đích thì dữ liệu thừa lộ ra ở đâu; giấu thì người bị xem không thể phản đối), đưa phép so sánh camera lên thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Mục đích, mức độ, thông báo trước, người duyệt.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bộ ba–bốn câu hỏi lặp ở whyItMatters, diagram, feynman, list sections[4], flow sections[5], keyTakeaways[0–1], summary.formula và closing; quiz[0] hỏi lại đúng bộ ba điều kiện như câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc nhìn mới (vd. hỏi đúng câu thường dẫn tới không cần giám sát ai); thay quiz[0] bằng câu phân biệt thiết bị công ty và tài khoản riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].title",
+      "quote": "Yêu cầu từ sếp vào chiều thứ Sáu",
+      "loai": "su-pham",
+      "vi_sao": "Scenario — khối thực hành sát tình huống nhất của bài — đứng sau aiLab nên bị gập vào 'Học sâu hơn'; khối người học thấy là bài soát lỗi văn bản AI, ít gắn với tình huống mở bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thứ tự hai khối thực hành nếu ràng buộc dữ liệu cho phép (lưu ý khoá blockIndex của tiến độ đã ghi).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "nhiều công ty hợp pháp giám sát thiết bị công ty theo chính sách đã công bố — tra: ở Việt Nam 2026-11, giám sát thiết bị công ty cần sự đồng ý của người lao động theo Luật Bảo vệ dữ liệu cá nhân 2025 hay chỉ cần thông báo trong chính sách/nội quy?",
+    "Giám sát có thể chính đáng khi có mục đích rõ, mức vừa đủ và nhân viên được biết trước. — tra: 'được biết trước' có đủ làm căn cứ pháp lý ở Việt Nam không, hay cần đồng ý."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài dạy đúng vai của người được nhờ (không cấp phép, không cấm, làm rõ và chuyển đúng người) và scenario cho thấy câu hỏi về mục đích tự dẫn tới giải pháp không cần giám sát.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, các câu hỏi mẫu nói được thành lời với sếp; một lời giải quiz gọi phương án theo vị trí và cơ chế chỉ được nêu."
+}

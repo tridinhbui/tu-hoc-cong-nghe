@@ -1,0 +1,129 @@
+{
+  "slug": "danh-gia-ba-tru-cot-cua-mot-dich-vu",
+  "id": 1230,
+  "unit": "L042-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì phần lớn thời gian chờ nằm ngoài máy chủ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dựa trên khẳng định 'phần lớn thời gian chờ nằm ngoài máy chủ', nhưng thân bài không hề nói điều này: sections[4] chỉ ra lệnh 'đo từ trình duyệt' và sections[5] chỉ nói các điều chỉnh làm con số xấu đi. Thành phần mạng/DNS/TLS/dựng giao diện chỉ xuất hiện trong explanation của chính câu này. Khẳng định 'phần lớn' cũng không đúng mọi lúc (một API có truy vấn nặng thì phần máy chủ chiếm ưu thế), nên người học suy luận từ thân bài khó chọn được.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[5] (hoặc một câu ở list sections[4]) phần giải thích độ trễ người dùng thấy = mạng + DNS + TLS + máy chủ + dựng giao diện, và nói phần ngoài máy chủ thường lớn với trang web; đổi đáp án thành 'Vì người dùng chờ cả những phần nằm ngoài máy chủ' nếu không muốn khẳng định 'phần lớn'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Đo ba trụ cột trên cùng đơn vị ấy",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề và sơ đồ nói 'ba trụ cột' nhưng bài không một lần gọi tên chúng (hiệu quả tài nguyên, trải nghiệm, vận hành - được dạy ở bài trước chi-so-phi-chuc-nang-la-gi dưới tên 'ba nhóm'). Thân bài chủ yếu bàn chi phí và điểm đo độ trễ/lỗi; trụ cột vận hành chỉ lướt qua ở 'thời gian khôi phục'. Người học không biết 'ba trụ cột' là gì nếu vào thẳng bài này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu ở lead hoặc paragraph đầu nhắc ba trụ cột và nói mỗi bước áp vào trụ cột nào (đơn vị việc cho chi phí, điểm đo cho trải nghiệm, mốc khôi phục cho vận hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Mọi con số phi chức năng chỉ có nghĩa khi chia cho một đơn vị việc",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối không đúng: độ trễ phân vị và tỷ lệ lỗi đã là đại lượng tính trên mỗi yêu cầu, không ai chia p95 cho 'mỗi nghìn yêu cầu'. Mẫu số chỉ cần cho các đại lượng tổng (chi phí, năng lượng, số sự cố). Đoạn này cũng chỉ nêu ví dụ đơn vị mà không giải thích vì sao (phần 'tách hiệu quả khỏi quy mô' chỉ nằm ở explanation câu mở đầu).",
+      "nguon": null,
+      "de_xuat": "Viết 'Mọi con số dạng tổng - chi phí, điện, số sự cố - chỉ có nghĩa khi...' và chuyển lý do tách hiệu quả khỏi quy mô vào chính đoạn này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "So chính dịch vụ ấy tháng này với sáu tháng trước thì luôn có nghĩa",
+      "loai": "ky-thuat",
+      "vi_sao": "'Luôn có nghĩa' bỏ qua giới hạn chính của phương pháp: khi cơ cấu việc thay đổi (yêu cầu nặng hơn, tính năng mới thêm việc vào mỗi yêu cầu) thì chi phí mỗi yêu cầu của cùng dịch vụ cũng không còn so được. Cùng kiểu tuyệt đối hoá xuất hiện ở sections[5] 'Ba điều chỉnh này luôn làm con số xấu đi' - sửa lỗi đo (đếm trùng, lệch đồng hồ) có thể làm số đẹp lên một cách chính đáng.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: 'có nghĩa khi đơn vị việc vẫn là cùng một loại việc'; nêu một câu về trường hợp sửa lỗi đo làm số đẹp lên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Giảm từ 10 xuống 3 triệu (= chia hoá đơn cũ cho lượng yêu cầu mới)",
+      "loai": "dap-an",
+      "vi_sao": "100 / 30 = 3,33, không phải 3. Phép tính ghi kèm không ra đúng con số ghi bên cạnh; người học tính ra 3,33 có thể không nhận ra đây là phương án ứng với nhầm lẫn của mình. Không ảnh hưởng khoá đáp án (6 là đúng).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Giảm từ 10 xuống khoảng 3,3 triệu (= 100 ÷ 30, chia hoá đơn cũ cho lượng yêu cầu mới)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[1]",
+      "quote": "Một phép đo tự làm mình đẹp lên là một phép đo đang đo nhầm thứ.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như chép lại câu cuối của paragraph sections[5]. Tương tự ý 'tách hiệu quả khỏi quy mô' lặp ở explanation, closing[0] và keyTakeaways[0]; ý 'ghi ngay dù phép đo lệch' lặp ở callout, flow bước 3 và keyTakeaways[3].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing[1] để thêm góc nhìn (vd. ba câu hỏi ở application áp vào chính báo cáo của đội) thay vì nhắc lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Chi phí tăng hay giảm, tuỳ vào mẫu số",
+      "loai": "quiz",
+      "vi_sao": "Bài tập chỉ cần sửa một biểu thức thành chi_phi[t] / yeu_cau[t], và hint nói gần nguyên văn lời giải. Quiz không có câu đọc mã/dự đoán đầu ra dù bài có mã; cũng không có câu nào chạm tới trụ cột vận hành (thời gian khôi phục tính từ lúc hỏng).",
+      "nguon": null,
+      "de_xuat": "Thêm một tháng có cơ cấu việc khác hoặc yêu cầu tính phần trăm thay đổi; thêm một câu quiz hỏi đoạn mã khởi đầu in gì và vì sao kết luận sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:sections[2].text",
+      "quote": "it is the one step in this lesson that every team skips",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN của paragraph (và heading sections[1] 'Step one separates scale from efficiency') là một đoạn khác hẳn bản Việt hiện tại: đơn vị ví dụ là 'an active user, a request, a processed record' thay cho mỗi nghìn yêu cầu/mỗi triệu bản ghi/mỗi terabyte mỗi tháng, và thêm khẳng định 'every team skips' không có trong bản Việt. Ngoài ra en:quiz[3].options[3] 'Discard the old data, since it was computed a way' bị cụt chữ, en:quiz[1].options[1] cũng bị cắt; en:duration '8 min' khác '13 phút'.",
+      "nguon": null,
+      "de_xuat": "Dịch lại sections[1]-[2] từ bản Việt hiện tại; sửa en:quiz[3].options[3] thành '...computed a way that is no longer used'; đồng bộ duration.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in tổng chi phí 1200.0/1500.0/1800.0 và 'Xu hướng: xấu đi' - trượt như thiết kế."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 3.0/2.5/2.0 và 'Xu hướng: tốt lên', khớp từng ký tự expectedOutput."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại: 100/10=10, 180/30=6, 180/100=1,8 (+80%) đúng; 100/30=3,33 chứ không phải 3."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đường truyền, phân giải tên miền, thiết lập kết nối bảo mật và việc dựng giao diện đều nằm ngoài máy chủ, và cộng lại chúng thường lớn hơn phần máy chủ. — quy tắc 80-90% thời gian ở phía trình duyệt được đo cho tải trang web; có áp được cho độ trễ của một API/dịch vụ nói chung không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mạch ba bước (mẫu số, điểm đo, mốc so) rõ, có bài tập chạy được cho thấy cùng bộ số đổi hướng kết luận khi đổi mẫu số, và flow áp cả quy trình vào một dịch vụ cụ thể.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng hay dùng 'luôn', 'mọi' tuyệt đối hoá không kèm giới hạn, và vài ý lặp lại ở ba-bốn trường."
+}

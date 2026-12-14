@@ -1,0 +1,106 @@
+{
+  "slug": "capstone-bao-cao-de-xuat-cong-cu-cho-nhom",
+  "id": 2259,
+  "unit": "L107-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Khi trình bày, con số nào nên đặt lên đầu báo cáo?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy con số nào đứng đầu báo cáo; ý này chỉ có ở keyTakeaways ('Con số ròng kèm cách đo đứng đầu báo cáo'). Ngược lại, khuôn một trang trong thân bài đặt số ròng ở vị trí thứ tư (sections[3]) và câu trả lời mẫu tốt của aiLab đặt 'Bảng điểm' ở mục 1, 'Số ròng' ở mục 3 (sections[5].responses[0]). Người học theo đúng khuôn của bài sẽ thấy đáp án mâu thuẫn với chính mẫu bài đưa ra.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm vào thân bài một câu nói rõ số ròng kèm cách đo đứng đầu và sắp lại khuôn một trang/câu trả lời mẫu cho khớp, hoặc đổi câu hỏi thành 'con số nào sếp kiểm được' thay vì hỏi vị trí.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[3]",
+      "quote": "Số ròng: phút tiết kiệm sau khi trừ thời gian kiểm lại, kèm cách đo.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài 17 của chặng (chi-phi-that-cua-mot-cong-cu-ai) định nghĩa tiết kiệm ròng có trừ cả 'chi phí quy ra phút' của công cụ. Bài tổng kết chỉ trừ thời gian kiểm lại, và khuôn báo cáo một trang không có dòng chi phí/giấy phép nào, dù lead nói người học đã 'tính chi phí' trong chặng. Một đề xuất công cụ cho nhóm mà không có chi phí là thiếu đúng phần sếp hỏi đầu tiên.",
+      "nguon": null,
+      "de_xuat": "Định nghĩa số ròng khớp bài 17 (trừ cả chi phí công cụ quy ra phút) và thêm dòng chi phí vào khuôn một trang, flow và formula.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "khảo sát chứa thông tin khách nên chỉ dùng bản đã ẩn tên",
+      "loai": "ky-thuat",
+      "vi_sao": "Bỏ tên chưa phải ẩn danh: khảo sát khách thường còn email, số điện thoại, chức danh hay câu trả lời tự do đủ để nhận ra người. Bài trình bày 'bản đã ẩn tên' như biện pháp giảm rủi ro đủ dùng mà không báo giới hạn, trong khi quiz[2] lại dùng 'ẩn danh hoặc dữ liệu giả' — hai mức khác nhau bị dùng như một.",
+      "nguon": null,
+      "de_xuat": "Nói rõ 'bỏ tên và mọi trường nhận diện (email, số điện thoại, nội dung tự do có tên riêng)', hoặc dùng nhất quán 'ẩn danh/dữ liệu giả' và nêu rằng bỏ tên thôi chưa đủ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì đề xuất không có ngày xem lại thì không được coi là báo cáo hoàn chỉnh trong doanh nghiệp",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bác nhiễu này bằng 'một báo cáo không có ngày xem lại vẫn là báo cáo, chỉ là kém chắc chắn hơn', nhưng câu mở đầu của chính bài coi cách kiểm lại sau một tháng là phần 'không thể thiếu', và summary.formula đặt 'lịch kiểm lại' vào điều kiện 'báo cáo duyệt được'. Người học hiểu bài có thể bảo vệ rằng thiếu ngày xem lại thì báo cáo chưa hoàn chỉnh; lời giải tự mâu thuẫn với câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một lý do hình thức rõ ràng sai (vd. 'vì quy định nội bộ bắt mọi báo cáo phải có ngày xem lại') và sửa lời giải để không phủ nhận ý 'không thể thiếu' của câu mở đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[1].text",
+      "quote": "(Có số của bạn nhưng bị viết cho hấp dẫn: giấu chỗ chưa xác nhận về dữ liệu.)",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên mà mọi part trong requires đều 'good'. Người học chọn đúng input và đúng rule nhưng sai format sẽ nhận phản hồi này, nói rằng họ đã viết cho hấp dẫn và giấu rủi ro — điều họ không làm, vì rule họ chọn là 'giữ nguyên dòng rủi ro chưa xác nhận'. Phản hồi gán sai lỗi cho người học.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi cho requires [input, rule] (đúng số, đúng rủi ro nhưng thành bài văn dài khó kiểm) đặt trước phản hồi chỉ requires [input].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Chọn ba việc thật và viết bốn tiêu chí.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một chuỗi bước (việc thật → tiêu chí → chấm → rủi ro → đề xuất + kiểm lại) xuất hiện ở diagram, sections[3] list, sections[4] flow, sections[8] list, summary.formula, keyTakeaways và explanation câu mở đầu. sections[8] gần như chép lại flow ngay phía trên, không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc thay sections[8] bằng một khối mới (vd. một báo cáo mẫu một trang đã điền), viết lại keyTakeaways/closing sao cho thêm ý thay vì lặp khuôn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một trang báo cáo gồm những gì",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, dạng nhãn chứ không phải mệnh đề, và không có khối paragraph nào. Vì sao mỗi phần thuyết phục sếp (vì sao tiêu chí phải viết trước, vì sao ghi cả điểm yếu, vì sao cần ngưỡng dừng) chỉ được nêu trong list/flow hoặc nằm trong lời giải quiz. Sau khi scenario vào mục gập, comparison → list → closing đứng liền nhau không có đoạn nối; feynman ở sections[1] cũng nằm trong mục gập nên phép so sánh chọn xe phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Thêm 2–3 heading mệnh đề (vd. 'Tiêu chí viết sau là tiêu chí chỉnh cho khớp kết luận', 'Điều chưa xác nhận vẫn phải lên trang') mỗi heading kèm một paragraph giải thích; đặt paragraph nối giữa comparison và list cuối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì công cụ tự đổi hoàn toàn sau đúng ba mươi ngày dùng",
+      "loai": "quiz",
+      "vi_sao": "Vài nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3): 'công cụ tự đổi hoàn toàn sau đúng ba mươi ngày', 'sếp chỉ đọc báo cáo khi có đúng ba việc' (quiz[0]), 'Giấu chuyện dữ liệu để báo cáo trông chắc chắn' (quiz[2]). Chúng bị loại ngay, biến câu bốn phương án thành câu hai–ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Vì buổi thử ban đầu đã đủ chứng minh, kiểm lại chỉ để báo cáo trông kỹ' hay 'Vì sau một tháng giá gói sẽ thay đổi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "chi-phi-that-cua-mot-cong-cu-ai", "noi_dung": "Bài 17 tính tiết kiệm ròng = số lần x (phút tự làm - phút làm với AI - phút kiểm lại) - chi phí quy ra phút; bài tổng kết định nghĩa số ròng chỉ trừ thời gian kiểm lại và bỏ chi phí công cụ khỏi báo cáo."}
+  ],
+  "diem_manh": "Tình huống (scenario) về rủi ro dữ liệu chưa xác nhận dạy đúng lựa chọn giữa giấu rủi ro và hoãn cả báo cáo, gắn trực tiếp với việc người học sẽ làm.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài gần như toàn khối liệt kê lặp cùng một khuôn năm bước, không có đoạn văn giải thích nên đọc như mục lục hơn là lời giảng."
+}

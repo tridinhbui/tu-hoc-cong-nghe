@@ -1,0 +1,131 @@
+{
+  "slug": "phong-kham-thay-ten-that-bang-ma-truoc-khi-nho-ai",
+  "id": 2196,
+  "unit": "L101-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].segments[4].text",
+      "quote": "Tổng cộng bảng có 7 lịch hẹn, lịch cuối là KH08 lúc 16:00.",
+      "loai": "dap-an",
+      "vi_sao": "Năm đoạn của bản nháp nêu tám mã khác nhau (KH01–KH08), nên câu 'có 7 lịch hẹn' là một lỗi đếm của AI, đúng loại lỗi khối này dạy bắt. Đoạn này không có trường error, nên người học bấm vào nó bị chấm là 'bắt nhầm' dù họ đọc đúng; khối vẫn cho qua vì chấp nhận một lần bắt nhầm, nhưng phản hồi hiển thị là sai.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Tổng cộng bảng có 8 lịch hẹn' (hoặc biến nó thành lỗi có chủ đích với trường error giải thích phép đếm).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Việc mã tự đặt hay AI đặt không phải vấn đề",
+      "loai": "ky-thuat",
+      "vi_sao": "Muốn AI đặt mã thì phải đưa tên thật cho AI trước, tức là đúng việc bài dặn tránh; chính flow (sections[4].steps[2].detail) ghi 'KH01, KH02 do bạn tự đặt'. Lời giải nói ai đặt mã không quan trọng nên dạy ngược lại bước đó, có thể dẫn người học nhờ AI tạo mã từ bảng thật.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Mã do AI đặt thì AI đã thấy tên thật, nên mã phải do bạn tự đặt; nhưng đó không phải lý do phải hỏi quy định.' Giữ ý 'không có độ dài tiêu chuẩn'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Trước khi gửi bảng đã sắp xếp, chị hỏi quản lý xem cách này có được phép không.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ cho thấy chị đã đưa bảng cho AI sắp xếp xong rồi mới hỏi quản lý, trong khi flow bước cuối của chính bài là 'Hỏi quản lý rồi mới dán' và bài 2197 kết bằng 'Hỏi trước, dùng sau'. Nút kết thúc 'good' của scenario (sections[8].nodes.good.text) cũng chỉ 'ghi lại một câu hỏi cho quản lý' sau khi đã dùng AI. Ví dụ mẫu dạy đúng thứ tự sai.",
+      "nguon": null,
+      "de_xuat": "Đưa việc hỏi quản lý lên trước khi dán ('Chị hỏi quản lý trước, được đồng ý rồi mới dán bảng đã đổi mã'); sửa nút good của scenario tương tự.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.label",
+      "quote": "Ẩn danh đúng cách",
+      "loai": "ky-thuat",
+      "vi_sao": "Thay tên bằng mã và giữ bảng tra là ẩn danh giả (pseudonymization): dữ liệu vẫn nối về người được và vẫn là dữ liệu cá nhân. Bài 2710 dạy đúng điều đó, còn bài này gọi chính cách làm ấy là 'ẩn danh' và 'ẩn danh đúng cách' ngay ở tiêu đề và bảng so sánh. Bài có nói 'chỉ giảm chứ không xoá rủi ro' nên không dẫn tới làm sai ngay, nhưng thuật ngữ mâu thuẫn bài khác.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành 'Thay mã đúng cách' / 'ẩn danh giả (pseudonymization)', và thêm một câu: bảng đã đổi mã vẫn là dữ liệu cá nhân.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "Bấm vào những câu có vẻ AI tự bịa ra thêm, rồi nộp.",
+      "loai": "su-pham",
+      "vi_sao": "Khối thực hành duy nhất người học thấy luyện bắt chi tiết AI bịa, không luyện kỹ năng chính của bài là chọn cột nào bỏ, cột nào đổi mã. Kỹ năng đó chỉ được luyện trong scenario, nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thay nội dung aiLab bằng một bảng mẫu có các cột (tên, SĐT, ngày sinh, lý do khám, giờ, dịch vụ) và cho người học đánh dấu cột cần bỏ, cột cần đổi mã; giữ nguyên vị trí khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao chỉ đổi mỗi cột tên thì chưa đủ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần nhìn thấy là heading, một đoạn ba câu, flow, aiLab, comparison, callout, list, closing. Cơ chế nhận ra người qua cột gián tiếp (giờ hiếm, dịch vụ đặc thù) chỉ được nêu trong một câu, không giải thích vì sao ghép vài cột lại chỉ ra một người.",
+      "nguon": null,
+      "de_xuat": "Thêm heading thứ hai và một đoạn giải thích cơ chế ghép cột (ví dụ: chỉ một người khám nha lúc 7:00 thứ Hai).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[1]",
+      "quote": "Bước 2 - Thay tên bằng mã bạn tự đặt.",
+      "loai": "bien-tap",
+      "vi_sao": "Danh sách bốn bước chép lại flow sections[4] gần như nguyên ý, và đứng liền khối closing (hai khối liệt kê liền nhau, trái luật hình dạng 1). Câu closing 'Mã cho AI thấy khung, bảng tra ở lại với bạn.' cũng trùng feynman.oneLiner và summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc thay list bằng một đoạn nêu sai lầm thường gặp; viết lại closing để thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Giữ nguyên, nhưng đổi chữ in thường sang in hoa cho khác",
+      "loai": "quiz",
+      "vi_sao": "Một số nhiễu không phải sai lầm thật mà là phương án loại ngay (cùng loại: quiz[2].options[0] 'mã dài ít nhất mười ký tự', quiz[4].options[2] 'xoá một nửa số dòng'), làm câu bốn lựa chọn thành hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Viết tắt lý do khám (THA, ĐTĐ) là đủ che' hoặc 'Giữ lại vì đã bỏ số điện thoại rồi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Thay tên và số bằng mã ngẫu nhiên là bước giảm rủi ro rất rẻ.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài gọi mã là 'ngẫu nhiên' (cả diagram[1]) nhưng mọi ví dụ là KH01, KH02 theo thứ tự; nếu đánh số theo thứ tự bảng gốc (vd. đã xếp theo tên) thì thứ tự mã vẫn lộ thông tin.",
+      "nguon": null,
+      "de_xuat": "Ghi 'mã do bạn tự đặt, không theo thứ tự tên' hoặc bỏ chữ 'ngẫu nhiên'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "an-danh-that-va-an-danh-gia-thay-ten-bang-so-co-du-khong",
+      "noi_dung": "Bài 2710 gọi thay tên bằng mã là 'ẩn danh giả' và nói bảng đối chiếu mã - tên vẫn là dữ liệu cá nhân; bài này gọi cùng cách làm là 'Ẩn danh tài liệu' và 'Ẩn danh đúng cách'."
+    },
+    {
+      "slug": "phong-kham-hoi-quan-ly-truoc-khi-dung-ai-ve-quy-dinh",
+      "noi_dung": "Bài 2197 dạy 'Hỏi trước, dùng sau'; realWorldExample và nút good của scenario bài này cho thấy dùng AI trước rồi mới hỏi quản lý."
+    }
+  ],
+  "diem_manh": "Tình huống quầy lễ tân cụ thể, phép so sánh dán nhãn hộp gửi kho khớp đúng cơ chế mã và bảng tra, và bài nói rõ mã chỉ giảm chứ không xoá rủi ro.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng nói với đồng nghiệp; nhưng ý chính lặp ở năm vị trí và phần thân nhìn thấy chỉ có một heading nên đọc như một tờ quy trình hơn là một mạch giải thích."
+}

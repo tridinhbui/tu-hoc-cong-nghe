@@ -1,0 +1,137 @@
+{
+  "slug": "uoc-luong-thoi-gian-va-cai-bay-lac-quan",
+  "id": 2042,
+  "unit": "L086-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "23 ngày (5 × 40 ÷ 22 rồi nhân thêm cho chắc ăn)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi kèm không ra 23: 5 × 40 ÷ 22 ≈ 9,09; nhân hệ số thêm lần nữa (như explanation nói 'nhân hệ số thêm lần nữa') ra 5 × 1,818² ≈ 16,5. 23 chỉ ra được bằng 40 − 22 + 5. Người học tính lại sẽ thấy phương án và lời giải tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành '16,5 ngày (5 × 1,8 × 1,8, tính hệ số hai lần)' cho khớp lời giải, hoặc '23 ngày (5 + 40 − 22, cộng chênh lệch tổng)' và sửa câu tương ứng trong explanation.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Câu đầu tiên quy lỗi và khiến đội phòng thủ.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí trong quiz (bị balanceLessonQuizzes đảo). Ngay trong tệp dựng, options[0] là 'Có thể nói con số lớn hơn...' chứ không phải câu quy lỗi ('Sao lần này lại nói ba ngày...' ở options[1]), nên lời giải đang chỉ sai câu.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Câu \"Sao lần này lại nói ba ngày...\" quy lỗi...'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thực tế luôn có những lần chờ và sửa, nên số thật thường dài hơn. Thuật ngữ mới duy nhất ở đây là hệ số hiệu chỉnh",
+      "loai": "su-pham",
+      "vi_sao": "Bẫy lạc quan chỉ được nêu trong một đoạn; không nêu tên gốc planning fallacy, không giải thích vì sao người làm không tự học từ lần trước, và không nói giới hạn của hệ số (mẫu nhỏ, một việc ngoại lệ như Việc A lệch 3 lần kéo cả hệ số, việc khác loại).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: tên planning fallacy, vì sao biết lần trước trễ vẫn không sửa được cảm giác, và khi nào hệ số không dùng được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Báo sếp một khoảng kèm cơ sở, không hứa con số chính xác.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy 'báo một khoảng' nhưng mọi ví dụ chỉ đưa một số điểm ('khoảng 9 ngày'); không cho cách lấy khoảng từ chính bảng số liệu (vd. hệ số thấp nhất 1,5 và cao nhất 3 trong chart cho khoảng 7,5-15 ngày). Bài liên quan uoc-luong-va-vi-sao-no-sai dạy 'nói theo khoảng, kèm lý do của từng đầu'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu dùng biên độ của sáu việc để ra khoảng, hoặc đổi takeaway thành 'nói số kèm cơ sở'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Tổng ước lượng 22 ngày, tổng thực tế 40 ngày, hệ số khoảng 1,8.",
+      "loai": "su-pham",
+      "vi_sao": "Chart đúng số liệu (đã cộng lại: 22 và 40) nhưng không ai đọc nó: thân bài không nhắc Việc A lệch gấp ba hay việc B, E gần đúng, nên khối hình không phục vụ ý 'việc lệch nhiều nhất' mà list và quiz[4] dựa vào.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu sau chart chỉ ra Việc A là việc lệch nhiều nhất và vì sao nên hỏi đội về nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[2]",
+      "quote": "Nhân hệ số vào con số mới, làm tròn lên số ngày nguyên.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với scenario s2 ('ba ngày thành khoảng năm ngày rưỡi') và realWorldExample (5 × 1,8 'được 9 ngày', không làm tròn lên 10).",
+      "nguon": null,
+      "de_xuat": "Thống nhất một cách làm tròn trong cả bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Họ không biết đếm ngày nên tính sai số ngày nghỉ và làm việc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, gần vô nghĩa; 'Họ cố tình nói thấp để bị giao thêm việc cho nhiều hơn' cũng có logic ngược. Câu chỉ còn hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận thật, vd. 'Họ chưa đủ kinh nghiệm; người làm lâu năm ước lượng sát hơn hẳn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Bẫy lạc quan",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Vd. 'Ước lượng kể kịch bản suôn sẻ, thực tế thì không'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[0].options",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: 40/22=1,818; 5×40/22=9,09 (khớp 'Khoảng 9'); 5/1,818=2,75 (khớp 2,8); 5+1,8=6,8 (khớp); 5×1,818²=16,5 ≠ 23 (lệch)."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "2+3+4+5+6=20; 30/20=1,5; 4×1,5=6; 4+1,5=5,5; 4/1,5=2,67≈2,7."
+    },
+    {
+      "where": "sections[4].data",
+      "ket_qua": "khop",
+      "ghi_chu": "Ước lượng 3+2+5+4+2+6=22, thực tế 9+3+8+7+3+10=40, khớp caption."
+    },
+    {
+      "where": "sections[9].nodes.s2.text",
+      "ket_qua": "khop",
+      "ghi_chu": "3×1,818=5,45 ≈ năm ngày rưỡi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "uoc-luong-va-vi-sao-no-sai",
+      "noi_dung": "Bài kia dạy ước lượng theo khoảng kèm lý do từng đầu; bài này nói 'báo một khoảng' nhưng mọi ví dụ chỉ đưa một số điểm. Không mâu thuẫn đáp án, chỉ lệch cách trình bày."
+    }
+  ],
+  "diem_manh": "Một phép tính hệ số đơn giản, có chart số liệu thật cộng đúng và các phương án nhiễu mang đúng phép tính sai người học hay làm (cộng thay nhân, chia ngược).",
+  "giong_van": "Câu ngắn, ví dụ người bạn hẹn muộn dễ nhớ; heading dạng nhãn và cơ chế tâm lý chỉ một đoạn khiến bài mỏng."
+}

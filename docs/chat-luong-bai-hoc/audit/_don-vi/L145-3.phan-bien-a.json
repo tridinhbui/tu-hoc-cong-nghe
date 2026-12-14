@@ -1,0 +1,10 @@
+[
+ {
+  "slug": "cong-thuc-chay-dung-nhung-ket-qua-sai-dong-cuoi-bi-bo-qua",
+  "where": "realWorldExample.description",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Lỗi có thật: realWorldExample tự neo vào ví dụ của bài (\"con số 200 và 240 lấy theo đúng ví dụ của bài học\"), mà ví dụ đó có dòng tiêu đề, dữ liệu dòng 2-241, công thức D2:D200 (scenario: \"dữ liệu đến dòng 241\"). Theo khung đó số dòng thiếu là 41, đúng như quiz[2], practicePrompt và scenario; con số 40 chính là đáp án mà quiz[2] gọi là lỗi quên dòng tiêu đề. Tuy vậy mức High bị thổi phồng: câu \"40 dòng cuối\" đọc được theo nghĩa lỏng là 40 dòng dữ liệu chưa dán (240 - 200 = 40, đúng), hoặc theo bảng không tiêu đề D1:D200 (cũng 40); realWorldExample không nêu D2 hay dòng tiêu đề. Quiz[2] nêu rõ vị trí dòng nên người học tính cẩn thận vẫn ra 41; thiệt hại là bài tự mắc đúng lỗi lệch một mà nó dạy, không phải câu chấm sai trực tiếp.",
+  "bang_chung": "Python: dữ liệu dòng 2..241 (240 dòng), vùng D2:D200 -> bỏ sót 41 (dòng 201-241). 200 dòng dán đầu chiếm dòng 2..201, còn 40 dòng chưa dán. Đọc không tiêu đề (dòng 1..240, D1:D200) -> thiếu 40. quiz[2].explanation: \"Đáp án 40 quên dòng tiêu đề chiếm dòng 1\"."
+ }
+]

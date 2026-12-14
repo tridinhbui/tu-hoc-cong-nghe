@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "sao-luu-chua-khoi-phuc-thu-thi-chua-phai-sao-luu-cua-ban",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Đúng và thực hành tốt (flow 20 phút, aiLab soát lỗi, scenario, sim db-restore), nhưng thân bài chỉ có một heading, lý do bản sao lưu hỏng (sai phạm vi, trống, cũ) chỉ được nêu chứ không giải thích, đoạn văn ngụ ý thời gian chờ khôi phục quyết định tần suất sao lưu, và việc lưu ở nơi khác (quiz[4]) chỉ được dạy trong feynman bị gập. Quiz có nhiều phương án nhiễu không phải sai lầm thật ('tự ghi đè lên nhau', 'luôn hỏng sau một tuần'), quiz[3] lộ đáp án vì đó là phương án ngắn nhất (32 so với khoảng 57 ký tự), và closing chép gần nguyên summary.keyIdea."
+  }
+]

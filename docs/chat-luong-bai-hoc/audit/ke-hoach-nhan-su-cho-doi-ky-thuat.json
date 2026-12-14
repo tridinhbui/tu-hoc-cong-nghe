@@ -1,0 +1,138 @@
+{
+  "slug": "ke-hoach-nhan-su-cho-doi-ky-thuat",
+  "id": 1512,
+  "unit": "L067-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[1]",
+      "quote": "Vì cần biết chính xác chi phí lương để lập ngân sách cho từng quý trong năm",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao kế hoạch nhân sự phải lập theo từng vị trí và tháng vào làm?' không giới hạn ở năng lực; biết chi phí lương theo quý (phương án 1) và cơ cấu lương theo vị trí (phương án 2: 'Vì mỗi vị trí có mức lương khác nhau nên tổng chi phí phụ thuộc vào cơ cấu') đều là lý do đúng và phổ biến để lập theo từng vị trí và tháng. Người hiểu bài bảo vệ được cả hai.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi ('...để cam kết tiến độ dựa được vào nó?') hoặc thay hai nhiễu bằng sai lầm thật, vd. 'Vì tuyển theo đợt cố định nên tháng vào làm đã biết trước'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì cam kết với người lao động ràng buộc pháp lý",
+      "loai": "quiz",
+      "vi_sao": "Ràng buộc pháp lý (báo trước, trợ cấp khi chấm dứt hợp đồng) là lý do có thật khiến khoản nhân sự khó đảo ngược; chính explanation thừa nhận 'Ba lý do kia đều là chi phí đo được' tức đều đúng. Câu hỏi 'Vì sao ... khó đảo ngược hơn' không giới hạn ở lý do khác biệt nhất, nên đây là nhiễu cũng đúng. Đáp án còn kèm vế 'còn dừng một dự án thì không' là khẳng định quá tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Điều gì làm cắt giảm nhân sự tốn hơn mọi con số trong bảng tính?' hoặc thay nhiễu bằng một hiểu lầm sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Tỷ lệ nghỉ việc dự kiến để tính số vị trí cần tuyển thay thế trong kỳ",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Con số nào nên xuất hiện trong kế hoạch bên cạnh số người?' không giới hạn; tỷ lệ nghỉ việc và mức lương từng vị trí (options[1]) đều nên có trong kế hoạch nhân sự, explanation tự thừa nhận 'Ba phương án kia đều cần cho ngân sách'. Hơn nữa nghỉ việc làm giảm năng lực, nên câu 'hai con số duy nhất mà mọi cam kết về tiến độ thật sự phụ thuộc vào' trong explanation là sai.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi vào cam kết tiến độ như practicePrompt đã làm, và bỏ chữ 'duy nhất' khỏi explanation hoặc thay nhiễu nghỉ việc bằng một con số không quyết định tiến độ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Giúp rút ngắn tiến độ nếu chia nhỏ được việc",
+      "loai": "quiz",
+      "vi_sao": "Brooks chính ông thừa nhận việc chia được hoàn toàn, không cần trao đổi thì thêm người có rút ngắn; 'Phụ thuộc giai đoạn và độ phức tạp còn lại' cũng là câu một người hiểu có thể bảo vệ. Đáp án đúng lại dài 72 ký tự so với 38-45 của ba nhiễu, là phương án dài nhất duy nhất (luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thành sai lầm dứt khoát (vd. 'Rút ngắn tiến độ tương ứng với số người thêm, vì việc được chia đều') và đưa bốn phương án về cùng dải độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Người là khoản lớn nhất trong gần như mọi kế hoạch kỹ thuật, và là khoản chậm nhất để điều chỉnh theo cả hai chiều.",
+      "loai": "bien-tap",
+      "vi_sao": "Lead lặp gần nguyên văn câu đầu của whyItMatters; ý 'không tuyển được là kịch bản thường gặp, không phải rủi ro hiếm' cũng lặp ở quiz[2].explanation, keyTakeaways[2] và application.secondary.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để nêu câu hỏi bài sẽ trả lời (khoảng trễ giữa ngày duyệt và ngày có năng lực).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Từ ngày duyệt tới ngày có năng lực",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ một heading; comparison (sections[3]) và list (sections[4]) là hai khối liệt kê liền nhau không có đoạn nối; phần bất đối xứng cắt giảm chỉ nằm trong callout không có heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần đường cong chữ J và phần bất đối xứng; chèn một câu nối giữa comparison và list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "Năng lực thật chỉ tính từ tháng tự chủ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thân bài nhấn mạnh 'Năng lực giảm trước khi tăng, vì người kèm phải dừng việc của họ', nhưng mô hình trong bài tập và biểu đồ coi đóng góp trước tháng tự chủ bằng 0 và không trừ thời gian người kèm, tức không thể hiện đường chữ J. Giới hạn này không được nói ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào task hoặc caption: mô hình bỏ qua thời gian người kèm mất đi, nên năng lực thật còn thấp hơn con số in ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].hints[0]",
+      "quote": "Chỉ tính từ tháng tự chủ, tức biến tu_chu.",
+      "loai": "su-pham",
+      "vi_sao": "Lời giải là đổi một tên biến (vao → tu_chu) và hint đầu nói thẳng tên biến đó, nên bài tập gần như chép được; không có phần nào buộc người học tự lập mô hình.",
+      "nguon": null,
+      "de_xuat": "Yêu cầu thêm một bước phụ thuộc vào hiểu, vd. tính năng lực khi vị trí khó nhất không tuyển được, hoặc trừ một tháng-người cho người kèm mỗi vị trí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Một vị trí được duyệt vào tháng Ba có thể đóng góp được nửa năm",
+      "loai": "ky-thuat",
+      "vi_sao": "Đoạn sections[2] nói vị trí 'duyệt đầu năm' mới đóng góp nửa năm; với giá trị mặc định của biểu đồ (tuyển 3, tự chủ 3) vị trí duyệt tháng Ba chỉ đóng góp 4 tháng. Hai con số trong cùng bài không khớp nhau.",
+      "nguon": null,
+      "de_xuat": "Viết 'Một vị trí được duyệt vào tháng Một...' cho khớp đoạn thân bài và biểu đồ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: in 27 tháng-người, 75%."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 36 / 16 / 44%, khớp expectedOutput (7+6+3+0=16)."
+    },
+    {
+      "where": "sections[7] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "max(0, 12-x+1-tuyen-tuchu) nhất quán với mô hình bài tập; không NaN ở hai đầu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế hai khoảng trễ chồng nhau (tuyển, tự chủ) được nối thẳng vào một bài tập Python đếm tháng-người chạy đúng và một biểu đồ cùng mô hình.",
+  "giong_van": "Câu rõ, ít thuật ngữ, giọng tự nhiên; nhưng thân bài mỏng, lead chép whyItMatters và một ý lặp ở bốn trường."
+}

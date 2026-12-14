@@ -1,0 +1,117 @@
+{
+  "slug": "bien-tap-tieu-de-nhieu-phuong-an-de-chon",
+  "id": 2202,
+  "unit": "L102-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "Người duyệt bảo đổi \"thứ Hai 14/10\" cho khớp ngày trong nội dung.",
+      "loai": "su-pham",
+      "vi_sao": "Kịch bản tự mâu thuẫn: ở s2 người học vừa chọn 'tiêu đề nêu đúng ngày áp dụng', vậy mà nhánh tốt lại phải sửa ngày; nhánh bad_skip nói 'bạn đã sửa một chỗ mà quên chỗ kia' trong khi không bước nào cho người học sửa gì. Bài học rút ra từ nhánh đúng bị nhoè.",
+      "nguon": null,
+      "de_xuat": "Hoặc cho s2 chọn tiêu đề có ngày AI tự đặt và để người duyệt bắt, hoặc đổi kết thúc tốt thành người duyệt xác nhận tiêu đề khớp nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vì sao tiêu đề giật gân phản tác dụng",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất cho cả bài; flow, comparison, callout, scenario, list không có heading dẫn mạch.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow ('Xin mười hướng khác nhau rồi loại bằng một câu nội dung thật') và trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 3 - Loại tiêu đề giật gân và tiêu đề có chi tiết không có thật.",
+      "loai": "bien-tap",
+      "vi_sao": "List chép lại flow sections[4], diagram và keyTakeaways, đứng sát closing: hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph về điều flow chưa nói, vd. khi nào tiêu đề chung chung lại là lựa chọn đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "AI không biết điều đó nên hay cho ra những phương án nghe hấp dẫn nhưng không đúng.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ nêu, và lý do đưa ra mơ hồ: vì sao AI ra tiêu đề giật gân (bắt chước kiểu tiêu đề phổ biến, được hỏi 'hấp dẫn' thì đẩy chữ mạnh) không được giải thích, nên người học không biết lời dặn nào chặn được nó.",
+      "nguon": null,
+      "de_xuat": "Nói rõ AI viết theo khuôn tiêu đề nó gặp nhiều nhất, và lời dặn 'không dùng chữ sốc/khẩn, chỉ dùng thông tin có trong nội dung' là cách chặn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Dùng chữ như \"sốc\", \"khẩn\", \"bí mật\" trong khi email chỉ là thông báo thường",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dài 76 ký tự, gần gấp đôi ba nhiễu (43–51) và là phương án duy nhất có ví dụ trong ngoặc kép; ba nhiễu đều mô tả tiêu đề tốt nên câu chọn được không cần hiểu bài (luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết dài một nhiễu bằng sai lầm thật, vd. 'Tiêu đề có ghi ngày và tên phòng ban nên chắc đã thêm chi tiết AI bịa ra'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì công ty quy định mỗi email phải cân nhắc ít nhất mười tiêu đề",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'Vì phương án AI đưa ra đầu tiên luôn là phương án kém nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Tiêu đề đầu hứa hệ thống sập hoàn toàn",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi ai đó sắp lại phương án.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Tiêu đề \"Hệ thống sập hoàn toàn\" hứa...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s3.text",
+      "quote": "Từ thứ Hai 14/10, giờ làm việc bắt đầu 8 giờ 30",
+      "loai": "bien-tap",
+      "vi_sao": "14/10/2026 là thứ Tư (thứ Hai là năm 2024); ví dụ mẫu về tiêu đề 'trung thực' tự ghi sai thứ.",
+      "nguon": null,
+      "de_xuat": "Bỏ ngày tháng cụ thể hoặc dùng ngày khớp thứ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong question; đã đọc kiểm cấu trúc aiLab và scenario (mọi nhánh đi tới ending, không vòng lặp)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Nối được ý tiêu đề giật gân với chi phí niềm tin dài hạn, và quiz[4] dạy một kỹ thuật prompt cụ thể (mỗi tiêu đề một hướng) chứ không chỉ khẩu hiệu.",
+  "giong_van": "Ngắn gọn, dễ đọc, ví dụ biển cửa hàng hợp; realWorldExample có câu gượng ('tăng rõ rệt so với lần trước theo cảm nhận của phòng')."
+}

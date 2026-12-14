@@ -1,0 +1,106 @@
+{
+  "slug": "doc-nhat-ky-loi-cua-san-pham-dang-chay",
+  "id": 2596,
+  "unit": "L141-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Chỉ dòng đầu nói việc khách đang bị chặn thật sự, nên cần hành động ngay.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí ('dòng đầu'); trong tệp dựng, đáp án đúng nằm ở options[1], còn options[0] là 'Thông tin: người dùng đăng nhập thành công lúc 9:02'. Người học đọc lời giải sẽ thấy nó chỉ vào một dòng thông tin bình thường.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Chỉ dòng lỗi không ghi được dữ liệu nói việc khách đang bị chặn...'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Phần lớn nhật ký chia dòng thành ba mức: thông tin (việc bình thường), cảnh báo (có gì đó lạ nhưng vẫn chạy) và lỗi (có việc làm không xong).",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy đọc nhật ký nhưng thân bài không cho thấy một dòng nhật ký thật nào (dấu thời gian, mức INFO/WARN/ERROR, thông điệp). Nhãn mức chỉ có bản tiếng Việt, trong khi khối sim yêu cầu 'grep ERROR' — người học gặp từ ERROR lần đầu ở bài tập.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code (text) 6–8 dòng nhật ký mẫu có INFO/WARN/ERROR và một lỗi lặp, giữ thuật ngữ gốc kèm nghĩa; đặt sau khối paragraph này, trước aiLab — nhưng chèn khối trước khối thực hành bị cấm, nên thay vào chính sections[3] hoặc sections[4].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba mức bạn sẽ gặp",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn, không phải mệnh đề; feynman đứng trước heading đầu, flow nằm sau hai khối thực hành. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho từng bước lập luận (lọc theo mức → đọc dòng trước lỗi → lỗi lặp là một nguyên nhân → gửi gì cho kỹ thuật).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bạn chỉ cần nhớ ba mức này và cách lọc theo chúng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế chỉ được nêu: vì sao dòng ngay trước lỗi thường chứa nguyên nhân, vì sao một lỗi lặp gần như chắc là một nguyên nhân gốc — chỉ có một câu trong flow/quiz. Không nêu giới hạn (lỗi thật có thể nằm ở dòng cảnh báo trước đó, hoặc ở dịch vụ khác).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích chuỗi nhân quả và một trường hợp lọc theo mức lỗi bỏ sót nguyên nhân.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Sản phẩm đang làm việc tốt vì ghi nhiều dòng",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu gần như vô nghĩa với câu hỏi về lỗi lặp 40 lần; bị loại ngay, câu còn ba lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một hiểu lầm thật, ví dụ 'Lỗi đã tự khỏi vì nhật ký vẫn tiếp tục ghi dòng mới'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Giờ xảy ra lỗi, vì người kỹ thuật không cần giờ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, không phải sai lầm người học thường mắc; cùng câu có 'Nội dung dòng lỗi, vì họ sẽ tự tìm lại' cũng yếu.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu thật như 'Các dòng thông tin trước lỗi, vì chúng chỉ là việc bình thường'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Đọc nhật ký là tìm dòng hỏng và hoàn cảnh quanh nó.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng feynman.oneLiner ('đọc dòng hỏng và hoàn cảnh quanh nó') và summary.keyIdea; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm hệ quả, ví dụ vì sao một báo cáo có giờ + số lần + dòng lỗi rút ngắn thời gian tìm nguyên nhân.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đã đối chiếu nhiệm vụ 'log-errors' trong lib/tools/terminal/missions.ts: kiểm grep, chuyển hướng, tệp chứa đúng các dòng ERROR; LOG_DIR=/var/log/myapp khớp đường dẫn trong task."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab soát bản tóm tắt nhật ký AI bịa nguyên nhân và số đơn là bài tập sát việc thật, và mọi phương án đều dạy kiểm chứng với nhật ký gốc.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng bài gần như chỉ có một heading-nhãn và các ý lặp giữa feynman, closing và summary."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-du-an-bang-theo-doi-don-cap-nhat-tu-dong",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗ hổng có thật nhưng bị thổi phồng. Bài mặc định biểu mẫu đã mang trường Mã đơn (sections[4].steps[0], aiLab trigger 'có các trường Mã đơn, Tên, Email, Số tiền') nhưng không chỗ nào nói mã đó phải có TRƯỚC lúc gửi và giữ nguyên giữa hai lần bấm. Biểu mẫu thông thường không có mã đơn sẵn; nguồn 'mã' dễ dùng nhất là ID phản hồi do nền tảng hoặc luồng sinh mỗi lần gửi, và với nguồn đó bước kiểm không bắt được trùng. Đây là điều kiện cốt lõi của chống trùng bằng khoá mà bài bỏ qua, lặp lại ở quiz câu 3, scenario 'full' và closing. Tuy nhiên câu 'không bao giờ bắt được trùng' là quá tay: nếu mã do hệ thống bán hàng cấp hoặc sinh ở trường ẩn lúc tải trang thì bước kiểm chạy đúng, và chính tình huống trong bài ('hai dòng giống hệt') ngầm giả định mã trùng nhau. Bài không sai về nguyên lý, chỉ thiếu điều kiện áp dụng, nên Medium chứ không High.",
+    "bang_chung": "Chạy scratchpad/verify-run/L124-4-a/sim.py: cùng một khách gửi hai lần; mã sinh mỗi lần gửi (uuid) -> 2 dòng (kiểm trùng vô tác dụng); mã có trước khi gửi 'DH-1042' -> 1 dòng. Bài: 'luồng được kích hoạt với các trường Mã đơn, Tên, Email, Số tiền', không nêu nguồn mã."
+  }
+]

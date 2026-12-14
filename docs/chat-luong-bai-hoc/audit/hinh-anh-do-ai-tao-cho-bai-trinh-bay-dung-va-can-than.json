@@ -1,0 +1,92 @@
+{
+  "slug": "hinh-anh-do-ai-tao-cho-bai-trinh-bay-dung-va-can-than",
+  "id": 2272,
+  "unit": "L109-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].question",
+      "quote": "Hình AI tạo một nhóm nhân viên, nhưng một người có sáu ngón tay và chữ trên áo lộn xộn. Nên làm gì?",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án khoá 'hoặc nhờ tạo lại và kiểm kỹ từng chi tiết' ngầm cho phép dùng hình AI một nhóm nhân viên có gương mặt, trái với thân bài ('Không tạo gương mặt giống người thật', aiLab chọn 'Không có chữ, logo hoặc gương mặt') và câu mở đầu (trang đội ngũ phải là ảnh thật).",
+      "nguon": null,
+      "de_xuat": "Đổi bối cảnh câu hỏi sang hình minh hoạ không người (vd. bàn làm việc có chữ lộn xộn trên màn hình), hoặc thêm vào đáp án điều kiện 'nếu trang chỉ minh hoạ ý'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].responses[1].text",
+      "quote": "(Đúng mục đích nhưng chưa dặn tránh chữ và người nên hình có chi tiết sai.)",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock trả phản hồi đầu tiên có mọi requires tốt; responses[1] chỉ cần 'purpose'. Người chọn đúng mục đích và đúng 'Không có chữ, logo hoặc gương mặt' nhưng sai phần ghi chú vẫn nhận câu 'chưa dặn tránh chữ và người' - phản hồi mâu thuẫn với lựa chọn. Tương tự responses[2] tả hình có người và logo khi người học đã chọn tránh chúng.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi cho purpose+avoid (thiếu ghi chú) và cho avoid+label (mục đích mơ hồ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ngón tay, chữ và logo là chỗ hình AI hay sai.",
+      "loai": "thoi-diem",
+      "vi_sao": "Các mô hình tạo ảnh 2025-2026 đã vẽ tay và chữ tốt hơn nhiều; bài 'nhan-ra-anh-do-ai-tao-dau-hieu-co-ban' tự nói ảnh AI 'không còn luôn lộ ra ở những lỗi rõ như sáu ngón tay'. Lời khuyên kiểm chi tiết vẫn đúng, nhưng khẳng định 'hay sai' không kèm điều kiện có thể đã lỗi thời.",
+      "nguon": null,
+      "de_xuat": "Viết 'vẫn là chỗ hình AI dễ sai nhất, dù công cụ mới ít sai hơn - nên vẫn phải soát'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Câu hỏi là: hình này có đang chứng minh điều gì có thật không? Nếu có, dùng ảnh thật.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ nêu quy tắc bằng chứng/minh hoạ; không giải thích vì sao người xem mặc định coi ảnh trông như chụp là thật, cũng không giải thích vì sao hình AI hay sai ở tay/chữ (mô hình học mẫu điểm ảnh, không đếm hay đánh vần). Thiếu ranh giới cho trường hợp lưng chừng (hình 'minh hoạ' có người trông thật).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối giải thích hai cơ chế này và một ví dụ ca lưng chừng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Dùng khi hình chứng minh điều có thật: đội ngũ, sản phẩm, công trình, kết quả. Có thể giản dị, nhưng thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'bằng chứng → ảnh thật, minh hoạ → hình AI có ghi chú' lặp ở diagram, sections[3], list sections[4], flow sections[5], comparison sections[6], summary, keyTakeaways, closing và feynman.oneLiner; list → flow → comparison đứng liền nhau và thân bài chỉ một heading.",
+      "nguon": null,
+      "de_xuat": "Giữ comparison hoặc list, không cả hai; dùng chỗ trống cho cơ chế và ca lưng chừng; thêm heading mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Che chỗ bị lỗi bằng một dấu chấm tròn nhưng vẫn dùng hình đó",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không ai thật sự làm, cùng kiểu quiz[3].options[2] 'Ghi \"Ảnh chụp thực tế\"' (nói dối có chủ ý) - loại trên mặt chữ. Sai lầm thật hay gặp là cắt khung bỏ phần lỗi hay sửa cục bộ rồi không kiểm lại phần còn lại.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'Cắt khung bỏ bàn tay lỗi rồi dùng, không soát phần còn lại'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "\"Ngón tay, chữ và logo là chỗ hình AI hay sai.\" — các công cụ tạo ảnh phổ biến ở 2026-11 còn hay sai tay/chữ tới mức nào?",
+    "\"Người xem có quyền biết hình là dựng hay thật.\" — ở Việt Nam 2026-11 (Luật Trí tuệ nhân tạo / quy định về gắn nhãn nội dung do AI tạo) việc ghi chú hình AI trong tài liệu gửi khách có là nghĩa vụ pháp lý không, hay chỉ là thực hành tốt như bài trình bày?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy tắc một câu hỏi 'hình này có đang chứng minh điều có thật không' dễ nhớ, dùng được ngay và được thực hành qua câu mở đầu, quiz và scenario.",
+  "giong_van": "Câu ngắn, rõ, ví dụ tranh minh hoạ báo chí sát; nhưng cùng một ý lặp ở gần mười vị trí và chỉ có một heading."
+}

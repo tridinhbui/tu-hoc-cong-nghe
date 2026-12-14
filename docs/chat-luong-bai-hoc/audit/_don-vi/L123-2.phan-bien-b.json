@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-thi-diem-nho-hai-tuan-hai-nguoi-mot-viec",
+    "where": "quiz[3].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi không nói kết quả rơi dưới mốc dừng: nó ghi 'chưa rõ ràng: tiết kiệm ít, chưa biết vì sao', tức là tình huống không phân định được, chứ không phải đã chạm mốc dừng. Chính bài dạy kéo dài là một lựa chọn hợp lệ: bước cuối của flow (sections[4].steps[4]) ghi 'quyết định dừng, kéo dài hoặc mở rộng'. Bài kế tiếp (2415) cũng không phủ nhận việc kéo dài, nó dạy 'đạt hai thì thêm hai tuần' và chỉ bỏ khi đạt một hoặc không đạt ngưỡng nào, nên không mâu thuẫn với một câu hỏi không nêu ngưỡng. Ba phương án nhiễu (làm tròn số lên, im lặng, kết luận khi không có số) đều sai rõ, nên đáp án được đánh dấu là phương án đúng duy nhất và không bị đánh dấu sai. Còn lại một chỗ diễn đạt lỏng: cụm 'mốc mới' có thể bị đọc thành dời mốc, đi ngược callout sections[7]. Đây chỉ là vấn đề chữ nghĩa, mức Low, không phải High.",
+    "bang_chung": "lib/lessons-data/du-an-thi-diem-nho-hai-tuan-hai-nguoi-mot-viec.json: sections[4].steps[4].detail = 'Báo đúng số đo được rồi quyết định dừng, kéo dài hoặc mở rộng.'; quiz[3].question = '...kết quả thí điểm chưa rõ ràng: tiết kiệm ít, chưa biết vì sao'; lib/lessons-data/quyet-dinh-dung-bo-hay-cho-them-thoi-gian-bang-ba-dau-hieu.json keyTakeaways: 'đạt một hoặc không thì bỏ; đạt hai thì thêm hai tuần'"
+  },
+  {
+    "slug": "du-an-thi-diem-nho-hai-tuan-hai-nguoi-mot-viec",
+    "where": "quiz[1].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài không giải thích vì sao chỉ chọn một việc để tách tác động của công cụ. Feynman và comparison đưa ra lý do cho phạm vi nhỏ là rủi ro thấp và sếp dễ đồng ý. Flow 'Chọn một việc' chỉ mô tả việc nào nên chọn. Lý do 'không bị lẫn yếu tố khác' chỉ xuất hiện trong lời giải quiz. Thân bài chỉ chạm gần tới ý này qua 'Đo trước... để có mốc so sánh' và keyTakeaway 'Đo trước và sau trên cùng một việc'. Phương án cũng nói quá về quan hệ nhân quả: đo trước-sau trên hai người không loại được hiệu ứng mới lạ hay khối lượng việc thay đổi. Tuy vậy, so với một thí điểm nhiều việc thì đây là một cách giản lược chấp nhận được, và ba phương án nhiễu đều sai rõ, nên người học vẫn chọn đúng được bằng cách loại trừ và không ai bị chấm sai. Lỗi có thật nhưng nhẹ (thiếu phần dạy, diễn đạt tuyệt đối), không đến mức High.",
+    "bang_chung": "lib/lessons-data/du-an-thi-diem-nho-hai-tuan-hai-nguoi-mot-viec.json: sections[3].text bắt đầu 'Một: việc nào. Hai: ai thử.'; sections[4].steps[0].detail = 'Việc lặp lại, tốn thời gian, dùng dữ liệu đã duyệt hoặc dữ liệu giả.'; sections[5].right.text nêu lý do 'Khoản nhỏ, giới hạn rõ... Sếp dễ đồng ý'; quiz[1].explanation = 'Một việc giúp thấy rõ khác biệt trước và sau do công cụ.'"
+  }
+]

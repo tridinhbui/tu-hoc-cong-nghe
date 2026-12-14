@@ -1,0 +1,112 @@
+{
+  "slug": "du-an-quy-trinh-theo-doi-cong-cu-ai-moi-mot-gio-moi-thang",
+  "id": 2419,
+  "unit": "L123-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Mười lăm phút, dùng, bỏ hoặc thêm thời gian, theo ngưỡng đã viết trước khi thử.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tổng kết gộp cả quyết định 'dùng' vào ngay sau một lần thử 25 phút của một người, trong khi chính chặng này dạy quyết định dùng/bỏ đến sau thí điểm hai tuần, hai người, với ngưỡng như 'ít nhất ba người tự dùng không cần nhắc' - thứ không đo được trong 25 phút. realWorldExample còn kể 'hai công cụ được dùng chính thức' từ lịch một giờ này. Người học làm theo sẽ đưa công cụ vào dùng chính thức từ một lần thử ngắn; bài không nói thí điểm diễn ra ngoài giờ hằng tháng.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong paragraph/flow: 25 phút là lần thử sàng lọc; nếu đạt thì bước quyết định là mở thí điểm hai tuần (bài 15) và chỉ chốt 'dùng' theo ngưỡng ở buổi tháng sau; sửa realWorldExample cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Thêm mười phút đầu buổi tháng sau để đọc lại các dòng cũ và xem điều kiện xem lại",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng nới buổi lên 70 phút, ngược với practicePrompt của chính bài ('không phình quá một giờ'); trong khi lịch trong thân bài đã có sẵn bước 'đọc lại điều kiện xem lại của các dòng cũ' trong 10 phút ghi sổ, còn list và scenario lại nói đọc lại 'mỗi quý'. Ba chỗ nói ba nhịp xem lại khác nhau; phương án cũng dài 81 ký tự so với 40-46 của nhiễu (mẹo chọn dài nhất).",
+      "nguon": null,
+      "de_xuat": "Viết lại đáp án thành 'Dùng đúng mười phút ghi sổ để đọc dòng cũ trước khi ghi dòng mới' (nằm trong khung một giờ) và thống nhất nhịp xem lại giữa paragraph, list, scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Mỗi tháng thử đúng một công cụ, cho một việc thật.",
+      "loai": "bien-tap",
+      "vi_sao": "flow → list → comparison đứng liền nhau, list và comparison là hai khối liệt kê không có đoạn nối (luật hình dạng 1). Cả bài chỉ có một heading 'Một giờ chia thế nào' - là nhãn, không thành mạch lập luận; paragraph sections[3] chép lại gần nguyên nội dung flow sections[4].",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề (vd. 'Vì sao một giờ đều thắng hai tuần dồn', 'Phần nào không được cắt'), thay paragraph trùng flow bằng đoạn giải thích vì sao thứ tự thử → ngưỡng → sổ, chèn paragraph nối giữa list và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Theo kịp AI mà không mệt không cần đọc mọi tin hay thử mọi công cụ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế 'nhịp nhỏ và đều giữ được lâu' chỉ được khẳng định và minh hoạ bằng so sánh dọn nhà; bài không giải thích vì sao quy trình nặng bị bỏ (chi phí mỗi buổi, phụ thuộc người hăng hái), khi nào một giờ không đủ (vai trò cần theo sát hơn) hay giới hạn của việc thử một công cụ mỗi tháng. Là bài tổng kết nhưng không cho một phiếu hay một dòng sổ mẫu đã điền để ghép các mảnh của chặng.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn giải thích cơ chế bỏ cuộc và một ví dụ một tháng đã điền (phiếu + dòng sổ + quyết định theo ngưỡng) bằng số cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Nhịp đều và nhỏ thắng cú bứt phá rồi bỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này trùng nguyên văn với câu cuối của explanation (câu mở đầu); cùng ý lặp ở summary.keyIdea, feynman.oneLiner và closing[0]. 'hai tuần hoảng loạn' lặp giữa whyItMatters và feynman.intro.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways[4] và closing để thêm góc nhìn mới (vd. phần nào không được cắt khi thiếu thời gian).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Sếp chỉ cho phép thử công cụ vào ngày đầu tháng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); tương tự 'Viết sổ dài hơn để người đọc thấy hấp dẫn' (quiz[4].options[2]) và 'Chuyển sổ sang công cụ mới cho mọi người chú ý' (quiz[4].options[0]) - bị loại ngay, câu hỏi còn hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu là cách làm sai phổ biến, vd. 'Để dồn ba tháng một lần cho đủ tin rồi thử một thể' hay 'Ghi sổ chi tiết từng thao tác để không sót'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "10 phút",
+      "loai": "quiz",
+      "vi_sao": "Câu chỉ kiểm phép trừ 60 − 50, không cần hiểu bài (đề đã cho sẵn ba con số); đáp án 7 ký tự cạnh ba nhiễu 42-50 ký tự (luật 6) nên là phương án ngắn duy nhất. Toàn bộ quiz không có câu nào hỏi chẩn đoán dựa trên số đo của phiếu hay ngưỡng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu cho một phiếu thử có số (phút tiết kiệm, phút sửa, số lỗi) và ngưỡng viết trước, hỏi quyết định đúng trong 15 phút; nhiễu mang phép tính sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].label",
+      "quote": "Kiểm dữ liệu trước khi thử",
+      "loai": "bien-tap",
+      "vi_sao": "flow có năm bước nhưng khung giờ (paragraph, diagram, summary.formula, application) chỉ chia bốn phần 10+25+15+10; bước kiểm dữ liệu không có phút nào. lead cũng liệt kê 'đề xuất một trang, và buổi chia sẻ' là mảnh được ghép, nhưng hai mảnh này không xuất hiện trong lịch.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ kiểm dữ liệu nằm trong 25 phút thử (vd. 5 phút đầu) và nói đề xuất/buổi chia sẻ xảy ra khi nào (chỉ khi quyết định 'dùng').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[7] scenario", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise. Đã đi tay đồ thị scenario: s1→bad_heavy|s2, s2→good|bad_nosổ, mọi nhánh tới ending, không vòng."},
+    {"where": "quiz[1]", "ket_qua": "khop", "ghi_chu": "Tính lại: 10+25+15=50, còn 10; nhiễu 60−10=50, 60−10−25=25 đúng phép tính ghi kèm."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "du-an-thi-diem-nho-hai-tuan-hai-nguoi-mot-viec", "noi_dung": "Bài 15 dạy quyết định dựa trên thí điểm hai tuần, hai người; bài này cho quyết định 'dùng' ngay sau 25 phút thử của một người."},
+    {"slug": "quyet-dinh-dung-bo-hay-cho-them-thoi-gian-bang-ba-dau-hieu", "noi_dung": "Bài 16 có ngưỡng 'ít nhất ba người tự dùng không cần nhắc' và 'thêm hai tuần' - không đối chiếu được trong buổi 15 phút sau một lần thử."},
+    {"slug": "thu-mot-cong-cu-trong-ba-muoi-phut-bang-mot-viec-that", "noi_dung": "Bài 6 đặt đồng hồ thử 30 phút; bài này cấp 25 phút mà không nói vì sao rút."},
+    {"slug": "so-nhat-ky-cong-cu-da-thu-vi-sao-chon-vi-sao-bo", "noi_dung": "Bài 17 nói hẹn xem lại theo điều kiện, không theo lịch cố định; bài này thêm đọc lại 'mỗi quý' (list, scenario) và 'đầu buổi tháng sau' (quiz[4]) - nhẹ, hai mục đích có thể cùng tồn tại nhưng không được giải thích."}
+  ],
+  "diem_manh": "Biến các mảnh của chặng thành một lịch cụ thể có phút cho từng phần và một việc làm ngay (đặt sự kiện lặp trên lịch), kèm scenario cho thấy vì sao quy trình nặng chết dần.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài mỏng (một heading, paragraph chép lại flow) và ý chính lặp ở năm trường nên đọc như bản tóm tắt hơn là lời giải thích."
+}

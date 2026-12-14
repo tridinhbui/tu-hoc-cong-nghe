@@ -1,0 +1,105 @@
+{
+ "slug": "ban-tra-loi-danh-gia-nay-hong-o-dau",
+ "id": 2087,
+ "unit": "L090-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "openingOptions[2]",
+   "quote": "Nó nhắc đến món cay trong khi khách chưa nói món nào cả trước đó",
+   "loai": "quiz",
+   "vi_sao": "Theo chính quy tắc bài dạy (keyTakeaways[1]: chi tiết bạn không đưa cho AI là chi tiết bịa), nếu khách thật sự chưa nói món nào thì 'món cay' là chi tiết AI bịa — tức phương án nhiễu cũng là một lỗi thật. Đề không cho biết đánh giá gốc nói gì, và lời giải bác nó bằng một câu khó hiểu ('đề bài có thể do bạn đã đưa chi tiết đó').",
+   "nguon": null,
+   "de_xuat": "Ghi rõ trong đề nội dung đánh giá gốc (vd. khách chê 'món cay quá gắt'), hoặc thay nhiễu này bằng một sai lầm không chồng với quy tắc 'chi tiết bịa'.",
+   "muc_do": "High",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "explanation",
+   "quote": "Chuyện món cay chưa chắc là điểm lỗi vì đề bài có thể do bạn đã đưa chi tiết đó.",
+   "loai": "bien-tap",
+   "vi_sao": "Câu lời giải tối nghĩa ('đề bài có thể do bạn đã đưa') và chỉ nói 'chưa chắc', không giải thích được vì sao phương án đó sai.",
+   "nguon": null,
+   "de_xuat": "Viết lại: 'Khách đã chê món cay quá gắt, nên nhắc món cay không phải chi tiết bịa.' sau khi sửa đề.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[3]",
+   "quote": "Đổ lỗi cho khách làm người đọc thấy quán, không thấy khách.",
+   "loai": "bien-tap",
+   "vi_sao": "Câu tối nghĩa, đọc riêng không ra ý (ý định là: người đọc thấy quán chê khách, chứ không xét khách đúng hay sai).",
+   "nguon": null,
+   "de_xuat": "'Đổ lỗi cho khách thì người đọc chỉ thấy quán đang chê khách, không cần biết ai đúng.'",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vấn đề: bản nháp trôi chảy che lỗi",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ có một heading; flow → list → comparison → callout nối nhau không có paragraph (list và comparison liền nhau vi phạm luật hình dạng 1). Cơ chế 'trôi chảy che lỗi' chỉ được nêu trong một đoạn ba câu.",
+   "nguon": null,
+   "de_xuat": "Thêm heading-mệnh đề cho phần dấu hiệu nhận biết (list) và cho phần 'khi chi tiết có thật', kèm một paragraph nối list với comparison.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[3]",
+   "quote": "Thêm chữ 'có thể' để lời hứa nghe không quá chắc chắn",
+   "loai": "su-pham",
+   "vi_sao": "quiz[2] và quiz[4] gần như chép lại quiz[2] và quiz[1] của bài 7 (cùng nhiễu 'thêm chữ có thể', 'đổi mức giảm', 'nêu tên, món, giờ'); bài 8 lặp nội dung bài 7 thay vì tăng độ khó sang việc soát.",
+   "nguon": null,
+   "de_xuat": "Thay bằng câu hỏi chẩn đoán đặc thù của bài: cho một bản nháp 4–5 câu và hỏi câu nào bịa/đổ lỗi.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "summary.formula",
+   "quote": "Mỗi câu hỏi ba điều: đổ lỗi? hứa? chi tiết bịa? Có thì sửa hoặc xoá.",
+   "loai": "bien-tap",
+   "vi_sao": "Bộ ba câu hỏi lặp ở diagram[1], flow steps[1], summary.formula, keyTakeaways[0], quiz[0] và closing.lines[0] gần nguyên văn.",
+   "nguon": null,
+   "de_xuat": "Để closing thêm góc nhìn khác (vd. vì sao xoá tốt hơn làm nhẹ đi).",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[1]",
+   "quote": "Bài sau: khi khách nhắn họ thấy khó chịu trong người sau bữa ăn.",
+   "loai": "su-pham",
+   "vi_sao": "Nối bài sau chỉ bằng câu 'Bài sau…'.",
+   "nguon": null,
+   "de_xuat": "Nối bằng nội dung: tình huống sức khoẻ là nơi một câu hứa hay câu kết luận nguyên nhân gây hậu quả lớn nhất.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "tra-loi-danh-gia-xau-cho-cong-khai",
+   "noi_dung": "Bài 7 chấm đúng bản trả lời công khai 'quán sẽ nhắc lại với ca hôm đó'; bài này (scenario s1) dạy xoá câu nhắc việc nhắc nhở nhân viên hôm đó vì nhân viên bị nêu công khai."
+  }
+ ],
+ "diem_manh": "aiLab spotError với bản nháp thật và danh sách cụm từ báo hiệu ('có lẽ bạn', 'sẽ tặng', 'đã kiểm tra') cho người học công cụ soát cụ thể.",
+ "giong_van": "Câu ngắn, giọng tự nhiên; vài câu tối nghĩa (keyTakeaways[3], lời giải câu mở đầu) và bộ ba câu hỏi lặp ở sáu chỗ."
+}

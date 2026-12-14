@@ -1,0 +1,119 @@
+{
+ "slug": "bam-vao-trich-dan-de-ve-trang-goc",
+ "id": 2285,
+ "unit": "L110-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 3,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 70.0,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[5].task",
+   "quote": "Giả sử bạn đã bấm từng số và đối chiếu: bấm vào các đoạn có vấn đề rồi nộp.",
+   "loai": "su-pham",
+   "vi_sao": "Khối thực hành đầu tiên (khối người học thấy) không đưa nội dung các đoạn gốc [1]-[5], nên người học không thể đối chiếu - đúng kỹ năng bài dạy. Họ chỉ đoán câu nào 'nghe đáng ngờ', ngược với thông điệp 'đừng tin cảm giác'. Đáp án chỉ lộ ra trong phản hồi sau khi bấm. So sánh: aiLab của bài 4 cùng chặng đưa nguyên văn tài liệu vào task.",
+   "nguon": null,
+   "de_xuat": "Thêm vào task nguyên văn ngắn của từng đoạn [1]-[5] (vd. '[2]: Đơn giá trên chưa bao gồm thuế GTGT'), để người học thật sự so câu trả lời với nguồn.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Trợ lý có thể chỉ tới một đoạn có liên quan chung chung mà không nói đúng ý đã viết.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế vì sao trích dẫn lệch ý chỉ được nêu một câu: không giải thích rằng công cụ gắn số theo đoạn được lấy ra rồi mới viết câu trả lời, nên câu trả lời có thể ghép ý từ hai đoạn, đảo hai con số (đúng lỗi trong scenario 45/15 ngày) hay thêm ý không có mà vẫn gắn số.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph sau flow: 'Số nhỏ được gắn vào đoạn mà công cụ lấy ra để viết - không phải vào từng chữ nó viết…', rồi nối sang ba khả năng khớp/lệch/không nhắc.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[2]",
+   "quote": "Chưa có căn cứ, phải tìm lại trong tài liệu",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng là phương án ngắn nhất ở 3/5 câu quiz (quiz[1], quiz[2] ngắn nhất duy nhất; quiz[4] đồng ngắn nhất), cùng câu mở đầu và practicePrompt - 5/7 câu hỏi của bài. Người học loại được bằng mẹo 'chọn câu ngắn nhất'; quiz[1] 43 ký tự cạnh ba phương án 66-69 ký tự, quiz[3] có nhiễu 91 ký tự.",
+   "nguon": null,
+   "de_xuat": "Làm dài đáp án đúng ở quiz[1] bằng chính hành động ('…, tìm lại trong tài liệu hoặc bỏ con số') và rút gọn nhiễu 91 ký tự ở quiz[3].options[1].",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].question",
+   "quote": "Bấm [2] thấy đoạn gốc ở trang 7, trong khi câu trả lời ghi trang 12. Ghi nhận nào đúng?",
+   "loai": "quiz",
+   "vi_sao": "Tình huống trích dẫn ghi lệch trang không được dạy trong thân bài (flow chỉ nói 'Nếu không mở được'). Thực tế lệch trang hay do số trang in khác số trang PDF; lời giải lại gọi khả năng có bản khác của tài liệu là 'điều tự bịa ra' mà không nêu lý do thật hay gặp.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu vào flow.steps[1].detail về lệch số trang (trang in và trang PDF) và đọc theo nội dung đoạn, không theo số trang.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.explanation",
+   "quote": "Hỏi trợ lý có chắc không thì nó gần như luôn nói chắc.",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định một chiều. Hành vi thường gặp khác: khi bị hỏi 'có chắc không', mô hình hay xin lỗi và đổi câu trả lời dù câu đầu đúng. Kết luận (hỏi có chắc không chứng minh được gì) vẫn đúng, nhưng lý do nêu ra chưa chính xác.",
+   "nguon": null,
+   "de_xuat": "Viết lại: 'Hỏi có chắc không thì nó có thể khẳng định hoặc đổi ý - cả hai đều không cho biết đoạn gốc nói gì.'",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].items[0]",
+   "quote": "Bước 1 - Chọn ý sẽ được dùng thật trong câu trả lời.",
+   "loai": "bien-tap",
+   "vi_sao": "list bốn bước lặp gần nguyên flow năm bước và diagram bốn bước; list và closing là hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2 luật 1). Cả bài cũng chỉ có một heading.",
+   "nguon": null,
+   "de_xuat": "Bỏ list hoặc thay bằng paragraph nối scenario với closing; thêm một heading thứ hai cho phần 'kiểm theo mức rủi ro'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Tình huống minh hoạ: một nhân viên mua hàng",
+   "loai": "bien-tap",
+   "vi_sao": "Nhãn 'Tình huống minh hoạ' đã nằm ở realWorldExample.company, description lặp lại đúng cụm đó ở đầu nên trên trang hiện hai lần.",
+   "nguon": null,
+   "de_xuat": "Bỏ 'Tình huống minh hoạ: ' ở đầu description.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[1]",
+   "quote": "Bài sau: khi trích dẫn có thật nhưng ý trả lời vẫn sai.",
+   "loai": "su-pham",
+   "vi_sao": "Bài này đã dạy luôn trường hợp đó (aiLab đoạn [2] nói ngược nguồn, scenario đảo 45/15 ngày), nên câu nối sang bài sau không chỉ ra được bài sau thêm gì; ranh giới giữa bài 6 và bài 7 mờ.",
+   "nguon": null,
+   "de_xuat": "Nối bằng nội dung: 'Bài này bạn bắt được trích dẫn trỏ sai; bài sau là khi đoạn đúng mà ý bị đọc ngược - cần đọc cả câu phủ định và ngoại lệ.'",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code, exercise hay mã trong câu hỏi; không có đoạn nào để chạy. Đã đọc kỹ mọi khối, quiz, câu mở đầu và practicePrompt."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Hỏi trợ lý có chắc không thì nó gần như luôn nói chắc. — mô hình hiện nay khi bị hỏi 'có chắc không' thường khẳng định lại hay thường đổi ý?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Heading 'Hai giây thấy yên tâm, ba mươi giây thấy sự thật' và scenario nhầm hạn giao 45 ngày với hạn trả 15 ngày cho thấy đúng hậu quả của việc tin số nhỏ mà không bấm.",
+ "giong_van": "Giọng tự nhiên như nói với đồng nghiệp, câu ngắn, ẩn dụ chú thích cuối trang dễ hiểu; nhưng các bước kiểm lặp ở diagram, flow, list và keyTakeaways."
+}

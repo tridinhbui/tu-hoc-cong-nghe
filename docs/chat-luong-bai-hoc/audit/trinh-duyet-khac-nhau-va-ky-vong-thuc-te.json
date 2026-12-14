@@ -1,0 +1,120 @@
+{
+  "slug": "trinh-duyet-khac-nhau-va-ky-vong-thuc-te",
+  "id": 213,
+  "unit": "L016-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 3,
+    "T6": 2
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].left.text",
+      "quote": "Luôn đúng, kể cả với trình duyệt chưa ra đời.",
+      "loai": "ky-thuat",
+      "vi_sao": "@supports chỉ kiểm trình duyệt có phân tích được cặp thuộc tính-giá trị không, không kiểm nó cài đặt đúng ở mọi ngữ cảnh. Ví dụ kinh điển: Safari trước 14.1 trả true cho @supports (gap: 1rem) vì đã hỗ trợ gap của grid, trong khi gap cho flexbox chưa chạy - ai tin 'luôn đúng' nhận bố cục dính sát. quiz[1].explanation lặp lại 'còn dò tính năng thì luôn đúng'. Đây là quá đơn giản hoá dẫn tới làm sai, và nó cũng là lý do bài vẫn cần thử trên thiết bị thật.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'đáng tin hơn nhiều so với dò tên, nhưng chỉ hỏi trình duyệt có hiểu cú pháp không - một tính năng hiểu nửa vời vẫn qua, nên vẫn phải thử thật'. Sửa cả quiz[1].explanation.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì chế độ giả lập chỉ đổi kích thước, không tái hiện được cảm ứng, hiệu năng và phông chữ thật",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án khoá chứa khẳng định sai: chế độ thiết bị của DevTools (Chrome, Firefox) không chỉ đổi kích thước mà còn giả lập sự kiện chạm, user agent, tỷ lệ điểm ảnh và có điều tiết CPU/mạng. Điều nó thật sự không tái hiện là ngón tay thật, phần cứng thật và - quan trọng nhất cho bài này - động cơ hiển thị thật (giả lập iPhone trong Chrome vẫn vẽ bằng Blink, không phải WebKit của Safari). Người học dùng DevTools sẽ thấy ngay đáp án 'đúng' là sai.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Vì giả lập vẫn chạy động cơ và phần cứng của máy tính, nên không tái hiện ngón tay, hiệu năng và cách vẽ thật của trình duyệt trên máy'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].title",
+      "quote": "Một tính năng mới thoái lui êm ra sao",
+      "loai": "ky-thuat",
+      "vi_sao": "Mẫu 'viết cách cũ làm nền, bọc cách mới trong @supports' là tăng cường dần (progressive enhancement), còn bài gọi nó là 'suy giảm êm' (callout, quiz[0]) và 'thoái lui êm' (flow) - hai tên cho một ý, và không tên nào kèm từ gốc. Graceful degradation và progressive enhancement là hai hướng ngược nhau (làm cho bản đầy đủ rồi lo bản thiếu, so với làm nền rồi thêm tầng); quiz[0] hỏi định nghĩa 'suy giảm êm' nên người học cần phân biệt.",
+      "nguon": null,
+      "de_xuat": "Giữ 'suy giảm êm (graceful degradation)' cho thang ưu tiên và gọi mẫu @supports là 'tăng cường dần (progressive enhancement)', thêm một câu nói hai cách khác nhau ở điểm xuất phát.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Lối viết an toàn là đặt cách làm cũ trước, rồi bọc cách làm mới trong một truy vấn hỗ trợ tính năng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói về cú pháp CSS cụ thể mà không có khối code nào và không nêu tên @supports - người học không biết phải gõ gì. Cũng bỏ qua cách dự phòng đơn giản hơn và phổ biến hơn: khai báo hai lần trong cùng quy tắc (display: block; display: grid;), dựa đúng vào việc trình duyệt bỏ qua khai báo nó không hiểu mà practicePrompt.explanation nhắc tới; @supports chỉ cần khi cách mới gồm nhiều khai báo phối hợp.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code css: fallback hai dòng, rồi @supports (display: grid) { … } cho trường hợp nhiều khai báo; caption nêu trình duyệt cũ hiển thị gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Người mới hay giật mình khi thấy trang của mình trông khác trên máy người khác.",
+      "loai": "su-pham",
+      "vi_sao": "Bài 'Trình duyệt khác nhau' không giải thích vì sao chúng khác: không nhắc động cơ hiển thị (Blink, WebKit, Gecko), kiểu mặc định khác nhau, tốc độ hỗ trợ tính năng mới khác nhau, hay trình duyệt trên iOS dùng WebKit. Thiếu cơ chế nên các quy tắc 'thang ưu tiên' và 'dò tính năng' chỉ được nêu chứ không được suy ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau lead: ba động cơ, mỗi bên cài tính năng theo lịch riêng và có kiểu mặc định riêng - nên khác biệt là bình thường và dò tính năng là câu hỏi đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "con số của bạn luôn đáng tin hơn thống kê toàn cầu",
+      "loai": "su-pham",
+      "vi_sao": "'Luôn' bỏ qua thiên lệch sống sót: nếu trang đang hỏng trên một trình duyệt, người dùng trình duyệt đó bỏ đi và biến mất khỏi số liệu, nên số liệu của chính bạn đánh giá thấp đúng nhóm đang bị chặn. Đây là sai lầm thật khi quyết định ngừng hỗ trợ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cảnh báo: số liệu của bạn chỉ đếm người đã vào được trang.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "chỉ để phục vụ một sự thống nhất mà không ai nhìn thấy",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu lặp gần nguyên văn ở explanation câu mở đầu, callout và scenario nút 'cao-bang'; 'vùng chạm quá nhỏ, cuộn giật, chữ khó đọc ngoài nắng' lặp ở sections[8], quiz[3].explanation, scenario và flow; 'trang ngân hàng và trang trò chơi' ở realWorldExample, sections[9] và quiz[4].explanation.",
+      "nguon": null,
+      "de_xuat": "Giữ mỗi ý ở một vị trí chính; các vị trí khác thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "lựa chọn thứ hai bỏ sót phần dự phòng",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí. practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi ai đó sắp lại phương án.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'dùng thẳng thuộc tính mới thì bỏ sót phần dự phòng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Vì trình duyệt không cho phép trang web đọc tên và phiên bản của nó nữa — với việc Chrome rút gọn user agent và User-Agent Client Hints, ở 2026-11 phương án nhiễu này đúng tới đâu (còn đọc được tên và phiên bản chính không)?",
+    "Vì chế độ giả lập chỉ đổi kích thước, không tái hiện được cảm ứng, hiệu năng và phông chữ thật — đối chiếu tài liệu Device Mode của Chrome DevTools hiện hành (giả lập chạm, điều tiết CPU)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Thang ưu tiên nội dung → chức năng → bố cục → trang trí là một khung quyết định rõ, và scenario đặt người học vào đúng tình huống khách gửi ảnh chụp.",
+  "giong_van": "Giọng điềm tĩnh, câu ngắn, nhưng nhiều khẳng định tuyệt đối ('luôn đúng', 'luôn đáng tin hơn') và thuật ngữ tự Việt hoá không kèm gốc (@supports, user agent, graceful degradation)."
+}

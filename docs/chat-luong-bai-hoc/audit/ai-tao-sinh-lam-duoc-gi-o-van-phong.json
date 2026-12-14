@@ -1,0 +1,121 @@
+{
+  "slug": "ai-tao-sinh-lam-duoc-gi-o-van-phong",
+  "id": 1810,
+  "unit": "L076-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 4,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 80.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].right.text",
+      "quote": "Tính toán chính xác (tổng, thuế, lãi).",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy 'AI kém tính toán' như một giới hạn tuyệt đối mà không nói rằng ChatGPT, Claude, Gemini, Copilot đều có chế độ chạy mã/phân tích dữ liệu, ở chế độ đó phép cộng do mã thực hiện chứ không do dự đoán chữ. Lời khuyên vẫn an toàn, nhưng mô hình đơn giản hoá không được báo trước và người học sẽ bất ngờ khi thấy công cụ cộng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: khi công cụ chạy mã (thấy khối mã/biểu tượng phân tích) thì số do mã tính, vẫn cần kiểm nhưng khác hẳn số 'tự cộng trong khung chat'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Mô hình ngôn ngữ sinh ra chữ tiếp theo có xác suất cao nhất dựa trên những gì nó đã đọc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình thường lấy mẫu theo phân phối xác suất chứ không luôn chọn token xác suất cao nhất; chính flow của bài viết đúng hơn ('chọn một, nối vào'). Hai chỗ trong cùng bài mô tả cơ chế lệch nhau.",
+      "nguon": null,
+      "de_xuat": "Viết 'chọn một chữ tiếp theo trong số các chữ có xác suất cao' cho khớp với flow.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "và chỉ tìm web khi công cụ bật chế độ tìm kiếm",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiều chatbot hiện tự quyết định tìm web mà không cần người dùng bật chế độ; câu này có thể đã lỗi thời ở 2026-11.",
+      "nguon": null,
+      "de_xuat": "Viết 'chỉ có thông tin mới khi công cụ thực sự tìm web (thấy danh sách nguồn kèm theo)'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Dữ liệu nó học dừng ở một thời điểm trước đó",
+      "loai": "su-pham",
+      "vi_sao": "Ngày dừng của dữ liệu huấn luyện chỉ được giải thích trong khối feynman (nằm trong mục gập 'Học sâu hơn') và trong lời giải; thân bài hiển thị chỉ liệt kê 'quy định tháng trước' ở cột 'Không tin nếu chưa kiểm' mà không nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào đoạn 'Nó hoạt động thế nào': mô hình học tới một ngày nhất định, sau đó nó không biết gì trừ khi tìm web.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Một prompt đi đâu khi bạn bấm Gửi",
+      "loai": "su-pham",
+      "vi_sao": "Ba trong năm bước của flow (đóng gói HTTPS, máy chủ kiểm tài khoản, chữ chảy về màn hình) là hạ tầng mạng, không giải thích được điều bài dạy: vì sao AI viết trôi nhưng bịa số và cộng sai. Hình minh hoạ chung chung so với cơ chế.",
+      "nguon": null,
+      "de_xuat": "Rút flow về các bước cơ chế: token → xác suất → chọn một → nối vào → vì sao con số 'nghe hợp lý' xuất hiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Dán vào ô chat là gửi dữ liệu ra ngoài công ty.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở callout ('Dán vào ô chat là gửi dữ liệu ra một hệ thống bên ngoài'), quiz[4].explanation và realWorldExample; keyTakeaways[3] lặp nguyên ý câu cuối của explanation mở đầu ('AI viết phần chữ quanh con số đó') và list Bước 2.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways để thêm góc nhìn (vd. ai chịu trách nhiệm), không chép callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Công cụ: chọn cái công ty cho phép",
+      "loai": "bien-tap",
+      "vi_sao": "Heading nói về chọn công cụ nhưng khối list ngay sau là quy trình bốn bước phân loại việc, không liên quan tới chọn công cụ; mạch heading bị lệch.",
+      "nguon": null,
+      "de_xuat": "Đặt list dưới một heading riêng kiểu 'Phân việc: chữ cho AI, số cho bảng tính'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].parts[0].options[0].text",
+      "quote": "Viết email cho khách.",
+      "loai": "su-pham",
+      "vi_sao": "Trong cả ba phần của aiLab, phương án tốt luôn là phương án dài và cụ thể, phương án xấu cụt ngủn; chọn câu dài nhất là qua mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Viết các phương án xấu có độ dài tương đương, mang một sai lầm thật (vd. đủ dữ kiện nhưng hứa bồi thường chưa duyệt).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính x*emails*saved*22/60 ở các đầu mút thanh trượt (emails 1/40, saved 0/10, x 1/12): không NaN/Infinity, mặc định 11 giờ/tháng khớp 'hàng giờ mỗi tuần'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bản doanh nghiệp thường có cam kết không dùng dữ liệu của bạn để huấn luyện - kiểm điều khoản hiện hành của ChatGPT, Claude, Gemini, Copilot bản doanh nghiệp ở 2026-11.",
+    "và chỉ tìm web khi công cụ bật chế độ tìm kiếm - các chatbot phổ biến ở 2026-11 có tự tìm web mà không cần bật không?",
+    "Năm 2023, nhân viên Samsung dán mã nguồn nội bộ và nội dung cuộc họp vào ChatGPT để nhờ sửa lỗi và tóm tắt. Công ty sau đó hạn chế dùng AI tạo sinh trên thiết bị công ty. - đối chiếu nguồn báo chí (4-5/2023)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài phân việc chữ/việc số rất cụ thể và có ba khối thực hành (prompt, soát biên bản, tình huống) gắn chặt với rủi ro thật của dân văn phòng.",
+  "giong_van": "Giọng tự nhiên như đồng nghiệp giải thích, câu ngắn, giữ thuật ngữ prompt/token/hallucination; điểm trừ là một ý (dán vào ô chat, để bảng tính tính số) lặp ở nhiều trường."
+}

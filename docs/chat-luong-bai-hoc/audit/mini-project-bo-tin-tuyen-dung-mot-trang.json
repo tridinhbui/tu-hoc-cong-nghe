@@ -1,0 +1,106 @@
+{
+  "slug": "mini-project-bo-tin-tuyen-dung-mot-trang",
+  "id": 2004,
+  "unit": "L082-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Trang nguồn ngắn, chỉ một trang: việc hằng ngày của vị trí, ba điều kiện bắt buộc, khung lương và chế độ đã duyệt, cùng những câu chưa có câu trả lời.",
+      "loai": "su-pham",
+      "vi_sao": "Là một mini project nhưng bài không có sản phẩm mẫu nào: không có một trang nguồn mẫu, một prompt mẫu đưa trang nguồn cho AI, hay một tin đăng/bảng/thư mẫu dựng ra từ đó. Người học chỉ được mô tả các bước, không thấy đầu ra để đối chiếu.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối text/code mẫu: trang nguồn điều phối kho (việc, ba điều kiện, khung 12-16 triệu, thưởng \"chưa duyệt\") và một đoạn tin đăng + một câu trả lời mẫu dựng từ nó, kèm caption chỉ chỗ đối chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Ghi trang nguồn một trang và nhờ trưởng phòng xác nhận.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại gần nguyên văn flow ở sections[4] và đứng liền closing ở sections[9] — hai khối liệt kê liền nhau không đoạn nối, cùng một ý xuất hiện hai lần.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một đoạn nói cách đối chiếu ba tệp (tìm số, tìm điều kiện) mà flow chỉ nêu tên bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Ba thứ của một vị trí cùng lấy từ một trang nguồn đã duyệt thì luôn khớp nhau.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng một ý \"một nguồn thì khớp\" lặp ở whyItMatters, explanation, feynman.oneLiner, paragraph, keyTakeaways[0], summary và closing[0]; và khẳng định \"luôn khớp\" bỏ qua đúng lỗi mà practicePrompt dạy (tin ca chiều, bảng linh hoạt giờ giấc dù cùng nguồn) — cùng nguồn không tự bảo đảm khớp, phải đối chiếu.",
+      "nguon": null,
+      "de_xuat": "Đổi \"luôn khớp\" thành \"có một chỗ để đối chiếu\" và cho các trường sau thêm góc nhìn (ví dụ AI vẫn tự thêm ngay cả khi có nguồn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Nhớ trong đầu để lần sau tự làm lại nhanh hơn, khỏi cần giấy tờ",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu gần như vô nghĩa và loại được ngay (\"Nhớ trong đầu…\", \"Kiểm tra xem tin có đẹp và dài hơn tin lần trước không\", \"Mô tả ứng viên lý tưởng gồm tuổi, giới tính và ngoại hình\"), biến câu bốn phương án thành câu hai phương án; quiz chủ yếu hỏi lại quy tắc, không có câu chẩn đoán trên một bộ ba tệp cụ thể.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu là sai lầm thật (ví dụ lưu tin đăng và bảng nhưng không ghi ngày duyệt) và thêm một câu cho ba trích đoạn tệp, hỏi chỗ nào lệch nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "duration",
+      "quote": "10 phút",
+      "loai": "bien-tap",
+      "vi_sao": "Thời lượng bài ghi 10 phút nhưng lead nói \"trong 20 phút\" và application ghi \"Làm ngay trong 20 phút\".",
+      "nguon": null,
+      "de_xuat": "Thống nhất: lead nói thời gian làm dự án, không trùng thời lượng đọc, hoặc sửa một bên.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bắt đầu từ trang nguồn",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài chỉ có một heading, là một nhãn; đọc riêng các heading không ra dàn ý lập luận, và các khối sau (flow, comparison, callout, scenario) không có heading nối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ \"Ba tệp làm riêng thì mâu thuẫn ở đâu\" trước comparison và \"Đối chiếu là bước bắt lỗi\" trước scenario.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Thưởng sẽ được nhân sự xác nhận trước buổi phỏng vấn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng tự hứa một mốc thời gian (\"trước buổi phỏng vấn\") mà trang nguồn cũng chưa duyệt; nhỏ, nhưng đi ngược chính quy tắc bài dạy \"chỉ dùng điều đã duyệt\".",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Thưởng chưa có thông tin chính thức, nhân sự sẽ xác nhận với bạn\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise/chart hay mã trong câu hỏi; tham chiếu \"bài 2\" trong quiz[0].explanation đã đối chiếu với bo-tu-ngu-loai-nguoi-khoi-tin-tuyen-dung (Chặng 30, Bài 2) - đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Comparison và scenario dùng số cụ thể (ca chiều, khung 12-16 triệu, thưởng chưa duyệt) cho thấy rõ mâu thuẫn trông thế nào khi ba tệp làm riêng.",
+  "giong_van": "Câu ngắn, rõ, nhưng bài lặp một ý ở bảy trường và chỉ có một heading nhãn, nghe giống danh sách kiểm hơn một người hướng dẫn làm dự án."
+}

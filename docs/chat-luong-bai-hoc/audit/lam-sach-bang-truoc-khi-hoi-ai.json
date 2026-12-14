@@ -1,0 +1,127 @@
+{
+  "slug": "lam-sach-bang-truoc-khi-hoi-ai",
+  "id": 1820,
+  "unit": "L077-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Tìm một ngày có phần đầu lớn hơn 12 để biết quy ước",
+      "loai": "ky-thuat",
+      "vi_sao": "Mẹo này không nói giới hạn: cột có thể không có ngày nào lớn hơn 12, và cái bẫy hay gặp nhất là cột lẫn hai trạng thái - Excel đã hiểu các ngày ≤ 12 thành ngày sai, còn ngày > 12 nằm lại dạng chữ căn trái. Khi đó 'tìm một ngày > 12' chỉ ra quy ước nguồn nhưng các ô đã bị đổi sai thì không tự sửa lại.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: nếu không có ngày nào > 12 thì hỏi nguồn xuất/cài đặt vùng; và nếu cột lẫn ô ngày với ô chữ thì phải nhập lại từ tệp gốc với đúng quy ước, không sửa trên giá trị đã bị hiểu sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Ô gộp (merged cells): giá trị chỉ nằm ở ô đầu, các dòng dưới trống. Bỏ gộp, điền giá trị xuống mọi dòng.",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bộ phần dạy chính là một list năm ý, mỗi ý một dòng 'triệu chứng - cách sửa'. Cơ chế (vì sao SUM bỏ qua số dạng chữ, vì sao lọc theo ô gộp chỉ ra một dòng, vì sao dòng tổng làm cộng hai lần) chỉ được giải thích trong explanation của quiz và câu mở đầu, không ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Tách hai vết bẩn quan trọng nhất (dòng tổng, số dạng chữ) thành paragraph có bước cơ chế, kèm ví dụ số nhỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].left.label",
+      "quote": "Bảng để đọc",
+      "loai": "su-pham",
+      "vi_sao": "Khối list (sections[3]) và comparison (sections[4]) đứng liền nhau không có paragraph nối - vi phạm luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối: năm vết bẩn trên đều là đặc điểm của 'bảng để đọc', dọn chúng là chuyển sang 'bảng để phân tích'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].hints[0]",
+      "quote": "Dùng ten.startswith('Cộng') rồi continue ở đầu vòng lặp.",
+      "loai": "quiz",
+      "vi_sao": "Gợi ý duy nhất đưa nguyên dòng lời giải, nên bài tập thành chép lại; không có hint nào hỏi người học tự nhận ra dòng nào là dòng tổng.",
+      "nguon": null,
+      "de_xuat": "Hint 1 chỉ hỏi 'dòng nào không phải một khách hàng?'; để cú pháp startswith/continue ở hint 2.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Hai ô dùng hai phông chữ khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Vài nhiễu không phải sai lầm người học thật sự mắc (phông chữ; quiz[3] 'Ô gộp khiến màu nền của bảng bị mất khi xuất CSV'; quiz[4] 'Tô màu toàn bộ bảng để nhìn cho dễ thấy chỗ lỗi'), bị loại ngay, làm câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Ô căn trái là số đã bị làm tròn khi xuất' hoặc 'Dùng tính năng xoá trùng lặp để dọn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Ô căn trái có thể đang là chữ, không phải số",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm câu: 'Với bảng có dòng Cộng nhóm, mã khởi đầu in tổng bao nhiêu?' - phương án là các con số kèm phép tính.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Nấu ăn ai cũng biết: rau mua về phải nhặt, rửa, thái đều rồi mới cho vào nồi.",
+      "loai": "su-pham",
+      "vi_sao": "Khối trực giác duy nhất và khối minh hoạ duy nhất của bài là feynman, vốn hiển thị trong mục gập 'Học sâu hơn' - phần lớn người học không thấy phép so sánh nhặt rau mà closing ('AI không nhặt rau hộ bạn') lại dựa vào.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh vào lead hoặc paragraph, để closing không tham chiếu tới thứ người học chưa đọc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "AI trả lời sai thường vì bảng bẩn, không phải vì AI kém.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn subtitle 'AI trả lời sai phần lớn vì bảng bẩn, không phải vì AI kém.'; summary.keyIdea cũng lặp cùng ý.",
+      "nguon": null,
+      "de_xuat": "Viết lại takeaway thêm góc nhìn, vd. 'Lỗi ở bảng thì sửa ở bảng - dặn AI bỏ qua không phải là sửa.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng như yêu cầu: starter in 'Cộng nhóm 3500000' và tổng 7800000, trượt expectedOutput."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng 'Khách nợ nhiều nhất: KH02 2000000\\nTổng công nợ: 4300000'."
+    },
+    {
+      "where": "sections[7] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Prompt văn bản, nhãn text hợp lý."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một tình huống (dòng 'Cộng nhóm Miền Nam') xuyên suốt lead, câu mở đầu, exercise và scenario, với kiểm tra đối chiếu tổng và số dòng rất thực dụng.",
+  "giong_van": "Câu ngắn, tự nhiên, thuật ngữ Anh giữ kèm (merged cells, tidy data); thân bài mỏng và nặng liệt kê, chỉ hai heading."
+}

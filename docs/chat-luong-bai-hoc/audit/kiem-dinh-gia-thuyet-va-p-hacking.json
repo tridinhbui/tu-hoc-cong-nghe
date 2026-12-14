@@ -1,0 +1,149 @@
+{
+  "slug": "kiem-dinh-gia-thuyet-va-p-hacking",
+  "id": 1423,
+  "unit": "L056-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Điều chỉnh ngưỡng ý nghĩa xuống thấp hơn khi thực hiện nhiều phép kiểm cùng lúc",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: chính explanation viết \"Điều chỉnh ngưỡng là cách xử lý đúng\". Hiệu chỉnh kiểu Bonferroni là cách chuẩn chống thử nhiều lần; người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật, ví dụ \"Chỉ báo cáo các nhóm có p dưới 0,01\" (vẫn không đếm số phép), hoặc đổi câu hỏi thành \"Điều gì phải có trước để mọi cách hiệu chỉnh ngưỡng dùng được?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lý do kia đều là lợi ích về quy trình.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án kia là lợi ích thật trong khi câu hỏi \"Vì sao nên quyết trước…\" không giới hạn. Đặc biệt \"cần ngưỡng đó để tính cỡ mẫu cần thiết\" là lý do kỹ thuật chuẩn (mức khác biệt tối thiểu dùng cho tính cỡ mẫu) và bài thu-nghiem-a-b cũng dạy như vậy.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành sai lầm thật (vd. \"Vì ngưỡng ghi trước làm p nhỏ hơn\"), hoặc đổi câu hỏi thành \"Lý do nào khiến ngưỡng phải ghi TRƯỚC chứ không phải sau khi có số?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Ý nghĩa thống kê đo độ tin cậy còn mức đáng quan tâm đo độ lớn của khác biệt",
+      "loai": "quiz",
+      "vi_sao": "Với câu hỏi \"khác nhau ra sao\", đây là câu trả lời sách giáo khoa (ý nghĩa thống kê nói về bằng chứng chống lại ngẫu nhiên, ý nghĩa thực tế nói về độ lớn); explanation cũng kết luận phải báo cáo độ lớn bên cạnh mức ý nghĩa. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật như \"p càng nhỏ thì khác biệt càng lớn\", hoặc đổi câu hỏi thành dự đoán: \"Mẫu vài triệu quan sát, khác biệt 1 ms, p = 0,0001. Kết luận gì?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Khác biệt có ý nghĩa thống kê và khác biệt đáng quan tâm khác nhau ra sao?",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm ý nghĩa thống kê so với ý nghĩa thực tế (cỡ mẫu lớn thì mọi khác biệt đều có ý nghĩa) không được dạy trong sections; nó chỉ có ở keyTakeaways và trong chính lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau chart sections[5] (không chèn trước khối thực hành sections[4]) giải thích vì sao cỡ mẫu lớn làm mọi khác biệt đều có ý nghĩa thống kê và vì sao phải báo cáo độ lớn khác biệt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Không bác bỏ được giả thuyết không có khác biệt nghĩa là gì?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không hề định nghĩa giả thuyết không, p, hay ý nghĩa của \"không bác bỏ\"; khái niệm chỉ có ở keyTakeaways. Bài có tựa \"Kiểm định giả thuyết\" mà không dạy kiểm định giả thuyết là gì.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn dạy H0, p và hai loại sai lầm (dương tính giả, bỏ sót do mẫu nhỏ) sau chart sections[5].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Vì việc chọn cách chia sau khi nhìn dữ liệu làm mất tính khách quan của phân tích",
+      "loai": "quiz",
+      "vi_sao": "Chọn cách chia sau khi nhìn dữ liệu chính là cơ chế p-hacking (\"garden of forking paths\"); phương án này đúng một phần và khó loại với người hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành sai lầm thật, vd. \"Vì mỗi cách chia làm p của các cách chia trước tăng lên\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Công cụ trả lời nó chính xác đúng một lần mỗi lần dùng, và nó gần như luôn được dùng nhiều lần.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tối nghĩa (\"chính xác đúng một lần mỗi lần dùng\"); câu đầu \"Câu hỏi khác biệt này có thật không được hỏi trong mọi buổi họp\" đọc như dịch máy. lead gần trùng whyItMatters.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Mỗi ngưỡng p = 0,05 chỉ đúng cho một phép kiểm. Trong thực tế người ta chạy nhiều phép mà không đếm.\" và cho whyItMatters một góc khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Thử nhiều lần diễn ra mà không ai định làm vậy",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; không có mạch lập luận từ khái niệm kiểm định tới bẫy thử nhiều lần tới cách phòng. Cơ chế 1-(1-α)^n chỉ có ở caption chart và explanation.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và paragraph: \"Ngưỡng 5% là xác suất cho một phép\" → \"Hai mươi phép thì cộng dồn ra sao\" → \"Ghi trước để biết mình đã chạy bao nhiêu phép\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Hai mươi phép kiểm độc lập cho khoảng 64% khả năng có ít nhất một dương tính giả",
+      "loai": "bien-tap",
+      "vi_sao": "Con số 64% lặp ở explanation, diagram, scenario, chart caption và keyTakeaways; callout sections[3] và practicePrompt.explanation gần trùng câu (\"luôn tìm được một lời giải thích nghe xuôi tai\").",
+      "nguon": null,
+      "de_xuat": "Giữ 64% ở thân bài và chart; ở keyTakeaways và practicePrompt viết thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].nodes.them.text",
+      "quote": "cuối cùng một cách chia nào đó chắc chắn cho kết quả đẹp",
+      "loai": "bien-tap",
+      "vi_sao": "\"chắc chắn\" quá mức: xác suất tiến tới 1 nhưng không bằng 1.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"gần như chắc chắn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] chart.expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 100*(1-(1-0,05)^20) = 64,15%; biểu thức không ra NaN với a 1-10, x 0-40."
+    },
+    {
+      "where": "explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "1 - 0,95^20 = 0,6415, khớp \"khoảng sáu mươi tư phần trăm\"."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "thu-nghiem-a-b",
+      "noi_dung": "Bài đó dạy \"chỉ số chính, cỡ mẫu và mức khác biệt đáng phát hành được viết ra trước khi chạy\" — gắn ngưỡng khác biệt với tính cỡ mẫu, trong khi quiz[4] bài này coi \"cần ngưỡng đó để tính cỡ mẫu\" là phương án sai."
+    }
+  ],
+  "diem_manh": "Scenario hai tầng và chart có tham số cho thấy đúng cơ chế cộng dồn dương tính giả theo số phép kiểm.",
+  "giong_van": "Câu thường gọn và có ví dụ đời thật, nhưng lead tối nghĩa, chỉ một heading, và nhiều câu lặp nguyên giữa các trường."
+}

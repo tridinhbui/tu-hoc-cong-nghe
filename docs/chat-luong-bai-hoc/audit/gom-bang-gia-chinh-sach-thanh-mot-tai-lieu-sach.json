@@ -1,0 +1,124 @@
+{
+  "slug": "gom-bang-gia-chinh-sach-thanh-mot-tai-lieu-sach",
+  "id": 2605,
+  "unit": "L142-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].parts[2].options[0].text",
+      "quote": "Bảng gồm cột: mục, nội dung, dòng nào bạn không chắc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phương án \"good\" yêu cầu một bảng có cột đánh dấu dòng không chắc, nhưng response khi chọn đủ ba phần (responses[0]) là danh sách theo tiêu đề, không có bảng và không có cột nào; chú thích \"(Mọi số khớp ghi chú, chỗ thiếu được đánh dấu.)\" vẫn khen đúng. Người học thấy kết quả không làm theo yêu cầu mà bài vẫn coi là tốt.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi phương án format thành \"Mỗi mục một tiêu đề, chỗ thiếu ghi [thiếu]\", hoặc viết lại response thành bảng có cột \"không chắc\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ngày ghi trên tệp là để con người phân biệt bản mới và bản cũ khi sau này có nhiều phiên bản.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lời giải nói ngày cập nhật là để con người, bot không ưu tiên theo ngày; trong khi bài 2603 dạy ghi ngày hết hạn để bot có căn cứ bỏ qua bản cũ, và bài 2604 aiLab khen tài liệu có ngày cập nhật vì \"bot có căn cứ\". Ba bài liền nhau nói ba điều khác nhau về vai trò của ngày trong tài liệu.",
+      "nguon": null,
+      "de_xuat": "Thống nhất giữa ba bài: ngày giúp bạn soát và giúp bot nếu nó được biết ngày hôm nay, nhưng không thay được việc gỡ bản cũ khỏi kho.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Để bot tìm đúng đoạn cho câu hỏi của khách",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng ngắn nhất (42 ký tự) cạnh hai nhiễu 80 và 94 ký tự, vi phạm luật 6 (±20%); nhiễu options[1] tự mâu thuẫn (\"tệp chữ ngắn thì bot không đọc nổi phần dài hơn một trang\"). Ngược lại ở quiz[0], đáp án đúng dài nhất (59) cạnh ba nhiễu 34–42.",
+      "nguon": null,
+      "de_xuat": "Viết lại options[1] thành một sai lầm thật và cân độ dài: rút nhiễu ở quiz[1], kéo dài nhiễu ngắn ở quiz[0].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Bot thường tìm đoạn gần nhất với câu hỏi rồi mới trả lời.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là cơ chế giải thích vì sao phải chia mục, nhưng thân bài chỉ nói kết quả (comparison: \"Bot tìm được đúng đoạn\"), không giải thích cách bot chọn đoạn; với tài liệu ngắn dán thẳng vào cuộc trò chuyện (cách bài 2604 hướng dẫn) thì bot đọc cả tệp, không có bước tìm đoạn — giới hạn này không được nói.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau flow: khi kho lớn, bot cắt tài liệu thành đoạn và chỉ đọc vài đoạn khớp câu hỏi nhất, nên mỗi đoạn phải tự đủ nghĩa; tài liệu ngắn dán thẳng thì việc chia mục chủ yếu giúp bạn soát.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_trust.text",
+      "quote": "Bạn phải xin lỗi khách và bán đúng giá đã báo.",
+      "loai": "su-pham",
+      "vi_sao": "\"Giá đã báo\" ở đây là 160.000đ do bot đọc nhầm, nên câu ngụ ý shop phải giữ giá bot báo; bài 2603 dạy cách ngược lại (xin lỗi và xác nhận giá đúng). Hai bài liền nhau cho người học hai quy tắc khác nhau, không bài nào nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Viết rõ một lựa chọn và lý do (\"bạn quyết định giữ giá 160.000đ cho khách này để giữ uy tín\"), khớp với cách bài 2603 trình bày.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Tài liệu sạch đến trước, bot thông minh đến sau.",
+      "loai": "bien-tap",
+      "vi_sao": "closing[0] \"Gom gọn trước, bot thông minh sau.\" gần như chép lại keyIdea; \"Bot chỉ biết những gì nằm trong tài liệu bạn đưa\" lặp ở explanation, feynman.rows[0] và keyTakeaways[0]; quy trình nhặt-chép-chia mục-ghi ngày lặp ở diagram, flow và summary.formula.",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc nhìn mới (ví dụ: tài liệu này cũng là thứ bạn phải sửa mỗi lần đổi giá).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: thông tin nằm ở bốn nơi",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading cho cả thân bài; flow, comparison, callout đi liền nhau dưới cùng một heading, không có đoạn nối nói vì sao bước nào quan trọng hơn.",
+      "nguon": null,
+      "de_xuat": "Tách thành hai ba heading mệnh đề, ví dụ \"Số là chỗ AI đọc ảnh hay sai nhất\", \"Một đoạn chỉ nói một chuyện để bot tìm đúng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: chủ một tiệm bánh nhỏ",
+      "loai": "bien-tap",
+      "vi_sao": "company đã là \"Tình huống minh hoạ\" mà description lại mở bằng đúng cụm đó.",
+      "nguon": null,
+      "de_xuat": "Bỏ cụm lặp ở đầu description, hoặc đặt company là \"Tiệm bánh nhỏ (minh hoạ)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bot-tra-loi-sai-gia-vi-lay-tu-tin-cu",
+      "noi_dung": "Bài 2603 quiz[2] dạy ghi ngày hết hạn để bot có căn cứ bỏ qua bản cũ; bài này quiz[3] nói ngày ghi trên tệp là để con người, bot không ưu tiên theo ngày."
+    },
+    {
+      "slug": "bot-tra-loi-sai-gia-vi-lay-tu-tin-cu",
+      "noi_dung": "Bài 2603 dạy xin lỗi và xác nhận giá đúng khi bot báo sai; scenario bad_trust bài này nói \"bán đúng giá đã báo\"."
+    },
+    {
+      "slug": "du-an-nho-bot-tra-loi-ba-cau-hoi-hay-nhat",
+      "noi_dung": "Bài 2604 aiLab khen tài liệu có ngày cập nhật vì \"bot có căn cứ\"; bài này nói ngày là để con người."
+    }
+  ],
+  "diem_manh": "Callout \"Số là chỗ dễ sai nhất\" và scenario đếm 11/12 dòng dạy một thói quen kiểm rẻ mà thật, và lời giải quiz[0] nói đúng cơ chế bot chọn đoạn theo độ khớp chứ không theo ngày.",
+  "giong_van": "Câu ngắn, ví dụ đời thường (ảnh menu, tin Zalo, sổ tay); thân bài hiển thị vẫn mỏng, một heading, và câu chốt chép lại keyIdea."
+}

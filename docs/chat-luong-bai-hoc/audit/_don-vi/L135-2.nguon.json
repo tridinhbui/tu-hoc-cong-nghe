@@ -1,0 +1,29 @@
+{
+  "unit": "L135-2",
+  "claims": [
+    {
+      "slug": "hinh-anh-that-nhe-va-co-chu-thich",
+      "where": "whyItMatters",
+      "quote": "Bạn chụp ảnh sản phẩm bằng điện thoại, mỗi tấm vài chục megabyte, rồi đưa thẳng lên trang.",
+      "claim": "Ảnh điện thoại chụp ở chế độ mặc định nặng vài chục megabyte mỗi tấm.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://support.apple.com/119916",
+          "trich": "approximately 75 MB at 48 MP. ProRAW files are 10 to 12 times larger than HEIF or JPEG files."
+        },
+        {
+          "url": "https://www.imore.com/iphone/want-better-iphone-photo-quality-without-taking-up-lots-of-storage-youre-not-using-your-48mp-camera-properly-unless-you-use-this-heif-max-tip",
+          "trich": "HEIF Max image is approximately 5 MB"
+        },
+        {
+          "url": "https://www.dpreview.com/articles/1933877365/iphone-15-camera-tricks-and-tips/",
+          "trich": "default resolution is set to 24MP, presumably to rein in large file sizes"
+        }
+      ],
+      "de_xuat": "Sửa thành 'mỗi tấm vài megabyte (ảnh RAW có thể tới vài chục megabyte)'. Luận điểm của bài vẫn đứng: vài MB vẫn quá nặng so với ảnh web đã nén vài trăm KB.",
+      "ghi_chu": "Theo Apple, ProRAW khoảng 25 MB (12 MP) đến 75 MB (48 MP), và lớn gấp 10-12 lần HEIF/JPEG, tức ảnh HEIF/JPEG mặc định chỉ khoảng 2-7 MB. iPhone 15 trở đi mặc định 24 MP HEIF. Các nguồn phụ ghi HEIF Max 48 MP khoảng 5-6 MB, JPEG Max khoảng 10 MB. Chỉ RAW/ProRAW, vốn không phải chế độ mặc định, mới nặng vài chục MB. Không tìm được số liệu chính thức cho Android, nhưng không nguồn nào cho thấy ảnh JPEG/HEIC mặc định trên Android nặng vài chục MB. Mức Medium vì người học vẫn làm đúng (nén ảnh), chỉ có con số bị phóng đại."
+    }
+  ]
+}

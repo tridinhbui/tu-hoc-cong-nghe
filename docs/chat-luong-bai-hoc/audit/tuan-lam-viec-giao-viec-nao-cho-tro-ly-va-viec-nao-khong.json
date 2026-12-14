@@ -1,0 +1,127 @@
+{
+  "slug": "tuan-lam-viec-giao-viec-nao-cho-tro-ly-va-viec-nao-khong",
+  "id": 2277,
+  "unit": "L109-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba câu đầu đo đúng điều quyết định",
+      "loai": "quiz",
+      "vi_sao": "Gọi đáp án theo vị trí ('câu đầu'); trong lessons-data đáp án đúng ở options[1], còn options[0] là nhiễu 'Việc có ngắn không, có vui không...', nên người học đọc 'ba câu đầu' sẽ hiểu là đang khen phương án sai.",
+      "nguon": null,
+      "de_xuat": "Viết 'Ba câu về tính lặp lại, khả năng kiểm và độ nhạy cảm đo đúng điều quyết định'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Bốn việc còn lại là soạn thảo hoặc tóm tắt nháp",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi chỉ có bốn phương án, trừ đáp án còn ba việc, không phải bốn.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Ba việc còn lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s2.text",
+      "quote": "Trợ lý trả về nhanh, và một bản tóm tắt có một con số lạ.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu chí 'kiểm được' là trụ cột của bài nhưng thân bài không giải thích vì sao kết quả của trợ lý phải kiểm (trợ lý có thể bịa số, bỏ ý); khái niệm con số bịa chỉ xuất hiện trong nhánh scenario.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cơ chế ở sections[3]: trợ lý viết trôi chảy cả khi sai, nên chỉ giao việc bạn đọc là biết sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nhóm giao gồm việc lặp lại mà bạn đọc là biết đúng sai.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn duy nhất của thân bài chỉ định nghĩa ba nhóm, không nói vì sao mỗi tiêu chí quan trọng, khi nào một việc nằm giữa hai nhóm (vd. tóm tắt tài liệu có số nội bộ), hay giới hạn của cách chia.",
+      "nguon": null,
+      "de_xuat": "Thêm ví dụ một việc ở ranh giới và cách quyết định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba nhóm việc trong một tuần",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ một heading dạng nhãn; không có mạch lập luận qua heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, vd. 'Giờ tiết kiệm thật là giờ giao trừ giờ kiểm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Ba câu hỏi: lặp lại không, kiểm được không, có dữ liệu nhạy cảm không.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba câu hỏi lặp gần nguyên văn ở diagram, quiz[0], keyTakeaways, summary.formula, application.message và list sections[8]; list lại đứng liền closing không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Giữ ba câu ở một chỗ chính, các trường sau thêm góc nhìn (vd. giờ ròng, việc ranh giới).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Giao việc lặp lại, giữ phán đoán, không đưa dữ liệu nhạy cảm.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại oneLiner của feynman và summary.keyIdea, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết closing nói hệ quả mới, vd. về việc đo giờ kiểm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[2].expr",
+      "quote": "x * giao / 100 - x * giao / 100 * kiem / 10",
+      "loai": "su-pham",
+      "vi_sao": "Mô hình coi giờ giao là giờ tiết kiệm gộp, bỏ qua thời gian viết yêu cầu và sửa; caption có ghi minh hoạ nhưng không nói giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào caption 'chưa tính thời gian viết yêu cầu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính tay các biên x=1/20, giao=10/80, kiem=1/6: không NaN, giờ ròng luôn dương; validateInteractiveBlock trả []"
+    },
+    {
+      "where": "sections[7] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock trả []"
+    },
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "4 - 3 = 1 và 4 + 3 = 7 đúng như ghi"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Biểu đồ có thanh trượt giờ kiểm biến khái niệm 'tiết kiệm ròng' thành thứ người học tự thấy được, và quiz[3] kiểm đúng phép trừ đó.",
+  "giong_van": "Rõ, câu ngắn, thực dụng; nhưng mỏng cơ chế, ba câu hỏi lặp ở sáu chỗ và thân bài chỉ một heading."
+}

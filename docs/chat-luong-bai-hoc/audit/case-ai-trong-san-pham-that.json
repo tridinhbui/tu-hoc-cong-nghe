@@ -1,0 +1,179 @@
+{
+  "slug": "case-ai-trong-san-pham-that",
+  "id": 1034,
+  "unit": "L041-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].steps[2].detail",
+      "quote": "Cách chống duy nhất là cách trình bày",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới làm sai: kiểm đầu ra theo lược đồ, đối chiếu với dữ liệu nguồn, quy tắc nghiệp vụ hay một bước kiểm bằng mô hình khác đều bắt được một phần câu trả lời sai. Bài tự mâu thuẫn: keyTakeaways[1] nói 'phải có lớp kiểm bên ngoài', aiLab nói 'đo chất lượng riêng'. Câu cùng loại ở sections[2].items[0]: 'không có mã nào bắt được'.",
+      "nguon": null,
+      "de_xuat": "Viết lại: không có mã lỗi để bắt, nên cần cả lớp kiểm bên ngoài (lược đồ, đối chiếu nguồn) lẫn cách trình bày cho phép sai; sửa cả sections[2].items[0].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Khi nào nên có người xác nhận trước khi áp dụng kết quả mô hình?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không dạy gì về người xác nhận hay mức tự động hoá theo thiệt hại; ý này chỉ có ở keyTakeaways[3] và trong lời giải của chính câu này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một paragraph về mức tự động hoá tỷ lệ nghịch với thiệt hại khi sai, kèm ví dụ gợi ý bài viết so với từ chối hồ sơ vay.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Khi mô hình có độ tin cậy dưới một ngưỡng được đặt trước",
+      "loai": "quiz",
+      "vi_sao": "Chuyển các kết quả có độ tin cậy dưới ngưỡng sang người duyệt là một mẫu thực hành phổ biến, nên với câu hỏi 'Khi nào nên' không giới hạn, người hiểu bài có thể bảo vệ phương án này. Lời giải chỉ bác gián tiếp ('dù độ tin cậy có thể giống nhau').",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Yếu tố nào quyết định trước tiên...' hoặc viết lại nhiễu thành sai lầm rõ, ví dụ 'Khi mô hình trả lời chậm hơn thời gian chờ'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Viết bộ kiểm thử tự động so sánh câu trả lời với đáp án chuẩn",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Việc gì nên làm ngay từ ngày đầu' không giới hạn, và hai nhiễu đều là thực hành nên làm: bộ kiểm thử đáp án chuẩn (chính aiLab của bài coi việc lưu báo sai 'làm bộ kiểm thử mỗi khi đổi mô hình' là đúng), và 'Chuẩn bị sẵn một mô hình thay thế của nhà cung cấp khác' là đường lui cho đường sai thứ ba mà bài nêu (nhà cung cấp gặp sự cố).",
+      "nguon": null,
+      "de_xuat": "Thu hẹp câu hỏi (ví dụ 'để truy được vì sao một khiếu nại cụ thể có kết quả sai') hoặc thay hai nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Ghi lại đầu vào và đầu ra để truy được vì sao có kết quả sai",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không dạy việc ghi nhật ký đầu vào/đầu ra; chỉ có việc gom báo sai của người dùng (flow bước 5, aiLab). Lưu ý về thời gian lưu dữ liệu người dùng chỉ có trong lời giải.",
+      "nguon": null,
+      "de_xuat": "Thêm một bước vào flow hoặc một đoạn về ghi nhật ký đầu vào/đầu ra và chính sách lưu giữ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Giao diện phải cho người dùng làm việc khác trong lúc chờ",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án không được dạy: thân bài và bài tập dạy thời gian chờ + đường lui về nội dung gốc, không nói gì về giao diện không chặn (hay hiển thị dần). Lời giải còn gọi lớp đệm và xử lý theo lô là 'công cụ tốt', làm nhiễu 'đặt lớp đệm trước mô hình' khó bị coi là sai.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một đoạn về giao diện không chặn/hiển thị dần, hoặc đổi đáp án thành điều bài đã dạy (thời gian chờ có đường lui).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Demo không phải chịu chi phí gọi mô hình ở quy mô lớn",
+      "loai": "quiz",
+      "vi_sao": "Chi phí ở quy mô lớn là một lý do thật khiến demo không phản ánh độ khó của sản phẩm; lời giải không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, hoặc thêm vào lời giải vì sao chi phí không phải điều demo che giấu.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].solution",
+      "quote": "r.ms > TIMEOUT",
+      "loai": "ma",
+      "vi_sao": "Bài tập mô phỏng thời gian chờ bằng cách so r.ms SAU khi đã có câu trả lời - tức người dùng vẫn đã chờ 6,2 giây. Thời gian chờ thật phải cắt việc chờ (Promise.race/AbortController). Bài không báo giới hạn của mô phỏng. Đã chạy: starter in 'null' ở yêu cầu 3, solution khớp.",
+      "nguon": null,
+      "de_xuat": "Thêm vào task một câu: 'ở mã thật, thời gian chờ huỷ lời gọi ngay ở giây thứ 3 bằng AbortController; ở đây ms đã biết trước nên ta chỉ so'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].segments[3].error",
+      "quote": "Phụ thuộc mạng không đáng tin cần chờ giãn cách và một đường lui cho người dùng.",
+      "loai": "su-pham",
+      "vi_sao": "Chờ giãn cách khi bị giới hạn tần suất không được dạy trong thân bài (flow chỉ nói 'mã phải có nhánh'), nhưng aiLab chấm người học về nó.",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow bước 2 một câu về thử lại với chờ giãn cách tăng dần và giới hạn số lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].left.label",
+      "quote": "Coi mô hình như một hàm",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[2]) và comparison (sections[3]) là hai khối liệt kê đứng liền nhau không có đoạn nối (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa hai khối nói ba đường sai dẫn tới cách nhìn mô hình như phụ thuộc mạng không đáng tin.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[3].detail",
+      "quote": "Cùng tỷ lệ sai 3%, đây là khác biệt giữa mất niềm tin và một phiền toái nhỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chuyện 3% / mất niềm tin / phiền toái nhỏ lặp gần nguyên ở realWorldExample, sections[5], flow bước 4 và practicePrompt.explanation.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở paragraph thân bài; viết lại các vị trí khác để thêm góc nhìn (ví dụ cách đo 3% đó).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao demo không phản ánh được độ khó của sản phẩm thật?",
+      "loai": "quiz",
+      "vi_sao": "Bài có bài tập JavaScript nhưng không có câu đọc mã/dự đoán đầu ra nào (chuẩn mục 5 luật 1).",
+      "nguon": null,
+      "de_xuat": "Thêm câu: với r = { ms: 2500, text: '' } hàm hienThi của lời giải trả về gì - và đó có phải hành vi mong muốn không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Lên thật thì 3% câu trả lời sai rõ ràng",
+      "loai": "bien-tap",
+      "vi_sao": "Con số 3% được kể như một trường hợp thật nhưng không có nguồn và không ghi là minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Ghi 'số liệu minh hoạ' hoặc dẫn nguồn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: in text thô, yêu cầu 3 in 'null'."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node in đúng expectedOutput ba dòng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Mô hình trả lời chậm - vài giây là bình thường, và người dùng thì không chờ được. — độ trễ điển hình của API mô hình (có/không streaming) ở 2026-11 còn tính bằng giây không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung ba đường sai (sai tự tin, chậm, bị giới hạn) cụ thể, và bài tập buộc viết đường lui có gắn nhãn cho phép sai.",
+  "giong_van": "Câu gọn, tự nhiên, thuật ngữ dễ hiểu; nhưng nhiều ý chấm trong quiz không có trong thân bài và câu chuyện 3% lặp ở bốn chỗ."
+}

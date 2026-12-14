@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "hoi-mot-tai-lieu-thay-vi-doc-het-30-trang",
+    "where": "sections[9].nodes.bad1.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật. Nút s2 trích đoạn gốc: 5 đến dưới 20 triệu do trưởng phòng duyệt, và khoản là 8 triệu, nên câu trả lời 'trưởng phòng' của trợ lý đúng; nhánh bad2 còn phạt việc đổi thành 'giám đốc', xác nhận 'trưởng phòng' mới đúng. Phần aiLab của chính bài cũng nêu đáp án mẫu 'trưởng phòng duyệt (mục 4.2, trang 12)'. Riêng bad1 nói trang gốc ghi giám đốc duyệt khoản trên 5 triệu, trái với s2, bad2 và aiLab. Người học đi nhánh bad1 không bao giờ thấy s2 nên nhận một 'sự thật' sai về tài liệu, và hiểu sai bài học thành 'trợ lý trả lời sai', trong khi điểm bài muốn dạy là kiểm trích dẫn dù câu trả lời có thể đúng. Hạ xuống Medium: kết cục 'bad' của bad1 vẫn đúng về mặt hành vi (chuyển đi khi chưa kiểm là sai), lỗi chỉ ở lý do nêu ra và nằm trong một nhánh của khối scenario luyện tập, không ảnh hưởng điểm quiz.",
+    "bang_chung": "s2: 'Khoản chi từ 5 triệu đến dưới 20 triệu do trưởng phòng duyệt'; 'Khoản của bạn là 8 triệu' -> 5 <= 8 < 20 -> trưởng phòng. bad1: 'trang gốc ghi khoản trên 5 triệu cần giám đốc duyệt'. bad2: đổi thành giám đốc 'làm hồ sơ đi sai cấp duyệt'. aiLab: 'khoản chi trên 5 triệu cần trưởng phòng duyệt ... (mục 4.2, trang 12)'."
+  }
+]

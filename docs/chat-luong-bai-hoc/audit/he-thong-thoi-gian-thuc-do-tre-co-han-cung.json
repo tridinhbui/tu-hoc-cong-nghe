@@ -1,0 +1,138 @@
+{
+  "slug": "he-thong-thoi-gian-thuc-do-tre-co-han-cung",
+  "id": 1219,
+  "unit": "L049-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "application.message",
+      "quote": "tìm giá trị TỆ NHẤT của nó trong tháng qua - không phải trung bình, không phải phân vị 99.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy 'đo bằng giá trị tệ nhất' mà không báo rằng giá trị tệ nhất QUAN SÁT được chỉ là cận dưới của thời gian thực thi tệ nhất (WCET). Hệ hạn cứng phải chứng minh một cận trên (phân tích WCET, biên an toàn, kiểm thử tải xấu nhất); một tháng đo không vượt hạn không nói hệ đạt. Người học làm theo exercise và application sẽ kết luận 'ĐẠT' từ dữ liệu đo - đúng cái sai mà bài muốn tránh.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu (callout 'Bẫy') rằng max quan sát ≠ WCET: cần cận trên được phân tích hoặc biên dự trữ, và đường mã hiếm chạy có thể chưa từng xuất hiện trong dữ liệu đo.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lựa chọn kia đều là vấn đề thật và đều có thể ước lượng được.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao cấp phát bộ nhớ lúc chạy lại là vấn đề?' không giới hạn, và lời giải tự nhận ba nhiễu là vấn đề thật. Hơn nữa phân mảnh và hết bộ nhớ lúc tải cao chính là lý do tiêu chuẩn để hệ thời gian thực/nhúng cấm cấp phát động (phân mảnh làm thời gian cấp phát không có cận, hoặc cấp phát thất bại) - chúng không 'ước lượng được' như lời giải nói.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi ('lý do nào riêng của hệ có hạn cứng') và thay hai nhiễu phân mảnh/hết bộ nhớ bằng sai lầm thật, vd. 'Vì cấp phát làm tăng độ trễ trung bình'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Một kết quả đúng mà tới muộn hơn hạn được tính là một kết quả sai",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi hỏi về 'hệ thống thời gian thực' nói chung nhưng đáp án là định nghĩa của thời gian thực CỨNG. Bài không nhắc tới thời gian thực mềm (phát video, âm thanh) nơi kết quả muộn chỉ làm giảm chất lượng; người học có thể áp tiêu chuẩn hạn cứng cho mọi hệ 'thời gian thực'.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'hệ có hạn cứng' trong câu mở đầu, và thêm một câu phân biệt cứng/mềm trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "bộ nhớ đệm, thu gom rác, tự mở rộng - đều đánh đổi độ ổn định lấy tốc độ trung bình",
+      "loai": "ky-thuat",
+      "vi_sao": "Thu gom rác không phải kỹ thuật làm hệ thống nhanh hơn (nó đổi năng suất lập trình và an toàn bộ nhớ lấy các lượt dừng), và tự mở rộng gần như không liên quan tới bộ điều khiển có hạn cứng. Câu mở bài gộp ba thứ khác bản chất vào một khung.",
+      "nguon": null,
+      "de_xuat": "Viết 'bộ nhớ đệm, cấp phát động, thu gom rác - đều cải thiện trường hợp thường mà để lại những lượt chậm không đoán trước được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[1]",
+      "quote": "Tránh mọi thứ có thể gây một lượt dừng có độ dài không đoán trước được.",
+      "loai": "su-pham",
+      "vi_sao": "Bài mức 'Khó' nhưng không có khối paragraph nào: cơ chế vì sao thu gom rác hay cấp phát gây dừng bất định, lập lịch ưu tiên/chiếm quyền, độ trễ ngắt, đảo ngược ưu tiên đều không được nhắc. Cơ chế chỉ được nêu dưới dạng mục list.",
+      "nguon": null,
+      "de_xuat": "Thêm hai paragraph nối nhau giải thích một nguồn bất định (vd. GC hoặc tranh chấp khoá) từng bước và cách thiết kế loại nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].caption",
+      "quote": "Kéo cột mốc giật lên và để ý: đường trung bình của A chìm xuống dưới hạn cứng, nhưng đường tệ nhất thì không đổi.",
+      "loai": "bien-tap",
+      "vi_sao": "Thanh trượt duy nhất về lượt giật là 'Độ trễ của lượt giật'; kéo nó lên thì cả đường trung bình (1 + (spike - 1)/x) lẫn đường tệ nhất (spike) đều tăng. Đường trung bình chỉ chìm xuống khi đi sang phải trục x (giật thưa hơn). Chú thích mô tả sai thao tác.",
+      "nguon": null,
+      "de_xuat": "Viết 'Nhìn sang phải trục ngang: giật càng thưa thì trung bình càng chìm dưới hạn cứng, còn đường tệ nhất vẫn ở mức giật'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "bạn CHỦ ĐỘNG làm hệ thống chậm hơn ở phần lớn thời gian, để không bao giờ vượt trần.",
+      "loai": "quiz",
+      "vi_sao": "quiz[3] hỏi 'đánh đổi trung tâm' nhưng ý này chỉ xuất hiện ở diagram và closing; quiz[4] (mã kém linh hoạt) chỉ có ở realWorldExample và closing. Thân bài chỉ ngầm chứa ý qua callout.",
+      "nguon": null,
+      "de_xuat": "Đưa đánh đổi trung tâm vào thân bài dưới dạng paragraph sau comparison, kèm ví dụ hệ B 5 ms luôn so với hệ A 1 ms trung bình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].hints[1]",
+      "quote": "Chỉ đổi biến được so sánh với hanCung.",
+      "loai": "quiz",
+      "vi_sao": "starter đã tính sẵn tn = Math.max(...xs) mà không dùng; sửa đúng một token tb → tn là qua, và gợi ý thứ hai nói thẳng điều đó. Bài tập kiểm việc nhận ra một biến thừa hơn là kỹ năng đánh giá hạn cứng. Bài cũng không có câu quiz đọc mã dù có exercise.",
+      "nguon": null,
+      "de_xuat": "Bỏ dòng tính tn khỏi starter, thêm một hệ C có vài lượt sát hạn để người học phải tự viết phép kiểm, và thêm một câu quiz dự đoán đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "phần tương đối lớn thời gian hệ thống thực thi tương đối nhanh hơn hạn rất nhiều lần",
+      "loai": "bien-tap",
+      "vi_sao": "Câu bị độn chữ cho đủ độ dài, lặp 'tương đối' hai lần, đọc không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "Viết 'Đạt, vì phần lớn thời gian hệ thống nhanh hơn hạn nhiều lần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "node: in 'Hệ A ... ĐẠT' - lệch expectedOutput, starter trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng expectedOutput (A trung bình 7.125 ms TRƯỢT, B 5 ms ĐẠT)."
+    },
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đã kiểm công thức 1 + (spike - 1)/x = trung bình khi 1 lượt giật mỗi x lượt: đúng, không NaN ở hai đầu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario bộ điều khiển và chart có tham số cho thấy trực quan vì sao trung bình che mất lượt giật, gắn đúng ý chính của bài.",
+  "giong_van": "Câu gọn và có lực, nhưng heading là nhãn ('Đo bằng gì') và cùng một câu lặp ở explanation, callout, keyTakeaways và closing nên giọng nghe như tóm tắt hơn là giải thích."
+}

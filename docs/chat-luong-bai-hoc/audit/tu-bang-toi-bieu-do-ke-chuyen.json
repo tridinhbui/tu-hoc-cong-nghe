@@ -1,0 +1,102 @@
+{
+ "slug": "tu-bang-toi-bieu-do-ke-chuyen",
+ "id": 1824,
+ "unit": "L077-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 4,
+  "T2": 2,
+  "T3": 3,
+  "T4": 3,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 76.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[1].text",
+   "quote": "Câu hỏi chọn biểu đồ",
+   "loai": "su-pham",
+   "vi_sao": "Bài chủ yếu đưa quy tắc (xu hướng dùng đường, so sánh dùng cột...) mà không giải thích vì sao mắt đọc vị trí/chiều dài tốt hơn góc hay diện tích; cơ chế chỉ được nêu (ngoại trừ chart cắt trục). Theo rubric T2 đây là mức 2.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph sau conceptTable nói vì sao: mắt so chiều dài cùng gốc chính xác nhất, so góc và diện tích kém - đó là lý do tròn chỉ dùng khi ít phần, và cột phải bắt đầu từ 0.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].items",
+   "quote": "Tô màu nổi đúng một cột hoặc một đường mang thông điệp; phần còn lại màu xám.",
+   "loai": "bien-tap",
+   "vi_sao": "comparison (sections[4]) và list (sections[5]) là hai khối liệt kê đứng liền nhau không có đoạn nối (chuẩn mục 2 luật 1); heading 'Câu hỏi chọn biểu đồ' và 'Công cụ và vai trò của AI' là nhãn.",
+   "nguon": null,
+   "de_xuat": "Chèn một paragraph giữa comparison và list: tiêu đề kết luận chỉ có tác dụng khi phần còn lại của biểu đồ không tranh sự chú ý; đổi heading thành mệnh đề.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Chi phí vận chuyển tăng 18% từ tháng 6, sau khi đổi đơn vị giao hàng",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một câu tiêu đề được dùng làm mẫu tốt ở realWorldExample và comparison, rồi ở scenario lại là tiêu đề AI đề xuất có số sai (thật là 14%). Người học gặp cùng câu chữ với hai vai trái ngược.",
+   "nguon": null,
+   "de_xuat": "Đổi con số hoặc câu ở realWorldExample/comparison cho khác scenario, hoặc nối rõ: scenario là lần kiểm lại chính câu mẫu đó.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[1]",
+   "quote": "Một biểu đồ một thông điệp.",
+   "loai": "bien-tap",
+   "vi_sao": "Ý 'một biểu đồ một thông điệp' và 'tiêu đề là kết luận' lặp gần nguyên văn ở subtitle, heading, diagram, keyTakeaways, summary.keyIdea, summary.formula và explanation quiz[3] mà không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Viết lại keyTakeaways để thêm điều mới (ví dụ: tiêu đề kết luận cũng là một con số phải kiểm).",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[1]",
+   "quote": "Giữ nguyên, vì biểu đồ càng nhiều thông tin thì báo cáo càng có giá trị",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu gần như tự loại; câu hỏi còn ba phương án thật.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Giữ một trục, đổi đường thứ hai sang % để cùng đơn vị'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].question",
+   "quote": "AI đề xuất một biểu đồ đẹp nhưng có hai trục dọc, hai đường và bốn cột. Nên làm gì?",
+   "loai": "quiz",
+   "vi_sao": "Vấn đề hai trục dọc dễ gây hiểu sai không được dạy trong thân bài; chỉ có trong explanation.",
+   "nguon": null,
+   "de_xuat": "Thêm một dòng về biểu đồ hai trục vào list 'bỏ thứ thừa'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[10] chart",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Tính tay (104-x)/(100-x): x=0 → 1,04; x=90 → 1,4; không NaN/Infinity trong miền 0-90."
+  },
+  {
+   "where": "quiz[2]",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "96/97/98 với trục từ 95 cho chiều cao 1:2:3; 98/96 ≈ +2,1% - khớp lời giải."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Looker Studio hợp cho báo cáo định kỳ: nối vào sheet một lần, mọi người mở link là thấy số mới — tên sản phẩm và hành vi làm mới dữ liệu từ Google Sheets còn đúng ở 2026-11 không"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Chart cắt trục cho thấy đúng cơ chế làm phóng đại chênh lệch, và scenario nối tiêu đề kết luận với việc kiểm số AI đưa ra.",
+ "giong_van": "Câu ngắn, rõ, giọng đồng nghiệp; nhưng heading còn là nhãn và các khối liệt kê đứng liền nhau."
+}

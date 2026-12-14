@@ -1,0 +1,156 @@
+{
+  "slug": "wealth-management",
+  "id": 1031,
+  "unit": "L041-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].nodes.s.text",
+      "quote": "Tám đội, năm đội bị yêu cầu bắt buộc dùng nền tảng nội bộ của bạn nên tỷ lệ dùng là 100%.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép suy sai: năm trên tám đội bị bắt buộc không cho ra 100%. Exercise sections[9] dùng đúng cấu hình 8/5/3 và ra 75%; nút b cùng scenario lại nói một trong ba đội tự chọn \"đã dùng thử rồi rút\", trái với 100%. Ba con số trong một bài mâu thuẫn nhau.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"nên tỷ lệ dùng là 75%\" (khớp exercise) và đổi title scenario tương ứng, hoặc nói rõ cả ba đội tự chọn cũng đang dùng rồi bỏ chi tiết \"rút\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba nhược điểm kia đều làm con số kém chính xác nhưng đều sửa được bằng cách đo kỹ hơn.",
+      "loai": "quiz",
+      "vi_sao": "Câu \"Vì sao số đội đang dùng là thước đo kém?\" không giới hạn, mà lời giải tự nhận ba phương án kia đều là nhược điểm có thật. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Nhược điểm nào không sửa được bằng cách đo kỹ hơn?\" - khi đó lời giải hiện tại khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Động lực cải tiến",
+      "loai": "quiz",
+      "vi_sao": "Chính callout sections[7] nói lối ra rõ ràng giúp đội nền tảng \"nhận về áp lực phải tốt\", và comparison sections[8] nói nền tảng bị áp thì \"không ai chăm\" - tức bắt buộc lấy đi áp lực/động lực cải tiến. Người hiểu bài bảo vệ được phương án nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. \"Ngân sách, vì nền tảng bắt buộc không cần chứng minh giá trị nữa\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì các đội sẽ thử nghiệm nhiều hơn khi biết mình không bị ràng buộc lâu dài với lựa chọn",
+      "loai": "quiz",
+      "vi_sao": "Đây gần như là diễn đạt khác của đáp án đúng (rủi ro bị khoá giảm nên dám thử/vào) và của callout sections[7]; người hiểu bài bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Vì đội thoát ra sẽ quảng bá nền tảng cho đội khác\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Phần chung nhất giữa các đội, để một giải pháp duy nhất phục vụ được nhiều nơi",
+      "loai": "quiz",
+      "vi_sao": "Bài tự đặt điều kiện ra đời của nền tảng là \"Nhu cầu lặp lại ở nhiều đội\" (diagram[0]) và ba đội cùng xác nhận, tức nền tảng phải nhận phần chung; phương án nhiễu này vì vậy bảo vệ được. Lời giải \"Phần dễ và phần chung nghe hợp lý\" không giải thích vì sao phần chung lại sai.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Trong các phần chung giữa các đội, nền tảng nên nhận phần nào trước?\" để \"phần khó nhất\" là đáp án không tranh cãi.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "slug",
+      "quote": "wealth-management",
+      "loai": "bien-tap",
+      "vi_sao": "Slug \"wealth-management\" không liên quan tới nội dung (nền tảng nội bộ); người học thấy nó trên URL.",
+      "nguon": null,
+      "de_xuat": "Đổi slug là việc riêng vì slug là khoá dữ liệu; ghi tồn đọng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Nghe ngược nhưng nó đúng ở mọi nền tảng nội bộ tôi từng thấy hoạt động.",
+      "loai": "nguon",
+      "vi_sao": "Bằng chứng duy nhất là kinh nghiệm cá nhân ngôi thứ nhất của một tác giả không xác định; \"mọi\" là khẳng định tuyệt đối không kiểm được.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu này hoặc thay bằng lập luận cơ chế đã có ở câu sau.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Nền tảng nội bộ là một sản phẩm, và thất bại của nó là thất bại sản phẩm.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn lead và keyTakeaways[0]; \"tín hiệu duy nhất\" lặp ở sections[4], quiz[1], keyTakeaways[1], scenario a; câu \"bắt đầu bằng phỏng đoán\" lặp ở sections[2] và flow steps[2].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. khi nào bắt buộc là hợp lý).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Số đội tự nguyện dùng khi vẫn có lựa chọn khác",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy tự nguyện là \"thước đo duy nhất không giả được\" mà không nói giới hạn: một đội có thể tự chọn vì nền tảng ít tệ hơn công cụ cũ, và những nền tảng phải bắt buộc vì tuân thủ/bảo mật không đo được theo cách này. Bài lân cận doi-nen-tang-noi-bo khuyên đo trải nghiệm (thời gian để bắt đầu).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về giới hạn: khi nào bắt buộc là hợp lý và thước đo thay thế (thời gian tới lần chạy đầu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:summary.commonMistake",
+      "quote": "Building a platform from a plan instead of from two real uses",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Việt viết \"ba lần dùng thật\"; bản EN đổi thành \"two real uses\", lệch với keyTakeaways EN \"three confirmations\".",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"three real uses\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in 75% và 75%, trượt expectedOutput như yêu cầu."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in \"Tỷ lệ đang dùng: 75%\" và \"Tỷ lệ tự chọn dùng: 33%\", khớp; sửa duy nhất là đổi mẫu số - đúng kỹ năng bài dạy."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 2/6 = 33% (tỷ lệ dùng), 4/6 = 67%, tự nguyện 0/4 = 0%."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "\"Nền tảng nội bộ là nơi công sức kỹ thuật bị lãng phí nhiều nhất trong các công ty vừa và lớn\" (whyItMatters) - có nguồn nào cho khẳng định \"nhiều nhất\" không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "doi-nen-tang-noi-bo",
+      "noi_dung": "Bài kia khoá \"Đội nền tảng nên đo điều gì?\" là trải nghiệm của các đội dùng (vd. thời gian để bắt đầu), còn bài này dạy tự nguyện là \"thước đo duy nhất không giả được\"; không mâu thuẫn trực tiếp nhưng nên thống nhất cách nói."
+    }
+  ],
+  "diem_manh": "Cơ chế \"bắt buộc biến quyết định rời đi thành lời phàn nàn\" được giải thích rõ, và exercise bắt người học thấy tận mắt cùng một dữ liệu cho 75% và 33%.",
+  "giong_van": "Heading là mệnh đề nối thành lập luận, câu gọn tự nhiên; vài câu ngôi thứ nhất và lặp ý giữa lead, keyTakeaways và closing."
+}

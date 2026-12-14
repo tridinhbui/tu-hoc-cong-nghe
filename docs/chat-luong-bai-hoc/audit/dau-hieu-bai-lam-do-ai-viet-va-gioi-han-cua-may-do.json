@@ -1,0 +1,109 @@
+{
+  "slug": "dau-hieu-bai-lam-do-ai-viet-va-gioi-han-cua-may-do",
+  "id": 2035,
+  "unit": "L085-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingQuestion",
+      "quote": "Máy dò báo bài luận của em Linh có 90% khả năng do AI viết.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài nhận nguyên khung 'con số = xác suất bài do AI viết' (lặp ở scenario s1 'có 90% do AI'). Điểm của máy dò thường là độ tin cậy của bộ phân loại hoặc tỷ lệ đoạn bị gắn cờ, không phải xác suất đã hiệu chỉnh; và dù máy ít báo nhầm, trong một lớp đa số tự viết thì phần lớn bài bị gắn cờ vẫn có thể là bài thật (tỷ lệ nền). Bài nói 'con số không phải bằng chứng' nhưng không giải thích cơ chế này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] một đoạn: con số là điểm của máy, không phải xác suất; ví dụ 100 bài, 5 bài nhờ máy, máy báo nhầm 2% thì gần một nửa bài bị gắn cờ là bài thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Bài rất trơn tru nhưng em không giải thích được đoạn mình nộp, và không có bản nháp nào",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu đều tự kèm vế 'nhưng em giải thích được… đưa ra được bản nháp/ghi chú', nên chỉ đáp án có tín hiệu tiêu cực; câu trả lời được mà không cần hiểu bài. Thêm: đáp án là ngắn nhất ở quiz[0], quiz[1], quiz[2] (3/5 câu).",
+      "nguon": null,
+      "de_xuat": "Bỏ vế tự giải oan khỏi nhiễu để mỗi nhiễu là một dấu hiệu bề mặt người ta hay tin (bài dài hơn, từ khó, văn quá trơn), và cân lại độ dài để đáp án không luôn ngắn nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Tin luôn, không hỏi gì thêm nữa để giữ hoà khí và lòng tin với em",
+      "loai": "quiz",
+      "vi_sao": "Đề bài 'em nói em tự viết và bạn không có bằng chứng ngược lại' không nói đã hỏi quá trình hay chưa. realWorldExample cho thấy khi Nam kể được quá trình, cô 'giữ nguyên điểm' mà không bắt viết lại — tức tin em là hành động lời giải của chính bài bảo vệ. Nhiễu này đúng một phần tuỳ bối cảnh đề bỏ ngỏ.",
+      "nguon": null,
+      "de_xuat": "Bổ sung vào đề: 'em kể được một phần nhưng không giải thích được đoạn kết' để đáp án viết lại tại lớp là bước tiếp theo rõ ràng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Nó chỉ nhìn kiểu chữ trên trang và đoán xem giống văn máy đến đâu.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu trong một paragraph bốn câu: không giải thích vì sao văn máy 'đều và dễ đoán' (mô hình chọn từ có xác suất cao) nên máy dò đo độ dễ đoán; tiêu đề hứa 'Dấu hiệu bài làm do AI viết' nhưng thân bài không có mục dạy dấu hiệu, chỉ vài từ trong flow. Trực giác nằm ở feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph: vì sao văn máy dễ đoán, vì sao sửa vài chỗ là qua, và một đoạn 'Dấu hiệu đáng hỏi' (không có nháp, không giải thích được, giọng lệch hẳn bài trước).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Bước 1 - Ghi điều bạn thấy, không ghi suy đoán.",
+      "loai": "su-pham",
+      "vi_sao": "List lặp lại flow sections[6], diagram, summary.formula và keyTakeaways; đứng sát closing (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành callout 'Sai lầm thường gặp': cuộc nói chuyện cũng báo nhầm — em lo lắng hay nói kém vẫn có thể ngập ngừng dù tự viết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Bài có lỗi chính tả thường là dấu hiệu người viết thật",
+      "loai": "ky-thuat",
+      "vi_sao": "Lỗi chính tả không phân biệt được bài người viết và bài nhờ máy (dễ chép tay sai hoặc cố ý chèn lỗi); câu này dạy một dấu hiệu bề mặt khác thay cho máy dò, ngược tinh thần bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Lỗi chính tả không nói gì về việc ai viết bài'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[4].error",
+      "quote": "Không có nghiên cứu nào được đưa vào và con số 95% là AI tự thêm.",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải đúng về nguồn, nhưng bỏ lỡ chỗ dạy: bài không có câu nào nêu dữ kiện thật về độ chính xác của máy dò (ví dụ nghiên cứu về báo nhầm với người viết không phải bản ngữ), nên khẳng định 'máy có thể báo nhầm, nhất là em học ngoại ngữ' đứng không nguồn.",
+      "nguon": null,
+      "de_xuat": "Nêu tên một nguồn đã kiểm (sau khi tra) trong paragraph hoặc callout.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise, không có mã trong question; không có gì để chạy. Đã đo độ dài phương án mọi câu bằng python3."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Máy có thể báo nhầm bài viết thật, nhất là bài của em mới học ngoại ngữ. — cần nguồn (vd. nghiên cứu Liang và cộng sự 2023 về máy dò GPT với người viết không phải bản ngữ) và kiểm xem các máy dò phổ biến năm 2026 còn thiên lệch này không.",
+    "bài nhờ máy viết rồi sửa lại vài chỗ có thể qua mặt được — kiểm còn đúng với các máy dò phổ biến ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError bắt đúng hai câu AI bịa (tiền sử của Linh, con số 95%) và scenario có nhánh ép nhận tội rất thật, dạy được thái độ đúng với máy dò.",
+  "giong_van": "Giọng bình tĩnh, tiếng Việt tự nhiên, ẩn dụ bác bảo vệ hợp; phần cơ chế mỏng và chuỗi bước lặp ở list, flow, diagram, summary."
+}

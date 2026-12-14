@@ -1,0 +1,143 @@
+{
+  "slug": "go-he-thong-cu",
+  "id": 117,
+  "unit": "L004-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "ngày tắt là bước cuối chứ không phải bước đầu",
+      "loai": "dap-an",
+      "vi_sao": "Mâu thuẫn trực tiếp với keyTakeaways[2] \"Đặt ngày tắt ngay từ đầu\", với list sections[4] \"kèm một ngày cụ thể\" và với đáp án đúng của quiz[4] (\"Đặt ngày tắt ... từ đầu\"). Người học tin câu này sẽ loại đúng đáp án quiz[4].",
+      "nguon": null,
+      "de_xuat": "Viết lại: ngày tắt được hẹn từ đầu như một cam kết, nhưng ở mức 3% còn lại thì bước đầu là tìm ra ai đang gọi; số liệu quyết định giữ hay dời ngày, không phải ngày quyết định thay số liệu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Dữ liệu giữa hai hệ thống có thể sẽ không còn đồng bộ với nhau",
+      "loai": "dap-an",
+      "vi_sao": "Lệch dữ liệu giữa hai hệ thống chạy song song là chi phí/rủi ro có thật; explanation chỉ bác chi phí hạ tầng, không nói vì sao phương án này và \"người dùng bối rối\" là sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn rõ sai (vd. coi chi phí là cố định), hoặc nói trong explanation vì sao lệch dữ liệu là hệ quả của việc làm hai nơi chứ không phải chi phí gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Chi phí hạ tầng thì nhìn thấy được và thường nhỏ",
+      "loai": "ky-thuat",
+      "vi_sao": "Phương án nhiễu gộp cả giấy phép phần mềm; với hệ thống cũ chạy mainframe hay CSDL thương mại, giấy phép thường là khoản lớn nhất và là lý do chính để gỡ. Khẳng định chung không nêu điều kiện.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"giấy phép phần mềm\" khỏi phương án nhiễu, hoặc thêm điều kiện \"với hệ thống tự vận hành trên hạ tầng thông thường\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì ngân sách dự án thường hết trước khi hoàn thành",
+      "loai": "quiz",
+      "vi_sao": "Hết ngân sách là nguyên nhân dừng di trú có thật và phổ biến; explanation không bác nó. Phương án options[3] (\"đã đạt được phần lớn lợi ích\") lại gần với chính lời giải \"lợi ích cảm nhận được đã tới hết\".",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một nhầm lẫn mà bài bác được, và explanation nói vì sao ngân sách là triệu chứng chứ không phải nguyên nhân.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Tắt thử trong một giờ để xem ai lên tiếng phản đối",
+      "loai": "quiz",
+      "vi_sao": "Bài phien-ban-api dạy brownout (tắt thử theo lịch báo trước) là kỹ thuật hợp lệ để lộ ra ai chưa chuyển; ở đây nó bị coi là sai mà explanation không nói vì sao (không báo trước, không phải bước đầu).",
+      "nguon": null,
+      "de_xuat": "Explanation thêm một câu: tắt thử chỉ dùng sau khi đã đo và báo trước, nên không phải bước đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Đo lưu lượng còn lại theo từng bên gọi, để biết chính xác ai đang giữ nó sống.",
+      "loai": "su-pham",
+      "vi_sao": "Phần \"làm thế nào\" chỉ là ba gạch đầu dòng không giải thích; không có cơ chế gỡ (đo theo bên gọi bằng gì, chặn ghi trước rồi chặn đọc, giữ đường bật lại, xoá dữ liệu/mã sau cùng) và không có khối \"Sai lầm thường gặp\" trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giải thích từng bước gỡ và một callout sai lầm thường gặp (tắt mù, xoá mã trước khi hết lưu lượng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Khi nào một cuộc di trú được coi là hoàn thành?",
+      "loai": "quiz",
+      "vi_sao": "Quiz toàn câu nhắc lại ý của thân bài (một câu định nghĩa, bốn câu \"vì sao\" mà đáp án là câu chép từ callout); bài có exercise Python nhưng không câu nào đọc mã hay dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu đọc số liệu lưu lượng (vd. bên nào cần xử lý trước) hoặc đọc mã của bài tập.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "sorted(..., key=lambda kv: kv[1], reverse=True) sắp theo lượt gọi giảm dần; thêm một điều kiện để bỏ bên bằng 0.",
+      "loai": "su-pham",
+      "vi_sao": "Gợi ý thứ hai đưa nguyên biểu thức lời giải và cả điều kiện còn lại, nên bài tập thành chép.",
+      "nguon": null,
+      "de_xuat": "Gợi ý bằng lời (sắp theo giá trị, giảm dần) thay vì đưa nguyên biểu thức.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "với đầy đủ chi phí của một hệ thống hoàn chỉnh",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng cụm xuất hiện nguyên văn ở realWorldExample.description; \"Di trú xong khi bản cũ tắt\" cũng lặp ở subtitle, keyTakeaways[0], summary và closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu ở realWorldExample và closing để thêm góc nhìn mới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 4 dòng gồm app-mobile: 0% và số lượt gọi gắn %, trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng doi-tac-A: 79.8% / bao-cao-noi-bo: 18.6% / cron-ke-toan: 1.6%."
+    },
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 100*((1+g/100)^(x+1)-1)/(g/100) ở g=5..50, x=0..5: hữu hạn, chuỗi hình học đúng; x=0 đã là 100 (năm hiện tại)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phien-ban-api",
+      "noi_dung": "Bài kia dạy brownout - tắt thử theo lịch báo trước - là cách lộ ra ai chưa chuyển; practicePrompt bài này coi \"Tắt thử trong một giờ\" là sai mà không phân biệt."
+    }
+  ],
+  "diem_manh": "Bài tập đo lưu lượng theo bên gọi và biểu đồ chi phí tích luỹ biến luận điểm \"chi phí không đứng yên\" thành thứ người học thấy được.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ một heading và ý \"di trú xong khi bản cũ tắt\" lặp ở năm trường."
+}

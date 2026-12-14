@@ -1,0 +1,121 @@
+{
+  "slug": "chon-viec-dang-tu-dong-hoa",
+  "id": 1831,
+  "unit": "L078-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[12].nodes.tinh_toan.text",
+      "quote": "Đối chiếu đơn: 15 phút x 4 lần mỗi tuần = 1 giờ mỗi tuần",
+      "loai": "dap-an",
+      "vi_sao": "Nhánh đúng của scenario tính trên dữ liệu khác với đề của chính nó: nút bat_dau nói '(B) đối chiếu đơn hàng, 15 phút mỗi sáng', tức 5 (hoặc 7) lần mỗi tuần chứ không phải 4. Với 5 sáng: 75 phút/tuần, hoàn vốn 4 tuần chứ không phải 5. Con số 4 lần/tuần chép từ quiz[0]; bài tập cùng bài lại dùng 20 lần/tháng. Bài dạy đúng phép tính này mà ví dụ mẫu tính sai tần suất.",
+      "nguon": null,
+      "de_xuat": "Sửa thành '15 phút x 5 sáng mỗi tuần = 75 phút mỗi tuần, dựng 5 giờ nên hoàn vốn sau 4 tuần', hoặc đổi đề bat_dau thành '15 phút, 4 sáng mỗi tuần'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Việc không rút lại được (chuyển tiền, gửi cho khách) luôn cần bước duyệt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá tới mức mâu thuẫn chính bài: sections[7].left xếp 'gửi email xác nhận cho chính người vừa điền biểu mẫu' vào nhóm tự động trọn vẹn, và quiz[1] coi 'Gửi email xác nhận khi khách điền biểu mẫu' là rủi ro thấp. Theo đúng câu takeaway này, quiz[1].options[1] cũng là việc không nên tự làm trọn - một nhiễu cũng đúng theo lời chính bài.",
+      "nguon": null,
+      "de_xuat": "Thu hẹp: 'Việc không rút lại được và sai thì tốn tiền hoặc mất khách (chuyển tiền, nhắc nợ khách) cần bước duyệt; email xác nhận cho chính người vừa điền thì không'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].hints[0]",
+      "quote": "Trừ bao_tri ngay trong ngoặc: (lan * phut - bao_tri) / 60.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài đã ghi nguyên công thức, gợi ý lại chép nguyên dòng mã cần sửa; bài tập qua được bằng dán một dòng. Bài cũng không chạm tới trường hợp phút bảo trì ≥ phút tiết kiệm (gio ≤ 0 thì chia cho 0 hoặc ra hoàn vốn âm) - đúng chỗ người học cần hiểu 'không bao giờ hoàn vốn'.",
+      "nguon": null,
+      "de_xuat": "Bỏ công thức khỏi gợi ý; thêm một việc có bảo trì lớn hơn tiết kiệm và yêu cầu in 'không hoàn vốn' cho việc đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Tần suất × thời gian cho biết lợi; rủi ro nếu sai cho biết cần chốt ở đâu.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing gần như chép lại subtitle ('Tần suất × thời gian cho biết lợi; mức rủi ro nếu sai cho biết có nên làm.') thay vì thêm góc nhìn; câu chuyện báo cáo quý 40 phút, 4 lần/năm, hai ngày dựng cũng lặp nguyên ở sections[2] và nút than_phien.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc mới, vd. về chi phí bảo trì là thứ biến phép tính có lãi thành lỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Giờ tiết kiệm mỗi tháng = số lần mỗi tháng × phút mỗi lần, rồi trừ phút bảo trì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức bằng lời cho ra phút chứ không phải giờ - thiếu bước chia 60 mà khối code ngay dưới và bài tập đều có. Đúng loại nhầm đơn vị mà practicePrompt bắt người học tránh.",
+      "nguon": null,
+      "de_xuat": "Thêm 'rồi chia 60' hoặc đổi thành 'Phút tiết kiệm mỗi tháng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Số lần workflow chạy thành công mà không ai phải xem",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc và đọc tối nghĩa (trừ 'số lần' khỏi 'thời gian'); dễ loại ngay, câu còn ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Thời gian chờ workflow chạy xong mỗi lần' hoặc 'Công dựng ban đầu, chia đều cho mỗi tháng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.text",
+      "quote": "Sai là mất tiền, mất khách hoặc lộ dữ liệu: chuyển khoản, nhắc nợ khách hàng, gửi báo cáo cho sếp hay đối tác, bất cứ gì liên quan lương.",
+      "loai": "su-pham",
+      "vi_sao": "Lọc rủi ro chỉ được liệt kê theo ví dụ, không có tiêu chí giải thích vì sao (rút lại được không, ai thấy lỗi trước, hậu quả lớn cỡ nào); 'gửi báo cáo cho sếp' đứng cạnh chuyển khoản mà không nói vì sao cùng mức.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nêu hai câu hỏi phân loại: sai có rút lại được không, và ai sẽ thấy lỗi trước - mình hay khách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Công thức bảng tính (language text); kiểm tay: =(B2*C2 - D2)/60 và =E2 / ((B2*C2 - D2)/60) đúng với công thức bài."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: in 5.0/0.5/0.7 giờ, trượt như thiết kế (dòng cuối vẫn trùng 'Nên làm trước: Đối chiếu đơn hàng')."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: đầu ra khớp từng ký tự expectedOutput."
+    },
+    {
+      "where": "sections[11] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính tay ở giá trị mặc định: 20*15-30=270 phút = 4,5 giờ/tháng, cắt 0 tại ~1,1 tháng, khớp bài tập; không NaN ở biên."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép tính hoàn vốn được dạy bằng lời, công thức bảng tính, bài tập và biểu đồ có thanh trượt, và các nhiễu số của quiz[0] mang đúng phép tính sai sinh ra chúng.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, heading thành mạch ('Vấn đề: tự động nhầm việc' → 'Phép tính trên giấy' → 'Lọc thứ hai: sai thì sao?'), nhưng closing lặp phụ đề."
+}

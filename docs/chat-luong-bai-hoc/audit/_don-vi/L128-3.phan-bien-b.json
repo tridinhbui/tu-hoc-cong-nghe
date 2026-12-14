@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "noi-dung-thong-bao-tu-dong-de-nguoi-nhan-hanh-dong-duoc",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections không nhắc dữ liệu nhạy cảm, nhưng keyTakeaways[3] nói thẳng ý này và là phần bài người học được xem: LessonPageClient.tsx render đủ keyTakeaways ở khối 'Key Takeaways' (sau thẻ FreeRecall). Nói 'bài không dạy' là sai. Thêm nữa, ba phương án nhiễu chính là bốn thông tin thân bài dạy phải có (việc cần làm, ai/loại đơn, hạn + liên kết; feynman rows, sections[3], flow), nên học viên chỉ cần thân bài cũng loại được đúng. Đáp án (số tài khoản, lương lên kênh chung) cũng là quy tắc bảo mật thông thường. Nhiều nhất là thân bài dạy mỏng (Low), chưa tới mức High.",
+    "bang_chung": "lib/lessons-data/noi-dung-thong-bao-tu-dong-de-nguoi-nhan-hanh-dong-duoc.json keyTakeaways[3]: 'Dữ liệu nhạy cảm để trong đơn, không đưa vào thông báo gửi kênh chung.'; sections[4].steps[4].detail: 'Gửi cho đúng người duyệt, không cho cả nhóm.'; components/LessonPageClient.tsx:542-553 render lesson.keyTakeaways.map(...)"
+  },
+  {
+    "slug": "thong-bao-qua-nhieu-khien-nguoi-ta-tat-tieng",
+    "where": "quiz[1].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Thân bài có tiêu chí khẩn/thường, chỉ không viết thành công thức 'hạn gần + hậu quả thật'. Phép so sánh feynman: việc thường vào bản tin, 'chỉ khi cháy nhà mới có người chạy vào báo ngay' (tức hậu quả thật và gấp). explanation: việc thường 'đọc lúc nào cũng được', nên khẩn là việc không chờ được. summary.commonMistake: 'không hỏi người nhận có cần biết ngay không'. realWorldExample nêu ví dụ khẩn cụ thể: 'khách mất dịch vụ'. Scenario bad_off cho thấy hậu quả: đơn khẩn của khách lớn nằm im hai ngày. Ba phương án nhiễu (hạn xa, đã xong, việc tuần sau) đều bị loại bằng ý 'đọc lúc nào cũng được'. Lời buộc đọc sót các khối này.",
+    "bang_chung": "lib/lessons-data/thong-bao-qua-nhieu-khien-nguoi-ta-tat-tieng.json sections[1].intro: 'Chỉ khi cháy nhà mới có người chạy vào báo ngay.'; explanation: 'việc thường, đọc lúc nào cũng được'; realWorldExample: 'phiếu khẩn (khách mất dịch vụ) báo riêng ngay'; summary.commonMistake: 'không hỏi người nhận có cần biết ngay không'"
+  }
+]

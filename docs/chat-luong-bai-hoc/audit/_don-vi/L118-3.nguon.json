@@ -1,0 +1,25 @@
+{
+  "unit": "L118-3",
+  "claims": [
+    {
+      "slug": "hoi-dap-quy-trinh-noi-bo-co-dan-nguon",
+      "where": "sections[5].responses[2].text",
+      "quote": "công ty nào cũng cho nghỉ 12 ngày mỗi năm. ... (Không nguồn, con số tự nghĩ ra.)",
+      "claim": "Công ty nào cũng cho nghỉ 12 ngày mỗi năm; chú thích của bài gọi đây là con số tự nghĩ ra.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/lao-dong/bo-luat-lao-dong-2019-179015-d1.html",
+          "trich": "Người lao động làm việc đủ 12 tháng cho một người sử dụng lao động thì được nghỉ hằng năm"
+        },
+        {
+          "url": "https://luatvietnam.vn/lao-dong/bo-luat-lao-dong-2019-179015-d1.html",
+          "trich": "Cứ đủ 05 năm làm việc cho một người sử dụng lao động thì số ngày nghỉ hằng năm"
+        }
+      ],
+      "de_xuat": "Sửa chú thích '(Không nguồn, con số tự nghĩ ra.)' thành dạng: '(Không dẫn nguồn và khái quát sai: 12 ngày là mức tối thiểu theo Điều 113 BLLĐ 2019 cho người làm đủ 12 tháng trong điều kiện bình thường, không phải mức mọi công ty áp dụng; quy định nội bộ có thể cao hơn, cộng thâm niên, hoặc tính theo tỷ lệ nếu chưa đủ 12 tháng. Trợ lý phải trích từ tài liệu nội bộ.)'. Giữ nguyên vai trò ví dụ sai của câu trả lời.",
+      "ghi_chu": "Con số 12 không phải tự nghĩ ra: Điều 113 khoản 1 BLLĐ 2019 (45/2019/QH14) quy định 12 ngày làm việc/năm cho công việc điều kiện bình thường khi làm đủ 12 tháng; 14 ngày (chưa thành niên, khuyết tật, nặng nhọc độc hại nguy hiểm), 16 ngày (đặc biệt nặng nhọc độc hại nguy hiểm); khoản 2: chưa đủ 12 tháng thì theo tỷ lệ; Điều 114: +1 ngày mỗi đủ 5 năm. Cái sai của câu là 'công ty nào cũng' (khái quát hóa mức sàn luật định thành mức chung) và không dẫn nguồn nội bộ, chứ không phải con số bịa. Câu nằm trong ví dụ cố ý sai nên người học không làm theo, nhưng chú thích hiện tại dạy một điều sai về luật. Nguồn: đã mở luatvietnam.vn (cơ sở dữ liệu pháp luật, không phải cổng nhà nước); thuvienphapluat.vn trả 403, vbpl.vn chỉ trả màn hình tải, PDF chinhphu.vn là bản quét không đọc được. Hết hạn mức WebSearch nên không tra thêm."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "tran-cua-viec-toi-uu",
+  "id": 144,
+  "unit": "L009-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[7].nodes.compute.text",
+      "quote": "tổng thời gian chỉ giảm từ 2 giây xuống khoảng 1,73 giây",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép tính sai. Mã tính toán chiếm 30% của 2 giây = 0,6 giây; nhanh gấp mười còn 0,06 giây, nên tổng còn 2 − 0,54 = 1,46 giây, tức giảm 27% chứ không phải 'chưa tới mười bốn phần trăm'. Con số 1,73 ra từ việc lấy 0,3 × 0,9 = 0,27 rồi trừ thẳng vào 2 giây như thể đó là giây. Bài dạy đúng phép tính này mà chính kịch bản của nó tính sai; hệ quả là nhánh này còn tốt hơn nhánh 'query' (trần 20%) nhưng bị giải thích bằng lý do sai 'chín mươi phần trăm của phần nhỏ vẫn là phần nhỏ' (30% không phải phần nhỏ). Đã tính lại bằng python3.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'tổng thời gian chỉ giảm từ 2 giây xuống khoảng 1,46 giây ... khoảng hai mươi bảy phần trăm', và đổi lý do thua thành: phần chờ dịch vụ ngoài lớn gấp gần hai lần nên một tuần ở đó mang về nhiều hơn.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.oldmap.text",
+      "quote": "nhưng bạn đang làm việc với mục thứ ba theo danh sách cũ",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với chính số liệu kịch bản. Danh sách cũ theo tỷ trọng là: chờ dịch vụ ngoài 50%, tính toán 30%, truy vấn 20%. Làm xong mục một thì mục tiếp theo trong danh sách cũ là tính toán - đúng là mục lớn nhất bây giờ (0,6/1,25 = 48%, như nút 'remeasure' nói). Đi theo danh sách cũ ở đây cho ra cùng lựa chọn với đo lại, nên kết cục 'bad' không suy ra được từ dữ liệu, và câu 'mục thứ ba' không có cơ sở.",
+      "nguon": null,
+      "de_xuat": "Đổi số để thứ tự thật sự đảo sau lần tối ưu đầu (vd. phần ngoài giảm mạnh làm truy vấn vượt tính toán), hoặc viết lại nút này: danh sách cũ tình cờ đúng lần này nhưng con số trần của mỗi mục đã đổi, và chỉ phép đo mới cho biết khi nào dừng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "thì tổng chỉ nhanh hơn được một phần tư",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dùng lẫn hai thước đo mà không nói. Tiêu đề phụ và biểu đồ dùng 'nhanh gấp' (1/0,8 = 1,25 lần, tức nhanh hơn một phần tư), còn câu mở đầu, phần thân và keyTakeaways dùng 'thời gian giảm' (trần 20%). Câu giải thích mở đầu còn viết 'tức là nhanh hơn khoảng mười tám phần trăm' cho trường hợp thời gian còn 82% - theo nghĩa nhanh gấp thì đó là 100/82 ≈ 1,22, nhanh hơn 22%. Người học gặp 'trần 20%' và 'nhanh hơn một phần tư' cho cùng một tình huống mà không được báo hai con số đo hai thứ khác nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài phân biệt 'thời gian giảm 20%' với 'nhanh gấp 1,25 lần', và sửa câu mở đầu thành 'thời gian giảm khoảng mười tám phần trăm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nếu một bước chiếm hai mươi phần trăm tổng thời gian, thì kể cả khi bạn làm nó mất không thời gian",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy định luật Amdahl nhưng không một lần nêu tên, và công thức tổng quát (tỷ trọng × (1 − 1/gấp)) chỉ xuất hiện trong gợi ý bài tập và biểu thức biểu đồ, không có trong thân bài. Thiếu cả giới hạn của mô hình: nó giả định khối lượng việc cố định và các phần độc lập nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau paragraph này: tên 'định luật Amdahl (Amdahl's law)', công thức, và một câu về khi nào nó không áp dụng thẳng (các bước chồng lấn, chạy song song).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì cần xác nhận rằng thay đổi không làm hỏng tính đúng đắn của kết quả",
+      "loai": "quiz",
+      "vi_sao": "Kiểm tra tính đúng đắn sau một lần tối ưu là một việc thật và nên làm, nên người hiểu bài vẫn có thể bảo vệ phương án này. Nó chỉ sai vì 'đo' trong câu hỏi là đo hiệu năng, một phân biệt mà câu hỏi không làm rõ.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm hiệu năng thật, vd. 'Vì phần vừa tối ưu thường chậm lại theo thời gian khi dữ liệu tăng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Phần không đổi đặt ra trần",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; chuỗi conceptTable → callout → exercise → chart → scenario không có heading nào dẫn lập luận, nên ý 'nút thắt di chuyển' xuất hiện mà không có bậc chuyển. Thân bài dạy chỉ gồm một paragraph và một bảng hai dòng.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước callout (vd. 'Cắt xong mục lớn nhất, bản đồ đã khác') và một paragraph giải thích bằng số vì sao tỷ trọng mọi mục đều đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Bản đồ cũ mô tả một hệ thống không còn tồn tại",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu lặp ở callout, quiz[2].explanation và nút oldmap của kịch bản; closing[0] lặp gần nguyên keyTakeaways[1] ('Hỏi phần này chiếm bao nhiêu trước khi hỏi nó nhanh hơn được bao nhiêu').",
+      "nguon": null,
+      "de_xuat": "Viết lại câu ở các vị trí sau sao cho thêm góc nhìn mới thay vì chép lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Phần này đã được viết ra cách đây bao lâu rồi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, bị loại ngay; và cả năm câu quiz đều hỏi khái niệm, không câu nào bắt người học tính một con số dù cả bài là một phép tính (chỉ câu mở đầu có).",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu tính: 'Bước chiếm 40%, nhanh gấp 4 lần - tổng thời gian giảm bao nhiêu?' với nhiễu mang phép tính sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Nó không phức tạp, và nó bị bỏ qua thường xuyên tới mức đáng ngạc nhiên.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chung chung, không thêm thông tin; lead không nói người học sẽ làm được gì sau bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ví dụ bằng số ngay trong lead.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: in giam 90.0% / 100.0% / 50.0%, trượt expectedOutput."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in đúng ba dòng expectedOutput."
+    },
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức hữu hạn trên x 1..20, s 10..90; đúng công thức Amdahl."
+    },
+    {
+      "where": "sections[7] scenario",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại bằng python3: nhánh compute ra 1,46 s (giảm 27%), bài ghi 1,73 s và dưới 14%."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu và bài tập bám đúng một phép tính then chốt, và bài tập trượt-trước-qua-sau đúng vào sai lầm bỏ qua tỷ trọng.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài quá mỏng (một heading) và vài câu lặp nguyên văn giữa callout, quiz và kịch bản."
+}

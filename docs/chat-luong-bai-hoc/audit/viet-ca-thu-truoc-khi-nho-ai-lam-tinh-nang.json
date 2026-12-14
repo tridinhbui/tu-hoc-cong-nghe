@@ -1,0 +1,132 @@
+{
+  "slug": "viet-ca-thu-truoc-khi-nho-ai-lam-tinh-nang",
+  "id": 2744,
+  "unit": "L156-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "mã tự chứng minh nó đúng hay sai",
+      "loai": "ky-thuat",
+      "vi_sao": "Ca thử chỉ chứng minh được mã sai (khi một ca đỏ); qua hết ca không chứng minh mã đúng - chính bài tập cho thấy năm bản lỗi bị bắt chỉ vì ca nhắm đúng chỗ, bản lỗi thứ sáu không ai viết ca vẫn lọt. Bài không nói giới hạn này ở đâu.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'ca đỏ chứng minh mã sai; ca xanh chỉ nói mã đúng ở những ca bạn đã nghĩ tới', và thêm một câu ở closing hoặc callout về giới hạn đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Đây là nơi lỗi lệch một đơn vị hay nằm.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: vì sao lỗi lệch một đơn vị dồn ở mốc (một dấu > hay >=, 'từ' hay 'trên' quyết định cả ranh giới), và vì sao nghĩ ca thử sau khi có mã thì bị mã dẫn dắt. Thân bài không có paragraph nào.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối comparison bằng paragraph giải thích hai cơ chế này, dùng chính mốc 21 giờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ba loại ca thử",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất là nhãn, không phải mệnh đề; flow → heading → list → comparison → callout liền nhau không có đoạn nối; trực giác thợ may nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (ví dụ 'Lỗi nằm ở mốc, nên mỗi mốc cần một ca') và thêm đoạn nối giữa list và comparison bằng thao tác thay 1 đổi 1.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Mức giá thoả thuận giữa bạn và AI cho mỗi lần chỉnh sửa mã",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa (AGENTS.md luật 4) - không ai nhầm tiêu chí nghiệm thu với giá; tương tự quiz[1].options[3] 'làm mã chạy nhanh hơn khoảng gấp đôi'. Hai câu thành ba lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Danh sách bước AI sẽ làm' cho quiz[0] và 'Để AI tự viết luôn mã kiểm thử, khỏi phải chạy' cho quiz[1].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].starter",
+      "quote": "d.gio >= 21",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (năm bản lỗi trong exercise) nhưng không câu quiz nào đọc mã, ví dụ 'ca nào bắt được bản dùng d.gio >= 21'. Bài tập tốt nhưng nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm hoặc đổi một câu quiz thành câu đọc mã có rào ``` hỏi ca nào bắt được một bản lỗi cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "3 giờ sáng là ca sai, nằm xa ngoài khoảng.",
+      "loai": "quiz",
+      "vi_sao": "Thân bài định nghĩa 'ca sai' là đầu vào không hợp lệ (số 11 chữ số, tên toàn khoảng trắng); 3 giờ sáng là đầu vào hợp lệ bị quy tắc từ chối, cùng loại với 22 giờ mà bài xếp vào ca ở mốc. Phân loại tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Gọi 3 giờ sáng là 'ca ngoài khoảng, xa mốc' thay vì 'ca sai'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Viết ca thử trước: một ca thường, một ca ở mốc, một ca sai.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài trước gọi cùng khái niệm là 'trường hợp thử' và 'trường hợp biên', bài này đổi sang 'ca thử' và 'ca ở mốc'; thuật ngữ gốc test case / edge case không xuất hiện ở bản Việt.",
+      "nguon": null,
+      "de_xuat": "Nêu một lần 'ca thử (test case)', 'ca ở mốc (edge case)' và thống nhất với bài trước.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Viết ca thử là cách rẻ nhất để lấy lại quyền kiểm soát.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chung chung, khẳng định 'rẻ nhất' không có căn cứ trong bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hệ quả cụ thể: ca thử viết trước vừa là đề bài cho AI vừa là phiếu nghiệm thu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Một ca 9 giờ: bản chuẩn qua, cả năm bản lỗi 'lọt' - trượt như mong muốn."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Tám ca; khớp expectedOutput (node). Không qua được nếu không nhắm từng bản lỗi."
+    },
+    {
+      "where": "en:sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt như mong muốn."
+    },
+    {
+      "where": "en:sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput bản Anh."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập chấm ca thử bằng năm bản lỗi (kiểu mutation testing) bắt người học nghĩ đúng chỗ mã có thể sai, là thực hành rất sát kỹ năng.",
+  "giong_van": "Rõ, câu ngắn, ví dụ quán cà phê nhất quán, nhưng bài toàn khối liệt kê, không có đoạn văn nào giải thích vì sao."
+}

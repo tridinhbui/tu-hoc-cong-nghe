@@ -1,0 +1,108 @@
+{
+  "slug": "chuyen-va-sap-xep-tep-vao-thu-muc-theo-quy-tac",
+  "id": 2471,
+  "unit": "L129-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "tệp bị ghi đè thường không còn đường về",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với ổ đĩa cục bộ, nhưng OneDrive/SharePoint/Google Drive - nơi luồng tự động hay chạy - thường giữ lịch sử phiên bản khi tệp bị thay thế cùng tên. Bài không nhắc đường phục hồi này; người học có thể không biết đi tìm lại tệp.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ: \"trên ổ đĩa máy thì mất hẳn; trên kho đám mây có lịch sử phiên bản thì có thể lấy lại, nhưng phải có người biết mà tìm\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Hai tệp cùng tên được giữ thành Bang_luong_v1 và Bang_luong_v2.",
+      "loai": "su-pham",
+      "vi_sao": "Hai tệp là của hai chi nhánh khác nhau, nhưng cách sửa được khen là đánh số bản: giữ được tệp mà mất danh tính - không còn biết v2 là chi nhánh nào. \"Số bản\" ở bài trước nghĩa là các lần sửa của cùng một tài liệu. Ở bài sau (gom số), hai tệp v1/v2 cùng nằm trong thư mục còn dễ bị đếm đôi.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đánh số chỉ chặn mất tệp; cách sửa gốc là tên có đối tác/chi nhánh theo quy ước bài 11 (vd. Bang_luong_DaNang).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Quy tắc dùng chữ quá dài nên luồng không đọc được",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật; cùng câu có \"Chỉ người tạo luồng mới thấy các tệp sau khi chuyển\" - câu còn lại hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"Phân biệt chữ hoa thường nên bỏ sót tệp BAO_CAO\" hoặc \"Không khớp tệp có dấu cách như Bao cao\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Luồng gặp tệp tên trùng, mà bạn chưa kịp dặn cách xử lý. Kết quả hợp lý nhất?",
+      "loai": "su-pham",
+      "vi_sao": "Câu hỏi về mặc định, nhưng bài không dạy mặc định của công cụ thật nào; nhiều công cụ ghi đè im lặng theo mặc định (vd. lệnh mv trên macOS/Linux), số khác báo lỗi. \"Hợp lý nhất\" đọc được thành \"điều sẽ xảy ra\" lẫn \"điều nên xảy ra\".",
+      "nguon": null,
+      "de_xuat": "Hỏi rõ \"Bạn nên đặt hành vi mặc định là gì?\" và thêm một câu trong thân bài: kiểm mặc định của công cụ, đừng cho rằng nó an toàn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Quy tắc chuyển tệp phải nói rõ cả điều gì xảy ra khi tên trùng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn closing.lines[0] \"Quy tắc tốt nói rõ cả điều gì xảy ra khi tên trùng.\" và feynman.oneLiner; keyTakeaways[0] chép lại sections[3].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. phần thứ ba là phần duy nhất không lộ ra trong lần thử đầu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba phần của một quy tắc chuyển tệp",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất dạng nhãn; paragraph rồi list nói lại cùng ba phần. Cơ chế \"di chuyển = chép rồi xoá nguồn\", vì sao lỗi trùng tên không lộ ở lần thử đầu được nêu nhưng không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho phần trùng tên và phần lọc quá rộng; một đoạn nối giữa list và flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "quy tắc ghi đè làm tệp của chi nhánh này mất",
+      "loai": "bien-tap",
+      "vi_sao": "\"Chi nhánh này\" không có tiền ngữ - chưa có chi nhánh nào được nêu trước đó.",
+      "nguon": null,
+      "de_xuat": "\"làm mất tệp của một trong hai chi nhánh\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có khối mã; mọi choice.next trỏ tới nút có thật."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "tệp bị ghi đè thường không còn đường về — OneDrive/SharePoint/Google Drive hiện (2026-11) có giữ lịch sử phiên bản khi tệp bị thay thế cùng tên không, và mặc định của các công cụ luồng (Power Automate, Zapier) khi trùng tên là gì?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError bắt đúng ba lỗi thật (lọc quá rộng, đổi giữ-cả-hai thành ghi đè, tự thêm bước xoá) - đây là phần dạy kỹ năng soát tốt nhất của bài.",
+  "giong_van": "Giọng gọn, dễ đọc; cấu trúc mỏng với một heading, và ý \"nói rõ khi tên trùng\" lặp ở bốn trường."
+}

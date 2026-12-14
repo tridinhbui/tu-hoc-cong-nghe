@@ -1,0 +1,127 @@
+{
+  "slug": "thu-mot-cong-cu-trong-ba-muoi-phut-bang-mot-viec-that",
+  "id": 2405,
+  "unit": "L122-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "application.message",
+      "quote": "Đặt đồng hồ 20 phút, nhờ công cụ làm cùng việc đó",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài dạy buổi thử 30 phút (tiêu đề, flow, quiz[1], keyTakeaways), phần ứng dụng lại đặt đồng hồ 20 phút mà không nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 30 phút, hoặc giải thích phần 10 phút còn lại dành cho so sánh và ghi chép.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[0]",
+      "quote": "Bước 1 - Chọn một việc thật bạn đã tự làm xong.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list cuối chép lại bốn bước của flow sections[4] gần nguyên văn, và keyTakeaways lặp lần thứ ba; list đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nói điều flow chưa nói (vd. khi nào cần thử lần hai).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ngược lại, một việc bạn đã biết đáp án cho phép bạn thấy ngay chỗ nó vấp.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nêu giới hạn của một lần thử trên một tài liệu: đầu ra của mô hình thay đổi giữa các lần chạy và giữa các tài liệu, nên một biên bản chỉ cho tín hiệu sơ bộ. Kết luận 'giữ hay bỏ' sau một phiên dễ bị quá tin.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: một lần thử đủ để loại, chưa đủ để tin hẳn; thử lại với tài liệu thứ hai trước khi đề xuất cả phòng (nối sang bài 7-9 của chặng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao ví dụ mẫu không nói gì về việc của bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading cho 10 khối phía sau; chart, aiLab, comparison, callout không có heading nối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước chart, vd. 'Thời gian làm quen được trả lại sau vài lần dùng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Bản tóm tắt 5 dòng:\n1. Doanh số tháng đạt khoảng 92% kế hoạch.",
+      "loai": "bien-tap",
+      "vi_sao": "Phản hồi tự nhận '5 dòng' nhưng chỉ có ba dòng, và phần chấm ghi 'đủ ý, thiếu một việc của anh Nam' - vừa đủ vừa thiếu.",
+      "nguon": null,
+      "de_xuat": "Viết đủ năm dòng và đổi 'đủ ý' thành 'đủ các ý chính'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Việc tài liệu cũ không bảo đảm an toàn dữ liệu, nên vẫn phải dùng công cụ được duyệt.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tiếng Việt lủng củng ('Việc tài liệu cũ không bảo đảm...'), ý định là 'tài liệu cũ không có nghĩa là hết nhạy cảm'.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Tài liệu cũ không vì thế mà hết nhạy cảm, nên vẫn phải dùng công cụ được duyệt.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Từ 2 biên bản (50 phút so với 46 phút)",
+      "loai": "quiz",
+      "vi_sao": "Đáp án ngắn hẳn (38 ký tự so với 68-80), mẹo loại phương án ngắn nhất; quiz[2].options[0] (36 ký tự) cũng lệch dải.",
+      "nguon": null,
+      "de_xuat": "Rút gọn nhiễu dài nhất hoặc thêm phép tính cho đáp án ('= 2×25 so với 30 + 2×8').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: chị Thu ở phòng hành chính",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp nhãn đã có ở trường company; và chị Thu ở bài 5 cùng chặng làm nhân sự.",
+      "nguon": null,
+      "de_xuat": "Bỏ tiền tố lặp; thống nhất vai của chị Thu hoặc đổi tên nhân vật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python: n=1 25 vs 38, n=2 50 vs 46; 30/8=3,75; chênh 17 phút mỗi lần - khớp lời giải."
+    },
+    {
+      "where": "sections[5] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Biểu thức x*old và learn+x*fresh tuyến tính, hữu hạn ở mọi biên tham số; mặc định giao nhau giữa x=1 và x=2, khớp quiz[3]."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-an-so-tay-viec-toi-can-ai-lam-ho-tuan-nay",
+      "noi_dung": "Chị Thu ở bài 5 'làm nhân sự', ở bài này 'phòng hành chính' - nhỏ, chỉ là nhân vật không nhất quán."
+    }
+  ],
+  "diem_manh": "Biểu đồ hoà vốn kéo được tham số và câu quiz tính điểm hoà vốn có nhiễu mang phép tính cho thấy đúng cơ chế 'tính cả thời gian làm quen'.",
+  "giong_van": "Rõ, cụ thể, câu ngắn; các trường lặp lại bốn bước nhiều lần và chỉ có một heading."
+}

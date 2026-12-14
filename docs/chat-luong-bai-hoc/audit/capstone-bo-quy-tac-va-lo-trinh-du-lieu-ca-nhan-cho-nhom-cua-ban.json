@@ -1,0 +1,115 @@
+{
+  "slug": "capstone-bo-quy-tac-va-lo-trinh-du-lieu-ca-nhan-cho-nhom-cua-ban",
+  "id": 2719,
+  "unit": "L153-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 4, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 70,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "1 loại (= 4 − 3)",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 16 ký tự giữa ba nhiễu 51–79 ký tự: vi phạm luật 6 (±20%) và là dấu hiệu 'chọn phương án ngắn nhất'. Bản thân câu chỉ là phép trừ 4 − 3, không kiểm việc hiểu bộ quy tắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng (vd. đọc một trang quy tắc mẫu và chỉ ra dòng nào chưa phải quy tắc); nếu giữ, viết đáp án có cùng dạng chú giải như nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "0 loại (= 4 − 4, cho rằng đã xong vì đã hỏi pháp chế)",
+      "loai": "quiz",
+      "vi_sao": "Phép tính ghi kèm không suy ra từ dữ kiện đề (3 và 2): số 4 thứ hai không đến từ đâu, nên chú giải không mô tả được sai lầm sinh ra con số 0.",
+      "nguon": null,
+      "de_xuat": "Viết chú giải khớp sai lầm thật, vd. '0 loại (= 4 − 3 − 2 + 1 …)' hoặc đổi nhiễu thành một nhầm lẫn có phép tính rõ ràng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Tên công cụ AI nhóm đang thích dùng nhất",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này và 'Số trang của tài liệu hướng dẫn gốc mà nhóm đã đọc', 'Danh sách lỗi của từng thành viên trong quý trước' (quiz[0]) không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); người không học vẫn loại được. Cả quiz chủ yếu hỏi lại cấu trúc của chính trang, không có câu chẩn đoán một dòng quy tắc cụ thể.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật: 'Tên cả nhóm cùng chịu trách nhiệm', 'Ngày tạo dòng', 'Mức độ ưu tiên'; thêm một câu đưa trang quy tắc mẫu và hỏi dòng nào có vấn đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Viết bộ quy tắc một trang có người chịu trách nhiệm và danh sách câu hỏi cho pháp chế",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài nhất duy nhất (85 ký tự so với 48–59); quiz[0] (70 so với 46–49) và practicePrompt (72 so với 44–50) cũng vậy, còn quiz[2], quiz[3] đáp án ngắn nhất: độ dài đáp án đúng nổi bật ở phần lớn các câu.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu bằng chính sai lầm sinh ra nó (không cắt đáp án đúng) để bốn phương án trong dải ±20%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn phần của một trang",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading, và nó là nhãn chứ không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2). Cơ chế (vì sao dòng không có tên người bị bỏ quên, vì sao số không nguồn nguy hiểm hơn ô trống) chỉ được nêu một câu trong paragraph và lời giải, không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Tách thân bài theo mệnh đề, vd. 'Dòng không có tên người là mong muốn, chưa phải quy tắc' → 'Một con số không nguồn nguy hiểm hơn ô trống' → 'Trang sống được nhờ ngày rà lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items",
+      "quote": "Bản đồ dữ liệu: nhóm dùng dữ liệu cá nhân nào (bài 5), vào từ đâu, ai xem, để ở đâu, đi đâu tiếp.",
+      "loai": "su-pham",
+      "vi_sao": "Là bài capstone nhưng không có mẫu một trang đã điền (vài dòng thật cho mỗi phần với tên người, ngày rà lại, ô 'hỏi pháp chế'); người học chỉ thấy danh sách bốn phần và khung trống trong phản hồi aiLab, nên khó biết một dòng quy tắc tốt trông thế nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code language text hoặc conceptTable chứa trang mẫu đã điền của nhóm CSKH 6 người, đặt sau paragraph sections[4] (trước flow, không phải trước khối thực hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6]",
+      "quote": "Bộ quy tắc không thay thế người có thẩm quyền",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có callout 'Sai lầm thường gặp'; sai lầm chỉ xuất hiện một dòng ở summary.commonMistake và rải trong scenario (vốn nằm trong mục gập).",
+      "nguon": null,
+      "de_xuat": "Thêm callout sai lầm trong thân bài: điền số tự chọn như quy tắc, giao 'cả nhóm' thay vì một người, viết trang quá dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Một trang, có tên người, có ngày rà lại, và danh sách câu hỏi gửi pháp chế.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng sections[1].oneLiner ('Một trang ngắn, có tên người, có ngày rà lại, và nói rõ điều gì cần hỏi ai.'), summary.keyIdea, keyTakeaways[0]–[2] và whyItMatters: cùng một câu ở sáu chỗ, closing không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, vd. trang quy tắc là thứ biến mười chín bài thành việc của cả nhóm, không phải của một người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: nhóm chăm sóc khách hàng 6 người",
+      "loai": "bien-tap",
+      "vi_sao": "Trường company đã là 'Tình huống minh hoạ', description lặp lại cùng nhãn ở đầu.",
+      "nguon": null,
+      "de_xuat": "Bỏ tiền tố 'Tình huống minh hoạ:' trong description.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài nhất quán tuyệt đối với tinh thần 'không đoán con số pháp lý': mọi ô thời hạn đều đổi thành 'hỏi pháp chế', và aiLab lẫn scenario cho người học tự thấy hậu quả của con số tự chọn.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ gần đời thường (nội quy bếp chung), nhưng ý chính lặp lại gần nguyên văn ở nhiều trường và thân bài chỉ có một heading dạng nhãn."
+}

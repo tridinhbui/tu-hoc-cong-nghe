@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "xac-thuc-va-mat-khau",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Bài khẳng định tuyệt đối rằng trần độ dài 'không mang lại lợi ích nào' và 'nên được gỡ' (explanation mở đầu, quiz[2].explanation, keyTakeaways[3], application.message, aiLab sections[5].segments[2] không gắn error, comparison sections[3]). Chính NIST SP 800-63B Phụ lục A.2 nói mật khẩu cực dài tốn thời gian băm nên đặt một giới hạn là hợp lý; OWASP khuyên đặt trần hợp lý ít nhất 64 ký tự và cảnh báo DoS mật khẩu dài; Django CVE-2013-1443 đúng là lỗi DoS do không có trần, vá bằng trần 4096 byte. Ý cốt lõi (đừng đặt trần thấp) vẫn đúng; sai ở chỗ phủ định tuyệt đối và lời khuyên hành động gỡ trần. Bài không nêu giới hạn của phép đơn giản hoá ở đâu.",
+    "bang_chung": "https://pages.nist.gov/800-63-3/sp800-63b.html (A.2): \"Extremely long passwords (perhaps megabytes in length) could conceivably require excessive processing time\" ... \"so it is reasonable to have some limit.\" | https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html: \"Implement a reasonable maximum password length, at least 64 characters\" | https://www.djangoproject.com/weblog/2013/sep/15/security/: \"fail authentication for any password exceeding 4096 bytes\""
+  },
+  {
+    "slug": "xac-thuc-va-mat-khau",
+    "where": "quiz[3].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cơ chế bài dạy (flow sections[6].steps[4]: 'Yếu tố thứ hai làm mật khẩu đúng chưa đủ để vào') áp nguyên vẹn cho mật khẩu ngắn bị đoán ra: kẻ tấn công có mật khẩu đúng nhưng thiếu yếu tố thứ hai. Phương án nhiễu vì vậy cũng đúng, và explanation chỉ bác phương án phiên bị đánh cắp, không bác phương án này. Phương án được key vẫn là câu chính xác nhất (đúng kịch bản bài nhấn mạnh), nên người học kỹ vẫn có thể chọn 'tốt nhất' — hạ xuống Medium thay vì High. Ba phương án nhiễu còn lại (DB bị lấy, phiên bị đánh cắp) thì yếu tố thứ hai thực sự không chặn được dữ liệu đã mất/phiên có sẵn.",
+    "bang_chung": "Suy luận từ chính bài: mật khẩu dễ đoán bị đoán = 'mật khẩu đã lộ nhưng kẻ tấn công không có thiết bị' (phương án key). quiz[3].explanation chỉ nhắc 'Phiên bị đánh cắp sau khi đăng nhập là một vấn đề khác'."
+  },
+  {
+    "slug": "xac-thuc-va-mat-khau",
+    "where": "quiz[2].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "explanation của chính câu này mở bằng đúng sự kiện của phương án nhiễu ('Mật khẩu được băm trước khi lưu nên độ dài đầu vào không ảnh hưởng tới dung lượng lưu trữ') như một lý do không cần trần. Hơn nữa, đây chính là lý do NIST nêu nguyên văn trong Phụ lục A.2 cho việc cho phép mật khẩu dài. Người học chọn phương án 2 bị chấm sai rồi được đọc lời giải nêu đúng lý do mình chọn. Đã kiểm toàn bộ sections của bài: không có chữ 'băm' nào, nên khái niệm được dùng làm lời giải chưa hề được dạy (không kiểm bài 124 vì không cần cho kết luận).",
+    "bang_chung": "https://pages.nist.gov/800-63-3/sp800-63b.html (A.2): \"Since the size of a hashed password is independent of its length,\" ... \"there is no reason not to permit the use of lengthy passwords\". grep 'băm' trong sections của xac-thuc-va-mat-khau.json: 0 kết quả; chỉ xuất hiện ở quiz[2]."
+  },
+  {
+    "slug": "phien-dang-nhap-va-ma-thong-bao",
+    "where": "quiz[0].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài lặp lại ba lần rằng mã phiên có quyền ngang mật khẩu (paragraph sections[2], flow steps[3], keyTakeaways[0]); việc đòi kiểm lại cho thao tác nhạy cảm (flow steps[4], list sections[3] mục 1) được trình bày như một biện pháp gia cố mình nên thêm, cùng loại với giới hạn theo địa chỉ mà explanation đã gọi là 'tuỳ chọn chứ không phải mặc định'. Câu hỏi hỏi bản chất quyền của mã phiên, không hỏi quyền sau khi đã gia cố, nên phương án key đứng vững. Còn một căng thẳng nhỏ (phương án key hơi tuyệt đối khi bài tự khuyên step-up), đáng một câu trong explanation, nhưng không đủ làm phương án nhiễu thành đáp án bảo vệ được ngang hàng.",
+    "bang_chung": "sections[2]: 'tạo ra một bí mật thứ hai có quyền ngang bí mật thứ nhất'; flow steps[3]: 'Bí mật thứ hai này có quyền ngang mật khẩu'; quiz[0].explanation: 'Giới hạn theo địa chỉ là một biện pháp tuỳ chọn chứ không phải mặc định'."
+  }
+]

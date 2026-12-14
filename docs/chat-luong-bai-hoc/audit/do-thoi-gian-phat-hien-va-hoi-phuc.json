@@ -1,0 +1,154 @@
+{
+  "slug": "do-thoi-gian-phat-hien-va-hoi-phuc",
+  "id": 171,
+  "unit": "L012-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều là hạn chế thật của phép đếm",
+      "loai": "dap-an",
+      "vi_sao": "Câu mở đầu hỏi không giới hạn \"Vì sao đếm số lượng sự cố là chỉ số kém?\", và lời giải tự nhận ba phương án nhiễu đều là hạn chế thật. Người hiểu bài chọn bất kỳ phương án nào trong bốn cũng bảo vệ được: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi về đúng tiêu chí lời giải dùng, ví dụ \"Hạn chế nào của phép đếm KHÔNG sửa được bằng cách phân loại kỹ hơn?\", hoặc thay ba nhiễu bằng những hiểu lầm thật (ví dụ \"Vì số sự cố ít nghĩa là hệ thống tốt\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì việc phát hiện nhanh không đòi hỏi thay đổi gì trong kiến trúc hệ thống",
+      "loai": "quiz",
+      "vi_sao": "Thân bài và lời giải của chính câu này lập luận đúng bằng đối lập ấy: hồi phục \"thường đòi thay đổi kiến trúc\", còn phát hiện \"thường chỉ cần thêm một phép đo\". Phương án nhiễu là mặt kia của cùng lập luận, nên người hiểu bài bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một hiểu lầm thật, ví dụ \"Vì phát hiện nhanh hơn làm sự cố ít xảy ra hơn\" (nhầm phát hiện với phòng ngừa).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì các bộ nhớ đệm cần thời gian để được nạp lại sau khi hệ thống khởi động lại",
+      "loai": "quiz",
+      "vi_sao": "Bộ nhớ đệm nguội sau khởi động lại là một trường hợp thật của đúng điều câu hỏi muốn dạy (hệ thống đã chạy lại nhưng người dùng chưa ổn). Phương án hẹp hơn đáp án nhưng không sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu sai rõ về mốc đo, ví dụ \"Vì sự cố chỉ kết thúc khi đã tìm ra nguyên nhân gốc\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].left.text",
+      "quote": "Từ lúc hệ thống THẬT SỰ bắt đầu hỏng tới lúc đội biết.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nhấn mạnh phải đo từ lúc hệ thống thật sự hỏng (cũng là câu quiz đầu và sai lầm thường gặp), nhưng không nói cách xác định mốc đó: nó chỉ biết được khi nhìn lại biểu đồ/nhật ký sau sự cố. Người học biết phải đo gì mà không biết đo bằng cách nào.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[5] hoặc comparison: mốc hỏng được dựng lại khi viết báo cáo sau sự cố, từ điểm đầu tiên biểu đồ tỷ lệ lỗi/độ trễ lệch khỏi bình thường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Đo thời gian phát hiện và thời gian hồi phục",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không một lần nêu thuật ngữ gốc MTTD/MTTR (time to detect/recover) hay percentile/p90 - những từ người học sẽ gặp trên mọi công cụ. Bài xu-ly-su-co gọi cùng khái niệm là \"thời gian khôi phục (MTTR)\", bài này gọi \"thời gian hồi phục\". Chữ M (mean) trong MTTR còn là chỗ dạy rất đắt cho luận điểm phân vị của bài mà bị bỏ lỡ.",
+      "nguon": null,
+      "de_xuat": "Ghi \"thời gian phát hiện (MTTD)\", \"thời gian hồi phục (MTTR)\", \"phân vị (percentile, p90)\" ở lần xuất hiện đầu, và một câu: chữ M là mean - chính thứ bài khuyên không dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].starter",
+      "quote": "hoi_phuc = [on - hong for hong, biet, on in su_co]",
+      "loai": "quiz",
+      "vi_sao": "Bài tập mang tiêu đề \"đừng để trung bình che sự cố tệ nhất\" nhưng việc duy nhất phải làm là đổi một biến (hong thành biet); phần phân vị/trung bình đã viết sẵn và người học không phải suy nghĩ về nó. Bài lại không có câu quiz đọc mã nào dù có khối mã.",
+      "nguon": null,
+      "de_xuat": "Giữ sửa mốc trừ, và thêm một yêu cầu phụ thuộc vào hiểu phân vị, ví dụ in phân vị 90 bằng statistics.quantiles thay cho dòng trung bình; thêm một câu quiz \"đoạn mã khởi đầu in ra trung vị hồi phục bao nhiêu?\" (19).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].hints[1]",
+      "quote": "Nhìn dòng 1: trung bình 12 phút nghe ổn",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: dòng 1 của đầu ra là \"Phát hiện: trung vị 4 phút, tệ nhất 45 phút\"; con số trung bình 12,0 nằm ở dòng 3. Gợi ý tả một dòng đầu ra không có thật.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Nhìn dòng 1 và dòng 3: trung bình 12 phút nghe ổn, nhưng tệ nhất là 45 phút\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].data[3].label",
+      "quote": "Phân vị 99",
+      "loai": "su-pham",
+      "vi_sao": "Bài khuyên đo bằng phân vị và biểu đồ có phân vị 99, nhưng một đội có khoảng mười sự cố mỗi quý (kịch bản: 14 rồi 9) thì phân vị 99 chính là sự cố tệ nhất, và phân vị 90 dao động theo một sự cố. Giới hạn của mô hình không được nói ra; quiz[4].explanation chỉ bảo số ít \"ảnh hưởng tới cả hai cách tính\".",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[5]: với ít sự cố, nhìn thẳng danh sách sự cố dài nhất hoặc gộp nhiều quý; p99 trên mười điểm là giá trị lớn nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "đó là chỗ rẻ nhất để sửa trong cả chặng",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"tỷ lệ do người dùng báo cao = theo dõi nhìn sai chỗ, rẻ để sửa\" lặp ở realWorldExample, sections[8], quiz[3].explanation, keyTakeaways[4], application.secondary và closing. Tương tự ý \"đếm khuyến khích gộp\" ở whyItMatters, explanation, callout, summary.keyIdea, keyTakeaways[0]. closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (ví dụ hai con số này nối sang chỉ số DORA ở bài sau như thế nào) và rút bớt câu trùng ở realWorldExample.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Phát hiện qua người dùng",
+      "loai": "su-pham",
+      "vi_sao": "\"Ví dụ thực tế\" không có công ty, sự cố hay con số thật nào - chỉ là một ý của thân bài viết lại. T3 vì thế dựa hoàn toàn vào bài tập và kịch bản minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống cụ thể (một báo cáo sau sự cố công khai có ghi mốc phát hiện/hồi phục) hoặc ít nhất một ví dụ có số đo.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt như mong đợi: hồi phục in trung vị 19, tệ nhất 60."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in đúng expectedOutput (trung vị 15, tệ nhất 19, trung bình phát hiện 12.0)."
+    },
+    {
+      "where": "sections[10] chart",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Số minh hoạ; phân vị 50 phát hiện 4 và tệ nhất 45 khớp dữ liệu bài tập."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "xu-ly-su-co",
+      "noi_dung": "Bài đó gọi là \"thời gian khôi phục (MTTR)\" đo tới lúc người dùng dùng được lại; bài này gọi \"thời gian hồi phục\" và không nêu MTTR - lệch thuật ngữ, không mâu thuẫn nội dung."
+    }
+  ],
+  "diem_manh": "Hai mốc đo (từ lúc thật sự hỏng, tới lúc người dùng ổn) được nêu rõ và bài tập cho thấy bằng số việc đo sai mốc làm phình con số.",
+  "giong_van": "Câu ngắn, tự nhiên, có lập luận, nhưng thân bài rất mỏng (ba đoạn ngắn) và cùng vài câu lặp lại ở năm sáu trường."
+}

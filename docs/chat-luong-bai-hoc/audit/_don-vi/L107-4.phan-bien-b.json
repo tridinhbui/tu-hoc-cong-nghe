@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "capstone-bao-cao-de-xuat-cong-cu-cho-nhom",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần dữ kiện của lời buộc đúng: thân bài không nói số ròng phải đứng đầu. Khuôn một trang (sections[3]) đặt 'Số ròng' ở mục thứ tư, sau 'Bảng điểm', mà bảng điểm cũng là con số. Câu trả lời mẫu tốt của aiLab (sections[5].responses[0]) cũng xếp '1. Bảng điểm ... 3. Số ròng'. Cụm 'đứng đầu báo cáo' chỉ có ở keyTakeaways[2], nên chữ 'đặt lên đầu' trong câu hỏi không khớp với khuôn bài dạy. Tuy vậy mức High bị thổi phồng. Thân bài có dạy số ròng kèm cách đo là con số then chốt: sections[3] ghi 'Số ròng: phút tiết kiệm sau khi trừ thời gian kiểm lại, kèm cách đo', sections[1] và sections[6] cũng có. Cả ba phương án nhiễu đều là những con số bài loại thẳng: số người dùng toàn cầu, lần thử tốt nhất, số tính năng. 'Bảng điểm' không có trong các phương án, nên người học theo đúng khuôn của bài vẫn chỉ chọn được đáp án đúng. Không ai bị chấm sai. Lỗi là cách hỏi mơ hồ: 'đầu' theo nghĩa vị trí hay nghĩa ưu tiên. Sửa được bằng cách đổi câu hỏi thành 'con số nào nên nêu nổi bật/đầu tiên khi trình bày với sếp', hoặc chỉnh keyTakeaways và khuôn cho thống nhất.",
+    "bang_chung": "lib/lessons-data/capstone-bao-cao-de-xuat-cong-cu-cho-nhom.json: sections[3].items[0]='Ba việc thật...', [1]='Bảng tiêu chí...', [2]='Rủi ro dữ liệu...', [3]='Số ròng: phút tiết kiệm sau khi trừ thời gian kiểm lại, kèm cách đo.'; sections[5].responses[0].text bắt đầu '1. Bảng điểm... 3. Số ròng: chưa đo'; keyTakeaways[2]='Con số ròng kèm cách đo đứng đầu báo cáo.'; quiz[4].options không có phương án 'bảng điểm', correct=3 là 'Số phút tiết kiệm ròng sau khi trừ thời gian kiểm lại, kèm cách đo'."
+  }
+]

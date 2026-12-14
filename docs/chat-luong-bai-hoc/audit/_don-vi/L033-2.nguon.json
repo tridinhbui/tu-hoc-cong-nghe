@@ -1,0 +1,139 @@
+{
+  "unit": "L033-2",
+  "ghi_chu_chung": "Hạn mức WebSearch của lượt đã hết ngay từ truy vấn đầu tiên (200 lượt chia chung cho mọi agent). Phần xác minh dưới đây dựa trên WebFetch mở thẳng các trang chính thức (StatCounter, developer.android.com, developer.apple.com, privacysandbox.google.com, support.google.com). Khẳng định nào không mở được nguồn thì để chua-xac-minh.",
+  "claims": [
+    {
+      "slug": "het-da-ra-mat-va-chi-phi-nguoi-dung-moi",
+      "where": "openingOptions[1] (phương án nhiễu); liên quan quiz[4].options[2]",
+      "quote": "Vì kho ưu tiên hiển thị ứng dụng mới trong vài tuần đầu",
+      "claim": "Kho ứng dụng tự động ưu tiên hiển thị ứng dụng mới trong vài tuần đầu",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.apple.com/app-store/discoverability/", "trich": "We highlight new apps and games as well as those with significant updates"}
+      ],
+      "de_xuat": "Giữ làm phương án nhiễu được, vì không phải lý do chính. Nếu muốn chặt hơn, có thể nói rõ trong explanation rằng việc kho giới thiệu ứng dụng mới là do biên tập viên chọn, không tự động và không đảm bảo, nên không giải thích được cú tăng của mọi ứng dụng.",
+      "ghi_chu": "Đúng một phần. Trang của Apple mô tả việc biên tập viên chọn giới thiệu ứng dụng mới (tự quyết, không đảm bảo) và nói xếp hạng tìm kiếm dựa trên độ liên quan văn bản cùng hành vi người dùng; không thấy mô tả cơ chế tự động tăng hiển thị cho ứng dụng mới. Phía Google Play chưa mở được nguồn chính thức (hết lượt tìm kiếm)."
+    },
+    {
+      "slug": "nen-tang-dung-chung-cai-ban-khong-kiem-soat",
+      "where": "sections[4].text (callout); cùng ý ở quiz[0].explanation, keyTakeaways[1], sections[6].steps[0].detail, sections[5].nodes.chay-thu.text",
+      "quote": "Cả hai nền tảng đều phát hành bản thử cho nhà phát triển nhiều tháng trước bản chính thức",
+      "claim": "iOS và Android đều có bản beta cho nhà phát triển nhiều tháng trước bản chính thức",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.android.com/about/versions/17/release-notes", "trich": "Beta 1 ... Release date February 13, 2026"},
+        {"url": "https://developer.android.com/about/versions/17/release-notes", "trich": "Android 17 has officially reached Platform Stability with Beta 3"},
+        {"url": "https://developer.apple.com/news/releases/", "trich": "iOS 27.3 beta 2 v2 (24C5049f), November 19, 2026"}
+      ],
+      "de_xuat": "Không cần sửa. Nếu muốn chính xác hơn có thể nói 'khoảng ba đến bốn tháng'.",
+      "ghi_chu": "Android 17: Beta 1 ngày 13/2/2026, Platform Stability ở Beta 3 (3/2026), Beta 4 tháng 4/2026 là bản beta cuối theo lịch; Android còn có kênh Canary liên tục. iOS 27: trang tin của Apple ghi tvOS/watchOS 27.0 ngày 14/9/2026; ngày phát hành beta đầu của iOS 27 không có trên trang đã mở (theo thông lệ là dịp WWDC tháng 6), nên khoảng cách với iOS chưa đo được trực tiếp. Ngày phát hành chính thức Android 17 cũng chưa mở được nguồn. Mức 'nhiều tháng' khớp với lịch Android đã xác minh."
+    },
+    {
+      "slug": "nen-tang-dung-chung-cai-ban-khong-kiem-soat",
+      "where": "quiz[3].explanation; cùng ý ở sections[2].text, sections[3].concepts[1].def, quiz[3].options[3] (đáp án đúng)",
+      "quote": "một số cách nhận diện người dùng giữa các ứng dụng đã bị chặn",
+      "claim": "Một số cách nhận diện người dùng xuyên ứng dụng đã bị chặn (ATT trên iOS, Advertising ID/Privacy Sandbox trên Android)",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.apple.com/app-store/user-privacy-and-data-use/", "trich": "the device's advertising identifier value will be all zeros"},
+        {"url": "https://support.google.com/googleplay/android-developer/answer/6048248", "trich": "Any attempts to access the identifier will receive a string of zeros"},
+        {"url": "https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies", "trich": "we've decided to retire the following Privacy Sandbox technologies"}
+      ],
+      "de_xuat": "Không cần sửa. Lưu ý chỉ không nên viết thêm rằng Privacy Sandbox là cách thay thế trên Android, vì Topics và Attribution Reporting đã bị Google thông báo ngừng (10/2025).",
+      "ghi_chu": "iOS: ATT vẫn hiệu lực, không có đồng ý thì IDFA toàn số 0. Android: người dùng xoá Advertising ID thì ứng dụng nhận chuỗi số 0 (từ Android 12, toàn bộ thiết bị Google Play từ 1/4/2022); ứng dụng nhắm Android 13+ phải khai quyền AD_ID. Privacy Sandbox: ngày 17/10/2025 Google thông báo ngừng Attribution Reporting, Protected Audience, Topics trên cả Chrome và Android. Trên Android, Advertising ID chưa bị chặn mặc định mà do người dùng kiểm soát, nên 'một số cách ... đã bị chặn' vẫn đúng theo nghĩa rộng."
+    },
+    {
+      "slug": "nen-tang-dung-chung-cai-ban-khong-kiem-soat",
+      "where": "quiz[3].explanation; sections[3].concepts[1].def",
+      "quote": "Phần khai báo dữ liệu là bắt buộc khi nộp và phải khớp với thứ ứng dụng thật sự làm; khai sai là lý do bị gỡ.",
+      "claim": "Khai báo dữ liệu thu thập là bắt buộc, phải khớp thực tế, và khai sai có thể dẫn tới bị gỡ",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/googleplay/android-developer/answer/10787469", "trich": "subject to policy enforcement, like blocked updates or removal from Google Play"}
+      ],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Google Play: mọi ứng dụng đã phát hành (trừ chỉ ở kênh thử nội bộ) phải điền Data safety, kể cả không thu dữ liệu; không tuân thủ có thể bị chặn cập nhật hoặc gỡ. Phía Apple (nhãn quyền riêng tư App Store) chưa mở được trang riêng để trích; theo hiểu biết chung cũng là bắt buộc."
+    },
+    {
+      "slug": "nen-tang-dung-chung-cai-ban-khong-kiem-soat",
+      "where": "sections[5].nodes.xin-quyen.text",
+      "quote": "Chính sách yêu cầu lý do cụ thể cho từng quyền, nên bản nộp xin quyền rộng không có lý do thuyết phục bị từ chối.",
+      "claim": "Nền tảng yêu cầu nêu lý do cụ thể cho quyền xin",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.apple.com/app-store/user-privacy-and-data-use/", "trich": "include a purpose string in the prompt explaining why"}
+      ],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Đã xác minh cho quyền theo dõi trên iOS (NSUserTrackingUsageDescription). Việc Google Play yêu cầu khai báo cho các quyền nhạy cảm chưa mở được trang nguồn riêng."
+    },
+    {
+      "slug": "nen-tang-dung-chung-cai-ban-khong-kiem-soat",
+      "where": "explanation; sections[2].text; keyTakeaways[0]; realWorldExample.description",
+      "quote": "quyền truy cập ngày càng hẹp, ngày càng cần lý do rõ ràng",
+      "claim": "Hai hệ điều hành di động liên tục thu hẹp quyền truy cập qua các phiên bản (ví dụ giới hạn bộ nhớ theo khu vực riêng của ứng dụng)",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.android.com/about/versions/17/release-notes", "trich": "reducing the need for full READ_CONTACTS permissions"},
+        {"url": "https://developer.android.com/about/versions/17/release-notes", "trich": "Android 17 delays programmatic access to OTP messages by three hours"}
+      ],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Android 17 tiếp tục hướng này: bộ chọn danh bạ thay quyền READ_CONTACTS đầy đủ, quyền ACCESS_LOCAL_NETWORK mới, hạn chế âm thanh nền, chặn đọc OTP SMS ba giờ. Ví dụ ở realWorldExample (giới hạn bộ nhớ về khu vực riêng của ứng dụng) khớp với scoped storage của Android 10/11, ghi minh hoạ không nêu tên nên không cần nguồn riêng."
+    },
+    {
+      "slug": "nen-tang-dung-chung-cai-ban-khong-kiem-soat",
+      "where": "sections[3].concepts[3].def",
+      "quote": "Quyết định bao nhiêu người thấy ứng dụng. Không công bố, không khiếu nại được.",
+      "claim": "Thuật toán hiển thị của kho không được công bố",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.apple.com/app-store/discoverability/", "trich": "search ranking uses text relevance and customer behavior"}
+      ],
+      "de_xuat": "Có thể đổi thành 'Chỉ công bố các yếu tố chung, không công bố cách tính' cho chính xác hơn.",
+      "ghi_chu": "Apple công bố các nhóm yếu tố (độ liên quan văn bản, lượt tải, đánh giá) nhưng không công bố công thức. Câu trích ở cột nguon là phần tóm tắt của công cụ đọc trang, không phải nguyên văn Apple. 'Không công bố' đúng với công thức xếp hạng."
+    },
+    {
+      "slug": "native-hay-da-nen-tang",
+      "where": "sections[3].concepts[2].def; cùng ý ở quiz[3].explanation",
+      "quote": "Ở Việt Nam phần lớn người dùng phổ thông dùng Android.",
+      "claim": "Android chiếm phần lớn thị phần hệ điều hành di động ở Việt Nam",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://gs.statcounter.com/os-market-share/mobile/viet-nam", "trich": "Android 61.71%, iOS 38.27% (October 2026)"}
+      ],
+      "de_xuat": "Không cần sửa. Không nên đưa con số cụ thể vào bài vì nó đổi theo tháng; nếu cần thì ghi kèm nguồn và thời điểm.",
+      "ghi_chu": "StatCounter tháng 10/2026: Android 61,71%, iOS 38,27%. 'Phần lớn' đúng, nhưng iOS gần 40% nên không nhỏ; StatCounter đo theo lượt xem trang chứ không theo số thiết bị. Cụm 'người dùng phổ thông' không có số đo riêng."
+    },
+    {
+      "slug": "native-hay-da-nen-tang",
+      "where": "sections[3].concepts[3].def",
+      "quote": "Hai mã nguồn nghĩa là hai lần cập nhật mỗi năm theo hệ điều hành, mãi mãi.",
+      "claim": "Mỗi mã nguồn native phải theo nhịp phát hành hệ điều hành hằng năm",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.android.com/about/versions/17/release-notes", "trich": "start publishing your Android 17-targeted apps to the Google Play Store"}
+      ],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "iOS có bản lớn hằng năm (27.0 tháng 9/2026) và Android có bản lớn hằng năm kèm các bản QPR (Android 17 QPR1 đang beta). Câu đúng về hướng; thực tế Android có thể hơn một lần mỗi năm."
+    },
+    {
+      "slug": "native-hay-da-nen-tang",
+      "where": "openingOptions[0] (đáp án đúng); explanation",
+      "quote": "Một mã nguồn chạy được cả hai hệ điều hành, nên đội nhỏ đi được xa hơn",
+      "claim": "Khung đa nền tảng cho một mã nguồn chạy trên cả iOS và Android, nhưng tính năng hệ thống đặc thù vẫn cần mã riêng",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Đây là kiến thức chung về Flutter/React Native (có cơ chế viết mô-đun native riêng), đúng theo hiểu biết phổ biến, nhưng không mở được tài liệu chính thức để trích do hết lượt tìm kiếm. Không phải khẳng định dễ hết hạn."
+    }
+  ]
+}

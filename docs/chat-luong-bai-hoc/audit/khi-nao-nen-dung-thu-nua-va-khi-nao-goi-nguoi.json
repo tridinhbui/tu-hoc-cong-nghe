@@ -1,0 +1,111 @@
+{
+  "slug": "khi-nao-nen-dung-thu-nua-va-khi-nao-goi-nguoi",
+  "id": 2577,
+  "unit": "L139-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].items[1]",
+      "quote": "Dấu hiệu 2 - Dính tiền: lỗi chạm vào thanh toán, hoá đơn, hoa hồng, lương.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nêu tên năm dấu hiệu, không giải thích vì sao tiền/dữ liệu khách/bảo mật buộc phải dừng (hậu quả khó đảo ngược, nghĩa vụ báo cáo, cần bản ghi gốc để điều tra). Các lý do này chỉ xuất hiện trong quiz[1].explanation và quiz[2].explanation; quiz[2] hỏi việc đúng khi thấy đăng nhập lạ ('không tự xoá gì') trong khi thân bài không dạy việc giữ nguyên bằng chứng.",
+      "nguon": null,
+      "de_xuat": "Thay đoạn paragraph ở sections[4] bằng phần giải thích vì sao từng nhóm dấu hiệu là ranh giới, kèm ý 'không xoá nhật ký, không tự đổi gì khi nghi sự cố bảo mật'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Lỗi xuất hiện vào buổi sáng chứ không phải buổi chiều",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi thuần ghi nhớ ('gồm có điều nào') với ba nhiễu vô nghĩa (buổi sáng, giao diện tiếng Anh, giọng AI) — loại ngay trên hình thức, trái AGENTS.md luật 3–4. Tương tự quiz[1].options[0] 'Hộp chat của AI chạy chậm hơn mọi khi khoảng vài giây' và quiz[3].options[2].",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu tình huống: một lỗi chạm dữ liệu nhân sự nhưng trông nhỏ, nhiễu là các lý do có vẻ hợp lý để tự sửa tiếp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Dừng ngay, không thử thêm gì nữa để cho giống kỷ luật đã đặt",
+      "loai": "quiz",
+      "vi_sao": "Phương án này có thể bảo vệ được: dừng sớm trong giới hạn không vi phạm nguyên tắc nào bài dạy. Lời giải chỉ nói 'bỏ phí thời gian mình đã cho phép', chưa đủ để coi là sai rõ ràng.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu để chứa sai lầm rõ, ví dụ 'Dừng ngay và báo người hỗ trợ là lỗi không sửa được, không ghi lại hướng mới'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Cố ý đặt giới hạn thời gian trước khi bắt đầu, vì giữa chừng bạn luôn thấy mình 'sắp xong rồi'.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn văn xuôi duy nhất của bài chỉ hai câu; cơ chế 'chi phí chìm' (đã mất công nên khó dừng) chỉ được nhắc, không giải thích vì sao giới hạn đặt trước hiệu quả hơn quyết định tại chỗ.",
+      "nguon": null,
+      "de_xuat": "Mở rộng đoạn này thành cơ chế: vì sao phán đoán giữa chừng lệch, và giới hạn đặt trước thay quyết định bằng luật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm dấu hiệu nên dừng",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading, là nhãn; trực giác thợ điện nằm trong feynman (gập trong 'Học sâu hơn'). Chuỗi list → paragraph ngắn → flow → comparison → callout đọc như dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề (ví dụ 'Giới hạn phải đặt trước, vì giữa chừng ai cũng thấy sắp xong').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Giới hạn thời gian + dấu hiệu tiền / dữ liệu khách / bảo mật / không hiểu → dừng, ghi lại, gọi người.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'dừng, ghi lại, gọi người' lặp ở diagram, keyTakeaways[3], summary.formula, closing[0] và explanation câu mở đầu mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm một góc nhìn mới thay vì nhắc lại công thức.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "30 phút hoặc 3 lần thử không tiến triển thì dừng",
+      "loai": "bien-tap",
+      "vi_sao": "Giới hạn '3 lần thử' chỉ xuất hiện ở feynman (khối gập), không có trong danh sách năm dấu hiệu hay quiz; hai cách nói về giới hạn chưa nhất quán.",
+      "nguon": null,
+      "de_xuat": "Hoặc đưa '3 lần thử' vào dấu hiệu 1, hoặc bỏ khỏi feynman.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Thợ điện giỏi biết đâu là lúc tự thay bóng đèn, đâu là lúc gọi thợ chính.",
+      "loai": "bien-tap",
+      "vi_sao": "Ẩn dụ lệch: feynman nói người trong nhà tự thay bóng đèn rồi gọi thợ điện, còn subtitle nói 'thợ điện giỏi' tự thay bóng và gọi 'thợ chính'.",
+      "nguon": null,
+      "de_xuat": "Viết lại cho khớp feynman: 'Ai cũng tự thay được bóng đèn; mùi khét thì gọi thợ điện.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản email gửi trùng có số liệu nhất quán (180 email cho 90 khách, thêm 90 thành ba lần) và cho thấy rõ cái giá của việc thử thêm trên hệ thống thật.",
+  "giong_van": "Giọng gần gũi, câu ngắn, ví dụ công sở cụ thể; thân bài mỏng, nhiều khối liệt kê, chỉ một heading."
+}

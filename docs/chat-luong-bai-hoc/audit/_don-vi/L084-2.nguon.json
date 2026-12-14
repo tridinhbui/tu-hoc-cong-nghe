@@ -1,0 +1,68 @@
+{
+  "unit": "L084-2",
+  "claims": [
+    {
+      "slug": "chinh-do-kho-cua-bai-doc-theo-trinh-do",
+      "where": "explanation",
+      "quote": "Khi nhờ AI làm bản dễ hơn, nó thường cắt bớt ý cho ngắn, và ý bị cắt hay là ý khó nhất, cũng là ý quan trọng nhất.",
+      "claim": "LLM đơn giản hoá văn bản thường bỏ ý, và ý bị bỏ thường là ý khó/quan trọng nhất.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://aclanthology.org/2022.acl-long.506/", "trich": "omitting key information"}
+      ],
+      "de_xuat": "Giữ ý 'bản đơn giản hoá có thể bỏ sót ý chính'; hạ vế 'ý bị cắt hay là ý khó nhất' thành 'ý bị cắt có thể chính là ý khó nhất'.",
+      "ghi_chu": "Devaraj et al. (ACL 2022) xác nhận bỏ sót thông tin chính là một loại lỗi của mô hình đơn giản hoá, nhưng đo trên mô hình thế hệ trước LLM và không nói ý bị bỏ thường là ý khó nhất. Hết lượt tìm kiếm web của lượt này nên chưa tra được nghiên cứu riêng về LLM và tài liệu cho học sinh."
+    },
+    {
+      "slug": "chinh-do-kho-cua-bai-doc-theo-trinh-do",
+      "where": "quiz[2].explanation",
+      "quote": "AI tự chấm bài của chính nó thường trả lời \"đầy đủ\".",
+      "claim": "LLM tự đánh giá đầu ra của chính nó có xu hướng chấm là đạt/đầy đủ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2404.13076", "trich": "LLM Evaluators Recognize and Favor Their Own Generations"}
+      ],
+      "de_xuat": "Viết lại: 'AI tự chấm bài của chính nó có xu hướng đánh giá cao, nên dễ trả lời \"đầy đủ\".'",
+      "ghi_chu": "Panickssery, Bowman, Feng (2024) cho thấy thiên lệch tự ưu ái (self-preference) khi LLM chấm văn bản của chính nó, đúng chiều với khẳng định; nhưng chưa có nguồn đo riêng việc tự kiểm độ đầy đủ ý, nên chữ 'thường' nên hạ thành 'có xu hướng'."
+    },
+    {
+      "slug": "mini-project-goi-tai-lieu-mot-tiet-hoc",
+      "where": "quiz[4].explanation",
+      "quote": "AI không tự nhớ lớp của bạn giữa các lần dùng nếu bạn không đưa lại thông tin.",
+      "claim": "Trợ lý AI không nhớ thông tin giữa các cuộc trò chuyện.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "Memory does not retain every detail from every conversation."},
+        {"url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context", "trich": "memory is on by default (Free, Pro, Max, Ultra)"},
+        {"url": "https://support.google.com/gemini/answer/15637730", "trich": "The memory of your past Gemini chats"}
+      ],
+      "de_xuat": "Viết lại: 'Dù một số AI có bộ nhớ giữa các cuộc trò chuyện, nó không nhớ chắc chắn và đầy đủ mọi chi tiết về lớp bạn, nên mỗi lần vẫn đưa lại tên bài, mục tiêu và đặc điểm lớp.' Đáp án đúng và distractor 'AI sẽ nhớ lớp bạn và không cần mô tả lại' vẫn giữ được.",
+      "ghi_chu": "Ở 2026-11, ChatGPT (saved memories, reference chat history), Claude (memory bật mặc định ở gói cá nhân) và Gemini (past chats, chỉ tài khoản cá nhân) đều có bộ nhớ giữa các cuộc trò chuyện. Câu khẳng định tuyệt đối 'không tự nhớ' không còn đúng; điều còn đúng là bộ nhớ không giữ mọi chi tiết, tuỳ gói và cài đặt, và có thể bị tắt (tài khoản trường học, Claude for Teachers không bật sẵn)."
+    },
+    {
+      "slug": "soan-de-kiem-tra-bam-sat-muc-tieu",
+      "where": "sections[3].text",
+      "quote": "Câu nhớ lại (nêu định nghĩa, điền chỗ trống) dễ soạn nên AI đưa ra rất nhiều.",
+      "claim": "Đề do LLM sinh ra thiên về câu hỏi mức nhớ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nói rõ là quan sát thường gặp: 'Nếu không dặn tỉ lệ, AI thường đưa nhiều câu nhớ lại (nêu định nghĩa, điền chỗ trống) vì loại này dễ soạn.'",
+      "ghi_chu": "Hết lượt tìm kiếm web của lượt này nên chưa tra được nghiên cứu về phân bố mức Bloom trong câu hỏi do LLM sinh ra. Chưa tìm thấy nguồn thì không kết luận sai."
+    },
+    {
+      "slug": "soan-de-kiem-tra-bam-sat-muc-tieu",
+      "where": "sections[6].steps[1].detail",
+      "quote": "Hàng là mục tiêu, cột là mức độ (nhớ, hiểu, vận dụng).",
+      "claim": "Tên các mức độ trong ma trận đề khớp quy định hiện hành của Bộ GD&ĐT.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu bài nhắm tới giáo viên Việt Nam, dùng đúng tên theo văn bản: THCS/THPT là 'Biết, Hiểu, Vận dụng' (theo hướng dẫn ma trận, đặc tả mới); tiểu học theo Thông tư 27/2020 là Mức 1, Mức 2, Mức 3. Hoặc ghi chú rằng 'nhớ, hiểu, vận dụng' là cách gọi tương đương.",
+      "ghi_chu": "Chưa mở được văn bản gốc: moet.gov.vn trả 404 với URL đã thử, thuvienphapluat.vn trả 403, và đã hết lượt tìm kiếm. Theo hiểu biết sẵn có (chưa đối chiếu nguồn): Thông tư 27/2020/TT-BGDĐT chia đề định kỳ tiểu học thành Mức 1 (nhận biết, nhắc lại), Mức 2 (kết nối, sắp xếp), Mức 3 (vận dụng); hướng dẫn ma trận THCS/THPT gần đây (CV 7991/BGDĐT-GDTrH, 12/2024) dùng Biết, Hiểu, Vận dụng. Cấu trúc 'hàng là mục tiêu/nội dung, cột là mức độ' khớp cách trình bày ma trận thông thường; chỉ tên 'nhớ' khác chữ trong văn bản."
+    }
+  ]
+}

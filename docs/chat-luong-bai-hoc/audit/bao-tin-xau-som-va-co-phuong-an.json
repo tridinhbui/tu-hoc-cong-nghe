@@ -1,0 +1,111 @@
+{
+  "slug": "bao-tin-xau-som-va-co-phuong-an",
+  "id": 2058,
+  "unit": "L087-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 4,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[5].question",
+      "quote": "Nếu tin xấu liên quan tới một người cụ thể, tin nhắn nên nói thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm bị hỏi mà thân bài không dạy: không khối nào trong sections, keyTakeaways hay summary nói về cách nêu một cá nhân trong tin xấu (sự kiện và tác động, không đánh giá người). Người học chỉ gặp ý này lần đầu ở lời giải.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout 'Thời điểm và kênh' (sections[7]) bằng một câu: nêu sự kiện và tác động, để việc đánh giá con người cho người quản lý.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[4].label",
+      "quote": "Nêu đề xuất và hạn cần quyết",
+      "loai": "su-pham",
+      "vi_sao": "Thứ tự của bài này (sự thật → chưa biết → tác động → phương án → đề xuất và hạn ở cuối, cả trong diagram) ngược với bài liền trước dạy 'điều cần quyết, hạn và đề xuất lên dòng đầu vì sếp chỉ đọc hai dòng'. Người học đi liền hai bài nhận hai quy tắc trái nhau mà không bài nào nói khi nào dùng cái nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối trong paragraph sections[4]: tin xấu mở bằng sự thật vì người nghe chưa biết có chuyện, nhưng dòng đầu vẫn nên nói 'cần anh quyết trước ngày X'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cái mà bạn cho là 'chưa chắc' thường khiến họ mất nhiều hơn cái bạn nghĩ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu một lần (chờ thì người kia mất thời gian phản ứng). Vì sao phương án phải có giá cụ thể (để so sánh được) và vì sao 2–3 phương án chứ không một hay nhiều chỉ có trong lời giải quiz[2], không ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[4] bằng một đoạn in đậm: phương án có giá thì so được; một phương án thì chỉ còn đồng ý/từ chối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Hãy nghĩ tới lúc bạn báo với người thân rằng chuyến bay bị hoãn.",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính (chuyến bay hoãn) nằm trong feynman — khối bị gập trong 'Học sâu hơn'. Thân bài hiển thị chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Đưa phép so sánh chuyến bay vào lead hoặc paragraph đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Ghi điều đã biết, điều chưa biết và ngày bạn sẽ báo lại.",
+      "loai": "bien-tap",
+      "vi_sao": "List cuối chép lại năm bước của flow sections[5] và diagram; ý 'mỗi ngày chờ làm mất lựa chọn' lặp ở whyItMatters, explanation, paragraph sections[3], comparison, summary.commonMistake và quiz[0].",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph sai lầm thường gặp (nói nhẹ đi, đổ cho 'quy trình chung').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[5].options[2]",
+      "quote": "Nói giảm tên người đó và đổ nguyên nhân cho quy trình chung",
+      "loai": "bien-tap",
+      "vi_sao": "'Nói giảm tên' không phải cách nói tự nhiên trong tiếng Việt; ý là 'giấu tên'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Giấu tên người đó và đổ nguyên nhân cho quy trình chung'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Lý do trễ nêu thật chi tiết để người nhận thấy đây không phải lỗi của bạn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này và lời giải ('đặt mình vào giữa') là ý tốt nhưng thân bài không nói tới cám dỗ tự bào chữa; nhẹ hơn quiz[5] vì vẫn suy ra được từ nguyên tắc 'đưa người nghe thứ để quyết'.",
+      "nguon": null,
+      "de_xuat": "Một câu trong paragraph sections[4] về việc dồn chữ vào bào chữa.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; JSON hợp lệ qua python3 -m json.tool."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bao-cao-tuan-cho-sep-viet-dieu-can-quyet",
+      "noi_dung": "Bài kia dạy đặt điều cần quyết, hạn và đề xuất lên dòng đầu; bài này xếp đề xuất và hạn cần quyết ở bước cuối của tin nhắn (flow và diagram)."
+    }
+  ],
+  "diem_manh": "Flow nêu ví dụ phương án kèm cái giá cụ thể (thêm người tốn tiền, thu hẹp phạm vi bớt hạng mục, dời hạn khách chờ), và quiz[3] dạy tách điều đã biết khỏi điều chưa biết bằng câu mẫu dùng được.",
+  "giong_van": "Tự nhiên, ngắn, không câu sáo; mạch bài là chuỗi khối liệt kê với một heading, ý chờ-mất-lựa-chọn lặp nhiều trường."
+}

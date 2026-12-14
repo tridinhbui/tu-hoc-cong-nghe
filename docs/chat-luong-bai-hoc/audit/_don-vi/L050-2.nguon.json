@@ -1,0 +1,51 @@
+{
+  "unit": "L050-2",
+  "claims": [
+    {
+      "slug": "ho-so-cpu-do-truoc-khi-doan",
+      "where": "sections[9].text (cùng ý ở practicePrompt.explanation)",
+      "quote": "Một hồ sơ phẳng, không hàm nào quá vài phần trăm, thường là dấu hiệu của chuyện này.",
+      "claim": "Hồ sơ CPU phẳng là dấu hiệu chương trình đang chờ (I/O, khoá).",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://perfwiki.github.io/main/tutorial/", "trich": "By default, perf record uses the cycles event as the sampling event."},
+        {"url": "https://perfwiki.github.io/main/tutorial/", "trich": "does not count when the processor is idle"},
+        {"url": "https://github.com/benfred/py-spy", "trich": "exclude threads that are sleeping or otherwise idle"}
+      ],
+      "de_xuat": "Phần trăm trong hồ sơ on-CPU tính trên số mẫu CPU, nên thời gian chờ không làm hồ sơ phẳng ra - nó chỉ làm tổng thời gian CPU trong hồ sơ nhỏ hơn nhiều so với thời gian thật. Sửa thành: 'Dấu hiệu là tổng thời gian CPU mà hồ sơ ghi được thấp hơn hẳn thời gian thật người dùng chờ' (đo off-CPU, hoặc py-spy --idle). Hồ sơ phẳng thường có nghĩa chi phí rải đều nhiều hàm.",
+      "ghi_chu": "Phần trăm của perf/py-spy mặc định/pprof CPU tính trên mẫu on-CPU (perf cycles không đếm lúc CPU rảnh; py-spy mặc định bỏ luồng idle). Vì được chuẩn hoá trên mẫu CPU, thời gian chờ không làm phân bố phẳng hơn; ý 'CPU mù với thời gian chờ' là đúng, nhưng suy luận 'phẳng => đang chờ' không theo. Trang pprof không nói rõ on-CPU nên không trích. Lượt tìm kiếm web đã hết hạn mức, xác minh bằng cách mở trực tiếp tài liệu chính thức."
+    },
+    {
+      "slug": "cap-phat-bo-nho-va-ap-luc-thu-gom-rac",
+      "where": "sections[2].text và explanation",
+      "quote": "vùng nhớ lớn hơn nghĩa là mỗi lượt dừng dài hơn",
+      "claim": "Tăng kích thước heap làm mỗi lượt dừng GC dài hơn.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://go.dev/doc/gc-guide", "trich": "avoids making the length of any global application pauses proportional to the size of the heap"},
+        {"url": "https://docs.oracle.com/en/java/javase/26/gctuning/garbage-first-g1-garbage-collector1.html", "trich": "G1 is the default collector."},
+        {"url": "https://docs.oracle.com/en/java/javase/26/gctuning/garbage-first-g1-garbage-collector1.html", "trich": "uses this information to size the work done in the pauses"},
+        {"url": "https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/fundamentals", "trich": "result of the volume of allocations and the amount of survived memory"}
+      ],
+      "de_xuat": "Sửa thành: 'vùng nhớ lớn hơn nghĩa là dọn thưa hơn nhưng tốn thêm RAM, còn lượng rác thì vẫn vậy' - hoặc nói rõ đây là chuyện của bộ thu gom stop-the-world kiểu cũ (Serial/Parallel full GC). Với G1, ZGC, Go, thời gian dừng phụ thuộc lượng dữ liệu sống/được sao chép và mục tiêu dừng, không tỉ lệ với kích thước heap.",
+      "ghi_chu": "Go nói thẳng không để thời gian dừng tỉ lệ với heap; G1 (mặc định của JVM) định cỡ việc mỗi lượt dừng theo mục tiêu MaxGCPauseMillis=200; .NET nêu độ nặng của GC do lượng cấp phát và bộ nhớ sống sót. ZGC thiết kế dừng không tăng theo heap nhưng không mở được trang chính thức (openjdk 403) nên không trích. Ý chính của bài (tăng heap là dời vấn đề) vẫn đúng; chỉ cơ chế được nêu là sai."
+    },
+    {
+      "slug": "cap-phat-bo-nho-va-ap-luc-thu-gom-rac",
+      "where": "realWorldExample.description",
+      "quote": "Phần lớn bộ thu gom rác hiện đại dọn đối tượng chết trẻ gần như miễn phí.",
+      "claim": "Bộ thu gom thế hệ dọn đối tượng chết trẻ gần như miễn phí; đối tượng sống sót bị sao chép giữa các vùng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://v8.dev/blog/trash-talk", "trich": "proportional to the number of surviving objects, not the number of allocations"},
+        {"url": "https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/fundamentals", "trich": "Most objects are reclaimed for garbage collection in generation 0"},
+        {"url": "https://go.dev/doc/gc-guide", "trich": "Go has a non-moving GC."}
+      ],
+      "de_xuat": "Giữ, nhưng nêu runtime: 'Bộ thu gom theo thế hệ (JVM, .NET, V8) dọn đối tượng chết trẻ gần như miễn phí'. Câu tiếp theo ('bị sao chép qua lại giữa các vùng') không đúng với Go, vốn không di chuyển đối tượng - thêm một vế cho Go hoặc giới hạn phạm vi.",
+      "ghi_chu": "Đúng với V8, .NET, JVM (G1, ZGC thế hệ). Chữ 'phần lớn' đã rào trước, nên không tính là sai; nhưng Go không di chuyển đối tượng, nên vế sao chép sau đó sai với Go. Nên nêu runtime vì người học Go sẽ áp sai mô hình."
+    }
+  ]
+}

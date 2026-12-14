@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-trang-dep-hon-tren-ca-hai-man-hinh",
+    "where": "quiz[4].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần cốt lõi của lời buộc đúng: sections, keyTakeaways, summary và explanation cấp bài không có chỗ nào nói 'đạt hết ngay lần đầu là hiếm' hay 'đạt hết thì xem lại cách thử'. Chữ 'hiếm' chỉ xuất hiện đúng trong phương án này. Nhưng mức High bị thổi phồng. (1) Ý này bám một phần vào thân bài: bước flow 'Mở trên điện thoại thật... Đừng dùng máy tính vì nó che mất nhiều lỗi' và takeaway 'Kiểm bằng điện thoại thật' chính là lý do explanation đưa ra ('chưa thử trên điện thoại thật'). (2) Ba phương án nhiễu đều trái thẳng với thân bài (AI không kiểm thay được, 'hoàn hảo', bỏ danh sách khi sau mỗi lần sửa còn phải chạy lại), nên ai hiểu bài vẫn chọn đúng, và không ai hiểu bài bị chấm sai. (3) Explanation nói 'có thể đúng' không mâu thuẫn với 'hiếm': hiếm khác không thể, và phương án chỉ bảo kiểm lại cách thử chứ không bảo kết quả sai. Lỗi còn lại chỉ là một nhận định chung chung ('hiếm') mà bài không dạy, nên sửa nhẹ: thêm một câu vào thân bài, hoặc viết lại phương án theo hướng 'kiểm lại xem bạn đã thử trên điện thoại thật chưa'.",
+    "bang_chung": "grep trong lib/lessons-data/du-an-nho-trang-dep-hon-tren-ca-hai-man-hinh.json: 'hiếm' xuất hiện 1 lần (chỉ ở quiz[4].options[2]); 'lần đầu' 3 lần (câu hỏi, phương án 2 và explanation của quiz[4]); 'nghi ngờ' và 'thử chưa kỹ' chỉ có trong explanation quiz[4]. Flow bước 1 có: 'Đừng dùng máy tính vì nó che mất nhiều lỗi'. Không có mã nào để chạy; thư mục verify-run/L135-2-a không tồn tại."
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "unit": "L125-3",
+  "claims": [
+    {
+      "slug": "khong-de-mat-khau-the-to-truoc-cong-cu",
+      "where": "practicePrompt.options[0] (đáp án đúng); cùng ý ở sections[5].steps[1].detail",
+      "quote": "Xin quyền chỉ thêm dòng vào đúng bảng đó",
+      "claim": "Có thể xin cho luồng tự động quyền chỉ-thêm-dòng (không xem, không sửa, không xoá) vào đúng một bảng.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://developers.google.com/workspace/sheets/api/scopes", "trich": "spreadsheets: View, edit, create, and delete all spreadsheets"},
+        {"url": "https://airtable.com/developers/web/api/scopes", "trich": "data.records:write: Lets a token create, edit, and delete records"},
+        {"url": "https://learn.microsoft.com/en-us/sharepoint/understanding-permission-levels", "trich": "Add Items ... Dependent permissions: View Items, View Pages, Open"}
+      ],
+      "de_xuat": "Giữ nguyên tắc quyền hẹp nhất nhưng đừng ngụ ý mọi công cụ có quyền chỉ-thêm-dòng. Ghi rõ: Google Sheets và Airtable không có quyền này (hẹp nhất là quyền sửa chỉ trên đúng tệp/base đó, vd. scope drive.file); danh sách SharePoint cho tạo mức quyền tùy chỉnh có Add Items mà không có Edit/Delete Items, nhưng Add Items kéo theo View Items. Có thể đổi đáp án thành 'Xin quyền hẹp nhất đủ để thêm dòng, chỉ trên đúng bảng đó' và bỏ vế 'không cần xem' trong câu hỏi, hoặc nêu phương án đi qua biểu mẫu.",
+      "ghi_chu": "Đã mở trực tiếp ba trang tài liệu chính thức; ngân sách WebSearch của lượt đã hết nên không tìm thêm. Google Sheets API chỉ có 5 scope (spreadsheets, spreadsheets.readonly, drive.file, drive, drive.readonly), không có scope append-only và scope áp cho cả spreadsheet, không giới hạn được một sheet. Airtable: data.records:write gộp tạo/sửa/xoá, không có scope chỉ-tạo. SharePoint list: Add Items tách được khỏi Edit Items/Delete Items trong mức quyền tùy chỉnh, nhưng phụ thuộc View Items (nên 'không cần xem' trong câu hỏi không đạt được). Excel/OneDrive (Microsoft Graph) chưa mở tài liệu để kiểm; theo hiểu biết chung không có quyền chỉ-thêm-dòng trên một bảng Excel. Bài không nêu tên công cụ nên nguyên tắc vẫn đúng ở mức khái niệm (cơ sở dữ liệu như PostgreSQL cấp được GRANT INSERT riêng); lỗi nằm ở chỗ người học dùng bảng tính phổ biến sẽ xin một quyền không tồn tại."
+    }
+  ]
+}

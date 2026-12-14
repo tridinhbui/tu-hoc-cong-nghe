@@ -1,0 +1,111 @@
+{
+  "slug": "mau-phong-chu-va-he-thong",
+  "id": 209,
+  "unit": "L015-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].concepts[3].def",
+      "quote": "Nơi ghi cả ba thang trên. Sửa một chỗ là cả trang đổi theo.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy biến CSS và chế độ tối mà không cho thấy cú pháp: không có --mau-nhan: …; var(--mau-nhan) hay @media (prefers-color-scheme: dark). practicePrompt khoá đáp án 'khai báo lại giá trị các biến màu trong một khối điều kiện theo chế độ hệ thống' nhưng thân bài chưa dạy khối điều kiện ấy là gì. Cơ chế vì sao khai báo lại ở :root làm cả trang đổi (kế thừa/cascade) chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Làm giàu comparison sections[8] hoặc thay 1 đổi 1 bằng khối code css ngắn: :root có hai biến, một quy tắc dùng var(), một @media (prefers-color-scheme: dark) khai báo lại; caption nói vì sao chỉ cần sửa ở :root.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "nó có công thức, có ngưỡng quy định trong chuẩn khả năng truy cập",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: không tên chuẩn (WCAG), không ngưỡng (4.5:1 chữ thường, 3:1 chữ lớn), không nói tỷ lệ tính từ độ sáng tương đối. Người học được bảo 'kiểm tra có đạt ngưỡng không' (application.secondary) mà không biết ngưỡng là bao nhiêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: chuẩn WCAG yêu cầu tối thiểu 4.5:1 cho chữ thường và 3:1 cho chữ lớn; xám #999 trên trắng khoảng 2.8:1 là không đạt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].hints[0]",
+      "quote": "Bội của 8 nghĩa là nhân với 8 chứ không phải cộng vào 8.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập là sửa một ký tự (+ thành *), và gợi ý duy nhất nói thẳng đáp án. Nó không kiểm được kỹ năng của bài (chọn thang, dùng biến, tương phản); explanation của bài tập cũng không có.",
+      "nguon": null,
+      "de_xuat": "Đổi bài tập sang việc cần hiểu: ví dụ sinh thang cỡ chữ theo tỷ lệ 1.25 làm tròn, hoặc tính tỷ lệ tương phản hai màu và so ngưỡng 4.5.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Chữ xám nhạt trên nền trắng trông tinh tế trên màn hình đẹp trong phòng tối, và không đọc nổi trên điện thoại giữa trời nắng.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này xuất hiện gần nguyên văn ba lần (sections[7].text, quiz[1].explanation, scenario nodes.keepgrey); đoạn về phông chữ ở sections[9] lặp ở quiz[3].explanation và nodes.fonts; 'giảm số lựa chọn' lặp ở whyItMatters, lead, callout, explanation, keyTakeaways, summary.",
+      "nguon": null,
+      "de_xuat": "Dùng lời giải quiz để thêm góc mới (con số ngưỡng, ví dụ một cặp màu đạt/không đạt) thay vì chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Các công ty phần mềm lớn đều công bố hệ thống thiết kế của mình",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế chung chung, không nêu hệ thống nào (Material Design, Carbon, Polaris…) hay con số nào trong đó (ví dụ thang khoảng cách 4/8px), nên không kiểm chứng hay học theo được.",
+      "nguon": null,
+      "de_xuat": "Nêu một hệ thống cụ thể và một chi tiết đo được của nó, ví dụ lưới 8dp của Material Design.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Thang cỡ chữ nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Quiz nghiêng về định nghĩa (câu 1, 3) và không có câu đọc mã dù bài có mã; không câu nào hỏi chẩn đoán kiểu 'trang này dùng 14px, 15px, 16px, 17px cho chữ thân - vấn đề gì?'.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu đọc đoạn CSS có biến và dự đoán màu sau khi bật chế độ tối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ba thang cần định trước",
+      "loai": "bien-tap",
+      "vi_sao": "Heading nói ba thang nhưng bảng ngay dưới có bốn dòng (thêm biến CSS, vốn không phải thang); 'hệ thống thiết kế' (design system) trong tiêu đề bài không được định nghĩa ở đâu trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, ví dụ 'Ba thang quyết định một lần, ghi vào biến CSS', và thêm một câu định nghĩa design system.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in 9,10,11,12,14,16px, khác expectedOutput - starter trượt."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in 8,16,24,32,48,64px, khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Luận điểm 'lộn xộn đến từ thiếu nhất quán chứ không từ lựa chọn xấu' được dẫn tốt qua câu mở đầu và scenario hai nhánh có bước kiểm tương phản.",
+  "giong_van": "Giọng tự nhiên, giữ thuật ngữ Anh trong bảng khái niệm, nhưng lặp cùng vài câu nhiều lần giữa thân bài, quiz và scenario."
+}

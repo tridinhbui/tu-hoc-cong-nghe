@@ -1,0 +1,143 @@
+{
+  "slug": "nghi-dinh-13-du-lieu-ca-nhan-la-gi",
+  "id": 1443,
+  "unit": "L061-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "Nghị định 13/2023 áp cho mọi tổ chức xử lý dữ liệu cá nhân của người tại Việt Nam, kể cả công ty nước ngoài.",
+      "loai": "thoi-diem",
+      "vi_sao": "Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026 (đã mở nguồn xác nhận). Ở 2026-11 bài vẫn trình bày Nghị định 13/2023 là khung pháp lý hiện hành và không nhắc tới Luật một lần nào, kể cả tiêu đề. Bài khác trong kho (du-lieu-ca-nhan-va-toi-thieu-hoa) đã viết 'trước đó khung chính là Nghị định 13'. Chưa tự xác minh Nghị định 13 đã bị bãi bỏ hẳn (một kết quả tìm kiếm nói Nghị định 356/2025/NĐ-CP thay thế) nên không gắn Critical.",
+      "nguon": "https://hatinh.gov.vn/vi/bai-viet/luat-bao-ve-du-lieu-ca-nhan-chinh-thuc-co-hieu-luc-thi-hanh-tu-ngay-112026",
+      "de_xuat": "Đổi khung bài sang Luật 91/2025/QH15 (và nghị định hướng dẫn hiện hành), nêu Nghị định 13 là văn bản trước đó; rà lại tiêu đề, whyItMatters, explanation, quiz[0].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Nhóm dữ liệu nhạy cảm khác nhóm cơ bản ở chỗ nào?",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm bị hỏi mà sections không dạy: không khối nào nói về dữ liệu nhạy cảm; chỉ một vế câu trong explanation câu mở đầu ('với yêu cầu chặt hơn hẳn'). Các ý trong đáp án - sự đồng ý chặt hơn, hậu quả khi lộ nặng hơn - không xuất hiện ở đâu trong bài.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[2] hoặc callout sections[4] bằng một đoạn về nhóm nhạy cảm và nghĩa vụ thêm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Việc dữ liệu là của người tại Việt Nam, không phải nơi đặt máy chủ",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giản hoá phạm vi: phạm vi Nghị định 13 (Điều 1) xác định theo chủ thể xử lý và hoạt động xử lý (tổ chức Việt Nam kể cả hoạt động ở nước ngoài; tổ chức nước ngoài tại Việt Nam hoặc trực tiếp tham gia xử lý dữ liệu cá nhân tại Việt Nam), không chỉ theo 'dữ liệu của người tại Việt Nam'. Ý chính 'máy chủ ở nước ngoài không đưa bạn ra khỏi phạm vi' vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Viết 'Hoạt động xử lý dữ liệu cá nhân liên quan tới Việt Nam, không phải nơi đặt máy chủ' và đối chiếu điều khoản phạm vi của Luật 91/2025.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].title",
+      "quote": "Ba vai mà nghị định phân biệt",
+      "loai": "ky-thuat",
+      "vi_sao": "Nghị định 13 còn định nghĩa 'Bên Kiểm soát và xử lý dữ liệu cá nhân' (một tổ chức vừa quyết định mục đích vừa tự xử lý - trường hợp thường gặp nhất của một công ty phần mềm) và 'Bên thứ ba'; nói 'ba vai' bỏ mất vai hay gặp nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Ba vai chính' và thêm một câu về vai kiểm soát kiêm xử lý.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "email giữ ký tự đầu và tên miền, số điện thoại chỉ giữ ba số cuối, IP thay số cuối bằng x",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập trình bày che trường như giải pháp mà không nói giới hạn: dòng sau khi che (a***@example.com, 3 số cuối, dải /24, cùng action) vẫn có thể ghép ra người theo đúng tiêu chí 'ghép lại thì nhận diện được' của bài. Bài tập cũng không có trường explanation nói vì sao starter sai.",
+      "nguon": null,
+      "de_xuat": "Thêm explanation cho exercise: che làm giảm rủi ro nhưng dữ liệu đã che vẫn có thể là dữ liệu cá nhân; cách tốt nhất là không ghi trường đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Bước đầu tiên để tuân thủ về mặt kỹ thuật là gì?",
+      "loai": "su-pham",
+      "vi_sao": "Lập bản đồ dữ liệu chỉ được dạy ở scenario sections[7] (khối thực hành thứ hai, nằm trong mục gập 'Học sâu hơn') và application; phần thân người học thấy không nói tới.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[2] một câu về bản đồ dữ liệu bốn cột.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].title",
+      "quote": "Che dữ liệu cá nhân trước khi ghi nhật ký",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise regex) nhưng không có câu quiz đọc mã/dự đoán đầu ra nào (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm câu hỏi 'Dòng re.sub nào sẽ che nhầm…' hoặc dự đoán đầu ra của một biểu thức che.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Nhật ký thì ghi tự do, lưu lâu, sao chép sang công cụ giám sát của bên thứ ba, và cả đội đều đọc được.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý: nhật ký 'lưu lâu, sao sang bên thứ ba, nhiều người đọc' xuất hiện ở callout, quiz[3].explanation, practicePrompt (câu hỏi, phương án và lời giải) và nút scenario noi_bo; 'ghép lại có ra một người' lặp ở explanation, paragraph và feynman.oneLiner.",
+      "nguon": null,
+      "de_xuat": "Viết lại các chỗ sau để thêm góc nhìn (vd. cách đặt thời gian lưu nhật ký).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Rủi ro đầu thì khác về bản chất",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Dữ liệu cá nhân đi vào nhật ký thì khác về bản chất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'user=a***@example.com sdt=0912345678 ip=203.0.113.7 action=xem_don' - trượt đúng như yêu cầu."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp expectedOutput từng ký tự; chỉ che số điện thoại thì vẫn trượt vì IP chưa che."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nghị định 13/2023 áp cho mọi tổ chức xử lý dữ liệu cá nhân của người tại Việt Nam - Nghị định 13 còn hiệu lực ở 2026-11 không, hay đã bị thay bởi Luật 91/2025/QH15 và Nghị định 356/2025/NĐ-CP",
+    "Việc dữ liệu là của người tại Việt Nam, không phải nơi đặt máy chủ - đối chiếu điều khoản phạm vi áp dụng của Luật 91/2025/QH15",
+    "Ba vai mà nghị định phân biệt - văn bản hiện hành có thêm vai 'Bên Kiểm soát và xử lý dữ liệu cá nhân' và 'Bên thứ ba' không",
+    "Sức khoẻ, sinh trắc học, quan điểm chính trị, tình trạng tài chính và một số nhóm khác nằm trong danh mục nhạy cảm - đối chiếu danh mục dữ liệu nhạy cảm của văn bản hiện hành"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-lieu-ca-nhan-va-toi-thieu-hoa",
+      "noi_dung": "Bài kia viết Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 có hiệu lực từ 01/01/2026 và 'trước đó khung chính là Nghị định 13/2023/NĐ-CP'; bài này dạy Nghị định 13 như khung hiện hành và không nhắc Luật."
+    }
+  ],
+  "diem_manh": "Tiêu chí 'ghép lại có ra một người' được dạy như một câu hỏi làm việc, và bài tập regex che dữ liệu nhật ký chạy đúng, trượt trước qua sau.",
+  "giong_van": "Giọng rõ, thực dụng cho lập trình viên; nhưng khung pháp lý đã lỗi thời so với 2026-11 và phần nhóm nhạy cảm bị hỏi mà không dạy."
+}

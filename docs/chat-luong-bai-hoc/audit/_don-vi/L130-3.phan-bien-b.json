@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "email-tu-choi-lich-su-khong-mat-quan-he",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong lib/lessons-data, options[0] là câu từ chối cụt, options[1] (correct: 1) là đáp án đúng có lựa chọn 50 thùng/10%. Lời giải gọi 'câu thứ hai chỉ từ chối cụt' - sai vị trí; câu thứ ba và thứ tư thì khớp, nên đây là thứ tự tác giả trước khi balanceLessonQuizzes đảo. Quiz bài học không xáo lúc hiển thị (shuffleQuiz chỉ được gọi trong BossBattleModal), nên người học thấy đúng thứ tự này. Lỗi có thật nhưng chấm điểm vẫn đúng và lời giải mở bằng 'Câu đúng nêu rõ...', nên người học vẫn hiểu được ý; Medium hợp hơn High.",
+    "bang_chung": "options[0]='Giảm 30% chúng tôi chưa làm được, mong Quý khách thông cảm'; options[1]='...; mua từ 50 thùng thì giảm 10%'; correct=1. grep shuffleQuiz: chỉ components/BossBattleModal.tsx:88."
+  },
+  {
+    "slug": "email-tu-choi-lich-su-khong-mat-quan-he",
+    "where": "quiz[3].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là 'biên lợi nhuận' không xuất hiện trong sections (grep chỉ ra 1 lần, nằm trong lời giải của quiz). Nhưng thân bài dạy đúng ý gốc: AI không biết giới hạn nội bộ của công ty nên dữ kiện phải do bạn đưa ('Đây là dữ kiện bạn đưa cho AI, không để nó đoán'; callout 'Mọi mức giảm, ngày và điều kiện do bạn đưa vào'). 'AI không biết biên lợi nhuận của công ty' là một trường hợp của ý đó, về thực tế là đúng, và ba phương án nhiễu đều sai rõ (AI tính được phần trăm; 'luôn quá cao' là tuyệt đối hoá; khách không nhận ra). Người học theo bài vẫn chọn được. Cùng lắm là độ khớp giữa câu chữ và thân bài hơi lệch: nên viết lại thành 'AI không biết chính sách giá và giới hạn giảm của công ty'.",
+    "bang_chung": "grep -c 'biên lợi nhuận' trong JSON = 1 (chỉ ở quiz[3].explanation); sections.flow[0].detail: 'Đây là dữ kiện bạn đưa cho AI, không để nó đoán.'"
+  }
+]

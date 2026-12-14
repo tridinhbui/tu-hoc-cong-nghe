@@ -1,0 +1,127 @@
+{
+  "slug": "mini-doc-lai-quy-tac-cung-mot-dong-nghiep-khong-thich-ai",
+  "id": 2684,
+  "unit": "L150-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Câu đầu có ba chỗ mơ hồ",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án là 'Câu đầu', nhưng đáp án đúng nằm ở options[1] ('Hạn chế đưa thông tin nhạy cảm...'); thứ tự quiz bị balanceLessonQuizzes đảo, và ở vị trí đầu hiện là 'Không dán danh sách khách...' - chính câu rõ ràng. Người học đọc lời giải sẽ hiểu ngược.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Câu 'Hạn chế đưa thông tin nhạy cảm...' có ba chỗ mơ hồ\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[4].detail",
+      "quote": "Đưa ba việc của tuần này và nhờ họ xếp vào nhóm. Nếu họ xếp giống bạn, bản đã đủ rõ.",
+      "loai": "su-pham",
+      "vi_sao": "Flow và scenario (s3: nhờ Hùng xếp) thử lại bằng chính người đã đọc bản nháp và góp ví dụ, trong khi quiz[4] (đáp án) và keyTakeaways[4] nói phải thử bằng 'một người chưa đọc bản nháp' - và quiz[4].explanation còn lập luận người đã biết ý luôn thấy rõ. Thân bài làm đúng điều lời giải bảo là phép thử yếu.",
+      "nguon": null,
+      "de_xuat": "Sửa bước 5 và nút s3 thành: nhờ một người chưa đọc bản nháp xếp ba việc; Hùng chỉ xác nhận câu đã rõ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Đưa bản nháp cho một người hay đặt câu hỏi, nói rõ bạn cần tìm chỗ khó hiểu.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước chép lại flow năm bước ở sections[5] và diagram, rồi đứng liền trước closing - hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph về điều flow chưa nói (vd. làm gì với lo ngại pháp lý họ nêu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Loại câu hay bị gạch",
+      "loai": "su-pham",
+      "vi_sao": "Bài 11 khối chỉ có một heading, lại là nhãn chứ không phải mệnh đề; phần buổi đọc, cách sửa, cách thử lại không có heading nào dẫn mạch.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, vd. 'Ba dạng chữ khiến người đọc tự vẽ ranh giới', 'Đừng giải thích, hãy để họ vấp'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì họ sẽ duyệt nhanh hơn và không bao giờ phản đối bản nháp",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu trái ngược ngay với tiền đề câu hỏi (người ngờ vực), cùng với options[2] 'luôn đúng hơn' là phương án loại được ngay mà không cần hiểu bài (luật 3-4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì nếu người ngờ vực đồng ý thì quy tắc chắc chắn an toàn về pháp lý'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Chỗ người ngờ vực không hiểu là chỗ mọi người khác cũng sẽ vấp, nên đó là nơi sửa đầu tiên.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu 'chỗ họ không hiểu là chỗ người khác cũng không hiểu' lặp ở whyItMatters, explanation, summary.keyIdea, closing[0], keyTakeaways[0] và feynman.oneLiner.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing[0] thêm góc nhìn mới (vd. mỗi câu bị gạch là một ví dụ mới cho quy tắc).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "kể cả khi đọc to thành tiếng",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu 89 ký tự cạnh 50-69 (luật 6), phần đuôi chỉ để kéo dài.",
+      "nguon": null,
+      "de_xuat": "Cắt đuôi 'kể cả khi đọc to thành tiếng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "(xem trang 2)",
+      "loai": "bien-tap",
+      "vi_sao": "Đáp án đúng trỏ tới 'trang 2', trong khi bài trước dạy quy tắc gói trong một trang, phần dài ra phụ lục; không nói trang 2 là phụ lục.",
+      "nguon": null,
+      "de_xuat": "Đổi thành '(xem danh sách ở phụ lục)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Bạn tự thử thì cửa nào cũng mở vì bạn biết mã.",
+      "loai": "bien-tap",
+      "vi_sao": "Phép so sánh 'thử mật khẩu cửa với người chưa biết mã' lẫn lộn: người không biết mã thì không mở được cửa nào, cái họ phát hiện ('khoá kẹt, biển mờ') không liên quan tới mã.",
+      "nguon": null,
+      "de_xuat": "Đổi sang 'nhờ người lạ tìm đường trong toà nhà theo biển chỉ dẫn bạn đã cắm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cham-diem-mot-viec-dung-ai-theo-du-lieu-va-hau-qua",
+      "noi_dung": "aiLab sections[4] coi 'Không dán danh sách khách và số điện thoại vào bất kỳ công cụ AI nào.' là câu rõ và đúng (quiz[1].options[3] tương tự với hợp đồng chưa ký), còn bài chấm điểm cho dữ liệu điểm 3 đi qua công cụ đã duyệt và scenario coi dán tên khách kèm số nợ vào công cụ đã duyệt là đường đúng."
+    }
+  ],
+  "diem_manh": "Paragraph về ba dạng chữ mơ hồ (từ giảm nhẹ, từ không ranh giới, điều kiện không người quyết) là cơ chế cụ thể, và aiLab spotError cho luyện đúng kỹ năng đó.",
+  "giong_van": "Văn tự nhiên, tình huống Hùng sinh động; nhưng chỉ một heading, list chép flow và ý chính lặp ở sáu trường."
+}

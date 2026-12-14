@@ -1,0 +1,131 @@
+{
+  "slug": "tu-xay-hay-mua-san",
+  "id": 1049,
+  "unit": "L042-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Lý do đầu thì không tính được bằng tiền",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí ('Lý do đầu'), nhưng sau balanceLessonQuizzes đáp án đúng nằm ở options[3]; options[0] là phương án nhiễu về rủi ro phụ thuộc nhà cung cấp. Người học đọc lời giải sẽ hiểu nhầm đáp án là phương án đầu.",
+      "nguon": null,
+      "de_xuat": "Gọi đáp án bằng nội dung: 'Lý do khác biệt sản phẩm thì không tính được bằng tiền…'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Khi việc phụ thuộc vào một nhà cung cấp bên ngoài bị coi là rủi ro không chấp nhận được",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi 'Khi nào nên tự xây kể cả khi đắt hơn?' không giới hạn ('duy nhất', 'quan trọng nhất'). Rủi ro phụ thuộc 'không chấp nhận được' (pháp lý, chủ quyền dữ liệu) theo định nghĩa là lý do tự xây dù đắt hơn; chính lời giải thừa nhận 'Ba lý do kia đều là lý do hợp lệ để nghiêng về tự xây'. Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm giới hạn vào câu hỏi ('lý do nào bài coi là đủ mạnh nhất'), hoặc đổi nhiễu thành một sai lầm thật, ví dụ 'Khi đội ước lượng công dựng thấp hơn tổng phí mua của năm đầu'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba yếu tố kia đều phải cân nhắc, nhưng chúng chỉ so được sau khi hai vế đã cùng đơn vị và cùng khoảng thời gian.",
+      "loai": "dap-an",
+      "vi_sao": "Câu mở đầu 'So thế nào?' không giới hạn 'trước tiên', mà lời giải tự nhận ba phương án nhiễu đều phải cân nhắc (thời gian tới lúc dùng được, mức phù hợp nhu cầu). Đó là nhiễu cũng đúng; thêm nữa 'So chi phí một năm' không phải thứ bài muốn người học cân nhắc, nên câu 'ba yếu tố kia đều phải cân nhắc' cũng không chính xác.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Bước so sánh nào phải làm trước tiên?' và viết lại lời giải nói vì sao từng nhiễu là sai lầm, không gộp 'đều phải cân nhắc'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì phải bỏ đi thứ đội vừa dựng, tốn cả ý chí của đội",
+      "loai": "quiz",
+      "vi_sao": "Mẹo độ dài: đáp án đúng là phương án ngắn nhất duy nhất ở quiz[0], quiz[2], quiz[3], quiz[4], và cả practicePrompt (31 ký tự so với 65–69) lẫn câu mở đầu (50 so với 71–77). Chọn phương án ngắn nhất đạt 4/5 quiz mà không cần hiểu bài (AGENTS.md luật 2, 6).",
+      "nguon": null,
+      "de_xuat": "Rút ngắn một nhiễu ở mỗi câu xuống dưới độ dài đáp án, hoặc làm dài nhiễu ngắn nhất bằng chính sai lầm của nó; không cắt đáp án đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "tức khoảng ba tháng công mỗi năm, mãi mãi",
+      "loai": "ky-thuat",
+      "vi_sao": "Ví dụ dựng bốn tháng rồi duy trì ba tháng công mỗi năm, tức khoảng 75% công dựng mỗi năm, trong khi thân bài, quiz[1] và keyTakeaways dạy 'khoảng một phần tư tới một phần ba'. Ví dụ minh hoạ mâu thuẫn với con số chính của bài mà không nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi ví dụ thành khoảng một tháng công mỗi năm, hoặc nói rõ đây là trường hợp vượt xa mức thường gặp và vì sao (hệ thống bị nhiều đội khác dùng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Kinh nghiệm thường thấy là khoảng một phần tư tới một phần ba công sức dựng ban đầu, mỗi năm, và nó không giảm theo thời gian.",
+      "loai": "nguon",
+      "vi_sao": "Tỷ lệ duy trì được dạy như sự thật và được hỏi ở quiz[1], nhưng không có nguồn; các ước lượng phổ biến khác nhau nhiều (ví dụ 15–20% mỗi năm). Nhiễu quiz[1].options[3] 'Thay đổi quá nhiều giữa các hệ thống…' vì thế lại là câu người hiểu bài có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ đây là quy tắc ngón tay cái và dải dao động, hoặc dẫn nguồn; chỉnh quiz[1] để hỏi điểm bài thật sự dạy (khoản duy trì lặp lại hằng năm, không giảm).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].right.text",
+      "quote": "Luôn cho ra kết luận tự xây rẻ hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài chỉ cộng chi phí ẩn vào vế tự xây; vế mua sẵn cũng có chi phí ẩn (tích hợp, chuyển đổi dữ liệu, tăng giá, quản lý nhà cung cấp) mà bài không nhắc, và 'luôn' là khẳng định quá mạnh. Một phía được hiệu chỉnh còn phía kia thì không là đúng kiểu so sai vế mà bài phê phán.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[4] hoặc callout: vế mua cũng phải cộng công tích hợp và rủi ro tăng giá; đổi 'Luôn' thành 'Thường'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì các bên liên quan cần biết khi nào quyết định này sẽ được đưa ra bàn lại",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này gần như diễn đạt lại chức năng của điều kiện xem lại mà callout sections[9] dạy ('biến một quyết định thành một quyết định kiểm tra được'); người hiểu bài có thể chọn nó. Ranh giới với đáp án chỉ là sắc thái.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một sai lầm rõ hơn, ví dụ 'Vì điều kiện xem lại thay cho việc ghi lý do chọn phương án'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.quy_doi.text",
+      "quote": "Sau khi quy đổi, tự xây vẫn rẻ hơn khoảng một phần ba trong ba năm",
+      "loai": "bien-tap",
+      "vi_sao": "Mua 400 đô × 36 = 14.400 đô; để hai tháng công rẻ hơn một phần ba thì một tháng công khoảng 4.800 đô, trong khi practicePrompt cùng bài dùng 8.000 đô (khi đó hai tháng công là 16.000, đã đắt hơn mua trước cả khi cộng duy trì). Số minh hoạ không nhất quán trong một bài.",
+      "nguon": null,
+      "de_xuat": "Nêu đơn giá tháng công trong tình huống, hoặc chỉnh để khớp 8.000 đô.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "khoảng cách đã hẹp lại từ hơn hai lần xuống còn một phần ba",
+      "loai": "bien-tap",
+      "vi_sao": "72.000 so với 56.000: mua đắt hơn khoảng 29%, hay tự xây rẻ hơn khoảng 22%; 'một phần ba' là làm tròn lỏng, và hai mốc so sánh dùng hai kiểu tỷ lệ khác nhau (bội số rồi phần chênh).",
+      "nguon": null,
+      "de_xuat": "Viết 'từ hơn hai lần xuống còn khoảng 16.000, chưa tới một phần tư giá mua'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[11] exercise.starter", "ket_qua": "khop", "ghi_chu": "Chạy bằng node: in 'Tự xây: 480 triệu / Mua: 648 triệu / Chọn: tự xây' - trượt đúng như thiết kế."},
+    {"where": "sections[11] exercise.solution", "ket_qua": "khop", "ghi_chu": "In đúng expectedOutput (840 / 648 / mua). Lời giải chỉ cần điền đúng công thức mà task và hint đã nói sẵn, nên bài tập dễ."}
+  ],
+  "cau_can_tra_nguon": [
+    "Kinh nghiệm thường thấy là khoảng một phần tư tới một phần ba công sức dựng ban đầu, mỗi năm, và nó không giảm theo thời gian. — có nguồn nào cho tỷ lệ duy trì hằng năm này không, và dải thường được dẫn là bao nhiêu?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bốn heading là bốn câu hỏi nối thành một khung quyết định, và bài tập, biểu đồ, tình huống cùng dùng một bộ số để cho thấy phần duy trì làm lật kết luận.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng người giải thích cho đồng nghiệp; lead chỉ một câu và thân bài mỏng, mỗi câu hỏi khung chỉ một đoạn hai ba câu."
+}

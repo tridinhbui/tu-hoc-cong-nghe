@@ -1,0 +1,64 @@
+{
+  "unit": "L106-3",
+  "claims": [
+    {
+      "slug": "cuoc-tro-chuyen-dai-va-viec-bi-quen",
+      "where": "quiz[1].explanation",
+      "quote": "Cuộc mới thường không tự biết cuộc cũ.",
+      "claim": "Một cuộc trò chuyện mới thường không biết nội dung cuộc trước.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "Reference chat history lets ChatGPT use relevant information from past conversations"},
+        {"url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context", "trich": "Chat search: on by default; Claude can search your previous non-project chats"},
+        {"url": "https://support.google.com/gemini/answer/15637730", "trich": "Memory of past chats: Gemini can draw on your previous conversations"}
+      ],
+      "de_xuat": "Viết lại có điều kiện, ví dụ: 'Cuộc mới có biết cuộc cũ hay không tuỳ công cụ và cài đặt bộ nhớ; kể cả khi có, nó chỉ lấy lại vài mẩu nó cho là liên quan, không chắc đúng dữ kiện bạn cần.' Lời khuyên mang bản tóm tắt đã kiểm sang cuộc mới vẫn đúng.",
+      "ghi_chu": "Cả ba công cụ lớn (ChatGPT, Claude, Gemini) đều đã có tính năng dùng lại các cuộc trước. Với Claude, tính năng này bật sẵn trên các gói trả phí. Gemini chỉ có với tài khoản Google cá nhân và chưa đến tay mọi người. Đáp án được chấm của câu quiz không bị ảnh hưởng; chỉ câu giải thích viết theo tình trạng cũ."
+    },
+    {
+      "slug": "bo-nho-cua-cong-cu-nho-gi-ve-ban",
+      "where": "sections[3].text",
+      "quote": "Loại thứ hai là ghi nhớ giữa các cuộc: một số công cụ lưu vài điều về bạn để dùng lần sau.",
+      "claim": "Ghi nhớ giữa các cuộc chỉ là vài điều được lưu về người dùng, và chỉ một số công cụ có.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "does not remove mentions of that information from past conversations"},
+        {"url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context", "trich": "Deleting a conversation does not remove memories generated from it"},
+        {"url": "https://support.google.com/gemini/answer/15637730", "trich": "Memory of past chats"}
+      ],
+      "de_xuat": "Tách 'ghi nhớ giữa các cuộc' thành hai phần: (a) danh sách ghi nhớ đã lưu, xem và xoá được; (b) công cụ đọc lại lịch sử các cuộc cũ, không hiện thành danh sách. Nói thêm rằng xoá một dòng ghi nhớ không xoá chi tiết đó trong các cuộc cũ, và xoá cuộc cũ cũng không xoá ghi nhớ đã tạo từ nó. Muốn gỡ hẳn thì phải xoá cả hai chỗ.",
+      "ghi_chu": "ChatGPT tách 'saved memories' khỏi 'reference chat history'. Theo trang trợ giúp của OpenAI, xoá một saved memory không gỡ được những lần thông tin đó đã được nhắc trong các cuộc cũ. Claude có tìm trong các cuộc cũ (chat search) bên cạnh memory, và xoá cuộc trò chuyện không xoá memory sinh ra từ nó. Mô hình 'hai loại' trong bài bỏ sót đường thứ ba này, mà đây lại đúng là đường quan trọng cho lời khuyên 'xoá thứ nhạy cảm'."
+    },
+    {
+      "slug": "bo-nho-cua-cong-cu-nho-gi-ve-ban",
+      "where": "quiz[3].explanation",
+      "quote": "Nhắn nó quên chỉ là một câu nói trong khung chat.",
+      "claim": "Bảo công cụ quên trong khung chat không tác động gì tới phần lưu trữ.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8983136-what-is-memory", "trich": "You can ask ChatGPT to forget a saved memory"},
+        {"url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context", "trich": "tell Claude in a conversation to remember, change, or forget something"}
+      ],
+      "de_xuat": "Sửa thành ý: 'Ở vài công cụ, nhắn nó quên có thể sửa danh sách ghi nhớ, nhưng không gỡ được chi tiết còn nằm trong các cuộc cũ, và bạn chưa có bằng chứng cho tới khi mở danh sách ra kiểm.' Giữ nguyên đáp án được chấm (xoá đúng chỗ rồi kiểm lại danh sách) và phương án nhiễu 'Nhắn nó quên rồi coi như xong', vì phần 'coi như xong' vẫn là sai lầm đáng kiểm tra.",
+      "ghi_chu": "Trang trợ giúp của cả OpenAI và Anthropic đều nói có thể yêu cầu quên ngay trong khung chat, và yêu cầu đó cập nhật bộ nhớ. OpenAI nói thêm rằng nó không xoá các lần nhắc trong cuộc cũ. Câu trong phần explanation của bài (bảo AI quên 'chưa chắc xoá gì trong phần lưu trữ') đã có rào nên tạm chấp nhận được; câu trong quiz[3] thì khẳng định tuyệt đối và sai."
+    },
+    {
+      "slug": "bo-nho-cua-cong-cu-nho-gi-ve-ban",
+      "where": "explanation",
+      "quote": "Một số công cụ có tính năng bộ nhớ, lưu lại vài thông tin về bạn giữa các cuộc trò chuyện.",
+      "claim": "Bộ nhớ giữa các cuộc chỉ có ở một số công cụ.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context", "trich": "Memory is available on Free, Pro, Max; on by default on individual plans"},
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "memory features can vary by plan, region, platform, and workspace settings"},
+        {"url": "https://support.google.com/gemini/answer/15637730", "trich": "not available while signed in to a work, school, or supervised account"}
+      ],
+      "de_xuat": "Viết lại: 'Các trợ lý AI phổ biến (ChatGPT, Claude, Gemini) đều đã có bộ nhớ giữa các cuộc, và ở một số công cụ nó bật sẵn; tuỳ gói, khu vực và loại tài khoản. Hãy mở cài đặt để xem của bạn đang bật hay tắt.'",
+      "ghi_chu": "Cả ba công cụ lớn đều đã có bộ nhớ. Claude bật sẵn trên các gói cá nhân, kể cả gói Free; với Team/Enterprise thì tuỳ tổ chức, còn tổ chức HIPAA hoặc chính phủ thì không bật sẵn. Các trang OpenAI tôi đã mở không ghi mặc định cho tài khoản cá nhân, chỉ ghi Healthcare và Regulated Workspace là 'disabled by default'. Gemini chỉ có với tài khoản Google cá nhân và chưa đến tay mọi người. Vì vậy chữ 'một số' giờ là nói nhẹ đi so với thực tế; câu 'bật mặc định' không áp được cho mọi công cụ, nên đề xuất viết có điều kiện. Hạn mức WebSearch của lượt này đã hết, nên phần tra cứu chỉ dựa vào việc mở trực tiếp các trang trợ giúp chính thức."
+    }
+  ]
+}

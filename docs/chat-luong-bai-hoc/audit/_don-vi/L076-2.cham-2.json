@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "kiem-chung-dau-ra-ai-bia",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 3, "T5": 3, "T6": 3},
+    "total": 70,
+    "critical": false,
+    "ly_do_chinh": "Đúng về nội dung (vụ Mata kiện Avianca chính xác) và rất thực dụng với quy trình năm bước, đoạn prompt và scenario thư pháp chế; nhưng cơ chế vì sao AI bịa chỉ được nêu ('chữ nghe hợp lý', 'cùng một xác suất sinh ra cùng một câu' là đơn giản hoá không chính xác khi có lấy mẫu ngẫu nhiên), ý 'hỏi lại AI không phải kiểm chứng' lặp ở hơn sáu trường, và vài phương án nhiễu quiz yếu (trả lời chậm, chuyển sang tiếng Anh)."
+  }
+]

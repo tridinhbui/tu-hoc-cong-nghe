@@ -1,0 +1,122 @@
+{
+  "slug": "du-an-tro-ly-nghien-cuu-bang-ai",
+  "id": 1813,
+  "unit": "L076-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "không tự đọc dữ liệu nội bộ",
+      "loai": "thoi-diem",
+      "vi_sao": "Nghiên cứu sâu của ChatGPT, Gemini và Claude đã có kết nối (connector) tới Drive/Gmail/SharePoint trong bản doanh nghiệp; khi được bật, nó đọc dữ liệu nội bộ mà không cần tải lên, nên phương án nhiễu quiz[2].options[1] đúng một phần trong bối cảnh đó. Chính thân bài (sections[5].items[2]) cũng nói Copilot doanh nghiệp tìm được tài liệu công ty.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải: nghiên cứu sâu chỉ đọc dữ liệu nội bộ khi được cấu hình kết nối, và đổi phương án nhiễu thành một nhầm lẫn rõ sai (vd. 'tự động đọc mọi tệp trên máy bạn').",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].text",
+      "quote": "AI tổng hợp sai từ trang nó đã đọc",
+      "loai": "su-pham",
+      "vi_sao": "Lỗi trọng tâm của bài (đường dẫn thật, nội dung không khớp) chỉ được nêu, không giải thích vì sao xảy ra: mô hình viết câu trả lời từ đoạn trích tìm được và từ trí nhớ của nó, nên con số có thể đến từ trí nhớ trong khi đường dẫn đến từ tìm kiếm. Thiếu cơ chế này người học không biết vì sao bước Ctrl+F là bắt buộc.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn sau heading 'Công nghệ giải nó thế nào' giải thích cách trả lời có tìm web được ghép lại và chỗ nó lệch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Công nghệ giải nó thế nào",
+      "loai": "su-pham",
+      "vi_sao": "Heading theo khuôn dự án (Vấn đề / Công nghệ giải nó thế nào / Dựng thế nào) là nhãn, không phải mệnh đề; đọc riêng các heading không ra lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. 'Tìm web cho AI trang hiện tại, còn việc kiểm vẫn là của bạn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[3]",
+      "quote": "Bước 4 - Mở từng nguồn. Tìm câu trích nguyên văn (Ctrl+F).",
+      "loai": "su-pham",
+      "vi_sao": "Năm bước là cơ chế chính của bài nhưng nằm trong một list, còn khối hình duy nhất là feynman (nằm trong mục gập 'Học sâu hơn'); trong thân bài nhìn thấy được không có flow nào cho quy trình.",
+      "nguon": null,
+      "de_xuat": "Chuyển năm bước thành flow có detail giải thích vì sao từng bước cần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Đánh dấu \"đã kiểm\" vì đường dẫn mở được, không đọc xem nguồn có nói đúng điều đó không.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'đã kiểm = thấy khẳng định trong nguồn, không phải link mở được' lặp ở callout sections[9], quiz[1], keyTakeaways[2] và summary.commonMistake gần như cùng câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại ít nhất một vị trí để thêm góc nhìn mới (vd. ví dụ một dòng 'Không khớp' cụ thể).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Làm báo cáo dài hơn và trông công phu hơn khi nộp sếp",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu gần như vô nghĩa, không phải sai lầm người học thật sự mắc; quiz[4].options[3] 'Giúp AI nhớ nguồn...' cũng yếu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Đủ để gửi sếp mà không cần cột trạng thái'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "tự chạy nhiều vòng tìm và đọc trong vài phút",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài nói 'trong vài phút', quiz[2].explanation nói 'vài phút tới vài chục phút' - lệch nhẹ.",
+      "nguon": null,
+      "de_xuat": "Thống nhất 'vài phút tới vài chục phút' ở thân bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[3]",
+      "quote": "(Ctrl+F)",
+      "loai": "bien-tap",
+      "vi_sao": "Trên macOS là Cmd+F.",
+      "nguon": null,
+      "de_xuat": "Ghi 'Ctrl+F (Cmd+F trên Mac)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8].code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Prompt văn bản (language text), không có mã chạy được; đọc kỹ: yêu cầu trích nguyên văn, ngày nguồn và 'KHÔNG TÌM THẤY NGUỒN' nhất quán với năm bước."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "ChatGPT, Claude, Gemini: chế độ tìm kiếm web và chế độ nghiên cứu sâu (tên gọi đổi theo từng thời điểm). — ba công cụ còn đủ cả hai chế độ ở 2026-11 không?",
+    "Perplexity: công cụ trả lời bằng tìm kiếm, luôn kèm nguồn đánh số — còn đúng 'luôn' ở 2026-11?",
+    "Microsoft Copilot: có tìm web; bản doanh nghiệp còn tìm được trong tài liệu công ty nếu được cấu hình. — tên sản phẩm và tính năng hiện hành?",
+    "Nó chậm hơn chat thường, không tự đọc dữ liệu nội bộ — nghiên cứu sâu có kết nối dữ liệu nội bộ (connectors) ở 2026-11 chưa, và mặc định có bật không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình năm bước có tiêu chí 'Xong là khi' đo được và prompt mẫu buộc trích nguyên văn để kiểm bằng tìm kiếm trong trang.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp, thuật ngữ giữ nguyên (deep research); heading còn theo khuôn nhãn của bài dự án."
+}

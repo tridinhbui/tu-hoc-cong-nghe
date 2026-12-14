@@ -1,0 +1,144 @@
+{
+  "slug": "chia-viec-lon-thanh-viec-nho",
+  "id": 2063,
+  "unit": "L088-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "40 giờ là kết quả nếu có hai người. 110 giờ chỉ trừ một tuần. 0 giờ nếu có ba người, không đúng với đề bài.",
+      "loai": "dap-an",
+      "vi_sao": "Khoá đúng (80 giờ), nhưng lời giải nói về phương án '0 giờ' không có trong câu, bỏ qua phương án '30 giờ (= 120 ÷ 4)', và giải thích 40 giờ là 'nếu có hai người' trong khi chính phương án ghi '= 4 × 10, tính số giờ đã làm rồi quên trừ đi'. Người chọn sai đọc lời giải không thấy lỗi của mình. Câu cuối 'vì sao chỉ một người nhận thì việc dễ trễ' cũng không suy ra từ phép tính.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải theo đúng bốn phương án hiện có: 40 = quên trừ, 110 = chỉ trừ một tuần, 30 = chia tổng cho số tuần; bỏ câu về 0 giờ và câu kết luận không liên quan.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Chỉ bước đầu có người, số lượng, mốc thời gian, thứ để kiểm.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí ('bước đầu'); thứ tự phương án quiz do balanceLessonQuizzes đặt lúc dựng và có nơi xáo lại khi hiển thị, nên vị trí không đảm bảo trùng (hiện tại tình cờ vẫn ở index 0).",
+      "nguon": null,
+      "de_xuat": "Gọi đáp án bằng nội dung: 'Chỉ câu Hà nhập 150 bộ … có người, số lượng, mốc…'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Thêm người nhận việc thì tổng giờ còn lại giảm nhanh hơn. Điều gì nên nhớ khi thêm người?",
+      "loai": "su-pham",
+      "vi_sao": "Chi phí phối hợp là đáp án của câu này nhưng thân bài chỉ nhắc nó ở caption biểu đồ ('bỏ qua thời gian phối hợp') và một callout nói về việc bẻ sai; không có đoạn nào giải thích vì sao thêm người lại thêm việc trao đổi.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào đoạn sau biểu đồ giải thích cơ chế: mỗi người thêm là thêm cặp cần trao đổi và thêm phần ghép kết quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Mô hình đơn giản, bỏ qua thời gian phối hợp, nên thực tế giờ giảm chậm hơn.",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ duy nhất của bài vẽ mô hình 'thêm người thì giờ giảm tuyến tính' mà chính bài và quiz[3] nói là sai; nó không cho thấy cơ chế chính của bài (mốc trung gian làm lộ trễ sớm ở tuần một thay vì tuần bốn).",
+      "nguon": null,
+      "de_xuat": "Cân nhắc đổi sang biểu đồ tiến độ thực tế so với mốc tuần (một đường kế hoạch, một đường thực tế) để thấy độ lệch lộ ra ở tuần nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung bạn dọn một căn nhà trong một cuối tuần.",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác của bài nằm trong khối feynman, bị đưa vào mục gập 'Học sâu hơn'; phần người học thấy chỉ có một paragraph nêu hai lỗi của việc giao nguyên khối, không giải thích vì sao 'ai cũng tưởng có người khác đang lo'.",
+      "nguon": null,
+      "de_xuat": "Đưa ví dụ dọn nhà thành một paragraph ngắn ngay sau heading đầu và nói rõ cơ chế trách nhiệm bị pha loãng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Bốn phần của một việc nhỏ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading; heading thứ hai là nhãn chứ không phải mệnh đề, và cả nửa sau (flow, aiLab, callout, scenario) không có heading nào nên dàn ý không đọc ra được mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. 'Một việc chỉ giao được khi ai nhìn cũng biết nó đã xong chưa') và thêm heading trước flow về vai trò của AI.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Việc lớn chạy được khi mỗi khúc có chủ, hạn và điều kiện xong.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như chép nguyên summary.keyIdea 'Việc lớn chỉ chạy khi mỗi khúc có chủ, hạn và điều kiện xong.'; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm một góc mới, vd. về việc mốc tuần cho thấy trễ khi còn kịp bù.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Người nhận, hạn và điều kiện xong là ba thứ",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài dạy 'Bốn phần của một việc nhỏ' (thêm 'nộp được một thứ'), còn lời giải quiz nói là ba thứ.",
+      "nguon": null,
+      "de_xuat": "Thống nhất số phần giữa list, quiz[0] và keyTakeaways.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Số người nhận việc không ảnh hưởng gì tới thời gian còn lại",
+      "loai": "quiz",
+      "vi_sao": "Phương án gần với dạng nhiễu vô nghĩa (luật 4 AGENTS.md): mâu thuẫn ngay với tiền đề của câu hỏi nên bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. 'Thêm người giúp ích nhất ở tuần cuối, khi việc đã gần trễ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "Đợt 2 (tuần 2): 150 bộ, xong thứ Sáu tuần 2.",
+      "loai": "bien-tap",
+      "vi_sao": "Phản hồi 'tốt' của aiLab chỉ ghi điều kiện xong cho đợt 1, dù khuôn đã chọn yêu cầu mỗi bước có điều kiện xong; người học thấy mẫu tốt mà thiếu đúng thứ bài dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện xong cho đợt 2–4 trong phản hồi mẫu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 120−4×10=80, 4×10=40, 120−10=110, 120÷4=30; khớp số ghi trong phương án."
+    },
+    {
+      "where": "sections[4].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Đánh giá max(0, total − x·people·perweek) ở mọi đầu mút slider: trong [0, 200], không NaN/Infinity."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ 600 bộ hồ sơ xuyên suốt từ câu mở đầu, aiLab tới scenario, và phép tính 120 giờ có số liệu kiểm được.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng heading là nhãn và closing lặp keyIdea."
+}

@@ -1,0 +1,128 @@
+{
+  "slug": "cong-cu-moi-ra-hay-chi-doi-ten-cong-cu-cu",
+  "id": 2403,
+  "unit": "L122-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Dùng nó cho cả ba việc và tự điền việc thứ ba bằng tay khi cần",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu nói rõ việc thứ ba (tra đơn) được làm bằng tay, tức thực chất trùng với đáp án 'việc tra đơn vẫn làm như cũ'; lời giải bác nó bằng 'Dùng cho cả ba khi công cụ không làm được là tự tạo rủi ro' - bác một điều phương án không nói. Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành sai lầm thật, vd. 'Dùng nó cho cả ba việc, kể cả tra đơn, vì trợ lý viết sẽ tự đoán thông tin đơn hàng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Danh sách việc làm được trùng nhau là dấu hiệu đổi tên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá và mâu thuẫn chính bài: practicePrompt đưa hai công cụ cùng danh sách 'viết email, tóm tắt, dịch' mà vẫn đòi thử thật, paragraph nói hai công cụ cùng ghi 'trợ lý viết' có thể rất khác nhau. Hai công cụ cùng danh sách tính năng (do dùng mô hình nền khác nhau) không phải là đổi tên; tín hiệu thật là kết quả gần như giống nhau trên cùng một việc.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Danh sách việc trùng nhau là lý do để thử thật, chưa phải bằng chứng đổi tên; kết quả giống nhau trên cùng việc mới là bằng chứng.' và đồng bộ quiz[2].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Tên sản phẩm được đặt để bán, không để mô tả.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không giải thích cơ chế vì sao nhiều công cụ AI 'mới' làm gần như cùng việc (nhiều sản phẩm là lớp giao diện và prompt đặt trên cùng vài mô hình nền gọi qua API), nên người học chỉ có quy trình so sánh mà không có trực giác để đoán trước khi nào khác biệt là thật. T2 dừng ở mức nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading giải thích lớp mô hình nền và lớp đóng gói, và hệ quả: khác biệt thật thường nằm ở tích hợp dữ liệu/quy trình chứ không ở 'trợ lý viết'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao tên không nói được gì",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; các khối flow, comparison, aiLab, scenario đứng không có heading nối nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading mệnh đề, vd. 'Đặt tiêu chí trước khi nhìn kết quả' trước flow, 'Giống nhau trên việc của bạn thì không có lý do đổi' trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Tốc độ không thể đo được bằng đồng hồ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa (AGENTS.md luật 4) và ngắn hẳn (37 ký tự so với 66-84), bị loại ngay; câu còn có nhiễu 'giống hệt nhau ở mọi công cụ' cũng là rơm. Câu thành gần như hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì tốc độ nên đo bằng số từ mỗi phút chứ không bằng thời gian tới bản dùng được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "dựa trên trang giới thiệu của họ",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy rằng trang giới thiệu là bao bì, rồi phần ứng dụng lại bảo người học điền 'công cụ mới có làm được không' dựa trên trang giới thiệu - đi ngược thông điệp chính.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: ghi điều trang giới thiệu hứa, rồi đánh dấu dòng nào phải tự thử bằng việc thật mới kết luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s2.text",
+      "quote": "công cụ mới sửa ít hơn một chỗ trên mỗi email, nhưng giá cao hơn",
+      "loai": "su-pham",
+      "vi_sao": "Kết thúc 'good' kết luận khác biệt nhỏ chưa đủ để đổi mà không tính: với hàng chục email mỗi ngày, bớt một chỗ sửa mỗi email có thể đáng hơn chênh giá. Tình huống dạy một kết luận thiếu phép tính mà chính bài nói phải có tiêu chí.",
+      "nguon": null,
+      "de_xuat": "Cho số cụ thể (số email/ngày, chênh giá) để kết luận giữ công cụ cũ là hệ quả của phép tính.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Tên và slogan là bao bì; việc bạn làm mới là thước đo.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn câu đầu của explanation câu mở đầu ('Tên và slogan là bao bì, còn việc bạn làm mới là thước đo') và lặp lại ý của summary.keyIdea, closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại một trong hai vị trí để thêm góc nhìn mới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Đưa cùng một email khách cho cả hai, chấm theo giọng, độ chính xác và số chỗ phải sửa",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dài hẳn (85 ký tự so với 56-60) - mẹo chọn phương án dài nhất; câu mở đầu cũng vậy (80 so với 60-67).",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng chính sai lầm của nó, không cắt đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; đã đo độ dài phương án của mọi câu bằng python."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình so theo việc rõ, có phép so sánh nồi cơm dễ nhớ và tiêu chí đặt trước khi xem kết quả.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng chỉ một heading nên đọc như hướng dẫn thao tác hơn là lập luận, và câu 'bao bì/thước đo' lặp ở nhiều trường."
+}

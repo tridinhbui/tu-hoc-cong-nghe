@@ -1,0 +1,171 @@
+{
+  "slug": "doc-hieu-chi-bao-kinh-te-vi-mo",
+  "id": 1258,
+  "unit": "L056-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 60,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "18 ngày (= lấy khoảng cách từ 62% tới 80% chia cho tốc độ tăng)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi trong phương án nhiễu không ra con số ghi bên cạnh: (80 − 62) / 4 = 4,5 ngày, không phải 18; 18 là khoảng cách điểm phần trăm chưa chia. Bản EN chép nguyên lỗi (\"18 days (= the gap from 62% to 80% divided by the growth rate)\").",
+      "nguon": null,
+      "de_xuat": "Sửa chú thích thành sai lầm sinh ra đúng số 18, ví dụ \"18 ngày (= lấy khoảng cách 62% tới 80% mà quên chia cho tốc độ tăng)\", hoặc đổi số thành 4,5 ngày với chú thích hiện tại; sửa cả bản EN.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lý do kia đều làm việc trôi ấy dễ xảy ra hơn. Lý do đầu là động lực",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều là nguyên nhân thật của việc trôi, trong khi câu hỏi \"Vì sao ... trôi về phía chỉ báo trễ?\" không giới hạn \"chủ yếu/sâu xa nhất\". Thân bài còn dạy chính phương án nhiễu: sections[3] viết \"Chỉ báo trễ dễ đo, dễ báo cáo\" - trùng với \"Vì chỉ báo trễ dễ thu thập và dễ trình bày hơn hẳn\". Người hiểu bài bảo vệ được nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Động lực sâu xa nhất...\" hoặc thay nhiễu options[1] bằng một nguyên nhân sai thật; bỏ câu \"Ba lý do kia đều...\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lý do đầu là động lực",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; đáp án đúng đang ở options[3] (cuối), không phải \"đầu\". Thứ tự quiz bị balanceLessonQuizzes đảo lúc dựng nên tham chiếu vị trí sai.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: \"Lý do 'không ai bị trách vì một con số đúng' là động lực\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Cách đầu chia theo chức năng",
+      "loai": "quiz",
+      "vi_sao": "Tham chiếu vị trí; đáp án đúng nằm ở options[2]. Ngoài ra \"Ba cách kia đều chia theo bối cảnh hoặc theo người đọc\" không đúng với options[3] (cảnh báo tự động / phân tích nguyên nhân) vốn cũng là chia theo chức năng.",
+      "nguon": null,
+      "de_xuat": "Viết \"Cách 'dẫn dắt để hành động, trễ để kiểm chứng' chia theo chức năng\" và giải thích riêng vì sao options[3] chưa đủ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[1].explanation",
+      "quote": "The first is the incentive",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN giữ tham chiếu vị trí và câu \"The other three all make the drift easier\" - cùng hai lỗi như bản Việt; đáp án đúng ở vị trí cuối.",
+      "nguon": null,
+      "de_xuat": "Sửa đồng thời với bản Việt, gọi phương án bằng nội dung.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Dẫn dắt để đặt cảnh báo tự động, trễ để phân tích nguyên nhân sau khi sự cố xảy ra",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: cảnh báo tự động chính là hành động trên chỉ báo dẫn dắt, và phân tích sau sự cố bằng chỉ báo trễ gần với \"kiểm chứng\". Người hiểu bài có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một cách chia sai rõ (ví dụ đảo vai: trễ để hành động, dẫn dắt để kiểm chứng).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Mọi chỉ báo đo trạng thái hiện tại đều là chỉ báo trễ dù nó được cập nhật thường xuyên tới đâu",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức và tự mâu thuẫn: chính bài xếp \"độ sâu hàng đợi, số yêu cầu đang chờ\" và \"số thay đổi đang chờ phát hành\" (đều là trạng thái hiện tại) vào nhóm dẫn dắt. Câu \"luôn là một đạo hàm\" lặp ở explanation, closing, keyTakeaways cũng tuyệt đối hoá.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: trạng thái của một thứ ở thượng nguồn (hàng đợi, việc tồn) là tín hiệu dẫn dắt; trạng thái của chính kết quả thì trễ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Hiện chương trình chia tốc độ cho cả bốn mốc thay vì cho ba khoảng giữa chúng.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài nói thẳng lỗi và hints[0] đưa luôn biểu thức \"len(muc) - 1\"; bài tập thành sửa một ký tự theo chỉ dẫn, không đòi hiểu vì sao cảnh báo theo số ngày khác cảnh báo theo mức.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu chỉ lỗi trong task; để người học tự đối chiếu đầu ra với tốc độ tính tay.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[1]",
+      "quote": "Không ai bị trách vì theo dõi một con số đúng, nên mọi bảng đều trôi về phía chỉ báo trễ.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở sections[3], closing, quiz[1].options[3], keyTakeaways[1]; closing[0] cũng chép explanation câu mở đầu. application.message/secondary chép lại sections[5] (list) và sections[6] (paragraph). Vi phạm luật \"mỗi ý xuất hiện một lần\".",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và application để thêm góc nhìn (ví dụ cách giảm báo động giả của chỉ báo dẫn dắt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Cảnh báo tám mươi phần trăm kêu đúng hai ngày trước khi hết chỗ",
+      "loai": "ky-thuat",
+      "vi_sao": "Đi từ 62% tới đầy trong chín ngày là khoảng 4,2 điểm/ngày; nếu tăng đều, mốc 80% tới sau khoảng 4,3 ngày tức gần 5 ngày trước khi đầy - khớp practicePrompt (5 ngày) chứ không phải hai ngày. Chỉ đúng nếu tốc độ tăng dần, mà câu chuyện không nói.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"khoảng năm ngày\" hoặc nói rõ tốc độ ghi tăng dần.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao đội nào cũng theo dõi loại thứ hai",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có ba heading, và \"Ghép hai loại lại\" là nhãn chứ không phải mệnh đề; slug \"doc-hieu-chi-bao-kinh-te-vi-mo\" (chỉ báo kinh tế vĩ mô) không khớp nội dung về chỉ báo vận hành, người học thấy slug trên URL.",
+      "nguon": null,
+      "de_xuat": "Biến heading cuối thành mệnh đề; slug là khoá dữ liệu nên chỉ ghi tồn đọng, không đổi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Đặc điểm chung của mọi chỉ báo dẫn dắt là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra; hai câu (quiz[0], quiz[4]) gần như chép lại câu kết luận của thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu dự đoán đầu ra của mã tính số ngày còn lại khi chia cho len(muc).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được và trượt như mong đợi: in Tốc độ 4, còn 47 ngày, cảnh báo 42 ngày chưa kêu."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 6 điểm/tuần, 35 ngày, cảnh báo 42 ngày kêu."
+    },
+    {
+      "where": "sections[11] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "(80-m)/x*7 và (100-m)/x*7 với m 40-79, x 1-20: không chia cho 0, không âm."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý cảnh báo trên đạo hàm (số ngày còn lại) được dẫn bằng câu chuyện, bài tập, biểu đồ kéo được và kịch bản cùng một mạch.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng người làm vận hành; nhưng vài câu then chốt lặp nguyên văn ở bốn-năm trường và heading thưa."
+}

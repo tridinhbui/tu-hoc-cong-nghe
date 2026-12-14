@@ -1,0 +1,122 @@
+{
+  "slug": "nhan-ra-anh-do-ai-tao-dau-hieu-co-ban",
+  "id": 2322,
+  "unit": "L114-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Trong ảnh thật có một nguồn sáng thì bóng của mọi vật đều cùng hướng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: với đèn trong nhà (nguồn điểm) bóng toả ra từ nguồn sáng, không song song; với mặt trời, bóng song song trong không gian nhưng trong ảnh hội tụ về một điểm do phối cảnh, nên trên ảnh thật chúng thường không 'cùng hướng'. Người học áp đúng câu này sẽ nghi oan ảnh thật — đúng tình huống kho hàng trong nhà mà bài dùng. Cùng lỗi ở đáp án quiz[4].options[2] và sections[4].steps[2].detail.",
+      "nguon": null,
+      "de_xuat": "Dạy đúng phép kiểm: nối từ điểm trên vật tới điểm tương ứng trên bóng; các đường đó phải cắt nhau ở cùng một chỗ (nguồn sáng hoặc hình chiếu của nó). Nói rõ đèn trong nhà và phối cảnh làm bóng trông khác hướng mà vẫn hợp lý.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Công cụ tạo ảnh không lưu lại ảnh nào là của bạn hỏi.",
+      "loai": "thoi-diem",
+      "vi_sao": "Từ cuối 2025 Google cho tải ảnh lên ứng dụng Gemini để hỏi ảnh có do AI của Google tạo không (dựa vào thuỷ vân ẩn SynthID, không cần lưu ảnh), và nhiều công cụ gắn Content Credentials (C2PA) vào ảnh. Lời giải bác phương án 'hỏi chính công cụ tạo ảnh' bằng một lý do có thể đã sai; bài cũng không dạy kiểm thuỷ vân/siêu dữ liệu nguồn gốc.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: kiểm thuỷ vân chỉ cho biết ảnh có do đúng công cụ đó tạo hay không và không thấy được ảnh từ công cụ khác, nên chưa phải cách tốt nhất; thêm một dòng trong thân bài về thuỷ vân/Content Credentials như một tín hiệu.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bóng đổ trong ảnh hướng về phía mặt trời. Điều đó ý nghĩa gì khi kiểm ảnh?",
+      "loai": "quiz",
+      "vi_sao": "Đáp án được khoá ('Bóng các vật phải nhất quán một hướng với một nguồn sáng') nói nguyên tắc chung, không trả lời câu hỏi 'điều đó ý nghĩa gì'; thân bài không dạy bóng phải ngược phía nguồn sáng, chỉ nói 'cùng hướng'. Khái niệm bị hỏi mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Dạy trong thân bài quan hệ bóng – nguồn sáng, rồi hỏi thẳng: 'Một cây cột có bóng hướng về phía mặt trời trong khi các vật khác thì không. Bạn kết luận gì?'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ảnh gốc thường kèm giờ chụp và thông tin thiết bị",
+      "loai": "ky-thuat",
+      "vi_sao": "Không nói giới hạn: siêu dữ liệu (EXIF) bị nhiều ứng dụng nhắn tin, mạng xã hội xoá khi gửi, và sửa được dễ dàng, nên có hay không có giờ chụp đều không phải bằng chứng. Bài cũng bỏ qua bước đối chiếu phổ biến nhất là tìm kiếm ảnh ngược (reverse image search).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về giới hạn của siêu dữ liệu và một bước tìm kiếm ảnh ngược vào flow 'Hỏi nguồn gốc và đối chiếu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Bạn đối chiếu thấy ảnh đầu đã bị làm mờ chữ khi tải lên ứng dụng.",
+      "loai": "su-pham",
+      "vi_sao": "Tình huống không giải thích dấu hiệu thứ hai đã nêu ở s1 (cây cột có bóng ngược hướng), và nén ảnh khi tải lên làm chữ mờ chứ không làm chữ 'méo'. Nhánh bad_accuse lại nói ảnh 'được chỉnh lại bằng một ứng dụng sửa ảnh' — hai nhánh kể hai sự thật khác nhau về cùng một ảnh.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một sự thật cho cả hai nhánh và giải thích cả hai dấu hiệu (vd. ảnh đầu bị ứng dụng làm đẹp xử lý, làm biến dạng chữ và bóng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "\"type\": \"flow\"",
+      "loai": "bien-tap",
+      "vi_sao": "flow → list → comparison liền nhau không có paragraph nối; cả bài một heading duy nhất. Không có đoạn nào giải thích vì sao ảnh AI hay sai ở chữ, tay, bóng (mô hình tạo điểm ảnh theo thống kê, không mô phỏng chữ, giải phẫu hay quang học) — cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và một paragraph cơ chế trước flow: vì sao các lỗi ấy xuất hiện và vì sao chúng đang mất dần, nên nguồn gốc mới là phép kiểm bền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Công cụ tạo ảnh vẽ chữ như vẽ hình nên hay méo nét",
+      "loai": "thoi-diem",
+      "vi_sao": "Các mô hình tạo ảnh từ 2025 đã vẽ chữ khá đúng; lời giải trình bày 'hay méo nét' như đặc điểm hiện hành, hơi lệch với chính sections[3] ('không còn luôn lộ ra').",
+      "nguon": null,
+      "de_xuat": "Thêm 'nhất là ở công cụ cũ hoặc chữ nhỏ ở nền' và nhấn rằng chữ đúng không chứng minh ảnh thật.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Soi chi tiết, hỏi nguồn gốc, đối chiếu rồi mới kết luận.",
+      "loai": "bien-tap",
+      "vi_sao": "closing lặp gần nguyên feynman.oneLiner ('Kiểm ảnh là soi chi tiết, hỏi nguồn, rồi đối chiếu.'), diagram và summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới, vd. vì sao câu hỏi về nguồn gốc vẫn đúng khi mọi dấu hiệu trong ảnh đã biến mất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi. Đã kiểm JSON hợp lệ (python3 -m json.tool) và duyệt đồ thị scenario: mọi nút tới được, không có nút cụt thiếu ending."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Công cụ tạo ảnh không lưu lại ảnh nào là của bạn hỏi — ứng dụng Gemini có cho kiểm ảnh có do AI của Google tạo (SynthID) từ cuối 2025 không; công cụ nào khác có tính năng tương tự ở 2026-11?",
+    "Công cụ tạo ảnh vẽ chữ như vẽ hình nên hay méo nét — còn đúng với các mô hình tạo ảnh phổ biến ở 2026-11?",
+    "Ngón tay bất thường là dấu hiệu hay gặp ở ảnh AI — tỷ lệ còn đáng kể ở mô hình hiện hành không?",
+    "Tháng 5 năm 2023, một bức ảnh do AI tạo ra, vẽ khói đen bốc lên gần toà nhà Lầu Năm Góc — xác nhận ngày (22/5/2023) và cơ quan đã bác tin (Sở cứu hoả Arlington, lực lượng bảo vệ Lầu Năm Góc)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đặt trọng tâm đúng chỗ — một dấu hiệu chưa đủ kết luận, công cụ phát hiện chỉ là tín hiệu, và hỏi nguồn gốc bằng câu hỏi thay vì buộc tội — với ví dụ thật có kiểm chứng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên; mạch một heading với chuỗi khối liệt kê, và vài khẳng định kỹ thuật được nói gọn hơn mức đúng."
+}

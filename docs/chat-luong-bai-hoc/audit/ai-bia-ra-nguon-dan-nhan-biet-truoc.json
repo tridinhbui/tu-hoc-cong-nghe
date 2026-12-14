@@ -1,0 +1,123 @@
+{
+  "slug": "ai-bia-ra-nguon-dan-nhan-biet-truoc",
+  "id": 2303,
+  "unit": "L112-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "chứ không phải vì nó tra cứu được",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định chung cho mọi AI, trong khi bài 2 của chặng (tim-kiem-co-ai-tra-loi-va-dan-nguon) dạy rằng công cụ tìm kiếm có AI có khâu tìm cho trang thật. Bài không phân biệt chatbot không tìm kiếm với công cụ có tìm kiếm, và cũng không nói rằng nguồn bịa vẫn xảy ra khi có tìm kiếm (gán sai câu cho trang thật). Quiz[0] và quiz[2].explanation lặp lại cùng khái quát hoá này.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: chatbot trả lời từ trí nhớ thì ghép chữ theo khuôn; công cụ có tìm kiếm thì tìm trang thật nhưng vẫn có thể gán sai. Cả hai trường hợp đều cần mở nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Dấu hiệu thứ nhất: không có đường dẫn hay mã nhận dạng để bấm vào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi có đường dẫn/mã nhận dạng là dấu hiệu tốt nhưng không hề cảnh báo rằng AI cũng bịa được đường dẫn và mã DOI (dẫn tới trang lỗi hoặc tới bài khác). Phản hồi aiLab 'Có điều kiện kiểm được ngay' củng cố ấn tượng có link là đủ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đường dẫn cũng có thể bịa hoặc trỏ tới bài khác; chỉ tính khi mở ra thấy đúng tên, đúng tác giả, đúng câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "vì nó có xu hướng đồng ý với câu hỏi của bạn",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế quan trọng nhất của bài (vì sao hỏi lại chính AI không phải cách kiểm) chỉ được nêu ở lời giải câu mở đầu, không được giải thích trong thân bài; thân bài chỉ có một đoạn liệt kê ba dấu hiệu. Mức T2 dừng ở 'nêu'.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài giải thích vì sao mô hình sinh ra nguồn đúng khuôn và vì sao câu hỏi 'có thật không' thường nhận câu xác nhận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì tên nghiên cứu luôn quá dài nên AI phải rút ngắn lại",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu ('tên luôn quá dài', 'nghiên cứu thật luôn bị xoá khỏi dữ liệu của AI') không phải sai lầm người học thật sự mắc (AGENTS.md luật 3-4). Thêm nữa, đáp án đúng là phương án duy nhất không mở đầu bằng 'Vì', thành dấu hiệu ngữ pháp để đoán.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Vì nó tra được thư viện nhưng nhớ nhầm số trang' hay 'Vì dữ liệu huấn luyện có nhiều nguồn sai'; viết cả bốn phương án cùng dạng câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Tên nghiên cứu viết bằng tiếng nước ngoài nên chắc chắn đó là nguồn giả mạo",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu dựa vào từ tuyệt đối ('chắc chắn', 'chắc hẳn') nên bị loại ngay; nhiễu thứ ba nói về lỗi thời chứ không trả lời câu hỏi nguồn có thật hay không.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu là dấu hiệu sai mà người ta hay tin: 'Có số trang cụ thể', 'Có tên tạp chí nổi tiếng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Soi ba dấu hiệu: không link, khớp quá mức, tìm không ra.",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn bước trong list lặp lại gần nguyên flow sections[4], diagram và keyTakeaways; cùng một quy trình xuất hiện bốn lần mà không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một đoạn nói hệ quả: một nguồn bịa trong báo cáo kéo theo gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba dấu hiệu nghi ngờ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn chứ không phải mệnh đề; trực giác (so sánh số điện thoại) nằm trong khối feynman bị gập, nên phần người học thấy chỉ là lead hai câu, một đoạn liệt kê và các khối thực hành.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề, ví dụ 'Đúng khuôn không có nghĩa là có thật' và 'Kiểm phải đi ra ngoài công cụ', mỗi heading một đoạn giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Không kiểm được thì không dẫn.",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc tuyệt đối này căng với hai bài liền sau: du-an-nho-mot-cau-hoi-ba-nguon-da-kiem (quiz[3]) giữ dòng chưa kiểm và ghi 'chưa kiểm được', nguon-goc-hay-nguon-tong-hop-phan-biet (quiz[4]) coi việc xoá con số chưa kiểm chứng là sai. Người học bài này có thể bảo vệ phương án bị chấm sai ở bài sau.",
+      "nguon": null,
+      "de_xuat": "Thu hẹp thành 'Không kiểm được thì không ghi nó là nguồn; nếu vẫn cần ý đó thì ghi rõ chưa kiểm được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "AI có thể viết ra một nguồn dẫn nghe rất thật vì nó giỏi ghép chữ theo khuôn mẫu, chứ không phải vì nó tra cứu được — tới 2026-11 các công cụ AI phổ biến có bật tìm kiếm web mặc định không, và tỷ lệ bịa nguồn khi có tìm kiếm còn đáng kể không?",
+    "Hỏi lại chính AI thường nhận về câu xác nhận tự tin, vì nó có xu hướng đồng ý với câu hỏi của bạn — hành vi này còn đúng với các mô hình phổ biến ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tim-kiem-co-ai-tra-loi-va-dan-nguon",
+      "noi_dung": "Bài 2 dạy công cụ tìm kiếm có AI có 'khâu tìm cho bạn trang thật'; bài này nói chung AI ghép chữ 'chứ không phải vì nó tra cứu được' mà không phân biệt."
+    },
+    {
+      "slug": "nguon-goc-hay-nguon-tong-hop-phan-biet",
+      "noi_dung": "Bài này: 'Không kiểm được thì không dẫn'; bài 6 quiz[4] chấm sai phương án xoá con số chưa kiểm chứng và chấm đúng việc ghi kèm lưu ý."
+    }
+  ],
+  "diem_manh": "So sánh nguồn bịa với số điện thoại đúng khuôn mà gọi không ai nghe là trực giác ngắn, dễ nhớ, và kịch bản đồng nghiệp sát với việc thật.",
+  "giong_van": "Câu ngắn, tự nhiên, không dịch máy; nhưng thân bài mỏng và lặp cùng một quy trình nhiều lần."
+}

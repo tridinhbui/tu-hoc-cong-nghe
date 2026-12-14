@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "tai-tep-len-va-noi-dung-khong-tin-cay",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lỗi có thật trên chính văn bản: câu hỏi 'Vì sao nên...' không giới hạn ở bảo mật, còn explanation tự nói hai nhiễu (giảm tải, bộ nhớ đệm) là 'lợi ích phụ có thật', nên người chọn B/C bị chấm sai rồi được bảo lựa chọn của mình đúng. Nhưng mức High là thổi phồng: đây là practicePrompt (hình thành, không vào avg_quiz_score), ngữ cảnh bài là bảo mật và conceptTable định nghĩa 'Tên miền riêng' chỉ bằng lý do cookie, nên đáp án khoá không sai. Thêm nữa, tên miền riêng tự nó không giảm tải (phải là máy chủ/CDN khác) nên explanation còn nhượng bộ quá tay. Sửa: thêm 'về bảo mật' vào câu hỏi hoặc bỏ câu nhượng bộ trong explanation.",
+    "bang_chung": "lessons-data/tai-tep-len-va-noi-dung-khong-tin-cay.json: practicePrompt.explanation = 'Giảm tải và bộ nhớ đệm là lợi ích phụ có thật, nhưng lý do bảo mật mới là lý do bắt buộc'; sections[4] conceptTable 'Tên miền riêng': 'để nội dung không chạm được cookie phiên'."
+  },
+  {
+    "slug": "phu-thuoc-co-lo-hong",
+    "where": "quiz[4].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án khoá vẫn là câu trả lời chuẩn cho 'vị trí tốt nhất' một chỗ: CI chặn gói có lỗ hổng trước khi triển khai, còn nhiễu 'Trên máy chủ thật, quét các gói đang chạy' chỉ phát hiện sau khi mã đã chạy ngoài production và không chặn được gì, nên nó không phải phương án ngang hàng. Lời buộc đúng ở một điểm phụ: CI chỉ chạy khi có thay đổi nên không tự bắt lỗ hổng mới công bố cho mã đứng yên, và chính bài dạy 'đồng hồ chạy từ lúc công bố'. Tuy vậy, kịch bản của bài lại mở bằng 'kênh thông báo bảo mật báo rằng...', tức đã có kênh cảnh báo advisory song song. Đây là chỗ explanation nên bổ sung (chạy định kỳ/cảnh báo advisory), không phải đáp án sai. Mức High không đứng được.",
+    "bang_chung": "quiz[4] explanation: 'thứ phụ thuộc vào trí nhớ con người sẽ trượt vào lúc bận nhất'; sections[5] scenario.start: 'kênh thông báo bảo mật báo rằng một thư viện xử lý ảnh... có lỗ hổng'."
+  },
+  {
+    "slug": "chong-lam-dung",
+    "where": "quiz[3].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án khoá 'bị dùng làm công cụ gửi thư rác miễn phí' khớp gần nguyên văn sections[2] ('thành công cụ gửi thư rác') và là nguyên nhân gốc mà giới hạn chặn được. Nhiễu D là một sự thật chung của mọi thư (thư hợp lệ cũng bị báo được), nên nó không trả lời 'vì sao cần giới hạn chặt'. Giới hạn không ngăn người nhận báo cáo từng thư, chỉ giảm khối lượng do lạm dụng. Nhiễu C ('khoá tài khoản nếu gửi nhiều') là ngộ nhận đúng nghĩa: nhà cung cấp phản ứng theo tỷ lệ khiếu nại/thư trả về, không theo khối lượng thuần, và ở đây khối lượng là thư bạn được phép gửi. Chỗ có thể cải thiện: explanation nói hậu quả là uy tín tên miền bị hạ nhưng không nối A với chuỗi báo rác dẫn tới điều đó. Không đủ để xem là đáp án tranh chấp ở mức High.",
+    "bang_chung": "sections[2]: 'tính năng gửi thư hoặc mời bạn bè thành công cụ gửi thư rác'; sections[6] node ngap: 'tỷ lệ báo rác tăng và hạ uy tín tên miền' (hậu quả của gửi rác, tức của A)."
+  },
+  {
+    "slug": "chong-lam-dung",
+    "where": "quiz[4].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Thân bài nêu đích danh câu hỏi phát hiện lạm dụng: sections[4] 'không được phát hiện bằng công cụ mà bằng một câu hỏi lúc thiết kế: nếu thứ này bị gọi mười nghìn lần...'. Câu này cũng lặp lại ở node tot của scenario và ở application, nên đáp án B được bài dạy trực tiếp. Nhiễu D chỉ chạm một trong ba dạng ở sections[2] (làm cạn tài nguyên). Nó bỏ sót dạng dò thông tin, vì chức năng quên mật khẩu bị dò mà không gọi dịch vụ tính phí nào, và cũng không làm lộ rủi ro khối lượng. Application dùng 'gọi ra dịch vụ ngoài' làm bộ lọc chọn tính năng, rồi mới đặt câu hỏi mười nghìn lần; tức bài tách rõ bộ lọc với câu hỏi phát hiện. Một người hiểu bài không bảo vệ được D là câu phát hiện lạm dụng.",
+    "bang_chung": "sections[4]: 'bằng một câu hỏi lúc thiết kế: nếu thứ này bị gọi mười nghìn lần'; application: 'Với mỗi tính năng... gọi ra dịch vụ ngoài, hỏi: nếu ai đó gọi nó mười nghìn lần'."
+  }
+]

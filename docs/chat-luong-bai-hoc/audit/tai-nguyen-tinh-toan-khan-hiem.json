@@ -1,0 +1,221 @@
+{
+  "slug": "tai-nguyen-tinh-toan-khan-hiem",
+  "id": 1005,
+  "unit": "L038-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 1, "T6": 3},
+  "total": 55,
+  "critical": true,
+  "findings": [
+    {
+      "where": "en:quiz[1].explanation",
+      "quote": "the reason it was not taken is the error of underestimating the shortage",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Việt nói nguyên nhân là sai lầm ở phương án 'So sánh với thứ chưa có' (chính là đáp án, correct = 2). Bản EN lại gán nguyên nhân cho 'Underestimating the shortage' (options[0], một phương án nhiễu). Người học tiếng Anh chọn đúng sẽ đọc lời giải bảo vệ một phương án sai: lời giải mâu thuẫn đáp án.",
+      "nguon": null,
+      "de_xuat": "Dịch lại đúng ý bản Việt: 'and the reason it was not taken is the error of comparing against what they did not have'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Lý do đầu đúng trong mọi trường hợp",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí. Sau balanceLessonQuizzes, đáp án đúng nằm ở options[1]; 'lý do đầu' hiện là 'nhà cung cấp thường giữ giá cố định theo hợp đồng', tức một phương án nhiễu.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Lý do \"quyết định ai được phần đang có\" đúng trong mọi trường hợp…'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lý do kia đều đúng trong nhiều trường hợp.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao trả giá cao hơn ít tác dụng' không giới hạn ('chủ yếu', 'trong mọi trường hợp'), mà lời giải tự nhận ba phương án nhiễu đều đúng. Người hiểu bài bảo vệ được 'giá cao không rút ngắn thời gian giao' như một câu trả lời đúng: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm giới hạn vào câu hỏi ('Lý do nào đúng trong mọi đợt khan hiếm?'), hoặc viết lại nhiễu thành sai lầm thật (vd. 'Vì giá cao làm nhà cung cấp ưu tiên đơn của bạn, nên chỉ cần trả đủ cao là có máy').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Lý do đầu là lý do lớn nhất và cũng dễ sửa nhất",
+      "loai": "quiz",
+      "vi_sao": "Gọi đáp án theo vị trí; đáp án đúng nằm ở options[1], còn 'lý do đầu' hiện là 'các đội thường cấp dư để phòng tải tăng đột ngột' — một phương án nhiễu.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Khoảng rảnh giữa các lần chạy là lý do lớn nhất…'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lý do kia đều góp phần.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao mức sử dụng thật thường dưới một nửa?' không giới hạn 'lý do chính', còn lời giải nhận ba nhiễu đều là nguyên nhân thật. Cấp dư phòng tải tăng đột ngột là nguyên nhân phổ biến của mức sử dụng thấp: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Nguyên nhân lớn nhất và dễ sửa nhất…' hoặc thay nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Không thử chạy thử trên loại máy khác để đo chính xác mức chênh lệch hiệu năng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Sai lầm nằm ở đâu?' không giới hạn, và phương án này chính là việc bài dạy làm đầu tiên (đáp án câu mở đầu: 'Xem công việc có chạy được trên loại máy khác không'). Lời giải cũng thừa nhận đó là 'hành động còn thiếu'. Người hiểu bài bảo vệ được phương án này: nhiễu cũng đúng. Ngoài ra 'thử chạy thử' lặp từ.",
+      "nguon": null,
+      "de_xuat": "Hỏi rõ 'Sai lầm tư duy gốc nằm ở đâu?' hoặc thay nhiễu này bằng một sai lầm thật khác (vd. 'Không trả giá cao hơn để chen lên đầu danh sách chờ').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.e.text",
+      "quote": "Máy phổ thông chạy chậm hơn nhiều với tải này và vẫn không thay được máy chuyên dụng. Bạn tốn tiền mà tiến độ không nhích.",
+      "loai": "su-pham",
+      "vi_sao": "Nhánh 'thuê thêm máy phổ thông' bị chấm bad với lý do máy phổ thông không thay được máy chuyên dụng — trái với chính bài: 'Đổi loại: chấp nhận chậm hơn trên thứ đang có' là một trong 'Ba việc thật sự có tác dụng', đáp án câu mở đầu và realWorldExample (chạy trên máy phổ thông chậm 30% vẫn tốt hơn chờ sáu tuần). Người học nhận hai thông điệp ngược nhau về cùng một hành động.",
+      "nguon": null,
+      "de_xuat": "Giữ ending bad nhưng đổi lý do cho khớp bài: 'Đổi loại có tác dụng, nhưng 8 máy đang giữ mới bận 40% — thuê thêm trước khi lấp chỗ rảnh là trả tiền cho dung lượng bạn đã có.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Trong hầu hết đợt khan hiếm, đội nào đo mức sử dụng thật của số máy mình đang giữ cũng thấy nó ở dưới một nửa",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định định lượng tổng quát không có nguồn, rồi được dùng làm tiền đề cho quiz[2].explanation và cả câu hỏi quiz[4] ('Vì sao mức sử dụng thật thường dưới một nửa?'). Có các khảo sát cho thấy mức sử dụng GPU thấp, nhưng 'hầu hết… đội nào… cũng' là quá mạnh nếu không dẫn số liệu.",
+      "nguon": null,
+      "de_xuat": "Dẫn một nguồn khảo sát cụ thể hoặc hạ giọng ('thường thấy nó thấp hơn nhiều so với tưởng'), và nói rõ là quan sát kinh nghiệm.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[2].explanation",
+      "quote": "The last one is also within reach but it requires changing how the work is written.",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Việt nói về 'Chia nhỏ công việc…' (options[0]); bản EN gọi theo vị trí 'the last one', tức options[3] = 'Raising utilisation' — chính là đáp án. Câu sau lại nói raising utilisation chỉ cần xếp hàng: lời giải EN tự mâu thuẫn và gọi phương án theo vị trí.",
+      "nguon": null,
+      "de_xuat": "'Splitting the work is also within reach, but it requires changing how the work is written.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[0].explanation",
+      "quote": "The first is true in all of them",
+      "loai": "ban-dich",
+      "vi_sao": "Cùng lỗi gọi theo vị trí như bản Việt: đáp án ở options[1], 'the first' là phương án nhiễu về giá cố định theo hợp đồng. (en:quiz[4].explanation 'The first is the largest' lặp lại đúng lỗi này.)",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung ở cả quiz[0] và quiz[4] bản EN.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].right.text",
+      "quote": "Máy chuyên dụng trong đợt khan hiếm, địa chỉ mạng, hạn mức của nhà cung cấp. Trả thêm tiền không tạo ra thêm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Gộp ba thứ khác bản chất vào 'bị chặn vật lý': hạn mức (quota) là giới hạn hành chính có thể xin nâng — chính quiz[2] đưa 'Đàm phán hạn mức cao hơn' làm một lựa chọn; địa chỉ IPv4 khan hiếm nhưng mua được trên thị trường. Phân loại không chặt làm mờ luận điểm trung tâm.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành 'Loại cung cố định trong ngắn hạn' và nói rõ quota là giới hạn chính sách, IPv4 là khan hiếm có thị trường thứ cấp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Chuyển công việc sang một vùng khác nơi loại máy đó có thể còn khả dụng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không nói máy hết ở mọi vùng (chỉ câu mở đầu nói vậy); trên đám mây, đổi vùng thường làm được trong vài giờ nếu dữ liệu nhỏ, nên người học có thể bảo vệ phương án này. Lời giải không giải thích vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Thêm 'khi loại máy ấy hết ở mọi vùng' vào câu hỏi, hoặc lời giải nói chi phí chuyển dữ liệu và hạn mức theo vùng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Cả ba đều nằm hoàn toàn trong tầm tay đội và đều cho kết quả trong vài ngày.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đổi loại máy có thể cần chuyển framework, chỉnh kernel, đổi độ chính xác số — chính quiz[2].explanation thừa nhận việc chia nhỏ cần 'thay đổi cách công việc được viết'. Bài không nêu giới hạn khi nào đổi loại không khả thi; cơ chế của ba việc chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn giải thích khi nào đổi loại rẻ (cùng framework, chỉ chậm hơn) và khi nào không (phụ thuộc phần cứng riêng, bộ nhớ không đủ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Trả thêm tiền chuyển hàng từ người khác sang bạn, nó không tạo ra thêm hàng",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng nguyên văn với closing.lines[0], và gần trùng explanation câu mở đầu; 'trả lời được trong một buổi chiều' cũng lặp giữa explanation và application.secondary; feynman.rows chép lại khối comparison. Vi phạm luật 'mỗi ý xuất hiện một lần'.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. vì sao cuộc đua giá tự triệt tiêu), và cho feynman thêm cơ chế thay vì chép bảng so sánh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "Ba việc thật sự có tác dụng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có hai heading; lead nối thẳng vào comparison không heading, và phần mức sử dụng (luận điểm mạnh nhất) nằm trong callout thay vì một mục có lập luận. Đọc riêng heading không ra dàn ý đầy đủ.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần phân loại và phần mức sử dụng, vd. 'Mức sử dụng là dung lượng bạn đã trả tiền mà chưa dùng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao mức sử dụng thật thường dưới một nửa?",
+      "loai": "quiz",
+      "vi_sao": "Bài có bài tập Python tính mức sử dụng nhưng không câu quiz nào hỏi đọc/dự đoán phép tính đó (vd. 8 máy, 38 giờ việc thì cần mấy máy ở mức 60%). Năm câu đều là câu lý do, ba câu có lời giải nhận nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu tính: 'Tổng 38 giờ việc/ngày, mỗi máy chạy tối đa 60%: cần mấy máy?' với nhiễu mang phép tính sai (2 = ceil(38/24), quên hệ số 60%).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:duration",
+      "quote": "8 min",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Việt ghi '12 phút'; bản EN ghi 8 phút. Thuật ngữ EN cũng lẫn 'specialised' và 'dedicated' cho cùng loại máy giữa thân bài và scenario.",
+      "nguon": null,
+      "de_xuat": "Đổi thành '12 min' và thống nhất 'specialised machines'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[4].options[0]",
+      "quote": "Because teams over-provision",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Việt của phương án này dài (~80 ký tự, có 'để phòng trường hợp tải tăng đột ngột ngoài dự kiến'); bản EN bị cắt còn 28 ký tự, tạo mẹo độ dài và mất nghĩa so với bản Việt.",
+      "nguon": null,
+      "de_xuat": "'Because teams over-provision to cover unexpected spikes in load'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[8] exercise.solution", "ket_qua": "khop", "ghi_chu": "In đúng 'Mức sử dụng hiện tại: 19.8% / Máy cần ở mức 60%: 3 / Máy trả lại: 5' (38/192 = 19,79%; ceil(38/14,4) = 3)."},
+    {"where": "sections[8] exercise.starter", "ket_qua": "lech", "ghi_chu": "In 2 và 6 (quên hệ số 0,6) — trượt đúng như mong muốn; sửa cần đúng kỹ năng của bài. Kiểm thêm: [5,3,7,4,6,2,5,6] xếp được vào 3 máy mỗi máy ≤ 14,4 giờ (7+6, 6+5+3, 5+4+2)."},
+    {"where": "practicePrompt", "ket_qua": "khop", "ghi_chu": "Tính lại: 90/45 = 2 → gấp đôi; nhiễu 55% = 100 − 45, 90% = mức mới — phép tính ghi kèm đúng."}
+  ],
+  "cau_can_tra_nguon": [
+    "Trong hầu hết đợt khan hiếm, đội nào đo mức sử dụng thật của số máy mình đang giữ cũng thấy nó ở dưới một nửa — có khảo sát nào về mức sử dụng GPU/máy chuyên dụng ủng hộ con số 'dưới một nửa' không?",
+    "cho tới khi nguồn cung thật sự tăng - thứ mất hàng quý vì nó phụ thuộc vào nhà máy chứ không vào đơn hàng — thời gian mở rộng cung GPU ở 2026-11 còn tính bằng quý không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Trực giác kinh tế rõ (cung cố định thì giá chỉ phân bổ) với phép so sánh nước/vé hoà nhạc tốt, và bài tập Python thất-bại-trước-thành-công gắn đúng phép tính mức sử dụng.",
+  "giong_van": "Tiếng Việt tự nhiên, câu gọn, giọng người giải thích cho đồng nghiệp; nhưng ít heading, ý lặp giữa closing/keyTakeaways/feynman, và scenario nói ngược thông điệp 'đổi loại'."
+}

@@ -1,0 +1,16 @@
+{
+  "unit": "L071-2",
+  "claims": [
+    {
+      "slug": "do-gia-tri-rong-cua-ha-tang",
+      "where": "keyTakeaways[1]",
+      "quote": "Giờ đi đường vòng là khoản lớn nhất và không đi qua hệ thống nên không ai đo",
+      "claim": "Chi phí giờ đi đường vòng (workaround) là khoản chi phí lớn nhất của một nền tảng/hạ tầng nội bộ đối với các đội dùng nó.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm thành khẳng định có điều kiện, ví dụ 'Giờ đi đường vòng thường bị bỏ sót và có thể là khoản lớn nhất', và giữ cùng giọng với quiz[1].explanation ('cộng lại thường lớn nhất'). Khi trích nguồn, chỉ dùng khảo sát thật (ví dụ khảo sát trải nghiệm lập trình viên) sau khi đã mở và kiểm tra, không viện dẫn nghiên cứu mà chưa đọc.",
+      "ghi_chu": "Lượt này không tra được web vì đã hết hạn mức tìm kiếm của lượt chạy (giới hạn chung 200 lần), nên không có nguồn nào để đối chiếu. Đây là chưa xác minh, không phải sai. Phần 'không đi qua hệ thống nên không ai đo' thống nhất với định nghĩa trong chính bài học. Phần 'khoản lớn nhất' là khẳng định định lượng tuyệt đối mà bài không dẫn nguồn. Câu quiz[1].explanation cùng bài viết dè dặt hơn ('cộng lại thường lớn nhất'). Câu hỏi quiz[1] hỏi khoản 'hay bị bỏ quên nhất' chứ không hỏi khoản 'lớn nhất', nên đáp án của quiz không phụ thuộc vào khẳng định này."
+    }
+  ]
+}

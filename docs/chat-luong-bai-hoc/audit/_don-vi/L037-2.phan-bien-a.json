@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tong-ket-toan-bo-lo-trinh",
+    "where": "sections[8].lines[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về sự kiện. Trong lib/track-stages.ts, ngay sau Chặng 21 (days 400-403) là Chặng 22 (days 1770-1779, available: true), và track chạy tới Chặng 66. Đếm lesson-data có resolvedTrack=personal ra 1.036 bài, tức không phải 'hơn hai trăm' và cũng không phải 'hai mươi mốt chặng'. Câu 'Hết lộ trình', subtitle, lead, callout ('hai mươi mốt chặng vừa rồi'), application.secondary và quiz[4].explanation ('chặng cuối này') đều dựa trên cùng tiền đề cũ. Tôi hạ xuống Medium vì đây là sai về khung/định vị chứ không phải sai kiến thức: năm nguyên tắc và mọi đáp án quiz vẫn đúng, và không có câu nào chấm sai người học.",
+    "bang_chung": "lib/track-stages.ts:336-356: label 'Chặng 21' days [400,403], tiếp theo là label 'Chặng 22' days [1770,1779] available: true; dòng 913 label 'Chặng 66'. Quét lib/lessons-data: 1036 bài personal, số chặng lớn nhất là 67 theo tiêu đề, Chặng 22 có 6 bài (id 1770-1775, ví dụ 'marketing-voi-ai-bat-dau-tu-dau')."
+  },
+  {
+    "slug": "tong-ket-toan-bo-lo-trinh",
+    "where": "quiz[2].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài không có dòng nào về kịch bản tấn công. Nhưng đây là bài tổng kết toàn lộ trình, và câu hỏi gọi đích danh Chặng 16 để kiểm tra người học nhớ lại. Quiz[0] cũng viện dẫn 'chặng cơ sở dữ liệu' theo cùng cách. Nội dung đó có thật và dạy đúng đáp án: vi-sao-ai-cung-co-the-bi-lua (Chặng 16, Bài 1) có cụm 'gấp, một mình, qua kênh họ chọn', và quy-tac-an-toan-cho-ca-nha nhắc lại ba chiêu này. Đáp án không mâu thuẫn bài nào. Các phương án nhiễu là ngộ nhận có thật, ví dụ 'chỉ nhắm người thiếu kiến thức' bị bài 'ai cũng có thể bị lừa' bác. Phần đúng duy nhất của lời buộc là một khuyết điểm nhỏ: explanation nói 'một quy tắc duy nhất phá được cả ba' mà không nêu quy tắc. Ở Chặng 16 quy tắc đó là chờ, rồi tự liên hệ lại qua kênh mình đã biết. Lỗi này không làm sai điểm, nên không tới mức High.",
+    "bang_chung": "grep lib/lessons-data/vi-sao-ai-cung-co-the-bi-lua.json: 'gấp, một mình, qua kênh họ chọn - thì không phụ thuộc vào việc kịch bản mới có gì'; cùng tệp: 'gấp đều phải chờ để tự liên hệ lại qua kênh mình đã biết'. Tiêu đề bài id 350: 'Chặng 16, Bài 1: Vì sao ai cũng có thể bị lừa'."
+  }
+]

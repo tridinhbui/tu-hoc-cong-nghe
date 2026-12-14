@@ -1,0 +1,131 @@
+{
+  "slug": "ban-do-cac-du-an-lon",
+  "id": 376,
+  "unit": "L034-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba cái kia đều có một ngày mà bạn nói xong rồi.",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải coi 'Kèm một người mới cho tới khi họ làm việc được độc lập' là cam kết có điểm kết thúc, trong khi chính explanation của câu mở đầu bài này viết 'Kèm một người mới nặng nhất ở ba tháng đầu rồi chuyển dạng chứ không dừng', và bài kem-cap-mot-nguoi-moi chốt keyIdea 'nó chuyển dạng chứ không kết thúc'. Người học vừa học bài 4 có cơ sở chọn phương án kèm người mới: nhiễu cũng đúng theo chính chặng này, và lời giải mâu thuẫn bài khác (AGENTS.md luật 5).",
+      "nguon": null,
+      "de_xuat": "Thay phương án kèm người mới bằng một cam kết thật sự có ngày kết thúc (vd. chuẩn bị một bài nói đã nhận), hoặc hỏi 'cam kết nào không có điểm dừng VÀ chi phí tăng theo thời gian' để chỉ nuôi dự án đúng; sửa câu 'Ba cái kia đều có một ngày...' cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Loại có lợi rõ nhất cho hướng đi sắp tới của bạn",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'đáng ưu tiên giữ nhất' không giới hạn tiêu chí, và giữ cam kết có lợi nhất cho hướng đi sắp tới là một tiêu chí người hiểu bài hoàn toàn bảo vệ được. Lời giải chỉ bác phương án chi phí chìm, không nói vì sao phương án này hay phương án 'nhiều người phụ thuộc' là sai. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm thật đã được bài bác (vd. 'Loại đã chiếm nhiều giờ nhất nên bỏ thì giải phóng nhiều nhất') và để explanation nói vì sao từng nhiễu sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì nó là căn cứ để trao đổi với quản lý khi cần điều chỉnh lại khối lượng công việc chính",
+      "loai": "quiz",
+      "vi_sao": "Chính bài dùng trang giấy đúng vào việc này: practicePrompt khoá đáp án 'Kiểm xem khối lượng công việc chính đã được giảm tương ứng chưa', realWorldExample nhấn 'khối lượng công việc chính chưa hề giảm dòng nào'. Phương án nhiễu này cũng là một tác dụng đúng, còn lời giải 'Đây là toàn bộ tác dụng của tờ giấy đó' là khẳng định quá tay.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một hiểu lầm thật (vd. 'Vì viết ra giúp ước lượng từng cam kết chính xác hơn') và bỏ câu 'toàn bộ tác dụng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[3]",
+      "quote": "Khi cắt, giữ lại thứ còn tiếp tục chạy sau khi bạn rút tay",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu chí cắt chính của bài (lặp ở flow bước 4 và quiz[3]) tự mâu thuẫn khi đọc thẳng: đã giữ thì không rút tay. Ý thật (ưu tiên cam kết có giá trị bền, như một người đã học được việc) chỉ được giải thích trong quiz[3].explanation, thân bài không giải thích vì sao. Cả lý do 'bỏ hẳn thay vì giảm đều' (mỗi cam kết có mức tối thiểu) cũng chỉ nằm trong quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list giải thích hai cơ chế: mức tối thiểu khiến giảm đều sinh ra việc dở dang, và giá trị còn lại sau khi rút tay là thước đo giữ/bỏ; viết lại câu thành 'ưu tiên giữ thứ mà giá trị của nó còn lại sau khi bạn rút tay'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "chọn bỏ hẳn đúng một dòng: dòng có số giờ nhỏ nhất mà vẫn đủ bù phần vượt",
+      "loai": "su-pham",
+      "vi_sao": "Luật chọn trong bài tập (giờ ít nhất mà đủ bù) không phải tiêu chí bài dạy (giữ thứ có giá trị bền, bỏ chi phí chìm), nên bài tập luyện một phép min trên dict thay vì kỹ năng của bài. Bài tập chỉ là cộng và lọc min, qua được mà không cần hiểu nội dung chặng. Thêm nữa: khi tổng không vượt quỹ (vuot <= 0) lời giải vẫn bỏ một dòng.",
+      "nguon": null,
+      "de_xuat": "Cho mỗi cam kết thêm thuộc tính 'còn chạy khi rút tay' và yêu cầu chọn theo cả hai tiêu chí, hoặc in 'Không cần bỏ' khi vuot <= 0 và đưa một bộ dữ liệu thứ hai vào đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Bỏ hẳn một cam kết, thay vì giảm đều tất cả",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất (43 ký tự so với 80-94); quiz[1] cũng vậy (33 so với 64-70). Vi phạm luật 6 (dải độ dài ±20%), loại phương án dài là đoán được.",
+      "nguon": null,
+      "de_xuat": "Rút gọn một nhiễu ở mỗi câu xuống gần độ dài đáp án, hoặc thêm vào nhiễu phần sai lầm cụ thể; không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Phần đã bỏ ra không quay lại dù bạn tiếp tục hay dừng, nên nó không nên có mặt trong phép tính.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý chi phí chìm lặp gần nguyên câu ở callout, quiz[3].explanation, scenario nút da_dau_tu, flow bước 5 và keyTakeaways[3]; whyItMatters và lead mở cùng câu 'Sáu bài trước mỗi bài mô tả một cam kết'; keyTakeaways[0] chép gần nguyên openingOptions[0]. Chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Giữ chi phí chìm ở callout và scenario; xoá câu lạc chỗ ở flow bước 5 (bước 'Hẹn ngày xem lại'), viết lại lead và keyTakeaways[0] để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Cùng một hình dạng, lặp lại sáu lần",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần cộng tổng, quy tắc cắt và lịch xem lại không có heading nào, nên đọc riêng heading không ra dàn ý. Thân bài cũng không bao giờ liệt kê sáu cam kết là gì (chặng có bài 1 là bài nhập đề, năm bài còn lại mô tả cam kết), trong khi quiz[1] hỏi 'cam kết nào trong chặng này'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng bước lập luận (vd. 'Tổng mới là chỗ cái sai hiện ra', 'Vượt quỹ thì bỏ một, không giảm đều') và một conceptTable/list nêu từng cam kết cùng phần chi phí sau của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7]",
+      "quote": "Giữ hay dừng một cam kết đã đầu tư nhiều",
+      "loai": "su-pham",
+      "vi_sao": "Scenario là khối luyện tốt nhất của bài (chi phí chìm, bàn giao thay vì bỏ im) nhưng là khối thực hành thứ hai nên nằm trong mục gập 'Học sâu hơn'; khối người học thấy là exercise cộng-min.",
+      "nguon": null,
+      "de_xuat": "Cân nhắc đổi vai: làm exercise gắn tiêu chí bài dạy, hoặc rút gọn exercise để scenario có trọng lượng trong mạch chính (không chèn khối trước khối thực hành).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].title",
+      "quote": "Cộng sáu khoản lên một trang",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói sáu khoản nhưng dữ liệu và đề chỉ có bốn cam kết.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Cộng các khoản lên một trang' hoặc dùng sáu dòng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[5] exercise.starter", "ket_qua": "khop", "ghi_chu": "Chạy được, in 'Tổng: 0 / Vượt quỹ: -12 / Bỏ hẳn: ' - trượt đúng yêu cầu."},
+    {"where": "sections[5] exercise.solution", "ket_qua": "khop", "ghi_chu": "In đúng expectedOutput: Tổng: 15, Vượt quỹ: 3, Bỏ hẳn: họp cộng đồng hằng tuần. Lời giải thay bằng sum()/min() cũng qua; khi vuot <= 0 lời giải vẫn bỏ một dòng."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "kem-cap-mot-nguoi-moi", "noi_dung": "Bài kia chốt việc kèm người mới 'chuyển dạng chứ không kết thúc'; quiz[1] bài này coi kèm người mới là cam kết có ngày 'nói xong rồi'."}
+  ],
+  "diem_manh": "Câu mở đầu và explanation đặt đúng cơ chế chung của chặng (chỉ phần đầu được tính lúc quyết định) bằng bốn ví dụ cụ thể, và scenario chi phí chìm có nhánh bàn giao thực tế.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng người nói với đồng nghiệp; nhưng thân bài mỏng (một heading) và ý chi phí chìm lặp ở năm chỗ."
+}

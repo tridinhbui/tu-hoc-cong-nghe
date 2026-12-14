@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "tham-dinh-truoc-khi-nhan-mot-he-thong",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Không có khẳng định sai và scenario bàn giao cụ thể, nhưng cơ chế chỉ được nêu (câu 2 và 4 mỗi câu một dòng, heading dạng nhãn 'Bốn câu hỏi'/'Đọc câu trả lời'), câu 'rủi ro vào thương lượng' chỉ dạy ở closing và lặp nguyên văn ở quiz/keyTakeaways. Nhiều nhiễu cũng đúng: quiz[3] 'sự cố gần nhất cho biết phần nào đang yếu nhất', quiz[1] 'ước lượng thời gian khôi phục', practicePrompt 'cần hỏi thêm vài người' mà lời giải tự nhận là hợp lý."
+  }
+]

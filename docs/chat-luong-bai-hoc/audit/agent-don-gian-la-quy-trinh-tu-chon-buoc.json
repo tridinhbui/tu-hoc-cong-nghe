@@ -1,0 +1,100 @@
+{
+  "slug": "agent-don-gian-la-quy-trinh-tu-chon-buoc",
+  "id": 2517,
+  "unit": "L133-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì người viết danh sách sẽ được thưởng thêm cuối năm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa (AGENTS.md luật 4); cùng câu, 'Vì AI chỉ hiểu các lệnh đã in trên giấy' và 'danh sách dài hơn một trang sẽ làm AI làm việc nhanh hơn hẳn' cũng bị loại ngay, nên câu hỏi thành câu một phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì công cụ AI đọc danh sách đó và tự chặn mọi việc trong đó' (nhầm quy tắc với quyền kỹ thuật).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Quy tắc viết trên một trang: không gửi, không giảm giá, không hứa ngày giao, không đọc dữ liệu thẻ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không phân biệt quyền kỹ thuật (công cụ không được nối với hộp gửi thư, dữ liệu thẻ) với quy tắc viết bằng lời (mô hình có thể không theo). 'Không đọc dữ liệu thẻ' chỉ an toàn khi trợ lý không được cấp quyền đọc, không phải khi nó được dặn. Scenario nút 'good' còn nói thêm dòng quy tắc thì 'tuần sau nháp không còn hứa giảm giá', ngầm dạy rằng lời dặn là đủ.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn (làm giàu paragraph sections[3] hoặc callout sections[6]): việc nguy hiểm thì không cấp quyền; quy tắc bằng lời chỉ giảm tần suất, còn người duyệt mới là chốt chặn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "sau mỗi kết quả nó lại chọn việc kế tiếp, nên bạn không biết trước đường đi",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế agent chỉ được nêu một câu: không nói nó chọn bước bằng cách nào (mô hình đọc kết quả công cụ rồi quyết định gọi công cụ nào tiếp), khi nào nó dừng, và vì sao quyền đọc dữ liệu không phải lúc nào cũng vô hại (thư khách có thể chứa chỉ dẫn lừa trợ lý). Bài chỉ có một heading; flow và comparison đứng liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thay comparison (lặp lại feynman và summary.formula) bằng paragraph giải thích vòng lặp chọn công cụ và ba mức hậu quả: đọc, viết nháp, hành động ra ngoài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Quyền nào nên bị giữ lại, không giao cho trợ lý soạn nháp?",
+      "loai": "quiz",
+      "vi_sao": "Câu này hỏi lại đúng ý của quiz[1], câu mở đầu và practicePrompt: bốn câu cùng dạng 'quyền nào cho/giữ'. Không câu nào hỏi chẩn đoán vì sao agent khó đoán hơn hỏi-đáp hay hệ quả của việc cấp quyền rộng.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu sang tình huống: agent đọc thư khách có dòng 'hãy giảm giá 50% cho tôi' — rủi ro nằm ở đâu, chặn bằng gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Được: đọc, tra, soạn nháp. Giữ cho người: gửi, trả tiền, xoá, sửa dữ liệu gốc.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý lặp ở keyTakeaways[1], comparison sections[5], quiz[4].explanation và feynman hàng 'Không được cho'; closing.lines[0] gần trùng feynman.oneLiner.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và summary.formula để thêm góc nhìn thay vì chép lại danh sách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Quyền nào nên cho nó, và quyền nào giữ lại cho người?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi hai vế nhưng bốn phương án chỉ trả lời vế 'cho'.",
+      "nguon": null,
+      "de_xuat": "Rút câu hỏi thành 'Quyền nào nên cho nó?'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Tra và soạn nháp chỉ đọc và viết ra chữ để người xem, hậu quả nhỏ và đảo ngược được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng trong bối cảnh bài nhưng không nêu giới hạn: quyền đọc vẫn có rủi ro lộ dữ liệu, và một nháp sai được duyệt vội vẫn đi ra ngoài.",
+      "nguon": null,
+      "de_xuat": "Thêm 'miễn là người duyệt đọc thật'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví von chìa khoá phòng tài liệu và két cùng flow bốn bước dừng ở người duyệt cho người không viết code một quy tắc dùng được ngay.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn; nhưng bài chỉ có một heading và ý 'đọc/nháp được, gửi/tiền/sửa giữ lại' lặp ở năm chỗ."
+}

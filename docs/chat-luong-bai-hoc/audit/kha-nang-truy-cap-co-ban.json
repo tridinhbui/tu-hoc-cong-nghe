@@ -1,0 +1,120 @@
+{
+  "slug": "kha-nang-truy-cap-co-ban",
+  "id": 215,
+  "unit": "L016-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Trên các thẻ ngữ nghĩa, để bổ sung thêm thông tin mà thẻ chưa nói hết được",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: thêm nhãn/thuộc tính bổ sung lên thẻ ngữ nghĩa là cách dùng chuẩn (aria-label cho button chỉ có biểu tượng, aria-expanded, aria-describedby). Chính practicePrompt của bài khoá đáp án 'Một nhãn chỉ dành cho máy đọc màn hình' cho nút thùng rác - tức đúng việc nhiễu này mô tả. Câu hỏi gộp 'vai trò và nhãn bổ sung', nên khoá 'chỉ khi không có thẻ phù hợp' sai với nửa 'nhãn'.",
+      "nguon": null,
+      "de_xuat": "Tách câu hỏi chỉ hỏi thuộc tính vai trò (role), hoặc thay nhiễu bằng nhầm lẫn thật như 'gắn role=button cho thẻ button để chắc chắn'; dạy tên ARIA/aria-label trong thân bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Liên kết nhảy tới nội dung chính dùng để làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Liên kết nhảy tới nội dung chính (skip link) không được dạy ở bất kỳ khối nào trong sections; nó chỉ xuất hiện ở application.secondary và trong quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào đoạn thứ tự Tab (sections[7]) giải thích skip link: liên kết đầu trang, ẩn tới khi nhận tiêu điểm, trỏ tới #main.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Thuộc tính vai trò và nhãn bổ sung nên dùng khi nào?",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ tự chế: bài không lần nào nói ARIA, role, aria-label, focus/outline, skip link. Người học không tra cứu được 'thuộc tính vai trò và nhãn bổ sung', và không biết mình vừa học nguyên tắc đầu tiên của ARIA.",
+      "nguon": null,
+      "de_xuat": "Giữ thuật ngữ gốc kèm tiếng Việt lần đầu: 'thuộc tính ARIA (role, aria-label)', 'viền tiêu điểm (focus outline)', 'liên kết bỏ qua (skip link)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thấy viền mặc định xấu thì thay bằng kiểu khác - đừng xoá.",
+      "loai": "su-pham",
+      "vi_sao": "Bài về cú pháp HTML/CSS nhưng không có một dòng mã nào: không cho thấy outline thay thế, :focus-visible (đúng lời giải cho tình huống nhà thiết kế chê viền khi bấm chuột), <label for>, alt, hay aria-label cho nút biểu tượng mà practicePrompt hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code CSS ':focus-visible { outline: 3px solid ...; outline-offset: 2px }' và một khối HTML nút biểu tượng có aria-label, mỗi khối có caption nói vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Một nhãn chỉ dành cho máy đọc màn hình, nói rõ nút này xoá cái gì",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án đúng dựa vào kỹ thuật (aria-label hoặc chữ ẩn trực quan) mà thân bài không dạy; list chỉ nói 'Nhãn cho mọi ô nhập, mô tả cho mọi ảnh'.",
+      "nguon": null,
+      "de_xuat": "Thêm vào list hoặc callout: nút chỉ có biểu tượng cần tên đọc được (aria-label) - kèm mã.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Công cụ tự động rất hữu ích nhưng chỉ bắt được khoảng một phần ba số vấn đề",
+      "loai": "nguon",
+      "vi_sao": "Con số không nguồn; các nghiên cứu hay trích dao động khoảng 30-57% tuỳ cách đếm. Đồng thời câu hỏi là 'nhanh nhất' trong khi chạy công cụ tự động mất vài giây - nhiễu đó khó bác chỉ bằng tốc độ.",
+      "nguon": null,
+      "de_xuat": "Ghi nguồn hoặc nói 'chỉ bắt được một phần'; đổi câu hỏi thành 'phép thử nào bắt được nhiều vấn đề thật nhất trong năm phút'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Chúng gần như miễn phí nếu làm từ đầu, và rất tốn kém nếu phải sửa lại một trang đã xong.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý lặp ở summary.keyIdea và closing[0]; realWorldExample chép lại comparison.right; callout sections[8] và quiz[3].explanation gần như cùng câu; explanation câu mở đầu chép callout sections[3].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và realWorldExample để thêm góc nhìn (vd. một ca thật chi phí sửa lại), bỏ câu trùng trong lời giải quiz.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[2]",
+      "quote": "Đủ tương phản giữa chữ và nền, và màu không bao giờ là cách duy nhất truyền tin.",
+      "loai": "su-pham",
+      "vi_sao": "Hai trong bốn việc 'chiếm phần lớn kết quả' (tương phản, nhãn/mô tả) chỉ được nêu một dòng, không có ngưỡng (4,5:1), không có cách kiểm; cơ chế máy đọc màn hình lấy tên phần tử từ đâu cũng không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nói máy đọc màn hình đọc cây truy cập (tên, vai trò) từ thẻ, nhãn, alt - nối bốn việc thành một cơ chế; nêu ngưỡng tương phản WCAG AA.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có khối code/exercise. Mission semantic-tags tồn tại và kiểm main chứa h1 cùng header/footer - khớp task."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Công cụ tự động rất hữu ích nhưng chỉ bắt được khoảng một phần ba số vấn đề — tỷ lệ vấn đề truy cập mà công cụ tự động bắt được theo nghiên cứu nào?",
+    "Một tỷ lệ đáng kể nam giới bị mù màu ở dạng nào đó. — nên nêu con số (khoảng 8% nam giới gốc Bắc Âu) kèm nguồn?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario nhà thiết kế chê viền tiêu điểm đi tới đúng bẫy thật (div gắn role nút vẫn không bấm được bằng phím) và feynman lối dốc vỉa hè cho trực giác 'làm cho một nhóm, lợi cho tất cả' rất tốt.",
+  "giong_van": "Tiếng Việt tự nhiên, heading là mệnh đề, nhưng thuật ngữ gốc (ARIA, focus, skip link) bị dịch thành cụm tự chế không kèm từ gốc và 'máy đọc'/'trình đọc màn hình' dùng lẫn."
+}

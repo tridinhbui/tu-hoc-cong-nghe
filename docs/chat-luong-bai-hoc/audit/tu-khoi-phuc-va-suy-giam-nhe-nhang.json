@@ -1,0 +1,145 @@
+{
+  "slug": "tu-khoi-phuc-va-suy-giam-nhe-nhang",
+  "id": 169,
+  "unit": "L011-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Nó phải chạm vào các phụ thuộc quan trọng thì mới có nghĩa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới làm sai: nếu mọi bản cùng kiểm một phụ thuộc chung (cơ sở dữ liệu) thì khi nó sập, mọi bản cùng báo hỏng, bộ cân bằng tải rút hết hoặc bộ điều phối khởi động lại hàng loạt, biến một sự cố phụ thuộc thành sập toàn hệ thống. Thực hành phổ biến tách liveness (chỉ kiểm tiến trình) và readiness, và cảnh giác kiểm tra sâu. quiz[2] khoá đáp án theo đúng khẳng định này.",
+      "nguon": null,
+      "de_xuat": "Nêu giới hạn: kiểm phụ thuộc cục bộ của bản đó, tách liveness/readiness, và nói điều xảy ra khi phụ thuộc chung sập.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Việc thử lại kéo dài thời gian phản hồi tới người dùng cuối một cách đáng kể",
+      "loai": "quiz",
+      "vi_sao": "Cầu dao trả lỗi ngay thay vì để lời gọi chờ - chính sections[9].steps[1].detail viết \"trả lỗi ngay thay vì giữ luồng chờ\", và bài loi-tung-phan-va-ngat-mach dạy cầu dao là để bên gọi không treo chờ. Nhiễu này cũng đúng; quiz[1].options[1] (phân biệt lỗi tạm thời với lỗi kéo dài) cũng gần với lời giải \"thử lại xử lý lỗi thoáng qua, cầu dao xử lý lỗi kéo dài\".",
+      "nguon": null,
+      "de_xuat": "Thay hai nhiễu bằng ngộ nhận thật, vd. \"thử lại không ghi được log\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Lựa chọn “Vì việc từ chối…” cũng là cơ chế thật và nó hỗ trợ cho lý do chính",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận nhiễu cũng đúng, trong khi câu hỏi \"Vì sao...\" không giới hạn. Thực ra giải phóng tài nguyên chính là cơ chế làm tải rơi hiệu quả, còn đáp án khoá chỉ nhắc lại kết luận.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án đúng thành cơ chế (không phí tài nguyên cho yêu cầu đã hết hạn) và thay nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao cơ chế tự khôi phục cũng cần được kiểm thử?",
+      "loai": "quiz",
+      "vi_sao": "Ý \"phải kích hoạt thử\" chỉ có ở closing, keyTakeaways và application; thân bài không dạy. Ngoài ra nhiễu \"có thể xung đột với nhau khi cùng kích hoạt\" và \"cấu hình dễ bị thay đổi... mà không ai để ý\" cũng là lý do thật để kiểm thử.",
+      "nguon": null,
+      "de_xuat": "Đưa nội dung kích hoạt thử (chaos/game day) vào thân bài, thay hai nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Tự động mở rộng đúng hướng nhưng nó mất vài phút để máy mới sẵn sàng",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận nhiễu \"Tự động mở rộng thêm máy\" đúng hướng, trong khi câu hỏi \"Nên thêm cơ chế nào?\" không giới hạn ở \"tác dụng ngay\".",
+      "nguon": null,
+      "de_xuat": "Thêm \"có tác dụng ngay lập tức\" vào câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[3]",
+      "quote": "Tải rơi có chủ đích: xử lý quá tải.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Tải rơi\", \"cầu dao ngắt mạch\", \"kiểm tra sức khoẻ\", \"thử lại có giãn cách và có ngẫu nhiên\" là dịch tự chế, không lần nào kèm thuật ngữ gốc (load shedding, circuit breaker, health check, exponential backoff, jitter) - người học không tra được tài liệu.",
+      "nguon": null,
+      "de_xuat": "Kèm thuật ngữ Anh ở lần xuất hiện đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "Mọi yêu cầu cùng chậm rồi cùng hết thời gian chờ - không ai được phục vụ mà tài nguyên vẫn bị tiêu hết.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: không giải thích vì sao quá tải làm mọi yêu cầu cùng chậm (hàng đợi dài ra, máy làm việc cho yêu cầu mà bên gọi đã bỏ). Cầu dao không nói ba trạng thái đóng/mở/nửa mở; tự thay máy không được giải thích. Các heading là nhãn.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn cơ chế hàng đợi khi quá tải và trạng thái cầu dao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Điều kiện để cả năm cơ chế này đáng tin",
+      "loai": "bien-tap",
+      "vi_sao": "Số cơ chế không nhất quán: opening/keyTakeaways nói bốn (thử lại, cầu dao, kiểm tra sức khoẻ, tự thay máy), list sections[2] gồm bốn khác (có tải rơi), diagram bốn lớp khác, closing nói năm.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một danh sách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "Mỗi lần thử lại chờ min(100 ms nhân 2 mũ lần thử, trần 1000 ms)",
+      "loai": "quiz",
+      "vi_sao": "Task đọc ra nguyên công thức và hint ghi luôn goc * 2 ** lan và Math.min: bài tập là chép công thức. Bài có mã nhưng quiz không có câu đọc mã.",
+      "nguon": null,
+      "de_xuat": "Cho starter thiếu trần hoặc thiếu jitter để người học tự nhận ra hệ quả, thêm câu dự đoán đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: 100/150/225/400/375/600 - khác expectedOutput, trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in đúng expectedOutput; tính tay min(100*2^n,1000)*(0,5+0,5r) khớp."
+    },
+    {
+      "where": "sections[10] sim.mission",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "two-az-lb có trong lib/tools/mission-ids.json và lib/tools/cloud/missions.ts; có bước sập khu (outageAz)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nó phải chạm vào các phụ thuộc quan trọng thì mới có nghĩa. — cần đối chiếu hướng dẫn health check hiện hành (vd. bài về health check của AWS Builders' Library, tài liệu liveness/readiness của Kubernetes) về rủi ro kiểm tra sâu phụ thuộc chung."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "loi-tung-phan-va-ngat-mach",
+      "noi_dung": "Bài đó dạy cầu dao để bên gọi không treo chờ dịch vụ chậm (trả lỗi ngay); quiz[1] ở đây coi \"thử lại kéo dài thời gian phản hồi\" là phương án sai cho câu hỏi cầu dao giải quyết gì."
+    }
+  ],
+  "diem_manh": "Flow một yêu cầu thanh toán đi qua từng lớp tự bảo vệ gắn mỗi cơ chế với đúng loại hỏng nó xử lý.",
+  "giong_van": "Câu ngắn, rõ, nhưng thuật ngữ dịch tự chế không kèm gốc (\"tải rơi\") và heading là nhãn."
+}

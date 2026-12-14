@@ -1,0 +1,127 @@
+{
+  "slug": "ke-hoach-cai-tien-mot-quy-trinh-mua-hang-nho",
+  "id": 2158,
+  "unit": "L097-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Nửa số đề nghị, chọn ngẫu nhiên ngay từ đầu tuần đầu",
+      "loai": "quiz",
+      "vi_sao": "Chia ngẫu nhiên một nửa là thiết kế thử nghiệm có đối chứng chặt hơn đáp án đúng (một nhóm tự chọn so với phần còn lại, dễ lệch vì nhóm khác nhau); explanation bác nó bằng lý do vận hành ('nhiều người phải đổi cách làm') chứ không phải vì nó sai, nên một người hiểu thử nghiệm có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật về phạm vi, vd. 'Chọn nhóm vốn duyệt nhanh nhất để thấy kết quả rõ', và giữ một câu trong explanation nói đối chứng ngẫu nhiên tốt hơn nhưng nặng cho thử nghiệm hai tuần.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Phần trăm giảm = (số cũ − số mới) ÷ số cũ.",
+      "loai": "quiz",
+      "vi_sao": "Cách tính phần trăm giảm được kiểm ở quiz[2] và practicePrompt nhưng thân bài không dạy; chỉ có ở keyTakeaways và một nhãn lựa chọn trong scenario.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph hoặc callout một ví dụ 6 → 4 ngày: giảm 2 ngày, chia cho mốc cũ 6 ra khoảng 33%, và cái bẫy chia cho số mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[1].label",
+      "quote": "Duyệt gần song song",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ mô hình duyệt lần lượt so với song song, nhưng thay đổi bài chọn (realWorldExample, scenario) là biểu mẫu giảm việc bị trả lại hỏi bổ sung; cơ chế thật được dạy - thời gian chờ và vòng trả lại - không có trên hình.",
+      "nguon": null,
+      "de_xuat": "Thêm một series hoặc tham số 'tỷ lệ bị trả lại' (mỗi lần trả lại thêm một vòng chờ), hoặc thay chart bằng flow cho thấy vòng trả lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Sau hai tuần, nhóm thử duyệt trung bình 4 ngày thay vì 6.",
+      "loai": "su-pham",
+      "vi_sao": "Mốc 6 ngày là trung bình chung, còn 4 ngày là của riêng nhóm thử; bài không nói phải so với mốc của chính nhóm đó hay với nhóm giữ cách cũ cùng kỳ, và không nêu vì sao hai tuần ít đơn dễ cho kết quả may rủi (chỉ lộ ở nhánh xấu của scenario).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn 'So với cái gì': mốc trước của cùng nhóm, nhóm cách cũ cùng hai tuần, và số đơn tối thiểu trước khi kết luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[4]",
+      "quote": "Bước 5 - So số ngày trước và sau; giữ, chỉnh hoặc bỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "Năm bước lặp ở diagram, comparison, summary.formula, keyTakeaways và khối list cuối; list đứng sát closing, hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nói vì sao đổi một thứ mỗi lần mới đọc được kết quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: đề nghị nhỏ, chờ lâu",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; chart, comparison, callout, scenario nối nhau không có heading mệnh đề dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading trước chart (vd. 'Thời gian mất ở chỗ chờ, không ở chỗ ký') và trước callout (vd. 'Hỏi vì sao một bước tồn tại trước khi bỏ').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì AI chỉ vẽ được sơ đồ có dưới năm bước",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật, loại ngay; tương tự quiz[3] 'Số lần bạn dùng AI trong hai tuần thử nghiệm' và quiz[1] 'Bỏ bước đó và bước sau nó cho quy trình gọn gấp đôi'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, vd. 'Vì quy trình nhỏ ít bước nên AI không gợi ý sai' hay chỉ số 'số bước bị bỏ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Số ngày duyệt của nhóm thử giảm",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ thực tế dạy 'đo trước và sau' nhưng không đưa con số trước/sau nào.",
+      "nguon": null,
+      "de_xuat": "Ghi số cụ thể, vd. 'từ 6 xuống 4 ngày trên 12 đơn', ghi rõ là minh hoạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: (6−4)/6 = 0,333; (6−4)/4 = 0,5; 6−4 = 2; 4/6 = 0,667 - khớp mọi chú thích trong phương án."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: (8−6)/8 = 0,25; (8−6)/6 = 0,333; 6/8 = 0,75 - khớp."
+    },
+    {
+      "where": "sections[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính hai biểu thức chart ở x = 1 và 8 với wait 0,5/1,5/4 và overlap 0/70/100: không NaN/Infinity; overlap 100 cho đường phẳng bằng wait."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý thời gian chờ chiếm phần lớn chứ không phải thời gian ký được nêu rõ, và câu tính phần trăm giảm có nhiễu mang đúng phép tính sai sinh ra nó.",
+  "giong_van": "Câu ngắn, dễ hiểu, ví dụ đường đi làm gần gũi, nhưng chỉ một heading và lặp năm bước ở nhiều trường."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "du-an-nho-hop-thu-gon-trong-mot-buoi",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Không có lỗi sai (20/23 ≈ 87% trong aiLab và mọi phép đếm quiz đều khớp), nhưng thân bài chỉ có hai đoạn văn hai câu: 'bắt nhầm/bỏ sót' và cách thử quy tắc trên thư cũ chỉ được nêu tên, không chỉ cách làm. Năm bước lặp lại ở diagram, flow, list, comparison, summary và keyTakeaways, còn vài phương án nhiễu gần như vô lý ('Những việc của đồng nghiệp', 'Giúp bạn quên lỗi')."
+  }
+]

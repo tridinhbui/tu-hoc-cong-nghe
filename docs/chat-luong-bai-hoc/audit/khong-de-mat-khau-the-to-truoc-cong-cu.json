@@ -1,0 +1,102 @@
+{
+ "slug": "khong-de-mat-khau-the-to-truoc-cong-cu",
+ "id": 2437,
+ "unit": "L125-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 2,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 58.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[3].question",
+   "quote": "Bạn lỡ dán mật khẩu vào một luồng rồi mới nhận ra. Việc đầu tiên nên làm?",
+   "loai": "quiz",
+   "vi_sao": "Không khối nào trong sections dạy phải làm gì khi đã lỡ dán mật khẩu (đổi ngay, báo IT, vì sao xoá ô không đủ); ý này chỉ có ở keyTakeaways[3]. Câu hỏi kiểm khái niệm chưa dạy.",
+   "nguon": null,
+   "de_xuat": "Làm giàu callout sections[6] hoặc paragraph sections[4]: mật khẩu đã dán coi như đã lộ vì còn trong lịch sử phiên bản/nhật ký; đổi ngay và báo người phụ trách.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].items[3]",
+   "quote": "Khoá kết nối hay mã truy cập của hệ thống công ty, trừ khi IT bảo bạn dùng và chỉ dùng theo cách họ chỉ.",
+   "loai": "ky-thuat",
+   "vi_sao": "Heading ngay trên nói 'Bốn loại dữ liệu không bao giờ dán vào luồng' rồi mục thứ tư lại có ngoại lệ - tự mâu thuẫn. Bài cũng không nói 'cách đúng' là gì: các công cụ tự động thường có kho thông tin xác thực hoặc kết nối đăng nhập (OAuth) mà công cụ tự giữ, khác với dán vào ô văn bản.",
+   "nguon": null,
+   "de_xuat": "Sửa heading thành 'không bao giờ dán vào ô văn bản của luồng', và nêu nơi đúng: mục kết nối/thông tin xác thực của công cụ do IT cấp.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[0]",
+   "quote": "Xin quyền chỉ thêm dòng vào đúng bảng đó",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài dạy (cả flow.steps[1].detail 'chỉ thêm dòng') như thể quyền chỉ-thêm-dòng luôn có sẵn. Bảng tính phổ biến như Google Sheets chỉ có Người xem/Người nhận xét/Người chỉnh sửa; quyền chỉ thêm tồn tại ở một số hệ thống (danh sách SharePoint, biểu mẫu, cơ sở dữ liệu) chứ không phổ quát. Người học có thể xin một quyền không có.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu vào flow.steps[1].detail: nếu công cụ không có quyền chỉ thêm, dùng biểu mẫu hoặc một bảng riêng chỉ để luồng ghi.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].text",
+   "quote": "Lý do là luồng được nhiều người xem, sao chép và lưu lịch sử. Một mật khẩu dán vào đó sẽ đi theo luồng tới bất cứ nơi nào luồng đi.",
+   "loai": "su-pham",
+   "vi_sao": "Đây là phần cơ chế duy nhất của bài, hai câu. Không giải thích luồng xác thực bằng gì nếu không dùng mật khẩu (tài khoản riêng cho luồng, kết nối đăng nhập, quyền chia sẻ), dù tiêu đề hứa 'thay bằng gì'; quiz[1] và quiz[4] dùng 'tài khoản dùng cho luồng', 'kết nối do họ quản lý' mà bài chưa định nghĩa.",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph này: một mật khẩu là toàn quyền của một người, còn một kết nối/quyền chia sẻ là phạm vi hẹp, gắn với luồng, thu hồi riêng được.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[1]",
+   "quote": "Nhờ kế toán trưởng hoặc IT thiết lập kết nối do họ quản lý",
+   "loai": "quiz",
+   "vi_sao": "Khái niệm 'kết nối' thanh toán do người quản lý thẻ thiết lập không được dạy trong thân bài; nhiễu 'Chụp ảnh thẻ gửi vào ô mô tả' và 'Chia số thẻ thành hai phần' gần như vô nghĩa với người đi làm.",
+   "nguon": null,
+   "de_xuat": "Thay nhiễu bằng sai lầm thật, ví dụ 'Lưu số thẻ trong trình quản lý mật khẩu cá nhân rồi dán khi luồng hỏi'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].lines[0]",
+   "quote": "Đừng xin chìa khoá chính; xin một tấm thẻ hẹp, ghi lại và thu hồi được.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng feynman.oneLiner 'Đừng xin chìa khoá chính; xin một tấm thẻ chỉ mở đúng cánh cửa luồng cần.' và summary.keyIdea; câu mở đầu, scenario và realWorldExample cũng là cùng một tình huống (mượn mật khẩu để đọc bảng, IT cấp quyền xem, thu hồi trong một thao tác).",
+   "nguon": null,
+   "de_xuat": "Cho closing một góc mới (quyền là thứ có ngày hết hạn) và đổi realWorldExample sang tình huống khác (thẻ, giấy tờ).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Bốn loại dữ liệu không bao giờ dán vào luồng",
+   "loai": "su-pham",
+   "vi_sao": "Đây là heading duy nhất của bài; flow, callout, scenario, comparison, closing nối nhau không có heading nên đọc riêng heading không ra dàn ý.",
+   "nguon": null,
+   "de_xuat": "Đổi một khối lặp ý (comparison sections[8]) thành paragraph có cụm in đậm nêu luận điểm.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "Xin quyền chỉ thêm dòng vào đúng bảng đó — các công cụ bảng tính/tự động người học hay dùng (Google Sheets, Excel/OneDrive, Airtable, SharePoint) có quyền chỉ-thêm-dòng không, ở 2026-11?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Đặt đúng nguyên tắc quyền tối thiểu và thu hồi được qua tình huống có thật ở văn phòng, có scenario phân nhánh hợp lý.",
+ "giong_van": "Giọng nói chuyện, câu ngắn tự nhiên, nhưng một ý (chìa khoá chính so với thẻ hẹp) được lặp ở năm trường khác nhau."
+}

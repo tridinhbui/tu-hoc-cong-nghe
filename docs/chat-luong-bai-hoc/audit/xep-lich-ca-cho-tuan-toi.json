@@ -1,0 +1,135 @@
+{
+  "slug": "xep-lich-ca-cho-tuan-toi",
+  "id": 2090,
+  "unit": "L091-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].parts[1].options[1].text",
+      "quote": "Mai nghỉ thứ Bảy, Nam chỉ làm ca sáng, và nghỉ ít nhất 11 tiếng giữa hai ca.",
+      "loai": "thoi-diem",
+      "vi_sao": "Bộ luật Lao động 2019 (Điều 109 khoản 2, theo hiểu biết của người audit, chưa mở văn bản) quy định người làm theo ca được nghỉ ít nhất 12 giờ trước khi chuyển sang ca khác. Bài đưa 11 tiếng làm 'luật quán' mẫu cho người học Việt Nam chép lại; nếu mức luật định là 12 giờ thì luật mẫu này thấp hơn mức tối thiểu, và callout dặn hỏi nhân sự không sửa được con số đã được khen là 'good'. Cùng con số xuất hiện ở realWorldExample ('nghỉ ít nhất mười một tiếng giữa hai ca').",
+      "nguon": null,
+      "de_xuat": "Tra Điều 109 BLLĐ 2019; nếu đúng 12 giờ thì đổi mọi chỗ 11 tiếng thành 12 tiếng (hoặc ghi rõ là ví dụ, mức luật định là 12 giờ).",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Thừa 2 lượt, vì 2 + 3 = 5 và 5 × 7 = 33 nên đã đủ",
+      "loai": "quiz",
+      "vi_sao": "Phép tính ghi trong phương án sai (5 × 7 = 35, không phải 33) và câu tự mâu thuẫn ('Thừa 2 lượt' rồi 'đã đủ'). Đây không phải sai lầm người học thật mắc (AGENTS.md luật 3) mà là nhiễu vô nghĩa bị loại ngay; cùng câu có thêm 'AI luôn xếp đủ số lượt ca' cũng hiển nhiên sai, nên câu bốn phương án còn hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật có số học đúng, ví dụ 'Đủ, vì 33 ≥ 7 × (2 + 3) − 2 cho phép lệch hai ca' hoặc nhầm 2 × 3 × 7 = 42.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Đường này cho thấy cùng một ngày mà giờ đông cần gấp ba số người giờ vắng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Dữ liệu biểu đồ có tối đa 4 và tối thiểu 2 người, tức gấp đôi chứ không gấp ba; biểu đồ là kind 'bar' nhưng chú thích gọi là 'Đường'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Cột cho thấy ... giờ đông cần gấp đôi số người giờ vắng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì có lý do thì bảng chạy nhanh hơn",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu ('Vì có lý do thì bảng chạy nhanh hơn', 'Vì lý do AI viết ra là sự thật') là nhiễu vô nghĩa ngắn 30–35 ký tự cạnh đáp án đúng 56 ký tự, vừa vi phạm luật 4 vừa luật 6 (đáp án dài nhất rõ rệt). Việc yêu cầu AI ghi lý do từng ca cũng không được dạy trong thân bài; aiLab chỉ dạy cột đếm và ghi chú thiếu.",
+      "nguon": null,
+      "de_xuat": "Viết hai nhiễu là sai lầm thật cùng độ dài, và thêm một câu trong thân bài về việc đòi AI ghi lý do/ràng buộc áp dụng cho từng ô.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bảng đẹp chưa chắc là bảng đủ người",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; sau nó là chuỗi chart → aiLab → comparison → callout → scenario → list → closing không có heading dẫn lập luận. Cơ chế vì sao AI bỏ sót ràng buộc (sinh bảng trông hợp lý, không tự đếm lại) chỉ được nêu một câu, không giải thích; khái niệm ràng buộc cứng/mềm, phủ ca theo khung giờ không được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm 2–3 heading dạng mệnh đề và một đoạn giải thích vì sao bảng sinh ra không tự thoả ràng buộc đếm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết số người tối thiểu cho từng khung giờ trong tuần.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước đứng liền khối closing (hai khối liệt kê liền nhau, chuẩn mục 2 luật 1) và lặp lại gần nguyên văn diagram, summary.formula, keyTakeaways[0] và comparison; cùng ý 'AI xếp nháp, bạn đếm lại' xuất hiện ở whyItMatters, lead, summary, keyTakeaways và closing.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói hệ quả; viết closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_manual.text",
+      "quote": "Bạn đổi Hoa sang người khác nhưng người đó lại có ca sáng thứ Sáu ngay trước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Người thay vào ca sáng thứ Bảy mà có ca sáng thứ Sáu thì nghỉ khoảng 16–24 tiếng, không vi phạm luật nghỉ giữa hai ca; nhánh 'bad' không chỉ ra được lỗi thật.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'người đó lại có ca tối thứ Sáu ngay trước'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[1].text",
+      "quote": "và ca sáng thứ Bảy của Nam bị xếp sang ca tối.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ca 19h-21h thứ Bảy liệt kê Hoa, Lan, Mai, Tú, không có Nam, nên câu giải thích không khớp bảng nó mô tả.",
+      "nguon": null,
+      "de_xuat": "Thêm Nam vào danh sách hoặc bỏ vế về Nam.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Thêm phần chúc tuần mới vui vẻ vào bảng cho thân thiện",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, bị loại ngay, không phải sai lầm người học thật mắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Nhờ AI tự kiểm bảng vừa xếp rồi đăng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có khối mã. Tính lại bằng python3: 7 × (2 + 3) = 35, nên 33 lượt thiếu 2 — khoá đúng; phương án 0 ghi 5 × 7 = 33 là sai số học."
+    },
+    {
+      "where": "sections[4].data",
+      "ket_qua": "lech",
+      "ghi_chu": "max 4, min 2 → gấp đôi, caption ghi gấp ba."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "nghỉ ít nhất mười một tiếng giữa hai ca — Bộ luật Lao động 2019 Điều 109 có quy định nghỉ tối thiểu 12 giờ trước khi chuyển ca không, và còn hiệu lực ở 2026-11?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống quán cà phê cụ thể, aiLab dạy đúng ba thành phần của yêu cầu (số người theo khung giờ, ràng buộc đích danh, cột đếm) và scenario có nhánh sai hợp lý.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ một heading và ý 'AI xếp nháp, bạn đếm' lặp ở năm trường."
+}

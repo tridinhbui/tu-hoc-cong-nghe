@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "truyen-thong-du-an-cuoi-chien-dich-noi-bo-tron-mot-thang",
+    "where": "quiz[0].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Người audit đọc nhầm quiz[3]: đáp án đúng (index 2) dài 53 ký tự, còn phương án ngắn nhất là distractor index 1 (51 ký tự), nên quiz[3] KHÔNG phải ca 'đúng = ngắn nhất'. Thực tế đáp án đúng là ngắn nhất duy nhất ở 3/5 câu (quiz[0], quiz[2], quiz[4]); chiến lược 'chọn ngắn nhất' đạt 60%, không phải 80%. Ở quiz[1] và quiz[3] đáp án đúng nằm giữa. Vẫn là dấu hiệu thật: quiz[0] 44 so với 58-62 (lệch -21% so với trung bình 55,75, ngoài dải ±20% của quy tắc 6) và quiz[2] 46 so với 58-62 có khoảng cách lớn; quiz[4] chỉ là gần-hoà (51 so với 53). Với 5 câu, P(>=3 ngắn nhất | p=0,25) ~ 10%, nên ở cấp một bài đây là tín hiệu vừa phải chứ không phải mức High.",
+    "bang_chung": "Độ dài (đúng*): q0 [58,62,59,44*]; q1 [56*,65,66,43]; q2 [58,46*,61,62]; q3 [65,51,53*,64]; q4 [66,66,53,51*]. Đúng=ngắn nhất duy nhất: q0,q2,q4 = 3/5. P(X>=3), Bin(5,0.25) = 0.0879+0.0146+0.0010 = 0.104."
+  },
+  {
+    "slug": "truyen-thong-du-an-cuoi-chien-dich-noi-bo-tron-mot-thang",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'AI không nhớ giữa các cuộc trò chuyện.' được nói tuyệt đối và sai với các trợ lý phổ biến tại 2026-11: Claude bật bộ nhớ mặc định cho Free/Pro/Max/Ultra; ChatGPT tham chiếu toàn bộ cuộc trò chuyện cũ từ 04/2025 và có bản nhẹ cho Free từ 06/2025. Thân bài không có câu nào giới hạn hay giải thích phép đơn giản hoá này. Tuy nhiên đây là một câu phụ trong explanation, dùng để bác distractor index 1; distractor đó vẫn sai vì lý do khác (bảng soát sự thật không làm AI nhớ), và thông điệp chính của bài (đưa lại dữ kiện cứng, soát trước khi đăng) vẫn đúng. Nên mức Medium hơn là High. Sửa bằng cách nói đừng dựa vào bộ nhớ của AI vì nó có thể tắt và không bảo đảm nhớ đúng.",
+    "bang_chung": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context - Free, Pro, Max, Ultra: memory 'on by default'. https://openai.com/index/memory-and-new-controls-for-chatgpt/ - 'now references all your past conversations' (10/04/2025)."
+  }
+]

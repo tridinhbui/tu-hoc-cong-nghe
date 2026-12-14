@@ -1,0 +1,139 @@
+{
+  "slug": "tong-on-chang-web",
+  "id": 220,
+  "unit": "L016-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Cây tài liệu và công cụ nhà phát triển",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng xoay quanh cây tài liệu (DOM), nhưng cụm 'cây tài liệu' không xuất hiện ở bất kỳ khối nào của thân bài, kể cả keyTakeaways; khái niệm này chỉ được dạy ở bài 201 và 203. Bài tổng ôn tự nói nó 'không nhắc lại mười chín bài', nên người học chỉ đọc bài này không có căn cứ trong bài để chọn.",
+      "nguon": null,
+      "de_xuat": "Mở rộng đoạn sections[2] hoặc callout sections[4] (không thêm khối) bằng một câu nối: HTML được trình duyệt dựng thành cây tài liệu trong bộ nhớ, và chặng sau mã lệnh thao tác lên chính cây đó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Khi nào dùng lưới và khi nào dùng flexbox?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ liệt kê 'flexbox, lưới' như tên chủ đề trong conceptTable; tiêu chí một chiều / hai chiều chỉ có ở keyTakeaways[2]. Tương tự quiz[3] (mở thẻ phần tử, đọc bảng quy tắc CSS) chỉ có ở keyTakeaways[3]. Ba trên năm câu quiz hỏi điều thân bài này không dạy lại.",
+      "nguon": null,
+      "de_xuat": "Thêm vào nội dung các khối hiện có (vd. def của dòng 'Hình thức' và 'Khi hỏng' trong conceptTable, hoặc đoạn sections[8]) một câu cho mỗi ý: lưới cho hai chiều / flexbox cho một chiều; lệch bố cục thì quan sát ở thẻ phần tử trước.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "đúng định nghĩa mục tiêu dùng được ở bài 20",
+      "loai": "nguon",
+      "vi_sao": "Bài 20 (on-tap-chang-lap-trinh) không định nghĩa 'mục tiêu dùng được'; nó chỉ dẫn lại 'như bài về mục tiêu học đã nói'. Định nghĩa nằm ở muc-tieu-hoc-va-cach-do-tien-bo (Chặng 1, Bài 7, id 268). Tham chiếu sai bài khiến người học tra lại không tìm thấy.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'đúng định nghĩa mục tiêu dùng được ở bài Mục tiêu học và cách đo tiến bộ (Chặng 1)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "tạo một tệp mới tên about.html có tiêu đề và một đoạn giới thiệu bản thân",
+      "loai": "su-pham",
+      "vi_sao": "Nhiệm vụ about-page trong lib/tools/editor/missions.ts chỉ kiểm about.html khác rỗng và index.html có liên kết tới about.html; tiêu đề và đoạn giới thiệu không được kiểm, gõ một ký tự cũng qua. Đồng thời bài gọi đây là 'phép thử trung thực' của cả chặng nhưng khối thực hành duy nhất chỉ chạm kỹ năng liên kết của bài 204, không chạm CSS, bố cục, truy cập hay thích ứng.",
+      "nguon": null,
+      "de_xuat": "Viết lại task cho khớp đúng điều mission kiểm, hoặc chọn/viết một mission tổng hợp hơn (thẻ ngữ nghĩa + viewport/media query + liên kết) cho bài tổng ôn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Đó là dịch vụ mà nhiều người vẫn đang trả tiền để thuê",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp nguyên văn giữa các trường: câu này có ở cả realWorldExample.description và sections[8]; 'Chặng này là lần đầu bạn tạo ra thứ' mở cả whyItMatters lẫn lead; 'Gần như mọi bài trong chặng đều là một dạng của cùng một ý tưởng' ở cả explanation lẫn sections[2]; lời khuyên 'dựng và đưa lên mạng một trang hồ sơ, không mở lại tài liệu' xuất hiện ở comparison, keyTakeaways[4], summary.action, application và practicePrompt.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu ở vị trí sau để thêm góc nhìn (vd. realWorldExample nêu một trang cụ thể và tiêu chí kiểm chứng; whyItMatters nói vì sao ôn bằng tạo ra chứ không lặp lead).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Sợi chỉ xuyên suốt",
+      "loai": "bien-tap",
+      "vi_sao": "Ba heading 'Sợi chỉ xuyên suốt' → 'Bốn nhóm của chặng' → 'Phép thử trung thực' là nhãn, đọc riêng không ra được mạch lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. 'Mười chín bài là một ý: nội dung tách khỏi hình thức, người dùng được chọn', 'Đọc lại chỉ luyện nhận ra, dựng lại mới luyện tạo ra'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6]",
+      "quote": "Nhìn lại cấu trúc",
+      "loai": "su-pham",
+      "vi_sao": "Phần lõi của bài là một list năm ý và một conceptTable chỉ liệt kê tên chủ đề kèm số bài; không ý nào được giải thích lại cơ chế (cascade/độ ưu tiên, mô hình hộp, rem so với px). Cái 'vì sao' duy nhất là callout 'không có phần thưởng tức thì'. Với bài tổng ôn thì ổn về độ dài, nhưng chiều sâu ở mức nêu chứ không giải thích.",
+      "nguon": null,
+      "de_xuat": "Cho mỗi dòng conceptTable một câu 'cơ chế cần nhớ' thay vì danh sách tên chủ đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "thẻ ngữ nghĩa không đổi gì trên màn hình",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá: nav, main, section, article không có kiểu hiển thị riêng, nhưng h1, strong, em, button, ul có kiểu mặc định của trình duyệt. Câu đúng cho nhóm thẻ bố cục ngữ nghĩa, không đúng cho 'thẻ ngữ nghĩa' nói chung.",
+      "nguon": null,
+      "de_xuat": "Viết 'các thẻ như nav, main, article không đổi gì trên màn hình'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "vì đó là chỗ mọi lỗi mã lệnh hiện ra",
+      "loai": "ky-thuat",
+      "vi_sao": "Lỗi bị try/catch nuốt, hoặc lỗi logic không ném ngoại lệ, không hiện ở bảng điều khiển; 'mọi lỗi' là nói quá.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'chỗ lỗi chưa được bắt hiện ra'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Đơn vị tương đối tôn trọng cỡ chữ người dùng đã chọn trong trình duyệt",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ Anh phổ biến bị thay hoàn toàn bằng từ Việt mà không kèm gốc trong bài: đơn vị tương đối (rem/em), thẻ phần tử (Elements), bảng điều khiển (Console), cây tài liệu (DOM), lưới (grid), suy giảm êm (graceful degradation), viền tiêu điểm (focus outline). Nhất quán với các bài trong chặng nhưng trái chuẩn mục 6; với bài tổng ôn, đây là chỗ tốt để nối tên Việt với tên người học sẽ gặp trong công cụ.",
+      "nguon": null,
+      "de_xuat": "Kèm từ gốc ở lần xuất hiện đầu: 'đơn vị tương đối (rem, em)', 'thẻ phần tử (Elements)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise. Đọc định nghĩa mission about-page trong lib/tools/editor/missions.ts: chỉ kiểm about.html khác rỗng và index.html liên kết tới about.html; mission có trong lib/tools/mission-ids.json."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bảng feynman nối từng quyết định trên trang với người được tôn trọng và hệ quả khi bỏ qua, đúng sợi chỉ bài muốn dạy; mọi tham chiếu số bài 201–219 trong conceptTable khớp kho.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng nói với đồng nghiệp, nhưng nhiều câu lặp nguyên văn giữa các trường và thuật ngữ Anh bị Việt hoá hoàn toàn."
+}

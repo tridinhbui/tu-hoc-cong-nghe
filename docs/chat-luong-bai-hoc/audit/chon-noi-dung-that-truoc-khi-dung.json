@@ -1,0 +1,124 @@
+{
+  "slug": "chon-noi-dung-that-truoc-khi-dung",
+  "id": 2522,
+  "unit": "L134-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].segments[1].text",
+      "quote": "Gọi 0900 123 456 để đặt bánh, hoặc nhắn tin bất cứ lúc nào.",
+      "loai": "dap-an",
+      "vi_sao": "Bảng thông tin trong task chỉ có số điện thoại; \"nhắn tin bất cứ lúc nào\" là một cam kết AI tự thêm (cùng loại với \"giao miễn phí\"), nhưng đoạn này không có trường error. Người học áp dụng đúng quy tắc của bài (callout sections[7]: \"nó có trong bảng của tôi không?\") đánh dấu câu này sẽ nhận nhãn báo động sai (spotFalse trong AiLabBlock.tsx). Chưa làm trượt bài vì SpotErrorLab cho phép một lần đánh dấu sai, nhưng khoá dạy ngược lại chính bài.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm error cho đoạn này (\"Bảng không nói gì về nhận tin bất cứ lúc nào; AI tự hứa trả lời 24/7\"), hoặc sửa text thành \"Gọi 0900 123 456 để đặt bánh.\" để nó thật sự khớp bảng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Nó không có quyền xem hồ sơ kinh doanh hay mạng xã hội của chị",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: công cụ AI bật tìm kiếm web có thể đọc trang mạng xã hội công khai của tiệm (bài du-an-tro-ly-nghien-cuu-bang-ai dạy đúng điều này). Đáp án vẫn đúng vì câu hỏi tả AI dựng trang khi chưa được đưa gì, nhưng lời giải nên giới hạn điều kiện, và nhắc rằng thông tin AI tìm được trên mạng cũng có thể đã cũ nên vẫn phải đối chiếu bảng.",
+      "nguon": null,
+      "de_xuat": "Viết \"Công cụ dựng trang thường không tra cứu tiệm của chị; kể cả khi AI tìm được trang mạng xã hội, thông tin ở đó có thể đã cũ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bảng thông tin thật",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài là nhãn, không phải mệnh đề; trực giác thợ in danh thiếp nằm trong feynman sections[1] (bị gập).",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. \"Thiếu thông tin thì AI lấp bằng chữ trông thật\" và thêm heading cho bước đối chiếu sau khi dựng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Viết một lần, dùng cho mọi phần của trang, và khi thông tin đổi thì sửa ở một chỗ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao AI bịa (sinh chữ có xác suất cao, khuôn \"trang liên hệ đầy đủ\") và vì sao phải rà cả trang khi một số lệch (AI viết lại có thể đổi số khác) chỉ có trong explanation câu mở đầu, quiz[0].explanation, quiz[3].explanation và nhánh scenario; thân bài hiển thị chỉ mô tả bảng.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading giải thích từng bước vì sao AI điền giá trị trông thật khi thiếu dữ liệu, và vì sao mỗi lần AI viết lại cần đối chiếu lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Đưa thông tin thật trước; thiếu thì ghi \"chưa có\".",
+      "loai": "bien-tap",
+      "vi_sao": "closing lặp keyTakeaways[1]-[2], flow steps[1] và quiz[2] gần như nguyên câu (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn, vd. bảng này còn dùng lại mỗi lần đổi giá hay giờ mở cửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Chỉ dùng thông tin trong bảng; thiếu gì thì ghi \"chưa có\", đừng tự thêm",
+      "loai": "su-pham",
+      "vi_sao": "Ghi \"chưa có\" lên trang công khai là lạ với khách; practicePrompt lại dạy cách tốt hơn (\"liên hệ để biết\"). Hai lời khuyên không thống nhất về chữ hiện ra trên trang.",
+      "nguon": null,
+      "de_xuat": "Nói rõ \"chưa có\" là đánh dấu trong bảng cho người làm, còn trên trang thì thay bằng câu hướng khách liên hệ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].segments[5].error",
+      "quote": "AI điền một địa điểm có thật nhưng không phải của tiệm.",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng không ghi địa chỉ nên bài không biết địa điểm đó không phải của tiệm; lý do đúng là mọi địa chỉ ở đây đều do AI tự thêm.",
+      "nguon": null,
+      "de_xuat": "Viết \"Bảng không ghi địa chỉ; mọi địa chỉ ở đây đều do AI tự thêm, dù nghe như một nơi có thật\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Bản nháp có giờ mở cửa \"8h-20h\"",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng chuỗi giờ \"8h-20h\" là giờ AI bịa ở realWorldExample nhưng là giờ đúng trong bảng ở quiz[3], còn aiLab và scenario dùng 7h-19h; người học dễ lẫn.",
+      "nguon": null,
+      "de_xuat": "Dùng một bộ giờ thống nhất cho tiệm của chị Hoa trong mọi khối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; đã đọc kỹ các khối aiLab/scenario (đồ thị scenario không có ngõ cụt hay vòng lặp)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nó không có quyền xem hồ sơ kinh doanh hay mạng xã hội của chị — công cụ dựng trang bằng AI phổ biến ở 2026-11 có bật tìm kiếm web mặc định không, và có đọc được trang mạng xã hội công khai của tiệm không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-an-tro-ly-nghien-cuu-bang-ai",
+      "noi_dung": "Bài kia dạy \"Các công cụ AI giờ có chế độ tìm kiếm web\" đọc trang hiện tại; bài này khẳng định không điều kiện rằng AI không tra cứu tiệm và không xem được mạng xã hội của chị."
+    }
+  ],
+  "diem_manh": "Khối spotError cho người học tự bắt chữ AI bịa trong một bản nháp thật, và scenario cho thấy AI viết lại có thể âm thầm đổi \"nghỉ Chủ nhật\" — đúng sai lầm người học sẽ gặp.",
+  "giong_van": "Câu ngắn, ví dụ thợ in danh thiếp dễ hiểu, tiếng Việt tự nhiên; mạch có một heading nhãn và lặp ý giữa closing, keyTakeaways, flow."
+}

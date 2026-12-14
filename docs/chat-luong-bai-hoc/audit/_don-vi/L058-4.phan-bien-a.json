@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tong-ket-quy-trinh-dung-ai-cho-nguoi-viet-ma",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng ở điểm cốt lõi: explanation khẳng định cả ba phương án nhiễu 'đều gắn với một thế hệ mô hình cụ thể', nhưng openingOptions[3] (nhận biết dấu hiệu câu trả lời bị bịa) không gắn với thế hệ nào theo chính chặng này. Bài chong-ai-bia-thu-vien-va-ham (id 1273) dạy dấu hiệu bịa suy ra từ cơ chế ('càng vừa vặn thì càng nghe hợp lý'; tên khớp hoàn hảo 'có xác suất cao mà không cần phải có thật'), cùng dấu hiệu ở phía kho gói (gói mới đăng, ít lượt tải, không có kho mã) - chẳng cái nào đổi theo thế hệ mô hình. Bài ai-lam-duoc-gi-va-khong-lam-duoc-gi nói bịa 'không phải lỗi sẽ được vá: nó là hệ quả trực tiếp của cách mô hình hoạt động', và sections[5] của chính bài này xếp câu về cơ chế vào cột 'Không có hạn'; thứ có hạn là 'mức độ hay bịa đặt' (tần suất), không phải dấu hiệu nhận biết. Vậy lời giải biện hộ đáp án bằng một khẳng định sai về nhiễu. Hạ từ High xuống Medium: câu hỏi hỏi thứ 'lâu nhất' (so sánh nhất), và đáp án 0 vẫn đúng một cách không tranh cãi vì closing của bài và mở đầu chặng gọi nó là 'thứ duy nhất không đổi'; khoá không sai, người học không bị chấm sai, chỉ có lý do loại phương án 3 là sai và mâu thuẫn với bài 1273/bài 2 (quy tắc 5 trong AGENTS.md).",
+    "bang_chung": "lessons-data/tong-ket-quy-trinh-dung-ai-cho-nguoi-viet-ma.json: explanation 'Ba lựa chọn kia đều gắn với một thế hệ mô hình cụ thể'; sections[5].left 'mức độ hay bịa đặt... đổi theo từng thế hệ', sections[5].right 'một câu về cơ chế: nó sinh chuỗi có xác suất cao nhất'. chong-ai-bia-thu-vien-va-ham.json sections[10] 'Chính sự vừa vặn đó là dấu hiệu cần kiểm'; sections[10] bước 3 'Gói mới đăng gần đây, ít lượt tải... là dấu hiệu đáng ngờ'. ai-lam-duoc-gi-va-khong-lam-duoc-gi.json: 'không phải lỗi sẽ được vá: nó là hệ quả trực tiếp của cách mô hình hoạt động'. Thư mục verify-run/L058-4-a không tồn tại; không có mã để chạy."
+  }
+]

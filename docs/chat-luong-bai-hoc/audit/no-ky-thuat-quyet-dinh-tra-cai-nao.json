@@ -1,0 +1,140 @@
+{
+  "slug": "no-ky-thuat-quyet-dinh-tra-cai-nao",
+  "id": 1103,
+  "unit": "L045-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options",
+      "quote": "Song song duy trì mã cũ và mã mới cho tới khi mã mới đủ ổn định để thay thế",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Cách trả nợ nào thường hiệu quả hơn viết lại toàn bộ?': thay thế dần chạy song song cũ–mới (mẫu strangler fig) chính là cách được khuyên phổ biến để tránh viết lại toàn bộ, nên phương án này cũng đúng. Lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Đóng băng phần đó, cấm mọi thay đổi cho tới khi có thời gian viết lại'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options",
+      "quote": "Viết lại từng module một theo thứ tự từ nhỏ tới lớn để giảm rủi ro mỗi lần",
+      "loai": "quiz",
+      "vi_sao": "Viết lại từng phần nhỏ cũng là cách tăng dần, và theo lập luận của chính bài (rủi ro viết lại toàn bộ, khoá đội nhiều tháng) nó hiệu quả hơn viết lại toàn bộ. Câu hỏi so với 'viết lại toàn bộ', nên đây là nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'hiệu quả nhất khi không có thời gian riêng' hoặc thay nhiễu bằng sai lầm rõ ràng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao nên ghi nợ kỹ thuật thành mục công việc có ước lượng?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nói gì về ghi nợ thành mục công việc hay ước lượng; ý này chỉ có ở keyTakeaways và lời giải dựa vào 'bài về thiên kiến hiện tại' (id 1239, track personal) mà người học track này chưa chắc đã đọc. Đáp án đúng cũng không trả lời vế 'có ước lượng'.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ở mục 'Cách trả' nói vì sao nợ phải nằm cùng danh sách việc, kèm ước lượng để so được với tính năng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12]",
+      "quote": "Lãi nợ kỹ thuật = số việc nhân mức cản trở",
+      "loai": "su-pham",
+      "vi_sao": "Cả hai đường dùng chung trục x (ngày công mất mỗi việc), nên module 'tệ nhất' không bao giờ có mức cản trở cao hơn: đường nào có nhiều việc hơn luôn cao hơn ở mọi x. Câu caption 'thấy khi nào lãi của module hơi tệ vượt module tệ nhất' có đáp án tầm thường (viecB > viecA) và biểu đồ không thể hiện chiều 'độ tệ' mà bài muốn đánh đổi.",
+      "nguon": null,
+      "de_xuat": "Cho mỗi module một tham số mức cản trở riêng và vẽ lãi theo số việc, để thấy điểm cắt khi module hơi tệ có đủ việc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài về thiên kiến hiện tại giải thích vì sao nợ kỹ thuật luôn bị hoãn.",
+      "loai": "su-pham",
+      "vi_sao": "Lead mở bằng tiền đề từ bài thien-kien-hien-tai-va-no-ky-thuat (track personal, id 1239), không phải bài liền trước trong chặng (bài liền trước là đối chuẩn hiệu năng). Câu 'chặng rà soát' cũng giả định người học đã qua một chặng khác.",
+      "nguon": null,
+      "de_xuat": "Tự nêu trong một câu vì sao nợ hay bị hoãn (chi phí ngay, lợi ích sau) thay vì trỏ tới bài khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Nguyên tắc xếp thứ tự",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn heading 'Nguyên tắc xếp thứ tự' → 'Loại nợ nên để nguyên' → 'Cách trả' → 'Hai loại nợ' là nhãn, đọc riêng không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Viết thành mệnh đề, ví dụ 'Nợ chỉ tính lãi ở chỗ bạn sắp chạm vào'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Viết lại toàn bộ có tỷ lệ thất bại rất cao",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao viết lại thất bại (mất tri thức ẩn trong mã cũ, mục tiêu di động, bảo trì song song) chỉ được khẳng định, không giải thích; cũng không có nguồn.",
+      "nguon": null,
+      "de_xuat": "Giải thích một bước: mã cũ chứa các bản sửa lỗi không ai ghi lại, bản viết lại phải tìm lại chúng trong khi mã cũ vẫn thay đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Viết lại nó là bỏ tiền mua một thứ bạn không dùng",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample lặp gần nguyên văn sections[5].left và quiz[1].explanation; closing lặp lời giải quiz[4]; explanation câu mở đầu lặp callout. Không có ví dụ thật nào.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp thật (ví dụ một đợt viết lại công khai) hoặc cho closing một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].hints[0]",
+      "quote": "Khoá sắp xếp là tích của hai cột cuối: m[2] * m[3].",
+      "loai": "su-pham",
+      "vi_sao": "Gợi ý đầu tiên đưa thẳng lời giải, bài tập thành chép.",
+      "nguon": null,
+      "de_xuat": "Gợi ý trước bằng câu hỏi: 'Lãi phụ thuộc vào hai cột nào?'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Xếp theo độ nghiêm trọng: legacy_report, payments, orders — trượt như mong đợi."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -I: orders 24, auth 12, search 8 — khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Viết lại toàn bộ có tỷ lệ thất bại rất cao — cần nguồn cho khẳng định thực nghiệm này."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chat-luong-ma-do-bang-gi",
+      "noi_dung": "Bài kia xếp chỗ đáng nhìn theo tần suất sửa trong lịch sử kho mã; bài này nói yếu tố tần suất 'lấy từ lộ trình sản phẩm, không lấy từ mã'. Không trái đáp án, nhưng hai bài liền nhau không giải thích vì sao đổi nguồn dữ liệu."
+    }
+  ],
+  "diem_manh": "Ý 'nợ chỉ tính lãi khi bạn chạm vào' được dạy nhất quán qua callout, bài tập trượt-trước-qua-sau và kịch bản hai tầng có kết cục hợp lý.",
+  "giong_van": "Văn ngắn, rõ, ẩn dụ lãi nợ tự nhiên, nhưng heading là nhãn, cùng một câu lặp ở nhiều trường và lead dựa vào một bài thuộc track khác."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "ai-de-lam-anh-cua-hang-so-khi-nao-khong-nen",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng và gắn việc thật của cửa hàng, nhưng chỉ có một heading và một đoạn văn ngắn: ba loại ảnh được phân loại rồi lặp lại ở list, comparison, feynman, diagram, keyTakeaways, summary mà không giải thích sâu (vd. ranh giới ảnh thật chỉnh bằng AI/đổi nền). Quiz chủ yếu nhận biết, nhiều nhiễu gần vô lý ('Ảnh AI không có màu', 'xoá hết màu khỏi ảnh nền', 'màu nhạt hơn để giống ảnh cũ') và câu 4 có đáp án đúng ngắn nhất rõ rệt."
+  }
+]

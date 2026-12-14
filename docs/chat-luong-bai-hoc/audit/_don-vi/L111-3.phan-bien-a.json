@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "che-thong-tin-nhay-cam-truoc-khi-dua-vao-cong-cu",
+    "where": "practicePrompt.options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi là 'Điều gì có thể đã xảy ra?', và chính phương án [2] đã nêu sẵn tiền đề 'từ những lần dùng trước'. Năm 2026, bộ nhớ bật sẵn ở các gói cá nhân của Claude, còn ChatGPT dùng lại các cuộc chat cũ trừ khi người dùng đã tắt. Vì vậy [2] là khả năng có thật, và người hiểu công cụ bảo vệ được nó. Tuy vậy, [0] vẫn là đáp án tốt nhất: đề nhấn 'che ở trang đầu', thân bài và scenario đều dạy lỗi sót chân trang. Đây lại là practicePrompt, loại hình thành, không chấm vào avg_quiz_score. Vì thế mức đúng là Medium chứ không phải High. Lời buộc 1 và lời buộc 3 là cùng một lỗi.",
+    "bang_chung": "https://support.claude.com/en/articles/11817273: 'Memory is on by default for Free, Pro, Max, and Ultra plans'. https://openai.com/index/memory-and-new-controls-for-chatgpt/: chỉ người đã tắt mới không bị dùng lại hội thoại cũ."
+  },
+  {
+    "slug": "chia-se-so-tay-voi-dong-nghiep-an-toan",
+    "where": "quiz[2].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án được chấm đúng không sai. Liên kết luôn có thể bị chuyển tiếp. Ba phương án nhiễu kia (giới hạn ba người, hết hạn sau một ngày, liên kết hỏng) đều sai rõ ràng, nên không có phương án nào khác bảo vệ được. Ngữ cảnh của bài (openingOptions[3]: 'gửi liên kết vào nhóm chat chung để ai cần thì tự mở ra xem') ngầm cho thấy liên kết đang mở cho người có liên kết, vì với liên kết giới hạn thì thành viên nhóm chat chưa được mời cũng không tự mở được. Người audit đúng ở một điểm kỹ thuật: lộ hay không còn tuỳ thiết lập 'Hạn chế' hay 'Bất kỳ ai có liên kết'. Bài không nhắc thiết lập này, nhưng đó là một chỗ thiếu khi dạy chứ không phải câu bị chấm sai, và bài cũng không mâu thuẫn với bao-mat-tai-khoan-lam-viec. Nếu muốn bổ sung, nên thêm một câu về quyền truy cập chung.",
+    "bang_chung": "https://support.google.com/drive/answer/2494822 (Restricted): 'Only people who have been given access can open the file.' Văn bản trong bài: quiz[2].explanation 'Điều khó kiểm soát là việc liên kết đi xa hơn dự định'."
+  },
+  {
+    "slug": "che-thong-tin-nhay-cam-truoc-khi-dua-vao-cong-cu",
+    "where": "practicePrompt.options[2] + practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã xác minh trực tiếp trên trang chính thức. Claude bật bộ nhớ sẵn cho Free/Pro/Max/Ultra; với Team/Enterprise thì mặc định tuỳ tổ chức. ChatGPT dùng lại cuộc chat cũ trừ khi người dùng đã tắt. Câu 'không có căn cứ trong tình huống này' trong explanation vì thế gạt đi một đường lộ dữ liệu có thật: dữ liệu đã dán ở phiên trước vẫn có thể xuất hiện lại. Câu tiếp theo, 'vấn đề chính sách chứ không phải của cách che', cũng làm người học hiểu lệch. Phần buộc về phương án [3] (tự đổi ký hiệu BÊN A) thì đúng là không có căn cứ, nên explanation đúng ở nửa đó. Hạ xuống Medium vì đây là practicePrompt loại hình thành, đáp án [0] vẫn là đáp án tốt nhất, và cụm 'trong tình huống này' phần nào giới hạn câu nói. Cách sửa hợp lý: ghi rõ trong đề là phiên mới và bộ nhớ đã tắt, hoặc đổi [2], đồng thời thay câu 'không có căn cứ' bằng lời nhắc kiểm tra hoặc tắt bộ nhớ.",
+    "bang_chung": "https://support.claude.com/en/articles/11817273: 'Memory is on by default for Free, Pro, Max, and Ultra plans'. Explanation hiện tại: 'Giả thuyết công cụ lưu sẵn tên và tự đổi ký hiệu thì không có căn cứ trong tình huống này'."
+  }
+]

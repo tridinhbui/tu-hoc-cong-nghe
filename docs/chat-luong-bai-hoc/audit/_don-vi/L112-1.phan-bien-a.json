@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "hoi-de-tim-ra-viec-can-biet-that",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: tác giả viết đáp án đúng ở options[0] (lib/ai-work-lessons/s45-a.ts, correct: 0) nên 'Câu đầu' đúng lúc soạn; balanceLessonQuizzes đổi chỗ đáp án sang index 1 (id 2300 + câu 1 = 2301 mod 4 = 1), còn LessonPageLayout hiển thị q.options đúng thứ tự, không xáo. Người học thấy phương án đầu là câu 'Thị trường... sẽ ra sao', nên lời giải chỉ sai vị trí. Khoá đáp án vẫn đúng và phần còn lại của lời giải tả nội dung (ngân sách, số người, danh sách máy) đủ rõ để nhận ra phương án B, nên không ai bị chấm sai; chỉ gây bối rối. Vì vậy Medium chứ không phải High.",
+    "bang_chung": "lessons-data options[0]='Thị trường máy pha cà phê sẽ ra sao...', options[1]='Máy pha cà phê nào dưới 15 triệu...', correct=1; nguồn s45-a.ts dòng 56-61: options[0]='Máy pha cà phê nào dưới 15 triệu...', correct: 0; lesson-quiz-balance.js targetSlot=(lessonId+questionIndex)%slotCount -> (2300+1)%4=1; LessonPageLayout.tsx:1178 q.options.map (không xáo)."
+  }
+]

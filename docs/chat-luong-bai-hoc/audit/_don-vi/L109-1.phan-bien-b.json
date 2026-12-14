@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "bai-trinh-bay-nhieu-chu-lam-gon-lai-nhu-the-nao",
+    "where": "sections[6].left.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã cố bác bỏ nhưng không được. Bản gốc trong practicePrompt.question có 'khoảng cuối quý 3'. Bản 'Rút gọn đúng' ở sections[6].left chỉ còn 'cuối quý 3', tức đã bỏ một từ rào. Chính bài liệt kê 'khoảng' là từ chỉ mức chắc chắn phải giữ nguyên, nên câu 'mọi mức chắc chắn còn nguyên' sai theo đúng chữ và ví dụ mẫu vi phạm quy tắc bài dạy. Lập luận bào chữa duy nhất là 'dự kiến' vẫn còn nên câu vẫn mang tính ước lượng. Lập luận này không đứng được: 'khoảng' làm mốc thời gian mờ đi, và bỏ nó khiến mốc nghe chắc hơn. Lời giải của practicePrompt cũng chỉ nhắc 'dự kiến' và 'ước tính', bỏ qua 'khoảng'. Hạ xuống Medium: phương án 0 vẫn là lựa chọn tốt nhất, vì ba phương án kia sai nặng hơn (đổi thành việc đã xong, thêm kết quả, đổi số). Như vậy không ai bị chấm sai. Lỗi nằm ở chỗ ví dụ mẫu tự mâu thuẫn với quy tắc của bài.",
+    "bang_chung": "lib/lessons-data/bai-trinh-bay-nhieu-chu-lam-gon-lai-nhu-the-nao.json: practicePrompt.question = 'Dự kiến hoàn thành khoảng cuối quý 3, chi phí ước tính 240 triệu'; sections[6].left.text = '\"Dự kiến xong cuối quý 3, chi phí ước tính 240 triệu.\" ... mọi mức chắc chắn còn nguyên'; sections[4].items[1] = 'giữ nguyên các từ chỉ mức chắc chắn: dự kiến, khoảng, ước tính'; keyTakeaways[2] nêu '\"khoảng\" thành \"đúng\"'; application.message dặn giữ 'dự kiến', 'khoảng', 'ước tính'."
+  }
+]

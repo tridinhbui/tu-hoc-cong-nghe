@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "cung-mot-bang-tinh-hoi-ba-cach",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi ghi rõ 'bỏ sót 2% số dòng lỗi', tức tỷ lệ tính trên số dòng LỖI, nhưng đáp án khoá và explanation lấy 2% của cả 500 dòng. Câu hỏi không cho số dòng lỗi nên không ra được 10. 10 chỉ là chặn trên, khi cả 500 dòng đều lỗi. Explanation viết '2% vẫn là 10 dòng với bảng 500 dòng', tức dạy nhầm mẫu số. Hạ từ High xuống Medium: ba nhiễu kia sai rõ (×0,2, ÷500, 'quá nhỏ'), nên người học vẫn chọn đúng phương án được khoá bằng cách loại trừ và điểm không bị lệch. Cái hại nằm ở phần dạy: bài dạy một phép tính tỷ lệ sai mẫu số. Sửa bằng cách đổi tiền đề thành '2% số dòng của bảng' hoặc cho thêm số dòng lỗi.",
+    "bang_chung": "Số bỏ sót = số dòng × tỷ lệ dòng lỗi × 2%. Chạy thử: 500 dòng, 100% lỗi -> 10,0; 5% lỗi -> 0,5; 10% lỗi -> 1,0; con số bài đưa luôn là 10,0. Explanation: '500 × 2 ÷ 100 = 10 dòng'."
+  },
+  {
+    "slug": "cung-mot-bang-tinh-hoi-ba-cach",
+    "where": "sections[5].params[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thanh trượt ghi 'Tỷ lệ dòng lỗi bị bỏ sót' và caption ghi 'công cụ bỏ sót một tỷ lệ dòng lỗi', nhưng trục x là 'Số dòng dữ liệu' (tổng số dòng) và expr 'x * miss / 100' nhân thẳng tỷ lệ đó với tổng số dòng. Vì vậy trục y 'Số dòng lỗi có thể bị bỏ sót' thực ra là miss% của toàn bảng, chỉ đúng khi mọi dòng đều lỗi. Đây là cùng lỗi mẫu số với quiz[3]. keyTakeaways[4] và câu 'tỷ lệ 2% không hề nhỏ với bảng nghìn dòng' dựa trên đó. Caption có ghi 'số liệu minh hoạ', nhưng ghi chú đó nói về độ lớn của con số, không sửa được việc mô hình sai. Mức Medium chứ không phải High: biểu đồ là khối minh hoạ, không chấm điểm. Sửa bằng cách đổi nhãn trục x thành 'Số dòng lỗi trong bảng', hoặc đổi nhãn tham số thành tỷ lệ trên tổng số dòng.",
+    "bang_chung": "sections[5]: xLabel 'Số dòng dữ liệu', x 100..1000, expr 'x * miss / 100'. Với x=1000, miss=2: biểu đồ cho 20; nếu bảng có 5% dòng lỗi thì số bỏ sót thật là 1000×0,05×0,02 = 1,0."
+  },
+  {
+    "slug": "goi-ca-nhan-hay-goi-doanh-nghiep-cau-hoi-can-hoi",
+    "where": "quiz[4].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đúng một phần. Lời giải bác phương án B bằng câu 'loại nhầm gói an toàn hơn nhưng đắt hơn chút', nhưng B chỉ loại gói NGOÀI ngân sách; một gói 'đắt hơn chút' mà vẫn trong ngân sách thì B không loại. Lời bác vì thế không đánh trúng điều phương án nói. Lọc ngân sách cứng trước cũng là cách làm dễ bảo vệ, vì giá có sẵn trên trang. Tuy vậy, D vẫn là đáp án tốt nhất trong khung bài dạy: lead, flow bước 5, list 'Bước 4' và keyTakeaways[0] đều nói 'hỏi trước, so giá sau', và câu hỏi hỏi về thứ tự của bảng câu hỏi gửi nhà cung cấp. Người đã đọc bài sẽ chọn D, nên đây không phải câu có hai đáp án ngang nhau. Về practicePrompt: chị Lan 'đã so xong ba bảng giá' và bài không coi đó là sai, nhưng cũng không khen; bài chỉ nói bước còn thiếu là hỏi về dữ liệu. Vậy nên lỗi thật là lời giải yếu và nhiễu hơi quá hợp lý, không tới mức High. Sửa bằng cách viết lại B, ví dụ 'Giá trước để chọn gói rẻ nhất, rồi mới hỏi phần còn lại', hoặc sửa lời bác cho khớp với B.",
+    "bang_chung": "quiz[4].options[1]: 'loại nhanh những gói ngoài ngân sách'. Explanation: 'Xếp giá trước loại nhầm gói an toàn hơn nhưng đắt hơn chút'. Flow bước 5: 'So câu trả lời, rồi xét giá'."
+  }
+]

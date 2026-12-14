@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "cong-thuc-chay-dung-nhung-ket-qua-sai-dong-cuoi-bi-bo-qua",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn trong bài là có thật. realWorldExample nói 'Tổng thiếu doanh thu của 40 dòng cuối' và tự gắn mình vào ví dụ chính: 'con số 200 và 240 lấy theo đúng ví dụ của bài học'. Ví dụ đó là =SUM(D2:D200) với dữ liệu ở dòng 2-241 (aiLab task, scenario s2: 'dữ liệu đến dòng 241'). Vùng này bỏ sót dòng 201-241, tức 41 dòng. quiz[2] khoá 41 và gọi 40 là lỗi 'quên dòng tiêu đề'; practicePrompt.explanation và scenario bad_blame cũng nói 41. Lời bào chữa duy nhất là đọc 'cộng đến dòng 200' thành 'đơn hàng thứ 200' (vùng D2:D201) để ra 40. Nhưng câu tự gắn vào ví dụ của bài đã chặn cách đọc này. Mức High bị thổi phồng: quiz[2] ghi rõ 'dòng 2 đến 241' và D2:D200, còn bài dạy nhiều lần phải trừ dòng tiêu đề, nên người đọc kỹ vẫn tính ra 41. Không câu chấm điểm nào hỏi lại con số trong realWorldExample. Đây là chỗ thân bài nói ngược với đáp án của quiz (rule 5, mâu thuẫn trong cùng một bài). Nó làm người học bối rối và nhận nhầm 40 là con số chuẩn, nhưng không trực tiếp làm chấm sai. Đoạn sections 'còn 40 dòng nữa' cũng mâu thuẫn theo cùng kiểu.",
+    "bang_chung": "Phép đếm: D2:D200 phủ dòng 2..200; dữ liệu ở dòng 2..241; dòng bị sót = 241 - 201 + 1 = 41. Nguyên văn trong lib/lessons-data/cong-thuc-chay-dung-nhung-ket-qua-sai-dong-cuoi-bi-bo-qua.json: realWorldExample 'Tổng thiếu doanh thu của 40 dòng cuối' và 'lấy theo đúng ví dụ của bài học'; quiz[2] correct=3 '41 dòng (từ dòng 201 đến dòng 241)', phương án nhiễu '40 dòng (= 240 - 200, quên dòng tiêu đề chiếm dòng 1)'; practicePrompt.explanation 'Số dòng thiếu (41 dòng)'; scenario bad_blame 'chỉ ra 41 dòng bị thiếu'; aiLab task 'dòng 1 là tiêu đề, dữ liệu dòng 2 đến 241'."
+  }
+]

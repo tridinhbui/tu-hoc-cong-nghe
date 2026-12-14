@@ -1,0 +1,122 @@
+{
+  "slug": "dang-ky-rui-ro-ngan-dung-tri-tuong-tuong",
+  "id": 2052,
+  "unit": "L087-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Rủi ro đầu nêu ai, cái gì, ngày nào",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí, nhưng balanceLessonQuizzes đã đảo phương án: trong tệp dựng, đáp án đúng (\"Nhà cung cấp kệ mới hứa miệng...\") ở chỉ số 1, còn phương án đầu là \"Có thể xảy ra chậm trễ trong quá trình chuyển kho\" - đúng loại rủi ro chung chung mà bài bảo bỏ. Người học đọc lời giải sẽ thấy nó khen phương án sai.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Rủi ro về nhà cung cấp kệ nêu ai, cái gì, ngày nào...\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].segments[5].text",
+      "quote": "Dấu hiệu: anh Khoa vắng mặt.",
+      "loai": "dap-an",
+      "vi_sao": "Bài dạy mỗi rủi ro cần người theo dõi và \"dấu hiệu quan sát được, có mốc\" (flow, quiz[4]), nhưng Rủi ro 6 không có người theo dõi và \"anh Khoa vắng mặt\" là chính sự cố chứ không phải dấu hiệu báo trước, không có mốc - vậy mà đoạn này không có error. Rủi ro 1 và 3 cũng thiếu \"việc làm nếu xảy ra\" mà summary.formula đòi. Người học áp đúng tiêu chí của bài đánh dấu đoạn 6 sẽ bị tính là đánh dấu nhầm (AiLabBlock cho qua khi falseFlags ≤ 1, nên không chặn, nhưng phản hồi nói người học sai).",
+      "nguon": null,
+      "de_xuat": "Hoặc gắn error cho đoạn 6 (thiếu người theo dõi, dấu hiệu không báo trước), hoặc sửa đoạn 6 thành có người theo dõi và dấu hiệu có mốc, ví dụ \"chưa có tài liệu cấu hình trước thứ Năm\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chỉ lựa chọn đầu có cả ba phần",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải nói ba phần (việc cụ thể, người theo dõi, dấu hiệu) là đủ \"sẵn sàng\", trong khi summary.formula và keyTakeaways[2] định nghĩa rủi ro dùng được có bốn phần, gồm \"việc làm nếu xảy ra\" - đáp án đúng thiếu đúng phần đó. Gọi \"lựa chọn đầu\" theo vị trí (practicePrompt không bị đảo nên chỉ là Low riêng).",
+      "nguon": null,
+      "de_xuat": "Thêm vào đáp án \"nếu chưa ký thì giữ chỗ ở kho cũ thêm một tháng\" và sửa lời giải thành bốn phần, gọi theo nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s1.text",
+      "quote": "Thứ Hai, đăng ký có năm rủi ro. Rủi ro 3 nói nhà cung cấp kệ phải xác nhận bằng văn bản đến thứ Tư. Nhưng nay là thứ Năm",
+      "loai": "bien-tap",
+      "vi_sao": "Kịch bản tên \"Buổi họp xem lại rủi ro thứ Hai\" mở bằng \"Thứ Hai\" rồi ngay sau nói \"nay là thứ Năm\": mốc thời gian tự mâu thuẫn trong cùng một nút.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"Thứ Hai\" ở đầu nút, đổi tên kịch bản thành buổi họp xem lại rủi ro thứ Năm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Con số nghiêm trọng, đánh số nhóm hay chép từ dự án cũ đều không tạo ra hành động.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài gạt bỏ chấm mức độ nghiêm trọng mà không thay bằng cách chọn nào khác, trong khi đăng ký rủi ro chuẩn dùng khả năng xảy ra × tác động chính để chọn rủi ro nào đáng theo dõi. Bài bảo \"chọn năm cái\" nhưng không nói chọn theo tiêu chí gì ngoài \"cụ thể\", nên người học có thể giữ năm rủi ro cụ thể nhưng nhỏ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào flow bước \"Bạn gạch chung chung\" hoặc paragraph: trong các rủi ro cụ thể, giữ những cái vừa dễ xảy ra vừa làm hỏng ngày chuyển; điểm số chỉ có ích để xếp hạng, không thay được người và dấu hiệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "ghi ít rủi ro không làm sự cố ít đi, chỉ làm bạn bất ngờ hơn",
+      "loai": "quiz",
+      "vi_sao": "Câu này, đứng trong lời giải bảo vệ việc giữ năm rủi ro, lại nói ghi ít rủi ro làm bạn bất ngờ hơn - nghe như phản bác chính lời khuyên của bài, và bài không nói 35 dòng còn lại đi đâu.",
+      "nguon": null,
+      "de_xuat": "Viết rõ: bỏ rủi ro chung chung không làm sự cố ít đi; nó chỉ giữ sự chú ý cho năm rủi ro có thật, còn rủi ro mới được thêm ở buổi xem lại hằng tuần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "AI liệt kê giỏi, chọn thì kém",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; từ paragraph đầu tới scenario không có mạch lập luận nào đọc được qua heading, và lý do vì sao chỉ người có tên mới theo dõi rủi ro chỉ nằm ở whyItMatters và quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (\"Rủi ro dùng được có bốn phần\") và trước aiLab (\"Soát bản nháp của AI bằng chính bốn phần đó\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Hợp đồng thuê tòa nhà mới chưa ký, chị Hà theo dõi, báo động nếu chưa ký vào thứ Sáu",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 84 ký tự so với 48-55 của ba nhiễu, là phương án dài nhất rõ rệt (luật 6); nhiễu nào cũng là câu chung chung ngắn.",
+      "nguon": null,
+      "de_xuat": "Kéo nhiễu dài ra bằng một rủi ro có vẻ cụ thể nhưng thiếu người hoặc mốc, ví dụ \"Hợp đồng thuê có thể chậm ký, cả đội cùng để ý trong tháng này\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] aiLab.segments",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đọc luật chấm spotError trong components/lesson-blocks/AiLabBlock.tsx: qua khi bắt đủ 3 đoạn có error và falseFlags ≤ 1."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Duyệt đồ thị: mọi nút tới được từ s1, ba kết thúc, không vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab soát lỗi với con số thống kê bịa và xác nhận AI tự thêm là bài tập sát việc thật, và comparison anh Khoa cho thấy rõ rủi ro cụ thể trông thế nào.",
+  "giong_van": "Câu ngắn, ví dụ đời thường dễ hiểu; nhưng chỉ một heading, \"đăng ký rủi ro\" không kèm risk register, và vài mốc ngày tự mâu thuẫn."
+}

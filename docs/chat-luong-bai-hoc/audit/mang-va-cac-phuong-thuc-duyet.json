@@ -1,0 +1,149 @@
+{
+  "slug": "mang-va-cac-phuong-thuc-duyet",
+  "id": 224,
+  "unit": "L017-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Lọc, ánh xạ, gom trả mảng mới - phải hứng kết quả, mảng gốc không đổi.",
+      "loai": "ky-thuat",
+      "vi_sao": "reduce không trả mảng mới mà trả một giá trị bất kỳ (đã chạy: Array.isArray([1,2].reduce((a,b)=>a+b,0)) là false). Cùng khẳng định sai lặp ở diagram[3] \"Cả ba đều trả mảng mới, không sửa mảng gốc\", tiêu đề sections[2] \"Cả ba đều trả mảng mới và đều nhận một hàm gọi lại\" (bảng có bốn dòng, find trả một phần tử) và cột trái sections[6] \"Lọc, ánh xạ, gom, và cú pháp trải\" dưới nhãn \"Trả mảng mới\". Nó còn mâu thuẫn quiz[2] của chính bài (gom rút về một giá trị).",
+      "nguon": null,
+      "de_xuat": "Tách hai ý: \"không sửa mảng gốc\" (đúng cho cả filter/map/reduce/find) và \"trả mảng mới\" (chỉ filter/map). Sửa diagram[3], tiêu đề conceptTable, cột trái comparison và keyTakeaways[0] cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Phương thức duyệt luôn đi hết mảng và không có cách nào dừng giữa chừng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với find/findIndex/some/every - chúng dừng ngay khi có kết quả (đã chạy: some và find chỉ gọi hàm 2 lần trên mảng 4 phần tử). Chính bài viết find \"dừng ngay khi tìm thấy\" ở sections[2].concepts[3] và sections[8].items[1] gợi ý \"hoặc phương thức tìm\". Khẳng định tuyệt đối khiến người học viết vòng for thủ công cho việc mà some/find làm gọn hơn.",
+      "nguon": null,
+      "de_xuat": "Giới hạn khẳng định vào forEach/map/filter/reduce, và nói rõ find/some/every dừng sớm - đó mới là lựa chọn thay vòng lặp khi cần thoát sớm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[2]",
+      "quote": "Mọi phương thức đều truyền chỉ số vào hàm gọi lại làm tham số thứ hai, khi bạn cần tới nó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với reduce, chỉ số là tham số thứ BA (acc, cur, index) - đã chạy và in ra idx ở vị trí thứ ba; hàm so sánh của sort không nhận chỉ số. Người tin câu này viết reduce((tong, i) => ...) và nhận phần tử thay vì chỉ số. Lặp lại ở quiz[4].explanation \"các phương thức đều truyền vào cho hàm gọi lại như tham số thứ hai\".",
+      "nguon": null,
+      "de_xuat": "Viết \"filter, map, find, forEach truyền chỉ số làm tham số thứ hai; reduce truyền nó làm tham số thứ ba\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Phương thức gom dùng để làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code và exercise nhưng không câu quiz nào đọc mã/dự đoán đầu ra; ba trong năm câu (quiz[0], quiz[2], quiz[3]) chỉ hỏi định nghĩa \"trả về gì / dùng để làm gì\".",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu đọc mã, vd. cho const a=[3,1,2]; const b=a.sort(); hỏi a in ra gì, với nhiễu là [3,1,2] (tưởng sort trả bản mới).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Cú pháp trải mảng dùng để làm gì?",
+      "loai": "bien-tap",
+      "vi_sao": "Tên phương thức tự dịch (\"Lọc\", \"Ánh xạ\", \"Gom\", \"Cú pháp trải\") là tên chính xuyên suốt bài và quiz; filter/map/reduce/spread chỉ xuất hiện ở cột en của conceptTable và trong mã. \"Gom\" cho reduce không phải thuật ngữ quen dùng; người học gặp .reduce trong mã thật phải tự ánh xạ ngược.",
+      "nguon": null,
+      "de_xuat": "Dùng filter, map, reduce, spread (...) làm tên chính trong prose và câu hỏi, kèm nghĩa Việt lần đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "và sắp xếp số theo kiểu chuỗi",
+      "loai": "su-pham",
+      "vi_sao": "Cái bẫy sort() mặc định so sánh dạng chuỗi không được dạy trong thân bài - chỉ xuất hiện ở task/hints của exercise và ở practicePrompt.explanation. Starter còn viết tường minh String(...).localeCompare, nên người học không bao giờ thấy dạng lỗi thật ([10, 9, 1].sort() ra [1, 10, 9]).",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng vào khối code hoặc một callout \"Bẫy\" cho thấy [10, 9, 1].sort() → [1, 10, 9] và vì sao cần hàm so sánh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba phương thức chính",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading, cả hai là nhãn (\"Ba phương thức chính\", \"Cái nào sửa mảng gốc\"); đọc riêng heading không ra mạch lập luận. Heading đầu nói ba nhưng bảng ngay dưới có bốn (find). Flow minh hoạ cơ chế nằm sau exercise.",
+      "nguon": null,
+      "de_xuat": "Heading dạng mệnh đề, vd. \"Phương thức mảng nói ra ý định, vòng lặp bắt người đọc đoán\" và \"Sắp xếp và đảo ngược sửa chính mảng bạn đưa vào\"; đưa flow lên trước code.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Đọc được chúng là đọc được mã thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng câu của whyItMatters (\"Đọc được chúng là đọc được mã thật\"); hai trường đứng ở hai vị trí giao diện mà nói cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại một trong hai để thêm góc nhìn, vd. lead nói vấn đề mảng gốc bị sửa lặng lẽ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Cùng logic đó viết bằng vòng lặp lồng nhau thì dài gấp ba",
+      "loai": "ky-thuat",
+      "vi_sao": "Lọc-ánh xạ-cộng chỉ cần một vòng lặp đơn, không lồng; \"lồng nhau\" phóng đại sự khác biệt.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"bằng một vòng lặp với biến tích luỹ và câu điều kiện\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "đúng vấn đề ở câu trước",
+      "loai": "bien-tap",
+      "vi_sao": "Tham chiếu tới câu quiz trước theo vị trí; câu này còn xuất hiện riêng lẻ ở /kiem-tra và ôn câu sai, nơi \"câu trước\" không còn là câu về sort.",
+      "nguon": null,
+      "de_xuat": "Nói thẳng: \"đúng vấn đề sắp xếp sửa mảng gốc\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] code",
+      "ket_qua": "khop",
+      "ghi_chu": "node v24: in 200 rồi [ 3, 1, 2 ] [ 1, 2, 3 ], khớp chú thích"
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong muốn: Theo tiền: D1,D4,D3 và Gốc: D1,D2,D4,D3"
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput; phải sửa cả sao chép lẫn hàm so sánh số mới qua"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Hiểm hoạ sort sửa mảng gốc được dẫn từ mã chạy được tới exercise hai lỗi và scenario hậu quả thật, rất gắn với việc người học sẽ gặp.",
+  "giong_van": "Câu ngắn, rõ, nhưng tên phương thức bị Việt hoá (Gom, Cú pháp trải) và vài khẳng định tuyệt đối (\"Mọi phương thức\", \"luôn đi hết mảng\") làm giọng chắc hơn mức kiến thức cho phép."
+}

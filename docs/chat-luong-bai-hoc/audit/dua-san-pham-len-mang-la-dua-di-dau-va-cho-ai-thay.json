@@ -1,0 +1,106 @@
+{
+  "slug": "dua-san-pham-len-mang-la-dua-di-dau-va-cho-ai-thay",
+  "id": 2580,
+  "unit": "L140-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Riêng (cần đăng nhập), nội bộ (chỉ trong mạng công ty) hoặc công khai (ai có đường dẫn cũng vào).",
+      "loai": "su-pham",
+      "vi_sao": "\"Ba mức\" được định nghĩa ba kiểu khác nhau trong cùng bài: feynman lấy localhost/mạng công ty/Internet, flow lấy cần đăng nhập/mạng công ty/công khai, keyTakeaways[1] lại là \"chỉ mình bạn, trong mạng công ty, cả Internet\"; còn khối comparison dưới heading \"Ba mức ai mở được\" chỉ có hai cột và gộp \"Riêng hoặc nội bộ\". Người học không biết trang trên Internet có đăng nhập thuộc mức nào - mà đó chính là đáp án tốt ở scenario s2.",
+      "nguon": null,
+      "de_xuat": "Chốt một phân loại hai trục (trang ở đâu: máy bạn / mạng công ty / Internet; và có cửa đăng nhập hay không), rồi sửa flow, keyTakeaways[1] và comparison cho cùng một cách nói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Đường dẫn bắt đầu bằng localhost bạn gửi cho đồng nghiệp không mở được vì sao?",
+      "loai": "quiz",
+      "vi_sao": "Câu quiz đầu hỏi lại gần nguyên văn openingQuestion, cùng đáp án (\"trỏ về chính máy của người đang mở\") và cùng nhiễu \"cài phần mềm soạn trang\". Một trong năm câu chấm điểm chỉ kiểm việc nhớ lời giải vừa đọc.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0] thành câu áp dụng mới, ví dụ trang chạy ở localhost:3000 trên máy bạn và đồng nghiệp ngồi cạnh cùng mạng gõ đúng đường dẫn đó thì thấy gì, hoặc chẩn đoán từ thông báo lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Để họ thấy, trang phải nằm ở một máy khác luôn bật và có địa chỉ mà mọi máy tìm tới được.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một paragraph; cơ chế \"có địa chỉ mà máy khác tìm tới được\" chỉ được nêu, không giải thích (địa chỉ trong mạng công ty khác địa chỉ trên Internet ra sao, vì sao máy ngoài không tới được trang nội bộ). Quiz[1] hỏi đúng điều đó mà thân bài chỉ khẳng định.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3] thêm một đoạn ngắn: máy trong mạng công ty có địa chỉ chỉ có nghĩa bên trong, tường lửa/router chặn từ ngoài; máy chủ công khai có địa chỉ mà cả Internet định tuyến tới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Có, vì quán cà phê dùng cùng nhà mạng với công ty bạn",
+      "loai": "quiz",
+      "vi_sao": "Nhiều nhiễu không phải sai lầm thật (AGENTS.md luật 3): \"cùng nhà mạng\", quiz[3].options[2] \"Màu nền đã hợp với nhận diện thương hiệu của công ty chưa\", quiz[4].options[3] \"Không cần ghi gì, vì trang thử thì không ai để ý tới cả\". Chúng bị loại ngay, câu bốn phương án thành câu hai-ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"Có, nếu họ bật VPN công ty\" (thật ra đúng - nên cần chỉnh thân câu), \"Có, vì trang đã có tên miền riêng\", \"Chỉ ghi đường dẫn, vì tài khoản là của công ty\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Đường dẫn bị cắt hay trang quá nặng sẽ cho lỗi khác chứ không phải lỗi \"không tìm thấy\" ngay từ đầu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mở localhost trên máy không chạy gì ở cổng đó cho lỗi \"không kết nối được\" (ERR_CONNECTION_REFUSED), không phải trang \"không tìm thấy\" (404); scenario bad_local cũng viết \"thấy trang báo không tìm thấy\". Và một đường dẫn bị cắt mất số cổng (localhost:30 thay vì localhost:3000) lại cho đúng lỗi không kết nối đó, nên lý lẽ loại nhiễu không chặt.",
+      "nguon": null,
+      "de_xuat": "Viết \"trình duyệt báo không kết nối được\" ở cả explanation và sections[8].nodes.bad_local.text; bỏ vế khẳng định đường dẫn bị cắt luôn cho lỗi khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[1][1]",
+      "quote": "Người bạn mời, đã biết đường tới nhà",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh lệch cơ chế: trang nội bộ mở được vì máy đang ở trong mạng công ty, không phải vì được \"mời\" hay biết đường. Thêm nữa toàn bộ trực giác của bài nằm trong feynman, khối bị gập vào \"Học sâu hơn\".",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Người đang ở trong nhà (cùng mạng) mới vào được phòng khách\"; đưa câu trực giác chính vào lead hoặc sections[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Ba mức ai mở được",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề (chuẩn mục 2 luật 2); bài chỉ có hai heading nên dàn ý đọc lướt không ra lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: \"Ai mở được do cửa quyết định, không do số người biết đường dẫn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; không có gì để chạy. Đã đo lại độ dài phương án mọi câu bằng python3."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu localhost chạm đúng lỗi thật của người mới, và scenario đi qua đủ ba quyết định có hậu quả cụ thể (địa chỉ, dữ liệu nhạy cảm, ghi lại cách gỡ).",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giữ \"localhost\"; nhưng thân bài mỏng (một paragraph) và cùng một ý localhost lặp ở câu mở đầu, quiz[0] và keyTakeaways."
+}

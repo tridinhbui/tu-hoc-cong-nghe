@@ -1,0 +1,47 @@
+{
+  "unit": "L052-1",
+  "claims": [
+    {
+      "slug": "doc-mot-he-thong-xac-thuc",
+      "where": "sections[4].items[0] (cũng lặp ở quiz[3].options[0], sections[8].segments[0].text, sections[9].steps[0].detail)",
+      "quote": "GIỮ Ở ĐÂU: cookie có cờ chặn truy cập từ mã kịch bản là mặc định đúng.",
+      "claim": "Cookie HttpOnly là chỗ giữ thẻ mặc định đúng ở phía trình duyệt.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-browser-based-apps/", "trich": "The BFF MUST enable the HttpOnly flag for its cookies."},
+        {"url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-browser-based-apps/", "trich": "The BFF SHOULD enable the SameSite=Strict flag for its cookies."},
+        {"url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-browser-based-apps/", "trich": "The BFF MUST implement a proper CSRF defense."},
+        {"url": "https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html", "trich": "Do not store session identifiers in local storage"},
+        {"url": "https://www.rfc-editor.org/info/rfc10017", "trich": "RFC 10017, BCP 212, August 2026"}
+      ],
+      "de_xuat": "Giữ khẳng định, nhưng bổ sung một câu: cookie được trình duyệt tự gửi kèm nên phải đặt thêm SameSite (Strict/Lax) và có chống giả mạo yêu cầu chéo trang (CSRF). Bài hiện không nhắc SameSite/CSRF ở đâu cả. Có thể nêu rằng RFC 10017 khuyến nghị mạnh mẫu BFF: thẻ OAuth ở máy chủ, trình duyệt chỉ giữ cookie phiên HttpOnly.",
+      "ghi_chu": "Bản nháp draft-ietf-oauth-browser-based-apps đã thành RFC 10017 (BCP 212, 8/2026). Mục 8.1 cũng nói KHÔNG KHUYẾN NGHỊ đặt thẻ vào cookie bằng JavaScript Cookie API: chỉ cookie HttpOnly do máy chủ đặt mới không đọc được từ JS. Khẳng định đúng về hướng; còn thiếu điều kiện SameSite/CSRF."
+    },
+    {
+      "slug": "doc-mot-he-thong-xac-thuc",
+      "where": "quiz[3].explanation",
+      "quote": "Lựa chọn “Biến trong bộ nhớ…” an toàn trước chuyện đó nhưng nó buộc đăng nhập lại mỗi lần tải trang.",
+      "claim": "Giữ thẻ trong biến bộ nhớ buộc người dùng đăng nhập lại mỗi lần tải trang.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-browser-based-apps/", "trich": "not being able to persist tokens between page loads"},
+        {"url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-browser-based-apps/", "trich": "resume its authenticated state and obtain the access token from the token-mediating backend"}
+      ],
+      "de_xuat": "Sửa lời giải: biến trong bộ nhớ mất khi tải lại trang nên phải lấy lại thẻ truy cập, nhưng không buộc đăng nhập lại: ứng dụng dùng thẻ làm mới (hoặc phiên) nằm trong cookie HttpOnly để xin thẻ mới một cách âm thầm. Ví dụ: “…an toàn trước chuyện đó, nhưng mất khi tải lại trang, nên chỉ dùng được khi kèm một thẻ làm mới giữ trong cookie HttpOnly.” Lưu ý luật 5 (không mâu thuẫn): quiz này vẫn giữ đáp án cookie HttpOnly được, chỉ sửa câu lý do.",
+      "ghi_chu": "RFC 10017 mục 8.4 chỉ nói in-memory không giữ được thẻ qua các lần tải trang; mục 6.2 (token-mediating backend) mô tả đúng mẫu thẻ truy cập ở phía ứng dụng + refresh token ở backend gắn với cookie phiên, lấy lại thẻ sau khi tải lại mà không cần người dùng đăng nhập. Chính sections[9] của bài cũng mô tả trình duyệt tự gửi thẻ làm mới để xin thẻ mới, người dùng không thấy gì. Nên câu 'buộc đăng nhập lại' là phóng đại, không phải hệ quả tất yếu. Mức Medium vì chỉ là câu giải thích, đáp án vẫn đúng."
+    },
+    {
+      "slug": "ra-soat-phan-quyen-vai-tro-va-han-muc",
+      "where": "quiz[2].explanation",
+      "quote": "Đây là lý do giới hạn quyền là lớp phòng vệ hiệu quả nhất mà cũng ít được đầu tư nhất",
+      "claim": "Giới hạn quyền là lớp phòng vệ hiệu quả nhất và ít được đầu tư nhất.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Hạ xuống thành nhận định, bỏ hai so sánh tuyệt đối: ví dụ “Đây là lý do giới hạn quyền là lớp phòng vệ quan trọng mà hay bị xem nhẹ: nó không ngăn việc bị chiếm tài khoản, nó quyết định chuyện gì xảy ra sau đó.” Nếu muốn giữ so sánh thì phải dẫn số liệu cụ thể (vd. báo cáo sự cố có số đo về lạm dụng quyền thừa).",
+      "ghi_chu": "Không tìm được nguồn so sánh 'hiệu quả nhất' và 'ít được đầu tư nhất' giữa các lớp phòng vệ. Hết hạn mức tìm kiếm web của lượt này nên không tra được báo cáo sự cố (vd. DBIR); không có nguồn thì không được kết luận là sai. Nguyên tắc đặc quyền tối thiểu được chấp nhận rộng rãi (vd. NIST AC-6) nhưng đó không phải bằng chứng cho phép xếp hạng này."
+    }
+  ]
+}

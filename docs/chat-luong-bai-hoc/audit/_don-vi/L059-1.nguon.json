@@ -1,0 +1,33 @@
+{
+  "unit": "L059-1",
+  "claims": [
+    {
+      "slug": "git-la-gi-va-giai-quyet-van-de-gi",
+      "where": "sections[11].code",
+      "quote": "$ git status\nOn branch main\nNo commits yet",
+      "claim": "Sau git init trên bản cài mặc định, nhánh hiện tại là main (bản ghi không có gợi ý init.defaultBranch).",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://git-scm.com/docs/git-init", "trich": "currently master, but this will change to main when Git 3.0 is released"},
+        {"url": "https://git-scm.com/docs/BreakingChanges", "trich": "There is no planned release date for this breaking version yet."}
+      ],
+      "de_xuat": "Giữ 'main' nhưng thêm một dòng cấu hình trước git init: `git config --global init.defaultBranch main` (hoặc `git init -b main`), kèm chú thích: Git 2.x mặc định vẫn là master và in gợi ý 'hint:' khi chưa cấu hình; GitHub/GitLab dùng main.",
+      "ghi_chu": "Tới 2026-11 Git 3.0 chưa phát hành (BreakingChanges: chưa có ngày; bản mới nhất được liệt kê 2.55/2.56). Trên bản cài phổ thông, git init in thêm khối gợi ý về init.defaultBranch và git status in 'On branch master'. Lệnh vẫn đúng, chỉ đầu ra minh hoạ lệch; nếu bài sau dùng tên main (push origin main) người học chưa cấu hình sẽ gặp lỗi refspec. Không tra được thêm do hết hạn mức WebSearch; hai trang git-scm.com được mở trực tiếp bằng WebFetch."
+    },
+    {
+      "slug": "commit-dau-tien-va-vung-cho",
+      "where": "sections[10].code",
+      "quote": "[main (root-commit) 3f2a1c9] Thêm trang chủ",
+      "claim": "Commit đầu tiên trên repo vừa git init nằm ở nhánh main theo mặc định.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://git-scm.com/docs/git-init", "trich": "currently master, but this will change to main when Git 3.0 is released"},
+        {"url": "https://git-scm.com/docs/BreakingChanges", "trich": "In new repositories, the default branch name will be main."}
+      ],
+      "de_xuat": "Nhắc ở bài (hoặc dẫn về bài git init) rằng tên main chỉ xuất hiện khi đã đặt init.defaultBranch=main hoặc dùng git init -b main; nếu chưa, dòng sẽ là [master (root-commit) ...].",
+      "ghi_chu": "Cùng căn cứ với khẳng định trên: Git 3.0 chưa phát hành tới 2026-11 nên mặc định vẫn là master. 'main' chỉ đúng khi người học đã cấu hình; bài không có bước cấu hình nào (đã grep defaultBranch / -b main / initial-branch trong cả hai tệp)."
+    }
+  ]
+}

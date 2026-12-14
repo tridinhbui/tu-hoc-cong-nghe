@@ -1,0 +1,114 @@
+{
+  "slug": "san-giao-dich-va-rui-ro-doi-tac",
+  "id": 342,
+  "unit": "L031-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Ghi đè mã mới lên đúng địa chỉ cũ bằng một giao dịch có quyền quản trị",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này cũng đúng trên một số chuỗi lớn: trên Solana, chương trình triển khai bằng BPF Loader Upgradeable mặc định nâng cấp được tại cùng địa chỉ bởi upgrade authority (trừ khi đặt --final); Aptos cũng cho nâng cấp module tại cùng địa chỉ. Bài không hề nói mình đang mô tả EVM/Ethereum, nên người biết Solana bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Nói rõ phạm vi 'trên Ethereum và các chuỗi EVM' trong thân bài và câu hỏi, hoặc đổi phương án nhiễu sang một sai lầm không đúng ở chuỗi nào.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Nó nằm nguyên trên chuỗi và không sửa được, kể cả bởi người viết ra nó",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối chỉ đúng với EVM (và sau EIP-6780, SELFDESTRUCT/CREATE2 không còn cho triển khai lại ở cùng địa chỉ). Trên Solana, người giữ upgrade authority sửa được chương trình tại chỗ theo mặc định. Quá đơn giản hoá không báo trước, lặp ở explanation, diagram, conceptTable và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: 'Bài này mô tả mô hình EVM; một số chuỗi như Solana mặc định cho người triển khai nâng cấp tại chỗ — tức là người dùng phải tin người giữ quyền đó, đúng như proxy'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Ai trả phí khi một hợp đồng thông minh chạy?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không nói gì về phí, gas, hay việc mỗi phép tính được đo và tính tiền; khái niệm chỉ xuất hiện trong lời giải quiz. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn về gas vào thân bài (sau conceptTable), gồm hệ quả vòng lặp không giới hạn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "phần lớn thiệt hại lớn trong lĩnh vực này đều là lỗi như vậy, không phải mật mã bị phá",
+      "loai": "nguon",
+      "vi_sao": "Vế 'không phải mật mã bị phá' đúng, nhưng vế 'phần lớn thiệt hại lớn là lỗi logic' cần nguồn: nhiều vụ lớn nhất gần đây là lộ/chiếm khoá riêng tư hoặc lừa người ký (Ronin, Bybit), không phải lỗi logic hợp đồng. Không có nguồn kèm theo.",
+      "nguon": null,
+      "de_xuat": "Dẫn một báo cáo tổng hợp thiệt hại có năm, hoặc viết 'nhiều vụ lớn là lỗi logic hoặc lộ khoá, gần như không vụ nào là mật mã bị phá'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Chặng 10 dạy rằng phát hành được thì phải quay lui được.",
+      "loai": "su-pham",
+      "vi_sao": "Chặng 10 hiện là 'Code review, kiểm thử và tài liệu' (1235–1240, 1030); không bài nào trong đó có 'quay lui' hay 'ba tuyến phòng vệ' (quiz[0].explanation cũng trỏ 'Chặng 10 về ba tuyến phòng vệ'). Tiền đề được viện dẫn không nằm ở chỗ được chỉ.",
+      "nguon": null,
+      "de_xuat": "Bỏ số chặng hoặc trỏ đúng bài dạy rollback (vd. trien-khai-khong-gian-doan).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Mã cũng là dữ liệu ghi vào khối",
+      "loai": "su-pham",
+      "vi_sao": "Bài về 'mã chạy trên chuỗi' không có một dòng mã nào (không khối code dù chỉ đọc), và cả thân bài chỉ có một heading; mẫu proxy, tính tất định chỉ được nêu, không minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code ngắn (Solidity gắn nhãn text, hoặc mô phỏng Python của proxy trỏ sang logic mới) có caption nói vì sao, và thêm heading cho phần proxy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "slug",
+      "quote": "san-giao-dich-va-rui-ro-doi-tac",
+      "loai": "bien-tap",
+      "vi_sao": "Slug nói về sàn giao dịch và rủi ro đối tác nhưng nội dung là hợp đồng thông minh; slug là khoá dữ liệu nên không đổi được, nhưng ai tìm bài theo slug sẽ nhầm.",
+      "nguon": null,
+      "de_xuat": "Ghi tồn đọng; nếu có bảng ánh xạ slug→tiêu đề thì ghi chú để người bảo trì không nhầm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu đầu thì không",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Câu về độ ổn định của quy tắc thì không'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "phần lớn thiệt hại lớn trong lĩnh vực này đều là lỗi như vậy, không phải mật mã bị phá — tra báo cáo thiệt hại 2024–2026 (tỷ trọng lỗi logic hợp đồng so với lộ khoá riêng tư)",
+    "Không có lệnh triển khai lại đè lên địa chỉ cũ — đúng với EVM sau EIP-6780 (Dencun 2024); kiểm lại phạm vi với các chuỗi không phải EVM"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario hợp đồng lỗi dạy đúng hai lối ra hợp lệ (kiểm thử trước khi triển khai lại, hoặc proxy và nói rõ ai giữ khoá) thay vì một đáp án duy nhất.",
+  "giong_van": "Giọng tự nhiên, ví dụ máy bán nước khớp cơ chế; nhưng bài coi mô hình EVM là mô hình duy nhất mà không nói ra."
+}

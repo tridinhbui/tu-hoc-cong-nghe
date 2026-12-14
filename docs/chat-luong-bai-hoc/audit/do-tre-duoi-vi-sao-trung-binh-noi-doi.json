@@ -1,0 +1,196 @@
+{
+  "slug": "do-tre-duoi-vi-sao-trung-binh-noi-doi",
+  "id": 1414,
+  "unit": "L050-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[6].left.text",
+      "quote": "kết quả luôn đẹp hơn sự thật",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai: trung bình các p99 không có chiều cố định so với p99 gộp. Phản ví dụ đã chạy bằng chính hàm p99 của bài: máy A 100 lượt 10 ms, máy B 1 lượt 1000 ms -> trung bình các p99 = 505 ms, p99 gộp = 10 ms (con số gộp lại đẹp hơn). p99 gộp chỉ bị chặn giữa min và max của các p99 thành phần. Khẳng định 'luôn đẹp hơn' lặp ở quiz[3].explanation, keyTakeaways[3], summary.commonMistake, application.secondary và scenario tb_phan_vi, nên người học sẽ coi con số trung bình là cận dưới lạc quan - sai khi một máy ít tải nhưng chậm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'kết quả có thể lệch theo cả hai chiều, và trong trường hợp hay gặp (máy bận có đuôi, máy rảnh nhanh) nó đẹp hơn sự thật'; sửa đồng bộ ở cả năm chỗ còn lại.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "nó cho ra con số luôn ĐẸP HƠN sự thật",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng khẳng định sai như sections[6].left.text, ở đây nằm trong lời giải quiz nên được dạy như chân lý ngay sau khi trả lời; phản ví dụ 505 ms so với 10 ms đã chạy.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'con số đó không có quan hệ cố định với p99 thật - thường đẹp hơn khi máy bận nhất có đuôi dài, nhưng có thể xấu hơn'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "trung bình nằm ở chỗ ít lượt gọi nào rơi vào",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng với phân bố hai đỉnh (nhóm nhanh và nhóm chậm tách rời), không đúng với phân bố lệch phải một đỉnh như log-chuẩn mà bài gọi chung là 'lệch phải'. Mô phỏng log-chuẩn (mu=3, sigma=1): trung bình ~33 ms nằm ở phân vị ~69, mật độ quanh trung bình bằng khoảng nửa mật độ quanh trung vị - không phải vùng 'ít lượt gọi nào'. Bài đơn giản hoá mà không báo trước, lặp ở callout, diagram[1], keyTakeaways[0] và scenario tin_tb.",
+      "nguon": null,
+      "de_xuat": "Nói rõ điều kiện: 'khi độ trễ chia thành hai nhóm tách rời (ví dụ trúng cache và trượt cache), trung bình rơi vào khoảng trống giữa hai nhóm'; với phân bố lệch một đỉnh, cái hại chính là trung bình bị kéo lên mà vẫn che phần đuôi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Lựa chọn thứ hai nêu đúng cơ chế",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải câu mở đầu tự nhận phương án nhiễu 'trung bình bị ảnh hưởng bởi các giá trị ngoại lai rất lớn ở phần đuôi' là đúng cơ chế. Câu hỏi 'Vì sao... dễ gây hiểu nhầm nhất?' không loại được nó; bài do-luong-va-phan-vi còn dạy đúng cơ chế này (đuôi kéo trung bình từ 50 lên ~200 ms). Đây là nhiễu cũng đúng; ngoài ra lời giải gọi phương án theo vị trí (Low riêng, vì câu mở đầu không bị đảo).",
+      "nguon": null,
+      "de_xuat": "Viết lại phương án nhiễu thành một sai lầm thật (ví dụ 'Vì trung bình luôn cao hơn độ trễ mà đa số người dùng gặp, nên nó báo động giả'), và gọi phương án bằng nội dung thay vì 'Lựa chọn thứ hai'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "gửi yêu cầu tới hai bản sao và lấy kết quả về trước",
+      "loai": "su-pham",
+      "vi_sao": "Kỹ thuật gửi tới hai bản sao (hedged request) được hỏi ở quiz[4] và là đường 'good' của scenario, nhưng thân bài không dạy nó: chỉ xuất hiện ở closing và trong nút scenario (khối thực hành thứ hai, nằm trong mục gập). Tương tự, lập luận 'giảm thời gian chờ chỉ đổi chậm thành lỗi' được hỏi ở practicePrompt và nhắc ở quiz[4] nhưng chỉ có trong closing[1].",
+      "nguon": null,
+      "de_xuat": "Thêm một heading + paragraph sau sections[7] (trước khối exercise thì vướng ràng buộc vị trí, nên đặt sau scenario hoặc chuyển nội dung vào paragraph hiện có): vì sao lượt chậm có nguyên nhân cục bộ, gửi trễ sau p95 để chỉ tốn ~5% tài nguyên, và vì sao cắt thời gian chờ chỉ chuyển độ trễ sang tỷ lệ lỗi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "gop = trung_binh",
+      "loai": "ma",
+      "vi_sao": "Bài tập qua được bằng một sửa sai khái niệm: đã chạy 'gop = p99(may_a)' và 'gop = max(p99(may_a), p99(may_b))' - cả hai đều in đúng expectedOutput (300 ms), vì với dữ liệu này p99 gộp trùng p99 của máy bận. Người học lấy max hoặc lấy máy bận nhất vẫn qua mà không hiểu 'gộp thô rồi mới tính'.",
+      "nguon": null,
+      "de_xuat": "Đổi dữ liệu sao cho p99 gộp khác cả trung bình lẫn max các p99, ví dụ may_b = [10]*95 + [80]*5 (p99 máy B = 80, p99 gộp vẫn khác); chạy lại để chốt expectedOutput.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].right.text",
+      "quote": "Đây là cách duy nhất cho ra con số đúng",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: histogram cùng biên và các sketch gộp được (HDR histogram, t-digest, DDSketch) cho p99 chung với sai số biết trước mà không cần dữ liệu thô - đó là cách hệ thống theo dõi thật làm. Bài do-luong-va-phan-vi nói đúng 'gộp dữ liệu gốc hoặc histogram'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Gộp dữ liệu thô, hoặc histogram/sketch có thể gộp, rồi mới tính phân vị'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.tb_phan_vi.text",
+      "quote": "Bạn báo con số 400 ms",
+      "loai": "bien-tap",
+      "vi_sao": "Mâu thuẫn số trong cùng scenario: nút trước nói 'p99 của từng dịch vụ là 1,2 giây', nên trung bình p99 của hai mươi dịch vụ đó là 1,2 giây chứ không phải 400 ms. Ngoài ra lấy trung bình p99 của hai mươi dịch vụ KHÁC NHAU là một lỗi khác với lỗi gộp p99 nhiều máy của cùng một dịch vụ mà bài dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi thành p99 của nhiều máy cùng một dịch vụ, hoặc nói rõ p99 của từng dịch vụ khác nhau (vài cái 1,2 giây, phần lớn dưới 300 ms) để 400 ms là phép tính đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Đặt vùng bộ nhớ đệm cho các yêu cầu thường gặp để có thể giảm bớt số lượt gọi xuống dưới",
+      "loai": "quiz",
+      "vi_sao": "Theo chính công thức của bài (1 - (1-q)^x), giảm số lượt gọi x xuống thì xác suất chạm đuôi giảm - nên cache giảm fan-out cũng là một cách giảm đuôi có cơ sở; lời giải không nói vì sao nó sai. 'bộ nhớ đệm' đứng một mình không kèm 'cache'.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm rõ hơn, hoặc thêm vào lời giải vì sao cache làm các lượt thường gặp nhanh hơn (tức 'làm mọi thứ nhanh hơn') chứ không xử lý nguyên nhân cục bộ của đuôi.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì trung vị thay đổi chậm nên nó phát hiện vấn đề muộn hơn trung bình",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần: một suy giảm chỉ ở phần đuôi kéo được trung bình mà không xê dịch trung vị, nên trung vị thật sự phát hiện loại vấn đề đó muộn hơn (hoặc không bao giờ) so với trung bình. Người hiểu bài có thể bảo vệ câu này; lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành sai lầm không thể bảo vệ, ví dụ 'Vì trung vị bị kéo lên bởi các lượt chậm giống như trung bình'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một hệ thống có độ trễ trung bình rất đẹp vẫn có thể làm hỏng trải nghiệm",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters trùng nguyên văn lead; realWorldExample.description gần như chép sections[4]; subtitle trùng summary.keyIdea; closing[0] chép quiz[4].explanation và keyTakeaways[4]. Bài ngắn mà cùng một câu xuất hiện tới ba bốn lần.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (ví dụ dẫn một con số), realWorldExample dùng một tình huống khác với paragraph, closing nối ý thay vì chép đáp án quiz.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Vì sao trung bình nói dối",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có bốn khối nội dung giữa ba heading; p99/phân vị không được định nghĩa ở đâu trong bài, cơ chế 'phân vị không cộng được' chỉ được nêu chứ không giải thích (vì sao trọng số theo số lượt làm lệch), heading thứ ba 'Hai lỗi khi tính' là nhãn. Lesson 'Khó' dựa vào tiền đề từ bài khác mà không nhắc lại.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph định nghĩa p99 bằng thứ hạng và một paragraph giải thích vì sao máy ít lượt kéo trung bình các p99 mà gần như không ảnh hưởng p99 gộp (đúng ví dụ của bài tập).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì mỗi người dùng có điều kiện mạng khác nhau nên rốt cuộc con số độ trễ của họ cũng khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần: đo theo người dùng chỉ khác đo theo lượt gọi khi độ trễ khác nhau giữa người dùng VÀ số lượt khác nhau; phương án này nêu điều kiện thứ nhất. Lời giải không nói vì sao nó chưa đủ. Ngoài ra bài không có câu quiz nào đọc mã dù có bài tập Python.",
+      "nguon": null,
+      "de_xuat": "Thêm vào lời giải: 'Độ trễ khác nhau giữa người dùng là có, nhưng nếu mỗi người gọi số lượt như nhau thì hai cách đo cho cùng kết quả - cái làm chúng lệch là trọng số theo số lượt'. Thêm một câu đọc mã về hàm p99 của bài tập.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'p99 gộp thô: 155.0 ms' - trượt như mong muốn."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 'Trung bình các p99: 155 ms\\np99 gộp thô: 300 ms'. Nhưng 'gop = p99(may_a)' và 'gop = max(...)' cũng khớp."
+    },
+    {
+      "where": "sections[6].left.text",
+      "ket_qua": "khop",
+      "ghi_chu": "Phản ví dụ chạy bằng hàm p99 của bài: A=[10]*100, B=[1000] -> trung bình các p99 505, p99 gộp 10; bác bỏ 'luôn đẹp hơn'."
+    },
+    {
+      "where": "sections[9] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "1-0.99^20 = 0,182, khớp con số ~18% trong caption và thân bài."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "do-luong-va-phan-vi",
+      "noi_dung": "Bài kia nói p99 chung 'phụ thuộc vào máy nào nhận bao nhiêu lời gọi' và 'phải gộp dữ liệu gốc hoặc histogram'; bài này nói trung bình các p99 'luôn đẹp hơn sự thật' và gộp thô là 'cách duy nhất'."
+    },
+    {
+      "slug": "do-luong-va-phan-vi",
+      "noi_dung": "Bài kia dạy đuôi kéo trung bình từ 50 lên ~200 ms (cơ chế ngoại lai kéo trung bình); câu mở đầu bài này khoá cơ chế đó là phương án sai."
+    }
+  ],
+  "diem_manh": "Phép tính fan-out 1-(1-q)^x được nối xuyên suốt từ thân bài sang chart có thanh trượt và scenario, và bài tập dùng đúng hàm p99 theo thứ hạng để cho thấy hai cách gộp ra 155 và 300 ms.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thuật ngữ bị Việt hoá không kèm gốc ('bảng theo dõi' cho dashboard, 'bộ nhớ đệm' cho cache, 'gửi tới hai bản sao' không gọi tên hedged request) và nhiều câu lặp nguyên văn giữa các trường."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-mot-cau-hoi-ba-nguon-da-kiem",
+    "where": "quiz[5].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Đúng là thân bài (ngoài quiz) không có chữ nào dạy việc ghi lại để dùng cho lần sau, và không dạy ghi thời gian đã mất: chữ 'lưu' xuất hiện đúng một lần ('Bạn lưu lại được bằng chứng. Nếu bị hỏi, bạn chỉ được vào nguồn.'), mang nghĩa giữ bằng chứng để bảo vệ kết luận hiện tại, không phải để tái dùng; 'hai mươi phút' chỉ là ước lượng thời lượng dự án, không phải dặn ghi thời gian. Tuy vậy ba thành phần đầu của đáp án (câu hỏi, nguồn đã mở, khớp hay lệch) đều được dạy trong flow bước 3 và sơ đồ; ba phương án nhiễu (chỉ giữ câu trả lời AI, tên công cụ và giờ bắt đầu, không ghi gì) đều trái với thân bài nên người học hiểu bài vẫn chọn đúng được bằng loại trừ. Không ai bị chấm sai vì phần không được dạy; đây là khoảng trống phủ nội dung nhỏ (phần 'mất bao lâu' và khung 'dùng cho lần sau' chỉ xuất hiện trong explanation của câu hỏi), không phải mức High.",
+    "bang_chung": "Quét JSON bài đã bỏ khoá quiz: 'lần sau' 0 lần, 'bao lâu' 0, 'ghi lại' 0, 'dùng lại' 0; 'lưu' 1 lần ở block comparison ('Bạn lưu lại được bằng chứng. Nếu bị hỏi, bạn chỉ được vào nguồn.'); 'phút' chỉ ở 'Tổng cộng chừng hai mươi phút nếu câu hỏi đủ hẹp' và tiêu đề application. Flow bước 3: 'Mỗi nguồn một dòng: khớp, lệch hay không thấy, kèm câu gốc.'"
+  }
+]

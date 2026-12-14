@@ -1,0 +1,52 @@
+{
+  "unit": "L090-3",
+  "claims": [
+    {
+      "slug": "tra-loi-danh-gia-xau-cho-cong-khai",
+      "where": "quiz[1].explanation (kèm quiz[1].options[3], sections[6].items[3], sections[9].parts[2].options[0])",
+      "quote": "Nêu tên, món và giờ đến là công khai chuyện riêng của khách, và những người khác có thể đoán ra họ.",
+      "claim": "Nêu tên khách (cùng món và giờ đến) trong bản trả lời công khai là công khai chuyện riêng của khách.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.google.com/business/answer/3474122?hl=en", "trich": "Address the reviewer by name and acknowledge their specific feedback."},
+        {"url": "https://support.google.com/business/answer/3474122?hl=en", "trich": "Never share a reviewer's private information or engage in personal attacks."},
+        {"url": "https://support.google.com/maps/answer/9320433?hl=en", "trich": "Đánh giá trên Google Maps hiển thị công khai tên và ảnh người đăng (tên tài khoản hoặc tên tuỳ chỉnh) - tóm tắt, không phải nguyên văn"}
+      ],
+      "de_xuat": "Tách hai loại 'tên': tên hiển thị mà khách đã tự đăng cạnh đánh giá là công khai sẵn, và Google còn khuyên gọi tên người đánh giá; điều không được nêu là thông tin quán biết từ nội bộ (tên thật trong đơn/đặt bàn, số điện thoại, món đã gọi, giờ đến) mà khách không tự viết ra. Sửa explanation thành ví dụ 'tên thật trong đơn đặt bàn, món đã gọi và giờ đến'; có thể giữ nguyên key của câu hỏi.",
+      "ghi_chu": "Phần 'món và giờ đến' (chi tiết đơn khách không tự công khai) khớp nguyên tắc Google 'không chia sẻ thông tin riêng của người đánh giá'. Phần 'tên' mâu thuẫn trực tiếp với mẹo trả lời đánh giá của Google Business Profile. Không tìm được trang chính thức của ShopeeFood về hiển thị tên người đánh giá hay hướng dẫn trả lời - phần đó chưa xác minh. Mức Medium vì làm theo không gây hại pháp lý, chỉ là lời khuyên sai lý do."
+    },
+    {
+      "slug": "khach-noi-bi-dau-bung-sau-bua-an",
+      "where": "explanation (giải thích câu mở đầu)",
+      "quote": "Nhận lỗi và hứa đền chi phí khám bệnh là cam kết pháp lý mà chỉ chủ quán, sau khi hỏi chuyên gia, mới nên đưa ra.",
+      "claim": "Lời nhận lỗi và hứa đền chi phí khám bệnh (qua tin nhắn) có giá trị như một cam kết pháp lý.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://hethongphapluat.com/bo-luat-dan-su-2015/khoan-1-dieu-119", "trich": "thông điệp dữ liệu ... được coi là giao dịch bằng văn bản (BLDS 2015, Điều 119.1)"},
+        {"url": "https://thuvienphapluat.vn/van-ban/EN/Thuong-mai/Law-20-2023-QH15-Electronic-Transactions/577937/tieng-anh.aspx", "trich": "không bị phủ nhận giá trị pháp lý chỉ vì ... dạng thông điệp dữ liệu (Luật GDĐT 2023, Điều 8)"},
+        {"url": "https://vntr.moit.gov.vn/vi/download/1630401164%20_%2055_2010_QH12.pdf", "trich": "cung cấp thực phẩm mà gây ngộ độc phải chịu toàn bộ chi phí điều trị (Luật ATTP 2010, Điều 53.5)"},
+        {"url": "https://lsvn.vn/nguyen-tac-boi-thuong-thiet-hai-ngoai-hop-dong-theo-bo-luat-dan-su-2015-a15314.html", "trich": "BLDS 2015 Điều 585: các bên có thể thỏa thuận mức, hình thức, phương thức bồi thường - tóm tắt"}
+      ],
+      "de_xuat": "Giữ nguyên. Nếu muốn chính xác hơn: lời nhận lỗi/hứa đền qua tin nhắn có thể được coi là thỏa thuận bồi thường bằng văn bản và là chứng cứ thừa nhận lỗi.",
+      "ghi_chu": "Tin nhắn là thông điệp dữ liệu, có giá trị pháp lý (Luật GDĐT 20/2023/QH15, hiệu lực 01/7/2024) và được coi là giao dịch bằng văn bản (BLDS Điều 119); BLDS Điều 585 cho phép các bên thỏa thuận mức bồi thường, nên một lời hứa đền có thể ràng buộc và dùng làm chứng cứ. Luật ATTP Điều 53 khoản 5 đã buộc bên gây ngộ độc chịu chi phí điều trị, nên nhận lỗi bằng văn bản về thực chất là thừa nhận trách nhiệm đó. 'Cam kết pháp lý' là cách nói giản lược nhưng đúng hướng. Chưa tìm được án lệ hay văn bản hướng dẫn riêng về lời hứa bồi thường qua tin nhắn."
+    },
+    {
+      "slug": "khach-noi-bi-dau-bung-sau-bua-an",
+      "where": "sections[7].text",
+      "quote": "Nếu có nhiều khách phản ánh cùng lúc hoặc khách nhắc đến cơ quan chức năng, hãy báo chủ quán ngay và hỏi chuyên gia về an toàn thực phẩm hoặc bộ phận pháp chế.",
+      "claim": "Khi nhiều khách phản ánh hoặc khách nhắc tới cơ quan chức năng thì báo chủ quán ngay và hỏi chuyên gia; bài không nêu nghĩa vụ khai báo hay lưu mẫu.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://vntr.moit.gov.vn/vi/download/1630401164%20_%2055_2010_QH12.pdf", "trich": "phát hiện sự cố về an toàn thực phẩm ... phải khai báo với cơ sở y tế (Điều 53.1)"},
+        {"url": "https://vntr.moit.gov.vn/vi/download/1630401164%20_%2055_2010_QH12.pdf", "trich": "nguyên liệu thực phẩm phải rõ nguồn gốc và bảo đảm an toàn, lưu mẫu thức ăn (Điều 30.1)"},
+        {"url": "https://luatvietnam.vn/y-te/quyet-dinh-1246-qd-byt-bo-y-te-113551-d1.html", "trich": "khi nghi ngộ độc ... không được hủy mẫu lưu cho đến khi có thông báo khác"},
+        {"url": "https://pbgdpl.cantho.gov.vn/tam-ngung-hieu-luc-nghi-dinh-so-462026nd-cp-den-khi-co-luat-an-toan-thuc-pham-sua-doi", "trich": "Tạm ngưng hiệu lực Nghị định số 46/2026/NĐ-CP đến khi có Luật ATTP (sửa đổi)"}
+      ],
+      "de_xuat": "Lời khuyên đúng nhưng thiếu một ý pháp lý: thêm một câu rằng khi nghi có ngộ độc, chủ quán có nghĩa vụ khai báo với trạm y tế hoặc UBND xã/phường gần nhất (Luật ATTP 2010, Điều 53 khoản 1), và giữ lại mẫu lưu/thức ăn còn lại, không vứt bỏ, cho tới khi cơ quan y tế cho phép (QĐ 1246/QĐ-BYT). Nghĩa vụ này là của quán, không chỉ là 'hỏi chuyên gia'.",
+      "ghi_chu": "Luật ATTP 55/2010/QH12 (sửa đổi bởi Luật 28/2018/QH14) vẫn là luật hiện hành tới 11/2026; dự thảo Luật ATTP sửa đổi vẫn chưa được thông qua theo các kết quả tìm được. Nghị định 46/2026/NĐ-CP (thay NĐ 15/2018) đã bị tạm ngưng bằng NQ 15/2026/NQ-CP từ 06/4/2026, nên NĐ 15/2018 được áp dụng lại. Điều 30 khoản 1 Luật ATTP buộc lưu mẫu thức ăn ở cơ sở dịch vụ ăn uống nói chung. QĐ 1246/QĐ-BYT (31/3/2017) hướng dẫn chi tiết: phạm vi nêu nhà hàng, căng tin, bếp ăn tập thể, cơ sở suất ăn sẵn; theo bản tóm tắt đọc được, lưu mẫu áp dụng cho bữa từ 30 suất trở lên và giữ ít nhất 24 giờ. Quán ăn nhỏ không có tên trong danh sách phạm vi; việc QĐ 1246 có áp dụng cho chúng hay không chưa xác minh được từ văn bản gốc. Không đọc được toàn văn QĐ 3081/QĐ-BYT về chế độ báo cáo."
+    }
+  ]
+}

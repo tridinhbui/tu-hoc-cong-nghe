@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "chon-noi-dung-that-truoc-khi-dung",
+    "where": "sections[6].segments[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Task của aiLab liệt kê đủ bảng thông tin: tên, giờ 7h-19h nghỉ Chủ nhật, số 0900 123 456, đặt trước 2 ngày. Không có kênh nhắn tin, càng không có cam kết phản hồi 'bất cứ lúc nào'. Đây là một cam kết tự thêm, cùng loại với 'Giao bánh miễn phí' mà chính bài gắn error là 'AI tự thêm một cam kết tiệm chưa hề đưa ra'. Callout sections[7] dạy kiểm 'nó có trong bảng của tôi không?', và câu này trả lời là không. Nhưng segment không có trường error, nên người học đánh dấu nó sẽ thấy nhãn spotFalse = 'Đoạn này đúng', tức bài tự mâu thuẫn. Tôi không bác được: câu 'Gọi 0900... để đặt bánh' có trong bảng, còn vế 'nhắn tin bất cứ lúc nào' thì không. Tôi hạ xuống Medium: SpotErrorLab cho qua khi falseFlags <= 1, nên người học bắt đủ 3 lỗi thật vẫn qua bài. Chỉ khi họ đánh dấu thêm một câu khác cũng đúng thì mới trượt. Không có điểm quiz nào bị sai, nhưng phản hồi dạy ngược đúng kỹ năng cốt lõi của bài.",
+    "bang_chung": "lib/lessons-data/chon-noi-dung-that-truoc-khi-dung.json sections[6]: segments[1] = {text: 'Gọi 0900 123 456 để đặt bánh, hoặc nhắn tin bất cứ lúc nào.'}, không có error. Task: 'Bảng thông tin thật của tiệm chỉ có: ... số điện thoại 0900 123 456 (ví dụ); đặt trước ít nhất 2 ngày'. components/lesson-blocks/AiLabBlock.tsx: 'const ok = caught === errorIdx.length && falseFlags <= 1;'. Segment không có error mà bị đánh dấu thì nhận verdict c.spotFalse; lib/i18n/dictionaries/sections/lesson-block-practice.ts:29 spotFalse: 'Đoạn này đúng'. Nguồn: lib/ai-work-lessons/s56-a.ts:667."
+  }
+]

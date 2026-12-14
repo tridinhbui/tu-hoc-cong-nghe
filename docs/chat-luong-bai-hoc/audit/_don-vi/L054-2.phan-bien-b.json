@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "thien-kien-hien-tai-va-no-ky-thuat",
+    "where": "quiz[3].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Không bác được. Cụm 'nhìn thấy được' chỉ xuất hiện trong thân câu hỏi; thân bài không hề đóng khung cơ chế ghi nợ là 'làm cho nhìn thấy', mà là làm cho được XẾP LỊCH ('thứ không nằm trong danh sách thì không bao giờ được xếp lịch'), và explanation của câu cũng nói đúng điều đó. Với câu hỏi mở 'Cách nào...', ngưỡng cảnh báo tự động trên chỉ số chất lượng code là cách thực hành chuẩn để nợ hiện ra (SonarQube đo hẳn chỉ số technical debt). Tệ hơn, phần closing của chính bài viết 'Ghi ở đâu cũng được trừ một chỗ: chú thích trong code' - theo đó báo cáo định kỳ cho quản lý (options[0]) cũng là một chỗ ghi hợp lệ. Explanation chỉ bác phương án chú thích (options[3]), không bác options[0] hay options[1]. Hạ từ High xuống Medium: đáp án được khoá là đúng nguyên văn cơ chế bài dạy nên người đọc bài vẫn chọn được, và options[1] chỉ phủ phần nợ đo được bằng metric (không phủ nợ thiết kế/vay có ý thức) nên là 'chưa đủ' chứ không 'sai hẳn'; nhưng câu không ghi 'tốt nhất' nên người hiểu nghề bảo vệ được ít nhất một phương án nhiễu. Sửa thân câu, ví dụ 'Theo bài, cách nào khiến nợ kỹ thuật thật sự được xếp lịch để trả?', thay vì sửa phương án.",
+    "bang_chung": "lib/lessons-data/thien-kien-hien-tai-va-no-ky-thuat.json: grep 'nhìn thấy' chỉ khớp thân quiz[3]; closing: 'Ghi ở đâu cũng được trừ một chỗ: chú thích trong code'. https://docs.sonarsource.com/sonarqube-server/latest/user-guide/code-metrics/metrics-definition/ - Technical debt (sqale_index): 'A measure of effort to fix all code smells.' (WebSearch hết hạn mức; chỉ dùng WebFetch trang này)"
+  }
+]

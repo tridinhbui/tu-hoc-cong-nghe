@@ -1,0 +1,89 @@
+{
+  "slug": "dung-chung-hay-nhan-ban",
+  "id": 108,
+  "unit": "L003-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].nodes.ngoai.text",
+      "quote": "Hai đội bị buộc vào cùng một lịch phát hành dù công việc của họ độc lập.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng khi thư viện không có phiên bản (dùng chung từ một nhánh/monorepo). Thư viện phát hành có phiên bản cho mỗi đội nâng cấp theo nhịp riêng; khi đó chi phí của gom nhầm hiện ra dưới dạng lệch phiên bản và nhánh rẽ, không phải chung lịch. Bài không nhắc tới phiên bản ở đâu cả, nên người học có thể kết luận sai về cơ chế ràng buộc.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong đoạn 'Cái giá của việc gom nhầm': có phiên bản thì không chung lịch, nhưng mỗi thay đổi vẫn phải chọn giữa phá bên kia hoặc thêm cờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Giống nhau vì hai lý do khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Cách phân biệt chỉ có một câu hỏi tự vấn; bài không chỉ cách trả lời nó trên thực tế (ai là chủ của quy tắc nghiệp vụ, lịch sử thay đổi: hai đoạn có từng đổi cùng nhau không). Heading này cũng đi thẳng vào comparison mà không có đoạn trực giác.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading: hai phép thử cụ thể - hỏi chủ nghiệp vụ, xem lịch sử commit có đổi cùng nhau không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Thư viện chung đầy tham số",
+      "loai": "su-pham",
+      "vi_sao": "Bài về mã trùng lặp mà không có một dòng mã nào: không thấy hai hàm tính phí trông thế nào, và hàm gom lại mọc cờ ra sao. realWorldExample là mô tả chung chung chứ không phải trường hợp thật.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code ngắn (không chèn trước khối scenario): hàm tinh_phi(gio_hang, lam_tron_theo_hop_dong=False, ...) cho thấy cờ mọc dần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.thamso.text",
+      "quote": "Sau vài vòng thương lượng, thư viện đầy cờ và không ai hiểu tổ hợp nào còn được dùng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần nguyên văn đoạn sections[4] ('thư viện đầy cờ, không ai hiểu tổ hợp nào còn được dùng, và tách ra thì đã quá muộn vì cả hai đã xây tiếp lên trên'); 'một buổi chiều / nhiều tuần' lặp giữa callout và quiz[3].explanation; 'một chút lặp ... rẻ hơn một ràng buộc sai' lặp giữa title, keyTakeaways và closing.",
+      "nguon": null,
+      "de_xuat": "Ở nút thamso kể hệ quả cụ thể của chính tình huống (một lần đổi làm tròn làm sai hoá đơn) thay vì chép đoạn thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].oneLiner",
+      "quote": "Hỏi vì sao hai đoạn giống nhau trước khi gom, và giữa hai đội thì ngưỡng để gom phải cao hơn trong một đội.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối feynman - phép so sánh rõ nhất của bài (bảng giá niêm yết / cùng ăn tối lúc bảy giờ) - nằm trong mục gập 'Học sâu hơn', nên phần lớn người học không thấy hình ảnh trực giác nào trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh 'hai nhà cùng ăn tối lúc bảy giờ' vào lead hoặc đoạn đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cái giá của việc gom nhầm",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn danh từ, không phải mệnh đề lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'Gom nhầm biến mỗi thay đổi thành một cuộc thương lượng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu hỏi phân biệt 'một bên đổi thì bên kia có phải đổi theo không' được dạy gọn và tình huống phí vận chuyển Giỏ hàng/Hoá đơn áp nó vào một ca cụ thể.",
+  "giong_van": "Giọng như đồng nghiệp giải thích, câu ngắn; vài câu lặp gần nguyên văn giữa thân bài và tình huống."
+}

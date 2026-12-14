@@ -1,0 +1,106 @@
+{
+  "slug": "du-an-nho-mot-bieu-do-tu-bang-cua-ban-kem-mot-cau-ket-luan",
+  "id": 2644,
+  "unit": "L146-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "Tiêu đề: Phòng ban nào dùng ít phép nhất cần được nhắc sắp xếp nghỉ.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là phản hồi \"đúng\" mà người học nhận khi lắp đủ ba phần tốt, nhưng tiêu đề AI đề xuất không nói kết luận (không nêu phòng nào, không có số) - đúng kiểu tiêu đề tên bảng mà bài 4 và bước 4 của chính bài này bảo tránh. Người học được thưởng bằng một mẫu sai và không có dòng nào chỉ ra.",
+      "nguon": null,
+      "de_xuat": "Đổi thành tiêu đề kết luận có tên và số, vd. \"Kế toán dùng ít phép nhất: 4 ngày, so với 9 ngày ở phòng cao nhất\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_send.text",
+      "quote": "Sếp đọc tiêu đề và hiểu là Kế toán đang nghỉ quá ít nên sẽ bị ép nghỉ",
+      "loai": "su-pham",
+      "vi_sao": "Nhánh xấu cho rằng lỗi là sếp hiểu sai ý định (ép nghỉ thay vì nhắc sắp xếp), nhưng nhánh tốt chỉ thêm số ở đầu cột và giữ nguyên tiêu đề; lỗi hiểu sai ý định không được sửa. Kịch bản không nhất quán với chính bài học nó muốn dạy.",
+      "nguon": null,
+      "de_xuat": "Cho nhánh xấu hỏng vì thiếu số (sếp hỏi lại \"ít hơn bao nhiêu\"), hoặc cho nhánh tốt sửa cả tiêu đề để nói rõ mục đích nhắc lịch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Đoạn văn dài, logo, ngày tháng hay hai biểu đồ cho người xem chọn đều là thứ thêm vào",
+      "loai": "quiz",
+      "vi_sao": "Khoảng thời gian và nguồn số liệu là phần cần có để người xem đọc đúng biểu đồ, nên gộp \"ngày tháng\" vào thứ trang trí là dạy sai một phần. Đáp án đúng cũng bỏ sót phép thử 30 giây, thứ mà chính bài coi là bước bắt buộc của dự án.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"ngày tháng\" khỏi phương án nhiễu (để \"logo công ty, tên người làm\"); cân nhắc thêm \"đã qua phép thử 30 giây\" vào đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm bước cho dự án",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề, và là heading duy nhất của bài. Ngay sau nó, list 5 bước (sections[4]) và flow 4 bước (sections[6]) lặp cùng một quy trình; diagram, summary.formula và keyTakeaways[0] nhắc lại lần nữa. list và comparison cũng đứng liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Giữ flow, bỏ list; thêm heading mệnh đề cho phần \"vì sao tự kiểm không thấy lỗi\" và phần dữ liệu khi nhờ AI.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Phép thử: đồng nghiệp xem 30 giây rồi nói lại điều họ hiểu.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói giới hạn của phép thử: đồng nghiệp ngồi cạnh có cùng bối cảnh với bạn, khác người nhận thật; phép thử kiểm được thông điệp có truyền đi không, nhưng không kiểm được số đúng hay sai. Lý do tự kiểm thất bại (\"bạn đã biết đáp án\") chỉ được nêu, chưa được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn: phép thử này bắt được gì, bỏ sót gì, và chọn người thử càng xa bối cảnh càng tốt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Điều bạn học được ở đây sẽ dùng lại cho mọi báo cáo sau này.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chung chung không thêm thông tin (chuẩn mục 6).",
+      "nguon": null,
+      "de_xuat": "Bỏ câu hoặc thay bằng một điều cụ thể được dùng lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Số thật mới cho thấy bạn có ích trong việc thật",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tiếng Việt gượng, ý không rõ.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Số thật mới có người xem thật quan tâm, nên phép thử mới có nghĩa\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; số trong scenario (4 và 9 ngày) không mâu thuẫn chỗ nào."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Dự án gắn đúng với việc thật (bảng nghỉ phép 6 phòng) và nhấn đúng chỗ: dữ liệu cá nhân trước khi đưa cho AI, phép thử bằng người xem thật.",
+  "giong_van": "Giọng gần gũi, câu ngắn; nhưng quy trình được nhắc lại ở năm chỗ và thân bài chỉ có một heading dạng nhãn."
+}

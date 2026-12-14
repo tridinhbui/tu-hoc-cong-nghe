@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "phieu-duyet-nguoi-xem-can-nhin-thay-gi",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Thân câu hỏi là 'có thể gây vấn đề gì', tức hỏi mọi hệ quả xấu có thể xảy ra. Phương án D mô tả một hành vi có thật khi phiếu dài (nhờ AI tóm tắt) và chính explanation xếp nó là vấn đề ('làm mất mục đích kiểm bản gốc'); thân bài cũng dặn đầu vào phải là nguyên văn 'không phải bản AI tóm lại'. Vậy người hiểu bài chọn D vẫn đúng nhưng bị chấm sai. Không bác được: explanation không nói D không do phiếu dài gây ra, chỉ nói D xấu. A vẫn là đáp án tốt nhất nên lỗi là hai đáp án cùng bảo vệ được, không phải key sai.",
+    "bang_chung": "lib/lessons-data/phieu-duyet-nguoi-xem-can-nhin-thay-gi.json quiz[2]: correct=0; explanation: 'duyệt bản tóm tắt của AI làm mất mục đích kiểm bản gốc'; sections list: 'Đầu vào gốc: nguyên văn yêu cầu ... không phải bản AI tóm lại'."
+  },
+  {
+    "slug": "ghi-nhat-ky-de-sau-nay-tra-lai-duoc",
+    "where": "sections[6].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Văn bản nằm ở bước 'Kết luận' của flow 'Một lần tra cứu sau ba tháng' (trong lessons-data là sections[5] vì thứ tự đã sinh, nội dung khớp nguyên văn). Bản gửi khớp bản đã duyệt chỉ chứng minh không có sai lệch sau duyệt; nó không chứng minh nội dung đúng. Ngay trong bài, kịch bản 'Khách khiếu nại một lời hứa' là đúng trường hợp nội dung được duyệt có thể sai, khi đó lỗi nằm ở AI soạn và người duyệt bỏ sót. Viết 'quy trình đúng' và khẳng định lỗi 'không phải ở người duyệt hay AI' chỉ đúng cho nhánh lệch, còn nhánh khớp bị bỏ trống kết luận về trách nhiệm. Hạ xuống Medium: có thể đọc 'quy trình đúng' là 'quy trình được tuân thủ', và câu hỏi ở bước 1 chỉ hỏi ai đồng ý và bản nào (đã trả lời được), nên đây là phát biểu thiếu/dễ hiểu sai chứ không sai thẳng một kiến thức được chấm điểm.",
+    "bang_chung": "lib/lessons-data/ghi-nhat-ky-de-sau-nay-tra-lai-duoc.json: flow step 1 'ai đồng ý email có mức giảm giá ngày đó, và đó là bản nào'; step 4 'Bản khớp thì quy trình đúng'; scenario s1 'công ty hứa giao trong 2 ngày bằng email'."
+  }
+]

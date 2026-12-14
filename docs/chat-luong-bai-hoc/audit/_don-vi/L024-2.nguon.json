@@ -1,0 +1,48 @@
+{
+  "unit": "L024-2",
+  "claims": [
+    {
+      "slug": "chi-muc-trong-co-so-du-lieu",
+      "where": "quiz[2].options[1] (correct: 1) + quiz[2].question",
+      "quote": "Truy vấn chỉ lọc theo cột B mà không có điều kiện nào trên cột A đứng trước",
+      "claim": "Với chỉ mục (A, B), truy vấn chỉ lọc theo B KHÔNG dùng được chỉ mục.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://www.postgresql.org/docs/18/indexes-multicolumn.html", "trich": "given an index on (x, y), and a query condition WHERE y = 7700 ... skip scan"},
+        {"url": "https://dev.mysql.com/doc/refman/8.0/en/range-optimization.html", "trich": "as of MySQL 8.0.13 ... a method called Skip Scan"},
+        {"url": "https://www.sqlite.org/optoverview.html", "trich": "SQLite is able to use an index even if the first few columns ... omitted"}
+      ],
+      "de_xuat": "Giữ đáp án (vẫn là phương án đúng nhất trong bốn), nhưng đổi câu hỏi thành 'truy vấn nào thường KHÔNG tận dụng được nó theo cách thông thường' hoặc thêm vào explanation: PostgreSQL 18, MySQL 8.0.13+ và SQLite (sau ANALYZE) có skip scan, chỉ đáng khi cột A có rất ít giá trị khác nhau; còn lại bộ tối ưu sẽ quét bảng.",
+      "ghi_chu": "PG 18 docs xác nhận B-tree skip scan cho điều kiện chỉ trên cột không đứng đầu, nhưng 'thường chỉ khi có rất ít giá trị x khác nhau'; nhiều giá trị thì planner thường chọn quét tuần tự. MySQL 8.0.13+ có Skip Scan (bật mặc định qua optimizer_switch skip_scan) với điều kiện hẹp: một bảng, không GROUP BY/DISTINCT, chỉ tham chiếu cột trong chỉ mục, phải có điều kiện khoảng trên cột C. SQLite (engine dùng trong exercise của bài) cũng có skip-scan nhưng chỉ khi đã ANALYZE và cột đầu có khoảng 18+ bản trùng mỗi giá trị. Nên 'KHÔNG dùng được'/'vô dụng' tuyệt đối là không còn chính xác; ý thực hành (thứ tự cột quan trọng, từ trái sang là đường chính) vẫn đúng."
+    },
+    {
+      "slug": "chi-muc-trong-co-so-du-lieu",
+      "where": "realWorldExample.description",
+      "quote": "Nhưng nó vô dụng với truy vấn chỉ lọc theo tên",
+      "claim": "Chỉ mục (họ, tên) vô dụng với truy vấn chỉ lọc theo tên.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://www.postgresql.org/docs/18/indexes-multicolumn.html", "trich": "only taken when there are so few distinct x values"},
+        {"url": "https://dev.mysql.com/doc/refman/8.0/en/range-optimization.html", "trich": "as of MySQL 8.0.13 ... Skip Scan"}
+      ],
+      "de_xuat": "Đổi 'vô dụng' thành 'gần như không giúp được' hoặc 'thường không dùng được', kèm một câu: một số hệ (PostgreSQL 18, MySQL 8.0.13+) có skip scan, chỉ có lợi khi cột đầu có rất ít giá trị khác nhau - mà họ thì có rất nhiều.",
+      "ghi_chu": "Riêng ví dụ họ/tên thì kết luận thực tế gần đúng: họ có nhiều giá trị khác nhau nên skip scan hiếm khi có lợi. Vấn đề là từ tuyệt đối 'vô dụng'."
+    },
+    {
+      "slug": "chi-muc-trong-co-so-du-lieu",
+      "where": "sections[8].items[2] (list 'Ba trường hợp chỉ mục không giúp được')",
+      "quote": "nó dùng được từ TRÁI sang, nên chỉ mục theo họ rồi tên vô dụng với truy vấn chỉ lọc theo tên",
+      "claim": "Chỉ mục nhiều cột chỉ dùng được từ trái sang; bỏ cột đầu thì vô dụng.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://www.postgresql.org/docs/18/indexes-multicolumn.html", "trich": "Skip scan works by generating a dynamic equality constraint internally"},
+        {"url": "https://www.sqlite.org/optoverview.html", "trich": "indexes are only useful if there are WHERE-clause constraints on the left-most columns"}
+      ],
+      "de_xuat": "Giữ 'dùng được từ TRÁI sang' như quy tắc chung, đổi 'vô dụng' thành 'thường không giúp được', và thêm ngoại lệ skip scan một vế. Cân nhắc sửa đồng bộ keyTakeaways[3] ('Chỉ mục nhiều cột dùng được từ TRÁI sang') nếu muốn nêu ngoại lệ.",
+      "ghi_chu": "Chính SQLite docs gọi quy tắc từ-trái-sang là 'general rule' rồi nêu ngoại lệ skip-scan; đó là cách diễn đạt nên theo."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "cong-cu-moi-ra-hay-chi-doi-ten-cong-cu-cu",
+    "where": "quiz[4].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án nói rõ 'Dùng nó cho cả ba việc' - tức giao cả việc tra đơn cho công cụ vốn không làm được việc đó, rồi chỉ vá bằng tay 'khi cần' (khi phát hiện công cụ hỏng). Đáp án đúng thì KHÔNG giao tra đơn cho công cụ ('việc tra đơn vẫn làm như cũ'). Hai phương án khác nhau ở đúng điểm mặc định: công cụ làm trước rồi người sửa, hay người làm ngay từ đầu. Lời giải 'Dùng cho cả ba khi công cụ không làm được là tự tạo rủi ro' bác chính mệnh đề 'dùng cho cả ba' có trong phương án, không bác điều phương án không nói. Đây là nhầm lẫn thật của người học (cố gom mọi việc vào một công cụ rồi vá lỗ hổng), hợp quy tắc 3. Còn lại một chút mơ hồ ở cụm 'tự điền việc thứ ba bằng tay' có thể bị đọc lướt thành 'tự làm việc thứ ba', và lời giải có thể nói cụ thể hơn rủi ro là gì (công cụ không tra được đơn sẽ để trống hoặc trả lời sai trạng thái đơn) - mức Low về diễn đạt, không phải lỗi khoá đáp án hay phương án bảo vệ được.",
+    "bang_chung": "quiz[4].options[2] = 'Dùng nó cho cả ba việc và tự điền việc thứ ba bằng tay khi cần'; options[3] (correct=3) = '...việc tra đơn vẫn làm như cũ'; explanation: 'Dùng cho cả ba khi công cụ không làm được là tự tạo rủi ro.' Thân bài (flow 'So và kết luận') dạy dùng công cụ theo đúng việc nó làm tốt hơn, không gom việc."
+  }
+]

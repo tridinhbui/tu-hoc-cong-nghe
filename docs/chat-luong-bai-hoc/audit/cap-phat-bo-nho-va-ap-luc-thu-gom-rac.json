@@ -1,0 +1,141 @@
+{
+  "slug": "cap-phat-bo-nho-va-ap-luc-thu-gom-rac",
+  "id": 1412,
+  "unit": "L050-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 50.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì thu gom thưa hơn nhưng mỗi lượt dừng lại dài hơn, nên đuôi độ trễ tệ đi",
+      "loai": "ky-thuat",
+      "vi_sao": "Được khoá như chân lý chung (cùng sections[2].text 'vùng nhớ lớn hơn nghĩa là mỗi lượt dừng dài hơn'). Với bộ thu gom thế hệ kiểu sao chép, thời gian dừng tỷ lệ với lượng đối tượng CÒN SỐNG chứ không với kích thước vùng; vùng trẻ lớn hơn cho đối tượng thêm thời gian chết nên ít bị thăng hạng hơn - chính tiền đề 'chết trẻ gần như miễn phí' của bài. Bộ thu gom đồng thời (G1, ZGC, Shenandoah, Go) tách thời gian dừng khỏi kích thước heap; tăng heap là cách chữa phổ biến và thường có hiệu quả. Chỉ đúng với lượt dọn toàn bộ stop-the-world.",
+      "nguon": null,
+      "de_xuat": "Nói rõ điều kiện: 'với lượt dọn toàn bộ dừng cả chương trình, vùng lớn hơn thì mỗi lượt dài hơn; bộ thu gom đồng thời thì không'. Sửa đáp án quiz[3] cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lựa chọn kia đều là chi phí thật của mẫu này.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao dùng lại đối tượng không phải lúc nào cũng tốt?' không giới hạn, và lời giải tự nhận ba phương án nhiễu cũng đúng - câu có bốn đáp án. options[2] (dữ liệu cũ còn sót gây lỗi logic) còn là lý do phổ biến nhất trong thực tế.",
+      "nguon": null,
+      "de_xuat": "Thay ba phương án nhiễu bằng ngộ nhận thật, hoặc đổi câu hỏi thành 'với bộ thu gom thế hệ, vì sao...'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Tỷ lệ phần trăm thời gian CPU mà bộ thu gom rác đang sử dụng",
+      "loai": "quiz",
+      "vi_sao": "Phần trăm thời gian dành cho thu gom là thước đo trực tiếp và chuẩn của áp lực/chi phí thu gom (GC overhead); câu hỏi hỏi chỉ số 'phản ánh' áp lực tốt nhất, không hỏi chỉ số chỉ ra nguyên nhân. Lời giải tự thừa nhận nó là hệ quả. Chính scenario của bài chẩn đoán bằng tín hiệu này ('bộ thu gom rác tiêu một phần đáng kể thời gian').",
+      "nguon": null,
+      "de_xuat": "Hỏi 'chỉ số nào chỉ thẳng vào chỗ cần sửa trong mã' hoặc thay phương án nhiễu bằng một ngộ nhận thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Nhóm đối tượng dùng lại cũng dính đúng cái bẫy đó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đối tượng trong nhóm dùng lại sống mãi: thăng hạng một lần rồi nằm yên ở vùng già, không bị sao chép qua lại như bộ đệm 'chết giữa đời'. Chi phí của nó là khác (vùng già lớn hơn để đánh dấu, rào ghi, dữ liệu cũ). Ở Go, sync.Pool là cách chuẩn để giảm áp lực thu gom. Mâu thuẫn với bài bo-nho-va-thu-gom-rac khuyên dùng lại vùng đệm.",
+      "nguon": null,
+      "de_xuat": "Tách hai trường hợp: bộ đệm giữ rồi bỏ (đắt nhất) và nhóm dùng lại vĩnh viễn (đánh đổi khác, có runtime nó giúp).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].left.text",
+      "quote": "Gần như miễn phí với phần lớn bộ thu gom hiện đại.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi chỉ được nêu: bài không giải thích vì sao rác chết trẻ rẻ (bộ thu gom sao chép chỉ chạm tới đối tượng còn sống, nên chi phí tỷ lệ với số sống sót), không giới thiệu khái niệm thế hệ/vùng trẻ/thăng hạng (generational GC, young generation, promotion) dù quiz và scenario dùng 'thăng hạng', và không nói runtime nào (Go không theo thế hệ).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph cơ chế: vùng trẻ đầy → chép đối tượng còn sống sang vùng khác → phần còn lại bỏ nguyên khối; nêu thuật ngữ gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Tìm chỉ số TỶ LỆ CẤP PHÁT trong công cụ theo dõi của bạn",
+      "loai": "su-pham",
+      "vi_sao": "Bài không có mã, không có ví dụ đoạn mã cấp phát trong vòng lặp được sửa, không nêu công cụ đo tỷ lệ cấp phát nào (JFR, dotnet-counters, Go pprof alloc, tracemalloc); người học không biết tìm chỉ số đó ở đâu.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code ngắn so hai cách viết vòng lặp và đo số lượt cấp phát (vd. tracemalloc), kèm đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Một đối tượng tạm trong vòng lặp chạy một triệu lần là một triệu lượt cấp phát.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý: closing chép quiz[2].explanation; lead trùng whyItMatters; summary.keyIdea trùng subtitle; sections[7] trùng practicePrompt.explanation; realWorldExample là một khái niệm (company: 'Đối tượng sống sót mới là đắt') lặp comparison, không phải ví dụ thực tế.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm một góc nhìn; realWorldExample kể một ca thật (dịch vụ, runtime, số liệu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].title",
+      "quote": "Lượng rác sinh ra mỗi phút",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ chỉ vẽ một phép nhân tuyến tính (đối tượng x yêu cầu x KB), không cho thấy cơ chế bài dạy là chi phí theo số đối tượng sống sót.",
+      "nguon": null,
+      "de_xuat": "Vẽ chi phí thu gom theo tỷ lệ sống sót, hoặc thời gian dừng theo kích thước vùng cho hai loại bộ thu gom.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "các cấu trúc dữ liệu lớn đã được giữ ở ngay trong bộ nhớ suốt vòng đời tiến trình",
+      "loai": "bien-tap",
+      "vi_sao": "Viết thường chữ đầu, và cụm 'ở ngay trong' là đệm chữ để kéo dài phương án.",
+      "nguon": null,
+      "de_xuat": "Viết hoa và gọn lại: 'Các cấu trúc dữ liệu lớn giữ trong bộ nhớ suốt vòng đời tiến trình'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính x*rps*kb*60/1024 ở hai đầu thanh trượt: hữu hạn, đơn vị MB/phút đúng (đối tượng/yêu cầu x yêu cầu/s x KB x 60 / 1024)."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã; đọc mọi nhánh, mỗi nhánh có kết thúc."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "vùng nhớ lớn hơn nghĩa là mỗi lượt dừng dài hơn — Với bộ thu gom mặc định hiện hành (G1/ZGC trên JVM, .NET, V8, Go), thời gian dừng có tăng theo kích thước heap không?",
+    "Phần lớn bộ thu gom rác hiện đại dọn đối tượng chết trẻ gần như miễn phí. — Đúng với bộ thu gom thế hệ (JVM, .NET, V8); Go không theo thế hệ - có cần nêu runtime?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bo-nho-va-thu-gom-rac",
+      "noi_dung": "Bài kia khuyên 'dùng lại vùng đệm thay vì cấp phát mới mỗi vòng' như cách giảm rác hiệu quả; bài này nói nhóm đối tượng dùng lại 'dính đúng cái bẫy' của bộ đệm giữ đối tượng tới lúc thăng hạng."
+    }
+  ],
+  "diem_manh": "Luận điểm trung tâm (sửa ở chỗ cấp phát, đo bằng tỷ lệ cấp phát thay vì mức bộ nhớ đang dùng) đúng và scenario đi qua đúng các sai lầm thường gặp.",
+  "giong_van": "Câu ngắn và dứt khoát nhưng khẳng định tuyệt đối không kèm điều kiện runtime; thuật ngữ 'thăng hạng', 'vùng' dùng mà không giới thiệu từ gốc."
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "quy-trinh-noi-dung-hang-tuan-voi-ai",
+  "id": 1775,
+  "unit": "L073-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].nodes.review.text",
+      "quote": "Chỉ bài đầu tiên có đơn: 4 đơn. Ba bài kia không có đơn nào hoặc chưa đăng.",
+      "loai": "bien-tap",
+      "vi_sao": "Nút s0 nói tuần trước chỉ đăng 1 trong 5 bài, nên không thể có \"ba bài kia không có đơn nào\"; và 1 + 3 không bằng 5. Người học đọc kỹ sẽ thấy tình huống tự mâu thuẫn ngay ở bước đọc số liệu.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Bài duy nhất bạn đăng mang về 4 đơn; bốn bài còn lại chưa đăng.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Còn mật khẩu và dữ liệu cá nhân của khách tuyệt đối không được đưa vào công cụ AI",
+      "loai": "ky-thuat",
+      "vi_sao": "Gộp mật khẩu (đúng là không bao giờ) với dữ liệu cá nhân khách thành một lệnh tuyệt đối không giải thích; các bài khác trong kho dạy rằng xử lý dữ liệu cá nhân cần cơ sở hợp pháp, chứ không cấm tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Tách hai ý: mật khẩu không bao giờ; dữ liệu khách không dán vào công cụ AI công cộng vì đó là chuyển dữ liệu cho bên thứ ba mà khách chưa đồng ý.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba thứ đó là \"bộ khung câu lệnh\" từ các bài trước",
+      "loai": "bien-tap",
+      "vi_sao": "Danh sách bộ khung trong sections[3] có bốn mục (thêm \"Con số chính bạn đo\"), lời giải lại nói ba thứ - người học đối chiếu sẽ bối rối.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm con số chính vào đáp án, hoặc nói rõ con số chính không cần dán vào câu lệnh.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Mật khẩu tài khoản mạng xã hội để dán vào công cụ AI cho tiện",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô lý, loại được ngay; quiz[0].options[0] \"Viết ngay bài đầu tiên\" và quiz[1].options[2] \"Vì không hẹn giờ được quá một tháng\" cũng mỏng, ngắn hẳn so với các phương án khác (luật 3 và 6).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Bản nháp AI tuần trước để sửa lại dùng tiếp tuần này\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bộ khung dùng lại mỗi tuần",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài hiển thị chỉ có một heading nhãn + list bốn mục; cơ chế chính của bài - vòng phản hồi tuần này đo, tuần sau sửa - chỉ nằm trong explanation của câu mở đầu, quiz[1] và feynman (bị gập).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph và heading mệnh đề về vòng phản hồi, vd. \"Làm theo tuần vì mỗi tuần học được từ tuần trước\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Quy trình tốt chịu được một tuần hỏng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu lặp nguyên văn ở quiz[3].explanation, và ý lặp tiếp ở keyTakeaways[3] cùng scenario ngay sau; callout không thêm gì mà scenario chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Bỏ callout hoặc viết lại thành góc nhìn khác, vd. vì sao đăng bù gấp đôi làm hỏng số liệu tuần sau.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì không hẹn giờ được quá một tháng",
+      "loai": "thoi-diem",
+      "vi_sao": "Giới hạn hẹn giờ đăng khác nhau theo nền tảng và thay đổi theo thời gian; một nhiễu nêu giới hạn công cụ như sự thật có thể đúng ở nơi này, sai ở nơi khác.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn không phụ thuộc tính năng nền tảng.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Vì không hẹn giờ được quá một tháng - các nền tảng phổ biến (Meta Business Suite, TikTok, Zalo OA) ở 2026-11 cho hẹn giờ đăng trước tối đa bao lâu?",
+    "Còn mật khẩu và dữ liệu cá nhân của khách tuyệt đối không được đưa vào công cụ AI - Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 cấm hẳn hay yêu cầu cơ sở hợp pháp/sự đồng ý?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario một tuần hỏng nhịp có nhánh rẽ thật (bỏ, đăng bù, đổi mọi thứ, hẹn giờ không soát) nối lại đủ năm bài trước của chặng.",
+  "giong_van": "Ví von đi chợ nấu ăn cả tuần dễ hiểu và câu chữ tự nhiên, nhưng thân bài mỏng và một vài câu lặp nguyên văn giữa callout, quiz và keyTakeaways."
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "ap-luc-nguoc",
+  "id": 154,
+  "unit": "L010-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 65.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "correctOption",
+      "quote": "Không gì cả, nó chỉ chuyển tình trạng quá tải thành độ trễ ngày một tăng",
+      "loai": "dap-an",
+      "vi_sao": "Đề không nói quá tải là bền vững, và chính explanation mở bằng \"Hàng đợi hấp thụ được đỉnh ngắn hạn\" - quiz[4] còn khoá đúng ý đó. Vì vậy đáp án tuyệt đối \"Không gì cả\" mâu thuẫn lời giải, còn hai nhiễu \"phân bố tải đều hơn nên tránh được các đỉnh đột ngột\" và \"bảo vệ các dịch vụ phía sau\" là đúng với mẫu queue-based load leveling.",
+      "nguon": null,
+      "de_xuat": "Thêm \"một cách bền vững\" vào câu hỏi và bỏ \"Không gì cả\" khỏi đáp án (vd. \"Chỉ chuyển quá tải thành độ trễ ngày một tăng\"); viết lại hai nhiễu thành sai lầm thật, như \"Tạo thêm năng lực xử lý cho phần việc tồn đọng\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Giới hạn số lần có giúp nhưng nếu mọi khách cùng thử lại ngay lập tức",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn (\"Cơ chế nào giúp thử lại không làm tình hình tệ hơn?\"), và lời giải tự nhận nhiễu \"Giới hạn số lần thử lại tối đa\" có giúp. Một người hiểu bài bảo vệ được nhiễu đó (retry budget là kỹ thuật chuẩn).",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Cơ chế nào ngăn các lần thử lại dồn thành một đợt sóng đồng bộ?\", hoặc thay nhiễu bằng một sai lầm thật như \"Thử lại ngay lập tức để giảm thời gian người dùng chờ\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Giãn cách tăng dần kèm ngẫu nhiên, và cầu dao cắt khi đích đang hỏng",
+      "loai": "su-pham",
+      "vi_sao": "Giãn cách tăng dần (exponential backoff) và thêm ngẫu nhiên (jitter) không xuất hiện ở bất kỳ khối nào trong sections; chỉ có trong practicePrompt.explanation. Cầu dao chỉ được nêu một dòng trong list, không giải thích vì sao nó cắt vòng xoáy. Quiz chấm điểm một khái niệm thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sau list (sections[6]) hai câu về backoff + jitter: vì sao chờ tăng dần làm giảm tải, vì sao ngẫu nhiên rải đợt sóng; và cơ chế mở/đóng của cầu dao (circuit breaker).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Nói không là một tính năng",
+      "loai": "su-pham",
+      "vi_sao": "Bài mang tên \"Áp lực ngược\" nhưng không định nghĩa thuật ngữ, không ghi từ gốc backpressure, và không phân biệt báo ngược cho phía gửi chậm lại (backpressure thật: chặn, flow control) với từ chối/bỏ tải (load shedding). Bốn biện pháp chỉ được liệt kê, không có cơ chế.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph định nghĩa backpressure là tín hiệu truyền ngược lên phía gửi (từ chối 429/503, chặn khi hàng đầy, cửa sổ TCP), rồi nói từ chối sớm là một dạng của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Thời gian chờ ở mọi ranh giới: một lời gọi treo chiếm tài nguyên của bên gọi.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Thời gian chờ\" được dùng cho hai khái niệm khác nhau trong cùng bài: thời gian yêu cầu nằm trong hàng (\"Thời gian chờ tăng dần\", sections[2]) và giới hạn timeout ở đây. Người học dễ hiểu \"đặt thời gian chờ\" là kéo dài hàng chờ.",
+      "nguon": null,
+      "de_xuat": "Dùng \"giới hạn thời gian chờ (timeout)\" cho nghĩa thứ hai ở mọi chỗ, giữ \"thời gian chờ\" cho độ trễ trong hàng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Hấp thụ những đỉnh ngắn hạn khi khả năng xử lý trung bình vẫn đủ",
+      "loai": "su-pham",
+      "vi_sao": "Công dụng đúng của hàng đợi (san phẳng đỉnh ngắn hạn) không được dạy trong sections; chỉ có ở explanation của câu mở đầu. Thân bài chỉ nói mặt hại của hàng đợi.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[2]: hàng đợi có ích khi tốc độ đến trung bình thấp hơn tốc độ xử lý, và hại khi không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì nó cho phép hệ thống chuyển sang dịch vụ dự phòng",
+      "loai": "quiz",
+      "vi_sao": "Timeout đúng là điều kiện để chuyển sang fallback, và \"phát hiện sớm dịch vụ không ổn định\" (options[0]) cũng là lợi ích thật. Câu hỏi \"Vì sao ... quan trọng\" không loại trừ hai lý do này; chỉ cụm \"ở mọi ranh giới\" mới hướng tới đáp án.",
+      "nguon": null,
+      "de_xuat": "Hỏi rõ hơn: \"Không đặt timeout ở một lời gọi thì sự cố lan ra thế nào?\" và đổi hai nhiễu thành sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Dịch vụ chậm lại, khách thử lại, tải tăng gấp ba, dịch vụ chậm hơn nữa.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample chép gần nguyên văn callout sections[3]; ý vòng xoáy thử lại còn lặp ở flow, practicePrompt và keyTakeaways. Không có sự cố thật hay con số thật nào.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ cụ thể (một dịch vụ, tải đo được, cách cắt vòng), hoặc ít nhất viết lại để thêm góc nhìn chứ không chép callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow năm bước giải thích từng nhịp của vòng thử lại tự khuếch đại, và scenario đặt người học vào một sự cố cụ thể có cả nhánh hàng đợi giới hạn so với vô hạn.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thiếu thuật ngữ gốc (backpressure, timeout, circuit breaker, backoff, jitter) và chỉ có hai heading cho một bài \"Khó\"."
+}

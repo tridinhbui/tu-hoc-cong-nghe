@@ -1,0 +1,111 @@
+{
+  "slug": "mini-project-goi-hop-tuan-dau-cuoi",
+  "id": 2049,
+  "unit": "L086-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Chặng tiếp theo: theo dõi tiến độ và rủi ro.",
+      "loai": "su-pham",
+      "vi_sao": "Tiến độ và rủi ro là Bài 11-15 của chính Chặng 32 (bang-theo-doi-tien-do-mot-nhin-la-hieu ... mini-project-bang-tien-do-va-rui-ro-mot-trang); chặng tiếp theo (Chặng 33) mở bằng giao-viec-mot-trang-cho-nguoi-moi. Câu nối chỉ là câu 'bài sau nói về' và còn gọi sai đơn vị.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu nối bằng nội dung, ví dụ: cột 'hạn' trong biên bản là dữ liệu đầu vào cho bảng tiến độ ở bài sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này gom năm bài học trước thành một gói ba khuôn",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters nói 'Bốn bài trước dạy từng mảnh: mục tiêu họp, biên bản, bắt lỗi, nhắc việc' - đúng là bốn bài (Bài 6-9). Bài 5 là mini project kế hoạch một trang, không thuộc gói họp. Hai trường mâu thuẫn nhau về số bài.",
+      "nguon": null,
+      "de_xuat": "Sửa lead thành 'bốn bài trước' cho khớp whyItMatters.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items",
+      "quote": "Khuôn 1, chương trình: điều cần quyết, người quyết, người cầm dữ kiện, số phút mỗi mục, tài liệu đọc trước.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là mini project mà sản phẩm là ba khuôn, nhưng bài chỉ cho thấy nguyên văn khuôn 2 (trong phản hồi aiLab). Khuôn 1 và khuôn 3 chỉ được liệt kê tên ô; người học không thấy một khuôn chương trình hay một tin nhắc mẫu hoàn chỉnh để chép và dùng.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code language text chứa nguyên văn ba khuôn có ô điền, đặt sau scenario (trước closing) để không dịch vị trí khối thực hành, kèm caption nói vì sao mỗi ô tồn tại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: mỗi tuần làm lại từ đầu",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading. Phần sau (list ba khuôn, flow một tuần, aiLab, callout đối chiếu, scenario) không có heading dẫn lập luận, nên đọc heading không ra được dàn ý; lý do tách ba khuôn (mỗi khuôn một cách kiểm) không có chỗ đứng trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Đổi heading hiện có thành mệnh đề dẫn ba khuôn (ví dụ 'Ba khuôn vì ba cách kiểm khác nhau') và thêm heading 'Khuôn không thay việc đối chiếu' trước callout sections[7] - vị trí sau aiLab nên không dịch khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Chương trình kiểm bằng cộng số phút, biên bản kiểm bằng ghi chú gốc, tin nhắc kiểm bằng lời hứa có thật hay không: ba cách kiểm khác nhau.",
+      "loai": "quiz",
+      "vi_sao": "Lý do tách ba khuôn - mỗi khuôn một cách kiểm - chỉ được nêu ở keyTakeaways và ở lời giải quiz; thân bài chỉ rải rác ('tự kiểm tổng thời gian' trong flow, 'không có lời hứa bịa' trong list) mà không nói đó là lý do tách. Câu hỏi kiểm một ý mà thân bài không lập luận.",
+      "nguon": null,
+      "de_xuat": "Gộp vào paragraph sections[3] (không thêm khối) một câu nói rõ ba cách kiểm và vì sao gộp vào một prompt thì không kiểm được từng bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Có thật nhiều màu sắc và biểu tượng để dễ nhìn",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu 'màu sắc và biểu tượng' và 'giọng trang trọng như văn bản hành chính' (quiz[0].options[3]) không phải sai lầm người học thực sự mắc khi dựng khuôn; bị loại ngay, câu bốn phương án thành câu hai phương án. Tương tự 'cảm nghĩ' ở quiz[2].options[0] và 'Để bạn dùng cả ba mỗi lần họp dù việc không cần đến' ở quiz[1].options[3].",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật: 'Một khuôn chung cho cả ba việc để chỉ phải mở một tệp', 'Để trống hoàn toàn cho AI tự quyết cấu trúc mỗi tuần'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Gói họp tuần là ba khuôn ngắn, mỗi khuôn có ô điền và một dòng chống bịa.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'ba khuôn ngắn có ô điền và dòng chống bịa' xuất hiện gần nguyên văn ở whyItMatters, lead, keyTakeaways[0]-[1], summary.keyIdea, closing[0] và openingOptions[0]; các trường sau không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Để closing nói hệ quả (khuôn biến lỗi AI từ ngẫu nhiên thành lặp lại được nên sửa được ở gốc), keyIdea giữ định nghĩa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[1].text",
+      "quote": "(Đúng bốn cột, nhưng thiếu dòng chống bịa: lần dán ghi chú thiếu, AI vẫn sẽ điền người và hạn cho đủ bảng.)",
+      "loai": "bien-tap",
+      "vi_sao": "Lời bình của tác giả nằm lẫn trong văn bản giả lập là câu trả lời của AI (cả responses[2]), khiến người học khó tách đâu là đầu ra AI, đâu là nhận xét.",
+      "nguon": null,
+      "de_xuat": "Tách nhận xét ra khỏi văn bản phản hồi hoặc đánh dấu rõ 'Nhận xét:'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khớp chặt với bốn bài trước (bốn cột biên bản, 'chưa rõ', 'vướng gì, cần gì', cảnh báo 'đã thống nhất'), và scenario minh hoạ đúng chỗ khuôn đẹp vẫn để lọt hạn bịa.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ quán phở dễ hiểu; nhưng bài chỉ có một heading nên đọc như chuỗi khối hơn là một lập luận, và ý chính lặp ở sáu trường."
+}

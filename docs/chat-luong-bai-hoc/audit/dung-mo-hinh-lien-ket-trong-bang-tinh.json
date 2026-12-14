@@ -1,0 +1,138 @@
+{
+  "slug": "dung-mo-hinh-lien-ket-trong-bang-tinh",
+  "id": 1433,
+  "unit": "L060-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[3]",
+      "quote": "Vì cần một chỗ duy nhất để nhập dữ liệu đầu vào cho toàn bộ mô hình",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu này chính là nguyên tắc cốt lõi của bài: realWorldExample kết luận 'khác biệt ... ở chỗ giả định chỉ được nhập một lần', heading đầu là 'Một nguồn giả định duy nhất', và explanation nói ba bảng nối 'qua một bộ giả định duy nhất'. Lời giải gọi nó là 'tiện lợi về hình thức' trái với chính bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một lý do sai thật (vd. 'Vì Excel tính nhanh hơn khi các sheet tham chiếu lẫn nhau').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vòng lặp trong mô hình xuất hiện khi nào?",
+      "loai": "quiz",
+      "vi_sao": "Tham chiếu vòng (circular reference) được hỏi ở quiz[2] và quiz[3] và có trong tiêu đề, nhưng thân bài chỉ có một mục list 'Vòng lặp chỉ bật khi thật sự cần; phần lớn trường hợp dùng giá trị kỳ trước' và một nút scenario trong mục gập. Không chỗ nào giải thích vòng lặp là gì, vì sao Excel cần bật tính lặp (iterative calculation), hay 'dùng giá trị kỳ trước' phá vòng thế nào.",
+      "nguon": null,
+      "de_xuat": "Thêm heading + paragraph về tham chiếu vòng: ví dụ chi phí ↔ số máy, cách Excel báo, tuỳ chọn tính lặp, và cách phá vòng bằng giá trị kỳ trước kèm sai số của nó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Đặt giá trị cố định cho đại lượng đó",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi là 'Cách nào tránh được vòng lặp', không phải cách tốt nhất. Gán giá trị cố định (dán giá trị) chắc chắn phá được vòng - bài 1431 còn dạy 'Dán giá trị là thao tác bắt buộc khi cắt liên kết vòng lặp'; 'Tách phần gây vòng lặp ra tính thủ công' cũng tránh được. Lời giải không nói vì sao các nhiễu sai. Thêm nữa, đáp án dài 64 ký tự trong khi ba nhiễu 36–44 ký tự (luật 6).",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Cách nào tránh vòng lặp mà vẫn giữ mô hình tự cập nhật khi đổi giả định?', viết nhiễu dài tương đương và nói trong lời giải vì sao gán số cứng vi phạm nguyên tắc một sheet giả định.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Kết quả của mô hình khác xa so với những gì đã xảy ra trong thực tế",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi 'Dấu hiệu nào cho thấy mô hình đã trở nên khó tin?' không giới hạn 'sớm nhất', nhưng lời giải chỉ bảo vệ đáp án là 'dấu hiệu sớm nhất'. Kết quả lệch xa thực tế là dấu hiệu hiển nhiên của một mô hình khó tin; người hiểu bài bảo vệ được nhiễu này. Ý 'chỉ tác giả dám sửa' cũng chỉ có ở closing và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm 'sớm nhất' hoặc 'về cấu trúc' vào câu hỏi, hoặc thay nhiễu bằng một dấu hiệu sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Bằng 0 thì không cần diễn giải: mắt lướt qua một hàng số 0 và dừng lại ngay ở ô đầu tiên khác đi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bỏ qua sai số dấu phẩy động: hiệu của các số thực trong Excel có thể ra 1E-12 thay vì 0, nên ô kiểm 'bằng 0 hoặc khác 0' cần ROUND hoặc ngưỡng ABS(...) < 0,001. Không nêu giới hạn này thì người học dựng ô kiểm báo lỗi giả hoặc lại phải 'diễn giải' đúng như bài muốn tránh.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: ô kiểm dạng =ROUND(cuối - (đầu + thêm - gỡ), 2), bằng 0 khi khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].starter",
+      "quote": "# TODO: kiểm tra lại dấu của gỡ bỏ",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập qua được bằng một sửa vặt mà chú thích TODO và gợi ý đều chỉ thẳng (đổi + thành -). Ô kiểm cũng không kiểm mối nối giữa các kỳ: đầu kỳ T4 = 15 trong khi cuối kỳ T3 = 16, một bảng 'liên kết' mà không kiểm đầu kỳ = cuối kỳ trước, đúng loại lỗi bài đang dạy.",
+      "nguon": null,
+      "de_xuat": "Bỏ TODO chỉ chỗ, và thêm yêu cầu in ô kiểm thứ hai dau[i] - cuoi[i-1] để người học tự tìm tháng đứt mối nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Một nguồn giả định duy nhất",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ một heading; thân bài là một paragraph, một list bốn ý và một callout. Bài hứa 'ba bảng nối nhau' nhưng không cho thấy một công thức nối nào (vd. =GiaDinh!B3 hay vùng có tên), không có sơ đồ luồng lưu lượng → chi phí → nhân sự ngoài diagram bốn nhãn.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho từng ý (giả định, mối nối, ô kiểm, vòng lặp) và một khối code text cho công thức nối giữa ba sheet.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bat_dau.text",
+      "quote": "Bạn thừa kế một file Excel gồm ba bảng: doanh thu, chi phí và dòng tiền.",
+      "loai": "su-pham",
+      "vi_sao": "Scenario dùng ba bảng doanh thu/chi phí/dòng tiền (dấu vết mô hình ba báo cáo tài chính) trong khi phần còn lại của bài là lưu lượng/chi phí hạ tầng/nhân sự; giải thích ở quiz[2] ('số tiền đầu tư được ... chi phí còn lại') cũng mang mạch tài chính.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ scenario và quiz[2] về ba bảng lưu lượng, chi phí hạ tầng, nhân sự.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Bài sau: biến mô hình thành thứ tự báo lỗi trước khi bạn kịp gửi nó đi.",
+      "loai": "bien-tap",
+      "vi_sao": "'thứ tự báo lỗi' đọc thành 'thứ tự' (order); ý là 'thứ tự báo lỗi' = một thứ tự động báo lỗi. Câu cũng chỉ là lời 'bài sau nói về', không nối nội dung.",
+      "nguon": null,
+      "de_xuat": "Viết 'biến mô hình thành thứ tự động báo lỗi' hoặc diễn đạt lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, T1 cho kiểm = -2, trượt expectedOutput như mong muốn."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: T3 kiểm = 1, ô tổng 1, lỗi đầu tiên T3."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phim-tat-excel-va-ky-luat-ban-phim",
+      "noi_dung": "Bài 1431 dạy 'Dán giá trị là thao tác bắt buộc khi cắt liên kết vòng lặp', còn quiz[3] bài này coi 'Đặt giá trị cố định cho đại lượng đó' là cách sai để tránh vòng lặp."
+    }
+  ],
+  "diem_manh": "Lập luận về số cứng trong công thức và ô kiểm bằng 0 được giải thích bằng lý do hành vi (sức ép thời gian làm người đọc cho qua sai lệch nhỏ), và feynman bảng giá quán cà phê ánh xạ đúng từng nguyên tắc.",
+  "giong_van": "Văn tự nhiên, có lý do, nhưng bài mỏng (một heading), phần vòng lặp trong tiêu đề gần như không được dạy và còn sót mạch mô hình tài chính trong scenario và quiz."
+}

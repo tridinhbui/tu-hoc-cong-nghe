@@ -1,0 +1,106 @@
+{
+  "slug": "phan-hoi-thang-ma-khong-gay",
+  "id": 2066,
+  "unit": "L088-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "dùng từ chung và đổ cả nhóm vào, khó để người nghe cãi lại hoặc làm theo",
+      "loai": "su-pham",
+      "vi_sao": "Luận điểm chính của bài (sections[3]) là câu chung chung như \"em hay trễ\" khiến người nghe \"chỉ có cách cãi\". Lời giải lại nói câu \"hay trễ\" làm người nghe khó cãi lại - ngược với chính bài.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"dễ để người nghe cãi về chữ 'hay' mà vẫn không biết phải làm gì\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Bạn đưa AI hai sự việc: báo cáo trễ hai tuần liền và Hải hay lên tiếng thẳng trong họp.",
+      "loai": "su-pham",
+      "vi_sao": "Sự việc thứ hai không xuất hiện ở bất kỳ đoạn nào của bản AI viết, nên người học không hiểu vì sao nó được nêu; thêm nữa câu này tự dùng chữ \"hay\" mà bài dạy phải tránh, và không rõ đó là lời khen hay chê.",
+      "nguon": null,
+      "de_xuat": "Bỏ sự việc thứ hai, hoặc thêm một đoạn AI biến nó thành kết luận tính cách (\"em hay cãi trong họp\") để người học bắt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "\"Em hay trễ\" là kết luận về con người: người nghe chỉ có cách cãi.",
+      "loai": "su-pham",
+      "vi_sao": "Cả cơ chế của bài (vì sao sự việc đếm được làm người nghe kể nguyên nhân thay vì tự vệ, vì sao \"luôn\" mời phản bác) nằm trong một paragraph ba câu; không nói khi nào cấu trúc này không đủ (vấn đề lặp lại sau khi đã nói, hành vi nghiêm trọng) hay giới hạn của nó.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này: giải thích từng bước cơ chế phòng thủ, thêm một đoạn về giới hạn, và một sai lầm thường gặp (đề nghị mơ hồ kiểu \"chú ý hơn\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6]",
+      "quote": "Dùng AI: viết lại bản nháp của bạn theo ba phần, và chỉ ra chỗ nào nghe như kết luận về con người.",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[6]) đứng liền comparison (sections[7]) không có đoạn nối - vi phạm luật hình dạng 1; heading \"Dùng AI ở đâu\" cũng dẫn tới comparison không nói về AI.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 comparison bằng paragraph nói vì sao bản trái giữ được người, hoặc chuyển list thành paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "\"Hai tuần liền báo cáo về sau 5 giờ; anh phải tổng hợp tối thứ Sáu. Anh muốn nhận trước 3 giờ. Em thấy có gì cản không?\"",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu mẫu lặp gần nguyên văn ở comparison, aiLab responses[0], practicePrompt.options[0] và realWorldExample; công thức sự việc-ảnh hưởng-đề nghị lặp ở whyItMatters, diagram, flow, summary, keyTakeaways và closing mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ ở comparison sang một tình huống khác (họp muộn, lỗi số liệu) để người học thấy cấu trúc chuyển được sang việc khác; viết lại closing thêm một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Ba phần của một lời phản hồi",
+      "loai": "bien-tap",
+      "vi_sao": "Flow có bốn bước (thêm \"Mời họ nói\") và summary.formula có bốn vế, trong khi subtitle, whyItMatters và quiz[1] nói \"ba phần\"; người học không rõ câu hỏi mở là phần thứ tư hay một bước ngoài cấu trúc.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ \"ba phần, rồi một câu hỏi mở\" trong title của flow.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì AI chỉ hiểu con số, không hiểu từ như \"hay\"",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm người học thật sự mắc (câu hỏi không liên quan AI); chính lời giải phải nói \"việc AI hiểu từ nào không phải điểm ở đây\". Đáp án đúng cũng là phương án duy nhất không mở bằng \"Vì\", lộ khác biệt hình thức.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận thật, ví dụ \"Vì nói con số thì nghe khách quan hơn dù con số không chính xác\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một cấu trúc ba phần, và AI giúp bạn soát chỗ nặng lời trước khi nói, đổi lời chê thành thứ người ta làm theo được.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu thiếu động từ chính ở vế đầu, đọc như ghép hai mệnh đề; không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "\"Một cấu trúc ba phần đổi lời chê thành việc người ta làm theo được, và AI giúp bạn soát chỗ nặng lời trước khi nói.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Kiểu \"bánh kẹp\" khen - chê - khen thường làm người ta chỉ nhớ lời khen — có nghiên cứu nào ủng hộ khẳng định này không, hay chỉ là kinh nghiệm phổ biến?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống cụ thể và nhất quán (Hải, báo cáo trễ), aiLab spotError cho người học bắt đúng lỗi AI tự thêm sự việc.",
+  "giong_van": "Câu ngắn, ví dụ đời thường dễ hiểu, nhưng bài theo khuôn mẫu chung và lặp cùng một câu mẫu ở nhiều trường."
+}

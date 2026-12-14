@@ -1,0 +1,36 @@
+{
+  "unit": "L070-2",
+  "claims": [
+    {
+      "slug": "devrel-bo-tai-lieu-va-buoi-gap",
+      "where": "quiz[].explanation (cau co dap an correct:0, ngay truoc summary)",
+      "quote": "sau một buổi chiều bạn chỉ còn nhớ hai trong năm câu, và ba câu mất đi thường là ba câu khó nhất",
+      "claim": "Sau mot buoi chieu nguoi ta chi con nho 2/5 cau hoi chua tra loi (40%).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bo con so cu the hoac danh dau la minh hoa: 'sau mot buoi chieu ban thuong chi con nho vai cau, va nhung cau mat di thuong la cau kho nhat'. Neu muon giu so, phai dan nguon nghien cuu (vd duong cong lang quen Ebbinghaus) va khop dung moc thoi gian.",
+      "ghi_chu": "Khong tim duoc nguon: ngan sach WebSearch cua luot chay da het (gioi han 200 lan dung chung) nen khong tra duoc. Ti le 2/5 sau 'mot buoi chieu' khong khop mot ket qua nghien cuu tri nho nao ma nguoi xac minh biet; nhieu kha nang la minh hoa. Cac phan con lai cua cau (danh sach cau hoi phai ghi ngay) khong bi anh huong."
+    },
+    {
+      "slug": "ir-khung-hoang-va-tin-xau",
+      "where": "explanation (doan noi ve thoi diem cong bo, ngay truoc diagram)",
+      "quote": "với dữ liệu cá nhân còn bị chặn bởi thời hạn 72 giờ của luật",
+      "claim": "Su co lien quan du lieu ca nhan co thoi han phap ly 72 gio, gioi han khoang thoi gian cho truoc khi cong bo.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://gdpr-info.eu/art-33-gdpr/",
+          "trich": "not later than 72 hours after having become aware of it, notify ... the supervisory authority"
+        },
+        {
+          "url": "https://gdpr-info.eu/art-34-gdpr/",
+          "trich": "Dieu 34 (bao cho chu the du lieu): 'without undue delay', khong co moc 72 gio"
+        }
+      ],
+      "de_xuat": "Noi ro han 72 gio ap cho thong bao co quan quan ly, khong phai cong bo cho nguoi dung: 'voi du lieu ca nhan, luat con buoc bao co quan quan ly trong 72 gio (GDPR Dieu 33; o Viet Nam la Luat Bao ve du lieu ca nhan 2025)'. Thong bao cho nguoi dung theo GDPR Dieu 34 la 'khong cham tre khong chinh dang', khong co so gio.",
+      "ghi_chu": "Da xac minh qua van ban GDPR: 72 gio la han bao co quan giam sat (Dieu 33), khong phai han cong bo cho nguoi dung (Dieu 34). Cau trong bai noi chung chung 'cua luat' nen khong sai, nhung de doc thanh han cong bo cong khai. Phan Viet Nam CHUA XAC MINH duoc bang nguon (het ngan sach tim kiem; vbpl.vn chi tra trang dang tai, thuvienphapluat 403): theo hieu biet cua nguoi xac minh, Nghi dinh 13/2023 Dieu 23 quy dinh bao A05 trong 72 gio, va Luat BVDLCN so 91/2025/QH15 co hieu luc 01/01/2026 thay the Nghi dinh 13 - nen neu bai nhac Nghi dinh 13 thi o 2026-11 se het han; bai hien khong nhac ten van ban nao."
+    }
+  ]
+}

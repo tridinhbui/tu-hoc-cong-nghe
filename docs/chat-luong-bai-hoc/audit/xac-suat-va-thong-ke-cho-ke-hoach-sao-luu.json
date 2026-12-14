@@ -1,0 +1,155 @@
+{
+  "slug": "xac-suat-va-thong-ke-cho-ke-hoach-sao-luu",
+  "id": 1233,
+  "unit": "L053-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Quyền truy cập thì là nguyên nhân chung mà không cơ chế kỹ thuật nào của họ chặn được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai: các nhà cung cấp đám mây lớn có cơ chế lưu trữ bất biến chặn xoá kể cả khi tài khoản quản trị bị chiếm (ví dụ chế độ khoá đối tượng/khoá kho sao lưu theo thời hạn), cùng sao lưu sang tài khoản tách biệt. Câu này còn mâu thuẫn với chính bài (khuyên giữ 'một bản không ghi đè được') và với bài sao-luu-va-khoi-phuc, vốn dạy lưu trữ bất biến chống kẻ chiếm tài khoản quản trị.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Quyền truy cập là nguyên nhân chung mà số bản sao không chặn được; phải dùng lưu trữ bất biến có thời hạn hoặc một tài khoản sao lưu tách biệt.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Tần suất tạo bản sao mới và khoảng cách giữa hai lần sao lưu liên tiếp",
+      "loai": "quiz",
+      "vi_sao": "Heading của chính bài là 'Hai con số quan trọng hơn số lượng bản' và comparison đặt tần suất sao lưu (lượng dữ liệu mất) ngang hàng thời gian khôi phục; keyTakeaways cũng nói 'Hai con số phải theo dõi'. Vậy phương án nhiễu này đúng theo chính bài, trong khi câu hỏi chỉ khoá thời gian khôi phục.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Con số nào chỉ đo được bằng một lượt khôi phục thật?' hoặc thay nhiễu bằng một sai lầm thật (ví dụ thời gian chạy tiến trình sao lưu).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì nó bảo vệ dữ liệu khỏi việc bị sửa nhầm trong quá trình vận hành",
+      "loai": "quiz",
+      "vi_sao": "Bản không ghi đè được đúng là bảo vệ khỏi sửa/xoá nhầm - scenario của bài dùng chính tình huống 'nhân viên chạy nhầm lệnh xoá'. Người hiểu bài bảo vệ được phương án nhiễu này; lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành sai lầm thật (ví dụ 'vì nó làm tăng số bản sao lên thêm một') hoặc hỏi 'vì sao số bản sao không thay được bản không ghi đè'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].title",
+      "quote": "Ba bản sao lưu có an toàn gấp triệu lần không",
+      "loai": "ky-thuat",
+      "vi_sao": "Với p = 1%, ba bản độc lập cho 0,01³ = 10⁻⁶ - tức 'một phần triệu', nhưng so với một bản (1%) thì chỉ an toàn gấp 10.000 lần, không phải gấp triệu lần. Tiêu đề trộn xác suất tuyệt đối với tỷ lệ.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề thành 'Ba bản sao lưu có thật sự chỉ mất một phần triệu không'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều làm con số kém chính xác; cái này làm con số sai theo bậc.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận ba nhiễu là lý do thật làm phép tính kém chính xác, trong khi câu hỏi 'Vì sao không nhân ... được?' không giới hạn 'chủ yếu'; ranh giới đúng/sai phụ thuộc vào cách hiểu 'không nhân được'.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Vì sao phép nhân có thể sai theo bậc?' hoặc viết nhiễu không phải là yếu tố thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Một kế hoạch sao lưu ba bản có thể an toàn gấp nghìn lần hoặc gần như không an toàn hơn một bản, tuỳ vào một tính chất mà ít ai kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters; sections[3] paragraph gần trùng realWorldExample.description; câu 'tính bằng ngày chứ không bằng giờ' lặp giữa closing và quiz[3].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead và realWorldExample để thêm góc nhìn (ví dụ một tình huống thật có nguyên nhân chung).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].left.text",
+      "quote": "Do TẦN SUẤT sao lưu quyết định. Mọi thay đổi kể từ bản gần nhất đều mất.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài dạy đúng hai khái niệm RPO và RTO nhưng không bao giờ gọi tên thuật ngữ gốc, trong khi bài sao-luu-va-khoi-phuc dùng RPO/RTO; cũng không nêu tên quy tắc 3-2-1 bằng tiếng Anh hay khái niệm immutable backup. Chuẩn mục 6 yêu cầu giữ thuật ngữ Anh phổ biến.",
+      "nguon": null,
+      "de_xuat": "Thêm '(RPO)' và '(RTO)' vào hai nhãn comparison, 'bất biến (immutable)' ở vế thứ tư.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Nhiều đội chỉ theo dõi một trong hai, và thường là con số dễ hơn - tần suất sao lưu.",
+      "loai": "su-pham",
+      "vi_sao": "closing mở bằng 'một trong hai' mà không nhắc lại hai con số nào, và không tổng kết ý chính của bài (độc lập, nguyên nhân chung). Tiêu đề 'Xác suất và thống kê' nhưng phần thống kê (ước lượng xác suất hỏng, dữ liệu hỏng đĩa) không được dạy.",
+      "nguon": null,
+      "de_xuat": "Viết closing nối nguyên nhân chung với hai con số; hoặc đổi tiêu đề cho khớp nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Lựa chọn thứ ba đúng KHI VÀ CHỈ KHI ba bản hỏng độc lập.",
+      "loai": "su-pham",
+      "vi_sao": "explanation của câu mở đầu gọi 'Lựa chọn thứ ba' theo vị trí (câu mở đầu không bị đảo nên vẫn đúng hôm nay) và giải thích phương án nhiễu thay vì đáp án; 'KHI VÀ CHỈ KHI' cũng nói quá về mặt toán (tích bằng nhau không suy ra độc lập).",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung ('luỹ thừa bậc ba'), bỏ 'khi và chỉ khi', thay bằng 'chỉ khi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn cuối cũng là nguyên nhân chung",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí trong practicePrompt (không bị đảo nên hiện vẫn đúng).",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Sự cố cả khu vực của nhà cung cấp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in 'Gấp khoảng 1 lần', trượt như mong đợi"
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in đúng expectedOutput (0.000001 / 0.002001 / 2001 lần)"
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Quyền truy cập thì là nguyên nhân chung mà không cơ chế kỹ thuật nào của họ chặn được. — kiểm tài liệu hiện hành của các nhà cung cấp đám mây về khoá đối tượng/khoá kho sao lưu ở chế độ tuân thủ (chặn xoá cả với tài khoản gốc) để viết lại câu."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "sao-luu-va-khoi-phuc",
+      "noi_dung": "Bài kia dạy lưu trữ bất biến (immutable) hoặc tách khỏi tài khoản quản trị để chống kẻ chiếm tài khoản quản trị; bài này nói không cơ chế kỹ thuật nào của nhà cung cấp chặn được nguyên nhân chung về quyền truy cập."
+    },
+    {
+      "slug": "sao-luu-va-khoi-phuc",
+      "noi_dung": "Bài kia nói RPO và RTO cùng quyết định mọi thứ; quiz[3] bài này khoá chỉ thời gian khôi phục là con số quan trọng hơn số bản và coi tần suất sao lưu là phương án sai."
+    }
+  ],
+  "diem_manh": "Bài đọc lại quy tắc 3-2-1 theo nguyên nhân chung (mỗi vế loại một lớp nguyên nhân) và bài tập Python cho thấy bằng số rằng một nguyên nhân chung 0,2% làm rủi ro lớn gấp khoảng 2001 lần.",
+  "giong_van": "Giọng rõ, câu ngắn, có ẩn dụ chìa khoá nhà hợp lý, nhưng lạm dụng chữ IN HOA để nhấn và lặp nguyên văn giữa lead, whyItMatters và realWorldExample."
+}

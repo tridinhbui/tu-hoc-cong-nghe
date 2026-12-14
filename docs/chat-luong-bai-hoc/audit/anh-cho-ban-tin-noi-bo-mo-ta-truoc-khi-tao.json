@@ -1,0 +1,120 @@
+{
+  "slug": "anh-cho-ban-tin-noi-bo-mo-ta-truoc-khi-tao",
+  "id": 2320,
+  "unit": "L114-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Chủ thể, bối cảnh, phong cách và tỷ lệ khung",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng nêu bốn phần, trong khi keyTakeaways[0], summary.formula, feynman và openingQuestion.explanation đều dạy mô tả 'ba phần'; quiz[3].explanation lại nói 'Bốn phần bổ sung cho nhau'. Người học được dạy công thức ba phần sẽ phân vân giữa bản dạy và bản chấm.",
+      "nguon": null,
+      "de_xuat": "Chốt một con số: hoặc gọi khung là phần thứ tư ở mọi trường (keyTakeaways, summary.formula, closing), hoặc gọi khung là 'thêm khi cần' và bỏ nó khỏi đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "\"type\": \"flow\"",
+      "loai": "bien-tap",
+      "vi_sao": "Ba khối liệt kê đứng liền nhau (flow → list → comparison) không có paragraph nối, vi phạm luật hình dạng 1; cả bài chỉ có một heading nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm 2–3 heading dạng mệnh đề (vd. 'Phần bạn không nói, AI điền bằng thói quen' → 'Ba phần mô tả lấp ba ô trống' → 'Ảnh đẹp vẫn phải soi chi tiết') và một paragraph nối list với comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Phần bạn không nói, nó điền bằng thói quen chung: màu rực, bố cục bóng bẩy, người cười kiểu quảng cáo.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích vì sao 'thói quen chung' lại là ảnh bóng bẩy (mô hình học từ phân phối ảnh có chú thích, chỗ trống được lấp bằng kiểu phổ biến nhất), cũng không nói giới hạn: mô tả cụ thể vẫn không bảo đảm đúng số lượng, vị trí, chữ.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích cơ chế lấp chỗ trống bằng kiểu phổ biến và nêu rõ những thứ mô tả chi tiết vẫn hay sai (đếm vật, chữ, quan hệ trái/phải).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này dạy cách viết mô tả để AI vẽ đúng ý ngay lần đầu.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với whyItMatters ('ảnh dùng được sau một hai lượt thử') và với quy trình chính của bài (tạo ba bản rồi so, sửa một chỗ). Hứa 'ngay lần đầu' dạy kỳ vọng sai về công cụ có tính ngẫu nhiên.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'để có ảnh dùng được sau một hai lượt thay vì mười lượt'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bản tin phòng cần một ảnh minh hoạ vào chiều thứ Năm, mà kho ảnh công ty không có tấm nào hợp.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead kể lại cùng một tình huống (chiều thứ Năm, kho ảnh công ty không có); closing 'Mô tả ba phần, tạo ba bản, soi kỹ rồi mới dùng.' chép lại summary.formula. Lặp ý giữa các trường (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Để lead giữ tình huống; whyItMatters nói cái giá của mô tả mơ hồ (mười lượt thử, ảnh lạc đề); closing thêm góc nhìn mới thay vì chép công thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Công cụ tạo ảnh đọc mô tả của bạn rồi vẽ một bức chưa từng tồn tại.",
+      "loai": "bien-tap",
+      "vi_sao": "Toàn bài không xuất hiện thuật ngữ 'prompt' — thuật ngữ Anh phổ biến mà người học sẽ gặp trong mọi công cụ tạo ảnh; 'mô tả' đứng một mình không kèm từ gốc (chuẩn mục 6).",
+      "nguon": null,
+      "de_xuat": "Ở lần đầu nhắc: 'đoạn mô tả (prompt)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Mô tả đầu có chủ thể (nhân viên bắt tay đồng nghiệp mới)",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí ('Mô tả đầu', 'Mô tả hai', 'Mô tả ba', 'Mô tả bốn'). practicePrompt không bị đảo nên hiện còn đúng, nhưng dễ vỡ nếu sau này đảo.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung ('Mô tả bắt tay ở quầy lễ tân...').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.choices[1].label",
+      "quote": "Giữ mô tả, thêm 'bình chữa cháy màu đỏ, rõ nét, treo ở chính giữa'",
+      "loai": "su-pham",
+      "vi_sao": "Tạo lại từ mô tả mới sinh một ảnh hoàn toàn mới, không 'sửa' bản B; người học có thể nghĩ thêm chi tiết là giữ được phần đã ưng của bản B. Bài không nói tới chức năng sửa vùng (chọn vùng rồi vẽ lại) mà nhiều công cụ có.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong nút good rằng đây là lượt tạo mới nên phải soi lại cả tay và nền (đã có), và nêu một câu về sửa vùng nếu công cụ hỗ trợ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi. Đã kiểm JSON hợp lệ (python3 -m json.tool) và duyệt đồ thị scenario: mọi nút tới được, không có nút cụt thiếu ending."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Ảnh AI hay lỗi ở những chi tiết nhỏ như số ngón tay, chữ trên bảng, vật cầm trên tay — các mô hình tạo ảnh 2025–2026 đã giảm mạnh lỗi tay và chữ; mức 'hay lỗi' còn đúng tới đâu ở 2026-11?",
+    "Mỗi lần tạo, công cụ chọn ngẫu nhiên một cách vẽ khác — đúng với mặc định, nhưng một số công cụ cho cố định seed; có cần nêu ngoại lệ không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống bản tin xuyên suốt, aiLab ghép ba phần mô tả có phản hồi cụ thể và scenario dạy đúng thói quen soi chi tiết trước khi gửi.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, dễ đọc; nhưng chỉ một heading và nhiều khối liệt kê liền nhau nên đọc như hướng dẫn thao tác hơn là một mạch giải thích."
+}

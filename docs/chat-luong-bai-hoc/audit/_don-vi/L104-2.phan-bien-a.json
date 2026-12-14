@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "freelancer-du-an-nho-mau-tin-nhan-dau-vao-cho-khach-moi",
+    "where": "quiz[4].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về bản chất: chính explanation của câu nói \"'Ok làm đi' chưa nói gì về phạm vi hay hạn\", tức là khẳng định đúng tiền đề mà nhiễu bị gạt đi bằng cụm 'như khách chưa nói gì'. Scenario sections[10] nêu rõ 'ok làm đi' là câu trả lời cho chính mẫu hỏi lại, nên chưa có điều nào trong ba điều được trả lời. Bài 2 định nghĩa trang xác nhận là gom thông tin có trong tin gốc ('Mọi con số, ngày, tên trong trang phải có trong tin gốc', 'Bảo AI chỉ dùng thông tin có trong tin gốc') - không có gì để gom, nên một trang xác nhận lúc này thực chất toàn mục 'cần khách xác nhận', tức là hỏi lại. Người hiểu Bài 1 ('Chưa hiểu việc thì chưa báo giá; hỏi lại ba điều rồi mới nêu con số') có lý để chọn phương án 1. Hạ từ High xuống Medium: đáp án được khoá (trang xác nhận có từng mục để khách gật) vẫn khớp scenario của chính bài và là phương án 'tốt hơn' theo ý tác giả; đây là câu mơ hồ, có hai đáp án bảo vệ được, chứ không phải khoá sai. Ngoài ra đề quiz không nói rõ 'ok làm đi' trả lời tin nào, làm ngữ cảnh càng lỏng.",
+    "bang_chung": "quiz[4].explanation: \"'Ok làm đi' chưa nói gì về phạm vi hay hạn.\"; sections[10].nodes.a: \"Bạn gửi mẫu hỏi lại. Khách giả định số hai chỉ trả lời 'ok làm đi'.\"; freelancer-tom-tat-brief-roi-rac-thanh-mot-trang (Bài 2): \"Mọi con số, ngày, tên trong trang phải có trong tin gốc.\"; freelancer-tra-loi-khach-hoi-gia-lan-dau (Bài 1): \"Chưa hiểu việc thì chưa báo giá; hỏi lại ba điều rồi mới nêu con số.\""
+  },
+  {
+    "slug": "freelancer-du-an-nho-mau-tin-nhan-dau-vao-cho-khach-moi",
+    "where": "sections[12].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'AI không tự nhớ giọng bạn qua các cuộc trò chuyện' là khẳng định tuyệt đối, sai với sản phẩm phổ biến: ChatGPT có Saved memories và Reference chat history dùng thông tin từ cuộc trò chuyện trước để cá nhân hoá. Cùng ý được lặp lại làm lý do trong explanation của quiz[1] và quiz[3]. Hạ từ High xuống Medium: lời khuyên thực hành (lưu ba câu mẫu, dán lại vào prompt) vẫn đúng và an toàn vì memory không bật ở mọi nơi và không giữ mọi chi tiết; các đáp án khoá ở quiz[1] và quiz[3] vẫn đúng vì nhiễu sai bởi lý do khác (mục đích thử là bắt lỗi; không gửi tin sai giọng ngay lần này). Sửa nên là nói 'đừng trông vào việc AI tự nhớ', không phải đổi đáp án.",
+    "bang_chung": "https://help.openai.com/en/articles/8590148-memory-faq - mục Reference chat history: ChatGPT can use relevant information from past conversations (WebFetch 2026-11-30). Trang cũng ghi ChatGPT không giữ mọi chi tiết, củng cố việc lời khuyên vẫn hợp lý. Không tìm thêm nguồn cho Claude vì hết hạn mức WebSearch."
+  }
+]

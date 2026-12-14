@@ -1,0 +1,135 @@
+{
+  "slug": "lua-dao-trong-tai-san-so",
+  "id": 345,
+  "unit": "L031-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "openingOptions[0]",
+      "quote": "Lỗi logic trong chính hợp đồng, thường ở thứ tự các bước xử lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Luận đề chính của bài ('Gần như luôn là lỗi logic' ở subtitle, 'gần như tất cả là lỗi lập trình bình thường' ở whyItMatters, đáp án câu mở đầu) sai với số liệu: Chainalysis ghi nhận năm 2024 khoá riêng tư bị lộ là nhóm lớn nhất, 43,8% lượng tài sản bị đánh cắp; các vụ lớn nhất (Ronin 2022, Bybit 2025) là chiếm khoá/quy trình ký, không phải lỗi logic hợp đồng. Bài chỉ coi lộ khoá là 'lớp thứ ba'.",
+      "nguon": "https://cointelegraph.com/news/crypto-hacks-exploits-scams-2024-hit-centralized-private-keys",
+      "de_xuat": "Đổi luận đề: mật mã hầu như không bị phá; thiệt hại đến từ khoá bị chiếm (lớn nhất về giá trị) và lỗi logic hợp đồng. Sửa câu mở đầu thành hỏi 'không phải nguyên nhân nào' hoặc thêm phương án khoá bị đánh cắp làm đáp án.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Lỗi gọi lại là lỗi tương tranh.",
+      "loai": "ky-thuat",
+      "vi_sao": "EVM thực thi tuần tự trong một luồng; gọi lại là lời gọi lồng vào chính hàm đang chạy dở (re-entrant), không phải hai luồng chạy song song. Gọi nó là lỗi tương tranh khiến người học đi tìm khoá/luồng ở chỗ không có.",
+      "nguon": null,
+      "de_xuat": "Viết: 'gọi lại giống lỗi tương tranh ở chỗ trạng thái bị đọc khi đang dở, nhưng xảy ra trong một luồng do lời gọi ra ngoài'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Đội sửa thứ tự hai dòng, phát hành lại, mất mười phút.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khách bấm hai lần trên dịch vụ web là hai yêu cầu đồng thời; đảo thứ tự trừ điểm và gửi quà không chặn được nếu kiểm tra-rồi-trừ không nguyên tử - cần cập nhật có điều kiện, khoá hàng hoặc khoá idempotency. Ví dụ đối chiếu dạy một bản vá không đủ.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ web thành một lời gọi lại thật (webhook gọi ngược trong lúc xử lý) hoặc nói bản vá là cập nhật nguyên tử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Đảo hai dòng là xong",
+      "loai": "ky-thuat",
+      "vi_sao": "Thứ tự kiểm tra-đổi trạng thái-tương tác chặn gọi lại vào cùng hàm, nhưng không chặn gọi lại sang hàm khác dùng chung trạng thái hay gọi lại chỉ-đọc; bài không nhắc khoá chống gọi lại (reentrancy guard) là lớp phòng thứ hai thông dụng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: thứ tự đúng là lớp đầu, thêm khoá chống gọi lại cho mọi hàm chạm cùng trạng thái.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Lỗi gọi lại xảy ra do đâu?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise Python) và dạy một lỗi nằm ở thứ tự hai dòng mã, nhưng không câu quiz nào cho người học đọc một đoạn mã; cả năm câu đều hỏi định nghĩa/nguyên tắc bằng lời.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu thành đọc mã: hàm rút giả mã có send trước khi trừ, hỏi dòng nào tạo khe gọi lại hoặc sửa một chỗ nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Cùng một lỗi, hai hậu quả",
+      "loai": "su-pham",
+      "vi_sao": "Bài về các vụ tấn công không nêu vụ thật nào, kể cả vụ kinh điển nhất của gọi lại (The DAO, 2016) hay tràn số (batchOverflow, 2018); người học phải tin lời bài thay vì thấy.",
+      "nguon": null,
+      "de_xuat": "Thêm một vụ thật cho gọi lại, nêu năm và cơ chế, kiểm nguồn trước khi ghi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì trình biên dịch tạo ra mã máy khác với mã nguồn đã công bố",
+      "loai": "dap-an",
+      "vi_sao": "Có thật ở hai dạng: mã trên chuỗi không được xác minh khớp mã nguồn công bố, và lỗi trình biên dịch (vd. lỗi khoá chống gọi lại của Vyper năm 2023). Người hiểu sâu có thể bảo vệ phương án này như một lý do mã mở không đủ an toàn.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm không đúng trong bối cảnh nào, hoặc giới hạn câu hỏi vào lý do chính.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "loại lỗi bạn đã gặp ở Chặng 9",
+      "loai": "su-pham",
+      "vi_sao": "Chặng 9 hiện là triển khai, tên miền, bảo mật (HTTPS, dữ liệu người dùng); lỗi thứ tự thao tác và tràn số không được dạy ở đó, nên câu nối 'đã gặp' không đúng.",
+      "nguon": null,
+      "de_xuat": "Trỏ tới chặng/bài thật sự dạy lỗi tương tranh hoặc kiểu số, hoặc bỏ số chặng.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "slug",
+      "quote": "lua-dao-trong-tai-san-so",
+      "loai": "bien-tap",
+      "vi_sao": "Slug nói về lừa đảo trong tài sản số nhưng bài dạy lỗ hổng hợp đồng; URL gây hiểu nhầm. Slug là khoá dữ liệu.",
+      "nguon": null,
+      "de_xuat": "Ghi tồn đọng; đổi slug cần chuyển hướng và di trú tiến độ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: dòng 2 in 251 thay vì 'từ chối', trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[5].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng expectedOutput (251 / từ chối / 40)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đọc lại từng vụ thì gần như tất cả là lỗi lập trình bình thường — đối chiếu báo cáo Chainalysis 2024-2025 về tỷ trọng khoá bị lộ so với lỗi hợp đồng, và quy kết vụ Bybit 2025."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế gọi lại được dạy từng bước bằng flow với số dư cụ thể và scenario review dẫn tới cả bản vá thứ tự lẫn rủi ro khoá quản trị.",
+  "giong_van": "Câu gọn, tự nhiên, giữ thuật ngữ Anh trong bảng; chỉ một heading nên phần sau đọc như chuỗi khối rời."
+}

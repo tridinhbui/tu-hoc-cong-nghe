@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "ghi-lai-quyet-dinh-kien-truc",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chính bài dạy 'điều kiện xem lại' biến lựa chọn thành 'lựa chọn có điều kiện', và kịch bản kết thúc tốt ghi một phương án từng bị loại 'thử lại' khi khối lượng ghi giảm. Vậy 'quyết định cũ có thể đúng trở lại khi hoàn cảnh đổi' là hệ quả trực tiếp của bài, và bản ghi giữ bối cảnh chính là thứ cho người sau nhận ra lúc đó. Lời giải chỉ nói bản ghi là 'ảnh chụp bối cảnh', không bác lý do này. Phương án được chấm đúng vẫn là câu tốt nhất, nên đây là một nhiễu bảo vệ được chứ không phải câu bị chấm sai; hạ xuống Medium.",
+    "bang_chung": "lib/lessons-data/ghi-lai-quyet-dinh-kien-truc.json: scenario node 'du': 'điều kiện xem lại: nếu khối lượng ghi giảm đáng kể thì thử lại'; conceptTable: 'Biến lựa chọn vĩnh viễn thành lựa chọn có điều kiện.'"
+  },
+  {
+    "slug": "ra-soat-kien-truc",
+    "where": "openingOptions[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án này giới hạn ở quyết định ảnh hưởng tới kiến trúc 'của cả hệ thống'. Quyết định cỡ đó gần như luôn chạm nhiều đội và khó đảo ngược, nên phần lớn nằm gọn trong tiêu chí được chấm đúng. Ví dụ của chính bài, 'cách các dịch vụ trao dữ liệu', là một quyết định toàn hệ thống được 'mang đi nghe thêm'. Lời giải bác 'đưa mọi quyết định qua rà soát', nhưng chữ 'mọi' ở đây đã bị thu hẹp lại, nên lời bác không với tới. Đây là câu mở đầu và chỉ có tính hình thành, nên Medium chứ không phải High.",
+    "bang_chung": "lib/lessons-data/ra-soat-kien-truc.json: flow 'chọn cách các dịch vụ trao dữ liệu có thể mất hai năm nên mang đi nghe thêm'; explanation 'Đưa mọi quyết định qua rà soát biến cơ chế này thành hàng đợi'"
+  },
+  {
+    "slug": "ra-soat-kien-truc",
+    "where": "quiz[1].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài mô tả hậu quả của cơ chế quá nặng là bị 'đi vòng', các đội 'né buổi rà soát' và 'tìm cách đưa việc lớn qua mà không nhắc tới nó'. Xin ý kiến qua kênh không chính thức là một cách đi vòng như vậy, và nó cũng khiến tổ chức 'mất khả năng nhìn thấy những quyết định lớn', đúng như lời giải. Lời giải không phân biệt phương án được chấm đúng (chia nhỏ để lọt ngưỡng) với phương án này. Đây là quiz có chấm điểm, nên người hiểu bài có thể bị chấm sai. Medium, vì phương án được chấm đúng là cơ chế cụ thể mà bài nêu đích danh trong flow.",
+    "bang_chung": "lib/lessons-data/ra-soat-kien-truc.json: closing 'Ngay khi nó thành cửa phải qua, nó bắt đầu bị đi vòng.'; scenario 'các đội bắt đầu né buổi rà soát'"
+  },
+  {
+    "slug": "di-tru-lon-bop-nghet-dan",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chạy song song trên lưu lượng thật chỉ an toàn khi bản mới không gây tác dụng phụ. Thư viện Scientist của GitHub, công cụ chuẩn cho kỹ thuật này, ghi rõ nó chỉ an toàn với phương thức không thay đổi dữ liệu. Với đường ghi, tài liệu đó khuyên ghi ở cả hai hệ thống rồi so lúc đọc. Bài áp dụng kỹ thuật cho hệ thống đơn hàng (kịch bản) và nói 'không ảnh hưởng gì tới người dùng' mà không nêu điều kiện này. Thân bài cũng không nhắc tới tác dụng phụ ở đâu cả. Đây là trường practicePrompt có tính hình thành, nên Medium: lời khẳng định là quá đơn giản hoá, không phải lời sai về cơ chế cốt lõi.",
+    "bang_chung": "https://github.com/github/scientist - 'Scientist is only safe for wrapping methods that aren't changing data.'"
+  }
+]

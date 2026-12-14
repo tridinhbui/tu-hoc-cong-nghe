@@ -1,0 +1,94 @@
+{
+  "slug": "luc-nao-khong-nen-rut-dien-thoai-ra-hoi-ai",
+  "id": 2395,
+  "unit": "L121-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Hỏi IT xem công cụ nào được dùng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: câu hỏi là 'nên làm gì trước khi hỏi AI', và hỏi IT công cụ nào được dùng là đúng việc nên làm trước — chính bài này dạy ở sections[8] ('Biết rõ công cụ nào công ty cho phép dùng với dữ liệu khách') và bài 14 cùng chặng khoá đó là đáp án đúng. Lời giải không hề nói vì sao phương án này sai. Người hiểu bài có thể bảo vệ nó.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật, ví dụ 'Đổi tên khách thành mã viết tắt rồi dán cả bảng giá vào', hoặc gộp ý hỏi IT vào đáp án đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chỉ cần một câu trả lời là 'có', lúc đó chưa phải lúc hỏi.",
+      "loai": "su-pham",
+      "vi_sao": "Câu hỏi thứ nhất 'có ai đang chờ mình nói không' gần như luôn là 'có' khi đang ngồi với khách, nên luật này cấm mọi lần hỏi trước mặt khách; trong khi callout sections[7] và đáp án quiz[2] nói hỏi trước mặt khách là chấp nhận được nếu nói rõ mình tra gì. summary.formula lại viết ba điều kiện bằng dấu '+' (cả ba cùng có) trái với 'chỉ cần một'. Ba chỗ dạy ba luật khác nhau.",
+      "nguon": null,
+      "de_xuat": "Chốt một luật: ví dụ 'câu trả lời thành cam kết hoặc cần dữ liệu nhạy cảm thì không hỏi ngay; còn lại có thể tra nếu nói rõ mình đang tra gì', và sửa summary.formula theo đúng luật đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "AI trả lời sai khi người hỏi ở trong phòng họp",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, không ai mắc; cùng câu có 'Công ty cấm dùng điện thoại giờ làm' cũng yếu. Đáp án đúng lại là phương án dài nhất và ba nhiễu ngắn hơn rõ (luật 2, 6 AGENTS.md), nên câu đoán được bằng loại trừ.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là nhầm lẫn thật, dài tương đương, ví dụ 'Khách sợ dữ liệu cuộc họp bị ghi lại vào ứng dụng AI của bạn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Khi khách nói dài và bạn rảnh tay xem tin",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật và ngắn hơn hẳn các phương án khác; cùng câu 'Khi bạn giấu màn hình đủ khéo' cũng chỉ là phương án loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống người học thật sự nghĩ là ổn, ví dụ 'Khi bạn chỉ tra để kiểm lại con số mình vừa nói, không đọc ra cho khách'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba câu hỏi tự hỏi trước khi rút điện thoại",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất cho cả bài; phần nhìn thấy sau đó là flow - scenario - comparison - callout - list - closing, list và closing liền nhau. Ý 'kiểm lại từ tài liệu gốc' lặp ở openingOptions, feynman, flow, comparison, list, keyTakeaways, summary.action và closing.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần 'con số cam kết phải có nguồn' và phần 'khi nào tra trước mặt khách là ổn', mỗi phần một paragraph; bỏ bớt câu lặp ở list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.s2.choices[0].label",
+      "quote": "Trích câu từ tài liệu gốc và gửi khách, ghi rõ nguồn",
+      "loai": "su-pham",
+      "vi_sao": "Nút s2 vừa nói điều khoản cần pháp chế xác nhận, nhưng lựa chọn đúng lại là 'gửi khách'; chỉ ở nút kết s3 mới thấy 'nhờ bộ phận pháp chế xác nhận bản trích'. Người học chọn theo nhãn sẽ hiểu là gửi luôn.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn: 'Trích câu từ tài liệu gốc, nhờ pháp chế xác nhận rồi gửi khách kèm nguồn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "dien-thoai-ca-nhan-va-tai-khoan-cong-ty-tach-nhu-the-nao",
+      "noi_dung": "Bài 14 khoá 'Hỏi phòng công nghệ thông tin hoặc quản lý và ghi lại câu trả lời' là việc đúng phải làm trước khi đưa chứng từ vào ứng dụng AI (quiz[2]); bài này dùng 'Hỏi IT xem công cụ nào được dùng' làm phương án sai ở quiz[3] cho câu hỏi gần như cùng tình huống."
+    }
+  ],
+  "diem_manh": "Kịch bản bồi thường giao trễ có ba nhánh sai khác nhau và một nhánh đúng đi qua pháp chế, cho thấy rõ cái giá của việc đọc lại câu trả lời AI trước mặt khách; ẩn dụ bác sĩ tra sách khớp đúng ý bài.",
+  "giong_van": "Giọng tự nhiên, có câu mẫu nói được ngay ('để tôi kiểm lại'); nhưng thân bài chỉ một heading, ý tài liệu gốc lặp ở hầu hết các trường, và ba chỗ nêu ba luật khác nhau về khi nào được hỏi."
+}

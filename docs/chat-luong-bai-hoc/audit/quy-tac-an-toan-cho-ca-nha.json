@@ -1,0 +1,106 @@
+{
+  "slug": "quy-tac-an-toan-cho-ca-nha",
+  "id": 357,
+  "unit": "L032-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Gần như mọi kịch bản trong chặng - IT giả, người quen bị chiếm, trang đăng nhập giả - đều kết thúc ở cùng một bước: xin mã hoặc xin bấm Duyệt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức và mâu thuẫn với chính bài: scenario sections[9] (tài khoản giả chị gái xin chuyển 6 triệu) kết thúc bằng chuyển tiền, không xin mã; bài 4 của chặng (ứng dụng giả, tệp đính kèm) kết thúc bằng cài đặt. feynman sections[10] lại nói ba chữ 'dừng, gọi người khác, tự tra số' mới là thứ 'bao được nhiều tình huống hơn'. Đáp án vẫn là phương án tốt nhất trong bốn, nhưng lời giải dạy một khẳng định sai về phạm vi.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải: phần lớn kịch bản chiếm tài khoản kết thúc ở bước xin mã hoặc bấm Duyệt; kịch bản xin chuyển tiền thì được câu 'tự gọi lại qua số đã lưu' chặn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.dung.text",
+      "quote": "Bạn đã phá cả ba điều kiện của kịch bản: dừng lại, gọi cho người thật, và dùng số tự tra thay vì số do người lạ đưa.",
+      "loai": "su-pham",
+      "vi_sao": "Khung 'ba điều kiện' (gấp, một mình, qua kênh của họ) chỉ được giới thiệu ở feynman sections[10], đứng SAU scenario này; người học gặp 'cả ba điều kiện' trước khi được dạy đó là gì. Cả hai khối lại đều nằm trong mục gập 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Nêu ba điều kiện ngay trong text của nút 'tin' hoặc trong callout sections[5] (làm giàu trong khối, không dịch chuyển chỉ số).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "Không đọc mã, không bấm Duyệt hộ bất kỳ ai - kể cả người xưng là IT, nhà mạng hay người thân",
+      "loai": "su-pham",
+      "vi_sao": "Bài không có khối paragraph nào; năm câu quy tắc được liệt kê (list) rồi tới ngay conceptTable - hai khối liệt kê liền nhau không đoạn nối, vi phạm luật hình dạng 1. Thân bài không nói câu nào chặn kịch bản nào, nên phần 'vì sao năm câu này bao được cả chặng' chỉ được khẳng định.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list thành paragraph, mỗi câu quy tắc mở bằng cụm in đậm và nói nó chặn bước nào của kịch bản nào trong bảy bài trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "Vài câu cả nhà cùng nhớ bảo vệ tốt hơn mọi kiến thức chỉ một người biết.",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng nguyên văn với summary.keyIdea; application.message chép lại gần nguyên năm câu của sections[3]; realWorldExample gần như là đề của quiz[4] (bà, nhân viên nhà mạng, đọc mã).",
+      "nguon": null,
+      "de_xuat": "Viết lại summary.keyIdea hoặc oneLiner để thêm một góc nhìn; đổi tình huống quiz[4] sang một kênh khác để câu hỏi kiểm áp dụng chứ không kiểm nhớ ví dụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].oneLiner",
+      "quote": "Phá được một trong ba điều kiện là bẫy đã hỏng",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: chỉ bỏ điều kiện 'gấp' (chờ mười phút) mà vẫn gọi lại số do kẻ lừa đưa thì bẫy vẫn chạy; hai điều kiện không độc lập như câu này ngụ ý.",
+      "nguon": null,
+      "de_xuat": "Viết 'Phá được một trong ba điều kiện là bẫy khó chạy hơn nhiều; điều kiện thứ ba - kênh của mình - là cái chắc nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "lý do phổ biến nhất khiến người ta chậm báo là sợ bị mắng",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định thống kê ('phổ biến nhất') không có nguồn; hướng dạy đúng nhưng không nên nói như số liệu.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'một lý do rất hay gặp'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.dadLater.text",
+      "quote": "Mật khẩu bố nhập vào trang giả đã đủ để họ thử đăng nhập.",
+      "loai": "su-pham",
+      "vi_sao": "Nút trước cho thấy trang hỏi mã, tức tài khoản có lớp thứ hai; kết cục lại cho kẻ chiếm vào được và đổi số khôi phục mà không nói mã đã lọt thế nào - người học có thể rút ra rằng mật khẩu một mình là đủ dù có xác thực hai lớp, ngược với câu 4 của chính bài.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: sáng hôm sau họ gọi cho bố xưng nhân viên ứng dụng và bố đọc mã, hoặc tài khoản của bố chưa bật lớp hai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].rows[1][2]",
+      "quote": "Trạng thái hoảng không lây.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tối nghĩa và ngược trực giác (hoảng thường lây); ý muốn nói là người thứ hai không bị cuốn vào cuộc gọi nên bình tĩnh hơn. Cùng khối dùng 'khoá' trong khi phần còn lại của bài dùng 'khóa'.",
+      "nguon": null,
+      "de_xuat": "'Người thứ hai không ở trong cuộc gọi nên không bị giục như bạn.'; thống nhất chính tả 'khóa'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Bật sẵn xác thực hai lớp và khóa đổi sim giúp họ. — Ở 2026-11, các nhà mạng Việt Nam (Viettel, VinaPhone, MobiFone) có dịch vụ khoá đổi/cấp lại sim theo yêu cầu thuê bao không, và người dùng bật nó thế nào?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Rút cả chặng thành năm câu nhớ được lúc hoảng, chia theo từng người trong nhà, và hai scenario cho thấy đúng chỗ một câu quy tắc chặn được chuỗi lây trong nhóm gia đình.",
+  "giong_van": "Ấm và tự nhiên, câu ngắn; nhưng thân bài không có đoạn văn giải thích nào - toàn danh sách, bảng và kịch bản - nên đọc to heading và lead nghe như tờ dặn dò hơn là một lập luận."
+}

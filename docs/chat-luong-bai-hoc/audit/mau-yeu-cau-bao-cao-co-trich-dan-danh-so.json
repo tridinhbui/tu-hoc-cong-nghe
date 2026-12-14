@@ -1,0 +1,117 @@
+{
+  "slug": "mau-yeu-cau-bao-cao-co-trich-dan-danh-so",
+  "id": 2312,
+  "unit": "L113-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Trích dẫn [4] không có nguồn thật, cần hỏi lại hoặc bỏ câu đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án khẳng định quá mức: số [4] thiếu trong danh sách chỉ chứng minh không truy ngược được (đúng như flow bước 'Đối chiếu số nguồn' và lời giải 'Câu đó có thể đúng, nhưng chưa có gì chứng minh'), không chứng minh nguồn không thật - danh sách có thể bị cắt. keyTakeaways[4] lặp cùng khẳng định quá mức.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Câu gắn [4] chưa truy được nguồn, cần hỏi lại hoặc bỏ' và keyTakeaways[4] thành 'dấu hiệu câu đó chưa truy được nguồn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Ngày truy cập cho biết thông tin lấy lúc nào, không phải ngày bài đăng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngày truy cập do AI tự ghi là lời tự khai, không kiểm được; mô hình không duyệt web có thể ghi ngày không có thật. Bài dạy nó như siêu dữ liệu đáng tin. Thêm nữa, lý do cần ngày truy cập (trang có thể đổi, để kiểm lại) mà quiz[2] hỏi chỉ có trong lời giải, thân bài không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph một câu: ngày truy cập giúp biết khi nào cần xem lại vì trang có thể đổi, và đó là AI tự khai - ngày bạn tự mở nguồn mới là ngày đáng tin.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Nguồn đánh số: 'Mỗi khẳng định kèm số nguồn [1], [2] ngay sau câu.'",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không nói giới hạn quan trọng nhất của mẫu: ép đánh số nguồn với công cụ không tìm kiếm web sẽ cho ra trích dẫn đúng định dạng nhưng bịa, và vẻ ngăn nắp của định dạng làm người đọc tin hơn. Callout chỉ nói nguồn có thể không nói đúng câu đó.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout: mẫu chỉ có nghĩa khi công cụ thật sự đọc nguồn (chế độ tìm kiếm hoặc nghiên cứu); với chat thường, các số [n] có thể là bịa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Nguồn: [1] (truy cập hôm nay), [2] (truy cập hôm nay).",
+      "loai": "su-pham",
+      "vi_sao": "Bản trả về 'tốt' mẫu có danh sách nguồn không có tên, tổ chức hay đường dẫn và 'hôm nay' không phải ngày - chính nó không truy ngược được, trái với điều bài dạy; mẫu ở list cũng không đòi mỗi mục nguồn có tên và đường dẫn.",
+      "nguon": null,
+      "de_xuat": "Sửa bản trả về mẫu thành nguồn có tên tổ chức, tiêu đề, đường dẫn rút gọn và ngày cụ thể; thêm 'tên, đường dẫn' vào ô danh sách nguồn của mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[1].text",
+      "quote": "(Có phạm vi nhưng nguồn chỉ ghi chung một dòng, không gắn câu nào nên không kiểm được.)",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi requires đều tốt. Chọn phạm vi tốt + dẫn nguồn tốt + 'điều chưa chắc' xấu thì nhận phản hồi này, nói sai rằng nguồn chỉ ghi chung; chọn phạm vi xấu + hai phần kia tốt thì rơi về phản hồi cuối nói 'không có nguồn'. Phản hồi mô tả sai lựa chọn của người học.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi cho các tổ hợp còn thiếu (scope+cite, cite+unsure) hoặc viết phản hồi chung không gán lỗi cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Mẫu gồm những ô nào",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài là nhãn, không phải mệnh đề. Bài tên là 'Mẫu yêu cầu' nhưng không có chỗ nào cho thấy mẫu hoàn chỉnh lắp lại thành một khối để chép dùng; người học phải tự ghép từ năm mục list.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code (text) chứa mẫu hoàn chỉnh có caption nói ô nào là ô bắt buộc, và đổi heading thành mệnh đề như 'Bốn ô về nguồn biến bản trả về thành bản đồ để kiểm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Để số nguồn trong mỗi bản trả về luôn đủ đúng mười nguồn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật, bị loại ngay; tương tự quiz[1] phương án 'Liệt kê các nguồn AI đã bỏ vì không đọc được tiếng Việt'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Để AI tự kiểm từng nguồn trước khi trả về' hoặc 'Để chứng minh mọi câu đã có nguồn đúng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Mẫu yêu cầu tốt làm bản nào về cũng dễ kiểm; nó không tự kiểm thay bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý callout 'Mẫu tốt không thay cho việc kiểm' và feynman oneLiner/keyTakeaways[0]; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới, ví dụ mẫu được chỉnh dần theo chỗ AI hay bỏ sót.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã. Lần theo logic chọn phản hồi ở components/lesson-blocks/AiLabBlock.tsx dòng 82 (find theo requires, rơi về phần tử cuối) để kiểm phản hồi cho từng tổ hợp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Các câu hỏi chẩn đoán (mục chưa xác minh để trống, trích dẫn [4] khi danh sách chỉ có 3) dạy đúng thói quen đối chiếu cấu trúc trước khi đọc nội dung.",
+  "giong_van": "Câu ngắn, rõ, phép so sánh biểu mẫu thanh toán dễ hiểu; nhưng bài thiếu heading lập luận và nhiều câu lặp giữa callout, closing và keyTakeaways."
+}

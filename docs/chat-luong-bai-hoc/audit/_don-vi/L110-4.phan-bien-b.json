@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-kiem-tra-mot-cau-tra-loi-den-tan-goc",
+    "where": "sections[5].parts[0].options[1].text",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc nói người học làm theo sẽ điền bảng bằng đoạn chép chưa ai đối chiếu. Thân bài nói ngược lại. Bước 2 của flow sections[4] ghi 'Bấm trích dẫn và đọc đoạn gốc - Đọc cả câu, tìm điều kiện và ngoại lệ'. List sections[9] có 'Bước 2 - Bấm trích dẫn, đọc cả câu gốc, đối chiếu số liệu'. Bảng feynman sections[1] ghi 'Mở trang và dòng ra xem', và lead nói 'lần theo từng trích dẫn đến tận đoạn gốc'. Vậy việc mở trang thật để đọc là bước bắt buộc của quy trình, còn aiLab chỉ là bước dựng khung bảng. Câu trả lời mẫu của aiLab cũng ghi kèm '(trang 4)', đủ để mở ra đối chiếu. Bảo trợ lý trích nguyên văn trước khi làm việc là cách giảm bịa đặt mà tài liệu chính thống khuyên dùng. Bài 7 của cùng chặng (trich-dan-dung-cho-nhung-y-tra-loi-sai) cũng dạy 'yêu cầu trợ lý chép nguyên văn để so từng chữ', nên lựa chọn này không mâu thuẫn với chặng. Chỗ yếu có thật nhưng nhỏ: feedback của phương án tốt và callout sections[7] không nhắc lại rằng đoạn trợ lý chép vẫn phải so với trang thật. Tài liệu chính thống cũng lưu ý các kỹ thuật này không loại bỏ hẳn được lỗi. Thêm một vế 'rồi mở trang để so đoạn chép' là sửa được, nhưng đây không phải lỗi dạy sai ở mức High.",
+    "bang_chung": "Trong bài: sections[4].steps[1].detail = 'Đọc cả câu, tìm điều kiện và ngoại lệ...'; sections[9].items[1] = 'Bước 2 - Bấm trích dẫn, đọc cả câu gốc, đối chiếu số liệu.'; sections[5].responses[0] có '(trang 4)'. Bài 7 keyTakeaways: 'Hỏi lại và yêu cầu trợ lý chép nguyên văn để so từng chữ.' Nguồn ngoài: https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations - 'ask Claude to extract word-for-word quotes first before performing its task'; đồng thời 'Always validate critical information, especially for high-stakes decisions.'"
+  }
+]

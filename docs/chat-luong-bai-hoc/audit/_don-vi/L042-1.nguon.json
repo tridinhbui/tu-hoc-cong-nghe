@@ -1,0 +1,56 @@
+{
+  "unit": "L042-1",
+  "claims": [
+    {
+      "slug": "case-hai-cach-do-do-kha-dung",
+      "where": "keyTakeaways[2] (cũng lặp ở sections[4].items[0] và quiz[1].question)",
+      "quote": "Cam kết dịch vụ thường viết theo thời gian - biết điều đó khi đọc hợp đồng.",
+      "claim": "SLA của nhà cung cấp đám mây thường tính theo thời gian (phút hỏng).",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://aws.amazon.com/compute/sla/", "trich": "EC2: Monthly Uptime Percentage tính theo số phút không khả dụng trong tháng"},
+        {"url": "https://aws.amazon.com/s3/sla/", "trich": "S3: Error Rate tính theo request lỗi trong từng khung 5 phút"}
+      ],
+      "de_xuat": "Viết lại: 'Cam kết dịch vụ có thể tính theo thời gian (vd máy ảo) hoặc theo tỷ lệ request lỗi trong từng khung ngắn (vd lưu trữ đối tượng) - đọc định nghĩa trong hợp đồng trước khi so số.' Sửa tương ứng sections[4].items[0] ('đó là ngôn ngữ của cam kết') và câu hỏi quiz[1].",
+      "ghi_chu": "SLA thực tế pha trộn: EC2 (AWS) đo theo phút mất kết nối; S3 (AWS) đo theo request lỗi trung bình qua các khung 5 phút - đúng phương pháp bài gọi là 'đo theo request'. Khái quát 'thường viết theo thời gian' và 'theo thời gian là ngôn ngữ của cam kết' vì vậy sai với một phần lớn SLA (dịch vụ lưu trữ/API). Không tra được Azure/GCP do trang trả về bị cắt và hết hạn mức tìm kiếm."
+    },
+    {
+      "slug": "case-hai-cach-do-do-kha-dung",
+      "where": "quiz[1].explanation (đáp án được khoá: options[2] 'Vì nó dễ kiểm chứng độc lập và không cần dữ liệu nội bộ')",
+      "quote": "Khách hàng kiểm được thời gian bằng công cụ bên ngoài; đếm request thì phải tin số liệu của nhà cung cấp.",
+      "claim": "SLA theo thời gian dựa vào đo độc lập của khách hàng; SLA theo request buộc khách tin số liệu nhà cung cấp.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://aws.amazon.com/s3/sla/", "trich": "\"We will calculate the Error Rate for each AWS account.\""},
+        {"url": "https://aws.amazon.com/s3/sla/", "trich": "Yêu cầu bồi hoàn phải kèm request logs của chính khách hàng"},
+        {"url": "https://aws.amazon.com/compute/sla/", "trich": "Credit chỉ cấp khi AWS xác nhận yêu cầu là \"valid\""}
+      ],
+      "de_xuat": "Đổi lý do sang điều kiểm chứng được, vd: 'Đo theo thời gian đơn giản, dễ nói trong hợp đồng; nhưng dù đo kiểu nào, chính nhà cung cấp tính con số và khách hàng chỉ nộp log làm bằng chứng khi đòi bồi hoàn.' Cân nhắc viết lại câu hỏi quiz[1] và đáp án options[2] vì tiền đề không đúng.",
+      "ghi_chu": "Trong cả hai SLA AWS đã mở, nhà cung cấp là bên tính và xác nhận; khách hàng chỉ nộp bằng chứng. Với SLA theo request (S3), bằng chứng chính lại là request log của khách hàng - ngược với lập luận của bài. Lời giải thích và đáp án được khoá của quiz[1] dựa trên tiền đề này, nên người học được chấm theo một lý do không đúng."
+    },
+    {
+      "slug": "danh-gia-mot-du-an-nen-tang-noi-bo",
+      "where": "sections[7].text (lặp ở sections[9].segments[3].text, sections[10].steps[2].detail, quiz[2].explanation)",
+      "quote": "thường tốn khoảng một phần năm công sức dựng nó mỗi năm",
+      "claim": "Chi phí duy trì nền tảng nội bộ khoảng 20% công dựng mỗi năm.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ghi rõ đây là quy tắc ngón tay cái/giả định minh hoạ (vd 'một mức hay dùng để ước lượng là 15-20%/năm - thay bằng số đo của đội bạn'), thay vì 'thường tốn'.",
+      "ghi_chu": "Không tìm được nguồn chính thống trong lượt này (hết hạn mức tìm kiếm). Con số 15-20%/năm cho chi phí bảo trì phần mềm là một quy tắc kinh nghiệm hay được nhắc trong ngành, nhưng không có chuẩn nào cố định nó cho nền tảng nội bộ; nên trình bày như giả định chứ không như số đo."
+    },
+    {
+      "slug": "danh-gia-mot-du-an-nen-tang-noi-bo",
+      "where": "sections[4].variables[2].description",
+      "quote": "Quý thứ tám thường chỉ còn đóng góp một nửa.",
+      "claim": "Hệ số chiết khấu sao cho quý thứ 8 còn ~50% giá trị.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đổi thành giả định minh hoạ có số rõ: 'Ví dụ, chiết khấu khoảng 9-10% mỗi quý thì tới quý thứ tám phần đóng góp còn khoảng một nửa.' và bỏ chữ 'thường'.",
+      "ghi_chu": "Đây là phán đoán về rủi ro (bài tự nói chiết khấu 'về xác suất', không phải lãi suất), nên không có nguồn chuẩn nào. Lưu ý số học: 'quý 8 còn một nửa' tương ứng ~9,4%/quý (0,5^(1/7)), tức ~33%/năm (hoặc ~29%/năm nếu đếm 8 bước) - không ra ~41%/năm như câu hỏi của người audit giả định. Bài không có tham số chiết khấu nào khác để đối chiếu."
+    }
+  ]
+}

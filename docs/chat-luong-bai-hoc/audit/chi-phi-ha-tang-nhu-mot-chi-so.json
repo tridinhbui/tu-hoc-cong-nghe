@@ -1,0 +1,143 @@
+{
+  "slug": "chi-phi-ha-tang-nhu-mot-chi-so",
+  "id": 159,
+  "unit": "L010-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Khi hệ thống đã được tối ưu tới giới hạn thiết kế",
+      "loai": "quiz",
+      "vi_sao": "Câu 'Khi nào nâng cấp phần cứng là lựa chọn đúng?' khoá duy nhất 'đang có sự cố', nhưng khi hệ thống đã tối ưu tới giới hạn thì thêm phần cứng chính là cách đúng để phục vụ tải tăng - một kỹ sư hiểu bài bảo vệ được nhiễu này. Nhiễu 'Khi chi phí nâng cấp thấp hơn công sức bỏ ra để tối ưu lại phần mã' cũng là lập luận chuẩn và khớp với bài 158 (tối ưu có chi phí).",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành tình huống cụ thể (ví dụ truy vấn thiếu index gây quá tải lúc 2 giờ sáng) để chỉ một phương án đúng, hoặc viết lại hai nhiễu thành sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì nó gộp chung nhiều loại dịch vụ vào một con số",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections[5]) dạy đúng điều này: 'Một hoá đơn tổng cho biết có vấn đề chứ không cho biết vấn đề ở đâu'. Câu hỏi 'Vì sao tổng chi phí tăng chưa nói lên vấn đề?' không giới hạn, nên nhiễu này cũng đúng theo chính bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Vì hoá đơn đám mây luôn tăng theo thời gian dù tải không đổi'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì mỗi đội cần chịu trách nhiệm về phần chi phí của riêng mình",
+      "loai": "quiz",
+      "vi_sao": "Gắn chi phí theo đội để mỗi đội chịu trách nhiệm (showback/chargeback) là lý do chuẩn của việc gắn thẻ chi phí; chính khối sim của bài yêu cầu gắn thẻ 'team' để biết 'nhóm nào đang tiêu bao nhiêu'. Nhiễu này cũng đúng; 'dự báo chi phí của tháng tiếp theo' cũng là công dụng thật.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành sai lầm thật, ví dụ 'Vì nhà cung cấp tính giá rẻ hơn cho tài nguyên có thẻ'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].steps[1].detail",
+      "quote": "Chi phí đơn vị tăng nghĩa là hiệu quả kỹ thuật giảm. Giảm nghĩa là quy mô đang tăng nhanh hơn chi phí.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài khẳng định chi phí đơn vị 'tách hiệu quả kỹ thuật khỏi quy mô kinh doanh' (sections[2], quiz[4].explanation 'chỉ số duy nhất'), nhưng câu này lại tả chính hiệu ứng quy mô: phần chi phí cố định chia cho nhiều đơn vị hơn làm chi phí đơn vị giảm mà không có cải thiện kỹ thuật nào. Giá nhà cung cấp, giảm giá cam kết dài hạn cũng đổi chi phí đơn vị. Không báo trước giới hạn này dẫn người học quy công cho kỹ thuật khi chỉ là quy mô hoặc giá.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn: chi phí đơn vị trộn ba thứ - hiệu quả kỹ thuật, phần cố định được chia đều theo quy mô, và giá; muốn đọc đúng phải tách phần cố định và ghi lại thay đổi giá. Sửa quiz[4].explanation bỏ 'duy nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Nhà cung cấp hạ tầng có đang tăng giá các dịch vụ thuê hay không",
+      "loai": "quiz",
+      "vi_sao": "Xu hướng chi phí đơn vị thực sự phản ánh cả thay đổi giá của nhà cung cấp, nên nhiễu này đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'hiệu quả theo thời gian, sau khi đã loại thay đổi giá', hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].solution",
+      "quote": "print(f\"Hoá đơn tăng {hoa_don_doi:.1f}%, chi phí đơn vị giảm {abs(don_vi_doi):.1f}%\")",
+      "loai": "ma",
+      "vi_sao": "Dòng in cố định chữ 'giảm' và lấy abs(): với dữ liệu tháng 1→2 (200→220) mã sẽ in 'giảm 10.0%' dù chi phí đơn vị tăng. Lời giải dạy một mẫu in sai nhãn đúng ở chỗ bài muốn người học phân biệt tăng với giảm. Bài tập cũng chỉ cần thêm '/ trieu' - đề bài đã nói thẳng phép chia.",
+      "nguon": null,
+      "de_xuat": "In theo dấu: 'tăng' nếu don_vi_doi > 0, 'giảm' nếu < 0; và để người học tự tìm tháng đáng điều tra (tháng 2) thay vì chỉ thêm phép chia.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Gắn nhãn tài nguyên theo dịch vụ và theo tính năng là bước tương đương với việc chạy hồ sơ hiệu năng",
+      "loai": "bien-tap",
+      "vi_sao": "'hồ sơ hiệu năng' là dịch tự chế cho profiling/profile, không kèm từ gốc; 'nhãn' ở đây và 'thẻ' trong khối sim cùng chỉ tag nhưng gọi khác nhau. 'chi phí đơn vị' (unit cost) cũng không kèm từ gốc.",
+      "nguon": null,
+      "de_xuat": "Viết 'chạy profiler (lập hồ sơ hiệu năng)', thống nhất 'thẻ (tag)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Nâng cấp phần cứng là cách mua thời gian, không phải cách sửa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: khi tải tăng thật hoặc hệ thống đã tối ưu, mở rộng phần cứng là cách sửa đúng; bài chỉ trình bày ngoại lệ 'trong lúc sự cố'. Subtitle 'đó là hoãn hoá đơn' cũng cùng chiều.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: 'khi nguyên nhân là mã kém hiệu quả'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Trên máy đã mua, năng lực nhàn rỗi gần như vô hình.",
+      "loai": "bien-tap",
+      "vi_sao": "Callout này trùng gần nguyên văn quiz[3].explanation; 'mua thời gian' lặp ở callout, flow, practicePrompt, quiz[2], keyTakeaways; 'Một hoá đơn tổng cho biết có vấn đề...' lặp ở sections[5], quiz[1].explanation, flow.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải quiz theo góc khác thay vì chép thân bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 8000/11000/16000 và 'chi phí đơn vị giảm 100.0%' - khác expectedOutput, trượt đúng yêu cầu."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 200.0/220.0/133.3; hoá đơn +100.0%, chi phí đơn vị -33.3% (133,3/200 = 0,667)."
+    },
+    {
+      "where": "sections[9] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "mission cost-tags có trong lib/tools/mission-ids.json và lib/tools/cloud/missions.ts (kiểm thẻ team và env cho mọi tài nguyên)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "khi-nao-nen-dung-toi-uu",
+      "noi_dung": "Bài 158 dạy rằng tối ưu có chi phí độ phức tạp và nên dừng khi chi phí vượt lợi ích; bài này chấm sai phương án 'Khi chi phí nâng cấp thấp hơn công sức bỏ ra để tối ưu lại phần mã' cho câu khi nào nên nâng cấp phần cứng."
+    }
+  ],
+  "diem_manh": "Bài tập ba tháng cho thấy rõ hoá đơn tăng 100% mà chi phí đơn vị giảm 33%, và khối sim gắn thẻ team/env là thao tác người học sẽ làm thật.",
+  "giong_van": "Câu gọn, có hai heading thành mạch, nhưng thuật ngữ tự dịch ('hồ sơ hiệu năng', 'nhãn' lẫn 'thẻ') và cùng vài câu chép lại giữa thân bài, flow và lời giải quiz."
+}

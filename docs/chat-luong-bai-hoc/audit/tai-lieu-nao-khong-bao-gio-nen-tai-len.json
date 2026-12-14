@@ -1,0 +1,111 @@
+{
+  "slug": "tai-lieu-nao-khong-bao-gio-nen-tai-len",
+  "id": 2295,
+  "unit": "L111-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "Bảng lương, hồ sơ cá nhân, hợp đồng khách hàng",
+      "loai": "ky-thuat",
+      "vi_sao": "Khung ba ngăn là nội dung chính của bài nhưng tự mâu thuẫn về hợp đồng: feynman, flow sections[4].steps[2].detail ('dữ liệu cá nhân, tài chính, hợp đồng thì không tải') và keyTakeaways[2] xếp hợp đồng khách hàng vào ngăn 'tuyệt đối không', trong khi quiz[3] khoá đáp án 'Không, hỏi pháp chế hoặc công nghệ thông tin trước', chính sách mẫu ở aiLab ('tài liệu hợp đồng cần hỏi pháp chế') và scenario s2 ('dữ liệu cá nhân và hợp đồng thì cần hỏi') xếp nó vào ngăn 'hỏi trước'. Người học không biết hợp đồng thuộc ngăn nào.",
+      "nguon": null,
+      "de_xuat": "Chọn một: hoặc hợp đồng là 'hỏi trước' (pháp chế) ở mọi chỗ, hoặc 'không tải' ở mọi chỗ và sửa quiz[3], aiLab, scenario cho khớp; nói rõ ngăn do chính sách công ty quyết định chứ không cố định theo loại tệp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Chính sách nói công cụ được dùng với tài liệu nội bộ chung, còn dữ liệu cá nhân và hợp đồng thì cần hỏi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong cùng kịch bản, nhánh bad_all nói 'chính sách vẫn cấm dữ liệu cá nhân', còn s2 nói dữ liệu cá nhân chỉ 'cần hỏi'; hai câu mô tả cùng một chính sách theo hai cách.",
+      "nguon": null,
+      "de_xuat": "Sửa s2 thành 'dữ liệu cá nhân thì cấm, hợp đồng thì cần hỏi pháp chế' cho khớp bad_all và aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].title",
+      "quote": "Bốn tệp trong thư mục chung",
+      "loai": "bien-tap",
+      "vi_sao": "s1 chỉ liệt kê ba tệp: báo cáo quý, bảng lương và hợp đồng.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề thành 'Ba tệp…' hoặc thêm tệp thứ tư.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao tải lên khác với gửi email",
+      "loai": "bien-tap",
+      "vi_sao": "Heading hứa một phép so sánh với email nhưng đoạn sections[3] không nhắc email lần nào; đây cũng là heading duy nhất của bài, nên phần còn lại (ba ngăn, cách xử lý) không có mạch heading.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề khớp đoạn (vd. 'Tải lên là đưa nội dung ra khỏi công ty') và thêm heading cho phần phân loại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Mở chính sách công ty, tìm phần công cụ và dữ liệu.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list sections[9] chép lại bốn bước của flow sections[4] và diagram, rồi đứng liền closing (hai khối liệt kê liền nhau không đoạn nối, chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nối sang bài sau về che thông tin; giữ số khối trước các khối thực hành không đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Không tải tệp nào cho đến khi công ty có công cụ chính thức riêng",
+      "loai": "quiz",
+      "vi_sao": "Đề không nói chị Thu dùng công cụ đã được duyệt hay chưa; chính lời giải phải thêm '(nếu công cụ đã được duyệt)'. Nếu công ty chưa có công cụ duyệt, nhiễu này lại đúng theo chính bài (quiz[2]).",
+      "nguon": null,
+      "de_xuat": "Ghi vào đề 'công ty đã duyệt một công cụ trợ lý' để phương án đúng không phụ thuộc giả định ngầm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Sai, nhưng chỉ khi tệp có nhiều hơn mười trang nội dung",
+      "loai": "quiz",
+      "vi_sao": "Nhiều nhiễu là phương án bị loại ngay chứ không phải sai lầm thật: số trang ở quiz[4], 'đọc tệp nhạy cảm chậm hơn' và 'bước bắt buộc để trợ lý chịu trả lời' ở quiz[0] (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Sai, trừ khi xoá luôn tên người trong nội dung' (vẫn sai vì tái nhận diện qua số tiền, chức vụ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một trợ lý hành chính có thư mục gồm 12 tệp.",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn 'Tình huống minh hoạ' đã nằm ở trường company, mô tả lặp lại lần nữa.",
+      "nguon": null,
+      "de_xuat": "Bỏ tiền tố trong description.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh giấy tờ trong nhà và câu hỏi 'lộ ra thì ai bị ảnh hưởng và nặng đến đâu' cho người học một tiêu chí tự phân loại thay vì danh sách học thuộc; aiLab dạy soát ngoại lệ mà trợ lý tự thêm vào chính sách.",
+  "giong_van": "Câu ngắn, ví dụ đời thường, nhưng một heading duy nhất lệch nội dung và danh sách bốn bước lặp ba lần (diagram, flow, list)."
+}

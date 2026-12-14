@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "on-tap-bao-mat-ung-dung",
+    "where": "keyTakeaways[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lỗi có thật: ý mang về gộp phòng thủ nhiều lớp vào khẳng định 'không giảm xác suất', trái với bài 136 và bài prompt-injection-gian-tiep-va-phong-thu-nhieu-lop. Chính phần explanation của bài ôn tập chỉ nói quyền tối thiểu không giảm xác suất (khớp bài 135); keyTakeaway đã mở rộng sai sang nhiều lớp. Về kỹ thuật: hai lớp độc lập xác suất hỏng p1, p2 thì xác suất cùng hỏng p1*p2 < p1, nên xác suất sự cố giảm. Hạ từ Critical xuống High: không phải câu chấm điểm, và cách nhóm 'Giới hạn hậu quả' trong thân bài là một cách đóng khung chấp nhận được; sai là ở chữ 'không giảm xác suất' áp cho nhiều lớp.",
+    "bang_chung": "phong-thu-nhieu-lop.json (id 136) explanation: 'hai lớp độc lập thì phải cùng hỏng mới thành sự cố - và xác suất ấy nhỏ hơn nhiều'; diagram nút 'Xác suất giảm mạnh'. prompt-injection-gian-tiep-va-phong-thu-nhieu-lop.json: 'Phòng thủ nhiều lớp: giảm xác suất bị lừa, và giới hạn thiệt hại'. on-tap-bao-mat-ung-dung.json explanation chỉ viết 'Quyền tối thiểu không giảm xác suất mà giảm phạm vi'. Ví dụ: p1=p2=0,1 độc lập -> 0,01, giảm 10 lần."
+  },
+  {
+    "slug": "on-tap-bao-mat-ung-dung",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Chúng không làm hệ thống khó bị chiếm hơn' sai đối với phòng thủ nhiều lớp, đúng như lời buộc, và mâu thuẫn bài 136 (vi phạm quy tắc 5 trong AGENTS.md). Đáp án khoá (index 2, 'Giới hạn phạm vi hậu quả...') vẫn là đáp án tốt nhất vì câu hỏi hỏi mục đích CHUNG của cả hai, mà quyền tối thiểu không giảm xác suất (bài 135). Vì vậy người hiểu bài không bị chấm sai. Hạ xuống Medium: lời giải dạy sai một ý và đưa ra lý do sai cho việc loại phương án 'Giảm xác suất...', nhưng việc chấm điểm không sai.",
+    "bang_chung": "quiz[2] options[1]='Giảm xác suất hệ thống bị tấn công thành công', correct=2. quyen-toi-thieu.json (id 135): 'không làm giảm xác suất một dịch vụ bị chiếm' - chỉ đúng cho quyền tối thiểu. phong-thu-nhieu-lop.json: 'xác suất ấy nhỏ hơn nhiều'."
+  }
+]

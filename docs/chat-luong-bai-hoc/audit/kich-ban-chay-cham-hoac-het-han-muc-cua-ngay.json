@@ -1,0 +1,130 @@
+{
+  "slug": "kich-ban-chay-cham-hoac-het-han-muc-cua-ngay",
+  "id": 2457,
+  "unit": "L127-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.bad_noteskip.text",
+      "quote": "Lần sau có người chèn thêm dòng ở đầu bảng. Kịch bản bắt đầu sai chỗ, bỏ sót 15 khách và xử lý lại 15 khách khác.",
+      "loai": "su-pham",
+      "vi_sao": "Kết cục xấu này quy lỗi cho việc chèn dòng, nhưng lựa chọn 'đúng' ở cùng nút (\"Ghi dòng cuối ngay sau mỗi lô\", với s2 ghi 'dòng 400') ghi số thứ tự dòng, nên chèn dòng ở đầu bảng cũng làm nó bắt đầu sai chỗ y hệt. Kịch bản tình huống thưởng đúng cách làm mà quiz[3] nói là rủi ro; người học rút ra bài học sai về nguyên nhân.",
+      "nguon": null,
+      "de_xuat": "Cho lựa chọn tốt ghi mã định danh của dòng cuối (mã khách) như flow step 4 và quiz[3], hoặc đổi kết cục xấu thành hậu quả thật của việc bỏ ghi điểm dừng (làm lại từ dòng 1).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "rồi ghi số dòng cuối vào ô đó",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế ghi số dòng, flow sections[5].steps[3] ghi 'mã của dòng cuối', còn quiz[3] dạy rằng ghi số dòng là rủi ro khi có người chèn dòng. Ba chỗ trong cùng bài chỉ ba cách khác nhau; scenario s2 cũng 'Ghi dòng cuối ngay sau mỗi lô' trong khi flow dạy 'Ghi dấu ngay sau mỗi việc'.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: ghi mã định danh dòng cuối, ghi ngay sau mỗi việc; nói rõ khi nào số dòng là chấp nhận được (bảng chỉ thêm ở cuối, không ai sắp xếp).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].segments[4].error",
+      "quote": "Con số này AI nêu không có nguồn và có thể đã thay đổi; hạn mức tuỳ loại tài khoản.",
+      "loai": "thoi-diem",
+      "vi_sao": "Theo tài liệu hạn mức Apps Script mà tôi biết, thời gian tối đa một lần chạy là 6 phút cho cả tài khoản cá nhân lẫn Workspace; thứ khác nhau theo loại tài khoản là hạn mức ngày (số email, tổng thời gian chạy bộ kích hoạt). Lỗi thật của câu AI là 'chắc chắn' và 'nên lô 400 dòng luôn kịp', không phải con số 6 phút.",
+      "nguon": null,
+      "de_xuat": "Viết lời giải vào phần 'luôn kịp': thời gian một lô phụ thuộc dữ liệu và dịch vụ gọi tới, phải đo; giữ lời khuyên tra trang hạn mức chính thức.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Hai là hạn mức trong ngày: số email gửi được, số lần gọi một dịch vụ.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa 'hết hạn mức trong ngày' nhưng thân bài chỉ xử lý trần thời gian một lần chạy. Không nói điều gì xảy ra khi chạm hạn mức ngày (kịch bản ném lỗi, phải chờ hạn mức làm mới), cũng không nói cách chia lô qua nhiều ngày hay đếm số thư còn lại.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này: chạm hạn mức ngày thì lời gọi gửi thư báo lỗi, các lô sau phải dời sang hôm sau; checkpoint chính là thứ cho phép chạy tiếp qua ngày.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Bảng 2.000 dòng, kịch bản dừng ở dòng 900. Cách chữa gốc rễ là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu quiz đầu là bản chép của openingQuestion với gần đúng bốn phương án và cùng lời giải; người học gặp lại câu vừa được giải ngay đầu bài, nên câu này không đo được gì.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng: ví dụ một lô mất 5 phút 40 giây với trần 6 phút, nên làm gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Giả sử mỗi lần chạy xử lý được 400 dòng. Cần bao nhiêu lần chạy để xong 2.000 dòng?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (rubric T5). Bài cũng không chỉ cách kịch bản thật biết sắp chạm trần: đo thời gian đã trôi rồi dừng, như vòng lặp mô phỏng làm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đọc mã: đoạn vòng lặp ghi checkpoint sau vòng thay vì trong vòng, hỏi khi bị cắt giữa chừng thì làm lại bao nhiêu việc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Bảng bị xoá sạch vì Google dọn dữ liệu khi kịch bản dừng",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của câu này (xoá sạch bảng, mất công thức, lịch bị huỷ vĩnh viễn) là kịch bản người học không thực sự tin; câu hỏi thành chọn phương án duy nhất có lý.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Dòng 900 bị ghi dở một nửa nên sai dữ liệu', 'Ô checkpoint ghi số lớn hơn việc đã làm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].label",
+      "quote": "Đừng nhớ con số, hãy nhớ nơi tra",
+      "loai": "bien-tap",
+      "vi_sao": "Lời khuyên tra trang hạn mức chính thức lặp ở sections[3], aiLab, callout này, list[0], summary.action và application.message — sáu lần cùng một ý.",
+      "nguon": null,
+      "de_xuat": "Giữ một chỗ (callout), dùng các chỗ còn lại cho cách đo thời gian một lô.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Lan chay 2: viec 1 -> viec 7 (14 giay)' và 'Da xu ly: 7, lap: 7, sot: 5'; trượt đúng như mong muốn, khớp lời giải thích."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng từng ký tự expectedOutput; tổng 14 và 10 giây đã tính tay lại."
+    },
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "min(2000, x * rows) hữu hạn ở cả hai đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "sections[6].segments[4].error: \"hạn mức tuỳ loại tài khoản\" — thời gian tối đa một lần chạy Apps Script ở 2026-11 có khác nhau giữa tài khoản cá nhân và Workspace không (hiện biết là 6 phút cho cả hai)?",
+    "practicePrompt.explanation: \"thời gian cho mỗi lần chạy là giới hạn của hệ thống, không phải cài đặt bạn nới ra được\" — còn đúng ở 2026-11?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập checkpoint thất bại trước rồi thành công, đầu ra phụ thuộc đúng hai chỗ cần hiểu, và câu về số thứ tự dòng bị dịch là một sai lầm rất thật.",
+  "giong_van": "Giọng giải thích tự nhiên, phép so thẻ đánh dấu sách dễ nhớ, nhưng các trường lặp lời khuyên tra tài liệu và ba chỗ chỉ ba cách ghi điểm dừng khác nhau."
+}

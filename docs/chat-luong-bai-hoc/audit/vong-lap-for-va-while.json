@@ -1,0 +1,153 @@
+{
+  "slug": "vong-lap-for-va-while",
+  "id": 7,
+  "unit": "L001-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì phần lớn ngôn ngữ khoá danh sách lại và báo lỗi khi bạn cố sửa nó",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu đúng một phần ngoài Python: Java (ConcurrentModificationException khi sửa ArrayList trong for-each) và C# (InvalidOperationException khi sửa List<T> trong foreach) đúng là báo lỗi. Người biết Java/C# có thể bảo vệ được câu này; chỉ chữ 'phần lớn' và 'khoá lại' làm nó sai.",
+      "nguon": null,
+      "de_xuat": "Giới hạn bối cảnh vào Python trong câu hỏi, hoặc đổi nhiễu thành một sai lầm thuần (vd. 'vì vòng lặp tự tạo bản sao nên thay đổi bị mất').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vòng lặp lồng trong vòng lặp, mỗi vòng chạy một nghìn lần",
+      "loai": "quiz",
+      "vi_sao": "Bài có ba khối mã Python và một exercise nhưng không câu quiz nào đọc mã, dự đoán đầu ra hay tìm dòng lỗi (chuẩn mục 5.1). Câu gần nhất (practicePrompt về chỉ số 0..5) chỉ mô tả bằng lời.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu có mã trong rào ```: vd. vòng for i in range(1, len(xs)) cộng dồn rồi hỏi in ra gì, nhiễu là tổng đủ, tổng thiếu phần tử cuối, IndexError.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Viết xong, hãy chỉ tay vào đúng dòng làm điều kiện tiến gần tới chỗ dừng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu 'chỉ tay vào dòng làm điều kiện tiến gần tới chỗ dừng' xuất hiện ở explanation câu mở đầu, callout này, caption sections[4], keyTakeaways[1] và summary.commonMistake; câu 'Trình dịch không bắt được... chỉ xác định được lúc chạy' cũng chép gần nguyên văn từ explanation sang callout. Lặp ý giữa các trường (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ quy tắc ở callout; ở explanation và keyTakeaways viết góc khác (vd. vì sao for qua danh sách loại bỏ được rủi ro này).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Vòng lặp là chỗ máy vượt xa người: lặp hàng triệu lần không mệt và không sai.",
+      "loai": "bien-tap",
+      "vi_sao": "keyIdea gần trùng whyItMatters ('lặp một việc hàng triệu lần không mệt và không sai') và lead, và không nêu ý cốt lõi bài thật sự dạy (điều kiện dừng, biên của chỉ số). Đây là câu cổ động, không phải ý chính.",
+      "nguon": null,
+      "de_xuat": "Viết keyIdea về cơ chế: mỗi vòng lặp cần một tập duyệt đã biết (for) hoặc một dòng đưa điều kiện tới chỗ dừng (while), và biên chỉ số quyết định đủ/thiếu một lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Ba điều cần nhớ thêm",
+      "loai": "bien-tap",
+      "vi_sao": "Heading nói 'ba điều' nhưng conceptTable ngay dưới có bốn mục (break, continue, vòng lồng, sửa khi đang duyệt). Heading cũng là nhãn chứ không phải mệnh đề lập luận; cùng với 'Lỗi lệch một đơn vị' và 'Hai dạng vòng lặp, và cách chọn', dàn ý đọc như mục lục.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. 'break, continue và hai cái bẫy im lặng', và khớp số lượng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].text",
+      "quote": "xoá phần tử ở vị trí ba thì phần tử thứ tư dịch xuống thành thứ ba",
+      "loai": "ky-thuat",
+      "vi_sao": "Trộn chỉ số và số thứ tự trong chính bài dạy lỗi lệch một: 'vị trí ba' là chỉ số 3 (phần tử thứ tư), nên phần tử dịch xuống là phần tử ở chỉ số 4 (thứ năm). Đọc 'thứ tư' theo nghĩa thông thường thì câu sai một đơn vị. Cùng câu lặp ở quiz[4].explanation. Ngoài ra conceptTable và đáp án quiz[4] viết 'dịch lên' còn đoạn này viết 'dịch xuống' cho cùng hiện tượng.",
+      "nguon": null,
+      "de_xuat": "Viết 'xoá phần tử ở chỉ số 3 thì phần tử ở chỉ số 4 dịch xuống chỉ số 3' và thống nhất một chiều 'dịch lên/xuống'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.e.text",
+      "quote": "Chỉ số được cộng sau một lệnh continue nên có nhánh không bao giờ cộng",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn dẫn tới nút này chỉ nói 'tự đếm chỉ số và dừng khi chỉ số bằng độ dài'; lệnh continue không có trong tình huống mà xuất hiện ở kết quả. Hậu quả không suy ra từ lựa chọn, người học không thấy được vì sao mình sai.",
+      "nguon": null,
+      "de_xuat": "Cho hậu quả đến từ chính lựa chọn, vd. viết điều kiện <= độ dài nên lần cuối IndexError — đúng lỗi lệch một bài vừa dạy.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Chỉ tay vào dòng có chú thích",
+      "loai": "su-pham",
+      "vi_sao": "Caption không nêu đầu ra của mã (Số tháng để gấp đôi: 8), trong khi chart ở sections[12] dựa trên đúng ví dụ này; chuẩn mục 4.2 yêu cầu đầu ra nhìn thấy được. Mã sections[7] cũng không ghi đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thêm '# → Số tháng để gấp đôi: 8' cạnh print và nối với chart: tháng 8 là lúc đường cắt vạch 2.000.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:duration",
+      "quote": "7 min",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN ghi 7 phút trong khi bản Việt hiện tại ghi 15 phút; bản dịch còn giữ thời lượng của phiên bản cũ. Nội dung các khối thì khớp, khoá đáp án đúng ở mọi câu.",
+      "nguon": null,
+      "de_xuat": "Cập nhật duration EN thành '15 min' hoặc bỏ trường khỏi bản dịch.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Số tháng để gấp đôi: 8' (1,1^8 ≈ 2,14). Bộ chạy Python có RUN_TIMEOUT_MS 8000 nên lời 'dừng vòng lặp vô hạn sau vài giây' đúng."
+    },
+    {
+      "where": "sections[7] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In 120/95/140 rồi 'vị trí 0..2 là ...'; đổi range(1, ...) đúng là mất vị trí 0 không lỗi."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong muốn: Tổng 760, Cao nhất 0."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 880 và 210; tổng tính tay 880."
+    },
+    {
+      "where": "en:sections[4] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Months to double: 8."
+    },
+    {
+      "where": "en:sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput EN; starter EN trượt (760/0)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise thất bại-trước-thành-công thật (off-by-one cộng thêm tìm max không dùng max()) và cơ chế bỏ sót khi xoá lúc duyệt được giải thích từng bước.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ gần người học; nhưng heading là nhãn và câu 'chỉ tay vào dòng...' lặp ở năm trường."
+}

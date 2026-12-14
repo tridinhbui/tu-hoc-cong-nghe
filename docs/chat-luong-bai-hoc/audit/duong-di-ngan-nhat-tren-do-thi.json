@@ -1,0 +1,139 @@
+{
+  "slug": "duong-di-ngan-nhat-tren-do-thi",
+  "id": 259,
+  "unit": "L020-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].code",
+      "quote": "console.log(Object.keys(ke).length + \" đỉnh; hai đường tới D: 11 và 4\");",
+      "loai": "ma",
+      "vi_sao": "Đoạn mã không tính gì: nó in một chuỗi gõ tay. Hai con số 11 và 4 đúng (đã tính lại: A-B-D = 10+1, A-C-E-B-D = 1+1+1+1) nhưng nằm trong chú thích và chuỗi, nên \"runnable\" chỉ in lại điều bài đã nói. Caption \"Rộng trước đếm số cạnh\" không được mã chứng minh. Quiz cũng không có câu đọc mã nào dù bài có mã (T5).",
+      "nguon": null,
+      "de_xuat": "Cho mã chạy duyệt rộng trước thật trên ke và in đường nó chọn cùng tổng trọng số, để người học thấy 11 so với 4; thêm một câu quiz dự đoán đầu ra của starter bài tập (B=10).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].starter",
+      "quote": "if (chot.has(u)) continue;",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: xoá dòng này cùng điều kiện \"!chot.has(v) &&\" trong starter (không thêm dòng nào) thì in đúng expectedOutput - đó là thuật toán sửa nhãn kiểu Bellman-Ford/SPFA, không phải bước \"lấy đỉnh chưa chốt nhỏ nhất\" mà bài tập yêu cầu. Bài tập qua được mà không làm kỹ năng chính.",
+      "nguon": null,
+      "de_xuat": "Thêm vào đầu ra một con số phụ thuộc cách chọn đỉnh, ví dụ số lần nới lỏng hoặc thứ tự chốt (\"Chốt: A C E B D\"), để bản sửa nhãn in khác bản Dijkstra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "mô tả một thuật toán tham lam khác, dùng cho cây khung nhỏ nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Phương án \"chỉ đi theo cạnh có trọng số nhỏ nhất từ mỗi đỉnh mà nó tới\" là kiểu đi theo láng giềng gần nhất, không phải thuật toán cây khung nhỏ nhất: Prim lấy cạnh rẻ nhất rời khỏi CẢ cây đã dựng, Kruskal lấy cạnh rẻ nhất toàn đồ thị chưa tạo chu trình (đúng như bài 258 mô tả).",
+      "nguon": null,
+      "de_xuat": "Viết: \"lựa chọn đó mô tả việc đi theo cạnh rẻ nhất tại chỗ - có thể dẫn vào đường đắt, như flow của bài cho thấy với cạnh A-B\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "nó biến bước chọn đỉnh tiếp theo từ tuyến tính thành logarit",
+      "loai": "su-pham",
+      "vi_sao": "Bài thuật toán nhưng không nêu độ phức tạp toàn thuật toán: bản quét như lời giải bài tập là O(V²), bản dùng đống là O((V+E) log V), bộ nhớ O(V). Chỉ có một nửa câu về bước chọn đỉnh (chuẩn mục 4.5).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: mỗi đỉnh được chốt một lần, mỗi cạnh được nới lỏng một lần, nên tổng là O(V²) với quét, O((V+E) log V) với đống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Cạnh âm cần một thuật toán khác, chậm hơn nhưng chịu được.",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài không gọi tên thuật toán nào: \"Dijkstra\" chỉ xuất hiện ở tiêu đề bài tập, thuật toán cho cạnh âm (Bellman-Ford) và BFS không có tên gốc. Người học không tra cứu được.",
+      "nguon": null,
+      "de_xuat": "Gọi tên Dijkstra ở heading \"Sửa một chỗ\" hoặc lead, và Bellman-Ford ở câu này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Đây chính là chỗ đống ở bài 247 được dùng thật",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý: callout chép gần nguyên vào quiz[0].explanation; sections[10] chép vào quiz[3].explanation, quiz[4].explanation và realWorldExample; diagram trùng list sections[5]; ví dụ \"hai cạnh giá mười, năm cạnh giá một\" ở cả explanation câu mở đầu và sections[2].",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải quiz để thêm góc nhìn (vì sao phương án sai là sai) thay vì chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "đó là lý do rộng trước đúng ở bài trước",
+      "loai": "bien-tap",
+      "vi_sao": "Duyệt rộng trước là bài 255, còn \"bài trước\" của bài này là 258 (tham lam) - chính sections[7] và sections[8] dùng \"bài trước\" để chỉ bài 258. Cùng một cụm chỉ hai bài khác nhau; \"Bước ba của bài trước\" ở sections[7] cũng không khớp gì trong bài 258.",
+      "nguon": null,
+      "de_xuat": "Viết \"đúng ở bài 255\"; ở sections[7] viết \"Bài trước hỏi khi nào tham lam đúng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[3].label",
+      "quote": "Đỉnh đã lấy ra thì khoảng cách của nó là chung kết",
+      "loai": "bien-tap",
+      "vi_sao": "\"Chung kết\" là từ của trận đấu, không tự nhiên cho \"khoảng cách đã cố định\"; bài tập và lời giải lại dùng \"chốt\", nên một khái niệm mang hai tên.",
+      "nguon": null,
+      "de_xuat": "Dùng thống nhất \"đã chốt\" (settled) ở diagram, list, keyTakeaways, summary và quiz[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11].code",
+      "ket_qua": "khop",
+      "ghi_chu": "In \"5 đỉnh; hai đường tới D: 11 và 4\"; đã tự tính hai tổng 11 và 4 đúng, nhưng mã không tính chúng."
+    },
+    {
+      "where": "sections[12].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong đợi: \"A=0 B=10 C=1 E=2 D=11\" và \"A -> B -> D\"."
+    },
+    {
+      "where": "sections[12].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng \"A=0 B=3 C=1 E=2 D=4\\nA -> C -> E -> B -> D\"."
+    },
+    {
+      "where": "sections[12].starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Bản starter bỏ hai kiểm tra chot (không thêm dòng nào) cũng in đúng expectedOutput."
+    },
+    {
+      "where": "sections[13]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại flow: B = min(4, 1+2) = 3, D = 4, rộng trước chọn A-B-D giá 5 - đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bản đồ chỉ đường không chạy thuật toán này trên toàn bộ mạng đường của cả nước - như vậy quá chậm. Chúng dựng sẵn nhiều lớp — đúng ở mức khái quát (contraction/highway hierarchies), nhưng nên tra một nguồn để có thể gọi tên kỹ thuật thay vì nói chung cho mọi ứng dụng bản đồ."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow A-B-C-D đi từng bước cho thấy đúng lúc rộng trước và Dijkstra tách nhau, và giới hạn trọng số âm được giải thích bằng chính tính chất mà chứng minh dựa vào.",
+  "giong_van": "Câu ngắn, nối với bài 255/247/258 bằng nội dung; nhưng thiếu tên thuật ngữ gốc, dùng \"chung kết\" lạc giọng và lời giải quiz chép thân bài."
+}

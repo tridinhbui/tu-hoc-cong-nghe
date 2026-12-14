@@ -1,0 +1,122 @@
+{
+  "slug": "lap-tieu-chi-cham-cv-truoc-khi-doc-cv",
+  "id": 2003,
+  "unit": "L082-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Hồ sơ đầu tiên vì thế có sức ảnh hưởng lớn hơn phần còn lại.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài (hiệu ứng mỏ neo khi định thước sau khi đọc) chỉ được nêu trong một đoạn ba câu; không giải thích vì sao mô tả mức quan sát được làm hai người chấm hội tụ, cũng không nói giới hạn: bảng tiêu chí giảm chứ không xoá lệch, và người chấm vẫn có hiệu ứng hào quang khi đọc cả hồ sơ.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối giải thích từng bước: nhãn mơ hồ -> mỗi người tự điền nghĩa -> lệch; mô tả quan sát được -> cùng bằng chứng cho cùng mức. Nêu giới hạn (hào quang, tiêu chí đo gián tiếp).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[1]",
+      "quote": "Bước 2 - Nhờ AI dựng ba tới bốn tiêu chí, mỗi tiêu chí ba mức quan sát được.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại gần nguyên văn năm bước của flow ở sections[4], rồi đứng liền khối closing (hai khối liệt kê liền nhau, không đoạn nối) — vi phạm luật hình dạng 1 và 3.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một đoạn nói điều flow chưa nói (ví dụ cách chấm thử hai hồ sơ và đọc độ lệch).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].title",
+      "quote": "Thời gian sàng lọc theo số hồ sơ",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ duy nhất của bài minh hoạ lợi ích về tốc độ — một giả định (chấm có bảng nhanh hơn 3 phút/hồ sơ) mà thân bài không hề dạy hay bảo vệ — thay vì cơ chế chính của bài là tính nhất quán giữa người chấm.",
+      "nguon": null,
+      "de_xuat": "Đổi biểu đồ sang thứ bài dạy (ví dụ độ chênh điểm giữa hai người chấm trước/sau khi có bảng, ghi rõ số minh hoạ), hoặc thêm một câu trong thân bài nêu và giới hạn giả định tốc độ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Mức 1: dưới 1 năm việc liên quan; mức 2: 1-3 năm; mức 3: trên 3 năm",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dùng số năm làm thước duy nhất cho \"kinh nghiệm phù hợp\" mà không nói giới hạn: số năm là đại lượng gián tiếp, mức trên cùng mở không giới hạn, và bài 6 cùng chặng chỉ ra rằng số liệu thời gian trong CV có thể thay cho tuổi. Người học dễ hiểu \"quan sát được\" = \"đếm được năm\".",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: mô tả mức tốt nhất là việc đã làm được (đối chiếu sổ, quyết toán), số năm chỉ là phần thay thế khi không có gì tốt hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Lấy trung bình che mất lệch.",
+      "loai": "quiz",
+      "vi_sao": "Ý \"lấy trung bình che mất lệch\" và \"để người thâm niên quyết\" chỉ được dạy trong scenario sections[8] — khối thực hành thứ hai, nằm trong mục gập \"Học sâu hơn\" mà phần lớn người học không mở.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu về việc xử lý chênh lệch điểm (đối chiếu bằng chứng, không lấy trung bình) vào paragraph hoặc flow của thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Tiêu chí viết trước khi đọc hồ sơ là thước chung",
+      "loai": "bien-tap",
+      "vi_sao": "Ẩn dụ \"thước chung\" xuất hiện ở subtitle, lead, explanation, feynman.oneLiner, quiz[0], summary.keyIdea, keyTakeaways[0] và closing[0] gần như cùng một câu; các trường sau không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyIdea sao cho mỗi trường thêm một ý (ví dụ closing nói về giới hạn hoặc chỗ bảng hay hỏng).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Đây là ví dụ minh hoạ.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở và câu kết cùng nói \"Tình huống minh hoạ\"/\"Đây là ví dụ minh hoạ\" trong khi trường company đã ghi \"Tình huống minh hoạ\" — lặp ba lần.",
+      "nguon": null,
+      "de_xuat": "Giữ một lần nhãn minh hoạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Mức 1: tệ; mức 2: được; mức 3: rất tốt",
+      "loai": "quiz",
+      "vi_sao": "Phương án 38 ký tự đứng cạnh các phương án 70–75 ký tự; ngoài dải ±20% (luật 6), và cùng với \"tuỳ cảm nhận\" là nhiễu loại được ngay.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thành một sai lầm thật có độ dài tương đương, ví dụ mức mô tả bằng tên công ty cũ hoặc bằng cấp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python: với mặc định slow=6, fast=3, setup=40 điểm hoà vốn ~13 hồ sơ; ở mọi biên slider biểu thức không chia, không NaN. Khi fast>slow (slider cho phép) bảng không bao giờ có lợi về thời gian - hợp lý."
+    },
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ kế toán viên xuyên suốt, aiLab cho thấy rõ yêu cầu có nguồn và mô tả mức quan sát được tạo ra bảng khác hẳn yêu cầu trống.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài chỉ một heading và nhiều câu lặp lại ẩn dụ cây thước, nghe như một bản tóm tắt hơn là một lập luận."
+}

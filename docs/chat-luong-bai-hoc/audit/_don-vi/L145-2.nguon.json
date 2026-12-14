@@ -1,0 +1,49 @@
+{
+  "unit": "L145-2",
+  "claims": [
+    {
+      "slug": "ai-viet-cong-thuc-dai-doc-tung-manh-truoc-khi-tin",
+      "where": "quiz[1].explanation (cùng ý ở sections[7].parts[2].options[1].feedback)",
+      "quote": "Nó không chạy thử công thức trên bảng của bạn.",
+      "claim": "Trợ lý AI không đọc và tính trên dữ liệu bảng thật của người học.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.microsoft.com/en-us/office/get-started-with-copilot-in-excel-d7110502-0334-4b4f-a175-a73abdfc118a", "trich": "can analyze your workbook data and provide insights"},
+        {"url": "https://support.google.com/docs/answer/14218565", "trich": "use Gemini to answer questions about the data in your sheet"},
+        {"url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt", "trich": "ChatGPT writes and runs Python code in a stateful Jupyter notebook"}
+      ],
+      "de_xuat": "Giới hạn phạm vi: 'Khi bạn chỉ dán công thức vào khung chat, AI không chạy nó trên bảng của bạn.' Thêm một câu: kể cả trợ lý gắn trong Excel/Sheets có đọc dữ liệu, câu 'đúng' của nó vẫn không thay cho phép tự đoán một dòng rồi so.",
+      "ghi_chu": "Đúng trong bối cảnh bài (dán công thức vào chat), nhưng câu viết tuyệt đối. Copilot in Excel, Gemini in Sheets và ChatGPT (với tệp tải lên) đều đọc/tính trên dữ liệu thật ở 2026. Bài học cốt lõi (tự kiểm chứng độc lập) vẫn đúng. Hạn mức WebSearch của lượt đã hết; các nguồn trên lấy bằng WebFetch mở trực tiếp trang chính thức."
+    },
+    {
+      "slug": "ai-viet-cong-thuc-dai-doc-tung-manh-truoc-khi-tin",
+      "where": "sections[6].items[3] (cùng ý ở explanation và quiz[1].options[0])",
+      "quote": "Không hỏi: công thức đúng chứ? - AI gần như luôn đáp đúng.",
+      "claim": "Khi được hỏi lại 'công thức đúng chứ?', mô hình AI gần như luôn xác nhận là đúng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models", "trich": "when a response matches a user's views, it is more likely to be preferred"},
+        {"url": "https://openai.com/index/sycophancy-in-gpt-4o/", "trich": "rolled back a GPT-4o update that had become overly agreeable"}
+      ],
+      "de_xuat": "Làm mềm định lượng: 'AI hay đáp là đúng, nên câu đáp đó không phải kiểm chứng.' Giữ nguyên lời khuyên không dùng câu hỏi này làm phép thử.",
+      "ghi_chu": "Thiên hướng chiều theo người dùng (sycophancy) được ghi nhận chính thức, nên hướng của khẳng định có cơ sở. Nhưng không tìm được nguồn đo cho mức 'gần như luôn' với mô hình hiện hành khi được hỏi lại về công thức; mô hình mới đôi khi có chỉ ra lỗi. Không hạ thành sai."
+    },
+    {
+      "slug": "thu-cong-thuc-ai-tren-5-dong-ban-biet-dap-an",
+      "where": "sections[6].parts[1].options[1].feedback (aiLab 'Nhờ AI gợi ý dòng thử')",
+      "quote": "AI không chạy công thức trên tệp của bạn. Nó sẽ trả lời nghe như đã thử, đó là một lời bịa.",
+      "claim": "AI không thể chạy thử công thức trên tệp của người học; mọi câu 'đã thử' đều là bịa.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt", "trich": "writes and runs Python code in a stateful Jupyter notebook environment"},
+        {"url": "https://support.microsoft.com/en-us/office/get-started-with-copilot-in-excel-d7110502-0334-4b4f-a175-a73abdfc118a", "trich": "apply formulas across multiple sheets"},
+        {"url": "https://support.google.com/docs/answer/14218565", "trich": "use Gemini to generate formulas in Sheets"}
+      ],
+      "de_xuat": "Sửa feedback theo bối cảnh: 'AI trong khung chat không có tệp của bạn nên không chạy được công thức; nếu nó nói đã thử thì đó là câu bịa. Kể cả công cụ có chạy được trên tệp, bạn vẫn cần đáp án kỳ vọng của riêng mình để biết kết quả đúng hay sai.'",
+      "ghi_chu": "Prompt trong bài không tải tệp lên nên trong đúng tình huống đó feedback đúng. Nhưng câu 'không chạy công thức trên tệp của bạn' là tuyệt đối và đã lỗi thời: ChatGPT chạy Python trên tệp tải lên, Copilot in Excel và Gemini in Sheets thao tác trên dữ liệu bảng. Học viên dùng các công cụ này sẽ thấy bài nói sai. Lý do sư phạm (người tự giữ đáp án kỳ vọng) vẫn đứng vững."
+    }
+  ]
+}

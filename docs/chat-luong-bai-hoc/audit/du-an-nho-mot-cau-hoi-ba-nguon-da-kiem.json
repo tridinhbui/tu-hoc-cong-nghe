@@ -1,0 +1,131 @@
+{
+  "slug": "du-an-nho-mot-cau-hoi-ba-nguon-da-kiem",
+  "id": 2304,
+  "unit": "L112-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[5].options[1]",
+      "quote": "Câu hỏi, nguồn đã mở, ý nào khớp hay lệch và mất bao lâu",
+      "loai": "quiz",
+      "vi_sao": "Việc ghi lại để dùng cho lần sau (và ghi thời gian đã mất) không được dạy ở đâu trong thân bài; flow chỉ nói ghi khớp/lệch cho bản kết luận hiện tại. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài (ví dụ vào detail bước 4 của flow) về sổ ghi dùng lại, hoặc đổi câu hỏi sang nội dung bài đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "hai nguồn độc lập là cao, một nguồn là vừa, không có nguồn là chưa kiểm được",
+      "loai": "ky-thuat",
+      "vi_sao": "Mức chắc chắn được chấm thuần theo số nguồn, bỏ qua chất lượng nguồn: một văn bản gốc của cơ quan ban hành có thể đủ 'cao', hai blog thì không. Bài 14 của chặng (ban-do-nguon-ai-chinh-thuc-bao-chi-blog) xếp nguồn theo độ gần gốc để biết 'chắc tới mức nào'. Đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đây là quy tắc khởi đầu; nguồn gốc chính thức có thể nâng mức, nguồn chép lại thì hạ mức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "bài gốc vẫn có thật nên không cần bỏ dòng đó",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi chỉ nói bạn mở ba bản chép, chưa mở bài gốc; theo chính quy tắc của bài (mức 'vừa' cần một nguồn đã mở và khớp) thì bài gốc chưa được kiểm. Đáp án không yêu cầu mở bài gốc, trong khi bài 6 (nguon-goc-hay-nguon-tong-hop-phan-biet) dạy bước đầu tiên là mở thẳng nguồn gốc.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án thành 'Một nguồn độc lập; mở bài gốc rồi ghi mức vừa và nêu ba trang cùng gốc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Nguồn cùng gốc chỉ tính một.",
+      "loai": "su-pham",
+      "vi_sao": "Quiz[2] và scenario dựa vào khái niệm 'cùng gốc/nguồn độc lập', nhưng cách nhận ra bản chép chỉ được dạy ở bài sau (bài 6); ở đây chỉ có một câu nêu quy tắc. Tiền đề xuất hiện trước khi được dạy đủ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cách nhận bản chép (dòng 'theo...', cùng câu văn) hoặc trỏ rõ về bài 2 nơi ý này được nhắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Chọn một câu hỏi thật có người chờ đáp án.",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn bước xuất hiện ở diagram, paragraph sections[3], flow sections[4] và list sections[9] gần như cùng câu chữ; keyTakeaways[0] lặp thêm lần nữa.",
+      "nguon": null,
+      "de_xuat": "Bỏ list cuối hoặc thay bằng một mẫu ba dòng kết luận đã điền sẵn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[1].text",
+      "quote": "Nguồn B xác nhận có kèm cặp nhưng không nêu thời gian. Mức chắc chắn: vừa.",
+      "loai": "quiz",
+      "vi_sao": "Ghi chú chỉ nói 'nguồn B không nhắc thời gian', không nói B xác nhận có kèm cặp; người học cẩn thận có thể đánh dấu câu này là AI tự thêm và bị chấm sai. Nếu A và B cùng xác nhận việc kèm cặp thì theo quy tắc của bài phải là hai nguồn, 'vừa' không khớp.",
+      "nguon": null,
+      "de_xuat": "Sửa ghi chú trong task thành 'nguồn B nói có kèm cặp nhưng không nhắc thời gian'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Một câu hỏi về luật thuế vì AI luôn trả lời chính xác điểm này cho bạn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu chứa 'luôn trả lời chính xác' nên bị loại ngay, không phải sai lầm thật; quiz[0].options[3] 'Để chứng minh rằng AI đã tự động kiểm tra giúp bạn' cũng yếu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Một câu hỏi mình tò mò nhưng không ai cần kết quả'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn bước của dự án",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading dạng nhãn; lý do vì sao mức chắc chắn phải đi theo số nguồn độc lập chỉ được nêu, không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề như 'Mức chắc chắn đi theo bằng chứng, không theo độ trôi chảy' cùng một đoạn giải thích.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Rất cao, vì bạn đã tự tay mở và thấy nguồn đó khớp hẳn",
+      "loai": "bien-tap",
+      "vi_sao": "Quiz dùng thang 'Rất cao/Vừa/Thấp' trong khi thân bài dạy thang 'cao, vừa, chưa kiểm được'.",
+      "nguon": null,
+      "de_xuat": "Dùng đúng thang của bài trong các phương án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nguon-goc-hay-nguon-tong-hop-phan-biet",
+      "noi_dung": "Bài 6 dạy mở thẳng nguồn gốc trước khi dùng; quiz[2] bài này chấm đúng mức 'vừa' khi chỉ mới mở ba bản chép."
+    },
+    {
+      "slug": "ban-do-nguon-ai-chinh-thuc-bao-chi-blog",
+      "noi_dung": "Bài 14 xếp nguồn theo độ gần gốc để biết chắc tới mức nào; bài này chấm mức chắc chắn chỉ theo số nguồn."
+    }
+  ],
+  "diem_manh": "Dự án nhỏ làm được trong một buổi, với đầu ra cụ thể (ba dòng có nguồn và mức chắc chắn), và bài spotError bắt đúng lỗi AI tự thêm con số và uy tín nguồn.",
+  "giong_van": "Giọng gần gũi, câu ngắn rõ; nhưng cùng bốn bước được nói lại bốn lần và thân bài gần như không có lập luận."
+}

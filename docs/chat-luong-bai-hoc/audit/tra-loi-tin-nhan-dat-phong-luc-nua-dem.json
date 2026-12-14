@@ -1,0 +1,111 @@
+{
+  "slug": "tra-loi-tin-nhan-dat-phong-luc-nua-dem",
+  "id": 2100,
+  "unit": "L092-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].intro",
+      "quote": "Tờ giấy tốt chia hai cột: việc đã chắc chắn, và việc cần xác nhận.",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính của bài (tờ giấy nhắn hai cột, cũng là subtitle) chỉ nằm trong khối feynman, vốn hiển thị trong mục gập \"Học sâu hơn\"; thân bài hiển thị (lead, paragraph) không nói tới hai cột.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối comparison hoặc mở rộng sections[3] để nêu hình ảnh hai cột ngay trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Khi thiếu dữ kiện, AI thường không từ chối mà lấp chỗ trống bằng chi tiết nghe hợp lý",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao AI bịa giá/giờ khi thiếu dữ kiện chỉ được giải thích trong lời giải quiz; thân bài chỉ nêu kết quả (\"nó sẽ tự bịa giờ nhận phòng và giá\" ở phản hồi aiLab), không giải thích vì sao.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[3] hoặc callout sections[7] một câu cơ chế: AI viết tiếp chữ nghe hợp lý, không tra được dữ liệu của cơ sở.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khoảnh khắc: tin nhắn tới khi quầy đã đóng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, dạng nhãn; chuỗi flow → comparison → aiLab → callout → scenario không có heading hay đoạn nối nào, nên đọc heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và làm giàu paragraph sections[3] để nối flow với comparison (vì sao bản vội nguy hiểm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Tin nhắn nửa đêm cần nhận tin và hẹn giờ trả lời thật, không cần chốt mọi thứ ngay.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"nhận tin + hẹn giờ, chưa cần chốt\" lặp gần nguyên văn ở summary.keyIdea, explanation, sections[9].lines[0] và keyTakeaways[0]; các trường sau không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing hoặc keyTakeaways[0] thành một góc mới, ví dụ giờ hẹn cũng là một lời hứa phải giữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Để khách phải hỏi lại nhiều lần và bạn có thêm thời gian kiểm tra",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm thật mà người học mắc (không ai cố ý làm khách hỏi lại); tương tự quiz[4].options[3] \"Gửi luôn vì AI viết trôi chảy thì thường cũng đúng thôi\" và quiz[4].options[1]. Câu hỏi bị loại trừ dễ, quiz thiên về nhận diện.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Để gộp mọi thông tin vào một câu cho gọn\" hoặc \"Chỉ cần nêu điều chắc chắn, bỏ phần chưa biết\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "AI từ chối trả lời vì thiếu thông tin về khách sạn của bạn trong đoạn chat",
+      "loai": "ky-thuat",
+      "vi_sao": "Lời giải khẳng định AI \"thường không từ chối\"; nhiều trợ lý hiện nay có thể hỏi lại khi thiếu dữ kiện. Không làm sai đáp án (bịa vẫn là rủi ro lớn nhất) nhưng nên nói đây là xu hướng chứ không phải quy luật.",
+      "nguon": null,
+      "de_xuat": "Thêm vào lời giải: có công cụ sẽ hỏi lại, nhưng không thể trông vào việc đó.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Cảm ơn quý khách, chúng tôi sẽ kiểm tra phòng và báo lại trước 9 giờ sáng",
+      "loai": "quiz",
+      "vi_sao": "Đáp án câu mở đầu vừa ở vị trí 0 vừa là phương án dài nhất (73 ký tự so với 56–60); practicePrompt cũng vậy (69 so với 58–76 nhưng ở vị trí 0). Mẹo vị trí/độ dài.",
+      "nguon": null,
+      "de_xuat": "Rút ngắn câu nhiễu dài hơn hoặc kéo dài một nhiễu bằng chính sai lầm của nó; cân nhắc đảo vị trí.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Khách nhắn tiếng Việt, AI viết mẫu trả lời.",
+      "loai": "bien-tap",
+      "vi_sao": "Chi tiết \"Khách nhắn tiếng Việt\" không liên quan tới câu hỏi, gây nhiễu đọc.",
+      "nguon": null,
+      "de_xuat": "Bỏ cụm này.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống cụ thể, nhất quán (14 giờ, ngày 20, 9 giờ sáng) xuyên suốt aiLab, comparison, scenario; aiLab cho thấy rõ hậu quả của prompt thiếu dữ kiện.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng ý chính lặp ở nhiều trường và thân bài thiếu heading mệnh đề."
+}

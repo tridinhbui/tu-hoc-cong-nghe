@@ -1,0 +1,122 @@
+{
+  "slug": "du-an-nho-so-sanh-hai-nha-cung-cap-co-nguon",
+  "id": 2309,
+  "unit": "L112-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections",
+      "quote": "Ba việc của bạn, một việc của AI",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài chỉ có một heading và không có paragraph nào: phần dạy là một list bốn bước, rồi aiLab, callout, scenario, flow. Bài không giải thích vì sao AI điền ô và dẫn liên kết nghe thật mà sai, nguồn thế nào thì tính là 'mở được', hay vì sao 'có nguồn' chưa phải 'đã kiểm' - cơ chế chỉ được nêu thành quy tắc.",
+      "nguon": null,
+      "de_xuat": "Thêm hai ba heading dạng mệnh đề, mỗi heading có paragraph: vì sao bảng AI trông đầy đủ mà không đáng tin; một ô có nguồn và một ô đã kiểm khác nhau thế nào; khi hai nguồn lệch thì đọc gì trước. Đặt sau aiLab hoặc sau callout để không đổi số khối trước khối thực hành đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Trong một bảng 10 dòng, bạn kiểm được 7 ô có nguồn và 3 ô không tìm thấy nguồn. Tỷ lệ ô đã kiểm là bao nhiêu",
+      "loai": "quiz",
+      "vi_sao": "Bảng so sánh hai nhà cung cấp có 10 dòng thì có 20 ô dữ liệu, không phải 10; câu hỏi trộn 'dòng' và 'ô' rồi tính 7/10. Ngoài ra câu coi '7 ô có nguồn' là '7 ô đã kiểm', trong khi chính bài (summary.action, scenario s2) dạy rằng có nguồn chưa phải đã kiểm. Phép tính 70% chỉ đúng với một cách đọc.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bảng có 10 ô dữ liệu' hoặc '10 dòng, mỗi dòng một ô cần kiểm', và viết 'mở nguồn kiểm được 7 ô' thay vì '7 ô có nguồn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Nói rõ điểm đó dựa trên các ô đã kiểm nguồn, và chỉ ra ô nào còn chưa kiểm",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng bảo vệ 'điểm' mà AI chấm bằng cách nói nó dựa trên các ô đã kiểm, trong khi sections[5] dặn 'Đừng để AI chấm điểm hay chọn nhà cung cấp thay bạn' và explanation viết 'Điểm do AI chấm không phải bằng chứng'. Đọc theo nghĩa đen, đáp án khẳng định điều bài vừa cấm; người hiểu bài có thể do dự.",
+      "nguon": null,
+      "de_xuat": "Viết lại đáp án: 'Nói điểm AI chấm không phải bằng chứng, rồi đưa sếp các ô đã kiểm và các ô còn chưa kiểm'; giữ độ dài trong dải ±20%.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[3].detail",
+      "quote": "Nếu hai nguồn khác nhau, ưu tiên trang chính thức của nhà cung cấp và chú thích điểm khác.",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc được nêu không điều kiện. Nó đúng cho điều khoản và giá do chính nhà cung cấp công bố, nhưng với các ô như chất lượng hỗ trợ hay độ ổn định thì trang chính thức là lời tự quảng cáo - quiz[0] của chính bài nói trang quảng cáo 'thiên về điều người viết muốn khoe'. Bài khi-cac-nguon-noi-nguoc-nhau sau đó dạy trước hết hỏi định nghĩa, thời điểm, đối tượng.",
+      "nguon": null,
+      "de_xuat": "Giới hạn quy tắc: 'Với giá và điều khoản, ưu tiên trang chính thức; với nhận xét về chất lượng, ghi cả hai và nói rõ nguồn nào là của nhà cung cấp.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].responses[0].text",
+      "quote": "Theo trang hướng dẫn của A",
+      "loai": "su-pham",
+      "vi_sao": "Câu trả lời mẫu cho prompt 'tốt' không có giá trị nào trong ô (chỉ có tên nguồn như 'Theo trang hướng dẫn của A', 'Có bảng giá theo gói') và không có liên kết, dù prompt và cả bài đòi 'liên kết trang chính thức' và 'nguồn mở được'. Ví dụ mẫu không cho thấy hình dạng một ô đạt chuẩn.",
+      "nguon": null,
+      "de_xuat": "Cho mỗi ô 'tốt' một giá trị kèm nguồn, ví dụ '14 ngày (trang hướng dẫn triển khai của A, liên kết)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Mở trang chính thức của từng nhà cung cấp, điền nguồn cho từng dòng và ghi 'chưa kiểm' chỗ nào không thấy",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 105 ký tự, ba nhiễu 61-67 ký tự: phương án dài nhất rõ rệt, vượt dải ±20% (AGENTS.md luật 6); hai nhiễu 'Xoá cột nguồn cho bảng gọn hơn' và 'Điền tên của hai nhà cung cấp vào cột nguồn để trông có nguồn' là cố ý gian lận, ít người học thật mắc.",
+      "nguon": null,
+      "de_xuat": "Rút gọn đáp án về phát biểu ('Mở trang chính thức, điền nguồn từng dòng, ô không thấy ghi chưa kiểm') và viết nhiễu là sai lầm thật, như 'Điền nguồn bằng kết quả tìm kiếm đầu tiên cho từng dòng mà không mở trang'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Bảng so sánh có giá trị khi mỗi dòng mở được nguồn, và chỗ chưa kiểm được nói thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên câu với closing[0] 'Bảng có nguồn cho từng dòng, và chỗ chưa kiểm được nói thật.' và với lead ('chỗ nào chưa kiểm thì nói thật'); bốn bước cũng lặp ba lần ở diagram, sections[3] và sections[7].",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm một góc nhìn (vd. bảng có ô 'chưa kiểm' là bảng trung thực hơn bảng đầy đủ), và để list sections[3] nói vai trò còn flow nói thao tác, không chép nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.bad1.text",
+      "quote": "Sếp bấm thử một liên kết và thấy trang không tồn tại. Hai ô khác ghi sai so với trang thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một bảng 8 dòng ở s1, nhánh bad1 có 3 ô hỏng (1 liên kết chết + 2 ô sai) còn nhánh s2 chỉ có 2 (1 liên kết hỏng + 1 trang thiếu thông tin); nút good lại nói 'danh sách ba câu cần hỏi' sau khi chỉ sửa hai ô.",
+      "nguon": null,
+      "de_xuat": "Thống nhất số ô có vấn đề giữa các nhánh, và cho số câu cần hỏi khớp số ô chưa kiểm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Phần sau của chặng: kiểm nguồn sâu hơn và bắt lỗi bịa.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu nối dạng 'bài sau nói về'; 'bắt lỗi bịa' (nguồn dẫn không tồn tại) đã là Bài 4 của chặng, trước bài này, nên câu nối không đúng thứ tự.",
+      "nguon": null,
+      "de_xuat": "Nối bằng nội dung: nêu câu hỏi bài này để mở (vd. khi hai nguồn lệch vì đo khác nhau) mà phần sau trả lời.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình bốn bước gắn chặt với việc thật của người đi làm, aiLab cho thấy rõ hệ quả của từng mảnh prompt, và application là một việc làm được ngay trong 20 phút.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, không dịch máy; nhưng bài gần như không có đoạn văn giải thích nên đọc như bản quy tắc hơn là một người giải thích cho đồng nghiệp, và nhãn dao động giữa 'chưa kiểm', 'chưa tìm thấy', 'chưa tìm thấy nguồn'."
+}

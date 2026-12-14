@@ -1,0 +1,128 @@
+{
+  "slug": "du-an-nho-mot-buoi-hop-tu-chuan-bi-den-bien-ban",
+  "id": 2274,
+  "unit": "L109-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Không có quy tắc chung rằng biên bản phải viết tay hay cần hai người ký",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bác bỏ phương án \"cần hai người ký\" không có trong câu hỏi, và không nói gì về phương án nhiễu \"Vì trợ lý luôn viết dài hơn ghi chú và làm loãng hết nội dung chính\" - dấu vết của lần viết lại phương án mà không viết lại lời giải.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế \"hay cần hai người ký\"; thêm một câu vì sao \"luôn viết dài hơn\" sai (độ dài không phải rủi ro, sai chi tiết mới là rủi ro).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].parts[1].options[0].text",
+      "quote": "30 phút, 4 người, chia thời gian cho 3 mục.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phương án \"good\" yêu cầu 3 mục (quiz[0] cũng ghi \"cần 3 mục có thời gian\"), nhưng phản hồi đầy đủ của aiLab trả về chương trình 4 mục, và realWorldExample nói \"chương trình 30 phút gồm bốn mục\". Người học thấy trợ lý không làm đúng yêu cầu mà bài lại khen là tốt - ngược với chính điều bài dạy (đối chiếu kết quả với yêu cầu).",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số: yêu cầu \"3 mục thảo luận + 5 phút chốt việc\" hoặc đổi thành 4 mục ở mọi chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài cuối này ghép mọi thứ của chặng",
+      "loai": "ky-thuat",
+      "vi_sao": "Đây là Bài 15 của Chặng 43, sau nó còn Bài 16–20 (lịch hẹn, biểu mẫu, tổng kết); bài cũng chỉ ghép kỹ năng họp của Bài 14 chứ không phải \"mọi thứ của chặng\" (bảng tính, trình bày...). whyItMatters lặp lại \"ghép các kỹ năng của chặng\".",
+      "nguon": null,
+      "de_xuat": "Viết \"Bài dự án này ghép các bước họp của mấy bài vừa qua: ...\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Ba giai đoạn của một buổi họp",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading nhãn, một list ba ý và một đoạn hai câu; phần \"vì sao\" (vì sao họp lan man, vì sao trợ lý chỉ đoán được khi thiếu ghi chú) chỉ được nêu. Phần còn lại là flow, comparison, aiLab, scenario lặp lại cùng năm bước.",
+      "nguon": null,
+      "de_xuat": "Thêm 1–2 đoạn giải thích cơ chế: mục tiêu một câu quyết định chương trình; trợ lý soạn từ đầu vào nên thiếu ghi chú thì nó điền chỗ trống bằng nội dung nghe hợp lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một buổi họp tốt gồm ba giai đoạn: trước họp (chương trình rõ), trong họp (ghi việc và người), sau họp (biên bản có hạn).",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng dàn ba giai đoạn lặp ở whyItMatters, list sections[4], diagram, flow, feynman.oneLiner, keyTakeaways[0–3], summary.formula và closing.lines[0] - sáu trường gần như cùng câu.",
+      "nguon": null,
+      "de_xuat": "Giữ dàn ở một chỗ (flow); viết lại closing và summary để thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Chỉ các câu đùa và lời chào đầu buổi để giữ không khí",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, không ai mắc; tương tự quiz[0] \"Soạn chương trình giống hệt buổi họp tuần trước của nhóm khác\" và quiz[4] \"Khi biên bản được gửi đi, dù chưa ai đọc lại nội dung\". Ở quiz[1] đáp án đúng còn là phương án ngắn nhất duy nhất.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: chỉ ghi quyết định mà không ghi người; ghi người mà không ghi hạn; để công cụ ghi và không tự ghi gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].responses[1].requires",
+      "quote": "\"goal\"",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi requires đạt; người học chọn đúng mục tiêu và khung họp nhưng sai kết quả mong muốn sẽ nhận phản hồi \"thiếu thời gian và người phụ trách nên dễ vượt giờ\" dù đã cho khung 30 phút.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi cho tổ hợp goal+frame hoặc viết lại phản hồi này cho khớp mọi tổ hợp rơi vào nó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu đầu giới hạn trợ lý vào ghi chú và giữ chủ việc, hạn. Câu hai cho phép nó thêm việc",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn khớp.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung phương án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[1]",
+      "quote": "Bài sau chặng này: lịch hẹn, biểu mẫu và quy trình cả tuần.",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm \"Bài sau chặng này\" không tự nhiên và nối bài sau chỉ bằng câu báo trước.",
+      "nguon": null,
+      "de_xuat": "\"Các bài còn lại của chặng: ...\" kèm một câu nối nội dung (lời mời họp cũng cần đối chiếu như biên bản).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] aiLab.responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Cộng thời lượng chương trình 5+10+10+5 = 30 phút, khớp khung 30 phút; nhưng có 4 mục trong khi yêu cầu nói 3."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Feynman so sánh với chuyến đi chơi nhóm rất gần gũi, và scenario dẫn đúng ba điểm hỏng (không chuẩn bị, không ghi, giữ việc trợ lý tự thêm).",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng cùng một dàn ba giai đoạn được nói lại ở gần như mọi trường nên bài đọc như lặp."
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "xoa-that-su-ban-sao-trong-thu-muc-email-va-thung-rac",
+  "id": 2715,
+  "unit": "L153-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Xoá ở thư mục chung, Tải về, email đã gửi, ổ cá nhân. Sau đó dọn thùng rác của máy mình.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài có tên 'thư mục, email và thùng rác' nhưng không nói email bị xoá đi vào thùng rác của chính hộp thư (Gmail giữ trong Thùng rác 30 ngày; Outlook chuyển vào Deleted Items rồi Recoverable Items), và tệp xoá khỏi ổ chung/ổ đám mây đi vào thùng rác của ổ đó, không phải thùng rác của máy. Người học làm đúng flow này (xoá ở Đã gửi, dọn thùng rác máy) vẫn để nguyên bản đính kèm trong thùng rác hộp thư và tin là đã xoá — đúng lỗi bài muốn chữa.",
+      "nguon": null,
+      "de_xuat": "Sửa detail: 'Xoá email ở Đã gửi rồi xoá tiếp trong Thùng rác của hộp thư; tệp xoá khỏi ổ chung/đám mây nằm ở thùng rác của ổ đó; cuối cùng dọn thùng rác máy.' Thêm một dòng tương ứng vào list ở sections[4].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Nơi chỉ IT xử lý: thùng rác chung của hệ thống, bản sao lưu, điện thoại công ty.",
+      "loai": "ky-thuat",
+      "vi_sao": "Không nói tới lịch sử phiên bản: bài (realWorldExample, scenario) cho người học xoá một dòng khỏi bảng chung, nhưng Google Sheets/Excel trên OneDrive vẫn giữ dòng đó trong lịch sử phiên bản mà mọi người có quyền sửa đều mở lại được. Bài cũng không nói dọn thùng rác chưa phải xoá ở mức đĩa (ổ cứng/USB còn khôi phục được bằng công cụ) dù tên bài là 'Xoá thật sự'.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout 'Bẫy': xoá dòng trong bảng chung vẫn còn trong lịch sử phiên bản; hỏi IT hoặc tạo bản mới sạch thay vì chỉ xoá dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vẫn còn trong thùng rác cho tới khi bạn dọn thùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án khẳng định tệp chỉ mất khi bạn dọn, nhưng thùng rác có thể tự dọn theo cài đặt (macOS 'xoá sau 30 ngày', Windows Storage Sense, thùng rác ổ đám mây 30 ngày); chính explanation thừa nhận 'cách hoạt động do hệ thống và cài đặt của công ty quyết định'. Đáp án và lời giải lệch nhau nhẹ.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Vẫn còn trong thùng rác và khôi phục được, cho tới khi thùng được dọn' và giữ lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Thư mục chung, thùng rác và bản gốc thì bạn thấy ngay trước mặt nên ít khi quên.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nói thùng rác 'ít khi quên', trái với chính subtitle của bài ('Kéo tệp vào thùng rác… nó vẫn ở trong nhà bạn'), whyItMatters và câu mở đầu vốn dựng trên việc người ta quên thùng rác. Đáp án email vẫn bảo vệ được nhờ 'nhất', nhưng lời giải dạy ngược mạch bài.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: thùng rác hay bị quên nhưng vẫn nằm trong tầm tay bạn; email đồng nghiệp nhận thì không, nên dễ sót nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "3 bản (= 4 − 1, chỉ tính bản bạn đã xoá hẳn khỏi thùng rác)",
+      "loai": "quiz",
+      "vi_sao": "Câu đếm là phép trừ 4 − 2 hiển nhiên, và chú thích của nhiễu 3 không mô tả một sai lầm có thật; lời giải chỉ nói '3 trừ thiếu một bản do nhầm cách đếm'. Câu cũng bỏ qua chính cơ chế bài dạy: xoá bản trên máy thì nó đi vào thùng rác — một trong bốn bản đã đếm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu chẩn đoán: bạn xoá bản ở máy và bản ở thư mục chung, hỏi bản nào vẫn còn (thùng rác máy, thùng rác ổ chung, email), nhiễu là các cách đếm sai có thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một tệp thường nằm ở nhiều chỗ hơn bạn tưởng",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; sau nó là paragraph → list → flow → callout → aiLab → scenario không có heading nào dẫn mạch, và list sections[4] lặp lại nội dung flow sections[5].",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (vd. 'Xoá là một danh sách việc, chia theo ai có quyền') và gộp list vào flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Nói 'xoá hết rồi' khi bạn chưa đi qua danh sách là lời hứa bạn không kiểm chứng được.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'đừng nói đã xoá hết' xuất hiện ở whyItMatters, explanation câu mở đầu, callout, practicePrompt, aiLab, scenario và summary; lặp nhiều lần mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ở callout và scenario; các trường khác thay bằng ý mới (vd. cách ghi nhật ký xoá).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Thùng rác nằm ngay góc trên màn hình máy bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Chỉ đúng với biểu tượng Recycle Bin mặc định trên màn hình nền Windows; trên macOS thùng rác nằm ở Dock.",
+      "nguon": null,
+      "de_xuat": "Bỏ vị trí: 'Thùng rác trên máy bạn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; đã kiểm phép tính trong quiz[2] (4 − 4 = 0, 4 − 2 = 2, 4 − 0 = 4, 4 − 1 = 3: các chú thích số đều đúng), scenario không có ngõ cụt, aiLab spotError có ba câu lỗi đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Vẫn còn trong thùng rác cho tới khi bạn dọn thùng — cần tra hành vi tự dọn thùng rác mặc định hiện nay của Windows (Storage Sense), macOS và thùng rác Google Drive/OneDrive/SharePoint ở 2026-11.",
+    "Nơi chỉ IT xử lý: thùng rác chung của hệ thống — cần tra người dùng thường có tự xoá vĩnh viễn được khỏi thùng rác ổ chung (Google Drive bộ nhớ dùng chung, SharePoint recycle bin) hay không."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý 'xoá là một danh sách việc, chia theo ai có quyền' được dựng rõ, aiLab soát báo cáo 'đã xoá' và scenario chị Mai là bài tập áp dụng tốt.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp tự nhiên, ẩn dụ tờ giấy và sọt rác dễ nhớ, nhưng ý 'đừng hứa xoá hết' lặp ở quá nhiều trường."
+}

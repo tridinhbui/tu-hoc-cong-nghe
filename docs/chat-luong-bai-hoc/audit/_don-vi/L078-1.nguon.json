@@ -1,0 +1,75 @@
+{
+  "unit": "L078-1",
+  "claims": [
+    {
+      "slug": "giai-phau-mot-workflow-tu-dong",
+      "where": "practicePrompt.explanation",
+      "quote": "trong khi không có sự kiện nào báo \"hoá đơn vừa quá hạn\" - phải có ai đó đi kiểm tra theo giờ.",
+      "claim": "Không hệ thống nào phát sự kiện báo hoá đơn vừa quá hạn",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://docs.stripe.com/api/events/types", "trich": "invoice.overdue - Occurs X number of days after an invoice becomes due"}
+      ],
+      "de_xuat": "Viết có điều kiện: 'Nếu danh sách hoá đơn chỉ nằm trong bảng tính hay phần mềm không phát sự kiện quá hạn thì không có gì báo \"hoá đơn vừa quá hạn\" - phải có ai đó đi kiểm tra theo giờ. (Một số hệ thống như Stripe có phát sự kiện này; khi đó nó mới là trình kích hoạt.)' Đáp án đúng của câu không đổi.",
+      "ghi_chu": "Stripe có invoice.overdue (và invoice.will_be_due), số ngày X do Automations cấu hình. Không tra được phần mềm kế toán khác vì hết lượt tìm kiếm; khẳng định tuyệt đối 'không có sự kiện nào' đã sai với ít nhất một hệ thống phổ biến."
+    },
+    {
+      "slug": "giai-phau-mot-workflow-tu-dong",
+      "where": "sections[7].text",
+      "quote": "Chặng này dùng n8n: có bản cloud lẫn bản tự cài trên máy chủ riêng",
+      "claim": "n8n có bản cloud và bản tự cài (self-hosted)",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.n8n.io/choose-how-to-use-n8n/", "trich": "n8n Cloud (fully-managed) và Self-hosted: deploy on your own infrastructure"},
+        {"url": "https://n8n.io/pricing/", "trich": "A standard, self-hosted version of n8n is available on GitHub."},
+        {"url": "https://raw.githubusercontent.com/n8n-io/n8n/master/LICENSE.md", "trich": "Sustainable Use License ... internal business purposes ... non-commercial or personal use"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm một vế: bản tự cài Community miễn phí nhưng theo Sustainable Use License (dùng nội bộ, không phải mã nguồn mở theo nghĩa OSI).",
+      "ghi_chu": "Cloud: Starter/Pro/Enterprise; tự cài: Community (miễn phí), Business, Enterprise. Giấy phép Sustainable Use License 1.0 giới hạn dùng cho mục đích kinh doanh nội bộ hoặc cá nhân."
+    },
+    {
+      "slug": "workflow-dau-tien-bieu-mau-bang-tinh-email",
+      "where": "sections[11].steps[2].detail",
+      "quote": "n8n (loại 'có dòng mới') hoặc trình kích hoạt 'khi gửi biểu mẫu' của Apps Script chạy ngay sau vài giây, không chờ ai.",
+      "claim": "Google Sheets Trigger của n8n (Row Added) chạy ngay sau vài giây",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://raw.githubusercontent.com/n8n-io/n8n/master/packages/nodes-base/nodes/Google/Sheet/GoogleSheetsTrigger.node.ts", "trich": "polling: true"},
+        {"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.googlesheetstrigger/", "trich": "Row added; Row updated; Row added or updated"}
+      ],
+      "de_xuat": "Tách hai vế: 'Trình kích hoạt \"khi gửi biểu mẫu\" của Apps Script chạy gần như ngay lập tức. Trình kích hoạt \"có dòng mới\" của n8n thì đi kiểm tra bảng tính theo chu kỳ đặt ở Poll Times (ví dụ mỗi phút), nên có thể trễ tới một chu kỳ - vẫn không cần ai chờ.' Nếu muốn n8n chạy tức thì, dùng biểu mẫu có sẵn của n8n (n8n Form Trigger).",
+      "ghi_chu": "Node là polling node (có hàm poll), nên độ trễ phụ thuộc chu kỳ Poll Times chứ không phải 'vài giây'. Chưa xác minh được giá trị mặc định của Poll Times từ tài liệu (trang docs không ghi). Vế Apps Script onFormSubmit không bị bác."
+    },
+    {
+      "slug": "workflow-dau-tien-bieu-mau-bang-tinh-email",
+      "where": "sections[6].text",
+      "quote": "Apps Script có sẵn trong bảng tính (mục Tiện ích mở rộng)",
+      "claim": "Menu mở Apps Script trong Google Sheets bản tiếng Việt tên là 'Tiện ích mở rộng'",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.google.com/docs/answer/7665004?hl=vi", "trich": "\"Tiện ích\" → \"Macro\" → \"Ghi macro\""},
+        {"url": "https://support.google.com/docs/answer/2942256?hl=vi", "trich": "Tiện ích > Tiện ích bổ sung > Tải tiện ích bổ sung"},
+        {"url": "https://developers.google.com/apps-script/guides/sheets?hl=vi", "trich": "select Extensions > Apps Script from within Sheets"}
+      ],
+      "de_xuat": "Sửa thành '(menu Tiện ích > Apps Script)'.",
+      "ghi_chu": "Menu tiếng Anh là Extensions; hai trang trợ giúp tiếng Việt chính thức của Google đều gọi menu này là 'Tiện ích', không phải 'Tiện ích mở rộng'. Xác minh qua trang trợ giúp, không qua giao diện thật; người học vẫn có thể tìm ra nên không xếp Critical."
+    },
+    {
+      "slug": "workflow-dau-tien-bieu-mau-bang-tinh-email",
+      "where": "sections[8].right.text",
+      "quote": "Phải đọc được vài dòng mã, và có hạn mức gửi email mỗi ngày.",
+      "claim": "Apps Script (MailApp) có hạn mức gửi email mỗi ngày",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developers.google.com/apps-script/guides/services/quotas", "trich": "Email recipients per day: 100 (consumer) / 1,500 (Google Workspace)"}
+      ],
+      "de_xuat": "Có thể nêu con số: khoảng 100 người nhận/ngày với tài khoản Gmail thường, 1.500 với Google Workspace.",
+      "ghi_chu": "Hạn mức tính theo số người nhận, không phải số email."
+    }
+  ]
+}

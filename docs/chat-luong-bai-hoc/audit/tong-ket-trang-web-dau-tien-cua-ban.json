@@ -1,0 +1,104 @@
+{
+  "slug": "tong-ket-trang-web-dau-tien-cua-ban",
+  "id": 2539,
+  "unit": "L135-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "diagram[1].label",
+      "quote": "Trang được dựng thế nào từ bản phác",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy một khung bốn ý nhưng nêu nó bốn cách khác nhau: thân bài và keyTakeaways là phục vụ ai / đã sửa gì / kết quả thử / bước tiếp theo; diagram thay \"kết quả thử\" bằng \"dựng thế nào từ bản phác\" và gộp người thử vào vòng sửa; subtitle (\"phục vụ ai, đã sửa gì, và bước tiếp theo là gì\"), câu mở đầu và đáp án practicePrompt (\"Người xem là ai, đã sửa gì, bước tiếp theo\") chỉ có ba ý. Người học không biết khung thật là gì, trong khi quiz[2] dựa vào con số bốn phần.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một khung bốn ý ở mọi trường: sửa diagram[1] thành bước \"Kết quả thử với người xem thật\", thêm \"kết quả thử\" vào subtitle, openingOptions[0] và practicePrompt.options[0].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6]",
+      "quote": "Mở trình soạn thảo mô phỏng và hoàn thành nhiệm vụ trang giới thiệu, để thấy các phần của một trang ghép lại thế nào.",
+      "loai": "su-pham",
+      "vi_sao": "Khối thực hành đầu tiên (khối duy nhất người học thấy, các khối sau nằm trong mục gập) là dựng một trang giới thiệu trong editor mô phỏng - không luyện kỹ năng bài này dạy là kể lại trang trong hai phút. aiLab spotError và scenario, hai khối thực sự luyện việc soạn và trình bày bản tóm tắt, bị gập vào \"Học sâu hơn\".",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối sim này bằng một khối luyện đúng kỹ năng (ví dụ aiLab chọn từng ý của bản tóm tắt), hoặc nếu giữ sim thì viết lại task để nối nó với bản kể (dựng xong rồi viết bốn dòng tóm tắt cho chính trang đó).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn ý trong hai phút",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài nhìn thấy được chỉ có một heading dạng nhãn và hai đoạn ngắn liệt kê bốn ý; trực giác (so sánh căn bếp) nằm trong feynman bị gập. Bài không giải thích vì sao thứ tự là mục đích trước rồi bằng chứng, không có callout sai lầm thường gặp trong thân bài (chỉ summary.commonMistake một dòng), nên cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3]/sections[4]: một đoạn **in đậm luận điểm** giải thích vì sao người nghe cần mục đích trước (không có nó thì chi tiết sửa không có chỗ bám), một đoạn về sai lầm phổ biến (kể theo thứ tự thời gian, kể câu lệnh) và cách cắt khi quá giờ. Đổi heading thành mệnh đề, ví dụ \"Người nghe cần biết trang để làm gì trước khi nghe bạn sửa gì\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "60 giây (2 phút × 30, nhầm đơn vị)",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi chỉ kiểm phép chia 120 ÷ 4 với dữ kiện đã cho sẵn trong đề, không kiểm hiểu bài. Phương án nhiễu \"2 phút × 30\" không phải sai lầm người học thật sự mắc (AGENTS.md luật 3) - không ai nhân 2 với 30 khi hỏi chia hai phút làm bốn phần.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng: cho một bản kể mẫu dài 2 phút 40 giây với thời lượng từng ý, hỏi ý nào nên cắt/rút trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Chi tiết kỹ thuật và thứ tự câu lệnh bạn đã dùng",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu đều mở bằng \"Phần ...\" và đều là chính bốn ý bài dạy phải giữ; đáp án là phương án duy nhất nằm ngoài khung, nên loại được ngay bằng hình thức. Tương tự quiz[0] có nhiễu \"Số dòng chữ và số ảnh có trên trang\", \"Tên công cụ AI\" - cả năm câu chỉ hỏi nhớ lại khung bốn ý, không có câu chẩn đoán một bản tóm tắt cụ thể.",
+      "nguon": null,
+      "de_xuat": "Viết ít nhất hai câu đưa một bản tóm tắt cụ thể (như aiLab) và hỏi thiếu ý nào / câu nào không có bằng chứng; cho nhiễu là các phần thật nhưng sai thứ tự ưu tiên, viết cùng dạng với đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "kể được là bằng chứng bạn làm chủ trang của mình",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý lặp ở bốn trường: whyItMatters (\"Kể lại được chặng đường cho người khác nghe là bằng chứng bạn hiểu điều mình đã làm\"), lead, summary.keyIdea (\"Bạn hiểu trang khi kể lại được nó cho người khác.\") và closing (\"Trang của bạn đã đi từ tờ giấy đến người xem thật.\" lặp câu mở của lead). closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở whyItMatters; để lead nêu câu hỏi bài trả lời; viết lại closing thêm một góc mới (ví dụ bản kể cũng là bản giao việc cho người giữ trang).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một chủ tiệm sửa xe làm trang đầu tiên cùng AI.",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ chạy suốt bài đổi chủ thể: realWorldExample là tiệm sửa xe, gọi đặt lịch, người thử mất 10 giây, em trai cập nhật giá; aiLab là tiệm bánh, gọi đặt bánh, 12 giây, cũng em trai cập nhật giá. Hai câu chuyện gần giống nhau nhưng lệch chi tiết làm người học tưởng là cùng một ví dụ bị chép sai.",
+      "nguon": null,
+      "de_xuat": "Dùng một tiệm xuyên suốt (realWorldExample, feynman, aiLab), hoặc làm hai ví dụ khác hẳn nhau.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Lời khen cho AI vì AI đã giúp nhiều trong buổi làm",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không ai bảo vệ được (cùng với \"Số lượng tệp ảnh đã dùng cho trang\"), nên câu luyện tập thành chọn một trong một; câu này lẽ ra là chỗ kiểm người học có nhận ra \"khách khen nhiều\" không phải kết quả thử có số đo.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng sai lầm thật, ví dụ \"Thêm số khách đã khen để có bằng chứng\" (vẫn thiếu người xem và bước tiếp theo), và để đáp án nêu đủ bốn ý.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError cho người học soát đúng lỗi AI bịa số liệu và lời khen trong bản tóm tắt - một kỹ năng thật, gắn với ghi chú cụ thể.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên và dễ đọc, nhưng thân bài mỏng như một mục lục bốn ý và cùng một câu \"kể được là hiểu\" lặp ở bốn trường."
+}

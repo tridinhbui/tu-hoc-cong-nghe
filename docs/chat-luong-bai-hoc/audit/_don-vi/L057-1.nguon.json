@@ -1,0 +1,85 @@
+{
+  "unit": "L057-1",
+  "claims": [
+    {
+      "slug": "ai-trong-cong-viec-lap-trinh-bat-dau-tu-dau",
+      "where": "whyItMatters",
+      "quote": "Phần lớn người dùng AI để viết mã dừng lại ở mức hỏi vặt",
+      "claim": "Phần lớn người dùng AI để viết mã chỉ dùng ở mức hỏi vặt",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://survey.stackoverflow.co/2025/ai", "trich": "Search for answers: 54.1% mostly AI; writing code: 16.9% mostly AI"}
+      ],
+      "de_xuat": "Bỏ lượng từ 'phần lớn' hoặc dẫn số liệu cụ thể, ví dụ: 'Theo khảo sát Stack Overflow 2025, việc dùng AI nhiều nhất là tìm câu trả lời; chỉ khoảng một phần ba dùng agent.'",
+      "ghi_chu": "Không có khảo sát nào nói thẳng 'phần lớn dừng ở mức hỏi vặt'. Số liệu SO 2025 có phần ủng hộ theo hướng đó: tra câu trả lời là việc dùng AI phổ biến nhất, và cộng ba mức dùng agent hằng ngày/tuần/tháng chỉ ra khoảng 31%, nhưng số liệu không đo đúng khái niệm 'hỏi vặt'. Đã hết lượt tìm kiếm web trong lượt này, nên chỉ mở trực tiếp được một số URL đã biết."
+    },
+    {
+      "slug": "ai-lam-duoc-gi-va-khong-lam-duoc-gi",
+      "where": "quiz[3].explanation",
+      "quote": "Hiện tượng này đã được đo: thông tin ở đầu và cuối được sử dụng tốt hơn hẳn phần ở giữa.",
+      "claim": "Thông tin ở đầu/cuối ngữ cảnh dài được dùng tốt hơn hẳn phần giữa (Lost in the Middle)",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2307.03172", "trich": "performance is often highest when relevant information occurs at the beginning or end"},
+        {"url": "https://www.trychroma.com/research/context-rot", "trich": "we find no notable variation in performance for this specific NIAH task"},
+        {"url": "https://platform.claude.com/docs/en/build-with-claude/context-windows", "trich": "As token count grows, accuracy and recall degrade ... context rot"}
+      ],
+      "de_xuat": "Viết lại phần giải thích: 'Hiện tượng này đã được đo: ngữ cảnh càng dài thì độ chính xác và khả năng nhớ lại càng giảm (context rot). Ở các mô hình đời 2023, phần nằm giữa còn bị bỏ sót nhiều hơn hẳn phần đầu và phần cuối.' Đáp án đúng của câu hỏi vẫn giữ được.",
+      "ghi_chu": "Phép đo năm 2023 của Liu và cộng sự là có thật. Nhưng báo cáo Context Rot của Chroma (07/2025), thử trên 18 mô hình như Claude 4, GPT-4.1 và Gemini 2.5, không thấy khác biệt đáng kể theo vị trí trong bài kiểm tra needle-in-a-haystack. Hiệu ứng vị trí chỉ còn xuất hiện ở một số tác vụ. Thứ còn ổn định qua mọi thí nghiệm là chất lượng giảm theo độ dài đầu vào. Vì vậy cụm 'tốt hơn hẳn' đã quá mạnh với mô hình năm 2026, trong khi đáp án 'chất lượng chú ý giảm với thông tin nằm giữa một khối rất dài' vẫn đúng một phần."
+    },
+    {
+      "slug": "ai-lam-duoc-gi-va-khong-lam-duoc-gi",
+      "where": "sections[7].text",
+      "quote": "Hiện tượng đề xuất gói không tồn tại phổ biến tới mức có người đã lợi dụng nó: đăng ký đúng những cái tên hay bị bịa ra rồi đặt mã độc vào đó.",
+      "claim": "Đã có người đăng ký tên gói hay bị AI bịa ra và đặt mã độc vào (slopsquatting)",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2406.10279", "trich": "at least 5.2% for commercial models and 21.7% for open-source models"},
+        {"url": "https://www.lasso.security/blog/ai-package-hallucinations", "trich": "uploaded an empty package by the same name (huggingface-cli)"}
+      ],
+      "de_xuat": "Nếu không tìm được vụ mã độc cụ thể thì viết: 'Hiện tượng này phổ biến tới mức một nhà nghiên cứu đã thử đăng ký một tên hay bị bịa ra (huggingface-cli, 2024). Gói rỗng đó có hơn 30.000 lượt tải trong ba tháng, tức kẻ tấn công hoàn toàn có thể đặt mã độc vào.' Áp tương tự cho practicePrompt.explanation.",
+      "ghi_chu": "Phần 'phổ biến' và 'bị lợi dụng được' đều có nguồn. Bài USENIX Security 2025 đo được 205.474 tên gói bịa ra. Vụ huggingface-cli của Lasso (03/2024) đăng ký đúng một tên bị bịa và gói đó được tải hơn 30.000 lần, nhưng nó là gói rỗng, không phải mã độc. Chưa tìm được vụ mã độc thật nào được ghi nhận vì đã hết lượt tìm kiếm, nên không kết luận là sai. Câu tương tự ở practicePrompt.explanation ('đã có người đăng ký ... rồi đặt mã độc vào đó') cùng tình trạng."
+    },
+    {
+      "slug": "ai-lam-duoc-gi-va-khong-lam-duoc-gi",
+      "where": "quiz[1].explanation",
+      "quote": "Xử lý khối lượng lớn cũng là giới hạn thật nhưng nó là giới hạn kỹ thuật đang được nới rộng dần",
+      "claim": "Giới hạn khối lượng ngữ cảnh là giới hạn kỹ thuật đang được nới rộng",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://platform.claude.com/docs/en/build-with-claude/context-windows", "trich": "These models have a 1M-token context window ... 1M is the default"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Đến 11/2026 cửa sổ ngữ cảnh đã lên 1 triệu token ở nhiều mô hình và có thêm compaction, nghĩa là đúng là đang được nới rộng. Đây vẫn là giới hạn thật: cùng trang tài liệu ấy ghi rằng độ chính xác giảm khi số token tăng (context rot)."
+    },
+    {
+      "slug": "giao-viec-cho-ai-mo-ta-bai-toan",
+      "where": "sections[2].concepts[3].def",
+      "quote": "Thiếu thì mặc định là dài và giải thích kỹ.",
+      "claim": "Không nêu định dạng thì trợ lý chat mặc định trả lời dài và giải thích kỹ",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm câu, ví dụ: 'Thiếu thì mô hình tự đoán độ dài, thường là dài hơn bạn cần và kèm giải thích.' Câu tương tự ở sections[9].parts[3].options[2].feedback sửa theo.",
+      "ghi_chu": "Hành vi mặc định khác nhau giữa các sản phẩm và các phiên bản, lại phụ thuộc system prompt. Không có tài liệu chính thức nào nói 'mặc định là dài'. Đã hết lượt tìm kiếm nên chưa tra được đặc tả hành vi (model spec) của các nhà cung cấp."
+    },
+    {
+      "slug": "giao-viec-cho-ai-mo-ta-bai-toan",
+      "where": "quiz[1].explanation",
+      "quote": "Mô hình không ghi nhớ ví dụ của bạn giữa các cuộc trò chuyện",
+      "claim": "Mô hình không ghi nhớ ví dụ giữa các cuộc trò chuyện",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "Reference chat history lets ChatGPT use relevant information from past conversations"},
+        {"url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context", "trich": "remember context from your chats and carry it into new conversations"}
+      ],
+      "de_xuat": "Viết lại: 'Mô hình không học (không cập nhật trọng số) từ ví dụ của bạn. Một số công cụ có tính năng bộ nhớ có thể mang ngữ cảnh sang cuộc trò chuyện sau, nhưng đó là bộ nhớ của công cụ, không có gì bảo đảm, và không phải lý do ví dụ hiệu quả. Vì vậy lựa chọn “Vì mô hình học…” mô tả sai cơ chế.'",
+      "ghi_chu": "Về cơ chế thì đúng: trọng số mô hình không học từ ví dụ của người dùng. Nhưng câu chữ 'không ghi nhớ giữa các cuộc trò chuyện' đã lỗi thời. ChatGPT có saved memories và tính năng tham chiếu lịch sử chat. Claude có memory, bật mặc định cho Free/Pro/Max/Ultra, và chat search. Người học dùng các tính năng này sẽ thấy câu trong bài không khớp với trải nghiệm của mình. Đáp án đúng của câu hỏi vẫn giữ được."
+    }
+  ]
+}

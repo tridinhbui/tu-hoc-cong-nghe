@@ -1,0 +1,123 @@
+{
+  "slug": "tu-dong-hoa-thoi-quen-hoc",
+  "id": 1352,
+  "unit": "L022-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Lộ trình cả tháng và khoá học có cấu trúc đều giúp",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Cách nào giảm được số quyết định trong một buổi học?' không giới hạn, và lời giải tự nhận hai nhiễu (lộ trình chi tiết cả tháng, khoá có cấu trúc 'cho khỏi phải chọn') đều giúp giảm quyết định - tức là cũng đúng. Lộ trình ghi rõ nội dung từng buổi thực chất loại bỏ đúng câu hỏi 'học gì'.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Cách nào rút khoảng giữa lúc ngồi xuống và lúc bắt đầu về gần bằng không?', hoặc viết lại hai nhiễu thành cách không giảm quyết định (vd. tăng thêm lựa chọn tài liệu).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba việc kia đều có thật và đều xử lý được, nhưng chúng là lý do thứ hai",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu hỏi 'Vì sao một kế hoạch học tốt vẫn hay dừng sau vài tuần?' không giới hạn 'chủ yếu/thường nhất', nhưng lời giải nói ba nhiễu đều là lý do có thật - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm 'lý do phổ biến nhất' vào câu hỏi, hoặc viết lại nhiễu thành nhầm lẫn thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].lines[0]",
+      "quote": "Kỷ luật là thứ hữu hạn; một hệ thống tốt là hệ thống tiêu ít nó nhất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình 'ý chí/kỷ luật là nguồn hữu hạn bị tiêu dần' (ego depletion, decision fatigue) đã gặp nhiều thất bại tái lập, nên trình bày như sự thật không kèm giới hạn là quá đơn giản hoá. Lời khuyên thực hành (quyết trước, giảm ma sát) vẫn đứng được trên cơ sở khác (implementation intentions, thói quen theo ngữ cảnh).",
+      "nguon": null,
+      "de_xuat": "Diễn đạt lại theo ma sát: 'mỗi quyết định là một chỗ để hoãn', bỏ khẳng định kỷ luật là nguồn hữu hạn, hoặc nói rõ đây là cách nói hình ảnh.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba tác dụng kia đều có và đều đến chậm",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi tác dụng 'rõ nhất' còn lời giải chấm theo 'đến ngay'; hai tiêu chí khác nhau, và lời giải xác nhận ba nhiễu đều là tác dụng thật, nên người học chọn 'nhịp sinh học' có lý do để thấy mình không sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Tác dụng nào của khung giờ cố định đến ngay từ tuần đầu?'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Xem lại kế hoạch và điều chỉnh cho phù hợp hơn với hoàn cảnh thực tế của bạn hiện nay",
+      "loai": "quiz",
+      "vi_sao": "Sau khi đứt chuỗi, xem lại kế hoạch là lời khuyên hợp lý (chính bài 1351 dạy dựng kế hoạch trên con số thật), và lời giải chỉ bác bỏ việc học bù, không nói gì về phương án này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong explanation nói vì sao sửa kế hoạch lúc đang khó dễ thành cớ trì hoãn, hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.bad-bu2.text",
+      "quote": "Việc quay lại trở thành trả nợ, và khoản nợ đó xuất hiện ngay lúc bạn đang khó.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như chép lại callout sections[4] ('Học bù biến việc quay lại thành trả nợ, và khoản nợ ấy xuất hiện đúng vào lúc bạn đang khó'); ý 'học bù là nợ' còn ở quiz[3].explanation và keyTakeaways[3]. summary.keyIdea cũng trùng nguyên văn subtitle.",
+      "nguon": null,
+      "de_xuat": "Cho nút kịch bản kể hệ quả cụ thể thay vì nhắc lại nguyên tắc; viết lại summary.keyIdea thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Ngày tệ nhất mới là ngày quyết định",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài một heading; comparison đứng trước mọi heading, và luận điểm chính (số quyết định mỗi tối) không có heading hay paragraph riêng giải thích vì sao quyết định buổi tối dễ hoãn - nó chỉ có trong explanation câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading 'Mỗi quyết định buổi tối là một chỗ để hoãn' với paragraph cơ chế trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.b.text",
+      "quote": "Sáng hôm sau, bạn tính xem tối mai nên bắt đầu thế nào.",
+      "loai": "bien-tap",
+      "vi_sao": "Buổi tệ là tối thứ Tư, 'sáng hôm sau' là thứ Năm nên 'tối mai' là thứ Sáu, nhưng nút good nói 'Tối thứ Năm bạn mở đúng bài'. Ngoài ra sections[6].steps[3] 'Đặt khung giờ cố định' nằm trong flow tiêu đề chuẩn bị tối hôm trước dù không phải việc làm mỗi tối.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'tối nay'; chuyển bước khung giờ cố định lên đầu flow hoặc ra khỏi nó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Kỷ luật là thứ hữu hạn; một hệ thống tốt là hệ thống tiêu ít nó nhất. — mô hình nguồn lực của ý chí (ego depletion) sau các nghiên cứu tái lập đa phòng thí nghiệm còn được coi là đúng không?",
+    "Thứ họ hết không phải động lực mà là số lần quyết định họ chịu được trong một tuần. — có bằng chứng cho 'số lần quyết định chịu được' như một giới hạn đo được không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "muc-tieu-hoc-va-cach-do-tien-bo",
+      "noi_dung": "Bài 7 đóng bằng 'Chặng sau là Git', trong khi bài này là Bài 8 của cùng Chặng 1 và còn Bài 9 sau nó."
+    },
+    {
+      "slug": "nguoi-dung-va-quyen-truy-cap-tep",
+      "noi_dung": "Bài 6 gọi Bài 7 là 'Bài cuối của chặng', mâu thuẫn với việc Bài 8 và Bài 9 tồn tại."
+    }
+  ],
+  "diem_manh": "Scenario 'ngày tệ nhất' và flow chuẩn bị tối hôm trước biến nguyên tắc thành năm thao tác cụ thể làm được ngay.",
+  "giong_van": "Mở bài bằng một quan sát sắc ('Người ta hiếm khi quyết định bỏ học'), câu ngắn tự nhiên, nhưng nhiều câu được chép lặp nguyên văn giữa callout, kịch bản và takeaways."
+}

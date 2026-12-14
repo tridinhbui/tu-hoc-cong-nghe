@@ -1,0 +1,100 @@
+{
+  "slug": "du-an-nho-bang-dieu-khien-mot-trang-cho-viec-cua-ban",
+  "id": 2654,
+  "unit": "L147-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Bộ đầu tiên mỗi ô nối được tới một việc",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí. Sau balanceLessonQuizzes đáp án đúng nằm ở options[3] ('Ly bán theo thứ, đơn theo ca, ...'), còn 'bộ đầu tiên' người học thấy là options[0] 'Doanh thu, lợi nhuận, tăng trưởng, hài lòng, nhận diện thương hiệu' - đúng bộ chỉ số chung chung. Người chọn đúng đọc lời giải khen một phương án khác.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Bộ ly bán theo thứ, đơn theo ca, doanh thu chiều, hết hàng, chi phí sữa có mỗi ô nối được tới một việc'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Đã tới lúc làm thật: một bảng điều khiển cho công việc của chính bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters (cả ba câu giống hệt).",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thành câu hỏi dự án trả lời; giữ whyItMatters làm lý do.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bài này không có gì mới để học, chỉ có một việc để làm",
+      "loai": "su-pham",
+      "vi_sao": "Lý do của nguyên tắc chính (phác giấy trước, số trước hình sau) không được giải thích trong thân bài; phần 'vì sao' duy nhất ('Giấy rẻ để sửa... dễ bị níu giữ vì đã bỏ công ra làm') chỉ nằm trong quiz[0].explanation. Bài cũng không chỉ cách dựng năm ô trong bảng tính (cột nguồn, công thức, ô mốc), nên bước 'dựng bản đầu' vẫn mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Thay list sections[9] (lặp flow) bằng paragraph giải thích vì sao sửa trên giấy rẻ hơn và một ví dụ cụ thể dựng năm ô trong bảng tính: một tab dữ liệu gốc, một tab năm ô bằng công thức trỏ về nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Bảng năm ô nào dưới đây hợp với chủ quán quyết ba việc hàng tuần?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi nói 'ba việc' nhưng không nêu đó là việc gì; lời giải lại liệt kê bốn việc (đặt sữa, xếp ca, giảm giá, món hết). Người học phải đoán ba việc từ phương án đúng.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ ba việc trong câu hỏi (vd. đặt sữa, xếp ca, giảm giá chiều vắng) và cho lời giải ghép đúng ba việc đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết người xem và ba quyết định trên một tờ giấy.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại flow sections[5] và diagram, lại đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Thay bằng paragraph sai lầm thường gặp khi dựng bản đầu (số tạm của AI bị quên thay, ô lệch nguồn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì người xem chỉ chấp nhận duyệt bảng khi nó được in ra giấy",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; cùng câu còn 'công cụ dựng bảng không cho phép thay đổi ô sau khi tạo' cũng là khẳng định sai hiển nhiên, nên câu hỏi gần như chỉ còn một phương án hợp lý.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có lý, vd. 'Để AI đọc ảnh bản phác và dựng hộ chính xác hơn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].title",
+      "quote": "Dashboard đơn giản hơn bạn nghĩ",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề feynman trùng nguyên văn bài 2653, theo khuôn chung, không phải mệnh đề của bài này.",
+      "nguon": null,
+      "de_xuat": "Đặt tiêu đề riêng, vd. 'Bảng một trang là mặt bàn: chỉ để thứ dùng hằng ngày'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Dự án gắn với việc thật của người học, aiLab dạy đúng cách giới hạn AI (tối đa năm ô, không bịa số) và scenario bắt lỗi số lệch nguồn trước khi đưa bảng.",
+  "giong_van": "Giọng gần gũi, câu ngắn rõ; nhưng lead trùng whyItMatters, chỉ một heading và list lặp flow nên thân bài đọc như danh sách việc."
+}

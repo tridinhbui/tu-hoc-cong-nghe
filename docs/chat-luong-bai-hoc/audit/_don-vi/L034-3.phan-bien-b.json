@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "ban-do-cac-du-an-lon",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải khẳng định kèm người mới 'có một ngày mà bạn nói xong rồi', trái với chính explanation câu mở đầu bài này và với bài 4 cùng chặng, nơi kèm cặp được dạy là chuyển dạng chứ không dừng; bài 4 còn đối lập 'dự án có ngày kết thúc' với kèm cặp, đúng chiều ngược với đáp án ở đây. Người học bài 4 có cơ sở chọn phương án kèm người mới. Hạ xuống Medium vì phương án nhiễu tự gắn mốc 'cho tới khi họ làm việc được độc lập', nên đáp án khoá vẫn bảo vệ được là đáp án tốt nhất; lỗi nằm chủ yếu ở câu lời giải mâu thuẫn bài khác (luật 5).",
+    "bang_chung": "ban-do-cac-du-an-lon.json explanation: 'Kèm một người mới nặng nhất ở ba tháng đầu rồi chuyển dạng chứ không dừng'. kem-cap-mot-nguoi-moi.json summary.keyIdea: 'nó chuyển dạng chứ không kết thúc'; quiz[3].explanation: 'dự án có ngày kết thúc còn quan hệ này thì chuyển dạng chứ không dừng'."
+  },
+  {
+    "slug": "ban-do-cac-du-an-lon",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đáp án khoá (giữ thứ tiếp tục chạy khi bạn rút tay) đúng là được dạy trong thân bài (list và flow). Nhưng phương án 0 không sai: callout của chính bài nói câu hỏi duy nhất còn đúng là 'từ hôm nay trở đi, ngần ấy giờ mỗi tuần có đáng không', tức một tiêu chí nhìn về phía trước, rất gần với 'có lợi rõ nhất cho hướng đi sắp tới'. Lời giải chỉ bác phương án chi phí chìm, không giải thích vì sao phương án 0 kém hơn. Hạ xuống Medium vì người đọc kỹ list/flow vẫn chọn được đáp án khoá.",
+    "bang_chung": "sections[3].items[3]: 'Khi cắt, giữ lại thứ còn tiếp tục chạy sau khi bạn rút tay'. sections[4] callout: 'từ hôm nay trở đi, ngần ấy giờ mỗi tuần có đáng không'. quiz[3].explanation chỉ bàn thời gian đã bỏ ra và phần còn lại sau khi rút tay."
+  },
+  {
+    "slug": "ban-do-cac-du-an-lon",
+    "where": "quiz[0].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi cơ chế vì sao viết vào một chỗ có tác dụng; đáp án khoá là luận điểm trung tâm của bài (keyTakeaway 2), tổng chỉ hiện ra khi đặt cạnh nhau. Trao đổi với quản lý là một ứng dụng hạ nguồn, và bài này không hề nói trang giấy là căn cứ để trao đổi với quản lý. practicePrompt chỉ bảo kiểm xem việc chính đã giảm chưa, không nói tới quản lý. Theo kiểu câu chọn đáp án tốt nhất thì đáp án khoá rõ ràng là đáp án tốt nhất. Câu 'Đây là toàn bộ tác dụng' trong lời giải đúng là khẳng định quá tay, nhưng chỉ ở mức Low.",
+    "bang_chung": "keyTakeaways[1]: 'Viết vào một chỗ biến câu hỏi có nên nhận thành nhận thì bỏ cái nào'. practicePrompt đáp án: 'Kiểm xem khối lượng công việc chính đã được giảm tương ứng chưa', không nhắc quản lý."
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "slug": "chuan-bi-cuoc-hop-co-muc-tieu-va-ket-qua",
+  "id": 2045,
+  "unit": "L086-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI không kiểm được phép cộng này",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: mô hình hiện nay cộng 10 × 5 = 50 dễ dàng; vấn đề là nó không tự đối chiếu tổng với ràng buộc 30 phút khi không được yêu cầu. Callout sections[9] cũng viết \"AI không cộng lại thời gian giùm bạn\". Diễn đạt như năng lực thiếu dẫn người học tới kết luận sai về công cụ.",
+      "nguon": null,
+      "de_xuat": "Viết \"AI thường không tự đối chiếu tổng số phút với thời lượng họp; hãy yêu cầu nó ghi tổng, và vẫn tự cộng lại\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Họp tốt bắt đầu bằng một câu: sau họp ta phải quyết được điều gì.",
+      "loai": "su-pham",
+      "vi_sao": "Bài coi mọi cuộc họp đều phải ra quyết định mà không nêu giới hạn: họp đồng bộ thông tin, động não, một-một hay họp khắc phục sự cố có đích khác. Không có câu nào nói khi nào nên bỏ hẳn họp tuần sang cập nhật bằng văn bản.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: đích có thể là quyết định, danh sách ý tưởng hay rủi ro đã nêu; nếu đích chỉ là \"cập nhật\" thì cân nhắc thay bằng bản cập nhật viết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "người nhận việc cần nghe trực tiếp để hiểu đúng điều được giao",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với bản mẫu aiLab và scenario: chương trình có mục \"Ghi quyết định và việc theo sau\" nhưng chỉ mời anh Nam và chị Hà, sáu người còn lại nhận biên bản — người sẽ nhận việc sau quyết định không được mời.",
+      "nguon": null,
+      "de_xuat": "Hoặc nói rõ trong bản mẫu rằng chưa ai nhận việc ở cuộc họp này, hoặc thêm người nhận việc vào danh sách dự.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "'Họp tuần: cập nhật tình hình.' Không ai biết cần chuẩn bị gì, mỗi người nói một lượt, quyết định bị đẩy sang tuần sau.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối comparison đứng ngay sau list sections[6] mà không có paragraph nối (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Chèn một câu nối: ba dòng trên ráp lại thì ra chương trình bên phải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Lời chào mở đầu do người chủ trì nói lúc vào",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không ai thật sự chọn (AGENTS.md luật 4); quiz[4].options[2] \"Danh sách tên mọi người dự họp, xếp theo thứ tự chữ cái\" cùng kiểu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Danh sách các việc mỗi người đã làm trong tuần\" hay \"Giờ họp phù hợp với lịch người quyết\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Viết điều cần quyết trước, rồi mới mời người và đặt giờ.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng keyTakeaways[0], summary.formula và explanation câu mở đầu; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết closing nêu một hệ quả mới, vd. chương trình có tên người quyết cũng là thứ cho phép bạn từ chối lời mời họp không có đích.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Người sẽ nhận việc, để họ khỏi hỏi lại vào lúc sau",
+      "loai": "bien-tap",
+      "vi_sao": "Lý do ghép kèm là lý do để mời chứ không phải để bớt, nên phương án đọc không mạch lạc và bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Viết \"Người sẽ nhận việc, vì biên bản đã ghi đủ việc của họ\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].xLabel",
+      "quote": "Số người được mời",
+      "loai": "bien-tap",
+      "vi_sao": "Đường \"Chỉ mời người cần quyết (tối đa 5)\" dùng min(x, 5), nên trục x thực ra là cỡ nhóm chứ không phải số người được mời; nhãn trục và chú giải mâu thuẫn nhau.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn trục thành \"Số người trong nhóm\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính x*hours*rate và min(x,5)*hours*rate ở hai đầu mọi tham số (x 1..15, hours 0.5..3, rate 50..300): không NaN/Infinity, đường dưới ≤ đường trên."
+    },
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "8×1×100 = 800; 8×10 = 80; 8+100 = 108 đúng như ghi trong phương án."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI hay viết mười mục 'mỗi mục 5 phút' cho buổi họp 30 phút mà không thấy tổng là 50 phút. — khẳng định về hành vi của công cụ AI hiện tại; cần dẫn chứng hoặc nói mềm hơn"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài có số đo được (chi phí giờ công có chart kéo thả, câu tính 800 nghìn với nhiễu mang phép tính) và một ví dụ chốt ngày ra mắt nhất quán qua comparison, aiLab, practicePrompt và scenario.",
+  "giong_van": "Câu ngắn, giọng nói chuyện tự nhiên với ẩn dụ taxi dễ nhớ; vài chỗ lặp ý giữa closing, keyTakeaways và summary."
+}

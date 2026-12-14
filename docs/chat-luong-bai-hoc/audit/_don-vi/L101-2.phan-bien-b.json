@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "nha-thuoc-nhac-han-dung-va-ke-hang-can-date",
+    "where": "sections[5].segments[5].error",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Danh sách hiển thị là C, A, B, F, G, E: không có dòng lô D nào, nên lời giải 'E bị xếp trước D' mô tả một thứ tự không có trên màn hình. E đứng cuối là đúng vị trí so với mọi dòng hiển thị; lỗi thật là D bị bỏ sót (bù bằng G tự thêm nên vẫn đủ 6 dòng). SpotErrorLab đòi caught === errorIdx.length, nên người học suy luận đúng và không đánh dấu E sẽ trượt. Hạ xuống High: đây là khối thực hành (hình thành), không phải quiz tính điểm vào avg_quiz_score; người học vẫn có thể qua nếu đánh dấu thừa E. Nhưng lời giải dạy sai và chấm trượt người hiểu bài, lại đúng chủ đề 'đếm dòng/bỏ sót' của bài.",
+    "bang_chung": "Python sắp theo hạn: ['C','A','B','F','D','E']; 'D' in ['C','A','B','F','G','E'] -> False. AiLabBlock.tsx SpotErrorLab: ok = caught === errorIdx.length && falseFlags <= 1."
+  },
+  {
+    "slug": "nha-thuoc-nhac-han-dung-va-ke-hang-can-date",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thêm năm không gỡ nhập nhằng ngày/tháng: 05/11/2026 vẫn đọc được là 5/11 hoặc 11/5 (chỉ tự rõ khi ngày > 12). Chính khối aiLab của bài dùng đúng 05/11/2026 trong bảng gốc và AI vẫn đọc thành 11/05/2026, nên vế 'hoặc viết ngày đầy đủ như 05/11/2026' bị bài tự bác. Tuy vậy đáp án được khoá vẫn là phương án tốt nhất trong bốn (vế đầu 'ghi rõ kiểu ngày' đúng), không ai bị chấm sai; lỗi là dạy một mẹo không đủ, nên Medium chứ không High.",
+    "bang_chung": "sections[5].task: 'B (05/11/2026)'; segments[2]: 'Lô B - 11/05/2026.' với error 'AI đọc ngược ngày và tháng'. sections[4] flow steps[0].detail: 'Viết ngày đủ ngày/tháng/năm.'"
+  },
+  {
+    "slug": "phong-kham-khong-dan-ho-so-benh-nhan-vao-ai",
+    "where": "sections[5].responses[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "send() chọn phản hồi đầu tiên có mọi requires là phương án good. responses[1] requires ['who'] nên chỉ hiện khi người học ĐÃ chọn câu có {tên}, {giờ} nhưng sai ở Bối cảnh hoặc Khuôn dạng; khi chọn sai 'who' thì rơi xuống phản hồi cuối. Văn bản 'Chưa dùng chỗ trống nên AI viết luôn cho anh Hùng' vì vậy nói ngược đúng tình huống nó hiện ra. Hạ xuống Medium: bài vẫn không cho qua (đúng, vì còn phần sai), và phần phản hồi theo từng lựa chọn (o.feedback) hiển thị bên dưới vẫn khen đúng phần 'who'; lỗi là câu trả lời mô phỏng mâu thuẫn, không chấm sai người làm đúng.",
+    "bang_chung": "AiLabBlock.tsx: responses.find((r) => (r.requires ?? []).every((id) => isGood(snap, id))) ?? responses[responses.length - 1]; responses[1].requires = ['who']."
+  },
+  {
+    "slug": "phong-kham-khong-dan-ho-so-benh-nhan-vao-ai",
+    "where": "quiz[1].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án nhiễu nói 'cắt bớt phần đầu tờ giấy' - đúng ngộ nhận 'che một phần là đủ' mà bài dạy trực tiếp: callout sections[7] 'Che một phần chưa phải là an toàn', keyTakeaways 'ảnh giấy tờ của người bệnh không dán vào AI' và 'Che một phần vẫn có thể để lộ người thật'. Cắt phần đầu không bảo đảm chỉ còn tên thuốc (ngày, chẩn đoán, chữ ký, tên bác sĩ có thể còn). Bài kế tiếp cũng không ủng hộ 'Chụp được' vô điều kiện: nó nói ẩn danh chỉ giảm rủi ro và 'Ẩn danh không phải giấy phép', vẫn phải hỏi quản lý. Đáp án khoá nhất quán với cả hai bài. Lời giải có thể nêu thêm rủi ro an toàn (AI đọc nhầm tên thuốc) và đã có 'Chữ khó đọc thì hỏi người kê đơn' - chỉ là góp ý Low, không phải lỗi khoá.",
+    "bang_chung": "phong-kham-khong-dan... sections[7].label: 'Che một phần chưa phải là an toàn'; phong-kham-thay-ten-that... sections[7].label: 'Ẩn danh không phải giấy phép'."
+  }
+]

@@ -1,0 +1,117 @@
+{
+ "slug": "cau-dan-co-dinh-ba-phan-vai-viec-giong",
+ "id": 2361,
+ "unit": "L118-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 3,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 68.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[4].responses[1].text",
+   "quote": "(Giọng đúng nhưng trợ lý tự hứa ngày giao và hoàn tiền vì phần việc không cấm.)",
+   "loai": "su-pham",
+   "vi_sao": "AiLabBlock chọn phản hồi đầu tiên mà mọi phần trong requires đều \"good\" (components/lesson-blocks/AiLabBlock.tsx dòng 82). Người chọn đúng \"việc\" và \"giọng\" nhưng sai \"vai\" nhận phản hồi này, khẳng định phần việc không cấm hứa — trái với chính phương án việc họ đã chọn (\"không hứa hoàn tiền hay ngày giao cụ thể\"). Người chọn đúng vai + việc, sai giọng rơi xuống phản hồi cuối \"chưa hỏi lại mã đơn\", cũng trái với phương án việc đã chọn. Khối thực hành đầu tiên (người học thấy) nói sai về lựa chọn của họ.",
+   "nguon": null,
+   "de_xuat": "Thêm phản hồi riêng cho các tổ hợp thiếu đúng một phần (requires [\"vai\",\"viec\"], [\"viec\",\"giong\"], [\"vai\",\"giong\"]), mỗi phản hồi mô tả đúng lỗi của phần còn thiếu; đặt chúng trước phản hồi [\"giong\"].",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[1]",
+   "quote": "Vai, việc và giọng",
+   "loai": "quiz",
+   "vi_sao": "Câu định nghĩa thuần, và đáp án đúng là phương án ngắn nhất duy nhất (18 ký tự so với 28–31 của ba nhiễu) — lệch khỏi dải ±20% của luật 6; ba nhiễu là danh sách dữ kiện rời, không phải sai lầm người học thật sự mắc.",
+   "nguon": null,
+   "de_xuat": "Đổi thành câu áp dụng (đưa một bản dặn, hỏi phần nào đang thiếu), các nhiễu là những cách chia nhầm có thật (vd. \"nội dung, độ dài, chữ ký\").",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vì sao chia thành ba phần",
+   "loai": "su-pham",
+   "vi_sao": "Bài chỉ có một heading; flow, aiLab, comparison, callout, scenario đều đứng dưới nó nên heading không thành chuỗi lập luận. Phần \"ví dụ thay cho tính từ\" — ý mạnh nhất của bài — chỉ là callout không có heading dẫn.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề cho phần tính từ (vd. \"Tính từ không đo được, con số và câu mẫu thì đo được\").",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Khi chia ba phần, thư xưng hô sai thì sửa giọng, thư dài quá thì sửa việc, thư viết như người ngoài cuộc thì sửa vai.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế \"chia để khoanh lỗi\" được giải thích tốt, nhưng bài không nói giới hạn: phần vai ảnh hưởng chủ yếu tới bối cảnh và giọng chứ không làm trợ lý biết thêm dữ kiện, và ba phần chưa đủ khi việc cần dữ liệu (bảng giá, chính sách) — thiếu \"khi nào không đủ\".",
+   "nguon": null,
+   "de_xuat": "Thêm một câu giới hạn: ba phần cố định cách viết, còn dữ kiện (giá, chính sách) phải đưa vào riêng, nếu không trợ lý sẽ đoán.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "application.message",
+   "quote": "Dán ba email thật của khách vào thử",
+   "loai": "su-pham",
+   "vi_sao": "Bài hướng dẫn dán email thật của khách vào công cụ AI mà không nhắc kiểm tra công cụ có được công ty cho phép dùng với dữ liệu khách — bài 3 ngay sau mới nói điều này.",
+   "nguon": null,
+   "de_xuat": "Thêm vế \"đã che tên và số điện thoại, trong công cụ công ty cho phép\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[0]",
+   "quote": "Câu dặn cố định gồm ba phần: vai, việc, giọng.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một câu \"vai, việc, giọng — như dặn nhân viên mới\" lặp ở keyTakeaways[0], summary.keyIdea, feynman.oneLiner và closing[0] mà không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing để thêm hệ quả (vd. \"ba phần cho bạn biết sửa chỗ nào, nên bản dặn không phình ra\").",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vì sao chia thành ba phần",
+   "loai": "bien-tap",
+   "vi_sao": "Thuật ngữ gốc (system prompt, role prompting) không xuất hiện; người học không có từ để tra cứu thêm hay tìm đúng ô cài đặt.",
+   "nguon": null,
+   "de_xuat": "Thêm một lần thuật ngữ gốc trong ngoặc ở lead hoặc paragraph đầu.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[3]",
+   "quote": "Để công cụ tính tiền đúng theo số người đang sử dụng trợ lý",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; bị loại ngay nên câu chỉ còn ba phương án.",
+   "nguon": null,
+   "de_xuat": "Thay bằng ngộ nhận thật, vd. \"Để trợ lý tự biết bảng giá và chính sách của phòng\".",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[4] aiLab",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Không có mã chạy được; đã dò tay cả 8 tổ hợp lựa chọn của aiLab theo logic responses.find ở AiLabBlock.tsx — 3/8 tổ hợp nhận phản hồi mâu thuẫn với phần đã chọn đúng. Scenario: mọi nhánh tới ending."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Ý \"sửa đúng phần lệch thay vì viết thêm\" được giải thích bằng cơ chế khoanh lỗi và lặp lại nhất quán ở flow, scenario và câu luyện tập; ví dụ tính từ đổi thành con số rất cụ thể.",
+ "giong_van": "Tiếng Việt tự nhiên, ví dụ nhân viên quầy dễ hình dung; ít heading và lặp câu khung \"vai, việc, giọng\" ở bốn trường làm bài nghe như bản tóm tắt."
+}

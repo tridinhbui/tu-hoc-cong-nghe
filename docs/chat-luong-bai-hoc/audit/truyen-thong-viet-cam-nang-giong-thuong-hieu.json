@@ -1,0 +1,106 @@
+{
+  "slug": "truyen-thong-viet-cam-nang-giong-thuong-hieu",
+  "id": 2205,
+  "unit": "L102-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "độ dài đầu ra không phụ thuộc vào việc bài mẫu dài",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối không đúng: ví dụ đưa vào prompt (few-shot) có ảnh hưởng tới độ dài và văn phong đầu ra; điều sai trong nhiễu là chữ 'luôn', không phải là không có ảnh hưởng. Học viên có thể rút ra kết luận sai ngược lại.",
+      "nguon": null,
+      "de_xuat": "Viết 'bài mẫu dài không bảo đảm đầu ra dài hơn hay kỹ hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Freelancer nào nộp bài đầu tiên tuần này",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần mức vô nghĩa, cùng câu với 'Bất kỳ ai trong phòng, khi có thời gian rảnh'; câu hỏi 'Ai là người chốt' vì vậy còn hai phương án thật (AI hoặc người phụ trách).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Người viết nhiều bài nhất trong phòng, vì họ nắm giọng rõ nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Bảng giá dịch vụ để người viết khỏi phải hỏi lại",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người làm cẩm nang giọng văn thật sự mắc; cùng câu 'Lịch sử thành lập công ty, toàn bộ sơ đồ tổ chức và danh sách cổ đông' cũng bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Quy tắc trình bày: phông chữ, cỡ chữ, màu logo' (nhầm giọng văn với nhận diện hình ảnh).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12]",
+      "quote": "Tên người duyệt trang và ngày soát lại.",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[12]) đứng liền closing (sections[13]) không có paragraph nối: vi phạm luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list nói vì sao cần tên người duyệt và ngày soát lại (giọng trôi theo thời gian).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Khi phải đưa bằng chứng, AI khó tả chung chung hơn hẳn",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao AI trả về tính từ chung chung chỉ được nêu ('thói quen của AI khi thiếu bằng chứng' ở quiz[1]), không giải thích; giới hạn (trích sai, gán nhầm bài) có nêu nhưng không nói vì sao xảy ra.",
+      "nguon": null,
+      "de_xuat": "Thêm hai câu: tính từ như 'thân thiện' xuất hiện trong mô tả của rất nhiều công ty nên là câu trả lời an toàn nhất; buộc trích dẫn ép mô hình bám vào văn bản được đưa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "rồi ghi ra một trang có 3 câu nên viết và 3 câu không viết",
+      "loai": "bien-tap",
+      "vi_sao": "Lệch số với phần còn lại của bài: flow, list, realWorldExample đều nói hai câu nên viết và hai câu không viết.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Mô tả giọng văn đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác 'tả giọng nói người bạn' nằm trong feynman bị gập ở cuối trang; aiLab spotError (khối thực hành thứ hai) cũng bị gập.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu trực giác vào lead.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toan-bai",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; tệp JSON qua python3 -m json.tool; đã lần từng nhánh scenario (không ngõ cụt, không vòng)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Nguyên tắc 'mỗi đặc điểm kèm câu trích thật' được dạy cùng giới hạn của nó (AI vẫn trích sai, gán nhầm bài), và scenario cho người học tự mở bài gốc đối chiếu.",
+  "giong_van": "Câu ngắn, tự nhiên, ba heading nối thành các bước (bắt đầu từ bài được khen, buộc đưa bằng chứng, kết thúc bằng một trang); điểm yếu là quiz có nhiễu dễ loại và cơ chế chỉ được nêu."
+}

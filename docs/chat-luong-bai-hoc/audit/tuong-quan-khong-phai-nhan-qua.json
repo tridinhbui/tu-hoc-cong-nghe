@@ -1,0 +1,122 @@
+{
+  "slug": "tuong-quan-khong-phai-nhan-qua",
+  "id": 1504,
+  "unit": "L066-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Số lượng nhân viên tham gia đã đủ lớn để có ý nghĩa thống kê chưa",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là 'Điều gì cần kiểm tra trước khi kết luận', không giới hạn 'trước tiên' hay 'quan trọng nhất'; kiểm tra cỡ mẫu/ý nghĩa thống kê cũng là việc phải làm trước khi kết luận, nên người hiểu bài (và bài A/B ngay trước đó trong chặng) bảo vệ được phương án này. Lời giải không nói vì sao nó sai. Thêm nữa lời giải gọi đáp án là 'thiên lệch chọn mẫu' - khái niệm thân bài không dạy (bài chỉ dạy ba cơ chế) - và gọi nó là 'biến gây nhiễu', gộp hai khái niệm.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Điều gì cần kiểm tra trước tiên' hoặc thay nhiễu bằng một sai lầm không đứng được (vd. đo mức hài lòng với khoá học); trong lời giải nói rõ tiềm năng được quản lý đánh giá là biến gây nhiễu tác động lên cả việc được cử đi học lẫn thăng tiến.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Ai được chọn tham gia: nếu quản lý chọn sẵn người có triển vọng thì kết quả đã bị định trước",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 92 ký tự, ba nhiễu 47-65, và nó mang luôn lập luận ('thì kết quả đã bị định trước') - vi phạm luật 1 và 6 của AGENTS.md; chọn phương án dài nhất là trúng.",
+      "nguon": null,
+      "de_xuat": "Rút đáp án về mệnh đề ('Ai được chọn tham gia và chọn theo tiêu chí nào'), chuyển phần lập luận sang explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao việc A xảy ra trước B vẫn chưa đủ để kết luận A gây ra B?",
+      "loai": "quiz",
+      "vi_sao": "Hỏi lại đúng nội dung quiz[3] ('Vì sao thứ tự thời gian không đủ để chứng minh nhân quả?') với cùng đáp án (biến thứ ba tác động theo thứ tự đó); năm câu quiz chỉ còn bốn ý, và cả năm đều là câu định nghĩa/vì sao, không câu nào cho tình huống để chẩn đoán cơ chế.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[4] bằng câu chẩn đoán: cho một tình huống (vd. khảo sát chỉ người dùng còn hoạt động) và hỏi đó là cơ chế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Vì cần lặp lại ba lần mới xác lập được",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu 38 ký tự cạnh ba phương án 64-72 (luật 6) và là một quy tắc bịa không ai thật sự tin, nên bị loại ngay - câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật, vd. 'Vì mối quan hệ phải lặp lại qua nhiều kỳ dữ liệu thì mới thành nhân quả' (đúng cái bẫy mà khối comparison nêu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Cách duy nhất tách bạch được là một thử nghiệm có đối chứng, hoặc ít nhất là so sánh cùng một người dùng trước và sau khi bật thông báo.",
+      "loai": "ky-thuat",
+      "vi_sao": "'Cách duy nhất' mâu thuẫn với sections[3] vốn xếp biến động ngoại sinh (thí nghiệm tự nhiên) vào bằng chứng mạnh; còn so sánh trước-sau trên cùng người dùng không tách được nhân quả ngược - người dùng thường bật thông báo đúng lúc mức sử dụng của họ đang tăng.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'duy nhất'; nói so sánh trước-sau chỉ loại được khác biệt cố định giữa người dùng, không loại được xu hướng đang tăng sẵn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Phân nhóm ngẫu nhiên là thứ cân bằng mọi biến gây nhiễu, kể cả những biến bạn chưa nghĩ tới.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngẫu nhiên hoá cân bằng biến gây nhiễu về kỳ vọng; ở mẫu nhỏ hai nhóm vẫn có thể lệch. Câu được nhắc lại ở keyTakeaways[3] mà không nêu giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm 'về trung bình, và càng chắc khi mẫu đủ lớn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba cơ chế đánh lừa phổ biến",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading (dạng nhãn) và không có khối paragraph nào; conceptTable đứng liền comparison (luật hình dạng 1). Ba cơ chế chỉ được nêu một dòng định nghĩa kèm ví dụ, không có đoạn giải thích từng bước vì sao mỗi cơ chế sinh ra tương quan, hay vì sao ngẫu nhiên hoá cắt được chúng.",
+      "nguon": null,
+      "de_xuat": "Tách thành các heading-mệnh đề cho từng cơ chế, mỗi cơ chế một paragraph cơ chế; thêm đoạn nối giữa conceptTable và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Doanh số kem tăng trước số vụ đuối nước",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ kem/đuối nước xuất hiện ở năm chỗ (conceptTable, quiz[0], quiz[4], aiLab, feynman), ví dụ thông báo đẩy và khảo sát người còn ở lại cũng lặp ở opening/conceptTable/aiLab/feynman/realWorldExample; riêng câu này còn khẳng định kem tăng TRƯỚC đuối nước, một thứ tự không có căn cứ.",
+      "nguon": null,
+      "de_xuat": "Dùng ví dụ khác cho quiz[4] (vd. quảng cáo và mùa mua sắm như quiz[3] đã nêu), và cho feynman một góc nhìn mới thay vì chép lại ba ví dụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[0].explanation",
+      "quote": "The widely swinging variable describes a high-variance measurement",
+      "loai": "ban-dich",
+      "vi_sao": "Lời giải EN của cả năm câu quiz dài hơn hẳn bản Việt, thêm đoạn bác từng nhiễu không có trong bản Việt; bản dịch không còn khớp nội dung Việt hiện tại. Khoá EN đúng vị trí ở mọi câu.",
+      "nguon": null,
+      "de_xuat": "Hoặc đưa phần bác nhiễu vào bản Việt (đúng chuẩn mục 5.3), hoặc dịch sát bản Việt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu và aiLab spotError gắn ba cơ chế vào đúng tình huống phân tích sản phẩm mà người học sẽ gặp.",
+  "giong_van": "Câu ngắn, rõ, thuật ngữ Anh kèm tiếng Việt; nhưng bài là chuỗi khối liệt kê với một heading duy nhất, ví dụ lặp lại nhiều lần."
+}

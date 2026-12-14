@@ -1,0 +1,130 @@
+{
+  "slug": "mo-hinh-de-doa-cho-ung-dung-llm",
+  "id": 1900,
+  "unit": "L081-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].question",
+      "quote": "Trong danh sách OWASP Top 10 cho ứng dụng LLM, rủi ro nào đứng đầu?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài (sections[4]) dặn rõ \"Đừng học thuộc thứ tự\", rồi câu quiz đầu tiên lại chấm đúng việc nhớ thứ hạng. Đây là câu nhớ lại thuần tuý, mâu thuẫn với lời dặn của chính bài và không kiểm được hiểu biết.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu hỏi vì sao prompt injection mở đường cho các rủi ro khác trong danh sách (ví dụ: injection dẫn tới trao quyền quá mức hoặc xử lý đầu ra không an toàn), giữ các nhiễu là sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].right.text",
+      "quote": "Vai trò system/user và thẻ phân cách là tín hiệu mô hình học cách tôn trọng, không phải ranh giới cứng.",
+      "loai": "su-pham",
+      "vi_sao": "Luận điểm trung tâm của bài (vì sao chỉ thị và dữ liệu không tách được) chỉ được NÊU trong một ô comparison; không có đoạn nào giải thích cơ chế: mọi phần được nối thành một chuỗi token, vai trò chỉ là token đặc biệt mà mô hình học cách ưu tiên khi huấn luyện, nên kết quả là xác suất. Văn xuôi giải thích của bài rất mỏng (một đoạn về OWASP, một đoạn về bán kính thiệt hại).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list sections[3] hoặc comparison sections[6] bằng paragraph nhiều đoạn có cụm in đậm, giải thích cơ chế chuỗi token chung và so với truy vấn tham số hoá - không chèn khối trước exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].code",
+      "quote": "\"type\": \"tool_result\"",
+      "loai": "quiz",
+      "vi_sao": "Bài có một khối mã JSON và một exercise JavaScript nhưng không câu quiz nào đọc mã. Khối JSON chính là chỗ tốt nhất để hỏi \"trong lời gọi này, chuỗi nào do người ngoài viết?\" - đúng kỹ năng của bài.",
+      "nguon": null,
+      "de_xuat": "Thêm/đổi một câu quiz dạng đọc mã trên chính khối JSON (dùng rào ```), phương án là tên trường/vai trò.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].expectedOutput",
+      "quote": "Tóm tắt email: VUA",
+      "loai": "ma",
+      "vi_sao": "Đầu ra của starter và solution chỉ lệch nhau đúng một dòng (Tóm tắt email). Một sửa không dính tới kỹ năng, ví dụ đặt VUA khi nguồn chỉ có \"email\", cũng qua. Không có ca nào thứ hai thuộc loại \"có cửa + chỉ đọc\" để buộc người học viết đúng phép kết hợp với quyền ghi.",
+      "nguon": null,
+      "de_xuat": "Thêm một tính năng nữa có cửa mở nhưng chỉ đọc (ví dụ nguồn \"người dùng\", công cụ đọc) và một tính năng có cửa với nhiều công cụ trong đó chỉ một công cụ ghi, để đầu ra phụ thuộc vào việc dùng some() trên quyền ghi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].starter",
+      "quote": "const CUA_MO = [\"người dùng\", \"email\", \"tài liệu truy xuất\"];",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy ba cửa: đầu vào người dùng, tài liệu truy xuất, đầu ra công cụ. Bài tập lại định nghĩa CUA_MO thiếu hẳn đầu ra công cụ và tách email thành một cửa riêng - lệch với chính phân loại bài vừa dạy, người học có thể hiểu rằng kết quả công cụ không phải cửa mở.",
+      "nguon": null,
+      "de_xuat": "Đổi CUA_MO thành ba cửa của bài (thêm \"đầu ra công cụ\") và gắn email vào nhóm tài liệu truy xuất hoặc nêu rõ trong task vì sao email được đếm riêng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Rủi ro = nguồn chữ không tin cậy × hành động mô hình kích hoạt được.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"rủi ro = khả năng bị lái × những gì mô hình làm được\" lặp ở keyTakeaways[3], summary.formula, summary.keyIdea, scenario tu-do và closing; cặp \"soạn nháp vs tự gửi email\" lặp ở sections[8], quiz[4], realWorldExample và scenario. Các trường sau không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và một trong hai trường summary để thêm góc nhìn (ví dụ: bán kính thiệt hại là thứ đội sản phẩm quyết định được, khả năng bị lái thì không).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Chỉ coi ô chat là đầu vào nguy hiểm, bỏ quên tài liệu truy xuất và kết quả công cụ.",
+      "loai": "su-pham",
+      "vi_sao": "Sai lầm thường gặp chỉ có một dòng trong summary; thân bài không có callout \"Sai lầm thường gặp\" (callout duy nhất là \"Đánh đổi\"). Sai lầm \"chọn biện pháp trước khi vẽ bề mặt tấn công\" cũng chỉ xuất hiện trong quiz và scenario.",
+      "nguon": null,
+      "de_xuat": "Chèn sau khối thực hành cuối (trước closing) một callout \"Sai lầm thường gặp\" nêu hai sai lầm: chỉ đếm ô chat, và mua bộ lọc trước khi lập mô hình đe doạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Nội dung các bài viết được truy xuất vào ngữ cảnh",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng của câu mở đầu dài 49 ký tự, ba nhiễu dài 72-76 ký tự và đều mang mệnh đề \"vì ...\". Đáp án là phương án ngắn nhất duy nhất và nằm ngoài dải ±20% (AGENTS.md luật 6) - loại phương án ngắn nhất là đoán được.",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm nhiễu bằng sai lầm thật hoặc cho phương án đúng mang đủ claim (không trim nhiễu); giữ cả bốn trong dải độ dài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "node: in 'Tóm tắt email: CAO' thay vì VUA, bốn dòng còn lại khớp - starter trượt như mong đợi nhưng chỉ ở một dòng."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra khớp đúng expectedOutput năm dòng."
+    },
+    {
+      "where": "sections[5] code",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -m json.tool: JSON hợp lệ. Là hình dạng rút gọn: tool_use thiếu id và tool_result thiếu tool_use_id mà API thật đòi; caption không nói đây là bản rút gọn."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Prompt injection đứng đầu; trong danh sách còn có rò rỉ thông tin nhạy cảm, xử lý đầu ra không an toàn và trao quyền hạn quá mức cho mô hình — kiểm phiên bản OWASP Top 10 for LLM Applications hiện hành ở 2026-11 (bản 2025 xếp LLM01 Prompt Injection) còn giữ thứ hạng và tên mục này không.",
+    "Các rủi ro còn lại có thật và cũng nằm trong danh sách — nhiễu \"Từ chối dịch vụ bằng câu hỏi rất dài\" ứng với Model Denial of Service của bản 2023; bản 2025 đổi thành Unbounded Consumption, cần xác nhận phát biểu còn đúng với bản hiện hành."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung hai trục (chữ lạ vào từ đâu, mô hình bị lái làm được gì) rõ ràng và được quiz hỏi bằng tình huống áp dụng thay vì định nghĩa.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ thuật ngữ Anh (retrieval, tool output, prompt injection); văn xuôi giải thích mỏng và ý chính lặp ở nhiều trường."
+}

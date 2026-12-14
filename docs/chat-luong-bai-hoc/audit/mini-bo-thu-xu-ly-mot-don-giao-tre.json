@@ -1,0 +1,95 @@
+{
+  "slug": "mini-bo-thu-xu-ly-mot-don-giao-tre",
+  "id": 2155,
+  "unit": "L097-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].items",
+      "quote": "Bước 1 - Viết bản sự việc năm dòng, chỗ chưa biết ghi 'chưa rõ'.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list năm bước chép lại gần nguyên văn flow ở sections[4], và đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối, vi phạm luật hình dạng 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nêu điều flow chưa nói (thư đã gửi thì phải gửi thư đính chính, không 'sửa' được).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Cả ba cùng viết từ một bản ghi sự việc đã soát, chỉ đổi giọng và độ chi tiết",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài nhất ở quiz[0], quiz[2], câu mở đầu và practicePrompt; còn ở quiz[1] đáp án đúng ngắn nhất rõ rệt (45 so với 66-70). Đo độ dài đoán được phần lớn bài.",
+      "nguon": null,
+      "de_xuat": "Ở quiz[1] kéo dài đáp án bằng nội dung thật hoặc rút một nhiễu; ở các câu còn lại kéo dài một nhiễu bằng chính sai lầm của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: ba thư, ba phiên bản của sự thật",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ một heading; phần còn lại là flow, aiLab, comparison, callout, scenario, list nối nhau không có heading dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison và callout, ví dụ 'Điều chưa biết cũng là một dữ kiện'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Ba người đọc, một sự thật: mọi thư viết từ cùng một bản ghi đã soát.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'một bản ghi, ba cách kể' lặp ở whyItMatters, explanation, feynman.oneLiner, keyIdea, keyTakeaways[0], closing[0] gần như cùng câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm góc nhìn mới, ví dụ bản ghi cũng là thứ ca sau đọc khi bạn vắng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Sửa một dòng ở bản ghi là sửa cả ba.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: sửa bản ghi không tự sửa ba thư, và thư đã gửi chỉ có thể đính chính bằng thư mới. realWorldExample nói đúng hơn ('sửa ba thư theo đó').",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Sửa một dòng ở bản ghi rồi sửa ba thư theo nó; thư đã gửi thì gửi thư cập nhật.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].title",
+      "quote": "Bộ thư giao trễ đơn giản hơn bạn nghĩ",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề chung chung, không nói cơ chế mà phép so sánh bản tin thời tiết dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Một bản dự báo, nhiều cách đọc'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã. Kiểm bằng python3 datetime: 12/9/2025 là thứ Sáu, 15/9/2025 là thứ Hai, 14/9/2025 là Chủ nhật — khớp với aiLab và với lỗi 'thứ Hai 14/9' trong scenario."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab cho thấy ba thư hoàn chỉnh cùng khớp một bản ghi và scenario minh hoạ đúng lỗi lệch thứ–ngày, nên người học thấy cụ thể vì sao phải đối chiếu.",
+  "giong_van": "Tự nhiên, cụ thể, có so sánh bản tin thời tiết dễ nhớ; phần cuối lặp lại flow và ý chính lặp ở nhiều trường."
+}

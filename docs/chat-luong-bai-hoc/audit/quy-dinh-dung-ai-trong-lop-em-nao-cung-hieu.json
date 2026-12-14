@@ -1,0 +1,111 @@
+{
+  "slug": "quy-dinh-dung-ai-trong-lop-em-nao-cung-hieu",
+  "id": 2036,
+  "unit": "L085-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Học sinh tuyệt đối không được sử dụng AI trong bất kỳ bài làm nào",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi mục nào \"rõ nhất\". Một lệnh cấm tuyệt đối cũng có ranh giới hoàn toàn rõ - em nào cũng biết mình ở bên nào. Lời giải không bác về độ rõ mà bác bằng tiêu chí khác (\"khó thực hiện và không phân biệt việc học với việc gian lận\"), nên người hiểu bài vẫn bảo vệ được phương án này theo đúng tiêu chí câu hỏi nêu: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành tiêu chí mà bài thật sự dạy, ví dụ \"Mục nào vừa rõ ranh giới vừa không chặn việc học?\", hoặc thay nhiễu cấm tuyệt đối bằng một câu cụ thể nhưng đặt sai nhóm (vd. xếp \"nhờ AI viết dàn ý\" vào nhóm được tự do).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cách chia này làm cho quy định phản ánh mục đích bài học thay vì chỉ ngăn chặn công cụ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài - xếp một việc vào nhóm nào - chỉ được nêu. Bài không cho tiêu chí xếp nhóm (việc đó có thay mất kỹ năng mà bài tập đang đo không?), không nói \"ghi rõ đã dùng\" trông ra sao trong bài nộp, và không nói khi nào cách cùng soạn không hiệu quả. Mức 2 ở T2.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nêu câu hỏi xếp nhóm (\"nếu AI làm việc này thì em còn luyện được điều bài tập muốn đo không?\") và một mẫu dòng ghi rõ cách dùng AI trong bài nộp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba nhóm việc thay vì một cấm đoán",
+      "loai": "bien-tap",
+      "vi_sao": "Cả thân bài chỉ có một heading; phần còn lại là chuỗi khối (comparison, aiLab, scenario, flow, list, closing) không có heading nối thành mạch lập luận. Đọc riêng các heading không ra được dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho các bước: vì sao câu chung chung thất bại, vì sao để các em cùng soạn, ai chốt ranh giới, vì sao phải thử rồi sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Hỏi các em đã dùng AI vào việc gì.",
+      "loai": "su-pham",
+      "vi_sao": "Khối list lặp lại gần nguyên văn năm bước của flow ngay trước nó (sections[7]) và của diagram; sau đó đứng sát khối closing, tức hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph thêm góc nhìn mới (ví dụ chỗ hay vướng khi thử với bài thật), hoặc bỏ list và để flow làm phần tóm bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Được nhờ AI giải thích chỗ chưa hiểu; nếu nhờ gợi ý dàn ý phải ghi rõ vào bài",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 77 ký tự trong khi ba nhiễu 39-50 ký tự, và là câu duy nhất có nội dung cụ thể; ba nhiễu đều là khẩu hiệu ngắn, loại được chỉ bằng độ dài (AGENTS.md luật 2 và 6).",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu cũng cụ thể nhưng sai chỗ, vd. \"Được nhờ AI viết đoạn mở bài nếu em tự viết phần thân và ghi rõ vào bài\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì ví dụ giúp trang quy định trông dài và nghiêm túc hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiều nhiễu ở mức loại ngay khi đọc, không phải sai lầm người học thật sự mắc: câu này, \"Chờ tới cuối năm để xem quy định có vấn đề gì không\" (quiz[3].options[0]), \"Dán lên tường và coi như đã xong\" (quiz[3].options[1]). Ngoài ra ở quiz[1] chỉ đáp án đúng không mở bằng \"Vì\", một dấu hiệu hình thức.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn có thật: ví dụ nên do thầy cô tự nghĩ để chuẩn hơn; nên chờ đủ một học kỳ dữ liệu rồi mới sửa; đồng bộ cách mở câu giữa bốn phương án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Phát cho phụ huynh ký tên rồi mới cho học sinh áp dụng",
+      "loai": "quiz",
+      "vi_sao": "Chính lời giải thừa nhận việc này \"có thể hợp lý theo quy chế trường\", nên với câu hỏi \"việc nào nên làm tiếp?\" phương án này đúng một phần; người học ở trường có yêu cầu đó sẽ bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một việc rõ là sai thứ tự, hoặc sửa câu hỏi thành \"việc nào giúp lộ ra chỗ mơ hồ của bản đầu?\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "mỗi em hiểu một kiểu",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm \"mỗi em hiểu một kiểu\" lặp ở explanation, quiz[0].explanation, feynman.intro, comparison và summary.commonMistake; closing cũng nhắc lại keyIdea thay vì thêm góc nhìn (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ cụm này ở một chỗ; ở closing và summary viết câu thêm hệ quả (vd. tranh luận chuyển từ \"em có gian lận không\" sang \"việc này thuộc nhóm nào\").",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài có một tình huống thật (em hỏi nhờ AI sửa chính tả) và aiLab cho thấy rõ prompt có bối cảnh khác prompt chung chung ra sao, kể cả việc AI bịa số điều quy chế.",
+  "giong_van": "Câu ngắn, xưng hô tự nhiên với giáo viên, nhưng thân bài chỉ một heading nên đọc giống chuỗi khối hơn là một mạch giải thích."
+}

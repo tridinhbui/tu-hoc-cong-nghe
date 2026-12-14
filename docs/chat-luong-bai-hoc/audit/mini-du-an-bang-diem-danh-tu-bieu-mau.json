@@ -1,0 +1,89 @@
+{
+  "slug": "mini-du-an-bang-diem-danh-tu-bieu-mau",
+  "id": 2444,
+  "unit": "L126-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Đặt cả hai là bắt buộc để không có dòng trống.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi đặt là bắt buộc thì biểu mẫu không cho gửi khi bỏ trống, nên bước 4 'một dòng thiếu buổi' gửi qua biểu mẫu là không làm được, và tình huống bad_live 'ba người điền thiếu buổi học' cũng không thể xảy ra. Người học làm đúng bước 1 sẽ bị kẹt ở bước thử, hoặc hiểu sai rằng cột Trạng thái là thứ chặn dòng thiếu.",
+      "nguon": null,
+      "de_xuat": "Nói rõ hai lớp: câu bắt buộc chặn dòng thiếu từ biểu mẫu; cột Trạng thái bắt dòng thiếu đến từ đường khác (gõ tay, dán vào, câu không bắt buộc như 'Ghi chú'). Dòng giả thiếu thông tin thì gõ thẳng vào bảng, hoặc để câu Buổi học không bắt buộc khi thử. Sửa bad_live và quiz[2] cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Nhờ AI gợi ý công thức: nếu đủ hai ô thì 'Có mặt', nếu thiếu thì 'Thiếu thông tin'.",
+      "loai": "su-pham",
+      "vi_sao": "Mini dự án dựng một cột tính mà cả bài không có một công thức nào; người học không thấy hình dạng IF/AND/ô trống để đối chiếu với thứ AI đưa, nên bước 'thử bằng dòng giả' là cách duy nhất để biết đúng sai.",
+      "nguon": null,
+      "de_xuat": "Đưa công thức mẫu, vd. =IF(AND(A2<>\"\";B2<>\"\");\"Có mặt\";\"Thiếu thông tin\"), giải thích từng phần, và nói vì sao lỗi thường gặp là quên điều kiện ô trống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "nhờ AI hướng dẫn cách áp công thức cho cả các dòng sắp tới",
+      "loai": "su-pham",
+      "vi_sao": "Callout nêu đúng lỗi nhưng không giải thích cơ chế: biểu mẫu chèn dòng mới vào bảng trả lời nên công thức kéo tay ở cột bên cạnh không theo xuống; cách chữa thường là một công thức mảng đặt ở dòng tiêu đề (ARRAYFORMULA trong Google Sheets) hoặc bảng có cấu trúc. Quiz[3] hỏi đúng điểm này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nói vì sao dòng mới không có công thức và tên kỹ thuật cần hỏi AI (ARRAYFORMULA), để người học kiểm được câu trả lời.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Dựng biểu mẫu hai câu, nối vào một bảng.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước sections[8] chép lại flow sections[4], diagram, summary.formula và keyTakeaways, rồi đứng liền closing (hai khối liệt kê liền nhau không đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph về điều bảng vẫn không bắt được (người điền hộ, gửi hai lần), nối sang bài 4.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba phần ghép lại",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn; sau đó là chuỗi flow - comparison - callout - scenario - list không có heading nào, nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề như 'Cột Trạng thái phải lộ dòng xấu, không che nó' và 'Công thức không tự chạy xuống dòng mới'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Dòng giả thứ ba cố ý bỏ trống buổi học.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi giả định một dòng gửi qua biểu mẫu có ô buổi học trống, trái với flow bước 1 đặt câu này là bắt buộc (xem finding High); ngoài ra flow xếp dòng thiếu buổi ở vị trí thứ hai, không phải thứ ba.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Một dòng bạn gõ tay vào bảng để trống buổi học...' sau khi sửa flow.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống ba nhánh (dùng thật luôn, bỏ qua ô trống ở dòng mới, để sót dòng giả) dạy đúng ba lỗi thật của một bảng tự điền.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ thầy Bình cụ thể; nhưng thiếu heading và bài 'mini dự án' giao toàn bộ phần kỹ thuật cho AI."
+}

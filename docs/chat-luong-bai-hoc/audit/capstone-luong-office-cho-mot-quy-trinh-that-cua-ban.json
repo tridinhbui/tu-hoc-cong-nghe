@@ -1,0 +1,122 @@
+{
+  "slug": "capstone-luong-office-cho-mot-quy-trinh-that-cua-ban",
+  "id": 2479,
+  "unit": "L129-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[2].label",
+      "quote": "Bật và giám sát",
+      "loai": "su-pham",
+      "vi_sao": "Flow đặt bước 'Bật và giám sát' TRƯỚC 'Cảnh báo và dự phòng', tức là bật luồng thật khi chưa có cảnh báo - trái với diagram, summary.formula ('thử ba ca → cảnh báo + dự phòng') và đáp án quiz[1] ('Vẽ sơ đồ, thử, đặt cảnh báo, bàn giao'). Người học làm theo flow sẽ có giai đoạn đầu luồng hỏng im lặng, đúng giai đoạn dễ hỏng nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi thứ tự hai bước (cảnh báo và người dự phòng trước, rồi bật và giám sát), hoặc gộp cảnh báo vào bước 'Dựng và thử'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài cuối không dạy thêm gì mới",
+      "loai": "su-pham",
+      "vi_sao": "Bài tự nhận không dạy gì mới nhưng quiz[7] chấm khái niệm 'một lần lỗi thử' để kết luận bàn giao xong - Bài 19 (giao-luong-cho-dong-nghiep-ban-ghi-mot-trang) chỉ dạy 'một người chưa biết luồng đọc thử'. Ở bài này khái niệm chỉ xuất hiện như một cụm trong sections[4].steps[4].detail và keyTakeaways, không nói lỗi thử là gì, gây lỗi thế nào cho an toàn, ai làm.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn (sau flow, không chèn trước scenario thì phải đặt sau nó) mô tả diễn tập lỗi: cố ý làm hỏng ở bản thử (đổi tên tệp mẫu), để người tiếp quản tự tìm và sửa theo bản ghi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Sơ đồ cho thấy luồng đi đâu; bản ghi thêm lý do, cách tắt và người liên hệ",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nói bản ghi bàn giao chứa gì (chỉ 'bản ghi một trang'); 'cách tắt' và 'người liên hệ' chỉ có trong khối aiLab nằm ở mục gập. Được dạy ở Bài 19 nên chấp nhận được như câu ôn, nhưng bài tổng kết không nhắc lại để người học nối.",
+      "nguon": null,
+      "de_xuat": "Một câu trong sections[3] hoặc comparison nhắc sáu mục của bản ghi (làm gì, khi nào, dữ liệu, ai bị ảnh hưởng, cách tắt, người liên hệ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bản đồ của cả chặng",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn, không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2). Cả phần flow, comparison, callout, scenario nằm dưới một nhãn.",
+      "nguon": null,
+      "de_xuat": "Tách thành 2-3 heading mệnh đề, vd. 'Mỗi bước sau chặn một kiểu hỏng của bước trước' trước flow, 'Khác biệt chỉ lộ ra khi bạn vắng mặt' trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Luồng thật là cả chuỗi: sơ đồ, thử, cảnh báo, bản ghi, không chỉ các bước kéo thả.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một chuỗi 'sơ đồ - thử - cảnh báo - bản ghi' lặp ở whyItMatters, lead, diagram, flow, comparison, keyTakeaways, summary.keyIdea, summary.formula và closing[0]; không trường nào thêm góc nhìn mới (vì sao thứ tự này, bước nào hay bị bỏ nhất).",
+      "nguon": null,
+      "de_xuat": "Giữ chuỗi ở flow; viết lại keyIdea/closing để nói hệ quả, vd. mỗi bước bị bỏ tương ứng một kiểu hỏng trong scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Chọn quy trình nhỏ, lặp lại, có người duyệt và tệp.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: flow liệt kê việc ở mỗi bước nhưng không nói vì sao bước trước phải xong trước bước sau, hay lỗi nào lọt nếu bỏ bước. Lý do chỉ nằm rải trong quiz[1].explanation.",
+      "nguon": null,
+      "de_xuat": "Đưa lập luận 'sơ đồ đi trước để lộ ca khó, thử trước khi bật để lỗi còn rẻ...' từ quiz[1].explanation vào một paragraph sau flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[6].options[3]",
+      "quote": "Hạn đặt theo giờ bạn thấy tiện nhất cho mình",
+      "loai": "quiz",
+      "vi_sao": "Một số nhiễu gần như tự loại (người hiểu hay không đều loại được): cùng loại với 'Quy trình lớn nhất của công ty, để gây ấn tượng với sếp' (quiz[0]), 'Dựng lại luồng mỗi tháng cho mới' (quiz[5]), 'Không đặt hạn, chờ tới khi người duyệt nhớ ra' (quiz[6]). Câu còn lại thành hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Đặt hạn bằng số giờ tròn, tính cả cuối tuần' (Bài 6 nêu đúng lỗi này).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[7].options[2]",
+      "quote": "Khi người tiếp quản tự xử lý được một lần lỗi thử theo bản ghi",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài nhất duy nhất ở quiz[0], quiz[3], quiz[7] và openingOptions (82 ký tự so với 52-64); quiz[0] và quiz[3] lệch hơn 20% so với trung bình (luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng chính sai lầm của nó thay vì cắt đáp án đúng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise. Đã dò đồ thị scenario: s1→bad_drag|s2, s2→bad_real|s3, s3→good|bad_nodoc; mọi nhánh kết thúc, không vòng."
+    },
+    {
+      "where": "sections[8] aiLab",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mỗi part có đúng một phương án good; responses đủ ba mức."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario xuyên suốt từ sơ đồ tới bàn giao cho thấy hậu quả cụ thể của từng bước bị bỏ (bảy đơn mắc kẹt, kế toán ghi nhầm, ba tuần ghi tay) và khớp nội dung Bài 16-19.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng giọng tóm tắt-liệt kê và lặp cùng một chuỗi bốn bước ở gần mười chỗ; chỉ một heading dạng nhãn."
+}

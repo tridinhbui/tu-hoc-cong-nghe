@@ -1,0 +1,122 @@
+{
+  "slug": "phong-kham-khong-dan-ho-so-benh-nhan-vao-ai",
+  "id": 2195,
+  "unit": "L101-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[5].responses[1].text",
+      "quote": "(Chưa dùng chỗ trống nên AI viết luôn cho anh Hùng",
+      "loai": "dap-an",
+      "vi_sao": "responses[1] có requires ['who'], và AiLabBlock.tsx (dòng 82) chọn phản hồi đầu tiên mà mọi requires đều là phương án tốt - tức là phản hồi này hiện ra đúng khi người học ĐÃ chọn '{tên}, {giờ}' cho phần Người nhận nhưng sai ở Bối cảnh hoặc Khuôn dạng. Lời phản hồi lại nói ngược: 'Chưa dùng chỗ trống nên AI viết luôn cho anh Hùng'. Người học làm đúng phần quan trọng nhất bị bảo là đã lộ tên thật.",
+      "nguon": null,
+      "de_xuat": "Viết lại responses[1] cho khớp lựa chọn: tin có {tên}, {giờ} nhưng kèm lời hỏi thăm bệnh tình hoặc chi tiết lấy từ ghi chú ca khám, và chú thích '(Đã dùng chỗ trống cho tên, nhưng ghi chú ca khám hoặc lời hỏi thăm bệnh tình vẫn đưa tình trạng người bệnh ra ngoài.)'",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Chụp được, nếu cắt bớt phần đầu tờ giấy chỉ để lại tên thuốc",
+      "loai": "quiz",
+      "vi_sao": "Nếu ảnh chỉ còn tên thuốc thì không còn gì nhận ra người bệnh - và bài kế tiếp (phong-kham-thay-ten-that-bang-ma-truoc-khi-nho-ai) dạy đúng cách này: bỏ định danh, giữ phần cần cho việc rồi mới nhờ AI. Lời giải chỉ bác bằng 'cắt một góc chưa chắc che hết', tức là phương án đúng khi làm cẩn thận. Người hiểu bài bảo vệ được phương án này; lý do thật để không nhờ AI đọc chữ kê đơn (AI đọc nhầm tên thuốc là rủi ro an toàn, nên hỏi người kê đơn) không nằm trong đáp án.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu để nó còn một định danh (ví dụ 'Chụp được, nếu che tên nhưng để lại mã hồ sơ và ngày khám'), hoặc đổi lý do của đáp án đúng sang rủi ro AI đọc nhầm tên thuốc và việc phải hỏi người kê đơn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Hai người viết yêu cầu \"tóm ghi chú một ca khám gồm tên, lý do, hẹn lại\" mà không dán gì thật.",
+      "loai": "su-pham",
+      "vi_sao": "Nhu cầu ban đầu là tóm một ghi chú thật; câu mẫu không chứa ghi chú thì AI không có gì để tóm, chỉ trả về một khung. Câu mở đầu cũng đưa 'nhờ AI với câu mẫu' làm lời giải cho việc tóm ghi chú. Bài không nói phải làm gì với nhu cầu tóm thật (tự tóm, dùng công cụ được phòng khám duyệt, hay ẩn danh như bài sau), nên người học dễ thấy lời khuyên không dùng được và quay lại dán.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: câu mẫu giải quyết việc soạn tin; còn tóm ghi chú thật thì tự tóm theo khung AI gợi ý, hoặc hỏi quản lý công cụ nào được phép, hoặc ẩn danh trước (bài sau).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.action",
+      "quote": "Liệt kê 5 loại thông tin ở quầy của bạn mà không bao giờ dán vào AI.",
+      "loai": "ky-thuat",
+      "vi_sao": "'Không bao giờ' mâu thuẫn với quiz[4] của chính bài: quản lý quyết định công cụ AI nào được nhận loại dữ liệu nào - tức có thể có công cụ được phòng khám duyệt (hợp đồng doanh nghiệp, triển khai nội bộ). Câu 'Dán vào ô chat là gửi ra ngoài phòng khám' (keyTakeaways[1]) cũng đúng với công cụ đám mây công cộng chứ không với mọi công cụ.",
+      "nguon": null,
+      "de_xuat": "Giới hạn rõ: 'không dán vào công cụ AI chưa được phòng khám cho phép'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Tình huống một: dán ghi chú ca khám để tóm.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa 'ba tình huống suýt lộ' nhưng ba tình huống chỉ được kể mỗi cái nửa câu trong một paragraph; vì sao dán vào là rủi ro (dữ liệu có thể được lưu, người xem lại, dùng để cải thiện mô hình; tên cộng mã hồ sơ cộng giờ khám ghép lại ra người) chỉ được nêu, không giải thích. Cả bài có một heading.",
+      "nguon": null,
+      "de_xuat": "Tách mỗi tình huống thành một heading-mệnh đề và một paragraph: điều gì rời phòng khám, ai có thể thấy, vì sao che một phần không đủ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì mỗi lần dán đều bị công cụ AI tính phí thêm cho phòng khám",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của quiz[3] ('lần đầu AI chưa quen', 'từ lần thứ hai mới bị coi là rò rỉ', 'tính phí thêm') không phải sai lầm người học thật sự mắc nên bị loại ngay, câu hỏi thành một lựa chọn hiển nhiên.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì một lần thì xoá cuộc trò chuyện ngay sau đó là đủ' hoặc 'Vì một lần với dữ liệu ít thì không ai nhận ra người bệnh'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "AI giúp phần chữ, còn thông tin người bệnh ở lại với phòng khám.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing gần trùng summary.keyIdea ('AI nhận phần chữ chung, còn thông tin thật của người bệnh ở lại trong phòng khám.'). list sections[9] chép lại bốn bước của flow sections[4] và đứng liền closing - hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Viết closing bằng góc nhìn mới (ví dụ: câu mẫu dùng lại được cho hàng chục người, nên làm đúng một lần là đỡ cả tháng); bỏ hoặc thay list sections[9].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "hỏi quản lý xem việc đọc chữ khó nên chuyển cho ai",
+      "loai": "bien-tap",
+      "vi_sao": "quiz[1].explanation nói 'Chữ khó đọc thì hỏi người kê đơn' - hai chỗ cho hai người nhận khác nhau cho cùng một việc.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: chữ khó đọc thì hỏi người kê đơn; quản lý chỉ cần hỏi khi chưa biết liên hệ ai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise. Đã đọc AiLabBlock.tsx dòng 82: phản hồi là responses đầu tiên có mọi requires là phương án tốt; responses[1] (requires who) hiện ra khi người học đã chọn chỗ trống {tên}, {giờ}."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phong-kham-thay-ten-that-bang-ma-truoc-khi-nho-ai",
+      "noi_dung": "Bài kia dạy bỏ định danh rồi mới nhờ AI (thay tên bằng mã, bỏ cột không cần); bài này coi 'cắt phần đầu tờ đơn, chỉ để lại tên thuốc' là sai, chỉ với lý do 'chưa chắc che hết'."
+    }
+  ],
+  "diem_manh": "Ba tình huống lễ tân rất thật, và cách thay bằng câu mẫu {tên}, {giờ} là một thói quen cụ thể người học áp dụng được ngay.",
+  "giong_van": "Câu ngắn, ấm, ví dụ đọc phiếu khám giữa quán cà phê dễ nhớ; tiêu đề khối feynman ('Không dán hồ sơ người bệnh đơn giản hơn bạn nghĩ') hơi gượng và nội dung thân bài mỏng so với lời hứa của tiêu đề."
+}

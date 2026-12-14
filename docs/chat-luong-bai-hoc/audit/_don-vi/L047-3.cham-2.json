@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "quan-tri-rui-ro-nha-cung-cap-dich-vu",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Không có mã; ý chính đúng và kịch bản 90 ngày/9 tháng nhất quán, nhưng cơ chế (vì sao dịch vụ riêng khó rời, cách ước lượng thời gian chuyển) chỉ được nêu, thân bài mỏng và lặp nguyên văn (lead = whyItMatters, callout = quiz[0].explanation). Quiz có nhiễu cũng đúng (quiz[2] lời giải tự nhận ba phương án kia đều làm con số đổi; quiz[3] lớp trừu tượng và đội đa nền tảng cũng là chi phí thật) và quiz[4] lời giải gọi theo vị trí \"Hai lựa chọn giữa\"."
+  }
+]

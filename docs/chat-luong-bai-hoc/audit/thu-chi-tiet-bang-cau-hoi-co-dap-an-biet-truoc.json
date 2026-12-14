@@ -1,0 +1,106 @@
+{
+ "slug": "thu-chi-tiet-bang-cau-hoi-co-dap-an-biet-truoc",
+ "id": 2408,
+ "unit": "L122-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[5].parts[1].options[1].text",
+   "quote": "Nếu tài liệu không nói, hãy trả lời là tài liệu không nêu.",
+   "loai": "su-pham",
+   "vi_sao": "Phương án 'good' gợi sẵn đáp án mong đợi cho câu thử điều không có, mâu thuẫn với flow bước 2 'không gợi ý đáp án trong câu hỏi' và với callout 'Công cụ dám nói tài liệu không nêu là dấu hiệu tốt'. Câu không gợi ý (phương án bị đánh là xấu) mới đo được công cụ có tự bịa hay không; người hiểu bài bảo vệ được phương án ấy - nhiễu cũng đúng.",
+   "nguon": null,
+   "de_xuat": "Hoặc đổi feedback: câu không gợi ý dùng để ĐO, câu có lối thoát dùng khi LÀM VIỆC thật; hoặc tách thành hai phần riêng cho hai mục đích.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].lines[0]",
+   "quote": "Năm câu đã biết đáp án cho bạn một tỉ lệ đúng thật và chỗ công cụ hay sai.",
+   "loai": "ky-thuat",
+   "vi_sao": "Năm câu là mẫu rất nhỏ: 3/5 hay 5/5 dao động mạnh theo việc chọn câu, nên 'tỉ lệ đúng thật' / 'con số thật' (whyItMatters) là quá đơn giản hoá không báo trước giới hạn. Flow bước 5 có giảm nhẹ ('vẫn kiểm điều quan trọng') nhưng không nói vì sao.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: năm câu cho tín hiệu thô để loại công cụ tệ, không đủ để chứng minh công cụ tốt; thêm câu khi phải quyết định cho cả phòng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].explanation",
+   "quote": "Nếu tài liệu là bản bạn đưa thì không có bản khác để công cụ dùng.",
+   "loai": "ky-thuat",
+   "vi_sao": "Công cụ dựa trên mô hình ngôn ngữ còn dùng kiến thức sẵn có hoặc tìm web, và đó chính là nguồn hay gây sai số kiểu này (14 ngày là mức phép năm cho nghề nặng nhọc, độc hại theo Bộ luật Lao động). Phân loại 'Sai' vẫn đúng, nhưng lý do bác nhiễu là sai cơ chế.",
+   "nguon": null,
+   "de_xuat": "Viết: 'Công cụ có thể trộn kiến thức chung vào, nhưng câu hỏi là về tài liệu này, nên khác tài liệu là sai'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].explanation",
+   "quote": "Công cụ không học riêng từ câu hỏi của bạn.",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định tuyệt đối: một số công cụ có tính năng nhớ giữa các phiên, vì vậy chính bài phải dặn 'một phiên sạch' ở flow bước 2.",
+   "nguon": null,
+   "de_xuat": "Viết: 'Trong một phiên thử, câu hỏi của bạn không làm công cụ giỏi lên về tài liệu'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Năm câu nên chuẩn bị",
+   "loai": "su-pham",
+   "vi_sao": "Một heading duy nhất, dạng nhãn; thân bài chỉ một paragraph. Cơ chế vì sao con số, ngày, tên riêng hay sai (keyTakeaways[1]) không được giải thích ở đâu.",
+   "nguon": null,
+   "de_xuat": "Thêm heading-mệnh đề và paragraph nói vì sao công cụ trả lời trôi chảy cả khi sai, và vì sao chi tiết số là chỗ dễ lệch.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "openingOptions[3]",
+   "quote": "Xem trả lời có trích dẫn, vì có trích dẫn thì chắc chắn là luôn đúng",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu dạng rơm ('chắc chắn là luôn đúng') loại ngay khi đọc; ngoài ra đáp án đúng của câu mở đầu và practicePrompt đều là phương án ngắn nhất duy nhất.",
+   "nguon": null,
+   "de_xuat": "Viết nhiễu thành sai lầm thật: 'Xem trả lời có trích dẫn số trang, vì có trang là đã đọc đúng chỗ'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[0].text",
+   "quote": "Công cụ đọc tài liệu trả lời nghe rất chắc chắn, kể cả khi sai.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng whyItMatters 'Công cụ đọc tài liệu trả lời rất tự tin, kể cả khi sai.'; comparison lại lặp ý của explanation câu mở đầu.",
+   "nguon": null,
+   "de_xuat": "Viết lại lead để thêm góc nhìn mới (vd. mở bằng tình huống 14 ngày phép).",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "quiz[2]",
+   "ket_qua": "khop",
+   "ghi_chu": "Tính lại: 3/5 = 60%, (3+1)/5 = 80%, 2/5 = 40% - khớp chú thích lời giải."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Phân loại đúng/sai/bịa và câu thử điều tài liệu không nêu là công cụ thực hành cụ thể, có aiLab cho thấy rõ công cụ bịa '30 ngày' khi bị hỏi điều không có.",
+ "giong_van": "Câu ngắn, ví dụ quy chế nghỉ phép gần gũi; thân bài mỏng, vài ý lặp giữa lead, whyItMatters và comparison."
+}

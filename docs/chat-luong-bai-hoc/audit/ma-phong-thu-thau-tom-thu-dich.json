@@ -1,0 +1,133 @@
+{
+  "slug": "ma-phong-thu-thau-tom-thu-dich",
+  "id": 1337,
+  "unit": "L043-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lợi ích kia đều có thật. Lợi ích đầu là lợi ích duy nhất một bản dựng thử không cho được",
+      "loai": "quiz",
+      "vi_sao": "Hai lỗi: (1) gọi đáp án theo vị trí ('Lợi ích đầu') trong khi đáp án đúng đang ở index 3 - người học sẽ trỏ vào 'phương án dự phòng sẵn sàng'; (2) câu hỏi 'Vì sao ... đáng giá hơn một bản dựng thử?' không giới hạn, lời giải tự nhận ba nhiễu đều có thật, và 'phương án dự phòng sẵn sàng' hay 'so sánh chất lượng thực tế' cũng là thứ bản dựng thử không cho được - nhiễu cũng đúng. Bản EN có cùng hai lỗi ('The first is the one').",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung và đổi câu hỏi thành 'Lợi ích nào bản dựng thử không cho được và trực tiếp làm ước lượng chuyển đổi đáng tin?', hoặc thay ba nhiễu bằng ý sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Nguyên nhân đầu là quy luật",
+      "loai": "quiz",
+      "vi_sao": "Gọi đáp án theo vị trí trong quiz.explanation; hiện trùng index 0 chỉ do thứ tự đảo lúc dựng, sẽ trỏ sai ngay khi cân lại thứ tự. Bản EN viết 'The first is the rule'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Đếm chỉ phần khoá trong mã là quy luật...'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì lớp dày cần được cập nhật mỗi khi nhà cung cấp phát hành tính năng mới",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao lớp ngăn cách nên mỏng' không giới hạn; chi phí bảo trì lớp dày và độ khó đọc (quiz[1].options[0]) đều là lý do thật, và callout của chính bài nêu 'mỏng tới mức đọc hết trong năm phút' như một giá trị. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'lý do gốc khiến lớp dày luôn sai' hoặc thay nhiễu bằng một hiểu lầm thật (ví dụ 'lớp mỏng giúp đổi nhà cung cấp không cần sửa gì').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Khoá theo dữ liệu",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất ở cả 7/7 câu (5 quiz, practicePrompt, câu mở đầu), có câu 17 ký tự cạnh 75-87 ký tự: chọn phương án ngắn nhất đạt 100% mà không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Mỗi câu viết lại ít nhất hai nhiễu ngắn hơn hoặc ngang đáp án, theo luật 2 và 6, không cắt đáp án.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Chi phí rời đi lớn dần theo mỗi tuần tích hợp, và lớn nhanh nhất ở giai đoạn đầu",
+      "loai": "ky-thuat",
+      "vi_sao": "'Lớn nhanh nhất ở giai đoạn đầu' không có cơ chế được giải thích và đi ngược chính bài: khoá theo dữ liệu (loại đắt nhất) lớn theo khối lượng dữ liệu tích luỹ, tức là theo thời gian dùng.",
+      "nguon": null,
+      "de_xuat": "Nói rằng hình dạng dữ liệu được quyết định ở giai đoạn đầu, còn khối lượng cần chuyển thì lớn dần theo thời gian.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Rồi việc chuyển trễ gấp năm lần dự kiến vì hai loại kia",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số 'gấp năm lần' được nêu như quy luật mà không có nguồn hay ghi là minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Ghi 'thường trễ gấp nhiều lần' hoặc nói rõ là ví dụ.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Nó tốn gấp mười và luôn sai",
+      "loai": "ky-thuat",
+      "vi_sao": "'Luôn sai' và 'gấp mười' là khẳng định tuyệt đối không có căn cứ; lớp trừu tượng dày có chỗ đúng (ví dụ chuẩn mở như API tương thích S3).",
+      "nguon": null,
+      "de_xuat": "Viết 'thường tốn gấp nhiều lần và hay sai'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một đội tích hợp dịch vụ gửi thông báo trong ba tuần",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ và scenario đều chung chung, không gọi tên một công nghệ thật nào (chuẩn giao thức hàng đợi, định dạng xuất phổ thông, API tương thích) nên người học không biết 'hình dạng phổ thông' cụ thể là gì.",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ định dạng/giao thức cụ thể cho bản sao dữ liệu và lớp mỏng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "slug",
+      "quote": "ma-phong-thu-thau-tom-thu-dich",
+      "loai": "bien-tap",
+      "vi_sao": "Slug còn từ bài tài chính cũ (phòng thủ thâu tóm thù địch), không khớp tiêu đề 'Phòng thủ trước việc bị khoá vào một nhà cung cấp'; hiện trên URL.",
+      "nguon": null,
+      "de_xuat": "Ghi tồn đọng: đổi slug cần chuyển hướng và giữ tiến độ người học, không đổi trong đợt sửa nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[2].options[0]",
+      "quote": "It creates a standby option ready",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN bị cắt cụt, sai ngữ pháp; đồng thời làm phương án này ngắn nhất.",
+      "nguon": null,
+      "de_xuat": "Dịch đủ: 'It creates a standby option ready if the main vendor has an incident'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân ba loại khoá theo độ khó gỡ và giải thích vì sao phép tìm trong mã chỉ thấy loại rẻ nhất, rồi scenario đi qua đúng ba biện pháp theo thứ tự.",
+  "giong_van": "Heading là mệnh đề dẫn lập luận, câu tự nhiên; vài khẳng định tuyệt đối ('luôn sai', 'gấp năm lần') và slug cũ còn sót."
+}

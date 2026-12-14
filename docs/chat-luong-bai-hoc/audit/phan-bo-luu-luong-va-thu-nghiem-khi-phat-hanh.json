@@ -1,0 +1,152 @@
+{
+  "slug": "phan-bo-luu-luong-va-thu-nghiem-khi-phat-hanh",
+  "id": 1523,
+  "unit": "L068-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[10].solution",
+      "quote": "ket_luan = \"đáng kể\" if chenh > nhieu else \"nằm trong nhiễu\"",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài tập dạy quy tắc 'chênh lệch lớn hơn MỘT lần đo A/A thì đáng kể'. Khi không có khác biệt thật, chênh A/B và chênh A/A là hai mẫu cùng phân phối, nên quy tắc này báo 'đáng kể' khoảng 50% số lần; mô phỏng 4.000 lần (p = 62%, 2.000 người/nhóm) cho P(|AB| > |AA|) = 0,49, và ngay cả gấp đôi nhiễu vẫn 0,29. Bài về đọc kết quả lại dạy một phép đọc có tỉ lệ báo động giả gấp mười lần mức 5% nó nhắc tới.",
+      "nguon": null,
+      "de_xuat": "Dùng A/A để kiểm hệ thống chia nhóm và ước lượng phương sai, còn kết luận thì so chênh lệch với sai số chuẩn/khoảng tin cậy ở đúng cỡ mẫu của thử nghiệm (như bài thu-nghiem-a-b làm bằng kiểm định z); sửa exercise cho phù hợp.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Con số đó là mức nhiễu nền, và mọi chênh lệch nhỏ hơn nó đều vô nghĩa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Một lần đo A/A không phải 'mức nhiễu': nhiễu phụ thuộc cỡ mẫu và thời gian chạy. application.message bảo để A/A 'một ngày' rồi dùng làm ngưỡng cho thử nghiệm hai tuần, và sections[12].nodes.het.text kết luận 'vượt xa nhiễu nền, nên bạn tin' từ một mẫu A/A. Cỡ mẫu, sai số chuẩn, khoảng tin cậy không được dạy ở đâu trong bài.",
+      "nguon": null,
+      "de_xuat": "Nói rõ A/A phải cùng cỡ mẫu/thời gian với thử nghiệm thật và cho một phân phối chứ không phải một con số; thêm đoạn giải thích sai số giảm theo căn bậc hai cỡ mẫu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Chưa, phải chờ đủ một chu kỳ bảy ngày để loại bỏ ảnh hưởng của ngày trong tuần",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Kết luận được chưa?' và phương án này trả lời 'Chưa' với một lý do đúng; explanation tự thừa nhận 'Chu kỳ bảy ngày và cỡ mẫu đều là điều kiện cần thật'. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một lý do sai (vd. 'Rồi, vì 2% đã vượt khoảng dao động trong ngày hôm qua'), hoặc sửa câu hỏi thành 'Thông tin nào cần biết TRƯỚC TIÊN'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia đều là lý do thật để chạy lâu hơn",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao dừng thử nghiệm ngay khi thấy kết quả có ý nghĩa là sai?' không giới hạn; hiệu ứng mới lạ giảm dần (options[0]) và người dùng ít hoạt động chưa được tính (options[3]) đều là lý do thật khiến dừng sớm là sai, và lời giải tự nhận như vậy.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Lỗi PHƯƠNG PHÁP nào khiến dừng ngay khi thấy có ý nghĩa là sai?', hoặc thay các nhiễu bằng nhận định sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao dừng thử nghiệm ngay khi thấy kết quả có ý nghĩa là sai?",
+      "loai": "su-pham",
+      "vi_sao": "'Ý nghĩa thống kê', 'mức ý nghĩa' được dùng ở quiz[3], practicePrompt, exercise (5%) và chart mà thân bài không giải thích; phân biệt 'không có ý nghĩa ≠ không có khác biệt' mà practicePrompt chấm chỉ có trong closing.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn định nghĩa mức ý nghĩa bằng trực giác (tỉ lệ báo động giả chấp nhận được) trước list sections[6].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Lựa chọn “Tính độ lệch chuẩn…” đo được dao động theo thời gian nhưng không đo được dao động do chia nhóm",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với phương án lịch sử 30 ngày, nhưng câu hỏi gọi A/A là 'cách rẻ nhất' trong khi sai số do chia nhóm tính được trực tiếp từ phương sai theo người dùng mà không cần chạy thêm thử nghiệm nào; bài không nhắc cách đó.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Cách nào kiểm được cả hệ thống chia nhóm lẫn mức dao động?' hoặc nêu cách tính sai số chuẩn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao theo dõi mười lăm chỉ số cùng lúc là cách đọc sai?",
+      "loai": "quiz",
+      "vi_sao": "Chính quiz[2].explanation và sections[7] nói vẫn theo dõi các chỉ số kia để bắt tác dụng phụ; cái sai là tuyên bố thắng lợi theo bất kỳ chỉ số nào, không phải việc theo dõi.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi: 'Vì sao kết luận theo bất kỳ chỉ số nào trong mười lăm chỉ số là cách đọc sai?'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Nhìn đủ lâu thì có ý nghĩa",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample không có ví dụ thật; description chép lại sections[6].items[0]. Cùng bài sections[2].text trùng explanation câu mở đầu, summary.keyIdea trùng subtitle.",
+      "nguon": null,
+      "de_xuat": "Dùng một ví dụ có nguồn hoặc ghi rõ là minh hoạ; viết lại các câu trùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Gắn nhóm theo người dùng",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn ('Gắn nhóm theo người dùng', 'Chọn chỉ số quyết định', 'Việc phải làm trước tiên'), đọc riêng không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. 'Chia theo yêu cầu làm hỏng chỉ số theo phiên'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Nhiễu 0, cả hai thử nghiệm 'đáng kể', xác suất 0 - trượt như mong muốn."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput (1.2; 0.9 nằm trong nhiễu; 2.6 đáng kể; 0.54). Đầu ra khớp nhưng quy tắc quyết định sai, xem finding Critical."
+    },
+    {
+      "where": "sections[11] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "100*(1-(1-p/100)^x) đúng công thức, 15 chỉ số ở 5% ra 53,7%."
+    },
+    {
+      "where": "mô phỏng A/A vs A/B (scratchpad sim_aa.py)",
+      "ket_qua": "khop",
+      "ghi_chu": "Dưới giả thuyết không, P(|AB|>|AA|)=0,49, P(|AB|>2|AA|)=0,29."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "thu-nghiem-a-b",
+      "noi_dung": "Bài 85 đọc kết quả bằng kiểm định z ở cỡ mẫu đã chốt ('khác biệt có vượt khỏi nhiễu không (thống kê)'); bài này dạy so với một lần đo A/A, hai phương pháp cho kết luận khác nhau."
+    },
+    {
+      "slug": "doc-bieu-do-chi-so-tin-hieu-va-nhieu",
+      "noi_dung": "Bài 1215 lặp lại cùng khẳng định 'chia hai nhóm cùng một phiên bản để đo nhiễu nền: con số đó là ngưỡng dưới', nên mang cùng lỗi phương pháp."
+    }
+  ],
+  "diem_manh": "Phần so sánh bội có công thức thật, biểu đồ kéo được mức ý nghĩa, và bài tập tính ra đúng 0,54.",
+  "giong_van": "Rõ, câu ngắn, nhưng heading là nhãn và một số câu chép nguyên văn giữa callout, câu mở đầu và realWorldExample."
+}

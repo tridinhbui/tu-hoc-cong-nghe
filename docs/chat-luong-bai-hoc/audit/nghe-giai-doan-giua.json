@@ -1,0 +1,124 @@
+{
+  "slug": "nghe-giai-doan-giua",
+  "id": 391,
+  "unit": "L036-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Chuyên môn hẹp và diện rộng ở giai đoạn này nên cân bằng ra sao?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections), keyTakeaways và summary không nói gì về cân bằng sâu - rộng; khái niệm chỉ xuất hiện trong explanation của chính câu này.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài về hình dạng sâu một mảng, đủ rộng để nối các mảng, hoặc thay câu hỏi bằng nội dung bài có dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Một năm trôi qua mà không có quyết định nào bạn thấy khó",
+      "loai": "quiz",
+      "vi_sao": "Tiêu chí phân biệt chững lại thật với đổi hình dạng công việc là đáp án được chấm nhưng không xuất hiện trong sections; chỉ có ở keyTakeaways và application.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (sau đoạn \"Công việc đổi trước, cách đo đổi sau\") một đoạn nêu tiêu chí độ khó của quyết định và vì sao nó đo được chững lại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Công ty có lộ trình rõ ràng để bạn quay lại vai trò kỹ thuật nếu thấy không phù hợp",
+      "loai": "quiz",
+      "vi_sao": "Khả năng quay lại vai kỹ thuật là điều đáng cân nhắc thật khi nhận vai quản lý, và explanation không nói vì sao nó không nên đứng trước; ý \"quản lý là nghề khác\" chỉ được ngụ ý qua scenario và nêu ở keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Explanation nói vì sao câu hỏi \"mình có muốn làm việc đó hằng ngày\" phải đi trước câu hỏi về đường lui; thêm một câu trong thân bài nêu quản lý là nghề khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "thường mất cảm giác về chi phí thật của một quyết định trong khoảng một tới hai năm",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số một tới hai năm được nêu như dữ kiện ở callout, quiz[1].explanation và keyTakeaways mà không có nguồn hay ghi là ước lượng kinh nghiệm.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ đây là ước lượng kinh nghiệm hoặc dẫn nguồn; bỏ con số khỏi keyTakeaways nếu không có căn cứ.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "chỉ là công việc đã đổi hình dạng mà cách đo vẫn giữ nguyên",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý \"bận hơn mà tiến bộ chậm, thật ra công việc đổi hình dạng\" lặp ở whyItMatters, explanation, paragraph, summary.keyIdea, closing và scenario bad_count; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Để closing nêu hệ quả hành động (đổi thước thế nào) thay vì nhắc lại chẩn đoán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Công việc đổi trước, cách đo đổi sau",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và một paragraph giải thích; phần giữ chuyên môn nằm trong callout, phần quản lý nằm trong scenario, phần sâu - rộng không có. Mạch lập luận dừng sau chẩn đoán, chưa có cơ chế đo mới và giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và đoạn cho \"đo bằng việc chạy được nhờ bạn\" và \"giữ một phần việc thật\", mỗi đoạn có vì sao và khi nào không áp dụng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].nodes.s2.choices[1].label",
+      "quote": "Từ chối và quay về đếm số dòng mã mỗi tuần",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn sai ở nhánh hai là hình nộm, người học loại ngay; scenario chỉ có hai quyết định nhị phân nên dễ đoán đáp án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một lựa chọn hấp dẫn thật, ví dụ nhận quản lý nhưng hẹn thử sáu tháng, để phân biệt động cơ với hình thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Giữ một phần việc thật mình vẫn tự làm, dù nhỏ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 46 ký tự so với ba nhiễu 84-87 ký tự - phương án ngắn duy nhất, lệch dải luật 6; quiz[0], quiz[3], quiz[4] cũng có đáp án 41-44 ký tự bên cạnh nhiễu 75-88.",
+      "nguon": null,
+      "de_xuat": "Viết dài các nhiễu ngắn hoặc rút nhiễu dài để bốn phương án cùng dải ±20%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Giai đoạn giữa nghề hiếm khi được mô tả rõ, nên nhiều người đi qua nó với cảm giác mơ hồ rằng có gì đó đang không ổn với mình.",
+      "loai": "bien-tap",
+      "vi_sao": "Lead không nêu bài sẽ trả lời câu hỏi gì; chung chung và trùng ý whyItMatters.",
+      "nguon": null,
+      "de_xuat": "Viết lead nêu ba câu hỏi bài trả lời: đo thế nào, giữ kỹ thuật ra sao, quản lý có phải bậc tiếp theo không.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Người rời hoàn toàn khỏi việc viết mã thường mất cảm giác về chi phí thật của một quyết định trong khoảng một tới hai năm — có nghiên cứu hay nguồn nào cho mốc một tới hai năm không, hay chỉ là ước lượng kinh nghiệm?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chẩn đoán \"thước đo cũ báo sai khi công việc đổi hình dạng\" rõ và có chart minh hoạ ghi rõ là số liệu minh hoạ, cộng với hành động đo cụ thể (liệt kê việc chạy được nhờ bạn).",
+  "giong_van": "Tự nhiên, câu vừa phải, nhưng thân bài mỏng so với các trường phụ và cùng một chẩn đoán được nhắc lại gần nguyên văn ở nhiều vị trí."
+}

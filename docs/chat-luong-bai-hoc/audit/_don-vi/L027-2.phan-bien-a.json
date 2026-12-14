@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "dam-phan-tang-luong-o-cong-ty-hien-tai",
+    "where": "quiz[1].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Chính bài dùng lập luận của phương án nhiễu này để giải thích vì sao viện dẫn chi phí sinh hoạt thất bại: nút 'chi-phi' của scenario (sections[7]) cho quản lý trả lời đúng ý đó và kết thúc 'bad'. Câu hỏi hỏi 'vì sao không hiệu quả', nên người học đã chơi scenario có lý do bảo vệ phương án này. Đáp án được chấm (nhu cầu, không phải giá trị) sâu hơn, nhưng phương án nhiễu không phải một ngộ nhận mà là một hệ quả đúng, trái quy tắc 3 về phương án nhiễu.",
+    "bang_chung": "sections[7].nodes['chi-phi'].text: 'Ai cũng chịu giá cả như nhau, anh không có lý do gì để ưu tiên riêng em.' (ending: bad), so với quiz[1].options[3]: 'mọi nhân viên đều chịu chung mức trượt giá nên không ai có lợi thế riêng'."
+  },
+  {
+    "slug": "tong-dai-ngo-khong-chi-luong-gross",
+    "where": "sections[3].concepts[1].def",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Người lao động đóng 8% BHXH + 1,5% BHYT + 1% BHTN = 10,5% trên lương đóng bảo hiểm, nên căn cứ đóng ảnh hưởng thẳng tới tiền về tay mỗi tháng. Câu 'Không ảnh hưởng tiền về tay tháng này' là sai về sự kiện, và trái với bài luong-gross-net-thue-va-bao-hiem (vi phạm quy tắc 5). Hạ xuống High vì luận điểm chính của bài (đóng trên toàn lương có giá trị dài hạn) vẫn đúng; lỗi nằm ở việc che mất cái giá trước mắt, không đảo ngược kết luận.",
+    "bang_chung": "Python: căn cứ 5tr -> 25tr: đóng thêm 2,100tr/tháng; thuế giảm 0,105-0,315tr (bậc 5-15%); net giảm 1,785-1,995tr. Căn cứ 12tr (scenario): net giảm ~1,16-1,30tr. Bài luong-gross-net: 'Hạ lương đóng xuống mức tối thiểu thì net tháng này cao hơn'; keyTakeaways: 'Đóng bảo hiểm trên mức thấp làm net tăng ngay'."
+  },
+  {
+    "slug": "tong-dai-ngo-khong-chi-luong-gross",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng gross, nơi đóng trên phần cơ bản thấp cho net cao hơn khoảng 1,2-2 triệu mỗi tháng trên nền 25 triệu, nên 'tiền về tay nhìn giống nhau' là sai. Chữ 'nhìn' làm nhẹ lời khẳng định một chút, và đây là lời giải chứ không phải đáp án chấm điểm, nên Medium là hợp lý hơn High.",
+    "bang_chung": "Cùng phép tính như mục trên: chênh net 1,16-1,995tr/tháng tuỳ căn cứ đóng (12tr hay 5tr) và bậc thuế."
+  },
+  {
+    "slug": "tong-dai-ngo-khong-chi-luong-gross",
+    "where": "quiz[0].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Các khoản bảo hiểm bắt buộc người lao động đóng được trừ khỏi thu nhập trước khi tính thuế TNCN (chính bài luong-gross-net mô tả thứ tự: trừ bảo hiểm, rồi giảm trừ gia cảnh, rồi tính thuế). Vì vậy căn cứ đóng cao hơn thật sự làm thuế tháng đó giảm: phương án nhiễu là một mệnh đề đúng, và đó cũng là một lý do thật để đưa mức đóng vào phép so sánh, vì nó đổi net. Đáp án được chấm tốt hơn, nhưng người hiểu luật thuế bị đặt vào thế phải chọn giữa hai câu đúng. Phải sửa: phương án nhiễu cần là một ngộ nhận sai thật sự.",
+    "bang_chung": "Flow trong luong-gross-net: 'Trừ bảo hiểm bắt buộc phần người lao động đóng' -> 'Trừ giảm trừ gia cảnh, còn lại là thu nhập tính thuế'. Python: đóng thêm 2,1tr -> thuế giảm 0,105-0,315tr/tháng."
+  },
+  {
+    "slug": "tong-dai-ngo-khong-chi-luong-gross",
+    "where": "quiz[4].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Thân bài dạy ngày phép 'thường là khoản dễ thương lượng nhất' (sections[3]), và keyTakeaways[3] nói rõ 'thưởng ký hợp đồng và ngày phép là chỗ còn thương lượng được'. keyTakeaways được hiển thị trên trang bài học (components/LessonPageClient.tsx dòng 542-548), nên đây là nội dung người học được đọc, không phải kiến thức ngoài bài. Đáp án trả lời được nhờ ý ngày phép mà thân bài có dạy; ba phương án kia đều là những thứ do luật quy định. Chỉ có 'mốc xem xét lại mức lương' là được dạy mỏng, đó là một khoảng trống nhẹ chứ không phải lỗi.",
+    "bang_chung": "sections[3].concepts[2].def: 'thường là khoản dễ thương lượng nhất'; keyTakeaways[3]: 'thưởng ký hợp đồng và ngày phép là chỗ còn thương lượng được'; LessonPageClient.tsx:542 render lesson.keyTakeaways."
+  },
+  {
+    "slug": "nghe-tay-trai-chon-cai-cong-don",
+    "where": "quiz[4].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "application.secondary chỉ nói việc đổi giờ lấy tiền có chỗ đứng khi cần tiền gấp ngắn hạn. Nó không đặt 'đạt mục tiêu tiết kiệm' làm tiêu chí dừng một nghề tay trái nói chung. Câu hỏi hỏi quy tắc chung, và luận điểm của bài là dừng hay không phụ thuộc vào việc đó có cộng dồn hay đang bào mòn việc chính. Một việc phụ đang cộng dồn thì không nên bỏ chỉ vì đã đủ tiền tiết kiệm, và đó chính là ngộ nhận mà phương án nhiễu kiểm tra. Có một chút mơ hồ với loại việc thuần đổi giờ lấy tiền, nhưng loại đó không cộng dồn nên đáp án được chấm vẫn bao được.",
+    "bang_chung": "application.secondary: 'có chỗ đứng chính đáng khi bạn cần tiền gấp trong một giai đoạn ngắn'; quiz[4].explanation: 'Câu hỏi đúng là nó đang xây hay đang bào mòn'."
+  },
+  {
+    "slug": "nghe-tay-trai-chon-cai-cong-don",
+    "where": "quiz[3].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài không nói thẳng ý này, nhưng keyTakeaways[2] có nói, và keyTakeaways được hiển thị trên trang. Bài cũng làm mẫu ý này: realWorldExample là một lập trình viên làm website, tức dùng kỹ năng của việc chính. paragraph sections[2] nói việc phụ tốt 'nâng giá trị của bạn ở việc chính', và quiz[1] coi việc phụ không liên quan tới việc chính là rủi ro lớn nhất. Conceptual table cũng hàm ý việc đầu tiên khó nhất ('việc phụ thứ ba luôn dễ tìm hơn việc phụ đầu tiên'). Ý được dạy, chỉ mỏng, nên đây là một khoảng trống phủ nội dung nhẹ, không phải lỗi.",
+    "bang_chung": "keyTakeaways[2]: 'Bắt đầu từ kỹ năng sẵn có rút ngắn chặng khó nhất là tìm khách hàng đầu tiên'; sections[3].concepts[1].def: 'việc phụ thứ ba luôn dễ tìm hơn việc phụ đầu tiên'; realWorldExample: lập trình viên làm website."
+  },
+  {
+    "slug": "tong-dai-ngo-khong-chi-luong-gross",
+    "where": "quiz[0].options[2] (distractor)",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Trùng với mục quiz[0].options[2]: các khoản bảo hiểm bắt buộc người lao động đóng được trừ trước khi tính thuế, nên căn cứ đóng cao hơn làm thuế TNCN giảm. Phương án nhiễu là mệnh đề đúng. Gợi ý thay bằng 'giúp tăng lương thực nhận' là một ngộ nhận sai thật sự (net giảm khoảng 1,2-2tr) và hợp quy tắc 3.",
+    "bang_chung": "Python: đóng thêm 2,1tr/tháng -> thuế giảm 0,105-0,315tr, net giảm 1,785-1,995tr."
+  }
+]

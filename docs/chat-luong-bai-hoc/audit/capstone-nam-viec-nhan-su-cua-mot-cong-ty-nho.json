@@ -1,0 +1,122 @@
+{
+  "slug": "capstone-nam-viec-nhan-su-cua-mot-cong-ty-nho",
+  "id": 2019,
+  "unit": "L083-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].responses[0].text",
+      "quote": "Ba quy trình đề xuất chạy thử hai tuần:",
+      "loai": "su-pham",
+      "vi_sao": "Thứ tự quy trình trong bài tự mâu thuẫn: flow (sections[4], bước 4 'Chạy thử hai tuần và đo' rồi bước 5 'Trình bày cho sếp'), callout sections[6] ('số phút tôi đo trong hai tuần chạy thử'), realWorldExample và quiz[2] đều đặt chạy thử TRƯỚC buổi trình bày; còn aiLab (bản trình bày 'đề xuất chạy thử', 'đo lại sau hai tuần') và scenario (sếp 'đồng ý chạy thử') đặt buổi trình bày TRƯỚC chạy thử. Người học không biết mình trình bày số đo thật hay xin phép đi đo.",
+      "nguon": null,
+      "de_xuat": "Chốt một thứ tự: hoặc trình bày hai lần (xin chạy thử với số đo hiện tại, rồi báo kết quả sau hai tuần) và nói rõ trong flow, hoặc sửa aiLab/scenario cho khớp flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "từ tuyển tới giữ người",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề hứa 'một năm việc nhân sự... từ tuyển tới giữ người' (slug còn đọc là 'năm việc'), nhưng thân bài chỉ dạy chọn ba việc lặp lại, vẽ điểm duyệt và trình bày cho sếp; không có mạch một năm hay phần giữ người (nghỉ việc, đánh giá cuối năm) nào được nối lại.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề cho khớp nội dung (chọn ba việc, vẽ điểm duyệt, trình bày), hoặc thêm một đoạn ánh xạ các bài tuyển–đón–đánh giá–nghỉ việc của chặng vào lựa chọn ba việc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Dữ liệu người thật: công cụ công ty duyệt, bỏ họ tên khi có thể.",
+      "loai": "su-pham",
+      "vi_sao": "Ý về dữ liệu cá nhân chỉ xuất hiện ở keyTakeaways; thân bài, flow, aiLab và scenario không nhắc tới công cụ được duyệt hay che họ tên, dù quy trình trả lời ứng viên và phép năm đều đưa dữ liệu người thật vào AI. Ý tổng kết không được dạy trong bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[4].steps[2].detail hoặc sections[8].items (dòng 'AI làm') nói dữ liệu đưa vào đã che họ tên và dùng công cụ công ty duyệt, nối với bài 7 của chặng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "So số phút trước và sau, đếm số lỗi bạn tìm thấy trong nháp của AI.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy đo 'số phút trước và sau' nhưng không nói số phút sau phải gồm cả thời gian đối chiếu và sửa nháp - sai lầm đo phổ biến nhất khiến AI trông tiết kiệm hơn thực tế. Đây là cơ chế làm cho số đo có sức nặng mà quiz[2] và callout đang dựa vào.",
+      "nguon": null,
+      "de_xuat": "Thêm vào detail: 'số phút sau tính từ lúc mở việc tới lúc gửi, gồm cả thời gian bạn đọc lại và sửa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].parts[0].options[0].text",
+      "quote": "người duyệt: tôi.",
+      "loai": "quiz",
+      "vi_sao": "Phương án 'good' giao cho chính người học duyệt cả việc viết lại thông báo nội bộ, và bản trình bày mẫu dùng khuôn 'đổi gì, giữ gì' của thông báo thay đổi chính sách; trong khi bài 17 của chặng dạy rằng người duyệt nội dung thông báo chính sách phải là trưởng phòng nhân sự hoặc pháp chế, 'không phải AI và không phải bạn'.",
+      "nguon": null,
+      "de_xuat": "Ghi người duyệt riêng cho việc thông báo (vd. 'thông báo chạm chính sách: trưởng phòng/pháp chế duyệt'), hoặc nói rõ đây là thông báo thường không chạm chính sách.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].parts[2].options[1].text",
+      "quote": "Thuyết phục sếp bằng cách nêu mức tiết kiệm ấn tượng nhất có thể.",
+      "loai": "quiz",
+      "vi_sao": "Mỗi phần của aiLab chỉ có hai phương án và phương án xấu lộ ngay (không số đo, mở bằng xu hướng thế giới, bịa mức tiết kiệm); scenario cũng có lựa chọn xấu hiển nhiên. Bài tập không buộc người học phân biệt hai cách làm đều hợp lý, nên kiểm tra được rất ít.",
+      "nguon": null,
+      "de_xuat": "Thêm phương án nhiễu hợp lý cho từng phần, vd. 'dùng số đo nhưng làm tròn thành mức tiết kiệm dự kiến', 'liệt kê cả sáu việc kèm số phút'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Chọn ít việc lặp lại, vẽ ai duyệt ở mỗi việc, đo thật rồi trình bày.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại gần nguyên summary.keyIdea ('chọn ít việc, vẽ rõ ai duyệt và đo thật') và summary.formula, keyTakeaways[0]-[3], diagram cũng lặp cùng chuỗi; không trường nào thêm góc nhìn mới (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn, vd. vì sao bắt đầu nhỏ giúp sếp dám mở rộng, hoặc điều cần đo lại sau một quý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "không giao AI, chuyển kế toán trưởng",
+      "loai": "ky-thuat",
+      "vi_sao": "Gộp cả kỷ luật vào 'chuyển kế toán trưởng' là lệch vai trò: kỷ luật lao động là việc của người sử dụng lao động/người có thẩm quyền và pháp chế, không phải kế toán trưởng; các bài cùng chặng (bài 16) liệt kê 'trưởng phòng nhân sự, kế toán trưởng hoặc bộ phận pháp chế'.",
+      "nguon": null,
+      "de_xuat": "Tách: lương chuyển kế toán trưởng, kỷ luật và chấm dứt hợp đồng chuyển giám đốc/pháp chế.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "thong-bao-thay-doi-chinh-sach-de-khong-gay-hoang-mang",
+      "noi_dung": "Bài 17 nói người duyệt thông báo chính sách phải là trưởng phòng nhân sự hoặc pháp chế, 'không phải AI và không phải bạn'; capstone cho chính người học duyệt việc viết lại thông báo theo khuôn 'đổi gì, giữ gì'."
+    }
+  ],
+  "diem_manh": "Ranh giới việc giao AI và việc người quyết định được giữ nhất quán từ câu mở đầu, comparison, quiz tới scenario, và aiLab dùng số đo cụ thể (15, 25, 10 phút) thay cho lời hứa phần trăm.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ có hai heading và lý do mỗi lựa chọn chỉ được nêu một dòng; chuỗi 'chọn ít việc - vẽ ai duyệt - đo thật' lặp ở năm trường mà không thêm góc nhìn."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "ty-le-va-so-tuyet-doi-khi-bao-cao-tang-gap-doi",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections không có ví dụ tăng-rồi-giảm và không nói thẳng 'giảm tính trên số vừa đạt'. Nhưng sections có dạy công thức tổng quát '(số kỳ này trừ số kỳ trước) chia cho số kỳ trước', và còn nhấn mạnh rằng mẫu số 'kỳ trước' là chỗ người ta hay nhầm. Ở bước sau của câu hỏi, kỳ trước là 150, nên chỉ cần áp đúng công thức đã dạy là ra (100 − 150) ÷ 150 ≈ −33%: đây là bài vận dụng, không phải kiến thức chưa dạy. Ngoài ra quy tắc 'Giảm tính trên số vừa đạt' nằm ngay trong keyTakeaways, cũng là nội dung của bài. Đáp án được chấm (index 1, ~33%) và lời giải đều đúng. Cùng lắm nên thêm một câu nói về chiều giảm vào đoạn công thức, ở mức Low chứ không phải High.",
+    "bang_chung": "sections[3].text: 'Phần trăm tăng = (số kỳ này trừ số kỳ trước) chia cho số kỳ trước... Chữ \"kỳ trước\" ở mẫu số là chỗ người ta hay nhầm'. Tính: (100−150)/150 = −0,333 → giảm ~33%; 50/100 = 50% là chia nhầm mẫu số, đúng lỗi bài cảnh báo. keyTakeaways[3]: 'Giảm tính trên số vừa đạt, không phải số ban đầu.' Đếm từ 'giảm' trong cả JSON: không có lần nào trong sections."
+  }
+]

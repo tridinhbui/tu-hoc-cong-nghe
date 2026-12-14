@@ -1,0 +1,117 @@
+{
+  "slug": "doc-kich-ban-ai-viet-truoc-khi-bam-chay",
+  "id": 2451,
+  "unit": "L127-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "nên một thao tác gõ có thể kích nhiều lần chạy",
+      "loai": "ky-thuat",
+      "vi_sao": "Trình kích hoạt khi sửa (onEdit) chạy một lần cho mỗi lần sửa được xác nhận (gõ xong rồi Enter, hoặc dán một vùng = một sự kiện), không phải nhiều lần cho một thao tác gõ; thay đổi do chính kịch bản ghi cũng không kích onEdit. Lời giải dạy sai cơ chế, và đáp án \"kể cả khi bạn chỉ sửa một ô\" bị đọc theo nghĩa sai đó. Rủi ro thật là: chạy ở MỌI lần sửa của mọi người, nên cả ngày thành rất nhiều lần chạy.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Kích hoạt khi sửa chạy ở mỗi lần có người sửa một ô, kể cả ô không liên quan; một ngày nhiều người sửa là hàng trăm lần chạy, và nếu mỗi lần gửi thư thì thư bị lặp.\" Sửa đáp án thành \"Nó chạy ở mọi lần sửa, kể cả sửa một ô không liên quan\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[3].error",
+      "quote": "xoá thì không rút lại được",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong Google Sheets, dòng bị kịch bản xoá hay ghi đè vẫn khôi phục được qua Lịch sử phiên bản (Tệp > Lịch sử phiên bản); chỉ thư đã gửi là không rút lại. Bài gộp ba hành động vào \"không rút lại được\" (cả ở callout và comparison) và bỏ qua lưới an toàn thật mà người học nên biết.",
+      "nguon": null,
+      "de_xuat": "Tách hai mức: thư đã gửi thì không rút lại; xoá/ghi đè thì khôi phục được bằng Lịch sử phiên bản nhưng tốn công và dễ sót khi nhiều người cùng sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "nhưng trong mã có chữ 'delete'",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy đọc kịch bản để tìm xoá, ghi, gửi nhưng không cho thấy một dòng mã nào, cũng không nêu tên lệnh cần tìm (deleteRow, clear, setValue, MailApp.sendEmail, GmailApp, các trình kích hoạt). Chỉ realWorldExample nhắc \"deleteRow\". Quiz và aiLab hỏi về chữ trong mã mà người học chưa từng được chỉ.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code ngắn có một dòng deleteRow và một dòng MailApp.sendEmail, caption chỉ ra đó là hai chữ cần tìm; hoặc một conceptTable \"chữ trong mã → hành động\", đặt sau aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_trust.text",
+      "quote": "Cột 'Đã thanh toán' của bạn dùng chữ 'x' chứ không để trống, nên kịch bản hiểu sai và nhắc cả khách đã trả tiền.",
+      "loai": "su-pham",
+      "vi_sao": "Không suy ra được: kịch bản gửi cho dòng có cột \"Đã thanh toán\" để trống; nếu khách đã trả được đánh \"x\" thì dòng của họ không trống và không bị nhắc — kịch bản chạy đúng. Hậu quả nêu ra chỉ xảy ra khi quy ước ngược (vd. chưa trả ghi \"x\", đã trả để trống).",
+      "nguon": null,
+      "de_xuat": "Viết: \"Bảng của bạn đánh 'chưa' cho khách chưa trả và để trống khi đã trả, nên kịch bản nhắc đúng những người đã trả tiền.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ngôn ngữ và độ dài cho biết quy mô chứ không cho biết hành động.",
+      "loai": "quiz",
+      "vi_sao": "Không phương án nào nói về ngôn ngữ; lời giải còn sót lại từ một bộ phương án cũ. Ngoài ra ba nhiễu (công cụ AI/ngày trong tuần, số dòng, chú thích) đều không nằm trong năm câu hỏi mà bài vừa liệt kê, nên câu hỏi trả lời được bằng cách nhận ra câu duy nhất có trong danh sách.",
+      "nguon": null,
+      "de_xuat": "Bỏ chữ \"Ngôn ngữ\"; thay nhiễu bằng chính các câu khác trong năm câu (\"Kịch bản đọc dữ liệu ở tab nào\", \"Kịch bản chạy khi nào\") để người học phải phân biệt câu nào nhắm mất dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Có nhật ký thì kịch bản chạy nhanh hơn vì biết mình làm tới đâu mà khỏi làm lại",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần: ghi dấu \"đã xử lý/đã gửi\" vào bảng là cách chuẩn để kịch bản bỏ qua dòng đã làm và không gửi lặp — đúng vấn đề quiz[2] nêu. Người hiểu bài có thể bảo vệ vế \"khỏi làm lại\"; lời giải chỉ bác vế \"nhanh hơn\".",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành \"Có nhật ký thì kịch bản không cần thử trên bản sao nữa\" hoặc lời giải nói rõ dấu đã xử lý là việc khác với nhật ký để kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm câu hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài là một nhãn; năm câu hỏi lặp ở whyItMatters, explanation, diagram, paragraph, flow, keyTakeaways, summary, application, và list cuối chép lại flow rồi đứng liền closing.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (\"Ba trong năm câu nhắm vào hành động không rút lại được\"); thay list bằng paragraph nói vì sao xoá và gửi cần dừng thêm một nhịp; thêm heading trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bạn mở bảng, dán kịch bản AI đưa vào",
+      "loai": "bien-tap",
+      "vi_sao": "Kịch bản không dán vào bảng mà vào trình soạn Apps Script (Tiện ích mở rộng > Apps Script); câu mở bài gây hình dung sai về nơi đặt mã. Feynman cũng gộp \"gửi\" và \"chạy khi nào\" vào một dòng nên chỉ có bốn hàng cho năm câu.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Bạn mở Tiện ích mở rộng > Apps Script, dán kịch bản AI đưa vào\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong câu hỏi; đã kiểm JSON hợp lệ và đồ thị scenario (mọi nhánh tới ending)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Năm câu hỏi đọc gì/ghi gì/xoá gì/gửi gì/chạy khi nào là khung kiểm dùng được ngay, và aiLab spotError luyện đúng việc bắt lời trấn an không bằng chứng.",
+  "giong_van": "Câu ngắn, rõ, giọng nói với người không biết code; nhưng một heading nhãn và năm câu hỏi chép lại ở gần mười chỗ làm bài nghe như mục lục."
+}

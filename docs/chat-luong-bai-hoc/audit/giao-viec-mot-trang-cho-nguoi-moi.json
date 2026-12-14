@@ -1,0 +1,122 @@
+{
+  "slug": "giao-viec-mot-trang-cho-nguoi-moi",
+  "id": 2060,
+  "unit": "L088-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Người nhận chỉ nghe được câu bạn nói. Bốn điều còn lại họ tự đoán",
+      "loai": "su-pham",
+      "vi_sao": "Đây là đoạn cơ chế duy nhất của bài, và nó chỉ nêu ý 'người nhận phải đoán' rồi chuyển sang danh sách. Bài không giải thích vì sao người giao không nhận ra mình đã bỏ trống. Bài cũng không nói khi nào một trang là thừa (việc nhỏ, việc lặp lại) và khi nào chi tiết quá thành quản lý vi mô. Ý sau chỉ xuất hiện ở quiz[0] và nhánh bad_micro của scenario.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau comparison: vì sao người giao không thấy chỗ trống, việc cỡ nào thì đáng viết một trang, và ranh giới giữa mức đạt với từng bước làm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Giao việc bằng một trang giấy đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh tờ giấy đi chợ là phần trực giác tốt nhất của bài, nhưng khối feynman nằm trong mục gập 'Học sâu hơn', nên phần lớn người học không thấy. Thân bài hiển thị bắt đầu thẳng bằng heading 'Vì sao giao miệng lại hỏng'.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh đi chợ vào lead hoặc paragraph đầu, để trực giác nằm ở phần người học nhìn thấy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Năm dòng của trang giao việc",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading, và heading thứ hai là một nhãn. Flow nhờ AI soạn, aiLab, callout và scenario đều nằm dưới nhãn này. Đọc riêng các heading thì không ra dàn ý lập luận, và phần 'nhờ AI soạn rồi soát' không có heading của riêng nó.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, ví dụ 'Năm dòng thay cho năm điều người nhận phải đoán'. Thêm một heading trước flow, ví dụ 'AI soạn nhanh, nhưng cũng điền chỗ trống như người nhận'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "nếu bạn bỏ trống, nó sẽ bịa cho có",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu này khẳng định tuyệt đối. Thực tế các trợ lý AI thường để chỗ giữ như [Ngày giờ] hoặc hỏi lại khi thiếu dữ kiện. Rủi ro có thật là nó có thể điền một giá trị nghe hợp lý, nhưng không phải lúc nào nó cũng điền.",
+      "nguon": null,
+      "de_xuat": "Viết 'nó có thể điền một giá trị nghe hợp lý, hoặc để trống chờ bạn'. Cách nào thì bạn cũng phải tự điền.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].parts[2].options[0].text",
+      "quote": "Viết cho thật chuyên nghiệp và đầy đủ.",
+      "loai": "quiz",
+      "vi_sao": "Ở cả ba phần của aiLab, phương án 'tốt' là phương án duy nhất có dữ kiện cụ thể, còn phương án kia rõ ràng là mơ hồ. Chọn đúng không cần hiểu bài. Phương án đúng của practicePrompt cũng là câu duy nhất có ngày giờ và người duyệt. Thực hành không đặt ra lựa chọn khó, ví dụ một mức đạt nghe cụ thể nhưng không kiểm được.",
+      "nguon": null,
+      "de_xuat": "Thêm vào mỗi phần một phương án sai mà nghe cụ thể, ví dụ 'Đạt khi: số liệu chính xác và trình bày rõ ràng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Một trang giao việc là mất năm phút để khỏi mất năm giờ.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài đưa ra ba con số khác nhau cho cùng một ý, và không con số nào có nguồn: whyItMatters nói 'mất gấp ba thời gian', summary.commonMistake nói 'tiết kiệm hai phút, rồi mất hai giờ', closing nói 'năm phút để khỏi mất năm giờ'. Closing cũng chỉ chép lại ý của commonMistake chứ không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ một cách nói. Viết lại closing để nó thêm một góc nhìn, ví dụ câu người nhận hỏi lại chính là dòng còn thiếu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Mục đích + kết quả cần + hạn cụ thể + mức đạt + người quyết định = một trang giao việc.",
+      "loai": "bien-tap",
+      "vi_sao": "Năm thành phần này được liệt kê gần nguyên văn ở bảy chỗ: whyItMatters, diagram, list sections[6], feynman, keyTakeaways[0], summary.formula và quiz[0]. Không lần nhắc nào thêm một góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ danh sách ở list. Ở các trường khác, nói hệ quả của từng dòng (thiếu dòng nào thì người nhận đoán sai cái gì).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Hà không lười và cũng không kém, chị chỉ điền khác bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Trong tình huống, người giao xưng 'chị' và gọi Hà là 'em'. Lời giải lại gọi Hà là 'chị', nên lẫn vai.",
+      "nguon": null,
+      "de_xuat": "Viết 'Hà chỉ điền khác bạn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu đầu có kết quả (một trang, theo sản phẩm)",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án đúng theo vị trí. practicePrompt không bị đảo thứ tự nên câu vẫn đúng, nhưng sẽ vỡ ngay khi có người sắp lại phương án.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Câu có một trang, hạn 15h thứ Năm và người duyệt...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài dùng một tình huống xuyên suốt (Hà, báo cáo tồn kho, anh Nam) cho câu mở đầu, aiLab, scenario và quiz. Scenario dạy được cả bước soát hạn do AI tự điền lẫn bước hỏi ngược người nhận.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên và gần người đi làm. Nhưng bài chỉ có hai heading, một heading là nhãn, nên đọc giống danh sách hướng dẫn hơn là một mạch lập luận."
+}

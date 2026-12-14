@@ -1,0 +1,139 @@
+{
+  "slug": "kiem-truoc-khi-nop-len-kho-ung-dung",
+  "id": 360,
+  "unit": "L033-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "diagram[3].label",
+      "quote": "Nộp sớm hơn ngày ra mắt ít nhất một tuần",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài không nhắc yêu cầu của Google Play với tài khoản nhà phát triển cá nhân mới: phải chạy kiểm thử kín (closed testing) với tối thiểu 12 người thử liên tục 14 ngày trước khi được xin quyền phát hành chính thức. Người học có tài khoản cá nhân mới làm theo lời khuyên 'sớm một tuần' và tình huống 'ra mắt sau hai tuần' trong practicePrompt sẽ chắc chắn lỡ ngày trên Google Play.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn (hoặc một dòng trong conceptTable) nêu yêu cầu kiểm thử kín của Google Play cho tài khoản cá nhân mới và hệ quả lên lịch; tra lại con số 12 người/14 ngày ở thời điểm sửa.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Lỗi kỹ thuật và vấn đề nội dung cũng gây từ chối, nhưng chúng ít gặp hơn nhiều so với nhóm thiếu hồ sơ",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định định lượng không có nguồn và đáng ngờ: theo các báo cáo minh bạch của Apple, nhóm 'Performance' (hướng dẫn 2.1, gồm cả ứng dụng crash/lỗi lẫn thiếu thông tin như tài khoản thử) là nhóm lớn nhất, và trang 'common app rejections' của Apple đặt 'Crashes and bugs' lên đầu. Vì vậy phương án nhiễu 'Lỗi kỹ thuật khiến ứng dụng không chạy được...' của câu mở đầu có thể cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'ít gặp hơn nhiều', viết lại thành 'thiếu hồ sơ là nhóm dễ tránh nhất' (khẳng định bài thật sự bảo vệ được), hoặc đổi câu mở đầu sang hỏi nhóm nào rẻ nhất để tránh.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một lần bị từ chối duyệt thường mất vài ngày tới một tuần",
+      "loai": "thoi-diem",
+      "vi_sao": "Apple công bố phần lớn lượt nộp được duyệt trong vòng 24 giờ; Google Play thường vài giờ tới vài ngày (lâu hơn với tài khoản mới). 'Vài ngày tới một tuần' cho mỗi lượt là phóng đại nếu hiểu là thời gian duyệt; chỉ đúng nếu tính cả vòng sửa và nộp lại. Quiz[0] lặp lại 'Thời gian duyệt một lượt thường tính bằng ngày'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: một lượt duyệt thường từ vài giờ tới một hai ngày, cái tốn là cả vòng đọc thư - sửa - nộp lại - chờ; tra số hiện hành của hai kho.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].concepts[1].def",
+      "quote": "Vừa bắt buộc khi duyệt, vừa làm tỷ lệ người dùng đồng ý cấp quyền cao hơn hẳn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với iOS (chuỗi mục đích NS...UsageDescription bắt buộc, thiếu thì ứng dụng crash khi xin quyền). Với Google Play, giải thích từng quyền không phải yêu cầu chung khi duyệt; chỉ các quyền nhạy cảm/hạn chế (vị trí nền, SMS, nhật ký cuộc gọi, truy cập mọi tệp...) cần khai báo. Bài và quiz[2] trình bày như yêu cầu chung của cả hai kho.",
+      "nguon": null,
+      "de_xuat": "Phân biệt: iOS bắt buộc chuỗi mục đích cho mọi quyền; Android chỉ bắt khai báo với nhóm quyền nhạy cảm, còn lời giải thích lúc xin quyền là thực hành tốt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Phần lớn từ chối không nói gì về sản phẩm",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; feynman đứng trước heading đầu và nằm trong mục gập. Thân bài hiển thị là một paragraph, một conceptTable và một callout - không có mạch lập luận nhiều bước, không có ví dụ thật (số hiệu hướng dẫn như 2.1, 5.1.1(v), nội dung một thư từ chối thật).",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading-mệnh đề (vì sao nhóm hồ sơ chiếm nhiều; quy định nào là kiến trúc; lịch nộp ngược từ ngày ra mắt), dẫn ví dụ hướng dẫn cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].starter",
+      "quote": "    if du:",
+      "loai": "quiz",
+      "vi_sao": "Bài tập qua được bằng một sửa vặt (thêm 'not') và kỹ năng là vòng lặp Python cơ bản, không liên quan tới kỹ năng soát hồ sơ của bài; bản khởi đầu đã in đúng 'Còn thiếu 2 mục:' nên chỉ khác ở tên mục.",
+      "nguon": null,
+      "de_xuat": "Cân nhắc bài tập có phần suy luận (vd. đánh dấu mục bắt buộc theo điều kiện: có đăng nhập thì cần tài khoản thử, có tạo tài khoản thì cần đường xoá).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Tuỳ chọn đăng nhập bằng tài khoản của nền tảng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng trong một bối cảnh khác: hướng dẫn 4.8 của Apple yêu cầu một lựa chọn đăng nhập bảo vệ quyền riêng tư tương đương (như Sign in with Apple) khi ứng dụng dùng đăng nhập bên thứ ba. Với câu hỏi chỉ nói 'cho phép tạo tài khoản' thì vẫn sai, nhưng lời giải không nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation một câu: yêu cầu đăng nhập qua nền tảng chỉ phát sinh khi đã dùng đăng nhập bên thứ ba.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].concepts[2].def",
+      "quote": "Còn hoạt động suốt thời gian duyệt. Đội duyệt không tự đăng ký và không đoán.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý gần nguyên văn giữa conceptTable, quiz[1].explanation ('Đội duyệt không tự đăng ký tài khoản và không đoán'), keyTakeaways và application; callout lặp gần nguyên quiz[3].explanation; 'Đội duyệt kiểm hồ sơ trước khi kiểm trải nghiệm' lặp ở paragraph và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn (vd. explanation quiz nói cách dựng tài khoản thử không hết hạn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "Xin quyền truy cập vừa đủ, có tài khoản thử",
+      "loai": "bien-tap",
+      "vi_sao": "Tài khoản thử không thuộc hàng 'An toàn' trong phép so sánh; nó thuộc hàng 'Giấy tờ'.",
+      "nguon": null,
+      "de_xuat": "Chuyển 'có tài khoản thử' sang hàng Giấy tờ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy python3: in 'Còn thiếu 2 mục:' với hai mục đã đủ (sai như dự định), không khớp expectedOutput."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra khớp đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Lỗi kỹ thuật và vấn đề nội dung cũng gây từ chối, nhưng chúng ít gặp hơn nhiều so với nhóm thiếu hồ sơ — có số liệu nào (App Store Transparency Report) ủng hộ không?",
+    "Một lần bị từ chối duyệt thường mất vài ngày tới một tuần — thời gian duyệt hiện hành của App Store và Google Play năm 2026?",
+    "Google Play: tài khoản cá nhân mới còn phải kiểm thử kín 12 người thử trong 14 ngày trước khi phát hành chính thức ở 2026-11 không?",
+    "Đây là quy định đã có ở cả hai kho (xoá tài khoản trong ứng dụng) — xác nhận Apple 5.1.1(v) và chính sách xoá dữ liệu của Google Play còn hiệu lực.",
+    "Giải thích từng quyền: Vừa bắt buộc khi duyệt — Google Play có bắt buộc chung không hay chỉ với quyền nhạy cảm?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống scenario bám sát chuỗi từ chối thật và cho thấy cái giá của việc sửa từng điểm thay vì rà cả danh sách.",
+  "giong_van": "Câu ngắn, tự nhiên, ít thuật ngữ dịch tự chế; nhưng một số khẳng định định lượng ('ít gặp hơn nhiều', 'cao hơn hẳn') nói chắc mà không có nguồn."
+}

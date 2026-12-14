@@ -1,0 +1,162 @@
+{
+  "slug": "do-tin-cay-do-bang-gi",
+  "id": 161,
+  "unit": "L011-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[5].concepts[2].def",
+      "quote": "trung bình hai trăm mili giây tương thích với việc năm phần trăm chờ mười giây",
+      "loai": "ky-thuat",
+      "vi_sao": "Bất khả về số học: độ trễ không âm, nên 5% yêu cầu chờ 10.000 ms đã đóng góp tối thiểu 0,05 × 10.000 = 500 ms vào trung bình, tức trung bình ít nhất 500 ms chứ không thể 200 ms. Chính bài tập của bài (4% ở 10.000 ms) ra trung bình 544 ms. Đây là câu minh hoạ trung tâm cho lý do dùng phân vị.",
+      "nguon": null,
+      "de_xuat": "Đổi số cho khả thi, ví dụ: trung bình khoảng 300 ms vẫn tương thích với 1% chờ 10 giây (0,01 × 10.000 = 100 ms + 99% × ~200 ms), hoặc nói trung bình 700 ms trông chấp nhận được trong khi 5% chờ 10 giây.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Trung bình hai trăm mili giây hoàn toàn tương thích với việc năm phần trăm người dùng chờ mười giây.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng phép tính sai như bảng khái niệm, lần này nằm trong lời giải quiz có chấm điểm: 5% × 10.000 ms = 500 ms > 200 ms, nên hai con số không thể cùng đúng. Người học tự kiểm bằng bài tập (trung bình 544 ms) sẽ thấy lời giải mâu thuẫn với số liệu.",
+      "nguon": null,
+      "de_xuat": "Sửa con số như ở sections[5], và giữ nhất quán với bài tập.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.avg.text",
+      "quote": "Trung bình ra khoảng hai trăm mili giây, nghe vẫn ổn, vì hầu hết lượt tải đều nhanh. Năm phần trăm khách phải chờ hàng chục giây bị con số này che mất",
+      "loai": "ky-thuat",
+      "vi_sao": "Năm phần trăm chờ hàng chục giây (≥ 10 s) kéo trung bình lên ít nhất 500 ms; trung bình 200 ms là không thể. Nút pct cùng tình huống còn nói p99 = 31 giây.",
+      "nguon": null,
+      "de_xuat": "Nâng trung bình lên mức khả thi (ví dụ khoảng 2 giây với 5% chờ 30 giây vẫn 'trông ổn' so với ngưỡng thường đặt), hoặc giảm tỷ lệ khách chậm xuống 1% và trung bình khoảng 500 ms.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều là hạn chế thật về cách tính",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều là hạn chế thật của thời gian hoạt động, trong khi câu hỏi 'Vì sao ... là con số kém nhất' không giới hạn ('chủ yếu', 'căn bản nhất'). Người hiểu bài bảo vệ được cả ba nhiễu như một lý do.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Lý do căn bản nhất ...' hoặc thay ba nhiễu bằng sai lầm thật (ví dụ 'vì nó đo quá chi tiết nên nhiễu', 'vì nó chỉ áp dụng được cho máy chủ vật lý').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options",
+      "quote": "Vì việc kiểm tra tính đúng đắn đòi hỏi phải biết trước kết quả mong đợi là gì",
+      "loai": "quiz",
+      "vi_sao": "Đây cũng là lý do thật khiến tính đúng đắn hay bị bỏ sót: muốn đo đúng/sai phải có kết quả chuẩn để so (vấn đề oracle), nên đội SRE thường phải dựng prober với đầu vào biết trước. Người hiểu bài có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Vì tính đúng đắn đã được kiểm thử đơn vị bảo đảm nên không cần đo khi chạy thật'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].concepts[0].def",
+      "quote": "Tỷ lệ yêu cầu nhận được phản hồi",
+      "loai": "ky-thuat",
+      "vi_sao": "Một phản hồi lỗi 500 vẫn là 'nhận được phản hồi', nên định nghĩa này không bắt được chính ví dụ 'trả về lỗi cho một phần mười số yêu cầu' mà bài dùng để chê thời gian hoạt động. Chuẩn SRE và bài sli-slo-va-sla dùng 'tỷ lệ yêu cầu thành công'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Tỷ lệ yêu cầu được trả lời thành công (không lỗi)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "vẫn được tính là đang chạy theo mọi phép đo về thời gian hoạt động",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: nhiều SLA đám mây định nghĩa thời gian ngừng hoạt động theo tỷ lệ lỗi (một phút có tỷ lệ lỗi vượt ngưỡng tính là ngừng), nên hệ thống trả lỗi 10% không phải lúc nào cũng được tính là đang chạy. Câu lặp nguyên văn ở explanation.",
+      "nguon": null,
+      "de_xuat": "Viết 'theo phép đo thời gian hoạt động dựa trên việc tiến trình còn sống'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].concepts[2].def",
+      "quote": "Đo bằng PHÂN VỊ",
+      "loai": "su-pham",
+      "vi_sao": "Phân vị được dùng làm khái niệm trung tâm (sơ đồ, quiz[3], scenario) nhưng thân bài không giải thích p50/p99 là gì; định nghĩa duy nhất nằm trong task của bài tập (quy tắc hạng gần nhất).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph sau bảng: 'p99 = 10 giây nghĩa là 1% yêu cầu chậm hơn 10 giây'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options",
+      "quote": "Vì trung bình bị ảnh hưởng bởi những lượt gọi bất thường hiếm khi xảy ra",
+      "loai": "quiz",
+      "vi_sao": "Mệnh đề này đúng (trung bình nhạy với giá trị ngoại lai - bài tập cho thấy trung bình bị kéo lên 544 ms trong khi p50 là 150 ms) và là một lý do được nêu thật để dùng phân vị; nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi thành sai lầm thật, ví dụ 'Vì phân vị luôn nhỏ hơn trung bình nên cho con số đẹp hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao phải đo độ trễ bằng phân vị chứ không bằng trung bình?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra (chuẩn mục 5.1); cả năm câu đều hỏi lại lập luận trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: cho 100 độ trễ (96 × 150 ms, 4 × 10.000 ms), p99 theo hạng gần nhất là bao nhiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "cơ sở dữ liệu quá tải nên mọi truy vấn mất ba mươi giây thay vì hai trăm mili giây",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ thực tế chép gần nguyên văn sections[3].text và scenario dismiss; explanation câu mở đầu chép nguyên câu callout sections[2]. Cùng một ý xuất hiện ở ba bốn trường thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Dùng realWorldExample cho một sự cố có thật, có nguồn, hoặc một góc khác (tính đúng đắn sai mà vẫn xanh).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: starter in p99 150 ms thay vì 10000 ms, nên trượt."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng expectedOutput (544 ms, p50 150, p99 10000, 96.0%)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "vẫn được tính là đang chạy theo mọi phép đo về thời gian hoạt động — các SLA uptime phổ biến (đám mây) có định nghĩa downtime theo tỷ lệ lỗi không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "sli-slo-va-sla",
+      "noi_dung": "Bài kia định nghĩa phép đo là 'tỷ lệ yêu cầu thành công', bài này định nghĩa availability là 'tỷ lệ yêu cầu nhận được phản hồi'."
+    }
+  ],
+  "diem_manh": "Khung ba câu hỏi (trả lời, đúng, kịp) rõ ràng, bài tập phân vị trượt-trước-đúng-sau gọn và phụ thuộc vào việc hiểu sắp xếp.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng như giải thích cho đồng nghiệp; heading dẫn lập luận vừa phải nhưng nhiều ý lặp nguyên câu giữa các trường."
+}

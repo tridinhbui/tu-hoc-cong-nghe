@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "don-vi-do-trong-css",
+    "where": "subtitle",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: phóng to toàn trang (Ctrl/Cmd +) ở mọi trình duyệt hiện đại co giãn cả CSS px, nên trang đặt chữ bằng px vẫn phóng to được. Thứ px bỏ qua là cài đặt cỡ chữ mặc định của trình duyệt. Subtitle nói px là 'lý do trang của bạn không phóng to được', tức là lẫn hai cơ chế. Callout sections[3] lặp lại cụm 'không phóng to được'. Tôi hạ mức từ High xuống Medium vì chính thân bài đã nói đúng cơ chế: sections[2] gọi đích danh 'cỡ chữ mặc định' và nói trang px làm 'cài đặt kia' vô dụng, sections[9] (exercise) cũng mô phỏng đúng cài đặt cỡ gốc 16/20/24px, còn scenario thì xử lý riêng chuyện 'khoá phóng to' như một lựa chọn sai khác hẳn. Khuyến nghị cốt lõi (dùng rem cho chữ) vẫn đúng, chỉ câu mở bài và callout dùng sai từ. Dù vậy, người học tự bấm Ctrl + sẽ thấy trang px phóng to bình thường, nên câu mở bài đáng sửa thành 'không lớn theo cỡ chữ người dùng đã đặt'.",
+    "bang_chung": "lib/lessons-data/don-vi-do-trong-css.json: subtitle 'Pixel dễ hiểu nhất, và cũng là lý do trang của bạn không phóng to được.'; sections[2] '...đặt cỡ chữ mặc định... Trang dùng pixel thì bất động'; sections[3] '...nói trang của bạn không phóng to được'. W3C WCAG Understanding 1.4.4: https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html nói khi dùng zoom toàn trang 'All the content scales uniformly'. Không có mã nào để chạy (thư mục verify-run/L015-4-a không tồn tại)."
+  }
+]

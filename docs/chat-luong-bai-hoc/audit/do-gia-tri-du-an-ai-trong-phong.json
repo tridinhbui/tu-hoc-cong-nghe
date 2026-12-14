@@ -1,0 +1,137 @@
+{
+  "slug": "do-gia-tri-du-an-ai-trong-phong",
+  "id": 1845,
+  "unit": "L079-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 4,
+    "T2": 3,
+    "T3": 4,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 86.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[0].text",
+      "quote": "Bài cuối chặng không dựng thêm gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Chặng 28 còn bài 7–10 (id 1846–1849); lead và closing ('Bạn vừa đi hết chặng AI theo phòng ban') nói sai vị trí của bài.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'cuối chặng' trong lead và viết lại dòng cuối closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Tiết kiệm ròng 16 giờ mỗi tháng, 1 giờ công quy ra 100.000 đồng, công cụ tốn 900.000 đồng mỗi tháng. Lợi ròng là bao nhiêu?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code runnable và exercise nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đoạn mã quên ngoặc ở (tietKiemGop - suaThem) / 60 in ra gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].left.label",
+      "quote": "Tín hiệu nên mở rộng",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[8]) đứng liền comparison (sections[9]) không có paragraph nối (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối giữa bước 5 'Quyết định' và hai cột tín hiệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].text",
+      "quote": "Rủi ro của chính phép đo",
+      "loai": "su-pham",
+      "vi_sao": "Giới hạn của phép đo có nêu thiên lệch chọn người và ghi chép, nhưng không nói hai tuần đầu có thời gian làm quen công cụ, và 2–3 người trong hai tuần là mẫu nhỏ, biến động theo loại yêu cầu — người học dễ coi một con số 16 giờ là chắc chắn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về đường cong làm quen và về độ dao động giữa các tuần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].text",
+      "quote": "16 giờ rảnh ra chỉ có giá trị khi được dùng vào việc khác",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ số 16 giờ / 700.000 đồng và ý 'giờ tiết kiệm chưa phải tiền' lặp ở realWorldExample, sections[6], quiz[0], quiz[4], callout và scenario.",
+      "nguon": null,
+      "de_xuat": "Giữ một chỗ cho mỗi ý; các trường khác thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].params",
+      "quote": "Giá giờ công",
+      "loai": "bien-tap",
+      "vi_sao": "Mặc định chart là 60 nghìn/giờ và 260 nghìn công cụ, khác giả định 100.000 và 900.000 của khối code; ở 400 việc vẫn ra 700 nghìn nhưng người học đối chiếu thấy hai bộ giả định khác nhau mà không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Đặt mặc định g=100, c=900 cho khớp ví dụ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].nodes.so_gop.text",
+      "quote": "cao hơn thực tế gần 25%",
+      "loai": "bien-tap",
+      "vi_sao": "1.200 ÷ 960 = 1,25, tức cao hơn đúng 25%, không phải 'gần'.",
+      "nguon": null,
+      "de_xuat": "Viết 'cao hơn thực tế 25%'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "cộng chi phí dựng một lần để tính hoàn vốn",
+      "loai": "bien-tap",
+      "vi_sao": "Chữ 'cộng' dễ đọc thành cộng chi phí dựng vào lợi ròng; công thức đúng là chia chi phí dựng cho lợi ròng.",
+      "nguon": null,
+      "de_xuat": "Viết 'lấy chi phí dựng một lần chia lợi ròng để ra số tháng hoàn vốn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In 1200 phút, 240 phút, 16 giờ, 700000 đồng/tháng — khớp đoạn sections[6]."
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 15 giờ, 1000000, 0.5 tháng — trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 10 giờ, 600000 đồng/tháng, 0.8 tháng."
+    },
+    {
+      "where": "openingOptions, quiz[0], practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 20/60/40 giờ, 1.600.000, 700.000, 2.500.000, −740.000, 1,4/0,7/0,6/1,1 tháng đều đúng."
+    },
+    {
+      "where": "sections[13] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Với mặc định, x=400 ra 700 nghìn; hoà vốn ≈ 108 việc."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép tính tiết kiệm ròng được xây từng thành phần, mọi con số trong mã, phương án và kịch bản đều khớp nhau và đã kiểm lại.",
+  "giong_van": "Câu ngắn, ví dụ số cụ thể, giọng thực tế; heading hơi nhãn và vài bộ số lặp ở nhiều trường."
+}

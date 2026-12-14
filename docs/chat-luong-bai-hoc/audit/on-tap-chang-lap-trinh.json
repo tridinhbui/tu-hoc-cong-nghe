@@ -1,0 +1,124 @@
+{
+  "slug": "on-tap-chang-lap-trinh",
+  "id": 20,
+  "unit": "L002-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].left.text",
+      "quote": "Cả hai chỉ luyện khả năng nhận ra một đáp án đúng",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: làm lại câu hỏi (tự kiểm tra) là luyện truy hồi, một trong các kỹ thuật học được ủng hộ mạnh nhất trong nghiên cứu (hiệu ứng kiểm tra - testing effect), không chỉ luyện nhận ra. Trắc nghiệm yếu hơn tự viết, nhưng không phải vô ích; câu mở đầu và summary.commonMistake lặp lại khẳng định này - trong một ứng dụng dùng chính quiz để đo hiểu biết.",
+      "nguon": null,
+      "de_xuat": "Viết lại: đọc lại chỉ luyện nhận ra; làm trắc nghiệm có luyện truy hồi nhưng chỉ ở mức chọn - tự viết chương trình mới luyện được việc tạo ra.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Bốn nhóm khái niệm của chặng này là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (bài tập Python) nhưng không câu quiz nào đọc mã; quiz[0] hỏi thuộc lòng cách phân nhóm của chính bài, quiz[3] lặp câu đã hỏi ở bài 15. Một bài tổng ôn là chỗ tốt nhất để có câu dự đoán đầu ra trộn nhiều khái niệm.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng một câu có mã trong rào ```: vòng lặp trên danh sách có nhóm rỗng, hỏi dòng nào gây lỗi hoặc in ra gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "đúng loại việc mà nhiều người vẫn làm thủ công hàng giờ trong bảng tính",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"công cụ đọc tệp, lọc, tổng hợp, in báo cáo thay việc làm tay trong bảng tính\" xuất hiện ở realWorldExample, sections[7], practicePrompt, summary.action, application.message, feynman và scenario; ý \"đọc lại chỉ luyện nhận ra\" ở năm trường.",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở sections[7] và feynman; viết lại realWorldExample và summary.action để thêm góc nhìn khác (vd. ước lượng thời gian tiết kiệm sau một năm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Ghi lại mọi chỗ bạn phải dừng để tra cứu - danh sách đó là phần cần đọc lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối comparison (sections[8]) và khối list (sections[9]) đứng liền nhau không có đoạn nối - vi phạm luật hình dạng 1; items[1] cũng chỉ nhắc lại items[0] và application.secondary.",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph giữa hai khối nói danh sách tra cứu là cách biến lần tự viết thành kế hoạch ôn; gộp items[0] và items[1].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn nhóm",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; đọc riêng ba heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. \"Mười chín bài xếp vào bốn việc mà ngôn ngữ nào cũng phải làm\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Không công cụ nào bắt được chúng, vì cú pháp hoàn toàn đúng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối; công cụ kiểm kiểu và linter bắt được một phần lỗi biên (vd. mypy báo giá trị có thể là None, cảnh báo truy cập khoá không chắc có). Ý chính - cú pháp đúng nên trình dịch không báo - vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Trình dịch không bắt được chúng vì cú pháp hoàn toàn đúng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].intro",
+      "quote": "chị kế toán gom điểm danh của từng nhóm",
+      "loai": "bien-tap",
+      "vi_sao": "\"Điểm danh\" là việc ghi có mặt, trong khi cả bảng feynman và bài tập tính điểm trung bình từng nhóm - nhầm từ làm lệch ví dụ.",
+      "nguon": null,
+      "de_xuat": "Đổi \"điểm danh\" thành \"bảng điểm\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Nối mười chín bài lại",
+      "loai": "bien-tap",
+      "vi_sao": "Chặng 3 trong lib/track-stages.ts gồm bài 1-20 và thêm bài 1048 (cong-suc-tieu-di-va-tich-lai), nên con số mười chín bài trước bài ôn không khớp với chặng người học thấy.",
+      "nguon": null,
+      "de_xuat": "Nói \"các bài của chặng\" thay vì một con số cố định, hoặc nhắc tới bài 1048 trong bảng bốn nhóm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in Nhom A, Nhom B rồi ZeroDivisionError ở nhóm C - trượt như mong đợi."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 7.0, 9.0, khong co du lieu."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Cả hai chỉ luyện khả năng nhận ra một đáp án đúng — đối chiếu nghiên cứu hiệu ứng kiểm tra (testing effect, Roediger & Karpicke 2006; Dunlosky và cs. 2013) xem làm lại câu hỏi có luyện truy hồi hay chỉ luyện nhận ra."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Sợi chỉ \"trường hợp biên\" nối đúng các bài trước (ngưỡng 8, danh sách rỗng, khoá thiếu) và bài tập nhóm rỗng thực hành đúng sợi chỉ đó.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, ánh xạ bài số chính xác; nhưng một ý về công cụ báo cáo lặp tới bảy lần và heading đầu là nhãn."
+}

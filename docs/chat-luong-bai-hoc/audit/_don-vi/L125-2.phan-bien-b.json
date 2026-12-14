@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "mini-du-an-luong-phan-loai-yeu-cau-khach",
+    "where": "quiz[2].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phép tính ghi trong phương án nhiễu sai thật: 18/40 = 0,45 = 45%, không phải 44%. Nhưng đây là phương án nhiễu, khoá đúng (20% = 8/40) và lời giải vẫn đúng; không ai bị chấm sai. Chỉ là lỗi số trong chú thích nhiễu, làm nhiễu kém đáng tin (vi phạm luật 3 về arithmetic của nhiễu), không phải Critical.",
+    "bang_chung": "18 / 40 = 0.45 -> 45%; phương án ghi 'Chiếm 44% (= 18 chia 40...)'. Đối chiếu: 14/40 = 35% ở phương án [3] là đúng."
+  },
+  {
+    "slug": "mini-du-an-luong-phan-loai-yeu-cau-khach",
+    "where": "sections[4].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Trong chính câu trả lời 'tốt', danh sách từ khoá Thanh toán có 'hoá đơn', và phần bối cảnh 'good' cũng gán 'hoá đơn thiếu' cho Thanh toán. Theo khối flow (xét Đơn hàng trước, rồi Thanh toán), 'Xin xuất hoá đơn công ty' không khớp từ khoá Đơn hàng nào (trạng thái, giao hàng, tới chưa, đổi size, mã đơn, vận đơn) nhưng khớp 'hoá đơn' của Thanh toán, nên vào Thanh toán chứ không vào Còn lại. Ca thử được dựng để kiểm nhánh còn lại thì thực ra không kiểm nó, đúng vào điểm bài đang dạy (bảng ca thử). Phản hồi thứ hai của cùng khối còn tự cảnh báo 'từ hoá đơn có thể vào cả hai nhóm'. Scenario s2 và realWorldExample dựa trên cùng giả định.",
+    "bang_chung": "python: 'hoá đơn' in 'Xin xuất hoá đơn công ty' -> True; không từ khoá Đơn hàng nào là chuỗi con của câu đó. Danh sách trong bài: 'Thanh toán: hoàn tiền, thanh toán, hoá đơn, trừ tiền, sai tiền, chuyển khoản.'"
+  },
+  {
+    "slug": "gioi-han-so-lan-chay-va-chi-phi-an",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Bạn đang trả cho những lần đi ra hộp thư mà không có thư' đúng với Make (mỗi lần kiểm của trigger là 1 operation) nhưng sai với Zapier, nơi lần poll không tính task. Thân bài (feynman, paragraph, comparison 'tốn lượt cho cả những lần trống') không có lời nói tuỳ công cụ; chỉ quiz[1].explanation có 'cách tính phí tuỳ từng công cụ'. Hạ xuống Medium vì phép ước lượng tần suất × thời gian vẫn đúng với Make và với lượt chạy theo lịch, bài ghi rõ số là minh hoạ, và Zapier vẫn giới hạn nhịp poll theo gói. Lỗi là khái quát hoá quá mức, không sai toàn bộ.",
+    "bang_chung": "https://zapier.com/pricing: 'What does not count: triggers, polling for new data.' | https://help.make.com/operations: 'Watch New Rows ... = 1 operation (one per check)'"
+  },
+  {
+    "slug": "gioi-han-so-lan-chay-va-chi-phi-an",
+    "where": "sections[1].intro (khối feynman; ý này lặp lại ở sections[1].oneLiner và rows[0])",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng gốc với mục trên: 'công cụ đếm từng chuyến' và oneLiner 'Mỗi lần kiểm là một lượt bị đếm' được nói như quy luật chung. Trang giá chính thức của Zapier xác nhận poll không bị đếm, còn tài liệu Make xác nhận mỗi lần kiểm tốn 1 operation. Khẳng định của bài vì vậy chỉ đúng tuỳ công cụ. Nên gộp với mục sections[3].text khi sửa (thêm một câu tuỳ công cụ vào feynman/oneLiner). Mức Medium chứ không phải High vì bài trung lập công cụ, mô hình vẫn đúng với Make, và lời khuyên chọn nhịp theo thời gian khách chịu chờ vẫn có giá trị. Không kiểm được n8n/Power Automate vì hết hạn mức tìm kiếm.",
+    "bang_chung": "https://zapier.com/pricing: 'What does not count: triggers, polling for new data.' | https://help.make.com/operations: 'checks for new rows ... = 1 operation (one per check)'"
+  }
+]

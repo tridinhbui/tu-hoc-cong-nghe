@@ -1,0 +1,128 @@
+{
+ "slug": "du-an-nho-tuan-lam-viec-co-nhip",
+ "id": 2494,
+ "unit": "L131-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[7].nodes.s2.text",
+   "quote": "Bạn nhờ AI đề xuất lại giờ nhắc.",
+   "loai": "su-pham",
+   "vi_sao": "Lựa chọn đúng ở s1 là 'chỉ sửa một chỗ trước: dời khung làm sâu', nhưng bước kế tiếp lại sửa giờ nhắc, chính là chỗ thứ hai; tình huống tự mâu thuẫn với nguyên tắc nó dạy.",
+   "nguon": null,
+   "de_xuat": "Cho s2 xoay quanh việc dời khung làm sâu (AI gợi ý giờ đè giao ban), hoặc đổi nhãn s1 thành 'sửa giờ nhắc trước'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].steps[1].detail",
+   "quote": "không chỉnh giữa chừng trừ khi có sự cố",
+   "loai": "su-pham",
+   "vi_sao": "Flow dặn chạy đủ bảy ngày rồi mới chỉnh, câu mở đầu chê 'làm lại ồ ạt vào giữa tuần', trong khi tình huống sections[7] chỉnh tuần mẫu ngay thứ Tư và coi đó là đường đúng.",
+   "nguon": null,
+   "de_xuat": "Đặt tình huống vào cuối tuần, hoặc nói rõ trong flow khi nào chỉnh giữa tuần là hợp lý.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Thuật ngữ mới duy nhất: tuần mẫu",
+   "loai": "su-pham",
+   "vi_sao": "Thân bài không giải thích vì sao gom email thành khung và cố định khung làm sâu lại hiệu quả (giảm số lần chuyển việc); list sections[4] đưa con số 90 phút, 30-45 phút như quy định mà không có lý do. Cơ chế chỉ có ở lời giải quiz.",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph: vì sao trả thư theo khung giảm số lần bị ngắt, vì sao 30-45 phút, và tuần mẫu là giả thuyết cần dữ liệu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[1]",
+   "quote": "Chọn tên cho các khung để lịch trông đẹp mắt hơn",
+   "loai": "quiz",
+   "vi_sao": "Ba phương án nhiễu (tên khung, câu chào, màu nền) đều là việc vặt hiển nhiên không quan trọng, không phải sai lầm người học thật sự mắc; câu hỏi thành chọn phương án duy nhất có nội dung.",
+   "nguon": null,
+   "de_xuat": "Thay bằng nhiễu thật, ví dụ 'Để AI chọn giờ làm sâu dựa trên lịch bạn đã dán vào' hay 'Để AI quyết thứ tự ưu tiên các hạn'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[1]",
+   "quote": "Tổng số giờ bạn làm việc trong tuần để khoe với sếp",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu gần như vô lý ('để khoe với sếp', 'Cảm giác chung, không cần số'); đáp án đúng cũng là phương án dài nhất rõ rệt (78 ký tự so với khoảng 50).",
+   "nguon": null,
+   "de_xuat": "Viết nhiễu thật và rút độ dài về cùng dải, ví dụ 'Số khung làm sâu đã đặt, so với kế hoạch ban đầu'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4]",
+   "quote": "Hai khung trả email mỗi ngày, mỗi khung 30-45 phút.",
+   "loai": "bien-tap",
+   "vi_sao": "List bốn mục đứng ngay sau paragraph liệt kê bốn bài cũ, rồi diagram, feynman, flow, keyTakeaways và closing nhắc lại cùng bộ ba làm sâu/email/nhắc; ý lặp ở sáu trường.",
+   "nguon": null,
+   "de_xuat": "Đổi list này (thay 1 đổi 1) thành paragraph giải thích các con số, để keyTakeaways là nơi duy nhất liệt kê.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Ghép các mảnh",
+   "loai": "bien-tap",
+   "vi_sao": "Heading duy nhất của bài là một nhãn, không phải mệnh đề; đọc heading không ra dàn ý lập luận.",
+   "nguon": null,
+   "de_xuat": "Ví dụ: 'Tuần mẫu là giả thuyết: chỉ một tuần chạy thử mới cho biết nó sai ở đâu'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.explanation",
+   "quote": "còn doạ phạt bằng số AI bịa làm lời nhắc mất tin cậy",
+   "loai": "quiz",
+   "vi_sao": "Phương án 'Thêm lời doạ phạt vào nhắc' không nói gì về số AI bịa; lời giải bác một điều phương án không chứa.",
+   "nguon": null,
+   "de_xuat": "Viết 'còn lời doạ phạt khiến bạn bực và tắt nhắc'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "hai giờ trả email mỗi ngày",
+   "loai": "bien-tap",
+   "vi_sao": "'hai giờ' đọc được là hai tiếng đồng hồ, trong khi bài dạy hai khung 30-45 phút.",
+   "nguon": null,
+   "de_xuat": "Viết 'hai khung trả email mỗi ngày'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[5] aiLab.responses[0]",
+   "ket_qua": "khop",
+   "ghi_chu": "Kiểm tay: khung 9-11 thứ Ba/Năm, email 11:15 và 16:00 không đè họp thứ Hai 9-10 và thứ Tư 14-16; nhắc ngày 23 và 29 = 30-7 và 30-1."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "aiLab dùng dữ kiện lịch cụ thể và cho thấy rõ AI đề xuất đè giờ họp khi thiếu cam kết cố định.",
+ "giong_van": "Giọng gần gũi, câu ngắn, nhưng thân bài chủ yếu liệt kê và thiếu lời giải thích vì sao các con số được chọn."
+}

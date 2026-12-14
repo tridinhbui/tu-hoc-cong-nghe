@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "kich-ban-va-do-nhay-trong-ke-hoach",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Mã và phép tính hàng đợi đúng (starter trượt, solution khớp expectedOutput), chart minh hoạ đúng tính phi tuyến; nhưng điểm ngưỡng và cách trình bày dải chỉ được nêu chứ không dạy cách tìm, callout 'Kịch bản phải nhất quán bên trong' lặp hai lần (sections[3] và [5]), quiz[3] và quiz[4] là cùng một câu hỏi về số kịch bản mà thân bài không dạy (chỉ có ở nút kết scenario), và nút scenario 'c' nói mức bận 96% là 'hàng đợi dài vô hạn' trong khi công thức của chính bài cho 25 lần."
+  }
+]

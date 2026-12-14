@@ -1,0 +1,129 @@
+{
+  "slug": "xem-truoc-trang-lan-dau-trong-trinh-duyet",
+  "id": 2523,
+  "unit": "L134-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Trình duyệt là ứng dụng bạn dùng để đọc web hằng ngày. Mở trang AI dựng ở đó để xem đúng như khách sẽ thấy.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa 'xem trang lần đầu trong trình duyệt và biết mình đang nhìn gì', nhưng bài không dạy cách đưa kết quả của AI lên trình duyệt (lưu mã thành tệp .html rồi mở, hay dùng khung xem trước của công cụ) và không nói người học đang nhìn gì (tệp chỉ nằm trên máy mình, chưa ai khác xem được; xem cả khổ điện thoại). Không bài nào từ bài 1 tới bài 7 của chặng dạy bước này, nên người học có thể kẹt ngay bước đầu của application.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading giải thích hai cách mở trang AI trả về và rằng trang đó mới chỉ ở trên máy mình; thêm một dòng về xem ở khổ điện thoại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].mission",
+      "quote": "change-heading",
+      "loai": "su-pham",
+      "vi_sao": "Khối thực hành đầu tiên (khối duy nhất hiện ra ngoài mục gập) là nhiệm vụ sửa thẻ tiêu đề trong index.html của trình soạn mô phỏng — một kỹ năng sửa mã, không phải kỹ năng bài dạy (đối chiếu trang với bản mô tả). Khối luyện đúng kỹ năng (scenario) là khối thực hành thứ hai nên nằm trong 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Đổi thứ tự để scenario là khối thực hành đầu, hoặc dùng nhiệm vụ 'open-index' gần với việc mở và xem trang hơn; không thêm khối trước khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Anh Tuấn vừa mở trang đầu tiên AI dựng cho phòng tập.",
+      "loai": "su-pham",
+      "vi_sao": "Thứ tự trong chặng nhảy bậc: bài 4 dạy xem trang AI đã dựng, trong khi lần đầu chặng giao AI dựng là bài 6 (đưa bản phác cho AI dựng phần đầu), và bản phác giấy mãi bài 5 mới vẽ. Người học chưa có trang nào để xem; application phải vá bằng 'hoặc nhờ AI dựng một trang đơn giản'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ ở lead rằng đây là trang thử để luyện mắt trước khi dựng thật, hoặc chuyển nội dung đối chiếu sang sau bài 6.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Mắt của bạn, với bản mô tả trong tay, là thước đo duy nhất biết bạn muốn gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc tuyệt đối 'đừng nhờ AI tự đánh giá' quá rộng: xu hướng tự khen là có thật, nhưng nhờ AI liệt kê phần nào trong bản mô tả không có trên trang vẫn là một lượt kiểm phụ hữu ích. Quiz[3] lặp lại khẳng định tuyệt đối này.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành: AI tự chấm dễ xác nhận 'đúng yêu cầu', nên dùng nó nhiều nhất để liệt kê, còn kết luận là của bạn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Xem trang là so với bản mô tả, không chỉ thấy đẹp hay chưa.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu lặp ở whyItMatters, explanation, keyTakeaways[0] và closing.lines[0] ('Xem trang là so với bản mô tả, rồi ghi khác biệt cụ thể.'); closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thành hệ quả: danh sách khác biệt là đề bài cho lần sửa, không có nó thì AI đoán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "So từng phần với bản mô tả",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; comparison và callout đứng sau sim không có đoạn nối, đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison, ví dụ 'Ghi chú mơ hồ khiến AI tự đoán chỗ sửa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung bạn nhận căn hộ mới từ chủ đầu tư.",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh trực giác tốt nhất của bài nằm trong khối feynman, mà khối này hiện trong mục gập 'Học sâu hơn' ở cuối, nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh căn hộ - bản vẽ vào paragraph sau heading.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Phần thiếu, thừa, sai thứ tự, nút không nổi",
+      "loai": "quiz",
+      "vi_sao": "Đáp án coi 'nút không nổi' là khác biệt cần ghi, trong khi quiz[2].explanation bảo 'vấn đề thật là vị trí nút chứ không phải độ nổi' — hai câu kéo người học hai hướng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'nút chính sai chỗ' cho khớp quiz[2].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] flow",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã; chạy validateInteractiveBlock: hợp lệ."
+    },
+    {
+      "where": "sections[5] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "validateInteractiveBlock hợp lệ; mission change-heading có trong lib/tools/mission-ids.json (lib/tools/editor/missions.ts dòng 240): sửa thẻ tiêu đề index.html rồi chạy."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "validateInteractiveBlock hợp lệ: không ngõ cụt, không vòng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nhờ AI tự chấm điểm thì nó có xu hướng khen bản nó vừa làm. — cần một nguồn về self-preference/sycophancy của mô hình hiện hành (2026-11) để giữ khẳng định ở mức 'có xu hướng'."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Comparison ghi chú mơ hồ - ghi chú cụ thể và scenario hai bước cho thấy rõ hậu quả của 'được rồi' và của câu nhờ chung chung.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ đời thường; nhưng chỉ một heading và cùng một câu chủ đề lặp ở năm trường."
+}

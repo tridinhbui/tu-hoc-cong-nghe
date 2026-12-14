@@ -1,0 +1,37 @@
+{
+  "unit": "L104-3",
+  "claims": [
+    {
+      "slug": "freelancer-tin-nhac-thanh-toan-khong-lam-mat-long",
+      "where": "sections[3].text (paragraph dưới heading 'Tiền chưa thu không tự tăng theo ngày')",
+      "quote": "Thật ra số tiền chỉ tăng khi hợp đồng có ghi phí trễ hạn. Nếu không, khoản chưa thu vẫn đúng bằng số trên hóa đơn, chỉ có số ngày trễ tăng lên.",
+      "claim": "Khi hợp đồng không ghi phí trễ hạn, số tiền khách nợ không tăng theo thời gian trễ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/dan-su/bo-luat-dan-su-2015-101333-d1.html",
+          "trich": "Bộ luật Dân sự 2015 (91/2015/QH13) có hiệu lực từ 01/01/2017, vẫn còn hiệu lực"
+        }
+      ],
+      "de_xuat": "Sau khi xác minh được nguyên văn Điều 357 và khoản 2 Điều 468 BLDS 2015, Điều 306 LTM 2005: nếu đúng như hiểu biết hiện có thì sửa thành 'Hợp đồng không ghi phí trễ hạn thì bạn không tự đặt ra phí; luật có thể cho bên bán đòi lãi chậm trả, nhưng nêu khoản này cần hỏi kế toán hoặc luật sư', và chỉnh caption biểu đồ cho khớp.",
+      "ghi_chu": "Hết hạn mức WebSearch của lượt (200 lượt chung); thuvienphapluat.vn trả 403, vbpl.vn chỉ tải khung trang, luatvietnam.vn chỉ hiện tới Điều 156. Chỉ xác nhận được BLDS 2015 còn hiệu lực (sửa đổi bởi Luật 142/2025/QH15). Chưa đọc được nguyên văn Điều 357/468/306. Theo hiểu biết sẵn có (chưa có nguồn mở được): Điều 357 BLDS buộc bên chậm trả tiền trả lãi trên số tiền chậm trả; không có thoả thuận thì áp lãi suất khoản 2 Điều 468 (50% mức trần 20%/năm, tức 10%/năm); Điều 306 LTM cho bên bị vi phạm đòi lãi theo lãi suất nợ quá hạn trung bình thị trường, trừ khi có thoả thuận khác. Nếu xác nhận, câu này SAI ở mức High: khoản lãi chậm trả phát sinh theo luật dù hợp đồng không ghi. Cần chạy lại khi có hạn mức tìm kiếm."
+    },
+    {
+      "slug": "freelancer-tin-nhac-thanh-toan-khong-lam-mat-long",
+      "where": "quiz[1].explanation",
+      "quote": "Phí phạt chỉ có hiệu lực khi hai bên đã thoả thuận, nên câu AI tự thêm là bịa quy định.",
+      "claim": "Phạt vi phạm chỉ áp dụng được khi các bên đã thoả thuận trong hợp đồng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/dan-su/bo-luat-dan-su-2015-101333-d1.html",
+          "trich": "Bộ luật Dân sự 2015 (91/2015/QH13) có hiệu lực từ 01/01/2017, vẫn còn hiệu lực"
+        }
+      ],
+      "de_xuat": "Nhiều khả năng giữ nguyên. Nên phân biệt rõ 'phí phạt' (cần thoả thuận) với 'lãi chậm trả' (có thể phát sinh theo luật) để không mâu thuẫn với sections[3].",
+      "ghi_chu": "Không mở được nguyên văn Điều 418 BLDS 2015 (hết hạn mức WebSearch; thuvienphapluat 403; vbpl không tải nội dung). Theo hiểu biết sẵn có (chưa có nguồn mở được): Điều 418 định nghĩa phạt vi phạm là sự thoả thuận giữa các bên, và Điều 300 LTM 2005 cũng chỉ cho phạt khi hợp đồng có thoả thuận, nên câu này nhiều khả năng ĐÚNG. Cần chạy lại khi có hạn mức tìm kiếm."
+    }
+  ]
+}

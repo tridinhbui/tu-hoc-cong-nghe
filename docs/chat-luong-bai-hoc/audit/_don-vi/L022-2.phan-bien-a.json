@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "nguoi-dung-va-quyen-truy-cap-tep",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tình huống của câu hỏi được chính lời giải chốt là 'tệp vừa tạo, chưa có quyền thực thi' (mode mặc định 644, không có bit x nào). Với tệp thường không có bit x nào, root cũng không exec được: kernel Linux chỉ cho root bỏ qua DAC thực thi khi có ít nhất một bit x, XNU (macOS) cũng thế; ngoài ra sudo tự tìm đường dẫn và chỉ nhận tệp có bit x, nên 'sudo ./chay.sh' báo 'command not found' chứ không chạy. Vì vậy câu 'sudo che được triệu chứng' là sai về kỹ thuật, và nó gieo đúng niềm tin sai 'sudo vượt qua được mọi lỗi quyền' mà bài đang muốn sửa. Dù vậy, đáp án được chấm (chmod +x, chỉ số 0) vẫn đúng, nên điểm số không lệch và người học chọn đúng vẫn được chấm đúng. Lỗi chỉ nằm ở một mệnh đề trong phần giải thích. Phần thân bài nói về sudo (tệp sinh ra thuộc root) vẫn đúng trong ngữ cảnh của nó. Vì thế tôi hạ từ High xuống Medium. Cách sửa: viết rằng sudo cũng không chạy được tệp thiếu bit x ('command not found'), nên đây không phải chuyện thiếu quyền quản trị.",
+    "bang_chung": "Tôi chạy thử trong scratchpad verify-run/L022-2-a (uid 501): chmod 644 chay.sh rồi ./chay.sh cho 'permission denied', exit=126, os.access X_OK=False. Sau chmod +x thì in ra 'chay'. Tôi KHÔNG chạy thử dưới root/sudo (cần mật khẩu, không leo thang quyền). Phần về root dựa trên mã nguồn kernel: https://github.com/torvalds/linux/blob/master/fs/namei.c (generic_permission), trích: \"Executable DACs are overridable when there is at least one exec bit set\"."
+  }
+]

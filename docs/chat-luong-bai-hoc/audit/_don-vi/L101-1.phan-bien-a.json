@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "nha-thuoc-viet-loi-dan-tu-thong-tin-tren-hop",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'không có chỗ để thêm liều hay chỉ định' là khẳng định tuyệt đối sai về mô hình ngôn ngữ: được giao nguồn chỉ thu hẹp chứ không loại bỏ việc tự thêm. Chính bài phản bác nó ít nhất bốn lần. Tôi hạ xuống Medium chứ không giữ High, vì cuối đoạn explanation vẫn yêu cầu dược sĩ xác nhận từng dòng, và cả luồng của bài (flow bước 'Soát từng câu', quiz[1], quiz[4], practicePrompt) đều dạy người học kiểm tra, nên người học không bị dẫn tới chỗ bỏ bước soát. Dù vậy, câu sai này lại nằm ở lời giải đầu tiên người học đọc, và nó gieo đúng niềm tin mà phần sau của bài phải gỡ.",
+    "bang_chung": "realWorldExample: 'AI thêm câu uống sau bữa ăn sáng trong khi tờ gốc không hề nói vậy'; sections[5] segment có error 'AI tự thêm liều' (hai viên mỗi lần); quiz[1] AI thêm 'tránh dùng khi đang lái xe'; practicePrompt AI thêm 'phù hợp với trẻ em trên 6 tuổi'; sections[4].steps[2] 'gạch chân câu nào không có trong tờ gốc rồi xoá'. Quiz[0].explanation thì viết dè dặt hơn hẳn: 'phạm vi việc của AI thu hẹp lại'."
+  },
+  {
+    "slug": "nha-thuoc-viet-loi-dan-tu-thong-tin-tren-hop",
+    "where": "sections[5].segments[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Mâu thuẫn có thật: tờ gốc trong task chỉ ghi 'uống với nhiều nước', còn đoạn này đổi thành một lượng cụ thể ('một ly nước đầy'). Theo quy tắc của chính bài (callout 'Không thêm dù chỉ một con số', quiz[3] loại 'sau ăn khoảng nửa tiếng' vì thêm chi tiết), người học có lý do chính đáng để đánh dấu câu này. Nhưng lời buộc 'sẽ bị chấm sai' bị thổi phồng: SpotErrorLab cho qua khi falseFlags <= 1, nên đánh dấu câu này người học vẫn qua bài, chỉ bị dán nhãn là đánh dấu thừa. Thêm nữa, 'take with a full glass of water' là cách diễn đạt nhãn thuốc rất phổ biến cho 'nhiều nước', nên đây là chỗ mập mờ chứ không phải đáp án sai rõ ràng.",
+    "bang_chung": "sections[5].task: 'chỉ ghi: uống sau ăn; uống với nhiều nước; ...'; segments[1] không có trường error. components/lesson-blocks/AiLabBlock.tsx: 'const ok = caught === errorIdx.length && falseFlags <= 1;'"
+  },
+  {
+    "slug": "nha-thuoc-chuyen-cau-hoi-suc-khoe-cho-duoc-si",
+    "where": "quiz[2].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đáp án được khoá giao cho AI 'tóm tắt nguyên văn câu hỏi cho dược sĩ', còn explanation của nó nói rõ 'tóm tắt câu hỏi cho dược sĩ đọc nhanh'. Điều này trái thẳng với flow của bài ('không tóm tắt lại') và với lời giải quiz[4] ('tóm tắt có thể làm mất chi tiết như tên thuốc hay số ngày'). Bản thân cụm 'tóm tắt nguyên văn' cũng tự mâu thuẫn. Tôi hạ xuống Medium vì ba phương án còn lại sai rõ ràng, nên người học vẫn chọn được đáp án khoá. Cái hại là quy tắc bị dạy hai chiều: người nhớ quy tắc của flow sẽ thấy đáp án đúng đi ngược quy tắc. Ý về quyền riêng tư (dán câu hỏi sức khoẻ của khách vào AI) là có cơ sở nhưng là ý phụ: bài không nói gì về chuyện này ở quiz[2], còn bài anh em cùng chặng (viet-loi-dan quiz[5]) lại dặn không đưa dữ liệu sức khoẻ vào công cụ chưa được duyệt.",
+    "bang_chung": "sections[4].steps[2].detail: 'Gửi nguyên văn câu khách và thời điểm khách nhắn, không tóm tắt lại.'; quiz[4] phương án sai: 'Bản tóm tắt AI viết lại, không cần giữ câu gốc của khách'; quiz[2].explanation: 'tóm tắt câu hỏi cho dược sĩ đọc nhanh'."
+  },
+  {
+    "slug": "nha-thuoc-kiem-ton-kho-hang-thang-bang-bang-tinh",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "'Vì phép trừ của nó không sai' là một bảo đảm không có cơ sở đối với chatbot. Với bảng dán vào dưới dạng chữ, mô hình ngôn ngữ có thể bỏ sót dòng, ghép nhầm dòng khi so hai bảng hoặc chép sai số, và rủi ro tăng theo số dòng ('vài trăm mặt hàng' trong whyItMatters). quiz[3].explanation lặp lại niềm tin đó ('AI khoanh đúng dòng không khớp nhau'). Không chỗ nào trong bài dạy cách kiểm danh sách AI đưa ra, chẳng hạn kiểm số dòng, hay tính hiệu số bằng công thức trên chính bảng tính mà tiêu đề bài nhắc tới. Phản hồi của aiLab có nói 'bạn kiểm lại được' nhưng không nói kiểm thế nào. Phương án bị loại ('lỗi của AI khi so sánh') vẫn sai trong ngữ cảnh câu hỏi, nên đáp án không bị khoá nhầm; lỗi nằm ở lý do bị khái quát sai. Tôi hạ xuống Medium vì không đổi đáp án nào, nhưng hậu quả là có thật: dòng lệch AI bỏ sót sẽ không bao giờ được đếm lại.",
+    "bang_chung": "quiz[1].explanation: 'bảo AI tính lại cũng không giúp gì vì phép trừ của nó không sai'; quiz[3].explanation: 'AI khoanh đúng dòng không khớp nhau'; sections[8] bước 2→3 đi thẳng từ 'AI liệt kê dòng lệch' tới 'Ra kệ đếm lại từng dòng lệch', không có bước kiểm danh sách. Tôi không chạy mô hình để đo tỷ lệ lỗi; kết luận dựa trên việc bài khẳng định tuyệt đối mà không có bước kiểm nào."
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "slug": "cau-noi-hua-qua-trong-tin-nhan-ban-khach",
+  "id": 2137,
+  "unit": "L095-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "'Hầu như' vẫn hứa về kết quả.",
+      "loai": "su-pham",
+      "vi_sao": "Bài lấy 'khả năng mưa cao' làm mẫu nhận định đúng (feynman.intro) nhưng lại coi 'hầu như không lỗ' và 'gần như duy nhất' là lời hứa, mà không giải thích ranh giới: nhận định phải dựa trên điều đã quan sát và nêu được nguồn, còn rào một từ vào lời hứa không biến nó thành nhận định. Thân bài chỉ định nghĩa ba loại câu (sections[3]), nên người học không tự phân loại được câu 'khả năng cao khu này tăng giá'.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn giải thích tiêu chí phân biệt (có cơ sở quan sát + nói được nguồn), kèm một cặp ví dụ 'khả năng cao' có nguồn và không có nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Nó đã đọc rất nhiều quảng cáo nên quen giọng khẳng định để thuyết phục",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế được hỏi trong quiz chỉ xuất hiện ở keyTakeaways[3] và whyItMatters, thân bài không dạy. Lời giải cũng đơn giản hoá: lý do thường gặp hơn là yêu cầu 'viết tin nhắn bán hàng thuyết phục' kéo mô hình về giọng quảng cáo; người học nên biết họ điều khiển được điều đó bằng yêu cầu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài về vì sao AI thêm lời hứa và cách chặn trong yêu cầu ('không cam kết kết quả, chỉ nêu điều tôi đưa').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì lời hứa là điều bắt buộc trong mọi tin nhắn bán hàng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu tuyệt đối ('bắt buộc trong mọi', cùng với 'nó biết chắc kết quả') bị loại ngay, câu còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì mô hình được huấn luyện để tối đa hoá tỷ lệ chốt đơn của người bán'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Xoá cả ba nhận định vì nhận định thì không có trong tin nhắn nào",
+      "loai": "quiz",
+      "vi_sao": "Lý do gắn vào nhiễu là vô lý nên không phải sai lầm người học thật sự mắc; sai lầm thật là 'xoá nhận định cho an toàn' (đúng cái opening option D đã dùng).",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Xoá cả ba nhận định để tin nhắn chỉ còn sự việc, cho an toàn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[4].error",
+      "quote": "đây là lời khẳng định về kết quả tương lai mà người môi giới không được đưa ra",
+      "loai": "nguon",
+      "vi_sao": "Câu ngụ ý một quy định cấm cụ thể nhưng không nêu nguồn; nếu là chuẩn nghề thì nên nói là chuẩn nghề, nếu là luật thì cần dẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'người môi giới không có cơ sở để đưa ra', hoặc dẫn điều luật đã kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Đọc từng câu tin nhắn AI viết.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước lặp lại flow sections[4] và diagram, đứng sát closing (hai khối liệt kê liền nhau). Cả bài một heading ('Ba loại câu trong một tin nhắn').",
+      "nguon": null,
+      "de_xuat": "Bỏ list; thêm heading dạng mệnh đề cho phần 'vì sao lời hứa viết ra nguy hiểm hơn nói miệng' và 'sửa lời hứa thành nhận định'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Nói điều bạn thấy, nói rõ mức bạn chắc, và đừng hứa điều bạn không kiểm soát.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn feynman.oneLiner ('Nói điều bạn thấy và mức bạn chắc; đừng hứa điều bạn không kiểm soát.').",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới, ví dụ tin nhắn là bằng chứng nằm lại sau khi giao dịch xong.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Theo tôi khu này còn khá nhiều người đang quan tâm hơn",
+      "loai": "bien-tap",
+      "vi_sao": "Chữ 'hơn' treo không có vế so sánh; options[1] 'Nhà này cam kết cho thuê được' lấy nhà làm chủ ngữ của 'cam kết'.",
+      "nguon": null,
+      "de_xuat": "'Theo tôi khu này đang có khá nhiều người quan tâm'; 'Tôi cam kết nhà này cho thuê được trong tháng đầu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Mọi nhánh tới kết thúc, không vòng lặp, có kết thúc good."
+    },
+    {
+      "where": "sections[5] aiLab spotError",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Ba đoạn có error đúng là ba câu hứa; hai đoạn giữ lại là sự việc và nhận định có nguồn."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "đây là lời khẳng định về kết quả tương lai mà người môi giới không được đưa ra — Luật Kinh doanh bất động sản hiện hành có điều khoản cấm môi giới cam kết lợi nhuận/giá tăng không, hay đây chỉ là chuẩn nghề?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mô hình ba loại câu (sự việc, nhận định, lời hứa) dễ dùng ngay, và aiLab spotError cho người học thực hành đúng thao tác soát từng câu.",
+  "giong_van": "Giọng thân thiện, câu ngắn, nhưng thân bài chỉ một đoạn định nghĩa nên phần lớn ý được nói ở dạng khẩu hiệu lặp lại giữa oneLiner, closing và keyTakeaways."
+}

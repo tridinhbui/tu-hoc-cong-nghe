@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "bieu-do-tron-mot-tam-lat-nhieu-lat-nho-doc-khong-noi",
+    "where": "sections[6].nodes.good.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bảng s1 có 12 nhóm, tổng 100%. Lựa chọn dẫn tới 'good' là gộp năm nhóm cuối (4+3+3+2+1). Còn lại 7 nhóm riêng cộng 1 thanh 'Nhóm nhỏ' là 8 thanh. Không cách gộp nào trong bài cho ra 9 thanh: gộp sáu nhóm thì còn 7 thanh. Lỗi có thật, nhưng nằm ở lời kết của một scenario không chấm điểm và không làm sai bài học chính (gộp nhóm nhỏ, xếp thứ tự), nên mức High là hơi nặng.",
+    "bang_chung": "calc.py: tong 100, giu 7 (>4%), gop 5 = 13%, so thanh = 8; gop 6 nhom cuoi -> 7 thanh"
+  },
+  {
+    "slug": "bieu-do-tron-mot-tam-lat-nhieu-lat-nho-doc-khong-noi",
+    "where": "sections[6].nodes.s3.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng câu đó liệt kê đúng năm nhóm, cộng lại 13% (khớp phép tính), và lựa chọn ngay dưới ghi 'Gộp năm nhóm cuối'. 'Sáu' mâu thuẫn với cả danh sách lẫn lựa chọn. Nếu thật sự là sáu nhóm thì phải tính cả Bảo hiểm 5% và tổng là 18%, không phải 13%. Đây là lỗi đếm trong khối thực hành, không làm hỏng khái niệm, nên Medium.",
+    "bang_chung": "4+3+3+2+1 = 13 (5 nhóm); 6 nhóm cuối = 5+4+3+3+2+1 = 18"
+  },
+  {
+    "slug": "hai-truc-tung-khac-thang-do-de-tao-tuong-quan-gia",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Dùng đúng số của bài: quảng cáo 20→40 trên trục 0–50 đi từ 40% lên 80% chiều cao, doanh thu 500→560 trên trục 480–580 đi từ 20% lên 80%. Hai đường gặp nhau ở cuối, nhưng ở đầu cách nhau 20% chiều cao, và đường doanh thu dốc gấp 1,5 lần. Như vậy chúng không 'gần như trùng'. Muốn trùng thì trục phải phải là 440–590. Hai con số +100% và +12% thì đúng. Lời buộc đúng, nhưng thông điệp của bài vẫn đứng: trục bị nén làm mức tăng 12% trông như mức tăng 60% chiều cao. Do đó đây là ví dụ minh hoạ bị lệch số, không phải khái niệm sai, nên Medium chứ không phải High.",
+    "bang_chung": "calc.py: QC 0.4->0.8, DT 0.2->0.8; truc DT de trung: 440.0-590.0; tang QC 1.0, DT 0.12"
+  },
+  {
+    "slug": "chi-cat-mot-doan-thoi-gian-thuan-loi-cho-cau-chuyen",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "keyTakeaways không phải phần ẩn. components/LessonPageClient.tsx dựng toàn bộ keyTakeaways ở khối '6. Key Takeaways block' (dòng 541–551) trong thân trang bài, nên người học có đọc câu 'Số liệu có mùa vụ thì so với cùng kỳ năm trước.' trước khi làm quiz. Flow ở sections[5] cũng yêu cầu 'hai năm nếu số liệu có mùa vụ', tức là có dữ liệu cùng kỳ. Bản thân câu hỏi đã nêu rõ có mùa vụ, nên lập luận được ngay. Có thể góp ý thêm một câu giải thích trong sections, nhưng nói là 'không được dạy' thì không đúng.",
+    "bang_chung": "LessonPageClient.tsx:541-551 render lesson.keyTakeaways.map(...); keyTakeaways[2]: 'Số liệu có mùa vụ thì so với cùng kỳ năm trước.'"
+  }
+]

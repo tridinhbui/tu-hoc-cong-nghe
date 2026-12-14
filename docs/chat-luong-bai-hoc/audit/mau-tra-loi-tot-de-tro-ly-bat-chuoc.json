@@ -1,0 +1,106 @@
+{
+ "slug": "mau-tra-loi-tot-de-tro-ly-bat-chuoc",
+ "id": 2362,
+ "unit": "L118-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 57.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[4].responses[1].text",
+   "quote": "(Giọng đúng, nhưng thư mới không có tên và giờ vì trợ lý chưa có chỗ trống để điền.)",
+   "loai": "su-pham",
+   "vi_sao": "Theo logic AiLabBlock (phản hồi đầu tiên có mọi requires \"good\"), mọi tổ hợp có \"ghichu\" đúng nhưng thiếu một phần khác đều nhận câu này — kể cả người đã chọn đúng \"che\" (đã có {ten}, {gio_hen}), nên câu \"chưa có chỗ trống\" sai với lựa chọn của họ. Với người chọn dán nguyên mẫu, câu này lại trái với feedback của chính khối (\"trợ lý có thể chép lại đúng giờ hẹn đó\"). Người chọn đúng \"che\" + \"so\" nhưng sai ghi chú nhận phản hồi cuối \"Trợ lý chép tên và giờ thật của mẫu\" dù mẫu đã che. Ngoài ra câu dạy một ngộ nhận: tên và giờ của khách mới đến từ thông tin khách đưa, không phải từ chỗ trống trong mẫu.",
+   "nguon": null,
+   "de_xuat": "Viết phản hồi riêng cho từng tổ hợp thiếu một phần, mỗi phản hồi mô tả đúng hệ quả của phần sai; bỏ lập luận \"không có tên vì chưa có chỗ trống\".",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].explanation",
+   "quote": "Mười mẫu nhiều giọng khiến nó trộn thành giọng trung bình.",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài khuyên một (tối đa hai) mẫu và không nói rằng một mẫu duy nhất chính là điều kiện khiến trợ lý chép nội dung — đúng lỗi bài mô tả ở quiz[3] và scenario. Hướng dẫn prompt phổ biến dùng vài ví dụ cùng giọng nhưng khác tình huống để mô hình tách được giọng khỏi nội dung. Đơn giản hoá không báo trước giới hạn.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: nếu trợ lý vẫn chép nội dung, thêm mẫu thứ hai cùng giọng nhưng khác tình huống, để nó thấy phần nào là giọng chung.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].responses[0].text",
+   "quote": "Em chào anh/chị {ten},\n\nEm xác nhận lịch hẹn của anh/chị vào {gio_hen}.",
+   "loai": "su-pham",
+   "vi_sao": "Phản hồi \"đạt\" cho thấy trợ lý trả về thư còn nguyên {ten}, {gio_hen} — trái với chính lời ghi chú vừa chọn (\"nội dung lấy từ thông tin khách đưa\"). Người học có thể nghĩ chỗ trống sẽ tự xuất hiện trong thư gửi khách, hoặc không nhận ra chỗ trống còn sót là lỗi cần soát.",
+   "nguon": null,
+   "de_xuat": "Cho phản hồi đạt điền tên và giờ của một khách mới (vd. trong task cho sẵn thông tin khách), và nhắc rằng thư ra mà còn {…} là dấu hiệu thiếu dữ kiện.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Ba việc cần làm với mẫu",
+   "loai": "su-pham",
+   "vi_sao": "Một heading duy nhất, dạng nhãn; paragraph ngay dưới liệt kê đúng ba việc mà flow sections[4] lặp lại thành năm bước. \"Vì sao trợ lý coi cả nội dung là khuôn\" chỉ được nêu (\"trợ lý coi cả nội dung là khuôn cần lặp\"), không giải thích.",
+   "nguon": null,
+   "de_xuat": "Đổi heading thành mệnh đề (vd. \"Trợ lý bắt chước mọi thứ trong mẫu, kể cả thứ bạn không muốn\") và thêm một paragraph giải thích vì sao mô hình lặp chi tiết bề mặt của ví dụ.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[1]",
+   "quote": "Che tên, số tiền, mã đơn thật thành {chỗ trống} trước khi gắn mẫu.",
+   "loai": "bien-tap",
+   "vi_sao": "Bộ ba \"chọn – che – ghi chú chỉ học giọng\" lặp gần nguyên câu ở diagram, paragraph, flow, comparison, keyTakeaways, summary.formula, application và closing[0].",
+   "nguon": null,
+   "de_xuat": "Giữ một lần đầy đủ trong thân bài; ở closing và keyTakeaways thêm góc nhìn (vd. dấu hiệu nhận biết trợ lý đang chép quá sát).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[1]",
+   "quote": "Mẫu chưa được che phần nội dung và chưa ghi rõ chỉ học giọng",
+   "loai": "quiz",
+   "vi_sao": "Thân bài chỉ dạy che tên, số tiền, mã đơn, ngày; \"che phần nội dung\" (chuyện giao hàng) không được dạy — flow bước 5 dạy cách khác là thêm điều cấm cụ thể.",
+   "nguon": null,
+   "de_xuat": "Đổi thành \"Mẫu chưa ghi rõ chỉ học giọng và chưa cấm nhắc chuyện giao hàng khi khách không hỏi\" cho khớp flow.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].title",
+   "quote": "Mẫu trả lời đơn giản hơn bạn nghĩ",
+   "loai": "bien-tap",
+   "vi_sao": "Bài không dùng thuật ngữ gốc nào (few-shot, ví dụ mẫu trong system prompt) — người học không có từ để tra cứu thêm.",
+   "nguon": null,
+   "de_xuat": "Thêm thuật ngữ gốc một lần ở lead hoặc paragraph.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[4] aiLab",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Không có mã chạy được; dò tay 8 tổ hợp aiLab theo responses.find trong AiLabBlock.tsx — 5/8 tổ hợp nhận phản hồi mâu thuẫn với lựa chọn (đúng-đúng-sai, đúng-sai-đúng, đúng-sai-sai theo thứ tự che/ghichu/so, và hai tổ hợp sai che + đúng ghichu). Scenario: mọi nhánh tới ending."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Gắn chuyện dùng mẫu với rủi ro dữ liệu khách và nhắc dùng công cụ được công ty duyệt; câu luyện tập về số 4.800.000 bị chép sang thư khác là một chẩn đoán thật.",
+ "giong_van": "Câu ngắn, ví dụ thợ học việc dễ hiểu; nhưng một heading và cùng một bộ ba ý lặp ở tám trường khiến bài đọc như danh sách kiểm hơn là lời giải thích."
+}

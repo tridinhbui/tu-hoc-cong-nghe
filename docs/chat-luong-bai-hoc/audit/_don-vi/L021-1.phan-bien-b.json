@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tong-ket-cau-truc-du-lieu-va-thuat-toan",
+    "where": "sections[11].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đã chạy lại: starter KHÔNG khớp ví dụ nhỏ (in 'core db ui api app', expectedOutput là 'core db api ui app'), nên câu 'đúng với ví dụ nhỏ' trong task là sai. Output của starter ở dòng 1 vẫn là thứ tự cài hợp lệ; cái nó vi phạm chỉ là quy ước hoà. Quy ước 'hoà thì theo tên' không nói rõ là luôn lấy gói sẵn sàng có tên nhỏ nhất (thứ tự tô-pô nhỏ nhất theo từ điển, tức là hàng đợi ưu tiên). Lời giải mẫu sort lại hàng đợi sau mỗi lần push, nhưng gợi ý 2 lại nói 'hàng đợi'. Một cài đặt Kahn FIFO (khởi đầu đã sort theo tên) làm đúng theo gợi ý vẫn trượt cả hai dòng đầu. Thân bài không dạy quy ước hoà này ở chỗ nào khác.",
+    "bang_chung": "node: starter dòng 1 = 'core db ui api app'; Kahn FIFO dòng 1 = 'core db ui api app', dòng 2 = 'd w x y c z b a', dòng 3 = 'Vòng lặp phụ thuộc'; expectedOutput = 'core db api ui app' / 'd c b a w x y z' / 'Vòng lặp phụ thuộc'. Starter dòng 2 = 'd w x y a b c z' (không hợp lệ), dòng 3 = 'c a b'."
+  },
+  {
+    "slug": "tong-ket-cau-truc-du-lieu-va-thuat-toan",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án nhiễu này là một khẳng định đúng: phân tích độ phức tạp của thuật toán đếm số bước tính, không đo độ trễ khi chờ I/O mạng hay ổ đĩa, và trong chương trình thật đó là một lý do chính đáng khiến vẫn phải đo. Phương án nhiễu không có lỗi nào được cài vào (trái quy tắc 3). Explanation chỉ nhắc lại phương án được key, không bác bỏ phương án này. Mức Medium chứ không High: phương án được key khớp nguyên văn câu trong thân bài ('Ba: đo trước, và dừng khi đủ'), nên người học đọc kỹ vẫn chọn đúng. Lỗi nằm ở chỗ một người hiểu đúng bản chất có thể bị chấm sai, chứ không phải đáp án bị key nhầm.",
+    "bang_chung": "Thân bài: 'Độ phức tạp bỏ qua hằng số và bỏ qua cách truy cập bộ nhớ' (trùng phương án 0). Explanation của quiz[2] không nhắc tới mạng, ổ đĩa hay I/O. Big-O mô tả số phép tính tăng theo n, không mô tả thời gian chờ thiết bị ngoài (kiến thức chuẩn, không dẫn URL)."
+  }
+]

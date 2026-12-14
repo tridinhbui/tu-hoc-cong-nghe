@@ -1,0 +1,134 @@
+{
+  "slug": "du-an-tu-dong-hoa-bao-cao-thang",
+  "id": 1834,
+  "unit": "L078-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].items[4]",
+      "quote": "Bước 5 - Gọi AI (ChatGPT, Claude, Gemini hoặc Copilot qua node AI của n8n hay qua API) với bảng chỉ số và câu lệnh ở dưới.",
+      "loai": "thoi-diem",
+      "vi_sao": "n8n có node cho OpenAI, Anthropic, Google Gemini và Azure OpenAI, nhưng Microsoft Copilot không phải một mô hình gọi được qua node AI chung của n8n hay qua API công khai thông thường; tên sản phẩm (ChatGPT là ứng dụng, API là OpenAI) cũng bị trộn. Chưa xác minh tình trạng 2026-11.",
+      "nguon": null,
+      "de_xuat": "Viết \"mô hình của OpenAI, Anthropic hoặc Google qua node AI của n8n hay qua API\"; bỏ Copilot hoặc ghi rõ đường gọi (Azure OpenAI).",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Mô hình ngôn ngữ đoán chữ tiếp theo chứ không chạy phép tính, nên có lúc cộng sai hoặc đảo số",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: các trợ lý hiện nay có thể chạy mã (công cụ phân tích dữ liệu) để tính đúng. Lý do vững của bài là công thức tái lập được và ai cũng kiểm lại được, còn đầu ra AI không ổn định giữa các lần chạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vế: \"kể cả khi có công cụ tính, bạn không thấy và không kiểm lại được phép tính mỗi tháng như với công thức\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.bat_dau.text",
+      "quote": "Đêm cuối tháng, workflow gom số của bốn chi nhánh.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với Bước 7 và flow sections[12]: lịch chạy là \"ngày làm việc thứ 2 của tháng, sau hạn chót nhập số\" - chính để tránh thiếu số. Kịch bản chạy đêm cuối tháng tự tạo ra lỗi mà thiết kế đã phòng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Ngày làm việc thứ 2 của tháng, workflow gom số... Chi nhánh Thủ Đức vẫn chưa nhập dù đã qua hạn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].title",
+      "quote": "Từ bốn file tới một email nháp nằm chờ duyệt",
+      "loai": "bien-tap",
+      "vi_sao": "Flow lặp gần nguyên văn list Bước 1-7 ở sections[5] (lịch, gom, kiểm tra, công thức, AI, email); diagram và summary.formula là lần thứ ba, thứ tư. Không lần nào thêm cơ chế mới (vd. cách nối dữ liệu từ bước tính sang bước AI và email trong n8n).",
+      "nguon": null,
+      "de_xuat": "Dùng flow để cho thấy dữ liệu đi qua từng node (định dạng bảng chỉ số chèn vào {BANG_CHI_SO}, trường nào vào email) thay vì nhắc lại tên bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].type",
+      "quote": "exercise",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra; năm câu đều là câu thiết kế quy trình. practicePrompt có tính phần trăm tốt nhưng không về mã.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: hàm bao_cao bản starter in gì với dict thiếu Thủ Đức (đáp án -23.3%), nhiễu là các cách hiểu sai về None/sum.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.tinh_thieu.text",
+      "quote": "Tổng doanh thu tụt 25% so với tháng trước.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng tình huống thiếu Thủ Đức nhưng exercise ngay trước cho ra -23.3% (1150/1500). Hai con số khác nhau cho cùng một sự cố trong cùng bài.",
+      "nguon": null,
+      "de_xuat": "Dùng -23,3% ở scenario cho khớp exercise, hoặc ghi rõ số khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chia việc: ai làm gì",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn (\"Chia việc: ai làm gì\", \"Từng bước\", \"Xong là khi…\"); đọc riêng heading không ra lập luận. Hai list (Từng bước, Xong là khi) xen code và callout nhưng không có paragraph giải thích vì sao thứ tự đó.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, vd. \"Máy tính số, AI viết chữ, người quyết - vì mỗi bên sai theo kiểu khác nhau\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].concepts[1].en",
+      "quote": "Draft",
+      "loai": "bien-tap",
+      "vi_sao": "Cột \"en\" của conceptTable dành cho thuật ngữ gốc; \"AI\" ↔ \"Draft\" không phải bản dịch, và hàng người duyệt lại dùng \"Human-in-the-loop\" trùng tên với tiêu đề phụ.",
+      "nguon": null,
+      "de_xuat": "Dùng cặp thuật ngữ nhất quán: Deterministic step / Generative draft / Human review.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in \"Tổng: 1150 triệu, tăng -23.3%...\" và \"Tổng: 1590 triệu, tăng 6.0%...\" - lệch expectedOutput, trượt như mong đợi."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput. 1590/1500-1 = 6,0% đã kiểm."
+    },
+    {
+      "where": "sections[7] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Câu lệnh mẫu language text, không phải mã; đọc kỹ, hợp lệ."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 80/400=20%, 80/480=16,67%, 480/400=120% - đúng như ghi trong phương án."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Gọi AI (ChatGPT, Claude, Gemini hoặc Copilot qua node AI của n8n hay qua API) — 2026-11 n8n có node/đường gọi nào cho Microsoft Copilot không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chia việc công thức / AI / người duyệt có lý do rõ, và practicePrompt bắt đúng lỗi chia nhầm mẫu số mà AI hay mắc.",
+  "giong_van": "Giọng thực tế, câu ngắn; nhưng nhiều list và flow lặp lại các bước, heading là nhãn."
+}

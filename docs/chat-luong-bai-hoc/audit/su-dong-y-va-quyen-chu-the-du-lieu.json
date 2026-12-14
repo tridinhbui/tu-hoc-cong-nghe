@@ -1,0 +1,144 @@
+{
+  "slug": "su-dong-y-va-quyen-chu-the-du-lieu",
+  "id": 1444,
+  "unit": "L061-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Sự đồng ý theo Nghị định 13 phải là hành động chủ động",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài dạy Nghị định 13 như khung pháp lý hiện hành, không nhắc Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 (hiệu lực 01/01/2026) - chính kho bài này (du-lieu-ca-nhan-va-toi-thieu-hoa, quan-tri-he-thong-llm) đã ghi luật mới thay khung cũ. Ở 2026-11, người học được dẫn tới một văn bản có thể đã hết hiệu lực.",
+      "nguon": null,
+      "de_xuat": "Dẫn Luật 91/2025/QH15 và nghị định hướng dẫn hiện hành; nếu giữ Nghị định 13 thì ghi rõ là khung trước 01/01/2026.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Yêu cầu xuất dữ liệu của người dùng nên trả về cái gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy quyền nhận/xuất dữ liệu: conceptTable chỉ có biết, rút đồng ý, xoá; bản xuất dữ liệu chỉ được nhắc tên ở whyItMatters và application. Nội dung đáp án (dữ liệu sinh ra trong quá trình dùng, không trả bảng thô) chỉ xuất hiện trong lời giải.",
+      "nguon": null,
+      "de_xuat": "Thêm hàng thứ tư vào conceptTable (quyền được cung cấp/xuất dữ liệu) nói phạm vi bản xuất và vì sao không trả bảng thô.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].title",
+      "quote": "Bốn quyền và việc tương ứng phải làm",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói bốn quyền nhưng concepts chỉ có ba mục; có vẻ mục thứ tư (xuất dữ liệu) bị rơi - đúng chỗ quiz[4] hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm mục thứ tư hoặc sửa tiêu đề thành ba quyền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts",
+      "quote": "Right to erasure",
+      "loai": "ky-thuat",
+      "vi_sao": "Bảng chỉ liệt kê vài quyền mà không nói khung pháp lý Việt Nam có danh mục quyền dài hơn (truy cập, hạn chế xử lý, phản đối, khiếu nại...) - người học dễ tưởng ba/bốn quyền này là đủ để thiết kế luồng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nói đây là các quyền đòi hỏi luồng mã, danh mục đầy đủ nằm trong văn bản luật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "callout",
+      "quote": "Nút chạy không có nghĩa là luồng chạy",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu chuyện việc gửi thư đêm đọc danh sách tuần trước lặp ở paragraph, callout, exercise, flow, scenario, practicePrompt.explanation và quiz[3].explanation; ý về phiên bản văn bản và quyền xoá thì gần như không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Giữ câu chuyện ở callout + exercise; dùng flow/scenario cho quyền xoá đi tới bản sao lưu và bên thứ ba.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Đồng ý là trạng thái, không phải một lần ký",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài chỉ có một heading; quyền xoá, phiên bản văn bản, xuất dữ liệu không có mạch lập luận riêng, nên đọc heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần quyền xoá (vd. 'Xoá phải đi hết bản đồ dữ liệu, kể cả bản sao lưu') và phần lưu phiên bản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao phải lưu đồng ý theo từng mục đích riêng?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đoạn mã dùng danh_sach_tuan_truoc in ra gì, hoặc dòng nào khiến người đã rút vẫn nhận thư.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì trạng thái đồng ý được lưu trong bộ nhớ đệm nên nó có thể đã cũ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này gần đúng: bộ nhớ đệm cũ chính là một dạng của lỗi 'giá trị đóng băng' mà bài dạy; người hiểu bài có thể bảo vệ nó một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi sang nhiễu sai rõ hơn, vd. 'Vì đồng ý tự hết hạn sau mỗi phiên đăng nhập'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Nút xoá tài khoản dừng ở bảng chính",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ là tình huống giả định không nêu là minh hoạ, không có hệ thống/sự cố thật.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ là minh hoạ hoặc dùng một vụ việc công khai về xoá dữ liệu chưa triệt để.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in 'Gửi: an, binh, chi, dung / Bỏ qua: em' - khác expectedOutput, đúng là starter phải trượt."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput 'Gửi: an, chi, em\\nBỏ qua: binh, dung'. Sửa chỉ một dòng, khá dễ nhưng gắn đúng kỹ năng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Sự đồng ý theo Nghị định 13 phải là hành động chủ động, rõ ràng và cho từng mục đích cụ thể — Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026 có thay thế Nghị định 13/2023/NĐ-CP không, và nghị định hướng dẫn hiện hành (tháng 11/2026) là văn bản nào?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-lieu-ca-nhan-va-toi-thieu-hoa",
+      "noi_dung": "Bài kia ghi Luật 91/2025/QH15 có hiệu lực từ 01/01/2026, 'trước đó khung chính là Nghị định 13'; bài này dạy Nghị định 13 như văn bản hiện hành."
+    },
+    {
+      "slug": "quan-tri-he-thong-llm",
+      "noi_dung": "Bài kia nói Luật Bảo vệ dữ liệu cá nhân kế thừa Nghị định 13 và có hiệu lực từ 01/01/2026."
+    }
+  ],
+  "diem_manh": "Biến quyền rút đồng ý thành một lỗi kỹ thuật cụ thể (luồng nền đọc danh sách dựng sẵn) và cho người học sửa nó bằng mã.",
+  "giong_van": "Câu ngắn, tự nhiên, nói với đồng nghiệp; nhưng một heading duy nhất và cùng một câu chuyện lặp ở sáu chỗ."
+}

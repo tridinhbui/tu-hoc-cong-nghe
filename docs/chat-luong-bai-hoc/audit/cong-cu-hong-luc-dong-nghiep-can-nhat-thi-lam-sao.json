@@ -1,0 +1,121 @@
+{
+  "slug": "cong-cu-hong-luc-dong-nghiep-can-nhat-thi-lam-sao",
+  "id": 2558,
+  "unit": "L137-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].text",
+      "quote": "khi số đơn gấp đôi, thời gian gấp đôi, và chỉ thêm người mới kéo nó xuống",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức của chính biểu đồ là (15 + x*phut)/nguoi/60 có 15 phút cố định, nên số đơn gấp đôi không làm thời gian gấp đôi: 20 đơn 1,92 giờ, 40 đơn 3,58 giờ, tỷ lệ 1,87 (đã tính). Ngoài ra biểu thức chia cả 15 phút chuẩn bị cho số người, như thể chuẩn bị cũng chia được. \"Chỉ thêm người mới kéo nó xuống\" bỏ qua tham số thứ hai của chính biểu đồ: giảm phút mỗi đơn cũng kéo xuống.",
+      "nguon": null,
+      "de_xuat": "Viết \"gần gấp đôi\" và nói 15 phút là phần cố định; đặt 15 ngoài phép chia: 15/60 + x*phut/nguoi/60; sửa \"chỉ thêm người\" thành \"thêm người hoặc làm mỗi đơn nhanh hơn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Làm theo từng bước đã viết sẵn, trên bản giấy hoặc bản sao lưu.",
+      "loai": "su-pham",
+      "vi_sao": "Làm tay cần dữ liệu đang nằm trong chính công cụ hỏng (danh sách đơn, mã khách, số cũ). Bài nhắc \"bản sao lưu\" đúng một lần mà không dạy phải xuất/sao lưu định kỳ, sao lưu ở đâu, cũ bao nhiêu thì còn dùng được - trong khi đây là điều kiện để trang dự phòng chạy được.",
+      "nguon": null,
+      "de_xuat": "Thêm vào list (sections[6]) một mục: trang dự phòng ghi chỗ lấy bản sao dữ liệu mới nhất và lịch xuất bản sao; thêm một câu quiz về việc này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Làm tay 40 đơn mất 5 phút mỗi đơn. Tổng thời gian cho 40 đơn là bao nhiêu?",
+      "loai": "quiz",
+      "vi_sao": "Câu chỉ kiểm phép nhân 40 × 5, không kiểm kỹ năng của bài (ước lượng có kịp hạn không, cần mấy người). Bài đã có sẵn bối cảnh để hỏi câu áp dụng: 9 giờ tới trưa còn 180 phút nên một người không kịp.",
+      "nguon": null,
+      "de_xuat": "Hỏi: còn 3 giờ tới trưa, 40 đơn × 5 phút, cần tối thiểu mấy người? Đáp án 2 (200 phút > 180); nhiễu mang phép tính sai (1 người, 4 người do chia 200 cho 60 làm tròn lên...).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "200 phút, tức là khoảng 3 giờ 20 phút",
+      "loai": "bien-tap",
+      "vi_sao": "200 phút là đúng 3 giờ 20 phút (đã tính), chữ \"khoảng\" thừa và làm đáp án đúng nghe như ước lượng.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"khoảng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Công cụ hay hỏng đúng lúc dùng nhiều nhất, vì lúc đó dữ liệu lớn, nhiều người vào cùng lúc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định nhân quả quá chắc: tải cao là một nguyên nhân, nhưng phần lớn hỏng của công cụ nhỏ là do sửa nhầm (như chính realWorldExample: sửa nhầm công thức), và hỏng lúc gấp còn do hiệu ứng chọn lọc (lúc gấp mới để ý).",
+      "nguon": null,
+      "de_xuat": "Viết: \"Ngày hỏng thường là ngày dùng nhiều: nhiều người cùng vào, nhiều người cùng sửa, và đó cũng là ngày bạn để ý nhất.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: ngày hỏng luôn là ngày gấp",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất cho cả bài; chart, flow, list, scenario nối nhau không có heading dẫn lập luận. Phần \"viết trang dự phòng thế nào\" (list) và phần \"lúc hỏng làm gì\" (flow) là hai việc khác thời điểm mà không được tách.",
+      "nguon": null,
+      "de_xuat": "Thêm hai heading mệnh đề: \"Trước ngày hỏng: viết một trang mở được khi công cụ không mở\" và \"Lúc hỏng: làm tay, ghi từng đơn, nhập bù\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Bài sau: dự án tổng kết, công cụ có hướng dẫn một trang và người duy trì.",
+      "loai": "su-pham",
+      "vi_sao": "Nối với bài sau chỉ bằng câu \"bài sau nói về\" (rubric T4).",
+      "nguon": null,
+      "de_xuat": "Nối bằng nội dung: trang dự phòng chính là một phần của gói bàn giao ở dự án tổng kết.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính (15 + x*phut)/nguoi/60 ở hai đầu thanh trượt: 0,053-10,25 giờ, không NaN/Infinity; nguoi min 1 nên không chia 0. 20 đơn 1,92 giờ, 40 đơn 3,58 giờ (tỷ lệ 1,87, không gấp đôi như callout nói)."
+    },
+    {
+      "where": "quiz[4].options",
+      "ket_qua": "khop",
+      "ghi_chu": "40×5=200=3 giờ 20 phút; 40÷5=8; 40+5=45; 40×3=120 - mọi phép tính ghi trong nhiễu ra đúng số."
+    },
+    {
+      "where": "sections[7].nodes.good",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "3 người × 5 phút/đơn: 40 đơn mất khoảng 67 phút (+15 phút chuẩn bị = 72 phút theo công thức biểu đồ), xong trước 11 giờ - khớp kết cục tốt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "dat-canh-bao-khi-luong-hong-va-nguoi-thay-the",
+      "noi_dung": "Không mâu thuẫn: bài 2477 cũng dạy ghi người thay khi người duy trì vắng, khớp quiz[3]."
+    }
+  ],
+  "diem_manh": "Biểu đồ có hai thanh trượt số đơn và số người cho thấy đúng con số buộc phải chia việc, và scenario bám sát hai sai lầm thật (chờ người sửa, làm tay không ghi).",
+  "giong_van": "Câu ngắn, ví dụ thang máy và cầu thang bộ trúng; bài mỏng, một heading, phần dữ liệu cho việc làm tay bị bỏ qua."
+}

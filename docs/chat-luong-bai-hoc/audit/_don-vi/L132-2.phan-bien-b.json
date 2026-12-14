@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-nho-quy-trinh-mot-trang-co-ba-buoc-ai",
+    "where": "quiz[0].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng là thân bài (sections 0-8) không có câu nào giải thích vì sao là ba bước: sections[3] chỉ ra lệnh 'Chọn đúng ba bước giao AI', flow sections[4] cũng vậy. Cụm 'thấy lợi ích' / 'kiểm soát' không xuất hiện trong khối nào. Tuy nhiên không phải mã sai: đáp án được khoá hợp lý, tương thích (không mâu thuẫn) với lý do ở câu mở đầu ('ép so sánh và giải thích vì sao chọn'), và ba nhiễu đều là các ngộ nhận đã bị explanation của câu mở đầu bác (không có công cụ giới hạn ba lần, không có quy định chung, AI không sai hết từ bước thứ tư). Nên người học chỉ trả lời được bằng loại trừ các ngộ nhận đã học ở câu mở đầu, không nhờ hiểu lý do được dạy - câu hỏi dễ đoán và thiếu nền trong thân bài. Không có người hiểu bài nào bị chấm sai, nên High là thổi phồng.",
+    "bang_chung": "sections[3].items[1]: 'Bước 2 - Chọn đúng ba bước giao AI: lặp lại nhiều, tốn phút, có khuôn...' (không có lý do cho số ba). Lý do 'đủ đo lợi ích, ít để kiểm soát' chỉ có trong quiz[0].explanation. Opening explanation: 'Giới hạn ba bước ép bạn so sánh các bước và giải thích vì sao chọn' - khác nhưng không trái quiz[0]. Ba nhiễu quiz[0] lặp lại openingOptions[0],[2],[3]."
+  },
+  {
+    "slug": "cong-duyet-khi-nao-bat-buoc-co-nguoi",
+    "where": "quiz[3].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án khoá vẫn là đáp án đúng nhất theo chính bài: khối so sánh sections[7] ghi 'Cho đi thẳng: Thư theo mẫu cố định ... Kiểm mẫu định kỳ là đủ' - option[0] gần như chép nguyên khối này; feynman sections[1] xếp 'Thư mẫu ... không tiền không cam kết' vào nhóm qua thẳng; summary.commonMistake gọi 'Bắt duyệt tất cả' là lỗi; keyTakeaways[3] 'Chỉ đặt cổng ở nơi rủi ro cao'. Nhiễu 'Bắt người duyệt đọc từng thư' viện lý do 'chắc không có sai sót' chung chung, chính là kiểu duyệt tất cả bài cảnh báo, không phải áp dụng nhóm dữ liệu khách. Tên người nhận chèn vào thư gửi cho chính người đó không phải là rò dữ liệu cá nhân trong thực tế (thư giao dịch theo mẫu như đặt lại mật khẩu được gửi tự động khắp nơi). Có một khiếm khuyết thật nhưng nhỏ và nằm ở thân bài chứ không ở mã đáp án: sections[6].items[2] liệt kê 'tên' trong dữ liệu khách mà không loại trừ tên người nhận, nên nếu đọc từng chữ thì gần như mọi thư mẫu đều phải dừng - nên sửa câu chữ ở thân bài (vd. 'thông tin cá nhân ngoài tên người nhận'), không đổi khoá.",
+    "bang_chung": "sections[7].left.text: 'Thư theo mẫu cố định, ... Kiểm mẫu định kỳ là đủ.' quiz[3].options[0]: 'Cho gửi thẳng, dùng mẫu cố định và kiểm tra mẫu định kỳ'. summary.commonMistake: 'Bắt duyệt tất cả...'. Khiếm khuyết câu chữ: sections[6].items[2] 'Dữ liệu khách: tên, số điện thoại, đơn hàng...'."
+  }
+]

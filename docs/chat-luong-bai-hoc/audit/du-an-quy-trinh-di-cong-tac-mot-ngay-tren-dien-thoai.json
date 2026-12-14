@@ -1,0 +1,115 @@
+{
+  "slug": "du-an-quy-trinh-di-cong-tac-mot-ngay-tren-dien-thoai",
+  "id": 2389,
+  "unit": "L120-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.question",
+      "quote": "Bước nào trong quy trình năm bước KHÔNG nên giao hoàn toàn cho AI?",
+      "loai": "quiz",
+      "vi_sao": "Chính bài dạy rằng không bước nào được giao hoàn toàn cho AI: thư cảm ơn phải đọc lại trước khi gửi (quiz[3] gọi đó là bắt buộc, scenario bad3 phạt việc gửi luôn), gom ghi chú phải đối chiếu với ghi chú gốc (list và scenario s3). Vì vậy ba phương án nhiễu \"Nháp thư cảm ơn sau buổi gặp\", \"Gom ghi chú thành danh sách việc\" cũng là bước KHÔNG nên giao hoàn toàn; lời giải còn tự thừa nhận điều đó bằng vế \"nếu bạn đọc lại\". Người hiểu bài bảo vệ được ít nhất hai nhiễu.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Bước nào AI không thể làm thay, kể cả khi bạn đọc lại kết quả?\" hoặc đổi nhiễu thành những việc mà bài thật sự cho phép AI làm gần như trọn (vd. gợi ý câu hỏi trước chuyến đi) và một sai lầm thật về phân vai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Lời chào và cách xưng hô hai bên",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3): \"Lời chào và cách xưng hô hai bên\", \"Nội dung cuộc trò chuyện ngoài lề về giao thông\" ở quiz[1], \"Lịch xe buýt tới nhà khách\" ở quiz[4], \"Thêm vài câu chúc tụng thật dài để thư trang trọng hơn với khách\" ở quiz[3] đều bị loại ngay khi nhìn. Câu bốn phương án thành câu hai phương án; quiz chỉ kiểm nhớ chứ không kiểm hiểu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn có thật: quiz[1] dùng \"Ý chính khách vừa nói, vì bản dịch trực tiếp đã hiện trên màn hình\"; quiz[4] dùng \"Ảnh chụp bảng trắng sau họp, vì chỉ là chữ viết tay\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Chuẩn bị: ghi mục tiêu, thông tin cần hỏi và câu hỏi chính trước chuyến đi",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài nhất duy nhất và vượt xa các nhiễu ở cả câu mở đầu (74 ký tự so với 53-62) lẫn practicePrompt (48 so với 28-32). Chọn phương án dài nhất là trúng cả hai câu mà không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Rút đáp án mở đầu về \"Ghi mục tiêu và câu hỏi chính trước chuyến đi\" (chỉ nêu khẳng định) và kéo dài một nhiễu bằng chính sai lầm của nó; ở practicePrompt kéo dài các nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "dịch tại chỗ, đọc chữ lạ, bắt lỗi dịch, gom ghi chú",
+      "loai": "su-pham",
+      "vi_sao": "Lead hứa nối bốn mảnh bài 6-9, nhưng quy trình năm bước chỉ dùng bài 6 (viết số ra cho khách xác nhận) và bài 9 (gom nguyên văn). \"Đọc chữ lạ\" (bài 7) và \"bắt lỗi dịch\" bằng dịch ngược, soát từ trước/sau, tối thiểu/tối đa (bài 8) không xuất hiện ở bước nào, kể cả khi bước 2 nhắc tới người nước ngoài. Mini dự án vì thế không thật sự tổng hợp phần vừa học.",
+      "nguon": null,
+      "de_xuat": "Ở bước 2 hoặc 3 thêm một câu: điều khoản đã dịch thì dịch ngược và soát các từ then chốt như bài 8; tài liệu khách đưa bằng tiếng nước ngoài thì chụp và dịch như bài 7 nhưng không bấm theo bản dịch khi chưa chắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Viết số lượng, ngày, giá ra cho khách xem và gật, như bài 6.",
+      "loai": "su-pham",
+      "vi_sao": "Các bước chỉ được nêu, không giải thích vì sao: không nói máy nghe nhầm và dịch nhầm con số ra sao nên phải viết ra, không nói vì sao AI soạn thư lại tự thêm lời hứa (scenario bad3 có hậu quả nhưng thân bài không có cơ chế). Phụ đề hứa \"mỗi bước có một chỗ AI giúp và một chỗ bạn phải kiểm\" nhưng bước 2 và 3 không nêu AI giúp gì, bước 2 không nêu kiểm gì.",
+      "nguon": null,
+      "de_xuat": "Thêm vào detail mỗi bước một vế \"vì sao\" ngắn và tách rõ \"AI giúp: ... / Bạn kiểm: ...\" cho cả năm bước, đúng lời hứa của phụ đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Tình huống: ba khách trong một ngày",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn chứ không phải mệnh đề; đoạn ngay dưới nó không kể tình huống ba khách mà nói chung chung về các bước. Đọc riêng heading không ra được dàn ý lập luận (chuẩn mục 2, luật 2).",
+      "nguon": null,
+      "de_xuat": "Chia thân bài bằng hai, ba heading mệnh đề, vd. \"Phần lớn rủi ro nằm ở con số, nên xác nhận bằng chữ chứ không bằng trí nhớ\" và \"Cuối ngày, AI sắp xếp còn bạn giữ nguyên văn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Trước chuyến đi: mục tiêu, ba câu hỏi, hai thứ phải xác nhận.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list ngay sau flow chép lại đúng nội dung năm bước (gộp thành bốn), rồi closing (\"Chuẩn bị, ghi nhanh, xác nhận bằng cách viết, gom nguyên văn, đọc lại thư.\"), summary.keyIdea, summary.formula, keyTakeaways và diagram lại nhắc cùng chuỗi đó. Cùng một ý xuất hiện khoảng sáu lần mà không thêm góc nhìn (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một đoạn nói điều flow chưa nói (bước nào hay bị bỏ nhất và cái giá của nó); viết lại closing thành một góc nhìn mới, vd. hai bước con người không giao được là xác nhận và đọc lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Công cụ sẵn sàng hay thư viết trước đều có ích",
+      "loai": "bien-tap",
+      "vi_sao": "Mâu thuẫn nhẹ trong cùng bài: lời giải câu mở đầu nói \"soạn thư cảm ơn trước khi gặp thì bạn chưa biết thư nói gì\", còn lời giải quiz[0] lại bảo thư viết trước \"có ích\". Lời giải quiz[0] cũng không nói vì sao \"Soạn sẵn mọi câu trả lời khách có thể hỏi bạn\" sai.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Công cụ sẵn sàng thì có ích, còn soạn sẵn câu trả lời hay thư cảm ơn thì chưa biết khách sẽ nói gì\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "nói thay gõ, chụp danh thiếp, dịch tại chỗ, gom ghi chú",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters kể bốn mảnh khác với lead (\"dịch tại chỗ, đọc chữ lạ, bắt lỗi dịch, gom ghi chú\"); hai trường đứng gần nhau trên trang nên người học thấy hai danh sách không khớp.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một danh sách, hoặc để whyItMatters nói lợi ích (không phải nghĩ lại từ đầu) và bỏ phần liệt kê.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario ba khách gắn đúng mạch bài, mỗi lựa chọn sai có hậu quả cụ thể (quên hỏi ngày giao, nhớ sai con số, thư tự thêm \"giảm giá 5%\"), và các bước tham chiếu bài 6, bài 9 khớp nội dung thật của hai bài đó.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, phép so sánh đi chợ dễ hiểu, nhưng bài đọc như một danh sách nhắc việc lặp lại nhiều lần hơn là một người giải thích vì sao từng bước cần có."
+}

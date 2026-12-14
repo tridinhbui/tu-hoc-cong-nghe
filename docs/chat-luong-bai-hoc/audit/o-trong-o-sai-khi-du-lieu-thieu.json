@@ -1,0 +1,138 @@
+{
+ "slug": "o-trong-o-sai-khi-du-lieu-thieu",
+ "id": 2426,
+ "unit": "L124-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[3].explanation",
+   "quote": "bạn có thể chặn bằng cách đặt kiểu số cho trường ở biểu mẫu",
+   "loai": "ky-thuat",
+   "vi_sao": "Số điện thoại Việt Nam bắt đầu bằng 0; ô kiểu số (input type=number, cột số trong bảng tính) bỏ mất số 0 đầu và nhận cả số sai độ dài, nên làm theo lời khuyên này sinh ra đúng loại 'ô sai' mà câu hỏi đang dạy cách chặn. Bài 40 (on-tap-nen-tang-du-lieu) dạy ngược lại: số điện thoại phải lưu là chuỗi.",
+   "nguon": null,
+   "de_xuat": "Đổi thành: kiểm định dạng ở biểu mẫu (10 chữ số, bắt đầu bằng 0) hoặc thêm bước kiểm tra; giữ trường ở dạng văn bản.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[1]",
+   "quote": "Ba lối ra: dừng, bỏ qua, hoặc ghi nhãn rồi báo cho bạn.",
+   "loai": "su-pham",
+   "vi_sao": "Bộ 'ba lối ra' – khái niệm trung tâm của bài – được nêu khác nhau ở mỗi chỗ: subtitle 'dừng, bỏ qua hay báo cho bạn', flow bước 4 'Dừng và báo khách, ghi dòng có nhãn thiếu, hoặc chạy tiếp', feynman có bốn hàng (trả lại / ghi nhận / hỏi người có quyền / không quyết gì). Người học không biết 'bỏ qua' là chạy tiếp (lối bài coi là sai) hay là nhánh bỏ bước phụ (lối đúng cho ô tuỳ chọn).",
+   "nguon": null,
+   "de_xuat": "Chốt một bộ tên duy nhất (ví dụ: dừng và trả lại / ghi nhãn rồi báo / bỏ qua bước phụ thuộc) và dùng đúng bộ đó ở subtitle, flow, feynman, keyTakeaways, closing.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].question",
+   "quote": "Khi một ô bắt buộc bị bỏ trống, cách xử lý nào vừa không làm khách mất đơn vừa không để lỗi lọt xuống bước sau?",
+   "loai": "quiz",
+   "vi_sao": "quiz[1] định nghĩa ô bắt buộc là 'Khách không gửi được khi còn trống ô đó', nên tiền đề 'ô bắt buộc bị bỏ trống' tự mâu thuẫn trong cùng bộ quiz; ở đây 'bắt buộc' mang nghĩa 'cần cho nghiệp vụ' chứ không phải ràng buộc của biểu mẫu.",
+   "nguon": null,
+   "de_xuat": "Viết lại tiền đề: 'Một ô cần cho bước giao hàng nhưng biểu mẫu chưa đặt bắt buộc, và khách bỏ trống...'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Hai loại này cần hai cách kiểm tra khác nhau, và bài này chủ yếu nói về loại thứ nhất.",
+   "loai": "su-pham",
+   "vi_sao": "Thân bài chỉ nêu ô trống khác ô sai, không giải thích kiểm thế nào; trong khi quiz[3] và bài tập (kiểm @, trim khoảng trắng) đòi chính kỹ năng đó. Cơ chế 'chuỗi chỉ có khoảng trắng vẫn là có giá trị' chỉ xuất hiện trong hints/explanation của exercise, nằm trong mục gập.",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph này: một đoạn nói ô chỉ có dấu cách vẫn lọt kiểm 'rỗng', và ô sai cần kiểm hình dạng (có @, đủ 10 số).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].oneLiner",
+   "quote": "Luồng cũng như lễ tân mới: nếu bạn không dặn trước, nó sẽ làm cách dễ nhất là cứ cho phiếu đi tiếp.",
+   "loai": "su-pham",
+   "vi_sao": "Trực giác chính của bài (bảng lễ tân ↔ luồng) nằm trong khối feynman, hiển thị trong mục gập 'Học sâu hơn'; phần hiện ra chỉ có lead hai câu và một paragraph ba câu, nên phần lớn người học không thấy ba lối ra được giải thích.",
+   "nguon": null,
+   "de_xuat": "Chuyển ý của feynman vào paragraph sections[3] (làm giàu trong khối, không đổi chỉ số).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[11].lines[2]",
+   "quote": "Đừng để luồng tự điền giá trị cho đỡ trống.",
+   "loai": "bien-tap",
+   "vi_sao": "Lặp gần nguyên câu callout sections[6] ('Đừng để luồng tự điền giá trị cho đỡ trống'); closing[0] lặp keyTakeaways[0] và explanation câu mở đầu. Closing không thêm góc nhìn mới.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing thành một câu tổng hợp mới, ví dụ vì sao giá trị bịa khó phát hiện hơn ô trống.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].nodes.run.choices[0].label",
+   "quote": "Gọi hỏi khách qua email rồi thêm quy tắc kiểm tra ô trống",
+   "loai": "bien-tap",
+   "vi_sao": "'Gọi hỏi qua email' là cách nói tự mâu thuẫn.",
+   "nguon": null,
+   "de_xuat": "Đổi thành 'Email hỏi lại khách rồi thêm quy tắc kiểm tra ô trống'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Một phòng khám nhỏ (hypothetical)",
+   "loai": "bien-tap",
+   "vi_sao": "Chữ tiếng Anh chen giữa câu tiếng Việt; trường company đã ghi 'Tình huống minh hoạ'.",
+   "nguon": null,
+   "de_xuat": "Bỏ '(hypothetical)'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "openingOptions[3]",
+   "quote": "Không có gì xảy ra vì ô trống không bao giờ làm ảnh hưởng bước khác",
+   "loai": "quiz",
+   "vi_sao": "Phương án gần với kiểu nhiễu vô nghĩa (AGENTS.md luật 4): người học loại ngay, câu mở đầu thành ba phương án.",
+   "nguon": null,
+   "de_xuat": "Thay bằng một ngộ nhận thật, ví dụ 'Thư xác nhận báo lỗi cho khách vì thiếu số điện thoại'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[10] exercise.starter",
+   "ket_qua": "lech",
+   "ghi_chu": "Chạy bằng node: cho dòng 3 và 5 đi tiếp, in 'Đi tiếp: 4, cần xem lại: 2' – trượt đúng như explanation nói."
+  },
+  {
+   "where": "sections[10] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "Chạy bằng node, khớp expectedOutput từng ký tự."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "on-tap-nen-tang-du-lieu",
+   "noi_dung": "Bài 40 nói cột kiểu số làm mất số 0 đầu nên số điện thoại phải lưu là chuỗi; quiz[3].explanation bài này khuyên đặt kiểu số cho trường điện thoại."
+  }
+ ],
+ "diem_manh": "Bài tập JS thất bại-trước-thành-công thật (khoảng trắng và email thiếu @ lọt qua kiểm rỗng) và scenario có đường sửa sai cho cả ba lựa chọn.",
+ "giong_van": "Câu ngắn, tự nhiên, ví dụ đời thường; nhưng văn xuôi hiện ra rất mỏng và bộ 'ba lối ra' đổi tên giữa các trường."
+}

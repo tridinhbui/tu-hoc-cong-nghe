@@ -1,0 +1,140 @@
+{
+  "slug": "chat-luong-ma-do-bang-gi",
+  "id": 1101,
+  "unit": "L045-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao tỷ lệ chú thích không phản ánh chất lượng?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ liệt kê tỷ lệ chú thích trong khối comparison; lý do nó không phản ánh chất lượng (chú thích nhiều là dấu hiệu mã khó hiểu, chú thích sai còn hại hơn) chỉ xuất hiện ở closing, không có trong mạch dạy.",
+      "nguon": null,
+      "de_xuat": "Đưa lập luận về tỷ lệ chú thích vào một paragraph trong thân bài (sau khối comparison), để closing chỉ còn thêm góc nhìn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options",
+      "quote": "Theo dõi xu hướng theo thời gian và báo cáo định kỳ cho cả đội cùng biết",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Cách dùng chỉ số nào đúng?' không giới hạn; theo dõi xu hướng không đặt ngưỡng, không biến chỉ số thành mục tiêu và là cách dùng chỉ số được khuyên phổ biến. Lời giải không bác phương án này, nên người hiểu bài bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành sai lầm thật, ví dụ 'Gắn chỉ số vào đánh giá hiệu suất từng người để ai cũng có động lực cải thiện', và để lời giải nói vì sao nó sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].left.text",
+      "quote": "Độ phức tạp vòng lặp, độ phủ kiểm thử, số dòng, tỷ lệ chú thích, số phụ thuộc.",
+      "loai": "bien-tap",
+      "vi_sao": "'Độ phức tạp vòng lặp' là cách dịch tự chế của cyclomatic complexity và gợi sai rằng chỉ số đếm vòng lặp; thực ra nó đếm số đường đi độc lập/điểm rẽ nhánh. Bài không bao giờ định nghĩa nó hay nêu từ gốc, dù nó xuất hiện ở câu mở đầu và khối feynman.",
+      "nguon": null,
+      "de_xuat": "Dùng 'độ phức tạp cyclomatic (số nhánh rẽ độc lập trong hàm)' ở lần xuất hiện đầu, rồi giữ nhất quán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options",
+      "quote": "Vì chú thích nhiều thường là dấu hiệu mã khó hiểu, và chú thích cũ đi mà mã thì không",
+      "loai": "ky-thuat",
+      "vi_sao": "'Chú thích cũ đi mà mã thì không' nói ngược cơ chế: mã thay đổi còn chú thích không được cập nhật nên lệch. Thêm nữa, 'chú thích nhiều là dấu hiệu mã khó hiểu' là quan điểm có ngoại lệ lớn (tài liệu API công khai, docstring) mà bài nêu như sự thật không điều kiện.",
+      "nguon": null,
+      "de_xuat": "Viết 'chú thích không được sửa khi mã đổi nên lệch dần', và giới hạn ý đầu vào chú thích diễn giải lại mã.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Hệ quả quan trọng nhất: đặt một chỉ số làm MỤC TIÊU thì người ta tối ưu chính chỉ số đó.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế trung tâm của bài (định luật Goodhart) chỉ được nêu và minh hoạ một lần, không giải thích vì sao áp lực mục tiêu làm chỉ số tách khỏi thứ nó đại diện, cũng không nêu tên để người học tra tiếp. Định nghĩa 'chất lượng = chi phí thay đổi' cũng chỉ được khẳng định.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nêu tên Goodhart và giải thích từng bước: chỉ số tương quan với chất lượng → bị đặt làm mục tiêu → người ta tìm đường rẻ nhất tới con số → tương quan vỡ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Không có định nghĩa thì mọi tranh luận về chất lượng đều là tranh luận về sở thích.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead gần như trùng nguyên câu; realWorldExample lặp lại gần nguyên văn sections[5] và lời giải quiz[1]; câu 'Một hàm phức tạp mà không ai đụng tới thì không gây hại' lặp ở sections[8] và quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng trực giác khác; cho realWorldExample một tình huống khác với ví dụ trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao chất lượng mã khó đo trực tiếp?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra; năm câu đều là 'vì sao' dạng diễn đạt lại thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đọc mã: cho đoạn lọc chỉ có một điều kiện và hỏi tệp nào bị in thừa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "và nhận lại đúng hành vi tối ưu chỉ số mà câu trên mô tả",
+      "loai": "bien-tap",
+      "vi_sao": "'câu trên' giả định thứ tự câu hỏi; ở /kiem-tra hay ôn câu sai câu này hiện một mình nên tham chiếu treo.",
+      "nguon": null,
+      "de_xuat": "Nói thẳng: 'và nhận lại đúng hành vi tối ưu chỉ số thay vì tối ưu chất lượng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "Mã khởi đầu lọc theo mỗi độ phức tạp.",
+      "loai": "bien-tap",
+      "vi_sao": "'mỗi' theo nghĩa 'chỉ' là khẩu ngữ, đọc dễ nhầm thành 'từng'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Mã khởi đầu chỉ lọc theo độ phức tạp.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 5 dòng (thêm export.py, legacy_report.py), trượt như mong đợi."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -I, in đúng expectedOutput 3 dòng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Chỉ dấu hữu ích nhất là GIAO của hai thứ: tần suất thay đổi và độ phức tạp. — cần nguồn (phân tích hotspot kiểu Tornhill) cho khẳng định 'hữu ích nhất'."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "no-ky-thuat-quyet-dinh-tra-cai-nao",
+      "noi_dung": "Bài này lấy tần suất thay đổi từ lịch sử kho mã; bài nợ kỹ thuật nói yếu tố 'chỗ sắp làm việc' lấy từ lộ trình sản phẩm, không lấy từ mã. Không mâu thuẫn đáp án nhưng hai bài liền nhau không nối hai cách nhìn quá khứ/tương lai."
+    }
+  ],
+  "diem_manh": "Bài tập và kịch bản cùng dạy đúng một ý cốt lõi là giao của tần suất sửa và độ phức tạp, với bài tập trượt-trước-qua-sau phụ thuộc vào ý đó.",
+  "giong_van": "Câu ngắn, rõ, nhưng ba heading còn là nhãn và cùng một câu lặp ở năm trường; cyclomatic complexity bị dịch tự chế thành 'độ phức tạp vòng lặp'."
+}

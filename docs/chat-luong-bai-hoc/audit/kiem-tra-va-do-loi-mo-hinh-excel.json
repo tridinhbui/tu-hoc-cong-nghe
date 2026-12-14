@@ -1,0 +1,130 @@
+{
+  "slug": "kiem-tra-va-do-loi-mo-hinh-excel",
+  "id": 1434,
+  "unit": "L060-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].concepts[3].def",
+      "quote": "Một ô đen lẫn giữa vùng xanh dương nghĩa là ai đó vừa ghi đè công thức bằng một con số cứng",
+      "loai": "ky-thuat",
+      "vi_sao": "Logic bị đảo: màu chữ do người dựng tô tay, gõ đè một số lên ô công thức không đổi màu ô. Theo chính quy ước bài nêu (xanh dương = nhập tay, đen = công thức), một ô đen giữa vùng xanh dương là một công thức nằm giữa vùng giả định, không phải số cứng đè lên công thức. Số cứng đè công thức là ô vẫn màu đen nhưng chứa hằng số - chỉ lộ ra qua Ctrl + ` hoặc Go To Special > Constants. Người học tin câu này sẽ đi tìm sai chỗ.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Màu không tự đổi khi ai đó gõ đè, nên quy ước chỉ có ích khi kết hợp Ctrl + ` hoặc Go To Special > Constants để tìm ô đen mà chứa số cứng'. Bản EN cùng câu cần sửa song song.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2]",
+      "quote": "Kiểm tra tính hợp lý (sanity check) nghĩa là gì trong bối cảnh mô hình?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không có một câu nào về sanity check/đối chiếu với hiểu biết ngành; khái niệm chỉ xuất hiện trong keyTakeaways và chính lời giải quiz. Câu hỏi kiểm một thứ bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau dòng kiểm tra nói vì sao dòng kiểm bằng 0 vẫn không bắt được giả định sai (mọi công thức khớp nhau nhưng số vô lý), kèm một ví dụ hạ tầng cụ thể.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].concepts[1].en",
+      "quote": "Trace precedents (Ctrl+[)",
+      "loai": "ky-thuat",
+      "vi_sao": "Ctrl+[ không phải lệnh Trace Precedents: nó chọn/nhảy tới ô nguồn trực tiếp (kể cả sang sheet khác), còn Trace Precedents (Formulas > Trace Precedents, Alt M P) vẽ mũi tên. quiz[0] lại định nghĩa trace precedents là 'Vẽ mũi tên', nên bài tự dùng một tên cho hai thao tác khác nhau. Bài phim-tat-excel-va-ky-luat-ban-phim mô tả đúng Ctrl+[ là 'nhảy tới ô nguồn'.",
+      "nguon": null,
+      "de_xuat": "Tách hai thao tác: 'Ctrl + [ nhảy tới ô nguồn; Trace Precedents (Alt M P) vẽ mũi tên' và giữ quiz[0] khớp với một trong hai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Đã có những dự án lớn phải mua thừa hàng trăm máy chủ vì một lỗi công thức đơn giản trong bảng tính dự phóng tải",
+      "loai": "nguon",
+      "vi_sao": "Ví dụ thực tế không có tên, không có nguồn, công ty là 'Sai sót bảng tính trong các dự án thực tế' - là khẳng định chung chung chứ không phải một ví dụ kiểm chứng được. Thêm nữa 'một dòng bị ẩn không được tính vào tổng' đi ngược quiz[3], nơi bài nói công thức vẫn tính dòng ẩn.",
+      "nguon": null,
+      "de_xuat": "Dùng một sự cố có thật có nguồn (vd. các ca được ghi nhận về lỗi bảng tính) hoặc ghi rõ là tình huống minh hoạ; sửa 'dòng ẩn không được tính' thành 'vùng cộng bỏ sót dòng ẩn chèn thêm' cho khớp quiz[3].",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì các dòng và cột bị ẩn sẽ không xuất hiện khi in bảng tính ra giấy",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này là một sự thật (Excel mặc định không in dòng/cột ẩn), chỉ không trả lời đúng câu 'vì sao nguy hiểm'. Người hiểu Excel có thể bảo vệ nó một phần; và chuyện ẩn/nhóm chỉ được dạy trong lời giải.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận thật, ví dụ 'Vì SUM bỏ qua dòng ẩn nên tổng trên màn hình nhỏ hơn tổng thật'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Kiểm ô kiểm tra, số cứng, lỗi và kịch bản cực đoan",
+      "loai": "quiz",
+      "vi_sao": "Kịch bản cực đoan không được dạy ở thân bài, chỉ xuất hiện trong lời giải của chính câu này; hai nhiễu còn lại ('Định dạng lại màu sắc...', 'Nén file...') bị loại ngay nên câu thành chọn một trong hai.",
+      "nguon": null,
+      "de_xuat": "Đưa bước 'chạy giá trị biên' vào flow ở sections[8] và viết nhiễu là quy trình rà soát nghe hợp lý nhưng thiếu một bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Ba tầng phòng vệ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading; heading đầu là nhãn. Hai conceptTable (sections[2], sections[5]) lặp nhau ở tầng Chẩn đoán (F9, trace precedents, hiện công thức), rồi flow ở sections[8] lặp lần ba cùng bộ công cụ. Callout, scenario, flow đứng sau đó không có heading dẫn.",
+      "nguon": null,
+      "de_xuat": "Gộp conceptTable đầu vào paragraph mở; thêm heading mệnh đề trước scenario/flow (vd. 'Ô đỏ chỉ nói có lỗi, thứ tự dò mới nói lỗi ở đâu').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Một bảng tính cho ra tỷ lệ trúng cache 95% cho một hệ thống ghi nhiều hơn đọc là sai ở đâu đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Tỷ lệ trúng cache tính trên lượt đọc; hệ thống ghi nhiều vẫn có thể có tỷ lệ trúng 95% trên phần đọc. Ví dụ sanity check nên là một mâu thuẫn chắc chắn.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ, vd. 'số máy chủ cần cho mùa thấp điểm lớn hơn mùa cao điểm'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "biến mô hình thành thứ tự báo lỗi",
+      "loai": "bien-tap",
+      "vi_sao": "'thứ tự báo lỗi' đọc thành 'thứ tự (order) của việc báo lỗi'; nhiều khả năng thiếu chữ 'động' (ý là mô hình tự động báo lỗi).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'biến mô hình thành thứ tự động báo lỗi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise; phím tắt Excel đối chiếu bằng kiến thức chuẩn (Ctrl+` hiện công thức, F9 đánh giá đoạn chọn, Esc huỷ, Ctrl+[ chọn ô nguồn trực tiếp)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đã có những dự án lớn phải mua thừa hàng trăm máy chủ vì một lỗi công thức đơn giản trong bảng tính dự phóng tải - có sự cố cụ thể nào được ghi nhận không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Dòng kiểm bằng 0 được giải thích cụ thể bằng ba bảng hạ tầng, và scenario cho thấy đúng hậu quả của việc ép số khớp.",
+  "giong_van": "Câu rõ, tự nhiên, giữ thuật ngữ Anh hợp lý; nhưng bài ít heading và lặp bộ công cụ chẩn đoán ba lần."
+}

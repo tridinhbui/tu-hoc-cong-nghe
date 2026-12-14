@@ -1,0 +1,143 @@
+{
+  "slug": "sua-mot-cho-mot-lan-vi-sao-khong-nen-doi-nam-thu",
+  "id": 2570,
+  "unit": "L139-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].steps[4].detail",
+      "quote": "Khỏi thì dừng. Không khỏi thì hoàn tác rồi sang cách số 2.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy trình 'đổi một chỗ, không khỏi thì hoàn tác' chỉ đúng khi lỗi có một nguyên nhân và một chỗ sửa đủ. Khi lỗi có hai nguyên nhân cùng lúc (chính danh sách gợi ý trong aiLab của bài: ô B7 là chữ VÀ vùng cộng thiếu dòng cuối), mỗi cách sửa riêng lẻ đều 'không khỏi', bị hoàn tác, và người học kết luận không cách nào có tác dụng. Feynman cũng suy luận sai đúng chỗ này: 'chưa sáng thì bóng đó ổn' là sai khi dãy có hai bóng hỏng. Bài không nêu giới hạn này ở đâu cả.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn vào callout 'Khi hoàn tác' (không chèn khối mới): nếu một cách làm kết quả khá hơn nhưng chưa khỏi hẳn thì giữ lại và thử cách tiếp theo chồng lên; nếu thử hết từng cách mà không cách nào khỏi, nghi lỗi có hai nguyên nhân. Sửa dòng Feynman 'chưa sáng thì bóng đó ổn' thành 'chưa sáng thì chưa kết luận được, có thể còn bóng hỏng khác'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].starter",
+      "quote": "for n in range(1, 9):",
+      "loai": "ma",
+      "vi_sao": "Bài tập chỉ chấm một trường hợp cố định BI_AN = 6. Đổi đúng một số trong dòng này thành range(4, 9) (bắt đầu 'từ giữa' rồi duyệt tuần tự, một hiểu nhầm có thật về chia đôi) cho ra đúng từng ký tự expectedOutput với 3 lần chạy, dù thuật toán sai với BI_AN < 4. Đã chạy: khớp. Đầu ra không phụ thuộc vào việc hiểu chia đôi (AGENTS.md, Code blocks luật 2).",
+      "nguon": null,
+      "de_xuat": "Chạy lời giải cho nhiều giá trị BI_AN (ví dụ 1, 6, 8) và in số lần chạy cho từng giá trị; đã chạy thử lời giải chia đôi: cả 8 giá trị 1..8 đều ra đúng thủ phạm với 3 lần, còn range(4, 9) sẽ sai ở BI_AN = 1.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].caption",
+      "quote": "Đổi từng chỗ cần x lần thử; đổi x chỗ cùng lúc và muốn tách chính xác thì phải thử mọi tổ hợp khác rỗng (2^x - 1).",
+      "loai": "ky-thuat",
+      "vi_sao": "Biểu đồ so hai thứ trả lời hai câu hỏi khác nhau: x lần thử từng chỗ chỉ cho biết tác dụng của từng thay đổi đơn lẻ, không 'tách chính xác' được tổ hợp như chuỗi 2^x - 1. Nó cũng đi ngược bài tập của chính bài, nơi 8 thay đổi chỉ cần 3 lần chạy nhờ chia đôi. keyTakeaways[3] lặp lại phép so này.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong caption: chuỗi 'từng chỗ' giả định các thay đổi không tác động lẫn nhau; khi đã lỡ đổi nhiều chỗ cộng dồn, chia đôi cần khoảng log2(x) lần (như bài tập). Hoặc đổi chuỗi thứ hai thành chia đôi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Nếu chỗ bạn vừa đổi không làm kết quả khá hơn, trả nó về như cũ trước khi thử cách kế tiếp.",
+      "loai": "su-pham",
+      "vi_sao": "Callout ngầm giữ lại thay đổi làm kết quả 'khá hơn', trong khi flow, diagram và summary.formula nói 'khỏi thì dừng, chưa khỏi thì hoàn tác' - hai quy tắc khác nhau cho trường hợp cải thiện một phần. quiz[3].explanation ('Nếu cách thứ nhất đã có tác dụng thì hoàn tác nó cũng làm mất công') cũng chỉ hợp với quy tắc callout.",
+      "nguon": null,
+      "de_xuat": "Chọn một quy tắc và viết nó ở cả flow, diagram, summary.formula: khỏi thì dừng; khá hơn thì giữ và ghi lại; không đổi hoặc xấu hơn thì hoàn tác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "AI không tự chạy công việc của bạn nên không biết kết quả thật.",
+      "loai": "thoi-diem",
+      "vi_sao": "Đúng với chat thường nhưng không đúng với các công cụ AI chạy mã hoặc thao tác trực tiếp trên file (agent trong bảng tính, công cụ phân tích dữ liệu). Ý đúng của câu hỏi là 'đừng tin lời tự đánh giá thay cho phép thử', không phải 'AI không chạy được'.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Câu trả lời của AI là lời nhận xét, không phải kết quả của đúng phép thử bạn đã chạy lúc lỗi.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Đổi một chỗ, chạy lại, ghi kết quả.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại summary.formula, diagram, keyTakeaways[0..2] và flow; không thêm góc nhìn nào (chuẩn mục 2 luật 3). Phần có giá trị mới nhất của bài - chia đôi khi đã lỡ đổi nhiều chỗ - chỉ nằm trong exercise ở mục gập.",
+      "nguon": null,
+      "de_xuat": "Dùng closing để nói điều bài tập dạy: lỡ đổi nhiều chỗ thì đừng thử lần lượt, chia đôi danh sách thay đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khoảnh khắc: danh sách năm cách sửa",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ ba heading, hai cái là nhãn ('Khoảnh khắc: ...', 'Thực hành: ...'); thân bài có một paragraph và một list ba ý cho cơ chế, nên vì sao đổi cùng lúc mất manh mối chỉ được nêu chứ không được giải thích từng bước.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề ('Năm gợi ý nghe hợp lý không có nghĩa là đúng với file của bạn') và thêm câu nối sau list giải thích vì sao kết quả chung không tách được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Bạn nên thứ tự nào?",
+      "loai": "bien-tap",
+      "vi_sao": "Thiếu động từ ('nên làm theo thứ tự nào'), và đáp án đúng không phải một thứ tự mà là một cách làm.",
+      "nguon": null,
+      "de_xuat": "'Bạn nên thử ba cách này thế nào?'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Vì sửa lỗi bằng tay thì lỗi luôn quay lại sau một ngày",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu tuyệt đối ('luôn ... sau một ngày') bị loại ngay khi đọc, không phải sai lầm thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một hiểu nhầm thật, ví dụ 'Vì một trong năm thay đổi chỉ che triệu chứng nên lỗi gốc vẫn còn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in 'So lan chay kiem thu: 6' nên trượt như mong đợi."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput; chạy lại thuật toán chia đôi với BI_AN = 1..8: luôn đúng thủ phạm, đúng 3 lần."
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Bản starter sửa range(1, 9) thành range(4, 9) cũng in khớp expectedOutput: bài tập qua được bằng thuật toán sai."
+    },
+    {
+      "where": "sections[7] chart.series[1].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Qua lib/lesson-blocks/expr.js: ^ ưu tiên hơn -, x = 8, phut = 10 cho 2550, không NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập chia đôi có lời giải nói rõ điều kiện áp dụng (kiểm thử ổn định, thay đổi cộng dồn) và chart có thanh trượt cho thấy chi phí tăng nhanh.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ bảng tính gần người học, nhưng thân bài mỏng và closing lặp lại summary gần nguyên câu."
+}

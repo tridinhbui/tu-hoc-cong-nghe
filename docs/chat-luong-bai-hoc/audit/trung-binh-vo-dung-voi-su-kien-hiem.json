@@ -1,0 +1,133 @@
+{
+  "slug": "trung-binh-vo-dung-voi-su-kien-hiem",
+  "id": 1742,
+  "unit": "L072-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Con số kỳ vọng là câu trả lời đúng cho câu hỏi thứ hai, và nó hay được dùng để trả lời câu thứ nhất.",
+      "loai": "ky-thuat",
+      "vi_sao": "diagram đánh số 'Câu 1: dài hạn tốn bao nhiêu mỗi năm' và 'Câu 2: một lần có làm tổ chức sập không', và explanation của câu mở đầu gọi câu sống sót là 'câu thứ hai'. Theo cách đánh số đó, closing nói ngược: kỳ vọng trả lời câu thứ nhất, và hay bị dùng sai cho câu thứ hai. Chỉ khớp nếu người đọc lấy thứ tự của flow, nên câu chốt của bài mâu thuẫn với sơ đồ của chính nó.",
+      "nguon": null,
+      "de_xuat": "Gọi tên câu hỏi thay cho số thứ tự: 'Kỳ vọng là câu trả lời đúng cho câu chi phí dài hạn, và hay bị dùng để trả lời câu sống sót.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ba máy ở ba giá khác nhau hỏng độc lập, và ba máy trong cùng một trung tâm dữ liệu thì có chung nguyên nhân gốc là nguồn điện.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ba giá thường nằm trong cùng một trung tâm dữ liệu, nên chúng có chung nguồn điện, làm mát và mạng của trung tâm đó. Đặt 'ba giá' đối lập với 'cùng một trung tâm dữ liệu' khiến người học tưởng rải máy sang giá khác là đủ độc lập với mất điện toàn trung tâm - đúng sai lầm bài đang cảnh báo. Câu lặp lại ở quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Đối lập ba máy ở ba vùng (hoặc ba trung tâm dữ liệu) với ba máy trong một trung tâm; nếu giữ 'giá' thì nói rõ giá chỉ độc lập với lỗi cấp giá (nguồn của giá, switch đầu giá).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì chúng không cùng xảy ra một lúc nên tổng biến động ít hơn từng cái",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ nói gộp 'chỉ hiệu quả khi chúng độc lập' (callout) mà không giải thích VÌ SAO gộp làm tổng dự đoán được - cơ chế quiz hỏi chưa được dạy. Đáp án cũng không chính xác: phương sai của tổng các rủi ro độc lập bằng tổng phương sai, nên lớn hơn từng cái; thứ giảm là biến động TƯƠNG ĐỐI so với tổng (độ lệch chuẩn tăng theo căn n, tổng tăng theo n).",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph/callout một câu cơ chế (các lần xảy ra rơi vào năm khác nhau nên tổng dao động ít hơn so với quy mô của nó), và sửa đáp án thành 'tổng dao động ít hơn nhiều so với quy mô của nó'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Ngưỡng nào quyết định một rủi ro phải được xử lý bất kể chi phí?",
+      "loai": "ky-thuat",
+      "vi_sao": "'Bất kể chi phí' và lời giải 'phép so chi phí với lợi ích ngừng áp dụng' là nói quá: một biện pháp đắt tới mức chính nó làm tổ chức sập thì cũng không chọn được, và rủi ro hiện sinh vẫn được xử lý bằng phương án rẻ nhất chặn được mức tệ nhất. Nhiễu 'Mức mà các quy định pháp luật yêu cầu' cũng bảo vệ được dưới chữ 'bất kể chi phí'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Ngưỡng nào đưa một rủi ro ra khỏi phép so kỳ vọng với chi phí?' và đổi nhiễu pháp luật thành một sai lầm khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Trung bình là khái niệm chỉ có nghĩa khi có nhiều lần để trung bình hoá.",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu 'Khi cả tần suất lẫn thiệt hại đều đo chắc' cũng là một điều kiện cần cho con số kỳ vọng, và lời giải không nói vì sao nó không phải đáp án.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đo chắc cả hai vẫn cho ra một kỳ vọng vô nghĩa nếu lần đầu đã kết thúc tổ chức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Thiệt hại trung bình mỗi năm là con số không ai từng gặp",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này trùng subtitle; whyItMatters và lead cùng nói 'đúng về (mặt) số học'; ví dụ ba máy/ba giá lặp ba lần (callout, flow, quiz[2]); 'thế giới sống qua mười lần' lặp ở paragraph và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea sao cho thêm góc nhìn (vd. 'Hỏi mức tệ nhất trước, kỳ vọng sau'); giữ ví dụ ba máy ở một chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai câu hỏi, hai con số",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; callout về gộp rủi ro và flow đứng không có heading dẫn, nên đọc riêng các heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Đổi callout label/flow title thành mệnh đề dẫn lập luận, hoặc thay một khối lặp ý bằng heading + paragraph theo §3.1.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một sản phẩm nhỏ tính ra thiệt hại kỳ vọng của việc mất toàn bộ dữ liệu người dùng là vài chục triệu mỗi năm",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample là một tình huống giả định không tên, trùng nội dung với scenario, chứ không phải ví dụ thật.",
+      "nguon": null,
+      "de_xuat": "Dùng một sự cố công khai có thật về mất dữ liệu ở công ty nhỏ, hoặc gọi đúng là tình huống minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Bài sau: khi không giảm được rủi ro, còn cách chuyển nó sang chỗ khác.",
+      "loai": "su-pham",
+      "vi_sao": "Nối với bài sau chỉ bằng câu 'bài sau nói về', không bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Nối bằng ý: mức tệ nhất vượt quỹ thì một cách chặn nó là trả cho bên có quy mô gánh.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Starter in 'sống sót' cho cả ba rủi ro - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput (node). Sửa đúng một phép so là kỹ năng bài dạy; không qua được bằng sửa vặt khác."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tách được hai câu hỏi (chi phí dài hạn và sống sót) và bài tập JS buộc người học đổi đúng đại lượng trong phép so.",
+  "giong_van": "Giọng như đồng nghiệp giải thích, câu ngắn; nhưng thiếu heading và vài ví dụ lặp lại ba lần."
+}

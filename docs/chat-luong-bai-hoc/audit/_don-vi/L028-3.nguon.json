@@ -1,0 +1,264 @@
+{
+  "unit": "L028-3",
+  "claims": [
+    {
+      "slug": "ssh-dang-nhap-bang-khoa",
+      "where": "sections[6].code (khối code bash)",
+      "quote": "$ sudo sshd -t && sudo systemctl reload ssh   # kiểm cú pháp TRƯỚC khi nạp lại",
+      "claim": "Trên Ubuntu hiện hành (socket activation), kiểm cú pháp bằng sshd -t rồi reload dịch vụ ssh là cách áp dụng thay đổi PasswordAuthentication/PermitRootLogin.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://ubuntu.com/server/docs/how-to/security/openssh-server/",
+          "trich": "check the configuration after changing it and before restarting the server"
+        },
+        {
+          "url": "https://git.launchpad.net/ubuntu/+source/openssh/plain/debian/README.Debian?h=ubuntu/noble",
+          "trich": "By default, socket-based activation is used on systems that use systemd."
+        }
+      ],
+      "de_xuat": "Giữ lệnh, thêm một dòng chú thích: trên RHEL/Fedora tên dịch vụ là sshd; nếu đổi Port/ListenAddress trên Ubuntu thì phải 'systemctl daemon-reload && systemctl restart ssh.socket'.",
+      "ghi_chu": "Đúng cho hai dòng bài đổi (PasswordAuthentication, PermitRootLogin) vì khi đang có phiên SSH thì ssh.service đang chạy và reload có tác dụng cho kết nối mới. Tài liệu Ubuntu Server dùng restart ssh.service; README.Debian (nhánh noble) nói đổi Port/ListenAddress cần daemon-reload + restart ssh.socket - bài không đổi Port nên không sai. Tên 'ssh' không tồn tại trên RHEL (ở đó là sshd.service) - không tra được nguồn trong phiên này vì hết hạn mức tìm kiếm, ghi theo hiểu biết chung."
+    },
+    {
+      "slug": "ssh-dang-nhap-bang-khoa",
+      "where": "sections[6].code (khối code bash)",
+      "quote": "$ # Trong /etc/ssh/sshd_config trên máy chủ:\nPasswordAuthentication no",
+      "claim": "Đặt PasswordAuthentication no trong /etc/ssh/sshd_config là đủ để tắt đăng nhập mật khẩu.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://ubuntu.com/server/docs/how-to/security/openssh-server/",
+          "trich": "settings defined in files within sshd_config.d/ will override those in the main configuration file"
+        },
+        {
+          "url": "https://man.openbsd.org/sshd_config",
+          "trich": "for each keyword, the first obtained value will be used"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/canonical/cloud-init/main/cloudinit/ssh_util.py",
+          "trich": "fname = os.path.join(f\"{fname}.d\", \"50-cloud-init.conf\")"
+        }
+      ],
+      "de_xuat": "Thêm bước: 'grep -ri passwordauthentication /etc/ssh/sshd_config.d/' và sửa/xoá dòng 'yes' trong 50-cloud-init.conf (hoặc đặt dòng 'no' trong một tệp drop-in có tên xếp trước, ví dụ 00-...conf); kiểm hiệu lực bằng 'sudo sshd -T | grep -i passwordauthentication'.",
+      "ghi_chu": "Ubuntu đặt 'Include /etc/ssh/sshd_config.d/*.conf' ở đầu tệp chính và sshd lấy giá trị đầu tiên, nên một drop-in đặt 'yes' thắng dòng 'no' bài hướng dẫn. Mã cloud-init ghi PasswordAuthentication vào sshd_config.d/50-cloud-init.conf khi tệp chính có dòng Include, với giá trị theo ssh_pwauth của nhà cung cấp (không đặt thì không ghi). Vì vậy rủi ro phụ thuộc ảnh đám mây; không tra được nhà cung cấp cụ thể nào đang đặt 'yes'. Kịch bản (nút tot1) có bước thử mật khẩu bị từ chối nên giảm nhẹ - vì vậy High chứ không Critical."
+    },
+    {
+      "slug": "ssh-dang-nhap-bang-khoa",
+      "where": "realWorldExample.description",
+      "quote": "Một máy chủ vừa mở cổng SSH ra Internet thường nhận hàng nghìn lượt thử đăng nhập mỗi ngày",
+      "claim": "Máy chủ mở cổng SSH ra Internet nhận hàng nghìn lượt thử đăng nhập mỗi ngày.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Dẫn một số liệu đo (ví dụ dữ liệu honeypot SANS ISC/DShield) hoặc nói mềm hơn: 'thường bắt đầu nhận lượt thử đăng nhập tự động trong vài giờ, có máy tới hàng nghìn lượt mỗi ngày'.",
+      "ghi_chu": "Hạn mức WebSearch của lượt chạy đã hết trước khi tra được số liệu đo; không hạ thành sai. Mức 'hàng nghìn/ngày' phù hợp kinh nghiệm phổ biến nhưng dao động lớn theo dải IP."
+    },
+    {
+      "slug": "ssh-dang-nhap-bang-khoa",
+      "where": "quiz[4].explanation",
+      "quote": "SSH từ chối dùng khoá nếu quyền quá rộng",
+      "claim": "SSH từ chối dùng khoá riêng nếu quyền tệp quá rộng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://man.openbsd.org/ssh",
+          "trich": "ssh will simply ignore a private key file if it is accessible by others"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "ssh-dang-nhap-bang-khoa",
+      "where": "sections[9].task (khối sim chmod-key)",
+      "quote": "Khoá riêng là chìa của bạn, nên máy chủ từ chối dùng nó nếu người khác đọc được.",
+      "claim": "Máy chủ từ chối dùng khoá riêng nếu người khác đọc được.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://man.openbsd.org/ssh",
+          "trich": "ssh will simply ignore a private key file if it is accessible by others"
+        }
+      ],
+      "de_xuat": "Đổi 'máy chủ từ chối dùng nó' thành 'chương trình ssh trên máy bạn từ chối dùng nó'.",
+      "ghi_chu": "Khoá riêng nằm trên máy khách, nên phía bỏ qua khoá là ssh (client), không phải máy chủ - mâu thuẫn với chính bài ('Khoá riêng tư không rời máy bạn'). Máy chủ chỉ kiểm quyền authorized_keys/thư mục nhà (StrictModes)."
+    },
+    {
+      "slug": "ssh-dang-nhap-bang-khoa",
+      "where": "sections[4].concepts[2].def",
+      "quote": "SSH nhớ nó lần đầu và cảnh báo nếu lần sau khác đi.",
+      "claim": "SSH lưu host key ở lần kết nối đầu và cảnh báo khi khoá máy chủ đổi (dấu hiệu chen giữa).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://man.openbsd.org/ssh",
+          "trich": "Host keys are stored in ~/.ssh/known_hosts in the user's home directory."
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "man ssh cũng nói khi host key đổi, ssh tắt xác thực mật khẩu để chống giả mạo/chen giữa."
+    },
+    {
+      "slug": "ssh-dang-nhap-bang-khoa",
+      "where": "sections[6].code",
+      "quote": "PermitRootLogin no",
+      "claim": "PermitRootLogin no tắt đăng nhập thẳng bằng root.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://man.openbsd.org/sshd_config",
+          "trich": "The default is prohibit-password."
+        }
+      ],
+      "de_xuat": "Có thể nói thêm: mặc định OpenSSH đã là prohibit-password (root không vào bằng mật khẩu), 'no' chặn cả khoá.",
+      "ghi_chu": "Lệnh đúng; mặc định hiện hành đã chặn root bằng mật khẩu."
+    },
+    {
+      "slug": "ssh-dang-nhap-bang-khoa",
+      "where": "sections[6].code",
+      "quote": "$ ssh-copy-id an@203.0.113.10           # thêm khoá CÔNG KHAI vào ~/.ssh/authorized_keys",
+      "claim": "ssh-keygen -t ed25519 và ssh-copy-id thêm khoá công khai vào authorized_keys.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Hành vi chuẩn của OpenSSH; không mở trang man ssh-copy-id trong phiên này. 203.0.113.10 là dải tài liệu (TEST-NET-3), dùng đúng."
+    },
+    {
+      "slug": "shell-script-gom-viec-lap-lai",
+      "where": "sections[4].concepts[2].def",
+      "quote": "Mặc định chỉ lấy mã trả về của lệnh CUỐI trong chuỗi ống",
+      "claim": "Không có pipefail, mã trả về của đường ống là của lệnh cuối; set -u báo lỗi biến chưa gán.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "man bash (cục bộ, GNU bash)",
+          "trich": "The return status of a pipeline is the exit status of the last command"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Trang gnu.org trả 429; xác minh bằng man bash cục bộ. set -u: 'Treat unset variables as an error when performing parameter expansion'."
+    },
+    {
+      "slug": "shell-script-gom-viec-lap-lai",
+      "where": "sections[6].code",
+      "quote": "find /backup -maxdepth 1 -type d -mtime +14 -exec rm -rf {} +   # giữ 14 ngày",
+      "claim": "-mtime +14 giữ lại 14 ngày gần nhất.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Thêm -mindepth 1 để find không bao giờ tự khớp chính /backup.",
+      "ghi_chu": "Với GNU find, +14 nghĩa là cũ hơn 14 ngày tròn (thực tế giữ khoảng 15 bản) - xấp xỉ chấp nhận được. Thiếu -mindepth 1 nên về lý thuyết /backup (độ sâu 0) cũng có thể khớp; thực tế mkdir vừa chạy làm mtime /backup mới nên rủi ro thấp."
+    },
+    {
+      "slug": "shell-script-gom-viec-lap-lai",
+      "where": "sections[8].task (khối sim chmod-exec)",
+      "quote": "Đừng dùng bash tên-tệp, vì như vậy quyền không được kiểm tra.",
+      "claim": "Chạy 'bash tệp' không cần quyền thực thi.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Hành vi chuẩn: bash chỉ cần quyền đọc tệp."
+    },
+    {
+      "slug": "dat-tien-o-dau-cho-tung-muc-dich",
+      "where": "sections[5].code (khối code crontab) và sections[7].steps[4].detail",
+      "quote": "$ grep CRON /var/log/syslog | tail -3     # cron có chạy thật không",
+      "claim": "Nhật ký cron xem được bằng grep CRON /var/log/syslog.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://www.debian.org/releases/bookworm/amd64/release-notes/ch-information.en.html",
+          "trich": "From bookworm, rsyslog is no longer installed by default."
+        }
+      ],
+      "de_xuat": "Thay bằng 'journalctl -u cron --since today' (Debian/Ubuntu; trên RHEL là -u crond), giữ grep /var/log/syslog làm phương án khi có rsyslog; RHEL ghi ở /var/log/cron.",
+      "ghi_chu": "Trên Debian 12+ cài mới, /var/log/syslog không tồn tại nên lệnh báo 'No such file'. Ubuntu Server và RHEL (/var/log/cron qua rsyslog) chưa tra được nguồn trong phiên này vì hết hạn mức tìm kiếm. Cùng lỗi lặp ở flow bước 5."
+    },
+    {
+      "slug": "dat-tien-o-dau-cho-tung-muc-dich",
+      "where": "explanation",
+      "quote": "đầu ra bị gửi vào thư nội bộ mà gần như không ai đọc, và trên nhiều máy chủ thì bị vứt đi hẳn",
+      "claim": "Đầu ra của tác vụ cron được gửi thư cho chủ crontab; không có MTA thì bị bỏ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html",
+          "trich": "mail is sent to the owner of the crontab"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Phần 'bị vứt đi khi không có MTA' là hành vi của cron Debian (ghi 'No MTA installed, discarding output'), không trích được nguồn trong phiên này."
+    },
+    {
+      "slug": "dat-tien-o-dau-cho-tung-muc-dich",
+      "where": "sections[6].task (exercise)",
+      "quote": "thứ: 0 là Chủ nhật",
+      "claim": "Trường thứ trong cron: 0 là Chủ nhật; */15 ở trường phút là 0,15,30,45.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html",
+          "trich": "0 or 7 is Sunday, or use names"
+        }
+      ],
+      "de_xuat": "Có thể thêm: 7 cũng là Chủ nhật.",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "dat-tien-o-dau-cho-tung-muc-dich",
+      "where": "quiz[0].options[2] / sections[4].concepts[0].def",
+      "quote": "Cron không nạp biến môi trường của phiên đăng nhập.",
+      "claim": "Cron chạy với môi trường tối giản (SHELL=/bin/sh, PATH ngắn).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html",
+          "trich": "SHELL is set to /bin/sh"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "man cronie không nêu PATH mặc định; phần còn lại là hành vi chuẩn."
+    },
+    {
+      "slug": "dat-tien-o-dau-cho-tung-muc-dich",
+      "where": "quiz[4].explanation",
+      "quote": "Cron dùng múi giờ của máy chủ, và máy chủ đám mây rất hay để mặc định là giờ quốc tế. Đặt hai giờ sáng cho một tác vụ nặng có thể hoá ra là chín giờ sáng giờ Việt Nam",
+      "claim": "Cron theo múi giờ máy chủ; 02:00 UTC = 09:00 giờ Việt Nam.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html",
+          "trich": "CRON_TZ"
+        }
+      ],
+      "de_xuat": "Có thể nhắc cronie hỗ trợ CRON_TZ để đặt múi giờ cho từng crontab.",
+      "ghi_chu": "Phép tính đúng (UTC+7). 'Máy chủ đám mây mặc định UTC' là hiểu biết chung, không trích được nguồn."
+    },
+    {
+      "slug": "dat-tien-o-dau-cho-tung-muc-dich",
+      "where": "quiz[2].explanation",
+      "quote": "Cron không hề biết lượt trước đã xong chưa - tới giờ là nó chạy.",
+      "claim": "Cron không chống chạy chồng; cần khoá tệp (flock).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể nêu tên lệnh: flock -n /tmp/sao-luu.lock ...",
+      "ghi_chu": "Hành vi chuẩn của Vixie cron/cronie; không trích nguồn trong phiên. Lưu ý ngoài phạm vi: slug 'dat-tien-o-dau-cho-tung-muc-dich' không khớp nội dung bài (cron)."
+    }
+  ]
+}

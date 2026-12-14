@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "bac-thang-tien-gui",
+    "scores": {"T1": 1, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 51.25,
+    "critical": true,
+    "ly_do_chinh": "Critical: callout và flow (sections[4], sections[8].steps[0]/[3]) khẳng định dịch vụ chỉ nghe ở 127.0.0.1 cho 'cùng một biểu hiện' kết nối treo, trong khi thực tế máy trả RST nên là 'bị từ chối' - sai kỹ thuật và mâu thuẫn bài trước cong-va-dich-vu-dang-lang-nghe; còn lại ufw và exercise đúng (starter trượt, solution khớp), nhưng chỉ một heading, conceptTable/callout/flow lặp gần nguyên văn, luật khớp-đầu-tiên chỉ có trong hint, không có câu quiz đọc mã."
+  }
+]

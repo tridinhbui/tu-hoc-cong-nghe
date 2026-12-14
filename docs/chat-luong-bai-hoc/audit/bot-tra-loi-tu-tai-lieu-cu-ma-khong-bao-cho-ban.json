@@ -1,0 +1,120 @@
+{
+  "slug": "bot-tra-loi-tu-tai-lieu-cu-ma-khong-bao-cho-ban",
+  "id": 2608,
+  "unit": "L142-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Nếu công cụ của bạn không có, hãy yêu cầu bot ghi rõ tên tệp hoặc mục đã dùng, rồi tự đối chiếu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khi công cụ không hiển thị đoạn truy xuất, tên tệp mà mô hình tự viết ra chỉ là chữ nó sinh: tên tệp có thể không hề có trong ngữ cảnh, và mô hình có thể bịa nguồn trông hợp lý. Bài dạy dùng nguồn tự khai làm bằng chứng (aiLab coi dòng 'Nguồn: menu-thang-3' là 'bằng chứng bot đang đọc tệp cũ') mà không cảnh báo, nên người học có thể gỡ nhầm tệp hoặc yên tâm sai.",
+      "nguon": null,
+      "de_xuat": "Thêm: nguồn do công cụ hiển thị (đoạn trích thật) đáng tin; nguồn bot tự viết thì phải mở tệp đó ra và tìm đúng câu ấy trước khi tin. Sửa feedback aiLab cho dòng 'Nguồn' theo hướng đó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Bot không tự cập nhật theo ngày",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối. Nhiều công cụ bot nối với nguồn (Google Drive, website, kho trợ giúp) tự đồng bộ lại theo lịch, nên chờ một khoảng thời gian đôi khi đúng là làm bản mới vào. Lý do đúng để loại 'chờ một ngày' là không ai biết lúc nào đồng bộ xong, nên phải hỏi thử và xem nguồn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Có công cụ tự đồng bộ theo lịch, có công cụ phải nạp lại bằng tay; chờ mà không kiểm thì bạn không biết bot đã có bản mới chưa'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Bạn xem đoạn bot đã trích và thấy nó ghi 'Cập nhật: tháng 3'. Kết luận đúng là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi thiếu tiền đề: không nói bản hiện hành cập nhật khi nào. Quiz còn hiện ở /kiem-tra và ôn câu sai, tách khỏi bối cảnh 20/9 của bài, nên 'tháng 3 là bản cũ' không suy ra được từ chính câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân câu: 'trong khi bảng giá bạn đổi tuần trước ghi Cập nhật: 20/9'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "nhiều công cụ cho xem đoạn tài liệu đã dùng",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế dẫn tới giá cũ (bot lấy đoạn gần câu hỏi nhất từ mọi tệp trong tầm đọc; tệp sửa rồi nhưng chưa nạp lại thì kho đoạn vẫn là bản cũ) chỉ được nêu rải rác trong explanation và flow, không được giải thích từng bước trong thân bài; bài không nói 'nạp lại' nghĩa là gì và vì sao sửa tệp chưa đủ.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: công cụ cắt tài liệu thành đoạn và lưu lại lúc nạp; sửa tệp gốc không đổi kho đã lưu cho tới khi nạp lại; vì vậy có hai nguồn giá cũ khác nhau: tệp cũ còn đó, hoặc kho chưa nạp lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Giá 49.000đ vì bot không nên nói con số chẵn (49.000 × 10% = 4.900)",
+      "loai": "quiz",
+      "vi_sao": "Phép tính trong ngoặc đúng (đã tính lại: 4.900) nhưng không sinh ra lý do của phương án - nó chỉ dán vào cho có số, trái với luật 3 'phương án nhiễu mang phép tính tạo ra nó'. Lý do 'không nên nói con số chẵn' cũng không phải sai lầm thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Giá 49.000đ, vì phép giảm 10% tính ra đúng nên giá gốc mới là chỗ bịa'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Không bao giờ, vì bot luôn trích đúng nguồn",
+      "loai": "quiz",
+      "vi_sao": "Phương án vô nghĩa kiểu 'luôn đúng', bị loại ngay (luật 4 về tinh thần); tương tự quiz[0].options[3] 'Giá mới quá cao nên bot từ chối nói ra'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'Khi câu trả lời không kèm đoạn trích nào, còn có đoạn trích thì không cần kiểm' - sai lầm thật vì đoạn trích có thể là bản cũ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bot không tự nói 'tôi dùng bản cũ'",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chồng gần như trọn chủ đề với bot-tra-loi-sai-gia-vi-lay-tu-tin-cu (Bài 4) và khi-shop-doi-bang-gia-cap-nhat-noi-dung-bot-the-nao (Bài 18) cùng chặng: cùng tình huống khách chụp màn hình giá cũ, cùng lời giải gỡ tệp cũ; bài không nối nội dung với Bài 4 hay Bài 7 (tài liệu mâu thuẫn) mà lặp lại.",
+      "nguon": null,
+      "de_xuat": "Mở bài bằng một câu nối: Bài 7 đã gỡ bản trùng khi soát tài liệu; bài này dạy truy ngược khi lỗi đã tới tay khách, và tập trung vào kỹ năng đọc đoạn trích.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "bang-gia-2024.txt",
+      "loai": "thoi-diem",
+      "vi_sao": "Ở thời điểm 2026-11, cặp tên tệp 2024/2025 khiến 'bản mới' là bảng giá đã hơn một năm tuổi; không sai về logic nhưng làm tình huống trông cũ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành bang-gia-thang-9.txt và bang-gia-thang-11.txt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có khối mã. Tính lại bằng python3: 49.000 × 10% = 4.900; 49.000 − 4.900 = 44.100; aiLab segments[3]: 45.000 × 0,9 = 40.500; scenario bad_ignore: 49.000 − 45.000 = 4.000. Tất cả khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "nhiều công cụ cho xem đoạn tài liệu đã dùng — cần kiểm các công cụ bot cho shop/không cần code ở 2026-11 có hiển thị đoạn trích và tên tệp hay không",
+    "Bot không tự cập nhật theo ngày — cần kiểm các công cụ nối Google Drive/website có tự đồng bộ lại theo lịch không và chu kỳ bao lâu"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError với ba câu sai khác loại (giá cũ, khuyến mãi bịa, ngày nguồn cũ) và phép tính khớp là bài luyện đọc nguồn rất sát việc thật.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn, ví dụ quán cà phê nhất quán số liệu, nhưng thân bài mỏng (một heading, một paragraph) và chủ đề lặp với Bài 4 và Bài 18 cùng chặng."
+}

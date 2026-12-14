@@ -1,0 +1,174 @@
+{
+  "unit": "L079-1",
+  "ghi_chu_chung": "Hạn mức WebSearch của lượt chạy đã hết ngay từ truy vấn đầu tiên (giới hạn chung cho mọi agent). Chỉ xác minh được bằng cách mở trực tiếp các trang chính thức bằng WebFetch; thuvienphapluat.vn, canlii.org, bloomberg.com trả 403 nên các khẳng định về luật Việt Nam và diễn biến Klarna 2025 để chua-xac-minh.",
+  "claims": [
+    {
+      "slug": "du-an-agent-cskh-co-nguong-chuyen-nguoi",
+      "where": "sections[5].text",
+      "quote": "Dựng bản mẫu và thử nội bộ bằng GPT tuỳ chỉnh (custom GPT) của ChatGPT hoặc Claude Projects",
+      "claim": "Người học có thể dựng bản mẫu agent bằng custom GPT của ChatGPT (viết câu lệnh hệ thống, đính kèm tài liệu).",
+      "ket_luan": "het-han",
+      "muc_do": "Critical",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8554397-creating-a-gpt", "trich": "not available on personal ChatGPT accounts, including Free, Go, Plus, and Pro"},
+        {"url": "https://help.openai.com/en/articles/8554397-creating-a-gpt", "trich": "Standard retirement is scheduled for December 11, 2026."},
+        {"url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt", "trich": "Enter your instructions in the Instructions field."}
+      ],
+      "de_xuat": "Thay 'GPT tuỳ chỉnh (custom GPT) của ChatGPT' bằng 'Projects của ChatGPT' (mọi gói kể cả Free; có ô Instructions và tải tệp, Free tối đa 5 tệp/project). Giữ Claude Projects. Có thể thêm một câu: OpenAI đang thay custom GPT bằng plugin.",
+      "ghi_chu": "OpenAI đã ngừng cho tài khoản cá nhân (Free/Go/Plus/Pro) tạo GPT mới; custom GPT bị khai tử theo lịch chuẩn 11/12/2026, workspace Enterprise ngừng tạo từ 26/10/2026. Người học làm theo bài sẽ không tìm thấy nút tạo GPT."
+    },
+    {
+      "slug": "du-an-agent-cskh-co-nguong-chuyen-nguoi",
+      "where": "summary.action",
+      "quote": "Dựng bản mẫu bằng GPT tuỳ chỉnh hoặc Claude Projects và chạy đủ 10 câu thử.",
+      "claim": "Cùng khẳng định custom GPT dùng được để dựng bản mẫu.",
+      "ket_luan": "het-han",
+      "muc_do": "Critical",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8554397-creating-a-gpt", "trich": "Personal ChatGPT accounts, including Free, Go, Plus, and Pro, cannot create or publish new GPTs."}
+      ],
+      "de_xuat": "Đổi thành 'Dựng bản mẫu bằng Projects của ChatGPT hoặc Claude Projects và chạy đủ 10 câu thử.'",
+      "ghi_chu": "Sửa cùng lúc với sections[5].text; kiểm thêm quiz/practicePrompt/bản dịch en nếu có nhắc custom GPT."
+    },
+    {
+      "slug": "du-an-agent-cskh-co-nguong-chuyen-nguoi",
+      "where": "sections[5].text",
+      "quote": "Claude Projects: cả hai cho bạn viết câu lệnh hệ thống và đính kèm tài liệu",
+      "claim": "Claude Projects cho viết chỉ dẫn riêng và đính kèm tài liệu.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/9517075-what-are-projects", "trich": "you can define project instructions for each project"}
+      ],
+      "de_xuat": "Có thể nêu: gói miễn phí tạo được tối đa 5 project.",
+      "ghi_chu": "Trang hỗ trợ: Projects mở cho mọi tài khoản kể cả miễn phí, miễn phí tối đa 5 project; RAG mở rộng chỉ có ở gói trả phí."
+    },
+    {
+      "slug": "du-an-agent-cskh-co-nguong-chuyen-nguoi",
+      "where": "sections[5].text",
+      "quote": "dùng một nền tảng chatbot có sẵn tính năng chuyển người (handoff) và gắn được vào website, Messenger hay Zalo",
+      "claim": "Có nền tảng chatbot phổ biến ở Việt Nam có handoff và gắn được website, Messenger, Zalo.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://subiz.com.vn/", "trich": "Kết hợp với tư vấn viên hỗ trợ khách"}
+      ],
+      "de_xuat": "Nếu muốn nêu ví dụ: Subiz (chatbot AI ở gói Nâng cao; kênh chat website, Fanpage Facebook, Zalo OA). Nên ghi 'ví dụ' và khuyên người học tự kiểm gói/kênh vì trang không nói rõ chatbot chạy trên cả ba kênh.",
+      "ghi_chu": "Chỉ xác minh được một nền tảng và ở mức một phần: trang chủ Subiz liệt kê kênh website, Subiz Fanpage, Zalo OA và chatbot kết hợp tư vấn viên. Không tìm thêm được nền tảng khác do hết hạn mức tìm kiếm."
+    },
+    {
+      "slug": "du-an-agent-cskh-co-nguong-chuyen-nguoi",
+      "where": "realWorldExample.description",
+      "quote": "Tháng 2/2024, một cơ quan giải quyết tranh chấp dân sự ở British Columbia (Canada) bác lập luận rằng chatbot tự chịu trách nhiệm",
+      "claim": "Vụ Moffatt v. Air Canada: tháng 2/2024, Civil Resolution Tribunal BC bác lập luận chatbot là thực thể riêng, buộc hãng bồi thường.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Moffatt_v._Air_Canada", "trich": "a separate legal entity that is responsible for its own actions"}
+      ],
+      "de_xuat": "Không cần sửa. Có thể thêm chi tiết: quyết định 14/2/2024 (2024 BCCRT 149), bồi thường 812 đô la Canada.",
+      "ghi_chu": "Nguồn phụ (Wikipedia); trang gốc CRT và CanLII trả 403. Chatbot nói có thể xin hoàn chênh lệch giá tang lễ trong 90 ngày sau khi xuất vé - khớp ý 'sau khi đã bay' của bài."
+    },
+    {
+      "slug": "du-an-agent-cskh-co-nguong-chuyen-nguoi",
+      "where": "quiz[1].question / quiz[1].options[3]",
+      "quote": "Air Canada, công ty sở hữu chatbot",
+      "claim": "Theo phán quyết 2024, Air Canada chịu trách nhiệm cho câu trả lời sai của chatbot.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Moffatt_v._Air_Canada", "trich": "Air Canada was fully responsible for its information"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Đáp án khoá khớp phán quyết."
+    },
+    {
+      "slug": "ai-cho-cham-soc-khach-hang-phan-loai-va-tra-loi-nhap",
+      "where": "realWorldExample.description",
+      "quote": "Năm 2024, công ty thanh toán Klarna công bố trợ lý AI của họ xử lý khoảng hai phần ba số cuộc chat",
+      "claim": "Klarna (2/2024) công bố trợ lý AI xử lý khoảng 2/3 cuộc chat CSKH trong tháng đầu.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/", "trich": "2.3 million conversations, two-thirds of Klarna's customer service chats"}
+      ],
+      "de_xuat": "Giữ, có thể nêu ngày 27/2/2024 và 2,3 triệu cuộc chat.",
+      "ghi_chu": "Thông cáo chính thức của Klarna ngày 27/2/2024."
+    },
+    {
+      "slug": "ai-cho-cham-soc-khach-hang-phan-loai-va-tra-loi-nhap",
+      "where": "realWorldExample.description",
+      "quote": "Điểm đáng học không phải con số mà là cách họ trình bày: bằng các chỉ số đo được",
+      "claim": "Ví dụ Klarna vẫn dùng được ở 2026 - chưa đổi chiều (Klarna tuyển lại nhân viên CSKH năm 2025?).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Klarna", "trich": "Klarna says AI drive has helped halve staff numbers and boost pay"}
+      ],
+      "de_xuat": "Nên kiểm lại khi có hạn mức tìm kiếm. Nếu xác nhận Klarna 2025 tuyên bố đưa lại nhân viên người cho CSKH vì chất lượng, thêm một câu: 'Năm 2025 Klarna cho biết sẽ luôn để khách gặp được người thật' - càng củng cố bài học của bài (người duyệt, đo tỷ lệ phải sửa).",
+      "ghi_chu": "Bloomberg trả 403, hết hạn mức tìm kiếm. Trang Wikipedia không nhắc việc tuyển lại; chỉ ghi Guardian 18/11/2025 về số nhân sự giảm còn 2.907. Theo hiểu biết của người xác minh (chưa có nguồn mở được), tháng 5/2025 CEO Klarna nói sẽ tuyển thêm người cho CSKH - cần nguồn trước khi đưa vào bài. Bài hiện chỉ dùng con số 2024 và cách trình bày bằng chỉ số, nên không sai."
+    },
+    {
+      "slug": "ai-cho-cham-soc-khach-hang-phan-loai-va-tra-loi-nhap",
+      "where": "sections[8].text",
+      "quote": "phần mềm hỗ trợ khách hàng (helpdesk) như Zendesk, Freshdesk hay Intercom, hãy xem tính năng AI có sẵn trong đó trước",
+      "claim": "Zendesk, Freshdesk, Intercom đều có tính năng AI sẵn (phân loại / viết nháp).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.zendesk.com/service/ai/copilot/", "trich": "Automatically classify every request by topic, entity, sentiment, and language"},
+        {"url": "https://www.freshworks.com/freshdesk/freddy-ai/", "trich": "drafting replies, summarizing chats, and translating messages"},
+        {"url": "https://fin.ai/", "trich": "so Fin can hand off anything it can't resolve"}
+      ],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Zendesk Copilot: phân loại + viết nháp. Freshdesk Freddy AI Copilot: viết nháp, ưu tiên việc. Intercom Fin: agent AI trả lời khách và chuyển người; trang fin.ai không nói rõ phân loại/nháp cho nhân viên, nhưng bài chỉ nói 'tính năng AI có sẵn' nên vẫn đúng."
+    },
+    {
+      "slug": "ai-cho-ban-hang-truoc-va-sau-cuoc-goi",
+      "where": "quiz[3].explanation",
+      "quote": "Ghi âm là dữ liệu của khách, và khách có quyền biết mình đang bị ghi.",
+      "claim": "Ghi âm cuộc gọi là dữ liệu cá nhân; cần báo và có sự đồng ý của khách theo luật BVDLCN Việt Nam hiện hành.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Khi có nguồn: nêu căn cứ 'Luật Bảo vệ dữ liệu cá nhân (số 91/2025/QH15, hiệu lực 1/1/2026)' và điều về sự đồng ý của chủ thể dữ liệu; tra trên vbpl.vn hoặc thuvienphapluat.vn trước khi trích số điều.",
+      "ghi_chu": "Không mở được văn bản (thuvienphapluat 403, hết hạn mức tìm kiếm). Theo hiểu biết của người xác minh: Luật BVDLCN số 91/2025/QH15 thông qua 26/6/2025, hiệu lực 1/1/2026, thay Nghị định 13/2023/NĐ-CP, lấy sự đồng ý của chủ thể dữ liệu làm căn cứ xử lý chính - thông điệp của bài nhất quán với đó, nhưng chưa có nguồn mở được nên không ghi số điều."
+    },
+    {
+      "slug": "ai-cho-ban-hang-truoc-va-sau-cuoc-goi",
+      "where": "sections[12].items[1]; keyTakeaways[3]",
+      "quote": "Ghi âm: chỉ dùng khi khách đã được báo và đồng ý.",
+      "claim": "Ghi âm chỉ dùng khi khách được báo và đồng ý.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Cùng hướng với quiz[3].explanation; nếu thêm căn cứ luật thì thêm ở một chỗ (sections[12]) rồi để các chỗ khác nhắc ngắn.",
+      "ghi_chu": "Hướng dẫn thận trọng, không làm người học sai; chỉ thiếu căn cứ pháp lý."
+    },
+    {
+      "slug": "ai-cho-ban-hang-truoc-va-sau-cuoc-goi",
+      "where": "sections[9].text",
+      "quote": "Nhiều phần mềm CRM phổ biến cũng đã gắn sẵn tính năng AI tóm tắt ngay trong hồ sơ khách",
+      "claim": "CRM phổ biến có sẵn AI tóm tắt hồ sơ khách (2026-11).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.salesforce.com/sales/ai/", "trich": "one-click, AI-generated summaries for every account, opportunity, lead, and contact"},
+        {"url": "https://www.hubspot.com/products/artificial-intelligence", "trich": "Answer custom questions about any contact or company"}
+      ],
+      "de_xuat": "Có thể nêu ví dụ: Salesforce Sales Cloud (Embedded Summarization / Agentforce), HubSpot (Breeze).",
+      "ghi_chu": "Salesforce xác nhận trực tiếp tóm tắt hồ sơ; HubSpot Breeze Data Agent trả lời về liên hệ/công ty từ dữ liệu CRM, cuộc gọi, email."
+    },
+    {
+      "slug": "ai-cho-ban-hang-truoc-va-sau-cuoc-goi",
+      "where": "whyItMatters",
+      "quote": "Người bán hàng mất gần nửa ngày cho việc quanh cuộc gọi",
+      "claim": "Nhân viên bán hàng mất gần nửa ngày cho việc không phải bán (ghi chú, nhập CRM, email).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Hoặc trích một khảo sát có nguồn (vd. Salesforce State of Sales), hoặc gắn câu này với ví dụ minh hoạ ở sections[3] (8 cuộc × 25 phút = hơn ba giờ) cho rõ là ước tính.",
+      "ghi_chu": "Trang State of Sales mở được chỉ là bản xem trước, không có số liệu phân bổ thời gian. Phép tính ở sections[3] nhất quán nội bộ (200 phút)."
+    }
+  ]
+}

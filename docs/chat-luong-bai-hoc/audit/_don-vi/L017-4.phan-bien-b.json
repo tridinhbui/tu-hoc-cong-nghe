@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "promise-va-cu-phap-cho",
+    "where": "quiz[2].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tiền đề câu hỏi ('chỉ dùng được trong hàm async') sai từ ES2022: await hợp lệ ở cấp cao nhất của module. Chính sections[11] (code) và sections[12] (exercise: starter và solution) viết await ở cấp cao nhất, không có hàm async bao quanh; chúng chạy được chỉ vì public/runners/js-runner.js (dòng 26, 39) và scripts/verify-exercises.mjs (dòng 47) âm thầm bọc mã trong một AsyncFunction, điều mà bài không nói. Toàn bài không có chữ 'module' hay 'cấp cao nhất'. Chép mã ra tệp .js CommonJS thì gặp SyntaxError, đã chạy thử xác nhận. Hạ từ High xuống Medium: đáp án được chấm (index 0) không sai khóa, lý do 'bộ máy cần biết trước để cắt hàm' vẫn đúng ở cấp hàm; lỗi nằm ở tiền đề tuyệt đối hoá và mâu thuẫn với mã của chính bài, không đánh trượt người hiểu bài.",
+    "bang_chung": "Node v24.7.0, tệp t.cjs chứa 'const a=await f();' ở cấp cao nhất -> 'SyntaxError: await is only valid in async functions and the top level bodies of modules'; cùng mã đặt tên t.mjs -> in ra 1. js-runner.js dòng 39: 'await new AsyncFunction(\"console\", code)(sandboxConsole);'."
+  }
+]

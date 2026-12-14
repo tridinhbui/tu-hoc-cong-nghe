@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "case-mot-lan-di-tru-that",
+    "where": "quiz[1].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi không hỏi 'vì sao số module là thước đo kém' mà hỏi 'vì sao phải là lưu lượng thật CHỨ KHÔNG PHẢI số module'. Lý do 'không phản ánh độ phức tạp' không phân biệt được hai thước đo: phần trăm lưu lượng cũng không phản ánh độ phức tạp - chính bài nói phần cuối (khách đặc biệt, trường hợp lạ) là phần khó nhưng chỉ là mười phần trăm cuối. Nên phương án nhiễu nêu một nhận xét đúng về module nhưng không biện minh được cho việc chọn lưu lượng; nó dẫn tới 'đếm module có trọng số', không dẫn tới lưu lượng. Còn lời giải không 'bảo vệ ý thứ ba': thân bài sections[3] đặt hai ý vào cùng một đoạn - tự khai báo vs quan sát được, rồi minh hoạ bằng đúng câu 80% module / 0% người dùng mà lời giải dùng. Đáp án khoá chép gần nguyên văn thân bài. Còn chút mơ hồ (người học có thể tranh luận), nên Low chứ không phải High.",
+    "bang_chung": "lib/lessons-data/case-mot-lan-di-tru-that.json sections[3]: 'Số module đã viết lại là thứ đội tự khai báo, và tám mươi phần trăm module xong hoàn toàn tương thích với không phần trăm người dùng đã sang.' Đáp án khoá quiz[1].options[3]: 'số module là thứ đội tự khai báo, còn lưu lượng là số đo từ hệ thống'. sections[10]: phần cuối là 'mười phần trăm cuối' nhưng là phần khó/ít người nhận -> lưu lượng cũng mù độ phức tạp."
+  },
+  {
+    "slug": "case-mot-lan-di-tru-that",
+    "where": "quiz[4]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Khối closing là một phần tử của mảng sections (sections[13]), được render trong thân bài như mọi khối khác, không phải siêu dữ liệu. Nó dạy đúng ý quiz hỏi kèm lý do (kết quả không dùng lại được vì hệ thống người đọc khác) và ví dụ quyết định nhàm chán. Ý này còn được nhắc ở subtitle, realWorldExample (so sánh trực tiếp hai cách kể), summary.commonMistake, summary.action và application - tức là chủ đề khung của cả bài ('hai cách kể'). Lời buộc 'chỉ có ở closing' sai về mặt dữ kiện và closing không phải ngoài thân bài. Có thể góp ý nhẹ rằng ý này không có heading riêng, nhưng không phải lỗi quiz hỏi điều không được dạy.",
+    "bang_chung": "sections[13] type=closing: 'kể những QUYẾT ĐỊNH đã làm nó khác đi, đừng kể kết quả. Kết quả không dùng lại được...'. realWorldExample.description: 'Chỉ cách thứ hai dùng lại được.' summary.commonMistake: 'Kể lại dự án bằng kết quả, vốn không dùng lại được'."
+  }
+]

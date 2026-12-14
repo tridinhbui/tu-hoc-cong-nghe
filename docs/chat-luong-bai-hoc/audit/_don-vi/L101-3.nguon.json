@@ -1,0 +1,25 @@
+{
+  "unit": "L101-3",
+  "claims": [
+    {
+      "slug": "phong-kham-nhat-ky-loi-sai-va-cach-bao-cao-noi-bo",
+      "where": "quiz[4] (question + explanation)",
+      "quote": "Báo lỗi sau ba ngày vì \"muốn chắc chắn trước\". Điều đó có vấn đề gì?",
+      "claim": "Hạn thông báo vi phạm dữ liệu cá nhân theo pháp luật VN hiện hành (2026-11) vẫn là 72 giờ; căn cứ là Nghị định 13/2023/NĐ-CP.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm",
+          "trich": "chậm nhất trong vòng 72 giờ kể từ thời điểm phát hiện vi phạm"
+        },
+        {
+          "url": "https://english.luatvietnam.vn/legal-updates/new-features-of-decree-356-2025-compared-with-decree-13-2023-on-personal-data-protection-892-106712-article.html",
+          "trich": "Taking effect on January 1, 2026 ... replacing Decree No. 13/2023/ND-CP"
+        }
+      ],
+      "de_xuat": "Mốc 72 giờ vẫn còn, nhưng nếu bài nhắc tới thì ghi căn cứ là Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 (Điều 23, hiệu lực 01/01/2026), đừng ghi Nghị định 13/2023/NĐ-CP vì nghị định này đã bị Nghị định 356/2025/NĐ-CP thay thế từ 01/01/2026. Nên nói đúng phạm vi: đây là nghĩa vụ của tổ chức (bên kiểm soát, bên xử lý) phải báo cơ quan chuyên trách bảo vệ dữ liệu cá nhân, tính từ lúc phát hiện chứ không phải từ lúc xác minh xong. Có thể thêm một câu vào explanation, kiểu: nếu thư gửi nhầm có dữ liệu cá nhân, tổ chức có thể chỉ có 72 giờ kể từ khi phát hiện để báo cơ quan chức năng, nên ba ngày tự kiểm tra trước khi báo nội bộ có thể đã tiêu hết hạn đó. Câu này là tùy chọn, không bắt buộc.",
+      "ghi_chu": "Bài hiện KHÔNG nhắc 72 giờ hay Nghị định 13/2023; câu hỏi chỉ nói về báo cáo nội bộ, nên nội dung hiện có không sai. Tình huống trong bài (gửi nhầm người nhận) khớp với khái niệm vi phạm dữ liệu nếu thư có dữ liệu cá nhân. Theo luatvietnam, Điều 8 Nghị định 356/2025 còn có mốc 72 giờ riêng cho ngân hàng (báo cả cơ quan chuyên trách lẫn chủ thể dữ liệu khi lộ dữ liệu nhạy cảm). Chưa mở được toàn văn trên thuvienphapluat (lỗi 403); các nguồn trên là thứ cấp nhưng thống nhất với nhau."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "du-an-nho-bieu-mau-ket-noi-bang-theo-doi",
+  "id": 2549,
+  "unit": "L136-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Nếu hai người cùng gửi một yêu cầu giống nhau trong 1 phút, bảng nên xử lý thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Cách xử lý yêu cầu trùng không được dạy ở bất kỳ khối nào trong sections (lead, flow, list, comparison, aiLab, scenario đều không nhắc tới bản trùng); nó chỉ xuất hiện ở keyTakeaways[4]. Người học bị chấm điểm về một quy tắc thân bài chưa dạy. Thêm nữa phương án nhiễu quiz[3].options[3] \"Cho cả hai dòng vào nhưng tự đổi thành một dòng duy nhất\" tự mâu thuẫn, loại được ngay.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph sau heading (hoặc trong flow bước 'Đưa vào đúng cột') giải thích vì sao công cụ nối không tự gộp bản trùng: máy không phân biệt được hai khách khác nhau gửi cùng nội dung; người phụ trách gộp. Viết lại nhiễu options[3] thành một sai lầm thật, vd. 'Gộp tự động theo nội dung giống nhau để bảng gọn'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Ô Số lượng của yêu cầu thứ hai chưa được nối hoặc người gửi để trống",
+      "loai": "dap-an",
+      "vi_sao": "Nửa đầu đáp án ('chưa được nối') mâu thuẫn với chính explanation: 'Dòng hai trống còn hai dòng kia đúng nghĩa là ánh xạ đang chạy'. Ánh xạ là theo ô, không theo từng yêu cầu, nên không thể 'chưa được nối' riêng cho yêu cầu thứ hai. Explanation lại đưa ra vế khác ('hoặc ô này không bắt buộc') không có trong đáp án.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành 'Người gửi để trống ô Số lượng vì ô này đang là tuỳ chọn' và giữ explanation; hoặc sửa explanation cho khớp hai vế của đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].responses[1].text",
+      "quote": "Bản đồ đúng nhưng chưa nói cột tự điền và chưa yêu cầu yêu cầu thử",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi 'requires' đều good. Khi người học chọn đúng 'map' và 'auto' nhưng sai 'test', phản hồi này hiện ra và nói 'chưa nói cột tự điền' - sai với lựa chọn vừa làm, nên phản hồi dạy ngược. Câu còn lặp từ 'yêu cầu yêu cầu thử'.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi requires [map, auto] (thiếu bước thử) đứng trước phản hồi [map], và viết lại câu ngoặc của phản hồi [map] chỉ nói điều thực sự thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].task",
+      "quote": "Biểu mẫu có 5 ô, bảng có 6 cột.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phương án good của 'map' ánh xạ 5 ô sang 5 cột (Mã đơn, Ngày hẹn, Số lượng, Ghi chú, Người gửi) và phương án good của 'auto' thêm 3 cột tự điền (Trạng thái, Người phụ trách, Ngày nhận) - tổng 8 cột, không phải 6. Dòng kết quả trong responses[0] chỉ có 6 giá trị và thiếu Người gửi, Ngày nhận, trong khi nó khẳng định 'Mỗi ô khớp với bản đồ của bạn' - đúng loại lệch mà bài dạy người học bắt.",
+      "nguon": null,
+      "de_xuat": "Đổi task thành '5 ô, 8 cột' và cho dòng kết quả đủ 8 giá trị theo thứ tự cột.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].responses[2].text",
+      "quote": "vì cả hai cùng bắt đầu bằng một từ bạn chưa chỉ rõ",
+      "loai": "ky-thuat",
+      "vi_sao": "'Hạn giao' và 'Người gửi' không có từ chung nào, nên lời giải thích cơ chế ghép sai vô nghĩa. Đây là chỗ duy nhất bài thử nói vì sao ghép theo tên gần giống lại hỏng, và nó nói sai.",
+      "nguon": null,
+      "de_xuat": "Dùng ví dụ có thật: ô 'Ngày gửi' bị ghép vào cột 'Ngày hẹn' vì cả hai bắt đầu bằng 'Ngày'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_patch.text",
+      "quote": "Mỗi yêu cầu có ghi chú dài lại bị lệch",
+      "loai": "su-pham",
+      "vi_sao": "Ở s2 lỗi nằm ở dòng 2 (Số lượng vào cột Ghi chú) - theo application đó là yêu cầu thiếu ô tuỳ chọn, không phải ghi chú dài; bad_patch lại gán lỗi cho 'ghi chú dài', còn bad_skip nói Hạn giao sang cột Người phụ trách. Ba nhánh mô tả ba lỗi khác nhau. Quan trọng hơn, bài không giải thích vì sao một lỗi ánh xạ chỉ làm hỏng một trong ba dòng (vd. ghép theo vị trí, ô tuỳ chọn để trống làm dồn cột) - đó là cơ chế khiến 'ba yêu cầu khác nhau' cần thiết, và T2 thiếu chính nó.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một lỗi: ô tuỳ chọn để trống làm các ô sau dồn sang trái một cột. Nêu cơ chế này một câu trong paragraph sau heading, rồi để s2 và bad_patch dùng cùng lỗi đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Ánh xạ ô sang cột bị lệch vị trí",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 32 ký tự giữa ba nhiễu 58-69 ký tự: là phương án ngắn nhất duy nhất và nằm ngoài dải ±20% (AGENTS.md luật 6), loại được bằng độ dài. Nhiễu options[0] 'Bảng bị đầy nên dữ liệu tràn sang cột bên cạnh' gần như vô nghĩa với bảng tính.",
+      "nguon": null,
+      "de_xuat": "Không cắt thêm đáp án; viết đáp án đầy đủ hơn trong dải chung (vd. 'Bản đồ ánh xạ ô Hạn giao sang sai cột của bảng') hoặc rút gọn nhiễu, và thay nhiễu 'bảng bị đầy' bằng sai lầm thật như 'Cột Người phụ trách được đặt kiểu ngày nên nhận ngày'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Màu sắc và phông chữ của dòng mới trong bảng",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu (tên công cụ, màu/phông, lời chào) không phải sai lầm người học thật sự mắc khi nối biểu mẫu với bảng (AGENTS.md luật 3); câu hỏi thành chọn phương án duy nhất có chữ 'ô'/'cột'. Cùng kiểu, practicePrompt.options[1] và [3] ('Bảng bị đầy sau hai dòng', 'luôn mất một ô mỗi khi có ba yêu cầu liên tiếp') cũng là nhiễu vô lý.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật: 'Danh sách tên cột của bảng, để AI tự ghép', 'Luật bắt buộc của từng ô biểu mẫu', 'Định dạng ngày của cột Ngày hẹn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài gắn chặt với việc người học sẽ làm: bản đồ ô sang cột, cột tự điền và ba yêu cầu thử được dựng thành aiLab và scenario dùng lại biểu mẫu, bảng của hai bài trước.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ có một heading nên dàn ý không thành mạch lập luận, list và comparison đứng liền nhau không có đoạn nối, và ý 'ba yêu cầu thử' lặp gần nguyên ở whyItMatters, summary, keyTakeaways và closing."
+}

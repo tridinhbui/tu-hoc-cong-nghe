@@ -1,0 +1,124 @@
+{
+  "slug": "webhook-khi-dich-vu-goi-nguoc-lai",
+  "id": 277,
+  "unit": "L023-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Gọi ngược lại để kiểm tra cũng là cách hợp lệ và an toàn",
+      "loai": "dap-an",
+      "vi_sao": "Câu mở đầu hỏi 'Việc đầu tiên phải làm là gì?' và lời giải tự nhận phương án 'Gọi ngược lại API của nhà cung cấp để kiểm tra xem thanh toán đó có thật hay không' là hợp lệ và an toàn - tức là nhiễu cũng đúng (nhiều nhà cung cấp còn khuyên làm đúng như vậy).",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm thật, ví dụ 'Kiểm tra địa chỉ IP gửi tới có nằm trong mạng nội bộ không', hoặc sửa explanation để nói rõ vì sao gọi ngược lại không phải bước đầu tiên.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Webhook không bị tính vào giới hạn tần suất còn việc hỏi liên tục thì có bị tính",
+      "loai": "quiz",
+      "vi_sao": "Đây là một khác biệt có thật: hỏi liên tục tiêu hạn mức gọi API của bạn, còn webhook do nhà cung cấp chủ động gửi nên không tiêu hạn mức đó - nhiều tài liệu nhà cung cấp khuyên dùng webhook chính vì vậy. Câu hỏi 'khác ở điểm nào' không giới hạn, nên người hiểu bài bảo vệ được phương án nhiễu.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Khác biệt cốt lõi về chiều gọi là gì?' hoặc thay nhiễu bằng một sai lầm thật, ví dụ 'Webhook bảo đảm mỗi sự kiện tới đúng một lần, còn hỏi liên tục thì không'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Webhook là cách duy nhất để biết ngay khi có việc xảy ra ở bên kia mà không phải hỏi liên tục.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối không đúng: WebSocket, Server-Sent Events, long polling hay hàng đợi/pub-sub dùng chung cũng cho biết ngay mà không hỏi liên tục. Webhook là cách phổ biến nhất giữa hai hệ thống của hai bên khác nhau, không phải cách duy nhất.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Webhook là cách phổ biến nhất để một dịch vụ bên ngoài báo ngay cho bạn…'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].starter",
+      "quote": "function kyTen(than, bm) { let h = 0; for (const c of bm + than) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h.toString(16); }",
+      "loai": "ma",
+      "vi_sao": "Hàm ký là một hàm băm đồ chơi (h*31), không phải HMAC, và so khớp bằng !== không phải so sánh thời gian hằng - nhưng task, hints và explanation đều không nói điều đó. Chuẩn mục 4.7 yêu cầu nói rõ khi mã dùng mẫu thiếu an toàn; thân bài cũng không nhắc hai bẫy thật khi xác minh chữ ký: phải ký trên thân thô (không parse rồi stringify lại) và nên kiểm dấu thời gian để chống phát lại.",
+      "nguon": null,
+      "de_xuat": "Thêm vào task một câu: 'kyTen ở đây là băm minh hoạ; thực tế dùng HMAC-SHA256 qua thư viện crypto và so bằng timingSafeEqual'; làm giàu callout sections[3] bằng bẫy thân thô.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì chúng đi qua mạng nên tới không theo thứ tự phát sinh, sự kiện mới có thể tới trước",
+      "loai": "ky-thuat",
+      "vi_sao": "'Đi qua mạng' chỉ nêu chứ không giải thích: nguyên nhân chính là gửi lại (một sự kiện lỗi được gửi lại sau khi sự kiện mới hơn đã tới) và gửi song song nhiều yêu cầu - đúng cơ chế 'ít nhất một lần' bài vừa dạy, nhưng bài không nối hai ý. Nhiễu 'máy chủ của bạn xử lý song song nhiều webhook' cũng là một lý do thật làm thứ tự xử lý lệch.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[5].items[2]: 'vì sự kiện lỗi được gửi lại sau, và nhiều sự kiện được gửi song song'; giữ đáp án quiz nhưng viết lại nhiễu xử lý song song thành sai lầm rõ ràng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Cả luồng chạy được trong khoảng mười lăm phút, và đó là mười lăm phút đáng bỏ ra",
+      "loai": "bien-tap",
+      "vi_sao": "Closing nói 'Cả luồng' mà không có tiền đề trên trang - câu này nối tiếp application.secondary ('Cả luồng chạy được trong khoảng mười lăm phút'), một trường khác, nên đặt sau scenario nó lơ lửng và lặp nguyên văn.",
+      "nguon": null,
+      "de_xuat": "Viết closing thành một góc nhìn mới, ví dụ: 'Bốn bước ở phía nhận đều là một ý: không tin thứ gì chỉ vì nó tới địa chỉ của bạn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Webhook khác với việc hỏi liên tục ở điểm nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise mã nhưng không câu quiz nào đọc mã (ví dụ: chuỗi sự kiện nào in '200 trùng', vì sao bản trùng vẫn trả 200); cả năm câu chép gần nguyên văn ý của list và comparison.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu đọc mã: nếu nhan() trả '400' cho bản trùng thì nhà cung cấp làm gì tiếp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "nó là thứ cứu bạn khi hai nguyên tắc trên bị vi phạm cùng lúc",
+      "loai": "bien-tap",
+      "vi_sao": "'Hai nguyên tắc trên' không rõ trỏ tới đâu - khối liền trên là list ba giả định, không phải hai nguyên tắc; ý thật nằm ở paragraph phía dưới (trả về ngay và chống trùng).",
+      "nguon": null,
+      "de_xuat": "Viết rõ: 'nó cứu bạn khi phản hồi chậm làm nhà cung cấp gửi lại'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 200 xử lý / 200 trùng / 401 / 200 xử lý / Đã thu DH-1: 200000."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter trượt như mong đợi: bốn lần '200 xử lý', Đã thu DH-1: 1349999."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nhà cung cấp chỉ chờ vài giây rồi coi là thất bại và gửi lại. — thời gian chờ thực tế của các nhà cung cấp webhook lớn ở 2026-11 là bao nhiêu giây (bài coi 10 giây là quá hạn)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario đi đúng ba giả định bị đảo (thời gian, trùng, thứ tự) với hậu quả cụ thể ở mỗi nhánh sai, và bài tập buộc xác minh chữ ký trước khi tin nội dung.",
+  "giong_van": "Mạch 'đổi chiều thì đổi cả trách nhiệm' → 'ba giả định không còn đúng' đọc như lập luận, câu ngắn và tự nhiên; chỗ yếu là closing và vài câu tham chiếu lơ lửng."
+}

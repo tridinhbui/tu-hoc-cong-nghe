@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "freelancer-du-an-cuoi-he-thong-mot-thang-lam-viec-cua-ban",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đề chỉ ghi 'thu 30 triệu ... nợ chưa thu 6 triệu' mà không nói 30 triệu đã gồm khoản nợ. Đáp án 20 chỉ đúng dưới giả định mà chính explanation phải nêu bằng 'Nếu ...', tức người viết cũng thấy đề mơ hồ. Trong bảng thu chi (ghi theo tiền thực nhận, đối chiếu sao kê), 'thu' tự nhiên là tiền đã về, nên 30 − 4 = 26 là câu trả lời bảo vệ được, và nhãn 'tính cả nợ' của phương án 26 không đúng dưới cách đọc đó. Bài 17 cùng chặng còn làm mạnh thêm cách đọc này: aiLab của nó ghi 'tháng 1 thu 18 triệu, tháng 2 thu 24 triệu ... khách Y còn nợ 6 triệu chưa trả', coi khoản nợ nằm ngoài số thu, và đoạn AI tóm tắt 'thu tổng cộng 42 triệu' không bị đánh dấu sai. Người học đi theo đúng khoá học vì thế sẽ chọn 26 và bị chấm sai.",
+    "bang_chung": "Cách đọc A (30 đã gồm 6 nợ): 30 − 6 − 4 = 20, là đáp án đúng. Cách đọc B (30 là tiền đã về, nợ tính riêng): 30 − 4 = 26, là phương án nhiễu. lib/lessons-data/freelancer-ghi-thu-chi-va-de-danh-thue-cho-ke-toan.json, aiLab: 'tháng 1 thu 18 triệu, tháng 2 thu 24 triệu ... khách Y còn nợ 6 triệu chưa trả' và đoạn 'thu tổng cộng 42 triệu' (= 18 + 24, không có error) cho thấy khoản nợ không nằm trong số thu."
+  },
+  {
+    "slug": "freelancer-du-an-cuoi-he-thong-mot-thang-lam-viec-cua-ban",
+    "where": "quiz[3].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài này (bài dự án cuối) không dạy lại việc trừ khoản chưa thu. Nhưng đây là bài tổng hợp, và application ghi rõ 'Lấy nội dung từ các bài trước'. Khái niệm này được dạy ở Bài 17 cùng chặng: mỗi dòng có cột 'đã nhận hay chưa', và có scenario bảng ghi thu 60 triệu trong khi sao kê chỉ thấy 54 triệu, lệch 6 triệu vì khách Y còn nợ nhưng bị ghi là đã nhận, nên phải sửa thành chưa nhận. Vì vậy lời buộc 'không dạy' không đứng được ở cấp chặng. Phần còn lại của lỗi chỉ là cách đặt giả định bằng 'Nếu' trong explanation, và đó là cùng một lỗi mơ hồ ở đề đã xác nhận tại quiz[3].question, không phải lỗi riêng.",
+    "bang_chung": "lib/lessons-data/freelancer-ghi-thu-chi-va-de-danh-thue-cho-ke-toan.json, scenario s1: 'Bảng của bạn ghi thu 60 triệu nhưng sao kê chỉ thấy 54 triệu'; s2: 'khách Y còn nợ đúng 6 triệu chưa chuyển. Bạn đã ghi là đã nhận.'; flow: 'số tiền, đã nhận hay chưa'. Bài đang xét, application: 'Lấy nội dung từ các bài trước'."
+  }
+]

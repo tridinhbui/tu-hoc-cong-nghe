@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "giao-viec-cho-ai-nhu-giao-viec-cho-tho",
+    "where": "sections[10].starter",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: kiemTra chỉ quét tính từ chung chung trong ketQua, nên mục đích toàn tính từ vẫn đạt, trái với điều bài dạy (mục đích phải nói trang để làm gì). Có điều task viết 'không dùng tính từ chung chung' mà không giới hạn phạm vi, còn hint 3 lại nói rõ 'trong phần kết quả', tức là hint đã khoanh phạm vi kiểm. Đây là lỗ hổng của một bộ kiểm heuristic trong bài tập hình thành: không làm sai đáp án nào và không mở đường gian lận ngoài ý người học. Mức High là thổi phồng, Medium là hợp lý.",
+    "bang_chung": "Thay vào starter: mucDich=\"Trang thật đẹp, hiện đại và chuyên nghiệp\", nguoiDung=\"điện thoại\", ketQua=[\"giờ mở cửa\",\"nút gọi\"]; chạy node verify-run/L156-1-a/exploit.js -> in 'Bản giao việc đạt: AI có đủ ba điều để làm sát ý.' Mã kiểm: chỉ ds = y.ketQua.map(...) được so với [\"đẹp\",\"hiện đại\",\"chuyên nghiệp\"]; mucDich chỉ bị kiểm length >= 15."
+  },
+  {
+    "slug": "giao-viec-cho-ai-nhu-giao-viec-cho-tho",
+    "where": "en:quiz[0].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Tham chiếu theo thứ tự khớp thứ tự phương án trong cả lessons-data lẫn bản EN: phương án 1 là lời khen chung chung, 2 là thuật ngữ HTML/CSS, 3 là 'as many features'. Mỗi tham chiếu còn kèm mô tả nội dung ('vague praise', 'jargon', và câu trích nguyên văn), nên người đọc vẫn nhận ra dù thứ tự có đổi. Không đường hiển thị trộn phương án nào cho người học thấy lời giải này: RecallCard trộn RecallItem.text/distractors của recall-schedule, không phải quiz và không render explanation; BossBattleModal trộn phương án nhưng không có 'explanation'; LessonRecallWidget có hiện explanation nhưng chỉ trộn thứ tự câu hỏi, không trộn phương án. Còn một rủi ro bảo trì nhỏ nếu sau này có lần cân bằng lại, nên giữ mức Low.",
+    "bang_chung": "en options: [0] 'A small coffee shop page...', [1] 'A really professional, nice and modern website...', [2] '...modern HTML and CSS...', [3] '...as many features as possible...'. grep: RecallCard.tsx không có 'explanation'; LessonRecallWidget.tsx:87 trộn detail.quiz (câu hỏi); BossBattleModal.tsx không chứa 'explanation'."
+  }
+]

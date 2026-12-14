@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "doi-nen-tang-noi-bo",
+    "where": "sections[5].starter",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Thử bác bỏ không được. Các đầu vào được in là k=4, k=10 và max trên 1..10. Không cái nào là bội số của NANG_LUC=3, còn max thì bằng nhau ở cả hai cách: lời giải cho k=9 ra 3 và k=10 ra 4, cách sai cho k=9 ra 4 và k=10 ra 4. Vì vậy sửa sai kinh điển `thu_tu // NANG_LUC + 1` in ra đúng từng ký tự expectedOutput, dù nó tính sai đúng những trường hợp k=3, 6, 9. Đây chính là lỗi mà gợi ý 1 cảnh báo ('Yêu cầu thứ 3 xong trong tuần 1'). Bài tập này chấm theo đầu ra (gradeOutput trong ExerciseBlock.tsx) và ghi nhận lượt đạt, nên người học mang đúng ngộ nhận mà bài muốn sửa vẫn được báo là đúng. Quy tắc 2 của AGENTS.md cũng yêu cầu đầu ra phải phụ thuộc vào công việc. Giữ mức High: lỗi không làm sai một con số được công bố, nhưng làm hỏng mục đích duy nhất của khối thực hành.",
+    "bang_chung": "Chạy python3 -I wrong.py (trong scratchpad verify-run/L003-3-a) với `return thu_tu // NANG_LUC + 1` cho ra 'Đội thứ 4 chờ 2 tuần / Đội thứ 10 chờ 4 tuần / Đội chờ lâu nhất: 4 tuần'; diff so với expectedOutput: MATCH. Với k=1..10, cách sai cho [1,1,2,2,2,3,3,3,4,4], lời giải cho [1,1,1,2,2,2,3,3,3,4]: lệch đúng tại k=3,6,9, và không giá trị nào trong số đó được in."
+  }
+]

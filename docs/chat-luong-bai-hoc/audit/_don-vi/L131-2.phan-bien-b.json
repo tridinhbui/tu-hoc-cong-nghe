@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "lich-tuan-chan-gio-lam-viec-sau",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Với dữ kiện của practicePrompt (họp 16, việc vặt 10, tuần 40), bỏ sót việc vặt cho 24, bỏ sót họp cho 30; con số 26 không ra từ dữ kiện này mà là 40 - 14 của quiz[1]. Lỗi có thật, nhưng đáp án được khoá (14 giờ) vẫn đúng và câu mở đầu của lời giải tính đúng; sai nằm ở phần giải thích phương án nhiễu, nên Critical là thổi phồng.",
+    "bang_chung": "python3: 40-16=24, 40-10=30, 40-14=26. Lời giải: 'Bỏ sót họp hoặc việc vặt cho ra 24 hay 26'."
+  },
+  {
+    "slug": "lich-tuan-chan-gio-lam-viec-sau",
+    "where": "practicePrompt.options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lý do ghi trong phương án ('việc vặt không được tính') cho 40 - 16 = 24, trùng con số của options[1], không ra 26. Không có phép tính nào trên dữ kiện 16/10/40 cho 26 (bỏ họp cho 30). Phương án nhiễu mang phép tính sai, chép từ quiz[1] (họp 14). Người học không bị chấm sai, nên High hơi nặng.",
+    "bang_chung": "40-16=24 (bỏ việc vặt), 40-10=30 (bỏ họp); quiz[1]: '26 giờ (40 - 14), vì việc vặt không tính'."
+  },
+  {
+    "slug": "lich-tuan-chan-gio-lam-viec-sau",
+    "where": "quiz[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc toàn bộ sections, keyTakeaways, summary, application, scenario: bài dạy đếm giờ, tìm khoảng liền, chặn khung và từ chối lịch sự, nhưng không nơi nào phân loại cuộc họp hay nói họp nghe báo cáo thay được bằng văn bản. Các cụm 'một chiều', 'văn bản', 'rút gọn' chỉ xuất hiện trong chính quiz[3]. Câu vẫn trả lời được bằng lẽ thường nên không chấm sai người hiểu bài; mức Medium.",
+    "bang_chung": "grep trong lessons-data/lich-tuan-chan-gio-lam-viec-sau.json: 'một chiều', 'văn bản', 'rút gọn' chỉ khớp ở quiz[3]."
+  },
+  {
+    "slug": "tin-nhan-xac-nhan-don-cho-khach",
+    "where": "practicePrompt.options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Cùng tình huống (thiếu ngày giao vì kho chưa trả lời), scenario sections[9] coi 'Giữ tin số 4, hỏi kho rồi mới gửi' là đường good, và quiz[1] khoá đáp án 'Bỏ trống chỗ ngày giao và hỏi kho trước khi gửi'. Hai chỗ này đều dạy chờ kho rồi mới gửi, đúng là nội dung options[2], mà practicePrompt lại đánh sai. Người hiểu bài làm theo scenario và quiz[1] sẽ bị chấm sai, và bài tự mâu thuẫn (tinh thần luật 5).",
+    "bang_chung": "sections[9].nodes.s2: 'Giữ tin số 4, hỏi kho rồi mới gửi' -> good; quiz[1] correct: 'hỏi kho trước khi gửi'."
+  }
+]

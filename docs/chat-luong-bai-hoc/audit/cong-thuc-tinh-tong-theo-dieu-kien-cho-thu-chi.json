@@ -1,0 +1,121 @@
+{
+  "slug": "cong-thuc-tinh-tong-theo-dieu-kien-cho-thu-chi",
+  "id": 2445,
+  "unit": "L126-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.bad_trust.text",
+      "quote": "công thức cộng cả khoản Nhà ở vì vùng điều kiện trỏ lệch cột",
+      "loai": "ky-thuat",
+      "vi_sao": "Vùng điều kiện lệch một cột (vd. A hoặc C thay vì B) thì 'Ăn uống' được so với ngày hoặc số tiền, không dòng nào khớp và SUMIF ra 0 - không thể ra tổng lớn hơn có lẫn Nhà ở. Chính aiLab sections[5].responses[2] nói đúng điều đó ('Kết quả bằng 0 hoặc vô nghĩa'), nên bài tự mâu thuẫn; nút s2 lặp lại chẩn đoán sai ('vùng điều kiện lệch một cột').",
+      "nguon": null,
+      "de_xuat": "Đổi nguyên nhân thành vùng điều kiện và vùng cộng lệch nhau một dòng (vd. B2:B200 với C3:C201), là lỗi thật cho tổng sai mà vẫn trông hợp lý; sửa s2 và good cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Tháng được truyền dạng \"2026-03\" và so với 7 ký tự đầu của ngày.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập lọc tháng bằng tiền tố chuỗi, trong khi ô ngày trong bảng tính là số; SUMIFS theo tháng cần hai điều kiện cận (\">=\"&DATE(...) và \"<\"&DATE(...)) hoặc cột phụ tháng. Thân bài không nói điều này mà quiz[1] lại hỏi thêm điều kiện ngày, nên người học dễ mang mẫu '2026-03' vào bảng tính và nhận tổng 0.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph sections[3] hoặc caption: trong bảng tính, điều kiện tháng viết bằng hai cận ngày; bản Python dùng chuỗi chỉ vì dữ liệu ở đây là chuỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Hai cái tên này đủ để bạn nhận ra công thức AI đưa có hợp việc không.",
+      "loai": "ky-thuat",
+      "vi_sao": "Biết tên hàm không đủ để nhận ra lỗi mà chính bài dùng làm tình huống (vùng trỏ sai); thứ tự ba đối số (vùng xét, điều kiện, vùng cộng) và yêu cầu hai vùng cùng kích thước chỉ xuất hiện trong một phản hồi của aiLab, không được dạy trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph cú pháp =SUMIF(vùng xét; điều kiện; vùng cộng) và nói hai vùng phải cùng dòng bắt đầu và cùng số dòng - đó là chỗ cần nhìn khi kiểm công thức AI.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "AI đưa bạn một công thức tổng. Bạn nên kiểm thế nào trước khi tin nó?",
+      "loai": "quiz",
+      "vi_sao": "Kỹ năng trung tâm là đọc công thức AI đưa, nhưng không câu quiz nào cho một công thức cụ thể để đọc (vd. =SUMIF(A2:A200;E1;C2:C200)) và hỏi nó sai ở đâu hay ra bao nhiêu; bài có exercise Python mà cũng không câu đọc mã.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu hiện công thức có vùng trỏ lệch và hỏi kết quả, nhiễu là các con số do từng lỗi khác sinh ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Tin con số công thức cho ra mà không cộng tay vài dòng để đối chiếu.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'cộng tay vài dòng để kiểm' lặp ở lead, diagram, list, scenario, closing, keyTakeaways, summary, practicePrompt, quiz[4] và realWorldExample; các trường không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở quiz và scenario; viết lại closing/summary sang góc khác, vd. vì sao chọn dòng mẫu có cả hạng mục khác để phát hiện vùng trỏ sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Thử tay: tổng có điều kiện bằng vài dòng Python",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading, cả hai là nhãn; bài tập Python (hàm, vòng lặp, continue, cắt chuỗi) xuất hiện trong bài 'Dễ' về bảng tính mà không có cầu nối.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. 'SUMIFS chỉ là hai câu if trong một vòng lặp') và thêm heading trước chart/aiLab.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "IF xét một ô duy nhất chứ không tự quét cả cột.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giản hoá không báo trước: IF trong công thức mảng (Excel 365, ARRAYFORMULA) vẫn xét cả vùng, vd. =SUM(IF(B2:B200=\"Ăn uống\";C2:C200)). Phương án vẫn sai vì IF một mình không cộng, nhưng lý do nêu ra không đúng tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Viết: 'IF một mình chỉ trả về một giá trị theo điều kiện, không cộng; muốn cộng phải bọc thêm SUM, nên SUMIF gọn hơn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: in 6525000 cho cả năm dòng - trượt như dự kiến"
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: khớp expectedOutput; chỉ sửa một điều kiện thì vẫn trượt"
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "=SUMIF(B2:B200, E1, C2:C200) đúng cú pháp; ví dụ 50.000+120.000+80.000=250.000 đúng"
+    },
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "tính lại 500.000, 600.000, 125.000, 4 đều đúng"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python cho thấy SUMIFS thực chất là một vòng lặp với hai điều kiện, và quiz[3] có nhiễu số mang đúng phép tính sinh ra nó.",
+  "giong_van": "Câu ngắn, gần gũi, thuật ngữ SUMIF/SUMIFS giữ nguyên; nhưng heading là nhãn và ý 'cộng tay để kiểm' lặp quá nhiều trường."
+}

@@ -1,0 +1,33 @@
+{
+  "unit": "L086-2",
+  "claims": [
+    {
+      "slug": "soat-ke-hoach-ai-viet-tim-buoc-thieu",
+      "where": "explanation",
+      "quote": "AI tự đọc lại thường khen bản của mình.",
+      "claim": "Mô hình ngôn ngữ khi tự đánh giá lại bản của chính nó có xu hướng đánh giá cao bản đó (thiên vị bản thân) và ít tự tìm ra lỗi.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.arxiv.org/abs/2404.13076", "trich": "an LLM favors its own outputs over texts from other LLMs and humans"},
+        {"url": "https://arxiv.org/abs/2310.01798", "trich": "LLMs struggle to self-correct their responses without external feedback"},
+        {"url": "https://arxiv.org/html/2504.03846v3", "trich": "much self-preference in capable models may be legitimate (paraphrase)"}
+      ],
+      "de_xuat": "Giữ ý, có thể nói mềm hơn một chút: 'AI tự đọc lại dễ thiên vị bản của mình và hiếm khi tự tìm ra bước thiếu.'",
+      "ghi_chu": "Panickssery, Bowman & Feng (NeurIPS 2024) ghi nhận thiên vị tự đánh giá; Huang et al. (ICLR 2024) cho thấy tự sửa không có phản hồi ngoài thường không cải thiện, đôi khi làm kém đi. Chen et al. (2025) lưu ý một phần thiên vị là chính đáng khi bản của mô hình thực sự tốt hơn, nên 'thường' là hợp lý nhưng không tuyệt đối."
+    },
+    {
+      "slug": "chuan-bi-cuoc-hop-co-muc-tieu-va-ket-qua",
+      "where": "sections[9].text",
+      "quote": "AI hay viết mười mục 'mỗi mục 5 phút' cho buổi họp 30 phút mà không thấy tổng là 50 phút.",
+      "claim": "Công cụ AI hiện tại thường xuyên tạo chương trình họp có tổng thời lượng các mục vượt thời lượng buổi họp mà không phát hiện.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2406.04520v1", "trich": "model performance reduces significantly as the complexity of the task increases"}
+      ],
+      "de_xuat": "Nói mềm và chuyển thành lời khuyên kiểm tra: 'Nháp AI có thể xếp mười mục \"mỗi mục 5 phút\" vào buổi họp 30 phút, tức 50 phút. Sau khi nhận nháp, hãy tự cộng lại số phút...'. Cũng nên mềm câu tương ứng trong quiz[3].explanation: 'AI không kiểm được phép cộng này' -> 'AI có thể bỏ sót phép cộng này'.",
+      "ghi_chu": "Không tìm thấy nguồn nào ghi nhận cụ thể hành vi xếp chương trình họp vượt giờ, càng không có số liệu về tần suất ('hay'). Bằng chứng gián tiếp: NATURAL PLAN (Zheng et al., 2024) cho thấy LLM kém ở bài lập lịch có ràng buộc (mô hình tốt nhất ~50% ở Calendar Scheduling) và tự sửa không giúp; nhưng mô hình đời mới cải thiện nhiều ở số học đơn giản, nên khẳng định dạng thói quen ('hay', 'không thấy') là quá chắc. Lời khuyên tự cộng lại số phút vẫn đúng và nên giữ. Câu liên quan cùng bài: quiz[3].explanation 'AI không kiểm được phép cộng này'."
+    }
+  ]
+}

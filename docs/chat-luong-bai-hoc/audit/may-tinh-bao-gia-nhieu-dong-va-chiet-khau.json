@@ -1,0 +1,135 @@
+{
+  "slug": "may-tinh-bao-gia-nhieu-dong-va-chiet-khau",
+  "id": 2547,
+  "unit": "L136-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 48.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "950 nghìn (= 4 × 250 − 2 × 100 − 50, cộng thiếu một dòng)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi kèm sai: 4 × 250 − 2 × 100 − 50 = 1.000 − 200 − 50 = 750, không phải 950. Nhãn \"cộng thiếu một dòng\" cũng không khớp phép tính (cộng thiếu dòng hai cho 1.000), và chính explanation thừa nhận đây là \"phép cộng trừ lung tung không có cách tính nào đỡ lấy\" - tức là nhiễu không phải sai lầm thật (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm có thật với phép tính đúng, vd. \"1.000 nghìn (= 4 × 250, bỏ sót dòng thứ hai)\" hoặc \"1.400 nghìn (= (4 + 2) × 250 − 100, nhân nhầm số lượng với đơn giá dòng một)\" sau khi tính lại.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Hai cách ra hai kết quả khác nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "Với một mức giảm chung cho mọi dòng, giảm từng dòng rồi cộng và cộng rồi giảm cho cùng kết quả (phép nhân phân phối) - chỉ lệch vài đồng do làm tròn từng dòng. Chính quiz[4].explanation dạy đúng điều này, nên bài tự mâu thuẫn; lead còn dựng tình huống giảm 8% cả đơn làm tổng \"lệch vài trăm nghìn\", điều mà thứ tự áp giảm đều không thể gây ra.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: \"Nếu mức giảm khác nhau theo dòng, hoặc làm tròn từng dòng, hai cách ra hai kết quả khác nhau\"; đổi nguyên nhân lệch ở lead thành một bước sai thật (VAT trên tổng chưa giảm, khoản phí thêm).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "1.200 nghìn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là số trần duy nhất, ngắn nhất duy nhất (11 ký tự so với 48-59); ba nhiễu đều kèm phép tính nên đáp án lộ bằng hình dạng.",
+      "nguon": null,
+      "de_xuat": "Thêm phép tính vào đáp án: \"1.200 nghìn (= 4 × 250 + 2 × 100)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Tên bạn và tên công ty hiện trên đầu trang",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu (tên công ty, màu nền và phông chữ) là phương án điền chỗ, không người học nào cho là \"quan trọng nhất\" khi dựng máy tính - câu bốn lựa chọn thành câu hai lựa chọn (luật 3, 4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"Cách làm tròn: đến nghìn hay đến đồng\", \"Đơn giá đã gồm VAT hay chưa\" (và cân nhắc lại đáp án vì đây cũng là thứ đổi con số cuối).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].starter",
+      "quote": "# TODO: VAT phải tính trên số tiền sau giảm",
+      "loai": "su-pham",
+      "vi_sao": "Chú thích TODO nói thẳng lời giải; sửa bài chỉ là đổi tam_tinh thành sau_giam ở một dòng và đặt nó sau dòng tính giảm. Bài tập qua được mà không phải tự phát hiện thứ tự tính - kỹ năng bài muốn dạy.",
+      "nguon": null,
+      "de_xuat": "Bỏ chỉ dẫn trong TODO (giữ \"TODO: kiểm lại thứ tự tính\"), hoặc để mã khởi đầu sai ở hai chỗ (thứ tự VAT và làm tròn từng dòng) để người học phải đối chiếu với cách tính tay.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[0].expr",
+      "quote": "(slA * giaA + slB * giaB) * (1 - x / 100)",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ chỉ vẽ một đường thẳng tổng tiền giảm theo % chiết khấu - không cho thấy cơ chế bài dạy (thứ tự tính, làm tròn từng dòng, VAT trên tổng chưa giảm). Hình minh hoạ chung chung (T6 mức 2).",
+      "nguon": null,
+      "de_xuat": "Vẽ hai series: VAT trên tổng sau giảm và VAT trên tổng trước giảm, để thanh trượt cho thấy độ lệch tăng theo mức chiết khấu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Thử tay: báo giá bốn dòng, giảm giá rồi mới tính thuế",
+      "loai": "su-pham",
+      "vi_sao": "VAT xuất hiện lần đầu ở heading này và chỉ được dạy trong exercise - khối thực hành thứ ba, nằm trong mục gập \"Học sâu hơn\". Thân bài không có câu nào về việc thuế tính trên cơ sở nào, trong khi đó là lỗi thứ tự thật duy nhất của bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau comparison giải thích \"VAT tính trên số tiền sau giảm\" và vì sao tính trên tổng chưa giảm làm lệch tiền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Máy tính đúng khi từng bước đúng, và chỉ bạn biết thứ tự tính của phòng mình.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng closing[0] (\"Máy đúng khi từng bước đúng: tự tính tay hai dòng hàng trước khi tin nó\"); ý \"tự tính tay hai dòng\" lặp ở subtitle, whyItMatters, lead, keyTakeaways[3], summary.commonMistake và closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm góc nhìn mới, vd. \"Một ví dụ có đáp án là bản kiểm thử nhỏ nhất bạn có thể đưa kèm yêu cầu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "rồi trừ thêm 50 nghìn phí cố định",
+      "loai": "bien-tap",
+      "vi_sao": "\"Phí\" thì cộng vào chứ không trừ đi; câu đọc như máy trừ một khoản phí, gây khó hiểu.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"rồi trừ thêm 50 nghìn giảm cố định mà bạn chưa hề yêu cầu\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: VAT 318753, Tong thanh toan 4103948 - lệch expectedOutput như mong đợi; khớp con số 4.103.948 và độ lệch 15.938 ghi trong explanation."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra trùng từng ký tự với expectedOutput; đã tính lại 199.220,75 và 302.815,6 trong explanation."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "VAT 8% tính trên số tiền SAU giảm (mức thuế thật tuỳ mặt hàng và thời điểm, hãy hỏi kế toán) — mức giảm VAT 10%→8% ở Việt Nam là chính sách có thời hạn; cần xác nhận còn hiệu lực ở 2026-11 (bài đã có câu rào)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python có số lẻ thật (12.345, 89.500) và phép làm tròn từng bước, explanation tính lại đúng độ lệch 15.938 đồng giữa VAT trước và sau giảm.",
+  "giong_van": "Câu ngắn, rõ, có ẩn dụ đi chợ dễ hình dung, nhưng thông điệp \"tự tính tay hai dòng\" lặp ở gần mọi trường và thân bài chỉ có hai heading."
+}

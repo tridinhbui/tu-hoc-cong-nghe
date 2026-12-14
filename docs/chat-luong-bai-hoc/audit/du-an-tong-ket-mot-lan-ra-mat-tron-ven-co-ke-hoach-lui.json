@@ -1,0 +1,106 @@
+{
+  "slug": "du-an-tong-ket-mot-lan-ra-mat-tron-ven-co-ke-hoach-lui",
+  "id": 2599,
+  "unit": "L141-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 3},
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.bad_noplan.text",
+      "quote": "Một lỗi lưu dữ liệu xuất hiện lúc 11 giờ nhưng không ai dám quay lại bản cũ vì không biết ai có quyền quyết định.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy kế hoạch lùi lại như lời giải trọn vẹn cho một lỗi lưu dữ liệu (nhánh good: 'quay lại bản cũ trong vài phút'), nhưng quay lại bản mã cũ không hoàn tác những bản ghi đã bị lưu sai hoặc mất trong khoảng lỗi, và nếu bản mới đã đổi cấu trúc dữ liệu thì bản cũ có thể không chạy được trên dữ liệu mới. Không chỗ nào trong bài (paragraph kế hoạch lùi, quiz[2], flow bước 4) nêu giới hạn này hay nối kế hoạch lùi với bản sao lưu, nên người học dễ quay lại rồi coi như xong trong khi dữ liệu của khoảng lỗi vẫn hỏng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph kế hoạch lùi (sections[4]) một câu: quay lại bản cũ chỉ đưa mã về, dữ liệu ghi trong lúc lỗi phải kiểm riêng và có thể cần khôi phục từ sao lưu; sửa nhánh good của scenario cho có bước kiểm dữ liệu sau khi quay lại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[1]",
+      "quote": "HTTPS: trình duyệt hiện ổ khoá, không cảnh báo.",
+      "loai": "thoi-diem",
+      "vi_sao": "Chrome đã thay biểu tượng ổ khoá trên thanh địa chỉ bằng biểu tượng 'tune' (hai thanh trượt) từ bản 117 năm 2023, nên người dùng Chrome làm theo mục này sẽ không thấy ổ khoá dù HTTPS chạy đúng. Tiêu chí bền hơn là 'không có cảnh báo Not secure / lỗi chứng chỉ'.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành: 'HTTPS: mở trang bằng https:// không có cảnh báo không an toàn hay lỗi chứng chỉ (Chrome không còn hiện ổ khoá, Safari/Firefox vẫn hiện)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bạn đã đi qua cả chặng: địa chỉ, nơi đặt, bí mật, sao lưu, theo dõi, cập nhật và chi phí.",
+      "loai": "bien-tap",
+      "vi_sao": "Lead tóm tắt chặng bằng bảy mục có 'nơi đặt' và 'cập nhật', nhưng bảng kiểm bảy mục ngay sau đó thay hai mục này bằng 'HTTPS' và 'người trực' mà không nói vì sao. Mục 'cập nhật' (bài 18 của chặng, có đường lui) chính là chỗ kế hoạch lùi lại được dùng tới, lại biến mất khỏi bảng kiểm của bài tổng kết.",
+      "nguon": null,
+      "de_xuat": "Cho lead và bảng kiểm dùng cùng một danh sách, hoặc nói rõ cập nhật và đường lui được gom vào kế hoạch lùi lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items",
+      "quote": "Sao lưu: đã thử khôi phục ít nhất một lần.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một list bảy dòng và một paragraph ba câu: mỗi mục được nêu mà không nói vì sao nó hỏng, hỏng thì trông thế nào, kiểm bằng cách nào. Kế hoạch lùi lại - trọng tâm của tiêu đề - chỉ được nêu tên ba thành phần (ai, cách nào, khi nào) mà không có ví dụ điều kiện kích hoạt hay một bản kế hoạch mẫu. Đây là mức 'cơ chế chỉ nêu' của rubric.",
+      "nguon": null,
+      "de_xuat": "Thêm một bản kế hoạch lùi lại mẫu một trang (người quyết định, thao tác, ngưỡng kích hoạt cụ thể như 'quá 5% lượt lưu lỗi trong 15 phút') và một câu cho mỗi mục nói sự cố điển hình khi thiếu nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bảng kiểm bảy mục",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và nó là nhãn chứ không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận. Khối feynman (khối có trực giác duy nhất) và scenario bị dồn vào mục gập 'Học sâu hơn', nên phần người học thấy là lead → nhãn → list → paragraph → callout → flow → closing.",
+      "nguon": null,
+      "de_xuat": "Tách thân bài thành 2-3 heading dạng mệnh đề, ví dụ 'Chức năng chạy tốt chưa phải là sẵn sàng' → 'Bảy chỗ sự cố hay bắt đầu' → 'Kế hoạch lùi lại trả lời ba câu trước khi cần tới nó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Địa chỉ + HTTPS + bí mật + sao lưu + theo dõi + chi phí + người trực = sẵn sàng công bố.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một danh sách bảy mục lặp gần nguyên văn ở openingOptions[0], diagram, sections[2], quiz[3].options[2], summary.formula, application.message, keyTakeaways[0] và whyItMatters - không lần lặp nào thêm góc nhìn mới (vi phạm luật hình dạng 3).",
+      "nguon": null,
+      "de_xuat": "Giữ danh sách ở bảng kiểm trong thân bài; ở summary/keyTakeaways/application viết lại thành ý thêm góc nhìn (vd. mục nào rẻ khi làm trước và đắt khi làm sau).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Trong tên của tệp mã để dễ nhớ khi cần dùng",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3): cất mật khẩu trong tên tệp, 'Không ai, để người dùng tự báo khi có vấn đề' (quiz[4].options[0]), 'Làm sản phẩm chạy nhanh hơn trong ngày đầu' (quiz[0].options[2]). Chúng bị loại ngay, biến câu bốn phương án thành hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: bí mật trong biến môi trường ghi vào tệp .env đã commit; người trực là 'cả nhóm trong kênh chat'; sao lưu 'đã bật tự động trên bảng điều khiển nên không cần thử'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Bảng kiểm nào sau đây đủ nhất cho một lần công bố công cụ nhỏ?",
+      "loai": "quiz",
+      "vi_sao": "Câu chỉ kiểm việc nhận lại danh sách bảy mục đã xuất hiện nguyên văn ở câu mở đầu và summary; người học thuộc danh sách là đúng mà không cần hiểu vì sao mục nào cần. Cùng với quiz[0], quiz[1] (hỏi 'là gì/ở đâu'), phần lớn quiz là nhớ lại, ít câu chẩn đoán hay hệ quả.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu tình huống: một sự cố cụ thể (vd. trang chết lúc 2 giờ sáng, hoá đơn tăng gấp ba) và hỏi mục nào trong bảng kiểm lẽ ra chặn được nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "HTTPS: trình duyệt hiện ổ khoá, không cảnh báo. — Chrome đã bỏ biểu tượng ổ khoá từ bản 117 (2023); cần xác nhận hiện trạng biểu tượng trên Chrome/Safari/Firefox ở 2026-11 trước khi viết lại tiêu chí."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu, practicePrompt và scenario cùng đặt người học vào áp lực thật 'sếp muốn công bố sáng mai', và mức cảnh báo 80% ngân sách khớp bài 19 của chặng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài đọc như bảng kiểm hơn là lời giải thích, và thuật ngữ 'rollback'/'on-call' chỉ xuất hiện (rollback) trong quiz chứ không ở thân bài."
+}

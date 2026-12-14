@@ -1,0 +1,122 @@
+{
+  "slug": "goi-truc-tiep-hay-qua-hang-doi",
+  "id": 189,
+  "unit": "L013-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[1]",
+      "quote": "Khi khối lượng công việc chưa đủ lớn để hàng đợi phát huy hiệu quả",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: đây gần như diễn đạt lại vế 'hệ thống còn nhỏ' của chính đáp án, và callout sections[2] dạy đúng điều đó là ràng buộc mềm quan trọng nhất.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. 'Khi công việc cần được thử lại nếu thất bại'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều là chi phí thật nhưng chúng đo được và trả một lần.",
+      "loai": "quiz",
+      "vi_sao": "Lý lẽ sai với options[0], vốn nói rõ 'công vận hành và trực nó hằng ngày' — một chi phí lặp lại chứ không 'trả một lần'; flow sections[9] cũng liệt kê DLQ, theo dõi tồn đọng là việc phải vận hành tiếp.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Chi phí hạ tầng và vận hành đo được trên hoá đơn; chi phí quan sát thì không, và lan vào mọi lần gỡ lỗi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "có giao dịch - thứ mà hàng đợi ngoài không có",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: nhiều broker có giao dịch (Kafka transactions, RabbitMQ tx, JMS/XA); điều chúng không có là giao dịch CHUNG với cơ sở dữ liệu nghiệp vụ (trừ XA/2PC hiếm dùng). Câu được lặp ở keyTakeaways, realWorldExample, application, nên người học mang về khẳng định sai nguyên văn.",
+      "nguon": null,
+      "de_xuat": "Viết 'giao dịch chung với dữ liệu nghiệp vụ - thứ hàng đợi ngoài không cho'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "bảng công việc trong cơ sở dữ liệu có bảo đảm về mất mát TỐT HƠN",
+      "loai": "ky-thuat",
+      "vi_sao": "Lẫn hai thứ: broker bền vững cũng lưu đĩa và nhân bản; ưu thế của bảng công việc là tính nguyên tử giữa ghi nghiệp vụ và ghi việc (không có khe hở dual-write), không phải độ bền tốt hơn nói chung.",
+      "nguon": null,
+      "de_xuat": "Viết 'không có khe hở giữa ghi dữ liệu và ghi việc, nên không mất việc ở chỗ đó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.direct.text",
+      "quote": "bốn mươi người đăng ký không bao giờ nhận thư",
+      "loai": "ky-thuat",
+      "vi_sao": "Số không khớp đề: 'khoảng hai trăm lượt đăng ký mỗi ngày' thì 30 phút trung bình chỉ ~4 lượt (200/48 ≈ 4,2); bốn mươi cần tải gấp ~10 lần trung bình mà kịch bản không nêu.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bốn người', hoặc nói sự cố rơi đúng giờ cao điểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].steps[4].detail",
+      "quote": "những thứ bảng công việc trong giao dịch từng cho không",
+      "loai": "ky-thuat",
+      "vi_sao": "Không đúng: bảng công việc chỉ cho không tính nguyên tử (thay cho mẫu hộp thư đi); khoá chống trùng, xử lý tin hỏng và theo dõi tồn đọng vẫn phải tự làm. Scenario node good cũng nhắc 'khoá chống trùng và mẫu hộp thư đi' trước khi các bài 192–193 dạy chúng.",
+      "nguon": null,
+      "de_xuat": "Viết 'trong đó mẫu hộp thư đi thay cho tính nguyên tử mà bảng công việc từng cho không'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "Bài sau của chặng này là mẫu sinh ra để đóng khe hở đó.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với closing ('Bài sau là ... theo dõi một hệ thống bất đồng bộ'); mẫu hộp thư đi là bài 193, không phải bài kế tiếp (190).",
+      "nguon": null,
+      "de_xuat": "Viết 'Một bài sau trong chặng này' hoặc nêu tên mẫu hộp thư đi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "Gọi trực tiếp kèm thử lại. Giải được phần lớn lỗi tạm thời",
+      "loai": "su-pham",
+      "vi_sao": "list và comparison đứng liền nhau không có paragraph nối (luật hình dạng 1); cơ chế bảng công việc chỉ được nêu ('ghi một dòng, tiến trình nền đọc') mà không giải thích việc lấy việc an toàn khi nhiều worker (khoá dòng/SKIP LOCKED), chi phí polling — đúng giới hạn khiến phải lên mức ba.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giữa list và comparison giải thích worker lấy việc thế nào và vì sao nó tranh khoá khi tải tăng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].label",
+      "quote": "Cần kết quả để đi tiếp thì hết chuyện",
+      "loai": "ky-thuat",
+      "vi_sao": "Tuyệt đối hoá: request-reply qua hàng đợi (reply-to/correlation id) và mô hình 202 + thăm dò/callback vẫn dùng được khi cần kết quả nhưng chấp nhận chờ; ràng buộc đúng là 'cần kết quả ĐỒNG BỘ trong cùng yêu cầu'.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện 'ngay trong cùng yêu cầu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung ba mức (gọi trực tiếp, bảng công việc, hàng đợi thật) kèm tín hiệu lên mức và scenario gửi thư nhiều nhánh giúp người học ra quyết định kiến trúc thật thay vì học định nghĩa.",
+  "giong_van": "Văn gọn, có lập trường, heading phần lớn là mệnh đề; vài khẳng định tuyệt đối ('hết chuyện', 'thứ hàng đợi ngoài không có') lặp ở nhiều trường."
+}

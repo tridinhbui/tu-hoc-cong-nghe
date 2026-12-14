@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "doc-tai-lieu-ky-thuat-bang-ai",
+    "where": "quiz[2].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án 0 không phải một ngộ nhận mà là một mệnh đề đúng về mô hình ngôn ngữ (trọng số không lưu nguồn của từng mẩu kiến thức), và nó chính là tiền đề dẫn tới đáp án C: không có nguồn thật để truy lại nên trích dẫn phải được sinh ra, và vì thế có thể bị bịa. Lời giải chỉ nhắc lại rằng trích dẫn có thể không tồn tại, không bác phương án 0, nên người hiểu bài chọn 0 sẽ bị chấm sai. Đây là lỗi luật 3 (phương án nhiễu phải là một ngộ nhận). Hạ xuống Medium chứ không phải High: C khớp nguyên văn với callout của bài, nên người đọc kỹ vẫn nhận ra phương án 'tốt nhất', và 0 đúng ở vai trò nguyên nhân gần chứ không phải câu trả lời trực tiếp.",
+    "bang_chung": "quiz[2].explanation: 'Một trích dẫn nghe rất thật ... vẫn có thể không tồn tại. Trích dẫn chỉ có giá trị khi nó trỏ vào đúng đoạn văn bản bạn đã dán vào' - không câu nào phủ định phương án 0. Bài không có câu nào nói mô hình nhớ được nguồn."
+  },
+  {
+    "slug": "doc-ma-nguon-la-bang-ai",
+    "where": "sections[2].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài đầu chặng là ai-trong-cong-viec-lap-trinh-bat-dau-tu-dau (id 1261, 'AI trong sản phẩm, Bài 1'; bài này là Bài 5, id 1265). Bài 1 không hề nêu 'giao của hai điều kiện': nó gạt hẳn thời gian ra khỏi tiêu chí và để 'Những việc tốn thời gian nhất...' làm phương án SAI ở câu mở đầu. Nên câu 'Bài đầu chặng nói...' trích sai bài trước, và explanation mở đầu ('Đây đúng là tiêu chí phân loại ở bài đầu chặng') lặp lại phần trích sai đó. Lập luận về tỷ lệ hoàn vốn (thời gian tiết kiệm × kiểm chứng nhanh) tự nó không sai, và quiz[0].explanation của Bài 1 có ngầm thừa nhận thời gian là phần lợi. Vì vậy lỗi nằm ở việc gán sai nguồn và gây rối với bài trước, chứ không có đáp án nào bị gán sai. Medium, không phải High.",
+    "bang_chung": "Bài 1 sections[5]: 'Đừng hỏi việc này tốn bao lâu.' Bài 1 quiz[0] đáp án: '...chứ không phải việc đó tốn bao nhiêu thời gian'. Bài 1 openingOptions[1] (sai): 'Những việc tốn thời gian nhất ... bất kể loại việc gì'."
+  },
+  {
+    "slug": "doc-ma-nguon-la-bang-ai",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lời giải tự nhận phương án C ('lời giải thích sai có thể được ghi vào tài liệu và lan sang người khác') là rủi ro thật, rồi gạt nó đi bằng tiêu chí 'hậu quả trực tiếp nhất'. Nhưng đề hỏi 'Vì sao nói hiểu sai mã vẫn gây hậu quả' và không có chữ 'trực tiếp nhất'. C cũng khớp với vế 'dù việc đọc không thay đổi gì', vì thay đổi xảy ra ở bước sau (ghi tài liệu), giống hệt B. Ngoài ra, Bài 1 của cùng chặng dạy đúng hậu quả C: trong kịch bản, nhánh 'chep' chép lời giải thích vào tài liệu bàn giao và bị chấm 'bad' vì đồng nghiệp mất cả buổi. Người học đã học Bài 1 mà chọn C sẽ bị chấm sai. Lời bào chữa duy nhất là cách hỏi 'Vì sao nói' trỏ về câu kết của bài, nhưng như vậy là kiểm tra trí nhớ câu chữ chứ không kiểm tra hiểu biết. Phương án A yếu hơn, nhưng chỉ riêng C đã đủ làm câu hỏi có hai đáp án đúng.",
+    "bang_chung": "quiz[4].explanation: 'cũng là rủi ro thật ... nhưng hậu quả trực tiếp nhất là bước sửa'. Bài 1, kịch bản nhánh chep: 'Tài liệu bàn giao có một câu về bảng nhật ký mà mã thật không hề ghi' -> ending bad."
+  },
+  {
+    "slug": "ranh-gioi-an-toan-khi-dung-ai",
+    "where": "sections[4].left.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Nếu đọc nguyên văn thì câu này sai với khoá và mật khẩu: chính bài dạy cách chữa là thu hồi và cấp mới (sections[10], keyTakeaways[3], quiz[2].explanation, application.secondary, hàng 1 của feynman). Ý tác giả có lẽ là 'không thu lại được bí mật đã lộ', nhưng chữ 'không có cách nào chữa' nói quá. Hạ xuống Low: đáp án quiz[0] (khoá, mật khẩu, dữ liệu cá nhân) vẫn đúng và nhất quán với bài, không câu nào bị gán sai, và bài tự dạy cách xử lý ngay sau đó, nên người học không bị dẫn tới việc bỏ qua bước thu hồi khoá. Đây là lỗi diễn đạt lặp lại ở 3 chỗ (sections[4], quiz[0].explanation, keyTakeaways[1]), sửa bằng cách đổi thành 'không thu lại được sau khi lộ'.",
+    "bang_chung": "sections[10]: 'Khoá đã dán vào thì coi như đã lộ: thu hồi và cấp khoá mới'. keyTakeaways[3]: 'phải thu hồi và cấp mới'. Hai câu này mâu thuẫn với 'không có cách nào chữa'."
+  },
+  {
+    "slug": "ranh-gioi-an-toan-khi-dung-ai",
+    "where": "quiz[4].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Người audit bỏ sót keyTakeaways[4]: 'Bản chạy trên hạ tầng riêng giải đúng vấn đề dữ liệu, không giải vấn đề bịa đặt.' Vậy khái niệm này được dạy ở hai chỗ (closing và keyTakeaways), không phải chỉ một câu. Closing là một block thân bài được hiển thị, còn nhận định 'ít người đọc kỹ' là suy đoán. Phần bị hỏi ('dữ liệu không rời khỏi hệ thống') được dạy gần như nguyên văn và đủ để chọn đúng. Hai phương án nhiễu chính (hết bịa đặt; huấn luyện riêng nên chính xác hơn) bị bài bác trực tiếp. Vế 'đổi lại là chi phí và công vận hành' không có trong bài, nhưng đó là một nhận định đúng ai cũng biết (tự vận hành thì tốn hạ tầng và công sức), không phải thứ cần được dạy mới nhận ra đáp án. Cùng lắm đây là một chi tiết thêm vào, không làm câu hỏi đoán mò hay gán sai.",
+    "bang_chung": "keyTakeaways[4]: 'Bản chạy trên hạ tầng riêng giải đúng vấn đề dữ liệu, không giải vấn đề bịa đặt.' closing[0]: 'Nó giải đúng một vấn đề - dữ liệu không ra ngoài'."
+  }
+]

@@ -1,0 +1,147 @@
+{
+  "slug": "lap-ke-hoach-theo-yeu-to-dan-dat",
+  "id": 1511,
+  "unit": "L067-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.b.text",
+      "quote": "tỷ lệ gia hạn thấp hơn 6 điểm",
+      "loai": "ky-thuat",
+      "vi_sao": "Nút s nói doanh thu thấp hơn kế hoạch 6%, nút b nói người dùng và giá đúng kế hoạch còn tỷ lệ gia hạn thấp hơn 6 điểm. Vì doanh thu tỷ lệ thuận với tỷ lệ gia hạn, 6 điểm phần trăm chỉ ra 6% doanh thu khi tỷ lệ kế hoạch là 100%; với mức 80% mà bài tập và biểu đồ dùng, 6 điểm cho hụt 7,5%. Bài dạy tách chênh lệch theo yếu tố nhưng chính ví dụ lại lẫn điểm phần trăm với phần trăm.",
+      "nguon": null,
+      "de_xuat": "Viết 'tỷ lệ gia hạn thấp hơn kế hoạch 6%' (tương đối), hoặc giữ '6 điểm' và nêu tỷ lệ kế hoạch 80% kèm doanh thu hụt 7,5% ở nút s.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "rồi tính phần tương tác còn lại giữa các yếu tố",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài trước bài tập không có câu nào giải thích vì sao các yếu tố nhân với nhau thì ba phần lệch riêng không cộng lại bằng tổng lệch, cũng không gọi tên phần tương tác. Khái niệm chỉ xuất hiện trong hint thứ hai; người học làm bài theo công thức mà không hiểu vì sao có số dư 2000 và vì sao nó dương.",
+      "nguon": null,
+      "de_xuat": "Mở rộng callout ở sections[4] (đứng trước bài tập, không thêm khối) bằng hai câu về phần tương tác khi các yếu tố nhân nhau, kèm một ví dụ số nhỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Mô hình trở nên phức tạp tới mức không ai ngoài người dựng nó hiểu và kiểm tra được",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án và explanation ('Một mô hình chỉ một người hiểu là một rủi ro vận hành', 'ghi rõ định nghĩa từng yếu tố') nói một ý mà thân bài không dạy: callout chỉ nói nhiều yếu tố thì nhiều giả định và khó dò, không nói tới rủi ro người dựng duy nhất hay việc ghi định nghĩa yếu tố.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout sections[4] một câu về rủi ro mô hình chỉ người dựng hiểu và cách giữ nó kiểm tra được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai cách lập cùng một dòng ngân sách",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; phần sàng lọc yếu tố, cảnh báo chi tiết khác chính xác và phần tách chênh lệch không có heading nào dẫn mạch, nên đọc lead + heading + closing không ra được dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước conceptTable (vd. 'Một yếu tố chỉ dùng được khi có người kéo được nó') và trước bài tập (vd. 'Khi lệch, tách tổng lệch thành phần của từng yếu tố').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].title",
+      "quote": "Ba câu hỏi sàng lọc một yếu tố dẫn dắt",
+      "loai": "bien-tap",
+      "vi_sao": "Khối comparison (sections[2]) và conceptTable (sections[3]) là hai khối liệt kê đứng liền nhau, không có đoạn nối nói vì sao từ so sánh hai cách lập lại chuyển sang tiêu chí chọn yếu tố (luật hình dạng 1).",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph giữa hai khối: cách theo yếu tố chỉ có ích khi từng yếu tố qua được ba câu hỏi sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:sections[0].text",
+      "quote": "The CFO & Operations stage taught budgets, rolling forecasts and variance analysis",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Việt hiện gọi chặng này là 'Kỹ sư trưởng & Vận hành' và các bài EN của chặng đó dùng 'Engineering Lead & Operations'; bản EN này còn giữ tên cũ 'CFO & Operations' ở lead và ở en:quiz[2].explanation, nên người đọc EN được trỏ tới một chặng không tồn tại. Các explanation quiz EN cũng dài hơn bản Việt (thêm câu bác từng nhiễu), tức bản dịch không khớp bản Việt hiện tại.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Engineering Lead & Operations' ở cả hai chỗ; đối chiếu lại explanation quiz EN với bản Việt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "tức là các sản phẩm đầu ra của FP&A",
+      "loai": "bien-tap",
+      "vi_sao": "Viết tắt FP&A không được giải thích, và thuật ngữ gốc 'driver-based planning'/'driver' không xuất hiện ở đâu trong bản Việt, dù 'yếu tố dẫn dắt' là cách dịch người học khó tra cứu thêm.",
+      "nguon": null,
+      "de_xuat": "Ghi 'yếu tố dẫn dắt (driver)' ở lần đầu và mở rộng FP&A (financial planning & analysis).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Thị trường đang suy giảm",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu dài 24-45 ký tự trong khi đáp án đúng dài 66 ký tự và là phương án dài nhất, lệch xa dải ±20% (luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết các nhiễu thành kết luận đầy đủ cùng độ dài, vd. 'Thị trường đang suy giảm nên mọi kênh đều hụt như nhau trong quý'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: in Gia hạn 0, Tương tác 0, không khớp expectedOutput."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In -16000 / 0 / -20000 / 2000, khớp expectedOutput (160000 → 126000, tổng lệch -34000)."
+    },
+    {
+      "where": "en:sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: starter EN trượt."
+    },
+    {
+      "where": "en:sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput EN."
+    },
+    {
+      "where": "quiz[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "0,95 × 1,04 = 0,988 → giảm 1,2%; 5−4=1, 5+4=9 đúng như ghi trong nhiễu."
+    },
+    {
+      "where": "sections[6] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*gia*gh/100/1000: nghìn đồng → triệu đồng, không NaN ở hai đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phan-tich-variance-thuc-te-vs-ke-hoach",
+      "noi_dung": "Bài kia định nghĩa phần lệch giá bằng chênh lệch đơn giá nhân lượng THỰC TẾ (đã gộp tương tác) nhưng vẫn liệt kê thêm dòng 'Còn lại'; bài này tính mọi yếu tố ở mức kế hoạch rồi tách tương tác riêng. Hai quy ước khác nhau, không bài nào nói rõ."
+    }
+  ],
+  "diem_manh": "Một ví dụ thuê bao đi xuyên suốt bài, bài tập Python tách tổng lệch thành phần của từng yếu tố và chạy đúng, câu quiz tính nhân phần trăm có nhiễu mang phép tính.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp tự nhiên, nhưng thân bài quá mỏng (một heading, khối liệt kê liền nhau) và thiếu thuật ngữ gốc driver."
+}

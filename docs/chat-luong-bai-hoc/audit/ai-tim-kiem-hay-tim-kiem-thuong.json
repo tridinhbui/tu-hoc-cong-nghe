@@ -1,0 +1,106 @@
+{
+  "slug": "ai-tim-kiem-hay-tim-kiem-thuong",
+  "id": 2306,
+  "unit": "L112-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "AI có thể bịa dữ kiện nghe hợp lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Toàn bài coi 'AI' là mô hình sinh chữ từ trí nhớ, không nhắc rằng phần lớn trợ lý AI hiện nay có chế độ tìm trên web kèm trích dẫn, và ngược lại trang kết quả tìm kiếm thường cũng đã có phần tóm tắt do AI viết ở trên cùng. Ranh giới 'tìm kiếm thường vs AI' vì vậy bị đơn giản hoá mà không báo trước; quy tắc 'vào trang chính thức' vẫn đúng nhưng lý do được dạy chưa đủ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: AI có tìm web thì đưa được liên kết, nhưng vẫn phải mở liên kết đó; và phần tóm tắt AI trên trang tìm kiếm không phải là trang chính thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba loại việc tra cứu",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading, lại là nhãn; phần thân hiển thị gồm lead ba câu, một list và một callout, không có paragraph nào giải thích vì sao AI bịa con số (sinh chữ theo xác suất, không tra cứu) hay vì sao hỏi lại không phải kiểm chứng. Trực giác nằm trong feynman, vốn bị gập trong 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph có cụm in đậm cho từng loại việc và một đoạn ngắn về cơ chế bịa dữ kiện; đổi heading thành mệnh đề, ví dụ 'Có một đáp án đúng thì đi tới nơi giữ đáp án đó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì AI chỉ biết tiếng Anh nên số liệu tiếng Việt bao giờ cũng bị sai",
+      "loai": "quiz",
+      "vi_sao": "Cả ba phương án nhiễu của câu này (chỉ biết tiếng Anh, bị cấm trả lời về số, luôn làm tròn tới hàng nghìn) không phải sai lầm người học thật sự mắc, nên bị loại ngay; câu thành chọn một trong một (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, ví dụ 'Vì AI chỉ biết dữ liệu tới một năm nào đó nên số luôn cũ' (đúng một phần nhưng không phải lý do chính) hoặc 'Vì AI làm tính sai nên chỉ cần kiểm các phép tính'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].parts[2].options[1].text",
+      "quote": "Dưới 150 chữ, không dùng thuật ngữ khác mà không giải thích, và nói rõ chỗ nào tôi nên hỏi lại kế toán trưởng.",
+      "loai": "quiz",
+      "vi_sao": "Trong cả ba phần của aiLab, phương án 'good' luôn là phương án dài và cụ thể hơn hẳn phương án còn lại ('Giải thích thuật ngữ này.', 'Càng chi tiết càng tốt.'), nên bài tập làm được bằng cách chọn câu dài nhất mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Viết phương án sai dài ngang và cụ thể ngang, mang một lỗi thật (ví dụ giới hạn độ dài nhưng không yêu cầu nói chỗ cần hỏi chuyên gia).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Dữ kiện thì tìm kiếm thường; hiểu và so sánh thì AI, rồi kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện gần như nguyên văn ở summary.keyIdea, feynman.oneLiner, keyTakeaways[0–1], diagram và closing; closing không thêm góc nhìn nào (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn, ví dụ chi phí của việc chọn sai dụng cụ theo hai chiều.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Nhờ AI lập bảng so sánh rồi gửi thẳng cho sếp để sếp tự quyết định, vì AI đã tổng hợp từ nhiều nguồn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu 100 ký tự bên cạnh các phương án 62–81 ký tự, ngoài dải ±20% (AGENTS.md luật 6); câu 4 thì đáp án đúng (92 ký tự) dài hẳn ba phương án 66–73.",
+      "nguon": null,
+      "de_xuat": "Rút gọn nhiễu ở câu 4, kéo dài một nhiễu ở câu 5.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "hỏi ba lần chỉ cho bạn cùng một đoán",
+      "loai": "ky-thuat",
+      "vi_sao": "Hỏi lại có thể ra số khác nhau (mô hình lấy mẫu ngẫu nhiên); điểm đúng là ba lần trùng nhau vẫn không phải kiểm chứng vì cùng một nguồn đoán. Câu hiện tại nói như thể kết quả luôn giống nhau.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'hỏi ba lần chỉ cho bạn ba lần đoán từ cùng một nguồn, dù chúng có trùng nhau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ công việc cụ thể (số tổng đài, so sánh phần mềm, thuật ngữ kế toán) và các phương án nhiễu như 'hỏi AI ba lần' là sai lầm thật.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài mỏng và một ý được lặp ở năm sáu trường."
+}

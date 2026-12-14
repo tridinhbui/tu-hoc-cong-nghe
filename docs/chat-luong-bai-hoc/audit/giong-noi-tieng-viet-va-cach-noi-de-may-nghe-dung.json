@@ -1,0 +1,119 @@
+{
+ "slug": "giong-noi-tieng-viet-va-cach-noi-de-may-nghe-dung",
+ "id": 2383,
+ "unit": "L120-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[5].segments[3].error",
+   "quote": "Một phần mềm sắp chữ có thể thêm câu cho trọn ý",
+   "loai": "su-pham",
+   "vi_sao": "Bài tập soát lỗi bắt người học tìm hai câu bị THÊM vào (một câu dặn và số nhà 18), nhưng thân bài chỉ dạy máy nghe nhầm dấu, tên riêng, số - không chỗ nào nói bản chép có thể bịa thêm nội dung. Bàn phím đọc chính tả thông thường hiếm khi thêm nguyên câu; việc này xảy ra với bước AI làm gọn văn bản hoặc mô hình chép bị 'ảo giác' khi có khoảng lặng, và 'phần mềm sắp chữ' (phần mềm dàn trang) là thuật ngữ sai cho thứ đó.",
+   "nguon": null,
+   "de_xuat": "Thêm vào paragraph ở sections[3] một câu: bản chép có bước AI làm gọn có thể tự thêm chi tiết bạn không nói, nên soát cả phần THỪA chứ không chỉ phần sai; đổi 'phần mềm sắp chữ' thành 'bước AI làm gọn văn bản'.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[1]",
+   "quote": "Đổi giọng thành giọng chuẩn cho máy dễ hiểu hơn và ít chép nhầm hơn",
+   "loai": "quiz",
+   "vi_sao": "Vế 'máy dễ hiểu hơn và ít chép nhầm hơn' có thể đúng về mặt sự kiện với nhiều hệ nhận giọng huấn luyện nghiêng về một giọng; lời giải chỉ bác bằng lý do 'nói không tự nhiên', không bác khẳng định đó. Người hiểu bài có thể bảo vệ phương án này.",
+   "nguon": null,
+   "de_xuat": "Đổi nhiễu thành một sai lầm rõ: 'Đổi sang giọng khác cho mỗi lần nói, vì máy chỉ hiểu một giọng duy nhất' hoặc sửa lời giải để nói thẳng vì sao cố đổi giọng thường làm lỗi tăng.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[0]",
+   "quote": "Vì máy chỉ chép được chữ viết thường",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu gần vô nghĩa, loại ngay khi nhìn; tương tự quiz[1].options[3] 'Chỉ đọc vài số cuối vì máy tự nhớ phần đầu' và quiz[4].options[0] 'Xoá tên và số để tin gọn hơn'. Ba trong năm câu quiz thực chất cùng kiểm một ý 'đối chiếu nguồn thật'.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật: 'Vì tên riêng phải viết hoa nên máy bỏ qua', 'Đọc theo nhóm như số tiền: không chín trăm mười hai...'; đổi một câu đối chiếu thành câu chẩn đoán (vì sao nói chậm giúp máy tách từ).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].items[2]",
+   "quote": "Soát tên riêng, địa danh và số trước tiên.",
+   "loai": "bien-tap",
+   "vi_sao": "Khối list chép lại flow (sections[4]), keyTakeaways, diagram và summary.formula: cùng chuỗi 'nói chậm - đọc số từng chữ - đối chiếu - sửa tay' xuất hiện năm lần. List lại đứng liền closing - hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2 luật 1).",
+   "nguon": null,
+   "de_xuat": "Thay 1 đổi 1 list thành paragraph về sai lầm thường gặp (vd. tin bản chép vì nó trông đã có dấu đầy đủ), hoặc giải thích vì sao tên riêng ở cuối câu dễ sai hơn.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vì sao tiếng Việt dễ bị chép nhầm",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ có một heading; trực giác chính (người nghe qua điện thoại ồn, không biết hỏi lại) nằm trong feynman bị gập ở 'Học sâu hơn'. Cơ chế vì sao nói chậm và dừng giúp máy (tách ranh giới từ, dấu thanh rõ hơn) chỉ được nêu một vế 'máy gộp hai từ thành một', không giải thích.",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph sections[3] thêm một đoạn in đậm '**Vì sao nói chậm giúp.**' giải thích ranh giới từ và dấu thanh; đưa ý 'máy không biết hỏi lại' vào lead.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[0].text",
+   "quote": "tiếng Việt có sáu dấu thanh",
+   "loai": "ky-thuat",
+   "vi_sao": "Tiếng Việt có sáu thanh nhưng năm dấu thanh (thanh ngang không có dấu). Ví dụ đi kèm 'ma, má, mả, mã' cũng chỉ có bốn.",
+   "nguon": null,
+   "de_xuat": "Viết 'tiếng Việt có sáu thanh' hoặc 'năm dấu thanh'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].explanation",
+   "quote": "lẫn giữa 'hai' và 'bảy'",
+   "loai": "ky-thuat",
+   "vi_sao": "Cặp 'hai' - 'bảy' không gần âm; cặp nhầm hay gặp hơn là 'một/mốt', 'năm/lăm', 'bốn/tư'. Ví dụ không thuyết phục làm yếu lời giải.",
+   "nguon": null,
+   "de_xuat": "Đổi thành cặp nhầm có thật, vd. 'lăm' và 'năm' hoặc 'mốt' và 'một'.",
+   "muc_do": "Low",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].explanation",
+   "quote": "không phải tốc độ nói cố định",
+   "loai": "bien-tap",
+   "vi_sao": "Phương án nhiễu nói tên riêng 'được đọc nhanh hơn', còn lời giải bác 'tốc độ nói cố định' - hai cụm không khớp nhau, người học không thấy nhiễu của mình được giải thích.",
+   "nguon": null,
+   "de_xuat": "Viết: 'và người nói không đọc tên nhanh hơn các từ khác'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[5].segments[2].text",
+   "ket_qua": "khop",
+   "ghi_chu": "Đối chiếu dãy đọc 'không chín một hai ba bốn năm sáu bảy tám' = 0912345678, khớp '0912 345 678' nên segment này đúng là không có lỗi. Bài không có khối code/exercise."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "thêm từ đó vào danh sách tên riêng nếu ứng dụng cho phép — bàn phím đọc chính tả phổ biến (Gboard, iOS) ở 2026-11 có dùng từ điển cá nhân cho nhập giọng nói tiếng Việt không?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Ví dụ cụ thể và gần gũi (Thuý/Thủy, Hàng Bồ, số điện thoại đọc từng chữ) cùng bài tập soát bản chép đặt đúng vào việc người học làm hằng ngày.",
+ "giong_van": "Câu ngắn, tự nhiên, giọng đồng nghiệp; nhưng ý 'nói chậm, đọc số, đối chiếu' lặp lại ở gần như mọi trường."
+}

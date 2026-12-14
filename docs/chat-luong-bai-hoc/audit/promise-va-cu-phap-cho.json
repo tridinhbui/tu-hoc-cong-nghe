@@ -1,0 +1,142 @@
+{
+  "slug": "promise-va-cu-phap-cho",
+  "id": 230,
+  "unit": "L017-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao cú pháp chờ chỉ dùng được trong hàm được đánh dấu bất đồng bộ?",
+      "loai": "ky-thuat",
+      "vi_sao": "Từ ES2022, await được dùng ở cấp cao nhất của module (Node báo đúng nguyên văn: \"await is only valid in async functions and the top level bodies of modules\"). Chính khối code sections[11] và bài tập sections[12] của bài này viết await ở cấp cao nhất, không có hàm async nào bao quanh, nên người học thấy bài tự mâu thuẫn; còn ai chép mã đó vào script thường hoặc tệp CommonJS sẽ gặp SyntaxError mà bài không báo trước.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi: \"trong một hàm thường, vì sao phải đánh dấu async mới dùng được await?\", và thêm vào caption của sections[11] một câu: ở đây chạy được await ở cấp cao nhất vì trình chạy (và module ES) cho phép, còn trong hàm thường thì phải có async.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].steps[0].detail",
+      "quote": "Hàm trả về NGAY một promise ở trạng thái đang chờ, chưa có giá trị nào cả.",
+      "loai": "ky-thuat",
+      "vi_sao": "layGia là async không có await bên trong, nên promise nó trả về đã thành công ngay lúc trả: chạy thử thì console.log(layGia(\"but\")) in Promise { { ma: 'but', gia: 3000 } }, không phải <pending>. Bước 2 (\"Phần việc thật (gọi mạng, đọc tệp) chạy ở nơi khác\") cũng không đúng với hàm này - lời và mã không nhất quán (chuẩn mục 4.9).",
+      "nguon": null,
+      "de_xuat": "Lấy ví dụ trong flow là fetch hoặc một hàm có await hẹn giờ, hoặc sửa layGia trong khối code cho thực sự chờ (setTimeout) để flow và code nói cùng một chuyện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Bài trước nêu một vấn đề: khối bắt lỗi thông thường không bắt được lỗi trong hàm gọi lại bất đồng bộ",
+      "loai": "su-pham",
+      "vi_sao": "Bài 229 (vi-sao-trinh-duyet-khong-dung-cho) không nhắc gì tới khối bắt lỗi hay try. Vậy mà whyItMatters, quiz[4].explanation và đoạn này đều dựa vào \"vấn đề bài trước nêu\" - tiền đề chưa được dạy. Cơ chế vì sao try/catch bắt được lỗi sau await (await ném lỗi tại đúng chỗ khi hàm chạy tiếp) cũng chỉ được nêu bằng cụm \"bộ máy nối lại đúng ngữ cảnh\". Bài cũng thiếu bẫy thường gặp đi kèm: chỉ bắt được promise được await bên trong try.",
+      "nguon": null,
+      "de_xuat": "Sửa đoạn này và khối code sections[11] (không thêm khối): cho thấy try bao quanh một setTimeout bỏ lỡ lỗi, rồi bản await bắt được, kèm bẫy chỉ bắt được promise được await bên trong try; bỏ câu quy cho bài trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Từ khoá chờ làm gì?",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài không lần nào viết tên thật của khái niệm: \"cú pháp chờ\", \"từ khoá chờ\" (await), \"hàm được đánh dấu bất đồng bộ\" (async), \"khối bắt lỗi\" (try/catch), \"hàm gọi lại\" (callback), \"kim tự tháp hàm gọi lại\" (callback hell / pyramid of doom). Người học chỉ gặp await, try/catch trong code và scenario, và không tra được \"tên riêng trong nghề\" mà bài hứa. Chuẩn mục 6: thuật ngữ Anh phổ biến giữ nguyên.",
+      "nguon": null,
+      "de_xuat": "Viết \"await\", \"async\", \"try/catch\", \"callback\" ngay trong thân bài và câu quiz; \"callback hell\" kèm cụm tiếng Việt lần đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].caption",
+      "quote": "Chờ tuần tự và chờ song song",
+      "loai": "ma",
+      "vi_sao": "Caption tả lại mã, không nói vì sao và không nêu đầu ra (chạy ra 8000 rồi but=3000 vo=2000 thuoc=5000). Quan trọng hơn: layGia trả kết quả tức thì nên khối mã không cho thấy khác biệt thời gian - đúng điều nó định dạy; phần tuần tự dùng 2 mục còn phần song song 3 mục, không so được.",
+      "nguon": null,
+      "de_xuat": "Cho layGia chờ bằng setTimeout 500 ms, đo bằng Date.now() quanh hai cách và chú thích # → ~1000 ms / ~500 ms; caption nói vì sao tổng thời gian khác nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[15].nodes.trycatch.text",
+      "quote": "Hai lời gọi độc lập bạn còn gom bằng Promise.all",
+      "loai": "su-pham",
+      "vi_sao": "Kịch bản chỉ có hai lời gọi là tải hồ sơ khách rồi tải đơn hàng \"của khách đó\" - phụ thuộc nhau. Kết cục tốt lại khen gom \"hai lời gọi độc lập\" bằng Promise.all, ngược với chính quy tắc của bài (phụ thuộc thì chờ lần lượt); người học dễ hiểu là gom hồ sơ và đơn hàng vào Promise.all.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ hai lời gọi độc lập là gì (vd. khuyến mãi và địa chỉ giao hàng, sau khi đã có mã khách), hoặc bỏ câu này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Một promise có những trạng thái nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có code và exercise nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1); ba trong năm câu hỏi \"là gì / làm gì\" (q0, q1, q4). Câu áp dụng duy nhất là q3 và practicePrompt.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu dự đoán đầu ra trong rào ```: ví dụ ba await liên tiếp mỗi cái 1 giây thì in thời gian bao nhiêu, hoặc console.log(layGia(\"but\")) in gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Triệu chứng nhận biết: in ra thấy một đối tượng lạ thay vì dữ liệu, hoặc một phép tính cho ra giá trị không phải số.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên câu với sections[8] (\"Triệu chứng là in ra thấy một đối tượng lạ, hoặc một phép tính cho ra giá trị không phải số\"); tương tự explanation câu mở đầu chép lại sections[2], quiz[4].explanation chép sections[9], và \"chuyển trạng thái đúng một lần rồi cố định vĩnh viễn\" xuất hiện ở thân bài, quiz[0], keyTakeaways và flow.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn, ví dụ nêu dạng thật của triệu chứng: \"[object Promise]1\" hoặc NaN.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11].code",
+      "ket_qua": "khop",
+      "ghi_chu": "node .mjs: in 8000 và but=3000 vo=2000 thuoc=5000; trình chạy bọc mã trong AsyncFunction nên await cấp cao chạy được. Caption không nêu đầu ra."
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt đúng ý đồ: in \"Trang trắng: hết thời gian chờ\"."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng từng ký tự expectedOutput (diff rỗng)."
+    },
+    {
+      "where": "sections[14].steps[0].detail",
+      "ket_qua": "lech",
+      "ghi_chu": "Probe: console.log(layGia(\"but\")) in Promise { { ma: 'but', gia: 3000 } } (đã thành công), không phải đang chờ."
+    },
+    {
+      "where": "quiz[0].explanation",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Probe Promise.resolve(7).then(...) chạy sau mã đồng bộ: hàm xử lý gắn sau vẫn nhận kết quả nhưng không \"ngay\"; mức Low, không ghi finding."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "vi-sao-trinh-duyet-khong-dung-cho",
+      "noi_dung": "Bài này (whyItMatters, sections[9], quiz[4].explanation) nói bài trước đã nêu vấn đề khối bắt lỗi không bắt được lỗi trong hàm gọi lại bất đồng bộ; bài 229 không nhắc tới try/catch hay khối bắt lỗi ở đâu cả."
+    }
+  ],
+  "diem_manh": "Bài tập Promise.allSettled thất-bại-trước-thành-công, sát việc thật, và phân biệt phụ thuộc/độc lập được nêu thành quy tắc dùng được ngay.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thuật ngữ tự dịch (cú pháp chờ, khối bắt lỗi, hàm gọi lại) thay cho await, try/catch, callback và nhiều câu lặp nguyên văn giữa thân bài, quiz và các trường tóm tắt."
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "bo-cuc-voi-luoi-css",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phần so sánh với phần trăm là đúng: fr chia chỗ còn lại sau khi trừ gap, nên không tràn vì khoảng cách. Nhưng câu 'không bao giờ tràn' là khẳng định tuyệt đối và sai: theo spec, 1fr đứng ngoài minmax() ngầm có chặn dưới auto (min-content), nên nội dung không ngắt được (URL, ảnh, pre) đẩy cột nở ra và lưới tràn. Cách sửa chuẩn là minmax(0, 1fr). quiz[0].explanation lặp lại câu tuyệt đối này. Hạ xuống Medium: ý so sánh chính về gap vẫn đúng, lỗi nằm ở chữ 'không bao giờ' bị khái quát quá đà, nhưng nó dạy sai một lỗi grid người học sẽ gặp thật.",
+    "bang_chung": "https://www.w3.org/TR/css-grid-1/ - 'implies an automatic minimum (i.e. minmax(auto, <flex>))'"
+  },
+  {
+    "slug": "bo-cuc-voi-luoi-css",
+    "where": "practicePrompt.question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đề nêu yêu cầu cứng 4/2/1 cột. Một dòng repeat(auto-fill, minmax(m,1fr)) cho số cột floor((W+g)/(m+g)): số đó tăng đều theo bề rộng, có cả 3 cột ở bề rộng trung gian và hơn 4 cột ở màn rộng, nên không thể ra đúng 4/2/1. Ngay biểu đồ của bài với mặc định m=240, g=16 cho 3 cột ở 768px (máy tính bảng) và 5 cột ở 1280px. Phương án 'Ba khối quy tắc theo ngưỡng màn hình' là cách duy nhất đáp ứng đúng đề, và chính lời giải cũng thừa nhận nó 'làm được'. Chữ 'gọn nhất' không cứu được đáp án khoá, vì đáp án đó không thoả đề. Hạ xuống Medium vì practicePrompt là câu hình thành, không tính điểm, và đề viết lại thành 'tự thích ứng theo chiều rộng' là sửa được.",
+    "bang_chung": "node: W=375->1, 768->3, 1024->4, 1280->5, 1440->5, 1920->7 với max(1, floor((W+16)/(240+16))) (đúng công thức trong sections[11] của bài)"
+  },
+  {
+    "slug": "bo-cuc-voi-luoi-css",
+    "where": "quiz[2].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Phương án nhiễu này đúng về mặt kỹ thuật và là cách dùng tên vùng được tài liệu chính thống mô tả: khai báo tên vùng một lần, rồi viết lại grid-template-areas trong media query để chuyển vùng đó sang chỗ khác. Câu chữ 'tuỳ theo kích thước màn hình' cho thấy ý là đổi chỗ theo từng màn hình, không phải nằm hai chỗ cùng lúc, nên không thể đọc nó như ngộ nhận về vùng trùng lặp. Lời giải của câu còn viết 'Đổi bố cục ở màn hình nhỏ cũng chỉ là viết lại mấy dòng hình đó', tức là tự xác nhận phương án này. Đây là quiz có chấm điểm và có hai đáp án bảo vệ được, nên giữ mức High.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Grid_template_areas - 'redefining where items are placed using grid-template-areas'"
+  }
+]

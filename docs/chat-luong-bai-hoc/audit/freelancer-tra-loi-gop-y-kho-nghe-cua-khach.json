@@ -1,0 +1,100 @@
+{
+  "slug": "freelancer-tra-loi-gop-y-kho-nghe-cua-khach",
+  "id": 2232,
+  "unit": "L105-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Đoán chính xác lý do thật khiến khách không hài lòng vì cách đó có vẻ nhanh hơn",
+      "loai": "bien-tap",
+      "vi_sao": "Cả ba nhiễu của câu này mang đuôi đệm vô nghĩa ('vì cách đó có vẻ nhanh hơn', 'như nhiều người vẫn làm quen tay', 'để khỏi mất thêm công sức'), chỉ đáp án đúng là câu sạch - đọc ra đáp án mà không cần hiểu bài, và câu tiếng Việt không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu bằng chính sai lầm, ví dụ 'Đoán lý do thật vì AI đã đọc rất nhiều góp ý tương tự'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Làm lại bản mới hoàn toàn để họ khỏi phải chờ lâu cho đỡ phải chờ đợi lâu",
+      "loai": "bien-tap",
+      "vi_sao": "Phương án lặp cùng một ý hai lần ('khỏi phải chờ lâu cho đỡ phải chờ đợi lâu') do đệm độ dài; câu hỏng.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Làm lại bản mới hoàn toàn ngay tối nay để khách khỏi phải chờ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "'Bạn muốn gì thì nói thẳng ra, mình sửa theo cho xong như nhiều người vẫn làm quen tay.'",
+      "loai": "bien-tap",
+      "vi_sao": "Đuôi đệm 'như nhiều người vẫn làm quen tay' bị chèn vào trong câu trích tin nhắn, làm tin nhắn mẫu vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Bỏ đuôi đệm, kéo dài bằng nội dung của sai lầm (giọng gắt) nếu cần cân độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Khi khách đòi thay đổi lớn nằm ngoài phạm vi đã báo giá, bạn nên làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Phạm vi công việc và việc phát sinh chỉ được nhắc trong một mệnh đề ở sections[4].steps[4].detail ('nếu là việc thêm thì báo chi phí'); thân bài không dạy cách nhận ra việc ngoài phạm vi hay cách báo.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph hoặc callout nói cách phân biệt sửa trong phạm vi với việc thêm, và cách báo thời gian, chi phí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 3 - Gạch mọi ý không có trong tin gốc.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại flow sections[4] và diagram, rồi đứng liền closing: hai khối liệt kê liền nhau, quy trình được kể ba lần.",
+      "nguon": null,
+      "de_xuat": "Thay bằng paragraph thêm góc nhìn (ví dụ khi khách trả lời câu hỏi làm rõ vẫn mơ hồ), hoặc bỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: cảm xúc trộn với yêu cầu",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; các phần AI làm được gì, câu hỏi làm rõ, việc ngoài phạm vi không có heading nên không thành chuỗi lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề như 'AI đọc được chữ khách viết, không đọc được ý khách nghĩ' và 'Câu hỏi có lựa chọn trả lời nhanh hơn câu hỏi mở'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[3][1]",
+      "quote": "Bảng ghi chép",
+      "loai": "su-pham",
+      "vi_sao": "Hàng 'Người giúp đọc' trong ẩn dụ bác sĩ ghép bảng ghi chép với AI phân loại câu chữ; bảng ghi chép không đọc hay phân loại gì, nên ẩn dụ gãy đúng ở chỗ nói vai của AI.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Y tá ghi lại lời bệnh nhân, không chẩn đoán' cho khớp vai AI.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài nói rõ giới hạn của AI (đọc được chữ khách viết, không đọc được ý khách nghĩ) và luyện đúng giới hạn đó qua aiLab, câu quiz 'hơi nhạt' và practicePrompt.",
+  "giong_van": "Câu ngắn, ví dụ tin nhắn gần đời thật; nhưng ba câu quiz có nhiễu bị đệm độ dài bằng cụm vô nghĩa, có chỗ lặp chữ."
+}

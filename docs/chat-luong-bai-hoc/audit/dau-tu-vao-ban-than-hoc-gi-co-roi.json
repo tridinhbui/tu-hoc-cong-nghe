@@ -1,0 +1,136 @@
+{
+  "slug": "dau-tu-vao-ban-than-hoc-gi-co-roi",
+  "id": 308,
+  "unit": "L027-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Khoản đầu tư vào bản thân nào thường bị đánh giá thấp nhất?",
+      "loai": "quiz",
+      "vi_sao": "Kỹ năng viết và trình bày — đáp án — không được nhắc ở bất kỳ khối nào trong sections; chỉ có ở keyTakeaways. Đây cũng là một khẳng định ý kiến (\"thường bị đánh giá thấp nhất\") không có lập luận hay số liệu trong bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài về kỹ năng nhân (viết, trình bày) với lý do, hoặc thay câu quiz bằng câu về nội dung đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Khi nào một chứng chỉ có giá trị rõ rệt?",
+      "loai": "quiz",
+      "vi_sao": "Giá trị sàng lọc của chứng chỉ chỉ xuất hiện trong explanation của câu mở đầu và keyTakeaways, không có trong sections.",
+      "nguon": null,
+      "de_xuat": "Đưa ý \"chứng chỉ có giá ở nơi người tuyển sàng lọc bằng nó\" vào paragraph hoặc conceptTable của thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "nên tỷ suất thật cao hơn nhiều so với phép chia đơn giản",
+      "loai": "ky-thuat",
+      "vi_sao": "Lời giải chỉ nhìn phía lợi mà bỏ phía chi phí bài vừa dạy: 100 giờ học (callout nói đó thường là chi phí lớn nhất) và việc mức tăng lương là tổng trước BHXH/thuế. Kết luận \"cao hơn nhiều\" không được chứng minh và mâu thuẫn tinh thần quiz[1].",
+      "nguon": null,
+      "de_xuat": "Nói cả hai phía: phần tăng lặp lại làm tỷ suất cao hơn, còn giá trị 100 giờ và phần thực nhận sau khấu trừ làm thời gian hoàn vốn dài hơn 8 tháng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này giữ nguyên phần đúng của nó và thêm vào thứ khẩu hiệu bỏ qua: một phép tính.",
+      "loai": "su-pham",
+      "vi_sao": "Lead hứa một phép tính nhưng thân bài không có công thức hay ví dụ tính nào; ROI trong tiêu đề không được định nghĩa, \"xác suất hoàn vốn\" (whyItMatters, summary) được nói là tính được mà không chỉ cách tính. Chỉ có chart minh hoạ thời gian hoàn vốn.",
+      "nguon": null,
+      "de_xuat": "Thêm khối formula (thời gian hoàn vốn = (học phí + giá trị giờ học) / phần tăng thực nhận mỗi tháng) với ví dụ, đặt sau scenario, ngay trước chart; định nghĩa ROI trong cùng khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Học phí cộng chi phí đi lại và tài liệu bắt buộc phải mua thêm",
+      "loai": "quiz",
+      "vi_sao": "Đi lại và tài liệu đúng là một phần chi phí thật; nhiễu này chỉ thiếu chứ không sai, trong khi đáp án đúng cũng bỏ qua tài liệu. Lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành \"Mọi khoản tiền cộng giá trị thời gian...\" hoặc đổi nhiễu thành nhầm lẫn rõ sai, và giải thích trong explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Yếu tố nào quyết định nhiều nhất tới khả năng hoàn vốn của một khóa học?",
+      "loai": "su-pham",
+      "vi_sao": "Lời giải khẳng định uy tín và giá \"thường tương quan yếu với mức tăng thu nhập thật\" như một sự kiện thực nghiệm, không nguồn.",
+      "nguon": null,
+      "de_xuat": "Dẫn nguồn hoặc nói là nhận định.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Một khóa học là khoản đầu tư có chi phí và xác suất hoàn vốn, và cả hai tính được trước khi trả tiền",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn câu cuối whyItMatters (\"một khóa học vẫn là một khoản đầu tư có chi phí và có xác suất hoàn vốn, và cả hai đều tính được trước khi trả tiền\"); quiz[0].explanation cũng chép nguyên câu của scenario.nodes.xau1.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea để thêm góc nhìn (vd. chỗ dùng quyết định nhiều hơn giá khoá).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Hai trăm giờ là hai trăm giờ, dù nó rơi vào buổi tối.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi không nhắc 200 giờ; con số lấy từ callout, trong khi scenario, chart và quiz[3] dùng 100 giờ. Hai con số giờ học khác nhau cho cùng một ví dụ.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số giờ học trong cả bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai điều kiện, và cả hai đều phải có",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; conceptTable, callout, scenario, chart không có heading dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước chart (sau scenario); không chèn khối trước scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3].options[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "12 triệu / 1,5 triệu = 8 tháng; 1,5 x 12 = 18 > 12 nên phương án \"chưa hoàn vốn trong năm đầu\" sai đúng như thiết kế."
+    },
+    {
+      "where": "sections[6].series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính tay max(0, x - tre) * tang - hocphi ở hai đầu thanh trượt: hữu hạn; điểm cắt 0 ở x=8 với giá trị mặc định."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Uy tín và giá là tín hiệu gián tiếp, và chúng thường tương quan yếu với mức tăng thu nhập thật — cần nghiên cứu về lợi suất của uy tín đơn vị đào tạo.",
+    "Kỹ năng diễn đạt hoạt động như một hệ số nhân lên mọi kỹ năng chuyên môn — nhận định hay có số liệu?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân loại đầu tư / quyền chọn / tiêu dùng rõ và được scenario luyện đúng ba nhánh, chart cho thấy chỗ dùng muộn lùi điểm hoà vốn.",
+  "giong_van": "Câu ngắn, giọng thẳng thắn tự nhiên; lặp nguyên câu giữa whyItMatters và summary, và chỉ một heading."
+}

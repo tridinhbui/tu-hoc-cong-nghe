@@ -1,0 +1,142 @@
+{
+ "slug": "case-doc-bao-cao-su-co",
+ "id": 1018,
+ "unit": "L040-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 2,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 58.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[4].options[0]",
+   "quote": "Chỉ đọc phần tóm tắt mà bỏ qua dòng thời gian chi tiết",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi \"Sai lầm hay gặp ... là gì?\" không giới hạn, và chính bài coi bỏ qua dòng thời gian là sai: list sections[6] \"Ưu tiên các bản tổng kết có dòng thời gian chi tiết theo phút\", flow bước 1 \"Dựng lại dòng thời gian\". Người hiểu bài bảo vệ được phương án nhiễu này.",
+   "nguon": null,
+   "de_xuat": "Đổi câu hỏi thành \"Sai lầm nào khiến người đọc bỏ qua đúng phần chuyển giao được?\" hoặc thay phương án nhiễu.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[1]",
+   "quote": "Áp dụng ngay mọi hành động khắc phục họ liệt kê ở cuối bài",
+   "loai": "quiz",
+   "vi_sao": "Scenario node \"copy\" của chính bài chấm việc sao chép danh sách khắc phục của công ty kia là kết cục xấu (\"Danh sách khắc phục của họ nói về hệ thống của họ\"), nên đây cũng là một sai lầm đúng theo bài - phương án nhiễu cũng đúng.",
+   "nguon": null,
+   "de_xuat": "Thay bằng một phương án sai thật, hoặc giới hạn câu hỏi.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[2]",
+   "quote": "Thời gian phát hiện thường dài hơn thời gian sửa - đó là chỗ đáng đầu tư.",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định khái quát không có nguồn và là cơ sở chấm quiz[2] (\"Nó thường chiếm phần lớn tổng thời gian sự cố\") cùng quiz[2].explanation \"Trong hầu hết bản tổng kết\". Nhiều sự cố lớn được công bố có phần chẩn đoán và khôi phục dài hơn nhiều so với phát hiện; khi có giám sát tự động, phát hiện thường tính bằng phút. Không chắc khẳng định này đúng như một quy luật.",
+   "nguon": null,
+   "de_xuat": "Viết thành điều kiện: \"khi đoạn phát hiện dài hơn đoạn sửa thì...\", và đổi quiz[2] sang dạng áp số liệu (như practicePrompt) thay vì khẳng định quy luật.",
+   "muc_do": "High",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Đọc mười bản tổng kết thì tám bản có nguyên nhân gốc tầm thường",
+   "loai": "ky-thuat",
+   "vi_sao": "Con số tám trên mười trình bày như số đo nhưng không có nguồn.",
+   "nguon": null,
+   "de_xuat": "Bỏ con số hoặc ghi rõ là ước lượng.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Nhiều nhà cung cấp hạ tầng lớn công bố tổng kết sau mỗi sự cố diện rộng.",
+   "loai": "su-pham",
+   "vi_sao": "Bài tên \"Case chuyên sâu\" nhưng không có một sự cố thật nào được nêu tên hay phân tích; ví dụ duy nhất là chứng chỉ hết hạn giả định trong scenario. Người học không thấy một chuỗi thất bại thật.",
+   "nguon": null,
+   "de_xuat": "Dựng phần thân quanh một bản tổng kết công khai có thật (sau khi tra nguồn), đi qua từng lớp phòng thủ bị hụt.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6]",
+   "quote": "Ưu tiên các bản tổng kết có dòng thời gian chi tiết theo phút.",
+   "loai": "su-pham",
+   "vi_sao": "Hai list liền nhau (sections[5], sections[6]) không có đoạn nối; list thứ hai không phải \"câu hỏi\" như heading \"Ba câu hỏi cho mỗi bản tổng kết\" nói. Bài chỉ có hai heading.",
+   "nguon": null,
+   "de_xuat": "Thêm heading/paragraph nối cho list thứ hai.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3]",
+   "quote": "Bản tổng kết không quy trách nhiệm có ưu điểm gì?",
+   "loai": "quiz",
+   "vi_sao": "Thân bài không giải thích blameless postmortem; ý này chỉ có ở keyTakeaways[3] và một kết cục xấu trong scenario (node \"blame\").",
+   "nguon": null,
+   "de_xuat": "Thêm một callout trong thân bài về vì sao không quy trách nhiệm mới lấy được thông tin thật.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[1]",
+   "quote": "Thứ tự các dịch vụ bị ảnh hưởng trong hệ thống bị sự cố",
+   "loai": "quiz",
+   "vi_sao": "Thứ tự lan truyền giữa các dịch vụ là một phần của chuỗi thất bại và cho thấy phụ thuộc (quiz[4].explanation tự nêu \"phụ thuộc vòng tròn\"), nên có thể bảo vệ là \"hữu ích\" khi câu hỏi không có chữ \"nhất\".",
+   "nguon": null,
+   "de_xuat": "Thêm \"hữu ích nhất cho hệ thống của bạn\" vào câu hỏi.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "summary.keyIdea",
+   "quote": "Học sự cố của người khác bằng cách đọc chuỗi thất bại, không đọc nguyên nhân gốc.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một ý (nguyên nhân gốc tầm thường, chuỗi mới là bài học) lặp ở explanation, keyTakeaways[0], summary.keyIdea, summary.formula và closing[1] mà không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing để thêm một góc nhìn mới.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.explanation",
+   "quote": "Rút 6 phút sửa xuống 3 phút tiết kiệm được 3 phút",
+   "loai": "bien-tap",
+   "vi_sao": "Phương án options[1] nói \"6 phút xuống 2 phút\" nhưng lời giải tính với 3 phút.",
+   "nguon": null,
+   "de_xuat": "Thống nhất một con số.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "practicePrompt.explanation",
+   "ket_qua": "khop",
+   "ghi_chu": "Không có mã; tính lại 47+6=53, 47−5=42; scenario 02:10→02:50 = 40 phút, 02:50→02:55 = 5 phút."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Thời gian phát hiện thường dài hơn thời gian sửa - đó là chỗ đáng đầu tư. — có dữ liệu tổng hợp nào về tỷ lệ thời gian phát hiện/khôi phục trong các bản tổng kết công khai?",
+  "Đọc mười bản tổng kết thì tám bản có nguyên nhân gốc tầm thường — con số tám trên mười lấy từ đâu?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Scenario có dòng thời gian theo phút nhất quán và dẫn người học tới đúng hành động kiểm cảnh báo ban đêm, một ứng dụng cụ thể.",
+ "giong_van": "Giọng tự nhiên, có góc nhìn riêng, nhưng thân bài mỏng (hai heading, hai list liền) và cùng một ý lặp ở năm trường."
+}

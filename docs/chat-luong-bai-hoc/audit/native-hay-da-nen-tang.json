@@ -1,0 +1,129 @@
+{
+  "slug": "native-hay-da-nen-tang",
+  "id": 365,
+  "unit": "L033-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Yêu cầu về hiệu năng của ứng dụng vì đây là khác biệt kỹ thuật lớn nhất giữa hai cách làm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng với câu \"trước tiên\": chính bài dạy hỏi phần lõi trước (application: \"Viết ra phần lõi của sản phẩm trong một câu, rồi hỏi khung làm việc đa nền tảng có làm nổi phần đó không\"; summary.action đặt câu về tính năng hệ thống sâu đầu tiên), và quiz[0] nói đồ họa nặng/tính năng hệ thống sâu làm native đáng chọn dù đội nhỏ.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"với ứng dụng danh sách–biểu mẫu, yếu tố nào lấn át\" hoặc đổi nhiễu thành một yếu tố sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Đó là trường hợp duy nhất mà chi phí gấp đôi của native là đáng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn trong bài: practicePrompt và quiz[4] nói đội đã thạo native là ngoại lệ đáng chọn native; \"duy nhất\" quá tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"duy nhất\" hoặc nêu cả trường hợp đội đã thạo native.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].starter",
+      "quote": "const canNative = d.dohoaNang && d.tinhNangHeThong;",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chỉ đòi đổi && thành ||, tức kiểm toán tử logic JavaScript chứ không kiểm kỹ năng chọn cách dựng; quy tắc nhị phân trong bài tập còn mâu thuẫn tinh thần scenario, nơi một tính năng Bluetooth được giải bằng mô-đun native trong ứng dụng đa nền tảng.",
+      "nguon": null,
+      "de_xuat": "Cho dữ liệu dự án phong phú hơn (tính năng lõi vs tính năng phụ, kỹ năng đội) để lời giải phải mã hoá đúng quy tắc của bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Lợi thế chính của cách làm đa nền tảng là gì?",
+      "loai": "su-pham",
+      "vi_sao": "Bài không giải thích đa nền tảng hoạt động thế nào (một mã nguồn được dịch/vẽ ra sao trên hai hệ, vì sao màn hình nặng chậm hơn, vì sao tính năng hệ thống mới tới muộn) và không nêu tên khung nào (React Native, Flutter, Kotlin Multiplatform); cơ chế chỉ được nêu, nên T2 dừng ở mức 2.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giải thích cơ chế cầu nối/tự vẽ giao diện và vì sao nó tạo ra giới hạn hiệu năng, kèm tên hai-ba framework phổ biến.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[1].def",
+      "quote": "Đồ họa nặng hay tính năng hệ thống sâu thì native; danh sách và biểu mẫu thì không cần.",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài dùng \"khung làm việc\" thay cho framework, một thuật ngữ Anh phổ biến, mà không lần nào kèm từ gốc; chuẩn mục 6 yêu cầu giữ thuật ngữ phổ biến.",
+      "nguon": null,
+      "de_xuat": "Dùng \"framework (khung làm việc)\" ở lần đầu, sau đó \"framework\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì phải duy trì song song hai phiên bản khi chuyển",
+      "loai": "quiz",
+      "vi_sao": "Duy trì bản cũ trong lúc viết bản mới là chi phí thật của việc chuyển; lời giải không bác phương án này, nên nó đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Lời giải nói vì sao đó là chi phí phụ so với viết lại giao diện, hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].title",
+      "quote": "Bốn câu hỏi trước khi chọn",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading; conceptTable, callout, exercise, chart, scenario đứng liền nhau không có paragraph nối, nên heading không thành dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng bước lập luận (lợi thế kinh tế → khi nào native → chi phí đổi ý → cách giảm chi phí).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.ket_vua.text",
+      "quote": "Bản Android ra mắt muộn vài tháng so với dự kiến, nhưng chạy được. Đội mất thời gian học một thứ mà sản phẩm không đòi hỏi.",
+      "loai": "su-pham",
+      "vi_sao": "Kết thúc mô tả kết quả kém (muộn, học thứ không cần) nhưng được gắn ending \"good\", ngang với ket_tot; người học không phân biệt được lựa chọn tốt và lựa chọn chữa cháy.",
+      "nguon": null,
+      "de_xuat": "Đổi ending thành \"neutral\" nếu kiểu khối hỗ trợ, hoặc viết lại lời kết để nói rõ đây là cứu vãn chứ không phải lựa chọn đúng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "node: in \"đa nền tảng\" cho cả ba dự án, lệch expectedOutput như mong muốn (starter trượt đúng)."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng ba dòng expectedOutput."
+    },
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x * mh * ngay tăng tuyến tính, tháng 1 bằng đường tham chiếu mh * ngay; không NaN ở hai đầu tham số."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Ở Việt Nam phần lớn người dùng phổ thông dùng Android. — kiểm thị phần hệ điều hành di động tại Việt Nam năm 2026 (StatCounter hoặc nguồn tương đương)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario nhiều nhánh cho thấy rất cụ thể chi phí của từng lựa chọn, kể cả bẫy chi phí chìm và lối thoát bằng mô-đun native.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng dịch framework thành \"khung làm việc\" suốt bài và chỉ có một heading."
+}

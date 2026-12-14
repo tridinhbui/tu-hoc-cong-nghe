@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-nhat-ky-hoi-dap-loi-voi-ai",
+    "where": "practicePrompt.options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần đúng của lời buộc: lý do lời giải đưa ra ('thiếu phần AI nói tại sao') mâu thuẫn với sections[6].steps[2].detail, nơi cột trả lời chính được định nghĩa là 'nguyên nhân hoặc cách sửa AI đã nêu', nên một cách sửa là đủ. Nhưng kết luận 'nhiễu cũng đúng' không đứng vững. Theo chính khung ba cột của bài (sections[3]: Câu hỏi | Câu trả lời chính | Kết quả thử), options[1] thiếu hẳn cột một, tức câu hỏi đã hỏi AI. Còn options[3] có đủ cả ba: 'Hỏi: lỗi nghĩa là gì', 'AI: tệp quá lớn', 'Thử: dung lượng 4 MB. Kết quả: sai'. Ví dụ dòng kém trong sections[4] bị chê đúng vì 'Không biết hỏi gì', là lỗi mà options[1] mắc. 'Đổi cài đặt A' cũng là một chỗ để trống, không ghi được thứ gì tra lại được, trong khi options[3] ghi một phép đo cụ thể (4 MB) bác bỏ giả thuyết 'tệp quá lớn', khớp với dòng mẫu tốt '38 MB so với 4 MB'. Vì vậy 'Kết quả: sai' không mơ hồ: nó kết luận rằng giả thuyết của AI sai. Cả hai phương án đều thiếu tên lỗi, nên điểm này không giúp chọn giữa hai. Người hiểu bài vẫn phân biệt được và chọn đúng options[3]. Chỗ cần sửa chỉ là câu giải thích: nên nói dòng hai thiếu câu hỏi đã hỏi và ghi 'cài đặt A' chung chung, chứ không phải thiếu 'AI nói tại sao'.",
+    "bang_chung": "sections[3]: 'Cột một ghi câu hỏi bạn đã hỏi AI... Cột hai... Cột ba ghi kết quả thử'. sections[4] dòng kém: 'Không biết hỏi gì, AI nói gì, sửa thế nào'. sections[6].steps[2].detail: 'nguyên nhân hoặc cách sửa AI đã nêu'. Đối chiếu theo cột: options[1] có 2/3 cột (thiếu Câu hỏi), options[3] có 3/3 cột. Không cần nguồn ngoài vì tiêu chí chấm là khung riêng của bài."
+  }
+]

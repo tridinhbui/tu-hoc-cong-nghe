@@ -1,0 +1,89 @@
+{
+  "slug": "soan-buoi-noi-an-toan-dau-ca-5-phut-khong-nham",
+  "id": 2175,
+  "unit": "L099-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì công ty quy định mọi bài nói phải viết tay mới hợp lệ",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận \"quy định viết tay thì không có thật\" - đây là nhiễu bịa, không phải sai lầm người học mắc; cùng câu có nhiễu tuyệt đối \"Vì AI luôn viết sai chính tả tiếng Việt trong mọi bản nháp\" bị loại ngay. Câu bốn phương án thành câu hai phương án (AGENTS.md luật 3-4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Vì bản nháp AI có thể dài hơn 5 phút khi đọc to\" hoặc \"Vì AI viết giọng văn bản, cần đổi sang giọng nói\" - và cân lại lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi một câu được lặp lại y nguyên, tai người ta lọc nó ra như tiếng quạt máy.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chính (quen nhờn với thông tin lặp; câu hỏi cuối buộc nhớ lại chủ động) chỉ được nêu bằng hình ảnh, không giải thích bước nào. Bài cũng không nói giới hạn: có nội dung bắt buộc phải nhắc lại mỗi ca (quy trình khoá máy, bảo hộ theo quy định) - cách giữ chúng mà vẫn không nhàm thì bài bỏ trống.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này thêm hai đoạn in đậm: vì sao câu hỏi giúp nhớ hơn nghe; điều bắt buộc lặp lại thì gắn nó vào việc thật của tuần thay vì bỏ đi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Mỗi bài chỉ một ý chính; hai ý trở lên thì không ý nào được nhớ.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối comparison sections[6] không có paragraph nối - vi phạm luật hình dạng 1 (chuẩn mục 2). Ý đầu của list còn là khẳng định tuyệt đối không có cơ sở (\"không ý nào được nhớ\").",
+      "nguon": null,
+      "de_xuat": "Đổi list (thay 1 đổi 1) thành paragraph nói vì sao từng quy tắc giúp nhớ, hoặc làm mềm khẳng định thành \"ý thứ hai thường làm loãng ý đầu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao bài giống hệt lại không ai nghe",
+      "loai": "bien-tap",
+      "vi_sao": "Một heading duy nhất cho 11 khối; flow, list, comparison, callout đứng liền nhau không có heading dẫn. Trực giác bản tin thời tiết nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 heading này, và chuyển một khối liệt kê thành paragraph có câu mở in đậm làm tiêu đề phụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Bài nói đầu ca nhớ được khi nó nói về việc thật của xưởng.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại keyTakeaways[0] và summary.keyIdea, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm điều mới, vd. tuần nào tổ tự kể chuyện trước bạn là bài nói đã làm đúng việc.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tổ đóng gói trong một xưởng nhỏ (tình huống minh hoạ)",
+      "loai": "bien-tap",
+      "vi_sao": "Trường company đã ghi \"Tình huống minh hoạ\", mô tả lặp lại nhãn đó trong ngoặc.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"(tình huống minh hoạ)\" trong description.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab cho ba bản nháp đầu ra khác nhau theo cách lắp prompt, và scenario dạy đúng việc gạch tên khu và số liệu AI tự thêm.",
+  "giong_van": "Giọng thân mật, câu ngắn, ví dụ cụ thể của xưởng; cơ chế chỉ là hình ảnh và khối liệt kê đứng liền nhau."
+}

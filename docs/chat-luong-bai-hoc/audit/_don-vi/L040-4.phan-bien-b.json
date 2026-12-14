@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "case-cong-nghe-moi-co-that-khong",
+    "where": "practicePrompt.options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: bài tự dạy 'nếu vẫn chưa chắc, dựng bản mẫu nhỏ nhất' (sections[4].items[2]) và feynman.oneLiner lặp lại 'muốn chắc hơn thì dựng bản mẫu nhỏ'; lời giải chỉ bác phương án 'bác bỏ', không nói gì về phương án thử. Ranh giới bài định dạy (thử SAU khi hỏi cơ chế, nhắm chỗ nghi ngờ nhất chứ không phải 'một dự án nhỏ' chung chung - đúng phân biệt của quiz[4]) có tồn tại nhưng phương án không nêu ra và lời giải không chỉ ra, nên người hiểu bài bảo vệ được. Hạ xuống Medium: câu hỏi hỏi 'kết luận gì', options[0] vẫn rõ ràng là kết luận tốt nhất, hai phương án không loại trừ nhau, và practicePrompt là bài tập hình thành, không chấm vào avg_quiz_score.",
+    "bang_chung": "sections[4].items[2]: 'Nếu vẫn chưa chắc, dựng bản mẫu nhỏ nhất nhắm đúng chỗ bạn nghi ngờ nhất.'; feynman.oneLiner: 'muốn chắc hơn thì dựng bản mẫu nhỏ nhắm đúng chỗ nghi ngờ nhất'; practicePrompt.explanation chỉ có 'Bác bỏ luôn cũng vội' - không câu nào nhắc tới thử/bản mẫu."
+  },
+  {
+    "slug": "case-cong-nghe-moi-co-that-khong",
+    "where": "quiz[2].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lời giải của chính câu này viết số công ty áp dụng 'có ích: hệ sinh thái, tài liệu, người biết dùng' - tức nó nói lên nguồn người biết dùng, đúng nội dung options[0]. Phương án nhiễu này không phải một ngộ nhận (rule 3) mà là một ý lời giải công nhận; người chọn nó bị chấm sai rồi được cho xem lời giải đồng ý với mình. options[2] (ổn định, đã kiểm chứng ở tải cao) cũng chồng lấn với 'mức độ trưởng thành' của đáp án. Đáp án vẫn là phương án đầy đủ nhất nhờ vế 'không phải sự phù hợp với bạn', nhưng đây là câu quiz có chấm điểm nên giữ High.",
+    "bang_chung": "quiz[2].explanation: 'Nó có ích: hệ sinh thái, tài liệu, người biết dùng.'; quiz[2].options[0]: 'Khả năng tuyển được người có kinh nghiệm với công nghệ đó'; correct = 3 ('Động lượng và mức độ trưởng thành, ...')."
+  },
+  {
+    "slug": "case-cong-nghe-moi-co-that-khong",
+    "where": "quiz[2].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là mảng sections không có câu nào về số công ty áp dụng, nhưng keyTakeaways và summary.commonMistake là nội dung dạy được hiển thị trên trang bài học: components/LessonPageClient.tsx render toàn bộ lesson.keyTakeaways trong thẻ 'Key takeaways' (dòng ~542-548), và render summary.commonMistake ('Dùng mức độ phổ biến làm bằng chứng cho giá trị kỹ thuật') trong khối Feynman (dòng ~464-466). keyTakeaways[3] nói gần như nguyên văn đáp án. Thêm vào đó nhánh 'stars' của scenario và đoạn 'thứ chỉ có động lượng truyền thông' ở sections[2] củng cố ý này. Điểm yếu còn lại nhỏ: vế 'không phải sự phù hợp với bạn' (ràng buộc của công ty lớn khác đội nhỏ) chỉ có trong lời giải.",
+    "bang_chung": "keyTakeaways[3]: 'Số công ty áp dụng nói về động lượng, không nói về giá trị kỹ thuật.'; summary.commonMistake: 'Dùng mức độ phổ biến làm bằng chứng cho giá trị kỹ thuật.'; LessonPageClient.tsx: '{lesson.keyTakeaways.map((takeaway: string, i: number) => ('"
+  }
+]

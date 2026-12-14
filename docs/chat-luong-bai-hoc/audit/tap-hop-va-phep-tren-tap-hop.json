@@ -1,0 +1,142 @@
+{
+  "slug": "tap-hop-va-phep-tren-tap-hop",
+  "id": 249,
+  "unit": "L019-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].right.text",
+      "quote": "Chênh nhau năm nghìn lần, và chênh lệch đó tăng theo bình phương khi dữ liệu lớn thêm.",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Chênh lệch đó\" là tỷ lệ năm nghìn lần = n²/(2n) = n/2, nên tỷ lệ tăng TUYẾN TÍNH theo n (n gấp đôi thì tỷ lệ gấp đôi), không theo bình phương; chỉ hiệu tuyệt đối n² − 2n mới tăng theo bình phương. Ý này lặp ở lead (\"chênh lệch tốc độ thì tăng theo bình phương\") và summary.keyIdea, trong một bài dạy đúng về bậc độ phức tạp.",
+      "nguon": null,
+      "de_xuat": "Viết \"và tỷ lệ đó tăng tỷ lệ thuận với n: hai danh sách gấp đôi thì chênh gấp đôi, còn thời gian vòng lồng gấp bốn\". Sửa lead và summary.keyIdea tương tự.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "nhưng phải chấp nhận mất thứ tự",
+      "loai": "ky-thuat",
+      "vi_sao": "Mọi mã của bài là JavaScript, và Set của JavaScript theo đặc tả lặp theo thứ tự chèn: [...new Set([\"c\",\"a\",\"b\",\"a\",\"c\"])] cho c,a,b (đã chạy). Nên \"đổi sang tập rồi đổi ngược thì mất thứ tự\" sai với chính ngôn ngữ bài dùng; nó chỉ đúng với set của Python (thứ tự đổi theo PYTHONHASHSEED, đã chạy) - còn std::set của C++ thì giữ thứ tự sắp xếp. Khẳng định chung \"không bảo đảm thứ tự\" (quiz[0], sections[2], conceptTable \"đổi lấy việc mất thứ tự\", keyTakeaways[0]) dẫn người học JS viết thêm tập phụ không cần thiết và trả lời sai câu hỏi này nếu họ biết JS.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: tập hợp như một khái niệm không hứa thứ tự; set của Python thì không giữ, Set của JavaScript giữ thứ tự chèn, nên [...new Set(ds)] loại trùng mà vẫn giữ thứ tự. Sửa quiz[2] cho đúng với cả hai ngôn ngữ (hoặc nêu rõ \"trong Python\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Duyệt danh sách và xoá phần tử ngay khi thấy nó đã xuất hiện trước đó",
+      "loai": "quiz",
+      "vi_sao": "Đây gần như đúng là cách giữ thứ tự mà chính explanation khuyên (\"duyệt danh sách và dùng một tập hợp phụ để nhớ những gì đã gặp\") và scenario chấm good; một người hiểu bài có thể bảo vệ nó. Cộng với lỗi thứ tự ở phương án đúng trong JS, câu này không phân biệt được người hiểu và người không hiểu.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật rõ ràng (vd. \"Dùng includes trên danh sách kết quả để kiểm tra trùng\" - đúng kết quả nhưng bình phương) và hỏi cụ thể về Python hoặc về độ phức tạp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].starter",
+      "quote": "const co = (ds, x) => ds.some((y) => { buoc++; return y === x; });",
+      "loai": "quiz",
+      "vi_sao": "Số bước do chính mã người học đếm, nên chuyển buoc++ ra ngoài some - const co = (ds, x) => { buoc++; return ds.includes(x); } - in đúng \"Số bước: 6000\" và qua bài trong khi vẫn là O(n×m) (đã chạy). Bài tập qua được mà không dùng tập hợp.",
+      "nguon": null,
+      "de_xuat": "Đếm bằng cách bọc chính thao tác tra: đếm số phần tử bị so trong mảng (giữ some/buoc++ cố định ở phần không được sửa) hoặc chấm theo thời gian/thứ tự đầu ra mà chỉ Set mới đạt; tối thiểu ghi trong task là buoc phải đếm mỗi phần tử được so.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Hợp, giao, hiệu bằng Set",
+      "loai": "ma",
+      "vi_sao": "Mã chỉ tính giao (quayLai) và hai phép hiệu (moi, roiDi); không có phép hợp nào. Caption tả một bước mã không có, và cũng không nêu đầu ra (Quay lại: binh,dung / Mới: an,chi / Rời đi: em).",
+      "nguon": null,
+      "de_xuat": "Thêm dòng hợp (new Set([...tuanNay, ...tuanTruoc])) hoặc đổi caption thành \"Giao và hai chiều hiệu\" kèm đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Hai tính chất này đến từ cách cài đặt",
+      "loai": "ky-thuat",
+      "vi_sao": "Không trùng lặp là định nghĩa của tập hợp, không phải hệ quả của bảng băm (tập cài bằng cây cũng không trùng); còn thứ tự thì phụ thuộc cài đặt và ngôn ngữ (xem lỗi Set JS). Gộp hai tính chất vào \"cùng một nguyên nhân\" (heading sections[1]) là giải thích sai cơ chế.",
+      "nguon": null,
+      "de_xuat": "Tách: không trùng là định nghĩa; tra nhanh và (ở Python) mất thứ tự là hệ quả của cài đặt bằng băm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "đúng điểm mạnh và đúng điểm yếu của bảng băm ở bài trước",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng băm là bài 245; bài trước bài này là 248 (đồ thị). Tham chiếu chéo sai.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"ở bài về bảng băm\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "nên nó lọt qua mọi vòng rà soát",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"chạy tức thì trên dữ liệu mẫu nên lọt qua rà soát\" lặp ở whyItMatters, realWorldExample, sections[7].left, sections[8], summary.commonMistake và practicePrompt.explanation - sáu lần; realWorldExample không có ví dụ thật nào.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một chỗ trong thân bài; realWorldExample dùng một trường hợp cụ thể (vd. đồng bộ danh sách email như scenario).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "node: Quay lại: binh,dung / Mới: an,chi / Rời đi: em; không có phép hợp dù caption nói có."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In \"Thêm: 1000, xoá: 1000, giữ: 2000\\nSố bước: 6000\" đúng expectedOutput."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In \"Số bước: 12002000\" - trượt như mong muốn."
+    },
+    {
+      "where": "sections[11] exercise.starter đã sửa vặt",
+      "ket_qua": "khop",
+      "ghi_chu": "Chuyển buoc++ ra ngoài some và dùng includes: vẫn O(n×m) nhưng in đúng 6000 bước - qua bài mà không dùng Set."
+    },
+    {
+      "where": "sections[12] chart",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại: x nghìn phần tử, n² = x² triệu, 2n = 2x/1000 triệu - hai biểu thức đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chon-cau-truc-cho-bai-toan-that",
+      "noi_dung": "Bài 250 dạy \"tận dụng việc Map giữ thứ tự chèn\" trong JavaScript; Set của JavaScript có cùng bảo đảm, trái với khẳng định của bài này rằng tập hợp không bảo đảm thứ tự và loại trùng bằng Set làm mất thứ tự."
+    }
+  ],
+  "diem_manh": "Bài gắn tập hợp vào đúng đoạn mã chậm phổ biến (vòng lồng tìm phần chung) bằng con số, biểu đồ đúng công thức và scenario có nhánh giữ thứ tự khi loại trùng.",
+  "giong_van": "Rõ và tự nhiên, conceptTable giữ thuật ngữ Anh; nhưng một ý (lọt rà soát vì dữ liệu mẫu nhỏ) lặp tới sáu lần."
+}

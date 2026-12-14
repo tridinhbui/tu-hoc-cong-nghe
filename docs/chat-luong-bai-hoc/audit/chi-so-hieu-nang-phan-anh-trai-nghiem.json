@@ -1,0 +1,118 @@
+{
+  "slug": "chi-so-hieu-nang-phan-anh-trai-nghiem",
+  "id": 142,
+  "unit": "L009-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[3]",
+      "quote": "Con số 80 mili giây là trung bình nên che mất nhóm chậm",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là \"Nguyên nhân nào khả dĩ?\" — trung bình che nhóm chậm đúng là một nguyên nhân khả dĩ khiến một người dùng thấy chậm (bài do-luong-va-phan-vi dạy chính điều này), và explanation tự thừa nhận \"Đo trung bình cũng là một vấn đề thật\". Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Chốt điều kiện trong câu hỏi, ví dụ \"Máy chủ trả lời trong 80 mili giây ở cả p99, nhưng người dùng vẫn thấy chậm\", hoặc thay nhiễu bằng một sai lầm khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba thứ còn lại đều nằm trong phạm vi phép đo phía máy chủ.",
+      "loai": "quiz",
+      "vi_sao": "Thời gian chờ khi tải cao (hàng đợi ở bộ cân bằng tải, hàng đợi kết nối trước khi ứng dụng bắt đầu bấm giờ) thường KHÔNG nằm trong thời gian xử lý ứng dụng tự đo, nên phương án \"Thời gian chờ khi hệ thống đang chịu tải cao\" có thể bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Đổi phương án đó thành thứ chắc chắn nằm trong phép đo máy chủ (ví dụ \"Thời gian dựng nội dung trả về ở máy chủ\"), hoặc nói rõ giới hạn trong explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Chọn mốc theo khả năng thao tác thì con số của bạn nói cùng ngôn ngữ với lời phàn nàn của người dùng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nêu tên một chỉ số hay công cụ chuẩn nào (TTFB, LCP, INP, đo từ người dùng thật — RUM, Navigation Timing); người học không ánh xạ được \"mốc thao tác được\" sang thứ đo được trong công cụ thật (T3/T6).",
+      "nguon": null,
+      "de_xuat": "Thêm một conceptTable hoặc đoạn nối mỗi mốc với tên chỉ số tiếng Anh và nơi đo (trình duyệt, máy chủ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Từ lúc người dùng bấm tới lúc họ dùng được, thời gian đi qua nhiều đoạn",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được liệt kê, không giải thích vì sao mỗi đoạn tốn thời gian (độ trễ khứ hồi nhân số vòng đi lại, khoảng cách địa lý, mã chặn luồng chính); bài chỉ có một heading nên không thành chuỗi lập luận (T2/T4).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn với con số minh hoạ: RTT 150 ms × 3 vòng bắt tay + tài nguyên = phần lớn thời gian trước khi máy chủ xử lý; tách heading cho phần chọn mốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].lines[0]",
+      "quote": "Đo phần mình kiểm soát thì dễ, nhưng nó trả lời một câu hỏi khác với câu người dùng đang hỏi.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing lặp gần nguyên văn quiz[0].explanation; diagram lặp lại flow; \"Một trang có thể tải đủ tài nguyên mà vẫn trắng\" lặp giữa practicePrompt.explanation và quiz[1].explanation (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới, ví dụ nối sang việc chia nhỏ thời gian ở bài sau bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].right.text",
+      "quote": "Nhiễu hơn và khó chia nhỏ",
+      "loai": "ky-thuat",
+      "vi_sao": "Đo phía trình duyệt chia được khá chi tiết (Navigation Timing/Resource Timing tách DNS, kết nối, TTFB, tải tài nguyên); \"khó chia nhỏ\" đúng với thời gian trong máy chủ chứ không phải mọi phần.",
+      "nguon": null,
+      "de_xuat": "Viết \"không thấy được bên trong máy chủ\" thay cho \"khó chia nhỏ\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[3].detail",
+      "quote": "Bản định dạng, phông chữ, ảnh, mã. Mỗi cái là một vòng đi lại",
+      "loai": "bien-tap",
+      "vi_sao": "\"Bản định dạng\" là dịch tự chế của CSS; \"mỗi cái là một vòng đi lại\" quá đơn giản (HTTP/2 tải song song trên một kết nối; vấn đề là chuỗi phụ thuộc).",
+      "nguon": null,
+      "de_xuat": "Viết \"CSS, phông chữ, ảnh, JavaScript\" và \"những tài nguyên phụ thuộc nhau phải chờ lần lượt\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Nguyên nhân gần như luôn là đo ở sai chỗ",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mạnh: dùng trung bình thay vì phân vị (bài do-luong-va-phan-vi) là nguyên nhân phổ biến khác khiến bảng theo dõi xanh mà người dùng thấy chậm.",
+      "nguon": null,
+      "de_xuat": "Viết \"Một nguyên nhân phổ biến là…\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Với một trang bình thường, phần máy chủ thường chỉ chiếm một phần nhỏ — cần số liệu hiện hành (HTTP Archive/CrUX 2026) về tỷ trọng TTFB trong thời gian tải."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "do-luong-va-phan-vi",
+      "noi_dung": "Bài này dạy trung bình che mất nhóm chậm; vì vậy openingOptions[3] của chi-so-hieu-nang-phan-anh-trai-nghiem (\"Con số 80 mili giây là trung bình nên che mất nhóm chậm\") là một nguyên nhân khả dĩ theo chính bài kia, nhưng bị chấm là sai."
+    }
+  ],
+  "diem_manh": "Flow hành trình một cú bấm chỉ đúng đoạn máy chủ đo được và đoạn bị bỏ sót, khớp với scenario.",
+  "giong_van": "Rõ và tự nhiên, nhưng lặp nhiều giữa các trường và thiếu tên chỉ số chuẩn nên khó áp dụng."
+}

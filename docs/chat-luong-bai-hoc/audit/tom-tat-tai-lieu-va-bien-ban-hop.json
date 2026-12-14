@@ -1,0 +1,120 @@
+{
+  "slug": "tom-tat-tai-lieu-va-bien-ban-hop",
+  "id": 1812,
+  "unit": "L076-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].code",
+      "quote": "Hãy tóm tắt thành đúng hai phần:",
+      "loai": "ky-thuat",
+      "vi_sao": "Prompt mẫu tự mâu thuẫn: yêu cầu 'đúng hai phần' rồi trong Quy tắc lại bảo đưa ý chưa chốt vào mục 'CÒN MỞ' - phần thứ ba. Người học chép nguyên mẫu sẽ nhận kết quả thiếu mục CÒN MỞ hoặc phá ràng buộc 'hai phần'.",
+      "nguon": null,
+      "de_xuat": "Viết 'thành ba phần' và thêm '3. CÒN MỞ' vào danh sách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Dùng prompt khung bốn cột ở trên",
+      "loai": "ky-thuat",
+      "vi_sao": "'Khung bốn cột' được định nghĩa hai kiểu: quiz[0], diagram và keyTakeaways là quyết định - việc - người phụ trách - hạn; còn prompt 'ở trên' là bảng '| Việc | Người phụ trách | Hạn | Câu gốc trong biên bản |' với quyết định nằm ở mục riêng. Người học không biết cột nào là chuẩn.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: quiz[0] và keyTakeaways nói 'hai mục: quyết định + bảng việc/người/hạn/câu gốc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].steps[3].detail",
+      "quote": "Lấy ba dòng ngẫu nhiên, Ctrl+F câu gốc trong hợp đồng.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với keyTakeaways ('mỗi ý phải có câu gốc') và application (kiểm từng dòng): với hợp đồng, kiểm ba dòng bất kỳ dễ bỏ sót đúng điều khoản phạt. Ngoài ra AI hay chép 'nguyên văn' lệch vài chữ nên Ctrl+F cả câu thường không ra dù ý có thật.",
+      "nguon": null,
+      "de_xuat": "Kiểm mọi dòng có hạn, mức phạt, nghĩa vụ; tìm bằng một cụm từ đặc trưng thay vì cả câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "chia theo chương, tóm từng chương theo cùng một khung, rồi tóm gộp",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu giới hạn của chia nhỏ: định nghĩa ở chương đầu và tham chiếu chéo giữa các chương ('theo Điều 3.2') bị mất khi mỗi chương được tóm riêng, dẫn tới hiểu sai nghĩa vụ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: dán kèm phần định nghĩa vào mỗi lượt, và kiểm các điều khoản trỏ sang chương khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Ý không có câu gốc là ý AI tự thêm.",
+      "loai": "bien-tap",
+      "vi_sao": "keyTakeaways[2] và [3] là cùng một ý viết hai lần, lặp lại lời giải quiz[3]; callout lặp whyItMatters (mất người phụ trách, tự thêm hạn).",
+      "nguon": null,
+      "de_xuat": "Gộp hai takeaway, dành chỗ cho ý mới (vd. ghi CHƯA RÕ thay vì để AI điền).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "điều khoản phạt thường nằm ở cuối hợp đồng",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát không chắc đúng: vị trí điều khoản phạt khác nhau theo mẫu hợp đồng; điểm cần dạy là ý chính không nhất thiết ở đầu.",
+      "nguon": null,
+      "de_xuat": "Viết 'điều khoản phạt có thể nằm ở bất kỳ chương nào, thường không ở trang đầu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Bản tóm tắt tự chuyển sang tiếng Anh thay vì tiếng Việt",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu ở câu mở đầu (và 'AI từ chối tóm tắt vì biên bản họp là tài liệu nội bộ') không phải sai lầm người học thật sự mắc, loại được ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một rủi ro có vẻ hợp lý, vd. 'AI bỏ các câu đùa và chuyện ngoài lề, làm mất bối cảnh'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Mỗi mô hình chỉ xem được một lượng chữ nhất định mỗi lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài 1 của chặng đã dạy token, nhưng ở đây độ dài ngữ cảnh lại đo bằng 'chữ'; ngoài ra nhiều công cụ đọc tệp tải lên bằng truy xuất từng đoạn chứ không 'cắt' tài liệu - đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Viết 'một lượng token (mảnh chữ, bài 1) nhất định' và nói tệp tải lên có thể chỉ được đọc từng đoạn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Prompt văn bản, nhãn text phù hợp; phát hiện mâu thuẫn 'đúng hai phần' với mục CÒN MỞ."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "NotebookLM: tải nhiều tài liệu vào một sổ, hỏi đáp trên chính các tài liệu đó, câu trả lời kèm chỗ trích trong tài liệu - kiểm tính năng NotebookLM ở 2026-11.",
+    "Công cụ ghi chép họp tích hợp trong Teams, Zoom, Google Meet - kiểm ba nền tảng này còn tính năng ghi chép/tóm tắt họp bằng AI ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chữ 'CHƯA RÕ' và bước hỏi ngược là hai công cụ cụ thể, có giải thích vì sao AI tự điền ô trống, và bài tập soát lỗi bám đúng ba kiểu sai thật.",
+  "giong_van": "Câu ngắn, heading thành mạch vấn đề - cách làm - giới hạn; vài chỗ thiếu nhất quán giữa prompt mẫu và các trường tóm tắt."
+}

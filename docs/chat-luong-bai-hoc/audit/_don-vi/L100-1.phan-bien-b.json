@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "phong-kham-tra-loi-hoi-gio-mo-cua",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'AI không tự mở website của bạn nếu không được đưa vào' sai với ChatGPT: trang trợ giúp của OpenAI nói ChatGPT có thể tự tìm web khi câu hỏi cần thông tin mới. Explanation câu mở đầu ('cũng không biết giờ của phòng khám bạn') và keyTakeaways[0] cũng khái quát quá tay theo cùng kiểu. Nhưng đáp án được key ('Chi tiết AI tự thêm, cần xoá hoặc hỏi lại quản lý') vẫn đúng, vì ghi chú không nhắc Chủ nhật thì dù AI có tra web, việc cần làm vẫn là xoá hoặc hỏi quản lý. Phương án nhiễu 'AI đã đọc website' cũng không thành đúng. Lời khuyên chính (tự đưa thông tin thật, đối chiếu, quản lý duyệt) càng hợp lý hơn khi AI có thể tra nhầm nguồn. Lỗi nằm ở lý do giải thích chứ không ở đáp án, nên hạ từ High xuống Medium.",
+    "bang_chung": "https://help.openai.com/en/articles/9237897-chatgpt-search : \"ChatGPT may search the web automatically when your question would benefit from current information.\""
+  },
+  {
+    "slug": "phong-kham-doc-ra-tin-nhan-benh-nhan-kho-hieu",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lời buộc đúng về bản chất. Quy trình sections[4] (đọc, AI tách việc, đối chiếu, xử lý) không có bước che tên hay chi tiết nhận dạng. Nhánh 'good' trong scenario sections[6] và realWorldExample đều cho lễ tân đưa thẳng tin thật (có thuốc đang dùng) vào AI. Bài 16 cùng chặng (phong-kham-khong-dan-ho-so-benh-nhan-vao-ai) gọi đúng việc này là lỗi: whyItMatters nói 'việc dễ làm nhất là dán nguyên một đoạn ghi chú vào AI để nhờ tóm gọn', keyTakeaways ghi 'tình trạng ... không dán vào AI'. Bài 1 thì coi việc dữ liệu đi ra dịch vụ bên ngoài là rò rỉ (bad_leak). Chỉnh một điểm: lời nhắc ẩn danh không chỉ ở application.secondary mà còn ở application.message ('đã bỏ hết tên và số điện thoại'). Tuy vậy đó chỉ là bài tập, còn phần dạy chính vẫn thiếu bước này, nên giữ mức High.",
+    "bang_chung": "lib/lessons-data/phong-kham-khong-dan-ho-so-benh-nhan-vao-ai.json whyItMatters: 'dán nguyên một đoạn ghi chú vào AI để nhờ tóm gọn'; phong-kham-doc-ra-tin-nhan-benh-nhan-kho-hieu.json sections[6].nodes.s1 + choices[1] 'Nhờ AI tách ba việc' (tin có 'thuốc em đang dùng'), không bước ẩn danh."
+  },
+  {
+    "slug": "phong-kham-nhac-lich-hen-de-thuong",
+    "where": "sections[6].text (callout 'Rủi ro: tên bệnh cũng là thông tin riêng tư')",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Điều kiện 'Nếu phòng khám có quy định...' làm nhẹ đi nghĩa vụ giữ kín. Chính bài này đã coi việc dữ liệu người bệnh đi ra một dịch vụ bên ngoài là rò rỉ dù không có quy định nào (sections[8].nodes.bad_leak), nên câu điều kiện mâu thuẫn ngay trong bài. Bỏ điều kiện là hợp lý. Tôi không tự kiểm được số điều luật: tìm web hết lượt, còn thuvienphapluat thì trả 403. Theo hiểu biết của tôi, Luật KBCB 15/2023 có quyền được tôn trọng bí mật riêng tư, và dữ liệu sức khỏe là dữ liệu nhạy cảm theo NĐ 13/2023 và Luật BVDLCN, nhưng tôi chưa mở được nguồn chính thống để xác nhận. Hạ xuống Low vì phần còn lại của bài (steps[0], quiz[2], practicePrompt) đã cấm dán tên và lý do khám mà không kèm điều kiện nào. Vì vậy người học vẫn được dạy hành vi đúng, chỉ có callout này viết lỏng.",
+    "bang_chung": "lib/lessons-data/phong-kham-nhac-lich-hen-de-thuong.json sections[8].nodes.bad_leak: 'dữ liệu người bệnh vừa đi ra một dịch vụ bên ngoài'; sections[4].steps[0].detail: 'Không dán tên hay lý do khám.' WebFetch thuvienphapluat Luật KBCB 2023: HTTP 403."
+  }
+]

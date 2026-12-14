@@ -1,0 +1,143 @@
+{
+  "slug": "dung-mau-bao-cao-tai-su-dung-vung-nhap-vung-tinh-vung-kiem",
+  "id": 2638,
+  "unit": "L145-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Ô kiểm 1 - Số dòng: so COUNTA của cột C sheet Nhap với số dòng ghi trên sao kê",
+      "loai": "ky-thuat",
+      "vi_sao": "Sheet Nhap có dòng tiêu đề (dữ liệu dán từ A2, theo bài sau và chính flow), nên COUNTA của cả cột C đếm dư một và ô kiểm sẽ báo Lệch ngay tháng đầu — đúng lỗi lệch một mà bài 18 của chặng vừa dạy. Đây là câu trả lời 'tốt' mẫu mà người học sẽ chép.",
+      "nguon": null,
+      "de_xuat": "Viết =COUNTA(Nhap!C:C)-1 hoặc COUNTA(Nhap!C2:C), và nói vì sao trừ 1.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Bảng trình bày và công thức tổng thuộc vùng tính hoặc vùng xem, không thuộc vùng nhập.",
+      "loai": "quiz",
+      "vi_sao": "'Vùng xem' xuất hiện lần đầu trong lời giải; thân bài chỉ dạy ba vùng và không nói bảng trình bày cho sếp (nêu ngay ở câu mở đầu) đặt ở đâu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong sections[3] nói bảng trình bày là một phần của vùng tính (hoặc một vùng xem riêng chỉ tham chiếu vùng tính).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao nên khoá hoặc tô màu riêng vùng tính",
+      "loai": "quiz",
+      "vi_sao": "Thân bài dạy tô màu (flow bước 1) nhưng không nhắc tới khoá/bảo vệ sheet ở đâu; lý do (tránh gõ đè công thức) có ở lead nên câu vẫn trả lời được, nhưng thao tác 'khoá' là khái niệm chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow bước 2 một câu về bảo vệ vùng tính (Protect sheet / Protect range) hoặc bỏ 'khoá' khỏi câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "8 giờ so với 8 giờ: hòa vốn (tính cả dựng lẫn mỗi tháng là 2 giờ)",
+      "loai": "quiz",
+      "vi_sao": "Chú thích phép tính mơ hồ: đọc 'tính cả dựng lẫn mỗi tháng là 2 giờ' theo nghĩa đen ra 4 + 4 × 2 = 12, không phải 8; con số 8 chỉ ra được nếu bỏ hẳn công dựng (4 × 2), như explanation nói 'coi mẫu vẫn tốn 2 giờ mỗi lần'.",
+      "nguon": null,
+      "de_xuat": "Viết lại: '(= 4 × 2, coi mẫu vẫn tốn 2 giờ mỗi tháng)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Ba vùng, ba luật",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài hiển thị chỉ có một heading dạng nhãn; chart hòa vốn, flow, aiLab, callout xếp liền nhau mà không có heading dẫn lập luận (vì sao tách vùng → ô kiểm phải độc lập → khi nào mẫu đáng dựng). Trực giác khuôn bánh nằm trong feynman bị gập ở cuối.",
+      "nguon": null,
+      "de_xuat": "Thêm 2–3 heading mệnh đề, ví dụ 'Dán đè lên công thức là lỗi không ai thấy', 'Ô kiểm chỉ có giá trị khi so với thứ bạn không tính', 'Mẫu hòa vốn sau khoảng ba lần dùng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Vùng kiểm chứa các ô so sánh: số dòng vùng nhập có bằng số dòng nguồn không, tổng vùng tính có bằng tổng nguồn không.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: thân bài không có một công thức ô kiểm mẫu (IF so hai ô, hiện Khớp/Lệch), không nói vùng tính đọc vùng nhập có số dòng thay đổi thế nào (nối với bài trước về vùng thiếu dòng). Công thức IF duy nhất trong bài lại là ví dụ sai ở aiLab.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code (language text) với =IF(COUNTA(Nhap!C2:C)=Nguon_SoDong,\"Khớp\",\"Lệch\") và =IF(SUM(Tinh!B2:B10)=Nguon_Tong,...) kèm caption nói vì sao mỗi vế độc lập; đặt SAU aiLab để không lệch chỉ số khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[1][2]",
+      "quote": "Vùng tính: công thức không bao giờ gõ tay",
+      "loai": "bien-tap",
+      "vi_sao": "Nghĩa đen là 'công thức không được gõ tay' — vô nghĩa; ý định là vùng tính không có số gõ tay.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Vùng tính: chỉ công thức, không có số gõ tay'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Ba vùng tách bạch, một ô kiểm độc lập, và báo cáo biết tự báo khi hỏng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea và câu cuối của lead ('cái tệp biết cách tự báo khi nó hỏng').",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn, ví dụ ô kiểm biến 'tin tôi đi' thành thứ người khác tự kiểm được.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Bỏ qua ô Lệch, vì ô kiểm chỉ để trang trí chứ không quan trọng gì",
+      "loai": "quiz",
+      "vi_sao": "Phương án gần như vô nghĩa, bị loại ngay; cùng loại với quiz[4].options[0] 'Để AI đọc được vùng tính mà không đọc được vùng nhập'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Dán lại toàn bộ sao kê từ đầu mà chưa tìm nguyên nhân'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: làm tay 4 × 2 = 8; mẫu 4 + 4 × 0,5 = 6; nhiễu 4 và 2 đúng; hòa vốn 4/1,5 = 2,67 khớp explanation."
+    },
+    {
+      "where": "sections[4] chart.series[1].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "(4 + 0,5x)/x từ x=1..12: 4,5 → 0,83, không NaN; cắt đường 2 giờ tại x ≈ 2,67, khớp caption."
+    },
+    {
+      "where": "sections[6].responses[2].text",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "=IF(Tinh!B10=Tinh!B10,...) luôn Khớp — đúng như chú thích nói."
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "SUM bỏ qua số được dán thành chữ trong vùng: đúng với Excel và Google Sheets."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý ô kiểm phải so với nguồn độc lập được dạy rõ qua callout, aiLab và scenario lỗi số dán thành chữ, và chart hòa vốn có tham số người học chỉnh được.",
+  "giong_van": "Câu ngắn, cụ thể, tự nhiên; thân bài mỏng với một heading duy nhất và vài câu lặp giữa lead, keyIdea, closing."
+}

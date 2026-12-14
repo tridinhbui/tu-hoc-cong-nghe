@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "tra-loi-khach-hoi-gia-luc-nua-dem",
+    "where": "quiz[1].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lời giải của chính câu chấm sai phương án 3 nhưng câu cuối lại viết 'Không có con số nào cũng được', tức thừa nhận phương án nhiễu chấp nhận được. Phương án 3 cũng không vi phạm nguyên tắc bài dạy (keyTakeaways[2], closing[1]: không đưa cho AI thứ không được nói ra) - không đưa số nào thì càng không lộ mức chốt. Người hiểu bài chọn phương án 3 bị chấm sai rồi đọc lời giải bảo 'cũng được'. Phương án 0 tốt hơn, nhưng đây là khác biệt mức độ, không phải đúng/sai; lời giải tự phá câu hỏi.",
+    "bang_chung": "quiz[1].explanation kết bằng: 'Không có con số nào cũng được, nhưng mẫu sẽ kém cụ thể hơn khi thử soát.' Nguyên tắc bài: keyTakeaways[2] 'Không đưa cho AI con số bạn không được phép nói ra.' - phương án 3 thoả nguyên tắc này."
+  },
+  {
+    "slug": "mini-tin-dang-va-loat-tin-nhan-tra-loi",
+    "where": "quiz[3].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Cụm 'khuôn yêu cầu' đúng là chỉ xuất hiện nguyên chữ ở keyTakeaways[4], nhưng ý dùng lại cách làm và chỉ thay phần riêng của từng căn có trong thân bài: whyItMatters 'tuần sau có căn mới bạn chỉ việc chạy lại đúng các bước đó', feynman oneLiner 'lần sau bạn chỉ thay bản vẽ' (bản vẽ = ghi chú xác nhận), comparison 'Căn sau chỉ thay ghi chú', và bản thân sections[5] là bài tập lắp yêu cầu. 'Chỉ thay ghi chú' ủng hộ đáp án (giữ khuôn, ghi chú riêng làm mới) chứ không ủng hộ nhiễu 1 - nhiễu 1 giữ toàn bộ bộ cũ và chỉ đổi tên đường, giá, tức giữ lại ghi chú cũ, đúng điều scenario sections[8] cảnh báo (chi tiết lệch như máy lạnh). Lời buộc đọc 'Căn sau chỉ thay ghi chú' ngược nghĩa.",
+    "bang_chung": "sections[7].left.text: 'Căn sau chỉ thay ghi chú.'; sections[1].oneLiner: 'lần sau bạn chỉ thay bản vẽ'; whyItMatters: 'chỉ việc chạy lại đúng các bước đó'."
+  },
+  {
+    "slug": "so-sanh-hai-khu-vuc-bang-so-lieu-that",
+    "where": "sections[6].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phản hồi 'tốt' (đủ ba phần đúng, gồm 'Chỉ trình bày lại số đã đưa, không thêm số nào khác') chứa giá trung bình 62 và 55 triệu/m² và 'diện tích thường gặp' - đều là số AI tự tính/tóm từ 12 căn, không phải ô có sẵn trong sổ (sổ ghi giá rao, diện tích, ngày từng căn: sections[4]). Vậy mà dòng cuối tự nhận 'Mọi ô đều lấy từ sổ ghi của bạn'. Điều này mâu thuẫn với quiz[2] của chính bài: con số AI trả về mà sổ chưa tính ra thì phải tự bấm lại. Mẫu 'đúng' trình bày số phái sinh như số gốc và không nhắc kiểm. Hạ xuống Medium vì số trung bình vẫn truy ngược được về sổ (tính lại được), và closing[1] vẫn nhắc 'chỉ đáng tin ở những ô bạn kiểm được'; lỗi là ở câu tự nhận và thiếu nhắc kiểm, không phải dạy sai nguyên tắc.",
+    "bang_chung": "responses[0]: 'Giá rao trung bình: Phường A 62 triệu/m²... Mọi ô đều lấy từ sổ ghi của bạn.' quiz[2]: 'ghi phường B rẻ hơn khoảng 8% trong khi sổ của bạn chưa tính ra' -> đáp án 'Tự bấm lại phép tính từ sổ ghi'. Cùng loại số phái sinh: (62-55)/62 ≈ 11,3% là phép tính AI, 62/55 trung bình cũng vậy."
+  },
+  {
+    "slug": "so-sanh-hai-khu-vuc-bang-so-lieu-that",
+    "where": "sections[6].parts[0].options[2].feedback",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Khẳng định 'AI... sẽ trả lời như thể đã tra, còn con số thì không ai kiểm được' sai với các trợ lý có tìm kiếm web (ChatGPT search, Gemini, Copilot, Perplexity), vốn thật sự tra và kèm đường dẫn nguồn để kiểm. Phương án vẫn đúng là kém (giá rao gom từ trang tin đăng không rõ ngày/mẫu, không phải sổ của bạn), nên đáp án của khối không sai; chỉ lý do trong feedback bị đơn giản hoá quá mức và có thể làm người học dùng công cụ có tìm kiếm mất tin vào bài. Không phải High vì chọn lựa đúng/sai của khối không đổi. Lưu ý: hạn mức WebSearch của lượt đã hết nên không tra lại được trong lượt này; bằng chứng dựa trên thông báo ra mắt ChatGPT search của OpenAI (10/2024).",
+    "bang_chung": "https://openai.com/index/introducing-chatgpt-search/ - ChatGPT search trả lời kèm 'links to relevant web sources' (không fetch lại được trong lượt này do hết hạn mức tìm kiếm)."
+  }
+]

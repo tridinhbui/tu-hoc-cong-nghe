@@ -1,0 +1,134 @@
+{
+  "slug": "loi-va-ngoai-le-trong-javascript",
+  "id": 228,
+  "unit": "L017-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì tới lúc hàm đó chạy thì khối bắt lỗi đã kết thúc từ lâu rồi",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi nói \"hàm bất đồng bộ\" (cách gọi thường dùng cho async function). Với async function, thân hàm chạy ĐỒNG BỘ ngay trong try cho tới await đầu tiên; lỗi vẫn thoát vì nó thành promise bị từ chối, không phải vì try đã kết thúc. Đã chạy: async function ném lỗi trước mọi await, gọi trong try mà không await → không bị bắt, ra unhandledRejection. Đáp án chỉ đúng cho hàm gọi lại kiểu setTimeout, nên dạy sai mô hình cho đúng thứ bài 230 sắp dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"lỗi trong hàm gọi lại của setTimeout\" cho khớp đáp án; hoặc giữ async function và đổi đáp án sang \"lỗi thành promise bị từ chối, try chỉ bắt được khi có await\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Nhận mọi lỗi không được bắt ở đâu cả, để ghi lại và gửi về máy chủ",
+      "loai": "ky-thuat",
+      "vi_sao": "Bộ bắt lỗi toàn cục (sự kiện error của window) KHÔNG nhận promise bị từ chối mà không ai bắt - cần thêm unhandledrejection; lỗi từ script khác nguồn chỉ ra \"Script error.\" không chi tiết. Bài không bao giờ nêu tên API, nên người học làm theo summary.action sẽ gắn một bộ bắt và bỏ sót đúng loại lỗi bất đồng bộ mà bài này cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code ngắn sau khối thực hành cuối: window.addEventListener(\"error\", …) và window.addEventListener(\"unhandledrejection\", …), nói rõ cái thứ hai cho promise; sửa \"mọi lỗi\" trong quiz, list và flow.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì lỗi bất đồng bộ được trình duyệt xử lý riêng và không lan lên tầng gọi",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này mô tả đúng hệ quả: lỗi trong hàm gọi lại được trình duyệt báo như lỗi chưa bắt và không lan về đoạn mã đã đặt hẹn giờ. Người hiểu bài có thể bảo vệ nó; nó chỉ khác đáp án ở chỗ nêu hệ quả thay vì nguyên nhân.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thành một nhầm lẫn thật, ví dụ \"Vì try/catch chỉ bắt lỗi ném ra trong cùng một tệp\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Ném, bắt, và dọn dẹp",
+      "loai": "ma",
+      "vi_sao": "Caption tả lại mã, không nêu đầu ra (5 / RangeError: Không chia được cho 0 / finally luôn chạy) và không nói vì sao. Mã đặt ngay sau phần \"Cái bẫy của bất đồng bộ\" nhưng chỉ minh hoạ try đồng bộ; không đoạn mã nào cho thấy lỗi trong setTimeout thoát khỏi try.",
+      "nguon": null,
+      "de_xuat": "Ghi đầu ra bằng chú thích // → cạnh từng console.log; caption nói \"dòng sau lỗi không chạy, finally vẫn chạy\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Ném một giá trị không phải đối tượng lỗi có vấn đề gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có code và exercise nhưng không câu quiz nào đọc mã; câu về bất đồng bộ là chỗ tự nhiên cho \"đoạn này in ra gì\" (try quanh setTimeout).",
+      "nguon": null,
+      "de_xuat": "Thêm câu đọc mã: try { setTimeout(() => { throw … }) } catch … - dòng nào in ra?",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Một chương trình dòng lệnh gặp lỗi thì dừng và in lỗi ra ngay trước mặt bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn sections[2]; explanation câu mở đầu, flow và realWorldExample cũng kể lại cùng ý \"nút chết, người dùng bỏ đi, bạn không nhận được báo cáo\"; whyItMatters và lead trùng câu \"chỉ dừng đoạn mã đang chạy chứ không dừng cả trang\".",
+      "nguon": null,
+      "de_xuat": "Cho quiz explanation dạy thêm điều mới (vì sao trang không dừng: mỗi sự kiện là một tác vụ riêng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "vì máy của bạn có mạng tốt, trình duyệt mới và dữ liệu sạch",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ Anh bị dịch tự chế suốt bài: \"dấu vết ngăn xếp\" (stack trace), \"bảng điều khiển\" (console), \"khối bắt lỗi\" (try/catch), \"bộ bắt lỗi toàn cục\" (window.onerror) - người học không tìm được tài liệu theo các từ này.",
+      "nguon": null,
+      "de_xuat": "Giữ console, stack trace, try/catch, kèm giải nghĩa lần đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "lý do người ta chuyển sang cú pháp bất đồng bộ hiện đại ở bài sau",
+      "loai": "bien-tap",
+      "vi_sao": "Bài sau (229) là vòng lặp sự kiện; cú pháp chờ ở bài 230 (promise-va-cu-phap-cho). quiz[2].explanation cũng nói \"Cú pháp chờ ở bài sau\".",
+      "nguon": null,
+      "de_xuat": "Viết \"ở hai bài tới\" hoặc \"sau bài về vòng lặp sự kiện\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In 5, \"RangeError: Không chia được cho 0\", \"finally luôn chạy\" - đúng như mã gợi ý, nhưng đầu ra không được ghi trong bài."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In \"Tổng: 175\\nDòng lỗi: 2,4\"."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như dự kiến: \"Tổng: 100 / Dòng lỗi: ?\"."
+    },
+    {
+      "where": "quiz[2]",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử: async function ném trước await, gọi trong try không await → không bị bắt, ra unhandledRejection dù thân hàm chạy trong lúc try còn hiệu lực; setTimeout ném → uncaughtException."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bộ bắt lỗi toàn cục nhận mọi lỗi không được bắt - cần nói rõ error so với unhandledrejection trong trình duyệt hiện hành"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập try/catch đặt trong vòng lặp gắn đúng với scenario nhập CSV, và starter trượt đúng vì try bọc ngoài vòng lặp.",
+  "giong_van": "Giọng gần gũi, câu ngắn, nhưng thuật ngữ bị dịch hết sang tiếng Việt và cùng một câu chuyện \"nút chết\" kể lại ở năm trường."
+}

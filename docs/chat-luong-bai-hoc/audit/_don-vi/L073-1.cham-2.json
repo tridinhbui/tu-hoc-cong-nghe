@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "marketing-voi-ai-bat-dau-tu-dau",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Đúng và có bài soát bản nháp (aiLab) cụ thể, nhưng thân bài rất mỏng: vì sao AI viết chung chung và tự điền số chỉ được nêu, không giải thích cơ chế; ý 'AI không biết khách' và 'ba câu mô tả khách' lặp ở năm sáu trường, bảng feynman lại nói 'AI giúp phác hoạ chân dung khách'. Quiz thiên về lẽ thường, vài nhiễu yếu ('Tăng lên 20.000 cho ấn tượng', 'Giữ nguyên, AI chỉ viết điều đúng')."
+  }
+]

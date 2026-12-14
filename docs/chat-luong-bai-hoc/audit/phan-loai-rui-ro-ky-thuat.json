@@ -1,0 +1,168 @@
+{
+  "slug": "phan-loai-rui-ro-ky-thuat",
+  "id": 1029,
+  "unit": "L041-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 1,
+    "T6": 2
+  },
+  "total": 41.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[8].nodes.b.text",
+      "quote": "Không còn, nên đây là rủi ro phụ thuộc.",
+      "loai": "dap-an",
+      "vi_sao": "Nhánh \"good\" của scenario xếp sự cố \"đối tác đổi định dạng ngày\" vào rủi ro phụ thuộc, trong khi chính bài - exercise sections[6] (\"Đối tác đổi ngày từ chuỗi sang số -> giao diện\"), flow sections[7] (\"Gọi đúng tên: rủi ro giao diện\") và realWorldExample - xếp đúng tình huống này là rủi ro giao diện. Scenario còn không có lựa chọn \"giao diện\" nào ở nút s, nên người học làm đúng theo exercise không chọn được đáp án mà bài dạy; công cụ ở nút d (\"hợp đồng dữ liệu ở biên\") lại là công cụ của nhóm giao diện. Lời giải mâu thuẫn với chính nội dung chính của bài.",
+      "nguon": null,
+      "de_xuat": "Thêm lựa chọn \"Rủi ro giao diện, vì hai bên hiểu khác nhau về dữ liệu trao đổi\" ở nút s làm nhánh đúng; đổi nhánh \"phụ thuộc\" thành nhánh sai có phản hồi giải thích vì sao gần đúng nhưng chọn sai công cụ (ghim phiên bản không giải quyết việc hai bên hiểu khác dữ liệu).",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s.choices[1].label",
+      "quote": "Rủi ro phụ thuộc, vì nguồn gây lỗi nằm ngoài đội",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai nhóm \"phụ thuộc\" (thứ bên ngoài đổi) và \"giao diện\" (hai bên hiểu khác dữ liệu) chồng lấn: đối tác đổi định dạng vừa là bên ngoài đổi vừa là hiểu khác dữ liệu. Bài không nêu tiêu chí phân biệt hai nhóm khi cả hai cùng đúng, nên chính tác giả xếp cùng một case vào hai nhóm khác nhau ở hai khối.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài nói ranh giới: phụ thuộc là thứ đội dùng mà không sở hữu hợp đồng (thư viện, dịch vụ đám mây); giao diện là dữ liệu trao đổi theo một thoả thuận giữa hai đội mà chưa ai viết ra.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba cách kia đều có ích và đều không lặp lại được một cách đáng tin.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Công cụ đúng cho rủi ro phụ thuộc là gì?\" không giới hạn \"quan trọng nhất\", mà lời giải tự nhận ba phương án kia đều có ích. Hơn nữa phương án \"Tăng độ phủ kiểm thử cho những phần mã có gọi tới thư viện bên ngoài đó\" gần như là điều chính `explanation` câu mở đầu khuyên (\"chạy kiểm thử với bản mới trước khi nâng\"), và \"Giảm số lượng thư viện bên ngoài\" là cách giảm rủi ro phụ thuộc chuẩn. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Công cụ nào biến việc nâng phiên bản thành một quyết định có chủ ý?\" hoặc thay hai nhiễu bằng sai lầm thật (vd. \"Thêm try/except quanh lời gọi thư viện\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lợi ích kia đều có thật và đều là phần thưởng phụ.",
+      "loai": "quiz",
+      "vi_sao": "Câu \"Vì sao xử lý theo nhóm ... đáng hơn\" không giới hạn, lời giải tự nhận ba phương án kia đều là lợi ích có thật - người hiểu bài bảo vệ được chúng như lý do đúng. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Lợi ích nào là lý do xử lý theo nhóm làm số sự cố giảm?\" hoặc thay nhiễu bằng nhận định sai (vd. \"Vì nó sửa được nhiều dòng mã hơn trong một lần\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.text",
+      "quote": "Nhanh, đóng được sự cố, và không đổi gì về xác suất nó xảy ra lần nữa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: sửa đúng dòng có loại bỏ chính trường hợp đó (practicePrompt còn nói \"không cái nào lặp lại y hệt\"). Điều bài muốn nói là không đổi xác suất của *lớp* sự cố cùng nguyên nhân. Cách nói này cũng làm practicePrompt khoá \"Khoảng 12\" trong khi \"Ít hơn 12\" bảo vệ được nếu một phần trong 12 sự cố là lỗi mã nguồn thật đã được sửa bằng kiểm thử.",
+      "nguon": null,
+      "de_xuat": "Viết \"không đổi xác suất của những sự cố cùng nguyên nhân nhưng khác hình dạng\"; trong practicePrompt thêm giả định \"cả 12 đều sửa theo triệu chứng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "Còn xảy ra khi bên ngoài đứng yên thì thuộc mã nguồn hoặc vận hành; không còn thì thuộc phụ thuộc hoặc giao diện.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài cho sẵn toàn bộ quy tắc và ba cờ boolean đã được phân loại hộ, nên bài tập chỉ là chép quy tắc thành if/else; người học không phải quyết định dấu hiệu nào của sự cố ứng với nhóm nào - đúng kỹ năng bài dạy.",
+      "nguon": null,
+      "de_xuat": "Cho mô tả sự cố dạng chuỗi và để người học tự gán ba dấu hiệu, hoặc thêm một ca chồng lấn phụ thuộc/giao diện mà người học phải lý giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn nhóm",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading, và là nhãn chứ không phải mệnh đề; mọi khối sau (list, paragraph, callout, comparison, exercise, flow, scenario) nằm dưới một heading nên đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước sections[3] (\"Nhóm hay bị xếp nhầm nhất trông như lỗi mã\") và trước sections[5] (\"Sửa triệu chứng đóng sự cố, sửa theo nhóm giảm số sự cố\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Triệu chứng của nó luôn hiện ra ở một bên như một lỗi mã: mã của bạn vỡ khi gặp dữ liệu lạ.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"nhóm thứ tư hay bị xếp nhầm vì triệu chứng như lỗi mã\" xuất hiện ở sections[3], quiz[0].explanation, keyTakeaways[1], summary.commonMistake và realWorldExample; \"Tên gọi quyết định công cụ, và công cụ quyết định lần sau có lặp lại không\" lặp gần nguyên văn ở explanation, keyTakeaways[0] và closing[0].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyTakeaways để thêm góc nhìn mới thay vì chép lại câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Nhóm rủi ro nào hay bị xếp nhầm nhất?",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định thực nghiệm (\"hay bị xếp nhầm nhất\") không có nguồn hay dữ liệu; quiz chấm điểm một nhận định chủ quan.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu hỏi cơ chế: \"Vì sao rủi ro giao diện dễ bị xếp thành lỗi mã?\"",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Sự cố thứ tư cùng một nguyên nhân",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample là tình huống giả định, không phải ví dụ thật, và không nói là minh hoạ; nó cũng trùng nội dung scenario và quiz[2].",
+      "nguon": null,
+      "de_xuat": "Ghi rõ là tình huống minh hoạ, hoặc thay bằng một sự cố công khai thật (vd. sự cố gỡ gói left-pad 2016 cho rủi ro phụ thuộc).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:explanation",
+      "quote": "Calling it code risk leads to the fix being read more carefully",
+      "loai": "ban-dich",
+      "vi_sao": "Dịch lệch nghĩa: bản Việt nói cách xử lý là \"đọc kỹ hơn\" (ghi chú phát hành); bản EN thành \"the fix being read more carefully\", nghe như đọc lại bản sửa.",
+      "nguon": null,
+      "de_xuat": "Viết \"Calling it code risk leads to the fix \"read more carefully next time\", which cannot be repeated reliably.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in mọi dòng là \"mã nguồn\", trượt expectedOutput như yêu cầu."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng 4 dòng expectedOutput."
+    },
+    {
+      "where": "en:sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt: mọi dòng \"code\"."
+    },
+    {
+      "where": "en:sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput bản EN."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "\"Nhóm thứ tư là nhóm hay bị xếp nhầm nhất\" - có dữ liệu hay khung phân loại công khai nào ủng hộ, hay chỉ là nhận định của tác giả?",
+    "\"Phần lớn sự cố lặp lại là sự cố đã được xử lý đúng cách cho một loại rủi ro khác.\" (whyItMatters) - khẳng định định lượng không nguồn."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu hỏi tách nhóm \"nếu mọi thứ bên ngoài đứng yên thì sự cố còn xảy ra không\" là một công cụ chẩn đoán cụ thể, dùng xuyên suốt và có flow minh hoạ từng bước.",
+  "giong_van": "Câu ngắn, tự nhiên, ít thuật ngữ dịch tự chế; nhưng chỉ một heading nhãn và nhiều câu lặp nguyên văn giữa các trường."
+}

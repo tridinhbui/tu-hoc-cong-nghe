@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "thuat-toan-tham-lam",
+    "where": "sections[13].nodes.patch.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã chạy tham lam và quy hoạch động cho bộ 1, 3, 4: với 12, tham lam ra 4+4+4 = 3 tờ, bằng tối ưu (tối đa hai tờ chỉ được 8). Vậy 'số mười hai cũng sai' là sai số học. Ý chung của câu ('rồi đến những số khác') vẫn đúng, vì 10, 14, 18... sai thật. Lỗi nằm trong văn bản một nhánh kết cục xấu của scenario, nên tác động hẹp hơn mức High: chỉ cần đổi 12 thành 10 hoặc 14.",
+    "bang_chung": "python3, đếm tờ theo tham lam so với DP, bộ [1,3,4], n=1..30: các ca lệch (n, tham lam, tối ưu) = (6,3,2), (10,4,3), (14,5,4), (18,6,5), (22,7,6), (26,8,7), (30,9,8). n=12: tham lam 3, tối ưu 3."
+  },
+  {
+    "slug": "thuat-toan-trong-phong-van-va-cong-viec",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu ngay trước trong cùng callout nói 'Một trăm dòng dữ liệu thành một trăm lượt gọi mạng', tức tuyến tính. Scenario của chính bài (nút may_chu) viết 'số đơn tăng gấp mười thì số lượt gọi cũng tăng gấp mười'. Vậy gán lỗi này cho khái niệm 'vòng lặp lồng nhau là bậc hai' là gán sai khái niệm: ở đây chỉ có một vòng lặp, và chi phí lớn là hằng số độ trễ mạng nhân với n. Bài 251 dạy đúng ý 'vòng lồng nhau nhân số lần'. Bài bai-toan-n-cong-mot gọi đúng tên lỗi là 'một trăm truy vấn thay vì một'. Hạ xuống Medium vì phần còn lại của bài (callout, scenario, feynman) mô tả đúng cơ chế n lượt gọi, nên chỉ có câu kết luận về khái niệm bị sai.",
+    "bang_chung": "Callout: 'Một trăm dòng dữ liệu thành một trăm lượt gọi mạng'. Scenario may_chu: 'số đơn tăng gấp mười thì số lượt gọi cũng tăng gấp mười'. bai-toan-n-cong-mot.json, tiêu đề: 'một trăm truy vấn thay vì một'."
+  },
+  {
+    "slug": "thuat-toan-trong-phong-van-va-cong-viec",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đây là bản lặp gần như nguyên văn của sections[3], nên sai cùng một chỗ. Mô tả nói truy vấn nằm trong MỘT vòng lặp, một trăm dòng thành một trăm lượt gọi mạng: số lượt gọi tuyến tính theo n, không phải bậc hai. Khái niệm được nêu ('vòng lặp lồng nhau là bậc hai') không khớp với lỗi được mô tả. Mức độ giống mục trên.",
+    "bang_chung": "realWorldExample.description: 'Một trăm dòng dữ liệu thành một trăm lượt gọi mạng.' liền trước 'vòng lặp lồng nhau là bậc hai'."
+  }
+]

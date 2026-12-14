@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "tra-loi-khach-hoi-gia-luc-nua-dem",
+    "where": "quiz[1].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Explanation của chính câu này viết 'Không có con số nào cũng được', tức là thừa nhận nhận định trong phương án nhiễu (vốn cũng kết bằng 'cũng được') là đúng. Phương án đó không vi phạm nguyên tắc của bài ('Không đưa cho AI thứ bạn không được nói ra', closing + keyTakeaways[2]). Nên nhiễu này không phải một lỗi người học hay mắc (vi phạm rule 3), và người chọn nó lại được đọc một lời giải xác nhận mình đúng. Hạ xuống Medium vì chữ 'nên' và aiLab (chỉ đưa giá rao là phương án good) vẫn làm cho đáp án được khoá là lựa chọn tốt nhất duy nhất; người hiểu bài vẫn chọn đúng, chỉ là phương án nhiễu bị lời giải tự vô hiệu hoá.",
+    "bang_chung": "quiz[1].explanation: 'Không có con số nào cũng được, nhưng mẫu sẽ kém cụ thể hơn khi thử soát.' Phương án [3]: '...tự điền giá vào sau cũng được vì nó chỉ viết mẫu'. sections[5] aiLab: phương án good 'Chỉ giá đang rao là 3,2 tỷ.'"
+  },
+  {
+    "slug": "mini-tin-dang-va-loat-tin-nhan-tra-loi",
+    "where": "quiz[3].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Từ 'khuôn yêu cầu' không xuất hiện trong thân bài, nhưng ý dùng lại cách làm và chỉ thay dữ liệu của từng căn thì được dạy nhiều lần: feynman oneLiner 'lần sau bạn chỉ thay bản vẽ' (bản vẽ = ghi chú xác nhận), comparison 'Căn sau chỉ thay ghi chú', whyItMatters 'tuần sau có căn mới bạn chỉ việc chạy lại đúng các bước đó', và sections[5] là một aiLab 'Lắp yêu cầu', tức chính cái khuôn yêu cầu. 'Chỉ thay ghi chú' đúng là đáp án được khoá (khuôn với chỗ ghi chú để trống, rồi điền ghi chú mới), chứ không phải phương án nhiễu 'Toàn bộ bộ cũ, rồi chỉ đổi tên đường và giá'. Phương án nhiễu sửa văn bản đầu ra cũ, còn bài dạy thay cả ghi chú nguồn rồi dựng lại. keyTakeaways[4] cũng thuộc bài học và nói thẳng ý này. Người hiểu bài suy ra được đáp án, và không phương án nào khác bảo vệ được.",
+    "bang_chung": "sections[1].oneLiner: 'Mọi thứ trong hộp dựa trên cùng một bản vẽ; lần sau bạn chỉ thay bản vẽ.' sections[1].rows[0]: Nền tảng = 'Ghi chú xác nhận của chủ nhà'. sections[7].left.text: 'Căn sau chỉ thay ghi chú.' sections[5].title: 'Lắp yêu cầu soạn mẫu trả lời...'"
+  },
+  {
+    "slug": "so-sanh-hai-khu-vuc-bang-so-lieu-that",
+    "where": "sections[6].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Người học vừa chọn 'Chỉ trình bày lại số đã đưa, không thêm số nào khác'. Thế mà câu trả lời mẫu tốt lại đưa ra hai số trung bình mỗi m² (62 và 55 triệu/m²) và hai khoảng diện tích 'thường gặp'. Sổ được dán vào chỉ có giá rao, diện tích và ngày của từng căn, nên đây là số AI tự tính, rồi AI tự nhận 'Mọi ô đều lấy từ sổ ghi của bạn'. Điều này mâu thuẫn trực tiếp với quiz[2]: một số mà sổ chưa tính ra thì tự bấm lại, không truy được thì gạch. Nó cũng là kiểu AI tự xác nhận mà chặng này dạy là không thay được việc soát, và trái với bài 8 cùng chặng ('AI dễ chia lẫn'). Hạ xuống Medium vì các số trung bình này suy ra được từ sổ, và list sections[4] có ngụ ý cần chia ra giá/m², nên đây không phải số bịa. Lỗi nằm ở chỗ mẫu 'tốt' không nhắc người học tự bấm lại, còn câu tự chứng nhận thì dạy sai.",
+    "bang_chung": "Tham số nguồn ở aiLab: 'giá rao, diện tích, ngày ghi' (không có số trung bình). Câu trả lời tốt: 'Giá rao trung bình: Phường A 62 triệu/m², Phường B 55 triệu/m²' và 'Mọi ô đều lấy từ sổ ghi của bạn'. quiz[2].correct: 'Tự bấm lại phép tính từ sổ ghi, số nào không ra thì gạch'. Tự tính: 1 - 55/62 = 11,3%, tức là chính những số trung bình này sinh ra các tỷ lệ mà quiz[2] bắt phải kiểm."
+  },
+  {
+    "slug": "so-sanh-hai-khu-vuc-bang-so-lieu-that",
+    "where": "sections[6].parts[0].options[2].feedback",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu 'nó sẽ trả lời như thể đã tra' sai với những trợ lý có tìm kiếm web, mà đó là chức năng phổ biến: ChatGPT Search, Gemini, Copilot, Perplexity đều thật sự tra và đính kèm đường dẫn. Khi có đường dẫn thì cũng không đúng là 'không ai kiểm được'. Bài không hề báo trước giới hạn của phép đơn giản hoá này. Hạ xuống Low vì đây là phần phản hồi cho một phương án vốn sai và vẫn sai. Chọn nó vẫn là bỏ sổ ghi riêng, có diện tích và ngày ghi theo đúng tiêu chí, để lấy số gom từ nguồn không rõ. Vế 'AI không tự đi đo giúp bạn' thì đúng. Nguyên tắc chính của bài không bị ảnh hưởng, chỉ có lý do đưa ra là đơn giản hoá quá mức.",
+    "bang_chung": "https://openai.com/index/introducing-chatgpt-search/ (OpenAI công bố ChatGPT tìm kiếm web và kèm liên kết nguồn, 10/2024). Feedback: 'nó sẽ trả lời như thể đã tra, còn con số thì không ai kiểm được'. whyItMatters: 'số liệu là thứ nó đoán' (nói tuyệt đối)."
+  }
+]

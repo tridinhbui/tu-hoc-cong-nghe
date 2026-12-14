@@ -1,0 +1,163 @@
+{
+  "slug": "case-hai-cach-do-do-kha-dung",
+  "id": 1037,
+  "unit": "L042-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba điều kia cũng đúng và đáng chú ý",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Đo theo thời gian có điểm mù gì?' không giới hạn ('lớn nhất'), mà lời giải tự nhận ba phương án nhiễu cũng đúng: người hiểu bài chọn 'phụ thuộc tần suất kiểm tra' hay 'không phân biệt hỏng hoàn toàn với chạy chậm' vẫn bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Thêm 'lớn nhất' vào câu hỏi, hoặc viết lại ba nhiễu thành sai lầm thật (vd. 'Nó cho con số thấp hơn đo theo request').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Khách hàng kiểm được thời gian bằng công cụ bên ngoài; đếm request thì phải tin số liệu của nhà cung cấp.",
+      "loai": "nguon",
+      "vi_sao": "Bài dạy như sự thật rằng cam kết dịch vụ thường viết theo thời gian và kiểm chứng độc lập được. Nhiều SLA đám mây lớn (theo hiểu biết của tôi, vd. lưu trữ đối tượng) tính 'uptime' từ tỷ lệ request lỗi trong từng khung 5 phút, đo bằng số liệu của nhà cung cấp; nếu đúng thì đáp án và keyTakeaways[2] đều lệch.",
+      "nguon": null,
+      "de_xuat": "Tra SLA của vài nhà cung cấp lớn; nếu phần lớn là theo request hoặc lai, sửa keyTakeaways[2], quiz[1] và câu mở đầu, nêu rõ 'tuỳ hợp đồng'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Cả hai, để đội thấy được sự khác biệt giữa hai cách đo",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: chính quiz[3] nói khoảng cách giữa hai con số 'là thông tin', và application bảo tính cả hai cách. Báo cả hai cho đội sản phẩm là cách người hiểu bài bảo vệ được; lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật (vd. 'Theo thời gian, vì đội sản phẩm cần cùng con số với hợp đồng') hoặc hỏi 'con số nào dùng làm mục tiêu chính'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Theo thời gian, vì đó là cách các cam kết dịch vụ thường quy định",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu không nói đo để làm gì, trong khi sections[4] dạy dùng cách đo theo thời gian cho hợp đồng; nhiễu này đúng trong bối cảnh hợp đồng.",
+      "nguon": null,
+      "de_xuat": "Thêm mục đích vào câu hỏi: 'để biết bao nhiêu người bị ảnh hưởng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].left.text",
+      "quote": "thì phần lớn người dùng hoạt động đã gặp lỗi ít nhất một lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mạnh: 43 phút hỏng giờ cao điểm chỉ chạm người dùng hoạt động trong đúng những phút đó; 'phần lớn' không suy ra được nếu không có giả định về hành vi.",
+      "nguon": null,
+      "de_xuat": "Viết 'có thể có rất nhiều người dùng đã gặp lỗi' hoặc nêu giả định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Đo theo request gần với số người thật sự gặp lỗi hơn.",
+      "loai": "su-pham",
+      "vi_sao": "Bài đồng nhất request với người dùng mà không nói giới hạn: client tự thử lại làm phồng số request lỗi, người dùng nặng chiếm nhiều request. Rubric T1/T2 yêu cầu nói rõ giới hạn của mô hình.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn: request ≠ người dùng, retry làm lệch số; khi nào cần đếm theo người dùng/phiên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "Dùng cách đo theo thời gian khi đọc và viết hợp đồng - đó là ngôn ngữ của cam kết.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; comparison và list là hai khối liệt kê đứng liền nhau không có đoạn nối (chuẩn mục 2 luật 1), mạch bài không đọc ra được từ heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước list ('Mỗi con số trả lời một người hỏi') và một paragraph nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Đếm cả hỏng một phần, vì đó mới là dạng sự cố phổ biến nhất.",
+      "loai": "su-pham",
+      "vi_sao": "Hỏng một phần được hỏi ở quiz[2] và là nhánh trong scenario nhưng thân bài chỉ nêu một dòng, không giải thích cách đếm (request lỗi/chậm có tính là lỗi không, ngưỡng độ trễ).",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph ngắn về cách định nghĩa request 'tốt' (lỗi, quá ngưỡng độ trễ) với ví dụ 5% lỗi trong hai giờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "nhưng chỉ khả năng đầu giải thích được vì sao một con số đẹp lại đi cùng nhiều phàn nàn",
+      "loai": "quiz",
+      "vi_sao": "Sai: phương án 'Vấn đề nằm ở tốc độ' cũng giải thích được con số đẹp đi cùng phàn nàn (chạy chậm không bị tính là hỏng). Ngoài ra gọi phương án theo vị trí 'khả năng đầu' (practicePrompt không bị đảo nên chỉ Low về mặt này).",
+      "nguon": null,
+      "de_xuat": "Bỏ khẳng định 'chỉ', nói phương án đầu khả dĩ nhất vì kiểm được ngay bằng tính lại theo request; gọi phương án bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Đo theo thời gian coi mọi phút như nhau, còn lưu lượng thì không.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'coi mọi phút như nhau' lặp ở explanation, sections[2], keyTakeaways[0], quiz[0] và scenario; các trường sau không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways[0] hoặc closing để thêm hệ quả mới (vd. cách đo nào bị ảnh hưởng bởi thời điểm sự cố).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "Khung cao điểm chiếm một phần mười thời gian nhưng gần một nửa số request.",
+      "loai": "ky-thuat",
+      "vi_sao": "1000/1900 = 52,6%, tức hơn một nửa chứ không phải 'gần một nửa'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'hơn một nửa số request'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 90.0% / 90.0%, trượt như dự kiến."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 90.0% / 73.7%, khớp expectedOutput (1400/1900)."
+    },
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính tay: x=1 hai đường trùng (99%), x=10 theo request 90,8%; không NaN trong miền tham số."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Cam kết dịch vụ thường viết theo thời gian - biết điều đó khi đọc hợp đồng. — SLA của các nhà cung cấp đám mây lớn hiện (2026-11) tính theo phút hỏng hay theo tỷ lệ request lỗi trong khung 5 phút?",
+    "Khách hàng kiểm được thời gian bằng công cụ bên ngoài; đếm request thì phải tin số liệu của nhà cung cấp. — SLA thực tế có dựa vào đo của khách hàng hay của nhà cung cấp?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python và biểu đồ cho thấy đúng cơ chế: cùng một sự cố, khung đông kéo con số theo request xuống xa con số theo thời gian.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ 'request'; nhưng chỉ một heading nên đọc như một ghi chú dài hơn là một mạch lập luận."
+}

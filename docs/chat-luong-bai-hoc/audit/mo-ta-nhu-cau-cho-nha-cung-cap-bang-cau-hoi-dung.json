@@ -1,0 +1,117 @@
+{
+  "slug": "mo-ta-nhu-cau-cho-nha-cung-cap-bang-cau-hoi-dung",
+  "id": 2583,
+  "unit": "L140-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Hỏi \"bên anh có an toàn không\" chỉ nhận được \"rất an toàn\".",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bộ phần thân dạy chỉ có một heading và một paragraph; cơ chế 'vì sao mô tả cụ thể sinh câu hỏi cụ thể' chỉ được nói ở explanation câu mở đầu, không được giải thích trong thân bài. Mức 2 của T2: trực giác có, cơ chế chỉ nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading-mệnh đề và 2 paragraph: AI suy câu hỏi từ ngữ cảnh được cho; thiếu ngữ cảnh thì nó trả câu trung bình của mọi nhà cung cấp; minh hoạ bằng cùng một prompt trước/sau khi thêm loại dữ liệu và nỗi lo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "Giữ danh sách này, bài sau dùng để so nhà cung cấp.",
+      "loai": "su-pham",
+      "vi_sao": "Bài sau (2584, du-an-nho-dua-mot-trang-tinh-len-mang-thu-nghiem) là dự án đưa trang tĩnh lên mạng, không dùng danh sách câu hỏi hay so nhà cung cấp. Lời hẹn nối bài sai.",
+      "nguon": null,
+      "de_xuat": "Sửa thành lời nối đúng nội dung bài sau, hoặc bỏ câu hẹn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Logo và màu sắc thương hiệu mà sản phẩm đang dùng",
+      "loai": "quiz",
+      "vi_sao": "Hai trong ba nhiễu (logo/màu sắc, lời chào/cảm ơn) không phải sai lầm người học thật sự mắc khi viết mô tả cho AI; bị loại ngay, câu hỏi thành chọn một trong hai (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật: 'Danh sách tính năng mong muốn thật chi tiết' hoặc 'Tên các nhà cung cấp đang cân nhắc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì bảng làm báo cáo dài hơn và trông chuyên nghiệp hơn",
+      "loai": "quiz",
+      "vi_sao": "Quiz chủ yếu kiểm tra nhắc lại các bước trong flow; nhiều nhiễu yếu (bảng 'trông chuyên nghiệp', 'máy tính đã tự chọn giúp'), không có câu chẩn đoán một prompt/bản mô tả cụ thể thiếu gì.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu cho sẵn một bản mô tả nửa trang và hỏi nó thiếu thành phần nào khiến câu hỏi của AI chung chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "lead",
+      "quote": "Bạn sắp gặp một nhà cung cấp và biết mình sẽ gật đầu nhiều hơn là hỏi.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'gật đầu thay vì hỏi' lặp giữa whyItMatters và lead; summary.keyIdea, keyTakeaways[0] và closing[0] lại cùng nói 'nói rõ nhu cầu thì câu hỏi mới đúng' mà không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới, ví dụ hệ quả khi đối chiếu bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Nói rõ số câu và ba chủ đề: nơi đặt dữ liệu, sao lưu, hỗ trợ.",
+      "loai": "su-pham",
+      "vi_sao": "Paragraph và flow chốt 'ba chủ đề' nhưng aiLab và practicePrompt lại đưa thêm 'xuất dữ liệu'/'khi chuyển đi', và lựa chọn tốt của aiLab ghi 'Không hỏi giá' mà bài không giải thích vì sao bỏ giá, dù scenario lại có nhánh giá rẻ.",
+      "nguon": null,
+      "de_xuat": "Gộp 'lấy dữ liệu ra khi rời đi' vào danh sách chủ đề và nói một câu vì sao giá để hỏi riêng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Prompt đầu nói rõ dữ liệu, quy mô, số câu và chủ đề. Prompt thứ hai quá chung",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ sai nếu sau này đổi thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án theo nội dung ('prompt nêu 500 email...').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "AI có thể soạn tốt nhưng không biết nhà cung cấp nào hợp với bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Lý do nêu lệch: việc lọc câu hỏi là vì AI không biết ưu tiên/nỗi lo thật của bạn, không phải vì nó không biết nhà cung cấp nào hợp.",
+      "nguon": null,
+      "de_xuat": "Viết: 'AI không biết điều gì với bạn là quan trọng nhất; bạn lọc để giữ câu chạm đúng nỗi lo.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; aiLab và scenario đã đọc, đường đi scenario đều kết thúc."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài gắn chặt với việc thật của người không rành kỹ thuật: aiLab lắp prompt và scenario 'rất an toàn' cho thấy rõ khác biệt giữa câu trả lời chung chung và con số.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài mỏng (một heading) và ý chính lặp ở năm trường nên đọc to lead + heading + closing nghe gần như mục lục."
+}

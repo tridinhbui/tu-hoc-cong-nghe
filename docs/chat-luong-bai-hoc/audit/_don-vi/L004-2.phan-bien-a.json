@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "ghi-lai-quyet-dinh-kien-truc",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chính bài dạy quyết định là lựa chọn có điều kiện, đúng trong một khoảng điều kiện (practicePrompt.explanation, bảng 'Điều kiện xem lại'), và kịch bản kết thúc tốt ghi điều kiện để thử lại một phương án từng bị loại. Vậy 'quyết định sai bây giờ có thể đúng lại khi hoàn cảnh đổi' khớp với chính mô hình bài dạy, không phải hiểu lầm. Lời giải chỉ nói vì sao đáp án đúng đúng (ảnh chụp bối cảnh), không bác phương án 3. Đáp án được chốt vẫn là đáp án tốt nhất, và phương án 3 yếu hơn (giá trị bản ghi nằm ở bối cảnh nó lưu, không ở khả năng quyết định đúng lại), nên đây là chuyện câu hỏi mơ hồ, không phải chốt sai đáp án. Hạ từ High xuống Medium.",
+    "bang_chung": "practicePrompt.explanation: 'biến một lựa chọn tưởng như vĩnh viễn thành một lựa chọn có điều kiện'; scenario node 'du': 'nếu khối lượng ghi giảm đáng kể thì thử lại'; quiz[2].explanation không nhắc phương án 3."
+  },
+  {
+    "slug": "ra-soat-kien-truc",
+    "where": "openingOptions[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tiêu chí bài dạy là chi phí sửa sai ('khó đảo ngược hoặc ảnh hưởng tới nhiều đội'). Lời giải bác 'quy mô mã' và 'đưa mọi quyết định qua rà soát', nhưng phương án 1 không nói về quy mô mã hay mọi quyết định. Nó chỉ nói về quyết định ảnh hưởng kiến trúc của cả hệ thống, mà nhóm này gần như trùng với 'ảnh hưởng nhiều đội và khó đảo ngược'. Ví dụ 'cách các dịch vụ trao dữ liệu cho nhau' trong bài vừa là quyết định kiến trúc toàn hệ thống vừa là loại đáng rà soát. Nhóm phương án 1 mô tả là tập con của nhóm đáp án đúng, nên người hiểu bài bảo vệ được nó. Chữ 'Mọi' chỉ là gợi ý bề mặt. Đây là câu mở bài kiểu thử trước, nhẹ hơn quiz có chấm điểm, nên tôi để Medium chứ không High.",
+    "bang_chung": "explanation: 'Tiêu chí phải là chi phí sửa sai'; paragraph: 'Chọn cách các dịch vụ trao dữ liệu cho nhau thì hai năm, nên đáng nghe thêm'; explanation không có câu nào loại quyết định ảnh hưởng toàn hệ thống."
+  },
+  {
+    "slug": "ra-soat-kien-truc",
+    "where": "quiz[1].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài nói cơ chế nặng thì bị 'đi vòng': trong lời giải mở bài ('hàng đợi thì luôn bị người ta tìm cách vòng qua'), trong kết thúc xấu 'nghe-het' (đội 'tìm cách đưa việc lớn qua mà không nhắc tới nó'), ở 'bat-buoc' ('các đội bắt đầu né buổi rà soát') và ở phần closing. Chuyển sang xin ý kiến qua kênh không chính thức là một dạng đi vòng quy trình chính thức rất hay gặp, và bài không có câu nào loại nó. Lời giải quiz[1] chỉ nói chung 'người ta tối ưu theo luật lệ họ gặp', không phân biệt chia nhỏ đề xuất với kênh không chính thức. Đáp án được chốt là dạng bài nêu đích danh trong keyTakeaways nên vẫn là đáp án tốt nhất. Lỗi là có hai phương án cùng bảo vệ được, chứ không chốt sai. Medium.",
+    "bang_chung": "sections scenario 'nghe-het': 'tìm cách đưa việc lớn qua mà không nhắc tới nó'; closing: 'nó bắt đầu bị đi vòng'; quiz[1].explanation không nhắc kênh không chính thức."
+  },
+  {
+    "slug": "di-tru-lon-bop-nghet-dan",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'không ảnh hưởng gì tới người dùng' chỉ đúng khi nhánh mới chỉ đọc hoặc mọi tác dụng phụ của nó (ghi cơ sở dữ liệu, email, thanh toán) bị chặn hay cô lập. Tài liệu chính thống về chạy thử song song nêu rõ giới hạn này. Bài không nêu điều kiện ấy ở đâu cả (keyTakeaways, list bốn bước, practicePrompt), mà lại áp dụng cho hệ thống đơn hàng và hoá đơn (scenario node 'nho'), đúng nơi tác dụng phụ trùng lặp gây hại. Lỗi có thật. Nhưng đây là bài khái niệm, không phải hướng dẫn triển khai, và phần 'so kết quả' ngầm cho thấy đầu ra của bản mới không trả về người dùng. Vì vậy mức đúng là Medium, không High.",
+    "bang_chung": "https://github.com/github/scientist README: 'Scientist is only safe for wrapping methods that aren't changing data.'"
+  }
+]

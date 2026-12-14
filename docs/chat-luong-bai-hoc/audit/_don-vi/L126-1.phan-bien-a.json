@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "cau-hoi-lua-chon-de-bang-khong-lan-lon",
+    "where": "sections[5].segments[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đoạn này chính là việc AI gộp 'HN' vào Hà Nội mà callout sections[7] gọi là 'nó chỉ đoán', segments[3].error nói 'HN chưa rõ chỉ nơi nào', và scenario bad_guess phạt đúng phép đoán đó. Vậy mà đoạn không có trường error, nên người học áp đúng luật của bài và bấm nó sẽ được UI báo 'Đoạn này đúng'. Lời buộc 'bị chấm sai' hơi quá: SpotErrorLab cho đánh dấu nhầm tối đa 1 đoạn (falseFlags <= 1) nên người học vẫn Đạt. Thứ sai là phản hồi, nó dạy ngược thông điệp của bài. Phép cộng 5+3+2=10 thì đúng, và cách nói rào 'nhiều khả năng' không cứu được con số 10 vì không lần ngược được tới bảng.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx:192-193 falseFlags = flags có error===undefined; ok = caught===errorIdx.length && falseFlags <= 1; nhánh on && !isErr hiện c.spotFalse = 'Đoạn này đúng' (lib/i18n/dictionaries/sections/lesson-block-practice.ts:29). Callout sections[7]: 'AI gộp 'HN' vào một nhóm nghe rất hợp lý, nhưng nó chỉ đoán'."
+  },
+  {
+    "slug": "doc-bang-tra-loi-va-dem-nhanh-theo-nhom",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "COUNTIF/COUNTIFS của Excel và Google Sheets không phân biệt hoa thường, nên vế 'khác chữ hoa thường bị bỏ sót' là sai về sự thật. Vế dấu cách thừa thì đúng. Phương án được chấm đúng ('thừa dấu cách hoặc viết hơi khác') vẫn đúng, nên đáp án không sai, chỉ lời giải dạy thêm một nguyên nhân giả. Bài cùng bộ tra-cuu-tra-ve-loi-hoac-ket-qua-sai-vi-ma-hang-la-khac nói ngược lại ('Chữ hoa thường thường không phải thủ phạm'). Hạ xuống Medium vì nguyên nhân chính được dạy (dấu cách) vẫn đúng.",
+    "bang_chung": "https://support.microsoft.com/en-us/office/countif-function-e0de10c6-f885-4e71-abb4-1f464816df34 : 'Criteria aren't case sensitive.' ; https://support.google.com/docs/answer/3093480 : 'COUNTIF is not case sensitive.'"
+  },
+  {
+    "slug": "doc-bang-tra-loi-va-dem-nhanh-theo-nhom",
+    "where": "keyTakeaways[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng một khẳng định sai như quiz[3].explanation, đặt ở chỗ người học ghi nhớ. Bài tra-cuu-tra-ve-loi-hoac-ket-qua-sai-vi-ma-hang-la-khac có keyTakeaway ngược lại: 'Chữ hoa thường thường không phải thủ phạm; hãy thử bằng ví dụ thật.' Hai bài mâu thuẫn nhau (quy tắc 5). Vế dấu cách vẫn đúng, nên Medium chứ không phải High.",
+    "bang_chung": "Microsoft COUNTIF: 'Criteria aren't case sensitive'; lib/lessons-data/tra-cuu-tra-ve-loi-hoac-ket-qua-sai-vi-ma-hang-la-khac.json keyTakeaways: 'Chữ hoa thường thường không phải thủ phạm'."
+  },
+  {
+    "slug": "doc-bang-tra-loi-va-dem-nhanh-theo-nhom",
+    "where": "sections[8].nodes.bad_nocheck.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cảnh s1 cho bốn con số 45, 38, 22, 15, và s2 xác nhận cộng ra 120, đúng bằng 120 dòng. Ô thừa dấu cách không khớp nhóm nào, nên nếu công thức sót hai ô thì tổng phải là 118. Còn nếu 'Sáng thứ Bảy' thật là 47 trong khi ba nhóm kia giữ nguyên thì tổng là 122, vượt 120 dòng. Nhánh sai vì thế mâu thuẫn với chính số liệu của kịch bản. Nó còn đi ngược điều callout sections[7] dạy: sót dòng thì tổng nhỏ hơn số dòng. Bài không có câu nào nói con số là xấp xỉ hay giải thích chỗ lệch. Mức Medium: đây là nhánh kết cục xấu, không ảnh hưởng điểm, nhưng làm mất niềm tin vào phép kiểm cộng mà bài đang dạy.",
+    "bang_chung": "45+38+22+15 = 120; 120 - 2 = 118 (nếu sót 2 ô); 47+38+22+15 = 122 > 120 dòng. s2.text: '45 + 38 + 22 + 15 = 120, khớp.'"
+  },
+  {
+    "slug": "doc-bang-tra-loi-va-dem-nhanh-theo-nhom",
+    "where": "quiz[0].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Trong lib/lessons-data, phương án cuối (index 3) đúng là 'Không cần cộng, vì tổng các nhóm luôn bằng số dòng', khớp với 'Câu cuối'. Trang bài học hiển thị phương án theo thứ tự cố định: lesson-quiz-balance.js ghi rõ 'nothing shuffles', và phép đổi chỗ là tất định theo lesson id và chỉ số câu hỏi. Những nơi có xáo (StageMilestoneExamModal, LessonRecallWidget) chỉ xáo thứ tự câu hỏi, không xáo phương án. RecallCard có xáo phương án nhưng không hiện explanation. Slug này không có bản dịch và không có override. Hơn nữa, chính câu đó đã tả nội dung phương án ('tổng chỉ bằng số dòng khi...') nên người đọc vẫn nhận ra. Đây chỉ là một điểm giòn về văn phong: nếu phần dạy hoặc id thay đổi, vị trí có thể đổi theo. Hiện tại chưa sai.",
+    "bang_chung": "quiz[0].options[3] = 'Không cần cộng, vì tổng các nhóm luôn bằng số dòng trong bảng'; lib/lesson-quiz-balance.js: 'components/LessonPageLayout maps q.options directly, nothing shuffles'; LessonRecallWidget.tsx:87 chỉ xáo detail.quiz (câu hỏi)."
+  }
+]

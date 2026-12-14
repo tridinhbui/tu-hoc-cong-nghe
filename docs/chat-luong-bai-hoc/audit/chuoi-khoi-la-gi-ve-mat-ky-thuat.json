@@ -1,0 +1,124 @@
+{
+  "slug": "chuoi-khoi-la-gi-ve-mat-ky-thuat",
+  "id": 340,
+  "unit": "L031-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Không cần đối chiếu định kỳ, sai lệch lộ ra ngay lần kiểm đầu tiên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Băm nối chuỗi một mình không làm việc sửa quá khứ 'lộ ngay': kẻ có quyền ghi chỉ cần tính lại mã băm của mọi khối sau khối bị sửa là chuỗi lại tự nhất quán. Phát hiện chỉ xảy ra khi so với một mốc bên ngoài (bản sao của nút khác, mã băm đầu chuỗi đã ghim, hoặc chi phí bằng chứng công việc). Bài tập ở sections[6] cũng dựng một kẻ xấu chỉ tính lại khối 1 mà không tính lại khối 2. Ý 'ghim mã băm ra ngoài' chỉ xuất hiện ở nút kết của scenario (khối thực hành thứ hai, nằm trong mục gập). Người học dựng một bảng 'chỉ ghi thêm kèm mã băm' mà không ghim mốc ra ngoài sẽ tưởng mình có tính chống sửa trong khi quản trị viên viết lại được cả chuỗi. Thêm nữa, phương án nhiễu về các nút giữ bản sao và đối chiếu thực ra là một nửa của cơ chế phát hiện thật.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài (sau conceptTable) nói rõ: băm nối chuỗi chỉ khiến việc sửa phải viết lại toàn bộ phần sau; thứ làm việc viết lại bị lộ là nhiều nút giữ bản sao hoặc mốc mã băm được ghim ra ngoài. Sửa lời giải quiz[0] cho khớp; có thể thêm bước 'kẻ xấu tính lại cả khối 2' vào hints hoặc explanation của bài tập.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].concepts[0].def",
+      "quote": "Sửa một byte ở giữa làm sai mã băm của tất cả khối phía sau, nên lộ ngay.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi quá đơn giản hoá như quiz[0]: 'lộ ngay' chỉ đúng khi có mốc tham chiếu không bị kẻ sửa kiểm soát; khẳng định này cũng lặp ở explanation và diagram.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'nên muốn sửa phải viết lại mọi khối sau, và bản viết lại sẽ lệch với bản mà các nút khác đang giữ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Chi phí nằm ở vòng trao đổi giữa các nút, không ở phép băm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với chuỗi dùng bằng chứng công việc (Bitcoin), khoảng ~10 phút mỗi khối do chính độ khó của bài toán băm quy định; đồng thuận ở đó CHÍNH LÀ hàng tỷ phép băm. Lời giải đúng cho từng phép băm đơn lẻ nhưng gây hiểu sai về cơ chế. Bài cũng không hề nhắc tới bằng chứng công việc hay bằng chứng cổ phần, nên 'đồng thuận' chỉ được nêu tên, không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: một phép băm rẻ, nhưng đồng thuận cần nhiều vòng trao đổi giữa các nút, và với bằng chứng công việc còn cố ý đòi rất nhiều phép băm để làm chậm việc tạo khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].concepts[2].def",
+      "quote": "Đây là phần đắt nhất, và là lý do chuỗi khối chậm - bài sau nói kỹ về khoá.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu nối đồng thuận với 'bài sau nói kỹ về khoá' không liên quan: bài sau dạy khoá riêng tư/chữ ký, không dạy đồng thuận, nên người học chờ phần giải thích đồng thuận mà không thấy.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế 'bài sau nói kỹ về khoá' hoặc thêm một đoạn ngắn giải thích đồng thuận hoạt động ra sao ngay trong bài này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Đúng bài học của Chặng 7 về độ trễ: một vòng gọi mạng đắt hơn hàng triệu phép tính.",
+      "loai": "su-pham",
+      "vi_sao": "Chặng 7 hiện là 'API đơn giản như gọi món'; câu 'một vòng gọi mạng đắt hơn hàng triệu phép tính' không có trong các bài 269–278 (ý gần nhất nằm ở bài chi-phi-that-cua-mot-thao-tac, id 145). Tham chiếu tới tiền đề không tồn tại ở chỗ được chỉ.",
+      "nguon": null,
+      "de_xuat": "Bỏ số chặng, nói thẳng nội dung ('một vòng gọi mạng đắt hơn rất nhiều so với một phép tính cục bộ').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Bảng cơ sở dữ liệu: người có quyền ghi. Nhật ký máy chủ: không ai, nhưng quản trị viên xoá được cả tệp. Chuỗi khối: không ai, kể cả người vận hành",
+      "loai": "bien-tap",
+      "vi_sao": "application lặp gần nguyên văn realWorldExample.description (cùng ba kho, cùng ba câu trả lời); ý 'bảo vệ toàn vẹn chứ không bảo vệ chính xác' cũng lặp ở callout, quiz[2], keyTakeaways, summary và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại application thành một việc làm khác (vd. kiểm một kho dữ liệu thật của mình xem ai xoá được), để không trùng realWorldExample.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao sửa một khối cũ trong chuỗi lại bị phát hiện ngay?",
+      "loai": "quiz",
+      "vi_sao": "Bài có bài tập Python nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu 'đoạn kiểm này in gì nếu kẻ xấu tính lại cả khối 2?' — cũng là chỗ dạy đúng giới hạn của băm nối chuỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Câu hỏi quen thuộc: nó giải bài toán gì",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; phần lớn nội dung dạy nằm trong feynman (mục gập) và scenario (khối thực hành thứ hai, cũng trong mục gập), nên người học không thấy mạch 'băm → đồng thuận → khi nào không dùng'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước callout và trước bài tập (vd. 'Không sửa được không có nghĩa là đúng', 'Khi nào một cơ sở dữ liệu thường là đủ').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -I: in đúng hai dòng expectedOutput."
+    },
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Starter in 'Khối 2 nối vào khối 1 : ĐÚNG' nên trượt như yêu cầu."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Một hàm băm chạy trong vài micro giây; một vòng đồng thuận qua mạng mất từ vài giây tới vài phút. — kiểm thời gian chốt khối/finality hiện nay (Bitcoin ~60 phút cho 6 xác nhận, Ethereum ~13 phút) có còn khớp 'vài phút' không"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập băm nối chuỗi chạy thật, thất bại trước thành công, và câu hỏi 'ai không tin ai' biến chọn công nghệ thành một phép thử cụ thể.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp, không cổ động; nhưng cùng một ý 'toàn vẹn khác chính xác' bị nhắc ở năm sáu trường."
+}

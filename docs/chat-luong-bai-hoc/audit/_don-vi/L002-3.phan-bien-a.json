@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "kiem-thu-chung-minh-ma-lam-dung",
+    "where": "quiz[3].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Đáp án khoá (index 2, 'tái hiện đúng một lỗi đã từng xảy ra') đúng với cách dùng 'regression test' của dân lập trình và khớp bảng thuật ngữ ngay trong bài, nên không phải khoá sai. Nhưng phương án 1 ('chạy lại toàn bộ ... sau mỗi lần có ai sửa mã nguồn') trùng với định nghĩa chuẩn của regression testing (chạy lại kiểm thử sau thay đổi), và bài kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh khoá 'Chạy lại toàn bộ phép thử cũ của file' là đáp án đúng, giải thích gọi đó là 'kiểm hồi quy' - vi phạm quy tắc 5 (không mâu thuẫn đáp án đúng của bài khác). Giảm nhẹ: phương án 1 nói 'chạy lại toàn bộ chương trình' chứ không phải 'chạy lại bộ kiểm thử', và chính bài tách bước 'Chạy lại toàn bộ' khỏi bước 'Giữ bài kiểm lại ... đó là bài kiểm hồi quy', nên người đọc kỹ bài này vẫn chọn đúng; chỉ người mang nghĩa chuẩn hoặc nghĩa ở bài Chặng 58 vào mới bị chấm sai. Đây là câu có hai đáp án bảo vệ được, mức Medium chứ không High.",
+    "bang_chung": "lessons-data/kiem-thu-chung-minh-ma-lam-dung.json: quiz[3] correct=2; glossary 'Kiểm thử hồi quy' def 'Tái hiện đúng một lỗi đã từng xảy ra'. lessons-data/kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh.json: quiz correct='Chạy lại toàn bộ phép thử cũ của file', explanation '...chạy lại cả bộ phép thử cũ (kiểm hồi quy)'. https://en.wikipedia.org/wiki/Regression_testing : 're-running functional and non-functional tests to ensure that previously developed and tested software'"
+  }
+]

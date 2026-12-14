@@ -1,0 +1,16 @@
+{
+  "unit": "L078-3",
+  "claims": [
+    {
+      "slug": "nhac-khach-chua-thanh-toan-hoac-bo-gio-hang",
+      "where": "sections[3].text",
+      "quote": "Nếu bạn nhắn cho khách vì mục đích quảng cáo chứ không chỉ về đơn họ đã đặt, hãy hỏi người phụ trách pháp lý về việc khách đã đồng ý nhận tin chưa.",
+      "claim": "Tin nhắn quảng cáo (khác tin về đơn đã đặt) cần có sự đồng ý nhận tin của khách theo quy định chống tin rác hiện hành ở Việt Nam; người học nên hỏi pháp lý.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên câu (là lời khuyên thận trọng, không nêu điều luật hay mức phạt cụ thể). Ở lượt sau, đối chiếu với Nghị định 91/2020/NĐ-CP về chống tin nhắn rác (và văn bản sửa đổi/thay thế nếu có tới 2026-11) trên vbpl.vn hoặc thuvienphapluat.vn trước khi thêm trích dẫn điều khoản cụ thể.",
+      "ghi_chu": "Không xác minh được bằng nguồn: hạn mức WebSearch của lượt đã hết; WebFetch thuvienphapluat.vn trả 403, vbpl.vn chỉ tải trang chủ. Theo hiểu biết sẵn có (chưa đối chiếu nguồn), Nghị định 91/2020/NĐ-CP yêu cầu chỉ gửi tin nhắn quảng cáo khi có sự đồng ý trước của người nhận, nên hướng của câu có vẻ đúng; nhưng việc tin nhắc bỏ giỏ hàng có bị coi là tin quảng cáo hay không vẫn chưa được kiểm chứng, và cũng chưa kiểm được văn bản nào thay thế nghị định này tính tới 2026-11."
+    }
+  ]
+}

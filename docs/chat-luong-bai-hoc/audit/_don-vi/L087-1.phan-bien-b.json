@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "bang-theo-doi-tien-do-mot-nhin-la-hieu",
+    "where": "quiz[4]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections của bài 2050 (Chặng 32, Bài 11) không có khối nào dạy việc che dữ liệu; chỉ application.message có câu '(bỏ họ tên và số nhạy cảm)'. Nhưng nói bài dạy che dữ liệu chỉ nằm ở Chặng 44, sau bài này, là sai. Cùng track personal, Chặng 29 Bài 1 'du-lieu-nao-khong-duoc-dan-vao-ai' (id 1850) dạy đúng thói quen 'bỏ tên trước khi dán'. Chặng 30 Bài 7 (2006) và Chặng 31 Bài 19 (2038) cũng dạy việc này, và cả ba đều đứng trước Chặng 32. Lời giải của câu cũng tự nêu lý do: gộp hạng mục chỉ cần tên việc, trạng thái và hạn. Ba phương án nhiễu (chỉ gửi tên cột, gửi cả lương và họ tên, gửi ảnh chụp) đều sai rõ nếu dựa trên chính nội dung gộp mà bài dạy. Người học ở Chặng 32 không phải dựa vào kiến thức chưa được dạy để trả lời.",
+    "bang_chung": "lib/lessons-data/du-lieu-nao-khong-duoc-dan-vao-ai.json: id 1850, track personal, title 'Chặng 29, Bài 1: Dữ liệu nào không được dán vào AI', subtitle '...và một thói quen: bỏ tên trước khi dán.' Bài 2050 có title 'Chặng 32, Bài 11'."
+  },
+  {
+    "slug": "dang-ky-rui-ro-ngan-dung-tri-tuong-tuong",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong tệp dựng, quiz[1] có correct=1. options[0] là 'Có thể xảy ra chậm trễ trong quá trình chuyển kho', đúng loại rủi ro chung chung mà bài bảo gạch đi. Vậy mà lời giải mở bằng 'Rủi ro đầu nêu ai, cái gì, ngày nào'. Màn quiz chính không đảo phương án. Các widget có đảo (RecallCard, LessonRecallWidget) thì càng làm việc gọi theo vị trí sai thêm. Mức Medium chứ không phải High: đáp án vẫn được khoá đúng, và phần còn lại của lời giải ('chưa có văn bản') cho người học nhận ra phương án được khen. Lỗi gây rối, nhưng không chấm sai người học.",
+    "bang_chung": "lessons-data/dang-ky-rui-ro-ngan-dung-tri-tuong-tuong.json quiz[1]: options[0]='Có thể xảy ra chậm trễ trong quá trình chuyển kho', options[1]='Nhà cung cấp kệ mới hứa miệng ngày giao 15/10, chưa có văn bản', correct=1; explanation bắt đầu 'Rủi ro đầu nêu ai, cái gì, ngày nào'."
+  },
+  {
+    "slug": "dang-ky-rui-ro-ngan-dung-tri-tuong-tuong",
+    "where": "sections[7].segments[5].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần lệch giữa bài tập và công thức của bài là có thật và đếm được. Segment 5 không có 'Người theo dõi', trong khi segment 0 và 2 có. 'Dấu hiệu: anh Khoa vắng mặt' không có mốc, trái với tiêu chí ở quiz[4] ('quan sát được và có mốc') và flow bước 4. Segment 0 và 2 cũng thiếu 'việc làm nếu xảy ra' mà summary.formula đòi. Dù vậy, lời buộc bị thổi phồng. Đề bài chỉ yêu cầu đánh dấu đoạn 'AI tự thêm hoặc không dùng được'. Rủi ro 6 lấy từ dữ liệu người học đưa vào và có việc phòng ngừa cụ thể kèm hạn ('trước thứ Sáu'), nên vẫn dùng được. SpotErrorLab cho qua khi falseFlags <= 1, nên người học đánh dấu riêng đoạn 6 vẫn đạt. Họ chỉ bị trượt nếu áp công thức bốn phần thật chặt và đánh dấu cả 0, 2 và 5. Chỗ cần sửa: thêm người theo dõi và một dấu hiệu có mốc cho Rủi ro 6, ví dụ lịch nghỉ phép, để đoạn 'tốt' khớp với chính công thức của bài.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx:193 `const ok = caught === errorIdx.length && falseFlags <= 1;`. segments[5].text = 'Rủi ro 6: Chỉ anh Khoa biết cấu hình máy quét. Dấu hiệu: anh Khoa vắng mặt. Việc làm: nhờ anh ghi lại cách làm trước thứ Sáu.' (không có 'Người theo dõi', không có error). summary.formula: 'việc cụ thể + người theo dõi + dấu hiệu có mốc + việc làm nếu xảy ra'."
+  },
+  {
+    "slug": "nhan-ra-tre-tien-do-som-tu-du-lieu",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu 'Nó không truy cập lịch công ty' nói tuyệt đối, và tài liệu chính thức của Microsoft cho thấy câu này sai với Microsoft 365 Copilot (Premium): bản này tự lấy lịch họp và lịch làm việc qua Microsoft Graph. Câu chỉ đúng với Copilot Chat (Basic) và chatbot độc lập. Nhưng hậu quả nhỏ hơn mức High. Kể cả khi trợ lý đọc được lịch, lịch không chứa ngày mở và ngày đóng của từng việc trong bảng. Vì vậy phương án C ('tự tra lịch... để có đủ ngày tháng') vẫn sai, và đáp án index 0 vẫn đúng. Nên sửa lời giải thành câu có điều kiện kèm lý do. Đáp án không đổi.",
+    "bang_chung": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview (ms.date 2026-11-17): Premium grounds responses in 'emails, files, meetings, calendars' và lấy dữ liệu 'automatic via Microsoft Graph'; Basic users 'don't have access to Microsoft Graph'."
+  }
+]

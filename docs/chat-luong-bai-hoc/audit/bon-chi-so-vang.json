@@ -1,0 +1,122 @@
+{
+  "slug": "bon-chi-so-vang",
+  "id": 164,
+  "unit": "L011-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 2
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì chúng mô tả quan hệ giữa yêu cầu vào và khả năng đáp ứng, không phụ thuộc công nghệ",
+      "loai": "quiz",
+      "vi_sao": "Ý được hỏi (bốn con số là mô hình yêu cầu vào/khả năng đáp ứng nên dùng được cho hàng đợi, web, tác vụ lô) chỉ xuất hiện ở sections[10].lines[0] (closing); thân bài không dạy và không giải thích vì sao.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào paragraph sections[7] (trước khối thực hành, không thêm khối): một câu nêu mô hình yêu cầu vào - khả năng đáp ứng và ví dụ bốn con số của một hàng đợi công việc.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "người dùng không tới được nữa nên không có yêu cầu nào để lỗi",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu này giải thích vì sao SỐ lỗi giảm, không giải thích vì sao TỶ LỆ lỗi giảm: tỷ lệ = lỗi/yêu cầu, và khi không còn yêu cầu nào thì tỷ lệ là 0/0. Tỷ lệ chỉ giảm khi yêu cầu bị chặn trước điểm đo (như ở scenario: cổng vào hết kết nối) nên không được đếm, hoặc khi tải giảm làm phần còn lại khoẻ hơn. Cùng câu lặp ở realWorldExample và quiz[0].explanation, còn quiz[0].options[0] nêu thành luật chung 'lưu lượng sụt làm tỷ lệ lỗi giảm theo'.",
+      "nguon": null,
+      "de_xuat": "Viết lại cơ chế: lỗi bị chặn TRƯỚC chỗ đo thì không vào tử số lẫn mẫu số, nên tỷ lệ đo ở ứng dụng trông đẹp; thêm hệ quả thực hành: đo lỗi ở điểm gần người dùng nhất (cổng vào/phía khách).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Lịch sử phát hành gần nhất, vì phần lớn sự cố đến từ một thay đổi vừa được đưa lên",
+      "loai": "quiz",
+      "vi_sao": "Tiền đề của phương án nhiễu là một nhận định được trích dẫn rộng rãi và đúng trong vận hành, và explanation không bác nó (chỉ bác phương án tài nguyên). Bài 166 trong cùng chặng còn dạy bước đầu là 'hỏi xem vừa có gì thay đổi'. Người hiểu bài có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Trong explanation thêm một câu: lịch sử phát hành không phải một con số và trả lời câu 'vì sao', nên nó thuộc bước sau khi đã biết ai bị ảnh hưởng; hoặc đổi tiền đề của phương án thành một sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[2].def",
+      "quote": "Người dùng chờ bao lâu, đo bằng PHÂN VỊ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài yêu cầu đo bằng phân vị nhưng không nói vì sao (trung bình che mất phần đuôi, người dùng chạm vào p99 chứ không chạm vào trung bình); cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu với số cụ thể: 99 yêu cầu 100 ms và 1 yêu cầu 10 s cho trung bình ~200 ms trong khi 1% người dùng chờ 10 s.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Nếu lưu lượng sụt mạnh thì tỷ lệ lỗi có thể giảm theo trong khi tình hình đang tệ hơn",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample chép gần nguyên callout sections[4]; whyItMatters chép gần nguyên lead sections[0]; closing.lines[0] chép quiz[3].explanation. Cùng một ý xuất hiện ở ba bốn trường mà không thêm góc nhìn (chuẩn mục 2, luật 3). realWorldExample cũng không phải ví dụ thật mà là nhắc lại nguyên lý.",
+      "nguon": null,
+      "de_xuat": "Đổi realWorldExample thành một tình huống cụ thể (dịch vụ, số liệu lưu lượng và lỗi trước/sau); viết lại whyItMatters để nói hệ quả thay vì chép lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].steps[2].detail",
+      "quote": "Lỗi thường nhanh, trộn chung sẽ làm số đẹp lên giả tạo.",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn bước đầu của flow chép lại định nghĩa trong conceptTable sections[2] gần như từng câu; flow chỉ thêm thứ tự chứ không thêm cơ chế, nên hình minh hoạ lặp chữ thay vì cho thấy quan hệ giữa các chỉ số.",
+      "nguon": null,
+      "de_xuat": "Để detail của flow nói việc cần làm ở mỗi bước khi đọc bảng (so với đường nào, dấu hiệu nào thì đi tiếp), không chép định nghĩa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn con số",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; đọc ba heading 'Bốn con số' → 'Vì sao lưu lượng phải nhìn cùng lúc' → 'Triệu chứng trước, nguyên nhân sau' chưa ra mạch lập luận đầy đủ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một mệnh đề, ví dụ 'Bốn con số mô tả yêu cầu vào và khả năng đáp ứng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[0].def",
+      "quote": "vì nó là mẫu số của chúng",
+      "loai": "ky-thuat",
+      "vi_sao": "Lưu lượng là mẫu số của tỷ lệ lỗi, nhưng không phải mẫu số của độ trễ hay mức bão hoà; câu nói 'của ba cái kia' là nói quá. Câu tương tự ở sections[9].steps[0].detail.",
+      "nguon": null,
+      "de_xuat": "Viết 'nó là mẫu số của tỷ lệ lỗi, và là bối cảnh để đọc độ trễ và bão hoà'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi. Đã kiểm bằng script: đồ thị scenario không có nút chết hay nút không tới được, có đủ kết thúc good/bad; đã đo độ dài phương án mọi câu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "trong-luc-co-su-co-vai-tro",
+      "noi_dung": "Bài 166 cho bước đầu đúng trong scenario là 'hỏi xem vừa có gì thay đổi', trong khi câu mở đầu bài 164 dùng 'Lịch sử phát hành gần nhất' làm phương án sai mà không giải thích ranh giới (con số triệu chứng vs. hành động điều tra)."
+    }
+  ],
+  "diem_manh": "Scenario ba giờ sáng dựng đúng cái bẫy lưu lượng sụt với nguyên nhân cụ thể (cổng vào hết kết nối) và các nhánh sai đều là sai lầm thật.",
+  "giong_van": "Câu ngắn, rõ, tiếng Việt tự nhiên; nhưng cùng vài câu lặp lại ở whyItMatters, lead, callout, realWorldExample, flow và quiz."
+}

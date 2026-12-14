@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "chinh-sach-moi-ra-tro-ly-van-tra-loi-cu",
+    "where": "quiz[3].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án được khoá không sai và là phương án tốt nhất trong bốn: ba nhiễu đều là cách bài bác bỏ rõ ràng (cảnh báo chung, cấm trả lời, để người dùng tự đoán). Lời buộc nói bài không dặn ghi ngày vào trong tài liệu, nhưng điều đó không đúng hẳn: ở bảng feynman, cột tương tự 'Thay bảng, ghi ngày dán' ứng với 'Thay tài liệu, ghi ngày cập nhật'. Ngày dán được ghi ngay trên tấm bảng mà khách đọc, nên phép so sánh hàm ý ngày nằm trong chính vật được đọc. Cảnh s3 của scenario cũng cho thấy trợ lý nêu được ngày sau khi thay tài liệu. Đúng là bài không nói thẳng 'ghi ngày vào trong chữ của tài liệu, kẻo trợ lý bịa'. Đó là một chú thích nên thêm, không phải câu bị khoá sai, nên mức High là thổi phồng.",
+    "bang_chung": "lessons-data/chinh-sach-moi-ra-tro-ly-van-tra-loi-cu.json sections[1].rows[3]: 'Thay bảng, ghi ngày dán' | 'Thay tài liệu, ghi ngày cập nhật'; scenario s3: 'Trợ lý trả lời 14 ngày và nêu ngày cập nhật tài liệu'."
+  },
+  {
+    "slug": "nhac-viec-luc-nao-nen-tach-mot-tro-ly-thanh-hai",
+    "where": "sections[6].segments[1].error",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "segments[1] ('Khi trả lời khách, xưng em, giọng thân mật') mâu thuẫn trực tiếp với segments[4] ('thư khách cũng theo cách này', tức thư khách viết khô). Hai dòng ra lệnh trái nhau về cùng một đối tượng là thư khách. Vì vậy segments[1] là một nửa của cặp xung đột, đúng như nhiệm vụ 'đánh dấu những dòng xung đột' (số nhiều), và đúng như lời giải nói ('dòng báo cáo khô ở dưới'). segments[2] thì không mâu thuẫn với dòng nào: mở báo cáo bằng số liệu không đụng tới giọng thư khách. Bài cũng tự lấy 'xưng em với khách' làm ví dụ cho dấu hiệu hai ('hai dòng trong bản dặn kéo về hai phía'), nên khoá này nhất quán với thân bài. Còn một chút mơ hồ, vì có người chỉ đánh dấu dòng 'gây' lỗi là segments[4], nhưng như vậy chưa đủ để gọi là khoá sai.",
+    "bang_chung": "sections[3]: 'hai dòng trong bản dặn kéo về hai phía, ví dụ \"xưng em với khách\"'; AiLabBlock.tsx dòng 193: ok = caught === errorIdx.length && falseFlags <= 1."
+  },
+  {
+    "slug": "nhac-viec-luc-nao-nen-tach-mot-tro-ly-thanh-hai",
+    "where": "practicePrompt.options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Không có phương án nào khớp với ý 'kiểm thêm dấu hiệu trước khi tách'. Ba nhiễu đều là cách bài gọi là sai: thêm câu cấm là nhánh bad_patch, cấm hẳn một việc thì bỏ phí trợ lý, chờ vài tuần thì người dùng tiếp tục nhận kết quả lẫn giọng. Nên người áp dụng quy tắc ba dấu hiệu vẫn chọn options[0] là tốt nhất và không bị chấm sai. Tình huống cũng có nhiều hơn một dấu hiệu: hai nhóm người đọc khác nhau (khách và quản lý) cộng với giọng lẫn, khớp với khối comparison 'Nên tách'. Chỉ có câu giải thích 'Giọng lẫn là dấu hiệu tách' nói hơi tuyệt đối so với câu rào trong thân bài. Đây là chỗ nên chỉnh câu chữ. Câu luyện tập chỉ để tự kiểm, không tính điểm.",
+    "bang_chung": "sections[3]: 'Có một dấu hiệu chưa chắc phải tách, nhưng có cả ba thì nên'; sections[5].left: 'Hai nhóm người đọc khác nhau, giọng lẫn lộn...'; practicePrompt.question nêu 'khách' và 'quản lý'."
+  }
+]

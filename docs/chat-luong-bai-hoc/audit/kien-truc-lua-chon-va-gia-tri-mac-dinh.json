@@ -1,0 +1,164 @@
+{
+  "slug": "kien-truc-lua-chon-va-gia-tri-mac-dinh",
+  "id": 1252,
+  "unit": "L055-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 1,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 53.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Đặt mặc định là thứ mà phần lớn người dùng sẽ chọn nếu họ hiểu đầy đủ",
+      "loai": "su-pham",
+      "vi_sao": "Nguyên tắc 'người hiểu đầy đủ sẽ chọn gì' không có ở bất kỳ khối nào trong sections; nó chỉ xuất hiện ở quiz, practicePrompt, summary.action và application. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[2] hoặc callout sections[4] bằng nguyên tắc này và vì sao nó hơn buộc chọn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì mặc định tiếp tục có lợi cho một bên và bên kia phải chủ động thoát ra",
+      "loai": "su-pham",
+      "vi_sao": "Gia hạn tự động và khái niệm 'vùng xám' không xuất hiện trong thân bài; sections chỉ nói ma sát trước huỷ đăng ký. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm ví dụ gia hạn tự động vào comparison hoặc paragraph (làm giàu trong khối).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "đây chính là hiệu ứng đóng khung đã nói ở bài trước, áp dụng vào thiết kế giá",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không nói gì về trình bày giá hay điểm tham chiếu. Hiệu ứng đóng khung nằm ở ac-cam-mat-mat-va-hieu-ung-dong-khung (id 1241); trong lộ trình chặng này bài ngay trước là nhat-ky-quyet-dinh-va-pre-mortem, nên 'bài trước' trỏ sai. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về điểm tham chiếu vào thân bài và gọi tên bài kia thay cho 'bài trước'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Nó thường dựa trên một mức giá gốc không hề phản ánh giá bán thực tế",
+      "loai": "quiz",
+      "vi_sao": "Giá gốc ảo là vấn đề thật và phổ biến của cách trình bày 'tiết kiệm được bao nhiêu' (nhiều nơi coi là quảng cáo gây hiểu lầm). Câu hỏi 'có vấn đề gì?' không giới hạn và lời giải không bác phương án này. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'vấn đề vẫn còn khi giá gốc là thật', hoặc thay nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Cho người dùng biết cơ chế đang hoạt động thì họ có phiền không",
+      "loai": "su-pham",
+      "vi_sao": "Phép thử công khai chỉ có ở keyTakeaways, summary.action và application; không khối nào trong sections dạy nó. Nhiễu 'Người dùng có đổi được mặc định dễ dàng không' cũng là tiêu chí được bảo vệ trong kiến trúc lựa chọn (dễ thoát ra), và comparison của bài ngầm dùng nó.",
+      "nguon": null,
+      "de_xuat": "Dạy phép thử trong thân bài (làm giàu callout hoặc paragraph); lời giải nói vì sao dễ đổi chưa đủ phân biệt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Thứ mà phần lớn người dùng sẽ chọn nếu họ hiểu đầy đủ hệ quả",
+      "loai": "ky-thuat",
+      "vi_sao": "Với tuỳ chọn quyền riêng tư liên quan tới đồng ý xử lý dữ liệu cá nhân, mặc định thường bị luật ràng buộc chứ không chỉ do phán đoán: GDPR Điều 25 (bảo vệ dữ liệu theo mặc định) và án Planet49 (ô tích sẵn không phải đồng ý hợp lệ); ở Việt Nam, Nghị định 13/2023 coi im lặng/không phản hồi không phải là đồng ý. Bài không nhắc giới hạn này, nên người học áp nguyên tắc 'đa số hiểu đầy đủ sẽ chọn' có thể bật sẵn chia sẻ dữ liệu một cách trái luật. realWorldExample dùng ô tích sẵn mà cũng không nói điều này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: với đồng ý xử lý dữ liệu cá nhân, luật buộc mặc định tắt, nguyên tắc chỉ áp cho phần còn lại.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Bỏ dấu tích đi, tỷ lệ rơi xuống dưới một phần tư.",
+      "loai": "nguon",
+      "vi_sao": "Con số cụ thể ('gần như tuyệt đối', 'dưới một phần tư') đưa ra như sự thật mà không có nguồn và không ghi là minh hoạ; nghiên cứu hay được dẫn (Johnson, Bellman & Lohse 2002) cho chênh lệch khác.",
+      "nguon": null,
+      "de_xuat": "Ghi 'số liệu minh hoạ' hoặc dẫn đúng một nghiên cứu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "và phần lớn sẽ chọn bừa hoặc bỏ đi",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: lựa chọn chủ động (active/required choice) được chính lý thuyết nudge coi là phương án chính đáng khi sở thích người dùng khác nhau nhiều, và là cách bắt buộc với đồng ý dữ liệu. Bài trình bày nó như luôn sai, aiLab chấm nó là lỗi.",
+      "nguon": null,
+      "de_xuat": "Nói khi nào buộc chọn hợp lý (sở thích đa dạng, hệ quả lớn) và khi nào không.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Đặt mặc định là phương án an toàn nhất về mặt kỹ thuật cho hệ thống",
+      "loai": "quiz",
+      "vi_sao": "Secure-by-default là nguyên tắc có trách nhiệm được công nhận cho cài đặt bảo mật; lời giải không nói vì sao nó sai ở đây.",
+      "nguon": null,
+      "de_xuat": "Lời giải thêm một câu về nó, hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Quyền lực được trao mà không ai bàn tới",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading và một paragraph; các ý được hỏi trong quiz (nguyên tắc chọn mặc định, gia hạn tự động, đóng khung giá, phép thử công khai) không có chỗ đứng trong mạch heading.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 comparison/callout bằng paragraph có cụm in đậm làm tiêu đề phụ cho từng ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "khoảng cách giữa phương án đầu và phương án cuối",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên vẫn đúng, nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].lines[1]",
+      "quote": "Bài sau: khi sản phẩm của bạn trở thành một phần trong sản phẩm của người khác.",
+      "loai": "su-pham",
+      "vi_sao": "Nối bài sau chỉ bằng câu báo trước, không bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Nói vì sao mặc định trở thành vấn đề lớn hơn khi sản phẩm bị nhúng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6].steps[0].detail",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Chỉ một dòng cấu hình notifications_enabled = true minh hoạ, không có mã chạy được trong bài."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Một biểu mẫu đăng ký có ô đồng ý nhận thông báo được tích sẵn, và tỷ lệ đồng ý gần như tuyệt đối. Bỏ dấu tích đi, tỷ lệ rơi xuống dưới một phần tư. — con số này từ nghiên cứu nào?",
+    "Thứ mà phần lớn người dùng sẽ chọn nếu họ hiểu đầy đủ hệ quả — ở 2026-11, Luật Bảo vệ dữ liệu cá nhân 2025 (hiệu lực 1/1/2026) / Nghị định 13/2023 có buộc mặc định tắt với tuỳ chọn chia sẻ dữ liệu không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow lần theo một dòng cấu hình tới con số 'chứng minh' người dùng thích thông báo, và aiLab bắt người học phân biệt ma sát đúng chỗ với sai chỗ.",
+  "giong_van": "Câu rõ, tự nhiên, có lập trường; nhưng thân bài quá mỏng (một heading, một paragraph) so với lượng ý được hỏi trong quiz."
+}

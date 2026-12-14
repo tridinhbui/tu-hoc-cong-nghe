@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "du-phong-bao-nhieu-la-du",
+    "where": "sections[9].nodes.cau-hoi-2.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bản thân nhãn lựa chọn (chuyển sau vài lần hỏng liên tiếp + diễn tập) là thực hành đúng. Lỗi nằm ở nút kết quả 'tot' mà nó dẫn tới: nút này khẳng định cơ chế đó 'không bị nghẽn mạng ngắn đánh lừa', trong khi realWorldExample của chính bài mô tả đúng cơ chế 'vài lần kiểm tra thất bại liên tiếp' bị một đợt nghẽn ngắn kích hoạt. Ngưỡng nhiều lần chỉ lọc được nghẽn ngắn hơn cửa sổ phát hiện, không làm hệ thống miễn nhiễm. Mâu thuẫn trong cùng một bài là có thật. Nhưng đây là văn bản kết thúc của một tình huống hình thành (không chấm điểm), lựa chọn được thưởng vẫn tốt hơn lựa chọn kia, nên High là quá tay.",
+    "bang_chung": "realWorldExample.description: 'dựa trên vài lần kiểm tra thất bại liên tiếp. Một đợt nghẽn mạng ngắn làm nó kích hoạt'; nodes.tot.text: 'Cơ chế chuyển không bị nghẽn mạng ngắn đánh lừa'. GitHub 21/10/2018 (https://github.blog/2018-10-30-oct21-post-incident-analysis/): 'Connectivity between these locations was restored in 43 seconds' nhưng Orchestrator vẫn chuyển đổi cụm cơ sở dữ liệu."
+  },
+  {
+    "slug": "du-phong-bao-nhieu-la-du",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'chưa từng xảy ra và không có dấu hiệu sắp xảy ra thì cuộc bàn luận có thể dừng ở đây' lấy tần suất trong quá khứ làm cổng duy nhất, bỏ qua hậu quả. Rủi ro là khả năng nhân với tác động; một sự cố hiếm nhưng có tác động rất lớn (mất cả vùng với cơ sở dữ liệu thanh toán) không bị loại chỉ vì chưa gặp. Chính closing của bài có nói 'chỉ đáng khi thời gian ngừng dịch vụ đắt tới mức trả được cái giá đó', tức bài biết tiêu chí chi phí của thời gian ngừng, nhưng lời giải này lại dạy dừng mà không cân tiêu chí đó. Phần lời buộc về quiz[2] và nút 'nhieu-vung' là thổi phồng: quiz[2] chỉ hỏi câu nào nên đặt TRƯỚC, còn 'nhieu-vung' bị chấm xấu vì 'tính chuyện đồng bộ sau' (hoãn quyết định dữ liệu), chứ không phải vì chưa gặp sự cố. Có chữ 'có thể' và đây là câu luyện tập hình thành, nên Medium.",
+    "bang_chung": "practicePrompt.explanation: 'chưa từng xảy ra và cũng không có dấu hiệu sắp xảy ra, cuộc bàn luận có thể dừng ở đây'; closing[0]: 'chỉ đáng khi thời gian ngừng dịch vụ đắt tới mức trả được cái giá đó'; nodes.nhieu-vung kết luận về quyết định đồng bộ dữ liệu đưa ra quá muộn, không phải về tần suất."
+  },
+  {
+    "slug": "du-phong-bao-nhieu-la-du",
+    "where": "sections[9].nodes.cau-hoi-1.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Tình huống về cơ sở dữ liệu thanh toán chỉ đưa hai lựa chọn: nhiều bản trong MỘT khu (dẫn tới đường tốt) hoặc nhiều vùng (kết cục xấu). Không có lựa chọn nhiều khu, trong khi closing của chính bài gọi nhiều khu trong một vùng là 'điểm cân bằng đúng'. Bài vung-va-khu-kha-dung (id 324) gọi hai máy cùng một khu là 'dự phòng trên giấy chứ không thật' (keyTakeaways), và tình huống của bài đó chấm kết cục xấu cho đúng thiết kế một khu. Hai bài trong cùng lộ trình đưa ra phán quyết ngược nhau cho cùng một thiết kế, vi phạm quy tắc 5 của repo. Lập luận 'sự cố đã gặp là máy chết' chỉ biện hộ cho việc chưa cần nhiều vùng, không biện hộ cho việc bỏ qua nhiều khu.",
+    "bang_chung": "du-phong closing[0]: 'nhiều khu trong một vùng là điểm cân bằng đúng'; vung-va-khu-kha-dung keyTakeaways: 'Hai máy cùng một khu thì chia sẻ điện và mạng - dự phòng trên giấy chứ không thật'; nút 'single' của tình huống trong vung-va-khu: 'toàn bộ nằm trong một điểm hỏng duy nhất', ending bad."
+  },
+  {
+    "slug": "du-phong-bao-nhieu-la-du",
+    "where": "quiz[1].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Phương án nhiễu này mô tả một mối nguy thật và đặc trưng của chuyển đổi kích hoạt nhầm. Bản chính vẫn khoẻ và vẫn nhận ghi; với sao chép bất đồng bộ, bản sao được đôn lên có thể thiếu những lần ghi đó, nên hai bên có hai bộ dữ liệu lệch nhau. Sự cố GitHub tháng 10/2018 khớp đúng kịch bản này: một đợt đứt mạng 43 giây kích hoạt chuyển đổi, các lần ghi chưa sao chép làm không thể chuyển về an toàn, và hệ thống suy giảm 24 giờ. Lời giải của câu hỏi không nói vì sao phương án này sai. Đây là quiz có chấm điểm, nên người hiểu bài bị chấm sai.",
+    "bang_chung": "https://github.blog/2018-10-30-oct21-post-incident-analysis/ : 'contained a brief period of writes that had not been replicated' (bờ Tây); quiz[1].explanation chỉ nói về thời gian gián đoạn và mất kết nối/bộ nhớ đệm."
+  },
+  {
+    "slug": "phu-thuoc-ben-ngoai-va-cam-ket-cua-ho",
+    "where": "openingOptions[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tính lại: nếu bốn dịch vụ hỏng độc lập thì 0,999^4 = 0,996006. Không giả định độc lập thì xác suất cả bốn cùng chạy chỉ biết nằm trong [0,996; 0,999]: cận dưới theo bất đẳng thức Boole (các lần hỏng không trùng nhau), cận trên bằng min (các lần hỏng trùng hoàn toàn). Như vậy giá trị lớn nhất có thể đạt về mặt toán là 99,9%, và con số 99,6% của đáp án thực ra gần với trường hợp xấu nhất chứ không phải 'trần'. Câu hỏi không nêu giả định độc lập và nối tiếp, còn explanation chỉ bảo vệ đáp án dưới điều kiện 'Nếu ... hỏng độc lập'. Vì vậy phương án 'không tính được' bảo vệ được một phần. Phép nhân theo giả định độc lập là quy ước kỹ thuật phổ biến nên đáp án không sai trong thực hành. Đây là câu mở đầu, không vào điểm trung bình quiz, nên Medium chứ không phải High.",
+    "bang_chung": "python3 calc.py: doc lap 0.996005996001; can duoi Boole 0.996; can tren min 0.999. explanation: 'Nếu cả bốn đều nằm trên đường xử lý chính và hỏng độc lập với nhau'."
+  },
+  {
+    "slug": "phu-thuoc-ben-ngoai-va-cam-ket-cua-ho",
+    "where": "practicePrompt.options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Thêm dự phòng cho từng phụ thuộc (nhà cung cấp thứ hai chạy song song, dùng bộ nhớ đệm khi phụ thuộc hỏng, giảm cấp chức năng) làm tăng độ sẵn sàng của từng mắt xích, nên đổi được phép nhân. Tính lại: hai nhà cung cấp song song, mỗi bên 99,9% và hỏng độc lập, cho 1-(0,001)^2 = 99,9999%; bốn mắt xích như vậy cho chuỗi 99,9996%, vượt mục tiêu 99,9%. Trong khi đó tách một phụ thuộc khỏi đường chính chỉ cho 99,7%. Lời giải chỉ bác 'giám sát' và 'đàm phán', không nhắc phương án này, và quiz[1].explanation của chính bài thừa nhận 'Thêm nhà cung cấp thứ hai cũng cải thiện được'. Phương án nhiễu này đúng, có khi còn hiệu quả hơn đáp án được chọn.",
+    "bang_chung": "python3 calc.py: song song 0.999999, chuỗi 4 = 0.999996; tách 1 phụ thuộc: 0.997003. practicePrompt.explanation: 'Giám sát nhanh hơn không đổi được xác suất, còn đàm phán...' (không nhắc dự phòng). quiz[1].explanation: 'Thêm nhà cung cấp thứ hai cũng cải thiện được'."
+  },
+  {
+    "slug": "thay-doi-la-nguyen-nhan-pho-bien-nhat",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải tự nhận hai phương án nhiễu 'đều đúng'. Lập luận 'chúng nằm trong danh sách của lựa chọn đầu' chỉ đứng được với phương án thứ ba (nhà cung cấp đám mây cập nhật, khớp 'nhà cung cấp'). Phương án thứ tư, lưu lượng người dùng tăng vượt ngưỡng, không có trong danh sách của đáp án (chứng chỉ, dữ liệu vượt ngưỡng, nhà cung cấp) và không thuộc năm loại thay đổi mà bài liệt kê (mã, cấu hình, dữ liệu, nhà cung cấp, thời gian trôi). Vậy khẳng định trong lời giải sai một nửa, và một phương án đúng không bị bao trùm lại bị chấm sai. Đây là câu luyện tập hình thành nên Medium.",
+    "bang_chung": "options[0]: 'chứng chỉ, dữ liệu vượt ngưỡng, nhà cung cấp'; options[3]: 'lưu lượng người dùng có thể đã tăng vượt ngưỡng chịu đựng'; sections[4] chỉ liệt kê Mã/Cấu hình/Dữ liệu/Phía nhà cung cấp/Thời gian trôi."
+  },
+  {
+    "slug": "thay-doi-la-nguyen-nhan-pho-bien-nhat",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi 'Vì sao giảm số lần thay đổi KHÔNG phải cách giảm sự cố?' không có chữ 'chủ yếu' hay 'trực tiếp nhất', vậy mà lời giải nói thẳng rằng ba phương án nhiễu 'đều là hệ quả có thật'. Theo chính lời giải, người chọn một trong ba phương án đó đã đưa ra một lý do đúng nhưng bị chấm sai. Phương án 'đội mất dần thói quen phát hành nên quy trình dễ hỏng khi cần dùng gấp' là một lập luận chuẩn trong thực hành giao phần mềm liên tục. Thân bài (sections[8]) chỉ nêu lý do gom thay đổi, nhưng câu hỏi không giới hạn vào đó. Đây là quiz có chấm điểm.",
+    "bang_chung": "quiz[3].explanation: 'Ba lựa chọn kia đều là hệ quả có thật nhưng chúng gián tiếp hơn.'; quiz[3].question không chứa từ giới hạn nào."
+  }
+]

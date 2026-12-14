@@ -1,0 +1,104 @@
+{
+  "slug": "tro-ly-ai-trong-cuoc-goi-khach-hang-luu-y",
+  "id": 2357,
+  "unit": "L117-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Tôn trọng: tắt ghi âm và AI, rồi ghi chú tay cuộc gọi đó",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng nêu một hành động cụ thể (tắt ghi âm, ghi tay) mà thân bài không dạy - flow chỉ nói 'theo quy trình đã thống nhất'. Đáp án lại vô điều kiện, trong khi ở ngành buộc phải ghi âm (vd. giao dịch tài chính, chứng khoán ở nhiều thị trường) cách đúng là mời khách dùng kênh khác chứ không tắt ghi âm; điều kiện 'Nếu công ty cho phép' chỉ nằm trong explanation.",
+      "nguon": null,
+      "de_xuat": "Đưa điều kiện vào đáp án ('Làm theo quy trình đã thống nhất: nếu được phép thì tắt ghi âm và AI, ghi tay') và thêm một câu trong flow bước 2 nói trường hợp không được phép tắt thì làm gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Khách tiếp tục, hoặc hỏi thêm, hoặc không muốn ghi âm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài (và diagram 'Khách đồng ý tiếp tục') ngầm coi việc khách tiếp tục nói sau thông báo là đã đồng ý. Theo quy định bảo vệ dữ liệu cá nhân ở Việt Nam, sự đồng ý phải rõ ràng và im lặng không được coi là đồng ý; tiếp tục cuộc gọi có đủ hay không cần pháp chế trả lời. Callout có nhắc 'cuộc nào cần xin đồng ý rõ hơn' nên không sai, nhưng flow dạy ngược chiều callout.",
+      "nguon": null,
+      "de_xuat": "Trong flow bước 2 tách 'được thông báo' khỏi 'đã đồng ý' và trỏ sang callout: hỏi pháp chế xem loại cuộc gọi nào cần khách nói rõ đồng ý.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "AI có xu hướng 'làm sạch' lời nói thành kết luận gọn gàng, nên lời chưa quyết dễ thành đã quyết.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế quan trọng nhất của bài - vì sao tóm tắt biến lời có điều kiện/do dự thành kết luận - chỉ được giải thích trong lời giải quiz; thân bài (sections[3]) chỉ nêu hiện tượng bằng một ví dụ. Người học không biết loại câu nào dễ bị đổi (câu điều kiện, câu do dự, phủ định) để biết chỗ nào phải nghe lại.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau heading: tóm tắt nén lời nói về dạng khẳng định, nên ba loại câu dễ bị đổi nhất là câu điều kiện ('nếu...'), câu do dự ('để tôi nghĩ') và câu từ chối mềm; đó là lý do flow bước 4 nghe lại đúng các đoạn ấy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai lỗi hay gặp",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài và là nhãn chứ không phải mệnh đề; sau nó là chuỗi flow → aiLab → comparison → callout → scenario → list không có heading nối.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề ('Khách là người thứ ba, và tóm tắt hay làm sai lời họ') và thêm heading trước comparison/callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[2]",
+      "quote": "Bước 3 - Nghe lại đoạn cam kết, số tiền, ngày hẹn.",
+      "loai": "su-pham",
+      "vi_sao": "Danh sách bốn bước chép lại flow sections[4] và diagram; cùng một quy trình xuất hiện ba lần, cộng keyTakeaways và summary.formula.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng điều flow chưa có, vd. cách viết dòng 'cần hỏi lại' khi lời khách mơ hồ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Thêm số 2 triệu cho đủ ý rồi gửi khách xác nhận",
+      "loai": "bien-tap",
+      "vi_sao": "Số 2 triệu đã có sẵn trong tóm tắt ở đề bài, nên 'thêm' không khớp tình huống; ý đúng của nhiễu là 'giữ số 2 triệu'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Giữ số 2 triệu cho đủ ý rồi gửi khách xác nhận'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Lỗi dịch thuật, vì AI chỉ hiểu tiếng Anh nên dịch sai tiếng Việt",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như tự loại: cuộc gọi tiếng Việt, AI đã chép đúng câu 'để tôi suy nghĩ' trong đề; không phải sai lầm người học thường mắc (luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Lỗi chép lời: AI nghe nhầm từ nên ghi sai câu khách nói'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Giấu đi rồi chờ khách hỏi là cách làm mất lòng tin và có thể sai quy định — tra Luật Bảo vệ quyền lợi người tiêu dùng 2023 và NĐ 13/2023/NĐ-CP: doanh nghiệp có nghĩa vụ thông báo trước khi ghi âm cuộc gọi với người tiêu dùng không; nếu có, bài nên nói thẳng thay vì 'có thể'.",
+    "Khách đồng ý tiếp tục, hoặc hỏi thêm — tiếp tục cuộc gọi sau lời thông báo có được coi là 'đồng ý' xử lý dữ liệu cá nhân (giọng nói, nội dung) theo quy định hiện hành không, hay cần khách nói rõ đồng ý.",
+    "Cuộc gọi này có thể được ghi âm và có công cụ AI hỗ trợ ghi chú — lời thông báo có cần nêu việc dữ liệu được chuyển cho bên thứ ba (nhà cung cấp công cụ AI) không."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ 'để tôi suy nghĩ' thành 'đồng ý gia hạn' và 'nếu không sửa được thì hoàn tiền' thành 'yêu cầu hoàn tiền 2 triệu' cho thấy đúng kiểu sai của tóm tắt AI và đi xuyên suốt opening, quiz, practicePrompt, scenario.",
+  "giong_van": "Ngắn gọn, tự nhiên, giọng nói với đồng nghiệp; điểm yếu là quy trình được lặp ở diagram, flow, list và cơ chế chính nằm trong lời giải quiz thay vì thân bài."
+}

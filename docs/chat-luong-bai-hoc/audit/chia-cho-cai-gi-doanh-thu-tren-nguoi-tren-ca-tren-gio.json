@@ -1,0 +1,127 @@
+{
+ "slug": "chia-cho-cai-gi-doanh-thu-tren-nguoi-tren-ca-tren-gio",
+ "id": 2667,
+ "unit": "L148-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 3,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 2
+ },
+ "total": 68.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[5].items[0]",
+   "quote": "Muốn biết ai bán giỏi hơn: chia cho người.",
+   "loai": "ky-thuat",
+   "vi_sao": "Doanh thu trên đầu người phụ thuộc lượng khách qua cửa, vị trí, giá và cơ cấu mặt hàng, không chỉ tay nghề người bán; và chính bài chỉ ra đếm đầu người lệch khi có người bán thời gian. Ghép 'giỏi hơn' với 'chia cho người' dạy một suy diễn quá tay (quiz[0] cũng dùng 'dù mỗi người bán không giỏi hơn').",
+   "nguon": null,
+   "de_xuat": "Đổi thành 'Muốn so năng suất lao động: chia cho người (hoặc giờ nếu có bán thời gian); nhớ rằng con số còn chịu ảnh hưởng của lượng khách và vị trí'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "title",
+   "quote": "doanh thu trên người, trên ca hay trên giờ",
+   "loai": "su-pham",
+   "vi_sao": "Tiêu đề hứa ba mẫu số nhưng thân bài không phân biệt khi nào chia cho ca khác chia cho giờ (ca dài ngắn khác nhau, ca cao điểm và ca vắng); 'ca' luôn đi kèm 'giờ' như một thứ.",
+   "nguon": null,
+   "de_xuat": "Thêm một đoạn ngắn: chia theo ca khi câu hỏi là xếp ca nào đông/vắng; chia theo giờ khi các ca dài khác nhau.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].title",
+   "quote": "Doanh thu tăng theo số nhân viên với hai mức năng suất",
+   "loai": "bien-tap",
+   "vi_sao": "Biểu đồ là hai đường thẳng qua gốc toạ độ, tức giả định doanh thu tăng tuyến tính theo số người — đúng điều khối aiLab ngay sau chê là kết luận không có cơ sở ('thêm người thì doanh thu cũng tăng theo'). Biểu đồ cũng không đánh dấu điểm A=10 người và B=5 người nên không cho thấy chỗ tổng và trên-đầu-người đảo thứ hạng, là cơ chế bài dạy.",
+   "nguon": null,
+   "de_xuat": "Đánh dấu hai điểm thật (10; 900) và (5; 600) và ghi trong caption rằng đường thẳng là giả định năng suất không đổi, không phải dự báo khi thêm người.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].explanation",
+   "quote": "Hai cửa hàng bán khác mặt hàng vẫn so được nếu bạn chọn mẫu số phù hợp.",
+   "loai": "quiz",
+   "vi_sao": "Khẳng định quá tay: khác mặt hàng thì giá, biên lợi nhuận và lượng khách khác nhau, không mẫu số nào trong bài (người, ca, giờ, m²) khử được. Người hiểu bài có thể bảo vệ một phần phương án nhiễu về cùng mặt hàng.",
+   "nguon": null,
+   "de_xuat": "Viết: 'Khác mặt hàng thì so doanh thu trên người vẫn lệch vì giá và biên khác nhau; nhưng đó là một vấn đề khác với quy mô mà câu hỏi đang hỏi.'",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Khoảnh khắc: hai cửa hàng, hai quy mô",
+   "loai": "su-pham",
+   "vi_sao": "Bài chỉ có một heading; từ chart, list, aiLab, callout tới scenario đều dưới một nhãn tình huống, nên heading không tạo thành chuỗi lập luận.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề, vd. 'Mẫu số là câu hỏi bạn đang trả lời' và 'Đếm đầu người lệch khi giờ làm không đều'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "whyItMatters",
+   "quote": "tổng luôn nghiêng về bên lớn hơn",
+   "loai": "bien-tap",
+   "vi_sao": "Ý 'tổng nghiêng về bên lớn' lặp ở whyItMatters, lead ('Tổng thường nghiêng về bên lớn') và keyTakeaways[0], lại lúc 'luôn' lúc 'thường' — 'luôn' là sai (bên nhỏ vẫn có thể có tổng cao hơn).",
+   "nguon": null,
+   "de_xuat": "Giữ 'thường' và viết lại hai vị trí sau để thêm góc nhìn mới.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[3]",
+   "quote": "Hơn 30 lần (= 120 − 90 = 30",
+   "loai": "quiz",
+   "vi_sao": "Phép tính ghi kèm cho ra đúng 30, không phải 'hơn 30'; chữ 'Hơn' làm phương án lệch với phép tính của chính nó.",
+   "nguon": null,
+   "de_xuat": "Sửa thành 'Gấp 30 lần (= 120 − 90 = 30, ...)'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Nếu B nhiều người làm bán thời gian",
+   "loai": "bien-tap",
+   "vi_sao": "Scenario nói cửa hàng A mới là nơi có nhiều người làm hai buổi mỗi tuần; realWorldExample đặt giả định bán thời gian vào B, làm người học lẫn hai cửa hàng.",
+   "nguon": null,
+   "de_xuat": "Đổi thành A cho khớp với scenario.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "quiz[2]",
+   "ket_qua": "khop",
+   "ghi_chu": "Bài không có khối mã. python3: 900/10 = 90; 600/5 = 120; 600/10 = 60."
+  },
+  {
+   "where": "quiz[3]",
+   "ket_qua": "khop",
+   "ghi_chu": "120/90 = 1,333; 90/120 = 0,75; 10/5 = 2; 120-90 = 30."
+  },
+  {
+   "where": "sections[4]",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Biểu thức x * perA, x * perB với x 1..20 và tham số 20..150 không gây NaN/Infinity."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Khối aiLab bắt đúng ba lỗi thật (so tổng, lẫn 'gấp đôi' với tỉ lệ nhân viên, suy ra thêm người) và scenario nối mẫu số với quyết định xếp ca.",
+ "giong_van": "Rõ, câu ngắn và tự nhiên, nhưng một heading duy nhất và ý 'tổng nghiêng về bên lớn' lặp ở ba trường làm bài đọc như danh sách quy tắc hơn là lập luận."
+}

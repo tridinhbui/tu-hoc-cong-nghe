@@ -1,0 +1,36 @@
+{
+  "unit": "L151-3",
+  "claims": [
+    {
+      "slug": "khi-lo-dan-du-lieu-khong-nen-dan-vao-ai-noi-ai-va-noi-the-nao",
+      "where": "quiz[4].options[1] (đáp án đúng, correct: 1) + quiz[4].explanation",
+      "quote": "Xoá trong máy bạn không xoá được bản đã gửi tới nhà cung cấp",
+      "claim": "Xoá cuộc trò chuyện ở phía người dùng không xoá bản dữ liệu đã gửi tới nhà cung cấp AI.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8809935-how-to-delete-and-archive-chats-in-chatgpt", "trich": "schedules it for permanent deletion from its systems within 30 days"},
+        {"url": "https://help.openai.com/en/articles/8809935-how-to-delete-and-archive-chats-in-chatgpt", "trich": "or OpenAI must retain it longer for security or legal obligations"},
+        {"url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data", "trich": "Deleted from our back-end storage systems within 30 days"},
+        {"url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data", "trich": "included in model training runs that are already in progress"},
+        {"url": "https://support.google.com/gemini/answer/13594961", "trich": "Chats reviewed by human reviewers ... are not deleted when you delete your history"}
+      ],
+      "de_xuat": "Viết lại cho đúng mức: xoá trên ChatGPT/Claude có kích hoạt xoá phía máy chủ, nhưng không tức thì (tới ~30 ngày) và có ngoại lệ (nghĩa vụ pháp lý/an ninh, chat bị gắn cờ vi phạm giữ tới 2 năm ở Claude, chat đã qua người duyệt giữ tới 3 năm ở Gemini, dữ liệu đã vào lượt huấn luyện). Phương án gợi ý, giữ độ dài tương đương: 'Xoá trên màn hình không thu hồi ngay bản nhà cung cấp đã nhận'. Explanation: 'Dữ liệu đã tới máy chủ nhà cung cấp; xoá chỉ hẹn xoá sau tới 30 ngày, có ngoại lệ, và làm bạn mất bằng chứng.' Kết luận hành vi của bài (báo sớm, không xoá bằng chứng) vẫn đúng.",
+      "ghi_chu": "Theo trợ giúp chính thức đọc ngày 2026-11-30: ChatGPT và Claude (gói cá nhân) xoá khỏi hệ thống phía máy chủ trong vòng 30 ngày sau khi người dùng xoá; Gemini giữ chat đã qua người duyệt tới 3 năm dù đã xoá lịch sử. Vì vậy câu 'không xoá được' là nói quá: đúng là không xoá ngay và không đảm bảo xoá hết, nhưng sai nếu hiểu là bản phía nhà cung cấp vẫn còn mãi. Người học làm theo bài vẫn hành động đúng, nên mức Medium. Hạn mức tìm kiếm WebSearch đã hết trong lượt này; các trang trên được mở trực tiếp bằng WebFetch."
+    },
+    {
+      "slug": "khi-lo-dan-du-lieu-khong-nen-dan-vao-ai-noi-ai-va-noi-the-nao",
+      "where": "explanation (giải thích câu hỏi mở đầu)",
+      "quote": "Xoá cuộc trò chuyện không xoá được bản đã gửi đi và còn che mất bằng chứng cần cho việc xử lý.",
+      "claim": "Cùng khẳng định: xoá cuộc trò chuyện không xoá được bản đã gửi đi.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8809935-how-to-delete-and-archive-chats-in-chatgpt", "trich": "schedules it for permanent deletion from its systems within 30 days"},
+        {"url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data", "trich": "Deleted from our back-end storage systems within 30 days"}
+      ],
+      "de_xuat": "Đổi thành: 'Xoá cuộc trò chuyện không thu hồi ngay bản đã gửi đi (nhà cung cấp còn giữ tới khoảng 30 ngày, lâu hơn nếu có ngoại lệ) và còn che mất bằng chứng cần cho việc xử lý.' Câu cuối về việc nhờ AI 'quên' không đảm bảo xoá là đúng, giữ nguyên.",
+      "ghi_chu": "Nửa sau của câu (che mất bằng chứng) và câu về lệnh yêu cầu AI quên đều đúng; chỉ cụm 'không xoá được bản đã gửi đi' là nói quá so với chính sách hiện hành."
+    }
+  ]
+}

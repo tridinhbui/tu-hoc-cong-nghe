@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "email-hoa-don-tu-luu-vao-thu-muc",
+    "where": "quiz[0].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chính bài này (sections[3]) tách ba thứ: 'một điều xảy ra (email về)', 'một cách nhận ra (đúng người gửi, có tệp)', và gọi riêng điều xảy ra là kích hoạt; flow sections[4] cũng tách 'Email về hộp thư' khỏi 'Kiểm điều kiện'. Bài 3 cùng chặng (quiz[3].explanation) nói kích hoạt chỉ nói điều gì xảy ra, cần điều kiện đi kèm. Theo định nghĩa của chính bài, đáp án khoá gộp kích hoạt + điều kiện, và explanation loại 'bất kỳ email nào' bằng lý do 'sẽ lưu cả thư rác' - lý do này chỉ đúng nếu không có bước kiểm điều kiện, trái với flow của bài. Người học hiểu đúng sections[3] có cơ sở chọn phương án 2. Tuy vậy không phải khoá sai hoàn toàn: trong công cụ thật (bộ lọc người gửi/tệp đính kèm nằm ngay trong trigger email), đáp án khoá vẫn là 'kích hoạt rõ ràng' hợp lý, nên câu này mơ hồ/không nhất quán chứ không phải nhiễu kia 'mới đúng'. Hạ xuống Medium.",
+    "bang_chung": "sections[3]: 'điều xảy ra trước gọi là kích hoạt (trigger)', với 'cách nhận ra (đúng người gửi, có tệp)' liệt kê riêng; sections[4].steps[0]='Email về hộp thư', steps[1]='Kiểm điều kiện'; kich-hoat-la-cai-gi-xay-ra-truoc quiz[3].explanation: 'Kích hoạt chỉ nói điều gì xảy ra'."
+  },
+  {
+    "slug": "ke-viec-lap-lai-tuan-truoc-cua-ban",
+    "where": "quiz[2].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài không có khối nào dạy phép tính hoàn vốn, nhưng câu hỏi tự chứa đủ dữ kiện và tự định nghĩa 'bù được công dựng'; bước duy nhất cần kiến thức bài là phút tiết kiệm mỗi tuần = số lần × số phút (dạy ở sections[3], chart, keyTakeaways), phần còn lại là một phép chia hiển nhiên. whyItMatters đã đặt ra ý 'tốn giờ dựng hơn giờ tiết kiệm'. Mọi nhiễu là phép chia sai bằng các đại lượng đã dạy (÷2, ÷15, ÷60), đúng rule 3. Số học đúng: 15×2=30 phút/tuần, 240÷30=8 tuần. Đây là câu vận dụng hợp lệ, không phải lỗi High; tối đa là góp ý Low nên thêm một câu về công dựng vào thân bài.",
+    "bang_chung": "python3: 240/(15*2) = 8.0; khoá correct=3 -> '8 tuần (= 240 ÷ 30)'; grep 'công dựng|giờ dựng|bù được' chỉ thấy ở whyItMatters và quiz[2]."
+  },
+  {
+    "slug": "kich-hoat-la-cai-gi-xay-ra-truoc",
+    "where": "sections[7].nodes.both.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nút 'both' nêu nguyên nhân là 'biểu mẫu bị gửi lại hai lần', tức hai lần gửi tạo hai dòng lịch hẹn. Luồng nhắc chạy theo giờ 5 giờ chiều duyệt từng dòng; cột 'đã nhắc' theo từng dòng nên cả hai dòng đều trống lúc chạy và khách vẫn nhận hai email. Cờ đánh dấu chỉ chặn việc cùng một dòng bị xử lý lại (luồng chạy lại/thử lại), không chặn dòng trùng. Vậy nhánh 'good' và kết 'khách được nhắc đúng một lần' không đúng với nguyên nhân kịch bản nêu; cần khử trùng theo khách + giờ hẹn (hoặc chặn gửi trùng ở biểu mẫu). Lỗi có thật, nhưng kỹ thuật đánh dấu đã xử lý vẫn là kỹ thuật đúng cho trường hợp chạy lại (aiLab cùng bài dùng nó đúng chỗ), và đây là khối luyện tập hình thành, không chấm vào quiz; Medium thay vì High.",
+    "bang_chung": "sim.py trong scratchpad/verify-run/L124-1-a: 'per-row flag, emails sent: 2'; 'second run of same flow, emails sent: 0'; 'dedupe by khach+hen, emails sent: 1'."
+  }
+]

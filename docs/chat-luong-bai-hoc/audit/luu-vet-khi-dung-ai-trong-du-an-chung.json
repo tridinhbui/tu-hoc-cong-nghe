@@ -1,0 +1,122 @@
+{
+  "slug": "luu-vet-khi-dung-ai-trong-du-an-chung",
+  "id": 1274,
+  "unit": "L058-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Để tuân thủ các quy định về minh bạch trong việc sử dụng công cụ tự động",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn (\"phục vụ mục đích gì?\") mà tuân thủ quy định/chính sách công bố việc dùng AI (của công ty, của dự án mã nguồn mở, nguồn gốc giấy phép mã) là một mục đích có thật của việc ghi lại; phương án nhiễu này cũng đúng. Lời giải còn khẳng định quá: \"đó là lợi ích thật duy nhất của việc ghi lại\".",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi (\"Với người rà soát, ghi lại việc dùng AI giúp gì?\") hoặc thay nhiễu bằng một sai lầm thật; bỏ chữ \"duy nhất\" trong lời giải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì các thành viên khác thường tin tưởng mã đã được gộp vào nhánh chính",
+      "loai": "quiz",
+      "vi_sao": "Đây là một phần của chính cơ chế bài dạy ở sections[7] (người khác đọc, học theo và xây tiếp lên mã đã gộp — tức là tin nó). Người hiểu bài bảo vệ được phương án này; lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một nhầm lẫn rõ ràng sai (vd. đổ nguyên nhân cho số người dùng công cụ) hoặc nói trong lời giải vì sao tin tưởng chưa đủ giải thích sự lan rộng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Chia sẻ giữa bạn và người rà soát, vì cả hai đều đã xem qua đoạn mã đó",
+      "loai": "quiz",
+      "vi_sao": "Ở nhiều đội, người rà soát/duyệt cũng chịu một phần trách nhiệm cho mã được gộp; luận điểm bài dạy là công cụ không chia trách nhiệm, nhưng lời giải chỉ bác chuyện chia với công cụ chứ không bác chuyện chia với người rà soát, trong khi đáp án đúng nói \"hoàn toàn\".",
+      "nguon": null,
+      "de_xuat": "Bỏ nhiễu \"người rà soát\" hoặc đổi đáp án thành \"Bạn - công cụ không phải đồng nghiệp để chia trách nhiệm\" và nói rõ vai trò người rà soát trong lời giải.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].left.text",
+      "quote": "Đó là mục đích duy nhất mà việc ghi lại KHÔNG phục vụ được",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối không báo trước: lưu vết nguồn gốc thực tế có giúp phân tích sự cố (biết đoạn nào sinh tự động, đã kiểm ở mức nào) và giúp kiểm giấy phép/nguồn gốc mã; bài không nhắc khía cạnh giấy phép.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"không phải để đẩy trách nhiệm đi\" và thêm một câu về lưu vết phục vụ truy nguyên/giấy phép.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[1]",
+      "quote": "Cái gì không bao giờ được đưa vào câu lệnh - nối với ranh giới an toàn ở bài 6.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Ba dòng\" quy ước không nhất quán giữa các trường: realWorldExample/application nói ba dòng là \"phần nào được dùng AI, phần nào không, và ai kiểm gì\"; list ở đây gộp hai ý đầu và thêm \"cái gì không đưa vào câu lệnh\"; flow bước 3 lại biến chúng thành ba dòng mô tả yêu cầu gộp mã (\"đã kiểm gì... còn gì chưa kiểm\"); scenario nút ghi dùng bộ ba khác nữa.",
+      "nguon": null,
+      "de_xuat": "Tách rõ hai thứ: quy ước của đội (ba dòng) và mô tả một yêu cầu gộp mã (phần dùng AI, giả định đã kiểm, chỗ chưa kiểm); dùng một bộ ba thống nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.khong.text",
+      "quote": "tập trung vào hai chỗ AI hay sai: giả định ngầm và tên hàm",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: mã do AI sinh còn hay sai ở trường hợp biên, bảo mật, xử lý lỗi, phiên bản thư viện; \"tên hàm\" (ý là hàm/API không tồn tại) chỉ được làm rõ ở flow bước 4, còn ở comparison và practicePrompt đọc như \"cách đặt tên hàm\".",
+      "nguon": null,
+      "de_xuat": "Nói \"hai chỗ đặc trưng trong số nhiều chỗ\" và viết rõ \"hàm hoặc API không tồn tại\" ở lần đầu nhắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Câu hỏi về trách nhiệm",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn (\"Câu hỏi về trách nhiệm\", \"Ghi lại để làm gì\", \"Quy tắc quan trọng nhất\", \"Ba dòng viết ra\"), đọc riêng không ra mạch lập luận; thân bài ngắn, chủ yếu khẳng định, không có ví dụ một mô tả yêu cầu gộp mã thật.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. \"Công cụ không phải đồng nghiệp, nên trách nhiệm không chia được\") và thêm một khối code/text minh hoạ một mô tả PR có lưu vết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "không viết ra thì ranh giới lỏng nhất trong đội trở thành ranh giới thật của cả đội",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở realWorldExample, quiz[3], keyTakeaways[3], application.secondary và closing[0]; câu \"trình soạn thảo hay trình dịch\" cũng lặp ở explanation, callout, quiz[0], scenario, summary.",
+      "nguon": null,
+      "de_xuat": "Giữ câu ở một chỗ, các trường sau thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao câu mã này AI viết không phải một lời giảm nhẹ?",
+      "loai": "bien-tap",
+      "vi_sao": "Thiếu ngoặc kép quanh câu được trích nên đọc như câu hỏng; \"trình dịch\" thường gọi là \"trình biên dịch\" (compiler).",
+      "nguon": null,
+      "de_xuat": "Viết: Vì sao câu \"mã này AI viết\" không phải một lời giảm nhẹ?",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Luận điểm trung tâm (công cụ không chia trách nhiệm; lưu vết để phân bổ sự chú ý khi rà soát) rõ và được scenario minh hoạ có hệ quả cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng heading là nhãn và vài câu then chốt lặp gần nguyên văn ở năm sáu trường."
+}

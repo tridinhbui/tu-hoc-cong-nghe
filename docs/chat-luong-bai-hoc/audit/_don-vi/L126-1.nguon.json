@@ -1,0 +1,32 @@
+{
+  "unit": "L126-1",
+  "claims": [
+    {
+      "slug": "bieu-mau-dang-ky-cho-cau-lac-bo-cua-ban",
+      "where": "sections[4].steps[3].detail",
+      "quote": "Mỗi lần có người gửi, bảng thêm một dòng, các cột là các câu hỏi theo thứ tự.",
+      "claim": "Bảng trả lời Google Forms/Microsoft Forms: mỗi lượt gửi một dòng, các cột là các câu hỏi theo thứ tự.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.google.com/docs/answer/2917686?hl=en",
+          "trich": "Trang đã mở chỉ nói phản hồi được đặt vào một bảng trong Sheets; không nói về bố cục cột."
+        }
+      ],
+      "de_xuat": "Khi xác minh được, cân nhắc thêm: cột đầu là Dấu thời gian (và cột email nếu bật thu email), sau đó mới tới các câu hỏi theo thứ tự.",
+      "ghi_chu": "Hết lượt WebSearch của lượt chạy (giới hạn 200 lượt chung); chỉ mở được một trang trợ giúp Google và trang đó không nói về cột. Theo hiểu biết chung, bảng Google Forms có cột Timestamp đứng đầu, rồi Email Address nếu thu email, rồi các câu hỏi theo thứ tự; Microsoft Forms xuất Excel còn có thêm ID, Start time, Completion time, Email, Name. Câu trong bài đúng về hướng nhưng bỏ qua các cột hệ thống. Chưa có nguồn nên không hạ thành sai."
+    },
+    {
+      "slug": "cau-hoi-lua-chon-de-bang-khong-lan-lon",
+      "where": "sections[4].steps[2].detail",
+      "quote": "Bạn nhìn số người chọn 'Khác' để biết danh sách còn thiếu mục nào.",
+      "claim": "Có thể đếm số người chọn 'Khác' trong bảng trả lời để biết danh sách còn thiếu mục nào.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Khi xác minh được, cân nhắc nói rõ: trong bảng, ô của người chọn 'Khác' thường chứa chữ họ tự gõ chứ không phải chữ 'Khác', nên đếm các giá trị không thuộc danh sách rồi đọc chúng để tìm mục còn thiếu.",
+      "ghi_chu": "Hết lượt WebSearch; không có nguồn chính thức nào được mở cho điểm này. Theo hiểu biết chung, Google Forms ghi phần chữ gõ vào ô 'Khác' thẳng vào cùng cột (không ghi chữ 'Other'), Microsoft Forms cũng tương tự trong Excel. Ý sư phạm (nhìn câu trả lời 'Khác' để phát hiện mục còn thiếu) vẫn hợp lý; chỉ có cách đếm có thể không trực tiếp như câu văn gợi ý. Cùng ý xuất hiện ở quiz[2].explanation."
+    }
+  ]
+}

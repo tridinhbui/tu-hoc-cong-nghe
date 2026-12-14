@@ -1,0 +1,124 @@
+{
+  "slug": "bai-tap-phan-hoa-ma-khong-gan-nhan-hoc-sinh",
+  "id": 2033,
+  "unit": "L085-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Tên mô tả việc làm nên không xếp hạng em nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Khởi động → Tăng tốc → Khám phá vẫn là một thang có thứ tự rõ; học sinh giải mã ra ngay mức nào thấp nhất, và chính bài thừa nhận điều đó khi cô Lan 'để ý những em chọn Khởi động quá nhiều'. Đáp án khẳng định tuyệt đối 'không xếp hạng' mà thân bài không nói giới hạn này; bài 2023 (chinh-do-kho-cua-bai-doc-theo-trinh-do) dùng tên trung tính A, B, C nên tránh được thứ tự.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Tên mô tả việc làm nên giảm cảm giác bị so sánh' và thêm vào paragraph một câu: tên theo việc làm chỉ làm mờ thứ hạng, phần giữ được là quyền tự chọn và đổi mức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Cách trình bày và phông chữ của mỗi phiếu bài tập",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nói giao diện 'có thể khác theo mức', trong khi lập luận chính của thân bài là chính khác biệt nhìn thấy được (phiếu màu) để lộ thứ hạng. Một người hiểu bài có thể bảo vệ việc giữ phiếu ba mức trông giống nhau; câu hỏi 'cần giữ giống nhau' khiến nhiễu này đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm không bảo vệ được (vd. 'Độ khó của từng câu ở cả ba mức'), hoặc sửa lời giải để không phủ nhận lợi ích của hình thức đồng nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Mục tiêu học",
+      "loai": "quiz",
+      "vi_sao": "Đáp án 12 ký tự bên cạnh các nhiễu 24–49 ký tự: ngắn nhất rõ rệt, vi phạm luật 6 AGENTS.md. Tương tự quiz[3] (đáp án ngắn nhất) và quiz[5] (đáp án dài nhất, 77 so với 56–60); 5/6 câu quiz lệch khỏi dải ±20%.",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu ngắn hoặc thêm mệnh đề cho đáp án ('Mục tiêu học mà cả ba mức cùng dẫn tới') để bốn phương án cùng dải độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Bạn có bốn mức bài tập cho cùng một chủ đề.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở đầu nói bốn mức, tiêu đề scenario 'Bốn mức bài và một lớp 35 em' cũng nói bốn, nhưng diagram, flow, scenario.s1, aiLab và quiz đều là ba mức.",
+      "nguon": null,
+      "de_xuat": "Thống nhất 'ba mức' ở openingQuestion và sections[6].title.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Chốt một mục tiêu duy nhất cho cả lớp.",
+      "loai": "su-pham",
+      "vi_sao": "Khối list lặp lại đúng chuỗi bước của flow (sections[4]), diagram, summary.formula và keyTakeaways — cùng một chuỗi xuất hiện năm lần; list đứng sát closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph 'Sai lầm thường gặp' (vd. em tự chọn mãi mức thấp, ba mức lệch mục tiêu) thay vì nhắc lại các bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Nhãn không cần nói ra cũng vẫn hiện",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và một paragraph ba câu; cơ chế vì sao nhãn làm hại ('lâu dần tin điều đó') và vì sao tự chọn hiệu quả chỉ được nêu, không giải thích; trực giác nằm trong feynman (sections[1]) vốn bị gập vào 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3] thành nhiều đoạn có cụm in đậm: vì sao học sinh đọc được thứ hạng, vì sao quyền đổi mức quan trọng, giới hạn của tự chọn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[5].options[3]",
+      "quote": "Vì AI luôn xếp các em theo thứ tự chữ cái tên bất kể yêu cầu",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (luật 3); bị loại ngay khi đọc, cùng với 'Vì AI chỉ soạn được bài khi không biết học sinh là ai cả', biến câu thành chọn một trong hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Vì AI cần tên học sinh mới cá nhân hoá được, nên chỉ cần xoá họ' (nhầm ẩn danh hoá với không chia sẻ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].task",
+      "quote": "cộng phân số cùng mẫu số cho lớp 5",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo chương trình GDPT 2018, phép cộng phân số (cùng mẫu và khác mẫu) dạy ở lớp 4; lớp 5 chủ yếu ôn tập. Ví dụ giáo viên Việt Nam đọc sẽ thấy lệch khối lớp.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'lớp 4', hoặc chọn chủ đề lớp 5 (vd. cộng phân số khác mẫu, số thập phân).",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise, không có mã trong question; không có gì để chạy. Đã đo độ dài phương án mọi câu bằng python3."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bạn cần ba mức bài về cộng phân số cùng mẫu số cho lớp 5 — phép cộng phân số cùng mẫu số thuộc lớp 4 hay lớp 5 trong chương trình GDPT 2018?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chinh-do-kho-cua-bai-doc-theo-trinh-do",
+      "noi_dung": "Không mâu thuẫn đáp án, nhưng bài 2023 dạy tên trung tính A, B, C (không thứ tự) còn bài này dạy 'Khởi động, Tăng tốc, Khám phá' và nói nó 'không xếp hạng em nào' — hai lời khuyên về đặt tên mức nên được nối với nhau."
+    }
+  ],
+  "diem_manh": "Scenario lớp 35 em với em Tú và aiLab ba mức cộng phân số là ví dụ cụ thể, đúng việc giáo viên sẽ làm ngay.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ẩn dụ thực đơn dễ hiểu; nhưng chỉ một heading, phần dạy mỏng và chuỗi bước lặp ở năm trường."
+}

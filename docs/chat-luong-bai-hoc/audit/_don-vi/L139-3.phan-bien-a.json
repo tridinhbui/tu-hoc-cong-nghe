@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "loi-tu-du-lieu-ban-nhap-vao-khong-phai-tu-cong-cu",
+    "where": "sections[9].nodes.bad_delete.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nút s1 nói tổng bảng THẤP hơn sổ 12 triệu; s2 nói dòng 'Bình Dương ' có dấu cách là một đơn 12 triệu. Vậy 12 triệu đó là phần đang không được tính. Xoá dòng thì tổng vẫn thiếu đúng 12 triệu, cùng chiều cũ, không đổi chiều. Câu 'lệch theo hướng ngược lại so với sổ' sai về số học. Kết luận 'đây là lựa chọn xấu' và câu 'đơn hàng thật bị xoá' vẫn đúng, chỉ lý do nêu ra là sai, nên hạ còn Medium. Ý phụ về SUMIF không đứng vững: khối aiLab (sections[7]) đã nói công cụ 'xếp dòng đó vào một nhóm riêng, không cộng vào nhóm', tức là bài có ngầm định tổng được cộng theo nhóm. Câu 'Tổng bảng khớp nhóm' trong bad_delete cũng theo cùng mô hình đó.",
+    "bang_chung": "Gọi S là sổ. Trước khi xoá: tổng bảng = S - 12 (đơn 12 triệu rơi khỏi nhóm 'Bình Dương'). Sau khi xoá dòng: tổng bảng = S - 12. Chênh lệch = -12 triệu trước và sau, cùng dấu. s1: 'thấp hơn sổ kế toán 12 triệu'; s2: 'Dòng có dấu cách là một đơn 12 triệu'."
+  },
+  {
+    "slug": "nho-nguoi-ho-tro-giup-bang-mot-tin-nhan-goi-gon",
+    "where": "sections[6].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đây là bản nháp mẫu hiện ra khi người học chọn đủ ba phần good, nhưng nó có dòng 'em gửi kèm 10 dòng đã che tên khách'. Đề bài (task) và ba phương án good không nhắc tới file mẫu, và cũng không có con số 10. Phần 'format' chỉ yêu cầu viết 'theo năm ý', nên AI có thể chừa chỗ cho mục dữ liệu mẫu, nhưng không được khẳng định là đã gửi kèm 10 dòng. Phương án good của phần 'tried' còn dặn rõ 'Không thêm cách nào khác'. Vậy bản nháp mẫu mắc đúng lỗi mà sections[4] và bước 'Đọc lại' ở sections[5] dạy người học phải bắt. Lỗi có thật. Tôi hạ xuống Medium vì aiLab là khối thực hành không chấm điểm và lỗi chỉ nằm ở một dòng.",
+    "bang_chung": "task: 'đã thử bỏ dòng 14 ... lưu file lại bằng định dạng khác ... Hạn: 3 giờ', không nhắc file mẫu. sections[4]: 'chắc nó không thêm một cách thử ... hoặc một con số bạn chưa thấy'. responses[0]: 'em gửi kèm 10 dòng đã che tên khách'."
+  }
+]

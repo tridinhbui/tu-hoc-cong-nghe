@@ -1,0 +1,146 @@
+{
+  "slug": "du-phong-bao-nhieu-la-du",
+  "id": 175,
+  "unit": "L012-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.cau-hoi-2.choices[0].label",
+      "quote": "Chuyển sau vài lần kiểm tra hỏng liên tiếp, và thử kích hoạt có kế hoạch",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhánh 'tốt' của tình huống khẳng định cơ chế 'vài lần kiểm tra hỏng liên tiếp' thì 'không bị nghẽn mạng ngắn đánh lừa', trong khi realWorldExample của chính bài mô tả đúng cơ chế đó ('dựa trên vài lần kiểm tra thất bại liên tiếp') là thứ bị một đợt nghẽn ngắn đánh lừa. Bài tự mâu thuẫn và dạy rằng đặt ngưỡng nhiều lần là đủ miễn nhiễm - sai: nó chỉ giảm báo động giả, nghẽn kéo dài hơn ngưỡng vẫn kích hoạt nhầm.",
+      "nguon": null,
+      "de_xuat": "Sửa nút 'tot': ngưỡng nhiều lần làm GIẢM chứ không loại bỏ kích hoạt nhầm; thêm điều kiện xác nhận từ nhiều điểm quan sát (quorum) hoặc chờ có giới hạn, và nói rõ giới hạn đó. Hoặc sửa realWorldExample để không mâu thuẫn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "nếu loại sự cố được nêu chưa từng xảy ra và cũng không có dấu hiệu sắp xảy ra, cuộc bàn luận có thể dừng ở đây",
+      "loai": "su-pham",
+      "vi_sao": "Lấy 'đã từng xảy ra chưa' làm cổng quyết định là quá đơn giản hoá đánh giá rủi ro: rủi ro là xác suất nhân hậu quả. Sự cố mất cả vùng hiếm khi đã xảy ra với một hệ thống cụ thể nhưng với cơ sở dữ liệu thanh toán hậu quả có thể là sống còn, và có ngành bị quy định phải có phương án khôi phục ở vùng khác. Bài (cả quiz[2], scenario nút 'nhieu-vung') dạy dừng bàn luận chỉ vì chưa gặp - dẫn tới quyết định sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thứ nhất thành 'chống sự cố cụ thể nào, xác suất và thiệt hại nếu nó xảy ra là bao nhiêu' và nêu rằng sự cố hiếm nhưng thiệt hại lớn (mất vùng, yêu cầu tuân thủ) vẫn có thể đáng mua bảo hiểm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.cau-hoi-1.choices[0].label",
+      "quote": "Dùng nhiều bản trong một khu, vì sự cố đã gặp là máy chết",
+      "loai": "ky-thuat",
+      "vi_sao": "Đường 'tốt' của tình huống chọn mọi bản sao cơ sở dữ liệu thanh toán trong CÙNG một khu, bỏ qua lựa chọn nhiều khu - trong khi closing của chính bài nói 'nhiều khu trong một vùng là điểm cân bằng đúng' và bài vung-va-khu-kha-dung gọi hai máy cùng một khu là 'dự phòng trên giấy chứ không thật' vì chia sẻ điện, mạng, toà nhà. Tình huống thưởng cho đúng lựa chọn mà bài khác dạy là sai.",
+      "nguon": null,
+      "de_xuat": "Thêm lựa chọn 'nhiều khu trong một vùng' làm đường tốt (chống máy chết lẫn sự cố toà nhà, độ trễ thấp), để 'một khu' thành nhánh cần cân nhắc.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì bản dự phòng có thể chưa có dữ liệu mới nhất nên gây mất mát thông tin",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này cũng đúng: với sao chép bất đồng bộ (mặc định ở nhiều hệ quản trị CSDL), một lần chuyển đổi nhầm sang bản sao đang trễ làm mất các giao dịch đã xác nhận, hoặc sinh hai bản cùng nhận ghi (split-brain). Đây là một lý do chính khiến chuyển đổi nhầm nguy hiểm; lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật (vd. 'Vì chuyển đổi luôn làm mất toàn bộ dữ liệu') hoặc đổi câu hỏi thành 'điều gì khiến gián đoạn kéo dài hơn sự cố gốc', và nhắc mất dữ liệu như một rủi ro bổ sung trong lời giải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Sự khác biệt về cấu hình giữa hai bản do chúng được cập nhật vào những thời điểm khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Lệch cấu hình giữa bản chính và bản dự phòng (configuration drift) chính là loại rủi ro hay bị bỏ qua nhất cùng với cơ chế chuyển đổi; lời giải gọi nó là 'chi phí thật và thường được tính' mà không có cơ sở. Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay phương án bằng một chi phí thường được tính thật (vd. tiền thuê máy cho bản dự phòng).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Có những sự cố mà nguyên nhân gốc chính là cơ chế chuyển đổi",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không nói vì sao bộ phát hiện nhầm (nó nhìn từ một điểm, không phân biệt được 'bản chính chết' với 'đường mạng tới nó nghẽn'), không nói chuyển qua chuyển lại xảy ra thế nào, không nói split-brain. Đây là chỗ T2 bị giữ ở mức 2.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn từng bước: kiểm tra sức khoẻ thất bại -> bộ điều phối không phân biệt được mạng hay máy -> thăng cấp bản sao -> hậu quả (mất kết nối, bộ nhớ đệm nguội, dữ liệu trễ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Chuyển đổi kích hoạt nhầm",
+      "loai": "nguon",
+      "vi_sao": "realWorldExample không phải ví dụ thật (không công ty, không năm) và lặp gần nguyên văn sections[3], explanation, scenario 'duyet-luon' và quiz[1] - cùng câu 'gián đoạn dài hơn nhiều so với đợt nghẽn ban đầu' xuất hiện năm lần.",
+      "nguon": null,
+      "de_xuat": "Dùng một sự cố thật đã có báo cáo công khai về chuyển đổi tự động kích hoạt nhầm sau một đợt mất kết nối mạng ngắn (cần tra nguồn), và viết lại các trường còn lại để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Nhiều bản trong một khu: rẻ nhất, chống được một tiến trình hoặc một máy chết.",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ Anh phổ biến bị dịch đứng một mình: 'khu' (availability zone), 'vùng' (region), 'cơ chế chuyển đổi' (failover) không kèm từ gốc; bài cùng chặng vung-va-khu-kha-dung còn dùng 'khu khả dụng'.",
+      "nguon": null,
+      "de_xuat": "Lần đầu xuất hiện ghi 'khu khả dụng (availability zone)', 'vùng (region)', 'chuyển đổi dự phòng (failover)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Phần bị bỏ qua khi tính rủi ro",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn ('Phần bị bỏ qua khi tính rủi ro', 'Hai câu hỏi, theo thứ tự', 'Các mức, và giá của chúng'), đọc riêng không ra mạch lập luận; thân bài ngắn, chủ yếu callout - comparison - list.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, vd. 'Cơ chế chuyển đổi là mã, và mã kích hoạt nhầm được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu đầu kiểm tra chính quyết định đó",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí trong practicePrompt (không bị đảo nên vẫn đúng hiện tại).",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Câu hỏi về sự cố cụ thể kiểm tra chính quyết định đó'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toan-bai",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Có những sự cố mà nguyên nhân gốc chính là cơ chế chuyển đổi kích hoạt nhầm trong khi bản chính vẫn khoẻ - cần một sự cố thật có báo cáo công khai để thay realWorldExample chung chung"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "vung-va-khu-kha-dung",
+      "noi_dung": "Bài kia: hai máy cùng một khu khả dụng chia sẻ điện, mạng, toà nhà nên là 'dự phòng trên giấy chứ không thật'; bài này cho đường tốt của tình huống là đặt mọi bản sao CSDL thanh toán trong một khu."
+    }
+  ],
+  "diem_manh": "Luận điểm trung tâm (cơ chế chuyển đổi tự nó là nguồn sự cố, và lớp chưa kích hoạt thử chỉ là giả định) đúng và hữu ích cho người duyệt thiết kế.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng heading là nhãn và cùng một câu chuyện chuyển đổi nhầm bị lặp gần nguyên văn ở năm trường."
+}

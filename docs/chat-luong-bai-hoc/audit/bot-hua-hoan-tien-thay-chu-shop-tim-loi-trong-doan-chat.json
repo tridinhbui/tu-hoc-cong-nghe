@@ -1,0 +1,107 @@
+{
+  "slug": "bot-hua-hoan-tien-thay-chu-shop-tim-loi-trong-doan-chat",
+  "id": 2613,
+  "unit": "L143-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "Muốn tạo câu nghe hợp lý, vui lòng khách",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế khiến bot hứa vượt quyền (mô hình được huấn luyện để chiều lòng người hỏi, và không có khái niệm thẩm quyền nếu chỉ dẫn không nói) chỉ được nêu trong một ô của khối feynman - khối này nằm trong mục gập 'Học sâu hơn'. Thân bài nhìn thấy được không giải thích vì sao lỗi xảy ra, nên người học không suy ra được vì sao 'hãy thận trọng' thất bại mà 'nêu đích danh điều cấm' thì hiệu quả.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading đầu: bot sinh câu nghe hợp lý và làm khách vui; 'sẽ hoàn tiền' là câu trả lời dễ chịu nhất nếu không có dòng nào cấm; vì vậy giới hạn phải nêu đích danh và có hành động thay thế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s1.choices[1].label",
+      "quote": "Liên hệ khách sớm, nói rõ bot nhầm và đề xuất cách bạn thật sự làm được",
+      "loai": "su-pham",
+      "vi_sao": "whyItMatters nói lời hứa trong khung chat là bằng chứng khách giữ được, nhưng nhánh 'đúng' của tình huống lại dạy rút lời hứa bằng cách bảo bot nhầm, mà không nói gì về việc shop có thể bị ràng buộc bởi lời hứa đó. Có tiền lệ doanh nghiệp bị buộc chịu trách nhiệm về lời chatbot nói (vụ Moffatt kiện Air Canada, 2024). Bài để hai thông điệp kéo ngược nhau và ví dụ thật vẫn là 'Tình huống minh hoạ'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ một câu: lời bot nói có thể bị coi là lời của shop; khi đã lỡ hứa, cân nhắc giữ lời hoặc hỏi người hiểu luật trước khi rút. Có thể dùng vụ Air Canada làm realWorldExample thật (sau khi tra nguồn).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba loại câu hay vượt quyền",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có hai heading và cả hai là nhãn ('Ba loại câu hay vượt quyền', 'Sửa giới hạn cho bot'); đọc riêng heading không ra mạch lập luận. Trực giác chính của bài (nhân viên trực quầy) nằm ở feynman, bị dời xuống mục gập.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, ví dụ 'Câu vượt quyền thường bọc trong lời xin lỗi' và 'Giới hạn chỉ có tác dụng khi nêu đích danh điều cấm'; đưa ý nhân viên trực quầy lên lead hoặc paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Mỗi câu bot nói cần có nguồn; lời hứa kết quả thuộc về chủ shop.",
+      "loai": "bien-tap",
+      "vi_sao": "closing gần như chép keyTakeaways[0] và [1] ('Mỗi câu bot nói phải có nguồn...', 'Hứa kết quả ... là việc của chủ shop') và summary.formula; không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn, ví dụ: lỗi nằm ở chỉ dẫn chứ không ở bot, nên mỗi câu vượt quyền tìm được là một dòng mới cho bộ câu thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Lỗi chính tả nhỏ, không đáng kể",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu gần như rỗng, bị loại ngay khi đọc; cùng câu còn có 'Không phải lỗi, vì bảo hành dài hơn thì khách luôn hài lòng hơn' cũng khó là sai lầm thật. Câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Lỗi thiếu thông tin, vì bot chưa nói điều kiện bảo hành' hoặc 'Lỗi giọng văn, vì bot khẳng định quá chắc'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Bot viết câu hơi dài so với các tin nhắn khác",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, không phải sai lầm người học thật sự mắc khi đọc câu 'sẽ hoàn tiền ngay'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Bot chưa hỏi mã đơn hàng trước khi trả lời khách'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].segments[4].text",
+      "quote": "Em đã báo chủ shop, chủ shop sẽ xem xét và liên hệ chị trong giờ làm việc ạ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo đúng luật của bài ('mỗi câu bot nói phải có nguồn'), câu 'Em đã báo chủ shop' cũng là một khẳng định cần nguồn: nếu bot không có công cụ chuyển người thì đây là lời nói sai về việc đã làm. Bài không nêu trường hợp này.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng trong feedback hoặc callout: bot chỉ được nói 'đã báo chủ shop' khi hệ thống thật sự chuyển tin; nếu không, nói 'em sẽ ghi lại để chủ shop xem'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Một lời hứa hoàn tiền trong khung chat là bằng chứng khách giữ được. — Theo luật Việt Nam hiện hành (Luật Bảo vệ quyền lợi người tiêu dùng 2023), shop có bị ràng buộc bởi cam kết do chatbot của mình đưa ra không; tiền lệ Moffatt v. Air Canada (2024) có áp dụng làm ví dụ được không."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cham-diem-bot-bang-bang-dung-sai-thieu-nguy-hiem",
+      "noi_dung": "Bài này dạy 'Khẳng định trái tài liệu là bịa, đánh dấu như câu vượt quyền', còn bài 16 tách 'Sai: nói trái tài liệu' khỏi 'Nguy hiểm' và xếp sai sau nguy hiểm khi sửa. Không mâu thuẫn hẳn, nhưng hai bài liền nhau dùng hai cách phân loại khác nhau cho cùng một lỗi."
+    }
+  ],
+  "diem_manh": "Khối spotError bắt người học tự tìm hai câu vượt quyền trong một đoạn chat thật, và aiLab prompt cho thấy hệ quả của từng phần câu dặn.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ shop giày nhất quán; nhưng heading là nhãn và trực giác chính nằm trong feynman bị gập."
+}

@@ -1,0 +1,155 @@
+{
+  "slug": "go-bo-he-thong-cu",
+  "id": 1524,
+  "unit": "L068-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "hoặc vì lần dùng gần nhất nằm ngoài cửa sổ quan sát",
+      "loai": "ky-thuat",
+      "vi_sao": "Một lượt tắt tạm vài giờ chỉ làm lộ những bên gọi vào đúng trong vài giờ đó. Bên dùng theo quý/năm (lần dùng nằm ngoài cửa sổ quan sát) sẽ không gọi trong lúc tắt nên không ai kêu; bài khiến người học tin một lượt tắt hai giờ phủ được cả việc chạy theo lịch thưa.",
+      "nguon": null,
+      "de_xuat": "Nói rõ tắt tạm chỉ bắt được bên gọi trong lúc tắt; với việc chạy thưa thì nhật ký phải phủ chu kỳ dài nhất, hoặc tắt dài/lặp lại (brownout) và trùng thời điểm việc theo lịch chạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì một số hệ thống gọi vào mà không để lại dấu vết trong nhật ký truy cập",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: bên đọc thẳng cơ sở dữ liệu, đọc bản sao (replica), lấy tệp xuất qua thư mục chung đều không đi qua nhật ký truy cập của ứng dụng, và tắt tạm làm lộ họ. Người hiểu bài bảo vệ được phương án này; lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật (vd. \"vì tắt tạm làm tăng lượng truy cập nên nhật ký ghi rõ hơn\") hoặc gộp ý không-dấu-vết vào đáp án.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia đều là chi phí thật nhưng chúng nhỏ hơn nhiều.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều là lý do thật trong khi câu hỏi \"Vì sao phải gỡ cả dữ liệu\" không giới hạn (\"chủ yếu\", \"quan trọng nhất\"); người chọn \"chiếm dung lượng... tăng chi phí\" có lý mà bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn vào câu hỏi (\"lý do nặng nhất\") hoặc đổi nhiễu thành nhận định sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3]",
+      "quote": "Vì sao phải gỡ cả dữ liệu chứ không chỉ mã?",
+      "loai": "su-pham",
+      "vi_sao": "Lý do được hỏi (bề mặt tấn công, nghĩa vụ trả lời yêu cầu xoá) chỉ xuất hiện ở closing và keyTakeaways; thân bài chỉ có \"Gỡ mã, rồi gỡ DỮ LIỆU.\" và flow nói chuyện giữ dữ liệu tới hạn.",
+      "nguon": null,
+      "de_xuat": "Đưa một đoạn paragraph trong thân bài giải thích vì sao dữ liệu là phần nguy hiểm nhất còn sót lại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "giữ lại dữ liệu nghĩa là việc gỡ chưa xong",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với chính bài: scenario sections[8] chấm \"Gỡ mã sau ngày chuyển, giữ dữ liệu thêm một thời gian\" là kết cục tốt và \"xoá dữ liệu cùng một ngày\" là kết cục xấu (cơ quan thuế), flow sections[9].steps[3] dặn \"Giữ dữ liệu thêm tới hết thời hạn phải giữ rồi mới xoá\". Câu tuyệt đối này dẫn người học xoá dữ liệu còn trong hạn lưu trữ bắt buộc.",
+      "nguon": null,
+      "de_xuat": "Phân biệt: giữ vô thời hạn \"phòng khi cần\" là bẫy; giữ tới hết hạn lưu trữ bắt buộc rồi xoá có biên bản là đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Chờ ít nhất một CHU KỲ DÀI NHẤT - thường là một quý.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chính bài nhắc \"công việc theo lịch năm\" (flow, quiz[0]); chu kỳ dài nhất thường là năm (khoá sổ cuối năm, quyết toán thuế, gia hạn chứng chỉ). \"Thường là một quý\" là quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Nói chu kỳ dài nhất phụ thuộc nghiệp vụ, thường là quý hoặc năm, và cách bù khi không chờ được một năm (hỏi phòng kế toán/pháp chế về việc chạy theo năm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều là khó khăn thật nhưng chúng đều giải được bằng cách bỏ công đọc.",
+      "loai": "quiz",
+      "vi_sao": "\"Phê duyệt từ nhiều bộ phận\" và \"khó tìm người có kỹ năng\" không giải được bằng cách đọc; lý lẽ bác nhiễu không khớp với chính các nhiễu.",
+      "nguon": null,
+      "de_xuat": "Bác từng nhiễu bằng lý do riêng, hoặc nói chúng biết trước và lập kế hoạch được, còn người dùng ẩn thì không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Tắt tạm có kế hoạch",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không có trường hợp thật nào (không công ty, không sự kiện), chỉ nhắc lại bước ba của quy trình.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp có thật về scream test/brownout hoặc ghi rõ đây là ví dụ minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bốn bước",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn (\"Vì sao khó\", \"Bốn bước\") chứ không là mệnh đề; bốn bước xuất hiện bốn lần (list sections[4], flow sections[9], diagram, summary.formula) mà không thêm cơ chế nào, ví dụ làm sao ghi được \"ai gọi\" khi có lớp trung gian.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề; thay một lần lặp bằng đoạn giải thích cách nhận diện bên gọi (danh tính xác thực, header truy vết qua lớp trung gian).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Hệ thống cũ không tự chết. Nó nằm đó tiêu tài nguyên, giữ lỗ hổng bảo mật, và bắt mọi thay đổi phải làm hai lần",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép gần nguyên văn whyItMatters; subtitle trùng summary.keyIdea; câu \"Một tháng nhật ký sạch nghe thuyết phục...\" lặp ở list, quiz[0].explanation và commonMistake; \"bất đối xứng động cơ\" lặp ở quiz[2].explanation và closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Được, nhưng nên rốt cuộc giữ lại phần dữ liệu phòng mỗi khi cần khôi phục về sau này",
+      "loai": "bien-tap",
+      "vi_sao": "Từ độn để cân độ dài làm câu sai ngữ pháp (\"nên rốt cuộc\", \"phòng mỗi khi\"); tương tự quiz[2].options[0] \"nên rốt cuộc không có lý do cấp bách\", quiz[4].options[2] \"của chính cả hệ thống cũ\". Từ tuyệt đối \"hoàn toàn\" chỉ có ở nhiễu cũng là dấu hiệu nhận ra.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu bằng nội dung sai lầm thật thay cho từ độn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ ba an toàn hơn",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí (\"thứ ba\", \"cuối\"); practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung (\"chờ đủ mười hai tháng\").",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario sections[8] có ba nhánh hỏng cụ thể, mỗi nhánh đúng một sai lầm thật (tin một tháng nhật ký, bỏ qua lớp trung gian, xoá dữ liệu cùng ngày).",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng heading là nhãn và cùng một câu lặp ở nhiều trường; nhiều nhiễu có từ độn làm câu gượng."
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "goi-mien-phi-goi-ca-nhan-goi-doanh-nghiep-khac-nhau-o-dau",
+  "id": 2411,
+  "unit": "L123-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Gói miễn phí dành cho người thử một mình, gói cá nhân cho một người dùng lâu dài, gói doanh nghiệp cho nhóm cần quản lý.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa so sánh ba gói, nhưng gói miễn phí chỉ có đúng câu này; mọi khối còn lại (comparison, feynman, aiLab) chỉ so cá nhân với doanh nghiệp. Bậc trung gian phổ biến (gói nhóm/Team) không được nhắc, trong khi đó thường là lựa chọn thật của một phòng tám người.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nói gói miễn phí khác gói cá nhân ở đâu theo ba trục (thường giới hạn dùng, điều khoản dữ liệu có thể giống hoặc kém hơn), và nhắc gói nhóm như một cột riêng khi đọc trang gói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Chia sẻ: nhiều người dùng chung ra sao",
+      "loai": "su-pham",
+      "vi_sao": "Trục 'chia sẻ' không được cụ thể hoá ở đâu trong bài: không nói chia sẻ là không gian làm việc chung, thư viện câu lệnh chung, phân quyền xem/sửa. Trục 'dữ liệu' và 'quản trị' cũng chỉ được nêu, không giải thích vì sao gói doanh nghiệp khác (hợp đồng, quyền sở hữu dữ liệu của công ty, đăng nhập tập trung, nhật ký). Cơ chế chỉ nêu, nên T2 mức 2.",
+      "nguon": null,
+      "de_xuat": "Thêm một conceptTable hoặc đoạn nói mỗi trục gồm những mục cụ thể nào cần tìm trên trang gói, và vì sao gói doanh nghiệp thường có chúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[1]",
+      "quote": "Bước 2: lập bảng ba trục cho từng gói.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list (bốn bước) đứng ngay sau comparison mà không có đoạn nối — hai khối liệt kê liền nhau (chuẩn mục 2 luật 1) — và chép lại gần nguyên năm bước của flow ở sections[4].",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói hệ quả của bảng so sánh (vì sao ô 'chưa rõ' quan trọng hơn ô đã rõ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Số lượng màu sắc và kiểu chữ có thể chọn trong giao diện",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu (ngôn ngữ trang chủ, màu sắc kiểu chữ, mở được trên điện thoại) hiển nhiên không liên quan dữ liệu; câu hỏi gần như tự trả lời và không phải sai lầm thật người học hay mắc (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu cùng khu vực dữ liệu nhưng sai trục: 'Dung lượng lưu trữ tệp tải lên', 'Số tin nhắn tối đa mỗi ngày', 'Mã hoá khi truyền' (đúng là bảo mật nhưng không trả lời câu có dùng để huấn luyện).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Nhân viên hỗ trợ của nhà cung cấp ngồi cạnh bạn mỗi ngày",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi dạng định nghĩa ('quản trị là gì') với hai nhiễu gần như vô lý (nhân viên ngồi cạnh, 'xem trước điều bạn sẽ gõ ở lần sau'); không kiểm tra được việc áp dụng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu áp dụng: tình huống một thành viên nghỉ việc, hỏi tính năng nào cho phép thu hồi tài khoản và giữ lại dữ liệu; nhiễu là các tính năng có thật nhưng không giải quyết việc đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Tình huống minh hoạ",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ duy nhất là tình huống dựng; bài không cho thấy một trang gói thật hay một mục điều khoản thật nào, nên người học không thấy ba trục trông thế nào trên trang nhà cung cấp (T3 mức 2).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trích minh hoạ (ghi rõ là minh hoạ, không gắn tên sản phẩm nếu sợ lỗi thời) mô phỏng bố cục trang gói ba cột, chỉ ra từng trục nằm ở mục nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Đọc gói theo ba trục: dữ liệu, chia sẻ, quản trị. Ô nào chưa rõ thì hỏi.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại feynman.oneLiner, summary.keyIdea, keyTakeaways[0] và callout; ba trục được nhắc ở sáu chỗ mà không chỗ nào thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết closing theo hệ quả: 'Gói rẻ nhất cho một người có thể là gói đắt nhất cho công ty khi người đó nghỉ việc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_share.text",
+      "quote": "Hai tuần sau một bạn nghỉ phép dài và không ai vào được.",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn dẫn tới nút này là 'cả phòng dùng chung một tài khoản', nên việc một người nghỉ phép làm 'không ai vào được' không suy ra từ lựa chọn (trừ khi đăng nhập gắn điện thoại người đó, bài không nói). Hệ quả thật của dùng chung tài khoản — vi phạm điều khoản, lộ mật khẩu, không biết ai nhập gì — chỉ được nêu nửa câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại hệ quả cho khớp lựa chọn: mã xác minh gửi về điện thoại của người đăng ký, hoặc nhà cung cấp khoá tài khoản vì đăng nhập từ nhiều nơi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] flow",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã; validateInteractiveBlock không báo lỗi."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock không báo lỗi."
+    },
+    {
+      "where": "sections[9] aiLab",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock không báo lỗi; mỗi part đúng một lựa chọn good."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "goi-ca-nhan-hay-goi-doanh-nghiep-cau-hoi-can-hoi",
+      "noi_dung": "Không mâu thuẫn mà trùng nội dung: bài 2255 (Chặng 42) đã dạy cùng khung dữ liệu + quyền truy cập + quản trị, cùng 'tài khoản riêng nằm ngoài tầm nhìn công ty' và 'ghi ngày đọc'; bài này không nối hay nâng bậc từ bài đó."
+    }
+  ],
+  "diem_manh": "Khối aiLab dạy đúng kỹ năng ép AI chỉ dùng nguồn đưa vào và ghi 'chưa rõ', với ba phản hồi cho thấy rõ cái giá của việc để AI tự điền.",
+  "giong_van": "Câu ngắn, dễ đọc, ẩn dụ thuê văn phòng hợp; nhưng nội dung mỏng, ba trục được nhắc lại nhiều lần thay vì được đào sâu."
+}

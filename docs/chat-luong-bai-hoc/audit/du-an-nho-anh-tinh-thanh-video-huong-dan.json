@@ -1,0 +1,133 @@
+{
+  "slug": "du-an-nho-anh-tinh-thanh-video-huong-dan",
+  "id": 2334,
+  "unit": "L115-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].steps[1].detail",
+      "quote": "Che hoặc chụp lại bằng dữ liệu mẫu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy \"che\" mà không nói che thế nào. Làm mờ nhẹ hay pixel hoá chữ có thể bị khôi phục, hộp che bán trong suốt vẫn đọc được, và che bằng lớp phủ trong công cụ dựng thì ảnh gốc vẫn nằm trong tệp dự án gửi đi. Đây chính là sai lầm thường gặp của thao tác trung tâm của bài.",
+      "nguon": null,
+      "de_xuat": "Thêm callout \"Sai lầm thường gặp\": che bằng khối màu đặc trên chính tệp ảnh (hoặc cắt bỏ vùng đó), không dùng mờ nhẹ; ưu tiên chụp lại bằng dữ liệu mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Chỉ cắt bớt góc trên của ảnh và hy vọng che đủ",
+      "loai": "quiz",
+      "vi_sao": "Cắt bỏ vùng chứa email là cách gỡ dữ liệu hợp lệ (còn chắc hơn làm mờ); phương án chỉ sai nhờ chữ \"hy vọng\". Người hiểu bài có thể bảo vệ việc cắt ảnh, nên nhiễu này gần như cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một sai lầm rõ, ví dụ \"Làm mờ nhẹ email bằng hiệu ứng mờ của công cụ dựng\" và giải thích vì sao mờ nhẹ không đủ.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[1].text",
+      "quote": "(Đúng bước nhưng dài dòng, không kịp đọc trong vài giây, và có câu AI tự thêm mẹo.)",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi này hiện cho mọi tổ hợp có \"input\" tốt nhưng thiếu một phần khác. Chọn input + limit tốt (style xấu) vẫn bị bảo \"có câu AI tự thêm mẹo\"; chọn input + style tốt (limit xấu) vẫn bị bảo \"dài dòng\". Phản hồi mâu thuẫn với lựa chọn của người học.",
+      "nguon": null,
+      "de_xuat": "Tách thành hai response có requires [input, style] và [input, limit], mỗi cái chỉ nói phần còn thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm ảnh, một video",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading dạng nhãn; flow, comparison, callout tiếp nhau không có đoạn nối, đọc heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề như \"Ảnh chụp màn hình lộ nhiều hơn bạn thấy\" và \"Lời dẫn AI phải khớp ảnh, không ngược lại\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options",
+      "quote": "Chữ phụ bắt buộc phải có, nếu không thì công cụ không cho xuất video ra",
+      "loai": "quiz",
+      "vi_sao": "Cả ba nhiễu của câu này (bắt buộc để xuất, làm video dài hơn, thay cho ảnh) là rơm, không ai mắc; câu thành hiển nhiên.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu thật, ví dụ \"Lời dẫn đã đủ vì ai xem video hướng dẫn cũng bật tiếng\" hoặc \"Chữ phụ nên chép nguyên văn cả lời dẫn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Che dữ liệu, ghép theo thứ tự, đối chiếu lời dẫn và xem lại trước khi gửi.",
+      "loai": "bien-tap",
+      "vi_sao": "closing gần như chép summary.formula và diagram; cùng chuỗi bước xuất hiện ở whyItMatters, flow, quiz[3], keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn, ví dụ video sống lâu hơn tin nhắn nên một lỗi trong ảnh cũng sống lâu hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[1]",
+      "quote": "Bài sau: bản quyền, ảnh giả và thương hiệu.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài sau (ban-quyen-anh-va-nhac-nen-dung-ai-tao-hay-thu-vien) dạy nguồn và điều kiện dùng ảnh, nhạc; không dạy ảnh giả hay thương hiệu.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Bài sau: ảnh và nhạc nền lấy ở đâu thì được dùng cho công việc.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Từ mới: chữ phụ (phụ đề) là dòng chữ hiện trên video",
+      "loai": "bien-tap",
+      "vi_sao": "Định nghĩa đặt sau flow đã dùng thuật ngữ, và \"chữ phụ\" là cách gọi tự chế trong khi \"phụ đề\" là từ phổ biến.",
+      "nguon": null,
+      "de_xuat": "Dùng \"phụ đề\" xuyên suốt, định nghĩa ở lần xuất hiện đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_leak.text",
+      "quote": "Khách phàn nàn khi nhận ra thông tin mình xuất hiện trong tài liệu nội bộ.",
+      "loai": "bien-tap",
+      "vi_sao": "Không nói khách thấy video nội bộ bằng cách nào, nên hậu quả đọc như gượng; hậu quả thật là video bị chuyển tiếp ra ngoài.",
+      "nguon": null,
+      "de_xuat": "Viết rõ chuỗi: video bị chuyển tiếp cho đối tác, khách nhận ra email của mình.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8].responses",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã. Đã đọc AiLabBlock.tsx: phản hồi đầu tiên có mọi requires đều tốt được chọn, nên responses[1] hiện cho cả tổ hợp input+style và input+limit."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ban-quyen-anh-va-nhac-nen-dung-ai-tao-hay-thu-vien",
+      "noi_dung": "closing hứa bài sau về \"bản quyền, ảnh giả và thương hiệu\" nhưng bài sau chỉ dạy nguồn và điều kiện dùng ảnh, nhạc."
+    }
+  ],
+  "diem_manh": "Dự án gắn với việc thật (giải thích quy trình cho đồng nghiệp) và nhấn đúng rủi ro lộ dữ liệu trong ảnh chụp, có kịch bản xem lại khi tắt tiếng.",
+  "giong_van": "Câu ngắn, dễ đọc, xưng hô tự nhiên; thân bài mỏng một heading, chuỗi bước lặp ở nhiều trường, \"chữ phụ\" là thuật ngữ tự chế."
+}

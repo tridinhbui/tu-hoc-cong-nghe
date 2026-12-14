@@ -1,0 +1,204 @@
+{
+  "unit": "L031-3",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt đã hết ngay từ truy vấn đầu, nên mọi xác minh dưới đây dựa trên việc mở trực tiếp các trang chính thức (ethereum.org, docs.soliditylang.org, edpb.europa.eu, ethbeat.org tức l2beat cũ). Phần luật Việt Nam (Nghị định 13/2023, Luật Bảo vệ dữ liệu cá nhân 2025) chưa tra được.",
+  "claims": [
+    {
+      "slug": "khi-nao-khong-nen-dung-chuoi-khoi",
+      "where": "explanation",
+      "quote": "thông lượng của nó tính bằng chục giao dịch mỗi giây, trong khi một máy chủ đơn xử lý hàng nghìn",
+      "claim": "Chuỗi khối công khai xử lý cỡ chục giao dịch/giây",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://ethbeat.org/scaling/activity", "trich": "Ethereum mainnet 18.81 UOPS (past day); combined layer 2s 2.36K UOPS"},
+        {"url": "https://ethereum.org/en/developers/docs/scaling/", "trich": "the base chain has reached certain capacity limitations"}
+      ],
+      "de_xuat": "Thu hẹp chủ ngữ thành 'Bitcoin hay Ethereum lớp 1' và thêm một vế: các lớp 2 gộp lại đạt cỡ vài nghìn, nhưng đổi lại phải tin thêm bên vận hành lớp 2.",
+      "ghi_chu": "Đúng với Ethereum lớp 1 (khoảng 19 UOPS, đo ngày 30/11/2026). Nếu khái quát cho mọi 'chuỗi công khai' thì thiếu: các lớp 2 gộp lại đạt khoảng 2.360 UOPS, riêng Lighter 1.660. Một số chuỗi lớp 1 thông lượng cao cũng vượt mức chục, nhưng chưa tra được do hết ngân sách tìm kiếm."
+    },
+    {
+      "slug": "khi-nao-khong-nen-dung-chuoi-khoi",
+      "where": "sections[3].concepts[1].def (cũng ở sections[6].rows[1][2], sections[5].nodes.mua-dat.text, sections[5].nodes.re-hon.text)",
+      "quote": "Mọi hệ quản trị hiện đại đều làm được, nhanh hơn hàng trăm lần và không tốn phí cho từng lượt ghi.",
+      "claim": "Cơ sở dữ liệu nhanh hơn chuỗi khối hàng trăm lần",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://ethbeat.org/scaling/activity", "trich": "Ethereum mainnet 18.81 UOPS"}
+      ],
+      "de_xuat": "Ghi rõ đây là ước lượng bậc độ lớn so với Ethereum lớp 1 (vài chục giao dịch/giây so với hàng nghìn), hoặc đổi thành 'nhanh hơn nhiều bậc'.",
+      "ghi_chu": "Nếu so khoảng 19 UOPS của Ethereum lớp 1 với hàng nghìn của một máy chủ thì hệ số 100 lần là hợp lý, nhưng chưa có nguồn benchmark chính thức. So với lớp 2 thì hệ số nhỏ hơn nhiều. Câu này lặp ở bốn chỗ trong bài."
+    },
+    {
+      "slug": "khi-nao-khong-nen-dung-chuoi-khoi",
+      "where": "quiz[1].options[3] (đáp án đúng) và quiz[1].explanation, keyTakeaways[2]",
+      "quote": "Vì mỗi nút trong mạng đều phải giữ một bản sao đầy đủ và vĩnh viễn",
+      "claim": "Mọi nút giữ bản sao đầy đủ, vĩnh viễn",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://ethereum.org/en/roadmap/statelessness/", "trich": "execution clients can drop the bodies and receipts of every block before The Merge"}
+      ],
+      "de_xuat": "Không bắt buộc sửa. Muốn chính xác hơn thì nói 'trạng thái hợp đồng (storage) được mọi nút giữ mãi'.",
+      "ghi_chu": "Về cơ bản là đúng: dữ liệu storage của hợp đồng nằm trong trạng thái và mọi nút đầy đủ đều giữ. Từ tháng 7/2025, Ethereum cho phép bỏ phần thân khối và biên nhận trước The Merge (partial history expiry), nên 'bản sao đầy đủ lịch sử' không còn đúng tuyệt đối với lịch sử giao dịch."
+    },
+    {
+      "slug": "khi-nao-khong-nen-dung-chuoi-khoi",
+      "where": "quiz[0].explanation",
+      "quote": "mọi nút cùng chạy lại đúng mọi giao dịch để kiểm chứng, nên thêm nút làm mạng an toàn hơn chứ không nhanh hơn",
+      "claim": "Các nút đều thực thi lại mọi giao dịch",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://ethereum.org/en/developers/docs/oracles/", "trich": "determinism would be impossible to achieve, preventing nodes from agreeing"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Đúng với chuỗi lớp 1 kiểu Ethereum: nút đầy đủ thực thi lại để kiểm chứng. Lớp 2 dùng bằng chứng hợp lệ là ngoại lệ, nhưng bài đang nói về lớp 1."
+    },
+    {
+      "slug": "khi-nao-khong-nen-dung-chuoi-khoi",
+      "where": "sections[5].nodes.cong-khai.text",
+      "quote": "Mỗi dòng đơn hàng tốn phí giao dịch, ghi chậm, và dữ liệu kinh doanh nằm công khai vĩnh viễn.",
+      "claim": "Mỗi lượt ghi lên chuỗi công khai đều tốn phí",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://ethereum.org/en/layer-2/", "trich": "average transaction cost of $0.025 on the Ethereum blockchain"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Phí mỗi giao dịch hiện thấp (ethereum.org nêu khoảng 0,025 USD trên lớp 1), nhưng bài không nêu con số nên không bị lỗi thời."
+    },
+    {
+      "slug": "tong-ket-dung-ung-dung-phi-tap-trung-nho",
+      "where": "explanation (cũng ở summary.commonMistake: 'rồi trả phí vĩnh viễn cho dữ liệu không ai kiểm chứng')",
+      "quote": "đặt nhầm dữ liệu lên chuỗi là đặt vĩnh viễn, và trả phí cho từng byte cho tới hết đời hệ thống",
+      "claim": "Dữ liệu trên chuỗi phải trả phí định kỳ tới hết đời hệ thống",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://ethereum.org/en/developers/docs/gas/", "trich": "Writing a new slot costs 22,100 gas, far more than anything else here."}
+      ],
+      "de_xuat": "Viết lại: 'trả phí cho từng byte ngay lúc ghi - một lần nhưng đắt, vì mọi nút phải giữ nó mãi - và không bao giờ lấy lại được'. Sửa summary.commonMistake theo cùng hướng, ví dụ 'trả giá cao cho dữ liệu không ai kiểm chứng, và không gỡ ra được'.",
+      "ghi_chu": "Trên Ethereum, phí lưu trữ là gas trả một lần khi ghi slot mới; không có phí thuê định kỳ (state rent). Chi phí vĩnh viễn là chi phí mà mạng gánh, không phải hoá đơn người ghi trả hằng kỳ. Trang gas không nhắc tới state rent; việc Ethereum không có state rent là hiểu biết nền chưa có trang trích riêng. Người học ước lượng chi phí theo câu này sẽ hình dung sai mô hình phí."
+    },
+    {
+      "slug": "tong-ket-dung-ung-dung-phi-tap-trung-nho",
+      "where": "quiz[0].options[3] (đáp án đúng, correct = 3)",
+      "quote": "Vì băm rẻ hơn nhiều lần và không đặt dữ liệu cá nhân vào chỗ không xoá được",
+      "claim": "Đưa mã băm lên chuỗi tức là không đưa dữ liệu cá nhân lên chuỗi",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://www.edpb.europa.eu/system/files/2025-04/edpb_guidelines_202502_blockchain_en.pdf", "trich": "the hash will also be considered personal data"},
+        {"url": "https://www.edpb.europa.eu/system/files/2025-04/edpb_guidelines_202502_blockchain_en.pdf", "trich": "unsalted or unkeyed hashes should, in general, not be considered sufficient"}
+      ],
+      "de_xuat": "Đổi đáp án thành 'Vì băm rẻ hơn nhiều lần và chỉ lộ một giá trị không đọc ngược được, còn bản gốc nằm ở nơi xoá được'. Sửa phần giải thích: dùng mã băm có muối hoặc có khoá, giữ muối ngoài chuỗi, khi xoá muối thì mã băm hết liên kết được với người học; ghi rõ mã băm vẫn được coi là dữ liệu cá nhân.",
+      "ghi_chu": "Hướng dẫn 02/2025 của EDPB (thông qua ngày 08/04/2025, bản lấy ý kiến 1.1) nói mã băm của dữ liệu cá nhân vẫn là dữ liệu cá nhân, và băm không muối thường không đủ trên chuỗi công khai. Vế 'rẻ hơn' là đúng. Chưa tra được Nghị định 13/2023 hay Luật Bảo vệ dữ liệu cá nhân 2025 của Việt Nam do hết ngân sách tìm kiếm."
+    },
+    {
+      "slug": "tong-ket-dung-ung-dung-phi-tap-trung-nho",
+      "where": "quiz[0].explanation",
+      "quote": "Mã băm là một chiều nên không khôi phục được nội dung - đó chính là tính chất khiến nó an toàn để công khai.",
+      "claim": "Băm một chiều nên công khai mã băm là an toàn",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://www.edpb.europa.eu/system/files/2025-04/edpb_guidelines_202502_blockchain_en.pdf", "trich": "a randomly generated secret key or salt of a sufficient size"}
+      ],
+      "de_xuat": "Thêm điều kiện: an toàn khi băm kèm muối ngẫu nhiên đủ dài và giữ muối ngoài chuỗi. Nội dung dễ đoán (họ tên, ngày, điểm) băm trơn thì có thể dò ngược bằng cách thử từng khả năng.",
+      "ghi_chu": "Chứng nhận khoá học chứa họ tên, ngày hoàn thành và điểm. Không gian giá trị nhỏ nên băm không muối có thể bị dò. EDPB chỉ coi mã băm khó liên kết khi có muối hoặc khoá bí mật đủ lớn."
+    },
+    {
+      "slug": "tong-ket-dung-ung-dung-phi-tap-trung-nho",
+      "where": "practicePrompt.explanation (và realWorldExample.description: 'mã băm của chứng nhận cùng địa chỉ người nhận')",
+      "quote": "Băm cho phép kiểm chứng mà không phơi dữ liệu cá nhân và không đặt nó vào chỗ không xoá được",
+      "claim": "Thiết kế băm cộng địa chỉ người nhận không đặt dữ liệu cá nhân lên chuỗi",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://www.edpb.europa.eu/system/files/2025-04/edpb_guidelines_202502_blockchain_en.pdf", "trich": "the hash will also be considered personal data, as will any other identifiers"}
+      ],
+      "de_xuat": "Nói là 'giảm tối đa' chứ không phải 'không phơi'. Ghi rõ địa chỉ ví người nhận cũng là định danh. Đáp án practicePrompt vẫn đúng hướng, chỉ cần làm mềm phần giải thích.",
+      "ghi_chu": "Theo EDPB, cả mã băm lẫn các định danh khác như địa chỉ ví đều là dữ liệu cá nhân. Phương án được chọn vẫn là thiết kế tốt nhất trong bốn phương án, nhưng lời giải thích nói quá."
+    },
+    {
+      "slug": "tong-ket-dung-ung-dung-phi-tap-trung-nho",
+      "where": "quiz[2].explanation (cũng ở sections[4].text: 'gặp lại chuyện không có nút quên mật khẩu')",
+      "quote": "Cũng vì vậy phần đăng nhập của bạn không có luồng quên mật khẩu",
+      "claim": "Ứng dụng phi tập trung không thể có luồng khôi phục tài khoản",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://ethereum.org/en/roadmap/account-abstraction/", "trich": "recover your account if you lose the keys"},
+        {"url": "https://ethereum.org/en/roadmap/account-abstraction/", "trich": "EIP-4337 ... widely adopted"}
+      ],
+      "de_xuat": "Viết lại: 'Với ví khoá đơn (EOA) thì không có luồng quên mật khẩu. Ví hợp đồng thông minh (ERC-4337, EIP-7702) có thể khôi phục qua khoá dự phòng hoặc người bảo lãnh, nhưng đó là cơ chế bạn phải thiết kế, không có sẵn.'",
+      "ghi_chu": "ethereum.org ghi nhận hơn 26 triệu tài khoản thông minh ERC-4337 và nói ví hợp đồng thông minh cho phép khôi phục khi mất khoá. EIP-7702 thuộc bản nâng cấp Pectra (trang ghi lịch ngày 07/05/2025). Nói tuyệt đối 'không có' là đã cũ so với thực tế năm 2026."
+    },
+    {
+      "slug": "tong-ket-dung-ung-dung-phi-tap-trung-nho",
+      "where": "sections[5].segments[5].error",
+      "quote": "Không ai cấp lại được: mạng chỉ biết khoá công khai. Mất cụm khôi phục là mất quyền ký vĩnh viễn.",
+      "claim": "Mất cụm khôi phục là mất quyền ký vĩnh viễn",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://ethereum.org/en/roadmap/account-abstraction/", "trich": "If a private key and seed phrase are lost, the assets are permanently inaccessible."}
+      ],
+      "de_xuat": "Nên thêm 'với ví khoá đơn thông thường' để không mâu thuẫn với ví hợp đồng có khôi phục.",
+      "ghi_chu": "Đúng với EOA. Câu bị đánh dấu sai trong bài ('nhà phát hành ví sẽ cấp lại') vẫn sai như một mặc định chung; tuy vậy một số ví nhúng hoặc ví MPC có cơ chế khôi phục qua nhà cung cấp."
+    },
+    {
+      "slug": "tong-ket-dung-ung-dung-phi-tap-trung-nho",
+      "where": "sections[5].segments[3].error",
+      "quote": "Hợp đồng không tự gọi ra ngoài được vì kết quả khác nhau ở mỗi nút sẽ phá đồng thuận.",
+      "claim": "Hợp đồng thông minh không gọi được API ngoài chuỗi",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://ethereum.org/en/developers/docs/oracles/", "trich": "cannot, by default, access information stored outside the blockchain network"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "tong-ket-dung-ung-dung-phi-tap-trung-nho",
+      "where": "sections[5].segments[6].text",
+      "quote": "Trước khi triển khai, kiểm thử kỹ hợp đồng, vì mã đã lên chuỗi thì không sửa được.",
+      "claim": "Mã hợp đồng đã triển khai không sửa được",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://ethereum.org/en/developers/docs/smart-contracts/upgrading/", "trich": "immutable by design"}
+      ],
+      "de_xuat": "Có thể thêm một câu: mẫu proxy cho phép 'nâng cấp' bằng cách trỏ sang hợp đồng mới, đổi lại phải tin bên giữ quyền nâng cấp (liên hệ quiz[4].options[2]).",
+      "ghi_chu": "Đúng theo nghĩa mã bytecode không đổi được. Mẫu proxy là cách lách phổ biến."
+    },
+    {
+      "slug": "tong-ket-dung-ung-dung-phi-tap-trung-nho",
+      "where": "quiz[3].explanation",
+      "quote": "Kiểm tra, cập nhật trạng thái, rồi mới gọi ra ngoài",
+      "claim": "Thứ tự Checks-Effects-Interactions chống tấn công gọi lại",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.soliditylang.org/en/latest/security-considerations.html", "trich": "Interaction with other contracts should be the very last step in any function."}
+      ],
+      "de_xuat": "",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "tong-ket-dung-ung-dung-phi-tap-trung-nho",
+      "where": "quiz[1].explanation",
+      "quote": "Oracle chỉ cần khi hợp đồng phải biết một dữ kiện mà không ai trong cuộc ký được.",
+      "claim": "Oracle dùng để đưa dữ kiện ngoài chuỗi vào",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://ethereum.org/en/developers/docs/oracles/", "trich": "Oracles bridge this gap by bringing offchain data onchain"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Phần trích trong nguồn là bản tóm tắt nội dung trang, không phải nguyên văn đã đối chiếu từng chữ."
+    }
+  ]
+}

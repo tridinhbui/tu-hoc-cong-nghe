@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "case-cong-nghe-moi-co-that-khong",
+    "where": "practicePrompt.options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài phân biệt được bằng thứ tự (hỏi cơ chế trước, rồi mới dựng bản mẫu nhắm đúng chỗ nghi ngờ) và quiz[4] coi 'dự án phụ ít quan trọng' là nhiễu. Nhưng lời giải của practicePrompt không hề bác phương án 'thử ngay', chỉ bác 'tin' và 'bác bỏ'. Trong khi đó list[2], feynman.oneLiner và nhánh 'ok' của scenario đều khuyên dựng bản mẫu để có số đo thật. Người hiểu bài bảo vệ được phương án này: thử là một cách đi tìm căn cứ, không mâu thuẫn với 'chưa đủ căn cứ'. Hạ xuống Medium vì practicePrompt là câu hình thành, không vào avg_quiz_score, và bài vẫn có cách phân biệt (chữ 'ngay' bỏ qua bước hỏi cơ chế).",
+    "bang_chung": "explanation: 'Bác bỏ luôn cũng vội... điều đúng là hoãn kết luận và đi tìm phần giải thích' - không nhắc gì tới việc thử. sections list[2]: 'Nếu vẫn chưa chắc, dựng bản mẫu nhỏ nhất nhắm đúng chỗ bạn nghi ngờ nhất.' Scenario node ok (ending good): 'sau hai ngày bạn có số đo thật'. feynman.oneLiner: 'muốn chắc hơn thì dựng bản mẫu nhỏ nhắm đúng chỗ nghi ngờ nhất'."
+  },
+  {
+    "slug": "case-cong-nghe-moi-co-that-khong",
+    "where": "quiz[2].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lời giải của chính câu này công nhận số công ty lớn áp dụng nói lên 'người biết dùng', tức là nói lên khả năng tuyển người có kinh nghiệm. Vậy options[0] là một nhận định đúng chứ không phải một nhầm lẫn (vi phạm quy tắc 3). Người học chọn nó bị chấm sai, rồi được đọc một lời giải ủng hộ chính lựa chọn đó. options[2] (ổn định ở tải cao) cũng chồng lấn một phần với 'mức độ trưởng thành' trong đáp án. Đáp án vẫn là lựa chọn đầy đủ nhất, nhưng quiz này có chấm điểm nên giữ mức High.",
+    "bang_chung": "quiz[2].explanation: 'Nó có ích: hệ sinh thái, tài liệu, người biết dùng.' options[0]: 'Khả năng tuyển được người có kinh nghiệm với công nghệ đó'. Đáp án options[3]: 'Động lượng và mức độ trưởng thành, không phải sự phù hợp với bạn'."
+  },
+  {
+    "slug": "case-cong-nghe-moi-co-that-khong",
+    "where": "quiz[2].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Người audit chỉ xét sections. Ý này có ở keyTakeaways[3] và cả summary.commonMistake. Cả hai đều hiện ra cho người học: LessonPageClient.tsx in commonMistake trong thẻ Feynman ở dòng 464-466 và in toàn bộ keyTakeaways ở dòng 542-548. Đoạn paragraph trong thân bài cũng nêu 'thứ chỉ có động lượng truyền thông thường tắc ngay ở câu thứ hai', và câu mở đầu dạy rằng số công ty áp dụng không phải câu hỏi đầu tiên nên đặt. Phần chưa được dạy chỉ là cụm 'mức độ trưởng thành', và đó là một khoảng hở nhỏ.",
+    "bang_chung": "keyTakeaways[3]: 'Số công ty áp dụng nói về động lượng, không nói về giá trị kỹ thuật.' summary.commonMistake: 'Dùng mức độ phổ biến làm bằng chứng cho giá trị kỹ thuật.' components/LessonPageClient.tsx:464 render lesson.summary.commonMistake; :542 render lesson.keyTakeaways."
+  }
+]

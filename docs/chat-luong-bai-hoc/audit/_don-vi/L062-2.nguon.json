@@ -1,0 +1,179 @@
+{
+  "unit": "L062-2",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt chạy đã cạn ngay từ truy vấn đầu tiên (giới hạn chung 200/lượt). Chỉ xác minh được qua WebFetch các trang chính thức mở trực tiếp; thuvienphapluat.vn trả 403, thegioididong.com từ chối kết nối, medium.com (Google Play blog) trả 403. Các khẳng định pháp lý VN vì vậy để chua-xac-minh, không hạ thành sai.",
+  "claims": [
+    {
+      "slug": "nghia-vu-voi-nguoi-dung-va-khieu-nai",
+      "where": "openingOptions[1] (phương án nhiễu; correctOption = 0)",
+      "quote": "Vì đây là yêu cầu bắt buộc về mặt pháp lý trước khi được phép thu tiền của khách",
+      "claim": "Pháp luật VN bắt buộc công bố chính sách hoàn tiền trước khi bán",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra NĐ 52/2013 (sđ NĐ 85/2021) và Luật TMĐT mới; nếu website TMĐT bán hàng bắt buộc công bố chính sách đổi trả/hoàn tiền thì phương án nhiễu này đúng một phần về sự thật - nên viết lại để sai rõ ở vế lý do (vd. 'bắt buộc với mọi sản phẩm, kể cả miễn phí') hoặc thêm vào explanation một câu thừa nhận nghĩa vụ công bố có tồn tại nhưng không phải lý do phải quyết trước luồng thanh toán.",
+      "ghi_chu": "Không mở được nguồn (search hết ngân sách, thuvienphapluat 403). Theo hiểu biết chưa kiểm: NĐ 52/2013 yêu cầu website TMĐT bán hàng công bố thông tin về chính sách đổi trả/hoàn tiền; Luật Thương mại điện tử 2025 có thể đã thay khung này - cần tra hiệu lực. Rủi ro: phương án nhiễu có thể đúng về mặt sự thật, làm câu mở đầu có hai đáp án hợp lý."
+    },
+    {
+      "slug": "nghia-vu-voi-nguoi-dung-va-khieu-nai",
+      "where": "quiz[2].explanation",
+      "quote": "hoá đơn và bản ghi giao dịch thường phải giữ theo quy định",
+      "claim": "Hoá đơn, bản ghi giao dịch phải lưu theo luật dù người dùng yêu cầu xoá tài khoản",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.apple.com/support/offering-account-deletion-in-your-app/", "trich": "If you're legally required to retain some user information, let people know"},
+        {"url": "https://support.google.com/googleplay/android-developer/answer/13327111", "trich": "retain certain data for legitimate reasons such as security, fraud prevention or regulatory compliance"}
+      ],
+      "de_xuat": "Giữ nguyên câu (đã viết ở mức 'thường phải giữ', không nêu số năm). Nếu muốn nêu thời hạn cụ thể thì phải tra Luật Kế toán 2015 + NĐ 174/2016 và Luật BVDLCN trước.",
+      "ghi_chu": "Nguyên tắc 'xoá trừ dữ liệu luật buộc giữ' được nguồn chính thức của Apple và Google Play xác nhận. Thời hạn lưu cụ thể theo Luật Kế toán VN (theo hiểu biết chưa kiểm: chứng từ dùng ghi sổ tối thiểu 10 năm, NĐ 174/2016 Điều 12) chưa xác minh được vì không mở được văn bản; bài không nêu số năm nên không có lỗi."
+    },
+    {
+      "slug": "nghia-vu-voi-nguoi-dung-va-khieu-nai",
+      "where": "quiz[2].options[0] (đáp án đúng)",
+      "quote": "Xoá được trong ứng dụng, và biết dữ liệu nào buộc phải giữ lại",
+      "claim": "Ứng dụng có tạo tài khoản phải cho xoá tài khoản ngay trong ứng dụng",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.apple.com/support/offering-account-deletion-in-your-app/", "trich": "must also let people initiate deletion of their account within the app"},
+        {"url": "https://support.google.com/googleplay/android-developer/answer/13327111", "trich": "provide users with an in-app path to delete their app accounts"}
+      ],
+      "de_xuat": "Có thể thêm vào explanation rằng App Store và Google Play đều bắt buộc đường xoá trong ứng dụng (Google Play còn đòi thêm một đường link web).",
+      "ghi_chu": "Khớp chính sách hiện hành của cả hai cửa hàng."
+    },
+    {
+      "slug": "nghia-vu-voi-nguoi-dung-va-khieu-nai",
+      "where": "quiz[3].options[1] (đáp án đúng) và sections[2].concepts[3].def",
+      "quote": "Báo trước và ghi lại ai đã đồng ý với phiên bản nào",
+      "claim": "Đổi điều khoản cần thông báo trước cho người dùng",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa; là thực hành thiết kế. Nếu muốn dẫn luật (Luật BVQLNTD 2023 về hợp đồng theo mẫu/điều kiện giao dịch chung) thì tra trước.",
+      "ghi_chu": "Bài trình bày như khuyến nghị kỹ thuật, không viện dẫn điều luật; không tra được văn bản do hết ngân sách tìm kiếm."
+    },
+    {
+      "slug": "so-lieu-thi-truong-noi-gi-va-giau-gi",
+      "where": "sections[0].text",
+      "quote": "Mỗi năm có vài báo cáo về người dùng internet Việt Nam",
+      "claim": "Có các báo cáo thường niên về người dùng internet VN",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Khẳng định chung, không nêu tên báo cáo hay số liệu; không tra được do hết ngân sách tìm kiếm. Bài không chứa số liệu thị trường thật nào - các con số 7%/40%/10%/60% là minh hoạ (sections[7].nodes.tich.text ghi rõ 'Các số trong ví dụ này là minh hoạ'; sections[3].example và realWorldExample thì không ghi chú minh hoạ)."
+    },
+    {
+      "slug": "so-lieu-thi-truong-noi-gi-va-giau-gi",
+      "where": "realWorldExample.description, sections[3].example.title",
+      "quote": "Nền tảng chiếm 7% người dùng nhưng 40% doanh thu",
+      "claim": "Ví dụ số 7%/40% - không phải số liệu thị trường thật",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Thêm chú thích 'số minh hoạ' ở sections[3].example (như đã làm ở scenario và exercise) để người học không coi đây là thị phần thật của một hệ điều hành ở VN.",
+      "ghi_chu": "Không có nguồn nào được nêu; ở exercise và scenario bài tự ghi là minh hoạ, ở formula example và realWorldExample thì không."
+    },
+    {
+      "slug": "thiet-bi-va-mang-cua-nguoi-dung-vn",
+      "where": "quiz[2].explanation",
+      "quote": "Chỉ tải khi sắp hiển thị thường cắt được nhiều hơn mọi biện pháp nén cộng lại.",
+      "claim": "Lazy-load ảnh tiết kiệm nhiều dữ liệu hơn tổng mọi biện pháp nén",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://web.dev/articles/browser-level-image-lazy-loading", "trich": "sites send over 5 MB of images (p90; không có số đo tiết kiệm)"},
+        {"url": "https://almanac.httparchive.org/en/2024/page-weight", "trich": "the predominant resource type for homepages, excluding video"}
+      ],
+      "de_xuat": "Làm mềm thành 'thường cắt được một phần lớn mà nén đơn thuần không chạm tới' hoặc bỏ vế so sánh 'nhiều hơn mọi biện pháp nén cộng lại', vì không có số đo công khai nào ủng hộ phép so ấy.",
+      "ghi_chu": "Cả web.dev và Web Almanac 2024 đều không đưa số đo tiết kiệm của lazy-load hay so với nén. Vế 'ảnh chiếm áp đảo trong tổng dữ liệu tải về' được Web Almanac ủng hộ (ảnh là loại tài nguyên lớn nhất; trung vị ~900 KB/1.660 KB trang chủ mobile, khoảng 54%)."
+    },
+    {
+      "slug": "thiet-bi-va-mang-cua-nguoi-dung-vn",
+      "where": "quiz[2].explanation",
+      "quote": "Với phần lớn sản phẩm, ảnh chiếm áp đảo trong tổng dữ liệu tải về",
+      "claim": "Ảnh là phần lớn nhất của dữ liệu tải về",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://almanac.httparchive.org/en/2024/page-weight", "trich": "the predominant resource type for homepages, excluding video"}
+      ],
+      "de_xuat": "Có thể đổi 'áp đảo' thành 'lớn nhất' cho sát số đo (khoảng một nửa trang chủ mobile; trang con thấp hơn nhiều).",
+      "ghi_chu": "Đúng với trang chủ web; với trang con, ảnh ít hơn nhiều (trung vị 348 KB)."
+    },
+    {
+      "slug": "thiet-bi-va-mang-cua-nguoi-dung-vn",
+      "where": "quiz[3].options[1] (phương án nhiễu; đáp án đúng là options[3])",
+      "quote": "Gói lớn chiếm chỗ nên dễ bị gỡ đi",
+      "claim": "Gói cài lớn làm tăng tỷ lệ gỡ",
+      "ket_luan": "dung",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://developer.android.com/topic/performance/reduce-apk-size", "trich": "can negatively impact install success and increase uninstalls"}
+      ],
+      "de_xuat": "Phương án nhiễu này đúng theo tài liệu chính thức của Android, nên câu có hai đáp án đúng. Viết lại nhiễu thành một nhầm lẫn thật (vd. 'Gói lớn chỉ ảnh hưởng tới người dùng máy dung lượng thấp, không ảnh hưởng tỷ lệ cài') và giữ đáp án options[3].",
+      "ghi_chu": "Tài liệu Android nói gói lớn vừa giảm cài thành công vừa tăng gỡ cài đặt. Người học chọn phương án này vì hiểu đúng sẽ bị chấm sai."
+    },
+    {
+      "slug": "thiet-bi-va-mang-cua-nguoi-dung-vn",
+      "where": "quiz[3].options[3] (đáp án đúng) và quiz[3].explanation",
+      "quote": "Gói lớn làm giảm tỷ lệ cài, nhất là với người dùng đang dùng dữ liệu di động",
+      "claim": "Gói lớn làm giảm tỷ lệ cài, nhất là ở mạng di động/gói cước giới hạn",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.android.com/topic/performance/reduce-apk-size", "trich": "Users often avoid downloading apps that seem too large, particularly in emerging markets"}
+      ],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Số liệu Google Play kiểu 'mỗi 6 MB giảm 1% tỷ lệ cài' không mở được (medium.com trả 403) nên không dẫn."
+    },
+    {
+      "slug": "thiet-bi-va-mang-cua-nguoi-dung-vn",
+      "where": "quiz[3].explanation",
+      "quote": "một gói vài trăm megabyte là một quyết định chứ không phải một thao tác",
+      "claim": "Gói cài vài trăm MB",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.android.com/topic/performance/reduce-apk-size", "trich": "compressed download size restriction of 200 MB for apps published with app bundles"}
+      ],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Google Play giới hạn 200 MB tải nén cho app bundle, vượt được qua Play Asset/Feature Delivery - nên 'vài trăm MB' là mức có thật."
+    },
+    {
+      "slug": "thiet-bi-va-mang-cua-nguoi-dung-vn",
+      "where": "sections[5].starter / sections[5].solution / sections[5].expectedOutput",
+      "quote": "Máy phổ thông, 3G",
+      "claim": "Mạng 3G ở VN còn hoạt động vào 2026-11",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/3G", "trich": "Vietnam: 2028-09 (est.), per government statement"}
+      ],
+      "de_xuat": "Giữ được tới khoảng 2028. Ghi vào lịch rà lại: khi 3G tắt sóng, đổi hồ sơ thành '4G yếu' (phải sửa starter, solution và expectedOutput cùng lúc, và bản dịch theo cặp).",
+      "ghi_chu": "Nguồn chỉ là Wikipedia (thứ cấp, dẫn tuyên bố của chính phủ); không tra được văn bản Bộ KH&CN/TTTT do hết ngân sách tìm kiếm. 2G-only đã tắt năm 2024; 3G dự kiến dừng khoảng 2028."
+    },
+    {
+      "slug": "thiet-bi-va-mang-cua-nguoi-dung-vn",
+      "where": "practicePrompt.explanation",
+      "quote": "Việc này mất một buổi và vài triệu đồng",
+      "claim": "Máy Android tầm trung ở VN giá vài triệu đồng (2026)",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu muốn giữ tính bền theo thời gian, viết 'vài triệu đồng cho một máy tầm trung hoặc phổ thông' hoặc bỏ con số; giá máy là thông tin dễ trôi.",
+      "ghi_chu": "Không mở được trang bán lẻ (thegioididong.com từ chối kết nối) và hết ngân sách tìm kiếm. Theo hiểu biết chưa kiểm: dòng Galaxy A tầm trung khoảng 5-10 triệu, máy phổ thông 2-4 triệu - 'vài triệu' hợp lý nhưng chưa có nguồn."
+    },
+    {
+      "slug": "thiet-bi-va-mang-cua-nguoi-dung-vn",
+      "where": "realWorldExample.description, sections[1].example",
+      "quote": "cùng màn hình đó mất khoảng tám giây ở lần mở đầu tiên",
+      "claim": "1,5 giây trên máy đội thành khoảng 8 giây trên máy tầm trung",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ghi rõ là ví dụ minh hoạ ở realWorldExample và sections[1].example (chart và exercise đã ghi). Lưu ý exercise cho 'Máy tầm trung, 4G' ra 9,0 giây, không khớp 'khoảng tám giây' của ví dụ - nên chỉnh hệ số hoặc câu chữ cho nhất quán.",
+      "ghi_chu": "Không phải số đo có nguồn; chart caption và task của exercise tự ghi là giả định minh hoạ, còn realWorldExample thì trình bày như một trường hợp thật."
+    }
+  ]
+}

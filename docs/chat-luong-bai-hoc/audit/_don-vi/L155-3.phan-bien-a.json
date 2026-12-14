@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "cap-nhat-phan-mem-vi-sao-thong-bao-do-dang-phien",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là mảng sections không có câu nào về máy công ty theo lịch IT (chỉ có 'báo ngay cho IT' ở callout, 'báo IT' ở flow, 'hỏi IT nếu vẫn lỗi' ở scenario). Nhưng 'không được dạy' là đọc sai cách bài hiển thị: keyTakeaways và application là nội dung dạy, được LessonPageClient dựng trong thân bài (children của LessonPageLayout), nằm TRƯỚC khối quiz. Thẻ application nói gần nguyên văn đáp án đúng ('Nếu là máy công ty, hỏi IT khi nào họ cập nhật và ghi lại câu trả lời'), takeaway số 4 nói 'Máy công ty: làm theo lịch của IT.'. Đáp án đúng 'Chờ theo hướng dẫn của IT và hỏi khi nào họ sẽ cập nhật' khớp trực tiếp hai chỗ đó. Lý do (IT thử tương thích) để trong explanation là đúng quy tắc 1 của repo. Còn lại một điểm yếu nhẹ: ý này chỉ là một dòng, không có đoạn giải thích trong sections, và takeaway số 4 không lọt vào thẻ Feynman (slice(0,3)), nên mức High là thổi phồng; tối đa Low.",
+    "bang_chung": "lib/lessons-data/cap-nhat-phan-mem-vi-sao-thong-bao-do-dang-phien.json: keyTakeaways[3]='Máy công ty: làm theo lịch của IT.'; application.message chứa 'Nếu là máy công ty, hỏi IT khi nào họ cập nhật'. components/LessonPageClient.tsx dòng 524-555: LessonSummaryCard, LessonApplicationCard, khối keyTakeaways dựng trong FreeRecallCard (hiện sau khi làm xong hoặc bấm bỏ qua, FreeRecallCard.tsx dòng 130), tất cả là children; components/LessonPageLayout.tsx dòng 1073 {children} đứng trước khối quiz (dòng 1117-1171)."
+  }
+]

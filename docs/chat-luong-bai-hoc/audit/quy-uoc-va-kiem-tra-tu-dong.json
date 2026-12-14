@@ -1,0 +1,151 @@
+{
+  "slug": "quy-uoc-va-kiem-tra-tu-dong",
+  "id": 1104,
+  "unit": "L045-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Sửa toàn bộ trong một bản thay đổi lớn để mã nguồn nhất quán ngay lập tức",
+      "loai": "quiz",
+      "vi_sao": "Với quy ước mà công cụ tự sửa được (định dạng), sửa toàn kho trong một commit riêng là cách làm chuẩn, và bài chuyen-kho-ma-sang-chuan-moi dạy đúng điều đó (\"Chuyển chuẩn là việc một lượt\", kèm danh sách commit bỏ qua khi truy nguồn). Câu hỏi không giới hạn loại quy ước, nên nhiễu này cũng đúng và mâu thuẫn bài khác; lời giải 'phá vỡ lịch sử kho mã' bỏ qua git blame --ignore-revs-file.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi vào quy ước máy không tự sửa được (vd. đặt tên, độ dài hàm), hoặc nêu rằng với định dạng thì một lượt riêng + tệp bỏ qua truy nguồn là đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì mã được định dạng nhất quán thì dễ đọc hơn hẳn nên giảm được thời gian rà soát của cả đội",
+      "loai": "quiz",
+      "vi_sao": "Đây là một lợi ích thật, thường được nêu cho công cụ định dạng; người hiểu bài vẫn bảo vệ được nó. Câu hỏi 'Vì sao ... có giá trị cao?' không giới hạn 'chủ yếu', nên nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật (vd. 'vì nó chọn được kiểu định dạng tối ưu nhất cho ngôn ngữ') hoặc hỏi 'giá trị chính theo bài'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao công cụ định dạng tự động có giá trị cao?",
+      "loai": "su-pham",
+      "vi_sao": "Ý 'giá trị nằm ở lựa chọn dứt khoát, bất kể kiểu nào' chỉ xuất hiện ở closing và realWorldExample; thân bài không có khối nào dạy về công cụ định dạng, nhưng quiz[0] và practicePrompt đều hỏi về nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài (sau so sánh máy/người) giải thích công cụ định dạng và vì sao tranh luận cấu hình là lặp lại vấn đề.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Chỉ bật cảnh báo mà không chặn, cho tới khi phần lớn mã cũ đã được sửa xong",
+      "loai": "quiz",
+      "vi_sao": "Bật cảnh báo trước rồi mới chặn là một chiến lược triển khai có thật; lời giải không nói vì sao nó sai ở đây (lý do có sẵn trong bài: cảnh báo không chặn dạy cả đội bỏ qua).",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation một câu bác phương án này bằng chính cơ chế 'báo mà không ai đọc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "đúng thứ AGENTS.md của mọi dự án đều cảnh báo",
+      "loai": "bien-tap",
+      "vi_sao": "AGENTS.md là tệp quy ước nội bộ của repo này, người học không biết; và không phải 'mọi dự án' đều có tệp đó hay lời cảnh báo đó.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế này, thay bằng lý do: hạ ngưỡng thì quy tắc không còn chặn được gì mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].hints[0]",
+      "quote": "Mẫu: một chữ thường đầu tiên, rồi các cụm gạch dưới theo sau là chữ thường hoặc số: [a-z][a-z0-9]*(_[a-z0-9]+)*.",
+      "loai": "su-pham",
+      "vi_sao": "Gợi ý đầu tiên đưa nguyên biểu thức của lời giải, nên bài tập thành chép một dòng; bài tập cũng không có lời giải thích vì sao islower() bỏ lọt '_tmp' và 'parse__row'.",
+      "nguon": null,
+      "de_xuat": "Gợi ý theo bậc: trước tiên chỉ ra hai tên bị bỏ lọt và vì sao islower() vẫn True; chỉ gợi ý cuối mới đưa mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ranh giới",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn ('Ranh giới', 'Hai chi tiết triển khai'), đọc riêng các heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, vd. 'Máy kiểm thứ có quy tắc, người kiểm thứ cần hiểu nghĩa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].left.text",
+      "quote": "Mọi thứ có quy tắc rõ ràng: định dạng, quy ước đặt tên, độ dài hàm, khuôn mẫu bị cấm, mã lặp lại, hàm công khai thiếu chú thích.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nêu tên một công cụ thật nào (formatter, linter, pre-commit hook) hay cách cấu hình dùng chung qua tệp trong kho; ứng dụng nằm ở mức nguyên tắc.",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ cấu hình ngắn (tệp cấu hình linter trong kho + hook chạy trước commit) và giữ nguyên thuật ngữ linter/formatter.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Việc nào KHÔNG tự động hoá được?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise viết regex nhưng không có câu quiz đọc mã/dự đoán đầu ra (vd. tên nào lọt qua mẫu).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: với mẫu đã cho, 'fmt_v2' / 'parse__row' có đạt không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Hệ quả thực dụng: một quy tắc gây nhiễu nên bị TẮT HẲN thay vì để đó và bảo mọi người tự lọc.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'tắt hẳn quy tắc gây nhiễu' và 'hạ chuẩn để cổng xanh' lặp gần nguyên văn ở paragraph, flow, quiz explanation, keyTakeaways và application.",
+      "nguon": null,
+      "de_xuat": "Giữ mỗi ý một chỗ chính; ở các trường sau thêm góc nhìn mới (vd. cách đo tỷ lệ báo sai).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Vi phạm: LoadOrder, getPrice / Đạt quy ước: 5/7' - trượt như mong đợi."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp đúng expectedOutput (python3)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "phần lớn nhận xét trong một lượt rà soát điển hình là thứ máy kiểm được — có nghiên cứu nào đo tỷ lệ này không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chuyen-kho-ma-sang-chuan-moi",
+      "noi_dung": "Bài đó dạy định dạng lại toàn kho trong một lượt, bảo vệ truy nguồn bằng danh sách commit bỏ qua; bài này coi 'sửa toàn bộ trong một bản thay đổi lớn' là sai vì phá lịch sử."
+    }
+  ],
+  "diem_manh": "Bài tập regex snake_case có starter trượt thật và scenario hai tầng dạy đúng hai quyết định (tắt quy tắc nhiễu, áp dần cho mã mới).",
+  "giong_van": "Câu ngắn, rõ, nhưng heading là nhãn và nhiều ý lặp gần nguyên văn giữa thân bài, flow, quiz và application."
+}

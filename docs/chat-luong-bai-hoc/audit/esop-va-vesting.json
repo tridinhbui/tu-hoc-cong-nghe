@@ -1,0 +1,124 @@
+{
+  "slug": "esop-va-vesting",
+  "id": 336,
+  "unit": "L030-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].concepts[2].def",
+      "quote": "nếu phải mua thì mua trong bao lâu với giá nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Cả bài gọi ESOP là \"cổ phần thưởng\" và quy giá trị về số cổ phần × định giá, trong khi phần lớn gói ESOP ở công ty khởi nghiệp là quyền chọn mua với giá thực hiện, và ESOP của công ty cổ phần Việt Nam thường là cổ phần bán ưu đãi phải trả tiền. Giá trị thật là (giá − giá thực hiện) × số cổ phần, trừ thuế. Dòng này là chỗ duy nhất ám chỉ việc phải mua, không giải thích; người học làm theo bài sẽ định giá gói quá cao và không hỏi giá thực hiện.",
+      "nguon": null,
+      "de_xuat": "Thêm vào đoạn \"Ba lớp\" (sections[2]) một câu phân biệt quyền chọn (option, có giá thực hiện) với cổ phần/RSU, và thêm \"giá thực hiện bao nhiêu\" vào bảng bốn câu hỏi; sửa ô hoi-gia của scenario cho tính chênh lệch giá chứ không nhân thẳng định giá.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.nhan-ngay.text",
+      "quote": "nên gói của bạn chưa tới 0,04%",
+      "loai": "ky-thuat",
+      "vi_sao": "20.000 / 50.000.000 = 0,0004 = đúng 0,04%, không phải \"chưa tới\" 0,04% (đã tính lại bằng python3).",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"nên gói của bạn chỉ là 0,04%\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.hoi-ty-le.text",
+      "quote": "Gói của bạn là 0,2% công ty",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng một thư mời 20.000 cổ phần: nhánh nhan-ngay cho tổng 50 triệu cổ phần (0,04%), nhánh này cho 0,2% (tức tổng 10 triệu). Người đi cả hai nhánh gặp hai sự thật mâu thuẫn về cùng công ty.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một tổng số cổ phần cho cả kịch bản, ví dụ đổi nhánh này thành 0,04% hoặc đổi tổng ở nhánh kia thành 10 triệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Chia giá trị cổ phần theo định giá hiện tại cho số năm vesting rồi cộng vào lương hằng năm",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn vào công ty chưa niêm yết; với RSU của công ty niêm yết (có thanh khoản), chia giá trị theo năm vesting rồi cộng vào tổng đãi ngộ là cách so sánh chuẩn trong ngành. options[3] (nhân xác suất để có giá trị kỳ vọng) cũng là cách phân tích hợp lệ. Hai nhiễu đúng một phần trong bối cảnh khác.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi vào \"cổ phần của một công ty khởi nghiệp chưa niêm yết\", và để explanation nói vì sao chia theo năm sai ở đây (chưa có thanh khoản, mốc chặn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[3].detail",
+      "quote": "Đây là câu phân biệt gói thật với gói trên giấy.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này đã có nguyên văn ở sections[3].concepts[3].def; flow sections[6] lặp lại gần như từng ý của đoạn sections[2] (\"vesting trao dần, và mốc chặn có thể xóa sạch nếu bạn đi sớm\") và của bảng bốn câu hỏi. Ba khối kể cùng một dàn ý ba lần.",
+      "nguon": null,
+      "de_xuat": "Để flow thêm góc nhìn mới (ví dụ một gói cụ thể đi qua ba lớp với số liệu), không chép lại bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba lớp ngăn giữa lời hứa và tiền",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; pha loãng (bị hỏi ở quiz[3]) chỉ được nêu một mệnh đề \"tổng số thì tăng qua mỗi vòng gọi vốn\", còn cơ chế \"phần trăm nhỏ hơn của chiếc bánh lớn hơn\" chỉ nằm trong explanation của quiz. Đọc heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Tách thân bài thành ba heading theo ba lớp, mỗi lớp một đoạn giải thích cơ chế (mốc chặn, pha loãng có ví dụ số, thanh khoản).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì tỷ lệ quyết định quyền biểu quyết của bạn",
+      "loai": "quiz",
+      "vi_sao": "Với cổ phần phổ thông có quyền biểu quyết, tỷ lệ đúng là quyết định quyền biểu quyết; nhiễu chỉ sai vì quyền chọn ESOP chưa có phiếu và 0,2% không có ý nghĩa biểu quyết - điều bài không nói.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một sai lầm rõ hơn, ví dụ \"Vì số cổ phần càng lớn thì giá trị càng lớn, bất kể tổng số\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].solution",
+      "quote": "return GRANT * months // TOTAL_MONTHS",
+      "loai": "su-pham",
+      "vi_sao": "Lời giải không chặn trên ở 48 tháng (60 tháng trả 6.000 > 4.800 cổ phần), và dòng tỷ lệ sở hữu in giống hệt ở starter lẫn solution nên chỉ một trong bốn dòng phụ thuộc vào việc sửa. Bài tập là thêm một câu if mà hint 2 nói thẳng.",
+      "nguon": null,
+      "de_xuat": "Thêm một mốc 60 tháng vào vòng in và yêu cầu min(months, TOTAL_MONTHS), hoặc in tỷ lệ của phần đã vest thay vì của cả gói.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 1000 cổ phần ở 10 tháng thay vì 0 - starter trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput từng ký tự (python3 -I)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Phần thù lao không phải tiền mặt xuất hiện ngày càng nhiều trong các lời mời ở Việt Nam. — có số liệu nào về xu hướng ESOP trong lời mời ngành IT Việt Nam tới 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập mốc chặn có starter chạy được nhưng sai đúng ở mốc 10 tháng, và mô hình ba lớp thời gian - tỷ lệ - thanh khoản cho người học một khung hỏi cụ thể trước khi ký.",
+  "giong_van": "Câu ngắn, giọng tư vấn tự nhiên, nhưng flow, bảng và đoạn mở kể lại cùng một dàn ý và bài chỉ có một heading."
+}

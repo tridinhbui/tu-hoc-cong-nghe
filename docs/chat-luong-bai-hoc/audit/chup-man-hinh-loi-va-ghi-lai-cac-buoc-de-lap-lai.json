@@ -1,0 +1,100 @@
+{
+  "slug": "chup-man-hinh-loi-va-ghi-lai-cac-buoc-de-lap-lai",
+  "id": 2562,
+  "unit": "L138-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].nodes.bad_delete.text",
+      "quote": "nguyên nhân thật là một ô công thức bị lệch",
+      "loai": "su-pham",
+      "vi_sao": "Cùng một ca (mẫu báo giá, khách Minh Phát, mong 12 triệu, thực tế 0 đồng) có hai nguyên nhân khác nhau trong cùng bài: realWorldExample kết luận 'mã khách bị trống', còn scenario coi 'đoán là do mã khách' là nhánh sai và nguyên nhân thật là ô công thức. Người học đọc cả hai sẽ thấy nhánh 'sai' của scenario chính là đáp án của ví dụ thật.",
+      "nguon": null,
+      "de_xuat": "Đổi tên khách/số tiền ở scenario cho thành ca khác, hoặc cho hai chỗ cùng một nguyên nhân và đổi nhánh sai thành một phỏng đoán khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Phiên bản công cụ và giá tiền đã trả",
+      "loai": "quiz",
+      "vi_sao": "Phiên bản công cụ và thời điểm xảy ra (trong quiz[0].options[1]) là thông tin có ích thật trong một bản báo lỗi - chính diagram[0] của bài nói 'giữ cả thời điểm'. Ghép chúng với một thứ vô nghĩa khiến lời giải ('không giúp tái hiện lỗi') dạy rằng phiên bản và giờ là vô ích.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu không chứa thông tin hữu ích, hoặc đổi lời giải: phiên bản và thời điểm có ích như phần bổ sung, nhưng không thay được ba dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "mức bực mình không thay cho mô tả cụ thể",
+      "loai": "bien-tap",
+      "vi_sao": "Không phương án nào của câu này nói về mức bực mình; lời giải bác một phương án đã bị bỏ khi viết lại.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế này.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[3]",
+      "quote": "Kèm ảnh chụp đủ dòng lỗi, nhưng đừng để ảnh thay cho chữ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy chụp đủ cả phần màn hình xung quanh để gửi đồng nghiệp, bộ phận hỗ trợ hay dán cho AI, trong bối cảnh bảng công nợ và báo giá khách hàng, nhưng không nhắc che dữ liệu khách hàng/cá nhân trước khi gửi, nhất là khi gửi cho AI hay bên ngoài. Bài cũng không nói ghi môi trường (tài khoản, trình duyệt/máy) và lỗi có lặp lại mỗi lần không - hai thứ quyết định người khác có làm lại được không.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout 'Sai lầm thường gặp' trong thân bài: che số liệu khách trước khi chụp gửi; ghi lỗi xảy ra mỗi lần hay thỉnh thoảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Ba dòng nên viết",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading dạng nhãn và một paragraph ba câu; cơ chế vì sao người sửa cần tái hiện được lỗi (không quan sát được thì không biết sửa đúng chưa, không xác nhận được bản sửa) chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading: người sửa cần thấy lỗi trên máy mình để biết nguyên nhân và kiểm bản sửa; heading đổi thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Ba dòng: làm gì, mong gì, thấy gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bộ ba lặp ở whyItMatters, explanation, summary.formula, keyTakeaways[0], feynman.oneLiner và closing.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn, vd. chỗ người làm theo bị vướng chính là chỗ bản báo lỗi còn thiếu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lời báo đầu có bước, mong muốn và thực tế",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Lời báo có ba bước và hai con số...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung bước - mong muốn - thực tế được dạy cụ thể, có ví dụ số (12 triệu so với 0 đồng) và aiLab cho thấy AI tự thêm nguyên nhân khi prompt mơ hồ.",
+  "giong_van": "Rõ, ngắn, ẩn dụ thợ ống nước khớp cơ chế; nhưng mỏng, chỉ một heading, và bộ ba lặp ở sáu trường."
+}

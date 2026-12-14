@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "phong-kham-tra-loi-hoi-gio-mo-cua",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'AI không tự mở website của bạn nếu không được đưa vào' là khẳng định tổng quát sai với các trợ lý có tìm web tự động (ChatGPT search tự quyết việc tra web theo câu hỏi). Explanation câu mở đầu ('cũng không biết giờ của phòng khám bạn') và keyTakeaways[0] ('AI không biết') cùng mô hình. Nhưng đáp án được khoá của quiz[1] vẫn đúng: chi tiết không có trong ghi chú thì xoá hoặc hỏi quản lý, kể cả khi AI tra web. Bài cũng đã dạy đối chiếu từng con số với ghi chú, nên giờ lấy từ web sai vẫn bị chặn ở bước đó. Lỗi nằm ở lời giải thích, không phải ở cách chấm điểm, và thiệt hại bị chặn bởi quy trình của chính bài. Vì vậy hạ xuống Medium. Bài thiếu một câu cảnh báo nguồn sai thứ hai (AI tự tra được và có thể lấy giờ cũ hoặc giờ của nơi khác cùng tên).",
+    "bang_chung": "https://openai.com/index/introducing-chatgpt-search/ : \"ChatGPT will choose to search the web based on what you ask\". Trong bài: quiz[1] correct=2 'Chi tiết AI tự thêm, cần xoá hoặc hỏi lại quản lý'; flow bước 3 'Không tìm thấy nghĩa là AI tự thêm'."
+  },
+  {
+    "slug": "phong-kham-doc-ra-tin-nhan-benh-nhan-kho-hieu",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Flow chính đi từ 'Đọc tin gốc' thẳng sang 'AI tách thành từng việc', tức là dán tin nhắn của người bệnh vào AI. Tin đó có câu hỏi thuốc và cả thuốc huyết áp (quiz[1]). Flow không có bước che tên hay chi tiết nhận dạng. Scenario s1 và aiLab cũng mặc định dán tin thật. Việc ẩn danh chỉ xuất hiện ở application.message ('đã bỏ hết tên và số điện thoại') và application.secondary. Bài 16 cùng chặng (phong-kham-khong-dan-ho-so-benh-nhan-vao-ai) nêu đích danh 'Tình huống ba: dán cả đoạn chat của người bệnh để soạn câu trả lời' là tình huống suýt lộ. Takeaway của bài đó cấm dán 'tình trạng' của người bệnh vào AI. Bài 1 dặn 'đừng dán danh sách người bệnh'. Đây là mâu thuẫn thật giữa các bài (vi phạm rule 5), và nằm ở quy trình chính chứ không ở chỗ phụ. Có ghi chú ở application nên lời buộc không bịa, nhưng ghi chú phụ không gỡ được quy trình chính.",
+    "bang_chung": "Bài 2182 sections[4].steps: 'Đọc tin gốc một lượt' -> 'AI tách thành từng việc' (không có bước ẩn danh). Bài 2195 sections paragraph: 'Tình huống ba: dán cả đoạn chat của người bệnh để soạn câu trả lời'. keyTakeaways[0] bài 2195: 'Tên, số điện thoại, mã hồ sơ, tình trạng... không dán vào AI'."
+  },
+  {
+    "slug": "phong-kham-nhac-lich-hen-de-thuong",
+    "where": "sections[6].text (callout 'Rủi ro: tên bệnh cũng là thông tin riêng tư')",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Mệnh đề điều kiện 'Nếu phòng khám có quy định...' ngầm cho phép không hỏi khi nơi làm việc không có quy định riêng. Điều này không khớp với chính chặng 39: bài 16 dặn 'Không chắc thì hỏi quản lý trước khi dán', bài 18 dặn 'Hỏi trước, dùng sau', cả hai đều không kèm điều kiện. Như vậy chỉ cần đọc repo là thấy câu này sai, không cần dựa vào luật. Phần lời buộc dựa vào luật đi đúng hướng: nghĩa vụ giữ kín thông tin sức khỏe là của pháp luật chung, không tuỳ phòng khám có quy định riêng hay không. Tuy vậy tôi không mở được văn bản gốc (403), nên không xác nhận được số điều. Hạ xuống Low: phần còn lại của bài đã chặn hành vi rủi ro, vì quy trình dạy dùng mẫu có chỗ trống, không dán tên và không dán lý do khám (quiz[2], aiLab, keyTakeaways[2]). Câu này chỉ là một callout có lời khuyên thận trọng bị đặt điều kiện sai. Cách sửa hợp lý là bỏ chữ 'Nếu phòng khám có quy định'.",
+    "bang_chung": "Bài 2195 keyTakeaways[4]: 'Không chắc thì hỏi quản lý trước khi dán.' Bài 2197 keyTakeaways[4]: 'Hỏi trước, dùng sau.' Bài 2180 keyTakeaways[2]: 'Nhờ AI viết mẫu có chỗ trống, đừng dán danh sách người bệnh.' Tra thuvienphapluat.vn Luật 15/2023/QH15 trả về HTTP 403. Ngân sách WebSearch đã hết."
+  }
+]

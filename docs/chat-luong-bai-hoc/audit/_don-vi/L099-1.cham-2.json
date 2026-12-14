@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "bat-loi-nguyen-nhan-goc-do-ai-de-xuat",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Đúng, đáp án khoá đúng cả năm câu và aiLab/scenario gắn sát việc thật, nhưng thân bài chỉ một heading, một paragraph và một flow: cơ chế 'vì sao AI dừng sớm' chỉ được nêu, không nói giới hạn của chuỗi vì sao đơn tuyến (nhiều nguyên nhân, kịch bản dừng ở thiếu hướng dẫn mà không hỏi vì sao cảm biến áp suất cảnh báo). summary.keyIdea gần trùng closing[0], và nhiễu quiz[1] 'Ai thay dây curoa lần gần nhất?' bảo vệ được một phần (lắp sai độ căng)."
+  }
+]

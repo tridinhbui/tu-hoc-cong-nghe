@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "hop-dong-giua-cac-doi",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi hỏi điểm khác giữa kiểm thử hợp đồng và kiểm thử tích hợp. Phương án 1 ('chỉ kiểm phần giao diện chứ không kiểm phần xử lý bên trong') là một điểm khác biệt có thật, được tài liệu Pact khẳng định thẳng. Chính bài học cũng nói như vậy: explanation viết 'bên cung cấp chứng minh mình vẫn trả về đúng hình dạng đã hứa', diagram ghi 'Bên cung cấp kiểm: mình vẫn trả đúng hình dạng', còn bài tập chỉ so tên trường và typeof. Lời giải của quiz[0] chỉ nhắc 'một mô tả chung mà cả hai bên cùng kiểm' và không bác phương án 1. Vậy người hiểu bài có thể chọn phương án 1, bị chấm sai, rồi đọc một lời giải không nói vì sao. Phương án 0 vẫn là đáp án tốt nhất, nhưng câu hỏi có hai đáp án bảo vệ được. Đây là câu quiz có chấm điểm, nên giữ mức High.",
+    "bang_chung": "https://docs.pact.io/consumer/contract_tests_not_functional_tests - 'A contract test does not check for side effects'; 'should not dig into the business logic of the Provider'. Trong lesson JSON: explanation và diagram[1] đều mô tả bên cung cấp kiểm 'hình dạng'; quiz[0].explanation không nhắc tới phương án 1."
+  },
+  {
+    "slug": "kho-ma-chung-hay-tach",
+    "where": "sections[2].left.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Với mã biên dịch và phát hành cùng nhau (thư viện, hàm dùng chung), câu 'đổi một giao diện dùng khắp nơi là một lần sửa' là đúng. explanation của bài cũng nói theo hướng này ('đổi tên một hàm dùng ở năm chỗ'). Câu này chỉ nói về việc sửa mã chứ không nói về triển khai, nên không sai theo nghĩa đen. Nhưng bài khẳng định nhiều lần rằng các dịch vụ trong kho chung triển khai độc lập (practicePrompt, quiz[3], nhánh scenario 'ok': 'Thay đổi xuyên đội nằm trong một lần gộp mã... mỗi đội vẫn tự chọn ngày phát hành riêng'). Khi đó, đổi API giữa các dịch vụ trong một lần gộp mã vẫn để bản cũ và bản mới cùng chạy, nên vẫn cần giai đoạn tương thích ngược. Bài không nói giới hạn này. Có hai chỗ khiến người học dễ hiểu sai rằng kho chung tránh được việc lệch phiên bản. Một là quiz[2].explanation: sau khi nói kho tách 'có giai đoạn hai phiên bản cùng tồn tại', nó viết 'Với kho chung thì đó là một lần sửa duy nhất'. Hai là cột phải của chính phần so sánh này gán 'dễ có phiên bản lệch nhau' riêng cho kho tách. Điều này mâu thuẫn với bài cùng cụm hop-dong-giua-cac-doi (keyTakeaways: thay đổi phá vỡ tương thích vẫn cần giai đoạn song song). Câu bị buộc không sai tuyệt đối mà là đơn giản hoá thiếu điều kiện, nên mức Medium hợp lý hơn High.",
+    "bang_chung": "Trong lesson JSON: sections[2].right.text gán 'dễ có phiên bản lệch nhau' cho kho tách; quiz[2].explanation viết 'có giai đoạn hai phiên bản cùng tồn tại. Với kho chung thì đó là một lần sửa duy nhất'; scenario node 'ok' ghi một lần gộp mã nhưng mỗi đội phát hành theo ngày riêng. Bài hop-dong-giua-cac-doi keyTakeaways[3]: 'Thay đổi phá vỡ tương thích vẫn cần giai đoạn song song'."
+  }
+]

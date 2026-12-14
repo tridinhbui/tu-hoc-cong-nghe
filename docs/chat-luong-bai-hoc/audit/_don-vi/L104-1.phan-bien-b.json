@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "freelancer-tom-tat-brief-roi-rac-thanh-mot-trang",
+    "where": "sections[8].segments[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đề bài (task) liệt kê đúng những gì khách nhắn: 'khổ A3', 'khách sẽ gửi logo' - không có hướng in, không nói logo của ai. Chính bài dạy ở sections[4] (flow, bước 3): 'Dòng nào không tìm được là AI tự thêm; xoá hoặc chuyển thành câu hỏi'. Áp đúng quy tắc đó thì 'in ngang' (segments[1]) và 'của nhà xuất bản' (segments[4]) đều là chi tiết AI tự thêm, nhưng cả hai không có trường error. Trong AiLabBlock.tsx, cờ đặt lên đoạn không có error bị tính là falseFlags và điều kiện đạt là falseFlags <= 1, nên người học làm đúng quy tắc của bài và gắn cờ cả hai chỗ này (cộng hai lỗi có khoá) thì bị đánh trượt, và còn được báo rằng hai dòng đó không phải lỗi. Lỗi có thật. Hạ từ Critical xuống High: đây là khối luyện tập, người học bấm làm lại được và vẫn đạt nếu bỏ một cờ; không có điểm quiz nào bị sai. Dù vậy khối này dạy ngược lại chính quy tắc của bài và chấm sai người học cẩn thận.",
+    "bang_chung": "task: 'Khách chỉ nhắn: cần poster cho buổi ra mắt sách, khổ A3, hạn thứ Sáu 10/10, khách sẽ gửi logo, thích màu xanh.' segments[1] 'Khổ giấy: A3, in ngang.' không có error; segments[4] 'Khách sẽ gửi logo của nhà xuất bản.' không có error. components/lesson-blocks/AiLabBlock.tsx dòng 192-193: falseFlags = [...flags].filter((i) => segments[i]?.error === undefined).length; ok = caught === errorIdx.length && falseFlags <= 1. Gắn cờ {1,3,4,5} cho caught = 2/2 và falseFlags = 2, nên ok = false."
+  }
+]

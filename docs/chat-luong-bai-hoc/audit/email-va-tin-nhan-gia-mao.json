@@ -1,0 +1,135 @@
+{
+  "slug": "email-va-tin-nhan-gia-mao",
+  "id": 351,
+  "unit": "L032-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 4,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 73.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "chỉ chủ tên miền mới gửi thư hay dựng trang từ nó được",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với trang web (URL), sai với địa chỉ người gửi email: trường From trong SMTP giả được, chỉ bị chặn khi tên miền có SPF/DKIM và DMARC ở chế độ reject/quarantine - nhiều tên miền (kể cả doanh nghiệp, ngân hàng nhỏ) không có. Ngoài ra thư từ tài khoản thật bị chiếm (bài 3 của chặng) và thông báo gửi qua dịch vụ thật (chia sẻ tài liệu, hoá đơn) đều mang tên miền thật. Dạy người học coi tên miền sau @ là bằng chứng dẫn tới tin một thư giả có tên miền đúng.",
+      "nguon": null,
+      "de_xuat": "Tách hai trường hợp: tên miền trong liên kết quyết định trang thuộc về ai; tên miền người gửi chỉ là dấu hiệu, có thể giả hoặc đến từ tài khoản thật bị chiếm - nên quy tắc chắc nhất vẫn là tự mở ứng dụng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Chỉ phần sau dấu @ của địa chỉ gửi mới cho biết thư đi ra từ đâu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lời giải quiz khẳng định tuyệt đối điều chỉ đúng khi tên miền gửi có DMARC chặt và tài khoản không bị chiếm; cùng gốc với lỗi ở explanation, nhưng ở đây nó được chấm điểm và đọc ngay sau khi trả lời.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Phần sau dấu @ đáng xem hơn tên hiển thị, nhưng nó cũng có thể bị giả hoặc đến từ tài khoản thật bị chiếm - nên đừng dùng nó để quyết định bấm liên kết.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Mọi thứ trong thư đều sao chép được, trừ tên miền thật - nên đó là chỗ duy nhất đáng đọc",
+      "loai": "ky-thuat",
+      "vi_sao": "Thông điệp chủ đạo (lặp ở feynman.rows[3], feynman.oneLiner, summary.keyIdea, closing) trình bày tên miền là thứ 'không giả được' mà không nêu giới hạn: tên miền thật vẫn có thể chứa nội dung của kẻ gian (trang tạo trên dịch vụ thật như sites/forms, chuyển hướng mở), và tên miền người gửi có thể giả.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout 'Giới hạn của việc đọc tên miền' trong thân bài, trước callout 'Kiểm tra bằng kênh bạn chọn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Nhấn giữ liên kết để hiện địa chỉ đầy đủ mà không mở trang",
+      "loai": "thoi-diem",
+      "vi_sao": "Trên iOS (Mail, Safari, Tin nhắn), nhấn giữ liên kết mặc định hiện bản xem trước của trang, tức là trang được tải - trái với 'mà không mở trang' và trái với chính lý do lời giải nêu ('Mở thử không vô hại: trang có thể đã kịp ghi nhận bạn bấm').",
+      "nguon": null,
+      "de_xuat": "Nói 'nhấn giữ để hiện địa chỉ; trên iPhone hãy tắt Xem trước liên kết' hoặc đổi thành 'hiện địa chỉ đầy đủ trước khi bạn quyết định mở'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].label",
+      "quote": "Đọc khúc cuối",
+      "loai": "ky-thuat",
+      "vi_sao": "Thuật ngữ 'khúc' dùng lẫn hai nghĩa: 'Khúc cuối là xac-minh.net' (hai nhãn) rồi ngay sau 'lấy ba khúc cuối thay vì hai' (khúc = nhãn, nên khúc cuối là 'net'). keyTakeaways và quiz[0] cũng nói 'khúc cuối', người học có thể đọc thành chỉ 'net'/'vn'.",
+      "nguon": null,
+      "de_xuat": "Định nghĩa một lần: 'nhãn' là phần giữa hai dấu chấm; tên miền thật thường là hai nhãn cuối (ba với .com.vn) - như bài tập đã làm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].title",
+      "quote": "Bốn thứ trong thư trông như bằng chứng",
+      "loai": "su-pham",
+      "vi_sao": "conceptTable đứng liền sau list không có đoạn nối (luật hình dạng 1), và nằm dưới heading 'Bốn kiểu tên miền nhái thường gặp' trong khi nội dung bảng không nói về tên miền nhái.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề riêng cho bảng (vd. 'Thứ trông như bằng chứng đều do người gửi tự soạn') hoặc một paragraph nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].hints[1]",
+      "quote": "slice(0, 2) lấy hai nhãn đầu. Hãy lấy hai nhãn cuối bằng slice(-2).",
+      "loai": "quiz",
+      "vi_sao": "Gợi ý thứ hai trao nguyên lời giải (một ký tự cần sửa), nên bài tập qua được mà không cần hiểu vì sao đọc từ phải sang trái; bài cũng không có câu quiz nào đọc mã của bài tập.",
+      "nguon": null,
+      "de_xuat": "Đổi gợi ý thành câu hỏi dẫn: 'Với ngan-hang-abc.vn.xac-minh.net, hai nhãn nào quyết định chủ của trang?' và thêm một câu quiz dự đoán dòng in ra của starter.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Công cụ viết tự động giúp ai cũng soạn được thư trơn tru",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án kia đều mở bằng 'Vì', chỉ đáp án đúng không - một dấu hiệu hình thức để đoán.",
+      "nguon": null,
+      "de_xuat": "Thêm 'Vì' vào đáp án đúng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: chạy được, in sai (app.ngan-hang-abc NGHI NGO; ngan-hang-abc.vn.xac-minh.net bị gắn AN TOAN) - starter trượt như mong muốn."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra khớp đúng từng ký tự expectedOutput (6 dòng)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "chỉ chủ tên miền mới gửi thư hay dựng trang từ nó được - với địa chỉ người gửi, điều này chỉ đúng khi tên miền bật DMARC chặt; cần nguồn nếu giữ.",
+    "Nhấn giữ liên kết để hiện địa chỉ đầy đủ mà không mở trang - hành vi xem trước liên kết trên iOS 2026 có tải trang không?",
+    "Phần lớn các vụ mất tài khoản bắt đầu bằng một email hay tin nhắn có đường liên kết - cần nguồn số liệu."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nguoi-quen-bi-chiem-tai-khoan",
+      "noi_dung": "Bài 3 của chặng dạy rằng tài khoản thật bị chiếm gửi tin mang đúng danh tính chủ - tức tên miền/tài khoản gửi đúng vẫn có thể là kẻ gian, trái với 'chỉ phần sau dấu @ mới cho biết thư đi ra từ đâu'."
+    },
+    {
+      "slug": "email-cong-ty-va-ten-mien-ai-dang-gui-thu-thay-ban",
+      "noi_dung": "Bài kia dạy SPF/DKIM/DMARC tồn tại để chống thư giả mạo tên miền công ty - ngầm thừa nhận tên miền người gửi giả được, trái với khẳng định tuyệt đối ở bài này."
+    }
+  ],
+  "diem_manh": "Cơ chế đọc tên miền từ phải sang trái được dạy từng bước, có bài tập chạy thật với starter mắc đúng thói quen đọc trái sang phải mà kẻ gian lợi dụng.",
+  "giong_van": "Rõ, câu ngắn, ví dụ rnicrosoft.com đắt; nhưng thông điệp 'chỉ tên miền không giả được' lặp ở năm trường gần như nguyên văn và thiếu giới hạn."
+}

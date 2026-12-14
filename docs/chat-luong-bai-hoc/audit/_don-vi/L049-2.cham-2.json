@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "tu-luan-diem-ky-thuat-toi-quyet-dinh-trien-khai",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 1, "T6": 2},
+    "total": 58.75,
+    "critical": false,
+    "ly_do_chinh": "Quiz có nhiễu cũng đúng do chính lời giải thừa nhận (quiz[3] 'Lựa chọn \"Vì chi phí thấp…\" đúng', quiz[1] và câu mở đầu 'Ba lựa chọn kia đều cần/đều là lợi ích thật' với câu hỏi không giới hạn), và quiz[4] hỏi 'chứng minh vấn đề' vốn chỉ có ở closing. Thân bài không có paragraph nào: cơ chế chỉ được nêu, cùng bốn ý lặp lại ở diagram, list, flow, keyTakeaways và scenario; scenario thì cụ thể và đúng mạch."
+  }
+]

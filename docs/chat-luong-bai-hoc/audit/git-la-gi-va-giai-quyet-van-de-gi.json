@@ -1,0 +1,139 @@
+{
+  "slug": "git-la-gi-va-giai-quyet-van-de-gi",
+  "id": 1301,
+  "unit": "L059-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 50.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[5].text",
+      "quote": "Git lưu thay đổi, không lưu bản chụp",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngược với mô hình dữ liệu thật của Git: mỗi commit trỏ tới một cây (tree) chứa toàn bộ tệp tại thời điểm đó, tức là một bản chụp; khác biệt được tính ra khi cần (git diff/show), nén delta trong packfile chỉ là tối ưu lưu trữ. Đã kiểm: trong kho tạm, commit chỉ thêm b.txt nhưng git cat-file -p HEAD^{tree} vẫn liệt kê cả b.txt lẫn index.html không đổi. Heading này dạy sai cơ chế cốt lõi mà các bài sau (checkout, restore --source, bi-mat-va-khoa-truy-cap) dựa vào.",
+      "nguon": "Pro Git (Chacon & Straub), mục 1.3 'What is Git?' - Snapshots, Not Differences; kiểm bằng git cat-file -p HEAD^{tree} trên git 2.39.5",
+      "de_xuat": "Đổi heading thành mệnh đề đúng, vd. 'Mỗi commit là một bản chụp có ghi lý do, nối với bản trước nó'; giải thích rằng 'thay đổi' là thứ Git tính ra bằng cách so hai bản chụp liền nhau, và phân biệt với sao lưu ở chỗ có chuỗi nối + tác giả + lý do, không ở chỗ 'không chụp'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Git lưu chuỗi thay đổi kèm lý do, không phải các bản chụp rời rạc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi với heading sections[5], lặp lại ở đúng chỗ người học ghi nhớ; sections[6].text ('Git ghi lại thay đổi kèm ba thứ') và đáp án quiz[0] cũng dựa trên khung 'lưu thay đổi'. Mâu thuẫn trực tiếp với bài bi-mat-va-khoa-truy-cap ('Git lưu mỗi commit như một ảnh chụp toàn bộ tệp') và với bài tập của bài kế tiếp, nơi commit được mô hình hoá là 'anh'.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Mỗi commit là một bản chụp toàn bộ dự án kèm tác giả, thời điểm, lý do và con trỏ về commit trước.' Sửa đồng bộ sections[6].text và nếu cần quiz[0].options[1] thành 'Git lưu chuỗi mốc nối nhau, mỗi mốc kèm lý do'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].code",
+      "quote": "On branch main",
+      "loai": "ma",
+      "vi_sao": "Chạy git init + git status + git log --oneline trên git 2.39.5 không cấu hình init.defaultBranch: Git in khối gợi ý 'Using 'master' as the name for the initial branch', báo 'On branch master' và 'fatal: your current branch 'master'...'. Bản ghi trong bài cho thấy main và bỏ khối gợi ý mà người học mới chắc chắn sẽ gặp, nên họ tưởng mình làm sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng caption: 'Nếu Git in gợi ý về tên master, chạy git config --global init.defaultBranch main một lần'; caption hiện chỉ tả lại mã ('Ba lệnh đầu tiên trong một thư mục mới'), nên đổi sang nói vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao nói Git là hệ thống phân tán?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có chữ 'phân tán' và không nói mỗi bản sao chép về chứa toàn bộ lịch sử; ý đó chỉ được gợi qua callout 'Git không phải GitHub'. Câu hỏi kiểm một khái niệm chủ yếu được dạy trong chính explanation của nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout sections[7]: mỗi bản clone là một kho đầy đủ mọi mốc, nên Git được gọi là phân tán, khác hệ thống tập trung kiểu SVN.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].right.text",
+      "quote": "Thư mục build, node_modules và cấu hình riêng của máy bạn không thuộc về lịch sử.",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu sai lầm thường gặp nhất với .gitignore: nó không có tác dụng với tệp đã được theo dõi (đã add/commit). Người làm application ('tạo một tệp .gitignore') rồi sau này thêm dòng cho tệp đã commit sẽ thấy Git vẫn theo dõi. Bài cũng không có callout 'Sai lầm thường gặp' nào trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm callout 'Bẫy': .gitignore chỉ chặn tệp chưa theo dõi; tệp đã commit cần git rm --cached rồi mới bị bỏ qua - và khoá đã commit thì vẫn nằm trong lịch sử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Sang tuần bạn không nhớ nổi vì sao đã tạo v2.",
+      "loai": "bien-tap",
+      "vi_sao": "explanation của câu mở đầu gần như chép lại sections[3].text ('Sau hai tuần bạn không nhớ nổi vì sao mình tạo v2', cùng chuỗi 'cái nào mới hơn, khác nhau ở đúng dòng nào, ai sửa và sửa để làm gì'). Người học đọc cùng một đoạn hai lần liền.",
+      "nguon": null,
+      "de_xuat": "Để explanation nói hệ quả (Git ghi lại đúng bốn thứ đó), và để paragraph sections[3] đi tiếp sang chuyện nhân lên nhiều tệp, nhiều người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].title",
+      "quote": "Mô hình cốt lõi - hiểu ba tầng này là hiểu gần hết các lệnh",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'hiểu ba tầng là hiểu gần hết các lệnh' xuất hiện ở conceptTable, keyTakeaways[3] và quiz[4].explanation; đồng thời conceptTable (sections[9]) đứng liền comparison (sections[10]) mà không có paragraph nối, vi phạm luật hình dạng 1. Heading 'Ba tầng của Git' là nhãn, không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph giữa hai khối giải thích một thay đổi đi qua ba tầng (sửa → add → commit) và vì sao vùng chờ là tầng thừa nhìn bề ngoài nhưng có lý do; bỏ câu lặp ở một trong ba chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Đây là công cụ duy nhất bạn sẽ dùng mỗi ngày suốt sự nghiệp",
+      "loai": "bien-tap",
+      "vi_sao": "'Duy nhất' là khẳng định quá đà và đọc theo nghĩa đen thì sai (trình soạn thảo, terminal cũng dùng hằng ngày).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Đây là một trong số ít công cụ bạn sẽ dùng mỗi ngày...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "mỗi lần bạn thay đổi, nó ghi lại đã sửa gì, ai sửa, và vì sao",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh gợi ý Git tự ghi mọi thay đổi; thực tế Git chỉ ghi khi bạn commit, và đó chính là điều bài sau dạy. Người mới hay tưởng Git tự lưu như Google Docs.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'mỗi lần bạn chủ động đóng dấu (commit), nó ghi lại...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11].code",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy git init/status/log --oneline trên git 2.39.5 trong kho tạm với HOME tách riêng: ra 'On branch master' + khối hint và dòng 'nothing added to commit but untracked files present'; chỉ khớp tên main khi đặt init.defaultBranch=main. Phần lõi (No commits yet, Untracked files, fatal ... does not have any commits yet) khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "\"On branch main\" trong bản ghi git init — tới 2026-11 Git đã phát hành bản 3.0 và đổi tên nhánh mặc định sang main chưa, hay vẫn là master kèm gợi ý như Git 2.x?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bi-mat-va-khoa-truy-cap",
+      "noi_dung": "Bài kia dạy 'Git lưu mỗi commit như một ảnh chụp toàn bộ tệp' (đúng), bài này dạy 'Git lưu thay đổi, không lưu bản chụp'."
+    },
+    {
+      "slug": "commit-dau-tien-va-vung-cho",
+      "noi_dung": "Bài tập của bài kế tiếp mô hình commit là 'anh' = ảnh commit trước cộng vùng chờ, tức một bản chụp, trái với heading của bài này."
+    }
+  ],
+  "diem_manh": "Mở bằng tình huống bao-cao-final-v2 rất quen và đặt đúng trọng tâm vào 'lý do' thay vì dung lượng; practicePrompt về khoá API đã commit dạy đúng thứ tự thu hồi khoá trước, viết lại lịch sử sau.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ thuật ngữ Anh phổ biến kèm giải nghĩa; vài chỗ quá đà ('công cụ duy nhất') và lặp ý giữa explanation và paragraph."
+}

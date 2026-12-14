@@ -1,0 +1,100 @@
+{
+  "slug": "cap-nhat-phan-mem-vi-sao-thong-bao-do-dang-phien",
+  "id": 2736,
+  "unit": "L155-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Máy của bạn là máy công ty. Bạn thấy nhắc cập nhật nhưng IT bảo chờ. Bạn nên làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không có câu nào về máy công ty do IT quản lý lịch cập nhật; ý này chỉ có ở keyTakeaways ('Máy công ty: làm theo lịch của IT.') và application, còn lý do (IT phải thử bản mới với phần mềm của công ty) chỉ xuất hiện trong explanation của chính câu hỏi. Khái niệm bị hỏi mà không được dạy.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text thêm hai câu: máy công ty thường được IT đẩy bản cập nhật theo lịch sau khi thử với phần mềm nội bộ, nên làm theo lịch đó và hỏi IT khi thấy nhắc lạ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Kẻ xấu cũng đọc thông tin đó, nên họ nhắm vào những máy chưa cập nhật.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không nói vì sao chính lúc bản vá được phát hành lại là lúc nguy hiểm nhất (bản vá và thông báo cho biết lỗ hổng nằm ở đâu, nên khoảng thời gian giữa phát hành và lúc bạn cài là cửa sổ bị khai thác), cũng không nói vì sao cập nhật cần khởi động lại hay vì sao 'để sau' mãi cuối cùng bị máy ép cài (như realWorldExample kể nhưng thân bài không giải thích). Đây là đoạn văn xuôi giải thích duy nhất của bài.",
+      "nguon": null,
+      "de_xuat": "Viết dài hơn sections[3].text: một đoạn về cửa sổ từ lúc bản vá công bố tới lúc máy được cài, một đoạn về vì sao phải khởi động lại và hệ điều hành ép cài khi quá hạn hoãn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Chọn một giờ cố định ngoài giờ làm việc để máy tự cập nhật",
+      "loai": "su-pham",
+      "vi_sao": "Hành động trung tâm của bài là đặt giờ cho máy tự cập nhật, nhưng không chỗ nào chỉ ra thiết lập đó nằm ở đâu hay tên gì trên máy thật (ví dụ giờ hoạt động / lên lịch khởi động lại trên Windows, cài đặt tự cập nhật qua đêm trên macOS hay điện thoại). Application chỉ nói 'Mở phần cập nhật của máy bạn', người học không có tên cài đặt để tìm.",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow.steps[1].detail hoặc sections[3] tên thiết lập trên hai hệ điều hành phổ biến, kèm câu nói giao diện có thể khác theo phiên bản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Máy bạn càng để lâu thì càng giống cánh cửa mà ai cũng biết cách mở.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên câu với whyItMatters ('Càng để lâu, máy của bạn càng là cánh cửa có khoá hỏng mà cả thế giới đã biết'), và closing ('Chọn giờ thay vì né mãi') lặp whyItMatters ('Giải pháp không phải né mãi mà là chọn giờ') cùng lead. Vị trí sau không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu trong sections[3] thành phần cơ chế (cửa sổ khai thác), và cho closing một góc nhìn khác, ví dụ cập nhật là bảo trì định kỳ như thay dầu xe.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Không cần làm gì, vì cập nhật chưa từng làm đổi điều gì cả",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu là người rơm không ai thật sự chọn, nên câu hỏi chỉ còn hai phương án: quiz[1].options[2] 'Đúng lúc cần nộp báo cáo gấp, vì máy sẽ chạy mượt hơn sau đó', quiz[4].options[1] 'Tự cập nhật luôn vì biết rõ hơn IT là việc nào cần làm', quiz[0].options[2] '... nhanh gấp đôi ..., ở mọi trường hợp'. Trái luật 3 AGENTS.md (nhiễu là sai lầm thật).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Hoãn bản cập nhật bảo mật vài tuần cho chắc ổn định' (máy cá nhân), 'Tắt máy luôn thay vì để máy khởi động lại khi đang cài', 'Chỉ cập nhật hệ điều hành, bỏ qua trình duyệt và ứng dụng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao phiền mà vẫn đáng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; callout, flow và scenario đứng sau nó không có heading nối, nên đọc riêng heading không ra dàn ý. Khối feynman (trực giác ổ khoá) nằm trong mục gập 'Học sâu hơn', phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 không được thêm khối trước aiLab; có thể mở paragraph bằng các cụm in đậm làm tiêu đề phụ ('**Vì sao lúc phát hành là lúc nguy hiểm.**', '**Chọn giờ thế nào.**').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Đây là tình huống giả định để minh hoạ.",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn 'Tình huống minh hoạ' xuất hiện ba lần cho một ví dụ (company, câu mở, câu cuối).",
+      "nguon": null,
+      "de_xuat": "Giữ nhãn ở company, bỏ hai câu lặp trong description.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ẩn dụ ổ khoá bị bẻ, kèm dòng 'người lạ tự xưng thợ khoá' cho cửa sổ cập nhật giả, là trực giác đúng và dễ nhớ; aiLab dạy kèm việc không đưa mật khẩu cho AI.",
+  "giong_van": "Câu ngắn, tự nhiên, đúng đối tượng người đi làm không chuyên; nhưng mỏng — một heading, một đoạn văn xuôi, và closing nhắc lại whyItMatters."
+}

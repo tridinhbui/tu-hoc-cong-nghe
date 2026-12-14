@@ -1,0 +1,108 @@
+{
+  "unit": "L007-3",
+  "claims": [
+    {
+      "slug": "nhan-bao-cao-lo-hong",
+      "where": "sections[2].items[3]",
+      "quote": "Họ bán thông tin ấy đi - kết cục tệ nhất, và cũng ít phổ biến nhất.",
+      "claim": "Bán lỗ hổng là kết cục ít phổ biến nhất so với bỏ qua hay công bố.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html", "trich": "(không có số liệu về việc bán lỗ hổng; chỉ bàn công bố và đòi tiền)"},
+        {"url": "https://www.cisa.gov/coordinated-vulnerability-disclosure-process", "trich": "(không có thống kê bán/bỏ qua/công bố)"}
+      ],
+      "de_xuat": "Nếu không có số liệu, đổi 'ít phổ biến nhất' thành nhận định mềm hơn, ví dụ 'hiếm hơn nhiều so với hai khả năng kia'.",
+      "ghi_chu": "Không tìm được nguồn định lượng. Quota tìm kiếm của lượt chạy đã hết, chỉ mở được OWASP/CISA trực tiếp; cả hai không có thống kê tỷ lệ."
+    },
+    {
+      "slug": "nhan-bao-cao-lo-hong",
+      "where": "practicePrompt.explanation",
+      "quote": "Im lặng là lý do phổ biến nhất khiến người báo chuyển sang công bố công khai - họ không phân biệt được bạn đang xử lý với bạn đang phớt lờ.",
+      "claim": "Im lặng của bên nhận là lý do phổ biến nhất dẫn tới công bố công khai.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html", "trich": "full disclosure ... primarily used in response or organizations ignoring reported vulnerabilities"},
+        {"url": "https://www.cisa.gov/coordinated-vulnerability-disclosure-process", "trich": "CISA may disclose vulnerabilities as early as 45 days after"}
+      ],
+      "de_xuat": "Ý cốt lõi (bị phớt lờ dẫn tới công bố) được OWASP ủng hộ; chữ 'phổ biến nhất' là so sánh định lượng chưa có khảo sát. Có thể viết 'một lý do hàng đầu' hoặc 'lý do thường gặp'.",
+      "ghi_chu": "OWASP xác nhận quan hệ nhân quả (tổ chức phớt lờ -> full disclosure) nhưng không xếp hạng 'phổ biến nhất'. Không tìm được khảo sát do quota tìm kiếm đã hết."
+    },
+    {
+      "slug": "nhan-bao-cao-lo-hong",
+      "where": "whyItMatters",
+      "quote": "Rất nhiều lỗ hổng được người ngoài phát hiện trước bạn.",
+      "claim": "Nhiều lỗ hổng được người ngoài phát hiện trước tổ chức.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html", "trich": "Provide a clear method for researchers to securely report vulnerabilities"}
+      ],
+      "de_xuat": "Câu định tính, hợp lý và không gây hại; nếu muốn cụ thể hoá, cần số liệu từ báo cáo của nền tảng bug bounty (HackerOne, Bugcrowd) - chưa lấy được.",
+      "ghi_chu": "Trang báo cáo HackerOne mở được chỉ có tiêu đề, không có số liệu. Không có cơ sở hạ thành sai."
+    },
+    {
+      "slug": "xu-ly-su-co-bao-mat",
+      "where": "sections[2].concepts[2].def",
+      "quote": "Nhiều quy định đặt thời hạn thông báo tính bằng giờ, nên đồng hồ bắt đầu chạy từ lúc phát hiện.",
+      "claim": "Quy định đặt thời hạn thông báo tính bằng giờ, tính từ lúc phát hiện.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://gdpr-info.eu/art-33-gdpr/", "trich": "(tóm tắt) báo cơ quan giám sát trong 72 giờ kể từ khi biết được vi phạm"},
+        {"url": "https://gdpr-info.eu/art-34-gdpr/", "trich": "(tóm tắt) báo chủ thể dữ liệu 'without undue delay', không có số giờ cố định"}
+      ],
+      "de_xuat": "Có thể nói rõ: thời hạn tính bằng giờ (72 giờ theo GDPR Điều 33) áp dụng cho việc báo cơ quan quản lý; báo người dùng thường là 'không chậm trễ', không cố định số giờ.",
+      "ghi_chu": "GDPR Điều 33: 72 giờ, gửi cơ quan giám sát, mốc 'become aware' (biết được) - gần với 'phát hiện'. Điều 34 (gửi người dùng) chỉ áp khi rủi ro cao, không có số giờ. Luật 91/2025/QH15 không mở được (thuvienphapluat trả 403, quota tìm kiếm hết) nên phần Việt Nam chưa xác minh."
+    },
+    {
+      "slug": "xu-ly-su-co-bao-mat",
+      "where": "keyTakeaways[2]",
+      "quote": "Nghĩa vụ thông báo thường có thời hạn tính bằng giờ, không phải bằng tuần.",
+      "claim": "Ở 2026-11, khung Việt Nam hiện hành vẫn đặt thời hạn thông báo tính bằng giờ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://gdpr-info.eu/art-33-gdpr/", "trich": "(tóm tắt) 72 giờ kể từ khi biết được, gửi cơ quan giám sát"}
+      ],
+      "de_xuat": "Câu nói 'thường' nên vẫn đúng với GDPR. Với Việt Nam cần đối chiếu Luật 91/2025/QH15 và nghị định hướng dẫn trước khi nêu cụ thể.",
+      "ghi_chu": "Đúng với GDPR (đã mở nguồn). Theo hiểu biết nền, Nghị định 13/2023 và Luật 91/2025 đều dùng mốc 72 giờ báo cơ quan chuyên trách, nhưng không mở được văn bản gốc trong lượt này nên không xác nhận."
+    },
+    {
+      "slug": "xu-ly-su-co-bao-mat",
+      "where": "sections[6].nodes.giau.text",
+      "quote": "Không có bằng chứng dữ liệu không bị lấy, và quy định không đòi bạn chắc chắn mới báo.",
+      "claim": "Quy định không yêu cầu chắc chắn dữ liệu bị lấy mới phải thông báo.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://gdpr-info.eu/art-33-gdpr/", "trich": "unless the personal data breach is unlikely to result in a risk"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm trong explanation: theo GDPR, chỉ được miễn báo khi vi phạm 'khó có khả năng gây rủi ro', và thông tin có thể bổ sung theo từng đợt.",
+      "ghi_chu": "GDPR Điều 33(1): nghĩa vụ mặc định, miễn khi 'unlikely to result in a risk'; Điều 33(4) cho phép cung cấp thông tin theo từng giai đoạn. Ngưỡng cho người dùng (Điều 34) cao hơn: 'high risk'. Ngưỡng trong Luật 91/2025 chưa xác minh."
+    },
+    {
+      "slug": "quyen-rieng-tu-va-nghia-vu",
+      "where": "keyTakeaways[2]",
+      "quote": "Quyền của người dùng gồm xem, sửa và xoá - và phải thực hiện được, không chỉ ghi trong chính sách.",
+      "claim": "Danh sách quyền của chủ thể dữ liệu theo Luật 91/2025/QH15.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ba quyền xem, sửa, xoá là có thật nhưng danh sách không đầy đủ; nên viết 'gồm, trong số các quyền khác, xem, sửa và xoá' hoặc liệt kê thêm (được biết, rút lại đồng ý, hạn chế/phản đối xử lý).",
+      "ghi_chu": "Không mở được Luật 91/2025/QH15 (thuvienphapluat 403, quota tìm kiếm hết). Theo hiểu biết nền, luật có danh sách rộng hơn ba quyền này, nên chữ 'gồm' dễ đọc thành danh sách đóng; chưa đủ nguồn để kết luận sai."
+    },
+    {
+      "slug": "quyen-rieng-tu-va-nghia-vu",
+      "where": "sections[5].text",
+      "quote": "Cách xử lý thực tế là gắn thời hạn cho chính bản sao lưu và nói rõ điều đó trong chính sách.",
+      "claim": "Luật 91/2025 chấp nhận dữ liệu còn trong bản sao lưu tới khi hết hạn sau yêu cầu xoá.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Câu mô tả thực hành kỹ thuật, không khẳng định luật cho phép; nên giữ nguyên và tránh thêm câu nói luật chấp nhận khi chưa có văn bản hướng dẫn.",
+      "ghi_chu": "Không tìm được quy định Việt Nam nói về bản sao lưu sau yêu cầu xoá. Đây là thực hành phổ biến ở các hướng dẫn GDPR (theo hiểu biết nền), nhưng không mở được nguồn nào trong lượt này."
+    }
+  ]
+}

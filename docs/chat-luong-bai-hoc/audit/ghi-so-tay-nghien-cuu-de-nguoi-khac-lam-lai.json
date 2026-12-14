@@ -1,0 +1,111 @@
+{
+  "slug": "ghi-so-tay-nghien-cuu-de-nguoi-khac-lam-lai",
+  "id": 2317,
+  "unit": "L113-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Ghi thêm ngày truy cập và nơi lưu bản chụp hoặc tệp của nguồn đó",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án dựa vào việc lưu bản chụp/tệp của nguồn để xử lý đường dẫn chết, nhưng thân bài không dạy điều này: flow chỉ ghi 'tên, ngày đăng, ngày bạn truy cập, đường dẫn'. Ý lưu bản chụp chỉ xuất hiện ở keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow bước 3 (sections[4].steps[2].detail) một câu: đường dẫn có thể chết, nên lưu bản chụp hoặc bản lưu trữ (ví dụ trang lưu trữ web) và ghi nơi để.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Kết quả của AI phụ thuộc vào từng chữ trong câu hỏi, nên phải giữ nguyên văn",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài ngụ ý giữ nguyên văn câu hỏi là đủ để người sau 'làm lại', nhưng không nói rằng cùng một câu hỏi vẫn có thể cho câu trả lời khác (lấy mẫu ngẫu nhiên, mô hình được cập nhật). Với AI, phần làm lại được là đường đi tới nguồn, không phải câu trả lời; thiếu giới hạn này người học sẽ nghĩ hỏi lại là kiểm lại.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph sections[3]: hỏi lại cùng câu vẫn có thể ra bản khác, nên kết luận phải bám vào nguồn đã giữ; ghi cả tên/phiên bản mô hình nếu công cụ hiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Tên công cụ và giờ làm có ích ít hơn",
+      "loai": "quiz",
+      "vi_sao": "Lời giải hạ thấp tên công cụ, trong khi flow bước 1 và quiz[3] coi tên công cụ là bắt buộc vì 'cũng làm kết quả khác đi'. Hai câu trong cùng bài nói ngược độ quan trọng của cùng một mục; ngoài ra 'hay bị bỏ qua nhất' là khẳng định không có cơ sở trong bài.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành 'Giờ bắt đầu và kết thúc buổi làm việc' và bỏ chữ 'tên công cụ' khỏi lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Sổ tay không cần đẹp, chỉ cần đủ năm mục",
+      "loai": "su-pham",
+      "vi_sao": "Bài nêu năm mục nhưng không cho thấy một trang sổ tay thật đã điền (một câu hỏi nguyên văn, ba từ khoá, một nguồn loại kèm lý do). Phản hồi aiLab chỉ là khung có chỗ trống; người học không thấy hình dạng của sản phẩm cần làm.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối mẫu sổ tay đã điền ở sau paragraph sections[3] (trước flow, không phải trước khối thực hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm mục trên một trang",
+      "loai": "bien-tap",
+      "vi_sao": "Chỉ một heading cho cả bài; feynman (trực giác chính) nằm trong mục gập. Không có mạch lập luận: vì sao mất dấu vết → mục nào tiết kiệm công người sau → kiểm thử sổ bằng người khác.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ 'Nguồn đã loại là nửa giá trị của sổ' và 'Sổ chỉ đạt khi người khác làm lại không cần hỏi bạn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[3]",
+      "quote": "Chỗ đồng nghiệp hỏi lại bạn là chỗ sổ còn thiếu.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở flow bước 5, application.secondary và closing; con số '15 phút' lặp ở whyItMatters, subtitle, realWorldExample, quiz[0], keyTakeaways, diagram, scenario. Closing chép keyTakeaways và summary.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm một góc nhìn mới, giữ '15 phút' ở một hai chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "chép nguyên bài báo thì dài và có thể vướng bản quyền",
+      "loai": "bien-tap",
+      "vi_sao": "Hơi ngược với keyTakeaways 'Ghi ngày truy cập và nơi lưu bản chụp nguồn.' — người học có thể hiểu lưu bản sao nguồn là sai.",
+      "nguon": null,
+      "de_xuat": "Phân biệt: lưu bản chụp riêng để đối chiếu là nên, dán toàn văn vào sổ thì không.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Mục đích chính của sổ tay nghiên cứu là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu định nghĩa; nhiễu 'Để AI nhớ cuộc trò chuyện hôm trước mà không phải đưa lại' không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu chẩn đoán: cho một sổ tay thiếu mục, hỏi người kiểm sẽ kẹt ở đâu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Nhấn đúng chỗ giá trị nhất là nguồn đã loại kèm lý do, và aiLab dạy cách nhờ AI sắp xếp mà không bịa thêm.",
+  "giong_van": "Rõ, câu ngắn và tự nhiên; phép so sánh công thức nấu ăn dễ nhớ nhưng nằm trong mục gập, còn thân bài lặp ý nhiều."
+}

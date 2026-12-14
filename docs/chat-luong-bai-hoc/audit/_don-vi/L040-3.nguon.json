@@ -1,0 +1,48 @@
+{
+  "unit": "L040-3",
+  "claims": [
+    {
+      "slug": "case-dat-truoc-hay-tra-theo-dung",
+      "where": "sections[0].text",
+      "quote": "Nhà cung cấp hạ tầng nào cũng có cùng một lời đề nghị: cam kết dùng một hoặc ba năm, đổi lại giảm giá sâu.",
+      "claim": "Các hình thức cam kết hiện hành (AWS Savings Plans/RI, Google CUD, Azure Reservations) có kỳ hạn 1 và 3 năm, đổi lại giảm giá.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://aws.amazon.com/savingsplans/faq/", "trich": "for a one- or three-year period"},
+        {"url": "https://docs.cloud.google.com/docs/cuds", "trich": "the commitment term is one or three years"},
+        {"url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/save-compute-costs-reservations", "trich": "committing to one-year or three-year plans for multiple products"}
+      ],
+      "de_xuat": "Giữ nguyên. Nếu muốn chính xác tuyệt đối có thể thêm 'thường là', vì có ngoại lệ.",
+      "ghi_chu": "Đúng ở cả ba nhà cung cấp lớn tới 2026-11. Ngoại lệ nhỏ: AWS Database Savings Plans chỉ có kỳ hạn 1 năm; cam kết theo tài nguyên của Compute Engine có thể dài tới 6 năm (theo trang CUD của Google). Azure ghi giảm tới 72% so với pay-as-you-go. Không làm sai ý chính của bài."
+    },
+    {
+      "slug": "case-bon-mo-hinh-trien-khai",
+      "where": "keyTakeaways[3]",
+      "quote": "Mô hình lai là lựa chọn phổ biến nhất vì ràng buộc hiếm khi đồng nhất.",
+      "claim": "Mô hình lai là lựa chọn phổ biến nhất.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://info.flexera.com/CM-REPORT-State-of-the-Cloud", "trich": "73% of all organizations embrace hybrid cloud"},
+        {"url": "https://info.flexera.com/CM-REPORT-State-of-the-Cloud", "trich": "Hybrid cloud continues to lead, with 73% of organizations operating hybrid estates"}
+      ],
+      "de_xuat": "Phần 'phổ biến nhất' giữ nguyên. Phần lý do xem mục quiz[3] bên dưới.",
+      "ghi_chu": "Flexera 2026 State of the Cloud: 73% tổ chức dùng hybrid, tăng 3 điểm so với năm trước, gọi hybrid là kiến trúc chủ đạo. Lưu ý 'hybrid' của Flexera là đám mây công cộng + private cloud, gần với nghĩa 'lai' (tại chỗ + đám mây) trong bài."
+    },
+    {
+      "slug": "case-bon-mo-hinh-trien-khai",
+      "where": "quiz[3] (question + options[3] keyed + explanation); cũng là vế 'vì...' của keyTakeaways[3]",
+      "quote": "Vì các ràng buộc hiếm khi đồng nhất trên toàn bộ hệ thống",
+      "claim": "Lý do chính khiến mô hình lai phổ biến là ràng buộc khác nhau giữa các phần hệ thống (chứ không phải chuyển dần).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://info.flexera.com/CM-REPORT-State-of-the-Cloud", "trich": "perhaps arises from mergers or acquisitions"},
+        {"url": "https://info.flexera.com/CM-REPORT-State-of-the-Cloud", "trich": "by happenstance rather than by design"}
+      ],
+      "de_xuat": "Không cần sửa đáp án (đây là lập luận thiết kế hợp lý, không phải số liệu). Nếu muốn chặt hơn: đổi câu hỏi thành 'Vì sao nhiều đội chọn mô hình lai một cách có chủ đích?' để không ngầm khẳng định đây là nguyên nhân thống kê.",
+      "ghi_chu": "Flexera không xếp hạng lý do chọn hybrid; báo cáo gợi ý hybrid ở doanh nghiệp thường hình thành do sáp nhập/mua lại hoặc ngẫu nhiên, chỉ một số chủ đích tối ưu vị trí workload; không nêu quy định/độ trễ hay chuyển dần là lý do chính. Không tìm được khảo sát xếp hạng 'ràng buộc khác nhau' so với 'chuyển dần'. Ngân sách WebSearch đã hết trong lượt này nên chỉ mở trực tiếp trang chính thức; chưa đọc phần cuối (~25k ký tự) của trang Flexera."
+    }
+  ]
+}

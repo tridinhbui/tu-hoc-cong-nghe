@@ -1,0 +1,82 @@
+[
+ {
+  "slug": "nhung-dich-vu-vao-san-pham-nguoi-khac",
+  "where": "practicePrompt.explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Đúng về kỹ thuật: nếu cùng một phản hồi chứa cả hai trường thì máy chủ không thấy client đọc trường nào; muốn đo phải để dạng mới/cũ được chọn qua yêu cầu (tham số, header, phiên bản) hoặc hỏi telemetry phía client - bài không nói cơ chế. 'Cách duy nhất' còn mâu thuẫn với chính bài: bài tập Python của bài đo lưu lượng theo phiên bản (v1/v2), tức phiên bản hoá cũng đo được. Tuy vậy đáp án được key (song song hai dạng rồi mới bỏ - expand/contract) vẫn là thực hành hợp lý, không chấm sai người hiểu bài; lỗi nằm ở lời giải nói quá và thiếu cơ chế đo, và đây là practicePrompt (hình thành) nên hạ xuống Medium.",
+  "bang_chung": "Chạy solution của exercise trong bài: 'Còn trên v1: 3/5 khách, 28% lưu lượng' - đo được theo phiên bản, trái với 'cách duy nhất'."
+ },
+ {
+  "slug": "nhung-dich-vu-vao-san-pham-nguoi-khac",
+  "where": "quiz[1].options[1]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Câu hỏi mở ('giải quyết được điều gì?'), không có 'cốt lõi/chủ yếu'. Phương án 'phát triển tính năng mới không đụng bản cũ' gần như là cách diễn đạt khác của chính câu lời giải ('bạn được tự do đổi phiên bản mới, đổi lại phải nuôi phiên bản cũ'). Lời giải không bác bỏ nó. Có thể cãi rằng thêm tính năng không phá vỡ thì không cần phiên bản, nhưng chữ 'không đụng bản cũ' đủ rộng để bao gồm thay đổi phá vỡ. Người hiểu bài vẫn có khả năng chọn đáp án key là tốt nhất, nên Medium chứ không High.",
+  "bang_chung": "Lời giải: 'bạn được tự do đổi phiên bản mới... phải nuôi phiên bản cũ' ~ nhiễu 'không đụng bản cũ'."
+ },
+ {
+  "slug": "nhung-dich-vu-vao-san-pham-nguoi-khac",
+  "where": "quiz[4].options[0]",
+  "verdict": "bac-bo",
+  "muc_do_dung": "Low",
+  "ly_do": "Đáp án key là tập bao của nhiễu và thêm đúng điểm bài dạy (mô phỏng lỗi; conceptTable: 'Phải mô phỏng được lỗi. Môi trường luôn thành công...'). Nhiễu nhấn vào 'thử mọi tính năng' - tức đường thành công - đúng là quan niệm sai mà bài nhắm tới: một sandbox cho thử đủ tính năng nhưng luôn trả thành công vẫn là sandbox tồi. Chọn phương án đầy đủ hơn trong hai phương án lồng nhau là thiết kế trắc nghiệm chấp nhận được; người hiểu bài không bị chấm sai. Có thể thêm 'quan trọng nhất' cho chặt, nhưng không phải lỗi High.",
+  "bang_chung": "conceptTable Sandbox: 'Phải mô phỏng được lỗi' - key thêm 'kể cả ở các trường hợp lỗi'."
+ },
+ {
+  "slug": "kiem-soat-noi-bo-va-danh-gia-rui-ro-lam-dung",
+  "where": "quiz[2].explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "High",
+  "ly_do": "Câu hỏi 'Vì sao không nên dùng ngăn trước cho mọi thao tác rủi ro?' không có 'lớn nhất/chủ yếu', trong khi lời giải tự khẳng định ba nhiễu 'đều là chi phí thật'. Ít nhất nhiễu 'cần người phê duyệt luôn sẵn sàng' là lý do thật (chính scenario ket_di_vong mô tả chờ duyệt mất hàng giờ). Bài tự xác nhận nhiễu đúng, nên người chọn nhiễu đó bị chấm sai rồi được bảo lựa chọn của mình 'là chi phí thật'. Ngoài ra khẳng định 'không tạo ra bản ghi' là chi phí thật cũng sai về kỹ thuật (luồng phê duyệt thường để lại bản ghi). Đây là quiz chấm điểm.",
+  "bang_chung": "Lời giải: 'Ba lựa chọn kia đều là chi phí thật'; câu hỏi không có từ 'lớn nhất'."
+ },
+ {
+  "slug": "kiem-soat-noi-bo-va-danh-gia-rui-ro-lam-dung",
+  "where": "quiz[4].question",
+  "verdict": "bac-bo",
+  "muc_do_dung": "Low",
+  "ly_do": "Khối 'closing' là một section được render trong thân bài (components/LessonSections.tsx case 'closing' in từng dòng, dòng cuối cỡ chữ lớn), không phải phần phụ. Nó nói đúng điều quiz chấm: 'TÁCH NHIỆM VỤ là biện pháp hiệu quả nhất: nó biến một sai sót của một người thành thứ cần hai người cùng sai mới xảy ra', và cả điều kiện mất tác dụng. Đáp án key trùng nguyên văn. Có thể chê là dạy mỏng (hai dòng), nhưng 'bài không dạy' là đọc sai.",
+  "bang_chung": "sections[-1] type closing: 'TÁCH NHIỆM VỤ là biện pháp hiệu quả nhất'; LessonSections.tsx:211 render closing."
+ },
+ {
+  "slug": "kiem-soat-noi-bo-va-danh-gia-rui-ro-lam-dung",
+  "where": "practicePrompt.options[2]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Hai phần đúng. (1) Câu chữ hỏng: 'Ngăn ngay trước nhưng ngược lại chỉ áp dụng...' - 'ngay' và 'nhưng ngược lại' không có nghĩa, dấu hiệu chèn chữ để cân độ dài. (2) Đề nói 'thao tác nguy hiểm' mà không nói có đảo ngược được không; chính scenario (ket_chi_ghi) dạy 'Phát hiện sau không cứu được thứ không thể dựng lại'. Ngăn trước theo ngưỡng chỉ chặn số ít trong nghìn lần nên chi phí theo tần suất thấp - lập luận của bài không loại được nó, và lời giải chỉ phản bác bằng 'ngưỡng đặt ở đâu' rồi tự gọi nó là 'tốt thứ hai'. Hạ xuống Medium vì practicePrompt không vào điểm chấm và đáp án key vẫn bảo vệ được.",
+  "bang_chung": "Phương án: 'Ngăn ngay trước nhưng ngược lại chỉ áp dụng'; scenario: 'Phát hiện sau không cứu được thứ không thể dựng lại'."
+ },
+ {
+  "slug": "cham-diem-rui-ro-tu-dong-va-nguong-quyet-dinh",
+  "where": "quiz[2].explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Câu hỏi không giới hạn và lời giải tự nhận ba nhiễu 'đều là hạn chế thật'. 'Nhóm ít xuất hiện được dự báo kém hơn' là cơ chế thiên lệch thật (representation bias), và 'không phân biệt nhân quả với tương quan' cũng dẫn tới phân biệt qua biến đại diện. Phản biện được một phần: chữ 'lặp lại' thiên lệch chỉ đúng nhất với cơ chế dữ liệu ghi lại quyết định cũ (key), còn representation bias tạo chênh lệch mới hơn là lặp lại. Vì vậy người hiểu bài nhiều khả năng vẫn chọn key, nhưng câu và lời giải vẫn tự mâu thuẫn - Medium.",
+  "bang_chung": "Lời giải: 'Ba lựa chọn kia đều là hạn chế thật'."
+ },
+ {
+  "slug": "cham-diem-rui-ro-tu-dong-va-nguong-quyet-dinh",
+  "where": "quiz[3].explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Câu hỏi 'Vì sao cần giải thích được từng quyết định?' không có 'chủ yếu', và lời giải nói nhiễu 'chứng minh không dùng biến bị cấm' là 'một phần của yêu cầu này' - tức thừa nhận là một lý do đúng; đáp án key không chứa vế đó nên không phải tập bao. Lý do tuân thủ này cũng là lý do thực tế thường được nêu. Người chọn nó bị chấm sai rồi đọc lời giải nói nó đúng. Đáp án key vẫn sát bài hơn nên Medium.",
+  "bang_chung": "Lời giải: 'là một phần của yêu cầu này ở phạm vi hẹp hơn'."
+ },
+ {
+  "slug": "cham-diem-rui-ro-tu-dong-va-nguong-quyet-dinh",
+  "where": "quiz[2].question",
+  "verdict": "bac-bo",
+  "muc_do_dung": "Low",
+  "ly_do": "Khối closing được render như một phần thân bài (LessonSections.tsx case 'closing'), và nói đúng cơ chế: 'mô hình học từ dữ liệu quá khứ đang học cả những quyết định SAI', 'biến một thiên lệch của con người thành một quy tắc chạy tự động'. Cơ chế còn ở diagram và keyTakeaways. Bài có dạy; chỉ là dạy ngắn.",
+  "bang_chung": "closing: 'đang học cả những quyết định SAI trong quá khứ'; keyTakeaways[2]."
+ },
+ {
+  "slug": "cham-diem-rui-ro-tu-dong-va-nguong-quyet-dinh",
+  "where": "quiz[4].options[3]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Câu hỏi 'Chỉ số nào cần theo dõi sau khi mô hình chạy thật?' không có 'quan trọng nhất' hay 'để phát hiện ngưỡng lệch'. Độ trễ chấm điểm là chỉ số vận hành chuẩn của mọi mô hình chạy thật, và số quyết định mỗi khoảng thời gian (khối lượng, tỉ lệ chặn) cũng thường được theo dõi. Lời giải chỉ bác bỏ nhiễu 'độ chính xác trên tập kiểm chứng ban đầu'. Người hiểu bài vẫn nhận ra key là ý bài dạy nên Medium.",
+  "bang_chung": "Lời giải chỉ nói: 'Độ chính xác trên tập kiểm chứng ban đầu là một con số cố định'."
+ }
+]

@@ -1,0 +1,32 @@
+{
+  "unit": "L007-2",
+  "claims": [
+    {
+      "slug": "nhat-ky-truy-vet-ai-lam-gi-luc-nao",
+      "where": "quiz[3].options[2] (nhieu; correct = 1)",
+      "quote": "Vì các quy định pháp luật quy định thời hạn tối thiểu cho loại nhật ký này",
+      "claim": "PCI DSS v4.0 yeu cau 10.5.1 buoc giu audit log >= 12 thang, nen phuong an nhieu nay thuc ra dung mot phan",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Khong doi khoa. Neu muon chac: viet lai nhieu thanh mot ly do sai ro rang (vd. 'Vi moi quy dinh deu bat giu nhat ky truy vet vinh vien'), hoac them vao explanation mot cau: co quy chuan (nhu PCI DSS) dat thoi han toi thieu, nhung ly do goc la cau hoi toi muon va khong bao truoc.",
+      "ghi_chu": "Khong mo duoc ban PCI DSS chinh thuc (docs-prv.pcisecuritystandards.org tra 403) va het luot WebSearch, nen khong co nguon de dan. Theo hieu biet chung, 10.5.1 yeu cau giu lich su audit log it nhat 12 thang, 3 thang gan nhat san sang de phan tich, nhung dieu nay CHUA duoc kiem bang nguon trong lan chay nay. Luu y them: PCI DSS la chuan nganh the, khong phai 'quy dinh phap luat', va chi ap dung cho moi truong du lieu the. Phuong an nhieu noi chung chung 'cac quy dinh phap luat', nen dung mot phan voi mot so nganh nhung khong phai ly do tong quat; khoa hien tai (correct=1) van hop ly."
+    },
+    {
+      "slug": "nhat-ky-truy-vet-ai-lam-gi-luc-nao",
+      "where": "quiz[2].options[1] (nhieu; correct = 0)",
+      "quote": "Vì các quy định về dữ liệu cá nhân yêu cầu ghi nhận mọi lượt truy cập",
+      "claim": "Mot so quy dinh (vd. HIPAA audit controls) co yeu cau ghi truy cap; can tra de biet nhieu nay sai toi dau",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/45/164.312",
+          "trich": "mechanisms that record and examine activity in information systems"
+        }
+      ],
+      "de_xuat": "Khong doi khoa. Phuong an nhieu nay sai o chu 'moi lượt truy cập' va o tinh tong quat ('các quy định về dữ liệu cá nhân'), chu khong sai hoan toan. Neu muon giam tranh cai: doi thanh 'Vì mọi luật dữ liệu cá nhân đều bắt ghi lại từng lượt đọc, kể cả của hệ thống nội bộ' de cai sai lo ro, hoac them vao explanation rang mot so quy dinh co yeu cau ghi hoat dong nhung khong quy dinh 'moi luot', va ly do goc van la lam dung qua thao tac doc.",
+      "ghi_chu": "45 CFR 164.312(b) (HIPAA Security Rule) bat buoc co co che 'ghi lai va xem xet hoat dong' trong he thong chua ePHI - nen khang dinh cua nguoi audit la dung: HIPAA co yeu cau ghi hoat dong. Nhung van ban chi noi chung 'activity', khong quy dinh phai ghi moi luot truy cap; pham vi chi tiet do don vi tu xac dinh. Vi vay nhieu nay la mot su tong quat hoa qua muc cua mot yeu cau co that, khong phai dieu bia. Chua tra duoc GDPR hay Nghi dinh 13/2023/ND-CP vi het luot WebSearch."
+    }
+  ]
+}

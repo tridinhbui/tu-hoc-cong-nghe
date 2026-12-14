@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "du-an-nho-so-sanh-ba-cau-tra-loi",
+    "where": "openingOptions[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu nhiễu thật sự đọc được hai nghĩa: 'thử cả hai công cụ với hai báo cáo khác nhau' có thể là mỗi công cụ một báo cáo (bị lẫn biến, đúng như lời giải bác) hoặc cả hai công cụ cùng làm cả hai báo cáo (cùng đề, gấp đôi mẫu, là thiết kế không kém đáp án). Lời giải chỉ bác nghĩa thứ nhất: 'khác biệt có thể do báo cáo chứ không do công cụ'. Hạ xuống Medium vì đáp án vẫn có lợi thế bảo vệ được: dùng báo cáo tuần trước đã viết tay làm bản chuẩn và có bảng chấm, còn phương án 3 không nêu bản chuẩn hay cách chấm, và câu hỏi hỏi 'cách bắt đầu' trong một dự án 20 phút. Người hiểu bài vẫn có lý do để chọn đáp án, nhưng một người chọn phương án 3 theo nghĩa 2x2 bị chấm sai rồi được đưa lời giải không nói tới cách đọc của họ.",
+    "bang_chung": "openingOptions[3] = 'Thử cả hai công cụ với hai báo cáo khác nhau để có nhiều dữ liệu hơn'; explanation chỉ có câu: 'Hai báo cáo khác nhau thì khác biệt có thể do báo cáo chứ không do công cụ.' Thân bài (sections[4] flow) dạy 'Lấy bản tuần trước của bạn làm chuẩn', là lợi thế của đáp án mà phương án 3 không có."
+  },
+  {
+    "slug": "cua-so-ngu-canh-la-mot-cai-ban",
+    "where": "sections[5].text",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu này nằm ngay sau biểu đồ về việc dán VƯỢT sức chứa, nên nó nói về cơ chế tràn cửa sổ, không phải về mức dùng thông tin bên trong cửa sổ. Với tràn cửa sổ trong một cuộc trò chuyện (sáu báo cáo dán qua nhiều tin nhắn, như tình huống của bài), phần bị đẩy ra là tin nhắn cũ nhất, tức phần đầu, và câu có rào 'thường'. 'Lost in the Middle' đo một hiện tượng khác (thông tin ở giữa trong cửa sổ bị dùng kém), nên hai bài nhắc tới nó (dan-qua-dai-tro-ly-lan-lon-yeu-cau, rag-vi-sao-va-luong-co-ban) mô tả một cơ chế khác chứ không mâu thuẫn trực tiếp với câu này. Còn lại một điểm yếu nhỏ có thật nhưng nằm ở chỗ khác: explanation viết 'phần đầu bị cắt hoặc bị chú ý ít hơn', mà vế 'chú ý ít hơn' ở đầu thì trái với kết quả của Liu và cộng sự (đầu và cuối được dùng tốt nhất), và bài không nhắc tới phần giữa chút nào. Vì vậy Low, không phải High.",
+    "bang_chung": "https://arxiv.org/abs/2307.03172 tóm tắt: 'performance is often highest when relevant information occurs at the beginning or end' (đó là hiện tượng trong cửa sổ, không phải tràn cửa sổ). sections[4] là chart 'min(100, cap / x * 100)' với caption 'vượt tầm thì tỷ lệ phần được xem giảm dần': ngữ cảnh của câu là tràn cửa sổ."
+  },
+  {
+    "slug": "cua-so-ngu-canh-la-mot-cai-ban",
+    "where": "openingOptions[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Tiền đề của lời buộc sai: cửa sổ của công cụ chat phổ biến nhất không phải 'hàng trăm nghìn token' với đa số người dùng. Trang giá ChatGPT ghi cửa sổ tổng của chế độ Instant là 27K (Free) và 54K (Plus/Go), dùng chung với chỉ dẫn hệ thống và bộ nhớ. Sáu báo cáo tháng mỗi bản khoảng 10 trang tiếng Việt (tiếng Việt tách ra nhiều token hơn tiếng Anh) dễ vượt con số đó, nhất là khi dán qua nhiều tin nhắn. Ngoài ra triệu chứng 'chỉ nói về các tháng cuối' (mất phần đầu, giữ phần cuối) khớp với việc tin nhắn cũ bị đẩy ra hơn là với 'lost in the middle', vì nghiên cứu đó thấy phần ĐẦU được dùng tốt. Đáp án là nguyên nhân hợp lý nhất trong bốn phương án, và lời giải đã rào 'bị cắt hoặc bị chú ý ít hơn'.",
+    "bang_chung": "https://chatgpt.com/pricing: 'GPT Instant total context window' Free 27K, Plus 54K, Pro 128K. Ước lượng: 6 báo cáo x 10 trang x ~500 chữ = ~30.000 chữ, với tiếng Việt khoảng 1,3-2 token/chữ là ~40.000-60.000 token, vượt 27K và có thể vượt 54K."
+  }
+]

@@ -1,0 +1,179 @@
+{
+  "slug": "chuoi-va-thao-tac-van-ban",
+  "id": 4,
+  "unit": "L001-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].left.text",
+      "quote": "An toàn, và nội suy là cách viết dễ đọc nhất. Vấn đề duy nhất cần lưu ý là hiệu năng",
+      "loai": "ky-thuat",
+      "vi_sao": "Ghép dữ liệu người dùng vào chuỗi để hiển thị không an toàn khi đích là HTML: đó chính là XSS (chuẩn mục 4.7 nêu innerHTML với dữ liệu người dùng). Nói 'vấn đề duy nhất là hiệu năng' dạy người mới một lối làm sai, và mâu thuẫn bài bieu-mau-va-du-lieu-nguoi-dung (innerHTML với dl.noiDung là 'nguy hiểm').",
+      "nguon": null,
+      "de_xuat": "Đổi vế trái thành 'Ghép chuỗi để in ra màn hình dòng lệnh' hoặc thêm điều kiện: an toàn khi in ra terminal; đưa vào HTML thì dữ liệu cũng phải được thoát ký tự, cùng lý do với vế phải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "Thử với một chuỗi có dấu tiếng Việt và in ra độ dài. So sánh con số đó với số ký tự bạn đếm bằng mắt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dùng Python, mà len() của Python đếm điểm mã chứ không đếm byte: len(\"Hà Nội\") = 6, khớp số chữ nhìn thấy (đã chạy; số byte UTF-8 là 9). Người học làm đúng việc này sẽ thấy hai con số bằng nhau, trái với điều câu mở đầu và callout gợi ra. Con số chỉ lớn hơn khi chuỗi ở dạng NFD (len = 9, một số bộ gõ và macOS tạo ra) - điều bài không hề nhắc, dù đó mới là bẫy thật với tiếng Việt khi so sánh chuỗi.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đơn vị: Python len() đếm điểm mã, muốn thấy byte thì len(s.encode('utf-8')); thêm một câu về NFC/NFD (hai chuỗi trông giống nhau vẫn khác bit) và trỏ sang bài van-ban-unicode-va-ma-hoa.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Tự động chuyển mọi giá trị số sang chuỗi trước khi ghép chúng lại",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này đúng với Python, ngôn ngữ của bài: \"a\" + 5 báo TypeError còn f\"a{5}\" cho 'a5' (đã chạy). Tự chuyển kiểu là một lợi ích thật của nội suy so với dấu cộng, nên người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật không đúng trong ngữ cảnh nào, ví dụ 'Cho phép sửa nội dung chuỗi gốc tại chỗ thay vì tạo chuỗi mới'; hoặc nêu trong explanation rằng tự chuyển kiểu là lợi ích phụ và đổi câu hỏi thành 'lợi ích chính'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].starter",
+      "quote": "email = email_nhap   # sửa dòng này",
+      "loai": "quiz",
+      "vi_sao": "Bài tập chỉ có một đầu vào, nên sửa thành email = email_da_luu (hoặc gán thẳng chuỗi đích) cũng in đúng expectedOutput mà không dùng strip/lower. AGENTS.md mục Code blocks luật 2 khuyên kiểm nhiều đầu vào cùng lúc.",
+      "nguon": null,
+      "de_xuat": "Duyệt một danh sách vài email nhập khác nhau (khoảng trắng đầu, cuối, chữ hoa giữa) và in kết quả so sánh từng cái, như bài tập ở cau-dieu-kien-if-else.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao chuỗi trong nhiều ngôn ngữ được gọi là bất biến?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code Python và một exercise nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra (chuẩn mục 5.1); năm câu đều hỏi định nghĩa/công dụng ('dùng để làm gì', 'cho ra kết quả gì').",
+      "nguon": null,
+      "de_xuat": "Thêm một câu dạng: ten = \"An\"; ten.upper(); print(ten) in ra gì? - kiểm đúng sai lầm bất biến bài nêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Bảng mã phổ biến nhất hiện nay dùng số byte thay đổi tuỳ ký tự",
+      "loai": "bien-tap",
+      "vi_sao": "Câu giải thích câu mở đầu chép gần nguyên văn sections[2]; whyItMatters, lead và summary.keyIdea cũng lặp cùng một câu 'gần như mọi thứ đi vào chương trình là văn bản' (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại một trong hai vị trí để thêm góc nhìn, ví dụ ở sections[2] cho con số cụ thể: \"Hà Nội\" có 6 ký tự nhưng 9 byte UTF-8.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "mỗi ký tự được gán một con số theo một bảng mã thống nhất",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế mã hoá chỉ được nêu, không chỉ ra: bài không gọi tên Unicode/UTF-8 (thuật ngữ người học sẽ gặp hằng ngày) và không có ví dụ cho thấy một chữ có dấu thành mấy byte.",
+      "nguon": null,
+      "de_xuat": "Gọi tên Unicode (con số) và UTF-8 (cách lưu thành byte), thêm một dòng mã print(len(\"Hà Nội\"), len(\"Hà Nội\".encode())) với # → 6 9.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].nodes.a.text",
+      "quote": "mã khuyến mãi dài 8 ký tự, bạn cắt chuỗi lấy 8 ký tự đầu. Tên kiểu \"Đặng\" bị lỗi hiển thị lạ khi cắt.",
+      "loai": "su-pham",
+      "vi_sao": "Mạch truyện lẫn mã khuyến mãi với tên khách nên khó hiểu cắt cái gì. Ngoài ra trong Python cắt lát s[:8] vốn đã theo điểm mã, nên lỗi chỉ xảy ra khi cắt theo byte hoặc khi chuỗi ở dạng NFD - và ở NFD thì 'cắt theo ký tự' (lựa chọn đúng d) vẫn tách dấu khỏi chữ (đã chạy: NFD 'Hà Nội'[:2] = 'Ha').",
+      "nguon": null,
+      "de_xuat": "Nói rõ tình huống cắt theo byte (cột VARCHAR theo byte, thư viện cắt byte) và một câu về chuẩn hoá NFC trước khi cắt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "lead",
+      "quote": "Xử lý văn bản vụng về gây ra cả lỗi hiển thị lẫn lỗ hổng bảo mật.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng câu cuối whyItMatters ('Thao tác chuỗi vụng về là nguồn của cả lỗi hiển thị lẫn lỗ hổng bảo mật.'); hai trường đứng cạnh nhau trên trang.",
+      "nguon": null,
+      "de_xuat": "Để lead mở bằng một ví dụ cụ thể (dấu cách thừa làm đăng nhập thất bại) thay vì nhắc lại whyItMatters.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:sections[12].steps[4].detail",
+      "quote": "A line like ten_nhap.strip() on its own changes nothing.",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN đổi tên biến trong code thành name_typed và bỏ dấu ('Nguyen Van An'), nhưng flow vẫn giữ tên biến tiếng Việt ten_nhap/ten_sach và chuỗi có dấu 'Nguyễn Văn An', nên lời và mã không khớp nhau.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ flow EN với code EN: name_typed.strip(), name_clean = name_typed.strip().lower().",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9].code",
+      "ket_qua": "khop",
+      "ghi_chu": "In False rồi True, đúng như chú thích # False / # True."
+    },
+    {
+      "where": "sections[11].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In chuỗi còn khoảng trắng và 'Trùng với tài khoản: False' - trượt như yêu cầu."
+    },
+    {
+      "where": "sections[11].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput từng ký tự."
+    },
+    {
+      "where": "application.secondary",
+      "ket_qua": "lech",
+      "ghi_chu": "len('Hà Nội') NFC = 6 (bằng số chữ nhìn thấy), byte UTF-8 = 9, NFD len = 9."
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "'a'+5 -> TypeError; f'a{5}' -> 'a5': nội suy tự chuyển kiểu, nhiễu là đúng."
+    },
+    {
+      "where": "en:sections[9].code",
+      "ket_qua": "khop",
+      "ghi_chu": "False / True."
+    },
+    {
+      "where": "en:sections[11].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như yêu cầu."
+    },
+    {
+      "where": "en:sections[11].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bieu-mau-va-du-lieu-nguoi-dung",
+      "noi_dung": "Bài kia ghi binhLuan.innerHTML = dl.noiDung là 'nguy hiểm' (XSS); bài này nói ghép chuỗi để hiển thị là 'An toàn', vấn đề duy nhất là hiệu năng."
+    }
+  ],
+  "diem_manh": "Mạch chuẩn hoá trước khi so sánh được dạy liền một mạch qua code có đầu ra, flow từng bước, exercise và scenario cùng một ví dụ tên người.",
+  "giong_van": "Câu ngắn, tự nhiên, ít thuật ngữ tự chế; nhưng lead/whyItMatters/keyIdea lặp cùng một ý và heading thứ hai chỉ nêu 'Chuỗi thường bất biến' rồi chuyển sang bảng thao tác không liên quan."
+}

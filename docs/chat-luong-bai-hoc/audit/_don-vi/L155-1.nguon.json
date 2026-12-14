@@ -1,0 +1,52 @@
+{
+  "unit": "L155-1",
+  "claims": [
+    {
+      "slug": "dam-may-la-may-tinh-cua-nguoi-khac-ban-thue-cho-de",
+      "where": "sections[6].text",
+      "quote": "Phần lớn sự cố mà người đi làm gặp với kho trực tuyến là chia sẻ nhầm hoặc xoá nhầm, hiếm khi là lỗi của nhà cung cấp.",
+      "claim": "Đa số sự cố với kho trực tuyến do người dùng chia sẻ/xoá nhầm, hiếm khi do nhà cung cấp.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Câu này không nêu con số nên không bắt buộc phải có nguồn. Nếu muốn giữ ý 'phần lớn', nên dẫn một báo cáo cụ thể (ví dụ báo cáo vi phạm dữ liệu hằng năm hoặc tài liệu trách nhiệm chia sẻ của nhà cung cấp). Không có nguồn thì nên viết mềm hơn: 'Sự cố người đi làm hay gặp nhất thường là chia sẻ nhầm hoặc xoá nhầm, ít khi là lỗi của nhà cung cấp.'",
+      "ghi_chu": "Hết lượt WebSearch dùng chung (giới hạn 200 lượt mỗi lượt chạy) ngay ở truy vấn đầu, nên chưa tra được số liệu thống kê. Ý này khớp với mô hình trách nhiệm chia sẻ mà các nhà cung cấp công bố, nhưng chưa có nguồn nào cho cụm 'phần lớn' trong ngữ cảnh người dùng văn phòng. Không hạ thành sai."
+    },
+    {
+      "slug": "dam-may-la-may-tinh-cua-nguoi-khac-ban-thue-cho-de",
+      "where": "quiz[3].explanation",
+      "quote": "Nó không tự giới hạn trong công ty, không tự hết hạn và không cấm chuyển tiếp trừ khi bạn đặt thêm.",
+      "claim": "Đường dẫn kiểu 'bất kỳ ai có đường dẫn' không tự giới hạn trong tổ chức, không tự hết hạn, không cấm chuyển tiếp.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://learn.microsoft.com/en-us/sharepoint/turn-external-sharing-on-or-off",
+          "trich": "You can require all Anyone links to expire, and specify the maximum number of days"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/sharepoint/turn-external-sharing-on-or-off",
+          "trich": "Forwarded links work internally or externally"
+        }
+      ],
+      "de_xuat": "Giữ ý chính. Có thể thêm 'hoặc quản trị viên công ty đã đặt sẵn' sau 'trừ khi bạn đặt thêm', vì với SharePoint/OneDrive quản trị viên có thể buộc mọi đường dẫn Anyone phải hết hạn, chỉ cho xem, hoặc tắt hẳn loại đường dẫn này.",
+      "ghi_chu": "Theo tài liệu Microsoft Learn (cập nhật 2026-07-01), đường dẫn Anyone chuyển tiếp được cho cả người trong lẫn ngoài tổ chức. Việc hết hạn là tuỳ chọn quản trị viên có thể bắt buộc, không phải mặc định, nên câu 'không tự hết hạn' vẫn đúng với cấu hình mặc định. Trang Google Workspace đã mở có nói quản trị viên chặn được chia sẻ đường dẫn ra ngoài, nhưng không nhắc tới việc đường dẫn hết hạn. Vì vậy nói 'trừ khi bạn đặt thêm' là hơi hẹp: trong môi trường công ty, có khi chính quản trị viên đã đặt sẵn giới hạn."
+    },
+    {
+      "slug": "xac-thuc-hai-lop-vi-sao-biet-mat-khau-van-chua-du",
+      "where": "quiz[4].explanation",
+      "quote": "Mất điện thoại mà không có mã dự phòng có thể khoá bạn ngoài tài khoản, và việc lấy lại có thể mất nhiều ngày.",
+      "claim": "Không có mã dự phòng khi mất điện thoại có thể bị khoá ngoài tài khoản; khôi phục có thể mất nhiều ngày.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.google.com/accounts/answer/9412469",
+          "trich": "can be delayed for a few hours or a number of days"
+        }
+      ],
+      "de_xuat": "Giữ nguyên. Câu đang nói 'có thể mất nhiều ngày' mà không nêu con số cố định, như vậy là phù hợp vì thời gian khác nhau tuỳ dịch vụ và tuỳ mức rủi ro. Đừng thêm con số cụ thể.",
+      "ghi_chu": "Trang trợ giúp của Google nói yêu cầu khôi phục có thể bị chậm vài giờ đến nhiều ngày, tuỳ các yếu tố rủi ro, và bật xác thực hai bước có thể làm thời gian chờ dài hơn. Trang không nêu thời gian tối đa. Chưa tra được các dịch vụ khác vì đã hết lượt tìm kiếm."
+    }
+  ]
+}

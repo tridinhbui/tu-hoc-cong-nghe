@@ -1,0 +1,34 @@
+{
+  "unit": "L017-1",
+  "claims": [
+    {
+      "slug": "bien-kieu-va-ep-kieu-ngam-dinh",
+      "where": "sections[3].text",
+      "quote": "Gần như mọi nhóm và mọi công cụ kiểm tra mã đều bật quy tắc cấm hai dấu bằng.",
+      "claim": "Gần như mọi công cụ kiểm tra mã (linter) đều bật quy tắc cấm == (eqeqeq)",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://biomejs.dev/linter/rules/no-double-equals/", "trich": "This rule is recommended, meaning it is enabled by default."},
+        {"url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/eqeqeq.html", "trich": "eslint/eqeqeq Pedantic"},
+        {"url": "https://eslint.org/docs/latest/rules/eqeqeq", "trich": "Trang quy tắc eqeqeq; đối chiếu với tệp cấu hình recommended bên dưới"}
+      ],
+      "de_xuat": "Viết lại cho đúng mức: 'Nhiều nhóm bật quy tắc cấm hai dấu bằng trong công cụ kiểm tra mã (ở ESLint là eqeqeq, phải tự bật; Biome bật sẵn).' Bỏ 'mọi công cụ'.",
+      "ghi_chu": "Tra trực tiếp node_modules/@eslint/js@9.39.4/src/configs/eslint-recommended.js (tệp tự sinh, 61 quy tắc): không có eqeqeq, tức bộ recommended của ESLint KHÔNG bật nó. Biome bật noDoubleEquals mặc định (mức error). Oxlint xếp eqeqeq vào nhóm pedantic, không thuộc nhóm correctness mặc định. Lời khuyên 'luôn dùng ===' vẫn đúng; sai là phần khái quát về mặc định của công cụ, khiến người học tưởng ESLint mặc định sẽ bắt ==. Không kiểm tra được Airbnb/Standard (hết hạn mức tìm kiếm), nên không khẳng định về các bộ cấu hình phong cách phổ biến."
+    },
+    {
+      "slug": "bien-kieu-va-ep-kieu-ngam-dinh",
+      "where": "realWorldExample.description",
+      "quote": "Gần như mọi nhóm và mọi công cụ kiểm tra mã đều bật quy tắc cấm dùng hai dấu bằng.",
+      "claim": "Như trên, nhắc lại ở phần ví dụ thực tế",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://biomejs.dev/linter/rules/no-double-equals/", "trich": "This rule is recommended, meaning it is enabled by default."},
+        {"url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/eqeqeq.html", "trich": "eslint/eqeqeq Pedantic"}
+      ],
+      "de_xuat": "Sửa đồng bộ với sections[3].text; câu tiếp theo 'cả cộng đồng đồng ý gần như tuyệt đối' nên hạ thành 'được đồng thuận rộng rãi'.",
+      "ghi_chu": "Cùng phát hiện với sections[3].text. Câu ở sections[13].nodes.strict.text ('Gần như mọi nhóm đều bật quy tắc cấm hai dấu bằng trong công cụ kiểm tra mã') chỉ nói về nhóm, không nói về mặc định của công cụ; mức độ phổ biến trong các nhóm thì chưa xác minh được, nhưng không sai rõ ràng."
+    }
+  ]
+}

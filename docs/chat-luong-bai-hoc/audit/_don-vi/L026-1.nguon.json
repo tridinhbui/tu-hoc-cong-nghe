@@ -1,0 +1,14 @@
+{"unit":"L026-1","claims":[
+{"slug":"dieu-khoan-ho-tro-va-gioi-han","where":"explanation (cùng ý ở keyTakeaways[1], sections[5].text)","quote":"Những nhóm hay bị loại trừ gồm: lỗi phát sinh khi dùng qua giao diện lập trình thay vì giao diện chính thức","claim":"Điều khoản hỗ trợ SaaS phổ biến loại trừ lỗi phát sinh khi dùng qua API","ket_luan":"sai","muc_do":"Medium","nguon":[
+{"url":"https://confluence.atlassian.com/support/atlassian-support-offerings-193299636.html","trich":"Development questions or requests (loại trừ); bug API: you must provide sample code"},
+{"url":"https://docs.github.com/en/support/learning-about-github-support/about-github-support","trich":"Writing scripts; Third party integrations, such as Jira"}],
+"de_xuat":"Sửa thành: nhóm hay bị loại trừ là mã tuỳ biến/kịch bản do bạn tự viết để gọi giao diện lập trình (hỗ trợ viết, gỡ lỗi code của khách), không phải bản thân lỗi của giao diện lập trình. Sửa tương tự ở keyTakeaways[1] và sections[5].text ('mọi thứ đi qua giao diện lập trình').",
+"ghi_chu":"Atlassian vẫn nhận lỗi ở API nếu có mã mẫu tái hiện, chỉ loại câu hỏi phát triển; GitHub loại 'viết script' và tích hợp bên thứ ba, không nêu API. Phần 'tích hợp bên thứ ba' và 'phần bạn tự cấu hình/tuỳ biến' thì đúng. Ngân sách WebSearch đã hết giữa chừng; chỉ mở trực tiếp trang chính thức nên mẫu nhỏ (2 nhà cung cấp). sections[10] là tình huống giả định nên không ảnh hưởng."},
+{"slug":"doc-so-lieu-nha-cung-cap-trung-ra","where":"quiz[4].explanation","quote":"Bảo trì có báo trước thường không được tính, sự cố ở phần bạn tự cấu hình cũng không, và nhiều nơi chỉ tính khi dịch vụ hỏng hoàn toàn","claim":"SLA thường loại trừ bảo trì có báo trước, sự cố do cấu hình của khách, và nhiều nơi chỉ tính khi hỏng hoàn toàn","ket_luan":"dung","muc_do":"Low","nguon":[
+{"url":"https://slack.com/terms/service-level-agreement","trich":"planned downtime (of which SFDC shall give advance electronic notice)"},
+{"url":"https://aws.amazon.com/compute/sla/","trich":"your Single EC2 Instance has no external connectivity"},
+{"url":"https://aws.amazon.com/compute/sla/","trich":"that result from your equipment, software or other technology"},
+{"url":"https://workspace.google.com/terms/sla.html","trich":"more than a five percent user error rate"}],
+"de_xuat":"Giữ nguyên.",
+"ghi_chu":"Slack loại planned downtime có báo trước; AWS EC2 chỉ tính khi mất hoàn toàn kết nối ngoài và loại trừ lỗi do hành động/phần mềm của khách; Google Workspace loại trừ thiết bị của khách và đo bằng tỷ lệ lỗi >5% (không tính chậm). Khẳng định dùng 'thường'/'nhiều nơi' nên khớp. Ngân sách WebSearch đã hết, chỉ mở trực tiếp trang SLA chính thức."}
+]}

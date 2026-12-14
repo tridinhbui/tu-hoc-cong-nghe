@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "noi-dung-thong-bao-tu-dong-de-nguoi-nhan-hanh-dong-duoc",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Tiền đề đúng: không block nào trong sections (0-8) nói về dữ liệu nhạy cảm hay kênh chung; flow sections[4].steps[4] chỉ nói gửi đúng người duyệt, không cho cả nhóm. Nhưng 'bài không dạy' là quá lời: keyTakeaways[3] nói thẳng 'Dữ liệu nhạy cảm để trong đơn, không đưa vào thông báo gửi kênh chung', và LessonPageClient.tsx (dòng 542-548) render toàn bộ keyTakeaways trên trang. Câu hỏi cũng trả lời được bằng hiểu biết thường thức (số tài khoản/lương rõ ràng là nhạy cảm), ba phương án kia chính là bốn thông tin bài dạy. Lỗi là khoảng trống độ phủ của thân bài, không phải câu hỏi về khái niệm lạ; mức High bị thổi phồng.",
+    "bang_chung": "Tìm 'nhạy'/'kênh chung' trong JSON bài: chỉ khớp ở quiz[4] (question, explanation) và keyTakeaways[3]; 0 khớp trong sections, summary, diagram, explanation. components/LessonPageClient.tsx:542 render lesson.keyTakeaways.map(...) đầy đủ."
+  },
+  {
+    "slug": "thong-bao-qua-nhieu-khien-nguoi-ta-tat-tieng",
+    "where": "quiz[1].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Thân bài có truyền đạt tiêu chí khẩn, chỉ không phát biểu thành công thức. sections[1] (feynman): 'Chỉ khi cháy nhà mới có người chạy vào báo ngay', hàng 'Việc khẩn' = chuông báo cháy, tức việc phải xử lý ngay nếu không gây hại. sections[6] callout: việc bị bỏ lỡ trong bản tóm tắt thì chuyển sang nhóm khẩn (tiêu chí: không chờ tới bản tóm tắt được). sections[7] scenario: đơn khẩn của khách lớn nằm im hai ngày là hậu quả thật. summary.commonMistake: 'không hỏi người nhận có cần biết ngay không'; realWorldExample: phiếu khẩn = 'khách mất dịch vụ'. Ba phương án sai (đơn hạn xa, tin đã xong, nhắc việc tuần sau) đều loại được từ chính khung 'có cần biết ngay không' mà bài dạy. Người audit chỉ đọc sections[3] và diagram, bỏ sót feynman, callout, scenario.",
+    "bang_chung": "sections[1].intro: 'Chỉ khi cháy nhà mới có người chạy vào báo ngay'; sections[6].text: 'việc đó có thể cần chuyển sang nhóm tin khẩn'; summary.commonMistake: 'không hỏi người nhận có cần biết ngay không'."
+  }
+]

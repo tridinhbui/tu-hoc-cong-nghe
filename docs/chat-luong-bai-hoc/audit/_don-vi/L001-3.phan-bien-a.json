@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "danh-sach-cau-truc-du-lieu-dau-tien",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc cả 15 khối của sections. Tập hợp chỉ được nhắc ở sections[14] (closing[0]) và keyTakeaways[4], và cả hai chỉ nói một ý: khi cần hỏi 'giá trị này có trong đó không' thì dùng tập hợp. Không chỗ nào trong thân bài nói tập hợp không giữ thứ tự hay tự loại trùng. Đó lại chính là nội dung của phương án đúng ('giữ thứ tự và cho trùng lặp'), và người học chỉ đọc được điều này ở explanation, sau khi đã trả lời. Bài này có id 8. Bài dạy riêng về tập hợp (tap-hop-va-phep-tren-tap-hop) có id 249, tức là đến rất muộn sau đó, nên kiến thức này cũng không đến từ bài trước. Tôi hạ mức xuống Medium vì đây chỉ là một câu trong năm, và ba phương án sai đều yếu (danh sách chỉ chứa số, giới hạn số phần tử, lưu xuống ổ đĩa), nên loại trừ là đoán ra được. Như vậy lỗi làm giảm giá trị đo của câu hỏi, chứ không chấm sai người đã hiểu bài.",
+    "bang_chung": "Tìm 'tập hợp' trong danh-sach-cau-truc-du-lieu-dau-tien.json: chỉ có ở quiz[4], keyTakeaways[4] và sections[14].lines[0] ('Khi câu hỏi là ... tập hợp là lựa chọn đúng hơn'). Không có chuỗi 'thứ tự' hay 'trùng' nào gắn với tập hợp trong sections. id bài = 8, id của tap-hop-va-phep-tren-tap-hop = 249."
+  },
+  {
+    "slug": "tu-dien-khoa-va-gia-tri",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mọi ví dụ mã trong bài đều là Python, mà từ Python 3.7 dict được bảo đảm giữ thứ tự chèn. Gán lại một khoá đã có thì khoá giữ nguyên vị trí. Xoá rồi chèn lại thì khoá xuống cuối. Thứ tự vì vậy xác định được và do chính người viết kiểm soát. Bài tập sections[11] chấm đầu ra 'cà phê 3 / trà 2 / bánh 1', và đầu ra này đúng là phụ thuộc vào thứ tự chèn đó. Tôi đã chạy với PYTHONHASHSEED khác nhau và đầu ra không đổi. Câu khẳng định 'mất khả năng kiểm soát thứ tự' còn lặp lại ở explanation câu mở đầu và ở quiz[0].explanation, nên đây là một ngộ nhận được dạy có hệ thống. Tôi hạ mức xuống Medium: với bảng băm nói chung (HashMap của Java, map của Go) thì câu đó đúng, và hậu quả thường chỉ là người học viết thêm mã sắp xếp thừa chứ không làm hỏng chương trình. Dù vậy, trong ngữ cảnh Python mà bài dùng thì câu này sai, và nó mâu thuẫn với chính bài tập của bài.",
+    "bang_chung": "Chạy solution của sections[11] bằng python3 3.13.7 ra 'cà phê 3\\ntrà 2\\nbánh 1'. Với PYTHONHASHSEED=1,2,3 cả ba lần đều giống nhau. Thử order.py: chèn z,a,m,b ra ['z','a','m','b']; gán lại d['a'] vẫn ra ['z','a','m','b']; xoá rồi chèn lại 'z' ra ['a','m','b','z']. Tài liệu: https://docs.python.org/3/library/stdtypes.html#dict ghi 'Dictionaries preserve insertion order' (đổi ở 3.7)."
+  }
+]

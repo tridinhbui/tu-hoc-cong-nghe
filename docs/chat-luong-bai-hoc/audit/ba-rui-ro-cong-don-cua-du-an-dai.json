@@ -1,0 +1,133 @@
+{
+  "slug": "ba-rui-ro-cong-don-cua-du-an-dai",
+  "id": 1735,
+  "unit": "L071-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].nodes.rut.text",
+      "quote": "Kỳ rà soát ngân sách vào tháng tám; mốc đội đầu tiên chuyển dự kiến tháng chín.",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo kế hoạch ban đầu mốc người dùng (tháng chín) đã nằm SAU kỳ rà soát (tháng tám), nên việc mất người không phải là thứ đẩy mốc qua kỳ rà soát. Nút 'thay' lại viết 'mốc tháng chín trượt hẳn qua kỳ rà soát tháng tám' - mâu thuẫn với chính cơ chế chuỗi bài dạy. Đây là khối thực hành đầu tiên, hiển thị cho mọi người học.",
+      "nguon": null,
+      "de_xuat": "Đổi mốc dự kiến về trước kỳ rà soát (vd. tháng bảy, rà soát tháng tám) và sửa nút 'thay' cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Vì sao bảng rủi ro liệt kê từng mục riêng lại đánh giá thấp rủi ro thật?",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận 'Ba lý do kia đều đúng' trong khi câu hỏi không giới hạn (không có 'chủ yếu', 'do cấu trúc'). 'Vì xác suất từng rủi ro bị ước thấp' là một lý do thật khiến bảng đánh giá thấp rủi ro - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'Vì sao, kể cả khi mỗi ô đều ước đúng, bảng rủi ro vẫn đánh giá thấp rủi ro thật?'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Bàn giao bối cảnh là việc nên làm và nó không tạo ra sự ủng hộ",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'thì nên làm gì?' không giới hạn ('trước tiên', 'quan trọng nhất'), còn lời giải thừa nhận nhiễu 'Đề nghị người bảo trợ cũ bàn giao lại toàn bộ bối cảnh' là việc nên làm - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm 'việc gì cần làm trước tiên' vào câu hỏi, hoặc thay nhiễu bằng một sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Tìm người bảo trợ mới ngay, trước khi cần tới họ",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nhắc 'khả năng người bảo trợ chuyển việc' như một rủi ro trong callout; cách xử lý và lý do ('không chết ngay, chỉ không được bảo vệ ở kỳ rà soát') chỉ xuất hiện ở lời giải quiz và keyTakeaways[3]. Khái niệm bị hỏi mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[5].text hoặc flow.steps[3].detail bằng cách xử lý khi người bảo trợ đổi việc.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "chi phí tăng làm đợt rà soát ngân sách tới sớm hơn",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với thân bài: paragraph nói 'Một kỳ rà soát ngân sách là lịch cố định' và flow.steps[2] nói 'Lịch rà soát cố định, không dời vì dự án'. Chuỗi trong explanation/diagram (chậm tiến độ → chi phí tăng → rà soát → bị cắt) cũng khác chuỗi ba mắt xích của thân bài (mất nguồn lực → trượt mốc → mất ủng hộ).",
+      "nguon": null,
+      "de_xuat": "Viết lại explanation và diagram theo đúng ba mắt xích của thân bài, với kỳ rà soát cố định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Ba rủi ro và cách chúng nhân với nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "Tiêu đề (và closing bài trước 'không cộng mà nhân với nhau') nói rủi ro 'nhân', trong khi explanation nói đúng điều ngược lại: 'xác suất của chuỗi không phải tích của ba số nhỏ mà lớn hơn nhiều'. Phép nhân xác suất chính là giả định độc lập mà bài bác bỏ; cơ chế xác suất có điều kiện không được giải thích ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'kích hoạt lẫn nhau'/'nối thành chuỗi', và thêm vào paragraph một câu với số minh hoạ về xác suất có điều kiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì nó phải sống qua nhiều lần thay đổi ưu tiên và nhiều kỳ rà soát hơn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài nhất, gần gấp đôi ba nhiễu (69 so với 35-40 ký tự). Nhiễu 'Vì khối lượng lớn hơn thì lắm vấn đề hơn' mâu thuẫn với chính đề bài 'cùng khối lượng', nên bị loại ngay; 'công nghệ ban đầu có thể lỗi thời' đúng một phần với dự án dài mà lời giải không bác.",
+      "nguon": null,
+      "de_xuat": "Viết lại ba nhiễu thành sai lầm thật có độ dài tương đương.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba mắt xích, một chiều",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; list → paragraph → comparison → callout → scenario → flow đi liền dưới một nhãn. Vì sao 'chặn ở giữa rẻ hơn chặn ở hai đầu' (list[3]) chỉ được khẳng định, đến flow cuối mới có nửa câu lý do.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 heading/comparison để có thêm heading mệnh đề, và làm giàu paragraph bằng lập luận vì sao mắt xích giữa là chỗ tác động được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ba thứ bình thường nối vào nhau cho ra một kết cục mà không ai chọn.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn với flow title 'Ba việc bình thường nối thành một kết cục không ai chọn' và realWorldExample; 'chứng minh mình đáng sống' lặp ở callout, scenario.tot.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu ở vị trí sau để thêm góc nhìn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.rut.text",
+      "quote": "người mượn giữ phần tích hợp báo bị đội cũ rút về",
+      "loai": "bien-tap",
+      "vi_sao": "Câu bị lỗi chữ ('phần tích hợp báo bị'), đọc không ra nghĩa; 'khối lượng công' ở callout và tang_gio thiếu chữ 'việc'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'người mượn phụ trách phần tích hợp bị đội cũ rút về'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý tưởng chuỗi ba mắt xích được minh hoạ tốt bằng comparison 'đọc theo bảng / đọc theo chuỗi' và flow có detail từng bước.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, nhưng chỉ một heading và nhiều câu chốt lặp lại giữa paragraph, flow và realWorldExample."
+}

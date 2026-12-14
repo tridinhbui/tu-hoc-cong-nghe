@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "cong-thuc-do-tro-ly-viet-kiem-bang-ba-dong-mau",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đoạn văn nói ba dòng tính tay bắt được 'cả ba' kiểu lỗi, trong đó có cộng cả dòng tiêu đề hoặc dòng tổng. Nhưng lỗi đó nằm ở vùng của công thức tổng, không ở công thức của từng dòng. Ba ô thành tiền có thể khớp hết trong khi SUM vẫn tính cả dòng tổng hoặc dừng trước dòng cuối. sections[6].left.text lặp lại lời hứa quá mức này. Thân bài không có bước nào bắt kiểm vùng của công thức tổng khi ba dòng đã khớp: flow bước 4 chỉ mở công thức khi có dòng lệch. Lỗi có thật, nhưng tôi hạ xuống Medium. Phương pháp vẫn đúng với công thức theo dòng, là trọng tâm của bài, và flow bước 4 có nhắc tới 'vùng có dính tiêu đề'. Chỗ sai là bài hứa quá điều phương pháp làm được, chứ phương pháp không sai.",
+    "bang_chung": "Lấy ví dụ thành tiền D2:D201 đúng hết, còn ô tổng là SUM(D2:D202) với D202 là dòng tổng cũ T. Kết quả ra 2T, trong khi ba dòng mẫu D5, D50, D120 vẫn khớp tính tay. Nếu dùng SUM(D2:D150) thì thiếu 51 dòng mà ba dòng mẫu vẫn khớp. Trong bài, whyItMatters ghi 'bỏ sót dòng hoặc cộng cả tiêu đề', còn sections[6] ghi 'Bắt được lấy nhầm cột, cộng thừa tiêu đề, dòng biên'."
+  },
+  {
+    "slug": "cong-thuc-do-tro-ly-viet-kiem-bang-ba-dong-mau",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài này và bài 6 của Chặng 43 không viết công thức hay SUM nào. Nhưng cũng track personal, Chặng 26 đã dạy cú pháp công thức và SUM/SUMIFS, gồm bài 1820 lam-sach-bang-truoc-khi-hoi-ai và bài 1822 nho-ai-viet-cong-thuc-va-sql-roi-tu-kiem. Vì vậy đây không phải khái niệm chưa từng dạy. Câu hỏi cũng trả lời được bằng nghĩa, vì mỗi phương án tự mô tả phép tính bằng lời: 'cộng hai ô', 'nhân với nhau', 'lặp lại cho từng dòng'. Thân bài đã dạy rõ thành tiền = đơn giá × số lượng (aiLab sections[5]) và tổng là cộng các thành tiền ('200.000 + 300.000 + 500.000'). Còn một chỗ hở nhỏ: ký hiệu '*' và chữ SUM không được nhắc lại trong bài này.",
+    "bang_chung": "grep lib/lessons-data trên track personal: SUM chỉ xuất hiện trong các bài 1820 và 1822 (Chặng 26), 2445, 2449, 2566 và 2637. Bài 1822 có '=SUMIFS(E:E, B:B, \"Miền Bắc\", ...' và câu 'Chị không nhớ cú pháp SUMIFS'. Bài 1820 có 'Số lưu dạng chữ: căn lề trái, hàm SUM bỏ qua'."
+  },
+  {
+    "slug": "lam-sach-cot-du-lieu-ten-ngay-so-dien-thoai",
+    "where": "sections[6].parts[0].options[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bản thân phương án 'good' không sai: nó nêu một quy ước đích rõ ràng, đúng với ngữ cảnh Việt Nam, và bài đã xử lý chuyện mơ hồ ngày/tháng bằng cách ghi rõ quy ước và đánh dấu [cần kiểm]. Phần đó của lời buộc không đứng. Chỗ hở có thật là bài không phân biệt ô kiểu ngày thật với chuỗi chữ trông giống ngày. Nếu cột C nhận chuỗi chữ, sắp xếp sẽ theo thứ tự ký tự, tức là theo ngày trước. Khi đó mục tiêu 'sắp xếp và lọc theo tháng' mà bài hứa vẫn hỏng, dù người học làm đúng mọi bước. Đây là lỗi bỏ sót chứ không phải khẳng định sai, và chỉ xảy ra khi trợ lý trả về dạng chữ, nên tôi xếp Medium thay vì High.",
+    "bang_chung": "Chạy python3: sorted(['05/03/2025','12/01/2025','01/12/2024']) cho ra ['01/12/2024', '05/03/2025', '12/01/2025'], tức tháng 1/2025 đứng sau tháng 3/2025. Thân bài (whyItMatters, sections[3], flow, keyTakeaways) không nhắc tới kiểu dữ liệu ngày hay văn bản ở chỗ nào."
+  },
+  {
+    "slug": "tao-bieu-do-tu-bang-so-va-doc-cho-dung",
+    "where": "sections[1].intro",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép tính trong ví dụ sai. Chiều cao đầu gối khoảng 0,5 m, cắt bỏ phần đó thì phần còn lại tỉ lệ khoảng 1,03 chứ không phải 1,5. Muốn trông 'gấp rưỡi' thì phải cắt tới khoảng 1,62 m. Ý chính về cơ chế (cắt phần dưới làm chênh lệch trông lớn hơn) vẫn đúng hướng. Nhưng con số minh hoạ sai, và nó làm mờ đúng điều cần dạy: mức phóng đại tuỳ vào việc điểm cắt sát giá trị tới đâu. Người học nào tự tính lại sẽ thấy ngay. Lỗi có thật, nhưng là lỗi ở ví dụ minh hoạ chứ không ở quy tắc kiểm trục mà bài dạy, nên tôi xếp Medium.",
+    "bang_chung": "Cắt 0,5 m: (1,74 − 0,5)/(1,70 − 0,5) = 1,24/1,20 ≈ 1,033. Muốn ra 1,5: (1,74 − c)/(1,70 − c) = 1,5, suy ra 0,5c = 0,81, c = 1,62 m. Câu trong bài: 'người thứ hai nhìn như cao gấp rưỡi'."
+  }
+]

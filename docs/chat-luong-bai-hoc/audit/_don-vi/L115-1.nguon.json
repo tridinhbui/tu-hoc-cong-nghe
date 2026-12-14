@@ -1,0 +1,35 @@
+{
+  "unit": "L115-1",
+  "claims": [
+    {
+      "slug": "logo-va-bieu-tuong-nen-tu-lam-hay-thue",
+      "where": "keyTakeaways[2]",
+      "quote": "AI xuất ảnh điểm ảnh; in lớn cần bản vector do người dựng.",
+      "claim": "Công cụ AI tạo logo chỉ xuất ảnh điểm ảnh (raster); bản vector phải do người dựng.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://www.recraft.ai/docs", "trich": "returns raster images and editable SVG vectors"},
+        {"url": "https://www.adobe.com/products/illustrator/text-to-vector-graphic.html", "trich": "fully editable, infinitely scalable"},
+        {"url": "https://www.recraft.ai/", "trich": "It can generate images directly in vector format."}
+      ],
+      "de_xuat": "Viết lại tuyệt đối thành mệnh đề có điều kiện, ví dụ: 'Logo AI thường là ảnh điểm ảnh; in lớn cần bản vector sạch, do người thiết kế dựng hoặc rà lại.' Có thể thêm một câu ở sections[5]: một số công cụ (Recraft, Illustrator) tạo thẳng vector, nhưng vẫn nên nhờ người thiết kế kiểm nét trước khi in.",
+      "ghi_chu": "Câu ở sections[5] ('Logo AI thường là loại thứ nhất') và quiz[0] ('thường là ảnh dạng điểm ảnh') có chữ 'thường' nên vẫn đúng; chỉ keyTakeaways[2] khẳng định tuyệt đối. Recraft (API trả SVG) và Adobe Illustrator Text to Vector Graphic tạo vector chỉnh sửa được trực tiếp. Canva chưa xác minh (hết lượt tìm kiếm). Chất lượng in của vector AI (số điểm neo, nét thừa) không tìm được nguồn chính thống; lời khuyên nhờ người thiết kế dựng/rà vẫn an toàn nên người học làm theo không bị hại, vì vậy Medium. Lượt WebSearch của lượt chạy đã hết; nguồn lấy bằng WebFetch trực tiếp trang chính thức."
+    },
+    {
+      "slug": "chu-tren-anh-ai-viet-sai-tieng-viet",
+      "where": "quiz[0].options[0] (đáp án đúng); cùng ý ở explanation, keyTakeaways[0]",
+      "quote": "AI vẽ chữ như hình, không gõ từng ký tự, nên dấu và nét dễ sai",
+      "claim": "Mô hình tạo ảnh vẽ chữ như hình chứ không ghép ký tự, nên dấu tiếng Việt dễ sai; ở 2026-11 vẫn cần đọc từng dấu và gõ chữ bằng công cụ thiết kế.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developers.openai.com/api/docs/guides/image-generation", "trich": "can still struggle with precise text placement and clarity"},
+        {"url": "https://aistudio.google.com/docs/image-generation", "trich": "Capable of generating legible, stylized text for infographics, menus"},
+        {"url": "https://aistudio.google.com/docs/image-generation", "trich": "For best performance, use the following languages: ... vi-VN"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm một câu ghi nhận mô hình mới đã cải thiện nhiều về chữ (Google liệt kê tiếng Việt trong nhóm ngôn ngữ chạy tốt nhất) nhưng nhà cung cấp vẫn ghi giới hạn về độ chính xác của chữ, nên bước đọc từng dấu vẫn cần.",
+      "ghi_chu": "Tài liệu OpenAI vẫn ghi giới hạn 'Text Rendering' ở mục Limitations. Tài liệu Gemini quảng bá khả năng vẽ chữ rõ và đưa vi-VN vào danh sách ngôn ngữ cho hiệu năng tốt nhất, khuyên dùng Gemini 3 Pro Image cho chữ chính xác. Không tìm được nguồn chính thống đo tỷ lệ sai dấu tiếng Việt hay khẳng định mô hình nào hiển thị tiếng Việt đúng ổn định; phần đó chưa xác minh. Bài không nêu tên mô hình nên không lỗi thời. Lượt WebSearch đã hết; nguồn lấy bằng WebFetch trực tiếp."
+    }
+  ]
+}

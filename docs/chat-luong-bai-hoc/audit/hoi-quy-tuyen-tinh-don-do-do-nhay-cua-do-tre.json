@@ -1,0 +1,138 @@
+{
+  "slug": "hoi-quy-tuyen-tinh-don-do-do-nhay-cua-do-tre",
+  "id": 1424,
+  "unit": "L056-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều đúng về mặt thống kê và đều mô tả sự thiếu chính xác.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba nhiễu đều đúng trong khi câu hỏi \"Vì sao không nên dùng đường hồi quy ngoài khoảng dữ liệu\" không giới hạn. Khoảng dự báo rộng ra khi xa trung bình và yếu tố khác thay đổi ngoài vùng quan sát đều là lý do thật.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Lý do nào làm đường thẳng SAI HẲN chứ không chỉ kém chính xác ngoài khoảng dữ liệu?\" hoặc thay ba nhiễu bằng sai lầm thật (vd. \"Vì hệ số dốc đổi dấu ngoài khoảng dữ liệu\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "i = 0",
+      "loai": "ma",
+      "vi_sao": "Bài tập qua được bằng một sửa vặt: đổi i = 0 thành i = 7 (điểm 300 ms nhìn bằng mắt là thấy) cho đúng expectedOutput mà không cần tính phần dư. Đã chạy và khớp. Điểm có phần dư lớn nhất cũng trùng điểm có độ trễ lớn nhất, nên do_tre.index(max(do_tre)) cũng qua.",
+      "nguon": null,
+      "de_xuat": "Đặt điểm lệch ở giữa dải tải với độ trễ không phải lớn nhất (vd. tải 400, độ trễ 140), để chỉ phần dư mới tìm ra nó, và yêu cầu in thêm phần dư lớn nhất.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.giu_het.text",
+      "quote": "Hệ số dốc 0,15 phản ánh bản phát hành nhiều hơn tải.",
+      "loai": "ky-thuat",
+      "vi_sao": "Dữ liệu là 3 tuần quan sát; một điểm duy nhất ở tải 450 (gần giữa dải 100-600) chỉ đổi độ dốc theo (x_i - x̄)·e_i/Sxx, rất nhỏ khi có hàng trăm điểm. Kết luận cả hệ số dốc bị một điểm giữa dải chi phối dạy người học rằng vị trí và số điểm không quan trọng — trái với cơ chế đòn bẩy.",
+      "nguon": null,
+      "de_xuat": "Đặt điểm ngoại lai ở rìa dải tải và nói ảnh hưởng của nó phụ thuộc vào khoảng cách tới trung bình tải; hoặc bỏ câu khẳng định hệ số 0,15 phản ánh bản phát hành.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì điểm ngoại lai thường nằm ở rìa khoảng dữ liệu nên ảnh hưởng tới độ dốc",
+      "loai": "quiz",
+      "vi_sao": "Vị trí theo trục x (đòn bẩy) là một nửa thật của cơ chế ảnh hưởng tới độ dốc; chính bài tập sections[8] có điểm lệch ở rìa (tải 800). Thân bài không dạy đòn bẩy, nên explanation gạt nó là \"điều kiện làm nặng thêm\" khiến người hiểu sâu bị chấm sai một phần.",
+      "nguon": null,
+      "de_xuat": "Dạy đòn bẩy một câu trong sections[6], và đổi nhiễu thành sai lầm thật (vd. \"Vì điểm ngoại lai luôn có độ trễ lớn nhất\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.tin_tq.text",
+      "quote": "Dự báo 225 ms cho tải 1.500",
+      "loai": "ky-thuat",
+      "vi_sao": "0,15 × 1500 = 225 chỉ là phần dốc; dự báo thật phải cộng hệ số chặn. Câu khiến người học tưởng dự báo = dốc × tải.",
+      "nguon": null,
+      "de_xuat": "Viết \"phần tăng 225 ms so với tải 0\" hoặc nêu hệ số chặn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai giới hạn phải nhớ cùng lúc",
+      "loai": "su-pham",
+      "vi_sao": "Bài mở ngay vào giới hạn mà không dạy hồi quy tuyến tính đơn là gì: không có hệ số chặn, không có cách tính độ dốc, không có phần dư (khái niệm phần dư chỉ xuất hiện trong hints bài tập). Cơ chế chỉ nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và paragraph đầu bài: đường thẳng y = a + b·x, b đọc thế nào, phần dư là gì, bình phương tối thiểu chọn đường nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Cả hai phản xạ đều là quyết định đưa ra TRƯỚC khi biết điểm đó là gì.",
+      "loai": "bien-tap",
+      "vi_sao": "closing nói \"cả hai phản xạ\" mà không có tiền ngữ gần (comparison sections[7] ở xa); closing chỉ nói về điểm ngoại lai, bỏ hai giới hạn chính (phạm vi, nhân quả). Lead trùng nguyên văn whyItMatters.",
+      "nguon": null,
+      "de_xuat": "Viết closing tự đứng: nối phạm vi, nhân quả và điểm ngoại lai thành một ý; viết lại whyItMatters khác lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Bốn tập dữ liệu có thể cho cùng hệ số dốc, cùng hệ số tương quan, mà nhìn hoàn toàn khác nhau: một tập tuyến tính, một tập cong, một tập có một điểm ngoại lai kéo cả đường.",
+      "loai": "bien-tap",
+      "vi_sao": "Nói bốn tập nhưng chỉ kể ba (bộ tứ Anscombe còn tập có một điểm đòn bẩy cao ở x tách biệt). Callout sections[4] và quiz nói ba.",
+      "nguon": null,
+      "de_xuat": "Kể đủ bốn hoặc nói \"Ba trong bốn tập của bộ tứ Anscombe\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn cuối là cái bẫy",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên chỉ là Low.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: \"Phương án dựa vào hệ số tương quan là cái bẫy\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter chạy được và trượt: in tải 100 và độ dốc 29.0, không khớp expectedOutput."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 24.6 / tải 800 / 9.3."
+    },
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử sửa vặt i = 7 và i = do_tre.index(max(do_tre)): cả hai đều khớp expectedOutput mà không tính phần dư."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập dùng số liệu cụ thể cho thấy một điểm ở rìa kéo độ dốc từ 9,3 lên 24,6 ms, và scenario gắn đúng việc lập kế hoạch công suất.",
+  "giong_van": "Câu ngắn, rõ, có giọng người làm vận hành, nhưng một câu (lệch gấp mười, sai số gấp một trăm) lặp ở năm chỗ và lead chép nguyên whyItMatters."
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "chi-phi-nam-thang-cua-mot-san-pham-nho-doc-hoa-don-the-nao",
+  "id": 2598,
+  "unit": "L141-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].steps[3].label",
+      "quote": "Đặt hạn mức và cảnh báo",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dùng 'hạn mức' và 'cảnh báo' như một (title, flow, sim, realWorldExample 'họ không đặt hạn mức'), nhưng ở nhiều nhà cung cấp đám mây ngân sách chỉ gửi cảnh báo, không chặn chi tiêu. Thân bài không dạy khác biệt này; nó chỉ xuất hiện trong quiz[4].explanation. Người học dễ tin đặt 'ngân sách 500000' trong sim là đã chặn được hoá đơn vượt.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu/callout trong thân bài: cảnh báo ngân sách thường chỉ báo, không tự dừng; muốn chặn phải dùng giới hạn cứng nếu dịch vụ có, hoặc người nhận cảnh báo phải hành động.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Nhiều dịch vụ không tự dừng khi vượt mức, vì vậy hãy hỏi lại trong tài liệu chính thức.",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm 'cảnh báo không tự dừng chi tiêu' bị hỏi qua phương án nhiễu 'Không ai, vì hệ thống sẽ tự dừng khi vượt' nhưng thân bài không dạy; câu 'hỏi lại trong tài liệu chính thức' cũng lủng củng.",
+      "nguon": null,
+      "de_xuat": "Dạy ý này trong thân bài; sửa câu thành 'kiểm tra trong tài liệu của dịch vụ xem ngân sách có tự dừng không'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Điều cần nhớ: bảng giá của nhà cung cấp thay đổi theo thời gian, nên con số trong bài chỉ là minh hoạ.",
+      "loai": "su-pham",
+      "vi_sao": "Mô hình 'cố định + đơn giá × người dùng' được trình bày như tuyến tính mà không nêu giới hạn: hạn mức miễn phí hết thì chi phí nhảy bậc, giá theo bậc, gói cố định có trần buộc nâng gói, hoá đơn tính bằng USD đổi theo tỷ giá và thuế. Đây chính là những lý do hoá đơn 'gấp vài lần dự tính' mà whyItMatters nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối sau chart: khi nào đường không còn thẳng (hết hạn mức miễn phí, nâng gói).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Nhà cung cấp nào có logo đẹp và giao diện dễ nhìn nhất, theo ý nhóm",
+      "loai": "quiz",
+      "vi_sao": "Hai trong ba nhiễu của câu mở đầu là vô lý (logo đẹp, 'Khoản nào có tên gọi ngắn nhất'), nên câu thành gần như một lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu thật như 'Tổng hoá đơn tháng trước nhân ba' (quên khoản cố định không tăng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đọc một hoá đơn trong ba bước",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; chart, aiLab, scenario, flow đứng nối nhau không có heading-mệnh đề dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading cho bước 'đường chi phí dốc vì đơn giá' và 'cảnh báo đến người có quyền'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Đọc hoá đơn là tách khoản cố định khỏi khoản co giãn rồi đặt cảnh báo trước ngưỡng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn closing.lines[0] ('Đọc hoá đơn là tách khoản cố định và khoản co giãn, rồi đặt cảnh báo trước ngưỡng.').",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm một góc nhìn, ví dụ cảnh báo chỉ có ích khi đến tay người có quyền quyết định.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 200000+1500*100=350000 (đáp án), 200000+1500*200=500000, 200000+1000*100=300000, 1500*100=150000 — mọi phép tính trong phương án nhiễu khớp con số ghi bên cạnh."
+    },
+    {
+      "where": "sections[5] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Đánh giá expr 'fixed + x * rate / 100' ở hai đầu mọi thanh trượt: không NaN/Infinity; với giá trị mặc định ở x=1500 ra 350 nghìn, khớp quiz[1]."
+    },
+    {
+      "where": "sections[10] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Nhiệm vụ 'budget-alert' trong lib/tools/cloud/missions.ts kiểm limit=BUDGET_LIMIT (500000), một ngưỡng ≤ 80 và ngưỡng 100 — khớp task."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nhiều dịch vụ không tự dừng khi vượt mức — cần tra tài liệu ngân sách của các nhà cung cấp hiện hành (AWS Budgets, Google Cloud budgets, Vercel/Cloudflare) xem cái nào chỉ cảnh báo, cái nào có giới hạn cứng ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mô hình cố định + co giãn nhất quán từ feynman tới chart kéo được, quiz tính toán và sim đặt ngân sách, với phép tính trong mọi phương án nhiễu đúng.",
+  "giong_van": "Rõ, câu ngắn, có cảnh báo giá chỉ là minh hoạ; nhưng chỉ một heading và closing chép lại keyIdea."
+}

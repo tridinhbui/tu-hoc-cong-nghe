@@ -1,0 +1,160 @@
+{
+  "slug": "ir-khung-hoang-va-tin-xau",
+  "id": 1715,
+  "unit": "L070-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[1]",
+      "quote": "Công bố ngay phần đã biết và cập nhật dần khi rà soát thêm",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu này là thực hành chuẩn của truyền thông sự cố và chính bài DevRel Bài 2 (ir-cong-bo-thong-tin-va-thoi-diem) dạy: 'Không được đợi cho tới khi thông tin đầy đủ ... vẫn phải công bố ... sẽ cập nhật khi có thêm thông tin'. GDPR Điều 33(4) cũng cho phép cung cấp thông tin theo từng giai đoạn. Ngay trong bài, bản nháp tốt ở aiLab ('kho mã thứ hai vẫn đang được rà soát' + 'Bản cập nhật tiếp theo sẽ đăng lúc 15:00 ngày mai') chính là cách này. Người học bài 2 chọn phương án này sẽ bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Phân biệt rõ 'nhỏ giọt' (công bố thấp rồi nâng phạm vi dần) với 'công bố sớm kèm chỗ chưa biết và mốc cập nhật'; đổi nhiễu thành 'Công bố con số tạm thấp nhất để trấn an rồi bổ sung khi rà xong' và sửa explanation cho khớp bài 1712.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[3]",
+      "quote": "Sau đó chỉ cập nhật theo đúng những mốc đã hứa - không thêm, không đổi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới làm sai: nếu rà soát phát hiện thêm tài khoản bị lộ hoặc thông tin trước đó sai, phải báo ngay chứ không chờ tới mốc đã hẹn và không 'giữ nguyên câu chuyện' (GDPR Điều 33(4) 'without undue further delay', Điều 34 báo người bị ảnh hưởng). quiz[4] chấm 'Giữ nguyên câu chuyện' là đáp án, củng cố cách hiểu này.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Cập nhật đúng mốc đã hẹn; nếu có sự thật mới làm thay đổi phạm vi thì báo ngay, nói rõ cái gì đã đổi và vì sao' và sửa quiz[4] cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "với dữ liệu cá nhân còn bị chặn bởi thời hạn 72 giờ của luật",
+      "loai": "thoi-diem",
+      "vi_sao": "Không nói luật nào, và thời hạn 72 giờ (GDPR Điều 33, Nghị định 13/2023) là hạn thông báo cơ quan quản lý, không phải hạn công bố công khai cho người dùng; câu văn gán nó vào khoảng chờ trước khi 'công bố'.",
+      "nguon": null,
+      "de_xuat": "Nêu tên luật và đối tượng nhận thông báo: '72 giờ để báo cơ quan quản lý (GDPR, quy định VN về dữ liệu cá nhân)'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].left.text",
+      "quote": "Đầy tính từ, xin lỗi, cam kết không tái diễn.",
+      "loai": "su-pham",
+      "vi_sao": "Xếp 'xin lỗi' vào dấu hiệu thông báo kém; bài soat-thu-xin-loi-co-that-long dạy lời xin lỗi cụ thể là thành phần tốt. Lỗi ở đây là xin lỗi khuôn mẫu, không phải việc xin lỗi.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Xin lỗi khuôn mẫu, đầy tính từ, cam kết không tái diễn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì chi phí gửi email tăng theo số lần",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, bị loại ngay, và ngắn hơn hẳn ba phương án kia (37 so với ~65 ký tự).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. 'Vì mỗi lần công bố phải chờ pháp chế duyệt nên tổng thời gian dài hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].title",
+      "quote": "Hai mươi bốn giờ đầu của một sự cố lộ khoá",
+      "loai": "bien-tap",
+      "vi_sao": "flow lặp lại gần như nguyên bốn bước của list sections[2] và diagram; quiz[1] và practicePrompt hỏi cùng một câu ('việc đầu tiên').",
+      "nguon": null,
+      "de_xuat": "Cho flow thêm thông tin mới (thời gian từng bước, ai làm) hoặc gộp list vào flow; đổi quiz[1] sang câu khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Các bản phân tích sau sự cố được công bố công khai",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ 'thực tế' không nêu tên nhà cung cấp hay sự cố nào, nên người học không kiểm được.",
+      "nguon": null,
+      "de_xuat": "Dùng một sự cố có thật mà phạm vi bị nâng dần sau thông báo đầu, có nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Trình tự",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; bài chỉ có hai heading.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Chặn trước, đếm sau, công bố một lần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Đổi câu chuyện giữa chừng gây thiệt hại lớn hơn chính tin xấu ban đầu",
+      "loai": "quiz",
+      "vi_sao": "Lời giải quiz ngắn và không nói vì sao các phương án nhiễu sai (quiz[3], quiz[4]).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về vì sao im lặng hay gặp riêng khách lớn là sai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "lần thứ hai đắt gấp đôi vì đã có lời hứa đứng đó",
+      "loai": "nguon",
+      "vi_sao": "Tỉ lệ 'gấp đôi' nêu như sự thật, không có cơ sở; lặp ở quiz[3] và aiLab.",
+      "nguon": null,
+      "de_xuat": "Nói 'đắt hơn nhiều' hoặc ghi là minh hoạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "lib/lessons-data/ir-khung-hoang-va-tin-xau.json",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -m json.tool hợp lệ; bài không có khối code/exercise"
+    },
+    {
+      "where": "en:lib/lessons-i18n/en/ir-khung-hoang-va-tin-xau.json",
+      "ket_qua": "khop",
+      "ghi_chu": "JSON hợp lệ; 10 sections cùng kiểu với bản Việt; phương án ở vị trí correct của mọi câu là bản dịch đúng đáp án Việt"
+    },
+    {
+      "where": "sections[6] aiLab",
+      "ket_qua": "khop",
+      "ghi_chu": "spotError, 3/7 đoạn có error, khớp ba điểm yếu bài dạy"
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "với dữ liệu cá nhân còn bị chặn bởi thời hạn 72 giờ của luật - luật nào (GDPR Điều 33, Nghị định 13/2023 hay Luật Bảo vệ dữ liệu cá nhân 2025), Nghị định 13 còn hiệu lực ở 2026-11 không, và hạn 72 giờ áp cho thông báo cơ quan hay công bố cho người dùng?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ir-cong-bo-thong-tin-va-thoi-diem",
+      "noi_dung": "Bài 1712 dạy 'Không được đợi cho tới khi thông tin đầy đủ': sự kiện trọng yếu chưa biết hết hậu quả vẫn phải công bố kèm 'sẽ cập nhật khi có thêm thông tin'; bài này chấm đúng phương án đó là sai ở câu mở đầu."
+    },
+    {
+      "slug": "soat-thu-xin-loi-co-that-long",
+      "noi_dung": "Bài đó dạy lời xin lỗi cụ thể là thành phần của thư tốt; comparison ở đây liệt 'xin lỗi' vào dấu hiệu thông báo kém."
+    }
+  ],
+  "diem_manh": "aiLab soát bản nháp thông báo và flow 24 giờ đầu cho người học một sự cố cụ thể với con số, giờ giấc và kiểm soát đã đổi.",
+  "giong_van": "Câu ngắn, rõ, có nhịp, nhưng heading ít và mang nhãn, và cùng bốn bước lặp lại ở diagram, list, flow, keyTakeaways; bản EN khớp bản Việt, một vài lời giải EN dài hơn bản Việt một câu."
+}

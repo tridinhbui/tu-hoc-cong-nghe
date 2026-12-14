@@ -1,0 +1,144 @@
+{
+  "slug": "he-thong-nhung-toi-uu-khi-tai-nguyen-co-dinh",
+  "id": 1220,
+  "unit": "L049-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia đều là cách hợp lệ và chúng đều mua thêm được một ít chỗ, một lần.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Cách tiếp cận nào phù hợp khi cần thêm một tính năng mà bộ nhớ đã đầy?' không giới hạn, lời giải tự nhận ba nhiễu hợp lệ. Đáp án 'vì đây là bài toán đánh đổi chứ không phải bài toán tối ưu' còn là lưỡng phân giả, mâu thuẫn chính tiêu đề bài ('tối ưu khi tài nguyên không tăng thêm được'): tối ưu mã và nén dữ liệu là việc chuẩn của kỹ sư nhúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'câu hỏi nào nên đặt trước tiên' và bỏ vế 'chứ không phải bài toán tối ưu'; hoặc thay nhiễu bằng sai lầm thật như 'Yêu cầu phần cứng có thêm RAM cho các thiết bị đã bán'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lựa chọn kia đều làm việc cập nhật khó khăn hơn và đều khắc phục được.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao cập nhật phần mềm cho thiết bị nhúng rủi ro hơn?' không giới hạn. Nhiễu 'thiết bị thường ở nơi khó tiếp cận nên không sửa trực tiếp được' là một lý do thật - chính là lý do một bản hỏng làm thiết bị thành cục chặn giấy, như flow và scenario của bài nói. Người hiểu bài bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi ('rủi ro nào không khắc phục được sau khi đã xảy ra') hoặc thay nhiễu bằng một nhầm lẫn thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Ngân sách của từng tài nguyên và phần mà mỗi thành phần đang chiếm trong đó",
+      "loai": "quiz",
+      "vi_sao": "Bảng ngân sách tài nguyên - đáp án của câu này - chỉ xuất hiện ở closing, summary và application, không ở thân bài. Lời giải lại nói ba nhiễu 'đều quan trọng', trong khi câu hỏi 'nên đo ngay từ đầu' không loại trừ chúng (thời gian phản hồi đo từ đầu là hợp lý).",
+      "nguon": null,
+      "de_xuat": "Dạy bảng ngân sách trong thân bài (một paragraph hoặc conceptTable có số minh hoạ) và giới hạn câu hỏi thành 'công cụ ra quyết định khi thêm tính năng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì nó không làm hệ thống chậm đi, nên không chỉ số hiệu năng nào bắt được",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mạnh: tải CPU, tỷ lệ thời gian ngủ (duty cycle) hay dòng tiêu thụ đo trên bàn thử đều bắt được vòng lặp bận. Năng lượng bị bỏ sót vì đội không đo những thứ đó, không phải vì không chỉ số nào bắt được. Cùng ý ở sections[4].text 'mọi phép đo hiệu năng đều xanh'.",
+      "nguon": null,
+      "de_xuat": "Viết 'vì nó không làm chậm kết quả, nên các phép đo tốc độ thông thường không bắt được' và nêu tỷ lệ thời gian ngủ là chỉ số cần thêm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Một vòng lặp bận chạy hết công suất mà vẫn trả kết quả đúng và nhanh",
+      "loai": "su-pham",
+      "vi_sao": "Bài mức 'Khó' nhưng không giải thích cơ chế: vì sao vòng lặp bận ăn pin (CPU không vào chế độ ngủ, dòng hoạt động lớn hơn dòng ngủ hàng trăm lần), cách thay bằng ngắt/hẹn giờ, hay các kỹ thuật tiết kiệm bộ nhớ. Chỉ một paragraph trong cả thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giải thích polling vs ngắt + ngủ, nối trực tiếp vào phép tính dòng trung bình của exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].hints[1]",
+      "quote": "Hoạt động 1% thời gian nghĩa là truyền 0.01.",
+      "loai": "quiz",
+      "vi_sao": "Đề bài đã nói 1%, hàm đã tính đúng, gợi ý đưa luôn đáp án: sửa một hằng số 1 → 0.01 là qua. Bài tập không đòi hiểu công thức dòng trung bình. Bài cũng không có câu quiz nào đọc hay dự đoán đầu ra của mã.",
+      "nguon": null,
+      "de_xuat": "Để starter tính sai công thức (vd. bỏ vế ngủ) hoặc yêu cầu tìm tỷ lệ hoạt động lớn nhất để pin trụ 6 tháng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].expectedOutput",
+      "quote": "Vòng lặp bận: 100 giờ",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài, realWorldExample và scenario nói vòng lặp bận rút pin từ sáu tháng xuống ba tuần (tỉ lệ ~8,7 lần), còn exercise cho 100 giờ (~4 ngày) so với 6689 giờ (~9 tháng, ~67 lần). Số minh hoạ không khớp nhau trong cùng bài.",
+      "nguon": null,
+      "de_xuat": "Chọn thông số exercise sao cho ra khoảng 3 tuần và 6 tháng, hoặc nói rõ trong task đây là một thiết bị khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ràng buộc vô hình nhất",
+      "loai": "su-pham",
+      "vi_sao": "Heading 'Ràng buộc gốc', 'Ràng buộc vô hình nhất', 'Cập nhật, và vì sao nó khác' là nhãn; bài nhảy từ năng lượng sang cập nhật không có đoạn nối, và bảng ngân sách (ý chốt) chỉ xuất hiện ở closing.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và thêm một heading/paragraph về bảng ngân sách trước exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Thói quen giải quyết vấn đề bằng cách thêm tài nguyên hình thành trong môi trường đám mây",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead trùng nguyên văn; realWorldExample (company 'Năng lượng là ràng buộc vô hình') chép lại sections[4] thay vì đưa ví dụ thật; closing chép application.",
+      "nguon": null,
+      "de_xuat": "Viết realWorldExample thành một thiết bị cụ thể (cảm biến, đồng hồ đeo) và để closing thêm một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "ở ngay trong thời gian dài mà hoàn toàn vốn không được khởi động lại",
+      "loai": "bien-tap",
+      "vi_sao": "Câu độn chữ cho đủ độ dài, ngữ pháp gãy ('ở ngay trong', 'hoàn toàn vốn'); tương tự quiz[2].options[1] 'và đồng thời gỡ lỗi', quiz[1].options[3] 'của chính từng cái'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Thiết bị phải chạy liên tục nhiều năm mà không được khởi động lại'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: in 100 giờ cho cả hai dòng - lệch expectedOutput, starter trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in đúng expectedOutput; 2000/(0.01*20+0.99*0.1)=6688.96 → 6689."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow cập nhật A/B với phần khởi động bất khả ghi giải thích từng bước rõ ràng và scenario nối đúng hai ý năng lượng và cập nhật.",
+  "giong_van": "Câu ngắn và quả quyết nhưng hay khái quát quá mức ('luôn', 'không chỉ số nào'), có vài phương án độn chữ, và lặp ý giữa lead, whyItMatters, closing, application."
+}

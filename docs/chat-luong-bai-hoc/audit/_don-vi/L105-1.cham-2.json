@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "freelancer-tra-loi-gop-y-kho-nghe-cua-khach",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 2, "T5": 3, "T6": 2},
+    "total": 68.75,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng, mọi khoá đáp án khớp lời giải, có quy trình tách cảm xúc/yêu cầu/chỗ mơ hồ kèm bước đối chiếu với tin gốc, cùng aiLab và scenario bám mạch; nhưng cả bài chỉ có một heading, khối list lặp lại khối flow, ý lặp giữa nhiều trường. Một số phương án nhiễu bị độn chữ máy móc và không tự nhiên ('cho đỡ phải chờ đợi lâu', 'như nhiều người vẫn làm quen tay' xuất hiện hai lần)."
+  }
+]

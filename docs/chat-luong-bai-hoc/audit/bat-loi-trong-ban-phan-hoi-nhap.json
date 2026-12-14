@@ -1,0 +1,93 @@
+{
+  "slug": "bat-loi-trong-ban-phan-hoi-nhap",
+  "id": 2067,
+  "unit": "L088-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Nhờ AI viết lại cả bản mới hoàn toàn cho khỏi sót lỗi",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections[4].steps[3].detail) cho phép đúng việc này: \"Nếu cần, nhờ AI viết lại rồi soát lại từ đầu.\" Người học bám bài có thể bảo vệ phương án; chỉ cụm \"cho khỏi sót lỗi\" làm nó sai, và quiz không dạy rõ điểm phân biệt.",
+      "nguon": null,
+      "de_xuat": "Viết rõ hơn cái sai trong phương án: \"Nhờ AI viết lại cả bản mới rồi nói luôn, vì bản mới sẽ không còn lỗi\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Lỗi chính tả trong câu chữ của AI",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi đã nói sẵn \"bạn chưa từng nói vậy\", nên đáp án chỉ diễn lại câu hỏi; ba nhiễu (chính tả, giọng, độ dài) không ai chọn - câu thành câu cho điểm. quiz[0] cũng tương tự: một câu tính cách giữa ba câu sự việc, chỉ hỏi nhận diện.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[1] thành câu chẩn đoán: đưa một bản nháp và danh sách điều đã đưa AI, hỏi câu nào là chi tiết AI tự thêm; nhiễu là câu nghe như suy diễn nhưng thật ra có trong đầu vào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai loại câu cần gạch",
+      "loai": "bien-tap",
+      "vi_sao": "Heading và keyTakeaways[1] nói hai loại, nhưng list sections[5], flow steps[2] và bài tập spotError đều có ba loại (tính cách, chi tiết tự thêm, lời hứa); lời hứa lúc thì bị gộp vào \"chi tiết chưa đưa\", lúc là loại riêng.",
+      "nguon": null,
+      "de_xuat": "Thống nhất ba loại câu cần gạch ở heading, paragraph và keyTakeaways.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "AI viết chúng vì chúng nghe hợp với một bản phản hồi, không phải vì chúng đúng.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao AI tự thêm chi tiết (mô hình sinh văn bản hợp lý theo khuôn, lấp chỗ trống để \"đủ ý\") chỉ được nêu một câu; không có khối nào nói khi nào dễ xảy ra nhất (đầu vào ít, yêu cầu \"viết đầy đủ\") hay cách giảm nó ngay trong prompt.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph: giải thích ngắn cơ chế, và thêm cách phòng trong prompt (\"chỉ dùng các sự việc tôi liệt kê, không thêm\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Chữ chỉ tính cách: thiếu, lười, chưa nghiêm túc, không tâm huyết.",
+      "loai": "bien-tap",
+      "vi_sao": "flow → list → comparison liền nhau không có đoạn nối (luật hình dạng 1); comparison chỉ lặp lại ví dụ đã có trong practicePrompt và spotError.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 comparison bằng paragraph nói vì sao mỗi loại chữ trong list nguy hiểm khi nói ra miệng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Soát bản phản hồi nháp cho Mai",
+      "loai": "su-pham",
+      "vi_sao": "Bài trước (phan-hoi-thang-ma-khong-gay, sections[10]) đã có đúng bài tập spotError này với cùng hai loại lỗi (kết luận tính cách, \"nhiều đồng nghiệp\" tự thêm) và quiz[2] cùng ý \"đọc lại và gạch\"; bài này thêm được ít ngoài loại lời hứa.",
+      "nguon": null,
+      "de_xuat": "Tăng độ khó so với bài trước: lỗi tinh vi hơn (con số bị AI làm tròn sai, sự việc đúng nhưng đổi ngữ cảnh, giọng mỉa mai ngầm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Đọc từng câu; chỉ giữ điều bạn dám đứng tên.",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm \"dám đứng tên\" lặp ở diagram[3], quiz[4], keyTakeaways[4], application và closing; closing chép lại keyTakeaways thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing nêu một hệ quả mới, ví dụ vì sao câu mượt nhất thường là câu cần soát nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu hỏi đối chiếu \"điều này tôi đã nói với AI hay AI tự thêm?\" là một thao tác cụ thể, dùng được ngay, và scenario cho thấy hậu quả của việc nhờ AI viết lại mà không soát.",
+  "giong_van": "Rõ, câu ngắn, ẩn dụ thư ký soạn thư hợp; nhưng bài theo đúng khuôn của bài trước và lặp ý giữa các trường."
+}

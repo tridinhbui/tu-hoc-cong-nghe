@@ -1,0 +1,25 @@
+{
+  "unit": "L130-2",
+  "claims": [
+    {
+      "slug": "thu-bao-tu-he-thong-gom-lai-mot-cho",
+      "where": "sections[3].text",
+      "quote": "Mỗi thông báo làm bạn nhìn sang hộp thư, đọc hai dòng, rồi mất mấy phút để quay lại việc cũ.",
+      "claim": "Sau một gián đoạn (thông báo), người làm việc mất một khoảng thời gian (\"mấy phút\") để quay lại việc đang làm.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.ics.uci.edu/~gmark/CHI2005.pdf",
+          "trich": "it took an average length of time of 25 min. 26 sec"
+        },
+        {
+          "url": "https://www.ics.uci.edu/~gmark/CHI2005.pdf",
+          "trich": "resuming work after an interruption involves a cognitive cost to reorient"
+        }
+      ],
+      "de_xuat": "Giữ nguyên. Câu không nêu con số cụ thể nên không bắt buộc dẫn nguồn. Nếu muốn dẫn, ghi đúng: Mark, Gonzalez & Harris (CHI 2005) quan sát 24 nhân viên, việc bị gián đoạn được quay lại trung bình sau khoảng 25 phút (cùng ngày), xen giữa trung bình 2,26 việc khác. Không dùng con số phổ biến '23 phút 15 giây' vì nó không có trong bài báo này.",
+      "ghi_chu": "Đã mở trực tiếp bài báo gốc 'No Task Left Behind? Examining the Nature of Fragmented Work' (Mark, Gonzalez, Harris, CHI 2005). Con số 25 phút 26 giây (sd = 54 phút 48 giây) là thời gian trôi qua trước khi quay lại việc bị gián đoạn trong cùng ngày, không phải chi phí định hướng lại của mỗi thông báo; độ lệch chuẩn lớn. 'Mấy phút' trong bài là cách nói thận trọng, nhất quán về chiều với nghiên cứu (nghiên cứu cho thấy có thể còn lâu hơn). Con số 2 phút trong quiz[4] đã được ghi rõ là số liệu minh hoạ. Hết ngân sách WebSearch ở lượt này nên không tra thêm nguồn thứ hai (vd. CHI 2008 'The cost of interrupted work')."
+    }
+  ]
+}

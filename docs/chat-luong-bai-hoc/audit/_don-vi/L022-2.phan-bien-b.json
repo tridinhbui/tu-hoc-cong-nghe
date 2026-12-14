@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "nguoi-dung-va-quyen-truy-cap-tep",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tình huống là tệp chay.sh vừa viết, chính lời giải nói tệp 'chưa có quyền thực thi, thiếu chữ x', tức mode kiểu 644 không có bit x nào. Khi đó kernel không cho cả root exec, nên sudo ./chay.sh cũng thất bại chứ không 'che được triệu chứng'. Lời buộc đúng về kỹ thuật. Đáp án được khoá (chmod +x) vẫn đúng và phương án sudo vẫn sai, chỉ có lý do nêu cho phương án sudo là sai. Thân bài còn củng cố cùng hiểu lầm khi nói root 'không bị bất kỳ luật quyền nào chặn lại'. Hạ xuống Medium vì điểm số không bị chấm sai, đây là lời giải của câu luyện tập (dạng hình thành), nhưng nó dạy sai mô hình 'sudo vượt qua mọi thứ'.",
+    "bang_chung": "https://man7.org/linux/man-pages/man7/path_resolution.7.html: CAP_DAC_OVERRIDE 'grants execute permission only when at least one of the file's three execute permission bits is set'. Đã tạo chay.sh mode -rw-r--r-- trong scratchpad; sudo -n đòi mật khẩu trước nên không quan sát trực tiếp được thông báo lỗi của sudo trên máy này. Không xác minh riêng được hành vi của macOS/XNU; phần bằng chứng là theo tài liệu Linux."
+  }
+]

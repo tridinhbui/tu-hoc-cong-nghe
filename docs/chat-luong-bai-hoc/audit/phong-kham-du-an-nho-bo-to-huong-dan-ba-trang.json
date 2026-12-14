@@ -1,0 +1,117 @@
+{
+  "slug": "phong-kham-du-an-nho-bo-to-huong-dan-ba-trang",
+  "id": 2189,
+  "unit": "L100-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[0]",
+      "quote": "Nhãn bản nháp, người duyệt và ngày duyệt",
+      "loai": "su-pham",
+      "vi_sao": "Bài tự mâu thuẫn về việc tờ IN RA có còn nhãn nháp hay không. Câu mở đầu hỏi 'Trước khi in, điều gì bắt buộc phải có trên mỗi tờ?' và khoá đáp án có 'Nhãn bản nháp'; subtitle, keyTakeaways[0] ('Mỗi tờ ghi 'bản nháp chờ duyệt', người duyệt và ngày duyệt.'), realWorldExample và application cũng để dòng 'Bản nháp chờ duyệt - người duyệt: ... - ngày: ...' nằm trên tờ được in. Trong khi đó sections[7].steps[4].detail nói 'Chỉ sau đó bạn bỏ nhãn nháp và in.', sections[6].left.text nói 'Bỏ nhãn nháp chỉ sau khi người duyệt đồng ý', và quiz[0].explanation nói 'người bệnh chỉ nên nhận tờ đã bỏ nhãn'. Người học làm theo câu mở đầu/keyTakeaways sẽ phát cho người bệnh một tờ vừa ghi 'bản nháp chờ duyệt' vừa có tên người duyệt - đúng loại tờ mà phần còn lại của bài bảo không được phát.",
+      "nguon": null,
+      "de_xuat": "Tách hai trạng thái cho nhất quán ở mọi trường: bản nháp mang nhãn 'Bản nháp chờ duyệt'; bản in mang dòng 'Đã duyệt: <tên>, <ngày>' và không còn chữ 'nháp'. Viết lại đáp án câu mở đầu thành kiểu 'Tên người duyệt và ngày duyệt (nhãn nháp đã được bỏ)' hoặc đổi câu hỏi thành 'Trước khi gửi duyệt'; sửa keyTakeaways[0], subtitle, realWorldExample, application theo cùng quy ước.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Cần hoá đơn: báo với quầy khi thanh toán.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là đầu ra 'đúng' mẫu của aiLab, nhưng nó tự thêm điều kiện thời điểm 'khi thanh toán' mà nguồn không có (nguồn: 'Xuất hoá đơn khi khách yêu cầu tại quầy.'). Bài dạy đúng kỹ năng bắt chữ AI tự thêm, rồi trình bày một bản có chữ AI tự thêm làm mẫu tốt; người học đối chiếu kỹ sẽ thấy mẫu tốt không qua được chính phép đối chiếu của bài.",
+      "nguon": null,
+      "de_xuat": "Sửa dòng mẫu thành 'Cần hoá đơn: báo với quầy để được xuất.' hoặc chép sát nguồn; có thể biến chính chỗ lệch này thành một câu hỏi tìm lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bạn không cần biết chi tiết chuyên môn, chỉ cần xin đúng nguồn và đúng người duyệt.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn văn xuôi duy nhất chỉ liệt kê nguồn của ba tờ. Cơ chế thật của bài - vì sao AI thêm chi tiết nghe hợp lý ('đầy đủ' mời AI bịa), đối chiếu từng dòng làm thế nào, ngày duyệt dùng để quản lý phiên bản ra sao khi quy định đổi - chỉ được nêu rải rác trong feedback của aiLab, flow.detail và callout, không được giải thích nối nhau. Heading 'ba người có thể duyệt' cũng không được thân bài triển khai: không tờ nào được gắn với một người duyệt cụ thể.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này (không thêm khối): một đoạn 'Vì sao AI thêm dòng lạ', một đoạn 'Đối chiếu là gạch từng dòng với nguồn', một đoạn 'Ngày duyệt là số phiên bản', và nói rõ ai duyệt tờ nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Tờ 1: giấy tờ cần mang, nguồn là danh sách chính thức.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba ý đầu của list chép lại đúng ba câu đầu của paragraph ngay trên; hai ý cuối lặp keyTakeaways[0] và sẽ còn lặp ở flow. Khối list không thêm thông tin nào.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list này bằng một paragraph mang phần cơ chế đối chiếu, hoặc đổi thành bảng ba tờ × nguồn × người duyệt cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Lỗi chính tả nên chỉ cần sửa lại chữ cho đúng",
+      "loai": "quiz",
+      "vi_sao": "Gọi một hình thức thanh toán bị bịa là 'lỗi chính tả' không phải sai lầm người học thật sự mắc; cùng với 'Thông tin phụ nên có hay không cũng không sao', câu này chỉ còn hai phương án đáng cân nhắc (AGENTS.md luật 3, 4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Giữ lại nhưng thêm chú thích \"tuỳ thời điểm\" để khách tự hỏi quầy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Để tờ đủ dài cho đầy một trang giấy khổ A4 chuẩn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, bị loại ngay; 'Để tránh phải ghi tên người duyệt' (options[3]) cũng không ai bảo vệ. Câu còn lại một lựa chọn thật giữa đáp án và 'Để người bệnh biết tờ mới in hôm nay'. Toàn bộ quiz đều hỏi nhận biết, không câu nào bắt người học chẩn đoán một tờ cụ thể (ví dụ đọc một tờ mẫu và chỉ ra dòng không có trong nguồn).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật như 'Để tờ tự hết hiệu lực sau một năm kể từ ngày đó'; thêm ít nhất một câu đưa nguyên văn nguồn và tờ nháp, hỏi dòng nào phải xoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Bộ ba tờ đáng tin nhờ nguồn, nhãn nháp và tên người duyệt.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea ('Bộ tờ đáng tin nhờ nguồn chính thức, nhãn duyệt và người chịu trách nhiệm.') và ý cuối của whyItMatters; closing không thêm góc nhìn mới (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc khác, ví dụ: tờ đẹp nhưng chưa duyệt là rủi ro vì người bệnh tin nó như lời phòng khám.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].parts[2].options[0].text",
+      "quote": "Ghi ở đầu tờ: 'Bản nháp chờ duyệt - người duyệt: ..., ngày: ...'.",
+      "loai": "bien-tap",
+      "vi_sao": "aiLab và flow đặt nhãn ở đầu tờ, còn application.message bảo ghi 'ở chân mỗi tờ'. Lệch nhỏ nhưng cùng loại với mâu thuẫn chính về nhãn.",
+      "nguon": null,
+      "de_xuat": "Chốt một vị trí (đầu tờ dễ thấy hơn) và dùng thống nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "Xuất hoá đơn khi khách yêu cầu tại quầy.",
+      "loai": "thoi-diem",
+      "vi_sao": "Nguồn mẫu của phòng khám trình bày việc xuất hoá đơn chỉ khi khách yêu cầu như một chính sách bình thường. Theo quy định hoá đơn điện tử ở Việt Nam (Nghị định 123/2020 và sửa đổi năm 2025), người bán thường phải lập hoá đơn cho mỗi lần cung cấp dịch vụ, không phụ thuộc khách có yêu cầu. Đây là nguồn hư cấu chứ không phải khẳng định bài dạy, nên chỉ ghi Low, nhưng nó có thể dạy ngầm một chính sách không hợp lệ.",
+      "nguon": null,
+      "de_xuat": "Tra quy định hiện hành; nếu đúng là bắt buộc, đổi nguồn mẫu thành 'Hoá đơn điện tử gửi qua email/số điện thoại khách cung cấp tại quầy'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Xuất hoá đơn khi khách yêu cầu tại quầy. — Theo quy định hoá đơn điện tử hiện hành (11/2026), phòng khám có được chỉ xuất hoá đơn khi khách yêu cầu không, hay phải lập hoá đơn cho mọi lần thu tiền dịch vụ?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ gắn chặt với việc thật ở quầy: aiLab có nguyên văn nguồn và cho thấy AI bịa thẻ, ví điện tử, trả góp khi thiếu nguồn, còn scenario cho thấy hậu quả cụ thể của việc in trước duyệt sau.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên và dễ đọc cho người không chuyên, nhưng bài chỉ có một heading, phép so sánh biên lai có chữ ký thủ quỹ nằm trong feynman bị gập vào 'Học sâu hơn', và cùng một ý (nguồn + nhãn + người duyệt) lặp lại ở paragraph, list, keyTakeaways, summary và closing."
+}

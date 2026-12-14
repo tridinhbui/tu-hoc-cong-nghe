@@ -1,0 +1,133 @@
+{
+ "slug": "ky-thuat-giai-doan-dau-khoi-nghiep",
+ "id": 803,
+ "unit": "L038-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 3,
+  "T3": 2,
+  "T4": 3,
+  "T5": 1,
+  "T6": 3
+ },
+ "total": 58.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[2].explanation",
+   "quote": "Ba yếu tố kia đều làm tình hình xấu hơn và đều là hệ quả của yếu tố đầu.",
+   "loai": "quiz",
+   "vi_sao": "Lời giải gọi phương án theo vị trí ('yếu tố đầu'), mà quiz bị balanceLessonQuizzes đảo: hiện options[0] là 'Số lượng nợ tích luỹ quá lớn', đáp án ở index 1. Người học đọc thành 'ba yếu tố kia là hệ quả của số lượng nợ quá lớn' - ngược ý. Ngoài ra lời giải tự nhận các nhiễu 'đều làm tình hình xấu hơn' cho một câu hỏi không giới hạn.",
+   "nguon": null,
+   "de_xuat": "Thay 'yếu tố đầu' bằng 'việc không ghi lại khoản vay'.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[1]",
+   "quote": "Vì nó ảnh hưởng tới nhiều phần của hệ thống hơn",
+   "loai": "quiz",
+   "vi_sao": "Đây là một lý do đúng và chuẩn vì sao nợ ở mô hình dữ liệu đắt (mọi truy vấn, API, báo cáo đều phụ thuộc vào schema); câu hỏi 'Vì sao...' không giới hạn và lời giải không bác nó. Người hiểu bài bảo vệ được phương án này - nhiễu cũng đúng.",
+   "nguon": null,
+   "de_xuat": "Thay bằng một hiểu lầm thật (vd. 'Vì cơ sở dữ liệu chạy chậm hơn mã ứng dụng') hoặc hỏi 'lý do bài nêu là chính'.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[12].nodes.ghi.text",
+   "quote": "danh sách cố định, sẽ hỏng khi quá một nghìn người dùng đồng thời",
+   "loai": "ky-thuat",
+   "vi_sao": "Một danh sách gợi ý cố định (hard-code) là phần rẻ nhất về tính toán - nó không chậm đi theo số người dùng đồng thời. Điều kiện trả nợ được bài thưởng là kết cục 'good' (và nút 'nho' nói 'danh sách cố định làm hệ thống chậm') dạy một quan hệ nhân quả sai. Nợ thật của danh sách cố định là không cá nhân hoá, hoặc hỏng khi danh mục đổi.",
+   "nguon": null,
+   "de_xuat": "Đổi điều kiện thành điều danh sách cố định thật sự làm hỏng (vd. 'khi danh mục vượt 200 sản phẩm hoặc khi cần gợi ý theo từng người').",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[3]",
+   "quote": "4 lần, vì tháng cuối thường được dành để hoàn thiện chứ không để thử thêm lần nữa",
+   "loai": "dap-an",
+   "vi_sao": "Lý do đi kèm không sinh ra con số: dành tháng cuối để hoàn thiện thì còn 2 lần (8 − 5 − 1), không phải 4. Tương tự options[2] '5 lần, vì phần dựng nền cũng tính là những vòng thử' - nếu dựng nền cũng tính là thử thì ra 8 (5 + 3), không phải 5. Hai nhiễu không phải sai lầm nào người học thật mắc (AGENTS.md luật 3).",
+   "nguon": null,
+   "de_xuat": "Viết lại: '2 lần (= 8 − 5 − 1, chừa tháng cuối để hoàn thiện)' và '8 lần (= 8 ÷ 1, quên trừ thời gian dựng nền)'; options[1] '8' trần cũng cần kèm phép tính.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "openingOptions[1]",
+   "quote": "Càng nhiều càng tốt",
+   "loai": "quiz",
+   "vi_sao": "Phương án 19 ký tự cạnh các phương án 50–90 ký tự; cùng mẫu lặp ở mọi câu quiz (quiz[0].options[1] 'Số người trong đội', quiz[1].options[1], quiz[2].options[0], quiz[3].options[1], quiz[4].options[1]) - mỗi câu có đúng một nhiễu cụt ngắn, vi phạm luật 6 (độ dài ±20%) và dễ bị loại ngay.",
+   "nguon": null,
+   "de_xuat": "Viết dài các nhiễu ngắn bằng chính sai lầm sinh ra chúng, vd. 'Càng nhiều càng tốt, vì kiểm thử viết sớm thì rẻ hơn viết sau'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[12].nodes.tat.text",
+   "quote": "Sửa nó cần một cuộc di trú, một khoảng ngừng và một phương án quay lui",
+   "loai": "bien-tap",
+   "vi_sao": "'di trú' và 'phương án quay lui' là dịch tự chế cho migration và rollback, không lần nào kèm thuật ngữ gốc; 'nợ kỹ thuật' cũng không kèm technical debt. Người học sẽ không nhận ra các từ này trong tài liệu và công cụ thật.",
+   "nguon": null,
+   "de_xuat": "Ghi 'di trú dữ liệu (migration)', 'phương án rollback', 'nợ kỹ thuật (technical debt)' ở lần đầu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Một đội ba người dành sáu tháng dựng nền tảng đầy đủ trước khi phát hành",
+   "loai": "su-pham",
+   "vi_sao": "Ví dụ ẩn danh, không phần mềm thật; bài cũng không cho thấy một ghi chú nợ kỹ thuật cụ thể trông thế nào (TODO, ADR, issue) dù đó là hành động chính được dạy.",
+   "nguon": null,
+   "de_xuat": "Thêm một ví dụ ghi chú nợ thật (một dòng TODO kèm điều kiện, hoặc một issue) trong khối code/paragraph.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].explanation",
+   "quote": "áp mức cao cho tất cả thì hết thời gian trước khi tìm ra thứ ai cần",
+   "loai": "bien-tap",
+   "vi_sao": "Gần như chép nguyên sections[5]; quiz[3].explanation chép callout sections[8]; closing lines[0] trùng keyTakeaways[0]; summary.keyIdea trùng lead. Các trường không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Dùng explanation để giải thích vì sao các nhiễu sai thay vì chép thân bài.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[11].items[1]",
+   "quote": "Đội vượt quá năm người, nên trí nhớ chung không còn thay được tài liệu",
+   "loai": "ky-thuat",
+   "vi_sao": "Các ngưỡng (năm người, hai tháng, một nghìn người dùng) được trình bày như quy tắc mà không nói là kinh nghiệm minh hoạ.",
+   "nguon": null,
+   "de_xuat": "Nói rõ đây là ngưỡng minh hoạ và cái cần quan sát là gì.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "title",
+   "quote": "Chuyên Đề Masterclass 3: Kỹ thuật ở giai đoạn đầu",
+   "loai": "bien-tap",
+   "vi_sao": "Viết hoa 'Chuyên Đề' không nhất quán với hai bài cùng chuỗi ('Chuyên đề Masterclass 1/2').",
+   "nguon": null,
+   "de_xuat": "Sửa thành 'Chuyên đề'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Heading nối thành một lập luận (ràng buộc đổi → tách phần chắc/phần dò → nợ có ghi chép → khi nào đổi cách làm) và callout về nợ ở tầng dữ liệu giải thích được vì sao.",
+ "giong_van": "Tiếng Việt tự nhiên, câu có chủ ngữ rõ; nhưng thuật ngữ migration/rollback bị dịch tự chế và nhiều trường chép lại thân bài."
+}

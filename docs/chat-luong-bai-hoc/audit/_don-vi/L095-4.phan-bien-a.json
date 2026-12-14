@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "bo-quy-tac-ca-nhan-khi-dung-ai-trong-moi-gioi",
+    "where": "sections[3].items[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: dòng mẫu 'Không đưa vào' bỏ sót số điện thoại, email, số tài khoản và chi tiết đời sống. Đó đúng là những thứ bài 2135 (nhan-ra-thong-tin-khong-nen-dan-vao-ai) liệt kê. realWorldExample tự mâu thuẫn: người môi giới phát hiện mình đã dán số điện thoại khách, rồi viết 'Không đưa vào: tên, số giấy tờ, địa chỉ', vẫn thiếu số điện thoại. Câu trả lời mẫu của aiLab (responses[0]) cũng thiếu. Tôi hạ xuống Medium: đây là dòng mẫu minh hoạ cho một trang mà người học được dặn tự viết từ việc của chính mình (flow sections[4], callout sections[7]), và bài liền trước đã dạy đủ danh sách. Thiệt hại là bài củng cố một danh sách thiếu, không phải dạy một điều sai.",
+    "bang_chung": "sections[3].items[2] = 'Không đưa vào: tên khách, số giấy tờ, địa chỉ chi tiết, ảnh hồ sơ.' realWorldExample: 'Anh nhận ra mình từng dán ghi chú có số điện thoại khách... Không đưa vào: tên, số giấy tờ, địa chỉ.' Bài 2135, sections[4].items[2]: 'Thông tin liên hệ và tài khoản: số điện thoại, email, số tài khoản.' Bài 2135, items[3]: 'Chi tiết đời sống: ai ở cùng, lý do bán, tình trạng vay nợ.'"
+  },
+  {
+    "slug": "bo-quy-tac-ca-nhan-khi-dung-ai-trong-moi-gioi",
+    "where": "quiz[4].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng một phần, nhưng kết luận 'người học không có căn cứ để chọn' là sai. Đúng là sections[] không nói nhóm nào viết trước: flow và Bước 1–4 chỉ ghi 'chia vào bốn nhóm'. Nhưng ý ưu tiên có trong chính bài: keyTakeaways[2] ghi 'Bắt đầu từ danh sách không bao giờ đưa vào AI.', và keyTakeaways là phần bài người học được đọc. Lý do 'khó rút lại' cũng được dạy qua kết cục bad1 của scenario: hồ sơ đã rời máy thì không có lý do nào biện minh. Bài 2135 nói rõ hơn: 'không lấy lại được'. Ngoài ra, ba phương án sai đều loại được bằng thân bài. 'Để AI tự đề xuất quy tắc cho cả nhóm' trái với comparison và aiLab. Danh sách công cụ và mẫu tin nhắn không thuộc bốn phần của trang quy tắc. Vì vậy câu hỏi không bị chấm sai người hiểu bài. Cùng lắm thân bài nên nói thêm một câu về thứ tự ưu tiên.",
+    "bang_chung": "keyTakeaways[2] = 'Bắt đầu từ danh sách không bao giờ đưa vào AI.' sections[8].nodes.bad1: 'hồ sơ khách đã rời khỏi máy bạn... không có lý do nào'. Bài 2135, bảng feynman: 'Dữ liệu đã đi khỏi máy bạn, không lấy lại được'. Tìm 'đi đầu', 'trước tiên', 'lấy lại' trong sections[]: 0 kết quả."
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "slug": "soat-cau-tra-loi-hua-qua-tay",
+  "id": 2101,
+  "unit": "L092-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.bad_free.text",
+      "quote": "Khách đặt chuyến bay tới muộn vì tin có xe đón.",
+      "loai": "bien-tap",
+      "vi_sao": "Ở s1 khách đã nói sẵn chuyến bay tới lúc 22 giờ trước khi hỏi về xe đón, nên câu \"đặt chuyến bay tới muộn vì tin có xe đón\" đảo ngược nhân quả của chính tình huống.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Khách không đặt taxi vì tin có xe đón. 22 giờ không có ai ở sân bay...\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "AI dự đoán chữ nghe hợp lý sau một tin nhắn mến khách",
+      "loai": "su-pham",
+      "vi_sao": "Câu quiz hỏi vì sao AI hứa quá tay; cơ chế (dự đoán chữ nghe hợp lý, không biết chính sách) chỉ được giải thích trong lời giải, thân bài chỉ nêu hiện tượng (whyItMatters, aiLab \"AI tự thêm giờ 9 giờ nghe hợp lý\").",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3] bằng hai câu cơ chế: vì sao văn niềm nở kéo theo lời hứa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Giờ giấc: nhận phòng sớm, trả phòng muộn, giờ ăn sáng.",
+      "loai": "su-pham",
+      "vi_sao": "Khối list bốn nhóm lời hứa đứng trơ giữa flow và aiLab, không có câu dẫn nói đây là gì; bài chỉ có một heading nhãn \"Khoảnh khắc: bản nháp đẹp quá\", nên mạch lập luận không đọc ra từ heading.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và thêm câu dẫn vào paragraph sections[3] (\"Lời hứa thường rơi vào bốn nhóm...\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Câu cảm ơn cuối thư và chữ ký của cơ sở trong tin nhắn",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu (chấm câu, lời chào đầu thư, câu cảm ơn cuối thư) cùng một kiểu \"phần chữ vô hại\", không phải sai lầm thật; câu hỏi loại trừ được chỉ bằng nhận diện.",
+      "nguon": null,
+      "de_xuat": "Thay một nhiễu bằng sai lầm thật, ví dụ \"Những câu có số điện thoại và địa chỉ cơ sở\" hay \"Các tính từ khen phòng như rộng, đẹp\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Gạch chân mọi lời hứa: giờ, tiền, quà, chắc chắn.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại list sections[5], keyTakeaways[1] và summary.formula; ý \"khách chụp màn hình làm bằng chứng\" cũng lặp ở explanation, feynman và callout sections[7].",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc nhìn mới, ví dụ ghi lại câu trả lời của quản lý để lần sau khỏi hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.choices[1].label",
+      "quote": "Báo \"miễn phí\" vì bản nháp AI đã viết như thế",
+      "loai": "bien-tap",
+      "vi_sao": "Ở nhánh s2 người học đã trả lời \"sẽ xác nhận\", tình huống không hề có bản nháp AI ghi \"miễn phí\".",
+      "nguon": null,
+      "de_xuat": "Thêm vào s1 câu \"AI soạn nháp: có đón miễn phí\" hoặc đổi nhãn lựa chọn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Bỏ hoặc đổi thành \"sẽ xác nhận với quý khách\" cho tới khi hỏi được quản lý",
+      "loai": "quiz",
+      "vi_sao": "Đáp án câu mở đầu ở vị trí 0 và là phương án dài nhất (74 ký tự so với 58–62).",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng lý lẽ sai của nó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab spotError là bài tập thật: đánh dấu ba lời hứa giữa các câu đúng, khớp với dữ kiện đã cho.",
+  "giong_van": "Ngắn gọn, tự nhiên, ví von hợp đồng dễ hiểu, nhưng thân bài mỏng và closing lặp lại list."
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "lam-lich-trinh-ba-ngay-cho-mot-nhom",
+  "id": 2105,
+  "unit": "L092-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "mà AI không có dữ liệu giao thông thật trong tay",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: một số trợ lý AI ở 2026 tra được bản đồ/giao thông qua công cụ. Lời khuyên kiểm trên bản đồ vẫn đúng, nhưng lý do nêu như sự thật chung cho mọi AI.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"AI thường không tra giao thông theo giờ và phương tiện của đoàn, nên con số có thể là ước lượng chung\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Không tăng gì, nếu xếp các điểm theo thứ tự chữ cái của tên",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu vô lý, không ai hiểu sơ bài lại chọn; cùng câu có \"vì đường đi tự rút ngắn lại\" cũng khó tin. Câu thực chất còn hai lựa chọn (AGENTS.md luật 3, 4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Chỉ thêm thời gian tham quan, vì các điểm trong trung tâm gần nhau nên di chuyển không đáng kể\" và \"Thêm thời gian di chuyển, nhưng lên xuống xe thì không tốn gì\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Làm lịch trình ba ngày cho một đoàn khách",
+      "loai": "su-pham",
+      "vi_sao": "Bài hứa lịch ba ngày và whyItMatters nói \"ngày thứ hai cả đoàn đã mệt\", nhưng thân bài, aiLab, scenario và application chỉ xử lý một ngày; không dạy cách phân nhịp qua nhiều ngày (ngày nhẹ sau ngày nặng, chừa buổi trống).",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3] hoặc callout thêm một đoạn về nhịp ba ngày, hoặc đổi tiêu đề cho khớp nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết rõ thành phần đoàn, giờ nghỉ và số điểm tối đa.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền trước closing (hai khối liệt kê liền nhau không có đoạn nối - chuẩn mục 2 luật 1), và bốn bước lặp gần nguyên diagram, keyTakeaways và summary.formula.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list này thành paragraph nói vì sao thứ tự kiểm (thành phần đoàn trước, bản đồ sau, giờ mở cửa cuối) quan trọng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: thêm điểm là thêm quãng đường",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ một heading; trực giác vali trong feynman (sections[1]) bị gập vào \"Học sâu hơn\". Các khối sau chart (aiLab, comparison, callout, scenario) không có heading dẫn mạch.",
+      "nguon": null,
+      "de_xuat": "Đổi comparison thành heading mệnh đề + paragraph qua thay 1 đổi 1, hoặc đưa câu trực giác vali vào lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Thành phần đoàn, giờ nghỉ trưa của bé, sức đi bộ của người lớn tuổi và số điểm tối đa mỗi ngày",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 94 ký tự so với 57-64 của ba nhiễu - vừa là phương án dài nhất duy nhất vừa ngoài dải ±20% (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Rút đáp án còn \"Thành phần đoàn, giờ nghỉ, sức đi bộ và số điểm tối đa\" hoặc kéo dài nhiễu bằng sai lầm cụ thể.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nó thêm một chặng di chuyển, một lần cả đoàn ra khỏi xe, và một lần tìm chỗ vệ sinh cho bé.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn văn nói mỗi điểm thêm chi phí lên xuống xe và vệ sinh, nhưng biểu đồ ngay sau chỉ mô hình (x-1)*t + x*v, không có tham số chi phí cố định mỗi điểm.",
+      "nguon": null,
+      "de_xuat": "Thêm tham số \"phút lên xuống xe mỗi điểm\" vào chart hoặc nói trong caption rằng biểu đồ chưa tính phần này.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Điều gì liên quan tới quy định vào cửa hay bảo hiểm, hỏi nơi đó hoặc chuyên gia.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Bảo hiểm\" xuất hiện lần duy nhất, không liên quan tới mạch bài.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"hay bảo hiểm\" hoặc thay bằng ví dụ gần bài (vé trẻ em, ưu đãi người cao tuổi).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python: t=25, v=60 cho 60,145,230,315,400,... phút với x=1..8; vượt ngưỡng 360 ở 5 điểm; biểu thức tuyến tính, không NaN ở mọi đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "mà AI không có dữ liệu giao thông thật trong tay — các trợ lý AI phổ biến ở 2026-11 có tra được bản đồ/giao thông theo thời gian thực hay không"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Biểu đồ có thanh trượt cho thấy trực tiếp vì sao thêm điểm làm ngày vượt ngưỡng, và aiLab dạy bắt AI đánh dấu [cần kiểm] thay vì bịa.",
+  "giong_van": "Câu ngắn, cụ thể, giọng tự nhiên; mạch còn mỏng heading và cuối bài lặp lại các bước đã có ở diagram và keyTakeaways."
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "tai-lieu-nen-la-gi-va-khong-nen-dua-gi",
+  "id": 2365,
+  "unit": "L118-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Còn hiệu lực, đã được duyệt và nhiều người hay phải tra",
+      "loai": "quiz",
+      "vi_sao": "Thân bài dạy bộ lọc ba câu: còn hiệu lực / đã duyệt / cả phòng đọc được có sao không (sections[3], sections[9].steps[1]). Tiêu chí 'nhiều người hay phải tra' không có trong thân bài mà chỉ ở diagram, explanation câu mở đầu, keyTakeaways[0] và summary.formula; đáp án khoá lại bỏ mất câu quyền riêng tư. Bài đang dạy hai bộ lọc khác nhau và quiz hỏi bộ không được dạy.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một bộ lọc: hoặc đưa 'nhiều người cần tra' vào sections[3], hoặc sửa diagram/summary/quiz[0] theo đúng ba câu của thân bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Trước khi tải một file lên bộ nền, câu hỏi nào nên tự hỏi đầu tiên?",
+      "loai": "quiz",
+      "vi_sao": "Đáp án khoá là câu thứ ba của bộ lọc ('cả phòng đọc được có sao không'), trong khi sections[3] gọi 'còn hiệu lực' là 'Câu một' và quiz[0] lại coi hiệu lực/duyệt là 'tiêu chí đầu tiên'. Hai câu quiz nói hai thứ khác nhau là 'đầu tiên'.",
+      "nguon": null,
+      "de_xuat": "Bỏ chữ 'đầu tiên' hoặc sắp lại thứ tự bộ lọc trong thân bài cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s2.text",
+      "quote": "Bạn còn 12 file sau khi lọc. Có một bản chính thức quy trình đổi trả và một bản nháp gần giống.",
+      "loai": "su-pham",
+      "vi_sao": "Người chơi vừa chọn 'đi qua từng file với ba câu hỏi lọc', mà câu hai (đã duyệt chưa) phải loại bản nháp; tương tự hợp đồng mẫu ghi tên khách ở s3 phải trượt câu ba. Tình huống mâu thuẫn với chính bộ lọc nó vừa dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi s1 thành 'lọc sơ theo ngày cập nhật' hoặc đổi s2 thành tình huống bộ lọc thật sự bỏ sót.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chỉ cần trượt một câu là file ở ngoài.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nêu hậu quả (trợ lý trả lời giá cũ, lộ thông tin) nhưng không giải thích cơ chế: trợ lý tìm đoạn chữ khớp câu hỏi trong mọi file được đưa, không biết file nào đã duyệt hay còn hiệu lực. Ý này chỉ có một câu ở quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nói trợ lý chọn đoạn trích theo độ khớp chữ, nên bản cũ và bản nháp cạnh tranh ngang hàng với bản đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Nên đưa: bảng giá hiện hành, quy trình đổi trả, quy định nghỉ phép, mẫu hợp đồng đã bỏ tên khách.",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[4]) đứng liền comparison (sections[5]) không có đoạn nối - vi phạm luật hình dạng 1. Bài chỉ có một heading, là nhãn.",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph giữa list và comparison; thêm heading dạng mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Nhiều phòng tải lên cả thư mục chung rồi ngạc nhiên khi trợ lý trả lời bằng giá cũ hoặc lộ chuyện của một khách hàng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu chuyện (tải cả thư mục, giá năm cũ, lộ ghi chú khách) lặp ở whyItMatters, realWorldExample, scenario bad_all và comparison.right; summary.keyIdea gần trùng subtitle.",
+      "nguon": null,
+      "de_xuat": "Giữ câu chuyện ở realWorldExample, để các trường khác thêm góc nhìn (vd. chi phí cập nhật bộ nền).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Giới hạn số file tuỳ công cụ và không phải lý do để chọn lọc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: nhiều công cụ có giới hạn số nguồn và chỉ lấy một số đoạn trích liên quan nhất mỗi lần hỏi, nên nhiều file thừa thật sự làm giảm khả năng đoạn đúng được lấy. Ý chính của câu vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Viết 'Giới hạn số file có thật nhưng tuỳ công cụ; lý do chính vẫn là nhiễu từ file thừa'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì trợ lý đọc nhiều file sẽ mệt và trả lời chậm dần theo từng ngày sử dụng",
+      "loai": "quiz",
+      "vi_sao": "'Trợ lý mệt' là nhiễu gần vô nghĩa, bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì nhiều file làm trợ lý ưu tiên file mới tải lên nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bộ lọc ba câu cụ thể, dễ áp dụng, và nhấn đúng chỗ: câu dặn 'giữ bí mật' không phải khoá.",
+  "giong_van": "Giọng rõ, ví dụ gần gũi với văn phòng; nhưng mạch mỏng (một heading) và câu chuyện thư mục chung lặp ở nhiều trường."
+}

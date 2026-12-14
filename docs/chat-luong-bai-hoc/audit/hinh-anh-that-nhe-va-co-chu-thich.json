@@ -1,0 +1,134 @@
+{
+  "slug": "hinh-anh-that-nhe-va-co-chu-thich",
+  "id": 2533,
+  "unit": "L135-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Ảnh hàng chục MB là dấu hiệu cần thu nhỏ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngưỡng 'hàng chục MB' ngầm bảo ảnh 3-6 MB là ổn, trong khi chính bài (câu mở đầu 5 MB, tình huống 6 MB, practicePrompt 6 MB) coi những ảnh đó là quá nặng; với trang web, ảnh vài trăm KB đã là lớn. Người học làm theo bước này sẽ bỏ qua việc thu nhỏ ảnh điện thoại thông thường.",
+      "nguon": null,
+      "de_xuat": "Đổi thành ngưỡng nhất quán với bài, ví dụ: ảnh trên khoảng 300-500 KB đã đáng thu nhỏ; ảnh vài MB chắc chắn cần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "mỗi tấm vài chục megabyte",
+      "loai": "ky-thuat",
+      "vi_sao": "Ảnh JPEG/HEIC điện thoại phổ biến thường vài MB (chính bài dùng 4-6 MB); vài chục MB chỉ gặp ở chế độ RAW/độ phân giải tối đa. Con số phóng đại và lệch với các ví dụ trong bài.",
+      "nguon": null,
+      "de_xuat": "Viết 'mỗi tấm vài megabyte' cho khớp các ví dụ 4-6 MB.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[2].detail",
+      "quote": "Bạn có thể nhờ AI hướng dẫn cách làm bằng công cụ có sẵn trên máy.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa dạy 'thu nhỏ' nhưng thân bài không giải thích cơ chế: giảm số điểm ảnh (kích thước) khác giảm chất lượng nén, định dạng nào nhẹ hơn, cỡ đích bao nhiêu. Việc chính của bài bị đẩy sang AI.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn: kích thước điểm ảnh vừa khung (vd. rộng 1200-1600 px) + nén chất lượng ~75-80% thường đưa ảnh 5 MB xuống vài trăm KB; nêu vì sao hai thao tác giảm dung lượng theo hai cách khác nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "ba thuộc tính này không nằm trong bài nhưng là cách giữ trang không giật khi ảnh về",
+      "loai": "su-pham",
+      "vi_sao": "Khối sim yêu cầu loading=\"lazy\", width, height mà thân bài không dạy; tự thừa nhận điều đó thay vì dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vài câu về lazy loading và width/height (giữ chỗ, tránh giật bố cục) vào thân bài ở vị trí sau khối thực hành đầu tiên, hoặc bỏ yêu cầu khỏi task.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Chú thích thay thế (mô tả ảnh) dùng để làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise JavaScript dò alt) nhưng không câu quiz nào đọc mã/dự đoán đầu ra; hai câu (quiz[0], quiz[2]) chỉ hỏi định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu đọc mã: cho một thẻ <img src=\"a.jpg\" data-alt=\"x\"> và hỏi mã khởi đầu in gì, vì sao sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Chọn ba ảnh, mỗi ảnh một việc riêng.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước lặp gần nguyên khối flow sections[5] và diagram; cùng một quy trình xuất hiện ba lần.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc biến nó thành checklist có số đo cụ thể (ngưỡng KB, độ rộng px) để thêm thông tin.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].text",
+      "quote": "Soát nhanh chú thích thay thế của từng ảnh",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có hai heading; đọc riêng heading không ra mạch lập luận (vấn đề -> đo -> thu nhỏ -> mô tả).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần đo thời gian tải và phần viết alt, ví dụ 'Byte trên mạng là bit: nhân 8 rồi mới chia'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: cô Lan bán hoa",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn 'Tình huống minh hoạ' lặp ở cả company và đầu description.",
+      "nguon": null,
+      "de_xuat": "Bỏ cụm lặp ở đầu description.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng như thiết kế: in ok cho 7/8 ảnh, chỉ bắt cua-tiem.jpg, nên trượt."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra khớp đúng expectedOutput 8 dòng."
+    },
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*photos*8/speed hữu hạn ở mọi biên (speed>=1)."
+    },
+    {
+      "where": "quiz[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 4 MB*8=32 Mb / 4 Mbps = 8 s; các nhiễu 16, 1, 4 giây khớp phép tính ghi kèm. Tình huống: 36 MB->72 s, 18 MB->36 s ở 4 Mbps đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "mỗi tấm vài chục megabyte — dung lượng ảnh điện thoại phổ biến năm 2026 (JPEG/HEIC chế độ mặc định) là bao nhiêu?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép tính thời gian tải nhất quán giữa câu mở đầu, quiz, chart và tình huống, cộng bài tập dò alt có bẫy thật (data-alt, tên tệp chứa chữ alt).",
+  "giong_van": "Câu ngắn, dễ hiểu cho người mới, nhưng ít heading và quy trình bốn bước bị lặp ở flow, list và diagram."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-quy-trinh-di-cong-tac-mot-ngay-tren-dien-thoai",
+    "where": "practicePrompt.question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Ba phương án nhiễu gọi tên đúng phần việc mà chính bài giao cho AI: flow bước 5 'AI nháp ba câu', bước 4 'Đưa ghi chú cho AI', bước 1 'Nhờ AI gợi ý thêm câu hỏi'. Việc đọc lại hay đối chiếu là một hành động riêng của người dùng nằm sau phần AI làm, nên 'nháp thư' tự nó vẫn giao trọn cho AI được. Bước 3 'Xác nhận bằng cách viết' là bước duy nhất trong flow mà AI không có vai trò nào ('Viết số lượng, ngày, giá ra cho khách xem và gật'), và lời giải nêu đúng ranh giới đó: AI không thay được việc giữa hai người, còn ba việc kia là việc chữ AI làm được nếu có người đọc lại. Đáp án được khoá vì vậy là lựa chọn đúng nhất một cách rõ ràng. Quiz[3] và scenario bad3 phạt việc GỬI mà không đọc, không phạt việc để AI nháp. Phần đúng của lời buộc: cách đặt câu 'KHÔNG nên giao hoàn toàn' lỏng hơn ý định là 'AI không thể làm thay', nên người học cố tình bắt bẻ có thể cãi về nhiễu. Đây là chuyện câu chữ mức Low, chưa phải câu hỏi có hai đáp án đúng.",
+    "bang_chung": "lib/lessons-data/du-an-quy-trinh-di-cong-tac-mot-ngay-tren-dien-thoai.json: flow bước 3 'Viết số lượng, ngày, giá ra cho khách xem và gật' (không có AI); bước 5 'AI nháp ba câu từ danh sách đã đối chiếu. Bạn đọc lại...'; lời giải practicePrompt 'Xác nhận với khách là việc giữa hai người, AI không thể thay.'"
+  }
+]

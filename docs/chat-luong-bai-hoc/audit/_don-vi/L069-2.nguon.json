@@ -1,0 +1,52 @@
+{
+  "unit": "L069-2",
+  "claims": [
+    {
+      "slug": "chon-mau-trong-kiem-thu",
+      "where": "sections[8].text (cũng ở quiz[4].explanation, quiz[4].options[2], keyTakeaways[4])",
+      "quote": "Kỹ thuật phủ theo CẶP dựa trên một quan sát thực nghiệm: phần lớn lỗi tổ hợp phát sinh từ tương tác giữa hai tham số",
+      "claim": "Phủ theo cặp dựa trên quan sát thực nghiệm rằng phần lớn lỗi tổ hợp phát sinh từ tương tác giữa hai tham số.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://csrc.nist.gov/projects/automated-combinatorial-testing-for-software",
+          "trich": "most software bugs and failures are caused by one or two parameters"
+        }
+      ],
+      "de_xuat": "Giữ ý, chỉnh cho khớp nguồn: 'phần lớn lỗi do một hoặc hai tham số gây ra, càng ít lỗi cần từ ba tham số trở lên (NIST, Kuhn và cộng sự)'. Phủ theo cặp bắt được cả lỗi một tham số lẫn lỗi tương tác hai tham số.",
+      "ghi_chu": "Trang dự án NIST ACTS quy kết quan sát này cho nghiên cứu NIST 1999-2004. Bài nói 'hai tham số' là hẹp hơn nguồn (nguồn nói một hoặc hai) nhưng không sai về hướng. Phần 'đưa xuống hàng chục' không được kiểm ở đây."
+    },
+    {
+      "slug": "ba-tuyen-phong-ve-trong-chat-luong",
+      "where": "sections[4].text (cũng ở explanation và quiz[0].question)",
+      "quote": "Đây là kiểu hỏng phổ biến nhất. Chất lượng thành việc của người khác",
+      "claim": "Hiểu tuyến một là một đội khác là kiểu hỏng phổ biến nhất của mô hình ba tuyến.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không có nguồn định lượng nào được tìm thấy cho chữ 'phổ biến nhất'. Đổi thành 'một kiểu hỏng thường gặp' hoặc dẫn nguồn khảo sát cụ thể; quiz[0].question cũng nên bỏ 'phổ biến nhất'.",
+      "ghi_chu": "Hạn mức WebSearch của lượt đã hết nên không tra rộng được. Trang 2020 của IIA đã mở không nói gì về kiểu hỏng. Đây là nhận định kinh nghiệm, không hạ thành sai."
+    },
+    {
+      "slug": "ba-tuyen-phong-ve-trong-chat-luong",
+      "where": "title (và toàn bài dùng 'ba tuyến phòng vệ'; bài không ghi tên IIA)",
+      "quote": "Kiểm thử, Bài 6: Ba tuyến phòng vệ - ai chịu trách nhiệm gì",
+      "claim": "Mô hình 'ba tuyến phòng vệ' (IIA) là tên gọi/nội dung hiện hành.",
+      "ket_luan": "het-han",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.theiia.org/en/content/position-papers/2020/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense/",
+          "trich": "a fresh look at the familiar Three Lines of Defense"
+        },
+        {
+          "url": "https://www.theiia.org/en/content/position-papers/2020/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense/",
+          "trich": "This document has been superseded."
+        }
+      ],
+      "de_xuat": "Nếu bài dẫn nguồn IIA: gọi là 'Mô hình Ba tuyến' (IIA Three Lines Model, 2020, bỏ chữ 'phòng vệ'), ghi rõ bài đang mượn mô hình quản trị rủi ro áp vào chất lượng phần mềm, và trỏ tới Statement of Position mới của IIA thay cho position paper 2020 đã bị thay thế.",
+      "ghi_chu": "Tên 'Three Lines of Defense' là cách gọi cũ. Từ 2020 IIA đổi thành Three Lines Model. Trang paper 2020 (cập nhật 9/2024 theo glossary Global Internal Audit Standards) ghi đã bị thay bằng một Statement of Position mới; không lấy được URL/ngày của văn bản mới. Bài hiện không dẫn IIA nên người học không làm sai, chỉ dùng tên cũ. Ngoài phạm vi nhưng đáng xem: sections[9] để trưởng kiểm toán nội bộ báo cáo cho 'bạn' (lãnh đạo bộ phận), trong khi mô hình 2020 nhấn mạnh kiểm toán nội bộ chịu trách nhiệm trước cơ quan quản trị - chưa kiểm."
+    }
+  ]
+}

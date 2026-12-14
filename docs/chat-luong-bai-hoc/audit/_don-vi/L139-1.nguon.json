@@ -1,0 +1,25 @@
+{
+  "unit": "L139-1",
+  "claims": [
+    {
+      "slug": "ai-sua-loi-nay-lai-hong-cho-khac",
+      "where": "sections[6].segments[4].error (aiLab spotError 'Soát bản sửa AI đề xuất'); cùng ý ở quiz[4].explanation",
+      "quote": "Đây là lời khẳng định, không phải kết quả kiểm. AI không chạy file của bạn và không thể biết điều đó.",
+      "claim": "AI (trợ lý sửa công thức bảng tính) không chạy/không mở file của người dùng nên không thể kiểm chứng phần khác không bị ảnh hưởng.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://support.microsoft.com/en-us/office/get-started-with-copilot-in-excel-d7110502-0334-4b4f-a175-a73abdfc118a",
+          "trich": "can analyze your workbook data and provide insights; apply formulas across multiple sheets"
+        },
+        {
+          "url": "https://support.google.com/docs/answer/14218565",
+          "trich": "Summarize this spreadsheet; use the Insert option to add it"
+        }
+      ],
+      "de_xuat": "Thu hẹp câu cho đúng ngữ cảnh: 'Câu này là lời khẳng định, không phải kết quả kiểm. Kể cả khi AI đọc được file, nó không thấy các báo cáo hay bảng khác đang tham chiếu tới cột này.' Hoặc nói rõ tình huống là chatbot ngoài bảng tính (bạn dán công thức vào khung chat). Không cần sửa đáp án quiz[4]; chỉ chỉnh explanation 'AI không chạy file của bạn' theo cùng hướng.",
+      "ghi_chu": "Trợ lý gắn trong bảng tính hiện đọc dữ liệu workbook và ghi công thức trực tiếp (Copilot in Excel có chế độ sửa workbook; Gemini in Sheets tóm tắt, phân tích, chèn công thức), và bảng tính tự tính lại sau khi ghi. Nên câu tuyệt đối 'AI không chạy file của bạn' không còn đúng với các trợ lý này. Nửa sau ('không thể biết' phần khác không bị ảnh hưởng) vẫn đứng được: các trang chính thức không nói trợ lý kiểm các tệp/báo cáo bên ngoài tham chiếu tới file, và lời 'không bị ảnh hưởng' vẫn là khẳng định chứ không phải kết quả kiểm. Bài học chính (tự thử lại) vẫn đúng, nên mức Medium. Hạn chế: hết lượt WebSearch ngay lần đầu; hai trang trên được mở trực tiếp bằng WebFetch, trích dẫn lấy từ tóm tắt trang do công cụ trả về. Không xác minh được riêng tình trạng Agent Mode hay Python trong Excel."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "slug": "xay-dung-ngan-sach-doanh-nghiep",
+  "id": 1202,
+  "unit": "L047-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Dung lượng đi từ 2,2TB tháng đầu tới 4,4TB tháng mười hai, trung bình 3,3TB. 3,3 nhân 20 nhân 12 ra khoảng 792",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải tính theo mốc 2,2→4,4TB và ra 792, nhưng đáp án được khoá là 744 (mốc 2,0→4,2TB: 20×(24+0,2×66)=744) và nhiễu '1.008 đô' cũng dùng mốc tháng 12 = 4,2TB. Người theo đúng cách tính của lời giải ra 792 - không có trong bốn phương án; câu 'khoảng 744-792 tuỳ mốc' không nói mốc nào sinh ra 744. Bản EN đã sửa thành 790/1.056 nên hai bản lệch nhau.",
+      "nguon": null,
+      "de_xuat": "Chọn một mốc và dùng nhất quán: hoặc giữ 744 và viết lời giải theo 2,0→4,2TB (trung bình 3,1TB), hoặc đổi đáp án thành ~792 và nhiễu thành 1.056 như bản EN.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba hành vi kia đều xảy ra và đều là phản ứng hợp lý. Hành vi đầu là hành vi ít ai lường trước",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu cũng là hành vi thật do ngân sách chặt lưu trữ gây ra, trong khi câu hỏi chỉ hỏi 'dẫn tới hành vi gì' - nên nhiễu cũng đúng. Thêm nữa 'Hành vi đầu' là tham chiếu vị trí: sau khi cân bằng, phương án đầu là 'Đội chuyển dữ liệu sang loại lưu trữ rẻ hơn', không phải đáp án (chỉ số 1).",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'hành vi nào ít ai lường trước vì trông như một lựa chọn kỹ thuật', và bỏ 'Hành vi đầu', gọi tên hành vi 'tính lại thay vì lưu kết quả'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options",
+      "quote": "Vì con số năm ngoái đã lạc hậu",
+      "loai": "quiz",
+      "vi_sao": "Cả năm câu quiz cùng một khuôn: hai nhiễu dài ~85-95 ký tự, một nhiễu ngắn ~30 ký tự, đáp án là phương án ngắn thứ hai. Loại hai phương án dài là còn 50/50; vi phạm luật 6 (±20%).",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu ngắn thành sai lầm có lập luận và rút nhiễu dài về cùng dải độ dài với đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[0]",
+      "quote": "Theo lượng dùng: tính toán, truyền dữ liệu, lời gọi dịch vụ ngoài. Dự trù bằng đơn giá nhân lượng",
+      "loai": "ky-thuat",
+      "vi_sao": "Ba loại dòng bỏ sót nhóm cam kết cố định (reserved instance/savings plan, giấy phép, hợp đồng hỗ trợ, thuê bao SaaS theo ghế) - thường là phần lớn của hoá đơn và không 'đơn giá nhân lượng'. Mô hình đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm loại dòng thứ tư 'cam kết cố định' hoặc một câu nói rõ ba loại là giản lược và cam kết dài hạn được lập riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Từ kế hoạch sản phẩm, vì tính năng mới là thứ quyết định phần lớn chi phí phát sinh",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nói 'Ba cách kia đều bắt đầu từ một con số tổng và chia xuống', nhưng phương án này không bắt đầu từ con số tổng; và bước 'Nhân với lượng việc dự kiến' trong chính sơ đồ của bài cần kế hoạch sản phẩm. Nhiễu đúng một phần, lời giải bác nó bằng lý do không áp được.",
+      "nguon": null,
+      "de_xuat": "Lời giải nói riêng vì sao kế hoạch sản phẩm là đầu vào cho lượng việc chứ không phải điểm xuất phát.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Chia cho đơn vị việc",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm 'đơn vị việc' (chi phí mỗi yêu cầu, mỗi người dùng hoạt động...) là trục của bài và của quiz[0], nhưng thân bài không có ví dụ nào chọn đơn vị việc hay tính đơn giá × lượng; cơ chế chỉ được nêu ở sơ đồ và câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph với ví dụ số: hoá đơn tính toán 30 triệu / 6 triệu yêu cầu = 5 đồng mỗi yêu cầu, rồi nhân với lượng dự kiến.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba loại dòng trong một bản ngân sách hạ tầng",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ có hai heading cho cả bài; callout 'Ngân sách là một quyết định kiến trúc' và comparison 'Lập từ đại lượng / Lập từ tổng' nằm dưới heading 'Dự trù bằng khoảng' dù không nói về khoảng. Đọc riêng heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho callout kiến trúc và chuyển comparison lên gần ý 'lập từ đại lượng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Bắt đầu từ đại lượng đo được, không từ con số năm ngoái.",
+      "loai": "bien-tap",
+      "vi_sao": "closing gần trùng nguyên văn keyTakeaways[0] và closing[1] gần trùng keyTakeaways[3]; cùng ý còn lặp ở comparison, explanation câu mở đầu và quiz[0].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới thay vì chép keyTakeaways.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.a.text",
+      "quote": "Cuối năm lưu trữ chạm gần gấp đôi dự trù vì dữ liệu chồng lên nhau.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tình huống không cho dung lượng hiện tại (chỉ cho chi phí 4 triệu/tháng và +200 GB/tháng) nên không suy ra được 'gần gấp đôi'; với đơn giá cỡ 0,02 USD/GB, 4 triệu là vài TB và +200 GB/tháng không làm chi phí gấp đôi trong năm.",
+      "nguon": null,
+      "de_xuat": "Cho dung lượng hiện tại trong đề, hoặc bỏ 'gần gấp đôi' thay bằng 'vượt dự trù'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Because when the figure diverges you can trace what caused the divergence, which is the only thing that improves next year's estimate",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN khoá đúng vị trí nhưng đáp án EN dài gấp đôi bản Việt và thêm một khẳng định mới; thành phương án dài nhất duy nhất (mẹo độ dài). Tương tự quiz[2].options[0].",
+      "nguon": null,
+      "de_xuat": "Dịch sát bản Việt ngắn; chạy audit:lessons:en.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 48/48/48 USD - trượt đúng như mong đợi."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 48 / 312 / 228 USD, khớp expectedOutput; tính tay 4×78=312, 4×57=228."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "them*gia*x và gia*them*x*(x+1)/2 đúng là tích luỹ của hai cách lập; không NaN ở hai đầu."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại: mốc 2,0→4,2TB = 744; mốc 2,2→4,4TB = 792; 480=2×240, 528=2,2×240, 1.008=4,2×240."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế dòng lưu trữ cộng dồn được dạy bằng lời, bài tập chạy được và biểu đồ chỉnh tham số cùng chỉ một điều.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng người làm nghề; nhưng ít heading và closing chép lại keyTakeaways."
+}

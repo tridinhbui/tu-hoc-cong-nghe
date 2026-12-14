@@ -1,0 +1,158 @@
+{
+  "slug": "kieu-du-lieu-co-ban",
+  "id": 3,
+  "unit": "L001-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "en:quiz[2].options[1]",
+      "quote": "You declare a variable's type up front when you create it in the program",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Việt khoá correct = 1 vào \"Bạn tự gọi lệnh đổi giá trị từ kiểu này sang kiểu khác, thay vì để ngôn ngữ tự đoán\". Ở bản EN, phần tử 1 là bản chép gần nguyên văn của phần tử 0 (\"You declare a variable's type up front at the moment you create it in the program\"); đáp án đúng không có ở đâu trong bốn phương án. Người đọc tiếng Anh hiểu bài sẽ không chọn được câu đúng, và câu được chấm đúng là một nhiễu.",
+      "nguon": null,
+      "de_xuat": "Sửa en:quiz[2].options[1] thành \"You call the conversion from one type to another yourself, instead of letting the language guess\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].caption",
+      "quote": "Đó là lý do phải tự đổi kiểu, đừng để ngôn ngữ đoán.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong đoạn mã Python này không có ngôn ngữ nào \"đoán\": tuoi_nhap + \"1\" là hai chuỗi, phép + nối đúng như định nghĩa. Chuyển kiểu ngầm định (callout sections[5], quiz[2].explanation) là hành vi của JavaScript (\"25\" + 1 ra \"251\"); Python từ chối hẳn: \"25\" + 1 ném TypeError can only concatenate str (not \"int\") to str (đã chạy). Bài không phân biệt hai trường hợp, nên người học Python có thể chờ một kết quả lặng lẽ sai mà thực tế là lỗi.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout: \"Python từ chối cộng chuỗi với số và báo TypeError; JavaScript thì tự đổi số thành chuỗi và nối, ra \\\"251\\\" mà không báo gì.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].left.text",
+      "quote": "Kiểu được kiểm tra trước khi chạy, nên lỗi kiểu bị bắt ngay lúc dịch.",
+      "loai": "su-pham",
+      "vi_sao": "Khối comparison tĩnh/động đứng ngay sau list sections[9] (hai khối liệt kê liền nhau, không đoạn nối - chuẩn mục 2 luật 1) và nằm dưới heading \"Cái bẫy thứ hai: số thực không chính xác\", không liên quan tới số thực. Kiểu tĩnh/động chỉ được nêu, không giải thích cơ chế hay nối với ví dụ \"25\" + \"1\".",
+      "nguon": null,
+      "de_xuat": "Thay sections[9] (list) bằng paragraph chứa ba ý của nó, hoặc làm giàu sections[10] để nối với bẫy chuỗi: ngôn ngữ kiểu tĩnh bắt \"25\" + 1 lúc dịch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].starter",
+      "quote": "gia_ao = \"200\"\ngia_quan = \"150\"",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập qua được bằng cách xoá dấu ngoặc kép ở dòng 1-2 (gia_ao = 200) mà không dùng int() - đã chạy, in \"Tổng: 350\". Nhiệm vụ nói giá trị đọc từ tệp nên không được sửa, nhưng bộ chấm theo đầu ra không phân biệt được.",
+      "nguon": null,
+      "de_xuat": "Cho giá trị đến từ một chuỗi người học không sửa, ví dụ dong = \"200,150\" rồi tách bằng split.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Kiểu luận lý chứa được những giá trị nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã chạy được nhưng không câu quiz nào đọc mã hay dự đoán đầu ra; quiz[1], quiz[2], quiz[3] là câu định nghĩa. Bài có sẵn đúng chất liệu cho một câu dự đoán (\"25\" + \"1\", int(\"hai lăm\")).",
+      "nguon": null,
+      "de_xuat": "Thay quiz[1] bằng câu có rào ```: x = \"7\"; print(x * 2) hoặc print(int(x) + int(\"3\")).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "thay vì để một giá trị kỳ lạ lan đi khắp chương trình",
+      "loai": "bien-tap",
+      "vi_sao": "Callout gần như trùng quiz[2].explanation (\"thay vì để một giá trị kỳ lạ lan sang chỗ khác\"); ý \"ô nhập liệu luôn trả về chuỗi, chương trình không báo lỗi\" lặp ở whyItMatters, explanation, realWorldExample, sections[4] và flow.",
+      "nguon": null,
+      "de_xuat": "Viết lại realWorldExample thành một trường hợp cụ thể (form tuổi cộng thành 2530) thay vì nói lại nguyên tắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[0].def",
+      "quote": "Chính xác tuyệt đối, nên dùng cho đếm và cho tiền.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với int của Python (độ chính xác tuỳ ý), nhưng số nguyên cố định độ rộng (C, Java) tràn số, và Number của JavaScript mất chính xác trên 2^53. Bài nói \"ý tưởng thì giống nhau\" giữa các ngôn ngữ mà không nêu giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm \"(trong giới hạn kích thước của kiểu)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "lưu 12500 thay vì 125,00",
+      "loai": "bien-tap",
+      "vi_sao": "Phương án đúng nói \"ví dụ đếm theo đồng\", nhưng ví dụ 125,00 → 12500 là đếm theo xu (phần trăm); tiền đồng không có phần lẻ hai chữ số. Ví dụ không khớp với chính phương án nó giải thích.",
+      "nguon": null,
+      "de_xuat": "Dùng ví dụ đô la: \"lưu 12500 xu thay vì 125,00 đô\", hoặc bỏ phần lẻ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:sections[12].steps[1].detail",
+      "quote": "tuoi_nhap = \"25\".",
+      "loai": "ban-dich",
+      "vi_sao": "Khối code EN đã đổi tên biến thành age_input, nhưng flow EN vẫn giữ tuoi_nhap và chuỗi \"hai lăm\" (steps[3]); người đọc tiếng Anh thấy hai tên khác nhau cho cùng ví dụ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành age_input và \"twenty-five\" trong en:sections[12].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In 251, 26, <class 'str'>; dòng type không có chú thích đầu ra."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In Tổng: 200150, trượt như mong đợi."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In Tổng: 350 = expectedOutput. Thử thêm: xoá dấu ngoặc kép dòng 1-2 cũng qua."
+    },
+    {
+      "where": "sections[13].segments[3].error",
+      "ket_qua": "khop",
+      "ghi_chu": "0.1 + 0.2 in 0.30000000000000004."
+    },
+    {
+      "where": "sections[12].steps[3].detail",
+      "ket_qua": "khop",
+      "ghi_chu": "int(\"hai lăm\") ném ValueError invalid literal for int()."
+    },
+    {
+      "where": "sections[5].text",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đối chứng: Python \"25\" + 1 ném TypeError; node \"25\"+1 in 251."
+    },
+    {
+      "where": "en:sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Total: 350 = expectedOutput; starter in Total: 200150."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Hai bẫy chuỗi-nhìn-như-số và số thực nhị phân được giải thích bằng cơ chế (nối chuỗi, 0,1 vô hạn tuần hoàn trong nhị phân) kèm mã có đầu ra ghi cạnh dòng và flow từng bước.",
+  "giong_van": "Heading dạng \"Cái bẫy thứ nhất/thứ hai\" dẫn lập luận, câu ngắn tự nhiên; ý về ô nhập liệu lặp ở quá nhiều trường."
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "do-hieu-qua-truoc-va-sau-co-ai",
+  "id": 2515,
+  "unit": "L133-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].text",
+      "quote": "Hãy đo xen kẽ hai cách trong cùng thời gian.",
+      "loai": "ky-thuat",
+      "vi_sao": "Callout dặn đo xen kẽ để tránh lệch theo thời điểm, nhưng mọi chỗ còn lại của bài dạy thiết kế theo khối, đúng kiểu callout cảnh báo. flow sections[7] làm 10 yêu cầu cách cũ rồi 10 yêu cầu có AI. practicePrompt lấy làm đáp án \"Lấy 20 thư liên tiếp, làm 10 thư đầu cách cũ và 10 thư sau có AI\". application còn tách sang hai ngày (\"Hôm nay ghi 5 yêu cầu đầu tiên ... Ngày mai sẽ ghi 5 yêu cầu còn lại có AI\"). Lời giải của practicePrompt nói cách chia đôi \"giữ độ khó tương đương hai bên\", nhưng chia nửa đầu và nửa sau không bảo đảm điều đó khi yêu cầu đổi theo giờ hay theo ngày. Người làm theo bài sẽ dùng đúng thiết kế mà bài vừa nói là cho kết quả \"đẹp nhưng vô nghĩa\".",
+      "nguon": null,
+      "de_xuat": "Thống nhất một thiết kế: đổi đáp án practicePrompt thành \"Lấy 20 thư liên tiếp, xen kẽ: thư lẻ làm cách cũ, thư chẵn có AI\", sửa flow và application theo cùng cách, và giữ callout làm chỗ giải thích vì sao.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Bạn có 10 thư khách hàng để đo.",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi cho sẵn 10 thư, nhưng đáp án lại lấy 20 thư. Cỡ mẫu cũng lệch giữa các trường: lead và flow nói 20 yêu cầu (10 + 10), application nói 5 + 5, còn practicePrompt nói 10 nhưng đáp án dùng 20.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành \"Bạn định đo 20 thư khách hàng\", và sửa application về 10 + 10 cho khớp với flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "nhưng lỗi tăng từ 1 lên 3",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi 1/10 lỗi so với 3/10 lỗi là một tín hiệu (quiz[4], scenario s2), rồi kết luận từ 10 thư sau khi thêm bước kiểm (node good). Kiểm định chính xác Fisher hai phía cho 1/10 so với 3/10 ra p ≈ 0,58 (tính lại bằng python3), tức chênh lệch này hoàn toàn có thể chỉ là ngẫu nhiên. Bài không nói gì về giới hạn của mẫu nhỏ, trong khi chuẩn T1 mức 4 đòi \"nói rõ giới hạn của mô hình đơn giản hoá\".",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: với 10 mẫu, chênh vài lỗi chỉ là tín hiệu để soát lại nguyên nhân (như ví dụ sai tên sản phẩm) chứ chưa là bằng chứng. Muốn chắc thì đo thêm hoặc xem lỗi có cùng một nguyên nhân không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].series[1].expr",
+      "quote": "after + 6 / x",
+      "loai": "ky-thuat",
+      "vi_sao": "Thanh trượt \"after\" được gắn nhãn \"Phút mỗi yêu cầu có AI, đã gồm đọc và sửa\", nhưng đường vẽ ra là after + 6/x. Với mặc định 8 phút, đường bắt đầu ở 14 phút và trung bình 10 yêu cầu là 9,76 phút chứ không phải 8. Số 6 của đường làm quen là hằng số không có thanh trượt. Người học kéo thanh trượt sẽ đọc sai con số của mình.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn param thành \"Phút mỗi yêu cầu có AI khi đã quen\", hoặc thêm param \"thêm phút lúc mới làm quen\", và nói rõ trong caption rằng đường bắt đầu cao hơn giá trị đặt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].caption",
+      "quote": "Đường 'có AI' cao hơn ở các yêu cầu đầu vì bạn còn đang làm quen, rồi thấp dần.",
+      "loai": "su-pham",
+      "vi_sao": "Chart chỉ ra hiệu ứng làm quen, nhưng quy trình đo (flow sections[7], application) lại đo đúng 10 yêu cầu có AI đầu tiên, tức đúng giai đoạn chart nói là cao bất thường. Bài không nối hai điều này: không nói nên bỏ vài yêu cầu đầu hay đo sau khi đã quen.",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow, ở bước \"10 yêu cầu làm có AI\", một câu: làm quen vài yêu cầu trước khi bắt đầu bấm giờ, hoặc ghi riêng các yêu cầu đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Chỉ tính thời gian bản nháp hiện ra và quên thời gian đọc, sửa.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"bản nháp hiện ra nhanh làm quên phần đọc và sửa\" xuất hiện ở whyItMatters, heading sections[3], paragraph sections[4], keyTakeaways[2], summary.formula, summary.commonMistake và quiz[1], gần như cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở thân bài và quiz[1], còn ở summary.commonMistake thì dùng sai lầm khác mà bài dạy, chẳng hạn chỉ đo lúc thuận lợi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì người quản lý luôn thích bảng số có nhiều cột hơn",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của quiz[2] (\"người quản lý luôn thích bảng số có nhiều cột\", \"chất lượng chỉ quan trọng với văn dài\", \"AI chạy nhanh hơn khi bạn báo số lỗi\") không phải nhầm lẫn mà người học thật hay mắc, nên câu hỏi gần như cho sẵn đáp án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ \"Vì số lỗi cho biết AI có hiểu sai yêu cầu không, còn thời gian thì đã nói đủ về hiệu quả\" hoặc \"Vì chỉ khách mới phát hiện được lỗi, nên đo thời gian là đủ cho nội bộ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 12−2−6=4, 12−6=6, 12−2=10, 2+6=8; các số khớp với chú thích phép tính."
+    },
+    {
+      "where": "sections[5].series",
+      "ket_qua": "khop",
+      "ghi_chu": "Đánh giá biểu thức bằng python3 với x=1..10, before=14, after=8: không có NaN/Infinity; đường có AI chạy từ 14 xuống 8,6, trung bình 9,76."
+    },
+    {
+      "where": "quiz[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "Kiểm định chính xác Fisher hai phía cho 1/10 so với 3/10 bằng python3 ra p ≈ 0,582."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quiz[1] dựng nhiễu từ đúng những phép trừ sai mà người học hay làm, và scenario cho thấy vì sao cột lỗi đổi kết luận của cột thời gian.",
+  "giong_van": "Rõ, câu ngắn, ví dụ cụ thể có số, nhưng cùng một ý về bản nháp lặp ở gần như mọi trường."
+}

@@ -1,0 +1,74 @@
+{
+  "unit": "L006-1",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt đã hết ngay từ truy vấn đầu tiên; mọi xác minh dưới đây dựa trên WebFetch trực tiếp tới trang chính thức đã biết (NIST, CSRC, OWASP, Verizon DBIR, F5 Labs, SANS ISC). Các khẳng định không tìm được nguồn được để chua-xac-minh, không hạ thành sai.",
+  "claims": [
+    {
+      "slug": "mo-hinh-moi-de-doa",
+      "where": "sections[4].text",
+      "quote": "Thực tế phần lớn là máy quét chạy liên tục trên toàn Internet, thử những lỗ hổng đã công bố và những mật khẩu mặc định.",
+      "claim": "Phần lớn tấn công là máy quét tự động thử lỗ hổng đã công bố và mật khẩu mặc định.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.verizon.com/business/resources/reports/dbir/", "trich": "of breaches now start with software vulnerabilities, beating stolen passwords as the top way"}
+      ],
+      "de_xuat": "Giữ ý chính nhưng bỏ lượng từ 'phần lớn' hoặc dẫn số: DBIR 2026 ghi 31% vụ rò rỉ bắt đầu từ lỗ hổng phần mềm, là đường vào hàng đầu. Ví dụ: 'Đường vào hàng đầu hiện nay là khai thác lỗ hổng đã công bố, phần nhiều do máy quét tự động'.",
+      "ghi_chu": "DBIR 2026 (dữ liệu 11/2024-10/2025) xác nhận khai thác lỗ hổng là vector hàng đầu (31%), vượt mật khẩu bị đánh cắp, nhưng 31% không phải 'phần lớn' và không đo riêng tỷ lệ do máy quét tự động. Cùng ý xuất hiện ở realWorldExample.description và practicePrompt.options[0]."
+    },
+    {
+      "slug": "mo-hinh-moi-de-doa",
+      "where": "sections[4].text",
+      "quote": "chúng tìm thấy trong vài phút sau khi một dịch vụ mới lên mạng",
+      "claim": "Máy quét tìm thấy dịch vụ mới lên mạng trong vài phút.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://isc.sans.edu/survivaltime.html", "trich": "average time between reports for an average target IP address"}
+      ],
+      "de_xuat": "Nếu không tìm được số đo honeypot/telemetry cụ thể, đổi thành 'thường chỉ trong vài phút đến vài giờ' hoặc dẫn một nghiên cứu honeypot có ngày tháng.",
+      "ghi_chu": "Trang SANS ISC định nghĩa 'survival time' nhưng không hiển thị con số trong văn bản tải được; trang honeypot Unit 42 thử mở trả 404. Không xác nhận được con số 'vài phút'. Cùng con số lặp ở sections[8].nodes.lam-lan-luot.text."
+    },
+    {
+      "slug": "xac-thuc-va-mat-khau",
+      "where": "keyTakeaways[2]",
+      "quote": "Quy tắc ký tự phức tạp và đổi định kỳ đã bị các hướng dẫn hiện đại rút lại.",
+      "claim": "Hướng dẫn hiện đại (NIST SP 800-63B-4) không còn yêu cầu quy tắc ký tự phức tạp và đổi mật khẩu định kỳ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://csrc.nist.gov/pubs/sp/800/63/b/4/final", "trich": "07/31/25: SP 800-63B-4 (Final)"},
+        {"url": "https://pages.nist.gov/800-63-4/sp800-63b.html", "trich": "Verifiers and CSPs SHALL NOT impose other composition rules"},
+        {"url": "https://pages.nist.gov/800-63-4/sp800-63b.html", "trich": "SHALL NOT require subscribers to change passwords periodically."}
+      ],
+      "de_xuat": "Có thể ghi tên nguồn trong bài: 'NIST SP 800-63B-4 (bản chính thức 7/2025) cấm áp quy tắc thành phần và cấm buộc đổi định kỳ; chỉ buộc đổi khi có dấu hiệu lộ'.",
+      "ghi_chu": "Bản 4 dùng SHALL NOT (mạnh hơn SHOULD NOT của bản 3). Cùng mục 3.1.1.2 yêu cầu buộc đổi khi có bằng chứng lộ, khớp sections[6].steps[4]. Về độ dài tối đa: NIST ghi 'SHOULD permit a maximum password length of at least 64 characters', khớp ý trong explanation/application."
+    },
+    {
+      "slug": "xac-thuc-va-mat-khau",
+      "where": "sections[2].text",
+      "quote": "Tỷ lệ trùng chỉ vài phần trăm, nhưng vài phần trăm của hàng triệu bản ghi là rất nhiều tài khoản",
+      "claim": "Tỷ lệ thành công của credential stuffing là vài phần trăm.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.f5.com/labs/articles/threat-intelligence/2021-credential-stuffing-report", "trich": "success rate of the passwords diminishes quickly as consumers reset them"}
+      ],
+      "de_xuat": "An toàn hơn: 'Tỷ lệ trùng thường rất nhỏ, khoảng dưới một tới vài phần trăm' hoặc 'một tỷ lệ nhỏ', trừ khi tìm được nguồn đo cụ thể.",
+      "ghi_chu": "Không tìm được nguồn chính thống nêu tỷ lệ; báo cáo F5 Labs 2021 và OWASP không cho con số. Các con số hay được trích trong ngành (khoảng 0,1-2%) chưa kiểm được ở lượt này, nên 'vài phần trăm' có thể hơi cao. Lặp lại ở realWorldExample.description và sections[6].steps[3].detail."
+    },
+    {
+      "slug": "xac-thuc-va-mat-khau",
+      "where": "quiz[0] (question + options[2], correct: 2)",
+      "quote": "Kịch bản chiếm tài khoản phổ biến nhất là gì? -> Mật khẩu đã lộ ở dịch vụ khác được thử lại trên dịch vụ của bạn",
+      "claim": "Credential stuffing là kịch bản chiếm tài khoản phổ biến nhất.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://community.owasp.org/attacks/Credential_stuffing", "trich": "Credential stuffing is one of the most common techniques used to take-over user accounts."},
+        {"url": "https://www.verizon.com/business/resources/reports/dbir/", "trich": "beating stolen passwords as the top way attackers get in"}
+      ],
+      "de_xuat": "Đáp án được key đúng so với ba phương án còn lại. Với câu tuyệt đối ở whyItMatters ('Cách phổ biến nhất...'), nên làm mềm thành 'Một trong những cách phổ biến nhất' cho khớp OWASP.",
+      "ghi_chu": "OWASP xác nhận 'một trong những' kỹ thuật chiếm tài khoản phổ biến nhất. Không tìm được nguồn so sánh trực tiếp với phishing năm 2026. DBIR 2026 cho thấy mật khẩu bị đánh cắp đã bị lỗ hổng phần mềm vượt qua ở cấp vụ rò rỉ tổ chức; đó là thước đo khác (breach), không trực tiếp phủ nhận ý về chiếm tài khoản người dùng, nhưng là lý do để tránh khẳng định tuyệt đối."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "ai-viet-cong-thuc-dai-doc-tung-manh-truoc-khi-tin",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: tra cứu VLOOKUP/XLOOKUP/MATCH không phân biệt hoa thường, nên 'ab-07' đã khớp 'AB-07' mà không cần UPPER; câu 'để khớp cách bảng Bang ghi mã' gán cho UPPER một vai trò nó không có. Nhưng UPPER vô hại, các bước còn lại (TRIM, VLOOKUP FALSE, IFERROR che lỗi) đều đúng, và câu chỉ mô tả sai MỤC ĐÍCH chứ không sai việc hàm làm. Hạ xuống Medium thay vì Critical. Không chạy được bảng tính (máy không có LibreOffice/thư viện công thức), nên dựa vào tài liệu chính thống.",
+    "bang_chung": "https://support.microsoft.com/en-us/office/match-function-e8dffd45-c762-47d6-bf89-533f4a37673a - 'MATCH does not distinguish between uppercase and lowercase letters when matching text values.'; https://exceljet.net/formulas/case-sensitive-lookup - 'standard lookup functions like VLOOKUP, XLOOKUP, and INDEX and MATCH are also not case-sensitive'"
+  },
+  {
+    "slug": "ai-viet-cong-thuc-dai-doc-tung-manh-truoc-khi-tin",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lỗi có thật: tình huống nói cả nhóm mã khác hoa thường 'bị tra ra Không thấy, vì công thức không xử lý chữ hoa'. VLOOKUP không phân biệt hoa thường nên khác chữ hoa không gây Không thấy; nguyên nhân thật hay gặp là dấu cách thừa hoặc ký tự lạ (Microsoft chỉ khuyên TRIM/CLEAN cho trường hợp này). Câu 'lỗi lộ ra ở mảnh thứ hai' (UPPER) cũng sai theo. Bài có ghi 'tình huống minh hoạ', nhưng đó là nói tình huống được dựng ra, không phải nói cơ chế được đơn giản hoá. Chọn High chứ không phải Critical vì bài học về phương pháp (đọc từng mảnh, thử dòng biên) vẫn đúng, chỉ có ví dụ là dạy sai một chi tiết về hàm.",
+    "bang_chung": "https://exceljet.net/formulas/case-sensitive-lookup - 'VLOOKUP, XLOOKUP, and INDEX and MATCH are also not case-sensitive'; https://support.microsoft.com/en-us/office/vlookup-function-0bbc8083-26fe-4963-8ab8-93a18ad188a1 - 'try using the CLEAN function or the TRIM function to remove trailing spaces'"
+  },
+  {
+    "slug": "ai-viet-cong-thuc-dai-doc-tung-manh-truoc-khi-tin",
+    "where": "practicePrompt.question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tiền đề tự mâu thuẫn: theo đúng đề, công thức đã có UPPER(TRIM(A2)) lại trả về Không thấy cho ' ab-07 '. Nhưng TRIM biến ' ab-07 ' thành 'ab-07', và VLOOKUP khớp chính xác không phân biệt hoa thường thì tìm thấy AB-07, nên công thức không ra Không thấy. Chính bài cũng nói vậy ở sections[7].responses[0]: với A2 = ' ab-07 ' công thức trả 'Nhóm B'. Lời giải còn nhắc lại rằng UPPER cần để khớp bảng. Hạ xuống Medium vì đáp án được chấm vẫn là phương án hợp lý nhất (TRIM là mảnh làm sạch mã), ba phương án nhiễu đều sai thật, nên người hiểu bài không bị chấm sai, chỉ bị đề làm rối.",
+    "bang_chung": "Chạy tay: TRIM(' ab-07 ')='ab-07'; UPPER='AB-07'; tra không phân biệt hoa thường thì 'ab-07' cũng khớp 'AB-07'. sections[7].responses[0].text: \"Ví dụ A2 = ' ab-07 ' ... ví dụ 'Nhóm B'\". https://support.microsoft.com/en-us/office/match-function-e8dffd45-c762-47d6-bf89-533f4a37673a - 'does not distinguish between uppercase and lowercase letters'"
+  }
+]

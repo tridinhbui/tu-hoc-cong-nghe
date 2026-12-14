@@ -1,0 +1,154 @@
+{
+  "slug": "phu-thuoc-ben-ngoai-va-cam-ket-cua-ho",
+  "id": 176,
+  "unit": "L012-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[3]",
+      "quote": "Không tính được, vì các dịch vụ có thể hỏng cùng lúc hoặc hỏng độc lập nhau",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi không nói các dịch vụ hỏng độc lập, nhưng explanation chỉ bảo vệ đáp án với điều kiện 'Nếu cả bốn đều nằm trên đường xử lý chính và hỏng độc lập với nhau'. Không có giả định đó, xác suất cả bốn cùng chạy chỉ bị chặn trong khoảng [99,6%; 99,9%] (cận dưới khi hỏng không trùng nhau, cận trên = min khi hỏng hoàn toàn trùng nhau), nên người hiểu xác suất bảo vệ được phương án này - và về mặt toán, 'trần' thật là 99,9% (openingOptions[1]).",
+      "nguon": null,
+      "de_xuat": "Đưa giả định vào câu hỏi: 'bốn dịch vụ đều nằm trên đường xử lý chính, hỏng độc lập với nhau', hoặc đổi 'trần' thành 'ước tính'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Thêm cơ chế dự phòng cho từng phụ thuộc để giảm ảnh hưởng khi chúng hỏng",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: dự phòng cho một phụ thuộc (nhà cung cấp thứ hai, dự phòng bằng bộ nhớ đệm, giảm cấp chức năng) làm tăng độ sẵn sàng của mắt xích đó, tức đổi được phép nhân - chính quiz[1].explanation của bài thừa nhận 'Thêm nhà cung cấp thứ hai cũng cải thiện được'. Lời giải chỉ bác giám sát và đàm phán, bỏ qua phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật (vd. 'Tăng số máy chủ của chính mình để bù phần phụ thuộc hỏng') hoặc nói trong lời giải vì sao dự phòng từng phụ thuộc kém hơn tách khỏi đường chính.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Độ tin cậy của bạn không cao hơn tích các cam kết mà bạn dựa vào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định chỉ đúng khi các phụ thuộc hỏng độc lập (hoặc hỏng lệch thời điểm); nếu chúng hỏng cùng lúc (cùng một vùng đám mây) thì độ sẵn sàng chung cao hơn tích, tối đa bằng cam kết thấp nhất. Giả định độc lập chỉ xuất hiện một lần ở explanation câu mở đầu; subtitle, callout, diagram, keyTakeaways và summary đều nói như quy luật cứng ('trần cứng'). Quy tắc nhân là heuristic chuẩn của SRE, nhưng giới hạn của mô hình phải được nói.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong callout: 'Phép nhân giả định các dịch vụ hỏng độc lập; khi chúng hỏng cùng lúc thì con số thật nằm giữa tích và cam kết thấp nhất - tích là ước tính thận trọng để lập kế hoạch'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Lựa chọn “Vì các dịch vụ…” mô tả đúng giả định độc lập mà phép nhân dựa vào",
+      "loai": "ky-thuat",
+      "vi_sao": "'Hỏng vào những thời điểm khác nhau' không phải giả định độc lập mà là hỏng không trùng nhau (tương quan âm); dưới giả định đó độ sẵn sàng là 1 - tổng thời gian hỏng, không phải tích. Lời giải gán sai tên khái niệm xác suất.",
+      "nguon": null,
+      "de_xuat": "Viết: 'phương án đó mô tả trường hợp các lần hỏng không trùng nhau - khi ấy con số gần với tích, nhưng nó không giải thích vì sao phải nhân'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.queue.text",
+      "quote": "Bạn cam kết đúng số bạn tự đo được, không phải số trong hợp đồng của họ.",
+      "loai": "su-pham",
+      "vi_sao": "Nút 'tốt' tự mâu thuẫn: trần 99,8% vừa tính từ chính số cam kết trong hợp đồng (99,9% 'số minh hoạ'), chưa ai đo gì; và 99,8% vẫn dưới mục tiêu 99,95% nhưng nút không nói phải hạ cam kết - trong khi nút 'lower' hạ mục tiêu lại bị chấm 'bad'. Người học có thể rút ra rằng đưa thư vào hàng đợi là đủ giữ 99,95%.",
+      "nguon": null,
+      "de_xuat": "Sửa nút 'queue': tách thư VÀ hạ cam kết về khoảng 99,8% (hoặc thấp hơn sau khi tự đo); và đổi nút 'lower' thành kết thúc trung tính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một dịch vụ gửi thư nằm trên đường xử lý chính thì mức tin cậy của nó nhân vào mức tin cậy của bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample không phải ví dụ thật và lặp gần nguyên văn sections[5].left; explanation lặp nguyên văn câu 'Đây là thứ khiến nhiều đội đặt mục tiêu cao hơn mức chuỗi phụ thuộc cho phép, và không ai nhận ra cho tới khi có người thực hiện phép tính' của sections[3], và gần trùng whyItMatters.",
+      "nguon": null,
+      "de_xuat": "Dùng một sự cố thật của một nhà cung cấp phụ thuộc phổ biến kéo theo nhiều dịch vụ khác (cần tra nguồn), và viết lại các trường lặp để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao nên tự đo độ tin cậy của các phụ thuộc?",
+      "loai": "quiz",
+      "vi_sao": "quiz[2] và quiz[3] hỏi cùng một ý (con số bạn đo khác con số hợp đồng) với lời giải gần trùng; bài có exercise Python nhưng không câu nào đọc mã/dự đoán đầu ra, và không câu nào bắt tính phép nhân.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[3] bằng câu tính: 'ba dịch vụ 99,9%, 99,5%, 99,95% trên đường chính - trần xấp xỉ bao nhiêu?' với nhiễu mang phép tính sai (lấy min, lấy trung bình, cộng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "mỗi dịch vụ cam kết chín mươi chín phẩy chín",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở đầu và các phương án viết số bằng chữ ('chín mươi chín phẩy chín', 'chín mươi chín phẩy sáu') trong khi phần còn lại dùng 99,9%; khó đọc và khó so sánh số.",
+      "nguon": null,
+      "de_xuat": "Viết bằng số: '99,9%', 'khoảng 99,6%'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Phép nhân",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn ('Phép nhân', 'Cách nâng trần', 'Con số nào đi vào phép nhân'); thuật ngữ SLA/SLO không xuất hiện dù 'cam kết'/'mục tiêu' chính là hai khái niệm đó.",
+      "nguon": null,
+      "de_xuat": "Heading thành mệnh đề (vd. 'Cam kết nhân với nhau, nên trần thấp hơn mắt xích yếu nhất'); lần đầu ghi 'cam kết (SLA)', 'mục tiêu (SLO)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Hai lựa chọn trong câu này là hai hướng thật sự đổi được phép nhân.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mơ hồ: 'hai lựa chọn' thực ra là hai vế của một phương án; đọc dễ hiểu là hai phương án.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Tách khỏi đường chính và hạ mục tiêu là hai hướng thật sự đổi được phép nhân'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 99.25% hai lần, khác expectedOutput ở dòng 2 - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[9].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng 99.25% / 99.75% / không, khớp expectedOutput."
+    },
+    {
+      "where": "openingQuestion",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 0,999^4 = 0,99601, 0,999^3 = 0,99700, 0,999^2 = 0,99800 - khớp các số 99,6 / 99,7 / 99,8 trong bài."
+    },
+    {
+      "where": "sections[10]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức 100*(a/100)^x hữu hạn trên toàn miền a 99-99,99, x 1-10."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép nhân được cụ thể hoá bằng bài tập Python, biểu đồ có thanh kéo và tình huống cho thấy đúng cơ chế tách phụ thuộc khỏi đường chính.",
+  "giong_van": "Rõ và ngắn, nhưng heading là nhãn, số viết bằng chữ ở câu mở đầu, và cùng một câu lặp nguyên văn giữa explanation, thân bài và whyItMatters."
+}

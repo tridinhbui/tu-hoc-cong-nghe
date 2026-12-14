@@ -1,0 +1,135 @@
+{
+  "slug": "chong-quen-giu-lai-thu-da-hoc",
+  "id": 1353,
+  "unit": "L022-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[1]",
+      "quote": "Vì nội dung vừa xem vẫn còn trong trí nhớ ngắn hạn nên chưa phản ánh khả năng ghi nhớ thật",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng theo chính bài: practicePrompt.explanation nói cảm giác hiểu ngay sau khi học 'được tạo ra bởi việc nội dung vẫn còn nguyên trước mắt', và sections[3] nói ôn ngay sau khi học thì 'mọi thứ còn nguyên'. Câu hỏi hỏi về 'nội dung vừa học', đúng bối cảnh mà phương án này mô tả.",
+      "nguon": null,
+      "de_xuat": "Bỏ chữ 'vừa học' khỏi câu hỏi (hỏi về đọc lại nói chung) hoặc thay nhiễu bằng một nhầm lẫn thật; explanation nói vì sao trí nhớ ngắn hạn không phải lời giải thích chính.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì khoảng nghỉ giữa các lần ôn cho não thời gian để sắp xếp lại thông tin đã tiếp nhận",
+      "loai": "quiz",
+      "vi_sao": "Đây là cách diễn đạt của giả thuyết củng cố (consolidation account), một trong các giải thích chuẩn của hiệu ứng giãn cách trong văn liệu, bên cạnh giả thuyết lấy lại ở pha học mà đáp án chọn. Người hiểu sâu bảo vệ được phương án này; lời giải không bác bỏ nó.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một nhầm lẫn thật (vd. 'vì tổng thời gian ôn dài hơn'), hoặc nói trong explanation rằng có nhiều giải thích và bài chọn cơ chế lấy lại vì nó dẫn tới hành động.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Phần lớn thứ học được rơi rụng trong vài tuần, và không ai đo phần đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Đường cong quên dốc kiểu Ebbinghaus đo trên âm tiết vô nghĩa; với tài liệu có nghĩa, tỷ lệ quên sau vài tuần phụ thuộc mạnh vào loại kiến thức và cách học. 'Phần lớn' nêu như quy luật chung không kèm điều kiện; diagram[1] lặp lại.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện ('nếu chỉ học một lần và không lấy lại') hoặc bỏ lượng từ 'phần lớn'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "cách ôn cho cảm giác dễ chịu nhất gần như luôn là cách kém hiệu quả nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức nguyên lý 'khó khăn đáng mong muốn': không phải mọi khó khăn đều có lợi, và độ khó chỉ có ích khi lần lấy lại vẫn thành công. keyTakeaways[3] lặp cùng khẳng định. Tương tự quiz[1].explanation 'phải quên đi một phần thì lần lấy lại mới có giá trị' là tuyệt đối hoá.",
+      "nguon": null,
+      "de_xuat": "Nói giới hạn: độ khó có ích khi bạn vẫn lấy lại được; quên quá nhiều thì phải học lại chứ không phải nhớ lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Cuối buổi thì thông tin còn nguyên nên việc lấy lại quá dễ để có giá trị",
+      "loai": "ky-thuat",
+      "vi_sao": "Lấy lại ngay cuối buổi vẫn có lợi so với đọc lại (kết quả chuẩn của retrieval practice); nó kém lấy lại có giãn cách chứ không 'không có giá trị'. Lời giải cũng không bác bỏ phương án 'Khi thấy đã quên nhiều thì quay lại ôn'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'ít tác dụng hơn so với để cách một khoảng', và thêm một câu về phương án chờ tới khi quên nhiều.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba cách kia đều dễ chịu hơn và đều luyện khả năng nhận ra",
+      "loai": "ky-thuat",
+      "vi_sao": "Tóm tắt bằng sơ đồ là một hoạt động sinh nội dung, không đơn thuần là nhận ra; nó kém tự nhớ lại (khi làm với tài liệu mở) nhưng gộp chung với xem video tốc độ cao là không chính xác.",
+      "nguon": null,
+      "de_xuat": "Nói rõ sơ đồ làm khi mở tài liệu vẫn để tài liệu làm hộ phần nhớ, nên kém hơn viết từ trang trắng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Ba bài của chặng này không dạy nội dung nào",
+      "loai": "bien-tap",
+      "vi_sao": "Chặng 1 có chín bài, sáu bài dạy nội dung kỹ thuật (hệ điều hành, thư mục, dòng lệnh, quyền). Đọc ở cuối Bài 9, câu này dễ hiểu là cả chặng chỉ có ba bài không nội dung.",
+      "nguon": null,
+      "de_xuat": "Gọi tên ba bài: 'Bài 1, 8 và 9 của chặng này không dạy nội dung kỹ thuật nào'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Cách ôn nào có hiệu quả cao nhất trên mỗi phút bỏ ra?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python (cộng khoảng cách vào mốc gốc thay vì mốc trước) nhưng không câu quiz nào đọc mã hay dự đoán đầu ra. Ngoài ra Bài 7 (muc-tieu-hoc-va-cach-do-tien-bo) đã dạy 'Cái bẫy của cảm giác hiểu bài' (nhận ra vs tạo ra) mà bài này dạy lại từ đầu, không nối vào.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đưa vòng lặp của starter, hỏi in ra [12, 14, 18] hay [12, 16, 24]; mở bài bằng một câu nối với Bài 7.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Lịch nhớ lại: [12, 14, 18]' - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Lịch nhớ lại: [12, 16, 24]', khớp expectedOutput."
+    },
+    {
+      "where": "en:sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Recall schedule: [12, 14, 18] - trượt."
+    },
+    {
+      "where": "en:sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput bản EN."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Phần lớn thứ học được rơi rụng trong vài tuần, và không ai đo phần đó — tỷ lệ quên sau vài tuần với tài liệu có nghĩa có thật sự là 'phần lớn' không, theo nguồn nào?",
+    "Phải quên đi một phần thì lần lấy lại mới có giá trị — văn liệu retrieval practice có ủng hộ phát biểu tuyệt đối này không, hay chỉ là giãn cách tốt hơn lấy lại ngay?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt nhận ra với nhớ lại được dựng thành cơ chế rõ, và bài tập lịch giãn cách bắt đúng lỗi cộng vào mốc gốc thay vì mốc trước.",
+  "giong_van": "Giọng tự nhiên, câu gọn, có câu sắc ('chính ba đặc điểm ấy là dấu hiệu nó đang làm đúng việc'), nhưng hay tuyệt đối hoá bằng 'gần như luôn', 'duy nhất'."
+}

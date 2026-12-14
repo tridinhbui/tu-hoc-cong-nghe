@@ -1,0 +1,100 @@
+{
+  "slug": "mini-yeu-cau-them-mot-cong-cu-moi-vao-danh-sach",
+  "id": 2691,
+  "unit": "L151-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].parts[1].options[0].text",
+      "quote": "Biên bản có tên khách hàng; tuyệt đối không dán hợp đồng, bảng giá hay thông tin cá nhân.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phương án 'good' vừa khai sẽ dán tên khách hàng vừa cấm dán 'thông tin cá nhân'; nếu khách là cá nhân thì họ tên chính là dữ liệu cá nhân, nên dòng dữ liệu tự mâu thuẫn — đúng ở bài dạy khai loại dữ liệu cho trung thực.",
+      "nguon": null,
+      "de_xuat": "Nói rõ 'tên công ty khách hàng' hoặc ghi 'có họ tên người liên hệ phía khách (dữ liệu cá nhân)', và bỏ 'thông tin cá nhân' khỏi danh sách cấm hoặc thay bằng loại cụ thể (số điện thoại, CCCD).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s2.choices[0].label",
+      "quote": "Thay tên khách bằng “Khách A, Khách B” rồi dán bản đã làm sạch, ghi chú lại trong phiếu",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhánh 'good' coi thay tên là đủ làm sạch biên bản họp khách hàng, trong khi nhánh bad_half lại nêu 'số tiền hợp đồng' cũng là thứ nhận dạng; biên bản họp thường còn số tiền, tên dự án, chức danh người dự đủ để ghép lại. Quá đơn giản hoá việc làm sạch dễ dẫn tới làm sai.",
+      "nguon": null,
+      "de_xuat": "Sửa nhãn và kết cục thành 'thay tên khách và bỏ số tiền, tên dự án nhận ra được', và cho người học thấy một chỗ dễ sót.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[3].detail",
+      "quote": "Nếu được duyệt, công cụ và điều kiện của nó được ghi vào danh sách để mọi người cùng tra.",
+      "loai": "su-pham",
+      "vi_sao": "Bài trước (danh-sach-cong-cu-duoc-duyet-ghi-nhung-gi-moi-dong) dạy mỗi dòng danh sách cần người chịu trách nhiệm và ngày xem lại, nhưng phiếu năm dòng của bài này không thu hai thông tin đó, nên bước 'vào danh sách' không nối được bằng nội dung với bài trước.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: người duyệt sẽ cần thêm người phụ trách và ngày xem lại khi ghi dòng vào danh sách, hoặc đưa 'ai chịu trách nhiệm' vào phiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[4]",
+      "quote": "Dòng 5 - Điều chưa biết: câu hỏi còn trống, đã hỏi ai, hẹn khi nào.",
+      "loai": "su-pham",
+      "vi_sao": "Năm dòng được liệt kê không kèm lý do từng dòng; quiz[3] chấm 'vì sao phiếu nên có dòng điều tôi chưa biết' nhưng thân bài hiển thị không nói lý do (người duyệt thấy chỗ cần hỏi, có thể duyệt có điều kiện) — chỉ có ở lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Sau list, thêm một paragraph giải thích mỗi dòng giúp người duyệt quyết định điều gì, nhất là dòng dữ liệu và dòng chưa biết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm dòng của một phiếu",
+      "loai": "bien-tap",
+      "vi_sao": "Một heading duy nhất và là nhãn, không phải mệnh đề; flow, aiLab, scenario không có heading dẫn, đọc heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề (ví dụ 'Phiếu trả lời trước câu người duyệt sẽ hỏi') và thêm heading trước flow kiểu 'Duyệt có điều kiện là kết quả thường gặp nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Năm dòng ngắn: việc cụ thể, dữ liệu, nguồn, điều chưa biết.",
+      "loai": "bien-tap",
+      "vi_sao": "Nói 'năm dòng' nhưng chỉ kể bốn (thiếu dòng Công cụ); summary.formula cũng chỉ có bốn thành phần, lệch với list và keyTakeaways[0].",
+      "nguon": null,
+      "de_xuat": "Kể đủ năm, hoặc viết lại closing thành một góc nhìn mới thay vì liệt kê.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "“phạm vi dùng” là việc cụ thể bạn sẽ làm bằng công cụ này",
+      "loai": "bien-tap",
+      "vi_sao": "Định nghĩa thuật ngữ 'phạm vi dùng' nhưng phiếu, quiz và các khối sau đều gọi là 'việc cụ thể'; thuật ngữ được giới thiệu rồi không dùng lại.",
+      "nguon": null,
+      "de_xuat": "Bỏ thuật ngữ hoặc dùng nhất quán một tên cho dòng 2.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab cho thấy rõ AI tự điền 'rủi ro thấp' và 'tuân thủ tiêu chuẩn cao' khi thiếu dữ kiện, và scenario dạy tuân theo điều kiện duyệt thay vì lách.",
+  "giong_van": "Câu ngắn, cụ thể, tự nhiên; thân bài mỏng (một heading nhãn, list năm dòng không có đoạn giải thích) nên đọc giống hướng dẫn điền mẫu hơn là lập luận."
+}

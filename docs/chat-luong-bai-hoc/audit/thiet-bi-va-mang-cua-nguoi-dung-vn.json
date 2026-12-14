@@ -1,0 +1,181 @@
+{
+  "slug": "thiet-bi-va-mang-cua-nguoi-dung-vn",
+  "id": 1456,
+  "unit": "L062-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Máy phổ biến nhất trong số các thiết bị mà người dùng hiện tại đang sử dụng",
+      "loai": "quiz",
+      "vi_sao": "Bài liền trước dạy dùng phân bố thiết bị của chính người dùng thay cho số chung; theo đó máy phổ biến nhất trong tập người dùng là lựa chọn bảo vệ được, có khi tốt hơn 'một máy tầm trung mua ngoài'. Lời giải không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành sai lầm thật (vd. máy của người dùng nhiều tiền nhất) hoặc chấp nhận nó và đổi câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Mất mạng hẳn thì phần lớn sản phẩm xử lý đúng vì đó là trường hợp ai cũng nghĩ tới.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bác 'mất mạng hẳn' - một phương án không có trong bốn lựa chọn - và không bác ba nhiễu thật; options[0] (mạng di động đông người giờ cao điểm) chính là một trường hợp mạng chậm và chập chờn.",
+      "nguon": null,
+      "de_xuat": "Đưa 'mất mạng hẳn' thành một nhiễu và bỏ các nhiễu trùng nghĩa với đáp án.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba giải pháp kia đều đúng và đều tác động lên phần nhỏ hơn.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba nhiễu đều đúng trong khi câu hỏi 'ảnh hưởng tới thiết kế thế nào' không giới hạn 'lớn nhất'.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'khoản nào tốn dữ liệu nhiều nhất' hoặc viết lại nhiễu thành sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Ảnh và video tải tự động là khoản tốn dữ liệu lớn nhất và thường không cần thiết",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không dạy về dung lượng dữ liệu di động, ảnh chưa cuộn tới hay tải khi sắp hiển thị; ý này chỉ có ở quiz và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài về ảnh tải tự động và lazy loading.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Chỉ tải khi sắp hiển thị thường cắt được nhiều hơn mọi biện pháp nén cộng lại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mạnh: đổi định dạng/nén ảnh thường cắt dung lượng ảnh rất lớn; không chắc lazy loading 'thường' hơn mọi biện pháp nén cộng lại.",
+      "nguon": null,
+      "de_xuat": "Hạ mức khẳng định ('thường cắt được một phần lớn') hoặc dẫn số đo.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Gói lớn chiếm chỗ nên dễ bị gỡ đi",
+      "loai": "quiz",
+      "vi_sao": "Máy bộ nhớ thấp gỡ ứng dụng lớn khi đầy bộ nhớ là hiện tượng có thật; nhiễu này cũng đúng với câu hỏi không giới hạn 'có ý nghĩa gì'.",
+      "nguon": null,
+      "de_xuat": "Hỏi tác động lớn nhất/sớm nhất, hoặc thay nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba nguyên nhân kia đều có thật và đều mờ nhạt so với nguyên nhân này.",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu hỏi 'Vì sao...' không giới hạn 'chủ yếu', còn lời giải nhận ba nhiễu đều có thật - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm 'chủ yếu' vào câu hỏi hoặc viết lại nhiễu thành nguyên nhân sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].equation",
+      "quote": "Thời gian trên máy đội × Hệ số phần cứng × Hệ số mạng × Hệ số lần chạy đầu",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình nhân cả ba hệ số lên toàn bộ thời gian là đơn giản hoá: thời gian mạng và thời gian xử lý chủ yếu cộng với nhau, nên hệ số mạng không nhân lên phần CPU. Khối formula không nêu giới hạn này (chỉ caption chart nói 'mô hình minh hoạ').",
+      "nguon": null,
+      "de_xuat": "Ghi rõ trong formula đây là mô hình ước lượng thô và nói khi nào nó sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].example.calculation",
+      "quote": "Ba hệ số, mỗi cái vài lần, nhân với nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "1,5 giây ra 8 giây là gấp khoảng 5,3 lần tổng, tức mỗi hệ số chỉ ~1,75; ba hệ số 'mỗi cái vài lần' nhân nhau cho ít nhất 8 lần (12 giây).",
+      "nguon": null,
+      "de_xuat": "Ghi số cụ thể (vd. 1,5 × 1,8 × 2 × 1,5 ≈ 8).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Thu thập số liệu từ thiết bị thật của họ, phân theo nhóm thiết bị",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không dạy đo từ thiết bị thật theo nhóm máy; callout còn nói 'một buổi chiều với máy thật đáng giá hơn nhiều tuần phân tích số liệu', đi ngược hướng đáp án.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn về đo trên thiết bị thật theo nhóm máy và nói nó bổ sung cho việc thử máy thật thế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Mạng chập chờn tệ hơn mất mạng",
+      "loai": "su-pham",
+      "vi_sao": "Bài mở bằng khối formula trước mọi heading, và cả bài chỉ có một heading; phần gói cài, ảnh, đo thực tế không có heading/đoạn dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng yếu tố (phần cứng, lần chạy đầu, gói cài và dữ liệu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[0]",
+      "quote": "Công thức của bài: thời gian trên máy đội nhân cả ba hệ số, không cộng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chỉ cần đổi + thành *, và gợi ý nói thẳng điều đó; không đòi hiểu gì thêm.",
+      "nguon": null,
+      "de_xuat": "Cho người học tự chọn hệ số từ mô tả máy/mạng, hoặc tính ngược hệ số từ số đo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: 4.5/7.0/10.0 giây - trượt như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: 1.5/9.0/27.0 giây đúng expectedOutput."
+    },
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*hw*net*first hữu hạn ở mọi đầu thanh trượt (min 0.5, max 3*4*4*2=96)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Chỉ tải khi sắp hiển thị thường cắt được nhiều hơn mọi biện pháp nén cộng lại. — có số đo nào ủng hộ so sánh này?",
+    "Gói lớn chiếm chỗ nên dễ bị gỡ đi — số liệu Google Play về dung lượng ứng dụng, tỷ lệ cài và gỡ.",
+    "Máy phổ thông, 3G — mạng 3G ở Việt Nam còn hoạt động vào 2026-11 không (lộ trình tắt sóng 2G/3G)?",
+    "Việc này mất một buổi và vài triệu đồng — giá máy Android tầm trung tại VN năm 2026."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "so-lieu-thi-truong-noi-gi-va-giau-gi",
+      "noi_dung": "Bài đó dạy dùng phân bố thiết bị của chính người dùng thay số chung; quiz[0] bài này coi 'máy phổ biến nhất trong số người dùng hiện tại' là sai mà không giải thích."
+    }
+  ],
+  "diem_manh": "Cơ chế mạng chập chờn (yêu cầu treo, bấm lặp, trùng lặp ở máy chủ) được giải thích cụ thể và có chart thanh trượt cho thấy đúng mô hình bài dạy.",
+  "giong_van": "Câu ngắn và rõ, nhưng thân bài mỏng (một heading) và nhiều lời giải quiz tự nhận nhiễu cũng đúng."
+}

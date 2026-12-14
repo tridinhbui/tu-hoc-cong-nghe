@@ -1,0 +1,111 @@
+{
+  "slug": "theo-doi-viec-sau-hop-khong-de-roi",
+  "id": 2048,
+  "unit": "L086-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Cả hai đều có lý và việc vẫn rơi.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chính của bài (mỗi người tưởng người khác lo - khuếch tán trách nhiệm) chỉ được nêu trong một câu, không giải thích vì sao tin nhắc chung không hiệu quả hay vì sao kiểm giữa hạn tốt hơn sau hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn giải thích: tin gửi chung không gắn tên thì mỗi người tự xếp mình ngoài diện; kiểm giữa hạn còn chừa thời gian để gỡ vướng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: cả nhóm nghĩ người khác sẽ nhắc",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; flow, comparison, scenario, aiLab, callout xếp liền không có heading dẫn mạch.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison ('Câu nhắc quyết định người nhận có nói thật không') và trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Giữa hạn: vẫn còn thời gian để gỡ vướng",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án duy nhất mang lý do kèm theo và dài nhất (39 ký tự so với 23-35), ba nhiễu là nhãn trần - dấu hiệu nhận ra đáp án mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Viết thêm lý do sai cho nhiễu, vd. 'Ngay sau khi hạn qua: lúc đó mới biết chắc là trễ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Có nên thêm một biểu tượng vui để tin nhắn thân thiện hơn",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu (biểu tượng vui, xưng hô, độ dài) đều là chi tiết hình thức hiển nhiên kém quan trọng, không phải sai lầm thật khi kiểm tin AI soạn.",
+      "nguon": null,
+      "de_xuat": "Thay một nhiễu bằng sai lầm thật, vd. 'Hỏi lại AI xem lời hứa đó có đúng không' hoặc 'Đổi thành như đã thống nhất cho mềm hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Nhắc riêng, đúng lúc, bằng một câu hỏi mở đường.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing lặp lại keyTakeaways[1], summary.keyIdea và oneLiner của feynman mà không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm một ý, vd. người theo dõi nhịp là một vai cần được giao rõ trong họp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[0][1]",
+      "quote": "Tưới khi đất còn ẩm, không chờ héo",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép so không khớp với chính intro của nó ('tưới quá nhiều làm úng'): tưới khi đất còn ẩm là lời khuyên dễ gây úng; thông thường tưới khi lớp đất mặt vừa khô.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Tưới khi đất mặt vừa khô, không chờ lá héo'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "làm ngay báo giá ngay trong hôm nay",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp chữ 'ngay' hai lần trong một câu.",
+      "nguon": null,
+      "de_xuat": "Bỏ một chữ 'ngay'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "giữ được phần lớn các việc còn sống",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định định lượng mơ hồ ('phần lớn') không có cơ sở, và cụm 'việc còn sống' khó hiểu.",
+      "nguon": null,
+      "de_xuat": "Viết cụ thể hơn hoặc bỏ lượng hoá: 'đủ để bắt các việc đang kẹt trước khi quá hạn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu nhắc 'vướng gì, cần gì' được luyện xuyên suốt qua scenario, aiLab và quiz, với các nhánh sai (nhắc chung, báo sếp, không đặt mốc) đều là sai lầm thật ở công sở.",
+  "giong_van": "Giọng gần gũi, xưng hô tự nhiên kiểu công sở Việt; nhưng chỉ một heading và ý 'nhắc riêng, hỏi vướng gì' lặp ở hầu như mọi trường."
+}

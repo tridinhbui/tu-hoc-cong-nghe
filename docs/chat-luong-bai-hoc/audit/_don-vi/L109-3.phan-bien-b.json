@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "bieu-mau-va-mau-van-ban-dung-lai-nhieu-lan",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: câu 'trợ lý không nhớ giữa các lần dùng' là khẳng định tuyệt đối, sai với các công cụ có tính năng bộ nhớ, và trái với bài bo-nho-cua-cong-cu-nho-gi-ve-ban (id 2247), bài này dạy rằng một số công cụ lưu ghi nhớ giữa các cuộc trò chuyện. Vi phạm rule 5 (không mâu thuẫn bài khác). Dù vậy, phương án nhiễu bị bác ('điền thử làm trợ lý nhớ mẫu tốt hơn cho tất cả những lần sau') vẫn sai vì một lý do khác: điền thử không huấn luyện trợ lý nhớ mẫu. Đáp án được chấm vẫn đúng, chỉ lý do đưa ra là sai. Điều này giới hạn tác hại ở phần giải thích, không ở điểm số. Suy luận 'dán dữ liệu khách thì không bị lưu' là có thể xảy ra nhưng chỉ là suy đoán, nên tôi hạ từ High xuống Medium. Cách sửa gợi ý: dùng lối nói có rào như s37-d.ts ('AI không chắc nhớ giữa các lần dùng, nên đừng trông vào đó').",
+    "bang_chung": "lessons-data/bo-nho-cua-cong-cu-nho-gi-ve-ban.json explanation: 'Một số công cụ có tính năng bộ nhớ, lưu lại vài thông tin về bạn giữa các cuộc trò chuyện'. https://help.openai.com/en/articles/8590148-memory-faq: 'When Memory is enabled, ChatGPT can remember relevant preferences and details'. Lỗi tương tự ở lib/ai-work-lessons/s39-a.ts:1106; s37-d.ts:1056 có rào 'không chắc nhớ'."
+  },
+  {
+    "slug": "tuan-lam-viec-giao-viec-nao-cho-tro-ly-va-viec-nao-khong",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật và là hiện vật của việc xáo vị trí: trong bản tác giả (lib/ai-work-lessons/s43-d.ts:703-708), đáp án đúng nằm ở options[0] với correct: 0, nên 'Ba câu đầu' khi đó đúng là chỉ phương án đầu. balanceLessonQuizzes đã chuyển đáp án sang options[1], còn options[0] giờ là phương án nhiễu 'ngắn/vui/nhanh'. Cụm từ này chỉ theo vị trí nên giờ trỏ sai. Tác hại được giảm bớt vì ngay sau dấu hai chấm, phần giải thích nêu đúng nội dung (lặp lại, kiểm được, nhạy cảm), và điểm số không bị ảnh hưởng. Vì vậy nó gây bối rối nhưng người đọc tự gỡ được, mức Medium chứ không phải High.",
+    "bang_chung": "s43-d.ts:703 options[0]='Việc có lặp lại không, tôi có kiểm được không...', :708 correct: 0. lessons-data: options[0]='Việc có ngắn không, có vui không...', correct: 1."
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "unit": "L089-1",
+  "claims": [
+    {
+      "slug": "bat-loi-trong-bang-so-sanh-cua-ai",
+      "where": "quiz[4].explanation",
+      "quote": "Chữ in hoa \"đừng bịa\" không thay đổi cách nó viết, còn hỏi nó số nào thật thì nó có thể khẳng định cả số nó vừa nghĩ ra.",
+      "claim": "Dặn chung \"đừng bịa\" bằng chữ in hoa không thay đổi cách mô hình viết (không làm giảm việc điền số).",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+          "trich": "Ví dụ \"NEVER use ellipses\" được xếp là \"Less effective\", không phải vô hiệu"
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+          "trich": "these models might now overtrigger. The fix is to soften any aggressive language."
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+          "trich": "Explicitly give Claude permission to admit uncertainty. This technique can drastically reduce false information."
+        }
+      ],
+      "de_xuat": "Đổi thành: \"Chữ in hoa 'đừng bịa' có tác dụng yếu hơn nhiều so với một luật cụ thể kèm lối thoát, vì nó không chỉ cho AI phải làm gì khi thiếu số.\" Đáp án đúng của câu (luật cụ thể + ghi \"cần bổ sung\") giữ nguyên, khớp với khuyến nghị 'cho AI một lối thoát' của Anthropic.",
+      "ghi_chu": "Không tìm thấy nguồn nào nói lời dặn chung/chữ in hoa hoàn toàn không có tác dụng. Tài liệu chính thức của Anthropic chỉ xếp lệnh trần in hoa là 'kém hiệu quả hơn' so với lệnh có lý do, và còn cảnh báo ngôn từ gay gắt (CRITICAL/MUST) có thể khiến mô hình mới làm QUÁ tay - tức là nó có đổi hành vi. Khuyến nghị 'cho phép nói không biết' được mô tả là giảm mạnh thông tin sai, ủng hộ hướng luật cụ thể + lối thoát. Vậy câu tuyệt đối 'không thay đổi' là phóng đại; nhận định đúng là 'kém hiệu quả hơn'. Không ảnh hưởng khoá đáp án quiz."
+    }
+  ]
+}

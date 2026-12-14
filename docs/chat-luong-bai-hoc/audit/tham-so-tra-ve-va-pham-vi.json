@@ -1,0 +1,148 @@
+{
+  "slug": "tham-so-tra-ve-va-pham-vi",
+  "id": 12,
+  "unit": "L002-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].left.text",
+      "quote": "Số, chuỗi, giá trị luận lý được sao chép khi truyền vào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình cốt lõi của bài (lặp ở keyTakeaways[0], summary.keyIdea) sai với Python - ngôn ngữ của chính bài tập: mọi đối số đều truyền tham chiếu tới đối tượng, số không bị chép (đã chạy: id(n) == id(x) là True). Điều phân biệt hai hành vi là SỬA tại chỗ hay GÁN LẠI tên, không phải đơn hay phức hợp. Mô hình của bài dẫn người học tới dự đoán sai: trong hàm viết ds = ds + [4] thì danh sách người gọi KHÔNG đổi (đã chạy: vẫn [1, 2, 3]), dù bài bảo dữ liệu phức hợp 'truyền chỗ trỏ... sửa bên trong là bên ngoài cũng thấy'. Bài 26 bien-tham-chieu-va-ban-sao dạy ngược lại.",
+      "nguon": null,
+      "de_xuat": "Dạy theo trục 'sửa khác gán lại': tên tham số trỏ vào cùng đối tượng với nơi gọi; append/sort sửa đối tượng đó, còn phép gán chỉ dời tên tham số sang đối tượng mới. Số và chuỗi trông như được chép vì chúng không có thao tác sửa tại chỗ. Thêm một khối code chạy được cho thấy cả ba trường hợp kèm đầu ra; nếu muốn giữ cách nói 'truyền giá trị' thì nói rõ đó là mô hình của JavaScript/C với kiểu nguyên thủy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Không, vì số là dữ liệu đơn nên hàm nhận một bản sao của giá trị",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá có kết luận đúng ('Không') nhưng lý do sai với Python: hàm không nhận bản sao, biến nơi gọi không đổi vì phép gán chỉ trỏ tên tham số sang số mới. Người học đã qua bài 26 (bien-tham-chieu-va-ban-sao: 'x = 5 rồi y = x cũng chỉ thêm một tấm biển') bị buộc chọn một lý do mà bài kia bác bỏ. Lời giải câu này lặp lại cùng mô hình sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại đáp án thành lý do đúng, ví dụ 'Không, vì gán lại chỉ trỏ tên tham số sang một số mới' (giữ trong dải độ dài), và sửa explanation tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Tham số mặc định dùng để làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có một câu nào về tham số mặc định (không khối nào chứa 'mặc định'); khái niệm và cả cái bẫy giá trị mặc định khả biến chỉ xuất hiện lần đầu trong explanation của chính câu hỏi này.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm một đoạn ngắn về tham số mặc định vào phần 'Hai cách dữ liệu đi vào hàm' (sau khối thực hành không bị ảnh hưởng vì chèn trước exercise sẽ dời vị trí - cân nhắc thay nội dung một paragraph có sẵn), hoặc thay câu này bằng câu về return kết thúc hàm sớm vốn đã được dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Một giá trị rỗng, và dùng nó trong phép tính sẽ gây lỗi",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với Python (None + 1 ném TypeError, đã chạy) nhưng sai với JavaScript - ngôn ngữ thứ hai của khoá: hàm không return cho undefined và undefined + 1 là NaN, không lỗi (đã chạy node). Bài cũng không bao giờ gọi tên None/undefined mà dùng 'giá trị rỗng' tự đặt.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Một giá trị rỗng như None (Python) hay undefined (JavaScript)', hoặc nói rõ phép tính với nó lỗi ở Python và ra NaN ở JavaScript.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Tới khi hàm chạy xong, sau đó nó biến mất khỏi bộ nhớ",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: tên biến cục bộ hết hiệu lực khi hàm xong, nhưng đối tượng nó trỏ tới có thể sống tiếp (chính bài tập trả về danh sách tạo trong hàm; closure ở bài pham-vi-closure-va-ngu-canh giữ biến sống). Bài 13 kế tiếp cũng dạy dữ liệu tạo trong hàm rồi trả về sống ở vùng nhớ động.",
+      "nguon": null,
+      "de_xuat": "Phân biệt 'tên biến hết phạm vi' với 'dữ liệu bị thu hồi': 'Tới khi hàm chạy xong; sau đó tên đó không còn dùng được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].steps[2].detail",
+      "quote": "Tên tham số trong hàm trỏ vào giá trị được truyền.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khối flow mô tả đúng cơ chế (tham số trỏ vào giá trị), trái với khối comparison và keyTakeaways nói số 'được sao chép'. Hai khối trong cùng bài dạy hai mô hình khác nhau mà không nối lại.",
+      "nguon": null,
+      "de_xuat": "Giữ mô hình 'trỏ vào' của flow và sửa comparison/keyTakeaways cho khớp (xem finding sections[5]).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].starter",
+      "quote": "ds.sort(reverse=True)",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise) nhưng không câu quiz nào đọc mã hay dự đoán đầu ra, trong khi đây là bài mà câu 'đoạn này in gì' dạy tốt nhất (append so với gán lại).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong rào ``` ```: hàm gán ds = ds + [4] rồi in danh sách nơi gọi, phương án là đầu ra kèm sai lầm sinh ra nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "thủ phạm có thể là bất kỳ dòng nào trong cả chương trình",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải quiz chép gần nguyên callout sections[3], quiz[0].explanation chép paragraph sections[2]; whyItMatters, lead và explanation câu mở đầu cùng nhắc 'hành vi đã gặp ở bài danh sách quay lại'. Lời giải không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại explanation để nói vì sao các phương án nhiễu sai (vd. biến toàn cục có chậm hơn ở CPython nhưng đó không phải lý do tránh).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Phạm vi: bên trong và bên ngoài",
+      "loai": "bien-tap",
+      "vi_sao": "Ba heading ('Phạm vi: bên trong và bên ngoài', 'Hai cách dữ liệu đi vào hàm', 'Kết quả đi ra') là nhãn, đọc riêng không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. 'Mỗi lượt gọi có vùng biến riêng', 'Sửa tại chỗ thì người gọi thấy, gán lại thì không', 'return vừa giao kết quả vừa kết thúc hàm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in [9, 7, 5] hai lần, không khớp expectedOutput - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In [9, 7, 5] rồi [7, 9, 5], khớp expectedOutput."
+    },
+    {
+      "where": "sections[5].left.text",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử nghiệm riêng: id tham số số nguyên bằng id đối số (không sao chép); ds = ds + [4] trong hàm không đổi danh sách người gọi."
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "ket_qua": "lech",
+      "ghi_chu": "Python: None + 1 -> TypeError; node: (function(){})() + 1 -> NaN, không lỗi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bien-tham-chieu-va-ban-sao",
+      "noi_dung": "Bài 26 dạy trong Python số không bị chép ('x = 5 rồi y = x cũng chỉ thêm một tấm biển') và phân biệt sửa với gán lại; bài 12 dạy số được sao chép khi truyền vào hàm và khoá quiz[4] theo lý do đó."
+    }
+  ],
+  "diem_manh": "Bài tập sort/sorted và tình huống in_top_3 bám đúng lỗi thật mà người mới gặp khi hàm sửa danh sách của người gọi.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng heading là nhãn và lời giải quiz chép lại thân bài; 'giá trị rỗng' thay cho None/undefined mà không kèm từ gốc."
+}

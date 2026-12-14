@@ -1,0 +1,129 @@
+{
+  "slug": "gioi-han-so-lan-chay-va-chi-phi-an",
+  "id": 2435,
+  "unit": "L125-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Hầu hết số lượt đó là lượt trống vì không có đơn mới. Bạn đang trả cho những lần đi ra hộp thư mà không có thư.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài khẳng định chung rằng mọi lần kiểm đều bị đếm vào hạn mức (feynman: 'công cụ đếm từng chuyến'), nhưng cách đếm tuỳ công cụ: có công cụ tính mỗi lần kiểm của bộ kích hoạt là một lượt dù không có dữ liệu mới, có công cụ chỉ tính khi một bước hành động chạy thành công, nên lần kiểm trống không tốn hạn mức. Với loại thứ hai, lời khuyên nới nhịp để tiết kiệm hạn mức không đúng. Chỉ quiz[1].explanation nói 'cách tính phí tuỳ từng công cụ', thân bài không báo giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện trong sections[3] hoặc callout: 'Với công cụ đếm cả lần kiểm trống...; có công cụ chỉ đếm khi luồng làm việc thật - hãy xem trang hạn mức của công cụ bạn dùng.'",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Mỗi 10 đến 15 phút, vì chờ thêm vẫn kịp mà tốn ít lượt",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải nói 'Nhịp phải nhỏ hơn thời gian khách chịu chờ', và list ở sections[8] nói 'nhịp nhỏ hơn thời gian đó một chút', nhưng đáp án gồm cả 15 phút bằng đúng hạn 15 phút; với nhịp 15 phút, đơn tới ngay sau một lần kiểm phải chờ đủ 15 phút cộng thời gian xử lý, vượt hạn.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành 'Mỗi 10 phút' hoặc đổi đề thành khách chấp nhận chậm 20 phút.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Ước lượng số lượt chạy và chi phí",
+      "loai": "su-pham",
+      "vi_sao": "Khối thực hành đầu tiên là scenario[7], nên exercise[10] là khối thực hành thứ hai và nằm trong mục gập 'Học sâu hơn'; heading này đứng ngay trước nó có nguy cơ thành heading trơ trọi trước closing, và phần tính chi phí (khối miễn phí, làm tròn lên) phần lớn người học không thấy. Heading cũng là nhãn chứ không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề dẫn lập luận về chi phí, và đưa ý 'phí tính theo khối, làm tròn lên' vào một paragraph hiển thị trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].starter",
+      "quote": "def phi(luot):",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã Python nhưng không câu quiz nào đọc mã, dự đoán đầu ra hay tìm lỗi (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu hỏi: hàm phi() của mã khởi đầu trả về bao nhiêu với 2.880 lượt, và vì sao (90 thay vì 95, do không làm tròn lên).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].right.text",
+      "quote": "Luồng chỉ chạy khi có đơn mới tới. Gần như không có lượt trống, nhưng cần nguồn gửi tín hiệu, không phải nguồn nào cũng làm được.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai khái niệm chính của bài (kiểm theo nhịp và chạy khi có sự kiện) không kèm thuật ngữ gốc phổ biến (polling, webhook/trigger), nên người học không nhận ra chúng trên giao diện công cụ.",
+      "nguon": null,
+      "de_xuat": "Ghi kèm '(polling)' và '(webhook, trigger theo sự kiện)' lần đầu xuất hiện.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Khi muốn luồng trông hiện đại hơn trước mặt đồng nghiệp",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu 'trông hiện đại hơn' và 'màn hình có thêm nhiều ô lựa chọn' không phải sai lầm thật, bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: đổi sang sự kiện khi nguồn không gửi được tín hiệu; đổi khi phần lớn lần kiểm đều có dữ liệu mới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Nhịp theo nhu cầu, không theo nỗi lo.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn sections[1].oneLiner 'nhịp kiểm phải theo nhu cầu chứ không theo nỗi lo'.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm một góc nhìn, ví dụ phép nhân phải làm trước khi bật, không phải sau khi nhận cảnh báo.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 720/240/720/750 lượt, phí 0 xu cả bốn dòng - trượt như mong đợi, và phải sửa cả số lượt lẫn làm tròn mới qua."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra khớp đúng từng ký tự expectedOutput (43200/2110, 14400/670, 2880/95, 750/0)."
+    },
+    {
+      "where": "quiz[0].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 60×24×30=43.200; 43.200×60=2.592.000; 60×24=1.440; 24×30=720."
+    },
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "khop",
+      "ghi_chu": "12×24×30=8.640; 8.640×10=86.400; 24×30=720; 48×30=1.440."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "6×24×30=4.320; 10×24×30=7.200; 24×30=720; 6×24=144."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Mỗi lần kiểm là một chuyến ra hộp thư, và công cụ đếm từng chuyến. — các công cụ tự động hoá phổ biến ở 2026-11 có tính lần kiểm trống của bộ kích hoạt vào hạn mức không, hay chỉ tính khi bước hành động chạy?",
+    "Mỗi phút, vì đó là nhịp nhỏ nhất mà mọi công cụ cho phép — nhịp kiểm tối thiểu của các công cụ phổ biến ở 2026-11 (theo gói) là bao nhiêu?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép nhân số lượt được dạy nhất quán qua chart có thanh trượt, scenario có con số khớp nhau và exercise Python chạy đúng, thất bại trước rồi mới thành công.",
+  "giong_van": "Câu ngắn, ví dụ hộp thư dễ hình dung; heading ít và một heading là nhãn, closing lặp oneLiner."
+}

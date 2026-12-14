@@ -1,0 +1,111 @@
+{
+  "slug": "soan-bo-cau-hoi-phong-van-theo-tinh-huong",
+  "id": 2007,
+  "unit": "L082-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Câu đầu có bối cảnh cụ thể, buộc người trả lời chọn và giải thích cách làm.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải quiz gọi phương án theo vị trí ('Câu đầu', 'câu cuối'). Hiện tại vị trí trùng khớp vì balanceLessonQuizzes không đổi chỗ câu này, nhưng thứ tự quiz do bước dựng quyết định nên chỉ cần đổi id hay thứ tự câu là lời giải trỏ sai phương án.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Câu về hai trưởng phòng cùng đặt phòng họp có bối cảnh cụ thể...', 'câu hỏi gắn bó bao nhiêu năm là dự đoán tương lai...'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao 'điểm mạnh điểm yếu' ít giúp phân biệt ứng viên?",
+      "loai": "quiz",
+      "vi_sao": "Gần như trùng openingQuestion, và đáp án đúng gần trùng nguyên văn openingOptions[0] ('Ứng viên nào cũng chuẩn bị sẵn câu mẫu...'), nên câu quiz có điểm này không đo gì.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng, vd. đưa một câu hỏi AI viết và hỏi thiếu phần nào trong ba phần (bối cảnh, câu hỏi, dấu hiệu chấm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Tuổi, hôn nhân, kế hoạch sinh con, tôn giáo, sức khoẻ cá nhân.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cấm tuyệt đối 'sức khoẻ' là quá đơn giản hoá: với vị trí có yêu cầu thể lực (như nhân viên kho ở practicePrompt) được hỏi về khả năng đáp ứng yêu cầu công việc cụ thể; cái cần tránh là hỏi bệnh tật đời tư. Bài cũng không nói đây là vấn đề phân biệt đối xử theo pháp luật lao động, chỉ nói 'lý do không chính đáng'.",
+      "nguon": null,
+      "de_xuat": "Thêm: 'được hỏi về yêu cầu công việc (bê 20 kg, làm ca đêm), không hỏi tình trạng bệnh hay kế hoạch gia đình'; và một câu bảo hỏi nhân sự/pháp chế về quy định chống phân biệt đối xử.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[1]",
+      "quote": "Một câu hỏi rõ: 'Bạn sẽ làm gì trước, vì sao?' hoặc 'Kể một lần bạn gặp việc tương tự'.",
+      "loai": "su-pham",
+      "vi_sao": "Gộp hai kiểu câu hỏi khác nhau (giả định tương lai - situational, và hành vi đã làm - behavioral) mà không nói khác nhau ở đâu, khi nào dùng kiểu nào; bài cũng không giải thích vì sao bộ câu có cấu trúc dự báo tốt hơn (chỉ nói 'khó chuẩn bị sẵn').",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph so sánh hai kiểu: câu 'đã từng' cho bằng chứng, câu 'sẽ làm' đo cách nghĩ và dùng được cho người chưa có kinh nghiệm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Hỏi bằng tình huống thật, chấm bằng dấu hiệu viết trước.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea và keyTakeaways; ba dòng closing đều chép lại ý đã có, không thêm góc nhìn và không nối với bài sau về chấm điểm.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing: nối dấu hiệu tốt/kém sang phiếu chấm của bài 9 bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Vì câu này bị cấm trong mọi cuộc phỏng vấn",
+      "loai": "quiz",
+      "vi_sao": "Phương án gần như vô nghĩa, bị loại ngay; câu mở đầu thành chọn một trong hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Vì câu này chỉ đo được sự tự tin, không đo được gì khác'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Nếu bạn là siêu nhân, bạn sẽ làm gì cho kho?",
+      "loai": "quiz",
+      "vi_sao": "Phương án đùa, không phải sai lầm người học thật sự mắc; phương án đúng lại dài gấp ba các nhiễu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu chung chung có vẻ hợp lý, vd. 'Bạn xử lý áp lực công việc ở kho thế nào?'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu đầu là tình huống có thể xảy ra tuần đầu ở kho",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện đúng, nhưng nên gọi bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Viết 'Câu 20 thùng thiếu so với phiếu là tình huống...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ phòng họp, số liệu gửi nhầm, yêu cầu 4 giờ chiều đi xuyên suốt từ aiLab tới quiz, và scenario bắt đúng lỗi AI bịa tình huống 'khách VIP tầng 30'.",
+  "giong_van": "Giọng gần gũi, câu ngắn, hai heading là mệnh đề, nhưng closing và quiz đầu lặp nguyên ý đã có."
+}

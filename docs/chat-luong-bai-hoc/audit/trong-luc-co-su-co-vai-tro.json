@@ -1,0 +1,122 @@
+{
+  "slug": "trong-luc-co-su-co-vai-tro",
+  "id": 166,
+  "unit": "L011-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều đúng nhưng chúng giải thích vì sao nên làm vậy, không giải thích vì sao làm được.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao khôi phục trước khi hiểu nguyên nhân?' theo nghĩa tự nhiên hỏi vì sao NÊN làm vậy, và lời giải tự nhận ba nhiễu đúng ở đúng nghĩa đó; options[1] ('tìm ra nguyên nhân thường mất nhiều thời gian hơn hẳn mức mà người dùng chịu được') còn là câu trả lời sát nhất. Người hiểu bài bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Điều gì khiến việc khôi phục trước khi hiểu nguyên nhân làm được trong thực tế?', hoặc thay ba nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lý do kia đều là lợi ích thật của việc có người phát ngôn",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao cần một người riêng nói chuyện với bên ngoài?' không giới hạn bằng 'lý do lớn nhất', và lời giải thừa nhận cả ba nhiễu đều đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'Lợi ích lớn nhất trong mười phút đầu...' hoặc thay nhiễu bằng sai lầm thật (ví dụ 'để người điều phối khỏi phải biết tình hình').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì mốc thời gian giúp tính toán chính xác thời gian ngừng dịch vụ để báo cáo",
+      "loai": "quiz",
+      "vi_sao": "Dòng thời gian ghi ngay là nguồn để tính thời gian phát hiện/khôi phục cho biên bản - một lý do thật; lời giải không bác nó, nên đây là nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một hiểu nhầm thật, hoặc nói trong explanation vì sao lý do này không đòi phải ghi NGAY (có thể lấy từ log hệ thống).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "cả ba đều khôi phục được mà KHÔNG cần biết vì sao",
+      "loai": "ky-thuat",
+      "vi_sao": "Nêu như luật không điều kiện; quay lại bản trước không an toàn khi bản mới đã chạy migration dữ liệu hoặc đã ghi dữ liệu theo định dạng mới - giới hạn mà bài xu-ly-su-co (bài 76) dạy. Quiz[0].options[2] lặp khẳng định này làm đáp án đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: quay lui được khi thay đổi không đụng tới dữ liệu đã ghi; nếu có migration thì tắt cờ hoặc chuyển lưu lượng là lựa chọn an toàn hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.doc-chung.text",
+      "quote": "Người dùng đã gặp lỗi gần bốn mươi phút",
+      "loai": "ky-thuat",
+      "vi_sao": "Mốc giờ trong chính scenario: cảnh báo 02:40, nhánh này kết thúc 03:25 - đã 45 phút kể từ cảnh báo và 70 phút kể từ bản phát hành 02:15, chưa tính thời gian quay lại bản trước. 'Gần bốn mươi phút' không khớp.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'gần một tiếng' hoặc 'hơn bốn mươi lăm phút'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.thay-doi.choices[0].label",
+      "quote": "Tắt cờ tính năng, rồi báo vào kênh việc mình vừa làm",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy ba vai, nhưng khối thực hành không bao giờ hỏi việc phân vai: khi ba đồng nghiệp vào kênh (nút doc-nhat-ky) không có lựa chọn giao vai điều phối/phát ngôn, và nhánh tốt là một người làm cả ba việc. Nhánh sai đối chứng ('Gọi thêm ba kỹ sư cùng vào sửa mã trực tiếp trên môi trường thật') là sai lầm quá lộ.",
+      "nguon": null,
+      "de_xuat": "Thêm vào nút thay-doi một lựa chọn 'nhờ một người nhận vai phát ngôn trong kênh rồi mới tắt cờ', và đổi nhánh sai thành một sai lầm thật hơn (người điều phối tự gõ lệnh).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].right.text",
+      "quote": "cùng cơ chế với thiên kiến nhận thức muộn ở chặng rà soát code",
+      "loai": "su-pham",
+      "vi_sao": "Tham chiếu một khái niệm 'đã học' ở chặng rà soát code, nhưng tìm 'nhận thức muộn' và 'hindsight' trong lib/lessons-data chỉ thấy bài 166, 170 và 1236 - không có bài rà soát code nào dạy nó. Lặp lại ở quiz[3].explanation.",
+      "nguon": null,
+      "de_xuat": "Giải thích thiên kiến nhận thức muộn ngay tại chỗ trong một câu, bỏ tham chiếu chặng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Vai trò dễ bị hiểu sai nhất: người điều phối giữ bức tranh tổng thể",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample không phải ví dụ thật mà chép lại conceptTable sections[5] và quiz[1].explanation; whyItMatters, lead và summary.keyIdea cùng là câu 'mười phút đầu bị dùng sai'. Heading 'Thứ tự đúng', 'Ba vai', 'Một việc làm song song' là nhãn.",
+      "nguon": null,
+      "de_xuat": "Đổi realWorldExample thành một sự cố cụ thể có mốc giờ; viết heading thành mệnh đề (ví dụ 'Người điều phối không gõ lệnh, vì gõ là mất bức tranh').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi. Đã kiểm bằng script: đồ thị scenario không có nút chết hay nút không tới được, có đủ kết thúc good/bad; đã đo độ dài phương án mọi câu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "xu-ly-su-co",
+      "noi_dung": "Bài 76 dạy 'khi nào quay lui không còn an toàn'; bài 166 nói quay lại bản trước khôi phục được mà không cần biết vì sao, không kèm giới hạn đó, và dùng nó làm đáp án đúng quiz[0]."
+    }
+  ],
+  "diem_manh": "Scenario mười phút đầu có mốc giờ, hai công cụ khôi phục với thời gian cụ thể (30 giây và 4 phút) và nút xác nhận bằng số bắt đúng sai lầm đóng sự cố sớm.",
+  "giong_van": "Câu ngắn, giọng của người đã trực sự cố; feynman căn bếp dễ hiểu, nhưng ý 'mười phút đầu bị dùng sai' lặp ở bốn trường."
+}

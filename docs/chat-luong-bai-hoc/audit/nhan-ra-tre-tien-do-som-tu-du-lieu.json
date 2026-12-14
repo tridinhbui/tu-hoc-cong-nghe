@@ -1,0 +1,118 @@
+{
+  "slug": "nhan-ra-tre-tien-do-som-tu-du-lieu",
+  "id": 2051,
+  "unit": "L087-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "AI luôn cố trả lời.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá tuyệt đối: trợ lý AI hiện nay thường hỏi lại hoặc nói thiếu dữ liệu khi không có ngày tháng; chính bài dạy \"cho phép nó nói 'không đủ dữ liệu'\" như một cách tăng khả năng đó. Câu tiếp \"Nó không truy cập lịch công ty\" cũng không còn đúng chung với các trợ lý gắn vào bộ công cụ văn phòng của doanh nghiệp.",
+      "nguon": null,
+      "de_xuat": "Viết \"AI thường cố trả lời cho trọn câu hỏi\" và \"nếu AI không được nối với hệ thống của công ty thì nó không có lịch để tra\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Thứ Ba, đội mở 8 việc mới và đóng 1 việc.",
+      "loai": "quiz",
+      "vi_sao": "Câu luyện tập coi \"mở 8, đóng 1 trong một ngày\" là dấu hiệu cần hỏi ngay, trong khi quiz[0].explanation nói \"Tạo nhiều việc cùng ngày là bình thường khi lập kế hoạch\". Phương án \"Chưa làm gì vì ... mới có một ngày số liệu\" vì thế bảo vệ được bằng chính lời của bài.",
+      "nguon": null,
+      "de_xuat": "Đổi dữ kiện thành nhiều ngày (ví dụ \"từ thứ Hai tới thứ Tư mở 8, đóng 1\") để khớp mẫu hình \"nhiều ngày liền không có việc nào xong\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Thứ Tư, bạn liếc bảng việc: 14 việc mở, 0 việc đóng, hạn giao là thứ Sáu.",
+      "loai": "bien-tap",
+      "vi_sao": "Lead lặp gần nguyên văn openingQuestion (14 việc mở, 0 đóng, hạn thứ Sáu), rồi scenario s1 lặp lần ba; whyItMatters và summary.keyIdea cũng cùng câu \"lộ ra từ giữa tuần\". Ý lặp mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để lead đi tiếp từ câu mở đầu (ví dụ nêu vì sao số việc mở không nói gì nếu thiếu số việc đóng), và đổi số liệu của scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba mẫu hình đáng hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; list đi thẳng sang chart không có đoạn giải thích cơ chế dòng chảy (việc tồn = vào - ra, tồn tăng thì hạn bị đẩy). Cơ chế đó chỉ nằm ở feynman bị gập và lời giải câu mở đầu. Cả bài chỉ hai heading.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành \"Trễ lộ ra ở dòng chảy trước khi lộ ra ở hạn\" và thêm một paragraph sau list nối ba mẫu hình với khoảng cách hai đường trên chart.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "một việc đang mở nhiều ngày hơn hẳn các việc cùng cỡ",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài định nghĩa \"việc nằm lâu\" tương đối (so với việc cùng cỡ) nhưng prompt tốt trong aiLab dùng ngưỡng cứng \"việc mở lâu hơn 3 ngày\" mà không nói lấy 3 từ đâu.",
+      "nguon": null,
+      "de_xuat": "Trong aiLab nói rõ 3 ngày là ví dụ khi việc của đội thường xong trong 1-2 ngày, hoặc dùng cách so với việc cùng loại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].params[1].label",
+      "quote": "Việc đóng mỗi ngày",
+      "loai": "ky-thuat",
+      "vi_sao": "Với open = 1, close = 8, lag = 0, đường Đã đóng (8, 16, ...) vượt Đã mở (1, 2, ...): đóng nhiều việc hơn số đã mở, một trạng thái không thể có, làm người kéo thanh trượt nhầm.",
+      "nguon": null,
+      "de_xuat": "Đặt biểu thức Đã đóng là min(x * open, max(0, x - lag) * close).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Đối chiếu bảng, hỏi người nhận các việc mở lâu nhất xem có đang vướng gì không",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 78 ký tự so với 57-62 của ba nhiễu, là phương án dài nhất rõ rệt (luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo một nhiễu dài ra bằng chính lập luận sai của nó, không cắt đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính hai biểu thức tại min/max/mặc định của open, close, lag với x 1..10: không NaN/Infinity; ở min close=1 và open=1 hai đường trùng; ở close lớn hơn open, Đã đóng có thể vượt Đã mở."
+    },
+    {
+      "where": "sections[9] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Duyệt đồ thị: mọi nút tới được từ s1, ba kết thúc, không vòng lặp."
+    },
+    {
+      "where": "sections[7] aiLab",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mỗi phần có đúng một phương án good; responses có bản đủ ba phần, bản chỉ data và bản mặc định."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nó không truy cập lịch công ty — trợ lý AI văn phòng năm 2026 (gắn vào bộ công cụ doanh nghiệp) có đọc được lịch/dữ liệu công ty khi được cấp quyền không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Hình bồn nước và chart việc mở/đóng cộng dồn cho thấy đúng cơ chế dòng chảy, và aiLab dạy prompt có lối ra \"không đủ dữ liệu\" cụ thể.",
+  "giong_van": "Rõ, câu ngắn, ví dụ văn phòng gần gũi; thân bài mỏng heading và lặp tình huống 14 việc ba lần."
+}

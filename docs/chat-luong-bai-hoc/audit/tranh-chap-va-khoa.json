@@ -1,0 +1,145 @@
+{
+  "slug": "tranh-chap-va-khoa",
+  "id": 153,
+  "unit": "L010-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Đây là cùng một chữ ký với thu gom rác và với chờ mạng",
+      "loai": "ky-thuat",
+      "vi_sao": "Thu gom rác là việc của CPU: trong lúc dọn, nhất là với bộ thu gom song song, các luồng GC giữ CPU bận chứ máy không trông nhàn rỗi. Bài bo-nho-va-thu-gom-rac dùng chính 'Mức sử dụng bộ xử lý giảm xuống trong lúc bị chậm' làm phương án SAI cho dấu hiệu thu gom rác, và cap-phat-bo-nho-va-ap-luc-thu-gom-rac đo '% thời gian CPU mà bộ thu gom rác đang sử dụng'.",
+      "nguon": null,
+      "de_xuat": "Bỏ thu gom rác khỏi câu, chỉ giữ chờ mạng và chờ I/O; hoặc nói rõ GC làm thông lượng tụt trong khi CPU vẫn bận.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Cùng một dấu hiệu với thu gom rác và với chờ mạng",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải quiz lặp lại khẳng định sai về thu gom rác ở trên, mâu thuẫn với bài bo-nho-va-thu-gom-rac.",
+      "nguon": null,
+      "de_xuat": "Sửa như sections[3].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì luồng đang chờ khoá không tiêu tốn bộ xử lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án đúng và callout sections[3] ('Luồng chờ khoá không tiêu tốn bộ xử lý, nên mọi chỉ số tài nguyên đều bình thường') nói tuyệt đối. Spinlock và mutex thích ứng (Java, Go, glibc adaptive, LWLock của PostgreSQL) quay vòng tốn CPU trước khi ngủ; tranh chấp nặng thường hiện ra thành CPU cao, nhiều thời gian sys và chuyển ngữ cảnh. Người học vừa được bài 152 dạy 'CPU cao thì thiếu sức tính, thêm song song' sẽ chẩn đoán ngược.",
+      "nguon": null,
+      "de_xuat": "Viết 'luồng chờ khoá thường bị cho ngủ nên không tốn CPU; với khoá quay vòng thì ngược lại, CPU cao mà việc không tiến' và nói chỉ số nên nhìn là thời gian chờ khoá.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "vì nó chỉ đổi chi phí của một lần bàn giao",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới bỏ sót cách sửa đúng: khoá đọc-ghi cho các luồng đọc chạy cùng lúc (đổi ai phải chờ, không chỉ chi phí bàn giao), và thao tác nguyên tử (fetch_sub, UPDATE ton = ton - 1) bỏ hẳn vùng khoá. Với bộ đếm tồn kho trong scenario, phép trừ nguyên tử là cách sửa hợp lệ, nhưng nút locktype dạy rằng đổi loại khoá 'gần như không nhúc nhích'.",
+      "nguon": null,
+      "de_xuat": "Viết 'đổi sang một mutex nhanh hơn chỉ đổi chi phí bàn giao; khoá đọc-ghi hay thao tác nguyên tử thì khác, vì chúng đổi việc ai phải chờ' và sửa nhãn lựa chọn trong scenario thành 'Đổi sang một mutex nhanh hơn'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Cách hiệu quả nhất để giảm tranh chấp là gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections[4]-[5]) xếp 'Không dùng chung' đứng đầu 'theo thứ tự hiệu quả' và quiz[2] nói tránh dùng chung tốt hơn mọi cách khoá, nhưng câu này khoá 'hiệu quả nhất' vào thu hẹp phạm vi khoá. Nút shard của scenario lại nêu một thứ tự thứ ba. Đáp án vẫn đúng nhất trong bốn phương án, nhưng chữ 'nhất' mâu thuẫn với thân bài.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Khi buộc phải dùng chung một khoá, cách hiệu quả nhất để giảm tranh chấp là gì?'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].starter",
+      "quote": "tot_nhat = max(thong_luong)",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập kiểm thành ngữ Python max(d, key=d.get) chứ không kiểm hiểu biết về tranh chấp; sửa được bằng kiến thức từ điển thuần. Bài không có mã nào cho thấy khoá (threading.Lock với I/O bên trong và bên ngoài vùng khoá), và quiz không có câu đọc mã hay tìm lỗi dù bài có mã.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu quiz đọc mã: hai phiên bản hàm giữ khoá, một bản gọi ghi nhật ký qua mạng bên trong 'with lock:', hỏi bản nào là nút thắt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "chi phí bàn giao lớn hơn phần việc thêm được",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế làm thông lượng đi xuống chỉ được nêu: không giải thích bàn giao tốn gì (đánh thức luồng, chuyển ngữ cảnh, dòng bộ nhớ đệm chuyền qua lại giữa các lõi), cũng không nêu tên mô hình mà chính chart đang vẽ (Universal Scalability Law).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích từng bước một lần bàn giao khoá và nói biểu đồ là Universal Scalability Law, với a là phần tuần tự và b là chi phí phối hợp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].caption",
+      "quote": "Kéo hai thanh trượt để thấy đỉnh dịch sang trái khi khoá giữ lâu hơn",
+      "loai": "ky-thuat",
+      "vi_sao": "Với công thức đã cho, đỉnh nằm ở N = căn((1 - a/100)/(b/1000)); tăng a (phần qua khoá) từ 1% lên 15% với b = 5 chỉ dời đỉnh từ khoảng 14,1 về 13,0 - chủ yếu nó hạ thấp đỉnh. Đỉnh dịch rõ sang trái là do b.",
+      "nguon": null,
+      "de_xuat": "Viết 'phần qua khoá lớn thì đỉnh thấp xuống; chi phí phối hợp lớn thì đỉnh dịch sang trái'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: starter trượt, chọn 64 luồng và in 'thấp hơn đỉnh 0%'."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng expectedOutput; (5200-2300)/5200 = 55,8% làm tròn 56%."
+    },
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mẫu số 1+(a/100)(x-1)+(b/1000)x(x-1) >= 1 với x>=1, không NaN; đỉnh mặc định ở x khoảng 14 nằm trong khoảng 1-64."
+    },
+    {
+      "where": "sections[9] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mọi nút tới được từ scale, mọi nhánh kết thúc; mô tả mất cập nhật ở nút nolock đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bo-nho-va-thu-gom-rac",
+      "noi_dung": "Bài đó dùng 'Mức sử dụng bộ xử lý giảm xuống trong lúc bị chậm' làm phương án sai cho dấu hiệu thu gom rác; bài này nói thu gom rác có cùng chữ ký 'máy trông nhàn rỗi' với chờ khoá."
+    },
+    {
+      "slug": "cap-phat-bo-nho-va-ap-luc-thu-gom-rac",
+      "noi_dung": "Bài đó coi thu gom rác là việc tiêu thời gian CPU (đo % CPU của bộ thu gom), trái với 'máy trông nhàn rỗi' ở đây."
+    },
+    {
+      "slug": "tong-on-chang-hieu-nang",
+      "noi_dung": "Bài tổng ôn lặp lại cùng khẳng định 'chờ thu gom rác - máy trông nhàn rỗi', nên sửa cả hai cùng lúc."
+    }
+  ],
+  "diem_manh": "Đường cong thông lượng có đỉnh được dạy qua cả bài tập có số liệu, biểu đồ USL có thanh trượt và scenario dời lời gọi mạng ra khỏi vùng khoá.",
+  "giong_van": "Giọng như người giải thích cho đồng nghiệp, heading tạm thành mạch, nhưng vài khẳng định nói tuyệt đối hơn thực tế."
+}

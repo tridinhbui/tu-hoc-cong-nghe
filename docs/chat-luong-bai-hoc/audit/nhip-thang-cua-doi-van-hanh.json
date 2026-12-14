@@ -1,0 +1,111 @@
+{
+  "slug": "nhip-thang-cua-doi-van-hanh",
+  "id": 1516,
+  "unit": "L067-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lý do kia đều đúng và đều chung chung.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều đúng, trong khi câu hỏi 'Vì sao đội vận hành nên ngồi cùng đội sản phẩm' không giới hạn 'lý do chính' hay 'quan trọng nhất' - người chọn 'đội sản phẩm cần hiểu các ràng buộc kỹ thuật' bị chấm sai dù lời giải nói nó đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Lý do nào khiến nhịp tháng không chạy được nếu thiếu đội sản phẩm?', hoặc thay ba nhiễu bằng những lý do sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba dấu hiệu kia đều là triệu chứng và có nhiều nguyên nhân.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi 'Dấu hiệu nào', và lời giải thừa nhận ba phương án kia cũng là triệu chứng (dấu hiệu) của nghi thức - nhiễu cũng đúng. Ngoài ra ý 'nội dung không đổi giữa các tháng ngoài con số' không được dạy ở khối nào trong sections, chỉ có trong keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Dấu hiệu nào chỉ thẳng vào việc phần diễn giải không đọc số liệu?' và thêm một đoạn trong thân bài về dấu hiệu này.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Một quyết định cụ thể: dừng gì, đổi ngưỡng nào, ai làm gì trước ngày nào",
+      "loai": "quiz",
+      "vi_sao": "Ý 'kết bằng một quyết định' chỉ nằm ở closing, realWorldExample và diagram; trong thân bài chỉ có bước flow 'Chốt việc cho tháng sau' nói gián tiếp. Đáp án cũng dài hơn hẳn ba phương án kia.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào một heading và đoạn văn trong thân bài, kèm ví dụ một quyết định đạt và một kết luận kiểu 'theo dõi thêm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "Cắt chúng đi thì bộ báo cáo ngắn lại và không mất thông tin nào - vì thông tin chỉ tồn tại khi có người đọc ra nó",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mạnh, không kèm điều kiện: một bảng chỉ số ổn định không cần bình luận mỗi tháng vẫn có thể là thứ người ta dùng để phát hiện lệch. Cùng lối nghĩ ở practicePrompt.explanation ('nghĩa là chưa ai đọc nó') khiến nhiễu 'biểu đồ trùng lặp' trở thành lựa chọn cũng bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: bảng không bình luận là ứng viên cắt đầu tiên, nhưng hỏi chủ bảng có dùng nó để cảnh báo không trước khi cắt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Kết bằng một quyết định",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật: không có công ty, đội, tình huống; nội dung là nguyên tắc chép lại gần nguyên văn ở closing và lời giải quiz[2] ('một giờ của tám người').",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ cụ thể (một buổi rà soát tháng của đội nền tảng, con số, quyết định đã ra) hoặc dùng lại tình huống độ trễ tăng 18%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Nhịp tháng là chỗ duy nhất mà số liệu vận hành gặp quyết định sản phẩm, và phần lớn nó bị làm thành một nghi thức báo cáo.",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters và gần trùng summary.keyIdea; lead chỉ một câu nên bài không có phần dẫn dắt.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead bằng tình huống: bộ báo cáo hai mươi trang, buổi họp kết bằng cái gật đầu; giữ whyItMatters cho lý do.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thứ tự quan trọng",
+      "loai": "su-pham",
+      "vi_sao": "Ba heading 'Phần duy nhất không tự động hoá được', 'Thứ tự quan trọng', 'Ai phải có mặt' là nhãn, không phải mệnh đề; mỗi heading chỉ có một khối ngắn. Chốt số là gì, làm thế nào, bình luận có cấu trúc ra sao (điều gì đổi, vì sao, nghĩa là gì) đều không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề ('Chốt số trước, vì câu chuyện có sẵn sẽ sửa con số') và thêm đoạn giải thích quy trình chốt số và khung một dòng bình luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Phần số liệu: bảng chỉ số đầy đủ của chính tháng so với chính tất cả các tháng trước",
+      "loai": "bien-tap",
+      "vi_sao": "Câu không tự nhiên ('của chính tháng so với chính tất cả'); ngoài ra lời giải coi 'phần tóm tắt các điểm chính' là tự động hoá được, điều không hiển nhiên vì chọn điểm chính cần phán đoán.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Phần số liệu: bảng chỉ số của tháng này so với các tháng trước'; trong lời giải nói rõ tóm tắt tự động là tóm tắt số, không phải tóm tắt ý.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario độ trễ tăng 18% cho thấy cụ thể cách một câu chuyện có sẵn làm người phân tích loại nhầm hai ngày số liệu, đúng cơ chế bài muốn dạy.",
+  "giong_van": "Câu ngắn, giọng chắc, nhưng heading là nhãn, lead một câu trùng whyItMatters và cùng một câu ('một giờ của tám người') lặp ở ba trường."
+}

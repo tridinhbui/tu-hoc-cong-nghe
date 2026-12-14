@@ -1,0 +1,37 @@
+{
+  "unit": "L108-2",
+  "claims": [
+    {
+      "slug": "hoi-bang-tinh-bang-tieng-viet-thuong",
+      "where": "sections[1].rows[1][2] (feynman, hàng 'Người kia làm gì', cột 'Trợ lý trong bảng tính')",
+      "quote": "Viết công thức và điền kết quả",
+      "claim": "Trợ lý tích hợp trong bảng tính (Copilot trong Excel, Gemini trong Google Sheets) thời điểm 2026-11 nhận câu hỏi tiếng Việt và đặt được công thức vào ô, không chỉ trả lời trong khung chat.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.microsoft.com/en-us/office/get-started-with-copilot-in-excel-d7110502-0334-4b4f-a175-a73abdfc118a", "trich": "Copilot in Excel can edit your workbook directly based on your requests."},
+        {"url": "https://support.microsoft.com/en-us/topic/supported-languages-for-microsoft-copilot-94518d61-644b-4118-9492-617eea4801d8", "trich": "Vietnamese (danh sách ngôn ngữ prompt/response; áp dụng cho mọi trải nghiệm Copilot)"},
+        {"url": "https://support.google.com/docs/answer/14218565", "trich": "You can use Gemini to generate formulas in Sheets."},
+        {"url": "https://support.google.com/docs/answer/14925782", "trich": "You can use the Gemini in Sheets side panel in: ... Vietnamese"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm một câu nhỏ: với Gemini, công thức gợi ý được chèn khi bạn bấm Insert; với Copilot trên điện thoại, thường chỉ có chế độ chat.",
+      "ghi_chu": "Copilot in Excel có chế độ Edit (Windows, Mac, Web) sửa thẳng sổ tính; iPad edit đang triển khai, iPhone/Android chỉ chat. Gemini in Sheets sinh công thức, người dùng chọn ô rồi bấm Insert để chèn. Tiếng Việt có trong danh sách ngôn ngữ của cả hai. Hết lượt WebSearch nên xác minh bằng WebFetch trực tiếp các trang hỗ trợ chính thức."
+    },
+    {
+      "slug": "hoi-bang-tinh-bang-tieng-viet-thuong",
+      "where": "sections[4].steps[1].detail (flow, bước 'Xin công thức, không chỉ kết quả')",
+      "quote": "Yêu cầu trợ lý đặt kết quả vào một ô có công thức để bạn còn nhìn thấy nó tính từ đâu.",
+      "claim": "Tính năng chèn công thức vào ô có ở mọi gói/phiên bản người học thường dùng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.microsoft.com/en-us/topic/5058f273-5e28-4a9d-9de6-bf07478ae152", "trich": "don't have access to Copilot in Word, Excel, PowerPoint and OneNote (Copilot Chat Basic)"},
+        {"url": "https://support.microsoft.com/en-us/topic/5058f273-5e28-4a9d-9de6-bf07478ae152", "trich": "Microsoft 365 Personal, Family, or Premium ... only the subscription owner"},
+        {"url": "https://support.microsoft.com/en-us/office/get-started-with-copilot-in-excel-d7110502-0334-4b4f-a175-a73abdfc118a", "trich": "iPhone and Android: Chat mode only."},
+        {"url": "https://support.google.com/docs/answer/14218565", "trich": "This feature requires an eligible Google Workspace or Google AI plan."}
+      ],
+      "de_xuat": "Câu trong bài không khẳng định 'mọi gói' nên không sai, nhưng nên thêm lối dự phòng: nếu gói/thiết bị chỉ cho trợ lý trả lời trong khung chat, hãy xin nó đưa công thức rồi tự dán vào ô để vẫn thấy được nó tính từ đâu.",
+      "ghi_chu": "Không phải mọi gói đều có: Copilot trong Excel cần giấy phép đủ điều kiện (tài khoản cơ quan cần add-on Microsoft 365 Copilot; gói Personal/Family/Premium chỉ chủ thuê bao dùng trong app desktop); bản di động chủ yếu chỉ chat. Gemini trong Sheets cần gói Workspace hoặc Google AI đủ điều kiện. Không tìm được nguồn chính thức nói về Excel bản mua đứt 2021/2024 (FAQ Copilot in Excel trả 404). Kết luận 'dung' áp cho chỉ dẫn trong bài; giả định phổ quát thì không đúng, nên bổ sung lối dự phòng."
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "slug": "ngan-sach-va-du-bao-dung-luong",
+  "id": 1214,
+  "unit": "L048-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].text",
+      "quote": "Kế hoạch phục vụ 1.000 lượt mỗi giây với 100 vCPU-giờ cho mỗi nghìn lượt, tức 100.000 vCPU-giờ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn vị không khớp phép nhân: 1.000 lượt/giây × 100 vCPU-giờ/nghìn lượt = 100 vCPU-giờ mỗi giây, không ra 100.000; muốn ra 100.000 thì đơn giá phải là 100 vCPU-giờ cho mỗi lượt/giây. Tính theo quý thật (1.000 lượt/giây ≈ 7,78 tỷ lượt/quý) thì con số là ~777,6 triệu vCPU-giờ. Cùng đơn vị sai lặp ở sections[13].steps[0].detail, sections[13].steps[1].detail và sections[12].nodes.muasam.text ('vCPU-giờ cho mỗi nghìn lượt'). Phép tách chênh lệch (−10.000 + 4.500 = −5.500) thì đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi đơn giá thành '100 vCPU-giờ trong quý cho mỗi lượt/giây duy trì' (hoặc đổi lưu lượng sang 'nghìn lượt mỗi quý') ở cả bốn chỗ, giữ nguyên các con số còn lại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "xấu nhất = 180 triệu nếu một vùng chết và toàn bộ tải dồn sang vùng còn lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Một vùng chết không làm tổng số lượt gọi của người dùng tăng từ 100 lên 180 triệu; nó dồn cùng lượng tải đó lên ít máy hơn, nên thứ cần dự báo là dung lượng dự phòng mỗi vùng (headroom N+1), không phải tổng nhu cầu. Mô hình hoá như tổng tải tăng sẽ khiến người học cộng sai dự báo nhu cầu và bỏ sót câu hỏi đúng: vùng còn lại có chịu được gấp đôi tải của chính nó không.",
+      "nguon": null,
+      "de_xuat": "Viết lại kịch bản xấu nhất theo tải trên mỗi vùng: tổng vẫn 100 triệu, nhưng vùng còn lại phải chịu toàn bộ, tức cần dư dung lượng gấp đôi phần nó thường chạy; tách riêng kịch bản tăng tải thật (chiến dịch, đột biến).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Hạn mức co theo tải thực tế nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm 'hạn mức co theo tải' không xuất hiện ở bất kỳ khối nào trong sections; chỉ có ở keyTakeaways[2] và trong chính lời giải quiz. Phép tách chênh lệch ở sections[9] gần ý này nhưng không gọi tên và không dạy việc dựng lại hạn mức ở lưu lượng thực tế.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau sections[9] gọi tên hạn mức co theo tải: phần co giãn dựng lại theo lưu lượng thật (ví dụ 40 nghìn × 80% = 32 nghìn), phần tải nền giữ nguyên, rồi mới so.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Đội lập kế hoạch cho 1.000 lượt mỗi giây nhưng thực tế đạt 1.400. Hạn mức co theo tải xử lý chênh lệch này thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Câu áp dụng cho một khái niệm thân bài không dạy (xem quiz[1]); phân biệt phần co giãn với phần tải nền cố định — chỗ phương án nhiễu quiz[3].options[2] khai thác — cũng không có trong sections.",
+      "nguon": null,
+      "de_xuat": "Dạy phân biệt phần tải nền và phần co giãn trong thân bài cùng đoạn bổ sung cho quiz[1].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "nếu giữ nguyên tốc độ ấy thì phần để trống hết sạch trước khi hết năm",
+      "loai": "dap-an",
+      "vi_sao": "Theo số trong câu hỏi: tải nền 45 nghìn mỗi nửa năm → khoảng 90 nghìn cả năm, còn 10 nghìn trong tổng cấp 100 nghìn, nên phần để trống (40 nghìn) chưa hết sạch nếu giữ nguyên tốc độ. Ngoài ra dự báo cùng kỳ 40 nghìn trên 60 nghìn cả năm là một dự báo dồn về nửa đầu, ngược với tải đang tăng, mà đề không nói.",
+      "nguon": null,
+      "de_xuat": "Hoặc nói 'nếu tốc độ tăng tiếp tục' và đưa một phép tính cho thấy cạn, hoặc đổi số (ví dụ dự báo cùng kỳ 30 nghìn, thực tế 45 nghìn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Để chia máy chủ cho các đội",
+      "loai": "quiz",
+      "vi_sao": "Hai phương án nhiễu 26 và 23 ký tự đứng cạnh hai phương án ~80 ký tự (luật 6), nên bị loại ngay; và chính bài dạy lập từ trên xuống là 'phân bổ cho từng đội', nên phương án này đúng một phần theo bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại hai phương án ngắn thành sai lầm thật cùng độ dài, ví dụ 'Để đặt một con số dự đoán tải cho cả năm rồi giữ nguyên không đổi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Kế hoạch dung lượng là công cụ điều khiển: đặt mốc, đối chiếu thực tế, chỉnh hạn mức",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu 'là công cụ điều khiển, không phải báo cáo/dự đoán' lặp ở sections[0], explanation, summary.keyIdea, keyTakeaways[0] và sections[14].lines[0] — năm vị trí, không vị trí nào thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở lead; cho keyIdea và closing nói hệ quả (ví dụ: chênh lệch phải tách nguyên nhân mới thành việc giao được).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].left.text",
+      "quote": "Mỗi đội ước tính nhu cầu của mình rồi tổng hợp lên.",
+      "loai": "su-pham",
+      "vi_sao": "Khối comparison lặp lại gần nguyên sections[4] và sections[5] (cùng ưu/nhược điểm), lại đặt sau phần phân tích chênh lệch nên cắt ngang mạch tách nguyên nhân → scenario.",
+      "nguon": null,
+      "de_xuat": "Gộp ý vào sections[4]/[5] hoặc dời comparison lên ngay sau sections[5], thay bằng đoạn ngắn cùng độ dài để giữ vị trí khối scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Ba kịch bản tải để biết trước ngưỡng nào phải bấm nút cấp thêm",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nêu ba con số kịch bản; không dạy cách biến kịch bản thành ngưỡng cấp thêm (mức sử dụng mục tiêu, thời gian chờ để có dung lượng), dù takeaway và lời giải quiz[2] khẳng định đó là giá trị của ba kịch bản.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[7] một câu cơ chế: ngưỡng = mức tải mà tại đó dung lượng còn lại chỉ đủ cho thời gian chờ cấp thêm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Chậm chạp trong tổng hợp là nhược điểm của hướng từ dưới lên, hướng ngược lại.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài nêu nhược điểm của từ dưới lên là tổng vượt dung lượng mua được, không nói nó chậm; lời giải đưa vào một khẳng định mới.",
+      "nguon": null,
+      "de_xuat": "Nhắc nhược điểm đã dạy: tổng từ dưới lên thường vượt xa dung lượng mua được.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "các đội chia nhau thế nào'?",
+      "loai": "bien-tap",
+      "vi_sao": "Dấu hỏi đặt sau dấu nháy đóng, câu lời giải kết thúc lửng như câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Đặt dấu hỏi trong nháy hoặc chuyển thành câu kể.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 1000×100=100000, 900×105=94500, chênh −5500 = (900−1000)×100 + (105−100)×900 = −10000 + 4500. Phép tách đúng; đơn vị đơn giá không khớp (xem findings)."
+    },
+    {
+      "where": "quiz[1].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "40 nghìn × 80/100 = 32 nghìn."
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "45 nghìn/nửa năm → 90 nghìn/năm, còn 10 nghìn trong 100 nghìn; không 'hết sạch' nếu giữ nguyên tốc độ."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "10-cong-thuc-phong-van-ky-thuat",
+      "noi_dung": "Bài kia coi việc một vùng chết là lý do giữ thêm node dự phòng ('bốn node chỉ là để chịu được lúc một vùng chết'), không phải tổng tải tăng; bài này mô hình hoá vùng chết thành tổng lượt gọi tăng từ 100 lên 180 triệu."
+    }
+  ],
+  "diem_manh": "Phép tách chênh lệch thành phần lưu lượng và phần đơn giá được tính từng bước, cộng khớp, và scenario dẫn đúng tới việc giao phần đơn giá cho đội sở hữu dịch vụ.",
+  "giong_van": "Câu ngắn, rõ, giữ vCPU-giờ; nhưng dấu vết chuyển từ bài ngân sách tài chính (đơn giá, kỷ luật tổng chi, hạn mức co theo tải) và ý 'công cụ điều khiển' lặp năm lần."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-bieu-mau-ket-noi-bang-theo-doi",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần lõi của lời buộc đúng: không khối nào trong sections (lead, feynman, heading, paragraph, flow, list, comparison, aiLab, scenario, closing) nhắc tới yêu cầu trùng; quy tắc chỉ được nêu ở keyTakeaways[4], và chỉ nêu kết luận, không giải thích. Nhưng mức High bị thổi phồng. (1) keyTakeaways[4] có hiện cho người học: FreeRecallCard trong components/LessonPageClient.tsx in toàn bộ keyTakeaways (khối Feynman ở trên chỉ in slice(0,3), nên không có ý này). Vậy quy tắc có xuất hiện trong bài, chỉ là không được dạy ở thân bài. (2) Câu hỏi trả lời được bằng nguyên tắc mà thân bài đã dạy: máy không tự quyết thay người phụ trách (flow, bước 3-4; aiLab 'auto'). Ba phương án nhiễu đều làm mất hoặc ghép yêu cầu mà không có người duyệt, nên người hiểu bài không bị chấm sai; cái giá là câu dễ, không phải câu bất công. (3) Ý phụ 'options[3] tự mâu thuẫn' không đứng vững. 'Cho cả hai dòng vào nhưng tự đổi thành một dòng duy nhất' tả một cơ chế tự gộp có thật (chèn cả hai rồi khử trùng tự động). Câu viết vụng nhưng không phi lý, và chính explanation đã bác nó gián tiếp (máy không biết chắc là trùng).",
+    "bang_chung": "Quét chuỗi 'trùng|giống nhau|gộp' trên toàn bộ JSON của bài: chỉ khớp ở quiz[3] (câu hỏi, các phương án, explanation) và keyTakeaways[4]; sections không khớp lần nào. Bài trước (bang-theo-doi-viec-can-lam-cho-ca-nhom-nho, id 2548) chỉ có 'làm trùng một đơn' theo nghĩa hai người cùng nhận việc, không bàn chuyện khử dòng trùng. LessonPageClient.tsx dòng 446 in keyTakeaways.slice(0, 3); dòng 505-560 FreeRecallCard in đủ keyTakeaways. Câu giữa bài là quiz[floor(5/2)] = quiz[2], nên quiz[3] nằm trong quiz ở sidebar."
+  }
+]

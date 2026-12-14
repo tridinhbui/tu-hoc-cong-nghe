@@ -1,0 +1,27 @@
+{
+  "unit": "L070-1",
+  "claims": [
+    {
+      "slug": "ir-cong-bo-thong-tin-va-thoi-diem",
+      "where": "realWorldExample.description",
+      "quote": "GDPR ở châu Âu và Nghị định 13/2023 ở Việt Nam đều đặt thời hạn 72 giờ để thông báo sự cố lộ lọt dữ liệu cá nhân.",
+      "claim": "Nghị định 13/2023 là căn cứ hiện hành (2026-11) với thời hạn thông báo 72 giờ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra lại trên vbpl.vn / thuvienphapluat.vn: hiệu lực của Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 (dự kiến từ 01/01/2026) và nghị định hướng dẫn; nếu Luật đã thay thế Nghị định 13/2023 thì đổi câu thành 'Luật Bảo vệ dữ liệu cá nhân 2025 (thay Nghị định 13/2023)' và giữ con số 72 giờ nếu văn bản mới vẫn ghi vậy.",
+      "ghi_chu": "Không tìm được nguồn: hạn mức WebSearch của lượt này đã cạn ngay ở truy vấn đầu tiên, nên không có URL nào được mở. Theo hiểu biết sẵn có (CHƯA kiểm chứng bằng nguồn): Quốc hội thông qua Luật BVDLCN số 91/2025/QH15 tháng 6/2025, hiệu lực 01/01/2026, và Luật này thay thế phần lớn Nghị định 13/2023 — nếu đúng thì đến 2026-11 việc gọi Nghị định 13/2023 là căn cứ là đã lỗi thời (het-han, mức High vì con số 72 giờ có lẽ vẫn giữ). Cần người xác minh có hạn mức tìm kiếm chạy lại."
+    },
+    {
+      "slug": "ir-cong-bo-thong-tin-va-thoi-diem",
+      "where": "realWorldExample.description",
+      "quote": "đồng hồ chạy từ lúc tổ chức biết sự cố, không phải từ lúc lãnh đạo họp xong về nó.",
+      "claim": "Mốc 72 giờ trong văn bản Việt Nam tính từ lúc tổ chức biết sự cố.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra nguyên văn Điều 23 Nghị định 13/2023 và điều tương ứng trong Luật 91/2025/QH15 cùng nghị định hướng dẫn; nếu văn bản VN tính từ lúc xảy ra vi phạm thì tách câu: GDPR (Điều 33) tính từ lúc 'becoming aware', còn văn bản VN tính theo mốc khác.",
+      "ghi_chu": "Không có nguồn (hết hạn mức tìm kiếm). Theo trí nhớ, CHƯA kiểm chứng: Điều 23 khoản 1 Nghị định 13/2023 ghi 'chậm nhất 72 giờ sau khi xảy ra hành vi vi phạm', tức tính từ lúc vi phạm xảy ra chứ không phải từ lúc biết; GDPR Điều 33 mới tính từ lúc biết. Nếu đúng vậy thì câu bài học gộp GDPR và Nghị định 13 vào cùng mốc 'lúc biết' là sai đối với văn bản VN, và practicePrompt/summary.commonMistake của chính bài này ('đồng hồ chạy từ khi sự kiện phát sinh') lại nói một mốc khác với realWorldExample — mâu thuẫn nội bộ đáng kiểm tra. Mốc trong Luật 2025 chưa rõ."
+    }
+  ]
+}

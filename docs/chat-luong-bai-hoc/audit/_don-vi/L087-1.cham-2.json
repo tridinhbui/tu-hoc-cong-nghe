@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "dang-ky-rui-ro-ngan-dung-tri-tuong-tuong",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Không có mã, khẳng định đúng; nhưng quiz[1].explanation gọi đáp án là \"Rủi ro đầu\" trong khi đáp án đã bị đảo sang vị trí 1 (High), và kịch bản tự mâu thuẫn \"Thứ Hai\" với \"nay là thứ Năm\". Cơ chế chọn năm rủi ro (ưu tiên theo khả năng/tác động) chỉ được nêu chứ không dạy, bài chỉ có một heading nên mạch lập luận mỏng; aiLab và scenario gắn sát việc thật."
+  }
+]

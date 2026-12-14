@@ -1,0 +1,165 @@
+{
+  "slug": "lop-bao-ve-lam-doi-hanh-vi",
+  "id": 1744,
+  "unit": "L072-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 2, "T4": 2, "T5": 1, "T6": 2},
+  "total": 47.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lý do kia đều đúng cho mọi thay đổi kỹ thuật.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều đúng, trong khi câu hỏi \"Vì sao lợi ích của một biện pháp an toàn nên được đo sau khi triển khai?\" không giới hạn vào lý do riêng của biện pháp an toàn. Người hiểu bài chọn \"giả định về tần suất có thể không đúng\" vẫn bảo vệ được và bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Lý do RIÊNG của biện pháp an toàn, không áp cho mọi thay đổi kỹ thuật, là gì?\" hoặc viết lại ba nhiễu thành ba lý do sai thật (vd. \"vì trước triển khai không thể ước lượng được gì\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "nên kết luận đừng dựng là sai",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải bác một phương án \"đừng dựng\" không có trong bốn phương án. Trong khi đó nhiễu \"Kèm biện pháp kiểm soát để chặn hành vi trôi\" chính là điều bài khuyên (giữ hậu quả, đặt tín hiệu), và \"Cân nhắc kỹ hơn vì lợi ích thật thấp hơn\" cũng đúng theo lập luận của bài - hai nhiễu cũng đúng, không bị lời giải bác.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành sai lầm thật: \"Đừng dựng vì lợi ích ròng gần như bằng không\", \"Chỉ cần nhắc đội cẩn thận hơn là đủ\"; sửa lời giải cho khớp với bốn phương án hiện có.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Một giới hạn về số lần được tự khôi phục trước khi cần con người can thiệp",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Cơ chế tự khôi phục nên đi kèm điều gì?\" không giới hạn. Giới hạn số lần tự khởi động lại rồi chuyển cho người (StartLimitBurst của systemd, backoff CrashLoopBackOff của Kubernetes) là thực hành chuẩn và chính nó tạo ra tín hiệu buộc người xem. Lời giải không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật, vd. \"Tắt nhật ký khi tự khôi phục để không gây báo động giả\", hoặc hỏi \"điều gì giữ cho hậu quả còn thấy được\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Theo dõi chặt các chỉ số chất lượng để phát hiện sớm khi chúng bắt đầu xấu đi",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gạt \"theo dõi\" vì chỉ tác động lên ý thức, nhưng kịch bản của chính bài cho kết cục tốt ở nhánh \"Đếm lần khởi động lại, đưa lên bảng theo dõi\" và quiz[3] khoá đáp án \"Một tín hiệu rõ ràng\". Bài tự mâu thuẫn; người làm theo kịch bản chọn phương án này và bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật (vd. \"Bỏ lớp bảo vệ đi để đội tự cẩn thận lại\") hoặc phân biệt rõ trong lời giải theo dõi-làm-hậu-quả-thấy-được với nhắc nhở.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Giữ một phần hậu quả ở lại phía người ra quyết định",
+      "loai": "su-pham",
+      "vi_sao": "Biện pháp được khoá là đáp án (giữ một phần hậu quả, người phát hành là người trực) không xuất hiện ở khối nào trong sections; thân bài chỉ nói \"cách xử lý cũng phải ở tầng cấu trúc\". Nó chỉ có ở keyTakeaways, summary.action và lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sau comparison một câu nêu biện pháp cấu trúc cụ thể: để lại một phần hậu quả (người phát hành trực sự cố của bản mình) và làm lớp bảo vệ để lại tín hiệu; khối nằm trước exercise nên chỉ sửa khối có sẵn, không thêm khối.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba phương án kia đều tốt và đều tác động lên quy trình chứ không lên động cơ",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Nên thêm gì vào thiết kế?\" không giới hạn, và lời giải tự nhận ba nhiễu đều tốt - nhiễu cũng đúng. \"Một giới hạn số lần quay lại trong ngày\" còn là một cách giữ hậu quả lại phía người phát hành.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Thứ gì chặn được việc ngưỡng cẩn thận trôi xuống?\" hoặc thay nhiễu bằng sai lầm thật (vd. \"Cho quay lại im lặng để không làm phiền người trực\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "nên lợi ích ròng luôn nhỏ hơn con số tính trên giấy",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Luôn\" là khẳng định quá mạnh: mức bù rủi ro (risk compensation, hiệu ứng Peltzman) được đo rất khác nhau giữa các lĩnh vực và có nơi gần bằng không. whyItMatters cũng viết \"Mọi lớp bảo vệ đều đổi cách người ta hành động\" mà không nói giới hạn.",
+      "nguon": null,
+      "de_xuat": "Viết \"thường nhỏ hơn\" và thêm một câu nói mức bù tuỳ việc hậu quả có còn thấy được hay không.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].left.text",
+      "quote": "Bên biết mình mong manh nhất là bên tích cực nhất đi tìm nó.",
+      "loai": "su-pham",
+      "vi_sao": "Hai cơ chế cốt lõi (lựa chọn bất lợi, rủi ro đạo đức) chỉ được NÊU trong một comparison hai câu, không có bước nào giải thích vì sao, không gọi tên thuật ngữ gốc (adverse selection, moral hazard) để người học tra tiếp; bài chỉ có đúng một heading nên không thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm tên thuật ngữ Anh vào comparison; tách paragraph sau thành hai heading-mệnh đề (vd. \"Lưới an toàn hút về phía người rủi ro nhất\" / \"Hậu quả nhẹ đi, ngưỡng cẩn thận trôi theo\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Lệch động cơ thứ hai xuất hiện khi bên bảo vệ không biết rõ rủi ro thật là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài đặt cơ chế này ở cột TRÁI (\"Trước khi có lớp bảo vệ\"), tức cơ chế thứ nhất, nhưng câu hỏi gọi là \"thứ hai\"; câu cũng ngữ pháp gượng. Nhiễu \"Bên bảo vệ tính giá cao để bù phần chưa rõ\" là hệ quả thật của lựa chọn bất lợi.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Khi bên bảo vệ không biết rõ rủi ro của từng khách, điều gì xảy ra với tập khách?\" và thay nhiễu tính giá cao bằng một sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].solution",
+      "quote": "if (n >= 2 * mucDau) dong += \" - CẢNH BÁO\";",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: starter trượt, solution khớp expectedOutput. Nhưng bài tập chỉ là một dòng if trên một bộ dữ liệu; \"if (n >= 4)\" hay \"if (i >= 3)\" cũng qua, nên không phụ thuộc việc hiểu ngưỡng tương đối.",
+      "nguon": null,
+      "de_xuat": "Chạy hàm cảnh báo trên hai chuỗi tuần có mức đầu khác nhau để ngưỡng cứng không qua được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Có thể quay lại bản cũ trong ba mươi giây",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ \"thực tế\" là một giai thoại không tên, không ghi là minh hoạ; trường company chứa một câu chứ không phải tổ chức.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ là tình huống minh hoạ, hoặc dùng một trường hợp công khai có nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Cơ chế bảo vệ âm thầm che đi chính vấn đề nó đang che chở",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu lặp ở sections[4] callout, quiz[3].explanation và keyTakeaways; \"thế giới có mức cẩn thận cũ\" lặp ở quiz[2].explanation, summary.commonMistake, application.secondary; câu mở đầu explanation lặp nguyên ý comparison bên phải.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau sao cho thêm góc nhìn (vd. keyTakeaways nêu cách nhận ra cơ chế âm thầm bằng số lần kích hoạt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Hai lệch động cơ kéo ngược nhau",
+      "loai": "bien-tap",
+      "vi_sao": "Hai cơ chế đều đẩy rủi ro lên, không kéo ngược nhau; bài gọi chúng là \"đối xứng\" về thời điểm chứ không về hướng.",
+      "nguon": null,
+      "de_xuat": "\"Hai lệch động cơ ở hai thời điểm, cùng đẩy rủi ro lên\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[5] exercise.starter", "ket_qua": "khop", "ghi_chu": "Chạy bằng node: in 7 dòng không có CẢNH BÁO, lệch expectedOutput như mong muốn (starter trượt)."},
+    {"where": "sections[5] exercise.solution", "ket_qua": "khop", "ghi_chu": "Chạy bằng node: in đúng từng ký tự expectedOutput (tuần 4-7 có CẢNH BÁO)."},
+    {"where": "sections[6] chart.series", "ket_qua": "khop", "ghi_chu": "Tính bằng lib/lesson-blocks/expr.js: mặc định tuần 0/3/4/12 = 2/3,91/4,88/29,1, vượt mức gấp đôi giữa tuần 3 và 4; không NaN/Infinity ở biên tham số."}
+  ],
+  "cau_can_tra_nguon": [
+    "nên lợi ích ròng luôn nhỏ hơn con số tính trên giấy — nghiên cứu về risk compensation/hiệu ứng Peltzman có ủng hộ \"luôn\" không, hay mức bù có khi bằng không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý chính đúng và đáng dạy - phải đo lợi ích sau khi hành vi đã điều chỉnh - và kịch bản tự khôi phục gắn sát việc vận hành thật.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng cả bài chỉ có một heading, cơ chế chỉ được nêu, và nhiều câu được chép lại nguyên văn qua bốn năm trường."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "hoi-nguoi-gioi-luat-ve-hop-dong-thu-viec",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Đúng hướng và an toàn, có aiLab soát lỗi và scenario tốt, nhưng cơ chế chỉ được nêu (không có gói câu hỏi mẫu thật, không nói khi nào nhân sự được tự trả lời), chỉ một heading và khối list lặp lại flow. Kịch bản 'AI nói không bị phạt rồi công ty viện dẫn điều khoản khác' dễ gây hiểu lệch vì BLLĐ 2019 Điều 27 khoản 2 cho hai bên huỷ thử việc không cần báo trước, không bồi thường; quiz[4] ngầm chấp nhận dán dữ liệu đã che vào công cụ AI chưa duyệt."
+  }
+]

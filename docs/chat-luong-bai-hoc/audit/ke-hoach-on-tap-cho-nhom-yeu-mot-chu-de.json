@@ -1,0 +1,131 @@
+{
+  "slug": "ke-hoach-on-tap-cho-nhom-yeu-mot-chu-de",
+  "id": 2031,
+  "unit": "L085-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Học lặp cách quãng giúp nhớ lâu hơn học một mạch",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi khoá vào hiệu ứng học cách quãng (spacing), nhưng thân bài không một lần nhắc tới nó: bài biện minh ba buổi ngắn bằng thời gian thật (15 phút giờ ra chơi) và một mục tiêu mỗi buổi. Người học chỉ đọc bài sẽ chọn theo đoán; đây là khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài giải thích vì sao ôn rải ra vài ngày nhớ bền hơn ôn dồn (và giới hạn: ba buổi liền ba ngày khác ôn cách tuần), hoặc đổi câu hỏi sang lý do bài đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì AI chỉ chia kế hoạch được thành ba buổi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, cùng với \"Vì ba buổi luôn cho kết quả tốt hơn hai buổi trong mọi trường hợp\" (công thức tuyệt đối \"luôn... mọi trường hợp\"); câu bốn phương án còn hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Vì buổi dài khiến AI khó viết đủ bài tập cho từng nhóm lỗi\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì AI nhầm các em nếu có hơn năm tên",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; ba nhiễu của câu đều là lý do kỹ thuật bịa (chậm, nhầm tên, thiên vị) nên đáp án lộ ngay.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu như \"Vì AI cần điểm từng em mới chia được nhóm lỗi\" - một niềm tin thật làm người dùng dán dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Cắt xuống một mục tiêu nhỏ vừa 15 phút",
+      "loai": "quiz",
+      "vi_sao": "Đáp án 38 ký tự ngắn nhất duy nhất, cạnh nhiễu 75 ký tự; lệch xa dải ±20% (luật 6). quiz[0] cũng có đáp án ngắn nhất duy nhất.",
+      "nguon": null,
+      "de_xuat": "Rút nhiễu dài (\"Kéo dài sang buổi học chính khoá mà không báo lại cho các em khác trong lớp\") về dải chung; không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "là dữ liệu cá nhân của học sinh nên nên tránh đưa ra ngoài",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp chữ \"nên nên\".",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"nên tránh đưa ra ngoài\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Gật đầu thường chỉ là phép lịch sự.",
+      "loai": "bien-tap",
+      "vi_sao": "Phương án nói \"rồi đếm tay\" nhưng lời giải bác bỏ \"gật đầu\" - lời giải không nói tới đúng phương án nó bác.",
+      "nguon": null,
+      "de_xuat": "Viết \"Giơ tay hay gật đầu thường chỉ là phép lịch sự.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Xem bài sai, gom lỗi thành hai hoặc ba nhóm.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước lặp lại flow ở sections[4], diagram, summary.formula và keyTakeaways; list đứng liền closing (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph nói điều mới, vd. xử lý hai em còn sai sau buổi ba (scenario good đã gợi ý gặp riêng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao 'ôn lại cả chương' ít hiệu quả",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất cho cả bài; cơ chế \"chẩn đoán lỗi trước\" chỉ có một đoạn. Không có chỗ nào dạy cách gom lỗi thành nhóm (tiêu chí gì, lỗi hiếm xử lý sao) ngoài một câu trong flow.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề và đoạn giải thích cách đọc bài sai để gom lỗi, với một ví dụ bài làm cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Kế hoạch chỉ cần nhóm lỗi, không cần biết em nào",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài quy việc không dán tên/điểm về \"hỏi nhà trường nếu chưa rõ quy định\"; dữ liệu học sinh thuộc phạm vi pháp luật bảo vệ dữ liệu cá nhân, không chỉ nội quy trường.",
+      "nguon": null,
+      "de_xuat": "Nêu ngắn cơ sở pháp lý sau khi tra văn bản hiện hành.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 3x + 4 = x - 6 cho x = -5; 5 - 2(x - 3) = 11 - 2x, kiểm tại x = 0, 1, 2."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Học lặp cách quãng giúp nhớ lâu hơn học một mạch — khẳng định đúng theo nghiên cứu về spacing effect, nhưng bài không dạy; nếu thêm vào thân bài nên dẫn nguồn tổng quan (vd. Cepeda và cộng sự 2006).",
+    "Kế hoạch chỉ cần nhóm lỗi, không cần biết em nào — ở 2026-11 văn bản pháp luật nào điều chỉnh việc giáo viên đưa tên và điểm học sinh lên công cụ AI?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ thầy Bình với hai nhóm lỗi cụ thể (sai dấu khi mở ngoặc, chuyển vế) chạy xuyên suốt opening, flow, scenario và aiLab, và câu kiểm nhanh cuối buổi được dạy như vòng phản hồi.",
+  "giong_van": "Câu ngắn, tự nhiên, phép so sánh khám bệnh hợp; nhưng một heading, quy trình lặp ở bốn chỗ và quiz có hai câu nhiễu vô nghĩa."
+}

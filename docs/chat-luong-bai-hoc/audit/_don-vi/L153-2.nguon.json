@@ -1,0 +1,36 @@
+{
+  "unit": "L153-2",
+  "claims": [
+    {
+      "slug": "xoa-that-su-ban-sao-trong-thu-muc-email-va-thung-rac",
+      "where": "quiz[0].options[3] (đáp án đúng, correct: 3) + quiz[0].explanation",
+      "quote": "Vẫn còn trong thùng rác cho tới khi bạn dọn thùng",
+      "claim": "Tệp kéo vào thùng rác của máy vẫn còn nguyên trong đó cho tới khi người dùng dọn thùng; không có giờ tự xoá chung cho mọi máy.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5", "trich": "Storage Sense is off by default."},
+        {"url": "https://support.apple.com/guide/mac-help/delete-files-and-folders-on-mac-mchlp1093/mac", "trich": "remain until you empty the Trash"},
+        {"url": "https://support.google.com/drive/answer/2375102?hl=en", "trich": "Files you move to the Trash are deleted forever after 30 days."},
+        {"url": "https://support.microsoft.com/en-us/office/restore-deleted-files-or-folders-in-onedrive-949ada80-0026-4db3-a953-c99083e6a84f", "trich": "restore files or folders deleted within the last 93 days"}
+      ],
+      "de_xuat": "Giữ nguyên đáp án. Có thể thêm vào explanation một vế: 'trừ khi máy bật tự dọn (Storage Sense trên Windows, tuỳ chọn 30 ngày trên macOS); thùng rác trên mây như Google Drive, OneDrive tự xoá sau 30-93 ngày'.",
+      "ghi_chu": "Với thùng rác của máy (Windows/macOS) đáp án đúng ở mặc định: Storage Sense tắt mặc định; macOS giữ tới khi dọn trừ khi bật 'Remove items from the Trash after 30 days' (trang Apple không nói tuỳ chọn này bật hay tắt mặc định). Lưu ý: khi Storage Sense được bật, trang Microsoft nói nội dung Recycle Bin 'will be deleted by default after some time' nhưng không ghi số ngày. Thùng rác trên mây thì tự dọn: Google Drive 30 ngày, OneDrive cá nhân 30 ngày, công việc/trường học 93 ngày (admin có thể đổi), iCloud Drive 30 ngày. Explanation của câu đã nói 'cách hoạt động do hệ thống và cài đặt của công ty quyết định', nên không sai. Vòng tra này dùng WebFetch mở thẳng các trang chính thức vì đã hết lượt WebSearch của lượt chạy."
+    },
+    {
+      "slug": "xoa-that-su-ban-sao-trong-thu-muc-email-va-thung-rac",
+      "where": "sections[4] (list).items[2]; cùng ý ở diagram[2], keyTakeaways[2], sections[5].steps[3]",
+      "quote": "Nơi chỉ IT xử lý: thùng rác chung của hệ thống, bản sao lưu, điện thoại công ty.",
+      "claim": "Người dùng thường không tự xoá vĩnh viễn được khỏi thùng rác chung (ổ dùng chung Google Drive, thùng rác SharePoint); phần này phải nhờ IT.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/a/users/answer/12380484?hl=en", "trich": "Can permanently delete files in the Trash (chỉ vai trò Manager)"},
+        {"url": "https://support.microsoft.com/en-us/office/restore-items-in-the-recycle-bin-of-a-sharepoint-site-6df466b6-55f2-4898-8d6e-c0dff851a0be", "trich": "When you delete the item from the site recycle bin, it goes into the site collection recycle bin."},
+        {"url": "https://support.microsoft.com/en-us/office/restore-items-in-the-recycle-bin-of-a-sharepoint-site-6df466b6-55f2-4898-8d6e-c0dff851a0be", "trich": "For SharePoint, the retention time is 93 days."}
+      ],
+      "de_xuat": "Có thể sửa cho chính xác hơn: 'Nơi chỉ IT hoặc người quản lý ổ chung xử lý: thùng rác chung (ổ dùng chung, SharePoint), bản sao lưu, điện thoại công ty.'",
+      "ghi_chu": "Đúng với người dùng thường. Google Drive bộ nhớ dùng chung: chỉ vai trò Manager được xoá vĩnh viễn trong Thùng rác; Content manager chỉ chuyển được vào Thùng rác. SharePoint: người dùng xoá khỏi thùng rác của site thì tệp chuyển sang thùng rác cấp site collection, nơi site collection admin khôi phục được; tổng thời gian giữ 93 ngày. Chữ 'chỉ IT' hơi tuyệt đối, vì một trưởng nhóm có vai trò Manager của ổ dùng chung (không phải IT) cũng xoá vĩnh viễn được. Lời khuyên thực hành vẫn đúng và an toàn, nên không hạ thành sai. Trang SharePoint không nói thẳng rằng thùng rác cấp site collection chỉ admin mới vào được."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "quan-ly-khoa-ma-hoa",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Đúng, exercise chạy khớp và starter trượt, nhưng cơ chế chỉ dừng ở 'tách kịch bản mất' + số phiên bản khoá: không có envelope encryption/KEK-DEK, không nêu KMS/HSM giữ khoá không rời kho, chỉ một heading, các trường lặp cùng một ý. practicePrompt có nhiễu cũng đúng ('Vì việc xoay vòng làm gián đoạn dịch vụ nếu không chuẩn bị' - chính flow và scenario dạy điều này), quiz toàn hỏi nhắc lại, không câu đọc mã."
+  }
+]

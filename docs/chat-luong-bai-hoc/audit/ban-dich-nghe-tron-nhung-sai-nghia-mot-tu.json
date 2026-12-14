@@ -1,0 +1,129 @@
+{
+  "slug": "ban-dich-nghe-tron-nhung-sai-nghia-mot-tu",
+  "id": 2387,
+  "unit": "L120-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "Chị dịch ngược sang ngôn ngữ gốc trong một phiên khác và thấy chữ \"trước\" quay lại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ví dụ mô tả sai chính cơ chế bài dạy. Bản dịch tiếng Việt ghi \"sau\"; dịch ngược đúng cách (phiên mới, không thấy gốc) phải ra \"after/sau\", và chính chỗ lệch giữa \"after\" và \"before\" của bản gốc mới làm lỗi lộ ra. Nếu bản dịch ngược ra lại \"trước\" thì nó KHỚP với bản gốc - phép thử báo \"không có lỗi\". Người học làm theo ví dụ này sẽ hiểu ngược điều cần so.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Chị dịch ngược bản tiếng Việt trong một phiên khác và thấy nó ra 'after delivery', trong khi bản gốc ghi 'before delivery'. Hai bản lệch đúng ở từ chỉ thời điểm.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Khi bản gốc có dưới mười câu và không có con số nào trong đó, dù nội dung quan trọng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng. Cụm \"dù nội dung quan trọng\" (thêm vào cho đủ độ dài) biến phương án thành một trường hợp người hiểu bài bảo vệ được: một điều khoản bồi thường hay cam kết có thể ngắn và không có số, và callout sections[6] bảo những văn bản đó phải hỏi pháp chế. Lời giải còn khẳng định \"đoạn ngắn không số thì dịch ngược là đủ\" - mâu thuẫn với callout và với chính danh sách từ then chốt của bài (bao gồm/ngoại trừ, trước/sau không cần con số).",
+      "nguon": null,
+      "de_xuat": "Bỏ \"dù nội dung quan trọng\" và đổi thành một hiểu lầm thật, ví dụ \"Khi bản dịch ngược khác bản gốc ở vài chữ nối như 'and', 'the'\"; sửa câu cuối lời giải cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Bản dịch ngược ra \"thanh toán sau khi nhận hàng\" nhưng bản gốc ghi thanh toán trước khi nhận hàng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Kịch bản tự đảo dữ kiện về ai đi trước. Nút bad1 nói bản gốc là \"người bán giao hàng trước\" (tức người mua trả sau khi nhận), còn s2 và good nói bản gốc là \"thanh toán trước khi nhận hàng\" (người mua trả trước). Bad1 lại kể bạn \"đã chuyển khoản trước như bản dịch nói\", trong khi theo s2 bản dịch ghi trả sau. Trong một bài mà kỹ năng duy nhất là bám đúng trước/sau, chính câu chuyện luyện tập lẫn trước/sau.",
+      "nguon": null,
+      "de_xuat": "Chốt một dữ kiện cho cả kịch bản: bản gốc \"seller ships before payment\", bản dịch \"giao sau khi thanh toán\", dịch ngược ra \"after payment\"; sửa bad1, s2, good theo cùng dữ kiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Dịch ngược bắt được lỗi đổi nghĩa rõ ràng, nhưng không bảo đảm đúng sắc thái pháp lý.",
+      "loai": "su-pham",
+      "vi_sao": "Giới hạn quan trọng nhất của chiều dịch ngược bài dạy không được nói: so bản dịch ngược với bản gốc đòi hỏi đọc được ngôn ngữ gốc (bài này là văn bản nhận vào). Ngược lại, bài khach-nuoc-ngoai-nhan-tin-bang-ngon-ngu-la dạy dịch ngược \"không cần biết ngoại ngữ\" - đúng cho chiều gửi đi, nên người học dễ mang nhầm sang đây. Cũng không nói rằng dịch ngược có thể diễn đạt khác hẳn mà không sai, và cùng một mô hình có thể \"sửa hộ\" lỗi ở lượt về.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout: chiều này cần đọc được ngôn ngữ gốc ở các từ then chốt; nếu không đọc được, chỉ còn cách hỏi người biết ngôn ngữ đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Lỗi đổi nghĩa không làm câu vụng hơn, nên đọc lại không bắt được.",
+      "loai": "su-pham",
+      "vi_sao": "Bài khẳng định hiện tượng nhưng không giải thích vì sao máy dịch hay đảo đúng những từ này (phủ định, so sánh, giới từ thời gian ít ảnh hưởng tới độ trôi của câu nên mô hình tối ưu độ trôi không bị \"phạt\" khi đảo chúng). Cơ chế vì sao dịch ngược bắt được chỉ có trong feynman, mà khối này nằm ở mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối giải thích vì sao lỗi tập trung ở nhóm từ trong sections[5] và vì sao một lượt dịch độc lập làm chúng lộ ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Tình huống: điều khoản ký trong ngày mai",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn tình huống; đoạn ngay dưới nó không kể tình huống mà nêu cơ chế. Khối feynman (trực giác duy nhất của bài) ở sections[1] bị dời vào mục gập 'Học sâu hơn', nên phần người học thấy đi thẳng từ lead sang heading, paragraph, flow mà không có lớp trực giác; đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2). Ngoài ra flow (sections[4]) và list (sections[5]) đứng liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho từng bước lập luận (vì sao đọc lại không bắt được → dịch ngược trong phiên mới → soát nhóm từ nào → giới hạn) và một câu nối trước list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Câu mượt không có nghĩa là câu đúng: một từ bị đảo vẫn đọc rất tự nhiên.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý xuất hiện ở whyItMatters, lead, explanation câu mở đầu, quiz[0].explanation, keyTakeaways[0], summary.keyIdea và closing[0] (\"Câu trôi không chứng minh nghĩa đúng\"); không vị trí nào thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở lead và keyTakeaways; viết lại closing và keyIdea quanh điều bài thêm vào: lỗi tập trung ở một nhóm từ nhỏ, nên soát nhóm đó là đủ nhanh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Máy cố tình đổi từ để bạn phải đọc lại bản gốc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không ai tin (máy \"cố tình\"), cùng với quiz[2].options[3] \"Số trang và định dạng phông chữ của toàn bộ văn bản\" và quiz[2].options[2] về tên công ty viết hoa: loại ngay không cần học bài (AGENTS.md luật 3, 4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu lầm thật: \"Vì bản dịch máy luôn dịch đúng từng từ, chỉ sai ở ngữ pháp\" hoặc \"Con số, ngày và đơn vị tiền ít khi bị dịch sai nên không cần soát\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "ai đặt 600 thùng sẽ bị hiểu sai nghĩa vụ",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ chọn con số không cho thấy hậu quả: với bản gốc \"tối thiểu 500\", người đọc bản dịch \"tối đa 500\" sẽ đặt dưới 500 (ví dụ 300) và vi phạm hợp đồng; 600 thì chỉ là bị chặn oan.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"người đọc bản dịch sẽ đặt 300 thùng và vi phạm mức tối thiểu\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "\"Nếu AI vẫn thấy bản gốc, nó sẽ chép lại gần như nguyên văn thay vì dịch từ bản tiếng Việt\" (quiz[1].explanation) — hành vi này có được ghi nhận với các trợ lý AI 2026-11 không, hay chỉ là \"có thể\"?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "khach-nuoc-ngoai-nhan-tin-bang-ngon-ngu-la",
+      "noi_dung": "Bài kia dạy dịch ngược là \"cách kiểm không cần biết ngoại ngữ\" (chiều gửi đi: tiếng Việt → ngoại ngữ → tiếng Việt). Bài này dùng chiều nhận vào và so ở ngôn ngữ gốc, cần đọc được ngoại ngữ, nhưng không nói - không mâu thuẫn thật, nhưng người học dễ áp nhầm kết luận của bài kia."
+    }
+  ],
+  "diem_manh": "aiLab spotError rất sát việc thật: ba lỗi khác loại (đảo trước/sau, đảo tối thiểu/tối đa, câu thuế do AI tự thêm) trên một điều khoản có bản gốc nêu rõ.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên; nhưng chính các ví dụ của bài (realWorldExample, scenario) lẫn trước/sau, và một ý được nhắc lại ở bảy chỗ."
+}

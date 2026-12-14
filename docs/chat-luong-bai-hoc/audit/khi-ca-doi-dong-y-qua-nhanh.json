@@ -1,0 +1,164 @@
+{
+  "slug": "khi-ca-doi-dong-y-qua-nhanh",
+  "id": 1242,
+  "unit": "L055-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Cuộc thảo luận kết thúc nhanh hơn nhiều so với thời gian đã dự kiến",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi là \"Dấu hiệu nào cho thấy đồng thuận CÓ THỂ là giả?\", và luận điểm chính của bài (subtitle \"Đồng thuận nhanh là một tín hiệu cần kiểm\", summary.keyIdea) nói đúng điều phương án nhiễu này nói. options[3] \"không có phương án thay thế nào được xem xét\" cũng là triệu chứng groupthink kinh điển. Lời giải bác chúng bằng \"có thể do nguyên nhân vô hại\" - nhưng câu hỏi chỉ hỏi \"có thể\".",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Dấu hiệu nào phân biệt được đồng thuận giả với đồng thuận thật?\" và thay hai nhiễu bằng những dấu hiệu thật sự không phân biệt được (vd. \"mọi người đều gật đầu\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Người dẫn dắt buổi họp phát biểu sau cùng để không định hướng cuộc thảo luận",
+      "loai": "dap-an",
+      "vi_sao": "Đây chính là kỹ thuật bài dạy như đáp án đúng ở quiz[1] và dòng \"Người thạo nói sau\" của conceptTable. Câu hỏi \"Cách nào giúp đồng thuận phản ánh nhiều góc nhìn độc lập?\" không giới hạn, và lời giải tự nhận \"Ba cách kia đều cải thiện\". Người làm đúng quiz[1] bị chấm sai ở quiz[0] khi chọn cùng ý.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Cách nào thu được ý kiến hình thành TRƯỚC khi ai nghe ý kiến của người khác?\" hoặc thay nhiễu này bằng một sai lầm thật (vd. \"Biểu quyết giơ tay ngay sau khi người đề xuất trình bày\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì sau phản đối đầu thì thảo luận cởi mở hơn",
+      "loai": "dap-an",
+      "vi_sao": "Gần như diễn đạt lại đáp án đúng (\"người thứ nhất đã cho thấy phản đối là chuyện được phép\"): cả hai đều nói người phản đối đầu tiên làm thay đổi bầu không khí. Lời giải không nói vì sao phương án này sai. Cơ chế thật (người thứ hai không còn là người DUY NHẤT đi ngược) thì không phương án nào nói trực tiếp.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án đúng thành \"Vì người thứ hai không còn là người duy nhất đi ngược cả nhóm\" và thay nhiễu bằng một sai lầm khác hẳn (vd. \"Vì người thứ hai đã nghe được lập luận nên tự tin hơn về nội dung\").",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].starter",
+      "quote": "da_noi.append(rieng)",
+      "loai": "ma",
+      "vi_sao": "Bài tập chỉ chấm một bộ dữ liệu có hai người đầu cùng True. Đã chạy: đổi đúng một từ thành da_noi.append(True) in \"Nói lần lượt: 7/7 ủng hộ\" và qua; một cài đặt sai quy tắc (\"nói theo người ngay trước\") cũng in 7/7 và qua. Đầu ra không phụ thuộc vào việc hiểu điều kiện \"hai người đầu cùng ý\".",
+      "nguon": null,
+      "de_xuat": "Thêm một danh sách thứ hai mà hai người đầu khác ý (vd. [True, False, False, True, ...]) và in kết quả của cả hai, để chỉ cài đặt đúng điều kiện mới ra đúng cả hai dòng; thêm explanation nói vì sao starter sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Cảm giác ấy đi ngược với thực tế trong phần lớn trường hợp",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định thực nghiệm không có nguồn và quá rộng: nhiều quyết định được đồng ý nhanh vì chúng hiển nhiên đúng. Lặp lại ở lead. Người học có thể rút ra rằng mọi đồng thuận nhanh đều đáng ngờ, trái với chính câu mở đầu (\"Có thể mọi người đều thấy đúng\").",
+      "nguon": null,
+      "de_xuat": "Viết: \"Cảm giác ấy không phân biệt được đồng thuận đã được kiểm với đồng thuận dây chuyền, và với quyết định lớn thì đó là rủi ro\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[0].en",
+      "quote": "Silent write-up",
+      "loai": "su-pham",
+      "vi_sao": "Bốn cơ chế chỉ được nêu một dòng trong conceptTable, không giải thích vì sao từng cái hoạt động; các hiện tượng thật không được gọi tên (groupthink của Janis, thí nghiệm Asch về một đồng minh, pluralistic ignorance - chính là realWorldExample, pre-mortem của Gary Klein - chính là \"Nêu điều kiện hỏng\"). Các cột \"en\" là nhãn tự đặt, người học không tra được.",
+      "nguon": null,
+      "de_xuat": "Dùng thuật ngữ gốc tra được (brainwriting, HiPPO, devil's advocate, pre-mortem, pluralistic ignorance) và thêm một paragraph giải thích cơ chế của hai kỹ thuật quan trọng nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai loại đồng thuận, một vẻ ngoài",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; conceptTable, callout, exercise, flow, scenario xếp liền không có heading dẫn lập luận, nên đọc riêng heading không ra dàn ý (luật hình dạng 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading cho các bước lập luận, vd. \"Người phản đối đầu tiên trả toàn bộ chi phí\" và \"Sửa bằng cấu trúc buổi họp, không bằng lời nhắc\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "khoảng cách ấy đủ lớn để quyết định phần lớn số ý kiến trái chiều có được nói ra hay không",
+      "loai": "bien-tap",
+      "vi_sao": "Callout gần như trùng nguyên văn quiz[2].explanation; explanation của câu mở đầu chép lại sections[2] và diagram; whyItMatters trùng lead; application.secondary trùng closing (\"lời nhắc rằng ai cũng nên nói thẳng\").",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn thay vì chép lại câu thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Có thể mọi người đều thấy đúng, hoặc chưa ai nghĩ độc lập về nó",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 63 ký tự cạnh ba nhiễu 32–37 ký tự; quiz[1] đáp án đúng dài nhất (68 so với 36–46), quiz[0] đáp án đúng ngắn nhất duy nhất (48 so với 74–76). Chọn theo độ dài đoán được nhiều câu.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu dài hơn bằng chính lập luận sai của nó, không cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Hiệu quả của kỹ thuật này đến từ việc đổi ý nghĩa xã hội của hành động",
+      "loai": "ky-thuat",
+      "vi_sao": "Không nói giới hạn đã biết: nghiên cứu về phản biện được giao (Nemeth và cộng sự) cho thấy nó thường kém hiệu quả hơn bất đồng thật, vì người nghe biết đó là vai diễn và không xét nghiêm túc.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: phản biện được giao hạ chi phí phản đối nhưng lời phản biện dễ bị coi nhẹ; nên kết hợp với viết riêng trước.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Viết ra trước khi nghe là cách duy nhất thu được ý kiến hình thành độc lập thật sự",
+      "loai": "ky-thuat",
+      "vi_sao": "\"cách duy nhất\" quá mạnh: khảo sát ẩn danh trước buổi họp hay phương pháp Delphi cũng thu ý kiến độc lập; conceptTable lặp lại \"Cách duy nhất\".",
+      "nguon": null,
+      "de_xuat": "Viết \"cách rẻ nhất và chắc nhất trong một buổi họp\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Nói lần lượt: 3/7 ủng hộ' - trượt như mong đợi."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput 'Nói lần lượt: 7/7 ủng hộ\\nViết riêng trước: 3/7 ủng hộ'."
+    },
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử vượt: đổi da_noi.append(rieng) thành da_noi.append(True), hoặc cài 'nói theo người ngay trước' - cả hai in đúng expectedOutput và qua."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Cảm giác ấy đi ngược với thực tế trong phần lớn trường hợp — khẳng định thực nghiệm không nguồn",
+    "Hiệu quả của kỹ thuật này đến từ việc đổi ý nghĩa xã hội của hành động — nghiên cứu (Nemeth 2001) cho thấy phản biện được giao kém hiệu quả hơn bất đồng thật; cần tra",
+    "cảm giác ấy mạnh hơn ở trường hợp thứ hai — đồng thuận giả tạo cảm giác chắc chắn mạnh hơn đồng thuận thật có bằng chứng không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập mô phỏng cho thấy bảy người nói lần lượt ra 7/7 ủng hộ trong khi ý kiến thật là 3/7, cùng flow ba phút có detail từng bước, làm cơ chế dây chuyền nhìn thấy được.",
+  "giong_van": "Câu tự nhiên, rõ chủ ngữ; nhưng gần như không có heading, nhiều câu chép nguyên văn giữa các trường và các khẳng định 'duy nhất', 'phần lớn trường hợp' không có nguồn."
+}

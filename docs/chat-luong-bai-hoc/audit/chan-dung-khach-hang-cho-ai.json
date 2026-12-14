@@ -1,0 +1,127 @@
+{
+  "slug": "chan-dung-khach-hang-cho-ai",
+  "id": 1771,
+  "unit": "L073-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Một doanh nghiệp nhỏ nên có bao nhiêu chân dung khách hàng?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không nói gì về số lượng chân dung hay việc tập trung vào nhóm mang nhiều đơn nhất; ý này chỉ có ở keyTakeaways[3] và trong chính explanation của câu.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn trong thân bài (sau list nguồn) về việc bắt đầu bằng một hai chân dung cho nhóm mang lại nhiều đơn nhất, và vì sao mười chân dung làm loãng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao nên dùng lại đúng từ ngữ khách hay dùng trong bài đăng?",
+      "loai": "quiz",
+      "vi_sao": "Lý do dùng lại lời khách trong bài đăng (khách nhận ra vấn đề của mình) không được dạy trong sections; đoạn \"bằng chính lời của họ\" chỉ nói vì sao tin nhắn là nguồn tốt hơn khảo sát. Ý chỉ có ở keyTakeaways[2].",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sau list ví dụ \"bé nhà mình sợ nước\" đối lại \"khắc phục tâm lý e ngại môi trường nước\" (đang nằm trong explanation).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì mạng xã hội ưu tiên hiện những bài có từ khoá khách hay tìm",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi \"vì sao\" không giới hạn \"lý do chính\", và chính explanation thừa nhận \"Từ khoá tìm kiếm có vai trò\"; dùng đúng từ khách hay tìm quả thật giúp bài xuất hiện khi họ tìm kiếm, nên người hiểu bài bảo vệ được phương án nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"lý do chính\" hoặc thay nhiễu bằng một sai lầm thật, ví dụ \"Vì từ của khách luôn ngắn hơn nên bài gọn hơn\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].title",
+      "quote": "Chân dung khách hàng đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Khung ba thành phần (ai trả tiền, hoàn cảnh, nỗi lo) — xương sống của bài và đáp án quiz[0] — chỉ được trình bày đầy đủ trong khối feynman, vốn nằm trong mục gập \"Học sâu hơn\"; phần thân hiển thị chỉ có một heading về nguồn nỗi lo.",
+      "nguon": null,
+      "de_xuat": "Đưa khung ba thành phần thành một heading-mệnh đề và đoạn giải thích trong thân bài, kèm ví dụ lớp bơi đang có ở câu mở đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nỗi lo thật nằm ở đâu",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn câu hỏi; không có lập luận vì sao nỗi lo cụ thể làm AI viết khác đi (cơ chế chỉ được nêu ở explanation câu mở đầu).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề như \"Tuổi và thu nhập không nói vì sao người ta mua\" trước phần nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Không cần, AI tự biết khách từng ngành",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu ngắn bất thường (38 ký tự cạnh 52–65) và gần như vô nghĩa sau khi học bài; cùng mẫu ở quiz[1].options[3] \"Tự đoán xem mình sẽ lo gì\" (25 ký tự).",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thành sai lầm thật, ví dụ \"Một chân dung chung cho mọi khách, vì AI tự điều chỉnh theo từng bài\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Tên thật, số điện thoại và địa chỉ nhà của từng khách hàng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này trùng nội dung đáp án của quiz[4]; hai câu cùng kiểm một ý về dữ liệu cá nhân.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu quiz[0] bằng một khung khác người học hay dùng, ví dụ \"Sản phẩm gì, giá bao nhiêu, bán ở đâu\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Thông tin cá nhân của khách thật không bao giờ được dán vào công cụ AI",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc tuyệt đối hợp lý cho người mới nhưng không báo trước là đơn giản hoá; công cụ doanh nghiệp có thoả thuận xử lý dữ liệu và sự đồng ý của khách là trường hợp khác.",
+      "nguon": null,
+      "de_xuat": "Thêm vế \"trừ khi công cụ được công ty duyệt cho dữ liệu khách và khách đã đồng ý\" hoặc nói rõ đây là quy tắc an toàn mặc định.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu đầu tiên là một nỗi lo cụ thể",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Câu về sợ mua quần áo không vừa…\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "marketing-voi-ai-bat-dau-tu-dau",
+      "noi_dung": "Bài kia (feynman, hàng \"Khách hàng\") nói \"AI giúp phác hoạ chân dung khách: họ là ai, cần gì\", trái với kết thúc bad ask_ai của scenario bài này."
+    }
+  ],
+  "diem_manh": "Scenario tiệm nến thơm buộc người học đi từ tin nhắn thật tới chân dung có nỗi lo, và bắt cả lỗi dán dữ liệu cá nhân.",
+  "giong_van": "Tiếng Việt tự nhiên, ví dụ đời thường dễ hình dung; thân bài hiển thị quá mỏng, phần khung chính bị giấu trong feynman."
+}

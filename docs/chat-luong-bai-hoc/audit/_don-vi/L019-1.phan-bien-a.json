@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "vi-sao-can-cau-truc-du-lieu",
+    "where": "sections[12].starter",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗ hổng có thật: chỉ dời buoc++ ra ngoài và dùng vip.includes (vẫn quét tuyến tính 500 phần tử mỗi đơn) là in đúng expectedOutput. Bộ đếm do người học tự đặt nên đầu ra không phụ thuộc vào việc đổi cấu trúc, trái quy tắc 2 của mục exercise trong AGENTS.md. Hạ xuống Medium: kết quả quiz không bị chấm sai, chỉ là bài tập chấp nhận đúng cái hiểu sai mà bài muốn sửa (includes trông như một bước).",
+    "bang_chung": "node chạy starter gốc: 'Đơn VIP: 500 / Số bước: 875250'. Thay bằng don.filter((d) => { buoc++; return vip.includes(d.khach); }): 'Đơn VIP: 500 / Số bước: 2000', khớp expectedOutput."
+  },
+  {
+    "slug": "mang-va-bo-nho-lien-khoi",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi không nói ngôn ngữ, còn mọi đoạn mã trong bài là JavaScript. Trong JS, Java và Python, mảng hai chiều là mảng của các mảng: mỗi hàng là một đối tượng cấp phát riêng, mảng ngoài giữ tham chiếu (con trỏ) tới từng hàng. Như vậy phương án 0 mô tả đúng ngôn ngữ của bài (chữ 'nối với nhau' hơi lỏng nhưng ý thì đúng). Đáp án được khoá ('một khối liền, các hàng nối tiếp nhau') chỉ đúng với mảng tĩnh C hoặc NumPy theo hàng; Fortran thì lưu theo cột. Người hiểu JS sẽ bị chấm sai. Bài không có câu nào giới hạn phạm vi về C hay mảng tĩnh.",
+    "bang_chung": "JLS §10 (docs.oracle.com/javase/specs/jls/se17/html/jls-10.html): 'multidimensional arrays' là mảng của các mảng (arrays of arrays). Bài: mọi khối code/exercise đều là language=javascript; không có chữ 'C'/'NumPy' trong bài."
+  },
+  {
+    "slug": "mang-va-bo-nho-lien-khoi",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trích dẫn đúng: sections[0..13] không nhắc tới mảng hai chiều hay ma trận. Chỉ closing (sections[14], có hiển thị), keyTakeaways[4], summary.action và application nói tới, và chỉ nói một hệ quả: duyệt theo hàng nhanh hơn theo cột. Không chỗ nào nói ý mà đáp án được khoá khẳng định ('các hàng nối tiếp nhau trong một khối liền'). Người học phải tự suy ra cách bố trí, mà cách bố trí đó lại tuỳ ngôn ngữ. Hạ xuống Medium vì closing có nhắc hệ quả nên vẫn có thể đoán được bằng cách loại trừ.",
+    "bang_chung": "LessonSections.tsx:211 có render 'closing'. closing[0]: 'Duyệt ma trận theo hàng nhanh hơn theo cột ... hệ quả trực tiếp của tính liền khối'. Phần thân và explanation không có chữ 'hai chiều' hay 'hàng nối tiếp'."
+  },
+  {
+    "slug": "danh-sach-lien-ket",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là phần thân không dạy hàng đợi hai đầu. Nhưng closing[0] (được render trong bài, trước quiz) và keyTakeaways[4] nói gần như nguyên văn đáp án được khoá: 'rẻ ở hai đầu', 'giữ được lợi thế bộ đệm'. Bài trước (mang-va-bo-nho-lien-khoi, id 242) cũng đã nhắc hàng đợi hai đầu như cách tránh chèn đầu đắt. Vì vậy quiz[4] trả lời được từ nội dung người học vừa đọc, không ai hiểu bài mà bị chấm sai. Chỉ còn một điểm yếu sư phạm: khái niệm được giới thiệu ngay ở phần kết, và chi tiết cài đặt trong explanation ('nhiều khối liền nhau nối lại') chưa được dạy. Mức Low, không phải High.",
+    "bang_chung": "closing[0]: 'hàng đợi hai đầu là lựa chọn thực tế hơn - nó giữ được lợi thế bộ đệm mà vẫn rẻ ở hai đầu'. Đáp án quiz[4] được khoá: 'Thêm và bớt ở cả hai đầu đều rẻ'. Bài 242 application/closing: 'hàng đợi hai đầu hoặc danh sách liên kết hợp hơn'."
+  }
+]

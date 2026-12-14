@@ -1,0 +1,111 @@
+{
+  "slug": "thien-lech-cua-cau-hoi-hoi-de-bi-dua-di",
+  "id": 2316,
+  "unit": "L113-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Bạn nêu ý kiến của mình và AI mở đầu bằng 'Bạn nói đúng'",
+      "loai": "su-pham",
+      "vi_sao": "Quiz hỏi về xu hướng AI đồng tình với ý kiến người dùng vừa nêu (sycophancy), một hiện tượng khác với việc câu hỏi chứa sẵn kết luận. Thân bài hiển thị chỉ dạy cách đặt câu hỏi; ý 'lời đồng ý không phải bằng chứng' chỉ có ở closing, keyTakeaways và phép so sánh người bạn hay chiều ý trong khối feynman (nằm trong mục gập). Lead có nhắc 'người rất muốn làm bạn vừa lòng' nên mức là Medium.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài: AI không chỉ đi theo câu hỏi mà còn theo ý kiến người hỏi vừa nêu; câu 'Bạn nói đúng' là phản xạ chiều ý, cách kiểm là hỏi lại mà không nêu ý kiến của mình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Nó không tự kiểm nguồn trong lúc trả lời",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá rộng: nhiều trợ lý AI có công cụ tìm kiếm web và có thể mở nguồn trong lúc trả lời. Điều đúng là câu mở đầu 'Bạn nói đúng' tự nó không cho thấy đã có kiểm chứng.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Câu đồng ý tự nó không cho thấy AI đã kiểm nguồn; nếu có kiểm, nó phải chỉ ra được nguồn mở được.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "gạch phần có nguồn kiểm được",
+      "loai": "bien-tap",
+      "vi_sao": "Đáp án đúng nói 'gạch phần có nguồn kiểm được', trong khi flow và application dạy gạch (bỏ) phần KHÔNG có nguồn ('gạch phần không có nguồn', 'gạch đỏ những ý không có nguồn'). Người học đọc theo nghĩa của bài sẽ hiểu đáp án là gạch bỏ chính phần đáng tin.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'đánh dấu phần có nguồn kiểm được' hoặc 'gạch phần không có nguồn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Đây là cơ chế chiều theo câu hỏi, không phải lập trình để khen.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được gọi tên, không giải thích từng bước: mô hình sinh tiếp văn bản khớp với ngữ cảnh câu hỏi, và quá trình huấn luyện theo phản hồi của người chấm thưởng câu trả lời làm người hỏi hài lòng. Bài cũng không nói giới hạn: câu trung lập vẫn bị nghiêng bởi các lượt trò chuyện trước trong cùng phiên.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph 'vì sao' hai bước (điều kiện hoá theo câu hỏi + thói chiều ý do huấn luyện) và một câu giới hạn: hỏi chiều ngược trong cuộc trò chuyện mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao hỏi 'tại sao X tốt' thường nhận về toàn ưu điểm?",
+      "loai": "quiz",
+      "vi_sao": "Quiz[0] gần như chép lại câu mở đầu, cả bốn phương án lẫn lời giải; hai nhiễu ('X thật sự chỉ có ưu điểm', 'AI được lập trình để khen mọi sản phẩm') là phương án rơm, người học loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng câu chẩn đoán: đưa hai câu hỏi cụ thể và hỏi câu nào sẽ cho câu trả lời lệch, vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[0].text",
+      "quote": "Phần mềm X cho phép nhập liệu hoá đơn nhanh hơn so với làm thủ công trên bảng tính.",
+      "loai": "su-pham",
+      "vi_sao": "Nhiệm vụ bảo bấm vào câu 'khẳng định những điều không có nguồn', nhưng câu này cũng là khẳng định về sản phẩm X không có nguồn mà không được đánh dấu lỗi. Người học áp dụng đúng luật của bài ('chỉ giữ điều có nguồn') sẽ thấy mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Sửa task thành 'câu khẳng định tuyệt đối hoặc số liệu không có nguồn', hoặc viết lại segment[0] thành điều kiểm được (vd. 'theo bản dùng thử của bạn').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đặt câu hỏi để không tự đẩy mình",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; khối feynman (trực giác chính) đứng ở sections[1] nhưng hiển thị trong mục gập, nên phần người học thấy là lead → một heading → paragraph → flow → aiLab → comparison → callout → closing. Không có mạch lập luận qua heading (vì sao xảy ra → cách hỏi → cách đọc kết quả).",
+      "nguon": null,
+      "de_xuat": "Thêm hai heading mệnh đề, ví dụ 'AI viết tiếp theo hướng câu hỏi của bạn' và 'Chỗ hai bản cãi nhau là chỗ phải mở nguồn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[2]",
+      "quote": "Lời đồng ý của AI chưa phải bằng chứng.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép gần nguyên keyTakeaways ('Lời đồng ý của AI không phải bằng chứng.', 'Chỉ giữ phần có nguồn mở được.') và summary.keyIdea; không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn, ví dụ bản nào làm bạn gật đầu nhanh nhất là bản cần kiểm trước.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh người bạn hay chiều ý và quy trình hỏi hai chiều rồi chỉ giữ điều có nguồn rất cụ thể, dùng được ngay.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng các trường lặp nhau nhiều và thân bài mỏng, gần như chỉ một heading."
+}

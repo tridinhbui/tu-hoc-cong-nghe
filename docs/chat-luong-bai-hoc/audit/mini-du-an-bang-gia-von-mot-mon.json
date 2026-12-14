@@ -1,0 +1,99 @@
+{
+  "slug": "mini-du-an-bang-gia-von-mot-mon",
+  "id": 2094,
+  "unit": "L091-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 2},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "summary.formula",
+      "quote": "Giá vốn = Σ (định lượng × giá nhập × (1 + hao hụt)); tỷ lệ giá vốn = giá vốn ÷ giá bán.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chính bài định nghĩa hao hụt là phần trăm của hàng mua vào: quiz[1].explanation viết 'Mua 1 kg gà có xương mà chỉ dùng được 0,9 kg thì 0,9 kg đó phải gánh cả tiền của 1 kg'. Theo định nghĩa đó hệ số đúng là 1 ÷ 0,9 ≈ 1,111, không phải 1,1: phần gà là 150 ÷ 0,9 × 90 = 15.000đ chứ không phải 14.850đ. Công thức × (1 + hao hụt) được dạy như chính xác ở summary, keyTakeaways, aiLab và cả dòng 'Gà: … × 1,1 = 14.850đ.' mà spotError coi là dòng đúng; sai số tăng theo hao hụt (ở 20%: 1,2 so với 1,25).",
+      "nguon": null,
+      "de_xuat": "Dùng giá trên phần dùng được = giá nhập ÷ (1 − hao hụt), sửa các con số 14.850 / 19.230 / 20.030 / 22.230 theo, hoặc định nghĩa hao hụt là phần trăm của lượng đã sơ chế và sửa lại câu '0,9 kg gánh tiền 1 kg' cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bạn có nên dán bảng giá vốn và giá nhập thật của quán vào công cụ AI chưa được công ty duyệt?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không có câu nào về dữ liệu nhạy cảm hay công cụ được duyệt; ý này chỉ có ở application.secondary ('Dùng số tròn giả nếu chưa muốn nhập số thật vào công cụ AI'). Khái niệm bị hỏi mà không dạy. Thêm nữa 'công ty duyệt' lạc giọng với một quán nhỏ mà lời giải lại bảo hỏi chủ quán.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout hoặc paragraph một câu về giá nhập và tỷ lệ lãi là thông tin kinh doanh, dùng số tròn giả khi công cụ chưa được chủ quán đồng ý; đổi 'công ty' thành 'chủ quán'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Tăng 15.000 đồng (= 150 × 100, nhầm đơn vị kg và gam)",
+      "loai": "quiz",
+      "vi_sao": "150 × 100 = 15.000 đúng là tiền gà một phần ở giá mới (100.000đ/kg = 100đ/g), tức sai lầm thật là lấy giá vốn mới thay cho mức tăng, không phải nhầm kg với gam. Lời giải ('15.000 nhầm giữa gam và kg') gọi tên sai lỗi, nên người học chọn nhầm không được chỉ đúng chỗ sai.",
+      "nguon": null,
+      "de_xuat": "Đổi chú thích thành '(= 150g × 100.000 ÷ 1000, là giá phần gà mới, không phải mức tăng)' và sửa lời giải tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Giá vốn thay đổi theo giá bán món",
+      "loai": "su-pham",
+      "vi_sao": "Trong chart giá vốn là tham số cố định; thứ đổi theo giá bán là tỷ lệ giá vốn và lãi gộp. Tiêu đề gợi đúng hiểu lầm bài đang chống (giá vốn phụ thuộc giá bán). Hai chuỗi lại dùng chung một trục với hai đơn vị (% và nghìn đồng), khó đọc.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề thành 'Cùng giá vốn, giá bán đổi thì tỷ lệ giá vốn và lãi gộp đổi'; cân nhắc tách thành hai chart hoặc chỉ giữ tỷ lệ giá vốn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì hao hụt luôn làm món ngon hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, bị loại ngay; cùng câu 'Vì AI chỉ tính được giá vốn khi có hao hụt' cũng yếu, nên câu hỏi gần thành hai phương án (AGENTS.md luật 3–4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu lầm thật, ví dụ 'Vì hao hụt đã nằm sẵn trong giá nhập của nhà cung cấp nên chỉ cần cộng cho rau' hoặc 'Chỉ cần tính hao hụt khi tỷ lệ trên 20%'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi cộng lại được giá vốn một phần.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu thiếu chủ ngữ, đọc như dịch máy; đây cũng là đoạn dạy duy nhất của bài (một heading, một paragraph), cơ chế giá vốn → tỷ lệ → lãi gộp chỉ được nêu, không làm mẫu từng bước trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Cộng thành tiền của từng nguyên liệu, bạn có giá vốn một phần.' và thêm một heading + paragraph làm mẫu một món từ định lượng tới tỷ lệ giá vốn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Bảng giá vốn là phép cộng bạn kiểm được, AI giúp dựng và tính nhanh.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea ('Giá vốn món là phép cộng bạn kiểm được: định lượng nhân giá nhập, có hao hụt.'); closing không thêm góc nhìn. Khối list liền trước closing cũng là hai khối liệt kê liền nhau không đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc mới, ví dụ dòng nguyên liệu nào chiếm nhiều nhất là chỗ đầu tiên để chỉnh khẩu phần; thêm đoạn nối trước list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[0]", "ket_qua": "khop", "ghi_chu": "python3: 22.000 ÷ 55.000 = 40%; 33.000 ÷ 55.000 = 60%; 55.000 ÷ 22.000 = 250%."},
+    {"where": "quiz[2]", "ket_qua": "khop", "ghi_chu": "0,15 × 10.000 = 1.500; 150 × 100 = 15.000 (con số đúng nhưng nhãn lỗi sai, xem finding)."},
+    {"where": "sections[8].segments", "ket_qua": "khop", "ghi_chu": "14.850 + 2.880 + 1.500 = 19.230; + 800 = 20.030; 20.500 ÷ 55.000 ≈ 37,3%; các lỗi được đánh dấu đúng theo công thức của bài."},
+    {"where": "sections[5].responses[0].text", "ket_qua": "khop", "ghi_chu": "14.850 + 2.880 + 1.500 + 2.000 + 1.000 = 22.230đ."},
+    {"where": "sections[4].series", "ket_qua": "khop", "ghi_chu": "cost × 100 ÷ x và (x − cost) ÷ 1000 hữu hạn ở mọi đầu thanh trượt (x ≥ 40.000)."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối spotError bắt đúng ba lỗi AI thật (thêm nguyên liệu bịa, tổng không khớp, nhầm tỷ lệ giá vốn với lãi gộp) với phép tính kiểm lại được.",
+  "giong_van": "Câu ngắn và gần gũi, nhưng phần dạy chỉ một heading một đoạn, có câu thiếu chủ ngữ, và ý 'phép cộng bạn kiểm được' lặp giữa keyIdea và closing."
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "tinh-tien-tra-hang-thang-de-khach-hinh-dung",
+    "where": "sections[1].oneLiner",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật. oneLiner (và cả intro của khối feynman: 'trả nhiều hơn 1 triệu một chút' mỗi tháng) mô tả cách trả gốc đều, lãi theo dư nợ giảm dần. Biểu đồ (tiêu đề ghi rõ 'trả đều gốc và lãi', expr là công thức annuity) và mọi con số 9,7/10,7/9,1/11,0 của bài là trả đều, nơi phần gốc tăng dần chứ không chia đều. Vế kết luận 'luôn lớn hơn gốc chia đều' vẫn đúng với cả hai cách, và thông điệp chính của bài (không được chia gốc cho số tháng, phải nói giả định) không bị ảnh hưởng, nên hạ từ High xuống Medium: đây là sự không nhất quán khái niệm trong phần dạy, không phải đáp án quiz sai.",
+    "bang_chung": "python: annuity(1000 triệu, 10%/năm, 20 năm) = 9,650; 15 năm = 10,746; 25 năm = 9,087; 12%/20 năm = 11,011 (khớp các số trong bài). Gốc đều: tháng đầu = 1000/240 + 1000*0,10/12 = 4,167 + 8,333 = 12,5; tháng cuối = 4,20. Hai cách cho ra số khác nhau, nên công thức trong oneLiner không sinh ra được các con số bài dùng."
+  },
+  {
+    "slug": "tinh-tien-tra-hang-thang-de-khach-hinh-dung",
+    "where": "sections[4].items[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bản thân câu này đúng: ngân hàng có thể tính cách khác và số chỉ là ước tính. Cái thiếu là có thật: cả bài không nêu cách gốc đều + lãi dư nợ giảm dần, trong khi cách đó cho khoản trả tháng đầu cao hơn trả đều khoảng 30%, và còn cao hơn suốt khoảng 7 năm đầu. Mẫu câu gửi khách ('Ước tính khoảng ... nếu lãi giả định ...%/năm trong ... năm') bỏ qua cách trả, nên một khách lập kế hoạch theo 9,7 triệu có thể thiếu gần 2,9 triệu mỗi tháng. Bài có giảm nhẹ một phần: explanation ở đầu bài liệt kê 'cách trả' là một giả định, và biểu đồ ghi rõ 'trả đều gốc và lãi'. Vì vậy là Medium, không phải High. Việc gốc đều phổ biến ở vay mua nhà tại Việt Nam là hiểu biết chung, tôi chưa đối chiếu được với nguồn (hết lượt tìm kiếm web), nhưng phép tính về khoảng chênh không phụ thuộc vào điểm đó.",
+    "bang_chung": "python: gốc đều tháng 1 = 12,5 so với annuity 9,65 (chênh 2,85 triệu, khoảng +29,5%); khoản trả gốc đều chỉ thấp hơn annuity từ tháng 84 (9,618 < 9,650). Không có URL: lượt tìm kiếm web của lần chạy này đã hết."
+  },
+  {
+    "slug": "viet-gioi-thieu-du-an-khong-sao-chep-cua-chu-dau-tu",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu khẳng định tuyệt đối 'AI không tự truy cập trang web của chủ đầu tư giúp bạn' sai với các trợ lý có duyệt web và tìm kiếm, vốn phổ biến. Vì vậy phương án nhiễu 'Thông tin AI lấy từ trang web của chủ đầu tư' không bị loại một cách chắc chắn như explanation nói. Đáp án được chọn ('Chi tiết bịa, phải xoá và không gửi khách') vẫn là hành động đúng nhất trong bối cảnh câu hỏi (tài liệu bạn dán không có chi tiết đó), và khớp quy tắc của bài ở bước flow 'Đối chiếu với tài liệu gốc'. Nên đây là lý do sai trong explanation, và nhãn 'bịa' có thể không chính xác với người dùng AI có duyệt web, chứ không phải đáp án bị key sai. Medium. Cách sửa: chi tiết không có trong nguồn bạn đưa là chưa kiểm, phải xoá hoặc tự kiểm.",
+    "bang_chung": "Lý lẽ dựa trên hiểu biết chung về tính năng của các sản phẩm (trợ lý chat có tìm kiếm và duyệt web); tôi không lấy được URL cho lần chạy này vì đã hết lượt tìm kiếm web. Đối chiếu trong bài: câu hỏi ghi 'trong khi tài liệu bạn dán không nhắc hai thứ này', còn bước flow ghi 'Chi tiết nào không tìm thấy trong tài liệu bạn đưa ... là chi tiết bịa'."
+  },
+  {
+    "slug": "kiem-tra-con-so-ai-tinh-gia-moi-met-vuong",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Pháp luật nhà ở Việt Nam quy định diện tích căn hộ ghi trong hợp đồng mua bán chung cư tính theo kích thước thông thủy (Luật Nhà ở 2014, Điều 101 khoản 2; luật 2023 giữ nguyên nguyên tắc này, theo lời buộc là Điều 143 khoản 1). Diện tích sàn nhà ở riêng lẻ trên giấy chứng nhận thì tính theo tim tường hoặc ranh giới tường. Vì vậy câu 'không chia theo loại nhà' sai một phần: loại diện tích có gắn với loại nhà ở mức pháp lý. Đáp án được chọn (index 0) vẫn đúng, và phương án nhiễu có chữ 'chỉ' vẫn sai, vì tin đăng và hợp đồng chung cư vẫn có thể ghi kèm diện tích tim tường. Như vậy chỉ có một mệnh đề phản bác trong explanation là không chính xác, nên Low (người học là môi giới thì có thể nâng lên Medium). Tôi xác nhận từ hiểu biết về luật; không đối chiếu được văn bản gốc trực tuyến (thuvienphapluat trả 403, và hết lượt tìm kiếm web).",
+    "bang_chung": "WebFetch https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Nha-o-2023-27-2023-QH15-544636.aspx -> HTTP 403. Căn cứ theo trí nhớ: Luật Nhà ở 2014 Điều 101 k2, diện tích sử dụng căn hộ 'được tính theo kích thước thông thủy'. Chưa đối chiếu được trực tuyến."
+  }
+]

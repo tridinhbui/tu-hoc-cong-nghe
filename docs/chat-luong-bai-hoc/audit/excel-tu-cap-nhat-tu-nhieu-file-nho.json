@@ -1,0 +1,118 @@
+{
+  "slug": "excel-tu-cap-nhat-tu-nhieu-file-nho",
+  "id": 2472,
+  "unit": "L129-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].caption",
+      "quote": "Hãy cộng tay năm cột này rồi so với con số luồng của bạn cho ra.",
+      "loai": "ky-thuat",
+      "vi_sao": "Năm cột của biểu đồ cộng ra 420+310+250+560+280 = 1.820 (đã tính) - đúng bằng tổng SAI của luồng trong scenario, còn scenario nói cộng tay ra 1.770. Người học làm theo caption sẽ thấy khớp với luồng và mâu thuẫn với tình huống ngay sau.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi Đà Nẵng thành 260 để cột cộng ra 1.770, hoặc ghi rõ biểu đồ là đầu ra của luồng (đã có dòng ghi chú bị tính).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Excel tự gom số từ nhiều tệp nhỏ của từng chi nhánh",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề và slug hứa Excel tự cập nhật, nhưng bài không nêu cơ chế nào của Excel (Power Query lấy dữ liệu từ thư mục rồi Refresh, hay bảng Excel) - chỉ có \"luồng\" trừu tượng. Người học không biết bấm vào đâu để dựng thứ bài mô tả.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nêu cách làm thật: Data > Get Data > From Folder, kết hợp tệp, Refresh khi có tệp mới; liên kết với bài power-query-lam-sach-du-lieu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Luồng tự hiểu đúng đó là một nghìn hai trăm năm mươi",
+      "loai": "quiz",
+      "vi_sao": "Hành vi phụ thuộc công cụ và locale: với Excel đặt vùng Việt Nam, phép + ép \"1.250\" thành 1.250 đúng; Power Query đổi kiểu theo locale vi-VN cũng ra 1.250; một script Python thì báo lỗi và dừng (phương án \"báo lỗi rất rõ\"). Đáp án khoá chỉ đúng với SUM trên vùng có ô chữ.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ ngữ cảnh trong câu hỏi, vd. \"Bảng tổng dùng =SUM() trên cột đó\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Giữ một phép kiểm nhẹ, như so tổng với số lượng tệp nhận",
+      "loai": "bien-tap",
+      "vi_sao": "\"So tổng với số lượng tệp\" không có nghĩa (tiền so với số tệp); lời giải nói hai phép kiểm riêng: đủ năm tệp và tổng không lệch xa tuần trước.",
+      "nguon": null,
+      "de_xuat": "\"Giữ một phép kiểm nhẹ, như đếm đủ năm tệp nhận\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Chỉ lấy một bản theo quy tắc đã chọn, ví dụ bản mới nhất",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc \"chỉ lấy bản mới nhất\" chỉ xuất hiện ở feynman (nằm trong mục gập) và keyTakeaways; thân bài chỉ liệt kê \"hai bản của cùng một chi nhánh\" là nguyên nhân, không nói cách xử lý.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3] về cách chọn bản (mới nhất theo ngày sửa hoặc số bản).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Nên ba lần đầu bạn tự cộng lại bằng tay để biết luồng đúng thật chứ không chỉ chạy được.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"cộng tay ba lần đầu\" lặp ở whyItMatters, diagram, quiz[0], feynman, list, keyTakeaways, summary - và không chỗ nào nói vì sao là ba lần.",
+      "nguon": null,
+      "de_xuat": "Giữ ở một chỗ và nói lý do (vd. ba lần gặp ba kiểu dữ liệu khác nhau), viết lại các trường sau để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Điều gì khiến tổng lệch",
+      "loai": "su-pham",
+      "vi_sao": "Một heading cho cả bài; sau paragraph là chart rồi list về các bước kiểm - list không nối với heading \"điều gì khiến tổng lệch\", và cơ chế dòng ghi chú làm lệch tiêu đề chỉ được giải thích trong lời giải quiz[1].",
+      "nguon": null,
+      "de_xuat": "Thêm heading thứ hai \"Kiểm thế nào cho tới khi tin được luồng\" trước list, và một đoạn giải thích luồng tìm dòng tiêu đề thế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart",
+      "ket_qua": "lech",
+      "ghi_chu": "Tổng năm cột = 1.820, khác tổng cộng tay 1.770 trong scenario."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "1.820 - 1.770 = 50; trung bình 1.795 đúng."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có khối mã; mọi choice.next trỏ tới nút có thật."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Cột doanh số trong tệp Huế lưu dưới dạng chữ '1.250' — Excel (vùng vi-VN) và Power Query xử lý ô chữ \"1.250\" thế nào khi cộng bằng SUM, bằng +, và khi đổi kiểu cột?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống lệch 50 triệu đi xuyên từ practicePrompt sang scenario, cho người học thấy vì sao phải tìm nguyên nhân thay vì chọn hay lấy trung bình hai con số.",
+  "giong_van": "Câu ngắn, rõ, ví dụ đời thường; nhưng chung chung về công cụ (\"luồng\") và lặp ý cộng tay nhiều lần."
+}

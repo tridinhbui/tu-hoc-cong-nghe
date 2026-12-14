@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-bot-doc-thuc-don-hoac-danh-muc-cua-shop",
+    "where": "sections[1].oneLiner",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: quy tắc chẩn đoán duy nhất của bài (oneLiner, bảng feynman hàng 'Dạy lại', flow steps[4], diagram[3], keyTakeaways[3]) quy mọi câu sai về tài liệu, trong khi chính bài có ca tài liệu đúng mà bot vẫn sai. practicePrompt nêu tài liệu ghi 'có hạt điều', bot nói 'không'; đáp án đúng (index 0) là sửa cách bot trả lời (lời dặn/prompt) cộng bước người xác nhận, tức không đụng tài liệu, nhưng explanation lại viết 'cần cả sửa tài liệu'. Đó là mâu thuẫn nội bộ kiểm được trực tiếp. Bài cũng tự dạy một nguồn lỗi khác ngoài tài liệu: khối aiLab (sections[7]) cho thấy cùng một danh mục mà thiếu quy tắc trong prompt thì bot làm tròn giá và nhận bừa món không có. Như vậy bài có biết lỗi do prompt nhưng quy tắc tóm tắt thì bỏ qua, và không nhắc khả năng bot lấy nhầm đoạn. Điểm giảm nhẹ: flow steps[4] viết 'ở chỗ gây lỗi', có phần rào đón; với bot không cần lập trình, tài liệu đúng là đòn bẩy chính và viết rõ hơn trong tài liệu thường giúp bot lấy đúng đoạn; bài 'Phần 2' tiếp theo dạy sửa prompt; hậu quả thực tế bị chặn vì người học mở tài liệu ra sẽ thấy dòng đó đúng. Vì vậy hạ từ High xuống Medium: đây là chẩn đoán đơn giản hoá quá mức cộng một lời giải tự mâu thuẫn, chưa gây hại trực tiếp.",
+    "bang_chung": "lib/lessons-data/du-an-nho-bot-doc-thuc-don-hoac-danh-muc-cua-shop.json: practicePrompt.question 'tài liệu ghi có hạt điều' + explanation 'cần cả sửa tài liệu'; correct=0 'Sửa để bot nói thành phần theo tài liệu và mời nhân viên xác nhận'; sections[7] aiLab responses[1] '(Có danh mục nhưng thiếu quy tắc thiếu thông tin: bot làm tròn giá...)'; sections[4].steps[4].detail 'Sửa tài liệu ở chỗ gây lỗi'; keyTakeaways[3] 'Sửa tài liệu ở chỗ sai'; diagram[3] 'sửa tài liệu ở chỗ bot sai'."
+  }
+]

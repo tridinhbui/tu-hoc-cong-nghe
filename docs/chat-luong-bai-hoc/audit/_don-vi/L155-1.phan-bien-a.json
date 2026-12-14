@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "mat-khau-manh-la-mat-khau-dai-de-nho-khong-lap",
+    "where": "quiz[4].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án đúng khớp chuẩn NIST, và câu hỏi giải được bằng những gì bài đã dạy. Phương án đúng ghép hai nguyên tắc chính của bài ('dài', 'không dùng lại') với dòng trong list 'Nghi bị lộ thì đổi ngay'. Hai phương án sai 'chia sẻ' và 'mật khẩu ngắn' bị bài bác thẳng (aiLab, list, callout). Phương án 'Đổi mỗi tuần, chỉ thay một ký tự cuối' bị loại được nhờ ý bài đã dạy rằng biến thể theo quy luật vẫn lộ quy luật (quiz[2]: 'Thêm tên trang vào cuối mỗi mật khẩu vẫn để lộ quy luật'). Chi tiết 'thay một ký tự cuối' chính là lỗi cốt lõi của phương án, không phải chi tiết phụ. Thiếu sót có thật nhưng nhỏ: thân bài không nói rõ 'không cần đổi định kỳ', nên lời giải đưa vào một ý chưa dạy. Đó là chuyện độ phủ ở mức Low, không phải lỗi đúng/sai mức High.",
+    "bang_chung": "NIST SP 800-63B §5.1.1.2, https://pages.nist.gov/800-63-3/sp800-63b.html: \"Verifiers SHOULD NOT require memorized secrets to be changed arbitrarily (e.g., periodically)\". Cùng mục này yêu cầu buộc đổi khi có bằng chứng bị lộ. quiz[2].explanation của chính bài: 'Thêm tên trang cuối mỗi mật khẩu vẫn để lộ quy luật.'"
+  },
+  {
+    "slug": "xac-thuc-hai-lop-vi-sao-biet-mat-khau-van-chua-du",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chữ 'chỉ' biến câu này thành một quy tắc tuyệt đối, và quy tắc đó sai. Mã một lần cũng được gửi trong luồng 'quên mật khẩu'/khôi phục tài khoản (kẻ thử không cần biết mật khẩu). Nó cũng được gửi khi dịch vụ đăng nhập chỉ bằng số điện thoại + mã, khi đó mã là lớp duy nhất chứ không phải 'lớp thứ hai'. Và nó được gửi khi người khác gõ nhầm số. practicePrompt.explanation còn khẳng định chắc hơn ('nghĩa là có người đã nhập đúng mật khẩu của bạn'). Lời buộc có phần thổi phồng: câu thứ hai của explanation đã nói dè dặt ('mật khẩu có thể đã bị lộ'). Mọi hành động bài khuyên (không đọc mã, đổi mật khẩu, báo IT) vẫn an toàn trong mọi trường hợp trên. Câu 'tài khoản chưa bị vào vì mã chưa được nhập' vẫn đúng cả với đăng nhập chỉ bằng mã. Cái sai nằm ở suy luận chẩn đoán (mật khẩu chắc chắn đã lộ, có hai lớp đang giữ), không dẫn tới hành động gây hại. Vì vậy là Medium, không phải High.",
+    "bang_chung": "Phản ví dụ từ cách các dịch vụ phổ biến hoạt động: đặt lại mật khẩu qua mã SMS/email chỉ cần tên tài khoản. Telegram và WhatsApp gửi mã đăng nhập ngay khi nhập số điện thoại, không có bước mật khẩu nào trước đó. Văn bản của bài: explanation 'chỉ được gửi khi ai đó đã nhập đúng mật khẩu'; practicePrompt.explanation 'nghĩa là có người đã nhập đúng mật khẩu của bạn'."
+  },
+  {
+    "slug": "xac-thuc-hai-lop-vi-sao-biet-mat-khau-van-chua-du",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Với ứng dụng tạo mã (TOTP), mã được tính ngay trên máy chỉ từ khoá bí mật dùng chung và đồng hồ. Máy chủ không gửi gì tới ứng dụng, nên lần kẻ xấu nhập đúng mật khẩu không tạo ra tín hiệu nào cho người dùng. Khoá bảo mật vật lý cũng vậy. Bài lại khuyên chính hai loại này (sections list: 'Ưu tiên ứng dụng tạo mã hoặc khoá bảo mật hơn tin nhắn'; quiz[3]; application). Trong khi đó flow ('Hệ thống gửi mã cho bạn'), feynman ('Bạn nhận mã mà mình không yêu cầu') và comparison.right ('Bạn nhận tín hiệu báo động ngay tại thời điểm có người thử') đều coi tín hiệu báo động là lợi ích của lớp hai. Hai ý này mâu thuẫn nhau. Người làm theo lời khuyên có thể hiểu rằng không thấy mã lạ là không có ai thử. Có hai điểm làm nhẹ đi: ứng dụng xác nhận kiểu push có nhận thông báo thật, nên chữ 'ứng dụng' không sai với mọi loại; và lớp hai vẫn chặn được kẻ xấu. Hại nằm ở kỳ vọng báo động sai, không ở việc mất bảo vệ, nên là Medium chứ không phải High.",
+    "bang_chung": "Đã chạy TOTP tự viết (HMAC-SHA1, đầu vào chỉ có secret và thời gian t) với vector kiểm thử RFC 6238 Phụ lục B: t=59 -> 94287082, t=1111111109 -> 07081804, t=1234567890 -> 89005924, cả ba True. Hàm không nhận dữ liệu nào từ máy chủ. RFC 6238: https://www.rfc-editor.org/rfc/rfc6238. Script: /private/tmp/claude-501/-Users-buidinhtri--claude-spares-spare-ljtzvn/40aa7131-faf5-4f63-a922-9549eb010b43/scratchpad/verify-run/L155-1-a/totp.py"
+  }
+]

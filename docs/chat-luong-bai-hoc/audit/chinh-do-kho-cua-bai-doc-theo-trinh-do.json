@@ -1,0 +1,120 @@
+{
+  "slug": "chinh-do-kho-cua-bai-doc-theo-trinh-do",
+  "id": 2023,
+  "unit": "L084-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "nó thường cắt bớt ý cho ngắn, và ý bị cắt hay là ý khó nhất",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế trung tâm của bài (vì sao bản dễ mất ý) chỉ được nêu, không giải thích: không nói vì sao mô hình ưu tiên độ ngắn khi được bảo 'dễ hơn', cũng không nói bản dễ có thể sai theo hướng khác (thêm diễn giải dài hơn, đổi nghĩa khi thay từ chuyên môn bằng từ thường).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau comparison giải thích: 'dễ hơn' bị hiểu là 'ngắn hơn, ít từ chuyên môn', nên ý cần từ chuyên môn (ngưng tụ) là ý bị cắt hoặc bị nói sai; nêu luôn lỗi ngược lại là thay từ khiến nghĩa lệch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].right.text",
+      "quote": "AI có khung để viết và bạn có danh sách để tick.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ cho thấy câu lệnh, không bao giờ cho thấy đầu ra: không có một đoạn mẫu của ba bản A, B, C để người học thấy cái gì thật sự đổi giữa các mức (độ dài câu, từ mới, mức giải thích chỉ có ở feynman, nằm trong mục gập). Người học không có tiêu chí để biết bản 'dễ' có thật sự dễ hơn không.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối ngắn cho thấy cùng một ý 'ngưng tụ' viết ở ba mức, kèm một dòng nói mỗi mức đổi gì; nêu một cách kiểm độ dễ (độ dài câu, số từ học sinh chưa học).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "cách kiểm nhanh nhất để biết bản nào đã mất ý là gì?",
+      "loai": "quiz",
+      "vi_sao": "Tiêu chí 'nhanh nhất' không khớp đáp án: nhờ AI tự kiểm hay đọc lướt tiêu đề đều nhanh hơn tick từng ý; đáp án đúng vì đáng tin, không vì nhanh. Lời giải cũng bảo vệ bằng độ tin cậy.",
+      "nguon": null,
+      "de_xuat": "Đổi thân câu thành 'cách kiểm đáng tin mà vẫn chỉ mất vài phút'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Phát theo điểm kiểm tra và đọc to tên từng em",
+      "loai": "quiz",
+      "vi_sao": "Hai trong ba nhiễu của câu này (đọc to tên theo điểm, ghi 'nhóm giỏi/nhóm yếu') là điều không giáo viên nào chọn; câu thực chất còn hai phương án. Tương tự quiz[4].options[0] 'Bản nào cũng vậy, AI viết đều' gần như nhiễu vô nghĩa (luật 3–4 AGENTS.md).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Cho cả lớp tự chọn mà không ghi lại em nào chọn bản nào' hoặc 'Gắn nhãn Dễ/Vừa/Khó cho trung thực'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Bản dễ hay mất ý khó nhất; đó là bản cần kiểm kỹ nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'bản dễ mất ý khó nhất' xuất hiện ở whyItMatters, explanation, flow, quiz[1], quiz[4], summary.commonMistake và keyTakeaways mà không thêm góc nhìn; closing[0] lặp lại summary.keyIdea ('Ba bản, một nội dung').",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở thân bài và một trường tổng kết; viết lại các trường còn lại để thêm góc nhìn (ví dụ hậu quả với bài kiểm tra sau, hoặc cách sửa nhanh).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Trước hết liệt kê ý bắt buộc",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần sau (comparison, flow, scenario, callout) không có heading nào nên đọc riêng heading không ra dàn ý lập luận. Không nối bằng nội dung với bài 3 (bắt lỗi kiến thức): bản viết lại có thể thêm lỗi kiến thức mới nhưng bài không nhắc kiểm điều đó.",
+      "nguon": null,
+      "de_xuat": "Thêm 2 heading mệnh đề, ví dụ 'Bản dễ hỏng ở chỗ nào' và 'Kiểm từng ý, không kiểm cảm giác'; thêm một câu nhắc kiểm lỗi kiến thức ở bản viết lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung một nồi cháo cho cả nhà: người lớn ăn cơm, em bé ăn cháo xay. Món là một",
+      "loai": "bien-tap",
+      "vi_sao": "Phép so sánh tự mâu thuẫn: một nồi cháo nhưng người lớn ăn cơm, rồi lại nói 'món là một'.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Cùng một nồi cháo: người lớn ăn nguyên hạt, em bé ăn cháo xay nhuyễn.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Đặt tên trung tính A, B, C và để em thử bản nào cũng được",
+      "loai": "su-pham",
+      "vi_sao": "Bài khuyên để học sinh tự chọn mà không nói rủi ro em đọc chậm chọn bản khó vì sĩ diện hoặc em giỏi chọn bản dễ; chỉ có một câu 'đổi bản nếu chọn chưa hợp' mà không nói ai quyết định đổi và dựa vào dấu hiệu gì.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong callout: gợi ý bản cho từng em một cách kín đáo, theo dõi em nào đọc không xong để đổi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; không có phép tính để kiểm."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Khi nhờ AI làm bản dễ hơn, nó thường cắt bớt ý cho ngắn, và ý bị cắt hay là ý khó nhất, cũng là ý quan trọng nhất. — có nghiên cứu nào về mất thông tin khi LLM đơn giản hoá văn bản cho học sinh không?",
+    "AI tự chấm bài của chính nó thường trả lời \"đầy đủ\". — khẳng định thực nghiệm, cần nguồn hoặc hạ thành 'có thể trả lời'."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu lệnh có khung (liệt kê ý bắt buộc rồi tick từng ý) là một quy trình cụ thể, kiểm được, và scenario cô Thu bám đúng ví dụ vòng tuần hoàn của nước xuyên suốt bài.",
+  "giong_van": "Câu ngắn, giọng gần gũi với giáo viên, nhưng chỉ một heading và cùng một ý 'bản dễ mất ý' lặp ở sáu bảy trường; ví dụ chỉ có câu lệnh, không có đầu ra."
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "quyet-dinh-dung-bo-hay-cho-them-thoi-gian-bang-ba-dau-hieu",
+  "id": 2415,
+  "unit": "L123-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Dấu hiệu thứ hai là chất lượng: số chỗ sai phải sửa mỗi việc, không được tăng theo tuần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thân bài định nghĩa ngưỡng chất lượng là xu hướng (không tăng theo tuần), còn realWorldExample ('không quá 2 chỗ sai mỗi biên bản'), scenario s1 ('ngưỡng tối đa 2') và application ('tối đa mấy chỗ sai') dùng mức trần tuyệt đối; người học không biết ngưỡng nào là ngưỡng cần viết.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ ngưỡng chất lượng gồm cả hai: mức trần mỗi việc và không tăng theo tuần, hoặc chọn một định nghĩa và dùng nhất quán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "và ít nhất ba người tự dùng không cần nhắc",
+      "loai": "su-pham",
+      "vi_sao": "Bài trước (2414) dạy thí điểm hai người; ngưỡng thói quen 'ba người tự dùng' (cả ở scenario 'một trong năm người') không thể đạt trong thí điểm đúng khung bài trước, và bài không nói ngưỡng này áp cho phạm vi nào.",
+      "nguon": null,
+      "de_xuat": "Nói rõ ngưỡng thói quen đo trên người thử (vd. 'cả hai người thử tự mở không cần nhắc') hoặc giải thích vì sao lúc này nhóm đã rộng hơn hai người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Đạt hai dấu hiệu: cho thêm hai tuần, đo lại đúng dấu hiệu còn thiếu.",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc coi ba dấu hiệu ngang nhau; trường hợp thiếu đúng dấu hiệu chất lượng (lỗi tăng, như quiz[2]) mà vẫn 'cho thêm hai tuần' chưa được bàn, trong khi quiz[2] coi lỗi tăng là đổi tốc độ lấy chất lượng. Thiếu giới hạn của quy tắc.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: nếu dấu hiệu thiếu là chất lượng thì xem nguyên nhân lỗi trước khi cho thêm thời gian.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "6 phút",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án duy nhất không kèm phép tính '(= ...)', cả ba nhiễu đều có - người học chọn được phương án 'khác dạng' mà không cần tính; nhiễu '2,5 phút (= 10 ÷ 4, chia thay vì trừ)' cũng không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Ghi đáp án dạng '6 phút (= 10 − 4)' như practicePrompt đã làm, và thay nhiễu chia bằng sai lầm thật (vd. '4 phút, lấy phần sửa làm số tiết kiệm').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Ghi theo tuần bắt buộc vì mọi công cụ đều cần đúng bốn tuần",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu bịa không ai tin, cùng 'Cảm nhận cuối kỳ luôn sai, còn số liệu tuần thì luôn đúng' (dạng 'luôn') bị loại ngay; câu còn hai lựa chọn thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Để cộng dồn thành tổng phút tiết kiệm cuối kỳ cho sếp' - nghe hợp lý nhưng bỏ mất xu hướng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Viết ngưỡng dùng hay bỏ thành con số trước khi bắt đầu, rồi đối chiếu sau",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài nhất duy nhất (73 ký tự so với 50-56), và là phương án duy nhất mang đủ từ khoá của bài.",
+      "nguon": null,
+      "de_xuat": "Kéo một nhiễu dài ngang bằng sai lầm thật, vd. 'Thống nhất trước người có quyền chốt cuối, để cuộc họp không kéo dài khi các ý kiến trái nhau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Đạt cả ba dấu hiệu: dùng chính thức và ghi vào sổ.",
+      "loai": "bien-tap",
+      "vi_sao": "List đứng liền trước comparison không có đoạn nối (chuẩn mục 2 luật 1); thân bài chỉ có một heading nhãn 'Ba dấu hiệu cần theo dõi'.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối giữa quy tắc quyết định và so sánh ngưỡng/cảm giác; đổi heading thành mệnh đề và tách heading thứ hai cho phần quy tắc quyết định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].x",
+      "quote": "\"to\": 4",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ chạy tới tuần 4 trong khi thí điểm của bài là hai tuần; caption không nói hai tuần sau là phần cho thêm thời gian.",
+      "nguon": null,
+      "de_xuat": "Thêm vào caption: 'tuần 3-4 là đợt cho thêm hai tuần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính hai biểu thức ở mọi tổ hợp đầu-mút thanh trượt, x=1..4: không NaN/Infinity, max(0,...) giữ phút sửa không âm."
+    },
+    {
+      "where": "quiz[1].options và practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "10−4=6, 10+4=14, 10/4=2,5; 8−3=5, 8+3=11, 8/3≈2,7: khớp phép tính ghi kèm."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-an-thi-diem-nho-hai-tuan-hai-nguoi-mot-viec",
+      "noi_dung": "Bài 2414 thưởng 'kéo dài có mốc mới' khi tiết kiệm ít và dạy thí điểm hai người; bài này dạy đạt dưới hai ngưỡng thì bỏ và đặt ngưỡng thói quen ba người."
+    }
+  ],
+  "diem_manh": "Giải thích được vì sao ngưỡng phải viết trước (người ta chọn vạch có lợi sau khi thấy số), dạy tiết kiệm ròng bằng con số, và scenario đi đúng ba ngưỡng.",
+  "giong_van": "Giọng như đồng nghiệp giải thích, câu ngắn, ví dụ vạch đích hợp; chỉ có một heading nhãn và vài nhiễu quiz yếu."
+}

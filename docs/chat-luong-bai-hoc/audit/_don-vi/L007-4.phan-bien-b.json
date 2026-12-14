@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "on-tap-bao-mat-ung-dung",
+    "where": "keyTakeaways[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Khẳng định 'nhiều lớp không giảm xác suất' mâu thuẫn trực tiếp bài 136 (phong-thu-nhieu-lop), và cũng sai theo định nghĩa chính thống: các lớp độc lập chặn được tấn công mà lớp trước bỏ lọt, nên xác suất tấn công thành công giảm. Với quyền tối thiểu thì mệnh đề chấp nhận được. Tôi hạ xuống High chứ không giữ Critical: đây là một ý mang về trong phần dạy, không phải câu quiz khoá sai. Không có điểm nào bị chấm sai vì nó, nhưng nó vi phạm quy tắc 5 (không mâu thuẫn bài khác) và dạy một khái niệm cốt lõi theo hướng ngược lại.",
+    "bang_chung": "lib/lessons-data/phong-thu-nhieu-lop.json (id 136), explanation: 'hai lớp độc lập thì phải cùng hỏng mới thành sự cố - và xác suất ấy nhỏ hơn nhiều'; diagram: 'Xác suất giảm mạnh'. NIST glossary (NISTIR 8183) https://csrc.nist.gov/glossary/term/defense_in_depth : 'attacks missed by one technology are caught by another'. Số liệu minh hoạ: hai lớp độc lập, mỗi lớp hỏng p=0,1 -> cùng hỏng 0,01."
+  },
+  {
+    "slug": "on-tap-bao-mat-ung-dung",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải viết 'Chúng không làm hệ thống khó bị chiếm hơn', sai với phòng thủ nhiều lớp và mâu thuẫn bài 136. Hệ quả: người đã học bài 136 nghe nói rằng việc nhiều lớp làm giảm xác suất tấn công thành công là sai. Đáp án khoá (index 2, 'Giới hạn phạm vi hậu quả...') vẫn là phương án tốt nhất, vì câu hỏi hỏi điểm CHUNG của cả hai biện pháp, và quyền tối thiểu chủ yếu giới hạn phạm vi hậu quả. Vì vậy không ai bị chấm sai; lỗi nằm ở lý lẽ của lời giải. Chỉ cần viết lại lời giải, không cần đổi khoá. Mức Medium, không phải High.",
+    "bang_chung": "lib/lessons-data/on-tap-bao-mat-ung-dung.json quiz[2]: correct=2; explanation: 'Chúng không làm hệ thống khó bị chiếm hơn'. Đối chiếu bài phong-thu-nhieu-lop.json: 'xác suất ấy nhỏ hơn nhiều'. NIST https://csrc.nist.gov/glossary/term/defense_in_depth : 'attacks missed by one technology are caught by another'."
+  }
+]

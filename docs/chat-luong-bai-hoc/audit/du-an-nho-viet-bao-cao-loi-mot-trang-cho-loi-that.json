@@ -1,0 +1,109 @@
+{
+  "slug": "du-an-nho-viet-bao-cao-loi-mot-trang-cho-loi-that",
+  "id": 2564,
+  "unit": "L138-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].nodes.good.text",
+      "quote": "thấy nó chỉ là dấu hiệu phụ của công thức lệch",
+      "loai": "ky-thuat",
+      "vi_sao": "Quan hệ nhân quả không hợp lý: một công thức tính lệch không làm ô nhập mã khách bị trống. Đồng thời mâu thuẫn với Bài 3 và Bài 4 cùng chặng, nơi chính lỗi 'xuất báo giá ra tổng 0 đồng' được giải quyết dứt điểm vì mã khách trống.",
+      "nguon": null,
+      "de_xuat": "Hoặc dùng một lỗi khác cho kịch bản này, hoặc viết nguyên nhân thật là một thứ AI không thấy được (ví dụ công thức tổng trỏ sai cột) và bỏ câu 'dấu hiệu phụ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Lỗi bạn chưa chắc có xảy ra thật",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu vô nghĩa; cùng kiểu với 'Thêm lời khen AI cho nó nhiệt tình', 'Xoá bản báo đi cho gọn chỗ', 'Gửi lại bản đó mỗi ngày'. Phần lớn quiz trả lời được bằng loại trừ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'lỗi gây thiệt hại lớn nhất dù đã một tháng không gặp lại', 'lỗi của đồng nghiệp mà bạn chỉ nghe kể'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Lỗi có thật, còn tái hiện được và bạn còn nhớ các bước",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài gấp đôi mọi nhiễu ở quiz[0] và quiz[4] (mẹo độ dài, AGENTS.md luật 2 và 6).",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu dài ngang đáp án bằng lý do sai đi kèm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Mong muốn và thực tế: mỗi mục một câu.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài nhìn thấy chỉ có một list năm mục và một callout; không giải thích vì sao cấu trúc này giúp người sửa (tái hiện, khoanh vùng), không có sai lầm thường gặp khi viết bản một trang ngoài chuyện dữ liệu nhạy cảm.",
+      "nguon": null,
+      "de_xuat": "Đổi list thành paragraph có cụm in đậm cho từng mục, nói thiếu mục đó thì người nhận phải làm gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Cấu trúc một trang",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất, dạng nhãn; bài không có mạch lập luận đọc được từ heading.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, ví dụ 'Một trang đủ khi người lạ làm lại được lỗi mà không hỏi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Lưu bản báo làm mẫu và ghi kết quả xử lý ở cuối",
+      "loai": "quiz",
+      "vi_sao": "Việc 'ghi kết quả xử lý ở cuối' chỉ xuất hiện ở scenario.nodes.good, mà scenario là khối thực hành thứ hai nên nằm trong mục gập 'Học sâu hơn'; thân bài nhìn thấy chỉ nói 'lưu làm mẫu'.",
+      "nguon": null,
+      "de_xuat": "Thêm 'ghi kết quả xử lý' vào flow.steps[4].detail.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Người hỗ trợ mở dòng ghi trong bản báo",
+      "loai": "bien-tap",
+      "vi_sao": "'mở dòng ghi' không rõ nghĩa (nhật ký? một dòng của bản báo?).",
+      "nguon": null,
+      "de_xuat": "Viết rõ: 'Người hỗ trợ đọc các bước trong bản báo, làm lại và thấy ô tên có dấu cách thừa'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tim-thong-tin-thua-trong-mot-bao-cao-loi",
+      "noi_dung": "Bài 4 kết luận lỗi 'tổng 0 đồng' do ô mã khách trống và sửa trong năm phút; bài này nói mã khách trống chỉ là dấu hiệu phụ, nguyên nhân thật là công thức lệch."
+    },
+    {
+      "slug": "chup-man-hinh-loi-va-ghi-lai-cac-buoc-de-lap-lai",
+      "noi_dung": "Bài 3 cho người hỗ trợ 'thấy ngay mã khách bị trống' là nguyên nhân của cùng lỗi báo giá 0 đồng."
+    }
+  ],
+  "diem_manh": "aiLab cho thấy rõ ba kiểu kết quả của prompt, nhất là việc AI tự thêm 'nghiêm trọng' và nguyên nhân khi được bảo 'tự suy ra'.",
+  "giong_van": "Rõ ràng, tự nhiên, nhưng thân bài mỏng (list + callout) và ý lặp giữa list, flow, summary, application."
+}

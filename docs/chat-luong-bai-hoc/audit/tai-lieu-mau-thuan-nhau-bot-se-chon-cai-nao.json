@@ -1,0 +1,117 @@
+{
+  "slug": "tai-lieu-mau-thuan-nhau-bot-se-chon-cai-nao",
+  "id": 2606,
+  "unit": "L142-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].rows[1][2]",
+      "quote": "Không, nó không tự xét ngày",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối. Khi bước truy xuất lấy về cả hai đoạn (top-k thường lấy vài đoạn) và đoạn có ghi ngày hiệu lực, mô hình ngôn ngữ có thể đọc ngày và chọn, hoặc nêu cả hai con số; một số công cụ còn lọc theo metadata ngày. Điều đúng là bot không ĐÁNG TIN để chọn bản đúng, không phải nó không bao giờ xét ngày.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Không đáng tin: có khi nó đọc ngày, có khi không, và bạn không kiểm soát được lúc nào' và nói thêm trường hợp bot lấy cả hai đoạn rồi trả lời lẫn hai con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Bot lấy trung bình và nói 10 ngày: phát biểu nào đúng?",
+      "loai": "quiz",
+      "vi_sao": "Thân câu khẳng định như sự thật rằng bot 'lấy trung bình', rồi đáp án đúng lại nói 'Bot không lấy trung bình'. Ngoài ra trung bình của 7 và 14 là 10,5 chứ không phải 10, nên tiền đề tự mâu thuẫn; người học đọc kỹ sẽ bối rối không phải vì thiếu kiến thức.",
+      "nguon": null,
+      "de_xuat": "Viết lại thân câu: 'Bot trả lời khách là đổi trong 10 ngày, con số không có trong tệp nào. Giải thích nào đúng?'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "nó lấy đoạn gần câu hỏi nhất và nói ra bằng giọng chắc chắn như nhau",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài (vì sao câu trả lời đổi theo cách hỏi) chỉ được nêu một câu: không giải thích 'gần câu hỏi' được đo thế nào, vì sao 'đổi size' khớp đoạn này còn 'hàng lỗi' khớp đoạn kia, và trường hợp cả hai đoạn cùng được lấy. Thân bài hiển thị chỉ có một heading và một paragraph.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading nói từng bước: câu hỏi được so với từng đoạn, vài đoạn điểm cao nhất được đưa cho AI; từ ngữ khác nhau trong câu hỏi đẩy đoạn khác lên đầu; khi cả hai đoạn cùng vào thì AI có thể chọn tuỳ ý hoặc trộn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Mâu thuẫn trong tài liệu trở thành mâu thuẫn với khách.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn câu cuối của whyItMatters ('mâu thuẫn trong tài liệu trở thành mâu thuẫn với khách'); chuẩn mục 2 luật 3 yêu cầu mỗi trường thêm một góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea theo góc hành động, ví dụ 'Bot chỉ nhất quán khi tầm đọc của nó chỉ có một bản: chọn bản là việc của người có quyền.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "tóm tắt mọi thay đổi chỉ làm tệp dài thêm",
+      "loai": "quiz",
+      "vi_sao": "Lý do bác phương án 'tóm tắt các thay đổi' yếu: ghi lịch sử thay đổi là thực hành tốt với người đọc. Lý do thật, đặc thù cho bot, là bảng thay đổi đưa con số cũ (7 ngày) trở lại ngay trong tệp chuẩn, nên bot có thể trích lại số cũ - đúng lỗi bài đang chữa. Bài bỏ lỡ chỗ dạy thêm.",
+      "nguon": null,
+      "de_xuat": "Sửa explanation: 'ghi lại các con số cũ ngay trong tệp chuẩn đưa số cũ trở lại tầm đọc của bot; lịch sử để ở tệp lưu trữ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Dặn bot ưu tiên tệp có tên dài hơn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); bị loại ngay, câu còn ba phương án. Tương tự quiz[4].options[0] về lời chào và quiz[1].options[0] 'Khách hàng'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Dặn bot ưu tiên tệp có ngày sửa gần nhất' (nghe hợp lý nhưng bot không thấy ngày sửa tệp, và bản mới nhất có thể là bản nháp).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Tạm đưa cả hai tệp ra, để bot nói 'em sẽ nhờ nhân viên xác nhận' cho câu hỏi đổi trả",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 84 ký tự, gấp đôi hai phương án nhiễu 41-45 ký tự: mẹo chọn phương án dài nhất trả lời được câu này (luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài hai phương án nhiễu ngắn bằng chính sai lầm của chúng, ví dụ 'Để nguyên cả hai, hai ngày ngắn và khách hiếm khi hỏi đổi trả vào cuối tuần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].type",
+      "quote": "feynman",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh hai cuốn sổ tay là trực giác chính của bài nhưng khối feynman nằm trong mục gập 'Học sâu hơn', nên phần lớn người học vào thẳng heading 'Vấn đề' mà không có hình ảnh dẫn dắt.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh vào lead hoặc paragraph đầu (không thêm khối trước khối thực hành).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có khối mã. Tính lại (7 + 14) / 2 = 10,5 bằng python3: khớp con số ghi trong phương án; openingOptions[3] '10,5 ngày' cũng khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống mâu thuẫn chính sách rất sát việc của chủ shop, và quy trình phát hiện - hỏi người chốt - một bản chuẩn - gỡ bản cũ - hỏi thử lại được lặp nhất quán qua flow, scenario và aiLab.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài hiển thị chỉ có một heading và một paragraph nên đọc như một chuỗi khối (flow, comparison, callout) hơn là một mạch giải thích."
+}

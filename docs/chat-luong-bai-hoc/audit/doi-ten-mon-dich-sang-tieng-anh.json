@@ -1,0 +1,129 @@
+{
+ "slug": "doi-ten-mon-dich-sang-tieng-anh",
+ "id": 2083,
+ "unit": "L090-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 3,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 67.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[3].text",
+   "quote": "«cà phê trứng» không phải cà phê pha trứng sống",
+   "loai": "ky-thuat",
+   "vi_sao": "Lớp kem của cà phê trứng theo cách làm phổ biến là lòng đỏ trứng sống đánh bông với sữa đặc/đường, không qua nấu. Bài dạy rằng nỗi lo 'trứng sống' của khách là hiểu nhầm (practicePrompt cũng lấy 'Khách có thể nghĩ cà phê pha với trứng sống' làm vấn đề cần sửa, lời giải nói khách 'có thể sợ mùi trứng sống'), trong khi với khách mang thai hay kiêng trứng sống thì lo ngại đó là đúng. Đây là đúng loại hiểu nhầm nguyên liệu mà chính bài muốn tránh.",
+   "nguon": null,
+   "de_xuat": "Viết lại: «cà phê trứng» không phải trứng đập vào cà phê mà là lớp kem lòng đỏ đánh bông (thường không nấu chín); chú thích tiếng Anh nên ghi rõ 'whipped raw egg yolk cream' để khách tự quyết.",
+   "muc_do": "High",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[0]",
+   "quote": "Khách có thể nghĩ cà phê pha với trứng sống; thêm chú thích whipped egg yolk cream",
+   "loai": "dap-an",
+   "vi_sao": "Cùng vấn đề với sections[3]: đáp án đúng coi việc khách nghĩ món có trứng sống là một hiểu sai, trong khi lòng đỏ trong lớp kem thường là sống. Chú thích đề xuất không nói 'raw', nên vẫn giấu đúng thông tin khách cần.",
+   "nguon": null,
+   "de_xuat": "Đổi vấn đề thành 'khách tưởng trứng đập sống vào cà phê, không biết đó là lớp kem lòng đỏ đánh bông' và chú thích nêu rõ lòng đỏ chưa nấu chín.",
+   "muc_do": "High",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz",
+   "quote": "Thiếu chi tiết về thịt và rau, và mắm tôm cần cảnh báo mùi mạnh",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng là phương án dài nhất duy nhất ở 4/6 câu quiz (q1, q2, q4 và practicePrompt cũng vậy): q1 63 so với tối đa 55, q2 62 so với 57, q4 68 so với 55 ký tự. Chọn phương án dài nhất qua được phần lớn bài.",
+   "nguon": null,
+   "de_xuat": "Viết dài thêm một phương án nhiễu ở q1, q2, q4 bằng chính sai lầm của nó (không cắt đáp án đúng).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].question",
+   "quote": "Vì sao dịch «Bún đậu mắm tôm» thành «Tofu noodles with shrimp paste» có thể có vấn đề?",
+   "loai": "su-pham",
+   "vi_sao": "Thân bài không nhắc tới việc cảnh báo mùi mạnh của món (mắm tôm) — đó là một nửa đáp án đúng; người học chỉ trả lời được bằng loại trừ vì ba nhiễu kia quá yếu.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu vào sections[6] hoặc callout về món có mùi/vị lạ cần báo trước (mắm tôm, sầu riêng), hoặc đổi đáp án chỉ xoay quanh nguyên liệu bị sót.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].explanation",
+   "quote": "Dịch ngược bằng AI cho ra bản gần giống bản đầu vì cùng một cách hiểu nên không phát hiện hiểu nhầm.",
+   "loai": "quiz",
+   "vi_sao": "Dịch ngược (back-translation) là một kỹ thuật kiểm tra có thật và đôi khi làm lộ chỗ hiểu nhầm (ví dụ 'pancake' dịch ngược thành 'bánh kếp'). Lời giải khẳng định tuyệt đối rằng nó không phát hiện được gì; nên nói nó yếu hơn người đọc thử vì AI biết sẵn ánh xạ và không thay được cách người bản ngữ hình dung món. Khái niệm dịch ngược cũng không được dạy trong thân bài.",
+   "nguon": null,
+   "de_xuat": "Viết lại: 'Dịch ngược bằng AI thường trả về đúng tên gốc vì AI biết sẵn ánh xạ, nên ít khi lộ ra khách sẽ hình dung món thế nào'.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "openingOptions[2]",
+   "quote": "AI dịch thiếu chữ «Vietnamese» nên khách không biết đây là món Việt",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi đã nêu bản dịch là «Vietnamese pancake», nên phương án này tự mâu thuẫn với đề và bị loại ngay; cùng với 'pancake viết sai chính tả' (cũng sai theo đề) câu mở đầu thực chất còn hai phương án.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Khách không phát âm được tên gốc nên ngại gọi' hoặc 'Bản dịch không nói món ăn kèm rau sống'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[0]",
+   "quote": "Giữ tên gốc, thêm một dòng chú thích thật, nhắc khách hỏi về dị ứng.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một ý 'giữ tên gốc + chú thích + hỏi dị ứng' lặp ở closing, summary.formula, keyTakeaways[0], quiz[0], feynman.oneLiner; closing không thêm góc nhìn mới. Thân bài chỉ có một paragraph giải thích cơ chế, còn lại là flow → list → callout.",
+   "nguon": null,
+   "de_xuat": "Cho closing một góc nhìn mới (ví dụ vì sao người đọc thử bắt được thứ AI không bắt được) và thêm một đoạn nối giải thích khi nào nên dịch hẳn tên (món đã có tên quốc tế như phở) thay vì giữ tên gốc.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "explanation",
+   "quote": "Pancake với người nói tiếng Anh thường là bánh ngọt ngày sáng.",
+   "loai": "bien-tap",
+   "vi_sao": "Lỗi chữ: 'ngày sáng' nên là 'buổi sáng'.",
+   "nguon": null,
+   "de_xuat": "Sửa thành 'bánh ngọt ăn buổi sáng'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[2]",
+   "quote": "Đổi thành «coffee omelette» vì nghe hấp dẫn và quen tai hơn",
+   "loai": "quiz",
+   "vi_sao": "Phương án nhiễu vô lý, người học loại ngay; cùng với 'Bỏ món khỏi menu' làm câu luyện tập gần như tự trả lời.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Ghi «Vietnamese latte» cho quen tai'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "«cà phê trứng» không phải cà phê pha trứng sống — lớp kem lòng đỏ trong cách làm phổ biến (Hà Nội) có được nấu/làm nóng không, hay là lòng đỏ sống đánh bông?"
+ ],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "viet-lai-mo-ta-mon-tren-menu",
+   "noi_dung": "Bài 2080 dạy 'Không nêu chất gây dị ứng; thêm cuối dòng «Dị ứng: vui lòng hỏi nhân viên»', còn bài này dạy ghi rõ 'Contains fish sauce' và bổ sung đậu phộng vào chú thích; hai bài cần thống nhất: nêu chất có mặt mà bếp xác nhận, không cam kết vắng mặt."
+  }
+ ],
+ "diem_manh": "Ví dụ bánh xèo/pancake cho thấy rõ cơ chế dịch sát nghĩa làm khách hình dung sai món, và callout về nhãn gluten-free/halal là cảnh báo thực tế đúng chỗ.",
+ "giong_van": "Câu ngắn, tự nhiên, giữ thuật ngữ Anh đúng chỗ; thân bài mỏng (một đoạn cơ chế) và ý 'giữ tên gốc + chú thích' lặp ở nhiều trường."
+}

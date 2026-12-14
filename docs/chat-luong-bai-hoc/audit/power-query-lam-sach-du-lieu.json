@@ -1,0 +1,129 @@
+{
+  "slug": "power-query-lam-sach-du-lieu",
+  "id": 1435,
+  "unit": "L060-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1]",
+      "quote": "Thao tác unpivot trong Power Query dùng khi nào?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ nhắc chữ 'unpivot' trong một mục list ('Biến đổi: unpivot, tách cột, ...') mà không nói nó làm gì; định nghĩa ma trận -> danh sách dọc chỉ có ở keyTakeaways và phương án đúng. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph (hoặc ví dụ nhỏ bảng tháng x dịch vụ) cho thấy unpivot biến 12 cột tháng thành hai cột Tháng/Giá trị và vì sao PivotTable cần dạng đó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].right.text",
+      "quote": "kết quả nhất quán tuyệt đối",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá hứa: truy vấn Power Query gãy hoặc sai lặng lẽ khi cấu trúc nguồn đổi - bước 'Changed Type' tự sinh khoá cứng tên cột, 'Remove Top Rows 4' khoá cứng số dòng tiêu đề. Bài không nói giới hạn này ở đâu (feynman chỉ ngầm nói 'cùng cấu trúc'), và quiz[2].explanation còn nói quy trình 'loại bỏ hẳn loại lỗi này'.",
+      "nguon": null,
+      "de_xuat": "Thêm callout 'Bẫy' trong thân bài: làm mới chỉ an toàn khi cấu trúc nguồn giữ nguyên; đổi tên cột hay thêm dòng tiêu đề làm bước gãy, nên kiểm số dòng/tổng sau mỗi lần làm mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "\"language\": \"python\"",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy Power Query nhưng bài tập duy nhất là vòng lặp Python xử lý chuỗi; không bước nào cho thấy giao diện Applied Steps, Close & Load hay mã M. Kỹ năng luyện là 'thêm một điều kiện continue', rời mạch kỹ năng chính và quá dễ (sửa một dòng).",
+      "nguon": null,
+      "de_xuat": "Giữ khối ở cùng vị trí nhưng đổi nhiệm vụ sang đọc/sửa một chuỗi bước Power Query (vd. sắp xếp các Applied Steps cho đúng, hoặc tìm bước làm hỏng kiểu dữ liệu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2]",
+      "quote": "Vì sao nên làm sạch dữ liệu ở Power Query thay vì bằng công thức trong bảng tính?",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dựa trên 'bất kể số dòng thay đổi', một ý thân bài không dạy; lời giải khẳng định 'Số dòng thay đổi giữa các kỳ là nguyên nhân hàng đầu khiến báo cáo định kỳ bị sai' không nguồn. Công thức trên Excel Table/mảng động cũng tự giãn theo số dòng, nên lý do được nêu không phân biệt được hai cách.",
+      "nguon": null,
+      "de_xuat": "Đổi trọng tâm sang 'dữ liệu gốc không bị sửa và các bước nằm ngoài lưới ô' - điều thân bài thực sự dạy.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì thao tác thủ công không thể xử lý được tập dữ liệu lớn hơn một triệu dòng",
+      "loai": "quiz",
+      "vi_sao": "Đây là sự thật (trang tính tối đa 1.048.576 dòng), chỉ không trả lời 'vì sao quan trọng với báo cáo định kỳ'; người hiểu bài có thể bảo vệ một phần. Câu mở đầu cũng có nhiễu thật tương tự ('Xử lý được nhiều dữ liệu hơn giới hạn dòng của Excel').",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận thật về báo cáo định kỳ, vd. 'Vì quy trình tự cập nhật nên không cần đối chiếu tổng sau khi làm mới'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "Bạn làm cùng một thao tác trên dữ liệu từ ba lần trở lên. Hoặc có người khác cũng phải làm đúng việc đó.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn callout ở sections[3] ('Nếu bạn làm cùng một thao tác trên dữ liệu ba lần trở lên, hoặc nếu có ai đó khác cũng phải làm đúng thao tác đó'). Ý 'khả năng tái lặp/so sánh giữa các kỳ' cũng lặp ở explanation, quiz[4], practicePrompt, summary.",
+      "nguon": null,
+      "de_xuat": "Bỏ callout sections[3] hoặc đổi nó thành nội dung mới (vd. cấu trúc Applied Steps).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Làm sạch thủ công",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading (sections[4]); bốn khối đầu là comparison -> list -> callout liền nhau không có đoạn nối, list năm bước Power Query chỉ liệt kê mà không giải thích cơ chế nào. Cơ chế (bước nối tiếp, mỗi bước nhận đầu ra bước trước, làm mới chạy lại cả chuỗi) chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần mở và một paragraph giải thích chuỗi Applied Steps: mỗi bước là một biến đổi trên kết quả bước trước, nên bấm vào một bước là xem dữ liệu ở điểm đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Unpivot là cầu nối giữa hai định dạng đó và là thao tác được dùng nhiều nhất trong thực tế.",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định so sánh nhất không có cơ sở; 'mọi công cụ phân tích lại cần dạng danh sách dọc' cũng quá tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'được dùng nhiều nhất'; nói 'PivotTable, biểu đồ và SQL đều làm việc tốt nhất với dạng dọc'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 'Số dòng: 4 / Tổng: 4871.25' - trượt như mong đợi (dòng Tổng cộng bị cộng thêm)."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 'Số dòng: 3\\nTổng: 2640.75' = expectedOutput; 1250.5+980+410.25=2640.75."
+    },
+    {
+      "where": "en:sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Bản EN giữ nguyên mã và chuỗi in tiếng Việt, cặp solution/expectedOutput lấy từ bản Việt nên vẫn khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Số dòng thay đổi giữa các kỳ là nguyên nhân hàng đầu khiến báo cáo định kỳ bị sai. - có số liệu nào ủng hộ 'hàng đầu' không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Feynman 'công thức nấu ăn' và scenario truy ngược từng bước cho thấy đúng giá trị cốt lõi là kiểm tra lại được, không phải tiết kiệm thời gian.",
+  "giong_van": "Tiếng Việt tự nhiên, câu gọn; nhưng gần như không heading và ý tái lặp được nói lại ở nhiều trường."
+}

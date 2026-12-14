@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "ai-tom-tat-thay-nguoi-doc-dai",
+    "where": "quiz[4].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đề hỏi điều gì cho thấy một câu 'có thể' do AI bịa. Chính bài dạy rằng con số cụ thể là chỗ AI hay bịa: callout sections[7] 'Càng cụ thể càng phải đối chiếu', explanation 'con số cụ thể như 10% là kiểu chi tiết AI dễ bịa', summary.commonMistake 'có con số cụ thể', và trong aiLab sections[6] cả ba câu bịa đều chứa ngày hoặc phần trăm cụ thể. Vì vậy phương án B (con số cụ thể, đúng định dạng ngày) không phải một hiểu lầm mà là điều bài dạy, dưới chữ 'có thể' của đề. Explanation của quiz[4] đã phải rào '(nhưng cần đối chiếu)', tức là thừa nhận B là tín hiệu cần nghi. Tôi hạ xuống Medium vì đáp án C (không tìm thấy trong bản gốc) vẫn rõ ràng là đáp án tốt nhất và đúng: người học hiểu bài vẫn được chấm đúng. Lỗi nằm ở chỗ có hai phương án bảo vệ được, chứ không phải đáp án bị chấm sai. Cách sửa: đổi đề thành 'dấu hiệu chắc chắn nhất', hoặc thay B bằng một hiểu lầm thật.",
+    "bang_chung": "Đọc trực tiếp lib/lessons-data/ai-tom-tat-thay-nguoi-doc-dai.json: sections[7].text kết thúc bằng 'Càng cụ thể càng phải đối chiếu.'; quiz[4].explanation viết 'Con số cụ thể chưa chắc sai (nhưng cần đối chiếu)'; aiLab gắn lỗi cho '20/10', '10%', '30%'."
+  },
+  {
+    "slug": "ai-tom-tat-thay-nguoi-doc-dai",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài nêu cơ chế chung 'khi chuỗi dài, tin ở đầu dễ bị bỏ sót' (feynman sections[1].rows[2][2], keyTakeaways[1]) mà không giải thích vì sao. Nghiên cứu đo được thì ngược lại: phần đầu thuộc nhóm được dùng tốt nhất, phần giữa mới bị bỏ sót. Có thể bào chữa rằng công cụ chat cắt bớt tin cũ, hoặc có thiên lệch về phía tin mới, nhưng bài không nói gì về cả hai. Tôi hạ xuống Medium: lời khuyên thực hành (nhờ AI liệt kê điều kiện nêu từ đầu, rồi đối chiếu) vẫn vô hại và có ích, và với chuỗi 30 thư thì độ dài token không lớn. Chỗ sai là lời giải thích cơ chế, không phải hành động bài khuyên.",
+    "bang_chung": "https://arxiv.org/abs/2307.03172: 'performance is often highest when relevant information occurs at the beginning or end'; 'significantly degrades when models must access relevant information in the middle'."
+  },
+  {
+    "slug": "ai-tom-tat-thay-nguoi-doc-dai",
+    "where": "quiz[2].explanation (cùng tiền đề: quiz[2].options[0] là đáp án được chấm đúng; keyTakeaways[1]; sections[1].rows[2][2]; sections[5].items[1])",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi xác nhận các nguồn: Liu và cộng sự đo được đường cong chữ U, và Wan và cộng sự (NAACL 2025) đo được tóm tắt trung thực với phần đầu và phần cuối nhưng bỏ sót phần giữa. Vậy câu khái quát 'tin ở đầu dễ bị bỏ sót' là sai. Tôi bác lý do xếp High: đáp án được chấm đúng quiz[2].options[0] KHÔNG dựa trên tiền đề đó. Đề đã cho sẵn tình huống 'AI chỉ nhắc năm tin cuối', nên 25 tin đầu, kể cả điều kiện khách nêu ở đầu chuỗi, đã bị bỏ theo đúng giả thiết. Đáp án đúng bất kể cơ chế là gì, và không người học hiểu bài nào bị chấm sai. Cần sửa câu giải thích cơ chế trong explanation, keyTakeaways[1] và sections[1].rows[2][2]: nói tin ở giữa chuỗi hoặc tin bị công cụ cắt bớt dễ sót, và điều kiện nêu sớm có thể bị các tin sau che mất. options[0] và sections[5].items[1] ('liệt kê điều kiện khách nêu ngay từ đầu chuỗi') vẫn đúng, không cần đổi. Giữ nguyên chỉ số correct.",
+    "bang_chung": "https://aclanthology.org/2025.naacl-long.442/ (Wan, Vig, Bansal, Joty, 'On Positional Bias of Faithfulness for Long-form Summarization'): kết quả là mẫu hình chữ U, trung thực với phần đầu và phần cuối, bỏ sót phần giữa. Đề quiz[2]: 'Chuỗi thư có 30 tin, AI chỉ nhắc năm tin cuối.'"
+  }
+]

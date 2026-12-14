@@ -1,0 +1,154 @@
+{
+  "slug": "dong-tai-nguyen-san-pham-tang-nhanh",
+  "id": 1015,
+  "unit": "L039-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 1, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 3},
+  "total": 46.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Đo chi phí trên mỗi yêu cầu, không trên mỗi người dùng - nó loại được phần dựng sẵn",
+      "loai": "ky-thuat",
+      "vi_sao": "Đổi mẫu số từ người dùng sang yêu cầu không lấy được gì ra khỏi tử số: chi phí dung lượng đang rảnh vẫn nằm trong tổng chi phí. Tính lại: chi phí 100→300 (trong đó 100 rảnh), người dùng 1→2,5, 10 yêu cầu/người không đổi thì chi phí mỗi người 100→120 và chi phí mỗi yêu cầu 10→12, cả hai cùng tăng 20%, phần dựng sẵn vẫn còn nguyên. Muốn loại phần dựng sẵn thì phải đo tài nguyên thực sự tiêu cho mỗi yêu cầu (phần đã dùng: (300−100)/25 = 8), tức là bỏ phần rảnh ra khỏi tử số. Đây là bước đầu của 'Phép tách', cũng là keyTakeaways[1] và đáp án của quiz[0].",
+      "nguon": null,
+      "de_xuat": "Viết lại thành: đo tài nguyên đã tiêu cho mỗi yêu cầu (phần đã dùng chia số yêu cầu), tách riêng phần rảnh. Nói rõ chuyển mẫu số từ người dùng sang yêu cầu chỉ bỏ được nhiễu do lượng dùng mỗi người thay đổi, không bỏ được phần dựng sẵn. Sửa keyTakeaways[1] cho khớp.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "còn tính trên mỗi yêu cầu thật thì nó biến mất khỏi tử số",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải bảo vệ đáp án 'Vì nó loại được phần dung lượng dựng sẵn' bằng một lập luận sai: đổi mẫu số không làm gì thay đổi tử số. Trong khi đó hai phương án nhiễu mới là lý do thật để đo theo yêu cầu: 'chi phí hạ tầng phát sinh theo từng yêu cầu' (yêu cầu mới là thứ tạo ra chi phí) và 'lượng yêu cầu mỗi người dùng thay đổi theo mùa nên chỉ số theo người dùng bị nhiễu'. Người hiểu bài sẽ chọn nhiễu và bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi sang 'đo phần tài nguyên đã dùng cho mỗi yêu cầu' và khoá vào việc tách phần rảnh; hoặc giữ câu hỏi về mẫu số và khoá vào lý do lượng dùng mỗi người biến động, viết lại các nhiễu thành sai lầm thật.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Lý do đầu là lý do khiến không ai chặn được nó",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí. Sau balanceLessonQuizzes đáp án đúng nằm ở options[2] ('Vì mỗi lần thêm một lời gọi đều hợp lý khi xét riêng'), còn options[0] là phương án nhiễu về chia nhỏ hệ thống. Người học đọc 'Lý do đầu' sẽ hiểu là phương án nhiễu.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Lý do mỗi lần thêm đều hợp lý khi xét riêng là lý do khiến không ai chặn được nó'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Đó là mức dự phòng mà đội đã cấu hình để chịu được những cú tăng tải đột ngột",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này cũng đúng. Dung lượng rảnh trong hệ thống thật phần lớn là headroom cho giờ cao điểm, cho dự phòng N+1 và cho các cú tăng tải. Phần này không tự hết khi người dùng tăng mà lớn theo lượng dùng. Người hiểu vận hành bảo vệ được phương án này, còn đáp án 'Đó chính là phần dựng sẵn' thì gộp mọi phần rảnh vào dung lượng mua trước cho tăng trưởng. Lời giải chỉ nói về phương án 'cắt ngay' và không bàn tới phương án này.",
+      "nguon": null,
+      "de_xuat": "Thân bài cần tách phần rảnh thành headroom (giữ lâu dài, tỷ lệ theo tải đỉnh) và dựng sẵn cho tăng trưởng (tự hết). Sau đó viết lại câu hỏi để chỉ một phương án đúng, chẳng hạn hỏi phần rảnh vượt trên mức headroom thường lệ nói lên điều gì.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Tách phần dung lượng đang nằm rảnh: đó chính là phần dựng sẵn, và nó đo được trực tiếp",
+      "loai": "ky-thuat",
+      "vi_sao": "Đây là quá đơn giản hoá dẫn tới làm sai. Dung lượng rảnh gồm cả headroom cho tải đỉnh và dự phòng, và phần này không tự hết khi lượng dùng bắt kịp. Ai coi toàn bộ phần rảnh là 'dựng sẵn sẽ tự hết' sẽ chờ một khoản không bao giờ hết, hoặc cắt mất headroom. Đó chính là kết cục mà nút 'freeze' của scenario cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Nói rõ phần rảnh = headroom thường lệ + dựng sẵn cho tăng trưởng. Chỉ phần vượt trên headroom theo kế hoạch mới là dựng sẵn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lý do kia đều là cơ chế giúp nó xảy ra.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu là những nguyên nhân thật. Câu hỏi có giới hạn 'mà không quyết định nào sai' nên đáp án vẫn bảo vệ được. Tuy vậy 'Vì không ai đo tổng số lời gọi' khớp với chính thân bài ('chỉ số ít ai theo dõi'), nên người học có lý do chính đáng để chọn nó.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu 'không ai đo tổng số lời gọi' thành một sai lầm thật, hoặc hỏi thẳng 'vì sao không ai chặn được'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.split.text",
+      "quote": "Số đo cho thấy khoảng một phần ba hạ tầng đang rảnh vì dựng sẵn, còn mỗi yêu cầu giờ gọi 9 dịch vụ thay vì 4 của năm trước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Các con số trong scenario không khớp nhau. Người dùng ×2, chi phí ×3, một phần ba rảnh thì phần đã dùng là ×2, tức chi phí đã dùng mỗi người không đổi. Trong khi đó số lời gọi mỗi yêu cầu ×2,25, mà thân bài lại coi chi phí mỗi yêu cầu tỷ lệ theo số dịch vụ chạm vào (11/4 → 'gần gấp ba'). Nút 'wait' còn nói 'gần gấp đôi số dịch vụ' một năm sau. Cùng một case cho ra ba tỷ lệ khác nhau.",
+      "nguon": null,
+      "de_xuat": "Chọn một bộ số tự nhất quán, ví dụ người dùng ×2, chi phí ×3, phần rảnh 1/6 tổng, lời gọi 4→5. Hoặc nói rõ đơn giá mỗi lời gọi đã giảm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.ok.text",
+      "quote": "Số liệu tách lại cho thấy dựng sẵn đã hết từ quý ba, còn lại là kém hiệu quả của các lời gọi thêm.",
+      "loai": "su-pham",
+      "vi_sao": "Nút trước ('revisit') đã chọn 'rà các lời gọi thêm vào' và chi phí mỗi yêu cầu 'bắt đầu hạ', vậy mà kết cục tốt lại phát hiện kém hiệu quả của lời gọi thêm như một điều mới. Mạch nhân quả của scenario bị đứt.",
+      "nguon": null,
+      "de_xuat": "Ở 'revisit' chỉ nói phần rảnh giảm, còn chi phí mỗi yêu cầu chưa hạ. Hoặc cho kết cục 'ok' tìm ra một nguồn kém hiệu quả mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai loại chi phí đi trước",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có hai heading và cả hai là nhãn ('Hai loại chi phí đi trước', 'Phép tách'), đọc riêng không ra mạch lập luận. Bài cũng không nối với bài trước/sau bằng nội dung, không có callout sai lầm thường gặp trong thân bài, và không nêu công cụ đo thật (distributed tracing, gắn nhãn chi phí, utilization).",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, ví dụ 'Cùng một đường đi lên, hai nguyên nhân cần xử lý ngược nhau' → 'Đo phần đã tiêu, không đo hoá đơn' → 'Số lời gọi mỗi yêu cầu báo trước hoá đơn'. Thêm một đoạn về cách lấy số lời gọi từ trace.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Phần dựng sẵn tự hết khi lượng dùng bắt kịp; phần kém hiệu quả thì lớn theo lượng dùng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn keyTakeaways[0] ('Phần dựng sẵn tự hết khi lượng dùng bắt kịp; phần kém hiệu quả thì không'). closing lines[1] cũng chép lại sections[6] ('chỉ số ít ai theo dõi và cũng là chỉ số báo sớm nhất'). Closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm một góc nhìn, chẳng hạn: một câu giải thích đúng cũng có hạn dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Bốn quý tăng đều, quý thứ năm thì không",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói quý thứ năm khác, còn phần mô tả nói 'Giải thích ấy đúng ở ba quý đầu. Ở quý thứ tư, phần lớn mức tăng đến từ...'. Hai chỗ lệch nhau một quý.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ: hoặc 'Ba quý đúng, quý thứ tư thì không', hoặc sửa phần mô tả.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Tăng 50%",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu số để trần, không mang phép tính sinh ra nó (AGENTS.md luật 3), trong khi hai nhiễu còn lại có chú thích. Ngoài ra practicePrompt hỏi lại đúng con số mà explanation của câu mở đầu đã đưa ra ('tăng khoảng hai mươi phần trăm'), nên người học được đưa đáp án trước khi làm.",
+      "nguon": null,
+      "de_xuat": "Ghi 'Tăng 50% (= 200% − 150%, trừ hai mức tăng)' và đổi bộ số của practicePrompt cho khác câu mở đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "practicePrompt", "ket_qua": "khop", "ghi_chu": "3/2,5 = 1,2 → tăng 20% (đúng). Nhiễu 33% = 50/150 đúng, nhiễu giảm 25% = 1 − 150/200 đúng."},
+    {"where": "explanation", "ket_qua": "khop", "ghi_chu": "Chi phí mỗi người dùng tăng 20%, khớp câu mở đầu."},
+    {"where": "sections[5].items[0]", "ket_qua": "lech", "ghi_chu": "Mô phỏng chi phí 100→300 (100 rảnh), người dùng 1→2,5, 10 yêu cầu/người: mỗi người 100→120, mỗi yêu cầu 10→12. Đổi mẫu số không loại được phần dựng sẵn; chỉ phần đã dùng/yêu cầu (=8) loại được."},
+    {"where": "sections[9] chart.series[0].expr", "ket_qua": "khop", "ghi_chu": "(4 + g*x)*gia hữu hạn ở mọi đầu thanh trượt; mặc định g=0,6 cho 11,2 ở tháng 12, khớp '11 dịch vụ thay vì 4'."},
+    {"where": "sections[8] scenario", "ket_qua": "lech", "ghi_chu": "Người dùng ×2, chi phí ×3, 1/3 rảnh → chi phí đã dùng mỗi người ×1,0, trong khi lời gọi mỗi yêu cầu ×2,25: số liệu không tự nhất quán."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý 'một câu giải thích không đổi qua nhiều quý là dấu hiệu đáng ngờ' và cơ chế tích luỹ lời gọi qua từng tính năng là những quan sát thật, được scenario và chart minh hoạ khớp nhau.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng của người giải thích cho đồng nghiệp; nhưng heading là nhãn và closing chép lại keyTakeaways."
+}

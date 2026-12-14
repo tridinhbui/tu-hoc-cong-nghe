@@ -1,0 +1,120 @@
+{
+  "slug": "ten-mien-nhu-bien-so-nha-mua-o-dau-va-ai-giu",
+  "id": 2581,
+  "unit": "L140-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Người đứng tên và người nhận email của tên miền là người quyết định gia hạn, chuyển, đổi chỗ trỏ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Gộp hai thứ khác nhau: người đứng tên (registrant) và người giữ tài khoản ở nhà đăng ký. Trên thực tế ai đăng nhập được tài khoản nhà đăng ký mới là người bấm gia hạn và sửa bản ghi trỏ; một tên miền đứng tên công ty nhưng nằm trong tài khoản cá nhân của nhân viên vẫn mất kiểm soát khi người đó nghỉ. Bài dạy chuyển \"quyền đứng tên\" và email liên hệ nhưng không nói chuyển tài khoản/đăng nhập, nên người học làm theo vẫn có thể để lại đúng lỗ hổng bài muốn bịt.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[3] hoặc flow bước 1 một câu: kiểm cả tên trên hồ sơ lẫn tài khoản đăng nhập ở nhà đăng ký, và tài khoản đó cũng phải là của công ty, mật khẩu trong trình quản lý mật khẩu chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Đăng ký ở một nơi bán tên miền, đứng tên công ty",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa \"mua ở đâu\" nhưng thân bài không trả lời: không có thuật ngữ nhà đăng ký (registrar), không phân biệt đuôi .vn (qua nhà đăng ký được VNNIC công nhận, hồ sơ chủ thể) với .com, không nói cách nhận ra một bên bán lại đăng ký hộ bằng tên của họ - đúng nhiễu ở quiz[1].options[3].",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text thêm một đoạn: mua ở nhà đăng ký (registrar), .vn và .com khác nhau ở đâu, và đòi hồ sơ đứng tên công ty khi nhờ đại lý mua hộ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đến khi hết hạn, cả trang web lẫn email dùng tên miền đó có thể dừng cùng một lúc.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không nói vì sao trang và email cùng dừng (cả hai dựa vào bản ghi DNS của tên miền, hết hạn thì nhà đăng ký ngưng phân giải). Vì thiếu nền này, kết cục bad_blind \"Quá trình chuyển làm thay đổi một cấu hình, email của một phòng không nhận được thư\" là hậu quả người học không hiểu được nguồn gốc.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cơ chế: tên miền giữ các bản ghi trỏ trang và thư; hết hạn hay chuyển nơi quản lý mà không chép bản ghi thì cả hai cùng hỏng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Đặt email liên hệ của tên miền là một hộp thư chung như it@ hoặc admin@ của công ty.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu cái bẫy kinh điển: nếu hộp thư liên hệ/khôi phục nằm trên chính tên miền đó, khi tên miền đã hết hạn thì hộp thư cũng ngừng nhận - thư nhắc sau hạn và thư khôi phục mật khẩu tài khoản nhà đăng ký không tới được ai.",
+      "nguon": null,
+      "de_xuat": "Bổ sung vào callout: hộp thư chung nên là địa chỉ ngoài tên miền đó, hoặc có thêm một liên hệ dự phòng ở tên miền khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Ngày hết hạn và nơi đăng ký",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn duy nhất (27 ký tự so với 57-62), vi phạm luật 6; nhiễu \"Mật khẩu tài khoản ghi thẳng vào tên tệp để khỏi phải nhớ\" không phải sai lầm thật. Quiz[1] cũng vậy: đáp án \"Chính công ty, với hộp thư chung nhận nhắc nhở\" 46 ký tự giữa các nhiễu 61-84.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án đủ câu trong dải ±20% (\"Ngày hết hạn, nơi đăng ký và ai giữ tài khoản đăng nhập ở đó\") và thay nhiễu mật khẩu bằng một nhầm lẫn thật, ví dụ \"Chỉ ghi tên miền và giá, vì ngày hết hạn nhà đăng ký sẽ tự nhắc\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Tên miền là địa chỉ thuê theo năm: kiểm người đứng tên, ngày hết hạn và gia hạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ ba \"người đứng tên, ngày hết hạn, gia hạn\" lặp ở lead, flow, diagram, summary.formula, keyTakeaways và closing gần như cùng câu; closing không thêm góc nhìn nào (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc mới, ví dụ: tên miền là thứ duy nhất trong sản phẩm mà mất vì quên chứ không vì hỏng, nên nó cần lịch chứ không cần kỹ thuật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Hỏi IT chuyển quyền đứng tên sang công ty trước khi anh rời đi",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi nói \"Anh Bình nghỉ việc\" (đã nghỉ, như scenario s1), còn đáp án nói \"trước khi anh rời đi\" - người đọc không rõ anh đã đi hay chưa.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành \"Anh Bình sắp nghỉ việc...\" hoặc bỏ vế \"trước khi anh rời đi\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Tra thông tin đăng ký hoặc hỏi IT.",
+      "loai": "thoi-diem",
+      "vi_sao": "Tra thông tin đăng ký công khai (WHOIS/RDAP) nay thường bị che dữ liệu chủ thể với nhiều đuôi tên miền, nên người học tự tra có thể chỉ thấy \"redacted\" và tưởng không có ai đứng tên.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: tra công khai có thể bị che; cách chắc là xem trong tài khoản nhà đăng ký hoặc hỏi người giữ tài khoản.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; không có gì để chạy. Đã đo lại độ dài phương án mọi câu bằng python3."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Tra thông tin đăng ký hoặc hỏi IT. — Ở 2026-11, tra WHOIS/RDAP công khai cho .com và .vn còn hiện tên tổ chức đứng tên không, hay đã bị che?",
+    "Tên miền là thuê theo năm, không phải mua đứt. — Kỳ đăng ký tối đa (thường 1-10 năm với gTLD) và thời gian ân hạn sau hết hạn của .vn/.com hiện là bao lâu, có nên nhắc trong bài không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab dạy đúng thói quen không dán mật khẩu vào AI và scenario đi trọn việc chuyển quyền khi người đứng tên đã nghỉ, gắn chặt với việc thật ở công ty.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn, heading là mệnh đề; nhưng cùng một bộ ba ý lặp ở sáu trường và thuật ngữ gốc (registrar, DNS) không xuất hiện lần nào."
+}

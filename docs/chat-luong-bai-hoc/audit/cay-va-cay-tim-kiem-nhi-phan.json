@@ -1,0 +1,132 @@
+{
+  "slug": "cay-va-cay-tim-kiem-nhi-phan",
+  "id": 246,
+  "unit": "L019-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[13].nodes.start.text",
+      "quote": "Sau đó tra một mã mất vài giây thay vì vài micro giây",
+      "loai": "ky-thuat",
+      "vi_sao": "Đo bằng node: một chuỗi suy biến 100.000 nút, tra nút cuối mất khoảng 0,2 ms - nhanh hơn 'vài giây' cỡ bốn bậc. Thứ thật sự tốn giây là bước nạp O(n²) (chèn 20.000 mã đã sắp mất ~0,34 s), và hàm chen đệ quy trong bài sẽ tràn ngăn xếp ở độ sâu đó.",
+      "nguon": null,
+      "de_xuat": "Viết 'mỗi lần tra chậm hơn hàng nghìn lần, còn việc nạp dữ liệu mất nhiều phút'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].lines[0]",
+      "quote": "Cây là cấu trúc duy nhất rẻ ở cả ba việc",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai lỗi: 'Cây' trơn mâu thuẫn chính bài (cây không tự cân bằng suy biến), và 'duy nhất' quá đà - skip list cũng cho tra, chèn, duyệt có thứ tự O(log n) kỳ vọng. practicePrompt.explanation lặp cùng khẳng định 'duy nhất'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Cây tự cân bằng là cấu trúc quen thuộc nhất rẻ ở cả ba việc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "bằng cách xoay lại cấu trúc khi phát hiện lệch quá mức",
+      "loai": "su-pham",
+      "vi_sao": "Phép xoay chỉ được gọi tên, không có hình hay ví dụ ba nút nào, và bài không nêu tên AVL, red-black tree hay B-tree, nên người học không tra cứu tiếp được; quiz[2] hỏi đúng phần này.",
+      "nguon": null,
+      "de_xuat": "Thêm một flow nhỏ xoay 1-2-3 thành 2 ở gốc, và nêu tên AVL/red-black tree; ghi 'B-tree' ở mục cơ sở dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Đây là ví dụ rõ về việc cấu trúc được thiết kế theo đặc điểm của tầng bên dưới",
+      "loai": "bien-tap",
+      "vi_sao": "Câu gần như chép nguyên ở quiz[4].explanation; 'không biết giá trị nào đứng cạnh giá trị nào' lặp ở callout và quiz[3]; whyItMatters và lead cùng câu 'ví dụ rõ nhất về' một cấu trúc chỉ nhanh khi giữ bất biến.",
+      "nguon": null,
+      "de_xuat": "Viết lại các lời giải quiz để thêm ý (vd. vì sao bảng băm vẫn nhanh hơn ở tra một giá trị) thay vì chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Chèn theo bất biến trái nhỏ - phải lớn, duyệt giữa ra thứ tự tăng",
+      "loai": "ma",
+      "vi_sao": "Caption tả lại mã và không ghi đầu ra '20 30 40 50 60 70' (chuẩn mục 4.2).",
+      "nguon": null,
+      "de_xuat": "Thêm '// → 20 30 40 50 60 70' cạnh console.log hoặc trong caption.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Tính chất nào định nghĩa một cây tìm kiếm nhị phân?",
+      "loai": "quiz",
+      "vi_sao": "Bài có code và exercise nhưng không câu quiz nào đọc mã, dự đoán đầu ra hay tìm lỗi (chuẩn mục 5.1); câu mở đầu dự đoán hình cây là điểm cộng nhưng không về chính đoạn mã.",
+      "nguon": null,
+      "de_xuat": "Thêm câu 'Chèn [50,30,70,20,40,60] rồi duyệt giữa in ra gì?' hoặc hỏi vì sao starter của bài tập cho cây 55 lọt qua.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].code",
+      "quote": "else nut.phai = chen(nut.phai, x);",
+      "loai": "ma",
+      "vi_sao": "Mã đẩy giá trị bằng nhau sang phải, trong khi định nghĩa trong bài nói nhánh phải 'lớn hơn' (nghiêm ngặt) và solution của bài tập coi trùng là vi phạm; ba chỗ không thống nhất về khoá trùng.",
+      "nguon": null,
+      "de_xuat": "Thêm 'else if (x > nut.x)' và bỏ qua khoá trùng, hoặc nói rõ quy ước trùng đi về phải.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì nhiều nhánh sẽ làm cây cân bằng tự nhiên mà không cần tới phép xoay nào",
+      "loai": "quiz",
+      "vi_sao": "B-tree đúng là luôn cân bằng và không dùng phép xoay (nó tách/gộp nút), nên nhiễu này đúng một nửa; chỉ quan hệ nhân quả 'vì nhiều nhánh' là sai.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một sai lầm rõ hơn, vd. 'Vì nhiều nhánh cho phép lưu khoá trùng ở cùng một nút'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10].code",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in '20 30 40 50 60 70', đúng như caption mô tả."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: in true true true true, trượt 2/4 dòng (cây có 55 và 45)."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in true false false true, khớp expectedOutput."
+    },
+    {
+      "where": "sections[13].nodes.start.text",
+      "ket_qua": "lech",
+      "ghi_chu": "Đo thời gian tra trên chuỗi suy biến 100.000 nút: ~0,225 ms mỗi lần, không phải 'vài giây'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu dự đoán (chèn 1..5) và bài tập kiểm BST theo khoảng tổ tiên đánh đúng hiểu lầm phổ biến nhất về bất biến.",
+  "giong_van": "Rõ, câu ngắn, flow đi đúng từng bước tìm số 6; nhưng vài heading là nhãn và nhiều câu thân bài bị chép sang lời giải quiz."
+}

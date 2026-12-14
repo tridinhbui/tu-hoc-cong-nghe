@@ -1,0 +1,25 @@
+{
+  "unit": "L088-1",
+  "claims": [
+    {
+      "slug": "kiem-tra-loi-giao-viec-mo-ho",
+      "where": "quiz[4].explanation",
+      "quote": "AI không đọc được nội quy công ty bạn nếu bạn không đưa vào.",
+      "claim": "AI không thể biết nội quy công ty trừ khi người dùng tự dán/đưa vào.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://support.google.com/a/users/answer/17010577?hl=en",
+          "trich": "Gemini has the same access to Workspace data as you do."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/sharepoint/get-ready-copilot-sharepoint-advanced-management",
+          "trich": "Copilot and agents retrieve data from Microsoft Graph and respect existing permissions"
+        }
+      ],
+      "de_xuat": "Thu hẹp phạm vi: 'Một trợ lý AI chat thông thường không biết nội quy công ty bạn. Kể cả trợ lý doanh nghiệp được nối với tài liệu nội bộ (như Copilot, Gemini trong Workspace), một quy định thật phải kèm được tên tài liệu nguồn để bạn mở ra kiểm. Quy định không có nguồn mà bạn chưa từng nhắc thì coi như AI tự nghĩ ra.' Đồng thời sửa câu hỏi cho thêm điều kiện 'Bạn đang dùng một công cụ chat AI không nối với tài liệu công ty' hoặc 'AI không dẫn tài liệu nào', để phương án nhiễu 'AI đã tra được từ nội quy công ty của bạn' không trở thành đáp án đúng với người dùng trợ lý doanh nghiệp.",
+      "ghi_chu": "Ở 2026-11, Microsoft 365 Copilot (qua Microsoft Graph/SharePoint) và Gemini trong Google Workspace (Drive) truy xuất được tài liệu nội bộ mà người dùng có quyền xem, không cần dán; admin có thể giới hạn phạm vi. Nên câu tuyệt đối là sai với người dùng các công cụ này, dù đúng với chatbot không có kết nối. Ý dạy cốt lõi (quy định AI nêu mà không trích được nguồn thì phải kiểm) vẫn đúng. Cùng giả định xuất hiện ở aiLab 'Chỗ 5' (error: 'AI bịa ra một luật nghe hợp lý mà bạn chưa hề đưa vào') và scenario s2/bad_rule; nên rà cùng lúc. Bài không nói rõ học viên dùng công cụ AI nào."
+    }
+  ]
+}

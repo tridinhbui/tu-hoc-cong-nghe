@@ -1,0 +1,89 @@
+{
+  "slug": "khach-khieu-nai-phong-o-ngay-dem-dau",
+  "id": 2115,
+  "unit": "L093-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Câu đầu hàng đầu của công ty là khẩu hiệu chung chung.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án bằng \"Câu đầu\" (và câu bị gõ lẫn). Thứ tự phương án bị đảo khi dựng: phương án đầu hiện là \"Xin lỗi anh, em sẽ báo lại với quản lý...\", còn câu khẩu hiệu \"hàng đầu\" nằm ở vị trí thứ hai, nên người học đọc lời giải sẽ hiểu nhầm phương án nào bị chê.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Câu 'đặt sự hài lòng của quý khách lên hàng đầu' là khẩu hiệu chung chung.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Khiếu nại đêm đầu: nghe, xin lỗi đúng việc, đưa phương án, ghi lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Chuỗi bốn bước này lặp gần nguyên văn ở summary.formula, feynman.oneLiner, diagram, keyTakeaways[0] và [3]; closing chép lại công thức thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc mới, ví dụ: ghi chép đêm nay là thứ ngăn khách tiếp theo gặp lại cùng lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao đêm đầu tiên quan trọng nhất",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; phần dạy hiển thị là một paragraph rồi tới flow, comparison, callout, scenario, list. Đọc riêng heading không ra dàn ý lập luận; cơ chế (vì sao gọi đúng tên việc làm khách hạ nhiệt, vì sao chữ \"nhưng\" xoá lời xin lỗi) nằm rải trong flow.detail thay vì được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước flow (\"Khách cần thấy được nghe trước khi nghe giải thích\") và trước comparison/callout (\"Chỉ hứa điều trong quyền của bạn\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Nghĩ tới một khiếu nại có thật ở nơi bạn làm.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối closing, hai khối liệt kê không có đoạn nối; bốn bước lặp lại application.message gần như nguyên ý.",
+      "nguon": null,
+      "de_xuat": "Bỏ list (application đã có) hoặc thêm paragraph nối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Để nhờ AI tự quyết bồi thường cho khách",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa với câu hỏi \"vì sao nên ghi lại\"; cùng kiểu với quiz[1].options[3] \"Nhờ AI quyết định xem có nên đổi phòng hay không\" — loại được ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Để có số liệu tính tiền bồi thường cho khách vào cuối tháng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Sáng hôm sau chị để lại ghi chú cho thợ kiểm tra máy ở phòng đó.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ để ghi chú tới sáng hôm sau, trong khi scenario và flow dạy ghi ngay trong năm phút sau khi đổi phòng — chính bad_forget cho thấy để sau thì ca khác xếp khách vào phòng hỏng.",
+      "nguon": null,
+      "de_xuat": "Viết \"Ngay sau khi đổi phòng, chị ghi chú cho ca sáng và thợ\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow có detail nói từng bước làm gì và vì sao, scenario ba nhánh cho thấy hệ quả cụ thể của chống chế, hứa vượt quyền và quên ghi chép.",
+  "giong_van": "Giọng ấm, câu ngắn, xưng hô em - anh tự nhiên và đúng bối cảnh quầy lễ tân; nhược điểm là lặp công thức bốn bước ở nhiều trường."
+}

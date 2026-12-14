@@ -1,0 +1,59 @@
+{
+  "unit": "L094-3",
+  "claims": [
+    {
+      "slug": "tinh-tien-tra-hang-thang-de-khach-hinh-dung",
+      "where": "sections[4].items[3]",
+      "quote": "Ngân hàng có thể tính cách khác (lãi đổi theo kỳ, phí đi kèm), nên số của bạn luôn là ước tính.",
+      "claim": "Ngân hàng có thể tính khác bảng trả đều (lãi đổi theo kỳ, phí), nên số tự tính chỉ là ước tính.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://vietnamnet.vn/cach-tinh-lai-vay-mua-nha-tai-ngan-hang-moi-nhat-2496526.html", "trich": "Hiện các ngân hàng thường sử dụng phương pháp tính lãi vay theo dư nợ giảm dần"},
+        {"url": "https://cafef.vn/lai-suat-vay-mua-nha-ha-nhiet-nguoi-mua-van-can-nhac-188261109193355968.chn", "trich": "9,8-11,5%/năm trong 12 tháng đầu ... lãi suất thả nổi 13-16%/năm"}
+      ],
+      "de_xuat": "Giữ nguyên; có thể nêu đích danh hai điểm khác phổ biến: nhiều ngân hàng tính gốc đều + lãi trên dư nợ giảm dần (tháng đầu trả cao hơn bảng trả đều), và lãi chỉ cố định trong giai đoạn ưu đãi rồi thả nổi.",
+      "ghi_chu": "Thực tế 2026-11: gói vay phổ biến cố định ưu đãi 12-24 tháng rồi thả nổi (CafeF 09-11-2026, số liệu DXS-FERI); VietNamNet mô tả gốc chia đều theo tháng, lãi trên dư nợ giảm dần. Khẳng định đúng, chỉ hơi chung chung."
+    },
+    {
+      "slug": "tinh-tien-tra-hang-thang-de-khach-hinh-dung",
+      "where": "sections[5].params[1] (min 6, max 14, value 10, unit %/năm)",
+      "quote": "\"label\": \"Lãi giả định\", \"min\": 6, \"max\": 14, \"step\": 0.5, \"value\": 10, \"unit\": \"%/năm\"",
+      "claim": "Lãi giả định mặc định 10%/năm, thanh trượt 6-14%/năm là dải sát thị trường.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://cafef.vn/lai-suat-vay-mua-nha-ha-nhiet-nguoi-mua-van-can-nhac-188261109193355968.chn", "trich": "9,8-11,5%/năm trong 12 tháng đầu ... lãi suất thả nổi 13-16%/năm"}
+      ],
+      "de_xuat": "Giữ mặc định 10%; cân nhắc nâng max thanh trượt lên 16%/năm để phủ mức thả nổi sau ưu đãi.",
+      "ghi_chu": "Mặc định 10% nằm trong dải ưu đãi 2026-11 (9-11,5%; BIDV/Vietcombank 9%, Techcombank 9,5-10%). Mức thả nổi sau ưu đãi được báo là 13-16%/năm (nguồn khác 11-15%), nên max 14% hơi thấp cho kịch bản sau ưu đãi; min 6% phủ được gói nhà ở xã hội (Agribank 6,5%). Nguồn là báo chí tổng hợp, không phải biểu lãi niêm yết."
+    },
+    {
+      "slug": "kiem-tra-con-so-ai-tinh-gia-moi-met-vuong",
+      "where": "quiz[1].explanation",
+      "quote": "việc dùng loại nào phụ thuộc hợp đồng, tin đăng, không chia theo loại nhà.",
+      "claim": "Việc dùng diện tích thông thủy hay tim tường phụ thuộc hợp đồng/tin đăng, không gắn với loại nhà.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://lsvn.vn/tu-01-01-2025-phan-so-huu-rieng-va-so-huu-chung-trong-nha-chung-cu-duoc-quy-dinh-ra-sao-1722678788-a145953.html", "trich": "được tính theo kích thước thông thủy, bao gồm cả phần diện tích tường ngăn các phòng bên trong căn hộ"}
+      ],
+      "de_xuat": "Sửa thành: 'Với căn hộ chung cư, Luật Nhà ở 2023 (Điều 143 khoản 1) quy định diện tích căn hộ tính theo thông thủy (gồm tường ngăn trong căn, ban công, lô gia), nên hợp đồng mua bán ghi thông thủy; tin đăng thì có thể ghi tim tường, vì vậy luôn hỏi rõ.' Distractor 'chỉ dùng cho nhà phố/chỉ dùng cho chung cư' vẫn sai vì chữ 'chỉ' (tin đăng chung cư vẫn hay ghi tim tường), nên giữ được.",
+      "ghi_chu": "Luật Nhà ở 2023 (hiệu lực 01/01/2025) gắn thông thủy với phần sở hữu riêng của căn hộ chung cư, kể cả tường ngăn bên trong và ban công/lô gia; mẫu hợp đồng theo Nghị định 96/2024 cũng ghi diện tích sử dụng theo thông thủy (nguồn thứ cấp, chưa đối chiếu Công báo). Không mở được bản luật trên thuvienphapluat.vn (403); điều khoản trích qua lsvn.vn. Nên kiểm thêm sections[3].text 'đo giữa hai mặt tường' có nói rõ thông thủy của căn hộ gồm cả tường ngăn trong căn và ban công/lô gia không."
+    },
+    {
+      "slug": "viet-gioi-thieu-du-an-khong-sao-chep-cua-chu-dau-tu",
+      "where": "quiz[2].explanation",
+      "quote": "AI không tự truy cập trang web của chủ đầu tư giúp bạn",
+      "claim": "AI không tự truy cập trang web của chủ đầu tư.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://help-lb.openai.com/en/articles/9237897-searching-the-web-with-chatgpt", "trich": "ChatGPT may search the web automatically when your question would benefit from current information."},
+        {"url": "https://help-lb.openai.com/en/articles/9237897-searching-the-web-with-chatgpt", "trich": "Web search is available on ChatGPT Free, Go, Plus, Pro, Business, Enterprise, and Edu."}
+      ],
+      "de_xuat": "Sửa lý do loại phương án 'Thông tin AI lấy từ trang web của chủ đầu tư': 'Kể cả khi công cụ có tìm web, chi tiết không có trong tài liệu bạn dán thì bạn chưa kiểm được nguồn của nó, nên coi là chưa xác minh và không gửi khách.' Không khẳng định AI không truy cập web.",
+      "ghi_chu": "ChatGPT (kể cả gói Free) có tìm kiếm web và có thể tự tìm khi câu hỏi cần thông tin mới, theo trang trợ giúp của OpenAI. Chưa tra được trạng thái mặc định của Gemini/Copilot từ nguồn chính thức. Đáp án đúng (chi tiết bịa, phải xoá) vẫn ổn; chỉ lý do bác phương án nhiễu là sai với công cụ có duyệt web."
+    }
+  ]
+}

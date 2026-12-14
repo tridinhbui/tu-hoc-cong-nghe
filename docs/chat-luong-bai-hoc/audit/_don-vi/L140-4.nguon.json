@@ -1,0 +1,34 @@
+{
+  "unit": "L140-4",
+  "claims": [
+    {
+      "slug": "mat-khau-va-khoa-bi-mat-la-gi-vi-sao-khong-dan-vao-ma",
+      "where": "quiz[1].explanation",
+      "quote": "Không có cơ chế tự hết hạn nhanh như vậy",
+      "claim": "Không có cơ chế nào khiến khoá dán vào trang công khai tự hết hạn sau vài giờ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning-for-partners", "trich": "GitHub scans public repositories and public npm packages (tóm ý; nhà cung cấp tự quyết thu hồi)"},
+        {"url": "https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety", "trich": "rotate your key immediately from the API Keys page"},
+        {"url": "https://docs.stripe.com/keys", "trich": "If a secret or restricted API key is compromised ... revoke it"}
+      ],
+      "de_xuat": "Giữ nguyên ý; nếu muốn chính xác hơn có thể viết: 'Một số dịch vụ có thể tự thu hồi khoá bị lộ trên GitHub, nhưng không có gì bảo đảm điều đó với trang web của bạn, nên đừng trông vào nó.'",
+      "ghi_chu": "Cơ chế tự thu hồi có tồn tại nhưng hẹp: GitHub secret scanning partner program báo cho nhà cung cấp khi thấy khoá trong kho công khai/npm/gist/issue; nhà cung cấp 'may revoke the secret, issue a new secret, or contact you directly' - không bảo đảm. Trang GitHub không nhắc tới trang web công khai. Hướng dẫn của OpenAI và Stripe đều yêu cầu chính người dùng tự xoay/thu hồi khoá. Với trang web công khai (đúng ngữ cảnh câu hỏi) không tìm thấy cơ chế tự hết hạn chung nào, nên khẳng định đúng trong ngữ cảnh. Không xác minh được danh sách cụ thể nhà cung cấp nào tự thu hồi (OpenAI, AWS quarantine policy...) vì đã hết hạn mức tìm kiếm web trong lượt này; chỉ mở trực tiếp các trang tài liệu chính thức."
+    },
+    {
+      "slug": "mat-khau-va-khoa-bi-mat-la-gi-vi-sao-khong-dan-vao-ma",
+      "where": "sections[4].steps[0].detail",
+      "quote": "Khoá xuất hiện, thường chỉ hiện đầy đủ một lần.",
+      "claim": "Khi dịch vụ cấp khoá bí mật, khoá thường chỉ được hiển thị đầy đủ một lần.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html", "trich": "The secret access key can be retrieved only at the time you create it."},
+        {"url": "https://docs.stripe.com/keys", "trich": "Stripe displays it one time before you save it."}
+      ],
+      "de_xuat": "Giữ nguyên; chữ 'thường' là đủ dè dặt.",
+      "ghi_chu": "AWS IAM: secret access key chỉ lấy được lúc tạo. Stripe: khoá secret/restricted tự tạo ở live mode chỉ hiện một lần; ngoại lệ là khoá do Stripe tạo sẵn và khoá sandbox vẫn xem lại được - phù hợp với chữ 'thường'. Trang best-practices của OpenAI không nói về việc hiển thị một lần nên không dùng làm nguồn cho ý này."
+    }
+  ]
+}

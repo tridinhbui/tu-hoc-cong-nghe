@@ -1,0 +1,122 @@
+{
+  "slug": "quyen-so-huu-ma-va-ranh-gioi-trach-nhiem",
+  "id": 1247,
+  "unit": "L005-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia là hệ quả và đều đúng.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều đúng, trong khi câu hỏi \"Điều gì xảy ra khi...\" không giới hạn (không có \"gốc rễ\", \"trước tiên\"); người hiểu bài chọn \"Chất lượng phần mã giảm dần...\" cũng bảo vệ được và bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Vì sao đội ở tình trạng này sớm muộn cũng ngừng nhận trách nhiệm?\" hoặc viết lại ba nhiễu thành những hệ quả sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Ghi rõ trong kho mã, và người ghi là người sẽ bị gọi khi nó hỏng",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài (sections[0..7]) không dạy cách xác lập quyền sở hữu; ý \"ghi trong kho mã, nối với lịch trực\" chỉ xuất hiện ở closing và keyTakeaways. Cũng không nêu công cụ cụ thể (tệp CODEOWNERS của GitHub/GitLab) nên \"ghi trong kho mã\" là ý trừu tượng.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading + paragraph (và một khối code text minh hoạ tệp CODEOWNERS) sau đoạn về phần mã không ai nhận, trước khối scenario.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Khi nó làm phần mã khó bảo trì hơn mà không giải quyết vấn đề nào của phần đó",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu chí dùng quyền từ chối chỉ được nói ở closing (\"quyền từ chối chỉ chính đáng khi được dùng để bảo vệ khả năng bảo trì\"); thân bài chỉ nói hai vế phải đi cùng nhau.",
+      "nguon": null,
+      "de_xuat": "Đưa tiêu chí này vào thân bài, ví dụ một paragraph sau comparison ở sections[2].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Quyền sở hữu quyết định ai bị gọi lúc ba giờ sáng, và nó thường được xác lập bằng thói quen chứ không bằng một quyết định.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead trùng nguyên văn; summary.keyIdea lặp lại vế đầu. Ý \"thói quen chứ không bằng quyết định\" không được triển khai ở đâu trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở mạch lập luận (vì sao thói quen sinh ra phần mã vô chủ), giữ whyItMatters ngắn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì các cả đội khá thường xuyên tránh nhận những phần mã phức tạp và tương đối khó bảo trì",
+      "loai": "bien-tap",
+      "vi_sao": "Sai ngữ pháp (\"các cả đội\") và chèn từ đệm \"khá thường xuyên\", \"tương đối\" chỉ để kéo dài phương án; options[2] và [3] cùng kiểu (\"thường xuyên hoàn toàn không\", \"khá thường xuyên tương đối ít\"). Từ đệm làm nhiễu lộ ra là nhiễu.",
+      "nguon": null,
+      "de_xuat": "Viết lại ba nhiễu bằng một sai lầm cụ thể thay vì từ đệm, giữ dải độ dài bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lựa chọn “Vì phần mã ở…” mô tả ngược thực tế",
+      "loai": "quiz",
+      "vi_sao": "Lời giải chỉ bác một nhiễu; nhiễu \"ranh giới giữa tất cả các đội ... không được xác định rõ ràng\" là nguyên nhân có thật một phần và không được giải thích vì sao sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nói vì sao ranh giới mơ hồ là hệ quả chứ không phải lý do phần mã này rơi vào vô chủ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "Nếu hai danh sách khác nhau, danh sách trong kho mã là danh sách sai",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: lịch trực cũng có thể là danh sách lỗi thời. Điều đáng dạy là hai nguồn phải được đối chiếu, không phải nguồn nào mặc định sai.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Nếu hai danh sách khác nhau thì ít nhất một cái sai, và người bị gọi lúc sự cố sẽ là người không có quyền sửa.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Phần mã không ai nhận",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không có ví dụ thật (công ty, sự cố, công cụ), chỉ chép lại callout sections[4] và paragraph sections[5].",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ cụ thể, ví dụ cơ chế CODEOWNERS bắt buộc người sở hữu duyệt pull request.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Khi họ không có thời gian rà soát kỹ đổi trong thời hạn được yêu cầu",
+      "loai": "bien-tap",
+      "vi_sao": "Thiếu chữ: \"rà soát kỹ đổi\" thay vì \"rà soát kỹ thay đổi\".",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"rà soát kỹ thay đổi\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung hai vế (trách nhiệm và quyền từ chối) rõ, và scenario cho thấy đúng cả hai kiểu hỏng khi thiếu một vế.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài quá mỏng (hai heading dạng nhãn) và các phương án nhiễu quiz bị độn từ \"khá thường xuyên\", \"tương đối\"."
+}

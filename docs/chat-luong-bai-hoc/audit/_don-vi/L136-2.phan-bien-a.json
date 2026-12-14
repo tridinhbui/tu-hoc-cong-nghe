@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-cong-cu-tinh-tien-cong-thu-cong",
+    "where": "quiz[1].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phép tính chú thích trong phương án nhiễu sai thật: 7 + 12.000 = 12.007, không ra 19.000. Con số 19.000 chỉ ra được nếu coi 12.000 là '12 nghìn' rồi cộng 7 + 12 = 19 nghìn, nhưng chú thích không viết như vậy. Dù vậy, đây là phương án SAI (correct = 1, 84.000 = 7 × 12.000, đúng và khớp explanation), nên không chấm sai người học nào, không ảnh hưởng điểm. Đáp án được key vẫn đúng. Lỗi chỉ làm phương án nhiễu kém chặt chẽ (người học kỹ có thể loại nó vì phép tính tự mâu thuẫn), trái tinh thần quy tắc 3. Mức Critical là thổi phồng; sửa nhẹ bằng '19.000 (= (7 + 12) × 1.000, cộng thay vì nhân)'.",
+    "bang_chung": "python3: 7+12000 = 12007; 7*12000 = 84000; 7000+12000 = 19000; (7+12)*1000 = 19000. JSON: correct = 1, options[1] = '84.000 (= 7 × 12.000), công cụ khớp'."
+  }
+]

@@ -1,0 +1,119 @@
+{
+  "slug": "mini-du-an-bao-cao-tuan-excel-gui-email-tu-dong",
+  "id": 2474,
+  "unit": "L129-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Luồng không chạy vào sáng thứ Hai vì tệp Excel đang bị đồng nghiệp mở. Cách xử lý tốt?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy gì về xử lý lỗi của luồng (thử lại, báo lỗi, khoá tệp): không khối nào trong sections nhắc tới; ý 'thử lại rồi báo người' chỉ có ở keyTakeaways, và các bài trước trong chặng (s53-a..c) cũng không dạy - phần lịch sử chạy/thử lại nằm ở các bài sau (s53-d).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn/callout trong thân bài về hai lỗi hay gặp của luồng báo cáo (tệp bị khoá, tệp nguồn đến muộn) và cách xử lý thử lại rồi báo người; hoặc đổi câu hỏi sang nội dung đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Đơn hoàn trả: 6 đơn (khoảng 1,9% tổng số đơn).",
+      "loai": "su-pham",
+      "vi_sao": "Phép tính đúng (6/312 = 1,92%), nhưng bản trả lời mẫu 'tốt' lại để AI tự tính một tỷ lệ không có trong ba số - ngược với chính lời dặn 'chỉ dùng ba số trên' và với nguyên tắc của bài. Mô hình ngôn ngữ hay tính sai tỷ lệ; con số dẫn xuất nên do luồng tính rồi đưa vào.",
+      "nguon": null,
+      "de_xuat": "Cho luồng tính tỷ lệ hoàn trả (bước biểu thức) và đưa vào yêu cầu như số thứ tư, hoặc nêu rõ đây là chỗ phải soát lại phép tính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Chưa có số về mức hài lòng của khách.",
+      "loai": "su-pham",
+      "vi_sao": "Nhiệm vụ yêu cầu đúng 3 dòng doanh số, số đơn, tỷ lệ hoàn trả; bản mẫu 'đạt' thêm dòng thứ tư về một chỉ số không ai hỏi. Người học học được rằng câu trả lời lý tưởng tự thêm nhận xét ngoài yêu cầu.",
+      "nguon": null,
+      "de_xuat": "Bỏ dòng này khỏi phản hồi tốt, hoặc thêm vào yêu cầu một số thực sự thiếu để 'chưa có số' có lý do xuất hiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Luồng lọc các dòng có ngày từ thứ Hai tuần trước tới Chủ nhật, và cộng vài chỉ số chính.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bước khó nhất của mini dự án chỉ được nêu, không giải thích: không nói cách tính mốc thứ Hai tuần trước từ ngày chạy, không nhắc bẫy kinh điển là trình kết nối Excel trả ngày dưới dạng số sê-ri (trừ khi chọn định dạng ngày ISO), và múi giờ của lịch chạy 8 giờ.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout 'Bẫy' về ngày dạng số sê-ri và múi giờ, cùng công thức mốc tuần (ngày chạy trừ 7 ngày tới ngày chạy trừ 1).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Các mảnh ghép từ những bài trước",
+      "loai": "su-pham",
+      "vi_sao": "Mini dự án chỉ có một heading dạng nhãn và không có bước dựng cụ thể nào (tên bước lịch chạy, đọc dòng, lọc, gửi thư); người học đọc xong không dựng lại được luồng mà chỉ được nhắc nguyên tắc.",
+      "nguon": null,
+      "de_xuat": "Tách thành các heading mệnh đề theo từng chặng của luồng và cho mỗi chặng tên hành động cụ thể cùng đầu ra mong đợi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Luồng chọn số, AI viết lời, bạn soát đầu tiên.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea ('chọn số, AI tóm tắt, bạn soát rồi gửi'), feynman.oneLiner và diagram; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết closing thành một hệ quả, vd. vì sao bước soát của bạn vẫn cần sau khi đã chuyển cho sếp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Chuyển người nhận sang sếp, vẫn giữ bạn đồng gửi",
+      "loai": "bien-tap",
+      "vi_sao": "'Đồng gửi' nghĩa là cùng gửi, không phải cùng nhận; ý đúng là để bạn ở CC. Lỗi lặp ở sections[5].steps[4].detail ('giữ mình đồng gửi').",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'vẫn để bạn ở CC' hoặc 'giữ bạn cùng nhận'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "nhắn sếp sửa trong 10 phút",
+      "loai": "bien-tap",
+      "vi_sao": "Câu đọc thành 'nhắn sếp (để sếp) sửa', trong khi ý là bạn nhắn sếp và tự sửa; mơ hồ về ai sửa.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'bạn nhắn sếp và gửi bản sửa trong 10 phút'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 6/312*100 = 1,923 nên 'khoảng 1,9%' đúng. Bài không có khối code/exercise."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Luồng lọc các dòng có ngày từ thứ Hai tuần trước tới Chủ nhật — Trình kết nối Excel Online (Business) hiện vẫn trả cột ngày dạng số sê-ri theo mặc định (tuỳ chọn DateTime Format) không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab có số cụ thể và cho thấy ba bản trả lời khác nhau theo từng phần của yêu cầu, làm rõ vì sao thiếu giới hạn thì AI thêm nguyên nhân bịa.",
+  "giong_van": "Câu ngắn, rõ, giọng như đồng nghiệp hướng dẫn, nhưng mạch bài là danh sách nguyên tắc hơn là một dự án dựng từng bước."
+}

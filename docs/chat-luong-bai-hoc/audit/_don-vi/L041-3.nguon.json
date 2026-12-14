@@ -1,0 +1,29 @@
+{
+  "unit": "L041-3",
+  "claims": [
+    {
+      "slug": "case-ai-trong-san-pham-that",
+      "where": "lib/lessons-data/case-ai-trong-san-pham-that.json: sections[2].items[1] (liên quan: sections[7].steps[0].detail)",
+      "quote": "Mô hình trả lời chậm - vài giây là bình thường, và người dùng thì không chờ được.",
+      "claim": "Độ trễ điển hình của API mô hình (có/không streaming) ở 2026-11 vẫn tính bằng giây.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://platform.claude.com/docs/en/api/errors",
+          "trich": "for long-running requests, especially those over 10 minutes."
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency",
+          "trich": "start sending back its response before the full output is complete"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/guides/latency-optimization",
+          "trich": "Time to the first visible text still depends on the request"
+        }
+      ],
+      "de_xuat": "Giữ câu ở sections[2]. Cân nhắc sửa sections[7].steps[0].detail: thay 'Đặt thời gian chờ vài giây' bằng thời gian chờ đặt theo độ dài đầu ra/mức suy luận, kèm streaming để người dùng thấy chữ sớm - một timeout vài giây cố định sẽ cắt các yêu cầu dài hợp lệ.",
+      "ghi_chu": "Tài liệu chính thức (Anthropic, OpenAI) không công bố một con số độ trễ điển hình, nhưng xác nhận độ trễ đáng kể: Anthropic khuyên dùng streaming/Batches cho yêu cầu chạy lâu, có thể quá 10 phút, và SDK chặn yêu cầu không streaming dự kiến vượt 10 phút; streaming và TTFT được nêu là cách giảm độ trễ cảm nhận. Vậy 'vài giây là bình thường' đúng về bậc độ lớn (thậm chí là cận dưới với mô hình suy luận/đầu ra dài). Ngân sách WebSearch của lượt đã hết ngay lần tìm đầu, nên chỉ mở trực tiếp ba trang tài liệu chính thức trên; không có số liệu benchmark độc lập."
+    }
+  ]
+}

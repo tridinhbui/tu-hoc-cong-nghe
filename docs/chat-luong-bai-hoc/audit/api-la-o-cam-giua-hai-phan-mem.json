@@ -1,0 +1,119 @@
+{
+  "slug": "api-la-o-cam-giua-hai-phan-mem",
+  "id": 1802,
+  "unit": "L075-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Mỗi yêu cầu kèm một khoá API (API key) để phần mềm kia biết ai đang hỏi và cho phép làm gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức không báo trước: nhiều API - gồm Google Workspace, Microsoft 365 mà bài trước nhắc - xác thực bằng token OAuth có hạn dùng chứ không phải khoá API tĩnh. Chính callout sections[11] nói \"khoá hết hạn\", là đặc điểm của token hơn là của khoá API.",
+      "nguon": null,
+      "de_xuat": "Viết \"thường kèm một khoá API hoặc một mã truy cập (token)\" và một câu: token có hạn dùng, nên quy trình có thể hỏng khi nó hết hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].task",
+      "quote": "mã trạng thái 2xx là thành công",
+      "loai": "su-pham",
+      "vi_sao": "Khối sim (khối thực hành đầu tiên, hiển thị) yêu cầu đọc mã trạng thái và gửi \"yêu cầu GET\", nhưng thân bài không dạy phương thức GET hay mã trạng thái ở đâu cả.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[2]: yêu cầu có phương thức (GET là lấy dữ liệu) và phản hồi có mã trạng thái (2xx thành công, 4xx lỗi phía người gọi). Thêm vào paragraph có sẵn, không thêm khối trước sim.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].steps[5].detail",
+      "quote": "Khoá API hết hạn hay đổi tên trường làm dữ liệu ngừng chảy mà không ai hay",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên callout sections[11] (\"nhà cung cấp đổi tên một trường, khoá hết hạn, và dữ liệu ngừng chảy mà không ai hay\"), cùng câu \"một người chịu trách nhiệm và một cảnh báo\"; ý này cũng đã có ở kịch bản bài 1 của chặng.",
+      "nguon": null,
+      "de_xuat": "Ở bước flow, cho thấy cơ chế cảnh báo cụ thể (vd. quy trình báo lỗi khi phản hồi thiếu trường tong_tien) thay vì nhắc lại callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Yêu cầu và phản hồi",
+      "loai": "su-pham",
+      "vi_sao": "Hai trong ba heading là nhãn (\"Yêu cầu và phản hồi\", \"Đọc một phản hồi JSON\"), nên đọc riêng heading chưa ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. \"Gọi API là gọi món theo thực đơn, không vào bếp\" → \"Phản hồi là các cặp tên-giá trị bạn đọc được bằng mắt\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].left.label",
+      "quote": "Hỏi liên tục (gọi API)",
+      "loai": "ky-thuat",
+      "vi_sao": "Đặt \"gọi API\" đối lập với webhook làm mờ một điểm: webhook cũng là một yêu cầu HTTP, chỉ là bên kia gọi tới bạn. quiz[3].explanation lặp cách nói \"Gọi API là bạn hỏi\".",
+      "nguon": null,
+      "de_xuat": "Gọi nhãn là \"Hỏi định kỳ (polling)\" và thêm nửa câu: webhook cũng là một lần gọi, chỉ đổi chiều.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].caption",
+      "quote": "Mỗi dòng là một cặp \"tên\": giá trị.",
+      "loai": "ma",
+      "vi_sao": "Không đúng với chính đoạn JSON: dòng ngoặc không chứa cặp nào, còn mỗi dòng trong san_pham chứa ba cặp.",
+      "nguon": null,
+      "de_xuat": "Viết \"Dữ liệu gồm các cặp \"tên\": giá trị\" thay vì \"mỗi dòng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "vẫn cần xác minh tin đến đúng từ bên gửi thật",
+      "loai": "quiz",
+      "vi_sao": "Việc xác minh webhook chỉ xuất hiện trong lời giải; thân bài không nói webhook cần xác thực. Phương án nhiễu \"Webhook không cần khoá hay xác thực\" vẫn loại được nhờ đáp án đúng rõ ràng, nên chỉ ở mức thấp.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu vào comparison sections[9].right: bên nhận phải kiểm tin đến đúng từ bên gửi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Nhóm chat sẽ bị chậm đi vì tin nhắn chứa một đoạn ký tự quá dài",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học thật sự mắc; bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Không sao, vì muốn dùng khoá vẫn phải đăng nhập phần mềm bán hàng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6].code",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -m json.tool hợp lệ; tong_tien 920000 = 2×350000 + 1×220000, khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "có công cụ tự quét khoá lộ trên mạng chỉ trong vài phút — cần một nguồn dẫn (vd. báo cáo secret scanning) nếu giữ con số \"vài phút\"."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "JSON thật có số tính khớp, so sánh hỏi liên tục với webhook có lý do, và luồng webhook → API → bảng tính nối đúng việc người học sẽ làm ở Chặng 27.",
+  "giong_van": "Ẩn dụ nhà hàng và ổ cắm dễ hiểu, câu ngắn, giữ thuật ngữ API/JSON/webhook; heading còn dạng nhãn và câu rủi ro lặp ở callout với flow."
+}

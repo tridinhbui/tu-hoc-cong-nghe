@@ -1,0 +1,59 @@
+{
+  "unit": "L111-1",
+  "claims": [
+    {
+      "slug": "tong-hop-ba-tai-lieu-thanh-mot-ban-tom-tat",
+      "where": "quiz[3].explanation",
+      "quote": "Tên file thường xuất hiện trong phần nguồn, nên tên như bao-cao-1, bao-cao-2 khiến bạn khó nhớ ý nào của phòng nào.",
+      "claim": "Công cụ đọc tài liệu hiện hành hiển thị tên file ở trích dẫn/phần nguồn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/notebooklm/answer/16179559", "trich": "To get the full quoted text, hover over any citation."},
+        {"url": "https://support.claude.com/en/articles/8241126-uploading-files-to-claude", "trich": "Trang không nói trích dẫn có hiện tên file hay không."}
+      ],
+      "de_xuat": "Giữ chữ 'thường' (đã rào). Có thể thêm 'hoặc trong danh sách nguồn' để đúng cả với công cụ mà trích dẫn chỉ hiện đoạn trích.",
+      "ghi_chu": "Trang trợ giúp Gemini Notebook (NotebookLM) mô tả trích dẫn là đoạn trích dẫn trực tiếp, di chuột để xem, nhưng không nói rõ có hiện tên nguồn. Trang Claude và OpenAI không đề cập. Hạn mức WebSearch của lượt đã hết nên chỉ mở trực tiếp được vài trang tài liệu chính thức. Lời khuyên đặt tên file rõ vẫn hợp lý vì danh sách nguồn luôn hiện tên file."
+    },
+    {
+      "slug": "hai-tai-lieu-noi-nguoc-nhau-ai-dung",
+      "where": "explanation",
+      "quote": "Trợ lý so hai văn bản rất tốt, nhưng câu hỏi bản nào có hiệu lực không nằm trong hai file",
+      "claim": "Trợ lý AI so sánh hai văn bản rất tốt (so với tính năng so sánh tài liệu tất định như Word Compare).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Hạ mức khẳng định: 'Trợ lý giúp tìm nhanh chỗ khác nhau giữa hai văn bản, nhưng có thể bỏ sót; với văn bản dài, dùng thêm tính năng So sánh tài liệu (Compare) của trình soạn thảo để có danh sách thay đổi đầy đủ.' Câu cuối cùng của explanation đã cảnh báo công cụ có thể hiểu nhầm - phù hợp với hướng này.",
+      "ghi_chu": "Không tìm được nguồn chính thống đo tỷ lệ bỏ sót thay đổi khi nhờ LLM so hai phiên bản dài; hạn mức WebSearch của lượt đã hết nên không tra thêm được. Không hạ thành 'sai'. Chữ 'rất tốt' là khẳng định chất lượng không có căn cứ, mâu thuẫn nhẹ với chính cảnh báo ở cuối đoạn."
+    },
+    {
+      "slug": "gioi-han-kich-thuoc-va-so-luong-tai-lieu-khi-dua-vao",
+      "where": "sections[3].text",
+      "quote": "Kiểu âm thầm: file được nhận, nhưng chỉ một phần được dùng khi trả lời.",
+      "claim": "Có công cụ nhận file nhưng chỉ dùng một phần nội dung khi trả lời, không cảnh báo.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects", "trich": "retrieves only the most relevant information needed to answer your questions"},
+        {"url": "https://help.openai.com/en/articles/8555545-file-uploads-faq", "trich": "Text and document files are capped at 2 million tokens per file."},
+        {"url": "https://support.google.com/notebooklm/answer/16215270", "trich": "Each source can contain up to 500,000 words or up to 200MB"}
+      ],
+      "de_xuat": "Ý chính đúng. Nên nói rõ cơ chế phổ biến hiện nay là 'chỉ lấy đoạn liên quan' (truy xuất) chứ không chỉ 'cắt bớt', và sửa câu tiếp theo 'bạn không nhận được cảnh báo nào' thành 'thường không có cảnh báo cho từng file' - vì Claude Projects có hiện chỉ báo khi bật RAG.",
+      "ghi_chu": "Claude Projects tự chuyển sang RAG khi gần vượt cửa sổ ngữ cảnh và chỉ lấy phần liên quan, nhưng có chỉ báo trực quan ở cấp dự án ('You'll see a visual indicator...'). Trang FAQ của ChatGPT nêu trần 2 triệu token mỗi file nhưng không nói đọc toàn bộ hay truy xuất, cũng không nói có cảnh báo khi xử lý một phần. Trang Gemini Notebook nêu 500.000 từ mỗi nguồn, không nói điều gì xảy ra khi vượt. Hạn mức WebSearch đã hết; chỉ mở trực tiếp được các trang chính thức."
+    },
+    {
+      "slug": "gioi-han-kich-thuoc-va-so-luong-tai-lieu-khi-dua-vao",
+      "where": "quiz[1].explanation",
+      "quote": "Tên file nằm trong danh sách chỉ nói rằng file đã được tải, chưa nói đã đọc toàn bộ.",
+      "claim": "Tên file trong danh sách nguồn không chứng minh toàn bộ file đã được đọc/dùng; công cụ không báo nguồn được xử lý một phần ở cấp file.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects", "trich": "Claude intelligently searches and retrieves only the most relevant information"},
+        {"url": "https://help.openai.com/en/articles/8555545-file-uploads-faq", "trich": "Trang không nhắc cảnh báo khi tài liệu chỉ được xử lý một phần."}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Với Claude Projects ở chế độ RAG, mọi file vẫn nằm trong danh sách kiến thức dự án nhưng mỗi câu trả lời chỉ dùng đoạn truy xuất được - đúng điều bài nói. Không tìm thấy tài liệu chính thức nào của ChatGPT/Claude/Gemini Notebook mô tả cảnh báo 'file này chỉ đọc một phần' ở cấp từng file. Lời khuyên kiểm bằng câu hỏi có đáp án đã biết là hợp lý."
+    }
+  ]
+}

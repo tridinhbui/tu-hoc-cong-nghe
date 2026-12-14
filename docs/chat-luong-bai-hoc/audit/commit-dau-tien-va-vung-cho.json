@@ -1,0 +1,150 @@
+{
+  "slug": "commit-dau-tien-va-vung-cho",
+  "id": 1302,
+  "unit": "L059-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].code",
+      "quote": "MM index.html",
+      "loai": "ma",
+      "vi_sao": "Bản ghi kết thúc bằng '[main (root-commit) 3f2a1c9]', tức kho chưa có commit nào, nên index.html là tệp mới: git status --short in 'AM index.html', không phải 'MM'. Đã chạy đúng chuỗi lệnh này trên git 2.39.5 trong kho tạm: ra AM. MM chỉ xuất hiện khi tệp đã có trong một commit trước. Chú thích 'M trái: đã chờ' vì vậy dạy sai ý nghĩa cột trái cho đúng tình huống người học sẽ gặp đầu tiên.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi thành 'AM index.html  # A trái: tệp mới đã vào vùng chờ; M phải: sửa thêm SAU khi add', hoặc giả định đã có một commit trước và bỏ '(root-commit)' khỏi dòng cuối.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "git restore lấy lại nội dung tệp từ mốc gần nhất và bỏ mọi thay đổi chưa commit.",
+      "loai": "ky-thuat",
+      "vi_sao": "git restore <tệp> không có --source lấy nội dung từ vùng chờ (index), không phải từ commit gần nhất. Đã kiểm: ở trạng thái MM (đúng trạng thái bài này dạy ở sections[10] và flow), git restore index.html chỉ bỏ phần sửa sau add, tệp còn giữ phần đã add và status còn 'M '. Lời giải cũng sai ở vế 'bỏ mọi thay đổi chưa commit'. Người học làm theo sẽ tưởng đã quay về commit mà thực ra chưa.",
+      "nguon": null,
+      "de_xuat": "Viết: 'git restore lấy lại tệp từ vùng chờ; nếu bạn chưa add thì đó cũng là nội dung của mốc gần nhất. Đã add rồi thì dùng git restore --staged --worktree (hoặc --source=HEAD) để về hẳn mốc gần nhất.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Dùng git restore cho tệp đó để lấy lại nội dung từ mốc gần nhất",
+      "loai": "quiz",
+      "vi_sao": "git restore không xuất hiện ở bất kỳ khối nào trong sections (chỉ có status, diff, add, commit, show); khái niệm bị hỏi mà thân bài không dạy. Bài sau (doc-lich-su-va-quay-lai-moc-cu) cũng chỉ dùng git restore --source trong mã mà không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[3] hoặc một callout trong mục add/commit một câu về git restore (bỏ phần sửa chưa add) và git restore --staged (gỡ khỏi vùng chờ), kèm cảnh báo không hoàn tác được; hoặc chuyển câu này sang bài 3.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "rồi làm rỗng vùng chờ",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình đơn giản hoá không báo trước: trong Git, vùng chờ (index) không bị làm rỗng sau commit mà vẫn chứa toàn bộ bản chụp, bằng đúng commit vừa tạo; 'không có gì để commit' nghĩa là index trùng HEAD. Ngoài ra expectedOutput chỉ có một tệp, nên lời giải bỏ qua phần 'ảnh commit trước cộng vùng chờ' (anh: {...kho.cho}) vẫn qua.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào task hoặc explanation: 'Trong Git thật vùng chờ không rỗng mà bằng commit vừa tạo; ở đây làm rỗng để dễ nhìn phần đang chờ.' Thêm một tệp thứ hai được commit ở commit 1 rồi không sửa ở commit 2, để đầu ra kiểm được việc mang ảnh cũ sang.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Vì vậy dòng mô tả nên nói vì sao",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói dòng mô tả phải nói 'vì sao' rồi đưa ví dụ mẫu 'Sửa lỗi tràn số khi nhập số âm' — một câu nói cái gì, không nói vì sao; list ngay sau lại nói 'nói được cái gì thay đổi', còn quiz[2] hỏi vì sao nên nói 'vì sao'. Người học nhận hai chỉ dẫn lệch nhau về cùng một thói quen.",
+      "nguon": null,
+      "de_xuat": "Tách rõ: dòng đầu nói cái gì thay đổi (mệnh lệnh, ~50 ký tự), thân commit sau dòng trống nói vì sao; sửa ví dụ cho có cả hai phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Một, vì Git tính phí theo số lượng commit nên càng ít mốc thì càng tiết kiệm",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không ứng với sai lầm thật nào (Git miễn phí, không ai tính phí theo commit), bị loại ngay, biến câu bốn phương án thành ba (AGENTS.md luật 3, 4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn có thật, vd. 'Một, vì commit nhỏ lẻ làm git log khó đọc và người rà soát phải mở nhiều mốc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "git status là lệnh nên gõ trước và sau mỗi thao tác, nhất là trong tháng đầu.",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gần như chép lại sections[2].text (ba nhóm tệp, gợi ý lệnh tiếp theo, gõ trước và sau mỗi thao tác trong tháng đầu) và keyTakeaways[1]; ý 'vài chục lần mỗi ngày suốt sự nghiệp' cũng lặp ở whyItMatters, lead và summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Để lời giải nói vì sao các phương án sai là sai (git log mới là lịch sử, status không biết gì về máy người khác) thay vì chép thân bài; viết lại summary.keyIdea theo góc khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Thư mục làm việc → vùng chờ → commit",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã và có trạng thái MM rất đáng hỏi nhưng không câu quiz nào đọc đầu ra git status --short hay dự đoán commit lấy bản nào; năm câu quiz đều dạng 'lệnh X làm gì'. Caption tả lại mã thay vì nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: cho đầu ra 'MM index.html' (sau một commit trước) và hỏi commit tiếp theo chứa bản nào; đổi caption thành 'Sửa sau khi add không tự vào commit - status --short cho thấy hai cột'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chỉ lựa chọn đầu nói được cái gì thay đổi",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ sai nếu thứ tự đổi.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Chỉ dòng về lỗi tràn số khi nhập số âm...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in Commit 1: {\"index.html\":\"v2\",\"nhap.txt\":\"nháp\"}, vùng chờ {\"index.html\":true} - lệch expectedOutput, tức starter trượt đúng như yêu cầu."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra trùng từng ký tự với expectedOutput."
+    },
+    {
+      "where": "sections[10].code",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy cùng chuỗi lệnh trong kho mới (git 2.39.5): git status --short in 'AM index.html', không phải 'MM'. MM chỉ xuất hiện khi tệp đã có trong commit trước."
+    },
+    {
+      "where": "quiz[3].explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "Ở trạng thái MM, git restore index.html giữ phần đã add (status còn 'M '), không quay về HEAD."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "\"[main (root-commit) 3f2a1c9]\" — tới 2026-11 nhánh mặc định của git init là main (Git 3.0) hay vẫn master trên bản cài phổ biến?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "git-la-gi-va-giai-quyet-van-de-gi",
+      "noi_dung": "Bài tập ở đây mô hình commit là bản chụp ('anh'), bài trước dạy 'Git lưu thay đổi, không lưu bản chụp'."
+    }
+  ],
+  "diem_manh": "Bài tập vùng chờ thất bại-trước-thành-công và buộc hiểu đúng điều cốt lõi: add chụp nội dung tại thời điểm add, phần sửa sau đó không vào commit; flow giải thích từng bước kèm trạng thái MM.",
+  "giong_van": "Giọng thân thiện, câu ngắn, có callout bẫy git diff đặt đúng chỗ; lặp ý 'vòng lặp mỗi ngày' ở nhiều trường và một số lời giải quiz chép lại thân bài."
+}

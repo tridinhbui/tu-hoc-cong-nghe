@@ -1,0 +1,138 @@
+{
+  "slug": "sinh-kiem-thu-bang-ai",
+  "id": 1268,
+  "unit": "L057-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "khác với ba lựa chọn kia vốn là những vấn đề thật nhưng nhẹ hơn",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận ba phương án nhiễu đều là vấn đề thật, trong khi câu hỏi 'Vì sao số lượng kiểm thử nhiều lại là một cái bẫy?' không giới hạn 'chính/nặng nhất'; kiểm thử chập chờn và tin quá mức vào độ phủ đều là lý do đúng.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi câu hỏi thành 'lý do chính', hoặc thay các nhiễu bằng sai lầm thật (ví dụ 'Vì AI sinh kiểm thử trùng lặp nên chúng không chạy được cùng nhau').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Nó đoán hành vi đúng từ tên hàm, mà tên hàm có thể không mô tả đúng việc hàm làm - lúc đó kiểm thử khoá lại hành vi HIỆN TẠI",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế không khớp: đoán từ tên hàm thì kiểm thử mã hoá ý của cái tên, không phải hành vi hiện tại. Kiểm thử 'khoá hành vi hiện tại' xảy ra khi giá trị mong đợi được chép từ chính cài đặt hoặc từ kết quả chạy mã. quiz[2] khoá đáp án theo câu này, aiLab ghi 'suy từ tên hàm và hành vi hiện tại'.",
+      "nguon": null,
+      "de_xuat": "Tách hai nguồn sai: (1) giá trị mong đợi suy từ cài đặt/kết quả chạy nên khoá hành vi hiện tại; (2) suy từ tên hàm nên sai khi tên không đúng việc. Sửa quiz[2] và lời giải tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "Quy ước của bạn: giá cũ không dương thì trả 0. Sửa hàm để cả bốn lời gọi cho đúng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài về sinh kiểm thử không có một dòng mã kiểm thử nào; exercise sửa hàm chứ không viết hay đánh giá kiểm thử, và đề nói sẵn bản sửa nên qua được bằng chép một dòng if.",
+      "nguon": null,
+      "de_xuat": "Đổi exercise thành viết/kiểm vài assert theo hành vi cho phanTramGiam (đầu ra phụ thuộc việc chọn giá trị mong đợi đúng), hoặc cho một bộ kiểm thử AI sinh có giá trị mong đợi sai để người học sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Cách dùng nào hiệu quả hơn khi sinh kiểm thử?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã (exercise JavaScript) nhưng không có câu quiz nào đọc mã, dự đoán đầu ra hay tìm lỗi - chuẩn mục 5.1.",
+      "nguon": null,
+      "de_xuat": "Thêm câu đưa một kiểm thử ngắn trong rào ``` và hỏi giá trị mong đợi nào đang khoá hành vi sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Bình thường, vì kiểm thử sinh tự động thường bám sát mã nên hiếm khi đỏ ngay",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: chính bài dạy rằng AI có xu hướng bám sát mã vừa đọc, nên kiểm thử của nó hay xanh ngay - người hiểu bài có thể chọn câu này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Tốt, vì AI đã đọc mã nên giá trị mong đợi chắc chắn đúng với yêu cầu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Trường hợp phản ánh cách người dùng thật sự dùng sản phẩm thì bạn phải tự nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Vùng yếu của AI (hành vi người dùng thật, tương tác nhiều dịch vụ, quy định) - nền của quiz[3] - chỉ xuất hiện ở closing và lời giải quiz, không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[5] hoặc callout sections[2] nói AI yếu ở trường hợp cần biết sản phẩm; để closing thêm góc nhìn khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "nên một trăm kiểm thử vô nghĩa còn tệ hơn năm kiểm thử tốt",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu xuất hiện ở explanation câu mở đầu, diagram, quiz[1], keyTakeaways và aiLab; 'ba mươi giây' lặp ở realWorldExample, comparison, quiz[0], flow.",
+      "nguon": null,
+      "de_xuat": "Giữ câu ở thân bài, viết lại các trường sau để thêm góc nhìn (ví dụ chi phí bảo trì cụ thể khi đổi thiết kế).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Ứng dụng có giá trị rõ nhất, vì nó tấn công điểm yếu con người không tự khắc phục được.",
+      "loai": "bien-tap",
+      "vi_sao": "keyIdea chép ý whyItMatters và không nêu cơ chế cốt lõi (liệt kê trước, kiểm giá trị mong đợi).",
+      "nguon": null,
+      "de_xuat": "Viết keyIdea thành mệnh đề cơ chế: 'AI giỏi liệt kê chỗ hỏng; giá trị mong đợi thì bạn phải quyết.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "Hàm đang chia cho giá cũ nên gặp 0 thì ra vô cực.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với lời gọi phanTramGiam(0, 50) kết quả là -Infinity (đã chạy), và nếu giá mới cũng là 0 thì ra NaN; 'vô cực' chưa chính xác.",
+      "nguon": null,
+      "de_xuat": "Ghi 'ra -Infinity (hoặc NaN nếu cả hai bằng 0)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In '25 0 -20 -Infinity' - khác expectedOutput như mong muốn (starter trượt)."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In '25 0 -20 0' đúng expectedOutput."
+    },
+    {
+      "where": "sections[11].segments[1]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Kiểm tay: 'Xin chào'[:4] = 'Xin ' (4 ký tự), khớp mô tả."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình liệt kê trước - tự quyết giá trị mong đợi - nghi kiểm thử xanh ngay được giải thích có lý do, kèm flow chi tiết và aiLab tìm lỗi sát việc thật.",
+  "giong_van": "Giọng tự nhiên, câu ngắn; lặp ý nhiều giữa các trường và 'kiểm thử chập chờn' dịch thay cho flaky test không kèm từ gốc."
+}

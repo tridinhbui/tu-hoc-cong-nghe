@@ -1,0 +1,135 @@
+{
+  "slug": "kiem-ban-nghien-cuu-dai-tim-cho-yeu",
+  "id": 2311,
+  "unit": "L113-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].text",
+      "quote": "Lỗi hay gặp nhất của báo cáo AI không phải nguồn bịa hoàn toàn, mà là nguồn thật bị gán cho một câu nó không nói.",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định thực nghiệm dạng so sánh nhất được dạy như sự thật, không dẫn nguồn. Tỷ lệ gán sai so với nguồn bịa phụ thuộc công cụ: với mô hình không truy xuất web, trích dẫn bịa hoàn toàn là lỗi rất phổ biến. Bài học thực hành (tìm đúng câu trong nguồn) vẫn đúng dù tỷ lệ thế nào.",
+      "nguon": null,
+      "de_xuat": "Làm mềm thành 'Một lỗi rất hay gặp...' và nói điều kiện (công cụ có tìm kiếm web), hoặc dẫn một nghiên cứu cụ thể.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Báo cáo AI có khoảng 40 khẳng định. Nên kiểm cái nào trước?",
+      "loai": "quiz",
+      "vi_sao": "Quiz[0] chép lại câu mở đầu: cùng tình huống, cùng bốn phương án gần như nguyên văn, mà người học vừa thấy đáp án và lời giải ở openingQuestion. Câu này cho điểm mà không đo được hiểu, làm phồng quiz_score.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng câu áp dụng mới, ví dụ cho một danh sách năm khẳng định cụ thể và hỏi ba câu nào kiểm trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "100 phút là kiểm cả mười trang, nhiều gấp đôi mức cần và không thực tế khi chỉ có nửa tiếng hay một tiếng",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án đúng 44 phút cũng vượt 'nửa tiếng' mà câu mở đầu và scenario đặt ra, nên lời giải ngầm nói 44 phút vừa nửa tiếng là sai với chính số của bài. 100/44 ≈ 2,27 chứ không phải 'gấp đôi', và 10 × 8 là kiểm mười khẳng định chứ không phải 'cả mười trang'.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: bỏ 'nửa tiếng', ghi 'hơn gấp đôi', và đổi nhãn phương án thành 'kiểm mười khẳng định'; hoặc chỉnh số để kế hoạch đọc lướt + kiểm ba chỗ vừa 30 phút.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Kiểm ít thì nhanh hơn, còn độ chính xác của báo cáo không đổi dù bỏ sót nhiều chỗ",
+      "loai": "quiz",
+      "vi_sao": "Phương án ghép hai mệnh đề, vế đầu đúng và vế sau mơ hồ (kiểm hay không thì độ chính xác của bản gốc đúng là không đổi); lời giải 'Kiểm ít hơn thì chưa phát hiện được nhiều lỗi hơn' không bác được phương án này một cách rõ ràng.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành một sai lầm thật, ví dụ 'Kiểm ít mà vẫn bắt được gần hết lỗi, vì lỗi thường tập trung ở vài câu', và sửa lời giải tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Đọc mười trang mất 2 phút mỗi trang, kiểm ba khẳng định mất 8 phút mỗi cái. Tổng thời gian là bao lâu?",
+      "loai": "quiz",
+      "vi_sao": "Câu chỉ kiểm phép nhân cộng, cùng khuôn với nghien-cuu-sau-giao-viec-dai-cho-ai quiz[4]; không đo kỹ năng chọn chỗ kiểm. Cộng với quiz[0] chép câu mở đầu, chỉ ba câu quiz thật sự đo bài học.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu chẩn đoán dùng cơ chế mở rộng kiểm (thấy lỗi ở loại câu nào thì kiểm thêm câu cùng loại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Chọn chỗ nào: ba loại câu đáng kiểm",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; cơ chế mở rộng kiểm khi thấy lỗi chỉ có trong feynman (bị gập) và một câu ở comparison, không được giải thích; bài không nói giới hạn của kiểm mẫu (không biết sếp dùng câu nào, ba câu đều khớp không chứng minh phần còn lại).",
+      "nguon": null,
+      "de_xuat": "Thêm heading và paragraph về 'Thấy một lỗi thì kiểm thêm câu cùng loại' và một câu về giới hạn của kiểm mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "một chỗ là dự báo của một bài blog chứ không phải của báo cáo được dẫn",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample lặp gần nguyên tình huống của scenario (quy mô, đối thủ, dự báo lấy từ blog); ý 'ba khẳng định sếp sẽ dựa vào' lặp ở subtitle, whyItMatters, câu mở đầu, quiz[0], diagram, keyTakeaways, summary và closing.",
+      "nguon": null,
+      "de_xuat": "Đổi realWorldExample sang tình huống khác (vd. kiểm mở rộng sau khi thấy một lỗi) và viết lại các trường sau để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].caption",
+      "quote": "Khoảng cách giữa hai đường là thời gian bạn cần chừa cho việc kiểm.",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ là hai đường song song, khoảng cách hằng số bằng claims × check; nó minh hoạ phép cộng chứ không minh hoạ cơ chế bài dạy (ưu tiên theo rủi ro).",
+      "nguon": null,
+      "de_xuat": "Thay bằng flow từng bước chọn và mở rộng kiểm, hoặc chart so sánh rủi ro còn lại khi kiểm theo thứ tự trang và theo mức quan trọng (ghi rõ minh hoạ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Nguồn [3] sai vì báo cáo AI dài hơn nên đáng tin hơn một bài",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này gần như vô lý, người học loại ngay, nên câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Có thể nguồn [3] đã cập nhật, nên giữ con số của báo cáo AI'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có mã; tính lại: 10×2=20, 3×8=24, tổng 44, 20+80=100 - các phương án khớp phép tính ghi kèm, correct=1 trỏ 44; 100/44≈2,27."
+    },
+    {
+      "where": "sections[5]",
+      "ket_qua": "khop",
+      "ghi_chu": "Biểu thức chart x*read + claims*check và x*read hữu hạn ở hai đầu mọi thanh trượt (x=1..20)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Lỗi hay gặp nhất của báo cáo AI không phải nguồn bịa hoàn toàn, mà là nguồn thật bị gán cho một câu nó không nói. — có nghiên cứu nào xác nhận gán sai là lỗi phổ biến nhất so với nguồn bịa, và điều đó có đúng cả với công cụ không truy xuất web không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ba loại câu đáng kiểm (con số, kết luận chắc nịch, câu nêu tên nguồn) cụ thể và scenario nửa tiếng cho thấy hậu quả thật của việc kiểm theo thứ tự trang.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng bài mỏng, chỉ một heading và cùng một ý 'ba khẳng định sếp sẽ dựa vào' lặp ở gần như mọi trường."
+}

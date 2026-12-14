@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "loi-tu-du-lieu-ban-nhap-vao-khong-phai-tu-cong-cu",
+    "where": "sections[9].nodes.bad_delete.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo s1/s2, tổng thấp hơn sổ 12 triệu vì dòng 'Bình Dương ' (đơn 12 triệu) không được cộng. Xoá dòng đó: nếu tổng cộng theo nhóm cố định thì dòng ấy vốn đã không được cộng, tổng không đổi, vẫn thấp hơn sổ 12 triệu, cùng chiều. Nếu tổng cộng cả cột thì ngay từ đầu đã không lệch, và xoá sẽ làm thấp hơn sổ 12 triệu, vẫn là thấp hơn. Không cách đọc nào cho ra 'lệch theo hướng ngược lại' (tổng cao hơn sổ). Lời buộc phụ về điều kiện cộng theo nhóm là có, nhưng nhẹ: aiLab ở sections[8] đã ngầm cho cách cộng theo nhóm. Hạ xuống Medium vì kết cục 'bad' và bài học chính (không xoá đơn thật) vẫn đúng, chỉ có phần giải thích hệ quả là sai.",
+    "bang_chung": "Gọi S là sổ, T0 = S - 12 là tổng ban đầu. Cộng theo nhóm cố định thì sau khi xoá T1 = T0 = S - 12 (vẫn thấp hơn). Cộng cả cột thì T0 = S, sau khi xoá T1 = S - 12 (thấp hơn). Không trường hợp nào có T1 > S."
+  },
+  {
+    "slug": "nho-nguoi-ho-tro-giup-bang-mot-tin-nhan-goi-gon",
+    "where": "sections[6].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Ba phần 'good' (context, tried, format) và cả task đều không nhắc tới file mẫu hay số dòng. Bản nháp mẫu lại khẳng định 'gửi kèm 10 dòng đã che tên khách'. Đó chính là kiểu 'một con số bạn chưa thấy' mà sections[4] và bước 'Đọc lại' ở sections[5] dặn phải bắt. Phần format 'Theo năm ý' chỉ gợi ra một chỗ trống cho dữ liệu mẫu, không cho phép khẳng định là đã đính kèm hay có 10 dòng. Lỗi có thật, nhưng hạ xuống Medium: đây là đầu ra mô phỏng, không bị chấm điểm, và cấu trúc năm ý vẫn được dạy đúng.",
+    "bang_chung": "Các phần good chỉ có: thông báo lỗi nguyên văn, hạn 3 giờ, hai cách đã thử, 'Theo năm ý... dưới 120 chữ'. Không có chữ 'file mẫu' hay '10'. sections[4]: 'chắc nó không thêm... một con số bạn chưa thấy'."
+  }
+]

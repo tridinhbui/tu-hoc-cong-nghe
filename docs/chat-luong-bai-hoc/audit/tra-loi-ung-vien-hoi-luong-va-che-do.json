@@ -1,0 +1,100 @@
+{
+  "slug": "tra-loi-ung-vien-hoi-luong-va-che-do",
+  "id": 2002,
+  "unit": "L082-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingQuestion",
+      "quote": "Bạn chỉ có khung lương đã duyệt trong hồ sơ vị trí.",
+      "loai": "su-pham",
+      "vi_sao": "Bài coi 'khung đã duyệt' (ngân sách nội bộ của vị trí) và 'điều được phép nói với ứng viên' là một. Nhiều công ty duyệt khung nội bộ nhưng không duyệt công bố trần của nó; nhân viên làm theo bài sẽ nêu nguyên khung nội bộ cho ứng viên. Chỉ summary.action ('các mức và chế độ bạn được phép nêu') chạm tới điểm này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3] hoặc flow bước 1: hỏi rõ phần nào của khung được phép nêu với ứng viên (cả khung, chỉ mức sàn, hay chưa nêu) trước khi dùng làm nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Khung đã duyệt là 12-16 triệu, mức cụ thể tuỳ năng lực và phỏng vấn",
+      "loai": "ky-thuat",
+      "vi_sao": "Mọi con số lương trong bài (12-16, 15-18 triệu) không nói là gross hay net, trong khi ở Việt Nam đây là chỗ ứng viên hiểu lệch nhiều nhất - đúng loại lệch kỳ vọng bài muốn tránh. Kho có bài luong-gross-net-thue-va-bao-hiem dạy riêng phân biệt này.",
+      "nguon": null,
+      "de_xuat": "Ghi 'gross' vào các con số mẫu và thêm vào flow bước 3: đối chiếu cả loại lương (gross/net) chứ không chỉ con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "AI đọc lại chính thư mình soạn không có khung đã duyệt để so nếu bạn không đưa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong quy trình chính bài dạy, bạn đã đưa khung cho AI làm nguồn, nên lý do này không loại được phương án 'Nhờ AI đọc lại'. Lý do thật: AI vừa tự thêm chế độ (tiền ăn trưa) dù đã có nguồn, nên lượt tự soát của nó dễ bỏ sót đúng chỗ đó.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Bản nháp đã có câu AI tự thêm dù bạn đưa nguồn; nhờ nó tự soát thì dễ sót đúng loại lỗi ấy. Người đối chiếu với khung phải là bạn.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "công ty hỗ trợ tiền gửi xe và tiền ăn trưa",
+      "loai": "quiz",
+      "vi_sao": "Câu luyện tập lặp đúng tình huống nút s2 của scenario (AI thêm 'hỗ trợ tiền ăn trưa'), còn quiz[0] và quiz[2] cùng một khuôn 'chưa biết thì hỏi và hẹn báo lại'; ba trong bảy câu hỏi kiểm tra cùng một ý.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu sang tình huống chưa hỏi: ứng viên hỏi lương gross hay net, hoặc hỏi có thương lượng được không khi bạn không có thẩm quyền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao một câu trả lời nhanh lại nguy hiểm",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của thân bài; flow, comparison, callout, scenario, list không có heading nào, và list ở sections[8] lặp lại flow rồi đứng sát closing - hai khối liệt kê liền nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow và trước callout; bỏ list hoặc thay bằng paragraph nói điều flow chưa nói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Ứng viên nhận việc với kỳ vọng 18 triệu, và công ty phải giải thích lại lúc đàm phán.",
+      "loai": "bien-tap",
+      "vi_sao": "Trình tự không hợp lý: đàm phán lương xảy ra trước khi nhận việc.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Ứng viên đến vòng đàm phán với kỳ vọng 18 triệu, và công ty phải giải thích lại'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Trả lời 'không' cho chắc, để sau này có thì coi như bất ngờ",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu khó là sai lầm thật của người trả lời ứng viên, bị loại ngay khi đọc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Trả lời theo quy định thưởng chuyên cần của công ty cũ bạn từng làm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Nguyên tắc 'mỗi con số trong thư là lời công ty nói ra' được bám suốt bài, và comparison 12-16 triệu với 15-18 triệu cho thấy cụ thể vì sao một câu trả lời cho xong tạo kỳ vọng sai.",
+  "giong_van": "Câu ngắn, ví von quầy đọc bảng giá dễ nhớ; nhưng thân bài chỉ một heading, quy trình lặp ở flow, list, keyTakeaways và summary, và tình huống tiền ăn trưa dùng hai lần."
+}

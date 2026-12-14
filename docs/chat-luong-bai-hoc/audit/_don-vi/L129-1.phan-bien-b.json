@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "dat-ten-tep-tu-dong-de-ba-thang-sau-van-tim-ra",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: lời giải gọi đáp án là 'tên đầu tiên', nhưng ở thứ tự sinh ra (lessons-data, correct=3) đáp án nằm cuối, và ngay cả ở thứ tự viết tay (s53-c.ts, correct=2) nó cũng không đứng đầu. LessonPageLayout render q.options theo đúng thứ tự lưu, không xáo, nên phương án đầu người học thấy là BaoGia_final_moi_nhat_sua_lan_3. Tuy nhiên mức High hơi nặng: cùng câu mô tả 'đủ ngày, đối tác, loại và số bản' chỉ khớp duy nhất 2025-10-14_MinhPhat_BaoGia_v2, và câu tiếp theo bác bỏ chính 'Final, mới nhất, sửa lần 3'. Lời giải tự mâu thuẫn và gây rối, nhưng không đánh dấu sai người học và nội dung vẫn cho người học tìm ra đúng đáp án.",
+    "bang_chung": "lib/lessons-data/dat-ten-tep-tu-dong-de-ba-thang-sau-van-tim-ra.json quiz[1]: options[0]='BaoGia_final_moi_nhat_sua_lan_3', options[3]='2025-10-14_MinhPhat_BaoGia_v2', correct=3; lib/ai-work-lessons/s53-c.ts dòng 61-67: đáp án ở index 2, correct=2; components/LessonPageLayout.tsx:1178 q.options.map(...) không sort/shuffle."
+  }
+]

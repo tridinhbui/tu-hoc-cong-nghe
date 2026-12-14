@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-mot-bao-cao-tu-ban-nhap-den-ban-gui",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời giải đúng là gọi đáp án theo vị trí ('Câu hỏi đầu' = phương án đầu tiên). Trong nguồn lib/ai-work-lessons/s43-a.ts, helper Q luôn đặt đáp án đúng ở index 0, sau đó balanceLessonQuizzes đổi chỗ theo (lesson.id + questionIndex) % 4. Với id 2264, câu index 4: (2264+4)%4 = 0, nên đáp án ở lại slot 0 và câu lời giải hiện khớp. Đây là kết quả tất định, không phải ngẫu nhiên mỗi lần dựng, nên người học hôm nay KHÔNG bị chỉ sai; lesson này không có bản dịch en và không đi qua BossBattleModal (route duy nhất xáo phương án, chỉ dùng câu boss mặc định). Nhưng sự khớp chỉ đúng do số học của id và thứ tự câu: chèn/xoá một câu phía trước, đổi id, hoặc đổi thuật toán cân bằng là lời giải trỏ sang một phương án sai. Lỗi có thật nhưng là rủi ro tiềm ẩn, không có tác động hiện tại, nên High là thổi phồng; Low là phù hợp. Sửa đơn giản: thay 'Câu hỏi đầu' bằng nội dung ('Hỏi nó chỉ ra câu không có trong số liệu hay dàn ý...').",
+    "bang_chung": "lib/ai-work-lessons/s43-a.ts dòng 6-11: Q đặt options: [correct, ...wrong], correct: 0. lib/lesson-quiz-balance.js targetSlot = (Number(lessonId) + questionIndex) % slotCount. lessons-data id = 2264; (2264+4)%4 = 0 => destination === correct, không đổi chỗ; JSON hiện có quiz[4].correct = 0, options[0] = 'Chỉ ra câu nào không có trong số liệu hoặc dàn ý tôi đưa'. Không có lib/lessons-i18n/en/<slug>.json; lesson-quiz-overrides.js không chứa slug."
+  }
+]

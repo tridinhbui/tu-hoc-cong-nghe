@@ -1,0 +1,132 @@
+{
+  "slug": "capstone-mot-hoc-ky-day-hoc-co-ai-co-nguyen-tac",
+  "id": 2039,
+  "unit": "L085-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "Việc chấm điểm cuối cùng và nhận xét về từng em thuộc nhóm tuyệt đối không giao",
+      "loai": "ky-thuat",
+      "vi_sao": "Ví dụ đời thực xếp 'nhận xét về từng em' vào nhóm tuyệt đối không giao, trong khi khối scenario (sections[7].nodes.s2) coi đúng việc 'viết nhận xét về từng em' xếp vào nhóm hỗ trợ là lựa chọn tốt, practicePrompt và aiLab cũng cho AI nháp phản hồi. Cùng một việc cốt lõi bị xếp vào hai nhóm trái nhau, ngay trong bài dạy cách xếp nhóm; còn mâu thuẫn với bài phan-hoi-bai-lam-nhanh-ma-van-cu-the (AI nháp nhận xét, giáo viên thêm chi tiết).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'kết luận về từng em (gian lận, đánh giá rèn luyện)' hoặc ghi rõ nhận xét do AI nháp, giáo viên sửa từng em thuộc nhóm hỗ trợ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Cô xếp soạn ví dụ và đề luyện vào nhóm AI hỗ trợ, có kiểm đáp án từng câu.",
+      "loai": "su-pham",
+      "vi_sao": "Phần trả lời mẫu của aiLab (sections[8].responses[0]) xếp 'soạn ví dụ minh hoạ, đề luyện tập' vào nhóm 'Giao AI làm nháp'. Ranh giới giữa nhóm một và nhóm hai không được giải thích ở đâu trong bài, và hai ví dụ duy nhất lại xếp cùng việc vào hai nhóm khác nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nói tiêu chí phân biệt nhóm 'giao AI làm nháp' và 'AI hỗ trợ, kiểm kỹ' (vd. mức hậu quả nếu sai, kiểm nhanh hay kiểm từng câu) và cho hai ví dụ xếp thống nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Với mỗi việc ở nhóm hai ghi một cách kiểm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khối flow (sections[6].steps[2].detail) nói 'Mỗi việc ở nhóm một và hai có một cách kiểm cụ thể và người kiểm', keyTakeaways nói 'Mỗi việc gắn với một cách kiểm'. Phần ứng dụng chỉ yêu cầu cách kiểm cho nhóm hai, bỏ nhóm một - mâu thuẫn chính quy tắc bài dạy.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Với mỗi việc ở nhóm một và hai ghi một cách kiểm và người kiểm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "AI có thể sai mà vẫn viết trôi chảy",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 35 ký tự, ba nhiễu 55-59 ký tự, và là phương án duy nhất không mở bằng 'Vì' - lộ cả độ dài lẫn hình thức (vi phạm luật 6). Ba nhiễu lại gần vô nghĩa ('giúp kế hoạch dài đủ một trang giấy đầy đủ'), không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án cùng dạng 'Vì AI có thể sai mà vẫn viết trôi chảy, nên nghe đúng chưa phải là đúng' và thay nhiễu bằng sai lầm thật, vd. 'Vì chỉ việc ở nhóm tuyệt đối không mới cần kiểm, việc nháp thì đọc lướt là đủ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Chọn một môn để làm capstone, tiêu chí nào tốt nhất?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy tiêu chí chọn môn; chỉ nói 'Chọn một môn' ở subtitle và 'cho một môn' trong flow. Lý lẽ trong lời giải ('Môn chưa dạy thì bạn không kiểm nổi AI') suy ra được từ nguyên tắc kiểm, nhưng không được nói trong bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào đoạn 'Bắt đầu từ việc' nói nên chọn môn dạy nhiều, có nhiều việc lặp lại và bạn đủ hiểu để kiểm kết quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bắt đầu từ việc, không phải từ công cụ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading. Sau nó là comparison, callout, flow, scenario, aiLab, list, closing không heading nào dẫn mạch; đọc heading không ra được dàn ý (chuẩn mục 2 luật 2). Cơ chế quyết định nhóm (hai câu hỏi: kiểm bằng cách nào, hậu quả với em) chỉ được nêu một lần rồi không được triển khai.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề, vd. 'Hai câu hỏi quyết định một việc thuộc nhóm nào', 'Việc có hậu quả với em luôn ở nhóm ba', 'Kế hoạch là bản sống: sửa có ghi lý do'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Liệt kê tám việc lặp lại trong học kỳ cho một môn.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước lặp gần nguyên văn flow sections[6], diagram, summary.formula và application.message - cùng một quy trình xuất hiện năm lần. List lại đứng liền closing (hai khối liệt kê không đoạn nối, chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph thêm góc nhìn mới (vd. mẫu một trang hoàn chỉnh hoặc sai lầm thường gặp khi chia sẻ), hoặc gộp vào flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một trang kế hoạch học kỳ cho biết chỗ dùng AI, chỗ tuyệt đối không, và ai kiểm ở đâu.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng cụm 'chỗ dùng, chỗ không, ai kiểm ở đâu' lặp ở whyItMatters, explanation, summary.keyIdea, keyTakeaways và subtitle; các trường không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ cụm ở một trường; các trường còn lại nói hệ quả hoặc cái bẫy (vd. vì sao việc có hậu quả với em không thể rút lại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "đánh giá hạnh kiểm",
+      "loai": "thoi-diem",
+      "vi_sao": "Theo Thông tư 22/2021/TT-BGDĐT, THCS/THPT đánh giá 'kết quả rèn luyện' thay cho 'hạnh kiểm' (ví dụ trong bài là lớp 7); aiLab cũng dùng 'nhận xét hạnh kiểm'. Thuật ngữ có thể đã cũ, chưa tra văn bản.",
+      "nguon": null,
+      "de_xuat": "Dùng 'đánh giá kết quả rèn luyện' nếu xác nhận được thuật ngữ hiện hành.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][1]",
+      "quote": "Việc dùng bếp lửa lớn",
+      "loai": "su-pham",
+      "vi_sao": "Ẩn dụ việc nhà lệch: hàng 'Có người xem' đã là con nấu ăn, nên 'dùng bếp lửa lớn' không tách rõ khỏi nó; hàng 'Khi nào sửa - Khi con lớn hơn' gợi ý nhóm ba sẽ dần giao cho AI, trái với thông điệp nhóm ba luôn thuộc giáo viên.",
+      "nguon": null,
+      "de_xuat": "Chọn việc chỉ người lớn được làm rõ hơn (ký giấy tờ, quyết định chi tiêu lớn) và đổi hàng cuối thành 'khi thực tế cho thấy phân công chưa hợp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "lib/lessons-data/capstone-mot-hoc-ky-day-hoc-co-ai-co-nguyen-tac.json", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; chỉ kiểm JSON hợp lệ bằng python3 -m json.tool và đo độ dài phương án."}
+  ],
+  "cau_can_tra_nguon": [
+    "Điểm cuối cùng, kết luận một em có gian lận hay không, đánh giá hạnh kiểm và mọi quyết định có hậu quả với em thuộc về giáo viên. — Ở THCS năm 2026, thuật ngữ chính thức còn là 'hạnh kiểm' hay đã là 'kết quả rèn luyện' (Thông tư 22/2021/TT-BGDĐT)?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "phan-hoi-bai-lam-nhanh-ma-van-cu-the", "noi_dung": "Bài kia dạy AI nháp nhận xét cho từng bài, giáo viên thêm chi tiết; realWorldExample bài này xếp 'nhận xét về từng em' vào nhóm tuyệt đối không giao."}
+  ],
+  "diem_manh": "Scenario Toán 7 và aiLab có đầu ra mẫu cụ thể, cho thấy rõ hậu quả của kế hoạch theo công cụ và của việc gửi thẳng nhận xét AI viết.",
+  "giong_van": "Câu ngắn, tự nhiên, gần giáo viên; nhưng chỉ một heading và cùng một quy trình bốn bước lặp ở năm chỗ nên đọc giống bản tóm tắt hơn là một lập luận."
+}

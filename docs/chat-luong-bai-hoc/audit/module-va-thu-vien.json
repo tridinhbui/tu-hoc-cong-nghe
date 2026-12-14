@@ -1,0 +1,124 @@
+{
+  "slug": "module-va-thu-vien",
+  "id": 16,
+  "unit": "L002-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].caption",
+      "quote": "chạy lệnh cài (pip với Python, npm với JavaScript)",
+      "loai": "ky-thuat",
+      "vi_sao": "Cả bài (flow sections[11] bước \"Công cụ ghi tệp khoá\", conceptTable, callout) dạy rằng chạy lệnh cài sẽ sinh tệp khoá, và đặt pip ngang hàng npm. npm install ghi package-lock.json; pip install không ghi tệp khoá nào và cũng không cần khai báo trước trong tệp cấu hình. Người học Python làm theo application.secondary (\"cài một thư viện bất kỳ và mở tệp khoá phiên bản ra xem\") sẽ không tìm thấy tệp khoá. Đã kiểm: pip trên máy chỉ có lệnh riêng \"pip lock\" (thử nghiệm), không phải hành vi của pip install.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: npm tự ghi tệp khoá; với Python, pip cần bước riêng (pip freeze > requirements.txt hoặc công cụ như uv/poetry ghi uv.lock/poetry.lock). Sửa application.secondary cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].concepts[2].en",
+      "quote": "Vendor directory",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Vendoring\" là thuật ngữ cho việc CỐ Ý chép mã phụ thuộc vào kho (vd. thư mục vendor/ của Go được commit để dựng không cần mạng) - đúng điều bài cấm. Thư mục bài nói tới là node_modules / site-packages, không phải vendor directory. Gắn tên này kèm \"KHÔNG đưa vào Git\" dạy sai thuật ngữ.",
+      "nguon": null,
+      "de_xuat": "Dùng \"dependency directory (vd. node_modules)\" và nếu muốn, thêm một câu: có đội cố ý vendor để dựng không cần mạng, đổi lại kho phình to.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "nó công khai những gì bên ngoài cần dùng và giữ phần còn lại cho riêng mình",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với ES module của JavaScript (export), nhưng mô-đun Python không giấu được gì: mọi tên ở mức mô-đun đều import được, dấu gạch dưới chỉ là quy ước (đã chạy: m._rieng truy cập bình thường). Ví dụ mã của bài lại là Python. Câu này lặp nguyên văn ở quiz[0].explanation và keyTakeaways[0].",
+      "nguon": null,
+      "de_xuat": "Viết: \"Python không chặn, chỉ có quy ước tên bắt đầu bằng _ nghĩa là đừng dùng từ ngoài; JavaScript thì chỉ thứ được export mới dùng được.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Nhớ lại nguyên tắc ở chặng Git: những gì máy sinh ra được thì không thuộc về lịch sử.",
+      "loai": "su-pham",
+      "vi_sao": "Tệp khoá cũng do máy (công cụ cài) sinh ra, vậy mà bài bắt đưa vào Git. Bài không giải quyết mâu thuẫn này: điểm khác là tệp khoá không sinh lại được giống hệt (khoảng phiên bản cho kết quả khác theo thời gian), còn thư mục thư viện sinh lại được từ tệp khoá.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối: \"sinh lại được giống hệt\" mới là tiêu chí, nên tệp khoá vào Git còn node_modules thì không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].code",
+      "quote": "print(json.dumps({\"diem\": diem, \"trung_binh\": mean(diem)}))",
+      "loai": "ma",
+      "vi_sao": "Mã chạy đúng (đầu ra 7 và {\"diem\": [7, 9, 5], \"trung_binh\": 7}) nhưng không chú thích đầu ra; caption mô tả quy trình cài thư viện chứ không nói vì sao đoạn mã này đáng xem.",
+      "nguon": null,
+      "de_xuat": "Thêm \"# → 7\" và \"# → {...}\" cạnh hai dòng print; caption nói điểm dạy: import cả mô-đun vs from ... import một tên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Mô-đun trong lập trình là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã nhưng không câu quiz nào đọc mã (vd. \"from statistics import mean rồi gọi statistics.mean(...) thì sao?\"); ba trong năm câu là định nghĩa (\"là gì\", \"dùng để làm gì\").",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu dự đoán lỗi NameError khi dùng statistics.mean sau from statistics import mean.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "rồi nối chúng lại bằng cú pháp nhập mô-đun",
+      "loai": "su-pham",
+      "vi_sao": "Bài chưa từng cho thấy cách import một tệp của chính mình (import xu_ly từ xu_ly.py cùng thư mục); khối mã chỉ import thư viện chuẩn. Việc được giao dựa trên điều chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[4] hai dòng ví dụ import tệp cùng thư mục, hoặc một đoạn ngắn trong sections[2].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Đã nhiều lần một thư viện nhỏ mà hàng nghìn dự án phụ thuộc gián tiếp bị gỡ khỏi kho công khai hoặc bị chèn mã độc",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế không nêu một sự cố cụ thể nào (tên, năm, cơ chế), nên chỉ là khẳng định chung; trường company cũng là nhãn chung \"Sự cố chuỗi cung ứng phần mềm\".",
+      "nguon": null,
+      "de_xuat": "Nêu một sự cố có thật và kiểm được (vd. left-pad gỡ khỏi npm năm 2016) với cơ chế phụ thuộc gián tiếp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Python 3.13: in 7 rồi {\"diem\": [7, 9, 5], \"trung_binh\": 7}; caption không ghi đầu ra."
+    },
+    {
+      "where": "sections[2].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Kiểm chứng phản ví dụ: tên _rieng trong mô-đun Python vẫn truy cập được từ ngoài."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "chạy lệnh cài (pip với Python, npm với JavaScript) — ở 2026-11, pip install có ghi tệp khoá không, và \"pip lock\"/pylock.toml đã ổn định chưa (máy kiểm có lệnh pip lock, nhãn thử nghiệm)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế tệp khoá được giải thích đúng từ gốc (khoảng phiên bản → hai lần cài khác nhau) và flow năm bước theo đúng đường đi từ khai báo tới máy đồng đội.",
+  "giong_van": "Rõ và tự nhiên, heading có tính mệnh đề, nhưng nửa mô-đun quá mỏng và nhiều câu lặp nguyên văn giữa callout, quiz và keyTakeaways."
+}

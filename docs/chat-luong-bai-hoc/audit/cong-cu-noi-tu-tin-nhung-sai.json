@@ -1,0 +1,117 @@
+{
+  "slug": "cong-cu-noi-tu-tin-nhung-sai",
+  "id": 2243,
+  "unit": "L106-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "công cụ biết một con số 'lẻ' nghe đáng tin",
+      "loai": "ky-thuat",
+      "vi_sao": "Gán ý định cho mô hình: nó không 'biết' số lẻ nghe đáng tin mà sinh chuỗi có xác suất cao, và văn bản thống kê trong dữ liệu huấn luyện vốn đầy số lẻ. Cùng câu lặp ở quiz[0].explanation; cơ chế thật của việc bịa (sinh tiếp chữ hợp lý, không có tín hiệu 'không chắc' trong giọng văn) không được dạy ở đâu trong bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một câu cơ chế: công cụ viết chữ nghe hợp lý nhất theo những gì nó đã đọc, và văn bản số liệu thật luôn có số lẻ, nên số bịa cũng mang hình dạng đó. Thêm một paragraph sau heading giải thích vì sao giọng văn không mang tín hiệu độ chắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Nhưng anh ấy không muốn nói 'tôi không biết' nên chỉ đại một hướng.",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh đặt động cơ (sĩ diện) vào chỗ của cơ chế; người học dễ suy ra rằng ép công cụ 'thành thật' là đủ. Đây cũng là chỗ duy nhất bài giải thích vì sao công cụ sai, nên T2 chỉ dừng ở trực giác.",
+      "nguon": null,
+      "de_xuat": "Giữ hình ảnh người chỉ đường nhưng nói rõ chỗ phép so sánh gãy: công cụ không có động cơ, nó luôn sinh ra câu trôi chảy vì đó là việc nó được huấn luyện để làm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba dấu hiệu nên dừng lại kiểm",
+      "loai": "bien-tap",
+      "vi_sao": "Heading nói ba dấu hiệu nhưng list ngay dưới (sections[3]) có bốn mục.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Bốn dấu hiệu...' hoặc viết heading thành mệnh đề, vd. 'Chỗ cần kiểm là chỗ sai thì gây hậu quả'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba dấu hiệu nên dừng lại kiểm",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, dạng nhãn; phần lớn thân bài là chuỗi feynman → list → flow → comparison → aiLab mà không có heading nối lập luận (vì sao sai → nhận ra → kiểm → quyết định).",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading mệnh đề, vd. 'Giọng văn không mang tín hiệu độ chắc', 'Kiểm là đối chiếu với thứ nằm ngoài công cụ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Giọng chắc chắn không phải bằng chứng: kiểm con số ở nguồn thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn feynman.oneLiner ('Giọng chắc chắn không phải bằng chứng: hãy đối chiếu với nguồn thật.') và keyTakeaways[0]; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm một góc nhìn, vd. về chi phí: ba phút kiểm rẻ hơn một lần phải đính chính trước sếp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Đi kèm một lời chúc chung chung ở cuối câu trả lời",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu của câu này (lời chúc, vị trí đoạn, chữ số hay chữ) không phải sai lầm thật nào người học mắc; bị loại ngay, câu bốn phương án thành câu một phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật: 'Có kèm tên một tổ chức nghiên cứu, nên đã có nguồn' hoặc 'Số tròn như 60% mới đáng nghi, số lẻ thì là số đo thật'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Công cụ nào ít bị bịa con số nhất khi chưa có tài liệu bạn đưa vào?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'công cụ nào ít nhất' nhưng đáp án là 'không công cụ nào miễn nhiễm' — trả lời một câu khác. Callout của chính bài nói khác biệt là ở tần suất, tức có công cụ ít hơn (vd. công cụ có tra web và trích nguồn); bài không dạy điều đó.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Điều nào đúng về việc công cụ bịa con số?' hoặc dạy trong thân bài rằng công cụ có tìm kiếm/trích nguồn giảm bịa nhưng vẫn phải mở nguồn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].label",
+      "quote": "Lưu ý",
+      "loai": "bien-tap",
+      "vi_sao": "Callout duy nhất có nhãn chung chung; bài về một quy trình nên cần callout 'Sai lầm thường gặp' trong thân bài (chuẩn mục 2) — sai lầm 'hỏi lại chính công cụ' chỉ nằm ở comparison và summary.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành 'Sai lầm thường gặp' và đưa ý 'hỏi lại chính công cụ không phải kiểm chứng' vào đây.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "(không có)",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError và scenario 63,4% luyện đúng thao tác bài dạy, với dữ kiện cụ thể và hậu quả rõ ở từng nhánh.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ đời thường; nhưng chỉ một heading dạng nhãn và ý 'giọng chắc không phải bằng chứng' lặp gần nguyên văn ở bốn trường."
+}

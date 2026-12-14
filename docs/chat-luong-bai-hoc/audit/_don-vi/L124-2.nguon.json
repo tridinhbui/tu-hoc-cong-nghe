@@ -1,0 +1,29 @@
+{
+  "unit": "L124-2",
+  "claims": [
+    {
+      "slug": "truong-du-lieu-ten-email-so-tien-di-dau",
+      "where": "sections[4].steps[4].detail (flow 'Một đơn đi từ biểu mẫu tới bảng', bước 'Bước sau dùng lại trường')",
+      "quote": "Bước gửi thư xác nhận cũng lấy trường Email và Họ tên. Nó dùng cùng nhãn, nên sửa nhãn một chỗ là sửa được cả hai bước.",
+      "claim": "Đổi/sửa nhãn trường ở một chỗ thì mọi bước dùng trường đó tự cập nhật theo.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/common-issues/",
+          "trich": "You'll receive this error if the Google Sheet's column names have changed since you set up the node."
+        },
+        {
+          "url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/common-issues/",
+          "trich": "Once the column names refresh, update the node parameters."
+        },
+        {
+          "url": "https://help.zapier.com/hc/en-us/articles/8496275717261",
+          "trich": "When you update or delete a variable, Zap workflows will automatically update its value everywhere"
+        }
+      ],
+      "de_xuat": "Viết lại theo hướng ngược lại: mỗi bước giữ cặp nối riêng của nó, nên sửa cặp nối ở bước ghi dòng không sửa bước gửi thư; và đổi tên câu hỏi biểu mẫu hay tiêu đề cột sau khi đã nối có thể làm đứt cặp nối ở mọi bước dùng nó, phải mở từng bước chọn lại trường rồi chạy thử bằng đơn giả. Ví dụ: 'Bước gửi thư xác nhận cũng lấy trường Email và Họ tên, nhưng nó có cặp nối riêng. Sửa ở bước ghi dòng không sửa bước này, và đổi tên câu hỏi trên biểu mẫu có thể làm cả hai bước mất trường, nên soát lại từng bước.'",
+      "ghi_chu": "n8n: tài liệu chính thức xác nhận đổi tên cột sau khi dựng node gây lỗi, phải tải lại tên cột và cập nhật tham số bằng tay, tức là không tự lan sang các bước. Zapier: trang chính thức chỉ nói việc tự cập nhật ở mọi nơi được map là của tính năng 'variables' (biến do người dùng tạo), không phải trường của ứng dụng; đây là bằng chứng gián tiếp. Make: các trang help.make.com/mapping và apps.make.com/google-sheets đã mở không nói rõ chuyện đổi tên, nên phần Make chưa xác minh được. Ngân sách WebSearch của lượt này đã hết ngay từ truy vấn đầu, nên chỉ mở trực tiếp được vài trang tài liệu chính thức; hai URL Zapier đoán thử trả 404. Kết luận 'sai' dựa trên n8n (trực tiếp) cộng Zapier (gián tiếp); câu này cũng sai về logic, vì cặp nối được cấu hình theo từng bước, nên sửa một cặp nối sai ở bước ghi dòng không thể sửa bước gửi thư. Câu này còn mâu thuẫn với practicePrompt.explanation của chính bài ('các bước khác vẫn đọc theo tên cột cũ')."
+    }
+  ]
+}

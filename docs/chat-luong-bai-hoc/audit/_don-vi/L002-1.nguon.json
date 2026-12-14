@@ -1,0 +1,25 @@
+{
+  "unit": "L002-1",
+  "claims": [
+    {
+      "slug": "loi-va-ngoai-le",
+      "where": "sections[0].text",
+      "quote": "Bài này nói về phần chiếm phần lớn mã nguồn của một sản phẩm thật - phần xử lý những gì đi chệch.",
+      "claim": "Mã xử lý lỗi/ngoại lệ chiếm phần lớn (đa số) mã nguồn của một sản phẩm thật.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://web.eecs.umich.edu/~weimerw/p/weimer-toplas2008.pdf",
+          "trich": "between 1% and 5% of program text ... was comprised of exception-handling catch and finally blocks"
+        },
+        {
+          "url": "https://web.eecs.umich.edu/~weimerw/p/weimer-toplas2008.pdf",
+          "trich": "An IBM survey [Cristian 1982, 1987] reported that up to two-thirds of a program"
+        }
+      ],
+      "de_xuat": "Đổi thành: \"Bài này nói về một phần đáng kể của mã nguồn một sản phẩm thật - phần xử lý những gì đi chệch.\" (hoặc \"phần tốn nhiều công sức nhất\"), bỏ khẳng định \"phần lớn\".",
+      "ghi_chu": "Weimer & Necula, ACM TOPLAS 30(2), 2008, mục 2: khảo sát các chương trình Java mã nguồn mở (4.000 tới 1,6 triệu dòng) thấy khối catch/finally chỉ chiếm 1-5% mã, 3-46% mã với tới được từ các khối đó; họ ghi rõ tỷ lệ này thấp hơn con số từng được công bố trước đó. Con số 'tới hai phần ba' là của khảo sát IBM (Cristian 1982/1987), là mức trần ('up to') và đã cũ. Không có số liệu nào ủng hộ 'phần lớn' là trường hợp điển hình. Mức Medium: câu dẫn nhập, người học không làm sai theo nó, nhưng nó đưa ra một con số thực nghiệm sai. Lần chạy này hết lượt WebSearch nên chỉ mở trực tiếp một bài báo gốc; chưa kiểm thêm nguồn nào khác."
+    }
+  ]
+}

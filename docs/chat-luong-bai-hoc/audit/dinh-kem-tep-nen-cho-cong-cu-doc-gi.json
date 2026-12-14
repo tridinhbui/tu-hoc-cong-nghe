@@ -1,0 +1,114 @@
+{
+  "slug": "dinh-kem-tep-nen-cho-cong-cu-doc-gi",
+  "id": 2250,
+  "unit": "L107-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "đó là phép tính sinh ra từ dự đoán chữ chứ không phải phép tính của bảng tính",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: nhiều công cụ đọc bảng tính bằng cách chạy mã (phân tích dữ liệu) nên phép tính là phép tính thật trên dữ liệu đã đọc; cái cần kiểm là công cụ đọc đúng cột/sheet nào và có chạy mã hay chỉ viết ra con số. Kết luận 'vẫn phải kiểm' đúng nhưng lý do quá đơn giản hoá.",
+      "nguon": null,
+      "de_xuat": "Nói hai trường hợp: công cụ chạy mã thì soát nó lấy đúng vùng dữ liệu; công cụ chỉ viết ra số thì soát lại phép tính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Đính kèm tệp - công cụ đọc được gì và bỏ sót gì",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa 'bỏ sót gì' nhưng thân bài chỉ nói cắt bớt tài liệu dài; không nói tới PDF (loại tệp đính kèm phổ biến nhất, có PDF có lớp chữ và PDF là ảnh scan), hình/biểu đồ bên trong tài liệu, sheet thứ hai của bảng tính - những chỗ hay bị bỏ qua lặng lẽ.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau comparison: PDF có chữ chọn được thì đọc như tệp chữ, PDF scan thì như ảnh; hình và biểu đồ trong tài liệu có thể không được đọc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[2].detail",
+      "quote": "Công cụ chỉ xử lý được một lượng nhất định cùng lúc.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế giới hạn chỉ được nêu, không giải thích (cửa sổ ngữ cảnh, token, vì sao phần cuối hay bị mất) và không gắn thuật ngữ phổ biến 'context window', trong khi quiz[2] hỏi đúng hiện tượng này.",
+      "nguon": null,
+      "de_xuat": "Gọi tên context window, nói một trang văn bản tốn bao nhiêu token cỡ chừng, và vì sao công cụ có thể chỉ lấy một phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vấn đề: câu trả lời trôi chảy che chỗ đọc sai",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần sau (list, comparison, flow, callout) không có heading nào nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước comparison (vd. 'Chữ có sẵn thì đọc lại, ảnh thì phải đoán') và trước flow/callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Tệp chữ, bảng tính: nội dung ô đã có sẵn, công cụ đọc chắc; phép tính thêm của nó vẫn cần kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "list rồi comparison đứng liền nhau không có đoạn nối, và nói cùng một ý (đọc chắc/dễ sai) lần thứ hai; ý này còn lặp ở feynman, keyTakeaways[0-1] và summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph giải thích vì sao ảnh phải đoán còn tệp chữ thì không; để comparison mang phần đối chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì công cụ chỉ đọc được trang lẻ và bỏ trang chẵn trong những tài liệu dài",
+      "loai": "quiz",
+      "vi_sao": "Cả ba phương án nhiễu của quiz[2] (trang cuối sai chính tả, trang lẻ/chẵn, trang toàn số) là nhiễu vô nghĩa, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3-4), nên câu thành câu đoán được.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'công cụ đọc hết nhưng quên trang đầu khi viết', 'trang 70 là ảnh scan nên không có chữ', 'cần hỏi lại nhiều lần thì nó đọc tiếp'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Chụp lại scan nhỏ hơn cho công cụ đỡ mỏi mắt",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đùa, loại ngay; cùng câu có 'Tin kết quả, vì công cụ đã đọc kỹ cả ảnh mờ' cũng yếu, nên câu còn hai lựa chọn thực.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Hỏi công cụ mức độ chắc chắn của từng chỗ rồi chỉ kiểm chỗ nó báo không chắc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Tệp chữ đọc chắc, ảnh mờ phải soát; luôn bảo công cụ chép ra chữ trước.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại summary.keyIdea, keyTakeaways[3] và callout thay vì thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc khác, vd. lỗi đọc không báo hiệu nên người dùng là lớp kiểm cuối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "\"đó là phép tính sinh ra từ dự đoán chữ chứ không phải phép tính của bảng tính\" — các công cụ AI phổ biến ở 2026-11 có chạy mã khi phân tích bảng tính đính kèm không?",
+    "\"Công cụ chỉ xử lý được một lượng nhất định cùng lúc. Tài liệu rất dài có thể bị xem lướt hoặc cắt bớt.\" — công cụ hiện hành cắt bớt hay truy xuất từng đoạn với tài liệu ~80 trang?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ hoá đơn, aiLab soát chi tiết bịa và scenario 12 tờ hoá đơn gắn sát việc người học làm thật.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ một heading và ý đọc chắc/dễ sai lặp ở năm trường."
+}

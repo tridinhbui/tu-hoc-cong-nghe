@@ -1,0 +1,176 @@
+{
+  "slug": "xac-dinh-du-lieu-nao-can-bao-ve-toi-muc-nao",
+  "id": 1255,
+  "unit": "L053-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[10].nodes.bad_mua.text",
+      "quote": "Bạn trả thêm tiền mà vẫn không rút ngắn được thời gian chờ cho dữ liệu quan trọng nhất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai về kỹ thuật: thời gian khôi phục = dung lượng / thông lượng khôi phục, nên thêm băng thông rút ngắn nó. Chính chart sections[9] của bài dùng x*1000/t: 1 TB ở 500 GB/giờ là 2 giờ, ở 2000 GB/giờ là 0,5 giờ (đã tính). Bài sao-luu-va-khoi-phuc cũng dạy bước tải về = dung lượng / tốc độ là một phần RTO. Scenario dạy người học kết luận ngược.",
+      "nguon": null,
+      "de_xuat": "Viết lại: thêm băng thông rút ngắn được nhưng tốn tiền và có trần; cách rẻ hơn là phân mức và khôi phục phần quan trọng trước.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.text",
+      "quote": "Thời gian khôi phục toàn bộ dài ra. Thứ cần trong ba mươi phút phải chờ hết tám giờ, vì nó nằm trong cùng một lượt khôi phục.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lập luận trung tâm gộp hai việc khác nhau: mức bảo vệ (sao lưu gì, bao lâu một lần) và thứ tự khôi phục. Sao lưu mọi thứ ở mức cao không buộc phải khôi phục trong một lượt — closing của chính bài khuyên định trước thứ tự khôi phục. Nhãn 'Chi phí không trả được' cũng mâu thuẫn chart, nơi kéo tốc độ (mua được) làm giảm thời gian.",
+      "nguon": null,
+      "de_xuat": "Nêu đúng cơ chế: bảo vệ đồng loạt làm mất thông tin ưu tiên và RPO/RTO riêng; thời gian là chi phí trả được nhưng đắt, còn phân mức là cách rẻ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì chi phí lưu trữ tăng lên vượt quá ngân sách được phân bổ cho việc này",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng theo chính bài: whyItMatters và lead lập luận bằng ngân sách ('mọi đồng chi cho dữ liệu dựng lại được là một đồng không chi cho dữ liệu không dựng lại được'). Lời giải gạt nó đi vì 'trả được bằng tiền', trái với chính tiền đề ngân sách có hạn.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật (vd. 'vì sao lưu nhiều bản làm dữ liệu kém nhất quán') hoặc thống nhất lập luận chính.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Cả hai, vì cần khôi phục nhanh mà vẫn có khả năng tính lại khi cần",
+      "loai": "quiz",
+      "vi_sao": "sections[4].items[1] dạy dữ liệu 'Dựng lại được nhưng CHẬM' thì sao lưu kết quả để rút ngắn thời gian khôi phục (bài tập xếp chi_so_thang 30 giờ vào 'cham'). Với dữ liệu tính toán chậm, 'cả hai' là đúng; đáp án khoá 'Mã dựng lại và dữ liệu nguồn, chứ không phải bảng kết quả' chỉ đúng cho mức 'nhanh'. realWorldExample và keyTakeaways cũng nói chung cho mọi dữ liệu tính toán được.",
+      "nguon": null,
+      "de_xuat": "Thu hẹp câu hỏi thành 'dữ liệu tính lại nhanh' hoặc khoá lại theo ba mức của bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì một số dữ liệu phụ thuộc vào dữ liệu khác nên phải khôi phục theo trình tự",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận đây là 'ràng buộc kỹ thuật thật'; câu hỏi 'Vì sao' không giới hạn nên phương án này cũng đúng. Phương án 'băng thông khôi phục có hạn' cũng đúng và chính là lập luận của quiz[2].",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'lý do nào khiến thứ tự phải chốt TRƯỚC sự cố, chứ không quyết lúc đó' và đổi nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Hai con số: mất tối đa bao nhiêu dữ liệu, và khôi phục xong trong bao lâu",
+      "loai": "quiz",
+      "vi_sao": "Hai con số (RPO/RTO) và thứ tự khôi phục (quiz[4]) chỉ xuất hiện ở closing, không được dạy trong thân bài; tên RPO/RTO không xuất hiện ở đâu.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn trong thân bài giải thích RPO/RTO theo mức và vì sao chốt thứ tự trước.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Dựng lại NHANH: không cần sao lưu dữ liệu - cần bảo vệ MÃ dựng lại và dữ liệu nguồn.",
+      "loai": "su-pham",
+      "vi_sao": "'Nhanh' không được so với thời gian được phép ngừng; bài tập dùng ngưỡng cố định 4 giờ và practicePrompt coi 2 giờ là mức thấp, trong khi chính bài nói có dữ liệu 'cần trong ba mươi phút'. Thiếu điều kiện khiến phân loại có thể sai.",
+      "nguon": null,
+      "de_xuat": "Định nghĩa nhanh/chậm theo RTO của dữ liệu đó, không theo số giờ tuyệt đối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].hints[1]",
+      "quote": "Thêm một nhánh: if gio > 4 trả về 'cham', đặt sau nhánh 'không dựng lại được'.",
+      "loai": "quiz",
+      "vi_sao": "Gợi ý thứ hai chép sẵn lời giải; dữ liệu không có giá trị biên (4 giờ, hay 3-29 giờ) nên `gio > 2` hoặc `gio >= 4` cũng ra đúng expectedOutput (đã chạy).",
+      "nguon": null,
+      "de_xuat": "Thêm kho đúng 4 giờ và một kho 5 giờ; để gợi ý nói ý, không nói dòng mã.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Ngân sách sao lưu và thời gian khôi phục đều có hạn, nên mọi đồng chi cho dữ liệu dựng lại được là một đồng không chi cho dữ liệu không dựng lại được.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters; subtitle trùng summary.keyIdea; câu 'sao lưu rất kỹ bảng kết quả và không ai kiểm ... mười tám tháng' lặp ở paragraph, realWorldExample, quiz[1].explanation, summary.commonMistake và scenario.",
+      "nguon": null,
+      "de_xuat": "Mỗi trường thêm một góc nhìn; realWorldExample dùng một tình huống thật khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Tiêu chí dựng lại được thì không có ngoại lệ",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: dữ liệu người dùng nhập có thể dựng lại khi có bản ở nơi khác (nhập từ hệ thống đối tác, email xác nhận, nhật ký sự kiện). Câu hỏi dùng 'luôn' theo cùng hướng.",
+      "nguon": null,
+      "de_xuat": "Viết 'thường không có nguồn nào khác' và nêu điều kiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Câu hỏi phân loại",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; ba heading đọc riêng chưa thành dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. 'Mất thì dựng lại được không là câu quyết định'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn cuối là cùng kết luận mà thiếu vế kiểm chứng",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Trích đầu phương án thay cho vị trí.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In chi_so_thang: nhanh, cham=0 - trượt đúng như mong muốn."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput từng ký tự; `gio > 2` và `gio >= 4` cũng khớp."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "x*1000/t: t=500 cho 2-100 giờ, t=2000 cho 0,5-25 giờ; không NaN ở hai đầu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "sao-luu-va-khoi-phuc",
+      "noi_dung": "Bài kia dạy bước tải về trong RTO = dung lượng / tốc độ, tức tăng thông lượng rút ngắn khôi phục; bài này (scenario bad_mua, comparison) nói thêm băng thông không rút ngắn được thời gian chờ."
+    }
+  ],
+  "diem_manh": "Câu phân loại 'mất thì dựng lại được không' rõ, và điểm 'phải kiểm rằng lượt tính lại còn chạy' là một sai lầm thật hay bị bỏ qua.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng lập luận chính về chi phí thời gian bị nói tuyệt đối tới mức sai và cùng một câu lặp ở năm trường."
+}

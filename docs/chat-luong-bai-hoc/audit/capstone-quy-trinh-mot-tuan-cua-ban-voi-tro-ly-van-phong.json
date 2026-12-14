@@ -1,0 +1,104 @@
+{
+  "slug": "capstone-quy-trinh-mot-tuan-cua-ban-voi-tro-ly-van-phong",
+  "id": 2279,
+  "unit": "L109-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].responses[1].text",
+      "quote": "(Nhiều lời khuyên chung do trợ lý tự thêm; không thấy bước kiểm ở đâu.)",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi requires đều tốt. Người học chọn đúng Nguồn và đúng Bước kiểm (\"Mỗi bước phải có hai dòng...\") nhưng sai Khuôn dạng sẽ khớp phản hồi này, và được bảo là 'không thấy bước kiểm ở đâu' trong khi chính họ vừa yêu cầu bước kiểm. Phản hồi mâu thuẫn với lựa chọn, nên không dạy được phần nào sai.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi requires [src, chk] (có bước kiểm nhưng thành bài dài khó tra) trước phản hồi requires [src], và sửa phản hồi [src] để chỉ nói về việc thiếu bước kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].steps[3].detail",
+      "quote": "Cộng giờ giao, trừ giờ kiểm. Ghi việc nào đáng giao tiếp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình giờ ròng = giờ giao − giờ kiểm (cũng ở keyTakeaways[2] và quiz[3]) bỏ qua thời gian viết yêu cầu, sửa lại bản hỏng và làm lại khi trợ lý sai, nên luôn cho số tiết kiệm cao hơn thực tế. Bài không nói đây là mô hình đơn giản hoá. 'Giờ giao' cũng mơ hồ: giờ dùng để giao việc hay số giờ lẽ ra tự làm.",
+      "nguon": null,
+      "de_xuat": "Định nghĩa rõ: giờ lẽ ra tự làm − (giờ viết yêu cầu + giờ kiểm và sửa), và nói một câu về phần chi phí hay bị quên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Bốn mảnh ghép thành một tuần",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading, nên các heading không tạo thành mạch lập luận. Từ flow tới closing là chuỗi khối (flow, aiLab, comparison, callout, scenario, list, closing) không có đoạn nối nào giải thích vì sao bước kiểm phải đặt sau từng kết quả hay vì sao quy trình viết ra mới dùng lại được.",
+      "nguon": null,
+      "de_xuat": "Thêm 2–3 heading dạng mệnh đề (vd. 'Lỗi lan đi khi bước kiểm đặt sau cùng', 'Một trang dùng lại được vì ghi chỗ kiểm') kèm một paragraph cơ chế mỗi mục.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Đầu tuần chia việc ba nhóm.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list ngay trước closing là hai khối liệt kê liền nhau không đoạn nối, và list chép lại đúng flow ở sections[3], diagram, keyTakeaways[0] và summary.keyIdea. Cùng một chuỗi 'chia việc, giao và kiểm, đo giờ ròng, viết lại' xuất hiện ít nhất năm lần.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph nêu điều bản tóm tắt chưa nói (vd. bước nào hay bị bỏ khi bận), hoặc bỏ để flow là nơi duy nhất liệt kê.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bạn đã học từng mảnh: viết, tóm tắt, bảng tính, bài trình bày, họp.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead (\"Bạn đã học từng mảnh. Bài cuối ghép chúng thành một quy trình tuần, có bước kiểm tay, để bạn làm đều và đồng nghiệp làm theo được.\") gần như cùng một câu; luật hình dạng 3 yêu cầu vị trí sau thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để lead nói điều mới: ví dụ chỗ quy trình hay gãy khi chuyển từ người viết sang người dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Một quy trình tuần dùng lại được cần có điều gì ở mỗi bước?",
+      "loai": "quiz",
+      "vi_sao": "quiz[0], openingQuestion và practicePrompt cùng hỏi một ý 'mỗi bước cần việc giao và bước kiểm'; quiz[3] chỉ là phép trừ 6 − 2. Không câu nào hỏi chẩn đoán một quy trình thật (vd. đọc một trang quy trình và tìm bước thiếu kiểm), nên quiz đo việc nhớ khẩu hiệu hơn là áp dụng.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0] thành câu cho một bảng quy trình năm dòng và hỏi dòng nào sẽ để lọt số sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Chỉ với việc quan trọng nhất, việc nhỏ thì bỏ qua",
+      "loai": "quiz",
+      "vi_sao": "Kiểm theo mức rủi ro là cách làm có thật và bảo vệ được ở nơi làm việc; nhiễu này chỉ sai trong khuôn khổ 'kiểm mọi kết quả' của bài mà bài không giải thích vì sao việc nhỏ cũng phải kiểm (ngoài một câu trong explanation). Ở mức gần-đúng, chưa tới mức nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Dạy trong thân bài vì sao việc nhỏ vẫn cần kiểm nhanh (lỗi nhỏ nhân lên khi lặp lại hằng tuần), hoặc thay nhiễu bằng sai lầm rõ hơn.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Gộp mọi bước thành một để tránh phản hồi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, bị loại ngay; cùng loại với openingOptions[2] 'Lời hứa rằng trợ lý sẽ làm đúng...' và quiz[1].options[3] 'Trước khi giao việc, để trợ lý biết bạn sẽ kiểm'. Câu bốn phương án thành câu ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Thêm một bước kiểm nữa ở cuối tuần thay vì sửa bước khó hiểu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ẩn dụ công thức nấu ăn có 'chỗ nếm thử' khớp đúng ý bước kiểm tay, và aiLab cho ra một trang quy trình năm dòng cụ thể mà người học có thể chép về dùng.",
+  "giong_van": "Câu ngắn, rõ, tiếng Việt tự nhiên, nhưng bài đọc như bản tóm tắt chặng với một heading và nhiều chỗ lặp lại cùng một chuỗi bước hơn là một lập luận."
+}

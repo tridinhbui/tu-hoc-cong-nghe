@@ -1,0 +1,116 @@
+{
+  "slug": "gom-phan-hoi-cua-nguoi-thu-thanh-danh-sach-viec-sua",
+  "id": 2556,
+  "unit": "L137-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].parts[2].options[0].text",
+      "quote": "Nhận xét nào có từ hai người trở lên hoặc làm người dùng không hoàn tất việc thì xếp sửa ngay.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu chí \"sửa ngay\" được dạy theo hai cách mâu thuẫn: phương án \"good\" của aiLab và sections[4].steps[3] dùng HOẶC (chỉ cần hai người là sửa ngay), trong khi sections[5].left ghép cả hai điều kiện và explanation câu mở đầu nói là hai câu hỏi cùng xét. Theo luật HOẶC, một chỗ thuần thẩm mỹ mà hai người nêu (đổi màu nút) thành \"sửa ngay\" - trái với chính định nghĩa \"sửa sau (khó chịu nhưng vẫn làm được)\" và với câu mở đầu coi màu nút là sở thích. Người học làm theo prompt được chấm là tốt sẽ xếp sai.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một tiêu chí: chặn việc/làm sai là điều kiện chính; số người gặp dùng để xếp thứ tự trong nhóm và nâng nhóm khi nhiều người khó chịu, không tự biến sở thích thành sửa ngay. Sửa cả flow, comparison và phương án aiLab cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "bỏ phiếu cả phòng là chuyển việc phân loại cho người chưa từng thấy vấn đề",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bác bỏ một phương án \"bỏ phiếu cả phòng\" không có trong câu hỏi, trong khi phương án thật \"Bỏ hết, vì mỗi người nói một kiểu...\" không được bác bỏ. Dấu vết của một lần viết lại phương án mà quên sửa lời giải.",
+      "nguon": null,
+      "de_xuat": "Thay câu cuối bằng lý do phương án \"Bỏ hết\" sai: ba cách nói khác nhau về cùng một ô chính là tín hiệu số đông, chỉ cần kiểm lại bằng cách xem họ kẹt ở bước nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.text",
+      "quote": "Người thử không xong việc, hoặc làm sai mà không biết.",
+      "loai": "su-pham",
+      "vi_sao": "Bài định nghĩa ba nhóm nhưng comparison chỉ có Sửa ngay và Không sửa; nhóm giữa \"sửa sau\" - chỗ người học hay phân vân nhất - không có ví dụ hay ranh giới nào trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau comparison nói ranh giới sửa sau: khó chịu nhưng vẫn làm xong, ví dụ ô ngày phải gõ tay; và khi nào một mục sửa sau được nâng nhóm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "SỬA SAU (4): đổi màu nút",
+      "loai": "bien-tap",
+      "vi_sao": "Phản hồi mẫu của prompt tốt xếp đổi màu nút vào sửa sau, trong khi câu mở đầu nói màu nút là sở thích của một người và comparison xếp sở thích một người vào Không sửa. Mẫu \"đúng\" mâu thuẫn với quy tắc của chính bài.",
+      "nguon": null,
+      "de_xuat": "Đổi mục đó trong phản hồi mẫu sang KHÔNG SỬA, hoặc thay bằng một mục khó chịu nhưng vẫn làm xong việc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "để hai việc kia sang tuần sau",
+      "loai": "bien-tap",
+      "vi_sao": "Hình nền (sở thích một người) bị dời sang tuần sau, tức là vẫn được làm, trái với bài: sở thích riêng thuộc nhóm không sửa.",
+      "nguon": null,
+      "de_xuat": "Viết: chị để cột mã kho vào danh sách chờ và bỏ hình nền.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: mọi nhận xét nghe đều hợp lý",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; flow, comparison, aiLab, scenario đứng nối nhau không có heading dẫn lập luận, nên đọc riêng các heading không ra dàn ý. Cơ chế vì sao số người gặp là tín hiệu (lỗi do thiết kế lặp lại, không do một cá nhân) và vì sao phải nhờ người mới thử lại chỉ có trong lời giải quiz, không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (\"Hai câu hỏi tách lỗi thật khỏi sở thích\") và trước aiLab; thêm một paragraph giải thích vì sao người thử cũ không kiểm được bản sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Hai câu hỏi xếp nhóm: có chặn việc không, mấy người gặp.",
+      "loai": "bien-tap",
+      "vi_sao": "keyTakeaways chép lại gần nguyên flow, diagram và summary.formula; cùng một chuỗi \"chặn việc? mấy người?\" xuất hiện ở năm trường mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways để thêm điều thân bài chưa nói, ví dụ cách xử lý một nhận xét chặn việc nhưng chỉ một người gặp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Bài sau: khi người thử khen \"ổn rồi\", ta nên nghe gì.",
+      "loai": "su-pham",
+      "vi_sao": "Nối với bài sau chỉ bằng câu \"bài sau nói về\", không nối bằng nội dung (rubric T4).",
+      "nguon": null,
+      "de_xuat": "Nối bằng nội dung: danh sách việc sửa chỉ tốt bằng nhận xét đầu vào, và lời khen lịch sự là đầu vào dễ làm sai nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nho-nguoi-khac-xem-va-ghi-lai-ho-vap-o-dau",
+      "noi_dung": "Không mâu thuẫn: bài 2536 cũng coi việc hỏi lại cùng người thử là sai lầm, khớp với keyTakeaways[4] ở đây."
+    }
+  ],
+  "diem_manh": "Câu mở đầu, practicePrompt và scenario đều là tình huống phân loại thật với số người gặp cụ thể, và feynman phòng khám khớp đúng cơ chế mức nặng × số người.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài mỏng: một heading, tiêu chí trung tâm được phát biểu ba cách không khớp nhau."
+}

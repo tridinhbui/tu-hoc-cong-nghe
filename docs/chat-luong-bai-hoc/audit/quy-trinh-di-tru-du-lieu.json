@@ -1,0 +1,151 @@
+{
+  "slug": "quy-trinh-di-tru-du-lieu",
+  "id": 1525,
+  "unit": "L068-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].steps[0].detail",
+      "quote": "Dữ liệu được sao sang kho mới, kho cũ giữ nguyên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy sao chép trước rồi mới bật ghi hai bên (list sections[5], flow, scenario \"Bản sao chép đầy đủ đã chạy xong tối qua\"). Mọi lượt ghi giữa lúc sao chép xong và lúc bật ghi hai bên chỉ nằm ở kho cũ, nên kho mới thiếu ngay từ đầu. Cách chuẩn là bật ghi hai bên trước, rồi mới sao (backfill) dữ liệu cũ, như bài quy-trinh-phat-hanh-va-quay-lai đã dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi thứ tự: bật ghi hai bên → backfill dữ liệu cũ → đối chiếu → chuyển đọc → ngừng ghi bên cũ; nói vì sao thứ tự này không để hở khoảng nào.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia đều là rủi ro thật của việc khôi phục.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vì sao khôi phục từ bản sao lưu không phải là kế hoạch quay lui tốt?\" không giới hạn; lời giải tự nhận ba nhiễu (mất nhiều giờ, bản sao lưu có thể hỏng...) đều là lý do thật, nên người chọn chúng có lý mà bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn (\"lý do vẫn đúng kể cả khi khôi phục chạy hoàn hảo\") hoặc đổi nhiễu thành nhận định sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Một buổi diễn tập toàn bộ quy trình cắt trên môi trường thử nghiệm",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nói \"Ba lựa chọn kia thường có trong kế hoạch\" và sections[8] khẳng định diễn tập \"gần như đội nào cũng chuẩn bị\"; diễn tập cắt toàn phần trên dữ liệu cỡ thật là bước nhiều đội bỏ qua, nên nhiễu này bảo vệ được. Khẳng định về thói quen ngành không có nguồn.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang thứ thật sự hầu như luôn có, hoặc bỏ khẳng định \"gần như đội nào cũng chuẩn bị\".",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "bản sao lưu thì cũ hơn thời điểm bắt đầu",
+      "loai": "ky-thuat",
+      "vi_sao": "Bỏ qua khôi phục theo thời điểm (point-in-time recovery bằng WAL/binlog), cho phép về đúng ngay trước lượt di trú. Lập luận đúng hơn là: kể cả về được thời điểm đó vẫn mất mọi lượt ghi sau khi di trú bắt đầu; quiz[0].explanation \"mất mọi thay đổi của người dùng kể từ lúc sao lưu\" cũng chưa nêu điều kiện này.",
+      "nguon": null,
+      "de_xuat": "Nêu PITR và vì sao nó vẫn không phải kế hoạch quay lui (mất lượt ghi sau thời điểm bắt đầu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Chạy song song: ghi vào cả hai, đọc từ bên cũ, và ĐỐI CHIẾU tự động.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế ghi hai bên chỉ được nêu: không nói chuyện gì xảy ra khi một bên ghi được bên kia lỗi, thứ tự ghi, hay vì sao đối chiếu phải chạy liên tục chứ không một lần. Đây là chỗ di trú thật hay hỏng nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích lỗi ghi một nửa và cách xử lý (ghi bên cũ là nguồn chân lý, hàng đợi thử lại, đối chiếu bắt phần lệch).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Đối chiếu hai bên trước khi chuyển đọc",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã Python nhưng quiz không có câu đọc mã/dự đoán đầu ra nào. Bài tập qua được bằng cách gõ thẳng thieu = [\"a4\"], lech = [\"a2\"] vì dữ liệu hiện ngay trong mã; và chỉ kiểm một chiều (không bắt mã có ở bên mới mà thiếu bên cũ).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu quiz dự đoán đầu ra của đoạn đối chiếu; cho bài tập chạy trên hai bộ dữ liệu để đầu ra phụ thuộc vào việc viết đúng phép so.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Quy trình di trú dữ liệu - từ kế hoạch tới ngày cắt",
+      "loai": "bien-tap",
+      "vi_sao": "\"di trú dữ liệu\", \"ngày cắt\", \"chạy song song\", \"đối chiếu\" là cách dịch tự chế, không lần nào kèm thuật ngữ gốc phổ biến (data migration, cutover, dual write, reconciliation, backfill) mà người học sẽ gặp trong tài liệu và công cụ.",
+      "nguon": null,
+      "de_xuat": "Kèm thuật ngữ gốc ở lần đầu xuất hiện; cân nhắc \"chuyển dữ liệu (migration)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Quay lui một bản triển khai là chuyển về một tập tin đã có sẵn.",
+      "loai": "bien-tap",
+      "vi_sao": "Callout chép nguyên văn explanation câu mở đầu; lead = whyItMatters = summary.keyIdea; paragraph sections[6] chép nguyên quiz[2].explanation; realWorldExample chép quiz[1].explanation; closing chép application.secondary và quiz[4].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để mỗi trường thêm một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Bốn giai đoạn",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn (\"Vì sao quay lui không giống nhau\", \"Bốn giai đoạn\", \"Phần luôn bị bỏ qua\"); bốn giai đoạn lặp ở list, flow, diagram và summary.formula; bài tập đối chiếu đặt sau phần dữ liệu bẩn nên rời mạch.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề; để flow thay cho list và dùng chỗ dư để giải thích cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "nên rốt cuộc mã cũ hoàn toàn không đọc đã được nữa",
+      "loai": "bien-tap",
+      "vi_sao": "Từ độn để cân độ dài làm câu sai ngữ pháp; tương tự openingOptions[1] \"nên rốt cuộc hoàn toàn không dừng lại\", quiz[1].options[3] \"ở cả hai cả hệ thống\".",
+      "nguon": null,
+      "de_xuat": "Viết lại thành câu tự nhiên mang một sai lầm thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in \"Thiếu bên mới: không\" và \"Sẵn sàng chuyển đọc: Có\" - trượt như mong đợi."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra khớp đúng expectedOutput (a4 thiếu, a2 lệch 250 vs 205, Không)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Diễn tập, danh sách thông báo, khung thời gian dự phòng. Ba thứ này gần như đội nào cũng chuẩn bị. — có dữ liệu nào cho thấy diễn tập cắt là việc hầu hết đội đều làm không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "quy-trinh-phat-hanh-va-quay-lai",
+      "noi_dung": "Bài kia dạy ghi vào cả hai trước rồi mới sao dữ liệu cũ sang (\"Dữ liệu cũ đã được sao sang cột mới từ trước\" ở lần 3, sau \"Lần 2: ghi vào cả hai cột\"); bài này sao chép trước rồi mới bật ghi hai bên, để hở một khoảng."
+    }
+  ],
+  "diem_manh": "Ý chuyển đọc trước, vẫn ghi hai bên, rồi mới ngừng ghi bên cũ được giải thích bằng lý do quay lui, và bài tập đối chiếu chạy đúng, có lỗi đảo chữ số thật.",
+  "giong_van": "Câu rõ và ngắn, nhưng cùng một câu lặp ở năm sáu trường, heading là nhãn và thuật ngữ dịch tự chế không kèm từ gốc."
+}

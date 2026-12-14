@@ -1,0 +1,22 @@
+{
+  "unit": "L141-3",
+  "claims": [
+    {
+      "slug": "chi-phi-nam-thang-cua-mot-san-pham-nho-doc-hoa-don-the-nao",
+      "where": "quiz[4].explanation (lien quan quiz[4].options[3])",
+      "quote": "Nhiều dịch vụ không tự dừng khi vượt mức, vì vậy hãy hỏi lại trong tài liệu chính thức.",
+      "claim": "Nhiều dịch vụ không tự dừng khi vượt mức ngân sách (ngân sách/cảnh báo mặc định chỉ thông báo).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.cloud.google.com/billing/docs/how-to/budgets", "trich": "alerts-only budget doesn't automatically cap Google Cloud ... usage or spending"},
+        {"url": "https://vercel.com/docs/spend-management", "trich": "Setting a budget does not stop usage on its own."},
+        {"url": "https://developers.cloudflare.com/billing/manage/budget-alerts/", "trich": "Budget alerts do not block usage."},
+        {"url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html", "trich": "your actual costs or usage may continue to increase ... after you receive the notification"},
+        {"url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-controls.html", "trich": "applying an IAM policy or a service control policy (SCP)"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm một câu: một số nơi có cơ chế dừng tuỳ chọn phải tự bật (Vercel 'Pause production deployments', AWS budget actions, Google Cloud spend cap budget, Cloudflare spending limit cho Workers/Durable Objects), và ngay cả khi bật vẫn có độ trễ vài phút đến vài giờ.",
+      "ghi_chu": "Xác minh 2026-11-30 bằng WebFetch trực tiếp tài liệu chính thức (hết hạn mức WebSearch). Mặc định: AWS Budgets chỉ cảnh báo, budget actions chỉ áp IAM/SCP hoặc nhắm EC2/RDS cụ thể, dữ liệu cập nhật tới 3 lần/ngày nên có độ trễ. Google Cloud: budget alerts-only không chặn; trang nay nêu loại 'spend cap budget' có thể tạm dừng dịch vụ được hỗ trợ. Vercel: chỉ dừng khi bật Pause production deployments (team/project budget, gói Pro/Enterprise), kiểm tra mỗi vài phút, không dừng lưu trữ/AI Gateway. Cloudflare: budget alerts chỉ thông báo; giới hạn chi tiêu riêng cho một số thao tác Workers/Durable Objects. Phương án quiz[4].options[3] 'hệ thống sẽ tự dừng khi vượt' là distractor đúng hướng."
+    }
+  ]
+}

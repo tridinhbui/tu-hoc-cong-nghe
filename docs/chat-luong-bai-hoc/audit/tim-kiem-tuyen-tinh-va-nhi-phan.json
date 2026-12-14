@@ -1,0 +1,152 @@
+{
+  "slug": "tim-kiem-tuyen-tinh-va-nhi-phan",
+  "id": 252,
+  "unit": "L020-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Dữ liệu phải nằm trong một mảng chứ không được nằm trong danh sách liên kết",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng trong bối cảnh bài: sections[5] nói tìm nhị phân 'cũng đòi truy cập theo chỉ số tức thì, nên danh sách liên kết bị loại', quiz[4] và keyTakeaways khẳng định 'Không dùng được với danh sách liên kết'. Câu hỏi 'Điều kiện bắt buộc' không giới hạn 'điều kiện gốc', nên lời giải phải viện tới 'hệ quả chứ không phải điều kiện gốc' - người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật khác (ví dụ 'giá trị cần tìm phải có trong mảng'), hoặc hỏi 'điều kiện về dữ liệu'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Biến thể tìm phần tử đầu tiên thoả điều kiện dùng để làm gì?",
+      "loai": "su-pham",
+      "vi_sao": "Ý 'tìm ranh giới / phần tử đầu tiên thoả điều kiện, dùng được cả khi giá trị không có trong mảng' chỉ xuất hiện ở closing; thân bài không dạy. Exercise có dạy tìm vị trí đầu tiên của một giá trị, nhưng không nói tới dạng vị từ/ranh giới mà đáp án hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau exercise (không chèn trước khối thực hành) hoặc mở rộng closing thành paragraph trong thân: từ 'vị trí đầu của x' sang 'vị trí đầu thoả điều kiện', với ví dụ mốc thời gian.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "các nghiên cứu về mã thật cho thấy phần lớn bản tự cài có lỗi biên",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định dựa vào 'các nghiên cứu về mã thật' không dẫn nguồn. Nguồn quen thuộc (Bentley, Programming Pearls) là thí nghiệm trên lập trình viên trong lớp học chứ không phải khảo sát mã thật; whyItMatters còn nói 'thuật toán được cài sai nhiều nhất trong số các thuật toán cơ bản' - một so sánh khó kiểm.",
+      "nguon": null,
+      "de_xuat": "Nêu đúng nguồn (Bentley: khoảng 90% lập trình viên chuyên nghiệp viết sai trong buổi thử) hoặc bỏ chữ 'nghiên cứu về mã thật'; bỏ so sánh 'nhiều nhất'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Mỗi bước loại một nửa: 1 triệu phần tử, 20 bước",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: mã in 'thấy ở 388888' rồi '19 bước', không phải 20. Người học chạy thử sẽ thấy lệch với chú thích.",
+      "nguon": null,
+      "de_xuat": "Sửa caption: 'in ra 19 bước; tối đa là 20 vì 2^20 > 1 triệu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[2]",
+      "quote": "Tràn số ở phép tính điểm giữa: cộng hai chỉ số rồi chia đôi tràn khi mảng rất lớn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tràn chỉ xảy ra với số nguyên độ rộng cố định (int 32 bit của Java/C); trong JavaScript và Python thì không. Bài viết bằng JavaScript, và chính solution của exercise dùng Math.floor((lo + hi) / 2) mà không có câu nào giải thích vì sao ở đây vẫn an toàn - người học thấy bài vi phạm điều nó vừa dặn.",
+      "nguon": null,
+      "de_xuat": "Thêm 'với số nguyên 32 bit như int trong Java/C'; trong exercise dùng lo + ((hi - lo) >> 1) cho thống nhất hoặc ghi chú vì sao JS không tràn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Vì các nút của danh sách liên kết không nằm liền nhau trong bộ nhớ chính",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: việc các nút không liền nhau (nối bằng con trỏ) chính là lý do không tính được địa chỉ phần tử giữa trong O(1); người hiểu bài có thể bảo vệ nó như nguyên nhân gốc của phương án đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một sai lầm rõ hơn, ví dụ 'Vì danh sách liên kết không so sánh được hai phần tử với nhau'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].data[3].values",
+      "quote": "65536",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ cột trục tuyến tính: cột tìm nhị phân (4-16) và mọi cột ở n = 16, 256 đều vô hình bên cạnh 65.536. Ngoài ra số vòng xấu nhất thật của vòng lặp là ⌊log2 n⌋ + 1 (5, 9, 13, 17), không phải 4, 8, 12, 16 như nhãn 'Số bước xấu nhất'.",
+      "nguon": null,
+      "de_xuat": "Dùng biểu đồ đường số bước theo n với hai trục dễ so hoặc thêm câu trong caption; ghi 'khoảng' cho số bước nhị phân.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Sắp xếp tốn n nhân logarit n, còn duyệt một lượt chỉ tốn n.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý: practicePrompt hỏi lại đúng nội dung quiz[1], và câu này gần trùng nguyên văn với quiz[1].explanation và sections[6]; 'một triệu về hai mươi bước' xuất hiện ở callout, câu mở đầu, diagram, keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Đổi practicePrompt sang một tình huống khác (ví dụ tìm nhiều lần nhưng dữ liệu đổi liên tục).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.start.text",
+      "quote": "Mảng được sắp xếp theo tên sản phẩm, còn hàm tìm theo giá.",
+      "loai": "su-pham",
+      "vi_sao": "Kịch bản nói thẳng nguyên nhân ngay trong đề nên lựa chọn đầu không còn là chẩn đoán.",
+      "nguon": null,
+      "de_xuat": "Chỉ cho triệu chứng và để người học hỏi/kiểm tra thứ tự mảng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Điều kiện bắt buộc để dùng tìm kiếm nhị phân là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có code và exercise nhưng không câu quiz nào đọc mã/dự đoán/tìm lỗi (ví dụ lo = giua gây lặp vô hạn) - đúng chất liệu bài đã có.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: đưa vòng lặp có lo = giua trong rào ``` và hỏi với đầu vào nào nó không dừng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy bằng node: in 'thấy ở 388888' và '19 bước'; caption ghi 20 bước."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng mong đợi: trượt (2 -> 4; 8, 4, 9 -> 'lặp vô hạn'). Chỉ sửa lo = giua + 1 vẫn trượt ở 2 -> 4, nên phải hiểu cả biến thể vị trí đầu."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Tìm kiếm nhị phân là thuật toán được cài sai nhiều nhất trong số các thuật toán cơ bản - có nguồn nào so sánh như vậy?",
+    "các nghiên cứu về mã thật cho thấy phần lớn bản tự cài có lỗi biên - nghiên cứu nào; có phải là thí nghiệm của Bentley trên lập trình viên chứ không phải mã thật?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập vị trí đầu tiên ghép đúng hai lỗi biên thật (lo = giua lặp vô hạn, dừng ở lần thấy đầu) nên không qua được bằng một sửa vặt.",
+  "giong_van": "Giọng gọn, heading 'Điều kiện, và cái bẫy đi kèm', 'Vì sao ai cũng cài sai' dẫn lập luận; nhiều câu lặp lại giữa thân bài, quiz explanation và practicePrompt."
+}

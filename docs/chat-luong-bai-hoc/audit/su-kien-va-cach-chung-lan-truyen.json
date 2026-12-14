@@ -1,0 +1,154 @@
+{
+  "slug": "su-kien-va-cach-chung-lan-truyen",
+  "id": 232,
+  "unit": "L018-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì hàm còn giữ tham chiếu tới phần tử sẽ ngăn bộ dọn rác thu hồi bộ nhớ",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá dạy một cơ chế sai. Bộ dọn rác của trình duyệt hiện đại là mark-and-sweep theo khả năng với tới từ gốc: hàm xử lý gắn trên phần tử chỉ được với tới qua chính phần tử đó, nên khi phần tử bị xoá và không còn biến JS nào trỏ tới thì cả phần tử lẫn hàm đều được thu hồi - vòng tham chiếu không cản. Rò rỉ chỉ xảy ra khi một thứ còn sống (biến toàn cục, mảng cache, hàm gắn trên window/document) giữ phần tử đã tách (detached DOM). Đây là lỗi kiểu IE6/7 được dạy như hiện hành.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu hỏi quanh trường hợp rò rỉ thật: hàm gắn trên window/document (hoặc một biến/mảng sống lâu) đóng gói tham chiếu tới phần tử đã xoá, nên phần tử không được thu hồi. Đáp án đúng nói 'còn một thứ đang sống trỏ tới phần tử', nhiễu có thể là 'hàm gắn trên chính phần tử giữ nó lại'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Xoá phần tử khỏi trang mà không gỡ hàm thì bộ dọn rác không thu hồi được",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định sai như trên, lặp lại ở keyTakeaways[4] ('Hàm xử lý không gỡ bỏ giữ tham chiếu tới phần tử đã xoá và gây rò rỉ bộ nhớ.') và quiz[4].explanation. Nó cũng mâu thuẫn với mô hình 'thu hồi thứ không còn ai trỏ tới' mà bài chuong-trinh-trong-bo-nho dạy.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: hàm gắn lên chính phần tử bị thu hồi cùng phần tử; rò rỉ xảy ra khi hàm gắn ở nơi sống lâu hơn (window, document, một bộ đếm giờ) và đóng gói phần tử, hoặc khi mã còn giữ phần tử trong biến/mảng. Uỷ quyền vẫn có lợi vì không phải đăng ký/gỡ theo từng dòng.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Mọi hàm xử lý trên đường đi đều chạy.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu trước tả cả pha đi xuống (capture) lẫn pha nổi lên, nên câu này đọc như hàm chạy ở cả hai chiều. Mặc định addEventListener chỉ chạy ở pha nổi bọt; hàm ở pha đi xuống chỉ chạy khi đăng ký với { capture: true }. diagram[0] 'Sự kiện đi từ gốc xuống phần tử đích' cũng không giải thích pha này dùng để làm gì.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'Theo mặc định hàm chỉ chạy ở chiều nổi lên; muốn bắt ở chiều đi xuống thì đăng ký với { capture: true }.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Sự kiện nổi từ phần tử đích lên từng tầng cha, và mọi hàm trên đường đều chạy.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát cho mọi sự kiện, nhưng một số sự kiện không nổi bọt (focus, blur, mouseenter, mouseleave, load). Uỷ quyền sự kiện với focus sẽ không chạy - đúng loại lỗi khó hiểu bài muốn giải thích. Bài không nêu giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Nêu giới hạn trong thân bài: không phải sự kiện nào cũng nổi bọt; với uỷ quyền focus dùng focusin/focusout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Lưu ý nó không dừng lan truyền - sự kiện vẫn nổi lên cha bình thường.",
+      "loai": "bien-tap",
+      "vi_sao": "Cả đoạn sections[6] lặp nguyên văn trong quiz[2].explanation; callout sections[4] lặp ý realWorldExample (nghìn dòng, nghìn hàm); lead gần trùng whyItMatters ('cách duy nhất trang biết người dùng vừa làm gì').",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải quiz[2] để thêm góc nhìn (vd. một ví dụ liên kết trong thẻ bấm được cần cả hai lệnh).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].title",
+      "quote": "Chúng làm hai việc hoàn toàn khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading ('Sự kiện lan truyền' là nhãn), và bảng mang tiêu đề 'hai việc' nhưng có bốn dòng: target/currentTarget không phải phương thức. Phần target/currentTarget - phân biệt 'sống còn' cho uỷ quyền - không có heading hay đoạn giải thích riêng.",
+      "nguon": null,
+      "de_xuat": "Tách target/currentTarget thành một heading-mệnh đề riêng (vd. 'Hàm ở cha cần biết con nào bị bấm') với một đoạn giải thích closest().",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Thuộc tính chỉ phần tử thật sự được bấm khác thuộc tính chỉ nơi đăng ký hàm ở điểm nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có code và exercise nhưng không câu nào đọc mã/dự đoán đầu ra; câu hỏi gọi tên bằng cụm diễn giải dài thay vì target/currentTarget mà conceptTable đã dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm câu dự đoán thứ tự in khi bấm nút lồng trong li có stopPropagation, đặt mã trong rào ```; dùng tên target/currentTarget trong câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].caption",
+      "quote": "Một hàm xử lý ở phần tử cha cho cả danh sách",
+      "loai": "ma",
+      "vi_sao": "Không ghi đầu ra của console.log; caption tả lại mã thay vì nói vì sao cần closest() (bấm vào span bên trong li thì e.target là span). Đã chạy dưới jsdom: bấm span trong li data-id=1 in 'Chọn: 1'.",
+      "nguon": null,
+      "de_xuat": "Ghi '// → Chọn: 1 khi bấm vào chữ bên trong dòng 1' và để caption nói lý do của closest().",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Sự kiện là cách duy nhất trang biết người dùng vừa làm gì",
+      "loai": "bien-tap",
+      "vi_sao": "Phóng đại: trang cũng có thể đọc trạng thái (giá trị ô nhập, vị trí cuộn) mà không qua sự kiện.",
+      "nguon": null,
+      "de_xuat": "Đổi 'cách duy nhất' thành 'cách chính'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "nghìn hàm nằm trong bộ nhớ",
+      "loai": "bien-tap",
+      "vi_sao": "Có thể đăng ký cùng một hàm cho nghìn dòng; chi phí là nghìn lần đăng ký chứ không nhất thiết nghìn hàm.",
+      "nguon": null,
+      "de_xuat": "Viết 'nghìn lần đăng ký (thường là nghìn hàm nặc danh)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In body/ul#ds/li#d2 rồi body/ul#ds/li#d2/button.xoa - sai chiều và không dừng, trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'li#d2\\nul#ds\\nbody\\n---\\nbutton.xoa', khớp expectedOutput; phải sửa cả chiều đi lẫn điều kiện dừng."
+    },
+    {
+      "where": "sections[9] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy dưới jsdom: bấm span trong li data-id=1 in 'Chọn: 1'; listener submit gọi preventDefault không lỗi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chuong-trinh-trong-bo-nho",
+      "noi_dung": "Bài kia dạy bộ dọn rác thu hồi vùng nhớ không còn ai trỏ tới (từ biến sống); bài này nói phần tử đã xoá không được thu hồi chỉ vì hàm gắn trên chính nó trỏ ngược lại, trái với mô hình đó."
+    }
+  ],
+  "diem_manh": "Cơ chế nổi bọt được dẫn từ triệu chứng thật (hộp thoại đóng khi bấm nút bên trong) tới uỷ quyền sự kiện, và bài tập mô phỏng đường nổi lên kèm điểm dừng bám đúng cơ chế.",
+  "giong_van": "Giọng rõ, câu ngắn, có bảng thuật ngữ giữ tên tiếng Anh; nhưng chỉ hai heading và nhiều đoạn lặp nguyên văn sang lời giải quiz."
+}

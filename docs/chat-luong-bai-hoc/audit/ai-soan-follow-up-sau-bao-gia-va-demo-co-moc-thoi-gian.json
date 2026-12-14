@@ -1,0 +1,97 @@
+{
+  "slug": "ai-soan-follow-up-sau-bao-gia-va-demo-co-moc-thoi-gian",
+  "id": 1847,
+  "unit": "L079-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].segments[0].text",
+      "quote": "xem bản demo hôm thứ Ba",
+      "loai": "dap-an",
+      "vi_sao": "Đề bài nói ghi chú buổi demo 'chỉ có' bốn ý, không có ngày; 'hôm thứ Ba' và lời 'em gửi anh bảng thời gian dự kiến ở dưới ạ' (sections[6].segments[1], tin không có bảng nào ở dưới) cũng là chi tiết AI tự thêm nhưng không được đánh dấu lỗi. SpotErrorLab chỉ cho phép một đánh dấu thừa (falseFlags <= 1), nên người học soát kỹ đúng như bài dạy, đánh dấu cả hai đoạn này, sẽ bị chấm trượt.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm ngày demo và việc đã hứa gửi bảng thời gian vào ghi chú trong task, hoặc gỡ hai chi tiết đó khỏi segment.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Gửi thêm một tin nhắc ngay trước buổi họp của khách",
+      "loai": "quiz",
+      "vi_sao": "Gửi một tin ngắn kèm tài liệu để khách mang vào buổi họp ngân sách là cách làm được nhiều người bán hàng bảo vệ, và chính aiLab của bài coi câu 'nếu anh cần thêm thông tin cho buổi đó, anh cứ nhắn em' là đoạn đúng. Phương án nhiễu này vì vậy đúng một phần; lời giải bác nó bằng 'làm phiền lúc khách bận nhất' mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm rõ hơn, ví dụ 'Gửi tin hỏi anh đã quyết chưa vào đúng sáng hôm họp', hoặc nói rõ trong lời giải ranh giới giữa tin nhắc suông và tin gửi tài liệu trước buổi họp.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Tin thứ nhất, khoảng ngày thứ ba",
+      "loai": "bien-tap",
+      "vi_sao": "Lịch ngày 3/7/14 được nhắc lại gần như nguyên văn ở explanation, diagram, paragraph sections[3], flow sections[4] ngay sau đó, feynman, keyTakeaways[0] và application; paragraph và flow đứng liền nhau nói cùng một thứ.",
+      "nguon": null,
+      "de_xuat": "Để flow giữ lịch từng bước, còn paragraph sections[3] chuyển sang giải thích vì sao: khoảng cách giãn dần, mỗi tin phải có lý do để mở, vì sao có tin đóng chuỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Nhiều khách trả lời chính ở tin này.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: vì sao khoảng cách giãn dần, vì sao tin 'đóng nhẹ nhàng' lại hay được trả lời, vì sao một giá trị mới làm khách mở tin. Câu này đưa ra như sự thật mà không có lý do hay nguồn.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph một đoạn cơ chế: tin đóng chuỗi gỡ áp lực và cho khách một câu trả lời dễ ('chưa cần'), nên khách đang im lặng vì ngại từ chối sẽ trả lời; ghi rõ đây là kinh nghiệm, không phải số liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Chờ hai tuần thì khách đã quên và quyết định sang nhà cung cấp khác.",
+      "loai": "bien-tap",
+      "vi_sao": "Một khả năng được viết như hệ quả chắc chắn, mâu thuẫn nhẹ với tinh thần bài (lịch theo mốc của khách, có khách cần lâu hơn).",
+      "nguon": null,
+      "de_xuat": "Viết 'thì khách dễ đã quên hoặc đã chọn nhà cung cấp khác'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "có thể vi phạm sự tin cậy",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm từ không tự nhiên trong tiếng Việt ('vi phạm sự tin cậy').",
+      "nguon": null,
+      "de_xuat": "Viết 'làm mất lòng tin của khách'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] aiLab spotError",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đối chiếu quy tắc chấm trong components/lesson-blocks/AiLabBlock.tsx: caught === số lỗi và falseFlags <= 1."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nhiều khách trả lời chính ở tin này. — có nguồn/dữ liệu nào cho thấy tin đóng chuỗi (breakup email) có tỷ lệ phản hồi cao hơn không, hay chỉ là kinh nghiệm bán hàng?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập soát bản nháp AI (ưu đãi bịa, 'đã đồng ý', con số 50 xưởng) là đúng loại lỗi người bán hàng gặp thật, và tình huống dạy lịch nhắc theo mốc của khách.",
+  "giong_van": "Câu ngắn, giọng tự nhiên, ví dụ cụ thể; phần dạy chủ yếu là mô tả lịch, lặp lại ở nhiều trường, ít giải thích vì sao."
+}

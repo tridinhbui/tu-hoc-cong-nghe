@@ -1,0 +1,106 @@
+{
+  "slug": "mini-du-an-so-tay-cau-mau-da-ngon-ngu",
+  "id": 2109,
+  "unit": "L092-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].responses[1]",
+      "quote": "Bản dịch: (câu đúng hướng nhưng thêm 'mời quý khách dùng bữa tại nhà hàng chúng tôi với ưu đãi đặc biệt')",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi này chỉ requires [\"source\"], nên AiLabBlock chọn nó cho cả tổ hợp source tốt + rule tốt + check kém (đã mô phỏng đủ 8 tổ hợp bằng đúng logic responses.find của AiLabBlock.tsx). Người học đã chọn 'Dịch sát nghĩa, giữ nguyên hướng trái/phải và số mét, không thêm ý' mà vẫn thấy AI tự thêm ưu đãi - phản hồi đổ lỗi cho yêu cầu dịch trong khi chỗ sai thật là bước kiểm, dạy sai quan hệ nhân quả ở chính khối thực hành đầu tiên (khối người học thấy).",
+      "nguon": null,
+      "de_xuat": "Đổi responses[1] thành requires [\"source\",\"rule\"] với văn bản về việc chép thẳng bản chưa kiểm (ví dụ một từ lễ phép bị sai mà không ai thấy), và thêm một phản hồi requires [\"source\"] riêng cho trường hợp rule kém (thêm lời mời/ưu đãi).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Dịch ngược bắt lỗi nghĩa, nhưng lỗi giọng và độ lễ phép cần người bản ngữ",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài (callout, keyTakeaways) khẳng định gọn 'Dịch ngược bắt lỗi nghĩa' như một bảo đảm. Thực tế dịch ngược bằng cùng một mô hình có thể che lỗi: từ đa nghĩa dịch sai vẫn dịch ngược về đúng từ gốc, hoặc mô hình 'sửa giúp' khi dịch ngược. Bài cùng chủ đề ở Chặng 49 nói đúng hơn: dịch ngược bắt được lỗi đổi nghĩa rõ ràng. Ngoài ra đáp án đúng dùng 'người bản ngữ' trong khi toàn bài nói 'người biết ngoại ngữ' và callout gợi ý cả 'khách quen biết ngôn ngữ đó'.",
+      "nguon": null,
+      "de_xuat": "Viết 'dịch ngược bắt phần lớn lỗi nghĩa rõ ràng, nhất là số, giờ, hướng' và nêu một ví dụ nó bỏ sót; thống nhất cách gọi người kiểm trong đáp án với thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Mở cuộc trò chuyện mới, dán bản dịch, dịch về tiếng Việt, so với ý gốc.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không nói vì sao phải mở lượt mới (trong cùng cuộc trò chuyện mô hình còn thấy câu gốc nên dịch ngược sẽ 'khớp' giả), cũng không nói vì sao mỗi lần nhờ AI dịch lại ra một bản khác. Đây là hai 'vì sao' làm nên giá trị của quy trình.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text hoặc steps[2].detail bằng hai câu giải thích: mô hình sinh mỗi lần một bản khác nhau, và lượt mới để mô hình không nhìn thấy câu gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items",
+      "quote": "Bước 1 - Chọn mười câu quầy nói nhiều nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại gần nguyên văn flow sections[4], diagram và keyTakeaways; cùng quy trình bốn-năm bước xuất hiện ít nhất năm lần (diagram, flow, list, summary.formula, keyTakeaways). Khối list lại đứng liền closing - hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list thành paragraph mang phần còn thiếu (một mẫu sổ tay vài câu thật, cách ghi câu cần kiểm), hoặc một callout 'Sai lầm thường gặp'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: mỗi người dịch một kiểu",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần còn lại là chuỗi flow → aiLab → comparison → callout → scenario → list → closing không có mạch lập luận đọc được qua heading. Đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Đổi các khối lặp ý thành heading-mệnh đề/paragraph (ví dụ 'Dịch ngược bắt số và giờ, không bắt được giọng'), không chèn thêm khối trước aiLab/scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0]",
+      "quote": "Bản dịch: (câu giữ đúng 'rẽ trái', '100 mét', 'bên phải').",
+      "loai": "su-pham",
+      "vi_sao": "Bài là 'mini-dự án' nhưng không có lấy một câu mẫu thật trong sổ tay, một bản dịch thật hay một ví dụ dịch ngược bắt được lỗi; phản hồi AI chỉ là chỗ giữ chỗ trong ngoặc. Người học không thấy sản phẩm đầu ra trông thế nào.",
+      "nguon": null,
+      "de_xuat": "Đưa một bản dịch tiếng Anh thật cho câu chỉ đường và một ví dụ câu xin lỗi trước/sau khi người kiểm sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Những câu hay lặp lại nhất trong ngày: chào, giờ nhận phòng, chỉ đường, xin lỗi",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài nhất và chép nguyên cụm liệt kê của bài; ba nhiễu (câu khó nhất, câu quảng cáo, câu dài trang trọng) đều loại được bằng lẽ thường. Cả bộ quiz chủ yếu hỏi lẽ thường, vài nhiễu gần vô nghĩa ('Trong đầu người giỏi nhất ca, không cần ghi lại', 'Dùng thật nhiều cử chỉ để khỏi phụ thuộc vào câu nói').",
+      "nguon": null,
+      "de_xuat": "Rút đáp án còn 'Những câu lặp lại nhiều nhất trong ngày' hoặc kéo dài một nhiễu; thay các nhiễu hiển nhiên bằng sai lầm thật (ví dụ 'dịch ngược khớp là đủ để in', 'dịch cả câu có giờ sang cách nói chiều nay').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Mỗi ngày quầy lặp lại những câu giống nhau",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead (\"Mỗi ca ở quầy lặp lại những câu quen thuộc, và mỗi nhân viên nói một kiểu\") nói cùng một ý; comparison sections[6] lại nhắc lại paragraph sections[3] về 'mỗi lần một bản hơi khác'.",
+      "nguon": null,
+      "de_xuat": "Để lead nêu câu hỏi bài sẽ trả lời; comparison thay bằng nội dung mới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[5] aiLab.responses", "ket_qua": "lech", "ghi_chu": "Mô phỏng 8 tổ hợp bằng logic responses.find của components/lesson-blocks/AiLabBlock.tsx: source+rule tốt, check kém vẫn ra phản hồi 'AI thêm ưu đãi'. Bài không có khối code/exercise nào."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống quầy lễ tân cụ thể, scenario hai lớp kiểm (dịch ngược rồi người đọc) phân nhánh hợp lý và dạy đúng giới hạn của dịch ngược về giọng và lễ phép.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài lặp cùng một quy trình ở năm chỗ và chỉ có một heading nên đọc như danh sách việc hơn là lời giải thích."
+}

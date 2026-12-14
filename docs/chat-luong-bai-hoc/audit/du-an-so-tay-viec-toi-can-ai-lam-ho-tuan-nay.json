@@ -1,0 +1,122 @@
+{
+  "slug": "du-an-so-tay-viec-toi-can-ai-lam-ho-tuan-nay",
+  "id": 2404,
+  "unit": "L122-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.s2.choices[0].label",
+      "quote": "Ghi 15 phút so với số phút cũ trên cùng một câu hỏi, rồi quyết định có dùng tiếp không",
+      "loai": "su-pham",
+      "vi_sao": "Mốc trong sổ là 120 phút mỗi TUẦN cho cả việc, còn 15 phút là cho một câu hỏi hôm nay; sổ không ghi số phút mỗi câu nên lựa chọn 'good' dựa vào một mốc mà bài không dạy lập. Đem 15 phút so với 120 phút chính là ra con số ~90% (1 - 15/120 = 87,5%) mà nhánh bad_claim chê.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ đơn vị: sổ ghi số câu và phút mỗi câu, hoặc so số phút cả tuần sau một tuần dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s1.text",
+      "quote": "Công cụ tóm tắt mới vừa được giới thiệu",
+      "loai": "su-pham",
+      "vi_sao": "Công cụ là công cụ tóm tắt nhưng nút s2 dùng nó để viết nháp trả lời thắc mắc nghỉ phép - một việc soạn thư, không phải tóm tắt. Tình huống tự mâu thuẫn với chính nguyên tắc 'công cụ phải khớp việc trong sổ'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'trợ lý viết nháp mới' hoặc chọn việc tóm tắt trong sổ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].responses[0].text",
+      "quote": "3. Tổng hợp đánh giá - 150 phút - có dữ liệu nhạy cảm - che thông tin trước khi thử.",
+      "loai": "su-pham",
+      "vi_sao": "Prompt 'tốt' đòi 'bảng năm dòng: việc, phút, nhãn, thứ hạng, một câu lý do', nhưng phản hồi được thưởng chỉ có 3 dòng, không phải bảng, bỏ hẳn 'đặt lịch phỏng vấn' và 'báo cáo tuần'. Khối dạy rằng khuôn đầu ra rõ thì được kết quả đúng khuôn, rồi cho xem kết quả không đúng khuôn mà không nhận xét.",
+      "nguon": null,
+      "de_xuat": "Viết đủ năm dòng theo khuôn, hoặc thêm chú thích chỉ ra AI bỏ hai dòng và người học cần kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Họp giao ban nhiều phút nhất nhưng AI không họp thay bạn.",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu nói 'có thể nhờ AI ghi chép thay', không nói AI họp thay; lời giải bác một điều nhiễu không nói. Lý do thật - thời gian ngồi họp không giảm, phần ghi chép đã là việc 'viết biên bản' riêng - không được nêu.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: AI ghi chép không làm 200 phút ngồi họp ngắn đi; phần tiết kiệm được nằm ở 'viết biên bản', đã có trong đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Sổ tay gồm những gì",
+      "loai": "bien-tap",
+      "vi_sao": "Heading duy nhất của bài là một nhãn, không phải mệnh đề; flow, callout, aiLab, scenario không có heading nối nên không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề và thêm heading trước flow, vd. 'Nhãn quyết định việc nào thử trước'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "việc chữ có khuôn là chỗ AI giỏi và dễ kiểm, nên thử trước",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không giải thích vì sao việc có khuôn, lặp lại thì AI làm tốt và kiểm được bằng mắt, cũng không nói giới hạn của số phút ước lượng (ước lượng trước và sau dễ lệch theo kỳ vọng).",
+      "nguon": null,
+      "de_xuat": "Thêm hai câu: khuôn lặp lại cho bạn đáp án mẫu để so, còn việc mới mỗi lần thì không có gì để kiểm; ước lượng sau khi thử dễ thiên về kỳ vọng nên ghi giờ thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Việc quan trọng nhất trong tuần vì đó là chỗ cần AI giúp nhiều nhất, dù lỗi sẽ tốn kém",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu tự tố cáo bằng vế 'dù lỗi sẽ tốn kém'; câu quiz[2] là phép nhân một bước. Bộ quiz kiểm nhận biết hơn là phán đoán.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế tự bác; thêm câu cân hai tiêu chí (phút nhiều nhưng nhạy cảm so với phút vừa nhưng có khuôn).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Bạn so số phút mới với số phút đã ghi cho đúng việc đó",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dài nhất (54 so với 39-43 ký tự), mẹo độ dài.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng sai lầm thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python: 30% của 120/70/60 = 36/21/18, khớp các phương án."
+    },
+    {
+      "where": "sections[8].nodes.s2",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "15/120 = 12,5%, tức 'tiết kiệm' 87,5% nếu so nhầm đơn vị; dùng làm căn cứ cho phát hiện tình huống."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Dự án nhỏ làm được ngay, có số phút cụ thể và nhãn ba loại giúp quyết định việc nào thử trước.",
+  "giong_van": "Câu ngắn, tự nhiên và gần việc văn phòng, nhưng heading kiểu nhãn và cơ chế chỉ được nêu thay vì giải thích."
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "loi-tu-du-lieu-ban-nhap-vao-khong-phai-tu-cong-cu",
+  "id": 2576,
+  "unit": "L139-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.bad_delete.text",
+      "quote": "nên bây giờ lệch theo hướng ngược lại so với sổ",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo chính kịch bản, đơn 12 triệu ở dòng 'Bình Dương ' là phần đang KHÔNG được cộng nên tổng mới thấp hơn sổ 12 triệu. Xoá dòng đó thì tổng vẫn thấp hơn sổ đúng 12 triệu, cùng chiều; xoá một dòng không bao giờ làm tổng vượt sổ. Câu phản hồi dạy một suy luận sai về hệ quả của việc xoá dữ liệu. Thêm nữa, dấu cách thừa ở cột thành phố chỉ làm 'tổng doanh thu tháng' thấp đi khi tổng được cộng từ một danh sách thành phố cố định (kiểu SUMIF theo từng tên); nếu cộng cả cột số tiền thì tổng không đổi, mà kịch bản không nói điều kiện này.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Tổng vẫn thấp hơn sổ 12 triệu, và giờ đơn hàng thật cũng mất khỏi dữ liệu nên không còn cách đối chiếu.' Ở s1 nói rõ bảng tổng cộng theo danh sách thành phố.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Đổi định dạng hoặc làm sạch rồi cộng lại là cách xử lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong Excel và Google Sheets, đổi định dạng ô từ Văn bản sang Số không chuyển các giá trị đã nhập dạng chữ thành số; phải nhập lại, dùng VALUE/Convert to Number hoặc làm sạch. Tương tự practicePrompt và sections[4].items[2] ('chọn một kiểu cho cả cột') gợi ý đổi định dạng hiển thị là đủ, trong khi ngày dạng chữ vẫn là chữ. Người học làm theo sẽ thấy tổng vẫn 0.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: đổi định dạng hiển thị không đổi kiểu dữ liệu; phải chuyển giá trị chữ thành số/ngày (VALUE, DATEVALUE, Text to Columns) rồi mới cộng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].explanation",
+      "quote": "ba giá trị còn lại cộng đúng 1,5 + 20 + 3000 + 2500,5 = 5522,0",
+      "loai": "bien-tap",
+      "vi_sao": "Phép cộng có bốn số hợp lệ (1,5; 20; 3000; 2500,5), không phải ba; con số 5522,0 thì đúng (đã chạy).",
+      "nguon": null,
+      "de_xuat": "Đổi 'ba giá trị còn lại' thành 'bốn giá trị hợp lệ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Dấu cách thừa ở đầu hoặc cuối chữ. Số lưu dạng chữ nên không cộng được. Ngày tháng lẫn hai định dạng. Dòng trống hoặc dòng trùng.",
+      "loai": "bien-tap",
+      "vi_sao": "Đoạn văn duy nhất của bài chỉ liệt kê đúng bốn thủ phạm mà khối list ngay sau lặp lại; không có đoạn nào giải thích cơ chế (công cụ so chuỗi theo từng ký tự, kiểu dữ liệu chữ khác số) trong thân bài — cơ chế nằm rải ở explanation của quiz.",
+      "nguon": null,
+      "de_xuat": "Thay đoạn này bằng phần giải thích vì sao mỗi thủ phạm vô hình mà vẫn làm lệch phép gom/cộng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn thủ phạm quen mặt",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading, đều là nhãn; trực giác nằm trong feynman (khối gập 'Học sâu hơn'), còn bài tập Python là khối thực hành thứ ba nên cũng bị gập. Phần người học thấy chủ yếu là list, flow, comparison.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề dẫn lập luận, đưa trực giác thủ kho vào paragraph hiển thị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Hà Nội là tên quá dài nên công cụ chỉ đọc được một phần",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3), cùng loại với 'Bảng bị đầy', 'Công cụ không biết phép cộng khi gặp số lớn hơn một triệu', 'Xoá hết cột khu vực'; bị loại ngay nên câu hỏi gần như còn hai phương án. Bài có mã mà không có câu đọc mã/dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật: chữ hoa/thường, khoảng trắng không ngắt (CHAR(160)) mà TRIM không cắt, thêm một câu dự đoán đầu ra của float('3.000').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "Công cụ làm đúng theo dữ liệu nó nhận: dữ liệu lệch thì kết quả lệch.",
+      "loai": "bien-tap",
+      "vi_sao": "closing lặp gần nguyên văn ('Công cụ làm đúng theo dữ liệu nó nhận: kiểm dữ liệu trước.'); whyItMatters, keyTakeaways[0], summary.keyIdea cùng nói 'nghi dữ liệu trước' mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới, ví dụ vì sao thứ hay đổi nhất là thứ nên kiểm trước.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "là hai chuỗi chữ khác nhau vì kích thước khác",
+      "loai": "bien-tap",
+      "vi_sao": "'Kích thước' dùng không tự nhiên; ý là khác nhau một ký tự (độ dài khác).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'vì chuỗi sau có thêm một ký tự dấu cách'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 'Tong: 23.0' và loại ['1,5','','N/A','2.500,5'] — trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[11].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng expectedOutput 'Tong: 5522.0 / Bi loai: ['', 'N/A']'. Đổi thứ tự replace (phẩy trước) ra 28040.0, chỉ đổi phẩy ra 24.5 — không qua bằng sửa vặt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python về cách viết số kiểu Việt Nam thất bại-trước-thành-công thật, và lời giải nêu đúng giới hạn của quy tắc khi cột lẫn hai kiểu viết.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ đời thường gần gũi; nhưng heading là nhãn và thân bài thiên về liệt kê."
+}

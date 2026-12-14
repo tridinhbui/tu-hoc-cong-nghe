@@ -1,0 +1,140 @@
+{
+  "slug": "co-tinh-nang-tach-trien-khai-khoi-phat-hanh",
+  "id": 1522,
+  "unit": "L068-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Lựa chọn “Giữ nguyên giá trị…” nghe hợp lý và nó nguy hiểm theo cách khó thấy",
+      "loai": "ky-thuat",
+      "vi_sao": "Giữ giá trị đọc được lần gần nhất (cache last-known-good) là hành vi mặc định phổ biến của SDK cờ tính năng phía máy chủ khi mất kết nối, và thường được khuyên dùng; còn 'trở về trạng thái cũ' với một cờ đã bật cho tất cả từ lâu sẽ tắt đột ngột một tính năng mọi người đang dùng. Bài dạy một quy tắc tuyệt đối cho một đánh đổi có hai chiều.",
+      "nguon": null,
+      "de_xuat": "Dạy đúng đánh đổi: có cache thì dùng giá trị cuối đã biết (kèm giới hạn tuổi), chưa từng đọc được thì dùng mặc định an toàn khai báo trong mã; mặc định an toàn của từng cờ do người tạo cờ chọn.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Cờ tính năng nên có giá trị mặc định thế nào khi không đọc được cấu hình?",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm giá trị mặc định khi không đọc được cấu hình chỉ xuất hiện ở sections[11].lines[0] (closing) và keyTakeaways[4]; thân bài không dạy, nhưng quiz chấm điểm nó.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào thân bài (vd. gộp vào sections[7] hoặc thêm sau scenario) cùng lý do, rồi để closing thêm góc nhìn khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba rủi ro kia đều thật và đều xử lý được bằng giá trị mặc định",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều là rủi ro thật của cờ tính năng, trong khi câu hỏi 'Rủi ro ít được nói tới' không loại được chúng; hơn nữa rủi ro tổ hợp là ý bài nhấn mạnh nhất, khó gọi là 'ít được nói tới'. Đây là nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Rủi ro nào không giảm được bằng kỹ thuật mà chỉ giảm khi số cờ giảm?', hoặc thay ba nhiễu bằng những nhận định sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì trạng thái của cờ cũ có thể xung đột với những cờ mới được thêm vào sau",
+      "loai": "quiz",
+      "vi_sao": "Xung đột giữa cờ cũ và cờ mới chính là rủi ro tương tác/tổ hợp mà explanation gọi là chi phí thật của cờ để lâu, nên nhiễu này đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. 'Vì cờ cũ làm tăng kích thước bản dựng đáng kể'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Không phải hiệu năng - đọc một cờ là chuyện rẻ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy cờ tính năng mà không cho thấy một cờ trông thế nào trong mã (một nhánh if, cờ được đánh giá theo người dùng ở đâu, trạng thái đến từ đâu); cơ chế 'bật trong vài giây' chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code ngắn (python) cho thấy kiểm cờ theo người dùng với giá trị mặc định, có caption nói vì sao; đặt sau exercise để không dịch vị trí khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Gộp chúng thì hoặc bạn dọn nhầm một cờ vận hành cần thiết",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này trùng nguyên văn quiz[2].explanation; sections[2] trùng explanation câu mở đầu; realWorldExample.description trùng ý và câu chữ với sections[7] và quiz[1].options[3].",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Cờ không có ngày hết hạn",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample không phải ví dụ thật: company là một khẩu hiệu, con số 'tám mươi cờ, bảy mươi đã bật' là giả định nhưng không ghi là minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Dùng một ví dụ có nguồn, hoặc ghi rõ 'tình huống minh hoạ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ hai là việc đúng cho cờ MỚI",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ nếu thứ tự đổi.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Đặt ngày hết hạn cho toàn bộ tám mươi cờ là việc đúng cho cờ MỚI…'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "loại nợ kỹ thuật sinh sôi nhanh nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định so sánh tuyệt đối không có căn cứ, lặp lại ở sections[0].text và realWorldExample.",
+      "nguon": null,
+      "de_xuat": "Viết 'một loại nợ kỹ thuật sinh sôi rất nhanh vì…'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Cờ tính năng: 5', 'Tổ hợp cần kiểm: 32', danh sách gỡ rỗng - trượt như mong muốn."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput: 3 cờ, 8 tổ hợp, thanh-toan-moi, giao-dien-toi."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "2^x và min(2^x, k*x) không ra NaN ở hai đầu; đường thứ hai là giả định, caption có ghi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Giữ nguyên giá trị đọc được lần gần nhất nghe hợp lý và nó nguy hiểm - mỗi máy chủ sẽ giữ một giá trị cũ khác nhau. — đối chiếu tài liệu SDK cờ tính năng phía máy chủ (hành vi khi mất kết nối, cache last-known-good) để xem khuyến nghị hiện hành."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập kiểm kê cờ, biểu đồ tổ hợp 2^x và tình huống dọn cờ dùng cùng một bộ năm cờ, nên ba khối nối thành một mạch.",
+  "giong_van": "Câu ngắn, rõ, có nối với bài trước bằng nội dung; nhiều câu chép nguyên văn giữa thân bài, quiz và realWorldExample."
+}

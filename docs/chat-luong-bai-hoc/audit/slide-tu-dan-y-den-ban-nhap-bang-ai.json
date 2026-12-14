@@ -1,0 +1,117 @@
+{
+  "slug": "slide-tu-dan-y-den-ban-nhap-bang-ai",
+  "id": 2326,
+  "unit": "L114-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].parts[1].options[1].text",
+      "quote": "Năm slide nội dung, mỗi slide một ý và một tiêu đề nói rõ ý đó.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dặn dàn ý sáu ý (openingQuestion, aiLab.task 'dàn ý sáu dòng') và 'mỗi slide một ý', rồi chấm đúng phương án năm slide; response tốt cũng chỉ liệt kê năm slide. Người học không được nói ý thứ sáu đi đâu (gộp, bỏ, hay để lời nói), trong khi realWorldExample lại ra sáu slide.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong feedback hoặc paragraph: khi dàn ý dài hơn số slide tính theo thời gian thì gộp hai ý gần nhau hoặc chuyển một ý vào lời nói; hoặc đổi dàn ý thành năm ý cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "AI đọc lại không có bảng gốc để so nên không phát hiện được số bịa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong chính quy trình bài dạy, người học đã dán bảng số cho AI trong cùng cuộc trò chuyện, nên AI có bảng gốc. Lý do thật khiến AI tự soát không đáng tin là mô hình có xu hướng xác nhận chính đầu ra của nó và không kiểm được một cách đáng tin cậy, không phải thiếu dữ liệu. Lý do sai gợi ra cách sửa sai: dán lại bảng rồi tin AI soát.",
+      "nguon": null,
+      "de_xuat": "Viết lại: AI soát chính bản nó viết thường xác nhận lại nó, kể cả khi bảng gốc nằm ngay trong cuộc trò chuyện; người đối chiếu phải là bạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Số AI tự thêm là số bịa: xoá hoặc thay bằng số thật.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: một tỷ lệ suy ra từ bảng (ví dụ % tăng khi bảng có doanh thu hai kỳ) không có nguyên văn trong bảng nhưng không phải số bịa. Quiz[2] cũng xếp 'AI tính tỷ lệ tăng' thành nhiễu mà không phân biệt số tự nghĩ ra với số tính từ dữ liệu bạn đưa.",
+      "nguon": null,
+      "de_xuat": "Nêu điều kiện: số không có trong bảng thì hoặc là bịa, hoặc là tính ra; tự tính lại từ bảng, khớp thì giữ, không tính ra được thì xoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Nên đưa gì cho AI để dựng khung slide?",
+      "loai": "quiz",
+      "vi_sao": "quiz[0] hỏi lại đúng openingQuestion với bốn phương án gần như giống hệt (thư mục dữ liệu, chỉ tên chủ đề, dàn ý + số đã kiểm, báo cáo năm ngoái). Người học vừa được giải thích đáp án ở câu mở đầu nên câu này không đo thêm gì; đáp án đúng còn là phương án ngắn hẳn (34 ký tự so với 60-70).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một câu áp dụng mới, ví dụ cho một yêu cầu gửi AI cụ thể và hỏi nó thiếu thành phần nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "12 slide (= 10 + 2, cộng thay vì chia)",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu 'cộng' và 'trừ' không phải sai lầm người học thật sự mắc khi chia thời gian cho slide; chính lời giải thừa nhận 'Cộng và trừ không có nghĩa gì ở đây'. Câu bốn phương án thành câu hai phương án (5 hay 20).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật: quên trừ slide mở đầu/kết (ví dụ 7 slide = tổng slide kể cả trang tiêu đề và trang hỏi đáp), hoặc tính 1 phút/slide theo cảm giác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết dàn ý, tính số slide theo số phút.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối closing (hai khối liệt kê liền nhau không có đoạn nối) và chỉ chép lại bốn bước của diagram. Bước ba của quy trình (đối chiếu số) không có heading nào; phần đó chỉ nằm trong callout và scenario, mà scenario là khối thực hành thứ hai nên bị gập vào 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph có heading mệnh đề cho bước ba, nói cách đối chiếu từng con số với bảng gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Chiều nay bạn có dàn ý trong đầu và sáng mai phải báo cáo 10 phút.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng câu mở whyItMatters ('Sáng mai bạn báo cáo 10 phút và chiều nay mới có dàn ý trong đầu'); ý 'bạn giữ dàn ý và số, AI dựng khung' còn lặp ở subtitle, summary.keyIdea, keyTakeaways[0], feynman.oneLiner và closing.",
+      "nguon": null,
+      "de_xuat": "Để lead nêu câu hỏi bài trả lời; closing thêm góc nhìn mới (vì sao AI có xu hướng lấp đầy chỗ trống).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Một slide đầy số trông chuyên nghiệp hơn một slide có chỗ trống, nên AI có xu hướng lấp đầy.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là chỗ duy nhất thân bài giải thích vì sao AI bịa số, và lý do nêu ra là thẩm mỹ chứ không phải cơ chế: mô hình sinh văn bản nghe hợp lý cho mọi chỗ trống của mẫu được yêu cầu, không phân biệt số có nguồn và số đoán. Thiếu cơ chế khiến T2 dừng ở mức nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nói cơ chế: yêu cầu '15 slide báo cáo doanh thu' tạo ra 15 chỗ cần số, mô hình điền số nghe hợp lý vì đó là kiểu văn bản nó đã thấy; dặn [cần bổ sung] là cách cho nó một lựa chọn khác ngoài đoán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính round(x/pace) trên x 5-60, pace 1-4: không NaN, 1 tới 60 slide; x=10, pace=2 ra 5 như quiz[1]. Kiểm lại phép tính quiz[1] (8, 20, 12, 5) và 600 giây / 15 slide = 40 giây trong aiLab: đều đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy tắc ghi [cần bổ sung] được dạy nhất quán qua aiLab, scenario và realWorldExample, và các phép tính số slide đều đúng.",
+  "giong_van": "Câu ngắn, tự nhiên, gần tình huống công sở; nhưng chỉ có một paragraph, ý chính lặp ở năm sáu trường và heading là nhãn bước."
+}

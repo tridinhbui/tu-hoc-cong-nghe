@@ -1,0 +1,134 @@
+{
+  "slug": "o-khoa-https-nghia-la-gi-va-khong-nghia-la-gi",
+  "id": 2585,
+  "unit": "L140-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].task",
+      "quote": "hai nhãn cuối của host, bỏ cổng và đường dẫn",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc 'miền gốc = hai nhãn cuối' sai với đuôi hai cấp rất phổ biến ở Việt Nam (.com.vn, .gov.vn, .edu.vn): đã chạy host.split('.').slice(-2) cho 'vietcombank.com.vn' và 'gia-mao.com.vn' đều ra 'com.vn'. Bài không báo giới hạn này, trong khi chính bài dạy kỹ năng đọc tên miền để nhận ra chủ trang.",
+      "nguon": null,
+      "de_xuat": "Nêu trong task/explanation: quy tắc chỉ đúng với các đuôi một cấp trong bài; tên miền thật như ...com.vn cần danh sách đuôi công cộng (public suffix list). Có thể thêm một địa chỉ .com.vn vào dữ liệu để người học thấy giới hạn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Trình duyệt hiện ổ khoá nghĩa là hai bước trên đã qua.",
+      "loai": "thoi-diem",
+      "vi_sao": "Toàn bài dạy người học tìm 'ổ khoá trên thanh địa chỉ'. Theo hiểu biết của tôi, Chrome từ khoảng bản 117 (2023) đã thay biểu tượng ổ khoá bằng biểu tượng trung tính (tune) — bài ma-hoa-duong-truyen trong kho cũng nói vậy. Người dùng Chrome năm 2026 sẽ không thấy ổ khoá; bài không nhắc điều này, cũng không nhắc nhãn 'Không bảo mật' mà trình duyệt hiện cho trang http.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: trình duyệt khác nhau hiển thị khác nhau (Chrome đã bỏ ổ khoá; trang http bị gắn 'Không bảo mật'); điều cần đọc vẫn là tên miền.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Khi trang đòi thông tin nhạy cảm, đọc tên miền từng chữ.",
+      "loai": "su-pham",
+      "vi_sao": "Kỹ năng then chốt — đọc tên miền thế nào để biết chủ thật (phần ngay trước '/' đầu tiên, đọc từ phải sang, mẹo 'ngan-hang-abc.vn.xac-minh.net' thuộc xac-minh.net) — chỉ xuất hiện trong exercise, mà exercise không phải khối thực hành đầu nên nằm trong mục gập 'Học sâu hơn'. Thân bài chỉ bảo 'đọc từng chữ', không dạy cách đọc; quiz cũng không có câu nào hỏi dạng tên miền nhái kiểu tên miền con.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph trong thân bài giải thích cách tìm tên miền gốc với một ví dụ tên miền con giả, và một câu quiz cho bốn địa chỉ hỏi cái nào thuộc ngân hàng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].text",
+      "quote": "Ổ khoá và chủ tên miền là hai câu hỏi khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Heading thứ hai đứng ngay trước exercise (bị gập vào 'Học sâu hơn') rồi tới closing, nên trên trang người học thấy một heading không có nội dung. Cả bài chỉ hai heading; dàn ý lập luận đọc từ heading rất mỏng.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph dưới heading này (không chèn khối trước exercise thì không đổi chỉ số khối thực hành — đặt paragraph sau exercise hoặc sửa nội dung heading cũ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Trang lừa đảo vẫn xin được ổ khoá cho tên miền riêng của nó.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu 'kẻ lừa đảo xin được khoá cho tên miền riêng' lặp ở explanation, sections[3], quiz[1], aiLab, exercise.explanation và keyTakeaways; summary.keyIdea gần trùng closing[0].",
+      "nguon": null,
+      "de_xuat": "Giữ một chỗ giải thích đầy đủ, các chỗ khác thêm góc nhìn (ví dụ chứng nhận miễn phí, cấp tự động trong vài phút).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.text",
+      "quote": "Dữ liệu đi giữa bạn và trang được mã hoá. Bạn đang kết nối đúng với trang giữ tên miền hiện trên thanh địa chỉ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bỏ sót tính toàn vẹn: HTTPS còn bảo đảm dữ liệu không bị sửa trên đường. Các bài https-va-chung-chi-so và ma-hoa-duong-truyen đều nêu 'không ai đọc hay sửa được'.",
+      "nguon": null,
+      "de_xuat": "Thêm 'và không bị sửa trên đường'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Trang chắc chắn là trang giả mạo nên xoá ngay khỏi máy",
+      "loai": "quiz",
+      "vi_sao": "'Xoá trang khỏi máy' là hành động vô nghĩa với một trang web, nên nhiễu bị loại ngay; cùng câu có thêm nhiễu 'chắc chắn đã bị hack' gần như trùng ý.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, ví dụ 'Nhập được, vì trang nội bộ chỉ người trong công ty mở được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "trang đúng là chủ của tên miền trên thanh địa chỉ",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chữ lệch nghĩa: trang không 'là chủ' tên miền; ý đúng là bạn đang kết nối với máy chủ của người kiểm soát tên miền đó.",
+      "nguon": null,
+      "de_xuat": "Sửa: 'bạn đang nói chuyện với đúng máy chủ của tên miền trên thanh địa chỉ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Đã chạy bằng node: in sai cột 'domain quen' ở dòng 2, 5, 6 nên trượt như mong đợi."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đã chạy bằng node: đầu ra khớp đúng từng ký tự expectedOutput."
+    },
+    {
+      "where": "sections[11] exercise.task",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử quy tắc hai nhãn cuối với 'vietcombank.com.vn' và 'gia-mao.com.vn': cả hai ra 'com.vn' — quy tắc không dùng được cho đuôi .com.vn."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Toàn bài dạy tìm 'ổ khoá trên thanh địa chỉ' — Chrome (và các trình duyệt khác) ở 2026-11 còn hiển thị biểu tượng ổ khoá không, hay đã thay bằng biểu tượng trung tính từ Chrome 117?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ma-hoa-duong-truyen",
+      "noi_dung": "Bài kia nói năm 2023 Chrome đã thay ổ khoá bằng biểu tượng trung tính; bài này dạy như thể ổ khoá vẫn luôn hiện trên thanh địa chỉ."
+    }
+  ],
+  "diem_manh": "Phân biệt rõ 'đường truyền kín' với 'chủ trang đáng tin' bằng flow có detail từng bước, phép so phong bì niêm phong và exercise tách hai cột mã hoá/tên miền quen.",
+  "giong_van": "Giọng tự nhiên, mở bằng tình huống thật, nhưng chỉ hai heading và heading thứ hai trơ trọi trước khối bị gập; ý 'kẻ lừa đảo cũng xin được khoá' lặp ở sáu chỗ."
+}

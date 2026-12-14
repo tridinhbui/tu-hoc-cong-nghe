@@ -1,0 +1,139 @@
+{
+  "slug": "da-kenh-do-hieu-qua-bai-viet-bang-so-nho",
+  "id": 2218,
+  "unit": "L103-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].steps[4].detail",
+      "quote": "so hai hoặc ba kỳ liên tiếp rồi mới kết luận",
+      "loai": "ky-thuat",
+      "vi_sao": "Bước cuối của flow dạy tìm nguyên nhân bằng cách đổi tiêu đề ở kỳ sau rồi so các kỳ liên tiếp. Cách so trước-sau này không khử được chính những yếu tố mà quiz[2].explanation của bài liệt kê (\"khác giờ gửi, khác chủ đề hoặc khác nhóm nhận\") - mỗi kỳ có chủ đề và sự kiện riêng. Bài thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian dạy đúng điều ngược lại: chia danh sách hai nửa ngẫu nhiên, gửi cùng lúc, và coi \"Gửi tiêu đề A tuần này, rồi tiêu đề B tuần sau và so hai tuần\" là sai lầm.",
+      "nguon": null,
+      "de_xuat": "Viết lại detail: \"Chia danh sách làm hai nửa ngẫu nhiên, gửi hai tiêu đề cùng lúc, rồi lặp lại vài kỳ để xem chênh lệch có lặp lại không\" - khớp bài thử hai tiêu đề.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.choices[0].label",
+      "quote": "Đề xuất thử hai kiểu tiêu đề trong hai tuần, giữ nguyên giờ gửi, rồi so",
+      "loai": "ky-thuat",
+      "vi_sao": "Đây là nhánh dẫn tới kết thúc \"good\", nên bài chấm là đúng một thiết kế thử nghiệm lần lượt hai tuần; chỉ giữ giờ gửi không loại được khác biệt chủ đề, sự kiện giữa hai tuần. Mâu thuẫn với bài thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành \"Đề xuất gửi hai tiêu đề cho hai nửa danh sách chia ngẫu nhiên, cùng lúc, trong hai tuần rồi so\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Một số ứng dụng thư tải trước hình ảnh nên lượt mở bị tính dù người nhận chưa đọc.",
+      "loai": "quiz",
+      "vi_sao": "Cơ chế lượt mở bị thổi cao (đếm bằng ảnh theo dõi, ứng dụng tải trước) không được dạy ở khối nào trong sections; chỉ có trong keyTakeaways và câu hỏi tự nêu tiền đề.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3]: lượt mở được đếm khi một ảnh ẩn trong thư được tải, và một số ứng dụng tự tải ảnh nên lượt mở cao hơn số người đọc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Phép chia ngược cho số không có nghĩa.",
+      "loai": "quiz",
+      "vi_sao": "Không phương án nào là phép chia ngược; phương án 90% là \"90 ÷ 100, lấy nhầm số người mở làm phần trăm\" và lời giải không nói gì về nó. Lời giải được viết cho một bộ phương án khác.",
+      "nguon": null,
+      "de_xuat": "Thay câu đó bằng: \"90% là đọc số người mở như một tỷ lệ, quên chia cho tổng.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Dùng bảng tính: mở ÷ gửi, bấm ÷ mở.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài gọi bấm ÷ mở là \"tỷ lệ bấm\", trong khi công cụ email thường gọi tỷ lệ này là click-to-open rate (CTOR) và để \"click rate\"/CTR là bấm ÷ số thư đã gửi tới. summary.formula có nhắc chọn mẫu số, nhưng không đưa thuật ngữ gốc, nên người học dễ so con số mình tính với ô \"click rate\" trên bảng điều khiển và thấy lệch.",
+      "nguon": null,
+      "de_xuat": "Giữ thuật ngữ Anh: \"tỷ lệ bấm trên người mở (click-to-open rate, CTOR) khác tỷ lệ bấm trên người nhận (click rate)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[0]",
+      "quote": "Bước 1 - Lấy số gửi, mở, bấm và ghi cả số người của mỗi nhóm.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước lặp lại flow sections[5] và diagram, đứng sát closing thành hai khối liệt kê liền nhau; bài chỉ có một heading và một paragraph.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph giải thích vì sao nhóm nhỏ dao động (một người ở nhóm 12 người là hơn 8 điểm phần trăm) - hiện ý này chỉ có trong lời giải quiz[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Số liệu người nhận là dữ liệu nội bộ, hỏi IT xem công cụ nào được dán vào.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu về quyền dán dữ liệu bị ghép vào cuối callout về hỏi người đọc, không liên quan tới nhãn callout.",
+      "nguon": null,
+      "de_xuat": "Chuyển câu này vào flow bước 3 (nơi dán bảng cho AI).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Bảng tính tính chính xác, còn AI dự đoán chữ và có thể lệch số",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với chat thuần, nhưng nhiều trợ lý AI hiện chạy mã để tính; không nói giới hạn này thì người học có thể cho rằng mọi con số AI đưa đều đoán. Mức chấp nhận được cho chặng này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào lời giải: \"trừ khi công cụ chạy phép tính bằng mã và cho bạn xem công thức\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "openingOptions, quiz[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "60 ÷ 240 = 25%; 240 ÷ 60 = 4; 100 − 60 = 40 - các phép tính trong phương án đều ra đúng số ghi."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "18 ÷ 90 = 20%, 18 ÷ 300 = 6%, 90 ÷ 300 = 30%, 90 ÷ 100 = 90% - khớp."
+    },
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "6/12 = 50%, 4/12 ≈ 33%, tỷ số 1,5 (\"gấp rưỡi\"); một người = 8,3 điểm phần trăm."
+    },
+    {
+      "where": "sections[9].nodes.s1",
+      "ket_qua": "khop",
+      "ghi_chu": "25% → 30% trên 240 người: z ≈ 1,23, không có ý nghĩa thống kê - khớp lời khuyên \"cần thêm vài tuần\"."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Một số ứng dụng thư tải trước hình ảnh nên lượt mở bị tính dù người nhận chưa đọc - tính năng tải trước ảnh (ví dụ bảo vệ quyền riêng tư của Apple Mail) còn hoạt động như vậy ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian",
+      "noi_dung": "Bài kia coi \"gửi tiêu đề A tuần này, B tuần sau rồi so\" là sai và dạy chia hai nửa ngẫu nhiên gửi cùng lúc; bài này (flow bước 5 và nhánh good của scenario) dạy so các kỳ liên tiếp."
+    }
+  ],
+  "diem_manh": "Tách rõ \"số cho thấy gì\" với \"điều chỉ là giả thuyết\", và mọi phương án nhiễu số đều mang phép tính tạo ra nó.",
+  "giong_van": "Câu ngắn, ví dụ quán ăn dễ hiểu; nhưng chỉ một heading, list cuối lặp flow, và ý nhóm nhỏ dao động chỉ được giải thích trong lời giải quiz."
+}

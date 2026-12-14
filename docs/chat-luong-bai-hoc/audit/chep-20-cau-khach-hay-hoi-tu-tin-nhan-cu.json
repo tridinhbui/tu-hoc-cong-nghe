@@ -1,0 +1,121 @@
+{
+  "slug": "chep-20-cau-khach-hay-hoi-tu-tin-nhan-cu",
+  "id": 2600,
+  "unit": "L142-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Viết câu trả lời chuẩn cho 5 câu lặp lại nhiều nhất",
+      "loai": "quiz",
+      "vi_sao": "Đáp án khoá nói bước tiếp theo sau danh sách 20 câu là viết câu trả lời chuẩn, trong khi closing của chính bài nói bài sau là xếp câu hỏi vào ba ngăn, và bài 2601 chốt 'Chia ba ngăn trước khi viết một dòng câu trả lời.' Người học đọc tiếp bài sau sẽ thấy thứ tự ngược với đáp án vừa được chấm đúng; con số '5 câu' cũng không được thân bài dạy, chỉ có ở keyTakeaways và lời giải.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Xếp các câu vào ba ngăn: bot trả lời được, cần người, không nên trả lời' (khớp bài sau), hoặc viết rõ trong thân bài vì sao viết 5 câu trả lời trước rồi mới phân ngăn; practicePrompt cũng cần sửa theo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7]",
+      "quote": "Bước 1 - Lấy khoảng 100 tin gần nhất của khách, chép ra một tệp.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước đứng ngay trước khối flow năm bước nói lại đúng các bước đó (lấy tin, xoá thông tin cá nhân, gom, giữ 20 câu, đọc lại); aiLab và scenario phía sau lặp lần thứ ba, thứ tư. Cỡ mẫu cũng lệch giữa các chỗ: '100 tin gần nhất', 'khoảng một tuần', 'tin nhắn một tháng' (realWorldExample), '7 ngày... 10 câu' (application).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói vì sao chọn một tuần/100 tin (đủ để thấy câu lặp, nhưng lệch nếu tuần đó có khuyến mãi); thống nhất cỡ mẫu và số câu giữa các trường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Bạn chỉ cần ba việc: lấy khoảng một tuần tin nhắn, xoá thông tin cá nhân, rồi gom những câu cùng một ý lại và đếm.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu thành bước, không có giới hạn: không nói vì sao cắt ở 20, mẫu một tuần có thể lệch theo mùa hoặc đợt khuyến mãi, câu khách hỏi qua điện thoại hay tại quầy không có trong tin nhắn, và đếm bằng ô tìm kiếm (callout) bỏ sót các cách diễn đạt khác của cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn về giới hạn của mẫu và vì sao danh sách cắt theo tần suất (phần đầu chiếm phần lớn tin, phần đuôi để người trả lời).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].steps[1].detail",
+      "quote": "Thay tên bằng 'khách', xoá số điện thoại và địa chỉ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Xoá tên, số điện thoại, địa chỉ được trình bày như đủ để dán tin vào công cụ AI; trong tin nhắn shop thường còn mã đơn, số tài khoản, ảnh chụp đơn, biển số, tên người nhận trong nội dung tin. Đơn giản hoá không báo trước giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: rà cả mã đơn, số tài khoản, ảnh, và thông tin nhận diện nằm trong nội dung câu chữ; không dán ảnh chụp màn hình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "26 giờ (= 30 × 2 × 26 ÷ 60)",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 27 ký tự, ba nhiễu 53-56 ký tự vì mỗi nhiễu mang thêm mệnh đề 'quên...': đáp án là phương án duy nhất ngắn nhất và lệch xa dải ±20% (AGENTS.md luật 6). Câu mở đầu cũng có đáp án đúng là phương án ngắn nhất.",
+      "nguon": null,
+      "de_xuat": "Rút gọn chú thích của nhiễu (vd. '60 giờ (= 30 × 2, quên chia 60)') hoặc thêm diễn giải ngắn cho đáp án để bốn phương án cùng dải độ dài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì AI chỉ làm được khi có tin nhắn thật, còn danh sách tự nghĩ thì nó từ chối",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (AI không từ chối danh sách tự soạn); tương tự quiz[4].options[2] 'Xếp danh sách theo chữ cái rồi cất đi' bị loại ngay khi đọc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì danh sách tự nghĩ thường quá ngắn, còn tin cũ cho đủ 20 câu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Bot chỉ có ích khi trả lời đúng câu khách thật sự hỏi.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng câu đầu của explanation ('Bot chỉ hữu ích khi nó trả lời đúng những câu khách thật sự hỏi.') và câu cuối whyItMatters; summary.keyIdea cũng nói lại cùng ý.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways[0] để thêm góc nhìn, vd. về việc khách dùng từ gì.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính x*phut*ngay/60 ở hai đầu thanh trượt: 0 đến 150 giờ, không NaN; validateInteractiveBlock trả về rỗng cho chart, flow, aiLab, scenario."
+    },
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "30×2×26÷60 = 26; 30×26 = 780; 30×2 = 60; 30×2÷60 = 1 - mọi phép tính trong nhiễu khớp con số ghi bên cạnh."
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "18 + 14 + 9 = 41."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nhom-cau-hoi-khach-de-biet-bot-tra-loi-duoc-gi",
+      "noi_dung": "Bài 2601 chốt 'Chia ba ngăn trước khi viết một dòng câu trả lời.', còn quiz[4] và practicePrompt bài này coi viết câu trả lời chuẩn là bước ngay sau danh sách."
+    }
+  ],
+  "diem_manh": "Bám một việc làm được ngay với dữ liệu thật của shop, có biểu đồ thanh trượt tính giờ mất mỗi tháng và aiLab dạy chặn AI bịa câu hỏi.",
+  "giong_van": "Câu ngắn, xưng hô tự nhiên với chủ shop, nhưng cùng bốn bước được kể lại ở list, flow, aiLab và scenario."
+}

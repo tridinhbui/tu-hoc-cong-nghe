@@ -1,0 +1,124 @@
+{
+  "slug": "tep-nam-o-dau-may-hay-nhom-luu-tru-chung",
+  "id": 2722,
+  "unit": "L154-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "diagram[2].label",
+      "quote": "Đồng bộ xong: kho chung có bản mới nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài gộp 'thư mục đồng bộ' với 'kho chung'. Thư mục đồng bộ cá nhân (OneDrive cá nhân, 'My Drive' của Google Drive, iCloud) đẩy tệp lên kho trực tuyến của riêng bạn; đồng nghiệp không thấy gì cho tới khi tệp được chia sẻ hoặc nằm trong thư viện của nhóm (SharePoint/Teams, Shared drive). Diagram, sections[4].steps[2] ('Đồng bộ lên kho chung') và quiz[1] đều ngầm coi đồng bộ xong là đồng nghiệp thấy. Người học làm đúng theo bài - lưu vào OneDrive, chờ đồng bộ, báo 'đã lưu' - vẫn gặp đúng tình huống bài muốn tránh.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text tách hai loại: 'thư mục đồng bộ của riêng bạn' (chỉ bạn thấy, dù đã lên mạng) và 'thư mục đồng bộ của kho chung' (thư viện nhóm); sửa diagram[2] và steps[2].detail cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "AI chỉ thấy những gì bạn gõ hoặc đưa vào cuộc trò chuyện; nó không tự đọc máy bạn hay thư mục công ty.",
+      "loai": "thoi-diem",
+      "vi_sao": "Sai với các trợ lý AI phổ biến ở văn phòng: Microsoft 365 Copilot tìm và trích tệp trên SharePoint/OneDrive mà người hỏi có quyền xem, các trợ lý có kết nối Drive và các agent trên máy tính đọc được tệp. Chính kho có bài phan-quyen-trong-rag-va-da-nguoi-thue mô tả Copilot đưa dữ liệu tổ chức vào câu trả lời. Vì vậy nhiễu quiz[4].options[1] ('AI biết vị trí mọi tệp của công ty vì đã đọc các thư mục chung') đúng một phần với người dùng Copilot, còn đáp án khẳng định tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi vào 'một chatbot thông thường không có kết nối tệp', và nói trong explanation rằng trợ lý có kết nối (Copilot, Drive) thì thấy được tệp bạn có quyền - nên càng cần biết tệp nằm đâu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[0][2]",
+      "quote": "Màn hình nền, Tài liệu trên máy của bạn",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giản hoá không báo trước: ở nhiều công ty dùng Microsoft 365, Màn hình nền và Tài liệu được chuyển vào OneDrive (Known Folder Move); trên Mac có thể bật iCloud cho Desktop & Documents. Khi đó 'Màn hình nền' là thư mục đồng bộ, đường dẫn chứa 'OneDrive', và quiz[0] ('Chỉ người đăng nhập vào máy bạn') vẫn đúng về quyền nhưng sai về nơi tệp nằm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'Một số công ty cho Màn hình nền và Tài liệu đồng bộ lên OneDrive - nhìn đường dẫn để biết'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Đường dẫn đầy đủ của tệp bắt đầu bằng gì: ổ của máy hay tên kho chung?",
+      "loai": "su-pham",
+      "vi_sao": "Đọc đường dẫn là kỹ năng chính của bài (keyTakeaways, quiz[3], summary.action, application) nhưng bài không cho một ví dụ đường dẫn nào (C:\\Users\\..., \\\\may-chu\\..., ...\\OneDrive - Công ty\\..., https://...sharepoint.com/...) và không nói xem đường dẫn ở đâu (thanh địa chỉ File Explorer, Get Info trên Finder, File > Info trong Office).",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3] bằng ba đường dẫn mẫu tương ứng ba nơi lưu và cách xem.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Đồng nghiệp bị khoá tài khoản khi bạn tắt máy đột ngột",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, loại ngay (AGENTS.md luật 3-4); tương tự quiz[2].options[3] ('Bản gốc trên kho chung sẽ tự xoá khi có bản sửa') và quiz[2].options[1] (email tự ghép bản sửa).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'Đồng nghiệp chưa được chia sẻ thư mục', 'Tệp đang mở nên chưa được đồng bộ', 'Đồng nghiệp đang xem bản cũ còn lưu trên máy họ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Chỉ người đăng nhập vào máy bạn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng ngắn nhất rõ rệt (31 ký tự so với 55-64); openingOptions và practicePrompt cũng có đáp án đúng là phương án ngắn nhất duy nhất - cả ba trường lệch cùng một chiều.",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu ngắn nhất ở opening/practicePrompt; ở quiz[0], rút các nhiễu về cùng dải ±20% bằng nhầm lẫn thật thay vì cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "bạn chắc chắn đã lưu, đồng nghiệp chắc chắn không thấy, và cả hai đều đúng",
+      "loai": "bien-tap",
+      "vi_sao": "Lead lặp gần nguyên câu ('Bạn chắc chắn đã bấm Lưu, đồng nghiệp chắc chắn không thấy tệp. Cả hai đều nói thật'); closing, summary.keyIdea và feynman.oneLiner cũng nói cùng một ý 'chỉ nơi chung người khác mới thấy'.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để đặt câu hỏi bài trả lời; để whyItMatters giữ hệ quả (ba bản báo cáo lưu hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba nơi tệp thường nằm",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; cả bài có hai heading và đọc riêng chúng không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'Lưu xong chưa có nghĩa là người khác thấy được' → 'Ba câu hỏi trước khi nói đã lưu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và câu hỏi không chứa mã; đã đọc aiLab spotError (2 đoạn có lỗi, đều là chi tiết AI bịa) và scenario (mọi nhánh tới ending, không vòng)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI chỉ thấy những gì bạn gõ hoặc đưa vào cuộc trò chuyện; nó không tự đọc máy bạn hay thư mục công ty. - Ở 2026-11, Microsoft 365 Copilot, trợ lý có kết nối Drive và agent trên máy tính có đọc được tệp của người dùng không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phan-quyen-trong-rag-va-da-nguoi-thue",
+      "noi_dung": "Bài kia (realWorldExample) nói Microsoft 365 Copilot đưa dữ liệu tổ chức mà người hỏi có quyền xem vào câu trả lời; bài này (quiz[4]) nói AI không tự đọc thư mục công ty."
+    }
+  ],
+  "diem_manh": "Mở bằng tình huống 'em lưu rồi mà' rất thật, và aiLab spotError dạy soát chi tiết AI bịa về đồng bộ và quyền - đúng lỗi người học sẽ gặp.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên; nhưng mô hình 'đồng bộ = kho chung' quá gọn tới mức dẫn sai, và cùng một ý lặp giữa whyItMatters, lead và closing."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "freelancer-du-an-cuoi-he-thong-mot-thang-lam-viec-cua-ban",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đề viết 'thu 30 triệu' rồi liệt kê 'nợ chưa thu 6 triệu' như một khoản riêng, không nói 30 đã gồm 6. Đọc theo nghĩa tự nhiên (30 là tiền đã thu) thì tiền đã thu và còn giữ = 30 − 4 = 26, tức phương án nhiễu. Chính explanation phải mở bằng giả định 'Nếu 30 triệu là tổng doanh thu gồm cả 6 triệu chưa thu', nên đề tự thừa nhận là mơ hồ. Lỗi có thật nhưng hạ xuống Medium: nhãn phương án '26 triệu (= 30 − 4, tính cả nợ)' và bài cùng chặng (freelancer-ghi-thu-chi-va-de-danh-thue-cho-ke-toan, kịch bản 'bảng ghi thu 60 triệu nhưng sao kê chỉ thấy 54', 6 triệu khách Y còn nợ) đều gợi ý quy ước 'thu trên bảng gồm cả khoản chưa nhận', nên người đã học cả chặng nhiều khả năng đoán đúng ý đề. Sửa chỉ cần thêm vào đề 'tổng thu ghi trên bảng 30 triệu, trong đó 6 triệu khách còn nợ'.",
+    "bang_chung": "Cách đọc A (30 gồm nợ): 30 − 6 − 4 = 20 (đáp án keyed index 2). Cách đọc B (30 là tiền đã thu): 30 − 4 = 26 (phương án index 1). Đề không có từ nào loại cách đọc B; explanation mở bằng 'Nếu 30 triệu là tổng doanh thu gồm cả 6 triệu chưa thu'."
+  },
+  {
+    "slug": "freelancer-du-an-cuoi-he-thong-mot-thang-lam-viec-cua-ban",
+    "where": "quiz[3].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài dự án cuối chỉ nói 'bảng thu chi' và 'Ghi khoản thu và chi vào bảng, đối chiếu sao kê'. Nhưng đây là bài tổng hợp, mở bằng 'Bạn đã đi qua nhiều khoảnh khắc: ... thu chi ...', và bài thu chi của cùng Chặng 41 (freelancer-ghi-thu-chi-va-de-danh-thue-cho-ke-toan) dạy đúng khái niệm này: cột 'đã nhận chưa', kịch bản bảng ghi thu 60 triệu mà sao kê chỉ 54 vì khách Y còn nợ 6 triệu, aiLab 'khách Y còn nợ 6 triệu chưa trả', quiz 'Một dòng thu ghi 12 triệu... sao kê chỉ thấy 10 triệu'. Kiến thức có được dạy trong chặng; lỗi thật nằm ở cách viết đề (mục 1), không phải thiếu nội dung dạy.",
+    "bang_chung": "lib/lessons-data/freelancer-ghi-thu-chi-va-de-danh-thue-cho-ke-toan.json, scenario s1: 'Bảng của bạn ghi thu 60 triệu nhưng sao kê chỉ thấy 54 triệu'; s2: 'khách Y còn nợ đúng 6 triệu chưa chuyển'. keyTakeaways: 'ngày, khách, số tiền, đã nhận chưa'."
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "slug": "do-hieu-qua-noi-dung-dung-cach",
+  "id": 1773,
+  "unit": "L073-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Tóm tắt bình luận của khách thành vài ý chính lặp lại",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dựa vào việc AI tóm tắt bình luận khách, nhưng không khối nào trong sections dạy điều này; nó chỉ xuất hiện ở keyTakeaways[4]. Khối aiLab duy nhất về AI lại cho thấy AI tóm tắt số liệu và kết luận quá tay, không nói AI giỏi việc gì.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[4] hoặc callout một câu: AI nhanh và khá tốt ở việc gom trăm bình luận thành vài ý lặp lại, nhưng không tạo được số liệu và không quyết định thay bạn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Phép thử đơn giản nhất: hai bài giống hệt nhau, chỉ khác đúng một điểm",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai bài đăng trên cùng một trang không nhận được cùng một nhóm người xem ngẫu nhiên: thuật toán phân phối mỗi bài khác nhau và người theo dõi trùng nhau, nên chênh lệch đơn có thể đến từ lượt tiếp cận chứ không từ tiêu đề. Bài trình bày đây như một phép thử sạch mà không nói giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: so cả số đơn trên lượt tiếp cận, và lặp lại phép thử vài lần, vì hai bài không bao giờ được phân phối giống hệt nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Ba đơn so với bốn đơn chưa nói lên gì.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao số nhỏ là may rủi chỉ được nêu, không giải thích (một khách tình cờ đủ lật kết quả chỉ có ở quiz[2].explanation), cũng không có mốc thô nào để người học biết khi nào đủ tin.",
+      "nguon": null,
+      "de_xuat": "Viết lại callout thành paragraph ngắn: với vài đơn, một khách đến hay không là đủ đổi thắng thua; đưa một mốc thô (vd. chênh nhiều lần qua vài lượt thử) và nói đó là mốc kinh nghiệm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì nhiều con số làm tài khoản bị hạn chế",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; cùng câu có \"lúc nào cũng sai và không có giá trị gì\" là nhiễu tuyệt đối loại được ngay, quiz[4].options[0] \"Tự tạo số liệu khi chưa có\" cũng vậy (AGENTS.md luật 3-4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Vì theo dõi mười con số tốn quá nhiều thời gian mỗi tuần\" hoặc \"Vì các con số chú ý luôn đi cùng chiều với đơn hàng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].starter",
+      "quote": "if bai[1] > tot_nhat[1]:",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập qua được bằng cách đổi hai chữ số 1 thành 2 theo gợi ý thứ hai; không cần phán đoán nào về chọn con số. Kỹ năng thật của bài (chọn chỉ số theo mục tiêu, cẩn thận với số nhỏ) không được chạm tới.",
+      "nguon": null,
+      "de_xuat": "Cho thêm lượt hiển thị và yêu cầu tính đơn trên 1.000 lượt hiển thị, hoặc in cảnh báo khi hai bài đứng đầu chênh nhau ít hơn vài đơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Nếu mục tiêu là bán hàng, con số nào đáng theo dõi nhất?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đoạn mã khởi đầu in ra bài nào và vì sao (đáp án: \"Ảnh quán buổi sáng\", vì so sánh vị trí 1).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Con số chú ý và con số kết quả",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài hiển thị chỉ có một heading dạng nhãn; trực giác quán cà phê nằm trong feynman bị gập vào \"Học sâu hơn\", nên phần người học thấy là comparison → paragraph → callout không có mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần phép thử và phần số nhỏ, vd. \"Đổi một thứ mỗi lần, nếu không thì không biết cái gì thắng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "AI làm việc viết rẻ đi, nên bạn sẽ đăng nhiều hơn.",
+      "loai": "bien-tap",
+      "vi_sao": "lead gần như chép lại câu đầu của whyItMatters (\"AI làm việc viết nội dung rẻ đi rất nhiều, nên bạn sẽ đăng nhiều hơn trước. Không đo thì nhiều hơn chỉ là ồn hơn.\"); callout sections[5] cũng lặp nguyên ý của quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn, vd. mở bằng tình huống bài A/B của câu mở đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In \"Bài hiệu quả nhất: Ảnh quán buổi sáng / Số đơn: 3\" - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng \"Bài hiệu quả nhất: Khuyến mãi combo\\nSố đơn: 11\"."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu và aiLab spotError đặt người học trước đúng cái bẫy thật (lượt thích, lượt xem, 3 so với 4 đơn) bằng số liệu cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc; nhưng thân bài mỏng, một heading nhãn, và lead lặp whyItMatters."
+}

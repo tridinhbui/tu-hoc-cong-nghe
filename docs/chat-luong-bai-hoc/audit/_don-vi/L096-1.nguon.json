@@ -1,0 +1,34 @@
+{
+  "unit": "L096-1",
+  "claims": [
+    {
+      "slug": "hoi-lai-nha-cung-cap-dieu-bao-gia-chua-noi",
+      "where": "sections[6].task (lặp lại ở sections[6].parts[0].options[1].text, sections[6].responses[0].text, sections[6].responses[1].text)",
+      "quote": "Nhà cung cấp Hòa Phát Pack gửi báo giá hộp carton mã HP-204, giá 4.500 đồng một cái",
+      "claim": "\"Hòa Phát Pack\" là một doanh nghiệp thật hoặc gắn với thương hiệu Hòa Phát",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://tapchicongthuong.vn/hoa-phat-cung-cap-container--made-in-vietnam--cho-hang-tau-hapag-lloyd-124265.htm", "trich": "Hòa Phát cung cấp container “Made in Vietnam” cho Hãng tàu Hapag-Lloyd"},
+        {"url": "https://panjiva.com/Hoa-Phong-Packaging-JSC/152596217", "trich": "Hoa Phong Packaging JSC (tên gần giống, là doanh nghiệp khác)"}
+      ],
+      "de_xuat": "Đổi sang tên hư cấu trung tính, không trùng thương hiệu lớn có thật (ví dụ \"Bao bì Minh An\") và đổi mã HP-204 cho khớp. Tên \"Hòa Phát\" gợi ngay tới Tập đoàn Hòa Phát (HPG) có thật, nên dễ bị đọc như nói về doanh nghiệp thật.",
+      "ghi_chu": "Tìm chính xác \"Hòa Phát Pack\" không ra doanh nghiệp nào. Kết quả chỉ ra Tập đoàn Hòa Phát (thép, container) và Hoa Phong Packaging JSC, một công ty khác tên. Không chứng minh được là không có, nên để chua-xac-minh chứ không hạ thành sai. Rủi ro thật nằm ở chỗ tên mượn thương hiệu có thật."
+    },
+    {
+      "slug": "bat-loi-bang-so-sanh-bao-gia-do-ai-lap",
+      "where": "sections[5].task (các con số 5.720.000, 6.050.000, 5.280.000 ở sections[5].segments[1..3] và practicePrompt 4.400 x 1,1 = 4.840 đều dựa trên mức 10%)",
+      "quote": "Đơn cần 1.000 cái, thuế 10 phần trăm.",
+      "claim": "Thuế GTGT áp cho hộp carton/bao bì giấy vào 2026-11 là 10%",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://www.vcci.com.vn/tin-tuc/hang-hoa-dich-vu-nao-duoc-giam-thue-gia-tri-gia-tang-tu-nay-den-het-nam-2026", "trich": "có hiệu lực từ ngày hôm nay (1/7/2025) đến hết ngày 31/12/2026"},
+        {"url": "https://luatvietnam.vn/thue-phi-le-phi/diem-moi-nghi-dinh-174-2025-nd-cp-ve-giam-thue-gtgt-565-102794-article.html", "trich": "từ ngày 01/7/2025 đến hết 31/12/2026 được giảm thuế GTGT"},
+        {"url": "https://amis.misa.vn/137641/chinh-thuc-tiep-tuc-giam-thue-gtgt-ve-8/", "trich": "Nghị định giảm thuế GTGT 2% từ 01/07/2025 đến hết 31/12/2026"}
+      ],
+      "de_xuat": "Cách ít sửa nhất: ghi rõ là giả định, ví dụ \"Giả sử thuế 10 phần trăm\", để giữ nguyên toàn bộ phép tính. Có thể thêm một câu ở sections[6]: thuế suất thường là 10% nhưng từ 01/7/2025 đến hết 31/12/2026 nhiều hàng hoá được giảm còn 8% theo Nghị định 174/2025/NĐ-CP, nên phải xem hoá đơn hoặc báo giá ghi mức nào. Nếu muốn dùng 8% thì phải tính lại mọi con số (5.616.000, 5.940.000, 5.184.000; 4.400 x 1,08 = 4.752).",
+      "ghi_chu": "Nghị định 174/2025/NĐ-CP (thi hành Nghị quyết 204/2025/QH15) giảm GTGT từ 10% xuống 8% từ 01/7/2025 đến hết 31/12/2026 cho hàng đang chịu 10%. Ngoại lệ là viễn thông, tài chính, bất động sản, sản phẩm kim loại, khai khoáng (Phụ lục I) và hàng chịu thuế tiêu thụ đặc biệt (Phụ lục II). Giấy và bao bì giấy không thuộc các nhóm loại trừ mà nguồn nêu, nên vào 2026-11 hộp carton nhiều khả năng ở mức 8%. Chưa mở được toàn văn Phụ lục I (thuvienphapluat trả 403) để đối chiếu mã ngành 17. Mức 10% vẫn là thuế suất phổ thông theo luật và áp dụng lại từ 2027. Bài đã ghi \"Số trong bài chỉ để minh hoạ\" và bài dạy cách bắt lỗi cộng thuế hai lần, không dạy thuế suất, nên để Medium chứ không phải Critical."
+    }
+  ]
+}

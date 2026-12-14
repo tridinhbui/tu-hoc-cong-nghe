@@ -1,0 +1,125 @@
+{
+  "slug": "ai-viet-sai-nhung-nghe-rat-chac-chan-dieu-phong-can-biet",
+  "id": 2687,
+  "unit": "L150-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao AI có thể viết sai mà vẫn nghe rất chắc chắn?",
+      "loai": "su-pham",
+      "vi_sao": "Đây là câu 'vì sao' của chính tiêu đề bài, nhưng thân bài hiển thị (heading, paragraph, flow, comparison, callout) không giải thích cơ chế; ý 'sinh chữ nghe hợp lý' chỉ có ở một hàng của khối feynman (nằm trong mục gập 'Học sâu hơn') và ở lời giải câu mở đầu. Cơ chế được nêu, không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading: mô hình chọn chữ tiếp theo theo độ hợp lý của câu, không có bước tra sự thật, nên câu bịa và câu đúng có cùng độ trôi chảy; nêu giới hạn (có công cụ tìm kiếm/trích nguồn thì giảm, không hết).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Hỏi AI chắc chắn không thì nó thường đáp là chắc, vì đó là câu trả lời hợp lý nhất để viết tiếp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Kết luận (hỏi lại không phải là kiểm) đúng, nhưng lý do 'thường đáp là chắc' đáng ngờ: nhiều mô hình khi bị hỏi 'bạn có chắc không' lại hay xin lỗi và đổi đáp án, kể cả khi đáp án đầu đúng. Cả hai chiều đều cho thấy câu trả lời không phải kết quả kiểm, nên nên nói đúng điều đó.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Hỏi lại thì nó có thể khẳng định, cũng có thể xin lỗi và đổi đáp án - cả hai đều là chữ sinh ra, không phải một lần kiểm.'",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad.text",
+      "quote": "Ngày thứ Sáu tuần này thực ra là 10/10.",
+      "loai": "thoi-diem",
+      "vi_sao": "Tình huống không nêu năm và dặn người học 'mở biên bản gốc và lịch'. 10/10 và 17/10 là thứ Sáu năm 2025, nhưng là thứ Bảy năm 2026 (đã tính bằng python) - người học kiểm lịch hiện tại sẽ thấy chính bài ghi sai ngày, trong một bài dạy kiểm ngày.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ năm trong tình huống, hoặc dùng ngày đúng là thứ Sáu ở năm hiện hành (ví dụ 9/10 và 16/10/2026).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba loại lỗi hay lẫn trong câu văn trơn tru",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; flow, comparison, aiLab, callout, scenario đều treo dưới nó nên đọc riêng các heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow ('Chỗ phải kiểm là chỗ có thể đối chiếu') và trước comparison ('Cảm giác không phải phép kiểm').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Giọng chắc không phải bằng chứng: bằng chứng nằm ở tài liệu gốc.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở closing, oneLiner của feynman, summary.keyIdea và keyTakeaways[0] gần như nguyên văn - closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm một ý mới, ví dụ: lỗi tự tin nhất là kết luận bị đẩy xa, vì nó không chứa con số nào để vấp phải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Nó chỉ sai khi người dùng hỏi bằng câu không lịch sự",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm người học thật sự mắc; tương tự quiz[4].options[2] 'Bỏ hẳn bản tóm tắt và không bao giờ dùng AI nữa' và quiz[3].options[3] '40 phút (= 10 số × 4 phút, nhân nhầm mỗi số)' (con số 4 phút không đến từ dữ kiện nào).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Nó lấy dữ liệu từ nguồn sai trên mạng' cho quiz[0], 'Sửa số đó rồi gửi kèm nguồn' cho quiz[4], '50 phút (= 10 × 30 giây, đọc 30 giây thành 5 phút)' cho quiz[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Loại ba: lẫn nguồn, như gán ý của người này cho người kia.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy ba loại lỗi nhưng loại ba không xuất hiện trong flow, aiLab, scenario hay quiz; flow chỉ gạch chân số, tên, ngày, kết luận nên không bắt được lỗi gán ý sai người.",
+      "nguon": null,
+      "de_xuat": "Thêm một segment kiểu 'Chị Lan đề xuất…' trong aiLab spotError, hoặc một bước 'ai nói câu này' trong flow.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Con số là thứ dễ bịa nhất và hậu quả nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "'hậu quả nhất' sai ngữ pháp (thiếu động từ 'gây'); cùng lỗi lặp lại ở lời giải quiz[1].",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'dễ bịa nhất và gây hậu quả lớn nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 10×30 giây=300 giây=5 phút; 10×30/100=3; 10×4=40 - phép tính ghi trong phương án đúng."
+    },
+    {
+      "where": "sections[8].nodes",
+      "ket_qua": "lech",
+      "ghi_chu": "datetime: 10/10 và 17/10 là thứ Sáu năm 2025, thứ Bảy năm 2026; tình huống không ghi năm."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Hỏi AI chắc chắn không thì nó thường đáp là chắc, vì đó là câu trả lời hợp lý nhất để viết tiếp. — cần tra nghiên cứu về sycophancy: mô hình hiện nay khi bị hỏi lại có xu hướng giữ hay đổi đáp án?",
+    "Độ lịch sự của câu hỏi không quyết định sự đúng sai, và nó cũng không tự rà lại sau khi viết nếu bạn không yêu cầu. — các mô hình có chế độ suy luận (reasoning) có tự kiểm trước khi trả lời; cần nói rõ phạm vi."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab spotError dựa trên một biên bản gốc cụ thể và gài đúng ba kiểu lỗi (đề xuất thành cam kết, bịa số, xem xét thành đồng ý) - người học thực hành đúng kỹ năng bài dạy.",
+  "giong_van": "Câu ngắn, rõ, ví dụ đời thường; nhưng chỉ một heading và câu chủ đề 'giọng chắc không phải bằng chứng' lặp ở bốn trường."
+}

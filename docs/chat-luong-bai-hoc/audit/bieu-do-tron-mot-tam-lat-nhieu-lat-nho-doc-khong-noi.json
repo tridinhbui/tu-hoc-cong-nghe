@@ -1,0 +1,122 @@
+{
+  "slug": "bieu-do-tron-mot-tam-lat-nhieu-lat-nho-doc-khong-noi",
+  "id": 2646,
+  "unit": "L146-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].nodes.good.text",
+      "quote": "Chín thanh gọn, lớn đến nhỏ",
+      "loai": "ky-thuat",
+      "vi_sao": "12 nhóm, gộp 5 nhóm cuối (Đào tạo, Tiếp khách, Văn phòng phẩm, Sửa chữa, Khác) thành 1 thanh thì còn 7 + 1 = 8 thanh, không phải 9. Đây là kết cục 'good' của khối thực hành đầu tiên (hiển thị), người học đang đếm theo sẽ thấy số tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Tám thanh gọn'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.s3.text",
+      "quote": "Sáu nhóm cuối đều nhỏ",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu liệt kê đúng năm nhóm (4+3+3+2+1 = 13%) và lựa chọn ngay dưới nói 'Gộp năm nhóm cuối'; 'Sáu' mâu thuẫn với chính danh sách và lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Năm nhóm cuối đều nhỏ'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Trung bình cộng cho 2,25% sẽ làm mất hơn ba phần tư phần chi phí",
+      "loai": "ky-thuat",
+      "vi_sao": "9 − 2,25 = 6,75, đúng bằng 3/4 của 9, không phải 'hơn' ba phần tư.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'mất đúng ba phần tư phần chi phí'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.s3.choices[0].label",
+      "quote": "Gộp năm nhóm cuối thành 'Nhóm nhỏ 13%'",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc bài nêu là gộp nhóm 'dưới khoảng 4%' (flow, list, application ghi 'dưới 4%'), nhưng tình huống gộp cả Đào tạo đúng 4%; ngưỡng không nhất quán giữa các trường và không giải thích vì sao chọn 4%.",
+      "nguon": null,
+      "de_xuat": "Thống nhất 'từ 4% trở xuống' hoặc giải thích ngưỡng là tuỳ câu hỏi, không phải quy tắc cố định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Xếp các nhóm từ lớn đến nhỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp nguyên bốn bước của flow sections[4] và của diagram, rồi đứng liền khối closing (hai khối liệt kê liền nhau, vi phạm luật hình dạng 1). Cùng một quy trình xuất hiện bốn lần (diagram, flow, list, keyTakeaways).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph thêm góc nhìn mới (vd. khi nào không nên gộp, hoặc vì sao xếp theo giá trị chứ không theo tên), hoặc bỏ list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao mười hai lát khó đọc",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài chỉ có một heading; phần sau (flow, comparison, scenario, callout) không có heading nào nên đọc riêng heading không ra dàn ý lập luận. Cơ chế 'mắt so chiều dài chính xác hơn so góc' chỉ được nêu, không giải thích vì sao (thanh có chung đường gốc, góc/diện tích bị đánh giá sai lệch).",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho từng bước lập luận và một đoạn giải thích vì sao độ dài trên cùng đường gốc dễ so hơn góc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì tổng các phần trăm phải bằng 120% mới đủ cho mười hai lát",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); cùng câu còn có options[3] 'không phân biệt được bất kỳ hai màu nào'. Tương tự quiz[2].options[3] 'người xem đã hứa', quiz[4].options[3] 'sếp yêu thích' — loại được ngay, câu bốn phương án thành hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Vì biểu đồ tròn không cho thấy tổng 100%' hoặc 'Vì thêm nhãn phần trăm trên lát là đủ để đọc được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Từ mười hai lát sang một hàng thanh",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy đổi biểu đồ tròn sang thanh ngang nhưng không có khối chart nào cho thấy chính hai hình đó; khối hình duy nhất là flow các bước, minh hoạ chung chung, còn feynman nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm khối chart kind bar với dữ liệu 12 nhóm của tình huống (đã xếp và gộp) để người học thấy kết quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.bad_pie.text",
+      "quote": "cả phòng cãi nhau giữa Quảng cáo và Thuê mặt bằng",
+      "loai": "bien-tap",
+      "vi_sao": "Thuê mặt bằng 18% và Quảng cáo 12% chênh 6 điểm (khoảng 65° so với 43°), khó là cặp gây tranh cãi; cặp dễ nhầm thật là Quảng cáo 12% và Vận chuyển 9%.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'giữa Quảng cáo và Vận chuyển'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu hỏi luyện tập tính toán có chú thích phép tính sai đúng như người học hay nhầm, và tình huống có số liệu cụ thể cộng đúng 100%.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài theo một khuôn liệt kê (flow, comparison, list, closing) với một heading duy nhất và cùng quy trình bốn bước lặp ở bốn chỗ."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-project-phieu-phong-van-mot-vi-tri",
+    "where": "quiz[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần dữ kiện của lời buộc là đúng. Trong mạch chính, thời điểm hoàn tất ghi chú chỉ được nêu ở dòng closing, không kèm lý do. list sections[3] chỉ nói mẫu ghi chú gồm những gì; flow sections[4] bước 4 chỉ nói 'in hoặc lưu sẵn'. Theo planLessonBlocks, aiLab sections[7] là khối thực hành chính, nên scenario sections[8] (khối thực hành thứ hai) và feynman sections[1] đều bị dời vào mục gập 'Học sâu hơn'; keyTakeaways cũng chỉ hiện trong mục gập đó. Nhưng mức High là thổi phồng. Closing sections[9] nằm trong mạch chính và nêu đúng đáp án 'Ghi chú xong trong ngày, trước người tiếp theo', nên người chỉ đọc mạch chính vẫn trả lời được. Lý do (trí nhớ phai, chi tiết lẫn giữa ứng viên) có trong explanation hiện ngay sau khi trả lời. Đây không phải câu bắt người học trả lời cái chưa từng thấy, cũng không phải lỗi chấm sai. Lỗi thật là cấu trúc viết: closing đưa ra một quy tắc mà thân bài không dạy và không giải thích, nên chỉ ở mức Low.",
+    "bang_chung": "lib/lessons-data/mini-project-phieu-phong-van-mot-vi-tri.json: sections[9].lines[2] = 'Ghi chú xong trong ngày, trước người tiếp theo.' sections[3] nêu nội dung mẫu ghi chú, không nói thời điểm. sections[4].steps[3].detail = '...in hoặc lưu sẵn để dùng cho mọi ứng viên.' lib/lesson-block-budget.ts planLessonBlocks: mainPractice = khối PRACTICE đầu tiên = index 7 (aiLab), nên scenario index 8 và feynman index 1 vào deep. components/LessonPageClient.tsx: keyTakeaways chỉ render bên trong #lesson-deep-dive. quiz[3].explanation: 'Trí nhớ phai nhanh và chi tiết bị lẫn giữa các ứng viên...'"
+  }
+]

@@ -1,0 +1,127 @@
+{
+  "slug": "mo-hinh-hop-le-vien-dem",
+  "id": 206,
+  "unit": "L015-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "subtitle",
+      "quote": "một dòng CSS sửa hết chuyện đó",
+      "loai": "su-pham",
+      "vi_sao": "Bài hứa \"một dòng CSS\" và nhắc nó ở callout, quiz[2], keyTakeaways, summary.action, application.secondary, scenario, nhưng không chỗ nào viết dòng đó (*, *::before, *::after { box-sizing: border-box; }) hay nêu tên box-sizing. application.secondary bảo người học thêm dòng ấy - họ không thể làm.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code css có box-sizing: border-box áp cho *, *::before, *::after, caption nêu 300px trước/sau (340 → 300).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao đặt chiều cao cố định cho hộp chứa chữ là rủi ro?",
+      "loai": "quiz",
+      "vi_sao": "Chiều cao cố định và chiều cao tối thiểu không được dạy trong thân bài: chỉ có ở closing (\"Một lời khuyên cuối\") và nút \"height\" của scenario - khối nằm trong mục gập \"Học sâu hơn\". Quiz chấm điểm một khái niệm phần lớn người học không được đọc trước.",
+      "nguon": null,
+      "de_xuat": "Chuyển ý tràn chữ/min-height thành một đoạn trong thân bài (sau phần lề), để closing thêm góc nhìn khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "kể cả một chữ cái nằm giữa câu",
+      "loai": "ky-thuat",
+      "vi_sao": "Một chữ cái không phải phần tử và không sinh hộp riêng; chữ nằm trong hộp dòng (line box). Phần tử trong dòng bị ngắt qua nhiều dòng còn sinh nhiều hộp, không phải \"một hộp chữ nhật\".",
+      "nguon": null,
+      "de_xuat": "Viết: \"mọi phần tử sinh ra hộp chữ nhật - kể cả một liên kết nằm giữa câu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].title",
+      "quote": "Hộp chiếm bao nhiêu pixel thật",
+      "loai": "su-pham",
+      "vi_sao": "Không có khối code CSS nào trong bài mô hình hộp; bài tập duy nhất là phép cộng trong JavaScript. Dòng khoảng cách còn qua được bằng cách gõ thẳng 30 thay cho Math.max, nên phần lề chồng nhau không đòi hiểu.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code css (width/padding/border/margin) có đầu ra từ DevTools; trong bài tập, tính khoảng cách từ nhiều cặp lề để không gõ cứng được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "muốn nới chỗ bên trong một hộp có màu thì dùng đệm; muốn tách hai hộp ra xa nhau thì dùng lề",
+      "loai": "bien-tap",
+      "vi_sao": "Chép nguyên văn sections[8]; explanation câu mở đầu chép sections[4] (\"Đây là nguồn của vô số bố cục vỡ\"); closing chép quiz[4].explanation (\"Nội dung thật luôn dài hơn nội dung mẫu\"); practicePrompt dùng đúng ví dụ 30/20 của thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải quiz để thêm thông tin (vd. outline không chiếm chỗ, nền phủ cả viền).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Hiện tượng lề chồng nhau là gì?",
+      "loai": "quiz",
+      "vi_sao": "Ba trong năm câu quiz là câu định nghĩa (\"khác ở điểm nào\", \"là gì\"); không câu nào cho một đoạn CSS và hỏi hộp rộng bao nhiêu hay khoảng cách bao nhiêu, dù bài xoay quanh phép tính kích thước.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu định nghĩa thành câu đọc mã: cho .a{width:200px;padding:10px;border:2px solid} và hỏi chiều rộng chiếm chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "hai lề nhập lại và lấy giá trị lớn hơn",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng với hai lề dương giữa hai anh em. Lề cha-con cũng chồng nhau (lề con \"rơi\" ra ngoài cha không có đệm/viền) - lỗi người mới gặp nhiều hơn - và với lề âm thì kết quả là tổng của lề dương lớn nhất và lề âm nhỏ nhất. Bài không nêu giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: lề cha-con cũng chồng nhau, chặn bằng đệm/viền ở cha hoặc dùng flex/grid.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].nodes.start.text",
+      "quote": "Mở trang, cột thứ hai bị đẩy xuống dòng dưới dù tổng chỉ là 100%.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tình huống không nói cột dùng float hay inline-block. Với inline-block, khoảng trắng giữa hai thẻ vẫn đẩy cột xuống dòng kể cả sau box-sizing: border-box; với flex thì cột co lại chứ không xuống dòng.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ \"hai cột float: left\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy node: in 320/210/150 và 50px - trượt như mong muốn."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in 344/222/160 và 30px, khớp expectedOutput từng ký tự."
+    },
+    {
+      "where": "sections[11] chart",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức w + 2 * x + 2 * b và w hữu hạn trên toàn miền tham số; đúng công thức content-box."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép tính 300 → 340 và lề 30/20 → 30 được dạy bằng con số cụ thể, có chart theo tham số và scenario hai cột 50% gắn đúng cơ chế.",
+  "giong_van": "Heading là mệnh đề (\"Con số bạn viết không phải con số thật\"), câu ngắn và tự nhiên, nhưng box-sizing và inline không bao giờ được gọi tên, và nhiều câu bị chép nguyên văn sang lời giải quiz."
+}

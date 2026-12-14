@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tong-on-chang-javascript",
+    "where": "quiz[3].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi nguyên tắc một nguồn sự thật NGHĨA LÀ GÌ. Bài dung-mot-ung-dung-nho định nghĩa nó bằng dữ liệu (callout: 'Chọn đối tượng trạng thái trong mã làm nguồn duy nhất. Giao diện và bản lưu đều được dựng lại từ nó'), còn 'bước hai không được đụng vào cây tài liệu' nằm ở mục riêng 'Vòng lặp ba bước' - một kỷ luật triển khai rút ra từ nguyên tắc, không phải định nghĩa. Phương án 0 còn nói quá: 'chỉ một hàm duy nhất trong TOÀN ứng dụng' - bài chỉ nói một hàm vẽ cho ứng dụng nhỏ đó, và chính bài nói khung giao diện mới là thứ lo cập nhật cây tài liệu. Nhầm nguyên tắc với hệ quả triển khai là đúng loại nhiễu quy tắc 3; phương án 3 trùng gần như nguyên văn câu tóm tắt của bài 238 ('Một nguồn sự thật duy nhất, và giao diện luôn là kết quả được dựng lại từ nó'), nên người hiểu bài không phân vân.",
+    "bang_chung": "lib/lessons-data/dung-mot-ung-dung-nho.json: callout 'Lời giải: một nguồn sự thật duy nhất' định nghĩa bằng đối tượng trạng thái; đoạn 'Điểm mấu chốt là bước hai không được đụng vào cây tài liệu' thuộc heading 'Vòng lặp ba bước'; keyTakeaway 'Một nguồn sự thật duy nhất, và giao diện luôn là kết quả được dựng lại từ nó' khớp option[3]."
+  },
+  {
+    "slug": "tong-on-chang-javascript",
+    "where": "quiz[2].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "MDN nêu đích danh hiệu năng là một lý do không dùng innerHTML để ghi chữ: chậm hơn vì phải gọi bộ phân tích HTML - đúng cơ chế phương án 1 mô tả. Câu hỏi 'Vì sao nên dùng...' không giới hạn ở lý do chính, nên người biết tài liệu chuẩn bảo vệ được phương án này. Giảm từ High xuống Medium: đáp án được khoá (bảo mật) vẫn là lý do tốt nhất và là thứ cả chặng dạy; chữ 'nhiều' trong nhiễu là phóng đại (MDN chỉ nói 'slower', không định lượng) nên có một móc để loại, nhưng móc đó quá mảnh để chấm sai người hiểu bài. Sửa nên làm ở nhiễu (đổi sang một ngộ nhận thật sự sai), không dời khoá. Cùng mệnh đề 'chạy chậm hơn vì phải phân tích lại chuỗi' cũng là nhiễu ở cay-tai-lieu-tim-va-doc-phan-tu practicePrompt, nhưng ở đó câu hỏi là 'Rủi ro là gì' nên ít lệch hơn.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent - 'less semantic and slower because it needs to invoke the HTML parser'"
+  }
+]

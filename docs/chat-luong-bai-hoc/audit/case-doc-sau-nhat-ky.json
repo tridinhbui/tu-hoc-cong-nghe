@@ -1,0 +1,182 @@
+{
+  "slug": "case-doc-sau-nhat-ky",
+  "id": 1035,
+  "unit": "L041-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 55,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Từ 40 lỗi khoá, vì số ít thường là nguyên nhân còn số nhiều là hậu quả",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án được khoá dạy một mẹo 'loại lỗi ít nhất là nguyên nhân', trái với chính luận điểm của bài (đếm không cho biết nguyên nhân, phải đọc trọn một request). Trong hệ thật luôn có những loại lỗi hiếm không liên quan; người học áp dụng mẹo này sẽ đi điều tra sai chỗ. Phương án 'Từ dòng nhật ký sớm nhất trong khoảng thời gian xảy ra sự cố' còn gần với phương pháp 'đọc theo thứ tự' của bài hơn, nên câu này không có một đáp án duy nhất bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Lấy một request hết giờ, đọc trọn đường đi của nó xem nó chờ ai' và để '40 lỗi khoá vì số ít là nguyên nhân' làm phương án nhiễu; sửa explanation cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Số dòng lỗi thường tỷ lệ nghịch với mức gần nguyên nhân.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá được nêu như quy luật (cũng lặp ở practicePrompt.explanation và tiêu đề chart). Số dòng lỗi mỗi lớp phụ thuộc vào retry, fan-out, thời gian chờ của từng lớp và lớp có ghi lỗi hay không - không có cơ chế nào bảo đảm tỷ lệ nghịch. Chính bài tập cho thấy điều ngược lại: r-42 ghi đúng một dòng hết giờ ở mỗi lớp, còn tồn kho không ghi lỗi nào. Bài không nói giới hạn của mẹo này.",
+      "nguon": null,
+      "de_xuat": "Giải thích vì sao lớp ngoài đông lỗi hơn (retry nhân bản lời gọi, một dịch vụ dưới phục vụ nhiều dịch vụ trên, lớp ngoài hết giờ trước khi lớp trong kịp ghi) và nói rõ đây là xu hướng trong sự cố dây chuyền, không phải quy luật để chọn nơi điều tra.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Sau khi đã sửa xong, để chứng minh sự cố đã được khắc phục",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: đếm lỗi/tỷ lệ lỗi sau khi sửa để xác nhận nó về mức nền là thực hành chuẩn khi xử lý sự cố. Phương án 'Ngay từ đầu, để biết vấn đề lớn tới mức nào' cũng là bước đánh giá mức ảnh hưởng hợp lệ (chính cảnh báo trong câu mở đầu là một phép đếm). Câu hỏi 'nên dùng vào lúc nào' không giới hạn nên người hiểu bài bảo vệ được ít nhất hai phương án.",
+      "nguon": null,
+      "de_xuat": "Hỏi hẹp lại: 'Phép đếm nên dùng để trả lời câu hỏi nào?' với đáp án 'phạm vi ảnh hưởng của một giả thuyết' và nhiễu 'nguyên nhân gốc là loại lỗi nào'; bỏ phương án kiểm tra sau khi sửa hoặc chuyển nó thành một ý đúng trong bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Vì sao nhật ký nên ghi ở mức chi tiết vừa phải?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm bị hỏi mà thân bài không dạy: không khối nào trong sections nói về mức chi tiết của log, log level, chi phí lưu trữ hay bật chi tiết theo yêu cầu.",
+      "nguon": null,
+      "de_xuat": "Hoặc thay câu này bằng câu về nội dung bài (đọc trọn request, mã định danh, thứ tự), hoặc thêm một đoạn ngắn về mức chi tiết của log vào thân bài trước khối exercise.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì nhật ký chi tiết dễ chứa dữ liệu cá nhân của người dùng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: log chi tiết (ghi cả payload, header) làm rò dữ liệu cá nhân là lý do thật và phổ biến để giới hạn mức chi tiết; 'mức chi tiết cao làm ứng dụng chạy chậm' cũng đúng ở mức debug trên đường nóng. Câu hỏi 'vì sao' không giới hạn nên các phương án này không sai.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là hiểu lầm thật, ví dụ 'Vì càng chi tiết thì càng dễ tìm ra nguyên nhân, nên nên bật mức cao nhất thường trực'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Bảng đếm cho thấy 12 nghìn lỗi hết thời gian chờ ở dịch vụ đơn hàng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn số liệu trong cùng bài: comparison và chart đặt 12 nghìn lỗi ở cổng API, còn đơn hàng chỉ 820. Trong ví dụ này 'lớp thứ ba' là truy vấn khoá bảng (đơn hàng → tồn kho → truy vấn), còn ở comparison 'lớp thứ ba với 40 dòng lỗi' là tồn kho.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'ở cổng API' và gọi đúng lớp chứa nguyên nhân là tồn kho như chart.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Chỉ thứ tự - và thứ tự trong CÙNG một request - mới tách được quan hệ nhân quả khỏi sự trùng hợp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: thứ tự thời gian là điều kiện cần, không đủ để kết luận nhân quả (sự kiện trước không nhất thiết gây ra sự kiện sau). Bài cũng không nói giới hạn khi xếp thứ tự theo mốc giờ của nhiều máy - đồng hồ lệch nhau làm thứ tự sai, điều mà bài nhat-ky-va-dau-vet-he-thong đã dạy.",
+      "nguon": null,
+      "de_xuat": "Viết 'Thứ tự trong cùng một request là bằng chứng mạnh nhất mà nhật ký cho được về nhân quả' và thêm một câu về mốc giờ lệch giữa các máy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].right.label",
+      "quote": "Bắt đầu bằng một request",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi chỉ được nêu: bài không giải thích mã định danh request sinh ở đâu, truyền qua các dịch vụ thế nào (header), điều gì xảy ra khi một dịch vụ không chuyển tiếp nó, và vì sao lớp ngoài đông lỗi hơn. Cả thân bài chỉ có một heading; comparison và list đứng liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và đoạn giải thích cơ chế truyền mã định danh và cơ chế lan hết giờ giữa các lớp trước khối exercise; đặt một paragraph nối giữa comparison và list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Thứ tự sự kiện quan trọng ở chỗ nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra. Riêng quiz[2] đáp án 'Nó phân biệt được nguyên nhân với hậu quả' (41 ký tự) ngắn hẳn mọi nhiễu (50-59), là phương án ngắn nhất duy nhất và nằm ngoài dải ±20%.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đọc mã: cho đoạn lọc `if \"hết giờ\" in noi_dung` và hỏi nó in ra dòng nào / vì sao không thấy nguyên nhân; làm nhiễu của quiz[2] ngắn lại hoặc đáp án nêu đủ ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "Biến ma đã có sẵn nhưng mã chưa dùng tới.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chỉ cần đổi một điều kiện, và biến `ma` khai báo sẵn cùng gợi ý này gần như đưa đáp án; người học qua mà không phải tự nghĩ ra việc lọc theo mã. Khối explanation của bài tập cũng không có để nói vì sao lọc theo 'hết giờ' sai.",
+      "nguon": null,
+      "de_xuat": "Bỏ biến `ma` khỏi starter, cho nhật ký nhiều request hơn và yêu cầu tìm request đầu tiên hết giờ rồi in hành trình của nó, để đầu ra phụ thuộc vào việc hiểu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Loại lỗi nhiều nhất thường là hậu quả, không phải nguyên nhân.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý gần nguyên câu giữa explanation, keyTakeaways, summary, list, diagram và closing ('đếm sau khi có giả thuyết', 'gắn mã định danh trước khi cần' mỗi ý xuất hiện 3-4 lần), trong khi thân bài thiếu cơ chế.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyTakeaways sao cho mỗi trường thêm một góc nhìn (ví dụ giới hạn của mẹo, điều kiện cần để đọc được một request).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "nơi mọi thứ hết thời gian chờ vì một chỗ nào đó ở dưới chậm lại",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ Anh phổ biến không được nêu: 'timeout', 'request ID / correlation ID / trace ID', 'log' đều chỉ xuất hiện dưới dạng dịch ('hết thời gian chờ', 'mã định danh request', 'nhật ký'); người học không tra được trên công cụ thật. Khối sim lại gọi là 'yêu cầu', không nhất quán với 'request' ở các khối khác.",
+      "nguon": null,
+      "de_xuat": "Nêu từ gốc ở lần đầu: 'hết thời gian chờ (timeout)', 'mã định danh request (request ID, còn gọi correlation ID)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in 3 dòng 'hết giờ' (kể cả của r-17) - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 5 dòng, khớp expectedOutput từng ký tự."
+    },
+    {
+      "where": "sections[7] sim log-rank",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission 'log-rank' có trong lib/tools/mission-ids.json và lib/tools/terminal/missions.ts."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "thừa thì dòng quan trọng chìm trong nhiễu và phí ghi log tính theo số dòng — phần lớn dịch vụ log tính phí theo dung lượng (GB nạp vào), một số tính theo số sự kiện được đánh chỉ mục; cần tra để viết cho đúng."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nhat-ky-va-dau-vet-he-thong",
+      "noi_dung": "Bài kia dạy mốc giờ phải đồng bộ vì đồng hồ các máy lệch nhau; bài này xếp thứ tự sự kiện giữa nhiều dịch vụ theo mốc giờ và khẳng định chỉ thứ tự mới tách được nhân quả mà không nêu giới hạn đó."
+    },
+    {
+      "slug": "di-cung-nhau-va-gay-ra-nhau",
+      "noi_dung": "Bài kia dạy tương quan không phải nhân quả; quiz[2].explanation ở đây coi thứ tự thời gian là đủ để tách nhân quả khỏi trùng hợp."
+    }
+  ],
+  "diem_manh": "Một ca sự cố xuyên suốt (khoá bảng → tồn kho chậm → đơn hàng và cổng API hết giờ) nối lead, comparison, exercise và chart, và bài tập cho người học tự thấy lọc theo 'hết giờ' che mất nguyên nhân.",
+  "giong_van": "Câu ngắn, tự nhiên, có giọng người kể ca trực đêm, nhưng thân bài chỉ một heading nên đọc như một ghi chú dài hơn là một mạch lập luận, và thuật ngữ gốc (timeout, request ID) bị dịch hết."
+}

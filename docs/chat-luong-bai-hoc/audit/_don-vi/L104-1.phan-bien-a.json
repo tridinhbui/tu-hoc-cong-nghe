@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "freelancer-tom-tat-brief-roi-rac-thanh-mot-trang",
+    "where": "sections[8].segments[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lỗi có thật. Trường task của chính khối aiLab chỉ ghi 'khổ A3'; 'in ngang' (hướng giấy) không có trong tin gốc, nên theo đúng quy tắc bài dạy ('Dòng nào không tìm được là AI tự thêm') đây là chỗ AI tự thêm, nhưng segments[1] không có trường error nên bị chấm là gắn nhầm (spotFalse). segments[4] 'logo của nhà xuất bản' cũng thêm chi tiết khách không nói (task: 'khách sẽ gửi logo'), dù yếu hơn vì có thể coi là suy luận. SpotErrorLab đặt ok = caught === errorIdx.length && falseFlags <= 1, nên người học gắn cờ cả hai chỗ tự thêm này (cùng hai lỗi chính thức) có falseFlags = 2 và bị trượt. Hạ từ Critical xuống High: gắn cờ riêng 'in ngang' vẫn qua (1 cờ nhầm được dung thứ), trượt chỉ xảy ra khi bắt cả hai; nhưng phản hồi vẫn dạy ngược rằng 'in ngang' không phải chỗ tự thêm, và khối này ghi lượt qua bài thực hành.",
+    "bang_chung": "lib/lessons-data/freelancer-tom-tat-brief-roi-rac-thanh-mot-trang.json sections[8]: task = 'Khách chỉ nhắn: cần poster cho buổi ra mắt sách, khổ A3, hạn thứ Sáu 10/10, khách sẽ gửi logo, thích màu xanh'; segments[1] = 'Khổ giấy: A3, in ngang.' (không có error); segments[4] = 'Khách sẽ gửi logo của nhà xuất bản.' (không có error); chỉ segments[3] và [5] có error. components/lesson-blocks/AiLabBlock.tsx dòng 192-193: falseFlags = flags không có error; ok = caught === errorIdx.length && falseFlags <= 1. Gắn cờ {1,3,4,5}: caught=2/2, falseFlags=2 -> ok=false. Chuỗi 'in ngang' chỉ xuất hiện đúng một lần trong bài (grep)."
+  }
+]

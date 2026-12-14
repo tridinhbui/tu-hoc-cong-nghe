@@ -1,0 +1,114 @@
+{
+  "slug": "dong-y-nhan-tin-va-cach-ngung",
+  "id": 2498,
+  "unit": "L131-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.s2.choices[0].label",
+      "quote": "Gửi họ một tin xin đồng ý trước, chỉ gửi khuyến mãi khi họ nói có",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhánh 'good' của kịch bản dạy gửi một tin chủ động tới 40 người chưa từng đồng ý để xin đồng ý. Ở nhiều nơi chính tin xin đồng ý đó bị coi là tin tiếp thị cần đồng ý trước (cơ quan bảo vệ dữ liệu Anh đã phạt Flybe và Honda năm 2017 vì gửi email hỏi khách có muốn nhận tin không). Bài khắp nơi khuyên 'không chắc thì hỏi pháp chế' nhưng ở đúng chỗ có rủi ro pháp lý lại thưởng điểm cho hành động chưa hỏi; với quy định Việt Nam (chống tin nhắn rác, bảo vệ dữ liệu cá nhân) tôi chưa chắc tin xin đồng ý có bị tính là tin quảng cáo không.",
+      "nguon": null,
+      "de_xuat": "Đổi nhánh good thành: không gửi khuyến mãi cho 40 người; xin đồng ý ở lần tương tác tiếp theo do khách chủ động (đơn mới, trang web, quầy), hoặc hỏi pháp chế trước khi gửi tin xin đồng ý. Sửa trong chính khối scenario.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[3].label",
+      "quote": "Khách bấm huỷ: xoá khỏi danh sách ngay",
+      "loai": "ky-thuat",
+      "vi_sao": "Xoá hẳn khách khỏi danh sách làm mất bản ghi từ chối: lần sau nhập lại danh sách khách mua hàng thì họ quay lại và bị gửi tiếp - đúng lỗi ở lead. Thân bài (cột 'đã từ chối', practicePrompt) dạy đánh dấu, còn quiz[2].options[0] 'Xoá hoặc đánh dấu' coi hai việc như nhau.",
+      "nguon": null,
+      "de_xuat": "Sửa diagram thành 'Khách huỷ: đánh dấu đã từ chối, không xoá'; sửa đáp án quiz[2] thành 'Đánh dấu đã từ chối và dừng gửi ngay', explanation nói vì sao không xoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Mỗi tin có cách huỷ rõ ràng; khi khách bấm, đánh dấu và dừng ngay.",
+      "loai": "su-pham",
+      "vi_sao": "Flow chỉ xử lý khách 'bấm' huỷ, trong khi chính lead và kịch bản là khách nhắn tự do 'đừng gửi tin nữa' - kênh từ chối hay bị bỏ sót nhất. Với SMS, cách huỷ thường là nhắn lại một từ khoá, không phải bấm.",
+      "nguon": null,
+      "de_xuat": "Thêm vào detail: lời từ chối qua bất kỳ kênh nào (nhắn tự do, gọi điện, nói trực tiếp) đều phải ghi vào cột 'đã từ chối'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Quy định cụ thể mỗi nơi mỗi khác, nên chỗ nào không chắc thì hỏi bộ phận pháp chế.",
+      "loai": "su-pham",
+      "vi_sao": "Ý 'hỏi pháp chế' lặp ở whyItMatters, explanation, quiz[0], quiz[4], keyTakeaways, list, callout, application.secondary - tám lần - thay vì dạy nền tảng chung mà người học cần biết trước khi hỏi: đồng ý trước khi gửi quảng cáo, có cách từ chối trong mọi tin, dừng trong thời hạn, giữ bằng chứng đồng ý. Người làm cửa hàng nhỏ thường không có bộ phận pháp chế.",
+      "nguon": null,
+      "de_xuat": "Giữ lời khuyên hỏi chuyên gia ở callout; ở chỗ khác thay bằng nội dung, và nêu tên văn bản Việt Nam liên quan sau khi tra nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Màu sắc khách thích để gửi tin cá nhân hoá hơn",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của quiz[3] gần như vô nghĩa (luật 3-4): 'Màu sắc khách thích...', 'Địa chỉ nhà của khách để tính phí vận chuyển sau', 'Chỉ cần tên khách, vì đồng ý thì luôn luôn đúng mãi' - câu thành câu một phương án. quiz[0] cũng có ba nhiễu tuyệt đối dễ loại.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Chỉ cần một cột đồng ý có/không cho mọi loại tin', 'Lưu ngày mua hàng gần nhất làm ngày đồng ý'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: danh sách lớn dần mà không ai hỏi",
+      "loai": "bien-tap",
+      "vi_sao": "Chỉ một heading cho cả bài; thân bài là flow → comparison → list liền nhau, comparison và list là hai khối liệt kê không có đoạn nối (chuẩn mục 2, luật 1). Cơ chế (vì sao phải lưu ngày/kênh, ai hỏi tới) chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề như 'Đồng ý phải chứng minh được' và một paragraph giữa comparison và list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Họ chưa chắc đã đồng ý nhận tin khuyến mãi",
+      "loai": "quiz",
+      "vi_sao": "Đáp án là phương án ngắn nhất và là câu duy nhất có rào đón ('chưa chắc') giữa ba câu khẳng định tuyệt đối - đoán được mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu cũng có sắc thái, vd. 'Đã mua thì được gửi tin về sản phẩm cùng loại họ đã mua'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã. Kiểm đồ thị kịch bản bằng python3: mọi next trỏ tới nút có thật, không nút cụt, ba kết thúc (bad1, bad2, good)."
+    },
+    {
+      "where": "lib/ai-work-lessons/s54-d.ts",
+      "ket_qua": "khop",
+      "ghi_chu": "node scripts/check-lesson-batch.mjs trên tệp nguồn: OK (dài nhất 16%, ngắn nhất 24%); tự đo độ dài phương án từng câu bằng python3."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Gửi họ một tin xin đồng ý trước, chỉ gửi khuyến mãi khi họ nói có — Theo quy định Việt Nam hiện hành (Nghị định chống tin nhắn rác, Luật/Nghị định bảo vệ dữ liệu cá nhân, 2026-11), tin nhắn chủ động xin đồng ý gửi tới người chưa đồng ý có bị coi là tin quảng cáo cần đồng ý trước không?",
+    "Huỷ có hiệu lực ngay, không phải sau đợt khuyến mãi. — Quy định Việt Nam hiện hành cho thời hạn ngừng gửi sau khi người nhận từ chối là bao lâu?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản với con số cụ thể (18 người từ chối, 40 người chưa đồng ý) tách đúng hai trường hợp khác nhau, và comparison đặt dòng xin đồng ý rõ cạnh dòng mập mờ.",
+  "giong_van": "Giọng thân thiện, câu ngắn, ví von xin số điện thoại dễ nhớ; nhưng lời khuyên 'hỏi pháp chế' lặp tới mức thành điệp khúc thay cho nội dung."
+}

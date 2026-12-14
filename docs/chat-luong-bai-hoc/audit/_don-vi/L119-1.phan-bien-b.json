@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "cau-hoi-lech-ngoai-pham-vi-tro-ly-co-tu-choi",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lõi lời buộc đúng nhưng cơ chế bị nêu sai. Trong lessons-data, 'Câu cuối' khớp đúng options[3] (balanceLessonQuizzes chạy lúc build, thứ tự trong JSON đã là thứ tự đã cân), và BossBattleModal chỉ nhận 3 câu cố định trong DashboardClient chứ không nhận quiz bài học. Nhưng quiz bài học được đảo phương án và hiện kèm explanation ở app/api/stage-exam, app/api/solo-boss/questions và app/api/knowledge-challenge. Ở các chỗ đó 'Câu cuối' trỏ vào một phương án ngẫu nhiên. Vế thứ hai (lý do yếu) không phải lỗi: lời giải nêu từ chối quá tay, đó là một lý do hợp lệ, chỉ thiếu ý không chỉ người phụ trách. Người học không bị chấm sai, chỉ gặp một tham chiếu vị trí khó hiểu, nên High là thổi phồng.",
+    "bang_chung": "app/api/stage-exam/route.ts:184-191: const order = shuffle(q.options.map(...)); options: order.map(...), explanation: q.explanation. components/DashboardClient.tsx:3049-3068: BossBattleModal questions là 3 câu cố định của t.dashboard.boss. lessons-data quiz[2].options[3] = 'Tôi không thể trả lời bất kỳ câu nào...'"
+  },
+  {
+    "slug": "khi-tro-ly-tu-tin-tra-loi-sai-mot-con-so",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chính bài có ba chỗ nói con số không có trong tài liệu vẫn có thể đến từ bản dặn: phần explanation mở đầu (ba nơi), paragraph sections[3] ('bản dặn có một dòng làm lệch số (như làm tròn)'), flow sections[4].steps[1] ('làm 25.000 thành 30.000'), cộng thêm quiz[2]. Flow sections[4] xếp bước 2 là đọc bản dặn, còn bước 3 đặt điều kiện 'Số không có trong tài liệu VÀ bản dặn không ảnh hưởng'. Câu hỏi nói 'theo thứ tự lần theo' nhưng không loại trừ bản dặn, vậy mà lời giải khẳng định trợ lý là 'nguồn duy nhất còn lại'. Câu này sai so với chính bài. practicePrompt hỏi cùng ý nhưng ghi đúng 'Bản dặn không nói gì về số', và đó là điều kiện quiz[0] bỏ sót. Đáp án khoá vẫn là phương án tốt nhất trong bốn, vì không phương án nào nhắc bản dặn, nên không ai bị chấm sai. Thiệt hại nằm ở việc dạy sai: bỏ qua một bước của phương pháp. Mức Medium, không tới High.",
+    "bang_chung": "sections[4].steps[2].detail: 'Số không có trong tài liệu và bản dặn không ảnh hưởng, nghĩa là trợ lý điền cho đủ câu.' quiz[2]: dòng 'làm tròn' biến 25.000 thành 30.000, và lời giải nói sửa ở bản dặn."
+  },
+  {
+    "slug": "khi-tro-ly-tu-tin-tra-loi-sai-mot-con-so",
+    "where": "diagram[1].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo diagram[0], 'Không có' là con số trợ lý nêu không có trong tài liệu nền, và nhãn này quy trường hợp đó về lỗi tài liệu. Flow sections[4].steps[2], quiz[0] và aiLab (300.000 'không có ở tệp nào: trợ lý tự suy ra', 45.000 là 'trợ lý bịa') lại quy đúng trường hợp đó về trợ lý tự suy ra. Sơ đồ mâu thuẫn trực tiếp với thân bài. Riêng ví dụ làm tròn mà lời buộc nêu thì còn tranh cãi được: 25.000 có trong tài liệu, nên ca đó có thể rơi vào diagram[2] ('có một bản đúng nhưng trợ lý vẫn sai: xem bản dặn'). Vì vậy kịch bản 'đi sửa tài liệu cho lỗi làm tròn' không chắc chắn, nhưng mâu thuẫn lõi là có thật.",
+    "bang_chung": "diagram[1]: 'Không có hoặc có hai bản: lỗi ở tài liệu' và sections[4].steps[2].label: 'Nếu số không ở đâu cả, trợ lý tự suy ra'. aiLab segment 300.000: 'không có ở tệp nào: trợ lý tự suy ra'."
+  }
+]

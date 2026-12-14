@@ -1,0 +1,154 @@
+{
+  "slug": "chu-dong-gay-loi-de-hoc",
+  "id": 170,
+  "unit": "L011-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Loại gây hậu quả nặng nhất nếu xảy ra mà không có cơ chế xử lý",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng. Chọn sự cố để thử theo hậu quả tiềm tàng hoặc theo tần suất ước lượng là cách ưu tiên chuẩn trong chaos engineering, nên cả options[0] lẫn options[1] (\"Loại có xác suất cao nhất theo phân tích rủi ro của hệ thống hiện tại\") đều bảo vệ được. Bắt đầu từ sự cố đã xảy ra là một heuristic hợp lý chứ không phải đáp án duy nhất. explanation chỉ bác phương án \"chưa từng xảy ra\", còn hai phương án này thì không bác.",
+      "nguon": null,
+      "de_xuat": "Viết lại hai nhiễu thành sai lầm thật, ví dụ \"loại dễ dựng nhất trong môi trường thử nghiệm, dù chưa từng gây hậu quả gì\", hoặc đổi câu hỏi để nó có điều kiện (\"đội mới bắt đầu, chưa có phân tích rủi ro, đã có biên bản ba sự cố cũ\"). Thêm vào explanation lý do vì sao hậu quả/xác suất ước lượng kém tin cậy hơn dữ liệu sự cố thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Về thứ tự: bắt đầu bằng loại lỗi ĐÃ TỪNG xảy ra thật.",
+      "loai": "su-pham",
+      "vi_sao": "Nội dung của quiz[4] (nên thử loại lỗi nào trước) chỉ được dạy trong closing; thân bài không có heading hay đoạn nào về cách chọn sự cố để thử. Closing còn chép gần nguyên văn quiz[4].explanation.",
+      "nguon": null,
+      "de_xuat": "Đưa nội dung chọn sự cố để thử vào thân bài, trong một paragraph ngay sau list bốn điều kiện ở sections[5]. Paragraph đó so sánh ba cách ưu tiên (sự cố đã xảy ra, hậu quả, tần suất) và nói khi nào dùng cách nào. Khối mới nằm trước scenario ở sections[9] thì tăng chỉ số của khối thực hành; nếu muốn tránh thì gộp nội dung vào sections[6] thay vì thêm khối.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Vì các cơ chế dự phòng cần được kích hoạt định kỳ để không bị hỏng do lâu không dùng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng. Câu hỏi không có giới hạn kiểu \"quan trọng nhất\", và đường dự phòng không được chạy thì mục dần (lệch cấu hình, thông tin đăng nhập hết hạn). Chính whyItMatters và lead của bài cũng nói cơ chế chưa thử thì chưa được chứng minh. explanation không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Lý do cốt lõi …\" và bác phương án này trong explanation, hoặc viết lại nhiễu thành một sai lầm thật (ví dụ \"Vì gây lỗi chủ động không có rủi ro nếu làm ở môi trường thật vào giờ thấp điểm\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Vì lỗi tự xảy ra quá hiếm nên đội không có đủ cơ hội để rèn luyện kỹ năng xử lý",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng. Rèn người trực xử lý sự cố là mục đích được nêu công khai của các buổi diễn tập (game day). Câu hỏi không giới hạn nên người hiểu bài vẫn bảo vệ được phương án này, và explanation không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành một hiểu lầm thật, hoặc thêm vào câu hỏi giới hạn \"điểm mấu chốt\" và giải thích trong explanation vì sao rèn kỹ năng chỉ là lợi ích phụ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Giả thuyết sai mới là kết quả",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không có ví dụ thật nào: trường company là một khẩu hiệu, description lặp lại sections[8]. Câu \"tỷ lệ đó cao hơn nhiều so với mức người ta nghĩ\" là một khẳng định định lượng không có nguồn, và lặp lại ở sections[8] lẫn quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một trường hợp có thật, có năm và tên (ví dụ Chaos Monkey của Netflix hoặc chương trình diễn tập DiRT của Google), sau khi tra nguồn. Bỏ khẳng định tỷ lệ, hoặc dẫn số liệu có nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Một nút dừng làm được ngay.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế chỉ được nêu chứ không được giải thích. Hai trong bốn điều kiện chỉ có một dòng: thân bài không nói nút dừng gồm điều kiện dừng nào (ngưỡng chỉ số), vì sao phải biết trước nó, hay chọn phạm vi ảnh hưởng (blast radius) thế nào. Phần này chỉ có trong flow ở sections[10], sau scenario. Bài cũng không nói giới hạn của môi trường thử nghiệm (khác lưu lượng, khác dữ liệu) hay khi nào thì nên ra môi trường thật.",
+      "nguon": null,
+      "de_xuat": "Mở rộng sections[6] thành hai, ba đoạn nối nhau: điều kiện dừng viết bằng chỉ số đo được, phạm vi ảnh hưởng, và vì sao môi trường thử nghiệm không thay được môi trường thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Cam kết không bao giờ đụng môi trường thật thì bỏ mất phần có giá trị nhất.",
+      "loai": "su-pham",
+      "vi_sao": "Lời giải khẳng định môi trường thật là phần có giá trị nhất, nhưng thân bài không dạy điều đó. Thân bài nhấn mạnh môi trường thử nghiệm bắt được phần lớn lỗi gần như miễn phí, và bo-qua-2 còn nói cấu hình hai môi trường giống hệt nhau. Người học theo đúng bài dễ chọn options[1]. options[3] (thử một lần rồi đánh giá lại) cũng không được bác.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một câu nói vì sao cuối cùng vẫn phải thử ở môi trường thật, và bổ sung lời bác cho options[3] trong explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài trước kết thúc ở chỗ mọi cơ chế tự động chưa kích hoạt thử thì chưa được chứng minh.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý giữa các trường. lead gần trùng nguyên văn whyItMatters. Callout ở sections[2] chép explanation câu mở đầu (\"Cùng thông tin thu được, chi phí khác nhau rất xa\"). sections[3] chép practicePrompt.explanation. closing chép quiz[4].explanation, và keyTakeaways chép diagram. Bài ngắn nên tỷ lệ chữ lặp rất cao.",
+      "nguon": null,
+      "de_xuat": "Viết lại whyItMatters thành hệ quả cho người học (vì sao kỹ năng này đáng có), để lead làm cầu nối với bài trước. Viết lại closing để thêm một góc nhìn mới thay vì chép lời giải quiz.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Bốn điều kiện",
+      "loai": "bien-tap",
+      "vi_sao": "Heading chỉ là nhãn. Ba heading \"Ý tưởng, gói trong một câu\", \"Bốn điều kiện\", \"Đọc kết quả\" đọc riêng ra không thành dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, ví dụ \"Không viết giả thuyết trước thì mọi kết quả đều thành như đã đoán\", \"Kết quả khác dự đoán mới là thứ bạn trả công để có\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Đây cùng cơ chế với việc viết dự đoán trước khi gỡ lỗi ở chặng rà soát code.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dựa vào tiền đề của một track khác. Thiên kiến nhận thức muộn được dạy ở qua-tu-tin-va-neo-vao-cach-lam-dau-tien (id 1236, Chặng 10 của track personal), không ở track professional. Người học đi thẳng track này chưa chắc đã gặp, và quiz[0].explanation cũng dựa vào nó mà không giải thích.",
+      "nguon": null,
+      "de_xuat": "Giải thích trong một câu thiên kiến nhận thức muộn là gì (biết kết quả rồi thì nhớ là mình đã đoán vậy), thay vì trỏ sang chặng khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Lập luận này quan trọng khi thuyết phục đội",
+      "loai": "bien-tap",
+      "vi_sao": "Thiếu thuật ngữ gốc. Bài không nhắc tới chaos engineering, game day hay blast radius, là những tên người học sẽ gặp khi tự tìm tài liệu hoặc công cụ. Bài cũng không nêu công cụ hay cách gây lỗi cụ thể nào (tắt tiến trình, chặn mạng, làm chậm phụ thuộc).",
+      "nguon": null,
+      "de_xuat": "Giữ nguyên thuật ngữ Anh lúc giới thiệu lần đầu (chaos engineering, game day, blast radius), và thêm một danh sách ngắn các kiểu lỗi thường được gây có chủ đích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.gio-cao-diem.text",
+      "quote": "vào ba giờ chiều đông khách nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài dùng \"ba giờ chiều thứ ba\" làm hình ảnh cho thời điểm tốt để thử. Đúng nút kết thúc xấu lại lấy \"ba giờ chiều\" làm giờ cao điểm, khiến hình ảnh mâu thuẫn với chính nó.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"vào giờ cao điểm buổi tối\" hoặc một giờ khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "toàn bài", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code, exercise hay mã trong question; không có gì để chạy."}
+  ],
+  "cau_can_tra_nguon": [
+    "Tỷ lệ này cao hơn nhiều so với mức người ta nghĩ — có số liệu nào về tỷ lệ bài thử gây lỗi cho kết quả khác giả thuyết không?",
+    "Môi trường thử nghiệm bắt được phần lớn lỗi cấu hình mà chi phí gần bằng không — có nguồn nào cho chữ \"phần lớn\" không?",
+    "Loại đã từng xảy ra thật, vì bạn biết chắc nó sẽ xảy ra lại — Principles of Chaos Engineering có khuyên ưu tiên sự cố theo tác động tiềm tàng hoặc tần suất ước lượng không (nếu có thì quiz[4].options[0] và [1] cũng đúng)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario chuyển đổi dự phòng cơ sở dữ liệu cụ thể và thật: ứng dụng giữ kết nối tới địa chỉ cũ, mất sáu phút thay vì một phút. Nó minh hoạ đúng ý \"kết quả khác dự đoán mới có giá trị\", và cả ba nhánh xấu đều dạy được điều gì đó.",
+  "giong_van": "Câu ngắn, giọng tự nhiên như người giải thích cho đồng nghiệp, nhưng heading là nhãn và nhiều câu bị chép nguyên giữa lead, whyItMatters, callout, closing và lời giải quiz."
+}

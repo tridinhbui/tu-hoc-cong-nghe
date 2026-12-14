@@ -1,0 +1,135 @@
+{
+  "slug": "duyet-do-thi-rong-va-sau",
+  "id": 255,
+  "unit": "L020-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 4
+  },
+  "total": 77.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Đổi hàng đợi thành ngăn xếp là đổi hoàn toàn hành vi thuật toán trong khi mọi dòng khác giữ nguyên",
+      "loai": "ky-thuat",
+      "vi_sao": "Với cách đánh dấu đã thăm lúc ĐƯA VÀO (như khối code sections[10]), thay shift bằng pop không cho ra duyệt sâu trước thật. Đã chạy: đồ thị A:[B,C], C:[D,B] cho \"A C D B\" với bản ngăn xếp, còn DFS thật (cùng thứ tự đỉnh kề) cho \"A C B D\". Bản ngăn xếp này cũng không phát hiện chu trình theo kiểu \"đỉnh đang trên đường đi\" mà chính bài dạy ở sections[9]. Quiz[0] khẳng định cùng ý \"phần còn lại giống hệt nhau\".",
+      "nguon": null,
+      "de_xuat": "Thêm vào caption của sections[10] (hoặc callout) một câu giới hạn: bản đổi-một-dòng chỉ là \"gần sâu trước\"; DFS thật bằng ngăn xếp tường minh đánh dấu lúc LẤY RA, hoặc dùng đệ quy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "Bộ nhớ chỉ tỉ lệ với độ SÂU, nên nhẹ hơn nhiều với đồ thị rộng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cả hai cách đều giữ tập đã thăm cỡ O(V), nên tổng bộ nhớ không \"chỉ\" tỉ lệ với độ sâu. Riêng phần đường đi/ngăn xếp: bản đệ quy giữ O(độ sâu), nhưng bản ngăn xếp tường minh trong code đẩy mọi đỉnh kề nên giữ cỡ O(độ sâu × bậc). Trên đồ thị dạng đường dài thì sâu trước tốn nhiều hơn rộng trước.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: phần khác nhau là danh sách chờ (lớp so với đường đi); tập đã thăm thì hai bên như nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Cây thì không cần vì cây không có chu trình",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng với cây có gốc lưu danh sách con. Cây vô hướng biểu diễn bằng danh sách kề (đúng kiểu đồ thị vô hướng mà flow sections[12] dùng: \"B kề với A\") vẫn đi ngược A→B→A nếu không nhớ đỉnh cha hoặc đã thăm. Câu lặp lại ở quiz[1].explanation.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: \"cây có gốc, chỉ đi từ cha xuống con thì không cần; cây vô hướng thì ít nhất phải nhớ đỉnh cha\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].code",
+      "quote": "const u = rongTruoc ? cho.shift() : cho.pop();",
+      "loai": "su-pham",
+      "vi_sao": "Bài thuật toán nhưng không nêu độ phức tạp thời gian O(V + E) và vì sao (mỗi đỉnh vào danh sách chờ một lần, mỗi cạnh xét một/hai lần). Ngoài ra shift() trên mảng JavaScript là O(n), nên bản rộng trước này thực ra có thể O(V²) - đáng một câu cảnh báo khi người học chép mã.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn về O(V + E) và lưu ý shift() trong caption hoặc paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Đổi một dòng: hàng đợi là rộng trước, ngăn xếp là sâu trước",
+      "loai": "su-pham",
+      "vi_sao": "Caption không nêu đầu ra; người học phải tự chạy mới thấy \"A B C D E\" so với \"A C E B D\" - mà chính sự khác nhau đó là điểm của khối.",
+      "nguon": null,
+      "de_xuat": "Ghi đầu ra vào caption: Rộng trước A B C D E, Sâu trước A C E B D (sâu trước đi nhánh C trước vì pop lấy đỉnh vào sau cùng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Tuỳ đồ thị, không có quy luật nào chung cho hai cách duyệt này cả",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng chỉ nói \"Thường tốn hơn\", nghĩa là có ngoại lệ; và thực tế bộ nhớ đúng là tuỳ hình dạng đồ thị (rộng hay sâu). Nhiễu này gần đúng một nửa; phần \"không có quy luật\" mới là chỗ sai, nhưng lời giải không chỉ ra điều đó.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một nhầm lẫn rõ ràng hơn, hoặc thêm vào lời giải: quy luật là độ rộng so với độ sâu, nên \"không có quy luật\" là sai.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "lớp ba đã chạm tới gần như toàn bộ mạng lưới",
+      "loai": "nguon",
+      "vi_sao": "Phóng đại: ba bước giao tiếp chạm tới phần lớn mạng chứ chưa \"gần như toàn bộ\"; và gợi ý bạn thật dựa trên xếp hạng nhiều tín hiệu, không chỉ duyệt hai lớp. \"Bạn của bạn\" để làm \"company\" cũng mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Giảm khẳng định (\"lớp ba đã lớn tới mức hết ý nghĩa gợi ý\") và ghi đây là mô hình đơn giản hoá.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "và đánh dấu đã thăm lúc LẤY RA, nên ra một đường đi được nhưng không phải ngắn nhất, và một ô bị đưa vào nhiều lần",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: chỉ đổi pop() thành shift() (giữ đánh dấu lúc lấy ra) đã in đúng \"6 -1 6\". Đánh dấu lúc lấy ra chỉ làm tốn thêm, không làm sai kết quả, nên phần thứ hai của đề không được chấm; người học có thể nghĩ đó là lỗi đúng/sai. Gợi ý 2 gọi đó là \"dòng hay bị quên nhất\" trong khi ở đây quên nó không gây treo.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation của bài tập rằng đánh dấu lúc lấy ra vẫn đúng nhưng đẩy một ô nhiều lần; hoặc in thêm số ô đã đưa vào hàng đợi để phần đó cũng được chấm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In \"Rộng trước: A B C D E\" và \"Sâu trước: A C E B D\"; caption không nêu đầu ra."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 10 / -1 / 12, khác expectedOutput - starter trượt như mong muốn. Sửa vặt chỉ đổi pop() thành shift() đã qua - đó vẫn là kỹ năng chính của bài nên chấp nhận được."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng \"6\\n-1\\n6\"."
+    },
+    {
+      "where": "sections[3].text",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử nghiệm riêng: bản ngăn xếp đánh dấu lúc đưa vào cho A C D B, DFS thật cho A C B D trên A:[B,C], C:[D,B]."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Tính năng gợi ý bạn chung trên mạng xã hội là duyệt rộng trước hai lớp - cần nguồn mô tả hệ thống gợi ý thật, hay ghi là mô hình đơn giản hoá.",
+    "lớp ba đã chạm tới gần như toàn bộ mạng lưới - cần số liệu khoảng cách trung bình trong đồ thị mạng xã hội (ví dụ đo trên Facebook)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài dựng toàn bộ trên một ý gọn - hàng đợi so với ngăn xếp - và kéo ý đó qua flow, bài tập mê cung (sâu trước thất bại trước khi rộng trước thành công) và tình huống công cụ quét liên kết.",
+  "giong_van": "Câu ngắn, heading là mệnh đề (\"Dòng mã bị quên nhiều nhất\"), giọng như người giải thích cho đồng nghiệp; ba đoạn cuối mở bằng \"Một lưu ý\", \"Cuối cùng\" hơi giống ghi chú nối thêm."
+}

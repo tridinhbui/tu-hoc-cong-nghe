@@ -1,0 +1,114 @@
+{
+  "slug": "kiem-chung-du-an-nho-bang-soat-su-that-truoc-khi-dang",
+  "id": 2214,
+  "unit": "L103-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].steps[3].detail",
+      "quote": "Gửi mục cần người khác xác nhận cho đúng người",
+      "loai": "su-pham",
+      "vi_sao": "Luồng làm việc ngụ ý chỉ một số mục cần người khác xác nhận (mục còn lại bạn tự mở nguồn là đủ), trong khi quiz[1], practicePrompt và callout bắt mọi dòng phải có người xác nhận khác người viết và coi tự ghi tên mình là \"thủ tục rỗng\". Người học không biết dòng nào mình được tự xác nhận.",
+      "nguon": null,
+      "de_xuat": "Nói rõ một luật: hoặc mọi dòng cần người thứ hai, hoặc phân biệt mục tự đối chiếu được với tài liệu (ghi tên mình + nguồn) và mục cần người chịu trách nhiệm số liệu xác nhận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "AI không giữ bảng của bạn giữa các lần dùng nếu bạn không đưa lại",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiều công cụ AI năm 2026 có tính năng ghi nhớ giữa các cuộc trò chuyện và dự án/tệp đính kèm lưu sẵn; bài 2247 (bo-nho-cua-cong-cu-nho-gi-ve-ban) dạy đúng điều đó. Câu này chỉ dùng để loại một nhiễu vốn đã sai, nên không làm lệch đáp án, nhưng đặt một mô hình sai về công cụ.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"bảng là dấu vết của nhóm; không nên phụ thuộc vào việc công cụ AI có nhớ hay không\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bảng chỉ có bốn cột: mục cần soát (con số, ngày, tên, câu mạnh), nguồn đã dùng (tên tài liệu, mục hoặc trang), người xác nhận, và ngày xác nhận.",
+      "loai": "bien-tap",
+      "vi_sao": "Đoạn này liệt kê bốn cột rồi khối list ngay sau liệt kê lại đúng bốn cột; thân bài chỉ có một heading dạng nhãn (\"Bốn cột, một trang\"), nên phần dạy là liệt kê thay vì giải thích vì sao mỗi cột cần (vd. vì sao ngày quan trọng chỉ được nói nửa câu).",
+      "nguon": null,
+      "de_xuat": "Gộp đoạn và list thành một khối; thêm đoạn giải thích cơ chế: vì sao người xác nhận phải khác người viết (soát độc lập), vì sao cần ngày (tài liệu có phiên bản), và heading dạng mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Bảng soát bốn cột: mục, nguồn, người xác nhận, ngày; thiếu một cột thì chưa đăng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như nguyên văn summary.formula (\"Mục cần soát + nguồn + người xác nhận + ngày; thiếu một cột thì chưa đăng.\") và keyTakeaways[0]; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới, ví dụ bảng có giá trị nhất vào ngày có người hỏi lại một con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Những chỗ suýt sai, để sau này biết loại lỗi nào hay gặp",
+      "loai": "su-pham",
+      "vi_sao": "Việc ghi chỗ suýt sai chỉ xuất hiện ở realWorldExample, keyTakeaways và nút \"good\" của scenario (khối thực hành thứ hai, nằm trong mục gập); thân bài hiển thị không dạy nó, nhưng quiz hỏi riêng một câu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong đoạn thân bài về việc ghi chỗ suýt sai và biến nó thành dòng nhắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì bảng đã lưu sẽ tự động sửa bài nếu có sai",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không ai tin; cùng \"Danh sách những người không được xem bảng này\" (quiz[3]) và \"Mục cần soát, mức độ hay của câu văn, cỡ chữ\" (quiz[0]) khiến quiz dễ loại trừ mà không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Để đếm số bài đã soát trong tháng cho báo cáo\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s1.text",
+      "quote": "Còn 20 phút.",
+      "loai": "bien-tap",
+      "vi_sao": "lead và practicePrompt nói còn mười phút, kịch bản nói còn 20 phút cho cùng tình huống chiều thứ Sáu.",
+      "nguon": null,
+      "de_xuat": "Thống nhất mốc thời gian.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong question; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không giữ bảng của bạn giữa các lần dùng nếu bạn không đưa lại — công cụ AI phổ biến (ChatGPT, Claude, Gemini) ở 2026-11 có ghi nhớ giữa các cuộc trò chuyện/dự án không, và mặc định bật hay tắt?",
+    "AI không có nguồn công ty nên không xác nhận được — với công cụ AI nối vào kho tài liệu công ty (Drive, SharePoint), câu này cần sửa thành lý do trách nhiệm thay vì lý do không truy cập được?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bo-nho-cua-cong-cu-nho-gi-ve-ban",
+      "noi_dung": "Bài 2247 dạy rằng một số công cụ ghi nhớ giữa các cuộc trò chuyện; quiz[2].explanation ở đây nói AI không giữ bảng giữa các lần dùng nếu bạn không đưa lại."
+    }
+  ],
+  "diem_manh": "Gom bốn kỹ năng của các bài 11-14 thành một công cụ dùng lại được, và aiLab spotError bắt đúng lỗi nguy hiểm nhất: AI tự điền tên người xác nhận và nguồn cho dòng trông đã xong.",
+  "giong_van": "Tiếng Việt tự nhiên, ví dụ danh sách kiểm tra trước cất cánh hợp; nhưng một heading dạng nhãn và các trường lặp gần nguyên văn công thức bốn cột làm bài đọc như mục lục."
+}

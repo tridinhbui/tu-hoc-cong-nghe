@@ -1,0 +1,111 @@
+{
+  "slug": "nhan-viec-gap-luc-dang-ban",
+  "id": 2062,
+  "unit": "L088-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Câu đầu cho sếp thấy cái giá của lựa chọn và trao quyền chọn cho sếp.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí. Trong tệp đã dựng, đáp án đúng ('Nếu làm việc này thì em lùi việc A sang thứ Hai, anh chọn giúp em') nằm ở index 3, còn câu đầu là 'Em sẽ cố hết sức, nếu chậm thì mong anh thông cảm giúp em', đúng phương án mà vế cuối của lời giải chê. Người học chọn đúng sẽ đọc thấy lời giải khen một câu khác.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Câu nêu rõ lùi việc A sang thứ Hai cho sếp thấy cái giá...'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[0].detail",
+      "quote": "Trả lời một câu: 'Em xem lịch nhóm và báo anh trong 15 phút.'",
+      "loai": "bien-tap",
+      "vi_sao": "Các mốc thời gian không khớp nhau. Flow hẹn sếp 15 phút, trong khi heading 'Bốn bước hai phút', comparison 'Mất hai phút cân nhắc' và application 'bạn trả lời trong hai phút' đều nói hai phút. Người học không biết mình có bao lâu.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: cho sếp một mốc ngắn (15 phút) để xem lịch, và nói rõ 'hai phút' là lúc đã có sẵn bảng việc từ application.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nhưng sếp chưa thấy lịch của nhóm, nên sếp tin nhóm còn chỗ.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là cơ chế duy nhất bài nêu (sếp không thấy lịch nhóm), và nó chỉ chiếm một paragraph. Bài không dạy cách phân biệt gấp với quan trọng, dù keyTakeaways[0] nói 'Việc gấp không tự động là việc quan trọng'. Bài cũng không nói giới hạn: khi nào nên nhận ngay không mặc cả (sự cố, sếp đã biết lịch nhóm), và nên làm gì khi sếp bảo 'làm hết'.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list: hai câu hỏi để tách gấp khỏi quan trọng, và một trường hợp nên nói 'vâng' ngay.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Bốn bước hai phút",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn bước Hỏi, Nhìn, Đề xuất, Báo xuất hiện ba lần liền nhau với cùng nội dung: diagram, list sections[6] và flow sections[7]. Flow chỉ thêm chi tiết nhỏ. Bài chỉ có hai heading, và heading này là nhãn chứ không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Bỏ list, giữ flow. Đổi heading thành mệnh đề, ví dụ 'Cho sếp thấy cái giá trước khi nhận'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Việc gấp là phép thử: bạn nói với sếp bằng lựa chọn, không bằng một chữ 'vâng'.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép gần nguyên văn lead ('trả lời sếp bằng lựa chọn thay vì một chữ 'vâng''), keyTakeaways[1] và whyItMatters. Câu này không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết closing theo hệ quả, ví dụ 'Sếp không chọn được thứ sếp không thấy; việc của bạn là cho sếp thấy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Báo tất cả mọi người trong công ty về việc bị lùi",
+      "loai": "quiz",
+      "vi_sao": "Hai phương án nhiễu 'báo cả công ty' và 'không cần báo, vì lùi vài ngày thì không ai để ý đâu' không phải sai lầm người học thường mắc. Câu hỏi thực chất còn hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm có thật, ví dụ 'Báo người chờ khi đã làm xong việc gấp, để có ngày mới chính xác'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "không có bữa ăn miễn phí",
+      "loai": "bien-tap",
+      "vi_sao": "'Không có bữa ăn miễn phí' là cách dịch sát thành ngữ 'no free lunch', nghe lạ trong ngữ cảnh nấu cơm cho gia đình. 'Hai lò đang cháy' và 'bà bên nhà gọi' cũng không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "Viết 'phải chọn tắt nồi nào, không thể nấu thêm mà không bớt gì', và 'hai bếp đang đỏ lửa', 'bà ở nhà bên gọi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Em nhận được nếu lùi việc C sang thứ Hai",
+      "loai": "quiz",
+      "vi_sao": "Đề bài không đặt tên các việc là A, B, C, cũng không nói hôm nay là thứ mấy, nên 'việc C' và 'thứ Hai' không đối chiếu được với 'một việc lùi được 2 ngày'. Lời giải 'Câu đầu đưa cho sếp...' cũng gọi theo vị trí. practicePrompt không bị đảo nên mức thấp.",
+      "nguon": null,
+      "de_xuat": "Nêu trong đề 'việc C hạn thứ Năm, lùi được tới thứ Hai'. Gọi phương án đúng theo nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario có ba lựa chọn ở nút đầu, mỗi nhánh sai có hậu quả cụ thể và tin được. Nhánh đúng còn dạy kiểm lại con số AI làm tròn sai và báo người đang chờ việc bị lùi.",
+  "giong_van": "Giọng gần gũi, câu ngắn, rõ ràng. Nhưng ý 'lựa chọn thay vì vâng' lặp ở bốn trường, và phép so sánh căn bếp có vài cụm dịch sát nghe không tự nhiên."
+}

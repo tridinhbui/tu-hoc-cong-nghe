@@ -1,0 +1,29 @@
+{
+  "unit": "L142-4",
+  "claims": [
+    {
+      "slug": "du-an-nho-bot-doc-thuc-don-hoac-danh-muc-cua-shop",
+      "where": "quiz[0].explanation",
+      "quote": "'Làm quen' không có nghĩa vì bot không học lại từ câu bạn hỏi",
+      "claim": "Bot không học lại từ câu bạn hỏi (nên hỏi nhiều loại câu không giúp bot 'làm quen').",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/8590148-memory-faq",
+          "trich": "Temporary chats do not create or update memories, even with personalization on."
+        },
+        {
+          "url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context",
+          "trich": "Memory is on by default for Free, Pro, Max, and Ultra plans"
+        },
+        {
+          "url": "https://support.google.com/gemini/answer/15637730",
+          "trich": "The memory of your past Gemini chats"
+        }
+      ],
+      "de_xuat": "Viết lại vế này cho đúng: bot không được huấn luyện lại từ câu bạn hỏi, nên hỏi nhiều kiểu câu không làm nó giỏi hơn. Thêm một dòng ở bước 'Sửa và hỏi lại': nếu công cụ có bật ghi nhớ (ChatGPT, Claude, Gemini đều có), hãy chạy bộ thử trong chat tạm thời hoặc chat ẩn danh, hoặc tắt ghi nhớ, để câu trả lời lần trước không lẫn vào lần chấm sau.",
+      "ghi_chu": "Hiểu theo nghĩa 'mô hình không được huấn luyện lại theo thời gian thực' thì câu này đúng, và lý do loại phương án 'làm quen' vẫn đứng vững. Nhưng nói tuyệt đối thì nó sai với các chatbot phổ thông ở 2026-11: ChatGPT có saved memories và reference chat history; Claude bật memory mặc định cho các gói Free/Pro/Max/Ultra và có tìm kiếm chat cũ; Gemini dùng ghi nhớ từ chat cũ (chỉ với tài khoản Google cá nhân, chưa có cho mọi người). Hệ quả thực tế với bài dự án: khi hỏi lại đúng 10 câu cũ sau khi sửa tài liệu, ghi nhớ có thể làm lẫn kết quả. Cả ba đều có cách tránh (chat tạm thời / ẩn danh / tắt ghi nhớ). Bot nhúng trên website của shop thường không có ghi nhớ kiểu này. Hạn chế: hết lượt tìm kiếm web của lượt chạy nên không tra thêm được; ba trang hỗ trợ chính thức trên được mở trực tiếp bằng WebFetch. Trang Gemini không nói tính năng có bật mặc định hay không."
+    }
+  ]
+}

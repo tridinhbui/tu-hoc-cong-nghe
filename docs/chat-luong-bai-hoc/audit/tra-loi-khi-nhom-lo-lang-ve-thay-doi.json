@@ -1,0 +1,106 @@
+{
+ "slug": "tra-loi-khi-nhom-lo-lang-ve-thay-doi",
+ "id": 2077,
+ "unit": "L089-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[8].task",
+   "quote": "Không hứa được: có ai bị giảm giờ hay không.",
+   "loai": "su-pham",
+   "vi_sao": "Cùng một câu hỏi 'có ai bị giảm giờ/ca' được xếp loại 'chưa biết kèm mốc' ở openingQuestion và realWorldExample, nhưng là 'không hứa được' ở aiLab. Bài không giải thích ranh giới giữa 'chưa biết' và 'không được hứa' (hai loại chồng lên nhau), trong khi quiz[0] hỏi ba loại như một phân loại rạch ròi.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph nói rõ: 'chưa biết' là điều sẽ có câu trả lời vào một mốc; 'không được hứa' là điều nằm ngoài quyền bạn (nhân sự, pháp chế) dù biết hay không; dùng ví dụ thống nhất.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].rows[0][2]",
+   "quote": "Cách nộp phiếu đổi từ 6/10",
+   "loai": "bien-tap",
+   "vi_sao": "Bài nói về thay đổi cách chia ca (câu mở đầu, aiLab, comparison: 'thay đổi bắt đầu 6/10'), nhưng bảng feynman ghi điều đã biết là cách nộp phiếu — tình huống của bài trước; hai dòng của cùng bảng nói về hai thay đổi khác nhau.",
+   "nguon": null,
+   "de_xuat": "Đổi thành 'Cách chia ca mới bắt đầu từ 6/10'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vì sao lời hứa nhẹ nhàng lại nguy hiểm",
+   "loai": "su-pham",
+   "vi_sao": "Chỉ có một heading; trực giác hướng dẫn viên xe hỏng (subtitle nhắc tới) nằm trong feynman bị gập. Ba loại câu trả lời — xương sống của bài — chỉ xuất hiện dưới dạng list không có heading hay đoạn giải thích.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề trước list (vd. 'Mỗi câu hỏi thuộc một trong ba loại, và mỗi loại có một cách trả lời') kèm paragraph giải thích.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": true
+  },
+  {
+   "where": "sections[5].items[0]",
+   "quote": "Đã biết: nói ngắn, chính xác, kèm nguồn nếu cần.",
+   "loai": "bien-tap",
+   "vi_sao": "flow → list → comparison liền nhau không có đoạn nối (luật hình dạng 1); list lặp lại nội dung bước 3 của flow.",
+   "nguon": null,
+   "de_xuat": "Gộp list vào flow bước 3 hoặc thêm paragraph nối giải thích vì sao mỗi loại cần câu khác nhau.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": true
+  },
+  {
+   "where": "quiz[2].options[0]",
+   "quote": "Vì mốc thể hiện bạn đã biết câu trả lời chỉ chưa tiện nói",
+   "loai": "quiz",
+   "vi_sao": "Ba nhiễu ('mốc thể hiện bạn đã biết...', 'mốc càng xa thì áp lực... giảm hẳn', 'không cần nói gì thêm nữa') là nhiễu không ai thật sự bảo vệ; đáp án đúng ngắn nhất (46 so với 55–57 ký tự).",
+   "nguon": null,
+   "de_xuat": "Thay ít nhất hai nhiễu bằng sai lầm thật, vd. 'Vì mốc buộc ban quản lý phải chốt đúng ngày đó', 'Vì có mốc thì không cần nêu lý do chưa biết'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[2]",
+   "quote": "Việc hôm nay: viết ba cột đã biết, chưa biết, không hứa cho một thay đổi ở nhóm bạn.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng nguyên văn summary.action ('Viết ba cột đã biết, chưa biết, không hứa cho một thay đổi đang diễn ra ở nhóm.'); dòng đầu closing lặp feynman.oneLiner và summary.formula.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing để thêm góc nhìn (vd. giữ mốc khi chưa có tin mới là chỗ lòng tin được xây).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.explanation",
+   "quote": "Câu hai bịa ngày; câu ba không cho mốc",
+   "loai": "bien-tap",
+   "vi_sao": "Lời giải gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện còn đúng, nhưng dễ sai nếu thứ tự đổi.",
+   "nguon": null,
+   "de_xuat": "Gọi theo nội dung: \"'Thứ Tư sẽ có hướng dẫn' bịa ngày...\".",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "quiz",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có mã. Đo độ dài phương án: đáp án đúng ngắn nhất rõ ở q2."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Paragraph giải thích được vì sao lời hứa trấn an làm mất lòng tin, và scenario thử đúng tình huống khó nhất: tới mốc mà vẫn chưa có tin.",
+ "giong_van": "Giọng thân thiện, câu mẫu trả lời rất cụ thể và dùng được ngay; nhưng cấu trúc giống hệt bài trước (một heading, flow-list-comparison liền), và closing chép lại summary."
+}

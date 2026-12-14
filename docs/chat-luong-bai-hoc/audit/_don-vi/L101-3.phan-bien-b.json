@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "phong-kham-thay-ten-that-bang-ma-truoc-khi-nho-ai",
+    "where": "sections[5].segments[4].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đếm lại các mã nêu trong 5 đoạn: KH03, KH01, KH07 (đoạn 1), KH02, KH05 (đoạn 2), KH04 (đoạn 3), KH06 (đoạn 4), KH08 (đoạn 5) = 8 mã khác nhau, nên 'có 7 lịch hẹn' mâu thuẫn với chính bản nháp. Đoạn không có trường error. Code chấm (AiLabBlock.tsx) tính mọi đoạn không có error là 'đúng', nên người bắt được lỗi đếm bị báo '1 đoạn đúng bị đánh dấu nhầm'; vẫn qua vì falseFlags <= 1. Lỗi có thật nhưng là khối luyện tập không chấm điểm và người học vẫn qua, nên Medium chứ không High. Phản biện yếu: đề bảo bắt chỗ 'tự bịa thêm' chứ không phải lỗi đếm, nhưng con số sai vẫn là điều AI khẳng định không có cơ sở.",
+    "bang_chung": "Mã trong segments[0..4]: {KH01,KH02,KH03,KH04,KH05,KH06,KH07,KH08} = 8 ≠ 7. AiLabBlock.tsx:192-193: falseFlags = flags có segments[i].error === undefined; ok = caught === errorIdx.length && falseFlags <= 1. lesson-block-practice.ts:30: '{falseFlags} đoạn đúng bị đánh dấu nhầm'."
+  },
+  {
+    "slug": "phong-kham-thay-ten-that-bang-ma-truoc-khi-nho-ai",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong ngữ cảnh câu hỏi ('vì sao vẫn phải hỏi quy định'), câu này có thể chỉ có nghĩa là 'đó không phải lý do', nên đáp án và phần lập luận còn lại vẫn đúng. Nhưng câu chữ là một khẳng định chung rằng ai đặt mã không quan trọng. Nó mâu thuẫn với flow sections[4].steps[2] ('KH01, KH02 do bạn tự đặt') và list sections[9] ('Thay tên bằng mã bạn tự đặt'): muốn AI đặt mã thì phải đưa tên thật cho AI trước, tức là đúng việc bài dặn tránh. Mâu thuẫn trong cùng bài là có thật. Nó chỉ là một mệnh đề phụ trong lời giải và không làm sai đáp án được chấm, nên Medium.",
+    "bang_chung": "sections[4].steps[2].detail: 'KH01, KH02 do bạn tự đặt, không đặt theo chữ cái tên'; sections[9].items[1]: 'Thay tên bằng mã bạn tự đặt.'; quiz[2].explanation: 'Việc mã tự đặt hay AI đặt không phải vấn đề'."
+  },
+  {
+    "slug": "phong-kham-thay-ten-that-bang-ma-truoc-khi-nho-ai",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong ví dụ, AI đã sắp xếp xong và đánh dấu lịch trùng, tức là bảng đã được dán cho AI, rồi chị mới hỏi quản lý. Bước cuối của flow là 'Hỏi quản lý rồi mới dán', và closing của bài báo trước rằng bài sau là 'ba câu hỏi ngắn gửi quản lý trước khi dùng AI'. Bài 2197 (phong-kham-hoi-quan-ly-truoc-khi-dung-ai-ve-quy-dinh) có ý chính 'Hỏi trước, dùng sau.' Nút kết 'good' của scenario cũng chỉ ghi câu hỏi cho quản lý sau khi đã dùng AI. Thứ tự sai có thật và lặp lại ở hai chỗ. Chỉ là ví dụ minh hoạ và dữ liệu đã được ẩn danh, nên mức hại là Medium chứ không High.",
+    "bang_chung": "sections[4].steps[4].label: 'Hỏi quản lý rồi mới dán'; sections[10].lines[1]: 'ba câu hỏi ngắn gửi quản lý trước khi dùng AI'; sections[8].nodes.good.text: 'ghép xong ... và ghi lại một câu hỏi cho quản lý'; bài 2197 có chuỗi 'Hỏi trước, dùng sau.'"
+  }
+]

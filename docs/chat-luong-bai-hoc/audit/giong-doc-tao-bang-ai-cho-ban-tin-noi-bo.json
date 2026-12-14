@@ -1,0 +1,125 @@
+{
+  "slug": "giong-doc-tao-bang-ai-cho-ban-tin-noi-bo",
+  "id": 2352,
+  "unit": "L117-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Khoảng 450 phút (300 × 150, nhân thay vì chia)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi trong phương án sai: 300 × 150 = 45.000, không phải 450. Nhiễu mang phép tính thì phép tính phải ra đúng con số (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Khoảng 45.000 phút (300 × 150, nhân thay vì chia)'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Không có quy định chung nào bắt mọi bản tin phải ghi như vậy",
+      "loai": "thoi-diem",
+      "vi_sao": "Ở 2026-11 khẳng định này không chắc còn đúng: Luật Công nghiệp công nghệ số 2025 (hiệu lực từ 1/1/2026) có quy định sản phẩm công nghệ số do AI tạo ra phải có dấu hiệu nhận dạng, và Đạo luật AI của EU có nghĩa vụ minh bạch cho nội dung âm thanh tạo bằng AI từ 8/2026. Nếu đúng vậy thì nhiễu 'Vì luật bắt buộc...' đúng một phần và lời giải dạy sai tình trạng pháp lý.",
+      "nguon": null,
+      "de_xuat": "Tra nguồn; nếu có nghĩa vụ ghi nhãn thì sửa lời giải thành 'luật có thể yêu cầu gắn nhãn nội dung do AI tạo - hỏi pháp chế' và đổi nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Người đó đồng ý rõ ràng, bằng văn bản, trước khi bạn làm",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án đòi 'bằng văn bản' nhưng thân bài (sections[7]) chỉ dạy 'sự đồng ý rõ ràng'; căn cứ pháp lý (giọng nói là dữ liệu sinh trắc, dữ liệu cá nhân nhạy cảm) không được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout: giọng là dữ liệu cá nhân nhạy cảm, đồng ý phải ở dạng lưu lại được (văn bản hoặc điện tử), kèm phạm vi dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi bản tin nhiều tên riêng hiếm, phải sửa nhiều hơn và bạn cân nhắc lại xem có đáng không.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không giải thích vì sao giọng AI đọc sai tên, viết tắt, ngày: bước chuẩn hoá văn bản (15/10 → 'mười lăm trên mười', KPI → đọc từng chữ) và việc mô hình không có từ điển phát âm tên công ty. Cũng không nhắc công cụ thường có từ điển phát âm/đánh dấu cách đọc - cách sửa bền hơn viết lại văn bản mỗi lần. Cơ chế chỉ được nêu qua phép so sánh.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph về chuẩn hoá văn bản và ví dụ trước/sau, nhắc từ điển phát âm nếu công cụ có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.choices[0].label",
+      "quote": "Sửa văn bản: viết '15 tháng 10', thêm cách đọc tên, tạo lại, nghe lại phần đã sửa",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn 'đúng' chỉ nghe lại phần đã sửa, trái với list 'nghe cả bản, không chỉ câu đầu' và câu mở đầu; tạo lại là sinh lại cả bản âm thanh, nên lỗi mới có thể xuất hiện ở chỗ khác.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'tạo lại, nghe lại cả bản (một phút)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khi nào hợp và khi nào không",
+      "loai": "bien-tap",
+      "vi_sao": "Một heading nhãn duy nhất; list (sections[5]) và comparison (sections[6]) liền nhau không có đoạn nối; comparison nhắc lại gần nguyên paragraph sections[3] và quiz[0].explanation.",
+      "nguon": null,
+      "de_xuat": "Heading mệnh đề cho từng phần (khi nào hợp / chuẩn bị văn bản / nghe lại), thêm đoạn nối, cắt comparison trùng ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì nếu không ghi, công cụ sẽ tự khoá không cho tạo",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (luật 3), cùng 'mọi lỗi phát âm được coi là hợp lý'; câu hỏi gần như còn hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu lầm thật, vd. 'Để người nghe tha thứ cho giọng đọc đều đều, thiếu cảm xúc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].parts[2].options[1].text",
+      "quote": "Viết KPI thành 'chỉ tiêu công việc' và tên 'Bích' kèm cách đọc nếu cần.",
+      "loai": "bien-tap",
+      "vi_sao": "KPI là chỉ số đánh giá hiệu quả, 'chỉ tiêu công việc' đổi nghĩa; cũng có thể giữ thuật ngữ quen và viết cách đọc 'ca-pê-i'.",
+      "nguon": null,
+      "de_xuat": "Dùng 'chỉ số KPI, đọc là ca-pê-i' hoặc 'chỉ số hiệu quả'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: 300*150 = 45000 (phương án ghi 450); 150/300 = 0,5 khớp; 300/300 = 1 khớp; 300/150 = 2 khớp đáp án."
+    },
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "x / wpm * 60 tính ở hai đầu: wpm 100 → 36-180 giây, wpm 200 → 18-90 giây; không NaN/Infinity vì wpm ≥ 100."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Không có quy định chung nào bắt mọi bản tin phải ghi như vậy — ở 2026-11, Luật Công nghiệp công nghệ số 2025 / luật AI của Việt Nam hoặc EU AI Act điều 50 có bắt gắn nhãn nội dung âm thanh do AI tạo không, kể cả dùng nội bộ?",
+    "Người đó đồng ý rõ ràng, bằng văn bản, trước khi bạn làm — luật bảo vệ dữ liệu cá nhân hiện hành có yêu cầu đồng ý bằng văn bản (hoặc dạng lưu được) để tạo giọng mô phỏng một nhân viên không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ranh giới khi nào hợp giọng AI (tin vận hành) và khi nào cần người (xin lỗi, chia buồn) rõ, có chart thời lượng thật và scenario gửi trước giờ họp sát việc người học sẽ làm.",
+  "giong_van": "Câu ngắn, thân thiện, nhưng heading nhãn duy nhất và ý 'nghe lại trước khi gửi' lặp ở gần như mọi trường."
+}

@@ -1,0 +1,145 @@
+{
+ "slug": "tong-on-chang-javascript",
+ "id": 240,
+ "unit": "L018-4",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[3].options[0]",
+   "quote": "Chỉ một hàm duy nhất trong toàn ứng dụng được phép sửa cây tài liệu của trang",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu cũng đúng một phần: bài 238 (dung-mot-ung-dung-nho) dạy đúng ràng buộc này như hệ quả của một nguồn sự thật - 'bước hai không được đụng vào cây tài liệu. Mọi thay đổi giao diện đều đi qua bước ba' (một hàm vẽ). Người học vừa hiểu bài 238 bảo vệ được phương án này.",
+   "nguon": null,
+   "de_xuat": "Đổi nhiễu thành một nhầm lẫn thật mà bài 238 bác bỏ, vd. 'Đọc lại dữ liệu từ nội dung trên trang mỗi khi cần tính toán, để luôn khớp với thứ người dùng thấy'.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[1]",
+   "quote": "Vì thuộc tính dạng HTML chạy chậm hơn nhiều do trình duyệt phải phân tích lại",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu cũng đúng: gán nội dung dạng HTML buộc trình duyệt phân tích chuỗi thành HTML, và tài liệu chuẩn (MDN, Node.textContent) nêu chính hiệu năng tốt hơn là một lý do dùng thuộc tính chữ thuần. Câu hỏi 'Vì sao nên dùng...' không giới hạn ở lý do chính, nên người hiểu bài bảo vệ được phương án này.",
+   "nguon": null,
+   "de_xuat": "Thay bằng một sai lầm thật, vd. 'Vì thuộc tính dạng HTML tự lọc bỏ thẻ script nên không chèn được dữ liệu người dùng', hoặc sửa câu hỏi thành 'lý do quan trọng nhất'.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].question",
+   "quote": "Vì sao nên dùng thuộc tính ghi nội dung dạng chữ thuần thay vì dạng HTML?",
+   "loai": "su-pham",
+   "vi_sao": "Thân bài tổng ôn không nhắc tới tấn công chèn mã hay hai thuộc tính ghi nội dung; khái niệm chỉ có ở bài 236. Với bài tổng ôn thì chấp nhận được, nhưng bảng 'sợi chỉ xuyên suốt' nói 'không có bí mật nào giấu được' và 'không tin dữ liệu' mà không nối tới lỗ hổng chèn mã - hệ quả quan trọng nhất của 'chạy trên máy người khác'.",
+   "nguon": null,
+   "de_xuat": "Thêm một dòng vào list sections[3] hoặc một hàng feynman: dữ liệu người dùng ghi dạng HTML là chạy mã của người khác với quyền của trang.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].explanation",
+   "quote": "bạn đã gặp câu hỏi về chi phí ở bài về mảng - chèn đầu tốn kém hơn thêm cuối, tìm trong mảng chưa sắp xếp phải duyệt tuần tự",
+   "loai": "su-pham",
+   "vi_sao": "Bài về mảng của chặng (224, mang-va-cac-phuong-thuc-duyet) không có nội dung nào về chi phí chèn đầu so với thêm cuối hay tìm tuần tự; đã grep cả bài 221-239. Đáp án đúng ('cách nghĩ về chi phí') dựa vào một điều người học chưa được dạy trong chặng.",
+   "nguon": null,
+   "de_xuat": "Bỏ câu 'bạn đã gặp' hoặc viết lại thành điều thật sự có ở bài 224 (vd. phương thức trả mảng mới hay sửa tại chỗ), và nói rõ chặng sau mới dạy chi phí.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].task",
+   "quote": "Dùng mọi thứ của chặng.",
+   "loai": "quiz",
+   "vi_sao": "Bài có exercise JavaScript nhưng không câu quiz nào đọc mã/dự đoán đầu ra/tìm lỗi (chuẩn mục 5.1). Starter cho sẵn ba lỗi rất đáng hỏi (undefined + chuỗi, sort() không hàm so sánh, json() trước r.ok).",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: 'Đoạn mã này in gì?' với tong[d.khach] = tong[d.khach] + d.tien, phương án 'undefined120000...', 'NaN', '120000'...",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[11].rows[3][0]",
+   "quote": "Chỉ có một luồng chạy mã.",
+   "loai": "ky-thuat",
+   "vi_sao": "Quá đơn giản hoá không báo trước: chỉ luồng chính chạy mã trang, còn Web Worker chạy JavaScript trên luồng khác - chính quiz[1].explanation khuyên 'Tính toán nặng cần luồng phụ chuyên dụng'. Thân bài (list sections[3], opening explanation) nói 'chỉ có một luồng' mà không nêu giới hạn đó, nên lời quiz như mâu thuẫn với bài.",
+   "nguon": null,
+   "de_xuat": "Viết 'Mã của trang chạy trên một luồng chính' và thêm nửa câu: việc tính nặng thì chuyển sang worker.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "whyItMatters",
+   "quote": "Chặng này là lần đầu bạn dựng được một thứ vừa nhìn thấy được vừa phản ứng lại người dùng.",
+   "loai": "bien-tap",
+   "vi_sao": "Lặp nguyên văn giữa whyItMatters và câu đầu lead (sections[0]); bốn hệ quả của 'sợi chỉ' xuất hiện ba lần gần như cùng lời (explanation, list sections[3], feynman rows); câu 'phạm vi công việc của một vị trí lập trình viên giao diện mức đầu vào' có ở cả realWorldExample lẫn sections[9].",
+   "nguon": null,
+   "de_xuat": "Viết lại lead để thêm góc nhìn khác whyItMatters; giữ bốn hệ quả ở một chỗ (feynman) và cho list nói hệ quả nào khó thấy nhất; bỏ một trong hai câu về vị trí việc làm.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].text",
+   "quote": "Ba nguyên tắc lặp lại từ chặng trước",
+   "loai": "su-pham",
+   "vi_sao": "Heading hứa ba nguyên tắc nhưng paragraph sau chỉ nêu tên từng nguyên tắc một câu, rồi khối kế tiếp (comparison) chuyển sang cách ôn tập và paragraph sau nữa nói về vị trí việc làm - ba ý rời nhau dưới một heading. Heading 'Bốn nhóm của chặng' là nhãn, không phải mệnh đề.",
+   "nguon": null,
+   "de_xuat": "Tách heading riêng cho phần ôn tập (vd. 'Đọc lại chỉ luyện nhận ra, dựng lại mới luyện tạo ra') và cho mỗi nguyên tắc một ví dụ cụ thể từ chặng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].text",
+   "quote": "Đáng chú ý là chặng này không đưa ra nguyên tắc mới nào",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định quá tay: chặng vừa dạy vòng lặp sự kiện, lan truyền sự kiện, tấn công chèn mã - những nguyên tắc không có ở chặng lập trình. Đồng thời 'Với ba chặng vừa qua - web, và giờ là JavaScript' (sections[9]) chỉ kể hai chặng.",
+   "nguon": null,
+   "de_xuat": "Viết 'các nguyên tắc nặng ký nhất của chặng không mới'; sửa sections[9] thành 'lập trình, web, và giờ là JavaScript'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[10] exercise.starter",
+   "ket_qua": "khop",
+   "ghi_chu": "Chạy bằng node (ESM, top-level await như runner AsyncFunction): in 'An: undefined120000300005000', 'Bình: undefined90000250000', 'Chi: NaN' rồi ném SyntaxError: HTML ở lần gọi lỗi 500 - trượt đúng như mong muốn."
+  },
+  {
+   "where": "sections[10] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "In đúng từng ký tự expectedOutput 'Bình: 340000\\nAn: 125000\\nChi: 0\\nKhông tải được (500)'. Muốn qua phải sửa đủ năm chỗ (r.ok, lọc huy, ?? 0, Number, hàm so sánh) - không có sửa vặt nào qua được."
+  },
+  {
+   "where": "sections[12] scenario",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Đọc mọi nhánh: không ngõ cụt, không vòng lặp; nhánh tốt khớp nội dung (?. + thu thập lỗi)."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Đó là phạm vi công việc của một vị trí lập trình viên giao diện mức đầu vào - thị trường tuyển dụng 2026 có còn coi HTML/CSS/JS thuần (không framework, không kiểm thử) là đủ cho vị trí đầu vào không?"
+ ],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "dung-mot-ung-dung-nho",
+   "noi_dung": "Bài 238 dạy 'Mọi thay đổi giao diện đều đi qua bước ba' (một hàm vẽ duy nhất sửa cây tài liệu) như phần của nguyên tắc một nguồn sự thật; quiz[3].options[0] của bài này lại dùng đúng ý đó làm phương án sai."
+  }
+ ],
+ "diem_manh": "Bài tập tổng hợp thật sự gom năm kỹ năng của chặng (r.ok, lọc, ??, Number, hàm so sánh) với starter chạy được nhưng sai ở mọi chỗ đó, và scenario ưu tiên lỗi có kết cục rõ.",
+ "giong_van": "Tiếng Việt tự nhiên, câu ngắn, ẩn dụ quán ăn trong feynman tốt; nhưng cùng một ý 'sợi chỉ' lặp lại ở ba–bốn trường và heading giữa bài là nhãn hơn là mệnh đề."
+}

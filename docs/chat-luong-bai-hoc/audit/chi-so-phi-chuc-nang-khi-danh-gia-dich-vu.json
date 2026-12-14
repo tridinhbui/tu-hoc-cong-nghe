@@ -1,0 +1,159 @@
+{
+  "slug": "chi-so-phi-chuc-nang-khi-danh-gia-dich-vu",
+  "id": 1329,
+  "unit": "L043-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "150 (= cộng thẳng ba trụ cột rồi chia đôi thay vì nhân trọng số)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi kèm không ra con số bên cạnh: 90 + 40 + 20 = 150, chia đôi ra 75 chứ không phải 150. Nhiễu số phải mang đúng phép tính sinh ra nó (AGENTS.md luật 3). Bản EN mang cùng lỗi ('adding the three pillars and halving').",
+      "nguon": null,
+      "de_xuat": "Sửa chú thích thành '150 (= cộng thẳng ba trụ cột, bỏ qua trọng số)' hoặc đổi con số thành 75 nếu giữ 'chia đôi'; sửa cả en:practicePrompt.options[3].",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Cả ba khả năng kia đều xảy ra được, nhưng nguyên nhân thường gặp nhất đơn giản hơn",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu hỏi 'Vì sao?' không giới hạn ('có khả năng nhất'), cũng không nói hai bảng dùng cùng bộ số liệu, trong khi lời giải tự nhận ba phương án kia đều xảy ra được: người hiểu bài bảo vệ được nguồn đo cũ hay kiến trúc vừa đổi.",
+      "nguon": null,
+      "de_xuat": "Thêm vào câu hỏi 'cùng một bộ số liệu' và 'nguyên nhân có khả năng nhất', hoặc viết lại nhiễu để chúng sai trong chính bối cảnh câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Nhật ký trong bốn giờ xảy ra sự cố của ngày",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi chỉ nói 'vừa gây sự cố bốn giờ. Nên xem gì trước tiên?' mà không nói mục tiêu là hiểu vì sao bảng không báo trước; với một sự cố vừa xảy ra, đọc nhật ký trước là thực hành chuẩn và lời giải cũng thừa nhận nhật ký trả lời một câu hỏi hợp lệ. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Để hiểu vì sao bảng vẫn xanh trước sự cố, nên xem gì trước tiên?' hoặc thay nhiễu này.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Rằng hai bảng đang chuẩn hoá số liệu về hai thang điểm khác nhau hoàn toàn",
+      "loai": "quiz",
+      "vi_sao": "Cách chuẩn hoá từng trụ cột (min-max, phân vị, ngưỡng) khác nhau cũng đảo được thứ hạng với cùng bộ số liệu, nên lời giải 'thứ duy nhất khác là tỷ lệ gộp' không đúng tuyệt đối; chính sơ đồ của bài có bước 'Chuẩn hoá về thang 0-100'.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải để nói chuẩn hoá tuyến tính toàn thang không đổi thứ hạng, hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Chuẩn hoá về thang 0-100",
+      "loai": "su-pham",
+      "vi_sao": "Phụ đề hứa 'Gộp ba thứ không cùng đơn vị thành một điểm' nhưng thân bài không giải thích bước chuẩn hoá (đổi đô la/yêu cầu, mili giây, phần trăm phủ về 0-100 thế nào, chọn mốc ra sao) - cơ chế cốt lõi chỉ được nêu ở sơ đồ.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list ba trụ cột giải thích một cách chuẩn hoá cụ thể và cái bẫy của nó (khoảng min-max phụ thuộc tập dịch vụ đang so).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một dịch vụ nhẹ và nhanh có thể nhẹ và nhanh vì nó bỏ qua kiểm thử và ghi nhật ký",
+      "loai": "ky-thuat",
+      "vi_sao": "Kiểm thử chạy ở CI, không tốn tài nguyên trên mỗi yêu cầu ở môi trường thật; gắn 'bỏ kiểm thử' với 'nhẹ và nhanh' là quá đơn giản hoá, và quiz[0] khoá đáp án vào đúng câu này ('tiết kiệm tài nguyên thường phải bỏ bớt kiểm thử').",
+      "nguon": null,
+      "de_xuat": "Tách: ghi nhật ký, kiểm tra chéo, chạy dự phòng tốn tài nguyên lúc chạy; kiểm thử tốn thời gian của đội và CI - đổi ví dụ cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10]",
+      "quote": "Dòng thứ hai trong mã khởi đầu đang dùng nhầm bộ trọng số.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài chỉ thẳng chỗ sai và gợi ý đầu nói luôn cách sửa; bài qua được bằng đổi một chữ tiet_kiem thành van_hanh mà không cần hiểu trọng số tác động thế nào tới thứ hạng.",
+      "nguon": null,
+      "de_xuat": "Cho người học tự viết hàm diem có trọng số, hoặc yêu cầu tìm trọng số tại điểm đảo hạng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Không ai kiểm chứng hay bác bỏ được con số ấy",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất ở 4/7 câu (quiz[2], quiz[3], practicePrompt, câu mở đầu), cùng hướng mẹo 'loại phương án ngắn nhất' mà AGENTS.md cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn nhất hoặc viết đáp án thành mệnh đề đầy đủ hơn mà không chép lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì ba trụ cột thay đổi theo những chu kỳ thời gian rất nên khó so",
+      "loai": "bien-tap",
+      "vi_sao": "Câu thiếu chữ ('rất ... nên'), đọc không thành câu.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'rất khác nhau nên khó so'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Trọng số của bảng và trụ cột nào đang bị đè nhẹ",
+      "loai": "bien-tap",
+      "vi_sao": "'đè nhẹ' không tự nhiên cho nghĩa 'được cân trọng số thấp'.",
+      "nguon": null,
+      "de_xuat": "Viết 'trụ cột nào đang bị cân quá nhẹ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ - chạy python3: in 'Nghiêng vận hành: Nhẹ 45.2', khác expectedOutput - trượt đúng như mong muốn."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 'Nghiêng tiết kiệm: Nhẹ 78.7\\nNghiêng vận hành: Kỷ luật 81.1'."
+    },
+    {
+      "where": "en:sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Bản EN in 'Light 78.7' / 'Disciplined 81.1' khớp expectedOutput EN; starter EN trượt."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính tay 90*0,6+40*0,25+20*0,15 = 67; trung bình 50 đúng; 150 = tổng, chia đôi là 75 (lệch chú thích)."
+    },
+    {
+      "where": "sections[11] chart",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức ở x=0, vh=25: Nhẹ 47,5, Kỷ luật 81; x=100: 92 và 55 - khớp caption, không NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập và biểu đồ dùng cùng bộ số để cho thấy trực tiếp thứ hạng đảo khi chỉ đổi trọng số.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp, heading phần lớn là mệnh đề (trừ 'Ba trụ cột'), nhưng ý 'điểm tổng hợp là quan điểm không phải phép đo' lặp ở whyItMatters, closing và keyTakeaways."
+}

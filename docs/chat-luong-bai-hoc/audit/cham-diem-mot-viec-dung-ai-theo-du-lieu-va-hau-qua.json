@@ -1,0 +1,120 @@
+{
+  "slug": "cham-diem-mot-viec-dung-ai-theo-du-lieu-va-hau-qua",
+  "id": 2685,
+  "unit": "L150-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].responses[0].text",
+      "quote": "| Thông báo nghỉ lễ | 1 | 2 | 2 | Gửi cả công ty, sai lịch gây nhầm cho nhiều người |",
+      "loai": "ky-thuat",
+      "vi_sao": "Bản trả lời mẫu 'tốt' chấm thông báo gửi cả công ty là hậu quả 2, trong khi sections[5] nêu 'thông báo cho toàn công ty' là ví dụ điểm 3 và comparison sections[7] xếp 'thông báo cho cả công ty' vào Mức 3. Đầu ra mẫu mâu thuẫn với thang vừa dạy mà không được chỉ ra.",
+      "nguon": null,
+      "de_xuat": "Sửa thành hậu quả 3/mức 3, hoặc thêm ghi chú 'AI chấm 2, theo thang của bài là 3 - đây là chỗ bạn phải sửa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[4].detail",
+      "quote": "Mức 3: người thứ hai duyệt, và dùng công cụ đã duyệt.",
+      "loai": "su-pham",
+      "vi_sao": "Explanation mở đầu nói hai trục kéo theo hai biện pháp khác nhau (đầu vào → rủi ro lộ, hậu quả → mức kiểm), nhưng quy tắc max gộp lại thành một mức với cả hai biện pháp: việc dữ liệu nhạy cảm mà chỉ mình bạn đọc thành 'người thứ hai duyệt', việc số liệu công khai gửi cơ quan thành 'dùng công cụ đã duyệt'. Callout sections[8] phải vá riêng trường hợp đầu. Giới hạn của việc gộp không được nói ra.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: trục dữ liệu quyết định công cụ nào, trục hậu quả quyết định ai duyệt; mức max chỉ để xếp ưu tiên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "nên điểm 3 chỉ đi qua công cụ công ty đã duyệt",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài này cho dữ liệu điểm 3 (tên khách kèm số tiền, bảng lương, hợp đồng) đi qua công cụ đã duyệt, trong khi hai bài liền trước của cùng chặng dạy danh sách khách, bảng lương, hợp đồng chưa ký là 'không bao giờ' đưa vào bất kỳ công cụ AI nào. Người học đi liền ba bài gặp hai quy tắc khác nhau cho cùng dữ liệu.",
+      "nguon": null,
+      "de_xuat": "Nói rõ quan hệ: nhóm 'không bao giờ' là ngoài công cụ đã duyệt; hoặc sửa hai bài trước thành 'không đưa vào công cụ ngoài danh sách đã duyệt'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Hai câu hỏi cho mỗi việc: đưa vào gì, và nếu sai thì hậu quả gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn closing[0] 'Hai câu hỏi cho mỗi việc: đưa gì vào, sai thì mất gì.', summary.keyIdea và feynman.oneLiner; lead và whyItMatters cũng nói lại ý 'hai câu hỏi'.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing[0] thêm góc nhìn (vd. một trục cao là đủ - đó là lý do lấy max).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "đổi định dạng biên bản chấm mức 1",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo sections[3], biên bản nội bộ là thông tin nội bộ = điểm dữ liệu 2, và aiLab chấm 'Biên bản họp | 2 | 2 | 2'; ví dụ thực tế lại chấm mức 1 mà không nói biên bản đã bỏ nội dung nội bộ.",
+      "nguon": null,
+      "de_xuat": "Ghi 'đổi định dạng biên bản đã che nội dung nội bộ' hoặc chấm mức 2.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "vì mức của việc đổi khi dữ liệu hay công cụ đổi",
+      "loai": "quiz",
+      "vi_sao": "Ý chấm lại khi công cụ/dữ liệu đổi chỉ có ở keyTakeaways[4] và lời giải, thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout hoặc flow.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Trong bảng hai trục, việc nào nên xếp vào ô cao ở cả hai trục?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dựng 'bảng hai trục' có ô; nó dạy hai thang điểm và lấy max. 'Ô cao' là hình ảnh người học chưa thấy.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'việc nào có điểm 3 ở cả hai trục?'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Trục này nhìn về phía sau",
+      "loai": "bien-tap",
+      "vi_sao": "'Nhìn về phía sau' nghe như nhìn về quá khứ; ý là nhìn về nơi kết quả đi tới (phía trước/hạ nguồn).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Trục này nhìn về nơi kết quả đi tới'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "quy-tac-mot-trang-cho-cong-viec-thuong-ngay-cua-phong",
+      "noi_dung": "Bài kia xếp danh sách khách, bảng lương, hợp đồng chưa ký vào 'không bao giờ' (dữ liệu không được rời công ty); bài này cho dữ liệu điểm 3 đi qua công cụ công ty đã duyệt."
+    },
+    {
+      "slug": "mini-doc-lai-quy-tac-cung-mot-dong-nghiep-khong-thich-ai",
+      "noi_dung": "aiLab bài kia coi 'Không dán danh sách khách và số điện thoại vào bất kỳ công cụ AI nào.' là câu đúng; scenario bài này coi dán tên khách kèm số nợ vào công cụ đã duyệt là đường tốt."
+    }
+  ],
+  "diem_manh": "Hai thang điểm có mô tả từng mức, lý do lấy max thay vì trung bình, và quiz có câu tính mức với nhiễu mang phép tính đúng (2,5, min, 5).",
+  "giong_van": "Câu ngắn, rõ, ví dụ thư công nợ 48 so với 38 triệu rất thật; heading theo hai trục dẫn mạch tốt hơn hai bài trước."
+}

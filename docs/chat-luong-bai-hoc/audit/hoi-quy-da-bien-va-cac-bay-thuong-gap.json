@@ -1,0 +1,138 @@
+{
+  "slug": "hoi-quy-da-bien-va-cac-bay-thuong-gap",
+  "id": 1425,
+  "unit": "L056-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].rows[1][1]",
+      "quote": "Đưa cả chiều cao tính bằng cm lẫn bằng inch vào mô hình; hai cột nói cùng một điều",
+      "loai": "ky-thuat",
+      "vi_sao": "cm và inch là cộng tuyến HOÀN HẢO (inch = cm/2,54): ma trận thiết kế suy biến, phần mềm báo lỗi hoặc bỏ một cột, hoặc trả nghiệm chuẩn nhỏ nhất cố định. Đã chạy numpy: rank 2/3, bốn mẫu con 45 dòng cho hệ số 0,376/0,148 gần như y nguyên, không đổi dấu. Cột bên cạnh \"đổi dấu hoặc nhảy mạnh khi bỏ bớt vài dòng\" sai với chính ví dụ này.",
+      "nguon": null,
+      "de_xuat": "Dùng hai biến tương quan cao nhưng không hoàn hảo (vd. số giờ tự học và số bài tập đã làm), và nói riêng rằng cộng tuyến hoàn hảo làm mô hình không ước lượng được.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Mô hình mới đúng hơn, hệ số cũ là sai lệch",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections[2], callout sections[3], feynman) dạy rằng biến bị bỏ sót làm hệ số các biến còn lại \"hút phần ảnh hưởng\" và \"hệ số đọc ra là sai\". Người học theo đúng bài sẽ chọn phương án này khi thêm biến làm hệ số đổi dấu. Explanation \"Không mô hình nào trong hai mô hình sai\" mâu thuẫn với chính phần dạy về biến bị bỏ sót. Khái niệm \"giữ các biến kia cố định\" cũng không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Dạy trong thân bài rằng hệ số đa biến là ảnh hưởng khi giữ các biến kia cố định, rồi viết lại nhiễu thành sai lầm thật, hoặc nói rõ khi nào mô hình mới đúng hơn (biến mới là yếu tố gây nhiễu).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Số yếu tố mà bạn tin là có ảnh hưởng thật tới biến cần giải thích",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: chính callout sections[3] và feynman nói cách duy nhất bắt biến bị bỏ sót là hỏi thứ gì ảnh hưởng tới cả hai vế — tức chọn biến theo hiểu biết cơ chế. Với câu hỏi \"phụ thuộc chủ yếu vào điều gì\", người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Điều gì đặt TRẦN cho số biến, bất kể bạn tin biến nào quan trọng?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Với hai trăm quan sát, ba biến là hợp lý và mười lăm biến thì mô hình bắt đầu học thuộc dữ liệu.",
+      "loai": "ky-thuat",
+      "vi_sao": "200/15 ≈ 13 quan sát mỗi biến, nằm trong quy tắc kinh nghiệm thường dùng (10-20 quan sát mỗi biến); hệ số phạt của R2 hiệu chỉnh là 199/184 ≈ 1,08. Khẳng định 15 biến trên 200 quan sát là học thuộc (cũng ở explanation và realWorldExample) quá mức và không báo là kinh nghiệm.",
+      "nguon": null,
+      "de_xuat": "Dùng tỷ lệ rõ ràng hơn như scenario (25 biến/60 quan sát), hoặc nêu đó là quy tắc kinh nghiệm và phụ thuộc độ nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[3]",
+      "quote": "Chỉ cái thứ nhất bị bắt bởi dữ liệu ngoài mẫu; hai cái kia phải tự nghĩ ra",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với callout sections[3] (\"đa cộng tuyến lộ ra khi hệ số nhảy lung tung\") và feynman (\"độ nhạy của hệ số bắt được đa cộng tuyến\"): đa cộng tuyến đo được từ dữ liệu (tương quan giữa biến, VIF), không phải \"tự nghĩ ra\".",
+      "nguon": null,
+      "de_xuat": "Viết: \"Khớp quá mức lộ ở dữ liệu ngoài mẫu, đa cộng tuyến lộ ở độ nhạy của hệ số, chỉ biến bị bỏ sót là phải tự nghĩ ra.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Thêm một biến vào mô hình không bao giờ làm hệ số xác định giảm.",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài gọi \"hệ số xác định\" còn bài tập gọi \"R bình phương\"; không chỗ nào nói hai tên là một. Cơ chế vì sao R2 không giảm (bình phương tối thiểu có thể đặt hệ số mới bằng 0) và vì sao R2 hiệu chỉnh phạt k chỉ nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Viết \"hệ số xác định (R²)\" ở lần đầu và thêm một paragraph giải thích cơ chế sau heading đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba cái bẫy, ba kiểu hỏng khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; ba bẫy được dạy bằng một list một dòng mỗi bẫy. Cơ chế đa cộng tuyến (\"vô số cách chia phần đóng góp\") chỉ có trong quiz[0].explanation, không ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Mỗi bẫy một heading dạng mệnh đề và một paragraph cơ chế; đưa câu \"vô số cách chia phần đóng góp\" vào thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Vì số bậc tự do tăng lên giúp mô hình mô tả dữ liệu linh hoạt hơn",
+      "loai": "quiz",
+      "vi_sao": "Thêm tham số làm mô hình linh hoạt hơn là cách nói khác của đáp án đúng; chỉ chữ \"bậc tự do tăng\" là lẫn (bậc tự do phần dư giảm). Nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi thành sai lầm thật, vd. \"Vì biến mới luôn có tương quan dương với biến phụ thuộc\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.ngoai_mau.text",
+      "quote": "nhảy dấu giữa các lần chạy",
+      "loai": "bien-tap",
+      "vi_sao": "Hồi quy bình phương tối thiểu tất định: cùng dữ liệu thì cùng hệ số. Hệ số chỉ nhảy khi dữ liệu đổi (thêm build, mẫu con).",
+      "nguon": null,
+      "de_xuat": "Viết \"nhảy dấu khi thêm vài lần build mới\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter chạy và trượt: in hiệu chỉnh = R2, chọn D theo cả hai."
+    },
+    {
+      "where": "sections[4] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 0.678/0.662/0.603/0.503, chọn D / A."
+    },
+    {
+      "where": "sections[5] feynman cm-inch",
+      "ket_qua": "lech",
+      "ghi_chu": "numpy lstsq với cm và inch = cm/2,54: rank 2, hệ số ổn định qua bốn mẫu con, không đổi dấu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập R2 hiệu chỉnh cho thấy rõ R2 thường chọn mô hình 15 biến còn R2 hiệu chỉnh chọn mô hình 2 biến, và scenario build nối được khớp quá mức với đa cộng tuyến.",
+  "giong_van": "Câu gọn, tự nhiên, nhưng thân bài mỏng (một heading, một list) nên phần dạy cơ chế dồn sang lời giải quiz."
+}

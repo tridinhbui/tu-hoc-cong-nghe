@@ -1,0 +1,117 @@
+{
+  "slug": "cuoc-kiem-tra-truoc-khi-dang-mot-ban-thiet-ke",
+  "id": 2338,
+  "unit": "L115-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].text",
+      "quote": "Bản quyền và người thật có thể buộc bạn thay ảnh, nên kiểm trước khi chỉnh màu hay căn lề.",
+      "loai": "su-pham",
+      "vi_sao": "Lý do thứ tự mâu thuẫn chính thứ tự bài đưa ra: list đặt '2. Logo và màu' trước '3. Bản quyền' và '4. Người thật' (summary.formula, flow cũng vậy), tức kiểm màu trước khi biết có phải thay ảnh không — đúng điều câu này bảo tránh. Phần 'vì sao theo thứ tự' là cơ chế duy nhất của bài nên mâu thuẫn này làm hỏng lập luận chính.",
+      "nguon": null,
+      "de_xuat": "Đổi thứ tự thành chữ và số → bản quyền → người thật → logo và màu → ghi chú AI → nhất quán, hoặc viết lại lý do cho khớp thứ tự hiện tại; sửa đồng bộ list, flow, summary.formula, application.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram",
+      "quote": "Ghi chú AI và tính nhất quán",
+      "loai": "bien-tap",
+      "vi_sao": "Bài nói 'Sáu câu hỏi' (subtitle, heading, summary, closing, practicePrompt 'kiểm đủ sáu') nhưng diagram chỉ có 4 bước và flow 5 bước (gộp mục 5–6, gộp bản quyền/người thật ở diagram). Người học thấy ba con số khác nhau cho cùng một danh sách.",
+      "nguon": null,
+      "de_xuat": "Cho diagram và flow có đúng sáu bước khớp list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "So với tệp logo gốc của công ty",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất (31 ký tự cạnh 56–59), vượt xa dải ±20% (luật 6); quiz[0] đáp án dài nhất duy nhất (67 cạnh 46–55).",
+      "nguon": null,
+      "de_xuat": "Kéo các nhiễu ngắn lại hoặc để đáp án nói đủ điều kiện ('So hình, màu, tỉ lệ với tệp logo gốc').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "AI có thể xác nhận chính điều nó vừa làm sai.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'đừng nhờ AI kiểm AI' lặp ở callout, keyTakeaways[4], closing[2], summary.commonMistake, openingQuestion explanation và quiz[0]; 'rút ngắn mỗi mục, không bỏ mục' lặp ở feynman, practicePrompt, closing[1]; 'sáu câu hỏi theo thứ tự' ở subtitle, heading, summary.keyIdea, closing[0].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyTakeaways để thêm góc nhìn (vd. vì sao người làm ra bản thiết kế khó tự thấy lỗi của chính mình).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Sáu câu hỏi theo thứ tự",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất dạng nhãn; thân bài là list sáu mục + một đoạn lý do + comparison. Không giải thích vì sao AI hay sai chữ và số trên ảnh (mô hình tạo ảnh vẽ chữ như hình, điền số từ mẫu chung), nên 'đọc từng chữ' chỉ được nêu chứ không được lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading-mệnh đề và paragraph giải thích vì sao chữ/số là chỗ AI sai kín nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Bản quyền của lần trước không bảo đảm cho ảnh lần này",
+      "loai": "quiz",
+      "vi_sao": "Phương án nói 'ảnh này đã được duyệt ở lần trước' (cùng ảnh), lời giải bác một ý khác ('ảnh lần này'). Với cùng một ảnh, giấy phép cũ có thể vẫn đủ nếu phạm vi dùng giống nhau, nên lời giải không trúng chỗ sai thật (phạm vi/điều kiện có thể khác).",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: giấy phép lần trước có thể không phủ nơi đăng hay thời hạn lần này.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Để nguyên vì mỗi ấn phẩm có phong cách riêng thì người xem thấy phong phú hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu và 'Kiểm nếu khách hàng phàn nàn' (quiz[1]) gần như bị loại ngay; quiz chủ yếu hỏi 'cách đúng là gì' với một đáp án hiển nhiên.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Chỉnh ấn phẩm sau theo ấn phẩm đầu tiên đã đăng' (lấy bản đầu làm chuẩn thay cho bộ chuẩn thương hiệu).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "bắt được phần lớn lỗi trước khi người ngoài nhìn thấy",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định định lượng 'phần lớn lỗi' không có căn cứ trong bài.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'phần lớn' hoặc nói cụ thể loại lỗi bắt được.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; đã đọc kỹ các khối aiLab/scenario (scenario: mọi nhánh đều tới ending, không vòng lặp)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario banner 'Giảm 40%' đi qua đúng các mục kiểm với hậu quả cụ thể, và aiLab cho thấy AI bịa mã màu/phông chữ khi không được cấm.",
+  "giong_van": "Câu ngắn, thực tế, dễ đọc; mỏng về cơ chế, một heading duy nhất, và các ý chính lặp ở nhiều trường."
+}

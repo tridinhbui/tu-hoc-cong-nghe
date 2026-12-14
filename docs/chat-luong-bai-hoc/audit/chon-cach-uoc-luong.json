@@ -1,0 +1,157 @@
+{
+  "slug": "chon-cach-uoc-luong",
+  "id": 1056,
+  "unit": "L042-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "400 đô (= lấy 4 phần trăm của con số gốc thay vì tỷ lệ 4 trên 30)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi kèm sai: 4% của 12.000 là 480, không phải 400. 400 là 12.000 ÷ 30 (chia cho giả định cũ, quên nhân 4).",
+      "nguon": null,
+      "de_xuat": "Đổi chú thích thành '(= 12.000 ÷ 30, quên nhân với số thật 4)' hoặc đổi con số thành 480 nếu giữ ý '4 phần trăm'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Cách đầu tốn ba mươi giây",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải gọi theo vị trí; đáp án đúng nằm ở options[3]. 'Cách đầu' giờ trỏ vào options[0] 'So kết quả của mô hình với chi phí thực tế...' - lời giải trỏ sai phương án.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Đổi đầu vào lên gấp ba và xuống một phần ba tốn ba mươi giây'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì nó không cho biết khoảng dao động",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: chính sections[10] khuyên viết 'khoảng mười tới bốn mươi nghìn', và comparison sections[8] khen việc ghi kèm giả định; thiếu khoảng dao động là đúng một vấn đề của '12.847 đô'. Lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật (ví dụ 'Vì số lẻ khó cộng trong bảng tổng hợp') hoặc giải thích ranh giới.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Con số có ba chữ số thập phân",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong cách viết số tiếng Việt, 12.847 đô là mười hai nghìn tám trăm bốn mươi bảy đô - dấu chấm phân cách hàng nghìn, không có chữ số thập phân nào. Tiêu đề mâu thuẫn với quiz[4].explanation ('chính xác tới hàng đơn vị') và có thể khiến người đọc hiểu là 12,847 đô.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Con số chính xác tới hàng đơn vị'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Chạy thật một phần nhỏ là cách duy nhất trong bốn cách không cần giả định nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: chính sections[2] viết 'phép nhân lên chỉ đúng khi hệ thống không có nút thắt dùng chung' - nhân lên tuyến tính là một giả định. quiz[0].explanation lặp lại ý 'không phải đoán'.",
+      "nguon": null,
+      "de_xuat": "Viết 'cần ít giả định nhất, và giả định còn lại - nhân lên tuyến tính - nói rõ được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].text",
+      "quote": "Viết khoảng mười tới bốn mươi nghìn thì xấu hơn trên trang trình bày",
+      "loai": "ky-thuat",
+      "vi_sao": "Khoảng không khớp với quy tắc bài dạy: 12.847 chia ba và nhân ba ra khoảng 4,3 tới 38,5 nghìn, không phải mười tới bốn mươi nghìn. Cùng khoảng được dùng lại ở flow steps[5] và scenario ket_hop cho một bài toán lưu ảnh khác.",
+      "nguon": null,
+      "de_xuat": "Viết 'khoảng bốn tới bốn mươi nghìn', và để scenario dùng khoảng của chính nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.bat_dau.choices[1].label",
+      "quote": "Chạy thử mười phút trên máy cá nhân rồi nhân lên",
+      "loai": "su-pham",
+      "vi_sao": "Tình huống nói 'chưa dòng mã nào được viết', nên lựa chọn chạy thử không thực hiện được - nó bị loại vì mâu thuẫn đề bài chứ không vì sai lầm về nút thắt mà node nhan_len giải thích.",
+      "nguon": null,
+      "de_xuat": "Đổi bối cảnh thành 'đã có bản nguyên mẫu' hoặc đổi lựa chọn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Đo trực tiếp",
+      "loai": "su-pham",
+      "vi_sao": "Bốn heading 'Đo trực tiếp' / 'So sánh với thứ tương tự' / 'Dựng mô hình từ các thành phần' / 'Làm tròn theo độ tin cậy' là nhãn, không phải mệnh đề; đọc riêng không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Viết heading mệnh đề, ví dụ 'Đo trực tiếp đáng tin nhất, nếu có thứ để chạy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].steps[2].detail",
+      "quote": "Hai dịch vụ cùng gọi là dịch vụ tìm kiếm có thể khác hàng trăm lần về lượng dữ liệu phải quét.",
+      "loai": "bien-tap",
+      "vi_sao": "flow chép lại gần nguyên văn ba paragraph phía trên; closing lặp keyTakeaways[0] và [2].",
+      "nguon": null,
+      "de_xuat": "Để flow chỉ nêu thứ tự câu hỏi, chuyển phần chép thành điều mới (ví dụ ngưỡng quyết định nào đáng đo).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao đo trực tiếp đáng tin hơn dựng mô hình?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise JavaScript nhưng không câu quiz nào đọc mã hay dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: với hệ số gấp ba, chiPhi in ra bao nhiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "trong khi mười bốn dòng còn lại đều tính chính xác tuyệt đối",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi luyện tập không nhắc tới bảng mười bốn dòng; chi tiết lấy từ realWorldExample nên đọc riêng thì hẫng.",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc viết 'mọi dòng còn lại'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 9000 ba lần và 'Kết luận: không đổi' - trượt như mong đợi."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "9000 / 27000 / 3000 và kết luận đổi, khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Một đội trình bảng ước lượng chi phí hạ tầng cho tính năng mới, ra 12.847 đô mỗi tháng. - được kể như sự kiện thật, không có nguồn; cần xác nhận hoặc ghi là minh hoạ."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép thử gấp ba / một phần ba được dạy, chạy thành bài tập và dùng lại trong tình huống, nên người học có một công cụ cụ thể.",
+  "giong_van": "Văn gọn, có lập luận, nhưng heading là nhãn và flow/closing chép lại thân bài."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "viet-lai-tin-dang-nha-tu-anh-chup",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections không nhắc khuôn mặt/biển số. Nhưng keyTakeaways là nội dung bài, được render đầy đủ ngay trong thân trang (LessonPageClient.tsx dòng 542-548, khối 'Điểm chính'), và keyTakeaways[4] nêu thẳng quy tắc 'Che khuôn mặt và biển số xe của người khác trong ảnh', gần như trùng đáp án đúng. Vậy người học có được dạy quy tắc này, chỉ là dạy mỏng (một dòng, không có lý do). Nói 'bài không dạy' là quá; mức High là thổi phồng. Phần còn thiếu đáng ghi nhận ở mức Low: thân bài nên có một câu/callout về quyền riêng tư người lọt ảnh.",
+    "bang_chung": "lib/lessons-data/viet-lai-tin-dang-nha-tu-anh-chup.json: keyTakeaways[4] = 'Che khuôn mặt và biển số xe của người khác trong ảnh.'; quiz[4].options[0] = 'Cắt hoặc che phần đó, hoặc chụp lại'. components/LessonPageClient.tsx:542 render lesson.keyTakeaways.map(...) trong thân bài."
+  },
+  {
+    "slug": "soat-loi-mo-ta-tin-dang-ai-viet",
+    "where": "sections[4].segments[2].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Ghi chú trong task chỉ có 'hướng Tây Nam'. Ý 'buổi chiều có nắng' là suy luận vật lý hợp lý (nhà hướng Tây Nam ở Việt Nam nhận nắng chiều), nhưng 'tràn vào phòng khách' thì không có căn cứ: ghi chú không nói phòng khách quay hướng nào. Bài dạy rõ 'Câu nào không tìm được căn cứ trong ghi chú thì phải bỏ hoặc sửa' (explanation) và flow bước 3 'chỉ tìm được gần giống thì đánh dấu là phóng đại'. Segment này không có trường error, nên người học áp dụng đúng luật mà bấm vào sẽ nhận nhãn spotFalse = 'Đoạn này đúng' - khối bài tập khẳng định một câu không căn cứ là đúng, ngược với chính luật bài dạy. Hạ xuống Medium vì SpotErrorLab cho phép 1 lần bấm nhầm (falseFlags <= 1) nên không chặn việc qua bài, trừ khi người học cũng bấm câu 'thuận tiện cho gia đình có con nhỏ' (cũng là phần suy luận thêm) thì 2 lần nhầm sẽ trượt.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx: 'const ok = caught === errorIdx.length && falseFlags <= 1;' và nhánh on && !isErr gán label c.spotFalse; lib/i18n/dictionaries/sections/lesson-block-practice.ts:29 spotFalse: 'Đoạn này đúng'. Task: 'hướng Tây Nam' - không có từ 'phòng khách' hay 'buổi chiều' trong ghi chú."
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-bang-theo-doi-chi-phi-thang",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật. Câu trước liệt kê ba lỗi (nhập trùng, bỏ sót, xếp sai nhóm), rồi nói so tổng bắt 'mọi lỗi kiểu này'. Chuyển một khoản sang nhóm khác thì tổng cột Số tiền không đổi, nên so tổng không bắt được lỗi xếp sai nhóm. Chính quiz[2].explanation của bài nói 'tổng vẫn đúng'. Cũng vậy, một khoản trùng và một khoản sót cùng số tiền sẽ triệt tiêu nhau, so tổng cũng không thấy. Tuy vậy lời buộc phóng đại hậu quả: ngay sections[4] (flow, bước 3) dạy riêng việc đọc lại từng dòng và 'xem các khoản được phân nhóm đúng chưa', đặt trước bước cộng tay; quiz[2] cũng dạy sửa nhóm sai. Người học đọc cả bài vẫn được dạy soát cột nhóm, nên tôi hạ từ High xuống Medium: một câu khẳng định sai trong phần dạy, có phần khác của bài sửa lại.",
+    "bang_chung": "Tính: khoản Grab 50.000 chuyển từ 'Ăn uống' sang 'Đi lại' thì tổng cột Số tiền vẫn là tổng của 25 khoản, không đổi; chỉ hai tổng theo nhóm thay đổi. Trùng +200.000 cùng với sót -200.000 thì tổng vẫn khớp. sections[3]: 'một khoản bị xếp sai nhóm ... Cách bắt mọi lỗi kiểu này'. quiz[2].explanation: 'Phân nhóm sai làm báo cáo theo nhóm sai dù tổng vẫn đúng'. sections[4].steps[2].detail: 'xem các khoản được phân nhóm đúng chưa'."
+  }
+]

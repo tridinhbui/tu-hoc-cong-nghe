@@ -1,0 +1,114 @@
+{
+  "slug": "phong-kham-nhac-lich-hen-de-thuong",
+  "id": 2180,
+  "unit": "L100-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1]",
+      "quote": "Hình dung bạn dán một tờ giấy nhớ ngoài cửa tủ lạnh chung của cả khu nhà.",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính của bài (giấy nhớ dán nơi công cộng) chỉ nằm trong khối feynman, mà feynman bị dời vào mục gập \"Học sâu hơn\" ở cuối; người học chỉ thấy lại nó qua subtitle và summary, không có đoạn thân bài nào dựng trực giác đó.",
+      "nguon": null,
+      "de_xuat": "Đưa trực giác giấy nhớ/màn hình khoá thành một paragraph ngay sau lead, để feynman là phần mở rộng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Một mẫu, không phải ba mươi tin",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; các khối flow, comparison, callout, aiLab, scenario đứng nối nhau dưới cùng một nhãn, nên đọc riêng heading không ra dàn ý lập luận (vì sao lộ, vì sao không dán dữ liệu vào AI, vì sao gửi thử).",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho từng bước: tin hiện trên màn hình khoá → AI không cần thấy người bệnh → AI tự thêm chi tiết → gửi thử trước khi gửi hàng loạt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Không dán tên hay lý do khám.",
+      "loai": "su-pham",
+      "vi_sao": "Quiz[2] và practicePrompt chấm việc hiểu rằng dán bảng lịch (kể cả đã che cột lý do, kể cả đánh số) vào AI là đưa dữ liệu người bệnh ra một dịch vụ bên ngoài; thân bài chỉ ra lệnh \"không dán\" mà không giải thích dữ liệu đi đâu, chỉ có kịch bản (khối thực hành thứ hai, bị gập) nhắc \"dữ liệu người bệnh vừa đi ra một dịch vụ bên ngoài\".",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích: nội dung dán vào AI được gửi tới máy chủ của nhà cung cấp, có thể được lưu, và tên + giờ hẹn ở một phòng khám đã đủ nhận dạng người bệnh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Nếu phòng khám có quy định về giữ kín thông tin người bệnh, hỏi quản lý trước khi dùng AI cho bất kỳ tin nào có tên người bệnh.",
+      "loai": "ky-thuat",
+      "vi_sao": "Viết như thể việc giữ kín thông tin người bệnh tuỳ quy định của từng phòng khám; ở Việt Nam bí mật thông tin người bệnh là nghĩa vụ luật định (Luật Khám bệnh, chữa bệnh 2023) và dữ liệu sức khỏe là dữ liệu cá nhân nhạy cảm (Nghị định 13/2023/NĐ-CP). Chữ \"Nếu\" có thể khiến người học hiểu là không có quy định thì được làm.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"Nếu\": nói rằng giữ kín thông tin người bệnh là nghĩa vụ chung, quy định nội bộ chỉ cụ thể hoá thêm; vẫn hỏi quản lý trước khi dùng AI.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_leak.text",
+      "quote": "Chị phải xin quản lý xử lý vì tin nhắn không thu hồi được.",
+      "loai": "bien-tap",
+      "vi_sao": "Ở nhánh này mới có bản nháp, chưa tin nào được gửi; thứ không thu hồi được là dữ liệu đã dán vào dịch vụ AI, không phải tin nhắn. Câu kết lẫn hai rủi ro khác nhau.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"vì dữ liệu đã dán vào dịch vụ bên ngoài thì không lấy lại được\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Nhà mạng không chặn tin theo nội dung như vậy",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định tuyệt đối về chính sách nhà mạng; tin nhắn thương hiệu (SMS brandname) ở Việt Nam phải đăng ký mẫu nội dung và có thể bị từ chối theo nội dung, nên câu này không chắc đúng với mọi kênh gửi.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế về nhà mạng khỏi lời giải, chỉ giữ lý do riêng tư; hoặc nói \"lý do chính không phải nhà mạng\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Tin nhắc lịch giống tờ giấy nhớ dán ngoài cửa: ai đi ngang cũng đọc được, nên chỉ ghi giờ và chỗ.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu ví von xuất hiện ở subtitle, feynman.intro, feynman.oneLiner và summary.keyIdea; whyItMatters và lead cùng mở bằng \"Sáng thứ Hai ... 30 người\"; closing chép lại keyTakeaways[0]. Sáu trường gần như không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và summary.keyIdea để thêm một góc (vd. vì sao gửi thử bắt được lỗi điền sai), bỏ câu ví von lặp ở một trong hai trường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Bạn nhờ AI viết tin nhắc lịch hẹn cho người bệnh. Bản nháp có câu \"Nhắc anh Nam tái khám bệnh tim lúc 9 giờ\".",
+      "loai": "su-pham",
+      "vi_sao": "Tình huống mở đầu ngầm cho thấy người dùng đã đưa tên và bệnh của người bệnh cho AI — đúng điều bài sau đó dạy không làm — nhưng lời giải chỉ sửa tin nhắn, không chỉ ra lỗi ở bước đưa dữ liệu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào explanation: bản nháp có \"bệnh tim\" nghĩa là dữ liệu sức khỏe đã được đưa cho AI từ trước.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Nhà mạng không chặn tin theo nội dung như vậy — chính sách lọc nội dung SMS/brandname của nhà mạng Việt Nam 2026 có chặn tin theo nội dung y tế không?",
+    "Nếu phòng khám có quy định về giữ kín thông tin người bệnh — Luật Khám bệnh, chữa bệnh 2023 và Luật Bảo vệ dữ liệu cá nhân (hiệu lực 2026) quy định nghĩa vụ giữ bí mật thông tin người bệnh thế nào, có áp dụng cho tin nhắn và việc dán vào dịch vụ AI không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quiz và practicePrompt đều là tình huống quầy lễ tân thật, mỗi nhiễu là một lối tắt người làm hay chọn (che một cột, đánh số, nhắn khuya, hỏi lại AI).",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài chỉ có một heading và trực giác chính nằm trong khối feynman bị gập nên thân bài đọc như danh sách việc cần làm."
+}

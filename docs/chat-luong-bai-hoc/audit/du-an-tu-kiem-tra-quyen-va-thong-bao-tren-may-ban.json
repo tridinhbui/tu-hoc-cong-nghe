@@ -1,0 +1,100 @@
+{
+  "slug": "du-an-tu-kiem-tra-quyen-va-thong-bao-tren-may-ban",
+  "id": 2394,
+  "unit": "L121-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Bạn đã có quy trình bảo vệ máy khi làm việc với AI: bài sau của chặng tiếp theo.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài sau (id 2395, 'Chặng 49, Bài 16: Lúc nào không nên rút điện thoại ra hỏi AI') vẫn thuộc Chặng 49, không phải chặng tiếp theo; câu cũng ghép hai mệnh đề không nối nghĩa.",
+      "nguon": null,
+      "de_xuat": "Viết lại, ví dụ: 'Bài sau chuyển sang chuyện ứng xử: lúc nào không nên rút điện thoại ra hỏi AI.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Một bảng ba cột (việc dùng, quyền, thông báo) đủ để rà một ứng dụng AI.",
+      "loai": "bien-tap",
+      "vi_sao": "Số cột không nhất quán: paragraph sections[3] và summary.keyIdea nói ba cột, keyTakeaways[3] 'Ghi thêm cột tài khoản', aiLab và application nói 5 cột (có tài khoản, có 'cần chỉnh gì'). quiz[5] hỏi riêng cột 'tài khoản' trong khi đoạn mô tả bảng ở thân bài không nhắc tới nó.",
+      "nguon": null,
+      "de_xuat": "Chốt một bảng (ví dụ 4 cột: việc dùng, quyền, thông báo khi khoá, tài khoản) và dùng đúng con số đó ở sections[3], summary, keyTakeaways, application, aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Đặt máy khoá, nhờ người gửi thử tin, xem hiện chữ gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cách thử này đúng cho ứng dụng nhắn tin (bài 11 của chặng), nhưng bài đang rà ứng dụng AI: thông báo của trợ lý AI hay ứng dụng ghi âm họp do chính ứng dụng gửi khi xử lý xong, người khác gửi tin không làm nó hiện. Kịch bản sections[6] ('Nhờ người gửi thử, thấy hiện tên khách') lặp lại cùng chỗ này với một ứng dụng ghi âm họp. Người học làm theo sẽ không thấy được thông báo cần kiểm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: 'Cho ứng dụng làm một việc sinh thông báo (ví dụ tóm tắt một bản ghi), khoá máy và xem dòng thông báo hiện chữ gì; hoặc mở cài đặt thông báo của ứng dụng xem chế độ hiển thị khi khoá.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chỗ nào quyền vượt xa việc dùng thì cần tắt.",
+      "loai": "su-pham",
+      "vi_sao": "Là bài mini dự án nhưng cơ chế chỉ được nêu: không nói vì sao quyền thừa là rủi ro (ứng dụng chạy nền, cập nhật dùng quyền cũ cho tính năng mới), không chỉ chỗ mở danh sách quyền theo từng quyền (Quyền riêng tư trên iOS, Trình quản lý quyền trên Android) để rà nhanh, không có sai lầm thường gặp trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích vì sao quyền đã cấp tồn tại qua các bản cập nhật, và gợi ý mở danh sách theo từng quyền (micro, ảnh) để thấy mọi ứng dụng đang giữ nó, kèm lưu ý tên mục đổi theo hãng máy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Lập bảng cho từng ứng dụng",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất, dạng nhãn chứ không phải mệnh đề; list sections[8] lặp lại flow sections[4] và đứng liền closing.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần quyền và phần thông báo; bỏ hoặc viết lại list để thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Biểu tượng của ứng dụng có màu khác với các ứng dụng còn lại",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (AGENTS.md luật 3); tương tự quiz[0].options[3] 'Tên công ty làm ra ứng dụng và năm công ty thành lập' và quiz[1].options[0] 'Đổi tên ứng dụng trong máy'. Người học loại ngay, câu còn ít lựa chọn thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Thông báo hiện trên màn hình khoá nhưng chỉ có tên ứng dụng' (người học hay tưởng vẫn là lộ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "AI không nhìn thấy máy của bạn nên trả lời dựa trên phỏng đoán chứ không phải trên máy thật.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với chatbot thông thường, nhưng khẳng định tuyệt đối; một số trợ lý tích hợp hệ điều hành có đọc được một phần thiết lập hoặc ngữ cảnh máy. Nên nói giới hạn thay vì 'không nhìn thấy'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Ứng dụng AI trò chuyện thường không xem được danh sách quyền trong máy, nên câu trả lời là phỏng đoán.'",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bảng đặt 'việc thật sự dùng' cạnh 'quyền đang bật' là một công cụ cụ thể người học làm được ngay, và aiLab dạy đúng ý AI chỉ dựng khung còn dữ liệu phải lấy từ máy thật.",
+  "giong_van": "Giọng gần gũi, câu ngắn; nhưng số cột của bảng đổi giữa các trường, câu closing lỗi và thân bài phần lớn là khối liệt kê với một heading nhãn."
+}

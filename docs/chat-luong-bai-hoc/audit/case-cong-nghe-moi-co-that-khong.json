@@ -1,0 +1,126 @@
+{
+  "slug": "case-cong-nghe-moi-co-that-khong",
+  "id": 1025,
+  "unit": "L040-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 3},
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Nên thử ngay trên một dự án nhỏ để tự kiểm chứng con số đó",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này chính là điều bài dạy: list[2] \"dựng bản mẫu nhỏ nhất nhắm đúng chỗ bạn nghi ngờ nhất\" và nhánh tốt của scenario kết thúc bằng bản mẫu đo số thật. Lời giải chỉ bác phương án \"bác bỏ\", không nói vì sao thử trên dự án nhỏ là sai, trong khi thử chính là cách biết con số có áp dụng cho bài toán của mình không - đúng điều lời giải nói là không biết được. Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật, vd. \"Nên chuyển ngay phần ít quan trọng sang nó, vì rủi ro thấp thì không cần biết cơ chế\", hoặc nói rõ trong lời giải vì sao thử mà chưa biết cơ chế thì không biết phải thử phần nào.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Khả năng tuyển được người có kinh nghiệm với công nghệ đó",
+      "loai": "quiz",
+      "vi_sao": "Lời giải của chính câu này viết \"Nó có ích: hệ sinh thái, tài liệu, người biết dùng\" - tức số công ty lớn áp dụng có nói lên khả năng tuyển người biết dùng. Nhiễu này cũng đúng theo lời giải. options[2] (\"Mức độ ổn định, vì quy mô lớn đã kiểm chứng...\") cũng chồng lấn với \"mức độ trưởng thành\" trong đáp án.",
+      "nguon": null,
+      "de_xuat": "Thay options[0] bằng một sai lầm thật (vd. \"Hiệu năng sẽ đạt được ở hệ thống của bạn, vì họ đã đo ở quy mô lớn hơn\"), và tách options[2] khỏi \"trưởng thành\" hoặc bỏ \"mức độ trưởng thành\" khỏi đáp án.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Số công ty lớn đã áp dụng nói lên điều gì?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không dạy ý \"số công ty áp dụng nói về động lượng\". Ý này chỉ có ở keyTakeaways[3], ở một nhánh sai của scenario (nút stars, chỉ ai chọn sai mới thấy) và trong một phương án nhiễu của câu mở đầu. Heading, paragraph, comparison, list đều không nhắc.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[2] hoặc một mục trong list sections[4]: số người dùng đo động lượng, không đo sự phù hợp với ràng buộc của bạn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].left.text",
+      "quote": "Không kiểm chứng được, không biết áp dụng cho trường hợp nào, và luôn đúng cho tới lúc bạn thử.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài nói kết quả hứa hẹn \"không kiểm chứng được\" và quiz[0] khoá \"kết quả thì phải tin\", nhưng nhánh tốt của scenario lại kết thúc bằng việc đo chính kết quả (tám giây còn sáu trăm mili giây) và \"Quyết định giờ dựa trên số đo\". Benchmark tái lập được là kiểm chứng được; điều đúng là con số đo trong điều kiện không rõ thì không chuyển được sang bài toán của bạn. Khẳng định tuyệt đối mâu thuẫn với chính phương pháp bài dạy.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Con số đo trong điều kiện bạn không biết thì không chuyển được sang hệ thống của bạn - phải tự đo lại, và cơ chế cho biết phải đo ở đâu.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Nhanh hơn và tiện hơn là cải tiến, không phải thay đổi nền.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: chênh lệch tốc độ hay chi phí theo bậc độ lớn thường chính là thứ mở ra việc trước đây không thể làm (SSD so với ổ đĩa quay, GPU cho huấn luyện mạng nơ-ron). Theo quy tắc này người học sẽ xếp những thay đổi như vậy vào \"cải tiến\" và đầu tư sai mức. Bài không nêu giới hạn của quy tắc.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: nhanh hơn vài chục phần trăm là cải tiến; nhanh hơn tới mức một việc trước đây không khả thi trở thành khả thi thì đó là thay đổi nền - câu hỏi vẫn là \"giờ làm được gì mới\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba câu này lọc rất mạnh: thứ đáng kể luôn trả lời được cả ba",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế của phương pháp chỉ được nêu trong một đoạn, không giải thích từng bước vì sao biết cơ chế thì suy ra được chỗ gãy, khi nào đánh giá bằng kết quả là đủ, và giới hạn của ba câu hỏi. Câu thứ ba (đánh đổi) và phân biệt cải tiến/thay đổi nền chỉ có một dòng list. Bài tên \"Case chuyên sâu\" nhưng thân bài chỉ có một heading và một paragraph.",
+      "nguon": null,
+      "de_xuat": "Thêm 2–3 paragraph dưới các heading mệnh đề: một cho mỗi câu hỏi, có ví dụ công nghệ thật cho thấy câu hỏi đó lọc ra điều gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "Nhanh hơn và tiện hơn là cải tiến; đánh giá nó như cải tiến chứ đừng viết lại kiến trúc vì nó.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng ngay sau khối comparison sections[3] mà không có paragraph nối (luật hình dạng 1); ba ý của list cũng không nối với comparison phía trước.",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph giữa comparison và list nói ba ý sau là hệ quả của việc đánh giá bằng cơ chế (chèn trước scenario thì phải giữ số khối trước khối thực hành - xem chuẩn mục 3; có thể thay list bằng paragraph thay vì thêm khối).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[7].lines[0]",
+      "quote": "Cơ chế kiểm chứng được, lời hứa thì không.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở closing, feynman.oneLiner, keyTakeaways[0] và quiz[0]; \"nhanh hơn và tiện hơn là cải tiến\" lặp ở explanation, list[0], keyTakeaways[2]; \"dựng bản mẫu nhỏ nhắm chỗ nghi ngờ nhất\" lặp ở list[2], feynman.oneLiner, quiz[4]. Closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyTakeaways để thêm góc nhìn, vd. chi phí của việc chờ (nút wait) hoặc cách đọc một bài benchmark.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Làn sóng nào cũng có ba nhóm: nhóm giải thích được cơ chế và ràng buộc, nhóm chỉ nói kết quả, và nhóm bán khoá học.",
+      "loai": "su-pham",
+      "vi_sao": "\"Ví dụ thực tế\" không nêu công nghệ, công ty hay sự kiện nào (company là \"Vòng đời của mọi làn sóng công nghệ\"). Bài mang tên \"Case\" nhưng không có case thật nào để áp ba câu hỏi vào; scenario là tình huống giả định.",
+      "nguon": null,
+      "de_xuat": "Dùng một làn sóng có thật (vd. NoSQL đầu thập niên 2010 đánh đổi tính nhất quán, hoặc blockchain cho chuỗi cung ứng) và cho thấy ba câu hỏi lọc ra điều gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Đọc thêm tài liệu và các bài phân tích cho tới khi đủ tự tin",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi cách \"rẻ nhất\", và đọc tài liệu thường rẻ hơn dựng bản mẫu; lời giải không nói vì sao đọc thêm không phải câu trả lời (vì nó không phải một phép thử trên bài toán của bạn). Chữ \"rẻ nhất\" khiến nhiễu này bảo vệ được một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Cách kiểm chứng rẻ nhất...\" hoặc thêm vào lời giải một câu bác phương án đọc thêm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario đi trọn ba câu hỏi với chi tiết kỹ thuật cụ thể (chỉ mục địa lý đánh đổi tốc độ ghi, đánh đổi tính nhất quán với module thanh toán) và có cả nhánh \"chờ\" bị phạt vì chờ cũng có giá.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, không chung chung; nhưng thân bài quá mỏng cho một bài \"chuyên sâu\" và cùng vài câu khẩu hiệu lặp lại ở năm sáu trường."
+}

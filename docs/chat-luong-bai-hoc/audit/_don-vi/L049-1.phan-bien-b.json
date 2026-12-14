@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "doc-bieu-do-chi-so-tin-hieu-va-nhieu",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải khẳng định ba phương án kia 'không thêm thông tin nào mới'. Với trung bình trượt thì đúng (nó còn bớt thông tin). Với 'tăng thời gian hiển thị' thì sai: khung dài hơn đưa thêm điểm dữ liệu, và đó là điều kiện để thấy dao động nền và chu kỳ tuần, hai việc mà sec 4 dạy phải làm trước khi đọc. Hiển thị chỉ số liên quan cũng thêm thông tin. Câu hỏi 'Cách nào giúp đọc trung thực hơn?' không giới hạn gì. Đáp án được khoá (mốc triển khai) vẫn là phương án bài dạy rõ nhất, nên người học vẫn trả lời được. Lỗi nằm ở câu khẳng định sai trong lời giải và ở một nhiễu bảo vệ được một phần, nên chỉ ở mức Medium chứ không phải High.",
+    "bang_chung": "sec 4 của bài: 'Biết mức DAO ĐỘNG NỀN...', 'So với CÙNG KỲ... chu kỳ tuần'. Cả hai việc cần khung thời gian ≥ 1 tuần, tức cần thêm dữ liệu chứ không chỉ 'dễ nhìn hơn'. Lời giải quiz[4]: 'không thêm thông tin nào mới'."
+  },
+  {
+    "slug": "he-thong-thoi-gian-thuc-do-tre-co-han-cung",
+    "where": "application.message",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là giá trị tệ nhất quan sát được chỉ là cận dưới của WCET, và đúng là bài không nhắc tới phân tích WCET. Nhưng câu được trích không bảo người học kết luận 'ĐẠT'. Nó bảo tìm lượt tệ nhất thay vì trung bình hay p99, và secondary nói tiếp 'tìm nguyên nhân của đúng lượt đó'. Đó là một hành động chẩn đoán đúng. Bài nhấn vào chiều ngược lại ('một lần vượt cũng là thất bại'), không khẳng định rằng không quan sát thấy lần vượt nào thì hệ đạt. Bài tập là số liệu đồ chơi chỉ để so trung bình với giá trị tệ nhất. Đây là chỗ thiếu sắc thái ở một bài nhập môn, không phải một khẳng định sai ở vị trí bị buộc. Có thể thêm một câu về cận trên WCET (mức Low).",
+    "bang_chung": "https://en.wikipedia.org/wiki/Worst-case_execution_time : measurement 'relies on observing the worst-case effects during testing'. application.secondary: 'Rồi tìm nguyên nhân của đúng lượt đó'."
+  },
+  {
+    "slug": "he-thong-thoi-gian-thuc-do-tre-co-han-cung",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lời giải tự nhận ba nhiễu là 'vấn đề thật' của một câu hỏi 'Vì sao ... lại là vấn đề?' không có giới hạn nào. Hai trong ba nhiễu (phân mảnh; hết bộ nhớ đúng lúc tải cao) là những lý do kinh điển khiến hệ nhúng và hệ thời gian thực cấm cấp phát động. Phân mảnh làm thời gian cấp phát không có cận và có thể làm lần cấp phát thất bại vào lúc không đoán trước được. Đó cũng chính là tính bất định, nên vế 'đều có thể ước lượng được' là sai, và lời giải tự mâu thuẫn khi tách chúng khỏi 'bất định'. Người hiểu lĩnh vực này chọn phân mảnh sẽ bị chấm sai.",
+    "bang_chung": "Lời giải quiz[1]: 'Ba lựa chọn kia đều là vấn đề thật và đều có thể ước lượng được'. https://en.wikipedia.org/wiki/Memory_management : 'external fragmentation, which arises when there are many small gaps'. Phân mảnh làm thời gian tìm khối trống tuỳ thuộc vào lịch sử cấp phát, nên không ước lượng trước được."
+  },
+  {
+    "slug": "he-thong-nhung-toi-uu-khi-tai-nguyen-co-dinh",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi 'Cách tiếp cận nào phù hợp...' trong khi lời giải nói ba nhiễu 'đều là cách hợp lệ'. Lời giải tự thừa nhận có bốn phương án phù hợp. Vế đáp án 'đánh đổi chứ không phải bài toán tối ưu' là một lưỡng phân giả. Nén dữ liệu tự nó là một đánh đổi (CPU/năng lượng đổi lấy bộ nhớ), và tiêu đề bài dùng chính chữ 'tối ưu'. Lập luận 'chỉ mua được chỗ một lần' là một quan điểm sư phạm, không phải lý do khiến các cách kia không phù hợp.",
+    "bang_chung": "Tiêu đề slug: 'toi-uu-khi-tai-nguyen-co-dinh'. Lời giải quiz[3]: 'đều là cách hợp lệ'. Câu hỏi: 'Cách tiếp cận nào phù hợp'."
+  },
+  {
+    "slug": "he-thong-nhung-toi-uu-khi-tai-nguyen-co-dinh",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nhiễu 'thiết bị ở nơi khó tiếp cận nên không sửa trực tiếp được' là một lý do thật và chính bài dùng nó. Flow bước 4 nói 'Không ai phải đến tận nơi cắm cáp, điều mà một thiết bị đã bán đi khắp nơi không làm nổi'. Kịch bản bad-phat-het ('phải thu hồi về trạm bằng tay') cũng cho thấy chính điều đó làm bản hỏng trở nên đắt. Vế 'đều khắc phục được' trong lời giải sai với nhiễu này, vì vị trí của thiết bị không khắc phục được. Dù vậy đáp án được khoá là nguyên nhân gốc và được dạy trực tiếp ở comparison sec 6, nên đáp án vẫn đúng hơn cả. Mức Medium chứ không phải High.",
+    "bang_chung": "Flow bước 4: 'Không ai phải đến tận nơi cắm cáp... không làm nổi'. Lời giải quiz[1]: 'đều khắc phục được'."
+  },
+  {
+    "slug": "he-thong-nhung-toi-uu-khi-tai-nguyen-co-dinh",
+    "where": "quiz[4].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bảng ngân sách có trong thân bài. closing là sections[10], một khối của sections, chứ không nằm ngoài thân bài. Kết cục good của scenario cũng nói 'Ngân sách năng lượng giờ là một dòng được đo từ đầu mọi bản phát hành', và keyTakeaways[4] nói 'Đo NGÂN SÁCH từng tài nguyên ngay từ đầu'. Vậy người audit đọc sai vế 'không dạy'. Ba nhiễu là chỉ số kết quả, phần lớn chỉ đo được khi đã có thiết bị đang dùng ('trong quá trình sử dụng', 'cập nhật từ xa'). Lời giải phân biệt 'chỉ số kết quả' với 'công cụ ra quyết định', và đó là một ranh giới hợp lý. Còn lại một chút mơ hồ ở nhiễu thời gian phản hồi, mức Low.",
+    "bang_chung": "sections[10] closing: 'Công cụ đáng lập ngay từ đầu là BẢNG NGÂN SÁCH'. scenario node good: 'được đo từ đầu mọi bản phát hành'."
+  }
+]

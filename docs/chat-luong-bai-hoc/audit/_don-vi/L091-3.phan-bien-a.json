@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "chu-quan-doi-mat-phi-giao-hang-tang",
+    "where": "quiz[0].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Biểu thức in ra có ký hiệu '%' nên không biểu diễn 'trừ thẳng 25 đồng' như chú thích nói; chú thích và công thức mâu thuẫn nhau. Đọc '− 25%' là 25% giá bán thì kết quả trùng đáp án; đọc là 25% phần còn lại thì sai. Phương án vì vậy mơ hồ và có thể bảo vệ được là đúng, chứ không phải 'đúng chắc chắn' như lời buộc. Chú thích trong ngoặc vẫn tự gắn nhãn sai nên người học khó chọn nhầm, vì vậy hạ xuống Medium thay vì High.",
+    "bang_chung": "Với giá 60.000, vốn 24.000, bao bì 3.000: 60.000 − 0,25·60.000 − 24.000 − 3.000 = 18.000 (= đáp án). (60.000 − 24.000 − 3.000)×0,75 = 24.750. Trừ thẳng 25 đồng: 32.975. Explanation viết 'Trừ 25 đơn vị thay vì 25%', còn phương án lại ghi '25%'."
+  },
+  {
+    "slug": "chu-quan-doi-mat-phi-giao-hang-tang",
+    "where": "quiz[1].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nhãn 'nhầm phí là giá vốn' hiểu theo nghĩa tự nhiên (thay giá vốn bằng phí) ra 42.000, không ra 12.000. 12.000 chỉ ra từ 15.000 − 3.000 (lấy phần phí làm phần quán giữ, bỏ quên giá vốn), đúng như explanation tả, nên nhãn trong phương án và explanation nói hai lỗi khác nhau. Vi phạm luật 3, nhưng đáp án đúng (18.000) không bị ảnh hưởng và không ai bị chấm sai, nên mức High là quá nặng.",
+    "bang_chung": "60.000 − 15.000 − 3.000 = 42.000 (nhầm phí là giá vốn); 60.000×0,25 − 3.000 = 12.000 (lấy phần phí); đáp án 60.000×0,75 − 24.000 − 3.000 = 18.000."
+  },
+  {
+    "slug": "mini-du-an-lich-dang-bai-hai-tuan-cho-quan",
+    "where": "sections[8].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đây là phản hồi đủ ba phần đúng (facts, format, rules) và không có ghi chú phê bình nào, nên nó được trình bày như đầu ra mẫu đạt. Dữ kiện chỉ có ca đông, ngày vắng, bún chả 55.000 đồng từ thứ Sáu, chưa có ưu đãi; không có giờ mở cửa, không có cà phê. Quy tắc đã chọn cấm 'con số ... tôi chưa đưa', vậy mà '7 giờ' là con số tự thêm, và 'ly cà phê chiều' là món không có trong dữ kiện. Bước 3-4 của flow ở sections[4] dạy đối chiếu và gạch chính loại chi tiết này. 'Yên tĩnh cho bạn ngồi làm việc' thì suy được từ ngày vắng, nên phần đó chấp nhận được. Lỗi có thật và đi ngược ý chính của bài, nhưng aiLab không chấm điểm, nên là Medium.",
+    "bang_chung": "sections[8].task: 'Quán đông sáng thứ Bảy, Chủ nhật; vắng thứ Ba, thứ Tư; có món mới bún chả 55.000 đồng; chưa có ưu đãi nào.' Quy tắc good: 'Không thêm ưu đãi, con số hay lời khen tôi chưa đưa'. responses[0]: 'Sáng thứ Bảy quán mở từ 7 giờ.' và 'ly cà phê chiều'."
+  }
+]

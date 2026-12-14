@@ -1,0 +1,111 @@
+{
+  "slug": "tinh-huong-khach-doi-them-viec-giua-chung",
+  "id": 2053,
+  "unit": "L087-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này dạy bạn viết câu trả lời không nhận bừa, không từ chối cụt.",
+      "loai": "su-pham",
+      "vi_sao": "Lead hứa dạy viết câu trả lời, nhưng không khối nào trong thân bài đưa ra một bản phản hồi mẫu (gửi trưởng dự án hay gửi khách); người học chỉ thấy các bước trong flow và lựa chọn trong scenario, không thấy câu chữ cụ thể.",
+      "nguon": null,
+      "de_xuat": "Làm giàu một khối có sẵn (paragraph ở sections[3] hoặc callout) bằng một bản phản hồi mẫu 4 dòng: việc thêm, số ngày công, việc bị lùi, ba phương án, kèm ai quyết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Bạn và đội ước lượng: bao nhiêu ngày công, có cần người thêm không, việc nào phải lùi.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không nói làm sao biết một yêu cầu là 'thêm' (đối chiếu với trang phạm vi đã chốt ở bài 1 của chặng), cũng không nói cách ước lượng hay vì sao việc nhỏ cộng dồn thành trễ (ngoài một câu ở sections[3]). Không nối bằng nội dung với bài 1 (trang phạm vi) và bài 3 (ước lượng, bẫy lạc quan) dù đây chính là hai tiền đề.",
+      "nguon": null,
+      "de_xuat": "Làm giàu detail bước 1–2: 'đối chiếu với trang phạm vi đã chốt; không có trong đó thì là việc thêm', và 'ước lượng như bài 3, nhớ cái bẫy lạc quan'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "là mười việc không có trong kế hoạch, không có trong hạn",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không nêu tên thuật ngữ phổ biến của hiện tượng này (scope creep) và của công cụ xử lý (change request / yêu cầu thay đổi), nên người học không tra cứu hay nói chuyện được với đồng nghiệp bằng từ chuẩn.",
+      "nguon": null,
+      "de_xuat": "Thêm 'scope creep (phình phạm vi)' và 'change request' vào paragraph sections[3] và flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Cái giá ẩn của chữ \"ok\"",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; flow, comparison, callout, scenario đều nằm dưới nó. Phép so sánh duy nhất (gọi món) nằm trong feynman, khối bị gập vào 'Học sâu hơn', nên phần lớn người học không thấy trực giác.",
+      "nguon": null,
+      "de_xuat": "Đổi một khối lặp ý (comparison sections[5] nhắc lại flow) thành paragraph có cụm in đậm làm tiêu đề phụ: vì sao 'ok' cộng dồn, ai có thẩm quyền, vì sao phải văn bản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Khách được quyền đề nghị, nhưng khi việc thay đổi giá và hạn thì cần cả hai bên đồng ý.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nói việc cần cả hai bên đồng ý, tức khách cũng có phần quyết - làm mờ ranh giới với phương án nhiễu 'Khách hàng, vì họ là người trả tiền'. Người hiểu bài có thể bảo vệ một phần phương án nhiễu.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: phía đội, người quyết nhận hay không là người có thẩm quyền về phạm vi và chi phí; khách đồng ý với giá/hạn mới là bước sau, không thay quyết định đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Bạn không nhận, không từ chối một mình: bạn làm cái giá hiện ra để người có quyền quyết.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện gần nguyên văn ở whyItMatters ('làm cho cái giá hiện ra để người có thẩm quyền quyết'), summary.keyIdea, keyTakeaways[1] và closing ('bạn làm cái giá hiện ra, người có quyền quyết') - trái chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. văn bản hoá quyết định là thứ bảo vệ đội khi dự án đổi hạn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Gửi trưởng dự án bản tóm tắt: việc thêm, 2 ngày công, việc bị đẩy lùi, các phương án",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 84 ký tự so với 54–56 của ba nhiễu, và nằm ở vị trí 0 giống câu mở đầu (cũng là phương án dài nhất, 71 so với ~58). Câu mở đầu và practicePrompt không bị đảo nên chọn phương án dài nhất là đúng cả hai.",
+      "nguon": null,
+      "de_xuat": "Rút gọn hoặc kéo dài một nhiễu (vd. 'Nhờ AI ước lượng...' thêm lý do sai) để bốn phương án trong dải ±20%.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "AI bịa con số để câu trả lời nghe dễ chịu với khách",
+      "loai": "ky-thuat",
+      "vi_sao": "Gán ý định cho mô hình ('để... nghe dễ chịu'); mô hình sinh con số nghe hợp lý vì thiếu dữ liệu, không vì muốn làm khách vui. Không sai đến mức dẫn tới làm sai, nhưng là cách nói dễ gây hiểu lầm về cơ chế bịa.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'AI điền một con số nghe hợp lý vì không có dữ liệu dự án'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario bám đúng tình huống mở đầu và bắt người học sửa con số AI tự bịa trước khi gửi trưởng dự án, gắn trực tiếp với việc thật.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng đọc lead + heading + closing nghe như một danh sách lời khuyên hơn là một lập luận vì chỉ có một heading."
+}

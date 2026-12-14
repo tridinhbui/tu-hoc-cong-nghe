@@ -1,0 +1,35 @@
+{
+  "unit": "L109-3",
+  "claims": [
+    {
+      "slug": "bieu-mau-va-mau-van-ban-dung-lai-nhieu-lan",
+      "where": "quiz[1].explanation",
+      "quote": "Ứng dụng không bắt buộc điền thử, trợ lý không nhớ giữa các lần dùng, và mẫu ngắn vẫn có thể lẫn chữ cứng.",
+      "claim": "Trợ lý không nhớ giữa các lần dùng (khẳng định tuyệt đối).",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "ChatGPT can remember relevant preferences and details from your chats"},
+        {"url": "https://support.microsoft.com/topic/cba7b79a-c46f-4ca7-b46e-2fa22c563f90", "trich": "memory applies to Copilot in Excel, Outlook, PowerPoint, Teams, and Word (tóm lược)"},
+        {"url": "https://learn.microsoft.com/en-us/microsoft-365-copilot/copilot-personalization-memory", "trich": "By default, Enhanced personalization is turned on."}
+      ],
+      "de_xuat": "Bỏ vế tuyệt đối. Viết lại chẳng hạn: 'một lần điền thử không dạy trợ lý cách điền mẫu cho những lần sau; kể cả trợ lý có tính năng ghi nhớ cũng chỉ lưu vài ghi chú chọn lọc, không lưu mẫu của bạn'. Lý do distractor sai vẫn giữ nguyên.",
+      "ghi_chu": "Đến 2026-11, ChatGPT có saved memories và reference chat history. Microsoft Copilot có memory (saved memories, chi tiết rút từ lịch sử chat, custom instructions), áp dụng cả trong Word, Excel, PowerPoint, Outlook và Teams. Tính năng này bật mặc định nhưng admin hoặc người dùng tắt được; trang Learn ghi là preview/Frontier. Gemini thì không có cá nhân hóa theo lịch sử chat với tài khoản Workspace. Vì vậy 'không nhớ' chỉ đúng với một số trợ lý hoặc cấu hình, không còn đúng như một quy luật chung. Hết lượt WebSearch của lượt chạy, nên đã mở trực tiếp các trang chính thức bằng WebFetch."
+    },
+    {
+      "slug": "gioi-han-cua-tro-ly-trong-ung-dung-khi-nao-nen-dung-lai",
+      "where": "quiz[3].explanation",
+      "quote": "Nhiều trợ lý không mang bối cảnh từ lần trước sang lần sau, nên bạn nêu lại bối cảnh khi cần.",
+      "claim": "Nhiều trợ lý (trong ứng dụng văn phòng) không mang bối cảnh giữa các phiên.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.microsoft.com/topic/cba7b79a-c46f-4ca7-b46e-2fa22c563f90", "trich": "It doesn't apply to Cowork, Code, or Autopilot in the Copilot app."},
+        {"url": "https://learn.microsoft.com/en-us/microsoft-365-copilot/copilot-personalization-memory", "trich": "Copilot personalization and memory are in preview and subject to change."},
+        {"url": "https://support.google.com/gemini/answer/15637730", "trich": "not available while signed in to a work, school, or supervised account"}
+      ],
+      "de_xuat": "Giữ nguyên, có thể thêm một vế cho cập nhật: 'một số trợ lý (ví dụ Copilot trong Word/Outlook) có tính năng ghi nhớ, nhưng chỉ lưu ghi chú chọn lọc và có thể bị công ty tắt, nên đừng giả định nó nhớ'. Câu keyTakeaways[3] 'đừng giả định nó nhớ' vẫn là lời khuyên đúng.",
+      "ghi_chu": "Câu này có từ rào 'Nhiều', và quiz[3].options[1] cũng viết 'có thể không giữ', nên vẫn đúng ở 2026-11. Gemini cho tài khoản công việc/trường học không có memory theo lịch sử chat, và memory của Copilot thì admin tắt được qua Enhanced personalization. Nhưng xu hướng đang ngược lại: Microsoft Copilot đã có memory trong Word/Excel/PowerPoint/Outlook/Teams (preview, bật mặc định). Bài nên nói rõ là trí nhớ tùy sản phẩm và cấu hình (sections[6] đã có ý này). whyItMatters ('có thể... không nhớ những gì đã nói hôm qua') cũng có từ rào, cùng kết luận."
+    }
+  ]
+}

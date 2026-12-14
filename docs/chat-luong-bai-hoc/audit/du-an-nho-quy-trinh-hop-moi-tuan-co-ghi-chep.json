@@ -1,0 +1,117 @@
+{
+  "slug": "du-an-nho-quy-trinh-hop-moi-tuan-co-ghi-chep",
+  "id": 2349,
+  "unit": "L116-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Công cụ và lịch đã có từ trước",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi bước nào \"phải làm đầu tiên\" mà không giới hạn trong bốn bước của bài; lời giải tự thừa nhận chọn công cụ và gửi lịch họp xảy ra trước xin phép. Người học chọn \"Gửi lịch họp\" vì nó thật sự đến trước bị chấm sai rồi được đọc một lời giải đồng ý với mình - nhiễu cũng đúng theo nghĩa đen của câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi: \"Trong bốn bước diễn ra tại buổi họp, bước nào đứng đầu?\", hoặc thay hai nhiễu chọn công cụ/gửi lịch bằng hai bước trong quy trình bị đặt sai thứ tự (vd. kiểm bản chép trước khi xin phép).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Thêm một câu cố định vào lời mở đầu: ghi để làm biên bản, xoá sau khi gửi",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án đúng chốt cứng thời điểm xoá là \"sau khi gửi\", trong khi bước 4 của chính bài gửi biên bản kèm hạn để mỗi người báo nếu ghi sai (xoá ngay thì không còn bản ghi để đối chiếu lời báo sai), callout nói thời hạn giữ ghi âm do chính sách công ty quyết định, và bài 1 của chặng viết \"xoá sau khi biên bản được duyệt\".",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"... xoá khi hết hạn xác nhận\" hoặc \"... xoá theo hạn đã nói\", và trong sections[4].steps[3].detail nói rõ xoá sau khi hết hạn phản hồi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Bước hay bị bỏ thường vì quá nặng hoặc không ai chịu trách nhiệm.",
+      "loai": "quiz",
+      "vi_sao": "Cơ chế vì sao một bước trong quy trình bị bỏ (quá nặng, không có chủ) và cách sửa \"rút gọn\" không có ở thân bài; chỉ xuất hiện trong lời giải quiz, keyTakeaways và summary. Quiz hỏi một chẩn đoán mà phần dạy chưa giải thích.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].paragraph hoặc thay sections[10] (list lặp lại flow) bằng một paragraph nói vì sao bước bị rơi và cách sửa: rút gọn, gán tên, không chỉ nhắc nhở.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items",
+      "quote": "Bước 3 - Kiểm dòng có tên, số, hạn với bản chép.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại gần nguyên bốn bước của flow sections[4], rồi đứng liền closing (hai khối liệt kê không đoạn nối). Bốn bước đã xuất hiện ở subtitle, diagram, feynman, flow, keyTakeaways[0] và summary.formula - lặp ý tới bảy lần.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list này thành paragraph mang phần cơ chế (vì sao mỗi bước phải có chủ, bước nào hay bị rơi và vì sao).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn bước, mỗi bước một việc rõ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; mọi thứ sau đó (aiLab, comparison, callout, scenario, list) không có heading nào nối thành mạch lập luận. Đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Đổi các khối nhãn yếu thành heading mệnh đề qua thay 1 đổi 1 (vd. \"Bước hay quên nhất là bước không có tên người làm\") ở vị trí sau khối thực hành cuối hoặc thay khối list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hãy nghĩ tới công thức nấu món canh quen thuộc trong nhà",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác duy nhất của bài nằm trong feynman, khối bị gập vào \"Học sâu hơn\"; lead chỉ có hai câu giới thiệu dự án. Phần lớn người học không thấy phép so sánh và đi thẳng vào danh sách bước.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu trực giác (vì sao quy trình viết ra thắng trí nhớ) vào lead hoặc sections[3].paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Hạn để mỗi người báo nếu việc của mình ghi sai",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất (46 ký tự so với 59-61); openingOptions cũng vậy (62 so với 63-68). Mẹo loại phương án ngắn nhất áp dụng được ở hai câu.",
+      "nguon": null,
+      "de_xuat": "Làm dài nhiễu ngắn nhất ở câu khác hoặc thêm vế cho đáp án mà không giải thích (vd. \"Hạn ngắn để mỗi người báo nếu việc của mình bị ghi sai\").",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một phòng vận hành sáu người",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn \"Tình huống minh hoạ\" đã là trường company, lặp lại ở đầu description; nội dung (quên kiểm, nhầm người nhận việc) trùng nhánh bad_nocheck của scenario.",
+      "nguon": null,
+      "de_xuat": "Bỏ tiền tố trong description và cho ví dụ một chi tiết khác scenario (vd. bước bị rơi khi người làm biên bản nghỉ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Tắt ghi ở mục lương, đánh giá, khách lớn.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu cụt, \"khách lớn\" và \"đánh giá\" thiếu danh từ đi kèm (thông tin khách hàng lớn, đánh giá nhân sự), đọc như ghi chú.",
+      "nguon": null,
+      "de_xuat": "\"Tắt ghi khi sang phần lương, đánh giá nhân sự hay thông tin khách hàng lớn.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "ghi-am-cuoc-hop-nho-xin-phep-truoc", "noi_dung": "Bài 1 của chặng mẫu câu xin phép \"xoá sau khi biên bản được duyệt\"; bài này đáp án quiz[1] nói \"xoá sau khi gửi\", trước cả hạn xác nhận của bước 4."}
+  ],
+  "diem_manh": "Quy trình bốn bước cụ thể, có người làm và hạn, kèm scenario ba ngã rẽ sát thực tế và aiLab dạy không đưa dữ liệu họp thật cho AI.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài gần như chỉ liệt kê bốn bước ở bảy chỗ và chỉ có một heading, nên đọc như tờ hướng dẫn hơn là lời giải thích."
+}

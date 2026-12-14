@@ -1,0 +1,125 @@
+{
+  "slug": "giai-phau-mot-workflow-tu-dong",
+  "id": 1830,
+  "unit": "L078-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].hints[0]",
+      "quote": "Điều kiện cần là tien lớn hơn 5000000, viết bằng dấu > chứ không phải >=.",
+      "loai": "su-pham",
+      "vi_sao": "Gợi ý duy nhất chép sẵn đáp án; bài tập qua được bằng cách gõ lại một dòng gợi ý mà không cần nghĩ về ranh giới 'trên 5 triệu' - đúng kỹ năng bài tập muốn luyện.",
+      "nguon": null,
+      "de_xuat": "Đổi gợi ý thành câu hỏi về ranh giới (đơn DH03 đúng 5 triệu có nên báo không?) và thêm một đơn thứ hai sát ngưỡng để đầu ra phụ thuộc vào việc hiểu > và >=.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Bốn mảnh ghép",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề và phụ đề nói 'ba loại mảnh', closing nói 'Ba loại mảnh', heading nói 'Bốn mảnh ghép', còn bảng feynman có năm hàng và tách 'Thông báo' thành một thành phần riêng dù conceptTable xếp gửi email vào hành động. Người mới học nhận ba con số khác nhau cho cùng một khung.",
+      "nguon": null,
+      "de_xuat": "Chốt một cách đếm: ba loại bước (kích hoạt, điều kiện, hành động) cộng dữ liệu chảy qua; gộp hàng 'Thông báo' của feynman vào 'Hành động'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].concepts[3].def",
+      "quote": "Các trường (tên, số tiền, email) mà bước trước chuyển cho bước sau dùng.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không nói trình kích hoạt biết có sự kiện bằng cách nào (được báo hay đi hỏi định kỳ), cũng không cho thấy một bước tham chiếu trường của bước trước trông ra sao. Đây là lý do T2 ở mức 2.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn: trình kích hoạt theo sự kiện so với theo lịch, và một ví dụ dữ liệu một đơn (tên trường → giá trị) đi qua ba bước, bước email tham chiếu trường 'Họ tên'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Workflow đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Khối feynman đặt ở vị trí trực giác mở bài, nhưng khi hiển thị nó nằm trong mục gập 'Học sâu hơn' ở cuối; phần lớn người học đi thẳng từ lead sang 'Vấn đề: 3 phút mỗi đơn' mà không có phép so sánh tiệm giặt ủi.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu trực giác (dây chuyền: có việc tới, phân loại, xử lý, báo lại) vào paragraph đầu thân bài thay vì chỉ để trong feynman.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Chúng là AI viết nội dung, không nối được các ứng dụng",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu (công cụ tạo biểu mẫu, AI viết nội dung) không phải sai lầm người học thật sự mắc khi đã đọc bài; câu hỏi so sánh công cụ còn lại thành hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Chúng chạy được trên máy chủ riêng như n8n, chỉ khác giá' hoặc 'Workflow dựng ở công cụ này xuất sang công cụ kia được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Workflow = trình kích hoạt + điều kiện + hành động, và dữ liệu chảy qua từng bước.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như trùng nguyên văn summary.keyIdea ('Mọi workflow là trình kích hoạt, điều kiện, hành động, với dữ liệu đi qua từng bước.'); realWorldExample cũng lặp lại con số 3 phút một đơn của sections[3].",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways[0] để thêm góc nhìn, vd. 'Nhìn ra mảnh nào là sự kiện, mảnh nào là quyết định là phần khó; kéo thả là phần dễ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "không có sự kiện nào báo \"hoá đơn vừa quá hạn\"",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: một số hệ thống hoá đơn có phát sự kiện khi hoá đơn quá hạn (vd. Stripe có sự kiện webhook invoice.overdue). Trong bối cảnh câu hỏi thì cách chia vẫn đúng, nhưng lý do đưa ra quá rộng.",
+      "nguon": null,
+      "de_xuat": "Viết 'thường không có sự kiện nào báo ... nên phải có ai đó đi kiểm tra theo giờ'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Công cụ",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; đọc riêng các heading không ra mạch lập luận (chuẩn mục 2, luật 2).",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. 'Học khái niệm ở n8n, dùng được ở mọi công cụ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: in 'Báo trưởng phòng' cho cả 4 đơn, trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: đầu ra khớp từng ký tự expectedOutput (DH02, DH04 được báo; DH03 đúng 5 triệu không báo)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "không có sự kiện nào báo \"hoá đơn vừa quá hạn\" — tra xem các hệ thống hoá đơn phổ biến (Stripe invoice.overdue, phần mềm kế toán) có phát sự kiện quá hạn không, để viết lại cho đủ điều kiện",
+    "Chặng này dùng n8n: có bản cloud lẫn bản tự cài trên máy chủ riêng — tra điều khoản giấy phép và gói của n8n ở 2026-11"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ đơn hàng 5 triệu chạy xuyên suốt từ câu mở đầu, sơ đồ, quiz tới bài tập, và scenario dạy đúng thói quen viết quy trình ra giấy trước.",
+  "giong_van": "Câu ngắn, tự nhiên, thuật ngữ trigger/action giữ kèm tiếng Anh; nhưng thân bài mỏng, một số heading là nhãn ('Công cụ', 'Bốn mảnh ghép')."
+}

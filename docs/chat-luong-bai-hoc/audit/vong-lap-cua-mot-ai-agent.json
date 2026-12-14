@@ -1,0 +1,122 @@
+{
+  "slug": "vong-lap-cua-mot-ai-agent",
+  "id": 1780,
+  "unit": "L074-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].hints[1]",
+      "quote": "Muốn chạy đúng 3 vòng, điểm kết thúc của range phải là 4.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chỉ là sửa đầu mút range; thay 11 bằng 4 (không dùng so_buoc_toi_da) vẫn in đúng expectedOutput - đã chạy. Nó luyện off-by-one của range chứ không luyện kỹ năng của bài (điều kiện dừng: xong việc HOẶC hết bước HOẶC lỗi), và gợi ý thứ hai đọc luôn đáp án.",
+      "nguon": null,
+      "de_xuat": "Cho vòng lặp có cả nhánh 'xong việc' (công cụ trả kết quả ở vòng k) và nhánh 'hết bước', kiểm vài giá trị so_buoc_toi_da để đáp án cứng không qua; bỏ gợi ý nói thẳng số 4.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Chạy thử một vòng bằng tay",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài hiển thị chỉ có một heading, một list, một đoạn, một callout; feynman và scenario nằm trong mục gập. Cơ chế được nêu chứ không giải thích: vì sao phải là vòng lặp (mô hình chỉ quyết định một bước mỗi lần gọi), ai quyết định dừng, điều gì xảy ra với kết quả công cụ giữa các vòng.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading-mệnh đề và hai đoạn nối giải thích vì sao một lần gọi mô hình chỉ ra được một bước và kết quả công cụ quay vào vòng sau thế nào; giữ khối thực hành ở đúng vị trí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Chatbot trả lời một lần rồi dừng; agent tự gọi công cụ và lặp tới khi xong việc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ranh giới chatbot/agent bị đơn giản hoá không báo trước: các chatbot phổ biến hiện nay cũng gọi công cụ (tìm web, chạy mã) trong một lượt. Người học sẽ phân loại sai sản phẩm thật. Đáp án quiz[0] dựa trên ranh giới này.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đây là hai đầu của một phổ: khác biệt nằm ở việc ai giữ vòng lặp và agent được tự lặp nhiều bước tới mục tiêu; chatbot hiện đại có thể có một phần vòng lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Giúp tiết kiệm tiền thuê mô hình ngôn ngữ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này đúng một phần: lời giải tự nói chạy giấy giúp 'viết đúng ngay từ đầu thay vì phát hiện thiếu công cụ khi agent đã chạy', tức bớt các lượt chạy thử tốn API. Cùng câu có nhiễu 'Không giúp gì, vì máy chạy nhanh hơn người' gần như vô nghĩa, nên câu còn hai lựa chọn thật.",
+      "nguon": null,
+      "de_xuat": "Thay hai nhiễu bằng sai lầm thật (vd. 'Thay được kiểm thử agent khi chạy thật', 'Cho biết agent sẽ trả lời chính xác câu chữ nào') và lời giải nói vì sao sai.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[1][2]",
+      "quote": "Câu lệnh hệ thống",
+      "loai": "bien-tap",
+      "vi_sao": "System prompt được dịch tự chế thành 'câu lệnh hệ thống' và không lần nào kèm từ gốc; các bài khác trong kho dùng 'system prompt' (vd. cau-truc-mot-loi-goi-llm). Người học tra tài liệu nhà cung cấp sẽ không nhận ra.",
+      "nguon": null,
+      "de_xuat": "Viết 'system prompt (lời dặn hệ thống)' ở lần đầu, rồi dùng 'system prompt'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Trong vòng lặp, bước \"quan sát\" nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise) nhưng không câu quiz nào đọc mã/dự đoán đầu ra; hai trong năm câu hỏi định nghĩa (quiz[0], quiz[1]).",
+      "nguon": null,
+      "de_xuat": "Đổi một câu định nghĩa thành câu dự đoán: vòng lặp có so_buoc_toi_da và công cụ trả kết quả ở vòng 2 thì in ra mấy dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Agent là một vòng lặp: quan sát, suy luận, gọi công cụ, lặp tới khi xong.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu 'quan sát → suy luận → hành động → lặp' xuất hiện ở diagram, keyTakeaways[1], summary.keyIdea, summary.formula, feynman.rows[3] - năm lần không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để summary.keyIdea nói hệ quả (vd. agent sai thì tìm xem nó sai ở bước quan sát, suy luận hay hành động).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.doicach.text",
+      "quote": "Cùng với trần mười vòng, nó không thể kéo dài vô hạn nữa.",
+      "loai": "bien-tap",
+      "vi_sao": "Nhánh mo → dung → doicach chưa từng đặt trần số vòng (trần chỉ được đặt ở nhánh doimohinh → toida), nên câu này nói về một thứ người học chưa làm.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Thêm cả trần số vòng nữa thì nó không thể kéo dài vô hạn.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 10 vòng, trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput. Bản sửa cứng range(1, 4) cũng qua."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ chạy tay ba vòng với câu hỏi mưa Đà Lạt nối xuyên suốt câu mở đầu, list và quiz[3], cho người học thấy điều kiện dừng cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài quá mỏng (một heading) và ý chính lặp ở năm trường; thuật ngữ system prompt bị dịch tự chế."
+}

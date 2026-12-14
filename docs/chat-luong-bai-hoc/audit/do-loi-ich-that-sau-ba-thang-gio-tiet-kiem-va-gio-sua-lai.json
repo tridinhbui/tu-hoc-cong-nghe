@@ -1,0 +1,141 @@
+{
+  "slug": "do-loi-ich-that-sau-ba-thang-gio-tiet-kiem-va-gio-sua-lai",
+  "id": 2698,
+  "unit": "L151-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "Phòng chỉ tiếp tục dùng AI ở ba việc đầu.",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Ba việc đầu\" gồm cả việc hoà vốn, nhưng quiz[2] khoá đáp án \"Khi giờ kiểm và sửa cộng giờ nháp lớn hơn hoặc bằng giờ làm cũ\" là lúc phải loại việc, và keyTakeaways[3] nói \"bằng hoặc vượt giờ cũ thì không nên tiếp tục\". Ví dụ thực tế của chính bài làm ngược quy tắc mà quiz chấm điểm; người học tin ví dụ sẽ thấy phương án đúng của quiz[2] là sai ở chữ \"bằng\".",
+      "nguon": null,
+      "de_xuat": "Hoặc cho phòng giữ hai việc có lợi và thử đổi cách ở việc hoà vốn, hoặc sửa quy tắc ở quiz[2]/keyTakeaways thành \"âm rõ rệt sau khi đã thử đổi cách\" — và giữ một quy tắc duy nhất trong cả bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Việc có giờ mới bằng hoặc vượt giờ cũ thì không nên tiếp tục dùng AI cho nó.",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc quyết định không nhất quán trong bài: keyTakeaways và quiz[2] nói loại ngay; flow sections[5] nói \"Giữ, đổi cách đưa việc cho AI, hay bỏ\"; nhánh tốt của kịch bản với −3 phút là đổi cách rồi đo lại một tháng, còn đề xuất bỏ dẫn tới kết cục xấu.",
+      "nguon": null,
+      "de_xuat": "Viết một quy tắc hai bậc: ròng ≤ 0 thì trước hết đổi cách và đo lại; vẫn ≤ 0 thì bỏ. Sửa keyTakeaways[3] và quiz[2].options[0] theo đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[0][1]",
+      "quote": "Một giờ, bạn không phải đứng đó",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh máy rửa bát dạy rằng thời gian máy chạy không phải thời gian của bạn, nhưng công thức của bài trừ cả \"giờ AI nháp\" như giờ người làm. Hai ý ngược nhau, và bài không phân biệt thời gian chờ AI (có thể làm việc khác) với thời gian bạn bị giữ chân (viết yêu cầu, đọc kiểm).",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong paragraph sections[3]: chỉ tính phút bạn thật sự bận; phút chờ AI chỉ tính khi bạn phải ngồi chờ. Hoặc sửa cột máy rửa bát cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Lợi ích thật của AI là giờ tiết kiệm sau khi đã trừ giờ kiểm và sửa, nhân theo số lần làm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Gọi đây là \"lợi ích thật\" nhưng công thức bỏ chi phí công cụ và cái giá của lỗi lọt tới khách (quiz[4] có nhắc chất lượng nhưng công thức thì không). Bài 1845 và 2256 cùng track đều trừ chi phí công cụ; ở đây quá đơn giản hoá mà không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: con số này là giờ ròng, chưa trừ tiền thuê công cụ và lỗi lọt qua; trỏ nội dung tới cách quy ra tiền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "4 phút (= 40 − 6 − 30, quên nhân với 20 lần một tháng)",
+      "loai": "quiz",
+      "vi_sao": "Mọi phương án nhiễu ở quiz[1] và ở openingOptions tự ghi lỗi của mình (\"quên nhân...\", \"quên giờ kiểm và sửa\", \"quên 6 phút AI nháp\", \"bỏ qua giờ viết yêu cầu\"), còn đáp án đúng là phương án duy nhất không có chữ \"quên\". Người học chọn đúng mà không cần tính.",
+      "nguon": null,
+      "de_xuat": "Giữ phép tính trong ngoặc nhưng bỏ phần tự nhận lỗi (\"= 20 × (40 − 6)\"), để lời giải nói phép tính nào bỏ sót gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Một tuần quá ít việc và người dùng còn đang làm quen nên số liệu dao động mạnh",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án duy nhất không mở đầu bằng \"Vì\" và cũng là phương án dài nhất; ba nhiễu (\"đúng ba tháng\", \"sếp chỉ duyệt theo quý\", \"thời gian bắt buộc\") đều là nhiễu rơm bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Đồng nhất cách mở câu; thay nhiễu bằng nhầm lẫn thật, vd. \"Vì càng đo lâu thì giờ sửa càng giảm nên con số đẹp hơn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.action",
+      "quote": "Chọn ba việc lặp lại, ghi giờ cũ và giờ mới trong bốn tuần rồi tính ròng.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài nói \"Đo ít nhất ba tháng, vì tuần đầu số liệu còn dao động\" (keyTakeaways[2]) và có cả câu quiz bảo vệ ba tháng, nhưng summary.action bảo đo bốn tuần và kịch bản chọn đo lại một tháng — người học không biết bao lâu là đủ.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: đo bốn tuần cho lần tính đầu, quyết định giữ/bỏ sau ba tháng; hoặc thống nhất một mốc.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Sau ba tháng, sếp hỏi AI đã giúp phòng tiết kiệm được bao nhiêu giờ.",
+      "loai": "bien-tap",
+      "vi_sao": "lead lặp câu mở của whyItMatters; chỉ một heading cho cả bài; list sections[10] chép lại flow sections[5] và đứng liền closing (hai khối liệt kê liền nhau); \"giờ cũ trừ mọi giờ mới\" lặp ở feynman.oneLiner, closing, keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề trước flow và aiLab; thay list bằng paragraph nêu bước hay bị bỏ; cho closing thêm góc nhìn mới (vd. tần suất thắng biên lợi mỗi lần).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại chart trên toàn lưới tham số (viec 5–60, truoc 20–90, sau 5–30, x 0/60): không NaN/Infinity, miền −70…85 giờ; mặc định x=0 cho 11,67 giờ, x=60 cho −8,33."
+    },
+    {
+      "where": "quiz[1].options",
+      "ket_qua": "khop",
+      "ghi_chu": "40−6−30=4; 20×4=80; 20×(40−6)=680; 20×(40−30)=200 — mọi phép tính trong phương án đúng, khoá trỏ 80."
+    },
+    {
+      "where": "openingOptions",
+      "ket_qua": "khop",
+      "ghi_chu": "45−5−20=20; 45−5=40; 45−20=25 — khớp nhãn."
+    },
+    {
+      "where": "sections[6].segments",
+      "ket_qua": "khop",
+      "ghi_chu": "50−10−25=15; 15×4=60; 40/15≈2,67 (\"gần gấp ba\" ở comparison đúng); kịch bản 30−5−28=−3, (30−5)×10=250."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "do-gia-tri-du-an-ai-trong-phong",
+      "noi_dung": "Bài 1845 dạy \"Đo nền một tuần trước, chạy thử hai tuần với nhóm nhỏ\" và trừ cả chi phí công cụ, trong khi bài này dạy \"Đo ít nhất ba tháng\" và gọi số giờ ròng chưa trừ chi phí là \"lợi ích thật\"."
+    },
+    {
+      "slug": "chi-phi-that-cua-mot-cong-cu-ai",
+      "noi_dung": "Bài 2256 đưa \"chi phí quy ra phút\" vào công thức tiết kiệm ròng; công thức ở đây bỏ khoản đó."
+    }
+  ],
+  "diem_manh": "Mọi con số trong bài đều tính lại khớp, và chart có hai đường \"ròng\" và \"quên trừ\" cho người học kéo thanh trượt thấy khoảng chênh lớn dần — đúng cơ chế bài dạy.",
+  "giong_van": "Câu ngắn, ví dụ số cụ thể và giọng thực dụng; nhưng chỉ một heading và các quy tắc quyết định (ba tháng hay bốn tuần, bỏ hay đổi cách) không thống nhất giữa các trường."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "cat-tai-lieu-thanh-doan-ngan-de-bot-tim-dung-cho",
+    "where": "sections[7].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mọi chỗ trong bài nêu nội dung gốc đều ghi 'ngày', không có 'làm việc': responses[1] ('nội thành 2 ngày, đi tỉnh 5 ngày, phí theo quãng đường') và scenario s1 ('Tài liệu ghi nội thành 2 ngày, đi tỉnh 5 ngày'). Phản hồi mẫu 'tốt' thì ghi '2 ngày làm việc', '5 ngày làm việc' và thêm 'xem bảng phí của shop', rồi tự chú thích 'số khớp bản gốc'. Ngày làm việc và ngày lịch là hai cam kết khác nhau: đặt đơn tối thứ Sáu thì 2 ngày làm việc kéo tới thứ Ba, còn 2 ngày lịch là Chủ nhật. Phần task của chính lab đó lại dặn 'Giữ nguyên số và điều kiện', và phản hồi xấu bị chê đúng vì thêm câu không có trong bản gốc. Vậy lỗi mâu thuẫn nội bộ là có thật. Tôi hạ xuống Medium vì bản gốc chỉ có chỗ giữ chỗ '[dán]', còn responses[1] là bản tóm tắt chứ không phải nguyên văn. Các con số 2 và 5 vẫn khớp, nên đây là chuyện điều kiện bị trôi trong một ví dụ mô phỏng chứ không phải con số sai.",
+    "bang_chung": "sections[7].responses[0]: 'Giao trong nội thành mất 2 ngày làm việc... (Ba ý tách riêng, số khớp bản gốc.)'; responses[1]: 'nội thành 2 ngày, đi tỉnh 5 ngày, phí theo quãng đường'; sections[8].nodes.s1: 'Tài liệu ghi nội thành 2 ngày, đi tỉnh 5 ngày'; parts.task good: 'Giữ nguyên số và điều kiện'. grep 'làm việc' trong tệp chỉ khớp responses[0]."
+  },
+  {
+    "slug": "bot-tra-loi-tu-tai-lieu-cu-ma-khong-bao-cho-ban",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là bài không cảnh báo rằng tên tệp do mô hình tự ghi là văn bản nó sinh ra, nên có thể sai hoặc bịa, khác với đoạn trích mà công cụ hiển thị. Trích dẫn bịa của LLM là hiện tượng đã được ghi nhận rộng rãi. Bài cũng gộp hai thứ đó: flow ghi 'Xem đoạn bot đã trích... Đây là bằng chứng', còn trong aiLab dòng 'Nguồn: menu-thang-3' nằm ngay trong câu trả lời của bot mà vẫn được gọi là 'bằng chứng'. Lời buộc bị thổi phồng ở hai điểm. Thứ nhất, chính câu bị buộc kết thúc bằng 'rồi tự đối chiếu', tức là có bảo người học kiểm lại tên tệp bot khai với tệp thật. Nếu bot khai một tệp không có, hoặc tệp đó không chứa con số bot nói, phép đối chiếu sẽ lộ ra. Thứ hai, trong aiLab, con số 45.000đ khớp đúng giá tháng 3, nên kết luận 'đang đọc tệp cũ' có chứng cứ độc lập chứ không chỉ dựa vào dòng nguồn. Rủi ro 'gỡ nhầm tệp' cũng thấp: scenario bảo hỏi lại đúng câu cũ sau khi gỡ tệp, nên gỡ nhầm thì lỗi vẫn hiện ra. Lỗ hổng có thật nhưng nhỏ, nên nhiều nhất là Low.",
+    "bang_chung": "sections[3]: '...yêu cầu bot ghi rõ tên tệp hoặc mục đã dùng, rồi tự đối chiếu.'; sections[6] segment 'Nguồn: menu-thang-3' error: 'Đây là bằng chứng bot đang đọc tệp cũ'; giá 45.000đ = giá bản tháng 3 (segment error 'là giá trong bản tháng 3'); sections[8] good node: hỏi lại đúng câu cũ sau khi gỡ tệp. Không có URL; dựa vào việc trích dẫn bịa của LLM là hiện tượng đã được ghi nhận rộng rãi."
+  }
+]

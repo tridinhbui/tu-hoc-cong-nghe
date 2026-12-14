@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "truc-tung-khong-bat-dau-tu-0-cot-cao-gap-ba-lan-that",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+    "total": 72.5,
+    "critical": false,
+    "ly_do_chinh": "Phép tính đều đúng (đã tính lại 10%, 200%, 250%, biểu thức chart không chia 0) và có cơ chế rõ qua phép so sánh bức tường, ngoại lệ cho biểu đồ đường; nhưng practicePrompt gọi 7 so với 2 là 'gấp ba' (thật ra 3,5 lần), chart dừng ở x=85 nên không tái hiện ví dụ trục 95, bốn bước kiểm lặp ở diagram/flow/list/keyTakeaways, chỉ một heading, và quiz xoay quanh đúng một ví dụ 100/110 với vài phương án nhiễu gần như vô lý ('Nhờ AI tô cột đỏ', 'AI không bao giờ đọc được biểu đồ')."
+  }
+]

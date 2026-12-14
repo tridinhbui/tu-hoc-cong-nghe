@@ -1,0 +1,132 @@
+{
+  "slug": "chon-chi-so-do-luong-va-vanity-metric",
+  "id": 1501,
+  "unit": "L066-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].rows[3][1]",
+      "quote": "Rút bớt xăng khỏi bình để kim đẹp",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép so sánh bị ngược: rút xăng khỏi bình làm kim xăng tụt xuống, tức là làm chỉ số XẤU đi chứ không làm 'đẹp'. Hàng này đáng lẽ minh hoạ việc lách chỉ số (làm con số đẹp mà thực chất không đổi), nhưng ví dụ lại tả một hành động khiến con số xấu đi.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một cách lách thật sự làm kim đẹp mà xe không có thêm xăng, vd. 'Chỉnh lại kim cho chỉ đầy dù bình đã cạn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Định luật Goodhart cảnh báo điều gì về việc dùng chỉ số làm mục tiêu?",
+      "loai": "quiz",
+      "vi_sao": "quiz[4] hỏi lại đúng câu của quiz[1] ('Định luật Goodhart nói điều gì về chỉ số?') và có cùng đáp án ('Khi một thước đo thành mục tiêu, nó thôi là thước đo tốt'). Một trong năm câu là câu trùng, nên quiz chỉ đo được bốn ý, và cả hai câu đều chỉ hỏi định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[4] bằng một câu áp dụng: cho một chỉ tiêu cụ thể rồi hỏi chỉ số đối trọng nào chặn được cách lách nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].lines[1]",
+      "quote": "Bài sau nói về cách một con số trung bình có thể che giấu toàn bộ sự thật.",
+      "loai": "su-pham",
+      "vi_sao": "Khối closing nằm ở sections[5], giữa bài, trong khi sau đó vẫn còn formula, exercise, feynman và scenario. Người học đọc lời kết và câu giới thiệu bài sau rồi mới gặp phép tính và bài tập chính.",
+      "nguon": null,
+      "de_xuat": "Thay closing ở sections[5] bằng một paragraph nối sang phép tính (giữ nguyên số khối trước exercise ở sections[7], vì vị trí khối thực hành là khoá dữ liệu), rồi thêm closing mới ở cuối bài sau scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn câu hỏi sàng lọc một chỉ số",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài chỉ có một heading và không có khối paragraph nào. conceptTable (sections[2]) đứng liền comparison (sections[3]) mà không có đoạn nối. Cơ chế Goodhart (vì sao người ta tối ưu con số thay vì mục tiêu, vì sao ghép cặp chặn được) chỉ được nêu thành câu một dòng trong bảng/callout chứ không được giải thích từng bước.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề và một paragraph giải thích cơ chế lách chỉ số bằng một ví dụ có số, đặt giữa conceptTable và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].task",
+      "quote": "Mã khởi đầu đang chia ngược nên ra con số lớn hơn 100%.",
+      "loai": "quiz",
+      "vi_sao": "Đề bài nói thẳng lỗi là chia ngược, nên người học chỉ cần đảo tử và mẫu là qua, không cần hiểu chỉ số phù phiếm. Bài có mã nhưng quiz không có câu đọc mã/dự đoán đầu ra nào (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Bỏ câu chỉ ra lỗi khỏi task. Thêm một câu quiz đọc mã, vd. hỏi dòng cuối in gì với dữ liệu khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Chỉ số chỉ đi một hướng là chỉ số phù phiếm - cái đáng đo là phần lên xuống được",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'chỉ đi một hướng nên không mang tín hiệu' lặp gần nguyên văn ở explanation, conceptTable[0], comparison.left, quiz[0].explanation ('Cái đáng đo là phần lên xuống được'), formula.example.explanation và feynman.rows[0][2]. Sáu lần cùng một câu, không vị trí nào thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở thân bài, viết lại keyTakeaways[1] và quiz[0].explanation thành một hệ quả mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì các đội sản phẩm chuyên nghiệp hiện nay đều đã không còn quan tâm tới chỉ số này nữa",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu gần như vô nghĩa, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3–4); bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận thật, vd. 'Vì tổng tích lũy bị đếm trùng khi một người đăng ký nhiều tài khoản'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[0].explanation",
+      "quote": "Precision is not the issue - the number is usually accurate",
+      "loai": "ban-dich",
+      "vi_sao": "Lời giải EN của cả năm câu quiz dài hơn bản Việt: thêm câu giải thích vì sao các phương án nhiễu sai, không có trong lib/lessons-data. Bản EN không còn khớp bản Việt hiện tại. Ngoài ra duration EN ghi '11 min' trong khi bản Việt là '15 phút'. Các phương án ở vị trí correct đã khớp nghĩa với bản Việt.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ hai bản: hoặc đưa phần giải thích nhiễu vào bản Việt (nên làm, chuẩn mục 5.3), hoặc cắt bớt bản EN.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 200.0%/333.3%/500.0% và 'Giảm liên tiếp: False' - khác expectedOutput, starter trượt đúng như mong đợi."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng từng ký tự expectedOutput (50.0%, 30.0%, 20.0%, True)."
+    },
+    {
+      "where": "en:sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Bản EN: starter trượt, solution khớp expectedOutput EN."
+    },
+    {
+      "where": "sections[6].example",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 300 triệu/1.000.000 = 300đ; /40.000 = 7.500đ; /3.000 = 100.000đ; 100.000/300 ≈ 333 lần - khớp 'hơn 300 lần'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép thử 'nếu con số xấu đi, ai sẽ làm gì' rõ và dùng lại được, kèm phép tính doanh thu trên ba mẫu số khác nhau cho thấy cùng một doanh nghiệp ra ba con số cách nhau 300 lần.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ thuật ngữ Anh hợp lý; nhưng bài dựng gần như toàn bằng bảng và callout, không có paragraph lập luận, và closing lạc vào giữa bài."
+}

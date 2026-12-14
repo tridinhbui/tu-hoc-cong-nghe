@@ -1,0 +1,122 @@
+{
+  "slug": "ranh-gioi-va-quyen-so-huu",
+  "id": 102,
+  "unit": "L003-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "Ranh giới là công cụ duy nhất cắt được chi phí phối hợp tăng theo bình phương",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định \"duy nhất\" quá mức: tài liệu, hợp đồng/giao diện ổn định, tự động hoá và nền tảng tự phục vụ cũng giảm số kênh phải trao đổi; chính các bài 101, 103, 104 cũng dùng hợp đồng, tài liệu, đóng góp có rà soát.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"công cụ chính\" và nêu ranh giới cắt số kênh, còn hợp đồng giảm chi phí mỗi kênh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.mot-chu.text",
+      "quote": "nhóm Thanh toán xin thay đổi qua giao diện",
+      "loai": "bien-tap",
+      "vi_sao": "Trong cùng bài \"giao diện\" vừa là tầng UI (\"Giao diện, máy chủ, dữ liệu là ba đội\") vừa là interface/API giữa hai đội. Người học dễ hiểu là nhóm Thanh toán sửa qua màn hình người dùng.",
+      "nguon": null,
+      "de_xuat": "Dùng \"qua API\" hoặc \"qua giao diện lập trình (API)\" ở chỗ nghĩa là interface.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].right.text",
+      "quote": "Đơn hàng, thanh toán, kho là ba đội, mỗi đội có đủ các tầng",
+      "loai": "su-pham",
+      "vi_sao": "Bài trình bày cắt theo miền như luôn đúng; không nói giá phải trả (trùng lặp chuyên môn ở mỗi đội, khó giữ nhất quán UI/hạ tầng) hay khi nào đội theo tầng/nền tảng là hợp lý. Rubric T2 mức 4 cần \"giới hạn ở đâu\".",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau comparison về cái giá của cắt theo miền và trường hợp đội nền tảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].left.label",
+      "quote": "Cắt theo tầng",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế tổ chức quyết định hình dạng hệ thống (định luật Conway) và các thuật ngữ chuẩn domain/bounded context, ownership, CODEOWNERS không được nhắc; \"miền\" đứng một mình không kèm \"domain\", người học không tra tiếp được.",
+      "nguon": null,
+      "de_xuat": "Kèm thuật ngữ gốc lần đầu xuất hiện: miền (domain), quyền sở hữu (ownership); nêu tệp CODEOWNERS như cách \"ghi rõ đội nào sở hữu phần nào\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "Cắt theo hướng của thay đổi",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; callout \"Không chủ thì xuống cấp\" (nửa thứ hai của tiêu đề bài: quyền sở hữu) không có heading dẫn vào, nên mạch \"vẽ ở đâu\" → \"ai giữ\" không hiện ra.",
+      "nguon": null,
+      "de_xuat": "Thêm heading trước callout, ví dụ \"Vùng không có chủ là vùng xuống cấp\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Việc hai ngày trở thành việc sáu tuần",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là tình huống giả định với con số không nguồn, và tiêu đề \"Ba đội cho một nút bấm\" không khớp nội dung (thêm một trường vào biểu mẫu). Ý này lặp lại ở explanation, diagram, comparison, quiz[1], commonMistake.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ là minh hoạ, hoặc dùng một trường hợp có thật; bỏ bớt lặp ở diagram/commonMistake.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Tiêu chí đúng để vẽ ranh giới giữa các đội là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không có câu đọc mã/dự đoán đầu ra; quiz[0] gần như trùng openingQuestion, và nhiễu \"Những phần do cùng một người viết thì giữ nguyên\" ít người chọn.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng câu dự đoán so_lan_vuot cho một tính năng mới, hoặc đếm lần vượt ranh giới của một danh sách thay đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].title",
+      "quote": "Mười tính năng cùng chạm bốn nơi",
+      "loai": "bien-tap",
+      "vi_sao": "Tình huống nói về ba nhóm (giao diện, máy chủ, cơ sở dữ liệu), không phải bốn nơi.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"ba nơi\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 6 và 6 - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 5 và 1, khớp expectedOutput; tính tay: tầng 2+2+1+0, miền 0+0+0+1."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép đo \"đếm số lần thay đổi vượt ranh giới\" được biến thành bài tập chạy thật, cho ra 5 so với 1 - cơ chế thấy được bằng số.",
+  "giong_van": "Giọng tự nhiên, ví von bếp nhà hàng hợp, nhưng một ý (mọi tính năng cần ba đội) lặp ở năm sáu trường và thiếu thuật ngữ gốc."
+}

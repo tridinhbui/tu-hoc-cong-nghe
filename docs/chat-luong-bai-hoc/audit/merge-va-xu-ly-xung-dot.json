@@ -1,0 +1,132 @@
+{
+  "slug": "merge-va-xu-ly-xung-dot",
+  "id": 1305,
+  "unit": "L059-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 4,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 80.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Nó chỉ dừng khi cả hai bên cùng sửa đúng một dòng",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã chạy: nhánh A sửa dòng 2, nhánh B sửa dòng 3 của cùng tệp -> git merge báo CONFLICT. Git xung đột theo khối (hunk) chồng lấn hoặc kề nhau, và còn xung đột sửa/xoá tệp, không chỉ 'đúng một dòng'. Cùng khẳng định lặp ở explanation câu mở đầu và keyTakeaways[1]; đoạn này còn nói Git ghép 'tự động và chính xác' mà không báo rằng gộp sạch về văn bản vẫn có thể hỏng về logic.",
+      "nguon": null,
+      "de_xuat": "Nói 'khi hai bên sửa cùng một vùng - cùng dòng hoặc các dòng sát nhau', và thêm một câu: gộp không xung đột chưa chắc chạy đúng, vẫn phải chạy kiểm thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "git merge --abort trả mọi thứ về đúng trạng thái trước khi gộp, không mất gì",
+      "loai": "ky-thuat",
+      "vi_sao": "Tài liệu git merge nói rõ: nếu có thay đổi chưa commit trong vùng làm việc lúc bắt đầu gộp, --abort trong một số trường hợp không dựng lại được chúng; và mọi phần đã giải xung đột cũng bị bỏ. 'không mất gì' là bảo đảm tuyệt đối; lặp ở quiz[2].explanation và keyTakeaways[3].",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: 'nếu bạn bắt đầu gộp với vùng làm việc sạch' và khuyên commit hoặc stash trước khi merge.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "cập nhật nhánh của mình từ main hằng ngày để hoà giải từng chút thay vì dồn lại cuối cùng",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý (chia việc + cập nhật từ main hằng ngày) xuất hiện ở sections[10], quiz[4].explanation, keyTakeaways[4] và realWorldExample; practicePrompt.explanation chép gần nguyên callout sections[6]; whyItMatters và lead nói cùng câu về việc xoá kho tải lại.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một tình huống thật cụ thể (vd. hai người cùng sửa tệp cấu hình định tuyến) thay vì nhắc lại lời khuyên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].code",
+      "quote": "CONFLICT (content): Merge conflict in index.html\n$ cat index.html",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: git merge có xung đột in thêm dòng 'Automatic merge failed; fix conflicts and then commit the result.' - đúng dòng nói cho người học bước tiếp theo, bị cắt khỏi bản ghi. Caption 'Xung đột trông như thế này' tả lại mã thay vì nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Giữ dòng Automatic merge failed, và cho caption chỉ ra phần nào là HEAD, phần nào là nhánh kia.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Khi có xung đột, Git ghi gì vào tệp?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã và một exercise mạnh, nhưng không câu quiz nào đọc một khối xung đột thật (vd. cho đoạn <<<<<<< HEAD ... hỏi kết quả nào là gộp đúng, hoặc tổ tiên/hai bên cho ra xung đột hay không).",
+      "nguon": null,
+      "de_xuat": "Thay câu 'ghi gì vào tệp' bằng câu đọc khối xung đột hoặc dự đoán gộp ba chiều theo goc/toi/ho.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "đúng theo quy tắc ở bài trước",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc 'viết lại lịch sử là việc riêng tư' nằm ở bài 3 của chặng (doc-lich-su-va-quay-lai-moc-cu), không phải bài ngay trước (nhanh-trong-git, không nói gì về rebase).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'đúng quy tắc ở bài đọc lịch sử: viết lại lịch sử là việc riêng tư'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì Git ghi nhớ các lần hoà giải trước đó và tự áp dụng lại cho những lần sau này",
+      "loai": "quiz",
+      "vi_sao": "Git có tính năng thật làm đúng điều này (git rerere, bật bằng cấu hình). Không phải lý do của câu hỏi nên nhiễu vẫn sai, nhưng người biết rerere có thể lưỡng lự.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một hiểu lầm không trùng tính năng có thật, vd. 'Vì cập nhật thường xuyên khiến Git bỏ qua các dòng trùng nhau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Nút thoát hiểm, và cách không gặp lại",
+      "loai": "su-pham",
+      "vi_sao": "Heading gộp hai ý (abort và cách phòng) rồi khối dưới lại chen comparison merge/rebase không thuộc ý nào của heading - rebase xuất hiện mà không có đoạn dẫn.",
+      "nguon": null,
+      "de_xuat": "Tách merge/rebase ra dưới heading riêng có mệnh đề, hoặc thêm đoạn nối giải thích vì sao rebase liên quan tới việc cập nhật nhánh từ main.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra trùng expectedOutput."
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Starter in bản nhánh kia, Xung đột: 0 - trượt như mong muốn; chỉ qua được khi cài đúng luật ba chiều."
+    },
+    {
+      "where": "sections[11] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Tái hiện trong kho tạm: CONFLICT (content) và dấu đánh dấu đúng định dạng, thiếu dòng 'Automatic merge failed'."
+    },
+    {
+      "where": "sections[2] khẳng định một dòng",
+      "ket_qua": "lech",
+      "ghi_chu": "Sửa hai dòng kề nhau trên hai nhánh vẫn ra CONFLICT."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập gộp ba chiều theo dòng biến cơ chế tổ tiên chung thành thứ người học tự cài, và starter lặng lẽ xoá thay đổi của mình đúng như lỗi thật.",
+  "giong_van": "Giọng trấn an, câu ngắn, tự nhiên; lời khuyên cập nhật từ main bị nhắc ở bốn trường."
+}

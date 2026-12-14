@@ -1,0 +1,119 @@
+{
+ "slug": "le-thuoc-cong-cu-va-ky-nang-nen",
+ "id": 381,
+ "unit": "L035-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[3].explanation",
+   "quote": "Ba cách kia đều đánh đổi tốc độ để giữ kỹ năng.",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi là 'Cách dùng công cụ nào giữ được kỹ năng nền?' không giới hạn về tốc độ, mà lời giải tự nhận ba phương án nhiễu đều giữ được kỹ năng; 'định kỳ viết mã thủ công' và 'phần khó thì tự viết' là cách giữ kỹ năng hợp lý mà người hiểu bài bảo vệ được. Đây là nhiễu cũng đúng.",
+   "nguon": null,
+   "de_xuat": "Sửa câu hỏi thành 'giữ được kỹ năng mà không mất tốc độ' hoặc thay các nhiễu bằng cách dùng thật sự làm mòn kỹ năng (vd. dán lỗi qua lại tới khi chạy).",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[11].lines[0]",
+   "quote": "tự nghĩ cách giải trước, rồi mới so với thứ công cụ đưa ra",
+   "loai": "su-pham",
+   "vi_sao": "Đáp án quiz[3] (tự nghĩ trước rồi so) chỉ xuất hiện ở closing, summary.formula và application; thân bài (comparison, list, flow) không dạy cách này hay vì sao nó giữ được kỹ năng. Khái niệm bị hỏi mà thân bài không dạy.",
+   "nguon": null,
+   "de_xuat": "Thêm một đoạn trong thân bài (sau danh sách ba kỹ năng) giải thích vì sao tự giải trước giữ kỹ năng - người học phải tự truy xuất, và chỗ lệch với công cụ là phản hồi.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.explanation",
+   "quote": "Viết kiểm thử cũng vậy: bạn chỉ nghĩ ra được những trường hợp mà mình hiểu",
+   "loai": "su-pham",
+   "vi_sao": "Mâu thuẫn trong bài: flow (sections[10].steps[2]) khuyên 'Thử trường hợp biên' như một bước để đánh giá mã công cụ viết, còn ở đây viết kiểm thử bị coi là không giúp. Viết kiểm thử thăm dò cũng là một cách hợp lệ để hiểu mã.",
+   "nguon": null,
+   "de_xuat": "Nói rõ kiểm thử không THAY được việc hiểu, nhưng thử trường hợp biên là một phần của việc tìm hiểu; phương án nhiễu sai vì 'chắc chắn ... mọi trường hợp'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].segments[2].error",
+   "quote": "Phần trăm âm, lớn hơn 100, hoặc giá bằng 0 làm giá cuối sai hay âm.",
+   "loai": "ky-thuat",
+   "vi_sao": "Đã chạy: giam_gia(0, 10) trả 0.0 - giá bằng 0 cho kết quả đúng, không sai cũng không âm. Phần trăm âm cho 220 (tăng giá) và 150% cho -100 là đúng như mô tả. Ví dụ biên 'giá bằng 0' không minh hoạ được điều nó nói.",
+   "nguon": null,
+   "de_xuat": "Thay 'giá bằng 0' bằng 'giá âm' hoặc 'phần trăm là chuỗi \"10%\"'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "whyItMatters",
+   "quote": "Trợ lý viết mã bằng AI làm phần lớn công việc nhanh hơn thật",
+   "loai": "thoi-diem",
+   "vi_sao": "Bằng chứng còn trái chiều: một thử nghiệm ngẫu nhiên năm 2025 (METR) với lập trình viên mã nguồn mở có kinh nghiệm cho thấy họ chậm hơn khi dùng công cụ AI, dù tự cảm nhận là nhanh hơn. Khẳng định không điều kiện có thể sai với nhóm người học có kinh nghiệm.",
+   "nguon": null,
+   "de_xuat": "Thêm điều kiện ('với nhiều việc quen thuộc') hoặc dẫn nguồn, và có thể dùng chính khoảng cách giữa cảm nhận và đo được làm minh hoạ cho bài.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "vì nó không biết bài toán của bạn, chỉ biết những bài toán trông giống vậy",
+   "loai": "bien-tap",
+   "vi_sao": "realWorldExample không phải ví dụ thật (trường company là một khẩu hiệu) và chép gần nguyên văn sections[5] và quiz[1].explanation; cùng câu xuất hiện ba lần, keyTakeaways[1] lần thứ tư.",
+   "nguon": null,
+   "de_xuat": "Thay bằng một ca cụ thể (một đoạn mã gợi ý bỏ qua múi giờ, số âm, mã hoá ký tự...) cho thấy hậu quả.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].text",
+   "quote": "Ranh giới nằm ở đâu",
+   "loai": "su-pham",
+   "vi_sao": "Heading là nhãn ('Ranh giới nằm ở đâu', 'Chỗ công cụ mạnh và chỗ nó yếu', 'Ba kỹ năng nền'); bài không giải thích cơ chế vì sao dựa vào công cụ làm mòn kỹ năng (không tự truy xuất, không nhận phản hồi khi sai), chỉ nêu kết luận.",
+   "nguon": null,
+   "de_xuat": "Đổi heading thành mệnh đề và thêm một đoạn cơ chế mòn kỹ năng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].explanation",
+   "quote": "Sự cố thật gần như luôn là tổ hợp riêng của hệ thống bạn - không có trong tài liệu nào",
+   "loai": "ky-thuat",
+   "vi_sao": "Khái quát quá: nhiều sự cố là dạng phổ biến có tài liệu (chứng chỉ hết hạn, đầy ổ đĩa, DNS, cấu hình sai). Điểm đúng là phần tổ hợp riêng thì công cụ không biết.",
+   "nguon": null,
+   "de_xuat": "Viết 'thường có một phần riêng của hệ thống bạn mà tài liệu và công cụ không biết'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[9].task",
+   "ket_qua": "khop",
+   "ghi_chu": "Chạy gia * (1 - phan_tram / 100): giam_gia(200, 10) = 180.0 khớp segment; (200,-10)=220, (200,150)=-100 khớp mô tả lỗi; (0,10)=0.0 không sai như segment error nói."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Trợ lý viết mã bằng AI làm phần lớn công việc nhanh hơn thật — các nghiên cứu đo được (METR 2025 và khác) nói gì về năng suất thực với lập trình viên có kinh nghiệm ở 2026-11?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Ranh giới 'có đánh giá được kết quả không' thay cho 'dùng nhiều hay ít' là một tiêu chí rõ, và aiLab bắt người học tìm chỗ không nên tin trong lời giải thích của trợ lý.",
+ "giong_van": "Câu ngắn, giọng đồng nghiệp, nhưng cùng một câu về trường hợp biên lặp bốn lần và heading là nhãn."
+}

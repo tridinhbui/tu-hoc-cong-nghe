@@ -1,0 +1,94 @@
+{
+  "slug": "deepfake-va-lua-dao-nham-vao-doanh-nghiep",
+  "id": 1851,
+  "unit": "L080-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].text",
+      "quote": "Ba kịch bản hay gặp nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Heading 'Ba kịch bản hay gặp nhất' và 'Dựng quy trình xác minh cho phòng' là nhãn; chuỗi heading → list → heading → paragraph → comparison → heading → list chủ yếu là khối liệt kê, chỉ có một paragraph.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề và thêm đoạn nối giữa comparison và list quy trình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Danh bạ đã xác minh: lưu số điện thoại của lãnh đạo và các nhà cung cấp chính từ lúc bắt đầu hợp tác",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao kênh thứ hai chặn được (kẻ lừa kiểm soát kênh đang gửi yêu cầu, kể cả số trong chữ ký, nên chỉ kênh do bạn chọn từ trước mới độc lập) chỉ nằm trong explanation câu mở đầu và quiz[2], không có trong thân bài; thân bài chỉ liệt kê các bước.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài giải thích nguyên tắc kênh độc lập trước list quy trình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một lệnh chuyển tiền sai ở công ty thường lớn gấp trăm lần ở cá nhân.",
+      "loai": "nguon",
+      "vi_sao": "Con số 'gấp trăm lần' không có nguồn và không kiểm được.",
+      "nguon": null,
+      "de_xuat": "Bỏ con số hoặc thay bằng một so sánh có căn cứ (vd. vụ Arup 25 triệu USD).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Không tin vào điều mắt thấy tai nghe; tin vào quy trình xác minh qua kênh thứ hai.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'gọi lại số đã lưu / kênh thứ hai' lặp gần nguyên văn ở diagram, comparison, list, callout, feynman.oneLiner, summary, keyTakeaways và closing — tám vị trí cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Để closing và feynman thêm góc nhìn khác (vd. vì sao 'gấp' và 'bí mật' là công cụ cắt khỏi quy trình).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Giờ vài phút ghi âm công khai - một bài phát biểu, một video trên mạng xã hội - là đủ để tạo giọng nói giống.",
+      "loai": "thoi-diem",
+      "vi_sao": "Công cụ nhân bản giọng hiện nay thường chỉ cần vài chục giây mẫu; 'vài phút' có thể đang đánh giá thấp mức rủi ro.",
+      "nguon": null,
+      "de_xuat": "Tra và viết lại thành 'chỉ vài chục giây tới vài phút'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Nhắn lại hỏi một câu chỉ hai người biết",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy vì sao câu hỏi bí mật không đủ (kẻ chiếm tài khoản có thể đọc lịch sử chat); điều này chỉ được dạy ở Chặng 16 bài 3 (nguoi-quen-bi-chiem-tai-khoan). Nhiễu vẫn đúng là sai vì không phải kênh thứ hai, nhưng người học chưa qua Chặng 16 dễ bảo vệ nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài hoặc lời giải nói vì sao câu hỏi bí mật qua cùng kênh không thay được cuộc gọi lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "tổng khoảng 200 triệu đô la Hồng Kông (khoảng 25 triệu USD) — đối chiếu số tiền, số lệnh chuyển và chi tiết 'ban đầu nghi ngờ email' với thông báo của cảnh sát Hồng Kông/Arup 2024.",
+    "Giờ vài phút ghi âm công khai ... là đủ để tạo giọng nói giống. — độ dài mẫu giọng cần cho công cụ nhân bản giọng ở 2026-11.",
+    "Bật nhãn cảnh báo email từ bên ngoài trong Gmail hoặc Outlook của công ty — Gmail (Workspace) có nhãn/biểu ngữ cảnh báo thư đến từ ngoài tổ chức không, hay chỉ có cảnh báo khi gửi tới người nhận bên ngoài?",
+    "Một lệnh chuyển tiền sai ở công ty thường lớn gấp trăm lần ở cá nhân. — căn cứ của con số."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu và practicePrompt bác từng phương án sai bằng đúng lý do cơ chế (số trong chữ ký cũng do kẻ lừa viết, chuyển thử chỉ chứng minh tài khoản nhận được tiền), và vụ Arup được dùng đúng chỗ.",
+  "giong_van": "Giọng tự nhiên, có nhân vật và con số cụ thể; phần thân lặp cụm 'gọi lại số đã lưu' nhiều tới mức thành khẩu hiệu."
+}

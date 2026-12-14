@@ -1,0 +1,130 @@
+{
+  "slug": "tinh-tien-tra-hang-thang-de-khach-hinh-dung",
+  "id": 2126,
+  "unit": "L094-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "Khoản trả hàng tháng = gốc chia đều + lãi trên phần còn nợ, nên nó luôn lớn hơn gốc chia đều.",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức trong oneLiner là cách trả gốc đều, lãi theo dư nợ giảm dần: khoản trả mỗi tháng giảm dần (tháng đầu 1.000/240 + 1.000×10%/12 = 4,17 + 8,33 = 12,5 triệu), trong khi biểu đồ và mọi con số 9,7/10,7/9,1/11,0 của bài là trả đều (annuity), nơi phần gốc KHÔNG chia đều mà tăng dần. Bài đang dạy hai phương pháp khác nhau như một, không nói ra. Đã tính lại: annuity 1.000 triệu, 20 năm, 10% = 9,65 triệu; gốc đều tháng đầu = 12,5 triệu.",
+      "nguon": null,
+      "de_xuat": "Viết lại oneLiner theo đúng trả đều (khoản cố định; đầu kỳ phần lớn là lãi, cuối kỳ phần lớn là gốc), và thêm vào paragraph hay callout một câu: nhiều khoản vay tính gốc đều + lãi dư nợ giảm dần, tháng đầu cao hơn hẳn con số ước tính (12,5 so với 9,7 triệu) - phải hỏi khách/ngân hàng cách trả.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[3]",
+      "quote": "Ngân hàng có thể tính cách khác (lãi đổi theo kỳ, phí đi kèm), nên số của bạn luôn là ước tính.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đây là chỗ duy nhất nhắc tới cách tính khác, nhưng không nêu cách trả gốc đều + lãi dư nợ giảm dần, vốn rất phổ biến ở khoản vay mua nhà. Với cách đó, tháng đầu khách phải trả khoảng 12,5 triệu chứ không phải 9,7 triệu: một khách lập kế hoạch theo 9,7 triệu sẽ thiếu gần 3 triệu mỗi tháng ở những năm đầu - đúng loại sai lầm bài muốn tránh. Quá đơn giản hoá dẫn tới làm sai.",
+      "nguon": null,
+      "de_xuat": "Nêu đích danh hai cách trả (trả đều và gốc đều) và cho con số tháng đầu của cách thứ hai; mẫu câu gửi khách thêm vế 'tính theo cách trả đều'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Bạn không cần nói gì, con số tự khắc đúng",
+      "loai": "quiz",
+      "vi_sao": "Phương án vô nghĩa (AGENTS.md luật 4), bị loại ngay khi đọc, biến câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Lãi đổi thì chỉ tổng lãi đổi, khoản trả mỗi tháng vẫn giữ như bảng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Chủ nhà, vì họ biết giá bán thật của căn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu: không ai nhầm chủ nhà là nơi báo khoản vay; cùng với 'AI, vì nó biết công thức' câu hỏi chỉ còn hai phương án đáng cân nhắc. Câu hỏi cũng là câu 'là gì' thuần nhớ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật như 'Công ty môi giới, vì có bảng lãi ưu đãi của đối tác ngân hàng' hoặc chuyển câu thành tình huống chẩn đoán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Bạn mượn bạn thân 10 triệu và hẹn trả dần 10 tháng.",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác duy nhất của bài nằm trong khối feynman, mà feynman hiển thị trong mục gập 'Học sâu hơn' nên phần lớn người học không thấy. Phần hiện ra chỉ có ẩn dụ 'ba núm vặn' và một list nhắc lại đúng ẩn dụ đó; vì sao kỳ hạn dài làm tổng lãi tăng chỉ được nói trong quiz[1].explanation.",
+      "nguon": null,
+      "de_xuat": "Thay list sections[4] (lặp ý paragraph) bằng một paragraph cơ chế: lãi tính trên dư nợ, kỳ hạn dài thì dư nợ giảm chậm nên tổng lãi tăng; giữ nguyên số khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bạn không cần thuộc công thức; bạn cần thấy núm nào làm gì",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading ('Ba núm vặn: số tiền, số năm, lãi') và chuỗi paragraph → list → chart → callout → comparison mà list và comparison đều nhắc lại paragraph/callout; heading không tạo thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi comparison thành paragraph nói vì sao con số ước tính lệch (cách trả, lãi thả nổi sau ưu đãi, phí), hoặc đổi heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.text",
+      "quote": "'Khoảng 9,7 triệu nếu lãi 10% cố định; ngân hàng sẽ báo chính thức.'",
+      "loai": "thoi-diem",
+      "vi_sao": "Mẫu câu mặc định lãi cố định cả kỳ; khoản vay mua nhà thường chỉ cố định một giai đoạn ưu đãi đầu rồi thả nổi theo lãi cơ sở cộng biên độ. Bài không nói điều này nên khách dễ hiểu 9,7 triệu là số cho 20 năm.",
+      "nguon": null,
+      "de_xuat": "Thêm vế 'lãi sau giai đoạn ưu đãi có thể khác' vào mẫu câu hoặc callout sections[6].",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Còn lãi suất hiện hành là thông tin của từng ngân hàng, AI không có sẵn và dễ nói số cũ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá rộng: nhiều trợ lý AI có tìm kiếm web và tra được biểu lãi công bố. Lý do đúng để không báo 'chắc chắn' là lãi áp cho khách còn tuỳ hồ sơ và điều khoản, không phải AI không tra được.",
+      "nguon": null,
+      "de_xuat": "Viết 'kể cả khi AI tra được biểu lãi công bố, mức áp cho khách vẫn tuỳ hồ sơ; và nó có thể đưa số cũ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Công thức annuity tính bằng python: 1.000 triệu/20 năm/10% = 9,65; 15 năm = 10,75; 25 năm = 9,09; 12% 20 năm = 11,01; hai đầu thanh trượt (6%/5 năm, 16%/5 năm, 14%/30 năm) không NaN."
+    },
+    {
+      "where": "quiz[0].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "1.000 ÷ 240 = 4,17 triệu; khớp '4,2 triệu'."
+    },
+    {
+      "where": "sections[1].oneLiner",
+      "ket_qua": "lech",
+      "ghi_chu": "Gốc chia đều + lãi dư nợ: tháng đầu 12,5 triệu, giảm dần - không khớp khoản cố định 9,65 của biểu đồ."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Ngân hàng có thể tính cách khác (lãi đổi theo kỳ, phí đi kèm), nên số của bạn luôn là ước tính. — Cần tra: khoản vay mua nhà phổ biến hiện nay tính trả đều hay gốc đều + lãi dư nợ giảm dần, và có giai đoạn lãi cố định ưu đãi rồi thả nổi không (2026-11).",
+    "Lãi giả định mặc định 10%/năm, thanh trượt 6-14%/năm — Cần tra: dải lãi vay mua nhà thực tế ở 2026-11 để mức giả định mặc định không lệch xa thị trường."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Biểu đồ có hai thanh trượt dùng đúng công thức trả đều, mọi con số minh hoạ 9,7/10,7/9,1/11,0 tính lại đều khớp, và mẫu câu 'số - giả định - nơi hỏi' dùng được ngay.",
+  "giong_van": "Câu ngắn, đời thường, đúng giọng người môi giới; nhưng chỉ một heading và list/comparison lặp lại paragraph/callout nên đọc như danh sách mẹo hơn là một mạch giải thích."
+}

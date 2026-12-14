@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "kem-cap-mot-nguoi-moi",
+    "where": "quiz[1].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Thân câu hỏi không có giới hạn nào loại được 'giao việc nhỏ và rõ trước, rồi tăng dần độ khó'. Chính bài tán thành 'chọn việc vừa sức' ở ba chỗ (explanation, sections[2].text, scenario bao_quan_ly). Lời giải chỉ bác cách 'giữ phần khó cho mình', không bác cách tăng dần độ khó. Nên phương án nhiễu này cũng đúng, và người hiểu bài bảo vệ được nó. Không tra được nguồn ngoài vì hết lượt tìm web, nên đây là chứng minh bằng mâu thuẫn trong chính bài.",
+    "bang_chung": "lessons-data/kem-cap-mot-nguoi-moi.json: sections[2].text 'Cộng với việc xem lại mã, chọn việc vừa sức'; scenario bao_quan_ly 'chọn cho người mới những việc vừa sức'; quiz[1].explanation không nhắc tới việc tăng dần độ khó."
+  },
+  {
+    "slug": "kem-cap-mot-nguoi-moi",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng là lời giải nhận ba phương án kia 'đều đáng hỏi', trong khi câu hỏi 'Nên trao đổi gì...' không có chữ 'quan trọng nhất' hay 'trước tiên'. Đọc sát chữ thì cả bốn phương án đều là câu trả lời đúng. Hạ xuống Medium vì bài dạy rất rõ việc điều chỉnh khối lượng (summary, application, realWorldExample, practicePrompt), nên người hiểu bài vẫn chọn đúng phương án được chấm. Lỗi nằm ở cách viết thân câu hỏi chứ ít khả năng chấm sai người học, và sửa được chỉ bằng cách thêm giới hạn vào thân câu.",
+    "bang_chung": "quiz[2].question 'Nên trao đổi gì với quản lý trước khi nhận kèm một người mới?'; explanation 'Ba câu kia đều đáng hỏi'."
+  },
+  {
+    "slug": "kem-cap-mot-nguoi-moi",
+    "where": "quiz[4].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Sơ đồ của bài ghi rõ khoản trả lại là 'Đổi lại: một người nữa làm được việc bạn đang giữ', và phương án 0 diễn đạt lại gần như nguyên ý đó, lại là lợi ích cho chính người kèm. Đáp án được chấm chỉ xuất hiện như một việc nên làm (sections[3].items[3]) và một mẹo (application.secondary). Thân bài không chỗ nào gọi nó là khoản trả lại rõ nhất. Lời giải còn đổi tiêu chí từ 'rõ nhất' sang 'đến ngay từ tuần đầu'. Người học bám sơ đồ sẽ chọn 0 và bị chấm sai.",
+    "bang_chung": "diagram[3].label 'Đổi lại: một người nữa làm được việc bạn đang giữ'; quiz[4].explanation 'Thứ đến ngay từ tuần đầu là...'."
+  },
+  {
+    "slug": "chi-cho-viec-hoc",
+    "where": "quiz[2].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đã grep cả tệp: 'hội thảo' chỉ có ở tiêu đề và trong explanation của chính quiz[2]. Trong sections, diagram, explanation, keyTakeaways, summary, application và realWorldExample đều không có câu nào về hội thảo. Lập luận cho đáp án (bài trình bày có bản ghi, giá trị nằm ở các cuộc trò chuyện bên lề) không được dạy trước khi hỏi, và phương án 2 ('nghe trực tiếp từ người có kinh nghiệm') cũng bảo vệ được nếu chỉ dựa vào hiểu biết chung.",
+    "bang_chung": "grep -o 'hội thảo...' chi-cho-viec-hoc.json -> 2 kết quả: tiêu đề '...chứng chỉ, hội thảo' và quiz[2].explanation 'Ai đi hội thảo mà ngồi kín lịch các phiên...'."
+  },
+  {
+    "slug": "nuoi-mot-du-an-song-lau",
+    "where": "quiz[3].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Scenario và lời giải không mâu thuẫn nhau. Scenario cũng nói 'Bạn mất vài buổi hướng dẫn, nhưng sau một tháng...', tức là khối lượng giảm có độ trễ, khớp với 'đến chậm'. Cùng nút đó nêu luôn ý của đáp án ('dự án không dừng theo'), và sections[3].items[1] dạy rõ 'vì hướng dẫn cũng tốn thời gian'. Phương án nhiễu còn khẳng định quá mức là 'chia đều', điều mà bài không nói ở đâu cả, nên người học đọc kỹ có lý do để loại nó. Chỉ còn một chút mơ hồ ở chữ 'rõ nhất'.",
+    "bang_chung": "sections[5].nodes.good.text 'Bạn mất vài buổi hướng dẫn, nhưng sau một tháng khối lượng của bạn giảm hẳn, và nếu một ngày bạn muốn dừng thì dự án không dừng theo'; sections[3].items[1] 'vì hướng dẫn cũng tốn thời gian'."
+  }
+]

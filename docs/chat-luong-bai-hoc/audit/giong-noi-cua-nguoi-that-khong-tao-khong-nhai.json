@@ -1,0 +1,113 @@
+{
+  "slug": "giong-noi-cua-nguoi-that-khong-tao-khong-nhai",
+  "id": 2355,
+  "unit": "L117-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].text",
+      "quote": "Gọi lại bằng số bạn đã lưu từ trước, hoặc hỏi người thứ hai.",
+      "loai": "su-pham",
+      "vi_sao": "'Hỏi người thứ hai' trong thân bài có thể được đọc là ủng hộ phương án nhiễu quiz[4] 'Nhờ một đồng nghiệp nghe thử xem giọng có giống sếp không', mà lời giải quiz lại bác bỏ; bài không nói rõ người thứ hai là người duyệt theo quy trình chứ không phải người nghe thử giọng.",
+      "nguon": null,
+      "de_xuat": "Viết rõ: 'hoặc hỏi người duyệt thứ hai theo quy trình chuyển tiền - không phải nhờ ai nghe thử giọng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Tin nhắn thoại hay cuộc gọi nghe giống sếp nhưng đòi chuyển tiền",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ nêu hành động, không giải thích vì sao gọi lại số đã lưu hiệu quả (kẻ giả mạo kiểm soát kênh họ gọi tới, không kiểm soát kênh bạn tự chọn) và vì sao giọng giả thường đi kèm sự gấp gáp; cơ chế chỉ xuất hiện rải rác trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích cơ chế xác minh ngoài kênh trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Nhận yêu cầu, ghi ai, giọng của ai, cho nội dung gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list ở cuối chép lại flow sections[4] (bốn bước thay vì năm, lại bỏ mất bước 'Hỏi chủ giọng'), và đứng liền closing mà không có đoạn nối (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nói điều flow chưa nói; nếu giữ thì đủ bước hỏi chủ giọng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Yêu cầu nghe rất bình thường",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; phần nhận giọng giả (callout) và so sánh giọng chung/giọng thật không có heading, nên đọc riêng các heading không ra dàn ý hai việc mà lead hứa.",
+      "nguon": null,
+      "de_xuat": "Thêm heading thứ hai dạng mệnh đề, vd. 'Khi bạn là người nghe: giống giọng không còn là bằng chứng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Hỏi: người đó đã đồng ý bằng văn bản chưa?",
+      "loai": "bien-tap",
+      "vi_sao": "Diagram đòi đồng ý 'bằng văn bản' trong khi flow chỉ nói 'ưu tiên bằng tin nhắn hoặc email để còn lưu lại'; hai mức yêu cầu khác nhau cho cùng một bước.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một mức: 'đồng ý có lưu lại (tin nhắn hoặc email)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.ok.text",
+      "quote": "một vài người nhầm đó là người thật đọc",
+      "loai": "su-pham",
+      "vi_sao": "Với giọng đọc chung không nhại ai, hậu quả 'nhầm là người thật đọc' nhẹ hơn hẳn việc nhầm là giọng giám đốc; kết cục xấu ở đây không cho thấy rủi ro cụ thể nên khó thuyết phục.",
+      "nguon": null,
+      "de_xuat": "Nêu hậu quả cụ thể hơn, hoặc gắn việc ghi chú với quy định nội bộ về nội dung do AI tạo.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Giọng là của người đó: hỏi trước khi dùng, nói rõ khi là giọng máy.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng với summary.keyIdea và feynman.oneLiner ('Giọng là của người đó; dùng thì hỏi...'); closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới, vd. hai vai: người tạo giọng và người nhận giọng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì đùa bằng giọng người khác chỉ sai khi có từ tục",
+      "loai": "quiz",
+      "vi_sao": "Phương án không trả lời câu 'vì sao nên tránh' (nó là một quan niệm, không phải lý do), đọc gượng và bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Viết thành lý do sai nhưng hợp lý, vd. 'Vì chỉ sai khi đoạn đùa được phát ra ngoài nhóm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Có công cụ AI làm giọng đọc nghe giống một người cụ thể chỉ từ một đoạn ghi âm ngắn. — đúng về năng lực công cụ; bài nên tra xem tới 2026-11 Việt Nam đã có quy định bắt buộc gắn nhãn nội dung/giọng do AI tạo hay chưa, để callout pháp chế cụ thể hơn"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống công sở thật với đáp án là hành động có phương án thay thế (giọng chung, tự thu) thay vì từ chối cụt, và quiz có nhiễu là nhầm lẫn thật (phát biểu công khai, cấp trên đồng ý thay, trả lời lại tin thoại).",
+  "giong_van": "Tự nhiên, xưng hô công sở đúng, nhưng chỉ một heading và ý 'giọng là của người đó' lặp ở năm trường."
+}

@@ -1,0 +1,131 @@
+{
+  "slug": "phan-trang-va-tap-ket-qua-lon",
+  "id": 150,
+  "unit": "L009-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 3},
+  "total": 52.5,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Vì dòng mới chèn vào làm mọi dòng phía sau dịch sang trang khác",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi hỏi vì sao phân trang theo số thứ tự làm SÓT dòng, nhưng đáp án được khoá nêu việc CHÈN, mà chèn chỉ làm LẶP dòng. Chính explanation của câu này nói chèn làm dòng 'xuất hiện lại ở trang hai', còn xoá mới làm 'có dòng không bao giờ được nhìn thấy'. Vậy lời giải mâu thuẫn với đáp án. Tôi đã tái hiện bằng sqlite: chèn 2 dòng giữa trang 1 và trang 2 thì 8 và 9 bị lặp, không dòng cũ nào bị sót; xoá 2 dòng thì 6 và 7 bị sót.",
+      "nguon": null,
+      "de_xuat": "Khoá câu vào việc xoá: 'Vì dòng bị xoá làm các dòng phía sau dịch lên trang đã đọc'. Hoặc đổi câu hỏi thành 'làm lặp hoặc sót dòng' và sửa đáp án để nói cả hai chiều.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Vì cơ sở dữ liệu không đảm bảo thứ tự giữa hai truy vấn khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này cũng đúng. Khi ORDER BY không xác định một thứ tự toàn phần (không có ORDER BY, hoặc sắp theo cột có giá trị trùng), SQL không đảm bảo hai lần chạy trả các dòng trùng giá trị theo cùng thứ tự. Đó là một nguyên nhân thật khiến phân trang OFFSET làm sót dòng, kể cả khi dữ liệu không đổi.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật nhưng sai, hoặc thêm vào câu hỏi điều kiện 'ORDER BY theo khoá duy nhất'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].right.text",
+      "quote": "Lấy các dòng sau giá trị cuối trang trước. Mọi trang nhanh như nhau và không lặp dòng",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không nói con trỏ phải nằm trên một khoá duy nhất (hoặc kèm cột phân định như (created_at, id)), và cũng không nói cột ấy cần có chỉ mục. Nếu ai làm theo summary.formula trên một cột có giá trị trùng, họ sẽ sót dòng (dùng >) hoặc lặp dòng (dùng >=). Tôi đã tái hiện bằng sqlite: keyset 'ts > cuối' với ba dòng cùng ts=3 làm sót id 4 và 5. Đây là lỗi thường gặp nhất khi cài keyset, và chính nó cũng làm sót dòng.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout 'Bẫy: con trỏ trên cột không duy nhất' sau comparison, cho ví dụ WHERE (created_at, id) < (:c, :i) ORDER BY created_at DESC, id DESC, và nói cần chỉ mục ghép trên đúng hai cột đó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].starter",
+      "quote": "def keyset_quet(trang):\n    return TONG_DONG",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập qua được bằng cách chép nguyên câu trong đề ('chỉ quét đúng 20 dòng'), sửa một hằng số thành CO_TRANG. Đề còn bảo 'rồi in tỉ lệ giữa trang 5000 và trang 1', nhưng mã khởi đầu đã in đúng dòng đó rồi. Cả bài tập không có câu SQL nào, nên kỹ năng viết truy vấn keyset không được luyện.",
+      "nguon": null,
+      "de_xuat": "Cho người học viết hàm lấy trang tiếp theo trên một danh sách đã sắp có giá trị trùng, mã khởi đầu dùng 'ts > cuối' và làm sót dòng, đầu ra là danh sách id đã đọc. Như vậy đầu ra phụ thuộc vào việc hiểu cột phân định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Để bỏ qua chín mươi chín nghìn dòng, cơ sở dữ liệu phải sinh ra đủ chín mươi chín nghìn dòng theo đúng thứ tự rồi vứt chúng đi.",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài không có một dòng SQL nào và không bao giờ gọi tên OFFSET/LIMIT. Nó dùng cụm tự dịch 'lệnh bỏ qua'. Các thuật ngữ OFFSET và keyset xuất hiện lần đầu ở đề bài tập và ở biểu đồ. Người học không thấy câu truy vấn theo con trỏ thực sự trông ra sao.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code sql đặt cạnh hai truy vấn LIMIT 20 OFFSET 99980 và WHERE id < :cuoi ORDER BY id DESC LIMIT 20, caption nêu kết quả EXPLAIN. Giữ nguyên thuật ngữ OFFSET, keyset, cursor.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì cơ sở dữ liệu tính phí theo số cột được truy vấn",
+      "loai": "quiz",
+      "vi_sao": "Hai phương án nhiễu đúng một phần. Kho dữ liệu dạng cột như BigQuery theo giá on-demand tính phí theo lượng byte của các cột được đọc. Còn với options[2] 'Vì các cột thừa làm bộ tối ưu chọn sai kế hoạch': SELECT * khiến truy vấn không dùng được index-only scan trên chỉ mục phủ, tức kế hoạch thực sự đổi. Một người hiểu sâu có thể bảo vệ cả hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu sai rõ ràng trong bối cảnh OLTP, ví dụ 'Vì cơ sở dữ liệu luôn đọc cả dòng nên chọn cột không đổi gì phía máy chủ'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "tổng chi phí của một lượt duyệt hết tăng theo bình phương số trang",
+      "loai": "quiz",
+      "vi_sao": "quiz[4] chỉ hỏi lại câu chuyện trong realWorldExample. Lời giải đưa ra ý tổng chi phí tăng theo bình phương, nhưng thân bài không dạy ý này. Bài có mã Python nhưng không câu nào đọc mã hoặc dự đoán đầu ra, và phần lớn câu hỏi ở dạng 'là gì / hoạt động thế nào'.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[4] thành một câu tính: duyệt hết 5.000 trang × 20 dòng bằng OFFSET thì tổng số dòng phải quét là bao nhiêu (≈ 250 triệu = 20 × 5000 × 5001 / 2), nhiễu mang phép tính sai. Thêm một câu đọc truy vấn keyset để tìm lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Người dùng đọc xong trang một, hai dòng mới được chèn lên đầu, và hai dòng cuối trang một xuất hiện lại ở trang hai.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này được chép gần nguyên văn vào practicePrompt.explanation. Câu 'Một danh sách chạy êm suốt nhiều tháng có thể sập ngay lần đầu...' lặp ở closing, quiz[4].explanation và hints. Câu 'chi phí trả liên tục... không ai nhìn thấy' lặp giữa sections[6] và quiz[3].explanation.",
+      "nguon": null,
+      "de_xuat": "Ở các vị trí sau, viết lại để thêm một góc nhìn mới (ví dụ closing nói vì sao lỗi chỉ lộ ra khi có công cụ tự động) thay vì chép lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "trang một nghìn đắt hơn trang hai khoảng năm trăm lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Tỉ lệ 500 là đúng với số dòng phải sinh (20.000 so với 40). Nhưng câu này nói 'đắt hơn' như thể là thời gian, trong khi chi phí cố định của mỗi truy vấn (phân tích cú pháp, mạng) làm tỉ lệ thời gian thực nhỏ hơn nhiều.",
+      "nguon": null,
+      "de_xuat": "Viết 'phải sinh ra nhiều dòng hơn khoảng năm trăm lần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Tải toàn bộ bảng lên bộ nhớ rồi cắt lấy phần được yêu cầu",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu không nói cột sắp xếp có chỉ mục. Nếu không có chỉ mục, cơ sở dữ liệu thật sự đọc toàn bảng rồi sắp (top-N), nên phương án nhiễu này gần đúng trong trường hợp đó.",
+      "nguon": null,
+      "de_xuat": "Thêm 'trên cột đã có chỉ mục' vào openingQuestion.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[7].starter", "ket_qua": "lech", "ghi_chu": "Đúng như mong muốn: in 'keyset quét 100000' nên không khớp expectedOutput. Dòng tỉ lệ '5000 lần' thì mã khởi đầu đã in đúng sẵn."},
+    {"where": "sections[7].solution", "ket_qua": "khop", "ghi_chu": "In đúng bốn dòng của expectedOutput."},
+    {"where": "sections[8].series", "ket_qua": "chi-doc", "ghi_chu": "x*size khớp với mô hình (n-1)*size+size của bài tập; keyset là hằng size."},
+    {"where": "practicePrompt.options[0]", "ket_qua": "lech", "ghi_chu": "Tái hiện bằng sqlite3: OFFSET cộng chèn dòng thì lặp 8 và 9, không sót dòng cũ nào; cộng xoá dòng thì sót 6 và 7; keyset 'ts >' trên cột trùng giá trị thì sót 4 và 5."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài giải thích gọn và đúng vì sao OFFSET là phép đếm chứ không phải phép nhảy, và biểu đồ có thanh trượt cho thấy đúng hình dạng tuyến tính so với phẳng.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng bài chỉ có hai heading, dùng cụm tự dịch 'lệnh bỏ qua' thay cho OFFSET, và lặp nguyên câu giữa nhiều trường."
+}

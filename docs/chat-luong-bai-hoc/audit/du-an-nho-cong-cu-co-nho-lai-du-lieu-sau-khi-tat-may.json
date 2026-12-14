@@ -1,0 +1,129 @@
+{
+  "slug": "du-an-nho-cong-cu-co-nho-lai-du-lieu-sau-khi-tat-may",
+  "id": 2554,
+  "unit": "L137-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Tải lại trang có thể vẫn giữ trạng thái trong bộ nhớ tạm của trang",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế trung tâm của bài (vì sao tải lại trang không thay được đóng hẳn) bị nêu sai hướng. Tải lại trang xoá sạch trạng thái JavaScript trong bộ nhớ; thứ sống qua tải lại mà mất khi đóng tab/trình duyệt là sessionStorage (và cookie phiên). Bài 235 nói đúng điều ngược lại: biến toàn cục mất ngay khi tải lại. Người học sẽ hiểu sai lý do và không chẩn đoán được khi AI dùng sessionStorage thay localStorage.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Tải lại trang không phân biệt được bộ nhớ phiên (sessionStorage, mất khi đóng tab) với kho bền (localStorage); chỉ đóng hẳn mới phân biệt được.' Thêm một đoạn cơ chế ngắn vào thân bài sau sections[3].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "tính năng chỉ giữ dữ liệu khi trang còn mở",
+      "loai": "ky-thuat",
+      "vi_sao": "Ví dụ tự mâu thuẫn: cô tải lại trang và thấy dữ liệu còn, nên tính năng không 'chỉ giữ khi trang còn mở' (khi đó tải lại đã làm mất). Triệu chứng mô tả đúng là lưu vào bộ nhớ phiên. Lời mô tả sai dạy người học một mô hình không khớp với chính triệu chứng.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'tính năng chỉ lưu vào bộ nhớ phiên của tab, sống qua tải lại nhưng mất khi đóng trình duyệt'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "Công cụ lưu dữ liệu dạng chuỗi JSON rồi đọc lại khi mở lần sau",
+      "loai": "su-pham",
+      "vi_sao": "Exercise dạy JSON.stringify/parse làm mất Date và undefined, nhưng thân bài không hề nhắc JSON, kiểu dữ liệu, hay việc ngày đọc lại thành chuỗi; flow chỉ bảo 'đúng dấu, đúng ô trống'. Exercise lại nằm trong mục gập, nên cơ chế duy nhất của bài rời khỏi mạch và phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào bước 'Mở lại và đối chiếu' của flow một câu: kiểm cả cột ngày và số, vì lưu dạng JSON biến ngày thành chuỗi; và nối exercise với câu đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].hints[1]",
+      "quote": "Dựng lại bằng doc.ngay = new Date(doc.ngay).",
+      "loai": "quiz",
+      "vi_sao": "Gợi ý thứ hai chép nguyên dòng lời giải; đó là dòng duy nhất cần thêm. Ba trong năm dòng kiểm (ghiChu, mon, tags) đã đúng sẵn ở starter, nên bài tập qua được bằng cách dán gợi ý mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Gợi ý bằng hướng ('chuỗi ISO đưa vào hàm dựng Date cho lại đúng thời điểm') và thêm một yêu cầu phụ thuộc hiểu, ví dụ phục hồi ghiChu về chuỗi rỗng khi thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Khi đối chiếu sau khi mở lại, bạn nên làm gì với dữ liệu mẫu?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã JavaScript nhưng không câu quiz nào đọc mã hay dự đoán đầu ra, ví dụ JSON.stringify của một Date hay của một khoá undefined in ra gì.",
+      "nguon": null,
+      "de_xuat": "Thay một câu quy trình bằng câu 'Dòng này in ra gì?' về JSON.stringify({ngay: new Date(...), ghiChu: undefined}).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Đóng cả cửa sổ, không chỉ tab. Nếu được, chờ vài phút",
+      "loai": "ky-thuat",
+      "vi_sao": "Đóng tab đã đủ xoá sessionStorage; trên macOS đóng cửa sổ không thoát trình duyệt, và chờ vài phút không thay đổi gì. Ngược lại, trình duyệt bật khôi phục phiên có thể khôi phục cả bộ nhớ phiên. Lời khuyên không nêu điều kiện nên dễ cho kết quả thử sai.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Thoát hẳn trình duyệt (trên Mac là Cmd+Q), và nếu trình duyệt đang bật mở lại các tab cũ thì tắt tạm tuỳ chọn đó khi thử.'",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7]",
+      "quote": "Nhập 5 dòng giả có dấu, ô trống và dòng rất dài.",
+      "loai": "bien-tap",
+      "vi_sao": "List ở sections[7] chép lại flow sections[4] gần nguyên văn; cùng ý lặp thêm ở keyTakeaways, summary.formula, closing và diagram, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph nói hệ quả hoặc bỏ trùng; viết lại closing để thêm góc mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Tải lại trang không mô phỏng việc đóng hẳn và mở lại hôm sau",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 61 ký tự, ba nhiễu 32–35 ký tự; quiz[2] cũng có đáp án đúng dài gấp đôi nhiễu. Mẹo độ dài, trái luật 6.",
+      "nguon": null,
+      "de_xuat": "Làm dài nhiễu bằng sai lầm thật, ví dụ 'Chỉ nhập 5 dòng là quá ít, phải nhập vài trăm dòng mới lộ lỗi lưu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: 'ngay la Date: false', 'cung thoi diem: false', trượt như mong đợi."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node (cả TZ=Asia/Ho_Chi_Minh): đầu ra trùng từng ký tự với expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đóng cả cửa sổ, không chỉ tab — khi trình duyệt (Chrome, Edge) bật 'tiếp tục từ nơi bạn đã dừng', sessionStorage có được khôi phục sau khi đóng mở lại không, khiến phép thử đóng mở cho kết quả 'còn dữ liệu' sai?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "luu-du-lieu-tren-trinh-duyet",
+      "noi_dung": "Bài 235 nói biến toàn cục 'mất ngay khi tải lại trang', trong khi practicePrompt.explanation bài này nói tải lại 'có thể vẫn giữ trạng thái trong bộ nhớ tạm của trang'."
+    }
+  ],
+  "diem_manh": "Flow năm bước có detail cụ thể và exercise JSON cho thấy đúng chỗ Date và undefined bị đổi khi lưu rồi đọc lại.",
+  "giong_van": "Câu ngắn, đời thường, nhưng ý 'đóng hẳn rồi mở lại' lặp ở gần mọi trường và cơ chế lưu của trình duyệt không được gọi tên."
+}

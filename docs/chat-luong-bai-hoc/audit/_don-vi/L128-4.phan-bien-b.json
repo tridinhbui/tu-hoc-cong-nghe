@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-du-an-luong-de-nghi-mua-sam-co-duyet-va-ghi-so",
+    "where": "quiz[4]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đúng về sự kiện: không khối nào trong sections (lead, feynman, paragraph, flow, list, callout, scenario, closing) nói phải làm gì khi luồng ĐÃ chạy thật và ghi sai; ý 'tạm dừng luồng' vắng hoàn toàn khỏi thân bài, và cũng vắng khỏi thân Bài 1-9 của Chặng 53 (các lần 'tắt/dừng luồng' ở Bài 3, 5, 7 chỉ nằm trong phương án nhiễu hoặc explanation của quiz; xử lý sự cố chỉ dạy ở Bài 17-19, sau bài này). Nhưng mức High bị thổi phồng: hai trong ba vế của đáp án có trong thân bài - scenario nút s2 dạy 'sửa bước, chạy lại ca thử cho tới khi đúng', và cả bài dạy thử bằng ca thử trước khi cho người thật dùng. Ba phương án nhiễu bị loại bằng chính nguyên tắc bài dạy (để chạy tiếp = dùng người thật làm người thử; AI viết lại rồi bật ngay = bỏ bước thử; xoá luồng là bỏ phần đúng). Người học hiểu bài vẫn chọn đúng, nên câu không chấm sai người biết; lỗi là kiến thức 'dừng luồng khi có sự cố' chỉ xuất hiện trong explanation, một khoảng trống dạy nhỏ chứ không phải câu bất công.",
+    "bang_chung": "Đọc lib/lessons-data/mini-du-an-luong-de-nghi-mua-sam-co-duyet-va-ghi-so.json: sections không chứa 'tạm dừng'/'dừng luồng'/'tắt luồng'; scenario bad_launch chỉ mô tả hậu quả ('Kế toán cộng nhầm 4 triệu') không có bước khắc phục; s2 có 'Sửa bước nhắc, chạy lại ca 3 cho tới khi đúng'. Grep cả Chặng 53 (id 2460-2479): mọi khối dạy về tắt luồng nằm ở Bài 19 (id 2478, 'Cách tắt khẩn cấp')."
+  }
+]

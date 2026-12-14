@@ -1,0 +1,131 @@
+{
+  "slug": "du-an-nho-kiem-tra-mot-cau-tra-loi-den-tan-goc",
+  "id": 2289,
+  "unit": "L110-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].parts[0].options[1].text",
+      "quote": "Dựng bảng 4 cột: câu trả lời, số trích dẫn, đoạn gốc chép nguyên văn, để trống cột kết quả cho tôi điền.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy kiểm đến tận nguồn, nhưng phương án 'tốt' giao cho trợ lý chép luôn cột đoạn gốc - đúng mắt xích cần kiểm - mà không nói phải mở trang thật để so đoạn chép với bản gốc. Trợ lý chép 'nguyên văn' vẫn có thể bỏ phủ định, bỏ ngoại lệ hay ghép câu (chính kiểu lỗi bài 7 của chặng dạy). Callout sections[7] nhắc lại 'Nó giúp được việc chép đoạn gốc' không kèm điều kiện. Người học làm theo sẽ điền bảng bằng bằng chứng chưa ai đối chiếu, rồi đính bảng đó cho sếp như bằng chứng đã kiểm.",
+      "nguon": null,
+      "de_xuat": "Trong feedback của phương án tốt và trong callout, thêm một câu: đoạn trợ lý chép chỉ là chỉ đường; bạn vẫn mở trang/dòng đó và so từng chữ trước khi điền cột kết quả.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Trợ lý thường sai ở câu nó nói rất chắc, nên độ chắc trong câu chữ không đáng làm tiêu chí.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mức: điều đúng là giọng chắc chắn không phải tín hiệu đáng tin (bài cau-tra-loi-khong-co-trong-tai-lieu nói 'Công cụ bịa không cần chắc chắn'), chứ không phải lỗi tập trung ở câu nói chắc. Cùng khẳng định lặp ở explanation câu mở đầu ('Trợ lý thường sai ngay ở chỗ nó nói rất chắc').",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Trợ lý nói chắc như nhau ở câu đúng lẫn câu sai, nên độ chắc trong câu chữ không phân biệt được hai loại.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Chọn những câu có hậu quả lớn nhất nếu sai",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất ở 3/5 câu (quiz[0] 42 ký tự so với 58-63; quiz[1] 49 so với 59-62; quiz[2] 48 so với 56-61), và dài nhất duy nhất ở quiz[4] (84 so với 51-67). Chỉ quiz[3] nằm giữa. Mẹo 'chọn phương án ngắn nhất' đạt 60% trên bài này.",
+      "nguon": null,
+      "de_xuat": "Rút ngắn một nhiễu ở quiz[0]-quiz[2] xuống ngang đáp án hoặc ngắn hơn bằng cách viết gọn sai lầm, không kéo dài đáp án; ở quiz[4] kéo dài một nhiễu bằng lý do sai đi kèm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Kết quả chỉ có bốn loại: đúng, sai một phần, sai, hoặc không tìm thấy nguồn.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ đặt tên bốn loại mà không nói tiêu chí phân loại (khi nào một câu là 'sai một phần' thay vì 'sai', 'không tìm thấy' khác 'sai' thế nào). Quiz[1] hỏi đúng chuyện phân loại này và tiêu chí chỉ xuất hiện trong lời giải quiz. Cơ chế cốt lõi của dự án (phán đoán từng dòng) vì vậy chỉ được nêu, không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này bằng một câu tiêu chí cho mỗi loại, kèm một ví dụ ngắn (vd. ý khớp nhưng thiếu điều kiện = sai một phần; số lệch kỳ = sai; có số trích dẫn nhưng đoạn gốc không nói = không tìm thấy).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items",
+      "quote": "Bước 1 - Chọn 5 câu trả lời có hậu quả lớn nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại bốn bước của flow sections[4] (chọn 5 câu, bấm trích dẫn, ghi bảng, sửa và đính bảng) và đứng liền closing - hai khối liệt kê liền nhau không có đoạn nối, vi phạm luật hình dạng 1. Bài chỉ có một heading dạng nhãn ('Bảng kiểm năm dòng'), nên đọc riêng heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list này thành paragraph về kiểu lỗi hay gặp và cách đếm chúng (đang chỉ có ở quiz[4]); đổi heading thành mệnh đề, vd. 'Mỗi dòng bảng phải để người khác mở lại được nguồn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Một bảng kiểm năm dòng là khác biệt giữa 'tôi tin' và 'tôi đã kiểm'.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea ('biến 'tôi tin câu trả lời' thành 'tôi đã kiểm và đây là bằng chứng''); lead và whyItMatters cũng cùng một câu 'bằng chứng bạn đã kiểm... đưa cho sếp/đồng nghiệp xem'. Closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho closing nói điều mới, vd. bảng kiểm còn cho bạn bản đồ kiểu lỗi của trợ lý với loại tài liệu của mình sau vài lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Bảo trợ lý 'kiểm lại câu trả lời của bạn' thường nhận về 'đều đúng'.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát không kèm điều kiện: tự kiểm lại đôi khi có bắt được lỗi; vấn đề đúng là kết luận tự chấm không phải bằng chứng người khác kiểm lại được. Cùng khẳng định lặp trong feedback aiLab sections[5].parts[0].options[0].",
+      "nguon": null,
+      "de_xuat": "Viết: 'thường nhận về một lời bảo đảm không kèm đoạn gốc - dù nó đúng hay sai, bạn cũng không có gì để chỉ cho người khác.'",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad1.text",
+      "quote": "vì bảng kiểm chỉ nằm trong đầu bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Hệ quả không khớp lựa chọn: người học đã kiểm xong và có bảng (nút s2 nói 'Bảng kiểm có cột đoạn gốc kèm trang'); lựa chọn sai ở đây là gửi bản chưa sửa, không phải không ghi bảng.",
+      "nguon": null,
+      "de_xuat": "Đổi hệ quả: câu sai đã được bạn đánh dấu trong bảng nhưng không sửa, nên lỗi đi tiếp dù bạn đã biết.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Câu trả lời thì họ đã có trong tài liệu gốc của trợ lý.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tối nghĩa ('tài liệu gốc của trợ lý'); ý định là người nhận đã có câu trả lời của trợ lý. Lý do 'Số trích dẫn có thể đổi khi hỏi lại' cũng không được dạy trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Còn câu trả lời thì họ đã đọc trong báo cáo; nó chỉ nói trợ lý đã nói gì, không nói nguồn nói gì.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Năm bài qua bạn đã tập từng kỹ năng: bấm trích dẫn, đọc lại cả ý, đối chiếu số liệu, nhìn lại bản scan.",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn kỹ năng ứng với bốn bài 6-9 của chặng; bài 5 là một dự án nhỏ khác (bộ câu hỏi cho tài liệu), nên 'năm bài' không khớp với danh sách kể ra.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bốn bài qua'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Trợ lý thường sai ở câu nó nói rất chắc — có nghiên cứu nào cho thấy lỗi tập trung ở câu mô hình diễn đạt chắc chắn, hay chỉ là giọng chắc không tương quan với độ đúng?",
+    "Bảo trợ lý 'kiểm lại câu trả lời của bạn' thường nhận về 'đều đúng'. — tự kiểm (self-verification) của trợ lý đọc tài liệu hiện nay có thường xác nhận lại mọi câu không, hay có bắt được một phần lỗi?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "cau-tra-loi-khong-co-trong-tai-lieu", "noi_dung": "Bài 4 của chặng nói 'Công cụ bịa không cần chắc chắn' (độ chắc không phải tín hiệu); bài này nói 'Trợ lý thường sai ở câu nó nói rất chắc' (lỗi tập trung ở câu chắc). Không trái ngược hẳn nhưng hai bài cho người học hai mô hình khác nhau về giọng chắc chắn."}
+  ],
+  "diem_manh": "Dự án gộp đúng các kỹ năng của chặng thành một quy trình có bằng chứng kiểm lại được, với phép so kiểm sổ kế toán rất trúng và tình huống 'ghi rõ 7 câu chưa kiểm' dạy được phạm vi kiểm.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ cụ thể (thời hạn 30 ngày, trang 4), nhưng bài chỉ có một heading dạng nhãn, list cuối chép lại flow và closing lặp keyIdea."
+}

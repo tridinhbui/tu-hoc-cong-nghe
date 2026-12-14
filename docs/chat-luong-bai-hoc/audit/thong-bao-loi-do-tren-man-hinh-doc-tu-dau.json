@@ -1,0 +1,122 @@
+{
+  "slug": "thong-bao-loi-do-tren-man-hinh-doc-tu-dau",
+  "id": 2560,
+  "unit": "L138-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "title",
+      "quote": "đọc từ dòng nào trước",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa trả lời nên đọc dòng nào trước, nhưng thân bài (lead, feynman, list, flow) không nói vị trí: dòng mô tả lỗi thường nằm ở CUỐI khối (Python) và khung gần lỗi nhất là khung cuối. Điều này chỉ xuất hiện trong gợi ý và explanation của exercise, nằm trong mục gập mà phần lớn người học không mở.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph 'Vì sao khối chữ đỏ lại dài như vậy' một câu: với nhiều công cụ dòng nói lỗi là gì nằm ở cuối, còn các dòng phía trên là đường đi theo thứ tự từ chỗ bắt đầu tới chỗ dừng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "Vết đường đi dài, người viết công cụ mới cần",
+      "loai": "ky-thuat",
+      "vi_sao": "Ẩn dụ phong bì bảo bỏ qua vết đường đi, nhưng 'ở đâu' (tên tệp, số dòng) chính là một dòng trong vết đường đi - exercise của chính bài bắt người học lấy chỗ xảy ra từ khung File cuối cùng. Hai chỗ trong cùng bài nói ngược nhau về giá trị của phần này.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: phần lớn vết đường đi là phong bì, trừ khung cuối cùng - đó là địa chỉ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "tên tệp và số dòng lấy từ dòng “File ...” CUỐI CÙNG của khối",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài dạy 'ở đâu' là dòng dữ liệu người dùng nhập ('dòng 14' của bảng), còn exercise lấy số dòng mã nguồn (tinh.py dong 7) - thứ người dùng công cụ báo cáo không sửa được. Hai nghĩa của 'dòng' bị trộn mà không nói; Python traceback cũng chưa được giới thiệu trong thân bài của một bài mức 'Dễ' thuộc track personal.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào task/explanation phân biệt dòng dữ liệu với dòng mã, và nói vì sao người dùng vẫn nên chép lại chỗ này khi báo người hỗ trợ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Bạn mất lời nhắn chính xác của lỗi mà có thể sẽ cần",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu đều mở bằng 'Vì...', riêng đáp án đúng không có chữ 'Vì' - một dấu hiệu hình thức để đoán đáp án mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Thêm 'Vì' vào đáp án đúng hoặc bỏ 'Vì' ở cả bốn phương án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Chương trình nào cũ nhất, máy nào chậm nhất, mạng nào yếu nhất trong phòng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là câu nhớ định nghĩa (ba câu hỏi của khung), và hai nhiễu ('Ai làm hỏng... bồi thường bao nhiêu', câu này) gần như bị loại ngay khi đọc, không phải sai lầm người học thật sự mắc. Bài có exercise về traceback nhưng quiz không có câu nào đọc một thông báo lỗi để chỉ ra dòng lỗi/chỗ xảy ra.",
+      "nguon": null,
+      "de_xuat": "Thay câu này bằng một câu dán một khối lỗi trong rào ``` và hỏi dòng nào nói lỗi là gì / chỗ xảy ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Khoá tài khoản vĩnh viễn là nói quá",
+      "loai": "bien-tap",
+      "vi_sao": "Phương án tương ứng ghi 'Vì bấm lại nhiều lần sẽ khoá tài khoản', không có chữ 'vĩnh viễn'; lời giải bác một câu không có trong phương án.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Bấm lại hiếm khi khoá tài khoản...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Đọc lỗi là tìm ba thứ: nó nói gì, ở đâu, do đâu.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu 'nói gì, ở đâu, do đâu' lặp ở keyTakeaways[1], summary.formula, explanation, diagram và closing; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing nói điều mới, ví dụ: chỗ lỗi hiện ra chưa chắc là chỗ gốc của vấn đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[3]",
+      "quote": "Giữ nguyên văn: chụp hoặc chép lại trước khi bấm thêm bất cứ thứ gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Heading 'Ba thứ cần tìm' đi trước một list bốn mục; mục thứ tư là một hành động chứ không phải thứ cần tìm. Heading cũng là nhãn chứ không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Đưa mục 'Giữ nguyên văn' ra callout riêng, đổi heading thành mệnh đề (vd. 'Chỉ ba thứ trong khối đó là của bạn').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Traceback (most recent call last):' và khung đầu (bao_cao.py 22, main.py 9, chay.py 30) - trượt như mong đợi; khối 2 chỉ có một khung nên dòng 'Cho xay ra' của khối 2 đã đúng."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: đầu ra khớp đúng expectedOutput. Các thông điệp TypeError/KeyError/ValueError đúng nguyên văn của CPython."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise traceback thất bại-trước-thành-công, đầu ra phụ thuộc vào việc hiểu khung cuối là chỗ dừng, và explanation có cảnh báo chỗ lỗi hiện ra chưa chắc là chỗ gốc.",
+  "giong_van": "Câu ngắn, tự nhiên, ẩn dụ lá thư dễ nhớ; nhưng chỉ hai heading nội dung dạng nhãn và cùng một câu ba-thứ lặp ở năm trường."
+}

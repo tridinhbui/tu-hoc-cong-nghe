@@ -1,0 +1,33 @@
+{
+  "unit": "L118-2",
+  "claims": [
+    {
+      "slug": "chuan-bi-file-cho-tro-ly-doc-dung",
+      "where": "quiz[0].explanation",
+      "quote": "Trợ lý đọc được bảng ở mức nhất định nhưng không chắc khi bảng phức tạp.",
+      "claim": "Trợ lý AI đọc được bảng trong PDF ở mức nhất định nhưng không chắc chắn khi bảng phức tạp; khi file được chuyển thành chữ thì cột/dòng có thể xáo trộn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support",
+          "trich": "The system converts each page of the document into an image."
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support",
+          "trich": "Dense PDFs (many small-font pages, complex tables, or heavy graphics)"
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+          "trich": "Do not use Claude for tasks requiring perfect precision"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/guides/pdf-files",
+          "trich": "extracts both text and page images"
+        }
+      ],
+      "de_xuat": "Giữ khẳng định có rào đón. Có thể chỉnh nhẹ cơ chế ở vế trước: trợ lý phổ biến hiện nhận cả chữ trích xuất lẫn ảnh từng trang, nên không chỉ do 'chuyển thành chữ'; lỗi lấy nhầm cột/dòng vẫn xảy ra ở bảng dày, gộp ô, nhiều bảng sát nhau. Ví dụ: 'Trợ lý đọc được cả chữ lẫn hình trang, nhưng bảng dày và nhiều bảng sát nhau vẫn dễ khiến nó lấy nhầm dòng hoặc cột.'",
+      "ghi_chu": "Tài liệu chính thức (Anthropic, OpenAI, mở 2026-11-30) xác nhận API của hai nhà cung cấp gửi cả chữ trích xuất lẫn ảnh từng trang, và họ chỉ nói chung chung về độ chính xác: Anthropic khuyên kiểm lại kết quả đọc ảnh và không dùng cho việc cần chính xác tuyệt đối; tài liệu PDF của họ nêu 'complex tables' như một loại tài liệu dày. Không có tài liệu chính thức nào nói việc trộn cột là 'phổ biến' hay 'đã hết', và không tìm được benchmark về tỉ lệ lỗi bảng ở 2026-11 vì đã hết lượt tìm kiếm của lượt chạy (giới hạn chung 200). Kết luận 'dung' áp cho câu có rào đón ('ở mức nhất định', 'không chắc'), không áp cho mức độ phổ biến. Cơ chế trong vế trước của explanation ('khi file được chuyển thành chữ thì cột và dòng có thể xáo trộn') đúng một phần: nó đúng với đường truyền chỉ dùng chữ trích xuất (ví dụ một số tính năng tìm trong tệp hoặc RAG; chưa xác minh từng sản phẩm), nhưng chưa đầy đủ với API đọc PDF bằng thị giác. Bài không nêu tên công cụ nào nên không lỗi thời."
+    }
+  ]
+}

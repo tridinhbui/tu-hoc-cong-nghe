@@ -1,0 +1,122 @@
+{
+  "slug": "nghien-cuu-sau-giao-viec-dai-cho-ai",
+  "id": 2310,
+  "unit": "L113-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 4,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Bản trả về dài 9 trang, bạn đọc mất 4 phút mỗi trang, rồi kiểm 3 khẳng định, mỗi cái 6 phút. Tổng thời gian là bao lâu?",
+      "loai": "quiz",
+      "vi_sao": "Phép tính đúng (36 + 18 = 54, nhiễu 18/36/90 đều khớp phép tính ghi kèm) nhưng câu chỉ kiểm phép nhân cộng, không kiểm kỹ năng của bài (dặn biên giới, chọn khẳng định then chốt). Cùng khuôn câu này lặp lại ở kiem-ban-nghien-cuu-dai-tim-cho-yeu quiz[2].",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu chẩn đoán: cho một yêu cầu thiếu một trong bốn ô và hỏi bản trả về sẽ lệch theo cách nào, hoặc cho một đoạn trả về và hỏi khẳng định nào kiểm trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "khẳng định dựa vào blog thì phải soi kỹ hơn văn bản chính thức",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án đúng của quiz[1] dựa vào ý 'loại nguồn cho bạn biết chỗ nào phải kiểm chặt hơn', nhưng thân bài chỉ liệt kê loại nguồn (sections[4].items[2]) mà không nói loại nguồn quyết định mức độ kiểm; ý này chỉ có trong lời giải.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph hoặc flow bước 'Chọn khẳng định then chốt': khẳng định dựa vào blog, diễn đàn cần mở nguồn trước khẳng định dựa vào văn bản chính thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[3]",
+      "quote": "Điều cần tránh: chỗ nào không tìm thấy thì ghi rõ, không đoán, không nêu số không rõ nguồn.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: thân bài không giải thích vì sao AI lấp chỗ trống bằng chữ nghe hợp lý (mô hình sinh văn bản trôi chảy kể cả khi không có dữ liệu) và vì sao câu dặn 'ghi rõ không tìm thấy' giúp được - ý đó chỉ có trong quiz[3].explanation. Bài cũng không nói khi nào nên giao việc nghiên cứu dài thay vì hỏi thường, và giới hạn của nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list giải thích vì sao ô trống bị lấp và vì sao lời dặn cho AI một lối ra trung thực; thêm một câu về khi nào việc dài đáng giao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Chuyện xảy ra ở chiều hôm trước cuộc họp",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, và nó là nhãn tình huống chứ không phải mệnh đề; list, flow, comparison, aiLab, callout, scenario nối tiếp nhau không có heading hay đoạn nối, nên đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề, ví dụ 'Mỗi ô bạn bỏ trống, AI tự điền' trước list và 'Bản càng dài, càng phải chọn chỗ kiểm' trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Việc dài giao đi được; kiểm bản mang về thì không giao được.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng với feynman oneLiner 'Việc dài giao đi được, trách nhiệm với bản mang về vẫn là của bạn.'; closing không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn, ví dụ nối bốn dòng dặn với thời gian kiểm tiết kiệm được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Giao việc dài giống giao cho một người đi khảo sát: dặn biên giới trước khi đi, kiểm bản mang về.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn subtitle 'Giao việc dài như giao cho một người đi khảo sát: dặn kỹ trước khi đi, kiểm kỹ khi về.'; realWorldExample cũng lặp lại gần nguyên văn bên phải của comparison (hai năm gần đây, văn bản chính thức và báo cáo ngành, tối đa ba trang).",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea thành ý cốt lõi khác subtitle (vd. 'Điều không dặn thì AI tự chọn; điều không kiểm thì bạn tự chịu').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung bạn nhờ một bạn trẻ đi khảo sát giá ở các cửa hàng rồi về báo cáo.",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh 'người đi khảo sát' là xương sống của subtitle và summary, nhưng nó chỉ nằm trong khối feynman - khối này bị gập vào 'Học sâu hơn' nên phần lớn người học không thấy; lead không nhắc tới phép so sánh.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh vào lead hoặc paragraph đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].segments[2].text",
+      "quote": "Người mua thường cân nhắc ba thứ: loại lõi lọc, chi phí thay lõi và dịch vụ bảo hành.",
+      "loai": "quiz",
+      "vi_sao": "Đoạn này cũng là khẳng định không dẫn nguồn trong một bản mà người dùng đã dặn 'ưu tiên nguồn chính thức', nhưng không được đánh dấu là lỗi; người học áp dụng đúng luật của bài có thể đánh dấu nó. Renderer cho phép một lần đánh dấu nhầm nên không làm người học trượt.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ trong task rằng chỉ đánh dấu khẳng định cụ thể (số, kết luận, tên nguồn) hoặc thêm nguồn vào đoạn này.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có mã; tính lại bằng python: 9×4=36, 3×6=18, 36+18=54, 36+54=90 - mọi phương án khớp phép tính ghi kèm, correct=2 trỏ 54."
+    },
+    {
+      "where": "sections[7]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "aiLab spotError: đối chiếu với components/lesson-blocks/AiLabBlock.tsx, đạt khi bắt đủ 3 lỗi và đánh nhầm tối đa 1."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống họp chiều mai xuyên suốt, bốn ô dặn cụ thể và khối spotError cho người học soát đúng loại câu AI hay bịa.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng nói chuyện với đồng nghiệp; nhược điểm là chỉ một heading và nhiều câu lặp giữa subtitle, summary, closing và feynman."
+}

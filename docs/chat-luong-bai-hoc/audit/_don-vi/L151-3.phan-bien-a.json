@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "do-loi-ich-that-sau-ba-thang-gio-tiet-kiem-va-gio-sua-lai",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Ví dụ liệt kê 4 việc theo thứ tự, việc thứ tư (soạn thông báo) được nêu đích danh là việc mất thêm giờ. Vậy 2 việc lợi ích rõ và 1 việc hoà vốn đều nằm trong ba việc đầu, nên 'chỉ tiếp tục dùng AI ở ba việc đầu' nghĩa là giữ cả việc hoà vốn. Hoà vốn tức giờ mới bằng giờ cũ, đúng trường hợp quiz[2] (đáp án 0: 'lớn hơn hoặc bằng'), explanation của quiz[2] ('bằng hoặc vượt giờ cũ thì không có lợi') và keyTakeaways[3] ('bằng hoặc vượt giờ cũ thì không nên tiếp tục') bảo phải loại. Bài không có câu nào nói việc hoà vốn được giữ vì chất lượng hay lý do khác. Mâu thuẫn có thật. Hạ xuống Medium vì quiz[2] vẫn trả lời được (ba phương án còn lại sai rõ, không ai chọn chúng vì ví dụ); thiệt hại là bài dạy hai quy tắc ngược nhau ở trường hợp biên 'bằng', chứ không phải đáp án bị khoá sai.",
+    "bang_chung": "Thứ tự: [biên bản, email, báo cáo tuần, thông báo]; thông báo = 'mất thêm giờ' => {lợi ích rõ ×2, hoà vốn ×1} ⊂ ba việc đầu. Hoà vốn: giờ cũ − giờ mới = 0 => giờ mới = giờ cũ => thoả 'lớn hơn hoặc bằng giờ làm cũ' (quiz[2].options[0], correct=0) => phải loại; ví dụ lại giữ. grep 'hoà vốn' trong bài: chỉ xuất hiện đúng một lần, trong realWorldExample.description."
+  }
+]

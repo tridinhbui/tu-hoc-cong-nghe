@@ -1,0 +1,127 @@
+{
+  "slug": "luong-phe-duyet-don-xin-nghi-mot-cap",
+  "id": 2465,
+  "unit": "L128-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.s1.choices[0].label",
+      "quote": "Hai ngày làm việc, không tính thứ Bảy và Chủ nhật",
+      "loai": "su-pham",
+      "vi_sao": "Lead và câu mở đầu lấy ca nộp chiều thứ Sáu để nghỉ thứ Hai, nhưng cách bài khuyên (hạn hai ngày làm việc) chỉ hết hạn vào chiều thứ Ba, sau ngày nghỉ. Người học làm đúng theo bài vẫn không cứu được chính ca mở đầu, và bài không dạy điều cần thiết: hạn chờ phải tính theo ngày bắt đầu nghỉ, không chỉ từ lúc nộp.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn: hạn chờ là mốc sớm hơn giữa 'n ngày làm việc từ lúc nộp' và 'trước ngày nghỉ bắt đầu'; đơn sát ngày nghỉ được đánh dấu gấp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Để biết đơn đã tới đúng người duyệt và biết mốc thời hạn chờ",
+      "loai": "quiz",
+      "vi_sao": "Tin xác nhận ngay khi nộp chỉ xuất hiện ở keyTakeaways[3]; thân bài (item 'Nộp đơn' của list, comparison, scenario) không dạy bước này hay lý do của nó. Khái niệm bị hỏi mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào item 'Nộp đơn' của list: luồng gửi người nộp tin xác nhận kèm tên người duyệt và mốc hạn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Tự đánh dấu đã duyệt và nhảy cấp đều làm sai nguyên tắc ai có quyền thì người đó quyết.",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải gộp 'nhảy cấp' với 'tự duyệt' như cùng vi phạm nguyên tắc, trong khi chính bài (list: 'báo người nộp đơn và người thay thế') và bài sau coi cấp trên là đường lui hợp lệ. Nhiễu sai chỉ vì 'thẳng' — là bước đầu, không phải vì chuyển lên trên là sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'nhảy thẳng lên giám đốc khối bỏ qua bước nhắc người có quyền; chuyển lên trên là bước sau, khi nhắc rồi vẫn không có trả lời'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Chờ: đặt mốc thời hạn theo ngày làm việc; đơn gấp có thể có mốc ngắn hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài khuyên đặt hạn theo ngày làm việc mà không nói phần lớn bộ đếm hạn chờ trong công cụ tự động hoá đếm theo thời gian lịch, nên muốn bỏ cuối tuần và ngày lễ thì phải tự tính mốc. Người học dễ đặt '2 ngày' và bị nhắc vào Chủ nhật, đúng lỗi bài cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: công cụ thường đếm giờ lịch; để tính ngày làm việc phải tự tính mốc (bỏ thứ Bảy, Chủ nhật, ngày lễ) hoặc dùng lịch làm việc của tổ chức.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Thời gian chờ bằng số đơn tồn chia cho số đơn xử lý mỗi ngày",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức chỉ đúng khi không có đơn mới đến trong lúc giải quyết đơn tồn, và bài không nêu giả định đó. Thân bài chỉ thể hiện qua chart, không có đoạn văn giải thích. Chart về năng lực xử lý cũng lệch khỏi cơ chế chính của bài (đơn nằm im vì không ai nhắc), và đường 'thêm người xử lý song song' căng với ý 'đúng một người duyệt'.",
+      "nguon": null,
+      "de_xuat": "Nêu giả định 'nếu không có đơn mới' trong câu hỏi và caption; thêm một câu nối chart với hạn chờ (đơn tồn lớn hơn hạn × tốc độ thì nhắc cũng không cứu được).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn câu hỏi trước khi dựng luồng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading dạng nhãn; list → chart → comparison → callout → scenario không có heading nào dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ 'Đơn nằm im vì luồng không biết chờ bao lâu là quá lâu', 'Quá hạn dẫn tới nhắc, không dẫn tới tự duyệt'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Người duyệt, thời hạn chờ, việc khi quá hạn: ba thứ mỗi luồng phê duyệt cần có.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một bộ ba lặp gần nguyên văn ở whyItMatters, summary.keyIdea, keyTakeaways[1] và closing[0]; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho closing nói hệ quả: luồng có hạn chờ biến 'nhớ hỏi' thành việc của hệ thống, không phải của người nộp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_auto.text",
+      "quote": "vì quản lý đã hẹn nhiều người nghỉ",
+      "loai": "bien-tap",
+      "vi_sao": "Cách nói khó hiểu ('hẹn nhiều người nghỉ'); ý là quản lý đã duyệt cho nhiều người nghỉ cùng tuần.",
+      "nguon": null,
+      "de_xuat": "Viết: 'vì quản lý đã duyệt cho nhiều người khác nghỉ cùng tuần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính x/perDay và x/(perDay*2) ở x=0 và x=20 với perDay 1..10: không NaN/Infinity."
+    },
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "12+4=16, 12×4=48, 12−4=8, 12÷4=3: mọi con số trong phương án khớp phép tính ghi bên cạnh."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phe-duyet-nhieu-cap-va-truong-hop-nguoi-duyet-di-vang",
+      "noi_dung": "Bài kia viết 'Luôn cần một đường lui cuối cùng: cấp trên hoặc người quản trị luồng', còn quiz[1].explanation bài này nói nhảy cấp làm sai nguyên tắc ai có quyền thì người đó quyết."
+    }
+  ],
+  "diem_manh": "Bài đặt đúng vấn đề cốt lõi (luồng chỉ biết gửi mà không biết chờ bao lâu), và callout chống tự duyệt khi quá hạn là bài học đúng.",
+  "giong_van": "Câu ngắn, tình huống thứ Sáu–thứ Hai dễ hình dung, nhưng chỉ một heading và bộ ba ý lặp ở bốn trường."
+}

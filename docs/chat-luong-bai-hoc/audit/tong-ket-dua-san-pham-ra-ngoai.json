@@ -1,0 +1,143 @@
+{
+  "slug": "tong-ket-dua-san-pham-ra-ngoai",
+  "id": 298,
+  "unit": "L025-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].expectedOutput",
+      "quote": "TRƯỢT [nên] Có giới hạn tần suất\nKHÔNG PHÁT HÀNH",
+      "loai": "ma",
+      "vi_sao": "expectedOutput chỉ kiểm nhánh KHÔNG PHÁT HÀNH, nên một quy tắc sai vẫn qua: đổi dòng cuối của starter thành `dat === muc.length` (coi mục \"nên\" cũng là chặn) hoặc lật thành `dat < muc.length / 2` đều in đúng expectedOutput (đã chạy). Nhánh \"PHÁT HÀNH, còn nợ N mục nên\" mà task yêu cầu không bao giờ được chấm, nên bài tập không phân biệt người hiểu chặn/nên với người chỉ lật điều kiện.",
+      "nguon": null,
+      "de_xuat": "Chấm hai cấu hình trong cùng lần chạy (một cấu hình có mục chặn trượt, một cấu hình chỉ nợ mục nên) để đầu ra chứa cả \"KHÔNG PHÁT HÀNH\" lẫn \"PHÁT HÀNH, còn nợ 1 mục nên\"; khi đó cả hai cách lật đều trượt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì có quy trình thì mọi thành viên trong đội đều xử lý được thay vì chỉ một người",
+      "loai": "quiz",
+      "vi_sao": "Đây là một lý do chuẩn, được bảo vệ được, để viết runbook trước sự cố (bỏ phụ thuộc vào một người); câu hỏi \"Vì sao nên viết...\" không giới hạn là lý do chính, và explanation không nói vì sao phương án này sai. Người hiểu bài có thể chọn nó và bị chấm sai. Phương án [2] (viết quy trình lộ lỗ hổng) cũng đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật (vd. \"Vì quy trình viết sẵn giúp không cần xem nhật ký khi có sự cố\") hoặc đổi câu hỏi thành \"lý do chính\" và để explanation nói vì sao chia sẻ cho đội là lợi ích phụ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì khôi phục thử làm giảm thời gian cần thiết cho lần khôi phục thật về sau",
+      "loai": "quiz",
+      "vi_sao": "Diễn tập khôi phục đúng là rút ngắn lần khôi phục thật: chính sections[10].steps[4] dạy \"Bấm giờ và viết thành quy trình\" và quiz[0].explanation nêu \"không ai biết quy trình\" là một hậu quả. Phương án [0] (quy định yêu cầu chứng minh khôi phục được) cũng đúng với nhiều chuẩn tuân thủ. Explanation không bác bỏ phương án nào.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu [3] thành một sai lầm thật, vd. \"Vì nhật ký báo thành công nghĩa là tệp đã đủ, khôi phục thử chỉ để chắc chắn thêm\", và để explanation nói vì sao [0] là lợi ích phụ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Đây cũng là điểm đã nhắc ở bài 289 và nó xứng đáng được nhắc lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài 289 (tu-may-cua-ban-toi-may-chu) không nhắc tới sao lưu hay khôi phục lần nào (grep: 0 lần); không bài nào trong Chặng 9 (289–297) dạy khôi phục thử. Tham chiếu chéo sai, và dùng số bài nội bộ.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu tham chiếu, thay bằng câu bác bỏ nhiễu (vì sao quy định hay rút ngắn thời gian không phải lý do chính).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Một bản sao lưu chưa được khôi phục thử thì chưa phải là một bản sao lưu.",
+      "loai": "bien-tap",
+      "vi_sao": "Callout chép gần nguyên văn realWorldExample.description; câu chốt lặp lại ở keyTakeaways[1], sections[11].nodes.danh_dau và hints[1]. Câu \"Bốn dòng viết lúc bình tĩnh...\" cũng lặp ở sections[8].left, sections[10].steps[4], quiz[2].explanation, keyTakeaways[3]; whyItMatters ≈ closing[0] ≈ practicePrompt.explanation. Vi phạm luật hình dạng 3.",
+      "nguon": null,
+      "de_xuat": "Giữ câu chốt một chỗ; callout chuyển sang cơ chế vì sao sao lưu \"báo thành công\" vẫn rỗng (thiếu quyền, sao một phần, lỗi im lặng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items",
+      "quote": "Truy vấn tham số hoá ở mọi chỗ, không còn ghép chuỗi.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy \"xếp theo khả năng cứu vãn\" nhưng danh sách kiểm tám mục không gắn mức nào trong ba mức của conceptTable, và bài tập lại dùng hai mức khác (chặn/nên). Người học không thấy nguyên tắc được áp vào chính danh sách; các mục chỉ được nêu, không có vì sao.",
+      "nguon": null,
+      "de_xuat": "Làm giàu trong khối: thêm nhãn mức vào từng mục (\"[không cứu được] ...\"), và thêm vào sections[2] một câu nói chặn/nên của bài tập ánh xạ thế nào sang ba mức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Ba con số tối thiểu nên theo dõi sau khi mở cửa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise mã JavaScript nhưng không câu quiz nào đọc mã/dự đoán đầu ra; quiz[1] là câu nhớ định nghĩa, quiz[4] hỏi ý chỉ nêu ở closing. Explanation các câu hầu như không nói vì sao nhiễu sai.",
+      "nguon": null,
+      "de_xuat": "Thay một câu nhớ bằng câu đọc mã: cho đoạn quyết định theo đa số và hỏi nó in gì với cấu hình có một mục chặn trượt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.theo_nhom.text",
+      "quote": "thêm vài phần đầu phản hồi",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ Anh phổ biến bị dịch tự chế không kèm từ gốc: \"phần đầu phản hồi\" (response header), \"điểm kiểm tra sức khoẻ\" (health check), \"giới hạn tần suất\" (rate limit), \"khoá chuyển nhượng\" (transfer lock), \"quay lại được bản trước\" (rollback). Chuẩn mục 6 yêu cầu giữ thuật ngữ gốc.",
+      "nguon": null,
+      "de_xuat": "Giữ từ gốc hoặc ghi kèm lần đầu: \"response header\", \"health check\", \"rate limit\", \"transfer lock\", \"rollback\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Danh sách kiểm trước khi mở cửa, chạy bằng mã",
+      "loai": "su-pham",
+      "vi_sao": "Exercise không có trường explanation nói vì sao quyết định theo đa số sai (chuẩn mục 5); chỉ hints[0] nêu ngắn. Biến `suaKhoe` (sức khoẻ) viết sai.",
+      "nguon": null,
+      "de_xuat": "Thêm explanation: đa số trộn mục chí mạng với mục vặt, một mục chặn trượt là đủ để dừng; đổi `suaKhoe` thành `sucKhoe`.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.lui_gio.text",
+      "quote": "Sáu mục còn lại, ít quan trọng hơn",
+      "loai": "bien-tap",
+      "vi_sao": "Nút đầu nói danh sách \"còn sáu mục chưa xong\"; sau khi làm xong mục sao lưu thì chỉ còn năm.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Năm mục còn lại\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Danh sách kiểm",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; conceptTable tiêu đề \"Ba mức\" cũng vậy. Đọc riêng các heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Vd. \"Tám mục, và mục nào thuộc mức nào\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[9] exercise.starter", "ket_qua": "khop", "ghi_chu": "Chạy bằng node: in PHÁT HÀNH, trượt expectedOutput như mong đợi."},
+    {"where": "sections[9] exercise.solution", "ket_qua": "khop", "ghi_chu": "In đúng từng ký tự expectedOutput. Với cấu hình đã khôi phục thử, nhánh còn lại in \"PHÁT HÀNH, còn nợ 1 mục nên\" — đúng nhưng không được chấm."},
+    {"where": "sections[9] exercise.starter", "ket_qua": "lech", "ghi_chu": "Hai sửa vặt sai logic đều qua: `dat === muc.length` và `dat < muc.length / 2` cùng in đúng expectedOutput."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "tu-may-cua-ban-toi-may-chu", "noi_dung": "quiz[0].explanation nói khôi phục thử \"đã nhắc ở bài 289\", nhưng bài 289 không có chữ sao lưu hay khôi phục nào."}
+  ],
+  "diem_manh": "Nguyên tắc xếp theo khả năng cứu vãn rõ ràng, và flow năm bước chứng minh sao lưu dùng được giải thích vì sao từng bước, khớp với scenario có lựa chọn thật.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng đồng nghiệp; nhưng lặp cùng hai câu chốt ở năm sáu chỗ và Việt hoá nhiều thuật ngữ vận hành vốn quen dùng tiếng Anh."
+}

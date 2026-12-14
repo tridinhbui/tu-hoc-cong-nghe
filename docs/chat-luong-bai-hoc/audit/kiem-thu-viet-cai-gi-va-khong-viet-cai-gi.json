@@ -1,0 +1,122 @@
+{
+  "slug": "kiem-thu-viet-cai-gi-va-khong-viet-cai-gi",
+  "id": 1238,
+  "unit": "L054-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao độ phủ dùng được để tìm vùng trống nhưng không dùng được làm mục tiêu?",
+      "loai": "su-pham",
+      "vi_sao": "Độ phủ là một trong bốn ý chính (diagram, keyTakeaways) và được hỏi ở câu mở đầu lẫn quiz[4], nhưng thân bài không có heading hay đoạn nào dạy nó: cơ chế chỉ xuất hiện ở explanation câu mở đầu, ở closing[0] và ở nút bad-phu của scenario (khối thực hành thứ hai, nằm trong mục gập). Không xếp High vì explanation câu mở đầu, thứ mọi người học đều đọc, có giải thích đủ.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading mệnh đề (vd. \"Độ phủ đo dòng được chạy, không đo điều được kiểm\") và một paragraph trong thân bài, đặt sau sections[10] và trước khối exercise thì vướng ràng buộc mục 3 - nên đặt trong đoạn sections[2]/[7] hoặc thay một paragraph hiện có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].right.text",
+      "quote": "Hàm này gọi hàm kia đúng hai lần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy tuyệt đối \"kiểm tra hành vi, không kiểm tra cách làm\" mà không nêu giới hạn: ở ranh giới hệ thống (gọi cổng thanh toán, gửi email, ghi hàng đợi) thì \"gọi đúng một lần\" CHÍNH LÀ hành vi, và kiểm tra tương tác bằng mock là đúng cách. Người học áp dụng máy móc sẽ bỏ kiểm thử cho việc trừ tiền hai lần.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: kiểm tra số lần gọi chỉ đáng khi lần gọi đó là tác dụng ra ngoài hệ thống (trừ tiền, gửi thư); với hàm phụ nội bộ thì đó là chi tiết cài đặt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Sửa lỗi ngay để giảm thời gian người dùng chịu ảnh hưởng rồi viết kiểm thử sau",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Việc đầu tiên nên làm khi phát hiện một lỗi\" không giới hạn bối cảnh; với sự cố đang gây hại trên production, ưu tiên giảm ảnh hưởng (rollback, tắt cờ tính năng, hotfix) trước là thực hành chuẩn, nên người hiểu nghề bảo vệ được phương án này. explanation không nói vì sao các phương án khác sai.",
+      "nguon": null,
+      "de_xuat": "Thêm bối cảnh vào câu hỏi (vd. \"khi nhận báo lỗi không khẩn cấp\") hoặc nêu trong explanation rằng sự cố nghiêm trọng thì giảm ảnh hưởng trước, rồi vẫn viết kiểm thử tái hiện trước khi sửa tận gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Chín mươi phần trăm số hàm trong dự án đã có ít nhất một kiểm thử tương ứng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi nói \"độ phủ\" chung chung; công cụ phổ biến (Istanbul/nyc, coverage.py) báo cả độ phủ dòng, nhánh và hàm. Nếu con số 90% là độ phủ hàm thì phương án này gần đúng, nên nhiễu đúng một phần. Thân bài cũng không phân biệt dòng/nhánh.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ \"độ phủ dòng\" trong câu hỏi, hoặc sửa phương án nhiễu thành một nhầm lẫn không phụ thuộc loại độ phủ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "Sửa hàm, rồi chạy ba giá trị kiểm thử 299999, 300000 và 300001.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy chọn cái gì để kiểm thử, nhưng bài tập cho sẵn ba giá trị kiểm thử và chỉ đòi sửa dấu > thành >=: người học không phải chọn ca kiểm thử nào. Kỹ thuật giá trị biên mà gợi ý dựa vào (\"chỉ giá trị đúng bằng ngưỡng mới lộ lỗi\") không được dạy trong thân bài. Quiz cũng không có câu đọc mã nào dù bài có mã (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Đảo bài tập: cho hàm sai và một bộ kiểm thử chỉ có 100000 và 500000 (xanh), yêu cầu người học thêm giá trị kiểm thử làm lộ lỗi rồi sửa; thêm một câu quiz \"giá trị nào trong ba giá trị này làm lộ lỗi của đoạn mã?\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Một hàm phức tạp mà không bao giờ đổi và lỗi ở đó chỉ làm lệch một con số hiển thị thì xếp sau một hàm đơn giản xử lý thanh toán.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp nguyên văn ở quiz[0].explanation; tương tự \"bằng chứng rằng mình đã hiểu đúng lỗi, và một lớp chặn\" (sections[9] và quiz[2].explanation) và ý \"dạy cả đội bỏ qua màu đỏ\" xuất hiện ở realWorldExample, sections[10], quiz[3], keyTakeaways, application.secondary và scenario. Cơ chế \"nhân chứ không cộng\" cũng chỉ được khẳng định, không chỉ ra vì sao phép cộng cho thứ tự sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại explanation của quiz để dạy thêm (vì sao phương án nhiễu sai); thay ví dụ trong callout bằng một phép tính nhỏ cho thấy cộng và nhân xếp hạng khác nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Kiểm thử chập chờn",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải một trường hợp thật mà là chép lại đoạn sections[10]; trường này mất vai trò ví dụ thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một trường hợp có thật, đã kiểm chứng (vd. số liệu công bố về kiểm thử chập chờn ở một công ty lớn) hoặc một tình huống cụ thể có con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Hai thói quen",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; đọc riêng các heading không thấy ý \"viết kiểm thử tái hiện trước\" và \"xử lý kiểm thử chập chờn ngay\".",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. \"Mỗi lỗi tìm được là một kiểm thử mới, mỗi kiểm thử chập chờn là một lỗ hổng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "node: in \"300000: 30000\" - trượt đúng như thiết kế, chỉ giá trị biên lộ lỗi."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng 3 dòng expectedOutput. Sửa thành > 299999 cũng qua nhưng vẫn là sửa đúng ngưỡng, không phải mẹo lách."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mạch flow từ báo lỗi tới kiểm thử giữ lỗi và scenario ba bước gắn chặt với cùng một hàm phí vận chuyển, nên các ý trừu tượng có chỗ bám cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, thuật ngữ rõ; nhưng nhiều câu lặp nguyên văn giữa thân bài, quiz và các trường phụ."
+}

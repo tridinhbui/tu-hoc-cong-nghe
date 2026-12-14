@@ -1,0 +1,45 @@
+{
+  "unit": "L091-1",
+  "claims": [
+    {
+      "slug": "xep-lich-ca-cho-tuan-toi",
+      "where": "realWorldExample.description; sections[5].parts[1].options[1].text",
+      "quote": "luật quán là nghỉ ít nhất mười một tiếng giữa hai ca",
+      "claim": "Mốc nghỉ tối thiểu 11 tiếng giữa hai ca được dùng làm 'luật quán' mẫu; người audit hỏi BLLĐ 2019 Điều 109 có quy định tối thiểu 12 giờ khi chuyển ca không và còn hiệu lực ở 2026-11 không.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://legalzone.vn/wp-content/uploads/legal-sources/labor-leasing/vbhn-18-vbhn-vpqh-bo-luat-lao-dong-2026.pdf",
+          "trich": "Điều 110. Nghỉ chuyển ca: ... được nghỉ ít nhất 12 giờ trước khi chuyển sang ca làm việc khác."
+        },
+        {
+          "url": "https://thuvienphapluat.vn/lao-dong-tien-luong/thoi-gian-nghi-chuyen-ca-cua-nguoi-lao-dong-la-bao-lau-4516.html",
+          "trich": "Thời gian nghỉ chuyển ca của người lao động (dẫn Điều 110 BLLĐ 2019)"
+        }
+      ],
+      "de_xuat": "Đổi mốc mẫu thành 'nghỉ ít nhất 12 tiếng giữa hai ca' (bằng mức tối thiểu của Điều 110 BLLĐ 2019) ở mọi chỗ trong bài, hoặc ghi rõ đây là con số minh hoạ và mức luật VN tối thiểu là 12 giờ. Không cần ghi số điều trong bài; nếu ghi thì là Điều 110, không phải 109.",
+      "ghi_chu": "Tiền đề của người audit lệch số điều: Điều 109 là 'Nghỉ trong giờ làm việc' (30 phút / 45 phút ban đêm); quy định 12 giờ nằm ở Điều 110 'Nghỉ chuyển ca'. Văn bản hợp nhất 18/VBHN-VPQH (Công báo số 131 ngày 28-02-2026, gồm các sửa đổi đến Luật 113/2025/QH15 và 124/2025/QH15) giữ nguyên Điều 110, nên còn hiệu lực ở 2026-11. Dự án luật sửa 5 luật về lao động đang trình Quốc hội (phiên 21/10/2026, đề xuất hiệu lực 01/3/2027) theo tin báo; không thấy nguồn nào nói nó sửa Điều 110. Bài không khẳng định 11 tiếng là luật (đóng khung là 'luật quán', sections[7] có câu dặn hỏi nhân sự), nên mức High chứ không phải Critical; nhưng mốc mẫu thấp hơn mức tối thiểu luật định, người học chép nguyên vào prompt sẽ được bảng ca hợp 'luật quán' mà trái luật."
+    },
+    {
+      "slug": "soat-lich-ca-ai-vua-xep",
+      "where": "sections[4].steps[0].detail; cũng ở quiz[0], sections[5].task, sections[5].segments[2].error, sections[8].parts[1].options[1].text, sections[8].responses[0].text",
+      "quote": "Ví dụ: nghỉ ít nhất 11 tiếng giữa hai ca, mỗi người nghỉ ít nhất 1 ngày trong tuần",
+      "claim": "Mốc 11 tiếng giữa hai ca làm luật mẫu để soát bảng ca; người audit hỏi BLLĐ 2019 Điều 109 có quy định tối thiểu 12 giờ khi chuyển ca không và còn hiệu lực ở 2026-11 không.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://legalzone.vn/wp-content/uploads/legal-sources/labor-leasing/vbhn-18-vbhn-vpqh-bo-luat-lao-dong-2026.pdf",
+          "trich": "Điều 110. Nghỉ chuyển ca: ... được nghỉ ít nhất 12 giờ trước khi chuyển sang ca làm việc khác."
+        },
+        {
+          "url": "https://thuvienphapluat.vn/lao-dong-tien-luong/thoi-gian-nghi-chuyen-ca-cua-nguoi-lao-dong-la-bao-lau-4516.html",
+          "trich": "Thời gian nghỉ chuyển ca của người lao động (dẫn Điều 110 BLLĐ 2019)"
+        }
+      ],
+      "de_xuat": "Đổi 11 thành 12 tiếng nhất quán trong mọi chỗ (task, segments[2].error 'thiếu 3 tiếng' thành 'thiếu 4 tiếng', quiz[0] câu hỏi và options[3], phương án sections[8], responses[0]); kiểm lại quiz[0] để các distractor vẫn mang đúng phép tính. Đồng bộ với bài xep-lich-ca-cho-tuan-toi (quy tắc 5).",
+      "ghi_chu": "Như claim trên: quy định 12 giờ là Điều 110 (không phải 109) BLLĐ 2019, còn hiệu lực theo VBHN 18/VBHN-VPQH 2026. Ví dụ trong bài (ca tối đến 23h, ca sáng từ 7h = nghỉ 8 tiếng) vẫn là vi phạm dưới cả mốc 12, nên kết luận của quiz[0] không đổi, chỉ con số mốc và 'thiếu 3 tiếng' cần sửa. Bài có câu dặn hỏi nhân sự về quy định pháp luật, nên mức High."
+    }
+  ]
+}

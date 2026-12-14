@@ -1,0 +1,106 @@
+{
+  "slug": "ba-khach-hang-khen-co-du-de-doi-quy-trinh-khong",
+  "id": 2670,
+  "unit": "L149-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].intro",
+      "quote": "Ba lời khen là những thìa múc ở mép nồi: ai viết thư khen thường là người hay lên tiếng.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chính của bài - vì sao người tự viết thư khen không đại diện cho số đông (tự chọn) - chỉ được giải thích bằng ẩn dụ trong khối feynman, mà feynman nằm trong mục gập 'Học sâu hơn'. Thân bài hiển thị chỉ nêu 'họ tự viết hay được nhắc?' trong một list, trong khi quiz[4] hỏi đúng cơ chế này.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading giải thích bằng lời thường cơ chế tự chọn: ai có động lực viết thư (rất hài lòng, được nhân viên nhắc) khác người im lặng, nên thêm nhiều lời khen tự nguyện không sửa được độ lệch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Với khảo sát chọn ngẫu nhiên có một quy tắc ngón tay cái: sai số cỡ 100 chia căn bậc hai của số người trả lời.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc 100/√n (≈ 1,96·√(0,25/n)) đúng cho mẫu ngẫu nhiên, đã kiểm lại: n=25 → ±19,6, n=100 → ±9,8. Nhưng bài đang nói về lời khen tự nguyện; thân bài không nói rõ rằng với phản hồi tự chọn, tăng số phản hồi chỉ thu hẹp nhiễu chứ không giảm độ lệch. Lời cảnh báo duy nhất nằm trong caption biểu đồ ('Phản hồi tự nguyện thường lệch hơn'), và quiz[2] hỏi 'thêm phản hồi thì kết luận đáng tin hơn' không kèm điều kiện.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu ngay sau quy tắc: 'Quy tắc này chỉ đo nhiễu của mẫu ngẫu nhiên; nếu người trả lời tự chọn, thêm người không sửa được lệch - phải hỏi đủ kiểu người.' Sửa câu hỏi quiz[2] thành 'Với khảo sát chọn ngẫu nhiên, vì sao...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Kéo thanh trượt bên dưới để thấy 25 người thì còn cỡ ±20 điểm phần trăm, 100 người còn cỡ ±10.",
+      "loai": "bien-tap",
+      "vi_sao": "Thanh trượt của biểu đồ là tham số p (phần người nghiêng về một phía), không phải số người; số người là trục x. Ngoài ra trục x đi theo bước 4 nên không có điểm 25 (chỉ có 24, 28).",
+      "nguon": null,
+      "de_xuat": "Viết 'Đọc đường cong ở 25 và 100 người…; kéo thanh trượt để thấy sai số nhỏ hơn khi ý kiến nghiêng hẳn về một phía'. Đổi x.step thành 5 hoặc from 5.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "3 trên 40 là 7,5 nên quy trình chỉ hợp với số ít người",
+      "loai": "quiz",
+      "vi_sao": "3 ÷ 40 = 0,075, tức 7,5%; phương án viết '7,5' thiếu dấu %, đọc theo nghĩa đen là phép chia sai.",
+      "nguon": null,
+      "de_xuat": "Viết '3 trên 40 là 7,5% nên…'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Ba là số lẻ nên không chia đều được cho cả trăm khách",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); người làm loại ngay, câu hỏi còn ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Ba người là quá ít nên câu này sai; phải có ít nhất 30 người thì mới suy ra được' (nhầm cỡ mẫu với độ lệch chọn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Ba lời khen là lý do để hỏi tiếp, chưa phải lý do để đổi tất cả.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở subtitle, summary.keyIdea ('Vài lời khen là tín hiệu để hỏi thêm, không phải bằng chứng để đổi cả quy trình.') và closing; closing[1], closing[2] chép lại keyTakeaways[0], [3]. Chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới, ví dụ nối sang bài kế (khảo sát tự nguyện) hoặc nêu giới hạn của quy tắc 100/√n.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Con số 3 đứng một mình thì chưa nói gì",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading cho toàn bộ thân; mẫu số, người im lặng, quy tắc sai số và cách báo sếp dồn dưới một nhãn, nên đọc riêng các heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading cho từng bước lập luận, ví dụ 'Thêm người trả lời thu hẹp sai số, nhưng chậm' trước đoạn sai số và 'Báo sếp bằng ba con số và một bước thử' trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "196*(p*(1-p)/x)^0.5 tính lại bằng python: p=0,5 cho 49 (x=4), 20,0 (x=24), 9,8 (x=100); p=0,1/0,9 cho 29,4..5,9; không NaN ở hai đầu thanh trượt; khớp quy tắc 100/√n trong thân bài."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống sếp muốn đổi quy trình được gắn với ba con số cụ thể (3, 12, 40) xuyên suốt câu mở, quiz, scenario và aiLab, và biểu đồ cho thấy đúng quan hệ căn bậc hai.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng như đồng nghiệp; nhưng ý chính lặp lại gần nguyên văn ở subtitle, keyIdea, closing và keyTakeaways, và thân bài chỉ có một heading."
+}

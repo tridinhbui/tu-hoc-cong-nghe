@@ -1,0 +1,44 @@
+{
+  "unit": "L038-3",
+  "claims": [
+    {
+      "slug": "case-chi-phi-moi-request",
+      "where": "sections[6].items[1]",
+      "quote": "Truyền dữ liệu ra ngoài: rất rẻ khi đi vào và đắt bất ngờ khi đi ra khỏi nhà cung cấp.",
+      "claim": "Ingress miễn phí hoặc rất rẻ, egress tính phí theo GB.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://azure.microsoft.com/en-us/pricing/details/bandwidth/", "trich": "Data Transfer In: Free; egress first 100 GB free, then per GB"},
+        {"url": "https://aws.amazon.com/ec2/pricing/on-demand/", "trich": "100 GB of outbound internet transfer free each month, then tiered"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Azure ghi rõ ingress Free, egress tính theo GB theo bậc (~$0.087/GB Bắc Mỹ/châu Âu, $0.12/GB châu Á). AWS: 100 GB egress miễn phí mỗi tháng, sau đó theo bậc; trang EC2 không hiện bảng giá ingress trong nội dung đọc được. GCP: trang không đọc được nội dung. Câu 'rất rẻ khi đi vào' an toàn (thực tế là miễn phí)."
+    },
+    {
+      "slug": "case-chi-phi-va-kien-truc",
+      "where": "sections[5].items[3]",
+      "quote": "Nhật ký ghi quá chi tiết ở mức mặc định, và phí ghi log tính theo số dòng.",
+      "claim": "Phí dịch vụ log tính theo số dòng.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://aws.amazon.com/cloudwatch/pricing/", "trich": "$0.50 per GB of ingested logs"},
+        {"url": "https://www.datadoghq.com/pricing/?product=log-management", "trich": "Ingestion: Per ingested or scanned GB; Indexing: Per million log events"}
+      ],
+      "de_xuat": "Nhật ký ghi quá chi tiết ở mức mặc định, và phí ghi log tính theo dung lượng nạp vào (GB), có nơi còn tính thêm theo số sự kiện được lập chỉ mục.",
+      "ghi_chu": "Khoản chính ở CloudWatch Logs và Datadog là theo GB nạp; Datadog tính thêm phí lập chỉ mục theo triệu sự kiện, nên 'theo số dòng' chỉ đúng một phần ở một số dịch vụ. Ý chính (log dày thì tốn tiền) vẫn đúng, chỉ có đơn vị tính là sai."
+    },
+    {
+      "slug": "case-chi-phi-va-kien-truc",
+      "where": "quiz[3].explanation",
+      "quote": "Ba khả năng kia có thật nhưng ít gặp hơn hẳn.",
+      "claim": "Thay đổi trong mã là nguyên nhân tăng chi phí phổ biến hơn hẳn cấu hình máy quá cỡ, môi trường thử nghiệm, đổi bảng giá.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nên làm mềm câu này, ví dụ: 'Ba khả năng kia có thật, nhưng một thay đổi trong mã là nguyên nhân khó thấy nhất vì không ai nhìn ra' — tránh khẳng định tần suất khi không có số liệu.",
+      "ghi_chu": "Hết lượt tìm kiếm web của lượt này nên không tìm được số liệu nào so sánh tần suất. Theo hiểu biết chung (chưa xác minh), các báo cáo FinOps thường nêu tài nguyên không tải hoặc quá cỡ là nguồn lãng phí lớn. Vì vậy câu 'ít gặp hơn hẳn' có thể bị coi là quá mạnh, và đáp án 'Cấu hình máy chủ... không phù hợp' là một distractor dễ gây tranh cãi."
+    }
+  ]
+}

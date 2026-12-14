@@ -1,0 +1,143 @@
+{
+  "slug": "chuyen-tep-khach-hang-qua-zalo-email-ca-nhan-vi-sao-la-diem-ro",
+  "id": 2709,
+  "unit": "L152-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].right.text",
+      "quote": "Tệp ở một chỗ. Bạn chọn ai xem, xem hay sửa, hạn bao lâu; hết việc thu hồi quyền. Công ty vẫn còn một bản duy nhất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá đến mức dẫn tới làm sai: với Google Drive và OneDrive/SharePoint, người có quyền xem qua đường dẫn mặc định vẫn tải về, in hoặc chụp được, trừ khi người chia sẻ bật riêng tuỳ chọn chặn tải về. Thu hồi quyền không xoá bản đã tải. Thân bài (cùng diagram[3] 'tệp vẫn một bản duy nhất' và sections[1].rows[2]) hứa 'một bản duy nhất' mà không nói điều kiện này, trong khi quiz[1].explanation lại thừa nhận 'không tự động mã hoá hoặc cấm tải về' - một giới hạn thân bài chưa từng dạy. Người học làm đúng theo bài vẫn tạo ra bản sao ngoài kiểm soát. Bài 2715 (xoa-that-su-ban-sao-trong-thu-muc-email-va-thung-rac) dạy đúng rằng mỗi lần tải về là thêm một bản.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph hoặc comparison.right: đường dẫn chỉ giữ được một bản khi người nhận xem trực tuyến; nếu không muốn có bản tải về, bật tuỳ chọn chặn tải về/in, và nhớ rằng thu hồi quyền không xoá được bản đã tải. Sửa diagram[3] cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Bạn lỡ gửi nhầm tệp khách hàng vào một nhóm chat có người ngoài công ty. Việc đúng nhất là gì?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm bị hỏi mà thân bài không dạy: không khối nào trong sections nói phải làm gì khi đã lỡ gửi nhầm (báo ai, vì sao báo sớm, vì sao tự xoá tin không đủ). Ý này chỉ có ở keyTakeaways[3] và application.secondary, hiện sau hoặc ngoài thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph hoặc callout 'Lỡ gửi nhầm' sau sections[6] (trước scenario thì vướng ràng buộc mục 3; có thể đặt ở cuối sau aiLab trước closing, hoặc gộp vào nội dung callout sections[6]): xoá tin không xoá bản đã tải, báo người phụ trách dữ liệu ngay vì thời gian đầu quyết định mức thiệt hại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Phần lớn dữ liệu khách rời công ty không qua một vụ tấn công, mà qua một cú bấm \"gửi\" quen tay",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định thống kê ('phần lớn') không có nguồn. Các báo cáo vi phạm dữ liệu phổ biến ghi nhận yếu tố con người chiếm tỷ lệ lớn, nhưng gửi nhầm/gửi qua kênh cá nhân chỉ là một phần trong đó, còn tấn công (đánh cắp thông tin đăng nhập, lừa đảo) vẫn là nhóm lớn. Chưa chứng minh được là sai, nhưng cũng không chắc là đúng.",
+      "nguon": null,
+      "de_xuat": "Tra nguồn và dẫn con số, hoặc viết lại không định lượng: 'Nhiều vụ lộ dữ liệu khách không cần kẻ tấn công nào, chỉ cần một cú bấm gửi quen tay'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: ba kênh nhanh nhất cũng là ba kênh yếu nhất",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, nên đọc riêng heading không ra dàn ý. Phần 'cách thay thế' (comparison, callout) và phần 'chỉ gửi đúng cột' không có heading mệnh đề nào dẫn vào; mạch từ vấn đề sang cách làm chỉ hiện qua thứ tự khối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading trước sections[5], ví dụ 'Đường dẫn có quyền giữ tệp ở một chỗ - nếu bạn đặt đúng quyền', và một heading cho ý thu gọn cột.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Tệp gửi đi là một bản sao không thu hồi được; chia sẻ có quyền thì giữ được một bản.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý gần nguyên câu với summary.keyIdea ('Mỗi lần gửi tệp đi là tạo thêm một bản sao; chia sẻ có quyền giữ tệp ở một chỗ.'), subtitle, keyTakeaways[0] và feynman oneLiner - cùng một câu xuất hiện ở năm vị trí, closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm một góc nhìn, ví dụ: 'Câu hỏi trước mỗi lần gửi không phải là có nhanh không, mà là sau này ai xoá được bản này.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Tệp gửi qua các kênh này luôn bị mất nội dung",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật của người học (AGENTS.md luật 3): không ai nghĩ Zalo làm mất nội dung tệp, nên bị loại ngay. Tương tự quiz[1].options[3] 'Công ty không cần biết ai đã xem tệp' và quiz[4].options[3] 'Đăng bảng lên nhóm chat công khai để khách tự lấy' - mỗi câu còn khoảng ba phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Xoá tin đã gửi trên Zalo là xoá luôn bản trên máy người nhận' hoặc 'Đặt mật khẩu cho tệp rồi gửi qua Zalo là đủ an toàn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Bạn cho người quen mượn bản sao chìa khoá nhà.",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính của bài (chìa khoá được chép, so với mã vào nhà tạm thời) nằm trong khối feynman, vốn bị gập vào 'Học sâu hơn' ở cuối trang; phần lớn người học đi thẳng từ lead sang heading mà không gặp phép so sánh này.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh chìa khoá vào sections[3] hoặc lead, để trực giác có trong phần hiển thị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].label",
+      "quote": "Lưu ý",
+      "loai": "su-pham",
+      "vi_sao": "Khối callout duy nhất là nhãn chung chung và chỉ khuyên 'hỏi IT/pháp chế'; thân bài không có callout 'Sai lầm thường gặp' (vd. tin rằng xoá tin là xoá bản đã tải, hoặc đặt quyền xem nhưng quên chặn tải về). summary.commonMistake một dòng chưa đủ theo chuẩn mục 2.",
+      "nguon": null,
+      "de_xuat": "Đổi thành callout 'Sai lầm thường gặp' nêu một sai lầm cụ thể và hệ quả, giữ câu hỏi IT/pháp chế ở cuối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Hỏi họ cần những cột nào cho việc khảo sát, rồi chỉ chia sẻ phần đó",
+      "loai": "quiz",
+      "vi_sao": "Đáp án chỉ xét thu gọn cột, trong khi dùng số điện thoại khách để chạy khảo sát là dùng sang việc khác với lúc thu; bài 2707 (dung-du-lieu-cho-muc-dich-khac-voi-luc-thu-thap) dạy bước đầu tiên là kiểm mục đích và sự đồng ý. Câu 'trước tiên' ở đây vì vậy dạy một thứ tự khác bài 2707.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation một câu nối với bài mục đích (kiểm khách đã đồng ý được liên hệ khảo sát chưa), hoặc đổi câu hỏi thành 'Sau khi đã xác nhận được phép dùng cho khảo sát...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bad_zalo.text",
+      "quote": "File nằm trong Zalo của sếp, rồi đồng bộ sang điện thoại cũ của sếp.",
+      "loai": "bien-tap",
+      "vi_sao": "Trình tự không hợp lý: tệp đồng bộ sang một máy khác (máy tính, điện thoại mới), còn điện thoại cũ là nơi đã có sẵn tệp; câu sau lại nói điện thoại cũ đem bán.",
+      "nguon": null,
+      "de_xuat": "'File nằm trong Zalo trên điện thoại của sếp và đồng bộ sang máy tính ở nhà. Hai tháng sau sếp đổi máy và bán điện thoại cũ mà không xoá dữ liệu.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Gửi chung một tệp cho nhiều khách rồi bảo mỗi người tự xem phần của mình thôi nhé, đỡ mất công",
+      "loai": "quiz",
+      "vi_sao": "Phương án dài gần gấp rưỡi các phương án khác nhờ phần đệm khẩu ngữ ('thôi nhé, đỡ mất công') chứ không nhờ một nhầm lẫn; lệch dải độ dài ±20% (luật 6).",
+      "nguon": null,
+      "de_xuat": "'Gửi một tệp chung cho nhiều khách, mỗi người tự lọc phần của mình' - độ dài đến từ nội dung sai lầm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Phần lớn dữ liệu khách rời công ty không qua một vụ tấn công, mà qua một cú bấm \"gửi\" quen tay — có số liệu nào (vd. báo cáo vi phạm dữ liệu) cho thấy gửi nhầm/kênh cá nhân chiếm phần lớn so với tấn công không?",
+    "Chia sẻ đường dẫn thư mục công ty, quyền chỉ xem, hết hạn sau ba ngày — ở 2026-11, Google Drive và OneDrive/SharePoint có cho đặt hạn cho đường dẫn quyền xem không, và người xem có tải về được theo mặc định không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "xoa-that-su-ban-sao-trong-thu-muc-email-va-thung-rac", "noi_dung": "Bài 2715 dạy mỗi lần tải về là thêm một bản; bài này nói chia sẻ đường dẫn thì 'Công ty vẫn còn một bản duy nhất' mà không nói người xem vẫn tải về được."},
+    {"slug": "dung-du-lieu-cho-muc-dich-khac-voi-luc-thu-thap", "noi_dung": "Bài 2707 nói bước đầu tiên khi phòng khác muốn dùng số điện thoại vào việc khác là kiểm mục đích và đồng ý; quiz[2] bài này đặt 'hỏi cần cột nào' làm việc trước tiên cho yêu cầu khảo sát."}
+  ],
+  "diem_manh": "Tình huống sếp xin file qua Zalo đi xuyên suốt từ câu mở đầu tới scenario và aiLab, và flow năm bước giải thích cụ thể vì sao một bản sao thoát khỏi tầm thu hồi.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên và gần đời thường, nhưng một câu cốt lõi lặp ở năm trường và chỉ có một heading nên dàn ý lập luận không hiện ra."
+}

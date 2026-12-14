@@ -1,0 +1,32 @@
+{
+  "unit": "L068-1",
+  "claims": [
+    {
+      "slug": "phat-hanh-dan-thay-vi-bat-cho-tat-ca",
+      "where": "whyItMatters; sections[0].text",
+      "quote": "Phần lớn sự cố sản xuất bắt nguồn từ một thay đổi vừa được đưa lên.",
+      "claim": "Phần lớn sự cố sản xuất bắt nguồn từ một thay đổi vừa được đưa lên.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://sre.google/sre-book/introduction/", "trich": "roughly 70% of outages are due to changes in a live system"}
+      ],
+      "de_xuat": "Giữ nguyên; có thể ghi nguồn (Google SRE Book, chương Introduction: khoảng 70% sự cố do thay đổi trên hệ thống đang chạy).",
+      "ghi_chu": "Số liệu đến từ kinh nghiệm nội bộ Google được nêu trong SRE Book; 'phần lớn' khớp với ~70%. Không kiểm được thêm nguồn thống kê thứ hai vì hết lượt tìm kiếm."
+    },
+    {
+      "slug": "co-tinh-nang-tach-trien-khai-khoi-phat-hanh",
+      "where": "sections[11].lines[0]; quiz[4] (correct: 2, explanation; options[3] là đáp án bị coi là sai)",
+      "quote": "Giữ nguyên giá trị đọc được lần gần nhất nghe hợp lý và nó nguy hiểm - mỗi máy chủ sẽ giữ một giá trị cũ khác nhau.",
+      "claim": "Khi không đọc được cấu hình cờ, giữ giá trị đọc được lần gần nhất là nguy hiểm; phải trở về trạng thái cũ đã biết là chạy được.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://docs.getunleash.io/reference/sdks", "trich": "continue to function without an internet connection or in the event that the Unleash server has an outage"},
+        {"url": "https://openfeature.dev/specification/sections/providers", "trich": "reason values include CACHED, STALE; on failure client returns the default value"}
+      ],
+      "de_xuat": "Viết lại: SDK cờ phía máy chủ phổ biến mặc định phục vụ cấu hình biết lần gần nhất (cache trong bộ nhớ, có thể có tệp backup) khi mất kết nối; giá trị mặc định trong mã (nên là trạng thái cũ/an toàn) chỉ dùng khi chưa từng nạp được cấu hình (khởi động lạnh) hoặc đánh giá lỗi. Câu quiz[4] nên phân biệt hai tình huống này thay vì coi 'giữ giá trị lần gần nhất' là sai; nếu muốn giữ ý 'cũ bao lâu đi nữa', nói rõ rủi ro là cache quá hạn và cần giám sát trạng thái STALE, không phải khuyến nghị bỏ cache.",
+      "ghi_chu": "Unleash: SDK máy chủ tiếp tục chạy từ cấu hình cache khi server sập; chỉ khi chưa có dữ liệu mới dùng default. OpenFeature có reason CACHED/STALE và trả default khi provider không phân giải được. Lập luận 'mỗi máy chủ giữ giá trị khác nhau' chỉ đúng khi cấu hình đổi giữa chừng lúc sự cố, không phải khuyến nghị hiện hành của nhà cung cấp. Không mở được trang LaunchDarkly (404) và đã hết lượt tìm kiếm, nên kết luận dựa trên Unleash + OpenFeature."
+    }
+  ]
+}

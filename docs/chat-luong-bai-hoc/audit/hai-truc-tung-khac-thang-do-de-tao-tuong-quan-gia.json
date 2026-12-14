@@ -1,0 +1,111 @@
+{
+  "slug": "hai-truc-tung-khac-thang-do-de-tao-tuong-quan-gia",
+  "id": 2647,
+  "unit": "L146-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "thành hai đường gần như trùng nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "Với số của chính bài (quảng cáo 20→40 trên trục 0–50, doanh thu 500→560 trên trục 480–580), đường quảng cáo đi từ 40% lên 80% chiều cao, đường doanh thu từ 20% lên 80%: hai đường gặp nhau ở cuối nhưng cách nhau 20% chiều cao ở đầu, và đường doanh thu dốc hơn. Chúng không trùng. Muốn trùng thì trục phải là 440–590. Cùng ví dụ lặp ở sections[3].text ('cùng leo lên sát nhau') và sections[5].task — ví dụ trung tâm của bài không tạo ra hình nó mô tả.",
+      "nguon": null,
+      "de_xuat": "Đổi trục phải thành 440–590 ở cả ba chỗ (khi đó hai đường trùng khít), hoặc đổi số doanh thu cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Hai đường chỉ trùng vì trục phải bị nén lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Thu hẹp khoảng số của trục phải (480–580 cho số quanh 500) là kéo giãn đường doanh thu, phóng đại mức tăng 12%, chứ không phải 'nén'. Lặp ở sections[7].nodes.s2.text. Người học có thể hiểu ngược chiều của mẹo.",
+      "nguon": null,
+      "de_xuat": "Viết 'vì trục phải bị cắt hẹp, kéo giãn mức tăng nhỏ của doanh thu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].label",
+      "quote": "Lấy hai con số đầu và cuối của mỗi đường",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép kiểm chỉ so phần trăm giữa điểm đầu và điểm cuối; hai đường có cùng mức tăng tổng vẫn có thể lên xuống khác nhịp ở giữa, và ngược lại. Bài không nói giới hạn này, trong khi kết luận 'Giống nhau thì hình trùng là có cơ sở' (steps[3].detail) và practicePrompt.explanation 'Hai đường trùng vì cùng tăng 30%' khẳng định quá: cùng tăng 30% chỉ trùng hình khi hai trục được chọn tỷ lệ (vd. cùng bắt đầu từ 0).",
+      "nguon": null,
+      "de_xuat": "Vẽ lại toàn bộ chuỗi theo chỉ số (tháng đầu = 100) thay vì chỉ hai điểm, và nói rõ trùng hình còn phụ thuộc cách chọn trục.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Cuộc gọi tăng 30%, đơn hàng tăng 23% vì chia cho giá trị cuối",
+      "loai": "quiz",
+      "vi_sao": "Chú thích 'vì chia cho giá trị cuối' chỉ đúng với đơn hàng; cuộc gọi chia cho giá trị cuối cũng ra 23% (60 ÷ 260). Phương án trộn hai mẫu số nhưng ghi lý do như một sai lầm đơn, và trùng bản chất với options[3].",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Cuộc gọi tăng 23%, đơn hàng tăng 23% vì chia cho giá trị cuối'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì phần mềm luôn ghép các đường có cùng màu vào một nhóm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý; cùng câu options[2] 'hai đường luôn đi cùng nhau khi chúng xuất hiện trên cùng một biểu đồ' cũng vậy. quiz[2] có 'Đo khoảng cách ... bằng thước' và 'Tăng thêm độ dày của hai đường'. Không phải sai lầm người học thật sự mắc (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'Vì hai đại lượng cùng tăng theo thời gian thì luôn có quan hệ nhân quả' hoặc 'Vì trục phải luôn bắt đầu từ 0'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Ghi khoảng số của hai trục.",
+      "loai": "bien-tap",
+      "vi_sao": "List lặp lại flow sections[4] và diagram, đứng liền closing (hai khối liệt kê liền nhau). Bài chỉ có một heading; flow, aiLab, comparison, scenario, callout đứng không heading nên không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph; thêm heading-mệnh đề trước phần kiểm tra và phần cách vẽ trung thực.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Kiểm một biểu đồ hai trục trong năm phút",
+      "loai": "su-pham",
+      "vi_sao": "Bài về mẹo trục kép nhưng không có khối chart nào cho thấy hai đường trên hai thang rồi trên cùng thang chỉ số; người học phải tưởng tượng hình. Khối hình là flow các bước chung chung.",
+      "nguon": null,
+      "de_xuat": "Thêm chart line hai chuỗi đã đưa về chỉ số (tháng đầu = 100), caption ghi số minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Bạn đo hai vật khác nhau rồi đặt cạnh nhau thì chúng có thể trông bằng nhau",
+      "loai": "bien-tap",
+      "vi_sao": "Ẩn dụ lẫn: hai vật thật đặt cạnh nhau không trông bằng nhau; cái trông bằng nhau là con số đọc trên hai thước khác vạch. Ẩn dụ đúng là 'vẽ hai vật ra giấy, mỗi vật theo một tỷ lệ'.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Bạn vẽ một vật 3 cm và một vật 3 m lên giấy, mỗi vật theo một tỷ lệ riêng, thì hai hình vẽ dài bằng nhau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab soát lời bình AI có hai lỗi thật (suy nhân quả và tự rút '3 triệu' từ hai điểm), và tình huống phạt cả kết luận quá tay theo chiều ngược lại.",
+  "giong_van": "Câu ngắn, rõ, tiếng Việt tự nhiên; khuôn bài giống hệt bài trước với một heading và quy trình lặp ở diagram, flow, list."
+}

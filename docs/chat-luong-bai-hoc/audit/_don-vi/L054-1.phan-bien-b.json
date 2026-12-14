@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "diem-mu-khi-doc-code-cua-chinh-minh",
+    "where": "sections[12].nodes.b.choices[1].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng. Nhánh good của scenario (sections[12]) thưởng cho lựa chọn gồm 'đọc từ dưới lên', và nút good viết 'Sáng hôm sau đọc từ dưới lên, bạn thấy ngay một điều kiện so sánh ngược dấu'. practicePrompt.explanation của chính bài lại nói đọc ngược phá mạch logic nên không dùng được cho code, và practicePrompt.options[3] dùng chính kỹ thuật ấy làm nhiễu. Một bài nói hai điều ngược nhau về cùng một kỹ thuật. Có giảm nhẹ: nút good quy công cho 'cái đêm cách quãng' chứ không phải cho việc đọc ngược, và lựa chọn ấy còn ghép thêm 'đổi cỡ chữ'. Cả scenario lẫn practicePrompt đều là phần luyện, không vào quiz có chấm điểm, nên tôi hạ xuống Medium chứ không để High.",
+    "bang_chung": "lib/lessons-data/diem-mu-khi-doc-code-cua-chinh-minh.json: sections[12].nodes.good.text = 'Sáng hôm sau đọc từ dưới lên, bạn thấy ngay...'; practicePrompt.explanation = '...phá luôn mạch logic, nên không dùng được cho code.'"
+  },
+  {
+    "slug": "diem-mu-khi-doc-code-cua-chinh-minh",
+    "where": "quiz[3].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án nhiễu nêu một lợi ích có thật, và lời giải tự nhận điều đó ('Việc nó ngắn hơn cũng có ích thật'). Câu hỏi 'Vì sao nên đọc bản khác biệt...' không có chữ 'chủ yếu' hay 'chính', nên người chọn một lý do đúng bị chấm sai. Có giảm nhẹ: thân bài (sections[7].items[2]) nêu rõ lý do là 'để cô lập đúng phần vừa đổi', nên người đọc kỹ vẫn biết đâu là đáp án được nhắm tới. Đây là câu chọn đáp án tốt nhất bị lệch vì thiếu từ giới hạn, không phải khoá sai hẳn, nên là Medium chứ không phải High. Sửa bằng cách thêm 'chủ yếu' vào câu hỏi, hoặc viết lại phương án nhiễu thành một nhầm lẫn thật.",
+    "bang_chung": "quiz[3].question = 'Vì sao nên đọc bản khác biệt thay vì đọc lại toàn bộ tệp?'; quiz[3].explanation = 'Việc nó ngắn hơn cũng có ích thật, nhưng lợi ích chính là...'"
+  },
+  {
+    "slug": "qua-tu-tin-va-neo-vao-cach-lam-dau-tien",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi là 'Neo trong lập trình biểu hiện thế nào?', và lời giải tự nói cả ba phương án nhiễu đều là hệ quả của cùng cơ chế neo, tức đều là biểu hiện của neo. options[3] (ước lượng theo con số người khác nêu trước) là dạng neo bằng con số kinh điển trong mô hình neo và điều chỉnh (Tversky & Kahneman 1974). Người hiểu neo sẽ thấy câu này đúng, chọn nó và bị chấm sai trong một quiz có chấm điểm. Tách 'cơ chế' với 'biểu hiện' như lời giải làm thì không khớp với chữ 'biểu hiện' trong câu hỏi.",
+    "bang_chung": "quiz[1].explanation = 'Ba lựa chọn kia đều là hệ quả của cùng một cơ chế'; quiz[1].options[3] = 'Bạn ước lượng thời gian dựa vào con số mà người khác đã nêu ra trước đó'. Đây là dạng neo bằng con số (Tversky & Kahneman 1974, Science 185:1124); tôi không tra lại được nguồn này trực tuyến vì hết lượt tìm kiếm."
+  },
+  {
+    "slug": "qua-tu-tin-va-neo-vao-cach-lam-dau-tien",
+    "where": "sections[4].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Bài dạy như sự thật một điều ngược với phần lớn nghiên cứu: chia nhỏ 'thường làm ước lượng thiếu HƠN'. Điều này lặp ở quiz[0].explanation và nút scenario bad-chia-nho. Các nghiên cứu về unpacking (Kruger & Evans 2004) và về chia đoạn (Forsyth & Burt 2008) cho thấy tách việc thành phần thường làm tổng ước lượng DÀI hơn và giảm sai lầm lập kế hoạch. Bỏ sót chi phí tích hợp là có thật, nhưng chỉ là một điều kiện, không phải quy luật 'thường'. Chính kho bài cũng mâu thuẫn với khẳng định này: bài 91 uoc-luong-va-vi-sao-no-sai nói chia nhỏ 'sẽ thu hẹp phần ấy', tức thu hẹp phần chưa biết vốn là nguồn sai lệch. Phần mâu thuẫn trong kho tôi đã kiểm trực tiếp trên tệp. Phần nghiên cứu ngoài tôi chỉ xác nhận được hai DOI tồn tại (cả hai chuyển hướng tới nhà xuất bản), không đọc được tóm tắt vì hết lượt tìm kiếm và trang trả 403.",
+    "bang_chung": "https://doi.org/10.3758/MC.36.4.791 (chuyển hướng tới link.springer.com; Forsyth & Burt 2008, Memory & Cognition 36:791, về chia việc và thiên kiến lập kế hoạch); https://doi.org/10.1016/j.jesp.2003.11.001 (chuyển hướng tới Elsevier S002210310300177X; Kruger & Evans 2004, 'Unpacking reduces the planning fallacy'). Nguyên văn bài 91, uoc-luong-va-vi-sao-no-sai.json sections[2]: 'Chia nhỏ tới mức mỗi phần giống một việc đội đã làm, để phần chưa biết thu hẹp.'"
+  },
+  {
+    "slug": "qua-tu-tin-va-neo-vao-cach-lam-dau-tien",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Vi phạm luật 5. Bài 91 uoc-luong-va-vi-sao-no-sai (professional) khoá practicePrompt 'Cách nào cải thiện độ chính xác của ước lượng nhiều nhất?' vào đáp án 'Chia việc thành các phần nhỏ...', và quiz của bài 91 viết 'lời khuyên đầu tiên luôn là chia nhỏ'. Bài 92 mở bằng 'lời khuyên chia nhỏ để ước lượng đỡ sai'. Ở đây, quiz[0] 'Cách chữa hiệu quả nhất...' biến cùng ý đó thành phương án nhiễu, và lời giải còn nói chia nhỏ làm ước lượng thiếu hơn. Phần bác bỏ mạnh nhất tôi tìm được: bài 91 nói chia nhỏ 'tới mức mỗi phần giống một việc đội đã làm', tinh hơn cách nói trần ở đây. Nhưng lời giải của bài này bác chia nhỏ nói chung, không giới hạn như vậy, nên mâu thuẫn vẫn còn. Người đã học bài 91 sẽ chọn phương án này và bị chấm sai trong quiz có chấm điểm.",
+    "bang_chung": "uoc-luong-va-vi-sao-no-sai.json (id 91): practicePrompt.correct=0 -> 'Chia việc thành các phần nhỏ, mỗi phần giống một việc đội đã làm'; quiz: 'Đó là lý do lời khuyên đầu tiên luôn là chia nhỏ.' chia-nho-va-giao-tung-phan.json (id 92) sections[0]: 'lời khuyên chia nhỏ để ước lượng đỡ sai'. Bài này quiz[0].explanation: 'Chia nhỏ ... thường làm ước lượng THIẾU hơn nữa'."
+  }
+]

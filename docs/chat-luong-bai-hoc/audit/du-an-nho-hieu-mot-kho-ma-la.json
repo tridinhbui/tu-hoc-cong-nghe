@@ -1,0 +1,122 @@
+{
+  "slug": "du-an-nho-hieu-mot-kho-ma-la",
+  "id": 1276,
+  "unit": "L058-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Lựa chọn “Vì viết ra giúp…” cũng đúng và nó chính là cơ chế ở bài về điểm mù, nhưng nó là lợi ích phụ ở đây.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn (\"Vì sao nên ghi lại...\"), lời giải tự nhận nhiễu cũng đúng, và application.secondary của chính bài nêu đúng lý do đó như một trong hai lý do chính (\"vừa là cách phát hiện chỗ mình chưa hiểu, vừa là tài liệu\"). Nhiễu \"quay lại nhanh hơn khi tạm dừng\" cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi hoặc viết lại hai nhiễu thành sai lầm thật; thống nhất với application.secondary.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao nên ghi lại những gì mình hiểu ngay trong lúc đọc?",
+      "loai": "quiz",
+      "vi_sao": "Việc ghi lại trong lúc đọc chỉ được nói ở closing[0] và application.secondary; bốn bước ở thân bài không có bước này.",
+      "nguon": null,
+      "de_xuat": "Đưa việc ghi chép vào list bốn bước hoặc một paragraph trong thân bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].solution",
+      "quote": "print(\"Số chặng:\", len(duong))",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: solution in \"Số chặng: 4\" cho chuỗi 4 hàm, 3 bước gọi. task gọi một bước gọi là \"một chặng\" (\"mới đi được một chặng\") nhưng kết quả đếm số hàm, nên \"số chặng\" lệch nghĩa với chính đề.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành \"Số hàm trên đường:\" hoặc in len(duong) - 1.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.text",
+      "quote": "Chỗ mô tả lệch khỏi mã thường là chỗ có gì đó bất thường: một ngoại lệ, một bản vá vội, hoặc một lỗi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với mô tả của AI, nguyên nhân lệch phổ biến nhất là AI đoán sai/bịa, không phải mã bất thường; \"Mã là sự thật\" cũng cần điều kiện (mã đang đọc có thể không phải bản đang chạy, cấu hình/cờ tính năng đổi hành vi). Quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm: \"hoặc đơn giản là mô tả sai - mở mã ra là biết\" và nhắc kiểm đúng nhánh/bản đang chạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "khác với ba cách kia vốn vẫn nằm trong đầu bạn",
+      "loai": "quiz",
+      "vi_sao": "Giải thích cho một đồng nghiệp đã quen kho mã và đọc bài kiểm thử không \"nằm trong đầu bạn\" - đồng nghiệp sửa được hiểu sai. Lý do bác bỏ không đúng với các nhiễu, dù đáp án (rẻ nhất) vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Bác bằng chi phí: hai cách kia tốn thời gian của người khác hoặc không dứt khoát bằng chạy thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "lead",
+      "quote": "Năm bài cuối chặng là một dự án chạy từ đầu tới cuối, vì mười lăm bài lý thuyết không đổi được cách bạn làm việc.",
+      "loai": "bien-tap",
+      "vi_sao": "lead gần như chép nguyên whyItMatters; ý \"hiểu toàn bộ tính bằng tháng, mờ đi trước khi dùng\" lặp ở explanation, callout, scenario, summary.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (vd. nêu mục tiêu cụ thể của dự án năm bài).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bốn bước",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn (\"Đặt mục tiêu đúng\", \"Bốn bước\", \"Khi mô tả lệch khỏi mã\"); bước \"lần theo\" chỉ nêu, không nói công cụ cụ thể (tìm chuỗi, nhảy tới định nghĩa) ngoài một câu trong flow.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và giải thích bước 3 bằng thao tác cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Bước đầu tiên nên hỏi AI điều gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không có câu quiz đọc mã/dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thêm câu dự đoán đầu ra của vòng while trên từ điển goi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In \"man_hinh_don -> tinh_tong\" và \"Số chặng: 2\" - trượt đúng như mong đợi."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow lần theo dòng chữ \"Thanh toán ngay\" từ màn hình tới chỗ gắn cứng là một ví dụ thật, cụ thể, và bài tập lần theo chuỗi gọi gắn đúng với bước ba.",
+  "giong_van": "Rõ và tự nhiên, nhưng heading là nhãn và lead chép lại whyItMatters."
+}

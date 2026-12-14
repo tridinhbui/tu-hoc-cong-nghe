@@ -1,0 +1,113 @@
+{
+  "slug": "dan-thong-bao-loi-cho-ai-can-kem-nhung-gi",
+  "id": 2565,
+  "unit": "L138-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[3]",
+      "quote": "Thay email khách bằng chỗ trống như [EMAIL], giữ nguyên các dòng còn lại",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: đề nói chỉ có một dòng chứa email khách, và thay email bằng nhãn [EMAIL] đúng là cách explanation, quiz[1] và keyTakeaways[1] dạy. Thậm chí phương án được khoá ('Xoá hoặc thay phần nhạy cảm') còn cho phép xoá, điều quiz[1] nói là kém hơn dùng nhãn.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật, ví dụ 'Thay email bằng chỗ trống và xoá luôn dòng thông báo lỗi chứa nó', và sửa phương án đúng thành 'Thay phần nhạy cảm bằng nhãn, giữ nguyên phần còn lại'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s2.text",
+      "quote": "Bạn cũng đã nhớ dặn đồng nghiệp đổi khoá vì ảnh chụp đã được gửi qua tin nhắn.",
+      "loai": "su-pham",
+      "vi_sao": "Nút kể trước rằng bạn đã dặn đổi khoá, rồi mới hỏi có nhắc đổi khoá hay bỏ qua; lựa chọn bị lộ đáp án và nhánh bad2 mâu thuẫn với câu kể.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu này khỏi s2 để lựa chọn thật sự là quyết định của người học.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Bạn đang dùng công cụ AI cá nhân miễn phí.",
+      "loai": "quiz",
+      "vi_sao": "Phân biệt công cụ AI cá nhân miễn phí với công cụ được công ty duyệt và tác dụng của việc tắt lịch sử trò chuyện không được dạy trong thân bài; chỉ có ở keyTakeaways[4] và application.secondary.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout sections[8] một câu: công cụ cá nhân có thể lưu và dùng nội dung theo điều khoản riêng, nên dữ liệu công ty đi qua công cụ được duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Xoá trắng sẽ làm đoạn lỗi chạy lại được ngay trong công cụ",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu của quiz[1] là điều không ai tin ('Nhãn làm AI quên luôn việc cần giúp'), tương tự 'Một lời hứa thưởng' ở quiz[2]; câu hỏi đoán được bằng loại trừ.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu từ sai lầm thật: 'Nhãn giúp AI biết tên khách không quan trọng nên bỏ qua dòng đó', 'Xoá trắng thì AI không biết đã có dữ liệu bị che'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Phần thứ ba là phần dễ bị quên.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói dán ra ngoài là 'gửi ra ngoài công ty' nhưng không giải thích cơ chế: nhà cung cấp lưu hội thoại, có thể dùng để huấn luyện hoặc cho người xem lại, và nội dung không rút về được. Người học được bảo làm gì mà không được biết vì sao.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3] hoặc callout sections[8] bằng một đoạn ngắn về chuyện gì xảy ra với nội dung sau khi bấm Gửi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Lời hứa thưởng không đổi chất lượng trả lời.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối về hành vi mô hình; bằng chứng về tác dụng của câu hứa thưởng/khen trong prompt là lẫn lộn, có báo cáo thấy thay đổi nhỏ. Không sai về ý chính (không phải bổ sung giúp nhất) nhưng nói quá chắc.",
+      "nguon": null,
+      "de_xuat": "Viết 'không giúp AI hiểu lỗi hơn' thay cho 'không đổi chất lượng trả lời'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.action",
+      "quote": "dành 60 giây gạch dưới mọi tên",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters, lead và callout đều nói 'hai phút', summary.action nói '60 giây'.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Kèm ba dòng ngữ cảnh: bạn bấm gì, kỳ vọng gì, thấy gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba dòng ngữ cảnh lặp ở feynman, flow.steps[3], quiz[2], keyTakeaways, summary.formula và application gần như cùng câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại ở các trường sau để thêm góc nhìn, ví dụ thiếu dòng nào thì AI sẽ đoán gì.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Lời hứa thưởng không đổi chất lượng trả lời. — có nghiên cứu nào cho thấy câu hứa thưởng/khen trong prompt làm thay đổi chất lượng trả lời của mô hình hiện hành (2026) không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Paragraph tách đoạn lỗi thành ba loại chữ và flow có detail giải thích vì sao dùng nhãn thay vì xoá trắng, nối thẳng vào bài tập soát tin nhắn có dữ liệu cụ thể.",
+  "giong_van": "Tự nhiên, câu ngắn, ví dụ đơn thuốc hợp; chỉ một heading nên bài ít mạch lập luận hiển thị."
+}

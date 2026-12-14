@@ -1,0 +1,130 @@
+{
+  "slug": "thu-vien-prompt-cho-ca-phong",
+  "id": 1815,
+  "unit": "L076-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[0].text",
+      "quote": "Bài cuối của chặng gom những gì bạn đã làm",
+      "loai": "bien-tap",
+      "vi_sao": "Sai: Chặng 25 gồm id 1810-1819 (lib/track-stages.ts, days [1810, 1819]); sau bài 6 này còn bài 7-10 (1816 email hàng loạt ... 1819 học nhanh mảng việc mới). Người học được báo đã hết chặng trong khi còn bốn bài.",
+      "nguon": null,
+      "de_xuat": "'Bài này gom những gì bạn đã làm ở nửa đầu chặng...'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[1]",
+      "quote": "Hết chặng 25: bạn đã có thói quen giao việc đúng, kiểm đúng chỗ, và một thư viện để dùng lại mỗi ngày.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng lỗi ở closing: chặng 25 chưa hết (còn bài 7-10), và closing không nối sang bài sau (1816 trả lời email hàng loạt) - bài sau có thể dùng chính thư viện mẫu này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu nối sang bài 7: dùng mẫu trong thư viện để trả lời email hàng loạt mà vẫn giữ giọng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].code",
+      "quote": "- Không hứa ngày giao mới nếu {ngay_giao_moi} để trống.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mẫu dạy điền biến bằng cách thay chữ, nhưng dòng này đặt biến vào trong điều kiện: điền xong thì thành 'nếu  để trống' (khi rỗng) hoặc 'nếu 2026-12-05 để trống' - cả hai đều vô nghĩa với AI. {ngay_giao_moi} cũng không có trong phần Bối cảnh. Bài tập sections[10] giải đúng bằng if/else trong mã, nhưng thư viện trên Google Sheets thì không có if.",
+      "nguon": null,
+      "de_xuat": "Đưa biến vào Bối cảnh: 'Ngày giao mới đã xác nhận: {ngay_giao_moi} (ghi \"chưa có\" nếu kho chưa xác nhận)' và giới hạn: 'Nếu ngày giao mới là \"chưa có\", không hứa ngày nào'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Hai chỗ đang sai: vòng lặp tìm 'ten_khach' thay vì '{ten_khach}' nên không điền được gì, và điều kiện về ngày giao mới bị đảo",
+      "loai": "quiz",
+      "vi_sao": "Đề bài nói luôn cả hai lỗi và cách sửa, gợi ý còn cho sẵn biểu thức '{' + ten + '}'; người học qua được bằng cách chép, không cần tự chẩn đoán. Ngoài ra 'không điền được gì' không đúng: starter vẫn thay tên biến, in ra '{chị Hoa}' kèm ngoặc.",
+      "nguon": null,
+      "de_xuat": "Chỉ mô tả triệu chứng ('đầu ra còn ngoặc nhọn và hứa một ngày giao rỗng') và để người học tự tìm hai chỗ sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì công cụ AI chỉ nhận những prompt có ghi số phiên bản",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa; quiz[2].options[3] 'mỗi phiên bản được AI xử lý với độ chính xác khác nhau' cũng không phải nhầm lẫn thật về quản lý mẫu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Để mỗi người giữ bản riêng mà không ảnh hưởng nhau'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Về khái niệm, chúng giống nhau: một bộ hướng dẫn cố định cộng tài liệu tham khảo",
+      "loai": "su-pham",
+      "vi_sao": "Bài không giải thích vì sao khuôn cố định cho chất lượng đồng đều (kết quả của AI nhạy với cách viết prompt), và vì sao cần phiên bản (một câu sửa làm tốt ca này, tệ ca khác) - lý do chỉ có trong quiz[2].explanation. Cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm vào Bước 5 hoặc callout một câu: vì sao sửa mẫu phải thử lại trên vài ca cũ và vì sao giữ bản trước để quay lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Prompt tốt của một người, thành quy trình của cả phòng.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên câu với subtitle, summary.keyIdea ('biến kỹ năng của một người thành quy trình của cả phòng') và feynman.oneLiner.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, vd. 'Thư viện không làm prompt hay hơn; nó làm cái hay không mất đi khi người viết vắng mặt.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Mẫu prompt dùng chung cũng vậy",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ Air Canada đúng sự kiện nhưng chatbot đó không phải mẫu prompt dùng chung; phép nối chỉ đứng ở trách nhiệm pháp lý, nên ví dụ hơi rời khỏi kỹ năng chính của bài (quản lý mẫu).",
+      "nguon": null,
+      "de_xuat": "Nói rõ điểm nối là 'thư AI viết mang tên công ty', hoặc thêm một ví dụ nội bộ về mẫu sai lan hàng loạt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng như yêu cầu (starter phải trượt): in 'Bối cảnh: Khách {chị Hoa}, đơn {DH-2291}, trễ {4} ngày.' và 'Giới hạn: chỉ hứa ngày giao mới là .'"
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -I in đúng hai dòng expectedOutput. Sửa riêng một lỗi (chỉ vòng lặp) vẫn trượt dòng thứ hai."
+    },
+    {
+      "where": "sections[5].code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mẫu prompt văn bản; đọc kỹ, phát hiện biến {ngay_giao_moi} nằm trong điều kiện."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "dự án (Projects) trong ChatGPT và Claude, GPT tuỳ chỉnh trong ChatGPT, Gem trong Gemini, trợ lý tuỳ chỉnh trong Copilot — tên tính năng hiện hành ở 2026-11 (Copilot hiện gọi là 'agent'?)",
+    "Tài liệu tham khảo gắn vào dự án hay GPT dùng chung ai trong nhóm cũng xem được — quyền xem tệp đính kèm trong dự án/GPT/Gem chia sẻ hiện ra sao?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mẫu prompt hoàn chỉnh có tên, người phụ trách, phiên bản kèm ghi chú thay đổi và giới hạn 'không hứa', cộng bài tập Python thất bại-trước-thành-công gắn với chính việc điền biến.",
+  "giong_van": "Rõ, câu ngắn, ví dụ văn phòng gần gũi; heading theo khuôn 'Vấn đề / Cách giải / Công cụ' và ý chính lặp ở nhiều trường."
+}

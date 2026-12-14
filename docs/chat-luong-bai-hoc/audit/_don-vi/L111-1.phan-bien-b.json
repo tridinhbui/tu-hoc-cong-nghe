@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "hai-tai-lieu-noi-nguoc-nhau-ai-dung",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc cả bài: rủi ro duy nhất được nêu là hiểu nhầm diễn đạt thành thay đổi hoặc thêm chi tiết (feynman hàng 'Rủi ro', aiLab chỉ có lỗi thêm/đoán, practicePrompt là lỗi bịa số, realWorldExample là lỗi báo thừa). Mọi bước kiểm (flow bước 3, keyTakeaways 'Kiểm từng điểm khác', quiz câu 3-4, opening 'xác nhận từng điểm khác') đều chỉ kiểm những điểm công cụ đã liệt kê; không bước nào phát hiện thay đổi bị bỏ sót. Phần 'application' còn nhờ 'Liệt kê mọi chỗ khác nhau' và quiz câu 4 ngầm coi sáu điểm là toàn bộ. Việc bỏ sót chỉ được hẹn ở bài sau và trong bối cảnh 'tải cả thư mục'. Chính chặng này (bài 1, hoi-mot-tai-lieu-thay-vi-doc-het-30-trang) dạy công cụ chỉ 'lấy vài đoạn có vẻ khớp nhất', nên một danh sách khác biệt từ nó không có gì bảo đảm là đầy đủ. Không nhắc tính năng so sánh tất định của trình soạn thảo. Lời buộc đúng; hạ xuống Medium vì thông điệp chính của bài (hiệu lực do người có thẩm quyền quyết, phải kiểm trước khi thông báo) vẫn đúng, đây là thiếu một rủi ro chứ không phải dạy điều sai, dù 'so hai văn bản rất tốt' là nói quá.",
+    "bang_chung": "Trích bài: feynman 'Rủi ro' = 'Hiểu nhầm diễn đạt lại thành thay đổi, hoặc thêm chi tiết'; closing 'Bài sau: khi tải cả thư mục, công cụ có thể từ chối hoặc bỏ sót'. Bài 1 cùng chặng: 'Nó lấy vài đoạn có vẻ khớp nhất với câu hỏi, chưa chắc đúng.' Công cụ tất định: https://support.microsoft.com/en-us/office/compare-and-merge-two-versions-of-a-document-f5059749-a797-4db7-a8fb-b3b27eb8b87e - 'compare two versions of a document to see how they differ'."
+  },
+  {
+    "slug": "gioi-han-kich-thuoc-va-so-luong-tai-lieu-khi-dua-vao",
+    "where": "sections[5].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "sections[5] là flow 'Chia nhỏ để không bị bỏ sót', steps[2].detail đúng nguyên văn 'Nếu công cụ trả lời đúng, nó đã đọc tới đó.' Bài dựng mô hình cắt tuần tự (chart min(x, limit) / max(0, x - limit); scenario s2 'Nó chỉ đọc phần đầu của thư mục'), trong khi bài 1 cùng chặng dạy cơ chế tìm đoạn: 'công cụ chia nó thành nhiều đoạn nhỏ để tìm... chọn những đoạn có vẻ liên quan nhất'. Dưới cơ chế truy xuất (đúng mô tả chính thức của các công cụ đọc file), trả lời đúng một chi tiết ở file cuối chỉ chứng tỏ đoạn đó tìm được cho câu hỏi đó, không chứng tỏ 'đã đọc tới đó' theo nghĩa mọi thứ trước nó đều được xét, càng không chứng tỏ câu hỏi tổng hợp ('tháng nào thấp nhất', 'hợp đồng nào hết hạn quý 4' - chính openingQuestion và practicePrompt của bài) đã xét mọi file. Vậy bước kiểm bài dạy cho người học một bảo đảm giả đúng ở loại câu hỏi mà bài muốn bảo vệ. Câu quiz 2 (kiểm một file cụ thể có được dùng) thì chấp nhận được; lỗi nằm ở suy luận 'đã đọc tới đó' và vai trò của nó trong flow trước bước 'Hỏi từng nhóm'. Giữ High vì đây là bước kiểm trung tâm của bài và nó mâu thuẫn với bài 1 của chặng.",
+    "bang_chung": "Trích bài: chart expr 'min(x, limit)'; scenario s2 'Nó chỉ đọc phần đầu của thư mục.' Bài 1 cùng chặng (hoi-mot-tai-lieu-thay-vi-doc-het-30-trang): 'Nó lấy vài đoạn có vẻ khớp nhất với câu hỏi, chưa chắc đúng.' Nguồn chính thức: https://developers.openai.com/api/docs/guides/tools-file-search - 'retrieve information ... through semantic and keyword search'. (Ngân sách WebSearch đã hết, không tra thêm được nguồn khác.)"
+  }
+]

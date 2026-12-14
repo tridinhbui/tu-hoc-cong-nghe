@@ -1,0 +1,121 @@
+{
+  "slug": "ban-do-tang-thu-nhap-12-thang",
+  "id": 309,
+  "unit": "L027-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].starter",
+      "quote": "xep = sorted(nhanh, key=lambda n: n[2], reverse=True)",
+      "loai": "ma",
+      "vi_sao": "Danh sách đầu vào đã nằm sẵn đúng thứ tự đáp án, và thứ tự theo số giờ tăng dần trùng với thứ tự theo tỷ suất. Đã chạy: thay sorted(...) bằng nhanh (bỏ hẳn bước xếp) cho đúng expectedOutput; đổi khoá thành key=lambda n: n[1] (xếp theo giờ, không reverse) cũng cho đúng. Người học qua bài mà không cần hiểu 'thu thêm 12 tháng chia số giờ'.",
+      "nguon": null,
+      "de_xuat": "Xáo thứ tự đầu vào và chọn số liệu sao cho thứ tự theo giờ, theo mức thu thêm và theo tỷ suất đều khác nhau (vd. thêm nhánh 'Đầu tư vào bản thân' ít giờ nhưng tỷ suất thấp), để chỉ khoá tỷ suất mới in đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].hints[1]",
+      "quote": "Dùng lại tên biến gio và them: lambda n: n[2] * 12 / n[1].",
+      "loai": "su-pham",
+      "vi_sao": "Gợi ý thứ hai là nguyên văn dòng sửa của solution; cùng với lỗi trên, bài tập không còn đòi hỏi suy luận nào.",
+      "nguon": null,
+      "de_xuat": "Gợi ý chỉ hướng (khoá xếp phải dùng cả n[1] và n[2], cùng phép tính với dòng in), không đưa nguyên biểu thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Chốt tiêu chí bằng văn bản cho lần sau, và chuyển sức sang nguồn thứ hai",
+      "loai": "quiz",
+      "vi_sao": "Đáp án nói quỹ lương đóng băng thì chuyển sang nguồn thứ hai, nhưng flow của chính bài (sections[7].steps[2]) nói 'Nếu bạn đã ở đáy dải và quỹ lương đóng băng thì cân nhắc đổi việc', và conceptTable nói đổi việc 'Hợp lý khi bạn đã ở đáy dải và nội bộ không mở'. Ba chỗ cho ba lời khuyên khác nhau cho cùng tình huống; list và diagram thì bỏ hẳn nhánh đổi việc.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một quy tắc rẽ nhánh (vd. đóng băng + đáy dải → đổi việc; đóng băng + đã gần trần dải → nguồn thứ hai) và đưa nó vào list/diagram và đáp án quiz.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[0].def",
+      "quote": "Tỷ suất cao nhất, nên nó luôn là nhánh đầu tiên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối 'luôn' chỉ dựa trên số minh hoạ do chính bài chọn (bài tập: 30 giờ/2 triệu so với 80 giờ/4 triệu); bài không nêu điều kiện nào làm nó sai (đang ở đáy dải xa, công ty không có cơ chế xét lương). Quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Viết 'thường là nhánh đầu tiên' và nêu một câu khi nào không: chênh dải quá lớn hoặc nội bộ không có kỳ xét lương.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì phòng nhân sự cần bảng ngân sách cá nhân khi xét duyệt tạm ứng lương",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu (cùng 'Vì chỉ khi có ngân sách thì công ty mới đồng ý xem xét tăng lương') không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); người học loại ngay, câu hỏi còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu phản ánh hiểu lầm thật về ngân sách, vd. 'để biết chính xác mình cần tăng bao nhiêu trước khi đàm phán' (lấy chi phí sinh hoạt làm căn cứ - đúng sai lầm bài 3 của chặng nêu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Nộp hồ sơ ứng tuyển hàng loạt để thăm dò phản ứng của thị trường",
+      "loai": "quiz",
+      "vi_sao": "Đi phỏng vấn để thăm dò là một cách thật để đo giá thị trường, nên nhiễu này gần với 'đúng một phần'; lời giải không nói vì sao nó sai (tốn giờ, rủi ro lộ với công ty hiện tại), chỉ giải thích vì sao phương án báo trước ý định là sai.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation một câu vì sao ứng tuyển hàng loạt không phải bước hai tháng đầu (tốn hàng chục giờ, đối chiếu với tra dải chỉ vài giờ).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Tháng 1-2: tra dải thị trường và mở sổ ghi kết quả - hai việc rẻ nhất và cần nhất",
+      "loai": "bien-tap",
+      "vi_sao": "List sections[5], flow sections[7] và diagram là cùng một dàn bốn mốc viết ba lần; cụm 'hai việc rẻ nhất và cần nhất' lặp ở list, flow steps[0] và lựa chọn của scenario; 'năm giờ mỗi tuần chia bốn' lặp ở callout, practicePrompt.explanation và scenario.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc biến nó thành đoạn văn giải thích vì sao mỗi mốc đứng ở đó; để flow là chỗ duy nhất liệt kê mốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Vì sao thứ tự lại quan trọng đến vậy",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; conceptTable, callout, list, exercise, flow, scenario nối nhau không có heading hay đoạn nối nào, nên đọc riêng heading không ra dàn ý. Nối với chín bài trước chỉ bằng câu 'Chín bài trước cho bạn chín công cụ', không nhắc lại nội dung cụ thể.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước conceptTable (vd. 'Bốn nhánh không cùng giá trị trên mỗi giờ') và trước flow (vd. 'Khi nhánh chính chạm trần thì rẽ đi đâu').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Thu nhập tăng 45% trong một năm không cần tháng nào ngoạn mục",
+      "loai": "bien-tap",
+      "vi_sao": "Theo realWorldExample, 18 lên 22 triệu cộng 4 triệu việc phụ là 26/18 = 44,4% và là mức thu nhập tháng cuối năm, không phải thu nhập cả năm; realWorldExample viết 'gần 45%', closing làm tròn thành 45% và đổi nghĩa.",
+      "nguon": null,
+      "de_xuat": "'Thu nhập tháng cuối năm cao hơn đầu năm gần 45%...'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[6] exercise.starter", "ket_qua": "lech", "ghi_chu": "Như mong đợi: in Đổi việc trước Đàm phán, khác expectedOutput."},
+    {"where": "sections[6] exercise.solution", "ket_qua": "khop", "ghi_chu": "In đúng 800 / 600 / 80 nghìn mỗi giờ; 2*12/30=0,8, 4*12/80=0,6, 2*12/300=0,08 triệu."},
+    {"where": "sections[6] exercise.starter", "ket_qua": "khop", "ghi_chu": "Biến thể sửa vặt: bỏ sorted (xep = nhanh) hoặc key=lambda n: n[1] không reverse - cả hai đều khớp expectedOutput, tức bài qua được mà không dùng tỷ suất."}
+  ],
+  "cau_can_tra_nguon": [
+    "Đây là lý do nhiều người thu nhập tăng gấp đôi sau năm năm mà tài sản ròng gần như đứng yên. — khẳng định thực nghiệm không nguồn; có số liệu nào ủng hộ không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đoạn mở giải thích được vì sao các bước phụ thuộc nhau (không dải thì không biết đề nghị, không sổ ghi thì chỉ còn thâm niên và chi phí sinh hoạt), và scenario khớp với lời khuyên giữ lời mời bên ngoài trong túi của bài đàm phán ở công ty hiện tại.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ít câu chung chung, nhưng cùng vài cụm ('hai việc rẻ nhất', 'năm giờ mỗi tuần chia bốn') lặp ở nhiều khối nên đọc như nhắc lại hơn là lập luận."
+}

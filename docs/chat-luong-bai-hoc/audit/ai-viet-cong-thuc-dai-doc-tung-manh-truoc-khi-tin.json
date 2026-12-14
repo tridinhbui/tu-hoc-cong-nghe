@@ -1,0 +1,119 @@
+{
+  "slug": "ai-viet-cong-thuc-dai-doc-tung-manh-truoc-khi-tin",
+  "id": 2635,
+  "unit": "L145-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 0,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "để khớp cách bảng Bang ghi mã",
+      "loai": "ky-thuat",
+      "vi_sao": "VLOOKUP (cũng như XLOOKUP, MATCH) trong Excel, Google Sheets và LibreOffice Calc không phân biệt chữ hoa chữ thường: \"ab-07\" tìm thấy \"AB-07\" mà không cần UPPER. Ví dụ mẫu xuyên suốt bài dạy sai vai trò của một trong bốn hàm - đúng thứ bài bảo người học phải đọc kỹ từng mảnh.",
+      "nguon": null,
+      "de_xuat": "Sửa detail: UPPER không cần cho VLOOKUP vì tra cứu không phân biệt hoa thường; hoặc đổi ví dụ sang hàm thật sự cần làm sạch (TRIM đủ), hoặc nói UPPER chỉ cần khi so bằng EXACT hay khi kết quả được dùng tiếp ở chỗ phân biệt hoa thường.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "bị tra ra Không thấy, vì công thức không xử lý chữ hoa",
+      "loai": "ky-thuat",
+      "vi_sao": "Toàn bộ tình huống dựa trên khẳng định sai: VLOOKUP không trả \"Không thấy\" chỉ vì khác chữ hoa chữ thường, vì tra cứu trong bảng tính không phân biệt hoa thường. Câu \"lỗi này sẽ lộ ra ở mảnh thứ hai\" (mảnh UPPER) cũng dựa trên cùng điều sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nguyên nhân sang lỗi có thật, ví dụ mã có dấu cách thừa hoặc dấu cách không ngắt (CHAR(160)) mà TRIM không bỏ, hoặc mã số lưu dạng văn bản ở một bên và dạng số ở bên kia.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "trả về Không thấy cho mã ' ab-07 ' (có dấu cách thừa, bảng ghi AB-07). Mảnh nào xử lý đúng việc này?",
+      "loai": "dap-an",
+      "vi_sao": "Đề nói công thức đã có UPPER(TRIM(A2)) lại trả về \"Không thấy\" cho ' ab-07 ', còn lời giải nói chính mảnh đó làm mã khớp bảng. Hai điều không thể cùng đúng: nếu TRIM xử lý được thì công thức không ra \"Không thấy\". Người học hiểu bài sẽ bối rối vì tiền đề mâu thuẫn với đáp án. Lời giải còn lặp lại khẳng định sai \"UPPER đưa về chữ hoa, nên ' ab-07 ' thành AB-07 khớp bảng\".",
+      "nguon": null,
+      "de_xuat": "Viết lại đề: \"Công thức ... tra được mã ' ab-07 ' dù bảng ghi AB-07. Mảnh nào làm việc đó?\" và sửa lời giải: TRIM bỏ dấu cách; tra cứu vốn không phân biệt hoa thường.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "IFERROR(VLOOKUP(UPPER(TRIM(A2)),Bang!A:C,3,FALSE),Không thấy)",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức in trong thân bài thiếu dấu ngoặc kép quanh Không thấy; dán nguyên văn vào bảng tính sẽ báo lỗi cú pháp/#NAME?. practicePrompt viết đúng với ngoặc kép, nên hai chỗ không nhất quán. flow steps[3].label cũng viết thiếu ngoặc kép.",
+      "nguon": null,
+      "de_xuat": "Viết \"=IFERROR(VLOOKUP(UPPER(TRIM(A2)),Bang!A:C,3,FALSE),\\\"Không thấy\\\")\" và đặt trong khối code (language text) để giữ nguyên ký tự.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Chưa chứng minh gì, vì AI hầu như luôn đáp là đúng",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án đúng ở kết luận (\"chưa chứng minh gì\") nhưng lý do được khái quát quá tay: mô hình hiện nay khá thường xuyên tìm ra lỗi khi được hỏi lại, và trợ lý gắn trong bảng tính có thể chạy công thức trên dữ liệu thật. Lý do vững là \"câu trả lời không phải phép thử độc lập\", không phải \"AI luôn nói đúng\". Cùng khẳng định lặp ở sections[6].items[3] và explanation câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Đổi lý do thành \"vì lời xác nhận của AI không phải phép thử trên dữ liệu của bạn\"; giữ ý cho câu mở đầu và list.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bảng Bang có 5 cột",
+      "loai": "quiz",
+      "vi_sao": "Chi tiết \"5 cột\" thừa và lệch với công thức của chính bài (vùng Bang!A:C, 3 cột); câu hỏi cũng không nói vùng bắt đầu ở cột nào, trong khi lời giải dựa vào \"nếu vùng bắt đầu ở cột B\".",
+      "nguon": null,
+      "de_xuat": "Nêu vùng tra trong đề, ví dụ \"vùng Bang!B:F\", rồi hỏi cột thứ 3 là cột chữ nào của sheet.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Đọc từ hàm ngoài cùng vào, vì đó là hàm quan trọng nhất",
+      "loai": "quiz",
+      "vi_sao": "Đọc từ ngoài vào là một cách đọc hợp lệ để nắm cấu trúc (IFERROR bọc một phép tra); phương án chỉ sai nhờ vế lý do. Lời giải không nói rõ điều đó nên người học có thể nghĩ đọc từ ngoài vào là sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào explanation: nhìn từ ngoài vào cho biết khung, nhưng muốn đoán giá trị một dòng thì phải lần từ trong ra.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có Excel/LibreOffice trong máy; mô phỏng bằng Python: \" ab-07 \".strip().upper() = \"AB-07\", \" abc12 \".strip() = \"abc12\". Tính không phân biệt hoa thường của VLOOKUP dựa trên tài liệu chuẩn của Excel/Sheets, không chạy được ở đây."
+    },
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "TRIM(\" abc12 \") = \"abc12\" khớp đáp án."
+    },
+    {
+      "where": "quiz[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "Vùng bắt đầu ở B thì cột thứ 3 là D: khớp lời giải."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nó không chạy thử công thức trên bảng của bạn. — trợ lý AI gắn trong Excel/Google Sheets ở 2026-11 có đọc và tính trên dữ liệu bảng thật không?",
+    "Không hỏi: công thức đúng chứ? - AI gần như luôn đáp đúng. — còn đúng với các mô hình hiện hành không, hay chúng thường chỉ ra lỗi khi được hỏi lại?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow đi từ trong ra ngoài với giá trị trung gian cụ thể cho cùng một ô, và cảnh báo IFERROR che lỗi được gắn vào một tình huống đếm dòng \"Không thấy\" thực tế.",
+  "giong_van": "Văn rõ, câu ngắn, có ví dụ xuyên suốt; heading là mệnh đề và nối mạch."
+}

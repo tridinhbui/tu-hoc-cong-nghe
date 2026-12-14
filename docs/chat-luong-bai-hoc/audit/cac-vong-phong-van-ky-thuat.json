@@ -1,0 +1,113 @@
+{
+  "slug": "cac-vong-phong-van-ky-thuat",
+  "id": 331,
+  "unit": "L030-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Kiểm tính cách có hợp văn hóa công ty không",
+      "loai": "quiz",
+      "vi_sao": "Nhiều công ty dùng vòng hành vi đúng để đánh giá mức hợp với giá trị/văn hoá (vd. các bộ nguyên tắc lãnh đạo được hỏi qua câu hỏi hành vi). Lời giải chỉ bảo vệ phương án đúng mà không nói vì sao 'hợp văn hoá' sai, nên người hiểu bài bảo vệ được nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một nhầm lẫn thật không đúng (vd. 'kiểm tra kiến thức kỹ thuật bằng câu hỏi tình huống'), hoặc nói rõ trong explanation quan hệ giữa hợp văn hoá và dự đoán hành vi.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao nên chuẩn bị câu hỏi để hỏi lại người phỏng vấn?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có câu nào về việc ứng viên đặt câu hỏi ngược lại; cả lead, paragraph, conceptTable, scenario và flow đều chỉ nói về ba vòng. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn (hoặc một hàng trong conceptTable) về chiều thứ hai của phỏng vấn và vài câu nên hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Xin một ví dụ đầu vào rồi suy ngược ra đề",
+      "loai": "quiz",
+      "vi_sao": "Xin ví dụ đầu vào là một kỹ thuật làm rõ đề được khuyên phổ biến, gần với phương án đúng 'Hỏi lại để làm rõ'. Phần 'suy ngược ra đề' mới là cái sai nhưng lời giải không chỉ ra điều đó.",
+      "nguon": null,
+      "de_xuat": "Explanation nói rõ: xin ví dụ là tốt nhưng đoán đề từ ví dụ thay cho hỏi ràng buộc thì bỏ sót cỡ dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Câu hỏi hành vi luôn hỏi về quá khứ",
+      "loai": "ky-thuat",
+      "vi_sao": "Không 'luôn': câu hỏi tình huống giả định ('bạn sẽ làm gì nếu...') cũng là một dạng phổ biến trong vòng hành vi. Khái quát tuyệt đối không đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi 'luôn' thành 'thường', hoặc phân biệt câu hỏi hành vi (quá khứ) với câu hỏi tình huống (giả định).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Một người ra lời giải tối ưu trong im lặng khó đánh giá hơn một người giải chậm hơn nhưng suy nghĩ rành mạch",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng với realWorldExample (bạn giải 20 phút được đánh giá cao hơn bạn ra lời giải tối ưu trong 7 phút), bài ngầm hạ thấp việc ra lời giải đúng; trong nhiều quy trình, không ra được lời giải chạy đúng thì trượt bất kể cách trình bày. keyTakeaways có nói 'không chỉ chấm lời giải cuối' nhưng thân bài không nêu giới hạn đó.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: lời giải đúng vẫn là điều kiện cần; quá trình là thứ phân biệt các ứng viên cùng ra lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Quy trình tuyển kỹ sư ở Việt Nam thường có hai tới bốn vòng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ dạy ba vòng (thuật toán, thiết kế, hành vi) mà bỏ qua các vòng rất phổ biến ở Việt Nam như sàng lọc với nhân sự, bài test trực tuyến hoặc bài làm tại nhà, và buổi với quản lý. Bản đồ các vòng thiếu nên người học không biết chuẩn bị gì cho chúng.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn hoặc hàng conceptTable cho vòng sàng lọc và bài làm tại nhà, mỗi vòng đo gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ứng viên lao thẳng vào giải đã tự trả lời câu hỏi mà buổi phỏng vấn định hỏi, chỉ là trả lời sai.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'đề mơ hồ là cố ý' lặp gần nguyên văn ở callout, quiz[0].explanation, scenario.nodes.rush và flow.steps[0]; 'Thu âm lại một lần là thấy ngay mình im lặng bao lâu' lặp ở conceptTable và flow.steps[3]; 'sơ đồ đơn giản có lý do vững hơn sơ đồ rậm' lặp ở conceptTable và scenario.",
+      "nguon": null,
+      "de_xuat": "Giữ mỗi ý ở một chỗ; các chỗ sau thêm góc nhìn mới thay vì chép.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Mỗi vòng có một câu hỏi riêng",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; toàn bộ phần dạy là một paragraph, một conceptTable và một callout. Cơ chế (vì sao mỗi vòng đo đúng thứ đó) chỉ được nêu, phần giải thích nằm ở lời giải quiz. Quiz chủ yếu hỏi mỗi vòng 'đo gì/phục vụ gì', ít câu chẩn đoán tình huống.",
+      "nguon": null,
+      "de_xuat": "Tách thân bài theo từng vòng với heading dạng mệnh đề, mỗi phần một đoạn giải thích vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Quy trình tuyển kỹ sư ở Việt Nam thường có hai tới bốn vòng — cần số liệu/khảo sát tuyển dụng IT Việt Nam."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario đề thuật toán thiếu ràng buộc nối ba vòng thành một mạch và cho hậu quả cụ thể (O(n²) với vài triệu phần tử) thay vì lời khuyên chung.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, giữ thuật ngữ System design/Behavioral; nhưng một heading duy nhất và các câu then chốt bị chép lặp ở bốn năm chỗ."
+}

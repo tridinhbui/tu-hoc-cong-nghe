@@ -1,0 +1,122 @@
+{
+  "slug": "nhac-viec-truoc-han-hai-buoc",
+  "id": 2491,
+  "unit": "L131-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "summary.formula",
+      "quote": "Nhắc sớm = thời gian chờ người khác + thời gian làm.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế thật của bài (thời điểm nhắc sớm = thời gian chờ người khác + thời gian làm, cộng dự phòng) chỉ có ở summary.formula và practicePrompt (đáp án \"Khoảng 7-10 ngày\"). Thân bài cố định \"một tuần\" và không giải thích cách tính, nên người học chỉ nhớ con số 7 thay vì quy tắc.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text bằng một đoạn mở bằng cụm in đậm giải thích cách tính mốc nhắc sớm từ thời gian chờ và thời gian làm, kèm ví dụ kho trả lời chậm 2-3 ngày.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Nhắc người khác gửi số liệu mà họ đã hẹn từ tuần trước",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này đúng một phần: nếu một ngày trước hạn số liệu đã hẹn vẫn chưa tới thì đòi lại là việc bắt buộc. Lời giải bác bằng \"Nhắc người khác lúc này là quá muộn\", tức khuyên không làm việc cần làm.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm không bảo vệ được, ví dụ \"Lần đầu tiên gửi yêu cầu số liệu cho các bộ phận khác\", và sửa lời giải tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "7 ngày (30 - 23)",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 16 ký tự bên cạnh ba nhiễu 49-51 ký tự, là phương án ngắn duy nhất; quiz[1] cũng vậy (33 ký tự so với 52-54). Câu quiz[4] còn gần như hỏi lại định nghĩa \"một tuần = 7 ngày\" nên không đo việc hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[4] bằng câu áp dụng (kho trả lời chậm 3 ngày, bạn cần 2 ngày tổng hợp: nhắc đầu muộn nhất ngày nào?) với các nhiễu mang phép tính, độ dài cân nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Số ngày còn lại so với số ngày cần để làm xong",
+      "loai": "bien-tap",
+      "vi_sao": "Biểu đồ vẽ hai đường y = x và y = need: một đường chéo và một đường ngang cắt nhau ở x = need. Nó không cho thấy thêm điều gì ngoài \"đặt nhắc trước ít nhất số ngày cần\", và không thể hiện mốc nhắc thứ hai hay thời gian chờ người khác.",
+      "nguon": null,
+      "de_xuat": "Hoặc thay bằng flow/timeline có hai mốc, hoặc cho chart hai tham số (ngày chờ, ngày làm) và một đường mốc nhắc sớm = chờ + làm + dự phòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "dời hạn ngầm dễ khiến mọi người hiểu nhầm",
+      "loai": "su-pham",
+      "vi_sao": "Phương án \"Dời hạn tự đặt sang ngày 25 mà không báo ai biết\" bị bác bằng lý do không đứng được: không ai được báo thì không ai hiểu nhầm. Tự đặt hạn sớm hơn là kỹ thuật hợp lệ; điểm yếu thật là vẫn chỉ có một mốc và không chỉ ra việc cần chuẩn bị.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu bác: hạn tự đặt vẫn là một lời nhắc duy nhất, chỉ dời sớm hơn, và không nói phải chuẩn bị gì hay chờ ai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Nhắc sớm để làm kịp, nhắc sát để kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu \"một để chuẩn bị, một để kiểm\" lặp ở whyItMatters, explanation, feynman.oneLiner, summary.keyIdea, keyTakeaways[0] và closing; list (sections[5]) lặp lại nội dung flow (sections[6]).",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm một góc nhìn mới (ví dụ mốc nhắc sớm phụ thuộc người chậm nhất bạn phải chờ) thay vì chép lại ý chính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Hai thuật ngữ: lời nhắc (tin báo tới bạn đúng lúc) và hạn chót (mốc cuối cùng để nộp).",
+      "loai": "su-pham",
+      "vi_sao": "Paragraph duy nhất của bài dành một nửa để định nghĩa hai từ hiển nhiên; cả bài chỉ một heading, chuỗi khối chart → list → flow đi liền nhau mà không có đoạn nào giải thích chúng nối nhau thế nào.",
+      "nguon": null,
+      "de_xuat": "Thay câu định nghĩa bằng phần cơ chế tính mốc nhắc; đổi list sections[5] thành paragraph nối chart với flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "điện thoại không tự tắt tiếng",
+      "loai": "ky-thuat",
+      "vi_sao": "iOS (Focus/Sleep) và Android (Do Not Disturb, Bedtime) đều có chế độ hẹn giờ tự tắt thông báo, thường vào sáng sớm. Nhiễu vẫn sai nhờ chữ \"luôn\", nhưng câu khẳng định trong lời giải thì sai.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: \"không phải điện thoại nào cũng tắt tiếng lúc sáng sớm; vấn đề là giờ nhắc không trùng lúc bạn làm được việc\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].series",
+      "ket_qua": "khop",
+      "ghi_chu": "Biểu thức x và need hữu hạn ở cả hai đầu x=0..14 và need=1..10; không NaN/Infinity."
+    },
+    {
+      "where": "quiz[4].options",
+      "ket_qua": "khop",
+      "ghi_chu": "30-23=7, 30-23+1=8: con số ghi trong phương án khớp phép tính."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý hai lời nhắc với hai mục đích khác nhau được giữ nhất quán qua flow, scenario có ngày cụ thể và practicePrompt nối thời gian chờ của kho với mốc nhắc.",
+  "giong_van": "Câu ngắn, dễ hiểu, giọng thân thiện; nhưng nhiều câu là khẩu hiệu lặp lại cùng một ý, ít giải thích vì sao, và đoạn định nghĩa \"lời nhắc\", \"hạn chót\" nghe như mục lục."
+}

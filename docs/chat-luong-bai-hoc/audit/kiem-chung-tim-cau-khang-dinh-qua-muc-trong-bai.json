@@ -1,0 +1,117 @@
+{
+  "slug": "kiem-chung-tim-cau-khang-dinh-qua-muc-trong-bai",
+  "id": 2212,
+  "unit": "L103-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Câu đầu chứa \"luôn\" và \"nhất\"",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí. Trong lessons-data đáp án đang tình cờ ở chỉ số 0 nên còn khớp, nhưng thứ tự phương án do balanceLessonQuizzes quyết định và các nơi dùng lại câu hỏi như thi chặng, thẻ ôn có xáo phương án, nên 'câu đầu' có thể chỉ vào một phương án nhiễu.",
+      "nguon": null,
+      "de_xuat": "Viết 'Câu \"luôn được khách hàng ưa chuộng nhất\" chứa \"luôn\" và \"nhất\"'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Những chữ nên để ý",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và là nhãn; phần thân hiển thị đi lead, paragraph liệt kê nhóm chữ, flow, rồi vào thực hành. Vì sao người đọc coi chữ 'nhất' trong tài liệu công ty là sự thật chỉ nằm ở feynman (bị gập) và whyItMatters; không có heading nào dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề và một paragraph giải thích cơ chế, ví dụ 'Chữ tuyệt đối chuyển gánh chứng minh sang người viết', trước flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "chỉ tiêu tuyệt đối (\"luôn\", \"không bao giờ\", \"mọi\")",
+      "loai": "bien-tap",
+      "vi_sao": "'Chỉ tiêu' nghĩa là mục tiêu, định mức; ở đây cần 'từ chỉ mức tuyệt đối'. Dùng sai từ ngay ở câu định nghĩa nhóm chữ cần soát.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'chữ tuyệt đối (\"luôn\", \"không bao giờ\", \"mọi\")'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Chuyện pháp lý như cam kết trong quảng cáo hoặc hợp đồng thì hỏi bộ phận pháp chế.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy soát chữ 'số một', 'tốt nhất' trên trang giới thiệu gửi khách nhưng không nói đây cũng là rủi ro pháp lý quảng cáo phổ biến (dùng từ ngữ 'nhất', 'số một' mà không có tài liệu chứng minh), lý do mạnh nhất để soát.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: nhiều nước, kể cả Việt Nam, hạn chế quảng cáo dùng 'nhất', 'số một' khi không có bằng chứng hợp lệ; hỏi pháp chế trước khi giữ câu như vậy (tra điều luật cụ thể trước khi ghi).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì AI chỉ liệt kê được, không có khả năng viết lại văn bản",
+      "loai": "quiz",
+      "vi_sao": "Hai phương án nhiễu của câu này là điều vô lý, loại ngay (cùng với quiz[2].options[3] 'luật cấm không cho đăng'), nên câu chỉ còn hai lựa chọn thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì AI viết lại sẽ làm bài dài hơn và khó đọc hơn bản gốc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "dù chưa so sánh",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu tự nhận 'dù chưa so sánh' ngay trong câu trích, không ai viết như vậy vào bài thật, nên nó tự lộ là sai.",
+      "nguon": null,
+      "de_xuat": "Bỏ cụm 'dù chưa so sánh' để câu trông như một câu quảng cáo thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Nhờ thêm số ấn tượng thì AI sẽ bịa số.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chính bài dạy tránh khẳng định tuyệt đối lại viết 'sẽ bịa' như chắc chắn (lặp ở keyTakeaways[3] 'nó sẽ bịa'); chính xác hơn là AI dễ bịa khi không được đưa dữ liệu.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Nhờ thêm số ấn tượng mà không đưa dữ liệu thì AI rất dễ bịa số.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "| Câu gốc | Chữ gây ra | Loại |",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng markdown thiếu dòng phân cách tiêu đề nên dễ hiển thị thành chữ thô có dấu |.",
+      "nguon": null,
+      "de_xuat": "Thêm dòng '|---|---|---|' sau tiêu đề nếu khối hiển thị markdown; nếu không, viết dạng danh sách.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong question; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu quiz[4] và bước 3 của flow dạy đúng điểm tinh tế: chữ tuyệt đối không tự động sai, có bằng chứng thì giữ, và hạ giọng một câu đúng là làm yếu điều thật.",
+  "giong_van": "Câu ngắn, ví dụ quán phở dễ hiểu; thân bài mỏng với một heading nhãn nên đọc như hướng dẫn thao tác hơn là lập luận."
+}

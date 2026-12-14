@@ -1,0 +1,117 @@
+{
+  "slug": "quy-tac-chon-cong-cu-theo-viec-mot-trang",
+  "id": 2258,
+  "unit": "L107-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Tên người đã thử và số lần người đó đã dùng công cụ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: câu hỏi là 'Điều gì còn thiếu?' (không giới hạn 'quan trọng nhất'), và chính bài bắt mỗi dòng ghi mức chắc chắn 'mới thử một lần hay đã lặp lại' (sections[3].items[4], quiz[2], keyTakeaways[1]) - tức số lần đã dùng; feynman còn ghi 'Ngày và người thử dụng cụ'. Lời giải gạt đi bằng 'Tên người thử chỉ hữu ích phụ' và không nói gì về số lần. Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành thứ bài thật sự coi là thừa, ví dụ 'Giá gói và số người trong nhóm đang dùng công cụ B'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Một trang, sáu dòng: loại việc, công cụ, lý do, cách kiểm, dữ liệu được phép, ngày thử.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sáu mục ở đây là sáu CỘT (application: 'kẻ bảng 6 cột'), còn dòng là loại việc (summary.action: 'Viết một trang 5 dòng cho 5 việc'). Ghi 'sáu dòng' làm hình dạng trang mâu thuẫn ngay trong bài.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Mỗi dòng một việc, sáu cột: ...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Loại việc, công cụ đã thử, lý do chọn, cách kiểm lại và dữ liệu được phép dán",
+      "loai": "quiz",
+      "vi_sao": "Đáp án cho câu 'ít nhất những cột nào' bỏ mất ngày thử, trong khi quiz[1] dạy rằng thiếu ngày là điều còn thiếu và application/keyTakeaways có cột ngày thử. Bộ cột cũng lệch giữa các trường: list thân bài có 'mức chắc chắn', application 6 cột thì không.",
+      "nguon": null,
+      "de_xuat": "Thêm 'ngày thử' vào đáp án và thống nhất một bộ cột cho list, application, keyTakeaways, summary.formula.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một dòng tốt gồm những gì",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy viết một trang quy tắc nhưng không bao giờ cho thấy một dòng mẫu hoàn chỉnh hay một trang mẫu; chỉ có ví dụ xấu 'Soạn email: dùng công cụ A' và các mảnh trong list. Người học phải tự ghép.",
+      "nguon": null,
+      "de_xuat": "Thêm một conceptTable hoặc code text chứa hai dòng mẫu đầy đủ sáu cột (một dòng đã thử nhiều lần, một dòng 'mới thử một lần, chưa xác nhận IT').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Bước 1 - Liệt kê 5-6 loại việc và công cụ đã thử.",
+      "loai": "bien-tap",
+      "vi_sao": "Quy trình lặp ở diagram, flow sections[4], list này và application; list đứng ngay trước closing nên hai khối liệt kê liền nhau. Cả bài có một heading nhãn duy nhất.",
+      "nguon": null,
+      "de_xuat": "Bỏ list cuối, thêm heading mệnh đề như 'Một dòng không có lý do không kiểm lại được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Một câu khen công cụ B thật dài để người đọc tin",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, không phải sai lầm thật; tương tự quiz[0].options[3] 'giao diện đẹp hay xấu, số sao đánh giá'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Ảnh chụp màn hình một kết quả tốt của công cụ B'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "mỗi người tự chọn công cụ nên cùng một câu hỏi của khách nhận sáu kiểu trả lời",
+      "loai": "su-pham",
+      "vi_sao": "Quy cho việc chọn công cụ một vấn đề vốn do thiếu mẫu trả lời chung; một trang chọn công cụ không làm câu trả lời thống nhất, nên ví dụ không minh hoạ đúng giá trị của trang.",
+      "nguon": null,
+      "de_xuat": "Đổi vấn đề thành người mới mất nhiều ngày thử lại công cụ, hoặc dán dữ liệu khách vào công cụ chưa duyệt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Ghi rõ 'mới thử một lần, chưa đủ để kết luận'",
+      "loai": "quiz",
+      "vi_sao": "Đáp án 45 ký tự bên nhiễu 84 ký tự (luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn hoặc rút nhiễu dài cho cùng dải độ dài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã; dò đồ thị scenario: mọi nhánh tới ending, không vòng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Nối tốt với hai bài trước (cột 'dữ liệu được phép' trỏ về điều khoản và IT, 'mức chắc chắn' trỏ về đo lặp lại) và scenario công cụ D luyện đúng tình huống thường gặp.",
+  "giong_van": "Câu ngắn, gần gũi, nhưng bài mỏng: một heading nhãn, quy trình lặp bốn lần và không có trang mẫu, nên giống một checklist hơn một lời giải thích."
+}

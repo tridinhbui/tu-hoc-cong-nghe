@@ -1,0 +1,164 @@
+{
+  "slug": "doanh-thu-that-cua-mot-ung-dung",
+  "id": 366,
+  "unit": "L033-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Không phải chịu phí nền tảng vì doanh thu đến từ mạng quảng cáo chứ không qua kho ứng dụng",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này đúng: Apple và Google chỉ thu phí trên hàng hoá số bán qua thanh toán trong ứng dụng; tiền quảng cáo do mạng quảng cáo trả không bị kho thu hoa hồng. Câu hỏi hỏi 'khác ở điểm nào về mặt doanh thu' nên người hiểu bài bảo vệ được phương án này, và lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật, ví dụ 'Mang về nhiều hơn mỗi người dùng vì ai cũng xem quảng cáo, kể cả người không bao giờ trả tiền', hoặc giữ ý nhưng nói sai hướng (ví dụ quảng cáo bị kho thu phí cao hơn).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Quảng cáo trong ứng dụng khác gói thuê bao ở điểm nào về mặt doanh thu?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy mô hình doanh thu quảng cáo (lượt hiển thị, mức trả mỗi lượt, cần quy mô lớn); mọi chỗ nhắc 'quảng cáo' trong sections là quảng cáo để kéo người dùng, không phải quảng cáo làm nguồn thu. Kiến thức đáp án chỉ có trong chính lời giải.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn về quảng cáo như nguồn thu (làm giàu paragraph sections[2] hoặc callout sections[4]) hoặc đổi câu hỏi sang thứ thân bài đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Hai vai trò kia đều có thật, nhưng khi làm phép tính thì phải đặt họ ở cột chi trước đã.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận hai phương án nhiễu ('tài sản' vì có thể chuyển sang trả tiền, 'kênh quảng bá' vì giảm chi phí thu hút) là vai trò có thật; trong phép tính kinh tế đơn vị, lan truyền giảm chi phí có người dùng là một số hạng hợp lệ. Người hiểu bài bảo vệ được phương án 'kênh quảng bá'. 'Hai vai trò kia' cũng không nói rõ là hai phương án nào trong ba.",
+      "nguon": null,
+      "de_xuat": "Viết lại hai nhiễu thành nhầm lẫn thật trong phép tính (ví dụ 'Không tính, vì chỉ người trả tiền mới xuất hiện trong doanh thu'), và để lời giải nói vì sao từng nhiễu sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao doanh thu trên mỗi người dùng đáng theo dõi hơn tổng lượt tải?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã, dự đoán đầu ra hay tìm lỗi (chuẩn mục 5.1); năm câu đều là câu khái niệm.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu thành 'Đoạn mã này in ra gì?' dùng chính phép nhân của bài tập, với nhiễu là kết quả của lỗi bỏ bước còn hoạt động (7.000.000) hoặc quên phần còn lại sau phí (2.000.000).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[2].def",
+      "quote": "Nghịch đảo của tỷ lệ hủy. Giảm hủy một chút làm tổng thu mỗi người tăng nhiều.",
+      "loai": "ky-thuat",
+      "vi_sao": "Số tháng ở lại = 1/tỷ lệ hủy chỉ đúng khi tỷ lệ hủy không đổi theo thời gian (phân phối hình học); thực tế hủy thường cao ở tháng đầu rồi giảm. Bài nêu cơ chế nhưng không giải thích vì sao (vd. hủy 20%/tháng → trung bình 5 tháng) và không nói giới hạn của giả định.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'nếu mỗi tháng 20% người trả tiền hủy, trung bình một người ở lại 1/0,2 = 5 tháng - đúng khi tỷ lệ hủy đều; tháng đầu thường hủy nhiều hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Từ số người cài xuống tới số tiền về tài khoản có bốn lần thu hẹp",
+      "loai": "bien-tap",
+      "vi_sao": "Trong bốn bước, 'số tháng ở lại' là phép nhân làm tăng chứ không thu hẹp, và giá là thừa số thứ năm bị bỏ khỏi đếm. summary.action nói 'Nhân bốn con số' rồi liệt kê bốn thứ không có giá, application lại liệt kê năm thừa số. Người học dễ quên nhân giá.",
+      "nguon": null,
+      "de_xuat": "Nói rõ phép tính có năm thừa số (còn hoạt động, tỷ lệ trả tiền, giá, số tháng, phần còn lại) hoặc gộp giá × số tháng thành 'tổng một người trả' và giữ chữ 'bốn' nhất quán ở cả ba trường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.tinh_toan.text",
+      "quote": "doanh thu thực nhận mỗi người dùng mới hoá ra nhỏ hơn chi phí phục vụ và chi phí quảng cáo ước tính",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh cốt lõi của bài (thực nhận mỗi người so với chi phí có và phục vụ người đó) không bao giờ có con số: bài tập dừng ở 1.400.000 đồng, kịch bản không cho giá, phần giữ lại hay chi phí. Người học không tự làm được bước 'so với chi phí' mà bài nói là quyết định.",
+      "nguon": null,
+      "de_xuat": "Làm giàu kịch bản bằng số minh hoạ (giá, chi phí một lượt cài, chi phí phục vụ mỗi người) để phép tính âm hiện ra được, hoặc thêm vào exercise.explanation một dòng chia 1.400.000 cho 1.000 lượt cài để so với chi phí mỗi lượt cài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "so_nguoi_tra phải nhân cả cai, con_hoat_dong và tra_tien.",
+      "loai": "su-pham",
+      "vi_sao": "Gợi ý thứ hai đọc to đúng dòng sửa; bài tập chỉ cần chèn một biến vào một dòng nên gợi ý thành lời giải. Bài tập cũng không hỏi người học bước so sánh với chi phí.",
+      "nguon": null,
+      "de_xuat": "Để gợi ý hỏi theo kết quả ('200 người còn hoạt động, 4% trong họ là bao nhiêu?'), và cân nhắc thêm yêu cầu in thực nhận mỗi lượt cài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Phép tính này mất mười lăm phút và nó trả lời câu hỏi mà mọi chỉ số khác né tránh.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn whyItMatters ('nó trả lời câu hỏi mà mọi chỉ số khác né tránh'); ý 'hạ giá ít khi cứu được vì rào cản là quyết định trả lần đầu' cũng lặp giữa explanation và conceptTable, 'giảm hủy một chút làm tổng thu tăng nhiều' lặp giữa conceptTable và quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới (ví dụ thứ tự sửa: tỷ lệ hủy rẻ hơn tìm người mới).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn phép nhân, theo thứ tự",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; mọi phần cơ chế, bảng, callout, bài tập, biểu đồ, kịch bản nằm dưới cùng một nhãn nên heading không tạo mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi các paragraph/callout thành đoạn mở bằng cụm in đậm nêu luận điểm (chuẩn 3.1 mục 3), ví dụ '**Bước thu hẹp lớn nhất là ba mươi ngày đầu.**'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[3].en",
+      "quote": "Net take",
+      "loai": "bien-tap",
+      "vi_sao": "'Net take' không phải thuật ngữ phổ biến; thuật ngữ quen dùng là net revenue (doanh thu ròng) hoặc proceeds (cách App Store Connect gọi phần nhà phát triển nhận). Bài cũng không nêu các thuật ngữ chuẩn LTV, CAC dù quiz[4] chính là điều kiện LTV > CAC.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Net revenue' hoặc 'Proceeds', và gắn tên LTV/CAC vào chỗ bài nói tổng thu một thuê bao và chi phí có được một người.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Người trả tiền: 40' và 'Thực nhận: 7000000 đồng' - khác expectedOutput như mong muốn, starter trượt."
+    },
+    {
+      "where": "sections[5].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 200 / 8 / 1400000 đồng; 1000×0,2×0,04×5×50.000×0,7 = 1.400.000."
+    },
+    {
+      "where": "sections[6].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính tay ở biên con 5–50, thang 1–12, x 1–10: từ 0,0175 tới 21 triệu, không NaN; tại mặc định 20%/5 tháng/4% ra 1,4 triệu khớp bài tập."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Một tỷ lệ nhỏ, thường chỉ vài phần trăm hoặc thấp hơn — tỷ lệ chuyển đổi freemium sang trả phí ở phần lớn ứng dụng năm 2026 có còn ở mức vài phần trăm không, theo nguồn nào (RevenueCat, Adapty...)?",
+    "Hạ giá thường không cứu được điều này vì rào cản lớn nhất không phải mức giá mà là quyết định trả tiền lần đầu — có dữ liệu nào ủng hộ khẳng định này không?",
+    "Doanh thu quảng cáo tính trên lượt hiển thị và mức trả cho mỗi lượt thường rất nhỏ — mức eCPM điển hình năm 2026 cho ứng dụng nhỏ, đặc biệt ở Việt Nam, là bao nhiêu?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép nhân từ lượt cài tới tiền thực nhận được làm cụ thể bằng bài tập chạy được, biểu đồ kéo được và kịch bản có nhánh, cùng một bộ số minh hoạ khớp nhau.",
+  "giong_van": "Câu rõ, tự nhiên, có giọng người giải thích, nhưng bài chỉ một heading và một đoạn cơ chế nên phần lớn lập luận nằm trong bảng và lời giải quiz."
+}

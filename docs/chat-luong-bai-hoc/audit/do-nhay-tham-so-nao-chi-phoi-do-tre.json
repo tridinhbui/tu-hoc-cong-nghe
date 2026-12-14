@@ -1,0 +1,149 @@
+{
+  "slug": "do-nhay-tham-so-nao-chi-phoi-do-tre",
+  "id": 1413,
+  "unit": "L050-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lựa chọn “Vì tất cả các tham…” cũng đúng và nó nói về tương tác giữa các tham số.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận phương án nhiễu cũng đúng, trong khi câu hỏi 'Vì sao độ nhạy chỉ đúng ở lân cận điểm hiện tại?' không giới hạn - câu có hai đáp án.",
+      "nguon": null,
+      "de_xuat": "Thay phương án nhiễu bằng một ngộ nhận thật, hoặc đưa tương tác vào thân bài và hỏi riêng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba việc kia đều nên làm và đều là chuẩn bị.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Điều gì nên làm trước khi bắt đầu chỉnh tham số?' không giới hạn ('trước tiên', 'quyết định'), và lời giải tự nhận ba phương án kia đều nên làm trước - đặt mục tiêu độ trễ và lưu cấu hình hiện tại để khôi phục là điều kiện tiên quyết chuẩn.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Việc nào quyết định có nên chỉnh tham số hay không?' hoặc thay ba phương án nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao đổi nhiều tham số cùng lúc là sai?",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy đổi-một-tham-số-một-lần như phương pháp duy nhất đúng và gọi đổi nhiều cái cùng lúc là 'sai', không nói giới hạn của nó: cách này không thấy tương tác giữa các tham số, trong khi thiết kế thí nghiệm nhiều nhân tố (factorial) cố ý đổi nhiều tham số cùng lúc và tách được từng tác động. Chính quiz[1].explanation thừa nhận các tham số tương tác, và scenario chỉnh đúng hai tham số tương tác mạnh (kích thước nhóm kết nối và thời gian chờ).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'đổi nhiều cái cùng lúc mà không có thiết kế thì không quy được kết quả'; thêm một câu về giới hạn: đổi từng cái không thấy tương tác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "gần như không ảnh hưởng gì trong khoảng từ hai mươi tới năm mươi",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn trong bài: exercise đặt ket_noi = 30 (giữa khoảng 'gần như không ảnh hưởng') và cho kết quả số kết nối là tham số nhạy nhất (-6 ms); biểu đồ thì phẳng từ 15 tới giới hạn. Hai mô hình minh hoạ cho cùng tham số ở cùng giá trị nói ngược nhau.",
+      "nguon": null,
+      "de_xuat": "Đổi giá trị gốc của ket_noi trong exercise ra ngoài vùng phẳng, hoặc đổi tham số nhạy nhất sang tham số khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "Hãy tăng từng tham số 10%",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập dùng bước tương đối (+10%) để so các tham số khác đơn vị - tức là độ co giãn - nhưng thân bài không giải thích vì sao phải dùng bước tương đối, chọn bước bao lớn, hay vì sao bước quá lớn làm sai kết quả (chính scenario 'cuc_tri' nói tới).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph cơ chế: độ nhạy = độ trễ đổi / mức đổi; bước tương đối để so tham số khác đơn vị; bước nhỏ để giữ ở lân cận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Cái ít rủi ro hơn khi đặt sai",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm 'rủi ro khi đặt sai' chỉ được dạy trong closing, sau toàn bộ thân bài; câu hỏi nói 'cùng có độ nhạy cao' còn đáp án nói 'độ nhạy tương đương'.",
+      "nguon": null,
+      "de_xuat": "Đưa ý rủi ro khi đặt sai vào thân bài; viết câu hỏi 'hai tham số có độ nhạy tương đương'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì cần bằng chứng khi giải thích quyết định cấu hình cho người rà soát",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần: ghi lý do cũng phục vụ người rà soát và người mới; lời giải không nói vì sao các phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận thật, vd. 'Vì ghi lý do giúp đổi giá trị mà không cần đo lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "interactiveType",
+      "quote": "tail-risk",
+      "loai": "su-pham",
+      "vi_sao": "Bài khai widget tail-risk (p99 theo phân phối chuẩn so với Student-t), widget này hiện trên trang bài qua LessonPageClient nhưng không liên quan tới độ nhạy tham số mà bài dạy.",
+      "nguon": null,
+      "de_xuat": "Bỏ interactiveType hoặc chuyển nó sang bài về độ trễ đuôi.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một phép đo độ nhạy nói về lân cận điểm hiện tại, không nói về toàn bộ khoảng giá trị.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample chép nguyên văn sections[4] và không phải ví dụ thực tế (company: 'Độ nhạy chỉ đúng ở lân cận'); lead/subtitle/summary.keyIdea/whyItMatters lặp cùng câu; heading là nhãn ('Phép đo', 'Giới hạn của kết quả') và 'Việc phải làm trước' đứng sau phép đo.",
+      "nguon": null,
+      "de_xuat": "Kể một ca thật; chuyển mục xác định điểm nghẽn lên đầu; heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Kết quả của một lượt đo độ nhạy nên được đọc thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hay đọc một bảng độ nhạy.",
+      "nguon": null,
+      "de_xuat": "Thêm câu đưa bảng kết quả có dấu âm/dương và hỏi tham số nào nhạy nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy python3: xếp theo giá trị có dấu, ket_noi -6.0 xuống cuối - trượt như thiết kế."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput; tính tay: gốc 95, goi_db +4.5, ms_moi_goi +4.0, cpu_ms +3.0, ket_noi -6.0."
+    },
+    {
+      "where": "sections[9] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính ở x=5 và x=100 với gh=20 và gh=80: 120, 280, 100; không NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập có bẫy dấu âm buộc người học hiểu 'ảnh hưởng lớn' là theo trị tuyệt đối, và biểu đồ có thanh trượt cho thấy trực quan vì sao độ nhạy chỉ đúng ở lân cận.",
+  "giong_van": "Câu ngắn, rõ, tự nhiên; nhưng cùng ba bốn câu lặp ở sáu trường và heading là nhãn chứ không thành mạch lập luận."
+}

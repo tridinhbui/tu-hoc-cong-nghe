@@ -1,0 +1,104 @@
+{
+  "slug": "du-an-nho-bo-mau-tra-loi-cua-rieng-ban",
+  "id": 2489,
+  "unit": "L130-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Dặn rõ: chỉ sửa phần tự do, không động tới dòng KHÔNG SỬA, không điền vào chỗ trống.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là bài 'dự án nhỏ' nhưng không có một mẫu hoàn chỉnh nào (có [ ] và «KHÔNG SỬA») hay một câu lệnh mẫu gửi AI; cơ chế vì sao AI chỉnh giọng lại đổi cả điều kiện (nó viết lại mọi câu, không biết câu nào đã duyệt) chỉ được ngụ ý, và giới hạn của lời dặn (dặn không phải bảo đảm, nên chỉ gửi phần tự do cho AI hoặc so từng dòng) không được nói.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code language text chứa một mẫu hoàn chỉnh và câu lệnh gửi AI, cùng một đoạn nói vì sao lời dặn không đủ và cách so lại dòng KHÔNG SỬA; đặt sau aiLab hoặc thay một khối dài để không dịch vị trí khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba loại phần trong một mẫu",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading, và là nhãn chứ không phải mệnh đề; flow, comparison, aiLab, callout, scenario nối nhau không có heading dẫn lập luận, đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề (vd. 'Mỗi câu trong mẫu thuộc một trong ba loại, và AI chỉ được chạm vào một') và thêm heading trước comparison và trước aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung tờ đơn in sẵn ở ngân hàng",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác duy nhất của bài (tờ đơn có ô trống và khung cấm viết) nằm trong khối feynman, vốn bị gập vào 'Học sâu hơn' ở cuối trang; người học thấy định nghĩa ba loại phần mà không thấy hình ảnh dẫn vào.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh tờ đơn ngân hàng vào lead hoặc paragraph ở sections[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Đổi thành 10 ngày là cam kết mới không có thật, còn bỏ dòng thì khách không biết điều kiện để làm theo.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bỏ qua đúng phương án nhiễu đáng dạy nhất, «Chấp nhận vì một tuần cũng là 7 ngày»: không nói rằng câu AI đề nghị còn làm rơi mốc «kể từ ngày nhận hàng», và vì sao điều kiện đã duyệt phải giữ nguyên văn dù nghĩa có vẻ tương đương.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'trong vòng một tuần' mất mốc tính từ ngày nhận hàng, và một câu đã duyệt đổi chữ là phải duyệt lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].segments[0].text",
+      "quote": "Chào [TÊN KHÁCH], em gửi anh/chị báo giá theo yêu cầu hôm qua.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn không đánh dấu lỗi nhưng chứa một chi tiết ngày («hôm qua») mà theo chính bài là thứ người thật điền; task không cho thấy nguyên văn mẫu gốc nên người học áp dụng đúng luật có lý do để đánh dấu nó. Khối cho phép một đánh dấu sai nên không làm trượt, nhưng gây mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'hôm qua' hoặc đổi thành [NGÀY YÊU CẦU], hoặc ghi nguyên văn câu chào của mẫu gốc trong task.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Câu cảm ơn cuối thư vì AI không biết cảm ơn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm người học thật sự mắc (luật 3); tương tự «Vì ngoặc vuông là quy định bắt buộc của mọi hộp thư điện tử» ở quiz[4].options[3] gần như bị loại ngay, biến câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Tên sản phẩm, vì AI đã thấy trong thư khách' hoặc 'Điều kiện đổi trả, vì mỗi khách mỗi khác'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Bộ mẫu tốt: chỗ trống cho người thật, dòng cấm sửa cho điều đã duyệt.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea («Bộ mẫu tốt là bộ phân rõ chỗ người thật điền, dòng cấm sửa và phần AI được tự do.») và feynman.oneLiner; closing không thêm góc nhìn, còn dòng sau chỉ là «Bài sau: sang phần lịch họp và nhắc việc.» và bài không nối nội dung với bài 6 cùng chặng.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thành hệ quả mới, vd. 'Mẫu không ai sửa lung tung được là mẫu cả nhóm dám dùng mà không hỏi bạn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Đánh dấu dòng đó là cấm sửa, vì đó là điều kiện đã duyệt, không đổi cách diễn đạt",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài gấp hơn hai lần mọi phương án nhiễu (khoảng 80 ký tự so với 25–37) và chứa luôn lý do; chọn phương án dài nhất là đúng (luật 1 và 6).",
+      "nguon": null,
+      "de_xuat": "Rút đáp án về 'Giữ nguyên văn và đánh dấu dòng cấm sửa', viết dài nhiễu bằng chính lập luận sai của nó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab soát mẫu báo giá cho thấy đúng ba kiểu AI làm hỏng mẫu (đổi điều kiện đã duyệt, tự thêm cam kết, tự khẳng định về thuế) trong một tình huống thật.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài gần như chỉ có một heading và ý chính lặp ở năm trường nên đọc như danh sách bước hơn là lời giải thích."
+}

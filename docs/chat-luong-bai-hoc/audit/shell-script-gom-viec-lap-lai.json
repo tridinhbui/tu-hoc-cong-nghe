@@ -1,0 +1,138 @@
+{
+  "slug": "shell-script-gom-viec-lap-lai",
+  "id": 317,
+  "unit": "L028-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Điều gì nên tránh tuyệt đối trong script?",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án (không ghi mật khẩu/khoá vào script, đọc từ biến môi trường hoặc kho bí mật) không được dạy ở bất kỳ khối nào trong sections; chỉ có ở keyTakeaways và lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout \"Bẫy\" trong thân bài về bí mật trong script và cách đọc từ biến môi trường, hoặc thay câu hỏi bằng một điều thân bài đã dạy (set -u, pipefail).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].steps[2].detail",
+      "quote": "Với thao tác phá huỷ, in tên máy và đường dẫn sắp tác động rồi chờ xác nhận.",
+      "loai": "ma",
+      "vi_sao": "Flow mô tả \"vòng đời của một script sao lưu an toàn\" theo đúng script ở sections[5], nhưng script đó không in tên máy, không chờ xác nhận, và chạy find ... -exec rm -rf ngay. steps[3].detail cũng nói find chạy với \"$DICH\" trong khi find dùng /backup. Đây là kiểu lỗi chú thích tả bước mã không có (chuẩn 6.1 mục 1).",
+      "nguon": null,
+      "de_xuat": "Thêm vào script hai dòng echo \"Sẽ xoá bản cũ trên $(hostname) trong /backup\" và read -r -p \"Tiếp? [y/N] \"; hoặc sửa flow cho khớp mã.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].code",
+      "quote": "find /backup -maxdepth 1 -type d -mtime +14 -exec rm -rf {} +",
+      "loai": "ma",
+      "vi_sao": "Thiếu -mindepth 1: find gồm cả chính /backup (độ sâu 0). Đã thử trong thư mục tạm: khi thư mục gốc cũ hơn 14 ngày, find in ra cả thư mục gốc, và với rm -rf thì xoá sạch mọi bản sao lưu. Trong script này mkdir -p vừa cập nhật mtime của /backup nên may mắn không xảy ra, nhưng dòng này là dòng người học sẽ chép sang script khác.",
+      "nguon": null,
+      "de_xuat": "Dùng find /backup -mindepth 1 -maxdepth 1 -type d -mtime +14 -exec rm -rf {} + và nói vì sao trong caption.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Một dòng dừng-khi-lỗi ở đầu tệp loại bỏ hẳn nó",
+      "loai": "ky-thuat",
+      "vi_sao": "set -e có giới hạn nổi tiếng mà bài không nêu: không kích hoạt với lệnh nằm trong if/while, trong chuỗi && / ||, trong hàm được gọi từ điều kiện, hay local x=$(lệnh hỏng). Nói \"loại bỏ hẳn\" và flow \"set -e đã dừng script\" là quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn trong conceptTable hoặc callout: set -e là lưới an toàn, không thay cho việc kiểm mã trả về ở bước quan trọng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].code",
+      "quote": "IFS=$'\\n\\t'",
+      "loai": "su-pham",
+      "vi_sao": "Một trong \"ba dòng an toàn\" không được giải thích ở đâu: conceptTable chỉ nói set -e/-u/pipefail, flow bỏ qua IFS. Người học chép một dòng họ không hiểu.",
+      "nguon": null,
+      "de_xuat": "Thêm chú thích cạnh dòng IFS (tách từ chỉ theo xuống dòng và tab, không theo dấu cách) và nối với bài tập ngoặc kép.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Qua một tệp cấu hình riêng đặt cùng thư mục với script đó",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"tốt nhất\" nhưng tệp cấu hình là cách làm chuẩn khi đầu vào nhiều hoặc theo môi trường; lời giải không nói vì sao phương án này kém hơn tham số, chỉ bác bỏ phương án hỏi người dùng.",
+      "nguon": null,
+      "de_xuat": "Trong lời giải nói rõ: tệp cấu hình cố định giá trị theo máy, còn tham số cho chạy cùng script với giá trị khác ngay trên dòng lệnh/cron; hoặc đổi nhiễu thành một sai lầm thật hơn (đọc từ biến toàn cục chưa gán).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Script biến quy trình trong trí nhớ một người thành thứ cả đội đọc được và chạy lại giống nhau",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý xuất hiện ở whyItMatters, explanation (\"biến thứ chỉ tồn tại trong trí nhớ một người thành thứ cả đội đọc được\"), realWorldExample, sections[2] và closing.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một hai trường; để closing hoặc keyIdea nói về ba dòng an toàn thay vì lặp lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ngưỡng nằm ở số lần lặp",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading; phần dạy chính (ba mặc định, ngoặc kép, chạy nhầm máy) không có heading dẫn, nên heading không thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước conceptTable (\"Mặc định của shell là chạy tiếp, và đó là chỗ phải đổi\") và trước exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Hai bài cuối chặng là công cụ để làm việc với nó hằng ngày",
+      "loai": "bien-tap",
+      "vi_sao": "Chặng 12 có 10 bài (bài 10 là buổi rà soát), nên bài 8 và 9 không phải \"hai bài cuối chặng\".",
+      "nguon": null,
+      "de_xuat": "Viết \"Bài này và bài sau là công cụ...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng như mong đợi: in rm nhận 4 đối số / cp nhận 5 đối số, trượt expectedOutput."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng expectedOutput."
+    },
+    {
+      "where": "sections[5].code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng bash với /backup đổi sang thư mục tạm: nén được thư mục có dấu cách, in \"Xong: ...\"; thiếu tham số thì dừng với thông báo cách dùng, exit 1. Thử riêng dòng find: khớp cả thư mục gốc khi gốc cũ hơn 14 ngày."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập mô phỏng tách từ cho người học thấy tận mắt rm nhận bốn đối số thay vì một, đúng cái lỗi ngoặc kép bài muốn dạy.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, giữ set -e/pipefail nguyên gốc; nhưng ít heading và ý \"quy trình trong đầu một người\" lặp ở năm trường."
+}

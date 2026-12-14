@@ -1,0 +1,116 @@
+{
+  "slug": "wifi-quan-ca-phe-lam-viec-duoc-gi-khong-nen-lam-gi",
+  "id": 2728,
+  "unit": "L154-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Dùng điểm phát Wi-Fi từ điện thoại của bạn thay cho Wi-Fi quán. Nhận định nào đúng?",
+      "loai": "quiz",
+      "vi_sao": "Điểm phát Wi-Fi từ điện thoại không được nhắc ở bất kỳ khối nào trong thân bài, lead, summary hay keyTakeaways; nó chỉ xuất hiện trong câu quiz này. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào flow bước 'Chọn nơi và kênh' hoặc comparison: điểm phát từ điện thoại của mình (đặt mật khẩu mạnh) là lựa chọn thay Wi-Fi quán khi công ty cho phép.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Nhạy cảm thì về văn phòng hoặc dùng kênh công ty duyệt, như VPN do IT cấp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài đưa VPN ngang hàng với 'về văn phòng' cho việc nhạy cảm, nhưng rủi ro mà chính bài minh hoạ (realWorldExample, scenario bad_send) là bị nhìn trộm màn hình — 'Không cần tấn công mạng nào'. VPN chỉ bảo vệ đường truyền, không che màn hình. Người học có thể kết luận bật VPN rồi thì mở bảng lương ở quán là ổn — quá đơn giản hoá dẫn tới làm sai. Bài cũng không giải thích VPN làm gì.",
+      "nguon": null,
+      "de_xuat": "Tách hai rủi ro: (1) mạng dùng chung — VPN công ty giải quyết; (2) người xung quanh nhìn thấy — VPN không giúp, cần không mở tài liệu nhạy cảm trên màn hình ở nơi đông người hoặc dùng màn chống nhìn trộm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "hoặc cố thử đọc lưu lượng mạng",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không nói rằng phần lớn trang và ứng dụng ngày nay mã hoá đường truyền (HTTPS), nên người cùng mạng thường không đọc được nội dung; rủi ro mạng thực tế hơn là Wi-Fi giả cùng tên quán và trang đăng nhập giả. Thiếu điều này, bài vừa thổi phồng rủi ro 'đọc lưu lượng' vừa bỏ sót rủi ro Wi-Fi giả mà người học dễ gặp.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: người cùng mạng thấy được bạn vào trang nào hơn là đọc được nội dung; mối nguy hay gặp là mạng giả cùng tên, nên hỏi nhân viên quán đúng tên mạng và không nhập mật khẩu công việc vào trang hiện ra khi kết nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Người ngồi bàn sau liếc thấy cột số và tên đồng nghiệp trên màn hình.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp nguyên văn ở sections[7].nodes.bad_send.text; ý 'nếu lộ thì ai bị hại' lặp ở feynman.oneLiner, heading, paragraph, summary.formula, keyTakeaways[1], quiz[5] và closing[0].",
+      "nguon": null,
+      "de_xuat": "Đổi realWorldExample sang một tình huống khác (vd. kết nối nhầm Wi-Fi giả) để thêm góc nhìn; closing nói hệ quả thay vì nhắc lại câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Khóa màn hình hoặc mang máy theo là hai cách duy nhất chắc chắn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khóa màn hình chặn người xem nhưng không chặn việc lấy cả máy đi; bài không nhắc rủi ro mất máy ở quán, nên 'chắc chắn' là khẳng định quá mức.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Khóa màn hình chặn người khác xem; mang máy theo thì chặn cả việc mất máy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Quán cà phê tự động sao chép tệp của bạn về máy chủ của họ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý; cùng kiểu ở quiz[1].options[2] 'Cà phê đổ lên máy tính làm mất hết tệp đã lưu trên đám mây', quiz[5].options[3] 'Nếu việc đó làm trên máy tính thì để về văn phòng' (AGENTS.md luật 4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'Chủ quán đọc được mọi email bạn gửi qua Wi-Fi của họ' (cần HTTPS để bác), 'Mạng có mật khẩu thì người khác không xem được gì'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bạn không cần thuộc danh sách dài.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading; sau đó flow → aiLab → comparison → scenario xếp liền, không có đoạn nối giải thích cơ chế rủi ro (người lạ cùng mạng làm được gì) — cơ chế chỉ được nêu 'dùng chung với người lạ'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và paragraph 'Hai loại rủi ro: người nhìn màn hình và người cùng mạng' trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s2.choices[1].label",
+      "quote": "nhờ bạn bên cạnh giữ hộ máy",
+      "loai": "bien-tap",
+      "vi_sao": "'bạn bên cạnh' đọc như người quen, trong khi kết cục nói 'bị người lạ xem'; nên nói rõ 'người bàn bên'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'nhờ người ngồi bàn bên giữ hộ máy'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "mang-cong-ty-va-mang-khach-vi-sao-co-hai-ten",
+      "noi_dung": "Bài này coi điểm phát Wi-Fi từ điện thoại là lựa chọn thường tốt hơn; bài kia (quiz[1]) dùng điểm phát từ điện thoại công ty làm phương án sai khi tiếp khách. Khác bối cảnh, không mâu thuẫn trực tiếp."
+    }
+  ],
+  "diem_manh": "Quy tắc phân loại một câu 'nếu lộ thì ai bị hại' dễ áp dụng, được thử lại đúng chỗ ở quiz[5] với các nhiễu là tiêu chí sai có thật (độ dài việc, cần Internet).",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ gần gũi; nhưng lặp ý giữa các trường nhiều và gộp rủi ro nhìn trộm với rủi ro mạng thành một nên lời khuyên VPN bị hiểu sai chỗ."
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "slug": "o-trong-o-sai-khi-du-lieu-thieu",
+  "where": "quiz[3].explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Lỗi có thật: kiểu số không phải cách chặn đúng cho số điện thoại. MDN nói type=number không dành cho giá trị chỉ gồm chữ số mà không phải số, và khuyên dùng type=tel. Cột số trong bảng tính hay bước ép kiểu số bỏ mất số 0 đầu. Kiểu số cũng nhận giá trị sai độ dài hoặc âm. Bài 40 (on-tap-nen-tang-du-lieu) dạy rằng số điện thoại phải lưu là chuỗi vì có số 0 đầu, nên lời khuyên này đi ngược bài 40 (vi phạm rule 5). Hạ xuống Medium vì đây chỉ là một vế phụ ('hoặc thêm bước kiểm tra') trong explanation; đáp án được chấm vẫn đúng.",
+  "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/number : \"not appropriate for values that happen to only consist of numbers\"; trang khuyên dùng <input type=\"tel\">. Python int('0912345678') -> 912345678 (mất số 0 đầu). on-tap-nen-tang-du-lieu.json: 'số điện thoại là chuỗi chứ không phải số vì có số không đứng đầu'."
+ },
+ {
+  "slug": "dinh-dang-ngay-so-tien-lech-giua-hai-noi",
+  "where": "quiz[3].options[2]",
+  "verdict": "bac-bo",
+  "muc_do_dung": "Low",
+  "ly_do": "Người audit đọc sót. Thân bài có dạy số tiền, chỉ không có một đoạn paragraph riêng. Bảng feynman có hàng '05/06 hoặc 1.500', 'dấu chấm-phẩy', 'số sai gấp nghìn lần', và cách chữa là 'chốt một quy ước chung'. Segment aiLab (đoạn đúng) nói đúng cơ chế 1.500 thành 1,5, đó chính là đáp án quiz[2]. Exercise cùng explanation của nó dạy hai nghĩa của dấu chấm. Section closing (nằm trong sections) ghi 'số tiền không dấu nghìn'. keyTakeaways nói cả hai ý. Chỉ có vế 'đơn vị ở cột riêng' là mỏng: vế này nằm ở summary.formula, còn ở thân bài chỉ có phép so sánh 'Ghi rõ đơn vị bên cạnh' của feynman. Các phương án nhiễu vẫn loại được bằng nội dung đã dạy. Nhiều nhất đây là chỗ dạy mỏng mức Low, không phải lỗi High.",
+  "bang_chung": "lib/lessons-data/dinh-dang-ngay-so-tien-lech-giua-hai-noi.json: sections[1] feynman 'Thứ tự ngày-tháng hay dấu chấm-phẩy'; sections[6] aiLab 'hệ thống dùng dấu chấm thập phân có thể đọc thành 1,5'; sections[10] closing 'số tiền không dấu nghìn'."
+ },
+ {
+  "slug": "dinh-dang-ngay-so-tien-lech-giua-hai-noi",
+  "where": "sections[3] (paragraph sau heading \"Lệch mà không báo lỗi mới nguy hiểm\"); cùng ý ở quiz[0].explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Low",
+  "ly_do": "Đã chạy lại trên máy và kết quả khớp lời buộc. Chỉ strptime với khuôn rõ ràng mới báo lỗi. JS không ném lỗi mà trả về Invalid Date (NaN) một cách lặng lẽ. dateutil và pandas tự đảo thành 25/6. Vì vậy câu 'hệ thống kêu lên' khái quát quá. quiz[0].explanation viết 'báo lỗi hoặc buộc phải đọc đúng' nên đúng hơn, vì bao được trường hợp dateutil/pandas, nhưng vẫn bỏ sót trường hợp Invalid Date hoặc giữ nguyên thành chữ. Ý chính của bài (ngày 1-12 lệch mà im lặng) vẫn đúng. Câu so sánh '25/06 an toàn hơn' cũng vẫn đúng về tương đối, vì ngày bất khả thi dễ bị lộ hơn. Đây là chỗ cần nói chính xác hơn (thêm chữ 'thường'), không phải lỗi High.",
+  "bang_chung": "strptime('25/06/2026','%m/%d/%Y') -> ValueError; node new Date('25/06/2026') -> Invalid Date, getTime() NaN; dateutil.parser.parse -> 2026-06-25; pandas.to_datetime -> 2026-06-25 + UserWarning 'Parsing dates in %d/%m/%Y format when dayfirst=False'."
+ }
+]

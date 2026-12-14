@@ -1,0 +1,111 @@
+{
+  "slug": "mini-goi-chuan-bi-buoi-xem-nha-tron-ven",
+  "id": 2134,
+  "unit": "L095-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Bài sau: nói đúng về khu vực và điều nên tránh hứa.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài kế tiếp trong chặng (id 2135, Bài 16) là 'Những thông tin khách hàng không bao giờ dán vào AI', không phải bài về khu vực hay lời hứa; câu chuyển bài hứa một nội dung người học sẽ không gặp.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Bài sau: những thông tin của khách không bao giờ dán vào AI.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Font chữ và màu nền của bảng lịch cho dễ nhìn",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu (font/màu nền, độ dài tin nhắn và dấu chấm câu) không phải sai lầm người học thật sự mắc khi hỏi 'điểm nào phải tự kiểm'; chúng bị loại ngay, câu hỏi còn hai phương án (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Giờ hẹn khách đã xác nhận qua tin nhắn' hoặc 'Danh sách câu hỏi chủ nhà do AI gợi ý', những thứ người học dễ tưởng phải kiểm nhưng đã có nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Mẫu prompt ngắn hơn nhiều nên tiết kiệm được bộ nhớ điện thoại của bạn khi lưu",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu 'bộ nhớ điện thoại' và 'khoá bản quyền' không phải lý do ai thật sự nghĩ tới; câu hỏi bị đoán bằng loại trừ.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu là ngộ nhận thật, ví dụ 'Câu trả lời cũ dùng lại được nếu chỉ đổi tên khách' hoặc 'AI nhớ khách cũ nên không cần mẫu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI không biết buổi xem của bạn diễn ra thế nào để tự cập nhật.",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu nói rõ là 'chuyển hết ghi chú cho AI' - tức AI có ghi chú về buổi xem. Lý do bác bỏ trong lời giải vì thế không khớp phương án; lỗi thật của phương án là để AI tự sửa gói mà bạn không duyệt.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Đưa ghi chú cho AI gợi ý thì được, nhưng để nó tự sửa gói mà bạn không duyệt là để nó quyết thay bạn mục nào đáng giữ.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options",
+      "quote": "Thêm vào mẫu checklist vì điều này bạn học được từ buổi xem thật",
+      "loai": "quiz",
+      "vi_sao": "Đáp án 64 ký tự cạnh ba nhiễu 28-33 ký tự (luật 6); phương án dài nhất là đáp án.",
+      "nguon": null,
+      "de_xuat": "Viết dài các nhiễu bằng lý do sai lầm cụ thể của chúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Checklist: giá, đường đi làm giờ cao điểm, giờ ồn, an ninh ra vào.",
+      "loai": "bien-tap",
+      "vi_sao": "Prompt được chọn đòi 'checklist 8 mục' nhưng phản hồi mẫu chỉ có 4 mục; và 'giờ ồn' đã có sẵn trong checklist AI trả về, trong khi scenario và realWorldExample trình bày việc thêm 'giờ ồn' là bài học mới rút ra sau buổi xem.",
+      "nguon": null,
+      "de_xuat": "Cho phản hồi đủ 8 mục, và đổi mục người học tự thêm ở scenario sang một mục AI không đưa ra.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items",
+      "quote": "Ghi 4 điểm cố định tự kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "List cuối chép lại callout 'Bốn điểm cố định', keyTakeaways và application; closing 'Gói là hộp dụng cụ; phần kiểm là của bạn.' gần trùng oneLiner của feynman. List sát closing là hai khối liệt kê liền nhau.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph về cách gói tiến hoá sau một tháng; viết closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn mảnh ghép vào nhau thế nào",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói mảnh này 'đưa dữ kiện cho mảnh sau' nhưng không chỉ cụ thể dữ kiện nào chảy từ lịch sang checklist, từ ghi chú sang hồ sơ; whyItMatters nói bốn mảnh còn summary, realWorldExample và application chỉ có ba mẫu - mảnh hồ sơ không có mẫu. Chỉ một heading cho cả bài.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn chỉ ra đầu ra cụ thể của từng mẫu là đầu vào của mẫu sau, và nói rõ mảnh hồ sơ dùng mẫu nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab cho người học lắp một prompt cụ thể (thông tin, đầu ra, giới hạn) và thấy ngay phản hồi bịa khi thiếu giới hạn.",
+  "giong_van": "Ngắn gọn, tự nhiên; phép so sánh hộp dụng cụ dễ hiểu nhưng bài chủ yếu là liệt kê lại bốn bài trước, ít lập luận nối."
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "khi-tai-khoan-bi-chiem",
+  "id": 356,
+  "unit": "L032-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 3, "T6": 3},
+  "total": 75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[0].label",
+      "quote": "Giành lại email",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài này dạy thứ tự đổi mật khẩu trước rồi mới đăng xuất mọi phiên và thu hồi ứng dụng, còn bài 6 của chặng (bao-mat-tai-khoan-toi-thieu, quiz[4]) khoá đáp án 'Đăng xuất phiên đó, thu hồi quyền ứng dụng, rồi đổi mật khẩu' - hai bài liền nhau dạy hai thứ tự ngược nhau mà không bài nào nói thứ tự nào đúng hay vì sao không quan trọng.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một thứ tự giữa hai bài (thường là đổi mật khẩu rồi đăng xuất mọi phiên, để kẻ chiếm không đăng nhập lại bằng mật khẩu cũ), hoặc nói rõ ở một bài rằng hai bước này làm liền nhau và vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Đổi ngay mật khẩu mạng xã hội trên chính chiếc điện thoại đang dùng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần đúng: khi kẻ chiếm vào bằng mật khẩu dùng lại hoặc trang giả (email không bị đụng tới) và điện thoại không nhiễm, đổi ngay mật khẩu mạng xã hội là việc nhanh và đúng; câu hỏi không nói email hay máy có vấn đề. Lời giải chỉ bác được nó khi giả định email đã mất.",
+      "nguon": null,
+      "de_xuat": "Thêm vào câu hỏi một dấu hiệu email cũng bị đụng tới (ví dụ có thư báo đăng nhập lạ vào email), hoặc sửa nhiễu thành một sai lầm rõ hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Không ai muốn đọc bài này trước khi cần tới nó.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở của lead chép gần nguyên câu mở của whyItMatters (\"Không ai muốn đọc bài này trước khi cần tới nó, và đó chính là vấn đề\"); hai trường đứng cạnh nhau trên trang nên người học đọc cùng một câu hai lần.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thành trực giác của bài (kẻ chiếm cũng đang chạy đua, thứ tự quan trọng hơn tốc độ) thay vì lặp whyItMatters.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Kẻ chiếm cũng đang chạy đua",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; lead một câu, feynman (trực giác ổ khoá) nằm trong mục gập 'Học sâu hơn', nên lý do vì sao email đứng đầu và vì sao cần thiết bị sạch chỉ được giải thích ở explanation câu mở đầu, không ở thân bài. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 một callout lặp ý (sections[7] lặp lại explanation của câu mở đầu và quiz[3]) bằng paragraph có cụm in đậm giải thích cơ chế: liên kết đặt lại mật khẩu đi về email, phần mềm ghi phím trên máy nhiễm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "nhóm dễ tổn thương nhất vì họ đang rất muốn tin còn cách",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'dịch vụ khôi phục là lần tấn công thứ hai' xuất hiện ở explanation câu mở đầu, scenario nút fakeHelp, callout này, quiz[3].explanation (gần như cùng câu 'vì đang rất muốn tin còn cách cứu') và keyTakeaways[3] - năm lần, không lần nào thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ một chỗ dạy chính; ở callout thêm dấu hiệu nhận biết cụ thể (tài khoản tự xưng chuyên gia bình luận dưới bài kể bị hack, đòi phí trước, đòi mã) thay vì nhắc lại kết luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Để nền tảng hoặc IT lần ra kẻ chiếm đã vào lúc nào và làm gì",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nói 'Chụp phiên lạ, quy tắc thư, tin nhắn lạ trước khi xóa' ở flow bước 7, không nói bằng chứng dùng để làm gì; lý do chỉ có trong explanation của chính câu này.",
+      "nguon": null,
+      "de_xuat": "Làm giàu detail của sections[4].steps[6]: bằng chứng cho người xử lý biết phạm vi - tài khoản nào khác bị đụng, dữ liệu nào bị chuyển đi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Biết trước thứ tự việc cần làm là cách duy nhất chạy nhanh hơn họ.",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định tuyệt đối ('cách duy nhất'); bật xác thực hai lớp và giữ thông tin khôi phục đúng từ trước cũng là cách chạy nhanh hơn kẻ chiếm, như chính scenario cho thấy (lấy lại được nhờ số khôi phục còn đúng).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'cách chắc nhất' hoặc nói rõ điều kiện.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Việc đầu tiên kẻ chiếm làm khi vào được không phải đọc thư, mà là ở lại cho lâu",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức không báo trước: nhiều vụ chiếm tài khoản mạng xã hội đi thẳng vào nhắn lừa danh bạ hoặc đổi mật khẩu khoá chủ ngoài, không phải lúc nào cũng cài cửa sau trước. Hướng dạy (kiểm cửa sau) vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Viết 'Một việc kẻ chiếm thường làm sớm là…' thay cho 'Việc đầu tiên'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Một phiên đã đăng nhập và một ứng dụng đã được cấp quyền dùng thẻ truy cập riêng, không dùng lại mật khẩu - nên với nhiều dịch vụ, đổi mật khẩu không tự cắt chúng. — Hành vi hiện tại (2026-11) của Gmail/Outlook/Facebook khi đổi mật khẩu: có tự đăng xuất phiên và thu hồi token OAuth/mật khẩu ứng dụng không? (Google từng thu hồi token có phạm vi Gmail khi đổi mật khẩu.)"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bao-mat-tai-khoan-toi-thieu",
+      "noi_dung": "Bài 6 khoá đáp án 'Đăng xuất phiên đó, thu hồi quyền ứng dụng, rồi đổi mật khẩu'; bài này dạy đổi mật khẩu trước rồi mới đăng xuất mọi phiên và thu hồi quyền."
+    }
+  ],
+  "diem_manh": "Danh sách bảy bước có thứ tự và lý do, scenario nửa đêm cho thấy đúng cái bẫy 'đổi mật khẩu xong là yên tâm', và quiz hỏi toàn câu vì sao với nhiễu là sai lầm thật.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng trấn an hợp với người đang hoảng; điểm yếu là một ý (lần tấn công thứ hai) lặp tới năm lần và chỉ một heading."
+}

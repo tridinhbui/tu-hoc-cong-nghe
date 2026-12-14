@@ -1,0 +1,116 @@
+{
+  "slug": "mini-ke-hoach-thu-mot-thay-doi-nho-trong-hai-tuan",
+  "id": 2674,
+  "unit": "L149-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Ghi số của hai tuần trước để có cái so.",
+      "loai": "ky-thuat",
+      "vi_sao": "Kế hoạch dạy so 'hai tuần trước' với 'hai tuần thử' (trước–sau) nhưng không nói giới hạn: mọi thứ khác đổi theo thời gian (khối lượng việc, nghỉ phép, mùa vụ) đều lẫn vào chênh lệch. Chính đoạn sections[4] nhắc lại bài 'so hai nửa công bằng' và 'cùng kỳ, mùa vụ' của chặng, nhưng kế hoạch tổng kết lại bỏ qua điều đó; người học có thể kết luận nhầm từ một so sánh trước–sau.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng vào bước này hoặc callout: so trước–sau chỉ đáng tin khi hai giai đoạn giống nhau về khối lượng việc và ngày nghỉ; ghi lại những gì khác đi trong hai tuần thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s1.choices[1].label",
+      "quote": "Viết bốn dòng: đổi gì, đo số việc xong mỗi tuần, dừng sau hai tuần, người chốt là sếp trực tiếp",
+      "loai": "bien-tap",
+      "vi_sao": "Phương án 'đúng' của tình huống, cũng như realWorldExample ('khi nào dừng (hết hai tuần)'), chỉ có mốc thời gian; thiếu 'đủ bao nhiêu lượt, và hơn bao nhiêu thì đổi' mà chính flow sections[5].steps[2] bảo phải có. Bài tự mâu thuẫn về luật dừng tối thiểu.",
+      "nguon": null,
+      "de_xuat": "Thêm mức chênh để đổi vào lựa chọn đúng và vào realWorldExample, hoặc nói rõ đây là bản rút gọn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Tăng 2 việc, có thể là thay đổi nhỏ hoặc may rủi, nên thử thêm một vòng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không cho luật dừng hay mức chênh đã viết sẵn, nên 'thử thêm một vòng' là kết luận theo cảm giác — trái với bài liền trước (dung-thu-som-vi-hom-nay-ban-hang-tot), nơi chênh dưới ngưỡng đã viết thì 'nhóm giữ cách cũ' và quyết theo giấy. Người học nhận hai chỉ dẫn khác nhau cho cùng tình huống 'chênh nhỏ ở mốc'.",
+      "nguon": null,
+      "de_xuat": "Đưa mức chênh vào đề (ví dụ 'luật ghi: hơn ít nhất 3 việc thì đổi') để đáp án quyết theo luật đã viết, hoặc thống nhất với bài trước rằng chênh dưới ngưỡng thì giữ cách cũ và có thể đặt một vòng thử mới có luật mới.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn dòng của kế hoạch",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất là nhãn, không phải mệnh đề; ngay sau đó list bốn dòng và flow năm bước nói lại gần nguyên bốn dòng ấy, nên phần 'cơ chế' (vì sao chỉ đổi một thứ, vì sao chọn số trước) chỉ nằm trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (ví dụ 'Mỗi dòng chặn một cách tự lừa mình') và để mỗi dòng của list kèm một câu vì sao, thay vì lặp lại ở flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Một kế hoạch thử nhỏ gồm bốn dòng: đổi gì, đo gì, dừng khi nào, ai quyết định.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ bốn 'đổi gì, đo gì, dừng khi nào, ai quyết định' lặp gần nguyên văn ở lead, list, diagram, flow, feynman.oneLiner, comparison, keyTakeaways[0], summary.keyIdea, summary.formula, closing[0] và application.",
+      "nguon": null,
+      "de_xuat": "Giữ bộ bốn ở list; các trường sau thêm góc nhìn (ví dụ closing: kế hoạch viết trước là thứ cho phép bạn nói 'không' với kết quả mình thích).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Một mục tiêu tăng 50% mà cả nhóm đều cảm thấy hợp lý",
+      "loai": "quiz",
+      "vi_sao": "Flow của bài (sections[5].steps[2]) yêu cầu viết trước 'hơn bao nhiêu thì đổi', nên một ngưỡng thay đổi đặt trước cũng là thứ 'cần có thêm' trước khi thử; phương án chỉ sai nhờ chữ 'cảm thấy' và con số 50%. Đáp án vẫn bảo vệ được (mốc so là điều kiện cần hơn) nhưng nhiễu gần đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm không trùng với nội dung kế hoạch, ví dụ 'Số việc hoàn thành của nhóm khác cùng tầng trong hai tuần thử'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Để người đó được quyền chọn kết quả nào có lợi cho mình nhất, nhờ vậy nhóm khỏi mất công tranh cãi",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu vô lý, không ai hiểu bài chọn; cùng loại với 'Vì quy tắc của mọi công ty đều yêu cầu có người ký tên' và 'Màu sắc của bảng ghi' ở practicePrompt.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Để người quyết định được đổi con số đo nếu thấy con số ban đầu không phù hợp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3].options[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "2/18 = 0,111 → 11% đúng như ghi."
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "2/20 = 0,10 → 10% đúng như ghi, sai lầm là mẫu số."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "dung-thu-som-vi-hom-nay-ban-hang-tot",
+      "noi_dung": "Bài trước: chênh dưới mức đã viết thì giữ cách cũ và quyết theo giấy; bài này: chênh nhỏ thì 'thử thêm một vòng' mà không có ngưỡng viết sẵn (bài thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian cũng nói 'Nếu chênh nhỏ thì thử lại một lần'). Không trái hẳn, nhưng chỉ dẫn cho tình huống chênh nhỏ ở mốc chưa thống nhất."
+    }
+  ],
+  "diem_manh": "Bài tổng kết gắn được các bài trước của chặng vào một kế hoạch bốn dòng dùng được ngay, có câu tính 18→20 với nhiễu mang đúng phép tính sai.",
+  "giong_van": "Rõ, câu ngắn, ví dụ công sở gần gũi; nhưng bộ bốn dòng lặp ở hơn mười chỗ và heading là nhãn."
+}

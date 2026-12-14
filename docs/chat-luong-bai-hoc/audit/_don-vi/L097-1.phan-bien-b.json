@@ -1,0 +1,10 @@
+[
+ {
+  "slug": "mini-bao-cao-ton-kho-va-de-xuat-dat-hang",
+  "where": "sections[6].responses[0].text",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Lỗi có thật: phản hồi 'tốt' chứa mức phủ 14 và 10 ngày bán, không có trong dữ liệu đưa vào (mặt hàng, tồn, bán 30 ngày, số ngày còn bán, ngày giao) và vi phạm chính phần prompt good 'không thêm con số ngoài bảng', trong khi lời chú khẳng định 'Mọi số đều lấy từ bảng bạn đưa'. Bảng trả 3 dòng trong khi task và phản hồi thứ hai nói 5 mặt hàng. Thân bài dạy 'gạch số AI tự thêm' (flow bước 5, callout), nên mẫu sạch này dạy ngược ý chính. Tuy vậy phần buộc trái summary.commonMistake chỉ đúng một phần: commonMistake là mệnh đề kép (tự chọn số VÀ không ghi giả định), còn prompt good bắt ghi giả định từng dòng; 'đặt đủ N ngày bán' là quy tắc phủ chứ không phải số lượng tính ra. Khối aiLab là hình thành, không vào điểm, nên hạ từ High xuống Medium.",
+  "bang_chung": "Chạy python trên lib/lessons-data/mini-bao-cao-ton-kho-va-de-xuat-dat-hang.json: sections[6].type=aiLab; task='Bạn đã lọc ra 5 mặt hàng dưới 7 ngày bán...'; số dòng dữ liệu trong phản hồi = 3; các số xuất hiện = 10,14,30,4,5,6. Dữ liệu đưa vào (parts[0] good) chỉ gồm tồn, bán 30 ngày, số ngày còn bán, ngày giao; 14 và 10 không thuộc trường nào. parts[1] good: 'không thêm con số ngoài bảng'. sections[4].steps[4].detail: 'gạch số AI tự thêm'."
+ }
+]

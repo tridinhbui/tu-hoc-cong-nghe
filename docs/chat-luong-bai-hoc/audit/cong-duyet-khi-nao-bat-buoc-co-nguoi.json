@@ -1,0 +1,116 @@
+{
+  "slug": "cong-duyet-khi-nao-bat-buoc-co-nguoi",
+  "id": 2505,
+  "unit": "L132-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Cho gửi thẳng, dùng mẫu cố định và kiểm tra mẫu định kỳ",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi nói AI 'điền tên khách' vào thư; thân bài lại xếp 'Dữ liệu khách: tên, số điện thoại, ...' vào nhóm luôn có người xem (sections[6].items[2]) và flow nói một trong ba câu là 'có' thì thư dừng chờ duyệt. Theo đúng quy tắc của bài, nhiễu 'Bắt người duyệt đọc từng thư' là đáp án; người học áp dụng bài cẩn thận bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Thu hẹp định nghĩa dữ liệu khách trong list (vd. 'thông tin cá nhân ngoài tên người nhận: số giấy tờ, địa chỉ, lịch sử đơn của người khác'), hoặc đổi câu hỏi để thư không chứa dữ liệu khách.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[2]",
+      "quote": "Dữ liệu khách: tên, số điện thoại, đơn hàng, thông tin cá nhân gửi hoặc tham chiếu trong thư.",
+      "loai": "ky-thuat",
+      "vi_sao": "Định nghĩa rộng tới mức gần như mọi thư trả lời khách (đều có tên khách) phải qua cổng, đi ngược luật 'chỉ đặt cổng ở nơi rủi ro cao' của chính bài và ví dụ 'cách đổi mật khẩu vẫn gửi thẳng' trong realWorldExample.",
+      "nguon": null,
+      "de_xuat": "Nói rõ loại dữ liệu nào làm thư phải dừng và vì sao (rủi ro gửi nhầm người, lộ dữ liệu người khác).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7]",
+      "quote": "Cho đi thẳng",
+      "loai": "su-pham",
+      "vi_sao": "list (sections[6]) và comparison (sections[7]) đứng liền nhau không có đoạn nối - vi phạm luật hình dạng 1; comparison lại nói lại ba nhóm vừa liệt kê.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa hai khối giải thích tiêu chí chung (khó rút lại sau khi gửi) để comparison là hệ quả chứ không phải lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Nếu ai cũng có thể duyệt thì mỗi người nghĩ người khác đã xem",
+      "loai": "quiz",
+      "vi_sao": "Cơ chế 'trách nhiệm chung thì không ai kiểm' chỉ xuất hiện trong lời giải quiz; thân bài chỉ nói người duyệt 'có tên và có quyền' mà không giải thích vì sao phải đích danh.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào flow bước 'Người duyệt xem' hoặc một callout: khi ai cũng duyệt được, mỗi người tin người khác đã đọc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Duyệt tất cả làm người duyệt mệt và bấm đồng ý cho xong (bài 8)",
+      "loai": "su-pham",
+      "vi_sao": "Lý do không nên duyệt tất cả (người duyệt mệt, bấm đồng ý cho xong) không được dạy trong thân bài - chỉ có ở keyTakeaways - và lời giải đẩy sang bài 8.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào comparison bên 'Cho đi thẳng' hoặc callout: cổng đặt khắp nơi thì người duyệt quen bấm đồng ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Có tiền, cam kết hoặc dữ liệu khách thì đi qua người duyệt đích danh; còn lại cho đi thẳng.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ ba 'tiền, cam kết, dữ liệu khách' lặp ở diagram, flow, list, comparison, feynman, keyTakeaways, summary.formula và closing; closing[0] gần trùng formula, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho closing nói hệ quả: cổng ít mà đúng chỗ là điều kiện để người duyệt còn đọc thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "AI hầu như không biết khi nào mình sai",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: mô hình có mức tự đánh giá nhất định, chỉ là không đủ tin cậy để làm chốt chặn. Ý đúng của bài là 'tự báo không chắc' không thay được cổng.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Mức tự tin AI tự báo không đủ tin cậy để làm chốt chặn.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Đồng nghĩa rảnh nhưng không có quyền",
+      "loai": "bien-tap",
+      "vi_sao": "Lỗi chính tả: 'Đồng nghĩa' thay cho 'Đồng nghiệp'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Đồng nghiệp rảnh nhưng không có quyền'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ai-soan-nhap-nguoi-gui-di",
+      "noi_dung": "Bài 4 cùng chặng nói thư cam kết tiền và thư chứa dữ liệu cá nhân 'Người viết từ đầu, AI không soạn'; bài này cho AI soạn nháp đúng loại thư đó (hoàn 30%) và chỉ yêu cầu người duyệt đích danh."
+    }
+  ],
+  "diem_manh": "Phân biệt rõ cổng (bước chặn đầu ra) với lời dặn trong prompt hay một AI khác đọc lại, và scenario dạy đúng chuyện người duyệt phải có thẩm quyền, có người thay khi vắng.",
+  "giong_van": "Câu ngắn, ví dụ cổng bảo vệ dễ hình dung, heading mở đầu bằng một sự cố; nhưng bộ ba tiền-cam kết-dữ liệu được nhắc ở gần như mọi khối."
+}

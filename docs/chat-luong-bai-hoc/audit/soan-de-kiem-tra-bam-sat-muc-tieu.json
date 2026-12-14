@@ -1,0 +1,130 @@
+{
+  "slug": "soan-de-kiem-tra-bam-sat-muc-tieu",
+  "id": 2025,
+  "unit": "L084-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].steps[1].detail",
+      "quote": "Hàng là mục tiêu, cột là mức độ (nhớ, hiểu, vận dụng).",
+      "loai": "su-pham",
+      "vi_sao": "Ma trận là khái niệm trung tâm, nhưng bài không dạy cách phân biệt ba mức: 'nhớ' có ví dụ (định nghĩa, điền chỗ trống), 'vận dụng' có ví dụ (tình huống), còn 'hiểu' không có định nghĩa hay ví dụ nào. quiz[4], chart và application đều dựa vào mức 'hiểu'.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph hoặc một conceptTable ba dòng: mỗi mức một câu mô tả và một câu hỏi mẫu về phép nhân (vd. 'hiểu': giải thích vì sao 4 x 3 = 3 + 3 + 3 + 3).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].data[3].label",
+      "quote": "Phân tích",
+      "loai": "ky-thuat",
+      "vi_sao": "Biểu đồ thêm mức 'Phân tích' trong khi mọi chỗ khác của bài (flow, application, summary) dùng ma trận ba cột nhớ/hiểu/vận dụng; mức này không được dạy và không có trong ma trận người học được bảo kẻ.",
+      "nguon": null,
+      "de_xuat": "Bỏ cột 'Phân tích' và dồn 1 câu vào 'Vận dụng' (4/4/4), hoặc giải thích mức thứ tư.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Đề chỉ kiểm được khoảng 1/6 phần hiểu (2 trên 12) và chưa hề kiểm vận dụng",
+      "loai": "quiz",
+      "vi_sao": "Đáp án diễn đạt sai ý: 2/12 là tỉ lệ số câu ở mức hiểu, không phải đề 'kiểm được 1/6 phần hiểu'. Hai nhiễu còn lại không phải sai lầm thật: 'thiếu 2 câu để đủ 14 câu' không có căn cứ trong đề bài, và options[3] bị kéo dài bằng chi tiết thừa ('của cả lớp hôm nay').",
+      "nguon": null,
+      "de_xuat": "Đáp án: '1/6 số câu ở mức hiểu và không câu nào ở mức vận dụng'. Thay nhiễu bằng sai lầm thật, vd. 'Đề ổn vì câu hiểu khó hơn nên 2 câu đủ bù'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Đề chỉ đo trí nhớ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 17 ký tự giữa ba nhiễu 49–56 ký tự: là phương án ngắn hẳn, vi phạm luật 6 AGENTS.md và thành dấu hiệu đoán. quiz[3] và câu mở đầu cũng có đáp án đúng ngắn nhất; quiz[2].options[2] dài 122 ký tự so với 59–97.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án đủ ý: 'Đề chỉ đo việc nhớ lại, không đo được em dùng kiến thức thế nào'; rút quiz[2].options[2].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết 3 mục tiêu bằng động từ đo được.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list cuối bài lặp lại nguyên bốn bước của flow sections[6] và của diagram, không thêm gì; quy trình xuất hiện ba lần, summary.formula là lần thứ tư.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc đổi thành bảng ma trận mẫu 3 x 3 đã điền số câu — thứ bài nói tới mà chưa từng cho thấy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao đề 'ra cho có' dễ đánh lừa",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài một heading; ma trận — khái niệm chính — không có phần riêng giải thích cách kẻ và vì sao nó chặn được đề lệch, và bài không bao giờ cho thấy một ma trận đã điền. Cơ chế 'AI dồn vào câu nhớ' chỉ nêu ('dễ soạn nên AI đưa ra rất nhiều').",
+      "nguon": null,
+      "de_xuat": "Thêm heading 'Ma trận biến mục tiêu thành số câu' với một bảng mẫu 3 mục tiêu x 3 mức đã điền số, rồi một đoạn nói đọc bảng ra lỗ hổng thế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ra thêm 40 câu rồi chọn ngẫu nhiên chỉ nhân đôi vấn đề.",
+      "loai": "bien-tap",
+      "vi_sao": "Phương án nói 'ra thêm 20 câu nữa rồi chọn ngẫu nhiên trong 40 câu', lời giải lại nói 'ra thêm 40 câu'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Ra thêm 20 câu rồi chọn ngẫu nhiên'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[0].detail",
+      "quote": "Không dùng 'biết' hay 'hiểu' vì khó đo.",
+      "loai": "bien-tap",
+      "vi_sao": "Bước 1 bảo tránh động từ 'hiểu' trong mục tiêu, bước 2 lại dùng 'hiểu' làm tên cột mức độ; người học dễ thấy mâu thuẫn vì bài không nói mục tiêu (động từ hành vi) khác mức độ nhận thức thế nào.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu: 'cột mức độ là nhãn phân loại câu hỏi, còn mục tiêu phải là việc em làm được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].data",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -I check.py trong thư mục tạm: hai cột của biểu đồ đều cộng ra 12 câu (10+2+0+0, 4+4+3+1)."
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "6 x 5 = 30, 8 x 4 = 32; cả hai trong giới hạn 'số nhỏ hơn 100', không nhân số hai chữ số."
+    },
+    {
+      "where": "quiz[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "2/12 = 1/6, khớp lời giải."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Câu nhớ lại (nêu định nghĩa, điền chỗ trống) dễ soạn nên AI đưa ra rất nhiều. — khẳng định thực nghiệm về đề do LLM sinh ra, cần nguồn hoặc nói là quan sát thường gặp.",
+    "Hàng là mục tiêu, cột là mức độ (nhớ, hiểu, vận dụng). — đối chiếu tên mức độ với quy định ma trận đề hiện hành của Bộ GD&ĐT (tiểu học theo Thông tư 27/2020; THCS/THPT theo hướng dẫn ma trận, đặc tả mới nhất) ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab cho thấy ba đầu ra khác nhau theo câu lệnh, có phép tính đúng và đúng giới hạn lớp 3, và scenario câu 7 'hay nhưng ngoài ma trận' dạy đúng một quyết định khó.",
+  "giong_van": "Rõ, câu ngắn, ví dụ phép nhân lớp 3 xuyên suốt; nhưng chỉ một heading, quy trình lặp ba lần (diagram, flow, list) và mức 'hiểu' không bao giờ được định nghĩa."
+}

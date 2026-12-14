@@ -1,0 +1,124 @@
+{
+  "slug": "mini-viet-lai-ba-dong-so-trong-bao-cao-thang",
+  "id": 2664,
+  "unit": "L148-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].nodes.good.text",
+      "quote": "Giám đốc thấy mức mỗi ngày gần như không đổi và bỏ qua yêu cầu họp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tính lại số của chính kịch bản: 465 ÷ 20 = 23,25 triệu/ngày, 500 ÷ 23 ≈ 21,74 triệu/ngày, tức mức mỗi ngày TĂNG khoảng 7% — cùng độ lớn với mức giảm tổng 7%. \"Gần như không đổi\" là kết luận sai về con số, ngay ở kết thúc 'good' mà người học được thưởng.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Giám đốc thấy mức mỗi ngày thực ra tăng khoảng 7% (23,25 so với 21,7 triệu) và bỏ qua yêu cầu họp.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Dòng đầu có số gốc, đơn vị và kỳ so sánh nên kiểm được.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí (\"Dòng đầu\", \"Các dòng còn lại\"). Thứ tự phương án quiz do balanceLessonQuizzes quyết định lúc dựng; hiện đáp án tình cờ ở chỉ số 0 trong lessons-data nhưng chỉ cần dựng lại hoặc sửa một phương án là lời giải chỉ sai dòng.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Dòng có 560 triệu và 500 triệu tháng 8 có số gốc...\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Một biểu tượng mũi tên xanh cạnh con số cho nổi bật",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của câu mở đầu (mũi tên xanh, câu khen đội, chữ đậm) đều là trang trí, không phải sai lầm người viết báo cáo thật sự mắc; đáp án là phương án ngắn nhất duy nhất. Câu thành câu một lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu là thiếu sót thật: \"Chỉ cần thêm kỳ so sánh, số gốc đã ngầm hiểu\", \"Thêm nguyên nhân tăng để sếp khỏi hỏi\", \"Đổi 12% thành số tiền tăng là đủ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì người đọc thích con số dài hơn nên cần thêm chữ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa; quiz[3] cũng có \"Thêm một dấu sao để người đọc biết đây là con số quan trọng\". Đồng thời đáp án đúng là phương án dài nhất duy nhất ở quiz[1], quiz[3], quiz[5] và practicePrompt (4/7 câu chấm), quiz[3] dài hơn nhiễu dài nhất 13 ký tự.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu trang trí bằng nhầm lẫn thật (vd. \"So với cùng kỳ năm ngoái luôn đúng hơn tháng trước\"); kéo dài một nhiễu ở các câu đáp án dài nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khuôn một dòng",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài là một nhãn, không phải mệnh đề; phần dạy chỉ là một paragraph khuôn mẫu. Lý do vì sao mỗi thành phần cần (kỳ so sánh đổi kết luận theo mùa vụ, trung bình bị ngoại cỡ kéo) chỉ có trong explanation của quiz, không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm hai heading-mệnh đề kèm paragraph: \"Thiếu kỳ so sánh thì cùng con số ra hai kết luận\", \"Trung bình cần một vế kiểm chứng vì vài đơn ngoại cỡ kéo nó đi\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[1][1]",
+      "quote": "Đường, quận",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh địa chỉ ánh xạ gượng: \"đơn vị đo\" không tương ứng với \"đường, quận\", \"kỳ so sánh\" không tương ứng với \"thành phố\". Khối trực giác không giúp hiểu vì sao cần từng thành phần.",
+      "nguon": null,
+      "de_xuat": "Bỏ ánh xạ ba cột hoặc dùng ví dụ trực tiếp: cùng một dòng, thiếu từng thành phần thì người đọc hiểu sai thế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Một dòng số tốt tự đứng được: số gốc, đơn vị, kỳ so sánh.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ ba \"số gốc, đơn vị, kỳ so sánh\" lặp gần nguyên câu ở whyItMatters, explanation, feynman.oneLiner, keyTakeaways[0], closing.lines[0] và callout; realWorldExample chép lại đúng dòng 560/500 của paragraph và quiz[0].",
+      "nguon": null,
+      "de_xuat": "Cho closing và realWorldExample một góc mới (vd. dòng đầy đủ giúp người đối chiếu tìm ra chỗ sai), đổi ví dụ trong realWorldExample.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Cùng một con số cho kết luận khác khi so với kỳ khác",
+      "loai": "quiz",
+      "vi_sao": "Đáp án là phương án duy nhất không mở bằng \"Vì\", một dấu hiệu hình thức để nhận ra.",
+      "nguon": null,
+      "de_xuat": "Viết đồng dạng: \"Vì cùng một con số cho kết luận khác khi so với kỳ khác\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6].nodes.good.text",
+      "ket_qua": "lech",
+      "ghi_chu": "Bài không có khối mã; tính lại bằng python3: 465/20 = 23,25 và 500/23 ≈ 21,74, chênh +6,95% — không phải 'gần như không đổi'. Các phép tính khác khớp: 60/500 = 12%, 60/560 = 10,7%, 560/500 = 112%, 80/100 = −20%, 465/500 = −7%."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Mai dashboard sẽ hỏi bạn đã viết lại ba dòng chưa; ghi lại dòng nào khó nhất. — dashboard có thật sự nhắc lại việc của bài này vào hôm sau không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "so-sanh-thang-nay-thang-truoc-khi-so-ngay-khac-nhau",
+      "noi_dung": "Bài sau dạy chia tổng cho số ngày làm việc và coi chênh 5% mỗi ngày là đáng báo; kịch bản của bài này gọi chênh +7% mỗi ngày (465/20 so với 500/23) là 'gần như không đổi'."
+    }
+  ],
+  "diem_manh": "Bài thực hành gắn trực tiếp với báo cáo của người học, có aiLab ràng buộc 'chỉ dùng số tôi đưa' và kịch bản số ngày làm việc nối sang bài sau.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng thân bài mỏng, heading là nhãn và bộ ba ý chính lặp ở hầu hết các trường."
+}

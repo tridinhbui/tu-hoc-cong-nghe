@@ -1,0 +1,146 @@
+{
+  "slug": "goi-api-dau-tien-tu-dong-lenh-toi-ma",
+  "id": 272,
+  "unit": "L023-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Trong một tệp cấu hình riêng nằm cùng thư mục với mã nguồn của dự án",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: tệp .env đặt trong thư mục dự án và được .gitignore bỏ qua là cách làm chuẩn, và bài 292 (cau-hinh-va-quan-ly-bi-mat) dạy đúng cách đó như cách làm đúng. Người hiểu bài bảo vệ được phương án này; khối comparison ở sections[5].right cũng gọi nó là sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật, vd. 'tệp cấu hình cùng thư mục và được commit cùng mã để cả đội có sẵn'; sửa sections[5].right cho rõ cái sai là tệp bị đưa vào kho, không phải vị trí tệp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "401 là khoá, 404 là địa chỉ, 5xx là dịch vụ",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: khoá đúng nhưng thiếu quyền trả 403, tham số sai trả 400/422, và nhiều API trả 404 cho tài nguyên không có quyền. Lập luận 'chỉ còn ba nghi phạm' bỏ qua việc tham số/khuôn yêu cầu vẫn có thể sai ngay từ dòng lệnh. Cùng câu lặp ở explanation và sections[12].steps[1].detail.",
+      "nguon": null,
+      "de_xuat": "Thêm 403 và 400 vào bảng đối chiếu, và nói rõ đây là quy ước thường gặp chứ không phải luật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "thiếu signal là chờ vô hạn",
+      "loai": "ky-thuat",
+      "vi_sao": "Phóng đại: fetch của Node.js (undici) có headersTimeout/bodyTimeout mặc định 300 giây, trình duyệt cũng có giới hạn mạng riêng. Đúng hơn là 'không có thời gian chờ do bạn kiểm soát, có thể treo hàng phút'. Các chỗ khác trong bài viết 'gần như vô hạn' là cách nói đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'thiếu signal thì không có thời gian chờ do bạn đặt, có thể treo vài phút'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].solution",
+      "quote": "headers: { Authorization: \"Bearer \" + env.API_KEY",
+      "loai": "ma",
+      "vi_sao": "Đầu ra bị che bằng che(), nên viết cứng 'Bearer sk_test_ABCD1234' trong mã vẫn in đúng expectedOutput: yêu cầu 'khoá lấy từ env, không viết cứng' của đề không được kiểm. Tương tự, mọi AbortSignal (kể cả new AbortController().signal) đều qua dòng 'có thời gian chờ'.",
+      "nguon": null,
+      "de_xuat": "Gọi goiSanPham lần hai với env khác (vd. API_KEY sk_test_KHAC) và in phần đuôi khoá, hoặc in signal.reason sau khi chờ để buộc dùng AbortSignal.timeout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "tham số được mã hoá URL; tuyChon có headers (gồm x-request-id)",
+      "loai": "su-pham",
+      "vi_sao": "Mã hoá URL (encodeURIComponent) và mã theo dõi x-request-id là hai trong ba yêu cầu của bài tập nhưng thân bài không dạy cả hai; chỉ có trong đề và gợi ý. Bài tập trở thành đọc gợi ý rồi chép.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về mã hoá tham số và mã yêu cầu vào paragraph sections[9] (đứng trước khối code và bài tập), không cần khối mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "biết chắc điều đó đáng giá hơn nhiều so với vài phút tiết kiệm được",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý gần nguyên văn giữa explanation và callout sections[3]; 'năm nghi phạm' xuất hiện ở whyItMatters, explanation, sections[2], sections[12], summary.commonMistake; 'công cụ tự động quét kho công khai… vài phút' lặp ở realWorldExample, practicePrompt.explanation và sections[6].",
+      "nguon": null,
+      "de_xuat": "Viết lại câu ở vị trí sau để thêm góc nhìn mới, vd. callout nói cách áp dụng cho lần gọi thứ hai, thứ ba.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Khoá trong mã nguồn",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế không gắn với công ty hay sự cố thật nào, chỉ nhắc lại nội dung sections[6]; T3 thiếu ví dụ thật.",
+      "nguon": null,
+      "de_xuat": "Dùng một cơ chế có thật, vd. tính năng quét bí mật của nền tảng lưu mã và việc nhà cung cấp tự thu hồi khoá bị lộ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "đi trong phần đầu Authorization",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ phổ biến bị dịch đứng một mình không kèm từ gốc: 'phần đầu' (header), 'điểm truy cập' (endpoint), 'kho bí mật' (secret manager), 'nhật ký' (log). Khối sim ngay sau lại dùng 'header', nên người học gặp hai tên cho một thứ.",
+      "nguon": null,
+      "de_xuat": "Giữ 'header', 'endpoint' như chuẩn mục 6, hoặc lần đầu ghi kèm từ gốc.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].task",
+      "quote": "thêm header X-API-Key = pk_demo_5f3a9c ở tab Headers",
+      "loai": "su-pham",
+      "vi_sao": "Bài và bài tập dạy Authorization: Bearer, còn sim dùng X-API-Key mà không nói đây là hai quy ước khác nhau; người học có thể nghĩ một trong hai là sai.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu vào task sim: tên header do từng API quy định, Authorization: Bearer và X-API-Key đều phổ biến.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy node: in URL có khoá và chữ chưa mã hoá, headers {}, 'có thời gian chờ: false' - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: ba dòng khớp expectedOutput từng ký tự."
+    },
+    {
+      "where": "sections[10] code bash",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Lệnh curl -i -H gọi miền giả api.vi-du.vn cần mạng; cú pháp đúng, nhãn bash đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "thiếu signal là chờ vô hạn — fetch trong Node.js/trình duyệt hiện có thời gian chờ mặc định nào (undici headersTimeout 300 s)?",
+    "Có những công cụ tự động quét kho công khai và tìm thấy khoá trong vòng vài phút — cần nguồn cho mốc 'vài phút'."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cau-hinh-va-quan-ly-bi-mat",
+      "noi_dung": "Bài 292 dạy tạo .env trong thư mục dự án và cho .gitignore bỏ qua là cách đúng; bài 272 gọi 'tệp cấu hình riêng nằm cùng thư mục với mã nguồn' là đáp án sai."
+    }
+  ],
+  "diem_manh": "Lập luận loại trừ nghi phạm (dòng lệnh trước, giữ nguyên tham số khi sang mã) là một cơ chế gỡ lỗi thật, và bài tập fetch kiểm đúng ba lỗi thường gặp với đầu ra so được.",
+  "giong_van": "Câu ngắn, giọng nói chuyện tự nhiên, nhưng cùng vài câu khoá lặp ở năm sáu trường và thuật ngữ header/endpoint bị dịch đứng một mình."
+}

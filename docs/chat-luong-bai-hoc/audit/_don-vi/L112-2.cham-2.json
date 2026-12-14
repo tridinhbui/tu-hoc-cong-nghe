@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "ai-bia-ra-nguon-dan-nhan-biet-truoc",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Đúng hướng, không có lỗi khoá đáp án, có aiLab/scenario/practice gắn việc thật; nhưng cơ chế chỉ nêu qua phép so sánh số điện thoại, không cảnh báo AI cũng bịa được đường dẫn/DOI và công cụ có tìm web vẫn gán sai nguồn, dấu hiệu thứ ba 'tìm không ra' chính là bước kiểm (lập luận vòng), diagram ghi 'không ai nhắc' lệch thân bài. Chỉ một heading, list lặp nguyên flow rồi đứng liền closing, ý ba dấu hiệu lặp ở sáu trường; nhiều nhiễu quiz là phi lý ('tên luôn quá dài', 'luôn bị xoá khỏi dữ liệu', 'nhiều tác giả là đáng ngờ') chứ không phải sai lầm thật."
+  }
+]

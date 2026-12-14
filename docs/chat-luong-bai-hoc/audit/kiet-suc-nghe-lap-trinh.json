@@ -1,0 +1,127 @@
+{
+ "slug": "kiet-suc-nghe-lap-trinh",
+ "id": 380,
+ "unit": "L035-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 57.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "explanation",
+   "quote": "quyền tự chủ là yếu tố dự báo mạnh hơn khối lượng công việc",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định trung tâm của bài được nêu như kết luận nghiên cứu mà không dẫn nguồn. Các tổng quan quen thuộc (Lee & Ashforth 1996, Alarcon 2011; mô hình đòi hỏi-nguồn lực) cho thấy khối lượng/đòi hỏi công việc thường tương quan với kiệt quệ mạnh hơn mức kiểm soát; mức kiểm soát liên quan rõ hơn tới hoài nghi và hiệu quả. Nói 'kiểm soát mạnh hơn khối lượng' có thể sai, và cả câu mở đầu lẫn keyTakeaways[0], summary.keyIdea dựa vào nó.",
+   "nguon": null,
+   "de_xuat": "Đổi thành khẳng định có điều kiện: đòi hỏi cao cộng kiểm soát thấp là tổ hợp nguy hiểm (mô hình Karasek), số giờ thuần tuý là chỉ báo yếu; dẫn một nguồn cụ thể. Tránh so 'kiểm soát > khối lượng'.",
+   "muc_do": "High",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Người làm sáu mươi giờ vào thứ họ chọn và kiểm soát được thường ổn hơn người làm bốn mươi giờ",
+   "loai": "ky-thuat",
+   "vi_sao": "Một so sánh định lượng cụ thể (60 giờ tự chủ ổn hơn 40 giờ bị giao) được trình bày như sự thật thường gặp, không nguồn; làm việc dài giờ kéo dài vẫn là yếu tố rủi ro sức khoẻ độc lập. Người học có thể rút ra rằng làm 60 giờ là an toàn miễn là tự chọn.",
+   "nguon": null,
+   "de_xuat": "Giảm về mức có bằng chứng: 'cùng số giờ, người có quyền quyết thường chịu được tốt hơn', và nói giới hạn: số giờ rất dài vẫn có hại.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].explanation",
+   "quote": "Ba biểu hiện này thường đến theo đúng thứ tự đó",
+   "loai": "ky-thuat",
+   "vi_sao": "Ba chiều của Maslach (kiệt quệ, hoài nghi, giảm hiệu quả) là đúng, nhưng thứ tự tuần tự là một mô hình tiến trình còn tranh luận (Leiter & Maslach đề xuất kiệt quệ dẫn tới hoài nghi, còn giảm hiệu quả phát triển song song; Golembiewski đề xuất thứ tự khác). Bài (diagram, sections[4], keyTakeaways[1]) dạy thứ tự như sự thật.",
+   "nguon": null,
+   "de_xuat": "Nói rõ 'thường bắt đầu từ cạn kiệt' và ba chiều có thể song song; bỏ 'theo đúng thứ tự đó'.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].text",
+   "quote": "Mất ngủ, đau đầu và giảm năng suất là HỆ QUẢ, xuất hiện sau khi ba biểu hiện trên đã có.",
+   "loai": "ky-thuat",
+   "vi_sao": "Quá đơn giản hoá: rối loạn giấc ngủ thường đi cùng (và có thể góp phần gây) cạn kiệt chứ không chỉ đến sau; 'giảm năng suất' chồng lấn với chiều thứ ba 'cảm giác vô dụng/giảm hiệu quả'. Quiz[0] dùng câu này để loại các phương án nhiễu.",
+   "nguon": null,
+   "de_xuat": "Viết 'thường đi kèm hoặc theo sau' và tách rõ giảm hiệu quả nghề nghiệp (một chiều của kiệt sức) với giảm năng suất đo được.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].question",
+   "quote": "Vì sao lập trình viên dễ gặp kiệt sức hơn nhiều nghề khác?",
+   "loai": "quiz",
+   "vi_sao": "Tiền đề 'dễ gặp hơn nhiều nghề khác' không được bài chứng minh (y tá, bác sĩ, giáo viên mới là nhóm kinh điển có tỷ lệ cao); phương án 'ngành thay đổi nhanh phải học liên tục' được chính explanation thừa nhận 'cũng có thật', nên là nhiễu đúng một phần.",
+   "nguon": null,
+   "de_xuat": "Đổi câu hỏi thành 'Bài này chỉ ra mâu thuẫn đặc trưng nào của nghề lập trình?' và thay nhiễu học-liên-tục bằng một sai lầm rõ hơn.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[2]",
+   "quote": "Vì nó ảnh hưởng tới cả những người xung quanh trong đội chứ không chỉ riêng cá nhân",
+   "loai": "quiz",
+   "vi_sao": "Kiệt sức lây trong đội là hiện tượng có nghiên cứu (burnout contagion), nên người hiểu chủ đề có thể bảo vệ phương án này như một lý do nó 'đặc biệt nghiêm trọng'; câu hỏi không giới hạn 'theo bài này'. Đáp án đúng lại dựa vào 'hồi phục tính bằng tháng', chỉ có ở whyItMatters chứ không ở thân bài.",
+   "nguon": null,
+   "de_xuat": "Thay nhiễu bằng một hiểu lầm thật (vd. 'vì nó luôn dẫn tới nghỉ việc'), và đưa ý hồi phục tính bằng tháng vào thân bài.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Đó là lý do giảm giờ làm mà không đổi mức kiểm soát thường không giúp được bao nhiêu.",
+   "loai": "bien-tap",
+   "vi_sao": "Callout chép nguyên văn hai câu của explanation câu mở đầu; ý 'khá hơn khi nghỉ rồi về như cũ' lặp ở realWorldExample, quiz[1].explanation, comparison, keyTakeaways[2] gần như cùng câu.",
+   "nguon": null,
+   "de_xuat": "Viết lại callout để thêm cơ chế (vì sao thiếu kiểm soát làm cạn sức) thay vì lặp lời giải mở đầu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Điều ngược trực giác",
+   "loai": "su-pham",
+   "vi_sao": "Heading là nhãn ('Điều ngược trực giác', 'Ba biểu hiện, theo thứ tự', 'Vì sao nghề này dễ mắc'); tiêu đề hứa 'cơ chế' nhưng thân bài chỉ nêu kết luận, không giải thích vì sao thiếu kiểm soát dẫn tới cạn kiệt.",
+   "nguon": null,
+   "de_xuat": "Đổi heading thành mệnh đề và thêm một đoạn cơ chế (nỗ lực không đổi được kết quả → cạn kiệt → rút lui/hoài nghi).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].rows[2][1]",
+   "quote": "Sạc đầy mà vẫn nhanh hết",
+   "loai": "bien-tap",
+   "vi_sao": "Ẩn dụ pin chai trong feynman không khớp với dòng 'sạc đúng cách: tắt ứng dụng ngốn pin' - pin chai không hồi lại khi tắt ứng dụng, nên ẩn dụ vô tình gợi rằng kiệt sức là hư hỏng vĩnh viễn.",
+   "nguon": null,
+   "de_xuat": "Đổi dòng thành 'Sạc qua đêm mà sáng ra vẫn tụt nhanh vì ứng dụng nền vẫn chạy'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "Nghiên cứu về kiệt sức nghề nghiệp cho thấy quyền tự chủ là yếu tố dự báo mạnh hơn khối lượng công việc. — có tổng quan/meta-analysis nào ủng hộ so sánh này không, hay đòi hỏi/khối lượng mới là yếu tố mạnh nhất với kiệt quệ?",
+  "Ba biểu hiện này thường đến theo đúng thứ tự đó — mô hình tiến trình nào (Leiter & Maslach 1988?) ủng hộ thứ tự tuần tự, và nó còn được chấp nhận không?",
+  "Kiệt sức là rủi ro nghề nghiệp lớn nhất của công việc trí óc — có nguồn nào so sánh như vậy không?",
+  "hồi phục tính bằng tháng — thời gian hồi phục điển hình theo nghiên cứu là bao lâu?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Scenario nghỉ phép xong thứ Hai vẫn nặng gắn đúng ý chính của bài vào một tình huống người học nhận ra được, và phân biệt mệt tích tụ với thiếu kiểm soát rõ ràng.",
+ "giong_van": "Câu ngắn, tự nhiên, nhưng heading là nhãn và nhiều câu được chép lại nguyên văn giữa câu mở đầu, callout, quiz và realWorldExample."
+}

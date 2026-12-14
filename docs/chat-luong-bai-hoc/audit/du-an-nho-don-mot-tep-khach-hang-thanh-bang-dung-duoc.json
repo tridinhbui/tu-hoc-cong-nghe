@@ -1,0 +1,109 @@
+{
+  "slug": "du-an-nho-don-mot-tep-khach-hang-thanh-bang-dung-duoc",
+  "id": 2624,
+  "unit": "L144-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Xoá một dòng vì cùng tên và cùng số điện thoại",
+      "loai": "quiz",
+      "vi_sao": "Chính bài dạy tiêu chí trùng là tên + số điện thoại: list ở sections[4] chỉ đưa 'cùng tên khác số' ra xem tay, và nhánh tốt của scenario sections[8] xoá ngay '40 dòng trùng thật (cùng tên, cùng số điện thoại)'. Người học làm đúng theo thân bài sẽ bảo vệ được phương án nhiễu này, trong khi quiz khoá rằng cùng tên cùng số vẫn phải xem tay. Thân bài và quiz mâu thuẫn về tiêu chí xoá.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một tiêu chí: hoặc scenario/list nói rõ dòng cùng tên + số nhưng khác trường khác (địa chỉ) phải xem tay trước khi xoá, hoặc đổi tình huống quiz[2].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Mỗi lượt giảm hơn một nửa, đúng xu hướng",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính sai: 300 → 120 giảm 60%, nhưng 120 → 60 giảm đúng 50%, không phải 'hơn một nửa'; lượt đầu không có số ban đầu nên không tính được. Cùng con số sai lặp trong phương án nhiễu quiz[1].options[2] ('lỗi giảm hơn một nửa mỗi lượt làm'). Không đổi khoá, nhưng lời giải khẳng định một phép tính sai như sự thật.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'số lỗi giảm 60% rồi 50%: lỗi dễ hết trước, lỗi khó giảm chậm dần' — khớp luôn với caption của chart.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bốn bài trước dạy từng việc",
+      "loai": "su-pham",
+      "vi_sao": "Bốn bài trước của Chặng 61 là tên khách, ngày dạng chữ, tách địa chỉ và số lưu thành chữ; dự án này lại gồm tên, số điện thoại, ngày, trùng. Chuẩn hoá số điện thoại chưa bài nào dạy, còn địa chỉ và số-thành-chữ vừa học thì không có trong dự án — tiền đề chưa dạy xuất hiện và dự án không tổng hợp đúng chặng.",
+      "nguon": null,
+      "de_xuat": "Đổi bốn loại lỗi thành tên, ngày, địa chỉ, số lưu thành chữ (+ trùng đã chạm ở bài 1), hoặc dạy ngắn chuẩn hoá số điện thoại ngay trong bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Gửi AI yêu cầu rõ cho một loại lỗi, ghi kết quả vào cột mới, giữ nguyên số dòng.",
+      "loai": "su-pham",
+      "vi_sao": "Quy trình đưa tệp 500 khách (tên, số điện thoại, địa chỉ) cho AI xử lý mà không một câu nào nói về dữ liệu cá nhân hay về việc chỉ gửi mẫu/hình dạng cột; bài sau (tra-gia-theo-ma-hang-thay-vi-do-mat) lại dạy đúng điều ngược: không dán cả bảng khách thật. Cũng không rõ AI viết công thức hay tự sửa dữ liệu — điều bài trước (so-luong-bi-luu-thanh-chu-tim-o-tinh-tong-sai) cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: gửi AI tên cột và vài dòng mẫu đã che, xin công thức/quy tắc rồi chạy trong bảng tính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Chặng tiếp theo: tra cứu và ghép hai bảng thay vì dò bằng mắt.",
+      "loai": "bien-tap",
+      "vi_sao": "Tra cứu là bài 6 của chính Chặng 61 (tra-gia-theo-ma-hang-thay-vi-do-mat), không phải chặng tiếp theo.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bài sau: tra giá theo mã hàng thay vì dò bằng mắt.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn loại lỗi và thứ tự dọn",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; sau đó list → flow → chart → aiLab → scenario đi liền không có đoạn nối. Cơ chế duy nhất được giải thích là thứ tự dọn (tên trước vì là khoá so trùng); cách biết 'đủ sạch' và cách đếm từng loại lỗi chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần 'đếm sau mỗi lượt' và 'khi nào dừng', mỗi phần một đoạn giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì máy tính bắt buộc phải có bản ghi mới cho mỗi lần làm sạch dữ liệu",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật, cùng loại với 'Vì AI sẽ tự chạy lại các bước khi bạn không có mặt', 'Thêm 30 dòng trống vào cuối để số dòng trở lại đúng 500' và 'Phải dọn lại từ đầu vì lượt đầu tiên chưa xoá hết được lỗi nào' (số liệu đã cho thấy lượt đầu có sửa) — bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Để lần sau chỉ cần chạy lại kết quả cuối' hay 'Vì sửa trên cột gốc thì không cần ghi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Bạn thấy 40 dòng trùng thật (cùng tên, cùng số điện thoại) và 20 dòng là hai người cùng tên.",
+      "loai": "bien-tap",
+      "vi_sao": "Không rõ 40 dòng là 40 bản thừa hay 20 cặp; nếu là cặp trong chính 60 dòng thì xoá cả 40 làm mất 20 khách — đúng lỗi nhánh xấu đang cảnh báo. Con số 460 chỉ đúng nếu bản gốc của 40 dòng nằm ngoài nhóm 60.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ '40 dòng là bản lặp của khách đã có ở dòng khác'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[6] chart.series[0].expr", "ket_qua": "khop", "ghi_chu": "Tính start*(1-rate)^x với giá trị mặc định 400, 0.6: 400, 160, 64, 25.6, 10.2, 4.1, 1.6 — hữu hạn ở mọi đầu thanh trượt; caption nói đúng là giả định tỷ lệ không đổi."},
+    {"where": "quiz[1].explanation", "ket_qua": "lech", "ghi_chu": "120/300 = 0,4 (giảm 60%), 60/120 = 0,5 (giảm đúng 50%), không phải 'hơn một nửa mỗi lượt'."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "tra-gia-theo-ma-hang-thay-vi-do-mat", "noi_dung": "Bài 6 dạy không dán cả bảng khách thật cho AI, chỉ gửi tên cột và vài dòng mẫu; bài này cho AI dọn trực tiếp tệp 500 khách mà không nhắc dữ liệu cá nhân."}
+  ],
+  "diem_manh": "Biến dọn dữ liệu thành quy trình đếm được: đếm lỗi sau mỗi lượt, mỗi dòng bị bỏ phải có lý do, và tiêu chí dừng gắn với việc sắp dùng bảng — scenario cho thấy rõ giá của xoá vội.",
+  "giong_van": "Rõ ràng, ví dụ dọn nhà hợp ý; nhưng thân bài chủ yếu là chuỗi khối nối nhau với một heading, và phần dự án không khớp những gì bốn bài trước thực sự dạy."
+}

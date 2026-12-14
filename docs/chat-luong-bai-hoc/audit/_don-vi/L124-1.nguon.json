@@ -1,0 +1,36 @@
+{
+  "unit": "L124-1",
+  "claims": [
+    {
+      "slug": "kich-hoat-la-cai-gi-xay-ra-truoc",
+      "where": "keyTakeaways[1] (cùng ý: sections[5].left.text)",
+      "quote": "Kích hoạt theo sự kiện: phản hồi ngay khi sự việc về.",
+      "claim": "Kích hoạt 'khi có thư mới/dòng mới' trên Zapier/Make/Power Automate chạy ngay khi sự việc về (webhook tức thời hay hỏi định kỳ, chu kỳ theo gói?)",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.zapier.com/hc/en-us/articles/8496244568589-Types-of-triggers-in-Zaps", "trich": "Zapier \"periodically asks your app for data\" (polling); instant triggers dùng webhook"},
+        {"url": "https://zapier.com/pricing", "trich": "Polling: Free 15 min; Professional 2 min; Team 1 min"},
+        {"url": "https://help.make.com/schedule-a-scenario", "trich": "The minimum length of the interval depends on your plan"},
+        {"url": "https://learn.microsoft.com/en-us/power-automate/limits-and-config", "trich": "Minimum recurrence interval | 60 seconds"}
+      ],
+      "de_xuat": "Giữ ý chính nhưng thêm một câu: 'ngay' nghĩa là tức thì nếu công cụ có kích hoạt tức thì (webhook), còn nhiều kích hoạt kiểu 'khi có thư mới' thực ra hỏi định kỳ, nên có thể trễ vài phút đến 15 phút tuỳ gói (Zapier miễn phí 15 phút). Phần realWorldExample và sections[4] đã viết 'trong vài phút' là khớp.",
+      "ghi_chu": "Đúng ở mức khái niệm, nhưng giản lược. Hai cơ chế cùng tồn tại: kích hoạt tức thì (webhook, chạy ngay) và kích hoạt hỏi định kỳ (polling). Zapier ghi chu kỳ hỏi Free 15 phút, Professional 2 phút, Team/Enterprise 1 phút. Make: tài liệu chỉ nói khoảng tối thiểu tuỳ gói, không mở được bảng so sánh nên con số theo gói của Make chưa xác minh. Power Automate: trang limits (cập nhật 2026-11-10) chỉ cho thấy khoảng lặp tối thiểu 60 giây, không xác minh được chu kỳ hỏi theo gói. Hết lượt WebSearch giữa chừng; các nguồn trên mở trực tiếp bằng WebFetch."
+    },
+    {
+      "slug": "kich-hoat-la-cai-gi-xay-ra-truoc",
+      "where": "sections[6].segments[4].text",
+      "quote": "Luồng xử lý đơn thứ 5 000 theo đúng quy tắc như đơn thứ nhất vì luồng không bị mệt.",
+      "claim": "Luồng xử lý được đơn thứ 5 000 như đơn thứ nhất (hạn mức lượt chạy mỗi tháng của gói miễn phí/gói thấp ở 2026-11?)",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://zapier.com/pricing", "trich": "Free: \"100 tasks/mo\"; Professional từ 750 tasks/mo"},
+        {"url": "https://www.make.com/en/pricing", "trich": "If you are on the Free plan, you have 1000 credits per month"},
+        {"url": "https://learn.microsoft.com/en-us/power-automate/limits-and-config", "trich": "requests per 24 hours | 10,000 for Low"}
+      ],
+      "de_xuat": "Câu nói về tính nhất quán, không nói về gói, nên không sai. Nên thêm một vế ngắn: 'miễn là gói bạn dùng còn lượt chạy' — vì gói miễn phí Zapier chỉ có 100 task/tháng (mỗi đơn tốn ít nhất 1 task), Make miễn phí 1 000 credit/tháng, nên 5 000 đơn/tháng sẽ dừng giữa chừng trên gói miễn phí.",
+      "ghi_chu": "Hạn mức đo được ở 2026-11: Zapier Free 100 task/tháng, Professional bậc thấp nhất 750 task/tháng; Make Free 1 000 credit/tháng (gói Core không đọc được con số); Power Automate hồ sơ Low (Free, gói Microsoft 365) khoảng 10 000 Power Platform request/24 giờ (xấp xỉ, không bảo đảm) và Apply to each tối đa 5 000 phần tử. Ý 'không bị mệt' đúng; rủi ro chỉ là người học tưởng gói miễn phí chạy được 5 000 đơn."
+    }
+  ]
+}

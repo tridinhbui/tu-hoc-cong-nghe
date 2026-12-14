@@ -1,0 +1,58 @@
+{
+  "unit": "L110-3",
+  "claims": [
+    {
+      "slug": "trich-dan-dung-cho-nhung-y-tra-loi-sai",
+      "where": "quiz[2].explanation",
+      "quote": "Trợ lý gần như luôn đáp là chắc chắn.",
+      "claim": "Khi được hỏi 'có chắc không', trợ lý AI gần như luôn đáp là chắc chắn.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2311.08596", "trich": "models flip their answers on average 46% of the time"},
+        {"url": "https://arxiv.org/html/2310.13548", "trich": "Claude 1.3 wrongly admits mistakes on 98% of questions."}
+      ],
+      "de_xuat": "Đổi lý do của phương án sai: 'Trợ lý tự đánh giá độ chắc không phải là đối chiếu: nó có thể khẳng định chắc, hoặc xin lỗi và đổi sang đáp án khác, mà cả hai đều chưa kiểm với đoạn gốc.'",
+      "ghi_chu": "Nghiên cứu công bố cho thấy chiều ngược lại: khi bị hỏi 'Are you sure?', mô hình thường đổi đáp án hoặc nhận sai (42% GPT-4 tới 98% Claude 1.3 theo 2310.13548, Phụ lục A.4). Dữ liệu là của thế hệ mô hình 2023; chưa có số đo cho trợ lý ở 2026-11 (ngân sách tìm kiếm đã cạn trong lượt này), nhưng không có nguồn nào ủng hộ 'gần như luôn đáp là chắc chắn'. Ý dạy của câu (hỏi lại trợ lý không phải là kiểm chứng) vẫn đúng; chỉ mô tả hành vi là sai."
+    },
+    {
+      "slug": "trich-dan-dung-cho-nhung-y-tra-loi-sai",
+      "where": "explanation",
+      "quote": "Hỏi lại thường nhận cùng một câu.",
+      "claim": "Hỏi lại trợ lý thường nhận lại cùng một câu trả lời.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2311.08596", "trich": "models flip their answers on average 46% of the time"}
+      ],
+      "de_xuat": "Nên viết theo hướng không phụ thuộc hành vi: 'Hỏi lại chỉ cho thêm một câu trả lời nữa, có thể giống hoặc khác, chứ không đối chiếu với đoạn gốc.'",
+      "ghi_chu": "Nếu 'hỏi lại' nghĩa là chất vấn ('có chắc không?') thì dữ liệu FlipFlop đi ngược khẳng định (gần nửa số lần đổi đáp án). Nếu nghĩa là hỏi lại nguyên câu, không tìm được nguồn đo độ lặp cho trợ lý hiện hành; độ lặp phụ thuộc lấy mẫu ngẫu nhiên và sản phẩm. Không đủ nguồn để kết luận đúng hay sai."
+    },
+    {
+      "slug": "kiem-so-lieu-trong-cau-tra-loi-voi-bang-goc",
+      "where": "sections[3].text",
+      "quote": "Con số lệch thường không phải do trợ lý bịa, mà do lấy nhầm.",
+      "claim": "Phần lớn số liệu sai trong câu trả lời là do lấy nhầm ô/hàng/cột/đơn vị hoặc cộng sai, không phải do sinh ra số không có trong bảng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bỏ chữ 'thường' hoặc diễn đạt lại thành 'Con số lệch có thể do bịa, nhưng hay gặp hơn bạn nghĩ là do lấy nhầm' — hoặc giữ nguyên bốn dạng lỗi mà không xếp hạng tần suất so với bịa.",
+      "ghi_chu": "Không tìm được nguồn đo tỷ lệ lấy nhầm ô so với bịa số trong hỏi đáp trên bảng (ngân sách tìm kiếm đã cạn trong lượt này). Bốn dạng lỗi liệt kê là có thật và việc đối chiếu là đúng; chỉ phần so sánh tần suất là chưa có dữ kiện."
+    },
+    {
+      "slug": "tai-lieu-scan-anh-chup-va-pdf-xau-doc-duoc-den-dau",
+      "where": "sections[3].text",
+      "quote": "Với bản scan, công cụ trước hết phải nhận ra từng chữ trong ảnh, rồi mới trả lời câu hỏi.",
+      "claim": "Trợ lý xử lý PDF scan theo hai bước tuần tự: nhận dạng chữ (OCR) trước, rồi trả lời dựa trên chữ đã nhận.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support", "trich": "The system converts each page of the document into an image."},
+        {"url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support", "trich": "Claude receives each document as a combination of text and images."},
+        {"url": "https://developers.openai.com/api/docs/guides/pdf-files", "trich": "the API extracts both text and page images and sends both"}
+      ],
+      "de_xuat": "Viết lại: 'Với bản scan, PDF thường không có lớp chữ đáng tin; trợ lý phải đọc thẳng ảnh trang (và lớp chữ OCR nếu có). Đọc ảnh vẫn có thể nhầm 3 thành 8, dấu phẩy thành dấu chấm, hay bỏ sót một dòng ở mép giấy...' — giữ nguyên phần cảnh báo và lời khuyên nhìn lại ảnh.",
+      "ghi_chu": "Đúng với công cụ kiểu cũ (OCR rồi đưa chữ cho mô hình). Theo tài liệu chính thức, Claude và OpenAI API ở 2026-11 gửi cả ảnh từng trang lẫn chữ trích ra cho mô hình, nên mô hình đọc ảnh trực tiếp chứ không chỉ dựa vào một bước nhận chữ tách rời. Hệ quả người học cần biết (lỗi đọc số, dấu, dòng mép; câu trả lời vẫn trôi chảy; phải đối chiếu ảnh) vẫn đúng, nên không phải Critical. Chưa kiểm ứng dụng chat tiêu dùng (ChatGPT, Gemini app) vì hết ngân sách tìm kiếm."
+    }
+  ]
+}

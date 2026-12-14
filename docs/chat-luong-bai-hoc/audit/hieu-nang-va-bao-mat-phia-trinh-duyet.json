@@ -1,0 +1,127 @@
+{
+  "slug": "hieu-nang-va-bao-mat-phia-trinh-duyet",
+  "id": 236,
+  "unit": "L018-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 48.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "openingOptions[0]",
+      "quote": "Trình duyệt phải tính lại bố cục sau mỗi lần chèn, nên tổng chi phí rất lớn",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án khoá của câu mở đầu là sai: trình duyệt đánh dấu bố cục 'bẩn' và tính lại một lần ở khung hình kế tiếp, trừ khi mã ĐỌC một thuộc tính phụ thuộc bố cục. Chèn 1.000 phần tử trong vòng lặp không đọc gì chỉ gây một lượt tính bố cục. Chính bài tự mâu thuẫn: sections[2] nói 'Nó vốn gom nhiều thay đổi lại rồi làm một lượt', và mô hình trong bài tập sections[11] chỉ tính lại khi đọc. Cùng khẳng định sai ở sections[3].left.text, explanation, keyTakeaways[0], summary.commonMistake; câu 'chênh lệch đo được rất rõ' khiến người học làm application.message sẽ đo được chênh lệch nhỏ và hoang mang.",
+      "nguon": null,
+      "de_xuat": "Đổi câu mở đầu thành vòng lặp chèn rồi đọc offsetHeight sau mỗi lần chèn (đó mới là một nghìn lượt), hoặc nói đúng: chèn từng cái tốn chi phí DOM nhỏ, còn đọc xen kẽ ghi mới gây tính lại liên tục.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].left.text",
+      "quote": "Một nghìn dòng chèn riêng lẻ là một nghìn lượt tính lại bố cục.",
+      "loai": "ky-thuat",
+      "vi_sao": "Như trên: chèn mà không đọc bố cục không gây tính lại mỗi lần; mâu thuẫn với sections[2] và với flow sections[12] (chỉ cặp ghi-rồi-đọc mới gây tính lại).",
+      "nguon": null,
+      "de_xuat": "Đổi so sánh thành 'Ghi rồi đọc xen kẽ' với 'Đọc hết rồi ghi hết' - đúng cơ chế bài tập dạy.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "hiện tượng này có tên riêng trong nghề",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải nhắc có tên nhưng không nói tên (layout thrashing / forced synchronous layout). Cả bài cũng không nêu thuật ngữ Anh debounce, throttle, XSS, CSP, reflow - chỉ dùng 'kỹ thuật giới hạn tần suất', 'chính sách bảo mật nội dung', 'tấn công chèn mã', khiến người học không tra được tài liệu; 'giới hạn tần suất' còn trùng nghĩa với rate limiting của bài 275.",
+      "nguon": null,
+      "de_xuat": "Ghi thuật ngữ gốc trong ngoặc ở lần đầu: layout thrashing, debounce/throttle, XSS, Content Security Policy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Cùng nhóm với nó là kỹ thuật giới hạn tần suất.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nêu vấn đề (sự kiện bắn nhiều lần), không giải thích cơ chế debounce/throttle; cơ chế 'chờ người dùng ngừng gõ' chỉ có trong lời giải quiz[1], nhãn scenario và practicePrompt - mà practicePrompt hỏi đúng cơ chế đó.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn hoặc khối mã debounce ngắn (clearTimeout/setTimeout) với chú thích vì sao nó cắt số lần gọi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Chặn bằng cách luôn ghi dưới dạng chữ thuần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế XSS và CSP chỉ được nêu tên, không giải thích: không có ví dụ chuỗi gây chèn mã trong thân bài (chỉ có trong scenario), không nói vì sao textContent an toàn còn innerHTML thì không, CSP chặn mã nội tuyến thế nào.",
+      "nguon": null,
+      "de_xuat": "Thêm khối mã nhỏ so sánh innerHTML với textContent trên chuỗi <img src=x onerror=...>.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].code",
+      "quote": "for (const o of cacO) {",
+      "loai": "ma",
+      "vi_sao": "Khối mã không chạy được độc lập (cacO không định nghĩa, cần DOM) và không nêu đầu ra hay số lượt tính lại; caption tả lại mã thay vì nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Ghi trong caption kết quả đo (ví dụ số lượt Layout trong tab Performance) hoặc trỏ sang bài tập mô hình ngay dưới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Kỹ thuật giới hạn tần suất gọi hàm dùng cho việc gì?",
+      "loai": "quiz",
+      "vi_sao": "Quiz chủ yếu hỏi 'dùng cho việc gì', 'giúp gì'; không câu nào đọc mã hay dự đoán số lượt tính lại dù bài có khối mã đọc-ghi rất hợp để hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: 'Vòng lặp nào dưới đây gây tính lại bố cục mỗi lượt?' với mã trong rào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Bảo mật: ba mối lo chính",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading cho hai chủ đề lớn, đều là nhãn; nửa bảo mật là một list rồi hai paragraph nêu tên kỹ thuật, không thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Tách heading theo mệnh đề, ví dụ 'Đọc xen kẽ ghi mới là thứ làm trang đơ', 'Mọi chuỗi người dùng nhập đều có thể là mã'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Cần DOM; node --check đạt, chạy với phần tử giả có offsetHeight thì không lỗi."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt: 'Số lần tính lại: 5'."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput, 1 lần tính lại."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập mô hình hoá tính lại bố cục bằng getter/setter và flow năm bước cho thấy đúng cơ chế đọc-xen-kẽ-ghi.",
+  "giong_van": "Câu gọn và dễ đọc, nhưng né hết thuật ngữ Anh phổ biến (debounce, XSS, CSP, layout thrashing) và nửa bảo mật đọc như danh sách tên kỹ thuật."
+}

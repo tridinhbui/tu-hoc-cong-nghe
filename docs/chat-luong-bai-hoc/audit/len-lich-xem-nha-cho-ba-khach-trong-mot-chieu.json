@@ -1,0 +1,135 @@
+{
+  "slug": "len-lich-xem-nha-cho-ba-khach-trong-mot-chieu",
+  "id": 2130,
+  "unit": "L095-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "số phút di chuyển là con số nó ước lượng chung chung chứ không thấy đường bạn sẽ đi lúc đó",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định tuyệt đối: trợ lý AI có nối bản đồ (vd. Gemini với Google Maps) tính được thời gian theo giờ khởi hành và mật độ xe dự báo. Bài không nêu điều kiện (chatbot thường, không công cụ bản đồ) nên quiz[0] và quiz[1] coi 'tính từ bản đồ' là lý do sai trong mọi trường hợp. Lời khuyên tự kiểm vẫn đúng vì bản đồ không tính đỗ xe, thang máy, buổi kéo dài.",
+      "nguon": null,
+      "de_xuat": "Nêu điều kiện: 'nếu công cụ không tra bản đồ theo giờ khởi hành'; và chuyển lý do chính sang phần bản đồ nào cũng không tính (đỗ xe, lên nhà, khách hỏi thêm).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "tin AI vì nó tính từ bản đồ là bỏ qua giờ đông xe",
+      "loai": "ky-thuat",
+      "vi_sao": "Bản đồ có chọn giờ khởi hành đã tính giờ đông xe theo dữ liệu lịch sử; lời giải biến một trường hợp (AI đoán không có dữ liệu) thành quy luật.",
+      "nguon": null,
+      "de_xuat": "Viết: 'dù tính từ bản đồ, con số đó vẫn chưa gồm đỗ xe, lên nhà và thời gian buổi trước kéo dài'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "khách C có thể xem căn 1 cùng lúc với khách A nếu đẩy lên đầu chiều",
+      "loai": "bien-tap",
+      "vi_sao": "Nút sau xếp A 14h và C 14h45, tức là nối tiếp chứ không 'cùng lúc'. Ngoài ra tình huống dời B từ 14h30 sang 16h và C từ 15h30 sang 14h45 mà không kiểm giờ rảnh của khách, trong khi bước 1 của bài lấy giờ rảnh của khách làm ràng buộc; nhánh 'good' chỉ hỏi chủ nhà.",
+      "nguon": null,
+      "de_xuat": "Đổi 'cùng lúc' thành 'ngay sau'; thêm việc hỏi lại B và C giờ mới trước khi chốt, hoặc nêu rằng giờ mới nằm trong khung rảnh họ đã báo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[0].expr",
+      "quote": "base * (1 + peak * max(0, 1 - abs(x - 17.5) / 2))",
+      "loai": "su-pham",
+      "vi_sao": "Đã tính: đường phẳng ở 20 phút từ 14h đến 15h30, 25 phút lúc 16h, đỉnh 40 phút lúc 17h30. Mọi buổi trong bài nằm 14h–16h30, nên biểu đồ nói khung giờ của bài gần như không bị kẹt, trong khi tình huống nói chặng sang căn 2 lúc 14h25 'mất gần 40 phút'. Hình không minh hoạ đúng tình huống bài dạy.",
+      "nguon": null,
+      "de_xuat": "Dời đỉnh hoặc mở rộng vùng tăng sang đầu chiều thứ Bảy, hoặc đổi caption để nói rõ biểu đồ là về buổi muộn và nối nó với một buổi 17h trong tình huống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Quãng đường thật dài hơn 30 phút nhiều",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án trần 38 ký tự cạnh ba nhiễu 64–71 ký tự kèm lý do; lệch dải ±20% (AGENTS.md luật 6), loại được bằng độ dài. Câu còn trộn quãng đường với thời gian, và bỏ qua rằng 30 phút giữa hai giờ bắt đầu còn phải chứa cả buổi xem.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án thành mệnh đề đủ ý cùng dải độ dài, vd. 'Ba mươi phút phải chứa cả buổi xem lẫn chặng đường hai đầu thành phố'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Buổi xa hơn cần đẩy lên đầu chiều vì khách ở xa thường kiên nhẫn hơn",
+      "loai": "quiz",
+      "vi_sao": "Vế đầu chính là lời khuyên của bài ở realWorldExample ('xếp buổi xa nhất vào giờ đường còn vắng'); chỉ lý do là sai. Hai nhiễu còn lại ('gộp hai khách', 'khách xa kiên nhẫn') không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu là sai lầm thật, vd. 'Chỉ cần thêm 10 phút đệm cố định là đủ cho mọi chặng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Bước 3 - Tự cộng thời gian thật cho từng chặng và khoảng đệm.",
+      "loai": "su-pham",
+      "vi_sao": "Kỹ năng cốt lõi của bài là tự ước thời gian chặng, nhưng bài không chỉ cách ước (mở ứng dụng bản đồ chọn giờ khởi hành, cộng đỗ xe/thang máy, dùng chênh lệch lần trước). Người học được bảo 'tự ước' mà không có quy trình.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau heading: cách ước một chặng bằng ứng dụng bản đồ ở giờ khởi hành thật cộng các khoản đệm trong summary.formula, có một ví dụ số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao ba buổi liền nhau dễ đổ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; sau nó là chart → list → callout → comparison → scenario không có đoạn nối, nên không đọc ra được dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm 2–3 heading dạng mệnh đề, vd. 'AI đoán đúng thứ tự, đoán sai số phút', 'Đệm phải theo giờ đi, không cố định'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "AI xếp thứ tự; bạn giữ quãng đường và khoảng đệm.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea, keyTakeaways[0] và feynman.oneLiner; closing không thêm góc nhìn, dòng còn lại chỉ là 'Bài sau: ...'.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm một hệ quả, vd. vì sao một buổi trễ lan sang hai buổi sau, và nối bài sau bằng nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy qua lib/lesson-blocks/expr.js với base=20, peak=1: 14h→20, 16h→25, 17h→35, 17h30→40, 20h→20; không NaN."
+    },
+    {
+      "where": "sections[4], sections[8]",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock trả [] cho chart và scenario."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "số phút di chuyển là con số nó ước lượng chung chung chứ không thấy đường bạn sẽ đi lúc đó — ở 2026-11, các trợ lý AI phổ biến (Gemini có Google Maps, ChatGPT/Copilot có công cụ bản đồ) có tính thời gian di chuyển theo giờ khởi hành và dự báo kẹt xe không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống ba khách hai căn có nhánh sai gắn với hệ quả thật (khách bỏ đi, huỷ hẹn sát giờ) và dạy đúng thứ tự xác nhận chủ nhà trước khi gửi khách.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, gần nghề môi giới; nhưng chỉ một heading nên đọc như chuỗi khối và ý 'AI xếp thứ tự, bạn giữ quãng đường' lặp ở bốn trường."
+}

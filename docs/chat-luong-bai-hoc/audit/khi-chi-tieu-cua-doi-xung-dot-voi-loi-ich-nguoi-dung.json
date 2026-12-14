@@ -1,0 +1,160 @@
+{
+  "slug": "khi-chi-tieu-cua-doi-xung-dot-voi-loi-ich-nguoi-dung",
+  "id": 1248,
+  "unit": "L051-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba điều kiện kia đều cần và đều là kỹ thuật.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều là điều kiện cần, trong khi câu hỏi \"Điều kiện nào làm chỉ số đối trọng có tác dụng?\" không giới hạn: người hiểu bài chọn \"được đo chính xác và cập nhật thường xuyên\" vẫn bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Điều kiện nào bài nói là quyết định, mà thiếu nó cặp chỉ số quay về hai chỉ tiêu độc lập?\" hoặc thay nhiễu bằng điều kiện sai thật (vd. \"đối trọng do một đội khác giữ để khách quan\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Lựa chọn “Vì vấn đề nằm…” gần đúng",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận nhiễu \"vấn đề nằm ở quy trình chứ không nằm ở năng lực cá nhân\" gần đúng; thân bài gọi đó là \"cấu trúc khuyến khích\", và người hiểu bài bảo vệ được nhiễu này như cùng một ý.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành sai lầm rõ (vd. \"Vì người mới chưa đủ kinh nghiệm để thấy hại cho người dùng\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Kỹ sư trong đội có thể làm gì khi thấy chỉ tiêu đang xung đột với người dùng?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"có thể làm gì\" không giới hạn, nên \"Nêu vấn đề với người quản lý và đề nghị xem lại chỉ tiêu\" và \"Ghi lại lo ngại\" đều là việc kỹ sư có thể và nên làm. Tiêu chí \"hiệu quả nhất\" chỉ có ở closing.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Cách can thiệp nào bài cho là hiệu quả nhất…\" và dạy ý này trong thân bài (hiện chỉ ở closing và nút tuchoi của scenario nằm trong mục gập).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[3].label",
+      "quote": "Và đối trọng phải được đo bởi cùng một người bị đo",
+      "loai": "ky-thuat",
+      "vi_sao": "Thân bài nói CÙNG MỘT NGƯỜI CHỊU TRÁCH NHIỆM cho cả hai con số, không phải người bị đo tự đo đối trọng. Để người bị đo tự đo chỉ số kiểm tra họ là mở đường làm đẹp số. practicePrompt.options[0] lặp lỗi (\"đo bởi cùng đội đó\") trong khi chính lời giải của nó nói đối trọng \"đo tự động, không né được\".",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Và cùng một người chịu trách nhiệm cho cả hai con số\"; practicePrompt.options[0] thành \"…, giao cho cùng đội đó chịu trách nhiệm\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Cặp chỉ số đối trọng chặn ngay từ đầu, không cần ai nhìn và phản ứng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: chỉ số đối trọng không tự chặn gì; nó chỉ có tác dụng khi được đưa vào cách đánh giá (thưởng, duyệt) của người bị đo, và vẫn cần ai đó đọc nó. quiz[1] đáp án và lời giải dựa trên khẳng định này.",
+      "nguon": null,
+      "de_xuat": "Nói rõ cơ chế: đối trọng đổi động cơ vì nó nằm trong chính chỉ tiêu được đánh giá, chứ không phải một cảnh báo chờ người xem.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Lựa chọn thứ tư mô tả một hậu quả thật và nó chỉ xuất hiện nếu có ai đo nó",
+      "loai": "ky-thuat",
+      "vi_sao": "Hậu quả (người dùng tắt lại) xảy ra dù có đo hay không; chỉ việc NHÌN THẤY nó phụ thuộc vào đo. Lời giải còn gọi phương án theo vị trí (Low, câu mở đầu không bị đảo) và thừa nhận phương án đó cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Viết \"chỉ được nhìn thấy nếu có ai đo nó\" và gọi phương án bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].solution",
+      "quote": "if dong >= 40 and mo_lai / dong > 0.25:",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: bỏ hẳn vế dong >= 40 và chỉ giữ mo_lai / dong > 0.25 vẫn in đúng expectedOutput, vì dữ liệu không có ai dưới 40 phiếu mà tỉ lệ mở lại trên 25%. Gợi ý nói \"Chỉ nhìn một con số là chính cái bẫy của bài\" nhưng bài tập chấp nhận đúng cách chỉ nhìn một con số.",
+      "nguon": null,
+      "de_xuat": "Thêm một nhân viên đóng ít (vd. (\"Giang\", 12, 6)) để vế đóng từ 40 phiếu thực sự được kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Cơ chế",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn (\"Cơ chế\", \"Cách chữa\"); thân bài chỉ có callout + hai paragraph ngắn + comparison. Cơ chế (Goodhart's law) được nêu chứ không giải thích từng bước, và không gọi tên thuật ngữ gốc (Goodhart's law, counter-metric / guardrail metric).",
+      "nguon": null,
+      "de_xuat": "Heading thành mệnh đề (\"Khi chỉ số thành mục tiêu, mọi cách làm nó tăng đều hợp lý\"), gọi tên Goodhart's law và guardrail metric.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Một chỉ tiêu đặt sai không tạo ra người xấu; nó tạo ra một loạt quyết định nhỏ hợp lý mà tổng của chúng là thứ không ai muốn.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên whyItMatters; summary.keyIdea, feynman.oneLiner và quiz[0] lặp cùng câu; closing chép quiz[4].explanation; realWorldExample chép paragraph sections[6].",
+      "nguon": null,
+      "de_xuat": "Viết lại lead mở bằng tình huống thông báo đẩy; cho realWorldExample một ví dụ thật khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì áp lực đạt chỉ đơn thuần tiêu khiến cho người ta bỏ qua các cân nhắc về đạo đức",
+      "loai": "bien-tap",
+      "vi_sao": "Từ đệm chèn vào giữa \"chỉ tiêu\" làm câu vỡ (\"đạt chỉ đơn thuần tiêu\"); quiz[0].options[1] \"khá thường xuyên\" cũng là từ đệm cân độ dài.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Vì áp lực đạt chỉ tiêu khiến người ta gác cân nhắc đạo đức sang một bên\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ hai là đối trọng đúng hướng",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí ở practicePrompt (không bị đảo nên hiện còn đúng).",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: \"Mức hài lòng sau khi đóng phiếu…\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in \"Cần xem lại: Bình, Em\" - sai như mong đợi, starter trượt."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra khớp đúng expectedOutput (Bình 38%, Dũng 32%)."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "lech",
+      "ghi_chu": "Biến thể chỉ kiểm mo_lai / dong > 0.25 (bỏ vế >= 40) và biến thể ti_le > 25 đều in đúng expectedOutput: vế đóng từ 40 phiếu không được dữ liệu kiểm."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python gắn đúng ý đối trọng (số phiếu đóng ghép tỉ lệ mở lại) và scenario thông báo đẩy có nhánh hai người giữ hai con số minh hoạ đúng điều kiện cùng một người chịu trách nhiệm.",
+  "giong_van": "Câu ngắn, có hình ảnh (quán phở), nhưng một câu chủ đề lặp ở năm trường, heading dạng nhãn và vài phương án vỡ câu do chèn từ đệm."
+}

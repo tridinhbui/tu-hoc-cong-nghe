@@ -1,0 +1,100 @@
+{
+  "slug": "dien-thoai-ca-nhan-va-tai-khoan-cong-ty-tach-nhu-the-nao",
+  "id": 2393,
+  "unit": "L121-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Tách ra giúp bạn cho ứng dụng đọc đúng nhóm ảnh",
+      "loai": "ky-thuat",
+      "vi_sao": "Trên iOS và Android, quyền ảnh cấp theo toàn thư viện hoặc theo từng ảnh được chọn, không theo album/thư mục; một ứng dụng có quyền đủ vẫn đọc cả album công việc. Câu này ngụ ý album là ranh giới quyền, mâu thuẫn với chính vế sau của lời giải ('ứng dụng đọc ảnh theo quyền chứ không theo việc có thư mục riêng') và dễ khiến người học tưởng tách album là đã bảo vệ chứng từ.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Tách ra giúp bạn biết đâu là tài liệu công ty khi chọn ảnh; còn ứng dụng đọc được bao nhiêu là do quyền (toàn bộ hay chỉ ảnh được chọn).' Nói rõ trong thân bài rằng album là để tự quản lý, không phải để chặn ứng dụng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ba chỗ cần vạch: tài khoản (email, ứng dụng AI), nơi lưu tệp (thư mục, album) và quyền của từng ứng dụng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài về tách máy cá nhân và tài khoản công ty mà không nhắc tới cơ chế tách thật sự mà điện thoại và công ty dùng: hồ sơ công việc (work profile trên Android, ứng dụng được quản lý/MDM trên iOS), nơi dữ liệu công ty nằm trong vùng riêng. Cũng không giải thích vì sao tài khoản AI cá nhân là 'ngoài kiểm soát' (lưu lịch sử, có thể dùng để huấn luyện, công ty không thu hồi hay kiểm tra được). Cơ chế chỉ được nêu, không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading giải thích vì sao dữ liệu ra khỏi tài khoản công ty là mất kiểm soát, và nêu work profile/MDM như cách tách mà phòng IT có thể đã cài sẵn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ranh giới nằm ở tài khoản, thư mục và ứng dụng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần nhìn thấy là một paragraph hai câu rồi tới chuỗi flow - aiLab - comparison - callout - list - closing. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Chia thân bài thành 2-3 heading dạng mệnh đề, ví dụ 'Tài khoản quyết định dữ liệu thuộc về ai', 'Quyền ứng dụng quyết định ứng dụng thấy gì', mỗi heading có paragraph giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Liệt kê tài khoản trong máy và ghi ‘công ty’ hay ‘cá nhân’.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại gần nguyên văn các bước của flow ở sections[4], và đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói thêm góc nhìn mới (ví dụ làm gì khi công ty không trả lời).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Nhiều người dùng một điện thoại cho cả nhà và cả công ty. Bài này giúp bạn vạch ranh giới trước khi nhờ AI xử lý việc công ty.",
+      "loai": "bien-tap",
+      "vi_sao": "lead lặp ý whyItMatters ('Bài này giúp bạn vạch ranh giới') và subtitle; không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho lead nêu một hệ quả cụ thể (một ảnh hoá đơn trong tài khoản AI cá nhân không thu hồi được) thay vì giới thiệu bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Đọc được nếu ứng dụng đó có biểu tượng ổ khoá trên cửa hàng ứng dụng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); tương tự quiz[3].options[3] 'không đọc được chữ tiếng Việt có dấu' và quiz[0].options[2] 'công ty sẽ tự xoá toàn bộ ảnh'. Nhiều câu còn hai phương án hợp lý.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Đọc được nếu bạn từng mở email công ty trên trình duyệt của máy' hoặc 'Không đọc được nếu bạn đã đăng xuất ứng dụng email'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Xoá tài khoản công ty khỏi máy và xem các ứng dụng còn lưu tài liệu công ty",
+      "loai": "su-pham",
+      "vi_sao": "Câu mở đầu dạy rằng 'Xoá ảnh hoá đơn cũ có thể vi phạm quy định lưu chứng từ', còn đáp án và bảng feynman ('Xoá tài khoản và tệp công ty khỏi máy') bảo xoá khi nghỉ việc mà không nhắc phải bàn giao/hỏi IT trước khi xoá. Hai thông điệp kéo ngược nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm 'sau khi bàn giao theo hướng dẫn của phòng công nghệ thông tin' vào đáp án hoặc vào hàng feynman.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu hỏi và tình huống đều bám đúng việc thật của người dùng điện thoại (ảnh hoá đơn, chuyển tiếp email, nghỉ việc), và ý 'đọc được gì là tuỳ quyền' được giữ nhất quán qua quiz, aiLab và lời giải.",
+  "giong_van": "Câu ngắn, tự nhiên, ẩn dụ hai cái ví dễ nhớ; nhưng thân bài mỏng, chỉ một heading và nhiều khối liệt kê, đọc lead + heading + closing nghe như mục lục hơn là lời giải thích."
+}

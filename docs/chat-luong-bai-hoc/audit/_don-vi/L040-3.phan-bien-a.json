@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "doi-co-20-phan-tram-nang-luc-du",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã quét toàn bộ chuỗi trong bài: khái niệm 'chạy theo sự kiện gần nhất / gia cố quá tay chỗ vừa hỏng' chỉ xuất hiện ở chính option[3] và quiz[4].explanation; thân bài (sections[7] callout, scenario node tinh-nang) chỉ nói gia cố sau sự cố 'luôn đắt hơn' và tín hiệu đúng là ngân sách lỗi cạn. Nhiễu options[1] lặp gần nguyên văn câu callout ('luôn tốn kém hơn') nên người bám thân bài bị kéo về phía nó. Tiền đề câu hỏi ('gia cố ngay sau sự cố lớn có vấn đề gì') cũng mâu thuẫn với thực hành chuẩn làm action item sau postmortem. Hạ từ High xuống Medium: options[1] kèm 'nên chờ tới quý sau', options[0] và [2] sai hiển nhiên, nên người học vẫn loại trừ được để ra đáp án đúng; lỗi là dạy thiếu + tiền đề gây tranh cãi, không phải key sai.",
+    "bang_chung": "Quét chuỗi các từ 'gần nhất','quá tay','quá mức','vừa hỏng' trong lessons-data/doi-co-20-phan-tram-nang-luc-du.json: chỉ khớp quiz[4].options[3], quiz[4].explanation, application.message (ngữ cảnh khác: 'ba kỳ gần nhất'). sections[7].text: 'làm nó sau khi đã có sự cố lớn thì luôn đắt hơn'."
+  },
+  {
+    "slug": "case-bon-mo-hinh-trien-khai",
+    "where": "quiz[1].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài không nói chữ 'giới hạn vật lý'; ý này nằm ở practicePrompt.explanation, mà bài có khối exercise nên practicePrompt bị đưa vào phần gập 'Học sâu hơn' (LessonPageClient.tsx dòng 382/495). Nhưng câu hỏi tự nêu 'độ trễ theo địa lý', thân bài nói 'Biên: độ trễ thấp nhất tới người dùng' và lesson.explanation nói phải 'đưa tính toán về gần người dùng' - tức khoảng cách là nguyên nhân. Ba nhiễu (băng thông máy mạnh, ngưỡng phần mềm, giới hạn gói) đều không liên quan khoảng cách, nên đáp án suy ra được trực tiếp từ bài + kiến thức phổ thông. Nội dung vật lý trong practicePrompt cũng đúng. Không đáng mức High.",
+    "bang_chung": "Tính lại: nửa vòng trái đất ≈ 20.037 km; tốc độ trong sợi quang ≈ 299.792/1,468 ≈ 204.000 km/s → 20037/204218 ≈ 0,098 s ≈ 98 ms, khớp 'khoảng 100ms' của practicePrompt. lesson.explanation: 'phải đưa tính toán về gần người dùng'."
+  },
+  {
+    "slug": "case-bon-mo-hinh-trien-khai",
+    "where": "quiz[3].options[2]",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài dạy nhất quán một lý do: sections[4].items[2] 'khớp được ràng buộc khác nhau ở từng phần' và keyTakeaways[3] 'vì ràng buộc hiếm khi đồng nhất' - đáp án options[3] khớp nguyên văn, nên người học bám bài không bị lạc. Việc chuyển dần lên đám mây là một động lực có thật của trạng thái lai, nhưng options[2] được viết theo khung 'không phải quyết định dứt khoát' (lai như cách né quyết định), đúng là ngộ nhận mà bài phản bác (lai là quyết định có chủ đích theo từng phần). Câu hỏi có từ 'phổ biến nhất' nên có thể bị tranh luận, nhưng tôi không lấy được nguồn chính thống (hết hạn mức tìm web) để chứng minh di chuyển dần là lý do hàng đầu hơn ràng buộc không đồng nhất.",
+    "bang_chung": "keyTakeaways[3]: 'Mô hình lai là lựa chọn phổ biến nhất vì ràng buộc hiếm khi đồng nhất.' quiz[3].correct = 3. Không có URL: hết hạn mức WebSearch trong lượt này."
+  }
+]

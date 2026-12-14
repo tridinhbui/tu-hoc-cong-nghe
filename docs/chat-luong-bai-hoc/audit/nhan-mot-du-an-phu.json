@@ -1,0 +1,112 @@
+{
+  "slug": "nhan-mot-du-an-phu",
+  "id": 371,
+  "unit": "L034-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 1, "T6": 3},
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba cách kia đều giúp, nhưng chúng làm việc bảo trì rẻ hơn chứ không làm nó ít đi.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là \"Cách nào giảm được chi phí duy trì ngay từ đầu?\", không giới hạn \"nhiều nhất\" hay \"ít đi về khối lượng\". Lời giải tự nhận ba phương án nhiễu (tài liệu, công nghệ phổ biến, tự động hoá kiểm thử) làm bảo trì rẻ hơn - tức là chúng cũng giảm chi phí duy trì. Sự phân biệt \"rẻ hơn\" với \"ít đi\" chỉ xuất hiện ở application.secondary, không có trong thân bài, nên người học không thể dựa vào nó để loại trừ.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Cách nào làm khối lượng bảo trì ít đi, chứ không chỉ rẻ hơn?\" và dạy phân biệt này cùng ý giữ phạm vi hẹp, ít phụ thuộc trong một đoạn thân bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Có công cụ sẵn có nào trên thị trường đáp ứng được nhu cầu này mà không phải tự dựng không",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận \"Ba câu kia đều đáng hỏi\", và chính logic của bài (\"Thứ rẻ nhất để bảo trì là thứ không tồn tại\" ở quiz[2] và keyTakeaways) ủng hộ câu hỏi mua-hay-tự-dựng: nếu có công cụ sẵn thì toàn bộ khoản bảo trì không phát sinh. Người hiểu bài bảo vệ được phương án này là câu đáng đặt nhất.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu này bằng một câu hỏi thật sự kém hơn (ví dụ về công nghệ muốn thử), hoặc đặt giả thiết trong câu hỏi rằng đã xác định không có công cụ sẵn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Dự án phụ nên được bàn giao vào lúc nào?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (lead, một paragraph, một callout, aiLab, chart) không nói gì về bàn giao. Ý \"bàn giao trước khi muốn rời, lúc còn động lực\" chỉ có ở keyTakeaways và chính explanation của câu này.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn thân bài về đường ra của dự án phụ: bàn giao khi nào, vì sao bàn giao lúc đã chán thì thành bàn giao trên giấy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Loại có đường kết thúc rõ ràng, hoặc có người khác sẽ nuôi tiếp",
+      "loai": "quiz",
+      "vi_sao": "Tiêu chí \"có đường kết thúc\" chỉ xuất hiện ở application.message, không được dạy trong sections. Thêm vào đó câu hỏi \"đáng nhận nhất\" có nhiễu \"Loại giải đúng vấn đề bạn đang gặp hằng ngày\" mà nhiều người hiểu bài vẫn bảo vệ được, và lời giải chỉ đáp bằng \"Ba lý do kia đều tốt để bắt đầu\".",
+      "nguon": null,
+      "de_xuat": "Dạy tiêu chí đường kết thúc trong thân bài (cùng đoạn về bàn giao), và đổi câu hỏi thành \"Ngoài việc có ích, dự án phụ cần thêm điều gì để đáng nhận?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao chi phí duy trì tăng dần dù dự án không thêm tính năng?",
+      "loai": "quiz",
+      "vi_sao": "Tiền đề \"tăng dần\" không được dạy: thân bài và chart mô tả bảo trì là một khoản đều mỗi tháng (series \"dung + x * bt\", tốc độ không đổi). Nhiễu \"Vì số lượng người dùng tăng lên nên khối lượng yêu cầu hỗ trợ cũng tăng\" cũng hợp lý theo chính bài, vì \"người dùng hỏi\" là nguồn chi phí đầu tiên mà paragraph nêu.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Vì sao một dự án không thêm tính năng vẫn tốn công duy trì?\" và thay nhiễu về người dùng bằng một nguyên nhân thật sự sai.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Dựng xong một thứ chạy được thường mất vài tuần và có thể ước lượng khá chính xác.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ước lượng thời gian dựng phần mềm nổi tiếng là hay thiếu (bài trước, du-an-lon-nao-cung-bao-truoc, cũng thừa nhận \"Ước lượng thấp cũng có thật\"). keyTakeaways đẩy xa hơn: \"Thời gian dựng là phần duy nhất ước lượng được\". Đây là quá đơn giản hoá không báo trước; ý chính của bài (bảo trì lớn hơn dựng) không cần khẳng định này.",
+      "nguon": null,
+      "de_xuat": "Viết \"dễ ước lượng hơn nhiều so với phần sau\" thay cho \"khá chính xác\"/\"duy nhất ước lượng được\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Khoản không dừng lại",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và một paragraph; cơ chế (vì sao thế giới xung quanh đổi làm dự án hỏng dần, vì sao phạm vi và phụ thuộc quyết định khối lượng, khi nào bàn giao) chỉ được nêu trong quiz và keyTakeaways chứ không được giải thích trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm hai ba heading mệnh đề với đoạn giải thích: \"Đứng yên trong thế giới đang đổi là hỏng dần\" → \"Phạm vi và phụ thuộc quyết định khoản này\" → \"Dự án cần một đường ra\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Đó là con số nhỏ nhất trong toàn bộ vòng đời",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu \"phần nhỏ nhất/rẻ nhất trong toàn bộ vòng đời\" lặp ở whyItMatters, lead, summary.commonMistake, keyTakeaways, explanation của practicePrompt và feedback aiLab - sáu lần cho một ý, trong khi các ý khác không được dạy.",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở lead và một chỗ tổng kết; dùng các trường còn lại cho góc nhìn khác (phạm vi, phụ thuộc, bàn giao).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[5] chart.series", "ket_qua": "chi-doc", "ghi_chu": "Biểu thức \"dung\" và \"dung + x * bt\" tuyến tính, không có phép chia, không thể ra NaN/Infinity ở hai đầu thanh trượt."},
+    {"where": "sections[4] aiLab.responses[0]", "ket_qua": "khop", "ghi_chu": "6-10 giờ/tháng × 24 tháng = 144-240 giờ, khớp \"ít nhất 140-240 giờ\" (làm tròn)."}
+  ],
+  "cau_can_tra_nguon": [
+    "phần lớn dự án phụ không chết vì dựng không xong mà vì không ai nuôi nổi năm thứ hai — có dữ liệu nào cho khẳng định này không?",
+    "Cộng lại qua hai năm, chúng thường lớn hơn nhiều lần phần đã bỏ ra để dựng — có nguồn (ví dụ tỷ lệ chi phí bảo trì trong vòng đời phần mềm) để dẫn không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "du-an-lon-nao-cung-bao-truoc", "noi_dung": "Bài 370 nói ước lượng thấp là có thật (thiếu ba mươi phần trăm vẫn xử lý được), bài này nói thời gian dựng \"có thể ước lượng khá chính xác\" và là \"phần duy nhất ước lượng được\"."}
+  ],
+  "diem_manh": "Chart cộng dồn có tham số cho người học tự thấy phần bảo trì vượt phần dựng, và aiLab tách rõ chi phí một lần với chi phí định kỳ.",
+  "giong_van": "Câu gọn và tự nhiên, nhưng thân bài chỉ một heading, một ý chính lặp tới sáu lần, còn các ý mà quiz hỏi (phạm vi, bàn giao, đường kết thúc) không được dạy."
+}

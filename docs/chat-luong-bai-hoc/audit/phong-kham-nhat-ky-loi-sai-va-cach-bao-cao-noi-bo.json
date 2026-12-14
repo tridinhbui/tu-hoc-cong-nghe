@@ -1,0 +1,113 @@
+{
+  "slug": "phong-kham-nhat-ky-loi-sai-va-cach-bao-cao-noi-bo",
+  "id": 2198,
+  "unit": "L101-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Xoá tin chỉ giấu dấu vết, người nhận đã đọc rồi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lời giải khẳng định người nhận đã đọc, trong khi scenario của chính bài viết 'Người nhận chưa trả lời' và bản báo cáo mẫu trong aiLab ghi '[chưa rõ: người nhận đã đọc hay chưa]'. Khẳng định một dữ kiện chưa biết, đúng điều bài dạy không làm trong báo cáo.",
+      "nguon": null,
+      "de_xuat": "Viết 'Xoá tin chỉ giấu dấu vết, và bạn không biết người nhận đã đọc hay chưa; giữ nguyên để quản lý quyết.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nó không nói ai sai, vì việc tìm nguyên nhân là của quản lý sau khi có đủ thông tin.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là cơ chế chính của bài (báo cáo không đổ lỗi) nhưng chỉ được nêu: không giải thích vì sao không đổ lỗi làm người ta báo sớm hơn, và vì sao nguyên nhân thường nằm ở quy trình (thiếu bước kiểm số) hơn là ở một người.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn: nơi bị phạt khi báo thì lỗi bị giấu; lỗi gõ nhầm số là lỗi của quy trình thiếu bước kiểm, như ví dụ thật đã thêm bước kiểm số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Sau khi quản lý xử lý, ghi lại kết quả và một thay đổi nhỏ để lần sau không lặp lại.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa 'Ghi nhật ký lỗi', nhưng nhật ký chỉ xuất hiện ở bước cuối flow và quiz[3]; bài không nói nhật ký dùng để làm gì (nhìn ra lỗi lặp lại qua nhiều lần, mẫu nhật ký gồm những cột nào).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn hoặc ví dụ nhật ký ba dòng cho thấy hai lỗi gửi nhầm số trong tháng dẫn tới bước kiểm số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Báo lỗi sau ba ngày vì \"muốn chắc chắn trước\". Điều đó có vấn đề gì?",
+      "loai": "thoi-diem",
+      "vi_sao": "Gửi nhầm tin hẹn lịch của người bệnh là một sự cố dữ liệu cá nhân; theo hiểu biết của tôi, quy định Việt Nam (Nghị định 13/2023, và luật bảo vệ dữ liệu cá nhân mới) yêu cầu tổ chức thông báo vi phạm trong 72 giờ, nên ba ngày chậm trễ của nhân viên có thể ăn hết thời hạn pháp lý của phòng khám. Bài không nhắc phòng khám có thể có hạn bắt buộc; chưa tra lại văn bản hiện hành.",
+      "nguon": null,
+      "de_xuat": "Sau khi tra nguồn, thêm vào lời giải hoặc callout một câu: phòng khám có thể có thời hạn thông báo theo luật, nên báo sớm để quản lý còn thời gian.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Báo sớm, ngắn, không đổ lỗi là cách nhanh nhất để lỗi nhỏ ở yên trong kích thước nhỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'báo sớm, ngắn, đủ bốn ý, không đổ lỗi' lặp ở summary.keyIdea, keyTakeaways[0], feynman.oneLiner, flow steps[3] và closing; list sections[9] chép lại flow và đứng liền closing (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Bỏ list sections[9] hoặc thay bằng sai lầm thường gặp; viết lại closing để thêm góc nhìn (vd. nhật ký biến lỗi thành bước kiểm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn ý, không đổ lỗi",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading, và nó là một nhãn chứ không phải mệnh đề; phần thân nhìn thấy là một đoạn rồi chuỗi flow, aiLab, comparison, callout, list, closing.",
+      "nguon": null,
+      "de_xuat": "Thêm heading thứ hai và viết heading thành mệnh đề, vd. 'Bản ngắn gửi sớm có ích hơn bản đủ gửi muộn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "gửi lúc nào, tin có nội dung gì, ai đã nhận, và chị đã làm gì",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn ý trong ví dụ không phải bốn ý bài dạy (chuyện gì, ai biết, đã làm gì, cần quyết gì); ý 'cần quản lý quyết gì' chỉ xuất hiện như câu hỏi kèm theo.",
+      "nguon": null,
+      "de_xuat": "Viết ví dụ theo đúng bốn ý của bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Người nhận biết bạn đã làm gì ngay sau khi phát hiện.",
+      "loai": "bien-tap",
+      "vi_sao": "'Người nhận' ở đây là người đọc báo cáo (quản lý), nhưng cả bài dùng 'người nhận' cho người nhận nhầm tin, nên câu đọc như người nhận nhầm biết bạn đã làm gì.",
+      "nguon": null,
+      "de_xuat": "Viết 'Quản lý biết bạn đã làm gì ngay sau khi phát hiện.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Báo lỗi sau ba ngày vì \"muốn chắc chắn trước\". Điều đó có vấn đề gì? — tra Nghị định 13/2023/NĐ-CP và Luật Bảo vệ dữ liệu cá nhân hiện hành (2026-11): hạn thông báo vi phạm dữ liệu cá nhân có còn là 72 giờ không, để quyết có nên nhắc trong bài."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bộ bốn ý báo cáo cụ thể và dùng được ngay, quiz[1] phân biệt câu mô tả với câu đổ lỗi rất tốt, và aiLab cho thấy AI tự bịa lời đổ lỗi khi được giao 'viết cho hay'.",
+  "giong_van": "Câu ngắn, giọng bình tĩnh, hợp người làm quầy; nhưng ý 'báo sớm, ngắn' lặp ở năm trường và heading duy nhất là một nhãn."
+}

@@ -1,0 +1,38 @@
+{
+  "unit": "L060-2",
+  "claims": [
+    {
+      "slug": "kiem-tra-va-do-loi-mo-hinh-excel",
+      "where": "realWorldExample.description",
+      "quote": "Đã có những dự án lớn phải mua thừa hàng trăm máy chủ vì một lỗi công thức đơn giản trong bảng tính dự phóng tải",
+      "claim": "Có dự án lớn đã mua thừa hàng trăm máy chủ vì lỗi công thức trong bảng tính dự phóng tải.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không nêu như sự kiện đã xảy ra nếu không có sự cố cụ thể kèm nguồn. Viết lại thành tình huống giả định, ví dụ: 'Một vùng cộng thiếu vài dòng trong bảng dự phóng tải có thể khiến đội hạ tầng đặt mua thừa hàng chục, thậm chí hàng trăm máy chủ'. Nếu muốn ví dụ thật, dùng các vụ lỗi bảng tính đã được ghi nhận rộng rãi (vd. vùng AVERAGE bỏ sót dòng trong nghiên cứu Reinhart-Rogoff 2010) và ghi rõ đó là lĩnh vực khác.",
+      "ghi_chu": "Hết ngân sách WebSearch của lượt (giới hạn 200 lượt dùng chung), không tìm được. Thử mở trang horror stories của EuSpRIG (https://eusprig.org/research-info/horror-stories/) thì bị HTTP 403. Trong những gì tôi biết, không có sự cố công khai nào khớp với 'mua thừa hàng trăm máy chủ'; cách viết 'đã có những dự án lớn' biến một kịch bản minh hoạ thành sự thật."
+    },
+    {
+      "slug": "power-query-lam-sach-du-lieu",
+      "where": "quiz[2].explanation",
+      "quote": "Số dòng thay đổi giữa các kỳ là nguyên nhân hàng đầu khiến báo cáo định kỳ bị sai.",
+      "claim": "Số dòng thay đổi giữa các kỳ là nguyên nhân hàng đầu gây sai báo cáo định kỳ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bỏ chữ 'hàng đầu' ở dạng so sánh nhất. Ví dụ: 'Số dòng thay đổi giữa các kỳ là một nguyên nhân rất thường gặp khiến báo cáo định kỳ bị sai (vùng công thức cố định không ôm hết dòng mới).' Ý thứ hai ('Power Query không phụ thuộc vào số dòng') vẫn giữ được.",
+      "ghi_chu": "Không có nghiên cứu nào xếp hạng nguyên nhân gây lỗi báo cáo định kỳ theo cách này. Trong các bảng phân loại lỗi bảng tính (vd. Panko, Rajalingham), lỗi tham chiếu/vùng bị thiếu là một nhóm, nhưng không được xếp là 'hàng đầu'. Hết ngân sách tìm kiếm nên không trích dẫn được."
+    },
+    {
+      "slug": "sql-co-ban-cho-ky-su-he-thong",
+      "where": "explanation",
+      "quote": "Đây là câu lệnh mà người vận hành hệ thống dùng nhiều nhất",
+      "claim": "GROUP BY là câu lệnh người vận hành hệ thống dùng nhiều nhất.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết thành 'một trong những mệnh đề người vận hành dùng thường xuyên nhất' hoặc bỏ phần so sánh nhất. Nên sửa thêm chi tiết kỹ thuật: GROUP BY là một mệnh đề (clause) của câu lệnh SELECT, không phải một câu lệnh riêng. Mọi truy vấn GROUP BY đều là SELECT, nên SELECT/WHERE chắc chắn được dùng ít nhất là ngang GROUP BY.",
+      "ghi_chu": "Không có số liệu khảo sát nào về tần suất dùng từng mệnh đề SQL của người vận hành. Về logic, 'nhiều nhất' không đứng được vì GROUP BY luôn đi kèm SELECT. Theo tài liệu PostgreSQL, GROUP BY là một mệnh đề của SELECT. Không mở lại trang tài liệu được do hết ngân sách tìm kiếm, nên không ghi URL."
+    }
+  ]
+}

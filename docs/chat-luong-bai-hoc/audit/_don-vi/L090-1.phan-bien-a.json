@@ -1,0 +1,18 @@
+[
+ {
+  "slug": "soat-menu-tim-mon-ghi-khong-khop",
+  "where": "quiz[4].options[0]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Low",
+  "ly_do": "Số học trong phương án đúng là sai: 3/20 = 15% đúng bằng, không 'ít hơn 15%'. Nhưng đây là phương án nhiễu (correct=1), lập luận của nó vốn đã sai về khái niệm; lỗi số chỉ cho thêm một lý do loại, không chấm sai người hiểu bài, không làm sai đáp án. Thổi phồng khi xếp Critical.",
+  "bang_chung": "3/20 = 0.15 = 15%, không < 15%. quiz[4].correct = 1, options[0] là nhiễu."
+ },
+ {
+  "slug": "soat-menu-tim-mon-ghi-khong-khop",
+  "where": "quiz[4].question",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Đề 'Bạn tìm ra 3 dòng sai trong 20 món' không nói mới soát 3 dòng/một phần; đáp án và explanation ('17 dòng chưa soát') giả định tiền đề không có trong đề. Tuy vậy ba phương án còn lại đều sai rõ (suy diễn tỉ lệ, bỏ hết menu, 'đại diện'), nên người hiểu bài vẫn chọn được đáp án bằng loại trừ; rủi ro chấm sai thấp hơn mức High.",
+  "bang_chung": "explanation: '17 dòng chưa soát là 17 chưa biết' — tiền đề 'chưa soát' không có trong question."
+ }
+]

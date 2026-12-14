@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tin-nhan-cua-khach-that-hoi-khac-cau-ban-tu-nghi",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Thân bài có dạy ý được chấm là đúng: paragraph 'Tám tin nhắn, bốn dạng...' nói 8 tin thật cho thấy các dạng lặp lại, và nút 'good' của scenario ghi 'để tuần sau bổ sung tiếp từ tin khách mới', tức là gom dần mỗi tuần. Người học trả lời được từ sections. Thân bài cũng tách 'tài liệu' (bảng giá, chính sách) khỏi 'bộ thử' (aiLab, scenario 'Bổ sung vào tài liệu...'), nên bác được phương án 'dùng làm toàn bộ tài liệu'. Chỗ thiếu có thật nhưng nhỏ: câu 8 tin chưa đủ để đo tỷ lệ đúng, và câu quyết định mở bot cần bộ thử rộng hơn, chỉ có ở keyTakeaways[4] và lời giải. Hai câu đó loại phương án nhiễu bằng lẽ thường chứ không phải đáp án cần dạy trước. Mức High là thổi phồng.",
+    "bang_chung": "sections[3].text: 'Nhìn tám tin nhắn thật, bạn thường thấy các dạng lặp lại'; sections[10].nodes.good.text: 'để tuần sau bổ sung tiếp từ tin khách mới'; keyTakeaways[4]: 'Tám tin nhắn thật chưa đủ để đo, nhưng đủ để thấy dạng mới'"
+  },
+  {
+    "slug": "khi-shop-doi-bang-gia-cap-nhat-noi-dung-bot-the-nao",
+    "where": "quiz[3].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lỗi tính có thật: 12 × 3 = 36 (lượt khách-ngày), không phải 36.000đ. Muốn ra 36.000 thì phải ngầm nhân 1.000, mà con số đó không có trong đề. Phép tính ghi kèm phương án không sinh ra con số ghi cạnh nó, trái quy tắc 3, và phương án này dễ bị loại hơn ba phương án kia. Tuy vậy đáp án được chấm (720.000đ, index 0) vẫn đúng, nên không ai trả lời đúng mà bị chấm sai. Vì vậy không phải Critical, chỉ là phương án nhiễu viết lỗi.",
+    "bang_chung": "python3: 12*3=36; 12*20000*3=720000; 12*3*1000=36000 (phải thêm thừa số 1000 không có trong đề)"
+  }
+]

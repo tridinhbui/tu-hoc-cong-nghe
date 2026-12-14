@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "gom-phan-hoi-cua-nguoi-thu-thanh-danh-sach-viec-sua",
+    "where": "sections[6].parts[2].options[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Có thật: luật HOẶC ở aiLab (phương án good) và sections[4].steps[3] ('Sửa ngay (chặn việc hoặc nhiều người), sửa sau (khó chịu nhưng vẫn làm được)') khiến hai nhóm chồng nhau - một nhận xét không chặn việc mà có 2 người nêu thoả cả định nghĩa 'sửa ngay' lẫn 'sửa sau'. Bài cũng không thống nhất tiêu chí: quiz[0] keyed chỉ một điều kiện (không hoàn tất được việc hoặc làm sai, không nói số người), sections[5].left liệt kê cả hai điều kiện thành hai câu riêng, keyTakeaways[1] chỉ nói 'hai câu hỏi'. Thổi phồng: người audit đọc sections[5].left là AND và explanation là 'cùng xét', nhưng văn bản chỉ liệt kê hai câu hỏi, không nói phải thoả cả hai; mọi ví dụ trong bài (màu nút = 1 người, biểu đồ, phông chữ = 1 người, ô mã đơn vị = 3 người kẹt) đều cho cùng kết quả dưới cả luật HOẶC lẫn VÀ, nên trường hợp 'hai người đòi đổi màu' là giả định ngoài bài. aiLab là khối hình thành không chấm điểm, và quiz có chấm (quiz[0], practicePrompt) keyed nhất quán với chính nó. Vậy đây là một chỗ định nghĩa lỏng, đáng sửa (thêm 'và gây khó chịu/làm sai' hoặc bỏ nhánh 'nhiều người' đứng một mình), không phải làm người học xếp sai ở các tình huống bài đưa ra.",
+    "bang_chung": "Đối chiếu văn bản trong lib/lessons-data/gom-phan-hoi-cua-nguoi-thu-thanh-danh-sach-viec-sua.json: sections[6].parts[2].options[0] 'có từ hai người trở lên hoặc làm người dùng không hoàn tất việc thì xếp sửa ngay' (good:true); sections[4].steps[3].detail 'Sửa ngay (chặn việc hoặc nhiều người), sửa sau (khó chịu nhưng vẫn làm được)' -> phản ví dụ logic: nhận xét X (2 người, không chặn việc) thuộc cả hai nhóm. quiz[0] correct=0 'khiến người thử không hoàn tất được việc hoặc làm sai' (không có điều kiện số người). openingQuestion: 'Một người muốn đổi màu nút' -> ví dụ màu nút chỉ 1 người, nên luật HOẶC không xếp nó vào sửa ngay trong bài. Thư mục verify-run/L137-3-a không tồn tại; không có mã để chạy."
+  }
+]

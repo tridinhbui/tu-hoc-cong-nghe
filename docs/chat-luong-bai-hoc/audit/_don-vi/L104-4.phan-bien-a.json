@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "freelancer-du-an-nho-bo-bao-gia-va-hoa-don-mau",
+    "where": "quiz[4]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đúng phần lõi nhưng bị thổi phồng. Đúng: tiêu chí 'sửa tay lặp lại nhiều lần trong khi dùng' (và bối cảnh 'sau một tháng dùng') không xuất hiện ở bất kỳ khối nào trong sections; nó chỉ có ở keyTakeaways[4], mà keyTakeaways trong LessonPageClient.tsx nằm trong phần 'Học sâu hơn' gập sẵn, sau FreeRecallCard, còn quiz ở sidebar - người học có thể chưa thấy trước khi làm câu này. Sai/phóng đại: thân bài CÓ dạy việc chỉnh mẫu khi thấy chỗ cần sửa - sections[3] mục 4 'Thử với một khách giả định và ghi chỗ cần sửa', sections[4] bước 4 'Thử và ghi lại chỗ cần chỉnh', và scenario sections[8] (s2 -> good: sửa ngay vào mẫu; bad_memory: ghi nhớ trong đầu rồi quên thì gửi sai số) dạy cả 'khi nào' (khi phát hiện chỗ lệch) lẫn 'vì sao' (để không lặp lỗi). Câu quiz là suy rộng hợp lý của nguyên tắc đó từ giai đoạn thử sang giai đoạn dùng, và ba phương án sai (cập nhật mỗi tuần dù không có gì đổi; theo phiên bản AI; không bao giờ) bị loại được bằng suy luận từ chính bài. Vì vậy đây là khoảng hở nhỏ về độ bao phủ, không phải câu kiểm một ý hoàn toàn không được dạy; mức High là quá nặng.",
+    "bang_chung": "lessons-data JSON: sections[3].items[3]='Thử với một khách giả định và ghi chỗ cần sửa.'; sections[4].steps[3].label='Thử và ghi lại chỗ cần chỉnh'; sections[8].nodes.s2 -> 'Đổi số cũ thành chỗ trống, đưa AI một tin bạn viết để chỉnh giọng' (good), bad_memory 'Bạn quên. Vài tuần sau tin nhắc gửi đi với con số cũ'. Cụm 'sửa tay'/'lặp lại' chỉ có ở keyTakeaways[4] và quiz[4]. components/LessonPageClient.tsx dòng ~541: khối Key Takeaways nằm trong 'Học sâu hơn' (dòng ~384) sau FreeRecallCard; quiz đi qua LessonPageLayout quiz={sidebarQuiz}."
+  }
+]

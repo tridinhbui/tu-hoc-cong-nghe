@@ -1,0 +1,144 @@
+{
+  "slug": "ket-luan-kiem-thu-khang-dinh-dieu-gi",
+  "id": 1531,
+  "unit": "L069-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Các lỗi được phát hiện và sửa ngay trong quá trình phát triển trước khi chạy",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: ở đội có chạy kiểm thử cục bộ và CI trên nhánh trước khi gộp, nhánh chính xanh suốt sáu tháng là trạng thái bình thường vì lỗi bị bắt trước khi tới đó. Lời giải chỉ đưa ra lưỡng phân 'mã hoàn hảo hoặc bộ kiểm thử lỗi thời' và khẳng định 'Khả năng thứ hai phổ biến hơn nhiều' không có căn cứ; đáp án đúng thắng chỉ nhờ chữ rào đón 'Có thể'.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một khẳng định thật sự sai (ví dụ 'Hệ thống chắc chắn không còn lỗi hồi quy'), và lời giải nêu cả khả năng lỗi bị bắt trước khi gộp rồi nói vì sao vẫn nên nghi bộ kiểm thử đã cũ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bộ kiểm thử xanh liên tục trong sáu tháng nói lên điều gì?",
+      "loai": "quiz",
+      "vi_sao": "Ý 'xanh lâu thường nghĩa là bộ kiểm thử không theo kịp hệ thống' không xuất hiện ở khối nào trong sections; chỉ có ở keyTakeaways. Người học bị hỏi một luận điểm thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm luận điểm này (kèm cơ chế: kiểm thử chốt hành vi cũ, mã mới không có phép kiểm nào chạm tới) vào paragraph sau phần ba loại kết luận, hoặc thay câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì nó chỉ chạy trên một phần dữ liệu chứ không chạy trên toàn bộ dữ liệu thật",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như đồng nghĩa với đáp án: kiểm thử chọn một phần không gian đầu vào, và 'chỉ chạy trên một phần dữ liệu' là cách diễn đạt khác của chính việc lấy mẫu. Lời giải không nói vì sao phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành nhầm lẫn rõ ràng khác (ví dụ 'vì kiểm thử chỉ chạy trên một máy chứ không chạy trên mọi máy') hoặc giải thích phân biệt trong explanation.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Phạm vi đã kiểm và phạm vi chưa kiểm, vì cái thứ hai mới quyết định rủi ro còn lại",
+      "loai": "quiz",
+      "vi_sao": "Ý báo cáo phạm vi chưa kiểm trong thân bài chỉ có ở closing và ở scenario (khối thực hành thứ hai, nằm trong mục gập 'Học sâu hơn').",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào một paragraph thân bài, nối với phần 'kiểm thử là một mẫu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "Chắc chắn là vấn đề. Ở đây con số nói được điều gì đó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: bao phủ thấp ở mã sinh tự động, mã chết hay lớp mỏng gọi thư viện không nhất thiết là vấn đề. 'Chắc chắn' được lặp lại ở quiz[2].explanation và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết 'Thường là dấu hiệu đáng xem: phần không bao phủ chắc chắn chưa được kiểm', tách điều chắc chắn (chưa kiểm) khỏi điều không chắc (có vấn đề).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Cả một tổ chức có thể ra quyết định phát hành dựa trên hai chữ màu xanh, trong khi hai chữ đó khẳng định ít hơn nhiều so với những gì người đọc nghĩ.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters; lead chỉ có một câu, không đặt câu hỏi bài sẽ trả lời. realWorldExample.description cũng lặp gần nguyên văn sections[5] ('hiện màu xám hoặc bị ẩn đi', 'lướt qua ... như thể mọi thứ đều ổn').",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thành trực giác + câu hỏi của bài; realWorldExample thay bằng một tình huống cụ thể thay vì nhắc lại định nghĩa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Kết luận thứ ba",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không có ví dụ thật nào, chỉ nhắc lại khái niệm loại kết luận thứ ba; bài không có ví dụ phần mềm thật ngoài scenario đang bị gập.",
+      "nguon": null,
+      "de_xuat": "Dùng một ví dụ cụ thể (phép kiểm bị đánh dấu skip trong CI rồi bị quên) có chi tiết công cụ/luồng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "khong_qua = 0   # TODO",
+      "loai": "quiz",
+      "vi_sao": "Dữ liệu không có phép 'khong-qua' nào, nên giá trị khởi đầu 0 đã cho đầu ra đúng; người học qua bài mà không cần viết phép đếm loại 'không qua'. Bài tập chỉ còn là đổi != thành == và đếm 'bo-qua'.",
+      "nguon": null,
+      "de_xuat": "Thêm vài phần tử 'khong-qua' vào kq (và cập nhật expectedOutput) để cả ba phép đếm đều phải đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Về độ bao phủ",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn ('Kiểm thử là một mẫu', 'Về độ bao phủ'), và phần độ bao phủ chỉ có một khối comparison, không có đoạn văn giải thích vì sao chạy qua dòng khác kiểm tra dòng đó.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề ('Bao phủ đo dòng đã chạy, không đo dòng đã được kiểm'), thay comparison bằng paragraph có ví dụ phép kiểm không assert.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Lựa chọn thứ tư nghe gần đúng",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải câu mở đầu gọi phương án theo vị trí; câu mở đầu không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Câu \"không làm hỏng tính năng nào đang chạy\" nghe gần đúng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In Qua: 20 / Không kết luận được: 0 / 100% - trượt như mong đợi."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput (14, 0, 6, 70%)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt ba loại kết luận (qua / không qua / không kết luận được) rõ và có scenario 35 phép bị bỏ qua sát thực tế.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài mỏng: lead một câu, heading là nhãn, ý chính lặp giữa whyItMatters, lead, realWorldExample và keyTakeaways."
+}

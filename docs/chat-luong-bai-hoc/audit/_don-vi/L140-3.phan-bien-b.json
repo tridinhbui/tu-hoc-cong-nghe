@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "email-cong-ty-va-ten-mien-ai-dang-gui-thu-thay-ban",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải nói tuyệt đối rằng AI 'không nhìn được cấu hình thật, nên không báo được tình trạng'. Nhưng SPF và DMARC là bản ghi TXT công khai trong DNS, chính thân bài cũng nói vậy (flow step 2: 'khai báo mà tên miền công ty đã công bố'; paragraph: 'chưa báo điều đó cho thế giới'). Bài 7 cùng chặng (cau-hinh-sai-tro-tenmien-ve-noi-khac, id 2586) còn cho người học tra DNS bằng dig/nslookup. Một trợ lý có công cụ tra cứu, hay một trang kiểm tra công khai, đọc được các bản ghi này. Vì vậy lý do trong lời giải sai về sự thật và mâu thuẫn với thân bài. Tôi hạ mức từ High xuống Medium vì đáp án được chấm vẫn đúng: phương án D (AI giải thích, IT kiểm) vẫn là cách hợp lý nhất. Có ba lý do. (1) Khoá DKIM chỉ tra được khi biết selector. (2) Bản ghi công khai không cho thấy công cụ gửi qua máy nào, cũng không cho thấy uy tín hay thư vào spam ra sao. (3) Sửa vẫn là việc của người quản lý tên miền. Phương án C chỉ đúng một phần, không thành đáp án tốt hơn. Người học không bị chấm sai, chỉ được dạy một lý do không đúng.",
+    "bang_chung": "https://www.rfc-editor.org/rfc/rfc7208 mục 3.1: 'SPF records MUST be published as a DNS TXT (type 16) Resource Record'. Thân bài sections[4].steps[1].detail: 'khai báo mà tên miền công ty đã công bố'. Bài 7 (id 2586): 'tra vi-du.vn bằng dig hoặc nslookup'."
+  },
+  {
+    "slug": "du-an-nho-so-do-tu-ten-mien-toi-trang-cua-ban",
+    "where": "sections[5].parts[1].options[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi đã đối chiếu, mâu thuẫn bên trong bài là có thật. Khuôn bốn cột được chấm good là chặng / ai quản lý / đăng nhập ở đâu / gọi ai khi hỏng. Khuôn này lặp lại ở application.message, list[1] và keyTakeaways[0], và bản trả lời mẫu của aiLab cũng đúng bốn cột đó. Khuôn không có cột ngày hết hạn, người đứng tên hay người dự phòng. Trong khi đó, phần còn lại của bài lại yêu cầu ba thông tin này. flow.steps[2] bảo tự điền 'ngày hết hạn' nhưng bảng không có chỗ để điền. list[2] nhắc 'ngày hết hạn'. comparison ghi sơ đồ dùng được phải có 'người dự phòng' và 'ngày hết hạn'. quiz[3] giả định có cột 'Ngày hết hạn'. quiz[0] chấm 'Ai đứng tên tài khoản... và người dự phòng' là mục đáng ghi nhất. summary.formula ghi 'người đứng tên'. realWorldExample và scenario xoay quanh tên miền sắp hết hạn và việc nó đứng tên email cá nhân. Người học làm đúng khuôn sẽ ra một bảng không ngăn được chính sự cố bài kể. Tôi hạ mức xuống Medium vì trong aiLab, phương án good vẫn tốt hơn hẳn phương án kia ('Làm bảng cho đẹp'), nên lựa chọn không bị chấm ngược. flow, comparison và quiz cũng vẫn dạy hai thông tin bị thiếu. Ý 'ai quản lý ≠ ai đứng tên' yếu hơn, vì feynman dùng 'ai quản lý' như nhãn chung, nhưng scenario s2 cho thấy hai thứ này khác nhau.",
+    "bang_chung": "Đọc lib/lessons-data/du-an-nho-so-do-tu-ten-mien-toi-trang-cua-ban.json. sections[5].parts[1].options[1]: 'Bảng bốn cột: chặng, ai quản lý, đăng nhập ở đâu'. sections[4].steps[2]: 'người quản lý và ngày hết hạn'. sections[6].left: 'người dự phòng... Có ngày hết hạn'. quiz[3]: 'thấy cột Ngày hết hạn'."
+  }
+]

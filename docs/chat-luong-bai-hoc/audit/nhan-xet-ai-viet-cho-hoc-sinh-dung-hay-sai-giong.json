@@ -1,0 +1,119 @@
+{
+  "slug": "nhan-xet-ai-viet-cho-hoc-sinh-dung-hay-sai-giong",
+  "id": 2030,
+  "unit": "L085-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[5].options[3]",
+      "quote": "Đọc như phụ huynh của em",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 24 ký tự, ngắn nhất duy nhất, cạnh phương án nhiễu 68 ký tự; lệch xa dải ±20% (AGENTS.md luật 6) và là mẹo \"chọn câu ngắn khác hẳn\".",
+      "nguon": null,
+      "de_xuat": "Kéo các nhiễu về cùng dải độ dài hoặc viết đáp án thành một mệnh đề đầy đủ (vd. nêu đọc để tìm câu nào làm phụ huynh bất ngờ); không cắt thêm nhiễu bằng cách bỏ sai lầm của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Câu nêu điểm số đúng với bảng điểm mà bạn vừa đối chiếu xong",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu đều tự kèm chữ \"đã kiểm\" (vừa đối chiếu xong, nhớ chính xác, đã có trong thông báo) nên tự loại mình; câu hỏi thành chọn phương án duy nhất không có cụm xác nhận.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là câu thật sự đáng ngờ ở mức thấp hơn, vd. câu khen chung chung hoặc câu nêu điểm trung bình môn mà chưa đối chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Đó là lỗi hiển thị nên chỉ cần tải lại trang là hết",
+      "loai": "quiz",
+      "vi_sao": "Phương án gần như vô nghĩa với tình huống (12 câu kết trùng trong bản nháp) - người học loại ngay, câu bốn phương án còn ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. \"Chỉ cần đổi vài từ đồng nghĩa ở 12 câu là đủ khác nhau\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Đó là dữ liệu cá nhân của học sinh, cần theo quy định của nhà trường",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài chỉ quy việc bảo vệ dữ liệu học sinh về \"quy định của nhà trường\"; dữ liệu cá nhân của trẻ em thuộc phạm vi pháp luật về bảo vệ dữ liệu cá nhân, không chỉ nội quy trường. Thân bài cũng chỉ có một dòng trong list và callout, không giải thích vì sao.",
+      "nguon": null,
+      "de_xuat": "Nêu ngắn rằng đây là dữ liệu cá nhân được pháp luật bảo vệ và nhà trường là đầu mối hướng dẫn; tra văn bản hiện hành trước khi nêu tên luật.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Nháp nhận xét bằng mã hoặc mô tả ẩn danh, không dán tên thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước lặp lại flow năm bước ở sections[4], diagram và summary.formula; cùng một quy trình xuất hiện bốn lần. List đứng liền khối closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói điều mới (vd. thứ tự ưu tiên khi chỉ có 30 phút: soát em có biến động trước, như scenario đã gợi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao câu nghe đúng vẫn có thể sai",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; mọi khối sau đó (flow, aiLab, comparison, scenario, callout, list) không có mạch heading dẫn lập luận. Cơ chế \"AI viết theo mẫu phổ biến\" chỉ được nêu trong một đoạn, không đi tiếp tới khi nào mẫu chung đúng/sai hay vì sao suy đoán tính cách là loại sai nguy hiểm nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề (vd. \"Câu đáng nghi nhất là câu đoán nguyên nhân\", \"Một chi tiết thật thắng ba tính từ\") với đoạn giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].title",
+      "quote": "Soát nhận xét AI đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh áo may sẵn - cũng là subtitle - nằm trong khối feynman, bị dồn vào mục gập \"Học sâu hơn\"; phần lớn người học không thấy trực giác mà subtitle hứa.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh vào paragraph sau heading đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Cuối kỳ bạn phải viết nhận xét cho cả lớp, và AI cho ra những câu mượt chỉ trong vài giây.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead nói gần cùng một câu (cuối kỳ, AI nháp trong vài giây); keyTakeaways[0] và summary.keyIdea cũng trùng ý.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (vd. câu nào trong nhận xét là câu rủi ro nhất).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].segments",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã; đối chiếu năm câu aiLab với hồ sơ Nam trong task: hai câu gắn error đúng là hai câu lệch, ba câu còn lại khớp hồ sơ."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đó là dữ liệu cá nhân của học sinh, cần theo quy định của nhà trường — ở 2026-11, dữ liệu học sinh do giáo viên đưa lên công cụ AI thuộc điều chỉnh của văn bản pháp luật nào (Luật Bảo vệ dữ liệu cá nhân, Nghị định 13/2023/NĐ-CP hay văn bản thay thế)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống Nam và Lan cụ thể, khối aiLab spotError gắn đúng hai câu lệch với hồ sơ, và bài nhấn đúng chỗ nguy hiểm nhất là AI suy đoán nguyên nhân/tính cách.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng nói với đồng nghiệp; nhưng chỉ một heading và quy trình soát lặp lại ở flow, list, diagram, summary nên đọc như checklist hơn là lập luận."
+}

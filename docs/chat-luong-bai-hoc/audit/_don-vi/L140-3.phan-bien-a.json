@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "email-cong-ty-va-ten-mien-ai-dang-gui-thu-thay-ban",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "SPF và DMARC là bản ghi TXT công khai, ai tra DNS cũng đọc được; chính thân bài (flow bước 2) nói hộp thư người nhận 'tìm khai báo mà tên miền công ty đã công bố', và bài 7 cùng chặng (cau-hinh-sai-tro-tenmien-ve-noi-khac) cho người học tra DNS bằng dig/nslookup. Câu 'Nó không nhìn được cấu hình thật, nên không báo được tình trạng' vì thế sai về sự thật và mâu thuẫn với thân bài; với một trợ lý có công cụ tra cứu, phương án nhiễu C đúng một phần. Hạ từ High xuống Medium: đáp án được chấm (D, giải thích khái niệm rồi đưa câu hỏi cho IT) vẫn là lựa chọn tốt nhất, nên điểm số không bị chấm sai. Đúng là có những phần người ngoài không thấy (selector DKIM, cấu hình phía công cụ gửi, báo cáo DMARC), nhưng lời giải nói chung chung là không thấy gì, chứ không nêu giới hạn hẹp đó.",
+    "bang_chung": "Tôi chạy dig +short TXT google.com và nhận \"v=spf1 include:_spf.google.com ~all\"; chạy dig +short TXT _dmarc.google.com và nhận \"v=DMARC1; p=reject; rua=mailto:mailauth-reports@google.com\" (đầu ra lưu ở scratchpad/verify-run/L140-3-a/dig-out.txt). Thân bài sections[4].steps[1].detail viết: 'tìm khai báo mà tên miền công ty đã công bố'. sections[3] viết: 'công ty chưa báo điều đó cho thế giới'."
+  },
+  {
+    "slug": "du-an-nho-so-do-tu-ten-mien-toi-trang-cua-ban",
+    "where": "sections[5].parts[1].options[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Khuôn bốn cột được chấm good (chặng, ai quản lý, đăng nhập ở đâu, gọi ai khi hỏng) và mẫu phản hồi tốt của aiLab không có cột ngày hết hạn, cũng không có cột người dự phòng. Trong khi đó flow bước 3 và list bước 3 bảo người học điền ngày hết hạn, comparison đòi 'người dự phòng' và 'ngày hết hạn lấy từ nguồn thật', quiz[0] chọn 'ai đứng tên + người dự phòng' là mục đáng ghi nhất, còn quiz[3] giả định bảng có cột 'Ngày hết hạn'. Cả realWorldExample lẫn scenario đều kể sự cố tên miền hết hạn khi tài khoản đứng tên cá nhân người đã rời đi. Như vậy khuôn mà bài dạy không chứa đúng thông tin bài dùng để ngăn sự cố, nên mâu thuẫn nội bộ là có thật. Lý lẽ 'ai quản lý khác ai đứng tên' yếu hơn: summary.formula ghi 'người đứng tên' cho chính cột này, nghĩa là bài dùng hai cụm như nhau. Hạ xuống Medium: đây là khối luyện tập hình thành, không chấm sai quiz, và phương án good vẫn hơn phương án nhiễu.",
+    "bang_chung": "sections[5].responses[0] có tiêu đề '| Chặng | Ai quản lý | Đăng nhập ở đâu | Gọi ai khi hỏng |', không có cột ngày hết hạn hay người dự phòng. sections[4].steps[2].detail viết 'người quản lý và ngày hết hạn'. sections[8] Bước 3 viết 'Tự điền người quản lý và ngày hết hạn'. quiz[3].question viết 'thấy cột Ngày hết hạn'. scenario s3 good viết 'người đứng tên, người dự phòng, ngày hết hạn'."
+  }
+]

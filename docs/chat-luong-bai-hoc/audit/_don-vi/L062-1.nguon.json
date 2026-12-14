@@ -1,0 +1,157 @@
+{
+  "unit": "L062-1",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt chạy đã cạn ngay từ truy vấn đầu tiên (giới hạn chung 200 lượt cho mọi agent). Chỉ mở được trực tiếp hai trang chính thức của payOS; các trang văn bản pháp luật (thuvienphapluat.vn, vbpl.vn) và tài liệu VNPAY/MoMo đều trả 403/404/từ chối kết nối. Vì vậy phần lớn khẳng định về luật để ở chua-xac-minh; các tên văn bản nêu trong ghi_chu là theo hiểu biết sẵn có, chưa đối chiếu nguồn, cần một lượt tra lại.",
+  "claims": [
+    {
+      "slug": "thanh-toan-cho-nguoi-dung-viet-nam",
+      "where": "summary.keyIdea (và explanation, keyTakeaways[0])",
+      "quote": "Giao dịch được chấp nhận và tiền về tài khoản là hai sự kiện cách nhau nhiều ngày",
+      "claim": "Với mọi đường thanh toán, tiền về tài khoản người bán cách thời điểm giao dịch được chấp nhận nhiều ngày.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://payos.vn/", "trich": "Tiền về trực tiếp tài khoản ngân hàng."}
+      ],
+      "de_xuat": "Viết lại cho đúng từng đường: ví/cổng thẻ quyết toán theo chu kỳ (thường tính bằng ngày); chuyển khoản nhanh/VietQR thẳng vào tài khoản của bạn thì tiền về gần như tức thì, còn khó khăn nằm ở khớp nội dung. Ví dụ: 'Với ví và thẻ, được chấp nhận và tiền về là hai sự kiện có thể cách nhau nhiều ngày'.",
+      "ghi_chu": "Bản thân explanation nói 'khác nhau giữa các cổng', nhưng summary và keyTakeaways khái quát thành mọi trường hợp. Mâu thuẫn với conceptTable của chính bài, nơi chuyển khoản nhanh là đường tiền vào thẳng tài khoản qua QR/số tài khoản."
+    },
+    {
+      "slug": "thanh-toan-cho-nguoi-dung-viet-nam",
+      "where": "explanation",
+      "quote": "diễn ra theo một chu kỳ đối soát riêng, thường tính bằng ngày và khác nhau giữa các cổng",
+      "claim": "Chu kỳ quyết toán của ví/cổng VN thường tính bằng ngày (T+1, T+2...).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ cách nói định tính (không nêu T+n cụ thể) là an toàn; nếu muốn nêu con số thì dẫn biểu phí/hợp đồng của từng cổng.",
+      "ghi_chu": "Không mở được biểu phí/điều khoản VNPAY, MoMo, OnePay, ZaloPay. Câu đã có 'khác nhau giữa các cổng' nên không sai về hình thức."
+    },
+    {
+      "slug": "thanh-toan-cho-nguoi-dung-viet-nam",
+      "where": "quiz[2].explanation (và quiz[2].options[1] là đáp án đúng)",
+      "quote": "Với giao dịch giá trị nhỏ, một khoản cố định vài nghìn đồng có thể ăn phần lớn biên lợi nhuận",
+      "claim": "Có cổng VN tính phí cố định mỗi giao dịch, cỡ vài nghìn đồng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://payos.vn/", "trich": "1.000 giao dịch / năm"}
+      ],
+      "de_xuat": "Không cần sửa nếu giữ định tính. Có thể bổ sung mô hình thứ ba thực tế đang có: tính theo gói số lượng giao dịch (như payOS), ngoài tỷ lệ % và cố định.",
+      "ghi_chu": "Theo hiểu biết sẵn có, nhiều cổng thẻ nội địa tính kiểu tỷ lệ % cộng một khoản cố định mỗi giao dịch (khoảng 1.000-2.000đ), nhưng chưa mở được biểu phí chính thức để xác nhận mức. payOS bán theo gói số giao dịch/năm, không phải %/cố định từng giao dịch."
+    },
+    {
+      "slug": "thanh-toan-cho-nguoi-dung-viet-nam",
+      "where": "sections[1].concepts[3].def",
+      "quote": "Phí cao hơn, tỷ lệ từ chối cao hơn với thẻ phát hành trong nước",
+      "claim": "Thẻ quốc tế phát hành trong nước bị từ chối với tỷ lệ cao hơn khi thanh toán qua cổng thẻ quốc tế.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Câu mơ hồ (thẻ quốc tế do ngân hàng VN phát hành? hay cổng quốc tế từ chối thẻ VN?). Nên nói rõ: 'cổng xử lý xuyên biên giới thường từ chối nhiều hơn với thẻ do ngân hàng trong nước phát hành' hoặc bỏ vế tỷ lệ từ chối nếu không có nguồn.",
+      "ghi_chu": "Không tìm được số liệu công khai về tỷ lệ từ chối; ngân sách tìm kiếm đã cạn."
+    },
+    {
+      "slug": "thanh-toan-cho-nguoi-dung-viet-nam",
+      "where": "quiz[3].explanation",
+      "quote": "Mọi cổng đều có một cách để hỏi lại trạng thái của một giao dịch",
+      "claim": "Mọi cổng thanh toán đều có API/cách hỏi lại trạng thái giao dịch.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://payos.vn/docs/api/", "trich": "GET /v2/payment-requests/{id} - lấy thông tin link thanh toán"}
+      ],
+      "de_xuat": "Thêm một vế cho chuyển khoản trực tiếp không qua cổng (tự nhận VietQR vào tài khoản): không có API hỏi lại, chỉ có biến động số dư/sao kê ngân hàng, nên phải khớp theo nội dung như flow ở sections[6].",
+      "ghi_chu": "Đúng với cổng (payOS có endpoint trả status; VNPAY có querydr theo hiểu biết sẵn có nhưng trang tài liệu không mở được). Với chuyển khoản trực tiếp không qua trung gian, khẳng định 'mọi' không áp dụng."
+    },
+    {
+      "slug": "thanh-toan-cho-nguoi-dung-viet-nam",
+      "where": "sections[1].concepts[2].def",
+      "quote": "Mã QR hoặc số tài khoản. Rẻ nhất, và đối soát khó nhất vì phải khớp theo nội dung chuyển khoản.",
+      "claim": "Chuyển khoản nhanh là đường rẻ nhất.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://payos.vn/", "trich": "không có phí trung gian, tiết kiệm tới 99% so với cổng truyền thống"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Nguồn là trang bán hàng của nhà cung cấp, chỉ đủ để coi là hợp lý. Trích là diễn giải của công cụ đọc trang, không phải nguyên văn."
+    },
+    {
+      "slug": "thanh-toan-cho-nguoi-dung-viet-nam",
+      "where": "sections[1].concepts[1].def",
+      "quote": "Đi qua chuyển mạch trong nước. Luồng khác thẻ quốc tế",
+      "claim": "Thẻ nội địa đi qua chuyển mạch trong nước (Napas).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Đúng theo hiểu biết chung (Napas), không mở được nguồn chính thức trong lượt này."
+    },
+    {
+      "slug": "dinh-danh-va-xac-thuc-nguoi-dung-vn",
+      "where": "practicePrompt.question / practicePrompt.options[0] (đáp án đúng)",
+      "quote": "Số điện thoại lúc đăng ký, căn cước và đối chiếu khuôn mặt trước lần rút đầu tiên",
+      "claim": "Với sản phẩm có ví nội bộ nạp/rút, đội tự chọn đặt bậc xác thực (chỉ cần trước lần rút đầu).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Thêm một câu vào explanation: một ví giữ tiền người dùng và cho rút ra có thể là dịch vụ trung gian thanh toán phải được NHNN cấp phép; nếu dùng ví điện tử được cấp phép thì việc định danh và sinh trắc học do quy định của ví quyết định, không phải đội tự chọn.",
+      "ghi_chu": "QUAN TRỌNG, cần tra lại: theo hiểu biết sẵn có (chưa đối chiếu nguồn) Nghị định 52/2024/NĐ-CP về thanh toán không dùng tiền mặt yêu cầu giấy phép cho dịch vụ ví điện tử; Thông tư 40/2024/TT-NHNN quy định định danh và đối chiếu sinh trắc học khi mở/dùng ví; Quyết định 2345/QĐ-NHNN yêu cầu xác thực sinh trắc học với giao dịch chuyển tiền trên ngưỡng. Nếu đúng, bài đang dạy chọn bậc theo thiệt hại cho một loại sản phẩm mà pháp luật đã định sẵn mức sàn cao - người học làm theo có thể vận hành ví không phép."
+    },
+    {
+      "slug": "dinh-danh-va-xac-thuc-nguoi-dung-vn",
+      "where": "explanation (và quiz[4], realWorldExample)",
+      "quote": "Quy định pháp luật là sàn bắt buộc và nó chỉ nói mức tối thiểu cho vài loại dịch vụ.",
+      "claim": "Pháp luật chỉ quy định mức xác thực tối thiểu cho vài loại dịch vụ; sản phẩm cộng đồng/không thu tiền chỉ cần đủ chặn tài khoản hàng loạt.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nêu ví dụ sàn pháp lý cụ thể: mạng xã hội phải xác thực tài khoản bằng số điện thoại di động Việt Nam (hoặc định danh điện tử). Khi đó realWorldExample 'sản phẩm cộng đồng' và đáp án quiz[4] 'Đủ để chặn tạo tài khoản hàng loạt, không hơn' cần ghi chú: không thấp hơn sàn pháp lý của loại dịch vụ.",
+      "ghi_chu": "Theo hiểu biết sẵn có (chưa đối chiếu, thuvienphapluat.vn trả 403): Nghị định 147/2024/NĐ-CP (hiệu lực 25/12/2024) buộc tài khoản mạng xã hội xác thực bằng số điện thoại di động VN. Nếu đúng, 'sản phẩm cộng đồng' trong bài nằm đúng vào loại có sàn bắt buộc."
+    },
+    {
+      "slug": "dinh-danh-va-xac-thuc-nguoi-dung-vn",
+      "where": "quiz[1].options[1] (đáp án đúng) và quiz[1].explanation",
+      "quote": "Số dùng một lần mua được, nên nó chặn tài khoản rác chứ không chứng minh danh tính",
+      "claim": "Có thể mua số điện thoại dùng một lần ở VN.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ý chính (số điện thoại chứng minh quyền kiểm soát một số, không chứng minh danh tính) vẫn đúng. Có thể bổ sung: dù đã chuẩn hoá thuê bao chính chủ, số vẫn mượn được, chuyển nhượng được, và số ảo/số nước ngoài vẫn có.",
+      "ghi_chu": "Theo hiểu biết sẵn có, VN đã siết chuẩn hoá thông tin thuê bao (Nghị định 163/2024/NĐ-CP), làm 'sim rác mua được' khó hơn trước; chưa đối chiếu nguồn. Bài đã nói 'mượn sim của người khác' ở scenario, là cách diễn đạt bền hơn."
+    },
+    {
+      "slug": "dinh-danh-va-xac-thuc-nguoi-dung-vn",
+      "where": "quiz[3].options[3] (đáp án đúng), application.secondary",
+      "quote": "Giữ kết quả xác thực và bỏ ảnh gốc, trừ khi có nghĩa vụ phải lưu",
+      "claim": "Mặc định không lưu ảnh giấy tờ gốc sau xác thực, trừ khi pháp luật buộc lưu.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nêu rõ trường hợp có nghĩa vụ lưu: đơn vị thuộc diện báo cáo phòng chống rửa tiền phải lưu hồ sơ nhận biết khách hàng theo thời hạn luật định; dữ liệu sinh trắc học là dữ liệu cá nhân nhạy cảm.",
+      "ghi_chu": "Theo hiểu biết sẵn có (chưa đối chiếu): Luật Phòng, chống rửa tiền 2022 yêu cầu lưu hồ sơ nhận biết khách hàng tối thiểu 5 năm; Nghị định 13/2023/NĐ-CP và Luật Bảo vệ dữ liệu cá nhân 2025 (hiệu lực 1/1/2026) điều chỉnh dữ liệu sinh trắc học. Lời khuyên của bài nhất quán với các quy định này vì đã có vế 'trừ khi có nghĩa vụ phải lưu'."
+    },
+    {
+      "slug": "dinh-danh-va-xac-thuc-nguoi-dung-vn",
+      "where": "diagram[2].label, sections[2].items[2]",
+      "quote": "Căn cước và đối chiếu khuôn mặt: chặn gần hết",
+      "claim": "Giấy tờ định danh phổ biến tên là 'căn cước'.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Theo hiểu biết sẵn có, Luật Căn cước 2023 (hiệu lực 1/7/2024) đổi tên thẻ CCCD thành thẻ căn cước, nên cách gọi trong bài là hiện hành. Chưa mở nguồn."
+    },
+    {
+      "slug": "giai-phau-mot-su-co-thanh-toan",
+      "where": "realWorldExample, sections[3]",
+      "quote": "Một cổng thanh toán gián đoạn bốn mươi phút vào buổi tối.",
+      "claim": "Ví dụ sự cố 40 phút, hơn 2.000 giao dịch treo, 3 ngày đối soát.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ví dụ không nêu tên cổng và đọc như một tình huống minh hoạ; nên ghi rõ là tình huống giả định để người học không coi đó là số đo thật.",
+      "ghi_chu": "Bài này không chứa khẳng định nào về luật, phí, hạn mức hay sản phẩm cụ thể; nội dung là nguyên tắc vận hành (ghi nhật ký trước khi gửi, chặn luồng mới, đừng thử lại), không hết hạn theo thời gian. Biểu đồ đã tự ghi là 'Mô hình minh hoạ'."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "unit": "L135-3",
+  "claims": [
+    {
+      "slug": "dua-trang-len-mang-can-nhac-gi-truoc",
+      "where": "sections[7] (aiLab spotError).segments[2].text",
+      "quote": "Giao hàng trong khu vực Quận 3 và Quận 10.",
+      "claim": "Dữ liệu minh hoạ dùng đơn vị hành chính cấp quận của TP.HCM (Quận 3, Quận 10).",
+      "ket_luan": "het-han",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/phuong-xom-chieu-tphcm-gom-nhung-phuong-nao-hinh-thanh-tu-172025-138053847.html", "trich": "Phường Xóm Chiếu TPHCM gồm những phường nào hình thành từ 1/7/2025?"},
+        {"url": "https://vnexpress.net/tp-hcm-giam-hon-60-phuong-xa-4874480.html", "trich": "giảm từ 273 phường, xã, thị trấn còn 102"},
+        {"url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/sau-sap-nhap-tphcm-con-quan-khong-138054448.html", "trich": "Sau sáp nhập TPHCM còn quận không? (tiêu đề; trang trả 403, không đọc được nội dung)"}
+      ],
+      "de_xuat": "Đổi thành tên phường mới (vd. 'Giao hàng trong các phường Bàn Cờ, Xuân Hòa, Nhiêu Lộc') hoặc giữ cách gọi dân gian có chữ 'cũ': 'khu vực Quận 3 và Quận 10 cũ'. Đoạn này không mang lỗi (không có 'error'), nên chỉ sửa câu chữ, không đổi cấu trúc block.",
+      "ghi_chu": "Việc TP.HCM sắp xếp lại cấp xã, có hiệu lực từ 1/7/2025, được xác nhận qua tiêu đề bài trên thuvienphapluat.vn và qua VnExpress (phương án 102 phường, xã). Văn bản gốc trên vbpl.vn/chinhphu.vn chưa mở được vì hết lượt tìm kiếm của lượt chạy này. Căn cứ theo trí nhớ, chưa kiểm bằng công cụ: Luật Tổ chức chính quyền địa phương 2025 và NQ 1685/NQ-UBTVQH15. Tên phường mới gợi ý cũng từ trí nhớ (Q3 cũ: Bàn Cờ, Xuân Hòa, Nhiêu Lộc; Q10 cũ: Diên Hồng, Vườn Lài, Hòa Hưng), cần đối chiếu trước khi dùng. Ảnh hưởng thấp: đây là dữ liệu minh hoạ, không phải đáp án, và người dân vẫn quen gọi theo quận cũ."
+    },
+    {
+      "slug": "cap-nhat-trang-khi-gia-hoac-gio-doi",
+      "where": "quiz[4].explanation",
+      "quote": "AI không nhớ giữa các cuộc trò chuyện, và có ngày sửa không thay việc kiểm lại.",
+      "claim": "Trợ lý AI không có bộ nhớ giữa các cuộc trò chuyện.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context.md", "trich": "Memory: Free, Pro, Max ... 'on by default'; chat search 'enabled by default' (gói trả phí)"},
+        {"url": "https://openai.com/index/memory-and-new-controls-for-chatgpt/", "trich": "lightweight version of memory improvements that provides short term continuity across conversations"}
+      ],
+      "de_xuat": "Thay bằng: 'Đừng trông vào trí nhớ của AI: bộ nhớ giữa các cuộc trò chuyện có thể đang tắt, nhớ không đủ, và AI không tự kiểm lại giá hay giờ mở cửa. Có ngày sửa cũng không thay được việc kiểm lại.' Đáp án đúng và phương án nhiễu 'Để AI nhớ lần sửa trước và tự sửa lần sau' vẫn giữ được, vì lỗi của phương án nhiễu nằm ở chỗ 'tự sửa', không phải ở chỗ 'nhớ'.",
+      "ghi_chu": "Trang trợ giúp của Claude ghi rằng memory bật mặc định cho Free/Pro/Max, còn tìm kiếm chat cũ dành cho gói trả phí và bật mặc định. OpenAI: từ 3/6/2025, ChatGPT Free có bộ nhớ nhẹ xuyên cuộc trò chuyện, Plus/Pro tham chiếu toàn bộ lịch sử chat. Theo kết quả tìm kiếm (bài từ giữa 2025), tính năng này bật mặc định ngoài khu vực EEA/UK; trang OpenAI đã mở không nói rõ mặc định, và chưa thấy nguồn nào xác nhận trạng thái tháng 11/2026. Câu tuyệt đối 'AI không nhớ' là sai với cả hai trợ lý phổ biến. Không xếp Critical vì đáp án của câu hỏi vẫn đúng; đây chỉ là chi tiết trong lời giải."
+    }
+  ]
+}

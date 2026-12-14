@@ -1,0 +1,113 @@
+{
+  "slug": "khong-gian-du-an-gom-tai-lieu-mot-cho",
+  "id": 2252,
+  "unit": "L107-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "gom chúng vào một chỗ dùng chung để công cụ nhìn thấy mỗi lần bạn hỏi",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: lời dặn chung đúng là được đưa vào mỗi lần, nhưng với bộ tài liệu lớn nhiều công cụ chỉ truy xuất vài đoạn liên quan cho mỗi câu hỏi, nên câu hỏi tổng hợp ('mọi điều khoản thanh toán') có thể bị trả lời thiếu mà người học tưởng công cụ đã xem hết. Bài trước (bài 11 của chặng) dạy tài liệu dài có thể chỉ được đọc một phần, bài này lại nói ngược.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: tài liệu ít thì công cụ thường đọc hết, tài liệu nhiều thì nó tìm đoạn liên quan - hỏi tổng hợp thì kiểm xem nó có bỏ tệp nào không.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nhiều công cụ có chỗ để gom tài liệu và lời dặn một lần, gọi bằng những tên khác nhau.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không bao giờ nêu thuật ngữ phổ biến (Projects/project) mà dùng cụm tự chế 'chỗ dùng chung' xuyên suốt, nên người học khó tìm đúng tính năng trong giao diện; chuẩn mục 6 yêu cầu giữ thuật ngữ Anh phổ biến.",
+      "nguon": null,
+      "de_xuat": "Nêu một lần 'thường gọi là Projects (dự án)' rồi dùng 'không gian dự án' thống nhất với tiêu đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "Lời dặn chung, đọc mỗi lần bạn hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: không giải thích lời dặn chung khác gì phần giới thiệu về bạn ở bài 9 của chặng (áp dụng mọi cuộc trò chuyện) và thứ tự ưu tiên khi hai lời dặn mâu thuẫn; bài không nối với bài trước bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: lời dặn toàn cục cho mọi việc, lời dặn dự án cho một khách; khi mâu thuẫn thì ghi rõ trong lời dặn dự án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vấn đề: dán lại và dặn lại mỗi ngày",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ có một heading cho cả bài; list, comparison, flow, callout không có heading dẫn nên heading không thành chuỗi lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison (vd. 'Lời dặn tốt là lời dặn đo được') và trước callout dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[3]",
+      "quote": "Kiểm tra công ty cho phép dùng công cụ đó với tài liệu này.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý lặp năm lần (list, flow steps[1], callout, quiz[4], application); list và comparison đứng liền không có đoạn nối, rồi flow lặp lại list theo đúng thứ tự.",
+      "nguon": null,
+      "de_xuat": "Giữ ý dữ liệu ở callout; bỏ list hoặc biến nó thành paragraph giải thích vì sao mỗi khách một chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Công cụ từ chối đọc những tài liệu có nhiều hơn một tên riêng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa; cùng câu 'chạy chậm hơn hẳn' và 'chỉ trả lời khách đầu tiên' cũng không phải sai lầm người học mắc, nên câu thành câu một đáp án hiển nhiên.",
+      "nguon": null,
+      "de_xuat": "Thay bằng rủi ro người học thật hay nghĩ, vd. 'Công cụ cần lời dặn dài gấp đôi', 'Chỉ rủi ro khi hai khách cùng ngành'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Công cụ luôn trả lời đúng mọi câu về khách hàng",
+      "loai": "quiz",
+      "vi_sao": "Câu gần như hỏi định nghĩa với nhiễu 'luôn đúng', 'tự sửa lỗi' bị loại ngay; đáp án đúng còn là phương án ngắn nhất.",
+      "nguon": null,
+      "de_xuat": "Hỏi hệ quả: 'Sau khi gom, điều gì bạn vẫn phải tự làm?' với nhiễu là những việc người học tưởng được tự động hoá.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Gom một lần, dặn một lần, mỗi khách một chỗ riêng.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại summary.keyIdea và feynman.oneLiner thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho closing một giới hạn: chỗ chung tiết kiệm công nhưng không thay việc kiểm câu trả lời.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "\"gom chúng vào một chỗ dùng chung để công cụ nhìn thấy mỗi lần bạn hỏi\" — Projects của các công cụ AI ở 2026-11 đưa toàn bộ tài liệu vào mỗi câu hỏi hay chỉ truy xuất đoạn liên quan?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phần lời dặn đo được (độ dài, xưng hô, chỉ dựa trên tài liệu, thiếu thì nói chưa có) được dạy rồi luyện ngay trong aiLab và practicePrompt.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng dùng cụm tự chế 'chỗ dùng chung' thay thuật ngữ phổ biến và lặp ý dữ liệu tới năm lần."
+}

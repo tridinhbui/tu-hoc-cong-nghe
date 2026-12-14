@@ -1,0 +1,129 @@
+{
+  "slug": "mini-project-goi-tai-lieu-mot-tiet-hoc",
+  "id": 2024,
+  "unit": "L084-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Làm phiếu bài tập trước khi có giáo án hay dùng ba công cụ khác nhau thì càng khó khớp nhau hơn.",
+      "loai": "dap-an",
+      "vi_sao": "Khẳng định quá tay: thiết kế ngược (backward design, Wiggins & McTighe) — một cách soạn bài phổ biến trong đào tạo giáo viên — chủ động soạn bằng chứng đánh giá (phiếu, câu hỏi) trước rồi mới lập kế hoạch dạy. Phương án nhiễu tương ứng yếu vì thiếu mục tiêu, không vì làm phiếu trước; lời giải dạy một điều mà người học có kiến thức sư phạm sẽ phản bác.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: cái sai của phương án ấy là bắt đầu từ phiếu mà không có mục tiêu; nếu đã có mục tiêu thì soạn phiếu trước giáo án cũng là một cách hợp lệ (thiết kế ngược). Hoặc sửa phương án nhiễu thành 'Nhờ AI làm phiếu trước, chưa cần mục tiêu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "AI không tự nhớ lớp của bạn giữa các lần dùng nếu bạn không đưa lại thông tin.",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiều trợ lý AI phổ biến có tính năng bộ nhớ giữa các cuộc trò chuyện và dự án/hướng dẫn tuỳ chỉnh, nên câu tuyệt đối này không còn đúng chung; bài 2247 (bo-nho-cua-cong-cu-nho-gi-ve-ban) dạy đúng điều ngược lại: 'một số công cụ lưu vài điều về bạn để dùng lần sau'. Phương án nhiễu vẫn sai (bộ nhớ không thay được câu lệnh có cấu trúc), nhưng lý do đưa ra thì sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Kể cả khi công cụ có bộ nhớ, nó chỉ lưu vài điều rời rạc, không lưu khung câu lệnh cho từng loại tài liệu; câu lệnh đã lưu mới dùng lại được nguyên vẹn.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bạn đã học từng mảnh: chia tiết, tìm ví dụ, bắt lỗi, chỉnh độ khó.",
+      "loai": "bien-tap",
+      "vi_sao": "lead gần trùng whyItMatters ('Bốn bài trước dạy từng mảnh: chia tiết, tìm ví dụ, bắt lỗi, chỉnh độ khó'); câu 'Giáo án nói dạy gì, phiếu bài tập kiểm điều đó, câu khởi động dẫn vào' xuất hiện nguyên văn ở cả explanation và sections[3]; closing[0] lặp summary.keyIdea và keyTakeaways[0].",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (ví dụ: mảnh nào dễ vỡ nhất khi ghép), và đổi câu trong sections[3] thành phần giải thích vì sao lệch xảy ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bài này ghép chúng lại cho một tiết thật của bạn",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói là ghép bốn mảnh nhưng quy trình chỉ dùng mảnh 'chia tiết' (bài 1); không bước nào dùng ví dụ đời thường (bài 2), bắt lỗi kiến thức (bài 3) hay chỉnh độ khó (bài 4). Mini project vì vậy không nối với bài trước bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow một bước 'kiểm lỗi kiến thức trong giáo án' và một lựa chọn 'phiếu hai mức độ' dẫn về bài 4; hoặc sửa câu mở bài cho đúng phạm vi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nếu nhờ AI làm cả ba cùng lúc, mỗi thứ có thể đi một hướng",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu và hơi lệch với chính quiz[0].explanation ('AI hoàn toàn làm được nhiều thứ trong một lệnh, nhưng bạn khó kiểm sự khớp'): lý do thật là thiếu điểm duyệt giữa các bước, không phải AI tự làm lệch. Bài chỉ có một heading ('Vì sao làm lần lượt'), phần còn lại không có heading nên không thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Viết paragraph nói rõ: làm lần lượt tạo một điểm duyệt — bạn sửa giáo án trước, rồi phiếu bám bản đã sửa; thêm heading cho phần kiểm mối nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Xem ba tài liệu có cùng phông chữ và cùng cỡ chữ không",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của câu này đều là chuyện trình bày (phông chữ, đầu trang, số trang) mà không giáo viên nào coi là bước kiểm quan trọng nhất; câu đoán được mà không cần học bài. quiz[0].options[1] 'AI chỉ làm được một việc mỗi lần gửi' cũng là nhiễu yếu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Nhờ AI đọc lại cả gói và xác nhận đã khớp' hoặc 'Chỉ đọc lại giáo án vì phiếu được làm từ giáo án'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "nên bỏ câu đó và cộng lại số phút của giáo án",
+      "loai": "bien-tap",
+      "vi_sao": "Bỏ một câu ở phiếu rồi 'cộng lại số phút của giáo án' không có liên hệ được giải thích (chỉ hợp lý nếu phần làm phiếu có thời lượng riêng trong giáo án).",
+      "nguon": null,
+      "de_xuat": "Nói rõ: bỏ câu 5 thì phần tự làm ngắn đi vài phút, nên cộng lại để biết còn dư thời gian.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "mỗi thứ dài tuỳ ý",
+      "loai": "bien-tap",
+      "vi_sao": "Chi tiết 'mỗi thứ dài tuỳ ý' không liên quan tới câu hỏi về thứ tự làm và làm câu hỏi khó hiểu.",
+      "nguon": null,
+      "de_xuat": "Bỏ cụm này.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -I check.py trong thư mục tạm: 6 đáp án quy đồng/so sánh/cộng phân số đều đúng (3/6,2/6; 8/12,9/12; 3/12,10/12; 4/10>3/10; 9/24,4/24; 5/6)."
+    },
+    {
+      "where": "sections[4].steps",
+      "ket_qua": "khop",
+      "ghi_chu": "Tổng thời lượng 3+5+5+3+4 = 20 phút, khớp tiêu đề '20 phút'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không tự nhớ lớp của bạn giữa các lần dùng nếu bạn không đưa lại thông tin. — kiểm tính năng bộ nhớ giữa các cuộc trò chuyện của ChatGPT/Gemini/Claude ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bo-nho-cua-cong-cu-nho-gi-ve-ban",
+      "noi_dung": "Bài 2247 dạy rằng một số công cụ lưu thông tin về người dùng giữa các cuộc trò chuyện; quiz[4].explanation của bài này nói AI không tự nhớ lớp của bạn giữa các lần dùng."
+    }
+  ],
+  "diem_manh": "aiLab cho thấy đầu ra thật (phiếu 6 câu ghi bước, kèm đáp án đúng) và tương phản rõ với hai đầu ra kém, nên người học thấy được hệ quả của từng phần câu lệnh.",
+  "giong_van": "Câu ngắn, tự nhiên, sát việc của giáo viên; nhưng chỉ một heading, lead lặp whyItMatters, và tên 'mini project' hứa ghép bốn bài mà quy trình chỉ dùng một."
+}

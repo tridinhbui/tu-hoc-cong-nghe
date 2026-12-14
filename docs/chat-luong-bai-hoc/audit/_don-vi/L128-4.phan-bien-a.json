@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-du-an-luong-de-nghi-mua-sam-co-duyet-va-ghi-so",
+    "where": "quiz[4]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng về mặt chữ: thân bài này không có khối nào dạy xử lý sự cố sau khi chạy thật (chỉ grep thấy 'Tạm dừng'/'sửa dòng' trong quiz[4]). Nhưng đây là bài mini dự án tổng hợp, và thao tác 'tạm dừng luồng khi thấy bất thường' đã được dạy ở chặng trước: Chặng 51 Bài 17 có scenario chọn đúng 'Tạm dừng luồng...' và Chặng 51 Bài 19 dạy ghi 'ai quyết dừng' khi lỗi. Phần 'tìm nguyên nhân bằng một ca thử' là chính trọng tâm của bài (ba ca thử, kết quả mong đợi). Ba phương án sai đều bị loại được bằng nguyên tắc của chính bài: để chạy tiếp thì sai lan ra (scenario bad_launch: kế toán cộng nhầm 4 triệu), bật ngay mà không thử thì trái với 'thử trước rồi mới cho người thật dùng' ở whyItMatters. Vậy đây là câu vận dụng, người học hiểu bài trả lời được. Không đến mức High. Cùng lắm là thiếu một câu nối trong thân bài, mức Low.",
+    "bang_chung": "grep 'Tạm dừng|dừng luồng' trong lessons-data/mini-du-an-luong-de-nghi-mua-sam...json chỉ khớp quiz[4]. luong-gui-nham-nguoi-va-cach-chan-truoc.json (Chặng 51, Bài 17) sections[8] scenario s1: lựa chọn đúng 'Tạm dừng luồng và chuyển sang danh sách nhận cố định do bạn duyệt'. khi-cong-cu-doi-cach-hoat-dong-luong-hong.json (Chặng 51, Bài 19) sections[8]: 'Ghi khi lỗi thì xem nhật ký ở đâu, ai quyết dừng, báo ai'. Bài đang xét: whyItMatters 'thói quen thử trước bằng ca thử rồi mới cho người thật dùng'; scenario bad_launch 'Kế toán cộng nhầm 4 triệu'."
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "ky-thuat-giai-doan-dau-khoi-nghiep",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+    "total": 72.5,
+    "critical": false,
+    "ly_do_chinh": "Lập luận đúng và heading thành mạch (ràng buộc là số lần thử, tách phần chắc/phần dò, nợ có điều kiện, nợ dữ liệu đắt nhất qua cơ chế di trú); nhưng quiz chỉ hỏi lại câu trong bài, quiz[2].explanation gọi đáp án theo vị trí ('hệ quả của yếu tố đầu', sau khi đảo thì trỏ vào 'Số lượng nợ tích luỹ quá lớn') và quiz[3] có nhiễu gần như cũng đúng ('ảnh hưởng tới nhiều phần của hệ thống hơn'). Ý lặp nguyên văn qua closing/keyTakeaways/summary/feynman, các ngưỡng 'một nghìn người dùng', 'năm người' không ghi là minh hoạ, không có ví dụ cụ thể dòng ghi nợ trông thế nào."
+  }
+]

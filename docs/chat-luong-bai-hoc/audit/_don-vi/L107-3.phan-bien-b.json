@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "chi-phi-that-cua-mot-cong-cu-ai",
+    "where": "sections[5].params[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật. Biểu đồ chỉ có ba thanh trượt (tk, kl, cp), không có thanh nào cho 'phút làm với AI'. Series 'Phút tiết kiệm (chưa kiểm lại)' = x*tk, nên tk phải là phút tự làm trừ phút soạn với AI (18 trong ví dụ 30/12/10). Nhãn lại mở đầu bằng 'Phút tự làm', và application bảo ghi ba con số (tự làm, làm với AI, kiểm lại) rồi kéo thanh trượt. Người học ghi 30 vào ô có nhãn 'phút tự làm' thì ra con số thổi phồng, đúng sai lầm mà quiz[0] gọi là 20 phút. Tôi hạ mức xuống Medium vì có hai chỗ gỡ một phần: caption ghi 'phút tiết kiệm mỗi việc', còn legend ghi 'Phút tiết kiệm'. Biểu đồ cũng không được chấm điểm, nên lỗi không làm lệch số liệu nào; nó chỉ dạy sai cách tính.",
+    "bang_chung": "Ví dụ trong bài: 30 phút tự làm, 12 phút soạn, 10 phút kiểm, 10 lần mỗi tuần. Nếu nhập tk=30, kl=10, cp=0 thì x*(tk-kl)-cp = 10*(30-10) = 200. Nếu nhập tk=18 (= 30 - 12) thì 10*(18-10) = 80, khớp realWorldExample và aiLab. Chênh 120 phút mỗi tuần (gấp 2,5 lần). Application: 'Ghi ba con số vào một dòng ... rồi kéo thanh trượt'. Hai con số tự làm và làm với AI không có ô nhập riêng."
+  },
+  {
+    "slug": "quy-tac-chon-cong-cu-theo-viec-mot-trang",
+    "where": "quiz[1].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi nhắm vào mệnh đề 'vì tốt hơn' trong dòng mẫu, và đáp án D sửa đúng chỗ đó. D cũng khớp nguyên văn keyTakeaways[2] ('Tốt hơn phải đi với tiêu chí và ngày'), flow bước 2 ('Không ghi tốt hơn. Ghi tốt ở điểm nào') và ngày thử. Phương án B ghép hai ý. Ý 'tên người đã thử' không thuộc dòng chuẩn của bài: list sections[3], summary.formula và application đều không có cột người thử. Cột feynman 'Ngày và người thử dụng cụ' thuộc phép so sánh hộp dụng cụ; cột AI tương ứng ghi 'Ngày thử và mức chắc chắn'. practicePrompt còn nói tên người viết không thay được lý do. Ý 'số lần đã dùng' gần với mức chắc chắn mà bài có dạy, nên B chỉ đúng một nửa. Trong câu một đáp án, D rõ ràng là phương án tốt nhất. Điểm yếu nhỏ có thật: lời giải không đáp vế 'số lần'. Nên thêm một câu như 'số lần thử là mức chắc chắn, nhưng thiếu tiêu chí thì vẫn không kiểm được'.",
+    "bang_chung": "Trích bài. sections[3].items: 'Ngày thử và mức chắc chắn: mới thử một lần hay đã lặp lại.' Không mục nào ghi tên người thử. summary.formula: 'Loại việc + công cụ + lý do + cách kiểm + dữ liệu được phép + ngày thử'. feynman rows[3], cột AI: 'Ngày thử và mức chắc chắn của dòng đó'. practicePrompt.explanation: 'tên người viết cũng không thay được lý do'."
+  }
+]

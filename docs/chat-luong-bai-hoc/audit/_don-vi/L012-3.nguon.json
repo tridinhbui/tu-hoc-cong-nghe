@@ -1,0 +1,25 @@
+{
+  "unit": "L012-3",
+  "claims": [
+    {
+      "slug": "ba-loai-tin-hieu-so-lieu-nhat-ky-dau-vet",
+      "where": "quiz[0].explanation",
+      "quote": "Tỷ lệ chi phí giữa hai loại thường là vài bậc.",
+      "claim": "Chi phí lưu trữ nhật ký (log) so với số liệu (metric) cho cùng một lưu lượng thường chênh nhau vài bậc độ lớn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://opentelemetry.io/docs/concepts/signals/metrics/",
+          "trich": "Unlike logs, this cost scales with the number of distinct attribute combinations"
+        },
+        {
+          "url": "https://prometheus.io/docs/prometheus/latest/storage/",
+          "trich": "Prometheus stores an average of only 1-2 bytes per sample."
+        }
+      ],
+      "de_xuat": "Giữ nguyên, hoặc thêm điều kiện cho chính xác: 'Với lưu lượng lớn và số nhãn vừa phải, chi phí thường chênh vài bậc; số liệu có nhiều nhãn (cardinality cao) thì khoảng cách thu hẹp.'",
+      "ghi_chu": "Không nguồn chính thức nào nêu thẳng một tỷ lệ cụ thể; kết luận dựa trên cơ chế được tài liệu chính thức xác nhận. OpenTelemetry nói chi phí số liệu tăng theo số tổ hợp thuộc tính chứ không theo lượng yêu cầu như nhật ký; Prometheus nêu khoảng 1-2 byte mỗi mẫu. Tự tính ví dụ: 1 bộ đếm lấy mẫu mỗi 15 giây trong một ngày là khoảng 5.760 mẫu, tức chừng 10 KB; một triệu dòng nhật ký vài trăm byte mỗi dòng là hàng trăm MB, chênh khoảng 4 bậc. Mức chênh thật phụ thuộc lưu lượng và cardinality. Lượt tìm kiếm web của phiên đã hết hạn mức sau truy vấn đầu tiên nên không đối chiếu được trang giá của nhà cung cấp; hai nguồn trên được mở trực tiếp."
+    }
+  ]
+}

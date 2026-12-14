@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "freelancer-du-an-nho-bo-bao-gia-va-hoa-don-mau",
+    "where": "quiz[4]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đúng về mặt dữ kiện: trong sections không khối nào nói về việc cập nhật mẫu SAU khi đã dùng, hay lấy 'sửa tay lặp lại' làm dấu hiệu để cập nhật; ý này chỉ có ở keyTakeaways[4], quiz[4] và lời giải của nó. Nhưng mức High là thổi phồng. (1) Thân bài dạy ý liền kề: flow bước 4 'Thử và ghi lại chỗ cần chỉnh', list mục 4 'ghi chỗ cần sửa', scenario nhánh bad_memory (ghi chú trong đầu thì quên, phải sửa thẳng vào mẫu), application.secondary 'để chỉnh lần sau'. Tức là bài có dạy nguyên tắc 'chỗ nào phải chỉnh thì sửa vào mẫu', chỉ là ở bước thử trước khi dùng chứ không phải trong lúc dùng. (2) keyTakeaways cũng là nội dung người học được xem, nên ý này không hoàn toàn vắng khỏi bài. (3) Ba phương án nhiễu (cập nhật hằng tuần dù không có lý do, mẫu hỏng khi AI ra bản mới, không bao giờ sửa) loại được bằng suy luận chung, nên câu này vẫn trả lời được và không chấm sai người hiểu bài. Lỗi có thật nhưng chỉ là thân bài phủ thiếu, thêm một câu vào flow hoặc closing là đủ.",
+    "bang_chung": "grep 'lặp lại|sửa tay|cập nhật' trong lib/lessons-data/freelancer-du-an-nho-bo-bao-gia-va-hoa-don-mau.json chỉ khớp quiz[4] (question, option, explanation) và keyTakeaways[4] 'Chỗ nào bạn sửa tay lặp lại thì đưa vào mẫu.'; sections[4] flow bước 4: 'Thử và ghi lại chỗ cần chỉnh'; scenario bad_memory: 'Bạn quên. Vài tuần sau tin nhắc gửi đi với con số cũ'"
+  }
+]

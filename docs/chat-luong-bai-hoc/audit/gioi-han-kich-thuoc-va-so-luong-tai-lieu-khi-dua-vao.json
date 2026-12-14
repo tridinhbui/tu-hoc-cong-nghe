@@ -1,0 +1,130 @@
+{
+  "slug": "gioi-han-kich-thuoc-va-so-luong-tai-lieu-khi-dua-vao",
+  "id": 2292,
+  "unit": "L111-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].steps[2].detail",
+      "quote": "Nếu công cụ trả lời đúng, nó đã đọc tới đó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dựng mô hình 'đọc tuần tự tới một giới hạn rồi cắt' (chart min(x, limit), 'chỉ đọc phần đầu của thư mục'), nên kết luận một câu hỏi kim-đáy-bể trả lời đúng chứng tỏ công cụ 'đã đọc tới đó'. Trợ lý đọc tài liệu phần lớn lấy vài đoạn khớp câu hỏi (chính bài 1 của chặng dạy vậy): câu hỏi về một chi tiết trả lời đúng chỉ chứng tỏ đoạn đó tìm được, không chứng tỏ câu hỏi tổng hợp như 'tháng nào thấp nhất' hay 'hợp đồng nào hết hạn quý 4' đã xét mọi file. Người học làm đúng bước kiểm này rồi tin câu trả lời tổng hợp - đúng lỗi bài muốn ngăn.",
+      "nguon": null,
+      "de_xuat": "Nói rõ phép thử chỉ chứng minh file được dùng được; với câu hỏi tổng hợp (liệt kê mọi, lớn nhất, thấp nhất) yêu cầu trả lời theo từng file và đối chiếu số file được nhắc với số file tải lên.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s2.text",
+      "quote": "Nó chỉ đọc phần đầu của thư mục.",
+      "loai": "ky-thuat",
+      "vi_sao": "Scenario khẳng định cơ chế 'đọc phần đầu thư mục' như sự thật, trong khi thứ tự trong thư mục không phải thứ tự công cụ xử lý và nhiều công cụ dùng tìm đoạn liên quan thay vì cắt cuối. Một bỏ sót có thể do câu hỏi tổng hợp chỉ lấy vài đoạn, không phải do vị trí file.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Công cụ không tìm thấy nội dung hợp đồng thứ 38 khi trả lời câu hỏi chung' và để phần giải thích ở mức nguyên nhân có thể.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Cô hỏi ngược: 'Bạn đã đọc những file nào?' và thấy danh sách thiếu bốn tháng.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế dùng lời tự khai của công cụ làm căn cứ chẩn đoán, trong khi quiz[1] và quiz[4] dạy rằng hỏi công cụ về chính nó 'có thể nhận câu rồi mà không có căn cứ' và 'có thể nói sai'. Bài tự mâu thuẫn về cách kiểm.",
+      "nguon": null,
+      "de_xuat": "Đổi bước chẩn đoán thành phép thử của bài: hỏi một chi tiết đã biết ở từng tháng bị thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Nén file thường không đổi số trang công cụ phải đọc",
+      "loai": "quiz",
+      "vi_sao": "Giới hạn tải lên thường tính cả dung lượng (MB) chứ không chỉ số trang; một PDF scan 300 trang bị từ chối vì dung lượng thì giảm dung lượng (nén ảnh trong PDF) có thể giúp được. Lý do lời giải đưa ra không đúng cho trường hợp đó; nhiễu chỉ sai vì 'dạng nén' (zip) thường không được nhận, điều lời giải không nói.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: 'File nén dạng zip thường không được nhận; nếu file bị từ chối vì dung lượng thì giảm dung lượng PDF có thể giúp, nhưng tách theo chương còn giữ được trọn ý từng phần.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Công cụ luôn đọc hết nên câu trả lời chắc chắn đầy đủ",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là 'vì sao không nên tin'; phương án này nói nên tin, nên không trả lời câu hỏi và bị loại về hình thức. Hai nhiễu còn lại (tự xoá file trên máy, chỉ đúng khi có từ mười file) là nhiễu vô lý. Câu thành một phương án.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu thật: 'Công cụ đọc hết nhưng nhầm lẫn khi file nhiều' hoặc 'Vì tải nhiều file làm công cụ trả lời chậm và hết thời gian'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Công cụ luôn đúng, còn trí nhớ của bạn bị nhầm",
+      "loai": "quiz",
+      "vi_sao": "Câu đã nói 'bạn biết chắc ít nhất 5', nên 'trí nhớ bạn nhầm' và 'nên tin danh sách' bị loại ngay; nhiễu về chữ cái đầu cũng không phải sai lầm thật. Câu luyện tập không còn phân biệt được gì.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu gần đúng: 'Hai hợp đồng kia hết hạn đúng ngày 31/12 nên công cụ không tính vào quý 4'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khi nào bị bỏ sót",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading dạng nhãn; trực giác nằm trong khối feynman bị gập. Thân bài nhìn thấy không giải thích vì sao bỏ sót xảy ra âm thầm, chỉ nêu 'có hai kiểu'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề và một đoạn cơ chế: câu hỏi tổng hợp cần mọi file nhưng công cụ chỉ lấy một phần để trả lời.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Chia nhóm nhỏ, kiểm bằng câu hỏi biết đáp án.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại summary.formula và keyTakeaways[2-3], không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết closing nói hệ quả: câu trả lời đầy đủ về hình thức không cho biết nó dựa trên bao nhiêu file.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính min(x, limit) và max(0, x - limit) ở x = 0, 50, 300, 600 với limit = 100, 300, 500: không NaN/Infinity, đường bỏ sót bắt đầu tăng đúng tại x = limit. Bài không có mã."
+    },
+    {
+      "where": "sections[7].nodes.good.text",
+      "ket_qua": "khop",
+      "ghi_chu": "3 hợp đồng ban đầu + 4 tìm thêm = 7, khớp 'bảy hợp đồng' và với bad_trust 'thêm bốn hợp đồng'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Kiểu âm thầm: file được nhận, nhưng chỉ một phần được dùng khi trả lời. - cần tra công cụ đọc tài liệu hiện hành (11/2026) nào cắt nội dung khi vượt giới hạn, công cụ nào lấy đoạn liên quan, để chọn mô hình giải thích đúng.",
+    "Tên file nằm trong danh sách chỉ nói rằng file đã được tải, chưa nói đã đọc toàn bộ - cần tra công cụ cụ thể có báo nguồn được xử lý một phần không."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "hoi-mot-tai-lieu-thay-vi-doc-het-30-trang",
+      "noi_dung": "Bài kia dạy công cụ chia tài liệu thành đoạn và 'lấy vài đoạn có vẻ khớp nhất với câu hỏi'; bài này giải thích bỏ sót bằng 'chỉ đọc phần đầu của thư mục' và coi trả lời đúng một chi tiết là bằng chứng 'đã đọc tới đó', không nối với cơ chế lấy đoạn."
+    }
+  ],
+  "diem_manh": "Cố ý không ghi con số giới hạn và chỉ về trang trợ giúp có ngày cập nhật, nên bài không lỗi thời; chart có thanh giới hạn giả định cho thấy phần bỏ sót tăng khi vượt ngưỡng.",
+  "giong_van": "Câu ngắn, dễ hiểu, ẩn dụ người bạn đọc hộ hồ sơ tự nhiên; nhưng một heading duy nhất và nhiều nhiễu vô lý làm bài nhẹ hơn mức Trung bình."
+}

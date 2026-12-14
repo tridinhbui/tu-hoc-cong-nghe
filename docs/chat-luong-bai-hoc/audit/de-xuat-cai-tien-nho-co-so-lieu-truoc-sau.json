@@ -1,0 +1,104 @@
+{
+  "slug": "de-xuat-cai-tien-nho-co-so-lieu-truoc-sau",
+  "id": 2177,
+  "unit": "L099-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.s2.choices[0].label",
+      "quote": "Nói đó là ước tính dựa trên khoảng cách 5 mét mới thay vì 20 mét và xin thử một tuần để đo thật",
+      "loai": "su-pham",
+      "vi_sao": "Nút s2 nói rõ 0,8 phút là \"số AI đề xuất sau khi bạn nhờ ước hộ\", vậy lựa chọn được thưởng ending good là trình bày con số của AI như ước tính của chính mình kèm một lý do dựng sau - trái với luật bài dạy ở sections[5] \"đừng để AI ước thay bạn\". Lý do ấy còn không ra được con số: 5/20 = 1/4, 2 phút x 1/4 = 0,5 phút, không phải 0,8 (đã tính lại).",
+      "nguon": null,
+      "de_xuat": "Đổi lựa chọn đúng thành \"Nói thẳng đó là số AI ước, chưa kiểm, và xin thử một tuần để đo thật\"; hoặc sửa s2 để 0,8 là số bạn tự ước theo cách đã ghi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "kệ mới cách chuyền 5 mét thay vì 20 mét nên chuyến đi còn khoảng một phần tư",
+      "loai": "ky-thuat",
+      "vi_sao": "Ví dụ cách ước suy ra 2 x 1/4 = 0,5 phút, trong khi mọi chỗ khác (quiz[2], chart, aiLab, scenario) dùng 0,8 phút; và giả định thời gian tỷ lệ với khoảng cách bỏ qua phần cố định (tìm, lấy, ký nhận vật tư) mà không nói ra - đúng loại ước tính lạc quan bài muốn người học tránh.",
+      "nguon": null,
+      "de_xuat": "\"...đường đi còn một phần tư, nhưng thời gian tìm và lấy vật tư không đổi, nên mỗi chuyến còn khoảng 0,8 phút thay vì 2\" - vừa khớp số, vừa dạy phần cố định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Tiết kiệm mỗi ca = số lần x (thời gian trước - thời gian sau).",
+      "loai": "su-pham",
+      "vi_sao": "Quiz[0] khẳng định số liệu để \"so sánh lợi ích với chi phí\", nhưng bài không bao giờ làm phép so sánh đó: 14,4 phút/ca so với nửa ngày công hai người (~8 giờ công) cho hoà vốn sau khoảng 33 ca. Thiếu luôn các bẫy đo thường gặp (người bị bấm giờ đi nhanh hơn, ca khác nhau, quy phút ra giờ công theo số người). Cơ chế dừng ở công thức nhân.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau chart quy 14,4 phút/ca ra số ca hoà vốn và nêu một bẫy đo; chart có thể thêm đường chi phí cố định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đo trước, ước sau, ghi rõ cách ước",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ một heading; paragraph → chart → list → flow → callout đứng dưới cùng một heading nên không đọc ra được mạch lập luận (đo → ước → so với chi phí → kiểm số AI).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần chi phí và phần kiểm số AI, vd. \"Số phút chỉ thuyết phục khi đặt cạnh chi phí\", \"AI tính đúng phép nhân nhưng hay thêm phần trăm không ai đo\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "AI sắp xếp chữ và bảng; nó không được tự thêm số liệu chưa đo.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng whyItMatters (\"AI giúp bạn sắp xếp chữ và bảng, còn con số phải do bạn đo.\"), summary.keyIdea (\"AI chỉ sắp xếp chữ và bảng\"), summary.commonMistake và closing[0].",
+      "nguon": null,
+      "de_xuat": "Viết lại một trong các vị trí để thêm góc nhìn, vd. keyTakeaways: \"Mọi số trên trang phải trả lời được câu 'lấy ở đâu?'.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "22,8 phút (24 - 1,2, lấy nhầm số hiệu một chuyến trừ tổng)",
+      "loai": "bien-tap",
+      "vi_sao": "Phép tính đúng (24 - 1,2 = 22,8) nhưng chú thích nói ngược chiều: đây là tổng trừ hiệu một chuyến, không phải hiệu một chuyến trừ tổng; \"số hiệu\" cũng khó hiểu.",
+      "nguon": null,
+      "de_xuat": "\"22,8 phút (24 - 1,2, lấy tổng trước trừ chênh lệch của một chuyến)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "đường xanh là thời gian đi lại trước, đường kia là sau",
+      "loai": "bien-tap",
+      "vi_sao": "ChartBlock tô hai series bằng brand-600 và brand-300, đều là xanh, nên \"đường xanh\" không phân biệt được hai đường.",
+      "nguon": null,
+      "de_xuat": "\"đường đậm là trước, đường nhạt là sau\" hoặc gọi theo nhãn chú giải \"Trước khi dời\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Màu chữ của bảng số liệu trong bản đề xuất",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu (độ dài phần mở đầu, màu chữ, tên đề xuất) đều không phải thứ người học thật sự kiểm trước; câu hỏi trả lời được không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu là mục số khác: \"Số chuyến mỗi ca AI chép lại\", \"Đơn vị phút hay giờ trong bảng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Hai câu quiz tính toán có phương án nhiễu mang đúng phép tính sai (chia thay nhân, quên nhân số chuyến, lấy tổng sau làm phần tiết kiệm), tất cả đã tính lại và khớp.",
+  "giong_van": "Rõ, gần gũi với tổ sản xuất, câu ngắn; nhưng chỉ một heading và ý \"AI chỉ sắp chữ, số do bạn đo\" lặp ở bốn trường."
+}

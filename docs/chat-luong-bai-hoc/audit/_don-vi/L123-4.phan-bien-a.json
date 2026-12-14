@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-quy-trinh-theo-doi-cong-cu-ai-moi-mot-gio-moi-thang",
+    "where": "sections[4].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Phần bác được: nếu đọc riêng câu này thì một kết luận cá nhân 'dùng/bỏ' ngay sau một lần thử đúng là điều chặng này dạy. Bài 10 (phiếu thử) có trường 'Kết luận một dòng: dùng, dùng có điều kiện hay bỏ', và bài 6 viết '...ba dòng ghi chú = quyết định có căn cứ'. Lựa chọn 'thêm thời gian' cũng để ngỏ đường sang thí điểm. Phần đứng vững: bài tổng kết nói nó 'ghép' cả 'ngưỡng thí điểm', vậy mà luồng một giờ không có bước thí điểm nào, và bài cũng không nói thí điểm chạy ngoài một giờ đó. Thế rồi realWorldExample ('hai công cụ được dùng chính thức') và kết thúc tốt của scenario (phòng năm người, 'một người thử một công cụ theo phiếu', rồi 'hai công cụ dùng chính thức') đi thẳng tới dùng chính thức cho cả nhóm. Bài 16 thì chỉ cho dùng chính thức khi đạt cả ba dấu hiệu, trong đó có 'bao nhiêu người tự mở công cụ mà không cần ai nhắc', và một lần thử 25 phút của một người không đo được điều đó. Bài 15 dạy thí điểm hai người, hai tuần. Vậy đây là chỗ thiếu mạch lạc trong bài tổng kết (thiếu bước thí điểm, nhập 'dùng chính thức' vào một lần thử), không phải lỗi sai sự thật. Rủi ro có giới hạn, vì bài 15 và bài 18 đều dạy rằng mua hay triển khai cho phòng cần sếp duyệt và cần số thí điểm. Nên mức Medium chứ không phải High.",
+    "bang_chung": "Đọc lib/lessons-data: bài 2419 flow bước 4 'dùng, bỏ hoặc thêm thời gian'; realWorldExample 'hai công cụ được dùng chính thức'; scenario.good 'hai công cụ dùng chính thức'. Bài 2415 list: 'Đạt cả ba dấu hiệu: dùng chính thức'; dấu hiệu 3 'tự mở công cụ mà không cần ai nhắc'. Bài 2414: 'Thí điểm nhỏ: hai người, hai tuần, một việc'. Bài 2409: 'Kết luận một dòng: dùng, dùng có điều kiện hay bỏ'. Không có mã để chạy (thư mục verify-run/L123-4-a không tồn tại)."
+  }
+]

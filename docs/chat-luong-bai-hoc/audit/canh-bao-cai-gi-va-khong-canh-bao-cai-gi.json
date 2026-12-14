@@ -1,0 +1,133 @@
+{
+  "slug": "canh-bao-cai-gi-va-khong-canh-bao-cai-gi",
+  "id": 165,
+  "unit": "L011-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lựa chọn “Vì việc viết hướng…” cũng đúng và là lợi ích phụ thật",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận một phương án nhiễu cũng đúng, trong khi câu hỏi 'Vì sao mỗi cảnh báo nên kèm hướng dẫn' không giới hạn bằng 'lý do chính'. Ngoài ra options[1] 'rút ngắn thời gian xử lý sự cố' cũng là lý do thật. Người hiểu bài bị chấm sai nếu chọn một trong hai.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'Lý do chính...' hoặc 'Điều gì ở người nhận khiến...', và thay hai nhiễu đúng bằng sai lầm thật (ví dụ 'để người nhận khỏi cần xem biểu đồ').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Mất ngủ cũng là hậu quả thật và nghiêm trọng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Điều gì xảy ra khi có quá nhiều cảnh báo không cần hành động?' không giới hạn; lời giải thừa nhận options[0] (mất ngủ) đúng, và options[2] (tốn thời gian xử lý, chi phí tăng) cũng là hậu quả thật. Ít nhất hai nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Hậu quả nguy hiểm nhất cho độ tin cậy của hệ thống...' hoặc thay hai nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Chuyển nó sang mức ưu tiên thấp hơn để nó không đánh thức người trực ban đêm",
+      "loai": "quiz",
+      "vi_sao": "Hạ cảnh báo xuống mức không gọi người là cách sửa hợp lệ mà chính bài này nêu ('đổi thành việc có lịch', sections[10].steps[4]) và bài canh-bao-va-truc-he-thong dạy rõ ('hạ xuống thành việc trong hàng đợi'); đáp án đúng cũng là một dạng hạ cấp ('chuyển thành một mục trong báo cáo hằng tuần'). Lời giải không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu này bằng một sai lầm thật (ví dụ 'Thêm người nhận để có người khác xử lý'), hoặc nói rõ trong explanation vì sao chỉ hạ ưu tiên mà vẫn thông báo thì vẫn là nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].steps[3].detail",
+      "quote": "Một đợt lỗi hai phút rồi tự khỏi không đáng gọi ai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng hay sai tuỳ cường độ: với SLO 99,9% trong 30 ngày, ngân sách là 43,2 phút; hai phút lỗi toàn phần ăn 2/43,2 ≈ 4,6% ngân sách, vượt mức 2% trong một giờ mà cách cảnh báo theo tốc độ tiêu thường dùng để gọi người. Chính cơ chế tốc độ tiêu sẽ kêu ở trường hợp này; câu viết như luật chung.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: 'một đợt lỗi nhỏ, hai phút rồi tự khỏi'; hoặc cho hai con số cụ thể để thấy tốc độ tiêu phân biệt theo phần ngân sách bị ăn, không theo độ dài đợt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[1]",
+      "quote": "Tính theo TỐC ĐỘ tiêu ngân sách lỗi thay vì theo ngưỡng cố định.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế được hỏi ở quiz[4] chỉ được nêu: không có định nghĩa tốc độ tiêu (tỷ lệ lỗi ÷ (1 − SLO)), không có thuật ngữ gốc burn rate, không có ví dụ số. Bài canh-bao-va-truc-he-thong gọi cùng khái niệm là 'tốc độ đốt (burn rate)' - hai tên tự chế cho một thuật ngữ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu công thức và một ví dụ số (lỗi 0,5% với SLO 99,9% là tốc độ 5, hết ngân sách 30 ngày sau 6 ngày), giữ 'burn rate' trong ngoặc và thống nhất tên với bài 75.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].segments[0].text",
+      "quote": "Tỷ lệ yêu cầu lỗi vượt 2% trong 5 phút liên tục.",
+      "loai": "su-pham",
+      "vi_sao": "Ngay trước đó bài dạy 'tính theo TỐC ĐỘ tiêu ngân sách lỗi thay vì theo ngưỡng cố định', rồi bài tập lại coi hai cảnh báo ngưỡng cố định (sections[9].segments[0] và segments[5]) là đáng gọi người. Người áp dụng đúng câu vừa học có thể bấm chúng và bị chấm sai; bài không nói ngưỡng cố định theo triệu chứng vẫn chấp nhận được.",
+      "nguon": null,
+      "de_xuat": "Trong text hoặc phần giải thích của bài tập, nói rõ tiêu chí ở đây là theo triệu chứng và có hành động, ngưỡng cố định là chấp nhận được; hoặc đổi segments[0] thành cảnh báo theo tốc độ tiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Tiêu chí duy nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài gọi 'có ai phải làm gì ngay' là tiêu chí duy nhất, nhưng flow sections[10] đặt một bộ lọc khác đứng trước ('Có người dùng đang bị ảnh hưởng không'), và heading sau là theo triệu chứng. Mâu thuẫn nhỏ giữa lời và hình; heading cũng là nhãn.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề như 'Cảnh báo chỉ dành cho thứ cần làm ngay' và bỏ chữ 'duy nhất', hoặc nói rõ hai điều kiện đi cùng nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Mỗi cảnh báo không dẫn tới hành động là một lần dạy cả đội bỏ qua cảnh báo.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này trùng nguyên văn với subtitle và lặp trong sections[3]; whyItMatters chép ý sections[3] ('hỏng theo cách âm thầm'); closing.lines[0] chép application.message. Chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Viết lại summary.keyIdea và closing để thêm góc nhìn (ví dụ tỷ lệ cảnh báo có hành động là thước đo sức khoẻ của chính hệ thống cảnh báo).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Nó cho phép đặt ra nhiều mức ngưỡng khác nhau tuỳ theo mức độ nghiêm trọng của vấn đề",
+      "loai": "quiz",
+      "vi_sao": "Cảnh báo theo tốc độ tiêu thực tế thường dùng nhiều mức (tốc độ cao thì gọi người, thấp mà kéo dài thì tạo việc, như bài canh-bao-va-truc-he-thong dạy), nên nhiễu này đúng một phần; nó chỉ sai vì ngưỡng cố định cũng làm được.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một hiểu nhầm thật về burn rate, ví dụ 'Nó đo tổng số lỗi trong tháng thay vì tỷ lệ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi. Đã kiểm bằng script: đồ thị scenario không có nút chết hay nút không tới được, có đủ kết thúc good/bad; đã đo độ dài phương án mọi câu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "canh-bao-va-truc-he-thong",
+      "noi_dung": "Bài 75 dạy 'hạ xuống thành việc trong hàng đợi' là một cách sửa cảnh báo nhiễu hợp lệ, trong khi quiz[3] bài 165 dùng 'Chuyển nó sang mức ưu tiên thấp hơn để nó không đánh thức người trực ban đêm' làm phương án sai; bài 75 gọi burn rate là 'tốc độ đốt', bài 165 gọi 'tốc độ tiêu'."
+    }
+  ],
+  "diem_manh": "Bài tập aiLab spotError dùng sáu cảnh báo cụ thể, mỗi lỗi kèm lý do gắn với đúng tiêu chí của bài, và practicePrompt bốn mươi cảnh báo là một việc người học làm được ngay.",
+  "giong_van": "Rõ và thực dụng, nhưng heading là nhãn và một câu khẩu hiệu lặp lại ở subtitle, thân bài và summary."
+}

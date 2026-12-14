@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "ghi-so-tay-nghien-cuu-de-nguoi-khac-lam-lai",
+    "where": "quiz[4].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections không nhắc bản chụp/tệp, nhưng flow đã dạy ghi 'ngày bạn truy cập, đường dẫn' (nửa đầu đáp án), và keyTakeaways ('Ghi ngày truy cập và nơi lưu bản chụp nguồn') là nội dung bài, được LessonPageClient hiển thị đầy đủ cho người học. Ba phương án nhiễu (đổ lỗi, thay nguồn không ghi, nhờ AI tìm nguồn thay) đều trái nguyên tắc 'người khác đi lại đúng đường bạn đã đi' của thân bài, nên đáp án suy ra được. Cùng lắm là thân bài dạy mỏng ý bản lưu, không phải High.",
+    "bang_chung": "sections[4] flow step 3 detail: 'Mỗi nguồn: tên, ngày đăng, ngày bạn truy cập, đường dẫn.'; keyTakeaways[4]: 'Ghi ngày truy cập và nơi lưu bản chụp nguồn.'; components/LessonPageClient.tsx:542-548 render lesson.keyTakeaways.map(...)"
+  },
+  {
+    "slug": "dieu-khong-nen-dan-vao-o-tim-kiem",
+    "where": "openingOptions[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi hỏi thứ KHÔNG nên có trong ô hỏi; phương án 3 chứa 'cùng tên khách', đúng thứ bài cấm (sections[3] 'tên và thông tin liên hệ của khách', closing 'không cần tên và giá thật'). Vậy phương án 3 cũng đúng, câu có hai đáp án; người chọn 3 vì thấy 'tên khách' bị chấm sai. Lời giải còn tả sai phương án này: 'giọng điệu đều không nhận ra được ai' bỏ qua phần tên khách.",
+    "bang_chung": "openingOptions[3] = 'Giọng điệu bạn muốn dùng và độ dài mong muốn của thư cùng tên khách cho tiện'; correctOption = 0; explanation: 'Mô tả chung, mức giảm giả định và giọng điệu đều không nhận ra được ai'"
+  },
+  {
+    "slug": "dieu-khong-nen-dan-vao-o-tim-kiem",
+    "where": "quiz[2].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài không nói về cài đặt lịch sử, nhưng câu này kiểm khả năng áp dụng hai nguyên tắc thân bài dạy rõ: dán vào ô hỏi là đã gửi ra ngoài và không lấy lại được (lead, comparison, closing), và khi không chắc thì hỏi IT/pháp chế (paragraph sections[3], callout, closing). Đáp án 'Chưa chắc an toàn, hãy hỏi bộ phận IT' suy ra trực tiếp từ đó; các nhiễu (dữ liệu biến mất, bản trả phí riêng tư tuyệt đối, đóng tab) đều bị bác bởi 'đã rời khỏi công ty. Không lấy lại được'. Đây là câu chuyển giao hợp lệ, không phải kiến thức ngoài bài.",
+    "bang_chung": "sections[0]: 'Mỗi lần bạn dán thứ gì đó vào ô hỏi AI, bạn đang gửi nó ra ngoài.'; sections[6].right: 'Không lấy lại được'; sections[3]: 'Nếu không chắc, hỏi bộ phận IT hoặc pháp chế trước khi dán.'"
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "slug": "bu-tru-loi-thay-vi-giao-dich-phan-tan",
+  "id": 194,
+  "unit": "L014-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì xoá bản ghi làm mất dữ liệu cần thiết cho việc phân tích về sau",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: xoá bản ghi làm mất lịch sử, và lịch sử chính là dữ liệu cần cho đối soát/phân tích về sau. Đáp án đúng chỉ là một trường hợp cụ thể của cùng ý (khách hỏi vì sao tài khoản biến động hai lần); người hiểu bài bảo vệ được cả hai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật, ví dụ 'Vì bản ghi mới chạy nhanh hơn lệnh xoá trên cơ sở dữ liệu lớn', hoặc viết lại đáp án thành lý do khái quát (giữ dấu vết kiểm toán) và để nhiễu sai rõ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì nếu chạy hai lần thì trạng thái sẽ vượt quá mức ban đầu trước khi bắt đầu luồng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: hoàn tiền hai lần khiến khách được trả nhiều hơn số đã trừ - đây chính là lý do phải bất biến khi lặp lại. Lời giải tự thừa nhận phương án này 'mô tả đúng hậu quả' rồi phân biệt 'hệ quả' với 'lý do', một ranh giới người học không thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu sai thật, ví dụ 'Vì hành động ngược luôn chạy đồng bộ nên bị gọi lại mỗi lần người dùng tải trang'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Không có giao dịch nào bao được nhiều dịch vụ độc lập - không quay lại được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: giao dịch phân tán (two-phase commit, XA) tồn tại và bao được nhiều tài nguyên; chính bài có heading 'Vì sao không dùng giao dịch phân tán' và callout giải thích chi phí khoá của nó. Câu này mâu thuẫn với lập luận của bài; điều đúng là các dịch vụ độc lập (API của đối tác, CSDL riêng mỗi đội) thường không tham gia chung một giao dịch, và có tham gia được cũng không nên.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Các dịch vụ độc lập thường không tham gia chung một giao dịch được; khi tham gia được (2PC), cái giá là khoá ở mọi bên.' Sửa tương tự diagram[0] và explanation câu mở đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Bù trừ lỗi thay vì giao dịch phân tán",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không nêu tên mẫu Saga, compensating transaction hay two-phase commit (2PC) ở đâu cả. Đây là thuật ngữ người học sẽ gặp trong mọi tài liệu và thư viện (Temporal, AWS Step Functions); thiếu chúng thì không tra cứu tiếp được.",
+      "nguon": null,
+      "de_xuat": "Thêm ở đoạn đầu mục 'Bù trừ': 'Mẫu này gọi là Saga; hành động ngược là compensating action. Giao dịch phân tán kiểu two-phase commit (2PC) là thứ nó thay thế.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "thất bại ở N thì chạy lùi từ N-1 về 1",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu cơ chế: bài không nói ai ghi nhớ những bước đã xong để biết phải chạy lùi bước nào khi chính tiến trình điều phối chết giữa chừng (bài tập giữ da_lam trong bộ nhớ), và không nói mẫu này mất tính cô lập - người khác nhìn thấy trạng thái trung gian (hàng đã giữ, tiền đã trừ) trước khi bù trừ xong. Đây là hai giới hạn chính của mẫu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list 'Hai chi tiết hay bị quên': tiến độ luồng phải được ghi bền (bảng trạng thái hoặc công cụ điều phối) và trạng thái trung gian là nhìn thấy được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "gửi thư nên đặt ở cuối chuỗi vì nó không thu hồi được",
+      "loai": "su-pham",
+      "vi_sao": "Ý 'bước không hoàn tác được thì đặt cuối chuỗi' là kết luận thiết kế quan trọng nhất của bài nhưng chỉ xuất hiện ở closing, practicePrompt.explanation và application - thân bài không dạy. practicePrompt hỏi đúng ý này.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào thân bài, ví dụ một câu trong paragraph mục 'Bù trừ', và viết lại closing để thêm góc nhìn thay vì là chỗ duy nhất dạy nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một luồng đi qua ba dịch vụ và thất bại ở bước hai là tình huống bình thường, không phải ngoại lệ.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý nguyên câu: whyItMatters và sections[0] (lead) mở bằng cùng một câu; sections[8] gần như chép quiz[3].explanation ('ranh giới thật của mẫu này... giả vờ mọi thứ đều tự động'), và flow bước 6 lặp lại lần nữa.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (ví dụ: vì sao 'huỷ' không có nghĩa trong hệ phân tán), và viết lại quiz[3].explanation để không chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].hints[0]",
+      "quote": "reversed(da_lam) cho thứ tự ngược: hoàn tiền trước, nhả hàng sau.",
+      "loai": "quiz",
+      "vi_sao": "Gợi ý đưa sẵn cả hai dòng lời giải (reversed và append), và quiz không có câu đọc mã/dự đoán đầu ra nào dù bài có bài tập Python - T5 không đạt mức 4 theo chuẩn mục 5.1.",
+      "nguon": null,
+      "de_xuat": "Làm gợi ý đầu chỉ hướng ('bước nào được làm sau cùng thì phải hoàn tác trước?'); thêm một câu quiz 'đoạn mã này in sổ cái thế nào' với một nhiễu là thứ tự không đảo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bù trừ",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; đọc ba heading ('Vì sao không dùng giao dịch phân tán' → 'Bù trừ' → 'Hai chi tiết hay bị quên') chưa ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'Không quay lại được thì đi tiếp bằng hành động ngược'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'sổ cái:' rồi 'số dòng: 0' - trượt như mong muốn."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput (4 dòng: giu_hang, tru_tien, hoan_tien, nha_hang)."
+    },
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử sửa vặt: đổi pop thành append mà không reversed -> nha_hang trước hoan_tien, không khớp; bài tập không qua được bằng sửa vặt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python buộc người học làm đúng hai ý chính (thứ tự ngược và ghi thêm thay vì xoá), và scenario đi đủ các nhánh sai thật.",
+  "giong_van": "Câu ngắn, rõ, giọng đồng nghiệp; nhưng thiếu thuật ngữ gốc (Saga, 2PC, compensating action) và nhiều câu lặp nguyên văn giữa lead, quiz và flow."
+}

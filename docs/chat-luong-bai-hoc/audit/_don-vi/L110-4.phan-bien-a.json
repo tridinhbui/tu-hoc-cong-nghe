@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-kiem-tra-mot-cau-tra-loi-den-tan-goc",
+    "where": "sections[5].parts[0].options[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗ hổng có thật nhưng bị thổi phồng. Phương án 'good' giao cho trợ lý cột 'đoạn gốc chép nguyên văn', và feedback ('Trợ lý làm phần chép và sắp xếp') cùng callout sections[7] ('Nó giúp được việc chép đoạn gốc và dựng bảng') không kèm điều kiện phải mở trang thật để so bản chép. Chính chặng này (bài 7, trich-dan-dung-cho-nhung-y-tra-loi-sai) dạy rằng trợ lý hay bỏ 'không', 'trừ', 'nếu' khi tái hiện đoạn gốc, nên giao cột bằng chứng cho trợ lý mà không dặn đối chiếu là mâu thuẫn với bài trước. Tuy vậy thân bài đã chặn phần lớn rủi ro: flow sections[4] bước 2 bắt người học tự 'Bấm trích dẫn và đọc đoạn gốc... Đọc cả câu, tìm điều kiện và ngoại lệ', bước 4 ghi trang và dòng, và bảng mẫu trong responses có '(trang 4)' để mở lại. Người học đọc cả bài sẽ không chỉ dựa vào bản chép của trợ lý, nên kết luận 'sẽ điền bảng bằng bằng chứng chưa ai đối chiếu' là quá tay. Lỗi đúng là ở bài tập aiLab và callout thiếu một câu điều kiện, chứ không phải bài dạy sai quy trình. Không có mã hay con số để chạy; thư mục verify-run/L110-4-a/ không tồn tại.",
+    "bang_chung": "sections[5].parts[0].options[1].feedback: 'Trợ lý làm phần chép và sắp xếp, còn phán đoán đúng sai vẫn nằm ở bạn.' | sections[7].text: 'Nó giúp được việc chép đoạn gốc và dựng bảng' | sections[4].steps[1]: 'Bấm trích dẫn và đọc đoạn gốc' - 'Đọc cả câu, tìm điều kiện và ngoại lệ.' | bài 7 cùng chặng, sections[3]: cái bị cắt thường là 'không', 'trừ', 'tối đa', 'nếu'."
+  }
+]

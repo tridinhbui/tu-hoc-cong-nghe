@@ -1,0 +1,196 @@
+{
+  "unit": "L080-3",
+  "claims": [
+    {
+      "slug": "lo-dan-nham-du-lieu-vao-ai-nam-buoc",
+      "where": "explanation (cũng lặp ở sections[1].rows[0][2])",
+      "quote": "Xoá cuộc trò chuyện chỉ xoá bản bạn nhìn thấy, không chứng minh được dữ liệu đã bị thu hồi",
+      "claim": "Xoá cuộc trò chuyện chỉ xoá bản phía người dùng, không xoá bản lưu phía máy chủ.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8809935-how-to-delete-and-archive-chats-in-chatgpt", "trich": "OpenAI schedules it for permanent deletion from its systems within 30 days"},
+        {"url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data", "trich": "Deleted from our back-end storage systems within 30 days."}
+      ],
+      "de_xuat": "Viết lại: 'Xoá cuộc trò chuyện không thu hồi ngay: bản lưu phía hãng thường còn tới khoảng 30 ngày, có ngoại lệ vì an toàn hay pháp lý, và bạn không kiểm chứng được; đồng thời xoá làm mất bằng chứng người xử lý cần.' Giữ nguyên lời khuyên chưa xoá vội.",
+      "ghi_chu": "ChatGPT và Claude đều nói xoá cuộc trò chuyện kéo theo xoá phía máy chủ trong vòng 30 ngày (OpenAI có ngoại lệ cho dữ liệu đã khử định danh hoặc phải giữ vì an ninh/pháp lý). Nên câu 'chỉ xoá bản bạn nhìn thấy' nói quá. Thông điệp cốt lõi (xoá không phải thu hồi ngay, không chứng minh được, mất bằng chứng) vẫn đúng."
+    },
+    {
+      "slug": "lo-dan-nham-du-lieu-vao-ai-nam-buoc",
+      "where": "quiz[3].explanation (và distractor quiz[3].options[2])",
+      "quote": "AI không tự huỷ dữ liệu theo giờ cố định",
+      "claim": "Công cụ AI không có thời hạn xoá dữ liệu cố định.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq", "trich": "OpenAI may keep a copy of a temporary chat for up to 30 days"},
+        {"url": "https://support.google.com/gemini/answer/13594961", "trich": "retained with your account for around two months"},
+        {"url": "https://support.google.com/gemini/answer/13594961", "trich": "from the default of 18 months to 3 months, 36 months, or indefinite"}
+      ],
+      "de_xuat": "Đổi câu giải thích thành: 'Có công cụ đặt thời hạn xoá (chat tạm thời của ChatGPT tới 30 ngày; Gemini mặc định tự xoá lịch sử sau 18 tháng), nhưng trong thời gian đó phần lộ ra vẫn dùng được, và bạn không kiểm soát được việc xoá.' Viết lại distractor options[2] để nó sai rõ ràng, ví dụ 'Vì dữ liệu dán vào AI sẽ bị xoá ngay khi bạn đóng cửa sổ trò chuyện'.",
+      "ghi_chu": "Ở 2026-11: chat tạm thời của ChatGPT giữ tới 30 ngày; chat tạm thời của Gemini và chat khi tắt Lịch sử được giữ khoảng hai tháng (trang trợ giúp hiện nói vậy, không phải 72 giờ như trước); lịch sử Gemini tự xoá theo mặc định sau 18 tháng; Claude xoá phía máy chủ trong 30 ngày sau khi người dùng xoá. Như vậy distractor 'tự huỷ sau một khoảng thời gian cố định' đúng một phần với vài công cụ, nên người học hiểu bài vẫn có thể bị lừa. Đáp án được chấm đúng (options[3]) vẫn đúng."
+    },
+    {
+      "slug": "lo-dan-nham-du-lieu-vao-ai-nam-buoc",
+      "where": "keyTakeaways[2]",
+      "quote": "Xoá cuộc trò chuyện không phải là thu hồi dữ liệu.",
+      "claim": "Xoá cuộc trò chuyện không thu hồi ngay và không đảm bảo thu hồi được dữ liệu đã gửi.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8809935-how-to-delete-and-archive-chats-in-chatgpt", "trich": "within 30 days"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Đúng: việc xoá phía máy chủ có độ trễ (tới 30 ngày) và có ngoại lệ, nên xoá không bằng thu hồi."
+    },
+    {
+      "slug": "lo-dan-nham-du-lieu-vao-ai-nam-buoc",
+      "where": "quiz[0].explanation",
+      "quote": "Có những việc chỉ người phụ trách mới làm được: yêu cầu nhà cung cấp xoá dữ liệu, đổi khoá",
+      "claim": "Có thể yêu cầu nhà cung cấp xoá dữ liệu; xoá cuộc trò chuyện không phải vi phạm và hệ thống không báo ai.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Hợp với thực tế chung (các hãng có kênh yêu cầu về quyền riêng tư). Chưa mở trang nguồn cụ thể; không phải khẳng định cần sửa."
+    },
+    {
+      "slug": "lo-dan-nham-du-lieu-vao-ai-nam-buoc",
+      "where": "sections[8].text (callout 'Không tự phán quyết')",
+      "quote": "có phải thông báo cho người bị ảnh hưởng hay cho cơ quan nào không, và trong bao lâu, là câu hỏi pháp lý",
+      "claim": "Nghĩa vụ thông báo vi phạm dữ liệu cá nhân và thời hạn là câu hỏi pháp lý.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Cân nhắc thêm một câu: 'Ở Việt Nam, quy định về bảo vệ dữ liệu cá nhân có thời hạn thông báo tính bằng giờ, nên báo trong giờ đầu càng quan trọng', sau khi pháp chế xác nhận điều luật hiện hành.",
+      "ghi_chu": "Không tra được văn bản gốc vì hết hạn mức tìm kiếm và thuvienphapluat trả về 403. Theo hiểu biết trước đó, Nghị định 13/2023/NĐ-CP (và Luật Bảo vệ dữ liệu cá nhân 2025, hiệu lực 01/01/2026) đặt hạn thông báo 72 giờ cho cơ quan chức năng. Cách viết hiện tại (giao cho pháp chế) không sai."
+    },
+    {
+      "slug": "ban-quyen-hinh-anh-van-ban-do-ai-tao",
+      "where": "sections[6].steps[3].detail (và diagram[3].label)",
+      "quote": "Theo chính sách công ty và nơi đăng.",
+      "claim": "Việc ghi rõ nội dung do AI tạo chỉ tuỳ chính sách công ty và nền tảng đăng.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://artificialintelligenceact.eu/article/50/", "trich": "Comes into force 2 August 2026."},
+        {"url": "https://artificialintelligenceact.eu/article/50/", "trich": "disclose that the content has been artificially generated or manipulated"}
+      ],
+      "de_xuat": "Sửa thành: 'Theo pháp luật nơi đăng, chính sách công ty và nền tảng. Một số nơi (như EU từ 08/2026) bắt buộc ghi rõ với hình hoặc video giả người, sự việc thật; phân vân thì hỏi pháp chế.' Đồng bộ diagram[3].label.",
+      "ghi_chu": "Điều 50 Đạo luật AI của EU áp dụng từ 02/08/2026: bên cung cấp phải gắn dấu máy đọc được cho nội dung tổng hợp; bên triển khai phải công bố deepfake và văn bản AI đăng để thông tin cho công chúng về vấn đề lợi ích công (trừ khi có người biên tập chịu trách nhiệm). Như vậy ở 2026-11, việc ghi rõ không còn chỉ là chính sách công ty/nền tảng. Pháp luật Việt Nam (Luật Công nghiệp công nghệ số 71/2025/QH15, hiệu lực 01/01/2026; Luật Trí tuệ nhân tạo thông qua 12/2025) theo hiểu biết trước đó cũng có quy định gắn nhãn sản phẩm do AI tạo, nhưng KHÔNG mở được văn bản gốc (403, hết hạn mức tìm kiếm), nên phần Việt Nam là chưa xác minh. Không thấy nguồn về việc Digital Omnibus hoãn Điều 50 trong lần tra này."
+    },
+    {
+      "slug": "ban-quyen-hinh-anh-van-ban-do-ai-tao",
+      "where": "quiz[4].options[1] (đáp án đúng) và quiz[4].explanation",
+      "quote": "Khi quy định của công ty hay nơi đăng yêu cầu, hoặc khi người xem dễ hiểu nhầm",
+      "claim": "Ghi rõ AI khi quy định công ty/nơi đăng yêu cầu hoặc khi người xem dễ hiểu nhầm; quy định khác nhau giữa công ty, nền tảng, quốc gia.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://artificialintelligenceact.eu/article/50/", "trich": "in a clear and distinguishable manner"}
+      ],
+      "de_xuat": "Có thể thêm 'pháp luật' vào đáp án: 'Khi luật, quy định công ty hay nơi đăng yêu cầu, hoặc khi người xem dễ hiểu nhầm' (giữ dải độ dài).",
+      "ghi_chu": "Phần giải thích đã nhắc 'quốc gia'; vế 'người xem dễ hiểu nhầm' bao trùm trường hợp deepfake của Điều 50(4). Đáp án vẫn đúng."
+    },
+    {
+      "slug": "ban-quyen-hinh-anh-van-ban-do-ai-tao",
+      "where": "quiz[1].options[2] (đáp án đúng), quiz[1].explanation, sections[8].text",
+      "quote": "Luật khác nhau giữa các nước và còn thay đổi, nên không nên tự kết luận",
+      "claim": "Quyền tác giả với sản phẩm do AI tạo chưa thống nhất giữa các nước và còn thay đổi.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.copyright.gov/newsnet/2025/1060.html", "trich": "only where a human author has determined sufficient expressive elements"},
+        {"url": "https://www.copyright.gov/newsnet/2025/1060.html", "trich": "but not the mere provision of prompts"},
+        {"url": "https://www.copyright.gov/ai/", "trich": "Court of Appeals Decision Affirming Refusal of Registration"}
+      ],
+      "de_xuat": "Không bắt buộc sửa. Có thể thêm một ví dụ đã rõ: 'Ở Mỹ, Cục Bản quyền (01/2025) cho rằng hình chỉ do gõ prompt thì không được bảo hộ; phải có phần sáng tạo của người.'",
+      "ghi_chu": "Mỹ: báo cáo Phần 2 của Cục Bản quyền (29/01/2025) và vụ Thaler v. Perlmutter (Toà phúc thẩm giữ quyết định từ chối đăng ký) cho thấy sản phẩm thuần AI không được bảo hộ, prompt không đủ. Không tra được tình trạng certiorari ở Toà Tối cao. Việt Nam: Luật SHTT coi tác giả là người trực tiếp sáng tạo; chưa mở được văn bản, và chưa xác minh sửa đổi 2025 có điều khoản về AI hay không. Hai distractor 'mặc định thuộc người gõ' và 'luật mọi nước quy định chủ là hãng AI' đều sai theo luật Mỹ hiện hành, nên chấm điểm đúng."
+    },
+    {
+      "slug": "ban-quyen-hinh-anh-van-ban-do-ai-tao",
+      "where": "openingOptions[1] và explanation",
+      "quote": "Nói \"không thuộc quyền ai\" là một khẳng định pháp lý mà bạn không chắc.",
+      "claim": "Không thể khẳng định hình AI không thuộc quyền của ai.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.copyright.gov/newsnet/2025/1060.html", "trich": "but not the mere provision of prompts"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Lưu ý tinh tế: ở Mỹ, phần thuần AI quả thực không có quyền tác giả của người tạo, nên vế 'không thuộc quyền của ai' một phần đúng ở đó. Nhưng distractor vẫn sai vì rủi ro là hình giống tác phẩm, nhãn hiệu, nhân vật đã có chủ, và điều khoản công cụ. Lời giải thích đã đặt trọng tâm đúng chỗ."
+    },
+    {
+      "slug": "ban-quyen-hinh-anh-van-ban-do-ai-tao",
+      "where": "sections[4].parts[2].options[0].feedback",
+      "quote": "AI hay viết sai dấu tiếng Việt trong hình.",
+      "claim": "Mô hình tạo ảnh hay viết sai dấu tiếng Việt khi chèn chữ vào hình.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nói mềm hơn để bền theo thời gian: 'AI vẫn có thể viết sai dấu tiếng Việt trong hình; chữ bán hàng cần đúng từng dấu nên tự thêm thì chắc hơn.'",
+      "ghi_chu": "Không tìm được nguồn đo đạc chính thống (hết hạn mức tìm kiếm). Các mô hình ảnh 2025-2026 đã cải thiện vẽ chữ rõ rệt, nên 'hay' có thể đã lỗi thời; lời khuyên tự thêm chữ vẫn đúng."
+    },
+    {
+      "slug": "ban-quyen-hinh-anh-van-ban-do-ai-tao",
+      "where": "quiz[2].explanation và sections[6].steps[2].detail",
+      "quote": "Mỗi công cụ, và mỗi gói miễn phí hay trả phí, có thể cho dùng thương mại khác nhau.",
+      "claim": "Quyền dùng thương mại khác nhau giữa công cụ và giữa các gói.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Khẳng định chung, viết bằng 'có thể', nên hợp lý. Không mở được điều khoản của công cụ cụ thể nào trong lần tra này. Tình huống 'gói miễn phí không cho dùng quảng cáo' (sections[7]) là minh hoạ, không gắn công cụ nào."
+    },
+    {
+      "slug": "ai-va-quyet-dinh-ve-con-nguoi",
+      "where": "realWorldExample.description",
+      "quote": "Theo báo cáo của Reuters năm 2018, Amazon từng thử một công cụ AI chấm điểm hồ sơ ứng viên",
+      "claim": "Reuters 2018: Amazon thử công cụ AI chấm CV, huấn luyện trên hồ sơ nhiều năm phần lớn của nam, học ra việc hạ điểm hồ sơ có từ liên quan phụ nữ, rồi bỏ công cụ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Algorithmic_bias", "trich": "turned off an AI system ... when they realized it was biased against women"},
+        {"url": "https://en.wikipedia.org/wiki/Algorithmic_bias", "trich": "resumes that included the word \"women's\""}
+      ],
+      "de_xuat": "Có thể thêm cho cân bằng: 'Amazon nói công cụ chưa từng được nhà tuyển dụng dùng để đánh giá ứng viên.'",
+      "ghi_chu": "Không mở được trang Reuters (công cụ bị chặn tên miền) và hết hạn mức tìm kiếm; phần lõi được nguồn phụ (Wikipedia) xác nhận. Bài gốc là của Jeffrey Dastin, 10/10/2018."
+    },
+    {
+      "slug": "ai-va-quyet-dinh-ve-con-nguoi",
+      "where": "realWorldExample.description",
+      "quote": "Công ty đã sửa nhưng không tin rằng vấn đề được giải quyết hoàn toàn, và bỏ công cụ này.",
+      "claim": "Amazon đã chỉnh công cụ nhưng không chắc đã hết thiên lệch, rồi bỏ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Theo những gì nhớ được của bài Reuters: Amazon sửa chương trình để trung lập với các từ đó, nhưng như vậy không đảm bảo máy không tìm cách sắp xếp khác có tính phân biệt; nhóm bị giải tán đầu 2017 vì lãnh đạo hết kỳ vọng. Câu trong bài khớp ý đó, nhưng không mở lại được bài gốc nên để chưa xác minh."
+    },
+    {
+      "slug": "ai-va-quyet-dinh-ve-con-nguoi",
+      "where": "sections[8].text (callout) và quiz[3].options[0] (distractor)",
+      "quote": "Việc dùng AI cho tuyển dụng và đánh giá có thể chịu quy định về phân biệt đối xử và dữ liệu cá nhân, khác nhau giữa các nước.",
+      "claim": "AI trong tuyển dụng/đánh giá chịu quy định riêng nhưng không bị cấm hoàn toàn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://artificialintelligenceact.eu/annex/3/", "trich": "AI systems intended to be used for the recruitment or selection of natural persons"},
+        {"url": "https://artificialintelligenceact.eu/article/5/", "trich": "to infer emotions of a natural person in the areas of workplace"}
+      ],
+      "de_xuat": "Có thể thêm ví dụ: 'Ở EU, AI dùng để tuyển chọn, lọc hồ sơ, quyết định thăng chức hay chấm dứt hợp đồng thuộc nhóm rủi ro cao; dùng AI suy đoán cảm xúc nhân viên tại nơi làm việc bị cấm từ 02/2025.'",
+      "ghi_chu": "EU AI Act xếp AI tuyển dụng vào nhóm rủi ro cao (Phụ lục III điểm 4), không cấm, nên distractor 'luật cấm mọi dùng AI trong nhân sự' sai đúng như bài nói. Điều 5(1)(f) cấm suy đoán cảm xúc ở nơi làm việc từ 02/02/2025, khớp với keyTakeaways[2] 'không dùng AI đoán tính cách'."
+    },
+    {
+      "slug": "ai-va-quyet-dinh-ve-con-nguoi",
+      "where": "quiz[1].explanation",
+      "quote": "dự đoán kế hoạch sinh con là phân biệt đối xử không được chấp nhận",
+      "claim": "Dựa vào kế hoạch sinh con để chọn người là phân biệt đối xử.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Theo hiểu biết trước đó, Bộ luật Lao động 2019 cấm phân biệt đối xử trong lao động, kể cả theo giới tính, mang thai, tình trạng hôn nhân. Không mở được văn bản gốc trong lần tra này (403 và hết hạn mức tìm kiếm). Bài viết không nêu điều luật cụ thể nên rủi ro thấp."
+    }
+  ]
+}

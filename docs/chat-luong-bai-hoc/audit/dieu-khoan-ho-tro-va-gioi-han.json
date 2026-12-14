@@ -1,0 +1,130 @@
+{
+  "slug": "dieu-khoan-ho-tro-va-gioi-han",
+  "id": 1761,
+  "unit": "L026-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].text",
+      "quote": "Thứ nhất là mọi thứ đi qua giao diện lập trình thay vì giao diện chính thức",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá rộng: với phần lớn SaaS, API là một giao diện chính thức và được hỗ trợ; thứ thường bị loại là mã tuỳ biến của khách gọi API, script, tích hợp bên thứ ba. Gọi API là 'không chính thức' và nói 'mọi thứ' qua API nằm ngoài phạm vi có thể khiến người học loại nhầm công cụ hoặc không dám hỏi hỗ trợ. Cùng ý lặp ở explanation và keyTakeaways[1].",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'mã bạn tự viết gọi qua API (không phải bản thân API)', và nói rõ đây là xu hướng cần kiểm trong điều khoản cụ thể chứ không phải quy luật.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Nhà cung cấp có quyền sử dụng dữ liệu của bạn cho các mục đích nội bộ của họ hay không",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: khi công cụ giữ dữ liệu (nhất là công cụ AI có thể dùng dữ liệu khách để huấn luyện), quyền sử dụng dữ liệu là điều khoản người hiểu bài hoàn toàn bảo vệ được là 'đáng chú ý nhất'. Thân bài không dạy gì về quyền sử dụng dữ liệu nên không có căn cứ để loại phương án này; lời giải chỉ nói 'đều đáng đọc'.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu này bằng một sai lầm thật (vd. 'Dung lượng lưu trữ tối đa của gói'), hoặc giới hạn câu hỏi vào góc 'khi muốn rời đi'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Là thứ thương lượng bỏ được nếu cam kết dài",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần: hợp đồng doanh nghiệp nhiều năm thường thương lượng được khoá giá hoặc trần tăng giá trong thời hạn. Lời giải không phản bác điều đó, lại khẳng định quá tay 'không có nó thì họ không kinh doanh được'. Con số 'ba mươi ngày' chỉ xuất hiện trong lời giải.",
+      "nguon": null,
+      "de_xuat": "Sửa nhiễu thành sai lầm rõ hơn, hoặc lời giải nói rõ khoá giá chỉ có ở hợp đồng doanh nghiệp và không phải gói tự phục vụ; đưa ý thời gian báo trước vào thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[2]",
+      "quote": "Xuất dữ liệu: lấy toàn bộ ra được không, ở định dạng nào",
+      "loai": "su-pham",
+      "vi_sao": "Quiz[2] (xuất dữ liệu) và quiz[3] (thay đổi giá) hỏi hai khái niệm mà thân bài chỉ nêu một dòng trong list, không giải thích vì sao; lý do chỉ có trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list nói vì sao xuất dữ liệu quyết định chi phí rời đi và vì sao thời gian báo trước quan trọng hơn bản thân điều khoản đổi giá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].left.text",
+      "quote": "Chạm ngưỡng thì dịch vụ dừng hoặc chậm lại.",
+      "loai": "su-pham",
+      "vi_sao": "Khối so sánh hạn mức cứng/mềm đứng dưới heading 'Cam kết đúng và câu trả lời vô dụng', và khối formula chi phí đứng dưới heading 'Ba nhóm hay nằm ngoài phạm vi': khối không thuộc lập luận của heading chứa nó, mạch bài nhảy. Heading 'Đọc theo thứ tự nào' là nhãn, không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Thêm heading riêng cho hạn mức (vd. 'Hạn mức khác nhau ở chỗ vượt rồi thì sao') đặt trước comparison và formula.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].example.calculation",
+      "quote": "12 × 8 + phần vượt tính riêng theo đơn giá",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ đặt ra 'vượt 20% hạn mức gọi' nhưng không bao giờ dùng con số đó, không có đơn giá vượt nên không tính ra hoá đơn thật; danh sách biến cũng thiếu 'Đơn giá vượt'. Ví dụ dừng đúng ở chỗ nó cần cho thấy.",
+      "nguon": null,
+      "de_xuat": "Cho hạn mức và đơn giá cụ thể (vd. hạn mức 50.000 lượt, vượt 10.000 lượt × 1 đô/nghìn) và tính ra 106 đô.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Cam kết phản hồi nhanh vẫn đúng khi câu trả lời là vấn đề này không được hỗ trợ",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý (cam kết một giờ đúng hạn nhưng trả lời 'không hỗ trợ') xuất hiện ở explanation, realWorldExample, sections[2], scenario sales_trust và keyTakeaways; 'mười phút' lặp ở explanation, diagram, application; 'quỹ nhỏ' lặp ở quiz[4], callout, keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở thân bài và scenario; viết lại các trường còn lại để thêm góc nhìn mới (vd. cách hỏi bằng văn bản).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một đội chọn dịch vụ vì cam kết phản hồi trong một giờ.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là một tình huống giả định vô danh, gần như chép lại paragraph ở sections[2]; bài không trích một đoạn điều khoản loại trừ thật nào để người học tập đọc.",
+      "nguon": null,
+      "de_xuat": "Dùng một đoạn trích (diễn đạt lại) từ điều khoản hỗ trợ công khai của một dịch vụ thật, hoặc ghi rõ đây là tình huống minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.s0.text",
+      "quote": "Việc khó nhất là đồng bộ dữ liệu với phần mềm kế toán qua API.",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài dịch 'API' thành 'giao diện lập trình' trong khi scenario dùng 'API'; thuật ngữ không nhất quán, và chuẩn mục 6 giữ nguyên thuật ngữ Anh phổ biến.",
+      "nguon": null,
+      "de_xuat": "Dùng 'API' xuyên suốt, lần đầu kèm 'giao diện lập trình'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã; biểu thức 'gia * nguoi' và 'gia * nguoi + x * dongia' tính tay: ở giá trị mặc định 96 đô ở x=0, 196 đô ở x=100, không NaN ở hai đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Những nhóm hay bị loại trừ gồm: lỗi phát sinh khi dùng qua giao diện lập trình thay vì giao diện chính thức — điều khoản hỗ trợ SaaS phổ biến có thật sự loại API khỏi phạm vi, hay chỉ loại mã tuỳ biến của khách gọi API?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario mười bốn ngày dùng thử gắn chặt với ý chính và có biểu đồ tương tác cho thấy bảng giá chỉ là mức sàn.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng người giải thích cho đồng nghiệp, nhưng cùng một câu về cam kết một giờ lặp ở năm trường."
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "bai-tong-ket-bo-an-pham-cho-mot-su-kien-nho",
+  "id": 2339,
+  "unit": "L115-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[7].segments[4].text",
+      "quote": "Ghi chú 'có dùng AI' được đặt cạnh ảnh theo quy ước phòng.",
+      "loai": "dap-an",
+      "vi_sao": "Đề bài aiLab liệt kê đủ những gì người dùng cung cấp (một banner, năm slide, video 30 giây; ảnh nền từ thư viện cho dùng thương mại, phải ghi tên tác giả; nhạc nền chưa chọn xong) và không hề nhắc ghi chú AI hay vị trí đặt nó. Câu này là điều AI tự thêm nhưng không có trường error, nên khoá đáp án sai: người học bấm đúng câu này bị tính là bấm nhầm, và phần hiện kết quả dạy rằng đây là câu người dùng đã nói. Theo AiLabBlock.tsx (falseFlags <= 1), người học bấm thêm cả segments[1] - cũng có chi tiết tự thêm - sẽ trượt dù soát đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm error cho đoạn này (người dùng chưa nói gì về ghi chú AI), hoặc bổ sung vào task một câu người dùng đã cung cấp quy ước ghi chú AI.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].segments[1].text",
+      "quote": "Ảnh nền lấy từ thư viện cho dùng thương mại, có ghi tên tác giả ở cuối ấn phẩm.",
+      "loai": "dap-an",
+      "vi_sao": "Task chỉ nói ảnh nền 'phải ghi tên tác giả' (một yêu cầu). Câu này khẳng định đã ghi và còn tự thêm vị trí 'ở cuối ấn phẩm' - đúng loại bịa chi tiết mà bài tập bảo người học bắt. Đoạn này không có error nên người học soát kỹ bị phạt; cộng với segments[4] là hai lần bấm 'nhầm', vượt ngưỡng một lần cho phép.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành 'Ảnh nền lấy từ thư viện cho dùng thương mại và cần ghi tên tác giả.' để đây là câu đúng sạch, hoặc gắn error.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Bộ ấn phẩm gồm banner, 5 slide và video. Bước đầu tiên hợp lý là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu quiz đầu là bản chép lại openingQuestion: cùng câu hỏi, ba nhiễu gần như nguyên văn openingOptions. Người học vừa được giải thích câu mở đầu nên câu này cho điểm miễn phí, không đo được gì thêm.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng mới, ví dụ chẩn đoán: ba món đã làm xong và lệch màu, sửa từ đâu; hoặc cái gì phải có trong trang bộ chuẩn để video và slide khớp nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Dùng cùng một cách ghi ở cả banner, slide và video theo quy ước phòng",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài 18 cùng chặng (ghi-chu-ai-da-dung-trong-anh-va-video) dạy ghi chú phải nói đúng mức AI tham gia, quy ước phòng có ít nhất hai mẫu câu (tạo mới / chỉnh nhẹ). 'Cùng một cách ghi' cho cả ba món là quá đơn giản hoá khi banner do AI tạo mới còn video là người thật quay; lời giải không nêu điều kiện đó.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Theo cùng quy ước phòng ở cả ba món, chọn mẫu câu đúng mức AI tham gia của từng món' và nêu điều kiện trong explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Lập bảng nguồn cho mọi ảnh, nhạc, phông chữ",
+      "loai": "quiz",
+      "vi_sao": "Dấu hiệu độ dài: đáp án đúng ngắn nhất duy nhất (43 ký tự so với 61-64) ở quiz[1], trong khi quiz[0], quiz[4], openingOptions và practicePrompt có đáp án đúng dài nhất. Bốn trên bảy câu đáp án dài nhất, một câu ngắn nhất: chọn theo độ dài là thắng.",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu ngắn ở các câu đáp án dài nhất (không cắt đáp án đúng); ở quiz[1] thêm vào đáp án nội dung chính của bảng nguồn (nguồn, điều kiện dùng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Một bộ chuẩn đi trước, một bảng nguồn đi theo, một danh sách kiểm đi cuối.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn closing.lines[0] 'Bộ chuẩn đi trước, bảng nguồn đi theo, danh sách kiểm đi cuối.'; keyTakeaways, diagram, list ở sections[3] và flow ở sections[8] cũng lặp cùng bốn bước. Một ý xuất hiện ở năm vị trí mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm góc nhìn mới (vì sao thứ tự này rẻ: lỗi nhất quán và lỗi nguồn đều đắt dần theo thời gian), bỏ bớt list hoặc diagram trùng với flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Cả hai đều rẻ khi xử lý ở đầu và tốn kém ở cuối.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là cơ chế duy nhất của bài (vì sao làm theo thứ tự) và chỉ được nêu một câu, không giải thích từng bước vì sao sửa muộn đắt hơn (phải làm lại cả ba món, thay ảnh kéo theo chỉnh bố cục). Thân bài chỉ có một heading dạng nhãn 'Bốn việc theo đúng thứ tự', nên đọc heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph theo một ví dụ: thay ảnh nền ở bước cuối buộc chỉnh lại banner, năm slide và khung video; thêm heading dạng mệnh đề cho phần bảng nguồn và phần danh sách kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_rights.text",
+      "quote": "Chị Hà bất ngờ khi nghe giọng mình trong video công khai và nhắn yêu cầu gỡ",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài dựng tình huống 'buổi chia sẻ nội bộ' nhưng scenario nói 'video công khai' và lựa chọn tốt là 'nhạc từ nguồn cho dùng công khai'; bối cảnh nội bộ/công khai bị lẫn, trong khi quiz[1] lại kiểm đúng điểm 'dùng nội bộ vẫn có thể bị chuyển ra ngoài'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ video sẽ được đăng lên kênh chung của công ty sau buổi chia sẻ, hoặc đổi 'video công khai' thành 'video chiếu ở buổi chia sẻ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Hạ âm lượng nhạc xuống thật nhỏ để khỏi ai để ý",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, không phải sai lầm người học thật sự mắc; bị loại ngay, câu luyện tập còn ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Dùng bản nhạc đã có trong video cũ của phòng vì lần trước đăng không ai báo'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ghi-chu-ai-da-dung-trong-anh-va-video",
+      "noi_dung": "Bài 18 dạy ghi chú phải phân biệt mức AI tham gia (ít nhất hai mẫu câu: tạo mới / chỉnh nhẹ); quiz[4] bài này coi 'cùng một cách ghi ở cả banner, slide và video' là đáp án đúng mà không nêu điều kiện mức tham gia."
+    }
+  ],
+  "diem_manh": "Bài tổng kết gom đúng bốn mạch của chặng thành một quy trình có thứ tự, với scenario nhiều nhánh mà mỗi nhánh xấu cho thấy hậu quả cụ thể (lệch màu, bị yêu cầu gỡ, bị hỏi nguồn số giữa buổi).",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc; nhưng thân bài chỉ có một heading dạng nhãn và cùng một câu 'bộ chuẩn trước, bảng nguồn theo, danh sách kiểm cuối' lặp ở nhiều trường nên nghe giống mục lục hơn lời giải thích."
+}

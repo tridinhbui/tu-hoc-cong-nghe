@@ -1,0 +1,127 @@
+{
+  "slug": "gop-12-bang-thang-thanh-mot-bang-de-tong-hop",
+  "id": 2632,
+  "unit": "L145-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "2.850 dòng, vì phải cộng thêm 50 dòng ghi chú cuối mỗi tab",
+      "loai": "dap-an",
+      "vi_sao": "Đọc tự nhiên là 50 dòng mỗi tab × 3 tab: 2.800 + 150 = 2.950, không phải 2.850 (đã tính lại). Chỉ khớp nếu hiểu '50 dòng' là tổng cả ba tab. Phép tính ghi trong phương án nhiễu không ra con số bên cạnh.",
+      "nguon": null,
+      "de_xuat": "Sửa thành '2.950 dòng, vì cộng thêm 50 dòng ghi chú cuối mỗi tab' hoặc '2.850 dòng, vì cộng thêm 50 dòng ghi chú của cả ba tab'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "khi nối chúng thành hai cột khác nhau, mỗi cột nửa trống",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng với cách nối theo tên cột (Power Query Append, pandas concat — đã chạy: ra hai cột Doanh thu/DT mỗi cột NaN một phần). Dán tay nối tiếp — cách mà câu mở đầu và đa số người học dùng — xếp theo vị trí, không tách cột; khi đó rủi ro thật là cột ở các tab khác THỨ TỰ nên số rơi sai cột, điều bài không nhắc. Bài không nêu công cụ nối nên cơ chế mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Nêu hai cách nối: theo tên (Power Query/VSTACK) thì tên lệch tách cột; theo vị trí (dán tay) thì thứ tự cột lệch làm số rơi sai cột. Thêm vào sections[3].text.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "chị so tổng từng tháng trong bảng gộp với tổng tab gốc. Một tháng lệch vì tab ấy có một dòng tổng cộng cuối tab",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép kiểm chỉ bắt được dòng Tổng cộng nếu 'tổng tab gốc' lấy từ dòng tổng đó hoặc chỉ cộng dòng đơn; nếu người học tính tổng tab gốc bằng SUM cả cột như với bảng gộp, dòng tổng bị cộng ở cả hai phía và hai số khớp. Bài không nói phải lấy tổng gốc thế nào.",
+      "nguon": null,
+      "de_xuat": "Làm giàu flow.steps[3].detail: tổng tab gốc lấy từ dòng Tổng cộng của tab (hoặc SUM chỉ vùng đơn), và đếm cả số dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[3]",
+      "quote": "Nối các tab, thêm cột Tháng, rồi kiểm tổng từng tháng.",
+      "loai": "su-pham",
+      "vi_sao": "Cùng bốn bước xuất hiện ở list sections[4], flow sections[6], diagram, summary.formula, keyTakeaways và closing; bài không có đoạn nào giải thích cơ chế (vì sao tên lệch phá phép nối, kiểu dữ liệu ngày/số dạng chữ) — paragraph duy nhất nhắc 'kiểu dữ liệu' rồi bỏ đó.",
+      "nguon": null,
+      "de_xuat": "Thay list sections[4] (1 đổi 1) bằng paragraph giải thích ba bẫy: tên lệch, thứ tự cột lệch, số/ngày lưu dạng chữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "Lắp prompt để AI chỉ bạn cách gộp an toàn.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không chỉ thao tác nối thật nào (Power Query Append, VSTACK, hay dán tay có thêm cột Tháng); người học biết thứ tự bước nhưng không biết làm bước 'nối' bằng gì.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph: các cách nối phổ biến và khi nào dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bảng tên cột chuẩn là tài liệu quan trọng nhất",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; lead một câu, không có mạch lập luận qua heading (T4).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề khi thay list bằng paragraph, ví dụ 'Gộp sai không báo lỗi: ba chỗ số rơi lệch'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad2.text",
+      "quote": "tổng nhóm hàng tháng 7 vẫn sai vì dòng tổng còn nằm trong dữ liệu",
+      "loai": "bien-tap",
+      "vi_sao": "Dòng Tổng cộng thường không có nhóm hàng, nên nó tạo một nhóm trống/'Tổng cộng' riêng chứ không làm sai tổng của các nhóm thật; cái sai là tổng tháng 7 và có thêm một nhóm lạ.",
+      "nguon": null,
+      "de_xuat": "Viết: 'tháng 7 vẫn có thêm một hàng nhóm trống 480 triệu trong mọi bảng tổng hợp sau này'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "2.800 dòng, không kể dòng tiêu đề",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng ngắn nhất (33 ký tự) cạnh ba nhiễu ~55 ký tự, ngoài dải ±20%.",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu ngắn hơn nữa thay vì cắt đáp án; hoặc thêm vế 'vì tiêu đề không phải đơn' vào đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3]",
+      "ket_qua": "lech",
+      "ghi_chu": "800 + 950 + 1.050 = 2.800 (đáp án đúng). Nhiễu '50 dòng ghi chú cuối mỗi tab' × 3 tab = 2.950, không phải 2.850."
+    },
+    {
+      "where": "quiz[0].explanation",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "pandas concat hai bảng 'Doanh thu' và 'DT' ra hai cột, mỗi cột NaN một phần — đúng với nối theo tên; dán tay theo vị trí không tách cột."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "pivot-dem-tren-du-lieu-thieu-o-trong-dem-thieu-dong",
+      "noi_dung": "Bài này nói phần mềm 'không đổi dấu hay lặng lẽ bỏ dòng' nên dòng Tổng cộng (không có nhóm hàng) bị cộng gấp đôi; bài kia nói dòng có ô trống ở cột gom biến mất khỏi pivot mà không báo gì."
+    }
+  ],
+  "diem_manh": "Quy trình thống nhất–nối–đánh dấu–đối chiếu rõ, với tình huống dòng Tổng cộng làm gấp đôi tháng 7 là bẫy thật và dễ nhớ.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên; nhưng cùng bốn bước lặp ở sáu chỗ và chỉ một heading, thiếu phần giải thích vì sao."
+}

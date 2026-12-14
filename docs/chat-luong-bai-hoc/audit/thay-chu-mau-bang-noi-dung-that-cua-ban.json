@@ -1,0 +1,100 @@
+{
+  "slug": "thay-chu-mau-bang-noi-dung-that-cua-ban",
+  "id": 2535,
+  "unit": "L135-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Dòng \"Lorem ipsum dolor sit amet\" xuất hiện trên trang nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hay dự đoán đầu ra; quiz[2] chỉ hỏi định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[2] bằng câu: với mã khởi đầu (so khớp phân biệt hoa thường), dòng 'todo: thêm ảnh tiệm' có bị in không, vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].starter",
+      "quote": "# TODO: so sánh không phân biệt hoa thường",
+      "loai": "ma",
+      "vi_sao": "Mã khởi đầu ghi sẵn chú thích chỉ đúng chỗ và cách sửa, gợi ý còn cho nguyên dòng p.lower() in dong.lower(); bài tập thành chép một dòng.",
+      "nguon": null,
+      "de_xuat": "Bỏ chú thích TODO; để người học tự suy ra từ đầu ra thiếu dòng 2, 5, 6, 7.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Bước 1 - Chuẩn bị bảng thông tin thật: tên, số gọi, địa chỉ, giờ, giá.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước lặp gần nguyên flow sections[6] ngay sau nó và diagram; hai khối liền nhau nói cùng một quy trình.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc gộp ý 'đối chiếu với bảng, không với trí nhớ' vào flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "nên cách bắt lỗi duy nhất là đọc từng dòng",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối mâu thuẫn với chính bài tập của bài, nơi mã tự động dò được Lorem, TODO, số mẫu; ý đúng là chỉ đọc đối chiếu mới bắt được thông tin trông thật do AI đoán.",
+      "nguon": null,
+      "de_xuat": "Viết: 'tìm kiếm bắt được chữ mẫu rõ ràng, nhưng số và giờ trông thật thì chỉ đối chiếu từng dòng mới bắt được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Một câu lệnh chung khiến AI tự điền lại chữ mẫu mới.",
+      "loai": "su-pham",
+      "vi_sao": "Lời giải không nói vì sao tên tạm đứng trước dòng Lorem trong đáp án, và khẳng định câu lệnh chung 'khiến' AI điền chữ mẫu mới là quá chắc.",
+      "nguon": null,
+      "de_xuat": "Nói lý do thứ tự (tên giả gây hiểu nhầm về người thật, Lorem chỉ làm trang kém chăm chút) và đổi 'khiến' thành 'dễ khiến'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].text",
+      "quote": "Thử tay: dò chữ mẫu còn sót trên trang",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ hai heading; phần 'đừng nhờ AI tự rà' và quy trình đối chiếu không có heading nên mạch lập luận không đọc ra được từ heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước list/flow, ví dụ 'Đối chiếu với bảng, không với trí nhớ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: chỉ in dòng 4 và hai dòng 9, Tong: 3 cho, 2 dong - trượt như thiết kế."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: khớp đúng expectedOutput, Tong: 7 cho, 6 dong; .lower() xử lý đúng 'Tên'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân ba nhóm chữ giả và giải thích vì sao nhóm 'trông thật do AI đoán' nguy hiểm nhất, rồi bài tập tự chỉ ra giới hạn của việc dò bằng mã.",
+  "giong_van": "Tự nhiên, câu ngắn, ví dụ tiệm bánh xuyên suốt; điểm trừ là list và flow liền nhau lặp cùng quy trình."
+}

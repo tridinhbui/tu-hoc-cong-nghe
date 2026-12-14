@@ -1,0 +1,122 @@
+{
+  "slug": "ai-tom-tat-thay-nguoi-doc-dai",
+  "id": 2502,
+  "unit": "L132-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Câu đó có con số cụ thể và đúng định dạng ngày",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi điều gì cho thấy một câu \"có thể\" do AI bịa. Chính bài dạy con số cụ thể là dấu hiệu rủi ro: callout sections[7] \"Càng cụ thể càng phải đối chiếu\", explanation câu mở đầu \"con số cụ thể như 10% là kiểu chi tiết AI dễ bịa\", summary.commonMistake \"có con số cụ thể\". Người hiểu bài bảo vệ được phương án này; lời giải phải rào \"(nhưng cần đối chiếu)\". Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Điều gì xác nhận một câu là do AI thêm vào?\" hoặc thay nhiễu này bằng một dấu hiệu thật sự không liên quan.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Khi chuỗi dài, tin ở đầu dễ bị bỏ sót, mà điều kiện khách nêu lúc đầu thường quan trọng nhất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài khái quát \"AI bỏ sót đầu chuỗi\" thành đặc điểm chung (feynman \"Bỏ sót đầu chuỗi\", keyTakeaways[1]) mà không nêu cơ chế. Nghiên cứu Lost in the Middle (Liu và cộng sự, 2023) đo được thông tin ở GIỮA ngữ cảnh dài bị dùng kém nhất, phần đầu và cuối được dùng tốt hơn; hai bài khác trong kho dạy đúng điều đó. Bỏ sót đầu chuỗi có thể xảy ra khi công cụ cắt bớt tin cũ cho vừa ngữ cảnh, nhưng bài không nói vậy.",
+      "nguon": null,
+      "de_xuat": "Nêu cơ chế: công cụ có thể chỉ đưa N tin gần nhất vào, hoặc mô hình dùng kém phần giữa; khuyên kiểm cả đầu và giữa chuỗi.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Bản tóm tắt nói 'khách đồng ý giảm 10%', nhưng bạn không nhớ thư nào viết vậy. Nên làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu quiz này lặp gần nguyên văn câu mở đầu, cùng bốn phương án (tìm trong bản gốc, tin, hỏi lại AI, sửa thành số khác).",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng mới, vd. đưa một đoạn thư gốc và một bản tóm tắt, hỏi câu nào bị đổi mức chắc chắn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "5% (= 1 ÷ 20, chia cho số ngày của chuỗi thư)",
+      "loai": "quiz",
+      "vi_sao": "Phép tính ghi kèm không sinh ra từ sai lầm được mô tả: chia cho số ngày thì phải là 6 ÷ (số ngày), còn số 1 và 20 không có trong đề. Ngoài ra câu hỏi chỉ là phép chia 6 ÷ 30, không đo kỹ năng của bài (bài dạy đối chiếu từng chi tiết của bản tóm tắt, không dạy kiểm mẫu theo % số tin).",
+      "nguon": null,
+      "de_xuat": "Thay câu bằng một câu về kỹ năng (vd. đếm bao nhiêu chi tiết trong bản tóm tắt tìm thấy trong bản gốc), hoặc ít nhất sửa nhiễu cho khớp phép tính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Câu không tìm thấy trong bản gốc thì bỏ.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với practicePrompt (đáp án đúng là sửa theo bản gốc, còn \"Xoá luôn dòng đó\" là nhiễu sai) và scenario bad_cut (xoá là sai). summary.formula \"Mỗi câu trong bản tóm tắt = một câu tìm thấy trong bản gốc\" cũng quá chữ, trái với quiz[4] nói \"Đổi từ là bản chất của việc tóm tắt\".",
+      "nguon": null,
+      "de_xuat": "Viết \"Chi tiết không tìm thấy thì sửa theo bản gốc, hoặc ghi 'chưa rõ'\" và sửa formula thành \"mỗi chi tiết cụ thể phải truy được về bản gốc\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Chi tiết AI hay thêm nhất là những thứ nghe rất tự nhiên: một ngày cụ thể, một phần trăm, một cái tên.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nêu hiện tượng AI thêm chi tiết nhưng không giải thích vì sao (mô hình sinh văn bản trôi chảy, điền chỗ trống bằng chi tiết có xác suất cao chứ không tra lại nguồn), nên người học chỉ nhớ quy tắc, không hiểu khi nào rủi ro cao hơn. T2 ở mức 2.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn về vì sao tóm tắt trôi chảy vẫn bịa được và khi nào rủi ro tăng (chuỗi dài, thông tin mơ hồ như \"khoảng\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[2].label",
+      "quote": "Bạn đối chiếu số, tên, hạn với thư gốc",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"đối chiếu số, tên, hạn với bản gốc\" lặp ở diagram, feynman, flow, list, keyTakeaways[2], application và closing; closing không thêm góc nhìn đáng kể ngoài câu cuối.",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở flow và một takeaway, các trường còn lại thêm góc khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 24/30=80%; 6/30=20%; 1/20=5%; 30/6=500% — số đúng, nhưng phương án 5% không khớp sai lầm mô tả."
+    },
+    {
+      "where": "sections[6].segments",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đối chiếu từng câu với task: ba câu được đánh dấu lỗi đúng là thêm/đổi so với bản gốc mô tả, ba câu còn lại khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Khi chuỗi dài, tin ở đầu dễ bị bỏ sót, mà điều kiện khách nêu lúc đầu thường quan trọng nhất. — Mô hình tóm tắt có thật sự hay bỏ sót phần ĐẦU chuỗi dài không, hay phần GIỮA (Lost in the Middle, Liu và cộng sự 2023)?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "dan-qua-dai-tro-ly-lan-lon-yeu-cau",
+      "noi_dung": "Bài kia dạy thông tin ở giữa văn bản dài được dùng kém hơn thông tin ở đầu hoặc cuối (lost in the middle) và khuyên đưa quy tắc quan trọng lên đầu; bài này dạy AI dễ bỏ sót phần đầu chuỗi."
+    },
+    {
+      "slug": "rag-vi-sao-va-luong-co-ban",
+      "noi_dung": "Bài kia dẫn Liu và cộng sự 2023: mô hình dùng thông tin giữa ngữ cảnh dài kém hơn ở đầu hoặc cuối."
+    }
+  ],
+  "diem_manh": "aiLab spotError và practicePrompt \"khoảng giữa tháng 10\" → \"chốt 20/10\" dạy đúng loại lỗi khó thấy nhất: tóm tắt đổi mức chắc chắn chứ không chỉ bịa thêm.",
+  "giong_van": "Tình huống mở bài sống động, câu ngắn và tự nhiên, nhưng cơ chế vì sao AI bịa chỉ được nêu và ý đối chiếu bị lặp ở nhiều trường."
+}

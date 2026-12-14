@@ -1,0 +1,87 @@
+{
+  "unit": "L029-2",
+  "claims": [
+    {
+      "slug": "tiet-kiem-ha-tang-cach-nao-that-su-hieu-qua",
+      "where": "quiz[2].explanation; sections[8].left.text",
+      "quote": "Chúng rẻ hơn rất nhiều nhưng nhà cung cấp có quyền lấy lại khi cần, thường chỉ báo trước vài phút.",
+      "claim": "Máy spot thường được báo trước vài phút trước khi bị thu hồi.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/spot-instance-termination-notices.html", "trich": "a warning that is issued two minutes before Amazon EC2 stops or terminates"},
+        {"url": "https://learn.microsoft.com/en-us/azure/virtual-machines/spot-vms", "trich": "evicts Azure Spot Virtual Machines with 30 seconds' notice"},
+        {"url": "https://docs.cloud.google.com/compute/docs/instances/spot", "trich": "The shutdown period for Spot VMs is best effort and up to 30 seconds"}
+      ],
+      "de_xuat": "Đổi 'thường chỉ báo trước vài phút' thành 'chỉ báo trước từ khoảng 30 giây tới 2 phút' (ở cả quiz[2].explanation và sections[8].left.text).",
+      "ghi_chu": "AWS: 2 phút (riêng chế độ hibernate không có 2 phút). Azure: tối đa 30 giây, best effort. Google Cloud: thời gian tắt tối đa 30 giây; có tuỳ chọn preemption notice duration 120 giây nhưng mặc định là 0. 'Vài phút' phóng đại; người học thiết kế công việc dựa vào vài phút sẽ hụt. Ý chính của bài (chỉ dùng cho việc chạy lại được) vẫn đúng."
+    },
+    {
+      "slug": "tiet-kiem-ha-tang-cach-nao-that-su-hieu-qua",
+      "where": "quiz[4].explanation; sections[9].text",
+      "quote": "Nó cắt cùng lúc hai khoản lớn nhất - số máy cần chạy và lượng dữ liệu đi ra",
+      "claim": "Máy (compute) và phí dữ liệu ra (egress) là hai khoản lớn nhất trong hoá đơn đám mây.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm thành 'hai khoản thường nặng nhất' hoặc 'hai khoản lớn' thay vì khẳng định tuyệt đối 'hai khoản lớn nhất'; cân nhắc nói rõ bộ nhớ đệm ở biên (CDN) mới là thứ giảm phí dữ liệu ra.",
+      "ghi_chu": "Hết ngân sách tìm kiếm web trong lượt này nên không tra được thống kê cơ cấu hoá đơn. Compute thường là khoản lớn nhất; egress đáng kể nhưng với nhiều hệ thống lưu trữ và cơ sở dữ liệu quản lý có thể lớn hơn egress. Ngoài ra bộ đệm trong ứng dụng không giảm lượng dữ liệu đi ra tới người dùng; chỉ bộ đệm biên/CDN làm được."
+    },
+    {
+      "slug": "vung-va-khu-kha-dung",
+      "where": "sections[2].right.text; sections[10].nodes.region.text; sections[11].rows[0][2]",
+      "quote": "Nguồn điện và hệ thống mạng độc lập với nhau, nhưng gần nhau nên độ trễ chỉ khoảng một mili giây.",
+      "claim": "Độ trễ giữa các khu khả dụng trong một vùng khoảng một mili giây.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview", "trich": "round-trip latency of less than approximately 2 milliseconds"},
+        {"url": "https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/availability-zones.html", "trich": "synchronous replication with single-digit millisecond latency"},
+        {"url": "https://docs.cloud.google.com/compute/docs/regions-zones", "trich": "high-bandwidth, low-latency network connections to other zones"}
+      ],
+      "de_xuat": "Có thể chính xác hơn: 'độ trễ khứ hồi chỉ cỡ một tới vài mili giây'.",
+      "ghi_chu": "Đúng về bậc độ lớn. Nhà cung cấp không công bố 'khoảng 1 ms': Azure nhắm dưới ~2 ms khứ hồi, AWS nói 'single-digit millisecond', Google không nêu số. Khu cách nhau tới ~100 km nên có cặp khu vượt 1 ms."
+    },
+    {
+      "slug": "vung-va-khu-kha-dung",
+      "where": "quiz[3].explanation; sections[9].text",
+      "quote": "các vùng mới thường thiếu một số dịch vụ",
+      "claim": "Các vùng mới thường chưa có đủ mọi dịch vụ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/", "trich": "The following core services are included in all Region launches"},
+        {"url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview", "trich": "some services might not support them in that region"},
+        {"url": "https://docs.cloud.google.com/compute/docs/regions-zones", "trich": "GPUs and TPUs are available only in specific zones."}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "AWS chỉ cam kết nhóm dịch vụ lõi khi mở vùng; dịch vụ khác đến dần (trang nêu thường trong vòng 12 tháng). Vẫn đúng ở 2026-11."
+    },
+    {
+      "slug": "do-tre-va-khoang-cach-vat-ly",
+      "where": "sections[3].text",
+      "quote": "Một chuyến đi và về giữa hai châu lục mất hàng trăm mili giây",
+      "claim": "RTT giữa hai châu lục ở mức hàng trăm mili giây.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://learn.microsoft.com/en-us/azure/networking/azure-network-latency", "trich": "monthly percentile P50 round-trip times between Azure regions"}
+      ],
+      "de_xuat": "Chính xác hơn: 'từ gần một trăm tới vài trăm mili giây' (xuyên Đại Tây Dương ~80-90 ms; Á-Âu ~160-170 ms; Úc-Âu ~260 ms).",
+      "ghi_chu": "Số đo P50 của Azure: East US -> West Europe 83 ms, Southeast Asia -> West Europe 169 ms, Southeast Asia -> East US 224 ms, Australia East -> West Europe 264 ms. Đúng với đa số cặp châu lục, riêng Bắc Mỹ-châu Âu dưới 100 ms."
+    },
+    {
+      "slug": "do-tre-va-khoang-cach-vat-ly",
+      "where": "quiz[1].explanation",
+      "quote": "Việc thiết lập kết nối cũng tốn thật nhưng các giao thức hiện đại đã tái sử dụng kết nối, nên đó không còn là nguyên nhân chính.",
+      "claim": "Giao thức hiện đại (HTTP/1.1 keep-alive, HTTP/2, HTTP/3) tái sử dụng kết nối nên chi phí bắt tay không còn là nguyên nhân chính của độ trễ khi gọi nhiều lượt nối tiếp.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x", "trich": "In HTTP/1.1, persistence is the default"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "HTTP/1.1 mặc định kết nối bền; HTTP/2 ghép kênh trên một kết nối (MDN). Không tra được thống kê tỉ lệ dùng HTTP/2/HTTP/3 vì hết ngân sách tìm kiếm, nhưng khẳng định của bài không phụ thuộc con số đó. Lưu ý: lượt gọi đầu tiên tới một máy chủ vẫn trả chi phí bắt tay."
+    }
+  ]
+}

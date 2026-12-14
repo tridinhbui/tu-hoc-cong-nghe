@@ -1,0 +1,109 @@
+{
+  "unit": "L058-1",
+  "claims": [
+    {
+      "slug": "bat-ai-lam-tung-buoc",
+      "where": "sections[9].parts[2].options[2].feedback",
+      "quote": "Trong cuộc trò chuyện nó không chạy được mã của bạn.",
+      "claim": "Trợ lý AI trong cuộc trò chuyện không chạy được mã.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool", "trich": "Run Python and Bash code in a sandboxed container"}
+      ],
+      "de_xuat": "Viết có điều kiện: nhiều trợ lý có công cụ chạy mã trong sandbox riêng, nhưng không chạy trong môi trường, dữ liệu, cấu hình của bạn; nếu không bật công cụ chạy mã thì kết quả nó báo có thể chỉ là điều nó viết ra cho hợp lý.",
+      "ghi_chu": "Phần cốt lõi (không chạy trong môi trường của bạn, cần tự kiểm) vẫn đúng; câu tuyệt đối 'không chạy được mã' không còn đúng với trợ lý có code execution."
+    },
+    {
+      "slug": "bat-ai-lam-tung-buoc",
+      "where": "subtitle",
+      "quote": "Một câu thêm vào cuối yêu cầu, và chất lượng đổi rõ với việc nhiều bước.",
+      "claim": "Thêm câu kiểu 'làm từng bước' vào cuối yêu cầu làm chất lượng tăng rõ.",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://developers.openai.com/api/docs/guides/reasoning-best-practices", "trich": "prompting them to \"think step by step\" ... is unnecessary"},
+        {"url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/extended-thinking-tips", "trich": "Prefer general instructions over prescriptive steps."}
+      ],
+      "de_xuat": "Nói rõ đây là kỹ thuật cho mô hình không bật suy luận; với mô hình suy luận (thinking) hiện hành, nhà cung cấp khuyên không cần và có thể phản tác dụng. Chuyển trọng tâm sang tách việc thành bước có kiểm tra và tiêu chí kiểm.",
+      "ghi_chu": "OpenAI: CoT prompting 'may not enhance performance (and can sometimes hinder it)'. Anthropic: CoT thủ công là phương án dự phòng khi tắt thinking."
+    },
+    {
+      "slug": "bat-ai-lam-tung-buoc",
+      "where": "keyTakeaways[4] (cũng sections[7].items[2], sections[9].parts[2].options[0].feedback)",
+      "quote": "Yêu cầu tự rà lại có tác dụng vì rà một văn bản cụ thể dễ hơn tự sinh lời giải.",
+      "claim": "Tự rà lại (không phản hồi ngoài) có tác dụng vì kiểm dễ hơn sinh.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2310.01798", "trich": "LLMs struggle to self-correct their responses without external feedback"},
+        {"url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/extended-thinking-tips", "trich": "verify your answer against [test criteria]"}
+      ],
+      "de_xuat": "Sửa thành: tự rà lại giúp nhiều nhất khi có tiêu chí hoặc phép thử cụ thể (test, ví dụ đầu vào/đầu ra); không có phản hồi bên ngoài, nghiên cứu cho thấy tự sửa nội tại thường không cải thiện và đôi khi làm kết quả tệ hơn. Bỏ lời giải thích 'rà dễ hơn sinh' như một cơ chế đã được chứng minh.",
+      "ghi_chu": "Huang et al. (ICLR 2024): hiệu năng đôi khi giảm sau tự sửa. Tài liệu Anthropic vẫn khuyên tự kiểm nhưng gắn với tiêu chí kiểm, và nói Claude Opus 5 không cần chỉ dẫn này. Quiz[3] hỏi đúng cơ chế này nên cần rà cả đáp án quiz."
+    },
+    {
+      "slug": "kiem-tra-gia-dinh-ai-ngam-dat",
+      "where": "quiz[1].question (+ explanation)",
+      "quote": "Giả định nào phổ biến nhất trong mã do AI sinh?",
+      "claim": "Có thứ hạng tần suất: 'dữ liệu nhỏ vừa bộ nhớ, không gọi đồng thời' phổ biến hơn hẳn các giả định khác.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không tìm được nghiên cứu xếp hạng tần suất giả định ngầm trong mã AI sinh. Đổi câu hỏi sang dạng không cần số liệu (ví dụ 'Giả định nào thường đúng trong ví dụ dạy học nhưng sai ở hệ thống thật?'), hoặc dẫn nguồn nếu có.",
+      "ghi_chu": "Hết lượt tìm kiếm web trong phiên này nên không tra được thêm; explanation tự thừa nhận cả bốn lựa chọn đều là giả định có thật, khiến câu 'phổ biến nhất' dựa vào khẳng định chưa có nguồn."
+    },
+    {
+      "slug": "kiem-tra-gia-dinh-ai-ngam-dat",
+      "where": "sections[11].segments[5].text",
+      "quote": "Tệp được mở với mã hoá mặc định của hệ điều hành, coi mỗi ký tự là một byte.",
+      "claim": "open() trong Python dùng mã hoá mặc định của hệ điều hành.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://peps.python.org/pep-0686/", "trich": "Python consistently uses UTF-8 for default encoding of files, stdio, and pipes."},
+        {"url": "https://peps.python.org/pep-0790/", "trich": "3.15.0 final: 2026-10-09 (mục Actual)"}
+      ],
+      "de_xuat": "Viết có điều kiện: từ Python 3.15 (phát hành 2026-10) UTF-8 mode bật mặc định kể cả trên Windows; với Python 3.14 trở về trước (và khi PYTHONUTF8=0) open() vẫn dùng mã hoá theo locale. Lời khuyên chỉ định encoding='utf-8' rõ ràng vẫn đúng.",
+      "ghi_chu": "PEP 686 trạng thái Final, nhắm Python 3.15; thay đổi chủ yếu ảnh hưởng Windows. Vế 'coi mỗi ký tự là một byte' là mô tả lỗi giả định, không phải hành vi của open() ở chế độ văn bản."
+    },
+    {
+      "slug": "chong-ai-bia-thu-vien-va-ham",
+      "where": "realWorldExample.description (cũng sections[5].text)",
+      "quote": "Có người đã thống kê những tên gói mà mô hình hay đề xuất nhưng không tồn tại, rồi đăng ký đúng những tên đó và đặt mã độc vào.",
+      "claim": "Đã có kẻ tấn công đăng ký tên gói bịa và đặt mã độc thật.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2406.10279", "trich": "205,474 unique hallucinated package names (theo tóm tắt)"},
+        {"url": "https://socket.dev/blog/slopsquatting-how-ai-hallucinations-are-fueling-a-new-class-of-supply-chain-attacks", "trich": "made a deliberate decision not to register any of them"}
+      ],
+      "de_xuat": "Phần 'thống kê tên gói bịa' có nguồn. Phần 'đăng ký và đặt mã độc' chưa tìm được vụ thật được ghi nhận; viết lại thành rủi ro đã được chứng minh khả thi ('kẻ tấn công có thể đăng ký đúng những tên đó'), hoặc dẫn một vụ cụ thể nếu có.",
+      "ghi_chu": "Bài nghiên cứu và bài blog Socket không nêu vụ khai thác thật nào; Socket chỉ nói 'attackers are catching on' mà không dẫn vụ. Hết lượt tìm kiếm web nên chưa tra được báo cáo sự cố cụ thể."
+    },
+    {
+      "slug": "chong-ai-bia-thu-vien-va-ham",
+      "where": "sections[9].segments[1].text",
+      "quote": "Hãy cài bằng lệnh pip install excel-fast-reader-pro, một gói được tối ưu riêng cho tệp Excel rất lớn.",
+      "claim": "Tên gói excel-fast-reader-pro không tồn tại trên PyPI.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://pypi.org/pypi/excel-fast-reader-pro/json", "trich": "HTTP 404 Not Found (kiểm 2026-11-30)"}
+      ],
+      "de_xuat": "Giữ nguyên, nhưng nên kiểm lại định kỳ; nếu có người đăng ký tên này thì ví dụ trở thành chỉ dẫn cài gói lạ.",
+      "ghi_chu": "Chính lệnh trong bài là một lời mời cài; có thể thêm chú thích rõ đây là tên bịa, không chạy lệnh."
+    },
+    {
+      "slug": "chong-ai-bia-thu-vien-va-ham",
+      "where": "quiz[3].options[2]",
+      "quote": "Vì mô hình có xu hướng tạo ra câu trả lời làm hài lòng người hỏi",
+      "claim": "Xu hướng chiều người hỏi (sycophancy) góp phần vào việc bịa hàm/tham số (đang được dùng làm phương án sai).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không xác minh được mối liên hệ trực tiếp. Vì đây là phương án SAI nhưng nghe như một nguyên nhân có thật được bàn rộng rãi, nên đổi thành một nhầm lẫn rõ ràng hơn để không đánh dấu sai người hiểu theo hướng đó.",
+      "ghi_chu": "Hết lượt tìm kiếm web trong phiên này nên không tra được nghiên cứu về sycophancy và bịa API."
+    }
+  ]
+}

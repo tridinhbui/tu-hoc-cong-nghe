@@ -1,0 +1,112 @@
+{
+  "slug": "saas-va-dam-may-du-lieu-nam-o-dau",
+  "id": 1801,
+  "unit": "L075-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "ở Việt Nam việc xử lý nó chịu Nghị định 13/2023 về bảo vệ dữ liệu cá nhân",
+      "loai": "thoi-diem",
+      "vi_sao": "Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026 và là khung chính hiện hành; bài vẫn nêu Nghị định 13/2023 như văn bản đang điều chỉnh. Các bài khác trong kho (du-lieu-ca-nhan-va-toi-thieu-hoa, ro-ri-du-lieu-trong-ung-dung-llm) đã ghi đúng mốc này. Chưa mở văn bản gốc để xác nhận tình trạng hiệu lực của Nghị định 13, nên giữ ở mức High.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"chịu Luật Bảo vệ dữ liệu cá nhân (số 91/2025/QH15, hiệu lực từ 01/01/2026)\" sau khi tra văn bản, thống nhất với hai bài kia.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "\"Có sao lưu\" trong hợp đồng SaaS thường có nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Điều câu hỏi kiểm - sao lưu của nhà cung cấp là để họ phục hồi dịch vụ, không phải để bạn lấy lại tệp đã xoá, và thùng rác chỉ giữ có hạn - không có ở bất kỳ khối thân bài nào; thân bài chỉ nói nhà cung cấp \"lo nâng cấp và hạ tầng\" và khuyên xuất định kỳ. Người học chỉ gặp ý này lần đầu trong lời giải sau khi đã trả lời.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout \"Trách nhiệm chia sẻ\" (sections[6]) hoặc trước list thói quen: sao lưu của nhà cung cấp bảo vệ dịch vụ của họ, không bảo vệ tệp nhân viên lỡ xoá - vì vậy mới cần xuất định kỳ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.s0.choices[2].label",
+      "quote": "Chuyển quyền sở hữu tài liệu, thêm quản trị viên thứ hai rồi mới khoá tài khoản",
+      "loai": "bien-tap",
+      "vi_sao": "Thứ tự trong lựa chọn đúng của kịch bản (chuyển quyền → thêm quản trị → khoá) ngược với keyTakeaways[4], sections[8].items[3], quiz[2].explanation và chính nút good của kịch bản (\"khoá, chuyển quyền, rồi mới xoá\"). Người học thấy hai trình tự khác nhau cho cùng một quy trình.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một trình tự và nói lý do (khoá trước để chặn truy cập ngay; chuyển quyền vẫn làm được trên tài khoản đã khoá; xoá sau cùng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.leave_open.text",
+      "quote": "Phần lớn sự cố nằm ở phía công ty như thế này, không phải ở nhà cung cấp.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý \"phần lớn sự cố nằm ở phía công ty\" xuất hiện ở callout sections[6], quiz[1].explanation và nhánh kịch bản này; ý \"khoá, chuyển quyền, rồi mới xoá\" cũng lặp bốn lần.",
+      "nguon": null,
+      "de_xuat": "Ở nhánh kịch bản, nói hệ quả cụ thể (ai còn đọc được hợp đồng, rủi ro gì) thay vì nhắc lại khẩu hiệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Nhà cung cấp lo máy chủ không sập và không bị xâm nhập ở tầng hạ tầng.",
+      "loai": "su-pham",
+      "vi_sao": "Mô hình trách nhiệm chia sẻ chỉ được nêu như một phép chia, không giải thích vì sao ranh giới nằm ở đó (nhà cung cấp không biết ai trong công ty nên có quyền gì) - phần lớn bài là danh sách câu hỏi và thói quen, cơ chế ít.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vì sao: nhà cung cấp chỉ thấy tài khoản hợp lệ, không thể biết người đó đã nghỉ hay không, nên phần tài khoản và phân quyền buộc phải là của công ty.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Dựng thói quen tốt",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn; đoạn giữa bài là list → callout → heading → list → callout, đọc như danh mục việc cần làm hơn là lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề nối với phần trước, vd. \"Phần việc của công ty là tài khoản, quyền và đường thoát\", và thêm một paragraph nối hai list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].left.text",
+      "quote": "Mua một lần, cài vào máy công ty.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: nhiều phần mềm cài đặt hiện cũng bán theo giấy phép thuê bao; khác biệt cốt lõi là ai vận hành máy chủ và dữ liệu nằm ở đâu, không phải cách trả tiền.",
+      "nguon": null,
+      "de_xuat": "Viết \"Thường mua giấy phép, cài vào máy công ty\" và để khác biệt chính là nơi chạy và ai vận hành.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "ở Việt Nam việc xử lý nó chịu Nghị định 13/2023 về bảo vệ dữ liệu cá nhân — ở 2026-11, văn bản điều chỉnh là Luật 91/2025/QH15 (hiệu lực 01/01/2026); Nghị định 13/2023 còn hiệu lực không?",
+    "Phần lớn sự cố rò rỉ đến từ phía này. — có số liệu/nguồn nào (vd. báo cáo về cấu hình sai phía khách hàng) để dẫn không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-lieu-ca-nhan-va-toi-thieu-hoa",
+      "noi_dung": "Bài kia ghi Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 hiệu lực từ 01/01/2026, trước đó mới là Nghị định 13/2023; bài này nêu Nghị định 13/2023 như khung hiện hành."
+    },
+    {
+      "slug": "ro-ri-du-lieu-trong-ung-dung-llm",
+      "noi_dung": "Bài kia ghi Luật 91/2025/QH15 \"kế thừa Nghị định 13/2023\" và hiệu lực từ 01/01/2026; bài này chỉ dẫn Nghị định 13/2023."
+    }
+  ],
+  "diem_manh": "Bám sát việc thật ở văn phòng: thử xuất dữ liệu trong thời gian dùng thử, tài liệu trong tài khoản cá nhân, quy trình khi nhân viên nghỉ, đường dẫn \"ai có link cũng xem được\".",
+  "giong_van": "Mở bài bằng hình ảnh chị kế toán tự nhiên, câu ngắn rõ; nhưng phần giữa là chuỗi danh sách và vài câu khẩu hiệu lặp lại ở nhiều trường."
+}

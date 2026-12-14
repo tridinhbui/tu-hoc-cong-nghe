@@ -1,0 +1,122 @@
+{
+  "slug": "hop-dong-giua-cac-doi",
+  "id": 104,
+  "unit": "L003-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Nó chỉ kiểm phần giao diện chứ không kiểm phần xử lý bên trong",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: kiểm thử hợp đồng đúng là chỉ chốt hình dạng thông điệp ở ranh giới, không kiểm hành vi nghiệp vụ của bên cung cấp (tài liệu Pact nói rõ contract test không phải functional test), còn kiểm thử tích hợp chạy hai hệ thống thật cùng nhau và kiểm cả xử lý. Người hiểu bài bảo vệ được phương án này như một điểm khác biệt thật; lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật, ví dụ 'Nó cần cả hai dịch vụ chạy cùng lúc trên một môi trường chung' (đó chính là đặc điểm của kiểm thử tích hợp), và thêm một câu trong lời giải nói vì sao.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[2].detail",
+      "quote": "Nó lộ ra rằng họ còn dùng một trường trangThai không có trong lời hứa nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn trong bài: ngay khối exercise trước đó, hợp đồng của đội Đơn hàng là { maDon, soTien, trangThai } - trangThai nằm trong lời hứa. Người học vừa viết mã bắt 'thiếu trangThai' như một vi phạm hợp đồng rồi đọc rằng trangThai không được hứa.",
+      "nguon": null,
+      "de_xuat": "Đổi tên trường giả định ngầm trong flow sang một trường không có trong hopDong (vd. status hoặc ghiChu), khớp với trường thừa trong phanHoi của exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Ở chặng mạng, API là hợp đồng với những người bạn chưa gặp. Trong tổ chức thì bạn gặp họ hằng ngày",
+      "loai": "bien-tap",
+      "vi_sao": "lead gần như chép nguyên whyItMatters ('Ở chặng mạng, API là hợp đồng với người bạn chưa gặp. Trong một tổ chức, bạn gặp họ hằng ngày'); closing dòng 1 lại lặp summary.keyIdea/keyTakeaways[0] ('không mở rộng theo quy mô'). Chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để nói bài trả lời câu hỏi gì (kiểm ở hai phía bằng cách nào, khi nào cần giai đoạn song song); closing thêm một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Vì sao quen biết không thay được hợp đồng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; comparison, callout, exercise, flow và scenario đứng dưới cùng một mệnh đề nên đọc riêng heading không ra dàn ý. Cơ chế kiểm thử hợp đồng (mô tả chung nằm ở đâu, ai viết, consumer-driven là gì, chạy ở cổng CI ra sao) chỉ được nêu, không giải thích từng bước; không nêu công cụ thật nào (Pact, OpenAPI/JSON Schema).",
+      "nguon": null,
+      "de_xuat": "Thêm heading và paragraph giữa comparison và exercise: 'Bên tiêu thụ khai báo thứ mình đọc, bên cung cấp chạy lại khai báo ấy' kèm tên công cụ; tách phần giai đoạn song song thành heading riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Kiểm thử hợp đồng khác kiểm thử tích hợp thông thường ở chỗ nào?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nhắc tới kiểm thử tích hợp lần nào, nên câu so sánh hỏi một vế chưa được dạy trong bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph đối chiếu: kiểm thử tích hợp dựng cả hai dịch vụ cùng chạy, kiểm thử hợp đồng cho mỗi bên kiểm riêng với cùng một mô tả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Trường tuỳ chọn luôn có mặt",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample là một tình huống giả định không tên, không phải ví dụ thật trong phần mềm thật; ý của nó (Hyrum's law) đã có trong callout và practicePrompt. Câu 'về mặt hợp đồng thì không ai sai' cũng lệch với quiz[3].explanation nói bên dựa vào 'có trách nhiệm nói ra'.",
+      "nguon": null,
+      "de_xuat": "Dùng một ví dụ có thật (vd. Pact ra đời ở realestate.com.au cho kiểm thử hợp đồng giữa các đội) hoặc nêu tên Hyrum's law.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Kiểm thử hợp đồng khác kiểm thử tích hợp thông thường ở chỗ nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise JavaScript nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1); cả năm câu là nhắc lại khẳng định của bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: cho hopDong và phanHoi, hỏi kiemTra() bản đầy đủ in ra bao nhiêu vi phạm; nhiễu là đếm cả trường thừa status, hoặc bỏ sót lỗi sai kiểu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.doi-luon.text",
+      "quote": "vì hợp đồng chưa bao giờ ghi trường nào là bắt buộc",
+      "loai": "bien-tap",
+      "vi_sao": "Trong cùng scenario, nhánh chay-kiem nói bộ kiểm đỏ vì 'một yêu cầu mà đội Thông báo đã khai báo là dựa vào' - tức hợp đồng có khai báo. Hai nhánh mô tả hai trạng thái hợp đồng khác nhau.",
+      "nguon": null,
+      "de_xuat": "Sửa câu ở nhánh doi-luon thành 'vì bạn không chạy bộ kiểm hợp đồng trước khi đổi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in 'Vi phạm: 1\\n- thiếu trangThai' - trượt như mong đợi"
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng expectedOutput (2 vi phạm: soTien sai kiểu, thiếu trangThai); qua cần thêm nhánh so typeof, đúng kỹ năng bài dạy"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise kiểm hợp đồng chạy đúng, trượt-trước-thành-công, và scenario đổi tên trường dẫn tới giai đoạn song song rất sát việc thật.",
+  "giong_van": "Câu ngắn, tự nhiên, ít thuật ngữ tự chế; nhưng chỉ một heading nên đọc như một đoạn dài, và lead lặp whyItMatters."
+}

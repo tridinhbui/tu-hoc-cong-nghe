@@ -1,0 +1,50 @@
+{
+  "unit": "L091-3",
+  "claims": [
+    {
+      "slug": "soat-bai-quang-ba-co-noi-qua",
+      "where": "sections[7].text (callout 'Lưu ý'); liên quan sections[5].items[0], sections[5].items[2]",
+      "quote": "Câu về sức khoẻ, dị ứng hay quy định pháp lý không phải chỗ để tự viết cho hay.",
+      "claim": "Callout ngụ ý có quy định pháp lý về quảng cáo: Luật Quảng cáo (sửa đổi 2025, hiệu lực 2026) còn cấm 'nhất', 'số một' khi không có tài liệu chứng minh, và có quy định về quảng cáo thực phẩm/công dụng sức khoẻ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://luatvietnam.vn/thuong-mai/van-ban-hop-nhat-88-vbhn-vpqh-nam-2025-do-van-phong-quoc-hoi-ban-hanh-hop-nhat-luat-quang-cao-409764-d5.html", "trich": "“nhất”, “duy nhất”, “tốt nhất”, “số một” hoặc từ ngữ có ý nghĩa tương tự"},
+        {"url": "https://luatvietnam.vn/thuong-mai/van-ban-hop-nhat-88-vbhn-vpqh-nam-2025-do-van-phong-quoc-hoi-ban-hanh-hop-nhat-luat-quang-cao-409764-d5.html", "trich": "mà không có tài liệu hợp pháp chứng minh theo quy định của Bộ Văn hóa"},
+        {"url": "https://luatvietnam.vn/tin-van-ban-moi/da-co-luat-quang-cao-sua-doi-2025-so-75-2025-qh15-186-102769-article.html", "trich": "Luật 75/2025/QH15 sửa đổi Luật Quảng cáo, hiệu lực từ 01/01/2026"}
+      ],
+      "de_xuat": "Giữ nguyên. Nếu muốn cụ thể hoá, có thể thêm một câu: Luật Quảng cáo (Điều 8 khoản 11, văn bản hợp nhất 88/VBHN-VPQH năm 2025) cấm dùng 'nhất', 'số một' khi không có tài liệu hợp pháp chứng minh. Không nên tự nêu số điều cho phần sức khoẻ khi chưa đối chiếu Nghị định 342/2025/NĐ-CP.",
+      "ghi_chu": "Văn bản hợp nhất Luật Quảng cáo sau sửa đổi 75/2025/QH15 (hiệu lực 01/01/2026) vẫn giữ Điều 8 khoản 11 cấm 'nhất/số một' không có tài liệu chứng minh, nên lời khuyên 'gạch nhất, số một nếu không có căn cứ' khớp luật. Phần quảng cáo thực phẩm: luật có quy định riêng (Điều 20 về thực phẩm; yêu cầu khuyến cáo 'không phải là thuốc' với thực phẩm bảo vệ sức khoẻ chỉ thấy qua báo, chưa đọc nguyên văn điều khoản). Món ăn của quán không phải thực phẩm bảo vệ sức khoẻ, nhưng nguyên tắc chung cấm quảng cáo gây hiểu nhầm vẫn áp dụng. thuvienphapluat.vn trả 403 khi mở."
+    },
+    {
+      "slug": "chu-quan-doi-mat-phi-giao-hang-tang",
+      "where": "openingQuestion; quiz[0].question; practicePrompt.question; sections[4].caption",
+      "quote": "Nền tảng giao hàng báo phí tăng từ 20% lên 25% giá bán mỗi đơn.",
+      "claim": "Phí nền tảng 20%-25%-30% giá bán mỗi đơn (bài ghi là số minh hoạ) - đối chiếu mức hoa hồng thực tế GrabFood/ShopeeFood/BeFood 2026 và việc đã gồm VAT chưa.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.sapo.vn/blog/phi-ban-hang-tren-grabfood", "trich": "Mức chiết khấu GrabFood thường từ 15%-25% trên tổng giá trị đơn hàng"},
+        {"url": "https://www.sapo.vn/blog/phi-ban-hang-tren-grabfood", "trich": "phí chiết khấu GrabFood sẽ bị tính thêm thuế VAT 8% hoặc 10%"},
+        {"url": "https://www.vcci.com.vn/tin-tuc/quan-fb-dut-ao-roi-food-app", "trich": "mức chiết khấu dao động 20-30% mỗi đơn (theo phản ánh chủ quán)"}
+      ],
+      "de_xuat": "Giữ các con số 20/25/30% vì đều nằm trong khoảng thị trường và bài đã ghi rõ là minh hoạ. Nên thêm một câu nhắc: phí chiết khấu thường cộng thêm VAT (hiện 8% đến hết 2026 theo Nghị quyết 204/2025/QH15, rồi 10%), và đơn của hộ kinh doanh còn bị nền tảng khấu trừ thuế thu hộ từ 01/07/2025 - nên lấy mức trong hợp đồng/sao kê của quán, không lấy con số trên báo.",
+      "ghi_chu": "Không có biểu phí chính thức công khai của GrabFood/ShopeeFood/BeFood; số liệu chỉ từ blog Sapo (bài cập nhật 28-08-2026: GrabFood thường 15-25%, tối đa 30%; ShopeeFood 25%) và VCCI (20-30%). Theo các nguồn này, % chiết khấu tính TRƯỚC VAT, VAT cộng thêm trên phần phí. BeFood: không tìm được số. Bài không nêu VAT nên không sai, chỉ thiếu. Trích VCCI là diễn đạt lại từ tóm tắt tìm kiếm, chưa mở trang."
+    },
+    {
+      "slug": "chu-quan-doi-mat-phi-giao-hang-tang",
+      "where": "quiz[2].explanation; liên quan sections[7].text, keyTakeaways[2], quiz[2].options[3] (đáp án đúng), realWorldExample.description",
+      "quote": "cần đọc điều khoản của nền tảng (có nơi giới hạn chuyện này; hỏi người phụ trách hoặc kế toán trưởng)",
+      "claim": "Điều khoản nền tảng giao đồ ăn ở VN có nơi giới hạn việc đặt giá riêng (cao hơn) cho kênh giao.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.grab.com/vn/terms-policies/merchant-terms-and-conditions/", "trich": "Thương Nhân phải đảm bảo rằng tất cả giá các Sản Phẩm được cung cấp trên Ứng Dụng Grab"},
+        {"url": "https://www.grab.com/vn/terms-policies/merchant-terms-and-conditions/", "trich": "giống với giá được cung cấp bởi Thương Nhân cho Người Dùng bất kỳ"},
+        {"url": "https://doanhnhan.baophapluat.vn/grabfood-va-noi-lo-bi-nuot-chung-cua-cac-thuong-hieu-do-an-34241.md", "trich": "nhiều quán đẩy giá trên app cao hơn giá tại quán để bù hoa hồng"}
+      ],
+      "de_xuat": "Khẳng định đúng nhưng nói nhẹ quá so với thực tế: Điều khoản dịch vụ TMĐT cho thương nhân GrabFood và GrabMart (cập nhật 01/07/2026, mục II.8.1(d)) yêu cầu giá trên ứng dụng Grab GIỐNG giá thương nhân bán qua mọi kênh khác, kể cả tại quán, không có ngoại lệ. Nên sửa thành 'có nền tảng lớn yêu cầu giá trên app bằng giá tại quán' và xem lại thông điệp 'Giá riêng cho kênh giao là quyết định hợp lý' (quiz[2].explanation), keyTakeaways[2], realWorldExample (chủ quán 'tăng giá riêng cho kênh giao') và slider 'mức tăng giá riêng cho kênh giao' ở sections[4]: với GrabFood, cách đó có thể vi phạm hợp đồng. Hướng thay thế: tính lại lãi, điều chỉnh giá chung, bỏ món lãi mỏng khỏi kênh giao, hoặc combo/khẩu phần riêng được công bố rõ.",
+      "ghi_chu": "Đã mở trang điều khoản thương nhân GrabFood (grab.com/vn) - có điều khoản ngang giá mục II.8.1(d). ShopeeFood và BeFood: không tìm được văn bản điều khoản đối tác công khai về giá, nên chưa xác minh cho hai nền tảng này. Khẳng định 'có nơi giới hạn' đúng; rủi ro nằm ở khung bài coi 'giá riêng kênh giao' là mặc định hợp lý - người làm theo trên GrabFood có thể vi phạm điều khoản (mức ảnh hưởng nội dung tự đánh giá: High, dù kết luận khẳng định là 'dung')."
+    }
+  ]
+}

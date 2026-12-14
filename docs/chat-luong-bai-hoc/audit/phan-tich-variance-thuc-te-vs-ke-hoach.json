@@ -1,0 +1,159 @@
+{
+  "slug": "phan-tich-variance-thuc-te-vs-ke-hoach",
+  "id": 1204,
+  "unit": "L047-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 53.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "13 triệu đô",
+      "loai": "dap-an",
+      "vi_sao": "Dự trù 100 triệu yêu cầu ở 1 đô/nghìn yêu cầu = 100.000 đô; thực tế 130 triệu ở 1,1 đô/nghìn = 143.000 đô. Phần lệch do đơn giá = 0,1 × 130.000 nghìn-yêu-cầu = 13.000 đô, tức 13 NGHÌN đô, không phải 13 triệu. Cả bốn phương án (10, 13, 30, 43 'triệu đô') sai đơn vị gấp 1.000 lần; đáp án được khoá sai về con số.",
+      "nguon": null,
+      "de_xuat": "Đổi bốn phương án sang 'nghìn đô' (13, 10, 30, 43 nghìn đô) và ghi đơn vị trong lời giải ('ra 13 nghìn đô').",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].variables[3].description",
+      "quote": "Nhỏ khi các sai lệch nhỏ. Đừng dành thời gian cho nó trước khi đã đọc xong hai dòng trên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với đúng định nghĩa bài cho - Lượng = ΔQ × giá dự trù, Giá = ΔP × lượng THỰC TẾ - hai phần cộng lại đúng bằng tổng (AQ·AP − BQ·BP = ΔQ·BP + ΔP·AQ), nên phần 'Còn lại' luôn bằng 0; phần giao nhau ΔP·ΔQ đã nằm trong dòng Giá. Bài tập ('Hai phần phải cộng lại đúng tổng') và lời giải câu luyện tập ('cộng lại đúng 43') tự mâu thuẫn với dòng thứ tư của công thức.",
+      "nguon": null,
+      "de_xuat": "Bỏ dòng 'Còn lại', hoặc nói rõ: phần giao nhau chỉ tách ra khi tính phần giá theo lượng dự trù; theo quy ước của bài nó đã nằm trong phần giá.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Đơn giá tăng thì luôn nghĩa là có gì đó đã kém đi về mặt kỹ thuật, và nó lớn dần theo lượng dùng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chi phí mỗi đơn vị tăng còn do nhà cung cấp tăng giá niêm yết, hết chiết khấu/cam kết, tỷ giá, hoặc thay đổi cơ cấu yêu cầu (yêu cầu nặng hơn), hoặc một lựa chọn có chủ đích (thêm vùng dự phòng). Dạy 'luôn là lỗi kỹ thuật' dẫn tới giao đội kỹ thuật đi tìm lỗi không có. Cùng khẳng định ở sections[3].items[1] và câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Đổi 'luôn' thành 'thường', và thêm một câu: trước khi xem lại hệ thống, kiểm đơn giá niêm yết và cơ cấu yêu cầu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Phương án nói cần xem lại dự trù cũng đúng và là việc nên làm tiếp theo.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận nhiễu 'Cần xem lại dự trù ban đầu vì nó đã đánh giá thấp mức tăng trưởng' cũng đúng - và nó chính là luật 'Lệch do lượng: xem lại dự báo' của thân bài. Câu hỏi 'Nên kết luận gì?' vì vậy có hai đáp án đúng.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một kết luận sai thật (vd. 'đơn giá giảm nên dự trù năm sau hạ 20%'), hoặc hỏi 'kết luận nào ngăn được kế hoạch cắt giảm'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Lượng dùng thấp hơn nhiều so với mức đã dự trù từ đầu kỳ cho dịch vụ đó",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Loại lệch nào gần như luôn là vấn đề?' - thân bài gọi lượng dùng thấp là 'tin xấu nhất trong cả bảng', và lời giải thừa nhận 'Lượng dùng thấp cũng là vấn đề'. Nhiễu cũng đúng; câu hỏi cần giới hạn 'vấn đề của hệ thống'.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Loại lệch nào gần như luôn là vấn đề của hệ thống?'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].solution",
+      "quote": "    elif do_gia > 0:",
+      "loai": "ma",
+      "vi_sao": "Vì dùng elif, Kỳ B (lượng −2500 nhưng đơn giá tăng 20%, phần giá +1500) chỉ in thông báo về dự báo và bỏ qua đơn giá tăng - trái với chính bài ('Nếu chỉ có thời gian đọc một con số, đọc phần đơn giá'). Lời giải mẫu dạy người học bỏ sót đúng loại lệch bài coi là nguy hiểm nhất.",
+      "nguon": null,
+      "de_xuat": "Dùng hai if độc lập để Kỳ B in cả hai thông báo, cập nhật expectedOutput.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Phần lệch do chi phí mỗi đơn vị khác dự trù",
+      "loai": "su-pham",
+      "vi_sao": "Khối formula đứng ngay sau lead, trước mọi heading và trực giác; bài không giải thích vì sao phần giá nhân lượng thực tế còn phần lượng nhân giá dự trù (quy ước quyết định phần giao nhau rơi vào đâu) - gợi ý bài tập chỉ nhắc 'LƯỢNG THỰC TẾ, không phải lượng dự trù'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading + paragraph trực giác (ví dụ thực tế/dự trù đã có) trước formula, và một câu về quy ước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "Lệch do lượng: xem lại dự báo, không xem lại hệ thống. Nếu lượng tăng vì sản phẩm thành công thì không có gì để sửa",
+      "loai": "ky-thuat",
+      "vi_sao": "Lượng tăng cũng do lỗi hệ thống: retry storm, job chạy lặp, vòng gọi API - khi đó phải xem lại hệ thống. Bài chỉ có điều kiện 'nếu lượng tăng vì sản phẩm thành công' ở nửa sau.",
+      "nguon": null,
+      "de_xuat": "Thêm: kiểm lượng có đi cùng người dùng/doanh thu không trước khi quy cho dự báo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "nên nó dẫn tới hành động sai với xác suất khoảng một nửa.",
+      "loai": "bien-tap",
+      "vi_sao": "Con số 'khoảng một nửa' không có cơ sở - tổng có thể đi cùng chiều một trong hai phần với tỷ lệ tuỳ dữ liệu.",
+      "nguon": null,
+      "de_xuat": "Bỏ con số, nói 'dễ dẫn tới hành động sai'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Một dòng khớp gần như chính xác với dự trù qua nhiều kỳ liên tiếp thường không phải dấu hiệu dự báo giỏi.",
+      "loai": "su-pham",
+      "vi_sao": "Callout và comparison 'Đã tách/Chưa tách' đứng dưới heading 'Dấu của chênh lệch không nói lên tốt hay xấu' nhưng nói về ý khác; comparison lặp nguyên số liệu realWorldExample và quiz[1].",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho ý 'khớp quá đáng ngờ', chuyển comparison lên cạnh formula.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In tổng/lượng/giá cùng một số - trượt."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In +3200/+2000/+1200 và −1000/−2500/+1500, khớp expectedOutput; tính tay đúng. Logic elif bỏ sót đơn giá tăng ở Kỳ B."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Ba biểu thức đúng với quy ước ΔQ·BP và ΔP·AQ; không NaN trên [-30,50]."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại: dự trù 100.000 đô, thực tế 143.000 đô, giá 13.000, lượng 30.000 - đơn vị trong phương án sai gấp 1.000."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "xay-dung-ngan-sach-doanh-nghiep",
+      "noi_dung": "Bài kia dùng 'đơn giá' theo nghĩa giá nhà cung cấp ('lệch vì lượng dùng hay vì đơn giá'); bài này dùng 'đơn giá' là chi phí mỗi yêu cầu và khẳng định đơn giá tăng luôn là hệ thống kém đi - hai nghĩa khác nhau của cùng một từ trong hai bài liền nhau."
+    }
+  ],
+  "diem_manh": "Ý 'dấu của chênh lệch không nói lên tốt xấu' và 'dòng khớp quá đáng ngờ' sắc, và biểu đồ chỉnh đơn giá cho thấy đúng cơ chế tách hai phần.",
+  "giong_van": "Văn gọn, có chính kiến, đọc như người làm nghề; nhưng hay khẳng định tuyệt đối ('luôn', 'gần như luôn') và formula đặt trước trực giác."
+}

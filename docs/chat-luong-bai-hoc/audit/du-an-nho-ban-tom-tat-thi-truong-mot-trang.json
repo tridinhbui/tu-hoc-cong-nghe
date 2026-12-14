@@ -1,0 +1,111 @@
+{
+  "slug": "du-an-nho-ban-tom-tat-thi-truong-mot-trang",
+  "id": 2314,
+  "unit": "L113-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "title",
+      "quote": "Dự án nhỏ: bản tóm tắt thị trường một trang cho sếp",
+      "loai": "su-pham",
+      "vi_sao": "Bài dự án về viết một trang tóm tắt nhưng không có một trang mẫu nào: không có ví dụ luận điểm cụ thể, ba bằng chứng có nguồn và mục 'chưa biết' viết ra thật. Người học chỉ được tả khuôn bằng lời ở list, flow, comparison, feynman.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối mẫu (code language text hoặc callout) là một trang tóm tắt hoàn chỉnh cho câu hỏi giao hàng nội thành, có chú thích vì sao mỗi phần như vậy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Trang tóm tắt một trang cho sếp nên mở đầu bằng gì?",
+      "loai": "quiz",
+      "vi_sao": "Lặp câu mở đầu với cùng bốn phương án đã viết lại; đáp án 'Luận điểm chính một hai câu, rồi mới tới bằng chứng' gần nguyên văn openingOptions[0].",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng: đưa một đoạn mở đầu nháp và hỏi nó thiếu gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Ba là số lượng tối đa mà mọi báo cáo AI được phép nêu",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, cùng với 'Bằng chứng thứ tư trở đi luôn luôn là bằng chứng sai'. Ngoài ra con số ba được trình bày như luật mà thân bài không giải thích vì sao ba, cũng không nói đây là quy ước có thể đổi.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật ('càng nhiều bằng chứng sếp càng tin'); thêm một câu trong thân bài nói ba là quy ước vừa một trang và vừa thời gian kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[2].detail",
+      "quote": "Mở nguồn, tìm đúng câu hoặc số, loại cái không khớp.",
+      "loai": "su-pham",
+      "vi_sao": "'Loại cái không khớp' đọc được là loại bằng chứng không khớp luận điểm, ngược với quiz[4] dạy rằng bỏ bằng chứng mâu thuẫn là chọn lọc. Thân bài không có chỗ nào dạy xử lý bằng chứng mâu thuẫn với luận điểm, trong khi quiz[4] hỏi đúng điều đó.",
+      "nguon": null,
+      "de_xuat": "Viết 'loại bằng chứng mà nguồn không nói đúng như AI tóm tắt', và thêm một câu: bằng chứng mâu thuẫn với luận điểm thì sửa luận điểm hoặc ghi vào mục chưa biết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[5].question",
+      "quote": "Bạn chỉ tìm được một con số thị phần cũ hai năm cho bằng chứng thứ ba. Cách ghi nào đúng?",
+      "loai": "quiz",
+      "vi_sao": "Xử lý số liệu cũ (ghi năm, nói rõ là cũ) không được dạy trong thân bài; list chỉ nói 'kèm ngày truy cập', là ngày truy cập chứ không phải năm của số liệu.",
+      "nguon": null,
+      "de_xuat": "Thêm vào list hoặc flow yêu cầu ghi năm của số liệu bên cạnh ngày truy cập.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Mỗi bằng chứng mất 6 phút kiểm nguồn, viết trang một lần mất 25 phút. Với ba bằng chứng, tổng thời gian là bao lâu?",
+      "loai": "quiz",
+      "vi_sao": "Phép tính đúng (3 × 6 + 25 = 43; 6 + 25 = 31; 3 × 31 = 93 đã tính lại) nhưng câu chỉ kiểm số học, không kiểm kỹ năng viết trang tóm tắt.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu chẩn đoán một trang nháp có lỗi (luận điểm không khớp bằng chứng, nguồn gộp cuối trang).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Một trang tốt: luận điểm, ba bằng chứng có nguồn, và điều còn chưa biết.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một công thức xuất hiện ở subtitle, whyItMatters, diagram, list, feynman.oneLiner, comparison, keyTakeaways[0], summary.formula và closing; closing chép lại formula, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm ý mới, ví dụ phần chọn lọc là việc AI không làm thay được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao một trang khó hơn mười trang",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ có một heading cho cả bài; list, flow, comparison, callout đứng liền không có heading dẫn mạch. Lý do 'luận điểm trước' (người quyết định cần câu trả lời trước lý do) chỉ nằm trong explanation của câu mở đầu, không ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề, ví dụ 'Câu trả lời đứng trước lý do', 'Chỗ chưa biết là chỗ sếp cần nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario bám đúng ba quyết định khó khi viết trang (chọn lọc, bỏ số không có nguồn, dán nhãn đúng loại nguồn) và nối trực tiếp với hai bài trước.",
+  "giong_van": "Rõ và gọn nhưng lặp cùng một công thức ở gần mười chỗ; mặc định sếp là 'ông'."
+}

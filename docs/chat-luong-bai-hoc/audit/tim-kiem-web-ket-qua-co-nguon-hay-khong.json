@@ -1,0 +1,114 @@
+{
+  "slug": "tim-kiem-web-ket-qua-co-nguon-hay-khong",
+  "id": 2251,
+  "unit": "L107-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Phần lớn chi tiết thường lấy từ trang, nhưng có thể có câu suy đoán hoặc câu tóm tắt lệch ý.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là đoạn cơ chế duy nhất và nó chỉ nêu hiện tượng; không giải thích vì sao câu có thể đứng cạnh nguồn mà không nằm trong nguồn (mô hình viết từ đoạn trích ngắn, trộn kiến thức sẵn có, gắn trích dẫn theo đoạn chứ không theo từng câu).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích từng bước: tìm → lấy đoạn trích → mô hình viết → gắn đường dẫn, và chỉ ra bước nào sinh ra câu không có gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Công cụ chọn nguồn theo mức liên quan tới câu hỏi chứ không xếp theo độ tin cậy",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối, mâu thuẫn với chính flow của bài ('chưa chắc theo độ tin cậy'); xếp hạng tìm kiếm thường có tính tới tín hiệu chất lượng/uy tín. Kết luận 'phải tự cân nhắc' đúng, lý do bị nói quá.",
+      "nguon": null,
+      "de_xuat": "Viết 'không bảo đảm xếp theo độ tin cậy' cho khớp sections[5].steps[1].detail.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Để tự động xoá các câu trả lời cũ khỏi cuộc trò chuyện của bạn",
+      "loai": "quiz",
+      "vi_sao": "quiz[0] là câu định nghĩa với hai nhiễu vô nghĩa (xoá câu trả lời cũ, hiểu tiếng Việt có dấu) và đáp án đúng ngắn hẳn (39 ký tự so với 57-75), nên đoán được bằng loại trừ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu áp dụng ('câu hỏi nào cần bật tìm kiếm?') với nhiễu thật, vd. định nghĩa một khái niệm ổn định cũng cần tìm web.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "công cụ có thể đã tạo đường dẫn nghe hợp lý mà chưa từng tồn tại",
+      "loai": "su-pham",
+      "vi_sao": "Bài không phân biệt trường hợp tìm kiếm thật sự chạy (đường dẫn lấy từ kết quả, chết thường do trang đổi) với trường hợp không chạy tìm kiếm (đường dẫn hay bị bịa) - đây chính là dấu hiệu giúp người học biết công cụ có tìm thật hay không.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một câu: nếu giao diện không hiện bước tìm kiếm mà vẫn có đường dẫn, nghi đường dẫn tự viết ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Câu có nguồn thật và câu chỉ trông có nguồn",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; comparison, flow, callout không có heading dẫn, nên dàn ý lập luận không đọc ra được từ heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (vd. 'Kiểm một câu nghĩa là tìm đúng câu đó trong trang') và trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Nguồn chỉ có giá trị khi bạn mở ra và thấy đúng câu đó.",
+      "loai": "bien-tap",
+      "vi_sao": "closing gần như trùng nguyên văn feynman.oneLiner ('...thấy chính câu đó'), và ý này còn lặp ở subtitle, keyTakeaways[2], summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc khác, vd. giới hạn: nguồn có câu đó vẫn có thể sai nếu chính nguồn đã cũ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Đường dẫn cũ thì càng đáng tin vì đã tồn tại lâu năm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không liên quan tới tình huống (đường dẫn không mở được), loại ngay khi đọc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Hỏi công cụ đưa đường dẫn khác rồi dùng luôn câu cũ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Hỏi công cụ không bật tìm kiếm cho nhanh vì nó biết hết mọi quy định",
+      "loai": "quiz",
+      "vi_sao": "Lý do 'biết hết mọi quy định' biến phương án thành nhiễu vô nghĩa; người học thật sẽ nghĩ 'chắc nó đã học quy định này rồi'.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành sai lầm thật: 'Hỏi không bật tìm kiếm vì quy định này đã có từ nhiều năm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "\"Khi bật tìm kiếm, công cụ đọc một số trang rồi viết lại.\" — ở 2026-11 người dùng còn phải tự bật tìm kiếm hay công cụ tự quyết định tìm?",
+    "\"Công cụ chọn nguồn theo mức liên quan tới câu hỏi chứ không xếp theo độ tin cậy\" — cách công cụ AI chọn/xếp nguồn có tính uy tín không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép thử cụ thể 'mở nguồn và tìm đúng câu, đúng con số' được luyện qua aiLab và scenario sếp hỏi về đối thủ.",
+  "giong_van": "Câu ngắn, rõ, nhưng một heading duy nhất và câu chủ đề lặp gần nguyên văn ở oneLiner và closing."
+}

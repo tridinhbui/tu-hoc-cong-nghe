@@ -1,0 +1,130 @@
+{
+  "slug": "ba-tang-dich-vu-dam-may",
+  "id": 321,
+  "unit": "L029-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[0].text",
+      "quote": "Mọi nhà cung cấp đám mây đều bán ba tầng dịch vụ, dưới nhiều tên gọi khác nhau.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình dịch vụ chuẩn (định nghĩa NIST SP 800-145, đề chứng chỉ đám mây) là IaaS, PaaS, SaaS; bài thay SaaS bằng FaaS mà không nói đây là cách chia riêng cho người triển khai mã, và không nhắc SaaS lần nào. Người học trả lời \"ba tầng là IaaS/PaaS/FaaS\" trong phỏng vấn sẽ bị coi là sai; bài 2730 dạy IaaS/PaaS/SaaS nên hai bài mâu thuẫn. \"Mọi nhà cung cấp đều bán\" cũng không đúng (nhiều nhà cung cấp chỉ bán máy ảo).",
+      "nguon": null,
+      "de_xuat": "Nói rõ: mô hình chuẩn là IaaS/PaaS/SaaS; với người tự chạy mã, SaaS là phần mềm dùng sẵn nên bài xét ba nơi chạy mã IaaS/PaaS/FaaS (FaaS thường xếp vào serverless, giữa PaaS và SaaS).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Mở rộng không dừng hệ thống cũng là lợi ích thật nhưng nó phụ so với ba việc kia.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận phương án \"mở rộng dung lượng lưu trữ mà không phải dừng hệ thống\" là lợi ích thật, trong khi câu hỏi \"Vì sao ... thường đáng tiền?\" không giới hạn \"chủ yếu/quan trọng nhất\" - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm \"chủ yếu\" vào câu hỏi, hoặc thay nhiễu bằng một hiểu lầm thật (vd. \"Vì nó tự tối ưu mọi truy vấn chậm của ứng dụng\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[2].def",
+      "quote": "Trả theo lượt gọi",
+      "loai": "ky-thuat",
+      "vi_sao": "Dịch vụ hàm tính tiền theo số lượt gọi CỘNG thời gian chạy × bộ nhớ cấp (GB-giây); chỉ nói \"theo lượt gọi\" khiến người học bỏ qua khoản chính khi hàm chạy lâu.",
+      "nguon": null,
+      "de_xuat": "Viết \"Trả theo lượt gọi và thời gian chạy\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.faas.text",
+      "quote": "phần lớn mã phải viết lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Phần logic trong một hàm thường mỏng và chuyển được; chỗ khoá chặt là trigger, sự kiện và dịch vụ riêng đi kèm. \"Phần lớn mã phải viết lại\" (cũng ở quiz[1]: \"nên chuyển là viết lại\") là nói quá cơ chế ràng buộc.",
+      "nguon": null,
+      "de_xuat": "Nói cụ thể hơn: phần nối với trigger, hàng đợi, quyền và dịch vụ riêng phải làm lại, không phải toàn bộ logic.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].rows[2][1]",
+      "quote": "Gọi suất làm sẵn",
+      "loai": "su-pham",
+      "vi_sao": "Ẩn dụ \"gọi suất làm sẵn\" ứng với việc không nấu gì (đúng hơn với SaaS), trong khi ở FaaS bạn vẫn viết logic - cột bên cạnh cũng nói \"Chỉ logic của từng món\". Ẩn dụ tự mâu thuẫn ở đúng tầng cần phân biệt.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Đặt bếp nấu theo công thức của bạn, trả theo suất\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Bắt đầu ở tầng cao rồi đi xuống khi có lý do cụ thể",
+      "loai": "bien-tap",
+      "vi_sao": "Đáp án khuyên bắt đầu ở tầng nền tảng (tầng giữa), nhưng lời giải gọi đó là \"tầng cao\" ngay trước khi bác bỏ tầng hàm - tầng cao nhất. Người học dễ hiểu ngược.",
+      "nguon": null,
+      "de_xuat": "Viết \"Bắt đầu ở tầng nền tảng rồi chỉ đi xuống...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Ứng dụng chính chạy trên nền tảng quản lý, công việc xử lý ảnh chạy dưới dạng hàm vì nó thất thường",
+      "loai": "su-pham",
+      "vi_sao": "Không phải ví dụ thật mà là chép lại paragraph sections[7] và quiz[3].explanation; ý \"trộn tầng\" xuất hiện bốn lần (thêm scenario), \"mang tri thức về nền tảng đó ngay trong cấu trúc mã\" ba lần.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một hệ thống có thật hoặc bỏ phần lặp ở paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.vm.text",
+      "quote": "không ai nhắc, không có gì báo lỗi",
+      "loai": "ky-thuat",
+      "vi_sao": "Ảnh Ubuntu máy chủ mặc định bật unattended-upgrades cho bản vá bảo mật và báo số bản cập nhật khi đăng nhập; rủi ro thật nằm ở khởi động lại nhân, bản vá ngoài kho và phần mềm tự cài. Câu tuyệt đối làm cơ chế lệch.",
+      "nguon": null,
+      "de_xuat": "Viết \"bản vá tự động không bao gồm khởi động lại và phần mềm bạn tự cài - những thứ không ai nhắc\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] sim cloud/db-snapshot",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission db-snapshot có trong mission-ids.json và cloud/missions.ts (available → snapshot → intact); không có mã để chạy."
+    },
+    {
+      "where": "sections[9] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đi tay mọi nhánh: không có ngõ cụt, không vòng, một kết thúc good."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Mọi nhà cung cấp đám mây đều bán ba tầng dịch vụ, dưới nhiều tên gọi khác nhau. — mô hình chuẩn hiện hành (NIST SP 800-145) vẫn là IaaS/PaaS/SaaS?",
+    "Trả theo lượt gọi — cách tính giá dịch vụ hàm của các nhà cung cấp lớn ở 2026-11 (lượt gọi + GB-giây)?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "dam-may-la-may-tinh-cua-nguoi-khac-ban-thue-cho-de",
+      "noi_dung": "Bài 2730 dạy \"Mô hình này gồm ba tầng: IaaS, PaaS và SaaS\", còn bài này dạy ba tầng là máy ảo/nền tảng/hàm (IaaS/PaaS/FaaS) mà không nhắc SaaS."
+    }
+  ],
+  "diem_manh": "Khung \"ba vị trí của một đường ranh giới trách nhiệm\" cùng scenario đội ba người cho thấy rõ cách chọn tầng theo từng phần của hệ thống.",
+  "giong_van": "Giọng gọn, tự nhiên, heading đủ mạch; điểm yếu là cùng vài câu (trộn tầng, mã mang khuôn nền tảng) lặp lại ở paragraph, quiz, realWorldExample và scenario."
+}

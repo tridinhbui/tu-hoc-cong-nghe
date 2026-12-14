@@ -1,0 +1,78 @@
+{
+  "unit": "L038-2",
+  "claims": [
+    {
+      "slug": "phan-mem-tiet-kiem-nang-luong",
+      "where": "whyItMatters",
+      "quote": "Hạ tầng máy tính tiêu thụ điện ở quy mô của một quốc gia trung bình",
+      "claim": "Điện năng hạ tầng máy tính ở quy mô một quốc gia trung bình",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu xác minh được số IEA (Energy and AI, 2025): trung tâm dữ liệu khoảng 415 TWh năm 2024, khoảng 1,5% điện toàn cầu, tương đương một nước công nghiệp lớn - nên đổi thành 'ngang một nước công nghiệp cỡ lớn' thay vì 'quốc gia trung bình'.",
+      "ghi_chu": "Trang IEA trả 403 khi mở, ngân sách tìm kiếm đã hết nên không có URL kiểm được. Theo hiểu biết sẵn có (chưa kiểm qua nguồn), số IEA đặt mức tiêu thụ cao hơn nhiều so với một 'quốc gia trung bình'. Như vậy câu này có lẽ nói nhẹ đi, không phải nói quá."
+    },
+    {
+      "slug": "phan-mem-tiet-kiem-nang-luong",
+      "where": "sections[2].text (lặp ở sections[3].variables[1].description, sections[10].text, sections[12].task, sections[13].rows[0][2], sections[14].nodes.*, sections[15].lines[0], quiz[0].explanation, keyTakeaways[0])",
+      "quote": "máy nhàn rỗi vẫn ăn khoảng một nửa mức đỉnh",
+      "claim": "Máy chủ nhàn rỗi tiêu thụ khoảng 50% công suất đỉnh",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://www.spec.org/power_ssj2008/results/power_ssj2008.html",
+          "trich": "Dell PowerEdge R7725 (AMD EPYC 9965): ~138 W active idle, ~861 W at 100%"
+        }
+      ],
+      "de_xuat": "Viết lại thành 'máy nhàn rỗi vẫn ăn một phần đáng kể mức đỉnh - máy đời mới đo theo SPECpower khoảng 15-25%, máy cũ hoặc cấu hình nhiều ổ/RAM có thể tới một nửa'. Mô hình ở sections[12] (0.5 + 0.5 × U) nên ghi rõ là giả định minh hoạ, hoặc đổi hệ số nhàn rỗi.",
+      "ghi_chu": "Con số 'một nửa' khớp với máy chủ đời 2007 (Barroso & Hölzle). Kết quả SPECpower 2024-2026 đọc được cho active idle khoảng 14-25% mức 100%: T150 21/84 W, HS5620 125/602 W, R7725 138/861 W, Compal 138/997 W. Đây là cấu hình được tinh chỉnh cho benchmark, nên máy thực tế có thể cao hơn, nhưng 'khoảng một nửa' không còn là mức điển hình. Câu này là luận điểm trung tâm của bài và có mặt ở khoảng mười chỗ, kể cả bài tập có expectedOutput, nên sửa nó sẽ kéo theo việc tính lại đáp án."
+    },
+    {
+      "slug": "phan-mem-tiet-kiem-nang-luong",
+      "where": "sections[3].variables[2].description (dùng lại ở quiz[3].explanation)",
+      "quote": "Trung tâm dữ liệu hiện đại quanh 1,2; phòng máy tự dựng thường trên 1,8.",
+      "claim": "PUE trung tâm dữ liệu hiện đại khoảng 1,2; phòng máy tự dựng trên 1,8",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://datacenters.google/efficiency/",
+          "trich": "trailing twelve-month (TTM) PUE of 1.09"
+        },
+        {
+          "url": "https://datacenters.google/efficiency/",
+          "trich": "the global average PUE of respondents' data centers was 1.54"
+        },
+        {
+          "url": "https://journal.uptimeinstitute.com/large-data-centers-are-mostly-more-efficient-analysis-confirms/",
+          "trich": "hyperscale cloud sites claim PUE of 1.2 or lower"
+        }
+      ],
+      "de_xuat": "Nên thêm mốc trung bình ngành (khoảng 1,54 theo khảo sát Uptime 2025) để người học không hiểu 1,2 là mức phổ biến. Ví dụ: 'hyperscale quanh 1,1-1,2; trung bình ngành khoảng 1,5; phòng máy tự dựng thường cao hơn nữa'.",
+      "ghi_chu": "Vế 'hiện đại quanh 1,2' đúng với hyperscale (Google 1,09). Trung bình toàn ngành theo Uptime 2025 là 1,54, nên 1,2 không phải mức điển hình của mọi trung tâm 'hiện đại'. Vế 'phòng máy tự dựng thường trên 1,8' chưa tìm được nguồn trực tiếp. Có mở được báo cáo Uptime 2025, nhưng con số PUE nằm sau tường phí, nên số 1,54 lấy qua trang Google, nơi trích khảo sát này."
+    },
+    {
+      "slug": "phan-mem-tiet-kiem-nang-luong",
+      "where": "sections[3].variables[3].description",
+      "quote": "Chênh nhau tới mười lần giữa các vùng và tới ba lần trong cùng một ngày.",
+      "claim": "Cường độ phát thải lưới điện chênh tới 10 lần giữa các vùng, tới 3 lần trong ngày",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu có nguồn (Electricity Maps, Ember), cân nhắc 'hơn mười lần giữa các vùng' vì giữa lưới thuỷ điện/hạt nhân và lưới than, chênh lệch có thể tới vài chục lần.",
+      "ghi_chu": "Ngân sách tìm kiếm đã hết nên không mở được nguồn số liệu lưới. Theo hiểu biết chung (chưa kiểm qua nguồn), chênh giữa các vùng thường vượt mười lần, nên 'tới mười lần' có lẽ là nói nhẹ đi. Mức ba lần trong ngày hợp lý với lưới nhiều điện mặt trời hoặc gió."
+    },
+    {
+      "slug": "phan-mem-tiet-kiem-nang-luong",
+      "where": "sections[3].variables[0].description",
+      "quote": "Phần lớn cụm máy nội bộ chạy dưới hai mươi phần trăm.",
+      "claim": "Phần lớn cụm máy nội bộ có mức sử dụng CPU dưới 20%",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Gắn nguồn cụ thể và năm, ví dụ nghiên cứu NRDC/Anthesis 2014 (12-18%), nếu xác minh được; hoặc viết mềm thành 'thường chỉ khoảng mười mấy phần trăm theo nhiều khảo sát'.",
+      "ghi_chu": "Không có nguồn mở được trong lượt này vì ngân sách tìm kiếm đã hết. Số 12-18% hay được trích cho máy chủ doanh nghiệp đã khá cũ (khoảng 2014), nên cần nguồn mới hơn trước khi dùng như sự thật hiện hành."
+    }
+  ]
+}

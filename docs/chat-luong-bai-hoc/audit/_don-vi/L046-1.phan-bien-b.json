@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "danh-sach-san-sang-ngay-dau-sau-khi-tach-khoi",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Hai phần đều có thật. (1) Lời giải gom cả ba nhiễu vào 'vấn đề về nguồn lực và con người', nhưng options[1] nói về việc sai lệch tích tụ, chẳng dính gì tới nguồn lực hay con người, nên lời giải mô tả sai một phương án. (2) Phương án này không phải ngộ nhận mà chính bài bác: flow 45→70→90 và quiz[3].explanation dạy đúng ý 'tích tụ im lặng tới khi đủ lớn mới bị nhận ra'. Người hiểu bài bảo vệ được nó như một lý do đúng. Đáp án khoá vẫn hay hơn vì nêu nguyên nhân gốc (tiến hoá độc lập), còn phương án này nêu hệ quả, nên đây là câu mơ hồ chứ không phải câu khoá sai. Hạ xuống Medium.",
+    "bang_chung": "quiz[0].explanation: 'Ba lựa chọn kia đều là vấn đề về nguồn lực và con người'; quiz[3].explanation: 'Những giả định lệch nhau tích tụ im lặng'; flow bước 'Ngày 70: con số thiếu' / 'Ngày 90: có người hỏi'"
+  },
+  {
+    "slug": "danh-sach-san-sang-ngay-dau-sau-khi-tach-khoi",
+    "where": "quiz[2].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "'Danh sách sẵn sàng ngày đầu' là một danh sách bài định nghĩa đích danh (section 'Danh sách ngày đầu' gồm đúng bốn mục: quyền, theo dõi, người trực, đường quay lui). keyTakeaways và diagram cũng nhắc lại đúng bốn mục đó với cụm 'đủ cả bốn'. Câu hỏi hỏi về danh sách ấy, không hỏi 'việc gì cũng cần làm'. Lời giải nói ba thứ kia 'đều cần' nghĩa là chúng có ích ở chỗ khác chứ không xếp chúng vào danh sách ngày đầu. Kế hoạch gỡ mã cũ làm sau, còn việc thông báo các bên liên quan làm trước ngày cắt. Chữ 'đều cần' có làm mờ đi đôi chút, nên chỉ đáng ghi ở mức Low.",
+    "bang_chung": "sections[7] list: 'QUYỀN TRUY CẬP...', 'BẢNG THEO DÕI...', 'NGƯỜI TRỰC...', 'ĐƯỜNG QUAY LUI...'; keyTakeaways[2]: 'Danh sách ngày đầu: quyền, theo dõi, người trực, đường quay lui - đủ cả bốn.'"
+  },
+  {
+    "slug": "danh-sach-san-sang-ngay-dau-sau-khi-tach-khoi",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Người audit coi 'closing' là ngoài thân bài, nhưng closing là một block trong mảng sections và LessonSections.tsx render nó (case \"closing\") ngay trong thân bài. closing[1] dạy đúng cả khái niệm lẫn lý do mà đáp án khoá dựa vào ('Không có sự cố nào KHÔNG đồng nghĩa với mọi thứ đang đúng, và chỉ một buổi rà soát có lịch mới bắt được điều đó'). comparison ngày 90 ('không ai đang nhìn ranh giới') và flow 'tích tụ im lặng' cũng đỡ thêm cho ý này. Câu hỏi không bắt phải biết vì sao là 30 và 90 chứ không phải mốc khác, vì không phương án nào xoay quanh chuyện đó. Phần dạy hơi mỏng (một câu) là điểm yếu nhỏ, chưa thành lỗi.",
+    "bang_chung": "lib/lesson-types.ts:63 '{ type: \"closing\"; lines: string[] }'; components/LessonSections.tsx:211 'case \"closing\":'; sections[11].lines[1]"
+  },
+  {
+    "slug": "danh-sach-san-sang-ngay-dau-sau-khi-tach-khoi",
+    "where": "openingOptions[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Explanation của câu mở đầu nêu 'có kế hoạch quay lui đã chuẩn bị sẵn' là một trong ba lý do ngày cắt dễ, và sections[2] (comparison) ghi 'có đường quay lui'. Vậy openingOptions[3] là một lý do bài tự công nhận là đúng cho câu 'vì sao ngày cắt không phải phần khó', chứ không phải ngộ nhận. Đáp án khoá chỉ hơn ở vế 'phần khó là ba tháng sau đó'. Hạ xuống Medium vì đây là câu mở đầu kiểu thử trước (OpeningQuestionBlock hiện ra trước thân bài và không ghi vào quiz_score), nên tác hại chỉ ở mặt hình thành.",
+    "bang_chung": "explanation: 'Ngày cắt có cả đội theo dõi, có kế hoạch quay lui đã chuẩn bị sẵn'; sections[2].left.text: 'có đường quay lui'; components/LessonPageClient.tsx:294-300 OpeningQuestionBlock"
+  }
+]

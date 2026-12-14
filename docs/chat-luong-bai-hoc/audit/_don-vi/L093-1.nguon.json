@@ -1,0 +1,29 @@
+{
+  "unit": "L093-1",
+  "claims": [
+    {
+      "slug": "khach-doi-gia-vi-thay-noi-khac-re-hon",
+      "where": "sections[5].nodes.s2.choices[0].label (dẫn tới nodes.good); liên quan sections[7].text",
+      "quote": "Nêu bữa sáng thật, rồi đề nghị giảm nhẹ cho 3 đêm nếu đặt trực tiếp, sau khi hỏi chủ",
+      "claim": "Cơ sở nhỏ ở Việt Nam bán qua OTA có thể đề nghị giảm giá cho khách đặt trực tiếp mà không vướng điều khoản ngang giá (rate parity) trong hợp đồng OTA.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.smartness.com/en/blog/rate-parity-explained",
+          "trich": "the restriction mainly concerns the public rate shown on the hotel’s own website"
+        },
+        {
+          "url": "https://news.booking.com/bookingcom-to-amend-parity-provisions-throughout-europe/",
+          "trich": "Booking.com to Amend Parity Provisions Throughout Europe (tiêu đề; chỉ áp cho EEA)"
+        },
+        {
+          "url": "https://www.bookingholdings.com/wp-content/uploads/2025/11/2025-DMA-Compliance-Report-.pdf",
+          "trich": "Báo cáo DMA 2025: bỏ yêu cầu ngang giá cho tồn kho trong EEA (tóm tắt kết quả tìm kiếm)"
+        }
+      ],
+      "de_xuat": "Không cần sửa nội dung kịch bản: ưu đãi riêng qua tin nhắn cho một khách cụ thể, sau khi chủ đồng ý, khớp với cách hiểu phổ biến của 'ngang giá hẹp' (chỉ ràng buộc giá CÔNG KHAI trên website riêng). Có thể thêm một câu ở sections[7]: 'Nếu cơ sở bán qua Booking/Agoda, ưu đãi đặt trực tiếp nên gửi riêng cho khách, không đăng công khai giá thấp hơn trên website/fanpage; chủ kiểm lại hợp đồng OTA.'",
+      "ghi_chu": "Không tìm được văn bản chính thức nào cho Việt Nam (hợp đồng đối tác Booking/Agoda bản VN, hay quyết định của Uỷ ban Cạnh tranh Quốc gia) về điều khoản ngang giá tính đến 2026-11. Nguồn tìm được: EU/EEA đã bỏ hẳn ngang giá (DMA, phán quyết CJEU C-264/23 ngày 19/9/2024); Úc (ACCC) buộc cho phép giá thấp hơn với khách liên hệ trực tiếp; ngoài các vùng đó, ngang giá hẹp (giá công khai trên website riêng không thấp hơn OTA) vẫn có thể còn trong hợp đồng, nhưng ưu đãi riêng/kín (closed user group, ưu đãi 1-1) thường không bị cấm. Bài học không khẳng định gì về pháp lý; rủi ro thấp vì kịch bản là ưu đãi riêng qua chat, có chủ duyệt. Không mở được bản PDF của TIA NZ và các trang SiteMinder/LegalVision (403/nhị phân) nên không trích từ đó."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "unit": "L141-4",
+  "claims": [
+    {
+      "slug": "du-an-tong-ket-mot-lan-ra-mat-tron-ven-co-ke-hoach-lui",
+      "where": "sections[3].items[1]",
+      "quote": "HTTPS: trình duyệt hiện ổ khoá, không cảnh báo.",
+      "claim": "Khi HTTPS chạy đúng, trình duyệt hiện biểu tượng ổ khoá trên thanh địa chỉ.",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html",
+          "trich": "lock icon replaced with \"a variant of the tune icon\" ... Chrome 117"
+        },
+        {
+          "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html",
+          "trich": "continue to mark plaintext HTTP as insecure"
+        }
+      ],
+      "de_xuat": "Viết lại tiêu chí theo cách không phụ thuộc biểu tượng: 'HTTPS: địa chỉ bắt đầu bằng https://, trình duyệt không hiện cảnh báo \"Không an toàn\"/\"Not secure\", và bấm vào biểu tượng bên trái địa chỉ thấy \"Kết nối an toàn\".' Nếu muốn nhắc biểu tượng, ghi rõ Chrome (từ bản 117, 9/2023) hiện biểu tượng điều chỉnh (tune) thay cho ổ khoá.",
+      "ghi_chu": "Phần Chrome xác minh từ blog chính thức của Chromium (lấy qua feed RSS của blog vì trang HTML không hiện nội dung bài): ổ khoá được thay bằng một biến thể của biểu tượng tune từ Chrome 117; HTTP vẫn bị đánh dấu không an toàn, nên vế 'không cảnh báo' vẫn đúng. Hiện trạng trên Safari và Firefox ở 2026-11 CHƯA xác minh được: trang hỗ trợ của Mozilla không tải được, trang của Apple không nói đến biểu tượng, và lượt tìm kiếm của phiên đã hết. Theo hiểu biết trước đây thì cả hai vẫn hiện ổ khoá, nhưng chưa có nguồn. Vì Chrome là trình duyệt phổ biến nhất, người học kiểm tra bằng Chrome sẽ không thấy ổ khoá và có thể kết luận nhầm rằng HTTPS chưa chạy. Đây là chi tiết phụ của bảng kiểm, nên xếp High chứ không phải Critical."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "de-xuat-cai-tien-nho-co-so-lieu-truoc-sau",
+    "where": "sections[9].nodes.s2.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Nút s2 tự nói 0,8 phút là số AI ước hộ, rồi lựa chọn dẫn tới ending good lại trình bày nó là ước tính từ khoảng cách 5 m thay vì 20 m mà không nói nguồn là AI. Điều này trái luật sections[5] 'đừng để AI ước thay bạn' và trái bước 'Ước lượng sau khi đổi' ở sections[6] (người học tự viết số ước kèm cách ước). Lý do đưa ra cũng không ra 0,8: sections[3] của chính bài nói 5 m thay 20 m thì chuyến đi 'còn khoảng một phần tư', tức 2 x 1/4 = 0,5 phút. Chỉ ra 0,8 khi giả định có 0,4 phút cố định cho mỗi chuyến, và bài không nói điều đó. Các số khác trong kịch bản đều đúng: 24 / 9,6 / 14,4, và 12 phút ở ending. Lỗi nằm ở hành vi được thưởng và ở lý do không khớp với số.",
+    "bang_chung": "5/20 = 0.25; 2*0.25 = 0.5 khác 0.8. 12*2 = 24; 12*0.8 = 9.6; 24-9.6 = 14.4; 12*1.0 = 12. Chỉ ra 0.8 nếu giả định đi bộ 1.6 phút + cố định 0.4 phút, bài không nêu giả định này. Trích s2: 'số AI đề xuất sau khi bạn nhờ ước hộ'; sections[5]: 'đừng để AI ước thay bạn'."
+  },
+  {
+    "slug": "giu-bi-mat-cong-thuc-va-ban-ve-khi-dung-ai",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu 'tắt lịch sử chỉ là một cài đặt hiển thị' sai về mặt kỹ thuật với ChatGPT: temporary chat không được dùng để huấn luyện mô hình và chỉ được giữ tối đa 30 days. Tức là cài đặt này thay đổi cả việc dùng để huấn luyện lẫn thời gian lưu, không chỉ phần hiển thị. Đáp án được chấm và ý chính vẫn đúng: dữ liệu đã được gửi đi, và cài đặt không thay được hợp đồng bảo mật. Lỗi lại nghiêng về phía thận trọng, nên mức thấp hơn High. Lưu ý: số 72 giờ của Gemini trong lời buộc không khớp trang Google hiện tại. Trang ấy ghi khi tắt History, hội thoại vẫn lưu với tài khoản khoảng hai tháng, và việc dùng để huấn luyện là một nút điều khiển riêng. Nếu sửa theo câu viết lại mà audit đề xuất thì đừng chép số 72 giờ.",
+    "bang_chung": "help.openai.com/en/articles/8914046-temporary-chat-faq: 'A temporary chat is not used to improve OpenAI models'; 'may keep a copy ... for up to 30 days'. support.google.com/gemini/answer/13278892: 'saved with your account for around two months'."
+  }
+]

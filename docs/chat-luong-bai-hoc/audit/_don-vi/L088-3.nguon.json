@@ -1,0 +1,35 @@
+{
+  "unit": "L088-3",
+  "claims": [
+    {
+      "slug": "phan-hoi-thang-ma-khong-gay",
+      "where": "quiz[1].explanation",
+      "quote": "Kiểu \"bánh kẹp\" khen - chê - khen thường làm người ta chỉ nhớ lời khen",
+      "claim": "Feedback sandwich (khen - chê - khen) thường khiến người nhận chỉ nhớ lời khen.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://researchers.mq.edu.au/en/publications/sandwich-feedback-the-empirical-evidence-of-its-effectiveness/", "trich": "Sandwich feedback: The empirical evidence of its effectiveness (Prochazka et al.)"},
+        {"url": "https://www.cnbc.com/2023/12/13/adam-grant-feedback-sandwiches-dont-work-use-this-sentence-instead.html", "trich": "Adam Grant: feedback sandwiches don't work"},
+        {"url": "https://teche.mq.edu.au/2023/10/teachers-beware-the-feedback-sandwich-might-be-off-the-menu/", "trich": "the feedback sandwich might be off the menu"}
+      ],
+      "de_xuat": "Làm mềm thành ý kiến chuyên gia thay vì kết luận nghiên cứu, ví dụ: \"Kiểu bánh kẹp khen - chê - khen dễ làm lời chê bị lấn át, người nghe không rõ cần sửa gì.\" Không gắn với nghiên cứu cụ thể.",
+      "ghi_chu": "Nghiên cứu thực nghiệm về bánh kẹp ít và kết quả lẫn lộn: người nhận thấy dễ chịu/hữu ích hơn nhưng hiệu quả cải thiện chưa rõ (một thí nghiệm 2023 có kết quả tích cực một phần). Ý 'chỉ nhớ lời khen' là lập luận phổ biến (Adam Grant: lời khen có thể lấn át lời chê; hiệu ứng đầu-cuối), nhưng có lập luận ngược (Clifford Nass: lời chê chiếm nhận thức, lời khen bị quên chi tiết). Không tìm thấy nghiên cứu đo trực tiếp 'chỉ nhớ lời khen'. Đây là kinh nghiệm phổ biến, không phải phát hiện đã xác lập; không hạ thành sai."
+    },
+    {
+      "slug": "nguoi-gioi-nhung-hay-lam-thay-viec",
+      "where": "quiz[0].explanation",
+      "quote": "Lý do phổ biến nhất là sợ sai và nghĩ tự làm nhanh hơn dạy.",
+      "claim": "Nguyên nhân phổ biến nhất khiến người giỏi làm thay/không giao việc là sợ sai và nghĩ tự làm nhanh hơn dạy.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.shrm.org/ResourcesAndTools/hr-topics/organizational-and-employee-development/Pages/DelegateEffectively.aspx", "trich": "takes less time to do the work than ... to delegate"},
+        {"url": "https://www.managers.org.uk/?p=64316", "trich": "Perfectionism is one of several psychological barriers (Paul Hannam)"},
+        {"url": "https://www.weforum.org/stories/leadership/how-to-delegate-successfully/", "trich": "9 out of 10 managers do not delegate enough (không dẫn nguồn)"}
+      ],
+      "de_xuat": "Bỏ so sánh bậc nhất: \"Hai lý do hay gặp là sợ chất lượng tụt và nghĩ tự làm nhanh hơn dạy.\" Giữ nguyên phần còn lại của lời giải.",
+      "ghi_chu": "Tài liệu thực hành (SHRM, CMI, WEF) đều nêu sợ sai/cầu toàn và 'tự làm nhanh hơn giải thích' là rào cản thường gặp, nên nội dung hai lý do là hợp lý. Nhưng không tìm thấy khảo sát hay nghiên cứu có số liệu xếp hạng nguyên nhân, nên chữ 'phổ biến nhất' chưa có căn cứ. Con số '9/10 quản lý giao việc không đủ' trên WEF cũng không dẫn nguồn."
+    }
+  ]
+}

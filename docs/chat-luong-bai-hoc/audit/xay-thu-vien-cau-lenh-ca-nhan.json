@@ -1,0 +1,133 @@
+{
+  "slug": "xay-thu-vien-cau-lenh-ca-nhan",
+  "id": 1275,
+  "unit": "L058-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Lựa chọn “Vì các câu lệnh…” cũng đúng nhưng cách xử lý cho nó là cập nhật chứ không phải xoá.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn (\"Vì sao nên xoá bớt\") và chính lời giải tự nhận một phương án nhiễu cũng đúng; phương án \"duy trì quá nhiều câu lệnh tốn thời gian hơn lợi ích\" cũng gần như cùng ý với đáp án.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi (\"Khi nào một thư viện thành thư viện chết?\") hoặc thay hai nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Ngày tháng lưu và phiên bản mô hình đã dùng để biết khi nào cần cập nhật lại",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Nên lưu gì kèm theo mỗi câu lệnh?\" không giới hạn, và lưu phiên bản mô hình là việc hợp lý — chính quiz[2].explanation thừa nhận câu lệnh cũ có thể không còn hoạt động với mô hình mới và cần cập nhật. Nhiễu cũng đúng; lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"thứ quan trọng nhất cần lưu\" hoặc thay nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao đội nên chia sẻ khối ràng buộc chung?",
+      "loai": "quiz",
+      "vi_sao": "Việc chia sẻ khối ràng buộc trong đội chỉ được nói ở closing[0] (phần thân bài không dạy); hai nhiễu \"giúp người mới làm quen\" và \"giảm số câu mỗi người phải viết\" cũng là lợi ích có thật.",
+      "nguon": null,
+      "de_xuat": "Đưa ý chia sẻ trong đội vào thân bài (paragraph sau sections[5]) và sửa nhiễu thành sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].solution",
+      "quote": "giu = sorted(",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: bỏ hẳn bước sắp xếp, chỉ lọc `ngay_chua_dung <= 90`, cũng in đúng expectedOutput, vì dữ liệu gốc sau khi lọc đã theo thứ tự 4, 20, 60. Nửa yêu cầu \"sắp theo mục dùng gần nhất\" không được chấm; mốc 90 cũng không có mục nào bằng đúng 90 nên ranh giới <= không được kiểm.",
+      "nguon": null,
+      "de_xuat": "Xáo thứ tự dữ liệu (vd. đặt sinh-test-tu-ham 60 trước review-loi-bien 20) và thêm một mục đúng 90 ngày.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Viết một lần rồi dán vào đầu mỗi cuộc trao đổi.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không cho thấy một khối ràng buộc mẫu nào (phần được gọi là có giá trị nhất), và không nhắc cách công cụ hiện nay nạp sẵn khối này (tệp chỉ dẫn dự án, custom instructions) thay vì dán tay.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code/text minh hoạ khối ràng buộc 5-6 dòng và một câu về tệp chỉ dẫn dự án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.batruoc.choices[1].label",
+      "quote": "Chuyển sang lưu từng câu khi nó cho kết quả tốt",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn này dẫn tới nút khoi, vốn mở đầu bằng \"Khối mô tả ghi ngôn ngữ và phiên bản...\" như thể người học vừa chọn viết khối mô tả — nhánh không khớp với lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Cho lựa chọn này dẫn tới một nút riêng hoặc đổi nhãn thành viết khối mô tả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Nó cắt được phần lớn cảnh báo giả và giả định sai",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định định lượng (\"phần lớn\") không có căn cứ hay điều kiện; lặp lại ở realWorldExample và practicePrompt.explanation.",
+      "nguon": null,
+      "de_xuat": "Nói \"giảm đáng kể\" và nêu loại giả định sai nó chặn được (phiên bản, thư viện bị cấm).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Xoá bớt: thư viện chết khi tìm trong nó lâu hơn tự viết lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"tìm lâu hơn tự viết lại\" và \"sáu tháng sau không biết vì sao lưu\" lặp gần nguyên văn ở diagram, quiz, sections[8], sections[10], scenario và keyTakeaways; heading (\"Xây thế nào\", \"Và xoá đều đặn\") là nhãn.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn, đổi heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Phần nào của một câu lệnh có giá trị lâu dài nhất?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu hỏi dự đoán đầu ra của bước lọc/sắp xếp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In \"Giữ 5 : ...\" và \"Xoá 0\" - trượt đúng như mong đợi."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput. Biến thể chỉ lọc, không sắp xếp, cũng khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Luận điểm \"mẫu chung dạy phần dễ, phần quý là ràng buộc riêng của dự án\" sắc và được nối qua chart ngưỡng chết có tham số.",
+  "giong_van": "Giọng tự nhiên, câu ngắn; heading là nhãn và cùng vài câu then chốt lặp ở nhiều trường."
+}

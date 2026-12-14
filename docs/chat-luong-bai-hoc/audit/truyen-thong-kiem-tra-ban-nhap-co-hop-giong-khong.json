@@ -1,0 +1,117 @@
+{
+ "slug": "truyen-thong-kiem-tra-ban-nhap-co-hop-giong-khong",
+ "id": 2206,
+ "unit": "L102-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[4].explanation",
+   "quote": "Trích từ cấm, đếm câu dài và gợi ý cách viết lại đều là việc AI làm nhanh và bạn kiểm được bằng mắt.",
+   "loai": "ky-thuat",
+   "vi_sao": "Đếm chữ trong câu là việc mô hình ngôn ngữ hay làm sai (nó xử lý token, không đếm từ); bài trình bày việc này như việc giao AI an toàn và không cảnh báo, trong khi chính dòng 'độ dài câu' của bảng chấm dựa vào con số đó. Mẫu trả lời ở aiLab ('câu 9 dài 34 chữ') cũng được trình bày như đáng tin.",
+   "nguon": null,
+   "de_xuat": "Nói rõ con số độ dài AI đưa ra cần kiểm bằng công cụ đếm từ (hoặc đếm tay câu bị đánh dấu); đặt đếm câu dài cho công cụ đếm, AI chỉ trích câu.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].items[3]",
+   "quote": "Câu mở đầu: có mở bằng việc người đọc đang gặp không?",
+   "loai": "su-pham",
+   "vi_sao": "Bài khẳng định mỗi dòng chấm phải 'kiểm bằng mắt được ... để hai người chấm ra cùng kết quả' (quiz[0].explanation), nhưng hai dòng cuối của bảng mẫu (câu mở đầu, lời kêu gọi) là phán đoán, không đếm được. Bài cũng không nói giới hạn: bảng chấm bề mặt không bắt được nhịp, độ ấm, mức trang trọng.",
+   "nguon": null,
+   "de_xuat": "Thêm một đoạn nói dòng nào đo được, dòng nào là phán đoán cần ví dụ mẫu trong cẩm nang, và phần giọng văn bảng chấm không bắt được.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Câu đó đúng nhưng người viết không sửa được.",
+   "loai": "su-pham",
+   "vi_sao": "Phần thân chỉ có một đoạn văn ba câu. Vì sao AI trả lời 'có hợp' khi không có thước đo (thiên về đồng ý, câu dễ nói nhất) chỉ xuất hiện ở explanation câu mở đầu; vì sao bắt trích nguyên văn làm kết quả kiểm chứng được chỉ nằm trong feedback aiLab. Cơ chế được nêu, không được giải thích từng bước.",
+   "nguon": null,
+   "de_xuat": "Thêm một đoạn sau heading đầu giải thích vì sao câu hỏi mở cho ra 'có', và vì sao trích nguyên văn biến báo cáo thành thứ kiểm được.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].text",
+   "quote": "Dựng bảng chấm từ cẩm nang",
+   "loai": "bien-tap",
+   "vi_sao": "Bài chỉ có hai heading; heading thứ hai là nhãn hành động, và toàn bộ phần dùng AI chấm, đối chiếu, xử lý câu bịa (flow, aiLab, callout, scenario) không có heading nào. Đọc riêng heading không ra dàn ý lập luận.",
+   "nguon": null,
+   "de_xuat": "Đổi thành mệnh đề (vd. 'Mỗi dòng chấm phải chỉ được bằng ngón tay') và thêm heading cho phần đối chiếu (vd. 'Câu AI trích có thể không có trong bài').",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[0]",
+   "quote": "Không đưa cẩm nang và tiêu chí thì AI chỉ trả lời theo cảm giác chung.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng nguyên văn với explanation câu mở đầu ('Không có cẩm nang và tiêu chí thì AI chỉ trả lời theo cảm giác chung') và flow bước 1; ý 'AI tìm, bạn quyết định' lặp ở feynman.oneLiner, closing[0], keyTakeaways[3].",
+   "nguon": null,
+   "de_xuat": "Viết lại takeaway để thêm góc nhìn (vd. hệ quả: 'có' không có bằng chứng thì không dùng được để sửa).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[0]",
+   "quote": "Ít nhất 40 dòng",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi kiểm một con số quy ước của bài (5 dòng) chứ không kiểm lập luận; phương án 'Chỉ một dòng' và 'Mỗi câu một dòng' bị loại ngay khi đọc. Đây là câu định nghĩa thứ hai trong quiz.",
+   "nguon": null,
+   "de_xuat": "Đổi thành câu tình huống: bảng chấm 15 dòng khiến điều gì xảy ra, hoặc chọn dòng nào nên bỏ khỏi một bảng quá dài.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "openingOptions[1]",
+   "quote": "AI luôn chấm sai, không nên dùng để soát bài",
+   "loai": "quiz",
+   "vi_sao": "Phương án tuyệt đối 'luôn' bị loại ngay, câu mở đầu còn ba lựa chọn thật.",
+   "nguon": null,
+   "de_xuat": "Thay bằng một sai lầm thật, vd. 'Bản nháp cần được AI viết lại trước rồi mới chấm'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "closing[1]",
+   "quote": "Bài sau: dựng bản tin nội bộ hàng tháng từ ghi chú rời rạc.",
+   "loai": "su-pham",
+   "vi_sao": "Nối với bài sau chỉ bằng câu báo trước, không bằng nội dung (vd. cùng thói quen đối chiếu câu trích sẽ dùng lại cho ngày/số trong bản tin).",
+   "nguon": null,
+   "de_xuat": "Nối bằng ý: kỹ năng đối chiếu nguyên văn ở bài này là bước soát chính ở bài sau.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; không có mã để chạy."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Quy trình cụ thể và đúng hướng: bắt AI trích nguyên văn theo từng dòng chấm, tự mở bài đối chiếu, loại câu bịa, người quyết định là bạn; aiLab và scenario minh hoạ đúng điều đó.",
+ "giong_van": "Câu ngắn, tự nhiên, giọng nói với đồng nghiệp; nhưng thân bài mỏng, ít heading, và cùng một ý 'AI tìm, bạn quyết' lặp ở nhiều trường."
+}

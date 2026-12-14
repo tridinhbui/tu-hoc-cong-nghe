@@ -1,0 +1,130 @@
+{
+  "unit": "L076-1",
+  "claims": [
+    {
+      "slug": "ai-tao-sinh-lam-duoc-gi-o-van-phong",
+      "where": "sections[10].text",
+      "quote": "Bản doanh nghiệp thường có cam kết không dùng dữ liệu của bạn để huấn luyện",
+      "claim": "Bản doanh nghiệp của ChatGPT, Claude, Gemini, Copilot cam kết mặc định không dùng dữ liệu khách hàng để huấn luyện mô hình.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://openai.com/enterprise-privacy/", "trich": "By default, we do not use your business data for training our models."},
+        {"url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training", "trich": "By default, we will not use your inputs or outputs from our commercial products"},
+        {"url": "https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub", "trich": "Your content is not used for any other customers."},
+        {"url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection", "trich": "Your data isn't used to train foundation models"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm: cam kết là 'mặc định'; bấm phản hồi (thumbs up/down) hoặc opt-in vẫn có thể cho phép dùng dữ liệu (Anthropic nêu rõ).",
+      "ghi_chu": "Cả bốn nhà cung cấp đều có cam kết mặc định không huấn luyện trên dữ liệu bản doanh nghiệp tại 2026-11. Chữ 'thường' trong bài là an toàn."
+    },
+    {
+      "slug": "ai-tao-sinh-lam-duoc-gi-o-van-phong",
+      "where": "quiz[0].explanation",
+      "quote": "và chỉ tìm web khi công cụ bật chế độ tìm kiếm",
+      "claim": "Chatbot chỉ tìm web khi người dùng bật chế độ tìm kiếm.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/9237897-chatgpt-search", "trich": "ChatGPT may search the web automatically when your question would benefit from current information."},
+        {"url": "https://support.claude.com/en/articles/10684626-enabling-and-using-web-search", "trich": "When you ask about topics that benefit from current information"}
+      ],
+      "de_xuat": "Sửa thành: 'Nó không có kho đáp án soạn sẵn; nhiều công cụ có thể tự tìm web khi câu hỏi cần tin mới, nhưng không phải lúc nào cũng tìm - hãy xem câu trả lời có kèm nguồn hay không.' Rà cùng ý ở quiz[1].explanation ('nó không biết nếu không tìm web') và sections[11].items[2].",
+      "ghi_chu": "ChatGPT tự quyết định tìm web khi cần (vẫn có nút Web search để ép tìm). Claude: khi tính năng web search đã bật trong cài đặt, Claude tự quyết khi nào tìm, không cần bật mỗi tin. Gemini không kiểm được do hết lượt tìm kiếm. Ý 'không có kho đáp án soạn sẵn' vẫn đúng; chỉ vế 'chỉ tìm khi bật' đã lỗi thời."
+    },
+    {
+      "slug": "ai-tao-sinh-lam-duoc-gi-o-van-phong",
+      "where": "realWorldExample.description",
+      "quote": "Năm 2023, nhân viên Samsung dán mã nguồn nội bộ và nội dung cuộc họp vào ChatGPT để nhờ sửa lỗi và tóm tắt. Công ty sau đó hạn chế dùng AI tạo sinh trên thiết bị công ty.",
+      "claim": "Sự cố Samsung 2023: nhân viên dán mã nguồn và ghi chú họp vào ChatGPT; Samsung sau đó cấm/hạn chế AI tạo sinh trên thiết bị công ty.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.techradar.com/news/samsung-workers-leaked-company-secrets-by-using-chatgpt", "trich": "internal meeting notes data relating to their hardware"},
+        {"url": "https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/", "trich": "ban on company-issued devices, effective May 1 (tóm lược)"}
+      ],
+      "de_xuat": "Giữ nguyên. Chi tiết nhỏ: một trường hợp là chuyển ghi chú họp thành bài thuyết trình (không hẳn 'tóm tắt'); lệnh cấm là tạm thời và áp cả thiết bị cá nhân trên mạng nội bộ.",
+      "ghi_chu": "TechRadar (4/4/2023) nêu mã nguồn và ghi chú họp; TechCrunch (2/5/2023) nêu lệnh cấm tạm thời trên thiết bị công ty, hiệu lực từ 1/5. Khớp mốc 4-5/2023."
+    },
+    {
+      "slug": "ai-tao-sinh-lam-duoc-gi-o-van-phong",
+      "where": "application.message",
+      "quote": "nhờ ChatGPT, Claude, Gemini hoặc Copilot viết nháp",
+      "claim": "Bốn công cụ ChatGPT, Claude, Gemini, Copilot đang có và viết nháp được.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://learn.microsoft.com/en-us/copilot/overview", "trich": "Outlook: Draft emails, summarize threads"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Cả bốn sản phẩm còn hoạt động ở 2026-11 (các trang chính thức của OpenAI, Anthropic, Google, Microsoft đều mở được)."
+    },
+    {
+      "slug": "viet-yeu-cau-cho-ai-prompt",
+      "where": "sections[7].text",
+      "quote": "Nếu công ty dùng Microsoft 365, Copilot trong Outlook có lợi thế là đã ở ngay trong hộp thư",
+      "claim": "Người dùng Microsoft 365 có Copilot ngay trong Outlook.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://learn.microsoft.com/en-us/copilot/overview", "trich": "Copilot Chat in Outlook and Teams"}
+      ],
+      "de_xuat": "Có thể thêm một câu: tính năng trong Outlook tuỳ giấy phép - Copilot Chat (Basic) đi kèm giấy phép Microsoft 365 đủ điều kiện; tính năng sâu hơn cần giấy phép Microsoft 365 Copilot.",
+      "ghi_chu": "Microsoft Learn (cập nhật 17/11/2026): Copilot Chat (Basic) có trong Outlook và Teams với giấy phép M365 đủ điều kiện; viết nháp email và tóm tắt luồng thư nằm ở bậc Microsoft 365 Copilot (Basic). Tên ứng dụng 'Microsoft 365 Copilot Chat' nay là 'Microsoft Copilot Chat'; cách gọi chung 'Copilot trong Outlook' trong bài vẫn đúng."
+    },
+    {
+      "slug": "tom-tat-tai-lieu-va-bien-ban-hop",
+      "where": "sections[8].items[1]",
+      "quote": "NotebookLM: tải nhiều tài liệu vào một sổ, hỏi đáp trên chính các tài liệu đó, câu trả lời kèm chỗ trích trong tài liệu",
+      "claim": "NotebookLM cho tải nhiều nguồn vào một sổ, hỏi đáp dựa trên nguồn, có trích dẫn.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.google.com/notebooklm/answer/16164461", "trich": "grounded information based on your sources with clear in-line citations"},
+        {"url": "https://support.google.com/notebooklm/answer/16215270", "trich": "You can include up to 50 sources (for Free users)."}
+      ],
+      "de_xuat": "Đổi tên thành 'Gemini Notebook (trước đây là NotebookLM)'; mô tả tính năng giữ nguyên.",
+      "ghi_chu": "Tính năng vẫn đúng. Nhưng tên đã đổi: trang trợ giúp chính thức (đường dẫn /notebooklm/) nay ghi 'Gemini Notebook', và notebooklm.google chuyển hướng 301 sang notebook.google. Không tìm được thông báo đổi tên chính thức (hết lượt tìm kiếm); kết luận dựa trên trang trợ giúp và chuyển hướng tên miền."
+    },
+    {
+      "slug": "tom-tat-tai-lieu-va-bien-ban-hop",
+      "where": "sections[8].items[2]",
+      "quote": "Công cụ ghi chép họp tích hợp trong Teams, Zoom, Google Meet: tiện, nhưng vẫn cần khung và người duyệt như trên.",
+      "claim": "Teams, Zoom, Google Meet đều có tính năng AI ghi chép/tóm tắt cuộc họp.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://learn.microsoft.com/en-us/copilot/overview", "trich": "Teams: Summarize (up to 30 days) and transcribe meetings, and capture action items"},
+        {"url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623", "trich": "Generate a summary and next steps of what was discussed"},
+        {"url": "https://support.google.com/meet/answer/14754931", "trich": "Automatically capture meeting notes"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể ghi chú: các tính năng này thường cần giấy phép trả phí (Microsoft 365 Copilot, gói Zoom/Google Workspace có AI).",
+      "ghi_chu": "Ba nền tảng đều còn tính năng ở 2026-11. Trên Teams, tóm tắt họp thuộc bậc Microsoft 365 Copilot (Basic) trở lên theo Microsoft Learn."
+    },
+    {
+      "slug": "tom-tat-tai-lieu-va-bien-ban-hop",
+      "where": "sections[7].text",
+      "quote": "tài liệu gần giới hạn thì hay bị đọc lướt, phần giữa dễ rơi nhất",
+      "claim": "Mô hình ngôn ngữ dễ bỏ sót thông tin ở giữa ngữ cảnh dài.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2307.03172", "trich": "significantly degrades when models must access relevant information in the middle of long contexts"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Nghiên cứu 'Lost in the Middle' (2023). Mô hình mới đã cải thiện, nhưng lời khuyên chia nhỏ tài liệu vẫn hợp lý. Áp dụng cùng cho quiz[1].explanation và sections[11].steps[0].detail."
+    },
+    {
+      "slug": "ai-tao-sinh-lam-duoc-gi-o-van-phong",
+      "where": "sections[7].steps[0].detail",
+      "quote": "được gói lại và gửi qua Internet (đã mã hoá HTTPS) tới máy chủ của nhà cung cấp AI",
+      "claim": "Prompt được gửi qua kết nối mã hoá tới máy chủ nhà cung cấp.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection", "trich": "encryption at rest and in transit"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Mô tả kỹ thuật chung, đúng với mọi chatbot web lớn. Phần token hoá và sinh từng token ở steps[2]-[3] là kiến thức nền, không phụ thuộc thời điểm."
+    }
+  ]
+}

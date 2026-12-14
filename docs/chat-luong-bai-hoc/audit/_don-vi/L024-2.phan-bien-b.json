@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "select-loc-sap-xep-va-gioi-han",
+    "where": "quiz[4].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là SQLite mặc định không dùng chỉ mục BINARY cho LIKE 'x%' (LIKE không phân biệt hoa thường). Nhưng phương án nhiễu cũng không đúng ở SQLite: bật PRAGMA case_sensitive_like hoặc khai báo cột COLLATE NOCASE thì chỉ mục THƯỜNG dùng được, không cần 'chỉ mục đặc biệt dành riêng cho tìm kiếm chuỗi'; GLOB 'x*' và điều kiện khoảng (>= AND <) dùng ngay chỉ mục thường. Câu hỏi nói chung về 'điều kiện bắt đầu bằng', và đáp án khoá đúng ở MySQL, SQL Server, Oracle, PostgreSQL collation C - không chỉ MySQL như lời buộc nói. Đáp án khoá vẫn là phương án tốt nhất; chỉ đáng thêm một câu lưu ý về LIKE trong SQLite ở explanation.",
+    "bang_chung": "SQLite 3.50.4, CREATE INDEX i ON t(name): LIKE 'n001%' -> ['SCAN t']; GLOB 'n001*' -> 'SEARCH t USING COVERING INDEX i (name>? AND name<?)'; name>='n001' AND name<'n002' -> SEARCH ... INDEX i; sau PRAGMA case_sensitive_like=ON, LIKE 'n001%' -> SEARCH ... INDEX i (cùng chỉ mục thường)."
+  },
+  {
+    "slug": "select-loc-sap-xep-va-gioi-han",
+    "where": "quiz[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc toàn bộ sections (lead, bốn phần cơ bản, ba bẫy NULL/LIMIT/OFFSET, lưu ý so khớp chuỗi, code, exercise, flow, sim, closing): không có câu nào nói về SELECT * hay liệt kê cột. Ý này chỉ có ở keyTakeaways[2] và explanation của quiz[0]. Lỗi có thật nhưng nhẹ hơn High: khái niệm phổ thông, có ở keyTakeaways, và explanation dạy lại ngay sau khi trả lời.",
+    "bang_chung": "Tìm 'cột' trong sections: chỉ xuất hiện trong mã SQL (CREATE TABLE) và 'cột' ở lưu ý chỉ mục; không có 'SELECT *', 'liệt kê cột' hay 'toàn bộ các cột'."
+  },
+  {
+    "slug": "chi-muc-trong-co-so-du-lieu",
+    "where": "sections[12].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "log2(1.000.000) ≈ 19,9 là độ sâu cây NHỊ PHÂN. Với nút vừa một khối đĩa (hàng trăm khoá mỗi nút), độ cao chỉ khoảng log_300(10^6) ≈ 2,4, tức 3-4 tầng. Câu 'nút vừa một khối nên cây rất thấp: khoảng hai mươi bước' gắn nguyên nhân B-tree với con số của cây nhị phân. Chính bài 246 (cay-va-cay-tim-kiem-nhi-phan) viết chỉ mục cơ sở dữ liệu 'có hàng trăm nhánh mỗi nút chứ không phải hai' và gọi nó là 'một biến thể', nên 'đúng cấu trúc ở bài 246' cũng lệch. Ý chính (logarit so với tuyến tính) vẫn đúng, ~20 chỉ đúng nếu đếm số phép so sánh, nên Medium chứ không High.",
+    "bang_chung": "log2(1e6)=19.93; log(1e6)/log(300)=2.42. Bài 246 sections: 'Chỉ mục cơ sở dữ liệu dùng cây có hàng trăm nhánh mỗi nút chứ không phải hai'."
+  },
+  {
+    "slug": "join-ghep-du-lieu-nhieu-bang",
+    "where": "keyTakeaways[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Quy tắc tuyệt đối sai với mẫu anti-join phổ biến: điều kiện IS NULL trên bảng phải phải nằm ở WHERE. Lý do bài đưa ra (so sánh với NULL cho không xác định) không áp cho IS NULL, nhưng keyTakeaways và application.secondary phát biểu theo mọi điều kiện, và application.secondary còn bảo người học rà dự án rồi coi mọi điều kiện bảng phải ở WHERE là lỗi - dễ dẫn tới 'sửa' một anti-join đúng thành sai. Lỗi có thật; Medium vì ngữ cảnh bài (điều kiện so sánh kiểu trang_thai = 'xong') là đúng.",
+    "bang_chung": "SQLite: khach(An,Binh,Chi), don của An và Binh. LEFT JOIN ... WHERE don.id IS NULL -> [('Chi',)]; chuyển vào ON (... AND don.id IS NULL) -> [('An',), ('Binh',), ('Chi',)] (sai)."
+  },
+  {
+    "slug": "join-ghep-du-lieu-nhieu-bang",
+    "where": "quiz[3].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Khẳng định 'không có chỉ mục thì mỗi hàng phải quét cả bảng bên kia' chỉ đúng với nested loop thuần. SQLite mà bài dùng tự dựng chỉ mục tạm (automatic index) kèm bloom filter; PostgreSQL/MySQL 8.0.18+/SQL Server dùng hash join. Tuy vậy đây là đáp án khoá và vẫn là phương án tốt nhất trong bốn (ba nhiễu sai rõ), kết luận 'chỉ mục quan trọng với ghép' vẫn đúng (SQLite phải tự dựng chỉ mục mỗi lần chạy chính vì thiếu nó). Đơn giản hoá ở mức nhập môn, nên Low.",
+    "bang_chung": "SQLite 3.50.4, a(x,y), b(x,z) 2000 hàng không chỉ mục: EXPLAIN QUERY PLAN SELECT * FROM a JOIN b ON a.x=b.x -> ['SCAN a', 'BLOOM FILTER ON b (x=?)', 'SEARCH b USING AUTOMATIC COVERING INDEX (x=?)']."
+  }
+]

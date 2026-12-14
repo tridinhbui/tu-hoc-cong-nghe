@@ -1,0 +1,10 @@
+[
+ {
+  "slug": "dat-gia-phong-theo-mua-vu",
+  "where": "practicePrompt.options[0]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "High",
+  "ly_do": "Phương án được khoá (correct: 0) mở bằng 'Giảm còn 8,1 triệu', nhưng doanh thu cũ là 8 triệu (câu hỏi ghi rõ '8 phòng (8 triệu)'), nên 8,1 triệu là TĂNG 100.000. Nửa sau của chính phương án ('thu thêm 100.000') và lời giải ('chỉ hơn 8.000.000 một chút') đều nói tăng, nên chữ 'Giảm' tự mâu thuẫn. Con số và key vẫn đúng (không phương án nào khác đúng hơn), người học tính đúng vẫn nhận ra đây là đáp án gần nhất và lời giải xác nhận, nên đây là lỗi chữ gây nhiễu chứ không phải mis-key chấm sai người hiểu bài; hạ từ Critical xuống High. Đây là practicePrompt (loại hình thành), không vào điểm quiz.",
+  "bang_chung": "python3: 9*900000=8100000; 8*1000000=8000000; chênh +100000. Option[0]: 'Giảm còn 8,1 triệu, chỉ thu thêm 100.000'; explanation: '8.100.000, chỉ hơn 8.000.000 một chút'."
+ }
+]

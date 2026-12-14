@@ -1,0 +1,29 @@
+{
+  "unit": "L041-4",
+  "claims": [
+    {
+      "slug": "case-doc-sau-nhat-ky",
+      "where": "quiz[4].explanation",
+      "quote": "thừa thì dòng quan trọng chìm trong nhiễu và phí ghi log tính theo số dòng",
+      "claim": "Phí ghi log (của dịch vụ log) tính theo số dòng.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://aws.amazon.com/cloudwatch/pricing/",
+          "trich": "$0.50 per GB of ingested logs"
+        },
+        {
+          "url": "https://www.datadoghq.com/pricing/?product=log-management",
+          "trich": "Per GB of uncompressed data ingested for processing"
+        },
+        {
+          "url": "https://www.datadoghq.com/pricing/?product=log-management",
+          "trich": "Standard Indexing: Per million log events"
+        }
+      ],
+      "de_xuat": "Sửa vế cuối thành: \"thừa thì dòng quan trọng chìm trong nhiễu và tốn phí, vì dịch vụ log thường tính tiền theo dung lượng ghi vào (GB), có nơi tính thêm theo số sự kiện được lập chỉ mục.\" Hoặc gọn hơn: \"...và phí log tăng theo lượng dữ liệu ghi vào.\"",
+      "ghi_chu": "Ý chính (log thừa thì tốn phí) đúng; cơ chế 'tính theo số dòng' không chính xác. CloudWatch Logs tính theo GB nạp vào. Datadog tính phí nạp theo GB và phí lập chỉ mục theo triệu sự kiện, nên 'theo số sự kiện' chỉ đúng một phần ở vài nhà cung cấp. Trang giá Google Cloud Logging đã mở nhưng không đọc được nội dung, nên không trích. Ngân sách WebSearch của lượt này đã hết; hai nguồn trên lấy bằng cách mở thẳng trang giá chính thức qua WebFetch. Phương án nhiễu quiz[4].options[2] ('giới hạn số dòng nhật ký được lưu mỗi ngày') vẫn hợp lệ, không cần sửa."
+    }
+  ]
+}

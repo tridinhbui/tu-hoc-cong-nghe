@@ -1,0 +1,141 @@
+{
+  "slug": "danh-sach-lien-ket",
+  "id": 243,
+  "unit": "L019-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Hàng đợi hai đầu giải quyết vấn đề gì mà mảng thường không?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài (sections[0..14]) không nhắc tới hàng đợi hai đầu; nó chỉ xuất hiện ở closing[0] và keyTakeaways[4]. Cả quiz[4] lẫn practicePrompt (đáp án đúng là hàng đợi hai đầu) và lời giải 'thường được cài bằng nhiều khối liền nhau nối lại' đều dựa vào một cấu trúc bài chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau sections[10] (trước khối thực hành đầu tiên là sections[12]) giới thiệu deque: vì sao nó rẻ ở hai đầu và vẫn giữ phần lớn lợi thế bộ đệm, cài bằng mảng vòng hoặc các khối nối lại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Chênh lệch này là hàng chục lần, và nó thường lớn hơn mọi lợi thế lý thuyết.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã đo trên node v24 với 1.000.000 phần tử: danh sách tạo tuần tự (đúng như application bảo người học làm) duyệt chỉ chậm hơn mảng khoảng 1,5-2,5 lần (1,7-4,8 ms so với 0,7-2 ms); chỉ khi các nút bị cấp phát xáo trộn mới chậm ~40-130 lần (~90 ms). 'Gần như luôn trượt bộ đệm' và 'hàng chục lần' bỏ mất điều kiện: nút cấp phát liên tiếp thường nằm gần nhau. Người học làm đúng application sẽ thấy con số khác hẳn bài.",
+      "nguon": null,
+      "de_xuat": "Nêu điều kiện: 'khi các nút nằm rải rác - sau nhiều lần thêm xoá xen kẽ - mỗi bước gần như luôn trượt bộ đệm và chênh lệch lên hàng chục lần; danh sách vừa tạo liên tiếp thì chênh ít hơn nhiều'. Sửa tương tự realWorldExample và application.secondary.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Với một danh sách các số nguyên nhỏ, con trỏ có thể chiếm bằng hoặc hơn chính dữ liệu.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải xác nhận một phần phương án nhiễu quiz[3].options[0] ('con trỏ ... chiếm nhiều bộ nhớ hơn chính dữ liệu') mà không nói vì sao nó sai như một lý do chung (danh sách các bản ghi lớn vẫn tốn hơn mảng dù con trỏ nhỏ hơn dữ liệu). Thêm nữa 'tổng bộ nhớ thường gấp đôi mảng tương đương' (cả ở sections[10]) là đánh giá thấp: với int 4-8 byte, nút 16 byte + phần đầu cấp phát ~16 byte là gấp 4-8 lần.",
+      "nguon": null,
+      "de_xuat": "Nói rõ phương án kia sai vì chỉ đúng với dữ liệu nhỏ, còn chi phí thêm (con trỏ + phần đầu cấp phát) tồn tại ở mọi kích thước; đổi 'thường gấp đôi' thành 'có thể gấp vài lần'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Nó xuất hiện thật trong bộ đệm ít dùng gần đây",
+      "loai": "bien-tap",
+      "vi_sao": "'Bộ đệm ít dùng gần đây' là dịch tự chế của LRU cache, và cùng chữ 'bộ đệm' được dùng cho cả cache của bộ xử lý ('trượt bộ đệm') lẫn cache ứng dụng (scenario) trong cùng bài, không kèm thuật ngữ gốc (chuẩn mục 6). Người học khó tra cứu và dễ lẫn hai khái niệm.",
+      "nguon": null,
+      "de_xuat": "Viết 'bộ đệm LRU (LRU cache - bỏ mục lâu không dùng nhất)' và 'cache của bộ xử lý' ở lần đầu xuất hiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Một nút trong danh sách liên kết đơn chứa gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có code và exercise đảo danh sách nhưng không câu quiz nào đọc mã/dự đoán đầu ra/tìm lỗi (chuẩn mục 5.1); quiz[0] là định nghĩa, quiz[1] và quiz[3] hỏi lại nguyên câu đã viết trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng câu cho vòng daoNguoc của starter và hỏi nó in gì với [1,2,3,4] (đáp án '1') hoặc dòng nào làm mất phần còn lại của danh sách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Cấu tạo",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn chứ không phải mệnh đề (chuẩn mục 2 luật 2); đọc riêng các heading ('Cấu tạo' → 'Hai chi phí bảng không ghi' → 'Khi nào nó thật sự đúng') phần mở đầu không mang lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ 'Mỗi nút chỉ biết nút kế tiếp, không biết vị trí của mình'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "tốn n bước - đúng bằng chi phí dịch phần tử của mảng",
+      "loai": "ky-thuat",
+      "vi_sao": "Chèn ở vị trí k: danh sách duyệt k bước, mảng dịch n−k phần tử; hai chi phí chỉ bằng nhau ở giữa, không 'đúng bằng'. Ý 'hoà nhau về số bước' đúng về bậc nhưng câu chữ quá tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Viết 'cùng bậc n với chi phí dịch của mảng - ở đầu danh sách thắng, ở cuối mảng thắng, ở giữa hai bên ngang nhau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Danh sách liên kết là bài học kinh điển về việc chi phí trên giấy không phải chi phí thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu 'chi phí trên giấy không phải chi phí thật' lặp ở whyItMatters, lead, summary.keyIdea, realWorldExample và application.secondary (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ ở lead; viết lại keyIdea và whyItMatters theo góc khác (vd. 'chèn rẻ chỉ khi đã đứng tại chỗ').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] code",
+      "ket_qua": "khop",
+      "ghi_chu": "node in '1 -> 2 -> 3'; caption không nêu đầu ra"
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "trượt như mong đợi: in '1' rồi '7' rồi '(rỗng)'"
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "in đúng expectedOutput '4 -> 3 -> 2 -> 1 / 7 / (rỗng)'"
+    },
+    {
+      "where": "sections[6] text",
+      "ket_qua": "lech",
+      "ghi_chu": "đo node v24, 1 triệu phần tử: mảng ~0,7-2 ms, danh sách tạo liên tiếp ~1,7-4,8 ms, danh sách xáo trộn ~88-94 ms - 'hàng chục lần' chỉ đúng khi nút rải rác"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "mang-va-bo-nho-lien-khoi",
+      "noi_dung": "Bài 242 quiz[4].explanation khuyên danh sách liên kết cho chèn xoá ở giữa, trái với sections[5..7] của bài này."
+    },
+    {
+      "slug": "vi-sao-can-cau-truc-du-lieu",
+      "noi_dung": "Bài 241 scenario coi dịch hàng nghìn phần tử trong mảng sắp xếp là điểm nghẽn, trái với sections[7] ('Mảng thường thắng, kể cả khi phải dịch một triệu phần tử')."
+    }
+  ],
+  "diem_manh": "Bài dám nói ngược bảng chi phí và giải thích được vì sao (chi phí đi tới vị trí + trượt bộ đệm), rồi chỉ đúng nơi danh sách liên kết thắng thật (LRU với bảng băm); bài tập đảo danh sách thất bại trước, thành công sau và đúng kỹ năng.",
+  "giong_van": "Câu ngắn, giọng giải thích cho đồng nghiệp; trừ ở thuật ngữ 'bộ đệm' dùng cho hai khái niệm và tự dịch LRU, cùng một câu khẩu hiệu lặp ở năm trường."
+}

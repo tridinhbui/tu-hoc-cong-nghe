@@ -1,0 +1,165 @@
+{
+  "slug": "goi-dich-vu-tren-mang",
+  "id": 234,
+  "unit": "L018-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Khối bắt lỗi không chạy, và mã đi tiếp với nội dung không phải dữ liệu mong đợi",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án chỉ đúng khi res.json() nằm ngoài try hoặc thân lỗi là JSON. Với mẫu phổ biến nhất (fetch và json() cùng một try) và thân lỗi HTML như bài giả định, json() ném SyntaxError ngay và khối bắt lỗi CHẠY - chính mã khởi đầu của bài tập sections[11] cho thấy điều đó: chạy starter in '2: Mất kết nối' và '3: Mất kết nối', tức catch đã chạy với 404/500 nhưng báo sai nguyên nhân. Lời giải 'lỗi xuất hiện ở một chỗ hoàn toàn khác' cũng không khớp: lỗi phân tích xảy ra ngay tại dòng json().",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'fetch không ném lỗi; nếu json() nằm cùng try thì catch chạy với lỗi phân tích JSON và báo nhầm nguyên nhân', và sửa lời giải cho khớp với hành vi mà starter thể hiện.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khối bắt lỗi của bạn không bắt được chúng, và mã đi tiếp với một trang lỗi HTML mà nó tưởng là JSON.",
+      "loai": "ky-thuat",
+      "vi_sao": "Gọi res.json() trên thân HTML ném SyntaxError ngay, nên mã không thể 'đi tiếp với trang HTML tưởng là JSON'; nếu json() nằm trong try thì catch chạy (đã chạy starter sections[11] xác nhận). Điều đúng là: fetch không reject với 404/500, nên catch không chạy VÌ mã trạng thái; nếu nó chạy thì là vì lỗi phân tích, với thông báo sai nguyên nhân. Cùng khẳng định lặp ở explanation câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'fetch không ném lỗi với 404 hay 500. Nếu json() đứng cùng try, lỗi bạn bắt được là lỗi phân tích JSON chứ không phải lỗi máy chủ - và bạn báo nhầm cho người dùng là mất mạng.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì trình duyệt giới hạn số yêu cầu đang treo cùng lúc trên một tên miền",
+      "loai": "quiz",
+      "vi_sao": "Khẳng định trong nhiễu là đúng với HTTP/1.1 (trình duyệt giới hạn khoảng 6 kết nối mỗi máy chủ), và một yêu cầu treo giữ một suất kết nối, làm các yêu cầu sau tới cùng máy chủ phải xếp hàng - nên đây là một lý do bảo vệ được cho việc đặt thời gian chờ. Lời giải không bác bỏ nó. Với HTTP/2 giới hạn này gần như không còn, nên nhiễu 'đúng một phần'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật không có phần đúng, ví dụ 'Vì fetch mặc định tự huỷ sau 30 giây nên cần đặt mức ngắn hơn', hoặc bác bỏ rõ trong explanation.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "vô nghĩa với lỗi nhóm 4 vì gửi lại cùng một yêu cầu sai thì vẫn sai",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: 429 (Too Many Requests) và 408 thuộc nhóm 4 và chính là loại nên thử lại có chờ - bài gioi-han-tan-suat-va-thu-lai dạy thử lại với 429. Bài cũng không nói thử lại lỗi máy chủ với yêu cầu không luỹ đẳng (POST đặt hàng) có thể tạo bản ghi trùng.",
+      "nguon": null,
+      "de_xuat": "Thêm ngoại lệ 429/408 và một câu về luỹ đẳng: chỉ tự thử lại yêu cầu đọc hoặc yêu cầu có khoá chống trùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Lời gọi mạng của bạn trả về mã trạng thái 404. Hàm gọi có ném lỗi không?",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi và explanation nói chung chung 'hàm gọi mạng', nhưng hành vi 'không ném lỗi với 404' là riêng của fetch (và XMLHttpRequest). Thư viện phổ biến như axios mặc định reject với mã ngoài 2xx. Tên fetch chỉ xuất hiện ở khối mã và flow.",
+      "nguon": null,
+      "de_xuat": "Gọi đích danh fetch trong câu hỏi, callout và keyTakeaways; thêm một câu rằng vài thư viện làm ngược lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Hàm gọi mạng chỉ ném lỗi khi yêu cầu không đi được - mất mạng, sai địa chỉ, bị chặn.",
+      "loai": "bien-tap",
+      "vi_sao": "'Sai địa chỉ' mơ hồ và tự mâu thuẫn trong bài: ở đây nó là nguyên nhân làm fetch ném lỗi (sai tên miền), còn application.message bảo 'Thử với một địa chỉ sai để thấy 404 không ném lỗi' (sai đường dẫn).",
+      "nguon": null,
+      "de_xuat": "Tách rõ: 'tên miền không tồn tại' thì ném lỗi; 'đường dẫn sai trên máy chủ có thật' thì trả 404.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Lỗi cùng nguồn gốc khi gọi một dịch vụ ngoài được khắc phục ở đâu?",
+      "loai": "su-pham",
+      "vi_sao": "Bài không giải thích nguồn gốc (origin) là gì, vì sao trình duyệt chặn, và không nêu tên CORS hay phần đầu Access-Control-Allow-Origin mà đáp án nhắc tới; 'lỗi cùng nguồn gốc' là cách gọi tự dịch, người học sẽ không tra được thông báo lỗi thật ('blocked by CORS policy'). Cơ chế chỉ được nêu, không được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn: origin = giao thức + tên miền + cổng; trình duyệt chặn đọc phản hồi khác origin trừ khi máy chủ gửi Access-Control-Allow-Origin; giữ thuật ngữ CORS.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].right.text",
+      "quote": "Đặt một thời gian chờ tối đa rồi báo lỗi tử tế",
+      "loai": "su-pham",
+      "vi_sao": "Bài khuyên đặt thời gian chờ nhưng không cho biết cách: fetch không có tuỳ chọn timeout, phải dùng AbortController hoặc AbortSignal.timeout(). Người học không làm theo được.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng mã fetch(url, { signal: AbortSignal.timeout(8000) }) và nói lỗi ném ra khi hết giờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Người mới thường chỉ xử lý trường hợp thành công có dữ liệu. Ba trường hợp còn lại đều xảy ra thường xuyên trong thực tế",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp nguyên văn sections[5]; tương tự quiz[3].explanation chép comparison 'Mạng chập chờn tạo ra...', quiz[0].explanation chép sections[2]. Ý '404 không ném lỗi' xuất hiện ở sáu trường.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải quiz để thêm góc nhìn (vì sao nhiễu sai) thay vì chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao phải chờ hai lần khi gọi một dịch vụ trả về JSON?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã và bài tập nhưng không câu quiz nào đọc mã hay dự đoán đầu ra; năm câu đều hỏi khái niệm.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng 'Đoạn mã này in ra gì?' với mã try bọc cả fetch và json() khi máy chủ trả 500.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "bất đồng bộ ở hai bài trước",
+      "loai": "bien-tap",
+      "vi_sao": "Hai bài trước (233 biểu mẫu, 232 sự kiện) không dạy bất đồng bộ; bất đồng bộ nằm ở bài 229-230.",
+      "nguon": null,
+      "de_xuat": "Viết 'bất đồng bộ ở đầu chặng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy qua AsyncFunction như runner: in 'false 404' và 'Bút 12000', khớp chú thích."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong đợi: 2 và 3 in 'Mất kết nối' - cho thấy catch chạy với 404/500 do json() ném SyntaxError."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "gioi-han-tan-suat-va-thu-lai",
+      "noi_dung": "Bài 275 thử lại với 429 (nhóm 4); bài này nói thử lại 'vô nghĩa với lỗi nhóm 4'."
+    }
+  ],
+  "diem_manh": "Bài tập fetch giả lập buộc người học tách ba loại thất bại và kiểm tra mã trạng thái trước khi đọc nội dung.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thuật ngữ CORS/fetch/timeout bị dịch hoặc né tránh và nhiều câu lặp nguyên văn giữa thân bài và lời giải quiz."
+}

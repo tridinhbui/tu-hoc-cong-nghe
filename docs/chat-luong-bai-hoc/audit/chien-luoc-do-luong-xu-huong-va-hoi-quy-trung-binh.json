@@ -1,0 +1,176 @@
+{
+  "slug": "chien-luoc-do-luong-xu-huong-va-hoi-quy-trung-binh",
+  "id": 1246,
+  "unit": "L049-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Nếu bạn thử đủ nhiều ngưỡng trên cùng một tập dữ liệu thì sẽ luôn có một cái khớp hoàn hảo - kể cả khi dữ liệu đó hoàn toàn ngẫu nhiên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai về toán: một ngưỡng trên một biến chỉ có n+1 cách cắt khác nhau, thử thêm ngưỡng không tạo thêm khả năng; nhãn ngẫu nhiên gần như không bao giờ tách được bằng một ngưỡng. Mô phỏng (300 lần, nhãn ngẫu nhiên): n=10 khớp hoàn hảo 0,7%, n=20 là 0%. Chính starter của bài thử 26 ngưỡng trên 10 tuần chỉ đạt 7/10. Đây là luận điểm trung tâm, lặp ở explanation, diagram[0], keyTakeaways[0], flow.steps[1].detail.",
+      "nguon": null,
+      "de_xuat": "Nói đúng cơ chế: mức khớp trên dữ liệu dùng để chọn quy tắc luôn lạc quan hơn thực tế, và khi được chọn tự do giữa nhiều chỉ số, nhiều điều kiện kết hợp thì có thể khớp hoàn hảo cả với nhiễu. Sửa đồng bộ mọi chỗ lặp lại câu này.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Khớp hoàn hảo với dữ liệu dùng để tìm ra nó là điều luôn xảy ra và không nói gì",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án đúng của câu mở đầu dựa trên khẳng định sai \"luôn xảy ra\"; explanation còn nói \"sẽ luôn tìm được một cái khớp hoàn hảo - kể cả khi dữ liệu đó hoàn toàn ngẫu nhiên\".",
+      "nguon": null,
+      "de_xuat": "Viết lại thành \"Khớp tốt trên chính dữ liệu dùng để tìm ra nó không nói gì về dữ liệu mới\" và sửa explanation tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[1].detail",
+      "quote": "Thử càng nhiều ngưỡng thì càng chắc chắn có một ngưỡng khớp hoàn hảo, kể cả khi dữ liệu là ngẫu nhiên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng khẳng định sai, và mâu thuẫn trực tiếp với khối exercise ngay trước: thử 26 ngưỡng trên cả 10 tuần chỉ ra 7/10, không hoàn hảo.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Thử càng nhiều ngưỡng thì mức khớp trên chính phần này càng lạc quan hơn thực tế\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Cách phân biệt: chạy lại quy tắc trên dữ liệu của chính sáu tháng đầu. Nếu nó vẫn tốt ở đó thì tải đã đổi",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép phân biệt vô nghĩa: đề bài nói quy tắc đã \"hoạt động tốt sáu tháng\", nên chạy lại trên chính sáu tháng ấy luôn ra tốt và luôn kết luận \"tải đã đổi\". Một quy tắc khớp quá mức may mắn trong sáu tháng cũng cho kết quả tốt ở đó. Lời giải dạy một cách chẩn đoán dẫn tới kết luận sai.",
+      "nguon": null,
+      "de_xuat": "Phân biệt bằng cách so phân phối tải sáu tháng đầu với hiện tại, và đánh giá quy tắc trên một khoảng ngoài mẫu trước khi triển khai (nếu nó đã kém ở đó thì là khớp quá mức).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lựa chọn “Vì việc chia theo…” là cách nói khác của cùng ý và nó nhẹ hơn.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận nhiễu là cùng ý với đáp án - nhiễu cũng đúng, trong câu hỏi không giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu đó bằng một hiểu lầm thật (vd. \"vì chia ngẫu nhiên làm phần kiểm nhỏ hơn\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Lựa chọn “Vì nó dễ hiểu…” là lợi ích vận hành thật và nó khác về bản chất.",
+      "loai": "quiz",
+      "vi_sao": "Câu \"Vì sao quy tắc đơn giản thường bền hơn?\" không giới hạn; \"dễ phát hiện khi hoạt động sai\" cũng làm quy tắc bền hơn trong vận hành và lời giải thừa nhận nó là lợi ích thật.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"bền hơn ngoài mẫu về mặt thống kê\" hoặc thay nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Vì nó có ít chỗ để bám vào những đặc điểm ngẫu nhiên của dữ liệu quá khứ",
+      "loai": "su-pham",
+      "vi_sao": "Ý \"quy tắc đơn giản bền hơn\" và \"dấu hiệu khớp quá mức\" (quiz[3]) chỉ có trong closing; thân bài không dạy, và từ \"khớp quá mức\" không được định nghĩa ở đâu trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph sau flow giải thích khớp quá mức và vì sao mỗi tham số thêm là một chỗ học thuộc nhiễu; không đặt trước exercise/scenario.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Chiến lược đo lường - xu hướng, hồi quy về trung bình và kiểm chứng ngoài mẫu",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa \"xu hướng\" và \"hồi quy về trung bình\" nhưng thân bài, quiz và mọi trường khác không nói một chữ nào về hai chủ đề đó; bài chỉ dạy kiểm chứng ngoài mẫu.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi tiêu đề cho khớp nội dung, hoặc thêm phần dạy hồi quy về trung bình (vd. ngưỡng tìm sau một tuần tệ bất thường trông như \"có hiệu quả\" vì tuần sau tự về mức thường).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad-dung-luon.text",
+      "quote": "Sáu trên chín là kết quả thật, nhưng bạn bỏ qua cơ hội cải thiện bằng cách sạch.",
+      "loai": "su-pham",
+      "vi_sao": "Dùng ngưỡng ban đầu và báo cáo kết quả kiểm một lần là đúng phương pháp bài dạy, nhưng bị gắn ending \"bad\"; chính lời văn thừa nhận \"Sáu trên chín là kết quả thật\".",
+      "nguon": null,
+      "de_xuat": "Đổi ending thành chấp nhận được, hoặc viết lại lựa chọn để nó chứa một sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao kiểm chứng ngoài mẫu là bắt buộc?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: \"Đoạn tim_nguong trên du_lieu[:6] trả về ngưỡng nào và khớp ngoài mẫu bao nhiêu?\" với nhiễu là các lỗi cắt lát.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Các quy tắc tự động - tự mở rộng, tự cảnh báo, tự chặn - đều được rút ra từ dữ liệu cũ, và phần lớn chúng chưa từng được kiểm chứng ngoài mẫu.",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters; \"phần lớn chưa từng được kiểm chứng\" không có nguồn.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (bài sẽ làm gì với mười tuần dữ liệu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].left.text",
+      "quote": "Đây là cách duy nhất đúng với dữ liệu có thứ tự.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: có các biến thể đúng khác (rolling-origin, kiểm chéo theo khối có khoảng đệm); \"duy nhất\" là quá tay dù nguyên tắc \"kiểm trên tương lai\" đúng.",
+      "nguon": null,
+      "de_xuat": "Nói \"phần kiểm phải nằm sau phần tìm; các cách như kiểm cuốn chiếu đều giữ nguyên tắc này\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in ngưỡng 49, 7/10 và 7/10 - khác expectedOutput nên trượt đúng như yêu cầu; nhưng 7/10 cho thấy tìm trên toàn bộ dữ liệu không khớp hoàn hảo, trái với tiêu đề khối và callout."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng từng ký tự expectedOutput: ngưỡng 53, 6/6, 1/4. Tính tay: 6 tuần đầu tách được ở 53..58; ngoài mẫu chỉ tuần CPU 41 đúng."
+    },
+    {
+      "where": "sections[2].text",
+      "ket_qua": "lech",
+      "ghi_chu": "Mô phỏng nhãn ngẫu nhiên với một ngưỡng thử 1001 giá trị: tỉ lệ khớp hoàn hảo 0,7% (n=10), 0% (n=20, n=52) - khẳng định \"luôn có một cái khớp hoàn hảo\" sai."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "doc-bieu-do-chi-so-tin-hieu-va-nhieu",
+      "noi_dung": "Bài kia mới là nơi có nội dung \"hồi quy về trung bình\"; bài này mang tên chủ đề đó mà không dạy - cần đổi tên hoặc nối nội dung."
+    }
+  ],
+  "diem_manh": "Bài tập Python thất-bại-trước-thành-công cho thấy tận mắt 6/6 trong mẫu sụp còn 1/4 ngoài mẫu, và flow theo đúng các con số của bài tập.",
+  "giong_van": "Câu ngắn, rõ và tự nhiên, nhưng luận điểm trung tâm bị phát biểu sai và lặp ở năm vị trí; tiêu đề hứa hai chủ đề không có."
+}

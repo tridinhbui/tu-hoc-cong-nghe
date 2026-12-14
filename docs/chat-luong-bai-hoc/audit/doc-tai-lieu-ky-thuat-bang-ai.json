@@ -1,0 +1,128 @@
+{
+  "slug": "doc-tai-lieu-ky-thuat-bang-ai",
+  "id": 1264,
+  "unit": "L057-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì mô hình không nhớ được nguồn gốc của từng phần trong dữ liệu huấn luyện",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này cũng đúng, và thực ra là nguyên nhân gốc của đáp án: trọng số của mô hình không lưu nguồn của từng mẩu kiến thức, nên khi bị đòi trích dẫn nó phải sinh ra trích dẫn theo cùng cơ chế sinh chuỗi. Người hiểu bài bảo vệ được câu này; lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. 'Vì mô hình chỉ được phép trích dẫn tài liệu có bản quyền mở', hoặc viết lời giải nói rõ phương án này là nguyên nhân còn đáp án là hệ quả — tốt hơn là thay phương án.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.tomtat.text",
+      "quote": "Bạn bật thử lại cho cả hai và gây ra ghi trùng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lỗi vượt giới hạn tần suất (429) nghĩa là yêu cầu bị từ chối trước khi xử lý, nên thử lại yêu cầu ghi sau 429 thường không gây ghi trùng; ghi trùng đến từ thử lại sau hết thời gian chờ, khi không biết bên kia đã xử lý chưa. Bài do-tin-cay-khi-goi-llm và loi-cua-ban-hay-loi-cua-he-thong-khac dạy đúng mô hình đó, nên tình huống này dạy ngược cơ chế.",
+      "nguon": null,
+      "de_xuat": "Đổi ngoại lệ trong tình huống sang 'thử lại khi hết thời gian chờ chỉ áp dụng cho yêu cầu đọc', giữ nguyên hậu quả ghi trùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Cẩn thận với CÚ PHÁP: tên tham số, thứ tự đối số, tên hàm. Chúng đổi theo phiên bản và đó là vùng nó yếu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cú pháp chỉ là vùng yếu khi hỏi chay; khi đã dán đúng trang tài liệu (chính lời khuyên của bài) thì hỏi cú pháp là an toàn. Câu quiz[4] 'Vì sao nên hỏi về khái niệm thay vì về cú pháp?' khái quát hoá thành luật chung, mâu thuẫn với thông điệp chính.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện 'khi hỏi chay' vào mục danh sách và vào câu hỏi quiz[4].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].left.text",
+      "quote": "Bạn nhận về thứ mô hình nhớ được từ dữ liệu huấn luyện - tức là một phiên bản nào đó không xác định.",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài chỉ đối lập 'hỏi chay' với 'dán tài liệu', bỏ qua trợ lý có tìm kiếm web hoặc công cụ tự lấy tài liệu (phổ biến ở 2026). Với các công cụ đó trích dẫn là đường dẫn thật kiểm được, nên callout 'trích dẫn cũng bịa' cần phân biệt hai trường hợp.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn: công cụ tự tìm tài liệu thì kiểm phiên bản của trang nó lấy và mở trích dẫn; phương pháp 'tự đọc phần được chỉ' vẫn giữ nguyên.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "cắt được phần tốn thời gian mà không đụng vào phần cần chính xác",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở realWorldExample, sections[5], quiz[0].explanation và application.secondary; whyItMatters gần trùng nguyên văn với lead. Vi phạm luật 'mỗi ý xuất hiện một lần'.",
+      "nguon": null,
+      "de_xuat": "Viết lại realWorldExample thành một ví dụ cụ thể (một bộ tài liệu thật, câu hỏi thật) và để application thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Tài liệu ba trăm trang",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là một mô tả chung, không có phần mềm, thư viện hay tình huống cụ thể; nó chép lại ý của sections[5].",
+      "nguon": null,
+      "de_xuat": "Dùng một tình huống cụ thể, vd. nâng phiên bản một thư viện có ghi chú thay đổi dài, và chỉ ra câu hỏi tìm đường đã hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Hỏi cùng lúc nhiều công cụ AI khác nhau rồi so các câu trả lời với nhau",
+      "loai": "quiz",
+      "vi_sao": "Lời giải không nói vì sao cách này kém an toàn hơn; nhiều người coi so chéo là cách kiểm chứng. Lý do (các mô hình chung dữ liệu huấn luyện nên sai giống nhau) chỉ xuất hiện gián tiếp ở practicePrompt.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu vào explanation: các mô hình học từ cùng nguồn nên có thể cùng nhớ một phiên bản cũ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Khác biệt nằm ở nguồn",
+      "loai": "bien-tap",
+      "vi_sao": "Heading ổn nhưng bài ngắn và chuỗi khối comparison → callout rồi list → scenario thiếu đoạn nối; cơ chế 'cùng cơ chế sinh chuỗi' chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn giải thích vì sao mô hình trộn nhiều phiên bản (dữ liệu huấn luyện chứa tài liệu của mọi phiên bản, không gắn nhãn phiên bản).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bạn bật thử lại cho cả hai và gây ra ghi trùng. — thử lại yêu cầu ghi sau lỗi 429 có thực sự gây ghi trùng không, hay chỉ sau timeout/5xx?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "do-tin-cay-khi-goi-llm",
+      "noi_dung": "Bài kia nói thử lại gây trùng vì timeout không cho biết thao tác đã chạy chưa; tình huống ở đây gán ghi trùng cho việc thử lại sau lỗi vượt giới hạn tần suất."
+    },
+    {
+      "slug": "loi-cua-ban-hay-loi-cua-he-thong-khac",
+      "noi_dung": "Bài kia dạy nhóm 4xx (kể cả 429) là yêu cầu chưa được chấp nhận, tức chưa có gì được ghi."
+    }
+  ],
+  "diem_manh": "Tình huống cấu hình thử lại có hai tầng và nút 'tin luôn vì có trích dẫn' cho thấy đúng thói quen nguy hiểm mà bài muốn sửa.",
+  "giong_van": "Câu ngắn, tự nhiên, heading là mệnh đề; nhưng cùng vài câu khoá lặp lại ở bốn năm trường."
+}

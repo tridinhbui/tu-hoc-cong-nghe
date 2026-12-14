@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "thuat-toan-tham-lam",
+    "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 3, "T5": 3, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Mã và bài tập chạy đúng (starter trượt, solution khớp A,D,E/P,R), nhưng scenario nói sai 'Số mười hai cũng sai' (tham lam 4+4+4 = 3 tờ là tối ưu; số sai là 10, 14), comparison khái quát quá 'không tốn bộ nhớ phụ', và bài thuật toán không nêu độ phức tạp. Cơ chế chứng minh (exchange argument) chỉ được nêu một đoạn, ba ví dụ 'khi nào đúng' là list trần, phản ví dụ 1-3-4 lặp ở gần mười trường."
+  }
+]

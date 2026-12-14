@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "viet-lai-doan-van-trong-tai-lieu-dang-mo",
+    "where": "sections[8].responses[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "AiLabBlock.send() lấy phản hồi đầu tiên mà mọi requires đều good. responses[1] chỉ requires ['keep'], nên tổ hợp audience=good, keep=good, style=sai rơi vào phản hồi này, và nó báo lỗi là 'thiếu người đọc và độ dài' trong khi người học vừa chọn đúng phần đó. Ngoài ra câu chú thích nói con số 120 và hạn bị mất 'dù bạn đã dặn' vì thiếu người đọc. Điều này mâu thuẫn với feedback của phương án keep ('nên bản gọn phải chứa cả ba') và dạy một quan hệ nhân quả không có cơ sở. Lỗi có thật, nhưng aiLab là khối luyện tập không chấm điểm, và feedback riêng của từng phương án vẫn đúng, nên hạ xuống Medium.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx:82 responses.find((r) => (r.requires ?? []).every((id) => isGood(snap, id))). Mô phỏng tất cả tổ hợp (scratchpad/verify-run/L108-1-a/sim.py): {'audience': True, 'keep': True, 'style': False} -> response 1; {'audience': False, 'keep': True, *} -> response 1."
+  },
+  {
+    "slug": "tom-tat-van-ban-dai-va-do-lai-voi-ban-goc",
+    "where": "quiz[2].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc toàn bộ sections, keyTakeaways và summary. Không chỗ nào nói về việc chỉ dán vài trang đầu, hay về chuyện kết luận/ngoại lệ nằm ở cuối tài liệu. Chữ 'cuối' chỉ xuất hiện ở 'cuối tháng 10' trong aiLab. Bước đầu của flow là 'Hỏi đúng câu' chứ không phải 'đưa đủ tài liệu'. Ý này chỉ có trong lời giải. Đáp án 'thường nằm ở cuối' cũng là một khái quát yếu, vì báo cáo công sở hay đặt tóm tắt điều hành ở đầu. Lý do chắc hơn là bản tóm tắt chỉ phản ánh phần được đưa vào. Tuy vậy, ba phương án còn lại sai rõ, nên người học vẫn loại trừ ra được đáp án, và điểm số ít bị bóp méo. Lỗi chính là kiểm điều bài không dạy, nên Medium chứ không phải High.",
+    "bang_chung": "Tìm 'trang đầu', 'vài trang', 'ngoại lệ', 'phần đầu', 'toàn bộ', 'cả tài liệu' trong mọi khoá ngoài quiz: không có kết quả. 'cuối' chỉ khớp ở 'dự kiến xong cuối tháng 10' (sections[8].task)."
+  },
+  {
+    "slug": "soan-thu-tra-loi-trong-hop-thu",
+    "where": "quiz[3].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thân bài có xếp các thư nhạy cảm vào nhóm tự làm. sections[6].right ghi 'Nên tự cân nhắc từng câu: Thư từ chối, thư xin lỗi khách lớn, thư liên quan tiền bạc...'. keyTakeaways[2] ghi 'thư nhạy cảm bạn tự cân nhắc từng câu'. realWorldExample ghi anh Khoa 'tự viết 4 thư cần cân nhắc'. Một thư khiếu nại nặng lời thường cần xin lỗi hoặc liên quan tiền, nên người học bám theo bài có cơ sở để chọn D. Phương án B (bạn quyết định nội dung, nhờ làm mềm giọng, tự đọc lại) vẫn là đáp án tốt nhất, vì 'tự cân nhắc từng câu' không đồng nghĩa với cấm dùng nháp, và D dùng tiêu chí 'thư có cảm xúc' mà bài không đặt ra. Nên đây là chỗ thân bài mơ hồ hoặc tự mâu thuẫn chứ chưa phải câu bị gán sai đáp án. Mức Medium. Cách sửa: nói rõ ở sections[6] hoặc realWorldExample rằng 'tự cân nhắc' vẫn cho phép nhờ nháp giọng sau khi bạn đã tự quyết nội dung.",
+    "bang_chung": "sections[6].right.label = 'Nên tự cân nhắc từng câu'; keyTakeaways[2] = 'Thư quen thuộc dùng nháp; thư nhạy cảm bạn tự cân nhắc từng câu.'; realWorldExample: 'tự viết 4 thư cần cân nhắc'."
+  }
+]

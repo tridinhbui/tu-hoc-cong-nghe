@@ -1,0 +1,116 @@
+{
+  "slug": "ai-soan-nhap-nguoi-gui-di",
+  "id": 2503,
+  "unit": "L132-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "AI chỉ viết quanh dữ kiện bạn đưa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu khẳng định như một sự thật rằng AI chỉ viết quanh dữ kiện được đưa, trong khi chính lead, scenario và quiz[3] của bài dạy rằng AI tự thêm cam kết ('sẽ xem xét lại trong vòng 3 ngày'). Người học đọc bước này dễ tin rằng đưa đủ gạch đầu dòng là đủ an toàn.",
+      "nguon": null,
+      "de_xuat": "Viết thành yêu cầu, không phải sự thật: 'Yêu cầu AI chỉ viết quanh dữ kiện bạn đưa - nó vẫn có thể tự thêm, nên bước sau phải đối chiếu.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Hai câu trả lời 'có' và 'khó' thì người viết từ đầu.",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc hai câu hỏi chỉ nói trường hợp có+khó; không nói 'có' nhưng sửa dễ, hay 'không' nhưng sửa khó thì sao. Ngay sau đó comparison lại xếp mọi thư có tiền/cam kết vào 'người viết từ đầu' bất kể câu hỏi thứ hai, nên câu hỏi thứ hai thành thừa. Cơ chế phân loại chỉ được nêu, không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: chỉ cần câu một là 'có' thì người viết; câu hai dùng để quyết mức đối chiếu cho thư có khuôn. Thêm một ví dụ cho trường hợp lưng chừng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Không: thư có cam kết về tiền nên người viết từ đầu hoặc người duyệt phải xem",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án luyện tập nới quy tắc thành 'người viết từ đầu HOẶC người duyệt phải xem', trong khi thân bài (comparison, feynman 'Người viết từ đầu, AI không soạn') nói thư cam kết tiền là người viết từ đầu. Bài tự nói hai mức khác nhau cho cùng một loại thư.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một quy tắc: hoặc 'người viết từ đầu', hoặc 'AI nháp được nhưng bắt buộc qua người có thẩm quyền' - và sửa feynman/comparison theo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Thư báo tin xấu nhạy cảm, như từ chối hay chấm dứt hợp đồng",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 59 ký tự, ba phương án nhiễu 37-39 ký tự (luật 6); quiz[4] cũng vậy (60 so với ≤40). Thêm nữa quiz[0] lặp lại gần nguyên văn câu mở đầu với cùng ba thư có khuôn làm nhiễu, nên chỉ kiểm lại trí nhớ của câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0] sang một tình huống mới (thư lưng chừng, ví dụ thư báo trễ hàng không kèm bồi thường) và đưa ba phương án nhiễu về cùng khoảng độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Chính sách đã đổi nên AI cập nhật đúng hơn người",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu gần như vô nghĩa: không ai hiểu bài lại chọn rằng AI tự cập nhật chính sách công ty; cùng loại với 'Theo tên công cụ AI mà mỗi người thích dùng' ở quiz[2]. Câu hỏi bốn phương án thành ba (luật 3/4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Người ký nhớ nhầm chính sách; con số 3 ngày trong nháp có lẽ đúng' hoặc 'Prompt thiếu câu dặn AI không được hứa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "AI soạn nháp, người ký gửi cũng đơn giản hơn bạn nghĩ",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'nháp thì nhờ được, chữ ký và trách nhiệm là của người gửi' lặp ở subtitle, whyItMatters, feynman.oneLiner, callout, summary.keyIdea, keyTakeaways[0] và closing; feynman lại nằm trong mục gập. Sáu trường gần như cùng một câu, không trường nào thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở feynman và keyTakeaways; cho closing một góc nhìn mới (vd. vì sao quy tắc có lý do áp dụng được cho thư chưa có trong danh sách).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "khách và sếp nhìn vào tên người ký, không nhìn công cụ",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giản hoá: với khách, công ty gửi thư cũng chịu trách nhiệm về lời hứa của nhân viên (và của chatbot - vụ Moffatt kiện Air Canada năm 2024, hãng bị buộc giữ thông tin sai mà chatbot đưa ra). Bài chỉ nói trách nhiệm cá nhân người ký, không nói giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu: 'với khách, công ty cũng bị ràng buộc bởi thư bạn gửi, nên sai một cam kết là sai thay mặt cả công ty'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Thư cảm ơn khách đã mua hàng theo mẫu có sẵn, gửi tự động",
+      "loai": "bien-tap",
+      "vi_sao": "Phương án ghi 'gửi tự động' nhưng explanation nói nhóm này 'AI soạn nháp rồi người đọc qua trước khi gửi', mâu thuẫn nhỏ với chính quy trình bài dạy.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'gửi tự động' hoặc nói rõ thư mẫu cố định được gửi tự động là ngoại lệ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cong-duyet-khi-nao-bat-buoc-co-nguoi",
+      "noi_dung": "Bài này nói thư cam kết tiền và thư chứa dữ liệu cá nhân của khách thì 'Người viết từ đầu, AI không soạn'; bài 6 cùng chặng lại để AI soạn nháp chính loại thư đó (thư hoàn 30%) rồi cho qua người duyệt đích danh."
+    }
+  ],
+  "diem_manh": "Scenario hoàn tiền quá hạn cho thấy đúng hai bẫy thật (AI tự hứa ngoại lệ, dán dữ liệu khách vào công cụ chưa duyệt) và lối đúng là AI chỉ chỉnh giọng trên bản người đã quyết.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ gần việc văn phòng; nhưng chỉ hai heading dạng nhãn và cùng một ý được nhắc lại ở gần như mọi trường."
+}

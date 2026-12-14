@@ -1,0 +1,178 @@
+{
+  "slug": "doi-chuan-hieu-nang-do-cho-dung",
+  "id": 1102,
+  "unit": "L045-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Trung bình một trăm mili giây nghe rất tốt, và nó hoàn toàn tương thích với việc năm phần trăm người dùng chờ ba giây.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bất khả về số học: độ trễ không âm, nên 5% lượt chờ 3000 ms tự đóng góp ít nhất 0,05 × 3000 = 150 ms vào trung bình; trung bình không thể là 100 ms. Ví dụ trung tâm của bài sai, và lặp lại ở explanation câu mở đầu, quiz[0].explanation và nút chon_luon của scenario. Chính bài tập của bài cho thấy điều ngược lại: 2/20 lượt ~3 giây kéo trung bình lên 376 ms. Bài do-luong-va-phan-vi làm đúng phép tính này (99% × 50 ms + 1% × 15 s ≈ 200 ms).",
+      "nguon": null,
+      "de_xuat": "Đổi số cho khớp: ví dụ 'trung bình 200 mili giây vẫn tương thích với 1% người dùng chờ mười lăm giây', hoặc 'trung bình 250 ms với 5% chờ 3 giây'; sửa đồng thời mọi chỗ lặp.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Trung bình một trăm mili giây nghe rất tốt, và nó tương thích với việc năm phần trăm người dùng chờ ba giây.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng phép tính bất khả như callout: 0,05 × 3000 ms = 150 ms > 100 ms.",
+      "nguon": null,
+      "de_xuat": "Sửa cùng con số với callout.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Trung bình một trăm mili giây tương thích với việc năm phần trăm người dùng chờ ba giây",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải bảo vệ đáp án bằng một ví dụ số học bất khả (trung bình tối thiểu 150 ms).",
+      "nguon": null,
+      "de_xuat": "Sửa con số như callout.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.hoi_duoi.text",
+      "quote": "Nhà cung cấp trả lời: p95 khoảng 3 giây, đo ở tải thấp (số minh hoạ).",
+      "loai": "ky-thuat",
+      "vi_sao": "Dịch vụ được giới thiệu ở nút bat_dau có trung bình 100 ms; p95 khoảng 3 giây nghĩa là ≥ 5% lượt ≥ 3 giây, kéo trung bình lên ≥ 150 ms. Hai con số của cùng một dịch vụ không thể cùng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi trung bình quảng cáo thành ≥ 250 ms hoặc hạ p95/tỷ lệ chậm cho khớp.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Vì nó bị ảnh hưởng bởi các giá trị bất thường nên không phản ánh xu hướng chung",
+      "loai": "quiz",
+      "vi_sao": "Đây cũng là một lý do đúng: bài tập của chính bài cho trung bình 376 ms trong khi 18/20 lượt ở 85–96 ms, tức trung bình không phản ánh lượt điển hình. Người hiểu bài bảo vệ được phương án này; câu mở đầu thành hai đáp án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Vì trung bình luôn thấp hơn trung vị nên làm hệ thống trông nhanh hơn thực tế'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options",
+      "quote": "Vì các kết nối mạng cần vài lượt gọi đầu để thiết lập đường truyền tối ưu",
+      "loai": "quiz",
+      "vi_sao": "Khi đo thời gian phản hồi dịch vụ (chủ đề của bài), thiết lập kết nối TCP/TLS, nhóm kết nối và TCP slow start đúng là làm các lượt đầu chậm hơn và là một lý do làm nóng thật. Lời giải không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu sai thật, hoặc gộp kết nối vào đáp án đúng ('bộ nhớ đệm, kết nối, tối ưu hoá lúc chạy') và đổi nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Đây là phép nhân xác suất chứ không phải hiện tượng kỹ thuật nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số ~40% (1 − 0,95^10) chỉ đúng khi các lượt chậm độc lập và trang phải chờ đủ mọi lượt gọi; bài không nêu hai giả định này ở đâu, còn lời giải phủ nhận luôn phần kỹ thuật (chờ lượt chậm nhất) mà phép tính cần.",
+      "nguon": null,
+      "de_xuat": "Nêu điều kiện trong paragraph sections[3]: 'nếu trang phải chờ đủ mười lượt và lượt chậm xảy ra độc lập'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao nên đo bằng phân vị thay vì trung bình?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có chữ 'phân vị' và không định nghĩa p95/p99, dù quiz, bài tập và kịch bản dùng chúng; chỉ diagram và bài tập ('phần tử thứ 19') ngầm định nghĩa. Bài do-luong-va-phan-vi dạy khái niệm này nhưng bài không nối tới.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong sections[3]: 'p95 là mức mà 95% lượt nhanh hơn — nó cho thấy đúng nhóm mà trung bình gộp mất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Bốn cách làm hỏng một phép đo",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối comparison không có paragraph nối (chuẩn mục 2 luật 1); bài chỉ có hai heading, đều là nhãn.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph nối giữa list và comparison; đổi heading thành mệnh đề, ví dụ 'Trung bình gộp mất đúng nhóm người bỏ đi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Đối chuẩn hiệu năng - đo cho đúng",
+      "loai": "bien-tap",
+      "vi_sao": "'Đối chuẩn' là dịch tự chế của benchmark; từ gốc không xuất hiện ở đâu trong bài, nên người học không nối được với tài liệu và công cụ.",
+      "nguon": null,
+      "de_xuat": "Viết 'Đối chuẩn hiệu năng (benchmark)' ở tiêu đề hoặc lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Phần đuôi của từng dịch vụ trở thành trải nghiệm điển hình của cả trang.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample chép lại gần nguyên văn sections[3]; ví dụ trung bình 100 ms/3 giây lặp ở bốn trường. Không có ví dụ thật nào.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp thật có nguồn (ví dụ bài báo The Tail at Scale) thay cho phép tính lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao nên đo bằng phân vị thay vì trung bình?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise JavaScript nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (ví dụ sort không có hàm so sánh).",
+      "nguon": null,
+      "de_xuat": "Thêm câu: '[2800, 85, 3100].sort() cho gì và vì sao p95 sai theo đó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In p95: 376 ms và 5%, trượt như mong đợi."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: Trung bình 376 ms, p95 2800 ms, 40% — khớp expectedOutput; 1 − 0,95^10 = 0,401."
+    },
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính tay: p=1%, n=20 → 18,2%, khớp 'khoảng một trang trong năm' ở mức xấp xỉ."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Phần lớn con số hiệu năng người ta trích dẫn được đo trong điều kiện không tồn tại. — khẳng định khái quát, cần nguồn hoặc nói rõ là nhận định."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "do-luong-va-phan-vi",
+      "noi_dung": "Bài kia dùng ví dụ trung bình–phần đuôi đúng số học (99% × 50 ms + 1% × 15 s ≈ 200 ms); bài này dùng ví dụ bất khả (trung bình 100 ms với 5% chờ 3 s)."
+    }
+  ],
+  "diem_manh": "Cơ chế phần đuôi nhân lên qua nhiều dịch vụ được dạy bằng công thức, bài tập tính được và biểu đồ kéo thanh trượt khớp đúng công thức.",
+  "giong_van": "Câu gọn và có ý, nhưng ví dụ trung tâm sai số học lặp ở bốn trường, heading là nhãn và thuật ngữ benchmark/percentile không bao giờ được nêu."
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "do-dinh-vi-du-lieu",
+  "id": 147,
+  "unit": "L009-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì độ phức tạp chỉ đúng khi dữ liệu đầu vào đủ lớn",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là 'Vì sao so sánh hai cài đặt bằng độ phức tạp lý thuyết có thể sai?'. Độ phức tạp tiệm cận đúng là chỉ mô tả hành vi khi n đủ lớn, và với n nhỏ một thuật toán bậc cao hơn có thể thắng - đây là một lý do đúng mà người hiểu bài bảo vệ được. Lời giải không bác bỏ nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Vì độ phức tạp đã tính sẵn chi phí truy cập bộ nhớ như mọi phép tính khác', hoặc nêu trong lời giải vì sao lý do tiệm cận không phải điều bài muốn nói.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "bộ xử lý không lấy đúng vài byte ấy mà mang về cả một khối bao quanh nó",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu một tầng. Bài không gọi tên cache line (thường 64 byte), không nói khối được giữ trong cache nhiều tầng, không có con số độ trễ (bảng ở bài 145 đã có), không nói tới bộ nạp trước (prefetcher) - lý do thật khiến duyệt tuần tự gần như miễn phí - và không nói chuỗi phụ thuộc con trỏ (pointer chasing) làm danh sách liên kết chậm kể cả khi nút nằm liền nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau đoạn này: kích thước khối, ~16 số int 4 byte mỗi khối, độ trễ RAM so với cache dẫn từ bài 145, và prefetcher.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].task",
+      "quote": "Giả sử bộ xử lý chỉ nhớ khối vừa lấy.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình đơn giản hoá được nói ra nhưng giới hạn của nó thì không: với bảng 4x8 thật, toàn bộ 32 phần tử nằm gọn trong cache nên duyệt theo cột không tốn thêm lần đi lấy nào. Chênh lệch chỉ xuất hiện khi bảng lớn hơn cache. Người học có thể rút ra rằng mọi bảng nhỏ cũng chậm khi duyệt theo cột.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào task hoặc explanation: cache thật giữ hàng nghìn khối, nên hiệu ứng này chỉ lộ ra khi một hàng (hoặc cả bảng) vượt quá dung lượng cache.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].label",
+      "quote": "Chỉ quan trọng ở đường nóng",
+      "loai": "bien-tap",
+      "vi_sao": "'Đường nóng' là dịch tự chế của hot path, xuất hiện ở callout và keyTakeaways mà không kèm từ gốc. Thuật ngữ chính của bài - data locality, cache line - cũng không xuất hiện bằng tiếng Anh ở đâu.",
+      "nguon": null,
+      "de_xuat": "Viết 'đường nóng (hot path)' lần đầu, và nêu 'độ định vị dữ liệu (data locality)', 'khối (cache line)' ở đoạn cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Hai cách lưu cùng một tập dữ liệu, cùng số phép tính, cùng độ phức tạp - một cách nhanh hơn năm lần.",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật: nó lặp lại gần nguyên câu của lead và whyItMatters ('kết quả đo trông vô lý', 'năm lần'), không có phần mềm, cấu trúc hay con số cụ thể nào.",
+      "nguon": null,
+      "de_xuat": "Đổi sang một trường hợp có thật trong phần mềm thật, ví dụ mảng NumPy lưu theo hàng (C order) duyệt theo cột, hoặc mảng cấu trúc so với cấu trúc mảng trong game engine.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao dữ liệu liền kề được đọc gần như miễn phí?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã (exercise) nhưng không có câu quiz nào đọc mã hoặc dự đoán đầu ra; năm câu đều hỏi khái niệm bằng lời. Thiếu câu kiểu 'đoạn duyệt này lấy bao nhiêu khối'.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu dự đoán: cho hai vòng lặp lồng nhau trên mảng lưu theo hàng, hỏi vòng nào lấy ít khối hơn hoặc dem_khoi in ra gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Có những kết quả đo trông vô lý: hai đoạn mã cùng thuật toán, cùng số phép tính, mà một cái nhanh hơn năm lần.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý ('kết quả đo vô lý', 'cùng thuật toán cùng số phép tính', 'năm lần') lặp ở whyItMatters, lead, realWorldExample, diagram, scenario, feynman.oneLiner. Lead cũng không nối với bảng chi phí ở bài 145 hay câu chuyển của bài 146.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở lead, viết lại realWorldExample thành ví dụ thật, và cho lead mở bằng bậc RAM/cache trong bảng chi phí bài trước.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'theo hang: 8 / theo cot: 8', khác expectedOutput - starter trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 'theo hang: 8\\ntheo cot: 32'. Phải đổi thứ tự hai vòng lặp mới qua; không có sửa vặt nào khác ngoài in cứng số."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập đếm số lần đi lấy khối biến cơ chế trừu tượng thành con số 8 so với 32 mà người học tự thấy.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng cùng một ý lặp lại ở năm trường và thuật ngữ Anh then chốt (cache line, data locality, hot path) vắng mặt."
+}

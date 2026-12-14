@@ -1,0 +1,127 @@
+{
+  "slug": "bang-cot-kieu-du-lieu-va-rang-buoc",
+  "id": 280,
+  "unit": "L024-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Không có hai số hạng nào biểu diễn chính xác được, nên tổng của một nghìn giao dịch sẽ lệch vài đồng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu đầu sai/khó hiểu: rất nhiều số (0,5; 12000) biểu diễn chính xác ở nhị phân; câu có vẻ là tàn dư của một ví dụ 0,1 + 0,2 đã bị cắt. Câu sau sai với tiền VND: số tiền nguyên đồng lưu ở double là chính xác tới 2^53, cộng một nghìn khoản nguyên vẫn đúng tuyệt đối (đã chạy: tổng float bằng tổng số nguyên). Lệch chỉ xuất hiện với phần lẻ (cent, phần trăm, chia). Lời khuyên vẫn đúng nhưng lý do nêu ra sai với bối cảnh người học.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ví dụ thật: 0.1 + 0.2 in ra 0.30000000000000004; nói lệch xảy ra khi có phần lẻ (USD cent, thuế phần trăm, chia đơn giá), và nêu luôn ví dụ chạy được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[1].def",
+      "quote": "Luôn lưu kèm múi giờ. Không có nó thì cùng một dữ liệu đọc ra hai giá trị khác nhau ở hai nơi",
+      "loai": "ky-thuat",
+      "vi_sao": "Mơ hồ và gần như ngược cơ chế: kiểu timestamptz của PostgreSQL không lưu múi giờ mà quy về một thời điểm UTC, và chính nó mới hiển thị ra giá trị đồng hồ khác nhau theo múi giờ phiên; kiểu không múi giờ thì đọc ra cùng một chuỗi ở mọi nơi nhưng không biết là thời điểm nào. Lỗi thật là \"cùng chuỗi, hai thời điểm khác nhau\". Cụm \"lưu kèm múi giờ\" dễ khiến người học lưu chuỗi kèm offset. Cùng khẳng định lặp ở quiz[4].options[0], realWorldExample, keyTakeaways[4].",
+      "nguon": null,
+      "de_xuat": "Viết: lưu thời điểm tuyệt đối (UTC, hoặc kiểu timestamptz), không lưu giờ địa phương trần; nêu ngoại lệ cho lịch hẹn tương lai theo giờ địa phương (lưu kèm tên múi giờ). Sửa quiz[4].options[0] cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Chọn kiểu là một quyết định lâu dài",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài nhấn mạnh kiểu cột nhưng mọi đoạn mã chạy trên SQLite, nơi kiểu khai báo chỉ là \"affinity\": INSERT 'abc' vào cột INTEGER được nhận, typeof trả về text (đã chạy). Không có câu nào báo giới hạn này, nên người học chạy thử sẽ tin INTEGER chặn được chuỗi.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout: SQLite không ép kiểu trừ khi bảng khai báo STRICT; PostgreSQL/MySQL thì ép. Đây cũng là một lý do ràng buộc CHECK quan trọng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].hints[1]",
+      "quote": "Tuổi được phép trống: CHECK (tuoi IS NULL OR tuoi BETWEEN 13 AND 120).",
+      "loai": "ky-thuat",
+      "vi_sao": "Gợi ý ngụ ý phải có \"tuoi IS NULL OR\" thì NULL mới qua, nhưng CHECK chỉ từ chối khi điều kiện là FALSE; NULL BETWEEN 13 AND 120 cho UNKNOWN nên đã qua sẵn (đã chạy: CHECK (tuoi BETWEEN 13 AND 120) nhận NULL). Đây đúng là hệ quả của \"so sánh với NULL cho ra không xác định\" mà bài vừa dạy, và là chỗ đáng dạy, nhưng bài bỏ qua và gợi ý dạy ngược.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong paragraph về NULL: CHECK coi không xác định là qua, nên cột cho phép trống không cần IS NULL OR; giữ vế đó trong lời giải chỉ như cách viết tường minh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "nên phải dùng cú pháp kiểm tra riêng",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế NULL chỉ được nêu: bài không nêu tên IS NULL / IS NOT NULL, không có ví dụ WHERE email = NULL trả về rỗng. quiz[0].explanation lặp lại đúng câu này. Người học chỉ gặp IS NULL ở gợi ý bài tập.",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ hai dòng: WHERE email = NULL trả 0 hàng, WHERE email IS NULL trả đúng hàng trống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Ràng buộc chặn dữ liệu sai ngay ở cửa",
+      "loai": "ma",
+      "vi_sao": "Khối mã không cho thấy đầu ra (chuẩn mục 4.2); caption tả lại mã thay vì nói vì sao. Đầu ra thật (đã chạy) là bốn dòng nhận/chặn với thông báo UNIQUE, CHECK, NOT NULL - chính đầu ra là bài học.",
+      "nguon": null,
+      "de_xuat": "Thêm đầu ra vào caption hoặc chú thích # → cạnh dòng, ví dụ \"dòng hai bị UNIQUE chặn, dòng ba bị CHECK, dòng bốn bị NOT NULL\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Mọi thứ chạy đúng cho tới khi có người dùng ở múi giờ khác, hoặc máy chủ đổi múi giờ, và lúc đó dữ liệu cũ đã sai mà không biết sai bao nhiêu.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần nguyên văn quiz[4].explanation; ý \"mọi đường ghi\" cũng lặp ở whyItMatters, explanation câu mở đầu, comparison, summary.keyIdea, keyTakeaways[0] và feynman.oneLiner.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một ca cụ thể (ví dụ báo cáo doanh thu theo ngày lệch 7 tiếng sau khi đổi máy chủ) thay vì chép lại lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.text",
+      "quote": "tình huống mà kiểm tra trong mã luôn lọt",
+      "loai": "ky-thuat",
+      "vi_sao": "\"luôn lọt\" quá tay: kiểm tra trong mã chỉ lọt khi hai lượt ghi rơi vào khe giữa bước kiểm và bước ghi; quiz[2].explanation tả đúng điều này.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"có thể lọt khi hai lượt ghi rơi vào khe giữa kiểm và ghi\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "SQLite 3.50.4: nhận B01; chặn B01 (UNIQUE constraint failed: sp.ma); chặn V01 (CHECK constraint failed: gia >= 0); chặn None (NOT NULL constraint failed: sp.ma). Khớp ý caption, nhưng bài không ghi đầu ra."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Nhận cả sáu hàng, trượt như mong đợi."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput. Kiểm thêm: bỏ vế tuoi IS NULL OR vẫn cho cùng đầu ra."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lập luận \"ràng buộc chặn ở lớp mọi đường ghi đều đi qua\" và phân biệt CHECK theo bản chất dữ liệu với quy tắc nghiệp vụ là đúng, có \"khi nào\", và bài tập kiểm cả năm ràng buộc qua đầu ra.",
+  "giong_van": "Heading là mệnh đề, câu ngắn và tự nhiên; điểm yếu là ý \"mọi đường ghi\" và đoạn múi giờ lặp lại ở quá nhiều trường."
+}

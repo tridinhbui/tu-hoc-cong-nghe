@@ -1,0 +1,91 @@
+{
+  "unit": "L016-3",
+  "claims": [
+    {
+      "slug": "toc-do-tai-trang",
+      "where": "keyTakeaways[1]; quiz[0].explanation",
+      "quote": "Ảnh thường chiếm quá nửa dung lượng trang, nên đó là chỗ đáng sửa đầu tiên.",
+      "claim": "Ảnh thường chiếm quá nửa dung lượng trang (quiz[0].explanation: 'thường chiếm quá nửa tổng dung lượng').",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://almanac.httparchive.org/en/2025/page-weight", "trich": "The median home page in 2025 was 2.86 MB on desktop and 2.56 MB on mobile."},
+        {"url": "https://almanac.httparchive.org/en/2025/page-weight", "trich": "The median mobile home page used 911 KB of images"}
+      ],
+      "de_xuat": "Đổi thành 'Ảnh thường là phần nặng nhất của trang, khoảng một phần ba dung lượng' (hoặc 'nặng hơn HTML và CSS cộng lại'); sửa cả keyTakeaways[1] và quiz[0].explanation. Phần 'ảnh đứng đầu, đáng sửa trước' vẫn giữ được.",
+      "ghi_chu": "Web Almanac 2025 (Page Weight): ảnh trung vị 911 KB / trang 2.559 KB (mobile) và 1.058 KB / 2.862 KB (desktop), khoảng 36-37%. Tỷ lệ tự tính từ hai trung vị, Almanac không nêu sẵn con số tỷ lệ. Đáp án quiz[0] (ảnh lớn hơn HTML+CSS cộng lại) không bị ảnh hưởng."
+    },
+    {
+      "slug": "toc-do-tai-trang",
+      "where": "sections[7].text; quiz[2].explanation",
+      "quote": "mặc định nhiều trình duyệt giấu chữ đi tối đa vài giây để chờ phông",
+      "claim": "Mặc định nhiều trình duyệt giấu chữ tối đa vài giây để chờ phông tuỳ chỉnh.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.w3.org/TR/css-fonts-4/", "trich": "short block period (3s is recommended in most cases)"},
+        {"url": "https://www.w3.org/TR/css-fonts-4/", "trich": "Many browsers have a default policy similar to that specified by block."},
+        {"url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display", "trich": "The font display strategy is defined by the user agent."}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm 'khoảng 3 giây' nếu muốn cụ thể.",
+      "ghi_chu": "Spec CSS Fonts 4: auto do trình duyệt quyết định, nhiều trình duyệt giống block; block khuyên 3s. Chưa mở được tài liệu riêng của từng hãng (Chrome/Firefox/Safari) để xác nhận chính xác 3s hiện hành vì hết lượt tìm kiếm; MDN chỉ nêu tham số gfx.downloadable_fonts.fallback_delay của Firefox. 'Tối đa vài giây' khớp spec."
+    },
+    {
+      "slug": "bieu-mau-dung-duoc",
+      "where": "quiz[3].options[2] (phương án nhiễu; correct = 1)",
+      "quote": "Đánh dấu những trường không bắt buộc, vì chúng thường ít hơn nên gọn hơn",
+      "claim": "Bài coi việc đánh dấu trường không bắt buộc là cách làm SAI (phương án nhiễu).",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://design-system.service.gov.uk/patterns/question-pages/", "trich": "in most contexts, add ‘(optional)’ to the labels of optional fields"},
+        {"url": "https://design-system.service.gov.uk/patterns/question-pages/", "trich": "Never mark mandatory fields with asterisks."}
+      ],
+      "de_xuat": "Viết lại phương án nhiễu này thành một sai lầm thật (vd. 'Chỉ dùng màu đỏ cho nhãn trường bắt buộc, không cần chữ hay thuộc tính'). Cân nhắc nới đáp án đúng/giải thích: có hai quy ước hợp lệ - đánh dấu trường bắt buộc rõ ràng, hoặc như GOV.UK ghi '(optional)' cho trường không bắt buộc và không dùng dấu sao.",
+      "ghi_chu": "GOV.UK Design System hiện hành khuyên đúng điều phương án nhiễu nói. Người học theo chuẩn GOV.UK sẽ bị chấm sai - vi phạm quy tắc 3/5 của AGENTS.md (phương án nhiễu phải là sai lầm thật). Đáp án đúng (đánh dấu rõ bằng chữ/ký hiệu kèm giải thích + thuộc tính cho máy đọc màn hình) cũng là thực hành chấp nhận được, nên lỗi nằm ở phương án nhiễu chứ không ở khoá."
+    },
+    {
+      "slug": "bieu-mau-dung-duoc",
+      "where": "quiz[4].options[2] (đáp án đúng, correct = 2); sections[7].items[3]; sections[10].nodes.tải-lại.text",
+      "quote": "Vì bắt gõ lại từ đầu là lý do bỏ cuộc phổ biến nhất khi điền biểu mẫu",
+      "claim": "Bắt gõ lại từ đầu là lý do bỏ cuộc phổ biến nhất khi điền biểu mẫu.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://baymard.com/lists/cart-abandonment-rate", "trich": "Too long / complicated checkout process"}
+      ],
+      "de_xuat": "Bỏ chữ 'phổ biến nhất': vd. 'Vì bắt gõ lại từ đầu khiến nhiều người bỏ cuộc giữa chừng'. Sửa đồng bộ ở quiz[4].options[2], sections[7].items[3] và sections[10].nodes.tải-lại.text.",
+      "ghi_chu": "Không tìm được khảo sát nào xếp 'phải gõ lại' đứng đầu. Bảng xếp hạng lý do bỏ giỏ của Baymard đặt chi phí phát sinh (40%) đứng đầu; 'gõ lại/xoá dữ liệu' không có trong danh sách, gần nhất là 'thanh toán dài/phức tạp' (17%) và 'trang lỗi' (17%). Đó là khảo sát thanh toán, không phải biểu mẫu nói chung, nên không đủ để kết luận sai; nhưng so sánh nhất này không có nguồn đỡ, và nó lại là đáp án được chấm. Hết lượt tìm kiếm nên chưa tra được nguồn khác (vd. phân tích biểu mẫu kiểu Zuko)."
+    },
+    {
+      "slug": "dua-trang-len-mang",
+      "where": "quiz[2].options[0] (phương án nhiễu; correct = 1)",
+      "quote": "Vì các dịch vụ lưu trữ sẽ từ chối triển khai khi phát hiện có khoá trong mã nguồn",
+      "claim": "Các dịch vụ lưu trữ sẽ từ chối triển khai khi phát hiện có khoá trong mã nguồn.",
+      "ket_luan": "sai",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.netlify.com/build/environment-variables/secrets-controller/", "trich": "If the scanning process finds secret values, it fails the build"},
+        {"url": "https://docs.netlify.com/build/environment-variables/secrets-controller/", "trich": "Smart detection automatically scans for potential secrets in your repository code and build output."},
+        {"url": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection", "trich": "Stops you from pushing secrets to public repositories on GitHub."}
+      ],
+      "de_xuat": "Giữ làm phương án nhiễu vì khoá đúng (1) là lý do gốc, nhưng thêm vào giải thích một câu: một số dịch vụ có quét (Netlify dừng bản dựng, GitHub chặn đẩy các mẫu khoá đã biết) nhưng chỉ bắt được một phần, không phải lý do để yên tâm. Hoặc đổi phương án thành 'Vì mọi dịch vụ lưu trữ đều tự phát hiện và chặn mọi khoá', để chỗ sai rõ hơn.",
+      "ghi_chu": "Một nửa đúng, nên là phương án nhiễu yếu. Netlify làm dừng bản dựng khi gặp giá trị biến môi trường đánh dấu bí mật, và smart detection có trên các gói Personal, Pro, Enterprise. Push protection cho người dùng bật sẵn và chặn đẩy khoá khớp mẫu lên kho công khai, nhưng đó là chặn ở bước git push chứ không phải ở bước triển khai. Push protection cấp kho thì mặc định tắt. Không có tài liệu nào nói GitHub Pages hay Cloudflare Pages từ chối triển khai. Cách nói gộp 'các dịch vụ' là sai."
+    },
+    {
+      "slug": "dua-trang-len-mang",
+      "where": "sections[5].items[1]",
+      "quote": "Nối kho đó với một dịch vụ lưu trữ trang tĩnh, phần lớn có gói miễn phí đủ dùng.",
+      "claim": "Phần lớn dịch vụ lưu trữ trang tĩnh (GitHub Pages, Netlify, Cloudflare Pages) có gói miễn phí đủ dùng ở 2026-11.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.netlify.com/pricing/", "trich": "Free — $0 forever"},
+        {"url": "https://developers.cloudflare.com/pages/platform/limits/", "trich": "Cloudflare Pages sites can contain up to 20,000 files on the Free plan."},
+        {"url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits", "trich": "GitHub Pages sites have a soft bandwidth limit of 100 GB per month."}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Netlify: gói Free 300 credit/tháng (băng thông tính 20 credit/GB, tức khoảng 15 GB). Cloudflare Pages: Free có 500 bản dựng/tháng, 20.000 tệp, 100 dự án, và trang giới hạn không ghi Pages bị khai tử. GitHub Pages: 1 GB, 100 GB băng thông mềm/tháng. Trang GitHub đã mở không nói rõ Pages có cho kho công khai ở gói GitHub Free hay không, nhưng các giới hạn được công bố cho thấy dịch vụ vẫn chạy."
+    }
+  ]
+}

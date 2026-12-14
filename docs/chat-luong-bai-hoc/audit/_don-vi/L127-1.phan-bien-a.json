@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "doc-kich-ban-ai-viet-truoc-khi-bam-chay",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tài liệu chính thức xác nhận onEdit chạy khi người dùng đổi giá trị một ô, tức một lần cho mỗi lần sửa được xác nhận, và thao tác ghi của chính kịch bản (Range.setValue) không kích trigger. Câu 'một thao tác gõ có thể kích nhiều lần chạy' vì vậy mô tả sai cơ chế, và cái sai này dạy cho người học một mô hình sai. Tuy vậy đáp án được chọn vẫn đúng tinh thần: kịch bản chạy ở mọi lần sửa nên có thể chạy rất nhiều lần, và hệ quả 'thư bị lặp' vẫn có thật. Đọc rộng lượng thì 'kể cả khi bạn chỉ sửa một ô' có thể hiểu là 'mỗi lần sửa dù chỉ một ô cũng kích một lần chạy'. Ngoài ra vẫn có trường hợp một lần sửa kích nhiều lần chạy thật (cùng lúc có onEdit đơn giản và trigger cài đặt, hoặc trigger bị tạo trùng), nhưng bài không nói tới. Đáp án không bị chấm sai, nên lỗi nằm ở phần giải thích. Mức High là quá nặng; Medium hợp lý hơn.",
+    "bang_chung": "https://developers.google.com/apps-script/guides/triggers : \"onEdit(e) runs when a user changes a value in a spreadsheet.\" và \"calling Range.setValue() to edit a cell does not cause the spreadsheet's onEdit trigger to run\""
+  },
+  {
+    "slug": "cap-quyen-cho-kich-ban-va-nhung-quyen-nen-tu-choi",
+    "where": "quiz[2].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc 'không thực hiện được' không đứng vững. Apps Script uỷ quyền theo từng kịch bản (tài liệu nói phạm vi quyền được xác định từ mã của chính kịch bản), và bản sao của bảng mang theo một dự án kịch bản riêng. Vì vậy cấp quyền trong bản sao để thử không phải là cấp quyền cho kịch bản trên bảng thật. Hiểu 'cấp quyền' là cấp cho bảng thật thì trình tự đối chiếu quyền, thử trên bản sao, rồi mới cấp cho bảng thật là trình tự làm được và hợp lý. Phương án nhiễu 'Ngay lần đầu, để kịch bản chạy thử và biết nó cần quyền gì' không 'gần đúng': muốn biết kịch bản cần quyền gì thì chỉ cần đọc hộp thoại hiện ra lúc chạy, không cần bấm cấp. Cấp ngay lần đầu cũng chính là nhánh bad_ok mà kịch huống của bài bác bỏ. Có một điểm thật nhưng nhỏ: thứ tự chữ trong flow ('Cấp rồi thử trên bản sao') ngược với đáp án. Nên sửa câu chữ cho thống nhất, nhưng người học theo flow vẫn chọn đúng đáp án, vì ba phương án còn lại đều sai rõ ràng.",
+    "bang_chung": "https://developers.google.com/apps-script/guides/services/authorization : \"If a script needs authorization, an authorization dialog appears when it is run.\" Bài, section 7, nút s1 dẫn tới bad_ok khi 'Bấm đồng ý cho nhanh'; flow bước 5: 'Cấp rồi thử trên bản sao'."
+  }
+]

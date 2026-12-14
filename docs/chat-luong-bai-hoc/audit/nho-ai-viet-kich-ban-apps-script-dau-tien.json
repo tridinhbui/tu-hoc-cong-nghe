@@ -1,0 +1,117 @@
+{
+  "slug": "nho-ai-viet-kich-ban-apps-script-dau-tien",
+  "id": 2450,
+  "unit": "L127-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "tức là ngôn ngữ nhỏ dùng để viết kịch bản cho Google Sheets",
+      "loai": "ky-thuat",
+      "vi_sao": "Apps Script không phải một ngôn ngữ riêng: nó là nền tảng chạy JavaScript (runtime V8) của Google, và dùng cho cả Docs, Forms, Gmail, Drive chứ không chỉ Sheets. Người học tưởng phải học một \"ngôn ngữ nhỏ\" riêng và không biết tìm tài liệu JavaScript.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Apps Script là JavaScript chạy trên máy chủ Google, gắn được vào Sheets, Docs, Forms.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "khi có dòng mới thì ghi ngày nhận vào cột G",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy phải nói \"sự kiện nào kích hoạt\" nhưng không phân biệt dòng đến từ biểu mẫu (cần trình kích hoạt \"khi gửi biểu mẫu\", loại phải cài đặt) với dòng gõ tay (onEdit). onEdit không chạy khi biểu mẫu ghi dòng hay khi mã ghi dòng, nên người học mô tả \"khi có dòng mới\" có thể nhận kịch bản không bao giờ chạy. Bài workflow-dau-tien-bieu-mau-bang-tinh-email có nêu trình kích hoạt \"khi gửi biểu mẫu\".",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph: dòng từ biểu mẫu thì nói rõ \"khi có người gửi biểu mẫu\"; AI sẽ dùng trình kích hoạt khi gửi biểu mẫu, không phải khi sửa ô.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Kịch bản: khi có dòng mới từ biểu mẫu, đọc số dòng vừa thêm, ghi ngày hôm nay vào cột G của dòng đó.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy đọc kịch bản \"ở mức ý định\" nhưng không có một dòng Apps Script nào trong cả bài: kết quả aiLab là văn xuôi, không có khối code. Người học chưa từng thấy kịch bản thật trông ra sao, nên bước \"đọc và đối chiếu\" không được luyện.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code ngắn (6-8 dòng, language javascript, không runnable) cho kịch bản ghi ngày, kèm caption chỉ ra dòng đọc, dòng ghi; đặt sau khối aiLab để không dịch chỉ số khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Mô tả việc, không mô tả code",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; các khối flow, aiLab, comparison, callout, list đứng nối nhau không có mệnh đề dẫn lập luận. Đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison (vd. \"Chỗ trống trong yêu cầu là chỗ AI tự thêm việc\") và trước callout (\"Đọc để trả lời ba câu, không để chấm cú pháp\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết bốn câu: cột, sự kiện, việc làm, điều cấm.",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn câu (cột, sự kiện, việc, cấm) lặp ở paragraph, flow, list, summary.formula, summary.action, keyTakeaways[0], application.message; list cuối chép lại flow, rồi đứng liền closing (hai khối liệt kê không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc thay list bằng một paragraph nói hệ quả (vì sao thử trên bản sao là bước không bỏ được); viết lại summary.action thành một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì kịch bản có giải thích sẽ tự chạy nhanh hơn kịch bản không giải thích",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu của câu này (\"chạy nhanh hơn\", \"bảng tính chỉ chấp nhận mã khi có chú thích\") không phải sai lầm người học thật sự mắc, nên bị loại ngay; câu chỉ còn hai lựa chọn. Tương tự quiz[1].options[0] \"Chỉ xem dòng đầu tiên\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật: \"Vì có giải thích thì không cần thử trên bản sao nữa\", \"Vì AI sẽ tự sửa mã cho khớp với lời giải thích\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_short.text",
+      "quote": "cột G của bạn thực ra đang chứa số điện thoại. Mười dòng số điện thoại bị ghi đè",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với chính bài: aiLab đặt cột G là \"ngày nhận (đang trống)\". Hơn nữa kịch bản ghi cho dòng mới chỉ chạm ô G của dòng mới, nên \"mười dòng bị ghi đè\" chỉ xảy ra sau mười lần gửi — tình huống cần nói rõ thế.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Bạn nhớ nhầm: cột G thật ra là số điện thoại, cột ngày nhận là H. Mỗi đăng ký mới đều mất số điện thoại.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "khi có dòng mới thì ghi ngày nhận vào cột G",
+      "loai": "su-pham",
+      "vi_sao": "Bảng nhận từ biểu mẫu đã có cột A \"thời gian\" do biểu mẫu tự ghi, nên việc ghi ngày nhận vào G gần như trùng cột A; ví dụ xuyên suốt bài là việc gần như không cần tự động hoá.",
+      "nguon": null,
+      "de_xuat": "Đổi việc mẫu thành việc thật sự không có sẵn: ghi \"Chưa xử lý\" vào cột trạng thái, hoặc ghi tên người phụ trách theo lớp.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong câu hỏi; đã kiểm JSON hợp lệ bằng python3 -m json.tool."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh người trực cổng và aiLab ba phần cho thấy rõ chỗ trống trong yêu cầu thành việc AI tự thêm.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng chỉ một heading và ý \"bốn câu\" lặp ở bảy trường nên đọc như danh sách kiểm hơn là lập luận."
+}

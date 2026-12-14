@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "gop-nhom-va-ham-tong-hop",
+    "where": "sections[7].right.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: sau LEFT JOIN tháng rỗng vẫn có một hàng NULL, nên COUNT(*) ra 1 và SUM ra NULL (không phải 0), trái với mục tiêu 'hiện cột bằng không' mà chính ô bên trái nêu. Câu chữa không sai mà thiếu: không dặn đếm theo cột của bảng phải hay COALESCE. Hạ xuống Medium vì sections[5] đã dạy COUNT(*) đếm hàng còn COUNT(cột) bỏ NULL, người học cẩn thận có thể tự nối lại; nhưng bài không tự nối, và sections[10] còn dùng COUNT(*) làm ví dụ chính.",
+    "bang_chung": "sqlite3 (python3): thang(1,2,3) LEFT JOIN don, tháng 2 không có đơn -> (2, COUNT(*)=1, COUNT(don.tien)=0, SUM=None, COUNT(don.id)=0, COALESCE(SUM,0)=0)."
+  },
+  {
+    "slug": "giao-dich-co-so-du-lieu",
+    "where": "sections[12].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tài liệu MySQL nói phải giữ thứ tự nhất quán cho cả bảng lẫn các nhóm hàng trong cùng một bảng; bài chỉ nói 'các bảng'. Với chuyển tiền, vốn là chủ đề của cả bài (bài tập có chuyen(1,2) và chuyen(2,1)), bế tắc nằm ở các hàng của một bảng tk, nên quy tắc như bài viết không ngăn được nó. Câu này không sai, nhưng thiếu đúng trường hợp hay gặp nhất, và bị lặp ở quiz[3].explanation và keyTakeaways[4]. Ghi chú: bài không có ví dụ A->B và B->A chạy đồng thời như lời buộc nói. Bài tập chỉ chạy hai lượt nối tiếp nhau, nên mức High là quá tay.",
+    "bang_chung": "https://dev.mysql.com/doc/refman/8.0/en/innodb-deadlocks-handling.html : 'multiple tables ... or different sets of rows in the same table, do those operations in a consistent order'"
+  },
+  {
+    "slug": "giao-dich-co-so-du-lieu",
+    "where": "sections[13].solution",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã chạy: lấy starter, chỉ thêm một SELECT kiểm tra tài khoản đích trước khi trừ tiền, không có BEGIN, COMMIT hay ROLLBACK, vẫn in đúng y expectedOutput. Lượt 3 hỏng CHECK ngay ở bước trừ nên không còn gì dở dang. Vậy đầu ra không phụ thuộc vào việc có dùng giao dịch, trái quy tắc 2 về bài tập trong AGENTS.md. Cách 'kiểm trước rồi làm' này lại không chống được trường hợp chương trình chết giữa hai bước, mà đó là lý do bài dạy giao dịch. Chọn Medium: lời giải mẫu vẫn đúng, chỉ là trình chấm để lọt một lời giải sai về khái niệm.",
+    "bang_chung": "python3 -I t3.py (starter + 'if db.execute(\"SELECT 1 FROM tk WHERE id = ?\", (den,)).fetchone() is None: raise ValueError(...)') -> ok / hủy: không có tài khoản đích / hủy: CHECK constraint failed: so_du >= 0 / [(1, 300), (2, 300)]; so với expectedOutput: True"
+  },
+  {
+    "slug": "truy-van-cham-va-ke-hoach-thuc-thi",
+    "where": "practicePrompt.options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án 0 rõ ràng là đáp án tốt nhất. Thời gian tăng theo số lượt khứ hồi (200 lượt), và sections[4] nói rõ các cách chỉ hạ hằng số thì không giải quyết được vì số truy vấn vẫn tăng theo dữ liệu. Đặt máy gần nhau là đúng kiểu hạ hằng số đó, còn sections[12] dặn đừng sửa hạ tầng trước khi biết nguyên nhân. Thêm nữa, 2,8 giây chia cho 200 lượt là khoảng 14 ms mỗi lượt, mà phần này có thể là chi phí của ORM hay ứng dụng chứ không chắc là mạng. Chỗ yếu duy nhất là câu 'chi phí đi lại giữa hai bên' trong lời giải dễ khiến người đọc nghĩ tới mạng. Đây là câu luyện tập không chấm điểm.",
+    "bang_chung": "Phép tính: 200 × 1 ms = 0,2 s; 3 s − 0,2 s = 2,8 s / 200 lượt ≈ 14 ms/lượt. Giảm độ trễ vẫn để chi phí tăng tuyến tính theo N, còn JOIN đưa về 1 lượt (sections[10]: (1+x)·t so với 2t)."
+  }
+]

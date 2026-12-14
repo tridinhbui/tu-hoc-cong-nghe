@@ -1,0 +1,97 @@
+{
+  "slug": "phong-kham-to-roi-huong-dan-chuan-bi-truoc-kham",
+  "id": 2185,
+  "unit": "L100-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].steps",
+      "quote": "Lấy danh sách chính thức",
+      "loai": "bien-tap",
+      "vi_sao": "Flow năm bước lặp gần nguyên văn list năm bước ở sections[4] (xin danh sách → dán, dặn chỉ dùng → dàn một trang có ô tích → đối chiếu, gạch dòng lạ → gửi duyệt), và cùng quy trình còn lặp ở diagram, comparison.left, summary.formula, application.message. Người học đọc cùng một quy trình ba lần liền trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Bỏ list và để flow mang quy trình (detail đã đủ), dùng chỗ trống cho một paragraph giải thích vì sao AI thêm mục \"thường gặp\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Cách làm dễ hỏng",
+      "loai": "su-pham",
+      "vi_sao": "list (sections[4]) và comparison (sections[5]) là hai khối liệt kê đứng liền nhau không có paragraph nối, vi phạm luật hình dạng 1 của chuẩn.",
+      "nguon": null,
+      "de_xuat": "Chèn một câu nối nói vì sao cách \"dễ hỏng\" lại hấp dẫn (tờ AI viết nhìn đẹp và đầy đủ hơn), hoặc gộp như đề xuất ở finding trên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì tờ in ra cần có chữ ký mới đủ dài một trang giấy",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, bị loại ngay (AGENTS.md luật 4 về tinh thần, dù không khớp mẫu regex). Cùng câu, \"Vì AI luôn viết sai chính tả tiếng Việt\" cũng là nhiễu khó bảo vệ; quiz[4] có thêm hai nhiễu yếu tương tự (\"Chữ nhỏ để dồn được...\", \"Nhiều thuật ngữ hành chính...\"). Hai câu quiz thành câu hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Vì người duyệt cần sửa giọng văn cho thân thiện hơn\" hoặc \"Vì tờ có logo phòng khám nên phải có người ký\"; ở quiz[4] dùng nhiễu như \"Viết đủ câu giải thích vì sao cần từng giấy tờ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một tờ dặn trước cầm về nhà xử lý được phần lớn chuyện này, nhưng chỉ khi nội dung trên đó đúng với phòng khám của bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn văn duy nhất của thân bài nêu vấn đề nhưng không giải thích cơ chế cốt lõi: vì sao AI tự thêm giấy tờ \"thường gặp\" (nó sinh nội dung hợp lý theo các phòng khám nói chung). Cơ chế chỉ nằm trong explanation của câu mở đầu; feynman (khối giải thích duy nhất) nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading: AI không biết quy định riêng nên lấp bằng điều phổ biến; dặn \"chỉ dùng đúng các mục\" chặn đúng chỗ đó, và đếm số dòng là cách soát nhanh nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Người bệnh hay quên thẻ hoặc giấy chuyển tuyến",
+      "loai": "thoi-diem",
+      "vi_sao": "Thuật ngữ và thủ tục khám BHYT đã thay đổi gần đây (dùng căn cước/VNeID thay thẻ, quy định chuyển cơ sở khám chữa bệnh theo luật sửa đổi). Bài không dạy quy định nên không sai, nhưng \"thẻ\" và \"giấy chuyển tuyến\" có thể không còn là cách gọi hiện hành.",
+      "nguon": null,
+      "de_xuat": "Tra cách gọi hiện hành; nếu đã đổi, dùng từ trung tính như \"giấy tờ bảo hiểm\" hoặc \"giấy chuyển viện\" kèm câu \"tuỳ quy định phòng khám\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Chữ nhỏ để dồn được nhiều chú ý vào một trang",
+      "loai": "bien-tap",
+      "vi_sao": "\"nhiều chú ý\" có vẻ là lỗi gõ của \"nhiều ghi chú\"; câu hiện tại không có nghĩa rõ.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Chữ nhỏ để dồn được nhiều ghi chú vào một trang\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s3.text",
+      "quote": "Quản lý duyệt và nhờ bạn thêm số điện thoại quầy. Bạn thêm đúng số quản lý đưa, không tự tra.",
+      "loai": "su-pham",
+      "vi_sao": "Sau khi thêm số điện thoại, tờ được in ngay mà không qua duyệt lại, trái với quy tắc chính của bài là mọi thay đổi phải được người có chuyên môn xem trước khi in.",
+      "nguon": null,
+      "de_xuat": "Để nhánh good có bước gửi lại bản đã thêm số cho quản lý xem nhanh trước khi in 50 bản.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code, exercise hay mã trong câu hỏi; không có gì để chạy. Đã đối chiếu scenario (5 mục, AI trả 6 dòng) với practicePrompt: nhất quán."}
+  ],
+  "cau_can_tra_nguon": [
+    "Người bệnh hay quên thẻ hoặc giấy chuyển tuyến — \"thẻ BHYT\" và \"giấy chuyển tuyến\" có còn là tên gọi/thủ tục hiện hành ở 2026-11 sau các thay đổi về căn cước điện tử và luật BHYT sửa đổi không"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Nguyên tắc \"phòng khám quyết định danh sách, AI chỉ trình bày\" được giữ nhất quán từ câu mở đầu, quiz, practicePrompt tới scenario, với một phép soát cụ thể dễ làm (5 mục đưa vào, 6 dòng trả về).",
+  "giong_van": "Câu ngắn, giọng hướng dẫn thân thiện, tiếng Việt tự nhiên; nhưng thân bài chỉ có một đoạn văn và cùng một quy trình năm bước được kể lại ba lần (list, flow, comparison)."
+}

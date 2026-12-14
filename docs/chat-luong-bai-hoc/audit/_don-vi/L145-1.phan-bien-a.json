@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "bang-tong-hop-pivot-tra-loi-cau-doanh-thu-theo-thang-theo-nhom",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'chỉ cần dán thêm dòng mới và bấm làm mới' mâu thuẫn với chính bài: callout sections[10] nói 'vùng chọn dừng sớm hơn dữ liệu nên thiếu dòng', scenario bad1 thiếu '200 dòng cuối tháng 6'. Bài sau cũng viết 'khi bạn dán thêm dòng mới vào cuối bảng, vùng dữ liệu ... đôi khi vẫn dừng ở dòng cũ'. Nguồn pivot dựng từ một vùng cố định không tự nới khi dán dòng bên dưới, trừ khi nguồn là Table hoặc cột mở; tình huống không nói điều kiện đó. Lời buộc đúng, chỉ phần 'bài sau nói ngược lại' là quá tay: bài sau nói 'đôi khi', tức cùng chiều với lời buộc chứ không ngược. Hạ xuống Medium vì đây là câu trong ví dụ minh hoạ, còn thân bài, quiz[4] và scenario vẫn dạy đúng phép kiểm tổng bắt được lỗi này. Callout nằm ở sections[10], không phải [9].",
+    "bang_chung": "Đọc trong bài: sections[1] feynman 'Thêm dòng mới rồi làm mới bảng'; sections[10] 'vùng chọn dừng sớm hơn dữ liệu nên thiếu dòng'; scenario bad1 'bảng thiếu 200 dòng cuối tháng 6'. Bài pivot-dem-... sections[3]: 'vùng dữ liệu của bảng tổng hợp đôi khi vẫn dừng ở dòng cũ'. Không tra được tài liệu Microsoft vì hết lượt tìm kiếm web."
+  },
+  {
+    "slug": "pivot-dem-tren-du-lieu-thieu-o-trong-dem-thieu-dong",
+    "where": "keyTakeaways[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu này viết như một quy luật chung, nhưng chính bài lại nói khác: realWorldExample viết 'xếp chúng vào một hàng trống hoặc bỏ đi tuỳ cách dựng', quiz[1].explanation viết 'đơn hoặc bị loại, hoặc nằm ở hàng không tên'. Mâu thuẫn trong bài là chứng minh được. Theo hiểu biết của tôi (chưa có nguồn chính thống trong lần chạy này), Excel mặc định hiện ô trống ở trường hàng thành mục '(blank)' và vẫn tính vào tổng chung. Pandas thì đúng như câu takeaway: pivot_table bỏ các khoá NaN. Con số 4.820 cũng có thể sinh ra nếu giá trị là 'đếm' chính cột đang trống (cơ chế ở quiz[3]). Như vậy câu này chỉ đúng với một số công cụ hoặc một số cách dựng. Chọn Medium thay vì High vì cách xử lý bài dạy (so tổng với số dòng nguồn, điền 'Chưa rõ') vẫn đúng và vẫn có ích ở mọi công cụ. Cái sai là cơ chế, nên có thể khiến người học chẩn đoán sai, chứ không dẫn tới hành động có hại.",
+    "bang_chung": "Chạy p.py (pandas 3.0.1), 5.000 dòng, 180 ô KhuVuc trống: pivot_table count MaDon theo KhuVuc ra tổng 4820; groupby dropna=False ra 5000; count của cột KhuVuc ra 4820. Trong bài: realWorldExample 'xếp chúng vào một hàng trống hoặc bỏ đi tuỳ cách dựng'."
+  },
+  {
+    "slug": "pivot-dem-tren-du-lieu-thieu-o-trong-dem-thieu-dong",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng gốc với keyTakeaways[0]. Lời giải câu mở đầu khẳng định dứt khoát rằng dòng có ô trống 'biến mất khỏi bảng mà không báo gì', trái với chính realWorldExample và quiz[1] của bài (hàng trống hoặc hàng không tên). Với Excel mặc định, các dòng đó hiện ở mục trống chứ không biến mất (theo hiểu biết, không có trích dẫn). Đáp án đúng của câu mở đầu ('dòng trống ở cột dùng để gom') vẫn là một nghi ngờ hợp lý, nên mức độ không cao hơn Medium. Khi sửa nên sửa chung với keyTakeaways[0].",
+    "bang_chung": "explanation: 'ô trống ở cột nhóm hay cột ngày, làm dòng đó biến mất khỏi bảng mà không báo gì'. quiz[1].explanation: 'đơn hoặc bị loại, hoặc nằm ở hàng không tên'. Đầu ra pandas như ở mục trên."
+  },
+  {
+    "slug": "pivot-dem-tren-du-lieu-thieu-o-trong-dem-thieu-dong",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài (sections) không dạy phép 'đếm' của trường giá trị và không phân biệt đếm theo cột với đếm dòng. Ý này chỉ có trong quiz[3].explanation. Câu hỏi diễn đạt hơi lủng củng nhưng vẫn hiểu được, và đáp án khoá ('Số dòng có giá trị ở cột đó, nên ô trống không được tính') đúng về kỹ thuật. Học viên vẫn có thể suy ra từ chủ đề ô trống của bài. Đây là khoảng trống sư phạm và lỗi diễn đạt, không phải lỗi nội dung, nên High là thổi phồng.",
+    "bang_chung": "Đã đọc toàn bộ 9 sections: không khối nào nhắc tới 'đếm' của trường giá trị. Đếm theo cột bỏ qua ô trống: df.KhuVuc.count() = 4820 trên 5000 dòng."
+  },
+  {
+    "slug": "gop-12-bang-thang-thanh-mot-bang-de-tong-hop",
+    "where": "quiz[3].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đọc tự nhiên '50 dòng ghi chú cuối mỗi tab' là 50 dòng cho mỗi tab, với 3 tab thành 2.800 + 150 = 2.950, không phải 2.850. Chỉ ra 2.850 nếu hiểu 50 là tổng của cả ba tab, cách đọc khá gượng. Phép tính trong phương án nhiễu không ra con số đứng cạnh nó, trái quy tắc 3. Đáp án khoá (2.800) vẫn đúng và đây là phương án sai, nên không ai bị chấm sai. Mức Low.",
+    "bang_chung": "bc: 800+950+1050 = 2800; 2800+50*3 = 2950; 2800+50 = 2850."
+  }
+]

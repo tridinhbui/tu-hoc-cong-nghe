@@ -1,0 +1,98 @@
+{
+  "slug": "nhom-nho-bao-cao-thong-ke-khi-mot-o-chi-co-hai-nguoi",
+  "id": 2712,
+  "unit": "L153-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 2},
+  "total": 55,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].series[0].expr",
+      "quote": "min(100, 100 * known / x)",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình của biểu đồ mâu thuẫn với cơ chế chính của bài: với ô 2 người và người đoán biết 1 người (giá trị mặc định), biểu đồ cho 50%, trong khi paragraph, feynman, quiz[1] và aiLab đều dạy rằng khi đó người kia bị tính ra chính xác (100%). Đúng ra khả năng nhận ra chắc chắn khi x - known <= 1 và không suy ra từng người khi còn >= 2 người chưa biết; công thức tỉ lệ k/x vẽ sai hình dạng chứ không chỉ sai con số, nên dòng \"số liệu minh hoạ\" không đủ che.",
+      "nguon": null,
+      "de_xuat": "Đổi trục hoặc biểu thức: vẽ \"số người chưa biết trong ô = x - known\" và đánh dấu vùng lộ chắc chắn khi bằng 1; hoặc thay chart bằng flow minh hoạ phép tính 2 × trung bình - lương của mình.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một ô có 2 người thì mỗi người tính được người kia.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu; phép tính (trung bình × cỡ nhóm = tổng, trừ phần đã biết) chỉ có trong quiz[1].explanation, và không tổng quát hoá thành \"biết n-1 người thì ra người cuối\". Phép trừ dòng tổng cũng không nói điều kiện: bỏ nhiều ô thì phép trừ chỉ ra tổng của các ô bị bỏ, trừ khi chỉ bỏ một ô trên một hàng/cột (cần ẩn thêm ô phụ).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn tính bằng số (vd. ô Kế toán - quản lý 41 triệu × 2 - 38 = 44) và một câu về ẩn ô phụ khi mỗi hàng chỉ có một ô bị bỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Bảng này có tiêu đề đủ chuyên nghiệp chưa?",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu (tiêu đề, số thập phân, màu sắc) và các nhiễu \"Phần mềm bảng tính tự động lưu lại tên người\", \"Con số trung bình luôn chứa thêm cả thuế và phí\" ở quiz[0], \"Dòng tổng cộng chỉ để in, không ai đọc\" ở quiz[3] là nhiễu vô nghĩa, bị loại ngay (AGENTS.md luật 3/4); quiz gần như chỉ kiểm tra nhận biết.",
+      "nguon": null,
+      "de_xuat": "Nhiễu thật: \"Có ô nào có trung bình khác hẳn các ô khác không?\", \"Làm tròn đủ chưa?\", \"Đã đổi tên phòng thành mã chưa?\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Lương của người còn lại, bằng cách lấy hai lần trung bình trừ lương của mình",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài hơn hẳn ba nhiễu và là phương án duy nhất mang cơ chế - mẹo \"chọn câu dài nhất\" (AGENTS.md luật 1, 6).",
+      "nguon": null,
+      "de_xuat": "Rút đáp án còn \"Lương của người còn lại\" (cơ chế để ở explanation) hoặc kéo dài một nhiễu bằng phép tính sai, vd. \"Lương người kia bằng đúng trung bình, vì hai người bằng nhau\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items",
+      "quote": "Bước 1: thêm cột 'số người' cho từng ô của bảng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; quy trình bốn bước nằm trong list không có heading hay đoạn nối, và lặp lại diagram; sau chart là list rồi callout, không có mạch lập luận đọc được từ heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng phần (\"Trung bình của hai người vẫn là lương của hai người\", \"Bỏ ô chưa đủ: dòng tổng tính ngược lại được\") và chuyển bước thành flow có detail.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Trung bình của một người chính là số của người đó",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này xuất hiện gần nguyên văn ở explanation, quiz[0], keyTakeaways[0] và aiLab; closing chép lại summary.action (\"Đếm người mỗi ô...\") thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và một takeaway sao cho thêm ý mới (vd. ô lớn mà mọi người cùng mức lương cũng lộ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Phòng Pháp chế chỉ có một người ở cấp quản lý.",
+      "loai": "bien-tap",
+      "vi_sao": "Lead, câu mở đầu và scenario gọi ô này là \"chuyên viên cao cấp\", realWorldExample gọi \"cấp quản lý\" - cùng một ví dụ, hai chức danh; scenario.good còn có lỗi lặp \"đã thử trừ thử\".",
+      "nguon": null,
+      "de_xuat": "Thống nhất một chức danh; sửa \"đã thử trừ thử\" thành \"đã thử trừ\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[4].series[0].expr", "ket_qua": "chi-doc", "ghi_chu": "Tính lại biểu thức bằng python: known=1 cho 100, 50, 33.3, 25, 20... tại x=1..5; known=1, x=2 ra 50% trái với bài nói 100%."},
+    {"where": "sections[8].segments", "ket_qua": "khop", "ghi_chu": "18 + 1 + 16 + 2 + 8 = 45, khớp \"công ty 45 người\"."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "an-danh-that-va-an-danh-gia-thay-ten-bang-so-co-du-khong", "noi_dung": "Bài trước khuyên gửi lương trung bình theo phòng như cách ẩn danh tốt nhất mà không nêu cỡ ô; bài này chỉ ra chính loại ô đó làm lộ lương khi phòng có 1-2 người."}
+  ],
+  "diem_manh": "Bài bắt được hai bẫy thật của báo cáo tổng hợp - ô một hai người và phép trừ ngược từ dòng tổng - bằng ví dụ bảng lương gần với việc người đi làm thường gửi.",
+  "giong_van": "Câu ngắn, rõ, ví dụ lớp học hai bạn nam dễ nhớ; nhưng chỉ một heading và nhiều câu lặp giữa các trường làm bài mỏng về lập luận."
+}

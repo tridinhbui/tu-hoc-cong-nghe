@@ -1,0 +1,21 @@
+{
+  "unit": "L013-2",
+  "claims": [
+    {
+      "slug": "bao-dam-giao-nhan-ba-muc",
+      "where": "explanation",
+      "quote": "Ít nhất một lần là mức mặc định và thực tế của gần như mọi hệ thống hàng đợi, vì nó là hệ quả trực tiếp của cơ chế xác nhận.",
+      "claim": "Ít nhất một lần là mức mặc định và thực tế của gần như mọi hệ thống hàng đợi",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/standard-queues-at-least-once-delivery.html", "trich": "Design your applications to be idempotent"},
+        {"url": "https://www.rabbitmq.com/docs/confirms", "trich": "any delivery (message) that was not acked is automatically requeued"},
+        {"url": "https://docs.confluent.io/platform/current/installation/configuration/producer-configs.html", "trich": "enable.idempotence Default: true; acks Default: all"},
+        {"url": "https://docs.confluent.io/platform/current/installation/configuration/consumer-configs.html", "trich": "consumer's offset will be periodically committed in the background (enable.auto.commit default true)"}
+      ],
+      "de_xuat": "Giữ nguyên. Tuỳ chọn: thêm một câu rằng Kafka hiện bật enable.idempotence=true và acks=all mặc định ở nhà sản xuất, nhưng việc đó chỉ chống ghi trùng vào log (trong phạm vi Kafka), không biến cả đường ống thành đúng một lần - khớp với ý 'chỉ đúng trong phạm vi hệ thống của họ' bài đã viết.",
+      "ghi_chu": "SQS standard (tài liệu AWS) và RabbitMQ với xác nhận thủ công đều mô tả hành vi giao lại = ít nhất một lần. Kafka: nhà sản xuất mặc định enable.idempotence=true, acks=all (Confluent docs); người tiêu thụ mặc định enable.auto.commit=true - tự commit offset định kỳ, nên ngữ nghĩa thực tế phụ thuộc thời điểm xử lý so với commit (xử lý đồng bộ trong vòng poll thì vẫn là ít nhất một lần; xử lý bất đồng bộ có thể thành nhiều nhất một lần). RabbitMQ chế độ autoAck thì là nhiều nhất một lần, nhưng tài liệu gọi nó là 'unsafe'. Vì vậy 'mặc định và thực tế của gần như mọi hệ thống' vẫn đứng được ở mức khái quát. Lưu ý phụ: quiz[0].options[3] ('Vì đó là mức mặc định trong cấu hình của hầu hết sản phẩm hàng đợi') là phương án sai về LÝ DO, nhưng nội dung của nó gần trùng với chính câu explanation của bài ('mức mặc định'), người học có thể thấy mâu thuẫn - cân nhắc chỉnh nhẹ distractor hoặc explanation. Không tra được trang kafka.apache.org (trang redirect) và hạn mức WebSearch của lượt đã hết, nên dùng tài liệu Confluent (nhà cung cấp Kafka) làm nguồn cấu hình."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "ai-cho-ban-hang-truoc-va-sau-cuoc-goi",
+  "id": 1840,
+  "unit": "L079-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[13].segments[1].error",
+      "quote": "Trường này nên ghi nguyên văn lời khách hoặc để trống.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu lệnh mẫu ở sections[7] và quiz[0] dạy ghi \"chưa rõ\" chứ không để trống (quiz còn đặt \"Bỏ trống trường đó\" làm nhiễu), nhưng lời giải aiLab lại cho phép \"để trống\"; người học nhận hai quy tắc khác nhau cho cùng một trường.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"ghi nguyên văn lời khách ('chắc cũng vài trăm triệu, chưa chốt') hoặc ghi 'chưa rõ'\"; cân nhắc thêm vào câu lệnh mẫu quy tắc \"con số khách nói mơ hồ thì chép nguyên văn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Mô hình ngôn ngữ giỏi ba việc: đọc nhiều chữ rồi tóm lại, xếp chữ lộn xộn vào một khuôn có sẵn, và viết nháp theo mẫu.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích vì sao mô hình hay điền đoán (sinh chữ trôi chảy theo xác suất, không phân biệt điều có trong ghi chú với điều nghe hợp lý). Phần \"vì sao AI bịa\" — trung tâm của ranh giới bài dạy — chỉ có một câu ở callout.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối sau callout: mô hình hoàn tất khuôn bằng thứ có xác suất cao nhất, nên trường trống sẽ được lấp bằng giá trị \"hợp lý\"; vì vậy câu lệnh phải cho phép và đòi \"chưa rõ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Công nghệ giải nó thế nào",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn khuôn mẫu (\"Công nghệ giải nó thế nào\", \"Công cụ\") chứ không phải mệnh đề; đọc riêng các heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: \"Ba việc quanh cuộc gọi đúng là ba việc mô hình làm tốt\", \"Dùng công cụ công ty cấp để dữ liệu khách không đi ra ngoài\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Đó đúng là ba việc AI làm tốt nhất - tóm tắt, xếp vào khuôn, viết nháp.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bộ ba \"tóm tắt, xếp vào khuôn, viết nháp\" lặp ở whyItMatters, sections[5], sections[1].oneLiner và keyTakeaways[0] gần như cùng câu (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ bộ ba ở một chỗ (sections[5]); các trường khác thêm góc nhìn, vd. keyTakeaways nói việc AI KHÔNG làm được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Bạn muốn AI tóm tắt bản ghi âm cuộc gọi với khách. Việc cần làm trước tiên là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi giả định đã có bản ghi âm, nhưng đáp án là xin đồng ý ghi âm — việc phải làm trước khi ghi, không phải trước khi tóm tắt. Đáp án vẫn đúng tinh thần nhưng khung thời gian lệch.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Bạn định ghi âm cuộc gọi để sau đó nhờ AI tóm tắt. Việc cần làm trước tiên là gì?\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Nhiều phần mềm CRM phổ biến cũng đã gắn sẵn tính năng AI tóm tắt ngay trong hồ sơ khách",
+      "loai": "su-pham",
+      "vi_sao": "Không nêu ví dụ CRM nào, và thiếu đầu ra mẫu của hai câu lệnh ở sections[6]/[7] — người học phải tưởng tượng bản tóm tắt 6 dòng trông ra sao.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code text là đầu ra mẫu của câu lệnh chuẩn bị cuộc gọi trên ghi chú giả định.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Câu lệnh văn bản (text), nhãn đúng; đọc kỹ, nhất quán với quiz[0]."
+    },
+    {
+      "where": "sections[7] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Câu lệnh văn bản; trường \"Ngân sách khách đã nói\" và quy tắc \"chưa rõ\" khớp aiLab trừ câu \"để trống\"."
+    },
+    {
+      "where": "sections[3].text",
+      "ket_qua": "khop",
+      "ghi_chu": "8 × (10 + 15) = 200 phút = 3 giờ 20, đúng \"hơn ba giờ\"."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Ghi âm là dữ liệu của khách, và khách có quyền biết mình đang bị ghi. — Đối chiếu yêu cầu đồng ý theo Luật Bảo vệ dữ liệu cá nhân Việt Nam hiện hành (2026) để bài có thể nêu căn cứ.",
+    "Nhiều phần mềm CRM phổ biến cũng đã gắn sẵn tính năng AI tóm tắt ngay trong hồ sơ khách — xác nhận vẫn đúng ở 2026-11 và nêu được ví dụ."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ranh giới \"mọi con số, thời hạn, tính năng phải khớp ghi chú\" được dạy cụ thể và luyện ngay bằng aiLab bắt lỗi điền đoán rất sát thực tế.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ \"chắc cũng vài trăm\" đắt; heading còn mang khuôn nhãn và bộ ba ý chính lặp ở nhiều trường."
+}

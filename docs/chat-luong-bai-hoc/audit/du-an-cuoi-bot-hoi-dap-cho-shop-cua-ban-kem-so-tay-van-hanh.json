@@ -1,0 +1,119 @@
+{
+  "slug": "du-an-cuoi-bot-hoi-dap-cho-shop-cua-ban-kem-so-tay-van-hanh",
+  "id": 2619,
+  "unit": "L143-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3]",
+      "quote": "Nhờ một người chưa biết bot làm theo sổ tay một việc thật",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi chấm điểm về cách kiểm sổ tay trước khi bàn giao, nhưng thân bài hiển thị (lead, paragraph, flow, callout, comparison, aiLab) không dạy bước này; nó chỉ xuất hiện như một lựa chọn trong scenario (nằm trong mục gập 'Học sâu hơn') và được nêu không lý do ở keyTakeaways[4]/summary.action. Lý do then chốt trong explanation ('Người viết dễ bỏ qua điều hiển nhiên vì đã biết sẵn... chỗ họ vấp là chỗ sổ tay thiếu') không có ở đâu trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph hoặc flow.steps[3] (hoặc một callout sau flow, trước aiLab — lưu ý aiLab là khối thực hành nên chèn trước nó làm dịch chỉ số; tốt hơn là mở rộng câu trong khối có sẵn) giải thích vì sao người viết không tự thấy chỗ thiếu và vì sao phải nhờ người chưa biết bot làm thử một việc thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Bộ thử chỉ chạy lại khi đổi giá: 1 lần × 10 phút = 10 phút.",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải khẳng định bộ thử chỉ chạy lại khi đổi giá, trong khi chính bài (flow.steps[2]: 'chạy lại 25 câu sau mỗi lần sửa') và bài 19 của chặng ('Sửa tài liệu rồi chạy lại bộ thử' sau mỗi lần đọc nhật ký) dạy chạy lại sau mọi lần sửa tài liệu. Trong phạm vi đề, đáp án 10 phút vẫn đúng, nhưng câu 'chỉ chạy lại khi đổi giá' dạy một quy tắc hẹp hơn quy tắc của bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành 'Theo sổ tay trong đề, bộ thử chạy lại khi đổi giá: 1 lần × 10 phút = 10 phút' và/hoặc thêm 'mỗi lần sửa tài liệu' vào đề để khớp flow.steps[2].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Bot được và không được trả lời những gì",
+      "loai": "quiz",
+      "vi_sao": "Độ dài phương án: đáp án đúng luôn ở cực — dài nhất duy nhất ở quiz[1] (70 vs 55/51/47), quiz[2] (65 vs 51/52/47), quiz[3] (57 vs 48/42/47); ngắn nhất duy nhất ở quiz[0] (39 vs 51/53/51) và quiz[4] (33 vs 48/56/49). Không câu nào đáp án nằm giữa; practicePrompt đúng dài 104 ký tự so với 58–64 (vượt xa dải ±20% của luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài một phương án nhiễu bằng chính sai lầm của nó ở quiz[1]–quiz[3] và practicePrompt; ở quiz[0], quiz[4] làm dài phương án nhiễu ngắn nhất, không cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Tổng thời gian chạy lại bộ thử là bao lâu nếu mỗi lần mất 10 phút?",
+      "loai": "su-pham",
+      "vi_sao": "Câu tính toán chỉ kiểm khả năng đọc kỹ đề (lọc nhiễu 'thứ Hai đọc nhật ký 15 phút'), không kiểm hiểu biết nào về sổ tay vận hành; phép tính 1 × 10 không cần kiến thức của bài. Các con số trong phương án nhiễu tính đúng (70 = 4×15+10, 40 = 4×10, 60 = 4×15).",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng/chẩn đoán, ví dụ đưa một sổ tay nháp thiếu mục 'khi có sự cố' và hỏi tình huống nào người trực sẽ bị kẹt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Gom lại những gì bạn đã làm",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, và đó là nhãn chứ không phải mệnh đề lập luận; đọc riêng heading không ra dàn ý. Trực giác chính (so sánh tờ hướng dẫn ca sáng) nằm trong khối feynman, vốn bị gập vào 'Học sâu hơn' nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. 'Người tiếp quản không cần hiểu bot, chỉ cần biết việc lặp lại và khi nào gọi ai') và thêm một heading thứ hai trước comparison nói vì sao bàn giao không sổ tay hỏng; đưa ý so sánh ca sáng vào lead hoặc paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "Bốn mục của sổ tay một trang",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: flow liệt kê bốn mục nhưng không giải thích vì sao mục phạm vi phải đứng đầu (quiz[0] hỏi đúng điều này), cũng không nói giới hạn — chính sổ tay cũng lỗi thời và cần người chịu trách nhiệm cập nhật, khi nào nên tạm dừng bot thay vì chuyển người. Bài thiếu callout 'Sai lầm thường gặp' trong thân bài; summary.commonMistake một dòng là chỗ duy nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sau flow (hoặc mở rộng detail) vì sao thứ tự này theo đúng câu người trực hỏi đầu tiên, và một câu về việc sổ tay cũng phải có tên người cập nhật và được sửa khi có trường hợp mới (đúng nhánh s2 của scenario).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Sổ tay có bốn mục: bot được và không được trả lời gì, khi nào chuyển người, ai cập nhật gì và bao lâu một lần, liên hệ ai khi có sự cố.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một danh sách bốn mục lặp gần nguyên văn ở whyItMatters, explanation, diagram, flow, comparison.right, summary.formula, summary.action, application.message và closing[0]; mục chuyển người 'hoàn tiền, khiếu nại, sức khoẻ, khách đang bực' lặp ở flow.steps[1], quiz[1] và keyTakeaways[2]. Các trường sau không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ danh sách ở flow; viết lại closing và keyTakeaways để thêm hệ quả (vd. thiếu mục nào thì người trực kẹt ở tình huống nào).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Dịch sổ tay sang tiếng Anh để thấy còn thiếu gì",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm người học thật sự mắc khi kiểm sổ tay; bị loại ngay, biến câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Nhờ AI đọc sổ tay và liệt kê chỗ còn thiếu' hoặc 'Cho người đã quen bot đọc lại vì họ hiểu ngữ cảnh'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "Khi bạn quay lại, bảng số câu chuyển người đã đầy đủ hai tuần.",
+      "loai": "bien-tap",
+      "vi_sao": "'Bảng số câu chuyển người' chưa từng được nhắc trong bài hay trong sổ tay mẫu, nên kết thúc tốt dựa trên một thứ người học không biết là có; cũng 'ghi nhật ký' trong cùng câu lệch với 'đọc nhật ký' ở phần còn lại.",
+      "nguon": null,
+      "de_xuat": "Dùng đúng các việc trong sổ tay: 'đọc nhật ký mỗi thứ Hai và ghi các câu bot hụt vào bảng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[4].options", "ket_qua": "khop", "ghi_chu": "Bài không có khối code/exercise; đã tính lại phép tính trong phương án: 4×15+10=70, 4×10=40, 4×15=60, 1×10=10 — đều khớp số ghi."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "doc-nhat-ky-hoi-thoai-hang-tuan-tim-cau-bot-tra-loi-hut", "noi_dung": "Bài 19 dạy 'Sửa tài liệu rồi chạy lại bộ thử' sau khi đọc nhật ký hằng tuần; quiz[4].explanation bài này nói 'Bộ thử chỉ chạy lại khi đổi giá' (mâu thuẫn nhẹ, đúng trong phạm vi đề nhưng sai so với quy trình của chặng)."}
+  ],
+  "diem_manh": "Tình huống bàn giao cụ thể và liền mạch (tiệm hoa, chị Hoa, Linh), aiLab cho thấy rõ AI bịa khi thiếu dữ kiện và scenario có nhánh cập nhật sổ tay khi gặp trường hợp mới.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài đọc như danh sách bốn mục được nhắc lại ở gần mười trường, chỉ một heading dạng nhãn và trực giác chính nằm trong khối feynman bị gập."
+}

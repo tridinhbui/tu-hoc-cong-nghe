@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "dan-mot-lan-dung-mai-cho-viec-lap-lai",
+    "where": "quiz[4].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi trả lời được từ thân bài: đáp án đúng ('bình thường, bản dặn phải rõ và bạn vẫn soát kết quả') khớp keyTakeaways 'Kết quả vẫn có thể lệch nên bạn luôn đọc soát' và callout 'vẫn có thể sai hoặc bịa... đọc soát'; ba nhiễu (lỗi công cụ, dặn chưa đủ dài, AI thử bạn) đều bị thân bài/lời giải bác. Cơ chế 'sinh theo xác suất' chỉ là lý do bổ sung trong explanation, đúng vai trò của explanation (AGENTS.md rule 1), và đúng về kỹ thuật. Lời buộc đọc sai tham chiếu: '(bài 4)' trong lời giải gắn với câu 'Thêm dòng liên tục còn làm bản dặn rối', không phải với cơ chế xác suất.",
+    "bang_chung": "lib/lessons-data/dan-mot-lan-dung-mai-cho-viec-lap-lai.json quiz[4].explanation: '...Thêm dòng liên tục còn làm bản dặn rối (bài 4).' keyTakeaways: 'Kết quả vẫn có thể lệch nên bạn luôn đọc soát trước khi gửi.'"
+  },
+  {
+    "slug": "cau-dan-co-dinh-ba-phan-vai-viec-giong",
+    "where": "sections[4].responses[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Logic chọn phản hồi đúng như lời buộc (AiLabBlock.tsx send(): responses.find(r => requires.every(isGood)) ?? phản hồi cuối). Tổ hợp vai sai + việc đúng + giọng đúng nhận responses[1] nói 'vì phần việc không cấm' trong khi phương án việc đã chọn ghi 'không hứa hoàn tiền hay ngày giao cụ thể'. Tổ hợp vai đúng + việc đúng + giọng sai rơi xuống phản hồi cuối 'chưa hỏi lại mã đơn' dù việc đã chọn có 'hỏi lại nếu thiếu mã đơn'. Lỗi có thật nhưng hạ xuống Medium: khối là thực hành hình thành, không chấm điểm; danh sách feedback từng phần hiển thị ngay dưới vẫn đánh dấu đúng phần sai, và người học vẫn không qua. Ghi chú: trong lessons-data khối aiLab nằm ở sections[5] (sections[4] là flow); nội dung trích khớp nguyên văn.",
+    "bang_chung": "Mô phỏng: {vai:0,viec:1,giong:1} -> requires[vai,viec,giong] trượt, requires[giong] khớp -> responses[1] '...vì phần việc không cấm'; {vai:1,viec:1,giong:0} -> không khớp -> responses[2] '...chưa hỏi lại mã đơn'. Mã: components/lesson-blocks/AiLabBlock.tsx dòng ~82."
+  },
+  {
+    "slug": "mau-tra-loi-tot-de-tro-ly-bat-chuoc",
+    "where": "sections[4].responses[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo cùng logic: {che đúng, ghichu đúng, so sai} nhận responses[1] 'chưa có chỗ trống để điền' dù mẫu đã có {ten}, {gio_hen}; {che sai, ghichu đúng} nhận cùng câu, trái với feedback của phương án che sai ('có thể chép lại đúng giờ hẹn đó'); {che đúng, ghichu sai, so đúng} rơi xuống phản hồi cuối 'chép tên và giờ thật của mẫu' dù mẫu đã che. Câu còn ngầm dạy sai: phương án ghichu đúng nói 'nội dung lấy từ thông tin khách đưa', không phải từ chỗ trống trong mẫu. Hạ Medium vì là khối thực hành không chấm điểm, feedback từng phần vẫn đúng. Khối aiLab thực tế ở sections[5].",
+    "bang_chung": "Mô phỏng: {che:1,ghichu:1,so:0} -> responses[1] '...chưa có chỗ trống để điền'; {che:1,ghichu:0,so:1} -> responses[2] 'Trợ lý chép tên và giờ thật của mẫu'. parts[che].options[0].feedback: 'trợ lý có thể chép lại đúng giờ hẹn đó sang thư khác'."
+  }
+]

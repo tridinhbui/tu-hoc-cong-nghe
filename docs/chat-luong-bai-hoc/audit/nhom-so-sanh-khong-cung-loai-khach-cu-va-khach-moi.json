@@ -1,0 +1,127 @@
+{
+ "slug": "nhom-so-sanh-khong-cung-loai-khach-cu-va-khach-moi",
+ "id": 2668,
+ "unit": "L148-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 3,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 71.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "realWorldExample.description",
+   "quote": "Lần sau, chị chủ giữ lại 50 khách cũ không gửi voucher: 10 người mua lại (20%)",
+   "loai": "ky-thuat",
+   "vi_sao": "Ví dụ đem 30% của đợt đầu so với 20% của nhóm đối chứng ở 'lần sau' — hai đợt khác thời điểm, đúng kiểu so lệch mà flow bước 3 ('Cùng kỳ, cùng định nghĩa') dặn tránh, và bài trước vừa dạy mùa vụ làm lệch so sánh khác kỳ.",
+   "nguon": null,
+   "de_xuat": "Viết lại: trong cùng một đợt, gửi 150 khách, giữ 50 khách chia ngẫu nhiên; 45/150 so với 10/50 — khớp với scenario và quiz[3].",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].explanation",
+   "quote": "Chia ngẫu nhiên khiến hai nhóm giống nhau ở mọi mặt, kể cả những mặt bạn chưa nghĩ tới.",
+   "loai": "ky-thuat",
+   "vi_sao": "Chia ngẫu nhiên chỉ làm hai nhóm giống nhau về kỳ vọng; với nhóm 50 người vẫn có thể lệch do may rủi, điều chính bài thừa nhận ở list ('Nhóm đối chứng nhỏ thì kết quả dao động'). 'Ở mọi mặt' là khẳng định quá tay.",
+   "nguon": null,
+   "de_xuat": "Viết 'giống nhau về trung bình ở mọi mặt, kể cả mặt bạn chưa nghĩ tới; nhóm càng nhỏ thì càng dễ lệch do may rủi'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].nodes.good.text",
+   "quote": "Sếp hiểu voucher có thể đóng góp khoảng 10 điểm phần trăm",
+   "loai": "su-pham",
+   "vi_sao": "Với 45/150 so với 10/50, sai số chuẩn của hiệu ≈ 6,8 điểm, z ≈ 1,47 (tính lại bằng python3): chênh 10 điểm chưa tách được khỏi dao động ngẫu nhiên. Bài có nói 'mẫu còn nhỏ' nhưng không cho người học cách nào biết nhỏ là bao nhiêu, nên con số 10 điểm vẫn được đọc như ước lượng chắc.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: với cỡ nhóm này, chênh 10 điểm có thể do may rủi; trỏ tới bài về A/B testing và ý nghĩa thống kê (ab-testing-va-y-nghia-thong-ke) để biết cần bao nhiêu người.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Đây là 'sự lệch nhóm'",
+   "loai": "bien-tap",
+   "vi_sao": "Thuật ngữ tự đặt, không kèm từ gốc phổ biến (selection bias) nên người học không tra được và không nối được với tài liệu khác.",
+   "nguon": null,
+   "de_xuat": "Viết 'sự lệch do chọn nhóm (selection bias)'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Khoảnh khắc: voucher chỉ gửi khách cũ",
+   "loai": "su-pham",
+   "vi_sao": "Bài chỉ có một heading; flow, list, aiLab, callout, scenario đều dưới một nhãn tình huống, heading không thành mạch lập luận.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề, vd. 'Nhóm tự chọn luôn đẹp hơn nhóm còn lại' và 'Chia ngẫu nhiên là cách làm hai nhóm giống nhau'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "summary.keyIdea",
+   "quote": "cần nhóm giống hệt nhưng không nhận chiến dịch",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một câu 'nhóm giống (hệt) nhưng không nhận' lặp ở diagram, feynman.oneLiner, paragraph, summary.keyIdea, keyTakeaways[1], closing và quiz[1].",
+   "nguon": null,
+   "de_xuat": "Giữ ở một hai vị trí; ở closing và keyIdea thêm góc mới, vd. chi phí của nhóm đối chứng nhỏ hơn chi phí phát voucher mù.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.question",
+   "quote": "thấy 25% mở rộng mua thêm",
+   "loai": "bien-tap",
+   "vi_sao": "Cụm 'mở rộng mua thêm' không có nghĩa rõ trong tiếng Việt, có vẻ là lỗi gõ (mở email rồi mua thêm?).",
+   "nguon": null,
+   "de_xuat": "Sửa thành 'thấy 25% mở email và mua thêm'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].steps[1].detail",
+   "quote": "chẵn nhận voucher, lẻ làm đối chứng",
+   "loai": "ky-thuat",
+   "vi_sao": "Chia theo chẵn/lẻ cho hai nửa xấp xỉ bằng nhau, trong khi scenario và quiz[3] giữ 50 trên 200 người; người học làm theo flow sẽ không ra cỡ nhóm như ví dụ.",
+   "nguon": null,
+   "de_xuat": "Đổi ví dụ thành 'số cuối 0–1 làm đối chứng (khoảng 20%), còn lại nhận voucher', hoặc ghi rõ tỉ lệ giữ lại là tuỳ chọn.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "quiz[3]",
+   "ket_qua": "khop",
+   "ghi_chu": "Bài không có khối mã. python3: 45/150 = 30%; 10/50 = 20%; chênh 10 điểm; 45-10 = 35."
+  },
+  {
+   "where": "sections[8].nodes.bad_claim.text",
+   "ket_qua": "khop",
+   "ghi_chu": "30 so với 10 điểm = gấp ba, khớp 'thổi phồng gấp ba'."
+  },
+  {
+   "where": "sections[8].nodes.s2.text",
+   "ket_qua": "khop",
+   "ghi_chu": "Kiểm thêm: SE hiệu = sqrt(.3*.7/150 + .2*.8/50) ≈ 0,068, z ≈ 1,47."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Phân biệt rõ điểm phần trăm với số người, và scenario cho thấy bằng số cụ thể vì sao báo '30%' thổi phồng tác động gấp ba.",
+ "giong_van": "Câu ngắn, ví dụ đời thường dễ theo, nhưng thuật ngữ 'sự lệch nhóm' tự đặt và câu 'nhóm giống hệt nhưng không nhận' lặp ở gần mọi trường."
+}

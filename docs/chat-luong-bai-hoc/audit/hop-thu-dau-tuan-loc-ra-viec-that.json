@@ -1,0 +1,116 @@
+{
+  "slug": "hop-thu-dau-tuan-loc-ra-viec-that",
+  "id": 2480,
+  "unit": "L130-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "xoá cả nhóm là mất thư hạn",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bác bỏ một phương án 'xoá cả nhóm' không có trong bốn phương án, còn phương án 'Kệ nó, vì AI đã xếp theo câu lệnh' thì không được bác bỏ. Thêm nữa options[0] và options[1] cùng là một sai lầm (tin AI vì đã xếp theo câu lệnh), nên câu thực chất chỉ còn ba lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay options[0] bằng sai lầm khác hẳn, ví dụ 'Xoá cả nhóm Có thể bỏ vì đã có lý do đi kèm từng thư', để khớp với câu lời giải đang viết; giữ options[1].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "hỏi lại nhiều lần chỉ cho câu trả lời giống nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình ngôn ngữ trong ứng dụng chat lấy mẫu có ngẫu nhiên, nên hỏi lại cùng câu thường cho kết quả khác nhau. Lý do thật khiến cách này không kiểm được gì là: AI lặp lại cùng một nhầm lẫn không làm nó thành đúng, và AI vẫn chỉ thấy tiêu đề.",
+      "nguon": null,
+      "de_xuat": "Viết: 'hỏi lại nhiều lần thì AI vẫn chỉ đọc cùng tiêu đề đó; xếp giống nhau mười lần không chứng minh là đúng, xếp khác nhau thì càng không biết tin lần nào'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Cần làm, chỉ để biết, có thể bỏ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 31 ký tự, ba nhiễu 60–70 ký tự và đều có đuôi giải thích; đáp án lại chép nguyên cụm tên nhóm của bài nên người học nhận ra bằng mặt chữ và bằng độ dài (luật 6). Câu hỏi cũng thuần nhớ lại, không cần áp dụng.",
+      "nguon": null,
+      "de_xuat": "Bổ sung cho đáp án một vế ngắn theo hành động (vd. 'Cần làm, chỉ để biết, có thể bỏ - chia theo việc bạn sẽ làm với thư') hoặc rút gọn ba nhiễu về cùng dải độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Xếp 20 tiêu đề dưới đây vào ba nhóm, mỗi dòng ghi số thứ tự, nhóm và lý do trong 8 chữ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 89 ký tự là phương án dài nhất với khoảng cách lớn (nhiễu 34–55 ký tự): chọn phương án dài nhất là đúng mà không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu dài tương đương và mang một sai lầm thật, ví dụ một câu lệnh đủ chi tiết nhưng đòi AI tự xoá thư, hoặc đưa cả nội dung 200 thư.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[3]",
+      "quote": "Làm theo từng lô 20, đừng đợi tới khi làm xong cả 200.",
+      "loai": "su-pham",
+      "vi_sao": "Khối list đứng liền khối comparison (sections[8]) không có đoạn nối - vi phạm luật hình dạng 1. Bài cũng không giải thích vì sao lại là lô 20 (đủ ít để soát từng dòng, danh sách dài dễ bị AI bỏ sót hoặc gộp mục), nên con số 20 chỉ được nêu chứ không có cơ chế.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa list và comparison nói vì sao lô 20: soát được trong vài phút và đếm được AI xếp nhầm mấy thư; ranh giới giao/giữ nối tiếp từ đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "xoá tên người và tên công ty, rồi nhờ AI xếp nhóm",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi xoá tên là đủ để an toàn, nhưng tiêu đề thư công việc thường chứa số tiền, số hợp đồng, mã đơn, tên dự án - cũng là dữ liệu không nên đưa ra ngoài. Quá đơn giản hoá về quyền riêng tư; bài cũng không nhắc quy định công ty về công cụ AI được phép dùng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'Xoá cả số tiền, số hợp đồng, mã khách nếu có; nếu công ty có công cụ AI được duyệt, dùng công cụ đó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "AI xếp nhóm nhanh; bạn quyết định việc thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn với keyTakeaways[4] 'AI xếp nhóm; bạn quyết định việc gì thật.', và cùng ý với feynman.oneLiner, summary.keyIdea, comparison: cùng một câu ở năm vị trí (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc nhìn mới, ví dụ việc ghi lại kiểu AI hay xếp nhầm để sửa câu lệnh lần sau (đã có ở nhánh good của scenario).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.bad.text",
+      "quote": "tiêu đề có chữ khuyến khích nên bị xếp nhầm",
+      "loai": "bien-tap",
+      "vi_sao": "'khuyến khích' có vẻ là gõ nhầm 'khuyến mãi'; và tiêu đề thư ở nút s2 là 'Nhắc nộp báo cáo quý trước thứ Tư' - không có chữ nào như vậy, nên lý do xếp nhầm không khớp với chính thư được đưa ra.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'tiêu đề có chữ ưu đãi/khuyến mãi' và cho s2 một tiêu đề có chữ đó, ví dụ 'Ưu tiên nộp báo cáo quý trước thứ Tư'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nhan-mau-cho-email-de-nhin-la-biet",
+      "noi_dung": "Bài này dạy ba nhóm theo hành động 'Cần làm, chỉ để biết, có thể bỏ' và bác bỏ chia theo mức quan trọng; bài 3 cùng chặng dùng 'Gấp, Chờ người khác, Đọc sau' (Gấp là mức khẩn) mà không nối hai bộ với nhau."
+    }
+  ],
+  "diem_manh": "Quy trình cụ thể, gắn đúng việc thật của người đi làm, và nhấn đúng chỗ rủi ro nhất là nhóm Có thể bỏ, có scenario minh hoạ hậu quả.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài mỏng (hai đoạn ngắn) và cùng một câu 'AI xếp, bạn quyết' lặp ở nhiều trường."
+}

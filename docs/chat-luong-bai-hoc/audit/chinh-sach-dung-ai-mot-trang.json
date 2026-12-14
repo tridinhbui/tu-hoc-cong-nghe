@@ -1,0 +1,108 @@
+{
+  "slug": "chinh-sach-dung-ai-mot-trang",
+  "id": 1854,
+  "unit": "L080-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].items[4]",
+      "quote": "Xác minh tiền và thanh toán: câu quy định kênh thứ hai ở bài 2.",
+      "loai": "bien-tap",
+      "vi_sao": "'Sáu mục' được định nghĩa ba cách khác nhau: list này có mục thanh toán riêng và gộp ngày rà soát vào báo sự cố; keyTakeaways[0] liệt kê sáu mục không có thanh toán nhưng có ngày rà soát; mẫu sections[5] đánh số 1-6 với 'MỤC ĐÍCH' là mục 1 và nhét thanh toán vào mục 5; summary.formula ra bảy mục. Người làm dự án theo bài không biết đâu là khung.",
+      "nguon": null,
+      "de_xuat": "Chốt một danh sách sáu mục và dùng đúng nó ở list, mẫu, keyTakeaways, summary.formula và diagram.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao cấm tuyệt đối mọi công cụ AI thường phản tác dụng?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có câu nào bàn chuyện cấm hẳn; ý 'cấm thì dùng lén bằng tài khoản cá nhân' chỉ nằm ở explanation câu mở đầu và summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài (sau list sáu mục) giải thích vì sao chính sách cho phép có kiểm soát an toàn hơn cấm hẳn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao chính sách dùng AI nên có ngày rà soát lại?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ đặt ô '[ngày, sau 3-6 tháng]' trong mẫu; lý do (công cụ thêm tính năng, đổi điều khoản dữ liệu) chỉ có ở explanation của quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu lý do vào list sections[2].items[5] hoặc caption của mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].segments[0].text",
+      "quote": "Công cụ được phép: ChatGPT gói doanh nghiệp, đăng nhập bằng tài khoản công ty.",
+      "loai": "quiz",
+      "vi_sao": "Dòng này được chấm là không lỗi, nhưng theo chính quiz[4] và list sections[2].items[0] mỗi dòng công cụ phải ghi 'mức dữ liệu được dùng với nó' - dòng này thiếu đúng phần đó. Người học áp dụng bài và bấm vào dòng này bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Thêm mức dữ liệu vào dòng ('...: dùng được với dữ liệu nội bộ, không dùng với dữ liệu khách hàng'), hoặc biến nó thành một lỗi có error giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Sáu mục, mỗi mục vài dòng",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có hai heading, đều là nhãn ('Sáu mục, mỗi mục vài dòng', 'Làm theo từng bước'); thân bài là list - list - mẫu - callout, gần như không có paragraph giải thích vì sao từng mục cần có.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho phần 'vì sao một trang thắng sáu trang' và một paragraph nối giữa hai list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "điều không bao giờ lộ ra nếu chính sách đi kèm lời đe doạ kỷ luật",
+      "loai": "bien-tap",
+      "vi_sao": "Tình huống giả định nhưng kết luận khẳng định tuyệt đối 'không bao giờ'.",
+      "nguon": null,
+      "de_xuat": "Viết 'điều rất khó lộ ra nếu...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Cho phép có kiểm soát an toàn hơn cấm hẳn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý lặp ở whyItMatters, explanation câu mở đầu, summary.commonMistake, quiz[0].explanation và keyTakeaways mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở một chỗ trong thân bài; ở keyTakeaways nêu hệ quả (sự cố được báo sớm).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Khối language text là mẫu chính sách, không phải mã."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Ghi rõ khi dùng AI: nội dung gửi khách, đăng công khai, hoặc làm căn cứ ra quyết định. — Ở 2026-11, luật Việt Nam (Luật Công nghiệp công nghệ số 2025, luật về AI nếu đã có hiệu lực) có bắt buộc gắn nhãn nội dung do AI tạo không; nếu có, mục này nên dẫn nghĩa vụ đó thay vì chỉ coi là lựa chọn nội bộ."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Dự án ra một sản phẩm thật dùng ngay được: mẫu một trang, sáu bước có thời lượng, và bài soát câu mơ hồ gắn đúng với lỗi người soạn hay mắc.",
+  "giong_van": "Rõ, thực tế, có hình ảnh biển báo dễ nhớ; nhưng thân bài là chuỗi list và mẫu, phần 'vì sao' dồn sang quiz và câu mở đầu."
+}

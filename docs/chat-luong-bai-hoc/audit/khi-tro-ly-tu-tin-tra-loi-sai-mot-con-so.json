@@ -1,0 +1,106 @@
+{
+  "slug": "khi-tro-ly-tu-tin-tra-loi-sai-mot-con-so",
+  "id": 2372,
+  "unit": "L119-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Con số không có trong tài liệu thì nguồn duy nhất còn lại là trợ lý tự đưa ra.",
+      "loai": "dap-an",
+      "vi_sao": "Mâu thuẫn với chính bài: flow sections[4].steps[1] và quiz[2] dạy rằng dòng dặn 'làm tròn' biến 25.000 thành 30.000 - một con số không có trong tài liệu nhưng nguồn là bản dặn. Câu hỏi nói 'theo thứ tự lần theo', mà bước kế tiếp theo flow là đọc bản dặn; không phương án nào nêu bước đó, nên đáp án khoá bỏ qua một bước và lời giải khẳng định sai.",
+      "nguon": null,
+      "de_xuat": "Thêm/đổi đáp án đúng thành 'Đọc bản dặn tìm dòng làm tròn, ước lượng hay tóm tắt có thể sinh ra số đó', sửa lời giải: chỉ khi bản dặn không ảnh hưởng mới kết luận trợ lý tự suy ra; phương án hiện tại thành nhiễu 'bỏ qua một bước'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Không có hoặc có hai bản: lỗi ở tài liệu",
+      "loai": "ky-thuat",
+      "vi_sao": "Sơ đồ nói con số không có trong tài liệu là lỗi tài liệu, còn flow sections[4].steps[2] nói 'Nếu số không ở đâu cả, trợ lý tự suy ra', và ví dụ làm tròn (quiz[2]) là số không có trong tài liệu mà lỗi ở bản dặn. Theo sơ đồ, người học gặp lỗi làm tròn sẽ đi sửa tài liệu - đúng việc quiz[2] bảo là sai.",
+      "nguon": null,
+      "de_xuat": "Sửa sơ đồ khớp flow: 'Có hai bản: lỗi tài liệu' → 'Không có: đọc bản dặn' → 'Bản dặn không ảnh hưởng: trợ lý tự suy ra, buộc dẫn nguồn'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Cách chữa là buộc nó dẫn nguồn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Yêu cầu dẫn nguồn không ngăn mô hình bịa: nó có thể bịa cả tên tệp lẫn đoạn trích. Dẫn nguồn chỉ làm con số kiểm được; vẫn phải có người (hoặc bước) đối chiếu đoạn trích với tệp. Bài trình bày nó như cách chữa, không nói giới hạn.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Buộc nó dẫn tên tệp và đoạn trích để kiểm được - rồi kiểm thật: đoạn trích không tìm thấy trong tệp thì chính đoạn trích cũng là bịa'. Thêm cùng ý vào quiz[3].explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "nó chọn đoạn khớp nhất với câu hỏi, có thể là bản cũ",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế trợ lý chọn giữa hai tệp mâu thuẫn (lấy đoạn khớp câu hỏi nhất, không biết tệp nào hiện hành) chỉ có trong lời giải quiz; thân bài chỉ nói 'có hai tệp... nghĩa là lỗi ở tài liệu' mà không giải thích vì sao trợ lý không tự chọn bản mới.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3]: trợ lý không biết tệp nào còn hiệu lực trừ khi tài liệu nói, nó lấy đoạn khớp câu hỏi nhất - nên hai bản giá là đánh cược.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[3]",
+      "quote": "Bước 4 - Sửa đúng nơi và chạy lại bộ mười câu.",
+      "loai": "bien-tap",
+      "vi_sao": "List lặp gần nguyên flow sections[4], diagram và keyTakeaways; list đứng liền closing. Cả bài có một heading; feynman (so sánh hoá đơn tiền điện, phần trực giác tốt) nằm trong mục gập 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph nêu điều mới (ví dụ dấu hiệu nhận ra từng loại nguồn), thêm heading dạng mệnh đề cho từng nơi ẩn lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Những con số này hỏi bộ phận kế toán trưởng hoặc pháp chế",
+      "loai": "bien-tap",
+      "vi_sao": "'Bộ phận kế toán trưởng' không tự nhiên: kế toán trưởng là một người, không phải bộ phận; câu thiếu chủ ngữ.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Những con số này cần kế toán trưởng hoặc bộ phận pháp chế xác nhận'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "'Luôn đúng' không là dòng dặn có tác dụng.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tiếng Việt cứng, như dịch.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Dặn \"luôn đúng\" không thay đổi được gì'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].question",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối mã. Kiểm ví dụ làm tròn: 25.000 làm tròn tới hàng chục nghìn theo kiểu nửa lên ra 30.000 (Python round() kiểu ngân hàng ra 20.000) - ví dụ minh hoạ hợp lý."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mô hình ba nơi ẩn lỗi (tài liệu, bản dặn, trợ lý) được luyện bằng aiLab soát lỗi và kịch bản hai bảng giá cụ thể, có số minh hoạ ghi rõ.",
+  "giong_van": "Rõ và gần gũi, ví dụ hoá đơn tiền điện hay; nhưng sơ đồ và một lời giải quiz mâu thuẫn với flow về thứ tự lần theo, và quy trình lặp ở bốn khối."
+}

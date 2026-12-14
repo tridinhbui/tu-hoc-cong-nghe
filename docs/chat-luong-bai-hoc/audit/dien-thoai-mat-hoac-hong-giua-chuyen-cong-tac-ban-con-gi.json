@@ -1,0 +1,95 @@
+{
+  "slug": "dien-thoai-mat-hoac-hong-giua-chuyen-cong-tac-ban-con-gi",
+  "id": 2398,
+  "unit": "L121-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "7 ngày (= cả tuần, coi như chưa từng sao lưu)",
+      "loai": "dap-an",
+      "vi_sao": "Câu không xác định: không nói sao lưu vào ngày nào, nên 'máy mất vào thứ Năm' không dùng được. Với sao lưu mỗi tuần, trường hợp xấu nhất là mất gần trọn một tuần (lần sao lưu trước là thứ Sáu tuần trước → mất dữ liệu từ thứ Sáu tới thứ Năm, 6 ngày trọn cộng một phần ngày thứ bảy), nên người hiểu bài trả lời '7 ngày' cũng bảo vệ được, trong khi chú thích '= coi như chưa từng sao lưu' là sai (chưa từng sao lưu thì mất toàn bộ, không phải 7 ngày). Đáp án khoá 'Tối đa 6 ngày (nếu lần sao lưu trước rơi ngay sau lần cuối tuần trước)' có điều kiện trong ngoặc không đọc ra nghĩa, và lời giải chỉ nói 'gần một tuần'.",
+      "nguon": null,
+      "de_xuat": "Cho đủ dữ kiện: 'sao lưu tự động mỗi Chủ nhật lúc 22 giờ, máy mất chiều thứ Năm' → mất dữ liệu thứ Hai–thứ Năm (4 ngày); nhiễu: 7 ngày (= nhầm chu kỳ sao lưu với lượng mất), 3 ngày (= 4 − 1, quên tính hôm nay), 0 ngày.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[2].detail",
+      "quote": "Bắt đầu từ email công việc rồi các dịch vụ khác; đăng xuất khỏi thiết bị mất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài về 'mất máy thì còn gì' nhưng bỏ qua điều chặn đúng bước này: nếu mã xác thực hai lớp (OTP SMS, ứng dụng authenticator) nằm trên chính chiếc máy mất thì không đăng nhập được để đổi mật khẩu hay thu hồi phiên. Cũng không nói báo nhà mạng khoá SIM để người nhặt không nhận được OTP. Người học làm theo flow có thể bị kẹt ngay ở bước 3.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph 'Ba thứ cần có' một thứ thứ tư: mã dự phòng 2FA cất ngoài máy và số tổng đài nhà mạng; thêm vào flow bước khoá SIM.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Khoá màn hình và khoá từ xa là hàng rào duy nhất giữa dữ liệu của bạn và người nhặt được máy.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: mã hoá thiết bị, khoá riêng của ứng dụng, xác thực hai lớp và việc IT thu hồi phiên phía máy chủ cũng là hàng rào - chính bài dạy bước 'thu hồi phiên' như một lớp riêng. 'Duy nhất' mâu thuẫn với aiLab và flow của bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'là hai hàng rào đầu tiên'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[1].error",
+      "quote": "Khoá màn hình không chắc chắn chặn mọi phiên đăng nhập đang mở.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế quan trọng nhất của bài - vì sao máy đã khoá vẫn cần đổi mật khẩu và thu hồi phiên (phiên/token vẫn hợp lệ phía máy chủ, thông báo trên màn hình khoá lộ mã OTP, máy chưa nhận lệnh khoá khi đang ngoại tuyến) - chỉ xuất hiện trong lời báo lỗi của aiLab và lời giải quiz[4], không được giải thích trong thân bài; summary.commonMistake và quiz[4] hỏi đúng ý này.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading-mệnh đề ('Máy đã khoá nhưng phiên vẫn mở') và một paragraph giải thích trước aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 4 - Khi mất: khoá, báo, đổi mật khẩu, khôi phục.",
+      "loai": "bien-tap",
+      "vi_sao": "Chuỗi 'khoá, báo IT, đổi mật khẩu, thu hồi phiên, khôi phục' lặp ở diagram, feynman, aiLab, flow, list, keyTakeaways[1]; list đứng liền closing - hai khối liệt kê không đoạn nối, và cả bài chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Bỏ list (flow đã đủ) hoặc thay bằng paragraph về thứ tự ưu tiên khi chỉ có máy mượn trong một giờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Để công ty theo dõi bạn đã đi đâu",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu ngắn bất thường (33 ký tự cạnh ba phương án 60+), lệch dải độ dài luật 6; cùng câu, 'Để máy chạy nhanh hơn và tiết kiệm pin' là nhiễu vô nghĩa. Trong khi đó tính năng tìm máy từ xa thật sự có định vị, nên câu này dễ gây hiểu lầm hơn là kiểm hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'Để sau khi mất máy có thể khôi phục dữ liệu chưa sao lưu' (đúng sai lầm aiLab bước 4).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[0].detail",
+      "quote": "Dùng tài khoản của bạn trên một thiết bị khác để khoá máy hoặc xoá dữ liệu, tuỳ chính sách của công ty.",
+      "loai": "ky-thuat",
+      "vi_sao": "Không nói giới hạn: lệnh khoá/xoá từ xa chỉ thực thi khi máy mất có mạng và chưa bị tắt/tháo SIM; người học có thể tưởng đã khoá xong. Đây là lý do bước đổi mật khẩu và thu hồi phiên không bỏ được.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: lệnh chờ tới khi máy kết nối lại, nên đừng coi bước 1 là đủ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[3].options", "ket_qua": "chi-doc", "ghi_chu": "Tính tay theo các ngày sao lưu có thể có: ngày mất thứ Năm với sao lưu hằng tuần cho lượng mất từ 0 tới gần 7 ngày tuỳ ngày sao lưu; dữ kiện không đủ để chọn duy nhất 6."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh chìa khoá dự phòng - đổi ổ khoá gọn và đúng, aiLab spotError bắt đúng hai ngộ nhận thật (máy khoá thì khỏi đổi mật khẩu, AI khôi phục được dữ liệu chưa sao lưu).",
+  "giong_van": "Rõ và ngắn, nhưng thân bài chỉ một heading, một paragraph; cơ chế nằm trong khối thực hành và lời giải quiz thay vì trong phần dạy."
+}

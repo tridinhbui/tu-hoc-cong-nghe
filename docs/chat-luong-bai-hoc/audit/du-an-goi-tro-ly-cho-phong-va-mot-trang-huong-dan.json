@@ -1,0 +1,141 @@
+{
+  "slug": "du-an-goi-tro-ly-cho-phong-va-mot-trang-huong-dan",
+  "id": 2379,
+  "unit": "L119-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Trợ lý không nhớ các lần thử và không luyện trước",
+      "loai": "thoi-diem",
+      "vi_sao": "Vế 'không luyện trước' đúng (chạy bộ thử không huấn luyện mô hình), nhưng vế 'không nhớ các lần thử' nói tuyệt đối trong khi nhiều trợ lý phổ biến năm 2025-2026 có tính năng nhớ giữa các cuộc trò chuyện. Khoá đáp án không bị ảnh hưởng, nhưng câu giải thích có thể sai với công cụ người học đang dùng.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành: 'Chạy bộ thử không dạy thêm gì cho trợ lý; nó chỉ cho bạn biết trợ lý hôm nay còn trả lời đúng không.'",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Trợ lý có thể đã lệch từ lần thử trước; chạy lại để chắc nó còn đúng hôm nay.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là cơ chế duy nhất bài cần giải thích (vì sao phải thử lại ngay trước khi giao) nhưng chỉ được nêu. Không nói trợ lý lệch vì đâu: bản dặn vừa sửa, tài liệu nền vừa thay, hay nhà cung cấp đổi phiên bản mô hình. quiz[3].explanation lại khẳng định chắc 'bản dặn hoặc tài liệu đã đổi nhiều lần' như một sự thật chứ không phải khả năng.",
+      "nguon": null,
+      "de_xuat": "Mở rộng sections[4].steps[1].detail (hoặc paragraph sections[3]) để nêu ba nguồn lệch, và nối với câu sai về hạn thanh toán trong scenario (bài 18 cùng chặng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Gói gồm năm thứ",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading, và nó là nhãn chứ không phải mệnh đề. Đọc riêng các heading không ra dàn ý; phần còn lại là chuỗi paragraph liệt kê → flow → list mà không có đoạn nào giải thích vì sao từng thành phần cần có hay vì sao một trang thì đủ.",
+      "nguon": null,
+      "de_xuat": "Tách thành 2-3 heading lập luận, ví dụ 'Gói có hai người đọc: người dùng và người sửa' → 'Một trang vì người bận chỉ đọc một trang' → 'Cho hai người thử trước cả phòng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "explanation",
+      "quote": "Trang hướng dẫn ngắn trả lời đúng ba câu đầu là đủ.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở đầu và practicePrompt nói trang hướng dẫn trả lời 'ba câu', trong khi sections[4], sections[5], sections[6], keyTakeaways[1] và application nói bốn mục (làm được gì, không nên nhờ gì, cách kiểm, báo ai). Người học gặp hai con số khác nhau cho cùng một thứ; 'ba câu đầu' còn mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Thống nhất bốn mục ở mọi trường, hoặc nói rõ 'cách kiểm' là một phần của 'không nên tin'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bốn thứ đầu là của người làm; thứ thứ năm là của người dùng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chưa nói rõ gói giao cho ai. Câu này và explanation câu mở đầu ('hữu ích cho người sửa trợ lý, không cho người chỉ dùng') nói bộ thử, sổ sửa là của người làm; quiz[0] lại đòi giao cả năm thứ cho đồng nghiệp 'để người khác dùng, kiểm và sửa được', còn quiz[4] nói chỉ một người phụ trách được sửa. Phương án nhiễu quiz[0].options[1] ('các thứ còn lại là việc riêng của người làm ra trợ lý') gần như nhắc lại câu này của thân bài.",
+      "nguon": null,
+      "de_xuat": "Nói rõ gói có hai tầng: trang hướng dẫn cho mọi người dùng, bốn thứ còn lại giao cho người phụ trách kế tiếp; sửa explanation quiz[0] cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Càng dài càng tốt vì người dùng có thể bỏ qua phần không cần",
+      "loai": "quiz",
+      "vi_sao": "Cả năm câu quiz chỉ hỏi nhắc lại (thành phần gói, độ dài, mục quan trọng, mục đích chạy thử, ai sửa) và đáp án quiz[1] đã nằm ngay trong tiêu đề bài. Các nhiễu như 'Càng dài càng tốt', 'Lời hứa rằng trợ lý sẽ luôn trả lời đúng mọi câu hỏi', 'Không ai cả, vì bản dặn đã xong' bị loại ngay, không phải sai lầm người học thật sự mắc. Không có câu chẩn đoán kiểu 'đồng nghiệp đọc trang này vẫn hỏi sai, thiếu mục nào?'.",
+      "nguon": null,
+      "de_xuat": "Thay một hai câu bằng câu tình huống: đưa một trang hướng dẫn nháp có lỗi (mục 'báo ai' ghi 'bộ phận liên quan') và hỏi chỗ nào cần sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Gói lại bản dặn, tài liệu nền, bộ câu hỏi thử và sổ sửa kèm một trang hướng dẫn ngắn",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một chuỗi năm thành phần lặp gần nguyên văn ở whyItMatters, sections[0], sections[3], sections[4].steps[0], diagram[0], quiz[0], keyTakeaways[0] và summary.formula; bốn mục của trang hướng dẫn lặp ở thêm khoảng chín chỗ. Các trường sau không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ danh sách ở một chỗ (paragraph hoặc flow); whyItMatters nói hệ quả, summary.formula nói thứ tự làm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].parts[0].options[0].text",
+      "quote": "Viết hướng dẫn dùng trợ lý AI.",
+      "loai": "su-pham",
+      "vi_sao": "Ở cả ba phần của aiLab, lựa chọn tốt luôn dài và cụ thể hơn hẳn lựa chọn kém (một câu năm chữ đối với một câu hai mươi chữ), nên người học chọn đúng mà không cần nghĩ.",
+      "nguon": null,
+      "de_xuat": "Viết lựa chọn kém cũng cụ thể nhưng sai một chỗ thật, ví dụ nêu đúng bối cảnh nhưng xin 'đầy đủ mọi tính năng kèm ví dụ cho từng tính năng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[3][0]",
+      "quote": "Lịch sử thay đổi và hướng dẫn",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng Feynman gộp hai thành phần khác vai (sổ sửa cho người làm, trang hướng dẫn cho người dùng) vào một hàng để vừa bốn hàng, trong khi bài nói gói có năm thứ. Khối feynman nằm trong mục gập nên phần lớn người học không thấy trực giác quầy hàng này.",
+      "nguon": null,
+      "de_xuat": "Tách thành năm hàng; đưa câu so sánh quầy hàng lên lead hoặc paragraph đầu để ai cũng thấy.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[2].text",
+      "quote": "liên hệ anh Hùng số 0912 345 678 khi cần",
+      "loai": "bien-tap",
+      "vi_sao": "Số minh hoạ có đúng dạng số di động Việt Nam thật (đầu 091), có thể trùng thuê bao của người thật.",
+      "nguon": null,
+      "de_xuat": "Dùng dạng rõ ràng là giả, ví dụ '09xx xxx xxx'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong question; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Trợ lý không nhớ các lần thử và không luyện trước — các trợ lý chia sẻ (GPT tuỳ chỉnh, Gem, Project) ở 2026-11 có tính năng nhớ giữa các lần trò chuyện không, và nó có làm câu này sai với công cụ người học dùng không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống giao trợ lý cho phòng kế toán nối chặt với bài trước cùng chặng (câu sai về hạn thanh toán vừa đổi), và mục 'báo ai' đòi tên một người thay vì 'bộ phận liên quan' là lời khuyên cụ thể dùng được ngay.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài gần như toàn liệt kê dưới một heading nhãn, cùng một danh sách lặp lại ở nhiều trường, nên nghe giống tờ checklist hơn là người giải thích cho đồng nghiệp."
+}

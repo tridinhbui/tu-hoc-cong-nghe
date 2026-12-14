@@ -1,0 +1,106 @@
+{
+  "slug": "nhan-tin-bao-khach-hang-giao-tre-lam-sao-cho-khoi-mat-long-tin",
+  "id": 2151,
+  "unit": "L097-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "subtitle",
+      "quote": "Khách giận vì bị giấu chứ ít khi giận vì bị trễ: nói sớm, nói thật, nói rõ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế giữ lòng tin chỉ được khẳng định, không giải thích: vì sao báo sớm giảm giận (khách kịp sắp xếp lại, kỳ vọng được chỉnh trước khi bị vỡ), vì sao hứa chắc rồi sai lần hai tệ hơn trễ lần đầu. Thân bài có một paragraph và nó nói về việc đưa dữ kiện cho AI, không về lòng tin.",
+      "nguon": null,
+      "de_xuat": "Đổi list sections[4] thành paragraph có hai đoạn in đậm: 'Kỳ vọng vỡ một lần' và 'Mốc dự kiến + giờ báo lại', giải thích cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Cách bù: điều bạn có quyền duyệt, ví dụ hoàn phí ship.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói khi trễ lớn hoặc khách cần hàng gấp thì nên cho khách lựa chọn (huỷ/hoàn tiền, đổi lịch) - một phần cơ bản của tin báo trễ; mọi ví dụ bù đều là hoàn phí ship.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: trễ làm hỏng việc của khách thì đưa lựa chọn huỷ hoặc đổi lịch trong quyền của bạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "dự kiến giao chiều ngày kia, sáng mai sẽ báo lại tình hình, phí ship được hoàn",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample lặp gần nguyên tình huống aiLab và scenario (nồi cơm điện, xe hỏng, chiều ngày kia, sáng mai báo lại, hoàn phí ship); bốn phần của tin nhắn lặp ở explanation, list, flow, keyTakeaways[1], summary.formula, diagram.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một bối cảnh khác (vd. trễ do nhà cung cấp, khách doanh nghiệp) để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn dữ kiện phải có trước khi nhờ AI",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ có một heading cho cả thân bài; sau đó list → flow → aiLab → callout → scenario không có heading nào nối lập luận, feynman nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước callout hoặc biến callout thành điểm chốt lập luận 'Mỗi câu gửi khách là một lời hứa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "AI viết nháp có câu \"đơn chắc chắn giao 9 giờ sáng ngày kia\".",
+      "loai": "bien-tap",
+      "vi_sao": "Thứ tự tình huống ngược: ở s1 người học đã chọn 'Nhắn ngay', bước sau mới tới AI viết nháp.",
+      "nguon": null,
+      "de_xuat": "Đổi lựa chọn s1 thành 'Soạn tin ngay với bốn dữ kiện' để bước nháp đến trước bước gửi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "đơn của khách sẽ trễ hai ngày. Bạn chưa biết chính xác khi nào xe sửa xong.",
+      "loai": "bien-tap",
+      "vi_sao": "Hơi tự mâu thuẫn: đã biết trễ đúng hai ngày nhưng lại chưa biết khi nào xe sửa xong.",
+      "nguon": null,
+      "de_xuat": "Viết 'dự kiến trễ khoảng hai ngày'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[0][1]",
+      "quote": "Tiệm đóng vì gì",
+      "loai": "bien-tap",
+      "vi_sao": "Tiếng Việt không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Tiệm đóng vì sao'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã; đếm bằng python3: phản hồi mẫu 56 từ, khớp giới hạn 'dưới 80 chữ'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Công thức tin báo trễ (chuyện gì + mốc dự kiến + bù + giờ báo lại) rõ, và tình huống buộc người học giữ hẹn báo lại cả khi chưa có tin mới.",
+  "giong_van": "Câu ngắn, thật, xưng hô tự nhiên; nhưng cùng một ý bốn phần lặp ở gần mười chỗ và thân bài chỉ có một heading."
+}

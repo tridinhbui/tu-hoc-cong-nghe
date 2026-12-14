@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: phép tính ghi kèm (500 ÷ 60, 500 ÷ 75) cho ra tỷ số 8,33 và 6,67, tức 833% và 667%, không phải 8,3% và 6,7%. Phương án nhiễu vì thế không mang đúng phép tính sinh ra nó (rule 3). Nhưng mức Critical là thổi phồng: đáp án khoá (index 2, 12% và 15%) đúng, lời giải đúng, phương án này vẫn sai dù đọc theo cách nào, nên không người học nào bị chấm sai. Đây là phương án nhiễu bị lỗi ghi đơn vị, nên sửa con số thành 833% và 667%.",
+    "bang_chung": "python3: 500/60 = 8.333, 500/75 = 6.667, 60/500 = 0.12, 75/500 = 0.15; quiz[2].correct = 2 ('A là 12% (= 60 ÷ 500), B là 15% (= 75 ÷ 500)')"
+  },
+  {
+    "slug": "thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian",
+    "where": "sections[8].nodes.s2.choices[1].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật và tự mâu thuẫn ngay trong scenario: lựa chọn 'good' nói thử lại với 'hai tiêu đề mới', còn nút kết 'good' viết 'B nhỉnh hơn một lần nữa', điều chỉ có nghĩa khi cùng tiêu đề B được thử lại. Phần còn lại của bài dạy đúng việc lặp lại cùng phép so ('B đang nhỉnh hơn một chút; hãy thử lại một lần để xem chênh lệch có lặp lại không', 'Nếu chênh lặp lại thì mới dùng tiêu đề thắng làm mặc định'), nên câu chữ 'hai tiêu đề mới' ở scenario và realWorldExample mâu thuẫn với chính bài. Hạ xuống Medium vì scenario là khối luyện không tính điểm và thân bài nói đúng ở nhiều chỗ khác, nên người học khó bị dẫn sai hẳn; sửa bằng 'thử lại tuần sau với đúng hai tiêu đề này'.",
+    "bang_chung": "lib/lessons-data/thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian.json: nodes.good.text = 'Hai tuần sau bạn có hai kết quả. B nhỉnh hơn một lần nữa...'; realWorldExample: 'thử lại tuần sau với hai tiêu đề mới để xem khoảng chênh có lặp lại không'"
+  }
+]

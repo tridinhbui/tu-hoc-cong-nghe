@@ -1,0 +1,143 @@
+{
+  "slug": "duong-gang-va-phu-thuoc-noi-tiep",
+  "id": 113,
+  "unit": "L004-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Thêm người vào bất kỳ đội nào cũng không rút ngắn được chuỗi ấy, vì nút thắt không phải năng lực mà là thứ tự.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai theo chính mô hình của bài: chuỗi nối tiếp có độ dài bằng tổng các phần, sections[2].left thừa nhận 'Thêm người vào một đội có thể rút ngắn phần của họ', và đơn vị tuần-người giả định công việc chia được - nên rút ngắn bất kỳ phần nào trên đường găng (crashing) là rút ngắn cả chuỗi. Thêm người chỉ vô ích cho đội đang CHỜ, hoặc khi việc không chia được / chi phí làm quen (Brooks). Khẳng định này là ý chính, lặp ở keyTakeaways[1], summary.formula, quiz[1], practicePrompt, và mâu thuẫn bài pham-vi-va-danh-doi (thêm người có lãi khi còn đủ thời gian).",
+      "nguon": null,
+      "de_xuat": "Giới hạn khẳng định: 'Thêm người vào đội đang chờ không rút ngắn được chuỗi; thêm vào phần đang nằm trên đường găng thì có thể, nhưng bị giới hạn bởi việc chia nhỏ được tới đâu và chi phí làm quen - còn cắt phụ thuộc thì đổi được chính cấu trúc.'",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Thêm người vào đội đang đứng đầu chuỗi phụ thuộc",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi là 'Cách nào thật sự rút ngắn được', và thêm người vào phần đang chạy trên đường găng là cách rút ngắn chuẩn (crashing) theo chính sections[2].left. options[3] 'Chuyển toàn bộ công việc cho một đội duy nhất thực hiện' cũng được bài bảo vệ: realWorldExample nói một đội theo miền 'làm trọn và xong sau hai tuần', quiz[4] nói tính năng nằm gọn trong một đội thì 'không phải xếp hàng'. Hai nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Cách nào đổi được cấu trúc chuỗi mà không tăng nguồn lực?' và thay options[3] bằng một sai lầm không mâu thuẫn realWorldExample.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao thêm người không rút ngắn được chuỗi nối tiếp?",
+      "loai": "dap-an",
+      "vi_sao": "Tiền đề câu hỏi sai như đã nêu (thêm người vào phần trên đường găng có thể rút ngắn chuỗi), và nhiễu options[1] 'Vì người mới cần thời gian để làm quen với dự án' chính là lý do định luật Brooks mà bài pham-vi-va-danh-doi dạy là đúng - người học bài kia bị chấm sai ở đây.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Vì sao thêm người vào đội cuối chuỗi, đang chờ đầu vào, không làm kế hoạch xong sớm hơn?' và thay nhiễu Brooks bằng một sai lầm thật khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.tang-ca.text",
+      "quote": "Mỗi đội cố rút từ hai tuần xuống mười ngày, tổng chuỗi còn năm tuần rưỡi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép tính không khớp: ba phần × mười ngày = 30 ngày ≈ 4,3 tuần lịch; nếu là ngày làm việc thì mười ngày bằng đúng hai tuần, chuỗi vẫn sáu tuần. Không cách hiểu nào ra 5,5 tuần (cần ≈ 12,8 ngày lịch mỗi phần).",
+      "nguon": null,
+      "de_xuat": "Sửa số: 'rút từ mười ngày làm việc xuống tám ngày, chuỗi còn khoảng năm tuần' (24 ngày làm việc ≈ 4,8 tuần).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Cùng khối lượng công việc ấy, nếu chia theo miền thì một đội làm trọn và xong sau hai tuần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Gộp hai thứ khác nhau: thời gian chờ bàn giao giữa đội và phụ thuộc vốn có của công việc (dữ liệu trước giao diện lập trình trước màn hình). Một đội theo miền vẫn phải xếp thứ tự đó, trừ khi cũng chốt giao diện trước; con số hai tuần không được giải thích. Quiz[4] hỏi khái niệm chia theo miền/tầng mà thân bài không dạy, chỉ có ở trường này.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đội theo miền rút ngắn nhờ bỏ thời gian chờ bàn giao và tự chốt giao diện nội bộ, và đưa ý này vào một paragraph thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "Ngày xong sớm nhất của cả kế hoạch bằng việc xong muộn nhất, không bằng tổng công sức.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập tính đúng đường găng (A→B→D = 6) nhưng không ai chỉ ra đường nào là găng, C có 1 tuần dự trữ (slack/float), E chạy song song; thuật ngữ 'critical path' không xuất hiện trong bài. Cơ chế đường găng (đường dài nhất trong đồ thị phụ thuộc, việc ngoài đường găng trễ được bao nhiêu) chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Làm giàu exercise.explanation hoặc paragraph: in thêm đường găng và dự trữ của C, thêm '(critical path)' ở lần đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Gộp các đội lại thành một đội lớn hơn",
+      "loai": "quiz",
+      "vi_sao": "Bài tự bảo vệ một phần phương án này qua realWorldExample và quiz[4] (một đội làm trọn tính năng thì không xếp hàng); 'Yêu cầu đội đầu chuỗi ưu tiên phần mà đội sau cần' cũng là kỹ thuật chồng lấn thật (fast tracking). Câu có 'hiệu quả nhất' nên chưa tới mức nhiễu đúng hẳn.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu gộp đội bằng một sai lầm không dính tới ý chia theo miền của bài.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Điều gì quyết định ngày hoàn thành của một kế hoạch nhiều đội?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không có câu đọc mã/dự đoán đầu ra (chuẩn mục 5.1); quiz[0] hỏi lại gần nguyên câu summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng 'Với viec cho trước, mã khởi đầu in tuần mấy và vì sao' (đáp án 10 = (5 + 4) + 1).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Đội sau thường chờ không phải vì cần mã của đội trước mà vì chưa biết hình dạng thứ mình sẽ nhận.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu này lặp ở practicePrompt.explanation, quiz[2].explanation và scenario node giai-thich; 'sáu tuần thành hai tuần rưỡi' lặp ở paragraph và chot-hop-dong.",
+      "nguon": null,
+      "de_xuat": "Giữ ở paragraph; chỗ sau viết thêm góc nhìn, ví dụ rủi ro khi bản giả lập lệch hợp đồng lúc ghép.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Ngày xong sớm nhất: tuần 10' (D = (5 + 4) + 1) - trượt như mong muốn."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 12 tuần-người, tuần 6. Chỉ đổi sum thành max mà quên default=0 thì ValueError ở A và E, nên cần hiểu việc không có tiền đề."
+    },
+    {
+      "where": "sections[7] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*w, min(x*w, w+g), w với x 1..8, w 1..4, g 0..2: hữu hạn ở mọi đầu mút."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "pham-vi-va-danh-doi",
+      "noi_dung": "Bài kia dạy định luật Brooks bằng mô hình có điểm hoà vốn: thêm người lỗ khi còn ít thời gian nhưng 'còn ba tháng thì có lãi'; bài này khẳng định tuyệt đối thêm người vào bất kỳ đội nào cũng không rút ngắn được chuỗi, và chấm sai nhiễu 'người mới cần thời gian làm quen'."
+    }
+  ],
+  "diem_manh": "Exercise tính ngày xong sớm nhất bằng max trên tiền đề là cài đặt thật của phương pháp đường găng, mã khởi đầu cộng các nhánh nên trượt rõ ràng (tuần 10 thay vì 6).",
+  "giong_van": "Câu ngắn, hai heading là mệnh đề nối được lập luận, nhưng khẳng định tuyệt đối về thêm người và một ý lặp ở bốn trường."
+}

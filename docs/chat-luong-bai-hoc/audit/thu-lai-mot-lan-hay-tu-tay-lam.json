@@ -1,0 +1,138 @@
+{
+  "slug": "thu-lai-mot-lan-hay-tu-tay-lam",
+  "id": 2512,
+  "unit": "L133-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].left.text",
+      "quote": "Thử lại một hai lần cách vài phút, thường xong.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thân bài dạy lỗi tạm thời (hết thời gian chờ) là loại an toàn để thử lại, nhưng không nói rằng hết thời gian chờ nghĩa là không biết lần trước đã tới hay chưa - thử lại có thể gửi trùng nếu bước đó không có khoá chống trùng. Ý này chỉ có trong sim cuối (nằm trong mục gập 'Học sâu hơn') và trong scenario, nơi chính phiếu 4 'hết thời gian chờ' bị gửi trùng ba lần. Người học làm theo thân bài và quiz[0] sẽ cài thử lại cho bước gửi tiền/gửi thư mà không chống trùng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[3] hoặc comparison.left một câu: hết thời gian chờ có thể là lần trước đã đi qua, nên chỉ tự thử lại bước làm lại không gây hậu quả (hoặc có khoá chống trùng).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "thử một nghìn lần vẫn thiếu, thậm chí còn tạo ra yêu cầu trùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Đặt nguy cơ gửi trùng vào lỗi nội dung là ngược cơ chế: một yêu cầu bị từ chối vì thiếu số hoá đơn hay email không được gửi đi, nên thử lại không nhân đôi nó; trùng sinh ra khi thử lại lỗi hết thời gian chờ mà lần đầu đã thành công. Cùng ý lặp ở openingQuestion explanation ('Chạy lại liên tục với lỗi nội dung chỉ tạo thêm bản trùng'), comparison.right và realWorldExample.",
+      "nguon": null,
+      "de_xuat": "Viết lại: thử lại lỗi nội dung chỉ phí công và làm chậm việc chuyển người; nguy cơ trùng thuộc về thử lại lỗi tạm thời.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bước AI trả về kết quả khác nhau mỗi lần chạy lại cùng một yêu cầu. Điều này nói gì?",
+      "loai": "quiz",
+      "vi_sao": "Việc AI cho kết quả khác nhau với cùng đầu vào, và vì sao 'chạy lại tới khi vừa ý' không phải kiểm soát chất lượng, không được dạy trong thân bài; chỉ có ở một feedback của phương án sai trong aiLab và ở keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3]: lỗi kỹ thuật thì thử lại, còn kết quả AI chưa ưng thì thử lại chỉ là bốc thăm lại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "vì quy trình không còn gửi lại những phiếu vốn thiếu email",
+      "loai": "ky-thuat",
+      "vi_sao": "Phiếu thiếu email không gửi tới ai được, nên không thể là nguồn 'phiếu bị gửi trùng'; ví dụ thực tế minh hoạ đúng cơ chế sai ở whyItMatters.",
+      "nguon": null,
+      "de_xuat": "Đổi kết quả thành: số ca thiếu email được bổ sung trong ngày tăng, còn phiếu trùng giảm nhờ chỉ thử lại lỗi hết thời gian chờ có giới hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Thử lại thêm mười lần nữa, vì biết đâu lần thứ ba mươi dịch vụ sẽ hồi phục hoàn toàn",
+      "loai": "bien-tap",
+      "vi_sao": "Hai lần đã thử cộng mười lần nữa là lần thứ mười hai, không phải lần thứ ba mươi; con số tự mâu thuẫn trong phương án.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'biết đâu tới lần thứ mười hai'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Chuyển cho người bổ sung",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 24 ký tự cạnh ba nhiễu 78-83 ký tự - phương án ngắn nhất duy nhất, vi phạm luật 6; quiz[3] đáp án 47 cạnh 79-84 cũng lệch dải.",
+      "nguon": null,
+      "de_xuat": "Rút ngắn các nhiễu về khoảng 30-40 ký tự; không cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "Thêm header Idempotency-Key = don-an-001 vào POST /v1/orders",
+      "loai": "su-pham",
+      "vi_sao": "Bài thuộc track personal, không dạy header, POST hay mã 200, và ý 'việc làm lại không gây hậu quả thêm' không xuất hiện ở thân bài trước đó - sim đòi tiền đề chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Dạy ý chống trùng trong thân bài (xem finding ở comparison) và thêm vào task một câu giải thích Idempotency-Key là mã để máy chủ nhận ra lần gửi lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Hai loại lỗi, hai cách xử lý",
+      "loai": "bien-tap",
+      "vi_sao": "Một heading duy nhất cho cả bài; quy tắc hai loại lỗi được nhắc lại ở paragraph, feynman, flow, comparison, list và keyTakeaways mà không thêm góc nhìn; list và sim đứng liền closing không đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần 'thử lại có thể gửi trùng' và gộp comparison với paragraph sections[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Hỏi: nếu tôi chờ năm phút mà không đổi gì, lỗi có hết không?",
+      "loai": "su-pham",
+      "vi_sao": "Phép thử phân loại cần biết trước kết quả của việc chờ; lỗi như hết hạn đăng nhập hay vượt hạn mức gọi không vừa khít hai loại và bài không nói gì về chúng.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ đây là câu hỏi suy luận từ thông báo lỗi, và thêm một dòng: không chắc thì xếp vào 'chuyển người'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] sim.task",
+      "ket_qua": "khop",
+      "ghi_chu": "Body {\"product_id\": 1, \"quantity\": 1} hợp lệ qua python3 -m json.tool; mission idempotentOrder có trong lib/tools/mission-ids.json; engine.ts trả 200 kèm Idempotent-Replayed: true khi gửi lại cùng khoá, sản phẩm 1 có tồn kho 12."
+    },
+    {
+      "where": "sections[7] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mọi nhánh tới ending, không vòng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "goi-hai-lan-va-tinh-bat-bien",
+      "noi_dung": "Bài kia dạy hết thời gian chờ là trạng thái không biết lần gửi trước đã tới chưa nên gửi lại có thể trừ tiền hai lần; bài này dạy lỗi hết thời gian chờ là loại an toàn để thử lại và đặt nguy cơ trùng vào lỗi nội dung."
+    }
+  ],
+  "diem_manh": "Ẩn dụ cửa kẹt và cửa khoá rõ ràng, và scenario hai phiếu lỗi trong một buổi sáng cho người học áp đúng luật phân loại vào hai ca cụ thể.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng chỉ một heading và quy tắc hai loại lỗi được nói lại sáu lần mà không thêm ý."
+}

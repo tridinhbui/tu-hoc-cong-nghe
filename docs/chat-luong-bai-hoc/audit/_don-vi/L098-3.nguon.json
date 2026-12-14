@@ -1,0 +1,56 @@
+{
+  "unit": "L098-3",
+  "claims": [
+    {
+      "slug": "ty-le-loi-la-bao-nhieu-va-vi-sao-so-nho-van-dang-lo",
+      "where": "quiz[3].explanation",
+      "quote": "AI viết chữ rất trôi nhưng dự đoán con số như đoán chữ nên có lúc sai mà vẫn tự tin",
+      "claim": "AI dự đoán con số như đoán chữ nên có lúc tính sai mà vẫn tự tin; bảng tính đáng tin hơn cho phép tính chính xác.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+          "trich": "review the generated code, outputs, and assumptions before relying on the result"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+          "trich": "ChatGPT writes and runs Python code in a stateful Jupyter notebook environment"
+        }
+      ],
+      "de_xuat": "Giữ ý chính nhưng thêm điều kiện: 'khi AI trả lời thẳng trong khung chat mà không chạy công cụ tính'. Có thể thêm một câu: trợ lý có công cụ chạy mã thì phép tính đúng hơn, nhưng vẫn phải xem lại công thức và giả định nó dùng (ví dụ nhầm 2% thành 20% là lỗi đọc đề, công cụ không cứu được).",
+      "ghi_chu": "Câu hỏi đã giới hạn 'AI trong khung chat', và câu giải thích dùng 'có lúc' chứ không phải 'luôn', nên vẫn đúng ở thời điểm 2026-11. Trang trợ giúp của OpenAI xác nhận ChatGPT chạy Python cho một số tác vụ ('For some data-analysis tasks'), không phải mọi lúc, và chính OpenAI khuyên xem lại code, kết quả, giả định. Chưa tìm được nguồn chính thức đo tỷ lệ sai số học của mô hình khi không dùng công cụ; phần cơ chế 'đoán con số như đoán chữ' là cách diễn đạt đơn giản hoá, chấp nhận được ở mức người mới."
+    },
+    {
+      "slug": "bat-loi-ket-luan-ai-rut-ra-tu-bang-loi",
+      "where": "sections[3].text",
+      "quote": "nên AI thường nêu tên máy có số lỗi đếm được lớn nhất",
+      "claim": "Khi đọc bảng lỗi, AI thường chọn máy có số đếm lỗi lớn nhất thay vì so tỷ lệ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đổi 'thường' thành 'có thể': 'nên AI có thể nêu tên máy có số lỗi đếm được lớn nhất'. Áp dụng tương tự cho sections[0].text ('Nhưng nó hay chọn máy có số đếm lớn nhất') và sections[2].text ('AI đọc bảng nhanh nhưng hay chọn số đếm lớn nhất') — đổi 'hay' thành 'có thể'. Nếu muốn giữ 'thường', cần một phép thử có ghi lại (cùng bảng, nhiều lần, nhiều công cụ).",
+      "ghi_chu": "Tìm kiếm không ra nghiên cứu hay tài liệu chính thức nào đo hành vi 'chọn số đếm thay vì tỷ lệ' của LLM trên bảng dữ liệu; các bài về base-rate ở LLM (vd. arxiv 2406.11634) nói về thiên lệch khác, không chứng minh khẳng định này. Không có nguồn thì không hạ thành sai; phần dạy 'phải kiểm AI so tỷ lệ hay so số đếm' vẫn đúng bất kể tần suất."
+    },
+    {
+      "slug": "ghi-phieu-kiem-tra-chat-luong-de-ai-doc-duoc",
+      "where": "quiz[4].options[0] (đáp án đúng, correct = 0) và quiz[4].explanation",
+      "quote": "Dán vào ô chat là gửi dữ liệu ra ngoài, nên chỉ đưa phần cần dùng",
+      "claim": "Dán dữ liệu vào ô chat AI là gửi dữ liệu ra khỏi hệ thống công ty.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+          "trich": "When you use our services for individuals such as ChatGPT... we may use your content"
+        },
+        {
+          "url": "https://openai.com/business-data/",
+          "trich": "By default, we don't use inputs or outputs from ChatGPT Business, ChatGPT Enterprise"
+        }
+      ],
+      "de_xuat": "Giữ đáp án, nhưng làm rõ phạm vi trong explanation: 'Với công cụ AI chạy trên đám mây (bản công cộng hay bản doanh nghiệp), dữ liệu bạn dán được gửi tới máy chủ của nhà cung cấp; bản doanh nghiệp thường không dùng để huấn luyện nhưng dữ liệu vẫn rời mạng công ty. Chỉ AI tự triển khai trong hệ thống công ty mới không gửi ra ngoài.' Câu 'Dữ liệu bạn dán đi ra khỏi hệ thống của công ty' nên thêm 'thường' hoặc 'với công cụ đám mây'.",
+      "ghi_chu": "Đúng với đa số công cụ người học sẽ dùng (dịch vụ đám mây): nội dung dán vào được gửi tới máy chủ nhà cung cấp; với gói cá nhân OpenAI còn có thể dùng để huấn luyện trừ khi tắt, gói Business/Enterprise/API mặc định không huấn luyện nhưng vẫn là dữ liệu rời khỏi công ty. Ngoại lệ là mô hình tự triển khai nội bộ (on-prem/self-hosted) — không có nguồn trích riêng cho điểm này, nhưng nó theo định nghĩa. Đáp án vẫn là phương án đúng nhất trong bốn; chỉ cần nói rõ phạm vi, khuyên hỏi IT/pháp chế đã có sẵn trong explanation."
+    }
+  ]
+}

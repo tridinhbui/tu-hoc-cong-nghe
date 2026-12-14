@@ -1,0 +1,103 @@
+{
+ "slug": "khach-noi-bi-dau-bung-sau-bua-an",
+ "id": 2088,
+ "unit": "L090-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[6].left.text",
+   "quote": "Nếu vẫn còn khó chịu, bạn nên đến cơ sở y tế.",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài về khả năng ngộ độc thực phẩm nhưng không nói dấu hiệu cần đi khám ngay (sốt cao, nôn/tiêu chảy nhiều, mất nước, có máu, trẻ nhỏ/người già/phụ nữ có thai); 'nếu vẫn còn khó chịu' để khách tự chờ.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu trong tin nhắn mẫu: 'Nếu bạn sốt, nôn hay tiêu chảy nhiều, hãy đi khám ngay' và một dòng trong callout.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].text",
+   "quote": "Nếu có nhiều khách phản ánh cùng lúc hoặc khách nhắc đến cơ quan chức năng, hãy báo chủ quán ngay và hỏi chuyên gia về an toàn thực phẩm hoặc bộ phận pháp chế.",
+   "loai": "ky-thuat",
+   "vi_sao": "Khi nhiều khách cùng bị (đúng tình huống practicePrompt), việc phía quán cần làm ngoài 'báo chủ quán' — giữ lại mẫu/nguyên liệu nghi ngờ, tạm ngừng món nghi ngờ, và nghĩa vụ báo cơ quan y tế nếu có — không được nhắc; quán nhỏ cũng thường không có 'bộ phận pháp chế'.",
+   "nguon": null,
+   "de_xuat": "Thêm vào callout: giữ nguyên liệu/mẫu món liên quan, không xoá dữ liệu, và tra quy định báo cáo ngộ độc thực phẩm hiện hành để chủ quán biết khi nào phải báo cơ quan y tế.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[1]",
+   "quote": "Để có bằng chứng chứng minh khách nói không đúng nếu có tranh cãi về sau",
+   "loai": "quiz",
+   "vi_sao": "Ghi chép nội bộ thật sự cũng là bằng chứng khi có tranh chấp; nhiễu này sai ở động cơ 'chứng minh khách nói không đúng' chứ không ở công dụng, nên người hiểu bài có thể phân vân.",
+   "nguon": null,
+   "de_xuat": "Viết nhiễu rõ động cơ sai hơn, vd. 'Để có sẵn bằng chứng phản bác khách trước khi biết nguyên nhân'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vấn đề: hai phản xạ đều sai",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ có một heading; flow → list → comparison liền nhau (list và comparison không có paragraph nối, luật hình dạng 1).",
+   "nguon": null,
+   "de_xuat": "Thêm heading-mệnh đề và paragraph nối trước comparison, vd. vì sao tin nhắn đầu bị khách chụp lại và trích dẫn.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "summary.formula",
+   "quote": "Bày tỏ tiếc → hỏi món và thời điểm → khuyên đi khám nếu cần → ghi lại → báo chủ quán.",
+   "loai": "bien-tap",
+   "vi_sao": "Chuỗi 'nghe, hỏi, khuyên, ghi lại, báo' lặp gần nguyên văn ở paragraph sections[3], feynman oneLiner, diagram, flow, summary.formula, keyTakeaways và closing.lines[0].",
+   "nguon": null,
+   "de_xuat": "Để closing nêu góc nhìn mới (tin nhắn đầu là thứ khách giữ lại và có thể đưa ra sau này).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[0]",
+   "quote": "Nội dung khách nhắn và những điều quán không được hứa: nguyên nhân, đền bù",
+   "loai": "bien-tap",
+   "vi_sao": "'Hứa nguyên nhân' không thành nghĩa; ý là không được kết luận nguyên nhân và không được hứa đền bù.",
+   "nguon": null,
+   "de_xuat": "'…và những điều quán không được nói: kết luận nguyên nhân, lời hứa đền bù'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[1]",
+   "quote": "Bài sau: gom năm câu trả lời mẫu cho các phản hồi hay gặp.",
+   "loai": "su-pham",
+   "vi_sao": "Nối bài sau chỉ bằng câu 'Bài sau…'.",
+   "nguon": null,
+   "de_xuat": "Nối bằng nội dung: mẫu tin nhắn soạn ở bài này là một trong các mẫu sẽ gom.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "Nhận lỗi và hứa đền chi phí khám bệnh là cam kết pháp lý — tra: theo pháp luật Việt Nam hiện hành, lời nhận lỗi/hứa bồi thường qua tin nhắn có giá trị ràng buộc thế nào.",
+  "Nếu có nhiều khách phản ánh cùng lúc hoặc khách nhắc đến cơ quan chức năng, hãy báo chủ quán ngay và hỏi chuyên gia về an toàn thực phẩm — tra: quy định hiện hành (Luật An toàn thực phẩm 2010 và văn bản hướng dẫn của Bộ Y tế về ngộ độc thực phẩm) có buộc cơ sở kinh doanh ăn uống báo cơ quan y tế khi nghi có ngộ độc không, và có quy định lưu mẫu thức ăn áp dụng cho quán ăn nhỏ không."
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Tình huống nhạy cảm được xử lý đúng hướng: không chối, không nhận, không hứa, chuyển quyết định cho chủ quán; scenario có nhánh 'xoá tin nhắn' dạy giữ dữ kiện.",
+ "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ tiệm thuốc dễ hiểu; chuỗi năm bước lặp ở bảy chỗ và chỉ một heading."
+}

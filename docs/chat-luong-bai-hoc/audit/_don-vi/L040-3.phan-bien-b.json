@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "doi-co-20-phan-tram-nang-luc-du",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về nội dung: khái niệm 'quyết định theo sự kiện gần nhất / gia cố quá tay chỗ vừa hỏng' không xuất hiện ở sections nào; nó chỉ có trong explanation của chính câu quiz. Thân bài (callout sections[7] và kết scenario 'tinh-nang') chỉ dạy 'gia cố sau sự cố luôn đắt hơn', nên nhiễu [1] lặp gần nguyên câu ấy và có sức hút với người bám bài. Tiền đề 'gia cố ngay sau sự cố lớn có vấn đề gì' cũng lệch thực hành chuẩn: postmortem đòi làm các việc khắc phục để chống tái diễn. Tuy vậy mức High hơi nặng: nhiễu [1] tự lộ sai ở vế 'nên chờ tới quý sau', còn [0] và [2] yếu, nên người học vẫn tới được đáp án bằng loại trừ. Đáp án khoá không sai về mặt khái niệm, nhưng nó dựa vào phần không dạy và tiền đề gây tranh cãi.",
+    "bang_chung": "Đếm trong JSON sections: 'gần nhất'=0, 'quá tay'=0, 'quá mức'=0, 'vừa hỏng'=0, 'thiên lệch'=0; 'đắt hơn'=2 (callout S7 + scenario). https://sre.google/sre-book/postmortem-culture/ : \"the follow-up actions to prevent the incident from recurring\""
+  },
+  {
+    "slug": "case-bon-mo-hinh-trien-khai",
+    "where": "quiz[1].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections và explanation cấp bài không nói tới giới hạn vật lý của độ trễ. Thân bài chỉ có 'Biên: độ trễ thấp nhất tới người dùng' và explanation 'đưa tính toán về gần người dùng'. Khái niệm này chỉ có trong practicePrompt.explanation, phần người học vẫn thấy trong bài. Khẳng định đó đúng: nửa vòng trái đất ~20.037 km, chia cho ~204.000 km/s trong sợi quang, ra ~98 ms. Đây là kiến thức phổ thông và ba nhiễu kia đều yếu rõ, nên tác động thấp chứ không phải High.",
+    "bang_chung": "Đếm trong sections + explanation: 'vật lý'=0, 'ánh sáng'=0, 'khoảng cách'=0, 'sợi quang'=0. Phép tính: 20037/204000*1000 = 98.2 ms, khớp '~100ms' ở practicePrompt.explanation."
+  },
+  {
+    "slug": "case-bon-mo-hinh-trien-khai",
+    "where": "quiz[3].options[2]",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án khoá ('ràng buộc hiếm khi đồng nhất') được thân bài dạy (sections[4] 'Lai: khớp được ràng buộc khác nhau ở từng phần', keyTakeaways[3]) và có nguồn ngoài ủng hộ. Di chuyển dần, còn hệ thống cũ, đúng là một lý do có thật cho mô hình lai. Nhưng vế 'mà không phải quyết định dứt khoát' biến nó thành né quyết định, và xét câu hỏi 'vì sao phổ biến NHẤT' thì phương án khoá là lý do gốc hơn. Nguồn tôi đọc được (IBM) chỉ nêu hiện đại hoá hệ thống cũ chứ không nói rõ lộ trình chuyển dần là lý do chính. Không chứng minh được nhiễu này đúng ngang đáp án. Tối đa là mơ hồ nhẹ. Hết hạn mức tìm kiếm nên không tra thêm được khảo sát (vd Flexera).",
+    "bang_chung": "https://www.ibm.com/think/topics/hybrid-cloud : \"data sovereignty requirements that vary across industries and regions\"; cùng trang nêu \"the need to modernize legacy systems\" (không nói rõ chuyển dần)."
+  }
+]

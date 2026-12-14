@@ -1,0 +1,117 @@
+{
+  "slug": "tim-loi-trong-mo-ta-cong-cu-truoc-khi-dung",
+  "id": 2542,
+  "unit": "L136-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].segments[3].error",
+      "quote": "AI không biết nhanh là bấm xong ra kết quả ngay hay dưới một giây.",
+      "loai": "su-pham",
+      "vi_sao": "aiLab coi \"ra kết quả ngay\" là một trong các cách hiểu còn mơ hồ của \"nhanh\", nhưng callout sections[6] lại đưa \"bấm tính là hiện kết quả ngay\" làm bản viết lại đã đủ rõ, và quiz[1] khoá đúng phương án đó. Callout còn có nhãn \"mỗi từ cảm giác thay bằng một con số\" mà bản thay cho \"nhanh\" không có con số nào.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một mốc: \"bấm tính là hiện kết quả trong vòng 1 giây, không tải lại trang\" ở cả callout, quiz[1] và aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "\"Nhiều khách\" thành \"tối đa 5 người dùng chung, mỗi người thấy riêng dữ liệu của mình\"",
+      "loai": "su-pham",
+      "vi_sao": "Bài dùng \"khách\" theo hai nghĩa mà không nói ra: callout, aiLab và quiz[0] hiểu là người dùng công cụ, còn realWorldExample hiểu là khách hàng được tính tiền (\"một ô chọn khách nhưng không ai định nghĩa danh sách khách lấy từ đâu\"). Chính sự nhập nhằng khách hàng/người dùng là chỗ mơ hồ lớn nhất của câu mẫu, vậy mà quiz[0].explanation lại khẳng định \"'Khách' là từ thường ngày, hoàn toàn dùng được\".",
+      "nguon": null,
+      "de_xuat": "Nêu thẳng: \"nhiều khách\" có thể là nhiều khách hàng trong một bảng hoặc nhiều người cùng dùng công cụ - đó là chỗ đầu tiên phải hỏi lại; sửa quiz[0].explanation cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.choices[0].label",
+      "quote": "Bỏ dòng \"đẹp\", để AI chọn kiểu giao diện bình thường rồi chỉnh sau",
+      "loai": "su-pham",
+      "vi_sao": "Nhánh \"good\" thưởng đúng hai hành vi mà quiz[4] gọi là sai (\"Nhờ AI quyết định tức là cho phép nó đoán, đúng thứ ta đang tránh\"; \"bỏ hết các chỗ đó\"), mà không giải thích vì sao ở đây lại được. Ending \"Công cụ dựng đúng ngay lần đầu\" cũng hứa quá.",
+      "nguon": null,
+      "de_xuat": "Thêm vào text của node good một câu: phần giao diện người viết đã nói \"sao cũng được\" nên để AI chọn là chấp nhận rủi ro có chủ ý, khác với để AI đoán luật tính tiền; bỏ \"đúng ngay lần đầu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Nhờ người khác đọc bản mô tả mà không giải thích gì: họ hiểu khác bạn ở đâu?",
+      "loai": "bien-tap",
+      "vi_sao": "list sections[7] đứng giữa callout và scenario không có heading hay câu dẫn nào nói đây là ba cách soát thêm, nên người đọc không biết nó trả lời câu hỏi gì.",
+      "nguon": null,
+      "de_xuat": "Gộp ba ý vào một paragraph có câu chủ đề (\"Mắt mình khó thấy chỗ mơ hồ của chính mình, nên nhờ thêm hai người đọc: một đồng nghiệp và chính AI\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: lỗi trong mô tả không hiện ra ngay",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; flow, aiLab, callout, list, scenario nối nhau không tiêu đề nên không đọc ra được dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (\"Từ cảm giác và luật thiếu là hai loại chỗ AI phải đoán\") và trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chỉ tới khi kết quả lệch với phép tính tay của bạn thì mới lộ ra",
+      "loai": "su-pham",
+      "vi_sao": "Bài phân loại chỗ mơ hồ (từ cảm giác, luật thiếu) nhưng không giải thích cách biết một câu đã \"đủ rõ\": practicePrompt dùng tiêu chí \"kiểm được bằng cách thử nhập 0 hoặc 1000\", còn thân bài chưa từng nêu tiêu chí kiểm thử đó.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph này tiêu chí: một câu đủ rõ khi viết được một phép thử có kết quả đúng/sai cho nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Bỏ bốn chỗ đó cho gọn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu 21 ký tự cạnh ba phương án 43-54 ký tự, loại ngay vì quá cụt (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết thành sai lầm có lý do, vd. \"Xoá bốn câu đó cho mô tả ngắn lại, vì AI làm tốt hơn với yêu cầu gọn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Sau bài học này, bạn kế toán đọc lại bản mô tả trước khi gửi",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ thực tế tự nhắc tới \"bài học này\", phá khung tình huống.",
+      "nguon": null,
+      "de_xuat": "Viết \"Lần sau, bạn kế toán đọc lại bản mô tả trước khi gửi...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; đã đối chiếu aiLab, callout, quiz và scenario với nhau."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối spotError trên chính bản mô tả mẫu là bài thực hành đúng kỹ năng bài dạy, và quiz hỏi nhận diện chỗ mơ hồ thay vì định nghĩa.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp, ví dụ gần gũi; nhưng chỉ một heading và một list trôi không câu dẫn."
+}

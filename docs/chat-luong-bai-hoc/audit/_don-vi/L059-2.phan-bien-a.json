@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "kho-tu-xa-push-pull-clone",
+    "where": "sections[5].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tự tái hiện được đúng tình huống bài dạy (push bị từ chối vì hai bên cùng có commit mới) trên git 2.39.5 với HOME rỗng và GIT_CONFIG_NOSYSTEM=1: git pull trơn dừng với 'fatal: Need to specify how to reconcile divergent branches.' (exit 128), còn git pull --rebase chạy được và push lại thành công. Vậy câu 'pull về, hoà giải nếu cần, rồi push lại' cùng đáp án đúng của openingOptions ('bằng git pull') và sim task ('git pull để lấy bài') dẫn người học tới một lỗi fatal mà bài không nhắc. Công thức 'git pull = git fetch + git merge' (summary.formula, keyTakeaways[2], quiz[2].explanation) khớp mô tả 'default mode' trong tài liệu git nhưng không còn đúng như hành vi mặc định khi nhánh đã rẽ, từ khi git 2.33.1 chuyển cảnh báo thành lỗi. Bộ mô phỏng terminal (lib/tools/terminal/git.ts) cũng cho git pull trơn gộp luôn khi nhánh đã rẽ, nên ngộ nhận này còn được luyện tập thêm. Tôi hạ mức từ High xuống Medium vì: lỗi này không phá dữ liệu; git in sẵn gợi ý cách sửa (--rebase / --no-rebase / pull.rebase); khối mã sections[10] và bước 4 của flow sections[12] đều chỉ rõ git pull --rebase, nên bài vẫn có dạy lệnh đúng; còn nhiều người đã đặt pull.rebase hoặc pull.ff thì không gặp lỗi. Lời buộc đúng về bản chất nhưng bị đánh giá hơi nặng.",
+    "bang_chung": "Đã chạy trong scratchpad verify-run/L059-2-a: tạo kho bare, clone 'an' và 'binh'; binh push 2 commit, an commit 1 rồi push -> '! [rejected]' kèm hint 'integrate the remote changes (e.g., git pull ...)'. Chạy git pull -> 'hint: You have divergent branches and need to specify how to reconcile them.' / 'fatal: Need to specify how to reconcile divergent branches.' exit=128. git config --list --show-origin chỉ ra mỗi .git/config, không có pull.*. Chạy git pull --rebase -> 'Successfully rebased and updated refs/heads/main.', push sau đó 'c3c2705..cd447c6 main -> main'."
+  }
+]

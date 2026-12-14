@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "nhat-quan-cuoi-cung",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thân câu 'Điều gì nên được đo' không đòi chỉ số tốt nhất, và lượng tồn trong hàng đợi (backlog/consumer lag) là thứ thực sự nên đo - nó là proxy của độ trễ (độ trễ ≈ tồn / lưu lượng, đúng mô hình chart của bài). Đáp án khoá vẫn là lựa chọn tốt nhất vì đo trực tiếp trải nghiệm, nên đây là câu mơ hồ ở thân câu chứ không phải khoá sai; options[1] (số sự kiện mỗi giờ) yếu hơn: lưu lượng một mình không nói gì về độ lệch. Thổi phồng ở mức High; sửa bằng thân câu kiểu 'Con số nào phản ánh trực tiếp điều người dùng thấy'.",
+    "bang_chung": "sections[6] chart: 'Bản ghi đang lệch' = x*rate (độ trễ × lưu lượng) => tồn trong hàng đợi và độ trễ liên hệ trực tiếp; quiz[3].explanation chỉ lập luận 'phản ánh trải nghiệm người dùng', không loại trừ việc đo hàng đợi. Không tra được nguồn ngoài (hết lượt WebSearch)."
+  },
+  {
+    "slug": "phoi-hop-trien-khai-nhieu-doi",
+    "where": "quiz[0].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Số điểm giao tiếp nhiều không tự sinh ra nhu cầu triển khai đồng thời: nhiều điểm giao tiếp mà mọi thay đổi đều tương thích hai chiều thì không cần phối hợp, còn một điểm duy nhất có thay đổi phá vỡ là đủ để cần. Bài nói chuyện ranh giới cho trường hợp phối hợp LẶP LẠI giữa cùng hai đội (sections[4], quiz[4]), không phải cho một lần cần triển khai đồng thời. Đây là nhầm lẫn hợp lý giữa hai khái niệm - đúng loại nhiễu quy tắc 3 muốn.",
+    "bang_chung": "explanation: 'Đó luôn là dấu hiệu của một thay đổi phá vỡ tương thích chưa được chia nhỏ'; sections[2]: tương thích hai chiều thì 'thứ tự triển khai không còn quan trọng'; sections[4]: 'Nếu cùng hai đội liên tục phải phối hợp' (lặp lại)."
+  },
+  {
+    "slug": "duong-gang-va-phu-thuoc-noi-tiep",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Khẳng định 'thêm người vào bất kỳ đội nào cũng không rút ngắn được chuỗi' sai theo chính mô hình của bài: độ dài chuỗi nối tiếp = tổng các phần, nên rút ngắn bất kỳ phần nào trên đường găng (crashing trong CPM) là rút ngắn cả chuỗi. Bài tự thừa nhận việc nén từng phần rút ngắn chuỗi (nút tang-ca: 'Bạn nén được một phần'), và đơn vị tuần-người giả định việc chia được. Điều đúng hẹp hơn: thêm người vào đội đang CHỜ thì vô ích, và thêm người muộn bị định luật Brooks làm mất lãi. Mâu thuẫn bài pham-vi-va-danh-doi (còn nhiều tháng thì thêm người có thể có lãi). Lặp lại ở keyTakeaways[1], summary.formula, quiz[1]. Không lên Critical vì thông điệp chính 'cắt phụ thuộc' vẫn đúng và khoá câu hỏi không chỉ vào phương án sai rõ ràng.",
+    "bang_chung": "Tính: 3 phần × 2 tuần = 6 tuần; nếu đội đầu (1 người, 2 tuần-người theo sections[8]) thêm 1 người và việc chia được thì phần 1 = 1 tuần => chuỗi 5 tuần < 6. pham-vi-va-danh-doi keyTakeaways: 'còn nhiều tháng thì có thể có lãi'. Không tra được nguồn ngoài (hết lượt WebSearch)."
+  },
+  {
+    "slug": "duong-gang-va-phu-thuoc-noi-tiep",
+    "where": "practicePrompt.options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đội đứng đầu chuỗi là đội duy nhất đang chạy, tức đang nằm trên đường găng; thêm người vào đó (nếu việc chia được và còn đủ thời gian làm quen) rút ngắn được chuỗi - nên phương án này có thể bảo vệ được trước câu hỏi 'Cách nào thật sự rút ngắn được'. Phần buộc về options[3] thì yếu: một đội duy nhất vẫn phải làm dữ liệu -> API -> màn hình theo thứ tự; realWorldExample nói về chia theo miền (nhiều đội, mỗi đội một tính năng trọn vẹn), không phải dồn hết cho một đội. Hạ xuống Medium vì practicePrompt là câu hình thành, không vào điểm.",
+    "bang_chung": "sections[2].left: 'Thêm người vào một đội có thể rút ngắn phần của họ'; chuỗi = tổng các phần (explanation: 'tổng thời gian là tổng'). realWorldExample: 'nếu chia theo miền thì một đội làm trọn' - nói về cách chia đội, không phải gộp công việc."
+  },
+  {
+    "slug": "duong-gang-va-phu-thuoc-noi-tiep",
+    "where": "quiz[1].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Tiền đề 'thêm người không rút ngắn được chuỗi nối tiếp' sai như ở mục explanation. Thêm nữa, options[1] 'người mới cần thời gian để làm quen' chính là cơ chế Brooks mà pham-vi-va-danh-doi dạy và chấm điểm là lý do đúng cho việc thêm người không giúp; người học bài kia có lý do để chọn nó và bị chấm sai ở câu quiz có điểm này. Đáp án khoá chỉ đúng cho đội đang chờ (như explanation của câu: 'Đội thứ ba không thể bắt đầu sớm hơn'), không cho chuỗi nói chung.",
+    "bang_chung": "pham-vi-va-danh-doi quiz: 'Vì sao thêm người vào dự án đang trễ thường không giúp?' và bài mã ở đó mô hình hai tuần làm quen ('hai tuần làm quen được 3 + 3'). quiz[1].explanation tự giới hạn: 'Thêm người chỉ giúp khi nút thắt là năng lực'."
+  },
+  {
+    "slug": "duong-gang-va-phu-thuoc-noi-tiep",
+    "where": "sections[8].nodes.tang-ca.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Không cách đọc nào ra năm tuần rưỡi: mười ngày lịch × 3 = 30 ngày ≈ 4,3 tuần; mười ngày làm việc (5 ngày/tuần) = đúng hai tuần, chuỗi vẫn 6 tuần; kể cả tăng ca 6 ngày/tuần thì ra 5 tuần. Muốn 5,5 tuần mỗi phần phải ≈ 12,8 ngày lịch hoặc ≈ 9,2 ngày làm việc. Lỗi số có thật nhưng nằm trong lời kể một nhánh 'bad' của kịch bản, không chấm điểm - hạ từ High xuống Medium.",
+    "bang_chung": "python3: 3*10/7 = 4.2857; 3*10/5 = 6.0; 3*10/6 = 5.0; 5.5*7/3 = 12.83 ngày lịch; 5.5*5/3 = 9.17 ngày làm việc."
+  }
+]

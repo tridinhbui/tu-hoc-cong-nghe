@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "sao-luu-chua-khoi-phuc-thu-thi-chua-phai-sao-luu-cua-ban",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng, thậm chí còn nhẹ hơn thực tế: kiểm mã render cho thấy cả ba chỗ nhắc 'lưu ở nơi khác' (hàng feynman, summary.formula, keyTakeaways[4]) đều nằm trong mục gập 'Học sâu hơn'; summary và keyTakeaways còn bị khoá sau FreeRecallCard. Mạch chính (lead, heading, paragraph, chart, aiLab, callout, closing) không nói gì về vị trí bản lưu. Hàng feynman cũng chỉ liệt kê 'Bản lưu ở cùng ổ với dữ liệu chính' mà không nói vì sao rủi ro. Tuy vậy mức High là thổi phồng: câu hỏi trả lời được bằng suy luận thông thường, đáp án đúng không mâu thuẫn bài, explanation dạy lại ngay sau khi trả lời, và các phương án sai (nhất là 'Không có rủi ro nào') yếu nên câu không chấm sai người hiểu bài. Lỗi là quiz kiểm một ý mà thân bài hiển thị không dạy, nên Medium.",
+    "bang_chung": "lib/lesson-block-budget.ts planLessonBlocks: b.type === 'feynman' -> deep; flow (chỉ số 6) là khối VISUAL thứ hai sau chart (4) -> deep; scenario(8), sim(9) -> deep vì aiLab(5) là mainPractice. components/LessonPageClient.tsx: LessonSummaryCard và danh sách keyTakeaways được dựng bên trong <div id='lesson-deep-dive'> và trong <FreeRecallCard>; thẻ Feynman ở đó chỉ hiện keyTakeaways.slice(0, 3), bỏ mất keyTakeaways[4] 'Bản sao lưu nên nằm ở nơi khác với dữ liệu chính.' Văn bản paragraph(3), callout(7), lead(0) trong lib/lessons-data/sao-luu-chua-khoi-phuc-thu-thi-chua-phai-sao-luu-cua-ban.json không có cụm 'nơi khác', 'cùng ổ' hay 'nơi lưu riêng'."
+  }
+]

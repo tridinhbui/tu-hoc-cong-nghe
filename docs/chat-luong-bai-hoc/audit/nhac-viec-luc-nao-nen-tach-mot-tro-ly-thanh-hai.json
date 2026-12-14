@@ -1,0 +1,129 @@
+{
+  "slug": "nhac-viec-luc-nao-nen-tach-mot-tro-ly-thanh-hai",
+  "id": 2378,
+  "unit": "L119-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].segments[1].error",
+      "quote": "Giọng thân mật cho khách mâu thuẫn với dòng báo cáo khô ở dưới",
+      "loai": "dap-an",
+      "vi_sao": "Khoá spotError đánh dấu dòng 'Khi trả lời khách, xưng \"em\"…' là lỗi nhưng không đánh dấu dòng song song 'Khi soạn báo cáo, mở đầu bằng số liệu…' (segments[2]), dù cả hai là quy tắc có phạm vi một đối tượng và cái thực sự gây mâu thuẫn là segments[4] ('thư khách cũng theo cách này') - đã được đánh dấu riêng. Người hiểu bài để trống segments[1] sẽ trượt, vì SpotErrorLab yêu cầu bắt đủ mọi dòng có error.",
+      "nguon": null,
+      "de_xuat": "Bỏ error ở segments[1] (để segments[4] gánh mâu thuẫn), hoặc viết lại segments[1] thành một dòng không có phạm vi, vd. 'Luôn xưng \"em\" và dùng giọng thân mật, nhiều lời cảm ơn.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Tách hai trợ lý: một cho khách, một cho nội bộ, mỗi cái một bản dặn và kho nền",
+      "loai": "dap-an",
+      "vi_sao": "Thân bài nói 'Có một dấu hiệu chưa chắc phải tách, nhưng có cả ba thì nên.' (sections[3]) và scenario dạy bước đầu là 'Chia các dòng dặn theo người đọc kết quả để xem có mâu thuẫn không' trước khi tách. Câu luyện tập chỉ cho một dấu hiệu (một câu 'dạ anh chị') mà khoá đáp án 'tách ngay' - mâu thuẫn với chính bài; người áp dụng đúng quy tắc ba dấu hiệu bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Chia các dòng dặn theo người đọc để xem có quy tắc kéo hai phía không, rồi mới quyết tách', hoặc thêm vào đề đủ ba dấu hiệu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Hai việc cần hai bộ quy tắc khác nhau, nên cần tách hai trợ lý",
+      "loai": "dap-an",
+      "vi_sao": "Cùng mâu thuẫn ở dạng nhẹ hơn: câu mở đầu chỉ nêu dấu hiệu giọng lẫn mà kết luận 'cần tách', trái với ngưỡng 'một dấu hiệu chưa chắc phải tách' ở sections[3].",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành 'Có thể hai việc cần hai bộ quy tắc; cần xem bản dặn có quy tắc kéo hai phía không'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Dấu hiệu một: giọng văn lẫn, thư khách khô hoặc báo cáo thân mật quá.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nêu dấu hiệu nhưng không giải thích cơ chế vì sao giọng lẫn: trợ lý đọc toàn bộ bản dặn ở mỗi lần trả lời và phải tự đoán đầu vào thuộc việc nào. Không nêu cách thử rẻ hơn trước khi tách (ghi rõ việc/đối tượng ngay trong yêu cầu, chia bản dặn thành hai mục có tiêu đề), nên 'khi nào' và 'giới hạn' của việc tách chưa có.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph cơ chế và một câu về phương án trung gian, để quy tắc 'tách' có giới hạn rõ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Khi hai việc có người đọc khác nhau, mỗi việc xứng đáng một bản dặn riêng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng feynman.oneLiner ('Khi hai việc có người đọc khác nhau, hai người phụ trách…') và closing[0]; keyTakeaways[4] lặp quiz[4].explanation và comparison.right.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. cái giá bảo trì gấp đôi là lý do không tách sớm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba dấu hiệu nên tách",
+      "loai": "bien-tap",
+      "vi_sao": "Chỉ một heading cho cả bài; flow chia việc, comparison, aiLab, scenario không có heading dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần 'chia theo người đọc' và 'cái giá của việc tách'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bad_patch.text",
+      "quote": "Bạn lại thêm một dòng cấm, rồi một dòng nữa, và bản dặn lên 34 dòng.",
+      "loai": "bien-tap",
+      "vi_sao": "28 dòng + một dòng 'ấm áp hơn' + hai dòng cấm = 31, không phải 34; con số không khớp mạch kể.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 31, hoặc viết 'thêm dòng này tới dòng khác'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Có, vì trợ lý đọc được càng ít dòng càng chính xác tuyệt đối",
+      "loai": "quiz",
+      "vi_sao": "'chính xác tuyệt đối' là nhiễu vô lý, loại ngay; tương tự quiz[1].options[2] 'Theo tên người tạo trợ lý trong phòng' ngắn và không phải sai lầm thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Có, vì bài trước cho thấy bản dặn dài làm trợ lý bỏ sót quy tắc'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] aiLab spotError",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "validateInteractiveBlock không lỗi; đọc SpotErrorLab: qua khi bắt đủ mọi segment có error và tối đa 1 đánh dấu thừa."
+    },
+    {
+      "where": "sections[7] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "validateInteractiveBlock: không dead end, không vòng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Mỗi trợ lý chỉ thấy bản dặn của riêng nó, nên quy tắc chung phải có trong cả hai. - ở 2026-11 các nền tảng (vd. chỉ dẫn cấp tổ chức/workspace) có cho một bộ chỉ dẫn chung áp vào nhiều trợ lý không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "dan-qua-dai-tro-ly-lan-lon-yeu-cau",
+      "noi_dung": "Bài 4 có keyTakeaway 'Nếu vẫn quá dài, tách thành hai trợ lý mỗi bên một việc.' - coi độ dài là tác nhân tách; bài này dạy 'Dài chưa phải lý do tách; mâu thuẫn mới là lý do.' Không trái hẳn (bài 4 có điều kiện 'mỗi bên một việc') nhưng hai bài nên dùng cùng một tiêu chí."
+    }
+  ],
+  "diem_manh": "Scenario với con số 9/12/7 dòng và nhánh rò rỉ giá vốn cho thấy rủi ro kho nền dùng chung rất cụ thể.",
+  "giong_van": "Câu ngắn, ví dụ đời thường dễ hiểu, nhưng nhiều trường lặp cùng một câu kết luận và chỉ có một heading."
+}

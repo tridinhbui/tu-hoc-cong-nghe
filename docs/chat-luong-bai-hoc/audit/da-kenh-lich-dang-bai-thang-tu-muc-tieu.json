@@ -1,0 +1,132 @@
+{
+  "slug": "da-kenh-lich-dang-bai-thang-tu-muc-tieu",
+  "id": 2216,
+  "unit": "L103-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "4 bài mỗi tuần (= 3 giờ × 1,5 giờ, nhân thay vì chia cho thời gian một bài)",
+      "loai": "quiz",
+      "vi_sao": "Phép tính ghi trong phương án nhiễu cho 3 × 1,5 = 4,5 chứ không ra 4; chỉ lời giải mới nói \"làm tròn xuống 4\". Phương án tự nó mang một phép tính không ra con số ghi bên cạnh.",
+      "nguon": null,
+      "de_xuat": "Ghi đủ trong phương án: \"4 bài mỗi tuần (= 3 giờ × 1,5 giờ = 4,5, làm tròn xuống; nhân thay vì chia)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "phần còn lại là họp, duyệt và việc phát sinh",
+      "loai": "ky-thuat",
+      "vi_sao": "Thanh trượt \"Phút làm một bài (kể cả duyệt)\" đã tính duyệt vào mỗi bài, rồi caption lại trừ duyệt vào phần giờ không dành cho đăng bài: thời gian duyệt bị trừ hai lần, và công thức của biểu đồ không khớp công thức \"giờ ÷ giờ mỗi bài\" mà quiz và keyTakeaways dạy.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"duyệt\" khỏi caption (\"phần còn lại là họp và việc phát sinh\"), và nói một câu rằng hệ số này chính là phần đệm mà bài khuyên chừa ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "2 bài mỗi tuần (= 3 giờ ÷ 1,5 giờ mỗi bài)",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi lịch \"vừa sức\" và khoá 2 bài - dùng hết 100% ba giờ, không còn đệm. Với đúng đầu vào ấy (3 giờ, 90 phút), biểu đồ của chính bài ở giá trị mặc định 70% cho 1 bài/tuần, còn keyTakeaways và flow bắt buộc chừa đệm. Không có phương án \"1 bài\" nên khoá không sai, nhưng bài tự mâu thuẫn về con số người học sẽ dùng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"tối đa bao nhiêu bài nếu không chừa đệm\" hoặc thêm vào lời giải rằng 2 là trần, lịch vừa sức thật còn phải trừ đệm như biểu đồ cho thấy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "AI luôn xếp nhiều hơn mức nhóm làm nổi, vì nó không thấy mệt.",
+      "loai": "su-pham",
+      "vi_sao": "Lý do sai cơ chế và mâu thuẫn trong bài: đoạn sections[3] nói đúng rằng AI xếp đầy vì không được cho biết nguồn lực, còn quiz[2].explanation lại nói \"AI không xếp thừa một cách có hệ thống\". \"Luôn\" và \"không thấy mệt\" là nhân hoá, dạy người học một nguyên nhân không đúng.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Khi không được cho biết số giờ, AI xếp theo một nhóm truyền thông đầy đủ\" - cùng nguyên nhân với đoạn mở đầu, bỏ \"luôn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[0]",
+      "quote": "Bước 1 - Ghi giờ thật mỗi tuần và số phút bạn mất cho một bài.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước lặp gần nguyên flow sections[5] và diagram; nó đứng ngay trước closing nên thành hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1 và 3).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list thành paragraph nói phần flow chưa nói: cách đo phút thật (bấm giờ một bài, kể cả vòng duyệt) và cách chọn bài nào cắt trước khi số bài vượt trần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Lập lịch đăng bài tháng từ mục tiêu và nguồn lực thật",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề và whyItMatters hứa lịch \"từ mục tiêu\" cho ba kênh (web, mạng xã hội, email), nhưng thân bài chỉ có một bước flow một câu về mục tiêu và không nói gì về chia bài giữa các kênh hay bài nào phục vụ mục tiêu. Cả bài chỉ có một heading và một paragraph; cơ chế (năng lực = giờ ÷ phút mỗi bài, đệm) được nêu chứ ít khi được giải thích vì sao.",
+      "nguon": null,
+      "de_xuat": "Đổi khối comparison (lặp ý với flow) thành paragraph giải thích cách đi từ mục tiêu tới việc chọn bài và kênh khi chỉ đủ giờ cho 2 bài; viết heading mệnh đề cho phần đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[3].label",
+      "quote": "để dư một tuần đệm",
+      "loai": "bien-tap",
+      "vi_sao": "Diagram nói để một tuần đệm, flow và application nói mỗi tuần một buổi trống, quiz[2] nói \"một tuần đệm hoặc một buổi trống\" - ba cách nói về cùng một con số cho người học.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một cách: \"mỗi tuần một buổi đệm\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s1.text",
+      "quote": "Đến tuần thứ hai bạn mới làm được 3 bài và đã tồn 4 bài.",
+      "loai": "bien-tap",
+      "vi_sao": "Với lịch 5 bài/tuần, làm 3 bài thì sau tuần đầu tồn 2, sau hai tuần tồn 7; con số 4 không ra từ phép tính nào trong tình huống.",
+      "nguon": null,
+      "de_xuat": "Viết \"Hết tuần thứ hai bạn mới làm được 3 trên 10 bài\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python ở các biên thanh trượt (x 1..10, phut 15/180, phan 40/100): luôn hữu hạn; mặc định x=3, 90 phút, 70% cho 1 bài."
+    },
+    {
+      "where": "quiz[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "3 ÷ 1,5 = 2 đúng khoá; 3 × 1,5 = 4,5 chứ không phải 4 như phương án ghi."
+    },
+    {
+      "where": "sections[8].nodes",
+      "ket_qua": "khop",
+      "ghi_chu": "180 ÷ 75 = 2,4 nên \"khoảng 2 bài\"; 3 × 75 phút = 3,75 giờ khớp nhánh bad_hope."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "4 ÷ 2 = 2 bài, khoá đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError dùng đúng ràng buộc người học vừa nêu (không video, không ngân sách, chưa có lời khen) và phép tính trong scenario khớp tới từng phút.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng thực tế văn phòng; nhưng bài chỉ có một heading, ý \"cắt cho vừa giờ\" lặp ở sáu chỗ và ẩn dụ xe buýt nằm trong feynman bị gập."
+}

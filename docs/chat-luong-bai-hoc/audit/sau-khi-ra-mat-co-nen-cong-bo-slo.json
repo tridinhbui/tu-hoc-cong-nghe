@@ -1,0 +1,145 @@
+{
+  "slug": "sau-khi-ra-mat-co-nen-cong-bo-slo",
+  "id": 1020,
+  "unit": "L040-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Công bố ở mức thấp hơn hai bậc để chắc chắn không bao giờ vi phạm",
+      "loai": "quiz",
+      "vi_sao": "Bài tự mâu thuẫn về điều được hỏi: quiz[2] khoá 'Chưa công bố' khi còn thay đổi lớn phía trước, nhưng comparison 'Cam kết đúng lúc' nói công bố thấp hơn mức đã đo 'nên vẫn còn chỗ cho những thay đổi lớn', practicePrompt khoá 99,5% vì 'còn chỗ cho thay đổi lớn', và scenario đi đường công bố 99,5% rồi chuyển cơ sở dữ liệu quý sau tới kết thúc good. Người học theo phần thân bài sẽ chọn phương án này và bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một quy tắc: hoặc 'công bố thấp hơn mức đo đủ để hấp thụ thay đổi lớn đã biết' (và sửa quiz[2]), hoặc 'làm xong thay đổi lớn trước' (và sửa comparison, practicePrompt, nhánh low/ok của scenario).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao thị trường thường đọc việc một sản phẩm trẻ công bố SLO cao là tín hiệu đáng ngờ?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm bị hỏi mà thân bài không dạy: không khối nào nói thị trường đọc SLO cao như tín hiệu, hay rằng cam kết cao ngụ ý kiến trúc đã hết thay đổi lớn. Khẳng định 'thị trường thường đọc' cũng không có nguồn.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm một đoạn trong thân bài dạy ý 'con số cao ngầm nói kiến trúc đã ổn định', hoặc đổi câu hỏi về hệ quả đã dạy (thay đổi lớn bị hoãn).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.high.text",
+      "quote": "Con số cao hơn mức tốt nhất bạn từng đạt",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với dữ liệu của chính bài: biểu đồ ngay sau cho quý 2 chỉ 35 phút hỏng (≈ 99,973%) và quý 4 50 phút (≈ 99,961%), đều tốt hơn 99,95%. 99,95% cao hơn mức THẤP NHẤT đã giữ, không phải mức tốt nhất; caption cũng nói đúng là bị vượt ở hai trong bốn quý chứ không phải ngay quý đầu.",
+      "nguon": null,
+      "de_xuat": "Viết 'Con số cao hơn mức thấp nhất bạn từng giữ, nên ngân sách bị vượt ở những quý xấu như quý 1 và quý 3'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.start.text",
+      "quote": "mức thấp nhất từng đạt là 99,9% (có quý chỉ 99,92%)",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tự mâu thuẫn: nếu mức thấp nhất là 99,9% thì 99,92% không phải 'chỉ'; cũng không khớp biểu đồ (quý 3 ≈ 99,907%).",
+      "nguon": null,
+      "de_xuat": "Viết 'mức thấp nhất từng đạt là 99,9% (quý 3), các quý khác từ 99,93% tới 99,97%'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Ba kỳ gần nhất đo được 99,93% / 99,81% / 99,95%. Nên công bố mức nào?",
+      "loai": "su-pham",
+      "vi_sao": "Tỷ lệ lỗi ba kỳ là 0,07% / 0,19% / 0,05% - chênh gần bốn lần, đúng dấu hiệu 'Số liệu độ tin cậy giữa các kỳ còn chênh nhau nhiều lần' mà sections[6] nói là chưa nên cam kết, và application nói 'dải dao động còn rộng thì chưa công bố'. Câu luyện tập không có phương án 'chưa công bố' nên buộc người học cam kết trái với quy tắc của bài.",
+      "nguon": null,
+      "de_xuat": "Thêm phương án 'Chưa công bố - dải còn chênh gần bốn lần' làm đáp án, hoặc đổi số liệu thành dải hẹp (vd. 99,93 / 99,91 / 99,95).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].variables[2].symbol",
+      "quote": "Growth",
+      "loai": "bien-tap",
+      "vi_sao": "Khối formula tiêu đề 'Hai điều kiện phải cùng đúng' nhưng có bốn biến; ký hiệu 'Growth' gắn với 'Chi phí cơ hội', 'Head' không giải thích; không có công thức nào kết hợp chúng. Đây là danh sách mặc áo công thức.",
+      "nguon": null,
+      "de_xuat": "Đổi thành list hoặc comparison hai điều kiện, hoặc viết một quy tắc thật: SLO công bố ≤ mức thấp nhất đo được − phần dự phòng cho thay đổi đã biết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.start.text",
+      "quote": "Kinh doanh muốn công bố 99,95% để chốt hợp đồng",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dùng 'SLO công bố' cho thứ đi vào hợp đồng với khách và có vi phạm/bồi thường - tức SLA theo bài sli-slo-va-sla ('SLA: hợp đồng với khách hàng, có tiền phạt'). SLO, SLA và ngân sách lỗi đều không được định nghĩa hay nhắc lại trong bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nhắc: SLO công bố trên trang trạng thái khác SLA trong hợp đồng; mục tiêu nội bộ phải chặt hơn mức công bố.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Một số chín ít hơn mà giữ được luôn tốt hơn một số chín nhiều mà phải xin lỗi",
+      "loai": "bien-tap",
+      "vi_sao": "list → formula liền nhau, rồi list → comparison liền nhau không có đoạn nối; heading 'Ba dấu hiệu chưa nên cam kết' là nhãn. Lead và closing cùng ý 'chuyển rủi ro sang chỗ khó thấy'; keyTakeaways[0] chép nguyên văn từ explanation.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph nối giữa các khối liệt kê; viết lại closing và keyTakeaways[0] để thêm góc nhìn thay vì chép.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Một đợt di trú dữ liệu bình thường đã vượt xa mức đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá: nhiều đợt di trú được làm không gián đoạn (ghi kép, chuyển dần); 4,32 phút/tháng đúng nhưng 'bình thường đã vượt xa' không đúng chung.",
+      "nguon": null,
+      "de_xuat": "Viết 'Một đợt di trú có gián đoạn dù ngắn cũng có thể vượt mức đó'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] chart.caption",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: quý 90 ngày = 129.600 phút; 0,1% = 129,6; 0,05% = 64,8; quý 1 (90) và quý 3 (120) vượt 64,8 - đúng 'hai trong bốn quý'."
+    },
+    {
+      "where": "quiz[1].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "99,99% của 30 ngày = 4,32 phút - đúng 'hơn bốn phút mỗi tháng'."
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "Trung bình (99,93 + 99,81 + 99,95)/3 = 99,897 ≈ 99,9%."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Vì sao thị trường thường đọc việc một sản phẩm trẻ công bố SLO cao là tín hiệu đáng ngờ? — có nguồn nào cho thấy thị trường/khách hàng thật sự đọc như vậy không"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "sli-slo-va-sla",
+      "noi_dung": "Bài kia: SLO là mục tiêu nội bộ, SLA là hợp đồng với khách có tiền phạt; bài này gọi cam kết dùng để chốt hợp đồng là 'SLO công bố'."
+    }
+  ],
+  "diem_manh": "Đặt câu hỏi thời điểm cam kết như một bài toán chi phí cơ hội, và biểu đồ ngân sách phút theo quý có phép tính đúng, tự kiểm được.",
+  "giong_van": "Giọng tự nhiên, câu gọn, nhưng tiêu đề viết hoa kiểu Title Case, heading là nhãn và các khối liệt kê đứng liền nhau."
+}

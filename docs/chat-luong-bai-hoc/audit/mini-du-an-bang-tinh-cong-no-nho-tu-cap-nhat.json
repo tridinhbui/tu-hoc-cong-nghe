@@ -1,0 +1,130 @@
+{
+  "slug": "mini-du-an-bang-tinh-cong-no-nho-tu-cap-nhat",
+  "id": 2449,
+  "unit": "L126-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Công thức tổng theo điều kiện, tra cứu thông tin khách và tô màu theo hạn",
+      "loai": "quiz",
+      "vi_sao": "Quiz khẳng định tra cứu thông tin khách là một trong ba phần phải ghép, nhưng thân bài không hề dạy tra cứu nằm ở đâu trong bảng công nợ: đoạn 'Bảng gồm ba khối' liệt kê dữ liệu, phần tính, tín hiệu (không có tra cứu), aiLab chỉ dựng SUMIFS, các bước ở sections[6] không có bước tra cứu. Câu mở đầu lại gọi nó là 'tra cứu giá' còn quiz gọi 'tra cứu thông tin khách' - người học không biết bảng tra cái gì từ đâu.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text: nói rõ khối tra cứu (ví dụ cột Nhóm khách/Hạn mức tra từ sheet Danh sách khách bằng hàm tra cứu của bài 7), hoặc sửa quiz và câu mở đầu cho khớp ba khối thân bài thật sự dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khối thứ hai là phần tính: tổng công nợ quá hạn và tổng theo nhóm ngày trễ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không nói số ngày trễ tính thế nào (hôm nay trừ hạn), không đưa công thức chia nhóm 1-7/8-30/trên 30 ngày dù Bước 2 và quiz[3] đều dựa vào nó, và không giải thích vì sao dữ liệu xấu làm vỡ bảng (ô chữ bị hàm cộng bỏ qua im lặng, ô ngày trống bị coi như ngày rất xa trong quá khứ nên quy tắc 'hạn nhỏ hơn hôm nay' tô đỏ). Lý do lỗi chỉ hiện trong scenario, nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Viết dài paragraph sections[3] thành 2-3 đoạn có cụm in đậm: cách tính ngày trễ và nhóm, và vì sao từng loại dòng xấu làm sai tổng/màu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "Thêm một ô kiểm tra tổng đặt cạnh tổng quá hạn để lần sau thấy ngay khi lệch.",
+      "loai": "su-pham",
+      "vi_sao": "Ô kiểm tra tổng là cách phòng lỗi chính của bài (realWorldExample, scenario good ending 'Ô kiểm tra tổng báo ngay khi có dòng chưa đọc được'), nhưng không chỗ nào nói nó chứa công thức gì hoặc so cái gì với cái gì (ví dụ đếm ô không trống so với đếm ô là số trong cột Số tiền). Người học không tự dựng được.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout hoặc paragraph một ví dụ ô kiểm tra cụ thể và điều nó phát hiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Công thức đọc cả cột tự tính những dòng thêm sau.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng, nhưng thiếu điều kiện: nếu người học đặt ô tổng ở cuối chính cột Số tiền (cách làm phổ biến) thì công thức đọc cả cột B:B tham chiếu vòng tới chính nó. Bài dạy 'đọc cả cột' như quy tắc chung mà không nói ô tổng phải nằm ngoài cột được cộng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: ô tổng và ô kiểm tra đặt ở cột khác hoặc sheet khác, không đặt dưới cột đang được cộng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Để giảm số tiền nợ thật",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu vô nghĩa, bị loại ngay khi đọc (AGENTS.md luật 4); cùng với quiz[0].options[3] 'Một ảnh chụp bảng số liệu gửi qua tin nhắn mỗi ngày' và quiz[0].options[0] 'Chỉ tô màu...' biến câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Để tính lãi phạt theo từng nhóm ngày trễ' hoặc 'Để biết khách nào nợ nhiều tiền nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Nhập thử vài dòng xấu như mã sai, ngày trống hoặc số tiền có chữ rồi xem bảng phản ứng ra sao",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 93 ký tự so với 65-67 của ba nhiễu (dài nhất rõ rệt, ngoài dải ±20%); quiz[0] cũng vậy (73 so với 51-57). Ngoài ra quiz[4] gần như chép lại câu mở đầu với cùng bốn ý phương án, và practicePrompt hỏi lại đúng ý đó lần thứ ba.",
+      "nguon": null,
+      "de_xuat": "Viết lại quiz[4] thành câu chẩn đoán khác (ví dụ dòng xấu nào làm tổng thiếu mà không báo lỗi), kéo dài một nhiễu ở quiz[0].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bảng gồm ba khối",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading và nó là nhãn chứ không phải mệnh đề; ý quan trọng nhất của bài (thử dữ liệu xấu) không có heading hay đoạn giải thích nào trong thân bài, chỉ có list bước và scenario gập. Đọc heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (ví dụ 'Ba khối, và khối nào vỡ khi dữ liệu xấu'), đổi list sections[6] thành paragraph mang phần cơ chế thử dòng xấu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Nhưng bảng chỉ thật sự hữu ích khi người khác nhập dữ liệu vào mà nó không vỡ, nên bạn phải thử nó với dữ liệu xấu trước.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'thử dữ liệu xấu trước khi giao' lặp ở whyItMatters, lead, explanation, feynman.oneLiner, summary.keyIdea, summary.commonMistake, keyTakeaways[2], closing[0], câu mở đầu, quiz[4] và practicePrompt - nhưng không chỗ nào thêm góc nhìn mới (vì sao vỡ, vỡ thế nào).",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở lead và closing, cho các trường khác thêm góc nhìn cụ thể (loại lỗi im lặng, cách phát hiện).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Ba bài trước cho bạn ba công cụ rời.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba công cụ được ghép (tổng theo điều kiện, tra cứu, tô màu) nằm ở bài 6, 7 và 9 của chặng; ba bài ngay trước là 7, 8, 9, trong đó bài 8 (ô chữ trông như số) lại chính là bài giải thích lỗi 'số tiền có chữ đ' mà bài này dựa vào nhưng không nhắc tới.",
+      "nguon": null,
+      "de_xuat": "Nói 'Các bài 6, 7 và 9 cho bạn ba công cụ; bài 8 cho bạn biết vì sao ô chữ làm tổng thiếu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "hỏi bộ phận pháp chế hoặc kế toán trưởng trước khi đưa vào bảng",
+      "loai": "su-pham",
+      "vi_sao": "Đối tượng của bài là người bán hàng hoặc cho vay nhỏ, chủ cửa hàng 30 khách quen - thường không có bộ phận pháp chế hay kế toán trưởng; lời khuyên không làm theo được.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'hỏi kế toán hoặc người tư vấn thuế của bạn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[5].responses[0].text", "ket_qua": "khop", "ghi_chu": "Mô phỏng ngữ nghĩa SUMIFS(B:B, C:C, \"<\"&TODAY(), D:D, \"<>Đã trả\") bằng Python với ví dụ 3 dòng (3 triệu hạn hôm qua chưa trả, 2 triệu hạn hôm qua đã trả, 4 triệu hạn mai): ra 3, đúng như bài ghi. Không có LibreOffice để chạy công thức thật."},
+    {"where": "sections[7].nodes.s2.text", "ket_qua": "chi-doc", "ghi_chu": "Thêm dòng số tiền dạng chữ và dòng ngày trống vào mô phỏng: tổng vẫn 3, tức ô chữ bị bỏ qua im lặng và ngày trống không được cộng - khớp mô tả của scenario. Việc ngày trống bị tô đỏ suy từ quy tắc 'hạn nhỏ hơn hôm nay' (ô trống được coi là 0) theo kiến thức chuẩn của Excel/Sheets."},
+    {"where": "quiz[2]", "ket_qua": "khop", "ghi_chu": "Tính lại: 3 + 2 = 5 triệu; 3 + 2 + 4 = 9; các chú thích số học trong phương án nhiễu đúng."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Công thức SUMIFS trong aiLab đúng và đi kèm ví dụ ba dòng có đáp án để cộng tay đối chiếu, scenario mô tả đúng lỗi im lặng của ô chữ trong cột tiền.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên và cụ thể, nhưng bài chỉ có một heading dạng nhãn và ý chính được nhắc lại ở gần mười trường mà không đào sâu thêm."
+}

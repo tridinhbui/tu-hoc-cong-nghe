@@ -1,0 +1,144 @@
+{
+  "slug": "kiem-so-lieu-trong-cau-tra-loi-voi-bang-goc",
+  "id": 2287,
+  "unit": "L110-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 53.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "3,2 tỷ và 3,2 triệu khác nhau ba nghìn lần",
+      "loai": "ky-thuat",
+      "vi_sao": "1 tỷ = 1.000 triệu nên 3,2 tỷ / 3,2 triệu = 1.000 lần (đã tính: 3,2e9/3,2e6 = 1000), không phải ba nghìn. Sai phép quy đổi đơn vị trong chính bài dạy kiểm đơn vị, và mâu thuẫn với practicePrompt.explanation ('120 nghìn và 120 triệu cách nhau 1.000 lần').",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'khác nhau một nghìn lần'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bốn dạng này đều nhìn hợp lý, nên chỉ có đối chiếu mới phát hiện được.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ liệt kê bốn dạng lệch trong một đoạn; không giải thích vì sao trợ lý hay nhầm hàng/cột (bảng bị trải thành chuỗi chữ nên mất thẳng hàng, tiêu đề đơn vị nằm xa ô) hay vì sao nó cộng sai (sinh số theo từng token chứ không tính). Thiếu cơ chế nên người học không biết bảng nào rủi ro hơn.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn 'how it works' giải thích từng bước và khi nào nên bắt trợ lý chỉ rõ ô/hàng hoặc tính bằng bảng tính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[1].label",
+      "quote": "Chỉ kiểm con số đầu tiên",
+      "loai": "bien-tap",
+      "vi_sao": "Biểu đồ vẽ đường x*rate/100 cạnh một đường hằng rate/100: chỉ minh hoạ điều hiển nhiên 'kiểm nhiều thì thấy nhiều', không cho thấy cơ chế nào của bài (loại lệch, xác suất có ít nhất một lỗi).",
+      "nguon": null,
+      "de_xuat": "Thay bằng chart xác suất có ít nhất một số lệch 1-(1-rate)^x theo số con số trong câu trả lời, hoặc dùng flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn chỗ con số hay lệch",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; trực giác (feynman) bị gập vào 'Học sâu hơn'; phần còn lại là chuỗi chart → aiLab → comparison → callout → scenario → list → closing.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho từng bước lập luận (nhầm vị trí, nhầm đơn vị, phép tính).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[1]",
+      "quote": "Bước 2 - Mở bảng gốc, tìm đúng hàng và đúng cột.",
+      "loai": "bien-tap",
+      "vi_sao": "List chép lại gần nguyên diagram bốn bước, và đứng sát closing không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nói thứ tự ưu tiên kiểm khi ít thời gian.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Đối chiếu với bảng gốc là cách duy nhất để biết.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý lặp ở sections[3] ('chỉ có đối chiếu mới phát hiện được'), comparison, summary.keyIdea và closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Con số lệch thường không phải do trợ lý bịa, mà do lấy nhầm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định khái quát không có căn cứ, và ngay aiLab sau đó dạy một số 'không có trong bảng' (980) - tức là bịa hoặc đảo số, không phải lấy nhầm ô.",
+      "nguon": null,
+      "de_xuat": "Viết 'có thể do lấy nhầm ô hoặc do sinh ra một số không có trong bảng' và nêu cả hai dạng.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Trợ lý chắc chắn bịa số, vì 800 không thể nằm ở cột Kế hoạch",
+      "loai": "quiz",
+      "vi_sao": "Phương án tự mâu thuẫn với tiền đề câu hỏi (đã thấy 800 ở cột Kế hoạch), bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Không sao, vì kế hoạch và thực tế thường chỉ chênh vài phần trăm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[0].explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: 3.2e9/3.2e6 = 1000.0, bài ghi ba nghìn lần."
+    },
+    {
+      "where": "quiz[4].options",
+      "ket_qua": "khop",
+      "ghi_chu": "320+410+290+380=1400 (lệch 80); 320+410+290+330=1350 (lệch 130); 1500-1480=20."
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "450.000 nghìn đồng = 450 triệu."
+    },
+    {
+      "where": "sections[5].segments[3].error",
+      "ket_qua": "khop",
+      "ghi_chu": "910-640=270."
+    },
+    {
+      "where": "sections[8].nodes.bad2.text",
+      "ket_qua": "khop",
+      "ghi_chu": "85-58=27; realWorldExample 1320-1250=70."
+    },
+    {
+      "where": "sections[4] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Hai biểu thức hữu hạn ở x=1..20, rate 5..30."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Con số lệch thường không phải do trợ lý bịa, mà do lấy nhầm. — có dữ liệu nào về tỷ lệ lấy nhầm ô so với sinh số không có trong bảng?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab đưa bảng gốc thật nên người học đối chiếu được, quiz có câu tính tổng với nhiễu mang phép tính đúng.",
+  "giong_van": "Rõ, câu ngắn, ví dụ quen với nhân viên văn phòng; khung lặp khuôn cả chặng và list cuối chép lại diagram."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "da-kenh-mot-tin-ba-kenh-khong-sao-chep",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'AI không nhớ giữa các cuộc trò chuyện.' là khẳng định tuyệt đối, không có rào đón, dùng để bác phương án nhiễu 'AI sẽ nhớ nhầm và viết sai hẳn sang các kênh khác vào lần sau'. Nó mâu thuẫn trực tiếp với bài 2247 (bo-nho-cua-cong-cu-nho-gi-ve-ban) của chính kho, vốn dạy rằng một số công cụ ghi nhớ giữa các cuộc, và sai với thực tế (ChatGPT Memory, ghi nhớ của Claude/Gemini). Lỗi có thật, vi phạm tinh thần quy tắc 5 (không mâu thuẫn bài khác). Tuy nhiên không làm sai đáp án: đáp án 0 vẫn đúng và nhiễu vẫn sai vì rủi ro chính là khách nhận hai thông tin khác nhau. Lập luận 'người học dán thông tin nhạy cảm' là suy diễn xa: bài này nói về đồng bộ dữ kiện giữa các kênh, không nói về quyền riêng tư, và bài 2247 dạy rõ phần đó. Nên hạ từ High xuống Medium. Sửa gợi ý: 'Kể cả công cụ có ghi nhớ, rủi ro chính vẫn là khách đọc hai ngày khác nhau' hoặc 'AI không tự sửa bài đã đăng'.",
+    "bang_chung": "lib/lessons-data/da-kenh-mot-tin-ba-kenh-khong-sao-chep.json quiz[2].explanation: 'AI không nhớ giữa các cuộc trò chuyện.' | lib/lessons-data/bo-nho-cua-cong-cu-nho-gi-ve-ban.json (id 2247) sections[3]: 'Loại thứ hai là ghi nhớ giữa các cuộc: một số công cụ lưu vài điều về bạn để dùng lần sau.' | OpenAI, tháng 2/2024: https://openai.com/index/memory-and-new-controls-for-chatgpt/ (ChatGPT có thể ghi nhớ giữa các cuộc trò chuyện)."
+  }
+]

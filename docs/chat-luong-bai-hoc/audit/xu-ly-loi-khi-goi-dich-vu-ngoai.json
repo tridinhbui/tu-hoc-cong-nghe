@@ -1,0 +1,133 @@
+{
+  "slug": "xu-ly-loi-khi-goi-dich-vu-ngoai",
+  "id": 276,
+  "unit": "L023-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4]",
+      "quote": "Vì sao nên ghi lại mã định danh của mỗi lượt gọi API bị lỗi?",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm mã định danh lượt gọi (request ID trong header phản hồi) chỉ xuất hiện ở closing ('nhớ ghi mã định danh lượt gọi mà nhiều API trả về trong phần đầu phản hồi'), không có ở thân bài - phần lớn người học gặp nó lần đầu trong quiz.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph 'Nói gì với người dùng' (sections[9]) bằng đoạn thứ hai: với người dùng thì ít chi tiết, với nhật ký của đội thì càng chi tiết càng tốt, kèm request ID mà nhà cung cấp trả trong header.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Khi tải cao, hệ thống tự động giảm chất lượng dữ liệu trả về để phục vụ nhiều người hơn",
+      "loai": "quiz",
+      "vi_sao": "Giảm chất lượng phục vụ khi quá tải (trả kết quả rút gọn, ảnh độ phân giải thấp, tắt tính năng phụ - 'brownout') thường được coi là một dạng suy giảm nhẹ nhàng; người hiểu khái niệm có thể bảo vệ phương án này, và lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật rõ ràng hơn, ví dụ 'Khi một phần hỏng, hệ thống tự khởi động lại toàn bộ để đưa mọi phần về trạng thái sạch', hoặc giải thích trong explanation vì sao giảm tải không phải nghĩa được hỏi.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Với đội của bạn thì ngược lại: ghi càng chi tiết càng tốt",
+      "loai": "bien-tap",
+      "vi_sao": "Closing mở bằng 'thì ngược lại' nhưng đứng sau exercise, flow và sim - câu nó đối lập (không hiện chi tiết kỹ thuật cho người dùng, sections[9]) đã cách năm khối, nên trên trang câu này lơ lửng. Dòng thứ hai lặp nguyên văn quiz[4].explanation ('khác biệt giữa một phiếu hỗ trợ…').",
+      "nguon": null,
+      "de_xuat": "Chuyển ý này vào paragraph sections[9] (làm giàu trong khối) và để closing thêm một góc nhìn mới về toàn bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "trả ngay \"dùng dự phòng\" mà không gọi dịch vụ",
+      "loai": "bien-tap",
+      "vi_sao": "Task yêu cầu trả chuỗi \"dùng dự phòng\" nhưng expectedOutput chấm chuỗi 'dự-phòng'; người học làm đúng theo đề sẽ trượt vì một chuỗi không liên quan tới kỹ năng.",
+      "nguon": null,
+      "de_xuat": "Sửa task thành trả ngay \"dự-phòng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].expectedOutput",
+      "quote": "ok ok lỗi lỗi lỗi dự-phòng dự-phòng dự-phòng dự-phòng dự-phòng ok ok ok ok",
+      "loai": "quiz",
+      "vi_sao": "Kịch bản cho dịch vụ sống lại đúng nhịp 10 - nhịp nửa mở đầu tiên - nên nhánh 'lỗi thì mở tiếp' mà task yêu cầu không bao giờ được chạy. Một lời giải đặt lại loiLienTiep = 0 khi mở cầu dao (nửa mở lỗi thì phải thêm 3 lỗi mới mở lại) vẫn in đúng expectedOutput.",
+      "nguon": null,
+      "de_xuat": "Đổi songLaiTu thành 13 để nhịp nửa mở 10 lỗi và cầu dao phải mở lại; cập nhật expectedOutput tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Chậm thì mỗi yêu cầu giữ một luồng xử lý trong ba mươi giây thay vì hai trăm mili giây",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này cùng 'ứng dụng của bạn ngừng phục vụ MỌI trang - kể cả những trang không liên quan gì tới dịch vụ đó' lặp gần nguyên văn ở realWorldExample, sections[5] và quiz[1].explanation; whyItMatters/explanation/keyTakeaways/summary cũng nhắc lại 'thiết yếu/bổ trợ' bằng cùng câu.",
+      "nguon": null,
+      "de_xuat": "Giữ cơ chế ở callout, viết lại realWorldExample thành một tình huống thật (ví dụ dịch vụ bản đồ chậm làm treo trang thanh toán) để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[1]",
+      "quote": "Cách ly tài nguyên: giới hạn riêng số kết nối cho từng dịch vụ, để cái chậm không chiếm hết bể chung.",
+      "loai": "su-pham",
+      "vi_sao": "Bốn kỹ thuật phòng vệ chỉ được nêu một dòng mỗi cái trong list; cơ chế cạn luồng/bể kết nối không được giải thích từng bước (vì sao 30 giây chờ nhân với số yêu cầu mỗi giây làm cạn bể, thời gian chờ nên đặt bao nhiêu), và cách ly - một câu quiz riêng - chỉ có đúng dòng này.",
+      "nguon": null,
+      "de_xuat": "Đổi list (thay 1 đổi 1) thành paragraph nhiều đoạn có cụm in đậm, kèm một phép tính nhỏ: 50 yêu cầu/giây × 30 giây = 1.500 luồng bị giữ so với bể 200.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Cạn nguồn luồng xử lý",
+      "loai": "bien-tap",
+      "vi_sao": "Trường company hiện tên một hiện tượng chứ không phải một ví dụ thật; nội dung là bản sao của callout.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một tình huống có bối cảnh cụ thể, hoặc một sự cố công khai đã kiểm chứng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Suy giảm nhẹ nhàng nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise mã JavaScript nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra của cầu dao; năm câu là định nghĩa và lý do, chép gần nguyên văn từ thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm câu dự đoán: với CauDao của bài và dịch vụ hỏng từ nhịp 2, nhịp 5 trả về gì và soLanGoi là bao nhiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: chuỗi 14 kết quả và 'Số lần gọi thật: 9'."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter trượt như mong đợi: 8 lần 'lỗi', 'Số lần gọi thật: 14'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân loại thiết yếu/bổ trợ được dùng xuyên suốt và cụ thể hoá tốt bằng flow đẩy việc gửi thư vào hàng đợi, kèm bài tập cầu dao có trạng thái mở/nửa mở chạy được.",
+  "giong_van": "Giọng rõ, câu ngắn, ví dụ gần gũi; nhưng heading phần lớn là nhãn ('Kiểu hỏng nguy hiểm nhất', 'Nói gì với người dùng') và closing tách khỏi mạch, lặp lại lời giải quiz."
+}

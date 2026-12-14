@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "xoay-vong-log-va-chi-phi-luu-tru",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Đúng và mã chạy khớp (starter trượt 3/12, solution in đúng 4/12 và 2 lỗi), nhưng cơ chế chủ yếu được khẳng định chứ không giải thích (vì sao số liệu tổng hợp rẻ hàng nghìn lần, lấy mẫu ảnh hưởng đếm thế nào), tựa bài nói 'xoay vòng' mà thân bài không dạy rotation, ý 'sai cả hai chiều / ba ngày / sáu tháng' lặp qua nhiều trường. Quiz[3] hỏi việc thử khôi phục log cũ vốn chỉ có ở closing, quiz[2] lời giải tự nhận 'Chuyển log cũ sang… cũng tốt', không có câu đọc mã, và nhiều phương án nhiễu độn chữ thiếu tự nhiên ('theo đúng thời gian', 'hoàn toàn có thể')."
+  }
+]

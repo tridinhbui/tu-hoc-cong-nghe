@@ -1,0 +1,113 @@
+{
+  "slug": "ban-do-nguon-ai-chinh-thuc-bao-chi-blog",
+  "id": 2313,
+  "unit": "L113-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[5].options[2]",
+      "quote": "Văn bản chính thức, báo cáo ngành, bài báo, blog, diễn đàn",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi đòi đúng thứ tự năm bậc, đặt báo cáo ngành trên bài báo, nhưng thân bài không dạy vì sao: diagram gộp 'Báo cáo ngành và báo chí: người kể lại' vào một bậc, feynman (nằm trong mục gập) cũng gộp hai loại vào cùng hàng. Thứ tự chặt chỉ có ở keyTakeaways và summary.formula.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một đoạn nói báo cáo ngành khác bài báo ở chỗ nào (dẫn phương pháp, dữ liệu gốc), hoặc đổi câu hỏi sang so sánh văn bản gốc với người kể lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].right.text",
+      "quote": "Văn bản chính thức, báo cáo ngành có dẫn nguồn. Bạn mở ra, chép đúng câu, ghi ngày bản dùng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn nội bộ: comparison xếp báo cáo ngành vào 'Nguồn để trích', trong khi flow nói chỉ trích từ văn bản do đơn vị ban hành và feynman xếp báo cáo ngành vào 'Người kể lại có kiểm'. Với câu hỏi trích một quy định, báo cáo ngành vẫn là người kể lại.",
+      "nguon": null,
+      "de_xuat": "Nói rõ báo cáo ngành chỉ là nguồn để trích khi câu cần trích là số liệu do chính đơn vị làm báo cáo thu thập; với quy định thì trích văn bản ban hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Bạn cần trích một quy định nội bộ của ngành. Nguồn nào nên đứng đầu?",
+      "loai": "quiz",
+      "vi_sao": "Lặp gần nguyên văn câu mở đầu, kể cả phương án đúng 'Văn bản do đơn vị ban hành công bố, bản còn hiệu lực'. Người học trả lời câu mở đầu xong là đã biết đáp án câu quiz đầu.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng một câu áp dụng mới, ví dụ phân loại một nguồn cụ thể là văn bản gốc, người kể lại hay ý kiến.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì lượt thích chỉ được tính cho bài viết bằng tiếng nước ngoài",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu vô nghĩa (cùng với 'chỉ bài có tên tác giả thật mới được phép có lượt thích', 'luôn luôn là bài sai'): không ai học bài này mắc sai lầm đó, nên câu bốn phương án thành câu một phương án.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật: 'nhiều người cùng chia sẻ nghĩa là đã có người kiểm', 'bài lan truyền rộng thì báo chính thống đã xác minh'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].title",
+      "quote": "Xếp hạng nguồn đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Khối feynman chứa trực giác cốt lõi (bảng giờ tàu, bốn bậc nguồn) nhưng nằm trong mục gập 'Học sâu hơn'. Phần thân hiển thị chỉ có một heading và một đoạn văn ba câu, nên phần lớn người học không thấy khung xếp bậc được giải thích.",
+      "nguon": null,
+      "de_xuat": "Đưa ý so sánh giờ tàu vào paragraph đầu thân bài; thêm heading cho các bước kiểm hiệu lực và ranh giới pháp lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao bài dễ đọc hay lên đầu",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; flow, comparison, aiLab, callout đứng liền không có heading dẫn lập luận. Thiếu phần giới hạn của nguyên tắc: khi nào văn bản gốc không đủ (bản dịch, văn bản hướng dẫn thi hành, bản đã bị sửa đổi một phần) - chỉ có một câu 'không phải luật tuyệt đối' trong quiz[5].explanation.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho từng bước và một đoạn nói giới hạn của thứ bậc nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Càng gần nguồn gốc càng đáng tin khi trích; câu hỏi pháp lý thì chuyển chuyên gia.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại gần nguyên văn feynman.oneLiner 'Càng gần nguồn gốc càng đáng tin khi trích.' và summary.formula; cùng ý xuất hiện ở whyItMatters, summary.keyIdea, keyTakeaways[0] mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn mới, ví dụ vì sao dễ đọc và đúng là hai trục độc lập.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Bạn cần trích một quy định nội bộ của ngành vào tài liệu.",
+      "loai": "bien-tap",
+      "vi_sao": "'Quy định nội bộ' là quy định của chính công ty, 'quy định của ngành' do cơ quan/hiệp hội ban hành; ghép thành 'quy định nội bộ của ngành' làm mờ ai là đơn vị ban hành - đúng thứ bài dạy phải xác định.",
+      "nguon": null,
+      "de_xuat": "Viết 'quy định của ngành' hoặc 'quy định do cơ quan quản lý ngành ban hành'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Bài blog giải thích rõ ràng thường được chia sẻ nhiều, nên hay nằm ở đầu kết quả tìm kiếm và dễ lọt vào câu trả lời của AI. — có nghiên cứu nào về việc công cụ tìm kiếm/AI ưu tiên nội dung dễ đọc hơn văn bản gốc không, hay chỉ là nhận định?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung 'nguồn để hiểu' và 'nguồn để trích' cùng ranh giới chuyển câu hỏi pháp lý cho chuyên gia được luyện tập đúng việc qua aiLab soát lỗi và scenario ba bước.",
+  "giong_van": "Câu ngắn, rõ, tự nhiên; nhưng thân bài hiển thị mỏng và cùng một câu 'càng gần nguồn gốc' lặp ở nhiều trường."
+}

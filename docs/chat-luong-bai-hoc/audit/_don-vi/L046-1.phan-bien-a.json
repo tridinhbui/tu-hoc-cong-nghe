@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "danh-sach-san-sang-ngay-dau-sau-khi-tach-khoi",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án 'các vấn đề tích tụ dần nên đến lúc đó mới đủ lớn để nhận ra' chính là điều bài minh hoạ ở flow sections[9] (ngày 20 đổi định dạng, ngày 45 bỏ qua im lặng, ngày 70 số thiếu, ngày 90 có người hỏi) và quiz[3].explanation ('tích tụ im lặng'). Nó không phải một hiểu lầm mà là mô tả triệu chứng đúng; đáp án khoá tốt hơn vì nêu nguyên nhân (tiến hoá độc lập + hết chú ý), nên người đọc kỹ vẫn chọn được đáp án khoá - vì vậy hạ từ High xuống Medium. Nhưng lời giải nói 'Ba lựa chọn kia đều là vấn đề về nguồn lực và con người', sai với phương án này (nó không nhắc nguồn lực hay con người), nên người chọn nó bị chấm sai rồi nhận một lời giải mô tả sai lựa chọn của họ.",
+    "bang_chung": "flow ngày 45: 'Bản ghi không khớp bị bỏ qua mà không báo lỗi'; ngày 70: 'không ai tra lại'; quiz[3].explanation: 'Những giả định lệch nhau tích tụ im lặng'; quiz[0].explanation: 'Ba lựa chọn kia đều là vấn đề về nguồn lực và con người'."
+  },
+  {
+    "slug": "danh-sach-san-sang-ngay-dau-sau-khi-tach-khoi",
+    "where": "quiz[2].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi thứ 'phải có trong danh sách sẵn sàng ngày đầu', và thân bài định nghĩa danh sách đó tường minh: heading 'Danh sách ngày đầu' (sections[6]) cùng list bốn mục ở sections[7], đúng bốn mục trong đáp án khoá. Không nhiễu nào là một mục của danh sách đó. 'Đều cần' trong lời giải nghĩa là có ích nói chung, không có nghĩa là thuộc danh sách ngày đầu. Câu sau đó nói chúng không chặn được việc phải nhờ bên cũ, tức là chúng không phải điều kiện ngày đầu. Riêng 'tài liệu kiến trúc' còn bị bài bác bỏ ở sections[5] ('Cả hai đều dựa vào việc con người nhớ'). Cách viết hơi lỏng, nhưng không có nhiễu nào đúng theo bài.",
+    "bang_chung": "sections[7].items: 'QUYỀN TRUY CẬP...', 'BẢNG THEO DÕI...', 'NGƯỜI TRỰC...', 'ĐƯỜNG QUAY LUI...'; closing[0]: 'Bốn thứ này là điều kiện để bên mới vận hành ĐƯỢC từ ngày đầu'."
+  },
+  {
+    "slug": "danh-sach-san-sang-ngay-dau-sau-khi-tach-khoi",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Closing là một khối trong mảng sections (sections[11]) và hiện ra trong thân bài qua LessonSections, nên đây là thân bài chứ không phải phụ lục. closing.lines[1] dạy rõ cả mốc lẫn lý do: 'đặt mốc rà soát ở ngày ba mươi và ngày chín mươi. Không có sự cố nào KHÔNG đồng nghĩa với mọi thứ đang đúng'. Ý 'không ai quay lại nhìn' trong đáp án khoá có ở comparison sections[2] ('không ai đang nhìn ranh giới giữa chúng') và ở flow ngày 70 ('không ai tra lại'). Cả diagram, keyTakeaways và summary.formula cũng nhắc lại. Không câu được chấm nào hỏi vì sao là 30 và 90 chứ không phải mốc khác, nên chỗ thân bài không giải thích con số đó không làm câu nào thiếu căn cứ.",
+    "bang_chung": "sections[11].type = 'closing', lines[1]: 'chỉ một buổi rà soát có lịch mới bắt được điều đó'; LessonPageClient.tsx render lesson.sections qua <LessonSections>."
+  },
+  {
+    "slug": "danh-sach-san-sang-ngay-dau-sau-khi-tach-khoi",
+    "where": "openingOptions[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lỗi có thật: chính explanation của câu mở đầu nêu 'có kế hoạch quay lui đã chuẩn bị sẵn' là một trong các lý do ngày cắt dễ, comparison sections[2] ghi 'có đường quay lui', và openingOptions[2] cũng là một lý do hợp lý. Vậy hai nhiễu là lý do đúng một phần, và đáp án khoá chỉ hơn ở vế 'phần khó là ba tháng sau đó'. Hạ xuống Low vì đây là câu mở đầu kiểu thử trước: OpeningQuestionBlock chỉ hiện phản hồi và explanation, không thuộc mảng quiz được chấm vào avg_quiz_score. Thêm nữa, đáp án khoá là phương án duy nhất trả lời vế 'không phải phần khó' bằng cách chỉ ra phần khó nằm ở đâu.",
+    "bang_chung": "explanation: 'Ngày cắt có cả đội theo dõi, có kế hoạch quay lui đã chuẩn bị sẵn'; sections[2].left.text: 'có đường quay lui'; components/LessonPageClient.tsx:294-300 <OpeningQuestionBlock ... correct={lesson.correctOption}>."
+  }
+]

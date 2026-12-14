@@ -1,0 +1,128 @@
+{
+  "slug": "khi-hai-nguoi-trong-nhom-bat-dong",
+  "id": 2073,
+  "unit": "L089-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Đừng nói với bạn kia là em đã kể nhé.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi kiểm chuyện giữ kín và giới hạn của lời hứa bảo mật, nhưng không khối nào trong sections dạy điều này; ý chỉ có ở keyTakeaways[3] (\"Không hứa giữ kín điều bạn không giữ được\"). Người học bị chấm trên một quy tắc chưa từng được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn (hoặc mở rộng callout sections[7]) giải thích vì sao không hứa giữ kín tuyệt đối và hứa được điều gì; đặt sau khối thực hành để không dời chỉ số, hoặc sửa nội dung một khối có sẵn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.text",
+      "quote": "Cả hai đều nói đã bàn giao \"qua điện thoại chiều thứ Sáu\"",
+      "loai": "bien-tap",
+      "vi_sao": "Ở s1 bạn B là người nhận và nói \"Bạn A chưa bàn giao gì cả\"; tới s2 \"cả hai đều nói đã bàn giao\" là vô lý với người nhận. Ý muốn nói là cả hai đều nhắc tới một cuộc gọi, nhưng câu chữ làm câu chuyện tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"A nói đã dặn qua điện thoại chiều thứ Sáu, B nhớ có cuộc gọi nhưng không nhớ được dặn gì; không ai ghi lại.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Nhiều mâu thuẫn là lỗi quy trình, sửa quy trình để không ai phải thua.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ dạy một trường hợp: lỗi quy trình, không ai nói dối. Không có giới hạn: khi dữ kiện cho thấy một người sai thật, khi mâu thuẫn là về hành vi/thái độ lặp lại, hay khi có dấu hiệu quấy rối thì phải chuyển cấp (quản lý, nhân sự). Vai trò của \"bạn\" (trưởng nhóm hay đồng nghiệp) cũng không được nói rõ, trong khi quiz[0] giả định bạn có quyền phạt.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn \"khi nào cách này không đủ\" và nói rõ ngay ở lead người học đang ở vai trò nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao nên hỏi dữ kiện trước",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; sau nó là chuỗi paragraph → list → flow → comparison → callout không có đoạn nối. Đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho các bước sau, ví dụ \"Khi không có ghi chép, chính chỗ trống là thứ cần sửa\" và \"Chuyện riêng của họ không thuộc về ô chat\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Hỏi ba câu dữ kiện: chuyện xảy ra lúc nào, ai làm gì, có ghi lại ở đâu.",
+      "loai": "bien-tap",
+      "vi_sao": "List ba ý ở sections[4] lặp lại đúng ba bước đầu của flow sections[5] ngay bên dưới, và cả hai lặp lại diagram và summary.formula. Cùng một ý xuất hiện bốn lần.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc đổi nó thành một đoạn giải thích vì sao thứ tự nghe-hỏi-đối chiếu quan trọng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Hỏi dữ kiện, tìm chỗ quy trình hở, giữ chuyện riêng ngoài công cụ.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn với summary.keyIdea (\"Nghe cả hai, hỏi dữ kiện, tìm chỗ quy trình hở, và giữ chuyện riêng ngoài công cụ AI.\"); closing không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm một góc nhìn, ví dụ: người tìm đến bạn trước thường không phải người đúng hơn, chỉ là người lo hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bạn A nói bạn B không bàn giao đủ.",
+      "loai": "bien-tap",
+      "vi_sao": "Lead đặt B là người bàn giao, còn scenario sections[9] đặt A là người bàn giao (\"Em đã bàn giao đủ, bạn B không đọc.\"). Hai lần kể cùng tên nhưng đảo vai làm người đọc khựng lại.",
+      "nguon": null,
+      "de_xuat": "Giữ một vai nhất quán cho A và B ở mọi khối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hai người đứng ở hai góc của một ngã tư",
+      "loai": "su-pham",
+      "vi_sao": "Hình ảnh trực giác hay nhất bài nằm trong feynman, khối bị gập vào \"Học sâu hơn\" ở cuối; phần lớn người học đi thẳng từ lead tới heading mà không gặp nó.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của hình ảnh ngã tư vào paragraph sections[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "dán vào ô chat là gửi nó ra ngoài công ty",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối; với công cụ AI doanh nghiệp được công ty duyệt và có thoả thuận dữ liệu thì không hẳn là \"ra ngoài công ty\". Lý do đúng hơn là vượt ra ngoài sự tin cậy của hai đồng nghiệp, điều câu này cũng nói.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"dán vào ô chat là đưa nó ra khỏi cuộc trò chuyện họ tin là riêng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu hỏi luyện tập và scenario đều bám một tình huống bàn giao cụ thể, và phương án nhiễu là những phản xạ thật (tin người quen, nhắn vào nhóm, bắt nhận lỗi).",
+  "giong_van": "Câu ngắn, tự nhiên, xưng hô gần gũi; nhưng bài đọc như một chuỗi khối liệt kê dưới một heading duy nhất hơn là một lập luận."
+}

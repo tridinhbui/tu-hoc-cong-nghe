@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "dinh-dang-co-dieu-kien-de-thay-han-qua-han",
+    "where": "sections[4].items[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng là lỗi có thật: trong Excel và Google Sheets, ô trống đem so với số bị ép thành 0 (ngày serial 0), nên $D2<TODAY() là TRUE, và ô trạng thái trống thoả $E2<>\"Xong\". Dòng chưa có hạn, và mọi dòng trống nằm trong vùng áp quy tắc (ví dụ áp cho cả cột), đều bị tô đỏ. Thân bài (sections[3], [4], flow) đưa công thức này như bản hoàn chỉnh và không nhắc tới ô trống. Quiz[4] chỉ nói ô trống 'cần xử lý riêng bằng một điều kiện khác', không chỉ cách làm (ví dụ thêm $D2<>\"\"). Tôi hạ xuống Medium vì lỗi lộ ra ngay trên màn hình: người học thấy các dòng trống đỏ ngay khi áp quy tắc, chứ không phải sai ngầm. Bước thử bằng ngày giả trong chính bài cũng sẽ làm nó hiện ra. Tuy vậy, nó làm hỏng đúng mục tiêu của bài là 'màu đỏ chỉ có nghĩa khi còn việc cần làm'.",
+    "bang_chung": "Mô phỏng logic, ô trống ép thành 0 (scratchpad/verify-run/L126-3-a/sim.py), hôm nay=10/9/2026: blank row red=True; no due + 'Dang lam' red=True; due today red=False yellow=True. Không có engine bảng tính trên máy (không có soffice) để chạy thật. Việc ép ô trống thành 0 khi so sánh là hành vi đã biết rõ của Excel và Sheets: ô A1 trống thì =A1<5 trả TRUE."
+  },
+  {
+    "slug": "dinh-dang-co-dieu-kien-de-thay-han-qua-han",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải viết rằng điều kiện 'đúng bằng 10/9 là quy tắc của tô đỏ cho hạn trong ngày'. Câu này mâu thuẫn với chính bài. Quy tắc đỏ ở sections[4] là $D2<TODAY(), nhỏ hơn hẳn, nên hạn hôm nay không đỏ. Quy tắc vàng là $D2>=TODAY(), và sections[3] viết rõ 'hạn từ hôm nay tới hôm nay cộng ba ngày', nên hạn hôm nay là vàng. Quiz[0] cũng nói điều kiện 'bằng đúng hôm nay' là sai cho quy tắc đỏ. Thêm nữa, đề quiz[3] định nghĩa vàng là 'từ ngày mai', lệch với thân bài là 'từ hôm nay'. Đáp án được chấm (11/9 và 13/9) vẫn đúng theo cả hai cách định nghĩa, nên không có người học nào bị chấm sai. Chỗ hỏng là một câu giải thích dạy sai việc ngày tới hạn hôm nay nhận màu gì. Vì thế tôi xếp Medium, không phải High.",
+    "bang_chung": "sim.py: due today → red=False yellow=True; due 11/9, 13/9 → yellow=True; 14/9 → False. sections[3]: 'hạn từ hôm nay tới hôm nay cộng ba ngày'; sections[4]: 'Đỏ: =AND($D2<TODAY(), ...)'."
+  }
+]

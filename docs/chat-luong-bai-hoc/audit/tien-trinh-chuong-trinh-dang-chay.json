@@ -1,0 +1,148 @@
+{
+  "slug": "tien-trinh-chuong-trinh-dang-chay",
+  "id": 310,
+  "unit": "L028-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Hệ điều hành xoá ngay tiến trình khỏi bộ nhớ mà không báo trước điều gì cho nó",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu mô tả đúng SIGKILL (kill -9), mà SIGKILL cũng là một tín hiệu; chính code ở sections[6] và explanation của câu này thừa nhận có tín hiệu buộc dừng không cho dọn dẹp. Câu hỏi 'Kết thúc một tiến trình bằng tín hiệu nghĩa là gì?' không giới hạn ở SIGTERM, nên người hiểu bài bảo vệ được phương án này, còn đáp án 'nó có thể dọn dẹp' lại sai với SIGKILL.",
+      "nguon": null,
+      "de_xuat": "Hỏi cụ thể 'kill không kèm cờ (SIGTERM) làm gì?' hoặc đổi nhiễu thành một nhầm lẫn thật khác (vd. 'tín hiệu xoá luôn tệp thực thi').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Tiến trình nền khác tiến trình tiền cảnh ở điểm nào?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài (sections) không có chữ 'nền', 'tiền cảnh', '&', hay chuyện tiến trình chết theo phiên; khái niệm chỉ xuất hiện ở chính câu quiz và lời giải của nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn sau đoạn 'Tệp thì nằm im' (không đặt trước khối thực hành) về chạy nền bằng &, giữ terminal, và SIGHUP khi đóng phiên; hoặc thay câu quiz.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba khả năng kia đều có thật và đáng kiểm, nhưng chúng đứng sau.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba nhiễu đều đúng cho câu hỏi 'Việc kiểm tra đầu tiên là gì?'. Sau 'tải lại trang', bộ nhớ đệm trình duyệt hay việc tệp đã được lưu chưa đều là bước kiểm đầu tiên hợp lý và rẻ hơn khởi động lại, nên người hiểu bài bảo vệ được chúng.",
+      "nguon": null,
+      "de_xuat": "Thêm dữ kiện loại trừ các khả năng kia vào câu hỏi (vd. 'đã mở trang ở cửa sổ ẩn danh, cat tệp thấy nội dung mới') rồi mới hỏi kiểm gì tiếp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "và nó không còn liên hệ gì với tệp gốc nữa cho tới lần khởi động sau",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: tệp thực thi được ánh xạ vào bộ nhớ theo trang (demand paging) nên tiến trình vẫn giữ tham chiếu tới inode; script bash được đọc dần trong lúc chạy nên sửa giữa chừng có thể đổi hành vi; module Python nạp muộn đọc bản mới. Explanation cũng nói 'tiến trình đã cầm bản sao trong bộ nhớ'.",
+      "nguon": null,
+      "de_xuat": "Nói đúng phạm vi: cấu hình và mã đã nạp lúc khởi động thì không đổi theo tệp; thêm một câu 'giới hạn' về script và tệp nạp muộn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].code",
+      "quote": "USER   PID %CPU %MEM COMMAND",
+      "loai": "ma",
+      "vi_sao": "Đầu ra 'ps aux' thật có thêm VSZ RSS TTY STAT START TIME trước COMMAND; bản rút gọn không được báo trong caption, và '--sort' chỉ có ở procps (Linux), không có trên ps của macOS. Người học chạy thật sẽ thấy khác và parser của bài tập (COMMAND ở cột 5) không áp được.",
+      "nguon": null,
+      "de_xuat": "Ghi trong caption 'đã lược cột' hoặc dùng 'ps -eo pid,pcpu,pmem,args --sort=-pcpu' để đầu ra khớp đúng dạng hiển thị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Chia CPU cho ba tiến trình",
+      "loai": "su-pham",
+      "vi_sao": "Heading này chỉ dẫn tới khối machine; machine và sim là khối thực hành không phải đầu tiên nên bị gập vào 'Học sâu hơn', còn feynman ở sections[1] cũng bị gập. Trên trang, heading đứng trơ trước closing, và chỉ có hai heading cho toàn bài nên dàn ý không thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích lát thời gian và chi phí chuyển ngữ cảnh ngay dưới heading (sau các khối thực hành, nên không làm lệch chỉ số), hoặc đổi heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "PID dùng để làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã bash và bài tập JS đọc đầu ra ps nhưng không câu quiz nào đọc mã hay dự đoán đầu ra; câu PID và câu tín hiệu chỉ hỏi định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu đọc đầu ra ps (vd. 'tiến trình nào nên xử lý trước') hoặc 'kill 4121 gửi tín hiệu gì'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Sửa tệp không đổi hành vi của tiến trình đang chạy, phải khởi động lại",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý xuất hiện ở explanation, diagram[3], realWorldExample, keyTakeaways[2], summary.commonMistake, quiz[1] và practicePrompt mà không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở thân bài và một chỗ tóm tắt; các trường còn lại thêm góc khác (vd. hỗ trợ nạp lại bằng SIGHUP, cách kiểm thời điểm khởi động bằng ps -o lstart).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].code",
+      "quote": "dịch vụ do systemd quản lý: đừng kill, hãy restart",
+      "loai": "ma",
+      "vi_sao": "Chú thích khuyên restart nhưng đặt trên dòng 'systemctl status', không có dòng 'systemctl restart' nào.",
+      "nguon": null,
+      "de_xuat": "Thêm dòng 'sudo systemctl restart app.service' hoặc sửa chú thích cho khớp lệnh status.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Không in gì (tách theo một dấu cách làm cột lệch) - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node, in đúng 3 dòng expectedOutput."
+    },
+    {
+      "where": "sections[10] machine",
+      "ket_qua": "khop",
+      "ghi_chu": "simulateScheduler với switchCost 1: chỉ quantum 3 đạt cả hai mục tiêu, khớp solutionQuantum."
+    },
+    {
+      "where": "sections[6] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bash có kill/ps trên máy thật, chỉ đọc; đầu ra ps là bản lược cột."
+    },
+    {
+      "where": "sections[8] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission ps-kill có trong mission-ids.json; điều kiện (dừng 4121 và 6120, giữ 903 và 412) khớp task."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập đọc đầu ra ps và khối machine lát thời gian (chỉ quantum 3 đạt) là thực hành thật, phụ thuộc vào việc hiểu.",
+  "giong_van": "Câu ngắn, ví dụ nhà bếp dễ hiểu, nhưng ý 'sửa tệp không đổi tiến trình' lặp ở bảy chỗ và chỉ có hai heading nên đọc như ghi chú hơn là mạch lập luận."
+}

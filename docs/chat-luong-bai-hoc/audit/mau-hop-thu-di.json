@@ -1,0 +1,121 @@
+{
+  "slug": "mau-hop-thu-di",
+  "id": 193,
+  "unit": "L014-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 1, "T6": 3},
+  "total": 60,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[9].starter",
+      "quote": "    if chet_sau_khi_ghi:\n        raise Chet()\n    hang_doi.append(ma)",
+      "loai": "ma",
+      "vi_sao": "Bài tập qua được mà không dùng hộp thư đi: chỉ cần đưa dòng hang_doi.append(ma) lên trên dòng raise Chet() là in đúng 'đơn trong cơ sở dữ liệu: 3 / tin trong hàng đợi: 3 / đơn không có tin: 0' (đã chạy). Điểm chết được mô phỏng ở một vị trí cố định trong mã, nên 'gửi trước khi chết' né được sự cố - chính kiểu sửa sai mà scenario nhánh 'swap' cảnh báo. Người học có thể qua bài mà không học được mẫu.",
+      "nguon": null,
+      "de_xuat": "Mô phỏng sự cố ở lớp gửi chứ không ở vị trí dòng: ví dụ hàm gui_hang_doi(ma) ném lỗi cho DH2 dù gọi ở đâu, hoặc kiểm thêm điều kiện trong đầu ra (in số dòng trong hop_thu_di) để lời giải bắt buộc phải ghi vào hộp thư đi.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Chuyển sang một bảng lưu trữ riêng ngay sau khi tin nhắn được gửi thành công",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: chuyển dòng đã gửi sang bảng lưu trữ giữ được khả năng điều tra mà vẫn giữ bảng hộp thư đi nhỏ - đúng hai mục tiêu lời giải nêu. Xoá ngay sau khi gửi (options[3]) cũng là cách làm phổ biến khi dùng đọc nhật ký thay đổi (CDC), nơi bảng chỉ là trạm trung chuyển. Câu hỏi 'Nên xử lý thế nào' coi một lựa chọn cân bằng là đáp án duy nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành câu về hệ quả ('Giữ vĩnh viễn bảng này thì chuyện gì xảy ra?') hoặc thay options[2] bằng một sai lầm thật, ví dụ 'Không cần dọn, vì tiến trình gửi chỉ đọc các dòng chưa gửi'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].right.text",
+      "quote": "Còn tin nhắn MẤT thì không có cách nào phát hiện.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: chính application.secondary của bài đề nghị đối chiếu số bản ghi với số sự kiện để phát hiện tin mất, và bài ôn tập của chặng nói 'cả khi dùng nó vẫn cần đối chiếu'. Tin mất khó phát hiện vì không có gì báo, không phải không phát hiện được.",
+      "nguon": null,
+      "de_xuat": "Viết 'không có gì tự báo khi tin bị mất - chỉ đối chiếu mới thấy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Một tiến trình riêng đọc bảng đó và gửi các tin nhắn chưa gửi vào hàng đợi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu cơ chế của tiến trình chuyển tin: quét định kỳ hay đọc nhật ký thay đổi (CDC), hai bản tiến trình chạy song song thì giành dòng thế nào để không gửi đôi, thứ tự sự kiện, và việc mỗi tin cần mang mã định danh ổn định (mã dòng hộp thư đi) để bên nhận chống trùng - mối nối trực tiếp với bài khoá chống trùng mà bài không nói ra.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout sections[6] hoặc flow steps[2..4].detail: nêu mã tin lấy từ dòng hộp thư đi làm khoá chống trùng cho bên nhận, và cách giành dòng khi có nhiều tiến trình gửi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Đổi độ trễ thấp lấy độ tin cậy cao hơn trong việc gửi các sự kiện quan trọng",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần: hộp thư đi quét định kỳ thật sự thêm độ trễ gửi để đổi lấy độ tin cậy - một đánh đổi có thật của mẫu này mà bài không nhắc. Người hiểu sâu có thể bảo vệ phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn rõ sai, và thêm một câu trong thân bài về độ trễ do quét.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Thứ tự tất cả các sự kiện hoàn toàn có thể không khớp với thứ tự các bản ghi được tạo",
+      "loai": "quiz",
+      "vi_sao": "Với hai yêu cầu đồng thời, ghi rồi gửi ở dòng sau thật sự có thể gửi lệch thứ tự commit; nhiễu này là một rủi ro có thật, chỉ nhỏ hơn đáp án.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'rủi ro nghiêm trọng nhất' hoặc thay bằng một khẳng định sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao khe hở giữa ghi dữ liệu và gửi tin nhắn khó phát hiện?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không có câu quiz nào đọc mã/dự đoán đầu ra (ví dụ mã khởi đầu in 'đơn không có tin' bằng mấy).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đặt tao_don của mã khởi đầu trong rào ``` và hỏi đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lựa chọn “Dùng giao dịch phân…” cũng giải được vấn đề",
+      "loai": "bien-tap",
+      "vi_sao": "Trích phương án bằng một đoạn cắt cụt có dấu ba chấm, đọc như dấu vết của công cụ thay chữ chứ không như câu người viết.",
+      "nguon": null,
+      "de_xuat": "Viết 'Giao dịch phân tán cũng giải được, nhưng tốn kém hơn nhiều và ít hệ thống hàng đợi hỗ trợ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ ba mô tả tình huống ngược lại",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng (options[2]), nhưng giòn.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Phương án hàng đợi không sẵn sàng mô tả tình huống ngược lại'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[9] exercise.starter", "ket_qua": "lech", "ghi_chu": "In 3 / 2 / 1 - trượt đúng như mong đợi."},
+    {"where": "sections[9] exercise.solution", "ket_qua": "khop", "ghi_chu": "Khớp expectedOutput 3 / 3 / 0."},
+    {"where": "sections[9] exercise.starter", "ket_qua": "khop", "ghi_chu": "Bản sửa vặt: chỉ đưa hang_doi.append(ma) lên trước raise Chet(), không dùng hop_thu_di - vẫn in đúng expectedOutput. Bài tập qua được mà không làm."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "on-tap-xu-ly-bat-dong-bo", "noi_dung": "Bài ôn tập nói 'cả khi dùng nó vẫn cần đối chiếu' tin mất; bài 193 nói tin mất 'không có cách nào phát hiện'."}
+  ],
+  "diem_manh": "Nêu rõ khe hở ghi-gửi, vì sao một giao dịch trong một cơ sở dữ liệu là đủ, và đánh đổi mất tin lấy gửi trùng nối sang hai bài trước.",
+  "giong_van": "Giọng giải thích tự nhiên, câu ngắn; heading 'Khe hở', 'Cách đóng' hơi nhãn nhưng mạch bài vẫn đi đúng thứ tự vấn đề - cách đóng - giới hạn."
+}

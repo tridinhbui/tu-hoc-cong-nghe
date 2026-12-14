@@ -1,0 +1,100 @@
+{
+  "slug": "hoi-nho-it-hay-hoi-ai-cach-mo-ta-loi-de-duoc-giup-nhanh",
+  "id": 2738,
+  "unit": "L155-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Mức khẩn cấp và lời xin lỗi không giúp tìm lỗi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi mức khẩn cấp là thông tin thừa (cùng openingOptions[1] lấy 'gấp lắm' làm ví dụ xấu), trong khi bộ phận hỗ trợ thường xếp ưu tiên theo mức ảnh hưởng và độ gấp (khung ITIL: ưu tiên = ảnh hưởng × khẩn cấp), và chính scenario của bài có cuộc họp lúc 11 giờ cần tệp. 'Gấp lắm' trống rỗng thì vô ích, nhưng 'cần trước cuộc họp 11 giờ, ảnh hưởng cả nhóm' là thông tin đúng và giúp được xử lý sớm. Mẫu năm mục bỏ mất ý này.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: mức khẩn cấp không giúp tìm lỗi nhưng giúp xếp thứ tự, nên ghi cụ thể (hạn cần, bao nhiêu người bị ảnh hưởng) thay vì 'gấp lắm'; cân nhắc thêm ý này vào flow.steps[1].detail.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Viết đủ năm mục chỉ mất hai phút, nhưng thường cứu bạn khỏi ba lượt hỏi đáp qua lại.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn văn xuôi duy nhất liệt kê năm mục mà không giải thích mục nào giúp người sửa làm gì: giờ xảy ra để đối chiếu nhật ký và sự cố chung, 'đã thử máy khác' để tách lỗi máy với lỗi tài khoản, dòng chữ lỗi để biết đây là lỗi quyền chứ không phải lỗi mạng. Cơ chế chỉ nêu; chỉ flow.steps[2].detail có một cụm 'Giúp loại trừ nguyên nhân'.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text: mỗi mục một câu nói người hỗ trợ dùng nó để loại trừ điều gì, lấy ví dụ thư mục 'Kế hoạch' của aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Yêu cầu tốt: muốn làm gì, đã xảy ra gì, ảnh, giờ, việc đã thử.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng danh sách năm mục xuất hiện ở sections[3], diagram, flow, keyTakeaways[0], summary.formula, application.message, quiz[0] và closing — tám lần, không lần nào thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ danh sách ở sections[3] và flow; cho keyTakeaways và closing nói hệ quả (mỗi mục cắt một lượt hỏi lại) thay vì chép lại danh sách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm mục của một yêu cầu tốt",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading, trong khi tiêu đề bài hứa hai ý (cách mô tả lỗi, và hỏi IT hay hỏi AI). Phần IT với AI (comparison sections[5]) đứng sau aiLab không có heading dẫn; feynman nằm trong mục gập. Đọc heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Không chèn được khối trước aiLab; có thể mở comparison bằng paragraph cuối sau scenario hoặc dùng cụm in đậm trong sections[3] làm tiêu đề phụ cho hai ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Để người nhận thấy bạn giỏi công nghệ hơn mức họ nghĩ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu người rơm; tương tự quiz[0].options[0] 'Mật khẩu của bạn, địa chỉ email và số điện thoại cá nhân' và quiz[4].options[3] 'Bỏ cuộc và kết luận rằng máy của bạn bị lỗi nặng'. Người học loại được mà không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Để IT biết bạn đã tự sửa xong, khỏi cần kiểm tra lại', 'Để ghi lại cho chính bạn, người nhận không cần đọc phần này'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đó là lý do người gọi hỗ trợ tốt thường được giúp trước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định nhân quả không có căn cứ trong bài: yêu cầu rõ được xử lý nhanh hơn vì ít lượt hỏi lại, không phải được xếp lên trước; câu này còn đi ngược quiz[1].explanation ('độ dài của yêu cầu không quyết định mức ưu tiên').",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Đó là lý do yêu cầu rõ thường xong trong một lượt trả lời.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s2.text",
+      "quote": "Ảnh chụp của bạn có một cột tên khách hàng ở nền sau màn hình và bạn chưa nhận ra.",
+      "loai": "bien-tap",
+      "vi_sao": "Nút nói 'bạn chưa nhận ra' nhưng cả hai lựa chọn ngay sau đều giả định bạn đã thấy cột tên khách ('Gửi nguyên ảnh vì IT đâu có quan tâm khách', 'Cắt ảnh...').",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Trước khi gửi, bạn nhìn lại ảnh và thấy một cột tên khách hàng ở nền sau.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ 'Không có quyền truy cập' thư mục 'Kế hoạch' chạy xuyên aiLab và scenario, kèm tình huống ảnh lộ tên khách, gắn đúng việc người đi làm sẽ gặp.",
+  "giong_van": "Rõ, ngắn, giọng hướng dẫn thân thiện; ẩn dụ đi khám bác sĩ hợp, nhưng danh sách năm mục bị chép lại tám lần và bài thiếu đoạn giải thích vì sao từng mục giúp."
+}

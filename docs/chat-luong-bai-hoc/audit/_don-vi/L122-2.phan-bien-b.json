@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "cong-cu-moi-ra-hay-chi-doi-ten-cong-cu-cu",
+    "where": "quiz[4].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án nhiễu nói nguyên văn 'Dùng nó cho cả ba việc' - tức vẫn đưa việc tra đơn qua công cụ không làm được việc đó, rồi vá bằng tay 'khi cần' (khi thấy hỏng). Lời giải bác đúng điều này ('Dùng cho cả ba khi công cụ không làm được là tự tạo rủi ro'), không bác một điều phương án không nói. Nó khác đáp án ở hai điểm thật: (1) đáp án tách hẳn việc tra đơn ra, giữ cách cũ (trong bối cảnh bài, cách cũ có thể là công cụ đang dùng, không nhất thiết là làm tay); (2) đáp án có điều kiện 'nếu tốt hơn cách cũ' - đúng ý cốt lõi của bài (keyTakeaways: 'chỉ cần tốt hơn cách cũ ở việc bạn giao'), còn phương án nhiễu bỏ hẳn bước so với cách cũ. Đây là một ngộ nhận có thật (ép một công cụ gánh mọi việc rồi chữa cháy), đúng quy tắc 3. Còn một chút mơ hồ ở cụm 'tự điền việc thứ ba bằng tay' có thể bị đọc như 'làm tay việc thứ ba', nên mức tối đa là Low (diễn đạt), không phải High.",
+    "bang_chung": "lib/lessons-data/cong-cu-moi-ra-hay-chi-doi-ten-cong-cu-cu.json quiz[4]: options[2]='Dùng nó cho cả ba việc và tự điền việc thứ ba bằng tay khi cần'; options[3] (correct=3)='Dùng nó cho hai việc đó nếu tốt hơn cách cũ; việc tra đơn vẫn làm như cũ'; explanation: 'Dùng cho cả ba khi công cụ không làm được là tự tạo rủi ro'; keyTakeaways[4]: 'Công cụ không cần làm mọi việc, chỉ cần tốt hơn cách cũ ở việc bạn giao.'"
+  }
+]

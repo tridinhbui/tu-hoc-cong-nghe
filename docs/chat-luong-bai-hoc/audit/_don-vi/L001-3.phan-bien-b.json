@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "danh-sach-cau-truc-du-lieu-dau-tien",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc toàn bộ bài. 'tập hợp' chỉ xuất hiện ở sections[14] (closing, lines[0]: tập hợp hợp hơn cho câu hỏi 'có trong đó không'), keyTakeaways[4] và chính quiz[4] cùng explanation của nó. Không chỗ nào trong thân bài nói tập hợp không giữ thứ tự hay tự loại trùng, mà đáp án đúng lại dựa đúng vào hai tính chất đó. Lỗi có thật. Hạ xuống Medium vì ba phương án nhiễu (danh sách chỉ chứa số, giới hạn số phần tử, lưu xuống ổ đĩa) đều loại được nhờ những gì thân bài đã dạy (code ví dụ có danh sách chuỗi), nên người học vẫn chọn đúng được bằng cách loại trừ. Câu hỏi không bị khoá sai đáp án, chỉ đo một thứ bài chưa dạy.",
+    "bang_chung": "grep 'tập hợp' trong lib/lessons-data/danh-sach-cau-truc-du-lieu-dau-tien.json chỉ ra: quiz[4].question, quiz[4].options, quiz[4].explanation, keyTakeaways[4], sections[14].lines[0]. Không có ở sections[0..13]."
+  },
+  {
+    "slug": "tu-dien-khoa-va-gia-tri",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài dạy bằng Python (mọi khối code/exercise đều là python). Từ Python 3.7, việc dict giữ thứ tự chèn là bảo đảm của ngôn ngữ, nên 'mất khả năng kiểm soát thứ tự' và lời giải câu mở đầu 'không giữ thứ tự theo cách bạn kiểm soát được' (lặp lại ở quiz[0].explanation) gây hiểu sai cho người học Python. Exercise sections[11] được chấm theo expectedOutput 'cà phê 3\\ntrà 2\\nbánh 1', tức đúng thứ tự chèn; tôi chạy solution và ra đúng thứ tự đó. Hạ từ High xuống Medium: với bảng băm nói chung (Java HashMap, Go map) câu này đúng, có thể đọc 'kiểm soát thứ tự' là không chèn vào vị trí tuỳ ý hay sắp xếp tại chỗ được, và không câu quiz nào bị khoá sai vì nó. Dù vậy câu này là một phát biểu sai về ngôn ngữ đang dùng để dạy, nên lỗi có thật.",
+    "bang_chung": "https://docs.python.org/3/library/stdtypes.html : 'Changed in version 3.7: Dictionary order is guaranteed to be insertion order.' Chạy solution trên python3 3.13.7 in ra: 'cà phê 3 / trà 2 / bánh 1', khớp expectedOutput."
+  }
+]

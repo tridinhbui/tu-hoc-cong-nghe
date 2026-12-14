@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "ai-cho-van-hanh-trich-xuat-chung-tu",
+    "scores": {"T1": 3, "T2": 3, "T3": 4, "T4": 2, "T5": 3, "T6": 3},
+    "total": 76.25,
+    "critical": false,
+    "ly_do_chinh": "Mọi phép tính và bài tập JS đều đúng (starter trượt, solution khớp), cơ chế 'hoá đơn tự chứa phép thử' và giới hạn ở mã số thuế được giải thích rõ; nhưng heading dạng nhãn ('Công cụ', 'Dựng thế nào'), phép kiểm 'dòng hàng cộng ra trước thuế' chỉ có ở quiz/keyTakeaways chứ thân bài không dạy, ý mã số thuế lặp ở năm trường, và quy tắc 'mã số thuế 10 hoặc 13 chữ số' cần tra lại với việc dùng số định danh cá nhân làm mã số thuế từ 07/2025."
+  },
+  {
+    "slug": "du-an-bot-hoi-dap-tai-lieu-noi-bo",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 71.25,
+    "critical": false,
+    "ly_do_chinh": "RAG được giải thích đúng bằng trực giác thủ thư, flow và aiLab spotError thực tế, bộ 10 câu thử năm kiểu là điểm mạnh; nhưng bài là chuỗi list/comparison liền nhau dưới heading nhãn ('Công cụ', 'Các bước', 'Rủi ro'), cơ chế tìm đoạn chỉ được nêu, và tài liệu mẫu 'nghỉ chăm con ốm tính vào phép năm' dễ lệch với chế độ ốm đau BHXH."
+  },
+  {
+    "slug": "do-gia-tri-du-an-ai-trong-phong",
+    "scores": {"T1": 4, "T2": 3, "T3": 4, "T4": 3, "T5": 3, "T6": 3},
+    "total": 86.25,
+    "critical": false,
+    "ly_do_chinh": "Mọi con số khớp nhau giữa mã chạy được, đoạn kết quả, quiz, câu luyện tập, kịch bản và realWorldExample (đã tính lại và chạy cả code lẫn exercise); lập luận gộp → ròng → lợi ròng → chất lượng là điều kiện và các thiên lệch của phép đo rất tốt, chỉ trừ ở heading ít, list nối liền comparison và quiz không có câu đọc mã."
+  }
+]

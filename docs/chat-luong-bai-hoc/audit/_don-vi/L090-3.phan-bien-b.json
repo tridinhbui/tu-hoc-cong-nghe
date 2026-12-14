@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "ban-tra-loi-danh-gia-nay-hong-o-dau",
+    "where": "openingOptions[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Đáp án khoá (index 0, đổ lỗi cho khách) vẫn là phương án đúng nhất và đọc ra được từ chính câu nháp ('có lẽ bạn chưa quen món cay'), nên người hiểu bài không bị chấm sai. Tuy vậy: (1) openingQuestion không cho biết khách đã viết gì hay chủ quán đã đưa AI dữ kiện gì, nên tiền đề của phương án nhiễu ('khách chưa nói món nào cả') không bị đề bác bỏ; nếu tiền đề ấy đúng thì đó chính là 'chi tiết bịa', một trong ba lỗi mà bài dạy (keyTakeaways[0], [1], bước 'Đối chiếu dữ kiện' trong flow). Phương án nhiễu vì thế không sai rõ ràng mà chỉ 'không xác định được', đi ngược tinh thần quy tắc 3 (distractor phải là một lỗi sai thật). (2) Lời giải tự thừa nhận điều đó ('chưa chắc là điểm lỗi') và câu bác bỏ bị hỏng ngữ pháp: 'vì đề bài có thể do bạn đã đưa chi tiết đó' không đọc ra nghĩa. Không lên High vì key không sai và cụm 'thấy quá gắt' trong câu nháp gợi rằng khách đã phàn nàn về vị, khiến người đọc cẩn thận vẫn loại được phương án 2. Sửa đề xuất: thêm vào đề dữ kiện khách đã viết (vd. khách chê món lẩu cay quá), hoặc thay phương án 2 bằng một nhầm lẫn sai rõ ràng; viết lại câu trong explanation.",
+    "bang_chung": "openingQuestion chỉ chứa câu nháp, không có nội dung đánh giá gốc hay dữ kiện đưa AI. keyTakeaways[1]: 'Chi tiết cụ thể mà bạn không đưa cho AI là chi tiết bịa.' explanation: 'Chuyện món cay chưa chắc là điểm lỗi vì đề bài có thể do bạn đã đưa chi tiết đó.' (lib/lessons-data/ban-tra-loi-danh-gia-nay-hong-o-dau.json)"
+  }
+]

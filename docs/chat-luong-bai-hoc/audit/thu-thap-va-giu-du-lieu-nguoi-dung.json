@@ -1,0 +1,131 @@
+{
+  "slug": "thu-thap-va-giu-du-lieu-nguoi-dung",
+  "id": 297,
+  "unit": "L025-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].text",
+      "quote": "Nghị định về bảo vệ dữ liệu cá nhân yêu cầu có cơ sở hợp pháp để xử lý dữ liệu",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài dạy Nghị định như văn bản hiện hành, nhưng Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026. Bài du-lieu-ca-nhan-va-toi-thieu-hoa trong kho cũng ghi như vậy. Ở 2026-11, văn bản chính là Luật. Nội dung (cơ sở hợp pháp, quyền yêu cầu xoá) vẫn còn trong Luật, còn hiệu lực của Nghị định 13 cần tra. quiz[3].question cũng hỏi về 'Nghị định'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Luật Bảo vệ dữ liệu cá nhân 2025 (hiệu lực 01/01/2026), trước đó là Nghị định 13/2023/NĐ-CP'; sửa quiz[3].question tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì nhật ký thường được giữ lại lâu hơn nhiều so với thời hạn lưu đã đặt cho chính cơ sở dữ liệu",
+      "loai": "quiz",
+      "vi_sao": "Chính scenario node 'giu_log' dạy điều này ('không có thời hạn xoá nào áp dụng cho nó'), nên phương án nhiễu này cũng đúng. Câu hỏi 'vì sao … hay bị bỏ qua' không giới hạn ở một lý do.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, hoặc hỏi 'lý do chính theo bài'. Explanation nên thừa nhận thời hạn cũng là một yếu tố.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Số thẻ và số căn cước lọt ra qua đường này nhiều hơn qua đường cơ sở dữ liệu.",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định thống kê không có nguồn, lặp ba lần (realWorldExample, quiz[1].explanation, comparison). Có thể đúng ở một số tổ chức nhưng không chứng minh được như quy luật.",
+      "nguon": null,
+      "de_xuat": "Bỏ phép so sánh 'nhiều hơn', hoặc dẫn một vụ việc cụ thể có nguồn.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].solution",
+      "quote": "const GIU = { dang_nhap: 90, thanh_toan: 3650, xem_trang: 30 };",
+      "loai": "su-pham",
+      "vi_sao": "Lời giải giữ IP của bản ghi thanh_toan suốt 10 năm. Nghĩa vụ kế toán áp dụng cho chứng từ, không cho địa chỉ IP, nên bài tập ngầm dạy ngược với nguyên tắc tối thiểu hoá mà nó đang dạy. Dữ liệu thử cũng không có giá trị nào sát ngưỡng (khoảng cách 150/27/2448/58 ngày), nên < hay <= đều qua.",
+      "nguon": null,
+      "de_xuat": "Bỏ ip cả ở thanh_toan, hoặc giải thích vì sao giữ. Thêm một bản ghi đúng 90 ngày để kiểm biên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Môi trường thử nghiệm dùng dữ liệu giả, hoặc dữ liệu thật đã được thay thế.",
+      "loai": "bien-tap",
+      "vi_sao": "list sections[5] đứng liền comparison sections[6], không có đoạn nối (luật hình dạng 1). Bốn việc cho phần đã thu chủ yếu được liệt kê kèm một câu lý do, không giải thích cơ chế (ví dụ masking làm ở tầng nào, xoá trong bản sao lưu ra sao).",
+      "nguon": null,
+      "de_xuat": "Chèn paragraph nối, và tách một việc (nhật ký) thành đoạn giải thích có ví dụ cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Người ta thu thập theo phản xạ vì biết đâu sau này cần, và mỗi trường thừa là một khoản nợ tiềm ẩn.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters gần trùng callout sections[2] và summary.commonMistake. closing.lines[0] chép lại application.message và application.secondary. Đây là lặp ý giữa các trường.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu ở vị trí sau để thêm một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Dùng dữ liệu thật của những người dùng đã đồng ý cho phép sử dụng để kiểm thử",
+      "loai": "quiz",
+      "vi_sao": "Có sự đồng ý thì việc xử lý hợp pháp, nên một người hiểu luật có thể bảo vệ phương án này. Explanation chỉ bác phương án sao chép toàn bộ, không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation: đồng ý không làm môi trường thử nghiệm an toàn hơn, vì rủi ro bị lộ vẫn nhân bản như cũ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao nên đặt thời hạn lưu cho dữ liệu?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise JavaScript nhưng quiz không có câu đọc mã hay dự đoán đầu ra nào (chuẩn mục 5.1). realWorldExample cũng không phải ví dụ thật: 'company' là một câu khẳng định.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: 'donDep với bản ghi xem_trang 58 ngày trả về gì?'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt: in đủ 5 bản ghi kèm IP."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp expectedOutput (node)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nghị định về bảo vệ dữ liệu cá nhân yêu cầu có cơ sở hợp pháp để xử lý dữ liệu — tra Luật 91/2025/QH15 (hiệu lực 01/01/2026) và tình trạng hiệu lực của Nghị định 13/2023/NĐ-CP ở 2026-11.",
+    "Số thẻ và số căn cước lọt ra qua đường này nhiều hơn qua đường cơ sở dữ liệu. — cần nguồn thống kê.",
+    "\"thanh_toan\" giữ 10 năm (3650 ngày) vì nghĩa vụ kế toán — tra thời hạn lưu chứng từ kế toán theo Luật Kế toán và nghị định hiện hành."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-lieu-ca-nhan-va-toi-thieu-hoa",
+      "noi_dung": "Bài kia ghi Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 có hiệu lực từ 01/01/2026 và Nghị định 13 là khung trước đó; bài này vẫn gọi Nghị định là văn bản đang yêu cầu."
+    }
+  ],
+  "diem_manh": "Nguyên tắc 'dữ liệu là nợ' được đặt làm trục, và yêu cầu xoá được nối thẳng tới việc lập danh mục dữ liệu qua flow và scenario.",
+  "giong_van": "Câu ngắn, tự nhiên, ít thuật ngữ, nhưng phần thân chủ yếu là liệt kê và nhiều câu lặp nguyên văn giữa các trường."
+}

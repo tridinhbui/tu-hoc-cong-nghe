@@ -1,0 +1,27 @@
+{
+  "unit": "L045-3",
+  "claims": [
+    {
+      "slug": "vi-sao-nhieu-cuoc-thay-doi-lon-that-bai",
+      "where": "whyItMatters",
+      "quote": "Bạn sẽ tham gia nhiều cuộc thay đổi lớn trong đời làm nghề, và tỷ lệ thất bại của chúng cao tới mức đáng học trước.",
+      "claim": "Tỷ lệ thất bại của các cuộc thay đổi lớn (di trú, tách khối) cao.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Câu không nêu con số nên rủi ro thấp. Nếu muốn thêm số liệu, chỉ dùng khi đã có nguồn gốc kiểm chứng được (khảo sát gốc, không phải con số được trích lại qua blog).",
+      "ghi_chu": "Hết hạn mức WebSearch của lượt (giới hạn 200 lượt dùng chung cho mọi agent) trước khi chạy được truy vấn nào, nên không có nguồn nào được mở. Đánh giá định tính 'cao' là phổ biến trong ngành nhưng chưa kiểm chứng trong phiên này."
+    },
+    {
+      "slug": "vi-sao-nhieu-cuoc-thay-doi-lon-that-bai",
+      "where": "openingQuestion + openingOptions[0] (correctOption) + explanation",
+      "quote": "Nguyên nhân phổ biến nhất khiến một cuộc di trú hay tách khối thất bại là gì?",
+      "claim": "Nguyên nhân phổ biến nhất là không ai định nghĩa được 'xong' nghĩa là gì.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Chữ 'phổ biến nhất' là một khẳng định thống kê. Phần giải thích lập luận theo kiểu nguyên nhân gốc (các lý do khác là triệu chứng), không dẫn khảo sát nào. Nên đổi câu hỏi thành 'Nguyên nhân gốc thường gặp...' hoặc 'Theo bài này, nguyên nhân gốc...' để không ngầm dựa vào một bảng xếp hạng không có nguồn.",
+      "ghi_chu": "Không tra được vì hết hạn mức WebSearch. Đây là luận điểm sư phạm hoặc quan điểm của bài, không phải số liệu khảo sát; không tìm được và cũng không mở nguồn nào xếp đây là nguyên nhân số một."
+    }
+  ]
+}

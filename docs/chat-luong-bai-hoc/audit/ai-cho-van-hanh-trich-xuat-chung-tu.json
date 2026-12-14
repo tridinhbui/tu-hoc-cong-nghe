@@ -1,0 +1,145 @@
+{
+  "slug": "ai-cho-van-hanh-trich-xuat-chung-tu",
+  "id": 1843,
+  "unit": "L079-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 4,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 80.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].items[2]",
+      "quote": "mã số thuế đủ 10 hoặc 13 chữ số",
+      "loai": "thoi-diem",
+      "vi_sao": "Từ 01/7/2025 (Thông tư 86/2024/TT-BTC) cá nhân và hộ kinh doanh dùng số định danh cá nhân 12 chữ số làm mã số thuế; nếu đúng vậy thì hoá đơn hợp lệ của hộ kinh doanh sẽ bị phép kiểm này đánh thành ngoại lệ, và người học dựng sai luật kiểm. Chưa tra văn bản gốc.",
+      "nguon": null,
+      "de_xuat": "Tra Thông tư 86/2024/TT-BTC; nếu đúng thì sửa thành 'đủ 10, 12 (số định danh cá nhân) hoặc 13 chữ số' hoặc chỉ giữ phép thử 'có trong danh mục nhà cung cấp'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].code",
+      "quote": "thành MỘT dòng bảng",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu lệnh chỉ trích một dòng mỗi hoá đơn, không có dòng hàng và chỉ một cột 'Thuế suất'; vậy mà quiz[0].explanation và quiz[4] coi 'các dòng cộng lại phải bằng tiền trước thuế' là phép kiểm đang có. Với khuôn cột của bài, lỗi đọc thành tiền một dòng hàng không bị phép cộng nào bắt, và hoá đơn có hai mức thuế (8% và 10%) không biểu diễn được.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm bảng dòng hàng vào câu lệnh và bước kiểm 'tổng dòng = trước thuế', hoặc nói rõ khuôn một dòng chỉ kiểm được trước thuế + thuế = tổng và hoá đơn nhiều thuế suất phải tách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "dán kết quả vào Excel hoặc Google Sheets, thêm một cột kiểm",
+      "loai": "ky-thuat",
+      "vi_sao": "Mã số thuế nhiều tỉnh bắt đầu bằng 0 (Hà Nội 01…); dán vào bảng tính sẽ bị hiểu thành số và mất chữ số đầu, khiến phép kiểm 'đủ chữ số' và đối chiếu danh mục báo sai. Các bài dinh-dang-trao-doi-du-lieu và luoc-do-du-lieu-la-hop-dong dạy đúng bẫy này nhưng bài này không nhắc.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đặt cột mã số thuế là văn bản trước khi dán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].text",
+      "quote": "Trường nào hai tháng liền không lỗi thì có thể giảm cỡ mẫu",
+      "loai": "su-pham",
+      "vi_sao": "Hai tháng × 20 hoá đơn = 40 mẫu không lỗi vẫn tương thích với tỷ lệ lỗi thật tới khoảng 7,5% (quy tắc ba: 3/40); tương tự 1/20 = 5% ở quiz[3] có sai số rất rộng. Bài không nói giới hạn của cỡ mẫu nhỏ, nên người học có thể nới kiểm quá sớm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về độ bất định của mẫu 20 và ngưỡng trước khi giảm mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Công cụ",
+      "loai": "su-pham",
+      "vi_sao": "Heading 'Công nghệ giải nó thế nào', 'Công cụ', 'Dựng thế nào' là nhãn, không phải mệnh đề; đọc riêng các heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Viết lại thành mệnh đề, vd. 'Hoá đơn tự chứa phép thử của chính nó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao cần bước kiểm bằng máy sau khi AI trích xuất?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise JavaScript nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu dạng 'Đoạn mã này in ra gì?' với hoá đơn lệch dấu ngoặc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].text",
+      "quote": "Mã số thuế và tên nhà cung cấp thì không - sai một chữ số vẫn trông hợp lệ",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'mã số thuế không có phép cộng, phải đối chiếu danh mục' xuất hiện ở realWorldExample, callout, quiz[4].explanation, keyTakeaways[3], summary.commonMistake, application.secondary và scenario — bảy lần gần cùng câu.",
+      "nguon": null,
+      "de_xuat": "Giữ ở callout và quiz; các trường khác thêm góc nhìn mới (vd. hệ quả chuyển tiền nhầm, cách lấy danh mục).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].params",
+      "quote": "Phút xử lý mỗi ngoại lệ",
+      "loai": "bien-tap",
+      "vi_sao": "Mặc định của chart là 10% ngoại lệ, 5 phút mỗi cái, trong khi realWorldExample và practicePrompt dùng 15% và 4 phút; ở 300 hoá đơn chart cho 3,5 giờ thay vì 3 giờ + kiểm mẫu, người học đối chiếu sẽ thấy lệch.",
+      "nguon": null,
+      "de_xuat": "Đặt mặc định r=15, m=4 cho khớp ví dụ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].caption",
+      "quote": "Câu lệnh trích xuất hoá đơn",
+      "loai": "bien-tap",
+      "vi_sao": "Caption chỉ là nhãn, không nói vì sao câu lệnh viết như vậy (vd. vì sao 'Không đoán, không tự tính bù').",
+      "nguon": null,
+      "de_xuat": "Caption nói lý do: cấm tự tính bù để phép cộng còn bắt được lỗi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 4 dòng lệch và 'Cần kiểm: 4/4' — trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: HD002 lệch 50000, HD004 lệch -18000, Cần kiểm: 2/4."
+    },
+    {
+      "where": "sections[8] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Câu lệnh AI dạng text, không chạy."
+    },
+    {
+      "where": "quiz[1], quiz[3], practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại mọi phép tính trong phương án: 2.200.000, 202.000, 20.000, 0,33%, 5%, 3 giờ, 20 giờ, 2,25 giờ đều đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "mã số thuế đủ 10 hoặc 13 chữ số — từ 01/7/2025 cá nhân/hộ kinh doanh dùng số định danh 12 chữ số làm mã số thuế (Thông tư 86/2024/TT-BTC) có đúng không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình ba lớp có phép thử nằm sẵn trong chứng từ, mọi phép tính trong phương án đều đúng và exercise thất bại-trước-thành-công rõ ràng.",
+  "giong_van": "Câu ngắn, cụ thể, tự nhiên; heading còn dạng nhãn và ý mã số thuế lặp lại quá nhiều trường."
+}

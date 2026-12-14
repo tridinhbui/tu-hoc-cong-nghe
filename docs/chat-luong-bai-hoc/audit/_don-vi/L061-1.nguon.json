@@ -1,0 +1,148 @@
+{
+  "unit": "L061-1",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt chạy đã cạn ngay từ truy vấn đầu tiên (giới hạn chung cho mọi agent). Chỉ mở trực tiếp được git-scm.com, docs.github.com, docs.gitlab.com. thuvienphapluat.vn trả 403, vbpl.vn không tải kết quả. Vì vậy mọi khẳng định pháp lý về Nghị định 13 / Luật 91/2025/QH15 / Nghị định 356/2025/NĐ-CP đều để chua-xac-minh; ghi_chu nêu điều người xác minh biết nhưng CHƯA có nguồn mở được - cần chạy lại khi có quyền tìm kiếm.",
+  "claims": [
+    {
+      "slug": "quy-uoc-ma-vi-sao-ca-doi-viet-giong-nhau",
+      "where": "quiz[0].options[1] + sections[3].concepts (Formatter/Linter/Type checker)",
+      "quote": "Định dạng lo hình thức, linter lo những mẫu mã dễ sinh lỗi",
+      "claim": "Formatter lo hình thức, linter lo mẫu mã dễ sinh lỗi, type checker kiểm các mảnh ghép với nhau",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Khái niệm chung, không phụ thuộc thời điểm; bài không có khẳng định về luật, giá hay tính năng sản phẩm cụ thể nào cần tra."
+    },
+    {
+      "slug": "chuyen-kho-ma-sang-chuan-moi",
+      "where": "sections[6].steps[2].detail",
+      "quote": "Đặt hash commit vào tệp .git-blame-ignore-revs và trỏ cấu hình blame.ignoreRevsFile vào đó.",
+      "claim": "Git hỗ trợ bỏ qua commit khi blame qua cấu hình blame.ignoreRevsFile trỏ tới một tệp danh sách hash",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://git-scm.com/docs/git-blame", "trich": "Ignore revisions listed in the file, one unabbreviated object name per line"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Tên tệp .git-blame-ignore-revs là quy ước (GitHub/GitLab đọc tên này), git tự nó không đọc mặc định tệp này nếu chưa cấu hình."
+    },
+    {
+      "slug": "chuyen-kho-ma-sang-chuan-moi",
+      "where": "explanation",
+      "quote": "hầu hết công cụ hiện nay cho phép khai báo danh sách commit cần bỏ qua khi truy nguồn",
+      "claim": "Git, GitHub, GitLab (và các công cụ khác) cho phép khai báo danh sách commit bỏ qua khi blame",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.github.com/en/repositories/working-with-files/using-files/viewing-and-understanding-files", "trich": "All revisions specified in the .git-blame-ignore-revs file ... are hidden from the blame view"},
+        {"url": "https://docs.gitlab.com/user/project/repository/files/git_blame/", "trich": "skips the revisions specified in the .git-blame-ignore-revs file"}
+      ],
+      "de_xuat": "Có thể nêu rõ: git (qua cấu hình), GitHub tự đọc tệp ở thư mục gốc, GitLab từ 17.10/17.11 cần bật 'Ignore specific revisions' trong Blame preferences.",
+      "ghi_chu": "GitHub đọc tự động tệp ở gốc kho. GitLab: giới thiệu ở 17.10, GA ở 17.11, KHÔNG tự động - mỗi người phải tích ô 'Ignore specific revisions' trong Blame preferences. Bitbucket: chưa mở được nguồn nên chưa xác minh. Mệnh đề 'cho phép khai báo' vẫn đúng."
+    },
+    {
+      "slug": "chuyen-kho-ma-sang-chuan-moi",
+      "where": "explanation; quiz[1].explanation",
+      "quote": "và một dòng cấu hình khiến cả đội tự động dùng danh sách đó",
+      "claim": "Một dòng cấu hình (blame.ignoreRevsFile) làm cả đội tự động dùng danh sách bỏ qua",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://git-scm.com/docs/git-blame", "trich": "blame.ignoreRevsFile ... Ignore revisions listed in the file"},
+        {"url": "https://docs.gitlab.com/user/project/repository/files/git_blame/", "trich": "select the Ignore specific revisions checkbox"}
+      ],
+      "de_xuat": "Viết lại: tệp danh sách được commit vào kho nên cả đội có chung; GitHub tự đọc nó, còn với git trên máy mỗi người cần chạy một lần `git config blame.ignoreRevsFile .git-blame-ignore-revs` (cấu hình git không đi theo kho). Tương tự sửa quiz[1].explanation 'cả đội dùng danh sách đó mặc định mà không ai phải nhớ'.",
+      "ghi_chu": "git config là cấu hình cục bộ (.git/config hoặc ~/.gitconfig), không được commit/đẩy lên; mỗi bản clone phải tự đặt. Trên GitLab mỗi người còn phải tự bật trong Blame preferences. Chỉ GitHub là tự động cho cả đội. Người học làm theo sẽ tưởng đặt một lần là xong cho mọi người."
+    },
+    {
+      "slug": "chuyen-kho-ma-sang-chuan-moi",
+      "where": "sections[5].nodes.ban.text",
+      "quote": "Blame bỏ qua commit định dạng và trả về commit thật cuối cùng của từng dòng.",
+      "claim": "Khi bỏ qua commit, blame luôn trả về commit thật trước đó cho mọi dòng",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.github.com/en/repositories/working-with-files/using-files/viewing-and-understanding-files", "trich": "If the commit was the last to modify a line, it will still appear in blame."}
+      ],
+      "de_xuat": "Tuỳ chọn: thêm một câu rằng vài dòng bị định dạng biến đổi mạnh có thể vẫn quy về commit đó.",
+      "ghi_chu": "Đúng về cơ bản; có ngoại lệ nhỏ theo docs GitHub (một số dòng vẫn hiện commit bị bỏ qua). Không ảnh hưởng tới bài học chính."
+    },
+    {
+      "slug": "nghi-dinh-13-du-lieu-ca-nhan-la-gi",
+      "where": "whyItMatters (cũng title, explanation, quiz[0].question, sections[3].title)",
+      "quote": "Nghị định 13/2023 áp cho mọi tổ chức xử lý dữ liệu cá nhân của người tại Việt Nam, kể cả công ty nước ngoài.",
+      "claim": "Nghị định 13/2023/NĐ-CP là văn bản hiện hành điều chỉnh bảo vệ dữ liệu cá nhân tại thời điểm 2026-11",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ưu tiên tra lại ngay. Nếu xác nhận: đổi khung bài sang Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 (hiệu lực 01/01/2026) và Nghị định 356/2025/NĐ-CP; nhắc Nghị định 13 như văn bản tiền thân. Kéo theo title, openingQuestion/explanation, quiz[0], sections[3].title, sections[6], closing của bài trước (chuyen-kho-ma-sang-chuan-moi sections[7].lines[1]).",
+      "ghi_chu": "Không mở được nguồn (WebSearch cạn ngân sách, thuvienphapluat 403). Theo hiểu biết của người xác minh (CHƯA có nguồn): Luật 91/2025/QH15 được Quốc hội thông qua 26/6/2025, hiệu lực 01/01/2026; Nghị định 356/2025/NĐ-CP hướng dẫn luật, và Nghị định 13/2023 hết hiệu lực khi các văn bản này có hiệu lực. Nếu đúng, kết luận sẽ là het-han, mức Critical vì tên văn bản là trục của cả bài."
+    },
+    {
+      "slug": "nghi-dinh-13-du-lieu-ca-nhan-la-gi",
+      "where": "quiz[0].options[3] (đáp án đúng) + quiz[0].explanation + keyTakeaways[1]",
+      "quote": "Việc dữ liệu là của người tại Việt Nam, không phải nơi đặt máy chủ",
+      "claim": "Phạm vi áp dụng xác định theo việc dữ liệu là của người tại Việt Nam, không theo nơi đặt máy chủ",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Khi có nguồn, đối chiếu Điều về đối tượng áp dụng của Luật 91/2025/QH15; nếu luật dùng 'công dân Việt Nam' (và người gốc Việt chưa xác định quốc tịch sống ở VN) thì sửa 'người tại Việt Nam' cho đúng chữ luật.",
+      "ghi_chu": "Ý chính (máy chủ ở nước ngoài không đưa bạn ra khỏi phạm vi) khớp cả Nghị định 13 lẫn Luật 91 theo hiểu biết người xác minh. Chưa mở được văn bản. Theo trí nhớ (chưa có nguồn): Luật 91 áp cho tổ chức nước ngoài trực tiếp tham gia hoặc liên quan tới xử lý dữ liệu cá nhân của công dân Việt Nam - tiêu chí là quốc tịch/công dân, không hẳn 'người tại Việt Nam'; Nghị định 13 thì nói 'hoạt động xử lý dữ liệu cá nhân tại Việt Nam'. Cách diễn đạt của bài có thể lệch chữ luật."
+    },
+    {
+      "slug": "nghi-dinh-13-du-lieu-ca-nhan-la-gi",
+      "where": "sections[3].title + sections[3].concepts; sections[6]",
+      "quote": "Ba vai mà nghị định phân biệt",
+      "claim": "Nghị định phân biệt ba vai: Chủ thể dữ liệu, Bên kiểm soát, Bên xử lý",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Khi xác minh xong: đổi tiêu đề thành vai chính, hoặc bổ sung 'Bên Kiểm soát và xử lý dữ liệu cá nhân' (một bên vừa quyết định mục đích vừa tự xử lý - chính là trường hợp phổ biến nhất của một doanh nghiệp tự vận hành hệ thống) và 'Bên thứ ba'.",
+      "ghi_chu": "Theo hiểu biết người xác minh (chưa mở được nguồn): Điều 2 Nghị định 13 định nghĩa Chủ thể dữ liệu, Bên Kiểm soát, Bên Xử lý, Bên Kiểm soát và xử lý, và Bên thứ ba; Luật 91/2025 cũng giữ khung tương tự. Nếu đúng, 'ba vai' là thiếu (High: chi tiết phụ nhưng ảnh hưởng việc xác định nghĩa vụ, mà bài nói 'sai vai là sai luôn nghĩa vụ')."
+    },
+    {
+      "slug": "nghi-dinh-13-du-lieu-ca-nhan-la-gi",
+      "where": "quiz[1].explanation; explanation",
+      "quote": "Sức khoẻ, sinh trắc học, quan điểm chính trị, tình trạng tài chính và một số nhóm khác nằm trong danh mục nhạy cảm.",
+      "claim": "Danh mục dữ liệu nhạy cảm gồm sức khoẻ, sinh trắc học, quan điểm chính trị, tình trạng tài chính",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đối chiếu danh mục dữ liệu nhạy cảm của Luật 91/2025 / Nghị định 356/2025 khi có nguồn; danh sách ví dụ trong bài có vẻ an toàn vì có 'một số nhóm khác'.",
+      "ghi_chu": "Theo hiểu biết người xác minh (chưa có nguồn): Nghị định 13 Điều 2 khoản 4 liệt kê quan điểm chính trị/tôn giáo, tình trạng sức khoẻ, nguồn gốc chủng tộc, di truyền, sinh trắc học, đời sống/xu hướng tình dục, tội phạm, thông tin khách hàng tổ chức tín dụng, vị trí... 'tình trạng tài chính' tương ứng nhóm thông tin khách hàng tổ chức tín dụng/ngân hàng. Bốn ví dụ trong bài nhiều khả năng vẫn đúng ở văn bản mới."
+    },
+    {
+      "slug": "nghi-dinh-13-du-lieu-ca-nhan-la-gi",
+      "where": "explanation; sections[2].text; openingOptions[0]",
+      "quote": "dữ liệu gắn với một con người cụ thể, hoặc giúp nhận diện được người đó, đều thuộc phạm vi",
+      "claim": "Định nghĩa dữ liệu cá nhân dựa trên khả năng gắn với/xác định một con người cụ thể (nên IP ghép với dữ liệu khác là dữ liệu cá nhân)",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Khớp định nghĩa Điều 2 khoản 1 Nghị định 13 theo hiểu biết người xác minh ('gắn liền với một con người cụ thể hoặc giúp xác định một con người cụ thể'); chưa mở được văn bản để trích."
+    },
+    {
+      "slug": "nghi-dinh-13-du-lieu-ca-nhan-la-gi",
+      "where": "quiz[4].options[3] (đáp án đúng); sections[3].concepts[1-2]",
+      "quote": "Bên kiểm soát quyết định mục đích, bên xử lý làm theo yêu cầu bên kiểm soát",
+      "claim": "Bên kiểm soát quyết định mục đích và phương tiện xử lý; bên xử lý xử lý thay mặt bên kiểm soát",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Phù hợp định nghĩa trong Nghị định 13 theo hiểu biết người xác minh (bên xử lý thực hiện 'thông qua một hợp đồng hoặc thỏa thuận với Bên Kiểm soát'); chưa mở được nguồn."
+    },
+    {
+      "slug": "nghi-dinh-13-du-lieu-ca-nhan-la-gi",
+      "where": "sections[3].concepts[0].def; sections[6].rows[0][2]",
+      "quote": "Họ có các quyền cụ thể - biết, rút đồng ý, yêu cầu xoá",
+      "claim": "Chủ thể dữ liệu có quyền được biết, rút lại sự đồng ý, yêu cầu xoá dữ liệu",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Theo hiểu biết người xác minh, Điều 9 Nghị định 13 có các quyền này và Luật 91/2025 giữ chúng; chưa mở được nguồn."
+    }
+  ]
+}

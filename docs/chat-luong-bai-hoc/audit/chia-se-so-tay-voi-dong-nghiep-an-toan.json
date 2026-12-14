@@ -1,0 +1,100 @@
+{
+  "slug": "chia-se-so-tay-voi-dong-nghiep-an-toan",
+  "id": 2297,
+  "unit": "L111-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Người trong nhóm chat có thể chuyển tiếp liên kết cho người ngoài nhóm mà bạn không biết",
+      "loai": "ky-thuat",
+      "vi_sao": "Chuyển tiếp liên kết chỉ làm lộ tài liệu khi quyền truy cập chung của liên kết đang là \"bất kỳ ai có liên kết\"; với liên kết giới hạn cho người được mời, người ngoài nhận liên kết vẫn không mở được. Bài (cả quiz, câu mở đầu, keyTakeaways) dạy rủi ro nằm ở kênh gửi chứ không ở thiết lập quyền của liên kết, nên người học có thể mời đích danh mà vẫn để liên kết mở, hoặc tránh nhóm chat mà không kiểm thiết lập. Bài khác trong kho (bao-mat-tai-khoan-lam-viec, dam-may-la-may-tinh-cua-nguoi-khac-ban-thue-cho-de) đã dạy đúng điều kiện này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph/flow một câu: kiểm mục quyền truy cập chung của liên kết (chỉ người được mời / bất kỳ ai có liên kết) trước khi gửi; gửi vào nhóm chat chỉ nguy hiểm khi liên kết đang mở. Sửa lời giải quiz[2] và explanation câu mở đầu theo đúng điều kiện đó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Nhóm chat chỉ gửi được liên kết tới tối đa ba người xem cùng một lúc",
+      "loai": "quiz",
+      "vi_sao": "Cả ba phương án nhiễu (tối đa ba người, hết hạn đúng một ngày, nhóm chat làm hỏng liên kết) là chuyện bịa không ai tin, không phải sai lầm thật (luật 3/4); đáp án đúng lại là phương án dài nhất. Câu hỏi trả lời được mà không cần học bài.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là nhầm lẫn thật: \"Liên kết gửi trong nhóm chat công ty thì mặc định chỉ người trong nhóm mở được\", \"Đặt quyền chỉ xem là đủ an toàn dù liên kết mở cho bất kỳ ai\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Cho cả nhóm quyền sửa thì một cú xoá nhầm cũng mất tài liệu của mọi người.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phần lớn công cụ chia sẻ tài liệu có thùng rác và lịch sử phiên bản nên một lần xoá nhầm thường khôi phục được; tương tự scenario bad_trust nói hai người sửa cùng lúc thì \"quy trình cũ bị mất\" trong khi công cụ soạn thảo cộng tác gộp chỉnh sửa theo thời gian thực. Bài phóng đại hậu quả mà không nói điều kiện, chỉ nhắc lịch sử thay đổi như một câu hỏi gửi IT.",
+      "nguon": null,
+      "de_xuat": "Nói đúng mức: quyền sửa rộng làm khó biết ai đổi gì và tốn công khôi phục; hỏi IT công cụ có giữ lịch sử phiên bản bao lâu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Không ai, vì tài liệu đã đưa vào thì không đổi nữa",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu mở bằng \"Không ai\" và mang lý do không người học nào tin, gần với loại nhiễu vô nghĩa mà luật 4 cấm.",
+      "nguon": null,
+      "de_xuat": "Thay bằng \"Người quản lý nhóm, vì quyền sửa đi theo chức vụ\" - một nhầm lẫn thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Cho 11 người quyền xem, chị và một người duyệt giữ quyền sửa",
+      "loai": "bien-tap",
+      "vi_sao": "Phòng 12 người: nếu chị Mai thuộc 12 người thì 11 người xem cộng chị và một người duyệt là 13. Con số chỉ khớp nếu chị không tính vào 12, khác với scenario (nhóm 8 người = 6 xem + 1 sửa + bạn).",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"10 người quyền xem, chị và một người duyệt giữ quyền sửa\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba câu hỏi trước khi mời",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ một heading; khối feynman chứa trực giác (chìa khoá nhà) nằm trong mục gập. Thân bài là paragraph liệt kê ba câu hỏi rồi flow - comparison - callout - scenario - list - closing, không đoạn nào giải thích vì sao quyền tối thiểu giảm rủi ro hay đặc thù khi bộ tài liệu được trợ lý đọc (người chỉ xem vẫn hỏi trợ lý ra được nội dung mọi tệp trong bộ).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề và một đoạn cơ chế: quyền xem trong công cụ có trợ lý = quyền đọc mọi nguồn qua câu trả lời; gỡ tệp nhạy cảm ra khỏi bộ, không chỉ hạn chế ai sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Rà từng tài liệu, gỡ tệp không phải ai cũng được xem.",
+      "loai": "bien-tap",
+      "vi_sao": "List lặp lại gần nguyên bốn bước của flow, diagram và keyTakeaways; list đứng liền closing không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng callout \"Sai lầm thường gặp\" (vd. quên rút quyền khi người chuyển bộ phận).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh chìa khoá nhà và bảng người - vai - tài liệu cho người học một thao tác cụ thể làm được ngay, có scenario đi qua cả bước rà quyền định kỳ.",
+  "giong_van": "Rõ, câu ngắn, tự nhiên; nhưng mỏng cơ chế, một heading duy nhất, và cùng một quy trình lặp ở bốn chỗ."
+}

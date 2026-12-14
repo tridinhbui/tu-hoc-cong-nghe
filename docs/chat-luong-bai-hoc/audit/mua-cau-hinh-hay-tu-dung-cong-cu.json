@@ -1,0 +1,117 @@
+{
+  "slug": "mua-cau-hinh-hay-tu-dung-cong-cu",
+  "id": 1804,
+  "unit": "L075-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].series[0].expr",
+      "quote": "nguoi*gia*x",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ so sánh thuê bao chỉ bằng phí thuê, trong khi chính bài dạy \"chi phí thật = phí thuê + đào tạo + chuyển dữ liệu + giờ quản trị\". Đường tự dựng có chi phí bảo trì, đường thuê bao thì không có chi phí ẩn nào - biểu đồ nghiêng về thuê bao đúng theo cách bài cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Thêm tham số chi phí triển khai ban đầu và giờ quản trị mỗi tháng vào đường thuê bao (vd. trien_khai + (nguoi*gia + quan_tri)*x), và nói trong caption.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "nó bắt đầu vướng khi nhiều người sửa cùng lúc",
+      "loai": "ky-thuat",
+      "vi_sao": "Google Sheets được thiết kế cho nhiều người sửa đồng thời theo thời gian thực; giới hạn thật là ghi đè cùng ô, sắp xếp/lọc ảnh hưởng người khác và không phân quyền theo dòng. Nói chung chung \"nhiều người sửa cùng lúc\" dễ khiến người học bỏ bảng tính vì một lý do sai.",
+      "nguon": null,
+      "de_xuat": "Viết cụ thể: \"vướng khi nhiều người sửa cùng vùng dữ liệu, một người sắp xếp làm lệch bảng của người khác, hoặc cần phân quyền theo từng dòng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba lựa chọn",
+      "loai": "su-pham",
+      "vi_sao": "Hai heading duy nhất là nhãn (\"Ba lựa chọn\", \"Năm tiêu chí\"); thân bài là conceptTable rồi list năm tiêu chí, phần vì sao (lock-in tích tụ dần, giá gia hạn tăng) chỉ nằm trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và đưa cơ chế lock-in tích tụ qua dữ liệu và thói quen vào một paragraph trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Bảng tính không chứa nổi quá một nghìn dòng",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu \"không chứa nổi quá một nghìn dòng\" và \"Apps Script bị cấm dùng trong mọi công ty lớn\" không phải sai lầm thật, loại ngay khi đọc; câu thành chọn một trong hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, vd. \"Google ngừng hỗ trợ Apps Script nên mã sẽ hết chạy\" hoặc \"chi phí bảo trì cao hơn phí thuê bao ngay từ đầu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Phòng IT có đồng ý nhận phần mềm này về quản lý hay không",
+      "loai": "dap-an",
+      "vi_sao": "Nếu IT nhận quản lý thì đó chính là câu trả lời cho \"ai bảo trì\"; phương án này là một trường hợp con của đáp án đúng chứ không phải sai lầm. Lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm rõ, vd. \"Nhà cung cấp lo hết nên phòng không cần ai phụ trách\", hoặc giải thích trong explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Chi phí thật · Dữ liệu ra được không · Phân quyền · Ai bảo trì · Mức khoá chặt.",
+      "loai": "bien-tap",
+      "vi_sao": "Năm tiêu chí lặp gần nguyên văn ở sections[4], summary.formula, application.message và keyTakeaways; whyItMatters và lead cùng nói \"chọn theo demo\".",
+      "nguon": null,
+      "de_xuat": "Giữ danh sách ở list; ở summary/application viết lại theo góc khác (tiêu chí nào hay bị bỏ qua nhất và vì sao).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.ky_thuong.text",
+      "quote": "Sau này mới biết dữ liệu lịch sử không thể bổ sung ngược.",
+      "loai": "bien-tap",
+      "vi_sao": "Nút thu_mau nói cột lịch sử \"chỉ có ở gói cao hơn\" (gợi ý dữ liệu có nhưng bị khoá xuất), nút ky_thuong lại nói dữ liệu không được ghi - hai giả định khác nhau về cùng một tính năng.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: gói thường không ghi lịch sử trạng thái, nên nâng gói sau không lấy lại được.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "một năm sau Google đổi một quyền truy cập và đoạn mã ngừng gửi email duyệt",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế hỏng phổ biến hơn và đúng bài học hơn là trigger Apps Script chạy dưới tài khoản người tạo: tài khoản bị khoá khi họ nghỉ thì trigger ngừng. Tình huống bỏ lỡ chi tiết cho thấy vì sao \"người thứ hai\" phải kèm \"tài khoản công ty\".",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: mã và trigger nằm dưới tài khoản người viết, nên cần chuyển sở hữu sang tài khoản dùng chung trước khi người đó nghỉ.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] chart",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính tay ở giá trị mặc định: thuê 12*0,2=2,4 triệu/tháng, tự dựng 14+1,5x; giao nhau ở x≈15,6 tháng, trong khoảng 0-24, không NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản sau buổi demo có ba nhánh sai đều là sai lầm thật (ký vội, thử bằng dữ liệu khách thật, bỏ phần mềm mà không có người chủ) và hệ quả của mỗi nhánh cụ thể.",
+  "giong_van": "Giọng thực tế, câu gọn, nhưng thân bài chủ yếu là bảng và danh sách, năm tiêu chí lặp ở bốn trường."
+}

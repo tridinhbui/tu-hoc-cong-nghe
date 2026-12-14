@@ -1,0 +1,34 @@
+{
+  "unit": "L152-4",
+  "claims": [
+    {
+      "slug": "chuyen-tep-khach-hang-qua-zalo-email-ca-nhan-vi-sao-la-diem-ro",
+      "where": "whyItMatters",
+      "quote": "Phần lớn dữ liệu khách rời công ty không qua một vụ tấn công, mà qua một cú bấm \"gửi\" quen tay",
+      "claim": "Phần lớn dữ liệu khách rò rỉ khỏi công ty là do gửi nhầm / kênh cá nhân chứ không phải do tấn công.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.verizon.com/business/resources/reports/dbir/", "trich": "48% of all breaches now involve ransomware"},
+        {"url": "https://ico.org.uk/action-weve-taken/data-security-incident-trends/", "trich": "caution should be taken when drawing conclusions from the split of incident category"}
+      ],
+      "de_xuat": "Bỏ lượng từ 'Phần lớn' vì không có số liệu đỡ; viết lại kiểu: 'Rất nhiều vụ lộ dữ liệu khách không cần đến tin tặc, chỉ cần một cú bấm \"gửi\" quen tay...'.",
+      "ghi_chu": "Không tìm được nguồn chính thống định lượng tỷ lệ gửi nhầm/kênh cá nhân so với tấn công. Trang tóm tắt DBIR (Verizon) nhấn mạnh tấn công: lỗ hổng phần mềm là đường vào hàng đầu (31%), ransomware có mặt trong 48% vụ vi phạm - tức là trong tập dữ liệu vi phạm đã xác nhận, tấn công không phải thiểu số. Trang ICO có bảng số liệu nhưng văn bản không nêu số, và ICO tự cảnh báo cách chia cyber/non-cyber đang được xem lại. Ngân sách WebSearch của lượt đã hết nên không tra thêm được (vd. bảng ICO chi tiết, các báo cáo về misdirected email). Không hạ thành sai, nhưng khẳng định định lượng này rủi ro."
+    },
+    {
+      "slug": "chuyen-tep-khach-hang-qua-zalo-email-ca-nhan-vi-sao-la-diem-ro",
+      "where": "practicePrompt.options[0] (đáp án đúng) + practicePrompt.explanation",
+      "quote": "Chia sẻ đường dẫn thư mục công ty, quyền chỉ xem, hết hạn sau ba ngày",
+      "claim": "Có thể chia sẻ đường dẫn quyền chỉ xem kèm hạn hết hiệu lực trên Google Drive / OneDrive-SharePoint; câu hỏi phụ: người xem có tải về được theo mặc định không.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://learn.microsoft.com/en-us/sharepoint/turn-external-sharing-on-or-off", "trich": "You can require all Anyone links to expire"},
+        {"url": "https://support.microsoft.com/en-us/office/share-onedrive-files-and-folders-9fcc2f7d-de0c-4cec-93b0-a82024800c07", "trich": "Can't download lets people view the file but not download it."},
+        {"url": "https://support.google.com/drive/answer/2494822", "trich": "Select a date within one year."}
+      ],
+      "de_xuat": "Giữ đáp án. Nên thêm một ý (vào explanation hoặc phần dạy, không nhồi vào option) rằng quyền 'chỉ xem' mặc định vẫn cho tải về/in, nên cần bật 'Không cho tải xuống' (OneDrive/SharePoint: Can't download; Google Drive: bỏ chọn cho người xem tải xuống, in, sao chép) - nếu không người xem vẫn tạo được bản sao, trái với ý 'giữ tệp ở một chỗ'.",
+      "ghi_chu": "OneDrive/SharePoint (tài khoản công ty): đặt được ngày hết hạn cho liên kết bổ sung (không áp cho 'hero link'), quyền Can view, và tuỳ chọn Can't download chỉ khi không cho sửa. Google Drive (tài khoản Workspace): đặt hạn truy cập trong vòng một năm cho từng người (thư mục chỉ với vai trò Viewer); trang hỗ trợ không nói hạn áp cho kiểu 'bất kỳ ai có đường liên kết' - thực tế là chia sẻ cho người cụ thể rồi 'Add expiration', khác chút so với chữ 'đường dẫn' nhưng ý bài vẫn làm được. Cả hai nền tảng đều mô tả chặn tải xuống như một hạn chế riêng, cho thấy quyền xem mặc định cho tải về (Microsoft không nói rõ câu này; Google cho chủ sở hữu bỏ chọn 'download, copy, print' cho Viewer). Tài khoản cá nhân: OneDrive chỉ có hạn cho người đăng ký Microsoft 365."
+    }
+  ]
+}

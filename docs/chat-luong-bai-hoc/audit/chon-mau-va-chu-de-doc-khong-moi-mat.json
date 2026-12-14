@@ -1,0 +1,106 @@
+{
+  "slug": "chon-mau-va-chu-de-doc-khong-moi-mat",
+  "id": 2532,
+  "unit": "L135-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Phương án 1: nền kem, chữ nâu sẫm, nút màu cam đất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Luật trung tâm \"tối đa hai màu chính\" không nói nền và chữ có tính là màu hay không. Phản hồi được chấm tốt nhất có ba màu (nền, chữ, nút), scenario \"good\" chọn chữ xanh đậm trên nền trắng rồi \"thêm một màu nhấn\", còn comparison bảo \"Dùng màu thứ hai cho nút\". Người học làm theo câu chữ sẽ không biết đếm thế nào, và có thể bỏ màu nhấn cho nút.",
+      "nguon": null,
+      "de_xuat": "Định nghĩa rõ: nền và chữ là cặp trung tính (tối trên sáng), cộng một hoặc hai màu thương hiệu, trong đó một màu dành riêng cho nút quan trọng nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Độ tương phản thấp nên khách dùng điện thoại ngoài nắng khó đọc",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm tương phản được hỏi và nằm trong keyTakeaways, nhưng thân bài không dạy nó là gì hay đo thế nào: chỉ xuất hiện trong phản hồi của aiLab (\"Tương phản cao\"). Không có cơ chế (chênh lệch độ sáng giữa chữ và nền, nắng làm mờ phần chênh lệch nhỏ) và không có cách kiểm khách quan như công cụ đo tỷ lệ tương phản.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading: tương phản là độ chênh sáng tối giữa chữ và nền; nắng và mắt kém làm phần chênh nhỏ biến mất; có thể nhờ AI hoặc công cụ kiểm tỷ lệ tương phản giữa hai mã màu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Xám nhạt chỉ hợp in giấy, trang web thì không hiển thị được màu xám",
+      "loai": "quiz",
+      "vi_sao": "Cùng với \"Chữ xám nhạt làm trang tải chậm hơn chữ đen vì nặng hơn\" và \"Không có vấn đề gì vì mắt mọi người đều nhìn rõ như mắt bạn\", ba nhiễu đều là điều không ai tin; câu hỏi chỉ còn một phương án đứng được (AGENTS.md luật 3, 4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"Chữ quá nhỏ, chỉ cần tăng cỡ là đọc được dù vẫn xám nhạt\", \"Màn hình điện thoại hiển thị màu khác máy tính nên phải đổi sang màu khác\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: quá nhiều lựa chọn đều nghe hợp lý",
+      "loai": "su-pham",
+      "vi_sao": "Đây là heading duy nhất của cả bài; sau nó là comparison, flow, aiLab, scenario, list, closing nối nhau không có heading hay đoạn giải thích. Không có mạch lập luận đọc được từ heading, và trực giác đồng phục quán nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề: \"Tương phản quyết định đọc được hay không\" → \"Giới hạn lựa chọn trước khi hỏi AI\" → \"Thử bằng mắt, ở chỗ sáng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].parts[0].options[0].text",
+      "quote": "Làm cho tôi một trang đẹp.",
+      "loai": "quiz",
+      "vi_sao": "Mỗi phần của aiLab chỉ có hai lựa chọn và lựa chọn sai lộ rõ (\"Dùng tất cả màu nào bạn thấy hợp\", \"nổi bật và khác biệt nhất\"); bài tập chọn được mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Thêm lựa chọn sai hợp lý, ví dụ \"Theo bảng màu xu hướng năm nay, chữ xám thanh lịch\" hoặc \"Hai màu nhưng chữ trắng trên nền vàng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Bản đầu có chữ xám nhạt trên nền trắng, rất thanh lịch",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample, scenario sections[7] và quiz[2] dùng cùng một tình huống phòng khám chữ xám nhạt; quy trình bốn bước lặp ở diagram, flow, list sections[8], keyTakeaways, summary.formula; list đứng sát closing không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Đổi realWorldExample sang tình huống khác (chữ trắng trên ảnh nền, nút màu nhạt); bỏ list hoặc thay bằng paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Không giới hạn gì, vì AI luôn biết phối màu đẹp hơn người thường",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu dạng tuyệt đối \"luôn\" và \"Càng nhiều màu càng tốt\" bị loại ngay; câu hỏi gần như chỉ còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"Ba màu chính và hai kiểu chữ, một cho tiêu đề và một cho thân bài\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "lib/lessons-data/chon-mau-va-chu-de-doc-khong-moi-mat.json",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; đã kiểm JSON hợp lệ và đo độ dài phương án."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đặt đúng tiêu chí do người học tự kiểm (đọc một đoạn dài trên điện thoại ở chỗ sáng) thay cho tin lời giải thích của AI, và có yêu cầu mẫu nêu loại trang, người xem, giới hạn.",
+  "giong_van": "Câu ngắn và dễ hiểu, nhưng bài chỉ có một heading, luật \"hai màu\" không được định nghĩa và khái niệm tương phản chỉ được ngầm hiểu."
+}

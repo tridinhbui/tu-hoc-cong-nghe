@@ -1,0 +1,117 @@
+{
+  "slug": "mini-du-an-cam-nang-mot-ca-cho-quan",
+  "id": 2099,
+  "unit": "L091-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1]",
+      "quote": "Nghĩ tới công thức một món ăn: ai có công thức đó cũng nấu ra món giống nhau.",
+      "loai": "su-pham",
+      "vi_sao": "Khối feynman là trực giác duy nhất của bài (cẩm nang = công thức) nhưng bị dời vào mục gập 'Học sâu hơn' ở cuối, nên phần lớn người học không thấy; closing[0] lại dựa vào chính phép so sánh này.",
+      "nguon": null,
+      "de_xuat": "Viết trực giác 'cẩm nang là công thức của một buổi làm' vào chính lead (sections[0]) hoặc paragraph sections[3], giữ feynman làm phần đào sâu; như vậy không cần thêm khối trước aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vì sao người viết không thấy chỗ thiếu",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; flow, list bốn phần, comparison và callout nối nhau không có heading nào dẫn lập luận, đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước list ('Cẩm nang một ca cần trả lời bốn câu hỏi của người mới') và trước comparison ('Bảo AI chấm thì nhận lời khen, bảo AI hỏi thì nhận danh sách việc').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Mở ca: bật gì trước, kiểm gì, chuẩn bị gì trước khi mở cửa.",
+      "loai": "bien-tap",
+      "vi_sao": "flow → list → comparison đứng liền nhau không có paragraph nối (chuẩn mục 2, luật 1); list và comparison là hai khối liệt kê kề nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa list và comparison nói vì sao cùng một cẩm nang cho hai kết quả khác nhau tuỳ cách hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Đừng dán tên, số điện thoại hay thông tin riêng của nhân viên vào công cụ AI chưa được quán duyệt.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dặn cẩm nang phải có 'Số cần gọi: quản lý ca, chủ quán' (sections[5]) và 'số điện thoại cần có' (sections[1]), rồi dặn dán cẩm nang cho AI đóng vai — nhưng không nói phải che các số đó trước khi dán, nên hai lời dặn va nhau.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: thay tên và số bằng chỗ giữ chỗ ('[SĐT quản lý ca]') trước khi dán, điền lại vào bản in.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Khách khó: bình tĩnh, không tranh cãi, báo quản lý; chuyện sức khoẻ hay dị ứng thì không tự đoán.",
+      "loai": "su-pham",
+      "vi_sao": "Với dị ứng hay khách có dấu hiệu nặng (khó thở, ngất), chỉ 'báo quản lý, ghi lại' có thể làm chậm cấp cứu; bài, aiLab ('chỉ hỏi cách báo quản lý') và quiz[2] không nêu ngoại lệ gọi cấp cứu 115 trước.",
+      "nguon": null,
+      "de_xuat": "Thêm một vế: 'nếu khách khó thở, ngất hay sưng mặt thì gọi 115 trước rồi báo quản lý'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Cẩm nang tốt là cẩm nang mà người mới đọc xong vẫn làm được ca đầu tiên.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng subtitle 'Cẩm nang tốt là cẩm nang mà người mới đọc xong vẫn biết phải làm gì lúc 7 giờ sáng'; closing[0] chép lại feynman.oneLiner; keyTakeaways lặp các bước flow — sáu trường nói cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea và closing[0] để thêm góc nhìn (vì sao người viết mù chỗ thiếu), không chép lại câu đã có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "AI đóng vai người mới không có phản xạ đó, nên nó hỏi đúng chỗ bạn quên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không giải thích vì sao AI được hỏi 'có tốt không' thì khen (xu hướng chiều người hỏi, thiếu tiêu chí), cũng không nói giới hạn — AI đóng vai vẫn có thể bỏ sót chỗ vấp đặc thù của quán hoặc hỏi câu thừa; 'hỏi đúng chỗ bạn quên' là khẳng định quá chắc.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn giải thích vì sao lời khen là mặc định khi câu hỏi không có tiêu chí, và nói AI chỉ đoán trước một phần chỗ vấp — đó là lý do bước người mới thật vẫn cần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Xác nhận lại bằng AI hay chờ phàn nàn đều chậm hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhờ AI đọc lại không chậm hơn mà nhanh hơn; nó sai vì không phải bằng chứng từ người mới thật (chính bài đã nói AI hay khen). Lời giải đưa lý do sai cho phương án nhiễu.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: 'AI xác nhận lại vẫn là một người đã hiểu hết đọc, còn chờ phàn nàn thì để người mới vấp trước rồi mới sửa'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "lib/lessons-data/mini-du-an-cam-nang-mot-ca-cho-quan.json",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; chỉ kiểm tệp JSON hợp lệ bằng python3 -m json.tool và đo độ dài phương án (quiz[1], quiz[4] có đáp án đúng là phương án ngắn nhất duy nhất)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh 'nhờ AI chấm' với 'nhờ AI đóng vai người mới' rất cụ thể, và aiLab cùng scenario tập đúng kỹ năng không để AI bịa quy định của quán.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ đời thường; nhưng bài thiếu heading nên đọc như chuỗi khối, và lời khuyên 'hỏi bộ phận pháp chế, kế toán trưởng' là câu mẫu không hợp với một quán nhỏ."
+}

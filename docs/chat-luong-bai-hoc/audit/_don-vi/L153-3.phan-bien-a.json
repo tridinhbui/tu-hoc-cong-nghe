@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "giam-sat-nhan-vien-khi-nao-thanh-xam-pham-cau-hoi-can-hoi",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: trong bản tác giả (lib/ai-work-lessons/s65-d.ts) 'Sao anh không tin...' là options[3] nên 'Câu cuối' đúng; nhưng trong lib/lessons-data sau khi xáo, options[3] là đáp án đúng 'Anh đang gặp vấn đề cụ thể nào...' (correct: 3) và 'Sao anh không tin...' chuyển lên options[0]. Lời giải tham chiếu theo vị trí nên giờ gọi chính đáp án đúng là trách móc. Hạ xuống Medium vì chấm điểm không sai (khoá vẫn đúng) và câu đầu lời giải đã khẳng định đáp án đúng, người đọc kỹ có thể suy ra 'câu cuối' là câu thứ tư trong thứ tự liệt kê của lời giải; đây là lời giải tự mâu thuẫn gây rối, không phải câu bị khoá sai.",
+    "bang_chung": "lessons-data quiz[1].options = ['Sao anh không tin nhân viên của mình ạ?', 'Anh có chắc mình có quyền...', 'Nếu em xuất thì anh định xử lý ai trước?', 'Anh đang gặp vấn đề cụ thể nào...'], correct: 3; s65-d.ts dòng ~844-849: cùng câu hỏi có options[0]='Anh đang gặp vấn đề cụ thể nào...', options[3]='Sao anh không tin...', correct: 0. Explanation kết: 'Câu cuối là trách móc, dễ khiến cuộc nói chuyện kết thúc sớm.'"
+  }
+]

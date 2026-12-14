@@ -1,0 +1,148 @@
+{
+  "slug": "doc-lich-su-va-quay-lai-moc-cu",
+  "id": 1303,
+  "unit": "L059-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].subtitle",
+      "quote": "Không lệnh nào trong nhóm này thay đổi gì cả, nên cứ chạy thoải mái",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với git bisect, lệnh thứ tư của chính bảng này: bisect checkout lần lượt các mốc, đưa kho vào HEAD tách rời và đổi nội dung vùng làm việc, và phải chạy git bisect reset để quay lại nhánh. Đã kiểm trên git 2.39.5: sau git bisect start, status báo 'HEAD detached at ...' và tệp mang nội dung mốc cũ. Người học tin câu 'cứ chạy thoải mái' sẽ bỏ dở bisect và kẹt ở trạng thái tách rời, hoặc chạy khi còn sửa dở.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Ba lệnh đầu chỉ đọc; git bisect thì đưa bạn đi qua các mốc cũ, nên làm khi vùng làm việc sạch và kết thúc bằng git bisect reset.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[2]",
+      "quote": "git reset: dời con trỏ nhánh về phía sau, khiến các mốc sau nó biến khỏi lịch sử.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giản hoá không báo trước: các mốc bị reset vẫn còn trong kho và lấy lại được qua git reflog trong một thời gian; thứ mất thật là phần sửa chưa commit khi dùng --hard. Feynman ('Xé các trang cuối ra khỏi sổ') và keyTakeaways[3] ('làm mất mốc khỏi lịch sử') củng cố hình dung sai rằng reset mất vĩnh viễn commit, còn mã ở sections[9] dùng --hard mà không nói nó vứt cả vùng làm việc.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'Mốc chỉ biến khỏi nhánh; git reflog còn giữ chúng một thời gian. Thứ không cứu được là phần chưa commit mà reset --hard ghi đè.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Trạng thái HEAD tách rời: xem được mọi tệp tại mốc đó nhưng commit mới sẽ không thuộc nhánh nào",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nói checkout đưa vào 'trạng thái HEAD tách rời và có cảnh báo' (sections[6].items[0]); hệ quả 'commit mới không thuộc nhánh nào, dễ mất' chỉ có trong lời giải quiz. Đáp án dò được qua cụm từ, nhưng cơ chế bị hỏi chưa được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu vào sections[6].items[0]: HEAD tách rời là HEAD trỏ thẳng vào một mốc thay vì vào nhánh, nên commit tạo ra ở đó không nhánh nào giữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[0]",
+      "quote": "git checkout tới một mốc: chỉ để xem và chạy thử.",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[6]) đứng liền comparison (sections[7]) không có paragraph nối, vi phạm luật hình dạng 1; heading đầu 'Đọc lịch sử' là nhãn, không phải mệnh đề, nên đọc riêng heading không ra lập luận.",
+      "nguon": null,
+      "de_xuat": "Chèn một câu nối: 'Hai lệnh sau cùng đều làm nhánh trông như đã quay lại; cái khác nhau là ai khác bị ảnh hưởng' trước comparison; đổi heading đầu thành mệnh đề, vd. 'Đọc lịch sử không làm hỏng gì - trừ bisect'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Lịch sử chỉ có giá trị khi bạn đọc và quay lại được nó vào lúc vừa làm hỏng thứ gì đó.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn subtitle ('Lịch sử chỉ có giá trị khi bạn dùng được nó lúc vừa làm hỏng thứ gì đó.'); ý 'bảy ký tự đầu là đủ' lặp ở callout sections[3], quiz[1].explanation và keyTakeaways[1]; whyItMatters, lead và realWorldExample cùng kể một cảnh 'sản phẩm vừa hỏng'.",
+      "nguon": null,
+      "de_xuat": "Cho keyIdea thêm góc nhìn mới, vd. quy tắc riêng tư/chia sẻ: 'Viết lại lịch sử là việc riêng tư; lịch sử đã chia sẻ thì chỉ cộng thêm.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "git log --oneline khác git log ở điểm nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã và bài tập nhưng không câu quiz nào đọc mã hay đầu ra (vd. đọc đầu ra log --graph và chọn lệnh revert đúng mốc); ba trong năm câu là 'lệnh X làm gì/là gì'.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu định nghĩa thành câu đọc mã: cho ba dòng git log --oneline và hỏi sau git reset --hard <mốc giữa> còn lại những mốc nào, hoặc sau git revert thì log có mấy dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].code",
+      "quote": "$ git reset --hard 7b3a910",
+      "loai": "ma",
+      "vi_sao": "Bản ghi đặt revert rồi reset --hard nối tiếp như một chuỗi, trong khi caption nói 'hai cách quay lại'; chạy theo đúng thứ tự thì reset --hard 7b3a910 xoá luôn commit revert vừa tạo. git revert không có --no-edit còn mở trình soạn thảo, điều người mới không được báo trước.",
+      "nguon": null,
+      "de_xuat": "Tách thành hai bản ghi hoặc ghi chú '# cách 2, thay cho revert ở trên'; thêm --no-edit hoặc nói trình soạn thảo sẽ mở.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].code",
+      "quote": "git restore --source=3f2a1c9 index.html",
+      "loai": "su-pham",
+      "vi_sao": "Lệnh lấy lại một tệp từ mốc cũ xuất hiện trong mã mà thân bài không nhắc tới; khác với ba lệnh 'quay lại' được giải thích, đây là lệnh ghi đè vùng làm việc.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng vào list sections[6] hoặc bỏ khỏi mã.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Lịch sử là mảng commit, mỗi commit ghi thay đổi {tệp: nội dung}.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập này mô hình commit là một tập thay đổi, còn bài tập của bài trước (commit-dau-tien-va-vung-cho) mô hình commit là bản chụp ('anh'). Hai bài liền nhau dùng hai mô hình khác nhau mà không nói đây là cách nhìn đơn giản hoá.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'Ở đây ghi phần đổi cho gọn; Git thật lưu bản chụp và tính phần đổi bằng cách so hai bản liền nhau.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: 'revert c3: a1,b2 ...' - mất d4, lệch expectedOutput nên starter trượt đúng như yêu cầu."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra trùng từng ký tự với expectedOutput."
+    },
+    {
+      "where": "sections[9].code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy các lệnh tương đương trong kho tạm (git 2.39.5): git show <mốc> --stat, git restore --source=<mốc> <tệp>, git revert (cần GIT_EDITOR), git reset --hard đều chạy đúng cú pháp; reset --hard sau revert xoá cả commit revert."
+    },
+    {
+      "where": "sections[2].subtitle",
+      "ket_qua": "lech",
+      "ghi_chu": "git bisect start HEAD HEAD~5 đưa kho vào 'HEAD detached at ...' và đổi nội dung tệp, trái với 'không lệnh nào trong nhóm này thay đổi gì cả'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "commit-dau-tien-va-vung-cho",
+      "noi_dung": "Bài trước mô hình commit là bản chụp trong bài tập, bài này mô hình commit là tập thay đổi."
+    }
+  ],
+  "diem_manh": "Phân biệt checkout/revert/reset bằng đúng tiêu chí quyết định (lịch sử đã rời máy bạn chưa), có bài tập revert-vs-reset thất bại-trước-thành-công và sim revert đúng commit trong kho có thật.",
+  "giong_van": "Mạch lạc, câu ngắn, quy tắc 'viết lại lịch sử là việc riêng tư' rất đáng nhớ; heading đầu là nhãn và vài ý lặp giữa subtitle, keyIdea và callout."
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "nha-thuoc-chuyen-cau-hoi-suc-khoe-cho-duoc-si",
+  "id": 2191,
+  "unit": "L101-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Giúp soạn câu chuyển tiếp lịch sự và tóm tắt nguyên văn câu hỏi cho dược sĩ",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá mâu thuẫn với chính bài: flow sections[4].steps[2].detail dạy 'Gửi nguyên văn câu khách và thời điểm khách nhắn, không tóm tắt lại.' và quiz[4] chấm sai phương án 'Bản tóm tắt AI viết lại'. Người học nhớ đúng quy tắc của bài sẽ nghi ngờ đáp án này; ngoài ra để AI tóm tắt nghĩa là dán câu hỏi sức khoẻ của khách vào công cụ AI.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành 'Giúp soạn câu chuyển tiếp lịch sự để báo khách, còn câu hỏi gốc chuyển nguyên văn' và sửa lời giải tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Câu này cần dược sĩ trả lời để bảo đảm an toàn cho anh/chị. Dược sĩ sẽ liên hệ trong buổi chiều nay.",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 100 ký tự, các nhiễu 59-76: phương án dài nhất duy nhất và vượt xa dải ±20% (AGENTS.md luật 6) - chọn câu dài nhất là đúng.",
+      "nguon": null,
+      "de_xuat": "Làm dài một nhiễu bằng sai lầm thật (ví dụ câu trấn an có kèm hẹn giờ), hoặc rút đáp án còn hai ý vì sao/khi nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[3][1]",
+      "quote": "Máy phân loại",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh ánh xạ 'máy phân loại' của bưu điện sang AI, tức gợi ý AI là bên phân loại thư - ngược với điều cốt lõi của bài ('Nó không quyết định tin thuộc cột nào.' ở sections[3]).",
+      "nguon": null,
+      "de_xuat": "Đổi ô thành 'Người viết hộ phong bì' hoặc một vai chỉ làm việc chữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "dựa trên độ dài tin nhắn của khách",
+      "loai": "quiz",
+      "vi_sao": "Phân loại theo độ dài tin nhắn không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); nhiễu bị loại ngay, câu còn ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Quyết định tin nào cần chuyển dựa trên việc tin có nhắc tên thuốc hay không'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cột 'chuyển ngay' gồm mọi câu chạm tới an toàn của người bệnh.",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc phân loại chỉ được nêu, không dạy vùng xám thường gặp (hỏi còn hàng thuốc kê đơn, hỏi thuốc này thay được thuốc kia không, hỏi giá kèm 'loại nào tốt hơn') - đúng những tin người học sẽ phân vân.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph bằng hai ví dụ vùng xám và cách nhận ra phần chuyên môn ẩn trong một câu trông như hành chính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Bước 2 - Xếp mười tin nhắn thật vào hai cột, ghi lý do.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại application.message, đứng liền closing (hai khối liệt kê liền nhau); bài chỉ có một heading nên không có mạch lập luận qua heading.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph về vùng xám hoặc về câu chuyển tiếp tốt gồm ba phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Nguyên văn câu khách hỏi và thời điểm khách nhắn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất ở quiz[0], quiz[1] và quiz[4] (3/6 câu) - nghiêng về mẹo 'loại phương án ngắn nhất' theo chiều ngược.",
+      "nguon": null,
+      "de_xuat": "Làm dài đáp án bằng nội dung thật hoặc rút ngắn nhiễu dài nhất ở một hai câu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Bài sau: đối chiếu tồn kho cuối tháng giữa sổ và bảng tính.",
+      "loai": "su-pham",
+      "vi_sao": "Nối sang bài sau chỉ bằng câu báo đề, không có liên hệ nội dung.",
+      "nguon": null,
+      "de_xuat": "Nối bằng nội dung, ví dụ cùng nguyên tắc AI làm việc chữ/số, người làm phần phán đoán.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "kể cả câu không ai được phép trả lời thay dược sĩ — tra Luật Dược 2016 và GPP hiện hành: nhân viên bán thuốc không phải dược sĩ có được tư vấn tương tác/liều ở mức nào"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nha-thuoc-viet-loi-dan-tu-thong-tin-tren-hop",
+      "noi_dung": "Bài kia (quiz[5]) dạy thông tin sức khoẻ của khách không nên đưa vào công cụ chưa được cơ sở duyệt; quiz[2] bài này khoá đáp án để AI tóm tắt câu hỏi sức khoẻ của khách cho dược sĩ."
+    }
+  ],
+  "diem_manh": "aiLab lắp prompt cho thấy rõ hệ quả của từng lựa chọn và callout dặn gọi cấp cứu khi có dấu hiệu nguy hiểm.",
+  "giong_van": "Rõ, câu ngắn và lịch sự, nhưng cùng khuôn với các bài trong tệp: một heading, list lặp application, ý 'hai cột' lặp ở sáu trường."
+}

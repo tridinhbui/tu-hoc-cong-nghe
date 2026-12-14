@@ -1,0 +1,124 @@
+{
+  "slug": "mo-ta-cong-cu-bang-mot-trang-giay-truoc-khi-nho-ai",
+  "id": 2541,
+  "unit": "L136-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "AI đoán ô ghi chú và có thể đưa nó vào phép tính",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Điều gì dễ xảy ra?\" mà đáp án là kịch bản ít khả năng nhất với một mô hình hiện nay: ô tên \"ghi chú\" thường được dựng thành ô chữ tự do đứng ngoài phép tính. Phương án nhiễu \"giữ nguyên ô ghi chú\" mô tả gần đúng hành vi hay gặp, chỉ sai ở chữ \"đảm bảo\" - người hiểu bài có thể chọn nó.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Điều gì bạn không kiểm soát được?\" hoặc đổi ví dụ sang một ô có số (vd. \"phí khác\") để việc AI đưa nó vào phép tính là dự đoán hợp lý.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Hiện tổng tiền sau thuế làm tròn tới đồng, kèm dòng chữ \"đã gồm thuế\"",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dài 69 ký tự, ba nhiễu 29-50 ký tự, và nhiễu ngắn chỉ là một cụm cảm giác; chọn phương án dài nhất là trúng (AGENTS.md luật 2, 6).",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu cùng độ cụ thể nhưng thiếu một yếu tố, vd. \"Hiện tổng tiền sau thuế thật rõ, có định dạng tiền tệ cho mọi người xem\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Ai dùng, nhập gì, ra gì",
+      "loai": "quiz",
+      "vi_sao": "Câu định nghĩa thuần; đáp án ngắn nhất (23 ký tự so với 41-44) và chép nguyên subtitle/keyTakeaways, ba nhiễu là danh sách thuộc tính trang trí không ai nhầm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu áp dụng: đưa một bản mô tả thiếu một trong ba dòng và hỏi dòng nào thiếu; hoặc viết nhiễu là sai lầm thật như \"Nhập gì, ra gì, công thức tính - còn người dùng thì AI tự biết\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s1.choices[1].label",
+      "quote": "làm tròn lên 1.000 đồng, nội thành 15.000 đồng, ngoại thành 25.000 đồng",
+      "loai": "su-pham",
+      "vi_sao": "Trang giấy của cô Hà ghi đầu vào là km và kg, nhưng câu trả lời \"đúng\" chỉ cho phí cố định theo khu vực - km và kg không tham gia phép tính, khu vực không phải ô nhập, và \"làm tròn lên 1.000 đồng\" vô nghĩa với phí cố định. s2 còn thử \"đơn nội thành nặng 2 kg\" như thể cân nặng có tác dụng. Nhánh tốt vi phạm đúng điều bài dạy: luật tính chưa nối đầu vào với đầu ra.",
+      "nguon": null,
+      "de_xuat": "Cho câu trả lời gắn với km và kg, vd. \"15.000 đồng cho 3 km đầu, thêm 4.000 đồng mỗi km, thêm 5.000 đồng mỗi kg từ kg thứ 3, làm tròn lên 1.000 đồng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chỗ nào bạn chưa nói, nó điền bằng thứ thường gặp nhất trong những công cụ tương tự.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế duy nhất của bài chỉ được nêu, không giải thích vì sao (mô hình sinh thứ có xác suất cao nhất theo dữ liệu nó từng thấy) và không nói giới hạn: dặn hỏi lại không bảo đảm AI hỏi đủ, nó vẫn có thể ngầm đoán những chỗ nó không coi là mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph này hai câu: vì sao nó chọn thứ phổ biến, và vì sao vẫn phải kiểm bằng ví dụ có số sau khi AI đã hỏi lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[3]",
+      "quote": "Một ví dụ có số để tự kiểm lại kết quả.",
+      "loai": "bien-tap",
+      "vi_sao": "list sections[5] lặp lại gần như nguyên các bước 1-2 của flow ngay trên (ai dùng, nhập gì, ra gì, ví dụ có số), rồi callout sections[7] nói lại ý ví dụ có số lần thứ ba; summary.formula và closing nhắc lại thêm lần nữa.",
+      "nguon": null,
+      "de_xuat": "Bỏ trùng: giữ chi tiết (kiểu số hay chữ, bắt buộc hay không, đơn vị) trong flow.detail và đổi list thành một paragraph giải thích vì sao từng dòng đổi cách AI dựng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: chỗ trống không bao giờ để trống",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; từ flow tới scenario là bảy khối không tiêu đề nối nhau, nên đọc riêng các heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (\"Ba dòng và một ví dụ có số khép lại chỗ trống\") và trước callout (\"Ví dụ có số vừa là đích vừa là bài thử\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "AI không cần thời gian suy nghĩ thêm theo nghĩa đó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với các mô hình suy luận hiện nay, cho thêm ngân sách suy nghĩ thực sự có thể cải thiện kết quả; câu bác bỏ nhiễu nên dựa vào lý do khác (hỏi lại là để bạn cung cấp thông tin AI không có), không phải phủ nhận chuyện thời gian xử lý.",
+      "nguon": null,
+      "de_xuat": "Viết \"Thêm thời gian xử lý không cho AI biết điều bạn chưa nói; chỉ câu trả lời của bạn mới lấp được chỗ trống.\"",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "ket_qua": "khop",
+      "ghi_chu": "3 × 50.000 = 150.000."
+    },
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; chỉ kiểm phép tính và logic tình huống."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "\"AI không cần thời gian suy nghĩ thêm theo nghĩa đó.\" - với mô hình suy luận (reasoning) năm 2026, thêm thời gian suy nghĩ có cải thiện kết quả không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh đặt may áo và aiLab cho thấy rõ từng câu trả lời khác nhau thế nào khi thiếu dặn hỏi lại.",
+  "giong_van": "Giọng thân mật, câu ngắn và tự nhiên; nhưng chỉ một heading, ý \"ba dòng + ví dụ có số\" lặp ở flow, list, callout, summary và closing."
+}

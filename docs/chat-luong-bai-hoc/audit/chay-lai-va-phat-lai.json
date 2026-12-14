@@ -1,0 +1,144 @@
+{
+  "slug": "chay-lai-va-phat-lai",
+  "id": 195,
+  "unit": "L014-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lợi ích kia đều có thật nhưng chúng là lợi ích phụ.",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: câu hỏi 'Vì sao nên tách...' không giới hạn ('chủ yếu', 'trong bối cảnh phát lại'), và lời giải tự nhận ba phương án còn lại đều là lợi ích có thật. Người hiểu bài chọn 'dễ kiểm thử độc lập' không sai.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi ('Trong bối cảnh phát lại, vì sao...') và thay ít nhất hai nhiễu bằng sai lầm thật, ví dụ 'Vì phần tính toán phải chạy đồng bộ còn phần gửi thư thì không'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lợi ích kia đều có nhưng chúng là kiểm tra kỹ thuật",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: chạy thử không ghi quả thực phát hiện lỗi logic, đo được thời gian và xác nhận sự kiện cũ còn đọc được; câu hỏi không giới hạn nên ba nhiễu đều bảo vệ được, và lời giải thừa nhận điều đó.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Điều quan trọng nhất chạy thử không ghi cho bạn là gì?' hoặc thay nhiễu bằng niềm tin sai (ví dụ 'Vì nó ghi trước kết quả nên lượt thật không cần tính lại').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì hệ thống không chịu được tải của việc phát lại toàn bộ cùng lúc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: lời giải viết 'Tải cũng là lý do thật', và chính list sections[7] coi giới hạn tải là một bước của quy trình. Câu hỏi 'Vì sao nên phát lại vào phạm vi hẹp trước?' không loại trừ lý do này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Vì phạm vi hẹp không cần chạy thử không ghi trước'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lựa chọn kia đều là hậu quả thật",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: quá tải dịch vụ gửi thư và tài khoản bị chặn (do tỉ lệ báo spam tăng) là lý do thật khiến gửi lại hàng loạt tệ hơn sự cố gốc; lời giải thừa nhận cả ba là hậu quả thật.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành nhận định sai (ví dụ 'Vì thư gửi lại sẽ ghi đè dữ liệu đã sửa'), hoặc hỏi 'khác biệt về bản chất' giữa hai loại thiệt hại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Sự kiện phải được giữ lại đủ lâu, và người tiêu thụ phải bất biến khi lặp lại",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm bị hỏi chỉ có ở closing: thời hạn giữ sự kiện (retention) và hàng đợi xoá tin sau khi xác nhận không phát lại được chỉ xuất hiện ở sections[10].lines[0]; thân bài không dạy vì sao, cũng không nói phát lại lấy sự kiện từ đâu (log giữ lại, kho lưu trữ, hàng đợi thư chết).",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một paragraph về điều kiện để phát lại được (sự kiện còn nằm ở đâu, giữ bao lâu), trước khối aiLab không được vì đó là khối thực hành - đặt sau heading 'Rủi ro chính' hoặc thay paragraph sections[5].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[1]",
+      "quote": "Bài sau là một case đi qua đủ những thứ chặng này đã nói.",
+      "loai": "bien-tap",
+      "vi_sao": "Sai: bài sau (id 196) là hang-doi-uu-tien-va-cach-ly, không phải case; case là id 197. Câu này chép nguyên từ closing của bài 196.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Bài sau: khi một loại việc chậm làm chậm mọi loại việc khác - hàng đợi ưu tiên và cách ly.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "người tiêu thụ phải bất biến khi lặp lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu điều kiện: người tiêu thụ bất biến khi lặp lại thường được dựng bằng khoá chống trùng theo mã sự kiện - khi đó phát lại để SỬA dữ liệu sẽ bị bỏ qua vì sự kiện 'đã xử lý'. Bài không nói phải tách khoá chống trùng của phần gây hiệu ứng khỏi phần tính toán, hay xoá dấu đã xử lý trước khi phát lại.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: chống trùng giữ cho phần gửi thư, còn phần tính toán phải được phép chạy lại (ghi đè kết quả theo khoá) thì phát lại mới sửa được dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Chạy lại và phát lại",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không định nghĩa và không phân biệt 'chạy lại' với 'phát lại' (replay), không nói phát lại làm thế nào (đặt lại vị trí đọc, đẩy lại từ hàng đợi thư chết, đọc từ kho lưu). Thân bài là callout, comparison, list quy trình - phần 'vì sao' gần như chỉ là 'hiệu ứng phụ không thu hồi được'.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn cơ chế đầu bài: phát lại là gì, sự kiện lấy từ đâu, khác chạy lại một tác vụ thế nào; dùng thuật ngữ replay, offset, retention.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Lúc đang có sự cố và cần dọn dữ liệu thì bạn không có thời gian tái cấu trúc",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn trong bài: thân bài nói lúc sự cố không có thời gian tái cấu trúc, còn practicePrompt (tình huống đang cần phát lại) khoá đáp án 'Tách hai phần ra trước, rồi chỉ phát lại phần tính toán' - tức tái cấu trúc ngay lúc đó - và không đưa ra lựa chọn thực tế như cờ chế độ phát lại để chặn gửi thư chỉ cho sự kiện phát lại.",
+      "nguon": null,
+      "de_xuat": "Sửa practicePrompt: đáp án là chặn hiệu ứng cho riêng các sự kiện phát lại (cờ/tiêu đề replay), rồi tách lớp sau sự cố.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "làm hỏng niềm tin nhiều hơn cả sự cố ban đầu",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý: 'mười nghìn thư... hỏng niềm tin hơn sự cố ban đầu' xuất hiện ở whyItMatters, explanation câu mở đầu, callout, quiz[4] và flow bước cuối; 'hai con số thường lớn hơn ước lượng' ở list, flow và quiz[1]; 'tắt dịch vụ gửi thư làm mất thư luồng thường' ở paragraph, practicePrompt và aiLab.",
+      "nguon": null,
+      "de_xuat": "Giữ mỗi ý ở một chỗ trong thân bài, các trường khác viết thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Quy trình",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn ('Rủi ro chính' → 'Quyết định làm cho phát lại an toàn' → 'Quy trình'); bài không có khối code nào minh hoạ tách phần tính toán khỏi phần gây hiệu ứng dù đó là quyết định thiết kế trung tâm.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề ('Chạy thử trước, phạm vi hẹp sau, mở rộng có giới hạn') và thêm một đoạn mã ngắn tách tinh_toan() khỏi gui_thu().",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab soát kế hoạch phát lại có ba lỗi nghe hợp lý, gắn đúng với quy trình bài dạy.",
+  "giong_van": "Câu ngắn, rõ, có nhịp; nhưng thân bài mỏng, heading là nhãn và cùng vài câu lặp ở năm vị trí."
+}

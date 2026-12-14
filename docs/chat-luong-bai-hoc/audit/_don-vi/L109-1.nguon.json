@@ -1,0 +1,27 @@
+{
+  "unit": "L109-1",
+  "claims": [
+    {
+      "slug": "hinh-anh-do-ai-tao-cho-bai-trinh-bay-dung-va-can-than",
+      "where": "quiz[1].explanation",
+      "quote": "Ngón tay, chữ và logo là chỗ hình AI hay sai.",
+      "claim": "Ở 2026-11, các công cụ tạo ảnh phổ biến vẫn hay sai ngón tay, chữ và logo.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên ý nhưng có thể làm mềm thành 'vẫn là chỗ hình AI dễ sai nhất, nhất là chữ nhỏ và logo thật' để không lệ thuộc đời công cụ; xác minh lại khi có nguồn.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt chạy đã hết ngay ở truy vấn đầu tiên, nên không có URL nào. Theo hiểu biết chung, các mô hình ảnh đời 2025-2026 đã cải thiện rõ ở tay và chữ, nhưng chữ nhỏ, chữ không phải tiếng Anh (có dấu tiếng Việt) và logo thương hiệu vẫn thường lỗi; vì vậy lời khuyên 'kiểm tra kỹ ba chỗ này' vẫn là thực hành hợp lý. Không hạ thành sai khi chưa có nguồn."
+    },
+    {
+      "slug": "hinh-anh-do-ai-tao-cho-bai-trinh-bay-dung-va-can-than",
+      "where": "quiz[3].explanation",
+      "quote": "Người xem có quyền biết hình là dựng hay thật.",
+      "claim": "Việc ghi chú hình do AI tạo trong tài liệu gửi khách là nghĩa vụ pháp lý ở Việt Nam (Luật Trí tuệ nhân tạo / quy định gắn nhãn) hay chỉ là thực hành tốt.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Câu trong bài đang nêu như một nguyên tắc đạo đức/thực hành tốt, không khẳng định pháp lý, nên không sai về mặt chữ. Nếu muốn nhắc tới luật, cần xác minh văn bản gốc trên vbpl.vn/thuvienphapluat.vn (Luật Trí tuệ nhân tạo, Luật Công nghiệp công nghệ số 2025 và văn bản hướng dẫn) để biết nghĩa vụ gắn nhãn thuộc về nhà cung cấp/triển khai hệ thống AI hay cả người dùng đưa ảnh vào tài liệu.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch đã hết, không mở được văn bản pháp luật nào nên không ghi URL. Theo hiểu biết chung (chưa kiểm chứng trong phiên này): Việt Nam đã ban hành khung luật về AI và công nghiệp công nghệ số có điều khoản yêu cầu gắn nhãn/nhận diện nội dung do AI tạo, chủ yếu đặt nghĩa vụ lên bên cung cấp/triển khai hệ thống; việc một cá nhân dùng ảnh AI minh họa trong slide gửi khách có thuộc phạm vi bắt buộc hay không thì chưa rõ. Bài hiện không đưa khẳng định pháp lý, nên rủi ro người học làm sai thấp."
+    }
+  ]
+}

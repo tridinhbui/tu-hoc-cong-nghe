@@ -1,0 +1,126 @@
+{
+  "slug": "cong-cu-nha-phat-trien",
+  "id": 214,
+  "unit": "L016-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Nó đã bị bạn tắt tạm bằng cách bỏ dấu tích ở ô bên cạnh quy tắc đó",
+      "loai": "quiz",
+      "vi_sao": "Trong Chrome DevTools, khai báo bị bỏ dấu tích cũng hiển thị gạch ngang (giống khai báo bị ghi đè), nên phương án nhiễu này cũng là một nghĩa đúng của gạch ngang; người hiểu công cụ bảo vệ được nó. Thân bài chỉ nêu 'ghi đè hoặc giá trị không hợp lệ'.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một nhầm lẫn thật khác (vd. 'quy tắc chỉ áp dụng cho phần tử cha'), hoặc thêm vào thân bài và lời giải rằng khai báo bị tắt bằng ô tích cũng bị gạch ngang và phân biệt bằng ô tích.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Chúng chỉ nằm trong bộ nhớ và biến mất khi bạn tải lại trang.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với mặc định, nhưng nói tuyệt đối: DevTools có Workspaces (lưu thẳng vào tệp nguồn) và Local Overrides (giữ thay đổi qua lần tải lại). Câu quiz[2] dựa trên khẳng định này và coi 'tự lưu vào tệp CSS gốc' là sai hoàn toàn.",
+      "nguon": null,
+      "de_xuat": "Thêm 'mặc định' và một câu: muốn giữ thay đổi thì có Workspaces/Local Overrides, phải bật riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Đo tốc độ tải trang trên các loại kết nối mạng khác nhau của thiết bị",
+      "loai": "quiz",
+      "vi_sao": "Thanh công cụ chế độ thiết bị của Chrome có sẵn menu giả lập mạng chậm (throttling), nên nhiễu này đúng một phần; chỉ chữ 'Đo' làm nó sai, và lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một nhầm lẫn rõ ràng hơn, hoặc lời giải nói: chế độ thiết bị chỉ giới hạn tốc độ mạng, còn đo là việc của thẻ Mạng/Hiệu năng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Nút không phản ứng gần như luôn có nghĩa mã lệnh đã dừng vì một lỗi",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá mạnh: nút không phản ứng rất hay do chưa gắn trình xử lý, gắn sai phần tử, hoặc bị lớp trong suốt che - cả ba đều không có dòng đỏ nào trong bảng điều khiển. Người học sẽ kết luận 'không lỗi thì mã đúng'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'thường bắt đầu từ bảng điều khiển' và nêu trường hợp bảng điều khiển sạch thì kiểm tra trình xử lý/che phủ ở thẻ phần tử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Ba thẻ còn lại",
+      "loai": "bien-tap",
+      "vi_sao": "Heading nói ba thẻ nhưng conceptTable ngay dưới có bốn dòng (Console, Network, Device mode, Performance), và chế độ thiết bị không phải một thẻ. Heading cũng là nhãn, không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, vd. 'Mỗi loại triệu chứng có một thẻ trả lời', và gọi chế độ thiết bị đúng là một chế độ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Người mới thường chỉ dùng một phần rất nhỏ của nó, và mỗi thẻ họ chưa mở là một loại câu hỏi họ đang phải đoán.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp gần nguyên văn ở lead và lại ở closing; realWorldExample cũng chép lại đoạn 'Cách người có kinh nghiệm dùng nó'. Sáu trường không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead hoặc closing để thêm một góc nhìn (vd. closing nối thẻ với giả thuyết của gỡ lỗi có phương pháp), realWorldExample kể một ca cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Trong bảng quy tắc CSS của thẻ phần tử, quy tắc bị gạch ngang nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Cả năm câu quiz đều hỏi 'X là gì / làm gì / tồn tại tới khi nào' - nhớ định nghĩa, không có câu chẩn đoán triệu chứng nào (dù flow và practicePrompt đã có sẵn chất liệu).",
+      "nguon": null,
+      "de_xuat": "Đổi hai câu thành chẩn đoán: cho một triệu chứng (ảnh 404, phần tử rộng 340px khi khai báo 300) và hỏi mở thẻ nào/đọc con số nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "thường khác với cây bạn tưởng mình viết",
+      "loai": "su-pham",
+      "vi_sao": "Nêu mà không giải thích vì sao cây DOM khác mã nguồn (trình duyệt tự sửa HTML lỗi, JavaScript thêm/bớt phần tử) - đây là cơ chế làm thẻ phần tử đáng tin hơn đọc tệp. Bài nói chung liệt kê các thẻ, thiếu cơ chế cascade sau thứ tự 'thắng ở trên'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nêu hai lý do cây khác mã nguồn, và một câu về vì sao quy tắc thắng (độ đặc hiệu rồi thứ tự).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có khối code/exercise. Đã đọc kiểm tra mission fix-bug trong lib/tools/editor/missions.ts: yêu cầu sửa 'consle' trong script.js và chạy sạch lỗi - khớp mô tả task."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Quy tắc bị gạch ngang nghĩa là đã bị ghi đè, hoặc giá trị không hợp lệ. — Chrome/Firefox DevTools có gạch ngang cả khai báo bị tắt bằng ô tích không?",
+    "Chúng chỉ nằm trong bộ nhớ và biến mất khi bạn tải lại trang. — đúng với mặc định; Workspaces/Local Overrides của Chrome DevTools hiện (2026-11) vẫn giữ thay đổi qua lần tải lại?",
+    "Nó đổi kích thước khung nhìn và thường kèm giả lập cảm ứng cơ bản. — thanh công cụ thiết bị của Chrome hiện có cả giả lập mạng chậm không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "trinh-duyet-khac-nhau-va-ky-vong-thuc-te",
+      "noi_dung": "Bài 213 khoá đáp án 'chế độ giả lập chỉ đổi kích thước, không tái hiện được cảm ứng', còn quiz[4].explanation bài này nói chế độ thiết bị 'thường kèm giả lập cảm ứng cơ bản' - mâu thuẫn nhẹ về câu chữ."
+    }
+  ],
+  "diem_manh": "Flow 'mở thẻ nào trước' ánh xạ triệu chứng sang thẻ rất thực dụng, và sim sửa lỗi gõ nhầm buộc người học thật sự đọc bảng điều khiển.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng tên giao diện (Elements, Styles, Inspect, DevTools) chỉ xuất hiện tiếng Việt nên người học khó đối chiếu với trình duyệt; heading là nhãn hơn là mệnh đề."
+}

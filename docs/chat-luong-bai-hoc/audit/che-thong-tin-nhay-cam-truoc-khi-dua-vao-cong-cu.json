@@ -1,0 +1,113 @@
+{
+  "slug": "che-thong-tin-nhay-cam-truoc-khi-dua-vao-cong-cu",
+  "id": 2296,
+  "unit": "L111-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Công cụ lưu sẵn tên khách của anh từ những lần dùng trước",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi là \"Điều gì có thể đã xảy ra?\", và nhiều trợ lý phổ biến có tính năng nhớ giữa các cuộc trò chuyện (bộ nhớ, tham chiếu lịch sử chat), nên nếu anh Nam từng dán hợp đồng gốc trước đó thì phương án này cũng có thể đúng. Lời giải tự thừa nhận nó chỉ là \"không có căn cứ trong tình huống này\" chứ không bác được. Người hiểu công cụ bảo vệ được phương án nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Khả năng nào cần kiểm trước tiên?\" hoặc viết lại phương án nhiễu thành một nhầm lẫn thật (vd. \"Trợ lý đọc được chữ dưới lớp ký hiệu vì tệp lưu cả bản cũ\"), và thêm một câu trong thân bài nhắc tắt/xoá bộ nhớ của công cụ nếu đã từng dán bản gốc.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Tô đen trên ảnh có thể để lại chữ ở lớp dưới hoặc trong thông tin ẩn của tệp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phương án mở đầu là tô đen rồi \"lưu thành ảnh\": một ảnh đã làm phẳng (PNG/JPG) không còn lớp chữ bên dưới. Lỗi \"chữ vẫn còn ở lớp dưới\" kinh điển xảy ra khi vẽ hộp đen trong PDF/Word mà không làm phẳng - đúng trường hợp bài không nói tới. Cơ chế bị gán nhầm chỗ, còn rủi ro thật của cách làm này (bút tô bán trong suốt, công cụ cắt ảnh giữ dữ liệu cũ, che sót chỗ khác) không được nêu.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: hộp đen vẽ trong PDF/Word vẫn để chữ chọn và chép được; ảnh chụp màn hình rồi tô thì dễ sót chỗ và bút tô có thể không phủ kín. Thêm một câu như vậy vào khối comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[2].label",
+      "quote": "Kiểm lại toàn tệp, cả đầu trang, chân trang, thông tin ẩn",
+      "loai": "su-pham",
+      "vi_sao": "\"Thông tin ẩn\" của tệp (thuộc tính tác giả/công ty, chú thích, bản theo dõi thay đổi) được nhắc ở sơ đồ và lời giải câu mở đầu nhưng thân bài không dạy cách kiểm; chức năng Tìm mà bước 3 của flow dựa vào không tìm trong thuộc tính tệp.",
+      "nguon": null,
+      "de_xuat": "Thêm vào detail bước 3 của flow: kiểm thuộc tính tệp và chú thích/theo dõi thay đổi (vd. công cụ kiểm tra tài liệu của trình soạn thảo), hoặc dán văn bản thuần thay vì tải tệp gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Mỗi loại một ký hiệu, dùng thống nhất từ đầu đến cuối.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói giới hạn của việc thay ký hiệu: ngữ cảnh còn lại (sản phẩm đặc thù, ngày, địa danh, giá trị hợp đồng) vẫn có thể cho biết ai là ai, và che hết số tiền thì không còn hỏi được câu về mức phạt so với giá trị hợp đồng. Thiếu phần \"khi nào cách này không đủ\" về mặt kỹ thuật, chỉ có giới hạn về chính sách.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau paragraph: ký hiệu che danh tính chứ không che ngữ cảnh; khi câu hỏi cần quan hệ giữa các con số thì giữ tỷ lệ (vd. phạt 5% giá trị) thay vì số tuyệt đối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "BÊN A chịu phạt theo tỷ lệ ghi tại SỐ TIỀN 2.",
+      "loai": "bien-tap",
+      "vi_sao": "Một tỷ lệ phạt lại được gắn nhãn \"SỐ TIỀN 2\": nhãn số tiền dùng cho một tỷ lệ là đúng loại nhầm lẫn bài muốn tránh (ký hiệu không nhất quán theo loại).",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"theo mức ghi tại SỐ TIỀN 2\" hoặc dùng nhãn riêng \"TỶ LỆ 1\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Gạch chân tên, số tiền, số tài khoản, địa chỉ.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại gần nguyên văn bốn bước của flow sections[4], của diagram và của keyTakeaways; list đứng liền closing (hai khối liệt kê liền nhau không đoạn nối). Cùng một quy trình xuất hiện bốn lần.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một đoạn nêu sai lầm thường gặp (vd. tìm lại bằng tên đầy đủ nhưng sót tên viết tắt) để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Che cái gì, giữ cái gì",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; khối feynman (chứa trực giác chính của bài) nằm trong mục gập \"Học sâu hơn\" nên phần lớn người học bỏ qua. Từ heading duy nhất trở đi là chuỗi flow - aiLab - comparison - callout - scenario - list - closing, không đoạn giải thích nào nối giữa.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho từng phần (vd. \"Ký hiệu giữ được câu hỏi, xoá hẳn thì không\", \"Che một chỗ không che các chỗ khác\") và chuyển trực giác của feynman lên một paragraph ở đầu bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Ở phụ lục cuối bản đã che, in nhỏ một chút",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm người học thật sự mắc (luật 3); cùng với \"Xoá hẳn thì tệp không lưu được và bạn phải làm lại\" ở quiz[0], câu hỏi gần như còn ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Trong một tệp cùng thư mục được đồng bộ lên dịch vụ đám mây của công cụ\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Công cụ lưu sẵn tên khách của anh từ những lần dùng trước - các trợ lý phổ biến (ChatGPT, Claude, Gemini) ở 2026-11 có bật mặc định tính năng nhớ/tham chiếu lịch sử trò chuyện không, và nó có thể làm lộ tên đã dán ở phiên trước không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình thay ký hiệu - giữ bảng đối chiếu - tìm lại toàn tệp - đối chiếu ngược được minh hoạ cụ thể bằng một hợp đồng thật và một aiLab cho thấy rõ hậu quả của từng lựa chọn.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ gần việc văn phòng; nhưng bài theo khuôn khối cố định với một heading duy nhất và lặp cùng một quy trình bốn lần."
+}

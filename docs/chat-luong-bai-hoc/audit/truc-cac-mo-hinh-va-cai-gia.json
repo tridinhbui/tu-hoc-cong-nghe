@@ -1,0 +1,127 @@
+{
+  "slug": "truc-cac-mo-hinh-va-cai-gia",
+  "id": 168,
+  "unit": "L011-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Con số này cũng là thứ nối lịch trực với chất lượng hệ thống",
+      "loai": "quiz",
+      "vi_sao": "Lời giải xác nhận đúng nội dung của nhiễu \"Vì nó cho biết mức độ ổn định của hệ thống chứ không chỉ khối lượng công việc\" (quiz[4].options[3]). Người hiểu bài chọn nhiễu đó bị chấm sai rồi đọc lời giải bảo vệ chính nó.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu đó bằng một sai lầm thật, hoặc viết lại lời giải không xác nhận nó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Việc họ sửa nhanh hơn cũng đúng nhưng đó là lợi ích phụ.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận nhiễu \"Vì họ hiểu mã của mình nhất nên sửa nhanh hơn\" cũng đúng, trong khi câu hỏi \"Vì sao...\" không giới hạn ở lý do chính.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Lý do chính...\" hoặc thay nhiễu bằng một ngộ nhận thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Số người luân phiên và mức phụ cấp đều quan trọng, nhưng chúng phân bổ lại chi phí chứ không giảm chi phí",
+      "loai": "quiz",
+      "vi_sao": "Mâu thuẫn với chính bài: sections[7] và quiz[2] khẳng định đội quá nhỏ thì \"mô hình trực nào cũng không bền\" vì \"mỗi người phải trực quá thường xuyên\". Vậy số người luân phiên (openingOptions[1]) cũng quyết định tính bền vững; nhiễu cũng đúng ở câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Với một đội đủ người, yếu tố nào...\" hoặc thay openingOptions[1].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một ca bảy ngày mà không ai gọi thì gần như không tốn gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: ca trực không bị gọi vẫn có chi phí (phải luôn liên lạc được, ở gần máy, không đi xa, ngủ không yên) - đó là lý do có phụ cấp trực. Đây là khẳng định trung tâm được lặp ở explanation, quiz[4] và chart.",
+      "nguon": null,
+      "de_xuat": "Nói rằng số lần bị đánh thức là phần chi phí biến đổi lớn nhất, còn ca trực yên vẫn có chi phí sẵn sàng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Trực - các mô hình và cái giá",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa \"các mô hình\" nhưng bài không trình bày mô hình nào (trực chính/phụ, luân phiên theo múi giờ, đội vận hành riêng so với you-build-it-you-run-it, chuỗi leo thang). Thuật ngữ gốc on-call cũng không xuất hiện.",
+      "nguon": null,
+      "de_xuat": "Thêm một comparison các mô hình trực và nêu thuật ngữ on-call, escalation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].hints[0]",
+      "quote": "Khoá sắp xếp đang dùng phần tử thứ hai.",
+      "loai": "quiz",
+      "vi_sao": "Task đã nói mã đang xếp theo số ngày trực, gợi ý nói luôn chỗ sửa: bài tập qua được bằng đổi c[1] thành c[2], gần như chép. Bài có mã nhưng quiz không có câu đọc mã.",
+      "nguon": null,
+      "de_xuat": "Cho người học tự chọn chỉ số gánh nặng (vd. đêm bị đánh thức trên số ngày trực) hoặc thêm một câu dự đoán đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Tuyển thêm người cũng là hướng đúng nhưng nó mất hàng tháng, còn giảm thứ cần trực làm được ngay tuần này.",
+      "loai": "bien-tap",
+      "vi_sao": "Chép gần nguyên văn practicePrompt.explanation; whyItMatters trùng nguyên văn lead; summary.keyIdea trùng subtitle; realWorldExample chép lại comparison sections[5], không phải ví dụ thật.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm góc nhìn mới và thay realWorldExample bằng một trường hợp thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Đo cái gì",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn (\"Đo cái gì\", \"Hai nguyên tắc thiết kế\") nên đọc riêng heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, vd. \"Chi phí trực đếm bằng số lần bị đánh thức\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in An đầu, \"Gánh nặng nhất: An\" - khác expectedOutput, trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng từng ký tự expectedOutput."
+    },
+    {
+      "where": "sections[10] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "365/x và 365*p/100/x hữu hạn trên x 3..12, p 5..100."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario vòng trực ba người cho thấy rõ vì sao sắp lại lịch hay tắt cảnh báo đều sai và đếm theo loại cảnh báo mới dẫn tới tự động hoá.",
+  "giong_van": "Câu gọn và tự nhiên, nhưng heading là nhãn và nhiều câu được chép nguyên giữa các trường."
+}

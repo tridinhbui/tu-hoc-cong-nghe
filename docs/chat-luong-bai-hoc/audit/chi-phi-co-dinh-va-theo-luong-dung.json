@@ -1,0 +1,197 @@
+{
+  "slug": "chi-phi-co-dinh-va-theo-luong-dung",
+  "id": 1010,
+  "unit": "L039-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 53.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "20 đô rồi 2 đô (= chỉ chia phần cố định cho lượng mới, quên cộng phần theo lượng)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi kèm không ra con số ghi bên cạnh: chỉ chia phần cố định thì 10.000/1.000 = 10 đô ở 1 triệu và 10.000/10.000 = 1 đô ở 10 triệu, không phải 20 rồi 2. Số 2 thật ra là 20.000 (tổng ở 1 triệu) chia cho 10 triệu.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi thành '10 đô rồi 1 đô (= chỉ chia phần cố định, quên cộng phần theo lượng)', hoặc giữ '20 đô rồi 2 đô' và sửa chú thích thành '(= lấy tổng chi phí ở 1 triệu chia cho 10 triệu)'. Sửa cả bản EN.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "30 đô rồi 21 đô (= cộng nhầm phần cố định vào hai lần trong cả hai phép tính)",
+      "loai": "dap-an",
+      "vi_sao": "Cộng phần cố định hai lần cho (20.000+10.000)/1.000 = 30 và (20.000+100.000)/10.000 = 12, không phải 21. Số 30 rồi 21 là kết quả của việc cộng phần THEO LƯỢNG hai lần.",
+      "nguon": null,
+      "de_xuat": "Đổi chú thích thành '(= cộng nhầm phần theo lượng hai lần)', hoặc đổi số thành '30 đô rồi 12 đô'. Sửa cả bản EN.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:practicePrompt.options[3]",
+      "quote": "$30 then $21 (= adding the fixed part twice in both calculations)",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN chép nguyên hai lỗi số học của practicePrompt.options[2] và [3]; sửa bản Việt mà không sửa bản EN thì người học tiếng Anh vẫn gặp lỗi.",
+      "nguon": null,
+      "de_xuat": "Sửa đồng thời options[2] và options[3] của bản EN theo cách sửa bản Việt.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba cách đọc kia đều đúng và đều được nói tới khi ra quyết định.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều đúng, trong khi câu hỏi 'có nghĩa là gì về mặt chi phí' không giới hạn. options[0] 'Giảm tổng chi phí trong giai đoạn đầu' còn được chính callout sections[6] khẳng định là gần như luôn đúng ở giai đoạn đầu.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Cách đọc nào dự báo được điều xảy ra ở quy mô gấp mười?', hoặc thay ba nhiễu bằng những cách đọc sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Cách đọc đầu ít khi được nói",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí trong khi balanceLessonQuizzes đảo thứ tự. Trong dữ liệu đã dựng, đáp án ở chỉ số 1, nên 'cách đọc đầu' giờ trỏ vào nhiễu 'Giảm tổng chi phí trong giai đoạn đầu'.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Cách đọc chuyển cột chi phí ít khi được nói…'. Sửa cả bản EN ('The first is rarely said').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Trường hợp đầu thì càng thành công càng lỗ",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí. Hiện đáp án tình cờ ở chỉ số 0, nhưng mọi lần cân lại thứ tự hoặc chỗ trộn phương án (BossBattleModal) sẽ làm câu này trỏ sai.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Trường hợp người dùng trả cố định còn chi phí theo lượng thì…'. Sửa cả bản EN.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "so chi phí cố định của bản tự chạy với đơn giá nhân lượng dùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giản hoá: bản tự chạy cũng có chi phí theo lượng (máy, truyền dữ liệu) và chi phí vận hành; điểm hoà vốn là khi tổng chi phí tự chạy bằng đơn giá × lượng dùng. Bài nói điểm đảo chiều 'tính được từ trước' nhưng thân bài không có một phép tính mẫu nào.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một phép tính hoà vốn mẫu: lượng hoà vốn = chi phí cố định tự chạy / (đơn giá ngoài − chi phí biến đổi tự chạy).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Khi nhà cung cấp thông báo về việc điều chỉnh chính sách giá hoặc điều khoản dịch vụ",
+      "loai": "quiz",
+      "vi_sao": "Đổi giá của nhà cung cấp làm dời chính điểm hoà vốn bài dạy, nên đây là một thời điểm hợp lý để xem lại; người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhiễu sai thật, ví dụ 'Khi tính năng ra mắt được một năm, theo lịch rà soát định kỳ'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].solution",
+      "quote": "chi_phi = CHI_PHI_CO_DINH / NGUOI_DUNG + so_lan * DON_GIA_LAN",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã Python (exercise) nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: với so_lan = 400, đoạn mã in lãi bao nhiêu (= 200 − 60 − 200 = −60), nhiễu là quên phần cố định, quên phần theo lượng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai loại chi phí",
+      "loai": "bien-tap",
+      "vi_sao": "Chỉ có hai heading và heading đầu là nhãn, không phải mệnh đề; đọc riêng heading không ra mạch lập luận. Khối exercise, chart, scenario nối tiếp không có heading dẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, ví dụ 'Phần cố định chia ra, phần theo lượng nhân lên', và thêm heading trước exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Giảm một nửa",
+      "loai": "quiz",
+      "vi_sao": "12 ký tự bên cạnh các phương án 51–90 ký tự, vi phạm luật 6 (dải độ dài ±20%); tương tự quiz[0].options[1] và quiz[1].options[1].",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu này đầy đủ cùng sai lầm sinh ra nó: 'Giảm một nửa, vì chi phí được chia cho gấp đôi số người'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.b.text",
+      "quote": "Nhóm nặng tốn trung bình 260 nghìn chi phí gọi dịch vụ",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bối cảnh gói 200 nghìn như exercise ngay trước, nhưng exercise cho nhóm Nặng 300 nghìn phí gọi (600 × 0,5); hai con số minh hoạ lệch nhau trong cùng một bài.",
+      "nguon": null,
+      "de_xuat": "Dùng 300 nghìn cho khớp exercise.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:duration",
+      "quote": "8 min",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Việt ghi 12 phút; bản EN ghi 8 phút.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ thời lượng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'lãi 140' cho cả ba nhóm, 0/3 - trượt đúng như yêu cầu."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp đúng expectedOutput."
+    },
+    {
+      "where": "en:sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt như yêu cầu."
+    },
+    {
+      "where": "en:sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput bản EN."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại bằng python: đúng 20 và 11; chỉ cố định 10 và 1; cố định hai lần 30 và 12; theo lượng hai lần 30 và 21."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "60 + x*c khớp 30000/500; điểm cắt 280 lần gọi ở c = 0,5."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Hình ảnh 'phần cố định chia ra, phần theo lượng nhân lên' được dạy qua exercise, biểu đồ và kịch bản cùng một bộ số.",
+  "giong_van": "Văn gọn và tự nhiên, nhưng chỉ hai heading dạng nhãn và các lời giải quiz gọi phương án theo vị trí."
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "freelancer-tra-loi-khach-hoi-gia-lan-dau",
+  "id": 2220,
+  "unit": "L104-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Nó không tra giá thị trường thật, không biết hồ sơ ai",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: trợ lý AI bật tìm kiếm web hoặc bộ nhớ có thể tra giá thị trường hoặc nhớ thông tin người dùng, nên phương án nhiễu 'AI tra bảng giá thật... trên mạng' đúng một phần trong một số công cụ. Đáp án vẫn là phương án tốt nhất cho tình huống (bạn chưa đưa số, con số không phải giá của bạn), nhưng lời giải dạy một điều quá tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: 'Kể cả khi có tìm kiếm web, con số nó đưa không phải giá của bạn; ở đây nó điền một mức nghe hợp lý vì bạn chưa đưa số.'",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Hỏi ngân sách khách ngay tin đầu dễ bị hiểu là bạn sẽ ép giá sát mức đó",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không hề nói tới câu hỏi ngân sách, chỉ liệt kê ba điều nên hỏi; người học trả lời được bằng loại trừ nhưng lý do 'không hỏi ngân sách' chưa được dạy, và đây là điểm còn tranh luận trong nghề (nhiều người khuyên hỏi khoảng ngân sách sớm để khỏi báo lệch).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào thân bài (đoạn sau heading đầu hoặc callout) nói vì sao chưa hỏi ngân sách ở tin đầu và khi nào hỏi là hợp lý, hoặc nói rõ đây là lựa chọn của bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Hẹn tuần sau thì khách đã hỏi người khác.",
+      "loai": "bien-tap",
+      "vi_sao": "Phương án mở đầu ghi 'hẹn khách hôm sau' nhưng lời giải bác bỏ 'hẹn tuần sau' - lời giải không khớp phương án nó giải thích.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Hẹn hôm sau thì...' hoặc sửa phương án cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Soạn tin nhắn hẹn khách hôm sau",
+      "loai": "quiz",
+      "vi_sao": "Phương án ngắn nhất (31 ký tự) cạnh ba phương án 55-80 ký tự, lệch dải ±20% (AGENTS.md luật 6); bị loại ngay vì quá trơ.",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm bằng chính lý do người ta chọn nó, vd. 'Soạn tin hẹn khách hôm sau trả lời để có thời gian tính giá kỹ hơn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Để chép lại ý tưởng của khách vì khách thường đã có sẵn bản nháp đẹp",
+      "loai": "quiz",
+      "vi_sao": "Hai trong ba phương án nhiễu ('đoán khách giàu hay nghèo', 'chép ý tưởng của khách') không phải sai lầm người học thật sự mắc khi hỏi nơi dùng, nên câu thành gần như hai lựa chọn (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Để chọn giọng văn cho tin trả lời' hoặc 'Vì nơi dùng quyết định hạn giao'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Bạn đến tiệm may và nói 'may cho tôi một bộ đồ, bao nhiêu?'",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính của bài (thợ may đo trước khi báo giá) chỉ nằm trong khối feynman, mà khối này bị gập vào mục 'Học sâu hơn' ở cuối - phần lớn người học chỉ thấy câu ở subtitle.",
+      "nguon": null,
+      "de_xuat": "Đưa phép so sánh thợ may thành một câu trong paragraph ngay sau heading đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.label",
+      "quote": "Hỏi lại ba điều rồi báo",
+      "loai": "bien-tap",
+      "vi_sao": "Khối comparison đứng liền khối list ở vị trí kế tiếp không có đoạn nối - vi phạm luật hình dạng 1; list cũng không có câu dẫn nói đây là ba điều cần hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn giữa hai khối: 'Ba điều cần hỏi, mỗi điều đổi giá theo một cách:'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao báo giá ngay tin đầu hay thiệt",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói giới hạn của cách làm: khi nào nên báo khoảng giá ('từ X') kèm câu hỏi để khỏi mất khách đang so giá - chính rủi ro mà phương án mở đầu 'hẹn hôm sau' nêu. Cơ chế chỉ được nêu, không giải thích khi nào không áp dụng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: nếu khách đang so nhiều nơi, có thể nêu khoảng giá kèm điều kiện và ba câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "khách thấy bạn làm việc bài bản",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý lặp ở whyItMatters, comparison.right ('Khách cũng thấy bạn làm việc bài bản') và scenario nút d; 'AI không biết giá của bạn' lặp ở callout, quiz[2], practicePrompt.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu ở vị trí sau để thêm góc nhìn mới thay vì nhắc lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "AI không tra giá thị trường thật, không biết hồ sơ ai — trợ lý AI có tìm kiếm web/bộ nhớ ở 2026-11 có làm được điều này không, để lời giải không tuyệt đối hoá"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống thật của freelancer, aiLab cho thấy rõ AI bịa con số giá khi thiếu dữ kiện và cách prompt chặn điều đó.",
+  "giong_van": "Câu ngắn, tự nhiên, xưng hô gần gũi; heading sau đầu là nhãn ('Thử ngay...', 'Cách kiểm...') hơn là mạch lập luận."
+}

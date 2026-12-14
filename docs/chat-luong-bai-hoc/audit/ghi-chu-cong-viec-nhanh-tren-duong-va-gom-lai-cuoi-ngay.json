@@ -1,0 +1,111 @@
+{
+  "slug": "ghi-chu-cong-viec-nhanh-tren-duong-va-gom-lai-cuoi-ngay",
+  "id": 2388,
+  "unit": "L120-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "application.message",
+      "quote": "bỏ tên khách nếu công ty chưa duyệt công cụ",
+      "loai": "su-pham",
+      "vi_sao": "Hướng dẫn hành động mâu thuẫn với chính bài và dẫn tới làm sai: keyTakeaways[3] nói \"Đừng đưa thông tin khách vào công cụ công ty chưa duyệt\", quiz[3] khoá đáp án \"Công ty có cho phép...\" và lời giải nói \"xoá một phần chưa chắc an toàn\", còn callout bảo bỏ tên VÀ hỏi IT/pháp chế. Bài tập \"làm ngay\" lại bảo cứ dùng công cụ chưa duyệt, chỉ cần bỏ tên - với ghi chú có số điện thoại khách (đúng ví dụ quiz[3]), người học sẽ dán số điện thoại vào công cụ chưa duyệt.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Nếu công ty chưa duyệt công cụ, chỉ dùng ghi chú không có tên, số điện thoại hay chi tiết nhận ra được khách; khi chưa chắc, hỏi IT trước.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "gồm lời hẹn \"chị Hoa gọi lại thứ Năm sau 3 giờ\"",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong một bài dạy giữ nguyên văn, chính lời hẹn gốc bị chép khác nhau: câu mở đầu và responses[0] trích \"Chị Hoa hẹn gọi lại thứ Năm sau 3 giờ\", task ghi \"chị Hoa gọi lại thứ Năm sau 3 giờ\" (chị Hoa là người gọi). Đáp án mẫu \"tốt nhất\" responses[0] lại viết \"Gọi lại chị Hoa\" (bạn là người gọi), và scenario/quiz[1] đều coi bạn là người gọi. Câu gốc \"hẹn gọi lại\" mơ hồ về ai gọi ai - đúng loại chỗ bài bảo phải đánh dấu - nhưng bài tự chọn một nghĩa và trình bày như nguyên văn.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một câu gốc ở mọi chỗ; hoặc tận dụng chỗ mơ hồ này: đáp án mẫu giữ nguyên \"Chị Hoa hẹn gọi lại\" và đánh dấu \"ai gọi ai: cần nhớ lại\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "2. Gửi báo giá anh Nam - trước cuối tuần (gốc giữ nguyên).",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án mẫu cho lời dặn đúng nhất vẫn không đạt chính chuẩn bài đặt ra: phần định dạng yêu cầu cột \"ghi chú gốc\" nhưng mục 2 chỉ ghi \"(gốc giữ nguyên)\"; và task có 4 ghi chú mà danh sách ra 3 mục, không nói ghi chú thứ tư đi đâu. Bài không dạy kiểm việc AI bỏ sót một ghi chú (chỉ ngầm nhắc ở quiz[4]), trong khi đó là lỗi gom phổ biến nhất bên cạnh làm tròn giờ.",
+      "nguon": null,
+      "de_xuat": "Cho responses[0] có đủ bốn mục với cột gốc, và thêm vào flow bước 4 \"đếm số mục so với số ghi chú\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "khi được \"viết lại cho gọn\" nó sẽ làm tròn, suy ra và điền những chỗ trống",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế được khẳng định ở nhiều nơi (explanation, feynman, aiLab) nhưng không giải thích: vì sao một mô hình đang tóm tắt lại đổi \"sau 3 giờ\" thành \"3 giờ\" (nó viết ra câu điển hình, gọn nhất, và một mốc cụ thể \"trông\" giống việc cần làm hơn một khoảng). Không có vì sao/khi nào, chỉ có \"sẽ\".",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối sau sections[3] giải thích vì sao viết lại cho gọn đồng nghĩa với chọn hộ chỗ mơ hồ, kèm hai kiểu lỗi: thu hẹp khoảng thành mốc, và điền nội dung cho chữ \"vụ đó\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Tình huống: bốn ghi chú, một buổi tối",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn tình huống; đoạn ngay dưới nó không kể tình huống mà nêu cơ chế. Khối feynman (trực giác duy nhất của bài) ở sections[1] bị dời vào mục gập 'Học sâu hơn', nên phần người học thấy đi thẳng từ lead sang heading, paragraph, flow mà không có lớp trực giác; đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề, ví dụ \"AI gom giỏi, nhưng viết lại là chọn hộ bạn\" → \"Ba lời dặn tách việc của AI với việc của bạn\" → \"Đối chiếu là bước duy nhất kiểm được\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "AI gom và sắp xếp; lời hẹn và con số giữ nguyên văn, bạn đối chiếu với gốc.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"giữ nguyên văn lời hẹn và con số\" lặp ở whyItMatters, câu mở đầu, diagram, flow, keyTakeaways, summary (keyIdea, formula, action) và closing; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing[0] quanh một góc mới, ví dụ: lời hẹn là thứ người khác dựa vào bạn, nên nó là phần duy nhất không được để máy \"làm cho đẹp\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Chỉ cần xoá tên, để lại số vẫn an toàn tuyệt đối",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu tuyệt đối hoá (\"an toàn tuyệt đối\") bị loại ngay; tương tự quiz[2].options[3] \"Giữ nguyên và tự hiểu, để AI ghi thêm chi tiết\" (tự mâu thuẫn) và quiz[0].options[3] \"Ghi bằng ký hiệu riêng mà chỉ bạn mới hiểu\". Không phải sai lầm thật (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu lầm có thật: \"Xoá tên là đủ vì số điện thoại không cho biết người đó là ai\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "AI tự đổi sang ngày khác vì không đọc được chữ viết trong ghi chú gốc của bạn",
+      "loai": "quiz",
+      "vi_sao": "Phương án 77 ký tự giữa ba phương án 48-51: phần \"trong ghi chú gốc của bạn\" là đệm độ dài, lệch dải ±20% (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Rút còn \"AI đổi sang ngày khác vì không đọc được chữ trong ghi chú\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab có ba mức phản hồi cho thấy cụ thể từng lời dặn thiếu làm hỏng gì (\"sau 3 giờ\" bị bỏ, \"hợp đồng mới\" bị bịa), và scenario nối đúng hai lỗi đó với hậu quả.",
+  "giong_van": "Câu ngắn, ví dụ đời thường dễ hình dung; nhưng mạch bài là một quy trình được nhắc lại ở nhiều trường, heading duy nhất là nhãn."
+}

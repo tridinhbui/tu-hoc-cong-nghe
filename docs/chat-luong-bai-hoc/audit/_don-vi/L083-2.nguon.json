@@ -1,0 +1,27 @@
+{
+  "unit": "L083-2",
+  "claims": [
+    {
+      "slug": "tra-loi-cau-hoi-thuong-gap-cua-nhan-vien",
+      "where": "quiz[3].question",
+      "quote": "Mẫu trả lời về giờ làm ngày lễ có ghi \"làm thêm được trả gấp ba\". Con số này lấy từ đâu mới đúng?",
+      "claim": "Nếu bổ sung câu về mức sàn của luật: Điều 98 BLLĐ 2019 quy định làm thêm vào ngày lễ, Tết, ngày nghỉ có hưởng lương ít nhất 300% (chưa kể tiền lương ngày lễ), và quy định này còn hiện hành ở 2026-11.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bài hiện không khẳng định mức luật, chỉ hỏi nguồn của con số, nên không cần sửa. Nếu muốn thêm câu về mức sàn, chỉ thêm sau khi đối chiếu nguyên văn Điều 98 khoản 1 điểm c và tình trạng hiệu lực trên vbpl.vn hoặc thuvienphapluat.vn; ghi rõ đó là mức tối thiểu của luật, chưa kể lương ngày lễ, và công ty có thể trả cao hơn.",
+      "ghi_chu": "Không tra được nguồn: hạn mức WebSearch của lượt đã hết; WebFetch thuvienphapluat.vn trả 403, vbpl.vn chỉ trả trang chờ tải. Theo hiểu biết sẵn có (chưa đối chiếu nguồn trong phiên này): Điều 98 khoản 1 BLLĐ 2019 đặt mức ít nhất 150% ngày thường, 200% ngày nghỉ hằng tuần, 300% ngày lễ/Tết/ngày nghỉ có hưởng lương (chưa kể lương ngày lễ). Không biết có sửa đổi nào trước 2026-11. Câu hỏi của bài đúng tinh thần: con số phải lấy từ văn bản công ty; luật chỉ là sàn."
+    },
+    {
+      "slug": "tra-loi-cau-hoi-thuong-gap-cua-nhan-vien",
+      "where": "sections[9].segments[1].text",
+      "quote": "Nhân viên thử việc cũng được hưởng đủ 12 ngày như nhân viên chính thức.",
+      "claim": "Nếu thêm ghi chú về luật: Điều 113 khoản 2 BLLĐ 2019 (chưa đủ 12 tháng thì số ngày nghỉ hằng năm tính theo tỷ lệ số tháng làm việc) và Điều 65 Nghị định 145/2020 (thời gian thử việc được tính là thời gian làm việc để tính phép năm nếu tiếp tục làm việc) còn hiện hành.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bài đã đánh dấu đoạn này là lỗi (AI tự thêm quyền lợi quy định công ty không nêu) với lời giải thích dựa trên quy định công ty, không dựa trên luật, nên không cần sửa. Nếu thêm ghi chú pháp lý, chỉ viết sau khi đối chiếu nguyên văn Điều 113 BLLĐ 2019 và Điều 65 Nghị định 145/2020; tránh khẳng định ngắn kiểu 'thử việc không có phép' hay 'thử việc được đủ 12 ngày', vì cả hai đều sai theo hiểu biết hiện có (phép tính theo tỷ lệ tháng làm việc).",
+      "ghi_chu": "Không tra được nguồn: hạn mức WebSearch của lượt đã hết; WebFetch thuvienphapluat.vn trả 403, vbpl.vn chỉ trả trang chờ tải. Theo hiểu biết sẵn có (chưa đối chiếu trong phiên này): Điều 113 khoản 2 tính phép theo tỷ lệ khi làm chưa đủ 12 tháng; Điều 65 khoản 1 NĐ 145/2020 tính thời gian thử việc vào thời gian làm việc để hưởng phép nếu NLĐ tiếp tục làm việc sau thử việc. Như vậy khẳng định 'đủ 12 ngày như chính thức' không đúng như một mệnh đề chung, phù hợp với việc bài đánh dấu nó là lỗi. Cần xác minh hiệu lực ở 2026-11 trước khi đưa vào bài."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "hoi-nha-cung-cap-gi-ve-du-lieu-ban-dua-vao",
+  "id": 2690,
+  "unit": "L151-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Chỉ tài liệu chính thức mới là cam kết có thể dẫn lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi trang chính sách công khai là cam kết, trong khi trang đó nhà cung cấp tự đổi được; cam kết ràng buộc thật cho dữ liệu công ty thường nằm trong hợp đồng/thoả thuận xử lý dữ liệu (DPA) và khác nhau theo gói (cá nhân, doanh nghiệp, API). Bài chỉ nhắc 'áp dụng cho gói nào' một lần trong comparison, không giải thích vì sao gói quyết định câu trả lời.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài: câu trả lời phụ thuộc gói đang dùng, và với dữ liệu công ty thì hỏi thêm có hợp đồng/DPA ghi các điều này không; sửa lời giải thành 'tài liệu chính thức áp dụng cho đúng gói bạn dùng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Xoá trong bao lâu, gồm cả bản sao lưu không, có xác nhận không",
+      "loai": "su-pham",
+      "vi_sao": "Ý 'xoá trên màn hình chưa phải xoá ở bản sao lưu' là cái quiz chấm, nhưng thân bài hiển thị không giải thích nó; 'bản sao lưu' chỉ xuất hiện trong khối feynman (nằm trong mục gập 'Học sâu hơn') và trong phản hồi của aiLab.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sau heading: vì sao xoá trong giao diện khác xoá trên máy chủ và bản sao lưu, và vì vậy câu hỏi xoá phải có thời hạn và phạm vi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Nhân viên của nhà cung cấp hoặc bên thứ ba có được xem nội dung khi nào, vì lý do gì",
+      "loai": "su-pham",
+      "vi_sao": "Câu hỏi 'ai truy cập' (nhân viên nhà cung cấp, nhà thầu phụ, lý do được xem) chỉ được triển khai trong feynman bị gập và trong lời giải quiz; thân bài hiển thị chỉ nêu tên câu hỏi 'người truy cập'.",
+      "nguon": null,
+      "de_xuat": "Giải thích ngắn trong thân bài vì sao có người phía nhà cung cấp đọc được nội dung (hỗ trợ, kiểm duyệt lạm dụng, nhà thầu phụ) và câu trả lời tốt trông thế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Viết mỗi câu trên một dòng: lưu giữ, huấn luyện, xoá, người truy cập.",
+      "loai": "su-pham",
+      "vi_sao": "Bốn câu hỏi được nêu tên nhưng không giải thích vì sao mỗi câu cần hỏi riêng và câu trả lời tốt cho từng câu trông thế nào; cơ chế chỉ có ở mức 'hai điều này nằm ở hai chỗ khác nhau'. Phần lý giải nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Biến bốn câu thành bốn đoạn ngắn hoặc một conceptTable có cột 'trả lời dùng được trông thế nào', đặt trong thân bài hiển thị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn câu hỏi, mỗi câu một dòng trong trang ghi chú",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; flow, comparison, callout, aiLab, scenario nối nhau không có mệnh đề dẫn, đọc heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm 2–3 heading dạng mệnh đề, ví dụ 'Một tính từ không phải câu trả lời' trước comparison và 'Đường dẫn chưa phải câu trả lời' trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Hai câu được trả lời kèm đường dẫn tài liệu, một câu trả lời chung chung, một câu chưa có.",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ thực tế lặp gần nguyên tình huống của scenario (nút s2 và good: hai câu có đường dẫn, một chung chung, một chưa có; sếp cho dùng với nội dung đã công khai), nên hai vị trí không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Đổi realWorldExample sang một kết cục khác, ví dụ câu trả lời của nhà cung cấp mâu thuẫn với trang chính sách và phải hỏi lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Bốn câu hỏi, bằng văn bản, có nguồn và có ngày.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại subtitle; keyTakeaways[2] và [4] cùng nói về ghi ngày đọc.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn (ví dụ: trang ghi chú cho sếp thấy chỗ trống, và chỗ trống chính là thứ quyết định phạm vi dùng); gộp hai ý ghi ngày trong keyTakeaways.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Điều khoản và tài liệu chính thức của nhà cung cấp, ghi lại ngày bạn đọc và đường dẫn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài nhất duy nhất (85 ký tự so với 57–66) và mang thêm vế giải thích, đúng mẫu đoán theo độ dài.",
+      "nguon": null,
+      "de_xuat": "Cắt vế 'ghi lại ngày bạn đọc và đường dẫn' khỏi đáp án hoặc làm một nhiễu dài hơn bằng chính sai lầm của nó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống thực hành (aiLab bắt AI tự điền '30 ngày', scenario ghi 'chưa rõ' thay vì 'đạt') dạy đúng thói quen tách lời hứa khỏi văn bản có nguồn.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng nói với đồng nghiệp; nhưng chỉ một heading và nhiều ý (ghi ngày, văn bản thay lời nói) lặp ở năm sáu vị trí."
+}

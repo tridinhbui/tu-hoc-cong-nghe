@@ -1,0 +1,116 @@
+{
+  "slug": "capstone-bo-ho-so-dung-ai-co-trach-nhiem-cho-mot-phong",
+  "id": 2699,
+  "unit": "L151-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.s2.choices[0].label",
+      "quote": "Trả lời đúng theo nhật ký: việc soạn thư nháp, chưa có dữ liệu khách; đề nghị xin duyệt hoặc ngừng",
+      "loai": "su-pham",
+      "vi_sao": "Nhánh 'đúng' dạy người học khẳng định với sếp rằng chưa có dữ liệu khách nào vào công cụ, dựa trên nhật ký. Nhưng nhật ký mà Bài 16 của chặng dạy chỉ có ba cột 'Việc gì, Công cụ nào, Ai duyệt' (nhat-ky-dung-ai-ghi-ngan-de-truy-lai-khong-de-canh-sat), không ghi dữ liệu nào đã vào. Chính nhánh bad_guess cho thấy thực tế một nhân viên đã dán danh sách khách. Khẳng định 'chưa có dữ liệu khách' từ nhật ký vẫn là đoán, chỉ đoán có vẻ có căn cứ hơn; người học làm theo sẽ mắc đúng lỗi nhánh sai đang cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Đổi nhánh đúng thành: nói điều nhật ký ghi (việc gì, ai duyệt), nói rõ nhật ký không ghi dữ liệu đã vào, và cam kết hỏi người đã dùng rồi báo lại trong ngày, đề nghị tạm ngừng tới lúc đó - khớp với practicePrompt 'Hỏi người đã dùng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Không ai cả, vì hồ sơ chỉ là tài liệu tham khảo cho vui",
+      "loai": "quiz",
+      "vi_sao": "Phương án vô nghĩa ('cho vui') bị loại ngay khi đọc, vi phạm luật 4 AGENTS.md; cùng câu có thêm 'Chính AI... ký' cũng gần như vô nghĩa, nên câu còn hai lựa chọn thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Người soạn bộ hồ sơ, vì người đó hiểu rõ nhất từng phần' hoặc 'Bộ phận CNTT, vì họ quản lý công cụ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Quy tắc, nhật ký, lịch đào tạo, bảng lương, biên bản họp",
+      "loai": "quiz",
+      "vi_sao": "Câu 1 là câu định nghĩa thuần (nhớ năm phần), và các nhiễu chứa 'bảng lương', 'mật khẩu của phòng', 'báo cáo doanh thu' không phải nhầm lẫn mà người học thật mắc; chỉ cần nhận ra 'kế hoạch sự cố' là chọn được.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu áp dụng, ví dụ cho một bộ hồ sơ thiếu một phần và hỏi phần nào thiếu thì hệ quả gì; hoặc nhiễu là các tập gần đúng (thiếu kế hoạch sự cố, thay bảng rủi ro bằng đánh giá lợi ích của Bài 19).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Gom năm phần và rút mỗi phần còn một trang.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước chép lại gần nguyên khối flow sections[3] (gom, rút một trang, tóm tắt, kiểm chéo, trình duyệt), rồi đứng liền khối closing mà không có đoạn nối - hai khối liệt kê liền nhau và lặp ý (chuẩn mục 2 luật 1 và 3).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói điều flow chưa nói (ví dụ: bộ hồ sơ cần xem lại khi nào, ai giữ bản gốc).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao năm phần rời vẫn chưa đủ",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; phần flow, aiLab, comparison, callout, scenario nối nhau không có mệnh đề dẫn lập luận, đọc riêng heading không ra dàn ý (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề trước flow ('Ghép xong mới thấy chỗ lệch') và trước comparison/scenario ('Chỗ lệch phải được trình, không được giấu').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi ghép vào một bộ, bạn buộc phải kiểm sự khớp đó.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế duy nhất của bài (ghép thì lộ chỗ lệch) chỉ được nêu trong ba câu; không giải thích vì sao lệch sinh ra (mỗi phần có người cập nhật riêng, nhịp xem lại khác nhau), không nói khi nào phải ghép lại, cũng không có callout 'Sai lầm thường gặp' trong thân bài - commonMistake chỉ có một dòng ở summary.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn giải thích nguồn gốc lệch và nhịp xem lại bộ hồ sơ (ví dụ theo ngày xem lại của danh sách công cụ ở Bài 10), và một callout 'Sai lầm thường gặp': sửa cho khớp bằng cách xoá dữ liệu thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Giám đốc chỉ hỏi ba câu, tất cả đều trả lời được từ bộ hồ sơ",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ chỉ kể kết quả tốt, không nêu ba câu đó là gì hay phần nào của bộ hồ sơ trả lời chúng, nên không thêm gì so với whyItMatters.",
+      "nguon": null,
+      "de_xuat": "Nêu cụ thể ba câu hỏi và trang trả lời từng câu, ví dụ 'Ai duyệt thư gửi khách?' -> trang quy tắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "ngừng công cụ thứ tư",
+      "loai": "bien-tap",
+      "vi_sao": "Trong tình huống này nhánh bad_hide nói 'Nhật ký chỉ có hai công cụ', tức danh sách được duyệt có hai công cụ và công cụ lạ là thứ ba; 'thứ tư' là con số mang sang từ practicePrompt (danh sách 3 công cụ).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'ngừng công cụ chưa được duyệt'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nhat-ky-dung-ai-ghi-ngan-de-truy-lai-khong-de-canh-sat",
+      "noi_dung": "Bài 16 dạy nhật ký ba cột (việc gì, công cụ nào, ai duyệt), không có cột dữ liệu; nhánh đúng của scenario bài này lại trả lời 'chưa có dữ liệu khách' dựa trên nhật ký."
+    }
+  ],
+  "diem_manh": "Tình huống trình sếp và aiLab đặt đúng vấn đề thật của một capstone: chỗ lệch giữa nhật ký và danh sách được duyệt phải được trình ra chứ không được xoá cho khớp.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví von sổ hướng dẫn gia đình dễ hiểu; nhưng chỉ một heading và khối list chép lại flow nên phần sau nghe như mục lục."
+}

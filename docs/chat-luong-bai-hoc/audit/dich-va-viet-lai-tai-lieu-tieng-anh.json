@@ -1,0 +1,117 @@
+{
+  "slug": "dich-va-viet-lai-tai-lieu-tieng-anh",
+  "id": 1818,
+  "unit": "L076-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Đếm đoạn và định dạng chỉ là chuyện hình thức, và AI ít khi bỏ cả đoạn khi tài liệu có thể chia nhỏ để dịch.",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu 'AI hay bỏ sót nguyên đoạn khi dịch tài liệu dài' mô tả một lỗi có thật của mô hình ngôn ngữ khi dịch văn bản dài, và chính flow sections[5].steps[0] của bài bảo chia nhỏ 'để AI giữ được chi tiết'. Câu hỏi là 'Điều nào nên soát' chứ không giới hạn, nên người hiểu bài bảo vệ được phương án này. Gọi việc mất cả một đoạn là 'chuyện hình thức' cũng sai: mất đoạn là mất nghĩa. Câu mở đầu không bị đảo.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm không đúng, ví dụ 'Cách xưng hô trong câu, vì AI hay dùng sai ngôi khi dịch tài liệu kỹ thuật', và sửa lời giải để không gọi việc mất đoạn là hình thức.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "nó mất phần cho phép trễ tới hết ngày 44 rõ ràng",
+      "loai": "dap-an",
+      "vi_sao": "Lý do lời giải đưa ra không đúng: 'phí trễ hạn áp dụng từ ngày 45' vẫn hàm ý trước ngày 45 không có phí, nên không 'mất phần cho phép trễ tới hết ngày 44'. Khác biệt thật nằm ở chiều ngược lại: gốc chỉ nói phí không áp dụng TRƯỚC ngày 45, không cam kết phí bắt đầu áp dụng từ ngày 45; bản dịch thêm một khẳng định mà gốc không có. Vì hai câu gần tương đương trong đọc thông thường, phương án nhiễu 'Giữ nguyên, vì ngày 30 và 45 đều đã khớp' trở nên bảo vệ được, và ví dụ không minh hoạ được 'mất chữ phủ định đảo nghĩa' như bài định dạy.",
+      "nguon": null,
+      "de_xuat": "Dùng một ví dụ mất phủ định đảo nghĩa thật, ví dụ gốc 'late fees will not apply before day 45' dịch thành 'phí trễ hạn áp dụng trước ngày 45'; hoặc giữ ví dụ và viết lại lời giải theo đúng khác biệt (bản dịch thêm cam kết phí áp dụng từ ngày 45).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ghi ngoặc mọi lần thì được nhưng làm tài liệu rối, nên chỉ ghi lần đầu nếu cần.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự thừa nhận phương án nhiễu 'Dịch tên sang tiếng Việt và ghi tên gốc trong ngoặc ở mọi lần xuất hiện' là 'thì được'. Câu hỏi 'Nên dặn AI thế nào?' không giới hạn, nên người chọn phương án đó bị chấm sai rồi được bảo cách mình chọn cũng được - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật ('Dịch nghĩa tên sản phẩm, vì đồng nghiệp đọc tiếng Việt dễ nhớ hơn') hoặc sửa lời giải để chỉ ra vì sao dịch tên kèm ngoặc vẫn sai (tên dịch không phải nhãn tra cứu, lần sau AI có thể dịch khác).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[3].detail",
+      "quote": "Mở một phiên mới, dán bản dịch tiếng Việt và nhờ dịch ngược về tiếng Anh. So với gốc: chỗ nào lệch nghĩa là chỗ cần xem lại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Dịch ngược được dạy như phép thử nghĩa mà không nêu giới hạn: nó bắt được mất phủ định và sai số, nhưng thường không bắt được lỗi thuật ngữ - chính lỗi feynman của bài cảnh báo ('lead time' dịch theo nghĩa thông thường vẫn dịch ngược về 'lead time') - và có thể 'sửa giùm' câu mơ hồ về đúng gốc. Ngoài ra phép so hai bản tiếng Anh đòi người học đọc được tiếng Anh, trong khi quiz[2] giới thiệu nó là cách cho người 'không đọc thạo tiếng Anh'. Bài cùng chủ đề ban-dich-nghe-tron-nhung-sai-nghia-mot-tu có callout 'Giới hạn của dịch ngược'.",
+      "nguon": null,
+      "de_xuat": "Làm giàu detail hoặc paragraph sections[3]: dịch ngược bắt được đổi nghĩa rõ (phủ định, số), không bắt được thuật ngữ sai; khi so, chỉ cần dò các từ then chốt (not, số, tên) chứ không cần đọc thạo cả câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].left.text",
+      "quote": "Con số và đơn vị (dấu phẩy, dấu chấm, kg hay lb). Chữ phủ định (not, never, unless, except). Tên riêng, tên sản phẩm, chức danh. Thuật ngữ ngành nghĩa khác từ thông dụng.",
+      "loai": "su-pham",
+      "vi_sao": "'Bốn thứ luôn soát' không gồm câu bị thêm hoặc bị bỏ, trong khi aiLab sections[6] của chính bài có lỗi 'Tránh để gần nguồn nhiệt' (AI tự thêm câu) - người học làm đúng checklist vẫn không bắt được lỗi đó. Cũng không có câu nào giải thích vì sao lỗi dịch hay rơi vào bốn chỗ này (vì mô hình làm mượt câu theo xác suất, phủ định và số là token nhỏ dễ rơi mà không làm câu vấp).",
+      "nguon": null,
+      "de_xuat": "Thêm 'câu bị thêm hoặc bị bỏ (đếm câu theo đoạn)' vào checklist, và một đoạn ngắn nói vì sao bốn chỗ này là nơi lỗi nằm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Chia tài liệu thành phần nhỏ và lập bảng thuật ngữ, tên riêng.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước chép lại flow sections[5] và diagram, rồi đứng ngay trước closing - hai khối liệt kê liền nhau không có đoạn nối. Bài chỉ có một heading; comparison và flow cũng đứng liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph về giới hạn của dịch ngược và khi nào phải chuyển người dịch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Bản dịch nào của 'Do not stack more than 3 layers' nguy hiểm nhất khi bị AI dịch sai?",
+      "loai": "quiz",
+      "vi_sao": "Câu chỉ kiểm việc nhận ra phủ định bị mất trên đúng câu đã được giải sẵn ở realWorldExample và aiLab; ba nhiễu đều là thay đổi vô hại hiển nhiên, nên câu hầu như không phân loại được người học.",
+      "nguon": null,
+      "de_xuat": "Dùng một câu gốc mới (ví dụ có 'unless' hoặc 'except') và nhiễu là lỗi thật khác như đổi đơn vị lb sang kg mà không đổi số.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.good.text",
+      "quote": "Bản dịch ngược cho thấy một chỗ 'không xếp quá 3 lớp' quay về 'có thể xếp chồng'.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu trích dẫn như thể 'không xếp quá 3 lớp' là bản dịch, trong khi bản dịch lỗi đã mất chữ 'không'; thứ bị lệch là bản dịch ngược tiếng Anh so với gốc 'Do not stack'. Người đọc khó hình dung phép so.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Bản dịch ngược ra \"You can stack more than 3 layers\", ngược với gốc \"Do not stack...\"'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã. Đã kiểm phép tính spotError segments[3]: 8/18 = 44%, tức ngắn đi 55,6% - 'ngắn đi hơn một nửa' đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối spotError với bốn kiểu lỗi (mất phủ định, rơi chữ số, câu bị thêm, câu đúng) là bài tập sát việc thật và dạy đúng kỹ năng soát.",
+  "giong_van": "Câu ngắn, tự nhiên, phép so sánh phiên dịch viên mới vào ngành rõ, nhưng bài chỉ có một heading và cùng quy trình lặp ở flow, diagram, list, summary, keyTakeaways."
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "nguoi-tieu-thu-cham-va-ton-dong",
+  "id": 186,
+  "unit": "L013-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Tạm dừng nhà sản xuất để hàng đợi có thời gian xử lý hết phần đang tồn đọng",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng, và theo chính mô hình trong chart của bài còn nhanh hơn đáp án: với giá trị mặc định (vào 150, mỗi người 40, 3 người), thêm một người tiêu thụ chỉ rút 10 tin/phút, còn dừng nhà sản xuất rút 120 tin/phút. Lời giải tự nhận 'cũng dùng được' rồi loại nó vì lý do khác tiêu chí 'nhanh nhất'. Ngoài ra câu hỏi không chẩn đoán nguyên nhân, trong khi thân bài dạy rằng thêm người tiêu thụ là sai khi người tiêu thụ chậm đi.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Nhà sản xuất tăng do chiến dịch, phía dưới còn dư sức. Cách nào giảm tồn đọng mà không ngừng phục vụ?' hoặc thay nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì mỗi loại công việc cần cấu hình thời gian chờ xác nhận khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: thời gian chờ xác nhận thường đặt theo hàng đợi (SQS visibility timeout mặc định là thuộc tính của queue), nên việc dài và việc ngắn chung một hàng đợi buộc phải chọn một giá trị sai cho một bên. options[2] (theo dõi khối lượng từng loại) cũng là lợi ích thật. Câu hỏi 'Vì sao nên' không giới hạn 'quan trọng nhất'.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'Lý do chính...' kèm tình huống thư kẹt chặn thanh toán, hoặc thay hai nhiễu bằng hiểu lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "TÁCH hàng đợi theo loại công việc",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm bị hỏi trong quiz[3] và keyTakeaways chỉ xuất hiện ở closing (và application), không có trong thân bài trước đó; người học gặp nó lần đầu ở câu kết.",
+      "nguon": null,
+      "de_xuat": "Đưa ý tách hàng đợi vào một paragraph trong thân bài (sau comparison) kèm cơ chế chặn nhau, để closing chỉ nhắc lại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì dung lượng lưu trữ của hàng đợi đó có giới hạn nên chắc chắn sẽ đầy sau một thời gian",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: với chênh lệch kéo dài, hàng đợi có giới hạn sẽ đầy, và options[2] (tin hết hạn lưu bị xoá) cũng xảy ra thật ở SQS/Kafka. Chúng là hệ quả chứ không phải nguyên nhân, nhưng người hiểu bài có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu lầm thật, ví dụ 'Vì hàng đợi làm chậm người tiêu thụ khi tồn đọng lớn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "gần đúng và nó chính là tốc độ tăng nói theo cách khác",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận nhiễu options[3] là một nửa của đáp án (tốc độ tăng); phương án gần đúng làm câu hỏi thành đoán chữ.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một tiêu chí sai thật, ví dụ 'theo số người tiêu thụ đang chạy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "hàng đợi chỉ dời thời điểm vấn đề lộ ra",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không cho phép tính thời gian rút cạn (tồn đọng chia cho chênh lệch tốc độ xử lý trừ tốc độ vào) hay quan hệ tồn đọng - thời gian chờ, nên câu 'ba mươi giây với ba giờ' ở quiz[0] không được dạy trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph có phép tính: 10.000 tin, xử lý 120/phút, vào 150/phút thì không bao giờ cạn; vào 100/phút thì cạn sau 500 phút.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Tồn đọng là chỉ số sức khoẻ quan trọng nhất của một hệ thống bất đồng bộ",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn ở lead và summary.keyIdea; realWorldExample lặp sections[3]; explanation câu mở đầu lặp callout sections[2].",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "nó không đổi ý nghĩa khi tốc độ xử lý thay đổi",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu giới hạn của chỉ số: một tin hỏng được giao lại nhiều lần ở đầu hàng đợi (hoặc tin hẹn giờ) đẩy tuổi tin cũ nhất lên dù luồng chính vẫn chạy, nên chỉ số này cũng cần đọc cùng tốc độ vào/ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối sang bài hàng đợi thư chết: tin hỏng làm tuổi cũ nhất tăng giả.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Tuổi của tin nhắn cũ nhất",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample không có hệ thống thật nào; chỉ số này có thật trong sản phẩm (ApproximateAgeOfOldestMessage của SQS, consumer lag của Kafka).",
+      "nguon": null,
+      "de_xuat": "Nêu một chỉ số thật và cách đặt cảnh báo trên nó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3 ở mọi đầu mút tham số: không NaN/Infinity; mặc định tăng 200 -> 2000 sau 60 phút, thêm một người thì về 0 ở phút 20."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ap-luc-nguoc",
+      "noi_dung": "Bài 154 dạy giảm tải/từ chối ở phía vào là phản ứng đúng khi quá tải; quiz[2] bài này coi dừng nhà sản xuất là phương án sai cho câu 'nhanh nhất'."
+    }
+  ],
+  "diem_manh": "Scenario có số liệu nhất quán (100 ms lên hai giây, gấp hai mươi lần, tuổi tin mười một phút) dạy đúng cách phân biệt nhà sản xuất tăng với người tiêu thụ chậm đi.",
+  "giong_van": "Heading là mệnh đề, câu ngắn và rõ; một số câu lặp nguyên văn giữa whyItMatters, lead và summary."
+}

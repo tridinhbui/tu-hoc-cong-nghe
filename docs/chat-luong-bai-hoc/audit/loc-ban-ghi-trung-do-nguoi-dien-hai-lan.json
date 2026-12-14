@@ -1,0 +1,127 @@
+{
+  "slug": "loc-ban-ghi-trung-do-nguoi-dien-hai-lan",
+  "id": 2443,
+  "unit": "L126-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "Bạn chốt 42 suất (43 trừ một cặp trùng)",
+      "loai": "dap-an",
+      "vi_sao": "Kết thúc 'good' của tình huống chốt 42 suất, trong khi tiêu đề tình huống là '43 dòng cho 40 suất ăn', nút s1 nói đã thấy 'ít nhất hai email lặp', còn whyItMatters/realWorldExample đều ra 40 người. Người chọn đúng được khen vì đặt 42 suất - đúng kiểu đặt dư mà nhánh bad_over vừa chê.",
+      "nguon": null,
+      "de_xuat": "Cho nút s2 nêu đủ ba cặp cùng email (cộng hai 'Trần Minh' khác email) và kết thúc good chốt 40 suất = 43 - 3, khớp tiêu đề; hoặc đổi tiêu đề và s1 cho khớp một cặp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Đánh dấu các dòng có giá trị ở cột này xuất hiện từ hai lần trở lên.",
+      "loai": "su-pham",
+      "vi_sao": "Bước cốt lõi của bài (tìm dòng lặp trong bảng tính) chỉ được nêu, không nói làm bằng gì: không có COUNTIF, tô màu giá trị trùng, hay sắp xếp theo email. Người học đọc xong vẫn không biết thao tác nào trong bảng tính để đánh dấu được 43 dòng.",
+      "nguon": null,
+      "de_xuat": "Trong paragraph sections[3] hoặc detail bước này, nêu một cách cụ thể: sắp xếp theo cột Email rồi nhìn cặp liền nhau, hoặc cột phụ =COUNTIF(B:B;B2)>1, hoặc định dạng có điều kiện 'giá trị trùng lặp'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].task",
+      "quote": "gõ email hơi khác: thừa khoảng trắng, hoa thường lẫn lộn",
+      "loai": "su-pham",
+      "vi_sao": "Ý quan trọng nhất về chìa khoá trùng - email phải được chuẩn hoá (khoảng trắng, chữ hoa) trước khi so - chỉ xuất hiện trong bài tập nằm ở mục gập 'Học sâu hơn'. Thân bài nói 'Email tốt hơn' mà không cảnh báo rằng 'An@x.com ' và 'an@x.com' với công cụ là hai giá trị khác nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3]: trước khi so, xoá khoảng trắng và đưa về chữ thường (TRIM/LOWER), vì công cụ so từng ký tự.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Hãy làm đúng việc đó trong SQL",
+      "loai": "su-pham",
+      "vi_sao": "Khối sim yêu cầu viết truy vấn gom theo email và lọc nhóm xuất hiện từ hai lần (GROUP BY/HAVING, loại ô trống) trong một bài 'Dễ' về bảng tính không dạy một dòng SQL nào; tiền đề chưa dạy xuất hiện.",
+      "nguon": null,
+      "de_xuat": "Ghi trong task một gợi ý cú pháp tối thiểu (GROUP BY email HAVING COUNT(*) >= 2, WHERE email IS NOT NULL AND email <> '') hoặc trỏ tới bài SQL trước đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Làm bản sao của bảng, đặt tên có chữ 'đã lọc'.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một quy trình bốn bước (bản sao - chìa khoá - giữ một dòng ghi lý do - đếm lại) lặp ở diagram, flow sections[4], list sections[9], summary.formula, keyTakeaways và closing; list lặp gần nguyên flow mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc thay list sections[9] bằng một paragraph về trường hợp khó (email gia đình dùng chung, người gửi lại hôm sau), để mỗi trường thêm một ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Cột nào phù hợp nhất để nhận ra một người điền biểu mẫu hai lần?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise JavaScript nhưng không câu quiz nào đọc mã hay dự đoán kết quả lọc (vd. dòng nào bị giữ khi email khác hoa thường), nên kỹ năng chuẩn hoá chìa khoá không được kiểm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: cho 4 dòng có email khác hoa thường/khoảng trắng, hỏi còn bao nhiêu người sau khi chuẩn hoá, nhiễu là số khi so chuỗi thô.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Trùng nghĩa là gì, và không phải là gì",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có hai heading, heading thứ hai 'Thử tay: lọc dòng trùng theo email' là nhãn; phần lớn thân bài là chuỗi khối flow - aiLab - comparison - callout - scenario - list không có đoạn nối, nên heading không tạo thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison (vd. 'Xoá lặng lẽ mới là rủi ro, không phải dòng trùng') và trước callout ('Trùng một phần thì không đoán').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Họ tên, vì không ai trùng tên",
+      "loai": "quiz",
+      "vi_sao": "Phương án 29 ký tự giữa ba phương án 46-55 ký tự, và lý do 'không ai trùng tên' gần như phi lý nên bị loại ngay (luật 4, 6).",
+      "nguon": null,
+      "de_xuat": "Viết thành sai lầm thật: 'Họ tên, vì cùng một người thì luôn gõ tên giống hệt nhau ở hai lần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "node: in 6 dòng thô và 'da bo: 0' - trượt như dự kiến"
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: khớp expectedOutput; sửa chỉ trim hoặc chỉ toLowerCase vẫn trượt, và phải in email đã chuẩn hoá"
+    },
+    {
+      "where": "sections[10] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "mission 'duplicate-emails' có trong lib/tools/mission-ids.json"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập JavaScript buộc chuẩn hoá email thật sự (trim lẫn chữ thường) và tình huống trùng tên 'Trần Minh' dạy đúng sai lầm người học hay mắc.",
+  "giong_van": "Câu ngắn, ví dụ gần gũi (suất ăn, cô Thu), nhưng heading ít và quy trình bốn bước bị nhắc lại ở năm sáu trường."
+}

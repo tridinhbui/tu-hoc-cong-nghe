@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "mini-du-an-bang-gia-von-mot-mon",
+    "where": "summary.formula",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chính bài định nghĩa hao hụt theo hàng mua vào (quiz[1].explanation: mua 1 kg chỉ dùng được 0,9 kg). Với định nghĩa đó, muốn có 150g dùng được phải mua 150 ÷ 0,9 = 166,7g, nên hệ số đúng là 1 ÷ (1 − hao hụt), không phải (1 + hao hụt). Công thức sai này lặp ở summary.formula, keyTakeaways, phản hồi aiLab, và dòng 'Gà ... × 1,1 = 14.850đ' mà spotError coi là dòng đúng. Cách đọc duy nhất cứu được công thức là coi hao hụt là % tính trên phần dùng được, nhưng bài không nói vậy và ví dụ của chính bài nói ngược lại. Lỗi có thật, nhưng hạ xuống Medium: ở mức 10% chỉ lệch 150đ/phần (1%), không đổi kết luận nào trong bài, và (1 + hao hụt) là phép xấp xỉ phổ biến ngoài thực tế. Sai số lớn dần khi hao hụt tăng.",
+    "bang_chung": "python3: 150/0.9*90 = 15000.0; 150*1.1*90 = 14850.0; 1/0.8 = 1.25 so với 1,2. Không lấy được nguồn ngoài: lượt tìm web đã hết hạn mức."
+  },
+  {
+    "slug": "mini-du-an-bang-gia-von-mot-mon",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đã đọc toàn bộ sections (lead, feynman, paragraph, chart, aiLab prompt, comparison, callout, aiLab spotError, list, closing): không có câu nào về dữ liệu nhạy cảm hay công cụ được duyệt. Chuỗi duy nhất khớp là 'số thật', và nó nằm trong 'Bảng từng dòng từ số thật', không nói về riêng tư. Ý này chỉ có ở application.secondary. Câu 'chưa được công ty duyệt' cũng lạc giọng với một quán nhỏ, trong khi lời giải lại bảo đi hỏi chủ quán. Hạ xuống Low: đây là câu mẫu dùng chung, cùng cụm từ có trong 25 bài, nên track nhiều khả năng đã dạy ý này ở chỗ khác. Đáp án đúng suy ra được bằng lẽ thường, và lời giải dạy lại ngay sau khi trả lời. Không có đáp án nào bị chấm sai.",
+    "bang_chung": "grep -l 'chưa được công ty duyệt' lib/lessons-data/*.json | wc -l → 25; dò trong sections các từ ['nhạy cảm','duyệt','bảo mật','dữ liệu','riêng tư'] → không khớp từ nào, chỉ khớp 'số thật'."
+  }
+]

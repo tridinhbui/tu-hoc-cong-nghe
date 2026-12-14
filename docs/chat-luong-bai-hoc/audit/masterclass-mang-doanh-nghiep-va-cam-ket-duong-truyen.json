@@ -1,0 +1,124 @@
+{
+ "slug": "masterclass-mang-doanh-nghiep-va-cam-ket-duong-truyen",
+ "id": 802,
+ "unit": "L038-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 1,
+  "T6": 3
+ },
+ "total": 61.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[0].explanation",
+   "quote": "Ba lựa chọn kia đều là nguyên nhân chung có thật và đều hiếm hơn nhiều.",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi 'Vì sao hai nhà cung cấp khác nhau không đảm bảo hai đường độc lập?' không giới hạn ('phổ biến nhất'), mà lời giải tự nhận ba nhiễu đều là nguyên nhân chung có thật - người học chọn 'cùng điểm trung chuyển' hay 'cùng hãng thiết bị' đã trả lời đúng câu hỏi như nó được viết.",
+   "nguon": null,
+   "de_xuat": "Đổi câu hỏi thành 'Nguyên nhân phổ biến nhất...' hoặc thay ba nhiễu bằng những lý do sai thật.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].explanation",
+   "quote": "Ba lựa chọn kia đều là trở ngại thật khi đi đòi bồi thường.",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi 'Vì sao mức bồi thường không phải thứ để dựa vào?' không giới hạn, lời giải tự nhận ba nhiễu (tín dụng thay tiền mặt, thủ tục phức tạp, phải chứng minh) đều đúng - chúng đều là lý do không dựa vào bồi thường được.",
+   "nguon": null,
+   "de_xuat": "Giới hạn câu hỏi ('Lý do gốc...') hoặc thay nhiễu bằng những hiểu lầm thật (vd. 'vì bồi thường được tính theo doanh thu mất nên luôn đủ').",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[0]",
+   "quote": "Đối chiếu băng thông thực tế của nó với mức cam kết trong hợp đồng",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi 'Điều gì nên kiểm định kỳ với đường truyền dự phòng?' không giới hạn; đối chiếu băng thông thực tế và theo dõi trạng thái đều là việc nên làm định kỳ. Lời giải chỉ nói chúng chưa đủ, không nói chúng sai.",
+   "nguon": null,
+   "de_xuat": "Hỏi 'Cách kiểm nào duy nhất cho biết đường dự phòng gánh được tải?'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[1]",
+   "quote": "Hai đường dùng chung một thiết bị định tuyến ở phía trong hệ thống",
+   "loai": "quiz",
+   "vi_sao": "Chung bộ định tuyến là nguyên nhân chung có thật (chính flow sections[8].steps[2] dạy là điểm hỏng) và còn dễ kiểm hơn điểm vào toà nhà vì nó nằm trên sơ đồ logic; lời giải không giải thích vì sao nó không phải đáp án.",
+   "nguon": null,
+   "de_xuat": "Thêm vào explanation lý do: chung bộ định tuyến hiện trên sơ đồ nên thường được kiểm, còn điểm vào toà nhà thì không.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].steps[4].detail",
+   "quote": "Rút một đường trong giờ thấp điểm và xem hệ thống có chuyển sang đường còn lại không, mất bao lâu.",
+   "loai": "ky-thuat",
+   "vi_sao": "Thử ở giờ thấp điểm chỉ chứng minh chuyển mạch hoạt động, không chứng minh đường dự phòng 'gánh được' tải đỉnh - điều mà quiz[4] và closing nhấn mạnh. Hai chỗ dạy hai tiêu chí khác nhau.",
+   "nguon": null,
+   "de_xuat": "Nói rõ: thử ở giờ thấp điểm để kiểm chuyển mạch an toàn, rồi kiểm dung lượng bằng cách so tải đỉnh với băng thông của đường dự phòng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].text",
+   "quote": "Đọc một cam kết dịch vụ",
+   "loai": "bien-tap",
+   "vi_sao": "Bài dùng 'cam kết mức độ dịch vụ'/'cam kết dịch vụ' mà không lần nào ghi thuật ngữ gốc SLA (chỉ có id nút 'sla'); 'điểm hỏng chung' cũng không kèm 'single point of failure'. Người học không tra được thuật ngữ trong tài liệu nhà cung cấp.",
+   "nguon": null,
+   "de_xuat": "Ghi 'cam kết mức độ dịch vụ (SLA)' ở lần đầu, và 'điểm hỏng đơn lẻ (single point of failure)'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[0].text",
+   "quote": "Phần lớn kế hoạch dự phòng đường truyền được lập trên sơ đồ logic",
+   "loai": "bien-tap",
+   "vi_sao": "lead trùng nguyên văn whyItMatters và gần trùng summary.keyIdea; explanation câu mở đầu ≈ callout sections[2]; realWorldExample ≈ sections[3]; quiz[3].explanation ≈ sections[6]. Bài ngắn nên phần lặp chiếm tỷ lệ lớn.",
+   "nguon": null,
+   "de_xuat": "Viết lại lead thêm góc nhìn mới (vd. một sự cố đào đường cụ thể); dùng realWorldExample cho một trường hợp khác với thân bài.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.explanation",
+   "quote": "Lựa chọn thứ tư là một phần của câu hỏi này và nó hẹp hơn.",
+   "loai": "quiz",
+   "vi_sao": "Gọi phương án theo vị trí (practicePrompt không bị đảo nên vẫn đúng, nhưng dễ vỡ); và lời giải không nói gì về hai nhiễu còn lại.",
+   "nguon": null,
+   "de_xuat": "Trích nội dung phương án thay vì 'lựa chọn thứ tư'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "openingOptions[2]",
+   "quote": "để có thể chịu đã được hai sự cố cùng lúc",
+   "loai": "bien-tap",
+   "vi_sao": "Câu gãy ('chịu đã được').",
+   "nguon": null,
+   "de_xuat": "Sửa thành 'để chịu được hai sự cố cùng lúc'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "Đo ở biên mạng nhà cung cấp thì gián đoạn ở đoạn cuối tới bạn không tính - mà đoạn cuối là đoạn hay hỏng nhất. — cần nguồn cho khẳng định đoạn cuối (last mile) là đoạn hỏng nhiều nhất."
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Cơ chế nguyên nhân chung ở tầng vật lý (thuê lại cáp, chung điểm vào toà nhà) được nêu cụ thể và flow năm bước cho ra một quy trình kiểm làm được ngay.",
+ "giong_van": "Giọng như người có kinh nghiệm nói với đồng nghiệp, câu gọn; nhưng hai heading cho một bài, thiếu thuật ngữ gốc SLA và nhiều câu chép lại giữa các trường."
+}

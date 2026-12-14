@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tong-ket-he-thong-nhan-tin-mot-trang",
+    "where": "sections[5].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài 17 của chặng (gio-yen-tinh-khong-nhan-tin-ban-dem) định nghĩa giờ yên tĩnh là lúc tin KHÔNG được gửi; câu 'Tin gửi khách chỉ đi trong giờ yên tĩnh đã đặt' theo nghĩa đen nói điều ngược lại. Lỗi có thật. Hạ xuống Medium vì: nhãn của chính bước đó là 'Đi trong khung giờ' (đúng), bài 17 tự dùng 'giờ yên tĩnh' lỏng như tên của cả quy tắc (công thức 'Khung giờ + giờ của khách + danh sách ngoại lệ = giờ yên tĩnh'), và đây là văn bản flow chứ không phải đáp án được chấm. Phần buộc diagram[2] 'Chạy theo khung giờ yên tĩnh' chỉ mơ hồ, không sai: 'chạy theo' một quy tắc giờ yên tĩnh là cách đọc hợp lệ.",
+    "bang_chung": "gio-yen-tinh-khong-nhan-tin-ban-dem.json: title 'Giờ yên tĩnh: khi nào tin nhắn không được gửi đi'; quiz: khung được gửi 8-21 giờ, tin 23 giờ xếp hàng tới 8 giờ sáng. tong-ket...json sections[5].steps[3]: label 'Đi trong khung giờ', detail 'Tin gửi khách chỉ đi trong giờ yên tĩnh đã đặt.'"
+  },
+  {
+    "slug": "tong-ket-he-thong-nhan-tin-mot-trang",
+    "where": "sections[8].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trang mẫu 'đạt' ghi '4. Giờ yên tĩnh: 8-21 giờ' — đặt khung GỬI dưới nhãn giờ yên tĩnh mà không chữ 'khung gửi'. Đọc đúng nghĩa từ (như bài 17 định nghĩa) thì hiểu 8-21 là lúc không gửi: ngược hẳn. Chính bài 17 dạy tài liệu quy tắc phải ghi rõ 'khung giờ gửi' để người khác áp dụng được, và kịch bản sections[9] của bài này là bàn giao cho người mới, nên mẫu mơ hồ là lỗi đúng chỗ bài muốn tránh. Tuy vậy 'tự mâu thuẫn' với sections[6] là thổi phồng: sections[6] ghi 'tự gửi trong 8-21 giờ' không dùng nhãn giờ yên tĩnh, nên cùng con số 8-21 nhất quán; vấn đề là nhãn mơ hồ chứ không phải hai con số trái nhau. Mục 4 lại là tiêu đề mục theo option 'shape' (bốn mục: ..., giờ yên tĩnh), nên có thể đọc là 'mục Giờ yên tĩnh: [khung] 8-21 giờ'. Nội dung không chấm điểm.",
+    "bang_chung": "sections[8].parts[1].options[0]: 'Chia bốn mục: tự xử lý, người duyệt (ghi ai), nhắc lịch, giờ yên tĩnh.'; sections[6].left.text: 'Xác nhận đơn: tự gửi trong 8-21 giờ.'; bài 17 quiz: 'Khung giờ gửi, loại tin ngoại lệ và giờ hoãn tới' là thứ cần ghi."
+  }
+]

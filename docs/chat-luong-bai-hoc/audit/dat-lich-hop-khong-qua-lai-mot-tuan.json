@@ -1,0 +1,124 @@
+{
+  "slug": "dat-lich-hop-khong-qua-lai-mot-tuan",
+  "id": 2490,
+  "unit": "L131-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Họp lúc 15 giờ theo giờ Hà Nội với đối tác ở múi giờ khác",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (mọi khối trong sections) không có một chữ nào về múi giờ; khái niệm chỉ xuất hiện ở keyTakeaways[4] và chính câu quiz này. Người học bị chấm về một kỹ năng bài chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[8].text (callout, nằm sau aiLab nên không dịch chỉ số) hoặc sections[6].steps[3].detail bằng một câu: họp với người ở múi giờ khác thì tự quy đổi bằng công cụ giờ thế giới và ghi cả hai giờ trong thư.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Khi đó AI vẫn chỉ thấy lịch của bạn và những ai đã chia sẻ lịch, không phải của mọi người.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong Microsoft 365 và Google Workspace, giờ rảnh/bận của đồng nghiệp cùng tổ chức thường hiển thị mặc định, và công cụ lịch có sẵn chức năng tìm giờ chung (Scheduling Assistant trong Outlook, Find a time trong Google Calendar) tính giao các khoảng một cách tất định. Bài dạy gõ tay giờ rảnh vào chat như cách chính mà không nhắc lựa chọn này, nên người học trong công ty dùng các bộ ấy dễ chọn cách kém tin cậy hơn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout: nếu cả nhóm dùng chung lịch công ty, thử chức năng tìm giờ chung của lịch trước; cách gõ danh sách dành cho khi lịch không chung hoặc có người ngoài công ty.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bạn trở thành người ghép thủ công.",
+      "loai": "su-pham",
+      "vi_sao": "Bài giao việc tìm giao cho AI và yêu cầu người học kiểm lại, nhưng không dạy cách kiểm: giao của các khoảng là từ giờ bắt đầu muộn nhất tới giờ kết thúc sớm nhất, và phải dài ít nhất bằng thời lượng họp. quiz[1] hỏi đúng phép tính này. Cơ chế chỉ được nêu (\"AI tìm giao của các khoảng giờ\"), không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text thêm một đoạn mở bằng cụm in đậm, ví dụ \"**Cách kiểm một khung giờ.**\" với quy tắc bắt đầu muộn nhất / kết thúc sớm nhất và một ví dụ ba người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Thu thập trước: hỏi từng người một lần, gõ gọn vào một danh sách.",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[4]) và comparison (sections[5]) là hai khối liệt kê đứng liền nhau không có đoạn nối; list bốn bước lại lặp gần nguyên flow năm bước ở sections[6] và diagram.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 sections[4] thành paragraph mang cơ chế (cách kiểm giao các khoảng), để flow giữ vai trò quy trình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao thư qua lại mười lượt",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần cách làm, kiểm, ngoại lệ khi AI nối vào lịch không có heading nào, nên đọc riêng heading không ra dàn ý lập luận. Trực giác chính nằm trong feynman (sections[1]) vốn bị đưa vào mục gập \"Học sâu hơn\".",
+      "nguon": null,
+      "de_xuat": "Đổi heading hiện có thành mệnh đề dẫn lập luận và chuyển một ý trực giác ngắn vào lead hoặc paragraph đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Từ 10 giờ đến 10 giờ 45",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 23 ký tự trong khi ba nhiễu dài 46-52 ký tự, đều mang mệnh đề \"vì...\"; đáp án là phương án ngắn duy nhất, lệch xa dải ±20% (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết các nhiễu gọn lại quanh 25-35 ký tự hoặc thêm vào đáp án khung giờ chứ không thêm lời giải, ví dụ \"Từ 10 giờ đến 10 giờ 45, trong khoảng 10-11 giờ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "AI giỏi ghép và soạn, nhưng giờ rảnh là dữ liệu của bạn, không phải của nó.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý xuất hiện ở feynman.oneLiner (\"danh sách giờ rảnh là của bạn\"), keyTakeaways[0], quiz[0] và practicePrompt.explanation (\"Dữ liệu của bạn là nguồn sự thật\"); diagram, flow và summary.formula cũng là cùng một chuỗi bốn bước.",
+      "nguon": null,
+      "de_xuat": "Viết lại summary.keyIdea hoặc closing để thêm góc nhìn mới, ví dụ vì sao đưa sẵn lựa chọn rút vòng thư (người nhận chỉ cần một câu trả lời).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Từ 9 giờ đến 10 giờ, vì hai người đầu đã rảnh lúc đó",
+      "loai": "quiz",
+      "vi_sao": "Lý do ghi trong nhiễu tự sai ngay theo dữ kiện (B chỉ rảnh từ 10 giờ, nên lúc 9 giờ chỉ có A rảnh), nên đây không phải sai lầm người học thật sự mắc mà là một mệnh đề đọc vào là loại được.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu theo sai lầm thật, ví dụ \"Từ 10 giờ 30 đến 11 giờ 15, vì B rảnh tới 12 giờ\" (quên rằng A và C hết rảnh lúc 11 giờ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7].task",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính giao bằng python3: thứ Ba 10-11, thứ Tư 14-15, thứ Năm 9-10, khớp responses[0] và lời bình trong responses[1]."
+    },
+    {
+      "where": "quiz[1].question",
+      "ket_qua": "khop",
+      "ghi_chu": "Giao của 9-11, 10-12, 10-11 là 10-11; đáp án 10:00-10:45 đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Một số công cụ có thể nối vào lịch của bạn và đọc giờ rảnh bận. Khi đó AI vẫn chỉ thấy lịch của bạn và những ai đã chia sẻ lịch, không phải của mọi người. — Copilot trong Outlook và Gemini trong Google Calendar (2026-11) có đọc được giờ rảnh/bận của đồng nghiệp cùng tổ chức theo mặc định và tự tìm giờ chung không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab dùng dữ liệu giờ rảnh cụ thể của ba người, phản hồi từng mức prompt cho thấy đúng kiểu lỗi (giờ ngoài khoảng rảnh, \"đã đặt phòng\" bịa), và phép giao đều tính đúng.",
+  "giong_van": "Câu ngắn, ví dụ đời thường gần gũi; nhưng tiêu đề \"Hẹn họp khỏi email qua lại mười lượt\" hơi gượng, đoạn \"Hai thuật ngữ bạn cần\" định nghĩa từ hiển nhiên, và closing chỉ nối bài sau bằng câu \"Bài sau:\"."
+}

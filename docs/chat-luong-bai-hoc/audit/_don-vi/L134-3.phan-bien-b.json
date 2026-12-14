@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "them-phan-gioi-thieu-va-dich-vu",
+    "where": "quiz[3].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cụm 'thay vì đọc dò cả đoạn' trái với chính bài. Flow sections[5] bước 'So hai bản' dặn đọc cả bản gốc và bản mới. Feynman sections[1] ghi 'So bản gốc và bản mới'. Ở scenario sections[8], người học hoàn lại năm 2015, 'rồi đọc lại đoạn một lần', và nhờ đọc lại mới thấy 'sửa quần áo' bị đổi thành 'sửa chữa trang phục'. Danh sách tự báo của AI cũng sót thật: phản hồi 'tốt' của aiLab chỉ kê dấu cho 'tiệm may Hương' và 'áo dài', nhưng bản sửa còn thêm dấu cho nhận, và, sửa quần áo, từ năm, Chị, làm, mọi, món, đều. Bài 2526 cũng nói hỏi lại AI không phải là kiểm chứng. Tôi hạ mức xuống Medium vì ba lý do: không ai bị chấm sai (ba phương án nhiễu đều sai rõ), lời giải thích đã gọi danh sách là 'điểm bắt đầu kiểm', và lỗi nằm ở cách diễn đạt của đáp án chứ không phải ở khoá. Nên sửa chữ của đáp án, ví dụ 'Bạn có sẵn từng chỗ để soát trước, rồi mới đọc lại cả đoạn', và giữ khoá index 2.",
+    "bang_chung": "So bản sửa trong aiLab sections[6].responses[0] với bản gốc: có 11 từ được thêm dấu, danh sách chỉ kê 2 cụm. Scenario sections[8].s1: 'Hoàn lại năm 2015 theo bản gốc rồi đọc lại đoạn một lần'. Scenario s2: 'Bạn thấy AI còn đổi \"sửa quần áo\" thành \"sửa chữa trang phục\"'. Bài 2526 (dung-tung-phan-mot-khong-dung-ca-trang), lời giải thích quiz: 'Hỏi lại AI không phải kiểm chứng vì nó có thể xác nhận cả chỗ bịa.'"
+  },
+  {
+    "slug": "them-phan-gioi-thieu-va-dich-vu",
+    "where": "quiz[2].explanation (câu cuối)",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu 'AI không tự đi kiểm tra tiệm của bạn trên mạng' nói tuyệt đối, và tài liệu chính thức cho thấy điều đó sai: ChatGPT có thể tự tra web, và Claude cũng vậy khi đã bật web search. Tuy vậy, khoá index 1 vẫn đúng, và lý do loại phương án 'đã kiểm tra trên mạng nên chắc đúng' vẫn đứng: cụm 'nhiều năm kinh nghiệm' không đến từ chữ của người học. Lỗi nằm ở một mệnh đề phụ trong lời giải thích, không làm ai bị chấm sai. Nó chỉ gieo một hiểu lầm nhỏ về công cụ, nên tôi đánh Low chứ không phải High. Chỉ cần sửa câu, ví dụ: 'Kể cả khi công cụ có tự tra mạng, cụm này không đến từ chữ của bạn và chưa ai kiểm nó đúng với tiệm.' Gemini chưa được tra.",
+    "bang_chung": "https://help.openai.com/en/articles/9237897-chatgpt-search : 'ChatGPT may search the web automatically when your question would benefit from current information.' https://claude.com/blog/web-search : 'When applicable, Claude will search the web to inform its response.'"
+  }
+]

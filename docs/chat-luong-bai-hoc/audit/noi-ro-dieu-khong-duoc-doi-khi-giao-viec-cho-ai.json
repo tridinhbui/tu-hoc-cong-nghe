@@ -1,0 +1,121 @@
+{
+  "slug": "noi-ro-dieu-khong-duoc-doi-khi-giao-viec-cho-ai",
+  "id": 2742,
+  "unit": "L156-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Danh sách chính xác các dòng hay chỗ đã đổi so với bản cũ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài dùng danh sách AI tự kể làm phép kiểm phạm vi (diagram, flow, keyTakeaways[2], aiLab spotError, scenario) mà không nói danh sách đó có thể thiếu. Bài 2 của chặng dạy không tin lời \"ổn rồi\" chưa kiểm, và kịch bản bad_skip của chính bài là thay đổi \"không ai báo\" - thứ mà một danh sách tự kể không bắt được. Bài 8 (doc-git-diff-ai-doi-gi-o-tep-nao) mới nói \"danh sách đó vẫn là lời AI tự kể\".",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: danh sách là lời AI tự kể, nên đối chiếu thêm bằng mắt trên trang và bằng git diff ở bài 8 của chặng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Bản AI trả về làm đúng một nửa: nó sửa luôn tongTien (làm tròn xuống nghìn) và đặt sai mốc 100000.",
+      "loai": "bien-tap",
+      "vi_sao": "Mốc 100000 đúng; lỗi là dấu so sánh > thay vì >=. \"đặt sai mốc 100000\" (EN: \"set the wrong threshold of 100000\") đọc như con số phải khác. Đề bài cũng nêu sẵn cả hai lỗi, nên phần \"đối chiếu\" gần như không còn việc.",
+      "nguon": null,
+      "de_xuat": "\"... và so mốc 100000 bằng dấu sai, nên đơn đúng 100000 không được giảm\"; cân nhắc chỉ nói \"có hai chỗ lệch phạm vi/yêu cầu\" để người học tự tìm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Câu dặn có ba phần",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất và là nhãn; sau nó là list → flow → comparison nói cùng ba phần ba lần mà không có paragraph nối. Vì sao AI sửa lan (nó tối ưu theo cách hiểu của nó khi không có ranh giới) chỉ nằm trong một callout một câu và khối feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Thay list hoặc flow bằng paragraph giải thích cơ chế sửa lan, thêm heading dạng mệnh đề (\"Không có ranh giới thì cả tệp là phạm vi\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Chỉ sửa chỗ này, giữ nguyên chỗ kia, liệt kê điều đã đổi.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.formula \"Chỉ sửa [chỗ A]; giữ nguyên [chỗ B, C]; liệt kê mọi dòng đã đổi.\" và comparison.right; whyItMatters, feynman và callout cùng nói ý \"AI thấy chưa tối ưu nên sửa\".",
+      "nguon": null,
+      "de_xuat": "Closing thêm góc nhìn, ví dụ ranh giới càng hẹp thì bước nghiệm thu càng nhanh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Tên của chính bạn, vì AI sẽ đổi nó theo ý nó",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, bị loại ngay; cùng loại với quiz[1].options[0] \"Vì nó được lập trình để luôn phá phần đang chạy tốt của dự án\". Quiz không có câu đọc mã dù exercise có mã đáng hỏi (dấu > và >=).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật (vd. \"Chỉ phần giao diện, vì mã xử lý thì AI không tự đổi\"); thêm câu hỏi: apGiamGia(100000, \"GIAM10\") trả về gì với bản của AI.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Ranh giới của bạn là thứ duy nhất nói cho nó biết \"tốt hơn\" dừng ở đâu.",
+      "loai": "bien-tap",
+      "vi_sao": "\"thứ duy nhất\" nói quá; bài tập ngay trong bài dùng các phép kiểm chạy được để chốt hành vi cũ - cũng là một ranh giới.",
+      "nguon": null,
+      "de_xuat": "\"Ranh giới bạn nói ra là thứ chính nói cho nó biết...\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:practicePrompt.explanation",
+      "quote": "The first request names what to fix, what to keep and asks for a list of changes.",
+      "loai": "ban-dich",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện đúng, bản Việt thì không dùng vị trí.",
+      "nguon": null,
+      "de_xuat": "\"The request that names what to fix...\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: tongTien trả 34000 thay vì 34500 và đơn đúng 100000 không được giảm - trượt hai dòng như thiết kế."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput năm dòng đạt; 200000 - 20000 = 180000, 100000 - 10000 = 90000."
+    },
+    {
+      "where": "en:sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt hai dòng tương tự."
+    },
+    {
+      "where": "en:sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput tiếng Anh."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập dựng đúng lỗi thật khi nhờ AI sửa: nó đổi luôn hàm đang chạy (làm tròn) và trượt mốc biên, và người học phải khôi phục đúng hai chỗ.",
+  "giong_van": "Giọng thân thiện, ví dụ thợ sửa vòi dễ hình dung; ba phần của câu dặn được nói lại ở quá nhiều khối liền nhau và cơ chế chỉ nằm trong một callout."
+}

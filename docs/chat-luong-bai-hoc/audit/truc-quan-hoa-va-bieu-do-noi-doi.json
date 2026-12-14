@@ -1,0 +1,138 @@
+{
+  "slug": "truc-quan-hoa-va-bieu-do-noi-doi",
+  "id": 1494,
+  "unit": "L065-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì mắt người so sánh góc và diện tích kém chính xác hơn nhiều so với so sánh chiều dài",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi về biểu đồ tròn và lý do tri giác (góc/diện tích kém chính xác hơn chiều dài) không được dạy ở bất kỳ khối nào trong sections; biểu đồ tròn chỉ xuất hiện ở keyTakeaways và lời giải practicePrompt. Lời giải của chính câu này cũng không nói lý do, chỉ nói khi nào biểu đồ tròn còn ổn.",
+      "nguon": null,
+      "de_xuat": "Đưa vào thân bài, không thêm khối: thêm một câu vào sections[2] (dòng So sánh) hoặc sections[3].right về việc mắt so chiều dài tốt hơn góc/diện tích, nên nhiều phần gần bằng nhau thì dùng cột ngang xếp thứ tự; sửa quiz[1].explanation để nói vì sao.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[0].def",
+      "quote": "Trục giá trị phải bắt đầu từ 0, vì mắt đọc chiều cao cột như độ lớn tuyệt đối.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có một paragraph nào; cơ chế (mắt đọc chiều dài/chiều cao như độ lớn, vì sao đường thì khác) chỉ được nêu trong ô bảng một câu, không giải thích từng bước. Chart ở sections[6] là chỗ duy nhất cho thấy cơ chế bằng số.",
+      "nguon": null,
+      "de_xuat": "Viết lại def/ callout thành lời giải thích có bước: cột mã hoá giá trị bằng chiều dài từ gốc, cắt trục là bỏ phần chung nên tỷ lệ chiều dài không còn bằng tỷ lệ giá trị; đường mã hoá bằng độ dốc nên không bị như vậy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].left.label",
+      "quote": "Biểu đồ trung thực",
+      "loai": "bien-tap",
+      "vi_sao": "conceptTable (sections[2]) đứng liền comparison (sections[3]) mà không có đoạn nối - vi phạm luật hình dạng 1. Chèn paragraph ở giữa sẽ nằm trước khối thực hành aiLab sections[5].",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối giữa sections[2] và sections[3] (chọn đúng loại chưa đủ, cách vẽ trục mới quyết định trung thực), hoặc gộp ý nối vào đầu comparison nếu không được thêm khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn câu hỏi, bốn loại biểu đồ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, trong khi nửa sau dạy chuyện khác hẳn (biểu đồ nói dối: cắt trục, hai trục tung, 3D). Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước sections[3], ví dụ 'Số thật, hình nói dối: thủ thuật nằm ở trục' (đổi heading không đổi số khối trước aiLab nếu thay bằng sửa nội dung; nếu thêm thì nằm trước khối thực hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Trục tung có bắt đầu từ số không hay đã bị cắt",
+      "loai": "quiz",
+      "vi_sao": "quiz[3] và quiz[4] kiểm cùng một ý (nhận biểu đồ thì đọc trục trước), chỉ đổi biểu đồ đường thành cột; cũng trùng câu mở đầu. Năm câu nhưng thực chất bốn ý, trong khi dual-axis và 3D - trọng tâm phần nói dối - không có câu nào.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[4] bằng câu về biểu đồ hai trục tung (vì sao trùng khớp trên hình không chứng minh quan hệ) hoặc câu tính: trục bắt đầu ở 48, cột 52 và 50 trông gấp mấy lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "đọc nhãn trục tung trước khi nhìn hình dáng đường",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu 'đọc trục trước khi nhìn hình' lặp ở realWorldExample, keyTakeaways[4], quiz[3].options[1], application và câu mở đầu; 'Vẽ histogram trước khi báo cáo bất kỳ giá trị trung bình nào' lặp gần nguyên văn giữa quiz[2].explanation và keyTakeaways[3].",
+      "nguon": null,
+      "de_xuat": "Viết lại trường sau để thêm góc nhìn, ví dụ realWorldExample nêu thêm cách kiểm thứ hai (khoảng thời gian được chọn bắt đầu từ đáy).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Giá trị nào trong tập dữ liệu đang là giá trị lớn nhất và giá trị nào là nhỏ nhất",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là histogram trả lời gì mà trung bình không trả lời được; histogram có cho thấy khoảng giá trị (gần đúng min/max theo bin) và trung bình thì không, nên nhiễu này đúng một phần với người đọc kỹ.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một nhầm lẫn rõ hơn, ví dụ 'Giá trị nào xuất hiện ở từng hàng theo thứ tự thời gian' (nhầm với biểu đồ đường).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Điểm phân tán là công cụ duy nhất cho câu hỏi hai biến này đi cùng nhau thế nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "'Duy nhất' là nói quá: heatmap mật độ, hexbin, bảng chéo cũng trả lời quan hệ hai biến; điểm phân tán là công cụ mặc định chứ không duy nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'công cụ đầu tiên nên dùng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[0].explanation",
+      "quote": "Bars handle negatives perfectly well, crowding is solved by a horizontal bar chart",
+      "loai": "ban-dich",
+      "vi_sao": "Lời giải EN ở cả năm câu quiz thêm một câu bác từng nhiễu mà bản Việt không có, nên hai bản không còn tương ứng nội dung (khoá đáp án EN vẫn đúng ở cả năm câu).",
+      "nguon": null,
+      "de_xuat": "Đưa các câu bác nhiễu này ngược vào bản Việt (đúng chuẩn mục 5.3) để hai bản khớp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính (52-x)/(50-x) với x=0..48 bước 4: 1,04 → 2,0, không NaN/Infinity; khớp caption 'chênh thật 4%'."
+    },
+    {
+      "where": "explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "Cắt ở 95: cột 96 cao 1, cột 98 cao 3 → gấp ba; 98/96 = 1,0208 → 'chỉ hơn hai phần trăm' đúng."
+    },
+    {
+      "where": "sections[5].segments[1].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Trục từ 480: 520 → 40, 500 → 20 nên trông gấp đôi; 520/500 = 1,04 → chênh 4% đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chart cắt trục cho thấy bằng số chênh 4% thành gấp đôi, và aiLab bắt người học tìm đúng ba lời khuyên sai có số cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, thuật ngữ giữ chuẩn; nhưng thân bài không có đoạn văn nào, toàn khối bảng/so sánh nên đọc như dàn ý hơn là lời giải thích."
+}

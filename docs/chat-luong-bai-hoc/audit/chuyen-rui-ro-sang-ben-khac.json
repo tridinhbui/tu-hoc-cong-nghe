@@ -1,0 +1,141 @@
+{
+  "slug": "chuyen-rui-ro-sang-ben-khac",
+  "id": 1743,
+  "unit": "L072-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Chi phí xử lý sự cố quy được ra tiền: điều tra, thông báo, hỗ trợ pháp lý",
+      "loai": "dap-an",
+      "vi_sao": "Bảo hiểm 'trách nhiệm' mạng theo đúng tên gọi là bảo hiểm trách nhiệm với bên thứ ba - tức nhiễu 'Thiệt hại mà người dùng phải chịu và có thể yêu cầu bạn bồi thường lại'. Hợp đồng bảo hiểm mạng phổ biến còn có phần tự thân bồi thường gián đoạn kinh doanh và khôi phục dữ liệu. Nhiều nhiễu vì vậy cũng đúng, và lời giải 'Ba nhóm kia khó chứng minh hoặc khó định giá hơn nhiều' quá đơn giản hoá.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi sang 'Nhóm chi phí nào bên bảo hiểm định giá dễ nhất?' hoặc viết lại nhiễu thành thứ bảo hiểm mạng thật sự không nhận (uy tín, tiền phạt không được bảo hiểm theo luật...).",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Mức độ thiệt hại nếu mất một vùng để xác định đây có phải ưu tiên hay không",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải nói 'Ba việc kia đều nằm ở vế tự làm', nhưng phương án này không thuộc vế tự làm: nó là câu sống sót mà bài 2 cùng chặng dạy phải hỏi TRƯỚC ('Hỏi mức tệ nhất một lần'). Người học hiểu bài trước bảo vệ được phương án này cho câu 'Nên kiểm gì trước?'.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Đã biết mất một vùng là không chịu nổi, nên kiểm gì tiếp theo?', hoặc thay phương án này bằng một việc thật sự thuộc vế tự làm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao dùng hai nhà cung cấp cho cùng một chức năng thường đắt hơn dự tính?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nói gì về dùng hai nhà cung cấp hay lớp trừu tượng giao điểm chung - khái niệm bị hỏi mà không dạy. Lời giải nói 'Ba khoản kia đều có thật', nên câu chỉ chấm được ai đoán đúng ý tác giả về 'khoản lớn nhất'.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn vào sections[2] hoặc callout về cái giá ẩn của dự phòng hai nhà cung cấp, hoặc bỏ câu này.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bảo hiểm trách nhiệm mạng phù hợp nhất với loại thiệt hại nào?",
+      "loai": "quiz",
+      "vi_sao": "Bảo hiểm mạng không xuất hiện ở bất kỳ khối nào của thân bài (feynman chỉ nói bảo hiểm xe), nên đây là khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào list/callout một dòng về bảo hiểm mạng nhận gì và loại trừ gì, hoặc thay câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Gần như mọi hợp đồng dịch vụ đều giới hạn trách nhiệm ở mức phí đã thu",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài gộp hai thứ khác nhau: tín dụng SLA (thường là một phần trăm phí tháng, ví dụ 10-25%, tối đa 100%) và trần trách nhiệm trong hợp đồng (thường bằng phí đã trả trong một khoảng như 12 tháng). 'Gần như mọi' và 'nhỏ hơn thiệt hại thật nhiều bậc' là khái quát không có nguồn.",
+      "nguon": null,
+      "de_xuat": "Tách hai khái niệm trong callout: tín dụng SLA bù một phần phí tháng; trần trách nhiệm giới hạn mọi bồi thường ở mức phí; cả hai đều nhỏ so với thiệt hại.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Cùng mức bảo vệ mua từ một dịch vụ quản lý sẵn rẻ hơn nhiều lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Mua dịch vụ nhiều vùng quản lý sẵn là mua biện pháp GIẢM rủi ro với giá chia sẻ, không phải CHUYỂN rủi ro - và callout của chính bài nói hợp đồng dịch vụ không chuyển được thiệt hại. Ví dụ trung tâm vì vậy làm mờ đúng ranh giới bài đang dạy (chuyển so với giảm).",
+      "nguon": null,
+      "de_xuat": "Nói rõ đây là mua chung một biện pháp giảm rủi ro nhờ quy mô; ví dụ chuyển rủi ro thật là bảo hiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba rủi ro kia đều quy được về tiền, và thứ quy được về tiền thì có bên sẵn sàng nhận với một mức giá.",
+      "loai": "quiz",
+      "vi_sao": "List của bài xếp gián đoạn dịch vụ là 'Chuyển một phần', và scenario 'baohiem' cho thấy mất dữ liệu ở nhà cung cấp chỉ được bù một tháng phí. Lời giải nói cả ba đều chuyển được, mâu thuẫn với thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết 'chuyển được ít nhất một phần qua bảo hiểm', và nhắc phân biệt bảo hiểm với điều khoản hợp đồng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Cơ chế làm cho việc chuyển rủi ro rẻ hơn là quy mô: một bên phục vụ hàng nghìn khách hàng có tổng rủi ro dự đoán được hơn nhiều so với rủi ro của riêng bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Explanation câu mở đầu gần trùng sections[2] paragraph; callout gần trùng quiz[1].explanation; whyItMatters, lead và summary.keyIdea cùng một câu 'hiếm mà đắt... trả cho bên khác gánh hộ rẻ hơn'.",
+      "nguon": null,
+      "de_xuat": "Giữ cơ chế quy mô ở paragraph; ở explanation chỉ nói vì sao ba lựa chọn kia sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Quy mô là cơ chế, không phải chuyên môn",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và một paragraph; cơ chế gộp rủi ro (tương quan làm gãy) được nêu trong hai câu chứ không đi qua bước nào. Phần 'chuyển được / một phần / không' là list không có đoạn nối hệ quả.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph nhiều đoạn mở bằng cụm in đậm (Chuyển được. / Chuyển một phần. / Không chuyển được.) có lý do cho từng nhóm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].lines[1]",
+      "quote": "Bài sau: có lớp bảo vệ rồi thì hành vi của chính đội bạn đổi theo.",
+      "loai": "su-pham",
+      "vi_sao": "Nối với bài sau chỉ bằng câu 'bài sau nói về'.",
+      "nguon": null,
+      "de_xuat": "Nối bằng nội dung, vd. đã chuyển rủi ro thì đội dễ lơi việc tự phòng ngừa.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Bảo hiểm trách nhiệm mạng phù hợp nhất với loại thiệt hại nào? — hợp đồng bảo hiểm mạng phổ biến ở 2026 có bao gồm trách nhiệm với bên thứ ba, gián đoạn kinh doanh và khôi phục dữ liệu không?",
+    "Gần như mọi hợp đồng dịch vụ đều giới hạn trách nhiệm ở mức phí đã thu — tín dụng SLA và trần trách nhiệm của các nhà cung cấp đám mây lớn hiện là bao nhiêu?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "trung-binh-vo-dung-voi-su-kien-hiem",
+      "noi_dung": "Bài 2 dạy hỏi mức tệ nhất một lần TRƯỚC; practicePrompt bài này coi việc kiểm mức thiệt hại khi mất một vùng là phương án sai cho câu 'Nên kiểm gì trước?'."
+    }
+  ],
+  "diem_manh": "Scenario nhiều nhánh đi đúng ranh giới chuyển được/không chuyển được (tiền, uy tín, hiểu biết hệ thống) và feynman bảo hiểm xe có trần là phép so dễ nhớ.",
+  "giong_van": "Câu gọn, tự nhiên; nhưng thân bài chủ yếu là list và một paragraph, nhiều câu lặp giữa explanation, paragraph và callout."
+}

@@ -1,0 +1,114 @@
+{
+  "slug": "mini-viet-cau-thong-bao-ngan-cho-nguoi-cho-du-lieu",
+  "id": 2708,
+  "unit": "L152-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Dòng đầu nêu đúng hai việc cụ thể. Ba dòng kia đều mơ hồ",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí. Trong lib/ai-work-lessons/s65-b.ts đáp án ở vị trí 0, sau balanceLessonQuizzes nằm ở options[2] (correct: 2); dòng đầu người học thấy là 'Để cải thiện trải nghiệm của khách hàng trong thời gian tới' - một nhiễu mà chính lời giải gọi là mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Dòng \"gửi đường dẫn và nhắc giờ\" nêu đúng hai việc cụ thể. Ba dòng còn lại...'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Một số trường hợp luật yêu cầu nội dung thông báo cụ thể.",
+      "loai": "thoi-diem",
+      "vi_sao": "Theo hiểu biết của tôi, quy định bảo vệ dữ liệu cá nhân Việt Nam yêu cầu thông báo trước mọi hoạt động xử lý với danh mục nội dung bắt buộc (gồm cả cách thức xử lý, tổ chức/cá nhân khác liên quan, hậu quả có thể xảy ra, thời gian bắt đầu-kết thúc), không chỉ 'một số trường hợp'. Cùng với closing 'Bốn dòng là đủ', bài có thể dẫn người học phát hành thông báo thiếu nội dung bắt buộc. Chưa tra được văn bản để khẳng định.",
+      "nguon": null,
+      "de_xuat": "Sau khi tra nguồn: sửa callout thành 'Luật quy định danh mục nội dung thông báo; bốn dòng là phần người đọc thấy đầu tiên, không thay cho danh mục đó', và bỏ chữ 'là đủ' ở closing.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "Ứng viên biết hồ sơ giữ đến ngày nào, ai xem được, hỏi ai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khung bốn dòng là 'thu gì, để làm gì, giữ bao lâu, hỏi ai' - không có dòng 'ai xem được/chia sẻ cho ai'. Ứng viên ở s1 hỏi đúng câu 'những ai xem được' mà khung không trả lời, nhưng kết thúc 'good' lại khẳng định thông báo bốn dòng đã trả lời. Khung bỏ sót người nhận dữ liệu, một nội dung thông báo cốt lõi.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm dòng 'chia sẻ cho ai' vào khung (thành năm dòng), hoặc sửa kết thúc cho khớp và nói trong thân bài vì sao người nhận dữ liệu cần được nêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Công ty có bao nhiêu nhân viên, ngày thành lập, địa chỉ văn phòng, lịch sử công ty",
+      "loai": "quiz",
+      "vi_sao": "Câu nhớ lại khung bốn dòng, và cả ba nhiễu (màu sắc/logo, doanh thu kỳ vọng, lịch sử công ty) là phi lý, loại ngay không cần hiểu bài (AGENTS.md luật 3/4). Câu mở đầu đã hỏi gần như cùng điều.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành khung thiếu một mục thật, ví dụ 'Thu gì, để làm gì, mã hoá ra sao, hỏi ai' (bỏ thời hạn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Giữ nguyên, vì AI viết nhiều văn bản nên thường đúng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, cùng hướng với options[2] 'Giữ nguyên, rồi tính sau'; câu thành chọn giữa hai hướng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'Đổi thành \"xoá sau một thời gian\" cho an toàn' - một sai lầm thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: thông báo dài mà không ai hiểu",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất; vì sao mỗi dòng trong bốn dòng là cần thiết (ví dụ thời hạn giúp người đọc quyết định thế nào) chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng mục khó nhất (thời hạn, liên hệ) kèm paragraph nói lỗi thật xảy ra khi thiếu nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Bốn dòng là đủ: thu gì, để làm gì, giữ bao lâu, hỏi ai.",
+      "loai": "bien-tap",
+      "vi_sao": "Danh sách bốn mục lặp nguyên văn ở subtitle, openingOptions[0], explanation, quiz[0], keyTakeaways[0], summary.formula, aiLab và closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (thông báo là lời hứa - đừng ghi điều chưa làm được) thay vì liệt kê lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "(Tình huống minh hoạ.)",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn 'Tình huống minh hoạ' đã có ở realWorldExample.company, lặp lại ở cuối description.",
+      "nguon": null,
+      "de_xuat": "Bỏ cụm trong ngoặc ở cuối description.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "sections[6].text: \"Một số trường hợp luật yêu cầu nội dung thông báo cụ thể.\" — theo văn bản Việt Nam hiện hành ở 2026-11 (Nghị định 13/2023/NĐ-CP hoặc Luật Bảo vệ dữ liệu cá nhân 2025), thông báo xử lý dữ liệu có bắt buộc với mọi hoạt động xử lý và gồm những nội dung nào?",
+    "sections[9].lines[0]: \"Bốn dòng là đủ: thu gì, để làm gì, giữ bao lâu, hỏi ai.\" — bốn mục này có thiếu nội dung bắt buộc nào (bên nhận dữ liệu, cách thức xử lý, hậu quả) so với luật hiện hành không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab dạy đúng rủi ro thật khi nhờ AI soạn thông báo: AI bịa lời hứa (mã hoá, xoá sau 90 ngày) mà người viết chưa làm.",
+  "giong_van": "Câu ngắn, rõ, phép so sánh vé gửi xe dễ nhớ; khung bốn dòng lặp quá nhiều trường."
+}

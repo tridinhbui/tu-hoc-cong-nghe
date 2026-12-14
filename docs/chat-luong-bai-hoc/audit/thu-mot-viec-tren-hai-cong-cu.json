@@ -1,0 +1,129 @@
+{
+  "slug": "thu-mot-viec-tren-hai-cong-cu",
+  "id": 2240,
+  "unit": "L106-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].left.text",
+      "quote": "Kết quả khác nhau vì công cụ khác nhau, nên kết luận của bạn có nghĩa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng một công cụ, cùng một yêu cầu đã cho kết quả khác nhau mỗi lần chạy (lấy mẫu có ngẫu nhiên — chính bài 3 của chặng dạy điều này). Với một lần chạy mỗi bên, khác biệt giữa hai bản có thể chỉ là nhiễu trong một công cụ, nên khẳng định \"khác nhau vì công cụ khác nhau\" là quá đơn giản hoá không báo trước và dẫn người học tới chọn công cụ từ một mẫu duy nhất.",
+      "nguon": null,
+      "de_xuat": "Nói rõ giới hạn: một lần chạy mỗi bên chỉ là dấu hiệu; với việc lặp lại thường xuyên, chạy mỗi bên 2–3 lần ở cuộc trò chuyện mới và chỉ kết luận khi khác biệt lặp lại (vd. một bên bịa chi tiết ở cả ba lần).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.good.text",
+      "quote": "với email nhắc nợ, công cụ A ít bịa hơn",
+      "loai": "su-pham",
+      "vi_sao": "Kết thúc \"tốt\" của scenario khái quát hoá thành quy luật cho cả loại việc từ đúng một lần thử, củng cố đúng sai lầm về cỡ mẫu nêu ở trên.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"lần này công cụ A không bịa; anh ghi lại để lần sau thử thêm một lần nữa trước khi chốt\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "Kính gửi anh Đạt,",
+      "loai": "bien-tap",
+      "vi_sao": "Dữ kiện chỉ nói \"khách Thành Đạt\" (tên công ty) và \"giám đốc mua hàng\"; bản trả lời được trình bày là mẫu \"Đúng dữ kiện… không thêm ưu đãi lạ\" lại tự gán tên người nhận là \"anh Đạt\" — đúng kiểu chi tiết tự thêm mà bài dạy phải bắt.",
+      "nguon": null,
+      "de_xuat": "Viết \"Kính gửi Anh/Chị,\" hoặc thêm tên giám đốc mua hàng vào phần dữ kiện của aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Mở mỗi công cụ ở một cuộc trò chuyện mới, dán nguyên văn.",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiều công cụ AI hiện có bộ nhớ dài hạn và hướng dẫn cá nhân (custom instructions) áp dụng cả cho cuộc trò chuyện mới, nên \"cuộc trò chuyện mới\" chưa chắc là đầu vào sạch như nhau ở hai bên; bài không nhắc điều này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: tắt bộ nhớ / dùng chế độ trò chuyện tạm thời, hoặc ít nhất kiểm hai bên không có hướng dẫn cá nhân khác nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Bạn mua giày mà không đọc bài đánh giá nào cả",
+      "loai": "su-pham",
+      "vi_sao": "Khối feynman mang trực giác chính của bài nhưng được hiển thị trong mục gập \"Học sâu hơn\" ở cuối; phần thân người học thấy mở thẳng vào heading \"Vì sao không nên tin bảng xếp hạng\", trực giác chỉ còn ở subtitle.",
+      "nguon": null,
+      "de_xuat": "Đưa câu so sánh thử giày vào lead hoặc paragraph đầu sau heading đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Ba thứ cần nhìn khi đặt cạnh nhau",
+      "loai": "bien-tap",
+      "vi_sao": "Heading nói ba thứ nhưng list ngay dưới có bốn mục (mục thứ tư là \"Thứ không cần nhìn\"), và list đứng liền comparison mà không có paragraph nối (vi phạm luật hình dạng 1).",
+      "nguon": null,
+      "de_xuat": "Tách \"thứ không cần nhìn\" thành một paragraph nối sang comparison, nói vì sao trôi chảy không phân biệt được công cụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Cùng một việc, cùng một yêu cầu, hai công cụ, đặt cạnh nhau.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại gần nguyên ý của summary.formula, keyTakeaways[1] và diagram, không thêm góc nhìn mới (luật mỗi ý xuất hiện một lần).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn, ví dụ ba dòng ghi chú là thứ biến một lần thử thành quy tắc dùng lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Yêu cầu của bạn chưa đủ dài nên lần sau hãy viết ngắn lại",
+      "loai": "quiz",
+      "vi_sao": "Phương án tự mâu thuẫn trong chính nó (chưa đủ dài nên viết ngắn lại), không phải sai lầm người học thực sự mắc; bị loại ngay khi đọc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Công cụ kia kém hơn hẳn, nên bỏ hẳn nó cho mọi loại việc\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Yêu cầu và dữ kiện bạn đưa vào",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 30 ký tự giữa ba nhiễu 49–54 ký tự, lệch khỏi dải ±20% (luật 6), là phương án ngắn hẳn.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu ngắn lại hoặc nói đầy đủ hơn phần \"cùng cuộc trò chuyện mới\" trong đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Mở mỗi công cụ ở một cuộc trò chuyện mới — các công cụ AI phổ biến ở 2026-11 có áp bộ nhớ/hướng dẫn cá nhân sang cuộc trò chuyện mới không, và có chế độ tạm thời để tắt không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cung-cau-hoi-khac-ket-qua-vi-sao",
+      "noi_dung": "Bài kia dạy cùng công cụ, cùng câu hỏi vẫn ra kết quả khác mỗi lần; bài này quy mọi khác biệt giữa hai bản cho công cụ và kết luận từ một lần chạy mỗi bên."
+    }
+  ],
+  "diem_manh": "Quy trình thử công bằng cụ thể, có aiLab lắp yêu cầu thật và scenario bắt chi tiết bịa rất sát việc văn phòng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng nói chuyện với người đi làm; heading ít và phần trực giác bị đẩy vào mục gập."
+}

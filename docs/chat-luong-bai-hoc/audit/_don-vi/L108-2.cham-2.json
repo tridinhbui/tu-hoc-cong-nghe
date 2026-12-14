@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "tom-tat-chuoi-thu-dai-ai-noi-gi-ai-can-lam-gi",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng, mọi khoá đáp án khớp lời giải, aiLab spotError và scenario gắn sát việc thật; nhưng bài chỉ có một heading, list và comparison đứng liền nhau không có đoạn nối, cơ chế vì sao trợ lý lấy nhầm ý cũ chỉ được nêu chứ không giải thích, và ý 'thư cuối mới là ý thật' lặp ở năm trường. Vài nhiễu yếu gần vô nghĩa (lời chào, lỗi chính tả, 'cấp trên không bao giờ đổi ý')."
+  }
+]

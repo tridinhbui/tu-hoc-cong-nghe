@@ -1,0 +1,111 @@
+{
+  "slug": "nhac-lai-khi-doi-tac-im-lang",
+  "id": 2488,
+  "unit": "L130-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].question",
+      "quote": "Email nhắc đầu tiên nên có gì?",
+      "loai": "quiz",
+      "vi_sao": "quiz[0] chép lại câu mở đầu: cùng câu hỏi, cùng đáp án, cùng ba nhiễu gần nguyên văn. Người học vừa đọc lời giải ở câu mở đầu nên câu này cho điểm miễn phí, làm đội avg_quiz_score.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng mới, ví dụ chọn khi nào nên đổi kênh hoặc viết dòng khép lại lịch sự.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Đối tác đã biết bối cảnh",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn duy nhất (24 ký tự so với 48-50), ngoài dải ±20% của luật 6; loại trừ theo độ dài đoán được.",
+      "nguon": null,
+      "de_xuat": "Viết dài hơn một nhiễu khác không đổi, hoặc kéo đáp án lên dải chung mà không thêm lời giải: «Đối tác đã có bối cảnh từ thư trước rồi».",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Lời chào, độ dài và giọng lịch sự là chỗ AI làm tốt và bạn chỉ cần đọc lại.",
+      "loai": "quiz",
+      "vi_sao": "Mâu thuẫn với aiLab của chính bài, nơi phương án đúng của phần Giọng là người học tự ghi «dưới 60 chữ mỗi thư, xưng «em» - «chị»»; nhiễu «Độ dài thư» vì thế có phần đúng theo bài. Bài trước (mau-tra-loi-khong-nghe-nhu-may) cũng dạy AI không tự ra đúng giọng của bạn.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: độ dài và giọng bạn dặn trong yêu cầu, còn ngày, tên, việc là dữ kiện AI không thể biết và sẽ bịa nếu thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "đưa lựa chọn dễ như «đồng ý» hoặc «cần chỉnh»",
+      "loai": "su-pham",
+      "vi_sao": "Bài đặt lựa chọn «đồng ý/cần chỉnh» lúc ở lần nhắc 1 (flow, practicePrompt), lúc ở lần nhắc 2 (diagram, keyTakeaways[2], aiLab task). Người học không rõ hai lần nhắc khác nhau ở đâu.",
+      "nguon": null,
+      "de_xuat": "Chốt một vai cho mỗi lần: lần 1 việc + hạn + một dòng báo giá; lần 2 một câu hỏi lựa chọn; sửa flow.steps[1] hoặc diagram cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Nhắc 2 (thứ Hai tuần sau):",
+      "loai": "ky-thuat",
+      "vi_sao": "Hạn trong yêu cầu là «trước thứ Sáu», nên lần nhắc 2 vào thứ Hai tuần sau đã qua hạn mà thư không nêu hạn mới; callout ngay sau dạy «Hạn trong thư nhắc phải là hạn bạn thực sự giữ».",
+      "nguon": null,
+      "de_xuat": "Thêm vào thư nhắc 2 một hạn mới, hoặc giải thích trong flow rằng lần nhắc sau hạn cần đặt lại hạn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Phần lớn đối tác im lặng không phải vì từ chối.",
+      "loai": "su-pham",
+      "vi_sao": "Paragraph nêu ba nguyên nhân im lặng rồi kết luận ngay; không giải thích vì sao từng loại lời nhắc tác động khác nhau (việc nhỏ hạ chi phí trả lời, đổi kênh giải quyết thư không tới). Cơ chế chỉ nêu.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph: mỗi nguyên nhân im lặng nối với một cách nhắc trị đúng nguyên nhân đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao người ta im lặng",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading; trình tự hai lần nhắc và đổi kênh nằm hết trong flow, không có heading nào dẫn lập luận từ nguyên nhân sang cách nhắc.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, vd. «Im lặng thường là quên, nên lời nhắc phải làm việc nhỏ lại».",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại ngày bằng python3: thứ Hai +3 = thứ Năm, +7 = thứ Hai, +6 = Chủ nhật, +8 = thứ Ba; khớp mọi phương án và đáp án."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "mau-tra-loi-khong-nghe-nhu-may",
+      "noi_dung": "Bài kia dạy AI không tự ra đúng giọng của bạn (cần mẫu thư thật); quiz[4].explanation bài này nói giọng lịch sự và độ dài là chỗ AI làm tốt, bạn chỉ cần đọc lại."
+    }
+  ],
+  "diem_manh": "Câu quiz tính ngày nhắc có phép tính đúng trong mọi nhiễu, và aiLab cho thấy rõ AI bịa tên, số tiền, hạn khi thiếu dữ kiện.",
+  "giong_van": "Giọng thân thiện, câu ngắn, ví dụ tiệm may gần gũi; thân bài mỏng, vai trò hai lần nhắc chưa nhất quán."
+}

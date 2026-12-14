@@ -1,0 +1,145 @@
+{
+  "slug": "do-gia-tri-rong-cua-ha-tang",
+  "id": 1734,
+  "unit": "L071-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Chi phí vận hành so với để đội tự dựng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là hạ tầng 'có đáng không'; muốn trả lời thì bắt buộc phải so giá trị tạo ra với chi phí của chính đội hạ tầng (vận hành, so với để các đội tự dựng). Người hiểu bài bảo vệ được phương án này, và lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật (vd. chỉ hỏi hai đội chưa dùng), hoặc sửa câu hỏi thành 'con số nào nói hạ tầng đang giúp hay đang cản các đội'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].equation",
+      "quote": "Σ(Giờ tiết kiệm mỗi đội) − Σ(Giờ học + Giờ chuyển + Giờ chờ + Giờ đi đường vòng)",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức 'giá trị ròng' không có vế chi phí của chính đội hạ tầng (người, máy, vận hành), trong khi kịch bản lại nói 'chi phí vận hành tăng theo mỗi tính năng thêm'. Bài không nói rõ đây là giá trị phía người dùng, chưa phải lợi nhuận ròng của khoản đầu tư.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph hoặc variables: đây là giá trị tạo ra cho các đội; muốn biết có đáng đầu tư thì còn so với chi phí của đội hạ tầng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].title",
+      "quote": "Giá trị ròng mỗi quý",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề công thức tính theo quý nhưng ví dụ ngay dưới và bài tập đều tính theo tuần ('8 × (6 − 4) mỗi tuần').",
+      "nguon": null,
+      "de_xuat": "Thống nhất đơn vị thời gian giữa tiêu đề, ví dụ và bài tập.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Giờ đi đường vòng là khoản lớn nhất và không đi qua hệ thống nên không ai đo",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định 'khoản lớn nhất' được nêu như quy luật chung mà không có số liệu; thân bài chỉ nói khoản này rải rác, khó đo. quiz[1].explanation còn nói thêm 'khoản duy nhất tăng theo thời gian', trong khi giờ chờ khi hỏng cũng có thể tăng.",
+      "nguon": null,
+      "de_xuat": "Hạ xuống 'thường bị bỏ sót nhất, và có thể là khoản lớn nhất'; bỏ 'khoản duy nhất tăng theo thời gian'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Phân tích nhật ký hệ thống để tìm các thao tác bất thường của người dùng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi chi phí phía người dùng nói chung (gồm giờ chờ, giờ học), còn lời giải chỉ lập luận cho giờ đi đường vòng. Giờ chờ khi hỏng đo được từ nhật ký/sự cố, nên nhiễu này và 'Đo thời gian trung bình mỗi tác vụ' đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi vào giờ đi đường vòng, hoặc sửa lời giải nói rõ nhật ký chỉ bắt được một phần.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Bổ sung tính năng để phủ mọi trường hợp là cuộc đua không có đích",
+      "loai": "quiz",
+      "vi_sao": "Lời giải chỉ bác phương án thêm tính năng; 'Cải thiện hiệu năng để giảm thời gian chờ' và 'Tăng đào tạo cho người dùng' không được giải thích vì sao sai, và nếu chi phí chủ yếu là giờ chờ thì cải thiện hiệu năng là hợp lý. Phương án đúng cũng dài nhất (59 ký tự so với 24-42), lệch luật 6.",
+      "nguon": null,
+      "de_xuat": "Thêm vào lời giải vì sao hai nhiễu còn lại không xử lý được giờ đi đường vòng; viết dài 'Tăng đào tạo cho người dùng' bằng sai lầm cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Giờ tiết kiệm được cho các đội, trừ đi giờ họ phải bỏ ra vì nó",
+      "loai": "quiz",
+      "vi_sao": "Đáp án câu mở đầu dài gần gấp đôi ba nhiễu (63 so với 34-40 ký tự) - mẹo chọn dài nhất. Lời giải còn nói 'Ba thước đo kia đều tăng theo thời gian', không đúng với 'số sự cố mỗi quý'.",
+      "nguon": null,
+      "de_xuat": "Viết dài các nhiễu bằng sai lầm thật; sửa lời giải để bác riêng thước đo độ ổn định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Một hạ tầng bắt buộc phải dùng và một hạ tầng được yêu thích cho ra cùng một tỷ lệ.",
+      "loai": "su-pham",
+      "vi_sao": "Cùng một ý lặp gần nguyên văn ở paragraph, quiz[0].explanation, realWorldExample, keyTakeaways[0]; 'con số tăng đều kể cả khi hạ tầng đang làm mọi người chậm đi' lặp giữa whyItMatters và summary.commonMistake; 'cuộc đua không có đích' ở callout, quiz[3] và scenario. Thân bài chỉ có một paragraph, không nói cách thu số liệu phía người dùng và giới hạn của số tự khai.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn; làm giàu paragraph/callout bằng cách hỏi các đội và giới hạn của số liệu tự khai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao tỷ lệ sử dụng cao không chứng minh được giá trị?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu dự đoán đầu ra của phép tính giá trị ròng/đếm đội lỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in 'Giá trị ròng: 21' và 'Đội đang lỗ: 0' - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput (21 / 6 / 1)."
+    },
+    {
+      "where": "sections[2].example",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 8 × (6 − 4) = 16, 8 × 6 = 48, 48/16 = 3."
+    },
+    {
+      "where": "sections[7] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*tk và x*(tk-cp) tuyến tính, không NaN trong dải tham số."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Giờ đi đường vòng là khoản lớn nhất và không đi qua hệ thống nên không ai đo — có nghiên cứu/khảo sát nào cho thấy chi phí workaround thường là khoản lớn nhất của nền tảng nội bộ không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Công thức hiệu số có ví dụ 16 so với 48 giờ, bài tập Python thất bại-trước-thành-công và kịch bản nối thẳng vào cùng bốn đội.",
+  "giong_van": "Câu ngắn, tự nhiên, heading là mệnh đề; nhưng thân bài mỏng (một paragraph) và cùng một ý lặp lại ở bốn năm trường."
+}

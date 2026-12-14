@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-nho-bang-dieu-khien-mot-trang-cho-viec-cua-ban",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lời giải mở bằng 'Bộ đầu tiên' nhưng đáp án đúng không phải bộ đầu tiên ở bất kỳ thứ tự nào: trong lessons-data correct=3, trong bản gốc lib/ai-work-lessons/s62-c.ts correct=2. Bộ đầu tiên người học thấy là 'Doanh thu, lợi nhuận, tăng trưởng, hài lòng, nhận diện thương hiệu' - đúng loại chỉ số chung chung mà câu sau của chính lời giải chê. LessonPageLayout không xáo phương án (grep 'shuffle' không trúng), nên thứ tự hiển thị là thứ tự trong lessons-data. Người chọn đúng bị lời giải trỏ sang phương án sai; nội dung phía sau (đặt sữa, xếp ca...) vẫn cho người đọc kỹ đoán ra ý, nên lỗi gây hiểu nhầm chứ không đổi điểm.",
+    "bang_chung": "lessons-data quiz[1]: correct=3, options[0]='Doanh thu, lợi nhuận, tăng trưởng, hài lòng, nhận diện thương hiệu'; s62-c.ts dòng 1497-1505: correct=2, cùng lời giải 'Bộ đầu tiên mỗi ô nối được tới một việc'. grep shuffle trong components/LessonPageLayout.tsx: không có."
+  },
+  {
+    "slug": "doc-bieu-do-thanh-loi-ke-chuyen-co-dau-co-giua-co-cuoi",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bước flow tự nói 'Một con số và một mốc so sánh' rồi đưa ví dụ không có con số nào ('số cuộc gọi tuần này cao hơn tuần trước'). Paragraph sections[3] ('câu đầu luôn có một con số và một mốc'), feynman row 'có con số và mốc so sánh', keyTakeaways và quiz[1] (keyed 'Một con số cụ thể kèm mốc so sánh') đều đòi con số; nhưng mọi mẫu câu đầu của bài - flow, realWorldExample, phản hồi tốt của aiLab ('cao hơn tuần trước, và cao nhất trong sáu tuần') - chỉ có mốc, không có số. Mâu thuẫn có thật ngay trong chính câu bị trích. Hạ xuống Medium: quiz vẫn chấm đúng, mốc so sánh có mặt, và quiz[2] có ví dụ số 120/100 triệu; thiệt hại là mẫu dạy sai thói quen chứ không đánh sai người học.",
+    "bang_chung": "sections[4].steps[1].detail: 'Một con số và một mốc so sánh. Ví dụ: số cuộc gọi tuần này cao hơn tuần trước.' - ví dụ không chứa chữ số; aiLab responses[0]: 'Số cuộc gọi tuần này cao hơn tuần trước, và cao nhất trong sáu tuần.' - không chữ số; realWorldExample: 'số cuộc gọi tuần này cao hơn tuần trước' - không chữ số."
+  }
+]

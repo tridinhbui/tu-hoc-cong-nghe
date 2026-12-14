@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "on-tap-quy-mo-va-nhieu-doi",
+    "where": "sections[10].lines[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài 120 là bài cuối của Chặng 5 (days 101-120) trong TRACK_PROFESSIONAL; Chặng 6 'Bảo mật ứng dụng' (121-140) và các chặng 7-41 nối tiếp trong cùng track. Ngay cả theo nhánh 'services' chứa Chặng 5, sau đó còn Chặng 11, 20, 26... Ngoài ra 'Kỹ năng nghề' trong repo là tên một nhánh riêng (id 'craft', chỉ Chặng 23), nên câu 'chặng cuối của phần kỹ năng nghề' không có cơ sở cấu trúc nào. Lỗi có thật nhưng là lỗi định hướng lộ trình, không làm sai kiến thức kỹ thuật hay điểm số, nên High là hơi nặng.",
+    "bang_chung": "lib/track-stages.ts: Chặng 5 'Quy mô và nhiều đội' days [101,120]; Chặng 6 'Bảo mật ứng dụng' days [121,140], cùng TRACK_PROFESSIONAL. lib/lessons-data/mo-hinh-moi-de-doa.json: id 121, resolvedTrack professional. PROFESSIONAL_BRANCHES: services = Chặng 1-5, 11, 20, 26...; craft label 'Kỹ năng nghề' = ['Chặng 23']."
+  },
+  {
+    "slug": "on-tap-quy-mo-va-nhieu-doi",
+    "where": "whyItMatters",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "'Khép lại phần kỹ năng nghề trong kho bài' sai vì cùng lý do: còn Chặng 6 trở đi trong cùng track, và 'Kỹ năng nghề' là nhánh khác (Chặng 23). Vế 'chặng duy nhất mà câu trả lời phụ thuộc quy mô' là khẳng định tuyệt đối khó giữ khi Chặng 10 'Kỹ sư nền tảng & hệ thống lớn' có phần 'Di trú hệ thống, tách khối' và Chặng 11 có 'hoạch định dung lượng'; tuy nhiên vế này là cách nói nhấn mạnh hơn là lỗi kiến thức. Lỗi thật, mức Medium.",
+    "bang_chung": "lib/track-stages.ts: Chặng 10 parts 'Di trú hệ thống, tách khối và cơ chế phát hành' (1106-1110); Chặng 6 days [121,140] ngay sau Chặng 5 [101,120]."
+  },
+  {
+    "slug": "on-tap-quy-mo-va-nhieu-doi",
+    "where": "quiz[2].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi là 'điều gì làm ranh giới trở thành THẬT'. Giao diện rõ là điều kiện cần nhưng không đủ: hai dịch vụ có API sạch vẫn cùng đọc ghi một cơ sở dữ liệu là kiểu ranh giới giả mà chặng này dạy cách nhận ra. Đây chính là ngộ nhận thật của người học (rule 3), không phải phương án đúng ngang hàng. Lời giải có nói thẳng điều đó: chia mã thành nhiều phần mà cùng đọc ghi một cơ sở dữ liệu thì không có ranh giới. Bài lân cận du-lieu-dung-chung-giua-cac-doi dạy 'chia sẻ qua giao diện, không qua bảng', tức giao diện là phương tiện để ngăn cách dữ liệu, còn dữ liệu được ngăn cách mới là tiêu chí. sections[4].items[1] thuộc nhóm 'giao tiếp qua ranh giới', là chuyện sau khi đã có ranh giới, không phải tiêu chí cho việc ranh giới có thật hay không. Lời giải có thể nêu tên phương án này để rõ hơn, nhưng đó là việc trau chuốt chứ không phải lỗi chấm sai.",
+    "bang_chung": "lib/lessons-data/on-tap-quy-mo-va-nhieu-doi.json quiz[2].explanation: 'tất cả cùng đọc ghi một cơ sở dữ liệu thì không có ranh giới nào'; sections[4].items[0]: 'phải ngăn cách cả dữ liệu'; lib/lessons-data/du-lieu-dung-chung-giua-cac-doi.json: 'Chia sẻ qua giao diện, không qua bảng'."
+  }
+]

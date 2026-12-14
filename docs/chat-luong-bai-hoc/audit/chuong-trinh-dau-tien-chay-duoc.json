@@ -1,0 +1,164 @@
+{
+  "slug": "chuong-trinh-dau-tien-chay-duoc",
+  "id": 10,
+  "unit": "L001-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz",
+      "quote": "Gỡ lỗi bằng cách in giá trị ra màn hình có ích ở chỗ nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code Python và một exercise nhưng cả năm câu quiz đều hỏi 'vì sao/là gì' bằng lời; không câu nào đọc mã, dự đoán đầu ra hay tìm lỗi (chuẩn mục 5.1). Chương trình điểm số ở sections[7] là ứng viên sẵn có.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu đọc mã trong rào ```: vd. chương trình điểm số in ra gì với diem = [], hoặc nếu đổi d >= 5 thành d > 5 thì 'Số bài đạt' là bao nhiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].code",
+      "quote": "# 1. Dữ liệu vào\ndiem = [8.5, 6.0, 9.0, 4.5, 7.0]\n\n# 2. Xử lý",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy khuôn bốn bước đọc vào - kiểm tra - xử lý - xuất ra, nhưng đoạn mã minh hoạ duy nhất đánh số ba bước và bỏ hẳn bước kiểm tra; flow sections[13].steps[1] nói 'cần chặn ở cửa' mà mã không chặn. Lời và mã không nhất quán (chuẩn mục 4.9), và người học không thấy bước kiểm tra trông ra sao trong mã.",
+      "nguon": null,
+      "de_xuat": "Thêm vào mã một bước '# 2. Kiểm tra' (if len(diem) == 0: print(...)) và đánh số lại bốn khối cho khớp list ở sections[5].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].caption",
+      "quote": "Một chương trình trọn vẹn dùng mọi thứ của chặng này: biến, danh sách, vòng lặp, điều kiện. Đọc từng khối theo khuôn vào - xử lý - ra.",
+      "loai": "ma",
+      "vi_sao": "Caption tả lại mã chứ không nói vì sao, không nêu đầu ra (đã chạy: 'Điểm trung bình: 7.0' / 'Số bài đạt: 4 / 5'; chỉ flow ở cuối bài mới cho thấy). 'mọi thứ của chặng này' cũng không đúng: mã không dùng từ điển hay chuỗi, mà lead vừa kể từ điển trong các mảnh rời.",
+      "nguon": null,
+      "de_xuat": "Ghi đầu ra cạnh dòng print (# → 7.0, # → 4 / 5) và để caption nói vì sao đáng xem, vd. ranh giới giữa các khối là chỗ in thử khi kết quả sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Viết chương trình đọc tệp đó và in tổng theo từng loại.",
+      "loai": "su-pham",
+      "vi_sao": "Đọc tệp (open) và tách dòng theo dấu phẩy (split) chưa được dạy ở bài 1-9 (đã grep: không bài nào trong chín bài trước có open( hay split), và thân bài này cũng không chỉ. realWorldExample và scenario đều dựa vào 'đọc tệp'; phần secondary còn đòi bắt số tiền viết sai, tức chuyển kiểu có xử lý lỗi, thuộc bài 14. Tiền đề chưa dạy xuất hiện ở đúng phần 'làm ngay hôm nay'.",
+      "nguon": null,
+      "de_xuat": "Cho bài tập ứng dụng làm trên một danh sách chuỗi gõ sẵn trong mã (vd. ['2026-11-01,an,50000', ...]) hoặc thêm một khối code ngắn chỉ cách đọc dòng và tách trường; nói rõ phần bắt số sai sẽ làm ở bài về lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].nodes.nuot-loi.text",
+      "quote": "nó in ra trung bình dựa trên nửa số học sinh rồi thoát lặng lẽ",
+      "loai": "ky-thuat",
+      "vi_sao": "Lựa chọn là 'Bọc cả chương trình trong một khối bắt mọi lỗi rồi bỏ qua'. Bọc cả chương trình thì lỗi ở dòng 41 nhảy thẳng ra khối except, bỏ qua luôn dòng in trung bình: chương trình không in gì cả (đã chạy mô phỏng: chỉ dòng sau khối try được in). Kết cục mô tả cơ chế sai; 'nửa số học sinh' cũng không khớp với lỗi ở dòng 41 của lớp 30 học sinh.",
+      "nguon": null,
+      "de_xuat": "Viết lại kết cục: 'Chương trình không báo lỗi nữa - nhưng cũng không in ra con số nào, và không ai biết vì sao báo cáo trống.' hoặc đổi lựa chọn thành bắt lỗi từng dòng rồi bỏ qua lặng lẽ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].nodes.bat-dau.text",
+      "quote": "chương trình dừng với lỗi ở dòng dữ liệu thứ 41",
+      "loai": "bien-tap",
+      "vi_sao": "Kết cục tốt nói lớp có 27 học sinh có điểm và 3 học sinh thiếu điểm, tức 30 dòng dữ liệu; không thể có dòng dữ liệu thứ 41. Nhánh xoa-dong cũng nói xoá một dòng làm 'ba học sinh biến mất', trong khi chỉ một dòng bị xoá. Con số trong tình huống tự mâu thuẫn (phép tính 7,1 → 6,4 thì đúng: 7,1 × 27 / 30 = 6,39).",
+      "nguon": null,
+      "de_xuat": "Đổi 'dòng dữ liệu thứ 41' thành một dòng trong khoảng 1-30 (vd. dòng 14), và ở nhánh xoa-dong nói một học sinh biến mất rồi chương trình lại dừng ở dòng trống tiếp theo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Không xác định rõ hai đầu thì không có cách nào biết mình đã xong, và cũng không có cách nào kiểm tra kết quả đúng. Viết ra mất vài phút, và nó thường làm lộ ngay những chỗ mơ hồ",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý dày giữa các trường: callout này gần như nguyên văn explanation của câu mở đầu; sections[6] trùng quiz[1].explanation ('lặp lại ở gần như mọi quy mô, từ một đoạn hai mươi dòng tới một hệ thống lớn'); sections[10] trùng quiz[2].explanation; sections[9] = quiz[3].explanation = summary.commonMistake = keyTakeaways[3]; sections[11] = quiz[4].explanation = keyTakeaways[4]; whyItMatters và lead cùng câu 'biết từng khái niệm ... không giống với viết được một chương trình'. Lời giải quiz chép thân bài thay vì dạy thêm vì sao nhiễu sai (chuẩn mục 5.3).",
+      "nguon": null,
+      "de_xuat": "Viết lại explanation của từng câu quiz để nói vì sao các phương án nhiễu sai (vd. kiểm tra ở đầu không làm chương trình nhanh hơn), và cho callout sections[3] một ví dụ cụ thể thay vì nhắc lại câu mở đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Đọc vào, kiểm tra, xử lý, rồi xuất kết quả ra",
+      "loai": "quiz",
+      "vi_sao": "Câu định nghĩa thuần, và ba nhiễu ('Xuất kết quả ra trước, rồi mới đọc dữ liệu vào', 'Xử lý trước khi đọc') là thứ tự vô lý không ai thật sự nghĩ; người học loại được bằng lẽ thường mà không cần bài. Đáp án còn là cụm từ chép nguyên keyTakeaways và là phương án ngắn nhất.",
+      "nguon": null,
+      "de_xuat": "Hỏi áp dụng: cho một đoạn mã kiểm tra dữ liệu sau khi đã cộng dồn, hỏi vì sao thông báo lỗi chỉ sai chỗ; nhiễu là các nhầm lẫn thật như gộp kiểm tra vào xử lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Lỗi chia cho không, vì số phần tử bằng không ở mẫu số",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi không nêu ngôn ngữ. Với Python sum/len thì đúng là ZeroDivisionError (đã chạy), nhưng JavaScript cho 0/0 = NaN không báo lỗi (đã chạy node), nên phương án 'Trả về giá trị rỗng' gần với hành vi JS. Bài đang dùng Python nên rủi ro thấp, nhưng nên ghi rõ.",
+      "nguon": null,
+      "de_xuat": "Thêm 'trong Python' vào câu hỏi, hoặc nhắc trong explanation rằng có ngôn ngữ trả về NaN lặng lẽ - còn nguy hiểm hơn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Khuôn hình bốn bước",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề (chuẩn mục 2.2); callout 'Dữ liệu mẫu luôn quá sạch' lại đứng dưới heading 'Viết năm dòng rồi chạy', và flow chạy qua chương trình điểm số đặt sau exercise, cách xa đoạn mã nó giải thích.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, vd. 'Mọi chương trình đều đi qua bốn chặng, và lỗi nằm ở ranh giới'; thêm heading riêng cho ý dữ liệu thật; chuyển flow lên ngay sau khối code sections[7] (flow không phải khối thực hành, nên không đụng vị trí exercise).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7].code",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in 'Điểm trung bình: 7.0' và 'Số bài đạt: 4 / 5', khớp flow sections[13]; tổng cộng dồn 8.5, 14.5, 23.5, 28.0, 35.0 đúng."
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Trung bình: 100.0' rồi ZeroDivisionError ở ngày rỗng - trượt đúng như đề mô tả."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra trùng expectedOutput từng ký tự; không có lối qua bằng sửa vặt ngoài việc kiểm danh sách rỗng."
+    },
+    {
+      "where": "sections[14].nodes.nuot-loi.text",
+      "ket_qua": "lech",
+      "ghi_chu": "Mô phỏng try/except bọc cả vòng lặp: lỗi ở dòng 41 làm bỏ qua cả lệnh in trung bình, không in con số nào."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Python sum([])/len([]) -> ZeroDivisionError; node 0/0 -> NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ham-dong-goi-mot-viec",
+      "noi_dung": "Lead bài 11 nói 'Chương trình ở bài trước dài khoảng ba mươi dòng', trong khi chương trình mẫu của bài này dài 14 dòng và exercise 5-8 dòng."
+    }
+  ],
+  "diem_manh": "Flow chạy qua chương trình điểm số với từng giá trị trung gian đúng, và exercise thất bại-trước-thành-công gắn đúng bài học về trường hợp biên.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng người hướng dẫn; nhưng cùng vài câu lặp lại ở thân bài, quiz, summary và keyTakeaways, nên đọc như một bộ lời khuyên nhắc đi nhắc lại hơn là một mạch lập luận."
+}

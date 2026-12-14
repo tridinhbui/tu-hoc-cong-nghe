@@ -1,0 +1,125 @@
+{
+  "slug": "nghia-vu-voi-nguoi-dung-va-khieu-nai",
+  "id": 1454,
+  "unit": "L062-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Song song với việc phát triển và cập nhật dần theo các tính năng được bổ sung",
+      "loai": "quiz",
+      "vi_sao": "Lời giải chỉ bác phương án 'viết sau khi hoàn thiện'; hai nhiễu còn lại (viết trước phát hành, viết song song) không được bác, và viết song song rồi cập nhật dần là cách làm người hiểu bài vẫn có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu này thành sai lầm rõ (vd. 'cập nhật điều khoản sau mỗi lần phát hành tính năng') hoặc thêm một câu trong explanation nói vì sao song song vẫn trễ so với lúc chốt luồng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Chuyển dữ liệu sang trạng thái lưu trữ và xoá hẳn sau một thời gian nhất định",
+      "loai": "quiz",
+      "vi_sao": "Xoá trễ có thời gian ân hạn là cách làm phổ biến và hợp lệ; lời giải không bác nó. Vế 'Xoá được trong ứng dụng' của đáp án cũng không được thân bài dạy (conceptTable chỉ nói phân loại dữ liệu).",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật (vd. chỉ vô hiệu hoá tài khoản mà giữ toàn bộ dữ liệu) và thêm một câu trong thân bài về đường xoá trong ứng dụng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Vì đây là yêu cầu bắt buộc về mặt pháp lý trước khi được phép thu tiền của khách",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài thuộc chuỗi 'Thị trường VN' nhưng không nêu điều luật VN nào; quy định thương mại điện tử VN có buộc công bố chính sách đổi trả/hoàn tiền trên website bán hàng, nên nhiễu này có thể đúng một phần. Chưa tra để kết luận.",
+      "nguon": null,
+      "de_xuat": "Tra quy định hiện hành; nếu đúng là bắt buộc công bố thì viết lại nhiễu, và thêm một đoạn nêu nghĩa vụ pháp lý VN cụ thể mà bài dựa vào.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Mỗi câu là một yêu cầu về dữ liệu",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading và một khối conceptTable + một callout; lập luận chính (thứ tự quyết định vì dữ liệu không ghi lại được) nằm chủ yếu ở explanation câu mở đầu, không có paragraph giải thích từng bước.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề với paragraph nối (vd. vì sao thứ tự quan trọng, cái giá khi đảo thứ tự, cách đối chiếu nghĩa vụ với dữ liệu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Đội kỹ thuật thì là người phải dựng ra thứ thực hiện được chúng.",
+      "loai": "bien-tap",
+      "vi_sao": "lead gần như chép nguyên câu của whyItMatters ('rồi đội kỹ thuật là người phải dựng ra thứ thực hiện được chúng'); conceptTable và feynman cũng lặp cùng bốn hàng.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn mới (vd. nêu ngay ví dụ một câu chính sách tốn ba tuần), và để feynman thêm điều conceptTable chưa có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].hints[1]",
+      "quote": "Để ý đơn A4: ngày thứ 7 vẫn còn nằm trong hạn.",
+      "loai": "su-pham",
+      "vi_sao": "Mã khởi đầu đã dùng days <= 7 nên gợi ý về biên A4 không chỉ ra lỗi nào; bài tập chỉ cần đổi price thành price * (1 - used). Tiêu đề hứa 'cần đúng những trường dữ liệu nào' nhưng bài chỉ là phép tính.",
+      "nguon": null,
+      "de_xuat": "Cho mã khởi đầu thiếu trường used (hoặc dùng < 7) để người học phải nhận ra dữ liệu nào cần lưu, hoặc sửa tiêu đề và gợi ý cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Một địa chỉ thư điện tử công khai",
+      "loai": "bien-tap",
+      "vi_sao": "Phương án 33 ký tự đứng cạnh các phương án ~80 ký tự, lệch khỏi dải độ dài (luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm bằng sai lầm thật (vd. kèm cam kết trả lời trong 48 giờ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].lines[0]",
+      "quote": "Một chính sách không có dữ liệu để thực hiện vẫn ràng buộc bạn; nó chỉ không thực hiện được.",
+      "loai": "bien-tap",
+      "vi_sao": "closing lặp gần nguyên ý câu trong explanation của quiz[4] ('Một chính sách không có dữ liệu để thực hiện thì chỉ là một câu văn, và câu văn đó vẫn ràng buộc bạn').",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in A2: 200000, A4: 100000 - trượt như thiết kế."
+    },
+    {
+      "where": "sections[4] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Vì đây là yêu cầu bắt buộc về mặt pháp lý trước khi được phép thu tiền của khách — quy định thương mại điện tử/bảo vệ người tiêu dùng VN hiện hành có buộc công bố chính sách hoàn tiền trước khi bán không?",
+    "hoá đơn và bản ghi giao dịch thường phải giữ theo quy định — thời hạn lưu theo Luật Kế toán và quy định bảo vệ dữ liệu cá nhân hiện hành (2026) là bao lâu?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Luận điểm 'dữ liệu không ghi thì không lấy lại được' rõ, được kéo xuyên suốt qua bài tập, feynman và kịch bản điều khoản đổi.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài mỏng (một heading) và nhiều trường lặp cùng bốn ý."
+}

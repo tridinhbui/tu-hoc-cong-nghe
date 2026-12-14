@@ -1,0 +1,117 @@
+{
+  "slug": "checklist-truoc-buoi-xem-nha-cho-tung-khach",
+  "id": 2131,
+  "unit": "L095-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "AI chỉ giỏi tiếng Anh nên bỏ sót nhiều mục viết bằng tiếng Việt",
+      "loai": "quiz",
+      "vi_sao": "Cùng với 'AI luôn viết checklist sai nên bạn phải xoá hết' và 'Để checklist dài hơn nhiều', cả ba nhiễu đều loại được ngay mà không cần hiểu bài; câu thành một phương án duy nhất (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'AI đã đọc tin đăng nên biết đủ điểm riêng của căn' hoặc 'Chỉ cần thêm mục khi khách hỏi tới'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Cầu thang, lan can, ổ điện thấp và chỗ trường học gần nhà",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 57 ký tự, ba nhiễu 37–43; là phương án dài nhất và duy nhất liệt kê nhiều mục, nên chọn được bằng độ dài và độ 'đầy đủ'.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu cùng dải độ dài và cũng là gói nhiều mục nhưng hợp với nhóm khách khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bạn nên dùng checklist AI dựng vào lúc nào trong buổi xem?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi giới hạn 'trong buổi xem' nhưng đáp án là 'Trước buổi ... và trong buổi'; nhiễu 'Chỉ dùng cho lần đầu, các lần sau không cần cập nhật' không trả lời câu 'lúc nào'. Câu chủ yếu hỏi nhớ, không áp dụng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'trong quy trình một buổi xem' và thay nhiễu không trả lời câu hỏi bằng một thời điểm sai có lý (vd. 'Chỉ trong buổi, tra khi khách hỏi').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Danh sách theo khách ngắn hơn và nhắc đúng lúc.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: vì sao AI ra danh sách chung (thiếu dữ kiện thì nó tối ưu cho 'người bất kỳ') và vì sao nó bịa tiện ích (sinh văn bản nghe hợp lý) không được giải thích từng bước; callout chỉ nói 'AI có thể tự thêm tiện ích nghe hay'.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn giải thích vì sao thiếu thông tin thì AI điền bằng chi tiết nghe hợp lý, và khi nào chi tiết đó nguy hiểm (tiện ích, pháp lý, giá).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao checklist chung không đủ",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; flow → aiLab → callout → scenario → list → closing không có heading hay đoạn nối, và list cuối gần như chép lại flow.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần 'điều chỉ bạn biết' và phần 'chi tiết AI tự thêm'; bỏ hoặc viết lại list cuối để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Checklist theo khách; điều riêng của căn do bạn thêm.",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng ý gần nguyên văn với feynman.oneLiner, keyTakeaways[1] và summary.keyIdea; list sections[8] lặp keyTakeaways (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và list cuối sao cho thêm một góc nhìn, vd. checklist là công cụ để nói trước điều bất lợi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "khách đi một mình quan tâm an ninh và đường về",
+      "loai": "su-pham",
+      "vi_sao": "Chân dung khách được nói như quy luật ('khách có con nhỏ quan tâm...', 'khách đi một mình quan tâm...'); mâu thuẫn nhẹ với chính thông điệp của bài là hỏi khách quan tâm gì thay vì đoán theo nhóm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'thường' và nhấn bước hỏi khách điều họ đã nói là quan trọng (flow bước 1).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "Vợ chồng chị Thu có con 4 tuổi",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy mô tả khách cho AI nhưng không nhắc bỏ tên, số điện thoại, thông tin định danh khi dán vào công cụ AI; lựa chọn 'good' tình cờ đã bỏ tên nhưng không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong feedback của lựa chọn good: mô tả hoàn cảnh, không cần tên hay số điện thoại khách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4], sections[5], sections[7]",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock trả [] cho flow, aiLab và scenario; không có mã để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab và tình huống dạy đúng thói quen ghi chỗ chưa biết thành câu hỏi cho chủ nhà thay vì đoán, có hệ quả cụ thể khi đoán sai.",
+  "giong_van": "Ngắn, dễ đọc, ví dụ gần nghề; nhưng một heading duy nhất, list cuối và closing lặp lại flow và keyIdea."
+}

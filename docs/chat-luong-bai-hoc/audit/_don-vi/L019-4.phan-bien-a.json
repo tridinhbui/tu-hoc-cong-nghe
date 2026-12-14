@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "chon-cau-truc-cho-bai-toan-that",
+    "where": "sections[10].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo công thức chính bài nêu (callout sections[3], summary.formula: tổng = chi phí mỗi lần × số lần), thao tác lấy top mười chiếm phần lớn tổng chi phí, không phải phần rẻ. Lý do 'chỉ vài lần mỗi giây' lập luận bằng số lần mà bỏ chi phí mỗi lần, đúng cái commonMistake bài cảnh báo. Còn nữa: sections[8] của chính bài nói 'Duyệt hết để tìm giá trị lớn nhất liên tục nghĩa là bạn cần đống', trong khi bước này lại gọi việc duyệt cả 50.000 mục vài lần mỗi giây là chấp nhận được. Kết luận vẫn đứng được về con số tuyệt đối (khoảng 1,5 ms mỗi lần quét, vài ms CPU mỗi giây), và bước 5 có bảo đo trước. Vì vậy hạ xuống Medium: kết luận không sai, cái sai là lý do đưa ra.",
+    "bang_chung": "calc.py: 1e6/3600 = 278 lần cộng/s; trang chủ 3/s → số lần chênh 93x, nhưng 3 × 50.000 = 150.000 lượt duyệt/s so với 278 → tổng chênh 540x (với 2/s: 360x, với 5/s: 900x). heapq.nlargest(10) trên dict 50.000 mục mất 1,49 ms mỗi lần. Câu trong bài, sections[8]: 'Duyệt hết để tìm giá trị lớn nhất liên tục nghĩa là bạn cần đống'."
+  },
+  {
+    "slug": "chon-cau-truc-cho-bai-toan-that",
+    "where": "sections[11].nodes.hashnow.text",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi ở node start là 'Việc đầu tiên bạn làm là gì?', tức là hỏi về QUY TRÌNH. Nhánh hashnow chọn 'vì ai cũng nói nó nhanh nhất', tức là bỏ qua bước liệt kê thao tác. Lời phán nói rõ 'Bạn chọn đúng cho thao tác chính nhưng chưa tính thao tác thứ ba': nó chê việc không cân nhắc, không chê cấu trúc. Nhánh both đến cùng cấu trúc đó nhưng sau khi đã liệt kê và chấp nhận cái giá một cách có chủ ý. Đúng đáp án mà sai cách đi thì ra kết cục bad, đó là cách chấm hợp lý cho một câu hỏi về quy trình, nên không mâu thuẫn. Còn lại một điểm nhỏ: chữ 'nhưng... phải sắp xếp từ đầu' nghe như chê cái giá, có thể viết rõ hơn là 'chưa cân nhắc'.",
+    "bang_chung": "Trong bài: start.text kết thúc bằng 'Việc đầu tiên bạn làm là gì?'. Nhãn của hashnow: 'Chọn ngay bảng băm vì ai cũng nói nó nhanh nhất'. Lời phán của hashnow: 'chưa tính thao tác thứ ba'."
+  },
+  {
+    "slug": "chon-cau-truc-cho-bai-toan-that",
+    "where": "sections[11].nodes.tree.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chính bảng tra của bài (sections[5]) định nghĩa cây tự cân bằng là 'Rẻ ở cả tra, chèn và liệt kê theo thứ tự', đúng ba thao tác của kịch bản. sections[7] thì nói 'kích thước quyết định'. Node tree tự nhận cây 'đủ nhanh ở quy mô này' mà vẫn gắn bad. Lý do 'chưa ai đo để biết có cần' cũng áp y hệt cho nhánh both, vốn cũng chưa đo gì. Tính theo công thức của bài thì cả hai đều không đáng kể: khoảng 167 lần tra mỗi giây × 13–17 phép so là khoảng 2.500 phép so mỗi giây. Người hiểu bài bảo vệ được lựa chọn cây. Hạ từ High xuống Medium vì bước 3 trong sections[2] ('chọn cấu trúc rẻ ở thao tác có tần suất cao nhất') đúng là nghiêng về bảng băm, nên both vẫn là đáp án tốt hơn theo luật bài đặt ra. Lỗi nằm ở chỗ gắn bad tuyệt đối cho một lựa chọn bài tự gọi là đủ nhanh, và ở lý do 'chưa đo' áp cho một bên mà không áp cho bên kia.",
+    "bang_chung": "calc.py: 10.000/60 = 166,7 lần tra/s; log2(10.000) = 13,3, log2(50.000) = 15,6, log2(100.000) = 16,6. sections[5] trích: 'Rẻ ở cả tra, chèn và liệt kê theo thứ tự'. node both không nhắc tới việc đo."
+  }
+]

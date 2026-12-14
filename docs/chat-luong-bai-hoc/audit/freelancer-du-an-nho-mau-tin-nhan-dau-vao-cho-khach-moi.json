@@ -1,0 +1,129 @@
+{
+  "slug": "freelancer-du-an-nho-mau-tin-nhan-dau-vao-cho-khach-moi",
+  "id": 2224,
+  "unit": "L104-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Mẫu hỏi lại ba điều, hỏi lại từ đầu như khách chưa nói gì",
+      "loai": "quiz",
+      "vi_sao": "Khách trả lời 'ok làm đi' cho chính tin hỏi lại ba điều, tức là chưa trả lời điều nào. Theo Bài 2 của chặng, trang xác nhận gom những gì khách đã nói và 'Mọi con số, ngày, tên trong trang phải có trong tin gốc' — không có gì để gom. Người hiểu Bài 1 ('Chưa hiểu việc thì chưa báo giá; hỏi lại ba điều') bảo vệ được việc hỏi lại ba điều; nhiễu này cũng đúng, chỉ bị đẩy sai bằng cụm 'như khách chưa nói gì'.",
+      "nguon": null,
+      "de_xuat": "Sửa đề cho khách đã trả lời một phần ở tin trước rồi mới nhắn 'ok làm đi', để trang xác nhận có nội dung; hoặc đổi đáp án đúng thành 'gửi lại ba điều dưới dạng ô điền sẵn để khách gật từng mục'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].text",
+      "quote": "AI không tự nhớ giọng bạn qua các cuộc trò chuyện, nên bạn cần đưa lại.",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định tuyệt đối về sản phẩm AI. Nhiều trợ lý phổ biến (ví dụ ChatGPT với tính năng Memory, Claude với memory/Projects) có ghi nhớ giữa các cuộc trò chuyện hoặc chỉ dẫn tuỳ chỉnh lưu sẵn. Cùng ý được dùng để loại nhiễu ở quiz[1] ('AI không tự học giọng bạn sau mỗi lần thử') và quiz[3] ('AI không tự học giọng bạn giữa các cuộc trò chuyện'). Lời khuyên đưa ba câu mẫu vẫn tốt, nhưng lý do được dạy như sự thật thì không còn đúng chung.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Đừng trông vào trí nhớ của AI: tuỳ công cụ và cài đặt, nó có thể không nhớ, hoặc nhớ sai. Đưa lại ba câu mẫu, hoặc lưu chúng vào phần chỉ dẫn tuỳ chỉnh.' Sửa lời giải quiz[1], quiz[3] cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "còn portfolio và gia hạn không có trong chặng này",
+      "loai": "quiz",
+      "vi_sao": "Sai về chính chương trình: Chặng 41 có Bài 11 'Viết mô tả dự án cho portfolio' (freelancer-viet-mo-ta-du-an-cho-portfolio) và Bài 15 'trang portfolio ba dự án'. Lời giải dạy người học một điều sai về lộ trình.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: 'portfolio và gia hạn thuộc phần sau của chặng, không phải phần nhận việc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[0].label",
+      "quote": "Bốn mẫu: hỏi lại, xác nhận, hỏi làm rõ, nhận hay từ chối",
+      "loai": "bien-tap",
+      "vi_sao": "Mẫu 4 được gọi hai tên khác nhau: diagram, quiz[0] và keyTakeaways[0] nói 'nhận hay từ chối', còn list sections[6].items[3], flow step 1 và application nói 'đề xuất lại giá hoặc hạn'. Người học không rõ mẫu 4 là tin từ chối hay tin thương lượng.",
+      "nguon": null,
+      "de_xuat": "Chốt một tên, ví dụ 'Mẫu 4: trả lời sau khi cân nhắc — đề xuất lại hoặc từ chối lịch sự', và dùng đúng tên đó ở mọi trường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.c.text",
+      "quote": "Bạn để mẫu nguyên như cũ, và tới khách thật thứ ba mới phát hiện mẫu thiếu hạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Nút kết thúc c dùng chung cho hai lựa chọn khác nhau: 'Bắt đầu làm ngay vì khách đã đồng ý' (nút a) và 'Bỏ qua, lần sau nhớ hỏi hạn bằng miệng' (nút b). Với lựa chọn ở nút a, người học chưa hề phát hiện mẫu thiếu hạn nên câu 'để mẫu nguyên như cũ' không khớp.",
+      "nguon": null,
+      "de_xuat": "Tách thành hai kết thúc: một cho 'bắt đầu làm ngay' (giao xong khách nói không phải cái này), một cho 'bỏ qua lỗ hổng của mẫu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "Từ bốn mảnh ghép đến bộ mẫu dùng được",
+      "loai": "su-pham",
+      "vi_sao": "Chuỗi liệt kê flow → comparison → list → callout không có đoạn nối; list bốn mẫu lặp lại flow step 1 và diagram. Thân bài có hai paragraph ngắn; vì sao một mẫu cần nhiều kiểu khách giả định (kỹ tính, cộc) để lộ lỗi chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thay list (sections[6]) bằng paragraph nói mỗi khách giả định làm lộ loại lỗi nào của mẫu (khách kỹ tính lộ lời hứa thừa, khách cộc lộ ô trống).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[1]",
+      "quote": "AI làm khuôn, bạn giữ giọng và lời hứa.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại feynman.oneLiner ('AI làm khuôn nhanh, nhưng vị bánh và lời hứa là của bạn') và summary.keyIdea; quiz[2].explanation, explanation câu mở đầu và callout cùng nói 'chỉ giữ điều bạn sẵn sàng làm'.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ: bộ mẫu là tài liệu sống, mỗi lần sửa mạnh tay là một dòng thêm vào prompt lần sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Bộ mẫu tin nhắn dùng lại gồm bốn mẫu nào theo các bài trước?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi nhớ danh sách thuần; các nhiễu quiz[3].options[2] ('sửa bằng miệng khi nói chuyện điện thoại') và quiz[4].options[3] ('Không cần mẫu nào') là phương án loại được ngay.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu chẩn đoán: cho một đoạn mẫu và hỏi nó thiếu phần nào trong bốn phần.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã. aiLab spotError: hai đoạn có error (giá tự thêm, sửa không giới hạn) đúng là hai lời hứa bài dạy cần gạch; ba đoạn còn lại khớp mẫu hỏi lại ba điều của Bài 1."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không tự nhớ giọng bạn qua các cuộc trò chuyện, nên bạn cần đưa lại. — ở 2026-11 các trợ lý phổ biến (ChatGPT Memory, Claude memory, Gemini) có ghi nhớ giữa các cuộc trò chuyện theo mặc định hay không?",
+    "AI không tự học giọng bạn giữa các cuộc trò chuyện. — cùng câu hỏi, ở quiz[3].explanation."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "freelancer-tom-tat-brief-roi-rac-thanh-mot-trang",
+      "noi_dung": "Bài 2 nói trang xác nhận chỉ chứa điều có trong tin gốc của khách; quiz[4] bài này bảo gửi trang xác nhận khi khách chưa trả lời gì ngoài 'ok làm đi'."
+    },
+    {
+      "slug": "freelancer-viet-mo-ta-du-an-cho-portfolio",
+      "noi_dung": "quiz[0].explanation nói portfolio không có trong chặng này, nhưng Bài 11 của Chặng 41 dạy viết mô tả dự án cho portfolio."
+    }
+  ],
+  "diem_manh": "Khối spotError cho người học tự bắt đúng hai lời hứa AI hay tự thêm ('giá chỉ từ', 'sửa không giới hạn'), gắn chặt với lý do mẫu sai thì sai nhiều lần.",
+  "giong_van": "Giọng thân thiện, câu ngắn và tự nhiên; ẩn dụ khuôn bánh rõ, nhưng ý 'AI làm khuôn, bạn giữ giọng' lặp ở nhiều trường và thân bài chủ yếu là khối liệt kê."
+}

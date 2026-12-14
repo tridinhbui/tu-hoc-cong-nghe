@@ -1,0 +1,116 @@
+{
+ "slug": "nhap-du-lieu-that-vao-cong-cu-thi-can-nghi-gi",
+ "id": 2551,
+ "unit": "L137-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 3,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 70.0,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[0].text",
+   "quote": "mỗi lần dán là một lần dữ liệu thật đi qua những nơi bạn chưa kiểm soát",
+   "loai": "su-pham",
+   "vi_sao": "Lý do cốt lõi của bài - dữ liệu đi đâu khi dán vào bản thử - chỉ được nêu chung chung, không giải thích ở đâu trong bài: máy chủ của dịch vụ đang chạy bản thử, lịch sử trò chuyện khi dán lỗi cho AI sửa, nhật ký, điều khoản cho phép nhà cung cấp giữ dữ liệu. Bài cũng không nối với bài 11 cùng chặng: bản thử chỉ lưu trong trình duyệt có rủi ro khác hẳn bản chạy trên dịch vụ ngoài (đúng điều scenario s1 dựa vào).",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph sections[3] thêm một đoạn '**Dữ liệu đi đâu khi bạn dán.**' liệt kê hai-ba nơi cụ thể và vì sao bạn không xoá lại được.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.explanation",
+   "quote": "Mã đơn và sản phẩm thì ít nhạy cảm hơn nhiều",
+   "loai": "ky-thuat",
+   "vi_sao": "Mã đơn thật là khoá nối ngược về khách qua hệ thống nội bộ (bài an-danh-that-va-an-danh-gia-thay-ten-bang-so-co-du-khong xếp 'số chứng từ' cùng nhóm phải bỏ hoặc thay). Bài cũng tự trộn hai cách làm không nói rõ: flow dạy sinh dòng giả hoàn toàn từ mô tả hình dạng ('không dán giá trị thật'), trong khi practicePrompt và summary.formula dạy giữ bảng thật rồi chỉ thay vài cột.",
+   "nguon": null,
+   "de_xuat": "Nói rõ trong explanation rằng mã đơn thật vẫn nối được về khách nên cũng nên thay khi đã làm bộ giả, và thống nhất summary.formula với flow (sinh dòng giả từ mô tả cột).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].items[3]",
+   "quote": "Kiểm số điện thoại giả không trùng số thật của ai.",
+   "loai": "su-pham",
+   "vi_sao": "Việc này người học không làm được: hầu hết dãy 10 số đúng đầu số di động đều có thể đang là số của ai đó, và không có cách tra. quiz[3] lấy đây làm đáp án đúng, còn cách làm thực tế ('dùng số rõ ràng là giả') chỉ xuất hiện thoáng qua trong flow và lời giải quiz.",
+   "nguon": null,
+   "de_xuat": "Đổi thành hành động làm được: 'Dùng một mẫu số giả dễ nhận ra (ví dụ cùng một dãy số 0 ở giữa) thay vì số trông như thật', và sửa quiz[3].options[2] tương ứng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[0]",
+   "quote": "Họ tên, Số điện thoại và Ghi chú tự do",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng dài 38 ký tự, ba nhiễu 10-18 ký tự; lại là phương án duy nhất liệt kê nhiều cột, nên đoán được bằng độ dài/hình dạng (luật 6 AGENTS.md).",
+   "nguon": null,
+   "de_xuat": "Viết các nhiễu thành tổ hợp nhiều cột mang sai lầm thật, ví dụ 'Họ tên và Số điện thoại, giữ Ghi chú vì chỉ là chữ tự do'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].items[2]",
+   "quote": "Nhờ AI sinh 15-20 dòng giả, có ô trống và tên dài.",
+   "loai": "bien-tap",
+   "vi_sao": "Khối list sections[8] chép lại gần nguyên bốn bước của flow sections[4], rồi đứng liền closing - hai khối liệt kê không có đoạn nối (chuẩn mục 2, luật 1 và 3).",
+   "nguon": null,
+   "de_xuat": "Thay list bằng một paragraph về bẫy thường gặp (ví dụ ghi chú tự do lẫn tên), hoặc nối list với closing bằng một câu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].lines[1]",
+   "quote": "Xoá tên mà giữ số điện thoại vẫn chưa ẩn danh.",
+   "loai": "bien-tap",
+   "vi_sao": "Ý 'xoá tên giữ số điện thoại chưa phải ẩn danh' lặp ở năm chỗ: explanation câu mở đầu, quiz[1], keyTakeaways[1], summary.commonMistake và closing, trong khi ý 'các cột ghép lại vẫn ra người' thì không xuất hiện.",
+   "nguon": null,
+   "de_xuat": "Dùng closing để thêm góc nhìn mới thay vì lặp lại.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vấn đề: mỗi cột nặng nhẹ khác nhau",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ có một heading; trực giác (đầu bếp thử trên nguyên liệu mẫu) nằm trong feynman bị gập vào 'Học sâu hơn'. Đọc riêng các heading không ra dàn ý lập luận.",
+   "nguon": null,
+   "de_xuat": "Đổi một heading/nhãn sẵn có thành mệnh đề (ví dụ trước flow: 'Mô tả hình dạng, không dán giá trị'), không thêm khối trước khối thực hành.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[3]",
+   "quote": "Là bản sao dữ liệu thật đã đổi màu phông chữ",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu gần như vô nghĩa, không ai nhầm thật (luật 3-4 AGENTS.md); tương tự quiz[3].options[1] 'Tên có hay không, vì AI luôn đặt tên rất lạ'.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Là bản sao dữ liệu thật đã xoá cột họ tên'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "an-danh-that-va-an-danh-gia-thay-ten-bang-so-co-du-khong",
+   "noi_dung": "Bài kia xếp số chứng từ vào nhóm nhãn trực tiếp phải bỏ/thay và cảnh báo mọi khoá nối ngược; practicePrompt ở đây coi mã đơn thật là ít nhạy cảm, không cần thay."
+  }
+ ],
+ "diem_manh": "Xếp cột 'Ghi chú tự do' vào nhóm nhạy cảm cao và yêu cầu bộ giả có ô trống, tên dài là những chi tiết thực tế người làm hay bỏ sót.",
+ "giong_van": "Rõ, gần gũi, câu ngắn; nhưng thân bài mỏng (một heading, một paragraph) và một ý bị lặp ở năm trường."
+}

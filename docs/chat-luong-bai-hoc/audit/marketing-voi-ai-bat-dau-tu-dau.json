@@ -1,0 +1,116 @@
+{
+  "slug": "marketing-voi-ai-bat-dau-tu-dau",
+  "id": 1770,
+  "unit": "L073-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].segments[4].text",
+      "quote": "Nhắn tin để đặt bàn trước và có chỗ ngồi yên tĩnh.",
+      "loai": "dap-an",
+      "vi_sao": "Đề bài nói người dùng chỉ đưa tên tiệm, combo, giá, ngày bán và việc đặt bàn qua tin nhắn; \"có chỗ ngồi yên tĩnh\" là một lời hứa về quán mà AI tự điền, đúng loại câu bài dạy phải bắt. Khối lại không gắn error cho đoạn này, nên người học áp dụng đúng bài sẽ bị đánh dấu \"đánh dấu nhầm\" (vẫn qua vì cho phép một lần nhầm, nhưng nhận phản hồi ngược với bài).",
+      "nguon": null,
+      "de_xuat": "Hoặc đưa \"chỗ ngồi yên tĩnh\" vào thông tin người dùng đã cung cấp trong task, hoặc bỏ vế đó khỏi đoạn để nó thật sự là câu đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[1][2]",
+      "quote": "AI giúp phác hoạ chân dung khách: họ là ai, cần gì",
+      "loai": "su-pham",
+      "vi_sao": "Bài 2 của chặng (chan-dung-khach-hang-cho-ai) dạy ngược lại: hỏi AI khách là ai là kết thúc \"bad\" trong scenario và quiz[1] nói AI chỉ đoán được khách trung bình; bảng này cũng lệch với chính khối comparison \"Quyết định bán cho ai\" thuộc phần giữ cho mình.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"AI giúp sắp xếp lời khách thật thành chân dung\" để khớp bài sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "thường đổi kết quả nhiều hơn mọi mẹo viết câu lệnh cộng lại",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một đoạn hai câu cho cơ chế chính; vì sao AI viết chung chung khi thiếu thông tin (nó chọn cách diễn đạt phổ biến nhất cho một người đọc trung bình) chỉ được nêu ở explanation câu mở đầu, không được giải thích trong thân bài, và khẳng định so sánh \"mọi mẹo cộng lại\" không có minh chứng.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trước comparison giải thích AI sinh văn bản \"trung bình\" khi không có người đọc cụ thể, kèm một cặp câu trước/sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Tăng lên 20.000 cho ấn tượng",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu \"Tăng lên 20.000 cho ấn tượng\" và \"Giữ nguyên, AI chỉ viết điều đúng\" không phải sai lầm người học thật sự mắc (AGENTS luật 3–4); câu hỏi thành chọn một trong hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, ví dụ \"Đổi thành \"hàng nghìn khách\" cho đỡ cụ thể\" (vẫn là lời bịa) hoặc \"Giữ nếu thấy hợp lý với quy mô tiệm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Chọn giúp bạn nên bán cho ai",
+      "loai": "quiz",
+      "vi_sao": "Mỗi câu quiz có một nhiễu ngắn bất thường (28–32 ký tự cạnh 60–75), ngoài dải ±20% của luật 6; đây là nhiễu bị loại ngay bằng mắt. Cùng mẫu ở quiz[1].options[0] và quiz[2].options[2].",
+      "nguon": null,
+      "de_xuat": "Viết dài các nhiễu ngắn bằng chính sai lầm sinh ra chúng, không cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Hiểu khách → AI viết nháp → bạn sửa và kiểm → đo phản ứng thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một vòng xuất hiện gần nguyên văn ở diagram, summary.formula, keyTakeaways[4] và đáp án quiz[4]; summary.action trùng câu đầu application.message.",
+      "nguon": null,
+      "de_xuat": "Giữ vòng ở diagram và quiz; viết lại keyTakeaways[4] thành hệ quả (bỏ bước nào thì hỏng gì).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Bài do AI viết luôn sai chính tả nên người đọc thấy kém chuyên nghiệp",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu câu mở đầu đều dùng khẳng định tuyệt đối (\"chặn mọi\", \"ít nhất một trăm\", \"luôn sai\") nên bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có thật, ví dụ \"Bài thiếu hình ảnh nên thuật toán ít phân phối\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu lệnh đầu tiên nói rõ người đọc là ai",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi ai đó đổi thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Câu lệnh nói về mẹ bỉm sữa…\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chan-dung-khach-hang-cho-ai",
+      "noi_dung": "Bảng feynman bài này nói \"AI giúp phác hoạ chân dung khách\", trong khi bài kia cho kết thúc bad khi hỏi AI khách là ai và quiz[1] nói AI chỉ đoán được khách trung bình."
+    }
+  ],
+  "diem_manh": "Khối spotError cho người học tự bắt con số và lời hứa AI bịa, gắn thẳng vào thông điệp chính của bài.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc cho người mới; thân bài quá mỏng và cùng một vòng làm việc lặp ở bốn trường."
+}

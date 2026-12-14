@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "doc-lich-su-chay-luong-va-tim-loi-thuong-gap",
+    "where": "sections[7].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Với công cụ phổ biến nhất, Power Automate, tài liệu chính thức ghi trường To của 'Send an email (V2)' là bắt buộc (Required = True). Nếu nội dung động cho ra người nhận trống thì hành động này nhiều khả năng báo lỗi, tức lần chạy là Thất bại chứ không phải Thành công. Vì vậy ví dụ 'ô người nhận trống mà vẫn thành công' là ví dụ yếu cho ý 'thành công chưa chắc đúng'. Trường hợp điển hình của ý đó là địa chỉ sai: máy chủ thư đã nhận thư nên bước gửi thành công, rồi thư mới bị trả về. Có ba lý do khiến lỗi không đáng mức High. (1) Câu trong bài có rào 'có thể', và vẫn có cấu hình cho ra kết quả ấy, ví dụ chỉ điền BCC qua SMTP, hoặc vòng lặp chạy trên danh sách người nhận rỗng. (2) Ý chính của khung, 'kiểm kết quả thật', vẫn đúng. (3) Đáp án quiz[2], 'xem đầu vào của bước gửi thư', vẫn là phương án đúng duy nhất trong bốn phương án, và lời giải của nó đã nêu thêm trường hợp 'sai địa chỉ'. Hệ quả là người học không bị chấm sai và không tìm sai bước, chỉ được đưa một ví dụ không sát thực tế. Cách sửa gợi ý: đổi ví dụ thành 'thư gửi tới địa chỉ gõ sai' hoặc 'ô người nhận trống hay sai địa chỉ'. Không xác minh được hành vi lúc chạy của Zapier/Make vì đã hết lượt tìm kiếm web của lượt này.",
+    "bang_chung": "https://learn.microsoft.com/en-us/connectors/office365/ - mục Send an email (V2), bảng Parameters: 'To To True email Specify email addresses separated by semicolons'"
+  }
+]

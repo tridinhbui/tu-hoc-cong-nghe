@@ -1,0 +1,124 @@
+{
+  "slug": "xac-thuc-hai-lop-vi-sao-biet-mat-khau-van-chua-du",
+  "id": 2732,
+  "unit": "L155-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Mã xác nhận chỉ được gửi khi ai đó đã nhập đúng mật khẩu và đang chờ bước hai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Không đúng như một quy tắc chung: mã một lần qua SMS/email còn được gửi khi ai đó bấm \"quên mật khẩu\", khi dịch vụ cho đăng nhập chỉ bằng số điện thoại/mã (không cần mật khẩu), hoặc khi người khác gõ nhầm số. Trong các trường hợp đó mã là lớp DUY NHẤT, nên kết luận \"lớp thứ hai đang chặn họ\" và \"tài khoản chưa bị vào\" tạo cảm giác an toàn sai. practicePrompt.explanation lặp lại cùng khẳng định: \"Mã đến khi bạn không đăng nhập nghĩa là có người đã nhập đúng mật khẩu của bạn.\"",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"thường nghĩa là có người đang thử vào tài khoản — có thể bằng mật khẩu của bạn, có thể qua nút quên mật khẩu; trong cả hai trường hợp mã là thứ còn lại giữ cửa\". Sửa cả practicePrompt.explanation.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Mã đi tới điện thoại hoặc ứng dụng của bạn, không đi tới kẻ xấu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ứng dụng tạo mã (TOTP, RFC 6238) tự sinh mã trên máy từ khoá bí mật và đồng hồ; hệ thống không gửi gì tới ứng dụng, nên khi kẻ xấu nhập đúng mật khẩu người dùng KHÔNG nhận tín hiệu nào. Bài vừa khuyên ưu tiên ứng dụng tạo mã (list, quiz[3], application) vừa dạy rằng lớp hai \"biến tin nhắn mã lạ thành tín hiệu báo động\"; comparison.right còn viết \"Bạn nhận tín hiệu báo động ngay tại thời điểm có người thử\". Người học làm theo lời khuyên sẽ chờ một báo động không bao giờ đến.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: báo động chỉ có với mã gửi qua SMS/email hoặc thông báo đẩy; ứng dụng tạo mã và khoá bảo mật chặn mà không báo, nên hãy bật cảnh báo đăng nhập lạ của dịch vụ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Lớp thứ hai nào thường khó bị chặn đứng hơn cả tin nhắn văn bản?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ có một dòng list \"Ưu tiên ứng dụng tạo mã hoặc khoá bảo mật hơn tin nhắn\" mà không nói vì sao (chiếm SIM, chuyển hướng tin nhắn). Lời giải gộp ứng dụng tạo mã với khoá bảo mật, trong khi mã từ ứng dụng vẫn bị lừa lấy qua trang giả như mã SMS; chỉ khoá bảo mật chống được lừa đảo. \"chặn đứng\" còn đọc thành \"bị ngăn lại\", ngược ý \"bị chặn bắt\".",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài về vì sao SMS yếu nhất và khoá bảo mật mạnh nhất; đổi \"chặn đứng\" thành \"đánh cắp\" hoặc \"chặn bắt\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Lưu mã dự phòng ở nơi an toàn, riêng với điện thoại",
+      "loai": "quiz",
+      "vi_sao": "Mã dự phòng chỉ xuất hiện trong thân bài ở một dòng list, không nói nó là gì, lấy ở đâu, dùng khi nào. Câu hỏi về nó dựa vào lời giải để dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: khi bật hai lớp, dịch vụ cấp một danh sách mã dùng một lần để vào khi mất điện thoại; in hoặc lưu riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Nếu cửa có thêm một khoá vân tay, họ vẫn đứng ngoài.",
+      "loai": "su-pham",
+      "vi_sao": "Ví von không khớp mô hình bài dạy: lead dùng vân tay (điều bạn là), paragraph chỉ dạy hai loại \"điều bạn biết, điều bạn có\", còn feynman ghép mật khẩu (điều bạn biết) với thẻ ngân hàng (điều bạn có). Người học khó rút ra ý cốt lõi \"hai bằng chứng khác loại\".",
+      "nguon": null,
+      "de_xuat": "Chọn một ví von nhất quán với mã PIN (biết) + thẻ (có), và nêu đủ ba loại bằng chứng một lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "kiểm tra rằng tài khoản không mang quyền quản trị toàn bộ",
+      "loai": "su-pham",
+      "vi_sao": "Mô phỏng là bảng quản trị danh tính trên đám mây (tạo người dùng, bật MFA, kiểm điều kiện notAdmin), lệch khỏi bối cảnh người dùng cá nhân của bài; yêu cầu quyền tối thiểu không được dạy trong bài.",
+      "nguon": null,
+      "de_xuat": "Thêm câu dẫn nối từ tài khoản cá nhân sang việc quản trị viên bật MFA cho người khác, và một câu về vì sao tài khoản thường không nên mang quyền quản trị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[3]",
+      "quote": "Mã lạ: không dùng, không đọc, đổi mật khẩu, báo IT.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối comparison không có paragraph nối (luật hình dạng 1); list lặp lại flow và callout. Cả bài chỉ một heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề (vd. \"Loại lớp hai quyết định bạn có được báo động hay không\") và paragraph nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Có chìa chưa đủ: cần thêm bằng chứng đúng là bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng subtitle (\"Có chìa thôi chưa đủ: cần thêm một dấu hiệu chứng minh đúng là bạn.\") và feynman.intro; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm hệ quả mới, ví dụ về loại lớp hai và giới hạn của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "yêu cầu bạn xuất trình chứng minh nhân dân",
+      "loai": "thoi-diem",
+      "vi_sao": "Theo Luật Căn cước 2023, chứng minh nhân dân hết giá trị sử dụng từ 01/01/2025; ở 2026 giấy tờ là thẻ căn cước/căn cước công dân.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"căn cước\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Mất điện thoại mà không có mã dự phòng có thể khoá bạn ngoài tài khoản, và việc lấy lại có thể mất nhiều ngày. — thời gian khôi phục tài khoản tuỳ dịch vụ, cần tra nếu muốn nêu con số"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài dạy rõ phản xạ quan trọng nhất — không đọc mã cho người gọi xin mã — và kiểm nó qua quiz, scenario và callout.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng mô hình \"mã lạ là báo động\" được lặp ở năm trường trong khi chỉ đúng với một loại lớp hai."
+}

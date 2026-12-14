@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "luong-gui-nham-nguoi-va-cach-chan-truoc",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là không khối nào trong sections (0-12) nói về thư có nội dung nhạy cảm, không nói 'không đi hàng loạt' hay 'luồng chỉ soạn bản nháp'; ý này chỉ có ở keyTakeaways[4]. Nhưng mức High bị thổi phồng: (1) thân bài dạy nguyên tắc 'Duyệt trước khi gửi' (flow bước 2, scenario s2->good, list bước 3), đủ để suy ra đáp án 'bản nháp chờ duyệt' và loại ba phương án sai (gửi tự động, gửi cả nhóm, đổi giờ chạy) vốn trái với nguyên tắc đã dạy; (2) keyTakeaways được hiển thị đầy đủ trên trang bài (components/LessonPageClient.tsx khối 'Key Takeaways'), nên người học có thấy câu này trước quiz, chỉ là không được giải thích. Lỗ hổng thật nhưng là thiếu phần dạy cho một ý phụ, không phải câu hỏi không trả lời được.",
+    "bang_chung": "Duyệt lại toàn bộ 13 khối sections: không có từ 'nhạy cảm', 'khiếu nại', 'bản nháp'. flow.steps[1]: 'Duyệt trước khi gửi ra ngoài ... dừng chờ một người xem rồi mới cho đi'. keyTakeaways[4]: 'Thư nhạy cảm không đi hàng loạt; luồng chỉ soạn bản nháp.' LessonPageClient.tsx dòng ~542-552 render lesson.keyTakeaways.map(...) toàn bộ danh sách."
+  },
+  {
+    "slug": "khong-de-mat-khau-the-to-truoc-cong-cu",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc nói thân bài không dạy 'vì sao xoá ô không đủ' và việc phải đổi mật khẩu — đọc sót ngữ cảnh. sections[4] giải thích đúng cơ chế: luồng được nhiều người xem, sao chép và lưu lịch sử, nên mật khẩu dán vào sẽ đi theo luồng tới mọi nơi — đó chính là lý do xoá ô không đủ (explanation của quiz[3] nói 'Xoá ô văn bản không xoá được các bản lưu hay nhật ký'). sections[7] scenario nhánh bad_paste cho thấy hậu quả và cách xử lý: 'Chị phải đổi mật khẩu và trả lời câu hỏi của IT' — tức đổi mật khẩu và làm việc với IT. sections[3] và callout sections[6] dặn hỏi IT/người quản lý. keyTakeaways[3] cũng hiển thị trên trang. Thân bài không có một câu mệnh lệnh 'lỡ dán thì đổi ngay', nhưng các mảnh để trả lời đều đã được dạy; còn lại chỉ là nhận xét nhẹ.",
+    "bang_chung": "sections[4]: 'luồng được nhiều người xem, sao chép và lưu lịch sử. Một mật khẩu dán vào đó sẽ đi theo luồng'. sections[7].nodes.bad_paste: 'Chị phải đổi mật khẩu và trả lời câu hỏi của IT.' sections[6]: 'Hỏi IT hoặc người quản lý cách làm đúng.'"
+  }
+]

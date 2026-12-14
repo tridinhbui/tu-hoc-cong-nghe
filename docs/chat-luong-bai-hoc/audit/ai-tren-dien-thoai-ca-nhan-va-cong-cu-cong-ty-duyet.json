@@ -1,0 +1,133 @@
+{
+  "slug": "ai-tren-dien-thoai-ca-nhan-va-cong-cu-cong-ty-duyet",
+  "id": 1859,
+  "unit": "L080-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.s1.text",
+      "quote": "Anh Sơn vừa họp xong với khách hàng lớn, có ghi âm bằng điện thoại cá nhân.",
+      "loai": "su-pham",
+      "vi_sao": "Bảng ba vùng ở sections[3] xếp 'ghi âm họp' trên điện thoại cá nhân vào vùng đỏ với kết luận 'Không làm', và câu mở đầu dạy phải hỏi trước khi ghi. Nhưng tình huống lấy việc đã ghi âm cuộc họp với khách bằng điện thoại cá nhân làm điểm xuất phát bình thường, không nhắc khách có được báo hay đồng ý không, và nhánh 'good' kết thúc 'Sếp nhận biên bản đúng giờ' như thể chỉ cần chuyển file về nơi lưu công ty là ổn. Người học rút ra đúng điều bài cấm: cứ ghi bằng điện thoại cá nhân, miễn sau đó chuyển về công ty.",
+      "nguon": null,
+      "de_xuat": "Sửa nút s1 để bản ghi là đã được khách đồng ý và ghi bằng công cụ công ty, hoặc thêm một lựa chọn ở s1/s2 xử lý chính việc đã ghi khi chưa xin phép (báo người phụ trách, hỏi khách), và để nhánh good nói rõ điều đó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Nhắn nhờ một đồng nghiệp dán hộ vào công cụ công ty, kèm toàn bộ nội dung thư",
+      "loai": "dap-an",
+      "vi_sao": "Theo chính định nghĩa vùng xanh của bài (công cụ công ty đã duyệt, tài khoản công ty), đồng nghiệp dán thư vào công cụ công ty là dùng đúng vùng xanh. Lời giải chỉ bác bằng 'chỉ chuyển rủi ro sang người khác' mà không nói rủi ro nào; nếu tin nhắn đi qua kênh chat công ty thì phương án này bảo vệ được. Đây là nhiễu cũng đúng trong bối cảnh câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ kênh sai trong phương án (vd. 'chuyển nguyên thư qua Zalo cá nhân để đồng nghiệp dán hộ'), hoặc đổi lời giải nói cụ thể chỗ dữ liệu đi ra ngoài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "ghi âm cần người tổ chức đồng ý và một công cụ công ty biết và kiểm soát được",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ nêu sự đồng ý của người tổ chức; người tham gia, nhất là khách bên ngoài, cũng phải được báo và đồng ý. Bài ghi-am-cuoc-hop-nho-xin-phep-truoc dạy 'Ai không đồng ý thì không ghi', còn ai-cho-ban-hang-truoc-va-sau-cuoc-goi dạy ghi âm phải được khách đồng ý. sections[5].items[0] lặp cùng giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'cần mọi người trong cuộc họp được báo và đồng ý (người tổ chức hỏi giúp), và một công cụ công ty kiểm soát được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts",
+      "quote": "Công cụ chưa duyệt. Chỉ dùng với kiến thức chung hay nội dung đã công khai; không dán gì thuộc về công ty.",
+      "loai": "su-pham",
+      "vi_sao": "Ba vùng trộn ba trục khác nhau (công cụ đã duyệt hay chưa, tài khoản cá nhân hay công ty, dữ liệu công khai hay nội bộ) nên không phủ hết trường hợp: công cụ chưa duyệt mà đã dán dữ liệu công ty thuộc vùng nào, công cụ đã duyệt nhưng đăng nhập tài khoản cá nhân thuộc vùng nào - bảng không nói. Thân bài cũng không có đoạn nào giải thích vì sao ranh giới nằm ở đó (ai giữ dữ liệu, điều khoản lưu và huấn luyện, khả năng thu hồi).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau bảng giải thích quy tắc phân vùng theo hai câu hỏi (công cụ có được duyệt không, dữ liệu là của ai) và nêu hai trường hợp giao nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba vùng",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có một khối paragraph nào: lead → heading 'Ba vùng' → conceptTable → heading 'Những cửa hay bị quên' → list → flow. Heading là nhãn, không phải mệnh đề; cơ chế (dữ liệu đi đâu, vì sao xoá không thu hồi được, vì sao tài khoản cá nhân không thu hồi được) chỉ nêu trong một dòng của bảng/danh sách. Lời so sánh xe máy nhà ở feynman sections[1] là phần trực giác duy nhất nhưng nằm trong mục gập 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. 'Ranh giới không nằm ở thiết bị mà ở chỗ dữ liệu được ai giữ'), thêm 1-2 paragraph giải thích cơ chế giữa conceptTable và list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.choices[1].label",
+      "quote": "Chuyển bản ghi sang nơi lưu của công ty, xong xoá bản trên điện thoại",
+      "loai": "ky-thuat",
+      "vi_sao": "Quiz[4] và sections[5] vừa dạy điện thoại có thể tự sao lưu lên đám mây cá nhân, và câu mở đầu dạy 'xoá sau họp không thu hồi được'. Nhánh good chỉ xoá trên điện thoại rồi khẳng định 'điện thoại cá nhân không còn giữ nội dung họp', bỏ qua bản sao trên đám mây cá nhân và thư mục 'đã xoá gần đây'.",
+      "nguon": null,
+      "de_xuat": "Thêm vào nhánh good: kiểm tra và xoá cả bản đồng bộ trên đám mây cá nhân và thùng rác của ứng dụng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Tài khoản cá nhân bị cấm tuyệt đối trong mọi trường hợp và ở mọi nơi",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của quiz[0] đều dựa vào từ tuyệt đối ('luôn tự xoá hết', 'luôn chậm hơn', 'cấm tuyệt đối... mọi nơi') nên bị loại ngay; quiz[4].options[1] 'luôn bị mờ' và quiz[2].options[2] (ngắn nhất, 48 ký tự, về chính tả) cùng kiểu. Câu quiz[2] còn tự nói đáp án trong thân câu hỏi ('hay gửi nội dung bạn gõ lên máy chủ'). Quiz hỏi tình huống nhưng nhiễu không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu là ngộ nhận thật: 'Tài khoản trả phí cá nhân thì dữ liệu được bảo vệ như tài khoản công ty', 'Bàn phím chỉ gửi khi bật tính năng AI nên gõ email công việc thì an toàn'; bỏ vế gợi đáp án khỏi thân quiz[2].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Công ty không quản lý được, không thu hồi được, và điều khoản dữ liệu khác",
+      "loai": "quiz",
+      "vi_sao": "Vế 'điều khoản dữ liệu khác' (lưu bao lâu, có dùng để huấn luyện không) là một phần của đáp án nhưng thân bài không dạy điều khoản tài khoản cá nhân khác tài khoản doanh nghiệp ở đâu; chỉ sections[5].items[3] nói mơ hồ 'theo điều khoản của họ'.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một câu nêu điểm khác cụ thể (mặc định dùng dữ liệu để cải thiện mô hình, thời hạn lưu, quyền quản trị) kèm lưu ý tuỳ nhà cung cấp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Ba vùng: xanh (công cụ công ty duyệt), vàng (chưa duyệt, chỉ dữ liệu công khai), đỏ (tài khoản cá nhân với dữ liệu công ty).",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một định nghĩa ba vùng lặp gần nguyên văn ở diagram, conceptTable, summary.formula và keyTakeaways[0]; ý 'khi nghỉ việc dữ liệu đi theo người' lặp ở realWorldExample, feynman, quiz[0], scenario và keyTakeaways[4]. Các vị trí sau không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ định nghĩa ở conceptTable; viết lại keyTakeaways[0] và summary.formula thành quy tắc ra quyết định ('hỏi hai câu: công cụ được duyệt chưa, dữ liệu của ai').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "bảo hiểm không cover",
+      "loai": "bien-tap",
+      "vi_sao": "Chêm 'cover' vào câu tiếng Việt thường ngày không phải thuật ngữ kỹ thuật phổ biến; 'không chi trả' tự nhiên hơn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bảo hiểm không chi trả'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Bàn phím AI trên điện thoại hay gửi nội dung bạn gõ lên máy chủ. — Các bàn phím phổ biến (Gboard, SwiftKey, Samsung Keyboard, bàn phím AI bên thứ ba) ở 2026-11 xử lý trên máy hay gửi lên máy chủ? 'hay' có quá mức không?",
+    "ghi âm cần người tổ chức đồng ý — Theo Luật Bảo vệ dữ liệu cá nhân và Nghị định 13/2023/NĐ-CP (hiệu lực ở 2026-11), ghi âm cuộc họp có người ngoài công ty cần sự đồng ý của ai?",
+    "Quy định cụ thể về ghi âm cuộc họp, dữ liệu khách hàng và thiết bị cá nhân khác nhau giữa các công ty. — Ngoài quy định công ty còn có yêu cầu pháp luật chung; có nên nêu không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "ghi-am-cuoc-hop-nho-xin-phep-truoc", "noi_dung": "Bài đó dạy mọi người trong phòng phải đồng ý ('Ai không đồng ý thì không ghi'); bài này chỉ nói cần người tổ chức đồng ý và tình huống ghi âm khách không nhắc tới sự đồng ý."},
+    {"slug": "ai-cho-ban-hang-truoc-va-sau-cuoc-goi", "noi_dung": "Bài đó dạy ghi âm phải được khách đồng ý; nhánh good của scenario ở bài này hoàn tất biên bản từ bản ghi họp với khách mà không xét khách đã đồng ý chưa."}
+  ],
+  "diem_manh": "aiLab soạn tin nhắn xin IT duyệt và câu luyện tập email trên đường công tác gắn sát việc người học sẽ làm thật, với phản hồi nói rõ vì sao từng lựa chọn sai.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài toàn khối liệt kê không có paragraph nào và hai heading là nhãn, nên đọc lead + heading + closing nghe như mục lục."
+}

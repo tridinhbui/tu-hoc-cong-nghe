@@ -1,0 +1,58 @@
+[
+ {
+  "slug": "ma-xuyen-bien-gioi",
+  "where": "quiz[3].explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "High",
+  "ly_do": "Đề hỏi trống 'Vì sao không nên viết lại ... ngay?', không có 'chính/quan trọng nhất'. Lời giải tự viết 'Ba lý do kia đều đúng', nên người chọn options[0] ('chưa có đủ bài kiểm thử') bị chấm sai cho một lý do chính lời giải thừa nhận là đúng. Đây là câu có nhiều đáp án đúng theo lời của chính bài, không phải đọc sai.",
+  "bang_chung": "lessons-data/ma-xuyen-bien-gioi.json quiz[3]: correct=2; explanation mở bằng 'Ba lý do kia đều đúng và đều là lý do để cẩn thận'; câu hỏi không có từ giới hạn."
+ },
+ {
+  "slug": "ma-xuyen-bien-gioi",
+  "where": "quiz[3].explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Tham chiếu vị trí có thật: bản gốc trong lib/lessons.ts đặt đáp án đúng ở index 0 nên 'lý do đầu' khi viết là chỉ đáp án đúng; balanceLessonQuizzes đã đảo, đáp án đúng giờ ở options[2] còn options[0] là 'chưa có đủ bài kiểm thử'. Bản en giữ cùng thứ tự và cùng câu 'The first is...'. Hạ xuống Medium vì nửa sau câu (xoá chỗ kỳ quặc là mở lại lỗi đã đóng) vẫn khớp nội dung đáp án đúng, nên người đọc kỹ suy ra được; nhưng câu chữ trực tiếp trỏ nhầm sang một phương án nhiễu.",
+  "bang_chung": "lib/lessons.ts dòng 82743-82749: options[0]='Vì phần lớn chỗ kỳ quặc là chỗ ai đó đã sửa một lỗi thật', correct:0; lessons-data: options[0]='Vì đội mới chưa có đủ bài kiểm thử...', correct=2; en options[0]='Because the new team lacks the tests...'."
+ },
+ {
+  "slug": "ma-xuyen-bien-gioi",
+  "where": "quiz[4].explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Cùng cơ chế: tác giả viết đáp án đúng ở index 0 ('Giá trị đầu'), dữ liệu sinh ra đặt nó ở options[3], options[0] là 'đo được chênh lệch hiệu năng'. 'Giá trị đầu thì hết hạn' giờ trỏ vào phương án nhiễu. Bản en lặp 'The first one expires' với options[0] cũng là performance gap. Medium vì phần còn lại của câu vẫn mô tả đúng đáp án.",
+  "bang_chung": "lessons-data/ma-xuyen-bien-gioi.json quiz[4]: correct=3 ('Nó phơi ra khác biệt...'), options[0]='Nó giúp đo được chênh lệch hiệu năng...'; en options[0]='It measures the performance gap...'."
+ },
+ {
+  "slug": "mo-hinh-tc-nganh-dac-thu",
+  "where": "explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Tính lại: nền 2.000 rps cả ngày, 180 giây ở 80.000 rps cho trung bình ngày = 2.000 + 78.000×180/86.400 ≈ 2.162,5 rps, không phải 10.000. Muốn trung bình 10.000 thì cửa sổ lấy trung bình phải chỉ ≈ 1.755 giây (~29 phút), điều bài không nói. Thêm nữa 80.000 so với 10.000 chỉ gấp 8 lần, nên 'chênh nhau hàng chục lần' cũng phóng đại. Lỗi có thật nhưng là ví dụ minh hoạ trong phần giải thích câu mở đầu, ý chính (trung bình che đỉnh) vẫn đúng, nên Medium thay vì High.",
+  "bang_chung": "python: 2000+(80000-2000)*180/86400 = 2162.5; (80000-2000)*180/8000 = 1755.0 giây"
+ },
+ {
+  "slug": "mo-hinh-tc-nganh-dac-thu",
+  "where": "sections[11].nodes.b.text",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Low",
+  "ly_do": "Đề scenario: 20 yêu cầu/phút trung bình, lựa chọn a nói rõ 'trung bình mỗi phút trong ngày'. 20×1.440 = 28.800/ngày; 90% = 25.920 trong 120 giây = 216 rps. 'Khoảng 150' lệch ~30% (150 chỉ ra nếu chia cho 180 giây = 144). Lỗi số có thật trong bài dạy phép tính dung lượng, nhưng con số không được dùng tiếp, không chấm điểm, và nhận định ở nút c ('gấp hàng trăm lần') vẫn đúng với 216 (≈648 lần). Nên Low chứ không High.",
+  "bang_chung": "python: 28800*0.9/120 = 216.0; 28800*0.9/180 = 144.0"
+ },
+ {
+  "slug": "mo-hinh-tc-nganh-dac-thu",
+  "where": "quiz[4].explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Bản gốc lib/lessons.ts đặt 'Thêm gấp đôi máy thì cái gì không nhân lên theo' ở index 0 (correct:0), nên 'Câu đầu' khi viết là đúng. Dữ liệu sinh ra đặt nó ở options[2], options[0] là 'Hệ thống đang chạy trên loại máy nào...'. Bản en cùng thứ tự, lặp 'The first decides...'. Medium vì vế sau câu ('nếu câu trả lời là có thứ không nhân lên') vẫn chỉ đúng đáp án.",
+  "bang_chung": "lib/lessons.ts dòng 82933-82941: options[0]='Thêm gấp đôi máy thì cái gì không nhân lên theo', correct:0; lessons-data quiz[4] correct=2, options[0]='Hệ thống đang chạy trên loại máy nào...'."
+ },
+ {
+  "slug": "mo-hinh-tc-nganh-dac-thu",
+  "where": "quiz[3].options[3]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Phương án nhiễu mô tả đúng số hạng coherency của Universal Scalability Law (Gunther): C(N) = N / (1 + σ(N−1) + κN(N−1)); số hạng κN(N−1) tăng theo bình phương và là cơ chế kinh điển làm thông lượng GIẢM khi thêm nút, khớp đúng 'thậm chí giảm' trong đề. Đề không nói các máy phục vụ là phi trạng thái, và lời giải chỉ khẳng định hình dạng nút thắt dùng chung, không nói vì sao phương án này sai. Người hiểu sâu bảo vệ được nó. Hạ xuống Medium: trong ngữ cảnh bài (máy phục vụ trước một CSDL ghi duy nhất), đáp án được khoá là cách đọc hợp lý nhất cho 'thường gặp'. Không tra được nguồn trên web lần này (đã hết lượt tìm kiếm); bằng chứng là công thức USL chuẩn.",
+  "bang_chung": "USL (Gunther): C(N)=N/(1+σ(N−1)+κN(N−1)); κ>0 cho C(N) đạt đỉnh rồi giảm. Không có URL vì đã hết lượt WebSearch."
+ }
+]

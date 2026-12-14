@@ -1,0 +1,130 @@
+{
+  "slug": "mini-project-phieu-phong-van-mot-vi-tri",
+  "id": 2009,
+  "unit": "L082-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3]",
+      "quote": "Ghi chú sau buổi phỏng vấn nên hoàn tất khi nào?",
+      "loai": "quiz",
+      "vi_sao": "Thời điểm hoàn tất ghi chú (trong ngày, trước người tiếp theo) và lý do (trí nhớ phai, chi tiết lẫn giữa ứng viên) không có trong phần thân hiển thị: list ở sections[3] chỉ nêu nội dung mẫu ghi chú, flow sections[4] không nói thời điểm. Ý này chỉ xuất hiện ở scenario sections[8] (khối thực hành thứ hai, nằm trong mục gập 'Học sâu hơn'), ở closing và keyTakeaways. Khái niệm bị hỏi mà thân bài chỉ dạy ở closing.",
+      "nguon": null,
+      "de_xuat": "Làm giàu trong khối: thêm vào sections[4].steps[3].detail hoặc sections[3].items[3] một câu nói ghi chú hoàn tất trước người tiếp theo và vì sao (chi tiết lẫn giữa các ứng viên).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI chỉ tóm lại được cái bạn ghi",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: công cụ ghi âm/chép lời cuộc họp tóm tắt từ bản chép lời của buổi phỏng vấn, không chỉ từ ghi chú tay. Lý do đúng để loại phương án là ghi chú/bằng chứng phải do người phỏng vấn tự hoàn tất và bản AI có thể thêm bớt (bài 11 của chặng dạy đúng điều đó), không phải vì AI chỉ có đầu vào là ghi chú.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Bản tóm tắt của AI vẫn phải được đối chiếu, và chờ nó là trì hoãn việc của bạn - ghi chú của bạn mới là nguồn để đối chiếu.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Phiếu chấm: cột bằng chứng riêng, cột điểm 1-3-5 riêng.",
+      "loai": "su-pham",
+      "vi_sao": "Thang 1-3-5 xuất hiện ở list, application và aiLab nhưng không nơi nào nói mỗi mức nghĩa là gì, vì sao bỏ 2 và 4, hay vì sao tách bằng chứng khỏi điểm. Bài liền trước (Chặng 30 bài 9) dùng thang 1 đến 5 và phiếu ba cột, bài này dùng 1-3-5 và phiếu bốn cột mà không nối hai cách.",
+      "nguon": null,
+      "de_xuat": "Đổi list sections[3] (hoặc làm giàu item) để nói: 1 = không có bằng chứng, 3 = có nhưng chưa đủ, 5 = bằng chứng rõ khớp dấu hiệu tốt; bỏ mức giữa để buộc người chấm chọn theo bằng chứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "Bốn thứ trong một bộ phiếu",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có khối paragraph nào: lead → feynman → list → flow → comparison → aiLab → scenario → closing. Không đoạn nào giải thích vì sao tiêu chí phải đi trước câu hỏi, vì sao ô bằng chứng tách khỏi ô điểm, vì sao 3-5 tiêu chí; các lý do này chỉ nằm trong explanation của quiz. Hai heading là nhãn ('Bốn thứ trong một bộ phiếu') hơn là mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list sections[3] thành paragraph nhiều đoạn mở bằng cụm in đậm (**Tiêu chí trước.** … **Bằng chứng tách khỏi điểm.** …); đổi heading sections[2] thành mệnh đề, ví dụ 'Tiêu chí quyết định câu hỏi, không phải ngược lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bốn bài trước dạy từng mảnh.",
+      "loai": "su-pham",
+      "vi_sao": "Bốn bài trước (Chặng 30 bài 6-9) là thiên lệch khi AI lọc CV, che thông tin CV, câu hỏi tình huống và chấm điểm phỏng vấn. Mảnh 'tiêu chí' được dạy ở bài 4-5, còn 'mẫu ghi chú sau buổi' là mảnh mới, chưa bài trước nào dạy (bài 11 mới nói về ghi chú). Câu nối bài trước vì vậy không khớp nội dung. Lead lặp gần nguyên ý ('ghép các mảnh của bốn bài trước').",
+      "nguon": null,
+      "de_xuat": "Nêu đích danh: tiêu chí từ bài 4, câu hỏi tình huống từ bài 8, phiếu chấm theo bằng chứng từ bài 9; nói rõ mẫu ghi chú là phần mới của bài này. Viết lại lead để không chép whyItMatters.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0]",
+      "quote": "Trình tự đúng để làm bộ phiếu phỏng vấn là gì?",
+      "loai": "quiz",
+      "vi_sao": "Hỏi lại đúng câu mở đầu (cùng trình tự tiêu chí → câu hỏi → phiếu chấm, cùng đáp án), trong khi ý này đã lặp ở explanation, diagram, keyTakeaways[0], summary.formula và closing[0]. Một câu quiz mất vào việc nhắc lại thay vì hỏi áp dụng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu chẩn đoán: cho một phiếu có câu hỏi không gắn tiêu chí nào và hỏi sửa chỗ nào trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Gửi ngay cho các ứng viên để họ chuẩn bị trước",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu gần như vô nghĩa, bị loại ngay mà không cần hiểu bài: 'In ngay, vì AI đã viết đầy đủ và chuyên nghiệp', 'Tuỳ hứng của từng người phỏng vấn trong buổi đó', 'Không cần, vì phiếu chấm đã có điểm rồi', 'Điểm số dự kiến trước khi phỏng vấn'. Câu bốn phương án thành câu hai phương án; không phương án nhiễu nào là sai lầm mà một người đã đọc bài có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Giữ cả 6 tiêu chí AI đề xuất vì đều liên quan tới việc', 'Ghi điểm trước rồi điền bằng chứng sau buổi cho kịp giờ', 'Dùng một tiêu chí chung cho mọi vị trí để dễ so'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1]",
+      "quote": "Ô 'bằng chứng' trong phiếu chấm nên ghi gì?",
+      "loai": "quiz",
+      "vi_sao": "Định nghĩa bằng chứng ('điều ứng viên đã nói hoặc làm, ghi gần đúng lời của họ') không có trong thân bài này, chỉ có trong quiz và practicePrompt; bài dựa vào bài 9 của chặng. practicePrompt hỏi gần cùng ý (cột bằng chứng), nên hai câu kiểm cùng một điều.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].items[2] với một ví dụ ô bằng chứng ghi đúng và một ví dụ ghi sai; đổi một trong hai câu sang hỏi cách chấm điểm từ bằng chứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Chọn tiêu chí gắn với việc, rồi câu hỏi cho từng tiêu chí, rồi phiếu chấm",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài nhất duy nhất (73 ký tự so với 54-58) ở câu mở đầu, quiz[0] và quiz[1]; cộng với nhiễu yếu, câu mở đầu đoán được bằng độ dài.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một phương án nhiễu bằng chính sai lầm của nó thay vì cắt đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Nhờ AI viết trọn bộ rồi in luôn sẽ mang theo cả câu đời tư hoặc tình huống không có thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Nói quá: không phải lần nào bản nháp AI cũng có câu đời tư; điều đúng là bạn không biết nó có hay không vì chưa đọc.",
+      "nguon": null,
+      "de_xuat": "Đổi 'sẽ mang theo' thành 'có thể mang theo, và bạn không biết vì chưa đọc lại'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[7] aiLab.responses[0].text", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise hay mã trong question; chỉ có bảng dạng markdown trong phản hồi aiLab, thiếu dòng phân cách tiêu đề '| --- |' nên nếu hiển thị như markdown sẽ không thành bảng, nhưng đây là văn bản mô phỏng."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "cham-diem-phong-van-khong-bi-anh-huong-cam-tinh", "noi_dung": "Bài 9 dùng phiếu ba cột với thang 1 đến 5; bài này dùng phiếu bốn cột với thang 1-3-5 mà không nói vì sao đổi. Bài 9 còn khoá 'Ghi kết luận ngay sau buổi phỏng vấn cho khỏi quên' là sai, trong khi bài này dạy điền nốt ghi chú và điểm ngay sau buổi, trước người tiếp theo - không mâu thuẫn trực tiếp (ghi chú/điểm khác kết luận) nhưng người học dễ đọc thành hai lời khuyên ngược nhau."}
+  ],
+  "diem_manh": "Việc thực hành gắn chặt với công việc thật: aiLab lắp prompt theo ba tiêu chí cụ thể, scenario mười phút trước buổi phỏng vấn và application làm ra được một bộ phiếu trong 20 phút.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ẩn dụ danh mục kiểm tra của phi công hợp lý nhưng nằm trong khối feynman bị gập; phần thân là chuỗi list → flow → comparison không có đoạn văn nào giải thích vì sao, và cùng một câu 'tiêu chí trước, câu hỏi sau' lặp ở sáu vị trí."
+}

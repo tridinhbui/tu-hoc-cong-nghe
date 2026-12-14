@@ -1,0 +1,129 @@
+{
+  "slug": "bat-loi-bang-so-sanh-bao-gia-do-ai-lap",
+  "id": 2142,
+  "unit": "L096-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao AI dễ lập bảng đẹp nhưng vẫn sai số?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi về cơ chế (AI sinh chữ nghe hợp lý chứ không tính như bảng tính) nhưng thân bài không dạy điều này ở đâu cả: lead, paragraph, flow, aiLab, callout, scenario đều chỉ nói AI có thể sai, không nói vì sao. Lời giải thích \"AI sinh chữ theo xác suất\" chỉ xuất hiện trong explanation của chính câu quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sau heading một đến hai câu về cơ chế: mô hình sinh từng chữ số như sinh chữ, nên một con số có thể đúng dạng mà sai giá trị; và nêu giới hạn — công cụ có chạy bảng tính/mã thì tính đúng hơn nhưng vẫn có thể chép sai đầu vào.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "AI cộng thêm mười phần trăm thuế vào một báo giá đã gồm thuế. Lỗi này gọi là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi mô tả nguyên văn đáp án (\"cộng thêm thuế vào giá đã gồm thuế\" → \"Cộng thuế hai lần\"); ba nhiễu là ba lỗi khác hẳn, không ai hiểu câu hỏi mà chọn nhầm. Câu chỉ kiểm việc đọc tên lỗi.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu chẩn đoán từ số: \"Báo giá ghi 5.000 đã gồm thuế, bảng ghi 5.500\" và nhiễu là các lỗi cho ra số gần đó (5.400 = thuế 8% cộng nhầm, 5.000 × 1,1 × 1,1...).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Phải là 52.000.000 vì thêm ba số không cho chắc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa (\"thêm ba số không cho chắc\") và \"1.000 x 520\" không gắn với lỗi nào người học thật mắc; cả hai bị loại ngay, câu hỏi thành chọn giữa hai phương án (AGENTS.md luật 3–4). Lời giải còn nói \"Hai đáp án còn lại\" trong khi có ba phương án còn lại.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu mang lỗi thật: \"Sai, phải là 5.720.000 (= 5.200.000 × 1,1) vì dòng tổng phải gồm thuế\" — câu này còn dạy phân biệt tổng trước/sau thuế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Lấy vài dòng và đối chiếu từng cột với file gốc",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án mở đầu (và feynman \"so vài dòng\", application \"ít nhất ba dòng\") khuyên kiểm mẫu vài dòng, trong khi explanation nói \"so từng con số\", flow nói \"Với mỗi nhà\", và chính lỗi trong bài nằm ở một dòng cụ thể (B) — kiểm mẫu bỏ sót dòng đó là ra đúng quyết định sai mà bài cảnh báo. Với bảng dùng để duyệt chi tiền, dòng tổng và cột thuế phải kiểm hết.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành \"Đối chiếu từng dòng với file gốc, tự tính lại dòng tổng\" và nói rõ khi nào được kiểm mẫu (bảng dài, cột chép nguyên) và khi nào không (cột tính tiền).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "phần lớn lỗi rơi vào ba nhóm: thuế bị tính hai lần hoặc không tính, một dòng hay một khoản phí bị bỏ sót, và đơn vị bị nhầm giữa cái với thùng",
+      "loai": "su-pham",
+      "vi_sao": "Ba nhóm được NÊU nhưng không giải thích vì sao mỗi nhóm xảy ra (AI không phân biệt \"đã gồm thuế\" ở câu cuối tin nhắn, bỏ phí ghi ở chú thích...), và bỏ qua hai lỗi mà chính bài kiểm: phép tính sai (quiz[1], flow bước 4) và kết luận dẫn xuất sai theo (aiLab \"B đắt nhất\").",
+      "nguon": null,
+      "de_xuat": "Với mỗi nhóm thêm một câu \"vì sao AI hay mắc\" và \"dấu hiệu nhận ra\" (vd. lệch đúng 10% là thuế cộng hai lần, như practicePrompt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba loại lỗi hay gặp",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài và là nhãn chứ không phải mệnh đề; flow, aiLab, scenario không có heading dẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề (\"Bảng sai thường sai ở ba chỗ có tiền\") và thêm heading trước flow (\"Đối chiếu theo cột, tự tính dòng tổng\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Bảng AI lập nhanh nhưng phải đối chiếu từng cột với file gốc trước khi gửi.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng `summary.keyIdea` (\"Bảng AI lập là bản nháp: đối chiếu từng cột với file gốc trước khi gửi.\") và `keyTakeaways[0]`.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc: lỗi nhỏ ở một ô kéo theo kết luận sai (như \"B đắt nhất\"), nên kiểm cả câu nhận xét chứ không chỉ con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "Đơn cần 1.000 cái, thuế 10 phần trăm.",
+      "loai": "thoi-diem",
+      "vi_sao": "Thuế GTGT 10% là mức chuẩn, nhưng nhiều mặt hàng đang áp mức giảm 8% tới hết 2026; bài lấy 10% làm giả định minh hoạ (callout có ghi số minh hoạ) nên không sai, nhưng không nhắc người học rằng thuế suất phải đọc từ báo giá/hoá đơn chứ không mặc định 10%.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu trong callout: \"thuế suất áp dụng cho từng mặt hàng có thể khác 10% — lấy theo báo giá hoặc hỏi kế toán\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].segments",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: A 5.200.000 × 1,1 = 5.720.000; B sai 5.500.000 × 1,1 = 6.050.000, đúng 5.500.000; C 4.800.000 × 1,1 = 5.280.000, cộng phí giao 300.000 = 5.580.000 (hoặc 5.610.000 nếu phí giao chịu thuế). B rẻ nhất, khớp lời giải các đoạn lỗi và realWorldExample."
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "4.400 × 1,1 = 4.840."
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "1.000 × 5.200 = 5.200.000; nhiễu 1.000 × 520 = 520.000 khớp số ghi cạnh."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "\"Đơn cần 1.000 cái, thuế 10 phần trăm.\" — mức thuế GTGT áp dụng cho hộp carton/bao bì giấy ở 2026-11 là 10% hay đang được giảm còn 8%"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối spotError có số liệu tính đúng, lỗi được cài có thật (thuế cộng hai lần, quên phí giao, kết luận sai theo), và practicePrompt dạy một dấu hiệu chẩn đoán có thể dùng ngay (lệch đúng 10%).",
+  "giong_van": "Câu ngắn, rõ, tự nhiên; heading duy nhất là nhãn và closing lặp keyIdea nên mạch lập luận mỏng."
+}

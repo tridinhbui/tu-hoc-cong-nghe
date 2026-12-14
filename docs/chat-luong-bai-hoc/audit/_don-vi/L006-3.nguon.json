@@ -1,0 +1,36 @@
+{
+  "unit": "L006-3",
+  "claims": [
+    {
+      "slug": "tiem-lenh",
+      "where": "whyItMatters (lặp lại ở quiz[4].question: \"Vì sao họ lỗ hổng này vẫn phổ biến sau hai mươi năm?\")",
+      "quote": "Đây là họ lỗ hổng cổ điển nhất và vẫn nằm trong nhóm phổ biến nhất sau hai mươi năm.",
+      "claim": "Injection vẫn thuộc nhóm lỗ hổng phổ biến nhất sau hai mươi năm.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://top10.owasp.org/2025", "trich": "A05:2025 - Injection"},
+        {"url": "https://phrack.org/issues/54/nt-web-technology-vulnerabilities.html", "trich": "People can possibly piggyback SQL commands into your statements."}
+      ],
+      "de_xuat": "Đổi \"sau hai mươi năm\" thành \"sau gần ba mươi năm\" (ở cả whyItMatters và quiz[4].question); có thể nêu Injection đứng thứ 5 trong OWASP Top 10:2025.",
+      "ghi_chu": "Ý chính đúng: OWASP Top 10:2025 xếp Injection hạng A05 (bản 2021 là A03, nên đã tụt hạng nhưng vẫn trong Top 10). Mốc thời gian bị nói non: SQL injection được mô tả công khai trong Phrack số 54, ngày 25/12/1998 (rain.forest.puppy), tức khoảng 28 năm tính tới 2026-11. \"Hai mươi năm\" không sai, nhưng là con số đã cũ."
+    },
+    {
+      "slug": "kich-ban-chen-vao-trang",
+      "where": "sections[4].text (callout \"Khung làm việc đã làm phần lớn việc này\"); lặp lại ở sections[6].steps[2].detail",
+      "quote": "Các khung giao diện hiện đại mặc định mã hoá đúng ngữ cảnh, nên rủi ro tập trung ở những chỗ bạn cố tình đi vòng qua cơ chế đó để chèn nội dung thô.",
+      "claim": "React/Vue/Angular mặc định mã hoá đúng mọi ngữ cảnh, nên rủi ro chỉ nằm ở chỗ cố tình đi vòng (chèn HTML thô).",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://vuejs.org/guide/best-practices/security.html", "trich": "potential security issue if the URL has not been \"sanitized\""},
+        {"url": "https://react.dev/blog/2024/04/25/react-19-upgrade-guide", "trich": "Error for javascript URLs in src and href"},
+        {"url": "https://legacy.reactjs.org/blog/2019/08/08/react-v16.9.0.html", "trich": "this pattern continues to work, but it will log a warning."},
+        {"url": "https://angular.dev/best-practices/security", "trich": "Angular automatically sanitizes the URL, disables the dangerous code"},
+        {"url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html", "trich": "this does not replace application-specific URL validation"}
+      ],
+      "de_xuat": "Viết lại cho hẹp: \"Các khung giao diện hiện đại mặc định mã hoá văn bản và giá trị thuộc tính, nên phần lớn rủi ro nằm ở chỗ bạn chèn HTML thô (dangerouslySetInnerHTML, v-html, bypassSecurityTrust...). Địa chỉ do người dùng nhập đặt vào href/src vẫn phải tự kiểm tra (chỉ cho phép http/https): Vue không chặn javascript:, React chỉ chặn từ bản 19.\"",
+      "ghi_chu": "Đúng với ngữ cảnh văn bản và HTML: cả ba khung đều tự mã hoá, và có cửa thoát rõ ràng (dangerouslySetInnerHTML, v-html, bypassSecurityTrust*). Sai ở chữ \"đúng ngữ cảnh\" khi nói chung cho cả ba và cho ngữ cảnh URL. Vue tự ghi trong tài liệu rằng :href gắn với địa chỉ của người dùng là một rủi ro, và khuyên kiểm tra phía máy chủ. React 16.9–18 chỉ cảnh báo javascript: URL; React 19 mới chặn. Angular làm sạch URL. Vậy người học dùng Vue, hoặc React ≤18, mà gắn địa chỉ người dùng vào href là để hở một lỗ XSS dù không hề \"cố tình đi vòng\". Mục dữ liệu nhúng trong <script> (ví dụ chuỗi trạng thái khi render phía máy chủ): chưa tìm được tài liệu chính thức để xác minh, vì hạn mức tìm kiếm của lượt chạy đã hết."
+    }
+  ]
+}

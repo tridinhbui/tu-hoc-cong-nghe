@@ -1,0 +1,114 @@
+{
+  "slug": "muc-tieu-hoc-va-cach-do-tien-bo",
+  "id": 268,
+  "unit": "L022-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[12].lines[1]",
+      "quote": "Chặng sau là Git",
+      "loai": "su-pham",
+      "vi_sao": "Bài này là Bài 7 của Chặng 1; track-stages.ts xếp tiếp Bài 8 (tu-dong-hoa-thoi-quen-hoc) và Bài 9 (chong-quen-giu-lai-thu-da-hoc) trong cùng chặng. Closing tổng kết chặng và chuyển sang Git là sai vị trí; lead ('Chặng này mở đầu bằng máy tính và khép lại bằng chính bạn') cũng lệch vì Bài 1 của chặng là đo thời gian.",
+      "nguon": null,
+      "de_xuat": "Đổi closing thành nối sang Bài 8 (tự động hoá thói quen) bằng nội dung, chuyển câu tổng kết chặng sang Bài 9.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Học công nghệ thất bại phần lớn vì không đo được, chứ không phải vì khó.",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định nhân quả về lý do bỏ học nêu như sự kiện, không nguồn, và được nhắc lại ở whyItMatters ('hiếm khi bỏ vì bài khó') và lead ('phần lớn người bỏ cuộc...').",
+      "nguon": null,
+      "de_xuat": "Nói mềm thành nhận định ('một lý do hay gặp') hoặc dẫn nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "cảm giác giậm chân bào mòn động lực nhanh hơn bất kỳ bài khó nào",
+      "loai": "bien-tap",
+      "vi_sao": "lead gần trùng nguyên câu với whyItMatters ('cảm giác giậm chân tại chỗ bào mòn động lực nhanh hơn bất kỳ khái niệm khó nào') - hai vị trí đầu bài nói cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại một trong hai để thêm góc nhìn (vd. lead nói bài này dựng ba thước đo nào).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].steps[0].detail",
+      "quote": "là có trạng thái xong để người khác mở lên kiểm trong mười giây",
+      "loai": "bien-tap",
+      "vi_sao": "flow lặp lại gần nguyên văn comparison sections[3] (cùng ví dụ 'Học JavaScript cho vững' → trang ghi chú, cùng 'mười giây'), và các bước còn lại lặp callout, paragraph, list; quiz[0].explanation và practicePrompt nhắc tiếp. Khối hình không thêm gì so với thân bài.",
+      "nguon": null,
+      "de_xuat": "Cho flow một vai trò riêng, vd. một tuần mẫu đi qua các bước với số liệu thật của người học.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "buộc bạn diễn đạt lại điều mình tưởng đã hiểu",
+      "loai": "quiz",
+      "vi_sao": "Nửa sau đáp án đúng (viết ghi chép công khai là phép thử hiểu bài) không được thân bài dạy; sections[9] chỉ nói đẩy mã lên kho công khai vì lịch sử commit đều đặn. Người học chọn được nhờ nửa đầu, nhưng câu hỏi chấm một ý chỉ có trong lời giải.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[8] hoặc list: viết lại khái niệm cho người khác đọc là phép thử 'tạo ra' chứ không chỉ 'nhận ra'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chỉ lựa chọn đầu có trạng thái xong",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng giòn nếu thứ tự thay đổi.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Chỉ trang ghi chú có trạng thái xong...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "cộng đồng không sửa lỗi hộ ai cả",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định tuyệt đối để bác một phương án nhiễu; issue/PR từ người lạ vẫn xảy ra, chỉ hiếm với kho người mới.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'và hiếm ai sửa lỗi hộ một kho mới tập'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[2]",
+      "quote": "Đẩy mã lên kho công khai, kể cả mã xấu",
+      "loai": "su-pham",
+      "vi_sao": "Khuyên công khai mã ngay ở Chặng 1 mà không một lời về việc không đẩy bí mật (khoá, mật khẩu, .env) - bài trước vừa dùng id_ed25519 làm ví dụ bí mật bị lộ.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu: 'trừ khoá và mật khẩu - kiểm trước khi đẩy'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Học công nghệ thất bại phần lớn vì không đo được, chứ không phải vì khó. — có nghiên cứu nào về lý do bỏ học tự học công nghệ không?",
+    "Một hồ sơ ứng viên chuyển nghề thường được đọc trong chưa tới một phút. — nguồn cho thời gian đọc hồ sơ?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt đầu vào/đầu ra và 'nhận ra' với 'tạo ra' được giải thích có lý do, và scenario nhiều nhánh gắn đúng ba thói quen (ngưỡng kẹt, nhật ký, tự viết lại) vào một tình huống cụ thể.",
+  "giong_van": "Văn tự nhiên, heading là mệnh đề nối nhau; nhưng cùng một ý (trạng thái xong kiểm chứng trong mười giây, bào mòn động lực) lặp ở nhiều trường, và vài khẳng định thực nghiệm nêu như sự kiện."
+}

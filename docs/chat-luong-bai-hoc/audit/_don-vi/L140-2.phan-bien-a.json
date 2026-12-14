@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "du-an-nho-dua-mot-trang-tinh-len-mang-thu-nghiem",
+    "where": "sections[7].nodes.s2.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép suy 'Vậy trang chỉ mở được trong mạng công ty' không đứng được từ dữ kiện: máy công ty (mạng công ty, đang đăng nhập tài khoản quản lý) mở được, điện thoại 4G (mạng khác, thường không đăng nhập) không mở được, tức hai biến mạng và phiên đăng nhập bị gộp làm một. Ngay câu sau bài lại nói nguyên nhân là 'chưa công khai', tức là quyền truy cập chứ không phải mạng, nên câu tự mâu thuẫn. Bối cảnh sim là chỗ chứa tệp kiểu object storage ('bật chế độ trang web và công khai'), ở đó quyền đọc gắn với chính sách hoặc tài khoản, không gắn với dải mạng (trừ khi có chính sách giới hạn IP, điều bài không nêu). Hệ quả là phép thử 'mở bằng 4G' bài dạy cũng thiếu điều kiện 'không đăng nhập' (cửa sổ ẩn danh). Tuy vậy, lựa chọn đúng của kịch bản (kiểm lại bước công khai) vẫn đúng, và vế 'đồng nghiệp cùng mạng công ty cũng không mở được' của người audit thì phụ thuộc nền tảng, chưa chứng minh được chung. Lỗi là sai mô hình cơ chế trong một nút kịch bản, nên hạ xuống Medium.",
+    "bang_chung": "sections[4].steps[2]: 'Bật chế độ trang web và công khai' ; sections[1].rows[1]: 'Công khai trang: ai có đường dẫn đều mở được', tức công khai được định nghĩa theo quyền, không theo mạng; s2 kết luận theo mạng rồi nói nguyên nhân là 'chưa công khai'."
+  },
+  {
+    "slug": "o-khoa-https-nghia-la-gi-va-khong-nghia-la-gi",
+    "where": "sections[11].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài định nghĩa 'miền gốc' là 'hai nhãn cuối của host' mà không nói giới hạn. Với đuôi hai cấp của Việt Nam (.com.vn, .gov.vn), đúng chính các đuôi ngân hàng và cơ quan dùng, quy tắc này trả về chính cái đuôi. Lời giải thích bài tập chỉ ghi 'chỉ là một phép kiểm tên miền, không thay cho việc tự gõ địa chỉ', không nhắc đuôi nhiều cấp hay Public Suffix List. Trong bài tập, hệ quả là bỏ sót (whitelist 'vietcombank.com.vn' không bao giờ khớp) chứ không gây nhận nhầm trang giả là trang quen. Dữ liệu bài tập chỉ dùng tên .vn/.net/.org một cấp nên đầu ra mong đợi vẫn đúng. Mức hợp lý là Medium, không phải High: đây là phép đơn giản hoá trong bài tập thiếu ghi chú giới hạn, không phải một khẳng định sai ở phần dạy chính.",
+    "bang_chung": "node dom.js: vietcombank.com.vn -> com.vn ; gia-mao.com.vn -> com.vn ; bidv.com.vn -> com.vn ; dichvucong.gov.vn -> gov.vn ; ngan-hang-abc.vn -> ngan-hang-abc.vn"
+  },
+  {
+    "slug": "o-khoa-https-nghia-la-gi-va-khong-nghia-la-gi",
+    "where": "sections[4].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã tải và đọc blog chính thức Chromium. Chrome thay ổ khoá bằng biểu tượng 'tune' từ Chrome 117 (9/2023) trên desktop và Android, còn trên iOS thì bỏ hẳn. Vì vậy câu 'Trình duyệt hiện ổ khoá' sai với Chrome năm 2026. Bài cũng không nhắc nhãn 'Không bảo mật' mà Chrome vẫn gắn cho trang HTTP. Bài này còn mâu thuẫn với bài ma-hoa-duong-truyen trong kho (lead: 'năm 2023 Chrome đã thay nó bằng một biểu tượng trung tính'), trái quy tắc 5. Mục này cùng gốc với mục openingQuestion, sửa một lần là xong cả hai. Bản thân bước này vẫn đúng với Firefox/Safari (chưa xác minh bằng nguồn), nên tách riêng thì Medium.",
+    "bang_chung": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html : \"The new icon is scheduled to launch in Chrome 117\" ; lib/lessons-data/ma-hoa-duong-truyen.json sections[0].text"
+  },
+  {
+    "slug": "o-khoa-https-nghia-la-gi-va-khong-nghia-la-gi",
+    "where": "openingQuestion (và toàn bài: sections[4].steps[3], sections[9].items[3], quiz[0].question, application.message)",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đã kiểm trích dẫn của người audit bằng toàn văn blog Chromium (curl). Chrome thay ổ khoá bằng tune icon ở Chrome 117 trên desktop, thay cả trên Android, và trên iOS thì 'removing it entirely'. Cả bài, từ câu hỏi mở đầu, flow, checklist, quiz[0] tới tình huống realWorldExample, đều dựa vào việc người học nhìn thấy ổ khoá. Chrome là trình duyệt phổ biến nhất, và với người dùng Chrome năm 2026 thì tín hiệu này không còn trên màn hình. Thông điệp cốt lõi (ổ khoá không chứng minh trang đáng tin) vẫn đúng, và thực ra chính là lý do Chrome bỏ ổ khoá. Nhưng tín hiệu thao tác bài dạy đã lỗi thời với phần lớn người học, lại mâu thuẫn với bài ma-hoa-duong-truyen. Giữ High.",
+    "bang_chung": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html : \"We'll be replacing the lock icon on Android at the same time\" ; \"On iOS ... we will be removing it entirely\""
+  },
+  {
+    "slug": "o-khoa-https-nghia-la-gi-va-khong-nghia-la-gi",
+    "where": "keyTakeaways[4] (cùng ý: sections[9].items[3], quiz[4])",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trên Chrome từ bản 117 trở đi, mọi trang HTTPS đều không hiện ổ khoá, nên quy tắc 'không có ổ khoá thì đừng nhập' không còn phân biệt được HTTP với HTTPS. Áp đúng chữ thì người học sẽ từ chối mọi trang, hoặc đi đến chỗ bỏ hẳn quy tắc. Tín hiệu đúng hiện nay là cảnh báo 'Không bảo mật' hoặc địa chỉ bắt đầu bằng http://, và Chrome vẫn giữ cảnh báo đó trên mọi nền tảng. Lỗi lệch về phía quá thận trọng chứ không tạo cảm giác an toàn giả, và quiz[4] vẫn chọn được đáp án đúng ('hỏi IT'), nên Medium hợp lý hơn High.",
+    "bang_chung": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html : \"On all platforms, we will continue to mark plaintext HTTP as insecure.\""
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "unit": "L002-3",
+  "claims": [
+    {
+      "slug": "kiem-thu-chung-minh-ma-lam-dung",
+      "where": "quiz[3].options[1] (câu 'Bài kiểm thử hồi quy là gì?', correct: 2)",
+      "quote": "Bài kiểm chạy lại toàn bộ chương trình sau mỗi lần có ai sửa mã nguồn",
+      "claim": "Phương án nhiễu này (chạy lại kiểm thử sau mỗi thay đổi) có phải nghĩa chuẩn của regression testing không - nếu có thì câu hỏi có hai đáp án đúng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Regression_testing",
+          "trich": "re-running functional and non-functional tests"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Regression_testing",
+          "trich": "to record a test that exposes the bug and re-run that test regularly"
+        }
+      ],
+      "de_xuat": "Câu hỏi có hai đáp án bảo vệ được: nghĩa chuẩn của kiểm thử hồi quy là chạy lại kiểm thử sau thay đổi (phương án 1), còn phương án 2 (tái hiện một lỗi cũ) là một bài kiểm hồi quy cụ thể. Sửa nhiễu index 1 thành một hiểu nhầm thật (vd. kiểm thử chỉ phần mã vừa sửa, không chạy lại phần cũ), hoặc đổi câu hỏi thành 'Sau khi sửa một lỗi, nên viết bài kiểm nào?'.",
+      "ghi_chu": "Không mở được trang glossary.istqb.org (trang JS, chỉ trả về tiêu đề) và ngân sách WebSearch của lượt đã hết, nên chưa trích được nguyên văn ISTQB; dùng Wikipedia làm nguồn phụ. Nhiễu nói 'chạy lại toàn bộ chương trình' chứ không nói 'chạy lại bộ kiểm thử' - lệch chữ nhỏ, nhưng người học hiểu đúng khái niệm vẫn chọn nó. Đáp án được chấm (index 2) cũng đúng theo cách dùng phổ biến, nên đây là lỗi câu hỏi có hai đáp án, không phải lỗi khoá sai."
+    },
+    {
+      "slug": "on-tap-chang-lap-trinh",
+      "where": "sections[8].left.text (khối comparison, nhãn 'Ôn tập không hiệu quả')",
+      "quote": "Đọc lại mười chín bài, làm lại trắc nghiệm. Cả hai chỉ luyện khả năng nhận ra một đáp án đúng",
+      "claim": "Làm lại trắc nghiệm, giống đọc lại, chỉ luyện nhận ra chứ không luyện truy hồi, nên là cách ôn không hiệu quả.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://www.psychologicalscience.org/publications/journals/pspi/learning-techniques.html",
+          "trich": "taking practice tests was found to be of high utility"
+        },
+        {
+          "url": "https://www.psychologicalscience.org/publications/journals/pspi/learning-techniques.html",
+          "trich": "rereading ... of surprisingly low utility"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Testing_effect",
+          "trich": "short-answer tests and essays produce greater gains than multiple-choice"
+        }
+      ],
+      "de_xuat": "Tách hai vế: đọc lại đúng là ít hiệu quả; làm lại trắc nghiệm vẫn là luyện truy hồi (practice testing được Dunlosky và cs. 2013 xếp hiệu quả cao), chỉ yếu hơn tự viết/tự trả lời. Viết lại kiểu: 'Đọc lại mười chín bài thì gần như không luyện gì. Làm lại trắc nghiệm có ích, nhưng nhận ra một đáp án dễ hơn tự tạo ra nó.' Lưu ý chính ứng dụng dùng trắc nghiệm để ôn, nên câu hiện tại còn tự phủ định.",
+      "ghi_chu": "Vế 'đọc lại' khớp nghiên cứu. Vế 'làm lại trắc nghiệm chỉ luyện nhận ra' trái với tổng quan Dunlosky 2013 (trang APS chính thức) và với tóm tắt testing effect: trắc nghiệm vẫn tạo hiệu ứng kiểm tra, dù kém câu trả lời ngắn. Không mở được bản gốc Roediger & Karpicke 2006 (ngân sách WebSearch hết, PubMed/SAGE chặn); trích Wikipedia là nguồn phụ, đã diễn đạt lại."
+    }
+  ]
+}

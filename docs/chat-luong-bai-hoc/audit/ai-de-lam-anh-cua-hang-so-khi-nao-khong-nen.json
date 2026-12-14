@@ -1,0 +1,119 @@
+{
+  "slug": "ai-de-lam-anh-cua-hang-so-khi-nao-khong-nen",
+  "id": 2323,
+  "unit": "L114-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Nếu có, phải là ảnh hàng thật của bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc ba loại ảnh bỏ trống đúng trường hợp phổ biến nhất ngoài đời: ảnh hàng thật được AI sửa, xoá hoặc thay nền, hay người mẫu ảo mặc hàng thật. Bài 2 của chặng (sua-anh-chup-dien-thoai-de-dung-duoc) vừa dạy nhờ AI sửa ảnh sản phẩm, nhưng bài này không nối sang nên người học không biết ranh giới: chỉnh sáng/thay nền vẫn là ảnh thật, còn AI vẽ lại hình dáng, màu, chữ trên bao bì thì không.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text hoặc sections[6].right.text bằng một đoạn về vùng giữa: ảnh thật được AI sửa vẫn đạt nếu hình dáng, màu, chữ trên hàng không đổi; nối với bài 2 bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Phóng to hay chỉnh màu nhạt không làm khách biết ảnh nào do AI vẽ, nên không giảm hiểu nhầm.",
+      "loai": "thoi-diem",
+      "vi_sao": "Lời giải ngầm coi nhãn \"ảnh minh hoạ\" là cách cho khách biết ảnh do AI vẽ, nhưng \"ảnh minh hoạ\" chỉ nói ảnh không phải hàng, không nói nguồn AI. Việt Nam đã có quy định về ghi nhãn nội dung do AI tạo và các sàn TMĐT có chính sách riêng; bài không nhắc, nên chưa chắc nhãn \"ảnh minh hoạ\" là đủ ở 2026-11.",
+      "nguon": null,
+      "de_xuat": "Tra quy định ghi nhãn sản phẩm do AI tạo hiện hành; nếu cần, đổi nhãn khuyên dùng thành \"ảnh minh hoạ, tạo bằng AI\" ở quiz[3], flow và keyTakeaways.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Ảnh AI không có màu nên khách không thấy sản phẩm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa (AGENTS.md luật 4 về tinh thần): không ai tin ảnh AI không có màu. Cùng kiểu: quiz[4].options[0] \"Chỉ hợp khi xoá hết màu khỏi ảnh nền\", quiz[3].options[3] \"Dùng màu nhạt hơn cho ảnh để giống ảnh cũ\", quiz[2].options[3] cố ý lừa khách. Mỗi câu thực chất còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: \"ảnh AI giống hàng tới 90% là đủ\", \"chỉ cần ghi chú nhỏ ở cuối trang\", \"ảnh AI hợp nếu đúng màu hàng thật\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Ảnh đôi giày đang bán trong cửa hàng của bạn",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu quiz[0].options[0] và options[1] cùng là ảnh sản phẩm, nên câu chỉ hỏi nhận diện ba nhãn đã liệt kê. Cả năm câu quiz đều là phân loại hoặc nhận diện; không câu nào đặt người học vào vùng mơ hồ (ảnh thật thay nền bằng AI, ảnh \"trước – sau\", người mẫu ảo).",
+      "nguon": null,
+      "de_xuat": "Đổi một câu thành ca khó: ảnh hàng thật đã thay nền bằng AI, hoặc ảnh \"trước – sau\" cho sản phẩm làm đẹp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ảnh AI tạo ra những sản phẩm hoàn hảo: không xước, màu đều, ánh sáng đẹp.",
+      "loai": "su-pham",
+      "vi_sao": "Phần cơ chế trong thân bài chỉ có một đoạn ba câu. Lý do gốc ảnh AI lệch hàng (mô hình vẽ từ mô tả, không thấy hàng thật nên tự điền hình dáng, chất liệu) chỉ nằm ở explanation của câu mở đầu và quiz[1], không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text: vì sao AI không thể đúng hàng (vẽ theo chữ, tự đoán phần không nói), vì sao khoảng cách ảnh–hàng thành khiếu nại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Ảnh minh hoạ: ý tưởng, khái niệm, nền banner, hình trang trí.",
+      "loai": "bien-tap",
+      "vi_sao": "list [5] nhắc lại đúng ba hàng của feynman [1], rồi comparison [6] và callout [7] đứng liền sau mà không có paragraph nối: chuỗi liệt kê. Cả bài chỉ có một heading, nên đọc riêng các heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list [5] thành paragraph nói hệ quả (vì sao \"ảnh trước sau\", \"hiện trường\" cũng là lời hứa), giữ comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_ai.text",
+      "quote": "Hàng về thì chân đèn mảnh hơn và màu nhạt hơn ảnh",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample kể lại gần nguyên văn nhánh bad_ai của scenario (chân đèn mảnh hơn, màu nhạt hơn, trả hàng, đánh giá xấu). Câu \"ảnh hứa điều gì\" cũng lặp ở feynman.oneLiner, keyTakeaways[4], summary.keyIdea và closing.",
+      "nguon": null,
+      "de_xuat": "Viết realWorldExample thành một ca khác (ảnh người mẫu, ảnh trước–sau) để thêm góc nhìn thay vì chép scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung tờ rơi nhà hàng: tranh vẽ đầu bếp cười ở góc là minh hoạ, còn ảnh món ăn trên thực đơn là lời hứa.",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh tờ rơi nhà hàng là trực giác tốt nhất của bài nhưng nằm trong feynman, khối luôn bị gập vào \"Học sâu hơn\" nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đưa câu so sánh này vào lead hoặc sections[3].text.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Duyệt đồ thị bằng Python: mọi nút tới được từ s1, ba nút kết thúc bad_ai/bad_redo/good, không vòng. Bài không có mã."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Ghi chú 'ảnh minh hoạ' gần ảnh — ở 2026-11, quy định Việt Nam về ghi nhãn nội dung do AI tạo và chính sách các sàn TMĐT có đòi ghi rõ \"do AI tạo\" không, hay \"ảnh minh hoạ\" là đủ?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy tắc \"ảnh này đang hứa điều gì với khách\" gọn, áp dụng được ngay, và scenario cho thấy đúng lối thoát thực tế (chụp nhanh bằng điện thoại, AI chỉ làm nền).",
+  "giong_van": "Câu ngắn, tự nhiên, chủ ngữ rõ; nhưng ý chính lặp ở năm trường và thân bài thiên về liệt kê hơn giải thích."
+}

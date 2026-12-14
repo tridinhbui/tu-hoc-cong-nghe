@@ -1,0 +1,152 @@
+{
+  "slug": "quy-trinh-xac-minh-tu-sang-loc-toi-bao-cao",
+  "id": 1282,
+  "unit": "L051-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lựa chọn kia đều là lợi ích thật.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vì sao mỗi lượt xử lý phải ghi lại lý do\" không giới hạn, và lời giải tự nhận ba nhiễu là lợi ích thật. Trong bối cảnh tuân thủ, \"bằng chứng khi cơ quan quản lý yêu cầu giải trình\" thường là lý do chính thức hàng đầu. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"lợi ích nào giúp chỉnh lại luật sàng lọc\" hoặc thay nhiễu bằng sai lầm thật (vd. \"vì lý do giúp tự động hoá hoàn toàn khâu thủ công\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba con số kia đều cần và đều mô tả hệ thống hiện tại.",
+      "loai": "quiz",
+      "vi_sao": "Câu \"Con số nào nên đo trước khi siết luật\" không giới hạn, lời giải xác nhận ba nhiễu cũng cần đo. Thêm nữa, \"con số duy nhất trong bốn cái không nằm trong hệ thống sàng lọc\" không đúng: thời gian xử lý trung bình một hồ sơ và số ca bỏ lọt cũng nằm ngoài hệ thống sàng lọc.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"con số nào là ràng buộc quyết định luật mới có khả thi\" và bỏ khẳng định \"duy nhất\" ở cả lời giải lẫn sections[3].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì người xử lý mất niềm tin vào hệ thống nên bỏ qua các cảnh báo",
+      "loai": "quiz",
+      "vi_sao": "Đây là hiện tượng alert fatigue - một cơ chế thật khiến quá nhiều báo động giả làm giảm tỷ lệ phát hiện, gần như cùng cơ chế với đáp án. Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Vì luật chặt hơn chạy chậm nên hồ sơ bị xử lý trễ\", hoặc nhắc alert fatigue trong thân bài như một hệ quả cùng nguồn.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bat_dau.text",
+      "quote": "trong khi đội xử lý chỉ xem kỹ được khoảng 300",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài đã cho sẵn năng lực xử lý 300, nên lựa chọn đúng \"Đo số hồ sơ đội xử lý xem kỹ được mỗi ngày\" là đo một thứ người học đã biết - kịch bản không kiểm được ý \"đo năng lực trước\".",
+      "nguon": null,
+      "de_xuat": "Bỏ con số 300 khỏi nút bắt đầu, chỉ lộ ra ở nút do_nang_luc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].series[0].expr",
+      "quote": "r*(0.6+0.35*min(x/300,1))*min(1,nl/x)",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã tính: r=80, x=50 cho 52.7 hồ sơ thật bắt được/ngày trong khi chỉ có 50 hồ sơ bị đánh dấu; r=100 cho 65.8. Mô hình cho bắt được nhiều hơn số hồ sơ bị đánh dấu ở mép trái.",
+      "nguon": null,
+      "de_xuat": "Chặn trên bằng min(…, x) hoặc nâng x.from lên 100 và r.max xuống mức không vượt số hồ sơ đánh dấu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Vòng phản hồi ngược",
+      "loai": "bien-tap",
+      "vi_sao": "Chuỗi siết luật → nhiều báo động → quá tải → duyệt qua loa là hiệu ứng nghẽn ở khâu sau, không có vòng nào quay lại; gọi là \"vòng phản hồi ngược\" (cả ở quiz[0].explanation) dùng sai thuật ngữ. Heading cũng là nhãn, không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, vd. \"Siết luật đẩy việc sang khâu thủ công, và khâu đó có trần\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "GHI LÝ DO, không chỉ ghi kết luận.",
+      "loai": "su-pham",
+      "vi_sao": "list (sections[5]) và comparison (sections[6]) đứng liền nhau không có paragraph nối - vi phạm luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối: vì sao lý do có cấu trúc cho phép tách tỷ lệ báo động giả theo từng luật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Mọi hệ thống sàng lọc tuân thủ đều đẩy một phần hồ sơ sang cho người xử lý",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters trùng nguyên văn lead; callout sections[2] gần trùng explanation câu mở đầu; quiz[3].explanation chép list; keyTakeaways lặp diagram.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau sao cho mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt",
+      "quote": "Tỷ lệ báo động giả là 95%. Nên kết luận gì?",
+      "loai": "su-pham",
+      "vi_sao": "Ý \"đọc tỷ lệ báo động giả cạnh vế thiệt hại\" chỉ có ở closing, thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào một paragraph trong thân bài, gần chart.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].starter",
+      "quote": "print(\"Bắt được thật: \" + str(len(that)) + \"/3\")",
+      "loai": "ma",
+      "vi_sao": "Mẫu số \"/3\" là số ca thật đáng ngờ nhưng trùng với nang_luc=3, dễ đọc nhầm là số lượt xem.",
+      "nguon": null,
+      "de_xuat": "Tính mẫu số từ dữ liệu: sum(h[2] for h in ho_so).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In \"Đã xem: A, B, C / Bắt được thật: 1/3\" - trượt đúng như mong đợi."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput \"Đã xem: D, B, F\\nBắt được thật: 3/3\"; sắp theo cờ h[2] thay vì điểm cho \"B, D, F\" nên không qua bằng sửa vặt."
+    },
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "lech",
+      "ghi_chu": "Đỉnh ở x=nl như caption nói; nhưng r≥80, x=50 cho số bắt được > số hồ sơ bị đánh dấu."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Luật chặt hơn nghĩa là nhiều hồ sơ bị đánh dấu hơn, và phần lớn là báo động giả. — đúng khi tỷ lệ gian lận gốc thấp; cần nêu điều kiện.",
+    "Bộ luật hoạt động bình thường vì tỷ lệ này là mức thông thường trong ngành — nhiễu ngụ ý 95% báo động giả không phải mức thường gặp; tỷ lệ báo động giả trong sàng lọc AML/KYC thực tế thường rất cao, cần nguồn để lời giải không tự mâu thuẫn với thực tế."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế siết luật làm phát hiện kém đi được cho thấy bằng cả chart có đỉnh dịch theo năng lực lẫn một bài tập Python thất bại-trước-thành-công.",
+  "giong_van": "Câu gọn, có lập luận, nhưng heading là nhãn, dùng sai \"vòng phản hồi ngược\", và nhiều trường lặp nguyên văn nhau."
+}

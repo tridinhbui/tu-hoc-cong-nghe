@@ -1,0 +1,151 @@
+{
+  "slug": "chuoi-thoi-gian-va-kiem-chung-ngoai-mau",
+  "id": 1426,
+  "unit": "L056-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 1, "T6": 3},
+  "total": 55,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba nguồn kia đều có thật và đều được nhắc tới nhiều.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Rò rỉ thông tin tương lai còn xảy ra ở chỗ nào ngoài cách chia dữ liệu?' không giới hạn ('lặng lẽ nhất', 'phổ biến nhất'), và chính lời giải thừa nhận ba phương án nhiễu (biến trễ tính sai thời điểm có sẵn, chọn siêu tham số trên tập kiểm, dữ liệu lịch sử bị sửa lại) đều là nguồn rò rỉ thật. Người học chọn bất kỳ nhiễu nào cũng trả lời đúng nhưng bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi (vd. 'Nguồn rò rỉ nào thường nằm trong bước tiền xử lý mà không ai coi là một phần của mô hình?') hoặc thay ba nhiễu bằng những việc KHÔNG gây rò rỉ mà người học hay tưởng là có (vd. chuẩn hoá bằng thống kê của tập huấn luyện rồi áp cho tập kiểm).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Đưa chúng vào mô hình dưới dạng các biến giải thích để mô hình tự học",
+      "loai": "ky-thuat",
+      "vi_sao": "Đưa xu hướng (biến thời gian) và mùa vụ (biến giả theo giờ/ngày/tháng, số hạng Fourier) vào hồi quy làm biến giải thích là cách chuẩn trong sách giáo khoa dự báo, ngang hàng với phân rã. Nhiễu này đúng. Đáp án khoá còn biện minh bằng 'phần còn lại mới là thứ cần dự báo' - sai: thứ cần dự báo là toàn bộ chuỗi, xu hướng và mùa vụ là một phần của dự báo; phần dư chỉ là chỗ mô hình chứng minh giá trị so với mức nền.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi sang điều bài thực sự dạy: 'Làm sao biết mô hình có thêm giá trị ngoài xu hướng và mùa vụ?' với đáp án so với mức nền mùa vụ (seasonal naive) / xem phần dư; bỏ vế 'phần còn lại mới là thứ cần dự báo'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Phương án bốn cũng là một nguồn rò rỉ đáng kiểm, nhưng nó hiếm hơn nhiều so với hai nguồn kia.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Nên kiểm gì trước khi tin?' không giới hạn 'trước tiên', và lời giải tự nhận phương án 4 (biến đầu vào có sẵn tại thời điểm dự báo không) cũng đúng; phương án 2 (khớp quá mức) cũng là việc nên kiểm. Thêm nữa, nhận định rò rỉ do biến chưa có sẵn lúc dự báo 'hiếm hơn nhiều' là không có cơ sở - trong dự báo vận hành đây là nguồn rò rỉ rất hay gặp. Lời giải còn gọi phương án theo vị trí ('Phương án bốn') - với practicePrompt không bị đảo nên chỉ là Low, nhưng vẫn nên viết bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Thêm 'trước tiên' kèm lý do vì sao cách chia và chuẩn hoá được kiểm trước, hoặc viết lại nhiễu thành những việc không phát hiện được rò rỉ (vd. 'thử thêm mô hình mạnh hơn trên cùng cách chia' như cảnh huống). Bỏ khẳng định 'hiếm hơn nhiều'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Nó giảm ảnh hưởng của giai đoạn bất thường",
+      "loai": "quiz",
+      "vi_sao": "Lời giải của chính câu này nói một lần cắt 'phụ thuộc nhiều vào việc điểm cắt rơi vào giai đoạn nào', còn nhiều lần kiểm cho một chuỗi kết quả - tức là kiểm đi tới làm giảm ảnh hưởng của một giai đoạn bất thường lên con số đánh giá. Người hiểu bài bảo vệ được nhiễu này. Ngoài ra đáp án đúng (70 ký tự) dài vượt hẳn ba nhiễu (43-44 ký tự), vi phạm luật 6.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một hiểu nhầm thật (vd. 'Nó cho phép xáo trộn dữ liệu mà không rò rỉ'), và kéo dài các nhiễu bằng sai lầm cụ thể thay vì cắt đáp án.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Tự tương quan là vi phạm cốt lõi, và hệ quả của nó rất cụ thể: số quan sát hiệu dụng nhỏ hơn nhiều so với số dòng dữ liệu.",
+      "loai": "su-pham",
+      "vi_sao": "Tự tương quan và số quan sát hiệu dụng được hỏi trong quiz và nêu trong keyTakeaways, nhưng thân bài không dạy: không khối nào trong sections giải thích vì sao giá trị hôm nay liên quan tới hôm qua làm hỏng giả định độc lập; ý duy nhất gần đó nằm ở nút 'so_dong' của scenario - khối thực hành thứ hai, nằm trong mục gập 'Học sâu hơn'. Lời giải còn quá khái quát: 'mọi khoảng tin cậy ... đều hẹp hơn thực tế' chỉ đúng với tự tương quan dương.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau đoạn rò rỉ (trước khối exercise thì vướng ràng buộc mục 3, nên đặt sau flow hoặc ghép vào paragraph hiện có) giải thích tự tương quan và số quan sát hiệu dụng bằng ví dụ; sửa 'mọi' thành 'khi tự tương quan dương - trường hợp thường gặp'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Mô hình chạy tốt sáu tháng rồi xấu đi thì nguyên nhân thường là gì?",
+      "loai": "su-pham",
+      "vi_sao": "Trôi quan hệ (concept drift) và việc theo dõi độ chính xác trong sản xuất không được dạy ở bất kỳ khối nào của thân bài - chỉ có ở application.secondary. Nhiễu 'Chất lượng dữ liệu đầu vào giảm sút do các thay đổi trong hệ thống thu thập' cũng là nguyên nhân thường gặp thật khiến mô hình xấu đi trong vận hành, nên câu có hai đáp án bảo vệ được. Đáp án đúng còn là phương án ngắn duy nhất (63 so với 80-85 ký tự).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn về trôi quan hệ vào thân bài (cạnh bước 'Dịch cửa sổ tới' của flow), và thay nhiễu về chất lượng dữ liệu bằng một hiểu nhầm không đúng (vd. 'mô hình bị khớp quá mức nên dần quên dữ liệu cũ').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "là cách duy nhất biết mô hình có thêm giá trị gì",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định 'cách duy nhất' mâu thuẫn với chính bước 5 của flow (sections[5].steps[4]) - so sai số với quy tắc đơn giản như giá trị cùng kỳ năm ngoái - cũng là một cách biết mô hình có thêm giá trị. Câu này lặp lại gần nguyên văn ở quiz[3].explanation.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'duy nhất'; nối callout với bước so mức nền ở flow để hai chỗ là một lập luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "đã đưa thông tin của tương lai vào từng quan sát quá khứ, và bước ấy thường nằm trong phần tiền xử lý mà không ai coi là một phần của mô hình",
+      "loai": "bien-tap",
+      "vi_sao": "Đoạn cơ chế duy nhất của thân bài chép gần nguyên văn quiz[0].explanation; callout chép quiz[3].explanation; opening explanation lặp ý 'ngoại suy thành nội suy' của paragraph và keyTakeaways[0]. Cơ chế rò rỉ qua chuẩn hoá chỉ được nêu một câu, không giải thích vì sao trung bình toàn chuỗi làm mô hình 'biết' mức tương lai (exercise cho thấy, nhưng lời không nói).",
+      "nguon": null,
+      "de_xuat": "Tách paragraph thành hai: một đoạn giải thích từng bước vì sao trung bình toàn chuỗi mang mức của tương lai (dùng chính số của exercise: 120,0 so với 113,3), và để lời giải quiz thêm góc nhìn thay vì chép lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "trung_binh = sum(tai) / len(tai)  # TODO: chỉ dùng tập huấn luyện",
+      "loai": "ma",
+      "vi_sao": "Bài tập qua được bằng một sửa vặt mà chú thích TODO và gợi ý 1 ('Biến huan_luyen đã có sẵn nhưng chưa được dùng') chỉ thẳng; không cần hiểu rò rỉ. Khối không có 'explanation' nói vì sao mã khởi đầu sai (chuẩn mục 5). Bài có mã nhưng không có câu quiz đọc mã/dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Bỏ TODO; để người học tự viết cả phép chuẩn hoá (trung bình và độ lệch chuẩn) cho tập ngoài mẫu; thêm explanation; thêm một câu quiz 'Đoạn mã này in trung bình bao nhiêu?' với nhiễu 120,0 (tính trên toàn chuỗi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[3].detail",
+      "quote": "Thêm tháng 7 vào tập huấn luyện, dự báo tháng 8.",
+      "loai": "ky-thuat",
+      "vi_sao": "Flow mô tả cửa sổ mở rộng (expanding window), trong khi quiz[1] gọi là 'cửa sổ trượt về phía trước'. Bài không phân biệt cửa sổ trượt cố định độ dài với cửa sổ mở rộng, và không nói khi nào dùng cái nào (khi quan hệ đổi theo thời gian thì cửa sổ cố định bỏ dữ liệu quá cũ).",
+      "nguon": null,
+      "de_xuat": "Nêu một câu về hai biến thể và lựa chọn giữa chúng; thống nhất thuật ngữ giữa flow và quiz.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "Rò rỉ tương lai, hai đường vào",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading; sau đó exercise, flow, scenario, closing nối nhau không có heading hay đoạn nối, nên đọc riêng heading không ra dàn ý. Bài hứa 'phá vỡ mọi giả định của năm bài trước' nhưng chỉ dạy rò rỉ; tự tương quan, mức nền mùa vụ, trôi quan hệ chỉ xuất hiện ở quiz/callout/application.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng bước lập luận: 'Quan sát liền kề không độc lập, nên số dòng nói dối', 'Kiểm đi tới mô phỏng đúng lúc chạy thật', 'Mô hình phải thắng quy tắc hai dòng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Chín mươi phần trăm rồi bốn mươi",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nêu hai con số 90% và 40% nhưng phần mô tả không nhắc lại con số nào ('rất cao', 'gấp nhiều lần'), lại không ghi là số minh hoạ; ví dụ lặp lại opening explanation và scenario thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Đưa con số vào mô tả, ghi 'số minh hoạ', và dùng ví dụ để thêm chi tiết mới (vd. phần nào của khoảng cách đến từ chia, phần nào từ chuẩn hoá).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[4] exercise.starter", "ket_qua": "khop", "ghi_chu": "Chạy được và trượt như mong muốn: in 'Trung bình huấn luyện: 120.0' và độ lệch +11.0/+16.0/+20.0, khác expectedOutput."},
+    {"where": "sections[4] exercise.solution", "ket_qua": "khop", "ghi_chu": "In đúng từng ký tự expectedOutput: trung bình 113.3 (= 793/7), lệch +17.7/+22.7/+26.7."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise và scenario bám đúng hai đường rò rỉ của bài, và flow kiểm đi tới có detail giải thích từng bước kèm bước so với quy tắc đơn giản.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ walk-forward; nhưng nhiều câu được chép nguyên giữa paragraph, callout, lời giải quiz và keyTakeaways, và thân bài quá mỏng so với lượng khái niệm quiz đòi."
+}

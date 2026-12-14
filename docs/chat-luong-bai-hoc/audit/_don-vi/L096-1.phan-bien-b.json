@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "bat-loi-bang-so-sanh-bao-gia-do-ai-lap",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc cả bài: lead, feynman, heading, paragraph, flow, aiLab, callout, scenario, closing, whyItMatters, keyTakeaways, summary đều chỉ nói AI có thể sai và dạy cách đối chiếu, không câu nào nói VÌ SAO (AI sinh chữ theo xác suất, không tính như bảng tính). Cụm 'sinh chữ'/'xác suất' chỉ có trong quiz[3].options[1] và quiz[3].explanation. Hai bài trước cùng chặng (2140, 2141) cũng không dạy cơ chế này; bài 2140 chỉ có một feedback nói AI 'điền một con số nghe hợp lý'. Bản thân khẳng định trong đáp án là đúng về mặt kỹ thuật (LLM sinh token theo phân phối xác suất), nên lỗi là kiểm tra điều chưa dạy chứ không phải sai kiến thức. Hạ từ High xuống Medium: ba phương án nhiễu yếu (AI 'cố tình' làm sai; bảng đẹp 'luôn' ít lỗi, trái với chính thông điệp của bài; đổ lỗi cho báo giá gốc), nên người học vẫn loại trừ ra đáp án đúng mà không cần biết cơ chế; câu không bị đánh khóa sai và không ai bị chấm sai oan.",
+    "bang_chung": "Script Python quét mọi chuỗi trong lib/lessons-data/bat-loi-bang-so-sanh-bao-gia-do-ai-lap.json với regex (xác suất|sinh chữ|bảng tính|nghe hợp lý|không tính|dự đoán): khớp ở quiz[2].explanation, quiz[3].options[1], quiz[3].explanation, sections[3] ('thuế... không tính', nghĩa khác), sections[4].steps[3] ('máy tính hoặc bảng tính để cộng lại', không phải cơ chế). Không có đoạn nào trong sections giải thích cơ chế sinh chữ. Bài 2140 và 2141 cũng không có cụm 'xác suất' hay 'sinh chữ' trong phần dạy."
+  }
+]

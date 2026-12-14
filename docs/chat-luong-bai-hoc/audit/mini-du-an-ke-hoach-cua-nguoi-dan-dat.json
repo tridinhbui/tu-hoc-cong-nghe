@@ -1,0 +1,119 @@
+{
+  "slug": "mini-du-an-ke-hoach-cua-nguoi-dan-dat",
+  "id": 2079,
+  "unit": "L089-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "Bốn kỹ năng trong chặng này chỉ có tác dụng nếu chúng có chỗ trong tuần của bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài nói 'năm mảnh' ở heading, flow, list, quiz[0], keyTakeaways[0] và closing, còn lead liệt kê năm kỹ năng (giao việc, phản hồi, mục tiêu, ghi quyết định, giờ tập trung); riêng whyItMatters nói 'bốn', người học không biết mảnh nào bị bỏ.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Năm thói quen trong chặng này…' cho khớp phần còn lại của bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một trưởng nhóm mới viết kế hoạch quý gồm bốn phần: cách giao việc, lịch 1-1, mục tiêu và ba giờ tập trung.",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ minh hoạ thiếu đúng mảnh nhật ký quyết định mà bài coi là một trong năm mảnh bắt buộc (quiz[0] chấm đáp án có năm mảnh), nên ví dụ mẫu lại là một kế hoạch thiếu.",
+      "nguon": null,
+      "de_xuat": "Thêm 'nhật ký quyết định' vào ví dụ, hoặc biến việc thiếu nó thành chính chỗ hở mà AI chất vấn chỉ ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Danh sách khách hàng, doanh số quý trước, giá bán, chương trình khuyến mãi",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của quiz[0] (bán hàng, nhân sự, tài chính) là lĩnh vực khác hẳn, không phải sai lầm thật của người học bài này; câu chỉ kiểm trí nhớ danh sách và bị loại ngay khi đọc (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu là bộ năm mảnh lệch một chỗ thật: thiếu nhật ký quyết định, thay 1-1 bằng họp nhóm hằng ngày, hoặc gộp phản hồi vào mục tiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì AI khen luôn sai và câu hỏi thì luôn đúng, nên không bao giờ lệch",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu dạng tuyệt đối 'luôn sai… luôn đúng… không bao giờ' và nhiễu 'tốn thêm nhiều từ trong phần giới hạn độ dài' gần như vô nghĩa; quiz[4].options[0] 'Không cần xem lại vì đã có AI kiểm tra' và openingOptions[1] 'Tin vào lời khen' cũng cùng kiểu, khiến nhiều câu chỉ còn hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu nhầm có thật, ví dụ 'Để AI đưa ra bản kế hoạch tốt hơn thay bạn' hoặc 'Vì câu hỏi của AI phản ánh đúng điều sếp thật sẽ hỏi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Giữa quý, để chỉnh khi còn kịp",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 30 ký tự giữa ba nhiễu 58-63 ký tự: đáp án là phương án ngắn nhất duy nhất, lệch xa dải ±20% (AGENTS.md luật 6). Ngược lại openingOptions[0] dài 77 ký tự so với 44-50 của nhiễu: chọn phương án dài nhất là trúng.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu cho cùng dải độ dài với đáp án (không cắt đáp án); với câu mở đầu, kéo dài nhiễu bằng chính lập luận sai, ví dụ 'Gửi cho sếp ngay vì AI đã đọc hết và không thấy chỗ nào cần sửa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Giao việc: mỗi việc một trang (kết quả, hạn, mức chất lượng, ai quyết định).",
+      "loai": "su-pham",
+      "vi_sao": "Khối list đứng sát comparison mà không có đoạn nối (luật hình dạng 1), và list chép lại năm mảnh vừa nêu trong flow.steps[0].detail. Cả bài chỉ có một heading 'Năm mảnh, một trang', nên đọc riêng các heading không ra được mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Tách thành hai-ba heading dạng mệnh đề (vd. 'Một mảnh cần nửa trang là mảnh chưa quyết', 'AI chỉ hữu ích khi bị cấm khen'), bỏ lặp giữa flow và list, thêm một đoạn nối list với comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "AI hay xu nịnh khi bạn hỏi mơ hồ 'đánh giá', vì nó chọn lời dễ nghe.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế trung tâm của bài (vì sao AI xu nịnh, vì sao luật 'chỉ hỏi' và 'mỗi câu gắn một mục' khắc phục được, và giới hạn của nó) chỉ được nêu một câu ở đây và ở quiz[1].explanation; thân bài không có đoạn giải thích, chỉ có callout 'Lưu ý' về giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài giải thích xu hướng chiều theo người hỏi, vì sao cấm khen và buộc gắn mục làm câu trả lời phải bám nội dung, và việc AI vẫn có thể hỏi những câu không hợp với nhóm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Năm mảnh, một trang: giao việc, 1-1, mục tiêu, nhật ký, giờ tập trung.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba dòng closing gần như chép lại keyTakeaways[0], keyTakeaways[1]+[3] và summary.action, không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết closing thành một nhận xét mới, ví dụ vì sao kế hoạch một trang thất bại thường là do không có chỗ trên lịch chứ không do thiếu ý.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Mục tiêu nhóm: hai đến ba mục tiêu, mỗi mục một cách đo.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài đặt mục tiêu của cùng chặng dạy 'Gom 20 việc thành 3-4 mục tiêu; mỗi mục tiêu có số nền, số đích và hạn'; ở đây số mục tiêu là 2-3 và chỉ còn 'một cách đo', lệch nhẹ với bài nguồn mà mini-dự án này lẽ ra ghép lại.",
+      "nguon": null,
+      "de_xuat": "Dùng đúng chuẩn bài 11 của chặng: 3-4 mục tiêu, mỗi mục có số nền, số đích và hạn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[9].nodes.s1.text", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối mã. Tính lại phép nhẩm: 8 người, 1-1 hai tuần một lần = 4 buổi/tuần × 30 phút = 2 giờ/tuần, khớp với bài và với câu hỏi mẫu trong sections[8].responses[0]."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "dat-muc-tieu-nhom-tu-viec-dang-lam", "noi_dung": "Bài đó dạy 3-4 mục tiêu, mỗi mục có số nền, số đích và hạn; bài này ghi 'hai đến ba mục tiêu, mỗi mục một cách đo'."}
+  ],
+  "diem_manh": "Khối aiLab và scenario cụ thể, có phép nhẩm 8 người × hai tuần một lần = 2 giờ/tuần biến một câu chất vấn thành việc chặn lịch thật, đúng tinh thần một mini-dự án.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ lịch tập thể dục dễ hiểu; nhưng bài chỉ có một heading, list lặp flow, closing chép keyTakeaways, và số mảnh lúc bốn lúc năm giữa các trường."
+}

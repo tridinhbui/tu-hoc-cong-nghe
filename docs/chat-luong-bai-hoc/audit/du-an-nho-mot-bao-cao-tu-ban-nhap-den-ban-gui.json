@@ -1,0 +1,120 @@
+{
+  "slug": "du-an-nho-mot-bao-cao-tu-ban-nhap-den-ban-gui",
+  "id": 2264,
+  "unit": "L108-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Câu hỏi đầu buộc trợ lý so nháp với thứ bạn đã đưa và chỉ ra chỗ thêm vào, tuy bạn vẫn dò lại.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí ('Câu hỏi đầu'). Thứ tự phương án quiz do balanceLessonQuizzes quyết định lúc dựng; hiện đáp án tình cờ ở index 0 nên câu còn khớp, nhưng chỉ cần đổi cân bằng là lời giải trỏ sai phương án (brief mục 7).",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Yêu cầu chỉ ra câu nào không có trong đầu vào buộc trợ lý so nháp với thứ bạn đã đưa...'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Chỉ ra câu nào không có trong số liệu hoặc dàn ý tôi đưa",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng ở đây là một bước nhờ trợ lý tự rà bản của nó, trong khi bài liền trước (quiz[4] của tom-tat-chuoi-thu-dai-ai-noi-gi-ai-can-lam-gi: 'Nhờ trợ lý kiểm chính nó không thêm bằng chứng nào') và tom-tat-van-ban-dai-va-do-lai-voi-ban-goc coi việc nhờ trợ lý tự kiểm là phương án sai. Bài có phân biệt 'danh sách chỗ nghi ngờ' với 'xác nhận', nhưng sự phân biệt chỉ nằm trong flow detail và một vế 'tuy bạn vẫn dò lại'; người học làm liền ba bài dễ thấy mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài nói rõ: nhờ trợ lý liệt kê câu ngoài đầu vào là để có danh sách nghi vấn cho bạn dò, khác với nhờ nó xác nhận bản của mình là đúng (điều bài 2 và bài 4 bác bỏ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Dàn ý: 4-5 ý, tự viết.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list sections[5] chép lại gần nguyên năm bước của flow sections[4] ngay trên nó, rồi đứng liền comparison sections[6] — hai khối liệt kê kề nhau không đoạn nối; cả bài chỉ một heading (chuẩn mục 2 luật 1–3).",
+      "nguon": null,
+      "de_xuat": "Bỏ list trùng (thay bằng paragraph cùng vị trí để không dời chỉ số khối thực hành) hoặc biến nó thành ví dụ sổ sửa tay thật; thêm heading-mệnh đề cho từng bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Trợ lý hay thêm câu kết nghe trọn vẹn, kể cả những lời hứa chưa ai đưa ra.",
+      "loai": "su-pham",
+      "vi_sao": "Hai lỗi chính bài dạy dò (tự thêm lời hứa, làm tròn số) chỉ được nêu là 'hay xảy ra', không giải thích vì sao (mô hình sinh văn bản theo khuôn báo cáo quen thuộc, vốn thường kết bằng kế hoạch/cam kết; yêu cầu 'chuyên nghiệp' kéo nó về khuôn đó). Thiếu 'vì sao' nên người học không suy ra được lỗi tương tự ở loại văn bản khác.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn giải thích nguồn gốc câu kết tự thêm và vì sao lời dặn 'không thêm' giảm nhưng không loại bỏ được nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì máy không viết nổi dàn ý",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu bị chính lời giải bác ngay ('Nó vẫn viết được dàn ý') và quá ngắn so với các phương án khác; tương tự quiz[2].options[0] 'Một câu kết chuẩn của mọi báo cáo tuần' và quiz[1].options[0] 'Chỉ những số lớn hơn một triệu, các số nhỏ thì trợ lý luôn đúng' là nhiễu khó có người chọn (AGENTS.md luật 3, 6).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì trợ lý viết dàn ý dài hơn mức sếp cần đọc' hoặc 'Để trợ lý khỏi phải hỏi lại dữ liệu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Bạn quyết dàn ý, trợ lý viết và rà, bạn dò và ghi sổ.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại summary.keyIdea, oneLiner và diagram thay vì thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết closing nói điều sổ sửa tay cho thấy sau vài tuần, ví dụ lỗi nào hết và lỗi nào vẫn cần dò.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.choices[0].label",
+      "quote": "Sửa thành \"kho nhập thêm thùng thứ Tư tuần sau\", ghi 3 chỗ vừa sửa vào sổ rồi gửi",
+      "loai": "bien-tap",
+      "vi_sao": "Nút s2 nói trợ lý chỉ ra 'hai câu' không có trong đầu vào, và lựa chọn chỉ sửa một câu, nhưng lại 'ghi 3 chỗ vừa sửa'; con số không khớp mạch tình huống.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'ghi 2 chỗ vừa sửa' và nói câu thứ hai được xử lý thế nào.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Bước định dạng: chọn cỡ chữ, màu sắc và kiểu tiêu đề cho báo cáo",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi nói rõ ba bước 'dàn ý, viết và rà', phương án thứ tư đưa ra một bước không có trong tiền đề nên bị loại theo hình thức chứ không theo hiểu biết.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một phương án thuộc ba bước, ví dụ 'Bước rà: quyết định câu nào trong nháp được giữ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tom-tat-chuoi-thu-dai-ai-noi-gi-ai-can-lam-gi",
+      "noi_dung": "Bài đó coi 'Nhờ trợ lý kiểm lại bảng của chính nó' là phương án sai ('không thêm bằng chứng nào'), còn bài này đặt 'nhờ trợ lý chỉ ra câu không có trong đầu vào' làm đáp án đúng của bước rà; cần câu phân biệt danh sách nghi vấn với tự xác nhận."
+    },
+    {
+      "slug": "tom-tat-van-ban-dai-va-do-lai-voi-ban-goc",
+      "noi_dung": "Bài đó coi 'Nhờ trợ lý tự kiểm tra bản của nó rồi báo lại có ý nào sai không để khỏi dò tay' là sai lầm; cùng độ căng như trên."
+    }
+  ],
+  "diem_manh": "aiLab dùng một bộ dữ kiện cụ thể (340 đơn, 12 đơn trễ, thùng carton) và cho thấy rõ từng thiếu sót trong lời nhờ sinh ra câu bịa nào, nối thẳng với scenario dò câu hứa.",
+  "giong_van": "Giọng gần gũi, câu ngắn, ví dụ bữa cơm trong feynman dễ hiểu; nhưng flow, list và closing nói cùng một chuỗi bước ba lần nên đọc lặp."
+}

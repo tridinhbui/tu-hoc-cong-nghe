@@ -1,0 +1,121 @@
+{
+  "slug": "cau-truc-thu-muc-va-duong-dan",
+  "id": 264,
+  "unit": "L022-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "Mở trình quản lý tệp và bấm vào thanh địa chỉ ở trên cùng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với File Explorer trên Windows (và hiện dấu gạch ngược), nhưng Finder trên macOS không có thanh địa chỉ để bấm; người dùng mac làm theo không thấy gì. application.message cũng bảo \"đối chiếu với thanh địa chỉ\".",
+      "nguon": null,
+      "de_xuat": "Thêm cách cho macOS: View > Show Path Bar, hoặc Cmd+Option+C để chép đường dẫn; nói rõ Windows dùng dấu \\.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[4][2]",
+      "quote": "Thư mục chương trình đứng lúc được chạy",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này dễ đọc thành \"thư mục chứa chương trình\" - đúng hiểu lầm mà bài đang gỡ (summary.commonMistake).",
+      "nguon": null,
+      "de_xuat": "Viết: \"Thư mục bạn đang đứng khi gõ lệnh chạy, không phải nơi lưu tệp chương trình\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Cùng một dòng mã đọc \"bao-cao.txt\" sẽ đi tìm ở hai chỗ khác nhau khi chạy từ hai chỗ khác nhau.",
+      "loai": "bien-tap",
+      "vi_sao": "Callout lặp gần nguyên văn explanation của câu mở đầu (\"cùng một dòng mã đi tìm ở một chỗ khác\"); ý \"tương đối tính từ thư mục làm việc\" xuất hiện ở sáu trường mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để callout thêm cơ chế mới: thư mục làm việc được kế thừa từ tiến trình cha, và cách in nó ra (pwd, os.getcwd()).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Có thể vì phân biệt chữ hoa chữ thường: Linux coi Anh.png và anh.png là hai tệp khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án duy nhất mở bằng \"Có thể vì\" và có dấu hai chấm kèm ví dụ, ba nhiễu đều \"Vì ...\" - hình dạng khác biệt là một dấu hiệu nhận ra đáp án. Các nhiễu (đánh số tệp, giới hạn số tệp) cũng không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thật: sai dấu phân cách \\ và /, đường dẫn tuyệt đối gắn với máy đồng nghiệp; đồng dạng mở câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Mọi tệp có một đường dẫn tuyệt đối duy nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Một tệp có thể có nhiều đường dẫn tuyệt đối (liên kết cứng, liên kết tượng trưng, /home/ban/./x). Chiều đúng là một đường dẫn tuyệt đối chỉ trỏ một chỗ, như keyTakeaways viết.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Một đường dẫn tuyệt đối luôn trỏ tới đúng một chỗ\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "hệ điều hành duyệt lần lượt từng thư mục trong PATH",
+      "loai": "ky-thuat",
+      "vi_sao": "Người tra PATH là shell (hoặc hàm execvp của thư viện C), không phải nhân hệ điều hành; với bài vừa phân biệt nhân và phần còn lại, gọi chung \"hệ điều hành\" là đơn giản hoá không báo.",
+      "nguon": null,
+      "de_xuat": "Viết \"shell (chương trình nhận lệnh bạn gõ) duyệt lần lượt...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "ví dụ .git hoặc .env",
+      "loai": "ky-thuat",
+      "vi_sao": ".env thường là một tệp chứ không phải thư mục; và trên Windows tệp ẩn là một thuộc tính, không phải tên bắt đầu bằng dấu chấm.",
+      "nguon": null,
+      "de_xuat": "Ví dụ .git và .config; ghi chú quy ước dấu chấm là của Linux/macOS.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: chỉ nối chuỗi, 5/6 dòng lệch expectedOutput - starter trượt đúng ý."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: 6 dòng trùng khớp expectedOutput."
+    },
+    {
+      "where": "sections[11] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Dựng cây /home/an/du-an/{web,tai-lieu} trong thư mục tạm, ls ../tai-lieu từ web in ghi-chu.md như khối mã."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "posixpath.normpath('/home/ban/du-an/../anh/logo.png') = /home/ban/anh/logo.png, khớp correct 0."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập tự viết bộ phân giải đường dẫn bằng ngăn xếp là thực hành đúng cơ chế, starter trượt và lời giải chạy khớp.",
+  "giong_van": "Mở bài bằng lỗi thật và ví von địa chỉ nhà tự nhiên; ý chính về thư mục làm việc bị nhắc lại gần nguyên câu ở nhiều trường."
+}

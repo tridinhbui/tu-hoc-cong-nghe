@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "dat-lich-hop-khong-qua-lai-mot-tuan",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng là không khối nào trong sections nhắc múi giờ, quy đổi giờ hay đối tác quốc tế; khái niệm chỉ có ở keyTakeaways[4], quiz[0] (một phương án và explanation) và quiz[4]. Tuy vậy câu vẫn làm được bằng nguyên tắc bài có dạy ('đề xuất là bản nháp', 'bạn đối chiếu'): phương án 'Tin phép đổi của AI' bị loại bằng chính nguyên tắc đó, hai phương án còn lại rõ là kém. Phần chưa dạy chỉ là thói quen 'ghi rõ hai giờ'. Lỗ hổng có thật (keyTakeaway hứa một ý mà thân bài không dạy), nhưng mức High là thổi phồng.",
+    "bang_chung": "Duyệt đệ quy mọi chuỗi trong lesson JSON với regex 'múi|quốc tế|đối tác|nước ngoài|giờ thế giới|quy đổi': chỉ trúng quiz[0].options[3], quiz[0].explanation, quiz[4].*, keyTakeaways[4]; không có path nào bắt đầu bằng sections."
+  },
+  {
+    "slug": "bien-ban-hop-thanh-viec-co-ten-nguoi",
+    "where": "sections[5].segments[4].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Ghi chú gốc trong task chỉ có ba câu (Nam gửi nháp; Hùng và Mai bàn ngân sách, chưa có ngày; Lan hỏi pháp chế), không có 'các việc còn lại' hay 'buổi họp sau'. Task dặn rõ 'bấm những dòng AI viết sai hoặc tự thêm', và sections[6].steps[2] nói dòng không có câu tương ứng là dòng AI thêm. Segment không có trường error, nên AiLabBlock.tsx gán nhãn spotFalse = 'Đoạn này đúng' và tóm tắt đếm nó là '1 đoạn đúng bị đánh dấu nhầm'. Người học áp dụng đúng quy tắc bị báo sai. Nhưng điều kiện đạt là falseFlags <= 1, nên người học vẫn qua bài và lượt đạt vẫn được ghi. Lỗi nằm ở phản hồi, không chặn tiến độ, nên Medium hợp lý hơn High.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx:192-193 falseFlags = flags không có error; ok = caught === errorIdx.length && falseFlags <= 1; nhánh 'else if (on)' dùng c.spotFalse; lib/i18n/dictionaries/sections/lesson-block-practice.ts:29 spotFalse: \"Đoạn này đúng\"."
+  }
+]

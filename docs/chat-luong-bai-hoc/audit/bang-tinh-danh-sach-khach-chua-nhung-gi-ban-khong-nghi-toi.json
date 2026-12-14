@@ -1,0 +1,106 @@
+{
+  "slug": "bang-tinh-danh-sach-khach-chua-nhung-gi-ban-khong-nghi-toi",
+  "id": 2700,
+  "unit": "L152-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "Phần lớn rò rỉ dữ liệu cá nhân ở văn phòng không đến từ hacker mà từ một tệp Excel gửi nhầm chỗ",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định thống kê (\"phần lớn\") không kèm nguồn. Có số liệu hỗ trợ một phần (báo cáo sự cố của cơ quan bảo vệ dữ liệu thường xếp gửi nhầm người nhận vào nhóm sự cố không do tấn công mạng), nhưng nhiều báo cáo khác lại cho thấy phần lớn vụ rò rỉ có tác nhân bên ngoài. Bài không nói con số được đo ở đâu.",
+      "nguon": null,
+      "de_xuat": "Dẫn một nguồn cụ thể có năm, hoặc nói nhẹ đi: \"Rất nhiều vụ rò rỉ không đến từ hacker mà từ...\"",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vẫn có thể nhận ra người khi ba cột này ghép lại",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn duy nhất ở quiz[2], quiz[3], quiz[4] và cả practicePrompt (4/6 câu có chấm điểm hoặc luyện tập); chỉ quiz[0] có đáp án dài nhất. Người học loại được bằng mẹo \"chọn phương án ngắn nhất\" mà không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Ở hai trong ba câu đó, rút ngắn một phương án nhiễu (không cắt đáp án đúng) để đáp án đúng rơi vào giữa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì cột ghi chú bị khoá bản quyền nên chỉ người soạn mới được mở",
+      "loai": "quiz",
+      "vi_sao": "Không ai thật sự nghĩ vậy; cùng với \"luôn làm tệp nặng hơn và dễ treo máy\" và \"nhập sai chính tả\", ba nhiễu của câu này không phải sai lầm người học mắc (AGENTS.md luật 3), nên câu chỉ còn một phương án đáng cân nhắc. quiz[2].options[0] (\"ngày sinh nằm trong thế giới số không ai đối chiếu được\") cùng dạng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có thật, vd. \"Ghi chú là dữ liệu nội bộ của CSKH nên không tính là dữ liệu cá nhân\" hoặc \"Chỉ cần ẩn cột ghi chú (Hide) trước khi gửi\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Dán dữ liệu thật ra ngoài cần công ty cho phép công cụ đó",
+      "loai": "su-pham",
+      "vi_sao": "Việc công cụ ngoài cần được công ty duyệt là ý chính của câu hỏi nhưng thân bài không dạy; thân bài chỉ có whyItMatters nhắc \"công cụ lạ\" và callout nói \"hỏi bộ phận pháp chế\" về loại dữ liệu. Ý này được dạy ở bài sau (hoi-truoc-khi-dan-ba-cau...), không phải ở bài này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph ở sections[5] hoặc callout: dữ liệu dán vào công cụ chưa được duyệt là đã ra khỏi công ty.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[3]",
+      "quote": "Không nhận ra người: mã sản phẩm, số lượng, tháng, nhóm hàng (nhưng vẫn nhận ra khi ghép với nhóm trên)",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhãn tự mâu thuẫn: \"không nhận ra người\" rồi ngay sau đó \"vẫn nhận ra khi ghép\". Cơ chế cốt lõi của bài (vì sao ghép cột thu hẹp về một người) chỉ được nêu, không được cho thấy bằng con số; khối có ví dụ đếm cụ thể nhất là feynman, nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành \"Một mình không nhận ra người\" và thêm một đoạn có số: 2.000 khách → cùng quận còn ~150 → cùng ngày sinh còn 1.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ba nhóm cột cần phân biệt",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có hai heading và cả hai là nhãn (\"Khoảnh khắc: sắp bấm “Gửi”\", \"Ba nhóm cột cần phân biệt\"), đọc riêng không ra mạch lập luận. Closing nối sang bài sau chỉ bằng câu \"Bài sau: ...\".",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, vd. \"Cột vô hại nhất lại là cột hay bị bỏ sót: ô ghi chú\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].text",
+      "quote": "Ô ghi chú không có khuôn, nên là nơi người gõ tự do nhất và cũng bất cẩn nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"ô ghi chú chứa chuyện riêng\" lặp ở explanation, realWorldExample, list, flow, callout, quiz[1] và keyTakeaways[2] gần như cùng câu chữ, trong khi ý ghép cột (khó hơn) chỉ có một comparison.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ô ghi chú ở callout, bỏ bớt ở realWorldExample hoặc keyTakeaways; dùng chỗ trống để thêm ví dụ đếm tổ hợp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Thuật ngữ đầu tiên: dữ liệu cá nhân là thông tin gắn được với một con người cụ thể. Thuật ngữ thứ hai:",
+      "loai": "bien-tap",
+      "vi_sao": "Câu khuôn \"Thuật ngữ đầu tiên / thứ hai\" cứng, nghe như mục lục; thuật ngữ gốc tiếng Anh (personal data, quasi-identifier) không được nêu để người học tra thêm.",
+      "nguon": null,
+      "de_xuat": "Viết lại tự nhiên và kèm từ gốc: \"định danh gián tiếp (quasi-identifier)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Phần lớn rò rỉ dữ liệu cá nhân ở văn phòng không đến từ hacker mà từ một tệp Excel gửi nhầm chỗ, hoặc dán nguyên bảng vào một công cụ lạ. — có nguồn số liệu nào (năm, phạm vi) cho \"phần lớn\" không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống mở đầu, scenario \"gửi bảng đếm thay vì 2.000 dòng\" và aiLab \"chỉ đưa tên cột và dòng bịa\" gắn sát việc văn phòng thật và dạy đúng nguyên tắc tối thiểu hoá.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng khuôn \"Khoảnh khắc: ... / Thuật ngữ đầu tiên...\" cứng và ý ô ghi chú bị nhắc lại ở gần như mọi trường."
+}

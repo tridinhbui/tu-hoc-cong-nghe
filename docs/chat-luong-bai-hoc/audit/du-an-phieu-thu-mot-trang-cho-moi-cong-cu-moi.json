@@ -1,0 +1,111 @@
+{
+  "slug": "du-an-phieu-thu-mot-trang-cho-moi-cong-cu-moi",
+  "id": 2409,
+  "unit": "L122-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3]",
+      "quote": "Công cụ nào nên xem trước là đáng dùng hơn?",
+      "loai": "su-pham",
+      "vi_sao": "Câu hỏi đòi cân thời gian tiết kiệm với chi phí sửa lỗi (B nhanh hơn 3 phút nhưng sai 5/10), nhưng không khối nào trong sections dạy cách cân hai đại lượng này; ý duy nhất gần đó nằm ở keyTakeaways ('Nhanh hơn mà sai nhiều thì chưa chắc đã có lợi'), không phải thân bài. Người học phải tự suy ra tiêu chí chấm.",
+      "nguon": null,
+      "de_xuat": "Mở rộng chính paragraph sections[3] (không thêm khối mới trước scenario sections[4]) bằng hai câu về cách đọc hai cột cùng nhau: mỗi ý sai cần thêm thời gian soát, nên phút tiết kiệm thực = phút tiết kiệm − thời gian sửa các ý sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "A, vì nhanh hơn 18 phút và sai ít hơn (2 ý so với 5 ý)",
+      "loai": "quiz",
+      "vi_sao": "'nhanh hơn 18 phút' là so với cách cũ (30 − 12), nhưng đặt cạnh câu hỏi so A với B nó đọc như A nhanh hơn B 18 phút — sai, vì B nhanh hơn A. Người tính đúng có thể loại chính đáp án đúng vì vế này.",
+      "nguon": null,
+      "de_xuat": "Viết 'A, vì tiết kiệm 18 phút so với cách cũ mà chỉ sai 2 ý so với 5 ý'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Mục 'điều làm bạn khó chịu' trên phiếu để làm gì?",
+      "loai": "su-pham",
+      "vi_sao": "Lý do được khoá ('những vấn đề nhỏ hay lặp lại mà con số không nói được') chỉ có trong explanation của chính câu này; thân bài chỉ liệt kê trường 'Điều làm bạn khó chịu' mà không nói vì sao nó cần, ví dụ cụ thể chỉ có ở feynman (nằm trong mục gập).",
+      "nguon": null,
+      "de_xuat": "Trong paragraph 'Sáu trường là đủ', thêm một câu nói vì sao mỗi trường có mặt, nhất là trường điều khó chịu: nó bắt được phiền toái quyết định bạn có dùng tiếp hay không mà số phút không cho thấy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Sáu trường là đủ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; sau nó là scenario → flow → aiLab → comparison → callout không có heading hay đoạn nối. Đọc riêng heading không ra dàn ý lập luận, và cơ chế (vì sao cùng trường thì so được, vì sao phải điền ngay) chỉ được nêu chứ không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho các ý sau: 'Điền ngay vì chi tiết mờ nhanh hơn kết luận', 'Đọc phiếu: thời gian và lỗi phải đi cùng nhau', kèm một paragraph giải thích ngắn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "khoảng sáu trường: tên công cụ, việc thử, phút cách cũ, phút cách mới, số ý sai hoặc bịa, điều khó chịu và kết luận",
+      "loai": "bien-tap",
+      "vi_sao": "Danh sách này có bảy mục, keyTakeaways và summary.formula liệt kê năm, aiLab liệt kê sáu nhưng không có tên công cụ, còn sections[3] gộp tên công cụ với ngày và gộp hai cột phút. Bài lấy 'sáu trường' làm thông điệp chính mà mỗi trường đếm một kiểu.",
+      "nguon": null,
+      "de_xuat": "Chốt một danh sách sáu trường như sections[3] và dùng đúng danh sách đó ở application, keyTakeaways, summary.formula và aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Chia phiếu thành hai phiếu mỗi phiếu 15 trường khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Biến 15 trường thành 30 trường không phải sai lầm người học thật sự mắc khi phiếu quá dài; loại ngay khi đọc. Tương tự quiz[2].options[0] 'Khi rảnh, vì phiếu không có hạn chót' và quiz[4].options[3] 'Để trống nếu công cụ chạy nhanh vì nhanh là đủ tốt rồi' gần mức nhiễu vô nghĩa (AGENTS.md luật 3–4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Giữ 15 trường nhưng cho phép bỏ trống trường nào không kịp điền' (phiếu thành không đồng đều giữa các công cụ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Quá dài thì bỏ dở. Điền cuối tuần thì chỉ còn cảm giác.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng hai ý (phiếu 15–20 trường thì bỏ sau hai lần; điền cuối tuần thì quên chi tiết) xuất hiện ở scenario, comparison, aiLab, practicePrompt, quiz[2], summary.commonMistake; comparison không thêm góc nhìn nào so với scenario đứng trước nó.",
+      "nguon": null,
+      "de_xuat": "Dùng chỗ của comparison để dạy điều mới, ví dụ hai phiếu thật của hai công cụ đặt cạnh nhau và cách đọc ra kết luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Một mẫu phiếu cố định điền sau mỗi lần thử",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn duy nhất (42 ký tự so với 55–61), ngoài dải ±20% của luật 6 — đúng chiều lệch 'loại phương án ngắn nhất' mà cổng openingOptions đang đỏ.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án đầy đủ hơn bằng chính nội dung của nó, ví dụ 'Một mẫu phiếu cố định, cùng các trường, điền ngay sau mỗi lần thử', để bốn phương án vào cùng dải độ dài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh sổ xem nhà thuê và mẫu phiếu trong aiLab cụ thể, dùng được ngay, và flow nối đúng nội dung các bài 6–9 của chặng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài gần như chỉ có một heading và lặp cùng hai ý (phiếu dài thì bỏ, điền muộn thì quên) qua năm sáu khối."
+}

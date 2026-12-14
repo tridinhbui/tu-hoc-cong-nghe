@@ -1,0 +1,47 @@
+{
+  "unit": "L120-1",
+  "claims": [
+    {
+      "slug": "noi-vao-dien-thoai-mot-phut-thanh-email-gon",
+      "where": "sections[3].text",
+      "quote": "Máy chép lại đúng như vậy: dài, thiếu dấu câu và đôi khi sai một tên riêng.",
+      "claim": "Đọc chính tả trên điện thoại chép tiếng Việt thiếu dấu câu (không tự thêm dấu câu).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.apple.com/ios/feature-availability/", "trich": "Mục \"Dictation: Auto-Punctuation\" không có tiếng Việt; Vietnamese chỉ có ở danh sách Dictation chung"},
+        {"url": "https://support.google.com/gboard/answer/2781851", "trich": "Punctuation might not be available in all languages."}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm 'thường' (\"thường thiếu dấu câu\") vì một số ứng dụng AI chép lời có tự chấm câu.",
+      "ghi_chu": "iOS: tự chấm câu không hỗ trợ tiếng Việt (trang feature-availability chính thức của Apple). Gboard: trang trợ giúp nói dấu câu được thêm bằng cách đọc lệnh và có thể không có ở mọi ngôn ngữ, không nêu tiếng Việt. Không kiểm được các ứng dụng AI chép lời (kiểu Whisper), vốn thường tự chấm câu; câu bài học nói về 'máy' trên điện thoại nên vẫn đúng ở mức chung. Hết lượt WebSearch của lượt này nên chỉ kiểm qua WebFetch trang chính thức."
+    },
+    {
+      "slug": "chup-danh-thiep-va-bien-nhan-thanh-danh-sach",
+      "where": "explanation",
+      "quote": "khi không đọc ra, AI có xu hướng viết một giá trị nghe hợp lý thay vì nói là không đọc được",
+      "claim": "Mô hình đọc ảnh có thể bịa giá trị hợp lý thay vì báo không đọc được khi ảnh mờ/chói.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://platform.claude.com/docs/en/build-with-claude/vision", "trich": "Claude might hallucinate or make mistakes when interpreting low-quality, rotated, or very small images"},
+        {"url": "https://developers.openai.com/api/docs/guides/images-vision", "trich": "The model may generate incorrect descriptions or captions in certain scenarios."}
+      ],
+      "de_xuat": "Giữ nguyên; cách nói 'có xu hướng' / 'có thể' (quiz[0].options[1]) đã đủ dè dặt.",
+      "ghi_chu": "Tài liệu chính thức của Anthropic và OpenAI xác nhận mô hình có thể bịa hoặc sai với ảnh chất lượng kém. Không có nguồn chính thức nào đo tỷ lệ 'đoán thay vì báo không đọc được' theo mặc định ở 2026-11, nên phần 'xu hướng' chỉ được xác nhận ở mức định tính."
+    },
+    {
+      "slug": "chup-bang-trang-sau-hop-thanh-viec-can-lam",
+      "where": "quiz[0].explanation",
+      "quote": "Nó vẫn đọc được mũi tên, nên lý do không phải là không thấy.",
+      "claim": "Mô hình đọc ảnh luôn nhận ra mũi tên vẽ tay trên bảng trắng; lỗi chỉ nằm ở diễn giải.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developers.openai.com/api/docs/guides/images-vision", "trich": "The model struggles with tasks requiring precise spatial localization"},
+        {"url": "https://platform.claude.com/docs/en/build-with-claude/vision", "trich": "Claude might hallucinate or make mistakes when interpreting low-quality, rotated"}
+      ],
+      "de_xuat": "Làm mềm câu khẳng định tuyệt đối, ví dụ: 'Với ảnh rõ, AI thường thấy được mũi tên, nên lỗi chính nằm ở cách hiểu ý chứ không phải ở chỗ không thấy.' Phương án nhiễu quiz[0].options[1] vẫn sai về lý do chính, nhưng lời giải không nên khẳng định AI luôn đọc được.",
+      "ghi_chu": "Không tìm được nguồn chính thức khẳng định mô hình luôn nhận ra mũi tên vẽ tay. Tài liệu OpenAI ghi giới hạn về suy luận không gian và tài liệu Anthropic ghi khả năng sai với ảnh kém, nên với ảnh mờ hay nét mảnh, mô hình có thể bỏ sót mũi tên. Câu bài học đúng trong ngữ cảnh 'ảnh rõ' (sections[7].nodes.s2) nhưng viết dạng tuyệt đối."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "wifi-quan-ca-phe-lam-viec-duoc-gi-khong-nen-lam-gi",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là 'điểm phát Wi-Fi từ điện thoại' không xuất hiện ở bất kỳ đâu ngoài quiz[4] (câu hỏi và explanation). Nhưng câu này là câu vận dụng: nguyên tắc bài đã dạy rõ nhiều lần ('Wi-Fi công cộng dùng chung với người lạ', bàn chung trong feynman, keyTakeaways[0]) đủ để suy ra đáp án 'Ít người lạ dùng chung hơn nên thường tốt hơn'. Ba phương án còn lại đều bị loại bằng điều bài đã dạy ('không có gì an toàn tuyệt đối' trong aiLab, 'hỏi IT' trong keyTakeaways). Người học hiểu bài vẫn trả lời đúng, nên lỗi có thật nhưng mức High bị thổi phồng; chỉ là thiếu một câu nhắc trong thân bài.",
+    "bang_chung": "grep 'điểm phát|hotspot|4G|5G|dữ liệu di động' trên lib/lessons-data/<slug>.json: chỉ khớp quiz[4].question và quiz[4].explanation. keyTakeaways[0]: 'Wi-Fi công cộng dùng chung với nhiều người lạ, và màn hình có thể bị nhìn trộm.' aiLab segment lỗi: 'Không có thứ gì an toàn tuyệt đối.'"
+  },
+  {
+    "slug": "wifi-quan-ca-phe-lam-viec-duoc-gi-khong-nen-lam-gi",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Về kỹ thuật lời buộc đúng: VPN mã hoá đường truyền giữa máy và mạng công ty, không che được màn hình trước người ngồi cạnh. Rủi ro chính bài minh hoạ (realWorldExample, scenario bad_send) là nhìn trộm màn hình, 'Không cần tấn công mạng nào'. Bài không bao giờ nói VPN làm gì hay không làm gì. Hơn nữa bài tự mâu thuẫn: sections[4] và openingOption/explanation đặt 'văn phòng hoặc VPN' ngang nhau cho việc nhạy cảm, trong khi realWorldExample kết luận 'bảng lương và hợp đồng chỉ mở trong văn phòng' và khối comparison xếp bảng lương vào 'Để về văn phòng' không kèm VPN. Giảm nhẹ: cùng flow này bước 3 có 'Ngồi quay lưng vào tường, khóa màn hình' và quiz[1] nêu cả hai rủi ro, nên bài không hoàn toàn bỏ qua nhìn trộm; 'kênh công ty duyệt' cũng là thực hành chuẩn khi công ty cho phép làm từ xa. Vì vậy là thiếu sót gây hiểu lầm mức Medium, không phải High.",
+    "bang_chung": "sections[4].steps[1].detail: 'Nhạy cảm thì về văn phòng hoặc dùng kênh công ty duyệt, như VPN do IT cấp.' realWorldExample: 'Không cần tấn công mạng nào, dữ liệu đã lộ qua ánh mắt' và 'bảng lương và hợp đồng chỉ mở trong văn phòng'. scenario s1 choice: 'gửi qua kênh an toàn khi về văn phòng hoặc qua VPN'. Không khối nào giải thích VPN bảo vệ gì."
+  }
+]

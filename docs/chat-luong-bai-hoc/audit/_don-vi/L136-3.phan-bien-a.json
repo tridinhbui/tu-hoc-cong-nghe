@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "may-tinh-bao-gia-nhieu-dong-va-chiet-khau",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép tính ghi kèm cho ra 750, không phải 950; nhãn 'cộng thiếu một dòng' cũng không khớp (thiếu dòng hai cho 1.000). Chính explanation thừa nhận 950 không có cách tính nào đỡ, nên đây là phương án nhiễu, trái luật 3. Nhưng đáp án được chấm (1.200, chỉ số 3) đúng và không người học nào bị chấm sai. Đây là distractor yếu, không phải Critical.",
+    "bang_chung": "python3: 4*250-2*100-50 = 750; 4*250 = 1000; 4*250+100 = 1100. Explanation: '950 là phép cộng trừ lung tung không có cách tính nào đỡ lấy'."
+  },
+  {
+    "slug": "may-tinh-bao-gia-nhieu-dong-va-chiet-khau",
+    "where": "whyItMatters",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cả bài chỉ dùng một mức giảm phần trăm chung. Khi đó giảm trước hay sau khi cộng cho cùng kết quả (phép nhân phân phối), chỉ lệch vài đồng do làm tròn. Chính quiz[4] dạy đúng điều này và còn coi 'hai cách chắc chắn ra hai kết quả' là phương án sai, nên whyItMatters nói 'hai cách ra hai kết quả khác nhau' là tự mâu thuẫn. Lead nói lệch vài trăm nghìn với mức giảm 8% cả đơn, điều thứ tự áp giảm không gây ra được. Có giảm nhẹ: Feynman nói 'có thể lệch', và comparison nói rõ trường hợp mỗi dòng có mức giảm riêng và lệch vài đồng do làm tròn. Vì vậy là High hơi quá, mức đúng là Medium.",
+    "bang_chung": "python3, 8 dòng ngẫu nhiên, giảm 8%: giảm trên tổng = 17581279, giảm từng dòng (làm tròn xuống) = 17581277, chênh 2 đồng. quiz[4].explanation: 'bằng nhân giảm giá vào tổng khi tỷ lệ giảm như nhau'."
+  },
+  {
+    "slug": "bang-theo-doi-viec-can-lam-cho-ca-nhom-nho",
+    "where": "quiz[0].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Hiện đáp án đúng nằm ở chỉ số 0, nên 'bốn cột đầu' khớp. Câu này còn gọi tên nội dung (việc gì, ai làm, bao giờ xong), nên người đọc nhận ra được đáp án. Lý lẽ về BossBattleModal sai: modal này chỉ nhận 3 câu viết cứng trong DashboardClient, không nhận quiz bài học, và không hiện explanation. Ngoài BossBattleModal, không chỗ nào dùng shuffleQuiz. Chỉ còn rủi ro tiềm ẩn nếu balanceLessonQuizzes đổi vị trí sau một lần sửa bài, và đó là chuyện dễ vỡ về cách viết, không phải lỗi đang có.",
+    "bang_chung": "lessons-data: quiz[0].correct = 0. grep shuffleQuiz chỉ thấy trong components/BossBattleModal.tsx và lib/quiz-shuffle.ts. DashboardClient.tsx:3049-3069 truyền questions viết cứng. BossBattleModal.tsx không chứa chuỗi 'explanation'."
+  }
+]

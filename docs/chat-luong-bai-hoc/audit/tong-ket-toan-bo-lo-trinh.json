@@ -1,0 +1,133 @@
+{
+  "slug": "tong-ket-toan-bo-lo-trinh",
+  "id": 403,
+  "unit": "L037-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 1,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 45.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Hết lộ trình.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài là Chặng 21 nhưng track personal hiện chạy tới Chặng 66 (lib/track-stages.ts) với 1.036 bài; người học xong bài này sẽ gặp ngay Chặng 22. Cùng tiền đề sai ở subtitle \"Hai mươi mốt chặng rút thành...\", lead \"Hơn hai trăm bài học\", application.secondary \"hai mươi mốt chặng\" và quiz[4].explanation \"chặng cuối này\". Đây là khung của cả bài, nên người học bị nói sai mình đang ở đâu.",
+      "nguon": null,
+      "de_xuat": "Đổi khung thành tổng kết hai mươi mốt chặng nền tảng (bài 1-403) và nói rõ các chặng sau xây trên những nguyên tắc này; bỏ \"Hết lộ trình\" và \"chặng cuối\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Điểm chung của mọi kịch bản tấn công trong Chặng 16 là gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có một dòng nào về kịch bản tấn công hay cấu trúc \"gấp, một mình, qua kênh do chúng chọn\"; năm nguyên tắc ở sections[2] không gồm nó. Người học chỉ trả lời được nếu nhớ Chặng 16 (vi-sao-ai-cung-co-the-bi-lua). Lời giải còn nói \"một quy tắc duy nhất phá được cả ba\" mà không nêu quy tắc đó là gì.",
+      "nguon": null,
+      "de_xuat": "Thêm nguyên tắc này vào list sections[2] kèm một câu cơ chế, hoặc thay câu quiz bằng câu hỏi về một nguyên tắc thân bài có dạy; nêu tên quy tắc trong explanation.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì mỗi tầng có một chức năng riêng, và tầng sau không thay được việc của tầng trước",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là vì sao THỨ TỰ các tầng quan trọng, nhưng đáp án và explanation chỉ nói các tầng khác chức năng (cache không thay được cơ sở dữ liệu) - không giải thích vì sao phải dựng dữ liệu bền trước. Thân bài cũng chỉ có một dòng list \"Xây theo tầng\" không giải thích.",
+      "nguon": null,
+      "de_xuat": "Explanation nói rõ: tầng tăng tốc và giao diện đều đọc từ tầng bền, nên dựng chúng trước khi tầng bền đúng là tối ưu thứ chưa tồn tại; thêm một paragraph trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Chúng tính theo LẦN gọi, nên gọi nhiều lần thì trả nhiều lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giản hoá không báo trước: chi phí truy vấn ở nhiều hệ thống tính theo dữ liệu quét hoặc thời gian tính toán, và hàm serverless tính cả theo lần gọi lẫn thời gian chạy, nên nhiễu \"tính theo thời gian chạy\" cũng đúng một phần. Thân bài không nói \"chi phí\" ở đây là độ trễ mỗi vòng gọi hay là tiền.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đang nói về chi phí cố định mỗi vòng gọi (độ trễ, phí mỗi request) và thêm giới hạn: truy vấn quét nhiều dữ liệu vẫn đắt theo khối lượng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Ai đang phát triển nó và tổ chức đứng sau uy tín tới đâu",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"áp dụng được cho mọi công nghệ\" khiến nhiễu này đúng theo nghĩa đen - câu hỏi ai phát triển áp được cho mọi công nghệ; chính practicePrompt.explanation thừa nhận các nhóm câu ấy \"đều hữu ích\". Đáp án đúng thắng vì là câu bài dạy, không vì nhiễu sai.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"câu nào loại được phần lớn lựa chọn không phù hợp trước tiên\" hoặc \"câu nào trả lời được mà không cần biết tên công nghệ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[0].detail",
+      "quote": "Câu đầu tiên và thường là câu duy nhất cần. Nó loại phần lớn lựa chọn không phù hợp trước khi bàn thứ khác.",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn bước đầu của flow chép gần nguyên văn bốn định nghĩa trong conceptTable sections[4]; bốn câu hỏi ấy còn lặp ở realWorldExample, application.message, practicePrompt và closing. Một ý xuất hiện sáu lần, trong khi các nguyên tắc 2-5 không được giải thích lần nào.",
+      "nguon": null,
+      "de_xuat": "Giữ bốn câu ở một khối; dùng chỗ còn lại để giải thích cơ chế của từng nguyên tắc bằng một ví dụ đã gặp ở chặng trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[2]",
+      "quote": "Chi phí theo LẦN gọi phạt việc gọi nhiều; chi phí theo THỜI GIAN phạt việc chạy lâu",
+      "loai": "su-pham",
+      "vi_sao": "Năm nguyên tắc chỉ được nêu trong một list dưới heading nhãn duy nhất \"Năm nguyên tắc lặp lại nhiều nhất\"; không nguyên tắc nào có cơ chế, ví dụ hay giới hạn (trừ phần bốn câu hỏi). Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Tách thành vài heading-mệnh đề, mỗi nguyên tắc một paragraph nối lại một tình huống cụ thể từ chặng trước (vd. N+1 truy vấn cho chi phí theo lần gọi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Một câu hỏi cho một công nghệ chưa từng học",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không có phần mềm hay tình huống thật nào, chỉ lặp lại bốn câu hỏi ở dạng giả định; T3 không có ví dụ cụ thể ngoài aiLab.",
+      "nguon": null,
+      "de_xuat": "Dùng một công nghệ cụ thể ngoài lộ trình (vd. một hàng đợi tin nhắn) và đi qua bốn câu hỏi để ra quyết định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba nguyên tắc còn lại đều có phần đúng",
+      "loai": "quiz",
+      "vi_sao": "Hai trong ba nhiễu của câu mở đầu là khẳng định tuyệt đối (\"không có ngoại lệ nào\", \"cách duy nhất\") nên bị loại ngay; nói chúng \"có phần đúng\" không khớp với chính phương án.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành sai lầm thật (vd. \"Tốc độ quyết định nơi lưu\") hoặc sửa câu explanation.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Không ai nhớ được hai trăm bài học.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead (\"Hơn hai trăm bài học không ai nhớ hết được\") là cùng một câu ở hai vị trí liền nhau trên trang.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn, vd. nêu ngay nguyên tắc đầu tiên.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bốn câu hỏi về cấu trúc (vòng đời dữ liệu, chạy ở phía nào, hỏng ra sao, xấu nhất mất gì) là khung tổng kết dùng được và aiLab spotError tập đúng việc áp dụng chúng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài đọc như danh sách khẩu hiệu lặp lại ở sáu trường hơn là một người đang giải thích cơ chế."
+}

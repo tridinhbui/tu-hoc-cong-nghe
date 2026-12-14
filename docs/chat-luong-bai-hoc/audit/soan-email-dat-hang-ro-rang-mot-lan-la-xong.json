@@ -1,0 +1,124 @@
+{
+  "slug": "soan-email-dat-hang-ro-rang-mot-lan-la-xong",
+  "id": 2144,
+  "unit": "L096-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Đặt 200 thùng mã NC-330, giao kho Bình Dương",
+      "loai": "bien-tap",
+      "vi_sao": "Mã NC-330 được dùng làm mẫu đơn 'rõ nhất' ở đây và ở comparison (sections[5].right.text), nhưng chính bài lại dạy NC-330 là mã AI bịa: quiz[2] ('AI ... điền sẵn mã \"NC-330\". Bạn chưa từng đưa mã đó'), aiLab responses[2] và scenario bad_code ('Mã NC-330 không có trong danh mục'), mã thật là NC-330A. Người học được chấm đúng khi chọn câu chứa đúng cái mã mà bài vừa bảo là không tồn tại.",
+      "nguon": null,
+      "de_xuat": "Dùng một mã thật thống nhất (NC-330A) trong comparison và practicePrompt, giữ NC-330 chỉ cho mã bịa ở quiz[2], aiLab và scenario.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Nhà cung cấp không tự chọn ngày rẻ nhất và cũng không tự giao sớm.",
+      "loai": "quiz",
+      "vi_sao": "Với hạn 'trong tuần', nhà cung cấp chọn ngày thuận/rẻ cho họ chính là cơ chế gây ra rủi ro; scenario bad_vague của chính bài cho nhà cung cấp tự chọn chiều thứ Bảy. Nhiễu 'Nhà cung cấp sẽ tự động giao vào ngày rẻ nhất cho họ' vì vậy bảo vệ được, và lời giải phủ nhận nó bằng một khẳng định sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm rõ ràng hơn (ví dụ 'Nhà cung cấp sẽ hỏi lại ngày cụ thể nên không có rủi ro') và bỏ câu phủ nhận trong lời giải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Đơn hàng cần: mã hàng, số lượng, địa điểm giao, ngày cần, người liên hệ.",
+      "loai": "su-pham",
+      "vi_sao": "Danh mục thiếu ba thứ thường gây tranh chấp đơn hàng: đơn giá/số báo giá tham chiếu, đơn vị quy cách (một thùng bao nhiêu lon) và yêu cầu nhà cung cấp xác nhận đơn. Mẫu trong aiLab responses[0] có 'Xin xác nhận đơn bằng email' nhưng thân bài không dạy vì sao.",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow bước 'Gom thông tin thật' và comparison: ghi số báo giá/đơn giá đã chốt, quy cách, và đề nghị xác nhận lại đơn trước ngày giao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Đơn rõ là đơn có mã, số lượng, nơi giao, ngày giờ, người liên hệ",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng danh sách năm trường lặp ở whyItMatters, explanation, summary.formula, keyTakeaways[0], quiz[0] và closing; chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn, ví dụ 'Thước đo của một đơn rõ: một người nhận đơn mới, chưa từng làm với bạn, vẫn giao đúng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: thông tin nằm trong đầu bạn",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; flow, comparison, aiLab, callout, scenario đứng liền dưới nó, không có heading nào nêu cơ chế (vì sao 'như lần trước' hỏng) hay vai trò của AI.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison và aiLab, ví dụ '\"Như lần trước\" chỉ đúng với người còn nhớ lần trước' và 'AI dựng khung, mã hàng lấy từ báo giá'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì nhà cung cấp không hiểu tên hàng tiếng Việt của bạn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này và 'Vì mã hàng cho phép đàm phán giá thấp hơn' không phải sai lầm người học thật sự mắc; câu hỏi chỉ còn hai phương án đáng cân nhắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Vì tên hàng kèm dung tích như \"nước ngọt 330\" đã đủ phân biệt một loại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Không có rủi ro, vì \"trong tuần\" là đủ rõ ràng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu dạng 'không có rủi ro' bị loại ngay khi đọc câu hỏi 'Rủi ro là gì?' (luật 4 AGENTS.md về nhiễu rỗng).",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu lầm thật về hạn giao, ví dụ 'Hàng có thể về trước thứ Sáu nên phải trả phí lưu kho thêm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.choices[0].label",
+      "quote": "trước 10 giờ sáng thứ Sáu 17/10",
+      "loai": "bien-tap",
+      "vi_sao": "17/10 là thứ Sáu năm 2025 nhưng là thứ Bảy năm 2026 (kiểm bằng python), trong khi bài dạy chính việc ghi ngày giờ chính xác; người học đọc năm 2026 thấy thứ và ngày lệch nhau.",
+      "nguon": null,
+      "de_xuat": "Bỏ thứ hoặc dùng ngày không gắn năm, ví dụ 'trước 10 giờ sáng thứ Sáu tuần này (ngày ...)'; sửa cả practicePrompt.options[0] và comparison.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8].nodes.s2.choices[0].label",
+      "ket_qua": "khop",
+      "ghi_chu": "datetime: 17/10/2025 là thứ Sáu, 17/10/2026 là thứ Bảy."
+    },
+    {
+      "where": "sections[6] aiLab",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã chạy được; ba phần mỗi phần đúng một lựa chọn good, responses khớp requires."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "giao kho Bình Dương — tỉnh Bình Dương đã nhập vào TP.HCM từ 7/2025; tên địa danh trong ví dụ có cần đổi không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống mở đầu, so sánh đơn mơ hồ với đơn rõ và aiLab dựng khung có chỗ trống gắn sát việc người học làm hằng ngày.",
+  "giong_van": "Giọng gọn, đời thường, đúng giọng đồng nghiệp; nhưng cùng danh sách năm trường lặp ở gần như mọi trường và thân bài chỉ một heading."
+}

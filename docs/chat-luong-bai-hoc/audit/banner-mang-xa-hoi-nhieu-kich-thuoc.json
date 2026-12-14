@@ -1,0 +1,117 @@
+{
+ "slug": "banner-mang-xa-hoi-nhieu-kich-thuoc",
+ "id": 2331,
+ "unit": "L115-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 2,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 58.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[8].responses[0].text",
+   "quote": "Ba hình cùng bảng màu và nét, đặt cạnh nhau thấy rõ cùng một bộ.",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài (callout sections[7], quiz[3]) dạy rằng dùng cùng mô tả và bảng màu là đủ để ba hình nền AI ăn khớp. Mô hình tạo ảnh có tính ngẫu nhiên: cùng prompt ở ba khổ cho ba bố cục và chi tiết khác nhau. Cách chắc hơn là tạo một hình lớn rồi cắt/mở rộng (generative expand) hoặc dùng ảnh tham chiếu; bài không nhắc.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: cùng prompt giúp gần giống chứ không giống hệt; muốn một bộ thật thì tạo một hình nền rồi cắt hoặc mở rộng nó cho từng khổ.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].steps[1].detail",
+   "quote": "hỏi bộ phận quản trị trang nếu chưa rõ",
+   "loai": "su-pham",
+   "vi_sao": "Bài tên 'nhiều kích thước' nhưng không nêu một tỉ lệ khung hình hay kích thước điểm ảnh nào (1:1, 4:5, 9:16, 16:9…), và không dùng khái niệm tỉ lệ khung hình - trong khi chính đó là lý do kéo giãn làm méo. 'Kéo giãn làm méo' chỉ được nêu, không giải thích bằng tỉ lệ. Vùng an toàn cũng không có con số (vd. phần trên/dưới bị giao diện story che).",
+   "nguon": null,
+   "de_xuat": "Thêm một đoạn cơ chế: mỗi khổ là một tỉ lệ khung hình; đổi tỉ lệ mà giữ nội dung thì phải co một chiều khác chiều kia, nên chữ bè/cao. Kèm bảng ngắn ba tỉ lệ thường gặp và vùng bị che (ghi rõ con số cần kiểm theo nền tảng).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "application.message",
+   "quote": "Dựng hai khổ khác nhau bằng công cụ thiết kế công ty cho phép",
+   "loai": "su-pham",
+   "vi_sao": "Luận điểm 'đừng làm lại từ đầu' nhưng bài không nhắc các công cụ thiết kế đã có tính năng đổi khổ tự động và mở rộng nền bằng AI - chính là việc người học sẽ làm. Ví dụ thực hành dừng ở mức nguyên tắc.",
+   "nguon": null,
+   "de_xuat": "Nêu loại tính năng (đổi kích thước thiết kế, mở rộng nền bằng AI) và cảnh báo phải sắp lại chữ sau khi đổi tự động.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[2]",
+   "quote": "Kéo giãn làm mất toàn bộ màu của banner gốc ngay lập tức",
+   "loai": "quiz",
+   "vi_sao": "Ba phương án nhiễu của quiz[1] (đậm màu hơn, mất toàn bộ màu, phần mềm không cho kéo giãn) không phải sai lầm thật, nên câu thành một lựa chọn. Tương tự quiz[2].options[3] 'Vùng màu trắng bắt buộc phải có ở cả bốn góc banner'.",
+   "nguon": null,
+   "de_xuat": "Thay bằng nhầm lẫn thật: 'Kéo giãn giữ Shift là đủ, vì tỉ lệ được giữ' (đúng là giữ tỉ lệ nhưng không vừa khổ mới) hoặc 'Kéo giãn chỉ làm mờ, không làm méo'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Bản gốc trước, các khổ sau",
+   "loai": "bien-tap",
+   "vi_sao": "Cả bài một heading; các ý vùng an toàn, kéo giãn vs sắp lại, AI sinh nền không có heading mệnh đề nào dẫn. Đọc riêng heading không ra dàn ý.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề, vd. 'Kéo giãn làm méo vì đổi tỉ lệ', 'Mép banner thuộc về nền tảng, không thuộc về bạn'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[0]",
+   "quote": "Chốt chữ và màu trước, sắp lại bố cục cho từng khổ, rồi kiểm trên điện thoại.",
+   "loai": "bien-tap",
+   "vi_sao": "Ý 'chốt chữ, màu, phông chữ rồi sắp lại bố cục' lặp ở diagram, explanation, flow, keyTakeaways[0–1], summary.formula, realWorldExample và closing gần như cùng câu.",
+   "nguon": null,
+   "de_xuat": "Cho closing thêm góc nhìn, vd. thứ giữ nguyên là thứ người xem dùng để nhận ra thông báo; thứ thay đổi là thứ nền tảng áp lên bạn.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[1]",
+   "quote": "mép dưới của video",
+   "loai": "bien-tap",
+   "vi_sao": "Bài nói về banner ảnh; chữ 'video' trong phương án lạc ngữ cảnh.",
+   "nguon": null,
+   "de_xuat": "Sửa thành 'mép dưới của banner'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "dựng bản có nhiều chỗ nhất trước (thường là bản ngang)",
+   "loai": "ky-thuat",
+   "vi_sao": "'Nhiều chỗ nhất' mơ hồ: bản dọc 1080×1920 có nhiều điểm ảnh hơn bản ngang 1200×628; điều tác giả muốn nói là bản có chiều ngang rộng nhất cho chữ trên một dòng.",
+   "nguon": null,
+   "de_xuat": "Viết rõ: dựng trước bản cho chữ nằm thoải mái nhất, rồi sang khổ chật hơn.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "toan-bai",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code/exercise, không có mã trong question; không có gì để chạy."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Kịch bản hạn 11 giờ với dòng ngày giờ sát mép dưới là một lỗi thật, được dạy bằng hệ quả cụ thể trên điện thoại.",
+ "giong_van": "Rõ, câu ngắn, tiếng Việt tự nhiên; nhưng bài nói nguyên tắc mà thiếu con số khổ và tỉ lệ nên đọc chung chung so với tiêu đề."
+}

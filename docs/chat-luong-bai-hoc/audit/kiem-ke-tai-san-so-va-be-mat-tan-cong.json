@@ -1,0 +1,168 @@
+{
+  "slug": "kiem-ke-tai-san-so-va-be-mat-tan-cong",
+  "id": 1036,
+  "unit": "L008-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Lựa chọn “Vì dữ liệu thử…” là một rủi ro thật đi kèm.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao một máy chủ thử nghiệm bị quên lại nguy hiểm?' không giới hạn ('chủ yếu', 'quyết định'), và chính lời giải thừa nhận phương án 'dữ liệu thử nghiệm có thể là bản sao của dữ liệu thật' là rủi ro thật - người hiểu bài chọn nó vẫn bị chấm sai. Đây là nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Điều gì khiến máy bị quên nguy hiểm hơn một máy được quản lý cùng cấu hình?' hoặc thay phương án dữ liệu bằng một sai lầm thật (vd. 'vì máy thử nghiệm luôn có cấu hình yếu hơn máy thật').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba thông tin kia đều hữu ích và đều lấy tự động được.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Điều gì nên đi kèm mỗi mục' không giới hạn, và lời giải tự nhận ba phương án kia đều hữu ích: mức độ quan trọng (criticality) là trường chuẩn của một bản kiểm kê tài sản, nên là nhiễu cũng đúng. Thêm nữa, vế 'đều lấy tự động được' sai với mức độ quan trọng - đó là đánh giá nghiệp vụ phải do người gán, giống hệt tên người phụ trách.",
+      "nguon": null,
+      "de_xuat": "Hỏi đúng điều bài dạy: 'Trường nào trong mỗi mục không lấy tự động được mà phải gán, và thiếu nó thì cảnh báo không tới ai?'; thay phương án mức độ quan trọng bằng một trường thật sự tự động (vd. vùng/region).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[1]",
+      "quote": "Với nhóm khoá, thêm một việc nữa: xoay vòng định kỳ.",
+      "loai": "su-pham",
+      "vi_sao": "quiz[4] hỏi 'Vì sao khoá truy cập cần được xoay vòng định kỳ?' nhưng lý do (thời gian một khoá lộ còn dùng được) chỉ xuất hiện ở closing và keyTakeaways; thân bài chỉ nhắc 'ghi kèm ngày đổi gần nhất' và 'xoay khoá khi quá hạn' trong flow, còn bài tập dùng ngưỡng 180 ngày mà không giải thích vì sao.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau sections[5] giải thích cửa sổ phơi nhiễm của khoá dài hạn, giới hạn của xoay vòng (không gỡ được thứ kẻ tấn công đã cài khi khoá còn hiệu lực) và lựa chọn tốt hơn là thông tin xác thực ngắn hạn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Phần lớn lỗ hổng bị khai thác nằm ở những thứ không có trong danh sách nào",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định định lượng ('phần lớn') không có nguồn, lặp ở whyItMatters, lead và summary.keyIdea. Các báo cáo vi phạm phổ biến xếp thông tin đăng nhập bị lộ, lừa đảo và khai thác lỗ hổng trên thiết bị biên - nhiều trong số đó là tài sản đã biết - lên đầu; 'phần lớn nằm ở thứ không có trong danh sách' chưa được chứng minh.",
+      "nguon": null,
+      "de_xuat": "Dẫn một nguồn cụ thể có số liệu, hoặc nói mềm lại: 'Nhiều sự cố bắt đầu từ thứ không có trong danh sách nào'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "là một tác dụng phụ rất hữu ích của việc xoay vòng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn 'lý do chính', nên phương án 'xoay vòng giúp phát hiện những nơi đang dùng khoá mà không ai biết' - được lời giải thừa nhận là có thật - là một câu người hiểu bài có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Thêm 'lý do chính' vào câu hỏi, hoặc thay phương án đó bằng một hiểu lầm thật (vd. 'vì khoá dùng lâu yếu dần và dễ bị đoán', đúng như bài bi-mat-va-khoa-truy-cap bác bỏ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Hoá đơn là danh sách duy nhất không ai quên cập nhật, vì nó do bên bán lập.",
+      "loai": "ky-thuat",
+      "vi_sao": "Hoá đơn không liệt kê đúng nhóm mà bài nói hay thiếu nhất (khoá, tài khoản dịch vụ), không có tài nguyên miễn phí, bản ghi DNS ở nhà cung cấp khác, hay quyền truy cập của người; hoá đơn mặc định gộp theo dịch vụ, muốn theo từng tài nguyên phải bật báo cáo chi tiết. Bài (cả application và bài tập) coi hoá đơn là nguồn sự thật mà không nói giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Giữ hoá đơn làm điểm bắt đầu nhanh, nhưng thêm một câu: hoá đơn bắt được máy và dịch vụ tính tiền, không bắt được khoá, DNS miễn phí và quyền truy cập - ba nhóm đó cần nguồn khác ở flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều là lợi ích thật và đều giả định rằng bạn đã biết mình có gì.",
+      "loai": "dap-an",
+      "vi_sao": "Vế 'đều giả định rằng bạn đã biết mình có gì' sai với phương án 'kiểm kê giúp phát hiện những tài nguyên đang chạy mà không còn cần thiết' - phương án đó nói về phát hiện, không giả định gì cả.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải: ba lựa chọn kia là lợi ích của kiểm kê, nhưng không giải thích vì sao nó phải đứng TRƯỚC mọi biện pháp khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.text",
+      "quote": "Đọc thẳng từ hạ tầng, từ cấu hình tên miền, từ hoá đơn.",
+      "loai": "su-pham",
+      "vi_sao": "'Tự sinh' là ý trung tâm của bài nhưng chỉ được nêu, không được chỉ ra: không có công cụ, API hay lệnh nào (API liệt kê tài nguyên của nhà cung cấp đám mây, xuất vùng DNS, quét bí mật trong kho mã). Cả thân bài chỉ có một paragraph; cơ chế vì sao bảng tay mục chỉ một câu. Đây là mức 'cơ chế chỉ nêu' của rubric.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph/code ngắn cho thấy một nguồn tự sinh thật (vd. lệnh liệt kê tài nguyên theo mọi vùng) và chỗ nó bỏ sót, cùng sai lầm thường gặp 'chỉ quét một vùng/một tài khoản'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Phần lớn lỗ hổng bị khai thác nằm ở những thứ không có trong danh sách nào: một máy chủ thử nghiệm, một khoá cũ, một tên miền phụ mà không ai nhớ.",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters; summary.keyIdea lặp cùng ý; câu 'khoá không bao giờ đổi thì thời gian bị lộ … là vô hạn' xuất hiện ở closing, keyTakeaways và quiz[4]; realWorldExample chép lại comparison. Vi phạm luật hình dạng 3.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng một tình huống cụ thể; để realWorldExample là một ví dụ thật thay vì nhắc lại so sánh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.xem_truoc.text",
+      "quote": "Log cho thấy mỗi đêm có vài kết nối từ bên ngoài tới máy này",
+      "loai": "su-pham",
+      "vi_sao": "Máy bị quên có kết nối lạ từ bên ngoài mỗi đêm và giữ một khoá đám mây 400 ngày tuổi là dấu hiệu có thể đã bị xâm nhập, nhưng nhánh 'good' chỉ tìm người phụ trách và đổi khoá, không kiểm nhật ký sử dụng khoá xem nó đã bị dùng làm gì. Bài dạy ngầm rằng đổi khoá là đủ.",
+      "nguon": null,
+      "de_xuat": "Trong nhánh tu_sinh thêm bước kiểm nhật ký kiểm toán của nhà cung cấp cho khoá đó trước khi kết luận an toàn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Kiểm kê tài sản số - cái gì đang chạy và ai giữ khoá",
+      "loai": "bien-tap",
+      "vi_sao": "Slug hứa 'bề mặt tấn công' nhưng thuật ngữ này không xuất hiện lần nào; bài cũng không nêu từ gốc tiếng Anh nào (asset inventory, attack surface, shadow IT, subdomain takeover) dù flow mô tả đúng hiện tượng chiếm tên miền phụ. Nhóm thứ tư 'Quyền truy cập của con người' được liệt kê rồi bỏ hẳn.",
+      "nguon": null,
+      "de_xuat": "Giới thiệu 'bề mặt tấn công (attack surface)' ở lead, gọi tên subdomain takeover ở flow, và hoặc phát triển nhóm thứ tư hoặc bỏ khỏi danh sách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "vì mọi từng dịch vụ đang thực thi",
+      "loai": "bien-tap",
+      "vi_sao": "Câu sai ngữ pháp ('mọi từng'); options[3] cũng vậy: 'Hỏi từng cả đội xem xét họ đang vận hành những phần tài nguyên nào hiện nay' - dấu hiệu độn chữ để cân độ dài.",
+      "nguon": null,
+      "de_xuat": "'vì mọi dịch vụ đang chạy đều có mã ở đâu đó'; 'Hỏi từng đội xem họ đang vận hành những tài nguyên nào'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -I: bốn dòng khớp đúng expectedOutput."
+    },
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt như dự định: hai phép trừ tập đảo chiều, kiểm người phụ trách trên danh sách tay, ngưỡng 365 thay vì 180; phải sửa cả bốn chỗ, mỗi chỗ gắn với một ý của bài."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Phần lớn lỗ hổng bị khai thác nằm ở những thứ không có trong danh sách nào — có số liệu nào (báo cáo vi phạm, khảo sát) cho thấy đa số vụ khai thác xuất phát từ tài sản không được kiểm kê không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập đối chiếu tập hợp có bốn lỗi khởi đầu gắn đúng bốn ý của bài và scenario về máy thu-nghiem-2023 có hậu quả cụ thể cho từng lựa chọn sai.",
+  "giong_van": "Câu ngắn, dễ đọc nhưng heading là nhãn ('Bốn nhóm cần kiểm kê'), nhấn mạnh bằng chữ IN HOA thay vì in đậm, closing mở bằng 'Và' như câu nối dở, và cùng vài câu lặp ở năm sáu trường."
+}

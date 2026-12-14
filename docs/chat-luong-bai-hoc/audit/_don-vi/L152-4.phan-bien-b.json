@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "chuyen-tep-khach-hang-qua-zalo-email-ca-nhan-vi-sao-la-diem-ro",
+    "where": "sections[5].right.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo trợ giúp Google Drive, muốn chặn tải về/in/sao chép thì người chia sẻ phải tự bỏ chọn nhóm Viewers trong Settings. Vậy mặc định người xem vẫn tải về được, và câu 'Công ty vẫn còn một bản duy nhất' nói quá. Thân bài (diagram[3], sections[1].rows[2], closing, practicePrompt 'quyền chỉ xem') không nhắc điều kiện này. Chỉ quiz[1].explanation nói 'không tự động ... cấm tải về', nên bài tự mâu thuẫn. Tôi hạ xuống Medium vì lời khuyên chính (chia sẻ đường dẫn có quyền thay cho đính kèm) vẫn đúng và an toàn hơn. Cái sai là hứa quá mức về khả năng kiểm soát, chứ không phải chỉ người học tới một cách làm sai. Cách sửa: thêm một câu 'bật chặn tải về, và quyền xem vẫn cho phép chụp màn hình'.",
+    "bang_chung": "https://support.google.com/drive/answer/2494822 - mục 'Prevent downloading or copying': bỏ chọn Viewers ở 'People who can download, copy, print'"
+  },
+  {
+    "slug": "chuyen-tep-khach-hang-qua-zalo-email-ca-nhan-vi-sao-la-diem-ro",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi đã đọc hết 10 khối trong sections (lead, feynman, heading, paragraph, flow, comparison, callout, scenario, aiLab, closing). Không khối nào nói phải làm gì khi đã lỡ gửi nhầm, vì sao báo sớm, hay vì sao tự xoá tin không đủ. Callout chỉ bảo hỏi IT xem công cụ nào được duyệt, scenario cũng chỉ xét lúc trước khi gửi. Ý này chỉ có ở keyTakeaways[3], application.secondary và trong explanation của chính câu hỏi. Tôi không đẩy lên High vì đáp án đúng suy được phần nào từ flow ('không ai thu hồi được') và lẽ thường, ba phương án nhiễu cũng dễ loại.",
+    "bang_chung": "sections[0..9]: không có chuỗi 'nhầm' hay 'báo' nào nói về xử lý sau khi gửi nhầm; ý đó chỉ xuất hiện ở keyTakeaways[3] 'Lỡ gửi nhầm thì báo sớm cho người phụ trách.'"
+  },
+  {
+    "slug": "chuyen-tep-khach-hang-qua-zalo-email-ca-nhan-vi-sao-la-diem-ro",
+    "where": "whyItMatters",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Low",
+    "ly_do": "'Phần lớn' là khẳng định định lượng mà bài không dẫn nguồn. Trang DBIR của Verizon cho thấy các đường vào chính của vụ vi phạm là tấn công (khai thác lỗ hổng, mật khẩu bị đánh cắp), và điều này nghiêng về phía lời buộc. Tuy vậy tôi không lấy được con số tỷ lệ lỗi gửi nhầm trong báo cáo đầy đủ, vì công cụ tìm kiếm đã hết lượt. Ngoài ra, 'dữ liệu rời công ty' rộng hơn 'vụ vi phạm được báo cáo', nên không bác được hẳn. Trường này không chấm điểm. Cách sửa rẻ là bỏ 'Phần lớn', viết thành 'Rất nhiều'.",
+    "bang_chung": "https://www.verizon.com/business/resources/reports/dbir/ - '31% of breaches start with software vulnerabilities, beating stolen passwords'"
+  }
+]

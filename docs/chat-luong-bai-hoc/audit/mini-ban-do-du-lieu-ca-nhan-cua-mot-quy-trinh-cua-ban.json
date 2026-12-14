@@ -1,0 +1,106 @@
+{
+  "slug": "mini-ban-do-du-lieu-ca-nhan-cua-mot-quy-trinh-cua-ban",
+  "id": 2704,
+  "unit": "L152-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.question",
+      "quote": "hồ sơ nằm ở 4 nơi, nhưng chỉ 1 nơi có người phụ trách xoá",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ví dụ hồ sơ xin việc mà số nơi lưu đổi giữa các trường: realWorldExample nói năm nơi, practicePrompt bốn nơi, scenario sáu nơi; scenario bad_official còn nói bản đồ \"thiếu ba nơi\" trong khi danh sách s2 cho thấy thiếu năm. Người học đang tập đếm bản sao gặp ba con số không khớp.",
+      "nguon": null,
+      "de_xuat": "Dùng một con số và một danh sách nơi lưu nhất quán cho ví dụ tuyển dụng ở cả ba trường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Công ty có bao nhiêu phòng, mỗi phòng bao nhiêu người, ai là sếp",
+      "loai": "quiz",
+      "vi_sao": "Câu định nghĩa với nhiễu không phải sai lầm thật (cơ cấu phòng ban, giá phần mềm) - bị loại ngay; quiz[2] cũng vậy (\"in to hơn trên phiếu in\", \"ô chọn sẵn\") và đáp án đúng dài nhất (62 so với 43-53).",
+      "nguon": null,
+      "de_xuat": "Nhiễu nên là bản đồ thiếu đúng chỗ hay bị bỏ sót: chỉ liệt kê hệ thống chính thức, chỉ liệt kê người có quyền, bỏ cột \"xoá khi nào\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Hỏi nơi nào cần giữ bản sao, rồi phân công một người phụ trách xoá cho từng nơi còn lại",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 87 ký tự so với 48-50 của nhiễu - chọn phương án dài nhất là đúng; \"từng nơi còn lại\" cũng mơ hồ (còn lại sau khi bỏ, hay còn lại ngoài nơi đã có người xoá?).",
+      "nguon": null,
+      "de_xuat": "Rút gọn thành \"Hỏi nơi nào cần giữ, và giao người phụ trách xoá cho mỗi nơi giữ lại\" và kéo dài một nhiễu bằng lập luận sai thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Năm ô của bản đồ",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn; bài chỉ có hai heading và khối feynman (trực giác bưu kiện) nằm trong mục gập cuối bài. Ô \"Xem\" không giải thích vì sao số người xem quan trọng (quyền tối thiểu), nên cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề (vd. \"Bản sao không chính thức mới là chỗ dữ liệu rò\") và thêm một câu vì sao ít người xem hơn thì ít rủi ro hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Thuật ngữ đầu tiên là luồng dữ liệu",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu khuôn với bài trước (\"Thuật ngữ đầu tiên là... Thuật ngữ thứ hai là...\"); thuật ngữ gốc phổ biến (data map, data flow) không được nêu để người học tra tiếp.",
+      "nguon": null,
+      "de_xuat": "Viết lại tự nhiên và kèm từ gốc: \"luồng dữ liệu (data flow)\", \"bản đồ dữ liệu (data map)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Dữ liệu vào từ đâu, ai xem, để ở đâu, đi đâu tiếp: năm ô trên một tờ giấy.",
+      "loai": "bien-tap",
+      "vi_sao": "Phụ đề liệt kê bốn câu hỏi rồi nói \"năm ô\" (thiếu \"xoá khi nào\"); diagram cũng gộp còn bốn bước.",
+      "nguon": null,
+      "de_xuat": "Thêm \"xoá khi nào\" vào phụ đề.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Chat không tự xoá",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối; nhiều ứng dụng chat có tin nhắn tự huỷ. Ý đúng của bài là không được dựa vào việc đó.",
+      "nguon": null,
+      "de_xuat": "Viết \"Không thể dựa vào việc chat tự xoá\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn tệp",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise; đã parse JSON bằng python3 json, hợp lệ."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow đặt hàng năm bước và scenario CV nằm sáu nơi cho thấy cụ thể vì sao bản đồ phải ghi cả bản sao không chính thức.",
+  "giong_van": "Rõ, câu ngắn, ví dụ đời thường; heading dạng nhãn và câu mở khuôn mẫu làm bài đọc như phiếu hướng dẫn."
+}

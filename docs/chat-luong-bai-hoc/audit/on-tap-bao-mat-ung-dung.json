@@ -1,0 +1,117 @@
+{
+  "slug": "on-tap-bao-mat-ung-dung",
+  "id": 140,
+  "unit": "L007-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 1, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Quyền tối thiểu và nhiều lớp không giảm xác suất mà giảm phạm vi hậu quả.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với quyền tối thiểu, sai với phòng thủ nhiều lớp: hai lớp độc lập phải cùng hỏng mới thành sự cố, nên xác suất xâm nhập thành công giảm. Chính bài 136 của chặng (phong-thu-nhieu-lop) dạy điều ngược lại: \"hai lớp độc lập thì phải cùng hỏng mới thành sự cố - và xác suất ấy nhỏ hơn nhiều\". Bài ôn tập đem khẳng định sai này làm ý mang về.",
+      "nguon": null,
+      "de_xuat": "Tách hai nguyên tắc: \"Quyền tối thiểu không giảm xác suất bị chiếm mà giảm phạm vi hậu quả; nhiều lớp độc lập giảm xác suất một lỗ hổng đơn lẻ thành sự cố.\"",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Chúng không làm hệ thống khó bị chiếm hơn; chúng quyết định kẻ chiếm được đứng ở đâu.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải khẳng định nhiều lớp không làm hệ thống khó bị chiếm hơn, mâu thuẫn bài 136. Hệ quả là phương án nhiễu \"Giảm xác suất hệ thống bị tấn công thành công\" là điều mà người học bài 136 bảo vệ được (đúng với nhiều lớp), và lời giải dạy họ rằng nó sai. Đáp án khoá vẫn bảo vệ được vì câu hỏi nói \"cùng phục vụ\", nhưng lời giải phải nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải: quyền tối thiểu không giảm xác suất bị chiếm, nên mục đích CHUNG của cả hai là giới hạn hậu quả; nhiều lớp còn giảm xác suất, nhưng đó không phải điểm chung. Hoặc đổi nhiễu sang một sai lầm không đúng với lớp nào.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Bảo mật và quyền riêng tư khác nhau thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài ôn tập không nhắc quyền riêng tư lần nào (list ở sections[2] chỉ có \"nghĩa vụ thông báo\"). Khái niệm được dạy ở bài 139 nên chưa tới mức không dạy, nhưng bài ôn bỏ qua một trong hai mươi chủ đề rồi đem ra hỏi. Nhiễu \"Bảo mật bảo vệ tổ chức còn riêng tư bảo vệ người dùng\" cũng đúng một phần mà lời giải không bác.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về riêng tư vào nhóm thứ tư của list hoặc vào comparison; lời giải nói vì sao \"bảo vệ tổ chức / bảo vệ người dùng\" chưa đúng (bảo mật cũng bảo vệ dữ liệu người dùng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Ba thứ phải có sẵn trước khi sự cố xảy ra là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu nhớ lại danh sách, không áp dụng; trong khi list ở sections[2] ghi bốn thứ cho nhóm này (thêm \"nghĩa vụ thông báo\"). Nhiễu \"hệ thống giám sát\" gần trùng với dấu vết kiểm toán và cũng cần có sẵn trước sự cố; lời giải không phân biệt.",
+      "nguon": null,
+      "de_xuat": "Chuyển thành câu tình huống (vd. sự cố xảy ra, thiếu thứ gì thì không truy được ai đã làm gì) và để lời giải nói vì sao giám sát khác dấu vết kiểm toán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Nhận ra hình dạng chung ấy giúp bạn thấy nó ở cả những chỗ chưa được đặt tên",
+      "loai": "quiz",
+      "vi_sao": "Lời giải của quiz[0], quiz[1], quiz[3] không nói vì sao phương án nhiễu sai, kể cả khi điều đó không hiển nhiên: \"Dữ liệu đầu vào không được kiểm tra kỹ định dạng\" là quan niệm phổ biến nhất về tiêm lệnh và chính là sai lầm bài 128 bác.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu bác nhiễu chính: kiểm tra định dạng là lọc, vẫn để dữ liệu trộn vào lệnh; tham số hoá mới tách được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn nhóm",
+      "loai": "su-pham",
+      "vi_sao": "Hai heading của bài là nhãn (\"Bốn nhóm\", \"Hai hình dạng lặp lại\"), đọc riêng không ra mạch lập luận. Thân bài chủ yếu là list và comparison nêu tên chủ đề, cơ chế chỉ được nêu chứ không giải thích (vd. vì sao lọc không chữa được tiêm lệnh).",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, vd. \"Hai mươi bài, một chuỗi bốn câu hỏi\", \"Hai lỗi lặp lại ở mọi chủ đề: trộn dữ liệu với lệnh, tin vào lời khai\"; thêm một paragraph nối list với comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Chặng này cho bạn bốn câu để hỏi khi rà soát một tính năng mới",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bốn câu hỏi xuất hiện gần nguyên văn ở realWorldExample, sections[5] callout, application.message, summary.formula và flow; realWorldExample không có ví dụ thật nào. explanation của câu mở đầu và quiz[0].explanation dùng lại cùng ví dụ mã hoá ổ đĩa.",
+      "nguon": null,
+      "de_xuat": "Dùng realWorldExample cho một vụ việc thật mà bốn câu hỏi lẽ ra bắt được; để application thêm góc nhìn (ai hỏi, lúc nào) thay vì chép lại bốn câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].lines[1]",
+      "quote": "Chặng sau tiếp tục đi sâu theo hướng nghề mà bạn chọn.",
+      "loai": "su-pham",
+      "vi_sao": "Câu chung chung và không khớp: bài kế tiếp (141 hieu-nang-bat-dau-bang-do) mở chặng hiệu năng, không phải \"hướng nghề bạn chọn\". Không nối với bài sau bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Nối bằng nội dung: chặng sau áp cùng thói quen \"đo trước, đoán sau\" cho hiệu năng như chặng này áp \"bảo vệ trước ai\" cho bảo mật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Hai mươi bài vừa rồi đều quay về một câu hỏi",
+      "loai": "bien-tap",
+      "vi_sao": "Chặng có 19 bài trước bài ôn tập (121-139); lead nói \"Hai mươi bài của chặng này\" (tính cả bài ôn) nên hai câu lệch nhau. Subtitle cũng nói \"một câu hỏi\" rồi liệt kê ba.",
+      "nguon": null,
+      "de_xuat": "\"Mười chín bài vừa rồi đều quay về ba câu hỏi: ...\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "phong-thu-nhieu-lop", "noi_dung": "Bài 136 dạy hai lớp độc lập phải cùng hỏng mới thành sự cố nên xác suất nhỏ hơn nhiều; bài này (keyTakeaways[3], quiz[2].explanation) nói nhiều lớp không giảm xác suất và không làm hệ thống khó bị chiếm hơn."}
+  ],
+  "diem_manh": "Khối aiLab tìm lỗi trong bản rà soát tải ảnh và flow áp bốn câu hỏi vào tính năng chia sẻ liên kết biến bài ôn thành bài tập áp dụng thật, đúng hai hình dạng lỗi cả chặng dạy.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng heading là nhãn và bốn câu hỏi bị lặp ở năm trường nên đọc to lead + heading + closing nghe như mục lục."
+}

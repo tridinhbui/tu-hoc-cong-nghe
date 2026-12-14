@@ -1,0 +1,136 @@
+{
+  "slug": "nhat-ky-quyet-dinh-va-pre-mortem",
+  "id": 1251,
+  "unit": "L055-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Ba lý do kia đều có thật",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu 'Vì sao khó tự đánh giá tỷ lệ dự đoán đúng của mình?' không giới hạn, và lời giải tự nhận ba phương án nhiễu đều là lý do có thật. Người hiểu bài chọn 'nhiều quyết định không có kết quả rõ ràng để đối chiếu' cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Lý do nào không xử lý được bằng sự cẩn thận?' (đúng với điều lời giải đang bảo vệ) hoặc thay nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì nó giúp người ngại phát biểu cũng có cơ hội đóng góp ý kiến",
+      "loai": "quiz",
+      "vi_sao": "Đây là lợi ích thật và được nêu rộng rãi của viết-trước (giảm e ngại bị đánh giá trong brainwriting; Klein cũng nói pre-mortem làm an toàn cho người bất đồng). Câu hỏi 'Vì sao ... hiệu quả hơn' không giới hạn và lời giải không bác phương án này. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'cơ chế chính / lợi ích mà thảo luận trực tiếp không bù được', hoặc thay nhiễu bằng một hiểu lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Chỉ những quyết định lớn và có kết quả kiểm chứng được, vài cái mỗi quý",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không dạy nên ghi bao nhiêu quyết định hay chọn quyết định nào; ý này chỉ có ở summary.action và application. Phương án nhiễu 'Càng nhiều càng tốt để có mẫu đủ lớn' lại là lập luận thống kê đúng mà chính comparison ('sau vài chục lần thì có một tỷ lệ thật') ủng hộ. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[2] hoặc comparison bằng đánh đổi 'đủ mẫu - đủ bền để duy trì', hoặc đổi câu hỏi sang điều đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].hints[1]",
+      "quote": "Khi chạy đúng, nhóm 'nói chắc' ghi 87% mà đúng 67%.",
+      "loai": "ky-thuat",
+      "vi_sao": "Rút kết luận hiệu chỉnh từ 6 dự đoán mà không nêu giới hạn: với độ chắc 86,7%, xác suất đúng ≤4/6 chỉ do may rủi là khoảng 0,19 (đã tính). Bài dạy đọc khoảng cách này như bằng chứng, trong khi chính comparison nói cần 'vài chục lần'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào task/explanation: mười dòng là minh hoạ cách tính, cần vài chục dự đoán mỗi nhóm mới tin được khoảng cách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Chỉ dự đoán kèm con số mới đối chiếu được; lý do và bối cảnh thì không",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: nhật ký quyết định theo cách thường được giới thiệu ghi cả lý do để đối chiếu xem mình đúng vì đúng lý do hay vì may (tách chất lượng quyết định khỏi kết quả). quiz[0] hỏi 'cần ghi lại gì để có tác dụng' mà không nói tác dụng là đo độ chính xác, nên 'Lý do lựa chọn và các phương án' cũng bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Nói rõ mục đích trong câu hỏi quiz[0] ('để đo tỷ lệ đúng'); sửa takeaway thành 'lý do giúp hiểu lại, con số mới cho tỷ lệ đúng'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Ghi bằng ngôn ngữ mơ hồ nên khó xác định dự đoán có đúng hay không",
+      "loai": "quiz",
+      "vi_sao": "Dự đoán mơ hồ cũng làm nhật ký vô dụng hoàn toàn cho việc đo tỷ lệ đúng (đúng điều quiz[0] nhấn mạnh 'dự đoán cụ thể'), nên câu 'nhanh nhất' có hai phương án bảo vệ được. Ý 'mở lại để đối chiếu' cũng chỉ có ở keyTakeaways/summary/application, không ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Lời giải nói vì sao mơ hồ vẫn còn cứu được (ví dụ sửa lúc đối chiếu) hoặc thay nhiễu; đưa ý 'hẹn ngày mở lại' vào thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Sau khi biết chuyện gì đã xảy ra, trí nhớ về mức độ chắc chắn ban đầu dịch chuyển về phía kết quả ấy.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu chứ không giải thích (vì sao trí nhớ tái dựng theo kết quả), và bài không nêu tên thuật ngữ gốc: hindsight bias, pre-mortem của Gary Klein, calibration. Người học không có từ khoá để tra tiếp.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph: tên hindsight bias (Fischhoff), một câu về vì sao trí nhớ tái dựng; nêu Klein ở paragraph pre-mortem; gọi tên calibration ở exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "kinh nghiệm tích luỹ thành sự tự tin chứ không thành độ chính xác",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở whyItMatters, explanation, summary.keyIdea và closing[0] gần như nguyên dạng; lead cũng lặp ý 'hiếm khi biết tỷ lệ đúng của mình'.",
+      "nguon": null,
+      "de_xuat": "Giữ câu này ở một chỗ; closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Nhật ký quyết định cần ghi lại gì để có tác dụng?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python mà không câu quiz nào đọc mã hay dự đoán đầu ra; exercise sửa được bằng đổi một biến (len(nhat_ky) → len(nhom)) mà gợi ý 1 nói gần như thẳng.",
+      "nguon": null,
+      "de_xuat": "Thêm câu 'đoạn này in tỉ lệ thực tế bao nhiêu nếu chia cho cả nhật ký'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: in 40% và 20% - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in đúng expectedOutput; đã tính tay 520/6 = 86,7 → 87%."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Hiện tượng này xảy ra với tất cả mọi người, không phụ thuộc vào trí nhớ tốt hay kém — nghiên cứu hindsight bias có cho thấy độ lớn không phụ thuộc trí nhớ không?",
+    "Pre-mortem viết trước là việc duy nhất moi ra được những rủi ro cụ thể mà một danh sách rủi ro chung chung không chạm tới, và nó tốn khoảng hai mươi phút. — 'duy nhất' và 'hai mươi phút' theo nguồn nào (Klein 2007)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise biến hiện tượng trừu tượng thành con số tự tính được, và scenario cho thấy cụ thể vì sao người nói trước kéo cả nhóm theo.",
+  "giong_van": "Văn tự nhiên, câu gọn, hai heading là mệnh đề; nhưng cùng một câu chốt lặp ở bốn trường và thân bài chỉ có hai paragraph."
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "tom-tat-hop-theo-nguoi-doc-sep-va-nhom",
+  "id": 2347,
+  "unit": "L116-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "cách chọn đó thường là theo thứ tự xuất hiện",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định về hành vi tóm tắt của mô hình được nêu như quy luật mà không có căn cứ; mô hình thường chọn theo mức nổi bật nó đoán, và có thiên lệch vị trí (đầu/cuối văn bản) chứ không đơn giản là theo thứ tự xuất hiện.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành điều chắc hơn: không nói người đọc thì AI tự đoán thế nào là quan trọng, và đoán đó không theo mục đích của sếp hay của nhóm.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].title",
+      "quote": "Soát bản hai dòng cho sếp",
+      "loai": "bien-tap",
+      "vi_sao": "Khối aiLab gọi là \"bản hai dòng\" nhưng có sáu câu, trong khi cả bài dạy bản cho sếp chỉ hai dòng (quyết định và điều cần duyệt). Bản mẫu còn tự mâu thuẫn bên trong (\"đã được chốt\" và \"Cần giám đốc duyệt ngân sách\") - người học thấy một bản hai dòng không giống điều bài dạy.",
+      "nguon": null,
+      "de_xuat": "Rút bản mẫu xuống 2-3 câu giữ đúng hai lỗi cần soát, hoặc đổi tên thành \"bản ngắn cho sếp\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Bản ngắn dễ lệch ý mà người đọc không còn gì khác để kiểm",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu đều mở đầu bằng \"Vì\", chỉ đáp án đúng thì không - một dấu hiệu hình thức đủ để chọn đúng mà không cần hiểu. Hai nhiễu (\"AI chỉ tạo được một bản đúng\", \"sếp sẽ chấm điểm bạn theo độ dài\") không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Cho cả bốn phương án cùng cấu trúc câu; thay nhiễu bằng sai lầm thật, vd. \"Vì AI làm cả hai bản từ cùng bản chép nên chỉ cần soát một bản\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Bản hai dòng viết \"ngân sách 50 triệu\" còn bản chép nói",
+      "loai": "quiz",
+      "vi_sao": "quiz[2] dùng đúng ví dụ 50 triệu của aiLab, realWorldExample và scenario; quiz[4] dùng đúng câu \"nhóm đang rất hào hứng\" của aiLab và scenario; practicePrompt cũng cùng dạng. Người học trả lời bằng trí nhớ ví dụ, quiz không đo được việc áp dụng sang tình huống mới.",
+      "nguon": null,
+      "de_xuat": "Đổi bối cảnh hai câu này (vd. \"dự kiến giao thứ Sáu nếu kho đủ hàng\", một câu đánh giá về khách hàng mà bản chép không có).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Lỗi chính tả số, vì AI đã đọc nhầm con số 50 thành một số khác",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi đã nói cả hai bản đều ghi 50 triệu, nên phương án này bị loại ngay khi đọc đề. Tương tự quiz[1].options[1] \"Lời khen từng thành viên\" và quiz[3].options[0] - các nhiễu này không mang sai lầm thật (luật 3), câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn có thật, vd. \"Lỗi làm tròn, vì bản ngắn được phép ghi con số trần không kèm điều kiện\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Càng ngắn, AI càng phải bỏ chữ",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chính (vì sao điều kiện bị rơi khi rút gọn) chỉ được nêu một câu: không giải thích vì sao điều kiện lại là thứ bị bỏ trước (chúng nằm ở mệnh đề phụ, trông như chữ phụ, và bản ngắn ưu tiên con số và hành động). Không nói giới hạn: dặn AI giữ điều kiện vẫn chưa đủ, vì sao vẫn phải đối chiếu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối giữa flow và comparison giải thích cơ chế và vì sao lời dặn ở bước \"Giữ điều kiện\" không thay được bước đối chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bắt đầu từ người đọc, không từ bản chép",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; khối feynman (trực giác kể chuyến đi) ở sections[1] nằm trong mục gập \"Học sâu hơn\", scenario cũng bị gập. Khối list sections[9] chép lại flow sections[4] rồi đứng liền closing (hai khối liệt kê liền nhau, luật hình dạng 1).",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề (vd. \"Bản ngắn là bản dễ sai nhất\"), đưa trực giác ra paragraph hiển thị, bỏ list trùng flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Không xin cả hai cùng lúc rồi tin chúng khớp.",
+      "loai": "su-pham",
+      "vi_sao": "Bước này đưa ra một quy tắc mà không nói vì sao, và bỏ qua cách làm khác hợp lý: kiểm bản cho nhóm với bản chép trước rồi rút bản cho sếp từ bản đã kiểm, giảm số chỗ phải đối chiếu.",
+      "nguon": null,
+      "de_xuat": "Nói lý do một câu, và nhắc cách rút từ bản đã kiểm như một lựa chọn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "cách chọn đó thường là theo thứ tự xuất hiện — mô hình tóm tắt có thật sự sắp chọn theo thứ tự xuất hiện không, hay theo độ nổi bật/thiên lệch vị trí?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ \"tối đa 50 triệu nếu được duyệt\" cho thấy cụ thể một lỗi rút gọn rất thật, và bài tập spotError bắt người học soát đúng loại lỗi đó.",
+  "giong_van": "Câu ngắn, rõ, giọng công sở tự nhiên; mạch chỉ có một heading nên thân bài đọc như danh sách bước hơn là lập luận."
+}

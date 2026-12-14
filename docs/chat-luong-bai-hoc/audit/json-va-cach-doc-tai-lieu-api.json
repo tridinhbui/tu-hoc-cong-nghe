@@ -1,0 +1,142 @@
+{
+  "slug": "json-va-cach-doc-tai-lieu-api",
+  "id": 271,
+  "unit": "L023-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "diagram[3].label",
+      "quote": "Tài liệu luôn cũ hơn dịch vụ đang chạy",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối, lặp ở heading sections[7] và keyTakeaways[3]; tài liệu sinh từ đặc tả (OpenAPI) cùng lần triển khai không cũ hơn. Câu mở đầu dùng 'thường cũ hơn' - đúng mức hơn.",
+      "nguon": null,
+      "de_xuat": "Đổi 'luôn' thành 'thường' hoặc 'có thể', và giữ lý do: không gì báo cho bạn chỗ nào đã lệch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một mã định danh dài mười chín chữ số sẽ bị làm tròn",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý số lớn mất độ chính xác xuất hiện gần nguyên văn ở realWorldExample, callout sections[3], quiz[1].explanation và keyTakeaways[1]; comparison sections[8] lặp lời giải câu mở đầu; paragraph sections[6] lặp quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Để realWorldExample là một trường hợp thật (ví dụ một API có trả mã định danh kèm bản chuỗi) và viết lời giải quiz[1] thêm góc nhìn, ví dụ ngưỡng 2^53.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "JSON có đối tượng, mảng, chuỗi, số, đúng sai và rỗng.",
+      "loai": "bien-tap",
+      "vi_sao": "'đúng sai' và 'rỗng' là dịch tự chế cho boolean và null; 'rỗng' còn trùng nghĩa với chuỗi rỗng/mảng rỗng, nên practicePrompt 'một trường ... bỗng nhiên là rỗng' mơ hồ giữa null và \"\".",
+      "nguon": null,
+      "de_xuat": "Giữ boolean và null (true/false/null) như trong mã; dùng 'vắng' cho trường không có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "JSON có những kiểu dữ liệu nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã JSON.stringify với đầu ra đáng dự đoán (Date thành chuỗi, hàm và undefined biến mất, NaN thành null) nhưng không câu quiz nào đọc mã.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: đoạn sections[10] in gì; nhiễu là các sai lầm thật (NaN giữ nguyên, Date thành số).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].task",
+      "quote": "gửi POST /v1/products với body Text và xem lỗi 415",
+      "loai": "su-pham",
+      "vi_sao": "Mã 415 và header Content-Type (khai báo body là JSON) không được dạy ở bài này; người học gặp lỗi mà bài không giải thích cơ chế.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[2] hoặc sections[9] về Content-Type: application/json và 415.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].solution",
+      "quote": "tong += Number(g.tien);",
+      "loai": "ky-thuat",
+      "vi_sao": "Đề nói tiền gửi dạng chuỗi để không mất độ chính xác rồi lời giải đổi bằng Number mà không nói giới hạn: an toàn với số tiền này, nhưng chính là cái bẫy callout sections[3] cảnh báo khi số lớn hoặc có phần lẻ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào explanation/hints: Number ổn dưới 2^53; số lớn hơn dùng BigInt hoặc thư viện số thập phân.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].lines[0]",
+      "quote": "Đừng chữa chuyện đó bằng giá trị mặc định",
+      "loai": "bien-tap",
+      "vi_sao": "'chuyện đó' không có tiền ngữ: closing hiển thị tách khỏi đoạn nói về trường vắng mặt.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ: 'Một trường vắng mặt thì đừng chữa bằng giá trị mặc định...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Xác thực: không qua được bước này thì mọi thứ khác vô nghĩa.",
+      "loai": "su-pham",
+      "vi_sao": "Bài 269 xếp giới hạn tần suất lên đầu danh sách 'đọc gì trước' và gọi nó quan trọng nhất; bài này xếp xác thực trước. Không mâu thuẫn hẳn (thứ tự đọc khác độ quan trọng) nhưng người học đọc liền hai bài sẽ thấy lệch.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu nối: xác thực đọc trước vì là điều kiện, giới hạn tần suất quan trọng nhất cho kiến trúc.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Đã chạy bằng node: in {\"ngay\":\"1970-01-01T00:00:00.000Z\",\"so\":null,\"mang\":[1,\"a\",null,true]} - khớp chú thích trong mã."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đã chạy: in ngày ISO, null/undefined và 'Tổng: 0150000025000099000' - trượt như mong muốn."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đã chạy: đầu ra khớp đúng expectedOutput bốn dòng."
+    },
+    {
+      "where": "realWorldExample.description",
+      "ket_qua": "khop",
+      "ghi_chu": "Đã chạy JSON.parse với id 1234567890123456789 trong node: ra 1234567890123456800 - xác nhận mã 19 chữ số bị làm tròn."
+    },
+    {
+      "where": "sections[13] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission contentType415 có trong lib/tools/mission-ids.json."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "api-la-gi-va-hop-dong-giua-hai-he-thong",
+      "noi_dung": "Bài 269 đặt giới hạn tần suất lên đầu danh sách cần đọc và gọi là quan trọng nhất; bài này đặt xác thực trước giới hạn tần suất."
+    }
+  ],
+  "diem_manh": "Hai cái bẫy thật của JSON (không có kiểu ngày, số lớn bị làm tròn) được giải thích bằng cơ chế và kiểm chứng được bằng bài tập đọc tiền dạng chuỗi và ngày ISO có trường vắng.",
+  "giong_van": "Giọng trực tiếp, câu ngắn, heading có lập luận, nhưng cùng một ý bị chép qua bốn trường và kiểu boolean/null bị dịch thành 'đúng sai', 'rỗng'."
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "thuat-toan-tham-lam",
+  "id": 258,
+  "unit": "L020-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[13].nodes.patch.text",
+      "quote": "Số mười hai cũng sai, rồi đến những số khác",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai số học, đã tính lại bằng quy hoạch động: với bộ 1, 3, 4 thì tham lam trả 12 = 4+4+4 là ba tờ, đúng bằng tối ưu (hai tờ tối đa chỉ được 8). Các số tham lam sai trong khoảng 1–20 là 6, 10, 14, 18. Người học tự kiểm theo gợi ý của chính bài sẽ thấy câu này sai.",
+      "nguon": null,
+      "de_xuat": "Đổi \"mười hai\" thành \"mười\": tham lam trả 4+4+1+1 là bốn tờ, trong khi 4+3+3 chỉ ba.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].left.text",
+      "quote": "không cần bảng và không tốn bộ nhớ phụ",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá khẳng định: chính mã của bài sao chép mảng để sắp xếp ([...menhGia], [...hop]), và ba ví dụ \"khi nào nó đúng\" đều cần cấu trúc phụ - mã nén theo tần suất cần hàng đợi ưu tiên, cây khung nhỏ nhất kiểu Kruskal cần sắp xếp cạnh và cấu trúc hợp-tìm.",
+      "nguon": null,
+      "de_xuat": "Viết \"không cần bảng lưu kết quả con như quy hoạch động; thường chỉ cần sắp xếp một lần hoặc một hàng đợi ưu tiên\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].solution",
+      "quote": "const ds = [...hop].sort((a, b) => a.kt - b.kt);",
+      "loai": "su-pham",
+      "vi_sao": "Bài thuật toán nhưng không nêu độ phức tạp ở đâu cả: lời giải là O(n log n) do sắp xếp rồi một lượt duyệt O(n), còn mã khởi đầu dùng chon.every trong vòng lặp là O(n²). Đây chính là \"nhanh hơn nhiều\" mà bảng so sánh hứa nhưng không chỉ ra (chuẩn mục 4.5).",
+      "nguon": null,
+      "de_xuat": "Thêm vào phần \"Khi nào nó đúng\" hoặc lời giải bài tập một câu: sắp xếp O(n log n) cộng một lượt duyệt, so với quy hoạch động cho bài đổi tiền là O(số tiền × số mệnh giá).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Tham lam đổi tiền: đúng với 1-5-10-25, sai với 1-3-4",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: in \"25+25+10+1+1+1\" và \"4+1+1 - tối ưu là 3+3\". Chú thích không cho thấy đầu ra (chuẩn mục 4.2), và không câu quiz nào hỏi đọc/dự đoán đầu ra của đoạn mã này dù bài có mã (T5).",
+      "nguon": null,
+      "de_xuat": "Ghi đầu ra vào caption hoặc chú thích // → cạnh hai dòng console.log; thêm một câu quiz \"Đoạn mã này in gì với thamLam([1, 3, 4], 10)?\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "chỉ ra rằng bạn luôn đổi được lựa chọn đầu tiên của một lời giải tối ưu bất kỳ thành lựa chọn tham lam mà không làm nó tệ đi",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chứng minh (lập luận trao đổi) chỉ được nêu, không được làm thử trên chính bài xếp lịch: không có bước \"lấy lời giải tối ưu, thay cuộc đầu tiên bằng cuộc kết thúc sớm nhất, vẫn không chồng\" nào. Cũng không giải thích vì sao bộ 1, 3, 4 phá được tính chất đó. T2 dừng ở mức 3.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph đi qua lập luận trao đổi cho bài xếp lịch bằng đúng dữ liệu A–E của bài tập.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Không có ngoại lệ, không có cảnh báo.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý: callout này gần như chép nguyên vào quiz[0].explanation; ví dụ 1-3-4 với số sáu xuất hiện ở realWorldExample, sections[5], sections[10], sections[12], sections[13], quiz[1], keyTakeaways[3], practicePrompt, summary.action và application - khoảng mười lần cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Giữ ví dụ ở thân bài và flow; ở các trường sau thêm góc nhìn mới (ví dụ phản ví dụ khác như số 10, hay bài xếp lịch theo cuộc ngắn nhất).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Cây khung nhỏ nhất: luôn lấy cạnh rẻ nhất chưa tạo thành chu trình.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba thuật toán kinh điển không được gọi tên: không có \"minimum spanning tree\", \"Kruskal\", \"Huffman\" (\"Mã nén theo tần suất\"). Người học không tra cứu tiếp được; chuẩn mục 6 yêu cầu giữ thuật ngữ Anh phổ biến.",
+      "nguon": null,
+      "de_xuat": "Thêm tên gốc trong ngoặc: cây khung nhỏ nhất (minimum spanning tree, thuật toán Kruskal), mã Huffman.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Tính đúng nằm ở cấu trúc dữ liệu chứ không nằm ở thuật toán",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài nói \"cấu trúc của bài toán\"; ở đây thành \"cấu trúc dữ liệu\", trùng tên với khái niệm cả chặng đang dạy (data structure) nên dễ hiểu nhầm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Tính đúng nằm ở cấu trúc của bài toán (bộ mệnh giá)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10].code",
+      "ket_qua": "khop",
+      "ghi_chu": "In \"25+25+10+1+1+1\" và \"4+1+1 - tối ưu là 3+3\", khớp chú thích."
+    },
+    {
+      "where": "sections[11].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong đợi: in \"B,D,E\" và \"Q\" (bộ thứ hai lộ lỗi chọn cuộc ngắn nhất)."
+    },
+    {
+      "where": "sections[11].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In \"A,D,E\\nP,R\" đúng expectedOutput. Chỉ đổi khoá sắp xếp trong starter cũng ra đúng - đó chính là kỹ năng được dạy."
+    },
+    {
+      "where": "sections[13].nodes.patch.text",
+      "ket_qua": "lech",
+      "ghi_chu": "Kiểm bằng quy hoạch động: với 1,3,4 tham lam sai ở 6, 10, 14, 18; số 12 tham lam vẫn tối ưu (3 tờ)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phản ví dụ 1-3-4 được dựng thành mạch rõ (mã, flow, scenario) và bài tập xếp lịch có bộ dữ liệu thứ hai lộ đúng chỗ sai của tiêu chí \"cuộc ngắn nhất\".",
+  "giong_van": "Câu ngắn, tự nhiên, trực giác trước; nhưng ít heading, ví dụ 1-3-4 lặp gần mười lần và thiếu tên thuật ngữ gốc."
+}

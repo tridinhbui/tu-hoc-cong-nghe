@@ -1,0 +1,157 @@
+{
+  "slug": "luu-mat-khau-nguoi-dung-dung-cach",
+  "id": 295,
+  "unit": "L025-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "application.secondary",
+      "quote": "băm lại bằng hàm đúng vào lần đăng nhập tiếp theo của mỗi người, vì bạn không có mật khẩu gốc để băm lại hàng loạt",
+      "loai": "ky-thuat",
+      "vi_sao": "Trình bày việc chờ lần đăng nhập kế tiếp như cách chuyển duy nhất. Làm theo thì tài khoản ít đăng nhập giữ băm nhanh (SHA-256 trần) trong cơ sở dữ liệu vô thời hạn. Cách chuẩn là bọc ngay toàn bộ băm cũ bằng hàm chậm (băm của băm) cho mọi tài khoản, rồi băm lại từ mật khẩu gốc ở lần đăng nhập sau. Lý do 'không có mật khẩu gốc' không ngăn được việc bọc hàng loạt.",
+      "nguon": null,
+      "de_xuat": "Nêu cách bọc băm cũ ngay lập tức (slow_hash(old_hash)) cho mọi tài khoản, rồi nâng cấp hẳn ở lần đăng nhập tiếp theo; sửa cả closing.lines[0].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].concepts[2].def",
+      "quote": "Hàm băm mật khẩu được thiết kế để tốn thời gian và tốn bộ nhớ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ scrypt/Argon2 là memory-hard. PBKDF2, thuật toán chính bài dùng trong code và exercise, chỉ tốn thời gian chứ không tốn bộ nhớ. Lời và mã không khớp nhau (chuẩn mục 4.9). Bài cũng không nêu tên hàm nào (Argon2id, bcrypt, scrypt), nên application 'xác định nó dùng hàm gì' khó làm.",
+      "nguon": null,
+      "de_xuat": "Nêu đích danh Argon2id/bcrypt/scrypt/PBKDF2, nói PBKDF2 chỉ chậm theo số vòng còn Argon2id/scrypt tốn thêm bộ nhớ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].starter",
+      "quote": "kho[ten] = hashlib.sha256(mk.encode()).hexdigest()",
+      "loai": "quiz",
+      "vi_sao": "expectedOutput chỉ đổi ở dòng 'Hai bản lưu giống nhau'. Đã thử: băm sha256((ten+mk)) ở cả dang_ky lẫn dang_nhap là khớp expectedOutput, mà không cần muối ngẫu nhiên, hàm chậm hay compare_digest. Kỹ năng chính của bài (lớp thứ ba: hàm chậm) không được chấm.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng in phụ thuộc vào thuật toán, ví dụ in độ dài muối và kiểu bản lưu, hoặc kiểm số vòng qua một hàm kiểm tra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "so bằng hmac.compare_digest",
+      "loai": "su-pham",
+      "vi_sao": "Exercise bắt dùng compare_digest nhưng thân bài không giải thích so sánh thời gian hằng định (timing attack) là gì và vì sao không dùng ==.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào task hoặc hints về lý do dùng compare_digest.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Yêu cầu mật khẩu không được chứa tên hoặc ngày sinh của chính người dùng đó",
+      "loai": "quiz",
+      "vi_sao": "Chặn từ gắn với ngữ cảnh (tên người dùng, tên dịch vụ) chính là một phần danh sách chặn mà hướng dẫn hiện hành (NIST SP 800-63B) khuyến nghị. Phương án này đúng một phần, không phải sai lầm, và explanation không nói vì sao nó kém hơn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật (vd. giới hạn độ dài tối đa 12 ký tự), hoặc explanation nói rõ nó chỉ là một phần của danh sách chặn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Hiển thị số lần thử còn lại trước khi tài khoản bị khoá tạm thời, để cảnh báo cho người dùng",
+      "loai": "quiz",
+      "vi_sao": "Explanation không nói vì sao phương án này sai. Thân bài cũng không dạy khoá tài khoản tạm thời, chỉ dạy giới hạn số lần thử.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào explanation: bộ đếm chỉ có với tài khoản tồn tại nên lại để lộ tài khoản đó có hay không.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Chưa, cần thêm một khoá bí mật trộn vào cùng với muối trước khi băm",
+      "loai": "quiz",
+      "vi_sao": "Pepper là biện pháp có thật (OWASP khuyến nghị như một lớp bổ sung), nên người biết nó có thể bảo vệ được phương án này. Explanation không bác nó.",
+      "nguon": null,
+      "de_xuat": "Explanation thêm: khoá bí mật thường nằm cùng máy chủ, nên lại gặp đúng vấn đề của mã hoá; nó không thay được hàm chậm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "phần lớn người ta dùng lại mật khẩu, nên một vụ lộ ở đây mở khoá cả hộp thư và tài khoản ngân hàng của họ",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và sections[2] gần như cùng một câu. closing.lines[0] lặp lại application.secondary, realWorldExample lặp callout sections[5]. Đây là lặp ý giữa các trường.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu ở vị trí sau để thêm một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7]",
+      "quote": "Giới hạn số lần thử theo tài khoản và theo địa chỉ mạng, để chặn việc dò hàng loạt.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list sections[7] đứng liền comparison sections[8], giữa hai khối không có đoạn nối (luật hình dạng 1). Các heading 'Ba lớp' và 'Ba chi tiết quanh nó' chỉ là nhãn, không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph nối list với comparison; đổi heading thành mệnh đề, ví dụ 'Mỗi lớp chặn một kiểu tấn công'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].caption",
+      "quote": "Băm có muối và làm chậm có chủ đích",
+      "loai": "bien-tap",
+      "vi_sao": "Caption tả lại mã chứ không nói vì sao, và không nêu đầu ra. Quiz cũng không có câu đọc mã nào dù bài có mã (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Caption nêu đầu ra hai dòng và điểm cần thấy. Thêm một câu quiz đọc mã.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In fc8d5c17ee6bd893 và 49ab65c2aa402d2f. Chạy được, nhưng caption không nêu đầu ra."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Hai bản lưu giống nhau: True', tức là trượt như mong muốn."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp expectedOutput từng dòng."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Thử lách: sha256(ten+mk) không muối, không hàm chậm vẫn khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Hướng dẫn hiện hành đã bỏ cả hai yêu cầu ở cột bên trái. — Tra NIST SP 800-63B (Rev 4, 2025) để nêu tên nguồn và xác nhận mức SHALL NOT.",
+    "Hàm băm mật khẩu cố ý tốn khoảng một phần mười giây mỗi lần. — Tra OWASP Password Storage Cheat Sheet về tham số khuyến nghị hiện nay (Argon2id, PBKDF2 600.000 vòng)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Giải thích rõ vì sao băm chứ không mã hoá và vì sao chậm là tính năng, có con số so sánh cụ thể và kịch bản đăng nhập liền mạch.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng heading là nhãn và nhiều câu bị lặp nguyên văn giữa whyItMatters, thân bài, application và closing."
+}

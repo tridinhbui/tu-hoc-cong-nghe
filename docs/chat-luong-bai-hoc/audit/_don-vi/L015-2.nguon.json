@@ -1,0 +1,45 @@
+{
+  "unit": "L015-2",
+  "claims": [
+    {
+      "slug": "lien-ket-anh-va-bieu-mau",
+      "where": "whyItMatters; sections[0].text",
+      "quote": "Ảnh chiếm phần lớn dung lượng mọi trang.",
+      "claim": "Ảnh chiếm phần lớn (trên 50%) dung lượng của mọi trang web.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://almanac.httparchive.org/en/2025/page-weight",
+          "trich": "Images accounted for the most bytes on both mobile and desktop"
+        },
+        {
+          "url": "https://almanac.httparchive.org/en/2025/page-weight",
+          "trich": "Images accounted for 911 KB on home pages (tổng trung vị 2,559 KB)"
+        }
+      ],
+      "de_xuat": "Sửa thành: 'Ảnh thường là loại tài nguyên nặng nhất trên một trang (khoảng một phần ba dung lượng trang trung vị).'",
+      "ghi_chu": "Web Almanac 2025: trang chủ mobile trung vị 911/2,559 KB ảnh (~36%), desktop 1,059/2,862 KB (~37%); trang trong ~20-23%. Ảnh vẫn là loại lớn nhất (JS 632 KB), nhưng không phải 'phần lớn' và không phải 'mọi trang'. Số % là tự tính từ số KB trong bài."
+    },
+    {
+      "slug": "lien-ket-anh-va-bieu-mau",
+      "where": "quiz[3].explanation",
+      "quote": "vì mặc định trang đích có một đường tác động ngược lại tab gốc.",
+      "claim": "Mặc định, liên kết target=_blank cho trang đích truy cập window.opener để tác động ngược lại tab gốc.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/noopener",
+          "trich": "target=\"_blank\" ... implicitly provides the same rel behavior as setting rel=\"noopener\""
+        },
+        {
+          "url": "https://html.spec.whatwg.org/multipage/links.html",
+          "trich": "target is an ASCII case-insensitive match for \"_blank\""
+        }
+      ],
+      "de_xuat": "Sửa thành: trình duyệt hiện hành đã ngầm noopener cho target=_blank; ghi rel=\"noopener noreferrer\" vẫn nên làm cho rõ ý, hỗ trợ trình duyệt cũ, và noreferrer để không lộ Referer. window.open() không có 'noopener' vẫn giữ opener.",
+      "ghi_chu": "Chuẩn HTML (WHATWG) và MDN xác nhận target=_blank mặc định mang hành vi noopener, trừ khi có rel=opener. Nhận định 'mặc định có đường tác động ngược' chỉ đúng với trình duyệt cũ (trước ~2021). Không mở được bảng tương thích trình duyệt cụ thể; ngân sách WebSearch đã hết, chỉ dùng WebFetch tới trang chính thức."
+    }
+  ]
+}

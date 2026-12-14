@@ -1,0 +1,133 @@
+{
+  "slug": "email-dinh-kem-tu-luu-vao-sharepoint-hay-onedrive",
+  "id": 2460,
+  "unit": "L128-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.s_half.text",
+      "quote": "Tuần sau hai nhà cung cấp cùng gửi tệp 'baogia.pdf' trong một ngày, và tệp sau đè tệp trước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nút s2 vừa xác nhận tên tệp đã có dạng ngày_người gửi, nên hai nhà cung cấp khác nhau không thể ra cùng một tên; va chạm chỉ xảy ra khi cùng một người gửi hai tệp cùng tên trong một ngày. Kết cục 'bad' dạy sai nguyên nhân trùng tên.",
+      "nguon": null,
+      "de_xuat": "Đổi tình huống thành cùng MỘT nhà cung cấp gửi hai bản baogia.pdf trong một ngày (bản sửa và bản gốc), để thấy vì sao cần thêm giờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Tên dài kể lể mô tả ngày theo cách khó tìm và khó sắp xếp.",
+      "loai": "quiz",
+      "vi_sao": "Không phương án nào là 'tên dài kể lể mô tả ngày': phương án còn lại là 'bao gia moi nhat.pdf' (20 ký tự, không có ngày). Lời giải tả một phương án không tồn tại, nên người chọn sai không được giải thích vì sao 'mới nhất' là cái bẫy (mốc tương đối, hết đúng ngay khi có bản sau).",
+      "nguon": null,
+      "de_xuat": "Viết lại câu đó cho đúng phương án: 'mới nhất' chỉ đúng tới khi có bản sau và không cho biết ngày hay người gửi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "bg.pdf",
+      "loai": "quiz",
+      "vi_sao": "Độ dài phương án 22/33/20/6 ký tự, đáp án đúng dài nhất và 'bg.pdf' gấp hơn năm lần ngắn hơn: vi phạm luật 6 (±20%), và một phương án 6 ký tự bị loại ngay khi nhìn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tên sai có độ dài tương đương mang lỗi thật, ví dụ ngày dạng ngày-tháng-năm '30-09-2026_NhaCungCapA_baogia.pdf' (không tự xếp đúng thứ tự thời gian).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Thư mục chung nên có màu gì để cả nhóm dễ thấy",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu vô nghĩa (luật 4): không ai dựng luồng mà phân vân màu thư mục, nên câu bốn lựa chọn thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Luồng nên lưu vào thư mục cá nhân trên OneDrive của bạn hay thư mục nhóm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Người trực phòng thư thông minh sẽ tự hỏi khi gặp thư lạ; luồng thì không.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn đầu tiên dưới heading dựa vào ẩn dụ người trực phòng thư, nhưng ẩn dụ ấy chỉ nằm trong khối feynman (sections[1]) mà trang đưa vào mục gập 'Học sâu hơn' ở cuối; phần lớn người học đọc câu này khi chưa gặp ẩn dụ.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu giới thiệu ẩn dụ vào lead hoặc paragraph, hoặc viết đoạn này không dựa vào feynman.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Email có tệp đính kèm về, tệp tự vào đúng thư mục chung",
+      "loai": "su-pham",
+      "vi_sao": "Slug hứa SharePoint/OneDrive nhưng toàn bài không nêu tên một công cụ thật nào (Power Automate, OneDrive, SharePoint), không nói luồng chạy dưới tài khoản của ai, không nói ảnh chữ ký là tệp đính kèm 'inline' mà công cụ lọc được; ví dụ chỉ là mô tả bằng lời nên người học không biết bước nào trong phần mềm tương ứng với bước nào trong flow.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ánh xạ bốn bước của flow sang tên bước thật trong một công cụ phổ biến, kèm giới hạn (luồng gắn với tài khoản người dựng, tệp lớn, tệp inline).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 4 - Giữ email gốc một hai tuần rồi mới tính chuyện dọn.",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài chỉ có một heading; nửa sau là chuỗi comparison → callout → scenario → list → closing, trong đó list và closing là hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1). Bốn bước của list cũng lặp lại keyTakeaways và application.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho phần thử luồng và phần quyền CNTT; gộp list vào application hoặc thêm đoạn nối trước closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Mỗi sáng bạn mở email, thấy ba báo giá mới, tải từng tệp về Desktop rồi kéo sang thư mục chung của nhóm.",
+      "loai": "bien-tap",
+      "vi_sao": "Lead lặp gần nguyên câu này ('Thứ Hai bạn mở email, thấy ba báo giá mới, rồi lại tải từng tệp về và kéo vào thư mục chung'); hai trường đứng ở hai vị trí giao diện mà nói cùng một câu (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn, ví dụ nêu ba quyết định bài sẽ dạy (thư nào, tên gì, trùng thì sao).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Email công việc thường kèm ảnh chữ ký, logo, tệp xác nhận đọc thư",
+      "loai": "ky-thuat",
+      "vi_sao": "Xác nhận đã đọc (read receipt) là một thư phản hồi riêng, không phải tệp đính kèm đi kèm email công việc; ảnh chữ ký và logo thì đúng.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'tệp xác nhận đọc thư' hoặc thay bằng 'tệp lịch .ics của lời mời họp'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã python/js/sql/bash. Đã kiểm đồ thị scenario bằng script: mọi next đều tồn tại, không nút nào cụt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ba-phan-cua-mot-luong-kich-hoat-dieu-kien-hanh-dong",
+      "noi_dung": "Bài này để kích hoạt lọc 'có tệp đính kèm hay không' (sections[4].steps[0].detail), còn bài 3 cùng chặng nói 'Kích hoạt chỉ là sự kiện khởi đầu và không lọc gì' (quiz[0].explanation)."
+    }
+  ],
+  "diem_manh": "Ví dụ báo giá xuyên suốt và bộ quiz hỏi đúng các quyết định thật (đặt tên, trùng tên, giữ email gốc) thay vì định nghĩa.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng chỉ một heading nên bài đọc như chuỗi khối, và 'luồng'/'kích hoạt' không kèm thuật ngữ gốc flow/trigger mà người học sẽ gặp trong công cụ."
+}

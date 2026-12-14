@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "giao-viec-cho-ai-nhu-giao-viec-cho-tho",
+    "where": "sections[10].starter",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: kiemTra chỉ quét tính từ chung chung trong ketQua; mucDich chỉ cần >= 15 ký tự, nguoiDung chỉ cần chứa 'điện thoại', ketQua chỉ cần chứa chuỗi con 'giờ mở cửa' và 'nút gọi'. Đề bài (task) nói chung là bản giao việc không dùng tính từ chung chung, nên một mục đích toàn tính từ vẫn đạt, đúng điều bài dạy là sai. Giảm xuống Medium vì gợi ý thứ ba đã thu hẹp phạm vi ('trong phần kết quả'), và đây là bài tập hình thành, không phải quiz có điểm; nhưng vẫn vi phạm quy tắc 'output phụ thuộc vào công việc' của repo.",
+    "bang_chung": "Chạy node với mucDich='Trang thật đẹp, hiện đại và chuyên nghiệp', nguoiDung='điện thoại', ketQua=['giờ mở cửa','nút gọi'] dùng nguyên hàm kiemTra của starter -> in 'Bản giao việc đạt: AI có đủ ba điều để làm sát ý.'"
+  },
+  {
+    "slug": "giao-viec-cho-ai-nhu-giao-viec-cho-tho",
+    "where": "en:quiz[0].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Thứ tự trong lib/lessons-data (correct=0; [1]=khen chung chung, [2]=thuật ngữ HTML/CSS, [3]=càng nhiều tính năng) khớp đúng với first/second/last distractor trong lời giải EN. Đường trộn được viện dẫn không hiển thị lời giải này: RecallCard trộn RecallItem riêng (text + distractors từ recall-schedule, không có explanation); LessonRecallWidget và StageMilestoneExamModal chỉ trộn thứ tự câu hỏi, không trộn phương án; BossBattleModal trộn phương án nhưng dùng câu hỏi boss riêng và không render explanation. Chỉ còn rủi ro bảo trì nhỏ nếu thứ tự sinh thay đổi, và khi đó mảng options EN theo vị trí cũng lệch, không riêng lời giải.",
+    "bang_chung": "components/RecallCard.tsx: RecallItem {fromDay, fromTitle, text, distractors}, không có explanation; components/LessonRecallWidget.tsx:87 '[...detail.quiz].sort(...)' trộn câu hỏi, dòng 244 render options theo thứ tự gốc; grep 'explanation' trong BossBattleModal.tsx: không có kết quả."
+  }
+]

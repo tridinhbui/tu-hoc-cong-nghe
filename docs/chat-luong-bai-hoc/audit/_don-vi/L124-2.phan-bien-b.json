@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "mini-du-an-tu-dong-cam-on-khach-moi",
+    "where": "sections[4].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật. Bước flow so 'số dòng trong bảng' với 'số thư', trong khi diagram[3], feynman (cột Luồng tự động: 'Số biểu mẫu so với số email đã gửi'), quiz[4], practicePrompt.options[0], keyTakeaways[3] ('số đầu vào bằng số đầu ra') và summary.formula đều so số BIỂU MẪU với số thư. Luồng chạy tuần tự: biểu mẫu -> ghi dòng -> gửi thư. Nếu bước ghi dòng hỏng thì không có dòng và cũng không có thư, nên hai số vẫn bằng nhau dù khách bị bỏ sót. aiLab responses[0] cũng dạy bản yếu này. Tôi hạ xuống Medium: câu quiz có chấm điểm (quiz[4]) và practicePrompt đều đúng bản biểu mẫu, nên không có câu chấm điểm nào bị lệch đáp án. Hỏng ở đây là phần dạy tự mâu thuẫn và dạy một phép kiểm mù với lỗi ở bước 1.",
+    "bang_chung": "Đọc lib/lessons-data/mini-du-an-tu-dong-cam-on-khach-moi.json. sections[4].steps[3]: 'đếm số dòng trong bảng và số thư đã gửi'. diagram[3]: 'đối chiếu số biểu mẫu với số email'. summary.formula: 'kiểm: số biểu mẫu = số email'. aiLab responses[0]: 'số dòng mới trong bảng bằng số email'. Kịch bản phản chứng: 10 biểu mẫu, 2 lần ghi dòng lỗi -> 8 dòng, 8 thư -> 8 = 8 vẫn 'đúng', nhưng 10 ≠ 8."
+  },
+  {
+    "slug": "truong-du-lieu-ten-email-so-tien-di-dau",
+    "where": "sections[4].steps[4].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Mâu thuẫn trong bài là có thật. Theo flow steps[4] và aiLab segments[4] (đoạn được coi là đúng, không có 'error'), bước gửi thư lấy trường Email TỪ ĐƠN. Vậy một cặp nối sai ở bước ghi dòng không làm thư đi sai. Nhưng scenario nút 'd' ('thư xác nhận vẫn gửi tới \"địa chỉ\" 350.000'), nút 'bad2' ('bước gửi thư vẫn lấy trường Email từ cột cũ') và practicePrompt.explanation lại giả định bước gửi thư đọc từ CỘT của bảng. Bài còn tự nói mỗi cặp nối là quyết định riêng ở bước ghi dòng (steps[2]: 'Mỗi cặp nối là một quyết định của bạn'; callout: 'Dữ liệu chảy theo cặp nối ở bước ghi dòng'). Vì vậy 'sửa nhãn một chỗ là sửa được cả hai bước' trái với chính mô hình của bài: sửa cặp nối ở bước ghi dòng không đổi bước gửi thư. Câu này cũng ngược với lời khuyên soát từng cặp bằng đơn giả. Tôi giữ High vì đây là cơ chế cốt lõi của bài, và câu sai khiến người học bỏ qua việc soát các bước sau.",
+    "bang_chung": "Trong chính bài: steps[4] 'sửa nhãn một chỗ là sửa được cả hai bước' đối lập với nodes.bad2 'bước gửi thư vẫn lấy trường Email từ cột cũ'. aiLab segments[4] (không có lỗi): 'thư xác nhận dùng lại trường... Email để biết gửi tới đâu'. Nguồn ngoài: https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/common-issues/ có mục 'Column names were updated after the node's setup'. Cách sửa trong đó là tải lại tên cột rồi cập nhật tham số của node bằng tay, tức thay đổi không tự lan sang các bước khác."
+  },
+  {
+    "slug": "truong-du-lieu-ten-email-so-tien-di-dau",
+    "where": "practicePrompt.options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án đã chọn (options[0]: sửa cặp nối) vẫn rõ ràng là đáp án tốt hơn, và bài dạy thẳng điều này ba lần: callout ('Sửa tiêu đề cột cho khớp nội dung chỉ làm bảng nhìn ổn... gốc của lỗi nằm ở đó'), summary.commonMistake và closing[1]. Đổi chỗ hai tiêu đề chỉ là chữa triệu chứng. Cột B vốn được thiết kế cho Email và cột C cho Số tiền, nên mọi thứ khác tham chiếu tới cột theo vị trí sẽ vẫn lệch: công thức cộng tổng trên cột C, một luồng khác ghi vào cột, hay bước gửi thư đã chọn cột cũ. Câu hỏi là 'Bạn sửa gì trước?', tức hỏi về gốc lỗi. Người hiểu bài có thể cãi trong một số công cụ, nhưng phương án này không 'đúng ngang' đáp án. Chỗ yếu có thật nằm ở lời giải: cụm 'vẫn đọc theo tên cột cũ' dùng chữ không chính xác (nên nói 'theo cột cũ/vị trí cũ'). Lỗi đó mức Low và thuộc mâu thuẫn mô hình đã nêu ở mục 2.",
+    "bang_chung": "Callout trong bài: 'Dữ liệu chảy theo cặp nối ở bước ghi dòng, nên gốc của lỗi nằm ở đó.' Phản ví dụ cho nhiễu: SUM(C:C) viết cho cột Số tiền. Sau khi chỉ đổi tiêu đề, cột C chứa 'lan@example.com', công thức vẫn hỏng. Sau khi sửa cặp nối, cột C chứa 350.000 và công thức chạy."
+  },
+  {
+    "slug": "truong-du-lieu-ten-email-so-tien-di-dau",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án đúng chỗ, và người hiểu bài tự suy ra được. Cả bài xoay quanh việc nối đúng trường theo nhãn (feynman hàng 'Nhãn: Tên trường'; steps[2] 'Mỗi cặp nối là một quyết định của bạn'), nên 'nhìn tên là biết đúng dữ liệu' đi thẳng ra từ thân bài. Ý này còn được nêu rõ ở keyTakeaways[3] và application.secondary, cả hai đều hiển thị cho người học. Ba phương án nhiễu đều sai trong mọi công cụ: không có quy tắc độ dài, tên trường không giúp khách điền nhanh hơn, tên trường không tự tạo công thức. Ý về lời giải có một phần đúng: ở công cụ không tách tên nội bộ khỏi câu hỏi (ví dụ Google Forms), câu 'Khách thấy câu hỏi chứ không thấy tên trường' là khái quát quá. Nhưng chỗ đó không đổi đáp án nào, nên chỉ ở mức Low. Tôi không mở được nguồn chính thống cho điểm này vì ngân sách tìm kiếm đã hết.",
+    "bang_chung": "Trong bài: keyTakeaways[3] 'Đặt tên trường rõ để vài tuần sau bạn vẫn đọc hiểu luồng của mình'. application.secondary: 'đặt lại tên trường cho rõ nghĩa, ví dụ \"Email_lien_he\" thay cho \"Cau2\"'. Ngân sách WebSearch đã hết, nên chưa có URL về cách Google Forms đặt tên trường."
+  },
+  {
+    "slug": "truong-du-lieu-ten-email-so-tien-di-dau",
+    "where": "sections[4].steps[4].detail (flow 'Một đơn đi từ biểu mẫu tới bảng', bước 'Bước sau dùng lại trường')",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Cùng câu với mục 2, nên trùng lỗi. Tôi tự mở tài liệu n8n: trang đó xác nhận đổi tên cột sau khi dựng node sẽ báo lỗi, và người dùng phải tải lại tên cột rồi cập nhật tham số bằng tay. Vậy thay đổi không tự lan qua các bước. Về logic trong bài: mỗi bước giữ cặp nối riêng (steps[2], callout), nên 'sửa nhãn một chỗ là sửa được cả hai bước' không đứng được. Câu này còn mâu thuẫn với practicePrompt.explanation và nút bad2 của chính bài. Phần về Zapier và Make tôi không tự xác minh được, nhưng bằng chứng n8n cộng với mâu thuẫn trong bài là đủ. Hướng viết lại người audit đề xuất là hợp lý: mỗi bước có cặp nối riêng, và phải soát từng bước bằng đơn giả.",
+    "bang_chung": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/common-issues/ có mục 'Column names were updated after the node's setup'. Cách sửa: re-select 'Mapping Column Mode' để tải lại tên cột, rồi cập nhật tham số. Trong bài: practicePrompt.explanation 'các bước khác vẫn đọc theo tên cột cũ' đối lập với steps[4] 'sửa nhãn một chỗ là sửa được cả hai bước'."
+  }
+]

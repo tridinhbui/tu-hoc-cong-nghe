@@ -1,0 +1,124 @@
+{
+  "slug": "gioi-han-cua-tro-ly-trong-ung-dung-khi-nao-nen-dung-lai",
+  "id": 2278,
+  "unit": "L109-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "Kết quả lệch một khoản nhỏ so với cách cộng tay trên mười dòng mẫu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép so không khớp: tổng của ba trăm dòng không thể so với tổng cộng tay của mười dòng; và 'bỏ sót vài dòng có ô trống' không làm lệch tổng nếu ô trống chính là ô được cộng. Ví dụ không cho thấy đúng cách thử trên phần nhỏ mà bài dạy.",
+      "nguon": null,
+      "de_xuat": "Viết lại: cô cho trợ lý tính trên mười dòng mẫu, so với cộng tay, thấy lệch vì công thức bỏ các dòng có ô trống ở cột lọc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Dấu hiệu thứ hai là kết quả chỉ nhắc một phần của tài liệu dài.",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ nêu giới hạn, không giải thích vì sao trợ lý trong ứng dụng có thể chỉ đọc một phần (giới hạn lượng văn bản đưa vào mô hình, chỉ lấy vài đoạn liên quan) và vì sao nó vẫn nói đã đọc hết; thiếu cơ chế thì cách 'chia nhỏ' ở quiz[2] chỉ là mẹo phải nhớ.",
+      "nguon": null,
+      "de_xuat": "Thêm hai câu cơ chế ở paragraph sections[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Dấu hiệu thứ ba là trợ lý quên bối cảnh bạn đã nói hôm trước.",
+      "loai": "su-pham",
+      "vi_sao": "Quên bối cảnh được dạy là dấu hiệu nên dừng, nhưng quiz[3] và keyTakeaways bảo cách xử trí chỉ là nói lại bối cảnh; hai thông điệp lệch nhau về việc có cần dừng hay không.",
+      "nguon": null,
+      "de_xuat": "Tách: quên bối cảnh là giới hạn cần bù bằng cách nói lại, còn dấu hiệu dừng là kết quả sai/thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Chỉ khác màu giao diện, còn cách làm việc hoàn toàn giống",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần vô nghĩa, bị loại ngay; tương tự quiz[3].options[3] 'Trợ lý cố tình quên vì việc hôm qua đã hoàn thành' và quiz[4].options[1] 'hy vọng không ai nhận ra'. Câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Giống bản chat vì cùng một mô hình bên dưới'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Trợ lý trong bảng tính trả về một công thức trông hợp lý",
+      "loai": "su-pham",
+      "vi_sao": "Bài mở bằng công thức bảng tính nhưng không lần nào cho thấy một công thức, một phép thử cụ thể hay tên một trợ lý/ứng dụng thật; ví dụ đều là 'tình huống minh hoạ' chung.",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ công thức cụ thể và phép thử trên ba dòng đã biết đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Bước 2 - Tìm ba dấu hiệu: lệch số, thiếu phần cuối, quên bối cảnh.",
+      "loai": "bien-tap",
+      "vi_sao": "Quy trình lặp ở diagram, flow sections[4], list sections[8] và summary.formula; list đứng liền closing không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph; để closing thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "hoặc làm chậm với tệp lớn",
+      "loai": "su-pham",
+      "vi_sao": "Giới hạn 'chậm với tệp lớn' được nêu ở đầu bài rồi không xuất hiện lại ở thân bài hay quiz.",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc dạy ở paragraph.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba dấu hiệu nên dừng",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ một heading, không tạo được dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần xử trí.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] flow",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock trả []"
+    },
+    {
+      "where": "sections[7] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock trả []"
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nhiều trợ lý không mang bối cảnh từ lần trước sang lần sau — với các trợ lý trong ứng dụng văn phòng ở 2026-11, mức nào có ghi nhớ giữa phiên?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Thông điệp 'thử trên phần đã biết đáp án' cụ thể và được luyện lại ở câu mở đầu, quiz và scenario.",
+  "giong_van": "Câu ngắn, rõ; nhưng nội dung chung chung, không có ví dụ cụ thể, cơ chế giới hạn chỉ được nêu, quy trình lặp ở nhiều trường."
+}

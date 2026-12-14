@@ -1,0 +1,21 @@
+{
+  "unit": "L121-4",
+  "claims": [
+    {
+      "slug": "du-an-quy-trinh-di-dong-ca-tuan-va-bo-quy-tac-ca-nhan",
+      "where": "whyItMatters (câu cuối)",
+      "quote": "Nếu không ghép lại thành thói quen và vài quy tắc, bạn sẽ quên gần hết sau hai tuần.",
+      "claim": "Không ghép mẹo thành thói quen/quy tắc thì sẽ quên gần hết sau hai tuần.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644",
+          "trich": "the four forgetting curves share many characteristics"
+        }
+      ],
+      "de_xuat": "Bỏ mốc 'hai tuần' và nói mềm lại, ví dụ: 'Nếu không ghép lại thành thói quen và vài quy tắc, phần lớn mẹo sẽ rơi rụng chỉ sau ít ngày.' Hoặc: 'bạn sẽ dễ quên dần những mẹo ít dùng.'",
+      "ghi_chu": "Hết lượt WebSearch của lượt chạy này nên chưa tìm thêm được nguồn. Đã mở bài Murre & Dros 2015 (PLOS ONE), một bản lặp lại đường cong quên của Ebbinghaus: chỉ có một người tham gia, học danh sách âm tiết vô nghĩa, đo bằng 'savings' khi học lại, các mốc là 20 phút đến 31 ngày và không có mốc 14 ngày. Bài không nói người ta quên gần hết sau hai tuần, và kết quả đó cũng không chuyển thẳng sang việc quên các mẹo đã thực hành. Chưa tìm được nguồn nào ủng hộ mốc 'hai tuần' cho loại kiến thức này. Câu là lời dẫn động lực, không phải kiến thức để làm theo, nên mức nhẹ, nhưng con số cụ thể không có nguồn thì nên nói mềm lại."
+    }
+  ]
+}

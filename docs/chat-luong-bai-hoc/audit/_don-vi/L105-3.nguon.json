@@ -1,0 +1,38 @@
+{
+  "unit": "L105-3",
+  "claims": [
+    {
+      "slug": "freelancer-ghi-thu-chi-va-de-danh-thue-cho-ke-toan",
+      "where": "quiz[0].options[2] (+ quiz[0].explanation)",
+      "quote": "Quyết định khoản chi nào được trừ khỏi thu nhập tính thuế",
+      "claim": "Ở 2026-11 (sau Luật Thuế TNCN sửa đổi), freelancer cá nhân ở Việt Nam có được trừ chi phí thực tế khi tính thuế hay không.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Chưa sửa. Khi có nguồn: nếu thu nhập freelancer là tiền công (không trừ chi phí) thì cân nhắc đổi distractor thành việc AI không nên làm mà không ngầm khẳng định có cơ chế trừ chi phí, ví dụ 'Quyết định khoản thu nào phải khai thuế'. Explanation hiện đã giao việc chốt cho kế toán/cơ quan thuế nên an toàn.",
+      "ghi_chu": "Không tra được: hạn mức WebSearch của lượt chạy đã hết ngay ở truy vấn đầu, không có kết quả nào để mở. Lưu ý độc lập với luật: phương án này là distractor (việc AI không nên quyết định), và explanation nói 'kế toán hoặc cơ quan thuế mới chốt', nên dù có hay không cơ chế trừ chi phí thì câu hỏi vẫn chấm đúng. Rủi ro duy nhất là ngầm gợi ý freelancer có khoản chi được trừ."
+    },
+    {
+      "slug": "freelancer-ghi-thu-chi-va-de-danh-thue-cho-ke-toan",
+      "where": "quiz[1].explanation",
+      "quote": "Chênh 2 triệu có thể do phí, chưa thanh toán hết hoặc ghi nhầm",
+      "claim": "Quy định tổ chức khấu trừ 10% thuế TNCN khi trả thù lao từ 2 triệu đồng cho cá nhân không ký HĐLĐ còn hiệu lực ở 2026-11; nếu còn, khấu trừ thuế là nguyên nhân chênh lệch bị bỏ sót.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Chưa sửa. Khi đã xác minh quy định còn hiệu lực, có thể thêm 'khách đã khấu trừ thuế' vào danh sách nguyên nhân trong explanation (không đổi số liệu câu hỏi).",
+      "ghi_chu": "Không tra được do hết hạn mức WebSearch. Số học trong câu: 10% của 12 triệu là 1,2 triệu (thực nhận 10,8 triệu), không phải 2 triệu, nên khấu trừ 10% một mình không giải thích đúng con số chênh 2 triệu; danh sách 'có thể do...' cũng không khẳng định là đầy đủ. Đáp án đúng ('Tìm hiểu lý do lệch trước khi dùng dòng đó') không phụ thuộc vào quy định này."
+    },
+    {
+      "slug": "freelancer-kiem-soat-cong-cu-ai-khi-lam-cho-khach",
+      "where": "quiz[2].options[2] và quiz[2].explanation",
+      "quote": "Vì AI bắt buộc mọi sản phẩm phải ghi nguồn",
+      "claim": "Ở 2026-11 có quy định (Luật Trí tuệ nhân tạo của Việt Nam, EU AI Act Điều 50) buộc ghi nhãn nội dung do AI tạo trong sản phẩm freelancer giao khách hay không; explanation nói 'không phải luật của công cụ'.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Chưa sửa. Khi có nguồn: nếu luật có nghĩa vụ gắn nhãn trong một số trường hợp, cân nhắc thêm vào explanation một câu kiểu 'một số loại nội dung có thể phải gắn nhãn theo luật, nhưng đó là luật chứ không phải quy định của công cụ' để người học không suy ra là không bao giờ phải gắn nhãn.",
+      "ghi_chu": "Không tra được do hết hạn mức WebSearch. Lưu ý độc lập với luật: distractor phát biểu là 'AI bắt buộc mọi sản phẩm', vừa gán nghĩa vụ cho công cụ vừa nói 'mọi sản phẩm', nên vẫn sai theo đúng cách nó được viết dù có hay không có luật gắn nhãn; explanation 'không phải luật của công cụ' cũng không phủ nhận luật nhà nước. Rủi ro chỉ ở chỗ explanation không nhắc tới khả năng có nghĩa vụ pháp lý."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "hieu-nang-phia-trinh-duyet",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Đúng về ý chính, bài tập JS chạy khớp và trượt-trước, nhưng cơ chế chỉ được nêu (không có event loop, cách nhả luồng, Web Worker không chạm DOM, không gọi tên INP/LCP/long task) và ngưỡng 50 ms bị hỏi trong quiz mà thân bài không dạy. Quiz[1] có lời giải tự nhận 'Ba nguyên nhân còn lại có thật' (nhiễu cũng đúng, High), không có câu đọc mã, và ý 'hiện ra không phải dùng được'/'máy phát triển' lặp qua nhiều trường."
+  }
+]

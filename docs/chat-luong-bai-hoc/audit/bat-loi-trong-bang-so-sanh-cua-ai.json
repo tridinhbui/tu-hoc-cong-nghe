@@ -1,0 +1,130 @@
+{
+  "slug": "bat-loi-trong-bang-so-sanh-cua-ai",
+  "id": 2072,
+  "unit": "L089-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].task",
+      "quote": "Đánh dấu những đoạn AI tự thêm mà bạn chưa đưa.",
+      "loai": "quiz",
+      "vi_sao": "Lệnh yêu cầu đánh dấu mọi đoạn AI tự thêm, nhưng segments[2] \"Tự làm giúp nhóm hiểu khách hơn...\" và segments[4] \"Thuê ngoài cần thời gian hướng dẫn...\" cũng là nội dung AI tự thêm mà bạn chưa đưa, chỉ không có số. SpotErrorLab chỉ cho qua khi gắn cờ sai ≤ 1, nên người học làm đúng nguyên văn lệnh (gắn 5 đoạn, 2 cờ \"sai\") bị chấm trượt ở khối thực hành đầu tiên.",
+      "nguon": null,
+      "de_xuat": "Đổi lệnh thành \"Đánh dấu những con số và thông số AI tự thêm mà bạn chưa đưa\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[1].label",
+      "quote": "Gạch số bạn đã đưa",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài dùng \"gạch\" nghĩa là gạch bỏ số chưa kiểm (bước 5, quiz[3], scenario); ở bước 2 \"gạch\" lại nghĩa là đánh dấu số của chính bạn để giữ - người học dễ gạch bỏ đúng số có gốc.",
+      "nguon": null,
+      "de_xuat": "Viết \"Đánh dấu số bạn đã đưa\" hoặc \"Tích các số bạn đã đưa\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Chữ in hoa \"đừng bịa\" không thay đổi cách nó viết",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: lời dặn chung \"đừng bịa\" vẫn có thể giảm phần nào việc điền số; điều đúng là nó yếu hơn một luật cụ thể kèm lối thoát. Viết tuyệt đối làm phương án nhiễu trông sai vì một lý do không chính xác.",
+      "nguon": null,
+      "de_xuat": "Viết \"Chữ in hoa \"đừng bịa\" yếu hơn nhiều vì nó không cho AI biết phải làm gì khi thiếu số\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Hỏi: số này bạn đưa cho AI, hay AI tự thêm?",
+      "loai": "bien-tap",
+      "vi_sao": "List ba câu hỏi và flow năm bước liền sau là cùng một quy trình soát số, không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Giữ flow, bỏ list hoặc biến list thành ba dấu hiệu nhận ra số đáng ngờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao AI bịa số trong bảng",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; paragraph cơ chế tốt nhưng ngắn và không nói giới hạn của cách soát (số AI lấy đúng từ nguồn có thật nhưng sai bối cảnh/năm, số bạn đưa đã cũ). Phần còn lại là chuỗi list → flow → comparison → callout.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho phần soát, vd. \"Mỗi số phải trả lời được: ai đưa, nguồn ở đâu\", với một paragraph nêu bẫy nguồn có thật nhưng không chứa số đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "Số không có hoá đơn là số chưa kiểm: hỏi nguồn, mở nguồn, rồi mới tin.",
+      "loai": "bien-tap",
+      "vi_sao": "closing.lines[0] \"Số không có hoá đơn là số chưa kiểm: hỏi nguồn, mở nguồn, rồi mới dùng.\" chép gần nguyên văn oneLiner.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, vd. nói thẳng số chưa kiểm trong họp làm bảng của bạn đáng tin hơn chứ không kém đi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "số chính xác đến hai chữ số thập phân",
+      "loai": "bien-tap",
+      "vi_sao": "Phụ đề gợi ý độ chính xác thập phân là dấu hiệu số bịa, trong khi quiz[0] dạy \"Số thập phân không nói gì về thật hay bịa\"; các ví dụ trong bài cũng chỉ có một chữ số thập phân (3,2).",
+      "nguon": null,
+      "de_xuat": "Đổi phụ đề thành \"Bảng đẹp, số cụ thể tới từng phần trăm, và không ai biết chúng từ đâu ra.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_guess.text",
+      "quote": "cao hơn con số trong bảng rất nhiều",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng chỉ có \"rẻ hơn khoảng 35%\", không có giá; báo giá không thể \"cao hơn con số trong bảng\".",
+      "nguon": null,
+      "de_xuat": "Viết \"và thuê ngoài hoá ra không rẻ hơn như bảng nói\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Ngày mai dashboard sẽ hỏi bạn có bao nhiêu số chưa kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "Thẻ YesterdayTaskCard chỉ hỏi \"thử chưa / chưa\" về việc Làm ngay của bài hôm trước, không hỏi số lượng cụ thể như câu này hứa.",
+      "nguon": null,
+      "de_xuat": "Viết \"Ngày mai dashboard sẽ hỏi bạn đã thử chưa\" hoặc bỏ câu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] aiLab.segments",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đọc logic chấm trong components/lesson-blocks/AiLabBlock.tsx: qua khi bắt đủ 3 đoạn error và gắn cờ sai ≤ 1."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Chữ in hoa \"đừng bịa\" không thay đổi cách nó viết — có bằng chứng nào rằng lời dặn chung \"đừng bịa\" không làm giảm việc mô hình điền số, hay chỉ là kém hiệu quả hơn luật cụ thể kèm lối thoát?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế \"ô trống nghe kỳ nên AI điền số bằng cùng giọng chắc chắn\" được giải thích ngắn mà đúng, và ba nhãn \"tôi đưa / có nguồn đã mở / chưa kiểm\" biến nó thành thao tác người học dùng được ngay.",
+  "giong_van": "Câu ngắn, ví dụ đi chợ hộ dễ hiểu, giọng thẳng thắn; điểm trừ là một heading duy nhất và câu chốt lặp lại oneLiner."
+}

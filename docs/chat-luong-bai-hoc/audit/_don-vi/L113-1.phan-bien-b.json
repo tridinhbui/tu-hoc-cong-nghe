@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "kiem-ban-nghien-cuu-dai-tim-cho-yeu",
+    "where": "sections[7].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu callout khẳng định dạng so sánh nhất ('lỗi hay gặp nhất ... không phải nguồn bịa hoàn toàn') như sự thật phổ quát, không dẫn nguồn, và bài không giới hạn vào công cụ có truy xuất web. Bằng chứng cho thấy tỷ lệ phụ thuộc công cụ: với mô hình không truy xuất, trích dẫn bịa hoàn toàn rất phổ biến (GPT-3.5: 55% bịa, nhiều hơn nhóm lỗi trên nguồn thật); với công cụ tìm kiếm có trích dẫn, nguồn có thật nhưng không đỡ câu là lỗi lớn (chỉ 74,5% trích dẫn đỡ câu của nó). Vậy lời buộc về tính khái quát quá mức là đúng. Tuy nhiên mức High bị thổi phồng: bối cảnh bài (báo cáo nghiên cứu dài có nguồn, bài sau về nguồn đánh số) gần với loại công cụ có truy xuất, nơi khẳng định khá hợp lý; và hành động bài dạy (tìm đúng câu/số trong nguồn, không chỉ xác nhận nguồn tồn tại) đúng trong mọi trường hợp và bao luôn việc phát hiện nguồn bịa. Sửa nhẹ: 'Một lỗi rất hay gặp, nhất là ở công cụ có tìm web, ...'.",
+    "bang_chung": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10484980/ (Walters & Wilder 2023): '55% of the GPT-3.5 citations but just 18% of the GPT-4 citations are fabricated'. https://arxiv.org/abs/2304.09848 (Liu et al. 2023, generative search engines): 'only 74.5% of citations support their associated sentence'."
+  }
+]

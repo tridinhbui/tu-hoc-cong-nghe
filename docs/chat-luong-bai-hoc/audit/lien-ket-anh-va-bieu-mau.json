@@ -1,0 +1,120 @@
+{
+  "slug": "lien-ket-anh-va-bieu-mau",
+  "id": 204,
+  "unit": "L015-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 2
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "vì mặc định trang đích có một đường tác động ngược lại tab gốc",
+      "loai": "thoi-diem",
+      "vi_sao": "Từ 2021 mọi trình duyệt lớn (Safari 12.1, Firefox 79, Chrome 88) coi target=\"_blank\" là ngầm rel=\"noopener\" theo chuẩn HTML, nên trang đích mặc định KHÔNG còn truy cập được window.opener. Lời giải dạy một hành vi mặc định đã hết hiệu lực như hiện hành.",
+      "nguon": null,
+      "de_xuat": "Viết lại: trình duyệt hiện đại đã tự chặn window.opener với target=\"_blank\"; vẫn nên ghi rõ rel=\"noopener\" (hoặc noreferrer nếu không muốn gửi Referer) cho trình duyệt cũ và để ý đồ hiển nhiên. Gọi đúng tên thuộc tính.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[1]",
+      "quote": "thêm thuộc tính an toàn cho trang đích",
+      "loai": "su-pham",
+      "vi_sao": "Quiz[3] chấm phương án \"thuộc tính an toàn cho trang đích\" nhưng thân bài không bao giờ nói thuộc tính đó là gì (rel=\"noopener\"), chống lại điều gì (window.opener, tabnabbing) hay vì sao. Người học trả lời đúng mà không biết phải gõ gì.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu và một dòng mã: <a href=\"…\" target=\"_blank\" rel=\"noopener\">…</a> kèm giải thích window.opener.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Điều quan trọng nhất về liên kết không phải cú pháp mà là chữ hiển thị của nó.",
+      "loai": "su-pham",
+      "vi_sao": "Bài HTML về liên kết, ảnh, biểu mẫu không có một khối code nào: người học không thấy <a href>, alt, width/height, <label for>/id, type=\"email\". Áp dụng (application.message) yêu cầu viết biểu mẫu có nhãn nối tường minh mà chưa từng thấy cú pháp.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code html ngắn cho mỗi phần (a, img có alt+width+height, label for + input type=email required) với caption nói vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.label",
+      "quote": "Thuộc tính mô tả",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ tự dịch thay cho tên thuộc tính thật: \"thuộc tính mô tả\" (alt), \"mã định danh\" (id), \"thuộc tính gợi ý\" (placeholder), \"loại\" (type), \"thư điện tử\" (email). Không chỗ nào kèm tên gốc, nên người học không tra hay gõ được.",
+      "nguon": null,
+      "de_xuat": "Giữ tên gốc: alt, id, for, placeholder, type=\"email\"; tiếng Việt chỉ để giải nghĩa lần đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].steps[1].detail",
+      "quote": "Bỏ trống hay thiếu a còng thì chặn lại ngay",
+      "loai": "ky-thuat",
+      "vi_sao": "type=\"email\" một mình không chặn ô trống: giá trị rỗng là hợp lệ trừ khi ô có thuộc tính required. Bài không dạy required nên mô tả này dẫn tới biểu mẫu cho qua ô trống.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: thiếu a còng thì type=email chặn; bỏ trống chỉ bị chặn khi có required.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Đặt chữ liên kết là Giới thiệu về cửa hàng chứ không phải 'bấm vào đây'",
+      "loai": "quiz",
+      "vi_sao": "Mission about-page trong lib/tools/editor/missions.ts chỉ kiểm about.html có nội dung và index.html có liên kết tới about.html; chữ \"bấm vào đây\" vẫn qua. Ý chính của bài (chữ liên kết tự đủ nghĩa) không được chấm, và ảnh/biểu mẫu không có thực hành nào.",
+      "nguon": null,
+      "de_xuat": "Thêm bước kiểm chữ liên kết không thuộc danh sách chữ vô nghĩa, hoặc đổi sang mission có ô nhập có label for.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Mỗi ô nhập cần một nhãn nối tường minh với nó qua mã định danh.",
+      "loai": "su-pham",
+      "vi_sao": "Phần biểu mẫu chỉ nói về nhãn và loại ô; không giải thích biểu mẫu gửi dữ liệu thế nào (form, action, method, name của ô). Thiếu name thì ô không được gửi đi - đúng cơ chế cốt lõi của \"nơi dữ liệu người dùng đi vào hệ thống\" mà lead hứa.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn: khi bấm gửi, trình duyệt gom các cặp name=giá trị và gửi tới action theo method; ô không có name bị bỏ qua.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Ảnh chiếm phần lớn dung lượng mọi trang.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý và câu gần trùng giữa nhiều trường: whyItMatters gần như chép lead (cùng ba câu về liên kết, ảnh, biểu mẫu); explanation câu mở đầu chép sections[2]; quiz[4].explanation chép callout sections[6]; quiz[1].explanation chép sections[8]. Riêng khẳng định \"phần lớn dung lượng mọi trang\" là khái quát quá mức.",
+      "nguon": null,
+      "de_xuat": "Viết lại whyItMatters và các lời giải quiz để thêm góc nhìn thay vì chép thân bài; đổi \"phần lớn dung lượng mọi trang\" thành \"thường là phần nặng nhất của trang\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đọc điều kiện mission about-page: chỉ kiểm tệp about.html không rỗng và index.html có liên kết tới about.html; không kiểm chữ liên kết."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Ảnh chiếm phần lớn dung lượng mọi trang. — tỷ lệ byte ảnh trên trang trung vị theo HTTP Archive 2026 có còn trên 50% không?",
+    "vì mặc định trang đích có một đường tác động ngược lại tab gốc — xác nhận lại trình duyệt hiện hành đều ngầm rel=noopener với target=_blank (chuẩn HTML từ 2021)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mỗi quy tắc (chữ liên kết, kích thước ảnh, nhãn nối ô, kiểm tra ở máy chủ) đều kèm lý do cụ thể từ góc nhìn người dùng máy đọc màn hình và điện thoại.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng heading chỉ là nhãn (Liên kết - Ảnh - Biểu mẫu), không có mã, và tên thuộc tính HTML bị dịch tự chế nên người học không gắn được với cú pháp thật."
+}

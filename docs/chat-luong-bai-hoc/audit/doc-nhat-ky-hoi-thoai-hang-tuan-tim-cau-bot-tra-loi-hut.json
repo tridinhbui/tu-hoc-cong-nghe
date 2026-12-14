@@ -1,0 +1,122 @@
+{
+  "slug": "doc-nhat-ky-hoi-thoai-hang-tuan-tim-cau-bot-tra-loi-hut",
+  "id": 2618,
+  "unit": "L143-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].nodes.good.text",
+      "quote": "Tuần sau số câu chuyển giảm từ 28 xuống 17",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một tình huống 28 câu chuyển, trong đó 11 câu giờ mở cửa dịp lễ, nhưng realWorldExample, chart và quiz[4] nói tuần sau còn 15, còn scenario nói 17. lead lại nói 'chín lần'. Người học dễ nhầm đây là cùng một số liệu.",
+      "nguon": null,
+      "de_xuat": "Dùng một bộ số duy nhất cho tình huống mẫu (28 → 17 nếu chỉ thêm lịch lễ, hoặc nói rõ tuần 2 còn sửa thêm nhóm khác để ra 15).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai dấu hiệu đáng lọc",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần chart, quy trình bốn bước, thêm vào tài liệu hay để cho người, và thực hành gom nhóm đứng nối nhau không có heading dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Biến paragraph sau chart hoặc thay comparison bằng paragraph có cụm in đậm ('**Thêm hay để cho người.**') để thành mạch lập luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thứ nhất, khách hỏi lại cùng một ý sau khi bot đã trả lời: câu trả lời chưa đáp ứng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nêu hai dấu hiệu nhưng không dạy cách tìm chúng trong nhật ký thật (lọc theo nhãn chuyển người, tìm các cuộc có hai tin khách liên tiếp cùng ý, đọc tin cuối trước khi khách bỏ đi), và không nói giới hạn: khách im lặng bỏ đi không để lại dấu hiệu nào.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này: mỗi dấu hiệu một câu 'tìm ở đâu trong nhật ký' và một câu về khách bỏ đi không hỏi lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Cả hai cùng lúc, bỏ thì hai câu đều có ít người hỏi",
+      "loai": "bien-tap",
+      "vi_sao": "Mệnh đề 'bỏ thì hai câu đều có ít người hỏi' không thành nghĩa; lời giải phải diễn lại ('bỏ thì đều ít'). Người học không hiểu sai lầm mà phương án muốn thể hiện.",
+      "nguon": null,
+      "de_xuat": "Viết lại, ví dụ 'Cả hai cùng lúc, vì câu nào bot chuyển cho người cũng nặng như nhau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Những cuộc chat dài nhất trong tuần của cả shop",
+      "loai": "quiz",
+      "vi_sao": "Chat dài bất thường cũng là một tín hiệu bot đang vật lộn (khách phải giải thích nhiều lần), nên nhiễu này đúng một phần; lời giải bác nó bằng 'có thể chỉ là khách đông', lý do không khớp với độ dài cuộc chat.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: chat dài có thể gợi ý, nhưng không chỉ thẳng chỗ hụt như hỏi lại cùng ý hay chuyển người; hoặc thay nhiễu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].responses[0].text",
+      "quote": "| Nhóm | Số tin | Các tin |\n| Giờ mở cửa dịp lễ | 6 |",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng markdown thiếu dòng phân cách '|---|', nên nếu khối hiển thị markdown thì không thành bảng; dù sao cũng là giả lập câu trả lời AI.",
+      "nguon": null,
+      "de_xuat": "Thêm dòng '| --- | --- | --- |' hoặc trình bày dạng danh sách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chờ vài tháng để khách tiếp tục bị hụt là mất công bằng chứng đã có.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chữ lủng củng, 'mất công bằng chứng đã có' không rõ nghĩa.",
+      "nguon": null,
+      "de_xuat": "Viết 'Chờ vài tháng nghĩa là bỏ phí bằng chứng đã có trong tay, trong khi khách vẫn tiếp tục bị hụt.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Mỗi tuần đọc mười lăm phút là cách rẻ nhất để bot khá lên mà không phải đoán.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'mười lăm phút mỗi tuần cho biết bot hụt ở đâu' lặp ở subtitle, whyItMatters, lead, summary.keyIdea, feynman và closing[0].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ phân biệt 'thiếu thông tin' và 'không được phép' là điều làm 15 phút ấy có ích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1], quiz[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 11/28 = 39,3% (lời giải 'gần 40%' đúng); 28 − 15 = 13, 13/28 = 46,4% (lời giải '≈ 46%' đúng)."
+    },
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có khối code/exercise; chart bar dữ liệu tĩnh."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt rõ 'thông tin tài liệu đang thiếu' với 'việc phải để cho người' (bồi thường, khiếu nại), và aiLab gom nhóm dạy đúng cách giữ AI bám dữ liệu bằng số thứ tự tin.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ gần với shop nhỏ; một heading duy nhất và ý chính lặp ở nhiều trường làm bài đọc giống sổ tay hơn là lập luận."
+}

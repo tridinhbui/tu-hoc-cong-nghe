@@ -1,0 +1,122 @@
+{
+  "slug": "bai-trinh-bay-nhieu-chu-lam-gon-lai-nhu-the-nao",
+  "id": 2271,
+  "unit": "L109-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].left.text",
+      "quote": "Ngắn hơn bản gốc nhưng mọi số, mọi mức chắc chắn còn nguyên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bản gốc của câu này (practicePrompt.question) là 'Dự kiến hoàn thành khoảng cuối quý 3, chi phí ước tính 240 triệu'; bản 'Rút gọn đúng' đã bỏ chữ 'khoảng'. Chính bài liệt kê 'khoảng' là từ chỉ mức chắc chắn phải giữ (sections[4].items[1], keyTakeaways[2], application.message), nên khẳng định 'mọi mức chắc chắn còn nguyên' sai và ví dụ mẫu vi phạm đúng quy tắc bài dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ thành 'Dự kiến xong khoảng cuối quý 3, chi phí ước tính 240 triệu'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Dự kiến xong cuối quý 3, chi phí ước tính 240 triệu",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá bỏ chữ 'khoảng' của bản gốc, trong khi bài dặn giữ 'khoảng'. Vẫn là phương án tốt nhất trong bốn, nhưng người học áp đúng luật của bài sẽ thấy không phương án nào đạt, và lời giải im lặng về chữ bị bỏ.",
+      "nguon": null,
+      "de_xuat": "Thêm 'khoảng' vào phương án đúng và vào lời giải ('Dòng ... giữ dự kiến, khoảng và ước tính').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Xoá hẳn, vì người nghe không bao giờ cần chi tiết cả",
+      "loai": "quiz",
+      "vi_sao": "Mâu thuẫn ngay với đề ('Người nghe cần chi tiết'), bị loại trên mặt chữ; cùng kiểu với quiz[3].options[0] 'Vì trợ lý chỉ biết cách xử lý các câu có chứa con số' và quiz[0].options[2] 'Một câu dài ghép hết mọi ý lại' - không phải sai lầm người học thật sự mắc (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Đưa vào một trang chiếu riêng ngay sau, đọc to cho cả phòng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Rút gọn khiến chữ bị nén, và con số nằm trong câu rất dễ bị làm tròn hoặc đổi mốc.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế trung tâm (vì sao viết lại cho gọn hay bỏ từ rào đón 'khoảng/dự kiến' và thêm câu khen) chỉ được nêu, không giải thích: mô hình ưu tiên câu trôi chảy, chắc tay, và từ rào đón trông như chữ thừa khi bị ép ngắn.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[3] một đoạn giải thích vì sao từ chỉ mức chắc chắn là thứ bị cắt đầu tiên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Rút gọn một trang chiếu an toàn",
+      "loai": "bien-tap",
+      "vi_sao": "List sections[4] và flow sections[5] nói cùng quy trình (dặn ba ý/giữ số, đặt cạnh bản gốc, chuyển chi tiết vào ghi chú) liền nhau; thân bài chỉ một heading 'Hai loại lỗi khi rút gọn', nên heading không thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Gộp list vào flow, thêm heading mệnh đề cho phần kiểm và phần chuyển chi tiết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Tăng khoảng 8% so với quý trước",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là bản chép nguyên văn, không phải bản rút gọn như câu hỏi đặt ra, và là phương án duy nhất giữ chữ 'khoảng' - nhận ra được mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Cho đáp án là một bản rút thật vẫn giữ 'khoảng' và mốc so sánh (vd. 'Khoảng +8% so với quý trước'), và thêm một nhiễu cũng giữ 'khoảng' nhưng đổi mốc, để không nhận ra được chỉ nhờ chữ 'khoảng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Hỏi lại chính trợ lý không phải kiểm chứng",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải bác một phương án 'hỏi lại trợ lý' không có trong bốn phương án hiện tại.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu này hoặc thêm phương án tương ứng thay cho phương án in đậm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].segments[0].text",
+      "quote": "Doanh số quý đạt khoảng 96% kế hoạch.",
+      "loai": "su-pham",
+      "vi_sao": "Bản rút gọn mẫu có sáu dòng (trong khi bài dạy rút còn ba) và chứa cùng lúc 'đạt khoảng 96%' lẫn 'vượt kế hoạch 4%' - hai dòng mâu thuẫn đứng cạnh nhau làm lỗi lộ quá dễ và không giống bản rút thật.",
+      "nguon": null,
+      "de_xuat": "Cho bản rút chỉ ba-bốn dòng, dòng sai thay thế dòng đúng thay vì đứng cạnh nó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Dòng đầu giữ \"dự kiến\" và \"ước tính\".",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí (Dòng đầu/hai/ba/bốn); practicePrompt không bị đảo nên hiện vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài chỉ đúng chỗ nguy hiểm ít người để ý - rút gọn làm đổi mức chắc chắn - và khối spotError cho người học tự soát bản rút.",
+  "giong_van": "Rõ, câu ngắn, ví dụ mẩu giấy ghi số điện thoại khéo; nhưng chính ví dụ mẫu tự bỏ chữ 'khoảng' mà bài dặn giữ."
+}

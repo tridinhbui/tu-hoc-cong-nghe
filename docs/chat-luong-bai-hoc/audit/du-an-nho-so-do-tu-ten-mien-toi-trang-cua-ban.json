@@ -1,0 +1,122 @@
+{
+  "slug": "du-an-nho-so-do-tu-ten-mien-toi-trang-cua-ban",
+  "id": 2588,
+  "unit": "L140-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].parts[1].options[1].text",
+      "quote": "Bảng bốn cột: chặng, ai quản lý, đăng nhập ở đâu (chỉ tên dịch vụ), gọi ai khi hỏng.",
+      "loai": "su-pham",
+      "vi_sao": "Khuôn sơ đồ mà bài chấm là \"good\" (và lặp lại ở application.message, list sections[8], keyTakeaways[0]) không có cột ngày hết hạn, không có cột người đứng tên tài khoản hay người dự phòng - trong khi diagram, flow.steps[2] (\"ngày hết hạn\"), comparison, quiz[0] (\"Ai đứng tên tài khoản của từng chặng và người dự phòng\" là mục đáng ghi nhất), quiz[3] (cột \"Ngày hết hạn\") và cả hai câu chuyện (realWorldExample, scenario) đều xoay quanh đúng hai thông tin đó. Người học làm đúng theo khuôn của bài sẽ ra một sơ đồ không ngăn được chính sự cố bài kể; \"ai quản lý\" cũng không phải \"ai đứng tên\" (scenario: tên miền đứng tên email cá nhân của thực tập sinh).",
+      "nguon": null,
+      "de_xuat": "Đổi khuôn thành sáu cột (chặng, người đứng tên, người dự phòng, đăng nhập ở đâu, ngày hết hạn/gia hạn, gọi ai khi hỏng) ở aiLab option good, responses[0], application.message, list và keyTakeaways cho nhất quán.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "gõ tên miền, danh bạ tên miền, nơi đặt trang, dịch vụ kèm",
+      "loai": "su-pham",
+      "vi_sao": "Sơ đồ tách \"tên miền\" và \"danh bạ tên miền\" thành hai chặng nhưng bài không nói vì sao: nơi mua tên miền và nơi giữ bản ghi có thể là hai nhà cung cấp khác nhau (khi tên miền đã được chuyển máy chủ tên sang dịch vụ khác), và sửa bản ghi ở nhầm nơi là lỗi thật. Không có câu này, người học sẽ gộp hai hàng hoặc điền cùng một giá trị mà không hiểu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào detail: hai chặng thường cùng một nơi nhưng không phải luôn vậy; ghi riêng để biết sửa bản ghi ở đâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Không ghi vào sơ đồ; chỉ ghi nơi cất giữ an toàn và người giữ",
+      "loai": "su-pham",
+      "vi_sao": "Bài nhắc \"nơi cất giữ an toàn\" ở nhiều chỗ (quiz[1], comparison, keyTakeaways[1]) nhưng không lần nào nói nơi đó là gì - ví dụ một trình quản lý mật khẩu dùng chung của nhóm - nên người học không có câu trả lời cho ô \"đăng nhập ở đâu/mật khẩu cất ở đâu\".",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3] hoặc comparison.left.text bằng một câu nêu ví dụ nơi cất (trình quản lý mật khẩu của nhóm, két mật khẩu công ty).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Giữ lại, vì đúng là ngày hết hạn phổ biến nhất của các tên miền",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu rơm: không ai hiểu bài tin có \"ngày hết hạn phổ biến nhất\"; tương tự \"Mỗi ngày vào buổi sáng\" ở quiz[4] và \"Bộ màu chủ đạo của giao diện\" ở quiz[0]. Các câu đều hỏi áp dụng (tốt) nhưng mỗi câu chỉ còn khoảng hai phương án đáng cân nhắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Giữ lại nhưng ghi chú nguồn là AI\" hay \"Tra WHOIS công khai rồi giữ nếu khớp năm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Bước 2 - Nhờ AI dựng khung bốn cột, không đưa mật khẩu hay giá trị thật.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước lặp lại flow sections[4] gần như từng ý; keyTakeaways và summary.commonMistake lặp tiếp. Cùng với một heading và một paragraph duy nhất, bài thiếu đoạn văn nối các khối.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph nói vì sao phải cho người chưa làm trang đọc thử và cái gì thường hỏng khi đọc thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: chìa khoá nằm trong đầu một người",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; phần còn lại là chuỗi feynman → flow → aiLab → comparison → scenario → list không có đoạn chuyển.",
+      "nguon": null,
+      "de_xuat": "Xem đề xuất ở list; thêm cụm in đậm mở đầu mỗi ý trong paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s1.text",
+      "quote": "Bạn thực tập vừa dựng trang đặt lịch cho nhóm đã nghỉ việc.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu đọc được thành \"nhóm đã nghỉ việc\". Ngoài ra s1 nói email nhắc gia hạn về \"hộp thư chung\", còn s2 nói tài khoản đứng tên email cá nhân của thực tập sinh - thư nhắc thường gửi về email đứng tên, nên chi tiết này cần một câu giải thích (ví dụ thư được chuyển tiếp).",
+      "nguon": null,
+      "de_xuat": "Viết \"Bạn thực tập dựng trang đặt lịch cho nhóm vừa nghỉ việc.\" và nêu vì sao thư nhắc tới hộp chung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Mỗi khi có người vào hoặc rời nhóm, và định kỳ vài tháng một lần",
+      "loai": "quiz",
+      "vi_sao": "Vế \"định kỳ vài tháng một lần\" của đáp án không có trong thân bài (list và keyTakeaways chỉ nói rà khi nhóm đổi người).",
+      "nguon": null,
+      "de_xuat": "Thêm \"và định kỳ vài tháng một lần\" vào list sections[8].items[3] hoặc keyTakeaways[4].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] aiLab",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã chạy được. aiLab prompt: mỗi part đúng một option good; responses[0] yêu cầu đủ ba part, responses[1] chỉ context, responses[2] mặc định - hợp lệ. Bảng markdown trong response hiển thị đúng 4 cột như mô tả."
+    },
+    {
+      "where": "sections[7] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đã đi mọi nhánh: không ngõ cụt, không vòng, một kết thúc good."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài biến một bài học tổ chức thành sản phẩm cụ thể làm được trong 20 phút, và aiLab cho thấy rõ AI bịa giá trị khi prompt cho phép \"tự bổ sung\".",
+  "giong_van": "Tự nhiên, ví dụ đời thường (tủ điện, thực tập sinh nghỉ việc) gần người học; cấu trúc khối lặp ý và chỉ một heading."
+}

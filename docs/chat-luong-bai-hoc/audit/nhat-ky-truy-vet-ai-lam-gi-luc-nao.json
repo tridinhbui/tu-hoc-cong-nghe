@@ -1,0 +1,147 @@
+{
+  "slug": "nhat-ky-truy-vet-ai-lam-gi-luc-nao",
+  "id": 134,
+  "unit": "L007-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì các quy định pháp luật quy định thời hạn tối thiểu cho loại nhật ký này",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: nhiều chuẩn/quy định đặt thời hạn lưu tối thiểu cho nhật ký truy vết (vd. PCI DSS yêu cầu giữ lịch sử audit log ít nhất 12 tháng), và chính lời giải cũng nhắc 'yêu cầu từ cơ quan quản lý'. Người hiểu bài bảo vệ được phương án này; câu hỏi 'Vì sao' không giới hạn 'chủ yếu'.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật (vd. 'Vì nhật ký truy vết ít bản ghi hơn nên giữ lâu cũng rẻ') hoặc hỏi 'lý do thiết kế, kể cả khi không có quy định nào bắt buộc'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba trường kia thường có sẵn vì hệ thống đã biết chúng.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải sai về một nhiễu: 'Lý do mà người thực hiện đưa ra' là thứ hệ thống KHÔNG tự biết, phải do người nhập, và trên thực tế cũng rất hay thiếu. Vì vậy phương án nhiễu này cũng bảo vệ được là 'hay thiếu', còn lời giải dạy một khẳng định sai.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu 'Lý do...' bằng một trường hệ thống thật sự tự biết (vd. thời điểm theo đồng hồ máy chủ), hoặc sửa lời giải để nói riêng vì sao lý do không phải câu trả lời.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Giá trị cũ trước khi bị thay đổi, chứ không phải ai hay lúc nào",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng mang lời bình 'chứ không phải ai hay lúc nào' - lộ đáp án và vi phạm luật 1 (đáp án chỉ nêu khẳng định).",
+      "nguon": null,
+      "de_xuat": "Rút còn 'Giá trị cũ trước khi bị thay đổi' và bù độ dài cho nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều là hệ quả của yêu cầu này - lưu lâu, lưu riêng, và giới hạn phạm vi đều là cách để đảm bảo tính không sửa được",
+      "loai": "dap-an",
+      "vi_sao": "Phương án 'chỉ ghi lại những hành động có ảnh hưởng tới dữ liệu' (giới hạn phạm vi) không phải cách bảo vệ tính không sửa được, và còn trái với chính bài (phải ghi cả hành động ĐỌC). Lời giải biến một sai lầm thành 'hệ quả'.",
+      "nguon": null,
+      "de_xuat": "Viết lại: lưu lâu và lưu riêng là hệ quả; còn 'chỉ ghi thay đổi' là sai lầm mà bài phản bác ở mục 'Hai điều hay bị bỏ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Lưu ở hệ thống riêng, không cho quyền ghi đè, giữ lâu - cả ba đều là cách bảo vệ tính chất này.",
+      "loai": "su-pham",
+      "vi_sao": "Tính chất trung tâm của bài (chủ thể không sửa được) chỉ được NÊU; không giải thích cơ chế làm được điều đó (chỉ-thêm/append-only, tách tài khoản ghi, lưu kiểu WORM, chuỗi băm để phát hiện sửa), cũng không nói giới hạn (quản trị viên hệ thống lưu trữ vẫn có quyền).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau callout giải thích một cơ chế cụ thể, vd. mỗi bản ghi chứa băm của bản trước nên sửa một dòng làm gãy chuỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Và thời hạn lưu phải dài hơn nhật ký ứng dụng rất nhiều.",
+      "loai": "su-pham",
+      "vi_sao": "Thời hạn lưu - được hỏi riêng ở quiz[3] - chỉ được dạy trong closing (và một chữ 'giữ lâu' ở callout).",
+      "nguon": null,
+      "de_xuat": "Đưa lý do thời hạn lưu vào thân bài, trước exercise không được vì vị trí khối thực hành; có thể mở rộng paragraph sections[5] hoặc comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "Mã khởi đầu mới in giá trị sau thay đổi; hãy thêm giá trị cũ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chỉ là thêm '{cu} ->' vào f-string, gợi ý còn nói 'Biến cu đã có sẵn trong vòng lặp'; không đòi hiểu gì về nhật ký truy vết. Đã chạy: starter lệch, solution khớp.",
+      "nguon": null,
+      "de_xuat": "Cho dữ liệu là trạng thái trước/sau dạng dict để người học phải tự suy ra trường nào đổi và giá trị cũ, hoặc phát hiện bản ghi thiếu trường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Trường hay thiếu nhất không phải ai hay lúc nào mà là GIÁ TRỊ CŨ.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample không phải ví dụ thực tế (company là 'Trường hay thiếu nhất') và lặp gần nguyên văn sections[5], quiz[1].explanation, keyTakeaways[2]. whyItMatters trùng nguyên văn lead; subtitle trùng summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống thật (vd. điều tra truy cập hồ sơ bệnh nhân), và viết lại lead để thêm góc nhìn thay vì chép whyItMatters.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "AI - danh tính thật, không phải tài khoản dùng chung.",
+      "loai": "bien-tap",
+      "vi_sao": "Viết hoa 'AI' (nghĩa là 'ai') trong một giáo trình nói nhiều về trí tuệ nhân tạo dễ đọc thành 'AI'; cũng gặp ở openingOptions[0] 'Nó ghi AI đã làm gì'. Heading nói 'Sáu thứ' còn diagram nói 'Năm trường'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Ai (người thực hiện)' và thống nhất số trường.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "kèm địa chỉ đơn thuần mạng của từng lượt",
+      "loai": "bien-tap",
+      "vi_sao": "Trật trật tự từ, không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "'kèm địa chỉ mạng của từng lượt'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In giá trị mới, không có giá trị cũ - trượt như mong đợi."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput 3 dòng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Vì các quy định pháp luật quy định thời hạn tối thiểu cho loại nhật ký này — tra PCI DSS v4.0 yêu cầu 10.5.1 (giữ audit log ≥ 12 tháng) để xác nhận nhiễu này thực ra đúng",
+    "Vì các quy định về dữ liệu cá nhân yêu cầu ghi nhận mọi lượt truy cập — một số quy định (vd. HIPAA audit controls) có yêu cầu ghi truy cập; cần tra để biết nhiễu này sai tới đâu"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý 'giá trị cũ' và 'ghi cả hành động đọc' cụ thể, scenario có nhánh xấu thật (ghi cả mật khẩu vào nhật ký chi tiết).",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng các trường lặp nhau nhiều và thân bài mỏng, gần như chỉ có callout-list-comparison."
+}

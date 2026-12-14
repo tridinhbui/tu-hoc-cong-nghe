@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "doc-bang-ton-kho-cuoi-tuan-tim-mat-hang-sap-het",
+    "where": "quiz[0].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài không dùng thuật ngữ 'tồn kho an toàn/safety stock' mà dùng 'mức an toàn' như một ngưỡng đặt hàng lại, và dùng nhất quán: chú thích biểu đồ sections[4] ghi 'mức an toàn (tính bằng ngày chờ hàng)', đường ngưỡng là số ngày chờ hàng, aiLab lọc 'tồn < cột mức an toàn' để đặt hàng. Cách hiểu này trùng với mức Min trong hệ thống min-max (Min đóng vai điểm đặt lại), một cách làm phổ biến ở bảng kho nhỏ. Vậy thân bài có định nghĩa ngầm, và đáp án được khoá là phương án đúng duy nhất trong bốn phương án (ba phương án còn lại là sức chứa tối đa, số bán tuần trước, hàng khách đặt trước). Điểm có thật chỉ là sắc thái thuật ngữ: theo từ vựng chuỗi cung ứng chuẩn, safety stock là phần đệm nằm trên nhu cầu trong thời gian chờ hàng. Bài nên thêm một câu phân biệt, nhưng chuyện này không làm khoá đáp án sai và không đáng mức High.",
+    "bang_chung": "sections[4].caption: 'Kéo thanh trượt số tồn và mức an toàn (tính bằng ngày chờ hàng)'; series[1] = 'lead'. sections[3] và summary.formula: 'nếu nhỏ hơn số ngày chờ hàng → đặt ngay', khớp với định nghĩa được khoá. Các phương án nhiễu không phương án nào định nghĩa safety stock theo nghĩa chuẩn."
+  },
+  {
+    "slug": "doc-bang-ton-kho-cuoi-tuan-tim-mat-hang-sap-het",
+    "where": "sections[6].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'AI lọc chính xác theo những gì bảng ghi' khẳng định quá mức về mô hình ngôn ngữ: khi lọc 300 dòng dán vào khung chat, mô hình có thể bỏ sót dòng hoặc đọc nhầm số. Câu này còn lặp ở explanation và keyTakeaways[2]. Thêm nữa, nó mâu thuẫn với chính bài: phản hồi thứ ba của aiLab sections[5] nói AI 'thêm cả mặt hàng có thể không có trong bảng'. Tuy vậy, tác hại bị người audit thổi phồng. Bài vẫn dạy kiểm lỗi lọc sót: sections[7] mục 2 'Chọn thêm một hoặc hai dòng AI không lọc ra, để kiểm có sót không'. aiLab buộc AI trả kèm số dòng gốc để đối chiếu từng dòng. openingOptions[1] ('AI đã đọc cả 300 dòng nên chắc không sót dòng nào') là phương án sai. Vì vậy người học không chỉ kiểm sai phía, và mức đúng là Medium chứ không phải High.",
+    "bang_chung": "sections[6].text: 'AI lọc chính xác theo những gì bảng ghi.'; sections[7].items[1]: 'Chọn thêm một hoặc hai dòng AI không lọc ra, để kiểm có sót không.'; sections[5].responses[2]: 'thêm cả mặt hàng có thể không có trong bảng'; correctOption=0, tức openingOptions[1] bị đánh sai."
+  },
+  {
+    "slug": "nhan-ra-dong-ton-kho-do-ai-nhap-sai-don-vi",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tự tính lại cho thấy câu 'mỗi cách đều làm số lệch cả chục lần' sai với chính ví dụ của bài. Cách 1 (thùng 24 đọc thành 24 thùng): 576 chai so với 720 chai, lệch 20%; kịch bản sections[8] của chính bài dùng đúng cặp số 576/720. Cách 2 (hộp 20, tồn 12 bị đảo thành 20 hộp, 12 cây mỗi hộp): tổng cây vẫn là 240, không lệch chút nào, còn số hộp lệch 67%. Nếu hiểu là 20 hộp × 20 cây = 400 thì cũng chỉ lệch 67%. Chỉ cách 3 (bỏ quên đơn vị, 30 thay vì 720) mới lệch 24 lần. Khẳng định sai này lặp ở whyItMatters và keyTakeaways[4]. Mức Medium thay vì High, vì phương pháp chính bài dạy là hỏi từng con số đếm cái gì, không dựa vào độ lớn sai lệch, và kịch bản cho người học thấy trực tiếp trường hợp lệch 20%.",
+    "bang_chung": "python3: 24*24=576, 30*24=720, 1-576/720=0.20; 20*12=240=12*20 (tổng cây không đổi), 20/12-1=0.667; 720/30=24.0. keyTakeaways[4]: 'Sai đơn vị làm lệch hàng chục lần, không phải vài phần trăm.'"
+  }
+]

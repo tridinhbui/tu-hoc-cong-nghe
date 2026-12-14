@@ -1,0 +1,108 @@
+{
+  "slug": "tong-hop-ba-tai-lieu-thanh-mot-ban-tom-tat",
+  "id": 2290,
+  "unit": "L111-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].parts[2].options[0].feedback",
+      "quote": "câu 'không thấy' ngăn việc bịa con số",
+      "loai": "ky-thuat",
+      "vi_sao": "Yêu cầu ghi 'không thấy trong tài liệu' và trích nguyên văn chỉ giảm, không ngăn được việc mô hình bịa: nó vẫn có thể bịa cả con số lẫn câu 'trích'. Cùng khối, phản hồi ở parts[0] còn nói giới hạn nguồn thì câu trả lời 'không lấy thêm ý từ nơi khác'. Người học có thể coi một câu lệnh là bảo đảm và bỏ bước mở nguồn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'giảm khả năng bịa và cho bạn chỗ để kiểm - trích dẫn vẫn phải mở nguồn xác nhận'; tương tự cho phản hồi giới hạn nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "Làm phẳng chỗ lệch thành một câu hợp lý",
+      "loai": "su-pham",
+      "vi_sao": "Bài khẳng định công cụ làm phẳng mâu thuẫn và có thể bỏ ý, nhưng không giải thích vì sao: mô hình viết văn bản trôi chảy nên có xu hướng hoà giải hai con số, và trợ lý đọc tài liệu chỉ lấy vài đoạn khớp câu hỏi (bài 1 của chặng) nên một báo cáo có thể không được dùng tới. Thiếu cơ chế thì người học không biết khi nào rủi ro cao hơn. Thêm nữa khối này là feynman, nằm trong mục gập, nên thân bài nhìn thấy không có trực giác nào.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph ở sections[3] một câu cơ chế: công cụ lấy vài đoạn khớp câu hỏi, nên với câu hỏi tổng hợp cần yêu cầu ý từ từng tài liệu và kiểm tài liệu nào không được nhắc tới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].responses[1].text",
+      "quote": "Bám đúng ba file nhưng là đoạn văn liền",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên mà mọi phần trong requires đều tốt. Người học chọn đúng phạm vi và đúng khung ba mục nhưng chọn sai phần kiểm chứng sẽ nhận phản hồi này - một đoạn văn liền - trái với khung họ vừa chọn. Chọn đúng khung mà sai phạm vi thì rơi về phản hồi bịa số, cũng không phản ánh lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi cho tổ hợp ['scope','frame'] (có khung nhưng số không kèm trích) đặt trước phản hồi ['scope'].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì công cụ chỉ đọc được file có tên dài hơn mười ký tự",
+      "loai": "quiz",
+      "vi_sao": "Hai trong ba nhiễu của câu này (tên dài hơn mười ký tự, file tên ngắn bị tự động xoá) không phải sai lầm người học thật sự mắc, loại được ngay; câu còn lại thành câu hai phương án (AGENTS.md luật 3, 4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, ví dụ 'Để công cụ ưu tiên đọc file có tên rõ hơn trước' hoặc 'Vì tên file giúp công cụ hiểu nội dung nên không cần ghi nguồn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Câu cuối chúc sếp một tuần làm việc thật hiệu quả và thuận lợi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu lấp chỗ: không người học nào nghĩ lời chúc là phần cần đọc kỹ nhất. Cùng với tiêu đề và câu mở đầu, cả ba nhiễu đều là phần phụ hiển nhiên, câu chỉ còn kiểm việc nhận ra từ 'khác nhau'.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu gần đúng: 'Phần điểm chung, vì đó là kết luận sếp sẽ dùng' hoặc 'Các con số mà cả ba báo cáo ghi giống nhau'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bắt đầu: đặt tên và chọn khung",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn thủ tục; đọc riêng heading không ra dàn ý lập luận. Thân bài nhìn thấy (ngoài feynman bị gập) đi thẳng vào thao tác, chưa dựng câu hỏi vì sao bản tổng hợp mất nguồn.",
+      "nguon": null,
+      "de_xuat": "Tách thân bài thành 2-3 heading mệnh đề, ví dụ 'Đoạn văn mượt xoá dấu nguồn' → 'Chỗ lệch là nơi rủi ro nằm' → 'Câu cả ba đều phải kiểm ở cả ba'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Tổng hợp tốt = có nguồn từng ý + chỉ ra chỗ lệch.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại gần nguyên summary.keyIdea và feynman.oneLiner; whyItMatters và explanation cũng nói cùng ý. Closing không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm một góc mới, ví dụ: bản tổng hợp không nguồn chuyển việc kiểm từ bạn sang người nhận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "practicePrompt.options[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại (95 + 95 + 88) / 3 = 92,67 ≈ 92,7%; bài không có khối mã nào để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Tên file thường xuất hiện trong phần nguồn - cần tra công cụ đọc tài liệu hiện hành (11/2026) có hiển thị tên file ở trích dẫn không."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống ba báo cáo với tỷ lệ 95% và 88% được kéo xuyên suốt aiLab, scenario và câu luyện tập, cho thấy rõ vì sao điểm lệch là chỗ phải hỏi lại người viết.",
+  "giong_van": "Câu ngắn, tự nhiên, thuật ngữ đơn giản; nhưng chỉ một heading dạng nhãn và cùng một ý 'có nguồn từng ý' lặp ở năm trường."
+}

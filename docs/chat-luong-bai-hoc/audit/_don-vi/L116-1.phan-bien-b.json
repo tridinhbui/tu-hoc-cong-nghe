@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "ban-chep-loi-tu-ai-doc-lai-va-danh-dau-nghi-ngo",
+    "where": "sections[6].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phan cot loi dung: task noi thang 'Ban ghi am goc khong co cau nao ve khuyen mai hay hoan tien', va chi segments[3] chua hai tu do (cung la segment duy nhat co 'error'). Nguoi hoc qua bai chi bang do tu khoa, khong can ky nang nao cua bai (gach chan so/ten/ngay roi nghe lai). Ve nua 'phat nguoi lam dung': SpotErrorLab dung la chi cho qua khi falseFlags <= 1, nen nguoi bam ca segments 0,1,2 (Minh Phat, 40 thung, ngay 15, 9 gio) se bi cham truot; nhung spotHint cua UI noi 'Bam vao doan ban nghi la bia hoac sai', tuc la hoi cho sai/bia chu khong phai cho rui ro, nen nua nay bi thoi phong mot phan. Cung khong dung rang day la khoi thuc hanh duy nhat: sections[7] la scenario, cung la khoi practice. Vi day la khoi hinh thanh (khong vao diem quiz), loi co that nhung muc High la cao; Medium hop hon.",
+    "bang_chung": "lib/lessons-data/ban-chep-loi-tu-ai-doc-lai-va-danh-dau-nghi-ngo.json sections[6]: chi segments[3].text chua 'khuyen mai 10%' va 'hoan tien', va chi no co truong error. components/lesson-blocks/AiLabBlock.tsx: 'const ok = caught === errorIdx.length && falseFlags <= 1;'. Bam {0,1,2,3} -> caught=1, falseFlags=3 -> ok=false. Bam {3} -> ok=true. sections[5] flow buoc 2: 'Moi so, ten rieng, ngay gio, ma hang...'. lib/i18n/dictionaries/sections/lesson-block-practice.ts:23 spotHint: 'Bam vao doan ban nghi la bia hoac sai.' sections[7].type = 'scenario'."
+  }
+]

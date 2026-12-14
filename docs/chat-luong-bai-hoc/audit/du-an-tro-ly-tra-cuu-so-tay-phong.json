@@ -1,0 +1,105 @@
+{
+ "slug": "du-an-tro-ly-tra-cuu-so-tay-phong",
+ "id": 2369,
+ "unit": "L118-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[6].nodes.good.text",
+   "quote": "Cả năm câu đều đạt. Bạn gửi đường dẫn kèm một dòng",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài coi năm câu thử, mỗi câu hỏi một lần, là đủ để chia sẻ cho cả phòng, không nói giới hạn: trợ lý trả lời không nhất quán giữa các lần hỏi (chính bài 2367 mở đầu bằng \"Trợ lý báo giá khác nhau tuỳ lần hỏi\") và năm câu do mình chọn dễ thiên về câu dễ. Bài ngay sau (2370) mở bằng lập luận rằng thử vài câu thì câu nào cũng qua và cần mười câu chọn có chủ ý.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu giới hạn: năm câu là ngưỡng tối thiểu cho bản đầu, hỏi lại câu quan trọng hai lần, và tiếp tục chấm câu hỏi thật sau khi chia sẻ; nối sang bài sau bằng nội dung đó.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[2]",
+   "quote": "Ít nhất một hai câu, để xem trợ lý có nói không biết hay không",
+   "loai": "quiz",
+   "vi_sao": "Đáp án \"ít nhất một hai câu\" về logic bao luôn con số ba của nhiễu \"làm tròn lên thành ba\" (và cả năm câu); lời giải chỉ bác \"cả năm\" nên ba câu không có lý do để sai. Nhiễu đó còn là phép đùa số học (\"hai câu rưỡi\") chứ không phải sai lầm thật.",
+   "nguon": null,
+   "de_xuat": "Đổi đáp án thành \"Một đến hai câu, phần còn lại là câu tài liệu có đáp án\", và thay nhiễu cuối bằng sai lầm thật như \"Một câu là đủ, vì trợ lý đã nói không biết một lần thì sẽ luôn nói\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[2]",
+   "quote": "Trợ lý luôn đúng nên không cần kiểm tra lại với tài liệu gốc nữa",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu dạng \"luôn đúng\" (AGENTS.md luật 4 nêu đích danh), cùng với quiz[4].options[0] \"Trợ lý biết mọi thứ của công ty\": hai phương án bị loại ngay, câu chỉ còn hai lựa chọn.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Danh sách mọi câu trợ lý từng trả lời đúng khi thử\" hoặc \"Cách viết câu hỏi thật dài để trợ lý hiểu\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].nodes.s2.choices[1].label",
+   "quote": "Thêm câu dặn 'nếu không có thì nói không thấy' rồi hỏi lại cả năm câu",
+   "loai": "su-pham",
+   "vi_sao": "Scenario mở đầu \"Bạn đã gom ba tài liệu và viết lời dặn\" theo bài trước, tức lời dặn ba phần đã có phần \"nói không biết\"; cách sửa đúng lại là thêm đúng phần đó. Người học đã làm theo bài 9 sẽ không hiểu vì sao trợ lý vẫn bịa và phải sửa gì khác. realWorldExample cũng chỉ nói \"thêm một câu dặn\" mà không nói câu nào.",
+   "nguon": null,
+   "de_xuat": "Đổi lỗi trong scenario thành lỗi còn lại sau lời dặn ba phần (ví dụ trợ lý suy ra phụ cấp nước ngoài từ phụ cấp trong nước) và cách sửa là câu dặn cụ thể cho trường hợp đó.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].responses",
+   "quote": "Tạm ứng công tác cần phiếu đề nghị và thường nộp trước chuyến đi.",
+   "loai": "su-pham",
+   "vi_sao": "AiLabBlock lấy response đầu tiên mà mọi requires đều \"good\". Chọn đúng \"role\" và \"format\" nhưng sai \"gap\" sẽ ra response [role] có chú thích \"(Không nêu nguồn...)\", trái với khuôn dạng có dòng Nguồn người học vừa chọn đúng.",
+   "nguon": null,
+   "de_xuat": "Thêm response cho [role, format] (có dòng Nguồn nhưng bịa phụ cấp nước ngoài) đặt trước response [role].",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].lines[1]",
+   "quote": "Phần tiếp theo: dạy trợ lý giọng và khuôn dạng của phòng.",
+   "loai": "su-pham",
+   "vi_sao": "Bài ngay sau trong chặng (id 2370, bo-cau-hoi-thu-truoc-khi-giao-cho-dong-nghiep) là \"Bộ mười câu hỏi thử trước khi cho ai dùng\", không phải giọng và khuôn dạng; câu nối sai và bỏ lỡ chỗ nối nội dung tự nhiên (năm câu → mười câu).",
+   "nguon": null,
+   "de_xuat": "Viết lại thành câu nối nội dung: \"Năm câu là bản thử đầu; bài sau dựng bộ mười câu chọn có chủ ý để tìm chỗ trợ lý hỏng.\"",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].items[1]",
+   "quote": "Năm câu hỏi: lấy từ tin nhắn đồng nghiệp đã hỏi; ít nhất một câu không có trong tài liệu.",
+   "loai": "bien-tap",
+   "vi_sao": "Paragraph trước đã nêu bốn bước, list nhắc lại, và cùng nội dung lặp ở diagram, flow, keyTakeaways, summary.formula; bài dự án nhưng không có bảng chấm mẫu điền sẵn để người học thấy một dòng chấm trông thế nào.",
+   "nguon": null,
+   "de_xuat": "Thay list bằng một conceptTable mẫu năm dòng (câu hỏi, có trong tài liệu?, trợ lý trả lời, có nêu mục, đạt) với một dòng bịa được đánh dấu.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "bo-cau-hoi-thu-truoc-khi-giao-cho-dong-nghiep",
+   "noi_dung": "Bài này kết luận năm câu thử đạt là đủ để gửi đường dẫn cho cả phòng; bài 2370 ngay sau nói thử vài câu thì câu nào cũng qua và cần mười câu chọn có chủ ý trước khi cho ai dùng."
+  }
+ ],
+ "diem_manh": "Gom các bài trước thành một dự án làm được trong một buổi, với phép thử có cả câu trong và ngoài tài liệu và bước ghi hướng dẫn khi chia sẻ.",
+ "giong_van": "Giọng thực tế, câu ngắn; bố cục chủ yếu là liệt kê bước lặp lại ở nhiều trường, một heading duy nhất."
+}

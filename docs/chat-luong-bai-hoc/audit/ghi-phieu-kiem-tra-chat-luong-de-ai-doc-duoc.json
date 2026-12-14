@@ -1,0 +1,97 @@
+{
+  "slug": "ghi-phieu-kiem-tra-chat-luong-de-ai-doc-duoc",
+  "id": 2168,
+  "unit": "L098-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 3, "T6": 3},
+  "total": 75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].responses[2].text",
+      "quote": "(Vì không có tiêu chuẩn, AI khen chung chung và bỏ qua các dòng lệch mẫu.)",
+      "loai": "ky-thuat",
+      "vi_sao": "AiLabBlock.tsx dòng 82 chọn phản hồi đầu tiên có mọi 'requires' đều tốt, còn lại rơi về phản hồi cuối. Người chọn đúng 'rule' và 'out' nhưng sai 'data' (dán cả tên khách) nhận phản hồi nói 'không có tiêu chuẩn' — sai với lựa chọn của họ, và lỗi dữ liệu khách không được phản hồi.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi requires ['rule','out'] nói kết quả liệt kê đúng nhưng đã gửi tên khách và mã đơn ra ngoài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Chọn ba mức, ví dụ Đạt / Không đạt / Cần xem lại, và một danh sách loại lỗi ngắn.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói phải có bộ giá trị cố định nhưng không chỉ cách ép nó (ô chọn danh sách / data validation trong bảng tính, biểu mẫu) — người học đặt quy ước rồi vẫn nhận 'ổn', 'tạm' như practicePrompt mô tả.",
+      "nguon": null,
+      "de_xuat": "Làm giàu detail: dùng ô danh sách thả xuống (data validation) trong bảng tính hoặc biểu mẫu để không gõ tự do được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: cùng một mức chất lượng, năm cách viết",
+      "loai": "bien-tap",
+      "vi_sao": "Heading nói năm cách viết nhưng paragraph ngay sau liệt kê bốn ('ổn', 'tạm', 'xước nhẹ', dấu) và kết luận 'bốn giá trị khác nhau'. Bài cũng chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Sửa heading thành 'bốn cách viết' hoặc thêm cách thứ năm vào paragraph.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "người thứ tư tích dấu chấm",
+      "loai": "bien-tap",
+      "vi_sao": "'Tích dấu chấm' không tự nhiên; realWorldExample dùng 'dấu tích'.",
+      "nguon": null,
+      "de_xuat": "'người thứ tư chỉ đánh dấu tích'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Phiếu ghi 'OK', 'ổn', 'tạm', 'đạt' cho cùng một mức chất lượng.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi và câu mở đầu khẳng định 'tạm' cùng mức với 'OK', trong khi scenario (bad_convert, good) và aiLab dạy rằng 'tạm' có thể là Cần xem lại và chỉ người ghi mới biết. Hai thông điệp ngược nhau nhẹ.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'tạm' khỏi câu hỏi hoặc viết 'cho cái mà người ghi coi là cùng một mức'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Dán vào ô chat là gửi dữ liệu ra ngoài, nên chỉ đưa phần cần dùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với công cụ AI công cộng; với AI do công ty tự triển khai hoặc gói doanh nghiệp, dữ liệu có thể không ra khỏi hệ thống. Nguyên tắc tối thiểu dữ liệu vẫn đúng, nhưng lý do được phát biểu tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "'Với công cụ AI bên ngoài, dán vào ô chat là gửi dữ liệu ra ngoài'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Chỉ chữ 'OK' được máy tính nhận, các chữ khác bị bỏ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, gần vô nghĩa với người đã đọc đoạn 'máy đếm coi đó là bốn giá trị khác nhau'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Chỉ cần đổi hết về chữ thường là đếm gộp được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[4] aiLab.responses", "ket_qua": "chi-doc", "ghi_chu": "Không có mã; đọc logic chọn phản hồi ở components/lesson-blocks/AiLabBlock.tsx:82 và duyệt 8 tổ hợp lựa chọn: 2 tổ hợp (rule+out tốt, data xấu; rule tốt, data và out xấu) nhận phản hồi 'không có tiêu chuẩn' không khớp."}
+  ],
+  "cau_can_tra_nguon": [
+    "Dán vào ô chat là gửi dữ liệu ra ngoài — phụ thuộc công cụ và gói (công cộng, doanh nghiệp, tự triển khai); cần xác định phạm vi."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Dạy đúng nguyên tắc AI chỉ liệt kê dòng lệch chứ không tự sửa, và nối nó với lý do hồ sơ (sửa có dấu vết, khiếu nại) qua scenario có hậu quả cụ thể.",
+  "giong_van": "Tự nhiên, ví dụ phiếu bầu dễ hình dung; vài chỗ câu chữ lệch ('năm cách viết' rồi đếm bốn, 'tích dấu chấm')."
+}

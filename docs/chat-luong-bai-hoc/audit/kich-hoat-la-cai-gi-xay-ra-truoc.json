@@ -1,0 +1,114 @@
+{
+  "slug": "kich-hoat-la-cai-gi-xay-ra-truoc",
+  "id": 2422,
+  "unit": "L124-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.both.choices[0].label",
+      "quote": "Thêm cột 'đã nhắc' và chỉ nhắc khi cột này còn trống",
+      "loai": "ky-thuat",
+      "vi_sao": "Nút 'both' nói khách nhận hai email nhắc 'vì biểu mẫu bị gửi lại hai lần', tức có hai dòng lịch hẹn. Cột 'đã nhắc' là theo từng dòng, nên lúc luồng nhắc 5 giờ chiều chạy, cả hai dòng đều còn trống và khách vẫn nhận hai email. Cách sửa được dạy là 'good' nhưng không chặn được đúng nguyên nhân mà kịch bản nêu; phải khử trùng theo khách + giờ hẹn. Cột đánh dấu chỉ chặn việc cùng một dòng bị xử lý lại.",
+      "nguon": null,
+      "de_xuat": "Đổi nguyên nhân thành 'luồng chạy lại sau một lỗi' (khi đó cột 'đã nhắc' đúng), hoặc đổi cách sửa thành 'bỏ dòng trùng khách và giờ hẹn trước khi nhắc'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.text",
+      "quote": "Chạy ngay khi sự việc về",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài trình bày kích hoạt theo sự kiện là chạy ngay (comparison, feynman, keyTakeaways[1] 'phản hồi ngay khi sự việc về'). Trong nhiều công cụ không cần code, kích hoạt 'khi có thư mới/dòng mới' thực chất là hỏi định kỳ (polling) với độ trễ vài phút tới mười mấy phút tuỳ gói; chỉ một phần là webhook tức thời. Bài không báo trước sự đơn giản hoá này, và quiz[2] dạy sự kiện như đối lập với 'chạy mỗi 5 phút'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'Nhiều công cụ kiểm sự kiện vài phút một lần, nên ngay có nghĩa là trong vài phút; lượt kiểm rỗng không tính là lần chạy.'",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].segments[4].text",
+      "quote": "Luồng xử lý đơn thứ 5 000 theo đúng quy tắc như đơn thứ nhất vì luồng không bị mệt.",
+      "loai": "quiz",
+      "vi_sao": "Bài spotError yêu cầu tìm câu 'sai hoặc hứa quá', và câu này không được đánh dấu lỗi. Người hiểu công cụ có thể bảo vệ việc đánh dấu nó: gói miễn phí/giá rẻ của các nền tảng tự động hoá giới hạn số lượt chạy mỗi tháng, nên đơn thứ 5 000 có thể không được xử lý. Câu đúng về tính nhất quán nhưng là một lời hứa quá trong bối cảnh 'hứa quá'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu trung tính không gây tranh cãi, vd. 'Luồng áp cùng một điều kiện cho mọi đơn, nên điều kiện sai thì sai đều cho mọi đơn.'",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Dùng kích hoạt 'khi có thư mới' vì chạy đúng lúc cần và ít lần chạy thừa",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dài hơn hẳn ba nhiễu (72 ký tự so với 47–50) và là phương án duy nhất có lý do cụ thể; ba nhiễu là cực đoan ('chắc chắn hơn mọi cách khác', 'mỗi giây', 'một ngày một lần'). Khái niệm quét định kỳ thay cho sự kiện chỉ thoáng qua trong feynman (bị gập), thân bài người học thấy không dạy.",
+      "nguon": null,
+      "de_xuat": "Rút đáp án còn lý do chính và viết một nhiễu là sai lầm thật, vd. 'Giữ 5 phút vì kích hoạt sự kiện tốn nhiều lượt chạy hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai loại kích hoạt và khi nào dùng loại nào",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài một heading dạng nhãn; flow, comparison, aiLab, scenario nối nhau không có đoạn dẫn. Trực giác chuông cửa/đồng hồ báo thức nằm trong feynman (bị gập). Cơ chế 'chạy hai lần' và 'điều kiện đi kèm' chỉ được nêu, không giải thích vì sao công cụ chạy lại. Không có callout 'Sai lầm thường gặp' trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Tách thành vài heading mệnh đề (vd. 'Theo giờ thì mọi thứ về trước phải đợi', 'Một sự việc có thể làm luồng chạy hai lần') và thêm một paragraph giải thích vì sao chạy lại xảy ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "khách đặt lúc nửa đêm phải đợi tám tiếng",
+      "loai": "bien-tap",
+      "vi_sao": "Tình huống đơn nửa đêm chờ tới 8 giờ sáng lặp ở subtitle, lead, openingQuestion, explanation, realWorldExample, flow, aiLab, quiz[1], callout và summary.commonMistake mà không thêm góc nhìn; bài ít ví dụ khác cho kích hoạt theo giờ ngoài báo cáo ngày.",
+      "nguon": null,
+      "de_xuat": "Giữ tình huống ở lead và opening; ở realWorldExample hoặc callout dùng một ví dụ khác (vd. đồng bộ bảng mỗi giờ) để cho thấy khi nào theo giờ là lựa chọn đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Xác nhận gửi hai lần, một lần mỗi giờ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu tối nghĩa và không phải sai lầm thật; cùng với 'Đơn của khách tự động bị huỷ' khiến câu thành chọn giữa hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Khách nhận xác nhận lúc 0 giờ 15 vì đơn về trước giờ chạy'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi. Đã đọc kỹ scenario (mọi nhánh tới ending) và aiLab spotError (2 segment có error, khớp task '2 câu')."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Chạy ngay khi sự việc về — các nền tảng tự động hoá không cần code phổ biến (Zapier, Make, Power Automate) ở 2026-11 kích hoạt 'khi có thư mới/dòng mới' bằng webhook tức thời hay bằng hỏi định kỳ, và chu kỳ hỏi theo gói là bao lâu?",
+    "Luồng xử lý đơn thứ 5 000 theo đúng quy tắc như đơn thứ nhất vì luồng không bị mệt. — hạn mức số lượt chạy mỗi tháng của gói miễn phí/gói thấp ở 2026-11 là bao nhiêu?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "email-hoa-don-tu-luu-vao-thu-muc",
+      "noi_dung": "Bài này dạy kích hoạt chỉ là điều xảy ra, điều kiện là bước riêng; bài kia ở quiz[0] gọi 'email từ nhà cung cấp quen kèm PDF' là kích hoạt."
+    }
+  ],
+  "diem_manh": "Phân biệt kích hoạt theo sự kiện và theo giờ bằng một câu hỏi dùng được ngay ('muộn tám tiếng có sao không') và có nhắc rủi ro chạy hai lần.",
+  "giong_van": "Câu ngắn, tự nhiên, thuật ngữ trigger giữ nguyên; nhưng một heading dạng nhãn, tình huống đơn nửa đêm lặp gần mười lần, và kịch bản dạy một cách khử trùng không chặn được nguyên nhân nó nêu."
+}

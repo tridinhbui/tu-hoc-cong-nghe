@@ -1,0 +1,95 @@
+{
+  "slug": "hoi-de-tim-ra-viec-can-biet-that",
+  "id": 2300,
+  "unit": "L112-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Câu đầu có ngân sách, số người dùng và kết quả mong muốn là một danh sách máy.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án đúng là \"câu đầu\", nhưng trong tệp dựng đáp án đúng nằm ở options[1] (sau balanceLessonQuizzes); người học thấy phương án đầu là câu về tương lai, nên lời giải chỉ nhầm phương án.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Câu về máy dưới 15 triệu cho văn phòng 20 người có ngân sách, số người dùng...\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đoán sai thì mất cả buổi chiều.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ khẳng định \"câu mơ hồ chỉ nhận được câu trả lời mơ hồ\" mà không giải thích vì sao: công cụ thiếu bối cảnh thì lấp bằng câu trả lời trung bình, chung chung nhất. Cơ chế này chỉ lộ ra một nửa trong feedback của aiLab. Cả bài chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau heading giải thích vì sao thiếu mục đích/ràng buộc thì mô hình trả lời bằng tổng quan, và một heading thứ hai dẫn sang bước tách câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Chép nguyên lời nhờ, chưa diễn giải.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại gần nguyên văn bốn bước của flow ở sections[4] (và diagram), rồi đứng sát closing: hai khối liệt kê liền nhau không có đoạn nối, nội dung không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói hệ quả (khi nào ba câu là đủ, khi nào cần hỏi lại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Hỏi lại 'để làm gì, ai dùng, cần khi nào' trước khi gõ vào công cụ.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ ba \"để làm gì, ai dùng, cần khi nào\" xuất hiện ở diagram, flow, callout, list, keyTakeaways và application gần như cùng một câu; lặp ý giữa các trường.",
+      "nguon": null,
+      "de_xuat": "Giữ ở flow và callout, các trường sau thêm góc nhìn khác (ví dụ cách viết giả định để xác nhận).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Câu hỏi không có chữ 'xin hãy' nên AI sẽ bỏ qua yêu cầu",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, gần như vô lý; người học loại ngay. Tương tự quiz[3].options[1] \"Ba câu dài bằng nhau thì công cụ trả lời đều tay\" và quiz[2].options[0] \"AI sẽ từ chối trả lời\". Không phải sai lầm người học thật sự mắc (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Câu hỏi chưa nêu tên sản phẩm cụ thể nào\" hoặc \"Câu hỏi hỏi nhiều ý cùng lúc nhưng mỗi ý đều rõ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Bảng gợi ý cho văn phòng 20 người, dưới 15 triệu:\n1. Máy pha tự động nhỏ",
+      "loai": "bien-tap",
+      "vi_sao": "Phần đã chọn yêu cầu \"Trả lời bằng bảng ba loại máy\" nhưng câu trả lời mẫu là danh sách đánh số, không phải bảng; hai trong ba loại còn không hợp 20 người, làm yếu ví dụ \"câu trả lời dùng được\".",
+      "nguon": null,
+      "de_xuat": "Đổi thành bảng thật, hoặc sửa phần yêu cầu thành \"danh sách ba loại máy\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh hỏi đường trong feynman và tình huống sếp nhờ vả xuyên suốt aiLab, scenario, quiz làm kỹ năng rất cụ thể với người đi làm.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng nói chuyện với đồng nghiệp; nhưng mạch chỉ có một heading và cùng một bộ ba câu hỏi bị nhắc lại ở năm sáu chỗ."
+}

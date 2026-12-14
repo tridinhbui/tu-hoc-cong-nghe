@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "bon-tinh-huong-xac-minh-va-cach-xu-ly",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 2},
+    "total": 61.25,
+    "critical": false,
+    "ly_do_chinh": "Không có lỗi sai nội dung, scenario lệch một ngày tốt, nhưng thân bài không có paragraph nào: bốn tình huống chỉ được nêu trong list, cơ chế không nhất quán chỉ được khẳng định; quiz[4] tự nhận ba nhiễu 'đều hữu ích' với câu hỏi không giới hạn (nhiễu cũng đúng), practicePrompt[1] gần trùng nhánh good của scenario. Lặp ý nặng: whyItMatters trùng nguyên văn lead, câu 'tiền lệ... biến mất khi họ đổi việc' xuất hiện ở realWorldExample, quiz[3] và closing; 'AI QUYẾT' dễ đọc thành 'AI quyết'."
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "hinh-nguoi-that-khuon-mat-va-su-dong-y",
+    "where": "summary.keyIdea",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc cả ba bài. Bài 2336 không chỉ nói chung chung 'không tạo giả' (có thể hiểu là giả mạo lừa dối): sections[3] xếp rõ 'tạo ảnh hay giọng của người thật nói điều họ chưa nói' vào nhóm 'không xin phép cũng không làm', đối lập với nhóm 'xin phép là được'; sections[5] comparison đặt cột trái 'Làm được sau khi xin phép' cạnh cột phải 'Không làm' gồm 'Tạo giọng ... để họ nói việc chưa từng xảy ra'; closing[1] 'Không bao giờ tạo hình hay lời...'. Tức là sự đồng ý không mở được cửa. Bài 2355 (Chặng 47) khoá quiz[2] 'Khi chính người đó đồng ý cụ thể...' và flow 'Có đồng ý: ghi phạm vi... cho chủ giọng nghe trước khi phát' — cho phép tạo giọng tổng hợp đọc lời người đó chưa từng nói nếu có đồng ý. Bài 2337 quiz[4] khoá 'Xin phép đồng nghiệp đó và ghi rõ là giọng tổng hợp'. Hai luật khác nhau về cùng việc (tạo giọng người thật), vi phạm luật 5 AGENTS.md. Giảm từ High xuống Medium: không câu quiz/practicePrompt/opening nào của 2336 khoá đáp án mâu thuẫn (quiz[1] là trường hợp KHÔNG có đồng ý, khớp với cả hai bài), nên điểm người học không bị chấm sai; lỗi nằm ở thân bài và tóm tắt, sửa bằng câu chữ (thêm 'khi chưa được chính họ đồng ý' hoặc thu hẹp vào việc giả mạo hành vi/lời chưa được duyệt).",
+    "bang_chung": "2336 sections[3]: 'Có việc không xin phép cũng không làm: tạo ảnh hay giọng của người thật nói điều họ chưa nói'; sections[5].left.label 'Làm được sau khi xin phép' vs right.label 'Không làm, dù có ghi chú AI'. 2355 quiz[2] correct=1 'Khi chính người đó đồng ý cụ thể, biết thông báo sẽ dùng ở đâu'. 2337 quiz[4] correct=1 'Xin phép đồng nghiệp đó và ghi rõ là giọng tổng hợp'."
+  }
+]

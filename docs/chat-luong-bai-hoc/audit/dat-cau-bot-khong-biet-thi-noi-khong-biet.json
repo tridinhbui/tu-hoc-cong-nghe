@@ -1,0 +1,113 @@
+{
+  "slug": "dat-cau-bot-khong-biet-thi-noi-khong-biet",
+  "id": 2610,
+  "unit": "L143-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Nếu không được dặn, nó hiếm khi tự nhận là không biết",
+      "loai": "ky-thuat",
+      "vi_sao": "Tiền đề chính của bài (và của câu mở đầu) khẳng định tuyệt đối rằng bot chưa được dặn hiếm khi tự nhận không biết. Với các mô hình trợ lý hiện nay, khi tài liệu shop nằm trong ngữ cảnh, việc trả lời kiểu 'shop hiện chỉ có bánh kem và bánh mì, chưa thấy loại không đường' là khá phổ biến; bịa vẫn xảy ra nhưng không phải 'hiếm khi nhận'. Vì vậy openingOptions[1] 'Báo ngay rằng tài liệu của shop không có thông tin này' có thể cũng là hành vi hay gặp, và bài quá đơn giản hoá mà không báo trước.",
+      "nguon": null,
+      "de_xuat": "Hạ mức khẳng định: 'nó có thể trả lời trơn tru như thật, và bạn không đoán trước được lúc nào' - lý do cần câu dặn là để hành vi ổn định, không phải vì bot gần như luôn bịa. Sửa explanation và sections[3].text cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[0]",
+      "quote": "Nguồn: 'Chỉ dùng thông tin trong tài liệu dưới đây.' Nhờ vậy bot hiểu chỗ nào là ngoài ranh giới.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói giới hạn của câu dặn: câu dặn giảm chứ không loại bỏ bịa, và ranh giới nguồn chặt có thể làm bot từ chối cả câu có trong tài liệu (diễn đạt khác chữ trong tài liệu). Ý 'thử lại vẫn có thể bịa' chỉ có trong scenario, là khối thực hành thứ hai nên nằm trong mục gập 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph/callout trong thân bài: câu dặn không bảo đảm 100%, nên phải thử cả câu ngoài tài liệu lẫn câu có trong tài liệu để bắt cả bịa lẫn từ chối thừa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Câu hỏi về món bán chạy, xem bot có đúng giá không",
+      "loai": "quiz",
+      "vi_sao": "Kiến thức 'thử bằng câu mà đáp án đúng là không biết' chỉ được dạy trong scenario (mục gập) và keyTakeaways, không trong thân bài hiển thị. Thêm nữa, thử câu có trong tài liệu sau khi thêm câu dặn cũng là một kiểm tra có giá trị (bắt từ chối thừa) - chính nút 'good' của scenario làm đúng việc đó ('trả lời đúng ở 2 câu có trong tài liệu') - nên lời giải gạt nó đi hơi tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Dạy ý thử trong thân bài; giữ đáp án nhưng sửa explanation: câu có trong tài liệu kiểm tra câu dặn không làm hỏng việc thường, còn câu kiểm tra câu dặn có tác dụng là câu ngoài tài liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Đó là kết quả tốt: bot biết dừng đúng chỗ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 41 ký tự, ba nhiễu 66–75 ký tự: lệch xa dải ±20% (AGENTS.md luật 6), đáp án là phương án ngắn duy nhất. quiz[4] cũng có đáp án là phương án ngắn nhất (57 so với 61–70).",
+      "nguon": null,
+      "de_xuat": "Làm ngắn nhiễu dài nhất ở quiz[2] hoặc viết đáp án đủ một mệnh đề cùng dải độ dài; không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Nó chỉ trả lời chắc chắn khi khách hỏi bằng câu ngắn dưới 10 chữ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này và 'Nó cố tình nói dối khách để chốt đơn nhanh hơn cho chủ shop' không phải sai lầm người học thật sự mắc; người học loại ngay, câu bốn phương án thành hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu lầm thật, ví dụ 'Nó thiếu dữ liệu huấn luyện về shop nên tự lấy kiến thức chung để bù' hoặc 'Nó tra mạng và lấy nhầm thông tin quán khác'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Bot không tự biết mình không biết: phải dặn rõ.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý lặp ở callout sections[4], summary.keyIdea, closing[0] và whyItMatters mà không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn, ví dụ chi phí của một câu đoán sai so với một câu 'em chưa rõ', thay vì nhắc lại câu dặn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].nodes.s2.text",
+      "quote": "Bạn còn 2 câu thử.",
+      "loai": "bien-tap",
+      "vi_sao": "Nút 'good' nói bot đúng ở 3 câu ngoài tài liệu và 2 câu trong tài liệu (bộ 5 câu), không khớp với 'còn 2 câu thử'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Bạn còn vài câu thử' hoặc cho số câu khớp nhau.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] aiLab.responses",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise. Đã đối chiếu logic chọn phản hồi (AiLabBlock.tsx dòng 82, khớp phản hồi đầu tiên có requires đều good): mọi tổ hợp ra phản hồi hợp lý vì phản hồi cuối dùng 'hoặc'."
+    },
+    {
+      "where": "sections[12] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đồ thị s1→s2→good/bad_one, s1→bad_trust: không có ngõ cụt hay vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nếu không được dặn, nó hiếm khi tự nhận là không biết — các mô hình trợ lý phổ biến tháng 11/2026, khi có tài liệu shop trong ngữ cảnh mà không có câu dặn riêng, có thường tự nói 'không thấy thông tin' hay không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ shop bánh xuyên suốt và aiLab cho thấy rõ từng phần của câu dặn đổi câu trả lời của bot thế nào.",
+  "giong_van": "Câu ngắn, giọng gần gũi với chủ shop nhỏ; heading đầu là mệnh đề tốt nhưng hai heading cuối chỉ là nhãn 'Thử:', và vài ý lặp giữa các trường."
+}

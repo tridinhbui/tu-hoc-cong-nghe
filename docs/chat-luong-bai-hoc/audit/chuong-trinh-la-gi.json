@@ -1,0 +1,159 @@
+{
+  "slug": "chuong-trinh-la-gi",
+  "id": 1,
+  "unit": "L001-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[12].nodes.b.text",
+      "quote": "đơn 100 giảm 10% cho ra 90 thay vì 10 như bạn định tính tiền giảm",
+      "loai": "ky-thuat",
+      "vi_sao": "Nút mở đầu nói rõ \"Bạn viết script tính tiền sau giảm giá\"; với đơn 100 giảm 10% thì tiền sau giảm đúng là 90. Tình huống minh hoạ lỗi logic bằng một kết quả thực ra đúng với nhiệm vụ đã nêu, rồi nhánh tốt (nodes.g) kết luận phải sửa để in 10. Người học tính đúng sẽ thấy bài tự mâu thuẫn ngay ở ví dụ chính về lỗi logic. Bản EN (en:sections[12]) mang đúng mâu thuẫn này.",
+      "nguon": null,
+      "de_xuat": "Sửa nodes.s.text thành \"script tính số tiền được giảm cho mỗi đơn\" (khớp với nodes.d \"bảng tiền giảm\" và nodes.g), hoặc đổi ví dụ: định in 90 nhưng ra 10. Sửa cùng bản EN.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao cùng một mã nguồn chạy được trên nhiều hệ điều hành khác nhau?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ nói lệnh máy khác nhau giữa các dòng chip (sections[3], sections[10]); ý \"khâu dịch được làm riêng cho từng nền tảng\" và vai trò của hệ điều hành/thư viện hệ thống chỉ xuất hiện ở keyTakeaways và trong chính lời giải câu này. Câu hỏi về hệ điều hành trong khi thân bài nói về chip.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3].text (làm giàu trong khối): trình dịch được cài riêng cho từng loại máy và hệ điều hành, nên cùng một tệp văn bản chạy được ở nhiều nơi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].right.text",
+      "quote": "Không tạo tệp lệnh máy riêng: bạn chạy thẳng mã nguồn qua nó. Python và JavaScript, hai ngôn ngữ người mới hay gặp, đi theo hướng này.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình hai cực biên dịch/thông dịch là đơn giản hoá không được báo trước: CPython dịch mã nguồn ra bytecode (lưu cả tệp .pyc trong __pycache__ khi import) rồi máy ảo chạy bytecode; các engine JavaScript dịch JIT ra lệnh máy. Chính realWorldExample của bài nói trình duyệt \"dịch nó ra lệnh máy ngay tại chỗ\", trái với việc xếp JavaScript vào nhóm không tạo lệnh máy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cuối vào sections[4].right.text: thực tế Python dịch ra bytecode, trình duyệt dịch JavaScript ra lệnh máy trong lúc chạy; ranh giới hai loại mờ dần, điều còn đúng là thời điểm lỗi lộ ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "mã đó chạy bên trong một lớp do trình duyệt kiểm soát chứ không chạy thẳng trên bộ xử lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu ngay trước nói trình duyệt dịch JavaScript ra lệnh máy; mã JIT đó chạy trực tiếp trên bộ xử lý. Thứ cô lập trang web là sandbox và các kiểm tra của runtime, không phải việc mã \"không chạy trên bộ xử lý\". Hai câu liền nhau mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"mã đó chạy trong một môi trường cách ly (sandbox) do trình duyệt dựng, không được đụng tới bộ nhớ hay tệp của phần còn lại.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Cú pháp của một ngôn ngữ lập trình là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code và exercise nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1); ba trong năm câu (quiz[0], quiz[2], quiz[4]) hỏi định nghĩa. Một câu như \"xoá dấu ) ở dòng 3 thì dòng nào in ra?\" kiểm đúng cơ chế bài dạy.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[2] bằng câu đọc mã có rào ``` về việc Python soát cú pháp cả tệp trước khi chạy dòng đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Thiếu bức tranh đó thì mọi thông báo lỗi đều là bí ẩn, vì bạn không biết lỗi đến từ khâu nào trong chuỗi.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như trùng nguyên câu với sections[0].text (\"mọi thông báo lỗi về sau đều là bí ẩn, vì bạn không biết lỗi đến từ khâu nào\"); ý \"Git so sánh được từng dòng\" cũng lặp ở callout, quiz[4].explanation và keyTakeaways (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (ví dụ một thông báo lỗi thật và câu hỏi nó đến từ khâu nào), giữ whyItMatters như hiện tại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Một chương trình giống một công thức nấu ăn",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác của bài (công thức nấu ăn, máy làm đúng từng chữ) nằm trong khối feynman, vốn hiển thị trong mục gập \"Học sâu hơn\" ở cuối; phần lớn người học không thấy nó, nên bài mở thẳng vào lệnh máy.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh công thức nấu ăn vào sections[0].text hoặc sections[3].text.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "lệnh máy → tiến trình đang chạy",
+      "loai": "su-pham",
+      "vi_sao": "\"Tiến trình\" là khâu cuối của diagram, summary.formula và closing (\"bản đồ để bạn định vị mọi lỗi\"), nhưng thân bài không nói tiến trình là gì hay lỗi nào thuộc khâu đó.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3].text: chương trình đang chạy gọi là tiến trình, và lỗi lúc chạy xảy ra ở khâu này.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].caption",
+      "quote": "Bấm Chạy thử: Python bỏ qua chú thích và làm theo từng dòng còn lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Caption không nêu đầu ra (Xin chào! và 5) và mã không có chú thích # → (chuẩn mục 4.2), dù khối chạy được.",
+      "nguon": null,
+      "de_xuat": "Thêm \"# → Xin chào!\" và \"# → 5\" cạnh hai dòng print.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:duration",
+      "quote": "7 min",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN ghi 7 phút trong khi bản Việt 15 phút (totalMinutes 15); hai ngôn ngữ báo thời lượng khác nhau cho cùng nội dung.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ duration của bản EN với bản Việt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Python 3.13: in Xin chào! rồi 5. Xoá ) ở dòng 3 thì SyntaxError '(' was never closed, không dòng nào in - khớp caption."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "SyntaxError ở line 2, đúng gợi ý \"chỉ vào dòng 2\"; starter trượt."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng \"Chào thế giới\" = expectedOutput."
+    },
+    {
+      "where": "en:sections[6] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Hello! / 5."
+    },
+    {
+      "where": "en:sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Hello world = expectedOutput; starter SyntaxError line 2."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt biên dịch/thông dịch bằng thời điểm lỗi lộ ra, và caption mời người học tự xoá dấu ) để thấy Python soát cú pháp cả tệp trước khi chạy.",
+  "giong_van": "Heading là mệnh đề và câu ngắn, tự nhiên; điểm yếu là lặp ý giữa whyItMatters, lead và callout."
+}

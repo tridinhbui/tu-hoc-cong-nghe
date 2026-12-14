@@ -1,0 +1,115 @@
+{
+  "slug": "bang-excel-la-dieu-kien-de-luong-doc-duoc-dong",
+  "id": 2473,
+  "unit": "L129-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Dòng trống khiến nhiều cách đọc coi như bảng đã kết thúc, nên các dòng sau bị bỏ mà bạn không biết.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài bắt định dạng thành bảng trước, nhưng một dòng trống NẰM TRONG một bảng Excel đã định dạng không làm luồng dừng: hành động đọc dòng của bảng (vd. List rows present in a table của Power Automate) trả về cả dòng trống như một dòng có giá trị rỗng, và luồng xử lý tiếp các dòng sau. Chỗ dòng trống thật sự cắt dữ liệu là lúc TẠO bảng: Excel tự đoán vùng (Ctrl+T) và dừng ở dòng trống, nên nửa dưới nằm ngoài bảng. Cơ chế dạy sai khiến người học không biết hậu quả thật (thư/bản ghi rỗng) và không kiểm phạm vi bảng sau khi tạo. Phương án nhiễu 'Luồng đọc hết...' cũng đúng một nửa.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải và mục list: dòng trống làm Excel tự đoán vùng bảng sai lúc tạo (nửa dưới nằm ngoài bảng), còn nếu nằm trong bảng thì luồng đọc ra một dòng rỗng và xử lý nó như dữ liệu. Viết lại câu hỏi theo hai hậu quả đó.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Có dòng trống ở giữa, luồng dừng đọc ở đó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng khẳng định với quiz[1], nêu như sự thật trong thân bài; với bảng đã định dạng thì luồng không dừng ở dòng trống mà đọc nó thành dòng rỗng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: dòng trống làm Excel cắt vùng bảng khi tạo, hoặc thành một dòng rỗng mà luồng vẫn xử lý.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Nếu dữ liệu chỉ là một vùng ô bình thường, luồng không nhận ra ranh giới và báo không có dòng nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Triệu chứng chính của bài có lẽ không đúng với công cụ thật: ở trình kết nối Excel của Power Automate, vùng ô chưa thành bảng thì ô chọn bảng trống, không dựng được bước, hoặc khi chạy báo lỗi không tìm thấy bảng - không phải 'không có dòng nào'. Người học gặp đúng triệu chứng thật có thể không nhận ra bài này.",
+      "nguon": null,
+      "de_xuat": "Mô tả triệu chứng như công cụ hiển thị: không chọn được bảng nào, hoặc lỗi không tìm thấy bảng theo tên.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Chọn vùng và dùng chức năng định dạng thành bảng để Excel ghi nhận ranh giới.",
+      "loai": "su-pham",
+      "vi_sao": "Bước cốt lõi của bài không nói làm ở đâu (Home > Format as Table hoặc Ctrl+T), không nhắc ô 'My table has headers', và không nhắc kiểm lại vùng Excel tự đoán - đúng chỗ dòng trống gây lỗi.",
+      "nguon": null,
+      "de_xuat": "Ghi đường bấm cụ thể, ô 'bảng có tiêu đề', và việc soát lại địa chỉ vùng trước khi bấm OK.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm dấu hiệu bảng chưa sẵn sàng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và nó là nhãn liệt kê; trực giác duy nhất nằm trong khối feynman ở đầu, vốn bị gập vào 'Học sâu hơn'. Phần 'vì sao luồng cần ranh giới' (luồng đọc theo tên cột, theo phạm vi bảng) không có đoạn giải thích nào trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề và một paragraph giải thích luồng đọc bảng như thế nào (phạm vi bảng, dòng tiêu đề thành tên trường) trước list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[4]",
+      "quote": "Tên cột có khoảng trắng thừa hoặc khác chữ hoa thường so với luồng cần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khoảng trắng thừa đúng là làm lệch tên cột, nhưng truy cập thuộc tính trong biểu thức Power Automate/Logic Apps (item()?['Ten cot']) theo tôi nhớ là không phân biệt hoa thường; khẳng định về chữ hoa thường cần tra.",
+      "nguon": null,
+      "de_xuat": "Tra tài liệu; nếu không phân biệt thì bỏ vế chữ hoa thường, giữ vế khoảng trắng.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Luồng không gặp vấn đề gì vì ô gộp nhìn vẫn rất đẹp mắt và gọn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu gần như vô nghĩa (luật 4): không người học nào nghĩ vẻ đẹp làm luồng đọc được; câu hỏi thực chất còn ba phương án. Tương tự quiz[0].options[0] 'màu sắc dễ nhìn hơn' và options[2] 'tự động sửa lỗi chính tả'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Luồng lấy tên ô gộp cho cột đầu và đặt tên Column2 cho cột sau, nên chỉ cần đổi tên trong luồng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Mỗi cột một tiêu đề riêng, không gộp ô ở dòng tiêu đề.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bộ ba 'tiêu đề riêng, không gộp ô, không dòng trống' lặp gần nguyên văn ở whyItMatters, list, callout, summary.commonMistake, summary.action, keyTakeaways và closing; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyTakeaways để thêm hệ quả (vd. thiết kế bảng cho máy, trình bày cho người ở trang tính khác) thay vì nhắc lại danh sách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Dòng trống khiến nhiều cách đọc coi như bảng đã kết thúc, nên các dòng sau bị bỏ mà bạn không biết. — List rows present in a table (Power Automate, Excel Online Business) có trả về dòng trống nằm trong bảng đã định dạng không?",
+    "Nếu dữ liệu chỉ là một vùng ô bình thường, luồng không nhận ra ranh giới và báo không có dòng nào. — Trình kết nối Excel báo gì khi vùng ô chưa phải bảng?",
+    "Tên cột có khoảng trắng thừa hoặc khác chữ hoa thường so với luồng cần. — Truy cập thuộc tính trong biểu thức Power Automate có phân biệt hoa thường không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập spotError và scenario bám đúng các lỗi cấu trúc bảng mà người làm văn phòng gặp thật, kể cả bẫy khoảng trắng cuối tên cột.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài chủ yếu là liệt kê quy tắc dưới một heading nhãn, ít đoạn giải thích vì sao."
+}

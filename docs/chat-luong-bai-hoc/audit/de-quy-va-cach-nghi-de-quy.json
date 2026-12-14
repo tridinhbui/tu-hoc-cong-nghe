@@ -1,0 +1,148 @@
+{
+  "slug": "de-quy-va-cach-nghi-de-quy",
+  "id": 256,
+  "unit": "L020-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Chia danh sách thành nhiều phần nhỏ rồi gọi hàm đệ quy trên từng phần",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này cũng là một cách sửa đúng. Đã chạy với 1.000.000 phần tử: đệ quy tuyến tính ném RangeError, còn chia đôi đệ quy (độ sâu ~20) và chia thành khúc 1.000 phần tử rồi đệ quy trên từng khúc đều trả đúng 1000000. Chính thân bài (sections[9]) dạy rằng chia để trị cho độ sâu logarit. Lời giải không bác bỏ phương án này, và còn tự nhận phương án đệ quy đuôi là \"lời giải hợp lý\".",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật không sửa được tràn ngăn xếp (ví dụ \"bọc lời gọi đệ quy trong try/catch rồi gọi lại\"), hoặc đổi câu hỏi thành \"cách sửa đơn giản và an toàn nhất\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "vì lúc đó độ sâu là logarit",
+      "loai": "ky-thuat",
+      "vi_sao": "Cây không nhất thiết cân bằng: cây thư mục, DOM, cây tìm kiếm nhị phân lệch hay sắp xếp nhanh trường hợp xấu có độ sâu tuyến tính. Chính tình huống sections[14] lại nói tới \"thư mục lồng sâu cả chục nghìn tầng\". Khẳng định chung này có thể khiến người học yên tâm đệ quy trên một cây lệch.",
+      "nguon": null,
+      "de_xuat": "Viết \"độ sâu thường là logarit khi cây cân bằng hoặc khi chia đôi; cây lệch thì vẫn có thể sâu bằng số phần tử\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].code",
+      "quote": "return ds[0] + tong(ds.slice(1));       // phần còn lại nhỏ hơn đúng một phần tử",
+      "loai": "ma",
+      "vi_sao": "Ví dụ mẫu đầu tiên lại chính là thứ bài khuyên tránh: đệ quy trên danh sách phẳng (độ sâu bằng số phần tử - đúng tình huống practicePrompt). Thêm vào đó slice(1) chép mảng ở mỗi tầng nên tổng chi phí O(n²). Caption không nói hai điều này và cũng không nêu đầu ra (14 và 2).",
+      "nguon": null,
+      "de_xuat": "Caption: \"In 14 rồi 2. tong chỉ để thấy ba phần; với dữ liệu phẳng dài, dùng vòng lặp - ví dụ demTep mới là chỗ đệ quy đáng dùng.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].code",
+      "quote": "const demTep = (n) => (n.con.length === 0 ? 1 : n.con.reduce((s, c) => s + demTep(c), 0));",
+      "loai": "ma",
+      "vi_sao": "Điều kiện dừng coi mọi nút không có con là một tệp, nên thư mục rỗng cũng được đếm là tệp. Đã chạy: cây src gồm a.js và thư mục rỗng \"rong\" cho 2. Đây đúng là loại lỗi điều kiện dừng mà bài đang dạy cách nghĩ.",
+      "nguon": null,
+      "de_xuat": "Phân biệt tệp với thư mục (ví dụ trường laTep) hoặc ghi rõ trong caption giả định nút lá là tệp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].solution",
+      "quote": "if (Array.isArray(x)) kq.push(...phang(x));",
+      "loai": "ma",
+      "vi_sao": "Bài tập qua được mà không viết đệ quy: thay thân hàm bằng return ds.flat(Infinity) cho đúng cả ba dòng (đã chạy). Đầu ra không phân biệt được người hiểu đệ quy với người biết một hàm có sẵn.",
+      "nguon": null,
+      "de_xuat": "Thêm ràng buộc trong task (\"không dùng flat\") và một ca mà flat không làm hộ được, ví dụ đếm độ sâu lồng tối đa cùng lúc với làm phẳng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].steps[1].detail",
+      "quote": "Ngăn xếp lúc này đang giữ ba khung.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ở bước \"Tầng hai: giai thừa(2)\" ngăn xếp mới có hai khung (giai thừa(3), giai thừa(2)); khung thứ ba chỉ có khi giai thừa(1) được gọi - bước sau chính là \"lúc ngăn xếp đầy nhất\". Lệch một khung làm mờ đúng cơ chế flow muốn cho thấy.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Ngăn xếp lúc này giữ hai khung; gọi giai thừa(1) sẽ là khung thứ ba.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Tính Fibonacci thứ bốn mươi bằng cách này mất vài giây; thứ năm mươi thì mất vài phút.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phụ thuộc ngôn ngữ mà bài không nói: đo bằng Node, fib(40) mất ~0,6 giây (nhân ~123 lần cho fib(50) ≈ hơn một phút). Trong Python thì cỡ chục giây và cả giờ. Con số không sai hẳn nhưng nên gắn với ngôn ngữ.",
+      "nguon": null,
+      "de_xuat": "Viết \"Trong JavaScript, fib(40) mất gần một giây, fib(50) khoảng hơn trăm lần lâu hơn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Đệ quy là chỗ nhiều người học lập trình bị mắc lâu nhất, và gần như luôn vì họ cố lần theo từng tầng gọi trong đầu.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý gần nguyên câu giữa whyItMatters, lead (\"đây là chỗ nhiều người học bị mắc lâu nhất\"), explanation và callout sections[3] (\"bất khả thi ngay khi độ sâu vượt ba hoặc bốn\", \"Cộng thêm một điều kiện dừng đúng\"); quiz[0].explanation chép lại paragraph sections[6].",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn, ví dụ nối \"tin lời gọi con\" với quy nạp toán học - phần cơ chế mà bài hiện chưa giải thích vì sao đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Phần thứ hai hay bị bỏ sót nhất về mặt tư duy",
+      "loai": "bien-tap",
+      "vi_sao": "\"Phần thứ hai\" ý chỉ phần thứ hai trong danh sách ba phần, nhưng đặt trong lời giải quiz (phương án bị đảo thứ tự) dễ bị đọc thành phương án thứ hai.",
+      "nguon": null,
+      "de_xuat": "Gọi tên trực tiếp: \"Bước làm bài toán nhỏ đi hay bị bỏ sót nhất\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In 14 và 2; caption không nêu đầu ra. Thử thêm thư mục rỗng: demTep đếm nó là tệp."
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In [1,2,3,4] / [1,2,[3,[4,[5]]],6] / [[],7] - trượt như mong muốn."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput. Lưu ý: ds.flat(Infinity) cũng qua."
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "ket_qua": "lech",
+      "ghi_chu": "Đệ quy chia đôi và đệ quy theo khúc 1.000 phần tử trên 1e6 phần tử đều chạy đúng, không tràn ngăn xếp - nhiễu là một cách sửa hợp lệ."
+    },
+    {
+      "where": "quiz[1].explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "fib(40) đệ quy thuần trong Node mất 578 ms, không phải \"vài giây\"."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cách nghĩ \"chỉ nghĩ một tầng, tin lời gọi con\" được đặt đúng vào trung tâm, và flow giai thừa cùng tình huống liên kết tượng trưng cho thấy điều kiện dừng có mà bài toán không nhỏ đi.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, nhưng heading phần lớn là nhãn (\"Ba phần của một hàm đệ quy\", \"Hai cái bẫy\") và cùng một ý mở bài lặp lại ở bốn trường."
+}

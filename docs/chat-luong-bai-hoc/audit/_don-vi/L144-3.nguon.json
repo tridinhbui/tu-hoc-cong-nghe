@@ -1,0 +1,25 @@
+{
+  "unit": "L144-3",
+  "claims": [
+    {
+      "slug": "tra-cuu-tra-ve-loi-hoac-ket-qua-sai-vi-ma-hang-la-khac",
+      "where": "sections[4].steps[3].detail",
+      "quote": "Làm sạch ở cột nguồn hoặc thêm cột phụ cắt dấu cách (thường là hàm TRIM), tra lại và đếm lỗi còn lại.",
+      "claim": "Hàm TRIM cắt dấu cách thừa; câu hỏi phụ: TRIM của Google Sheets có cắt dấu cách không ngắt (U+00A0) không.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.google.com/docs/answer/3094140?hl=en",
+          "trich": "removes leading, trailing, and repeated spaces in text"
+        },
+        {
+          "url": "https://support.google.com/docs/answer/3094140?hl=en",
+          "trich": "Whitespace or non-breaking space will not be trimmed."
+        }
+      ],
+      "de_xuat": "Giữ nguyên câu. Nếu muốn đầy đủ, thêm một ý ngắn: TRIM (cả Excel lẫn Google Sheets) không cắt dấu cách không ngắt hay ký tự trắng khác, thường gặp khi dán từ web/email; khi đó thay nó trước bằng SUBSTITUTE(ô; CHAR(160); \" \") rồi mới TRIM.",
+      "ghi_chu": "Bài chỉ nói TRIM cắt dấu cách, và đúng với dấu cách thường (U+0020). Bài không nhắc tới dấu cách không ngắt. Trang trợ giúp chính thức của Google ghi TRIM trong Sheets KHÔNG cắt dấu cách không ngắt hay ký tự trắng khác, giống Excel. Vì vậy không có chênh lệch giữa hai ứng dụng mà bài phải sửa. Chỉ mở được trang trợ giúp chính thức; không đối chiếu được báo cáo cộng đồng (hết lượt tìm kiếm) và không chạy thử trên Sheets."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "slug": "thuat-toan-trong-phong-van-va-cong-viec",
+  "id": 260,
+  "unit": "L020-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Nhận ra nó cần đúng một khái niệm từ bài 251 - vòng lặp lồng nhau là bậc hai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Một truy vấn nằm trong MỘT vòng lặp là n lượt gọi - tuyến tính theo n với hằng số rất lớn (độ trễ mạng), không phải vòng lặp lồng nhau và không phải bậc hai. Chính scenario của bài viết \"số đơn tăng gấp mười thì số lượt gọi cũng tăng gấp mười\". Người học dò mã tìm vòng lặp lồng nhau sẽ bỏ sót đúng lỗi hay gặp nhất mà bài muốn dạy, vì ở đó chỉ có một vòng lặp.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Nhận ra nó cần một câu hỏi: thao tác nào trong vòng lặp này đắt? Một lượt gọi mạng đắt gấp hàng nghìn lần một phép so trong bộ nhớ, nên n lượt gọi là thứ phải gom lại.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Nhận ra nó cần đúng một khái niệm - vòng lặp lồng nhau là bậc hai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi như sections[3]: lỗi truy vấn trong vòng lặp (N+1) là n lượt gọi mạng, không phải độ phức tạp bậc hai. Bài 149 bai-toan-n-cong-mot mô tả đúng nó là \"một trăm truy vấn thay vì một\".",
+      "nguon": null,
+      "de_xuat": "Đổi câu cuối thành \"Nhận ra nó cần hỏi mỗi lượt lặp gọi gì - một lượt gọi mạng nhân n lần mới là chi phí thật.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "đếm bằng filter cho mỗi người (O(n²))",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã chạy: starter đếm 33000 bước = 11 người × 3000 lượt, tức O(n·k) với k số người khác nhau; bậc hai sẽ là 9.000.000. Chỉ suy biến thành O(n²) khi mọi lượt là người khác nhau. Trong bài dạy chính kỹ năng nhận bậc độ phức tạp, nhãn này dạy sai cách đếm.",
+      "nguon": null,
+      "de_xuat": "Viết \"O(n × số người khác nhau) - thành bậc hai khi gần như mỗi lượt là một người\", và để con số \"Bước: 33000\" tự cho thấy hệ số 11.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "hoà thì mã nhỏ hơn đứng trước",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: expectedOutput \"u0:273 u10:273 u2:273\" dựa vào so chuỗi (localeCompare đặt \"u10\" trước \"u2\"). Người học hiểu \"mã nhỏ hơn\" theo số (u2 < u10) sẽ in \"u0 u2 u3\" và bị chấm trượt dù đếm đúng bằng Map.",
+      "nguon": null,
+      "de_xuat": "Nói rõ \"hoà thì xếp theo thứ tự chữ cái của mã (u10 đứng trước u2)\", hoặc dùng mã cùng độ dài như \"u00\"..\"u10\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Khi bạn đang viết mã mới, vì sửa sau sẽ tốn nhiều công hơn là làm đúng ngay",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần với chính thân bài: sections[8] nói cảm giác độ phức tạp dùng để \"TRÁNH viết ra thứ tệ ngay từ đầu\". Người hiểu bài có thể bảo vệ rằng chọn đúng cấu trúc khi viết mã mới là đáng làm; lời giải phải phân biệt \"chọn đúng ngay từ đầu\" với \"tối ưu\".",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm rõ hơn, ví dụ \"Khi đoạn mã chạy chậm hơn bạn mong đợi, dù chưa đo nó chiếm bao nhiêu phần thời gian\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "nhanh hơn nhiều so với đo cả chương trình",
+      "loai": "su-pham",
+      "vi_sao": "Căng với thông điệp chính \"đo trước, tối ưu sau\" (sections[7], quiz[4], keyTakeaways[4]): câu luyện tập lại xếp việc đo vào phương án sai và đề cao ước lượng n. Hai thông điệp cần được nối: ước lượng n để quyết định có cần đo không.",
+      "nguon": null,
+      "de_xuat": "Viết lời giải nói rõ thứ tự: hỏi n trước; nếu n có thể lớn thì đo đúng đoạn đó chứ không đo cả chương trình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai bối cảnh",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn (\"Hai bối cảnh\", \"Nếu bạn đang chuẩn bị phỏng vấn\", \"Nếu bạn đang viết mã sản phẩm\"), và cơ chế của ví dụ trung tâm - vì sao một lượt gọi mạng đắt, gom bằng một truy vấn IN/join thế nào - không được giải thích, chỉ kể ở scenario. T2 ở mức 2.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (\"Công việc thử bạn nhìn ra chỗ chậm, không thử bạn cài lại\") và thêm một đoạn cho thấy truy vấn gom trông thế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].title",
+      "quote": "Trang danh sách đơn tải mất bốn giây",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói bốn giây, nút mở đầu nói \"mất cả chục giây\". Ngoài ra callout sections[3] chép gần nguyên realWorldExample, và câu \"n ở đây lớn cỡ nào ... năm giây\" lặp ở sections[8], quiz[0].explanation, practicePrompt.explanation.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số; viết lại realWorldExample để thêm góc nhìn thay vì chép callout.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong đợi: \"u0:273 u7:273 u3:273\" và \"Bước: 33000\"."
+    },
+    {
+      "where": "sections[9].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng \"u0:273 u10:273 u2:273\\nBước: 3000\"; kết quả phụ thuộc thứ tự so chuỗi của localeCompare."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Cách đánh giá này bị phê phán nhiều và nhiều công ty đã bỏ, nhưng nó vẫn phổ biến — cần nguồn cho \"nhiều công ty đã bỏ\" ở thời điểm 2026-11.",
+    "Cài từ đầu, dưới áp lực, trong bốn mươi lăm phút, không tra tài liệu. — hình thức phỏng vấn kỹ thuật năm 2026 (có công ty cho dùng công cụ AI, bài làm ở nhà) có còn đúng như mô tả chung này không."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bai-toan-n-cong-mot",
+      "noi_dung": "Bài 149 mô tả lỗi truy vấn trong vòng lặp là \"một trăm truy vấn thay vì một\" (số lượt gọi), còn bài này gán nó cho khái niệm \"vòng lặp lồng nhau là bậc hai\"."
+    }
+  ],
+  "diem_manh": "Bài tập đếm bằng Map in thêm số bước nên không qua được bằng cách in đáp án, và scenario trang đơn hàng dẫn đúng thứ tự đếm trước rồi mới sửa.",
+  "giong_van": "Giọng thẳng, tự nhiên, ví von thi bằng lái hợp; nhưng heading là nhãn và vài câu \"năm giây\", \"một trăm lượt gọi\" lặp lại ở nhiều trường."
+}

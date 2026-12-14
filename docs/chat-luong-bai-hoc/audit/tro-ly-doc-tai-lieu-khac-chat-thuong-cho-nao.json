@@ -1,0 +1,103 @@
+{
+  "slug": "tro-ly-doc-tai-lieu-khac-chat-thuong-cho-nao",
+  "id": 2281,
+  "unit": "L110-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Nhưng nó không biết quy định riêng của công ty bạn",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài chia hai loại công cụ cứng nhắc. Nhiều trợ lý chat phổ biến hiện cho đính kèm tệp và nối vào kho tài liệu công ty ngay trong cùng cuộc trò chuyện, nên \"chat thường\" và \"trợ lý đọc tài liệu\" thường là một công cụ ở hai chế độ. Ý cốt lõi của bài (nguồn quyết định câu trả lời) vẫn đúng, nhưng quiz[0] và practicePrompt khoá đáp án theo loại công cụ.",
+      "nguon": null,
+      "de_xuat": "Đổi khung từ \"hai công cụ\" sang \"hai nguồn\": hỏi khi có tài liệu được nạp/kết nối và khi không; nêu một câu rằng cùng một công cụ có thể ở cả hai chế độ.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "khi không biết, nó vẫn có thể viết một câu nghe hợp lý",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: vì sao mô hình không nói \"không biết\" mà viết ra \"chuyển tối đa 5 ngày\" (nó viết tiếp câu có khả năng cao nhất theo thông lệ đã học). Thiếu bước này, callout \"Câu trả lời tự tin không có nghĩa là bám tài liệu\" là lời dặn chứ chưa phải hiểu biết.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong paragraph: mô hình sinh câu giống những gì thường gặp; thông lệ phổ biến nhất về nghỉ phép nghe đúng với mọi công ty, nên nó ra đời đúng lúc thiếu tài liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Nó không cần đọc tài liệu vì đã biết trước đáp án",
+      "loai": "quiz",
+      "vi_sao": "Hỏng dạng một sai lầm thật thành câu vô lý: lý do trợ lý đọc tài liệu trả lời sai rất thường gặp là nó trộn hiểu biết chung vào thay cho đoạn trong tài liệu (chính bài 1 có lựa chọn \"không dùng kiến thức chung\", và callout bài này nói tới). Lời giải lại gạt đi \"không thể biết đáp án của tài liệu riêng mà chưa đọc\", nên người học không được dạy kiểu sai này.",
+      "nguon": null,
+      "de_xuat": "Viết thành \"Nó trả lời theo hiểu biết chung thay vì đoạn trong tài liệu\" và chuyển thành một lý do đúng (đổi câu hỏi thành chọn \"lý do nào KHÔNG thể xảy ra\") hoặc thay bằng nhiễu khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Không hỏi công cụ nào, vì khái niệm chung luôn sai",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, loại ngay (AGENTS.md luật 3–4). Cùng kiểu: quiz[4].options[0] \"tải một tệp trống lên cho có nguồn\", quiz[0].options[2] \"Chat thường không trả lời tiếng Việt\", practicePrompt.options[2] và [3]. Nhiều câu thực chất còn hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Trợ lý đọc tài liệu, vì nó luôn chính xác hơn chat thường kể cả câu hỏi chung\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.text",
+      "quote": "Điều kiện, hạn nộp, người duyệt, ngoại lệ trong văn bản riêng của bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Bài lặp lại nội dung đã dạy ở bài 1 của chặng: hoi-mot-tai-lieu-thay-vi-doc-het-30-trang có khối comparison \"Hỏi tài liệu của bạn / Hỏi chat thường\" cùng ý và quiz[0] \"Điều gì làm câu trả lời đáng tin hơn chat thường?\". Bài 2 thêm được kịch bản nghỉ phép nhưng không thêm cơ chế mới.",
+      "nguon": null,
+      "de_xuat": "Dùng bài này để dạy phần bài 1 chưa có: vì sao chat bịa ra quy định nghe hợp lý, và trợ lý đọc tài liệu vẫn có thể trộn hiểu biết chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6]",
+      "quote": "Việc chung, cần ý tưởng: chat thường rất hợp.",
+      "loai": "bien-tap",
+      "vi_sao": "Chuỗi flow → comparison → list → callout liền nhau không đoạn nối; list chép lại đúng hai vế của comparison ngay trên. Cả bài một heading.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph về trường hợp lai (hỏi khái niệm chung rồi đối chiếu với văn bản riêng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].segments[3].error",
+      "quote": "đây là một điều luật nghe hợp lý nhưng chưa từng có",
+      "loai": "bien-tap",
+      "vi_sao": "Dùng sai từ: đây là một quy định nội bộ bị bịa, không phải \"điều luật\".",
+      "nguon": null,
+      "de_xuat": "Đổi \"điều luật\" thành \"quy định\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "\"Chat thường trả lời từ những gì nó đã học chung ... nó không biết quy định riêng của công ty bạn\" — ở 2026-11 các trợ lý chat phổ biến (bản doanh nghiệp) có kết nối sẵn tới kho tài liệu công ty không, khiến ranh giới hai loại công cụ mờ đi?",
+    "\"nội quy công ty không cho chuyển\" ngày phép / \"Ngày phép không dùng hết sẽ hết hiệu lực vào ngày 31/12\" — đối chiếu Bộ luật Lao động 2019 Điều 113 (thoả thuận nghỉ gộp, thanh toán ngày chưa nghỉ) để chắc ví dụ không dạy một nội quy trái luật như nguồn phân xử."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản nghỉ phép và khối soát lỗi cho thấy cụ thể chat thường tự thêm \"tối đa 5 ngày\" và \"giám đốc duyệt\" như thế nào.",
+  "giong_van": "Rõ, câu ngắn, nhưng ý \"khác nhau ở nguồn\" lặp ở lead, feynman, flow, comparison, list, closing và keyTakeaways."
+}

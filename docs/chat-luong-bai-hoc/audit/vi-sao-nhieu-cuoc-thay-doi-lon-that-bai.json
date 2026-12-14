@@ -1,0 +1,141 @@
+{
+  "slug": "vi-sao-nhieu-cuoc-thay-doi-lon-that-bai",
+  "id": 1109,
+  "unit": "L045-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Đội báo cáo tiến độ chậm hơn kế hoạch trong hai chu kỳ phát triển liên tiếp",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi dấu hiệu SỚM; chậm kế hoạch hai chu kỳ liên tiếp xuất hiện sớm hơn lần dời hạn thứ hai và là dấu hiệu trượt được thừa nhận. Lời giải không bác phương án này. Nhiễu có thể cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Dấu hiệu nào cho biết ước lượng chưa được sửa lại?' hoặc thay nhiễu bằng một tín hiệu không liên quan tới trượt.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Mười phần trăm cuối khó vì không ai NHẬN, không phải vì nó phức tạp nhất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chính bài mô tả mười phần trăm cuối là 'trường hợp lạ, khách hàng đặc biệt, phần không ai muốn đụng' và closing nói 'phần khó nhất' - tức là chúng có khó; nói 'không phải vì phức tạp' là quá tay, và làm nhiễu quiz[1].options[1] đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Nói: khó vừa vì phức tạp vừa vì không ai nhận, và phần không ai nhận mới là phần sửa được bằng phân công.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].right.text",
+      "quote": "nên không khai báo được và cũng không hiểu nhầm được",
+      "loai": "ky-thuat",
+      "vi_sao": "Tỷ lệ lưu lượng cũng có giới hạn: dễ đạt 90% bằng các yêu cầu dễ rồi đứng yên (chính realWorldExample mô tả), và không áp dụng cho di trú dữ liệu hay tác vụ theo lô. Bài không nói giới hạn của thước đo nó đề xuất.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: lưu lượng đo được nhưng vẫn cần đếm cả các loại trường hợp còn lại, và với di trú không phục vụ yêu cầu thì đo bằng dữ liệu/tác vụ đã chuyển.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].solution",
+      "quote": "that = moi * 100 // (moi + cu)",
+      "loai": "ma",
+      "vi_sao": "Mọi tuần đều có moi + cu = 10000, nên `that = moi // 100` (không dùng cu, không hiểu phép chia cho tổng) in đúng y hệt expectedOutput - đã chạy và khớp.",
+      "nguon": null,
+      "de_xuat": "Cho tổng lưu lượng mỗi tuần khác nhau (vd. (300, 5700), (800, 11200), (1500, 8500)) để chỉ công thức chia cho tổng mới ra đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba câu kia đều hỏi tiếp về con số tự khai báo",
+      "loai": "dap-an",
+      "vi_sao": "Phương án 'Có phần nào trong hai mươi phần trăm còn lại chưa có kế hoạch cụ thể không' không hỏi về con số tự khai báo; nó hỏi đúng nguyên nhân bài dạy (phần cuối không ai nhận). Lời giải mô tả sai phương án đó.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải để nói riêng vì sao câu đó hữu ích nhưng chưa kiểm chứng được con số 80%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Nên đo tiến độ di trú bằng gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã (exercise) nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra (chuẩn mục 5.1); các câu chủ yếu hỏi lại câu chữ trong thân bài, ba lời giải mở bằng 'Chữ ... là mấu chốt'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: cho moi/cu của một tuần, hỏi đoạn mã in ra phần trăm nào; phương án nhiễu là lỗi chia cho cu hoặc chia nguyên trước khi nhân 100.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ba biểu hiện",
+      "loai": "su-pham",
+      "vi_sao": "Heading 'Nguyên nhân gốc', 'Ba biểu hiện', 'Dấu hiệu sớm' là nhãn; list (sections[5]) và comparison (sections[6]) đứng liền nhau không có đoạn nối (luật hình dạng 1); ba biểu hiện chỉ được nêu, không giải thích vì sao chúng sinh ra từ việc thiếu định nghĩa xong.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và thêm paragraph nối list với comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Tám mươi phần trăm module viết xong hoàn toàn tương thích với không phần trăm lưu lượng đi qua.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này gần nguyên văn sections[5].items[0]; 'mờ dần' và 'thất bại dứt khoát giải phóng nguồn lực' lặp ở explanation, callout, paragraph, quiz[0] và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại các câu ở vị trí sau để thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lý do kia đều thật và đều xuất hiện trong biên bản tổng kết, nhưng chúng là triệu chứng.",
+      "loai": "nguon",
+      "vi_sao": "Câu mở đầu khẳng định nguyên nhân 'phổ biến nhất' và xếp vượt ngân sách, đổi yêu cầu thành triệu chứng của việc thiếu định nghĩa xong, nhưng không dẫn nguồn hay số liệu nào.",
+      "nguon": null,
+      "de_xuat": "Hoặc dẫn nguồn khảo sát, hoặc hạ giọng ('một nguyên nhân thường bị bỏ qua').",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'thật 40%/60%/80%' và khoảng cách 0 - trượt như mong đợi."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 3%, 8%, 15%, khoảng cách 65."
+    },
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Sửa vặt that = moi // 100 cũng in đúng expectedOutput vì tổng mỗi tuần đều là 10000."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bạn sẽ tham gia nhiều cuộc thay đổi lớn trong đời làm nghề, và tỷ lệ thất bại của chúng cao tới mức đáng học trước. — có nguồn số liệu nào về tỷ lệ thất bại của di trú/tách khối không?",
+    "Nguyên nhân phổ biến nhất khiến một cuộc di trú hay tách khối thất bại là gì? (đáp án: không định nghĩa được xong) — có khảo sát nào xếp đây là nguyên nhân phổ biến nhất không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python cho thấy bằng số khoảng cách giữa tiến độ khai báo và lưu lượng thật, và scenario dời hạn đi tới một định nghĩa xong cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng dựa nhiều vào chữ in hoa và các câu 'Chữ ... là mấu chốt' thay cho giải thích."
+}

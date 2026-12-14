@@ -1,0 +1,127 @@
+{
+  "unit": "L073-2",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt chạy đã hết ngay từ truy vấn đầu tiên (giới hạn 200 lượt/turn dùng chung giữa các agent). WebFetch thử thuvienphapluat.vn (HTTP 403) và vbpl.vn (trang tải động, không có nội dung). Vì vậy không có nguồn nào được mở thành công; mọi khẳng định pháp lý để ở chua-xac-minh, kèm ghi chú từ hiểu biết sẵn có (chưa được đối chiếu trong phiên này) để người sau tra tiếp. Không có URL nào được ghi vì không URL nào thực sự mở được.",
+  "claims": [
+    {
+      "slug": "ranh-gioi-khi-quang-cao-bang-ai",
+      "where": "explanation",
+      "quote": "Lời hứa giảm cân và chữa bệnh là loại khẳng định mà quảng cáo thực phẩm không được đưa ra nếu không có căn cứ",
+      "claim": "Quảng cáo thực phẩm được khẳng định giảm cân/chữa bệnh nếu có căn cứ",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Sau khi tra Luật Quảng cáo 16/2012/QH13 (và luật sửa đổi nếu đã có hiệu lực) cùng nghị định về ATTP: nếu đúng là cấm hẳn với 'chữa bệnh', sửa thành 'quảng cáo thực phẩm không được nói là chữa bệnh hay thay thế thuốc; lời hứa giảm cân chỉ được nói khi đúng công dụng đã công bố và có căn cứ'.",
+      "ghi_chu": "Chưa mở được nguồn. Theo hiểu biết sẵn có: Luật Quảng cáo 2012 và Nghị định 15/2018/NĐ-CP cấm quảng cáo thực phẩm gây hiểu nhầm là thuốc chữa bệnh; quảng cáo thực phẩm bảo vệ sức khoẻ phải ghi 'không phải là thuốc, không có tác dụng thay thế thuốc chữa bệnh'. Nếu vậy thì 'chữa bệnh' bị cấm tuyệt đối với thực phẩm, có căn cứ cũng không được, và cụm 'nếu không có căn cứ' làm nhẹ mức cấm. Ý chính của bài (đừng đăng lời hứa sức khoẻ) vẫn đúng."
+    },
+    {
+      "slug": "ranh-gioi-khi-quang-cao-bang-ai",
+      "where": "quiz[0].explanation (và options[2] được chấm đúng)",
+      "quote": "Với khách hàng và với quy định về quảng cáo, người nói là người đăng.",
+      "claim": "Theo quy định quảng cáo, trách nhiệm về nội dung thuộc về người đăng (người quảng cáo)",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu luật sửa đổi đã có hiệu lực: thêm một câu rằng người chuyển tải (người có ảnh hưởng) và nền tảng cũng có nghĩa vụ riêng, nhưng không ai trong số đó gánh thay người đăng.",
+      "ghi_chu": "Chưa mở được nguồn. Theo hiểu biết sẵn có: Luật Quảng cáo 2012 (Điều 12) quy định người quảng cáo chịu trách nhiệm về nội dung; người phát hành và người chuyển tải có nghĩa vụ kiểm tra riêng. Luật sửa đổi, bổ sung Luật Quảng cáo thông qua năm 2025 (nhớ là có hiệu lực 01/01/2026) bổ sung nghĩa vụ cho người chuyển tải sản phẩm quảng cáo/người có ảnh hưởng; cần tra số hiệu và ngày hiệu lực. Đáp án được chấm (người đăng chịu trách nhiệm) có vẻ đúng; câu 'người nói là người đăng' đơn giản hoá chứ không sai hướng."
+    },
+    {
+      "slug": "ranh-gioi-khi-quang-cao-bang-ai",
+      "where": "sections[5] (callout 'Không dán dữ liệu khách').text",
+      "quote": "Danh sách khách hàng, số điện thoại, lịch sử mua hàng của từng người không được dán vào công cụ AI",
+      "claim": "Luật cấm dán dữ liệu cá nhân của khách vào công cụ AI",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu Luật 91/2025/QH15 chỉ yêu cầu cơ sở hợp pháp/đồng ý: viết 'không dán khi khách chưa đồng ý cho việc đó - chuyển dữ liệu cho một dịch vụ bên ngoài, thường đặt ở nước ngoài, là xử lý dữ liệu cá nhân; muốn cá nhân hoá thì xoá tên và số điện thoại trước khi dán'.",
+      "ghi_chu": "Chưa mở được nguồn. Theo hiểu biết sẵn có: Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 (nhớ là hiệu lực 01/01/2026) không cấm hẳn mà yêu cầu cơ sở hợp pháp (thường là sự đồng ý), có quy định riêng cho tiếp thị và chuyển dữ liệu ra nước ngoài. Với shop nhỏ không có sự đồng ý cho mục đích này, 'không được' là lời khuyên an toàn và gần đúng thực tế; chỉ là cách nói như lệnh cấm tuyệt đối thì rộng hơn luật."
+    },
+    {
+      "slug": "ranh-gioi-khi-quang-cao-bang-ai",
+      "where": "quiz[1].explanation",
+      "quote": "\"số một thị trường\" - đây là những khẳng định cần bằng chứng",
+      "claim": "Dùng 'số một', 'nhất' trong quảng cáo cần tài liệu chứng minh",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa nếu nguồn xác nhận.",
+      "ghi_chu": "Chưa mở được nguồn. Theo hiểu biết sẵn có: Luật Quảng cáo 2012 Điều 8 khoản 11 cấm dùng 'nhất', 'duy nhất', 'tốt nhất', 'số một' khi không có tài liệu hợp pháp chứng minh - khớp với bài."
+    },
+    {
+      "slug": "ranh-gioi-khi-quang-cao-bang-ai",
+      "where": "quiz[2].explanation (options[0] được chấm đúng)",
+      "quote": "Muốn dùng hình ảnh ai thì cần sự đồng ý của chính người đó.",
+      "claim": "Dùng hình ảnh người khác (kể cả ảnh AI tạo) để quảng cáo cần sự đồng ý của họ",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa nếu nguồn xác nhận.",
+      "ghi_chu": "Chưa mở được nguồn. Theo hiểu biết sẵn có: Bộ luật Dân sự 2015 Điều 32 - dùng hình ảnh cá nhân phải được người đó đồng ý, dùng vì mục đích thương mại thì phải trả thù lao; Luật Quảng cáo cũng cấm dùng hình ảnh, tên của cá nhân khi chưa được đồng ý. Ảnh AI tạo giống một người thật có tính là 'hình ảnh của cá nhân' hay không chưa được xác minh, nhưng hướng của bài là thận trọng và hợp lý."
+    },
+    {
+      "slug": "ranh-gioi-khi-quang-cao-bang-ai",
+      "where": "quiz[3] (options[1] được chấm đúng) và sections[6].segments[4].error",
+      "quote": "Đánh giá giả là việc nền tảng và khách đều coi là lừa.",
+      "claim": "Đánh giá khách hàng bịa là hành vi lừa dối, bị nền tảng và quy định xử lý",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa; bài không nêu điều luật cụ thể.",
+      "ghi_chu": "Chưa mở được nguồn. Luật Bảo vệ quyền lợi người tiêu dùng 2023 cấm thông tin gian dối về sản phẩm; Luật Thương mại điện tử (nếu đã thông qua và có hiệu lực) được cho là có điều riêng về đánh giá giả. Chính sách của Meta cũng cấm đánh giá giả. Bài chỉ nói ở mức 'lừa khách', không trích luật, nên rủi ro thấp."
+    },
+    {
+      "slug": "ranh-gioi-khi-quang-cao-bang-ai",
+      "where": "realWorldExample.description",
+      "quote": "bài bị nền tảng gỡ và trang bị hạn chế quảng cáo nhiều tuần",
+      "claim": "Nền tảng gỡ bài và hạn chế quảng cáo của trang vì lời hứa sức khoẻ",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa; là ví dụ minh hoạ, không phải trường hợp có thật được nêu tên.",
+      "ghi_chu": "Chính sách quảng cáo của Meta có hạn chế với nội dung sức khoẻ, giảm cân, 'thay thế thuốc'; chưa mở được trang chính sách để xác nhận cơ chế 'hạn chế quảng cáo nhiều tuần'."
+    },
+    {
+      "slug": "quy-trinh-noi-dung-hang-tuan-voi-ai",
+      "where": "quiz[1].options[2] (phương án nhiễu, không được chấm đúng)",
+      "quote": "Vì không hẹn giờ được quá một tháng",
+      "claim": "Các nền tảng không cho hẹn giờ đăng trước quá một tháng",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không bắt buộc sửa vì đây là phương án nhiễu và giải thích nói rõ lý do thật là vòng phản hồi. Nếu muốn tránh một nhiễu đúng một phần, đổi thành nhiễu không phụ thuộc thông số nền tảng.",
+      "ghi_chu": "Chưa mở được nguồn. Theo hiểu biết sẵn có (chưa đối chiếu): Meta Business Suite cho hẹn giờ bài Facebook khoảng tới 75 ngày; trình hẹn giờ web của TikTok từng giới hạn khoảng 10 ngày (có thể đã nới); Zalo OA chưa rõ. Nghĩa là câu này sai với Facebook nhưng có thể đúng với TikTok - một người học dùng TikTok có thể thấy nó đúng. Không làm sai đáp án vì câu hỏi hỏi lý do chính."
+    },
+    {
+      "slug": "quy-trinh-noi-dung-hang-tuan-voi-ai",
+      "where": "quiz[2].explanation",
+      "quote": "Còn mật khẩu và dữ liệu cá nhân của khách tuyệt đối không được đưa vào công cụ AI.",
+      "claim": "Luật cấm tuyệt đối đưa dữ liệu cá nhân của khách vào công cụ AI",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tách hai ý: mật khẩu thì không bao giờ dán (nguyên tắc bảo mật); dữ liệu khách thì không dán khi chưa có sự đồng ý cho việc đó, và nên xoá tên/số điện thoại trước.",
+      "ghi_chu": "Chưa mở được nguồn. Phần mật khẩu là nguyên tắc bảo mật, không phải quy định luật, và lời khuyên đúng. Phần dữ liệu cá nhân: theo hiểu biết sẵn có, Luật 91/2025/QH15 yêu cầu cơ sở hợp pháp/đồng ý và điều kiện chuyển ra nước ngoài, không phải lệnh cấm tuyệt đối; 'tuyệt đối' rộng hơn luật nhưng an toàn theo hướng người học làm theo."
+    },
+    {
+      "slug": "do-hieu-qua-noi-dung-dung-cach",
+      "where": "explanation",
+      "quote": "bài B làm đúng việc gấp bảy lần bài A",
+      "claim": "15 đơn so với 2 đơn là khoảng gấp bảy lần",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể viết 'hơn bảy lần' cho chính xác (15 ÷ 2 = 7,5).",
+      "ghi_chu": "Kiểm bằng phép tính từ số liệu trong chính bài; không cần nguồn ngoài."
+    },
+    {
+      "slug": "do-hieu-qua-noi-dung-dung-cach",
+      "where": "quiz[2].options[1] (phương án nhiễu)",
+      "quote": "Bài B tốt hơn hẳn, vì nó bán được nhiều hơn bài A một phần ba",
+      "claim": "4 đơn nhiều hơn 3 đơn một phần ba",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "(4 − 3) ÷ 3 = 1/3. Bài không có khẳng định nào về luật, thuế, giá hay tính năng nền tảng cần tra thêm; phương án nhiễu 'nền tảng chỉ cho xem một con số' sai rõ ràng và bài cũng coi là sai."
+    }
+  ]
+}

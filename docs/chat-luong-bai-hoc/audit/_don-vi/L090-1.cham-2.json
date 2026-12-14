@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "khach-hoi-mon-ngoai-menu-luc-dong",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng, khoá đáp án đúng, scenario và application gắn việc thật; nhưng bài không có khối paragraph nào, chỉ một heading nhãn, list nối thẳng comparison, trực giác nằm trong feynman bị gập, và cơ chế (vì sao AI hay hứa, vì sao hỏi bếp trước) chỉ được nêu. Có chỗ lệch nhỏ: lead hỏi «phở không hành, thêm nước béo» mà câu tốt lại thay bằng phở tái nạm vì «bếp chưa làm kịp»; quiz[3].explanation nói AI vẫn soạn được không cần danh sách, trái với flow bước 1 «Không có dữ kiện này AI sẽ tự nghĩ ra món»."
+  }
+]

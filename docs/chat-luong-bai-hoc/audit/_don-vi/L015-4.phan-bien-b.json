@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "don-vi-do-trong-css",
+    "where": "subtitle",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về kỹ thuật: thu phóng trình duyệt (Ctrl/Cmd +) nhân mọi đơn vị kể cả px, nên trang cỡ chữ px vẫn phóng to được; thứ px bỏ qua là cỡ chữ mặc định trong cài đặt. Subtitle ('lý do trang của bạn không phóng to được') và callout sections[3] ('không gửi báo cáo nói trang của bạn không phóng to được') dùng chữ 'phóng to', vốn trong tiếng Việt thường hiểu là zoom, nên lẫn hai cơ chế. Tuy vậy thân bài (sections[2], explanation, scenario, exercise) mô tả đúng cơ chế: 'Trình duyệt cho người dùng đặt cỡ chữ mặc định... Trang dùng pixel thì bất động'. Lỗi nằm ở câu dẫn và callout, không ở phần dạy cốt lõi, nên hạ từ High xuống Medium. Phương án 'Khoá phóng to trang' trong scenario nói về chặn zoom thật (user-scalable), không thuộc lỗi này.",
+    "bang_chung": "https://www.joshwcomeau.com/css/surprising-truth-about-pixels-and-accessibility/ - zoom 'applies a multiple to every unit, including pixels'; px 'no longer be affected by the user's chosen default font size'. Lesson: lib/lessons-data/don-vi-do-trong-css.json subtitle + sections[3].text. (Ngân sách WebSearch đã hết; nguồn lấy bằng WebFetch.)"
+  }
+]

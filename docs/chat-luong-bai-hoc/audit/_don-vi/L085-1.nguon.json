@@ -1,0 +1,49 @@
+{
+  "unit": "L085-1",
+  "claims": [
+    {
+      "slug": "nhan-xet-ai-viet-cho-hoc-sinh-dung-hay-sai-giong",
+      "where": "quiz[2].options[0] (dap an dung) + quiz[2].explanation",
+      "quote": "Đó là dữ liệu cá nhân của học sinh, cần theo quy định của nhà trường",
+      "claim": "Văn bản pháp luật điều chỉnh dữ liệu học sinh giáo viên đưa lên công cụ AI ở 2026-11 (Luật BVDLCN, NĐ 13/2023 hay văn bản thay thế).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bài không nêu tên văn bản nào nên không sai. Nếu muốn dẫn luật trong explanation: xác minh trên vbpl.vn rồi ghi tên Luật Bảo vệ dữ liệu cá nhân hiện hành; không ghi Nghị định 13/2023 như văn bản đang áp dụng khi chưa kiểm.",
+      "ghi_chu": "Ngân sách WebSearch của lượt đã hết; mở thuvienphapluat (403), vbpl.vn (trang không tải nội dung) đều không đọc được. Theo hiểu biết sẵn có (chưa kiểm nguồn): Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực 01/01/2026 và thay thế khung của NĐ 13/2023/NĐ-CP; cần xác nhận."
+    },
+    {
+      "slug": "ke-hoach-on-tap-cho-nhom-yeu-mot-chu-de",
+      "where": "quiz[1].options[0]",
+      "quote": "Học lặp cách quãng giúp nhớ lâu hơn học một mạch",
+      "claim": "Spacing effect: học cách quãng giúp nhớ lâu hơn học dồn; nguồn tổng quan Cepeda và cộng sự 2006.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu đưa vào thân bài, dẫn Cepeda và cộng sự (2006), Psychological Bulletin, DOI 10.1037/0033-2909.132.3.354 sau khi kiểm lại trích dẫn.",
+      "ghi_chu": "Không mở được trang bài (PubMed đòi cookie, PsycNet chỉ hiện Loading). Theo hiểu biết sẵn có, khẳng định là đồng thuận vững của nghiên cứu và Cepeda et al. 2006 là phân tích tổng hợp chuẩn về distributed practice; chưa kiểm được trực tiếp."
+    },
+    {
+      "slug": "ke-hoach-on-tap-cho-nhom-yeu-mot-chu-de",
+      "where": "quiz[4].options[3] (dap an dung) + quiz[4].explanation",
+      "quote": "Kế hoạch chỉ cần nhóm lỗi, không cần biết em nào",
+      "claim": "Văn bản pháp luật điều chỉnh việc giáo viên đưa tên và điểm học sinh lên công cụ AI ở 2026-11.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bài chỉ nói 'hỏi nhà trường nếu chưa rõ quy định', không nêu văn bản nào nên không sai. Nếu muốn dẫn luật, xác minh tên Luật Bảo vệ dữ liệu cá nhân hiện hành trên vbpl.vn trước.",
+      "ghi_chu": "Cùng câu hỏi pháp lý với claim của nhan-xet-ai-viet-cho-hoc-sinh-dung-hay-sai-giong; không tra được nguồn chính thống trong lượt này (hết ngân sách tìm kiếm, trang luật không tải)."
+    },
+    {
+      "slug": "giai-thich-lai-theo-cach-thu-hai",
+      "where": "sections[5].responses[0].text",
+      "quote": "Cách 3 (tiền xu): so hai xu 500 đồng với một xu 1.000 đồng.",
+      "claim": "Ở 2026-11 xu 500 và 1.000 đồng có còn lưu hành phổ biến để học sinh lớp 6 từng cầm không.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Thay bằng ví dụ tiền giấy học sinh chắc chắn từng cầm, vd. 'so hai tờ 5.000 đồng với một tờ 10.000 đồng'; sửa cả sections[7].nodes.s2.text ('tiền xu') cho khớp.",
+      "ghi_chu": "Không tìm kiếm được (hết ngân sách). Theo hiểu biết sẵn có (chưa kiểm nguồn): NHNN ngừng phát hành tiền xu từ khoảng 2011; xu vẫn có giá trị pháp lý nhưng gần như không dùng trong giao dịch, nên học sinh lớp 6 (sinh khoảng 2014-2015) nhiều khả năng chưa từng cầm. Rủi ro sư phạm, không phải lỗi pháp lý."
+    }
+  ]
+}

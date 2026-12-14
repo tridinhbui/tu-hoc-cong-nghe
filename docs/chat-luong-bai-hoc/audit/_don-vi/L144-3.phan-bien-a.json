@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "tra-cuu-tra-ve-loi-hoac-ket-qua-sai-vi-ma-hang-la-khac",
+    "where": "sections[4].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cơ chế có thật: TRIM của Excel chỉ cắt dấu cách ASCII 32, không cắt dấu cách không ngắt CHAR(160). Bài nêu đúng nguồn hay sinh ra loại này (dán từ email/phần mềm khác) rồi chỉ đưa TRIM, không nhắc SUBSTITUTE(...,CHAR(160),\" \") hay dấu cách không ngắt ở đâu trong bài. Tuy vậy mức High là thổi phồng: bài chỉ nói dòng còn lỗi 'có thể' là mã thiếu thật, bước 3 đã dạy so LEN (vẫn ra 8 thì người học thấy còn ký tự thừa), và hậu quả xấu nhất là hỏi người giữ bảng giá về một mã có sẵn, không có số liệu sai nào được ghi vào bảng.",
+    "bang_chung": "https://support.microsoft.com/en-us/office/trim-function-410388fa-c5df-49c6-b16c-9e5630b479f9 : 'does not remove this nonbreaking space character' (giá trị 160). Đếm trong bài: 0 lần CHAR(160)/SUBSTITUTE/'không ngắt'."
+  },
+  {
+    "slug": "ghep-hai-bang-khi-mot-ben-co-khach-ben-kia-khong-co",
+    "where": "sections[4].steps[4].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng về mặt toán: trong ghép giữ bên trái, mỗi dòng đơn có mặt ít nhất một lần; khoá bẩn chỉ chuyển dòng từ 'có cặp' sang 'thiếu', tổng vẫn khớp. Chỉ khoá trùng ở danh bạ (nhân đôi) làm lệch phép đếm. Câu 'hoặc khoá lệch' vì vậy sai và cho người học sự yên tâm giả rằng 300 = 280 + 20 đã loại được khoá bẩn. Giảm xuống Medium vì bước 2 ngay trước đó đã dặn làm sạch khoá (bài 7) và phép kiểm vẫn bắt được lỗi nhân đôi; chỉ có vai trò phát hiện khoá lệch là sai.",
+    "bang_chung": "sqlite, 30 dòng đơn: sạch matched 24 + unmatched 6 = 30 (True); khoá 'K7 ' có dấu cách: 21 + 9 = 30 (True, 3 dòng bị gán nhầm là thiếu mà phép đếm không báo); K0 trùng trong danh bạ: kết quả 33 dòng, 27 + 6 = 33 ≠ 30 (False)."
+  },
+  {
+    "slug": "ghep-hai-bang-khi-mot-ben-co-khach-ben-kia-khong-co",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là phần thân bài (sections) có 0 chữ JOIN và 0 chữ NULL; cú pháp chỉ có trong gợi ý của nhiệm vụ sim left-join-null ('customers LEFT JOIN orders ON ..., rồi WHERE cột của orders IS NULL'), và chữ 'o' chỉ là bí danh trong lời giải mẫu của sim. Nhưng mức High là thổi phồng: câu hỏi nói rõ 'Trong mô phỏng SQL', mà sim là khối thực hành của chính bài; thân bài dạy đúng khái niệm 'ghép giữ bên trái rồi lọc ô trống', LEFT ứng với 'bên trái', và cả ba phương án sai đều loại được bằng khái niệm đó. Đây là thuật ngữ chưa được định nghĩa trong thân bài, không phải câu hỏi không trả lời được.",
+    "bang_chung": "python đếm json.dumps(sections): JOIN=0, NULL=0, 'trống'=11; lib/i18n/dictionaries/sections/tool-sql.ts dòng 125-130 (gợi ý của sim); lib/tools/sql/missions.ts lời giải 'customers c LEFT JOIN orders o ... WHERE o.id IS NULL'."
+  },
+  {
+    "slug": "tra-cuu-hai-dieu-kien-cung-luc-vd-ma-hang-va-thang",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng: nối một ô ngày thật bằng & trong Excel/Sheets cho ra số seri chứ không phải '2025-03'; 01/03/2025 = 45717, nên ví dụ SP-0417|2025-03 không phải thứ người học thấy khi làm theo phương án 'ngày thật đầu tháng' của bước 1. Bảng đơn của aiLab chỉ có 'Ngày đơn'; nối thẳng thì ngày 17/03 ra 45733 và không khớp. Cả bài có 0 lần TEXT(), EOMONTH hay 'chuyển'; bước 3 chỉ nói 'tháng của dòng đơn' mà không nói cách lấy tháng từ ngày, chỉ trỏ sang 'bài về ngày tháng'. Kéo xuống Medium vì nếu cả hai bảng cùng lưu ngày đầu tháng thật (đúng yêu cầu của bước 1) thì hai khoá 'SP-0417|45717' vẫn khớp nhau: lỗi là ví dụ gây hiểu lầm và thiếu bước đổi ngày về tháng, không phải phương pháp hỏng.",
+    "bang_chung": "python: (date(2025,3,1)-date(1899,12,30)).days = 45717; ngày 17/03/2025 = 45733. Trong bài: TEXT=0, EOMONTH=0, 'chuyển'=0; cụm '(định dạng năm-tháng)' chỉ có trong phản hồi giả lập của aiLab."
+  }
+]

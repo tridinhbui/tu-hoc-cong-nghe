@@ -1,0 +1,111 @@
+{
+  "slug": "dan-y-bai-trinh-bay-tu-mot-trang-ghi-chu",
+  "id": 2270,
+  "unit": "L109-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Chọn 14 ý ngắn nhất, vì ý ngắn thì người nghe dễ nhớ hơn",
+      "loai": "quiz",
+      "vi_sao": "Ghi chú chỉ có 14 ý, nên 'chọn 14 ý ngắn nhất' là giữ nguyên cả 14 - phương án tự mâu thuẫn với chính đề bài (6 trang), không còn là sai lầm 'chọn theo độ ngắn' mà lời giải muốn bác.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Chọn 6 ý ngắn nhất, vì ý ngắn thì người nghe dễ nhớ hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Nó không cố ý giấu ý, cũng không chỉ nhớ ba dòng",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải bác một phương án 'cố ý giấu ý' không có trong bốn phương án, và không nói gì về phương án 'Trợ lý luôn viết sai chính tả tiếng Việt' đang có mặt - dấu vết của phương án đã viết lại mà lời giải chưa theo.",
+      "nguon": null,
+      "de_xuat": "Thay vế 'không cố ý giấu ý' bằng câu bác phương án chính tả (lỗi chính tả hiếm và dễ thấy; cái khó thấy là ý bị thêm/bớt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].responses[1].text",
+      "quote": "Có mục tiêu nhưng chưa biết người nghe và độ dài, nên đề nghị bị đẩy về cuối và bài dài.",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên mà mọi requires đều tốt; responses[1] chỉ cần 'goal'. Người chọn đúng mục tiêu và đúng 'đề nghị ở trang hai' nhưng sai người nghe vẫn nhận câu 'chưa biết ... độ dài, đề nghị bị đẩy về cuối' - phản hồi mâu thuẫn với lựa chọn của họ. Tương tự khi chỉ sai phần hình dạng: phản hồi nói chưa biết người nghe dù họ đã chọn.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi riêng cho goal+audience và goal+shape, hoặc viết responses[1] chỉ nói về phần thực sự thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Nó không tính ra 18% từ ghi chú của bạn",
+      "loai": "su-pham",
+      "vi_sao": "Khẳng định tuyệt đối: nếu ghi chú có giá cũ và giá mới, trợ lý hoàn toàn có thể tính ra một tỷ lệ, nên phương án nhiễu 'đã tính từ các dòng còn lại' bảo vệ được trong một số ghi chú. Điều cần dạy là số không có nguồn truy được thì phải kiểm, không phải trợ lý không bao giờ tính.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Dù nó có tự tính từ vài dòng khác, bạn không thấy phép tính đó; số không truy được về ghi chú hay báo giá thì xoá hoặc thay bằng số thật.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Từ ghi chú tới dàn ý dùng được",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list sections[4] (Bước 1-4) và flow sections[5] (Viết mục tiêu, Dán ghi chú, Nhận dàn ý nháp, Bạn chỉnh và kiểm) nói cùng bốn bước hai lần liền nhau, rồi comparison tiếp ngay sau. Cả thân bài chỉ có một heading, nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc biến nó thành đoạn văn giải thích vì sao thứ tự 'quyết định trước, lý do sau'; thêm heading dạng mệnh đề trước comparison và trước phần kiểm số liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Người nghe cần thứ tự khác: điều họ cần quyết định trước, lý do sau.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài (vì sao đặt đề nghị lên đầu, vì sao trợ lý thiếu bối cảnh thì chỉ chia ghi chú cho cân đối) chỉ được nêu một câu, không giải thích bước nào; phần giải thích thật nằm rải ở explanation của câu mở đầu và quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối: người bận đánh giá lý do dựa trên đề nghị; trợ lý không có tín hiệu nào để xếp hạng ý nên giữ thứ tự đầu vào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Con số dùng tạm được, vì người nghe sẽ không kiểm lại đâu",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu bị loại ngay vì là thái độ chứ không phải nhầm lẫn thật; tương tự quiz[4].options[1] 'Trợ lý luôn viết sai chính tả' và quiz[4].options[3] 'chỉ nhớ được ba dòng đầu' - quiz thành hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Con số đúng nếu trợ lý ghi kèm nguồn ở chú thích'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu đầu nêu mục tiêu",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí (Câu đầu/Câu thứ hai/câu thứ ba/câu cuối); practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án theo nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu và quiz đều là tình huống áp dụng thật (sếp 10 phút, số liệu bịa) và scenario đi đúng hai sai lầm chính của bài.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài mỏng - một heading, list và flow lặp cùng bốn bước."
+}

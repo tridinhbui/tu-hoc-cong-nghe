@@ -1,0 +1,117 @@
+{
+  "slug": "du-an-nho-don-dep-tai-khoan-va-bat-hai-lop-cho-ba-tai-khoan",
+  "id": 2734,
+  "unit": "L155-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Nhờ IT cấp quyền riêng cho đồng nghiệp đó",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nói gì về chia sẻ mật khẩu hay tài khoản dùng chung; việc xin quyền riêng (và lý do: biết ai làm gì, thu hồi được) chỉ có ở keyTakeaways \"xin quyền riêng thay vì đưa chìa\". Bài 12 của chặng dạy \"không chia sẻ mật khẩu\" nhưng không dạy cấp quyền riêng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào đoạn \"Ba bước cho mỗi tài khoản\" hoặc khối list: tài khoản chung thì xin quyền riêng, vì quyền riêng thu hồi được còn mật khẩu đã đưa thì không.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Nó dùng để đặt lại mật khẩu của nhiều tài khoản khác",
+      "loai": "quiz",
+      "vi_sao": "Cơ chế email đặt lại được mật khẩu nơi khác không có trong thân bài này (chỉ có \"kéo theo nhiều tài khoản khác\" trong explanation câu mở đầu); nó được dạy ở bài 12 mat-khau-manh-la-mat-khau-dai-de-nho-khong-lap. Dự án tổng hợp nên nhắc lại lý do khi xếp email lên đầu.",
+      "nguon": null,
+      "de_xuat": "Trong flow bước \"Chọn ba\", thêm: email đứng đầu vì ai giữ email thì bấm \"quên mật khẩu\" được ở mọi nơi khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Tuyên bố toàn bộ tài khoản của bạn đã an toàn tuyệt đối",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu của câu này (tuyên bố an toàn tuyệt đối, đăng ảnh cài đặt bảo mật lên mạng xã hội) là nhiễu vô nghĩa theo luật 4: không người học nào chọn, câu bốn phương án thành câu hai phương án. quiz[1].options[2] \"Vì email là tài khoản duy nhất có thể bật xác thực hai lớp\" cũng cùng kiểu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: \"Đổi tiếp ngay mọi tài khoản còn lại trong tối nay\", \"Tắt lớp hai ở tài khoản ít dùng cho đỡ phiền\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba bước cho mỗi tài khoản",
+      "loai": "bien-tap",
+      "vi_sao": "Bài tự mâu thuẫn về số việc: whyItMatters và keyTakeaways nói \"hai việc mỗi tài khoản\", heading nói ba bước, summary.formula liệt kê ba thứ.",
+      "nguon": null,
+      "de_xuat": "Chọn một con số (ba: mật khẩu riêng, lớp hai, mã dự phòng) và sửa whyItMatters, keyTakeaways cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "đặt mật khẩu dài, riêng, bật xác thực hai lớp, rồi cất mã dự phòng ở chỗ riêng.",
+      "loai": "su-pham",
+      "vi_sao": "Dự án không nói mật khẩu mới dài và riêng sẽ được nhớ bằng gì (trình quản lý mật khẩu ở bài 12), và không nói vì sao phải đổi: mật khẩu đang dài, riêng, chưa lộ thì đổi không thêm gì. Người làm theo dễ đặt ba mật khẩu dài rồi ghi ra giấy hoặc quên.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu: lưu mật khẩu mới vào trình quản lý mật khẩu; chỉ đổi cái đang dùng lại hoặc quá ngắn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Ba tài khoản làm chắc hơn ba mươi tài khoản làm dở.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như chép nguyên callout sections[5] \"Ba tài khoản làm xong an toàn hơn ba mươi tài khoản làm dở.\"; closing không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc khác, vd. nối sang bài sau hoặc nói phần còn lại có lịch là điều biến dự án thành thói quen.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Ưu tiên email chính, ngân hàng, hệ thống công ty.",
+      "loai": "su-pham",
+      "vi_sao": "Cuối bài là list → comparison → closing: ba khối liệt kê liền nhau, không đoạn nối (chuẩn mục 2 luật 1); list chép lại các bước flow đã có. Cả bài chỉ một heading.",
+      "nguon": null,
+      "de_xuat": "Bỏ list (nội dung đã có trong flow) hoặc thay bằng một paragraph nói vì sao làm dần lại an toàn hơn; thêm heading dạng mệnh đề trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.all.text",
+      "quote": "Bạn mất hết buổi chiều",
+      "loai": "bien-tap",
+      "vi_sao": "Scenario mở bằng \"Bạn có 30 phút rảnh\" rồi nhánh này nói mất hết buổi chiều; application và practicePrompt nói 20 phút, whyItMatters nói một buổi chiều. Ngân sách thời gian lệch nhau trong cùng bài.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một khung thời gian.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; tệp JSON đọc hợp lệ qua python3 -m json.tool."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý chính chọn ít mà làm chắc được cụ thể hoá thành một việc làm được ngay, và scenario đặt đúng cái bẫy mã dự phòng nằm chung điện thoại.",
+  "giong_van": "Giọng thân thiện, câu ngắn, nhưng bài lặp cùng một ý ở callout, list, comparison và closing nên đọc như một bảng kiểm hơn là lời giải thích."
+}

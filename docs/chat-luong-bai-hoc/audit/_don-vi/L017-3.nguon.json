@@ -1,0 +1,33 @@
+{
+  "unit": "L017-3",
+  "claims": [
+    {
+      "slug": "loi-va-ngoai-le-trong-javascript",
+      "where": "sections[5].items[2]; quiz[3].options[3] (correct); keyTakeaways[3]; summary.action",
+      "quote": "Gắn một bộ bắt lỗi toàn cục để ghi lại mọi lỗi không được bắt ở đâu cả, và gửi chúng về máy chủ.",
+      "claim": "Một bộ bắt lỗi toàn cục nhận mọi lỗi không được bắt.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/error_event", "trich": "only generated for script errors thrown synchronously"},
+        {"url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/unhandledrejection_event", "trich": "sent to the global scope ... when a JavaScript Promise that has no rejection handler is rejected"}
+      ],
+      "de_xuat": "Nói rõ trình duyệt có hai sự kiện toàn cục: 'error' cho lỗi ném đồng bộ (kể cả trong hàm gọi lại, hẹn giờ) và 'unhandledrejection' cho Promise bị từ chối không ai bắt, kể cả throw trong hàm async. Muốn bắt 'mọi' lỗi phải gắn cả hai. Quiz[3] có thể giữ ý 'lưới an toàn cuối cùng' nhưng bỏ chữ 'mọi' hoặc nêu cả hai sự kiện.",
+      "ghi_chu": "Bài không nhắc unhandledrejection, Promise hay async ở chỗ nào; bài sau chuyển sang cú pháp async/await - đúng loại lỗi mà handler 'error' một mình bỏ sót. Lỗi từ script khác nguồn còn bị che thành 'Script error.' (kiến thức chung, chưa mở nguồn xác nhận trong lượt này). Ý về lưới an toàn/ghi lại/không nuốt lỗi là đúng."
+    },
+    {
+      "slug": "vi-sao-trinh-duyet-khong-dung-cho",
+      "where": "application.secondary (liên quan: realWorldExample.description, sections - 'không cuộn được, không bấm được')",
+      "quote": "Sau đó thử cuộn trang trong lúc vòng lặp đang chạy. Cảm giác đơ đó chính là thứ người dùng gặp khi bạn viết mã chặn luồng chính.",
+      "claim": "Khi luồng chính bị một vòng lặp đồng bộ chặn, người học sẽ không cuộn được trang.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://developer.chrome.com/blog/inside-browser-part4", "trich": "Compositor thread can create a new composite frame completely independent of the main thread."},
+        {"url": "https://firefox-source-docs.mozilla.org/gfx/AsyncPanZoom.html", "trich": "can continuously composite previously rendered content"}
+      ],
+      "de_xuat": "Đổi thí nghiệm sang thứ chắc chắn đơ: bấm một nút, gõ vào ô nhập, bôi đen chữ, hoặc xem hoạt ảnh do JavaScript điều khiển trong lúc vòng lặp chạy. Nếu giữ việc cuộn, thêm một câu: trình duyệt hiện đại thường vẫn cuộn được nhờ luồng tổng hợp (compositor), trừ khi trang gắn trình nghe wheel/touch không passive - nhưng nút bấm và mọi mã JavaScript thì đứng.",
+      "ghi_chu": "Chrome (threaded scrolling) và Firefox (APZ) cuộn trên luồng compositor, không chờ luồng chính, ngoài vùng có trình nghe sự kiện chặn (non-fast scrollable region). Người học làm đúng thí nghiệm rất có thể vẫn cuộn được trang và thấy mâu thuẫn với bài. Safari cũng cuộn bất đồng bộ nhưng chưa mở nguồn xác nhận. Hết hạn mức WebSearch giữa chừng; hai nguồn trên mở trực tiếp bằng WebFetch."
+    }
+  ]
+}

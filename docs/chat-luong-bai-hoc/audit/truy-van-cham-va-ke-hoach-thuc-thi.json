@@ -1,0 +1,140 @@
+{
+  "slug": "truy-van-cham-va-ke-hoach-thuc-thi",
+  "id": 287,
+  "unit": "L024-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Ở mạng giữa ứng dụng và cơ sở dữ liệu, cần đặt hai bên gần nhau hơn về mặt vật lý",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải tự nói \"phần lớn ba giây kia là chi phí đi lại giữa hai bên\" - tức thời gian đúng là nằm ở mạng. Một người hiểu bài bảo vệ được phương án này: giảm độ trễ khứ hồi thì trang nhanh lên rõ rệt. Nhiễu cũng đúng một phần; đáp án tốt hơn vì sửa gốc (số lượt), nhưng câu hỏi \"Vấn đề ở đâu?\" không phân biệt.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Sửa ở đâu thì hiệu quả và bền nhất?\" hoặc đổi nhiễu thành một nguyên nhân không khớp số liệu (ví dụ \"một truy vấn đơn lẻ đang quét toàn bảng\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.text",
+      "quote": "Bộ tối ưu chọn kế hoạch dựa trên thống kê, nên thống kê cũ dẫn tới chọn sai - và cách chữa là cập nhật thống kê, không phải thêm chỉ mục.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giản hoá không báo trước: ước tính lệch còn do các cột tương quan, hàm bọc cột trong WHERE, tham số khác nhau mỗi lần chạy... không phải chỉ thống kê cũ. keyTakeaways[3] còn viết thành định nghĩa \"lệch xa ước tính nghĩa là thống kê đã cũ\" - người học chạy ANALYZE mà không đổi được gì.",
+      "nguon": null,
+      "de_xuat": "Viết \"nguyên nhân hay gặp nhất là thống kê cũ (ANALYZE), nhưng không phải duy nhất\" và sửa keyTakeaways[3] cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Nó cho biết cơ sở dữ liệu định lấy dữ liệu theo cách nào và ước tính mỗi bước tốn bao nhiêu. Có hai dạng: dạng ước tính đọc được ngay, và dạng chạy thật cho cả số hàng thực tế.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không nêu tên lệnh nào (EXPLAIN / EXPLAIN ANALYZE) và nói kế hoạch có ước tính chi phí, số hàng - trong khi sim của chính bài dùng EXPLAIN QUERY PLAN của SQLite, vốn chỉ in SCAN/SEARCH, không có chi phí hay số hàng, và SQLite không có dạng \"chạy thật\". Dấu hiệu thứ hai của bài vì vậy không thực hành được trong công cụ bài đưa ra.",
+      "nguon": null,
+      "de_xuat": "Gọi tên: PostgreSQL có EXPLAIN (ước tính) và EXPLAIN ANALYZE (chạy thật, có số hàng thực tế); SQLite chỉ có EXPLAIN QUERY PLAN cho biết quét hay dùng chỉ mục.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Đây là lỗi N cộng một, và nó phổ biến hơn mọi nguyên nhân khác cộng lại.",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định định lượng không có nguồn và khó bảo vệ; cùng ý ở subtitle và keyTakeaways[0] (\"nguyên nhân phổ biến nhất\").",
+      "nguon": null,
+      "de_xuat": "Hạ xuống \"một trong những nguyên nhân hay gặp nhất ở ứng dụng dùng ORM\" hoặc dẫn nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].starter",
+      "quote": "db.set_trace_callback(dem)",
+      "loai": "ma",
+      "vi_sao": "Bài tập qua được bằng cách dời truy vấn khách lên TRƯỚC dòng set_trace_callback, nạp hết tên vào dict rồi tra trong vòng lặp - đã chạy, in đúng expectedOutput với \"Số câu lệnh: 1\". Ngoài ra cách sửa thứ hai bài dạy hợp lệ (một truy vấn theo danh sách mã) cho 2 câu lệnh và bị chấm trượt, dù task có ghi rõ \"một câu JOIN duy nhất\".",
+      "nguon": null,
+      "de_xuat": "Đặt set_trace_callback ngay sau khi tạo bảng và đặt phần cần sửa trong một hàm; hoặc chấp nhận ≤ 2 câu lệnh để cả hai cách sửa của bài đều qua.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].series[1].expr",
+      "quote": "t * 2",
+      "loai": "su-pham",
+      "vi_sao": "Nhãn ghi \"lấy tất cả trong 1 lần\" nhưng biểu thức là 2t mà caption không giải thích vì sao gấp đôi (truy vấn ghép nặng hơn? hai truy vấn theo danh sách mã?).",
+      "nguon": null,
+      "de_xuat": "Thêm vào caption: \"giả sử câu ghép tốn gấp đôi một truy vấn đơn\" hoặc đổi nhãn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Và thư viện ánh xạ đối tượng thường giấu lượt truy vấn sau một phép truy cập thuộc tính trông hoàn toàn vô hại.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Thư viện ánh xạ đối tượng\" là dịch tự chế cho ORM, không kèm từ gốc; câu này lặp gần nguyên văn ở quiz[0].explanation và realWorldExample.description. Đoạn quét toàn bảng (sections[8]) cũng chép nguyên vào quiz[4].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết \"ORM (thư viện ánh xạ đối tượng)\" lần đầu, và cho realWorldExample một ví dụ cụ thể (ví dụ post.author trong Django/Rails).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lựa chọn kia đều làm mỗi truy vấn nhanh hơn",
+      "loai": "quiz",
+      "vi_sao": "Không đúng với phương án chạy song song: song song không làm mỗi truy vấn nhanh hơn, nó giảm thời gian chờ tổng. Lý do chung đúng là \"số lượt vẫn tăng theo dữ liệu\".",
+      "nguon": null,
+      "de_xuat": "Viết \"Ba lựa chọn kia làm từng truy vấn rẻ hơn hoặc chờ ít hơn, nhưng số lượt vẫn tăng theo dữ liệu\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.action",
+      "quote": "Bật ghi nhật ký truy vấn rồi tải một trang và đếm số truy vấn nó gây ra.",
+      "loai": "su-pham",
+      "vi_sao": "Diagram và closing đặt \"đo trước\" làm bước một, nhưng thân bài không dạy đo thế nào (nhật ký truy vấn, slow query log, công cụ đếm truy vấn của ORM); người học chỉ gặp nó ở summary/application.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[4] hoặc callout: bật log truy vấn của ORM/CSDL và đếm số truy vấn mỗi trang.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như thiết kế: in \"Số câu lệnh: 101\"."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput, \"Số câu lệnh: 1\"."
+    },
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Biến thể: nạp tên khách vào dict trước set_trace_callback - cũng in đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đây là lỗi N cộng một, và nó phổ biến hơn mọi nguyên nhân khác cộng lại. - có số liệu nào cho tỷ lệ này không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "N+1 được dạy bằng một bài tập đếm số câu lệnh thật qua set_trace_callback và một chart có tham số, nên người học thấy số lượt tăng theo dữ liệu chứ không chỉ đọc.",
+  "giong_van": "Câu ngắn, có lập luận vì sao/khi nào (quét toàn bảng không phải lúc nào cũng xấu), nhưng lặp nguyên văn nhiều giữa thân bài, quiz và realWorldExample, và dùng dịch tự chế cho ORM."
+}

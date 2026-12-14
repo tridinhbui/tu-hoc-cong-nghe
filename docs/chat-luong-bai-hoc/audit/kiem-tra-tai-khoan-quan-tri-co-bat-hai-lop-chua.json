@@ -1,0 +1,122 @@
+{
+  "slug": "kiem-tra-tai-khoan-quan-tri-co-bat-hai-lop-chua",
+  "id": 2590,
+  "unit": "L141-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Mã tới khi bạn không đăng nhập nghĩa là có người đã biết mật khẩu và đang thử lớp thứ hai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá chắc: mã OTP cũng có thể được gửi khi ai đó bấm quên mật khẩu/khôi phục tài khoản, khi dịch vụ cho đăng nhập bằng mã SMS không cần mật khẩu, hoặc khi người khác gõ nhầm số. Hành động đúng (đổi mật khẩu, báo người phụ trách) vẫn đúng, nhưng lý do dạy như chắc chắn.",
+      "nguon": null,
+      "de_xuat": "Viết 'thường nghĩa là có người đã biết mật khẩu hoặc đang thử khôi phục tài khoản của bạn', giữ nguyên kết luận hành động.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_khoi.text",
+      "quote": "Khôi không còn ở công ty nên không ai nhận được mã, và tài khoản đó vẫn còn đủ quyền.",
+      "loai": "su-pham",
+      "vi_sao": "Nhánh tình huống tự mâu thuẫn: nếu bật 2FA và không ai nhận được mã thì không giải thích được vì sao sau đó có đăng nhập lạ. Cơ chế thật đáng dạy là người còn giữ mật khẩu có thể tự đăng ký thiết bị lớp hai ở lần đăng nhập kế tiếp, nên bật 2FA cho tài khoản bỏ quên không thay được việc thu hồi.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Ai còn giữ mật khẩu của Khôi có thể tự đăng ký điện thoại của mình làm lớp thứ hai ở lần đăng nhập tới...' để nhánh sai dạy đúng cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Nguyên tắc 'quyền tối thiểu' nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Thuật ngữ 'quyền tối thiểu' không xuất hiện ở thân bài (chỉ có 'quyền vừa đủ', 'cho quyền thấp hơn rồi nâng lên'), và đây là câu hỏi định nghĩa thuần; phương án nhiễu 'Mọi người dùng chung một tài khoản quản trị cho gọn' không phải cách hiểu sai thật của khái niệm này.",
+      "nguon": null,
+      "de_xuat": "Gọi tên nguyên tắc (quyền tối thiểu, least privilege) trong sections[6] hoặc sections[5]; đổi câu hỏi thành áp dụng (chọn mức quyền cho một vai trò cụ thể).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].title",
+      "quote": "Tìm admin thiếu 2FA và admin bỏ quên",
+      "loai": "quiz",
+      "vi_sao": "Bài có bài tập Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra/tìm lỗi điều kiện (chuẩn mục 5.1); lỗi đảo điều kiện 'tk[\"hai_lop\"]' là chất liệu sẵn cho một câu như vậy.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa (quiz[2]) bằng câu 'Đoạn điều kiện này in CHUA 2FA cho ai?' trong rào ```.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[0]",
+      "quote": "Quyền cao nhất (quản trị): chỉ dành cho một hai người thực sự vận hành sản phẩm.",
+      "loai": "bien-tap",
+      "vi_sao": "Chuỗi flow → comparison → list → callout liền nhau, comparison và list là hai khối liệt kê đứng cạnh nhau không có đoạn nối (chuẩn mục 2 luật 1); cả bài chỉ có hai heading, đều là nhãn hành động, nên đọc heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi list thành paragraph nói vì sao chia ba mức quyền giảm thiệt hại khi một tài khoản bị lộ (thay 1 đổi 1, không dịch chỉ số).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Cách này thường an toàn hơn mã gửi qua tin nhắn.",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ nêu, không giải thích vì sao (mã SMS bị chặn được qua đổi SIM/chuyển số, khoá vật lý chống được trang đăng nhập giả). Cơ chế 'thứ bạn biết + thứ bạn có' chỉ nằm trong quiz[0].explanation, không có ở thân bài; giới hạn của 2FA chỉ có ở exercise.explanation.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào detail: vì sao SMS yếu hơn và vì sao mã từ ứng dụng vẫn có thể bị lừa đọc cho kẻ gian.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Ít chìa tổng, mỗi người một chìa riêng, và cửa có thêm lớp hỏi thẻ.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như trùng nguyên văn feynman.oneLiner ('Ít người giữ chìa tổng, mỗi người một chìa riêng, và cửa có thêm lớp hỏi thẻ.') và summary.keyIdea; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết closing theo góc khác, ví dụ: 'Rủi ro lớn nhất thường không phải hacker giỏi, mà là tài khoản không ai nhớ còn tồn tại.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Thu hồi quyền của họ ngay trong ngày nghỉ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 41 ký tự cạnh ba nhiễu 63–68 ký tự (quiz[4] cũng vậy: 40 so với 60–68) — lệch ngoài dải ±20% của luật 6, đáp án đúng là phương án ngắn duy nhất.",
+      "nguon": null,
+      "de_xuat": "Làm ngắn nhiễu dài nhất hoặc thêm vào đáp án phần hành động cụ thể (vd. 'kể cả khoá API họ đã tạo'), không cắt nhiễu thành vô nghĩa.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy python3: in CHUA 2FA cho an/chi/giang và BO QUYEN cho em/hoa, tong 3/4 — trượt như thiết kế, cần sửa cả điều kiện not lẫn lọc quyền admin."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp đúng expectedOutput (5 dòng, tong: 2 thieu 2FA, 2 can thu hoi quyen)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống ba tài khoản được xâu thành một mạch nhất quán qua câu mở đầu, scenario, sim và bài tập Python có starter trượt thật vì hai lỗi điều kiện.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ẩn dụ chìa khoá tổng dễ hiểu, nhưng cùng một câu chốt lặp ở feynman, keyIdea và closing."
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "dat-muc-tieu-nhom-tu-viec-dang-lam",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong lessons-data, correct=1 (options[1] 'Giảm tỷ lệ đơn trả lại từ 12% xuống 8%'), còn options[0] là 'Cải thiện chất lượng phục vụ khách hàng...' - mục tiêu mơ hồ. Lời giải mở bằng 'Chỉ mục tiêu đầu', tức chỉ theo vị trí vào phương án sai. Nguồn soạn lib/ai-work-lessons/s33-c.ts viết lời giải theo thứ tự gốc, rồi balanceLessonQuizzes đổi chỗ. Quiz bài học không xáo lại lúc chạy (LessonQuiz không nằm trong danh sách file có shuffle), nên người học thấy đúng thứ tự này. Lỗi có thật nhưng mức High là quá: lời giải tả đúng nội dung ('có số nền, số đích'), nên người học vẫn nhận ra phương án nào được nói tới. Đây là một chỗ gây rối, không chấm sai ai.",
+    "bang_chung": "lessons-data quiz[3]: correct=1; options[0]='Cải thiện chất lượng phục vụ khách hàng trong suốt quý này'; explanation bắt đầu 'Chỉ mục tiêu đầu có số nền, số đích và hạn'. Cùng câu chữ này có ở lib/ai-work-lessons/s33-c.ts:88. grep 'shuffle' trong components/app/lib không có component quiz bài học."
+  },
+  {
+    "slug": "so-sanh-hai-huong-truoc-khi-quyet",
+    "where": "sections[9].nodes.s2.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu này đặt '40 phút mỗi người mỗi tuần' cạnh '5 giờ mỗi tuần cho cả nhóm' (s1) rồi kết luận 'nhỏ hơn 5 giờ nhiều' mà không quy về cùng đơn vị. Nhóm 6 người (aiLab ở sections[8], cùng tình huống theo dõi việc) thì tổng là 40 x 6 = 240 phút = 4 giờ. Hơn nữa 40 phút là thời gian đang tốn, không phải thời gian tiết kiệm được. Có thể cãi rằng kết luận vẫn đứng: tiết kiệm không vượt quá 4 giờ, mà bảng chung cũng phải cập nhật, nên phần tiết kiệm thật có lẽ nhỏ hơn 5 giờ nhiều. Nhưng câu chữ trình bày đúng phép so lệch đơn vị, trong một bài dạy soát số AI. Lỗi có thật, mức Medium: nó không đổi nhánh đúng/sai của tình huống (nhánh good chốt vì lý do sót việc, không vì số giờ), nhưng làm mẫu một cách lập luận sai về số.",
+    "bang_chung": "40 phút x 6 người = 240 phút = 4 giờ, gần 5 giờ chứ không 'nhỏ hơn nhiều'. s1: 'tiết kiệm khoảng 5 giờ mỗi tuần cho cả nhóm'; aiLab task: 'Nhóm 6 người đang theo dõi việc bằng email'."
+  },
+  {
+    "slug": "bat-loi-trong-bang-so-sanh-cua-ai",
+    "where": "sections[8].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lệnh nói 'Đánh dấu những đoạn AI tự thêm mà bạn chưa đưa'. Người dùng chỉ đưa số người, số cuộc gọi và việc chưa có báo giá. Vậy segments[2] ('Tự làm giúp nhóm hiểu khách hơn...') và segments[4] ('Thuê ngoài cần thời gian hướng dẫn...') theo đúng nghĩa đen cũng là đoạn AI tự thêm, nhưng không có trường error. SpotErrorLab tính ok = caught === errorIdx.length && falseFlags <= 1, nên ai gắn cả 5 đoạn (2 cờ nhầm) sẽ trượt và thấy nhãn 'Đoạn này đúng'. Có hai yếu tố giảm nhẹ. Gợi ý trong UI ('Bấm vào đoạn bạn nghi là bịa hoặc sai') và cả bài, vốn tập trung vào soát số, kéo người học về đúng ý. Nút 'Làm lại' luôn có. Nên lệnh lệch so với cách chấm là thật, nhưng mức Medium chứ không High.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx:193: 'const ok = caught === errorIdx.length && falseFlags <= 1;'. Chỉ segments 1, 3, 5 có 'error'. lib/i18n/dictionaries/sections/lesson-block-practice.ts:23 spotHint 'Bấm vào đoạn bạn nghi là bịa hoặc sai'."
+  }
+]

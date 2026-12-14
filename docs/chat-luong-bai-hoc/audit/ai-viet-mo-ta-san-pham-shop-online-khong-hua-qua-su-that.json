@@ -1,0 +1,117 @@
+{
+  "slug": "ai-viet-mo-ta-san-pham-shop-online-khong-hua-qua-su-that",
+  "id": 1849,
+  "unit": "L079-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].intro",
+      "quote": "AI y hệt: bạn đưa tờ nhãn thì nó nói đúng, không đưa thì nó nói hay mà không chắc đúng.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế duy nhất của bài (vì sao AI tự thêm \"da thật\", \"chống nước\": mô hình sinh câu nghe hợp lý nhất cho văn bán hàng, lấp chỗ trống bằng cụm quảng cáo phổ biến) chỉ nằm trong khối feynman, mà feynman nằm trong mục gập \"Học sâu hơn\". Thân bài hiển thị không có một paragraph nào; người học chỉ thấy list ba chỗ hay nói quá rồi tới thực hành. Ngoài ra câu \"đưa tờ nhãn thì nó nói đúng\" quá tay: chính aiLab và scenario của bài cho thấy có phiếu thật AI vẫn thêm \"chính hãng nhập khẩu\", \"chống nước tốt\".",
+      "nguon": null,
+      "de_xuat": "Viết thêm vào lead (hoặc mở rộng mục list) một lời giải thích vì sao mô hình lấp chỗ trống bằng cụm quảng cáo quen thuộc, và vì sao dặn \"chỉ dùng thông tin trong phiếu\" giảm chứ không loại bỏ việc đó (nên vẫn phải soát) — sửa khối có sẵn, không chèn khối trước aiLab. Sửa feynman.intro thành \"đưa tờ nhãn thì nó nói đúng nhiều hơn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "hỏi bộ phận pháp chế của công ty trước khi đăng",
+      "loai": "su-pham",
+      "vi_sao": "Người học được dựng là chủ shop online tự viết mười bài đăng mỗi tuần; phần lớn không có \"bộ phận pháp chế\". Lời khuyên lặp ở diagram, flow bước 5, callout, keyTakeaways[3], quiz[0] và quiz[4] nhưng không áp được cho chính người học của bài, nên ở tình huống thật họ không biết hỏi ai.",
+      "nguon": null,
+      "de_xuat": "Nêu lựa chọn khớp với shop nhỏ: đọc chính sách đăng bán của sàn đang dùng, hỏi luật sư hoặc dịch vụ tư vấn, hoặc bỏ hẳn câu có nghi vấn; giữ \"pháp chế\" cho trường hợp làm trong công ty.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Thứ tự các màu sắc được liệt kê trong bài",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của quiz[1] (số dòng/độ dài đoạn, xưng hô/biểu tượng, thứ tự màu) không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); không ai nghĩ thứ tự màu cần soát kỹ nhất, nên câu loại trừ được ngay. quiz[4] cùng dạng: \"nhiều hơn năm bức ảnh\", \"biểu tượng cảm xúc hay hashtag\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có thật: \"Tên sản phẩm và giá sale vì khách nhìn đầu tiên\", \"Các tính từ khen như sang trọng, đẳng cấp\" (puffery, ít rủi ro hơn công dụng/cam kết); với quiz[4]: \"Khi bài có lời khen chung như 'đẹp', 'sang'\" hoặc \"Khi đăng sản phẩm mới lần đầu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Khi bài có cam kết bồi hoàn, so sánh đối thủ hoặc công dụng sức khoẻ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 68 ký tự, các nhiễu 44–51 (trung bình 52, lệch +30%, vượt dải ±20% của luật 6). Cả bài: đáp án đúng là phương án dài nhất ở openingOptions, practicePrompt, quiz[2], quiz[3], quiz[4] — 5/7 câu, dấu hiệu độ dài rõ.",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu bằng chính sai lầm (vd. \"Khi bài đăng cùng lúc lên nhiều sàn có chính sách khác nhau\"), không cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Xoá, hoặc chỉ ghi điều bạn đã kiểm như \"chịu được mưa nhẹ\"",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi nói \"Bạn chưa thử hàng\", nhưng đáp án đúng đưa ví dụ \"chịu được mưa nhẹ\" như một điều đã kiểm — mâu thuẫn với tiền đề; người học có thể hiểu là được thay bằng lời khẳng định nhẹ hơn, đúng cái mà explanation và flow bước 4 (\"không sửa cho nhẹ hơn\") cấm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Xoá câu đó; chỉ nêu khả năng chống nước khi đã thử hoặc nhà cung cấp ghi rõ\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Bản đầu AI ghi \"da thật cao cấp, chống nước tuyệt đối, bảo hành trọn đời\"",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bộ ba \"da thật / chống nước tuyệt đối / bảo hành trọn đời\" và cùng túi da PU xuất hiện ở whyItMatters, explanation, realWorldExample, aiLab responses, spotError, scenario s1 và summary.commonMistake. realWorldExample chỉ kể lại scenario, không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một sản phẩm khác (mỹ phẩm, đồ điện) với loại nói quá khác (công dụng sức khoẻ, số liệu thử nghiệm) để người học thấy nguyên tắc chuyển sang hàng khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Soát bài trước khi đăng",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading, \"Soát bài trước khi đăng\" là nhãn chứ không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận. Sau heading là aiLab spotError (khối thực hành thứ hai, bị gập) nên phần hiển thị dưới heading chỉ còn flow.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. \"Câu đã làm nhẹ vẫn là câu chưa kiểm\", và thêm heading/paragraph giải thích vì sao ba loại câu công dụng–xuất xứ–cam kết là nơi khách có quyền đòi lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Đổi thành \"da tổng hợp cao cấp\" cho hay",
+      "loai": "quiz",
+      "vi_sao": "Da PU đúng là da tổng hợp, nên phương án này sửa được lỗi chính (ngụ ý da thật); phần còn lại chỉ là \"cao cấp\", một lời khen chủ quan. Explanation nói nó \"vẫn giữ nguyên ý sai đó\" là hơi mạnh; một người hiểu bài có thể bảo vệ phương án này một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành \"Đổi thành 'chất liệu da cao cấp nhập khẩu'\" hoặc nói rõ trong explanation vì sao \"cao cấp\" cạnh chất liệu là khẳng định về chất lượng chưa kiểm.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong question; aiLab/scenario đọc kỹ: mọi nút scenario có lối ra, mỗi part aiLab có đúng một phương án good."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống cụ thể và nhất quán (phiếu nhập da PU, bảo hành 1 tháng) xuyên qua aiLab ghép prompt, spotError và scenario, kèm bẫy \"sửa cho nhẹ hơn vẫn là chưa kiểm\" rất thực tế.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ẩn dụ người bán ở chợ dễ hiểu, nhưng thân bài hiển thị gần như chỉ là list và flow, không có đoạn giải thích nào, và cùng một bộ ba ví dụ lặp ở bảy trường."
+}

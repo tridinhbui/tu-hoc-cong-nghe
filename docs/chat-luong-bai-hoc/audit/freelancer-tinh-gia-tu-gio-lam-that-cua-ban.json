@@ -1,0 +1,123 @@
+{
+  "slug": "freelancer-tinh-gia-tu-gio-lam-that-cua-ban",
+  "id": 2225,
+  "unit": "L104-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "subtitle",
+      "quote": "Ghi lại ba việc gần nhất, để AI làm phép tính, còn con số giờ là của bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với Bài 4 cùng chặng (freelancer-nhan-hay-tu-choi-mot-viec-moi): 'Đừng để AI cộng chia giá theo giờ; hãy tự tính hoặc dùng bảng tính.' Bài này lại xếp AI vào vai 'chiếc máy tính' (closing, feynman 'Ai làm phép tính: AI, bạn kiểm lại'). Người học đi qua hai bài nhận hai quy tắc ngược nhau cho cùng một phép tính giá theo giờ.",
+      "nguon": null,
+      "de_xuat": "Thống nhất cho cả chặng: được nhờ AI tính, nhưng bắt AI ghi phép tính từng bước và tự kiểm (đúng như callout bài này) — sửa Bài 4 hoặc nói rõ ở đây vì sao khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Bạn chọn giá theo giờ mong muốn",
+      "loai": "su-pham",
+      "vi_sao": "Bài tên là 'tính giá ... thay vì đoán' nhưng thành phần quyết định nhất của công thức — giá theo giờ — vẫn là con số người học tự chọn mà không có cách nào để chọn. Bài không nói giờ không tính tiền được (tìm khách, kế toán, nghỉ), chi phí, thuế hay thu nhập mục tiêu; đó là sai lầm định giá phổ biến nhất của người làm tự do và công thức 'giờ × giá/giờ' che mất nó.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[7] một đoạn: giá theo giờ = thu nhập tháng cần có (kể cả chi phí, khoản để dành thuế) ÷ số giờ tính tiền được trong tháng, và vì sao số giờ tính tiền được thường chỉ khoảng một nửa đến hai phần ba giờ làm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Muốn thêm 20% dự phòng cho giờ sửa thì tính thế nào?",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài yêu cầu giờ ghi lại đã gồm 'giờ làm, giờ sửa, giờ trao đổi' (feynman, list, explanation câu mở đầu), rồi lại cộng 20–25% dự phòng 'cho giờ sửa' (diagram, quiz[1], practicePrompt, realWorldExample). Nếu giờ sửa đã nằm trong số giờ thật thì dự phòng này đếm giờ sửa hai lần; chỉ feynman ('Sửa nhiều lần hơn dự tính') ngầm nói nó là phần biến động. Đồng thời quiz[3] dạy sửa vượt số lần trong giá thì tính riêng — càng không cần dự phòng cho giờ sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi đúng tên: 'dự phòng cho việc lệch so với trung bình (khách sửa nhiều hơn, brief đổi)', và nói rõ một lần trong paragraph vì sao vẫn cần nó khi giờ sửa cũ đã được đếm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cộng tất cả vào, con số thường lớn hơn cảm giác ban đầu gần gấp rưỡi.",
+      "loai": "nguon",
+      "vi_sao": "Một tỷ lệ cụ thể ('gần gấp rưỡi') được nêu như quy luật mà không có nguồn hay ghi là minh hoạ, trong khi các chỗ khác của bài đều ghi 'số liệu minh hoạ'.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ là minh hoạ, hoặc bỏ con số: 'thường lớn hơn cảm giác ban đầu đáng kể'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Nếu hai con số khác nhau, tin phép tính bạn vừa tự làm.",
+      "loai": "su-pham",
+      "vi_sao": "Người tự bấm máy cũng nhầm (gõ sai số, quên dự phòng); quy tắc 'tin phép tính của mình' bỏ qua bước tìm chỗ lệch mà chính scenario và practicePrompt làm mẫu (hỏi lại phép tính, AI sửa một chỗ nhân sai).",
+      "nguon": null,
+      "de_xuat": "Viết: 'Nếu hai con số khác nhau, đặt hai phép tính cạnh nhau và tìm bước lệch trước khi báo giá.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "AI làm phép tính, con số giờ và mức giá theo giờ do bạn quyết.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn ở summary.keyIdea, sections[7] ('bạn đưa dữ liệu, còn nó chỉ tính'), closing ('AI là chiếc máy tính, và bạn là người kiểm'), realWorldExample ('AI chỉ làm phép nhân') và diagram.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở keyTakeaways, viết lại closing để thêm góc nhìn (ví dụ: ghi giờ cho việc tiếp theo ngay từ hôm nay để lần báo giá sau có dữ liệu tốt hơn).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì AI từ chối tính giá nếu bạn chưa ghi đủ ba việc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật mà người học mắc; cùng loại với quiz[2].options[1] 'Dùng luôn con số vì AI làm toán không bao giờ sai' và quiz[0].options[3] 'chắc chắn sai hết' — loại được ngay vì chứa khẳng định tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì giá theo giờ của người khác không áp dụng được cho dịch vụ sáng tạo' hoặc 'Vì chỉ cần giờ làm chính là đủ để định giá'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: (8+10+12)/3×1,2 = 12; 10+20 = 30; (8+10+12)×1,2 = 36 — khớp."
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "(6+9+9)/3 = 8; ×1,25 = 10; ×300 nghìn = 3.000 nghìn = 3 triệu — khớp, khác 2,7 triệu của AI như đề nói."
+    },
+    {
+      "where": "sections[5].series",
+      "ket_qua": "khop",
+      "ghi_chu": "Thử x=2 và 20, rate 100/500, buf 0/50: 'x * rate' và 'x * rate * (1 + buf / 100)' ra 200–15000, không NaN/Infinity; caption ghi số liệu minh hoạ."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI có thể nhầm khi nhân chuỗi nhiều bước dù câu chữ nghe trôi chảy. — với trợ lý AI phổ biến ở 2026-11, nhầm số học đơn giản còn đủ thường gặp để là luật kiểm bắt buộc không (khẳng định hợp lý, chỉ cần tra mức độ)?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "freelancer-nhan-hay-tu-choi-mot-viec-moi",
+      "noi_dung": "Bài 4: 'Đừng để AI cộng chia giá theo giờ; hãy tự tính hoặc dùng bảng tính. AI chỉ nên hỏi'. Bài này: 'để AI làm phép tính', 'AI là chiếc máy tính'."
+    }
+  ],
+  "diem_manh": "Phép tính trung bình × (1 + dự phòng) × giá/giờ được dùng nhất quán ở chart, quiz và practicePrompt, với nhiễu mang đúng phép tính sai (cộng thẳng phần trăm, nhân cả tổng ba việc).",
+  "giong_van": "Câu ngắn, ví dụ đời thường (cơm hộp, chiều thứ Sáu) dễ nghe; heading 'AI làm phép tính, bạn giữ dữ liệu' dẫn được ý, nhưng ý chính lặp ở năm trường."
+}

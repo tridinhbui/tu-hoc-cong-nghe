@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "phong-kham-du-an-nho-bo-to-huong-dan-ba-trang",
+    "where": "openingOptions[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật, đã đọc lại cả bài. openingQuestion hỏi điều gì 'bắt buộc phải có trên mỗi tờ' 'Trước khi in' và khoá đáp án 'Nhãn bản nháp, người duyệt và ngày duyệt'. sections[4] ('Mỗi tờ ghi Bản nháp chờ duyệt...'; 'Chỉ in tờ đã có tên và ngày duyệt'), keyTakeaways[0], realWorldExample ('Chỉ khi quản lý điền tên và ngày, tờ mới được in') và application cũng ngụ ý tờ được in vẫn mang dòng nháp có tên người duyệt. Ngược lại, sections[7].steps[4] viết 'Chỉ sau đó bạn bỏ nhãn nháp và in', sections[6].left viết 'Bỏ nhãn nháp chỉ sau khi người duyệt đồng ý', còn quiz[0].explanation viết 'người bệnh chỉ nên nhận tờ đã bỏ nhãn'. Vì vậy đáp án đúng của câu mở đầu trái với quy trình ở flow. Tôi hạ xuống Medium. Lý do: câu mở đầu chỉ có tính hình thành và không vào điểm. Hậu quả cũng chỉ là phát ra một tờ có chữ 'bản nháp' cạnh tên người duyệt, gây khó hiểu chứ không nguy hiểm. Thông điệp cốt lõi của bài (có người duyệt rồi mới in) vẫn nhất quán. Cách sửa: chọn một mô hình và dùng nó cho mọi chỗ, hoặc bỏ nhãn nháp rồi ghi 'Đã duyệt: tên, ngày', hoặc đổi câu mở đầu thành 'Trước khi gửi duyệt'.",
+    "bang_chung": "Đã đọc lib/lessons-data/phong-kham-du-an-nho-bo-to-huong-dan-ba-trang.json. Bên giữ nhãn khi in: openingQuestion 'Trước khi in, điều gì bắt buộc phải có trên mỗi tờ?' với correctOption=0; keyTakeaways[0]; sections[4].items[3..4]. Bên bỏ nhãn khi in: sections[7].steps[4].detail 'Chỉ sau đó bạn bỏ nhãn nháp và in.'; quiz[0].explanation 'người bệnh chỉ nên nhận tờ đã bỏ nhãn'."
+  },
+  {
+    "slug": "phong-kham-du-an-nho-bo-to-huong-dan-ba-trang",
+    "where": "sections[5] (aiLab 'Soạn tờ hướng dẫn thanh toán').task; lặp lại ở sections[5].parts[0].options[1].text (phương án good) và sections[5].responses[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Nguyên tắc pháp lý cốt lõi đúng, nhưng mức độ bị thổi phồng. (1) Từ 1/7/2022, theo NĐ 123/2020 Điều 4 khoản 1, người bán phải lập hoá đơn mỗi khi bán hàng hoặc cung cấp dịch vụ, kể cả khi người mua không lấy. Nên 'xuất hoá đơn khi khách yêu cầu' là sai với một phòng khám là doanh nghiệp. Tôi không kiểm được NĐ 254/2026 và nguồn EY/MISA/VOV: web search đã hết lượt, thuvienphapluat trả 403, vbpl không tải được nội dung. Nhưng lời buộc không cần tới NĐ 254, vì nghĩa vụ này đã có từ NĐ 123. (2) Người audit bỏ sót ba điều. Thứ nhất, câu này là nguyên văn 'nguồn từ quản lý' trong một tình huống hư cấu của bài tập lắp prompt, bài không khẳng định nó là luật. Thứ hai, câu không sai với mọi phòng khám: hộ kinh doanh dưới ngưỡng phải dùng hoá đơn điện tử có thể chỉ xin hoá đơn lẻ khi phát sinh. Thứ ba, chỗ bài phát ra cho khách thực ra là responses[0], tức kết quả khi chọn đủ ba phần good. responses[0] đã viết lại thành 'Cần hoá đơn: báo với quầy khi thanh toán', câu này đúng luật (khách cần hoá đơn ghi tên/MST thì báo quầy). Chỉ responses[1] giữ câu cũ, và bài tự đánh dấu đó là kết quả thiếu nhãn. Vì vậy người học không bị bắt chép câu sai vào tờ cuối. Sửa nguồn cho an toàn vẫn đáng làm, nên tôi xác nhận ở mức Low.",
+    "bang_chung": "Trong bài: task và parts[0].options[1] chứa 'Xuất hoá đơn khi khách yêu cầu tại quầy.'; responses[0].text (requires src+limit+label) viết 'Cần hoá đơn: báo với quầy khi thanh toán.'; responses[1] (requires src, tự ghi 'không có nhãn nháp') viết 'Xuất hoá đơn khi khách yêu cầu.'. Về luật: NĐ 123/2020/NĐ-CP Điều 4 khoản 1, 'người bán phải lập hóa đơn để giao cho người mua' (dẫn theo hiểu biết, không mở được URL: thuvienphapluat trả 403)."
+  }
+]

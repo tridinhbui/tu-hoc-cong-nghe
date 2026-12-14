@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "chon-cau-truc-va-thuat-toan-theo-bai-toan",
+    "where": "quiz[1].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi chỉ đặt hai thao tác (tra theo khoá, duyệt theo thứ tự khoá) và không nói gì về chèn/xoá. Với hai thao tác đó, mảng đã sắp xếp cho tìm nhị phân O(log n) và duyệt có thứ tự O(n), bằng cây cân bằng (và thân thiện bộ đệm hơn). Lời giải tự thừa nhận 'Mảng đã sắp xếp là lựa chọn tốt nếu dữ liệu ít thay đổi' rồi loại nó bằng điều kiện 'chèn thường xuyên' mà đề không có. Người làm đúng theo đề có thể bị chấm sai. Tôi hạ xuống Medium vì đáp án được chọn (cây) vẫn là câu trả lời tốt nhất trong trường hợp chung và khớp đúng dòng 'Tra theo khoá + duyệt có thứ tự -> Cây tìm kiếm cân bằng' trong bảng conceptTable của bài, nên người học theo bài vẫn chọn được. Cách sửa: thêm 'dữ liệu được chèn liên tục' vào đề.",
+    "bang_chung": "node t.js: mảng đã sắp xếp 1e6 khoá tìm thấy trong 19 bước (log2 n = 19.9); duyệt có thứ tự chỉ là lặp tuần tự (in-order: true). Lời giải: 'Mảng đã sắp xếp là lựa chọn tốt nếu dữ liệu ít thay đổi... cả chèn thường xuyên' - đề không nhắc tới chèn."
+  },
+  {
+    "slug": "chon-cau-truc-va-thuat-toan-theo-bai-toan",
+    "where": "quiz[4].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án C là một lý do có thật, không phải một ngộ nhận: JavaScript (ngôn ngữ của bài tập trong bài) không có sẵn đống, hàng đợi ưu tiên hay map có thứ tự, nên muốn dùng đống thì phải tự cài. Lời giải và đoạn văn trong thân bài chỉ khẳng định lý do 'nhận ra', không bác bỏ C (cũng không bác bỏ D về phỏng vấn); chỉ phương án A bị bài bác bỏ rõ ràng ('bắt đầu từ bảng so sánh độ phức tạp là ngược quy trình'). Vậy về mặt kỹ thuật, nhiễu này đúng. Mức độ thấp vì đây là câu hỏi chọn lý do tốt nhất: thân bài đặt đúng câu hỏi này rồi trả lời bằng phương án B, keyTakeaways cũng nhắc lại, và muốn tự cài một cấu trúc thì trước hết phải nhận ra mình cần nó. Người hiểu bài gần như chắc chắn chọn B. Cách sửa: viết lại C thành một ngộ nhận thật, hoặc thêm chữ 'chủ yếu' vào đề.",
+    "bang_chung": "node t.js: 'PriorityQueue' in globalThis, 'Heap', 'TreeMap', 'SortedMap' đều là false. Thân bài: 'Vì bạn không chọn được thứ mình không biết là có tồn tại' - không câu nào bác bỏ lý do tự cài."
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "slug": "truyen-thong-du-an-nho-bo-ban-tin-ba-so",
+  "id": 2209,
+  "unit": "L102-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].responses[1].text",
+      "quote": "Đúng khung nhưng không có quy tắc cho chỗ thiếu, nên AI bịa",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi requires đều tốt. responses[1] chỉ requires frame, nên người chọn khung tốt + quy tắc tốt + đầu ra kém vẫn nhận lời bình 'không có quy tắc cho chỗ thiếu'; tương tự responses[2] ('Không khung, không quy tắc') hiện cả khi người học đã chọn quy tắc tốt. Đã liệt kê đủ 8 tổ hợp: 3/8 tổ hợp nhận phản hồi nói sai về chính lựa chọn của người học, ở khối thực hành đầu tiên (khối người học thấy).",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi requires [frame, rule] (đầu ra thiếu tên phòng) và requires [rule] (không khung nhưng không bịa số), hoặc viết lại lời bình trong ngoặc của responses[1]/[2] để không khẳng định thiếu quy tắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "Khung cho cả ba số",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có một khối paragraph nào: lead → feynman → heading → list → heading → comparison → flow → aiLab → scenario → closing. Cơ chế cốt lõi (vì sao giữ khung cố định thì khác biệt giữa các số lộ ra chất lượng quy trình, vì sao AI bịa khi được phép 'bổ sung cho hợp lý') chỉ được nêu ở whyItMatters và lời giải quiz, không được giải thích trong thân; phép so sánh nấu ăn nằm ở feynman trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list khung bốn mục giải thích vì sao khung cố định biến ba số thành phép so sánh (cùng biến, khác chỗ tốn giờ), và một paragraph sau comparison giải thích tiêu chí chia việc: AI làm việc chữ kiểm được bằng mắt, người giữ việc cần sự thật ngoài ghi chú.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Việc nào giao AI, việc nào bạn giữ",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có hai heading và cả hai là nhãn ('Khung cho cả ba số', 'Việc nào giao AI, việc nào bạn giữ'), đọc riêng không ra mạch lập luận; không có heading nào cho phần lặp ba số và ghi lại, vốn là ý chính của bài.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, vd. 'Khung cố định biến ba số thành một phép so sánh', 'Chia việc theo câu hỏi: kiểm được bằng mắt hay cần hỏi người', và thêm heading trước flow: 'Bảng ghi chép là thứ làm số sau nhanh hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Ba số liên tiếp theo cùng một khung cho thấy quy trình có ổn không.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng câu whyItMatters ('làm ba số theo cùng một khung mới cho thấy quy trình có chạy ổn hay không'). Cùng ý 'lặp khung + ghi việc giao được' còn lặp ở summary.keyIdea, summary.formula, feynman.oneLiner và closing[0] gần như cùng câu chữ.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways[0] và closing[0] để thêm góc nhìn mới (vd. bảng ghi chép là tài sản bàn giao, hay số sau nhanh hơn vì đã biết chỗ phải sửa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Tự làm tay từ đầu mỗi số mà không ghi lại việc nào giao được.",
+      "loai": "su-pham",
+      "vi_sao": "Bài là dự án có quy trình nhưng không có callout 'Sai lầm thường gặp' trong thân; sai lầm quan trọng nhất (cho AI 'bổ sung cho hợp lý' nên nó bịa ngày và số, quiz[3] hỏi đúng tình huống này) chỉ xuất hiện trong aiLab, còn summary.commonMistake một dòng chưa đủ theo chuẩn mục 2.",
+      "nguon": null,
+      "de_xuat": "Thêm callout 'Bẫy' sau flow: ghi chú thiếu ngày + câu dặn mở cho AI tự điền → bản nháp đầy đủ nhưng có số bịa; cách chặn là câu dặn [cần hỏi] và gạch chân mọi ngày, số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Kết thúc dự án ba số, ghi chép nào có ích nhất cho người kế nhiệm?",
+      "loai": "quiz",
+      "vi_sao": "Ý bàn giao cho người kế nhiệm không có trong thân bài nhìn thấy được: chỉ xuất hiện ở nút good của scenario (khối thực hành thứ hai, nằm trong mục gập 'Học sâu hơn') và keyTakeaways[4]. Flow bước 'Ghi lại và cải tiến' chỉ nói cải tiến cho số sau, không nói bàn giao.",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow bước cuối hoặc một câu trong paragraph mới: ba thứ dùng lại được sau dự án là khung, câu dặn và danh sách việc phải giữ; bản nháp cũ thì không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "AI không học từ bảng của bạn giữa các cuộc trò chuyện",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định tuyệt đối; nhiều trợ lý AI năm 2026 có bộ nhớ giữa các cuộc trò chuyện hoặc chỉ dẫn dự án, nên nếu người dùng dán bảng vào đó thì AI có dùng lại được. Phương án nhiễu vẫn sai nhờ vế 'không còn sai ở số tiếp theo', nên khoá đáp án không bị ảnh hưởng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: 'AI không tự đọc bảng của bạn trừ khi bạn đưa vào, và kể cả có bộ nhớ thì nó vẫn có thể sai ở số sau'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Ghi rõ việc nào giao AI, việc nào giữ, rồi giao thêm phần ghép và đặt tiêu đề",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu và practicePrompt đều có đáp án đúng là phương án dài nhất rõ rệt (77 so với 45–55; 63 so với 30–44 ký tự) và ở vị trí 0 không bị đảo. quiz[0] và quiz[4] lệch dải độ dài (37 bên 71; 36 bên 73), và một số nhiễu yếu ('Vì AI chỉ làm được một khung duy nhất').",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn nhất bằng sai lầm thật (vd. 'Giao cả kiểm chứng cho AI vì AI đã ghép được và bản nháp số một không có lỗi'), không cắt đáp án đúng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[7] aiLab.responses", "ket_qua": "lech", "ghi_chu": "Mô phỏng đúng luật chọn của AiLabBlock.tsx trên cả 8 tổ hợp: 3 tổ hợp nhận phản hồi có lời bình mâu thuẫn với lựa chọn (frame=bad rule=good ×2 → 'không quy tắc'; frame=good rule=good output=bad → 'không có quy tắc cho chỗ thiếu')."},
+    {"where": "sections[8] scenario", "ket_qua": "khop", "ghi_chu": "Duyệt đồ thị từ s1: 5/5 nút tới được, không ngõ cụt, không vòng; một kết good, hai kết bad."}
+  ],
+  "cau_can_tra_nguon": [
+    "AI không học từ bảng của bạn giữa các cuộc trò chuyện — các trợ lý AI phổ biến ở 2026-11 có bộ nhớ giữa cuộc trò chuyện/chỉ dẫn dự án không, và khẳng định tuyệt đối này còn đúng không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab và scenario gắn chặt với tình huống thật của người làm bản tin (AI bịa ngày, ngày họp đổi so với ghi chú) và phân vai AI/người rõ ràng, nhất quán với bài 8 của chặng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài gần như toàn khối liệt kê không có đoạn văn nối, heading là nhãn, và dùng lẫn 'câu dặn' với 'prompt' cho cùng một khái niệm."
+}

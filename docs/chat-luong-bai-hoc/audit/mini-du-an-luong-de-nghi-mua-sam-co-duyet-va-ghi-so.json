@@ -1,0 +1,109 @@
+{
+  "slug": "mini-du-an-luong-de-nghi-mua-sam-co-duyet-va-ghi-so",
+  "id": 2469,
+  "unit": "L128-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4]",
+      "quote": "Luồng ghi nhầm một dòng vào bảng sau khi chạy thật. Bước đầu tiên hợp lý là gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ dạy thử trước khi bật (ba ca thử, người nhận là bạn); không khối nào nói phải làm gì khi luồng đã chạy thật và ghi sai: tạm dừng luồng, sửa dòng, tái hiện lỗi bằng ca thử. Đáp án đúng chỉ có trong explanation của chính câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout hoặc paragraph sau danh sách ca thử: khi luồng thật ghi sai thì tắt luồng trước, sửa dòng bằng tay, rồi dựng lại lỗi bằng một ca [THỬ] để tìm nguyên nhân (không chèn khối mới trước scenario nếu được, sửa văn bản khối có sẵn).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "quá hạn thì có tin báo đơn đang được nhắc",
+      "loai": "su-pham",
+      "vi_sao": "Nhánh quá hạn chỉ dừng ở một tin nhắc, không nói sau đó đơn đi đâu; trong khi bài luong-phe-duyet-don-xin-nghi-mot-cap và phe-duyet-nhieu-cap-va-truong-hop-nguoi-duyet-di-vang dạy 'nhắc một lần, rồi chuyển người thay thế/đường lui'. Lead nhắc 'người thay thế' là thứ vừa học nhưng luồng của mini dự án không dùng tới, nên mạch nối với bài trước chỉ là câu nhắc tên.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ nhánh quá hạn: nhắc người duyệt một lần, hết hạn lần hai thì chuyển người thay thế đã đăng ký; ca thử 3 kiểm cả bước chuyển đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba nhánh kết thúc khác nhau của luồng (duyệt, từ chối, quá hạn)",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá hạn không phải nhánh kết thúc: theo chính sections[5] ('tin nhắc gửi tới người duyệt') và các bài trước, đơn vẫn chờ, được nhắc hoặc chuyển người thay thế rồi cuối cùng vẫn về duyệt/từ chối. Gọi nó là 'kết thúc' (cả ở practicePrompt.explanation) làm mờ cơ chế thời hạn chờ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'ba nhánh khác nhau' hoặc 'ba đường đi', và nói nhánh quá hạn kết thúc ở đâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Sổ mua sắm chỉ ghi khoản đã được duyệt; dòng số tiền không hay dòng huỷ làm bảng rối và dễ bị cộng nhầm.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là một lựa chọn thiết kế được dạy như quy tắc duy nhất mà thân bài không giải thích vì sao; cách phổ biến khác là bảng theo dõi ghi mọi đề nghị kèm cột trạng thái. Chính quiz[3] đòi cột 'trạng thái', và sections[4].steps[3] ghi trạng thái luôn là 'đã duyệt' - người học không thấy cột đó để làm gì nếu chỉ dòng đã duyệt được ghi. Nhiễu 'Ghi dòng mua sắm bình thường rồi đánh dấu là huỷ' vì vậy gần với một thiết kế người hiểu bài có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: vì sao sổ chỉ giữ khoản đã duyệt (tổng chi cộng thẳng được), dấu vết từ chối nằm ở đâu (lịch sử phê duyệt), và cột trạng thái dùng cho các bước sau (đã mua, đã nhận).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Bạn dựng xong luồng đề nghị mua sắm. Việc nào nên làm trước khi bật cho cả phòng?",
+      "loai": "quiz",
+      "vi_sao": "practicePrompt gần như chép lại openingQuestion (cùng tình huống, cùng đáp án 'chạy thử cả ca từ chối/quá hạn', cùng nhiễu 'cho cả phòng dùng rồi sửa theo phản hồi'), và cả hai lại trùng quiz[1]. Ý 'ba ca thử' còn lặp ở whyItMatters, lead, list, keyTakeaways, summary, closing.",
+      "nguon": null,
+      "de_xuat": "Cho practicePrompt hỏi một tình huống áp dụng khác, ví dụ đọc kết quả một ca thử (ca từ chối vẫn sinh dòng mới) và chọn bước luồng bị sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba phần nối lại",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn, không phải mệnh đề; đọc riêng heading không ra dàn ý. Flow, danh sách ca thử, callout và scenario đứng nối nhau không có heading dẫn mạch.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề, ví dụ 'Chỗ luồng hay sai là nhánh không đẹp' trước danh sách ca thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s1.choices",
+      "quote": "Bật luôn cho cả phòng và theo dõi phản hồi trong tuần",
+      "loai": "su-pham",
+      "vi_sao": "Cả hai nút quyết định của scenario đều có lựa chọn sai hiển nhiên ngay sau khi đọc bài (bật luôn / bỏ qua ca 3), nên bài thực hành duy nhất không buộc người học phân biệt điều gì khó.",
+      "nguon": null,
+      "de_xuat": "Cho lựa chọn khó hơn, ví dụ ca 2 cho ra dòng có số tiền 0 trong bảng: sửa bước điều kiện hay xoá dòng bằng tay.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Chính bạn hoặc một đồng nghiệp đã đồng ý, và thư thử gắn nhãn [THỬ]",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections[5], sections[6]) chỉ nói người nhận là chính bạn; phương án 'một đồng nghiệp đã đồng ý' chưa được dạy, dù hợp lý.",
+      "nguon": null,
+      "de_xuat": "Bổ sung vào callout: có thể nhờ một đồng nghiệp đã đồng ý đóng vai người duyệt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "luong-phe-duyet-don-xin-nghi-mot-cap",
+      "noi_dung": "Bài kia dạy quá hạn thì 'nhắc người duyệt một lần, rồi báo người nộp đơn và người thay thế'; bài này dừng nhánh quá hạn ở tin nhắc và gọi nó là nhánh kết thúc. Không trái hẳn, nhưng thiếu bước chuyển người thay thế."
+    }
+  ],
+  "diem_manh": "Phép so sánh phiếu giấy – chữ ký – sổ kế toán trong feynman và danh sách ba ca thử có kết quả mong đợi cụ thể là cách dạy kiểm thử luồng rất dễ làm theo.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, không chung chung; nhưng ý 'ba ca thử' lặp ở gần mọi trường và bài chỉ có một heading dạng nhãn nên đọc lead + heading + closing nghe như tóm tắt hơn là lập luận."
+}

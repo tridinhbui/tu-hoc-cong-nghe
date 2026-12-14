@@ -1,0 +1,153 @@
+{
+  "slug": "xac-minh-danh-tinh-nguoi-dung-toi-muc-nao",
+  "id": 1281,
+  "unit": "L051-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 1,
+    "T6": 2
+  },
+  "total": 53.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4]",
+      "quote": "Vì sao lưu bản sao giấy tờ của người dùng là quyết định cần cân nhắc?",
+      "loai": "quiz",
+      "vi_sao": "Chủ đề lưu bản sao giấy tờ chỉ xuất hiện ở closing (hai dòng cuối bài); thân bài không dạy vì sao kho ảnh giấy tờ là rủi ro tích tụ, thời hạn lưu, hay phương án thay thế (chỉ lưu kết quả xác minh).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph/callout trong thân bài về quyết định lưu giấy tờ (rủi ro tích tụ, lưu kết quả thay vì ảnh), hoặc đổi câu quiz sang nội dung thân bài đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lựa chọn kia đều là chi phí vận hành.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn (\"vì sao ... cần cân nhắc\"), và lời giải tự nhận ba phương án nhiễu là chi phí thật; \"cần một quy trình riêng để xoá chúng khi người dùng rời đi\" là một lý do cân nhắc hoàn toàn chính đáng. Người hiểu bài bảo vệ được nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"rủi ro lớn nhất/khó đảo ngược nhất\" hoặc viết lại nhiễu thành sai lầm thật (vd. \"vì ảnh đã mã hoá thì lộ cũng không sao\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều làm nó khó đo hơn.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu cũng là lý do khiến thiệt hại khó thấy, trong khi câu hỏi \"Vì sao ... khó thấy?\" không giới hạn ở \"gốc\". Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Nguyên nhân gốc ...\" hoặc viết nhiễu thành sai lầm thật, rồi sửa lời giải cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều là chi phí thật và đều đo được bằng tiền hoặc thời gian.",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu \"Vì sao không đặt mức xác minh cao nhất cho mọi người dùng?\" không giới hạn, và lời giải xác nhận phí dịch vụ và thời gian xử lý là chi phí thật - tức cũng là lý do đúng. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"thiệt hại nào thường bị bỏ sót khi bàn mức xác minh\", hoặc thay nhiễu bằng niềm tin sai (vd. \"vì xác minh chặt không chặn thêm được gian lận nào\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "mô tả đúng cách làm và không nói vì sao nó tốt hơn",
+      "loai": "quiz",
+      "vi_sao": "Phương án \"cho phép thu thập dần thông tin thay vì hỏi hết một lần\" là một lý do thật khiến xác minh theo bậc hiệu quả (giảm ma sát lúc đầu); lời giải cũng thừa nhận nó đúng. Người hiểu bài có thể bảo vệ nó.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu này thành một sai lầm thật, ví dụ \"vì người dùng ở bậc thấp không cần xác minh lại khi lên bậc cao\".",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì các cả đội đo đạc lường khá thường xuyên tập trung vào chỉ số bảo mật hơn",
+      "loai": "bien-tap",
+      "vi_sao": "Câu vô nghĩa do độn chữ (\"các cả đội đo đạc lường\", \"khá thường xuyên\"); quiz[0].options[3] cũng có \"khá thường xuyên tương đối nhỏ\". Người học loại ngay vì câu sai ngữ pháp - một kiểu mẹo đọc ra đáp án.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Vì đội đo lường thường tập trung vào chỉ số bảo mật hơn chỉ số trải nghiệm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Phản đối bởi vì việc này khiến cho giảm xuống số lượng người sử dụng đăng ký mới",
+      "loai": "bien-tap",
+      "vi_sao": "Tiếng Việt không tự nhiên do độn chữ (\"khiến cho giảm xuống\"); options[3] cũng vậy (\"Đề nghị khiến cho quy trình ... giảm xuống\").",
+      "nguon": null,
+      "de_xuat": "\"Phản đối vì việc này làm giảm số người đăng ký mới\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Đặt mức xác minh là quyết định đánh đổi giữa hai loại thiệt hại, và đội kỹ thuật thường chỉ được nghe về một loại",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead trùng nguyên văn; keyTakeaways lặp gần nguyên văn diagram; quiz[1].explanation chép nguyên paragraph sections[5]. Vi phạm luật \"mỗi ý một lần\".",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng một tình huống cụ thể; keyTakeaways thêm góc nhìn thay vì chép diagram.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai loại thiệt hại",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có hai heading dạng nhãn và không giải thích các mức xác minh thực tế là gì (OTP điện thoại, chụp giấy tờ, kiểm tra người thật), cũng không chỉ cách đo tỷ lệ bỏ giữa chừng (phễu sự kiện bắt đầu/hoàn tất) - cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề và một paragraph mô tả các bậc xác minh cùng cách đo phễu bỏ giữa chừng (sự kiện nào ghi ở đâu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.do-ca-hai.text",
+      "quote": "bạn rút bước giấy tờ thứ hai thay vì bỏ cả hai",
+      "loai": "ky-thuat",
+      "vi_sao": "Kịch bản trước đó chỉ nói \"chuyển lớn cần giấy tờ\" (một bước); \"bước giấy tờ thứ hai\" và \"cả hai\" xuất hiện mà không được thiết lập, làm kết cục tốt khó hiểu.",
+      "nguon": null,
+      "de_xuat": "Sửa nút theo-bac để chuyển lớn cần hai bước (giấy tờ + ảnh khuôn mặt), hoặc sửa kết cục cho khớp một bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].caption",
+      "quote": "điểm cực tiểu của tổng không nằm ở hai đầu",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã tính lại biểu thức: với f=20, v=300, d=0.4 cực tiểu ở 0 bước; với f=200, v=20, d=0.05 cực tiểu ở 6 bước. Caption phát biểu chung trong khi thanh trượt cho người học thấy điều ngược lại.",
+      "nguon": null,
+      "de_xuat": "Thêm \"với giá trị mặc định\" và một câu: kéo thanh trượt để thấy khi nào điểm tối ưu dồn về một đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại f*(0.5^x)+v*(1-(1-d)^x) ở mặc định: 100, 72.5, 66.6, 70.4... cực tiểu ở x=2; không NaN ở hai đầu thanh trượt. Ở giá trị biên cực tiểu dời về x=0 hoặc x=6."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Tỷ lệ người dùng thật bỏ giữa chừng vì quy trình xác minh thì thường không ai đo — khẳng định chung về thực tiễn ngành, cần nguồn hoặc nói rõ là quan sát.",
+    "Phần lớn hệ thống không đo. — application.message nêu như sự thật, chưa có nguồn."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chart tương tác cho thấy đúng hình dạng đánh đổi hai loại thiệt hại, và kịch bản ví điện tử thưởng cho việc đo cả hai phía.",
+  "giong_van": "Câu ngắn, rõ, có ý riêng, nhưng thân bài mỏng, heading là nhãn, và nhiều phương án quiz/luyện tập bị độn chữ thành câu vô nghĩa."
+}

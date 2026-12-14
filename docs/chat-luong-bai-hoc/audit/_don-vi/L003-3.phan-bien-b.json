@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "doi-nen-tang-noi-bo",
+    "where": "sections[5].starter",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đã chạy cả hai bản. Sửa sai `thu_tu // NANG_LUC + 1` in đúng từng ký tự expectedOutput vì các điểm được in (k=4, k=10, max trên 1..10) đều không phải bội số của 3, mà floor+1 chỉ khác ceil đúng tại bội số. Bản sai cho k=3,6,9 chờ 2,3,4 tuần thay vì 1,2,3 - đúng lỗi gợi ý 1 cảnh báo. Máy chấm chấm đầu ra (verify-exercises.mjs dùng gradeOutput trên stdout), nên lời giải sai về đúng khái niệm bài tập muốn dạy (làm tròn lên) vẫn được báo đúng. Vi phạm quy tắc 'output phải phụ thuộc vào công việc' trong AGENTS.md. Bài tập là phần thực hành duy nhất của khái niệm này và pass được ghi qua recordExercisePass, nên High là hợp lý.",
+    "bang_chung": "python3, NANG_LUC=3: solution -> ['Đội thứ 4 chờ 2 tuần','Đội thứ 10 chờ 4 tuần','Đội chờ lâu nhất: 4 tuần'], tuan_cho(1..10)=[1,1,1,2,2,2,3,3,3,4]; floor+1 -> cùng ba dòng y hệt, tuan_cho(1..10)=[1,1,2,2,2,3,3,3,4,4]. Khác nhau ở k=3,6,9 nhưng không k nào được in."
+  }
+]

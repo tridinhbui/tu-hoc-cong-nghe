@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tra-loi-khach-hoi-phap-ly-khi-ban-khong-phai-luat-su",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải viết theo thứ tự tác giả: 'Câu đầu' = options[0] bản gốc (đáp án), rồi lần lượt nhắc options[1],[2],[3] gốc. Sau cân bằng, đáp án ở options[2], còn options[0] hiển thị là 'Nhà nào cũng có chút vấn đề pháp lý...'. Người học đọc 'Câu đầu vừa thừa nhận điều chưa biết' sẽ thấy lời giải khen phương án đầu (sai), rồi hai câu sau lại chê chính phương án đó - mâu thuẫn gây rối. Khoá đáp án vẫn đúng (correct=2 trỏ đúng câu 'chưa biết chắc, sẽ hỏi'), và nội dung câu tả ('thừa nhận điều chưa biết... hứa hành động') giúp người học tự đoán ra, nên mức High hơi nặng; Medium hợp lý hơn.",
+    "bang_chung": "lib/ai-work-lessons/s36-d.ts dòng 1054-1060: options[0]='Chỗ này anh chưa biết chắc...', correct:0. lib/lessons-data/<slug>.json: options[0]='Nhà nào cũng có chút vấn đề pháp lý, không có gì phải lo', options[2]='Chỗ này anh chưa biết chắc...', correct:2; explanation giữ nguyên 'Câu đầu vừa thừa nhận...'."
+  },
+  {
+    "slug": "tra-loi-khach-hoi-phap-ly-khi-ban-khong-phai-luat-su",
+    "where": "sections[3].text",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "sections[3] chỉ nêu ví dụ cho 'điều chưa biết'; bài không dạy rằng môi giới không được/không cần xem hồ sơ. Flow sections[4] bước 1 yêu cầu tự hỏi 'bạn có hồ sơ không' và 'Có hồ sơ và có chuyên môn thì trả lời điều thuộc phạm vi'; bảng Feynman sections[1] xếp 'Nói điều đã kiểm' vào việc trong tầm và chỉ xếp 'kết luận pháp lý, tranh chấp, đủ điều kiện' ra ngoài tầm. Câu hỏi trong scenario là 'có tranh chấp không' - tranh chấp/khiếu nại chưa giải quyết thường không lộ ra từ hồ sơ giấy tờ, nên chuyển cho nơi có thẩm quyền là đúng hướng kể cả khi môi giới đã xem giấy tờ. 'Bạn chưa từng nhìn hồ sơ pháp lý' là tiền đề tình huống, không phải hành vi được khen. Nghĩa vụ cung cấp hồ sơ/thông tin theo luật KDBĐS (người chấm nêu theo trí nhớ) là nghĩa vụ cung cấp điều mình có và chịu trách nhiệm về nó, không phải nghĩa vụ tự kết luận về tranh chấp - không mâu thuẫn với bài. Có thể coi là thiếu sót nhỏ (bài nên nhắc môi giới xem giấy tờ trước khi dẫn khách), nhưng không phải lỗi dạy sai. Không tra được văn bản luật (hết hạn mức tìm kiếm web), nên không trích nguồn luật.",
+    "bang_chung": "sections[4].steps[0].detail: 'Có hồ sơ và có chuyên môn thì trả lời điều thuộc phạm vi. Không thì sang bước sau.'; sections[1].rows[0]: 'Nói điều đã kiểm và điều quan sát được'; sections[1].rows[1]: 'Kết luận pháp lý, tranh chấp, đủ điều kiện'."
+  }
+]

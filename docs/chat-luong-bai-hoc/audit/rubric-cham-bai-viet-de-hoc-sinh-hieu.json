@@ -1,0 +1,100 @@
+{
+  "slug": "rubric-cham-bai-viet-de-hoc-sinh-hieu",
+  "id": 2027,
+  "unit": "L084-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Chọn mức em đạt đủ mọi dòng mô tả, và ghi một dòng cần thêm gì để lên mức sau",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy cách xử lý bài nằm giữa hai mức; quy tắc 'một mức chỉ được tính khi em đạt đủ các dòng mô tả' chỉ xuất hiện trong lời giải. Đây cũng là một quy ước (chấm theo điều kiện đủ) chứ không phải luật duy nhất - nhiều nơi chấm theo 'mức phù hợp nhất' (best fit) - nhưng được dạy như quy tắc chung.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một đoạn về bài nằm giữa hai mức, nêu quy ước 'đạt đủ mô tả mới tính mức' và vì sao chọn nó; hoặc đổi câu quiz sang nội dung đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.good.text",
+      "quote": "Minh đọc dòng mô tả và nói 'em chỉ cần thêm một ví dụ cho lý do thứ nhất ạ'. Tuần sau em nộp bài sửa và lên mức 3.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn trong chính tình huống mẫu: Minh 'mới có một lý do, chưa có ví dụ', mức 3 'cần hai lý do, mỗi lý do có ví dụ' - thêm một ví dụ cho lý do thứ nhất không đủ lên mức 3. Kết thúc 'good' lại xác nhận một cách đọc rubric sai. Ngoài ra realWorldExample gán đúng mô tả 'hai lý do, mỗi lý do có một ví dụ' cho mức 'xuất sắc' (mức 4), còn scenario gán nó cho mức 3.",
+      "nguon": null,
+      "de_xuat": "Sửa lời Minh thành 'em cần thêm một lý do nữa và mỗi lý do một ví dụ', và thống nhất mô tả mức 3/mức 4 giữa scenario và realWorldExample.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "AI nháp được gì, không nháp được gì",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy dựng rubric bốn mức nhưng không có chỗ nào cho người học thấy một rubric hoàn chỉnh (một tiêu chí × bốn mức, hay 3 tiêu chí × 4 mức); chỉ có lẻ một hai dòng mô tả. Cấu trúc tiêu chí × mức chỉ có trong feynman, vốn nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối conceptTable/code text cho một tiêu chí với bốn mô tả mức viết bằng hành vi, ngay sau đoạn 'AI nháp được gì', kèm đoạn nối giải thích khoảng cách giữa các mức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Bài đã có điểm mà bạn tin: nếu rubric cho kết quả khác, sửa mô tả cho tới khi khớp.",
+      "loai": "su-pham",
+      "vi_sao": "Chỉnh rubric cho khớp điểm cũ chấm cảm tính sẽ chép lại đúng sự thiếu nhất quán mà whyItMatters nêu ('tới bài thứ 30 bạn nhận ra mình chấm khác so với bài thứ 3'). Bài không nói giới hạn này, cũng không nêu cách kiểm phổ biến hơn là nhờ một đồng nghiệp chấm độc lập cùng bảng; quiz[3] khoá đáp án theo đúng cách này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: chọn bài mẫu bạn chắc về mức, và khi lệch thì quyết định xem bảng sai hay điểm cũ sai; gợi ý nhờ đồng nghiệp chấm thử cùng bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì tính từ khó đánh máy hơn động từ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, cùng với 'Vì AI không hiểu các tính từ tiếng Việt' ở cùng câu; câu bốn phương án thành hai. quiz[1].options[0] 'Ba đến bốn' (10 ký tự) đứng cạnh phương án 80+ ký tự cũng lệch dải độ dài (luật 6).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì động từ làm rubric trông nghiêm khắc hơn nên học sinh cố gắng hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[2]",
+      "quote": "Bước 3 - Viết lại mô tả thành điều nhìn thấy trong bài, rồi chấm thử hai bài cũ.",
+      "loai": "su-pham",
+      "vi_sao": "List bốn bước lặp lại flow năm bước và diagram gần như từng ý, rồi đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng đoạn văn thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Sau đó một em hỏi 'sao em chỉ được 6' và bạn chỉ nói được 'bài em chưa sâu'.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu 'sao em chỉ được 6' lặp ở subtitle, whyItMatters, openingQuestion, lead, scenario và realWorldExample; thân bài chỉ một heading và một đoạn văn nên lặp chiếm tỉ trọng lớn.",
+      "nguon": null,
+      "de_xuat": "Giữ câu hỏi ở mở đầu và scenario; các trường khác thêm ý mới (vì sao mô tả bằng hành vi làm hai người chấm ra cùng điểm).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ đổi 'lập luận sâu sắc, thuyết phục' thành 'nêu được hai lý do, mỗi lý do có một ví dụ' cho thấy đúng cơ chế làm rubric đếm được.",
+  "giong_van": "Giọng ấm, đúng ngữ cảnh lớp học, câu ngắn; nhưng thân bài chỉ một đoạn văn và thiếu chính sản phẩm bài dạy - một rubric hoàn chỉnh."
+}

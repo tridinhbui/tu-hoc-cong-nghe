@@ -1,0 +1,37 @@
+{
+  "unit": "L127-4",
+  "claims": [
+    {
+      "slug": "capstone-bang-tinh-quan-ly-viec-tu-dong-hoan-chinh",
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Thảo làm theo trang hướng dẫn và vấp ở bước 'Dừng thế nào': cô không biết nút tắt lịch nằm ở đâu.",
+      "claim": "Trang Trình kích hoạt của Apps Script có cách để tắt/dừng một bộ kích hoạt theo lịch (người trông hộ cần biết nút đó ở đâu).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developers.google.com/apps-script/guides/triggers/installable",
+          "trich": "Failure notifications are an inherent part of an active trigger."
+        }
+      ],
+      "de_xuat": "Giữ nguyên. Nếu trang hướng dẫn trong bài nêu thao tác cụ thể, ghi đúng: mục Trình kích hoạt (Triggers) bên trái, menu Thêm (⋮) của dòng trình kích hoạt, chọn Xoá trình kích hoạt.",
+      "ghi_chu": "Tài liệu chính thức mô tả cách xoá trình kích hoạt qua menu More trên trang Triggers / My Triggers, và nói có thể 'deactivate or delete the trigger' để dừng nó. Trang không mô tả nút tạm dừng riêng, nên trên giao diện thao tác dừng thực tế là xoá. Câu trong bài chỉ nói chung 'nút tắt lịch', không khẳng định có nút tạm dừng, nên không sai. Không xác minh được bằng tìm kiếm vì đã hết lượt tìm kiếm của lượt này; kết luận dựa trên một trang tài liệu chính thức đã mở."
+    },
+    {
+      "slug": "capstone-bang-tinh-quan-ly-viec-tu-dong-hoan-chinh",
+      "where": "sections[8].nodes.bad_verbal.text",
+      "quote": "Ngày thứ Năm kịch bản gặp lỗi quyền truy cập và dừng.",
+      "claim": "Thư báo lỗi của bộ kích hoạt theo giờ mặc định gửi về tài khoản người tạo bộ kích hoạt (nên người trông hộ không nhận được).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developers.google.com/apps-script/guides/triggers/installable",
+          "trich": "Your script has recently failed to finish successfully."
+        }
+      ],
+      "de_xuat": "Không cần sửa câu trong bài: câu chỉ nói kịch bản gặp lỗi quyền và dừng, không nói ai nhận thư báo lỗi. Nếu bài thêm chi tiết về thư báo lỗi, viết là thư gửi cho người đã tạo trình kích hoạt và nên ghi điều này vào trang hướng dẫn.",
+      "ghi_chu": "Tài liệu chính thức xác nhận Apps Script gửi email khi trình kích hoạt chạy lỗi, kèm liên kết tới nhật ký thực thi và cách tắt hoặc cấu hình lại. Tài liệu cũng nói trình kích hoạt cài đặt luôn chạy dưới tài khoản người tạo, nhưng trang đã mở không nói rõ ai nhận email. Việc thư gửi về người tạo chỉ là suy luận, chưa có câu chính thức. Đã hết lượt tìm kiếm nên không tra thêm được. Riêng nội dung câu trong bài (lỗi quyền làm lần chạy thất bại) là hợp lý và không mâu thuẫn với tài liệu."
+    }
+  ]
+}

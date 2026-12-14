@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "uoc-luong-thoi-gian-va-cai-bay-lac-quan",
+    "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 57.5,
+    "critical": true,
+    "ly_do_chinh": "Critical: quiz[0].options[3] \"23 ngày (5 × 40 ÷ 22 rồi nhân thêm cho chắc ăn)\" và lời giải \"nhân hệ số thêm lần nữa\" sai phép tính (5 × 1,82² ≈ 16,5; 23 thực ra là 5 + (40 − 22)); quiz[4].explanation gọi phương án theo vị trí (\"Câu đầu tiên quy lỗi\") trong khi vị trí đầu hiện là phương án xin số lớn hơn, và list bảo \"làm tròn lên\" nhưng bài dùng 9 và 5,5 thay vì 10 và 6. Phần dạy chỉ một paragraph: nêu bẫy lạc quan và hệ số mà không bàn giới hạn (mẫu nhỏ, phương sai, tỷ lệ tổng bị việc lớn chi phối), ví dụ và scenario gắn mạch tốt."
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "soan-email-dat-hang-ro-rang-mot-lan-la-xong",
+    "where": "practicePrompt.options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Mâu thuẫn nội bộ có thật: cùng chuỗi 'NC-330' vừa là mẫu đơn rõ (practicePrompt.options[0], sections[5].right.text) vừa là mã AI bịa (quiz[2].question, aiLab.responses[2], scenario bad_code: 'không có trong danh mục', mã thật NC-330A). Nhưng lời buộc thổi phồng: câu hỏi hỏi câu nào RÕ NHẤT về cấu trúc (mã + số lượng + nơi giao + ngày giờ), ba nhiễu đều dựa vào 'như tháng trước/loại thường dùng/email cũ', nên khoá 0 vẫn là đáp án đúng duy nhất; lời giải còn ghi '(Mã và địa điểm minh hoạ.)'. practicePrompt là loại hình thành, không vào avg_quiz_score. Thiệt hại là làm nhoè thông điệp 'mã phải đối chiếu báo giá' khi mẫu chuẩn dùng đúng mã bị bịa; sửa bằng đổi mã minh hoạ thành NC-330A ở practicePrompt và comparison.",
+    "bang_chung": "lib/lessons-data/soan-email-dat-hang-ro-rang-mot-lan-la-xong.json: practicePrompt.options[0] 'Đặt 200 thùng mã NC-330...'; scenario.nodes.bad_code 'Mã NC-330 không có trong danh mục.'; scenario.nodes.s2 'mã thật là NC-330A'; practicePrompt.explanation '(Mã và địa điểm minh hoạ.)'"
+  },
+  {
+    "slug": "soan-email-dat-hang-ro-rang-mot-lan-la-xong",
+    "where": "quiz[3].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi RỦI RO cho người đặt. Nhiễu 'Nhà cung cấp sẽ tự động giao vào ngày rẻ nhất cho họ' là khẳng định tất định ('sẽ tự động') và không nêu thiệt hại nào cho bạn: giao ngày rẻ cho họ chỉ thành rủi ro khi trùng ngày kho không nhận được, đúng điều phương án khoá 3 nêu. Nên khoá 3 vẫn là đáp án tốt nhất duy nhất, nhiễu không 'cũng đúng'. Scenario bad_vague minh hoạ chính phương án 3 (giao thứ Bảy khi kho đóng cửa), không minh hoạ 'ngày rẻ nhất'. Câu 'Nhà cung cấp không tự chọn ngày rẻ nhất' đọc như phủ nhận tính tất định của nhiễu; lời văn tuyệt đối hơi quá (nhà cung cấp có thể xếp lịch theo tiện/rẻ cho họ), nên có thể làm mềm thành 'không chắc', nhưng không làm sai chấm điểm hay dạy sai khái niệm chính.",
+    "bang_chung": "quiz[3].options[2] 'sẽ tự động giao vào ngày rẻ nhất cho họ' vs options[3] 'có thể giao thứ Bảy khi kho của bạn đóng cửa' (correct: 3); scenario.nodes.bad_vague 'giao vào chiều thứ Bảy khi kho đóng cửa'"
+  }
+]

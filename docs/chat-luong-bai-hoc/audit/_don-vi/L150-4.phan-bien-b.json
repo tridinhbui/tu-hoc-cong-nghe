@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "danh-sach-cong-cu-duoc-duyet-ghi-nhung-gi-moi-dong",
+    "where": "sections[6].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu được trích tự nó không sai: giá, nút bấm, phiên bản đúng là đổi liên tục. Nhưng chỗ thiếu mà audit nêu là có thật. Tôi đọc hết bài: không chỗ nào nhắc gói hay loại tài khoản. Khung bốn cột (sections[3], quiz 1, summary.formula) gắn quyền dữ liệu vào công cụ, không gắn vào gói hay tài khoản. Trong khi đó bài 2 và bài 11 của cùng chặng dạy rằng chính gói và tài khoản quyết định điều khoản dữ liệu. Nguồn chính thống cũng xác nhận điều khoản tách theo gói. Tôi hạ xuống Medium vì đây là thiếu sót chứ không phải khẳng định sai. Bài còn có cột 'loại dữ liệu được vào', và realWorldExample có nhắc 'công cụ do công ty duyệt riêng', nên một phần ý vẫn chạm tới. Cũng không có câu nào trong bài dạy điều ngược lại.",
+    "bang_chung": "https://openai.com/enterprise-privacy/ - 'By default, we do not use your business data for training our models' (chỉ áp cho ChatGPT Business/Enterprise/Edu/API, không cho tài khoản cá nhân). ba-cach-chuyen-thong-tin-cong-ty-ra-ngoai-qua-cong-cu-ai.json: 'Đổi sang tài khoản cá nhân không làm thông tin ở lại công ty'. hoi-nha-cung-cap-gi-ve-du-lieu-ban-dua-vao.json: 'nói rõ áp dụng cho gói nào'. Bài 10: không có chuỗi 'gói' hay 'tài khoản' nào."
+  },
+  {
+    "slug": "danh-sach-cong-cu-duoc-duyet-ghi-nhung-gi-moi-dong",
+    "where": "sections[7].parts[2].options[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án task tốt (parts[1].options[0]) liệt kê đúng bốn cột: việc, dữ liệu, người chịu trách nhiệm, ngày xem lại. Phương án format tốt thêm 'không quá 4 cột', nên không còn chỗ cho cột tên công cụ. Phản hồi mẫu responses[0] đúng là bảng bốn cột ấy, không có tên công cụ. Còn sơ đồ của bài thì mở đầu bằng nút 'Tên công cụ'. Lỗi này không chỉ nằm trong aiLab. Tiêu đề 'Bốn cột, không hơn' (sections[2]), sections[3] và 'Dòng đầy đủ' (sections[5]) cũng bỏ tên công cụ, nên mâu thuẫn chạy xuyên bài. Tôi hạ xuống Medium vì feynman/intro ('mỗi công cụ ghi việc nào...') ngụ ý tên công cụ là nhãn của dòng, và người học thực tế dễ tự thêm cột ấy. Dù vậy, khối thực hành vẫn chấm 'good' cho một khung bảng không định danh được dòng nào là công cụ nào.",
+    "bang_chung": "parts[1].options[0]: 'Soạn khung bảng 4 cột: dùng cho việc gì, loại dữ liệu được vào, người chịu trách nhiệm, ngày xem lại'. responses[0]: '| Dùng cho việc gì | Loại dữ liệu được vào | Người chịu trách nhiệm | Ngày xem lại |'. diagram[0].label = 'Tên công cụ'. 4 cột nội dung + 1 cột tên = 5 > 4."
+  }
+]

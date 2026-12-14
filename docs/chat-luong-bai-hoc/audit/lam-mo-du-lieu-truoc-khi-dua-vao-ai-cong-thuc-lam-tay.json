@@ -1,0 +1,104 @@
+{
+  "slug": "lam-mo-du-lieu-truoc-khi-dua-vao-ai-cong-thuc-lam-tay",
+  "id": 2711,
+  "unit": "L153-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Chỉ câu đầu thay mọi thứ nhận diện bằng nhãn.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí (\"câu đầu\"); thứ tự phương án quiz do balanceLessonQuizzes quyết định lúc dựng và có nơi hiển thị còn xáo lại, nên \"câu đầu\" không bảo đảm là phương án đúng người học đang thấy.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Chỉ câu dùng [KHÁCH], [ĐỊA CHỈ], [MÃ ĐƠN] thay mọi thứ nhận diện.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Chỉ đưa 5 dòng đã làm mờ làm mẫu, hoặc nhờ AI viết công thức",
+      "loai": "quiz",
+      "vi_sao": "Cách \"đưa vài dòng mẫu / nhờ AI viết công thức rồi tự chạy trong bảng tính\" không được dạy ở thân bài (lead, paragraph, flow, list, callout, aiLab, scenario đều chỉ nói về một email/hợp đồng); nó chỉ xuất hiện ở keyTakeaways[3].",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn trong thân bài (sau list hoặc trong callout) về bảng nhiều dòng: đưa vài dòng mẫu đã làm mờ, nhờ AI viết công thức, chạy công thức trên bảng thật ở máy mình.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "chưa có công cụ công ty duyệt, hoặc không chắc dữ liệu có được đưa ra ngoài",
+      "loai": "ky-thuat",
+      "vi_sao": "whyItMatters ngụ ý làm mờ là cách để dùng AI khi chưa có công cụ được duyệt, trong khi flow bước 4 và application bảo dùng \"công cụ công ty cho phép\" và callout khuyên không đưa nội dung nhạy cảm vào công cụ chưa duyệt; người học có thể hiểu làm mờ thay được việc tuân thủ chính sách công cụ.",
+      "nguon": null,
+      "de_xuat": "Viết lại: làm mờ là lớp bảo vệ thêm, kể cả khi dùng công cụ đã duyệt; nó không biến công cụ chưa duyệt thành được phép.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đầu tiên đọc văn bản và tìm những thứ chỉ ra một người",
+      "loai": "su-pham",
+      "vi_sao": "Bài không giải thích vì sao dán dữ liệu thật vào AI là rủi ro (dữ liệu được lưu ở nhà cung cấp, có thể dùng để huấn luyện hoặc được người xem lại, nằm ngoài kiểm soát của công ty) - chỉ nói \"đưa dữ liệu cá nhân ra ngoài\"; nhiễu \"AI không nhớ gì sau khi trả lời\" bị bác mà không có cơ chế nào để bác.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn cơ chế: dữ liệu đi đâu sau khi bấm gửi, và vì sao nhãn chặn được phần đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items",
+      "quote": "Giữ: sự việc, ngày giờ không nhận diện, số lượng, yêu cầu của khách.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng quy trình tìm-thay-kiểm được kể ba lần liền (paragraph, flow, list) rồi lần nữa ở diagram; chỉ một heading nên bài không có mạch lập luận, chuỗi khối gần như liệt kê.",
+      "nguon": null,
+      "de_xuat": "Giữ flow làm nơi duy nhất mô tả quy trình; dùng paragraph cho cơ chế/vì sao và list cho \"giữ gì - bỏ gì\" với heading riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Đổi người thật thành vai, giữ câu chuyện, rồi tự điền lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn feynman.oneLiner \"Đổi người thật thành vai, giữ nguyên câu chuyện, rồi tự điền người thật vào khi xong.\" và summary.keyIdea; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc mới, vd. chỗ sót hay gặp nhất là chữ cái đầu và mã đơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Nhãn làm AI quên ngay nội dung sau khi trả lời xong, nên khỏi cần lo gì",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của quiz[0] (nhãn là cách duy nhất để AI đọc được, nhãn làm AI quên, nhãn giúp AI đoán lại tên) không phải sai lầm thật; quiz[3] cũng có nhiễu \"Khoảng trắng và định dạng của văn bản\". Câu hỏi thành dễ đoán.",
+      "nguon": null,
+      "de_xuat": "Nhiễu thật: \"Xoá hẳn thì AI vẫn hiểu như nhau, nhãn chỉ cho đẹp\" hoặc \"Viết tắt N.V.N là đủ vì AI không biết khách\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Bản đầu giữ con số 4 ngày cùng các nhãn, còn gọi là đủ dữ kiện",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí (\"Bản đầu... bản hai... bản ba... bản bốn\") - practicePrompt không bị đảo nên chỉ ở mức Low; \"còn gọi là\" dùng sai chỗ, ý là \"tức là\".",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung từng bản và sửa \"còn gọi là\" thành \"tức là\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab cho thấy rõ hệ quả của từng lựa chọn - bản nháp đúng với nhãn, bản AI tự hứa hoàn tiền, bản lộ tên anh Nam - nên người học thấy chứ không chỉ được dặn.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng cùng một quy trình được kể lại ba bốn lần và chỉ một heading nên giọng nghe như hướng dẫn liệt kê hơn là lời giải thích."
+}

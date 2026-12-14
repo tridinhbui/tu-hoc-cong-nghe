@@ -1,0 +1,119 @@
+{
+  "slug": "trang-gioi-thieu-dau-tien-cho-ai",
+  "id": 2520,
+  "unit": "L134-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì AI chỉ đọc được chữ viết sẵn trên giấy, không đọc chữ gõ vào khung chat",
+      "loai": "quiz",
+      "vi_sao": "Phương án vô lý, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3-4); cùng với options[2] (\"luôn tốn nhiều tiền hơn\") nó biến câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Vì AI làm tốt hơn khi nhận một đoạn dài thay vì nhiều tin ngắn\" hoặc \"Vì nhờ AI viết luôn ba câu thì nhanh hơn tự nghĩ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì gõ thẳng vào khung chat luôn tốn nhiều tiền hơn chép từ ghi chú",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, dễ loại ngay vì chép-dán và gõ tay ra cùng một đoạn chữ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận có thật về cách làm việc với AI.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Câu 1 - Người xem: ai, đang ở đâu, dùng thiết bị gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại ba bước đầu của flow ngay trên nó, rồi đứng liền khối comparison mà không có đoạn nối (chuẩn mục 2, luật hình dạng 1); chuỗi flow → list → comparison → callout là liệt kê nối tiếp.",
+      "nguon": null,
+      "de_xuat": "Bỏ ba ý đầu của list (đã có trong flow), giữ ý \"Kiểm: đưa ba câu cho một người quen\" thành một paragraph nói vì sao cần người ngoài đọc thử, đặt giữa list và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba câu cần viết trước khi nhờ AI",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading, là nhãn chứ không phải mệnh đề; trực giác chính (tấm bảng hiệu) nằm trong khối feynman ở sections[1], bị gập vào \"Học sâu hơn\" nên phần lớn người học không thấy. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm 1-2 heading dạng mệnh đề, vd. \"AI lấp chỗ trống bằng thứ phổ biến nhất\" và \"Một trang, một việc chính\", và đưa câu so sánh bảng hiệu vào paragraph sau heading đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Chọn một hành động chính, ví dụ gọi hoặc nhắn tin đặt bánh.",
+      "loai": "su-pham",
+      "vi_sao": "Nguyên tắc \"một việc chính\" (được hỏi ở quiz[1], quiz[2], practicePrompt) chỉ được nêu trong thân bài; lý do (nhiều nút ngang nhau làm khách phân vân rồi thoát) chỉ xuất hiện trong quiz[1].explanation và nhánh bad_two của scenario.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph thân bài giải thích vì sao hai nút ngang nhau làm giảm số người bấm, và khi nào trang có thể có hai việc chính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Ba câu: ai xem, cần biết gì, bấm nút nào.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại cùng một câu với subtitle, keyTakeaways[0], summary.formula và diagram; không thêm góc nhìn (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết closing thành một góc nhìn mới, vd. ba câu cũng là thước đo để kiểm trang sau khi dựng: người lạ đọc xong có nói đúng nút chính không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "AI chỉ đọc được những gì bạn gõ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: nhiều công cụ AI 2026 còn đọc tệp tải lên, bộ nhớ hội thoại cũ hoặc tìm web. Ý đúng ở đây là AI không biết việc kinh doanh của chị nếu chị không nói.",
+      "nguon": null,
+      "de_xuat": "Viết \"AI không biết tiệm của chị nếu chị không nói ra\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao nên viết ba câu ra giấy hoặc ghi chú trước, không gõ thẳng cho AI?",
+      "loai": "su-pham",
+      "vi_sao": "Ý được bảo vệ (\"viết ra buộc bạn quyết định\") không được dạy ở thân bài; thân bài chỉ nói ba câu viết được trong vài phút.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3] nói viết ra trước buộc mình chọn một nút chính thay vì để AI chọn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; đã đọc kỹ các khối aiLab/scenario (đồ thị scenario không có ngõ cụt hay vòng lặp)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nó thường không hỏi lại mà cứ dựng luôn — các công cụ dựng trang bằng AI phổ biến ở 2026-11 có mặc định hỏi lại trước khi dựng không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mạch chị Hoa xuyên suốt từ câu mở đầu tới scenario, và ba câu \"ai xem, cần biết gì, bấm nút nào\" là công cụ cụ thể người học dùng được ngay.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ đời thường; nhưng chỉ một heading nhãn và thân bài lặp cùng một ý ở nhiều trường nên nghe giống danh sách hơn là lập luận."
+}

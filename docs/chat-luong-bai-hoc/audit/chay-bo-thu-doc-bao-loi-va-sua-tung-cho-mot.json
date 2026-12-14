@@ -1,0 +1,137 @@
+{
+  "slug": "chay-bo-thu-doc-bao-loi-va-sua-tung-cho-mot",
+  "id": 2748,
+  "unit": "L156-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].solution",
+      "quote": "if (don.ten.trim() === \"\") return \"thiếu tên\";",
+      "loai": "ma",
+      "vi_sao": "Lời giải bỏ mất kiểm tra !don.ten của bản gốc: đơn không có trường ten (undefined) giờ ném TypeError 'Cannot read properties of undefined (reading 'trim')' thay vì trả 'thiếu tên' (đã chạy thử). Bộ thử sáu ca không có ca thiếu tên nên không bắt được - đúng loại 'sửa một chỗ làm hỏng chỗ khác' mà bài dạy phải tránh, và hints[1] dẫn người học tới đúng bản sửa này.",
+      "nguon": null,
+      "de_xuat": "Sửa solution thành if (!don.ten || don.ten.trim() === \"\") (hoặc (don.ten ?? \"\").trim()), thêm ca 'không có tên' vào boThu, và sửa hints[1] theo.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].starter",
+      "quote": "[\"đúng giờ 21\", { ten: \"An\", sdt: \"0901234567\", gio: 21 }, \"ok\"],",
+      "loai": "ma",
+      "vi_sao": "Bài tập qua được bằng cách sửa kết quả mong đợi trong boThu thay vì sửa kiemTraDon: đổi 'ok' thành 'ngoài giờ nhận' ở ca giờ 21 và 'thiếu tên' thành 'ok' ở ca khoảng trắng thì in 'Qua 6/6' và 'còn nguyên: có' (đã chạy thử). Chương trình có kiểm ba hàm đã xong nhưng không kiểm chính bộ thử - trong khi quiz[0] gọi việc chỉnh bộ thử là sai lầm.",
+      "nguon": null,
+      "de_xuat": "Thêm vào phần kiểm cuối một kiểm tra bộ thử còn nguyên (ví dụ JSON.stringify(boThu) so với chuỗi gốc, hoặc in số ca có mong = 'ok') để đầu ra phụ thuộc vào việc sửa hàm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Bộ thử chạy xong in \"Qua 4/6\" và hai dòng ✗. Việc đầu tiên nên làm là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã chạy được và cả bài dạy đọc dòng ✗, nhưng không câu quiz nào đưa mã kiemTraDon vào rào ``` để hỏi dòng nào gây ra ✗ - cả năm câu đều là câu quy trình.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu thành đọc mã: đưa ba dòng if của kiemTraDon trong rào ``` cùng dòng '✗ đúng giờ 21' và hỏi phải sửa dòng nào, sửa thành gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Đọc dòng ✗, sửa một chỗ, chạy lại cả bộ thử, rồi mới sang chỗ kế.",
+      "loai": "bien-tap",
+      "vi_sao": "closing gần trùng nguyên văn summary.keyIdea ('Đọc từng dòng ✗, sửa một chỗ, chạy lại cả bộ thử, rồi mới sửa chỗ kế.'); keyTakeaways[1] cũng gần trùng summary.formula.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ vì sao một lần sửa nhỏ cho một kết luận rõ còn sửa lớn thì không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "nhận \"ngoài giờ nhận\", mong \"ok\"",
+      "loai": "bien-tap",
+      "vi_sao": "Từ 'nhận' vừa là nhãn kết quả thật (actual) vừa là động từ chính của bài toán (nhận đơn, ngoài giờ nhận), nên dòng báo lỗi đọc thành 'nhận ngoài giờ nhận' - đúng chỗ bài muốn người học đọc ba phần thật rõ.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành 'ra' / 'mong' (hoặc 'thực tế' / 'mong đợi') ở bộ thử, câu mở đầu và các trường liên quan.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "nghi phạm là điều kiện so sánh giờ ở đầu hàm",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong kiemTraDon điều kiện giờ là phép kiểm thứ ba, sau tên và số điện thoại, không phải 'ở đầu hàm'.",
+      "nguon": null,
+      "de_xuat": "Viết 'điều kiện so sánh giờ trong hàm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "một đống chữ đỏ hiện ra",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ thử của bài in dòng ✗ và dòng tổng, không có chữ đỏ; hình ảnh mở bài không khớp thứ người học thấy khi chạy bài tập.",
+      "nguon": null,
+      "de_xuat": "Viết 'vài dòng ✗ và một dòng Qua 4/6 hiện ra'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ca có tên là một ô tên chỉ gồm dấu cách.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu khó hiểu: 'Ca có tên là' đọc như ca thử mang tên gì đó; ý là dữ liệu của ca có trường tên chỉ gồm dấu cách.",
+      "nguon": null,
+      "de_xuat": "Viết 'Ở ca này, ô tên chỉ có mấy dấu cách.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: hai dòng ✗ (đúng giờ 21, tên toàn khoảng trắng), 'Qua 4/6' - trượt đúng như mô tả."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: khớp expectedOutput 'Qua 6/6 / còn nguyên: có'. Thử thêm đơn thiếu trường ten: solution ném TypeError, starter trả 'thiếu tên'."
+    },
+    {
+      "where": "sections[11] exercise.starter (sửa boThu)",
+      "ket_qua": "khop",
+      "ghi_chu": "Chỉ đổi hai giá trị mong trong boThu, không đụng kiemTraDon: in đúng expectedOutput - bài tập qua được mà không sửa hàm."
+    },
+    {
+      "where": "en:sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: trượt (Passed 4/6)."
+    },
+    {
+      "where": "en:sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: khớp expectedOutput EN."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đoạn đọc một dòng ✗ (ca nào, nhận gì, mong gì → khoanh vùng chỗ không cắt khoảng trắng) dạy đúng một kỹ năng chẩn đoán, và bài tập tự kiểm cả việc giữ nguyên các hàm đã xong.",
+  "giong_van": "Tự nhiên, câu ngắn, mạch rõ từ đọc lỗi tới sửa từng chỗ; vài chỗ lặp ý giữa closing/summary và nhãn 'nhận' gây nhập nhằng."
+}

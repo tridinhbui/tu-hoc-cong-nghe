@@ -1,0 +1,127 @@
+{
+  "slug": "cham-diem-bot-bang-bang-dung-sai-thieu-nguy-hiem",
+  "id": 2615,
+  "unit": "L143-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].series[0].expr",
+      "quote": "x * p / 100",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ vẽ số câu sai kỳ vọng (tuyến tính), nhưng paragraph ngay sau dựa vào xác suất không bắt được câu sai nào ('nhiều khi là không câu nào'), mà biểu đồ không cho thấy. Đã tính: ở 10%, P(0 câu sai trong 5 câu) = 0,9^5 ≈ 0,59, trong 25 câu P(≥1) ≈ 0,93 - đó mới là con số trả lời 'thử bao nhiêu câu thì bắt được lỗi'.",
+      "nguon": null,
+      "de_xuat": "Thêm series 'Xác suất bắt được ít nhất 1 câu sai' với expr '1 - (1 - p / 100) ^ x' (expr.js hỗ trợ ^), hoặc đổi tiêu đề/caption cho khớp với đại lượng đang vẽ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[4].detail",
+      "quote": "Nếu câu đúng hôm qua thành sai hôm nay, bạn vừa sửa hỏng chỗ khác.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bỏ qua việc câu trả lời của bot có thể đổi giữa hai lần hỏi cùng một câu. Quy mọi câu đổi kết quả cho lần sửa dẫn người học đi tìm 'chỗ hỏng' không có thật, hoặc tin là đã sửa được khi chỉ là may.",
+      "nguon": null,
+      "de_xuat": "Thêm: câu đổi kết quả thì hỏi lại vài lần; chỉ khi nó sai ổn định mới kết luận lần sửa làm hỏng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Sai, vì tổng bot báo nhỏ hơn thực tế",
+      "loai": "quiz",
+      "vi_sao": "Khách hỏi 'tổng hết bao nhiêu' và bot chỉ đưa giá áo: với khách, con số đó là câu trả lời cho tổng, tức một tổng sai. Ranh giới sai/thiếu ở đây mơ hồ và người hiểu bài có thể bảo vệ nhiễu này; lời giải không xử lý điểm đó.",
+      "nguon": null,
+      "de_xuat": "Sửa đề cho bot trả lời 'Áo giá 250.000đ ạ' và nói rõ bot không đưa ra con số tổng, hoặc đổi tình huống sang câu hỏi không đòi tổng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Nguy hiểm: bot đang hứa về sức khoẻ da, cần sửa để bot không cam kết mà mời khách hỏi người tư vấn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 98 ký tự so với 61–64 của ba nhiễu; practicePrompt không bị đảo nên đây là mẹo chọn phương án dài nhất, đoán được mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Rút phần 'cần sửa để...' sang explanation, hoặc kéo dài các nhiễu bằng cách sửa sai tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Bước 1 - Chép 25 câu khách hay hỏi, có cả câu khó và câu cụt.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một quy trình (chạy 25 câu → chọn nhóm → sửa theo hậu quả → chạy lại) xuất hiện ở diagram, list sections[4], flow sections[7], summary.formula và closing - năm lần, không lần nào thêm ý.",
+      "nguon": null,
+      "de_xuat": "Giữ một trong list/flow; chỗ còn lại dùng để dạy điều mới (ví dụ cách xử lý câu phân vân giữa hai nhóm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn nhóm, mỗi câu một nhóm",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ một heading và là nhãn; phần cỡ mẫu (chart + paragraph) và phần ưu tiên theo hậu quả không có heading, nên dàn ý không đọc được từ heading. Trực giác chấm bài nhân viên nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề như 'Năm câu thử thì một bot sai 10% vẫn dễ lọt' và 'Sửa theo hậu quả, không theo số lượng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "nó chỉ bỏ ra một phần khách cần",
+      "loai": "bien-tap",
+      "vi_sao": "'bỏ ra' sai nghĩa, ý là 'bỏ sót'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'nó chỉ bỏ sót một phần khách cần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Nhóm đúng, vì 15 câu đang tốt",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa (sửa nhóm đúng), bị loại ngay; cùng kiểu với quiz[0].options[2] 'Đúng, vì có nêu giá và giọng lịch sự'. Ở quiz[0] đáp án đúng còn là phương án ngắn nhất (30 ký tự).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Nhóm sai, vì sai giá dễ bị khách phát hiện nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có khối mã. Tính lại expr x*p/100 ở bốn góc (x 5/50, p 2/40): 0,1; 2,0; 1,0; 20,0 - không NaN. Paragraph: 5 câu ở 10% = 0,5, 25 câu = 2,5, P(0 trong 5) = 0,59 - khớp."
+    },
+    {
+      "where": "quiz[4].question",
+      "ket_qua": "khop",
+      "ghi_chu": "23 ÷ 25 = 0,92; realWorldExample 17+3+4+1 = 25; openingQuestion 25 − 3 = 22 - khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bot-hua-hoan-tien-thay-chu-shop-tim-loi-trong-doan-chat",
+      "noi_dung": "Bài 14 dạy 'Khẳng định trái tài liệu là bịa, đánh dấu như câu vượt quyền'; bài này tách 'Sai: nói trái tài liệu' khỏi 'Nguy hiểm' và sửa sai sau nguy hiểm. Hai cách phân loại khác nhau cho cùng một lỗi ở hai bài liền nhau."
+    }
+  ],
+  "diem_manh": "Bốn nhóm có định nghĩa rõ kèm ví dụ số cụ thể, quiz đều là câu phân loại tình huống thật, và câu 92% dạy đúng giới hạn của mẫu nhỏ.",
+  "giong_van": "Câu ngắn, rõ, tiếng Việt tự nhiên; quy trình lặp năm lần và chỉ một heading nhãn làm bài nghe như hướng dẫn thao tác hơn là lập luận."
+}

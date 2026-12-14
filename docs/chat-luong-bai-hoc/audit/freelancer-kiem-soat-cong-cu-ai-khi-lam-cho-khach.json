@@ -1,0 +1,108 @@
+{
+  "slug": "freelancer-kiem-soat-cong-cu-ai-khi-lam-cho-khach",
+  "id": 2238,
+  "unit": "L105-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].text",
+      "quote": "Đừng nói với khách rằng dữ liệu tuyệt đối an toàn khi chưa đọc chính sách của công cụ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi mọi công cụ AI như nhau (\"dán vào ô chat là gửi ra ngoài\") và bảo đọc chính sách, nhưng không dạy đọc gì: dữ liệu có bị dùng để huấn luyện không, lưu bao lâu, gói cá nhân khác gói doanh nghiệp/API thế nào. Đó chính là thông tin khách cần để cho phép, và là phần \"kiểm soát công cụ\" mà slug hứa.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn hoặc conceptTable ba câu cần tra trong chính sách công cụ (huấn luyện, thời gian lưu, ai truy cập được) và nêu rằng câu trả lời khác nhau theo loại tài khoản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Việc 1: ẩn tên và số liệu thật trước khi dán bất cứ thứ gì.",
+      "loai": "bien-tap",
+      "vi_sao": "List đứng ngay sau flow, lặp ba ý của flow nhưng bỏ bước \"hỏi khách\" và đặt \"ẩn\" làm việc 1, trái với thứ tự bài dạy (hỏi trước). \"Bất cứ thứ gì\" cũng mâu thuẫn quiz[3], nơi nhờ AI giải thích khái niệm chung được coi là rủi ro thấp.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc đổi thành đoạn nối: vì sao ẩn thông tin vẫn cần sau khi khách đã đồng ý (như scenario s2).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bạn chưa chắc hợp đồng có cho dùng AI. Bước nào hợp lý nhất?",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu, quiz[0], quiz[4] và practicePrompt đều kiểm cùng một ý \"hỏi khách trước khi dùng\"; thân bài còn dạy ẩn thông tin, ghi rõ công đoạn, không cam kết thay nhà cung cấp nhưng chỉ ẩn thông tin có một câu quiz riêng.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[4] bằng câu về callout (khách hỏi \"dữ liệu có an toàn không\", trả lời thế nào) hoặc về ẩn danh chưa đủ (chi tiết sản phẩm vẫn nhận ra được).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: tiện tay dán rồi mới nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; flow, list, aiLab, callout, scenario nối tiếp không có heading, không có callout sai lầm thường gặp dạng \"ẩn tên nhưng chi tiết vẫn lộ\".",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (\"Quyền dùng thuộc về khách, không thuộc về công cụ\") và trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì AI bắt buộc mọi sản phẩm phải ghi nguồn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (\"AI bắt buộc\" vô nghĩa); quiz[0].options[3] \"Không ai, cứ dùng miễn có tắt lịch sử\" cũng gần nhiễu rỗng. Bài cũng không nói có thể có quy định pháp lý về ghi nhãn nội dung AI - điểm nên tra.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Vì luật bắt buộc ghi nhãn mọi văn bản có AI hỗ trợ\" nếu tra được là sai, hoặc \"Để chuyển trách nhiệm lỗi sang công cụ AI\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Dán nguyên chương trình đề án của khách vào AI",
+      "loai": "bien-tap",
+      "vi_sao": "\"Chương trình đề án\" là cụm không tự nhiên, không khớp ngữ cảnh \"bản thảo/tài liệu chưa công bố\" của cả bài.",
+      "nguon": null,
+      "de_xuat": "Viết \"Dán nguyên bản thảo chưa công bố của khách vào AI\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "hỏi pháp chế nếu có tranh chấp về điều khoản",
+      "loai": "bien-tap",
+      "vi_sao": "Freelancer không có bộ phận pháp chế; application.secondary nói đúng hơn \"pháp chế hoặc chuyên gia\".",
+      "nguon": null,
+      "de_xuat": "Viết \"hỏi luật sư hoặc người có chuyên môn pháp lý\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong question; không có phép tính."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "quiz[2].options[2] \"Vì AI bắt buộc mọi sản phẩm phải ghi nguồn\" / quiz[2].explanation \"không phải luật của công cụ\" — ở 2026-11 có quy định (Luật Trí tuệ nhân tạo của Việt Nam, EU AI Act Điều 50) buộc ghi nhãn nội dung do AI tạo trong sản phẩm freelancer giao khách không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario có nhánh \"khách đồng ý nhưng kèm điều kiện\" dạy được rằng xin phép xong vẫn phải giữ đúng giới hạn, và ví dụ Samsung 2023 đúng, khớp các bài khác.",
+  "giong_van": "Câu ngắn, ẩn dụ chìa khoá nhà hàng xóm rõ; giọng hơi lặp lại một thông điệp, thiếu heading dẫn mạch."
+}

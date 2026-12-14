@@ -1,0 +1,117 @@
+{
+  "slug": "du-an-nho-bo-tai-lieu-mot-khach-hang",
+  "id": 2254,
+  "unit": "L107-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].nodes.s1.choices[1].label",
+      "quote": "Thêm vào lời dặn: thiếu thông tin thì nói chưa có, rồi hỏi lại câu 3",
+      "loai": "su-pham",
+      "vi_sao": "Bước 2 (sections[5]) và aiLab đã dặn đúng câu này ('nếu không có thì nói chưa có thông tin'), nên kịch bản giả định lời dặn thiếu đúng thứ bài vừa bắt viết. Nút 'good' sau đó còn ngầm nói một câu dặn là đủ chặn bịa, trong khi công cụ có thể bịa dù đã được dặn.",
+      "nguon": null,
+      "de_xuat": "Đổi tình huống: lời dặn đã có câu đó mà công cụ vẫn bịa, lựa chọn đúng là yêu cầu nêu tài liệu và mục rồi đối chiếu, hoặc đặt câu dặn lên đầu và thử lại; nút s2 ghi rõ 'lần này nó nói chưa có, nhưng vẫn phải thử lại sau mỗi lần sửa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "biết chắc câu trả lời của công cụ có bám tài liệu hay không, thay vì tin theo cảm giác",
+      "loai": "ky-thuat",
+      "vi_sao": "Ba câu hỏi thử là phép thử khói, không chứng minh được hành vi trên câu thứ tư; summary.keyIdea và closing lặp lại cùng lời hứa. Bài không nói giới hạn của mẫu ba câu.",
+      "nguon": null,
+      "de_xuat": "Viết 'có bằng chứng về việc công cụ bám tài liệu ở những câu bạn đã thử', và thêm một câu nói ba câu là mức tối thiểu, mỗi lần đổi tài liệu hay lời dặn phải thử lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Bộ tài liệu tốt cộng câu hỏi có chủ ý cho bạn biết công cụ có bám tài liệu.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như nguyên văn summary.keyIdea ('Bộ tài liệu tốt cộng câu hỏi có chủ ý cho bạn biết công cụ có bám tài liệu hay không.'); closing không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing, vd. 'Công cụ đáng tin là công cụ biết nói chưa có - và bạn chỉ biết điều đó khi đã cố tình hỏi một câu không có đáp án.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Viết lời dặn ngắn: chỉ dựa trên tài liệu",
+      "loai": "su-pham",
+      "vi_sao": "Bài không giải thích vì sao công cụ bịa khi tài liệu thiếu đáp án (nó điền từ hiểu biết chung, đúng như aiLab gọi là 'kinh nghiệm chung'), nên điều kiện dừng trong lời dặn được dạy như một mẹo chứ không như cách chặn một cơ chế. T2 dừng ở mức nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn ở Bước 2: công cụ luôn cố trả lời; khi tài liệu không có, nó lấy từ kiến thức chung nghe hợp lý, nên phải cho nó một lối ra hợp lệ là 'chưa có'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Khoảng 50% (1 ÷ 2), vì chỉ tính hai câu đầu",
+      "loai": "quiz",
+      "vi_sao": "Lý do 'chỉ tính hai câu đầu' chỉ ra 1 ÷ 2 nếu câu bịa nằm trong hai câu đầu, nhưng câu hỏi không nói câu nào bịa (bài dạy câu 3 là câu dễ bịa nhất, khi đó hai câu đầu cho 2 ÷ 2). Phép tính ghi kèm không khớp với lý do.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Khoảng 50% (1 ÷ 2), lấy câu bịa chia cho câu đúng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Câu hỏi quá dễ nên công cụ khỏi cần tài liệu",
+      "loai": "quiz",
+      "vi_sao": "Không phải kết luận người học thật sự rút ra từ tình huống 'câu tài liệu không có vẫn được trả lời'; gần với nhiễu lấp chỗ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Tài liệu chắc có điều khoản đó ở đâu đó, chỉ là mình chưa tìm thấy'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bước 1: chọn ba tài liệu",
+      "loai": "bien-tap",
+      "vi_sao": "Ba heading là nhãn bước (Bước 1/2/3), đọc riêng ra mục lục quy trình chứ không ra lập luận vì sao từng bước cần.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'Ít tài liệu nhưng đúng bản, vì bản cũ làm câu trả lời đổi theo bản' / 'Câu hỏi không có đáp án mới là câu thử thật'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Anh chị Lan, hạn thanh toán là 30 ngày",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ tài liệu dùng nội bộ để trả lời câu hỏi VỀ khách Lan, nhưng câu trả lời mẫu xưng hô với chính Lan như thể chị là người hỏi; người học dễ nhầm đây là công cụ trả lời khách.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'Anh chị Lan,' hoặc nói rõ trong task rằng lời dặn soạn câu trả lời gửi khách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 2/3 = 0,667; 1/3 = 0,333; 1/2 = 0,5 - số học khớp nhãn; lý do của phương án 50% không khớp như đã ghi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Dự án gộp có phép thử rõ ràng - một câu có đáp án, một câu ghép, một câu không có - và quy trình sửa rồi thử lại đúng chỗ đã lỗi.",
+  "giong_van": "Câu gọn, tự nhiên, xưng 'bạn' nhất quán; heading là nhãn bước và closing chép lại keyIdea."
+}

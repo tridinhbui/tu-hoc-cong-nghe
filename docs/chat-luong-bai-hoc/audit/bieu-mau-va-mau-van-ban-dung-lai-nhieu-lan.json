@@ -1,0 +1,134 @@
+{
+  "slug": "bieu-mau-va-mau-van-ban-dung-lai-nhieu-lan",
+  "id": 2276,
+  "unit": "L109-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "trợ lý không nhớ giữa các lần dùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối, sai với các trợ lý có tính năng ghi nhớ giữa các cuộc trò chuyện; mâu thuẫn trực tiếp với bài bo-nho-cua-cong-cu-nho-gi-ve-ban (Chặng 42) vốn dạy 'một số công cụ lưu vài điều về bạn để dùng lần sau'. Người học có thể suy ra dán dữ liệu khách là không bị lưu lại, đi ngược đúng thông điệp bảo mật của bài này.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'điền thử không dạy trợ lý nhớ mẫu; nhiều trợ lý không nhớ, còn trợ lý có tính năng ghi nhớ thì nhớ thông tin về bạn chứ không kiểm mẫu hộ bạn'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[0].text",
+      "quote": "Chào chị Mai, cảm ơn chị đã đặt hàng tại cửa hàng.",
+      "loai": "su-pham",
+      "vi_sao": "Cách xưng hô (anh/chị) là chỗ đổi theo khách điển hình nhất của thư tiếng Việt, và chính bản điền thử này cứng 'chị' ở mọi câu; nhưng bài không nhắc tới, quiz[0] đáp án cũng chỉ liệt kê tên, mã đơn, ngày, địa chỉ. Bỏ lỡ ví dụ thật nhất về chữ cứng.",
+      "nguon": null,
+      "de_xuat": "Thêm {xung_ho} vào danh sách chỗ trống ở quiz[0]/flow và nhắc trong đoạn 'Hai lỗi hay gặp'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Lỗi thứ nhất là chữ cứng: một chi tiết của thư cũ, như ngày 12 hay tên một khách, bị giữ lại trong mẫu.",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ nêu hiện tượng, không giải thích vì sao trợ lý sinh chữ cứng: chi tiết nào trùng nhau ở cả 2-3 thư mẫu (cùng phương thức thanh toán, cùng thành phố) trông như phần cố định, nên trợ lý không có cách biết nó đổi. Thiếu cơ chế này thì người học không biết chọn thư mẫu đa dạng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cơ chế và lời khuyên chọn thư mẫu khác nhau ở các chi tiết đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Biểu mẫu và mẫu văn bản: dựng một lần, dùng nhiều lần",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa 'biểu mẫu' nhưng thân bài chỉ dạy mẫu thư; không có biểu mẫu thu thông tin, không có cách điền hàng loạt (trộn thư) hay nơi lưu mẫu trong công cụ thật.",
+      "nguon": null,
+      "de_xuat": "Hoặc thu hẹp tiêu đề về mẫu văn bản, hoặc thêm một đoạn về biểu mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Yêu cầu dùng {ten_cho_trong} ở mọi chỗ thay đổi và liệt kê các chỗ trống đã dùng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không cho thấy một mẫu hoàn chỉnh có chỗ trống hay một câu yêu cầu mẫu viết ra; người học phải tự hình dung mẫu trông thế nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code language text (trước aiLab không được, nên đặt sau aiLab hoặc thay list) chứa mẫu thư có {ten_khach}, {ma_don}, {ngay_giao}.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Chọn một loại thư lặp lại và lấy 2-3 bản cũ.",
+      "loai": "bien-tap",
+      "vi_sao": "Quy trình bốn-năm bước xuất hiện ở diagram, flow sections[4], list sections[9], summary.formula và application gần như cùng câu; list lặp lại flow ngay trong thân bài và đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nói hệ quả; cho closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai lỗi hay gặp trong mẫu do trợ lý dựng",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading, nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần quy trình và phần dữ liệu khách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Sao chép thư cũ dễ sót tên khách cũ còn sót lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp 'sót... còn sót lại', câu vụng.",
+      "nguon": null,
+      "de_xuat": "Viết 'Sao chép thư cũ dễ để lại tên khách cũ.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] flow",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock trả []"
+    },
+    {
+      "where": "sections[5] aiLab",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock trả []; hai segment lỗi khớp đề bài"
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock trả []; mọi nhánh tới ending"
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "trợ lý không nhớ giữa các lần dùng — các trợ lý phổ biến ở 2026-11 có tính năng ghi nhớ giữa các cuộc trò chuyện không, và trợ lý trong ứng dụng văn phòng thì sao?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bo-nho-cua-cong-cu-nho-gi-ve-ban",
+      "noi_dung": "Bài kia dạy một số công cụ ghi nhớ giữa các cuộc; bài này khẳng định tuyệt đối 'trợ lý không nhớ giữa các lần dùng'."
+    }
+  ],
+  "diem_manh": "Khối aiLab soát bản điền thử bám đúng tình huống ngày 12 xuyên suốt bài, cho người học tự bắt chữ cứng.",
+  "giong_van": "Câu ngắn, rõ, tự nhiên; nhưng quy trình lặp ở năm vị trí và chỉ một heading nên đọc như danh sách bước."
+}

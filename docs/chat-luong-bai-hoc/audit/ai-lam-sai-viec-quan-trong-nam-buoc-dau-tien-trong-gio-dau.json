@@ -1,0 +1,127 @@
+{
+  "slug": "ai-lam-sai-viec-quan-trong-nam-buoc-dau-tien-trong-gio-dau",
+  "id": 2696,
+  "unit": "L151-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.s1.text",
+      "quote": "Bảng đã gửi cho 12 khách",
+      "loai": "su-pham",
+      "vi_sao": "Cùng một bảng giá gửi cho 12 khách thì cả 12 đều nhận dòng sai, nhưng s2, aiLab và realWorldExample đều nói chỉ 3 khách nhận dòng sai mà không giải thích vì sao (bảng riêng từng khách? phiên bản khác nhau?). Người học đọc kỹ sẽ thấy con số \"3\" là vô căn cứ, đúng lúc bài dạy \"khoanh phạm vi bằng danh sách, không đoán\".",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong s1 và realWorldExample rằng mỗi khách nhận một bảng báo giá riêng và dòng sai chỉ nằm trong bản của 3 khách, hoặc rằng dòng sai được sửa giữa chừng sau 3 lượt gửi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao sửa ngay thường là sai bước đầu",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần còn lại là chuỗi flow → aiLab → comparison → callout → scenario → list → closing không có mệnh đề dẫn. Đọc riêng heading không ra dàn ý lập luận, và không có chỗ giải thích vì sao \"báo người\" đứng trước \"khoanh phạm vi\" hay vì sao chỉ một người sửa.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề trước flow và trước comparison (vd. \"Mỗi bước chặn một kiểu lan khác nhau\", \"Sửa vội nhân đôi số bản sai\"), kèm đoạn nối giải thích lý do thứ tự.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bốn bước đầu thực ra là bốn cách để sửa một lần mà đúng",
+      "loai": "ky-thuat",
+      "vi_sao": "Bốn bước đầu gồm cả bước \"Sửa\", nên nói chúng là bốn cách để sửa là đếm lẫn; ý đúng là ba bước trước \"Sửa\" chuẩn bị để sửa một lần mà đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Ba bước trước đó là ba cách để bước sửa chỉ cần làm một lần mà đúng.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Khoá van trước, báo người, xem nước thấm tới đâu, rồi mới sửa.",
+      "loai": "su-pham",
+      "vi_sao": "Closing dựa trên phép so sánh ống nước, nhưng phép so sánh đó chỉ có trong khối feynman (sections[1]), vốn bị gập vào \"Học sâu hơn\" ở cuối trang; phần lớn người học đọc tới closing mà chưa thấy van nước nào.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing bằng ý của chính bài (vd. \"Sửa là bước thứ tư, không phải bước đầu: ba bước trước quyết định bản sửa tới đúng ai\"), hoặc đưa phép so sánh vào paragraph ở thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Dừng mọi việc gửi thêm bản cùng loại.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại gần nguyên văn năm bước của flow sections[4], rồi đứng liền khối closing (hai khối liệt kê liền nhau, vi phạm luật hình dạng 1); cùng năm bước xuất hiện thêm ở diagram, feynman và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph nói hệ quả (vd. bước nào hay bị bỏ qua nhất và vì sao), hoặc bỏ list vì keyTakeaways đã giữ vai trò này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Chiều thứ Sáu, một khách gọi báo dòng giá trong bảng bạn gửi sáng nay không đúng, và dòng đó do AI soạn.",
+      "loai": "bien-tap",
+      "vi_sao": "lead lặp gần nguyên câu mở của whyItMatters (\"Chiều thứ Sáu, một khách gọi: bảng giá bạn gửi sáng nay có một dòng sai, và dòng đó do AI soạn\") và cùng kết bằng \"bình tĩnh đi đúng thứ tự\".",
+      "nguon": null,
+      "de_xuat": "Giữ tình huống ở một chỗ; lead nói điều bài sẽ chứng minh (vì sao thứ tự quan trọng hơn tốc độ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Nhắn hoặc gọi người phụ trách, nói gọn: chuyện gì, đã gửi cho ai, bạn đã dừng gì.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói làm gì khi người phụ trách không liên lạc được — đúng tình huống chiều thứ Sáu mà bài chọn. Không có người dự phòng, bước 2 chặn cả chuỗi, và người học sẽ quay về \"tự sửa cho xong\". Ngoài ra \"đã gửi cho ai\" được yêu cầu ở bước 2 trong khi phạm vi chỉ biết ở bước 3.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: không gọi được trong 15–30 phút thì báo người thay thế đã định sẵn; và ở bước 2 nói \"những gì đã biết\", để bước 3 bổ sung danh sách chính xác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì AI sẽ tự sửa lỗi sau vài phút nên chờ là cách nhanh nhất",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3/4): \"AI sẽ tự sửa lỗi sau vài phút\", quiz[3] \"AI sẽ tự động gửi báo cáo lỗi cho người phụ trách thay bạn\", quiz[1] \"lỗi tương tự trên mạng xã hội\". Chúng bị loại ngay, biến câu bốn phương án thành hai. quiz[3] còn lệch độ dài (39 và 46 ký tự cạnh 62–63).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"Để kịp gửi bản sửa trước khi khách kịp đọc bản sai\", \"Vì người phụ trách cần biết để tự sửa thay bạn\", \"Ở bước khoanh phạm vi, cần biết trước công cụ AI sai ở bước nào để tránh lặp lại\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã. Đã lần mọi nhánh kịch bản: s1→bad_fix|s2, s2→s3|bad_guess, s3→good|bad_ai; không ngõ cụt, không vòng lặp."
+    },
+    {
+      "where": "sections[5]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "aiLab spotError: hai câu gắn error đều là chi tiết không có trong ghi chú (nguyên nhân, 8 triệu); bốn câu còn lại khớp ghi chú."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "lo-dan-nham-du-lieu-vao-ai-nam-buoc",
+      "noi_dung": "Bài 1856 cũng mang khung \"năm bước trong giờ đầu\" nhưng với năm bước khác (Dừng, Ghi lại, Báo, Thu hẹp, Rút kinh nghiệm — ghi lại đứng thứ hai); không mâu thuẫn về nội dung vì khác loại sự cố, nhưng hai khung cùng tên khác thứ tự dễ làm người học lẫn."
+    }
+  ],
+  "diem_manh": "Kịch bản và aiLab bám sát một tình huống có số liệu cụ thể (12 khách, đợt gửi 15 giờ) và cho thấy hậu quả của từng lựa chọn sai, nên thứ tự năm bước được cảm thấy chứ không chỉ được kể.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng hướng dẫn đồng nghiệp; nhưng ít heading và cùng một danh sách năm bước lặp ở sáu chỗ nên đọc to lead + heading + closing nghe như tờ ghi chú hơn là một lập luận."
+}

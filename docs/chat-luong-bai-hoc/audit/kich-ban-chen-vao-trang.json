@@ -1,0 +1,146 @@
+{
+ "slug": "kich-ban-chen-vao-trang",
+ "id": 129,
+ "unit": "L006-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 3,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 2
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[3].question",
+   "quote": "Chính sách nguồn nội dung đóng vai trò gì?",
+   "loai": "quiz",
+   "vi_sao": "Chính sách nguồn nội dung (CSP) không được dạy ở bất kỳ khối nào trong sections - nó chỉ xuất hiện ở keyTakeaways[3] và trong lời giải quiz[2]. Người học bị hỏi một khái niệm chưa từng được giải thích (nó làm gì, giới hạn kịch bản theo cách nào).",
+   "nguon": null,
+   "de_xuat": "Thêm một câu về CSP vào flow bước \"Hai chỗ chặn\" hoặc callout (không chèn khối trước exercise): CSP là header bảo trình duyệt chỉ chạy kịch bản từ nguồn cho phép, chặn kịch bản nội tuyến; là lớp thứ hai.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[3]",
+   "quote": "Vì trình duyệt không hề gửi thông tin về mã đang chạy ở trong trang",
+   "loai": "quiz",
+   "vi_sao": "Phương án nhiễu này đúng: trình duyệt không báo cho máy chủ biết mã nào đang chạy trong trang, và chính whyItMatters của bài nói \"nó xảy ra trong trình duyệt của họ nên nhật ký máy chủ không thấy gì\". options[0] cũng đúng một phần (dữ liệu lấy được gửi về máy kẻ tấn công; XSS kiểu DOM thậm chí không đi qua máy chủ). Người hiểu bài bảo vệ được ít nhất một nhiễu.",
+   "nguon": null,
+   "de_xuat": "Đổi options[3] thành một sai lầm thật, ví dụ \"Vì máy chủ không ghi nhật ký các yêu cầu có cookie phiên\", và sửa whyItMatters cho khớp với realWorldExample.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].text",
+   "quote": "Các khung giao diện hiện đại mặc định mã hoá đúng ngữ cảnh",
+   "loai": "ky-thuat",
+   "vi_sao": "Quá khẳng định: React/Vue/Angular tự escape nội dung văn bản và giá trị thuộc tính, nhưng không tự mã hoá đúng cho ngữ cảnh kịch bản nội tuyến (dữ liệu nhúng vào <script>) và không phải khung nào cũng chặn địa chỉ javascript: trong href (Vue không chặn). Nút scenario \"context\" còn nói \"khung giao diện làm việc đó mặc định cho bạn\" cho cả ngữ cảnh JavaScript. Hai ngữ cảnh khung không bảo vệ lại đúng là hai ngữ cảnh conceptTable gọi \"nguy hiểm nhất\", nên người học tin câu này sẽ bỏ sót chúng khi rà soát.",
+   "nguon": null,
+   "de_xuat": "Sửa thành: khung tự escape văn bản và thuộc tính; đường dẫn (javascript:) và dữ liệu nhúng vào kịch bản vẫn phải tự kiểm/tuần tự hoá an toàn - đưa chúng vào \"danh sách ngắn cần rà\".",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[2]",
+   "quote": "Cờ chống đọc cookie bằng kịch bản cắt được đường lấy phiên.",
+   "loai": "bien-tap",
+   "vi_sao": "Bài không lần nào nêu XSS / cross-site scripting, HttpOnly, CSP, innerHTML - chỉ dùng cụm tự dịch \"Cờ chống đọc cookie bằng kịch bản\", \"Chính sách nguồn nội dung\", \"kịch bản chèn vào trang\". Thêm nữa, \"mã hoá\" được dùng cho encoding/escape ngay sau bài 127 dùng \"mã hoá\" cho encryption, dễ lẫn.",
+   "nguon": null,
+   "de_xuat": "Ghi từ gốc ở lần đầu: \"chèn kịch bản (XSS)\", \"cờ HttpOnly\", \"Content Security Policy (CSP)\", \"mã hoá đầu ra (output encoding/escape)\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].task",
+   "quote": "dấu nháy kép thành &quot;",
+   "loai": "ma",
+   "vi_sao": "Hàm mẫu không mã hoá dấu nháy đơn, nên thuộc tính viết bằng nháy đơn (title='...') vẫn bị thoát ra; OWASP khuyến nghị mã hoá cả ' thành &#x27;. Bài không nói giới hạn này, trong khi dòng thứ ba của bài tập chính là tấn công thoát thuộc tính.",
+   "nguon": null,
+   "de_xuat": "Thêm ' → &#x27; vào yêu cầu và một dòng kiểm, hoặc ghi rõ trong task rằng hàm chỉ an toàn cho thuộc tính bọc nháy kép.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].title",
+   "quote": "Một bình luận độc hại đi từ ô nhập tới trình duyệt nạn nhân",
+   "loai": "su-pham",
+   "vi_sao": "Bài chỉ dạy kiểu lưu trữ (stored); kiểu phản xạ và kiểu DOM - nơi dữ liệu có thể không đi qua máy chủ, chèn bằng innerHTML phía client - không được nhắc, dù quiz[1] hỏi đúng vào chuyện máy chủ thấy gì.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu trong paragraph đầu nêu ba đường vào (lưu trữ, phản xạ, DOM) và vì sao cách chữa vẫn là mã hoá tại điểm hiển thị.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[2]",
+   "quote": "Vì dữ liệu đã lọc không khôi phục lại nguyên bản được nữa",
+   "loai": "quiz",
+   "vi_sao": "Đúng một phần: lời giải câu mở đầu của chính bài nói lọc lúc lưu \"phá dữ liệu hợp lệ của người dùng\". Phương án options[3] (dữ liệu vào qua nhiều đường) cũng là một lý do thật khiến lọc lúc nhận bị hở.",
+   "nguon": null,
+   "de_xuat": "Đổi nhiễu thành sai lầm rõ hơn, ví dụ \"Vì cơ sở dữ liệu tự động bỏ các thẻ HTML khi lưu\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].question",
+   "quote": "Vì sao phép mã hoá phải phụ thuộc ngữ cảnh?",
+   "loai": "quiz",
+   "vi_sao": "Bài có exercise JavaScript nhưng không câu quiz nào đọc mã (ví dụ: chuỗi nào vẫn thoát được khỏi thuộc tính sau maHoaHtml, hay thứ tự replace sai in ra gì); cả năm câu nhắc lại keyTakeaways.",
+   "nguon": null,
+   "de_xuat": "Thay một câu bằng câu dự đoán đầu ra khi & được thay sau cùng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].text",
+   "quote": "Quyền của nạn nhân, không phải của kẻ tấn công",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ một heading; từ conceptTable sang callout rồi exercise không có đoạn giải thích vì sao văn bản và thuộc tính cần phép mã hoá khác nhau ở mức ký tự.",
+   "nguon": null,
+   "de_xuat": "Thêm heading thứ hai dạng mệnh đề về ngữ cảnh và một paragraph ví dụ cụ thể chuỗi \" onmouseover=... trong thuộc tính, đặt trước conceptTable.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "whyItMatters",
+   "quote": "nên nhật ký máy chủ không thấy gì",
+   "loai": "bien-tap",
+   "vi_sao": "Mâu thuẫn nhẹ với realWorldExample và flow: nhật ký máy chủ có thấy, chỉ là thấy một phiên hợp lệ làm việc trông hợp lệ.",
+   "nguon": null,
+   "de_xuat": "Viết \"nhật ký máy chủ chỉ thấy hành vi trông như của chính người dùng\".",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[5] exercise.starter",
+   "ket_qua": "lech",
+   "ghi_chu": "Trượt đúng thiết kế: in nguyên chuỗi."
+  },
+  {
+   "where": "sections[5] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "node, in đúng expectedOutput; thứ tự & trước được kiểm bởi dòng 1."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Các khung giao diện hiện đại mặc định mã hoá đúng ngữ cảnh — cần tra hành vi hiện hành (2026) của React/Vue/Angular với địa chỉ javascript: trong href và dữ liệu nhúng trong <script>."
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Bài tập mã hoá HTML buộc hiểu thứ tự thay thế (& trước) và dòng tấn công thoát thuộc tính; scenario đi tiếp sang ngữ cảnh JavaScript đúng chỗ người học hay dừng.",
+ "giong_van": "Câu rõ và ngắn, nhưng thay toàn bộ thuật ngữ gốc (XSS, HttpOnly, CSP) bằng cụm tự dịch, và \"mã hoá\" bị dùng lẫn giữa escape và encryption."
+}

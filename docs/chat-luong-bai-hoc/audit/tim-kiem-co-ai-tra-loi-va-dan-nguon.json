@@ -1,0 +1,95 @@
+{
+  "slug": "tim-kiem-co-ai-tra-loi-va-dan-nguon",
+  "id": 2301,
+  "unit": "L112-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Đây là khâu tìm: các trang này có thật, dù không phải lúc nào cũng tốt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối \"các trang này có thật\" mâu thuẫn với quiz[4] của chính bài (liên kết báo \"không tìm thấy\") và bỏ qua trường hợp công cụ/chatbot dẫn URL sai hoặc bịa (bài sau của chặng dạy đúng điều này). Quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Viết \"thường là trang thật mà công cụ vừa truy xuất; liên kết vẫn có thể chết hoặc trỏ sai\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Anh mở liên kết thứ nhất thì trang chỉ nói 'trong điều kiện kho lạnh' và không nhắc số tháng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng tình huống bao bì \"12 tháng\" với hai liên kết, nhưng scenario nói liên kết đầu có câu \"12 tháng trong điều kiện kho lạnh\" và kết thúc tốt là dùng số 12 tháng; hai trường của cùng bài kể ngược nhau về cùng một trang.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một phiên bản: hoặc trang có số kèm điều kiện (bài học bỏ điều kiện), hoặc trang không có số (bài học số bịa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì các trang web khác nhau thì không thể cùng nói một điều đúng được",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý; cùng câu, options[0] \"luôn dẫn tới cùng một trang gốc duy nhất\" mâu thuẫn ngay với đề (\"ba trang khác nhau\") và options[1] \"tối đa ba liên kết\" không liên quan. Câu thành chọn một trên một.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Vì công cụ có thể chọn trang theo độ phổ biến chứ không theo độ đúng\" (đúng một phần nhưng không trả lời câu hỏi độc lập) hoặc \"Vì ba trang có thể đăng vào ba ngày khác nhau\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Nó chỉ cần làm khi câu trả lời dài hơn mười dòng chữ trên màn hình",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học mắc; cùng câu options[2] \"cảnh báo màu đỏ\" cũng yếu.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu thật như \"Chỉ cần làm khi con số trông bất thường so với điều mình đã biết\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[1]",
+      "quote": "Bước 2 - Mở từng liên kết, tìm đúng câu được gán.",
+      "loai": "bien-tap",
+      "vi_sao": "List lặp lại bước cuối của flow và diagram, rồi đứng sát closing: hai khối liệt kê liền nhau không có đoạn nối; thêm vào đó comparison đứng ngay sau aiLab mà không có câu dẫn.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc đổi thành paragraph nói hệ quả; thêm một câu nối trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đoạn tóm tắt nằm ở đâu trong chuỗi",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, dạng nhãn; hai ý lớn còn lại (nhiều liên kết chưa chắc là nhiều nguồn độc lập, liên kết chết) chỉ xuất hiện trong callout và quiz, không có mạch lập luận riêng trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề, ví dụ \"Sai sót nằm ở khâu viết lại, không ở khâu tìm\" và \"Ba liên kết có thể chỉ là một nguồn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách rõ hai khâu tìm trang và viết lại, rồi cho người học tự bắt câu AI thêm vào trong aiLab spotError, gắn đúng với cơ chế bài dạy.",
+  "giong_van": "Rõ, câu ngắn, ví dụ thực tập sinh đi thư viện tự nhiên; cấu trúc khối lặp đúng khuôn bài trước nên phần cuối đọc như liệt kê."
+}

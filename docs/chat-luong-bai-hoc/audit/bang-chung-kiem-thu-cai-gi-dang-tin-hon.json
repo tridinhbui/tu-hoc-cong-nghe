@@ -1,0 +1,127 @@
+{
+  "slug": "bang-chung-kiem-thu-cai-gi-dang-tin-hon",
+  "id": 1533,
+  "unit": "L069-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 1,
+    "T6": 2
+  },
+  "total": 47.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì bộ kiểm thử chỉ chạy những trường hợp đã được nghĩ ra từ trước",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này chính là đáp án đúng của bài trước (ket-luan-kiem-thu-khang-dinh-dieu-gi, quiz[0]: 'chỉ chạy những trường hợp đã được viết ra'), và nhiễu 'các phép kiểm tự động có thể chứa lỗi' là lý do thật khác hẳn, không phải 'biểu hiện của cùng một điều' như lời giải nói. Người hiểu bài bảo vệ được cả hai.",
+      "nguon": null,
+      "de_xuat": "Thay hai nhiễu bằng nhầm lẫn thật (ví dụ 'vì kiểm thử tự động chạy chậm hơn kiểm thủ công'); không dùng đáp án của bài 1 làm nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lựa chọn kia đều là hạn chế thật nhưng chúng nói về phạm vi.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba nhiễu đều là hạn chế thật của kiểm thủ công, trong khi câu hỏi 'Vì sao kiểm thủ công yếu hơn kiểm tự động?' không giới hạn ('lý do bản chất', 'theo thang trong bài'). 'không được ghi lại đầy đủ' và 'chỉ kiểm được ít trường hợp' đều là lý do bằng chứng yếu hơn.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn vào câu hỏi ('Theo thang trong bài, điều gì khiến...') hoặc viết lại nhiễu thành khẳng định sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều làm rà soát yếu hơn nữa, nhưng chúng là khuyết điểm trong cách thực hiện.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba nhiễu đều làm rà soát thiết kế yếu đi, trong khi câu hỏi 'Vì sao rà soát thiết kế là bằng chứng yếu?' không giới hạn ở giới hạn bản chất. Cùng mẫu ở quiz[1].explanation ('Ba lựa chọn kia đều làm số liệu nhiễu hơn').",
+      "nguon": null,
+      "de_xuat": "Đặt giới hạn trong câu hỏi ('giới hạn bản chất là gì, kể cả khi rà soát làm hoàn hảo?') hoặc viết lại nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Không có phiếu hỗ trợ nào về tính năng này là bằng chứng, nhưng là loại yếu nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn nội bộ về bằng chứng yếu nhất: sections[2] và diagram gọi rà soát thiết kế là 'Yếu nhất', câu mở đầu cũng nói 'rà soát thiết kế là yếu nhất', còn realWorldExample và summary.formula ('> rà soát > không có phàn nàn') đặt bằng chứng tiêu cực dưới cùng; chart cũng không có bằng chứng tiêu cực.",
+      "nguon": null,
+      "de_xuat": "Chốt một thang: hoặc đưa bằng chứng tiêu cực vào list/chart ở bậc thấp nhất và sửa diagram, câu mở đầu; hoặc nói rõ nó nằm ngoài thang.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[2]",
+      "quote": "Kiểm thủ công: không lặp lại được, nên chỉ đúng cho đúng thời điểm đã kiểm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thang 'tự động > thủ công > rà soát mã' trình bày như quy luật chung không nêu giới hạn: kiểm thử khám phá thủ công thường bắt được lỗi mà bộ tự động không nghĩ tới, và rà soát mã bắt được lớp lỗi kiểm thử không chạm tới (bài tự nói ở items[3]). Thứ tự chỉ đúng theo tiêu chí lặp lại được.",
+      "nguon": null,
+      "de_xuat": "Nói rõ tiêu chí xếp hạng (độ lặp lại và độ gần hành vi thật) và giới hạn của thang.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Đưa được càng nhiều bằng chứng mạnh vào càng sớm càng tốt, vì chúng tới muộn nhất",
+      "loai": "quiz",
+      "vi_sao": "Kết luận 'đưa bằng chứng mạnh vào sớm' và 'phát hành dần là cách lấy bằng chứng' (cũng là đáp án practicePrompt) chỉ có ở closing; thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào một paragraph sau callout 'Ngược với thứ tự thuận tiện'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Quyết định phát hành luôn dựa trên bằng chứng gián tiếp. Biết bằng chứng nào yếu là cách duy nhất để không tin nó quá mức.",
+      "loai": "bien-tap",
+      "vi_sao": "lead gần như chép nguyên văn whyItMatters; closing chép lại quiz[4].explanation và practicePrompt.explanation. Bài không có khối paragraph nào: list → callout → comparison, cơ chế mỗi bậc chỉ một mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph nhiều đoạn có cụm in đậm, mỗi đoạn giải thích vì sao một loại bằng chứng mạnh/yếu kèm ví dụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].data[0].label",
+      "quote": "Hành vi thật + chỉ số nghiệp vụ",
+      "loai": "su-pham",
+      "vi_sao": "Chart chỉ vẽ lại thứ hạng 1-5 của list (hai chuỗi là nghịch đảo của nhau), không phải đại lượng thật; nó không thêm thông tin nào ngoài list.",
+      "nguon": null,
+      "de_xuat": "Thay bằng flow nối bằng chứng với thời điểm có được trong vòng phát hành, hoặc bỏ chart.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn cuối mô tả đúng một nửa việc",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí (practicePrompt không bị đảo nên hiện vẫn đúng).",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Theo dõi chặt vài giờ đầu mô tả đúng một nửa việc'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ket-luan-kiem-thu-khang-dinh-dieu-gi",
+      "noi_dung": "quiz[0] bài kia khoá 'chỉ chạy những trường hợp đã được viết ra' là đáp án đúng; quiz[3] bài này dùng gần nguyên câu đó làm phương án sai."
+    }
+  ],
+  "diem_manh": "aiLab spotError bắt người học chỉ ra đúng chỗ một bản tóm tắt nâng sức nặng bằng chứng quá mức, gắn trực tiếp với thang trong bài.",
+  "giong_van": "Câu ngắn, rõ, nhưng bài không có đoạn văn nào: thân bài là list và comparison, ý lặp nguyên văn giữa whyItMatters, lead, closing và lời giải."
+}

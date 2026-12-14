@@ -1,0 +1,29 @@
+{
+  "unit": "L102-4",
+  "claims": [
+    {
+      "slug": "truyen-thong-du-an-nho-bo-ban-tin-ba-so",
+      "where": "quiz[2].explanation",
+      "quote": "và AI không học từ bảng của bạn giữa các cuộc trò chuyện.",
+      "claim": "Trợ lý AI không mang thông tin (bảng ghi) từ cuộc trò chuyện này sang cuộc trò chuyện khác.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/8590148-memory-in-ChatGPT",
+          "trich": "with Reference chat history on, ChatGPT will reference past conversations"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/11817273-how-does-claude-s-memory-work",
+          "trich": "Each project has its own memory."
+        },
+        {
+          "url": "https://support.google.com/gemini/answer/16598469?hl=en-GB",
+          "trich": "Gemini can learn from your chats to understand more about you"
+        }
+      ],
+      "de_xuat": "Bỏ khẳng định tuyệt đối. Gợi ý: \"...không cho phép bỏ kiểm chứng; và dù trợ lý có bật bộ nhớ hay chỉ dẫn dự án, nó cũng không tự sửa được lỗi ở số sau - bảng là để bạn quyết định giao gì.\" Phương án nhiễu \"Giúp AI tự học từ bảng ghi và không còn sai ở số tiếp theo\" vẫn sai (bộ nhớ không bảo đảm hết sai), nên giữ được key; chỉ cần sửa lời giải.",
+      "ghi_chu": "ChatGPT (Saved memories + Reference chat history), Claude (memory, tìm chat cũ, memory theo project) và Gemini (Personal context / memory past chats) đều có bộ nhớ giữa các cuộc trò chuyện, nhiều nơi bật mặc định; còn có chế độ tạm thời/ẩn danh để tắt. Vì vậy 'AI không học... giữa các cuộc trò chuyện' từng đúng trước 2024 nhưng nay không còn đúng tuyệt đối. Nếu ý là 'trọng số mô hình không được huấn luyện từ bảng' thì cần nói rõ và vẫn phải lưu ý cài đặt chia sẻ dữ liệu. Không ảnh hưởng key của câu hỏi."
+    }
+  ]
+}

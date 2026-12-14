@@ -1,0 +1,131 @@
+{
+  "slug": "do-hieu-nang-o-tang-runtime",
+  "id": 1473,
+  "unit": "L063-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Mã đang thực hiện nhiều phép tính phức tạp tốn nhiều chu kỳ mỗi lệnh",
+      "loai": "ky-thuat",
+      "vi_sao": "Lệnh có độ trễ dài (chia, căn bậc hai) xếp thành chuỗi phụ thuộc cho IPC rất thấp dù bộ xử lý đang tính chứ không chờ bộ nhớ - nên nhiễu này cũng là một nghĩa đúng của 'IPC thấp'. Bài đóng đinh phép đơn giản hoá 'Số lệnh trên mỗi chu kỳ thấp = đang chờ, không phải đang tính.' (keyTakeaways[1]) mà không báo giới hạn, và quiz[0].explanation khẳng định nhiễu này 'không làm con số này thấp theo cùng cách'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ IPC thấp có thể do chờ bộ nhớ, dự đoán nhánh sai, hoặc chuỗi lệnh độ trễ dài; thay nhiễu bằng sai lầm thật (vd. 'chương trình đang dùng nhiều luồng').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba bước kia đều hợp lý và đều tìm trong không gian mà bạn đã nhìn.",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi 'Bước tiếp theo?' không giới hạn, lời giải tự nhận ba nhiễu đều hợp lý. 'Xem các hàm mà nó gọi' là bước đúng khi 40% là thời gian gồm cả hàm con, và 'Đo lại nhiều lần' là bước kỷ luật đo chuẩn - người hiểu bài bảo vệ được cả hai.",
+      "nguon": null,
+      "de_xuat": "Thêm vào câu hỏi rằng 40% là thời gian tự thân và kết quả ổn định qua nhiều lần đo; khi đó hai nhiễu trên mới sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Một hàm đơn giản chiếm phần lớn thời gian gần như luôn nghĩa là nó đang CHỜ chứ không phải đang tính.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mạnh: hàm đơn giản thường chiếm nhiều thời gian chỉ vì được gọi rất nhiều lần, đúng điều bài ho-so-cpu-do-truoc-khi-doan dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi 'gần như luôn' thành 'thường', và nêu trường hợp hàm được gọi nhiều lần cần loại trừ trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "ĐỒNG BỘ: gồm cả CHIA SẺ SAI, hiện tượng khó tìm nhất trong ba cái.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chia sẻ sai là lưu lượng đồng nhất bộ nhớ đệm (cache coherence) giữa các nhân, không phải đồng bộ; còn dự đoán nhánh sai là việc làm bỏ phí chứ không phải 'chờ'. Xếp dưới tiêu đề 'Ba thứ đáng chờ' làm lẫn ba loại nguyên nhân mà công cụ đo tách riêng.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành 'Ba lý do bộ xử lý không làm được việc có ích' và xếp chia sẻ sai vào nhóm bộ nhớ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Đo số lệnh trên mỗi chu kỳ cho đường nóng của bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nêu công cụ nào (vd. perf stat), không có lệnh, không có giá trị tham chiếu IPC cao/thấp ngoài con số 0,4 trong kịch bản; người học không biết làm bước này thế nào. Bài không có mã hay đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code bash với một lệnh đo và đầu ra mẫu có ghi chú, kèm mức IPC tham chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].right.label",
+      "quote": "Bộ đếm phần cứng",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ dịch không kèm gốc: 'hồ sơ hàm' (profiler), 'bộ đếm phần cứng' (hardware performance counter), 'số lệnh trên mỗi chu kỳ' (IPC), 'chia sẻ sai' (false sharing) - người học không tra được tài liệu hay công cụ.",
+      "nguon": null,
+      "de_xuat": "Kèm thuật ngữ gốc ở lần xuất hiện đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai loại công cụ",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn ('Hai loại công cụ', 'Ba thứ đáng chờ'), không thành mạch lập luận; whyItMatters chép nguyên văn lead, realWorldExample lặp callout sections[3].",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề và viết lại các trường trùng để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Tối ưu ở đây cho cải thiện theo hệ số nhỏ, còn đổi thuật toán cho cải thiện theo bậc",
+      "loai": "su-pham",
+      "vi_sao": "quiz[4] hỏi 'Khi nào nên xuống tầng đo này?' mà ý chỉ có trong closing; và nó căng với bài trước của chặng, nơi bố cục bộ nhớ được nói là quyết định tốc độ hơn cả độ phức tạp, chênh hàng trăm lần.",
+      "nguon": null,
+      "de_xuat": "Dạy ý này trong thân bài và hoà giải với bài trước: sửa bố cục có thể cho hệ số lớn, nhưng chỉ khi đường nóng đã đúng thuật toán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.khoa.text",
+      "quote": "Chương trình này chạy một luồng và không có khoá nào để tranh chấp.",
+      "loai": "bien-tap",
+      "vi_sao": "Nút bắt đầu của kịch bản không nói chương trình chạy một luồng, nên người chọn nhánh này bị phạt vì thông tin chưa được cho.",
+      "nguon": null,
+      "de_xuat": "Nêu 'chương trình một luồng' trong nút ho_so.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ho-so-cpu-do-truoc-khi-doan",
+      "noi_dung": "Bài kia dạy máy tốn thời gian ở chỗ được GỌI NHIỀU LẦN dù mỗi lượt rẻ; bài này nói hàm đơn giản chiếm nhiều thời gian 'gần như luôn' là đang chờ."
+    },
+    {
+      "slug": "bo-cuc-bo-nho-va-chi-phi-truy-cap",
+      "noi_dung": "Bài kia nói bố cục dữ liệu quyết định tốc độ hơn cả độ phức tạp thuật toán (chênh hàng trăm lần); bài này nói tối ưu ở tầng phần cứng chỉ cho 'cải thiện theo hệ số nhỏ'."
+    }
+  ],
+  "diem_manh": "Khối flow có detail cho từng bước của quy trình từ hồ sơ hàm xuống bộ đếm, và kịch bản phân nhánh đúng thứ tự chẩn đoán.",
+  "giong_van": "Câu ngắn, giọng chắc, nhưng lạm dụng chữ in hoa, thuật ngữ dịch không kèm gốc và heading là nhãn."
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "ma-hoa-du-lieu-nam-yen",
+  "id": 126,
+  "unit": "L006-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Cột đó không tham gia được vào các phép nối bảng",
+      "loai": "quiz",
+      "vi_sao": "Theo chính lời giải ('chỉ mục và phép so sánh không dùng được'), cột mã hoá ngẫu nhiên cũng không dùng làm khoá nối được, vì phép nối là phép so sánh bằng. Nhiễu này là một cái giá thật của mã hoá cột trong mô hình bài dạy — nhiễu cũng đúng.",
+      "de_xuat": "Thay bằng một sai lầm thật, vd. 'Cột đó không còn được sao lưu cùng bảng', và nói trong explanation rằng nối trên cột đó cũng mất.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "nên chỉ mục và phép so sánh không dùng được",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: mã hoá tất định (deterministic, vd. SQL Server Always Encrypted chế độ deterministic) và chỉ mục mù (blind index) vẫn cho tra cứu bằng, nối và nhóm trên cột mã hoá; chỉ so sánh khoảng/sắp xếp mới mất. Người học có thể bỏ mã hoá cột email dùng để đăng nhập vì tin rằng không tra được nữa. Cùng khẳng định ở sections[2].concepts[1].def và sections[5].rows[1][2].",
+      "de_xuat": "Nói: mã hoá ngẫu nhiên mất mọi phép so sánh; mã hoá tất định hoặc blind index giữ được tra cứu bằng nhưng lộ việc hai giá trị trùng nhau.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[2].def",
+      "quote": "Dữ liệu vào kho đã ở dạng mã hoá. Bảo vệ mạnh nhất, và cũng phức tạp nhất để vận hành.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không giải thích ai thực hiện mã hoá và khoá nằm đâu ở mỗi lớp — đó chính là thứ phân biệt mã hoá cột do cơ sở dữ liệu làm (khoá ở phía cơ sở dữ liệu) với mã hoá ở tầng ứng dụng. Hàng 2 và 3 của feynman ('bản sao bị chép ra ngoài' và 'kẻ đọc được thẳng nơi lưu trữ') gần như là một kịch bản. Cơ chế chỉ được nêu.",
+      "de_xuat": "Thêm một paragraph/flow: với mỗi lớp, bước mã hoá chạy ở đâu, khoá ở đâu, kẻ nào chạm được khoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Mã hoá toàn bộ ổ đĩa bảo vệ trước kịch bản nào?",
+      "loai": "quiz",
+      "vi_sao": "Trùng gần nguyên văn openingQuestion ('Mã hoá toàn bộ ổ đĩa bảo vệ trước tình huống nào?') với cùng đáp án; quiz còn lại chủ yếu hỏi nhớ lại ('quy về câu hỏi nào', 'vì sao hay bị hiểu sai').",
+      "de_xuat": "Đổi quiz[0] thành câu áp dụng, vd. ảnh chụp ổ đĩa đám mây (snapshot) bị chia sẻ công khai thì mã hoá ổ có giúp không, tuỳ khoá ở đâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Mã hoá dữ liệu nằm yên: bảo vệ trước ai",
+      "loai": "su-pham",
+      "vi_sao": "Không có ví dụ phần mềm thật nào: không nêu TDE, LUKS/BitLocker, dịch vụ quản lý khoá (KMS) hay mã hoá phong bì; thuật ngữ 'dữ liệu nằm yên' là dịch tự chế, không kèm 'data at rest' ở bất kỳ đâu.",
+      "de_xuat": "Ghi 'data at rest' cạnh tiêu đề/lead, gắn mỗi lớp với một công cụ cụ thể, và nhắc KMS ở callout khoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].nodes.start.text",
+      "quote": "Ngân sách chỉ đủ một lớp mã hoá. Bạn chọn gì?",
+      "loai": "su-pham",
+      "vi_sao": "Mối lo được nêu là bản sao lưu bị lộ, nhưng lựa chọn trực tiếp nhất — mã hoá chính tệp sao lưu với khoá tách riêng — không có trong scenario cũng như trong ba lớp của bài; người học biết việc này sẽ không tìm thấy lựa chọn của mình.",
+      "de_xuat": "Thêm lựa chọn mã hoá bản sao lưu, hoặc nói rõ vì sao bài chọn mã hoá cột (bảo vệ cả bản sao lẫn trích xuất qua kênh khác).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba lớp, ba kịch bản",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ có một heading; bài đi conceptTable → callout → scenario → feynman, không có paragraph giải thích nào, nên phần 'how it works' trống.",
+      "de_xuat": "Thêm heading mệnh đề và paragraph cho từng lớp trước scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].rows[1][2]",
+      "quote": "Cột đó mất khả năng tìm kiếm và sắp xếp",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng feynman lặp lại gần nguyên conceptTable ở sections[2] (cùng ba lớp, cùng điểm yếu), không thêm góc nhìn.",
+      "de_xuat": "Dùng feynman cho phép so sánh cửa hàng trang sức đầy đủ hơn, hoặc thay bằng flow 'khoá ở đâu' cho từng lớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Dấu tích trong bảng tuân thủ",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'dấu tích tuân thủ tạo cảm giác an toàn' lặp ở whyItMatters, realWorldExample và quiz[3].explanation; realWorldExample không phải ví dụ thật.",
+      "de_xuat": "Thay realWorldExample bằng một sự cố có thật về sao lưu hoặc ảnh chụp ổ đĩa bị lộ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "phần lớn rò rỉ thực tế lại xảy ra qua ứng dụng đang chạy — đối chiếu báo cáo Verizon DBIR mới nhất về tỷ lệ rò rỉ do mất thiết bị so với qua ứng dụng/thông tin đăng nhập."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đặt câu hỏi đúng cho mã hoá ('bảo vệ trước ai, khoá ở đâu'), và scenario cho thấy rõ khoá nằm cùng bản sao lưu thì lớp mã hoá vô nghĩa.",
+  "giong_van": "Câu rõ và ngắn, nhưng bài gần như không có paragraph; thuật ngữ 'nằm yên' tự dịch không kèm 'at rest'."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "chon-noi-dung-that-truoc-khi-dung",
+    "where": "sections[6].segments[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã cố bác bỏ: có thể cho rằng có số điện thoại thì nhắn tin được, và 'nhắn bất cứ lúc nào' không hứa trả lời. Nhưng bảng trong task chỉ ghi tên, giờ 7h-19h nghỉ Chủ nhật, số điện thoại, đặt trước 2 ngày; không có kênh nhắn tin cũng không có cam kết 'bất cứ lúc nào'. Chính bài dặn 'chỉ dùng thông tin trong bảng; không tự thêm' (sections[4]) và đặt phép thử 'nó có trong bảng của tôi không?' (sections[7]), mà câu này trượt phép thử đó. Đoạn không có trường error, nên người học nào đánh dấu nó sẽ được bảo 'Đoạn này đúng', tức bài chấm ngược với quy tắc mình vừa dạy. Tôi hạ từ High xuống Medium: SpotErrorLab cho phép falseFlags <= 1, nên người học không trượt bài; cái hại là một nhãn phản hồi dạy sai, không phải điểm sai.",
+    "bang_chung": "lib/lessons-data/chon-noi-dung-that-truoc-khi-dung.json sections[6].task: 'Bảng thông tin thật của tiệm chỉ có: tên...; giờ mở cửa 7h-19h, nghỉ Chủ nhật; số điện thoại 0900 123 456 (ví dụ); đặt trước ít nhất 2 ngày'; segments[1] không có 'error'. components/lesson-blocks/AiLabBlock.tsx: 'const ok = caught === errorIdx.length && falseFlags <= 1;' và đoạn đánh dấu mà không có error thì hiện nhãn c.spotFalse; lib/i18n/dictionaries/sections/lesson-block-practice.ts:29 spotFalse: 'Đoạn này đúng'."
+  }
+]

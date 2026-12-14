@@ -1,0 +1,114 @@
+{
+  "slug": "capstone-bang-tinh-quan-ly-viec-tu-dong-hoan-chinh",
+  "id": 2459,
+  "unit": "L127-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false,
+      "where": "sections[7].text",
+      "quote": "Ai sửa được kịch bản, ai chỉ xem bảng, ai xem được bản sao",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài (và quiz[3], keyTakeaways[3]) coi quyền sửa kịch bản là tách được khỏi quyền trên bảng, nhưng kịch bản gắn với bảng (mở từ Tiện ích mở rộng > Apps Script) thì ai có quyền chỉnh sửa tệp bảng cũng mở và sửa được kịch bản. Người học muốn cho đồng nghiệp cập nhật trạng thái sẽ cấp quyền sửa bảng và vô tình cấp luôn quyền sửa kịch bản mà không biết.",
+      "de_xuat": "Thêm một câu vào callout: với kịch bản gắn với bảng, quyền chỉnh sửa bảng = quyền sửa kịch bản; muốn người khác chỉ cập nhật dữ liệu mà không đụng kịch bản thì cho họ nhập qua biểu mẫu hoặc chỉ cấp quyền xem.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh"
+    },
+    {
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false,
+      "where": "sections[8].nodes.s2.text",
+      "quote": "cô không biết nút tắt lịch nằm ở đâu",
+      "loai": "su-pham",
+      "vi_sao": "Hành động trung tâm của bài là 'Dừng thế nào', và chính kịch bản tình huống cho thấy người thay ca vấp ở đó, nhưng cả bài (và cả chặng) không chỉ chỗ dừng: trong Apps Script, dừng lịch chạy là mở trang Trình kích hoạt (Triggers) và xoá bộ kích hoạt, không có nút tạm dừng, nên còn phải ghi lại cấu hình để tạo lại khi về. Người học viết mục 'Dừng thế nào' theo bài sẽ ra đúng câu chung chung 'tắt lịch chạy'.",
+      "de_xuat": "Thêm vào paragraph hoặc flow bước 5 một câu cụ thể: mở Apps Script > Trình kích hoạt > xoá bộ kích hoạt của hàm nhắc; chụp lại cấu hình (hàm, tần suất, khung giờ) vào trang hướng dẫn để tạo lại.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo"
+    },
+    {
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false,
+      "where": "sections[8].nodes.bad_verbal.text",
+      "quote": "Ngày thứ Năm kịch bản gặp lỗi quyền truy cập và dừng.",
+      "loai": "su-pham",
+      "vi_sao": "Bộ kích hoạt chạy dưới tài khoản người tạo, và thư báo lỗi của bộ kích hoạt mặc định gửi về chính người đó - tức người đang nghỉ phép. Bài dạy 'Nhìn đâu để biết nó ổn' chỉ bằng tab Nhật ký, trong khi một lỗi quyền truy cập có thể làm kịch bản dừng trước khi kịp ghi dòng nhật ký; đây là sai lầm bàn giao thật mà bài không nói.",
+      "de_xuat": "Thêm vào trang hướng dẫn mẫu: thư báo lỗi của bộ kích hoạt đi về hộp thư của ai, và 'không có dòng nhật ký mới sáng nay' cũng là dấu hiệu lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo"
+    },
+    {
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false,
+      "where": "quiz[1].question",
+      "quote": "Kịch bản tìm cột theo tên sẽ gặp gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có câu nào về việc kịch bản tìm cột theo tên hay hệ quả của việc đổi tên/thứ tự cột; ý này chỉ xuất hiện ở keyTakeaways[1] và ở các bài trước của chặng. Câu hỏi vẫn suy luận được, nhưng bài tổng kết đang chấm một ý nó không ôn lại.",
+      "de_xuat": "Thêm một câu vào sections[3]: kịch bản và công thức tìm cột theo tên hoặc vị trí, nên đổi tên hay chèn cột là thay đổi phải báo trong trang hướng dẫn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh"
+    },
+    {
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false,
+      "where": "sections[9]",
+      "quote": "Bước 1 - Kiểm lại thứ tự: biểu mẫu, cột, công thức, kịch bản, nhật ký, sao lưu.",
+      "loai": "bien-tap",
+      "vi_sao": "Cả thân bài chỉ có một heading (sections[2]); từ aiLab tới closing (sections[5]-[10]) không có heading nào nên đọc riêng heading không ra dàn ý. Khối list sections[9] đứng liền closing sections[10], hai khối liệt kê không có đoạn nối (chuẩn mục 2, luật 1).",
+      "de_xuat": "Thêm heading dạng mệnh đề trước sections[5] (vd. 'Trang hướng dẫn trả lời bốn câu người thay ca sẽ hỏi') và trước sections[9]; thêm một paragraph giữa list và closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh"
+    },
+    {
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false,
+      "where": "realWorldExample.description",
+      "quote": "xử lý được một lỗi quyền truy cập trong 15 phút",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý giữa các trường: câu chuyện 'người thay ca xử lý lỗi trong 15 phút' xuất hiện ở realWorldExample và lại ở scenario ('xử lý trong mười lăm phút'); bốn đầu mục của trang hướng dẫn lặp gần nguyên văn ở quiz[2], keyTakeaways[2], application, aiLab và list.",
+      "de_xuat": "Cho realWorldExample một góc khác (vd. trang hướng dẫn cũ đi vì bảng đổi cột) và rút bớt một lần nhắc bốn đầu mục.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh"
+    },
+    {
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false,
+      "where": "explanation",
+      "quote": "Trang hướng dẫn trả lời ba câu hỏi",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải câu mở đầu nói trang hướng dẫn có ba câu hỏi, trong khi mọi chỗ còn lại của bài (quiz[2], keyTakeaways[2], application, aiLab) nói bốn đầu mục, có thêm 'Hỏi ai'.",
+      "de_xuat": "Sửa thành bốn câu hỏi, thêm 'và gọi ai khi không hiểu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh"
+    },
+    {
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false,
+      "where": "quiz[4].options[2]",
+      "quote": "Xoá nhật ký hai tuần qua vì chắc chỉ toàn dòng giống nhau",
+      "loai": "quiz",
+      "vi_sao": "Vài phương án nhiễu là người rơm ít người học thật chọn (cùng loại: quiz[1] 'Tự sửa lại tên cột về như cũ vào lần chạy tiếp theo của mình'); ngoài ra quiz[4].explanation biện 'Chạy lại từ đầu có thể gửi trùng' trong khi flow bước 3 dạy kịch bản chỉ chọn việc 'chưa nhắc', nên lý do loại nhiễu đó yếu.",
+      "de_xuat": "Thay bằng nhiễu là sai lầm thật (vd. 'Nâng giới hạn gửi để bù những ngày lịch dừng'); sửa lời giải: chạy lại trước khi đọc nhật ký có thể gửi trùng ở những dòng lần chạy dở chưa kịp ghi Đã nhắc.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh"
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "sections[8].nodes.s2.text: \"cô không biết nút tắt lịch nằm ở đâu\" — trang Trình kích hoạt của Apps Script hiện (2026-11) có nút tạm dừng/tắt bộ kích hoạt không, hay chỉ có xoá?",
+    "sections[8].nodes.bad_verbal.text: \"Ngày thứ Năm kịch bản gặp lỗi quyền truy cập và dừng.\" — thư báo lỗi của bộ kích hoạt theo giờ hiện vẫn mặc định gửi về tài khoản người tạo bộ kích hoạt?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đoạn 'mảnh nào đọc mảnh nào' cho người học một lý do thật để kiểm từ đầu vào, và aiLab dạy đúng mẹo để chỗ trống cho thông tin liên hệ thay vì để AI bịa.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, thuật ngữ quen thuộc; nhưng phần sau thân bài thiếu heading nên đọc như chuỗi khối hơn là một mạch lập luận."
+}

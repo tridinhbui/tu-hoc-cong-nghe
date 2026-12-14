@@ -1,0 +1,119 @@
+{
+  "slug": "biet-gia-thi-truong-cua-minh",
+  "id": 301,
+  "unit": "L027-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3]",
+      "quote": "Bạn tra được dải 16 đến 22 triệu và tự đánh giá mình ở mức khá. Nên mở lời ở đâu?",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm bị hỏi (mở lời ở nửa trên của dải, vì sao không ở đáy, không trên hẳn dải) không được dạy trong sections nào; nó chỉ có ở keyTakeaways[3] và ngầm trong realWorldExample. Thân bài dừng ở \"bạn đứng ở đâu trong dải\" mà không nói đặt con số mở lời thế nào.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[2].paragraph hoặc flow sections[7].steps[4].detail bằng hai câu: mở ở nửa trên để còn chỗ lùi; trên hẳn dải làm mất tín nhiệm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài trước kết luận rằng dư địa nằm ở phía thu nhập.",
+      "loai": "su-pham",
+      "vi_sao": "Bài trước (don-bay-ky-nang-trong-nghe-lap-trinh) nói về đòn bẩy kỹ năng và khan hiếm, không kết luận gì về \"dư địa ở phía thu nhập\". Câu nối tham chiếu một nội dung không tồn tại, người học đọc liền hai bài sẽ hụt mạch.",
+      "nguon": null,
+      "de_xuat": "Nối bằng nội dung thật: \"Bài trước nói thị trường trả theo mức khan hiếm của việc bạn làm được. Muốn dùng điều đó khi đàm phán, bạn cần biết thị trường đang trả con số nào.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "thì cộng 10% mỗi năm vẫn giữ nguyên khoảng cách ấy dưới dạng tương đối",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng khi dải thị trường cũng tăng đúng 10% mỗi năm - điều kiện không được nêu. Tính lại: 0,8 × 1,1³ ÷ 1,05³ ≈ 0,92, tức nếu thị trường chỉ tăng 5%/năm thì khoảng cách co lại. Quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: \"nếu thị trường cũng tăng chừng ấy mỗi năm, khoảng cách tương đối giữ nguyên\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Kiểm thử viên ở công ty phần mềm trăm người và ở một tập đoàn công nghệ lớn là hai vị trí khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng nêu ba điều kiện \"cấp bậc, ngành, địa điểm\", còn lời giải lại bảo vệ một điều kiện thứ tư không có trong đáp án - quy mô công ty (mà callout sections[4] và list sections[5] nói là quan trọng). Lời giải và đáp án không nói cùng một điều.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm \"quy mô công ty\" vào đáp án (giữ độ dài theo luật 6), hoặc viết lời giải về cấp bậc/địa điểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Ba con số sai mà ai cũng dùng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; conceptTable, callout, list, scenario, flow đều nằm dưới heading \"ba con số sai\" dù phần lớn nói về cách dựng dải đúng. Đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Đổi một khối lặp ý (list sections[5] trùng flow sections[7]) thành paragraph mở bằng cụm in đậm làm tiêu đề phụ, ví dụ \"**Ba nguồn lệch nhau là thông tin.**\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Ba nguồn lệch nhau là thông tin, không phải nhiễu: hãy tìm biến gây ra chênh lệch",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý (ba nguồn lệch → tìm biến gây lệch) xuất hiện ở list, flow sections[7].steps[3], scenario sections[6] (nút ba-nguon) và practicePrompt gần như cùng câu chữ; list và flow cũng lặp nhau ý \"ghi dải bằng hai số\".",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở scenario/flow; thay list bằng paragraph nói vì sao dải hai số giúp đàm phán (chỗ lùi, vị trí trong dải).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Ba nguồn nên đối chiếu",
+      "loai": "su-pham",
+      "vi_sao": "Chuỗi khối liệt kê conceptTable → callout → list liền nhau, không có paragraph nối nói chúng liên hệ thế nào (chuẩn mục 2, luật 1).",
+      "nguon": null,
+      "de_xuat": "Chuyển callout hoặc list thành paragraph mang lập luận nối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3].options[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "python: (16+22)/2 = 19, khớp \"điểm giữa của dải\"."
+    },
+    {
+      "where": "quiz[0].explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "python: tỷ lệ 0,8 chỉ giữ nguyên nếu thị trường cũng +10%/năm; thị trường +5%/năm cho ≈ 0,92."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Hai người cùng làm kiểm thử phần mềm ba năm kinh nghiệm ở Hà Nội ... dải thật cho vị trí ấy là 16 đến 22 triệu — số liệu lương 2026 có còn sát không, và có cần ghi là minh hoạ?",
+    "Nhược điểm là thường trễ một năm — báo cáo lương ngành (VN) có thật sự trễ khoảng một năm không."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "don-bay-ky-nang-trong-nghe-lap-trinh",
+      "noi_dung": "lead nói \"Bài trước kết luận rằng dư địa nằm ở phía thu nhập\", trong khi bài trước dạy đòn bẩy kỹ năng/khan hiếm và không có kết luận đó."
+    }
+  ],
+  "diem_manh": "Phần \"ba con số sai\" giải thích được vì sao lương hiện tại, chi phí sinh hoạt và một người quen đều không phải dải, và scenario dạy đúng thói quen tìm biến gây lệch.",
+  "giong_van": "Câu rõ, tự nhiên, thuật ngữ Anh đặt đúng chỗ trong conceptTable; nhưng một heading cho cả bài và cùng ý lặp ở list, flow, scenario, practicePrompt làm bài nghe như liệt kê."
+}

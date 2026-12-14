@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "khi-hai-nguoi-trong-nhom-bat-dong",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng là không khối nào trong sections dạy giới hạn của lời hứa giữ kín. Chữ 'hứa' duy nhất trong sections là list sections[4] 'chưa đưa kết luận và chưa hứa gì', tức nói về việc chưa hứa kết quả chứ không phải hứa bảo mật. Ý này chỉ có ở keyTakeaways[3]. Khối 'Ghi nhớ' đầy đủ thì nằm sau FreeRecallCard (LessonPageClient.tsx khoảng dòng 505-555), còn phần xem trước Feynman chỉ hiện keyTakeaways.slice(0,3), nên không có takeaway số 3. Quiz[3] lại ở sidebar (midpointIndex = 2), làm được bất cứ lúc nào. Tuy vậy câu này vẫn suy ra được bằng phán đoán: hai phương án nhiễu cực đoan, một phương án mâu thuẫn với mục 'nghe hết'. Vì vậy nên hạ từ High xuống Medium.",
+    "bang_chung": "Quét sections của 2073 tìm 'giữ kín'/'bảo mật': 0 kết quả. 'hứa' chỉ có ở sections[4].items[0] 'chưa hứa gì'. keyTakeaways[3] = 'Không hứa giữ kín điều bạn không giữ được.'"
+  },
+  {
+    "slug": "mini-du-an-nhat-ky-quyet-dinh",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'AI không lưu chuyện của nhóm bạn giữa các lần dùng' nói tuyệt đối, và nó sai với các trợ lý phổ biến hiện nay, vốn có bộ nhớ giữa các cuộc trò chuyện. Kết luận của câu hỏi vẫn đứng: bộ nhớ gắn với từng tài khoản, không phải sổ chung của nhóm, và AI không biết lý do thật. Nên phương án đúng vẫn đúng và phương án nhiễu 'Nhờ AI nhớ giúp' vẫn sai. Lỗi nằm ở lý do giải thích, không ở đáp án, nên Medium hợp hơn High.",
+    "bang_chung": "help.openai.com/en/articles/8590148: 'ChatGPT can remember relevant preferences and details from your chats'"
+  },
+  {
+    "slug": "mini-du-an-nhat-ky-quyet-dinh",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Thân bài 2074 đúng là không nhắc chuyện bỏ chi tiết cá nhân. Nhưng đây là bài mini-dự án cuối chặng, và cùng chặng đã dạy quy tắc này ba lần trong sections: 2065 callout, 2069 flow ('sau khi bỏ tên và chuyện riêng. Không dán chuyện sức khoẻ, gia đình'), và 2073 callout ngay bài trước. Nghỉ thai sản là chuyện sức khoẻ/gia đình. Nên phương án 'đổi tên nhưng giữ lý do nghỉ đẻ' bị loại thẳng theo quy tắc đã học, không cần lập luận 'đổi tên vẫn lộ người'. Người học đã học chặng thì trả lời được.",
+    "bang_chung": "2069 sections[5] flow: 'Nhờ AI gọn lại lời nếu cần, sau khi bỏ tên và chuyện riêng. Không dán chuyện sức khoẻ, gia đình, lương.' 2073 sections[7] callout: 'chuyện gia đình hay sức khoẻ của đồng nghiệp không đưa vào công cụ AI'."
+  },
+  {
+    "slug": "thong-bao-thay-doi-de-nguoi-ta-doc-het",
+    "where": "quiz[4].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Người audit đọc sai lời giải. Câu đầu của explanation, 'Năm người không bị ảnh hưởng vẫn cần biết mình không phải làm gì, nếu không họ sẽ lo hoặc hỏi lại', chính là câu bác thẳng phương án 'năm người còn lại không cần biết'. Thân bài cũng dạy nhất quán điều này: list 'Dòng ba: ai bị ảnh hưởng và ai không', feynman 'Nhóm bán hàng; nhóm khác giữ nguyên', keyTakeaways[3] 'Nói cả ai không bị ảnh hưởng'. aiLab không mâu thuẫn: bản mẫu tốt của nó vẫn có câu 'Các nhóm khác giữ nguyên'. Còn feedback chê 'Viết cho tất cả mọi người' là nói về giọng và đối tượng viết, không bàn chuyện gửi cho ai. Chỉ còn một chút lệch về chữ ('nhóm không bị ảnh hưởng đọc thừa'), mức Low.",
+    "bang_chung": "quiz[4].explanation câu 1 bác options[1]. sections[8].responses[0].text: 'Các nhóm khác giữ nguyên.' sections[5].items[2]: 'ai bị ảnh hưởng và ai không'."
+  },
+  {
+    "slug": "mini-du-an-nhat-ky-quyet-dinh",
+    "where": "explanation (giải thích câu mở đầu, câu thứ hai)",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng lỗi với mục 2 và tôi tự xác minh được. Trang hỗ trợ của OpenAI và Claude đều mô tả bộ nhớ giữa các cuộc trò chuyện, nên câu tuyệt đối trong bài đã lỗi thời. Đáp án và phương án nhiễu vẫn hợp lệ vì bộ nhớ theo từng tài khoản không phải nguồn chung của nhóm. Lập luận rủi ro 'học viên chủ quan khi dán dữ liệu' có lý, nhưng bài và chặng đã nhiều lần dặn không dán tên và chuyện riêng, nên Medium hợp hơn High. Nên viết lại theo hướng 'có trợ lý nhớ theo từng tài khoản, nhưng không phải sổ chung và không biết lý do thật'.",
+    "bang_chung": "support.claude.com/en/articles/11817273: 'Claude saves memory as a set of individual topics as you chat'. help.openai.com/en/articles/8590148: 'can remember relevant preferences and details from your chats'"
+  }
+]

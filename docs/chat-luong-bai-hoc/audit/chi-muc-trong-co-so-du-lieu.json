@@ -1,0 +1,138 @@
+{
+ "slug": "chi-muc-trong-co-so-du-lieu",
+ "id": 283,
+ "unit": "L024-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 3,
+  "T3": 3,
+  "T4": 3,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 68.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[12].steps[2].detail",
+   "quote": "Mỗi nút vừa một khối đọc từ đĩa nên cây rất thấp: khoảng hai mươi bước tới đúng giá trị, thay vì một triệu.",
+   "loai": "ky-thuat",
+   "vi_sao": "Trộn hai cấu trúc: 'khoảng hai mươi bước' là log2(1.000.000) ≈ 20, tức độ sâu của cây NHỊ PHÂN. Cái lợi của nút vừa một khối đĩa (B-tree, mỗi nút hàng trăm khoá) là cây chỉ cao 3-4 tầng, tức 3-4 lần đọc đĩa; ~20 chỉ đúng nếu đếm số phép so sánh. Cùng lỗi ở sections[3] callout và diagram[2]; sections[2] còn nói 'đúng cấu trúc ở bài 246' trong khi bài 246 là cây tìm kiếm nhị phân và chính nó gọi chỉ mục là 'một biến thể'.",
+   "nguon": null,
+   "de_xuat": "Nói rõ: cây trong chỉ mục là B-tree nhiều nhánh, cao khoảng 3-4 tầng với một triệu dòng (vài lần đọc đĩa), tổng số phép so sánh vẫn cỡ log2 n ≈ 20; bỏ chữ 'đúng cấu trúc', 'khác biệt duy nhất'.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].text",
+   "quote": "Một bảng có tám chỉ mục thì mỗi lượt ghi là chín lần cập nhật",
+   "loai": "ky-thuat",
+   "vi_sao": "Đúng với INSERT/DELETE; với UPDATE chỉ các chỉ mục chứa cột bị sửa phải cập nhật (PostgreSQL còn có HOT update bỏ qua chỉ mục). Câu lặp lại ở explanation, flow steps[4] mà không có điều kiện.",
+   "nguon": null,
+   "de_xuat": "Thêm 'với lượt thêm và xoá; lượt sửa thì mọi chỉ mục chứa cột bị sửa'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[1]",
+   "quote": "Truy vấn chỉ lọc theo cột B mà không có điều kiện nào trên cột A đứng trước",
+   "loai": "ky-thuat",
+   "vi_sao": "Đáp án sách giáo khoa, nhưng không tuyệt đối: đã chạy SQLite 3.50 với chỉ mục (a,b), cột a ít giá trị, sau ANALYZE thì WHERE b=5 cho 'SEARCH c USING INDEX iab (ANY(a) AND b=?)' (skip-scan). Oracle, MySQL 8 và PostgreSQL 18 cũng có skip scan. Thân bài nói 'vô dụng' không điều kiện.",
+   "nguon": null,
+   "de_xuat": "Giữ đáp án nhưng nói trong thân bài/explanation: 'thường không dùng được hiệu quả; một số hệ có skip scan khi cột đầu có rất ít giá trị'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.explanation",
+   "quote": "Chữ SAU KHI XÁC NHẬN là phần quan trọng",
+   "loai": "ky-thuat",
+   "vi_sao": "Lời giải chỉ nhắc truy vấn chạy hằng tháng; bỏ sót trường hợp nguy hiểm nhất khi gỡ chỉ mục 'không xuất hiện trong kế hoạch': chỉ mục UNIQUE/khoá chính gánh ràng buộc toàn vẹn, gỡ đi là mất ràng buộc chứ không chỉ mất tốc độ.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: chỉ mục duy nhất bảo đảm ràng buộc, không bao giờ gỡ chỉ vì nó không hiện trong kế hoạch.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].left.text",
+   "quote": "Đánh chỉ mục theo cảm giác cột nào hay dùng.",
+   "loai": "su-pham",
+   "vi_sao": "list (sections[8]) và comparison (sections[9]) là hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2 luật 1).",
+   "nguon": null,
+   "de_xuat": "Đổi comparison thành paragraph nói cách chọn chỉ mục bằng kế hoạch thực thi, nối với ba trường hợp vừa nêu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "whyItMatters",
+   "quote": "vì cái giá đó không hiện ra ở đâu cả",
+   "loai": "bien-tap",
+   "vi_sao": "Ý 'cái giá không hiện ra ở đâu cả' và 'tám chỉ mục, chín lần cập nhật' lặp ở whyItMatters, explanation, sections[5]-[6], flow, keyTakeaways[1] và summary.keyIdea; explanation chép gần nguyên văn sections[5]-[6].",
+   "nguon": null,
+   "de_xuat": "Viết lại các trường phụ để thêm góc nhìn (ví dụ: cách tự thấy chi phí bằng thống kê sử dụng chỉ mục).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[0]",
+   "quote": "Dựa vào các cột được khai báo là khoá ngoại, vì chúng luôn được dùng để ghép bảng",
+   "loai": "quiz",
+   "vi_sao": "Đánh chỉ mục cho cột khoá ngoại là quy tắc thực hành phổ biến, và bài 284 dạy rằng thiếu chỉ mục trên cột ghép thì mỗi hàng quét cả bảng bên kia. Chữ 'luôn' làm phương án sai được, nhưng nó gần với điều bài kế tiếp khuyên.",
+   "nguon": null,
+   "de_xuat": "Giữ đáp án, thêm vào explanation vì sao khoá ngoại thường đáng có chỉ mục nhưng vẫn nên xác nhận bằng đo.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.company",
+   "quote": "Chỉ mục nhiều cột và thứ tự cột",
+   "loai": "bien-tap",
+   "vi_sao": "realWorldExample không phải ví dụ thật mà chép lại ý thứ ba của list sections[8].",
+   "nguon": null,
+   "de_xuat": "Thay bằng một tình huống thật (ví dụ truy vấn theo ngày chậm vì gọi hàm lên cột).",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[10] exercise.starter",
+   "ket_qua": "lech",
+   "ghi_chu": "In 'quét cả bảng' / 'quét cả bảng, cần sắp xếp tạm' - trượt như mong muốn."
+  },
+  {
+   "where": "sections[10] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "In 'dùng chỉ mục' hai dòng; đã thử chỉ mục đơn (khach_id) thì q2 còn 'USE TEMP B-TREE FOR ORDER BY' nên không qua - bài tập buộc hiểu chỉ mục ghép."
+  },
+  {
+   "where": "quiz[2] probe skip-scan",
+   "ket_qua": "khop",
+   "ghi_chu": "SQLite 3.50.4 sau ANALYZE dùng chỉ mục (a,b) cho WHERE b=? bằng ANY(a)."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Truy vấn chỉ lọc theo cột B mà không có điều kiện nào trên cột A đứng trước — xác nhận PostgreSQL 18 và MySQL 8.0.13+ có B-tree skip scan, để quyết định cách diễn đạt 'vô dụng'."
+ ],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "cay-va-cay-tim-kiem-nhi-phan",
+   "noi_dung": "Bài 246 dạy cây tìm kiếm NHỊ PHÂN và gọi chỉ mục là 'một biến thể của cây tìm kiếm'; bài 283 nói chỉ mục là 'đúng cấu trúc ở bài 246', 'khác biệt duy nhất' là nằm trên đĩa."
+  },
+  {
+   "slug": "join-ghep-du-lieu-nhieu-bang",
+   "noi_dung": "Bài 284 dạy thiếu chỉ mục trên cột ghép thì quét cả bảng bên kia, trong khi quiz[4] của 283 đặt 'đánh chỉ mục cho khoá ngoại' làm phương án sai."
+  }
+ ],
+ "diem_manh": "Bài tập đọc EXPLAIN QUERY PLAN thật, thất bại trước và chỉ qua khi hiểu chỉ mục ghép phục vụ cả lọc lẫn sắp xếp.",
+ "giong_van": "Rõ, câu ngắn, dùng ẩn dụ danh bạ tốt; nhưng nhiều trường lặp cùng một câu về cái giá vô hình."
+}

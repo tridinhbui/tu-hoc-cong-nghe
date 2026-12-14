@@ -1,0 +1,147 @@
+{
+  "slug": "kich-thuoc-goi-tai-ve",
+  "id": 157,
+  "unit": "L010-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Ngay cả khi bộ nhớ đệm hoạt động hoàn hảo, thiết bị vẫn phân tích và chạy lại toàn bộ lượng mã đó mỗi lần người dùng mở trang.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định trung tâm của bài bỏ qua code cache của engine JS: V8 (Chrome) lưu bytecode đã biên dịch của script tải lặp lại và ở lần tải sau bỏ qua phân tích/biên dịch; chỉ phần chạy là chắc chắn lặp lại. Bài trình bày điều này như tuyệt đối, không báo trước giới hạn, và cùng ý lặp lại ở flow, quiz[0], practicePrompt, scenario.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: bộ nhớ đệm HTTP bỏ được tải về; trình duyệt còn có thể lưu kết quả biên dịch (code cache) cho khách quay lại, nhưng khởi tạo và chạy mã thì vẫn lặp lại ở mọi lần mở trang, và lần đầu/sau mỗi lần triển khai thì không có cache nào. Đổi trọng tâm từ 'phân tích' sang 'phân tích lần đầu + chạy'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].steps[2].detail",
+      "quote": "Trình duyệt đọc toàn bộ mã để hiểu nó, ngay trên luồng chính, kể cả phần mã người dùng sẽ không bao giờ chạm tới trong phiên này.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trình duyệt hiện đại phân tích/biên dịch script theo luồng (script streaming) ở luồng nền trong khi tải, và V8 chỉ tiền-phân tích (lazy parse) những hàm chưa gọi; nói mọi phân tích diễn ra trên luồng chính là đơn giản hoá quá mức. Phần chắc chắn chặn luồng chính là chạy mã.",
+      "nguon": null,
+      "de_xuat": "Viết: phân tích/biên dịch một phần có thể chạy ở luồng nền, nhưng chạy mã khởi tạo thì chiếm luồng chính; vì vậy giảm lượng mã phải CHẠY khi mở trang là phần quan trọng nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Ở thời gian truyền hai trăm kilobyte qua đường mạng di động của người dùng",
+      "loai": "dap-an",
+      "vi_sao": "Câu mở đầu khoá 'giải nén và phân tích' là chi phí lớn nhất, nhưng với người dùng lần đầu trên mạng di động chậm, thời gian truyền có thể lớn hơn; tài liệu V8 'The cost of JavaScript in 2019' nêu tải về và thời gian chạy là chi phí chủ đạo. Câu hỏi không giới hạn bối cảnh (lần đầu hay quay lại, mạng nào), nên phương án nhiễu này bảo vệ được. Giải nén gzip/brotli thường là chi phí nhỏ, khó là 'chi phí lớn nhất'.",
+      "nguon": null,
+      "de_xuat": "Giới hạn bối cảnh trong câu hỏi (người dùng quay lại, đã có bộ nhớ đệm) và đổi đáp án đúng thành 'xử lý và chạy lượng mã đó ở mỗi lần tải', bỏ 'giải nén'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba lý do còn lại đều đúng và đều đáng quan tâm, nhưng chúng chỉ nói về những lần bộ nhớ đệm không hoạt động.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều đúng trong khi câu hỏi 'Vì sao bộ nhớ đệm không giải quyết được vấn đề kích thước gói?' không giới hạn 'quan trọng nhất' - người chọn chúng vẫn bị chấm sai. Thêm nữa phương án 'mỗi lần triển khai mới đều làm mọi bộ nhớ đệm hết hiệu lực' không đúng khi tệp được đặt tên theo hash nội dung (chỉ tệp đổi mới mất cache), nên lời giải gọi nó là 'đúng' cũng sai.",
+      "nguon": null,
+      "de_xuat": "Thêm 'lý do cơ bản nhất' vào câu hỏi, hoặc thay ba nhiễu bằng sai lầm thật; sửa lời giải để không gọi nhiễu là đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Công cụ dựng có thể loại bỏ phần mã không dùng tới ở nhiều trường hợp, nhưng không phải mọi trường hợp",
+      "loai": "su-pham",
+      "vi_sao": "Tree shaking (loại mã không dùng) chỉ xuất hiện trong lời giải quiz; thân bài không dạy nó, cũng không dạy cách chia gói cụ thể (import() động) hay công cụ phân tích gói mà application yêu cầu dùng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (sau đoạn 'Cách duy nhất chạm được phần đắt nhất') một khối code ngắn import() động và một câu về tree shaking và giới hạn của nó, gọi đúng tên tiếng Anh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Đó là khoản tiết kiệm duy nhất không có nhược điểm nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chia gói có nhược điểm thật: thêm một vòng tải khi người dùng chuyển màn hình (độ trễ lúc điều hướng, thác yêu cầu), cần preload/prefetch để bù. Nói 'không có nhược điểm nào' là đơn giản hoá quá mức.",
+      "nguon": null,
+      "de_xuat": "Nêu giá phải trả: lần đầu mở màn hình kia chờ thêm một lượt tải; giảm bằng prefetch khi rảnh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Vì thiết bị ấy thường kết nối qua mạng di động chậm hơn",
+      "loai": "quiz",
+      "vi_sao": "Trong thực tế người dùng điện thoại tầm trung thường đúng là đi kèm mạng chậm hơn, nên nhiễu này đúng một phần; câu hỏi 'Vì sao thiết bị tầm trung chịu ảnh hưởng nặng hơn?' không loại bối cảnh mạng.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Với cùng một mạng, vì sao...' để nhiễu này rõ ràng sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.pr.text",
+      "quote": "Một đồng nghiệp mở yêu cầu gộp mã thêm thư viện biểu đồ",
+      "loai": "bien-tap",
+      "vi_sao": "'yêu cầu gộp mã' là thuật ngữ tự dịch cho pull request, đứng một mình không kèm từ gốc, trong khi câu sau lại dùng 'review' tiếng Anh - không nhất quán (chuẩn mục 6).",
+      "nguon": null,
+      "de_xuat": "Dùng 'pull request' và giữ 'review' hoặc 'rà soát' nhất quán.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Tăng dần không ai để ý",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là kịch bản chung chung, không có công ty, số liệu hay công cụ thật; trùng ý với whyItMatters và callout ngưỡng.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp có thật hoặc một công cụ thật (ngân sách kích thước gói trong CI, ví dụ size-limit/bundlesize) và nói nó chặn được gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Mã không được tải về là mã không phải phân tích, và đó là khoản tiết kiệm duy nhất chạm được vào phần đắt nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý xuất hiện ở quiz[1].explanation, sections[5], sections[8].steps[4] và closing; ý 'tổng của một trăm quyết định hợp lý' cũng lặp ở callout, quiz[2].explanation và flow. Lặp ý giữa các trường thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và lời giải theo góc khác (ví dụ đo được bao nhiêu, đặt ngưỡng ở đâu).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 820 KB cho mọi màn và 'tiết kiệm 0%' - khác expectedOutput, tức trượt đúng như yêu cầu."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 200/420/510/290 KB, 'Trang chủ tiết kiệm 76%' (620/820 = 75,6%). Bài tập đúng nhưng dễ: chỉ cần cộng theo danh sách."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Ngay cả khi bộ nhớ đệm hoạt động hoàn hảo, thiết bị vẫn phân tích và chạy lại toàn bộ lượng mã đó mỗi lần người dùng mở trang. — đối chiếu với tài liệu V8 về code caching (bytecode được lưu cho script tải lặp lại) ở các trình duyệt 2026.",
+    "Trên mạng hiện nay, phần truyền thường nhỏ hơn phần xử lý — đối chiếu với V8 'The cost of JavaScript in 2019' (nêu tải về và thời gian chạy là chi phí chủ đạo) và số liệu thiết bị tầm trung hiện hành."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập chia gói theo màn hình và kịch bản review thư viện biểu đồ gắn chặt với một quyết định kỹ sư thật sự gặp.",
+  "giong_van": "Câu ngắn, rõ, nhưng cùng ba ý (bộ nhớ đệm không cứu, chia gói, ngưỡng tự động) lặp lại ở gần như mọi trường; chỉ hai heading."
+}

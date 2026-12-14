@@ -1,0 +1,113 @@
+{
+  "slug": "chot-ky-so-lieu-va-du-lieu-den-muon",
+  "id": 1725,
+  "unit": "L044-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều là nguyên nhân thật nhưng chúng hiếm hơn nhiều và đều có thể kiểm soát được.",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu hỏi \"Vì sao con số của ngày hôm qua có thể đổi vào hôm nay?\" — không giới hạn — rồi lời giải tự nhận ba nhiễu đều là nguyên nhân thật. Người chọn \"cách tính đã thay đổi\" là đúng theo chính lời giải. Ngoài ra nén dữ liệu lưu trữ thường không mất mát nên \"nén làm giảm độ chính xác\" không phải nguyên nhân thật như lời giải nói.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"nguyên nhân phổ biến nhất\" hoặc thay nhiễu bằng sai lầm thật, và bỏ câu \"đều là nguyên nhân thật\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Danh sách những người đã phê duyệt việc chốt kỳ đó và thời gian phê duyệt",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Điều gì nên ghi lại mỗi khi một kỳ được chốt?\" không giới hạn; người phê duyệt, chênh lệch tạm–chính thức (options[3]) hay ảnh chụp dữ liệu thô (options[2]) đều là thứ nên ghi trong một quy trình chốt sổ thật, và lời giải không bác bỏ chúng. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"thứ nào cần để tính lại và giải thích con số sáu tháng sau\" hoặc thay nhiễu bằng thứ thật sự không cần ghi.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Cám dỗ lớn nhất là sửa lại kỳ đã chốt cho nó đúng với thực tế. Đừng",
+      "loai": "ky-thuat",
+      "vi_sao": "Luật tuyệt đối, không nêu giới hạn: dữ liệu đến muộn thì ghi vào kỳ hiện tại được, nhưng lỗi tính toán phát hiện sau (đếm trùng, công thức sai) thường phải điều chỉnh lại kỳ cũ có phiên bản và ghi chú (restatement). Ghi mọi thứ vào kỳ hiện tại cũng làm sai số liệu của kỳ hiện tại.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: phân biệt dữ liệu đến muộn với lỗi tính; lỗi tính thì phát hành bản điều chỉnh có phiên bản, không sửa ngầm.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "không phải là làm cho con số ngừng đổi - điều đó không làm được",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với comparison ở sections[6] (\"Con số CHÍNH THỨC. Bất biến.\"): chốt kỳ chính là làm cho con số ngừng đổi. Ý tác giả là con số TẠM không thể ngừng đổi, nhưng câu viết không nói vậy. Cùng câu lặp ở quiz[1].explanation.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"không phải là làm cho con số tạm ngừng đổi\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cửa sổ chốt",
+      "loai": "su-pham",
+      "vi_sao": "Ba heading \"Vì sao con số đổi\" → \"Cửa sổ chốt\" → \"Hai nhãn\" là nhãn, không thành mạch lập luận; thuật ngữ phổ biến event time / processing time / late data / watermark không được nêu kèm.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề và nêu thuật ngữ Anh gốc cạnh \"thời điểm xảy ra\" và \"thời điểm tới nơi\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Mỗi lần chốt, ghi lại ba thứ: con số, thời điểm chốt, và PHIÊN BẢN logic tính toán đã dùng.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại flow sections[9].steps[4], keyTakeaways[4] và quiz[4].explanation gần nguyên văn; lead trùng whyItMatters; subtitle trùng summary.keyIdea. Closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để nối ba ý chính thành một hệ quả, không lặp danh sách ba thứ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Vì hệ thống lưu trữ nén dữ liệu cũ nên rốt cuộc độ chính xác bị giảm đi đúng một chút",
+      "loai": "bien-tap",
+      "vi_sao": "Phương án bị độn từ để cân độ dài (\"rốt cuộc\", \"đúng một chút\", \"để có thể\"), câu tiếng Việt không tự nhiên. Cùng kiểu ở openingOptions[1], openingOptions[3], practicePrompt.options[1] (\"để có thể nó không thay đổi sau mỗi khi báo cáo đã đi\") và quiz[3].options[1].",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu bằng chính sai lầm của nó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trung bình 62,1/20 = 3,105 → round = 3, in 'Cửa sổ chốt (giờ): 3' và 2 sự kiện trễ — trượt như thiết kế."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "k = 1999//100 = 19, xep[18] = 18; in đúng expectedOutput 'Cửa sổ chốt (giờ): 18 / Sự kiện tới sau cửa sổ: 1'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đây là một con số đo được chứ không phải một lựa chọn tuỳ ý, và phần lớn đội chưa bao giờ đo nó. — có khảo sát nào?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập chọn cửa sổ theo phân vị 95% thay vì trung bình cho thấy bằng số vì sao phần đuôi quyết định, và flow theo một sự kiện 23:50 đi qua cả hai nhánh kỳ mở/kỳ đã chốt.",
+  "giong_van": "Câu ngắn, có ví dụ cụ thể, nhưng heading dạng nhãn, nhiều câu lặp giữa các trường và các phương án bị độn từ."
+}

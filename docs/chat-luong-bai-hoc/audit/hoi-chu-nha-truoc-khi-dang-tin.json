@@ -1,0 +1,111 @@
+{
+ "slug": "hoi-chu-nha-truoc-khi-dang-tin",
+ "id": 2121,
+ "unit": "L094-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[1].explanation",
+   "quote": "Hai con số có thể đều đúng nhưng đo theo cách khác nhau",
+   "loai": "su-pham",
+   "vi_sao": "Thân bài chỉ nói 'theo giấy tờ hay đo thực tế' mà không giải thích vì sao hai số khác nhau (với căn hộ: diện tích thông thủy ghi trên giấy chứng nhận và diện tích tim tường trong hợp đồng/quảng cáo). Người học biết phải hỏi nguồn nhưng không biết hỏi gì.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu vào paragraph hoặc list nhóm 1 nêu thông thủy và tim tường; có thể nối sang bài kiem-tra-con-so-ai-tinh-gia-moi-met-vuong.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[2]",
+   "quote": "Chuyện gia đình chủ nhà, lý do bán nhà và số điện thoại của hàng xóm",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi thuần nhớ định nghĩa ('ba nhóm gồm những gì'), ba nhiễu là danh mục hiển nhiên lạc đề chứ không phải sai lầm người học thật sự mắc (luật 3); câu bị loại ngay trừ đáp án.",
+   "nguon": null,
+   "de_xuat": "Đổi thành câu áp dụng: cho một danh sách câu hỏi nháp và hỏi câu nào thiếu nhóm nào, với nhiễu là các câu sát nghĩa nhưng thiếu điều kiện.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "title",
+   "quote": "Ba câu phải hỏi chủ nhà trước khi đăng tin",
+   "loai": "bien-tap",
+   "vi_sao": "Tiêu đề hứa 'ba câu' nhưng thân bài dạy ba nhóm câu, flow nói tối đa 10 câu và scenario gửi 8 câu.",
+   "nguon": null,
+   "de_xuat": "Đổi tiêu đề thành 'Ba nhóm câu phải hỏi chủ nhà trước khi đăng tin'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vì sao sửa sau đắt hơn hỏi trước",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ có một heading; list ba nhóm, flow, callout, comparison đứng nối nhau không có heading nào, nên phần cốt lõi (ba nhóm câu hỏi) không có tiêu đề dẫn.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề trước list (vd. 'Ba nhóm câu biến cho phép thành thông tin') và trước flow.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "whyItMatters",
+   "quote": "Đăng trước, sửa sau nghe tiện nhưng khách đã đọc bản sai.",
+   "loai": "bien-tap",
+   "vi_sao": "Ý 'sửa sau thì khách đã đọc bản cũ' lặp ở whyItMatters, explanation, sections[3], comparison.right, quiz[0].explanation và summary.keyIdea với câu gần trùng.",
+   "nguon": null,
+   "de_xuat": "Giữ cơ chế ở sections[3]; viết lại whyItMatters/comparison để thêm góc khác (vd. chủ nhà đổi ý, trách nhiệm của môi giới).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].question",
+   "quote": "Chủ nhà nhắn 'cứ đăng đi'. Việc đầu tiên nên làm là gì?",
+   "loai": "quiz",
+   "vi_sao": "Lặp lại gần như nguyên văn câu mở đầu và scenario s1; ba lần cùng một quyết định.",
+   "nguon": null,
+   "de_xuat": "Thay bằng câu hỏi về nhóm 3 (giá và điều kiện), nhóm duy nhất chưa có câu quiz.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].intro",
+   "quote": "lúc bạn cho thuê xe đạp cho một người bạn",
+   "loai": "bien-tap",
+   "vi_sao": "Intro nói 'cho thuê' trong khi cột bảng ghi 'Cho mượn xe đạp'; phép so sánh tự lệch.",
+   "nguon": null,
+   "de_xuat": "Thống nhất thành 'cho mượn'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].nodes.s2.choices[0].label",
+   "quote": "ghi 'nội thất: liên hệ để biết chi tiết' cho hai chỗ chưa rõ",
+   "loai": "su-pham",
+   "vi_sao": "Lối 'tốt' dùng đúng mẹo 'để khách phải gọi' mà explanation câu mở đầu phê là làm mất khách lướt và tạo cảm giác giấu; bài không nói vì sao ở đây lại khác (chưa biết vs đã biết mà giấu).",
+   "nguon": null,
+   "de_xuat": "Thêm một câu trong nút 'good' giải thích: ghi rõ 'đang chờ chủ nhà xác nhận' khác với giấu thông tin đã có.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Quiz áp dụng tốt ở các ca cụ thể (hai con số diện tích, 'nội thất để lại hết', 'ok, đúng hết') và realWorldExample tủ lạnh/máy giặt nối thẳng với scenario.",
+ "giong_van": "Câu ngắn và tự nhiên, nhưng bài gần như là một danh sách kiểm có một heading, ý 'hỏi trước rẻ hơn sửa sau' lặp ở sáu chỗ."
+}

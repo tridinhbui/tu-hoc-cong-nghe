@@ -1,0 +1,129 @@
+{
+  "slug": "gui-email-nhac-han-tu-bang-theo-lo-nho",
+  "id": 2455,
+  "unit": "L127-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].steps[2].detail",
+      "quote": "Đổi địa chỉ nhận thành email của chính bạn cho lần thử.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không cảnh báo rằng lần chạy thử, nếu dùng cùng kịch bản, cũng ghi 'Đã nhắc' vào các dòng đó; lần chạy thật sau sẽ bỏ qua đúng những khách chưa hề nhận thư. Đây là sai lầm thật của chính quy trình bài dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: lần thử không được ghi Đã nhắc (cờ CHẠY_THỬ trong ô cài đặt), hoặc xoá dấu sau khi thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].task",
+      "quote": "chia thành các lô 4, 4 rồi 2",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài định nghĩa lô là một lần chạy có giới hạn để kịp dừng và xem kết quả; bài tập lại chia ba lô chạy liền nhau trong cùng một lần, không có điểm dừng nào - đúng điều bài bảo tránh. Người học có thể hiểu 'lô' chỉ là cắt mảng.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong task/explanation: trong bài tập, mỗi lô tương ứng một lần chạy riêng; hoặc bỏ chia lô, chỉ giữ cắt theo hạn mức và ghi dấu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].hints[0]",
+      "quote": "slice(0, HAN_MUC) là người của hôm nay, slice(HAN_MUC) là phần còn lại.",
+      "loai": "quiz",
+      "vi_sao": "Gợi ý đầu tiên đưa nguyên hai dòng lời giải; bài tập chép được mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Gợi ý 1 chỉ nói ý ('cắt theo hạn mức trước khi chia lô'), để cú pháp cho gợi ý 2.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao nên gửi nhắc hạn theo lô nhỏ thay vì cả 30 email một lần?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã (exercise JavaScript) nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đoạn mã khởi đầu in gì ở dòng 'Gui hom nay' và vì sao (13).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Lỗi nếu có chỉ chạm một lô nhỏ, và bạn kịp dừng lại để sửa",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu cùng mở đầu bằng 'Vì...', chỉ đáp án đúng không có - dấu hiệu hình thức đủ để đoán.",
+      "nguon": null,
+      "de_xuat": "Viết cả bốn cùng dạng câu (cùng có hoặc cùng không có 'Vì').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bảng việc của bạn có 30 người đã quá hạn",
+      "loai": "bien-tap",
+      "vi_sao": "Bối cảnh đổi liên tục: bảng việc, khoản nợ của khách ('chuyển khoản', 'số tiền'), học viên chưa nộp hồ sơ. Cột thanh toán được nhắc ở flow và quiz[3] nhưng không có trong đặc tả cột A-D của aiLab.",
+      "nguon": null,
+      "de_xuat": "Chọn một bối cảnh (khoản quá hạn của khách) và thêm cột trạng thái thanh toán vào đặc tả.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].explanation",
+      "quote": "các email vượt trần sẽ lỗi giữa chừng và bạn không biết ai đã nhận, ai chưa",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với flow sections[5].steps[3]: kịch bản ghi Đã nhắc ngay sau mỗi thư thì luôn biết ai đã nhận; điều đúng là phần sau trần bị bỏ dở.",
+      "nguon": null,
+      "de_xuat": "Viết: 'lỗi giữa chừng, và nếu không ghi dấu sau mỗi thư thì bạn không biết ai đã nhận'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Khoản nhắc liên quan tới phí phạt hay điều khoản hợp đồng thì hỏi bộ phận pháp chế",
+      "loai": "bien-tap",
+      "vi_sao": "Câu lạc đề trong callout có nhãn 'Lô nhỏ không phải là chậm'.",
+      "nguon": null,
+      "de_xuat": "Tách thành callout riêng hoặc bỏ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in 4 lô gồm cả 13 người, 'Gui hom nay: 13', phần còn lại rỗng - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra khớp từng ký tự expectedOutput."
+    },
+    {
+      "where": "sections[7] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "min(30, x * batch) với x 1-7, batch 1-30: hữu hạn ở mọi biên."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Google còn đặt mức giới hạn số email một tài khoản gửi được mỗi ngày. Con số cụ thể tuỳ loại tài khoản — kiểm hạn mức MailApp/GmailApp hiện hành của Apps Script (tài khoản cá nhân và Workspace) ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab soát lời giải thích của AI bắt đúng hai ảo tưởng thật (kịch bản tự biết ngân hàng, bảo đảm không vào thư rác).",
+  "giong_van": "Mạch lạc, câu ngắn; bối cảnh nhảy giữa bảng việc, khoản nợ và hồ sơ học viên làm câu chuyện kém liền."
+}

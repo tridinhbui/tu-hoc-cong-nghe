@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-doc-lai-quy-tac-cung-mot-dong-nghiep-khong-thich-ai",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: trong lib/ai-work-lessons/s64-a.ts câu mơ hồ được viết ở options[0] (correct: 0) nên 'Câu đầu' đúng lúc soạn; sau balanceLessonQuizzes, lib/lessons-data đưa nó xuống options[1] (correct: 1) và options[0] giờ là 'Không dán danh sách khách...' - một câu rõ ràng. Cũng không cứu được bằng cách hiểu 'câu đầu' là câu đầu của bản nháp trong thân bài: ở khối aiLab, câu 'Hạn chế đưa thông tin nhạy cảm...' đứng thứ hai. Tuy vậy, điểm chấm vẫn đúng (correct trỏ đúng câu mơ hồ), và ngay sau đó lời giải trích ba từ 'hạn chế', 'nhạy cảm', 'cần thiết' chỉ có ở đáp án đúng, rồi kể tên ba câu còn lại. Người đọc kỹ vẫn suy ra được đáp án nào là đúng, nên đây là chỗ gây rối chứ không phải đảo nghĩa hay chấm sai. Mức High là thổi phồng; Medium hợp lý hơn.",
+    "bang_chung": "s64-a.ts dòng 1095-1100: options[0]='Hạn chế đưa thông tin nhạy cảm khi thật sự cần thiết', correct: 0. lessons-data/<slug>.json quiz[1]: options[0]='Không dán danh sách khách và số điện thoại vào công cụ AI', options[1]='Hạn chế đưa thông tin nhạy cảm...', correct: 1; explanation mở đầu 'Câu đầu có ba chỗ mơ hồ'. Khối aiLab trong sections: segment 1 là 'Được dùng AI để sửa lỗi chính tả...', segment 2 mới là 'Hạn chế đưa thông tin nhạy cảm cho công cụ AI...'."
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "slug": "ranh-gioi-khi-quang-cao-bang-ai",
+  "id": 1774,
+  "unit": "L073-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Lời hứa giảm cân và chữa bệnh là loại khẳng định mà quảng cáo thực phẩm không được đưa ra nếu không có căn cứ",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo hiểu biết của tôi về quy định quảng cáo thực phẩm/thực phẩm chức năng ở Việt Nam, quảng cáo thực phẩm bị cấm thể hiện tác dụng chữa bệnh hoặc gây hiểu nhầm là thuốc, bất kể có căn cứ hay không. Khung \"có bằng chứng thì được\" (lặp ở openingOptions[0], quiz[1].explanation, application) có thể dẫn người bán tới kết luận sai rằng có nghiên cứu là được quảng cáo chữa mất ngủ.",
+      "nguon": null,
+      "de_xuat": "Tra văn bản hiện hành; nếu đúng là cấm tuyệt đối thì tách hai loại: khẳng định chữa bệnh với thực phẩm là không được nói, còn \"số một\", \"100%\" thì cần tài liệu chứng minh.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Với khách hàng và với quy định về quảng cáo, người nói là người đăng.",
+      "loai": "nguon",
+      "vi_sao": "Bài nói tới \"quy định về quảng cáo\" mà không nêu văn bản nào, cũng không nói những yêu cầu cụ thể người bán thực phẩm hay gặp (câu cảnh báo bắt buộc, xác nhận nội dung quảng cáo). Phân trách nhiệm giữa người quảng cáo, người phát hành và người chuyển tải cũng bị gộp thành một câu.",
+      "nguon": null,
+      "de_xuat": "Nêu tên luật ở một câu kèm mốc hiệu lực, hoặc nói rõ bài không dạy điều luật và khuyên hỏi người có chuyên môn như bài che-ten-va-thong-tin-ca-nhan-truoc-khi-dan-cv.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Danh sách khách hàng, số điện thoại, lịch sử mua hàng của từng người không được dán vào công cụ AI",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối, không nêu lý do và không nối với chủ đề quảng cáo của bài; các bài khác trong kho (ro-ri-du-lieu-trong-ung-dung-llm, du-lieu-ca-nhan-va-toi-thieu-hoa) dạy rằng xử lý dữ liệu cá nhân cần cơ sở hợp pháp và lưu ý chuyển ra nước ngoài, chứ không phải cấm tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Viết: dán dữ liệu khách vào công cụ AI công cộng là chuyển dữ liệu cá nhân cho bên thứ ba, thường ra nước ngoài, mà khách chưa đồng ý - vì vậy không làm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Không ai, vì máy viết",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu rỗng loại được ngay; quiz[3].options[3] \"Có, nếu dùng tên giả\" cũng vậy, biến hai câu bốn phương án thành ba (AGENTS.md luật 3-4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Công ty AI, vì điều khoản dịch vụ cam kết nội dung an toàn\" hoặc \"Có, nếu ghi rõ đánh giá do AI tổng hợp\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "\"Không hứa kết quả sức khoẻ, không dùng số liệu mà tôi không đưa\"",
+      "loai": "quiz",
+      "vi_sao": "Ý ghi giới hạn vào câu lệnh chỉ có trong feynman (bị gập vào \"Học sâu hơn\") và keyTakeaways/summary; thân bài hiển thị không dạy nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[4]: dặn trước trong câu lệnh rẻ hơn soát sau, kèm một câu lệnh mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba thứ soát trước khi đăng",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bộ thân bài là một heading nhãn + một list ba ý; vì sao AI hay thêm lời hứa quá đà (nó lặp kiểu câu phổ biến trong quảng cáo đã đọc) chỉ nằm trong explanation của câu mở đầu và quiz, không trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph cơ chế trước list và đổi heading thành mệnh đề, vd. \"AI hứa quá đà vì nó chép kiểu câu phổ biến nhất\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "nhiều hơn toàn bộ thời gian AI đã tiết kiệm cho bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở realWorldExample (\"mất nhiều hơn toàn bộ thời gian AI đã tiết kiệm\"); lead và whyItMatters cùng mở bằng \"AI viết lời quảng cáo rất tự tin\".",
+      "nguon": null,
+      "de_xuat": "Viết lại một trong hai câu ở vị trí sau để thêm góc nhìn mới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Lời hứa giảm cân và chữa bệnh là loại khẳng định mà quảng cáo thực phẩm không được đưa ra nếu không có căn cứ - quy định hiện hành (Luật Quảng cáo, nghị định về an toàn thực phẩm) cấm tuyệt đối khẳng định chữa bệnh với thực phẩm, hay cho phép khi có căn cứ?",
+    "Với khách hàng và với quy định về quảng cáo, người nói là người đăng. - Luật Quảng cáo hiện hành (kể cả bản sửa đổi nếu đã có hiệu lực ở 2026-11) phân trách nhiệm giữa người quảng cáo, người phát hành, nền tảng và người chuyển tải sản phẩm quảng cáo thế nào?",
+    "Danh sách khách hàng, số điện thoại, lịch sử mua hàng của từng người không được dán vào công cụ AI - Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 cấm hẳn hay chỉ yêu cầu cơ sở hợp pháp/sự đồng ý và điều kiện chuyển ra nước ngoài?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab soát nháp trà thảo mộc gom đủ ba loại vi phạm thật (hứa sức khoẻ, mượn danh, đánh giá giả) vào một bài quảng cáo cụ thể.",
+  "giong_van": "Giọng gần gũi, ví von người bán hàng nhiệt tình dễ nhớ, nhưng thân bài chỉ là một danh sách và nhiều câu lặp giữa các trường."
+}

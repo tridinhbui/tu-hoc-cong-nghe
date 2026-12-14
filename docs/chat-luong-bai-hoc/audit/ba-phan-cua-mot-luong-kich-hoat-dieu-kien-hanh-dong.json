@@ -1,0 +1,133 @@
+{
+  "slug": "ba-phan-cua-mot-luong-kich-hoat-dieu-kien-hanh-dong",
+  "id": 2462,
+  "unit": "L128-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Kích hoạt chỉ là sự kiện khởi đầu và không lọc gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong công cụ thật, kích hoạt thường có bộ lọc riêng (ví dụ kích hoạt email mới có ô người gửi, chỉ thư có tệp đính kèm, lọc tiêu đề; và có trigger condition). Bài 1 cùng chặng còn dạy kích hoạt chọn 'có tệp đính kèm hay không'. Mô hình đơn giản hoá không được báo trước và mâu thuẫn bài trước.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Về khái niệm, kích hoạt là sự kiện; nhiều công cụ cho gắn bộ lọc ngay vào kích hoạt, nhưng đó vẫn là một điều kiện, chỉ đặt sớm hơn.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[3][2]",
+      "quote": "Luồng dừng, không làm gì",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy 'sai điều kiện thì dừng' (feynman, quiz[0].explanation 'sai thì dừng'), nhưng kết cục tốt của scenario lại đòi một hành động ở nhánh sai ('Dừng luồng và nhắn người gửi bổ sung ngày'). Bài không giải thích rằng điều kiện có hai nhánh và nhánh 'nếu không' cũng chứa hành động — đúng là cơ chế người học sẽ thấy (If yes / If no).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn về hai nhánh của điều kiện và sửa dòng feynman thành 'Đi nhánh khác: dừng, hoặc nhắn người gửi bổ sung'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "'Khi có đơn xin nghỉ thì báo trưởng phòng, còn đơn dài thì báo luôn giám đốc.'",
+      "loai": "su-pham",
+      "vi_sao": "Lead và whyItMatters mở bằng câu có hai điều kiện và hai người nhận, hứa tách nó thành ba hộc, nhưng thân bài không bao giờ làm việc đó: flow, scenario và aiLab chỉ xử lý điều kiện 'đủ ngày', còn aiLab đánh dấu việc báo giám đốc là AI tự thêm. Ví dụ mở bài bị bỏ dở.",
+      "nguon": null,
+      "de_xuat": "Thêm một bước tách chính câu mở bài: kích hoạt đơn mới → điều kiện đủ ngày → hành động báo trưởng phòng → điều kiện trên ba ngày → hành động báo giám đốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Ba phần của một luồng: kích hoạt, điều kiện, hành động, qua ví dụ văn phòng",
+      "loai": "su-pham",
+      "vi_sao": "Nội dung trùng gần trọn với Chặng 27 Bài 1 (giai-phau-mot-workflow-tu-dong: kích hoạt, điều kiện, hành động, kích hoạt theo lịch, dữ liệu chảy qua các bước) mà không dựa vào hay nâng lên từ bài đó; bài này còn thiếu phần dữ liệu đi qua các bước mà bài kia đã dạy.",
+      "nguon": null,
+      "de_xuat": "Nối bằng nội dung với bài cũ và đào sâu hơn: nhánh nếu/không, điều kiện kép (và/hoặc), dữ liệu từ kích hoạt dùng trong hành động.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Có, nhưng chỉ khi người dựng là quản lý",
+      "loai": "quiz",
+      "vi_sao": "Ba trong năm câu quiz (0, 1, 3) chỉ hỏi nhận diện/định nghĩa phần nào là phần nào, cùng câu mở đầu và practicePrompt; nhiều nhiễu là rơm ('Cả câu, vì luồng chỉ có một phần duy nhất', 'Người dựng luồng...', 'Có, nhưng chỉ khi người dựng là quản lý'). Không câu nào hỏi chẩn đoán điều kiện kép hay nhánh sai.",
+      "nguon": null,
+      "de_xuat": "Thay một hai câu nhận diện bằng câu áp dụng: chọn cách viết điều kiện cho 'nghỉ trên ba ngày hoặc rơi vào cuối quý', hay dự đoán luồng làm gì với một đơn cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "nghe đủ, nhưng thiếu mắt thần.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn đầu dưới heading dùng ẩn dụ 'mắt thần' từ khối feynman (sections[1]), khối mà trang đặt vào mục gập 'Học sâu hơn' ở cuối; người học đọc thân bài chưa gặp ẩn dụ.",
+      "nguon": null,
+      "de_xuat": "Nêu ẩn dụ chuông cửa trong lead hoặc đổi câu thành 'thiếu bước lọc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Kích hoạt là sự kiện làm luồng bắt đầu; điều kiện là phép thử; hành động là việc làm.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không lần nào nêu thuật ngữ gốc trigger / condition / action, là nhãn người học sẽ thấy trong mọi công cụ tự động hoá (chuẩn mục 6: thuật ngữ Anh phổ biến giữ nguyên). Câu này cũng lặp summary.keyIdea, summary.formula và closing[0].",
+      "nguon": null,
+      "de_xuat": "Ghi 'kích hoạt (trigger)', 'điều kiện (condition)', 'hành động (action)' ở lần đầu trong thân bài; viết lại closing cho thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Điều kiện",
+      "loai": "quiz",
+      "vi_sao": "Đáp án 9 ký tự đứng cạnh ba phương án 42–51 ký tự: phương án trần duy nhất, nhận ra ngay (luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết thành 'Điều kiện, phép thử quyết định có nhắn hay không' hoặc rút ngắn ba nhiễu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 4 - Hỏi: nếu điều kiện sai thì sao? rồi ghi luôn.",
+      "loai": "bien-tap",
+      "vi_sao": "list và closing là hai khối liệt kê liền nhau không có đoạn nối; thân bài chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho phần nhánh sai và đoạn nối trước closing.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã python/js/sql/bash. Đã kiểm đồ thị scenario bằng script: mọi next đều tồn tại, không nút nào cụt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "email-dinh-kem-tu-luu-vao-sharepoint-hay-onedrive",
+      "noi_dung": "Bài 1 cùng chặng cho kích hoạt lọc 'có tệp đính kèm hay không' (sections[4].steps[0].detail); bài này nói 'Kích hoạt chỉ là sự kiện khởi đầu và không lọc gì'."
+    }
+  ],
+  "diem_manh": "Khối aiLab soát lỗi AI tự thêm bước (tự duyệt, báo thêm giám đốc, nhầm kích hoạt) dạy đúng thói quen kiểm cần có khi nhờ AI dựng luồng.",
+  "giong_van": "Câu ngắn, dễ hiểu, nhưng chỉ một heading, thiếu thuật ngữ gốc trigger/condition/action, và cùng một định nghĩa lặp ở bốn trường."
+}

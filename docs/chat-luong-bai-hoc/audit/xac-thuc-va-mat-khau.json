@@ -1,0 +1,115 @@
+{
+  "slug": "xac-thuc-va-mat-khau",
+  "id": 122,
+  "unit": "L006-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Giới hạn tối đa chỉ chặn người đang cố làm điều đúng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới làm sai: không có trần độ dài thì một mật khẩu hàng megabyte ép hàm băm chậm (bcrypt/scrypt/PBKDF2) chạy rất lâu - Django từng phải vá lỗi từ chối dịch vụ đúng kiểu này (CVE-2013-1443, đặt trần 4096 byte); bcrypt còn âm thầm cắt sau 72 byte. NIST SP 800-63B yêu cầu cho phép ít nhất 64 ký tự chứ không cấm trần. Cùng lỗi ở explanation câu mở đầu ('không mang lại lợi ích nào'), keyTakeaways[3], application.message ('nên được gỡ') và đoạn aiLab sections[5].segments[2] được coi là đúng.",
+      "nguon": "NIST SP 800-63B mục 5.1.1.2; Django security release 2013-09-15 (CVE-2013-1443)",
+      "de_xuat": "Đổi thành 'đừng đặt trần thấp; cho phép ít nhất 64 ký tự, và chỉ đặt một trần rộng (vài trăm ký tự) để chặn tấn công làm nghẽn hàm băm'. Sửa đồng bộ cả năm chỗ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Trường hợp người dùng chọn mật khẩu quá ngắn và dễ đoán",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu cũng đúng: mật khẩu ngắn bị đoán ra thì kẻ tấn công vẫn thiếu yếu tố thứ hai và không vào được - yếu tố thứ hai bảo vệ cả trường hợp này, đúng cơ chế bài dạy ('mật khẩu đúng chưa đủ để vào'). explanation không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một trường hợp yếu tố thứ hai thật sự không chặn, ví dụ 'Trường hợp người dùng nhập cả mã thứ hai vào trang lừa đảo đang chuyển tiếp trực tiếp'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì hệ thống lưu mật khẩu ở dạng băm có độ dài cố định",
+      "loai": "dap-an",
+      "vi_sao": "explanation dùng đúng sự kiện của phương án nhiễu này làm lý do ('Mật khẩu được băm trước khi lưu nên độ dài đầu vào không ảnh hưởng tới dung lượng lưu trữ'), nên người học chọn nó bảo vệ được: băm cố định độ dài là lý do không cần trần. Ngoài ra khái niệm băm mật khẩu chưa được dạy trong bài (bài 124 mới dạy).",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một sai lầm thật (ví dụ 'Vì mật khẩu dài luôn được mã hoá mạnh hơn khi truyền'), và trong explanation nói rõ băm cố định độ dài chỉ loại bỏ lý do lưu trữ, không phải lý do để bỏ trần.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "nên nó vượt qua mọi cơ chế đếm số lần sai",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với khoá theo từng tài khoản, nhưng không đúng với 'mọi' cơ chế: đếm tỷ lệ đăng nhập thất bại theo IP, theo dấu vân tay thiết bị hoặc toàn hệ thống chính là cách phát hiện credential stuffing (mỗi đợt có tỷ lệ sai rất cao). Bài cũng không dạy hai biện pháp trực tiếp cho kịch bản trung tâm của nó: kiểm mật khẩu mới với danh sách đã lộ (NIST yêu cầu) và giới hạn tốc độ/chặn bot.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'nên khoá theo từng tài khoản không bắt được'; thêm vào paragraph sections[2] một câu về kiểm danh sách mật khẩu đã lộ và đếm thất bại theo nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].right.text",
+      "quote": "ưu tiên thêm yếu tố thứ hai",
+      "loai": "su-pham",
+      "vi_sao": "Yếu tố thứ hai được trình bày như lời giải cuối mà không có giới hạn: mã SMS/TOTP vẫn bị trang lừa đảo chuyển tiếp thời gian thực lấy được, chỉ khoá FIDO2/passkey chống được lừa đảo. Đến 2026 passkey là hướng chính của các nền tảng lớn mà bài không nhắc.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong comparison hoặc callout: loại yếu tố thứ hai khác nhau về khả năng chống lừa đảo; passkey loại bỏ cả mật khẩu dùng lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].right.label",
+      "quote": "Hướng dẫn hiện nay",
+      "loai": "nguon",
+      "vi_sao": "'Hướng dẫn hiện nay' / 'các hướng dẫn hiện đại' không bao giờ được gọi tên; người học không tra lại được. Thuật ngữ credential stuffing, 2FA/MFA cũng không xuất hiện, dù đó là từ họ sẽ gặp ở mọi tài liệu.",
+      "nguon": null,
+      "de_xuat": "Gọi tên NIST SP 800-63B; thêm '(credential stuffing)' sau lần đầu mô tả thử lại mật khẩu đã lộ và '(2FA/MFA)' sau 'yếu tố thứ hai'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Rò rỉ ở nơi khác là vấn đề của bạn",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; comparison, callout, aiLab, flow nối nhau không có mệnh đề dẫn lập luận, và flow giải thích cơ chế chính lại nằm sau khối thực hành.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison (ví dụ 'Ba lời khuyên cũ đều thua cùng một hành vi của người dùng').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn còn lại đều từng là lời khuyên chuẩn",
+      "loai": "bien-tap",
+      "vi_sao": "Giới hạn độ dài tối đa 'để tránh tấn công' chưa bao giờ là lời khuyên chuẩn - đó là ràng buộc của hệ thống cũ.",
+      "nguon": null,
+      "de_xuat": "'Hai lựa chọn đầu từng là lời khuyên chuẩn, còn giới hạn độ dài là tàn dư của hệ thống cũ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Quy tắc ký tự phức tạp và đổi định kỳ đã bị các hướng dẫn hiện đại rút lại. — xác nhận theo NIST SP 800-63B bản hiện hành (rev 4) và ghi tên nguồn.",
+    "Tỷ lệ trùng chỉ vài phần trăm — cần nguồn cho tỷ lệ thành công của credential stuffing.",
+    "Kịch bản chiếm tài khoản phổ biến nhất là gì? (đáp án: mật khẩu đã lộ được thử lại) — cần báo cáo xác nhận credential stuffing phổ biến hơn phishing ở thời điểm 2026."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow giải thích từng bước vì sao khoá sau năm lần sai không chặn được mật khẩu đã lộ, và aiLab bắt người học soi một chính sách thật.",
+  "giong_van": "Câu rõ, ngắn, nhưng chỉ một heading và thiếu các thuật ngữ gốc (credential stuffing, 2FA, NIST) người học cần để tra tiếp."
+}

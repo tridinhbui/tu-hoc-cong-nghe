@@ -1,0 +1,127 @@
+{
+  "slug": "to-chuc-ma-va-mo-dun",
+  "id": 237,
+  "unit": "L018-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "application.secondary",
+      "quote": "Sau đó thử gọi hàm xử lý từ bảng điều khiển với dữ liệu tự tạo. Gọi được mà không cần giao diện nghĩa là bạn đã tách đúng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chính bài dạy mô-đun có phạm vi riêng: hàm export trong một mô-đun không nằm trên window, nên gõ tinhTong(...) trong bảng điều khiển trình duyệt báo ReferenceError. Người học tách ĐÚNG sẽ gặp lỗi và kết luận mình tách sai; người để hàm toàn cục mới 'gọi được'. Phép thử ngược với điều bài dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi phép thử: `const m = await import('./gio-hang.js'); m.tinhTong(...)` trong bảng điều khiển, hoặc chạy hàm bằng node như bài tập; nói rõ vì sao gọi thẳng tên hàm không được (phạm vi mô-đun).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "hai tệp đặt trùng tên biến sẽ đè lên nhau - lặng lẽ",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng với var và khai báo function. Hai script cổ điển cùng khai báo let/const trùng tên thì script thứ hai ném SyntaxError 'Identifier has already been declared' (đã chạy thử bằng vm của node: var -> 2,2; let -> SyntaxError). Nói tuyệt đối 'lặng lẽ' là đơn giản hoá không báo trước; cùng câu ở sections[5].left.text.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: 'với var và hàm khai báo thì đè lặng lẽ; với let/const thì trang báo lỗi và script sau không chạy' — cả hai đều là lý do dùng mô-đun.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Trình duyệt hiện đại chạy thẳng được mô-đun, nên với một trang nhỏ bạn không cần công cụ dựng nào cả.",
+      "loai": "su-pham",
+      "vi_sao": "Bài và application yêu cầu tách thành mô-đun nối bằng import/export nhưng không dạy cách nạp: <script type=\"module\">, đường dẫn tương đối có đuôi .js, và việc mở tệp qua file:// bị chặn CORS nên phải chạy qua máy chủ cục bộ. Đây là sai lầm đầu tiên người làm theo sẽ gặp.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn hoặc callout 'Bẫy' về type=\"module\" và file:// (đặt sau khối code, không chen trước exercise).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].code",
+      "quote": "tongEl.textContent = tinhTong(gio, oMa.value).toLocaleString(\"vi-VN\");",
+      "loai": "ma",
+      "vi_sao": "Khối mã ghép hai tệp vào một khối, thân tinhTong bị bỏ trống và tongEl/oMa chưa khai báo; caption chỉ tả lại mã ('Tách phần tính khỏi phần hiển thị') chứ không nói vì sao. Không có câu nào nói đây là minh hoạ hai tệp, không chạy được nguyên khối.",
+      "nguon": null,
+      "de_xuat": "Caption nói lý do (giao-dien.js là tệp duy nhất chạm DOM nên đổi giao diện không đụng tới luật tính tiền) và ghi rõ đây là trích hai tệp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Chia theo trách nhiệm",
+      "loai": "bien-dich",
+      "vi_sao": "Ba heading 'Chia theo trách nhiệm' / 'Mô-đun' / 'Khi nào nên tách' là nhãn, đọc riêng không ra mạch lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Viết thành mệnh đề, vd 'Mỗi tầng đổi vì một lý do khác, nên ranh giới đặt ở đó' / 'Mô-đun xoá không gian tên chung'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đây chính là nguyên tắc hàm thuần khiết từ chặng lập trình, ở quy mô lớn hơn. Hàm vừa tính vừa ghi vào cây tài liệu thì muốn kiểm thử phải dựng cả một trang giả.",
+      "loai": "bien-dich",
+      "vi_sao": "Callout chép nguyên văn quiz[1].explanation và flow steps[2]; whyItMatters và lead cùng mở bằng 'Mã JavaScript của một trang thật lớn rất nhanh.'; realWorldExample kể lại đúng lead (năm mươi dòng -> tám trăm dòng).",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn: realWorldExample nên là một dự án/quyết định cụ thể; quiz explanation nói vì sao phương án nhiễu sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Mô-đun JavaScript hiện đại khác cách nhúng nhiều tệp mã rời ở điểm nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code và exercise nhưng không câu quiz nào đọc mã/dự đoán đầu ra/tìm lỗi (chuẩn mục 5.1). Năm câu đều là 'là gì / vì sao' dạng định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đọc mã, vd đưa hàm tinhTong trộn ghi DOM và hỏi dòng nào khiến không kiểm thử được bằng node.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "cây tài liệu",
+      "loai": "bien-dich",
+      "vi_sao": "DOM được dịch thành 'cây tài liệu' xuyên suốt bài trong khi chính mã viết 'không chạm DOM'; 'công cụ dựng' (bundler/build tool), 'thẻ mã nội tuyến' (inline script) không kèm từ gốc. Thuật ngữ phổ biến nên giữ nguyên (chuẩn mục 6).",
+      "nguon": null,
+      "de_xuat": "Dùng 'DOM' (lần đầu kèm 'cây tài liệu'), 'bundler/công cụ build', 'thẻ <script> nội tuyến'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10].code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Hai tệp ghép trong một khối, thân hàm bỏ trống; chạy nguyên khối bằng node báo SyntaxError do import trùng tên với export - đúng dự kiến của một minh hoạ, không runnable."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter trượt đúng như thiết kế: TRƯỢT GIAM10 117000, TRƯỢT - 530000, TRƯỢT FREESHIP 570000 (ba lỗi độc lập)."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 5 dòng ĐẠT khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập tinhTong có ba lỗi độc lập và bảng ca kiểm thử, cho người học thấy tận tay lợi ích của tầng xử lý thuần khiết.",
+  "giong_van": "Câu ngắn, dễ đọc nhưng heading là nhãn, ý lặp nguyên văn giữa callout, quiz và flow, và DOM bị dịch thành 'cây tài liệu'."
+}

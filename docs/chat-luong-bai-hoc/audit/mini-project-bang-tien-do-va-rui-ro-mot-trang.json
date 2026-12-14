@@ -1,0 +1,117 @@
+{
+  "slug": "mini-project-bang-tien-do-va-rui-ro-mot-trang",
+  "id": 2054,
+  "unit": "L087-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "85% (= (26 + 9) ÷ 40, tính cả việc đang làm)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi trong phương án sai: (26 + 9) ÷ 40 = 35 ÷ 40 = 87,5%, không phải 85% (đã tính lại bằng python3). Chính explanation của câu thừa nhận 'cộng vào thì ra 87,5%, không phải 85%', tức phương án nhiễu mang một phép tính sai thay vì một sai lầm thật của người học (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Sửa phương án thành '87,5% (= (26 + 9) ÷ 40, tính cả việc đang làm)' và bỏ câu 'không phải 85%' trong explanation.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Hai đáp án còn lại dùng số việc không có cơ sở trong bảng.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận hai nhiễu '72,5% (= 29 ÷ 40, làm tròn sai số việc)' và '80% (= 32 ÷ 40, tính theo việc sắp xong)' không đến từ sai lầm nào có thể tái tạo từ dữ liệu 26/9/5; 'làm tròn sai số việc' không mô tả lỗi nào. Đáp án đúng lại là phương án trần ngắn nhất (15 ký tự so với 39–44).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có cơ sở: '35% (= (9 + 5) ÷ 40, tính phần còn lại)', '74% (= 26 ÷ 35, bỏ việc chưa bắt đầu khỏi mẫu số)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Cách đúng là tính từ bảng: số việc xong chia tổng số việc, rồi viết lại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi 'số việc xong ÷ tổng số việc' là tiến độ dự án mà không nói giới hạn: các việc khác nhau về khối lượng, nên 65% số việc có thể là 40% công. Gửi sếp con số này như 'tiến độ' có thể dẫn tới đúng lỗi bài muốn tránh (bảng đẹp hơn thực tế).",
+      "nguon": null,
+      "de_xuat": "Ghi rõ trên trang là '% số việc đã xong', và thêm một câu: nếu việc chênh nhau nhiều về khối lượng thì nói rõ con số đếm việc, không phải đếm công.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba phần, một trang",
+      "loai": "su-pham",
+      "vi_sao": "Bài không có khối paragraph nào: lead → feynman → heading nhãn → list → flow → callout → comparison → hai scenario. Vì sao thứ tự trạng thái → rủi ro → quyết định, vì sao ba rủi ro chứ không năm, cách chọn màu - đều chỉ được nêu, không giải thích. Heading duy nhất là nhãn, không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Đổi comparison (sections[6], nhắc lại callout) thành paragraph giải thích vì sao quyết định đặt cuối nhưng phải có hạn, và vì sao giới hạn ba rủi ro.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "Phần 1 - Trạng thái: một màu theo tiêu chí ở bài 11, kèm phần trăm việc xong tính từ bảng và hai câu giải thích.",
+      "loai": "su-pham",
+      "vi_sao": "Là mini project nhưng bài không cho thấy sản phẩm: không có một trang mẫu hoàn chỉnh nào (kể cả trong realWorldExample hay scenario good), người học chỉ có mô tả ba phần.",
+      "nguon": null,
+      "de_xuat": "Làm giàu nhánh good của scenario đầu hoặc realWorldExample bằng một trang mẫu 8–10 dòng có số 65%, ba rủi ro có tên và một câu hỏi có hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Trạng thái + ba rủi ro có người + một quyết định có hạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bộ ba 'trạng thái, ba rủi ro, một quyết định' lặp ở subtitle, openingOptions[0], quiz[0] đáp án, sections[3], keyTakeaways[0], summary.formula và closing[0] - trái chuẩn mục 2 luật 3; quiz[0] vì vậy thành câu nhớ lại định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyTakeaways[0] để thêm góc nhìn (vd. mọi con số truy được về nguồn), đổi quiz[0] thành câu áp dụng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài cuối này gom chúng lại thành một trang.",
+      "loai": "bien-tap",
+      "vi_sao": "Đây là bài 15 trên 20 của Chặng 32, không phải bài cuối; chỉ là bài chốt cụm tiến độ - rủi ro (bài 11–15).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bài chốt phần tiến độ và rủi ro này'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "bạn đã gom cả ba bài trước: bảng có màu, dấu hiệu trễ sớm, và rủi ro có tên người",
+      "loai": "bien-tap",
+      "vi_sao": "Bài thật ra gom bốn bài (11, 12, 13 và 14 - phần cần quyết lấy từ phản hồi ở bài 14 như sections[3] ghi).",
+      "nguon": null,
+      "de_xuat": "Nêu đủ bốn bài, hoặc bỏ số đếm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: 26/40=0.65, (26+9)/40=0.875, 29/40=0.725, 32/40=0.8; phương án [1] ghi 85% cho phép tính ra 87,5%."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Hai scenario đặt người học vào đúng thao tác kiểm chứng: tự tính 65% thay cho 85% AI bịa, và không gán đại tên người theo dõi rủi ro.",
+  "giong_van": "Câu ngắn, rõ, giọng tự nhiên; nhưng không có đoạn văn giải thích nào nên đọc như một bộ hướng dẫn liệt kê."
+}

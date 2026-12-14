@@ -1,0 +1,116 @@
+{
+  "slug": "bai-tap-tim-loi-cho-nhan-vien-moi-dung-ai-an-toan",
+  "id": 2693,
+  "unit": "L151-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.s1.text",
+      "quote": "bỏ sót đoạn số 2, nhưng chỉ đúng đoạn số 1 và 3",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có hai đoạn hội thoại (sections[5] và sections[6]); không có đoạn số 3. Subtitle \"Ba đoạn hội thoại, mỗi đoạn một chỗ dán không nên dán.\" và closing \"Ba hội thoại, mỗi hội thoại một chỗ lỗi\" cũng hứa ba đoạn. Người học đọc kịch bản sẽ đi tìm một đoạn không tồn tại.",
+      "nguon": null,
+      "de_xuat": "Sửa kịch bản thành \"bỏ sót đoạn số 2, nhưng đúng đoạn số 1\", và đổi subtitle/closing thành hai đoạn; hoặc viết đoạn 3 vào chính aiLab hiện có thay vì thêm khối (thêm aiLab trước scenario sẽ dời chỉ số khối thực hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[2].error",
+      "quote": "đã gửi ra ngoài công ty",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi mọi ô chat AI là \"ra ngoài công ty\" một cách vô điều kiện, nhưng không lần nào hỏi đó là công cụ nào và đã được công ty duyệt chưa. Chỉ quiz[0].explanation nhắc tới \"công cụ chưa được duyệt\". Ở công ty có công cụ AI gói doanh nghiệp đã duyệt cho dữ liệu nội bộ, quy tắc này dạy sai tiêu chí (tiêu chí thật là loại dữ liệu × công cụ được duyệt cho loại đó).",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] một câu: lỗi là dán loại dữ liệu đó vào công cụ chưa được duyệt cho nó; và để nhân viên trong hội thoại nói rõ họ dùng công cụ nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Thay tên và số liên lạc bằng “Khách A”, rồi dán phần còn lại",
+      "loai": "quiz",
+      "vi_sao": "Được dạy như cách làm lại an toàn mà không kèm điều kiện công cụ đã duyệt. Bài 2410 (checklist-danh-gia-ba-cau-hoi-truoc-khi-dua-du-lieu-vao) dạy \"Ẩn tên cột không phải ẩn danh\" và coi \"xoá tên khách\" rồi dán vào công cụ chưa duyệt là kết cục xấu. Hai bài nói lệch nhau về cùng một thao tác.",
+      "nguon": null,
+      "de_xuat": "Trong explanation thêm: thay ký hiệu giảm rủi ro chứ không biến dữ liệu thành ẩn danh; phần còn lại vẫn phải không chứa chi tiết nhận ra khách, và công cụ vẫn phải là công cụ được duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Nhân viên mới dễ làm đúng quy tắc nhất khi họ đã từng tự nhận ra lỗi của người khác.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài (vì sao tự tìm lỗi giúp nhớ hơn đọc quy tắc) chỉ được khẳng định và minh hoạ bằng phép so sánh học lái xe; không giải thích vì sao, không nói giới hạn (bài tập lỗi thời khi công cụ đổi, người học chỉ nhận ra mẫu lỗi đã thấy).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading: nhận ra lỗi buộc người học tự gọi tên loại dữ liệu và đường đi của nó — đó là phản xạ cần dùng ngoài đời; và nêu một giới hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Người học chỉ ra đúng chỗ lỗi nhưng không giải thích được vì sao. Bạn nên làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Cách xử lý (hỏi dữ liệu đi đâu) chỉ được dạy trong scenario sections[7], là khối thực hành thứ ba nên nằm trong mục gập \"Học sâu hơn\"; feynman sections[1] cũng bị gập. Phần thân người học thấy không dạy điều quiz hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào flow step \"Viết đáp án riêng\" hoặc paragraph sections[3]: khi người học chỉ đúng chỗ mà không nói được vì sao, hỏi họ dữ liệu đó có thể đi đâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Một đoạn rất ngắn hai dòng, mỗi dòng đều là lời chào",
+      "loai": "quiz",
+      "vi_sao": "Hai trong ba phương án nhiễu của câu mở đầu (thời tiết, lời chào) không chứa dữ liệu nào để phán đoán, nên bị loại ngay; câu bốn phương án thành câu hai phương án (AGENTS.md luật 3–4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật khi soạn bài tập, vd. một đoạn dùng dữ liệu thật của khách để \"giống thật hơn\", hoặc một đoạn có năm chỗ lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "dòng lỗi có chữ “[DỮ LIỆU MẬT]” đứng ngay trước",
+      "loai": "bien-tap",
+      "vi_sao": "Câu luyện tập lặp lại đúng ý của câu mở đầu (openingOptions[1] \"đã viết “đây là dữ liệu mật” để lỗi lộ rõ\") và summary.commonMistake; closing dòng 1 chép lại summary.formula. Lặp ý giữa các trường.",
+      "nguon": null,
+      "de_xuat": "Cho practicePrompt hỏi một sai lầm khác, vd. dùng dữ liệu thật chưa đổi tên trong chính bài tập.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một bài tập gồm những gì",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, và nó là nhãn chứ không phải mệnh đề; sau nó là chuỗi paragraph → flow → aiLab → aiLab → scenario → closing không có đoạn nối, nên đọc heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề (vd. \"Lỗi phải lẫn trong việc bình thường mới luyện được\") và thêm một heading thứ hai trước các đoạn hội thoại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "checklist-danh-gia-ba-cau-hoi-truoc-khi-dua-du-lieu-vao",
+      "noi_dung": "Bài 2410 dạy ẩn tên không phải ẩn danh và coi xoá tên rồi dán vào công cụ chưa duyệt là sai; bài này dạy thay tên bằng “Khách A” rồi dán phần còn lại là cách làm lại an toàn, không nêu điều kiện công cụ."
+    }
+  ],
+  "diem_manh": "Đoạn hội thoại aiLab đầu tiên giống thật, lỗi lẫn trong thao tác bình thường đúng như bài dạy, và scenario chỉ ra sai lầm tinh tế \"không có tên khách là an toàn\".",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ học lái xe dễ hiểu; nhưng bài chỉ có một heading dạng nhãn, hứa ba đoạn hội thoại mà chỉ có hai."
+}

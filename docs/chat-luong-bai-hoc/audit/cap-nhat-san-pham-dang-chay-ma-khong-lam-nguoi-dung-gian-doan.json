@@ -1,0 +1,100 @@
+{
+  "slug": "cap-nhat-san-pham-dang-chay-ma-khong-lam-nguoi-dung-gian-doan",
+  "id": 2597,
+  "unit": "L141-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "biến việc đáng sợ này thành việc làm được trong chiều thứ Sáu yên ổn",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu mở bài nói kế hoạch ba bước giúp cập nhật được vào chiều thứ Sáu, trong khi keyTakeaways, quiz[1], openingOptions và practicePrompt đều dạy tránh chiều thứ Sáu. Người học nhận hai lời khuyên ngược nhau ngay trong một bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'một buổi tối giữa tuần yên ổn' hoặc bỏ mốc thời gian.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Đường lui là khả năng trả sản phẩm về trạng thái cũ chắc chắn chạy được",
+      "loai": "ky-thuat",
+      "vi_sao": "Quay lại bản cũ chỉ trả lại mã, không trả lại dữ liệu: nếu bản mới đã đổi cấu trúc dữ liệu hoặc ghi dữ liệu sai thì bản cũ có thể không chạy hoặc vẫn hiển thị dữ liệu hỏng. Bài không nêu giới hạn này (keyTakeaways: 'quay lại trong vài phút'), trong khi chính scenario bad_fix cho thấy dữ liệu bị làm sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu/callout: đường lui chỉ chắc khi bản mới không đổi dữ liệu; nếu có đổi dữ liệu, hỏi kỹ thuật cách quay lại dữ liệu (sao lưu trước khi ra mắt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Cập nhật khi người dùng đang dùng: thử trước, ra mắt sau, có đường lui",
+      "loai": "su-pham",
+      "vi_sao": "Tên bài và slug hứa 'không làm người dùng gián đoạn', nhưng cách bài dạy là giảm số người bị ảnh hưởng (giờ thấp điểm) chứ không tránh gián đoạn. Bài không giải thích vì sao cập nhật gây gián đoạn (khởi động lại, mất phiên) hay cách đổi bản không tắt (chạy song song rồi chuyển, ra mắt cho một nhóm nhỏ trước).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích ngắn cơ chế đổi bản song song/ra mắt dần, hoặc chỉnh lời hứa của bài cho khớp nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Thay bánh xe khi xe còn chạy thì cần biết trước cách lắp lại bánh cũ.",
+      "loai": "bien-tap",
+      "vi_sao": "Ẩn dụ ở subtitle (thay bánh khi xe đang chạy) ngược với feynman ('thay vào giờ xe nghỉ'), làm người học lẫn giữa đổi bản không tắt và đổi bản lúc vắng.",
+      "nguon": null,
+      "de_xuat": "Dùng một ẩn dụ nhất quán.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba việc làm theo thứ tự",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading-nhãn; nội dung dạy nằm ở một list ba dòng và một paragraph định nghĩa thuật ngữ. Không có mạch lập luận qua heading, độ khó không tăng.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho từng bước và một paragraph nói vì sao mỗi bước cần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Cập nhật an toàn là ba việc: thử trước, ra mắt vào giờ vắng, giữ đường lui.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn closing.lines[0] ('Cập nhật an toàn là thử trước, ra mắt vào giờ vắng, giữ đường lui.'), và cùng ý lặp ở title, diagram, list, feynman, flow, keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới, ví dụ quyết định quay lại thuộc về ai và trong bao lâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Xoá hẳn dữ liệu khách rồi bắt đầu lại từ đầu",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, bị loại ngay; tương tự quiz[4].options[2] 'Xoá hết dữ liệu của người dùng để thử lại từ đầu' và quiz[3].options[1] 'Đi nghỉ...'. Nhiều câu chỉ còn hai lựa chọn thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu lầm thật, ví dụ 'Sửa nhanh lỗi trên bản thật rồi ra mắt lại ngay' hoặc 'Ra mắt lại bản mới sau khi khởi động lại máy chủ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario và aiLab dùng cùng một tình huống ca trực 60 người với giờ cao điểm 7–9 giờ, nên lựa chọn giờ ra mắt và quyết định quay lại có hậu quả cụ thể.",
+  "giong_van": "Câu ngắn, dễ hiểu cho người không làm kỹ thuật, nhưng bài lặp một công thức ba bước ở gần như mọi trường và có một câu mở bài mâu thuẫn với chính lời khuyên của bài."
+}

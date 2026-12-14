@@ -1,0 +1,122 @@
+{
+  "slug": "bon-tinh-huong-xac-minh-va-cach-xu-ly",
+  "id": 1283,
+  "unit": "L051-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 1,
+    "T6": 2
+  },
+  "total": 53.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều là những cách xử lý cụ thể và mỗi cách đúng trong một bối cảnh khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Lời giải câu mở đầu tự nhận ba nhiễu đều đúng trong bối cảnh nào đó; và \"Chuyển cho người có thẩm quyền cao hơn quyết định\" chính là kết cục tốt của kịch bản trong bài (nút day-len). Nhiễu cũng đúng, mâu thuẫn trong chính bài.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"điều gì cần có TRƯỚC khi ca này xảy ra\" để đáp án meta trở thành câu trả lời duy nhất, hoặc viết nhiễu thành sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba thứ kia đều hữu ích",
+      "loai": "quiz",
+      "vi_sao": "Câu \"Điều gì cần có trong quy tắc cho một tình huống khó?\" không giới hạn, lời giải nhận ba nhiễu đều hữu ích; danh sách bước và thời hạn xử lý là thành phần chính đáng của quy tắc. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"phần nào thường bị bỏ trống nhất\" (khớp comparison trong bài) hoặc thay nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3]",
+      "quote": "Khi nào một quyết định xử lý nên được ghi thành quy tắc?",
+      "loai": "quiz",
+      "vi_sao": "Ý \"ghi ngay tuần đó\" chỉ được dạy ở closing (và diagram); thân bài không có đoạn nào giải thích vì sao không đợi lặp lại đủ nhiều lần. Phương án \"Sau khi tình huống đó lặp lại đủ nhiều lần để thấy được khuôn mẫu\" là một lập trường có thể bảo vệ (tránh khái quát từ một ca) mà bài không phản bác trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài: tiền lệ hình thành ngay khi người bên cạnh làm theo, nên chờ khuôn mẫu là để tiền lệ chạy trước quy tắc.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Báo cáo trường hợp đó cho người phụ trách để có thể xem xét lại quyết định",
+      "loai": "quiz",
+      "vi_sao": "Kịch bản của chính bài thưởng cho việc đẩy lên người có thẩm quyền rồi mới ghi thành quy tắc; trong tuân thủ, một người xử lý tự viết quyết định của mình vào tài liệu quy tắc mà không qua xem xét là quản trị kém. Nhiễu này có thể đúng hơn đáp án.",
+      "nguon": null,
+      "de_xuat": "Gộp: \"Ghi quyết định và lý do, gửi người phụ trách duyệt thành quy tắc ngay trong tuần\" và viết nhiễu khác.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì tất cả các trường hợp khó thường xuyên hoàn toàn không đủ giống nhau để so sánh trực tiếp",
+      "loai": "bien-tap",
+      "vi_sao": "Câu độn chữ vô nghĩa (\"thường xuyên hoàn toàn\"); quiz[1].options[2] cũng có \"thường xuyên hoàn toàn không nhớ\". Người học loại ngay vì câu sai ngữ pháp.",
+      "nguon": null,
+      "de_xuat": "\"Vì các trường hợp khó không đủ giống nhau để so sánh trực tiếp\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[3]",
+      "quote": "RỦI RO CAO nhưng không có bằng chứng đủ để từ chối.",
+      "loai": "su-pham",
+      "vi_sao": "Bốn tình huống chỉ được nêu mỗi cái một dòng trong list; giấy tờ lạ và rủi ro cao không có đoạn giải thích nào (cách xử lý chỉ có trong feynman nằm ở mục gập \"Học sâu hơn\"). Cơ chế chỉ được nêu, heading \"Bốn tình huống\" là nhãn.",
+      "nguon": null,
+      "de_xuat": "Mỗi tình huống một heading dạng mệnh đề và một paragraph: vì sao luật không quyết được, đường xử lý nên trông thế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Người xử lý gặp bốn tình huống này thường xuyên",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters trùng nguyên văn lead, và lead nói \"bốn tình huống này\" trước khi giới thiệu chúng; realWorldExample, closing, quiz[3].explanation và keyTakeaways lặp cùng câu \"tiền lệ ... biến mất khi họ đổi việc\".",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để giới thiệu bốn tình huống; mỗi trường sau thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[3].label",
+      "quote": "Ghi tiền lệ thành quy tắc là việc của tuần sau, không phải năm sau",
+      "loai": "bien-tap",
+      "vi_sao": "Diagram nói \"tuần sau\" trong khi keyTakeaways, closing và đáp án quiz[3] nói \"ngay tuần đó\".",
+      "nguon": null,
+      "de_xuat": "Thống nhất \"ngay tuần đó\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn cuối là bước hay được làm nhất",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí trong practicePrompt (không bị đảo nên hiện vẫn đúng) - dễ gãy nếu sau này đổi thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Chia sẻ trong nhóm là bước hay được làm nhất\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt \"bằng chứng nào là đủ\" với \"ai quyết khi chưa đủ\" là ý sắc, và kịch bản hồ sơ lệch một ngày cho thấy nó cụ thể.",
+  "giong_van": "Câu ngắn và rõ nhưng thân bài gần như chỉ là một list và một comparison, lặp nguyên văn giữa các trường, và có phương án độn chữ vô nghĩa."
+}

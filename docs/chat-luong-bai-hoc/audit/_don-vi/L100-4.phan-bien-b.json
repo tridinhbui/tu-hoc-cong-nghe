@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "phong-kham-du-an-nho-bo-to-huong-dan-ba-trang",
+    "where": "openingOptions[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật trong chính bài. Một nhóm vị trí nói tờ được in vẫn mang nhãn nháp đã điền tên và ngày: câu mở đầu ('Trước khi in... bắt buộc phải có' -> 'Nhãn bản nháp, người duyệt và ngày duyệt'), subtitle, keyTakeaways[0], sections[4] ('Mỗi tờ ghi Bản nháp chờ duyệt...' rồi 'Chỉ in tờ đã có tên và ngày duyệt'), realWorldExample và application. Nhóm kia nói phải bỏ nhãn rồi mới in: sections[7].steps[4] ('Chỉ sau đó bạn bỏ nhãn nháp và in'), sections[6].left ('Bỏ nhãn nháp chỉ sau khi người duyệt đồng ý') và quiz[0].explanation ('người bệnh chỉ nên nhận tờ đã bỏ nhãn'). Nhưng tôi hạ xuống Medium. Ba phương án nhiễu của câu mở đầu đều sai rõ, nên người học vẫn chọn đúng hướng (phải có duyệt). Điều sai chỉ là trạng thái của nhãn lúc in. Hậu quả xấu nhất là một tờ ghi 'bản nháp chờ duyệt' kèm tên người duyệt đến tay người bệnh: gây khó hiểu, không gây hại về nội dung. Câu mở đầu không phải quiz chấm điểm. Chỉ cần sửa cho nhất quán: hoặc tách 'nhãn nháp' với 'dòng duyệt', hoặc sửa câu mở đầu thành 'Tên người duyệt và ngày duyệt, nhãn nháp đã được bỏ'.",
+    "bang_chung": "Đã đọc lib/lessons-data/phong-kham-du-an-nho-bo-to-huong-dan-ba-trang.json. sections[7].steps[4].detail: 'Chỉ sau đó bạn bỏ nhãn nháp và in.' ; keyTakeaways[0]: 'Mỗi tờ ghi bản nháp chờ duyệt, người duyệt và ngày duyệt.' ; quiz[0].explanation: 'người bệnh chỉ nên nhận tờ đã bỏ nhãn'."
+  },
+  {
+    "slug": "phong-kham-du-an-nho-bo-to-huong-dan-ba-trang",
+    "where": "sections[5] (aiLab 'Soạn tờ hướng dẫn thanh toán').task; lặp lại ở sections[5].parts[0].options[1].text (phương án good) và sections[5].responses[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phần cốt lõi đúng. Từ 1/7/2022 (NĐ 123/2020, khoản 1 Điều 4) người bán phải lập hoá đơn cho mỗi lần bán hàng hoặc cung cấp dịch vụ, khách có yêu cầu hay không. Quy định cũ cho phép không lập hoá đơn với giao dịch dưới 200.000 đồng nếu khách không lấy (TT 39/2014) đã hết hiệu lực. NĐ 70/2025 sửa NĐ 123 nhưng giữ nghĩa vụ này. Vì vậy câu 'Xuất hoá đơn khi khách yêu cầu' mô tả một cách làm trái luật. Câu lại nằm trong phương án 'good' và trong mẫu tờ phát cho khách ở responses[1]. responses[0] (bản tốt nhất) đã viết lại thành 'Cần hoá đơn: báo với quầy khi thanh toán', vẫn ngụ ý chỉ lập hoá đơn khi khách hỏi. Tôi KHÔNG tự kiểm chứng được NĐ 254/2026/NĐ-CP: công cụ tìm kiếm hết hạn mức và thuvienphapluat trả 403. Kết luận chỉ dựa trên NĐ 123/2020 và NĐ 70/2025. Chưa có dấu hiệu nào cho thấy văn bản mới nới nghĩa vụ này. Hạ xuống Medium: câu được dựng làm 'nguồn từ quản lý' hư cấu để dạy chép trung thành nguồn. Bài không dạy luật hoá đơn, và chính bài đã yêu cầu người duyệt so với 'quy định thật'. Dù vậy, nên sửa theo đề xuất của audit (giữ nguyên số phần tử), vì người học ở quầy phòng khám dễ chép nguyên câu này.",
+    "bang_chung": "NĐ 123/2020/NĐ-CP khoản 1 Điều 4 (theo hiểu biết của tôi, chưa mở được văn bản): 'Khi bán hàng hóa, cung cấp dịch vụ, người bán phải lập hóa đơn'. Lần mở https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Nghi-dinh-123-2020-ND-CP-quy-dinh-hoa-don-chung-tu-445363.aspx trả HTTP 403. WebSearch hết hạn mức, nên NĐ 254/2026 chưa được kiểm chứng."
+  }
+]

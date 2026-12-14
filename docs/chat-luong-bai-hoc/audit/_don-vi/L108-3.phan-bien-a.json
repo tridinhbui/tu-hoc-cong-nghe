@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "cong-thuc-do-tro-ly-viet-kiem-bang-ba-dong-mau",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: tính tay ba dòng chỉ kiểm công thức của từng dòng; lỗi ở vùng của công thức tổng (vùng dừng sớm, vùng dính dòng tổng) không làm lệch dòng nào nên ba dòng mẫu vẫn khớp. Câu 'bắt cả ba', sections[6].left.text ('Bắt được ... cộng thừa tiêu đề') và whyItMatters ('bỏ sót dòng') nói quá điều phép kiểm làm được. Quy trình 5 bước không có bước kiểm tổng; bước 4 chỉ mở công thức khi đã thấy lệch. Hạ xuống Medium vì nhiệm vụ chính của bài là công thức thành tiền theo dòng, và aiLab có cộng lại tổng một lần. Thêm một ý: SUM trong Excel/Sheets bỏ qua ô chữ, nên 'cộng cả dòng tiêu đề' thường không gây sai; cái gây sai là dính dòng tổng hoặc thiếu dòng.",
+    "bang_chung": "Mô phỏng 200 dòng, công thức thành tiền theo dòng đúng: ba dòng mẫu (thường/0/lớn nhất) đều khớp=True; tổng đúng 76.510.000, SUM dừng ở dòng 150 ra 58.920.000, vùng dính dòng tổng ra 153.020.000. Chạy bằng scratchpad/verify-run/L108-3-a/check.py"
+  },
+  {
+    "slug": "cong-thuc-do-tro-ly-viet-kiem-bang-ba-dong-mau",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi kiểm khái niệm nhân theo dòng rồi cộng các thành tiền, và thân bài có dạy điều đó (aiLab: 50.000 x 4, x 6, x 10 rồi cộng tổng 1.000.000; flow nhắc 'vùng có dính tiêu đề'). Các phương án tự giải thích cú pháp: 'tổng là SUM của D2 đến hết cột', 'B2+C2 vì cộng', nên người học suy được * là nhân. Muốn loại ba phương án sai chỉ cần hiểu khái niệm (cộng thay vì nhân, tổng B nhân tổng C, không cộng), không cần thuộc cú pháp. Bài liền trước (hoi-bang-tinh-bang-tieng-viet-thuong) có dạy đọc công thức và vùng chọn. Còn một chỗ yếu nhỏ: câu hỏi không nói B là đơn giá, C là số lượng.",
+    "bang_chung": "lessons-data/cong-thuc-...json sections[5].segments: '50.000 x 4 = 200.000' ... '200.000 + 300.000 + 500.000 = 1.000.000'; quiz[3].options[1]: 'tổng là SUM của D2 đến hết cột'"
+  },
+  {
+    "slug": "lam-sach-cot-du-lieu-ten-ngay-so-dien-thoai",
+    "where": "sections[6].parts[0].options[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: bài nêu mục đích là sắp xếp và lọc theo tháng cho đúng (whyItMatters, scenario s1), nhưng dạng đích chỉ có 'ngày/tháng/năm' và bài không nhắc kiểm xem ô là ngày thật hay chữ. Trợ lý chat thường trả về chữ. Nếu cột là chữ dd/mm/yyyy thì sắp xếp chạy theo ngày trong tháng, không theo thời gian; nếu dán vào bảng tính theo quy ước tháng/ngày thì ngày có thể bị đảo hoặc nằm lại dạng chữ. Dạng yyyy-mm-dd thì sắp xếp đúng ngay cả khi là chữ. Không phải High: phần cốt lõi của bài (giữ bản gốc, đánh dấu dòng mơ hồ, đếm trước và sau) vẫn đúng; đây là một bước kiểm còn thiếu chứ không phải lời dạy sai.",
+    "bang_chung": "python sorted(['05/03/2025','12/01/2025','01/12/2024']) -> ['01/12/2024','05/03/2025','12/01/2025'] (tháng 1/2025 đứng sau tháng 3/2025); dạng ISO sorted -> ['2024-12-01','2025-01-12','2025-03-05'] đúng thứ tự thời gian."
+  },
+  {
+    "slug": "tao-bieu-do-tu-bang-so-va-doc-cho-dung",
+    "where": "sections[1].intro",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép tính của người audit đúng: cắt khoảng 0,5 m (đất tới đầu gối) thì còn 1,20 m và 1,24 m, tỉ lệ ≈1,03; muốn ra gấp rưỡi phải cắt tới 1,62 m. Phép so sánh vì thế nêu một con số sai và che đi cơ chế thật: mức phóng đại = (b-c)/(a-c), phụ thuộc vào việc mốc cắt sát giá trị tới đâu. Chính bài cũng lệch kiểu này: openingQuestion nói trục cắt làm cột tháng 3 'gấp đôi', explanation nói cắt ở khoảng 98, nhưng cắt ở 98 cho (104-98)/(100-98)=3 lần; gấp đôi là cắt ở 96. Medium vì ý chính (cắt trục làm chênh lệch nhỏ trông lớn) vẫn đúng, chỉ có con số minh hoạ và trực giác về mức phóng đại là sai.",
+    "bang_chung": "(1,74-0,5)/(1,70-0,5)=1,0333; (1,74-c)/(1,70-c)=1,5 => c=1,62; (104-98)/(100-98)=3,0; (104-96)/(100-96)=2,0 - chạy check.py"
+  }
+]

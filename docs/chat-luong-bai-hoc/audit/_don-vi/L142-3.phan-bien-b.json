@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "cat-tai-lieu-thanh-doan-ngan-de-bot-tim-dung-cho",
+    "where": "sections[7].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bản gốc không được dán trong bài, nhưng mọi chỗ bài mô tả nó đều chỉ ghi '2 ngày'/'5 ngày', không có 'làm việc': responses[1] (được chú là 'có dữ liệu thật') và nút s1 của scenario ở sections[8]. Phản hồi được chấm 'tốt' thêm 'làm việc' vào cả hai mốc, và thêm 'xem bảng phí của shop', một chi tiết không có trong bản gốc. 2 ngày lịch và 2 ngày làm việc là hai cam kết khác nhau (đơn đặt thứ Sáu sẽ đến vào thứ Chủ nhật hoặc thứ Ba). Như vậy đầu ra mẫu vi phạm đúng ràng buộc mà prompt 'tốt' đặt ra ('Giữ nguyên số và điều kiện', 'Không thêm thông tin ngoài tài liệu'), còn lời chú 'số khớp bản gốc' chỉ nói về con số. Lỗi có thật. Tôi hạ xuống Medium thay vì High vì đây là đầu ra minh hoạ, không phải câu hỏi chấm điểm: con số vẫn đúng, và không có chỗ nào chấm người học sai.",
+    "bang_chung": "sections[7].responses[1]: 'nội thành 2 ngày, đi tỉnh 5 ngày, phí theo quãng đường'; sections[8].nodes.s1: 'Tài liệu ghi nội thành 2 ngày, đi tỉnh 5 ngày'; responses[0]: 'mất 2 ngày làm việc', 'mất 5 ngày làm việc', 'xem bảng phí của shop'; parts.task good: 'Giữ nguyên số và điều kiện.'"
+  },
+  {
+    "slug": "bot-tra-loi-tu-tai-lieu-cu-ma-khong-bao-cho-ban",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Khi bị yêu cầu qua prompt, mô hình tự sinh ra tên nguồn, và không có gì bảo đảm tên đó trỏ tới đúng tài liệu đã nạp. Tài liệu chính thống của Anthropic chỉ hứa 'valid pointers' cho tính năng citations do API trích xuất, chứ không hứa cho cách làm dựa vào prompt. Bài không cảnh báo điều này. Ở aiLab (sections[6]), dòng 'Nguồn: menu-thang-3' nằm trong chính câu trả lời của bot, vậy mà bài gọi nó là 'bằng chứng bot đang đọc tệp cũ'. Lời buộc vì thế đúng. Có hai điểm làm giảm mức độ. Thứ nhất, câu bị buộc đã có vế 'rồi tự đối chiếu': nếu người học mở tệp được nêu và so nội dung, họ sẽ phát hiện nguồn bị bịa. Thứ hai, trong aiLab, giá 45.000đ trùng với giá tháng 3 nên củng cố được chẩn đoán. Vì vậy đây là thiếu cảnh báo và nói quá chữ 'bằng chứng', chưa phải chỉ dẫn sai hẳn. Medium.",
+    "bang_chung": "https://platform.claude.com/docs/en/build-with-claude/citations : 'citations are guaranteed to contain valid pointers to the provided documents' (chỉ nói về tính năng API, trong mục so sánh với 'prompt-based approaches')"
+  }
+]

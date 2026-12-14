@@ -1,0 +1,50 @@
+{
+  "unit": "L092-2",
+  "claims": [
+    {
+      "slug": "bo-cau-hoi-thuong-gap-cho-homestay",
+      "where": "quiz[3].explanation",
+      "quote": "AI không thấy bản đồ mà cũng không từ chối, nó điền chỗ trống bằng chữ tự tin.",
+      "claim": "AI không thấy bản đồ",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://blog.google/products/maps/gemini-navigation-features-landmark-lens/", "trich": "Gemini navigation features in Google Maps (route, traffic alerts)"},
+        {"url": "https://help.openai.com/en/articles/9237897-search-in-chatgpt", "trich": "ChatGPT search results may also output a map if appropriate"},
+        {"url": "https://blog.google/technology/developers/grounding-google-maps-gemini-api/", "trich": "Grounding with Google Maps: Now available in the Gemini API"}
+      ],
+      "de_xuat": "Nói có điều kiện: 'Nếu không bật công cụ tra bản đồ, AI không thấy bản đồ...'; hoặc nhấn vào ý chính: kể cả có công cụ bản đồ, AI không biết lối vào, mốc nhận diện riêng của homestay nếu bạn không mô tả.",
+      "ghi_chu": "Ở 2026-11, Gemini (tiện ích Google Maps) và ChatGPT (search, có hiển thị bản đồ trên di động) đều tra được bản đồ/địa điểm. Câu tuyệt đối không còn đúng; lời khuyên đưa mô tả đường đi thật vẫn đúng vì chi tiết riêng của cơ sở (ngõ, cổng, mốc) thường không có trên bản đồ."
+    },
+    {
+      "slug": "mini-du-an-tin-nhan-mau-truoc-chuyen-di",
+      "where": "quiz[0].explanation",
+      "quote": "Hứa nâng hạng là cam kết chưa ai duyệt và gắn với đánh giá, việc khách sạn thường không được làm.",
+      "claim": "Khách sạn thường không được hứa đổi thưởng (nâng hạng) để lấy đánh giá",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/contributionpolicy/answer/7400114", "trich": "Merchants may not offer incentives ... in exchange for posting any review"},
+        {"url": "https://www.tripadvisor.com/ForRestaurants/r3683", "trich": "we do not allow offering any kind of incentive for a review"},
+        {"url": "https://hotel.flugladen.de/content-moderation-policy/guidelines-and-standards-for-reviews.en-gb.html?aid=304142", "trich": "must not ... offer incentives in exchange for reviews (bản sao chính sách Booking.com)"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể nói rõ hơn: 'việc các nền tảng như Google, Tripadvisor, Booking.com cấm'.",
+      "ghi_chu": "Google và Tripadvisor cấm rõ ràng; một phát ngôn của Tripadvisor nêu đích danh 'upgrades'. Câu Booking.com chỉ thấy qua bản sao trên tên miền đối tác, chưa mở được trang booking.com gốc. Chữ 'thường' an toàn."
+    },
+    {
+      "slug": "lam-lich-trinh-ba-ngay-cho-mot-nhom",
+      "where": "quiz[2].explanation",
+      "quote": "Thời gian di chuyển phụ thuộc giờ đi và phương tiện, mà AI không có dữ liệu giao thông thật trong tay.",
+      "claim": "AI không có dữ liệu giao thông thật",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://blog.google/products/maps/gemini-navigation-features-landmark-lens/", "trich": "Gemini in Google Maps: navigation, proactive traffic alerts"},
+        {"url": "https://mapsplatform.google.com/resources/blog/introducing-new-routing-features-in-grounding-with-google-maps/?linkId=63333604", "trich": "calculate directions, based on real-time traffic"},
+        {"url": "https://www.yahoo.com/tech/gemini-now-takes-straight-google-194139031.html", "trich": "Gemini gives route, time, distance and a map with directions link"}
+      ],
+      "de_xuat": "Nói có điều kiện: 'mà một AI trò chuyện không nối với công cụ bản đồ thì không có dữ liệu giao thông thật; kể cả khi có, vẫn mở bản đồ theo đúng giờ và phương tiện để kiểm'. Đáp án đúng (tra lại trên bản đồ) vẫn giữ.",
+      "ghi_chu": "Ở 2026-11, Gemini dùng tiện ích Google Maps trả về thời gian/quãng đường lộ trình, và Gemini API có grounding Google Maps với định tuyến theo giao thông thời gian thực. Câu tuyệt đối sai với các trợ lý có công cụ; vẫn đúng cho chatbot không bật công cụ. Phần realWorldExample ('AI ghi mười phút') vẫn hợp lý như tình huống minh hoạ."
+    }
+  ]
+}

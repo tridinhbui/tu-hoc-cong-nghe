@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "chon-dich-vu-quan-ly-san-hay-tu-dung",
+    "where": "practicePrompt.options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thân câu hỏi 'Nên tính thêm gì trước khi quyết?' không có 'quan trọng nhất' hay 'trước tiên'. Chính lời giải mở đầu bằng câu nhận rằng phương án 3 cũng đúng ('Thời gian dựng ban đầu cũng nên tính'). Bài tập ở sections[18] tính đúng khoản đó (20 giờ × 40 USD), và nhờ khoản ấy tháng hoà vốn ở mức 6 giờ dời từ tháng 1 sang tháng 4. Vậy phương án 3 là một khoản nên tính thêm thật, chứ không phải lỗi mà người học hay mắc, nên vi phạm quy tắc 3. Người hiểu bài chọn nó vẫn bị chấm sai. Tôi không thể bác bỏ: cách hiểu 'thêm' là 'ngoài phần người ta đã ước lượng' (sections[2]: 'Người ta ước lượng cho phần đầu và trả cho phần sau') có giảm độ mơ hồ, nhưng chữ đó không có trong thân câu hỏi. Tôi hạ từ High xuống Medium vì ba lẽ: practicePrompt chỉ để tự kiểm tra, không nuôi avg_quiz_score; phương án 0 rõ ràng là đáp án tốt nhất; và lời giải nói thẳng về phương án 3 nên người học được chỉnh ngay.",
+    "bang_chung": "Lời giải: 'Thời gian dựng ban đầu cũng nên tính, nhưng nó là một lần...'. Chạy lời giải của sections[18]: 6 giờ -> tháng 4, 8 giờ -> tháng 7, 12 giờ -> không rẻ hơn trong 36 tháng (khớp expectedOutput). Bỏ công dựng 800 USD: 6 giờ thì 150+240=390<600, rẻ hơn ngay tháng 1. Có công dựng: 800/210≈3,8, sang tháng 4. Công dựng làm đổi kết quả nên đúng là 'nên tính thêm'. Chi phí vận hành 36 tháng × 240 = 8.640 USD so với 800 USD một lần, nên phương án 0 quan trọng hơn nhưng phương án 3 không sai."
+  }
+]

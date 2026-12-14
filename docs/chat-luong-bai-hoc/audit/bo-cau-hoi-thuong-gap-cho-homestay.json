@@ -1,0 +1,108 @@
+{
+  "slug": "bo-cau-hoi-thuong-gap-cho-homestay",
+  "id": 2103,
+  "unit": "L092-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Để khách biết mục hỏi đáp được cập nhật thường xuyên và tin tưởng hơn",
+      "loai": "quiz",
+      "vi_sao": "Nếu ngày kiểm được ghi bên cạnh mục hỏi đáp mà khách đọc, nó thật sự cho khách thấy thông tin còn mới - đây là lý do phổ biến của dòng \"cập nhật lần cuối\". Lời giải khẳng định \"Nó không tự làm khách tin hơn\", nên một người hiểu bài vẫn bảo vệ được một phần phương án nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm rõ hơn (vd. \"Để AI biết bản nào mới nhất khi gom lại lần sau\") hoặc đổi câu hỏi thành \"lý do chính với chủ nhà\" và bỏ câu \"Nó không tự làm khách tin hơn\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI không thấy bản đồ mà cũng không từ chối",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: một số trợ lý AI có công cụ tìm kiếm hoặc nối với dịch vụ bản đồ. Điều đúng và quan trọng là AI có thể bịa tên đường/mốc khi không có dữ kiện thật, và người học vẫn phải kiểm - không phải là mọi AI đều không có bản đồ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Kể cả khi tra được bản đồ, AI không biết lối vào hẻm hay cổng nhà bạn; thiếu mô tả thật nó điền chỗ trống bằng chữ tự tin\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Gom một lần, trả lời đúng một lần, rồi dùng lại là cách tiết kiệm nhất.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một paragraph, nói về lợi ích tiết kiệm thời gian. Cơ chế chính của bài - vì sao AI tự điền đáp án của \"homestay điển hình\" khi thiếu dữ kiện, và vì sao chỉ nên nhờ AI gom câu hỏi - chỉ xuất hiện trong feedback của aiLab và lời giải quiz, không được giải thích trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3] (không thêm khối) thêm một đoạn in đậm: AI sinh câu trả lời có xác suất cao cho một nhà nghỉ bất kỳ, nên chỗ thiếu dữ kiện bị lấp bằng giá trị điển hình nghe rất thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khoảnh khắc: lần thứ hai mươi gõ cùng một câu",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, nên đọc riêng các heading không ra dàn ý lập luận. Phép so sánh sổ ôn thi nằm trong feynman (sections[1]) - khối bị gập vào \"Học sâu hơn\", phần lớn người học không thấy trực giác này.",
+      "nguon": null,
+      "de_xuat": "Đổi callout/flow sang có heading mệnh đề dẫn trước qua thao tác thay 1 đổi 1, hoặc đưa câu trực giác chính của feynman vào lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Gom câu hỏi từ tin nhắn thật, tự điền đáp án, ghi ngày kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại summary.formula, diagram và keyTakeaways[0]/[3] thay vì thêm góc nhìn; whyItMatters và lead cũng mở bằng cùng bộ ba \"giờ nhận phòng, đường vào, chỗ để xe\".",
+      "nguon": null,
+      "de_xuat": "Viết closing thành một góc nhìn mới, vd. mục hỏi đáp là lời hứa gửi tới mọi khách nên sai một chỗ là sai cho tất cả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s1.text",
+      "quote": "Bạn nhớ tháng trước hàng xóm phàn nàn về xe ô tô của khách.",
+      "loai": "su-pham",
+      "vi_sao": "Tình huống đưa sẵn gợi ý khiến lựa chọn đúng hiển nhiên; người học không phải tự nghĩ ra lý do cần kiểm thực tế.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu gợi ý ở s1, để thông tin hàng xóm chỉ lộ ra ở nút s2.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Như thuộc lòng những câu thầy cô hay hỏi trong kỳ thi",
+      "loai": "bien-tap",
+      "vi_sao": "\"Thuộc lòng\" đi ngược ý của bài (kiểm từng đáp án với thực tế), trong khi feynman nói \"mở sách kiểm từng đáp án\".",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Như gom đề cũ để ôn thi: gom câu hỏi một chỗ, rồi mở sách kiểm từng đáp án.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toan-bai",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; đã đo độ dài phương án mọi câu bằng python."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không thấy bản đồ mà cũng không từ chối — các trợ lý AI phổ biến ở 2026-11 có công cụ tra bản đồ/tìm kiếm hay không, để câu này cần nói điều kiện"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab dạy đúng thói quen chỉ nhờ AI gom câu hỏi và để trống đáp án, với ba phản hồi cho thấy hệ quả của từng cách viết prompt.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, gần đời thường; nhưng thân bài mỏng (một paragraph, một heading) và ý chính lặp ở năm trường."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "giam-sat-nhan-vien-khi-nao-thanh-xam-pham-cau-hoi-can-hoi",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: bản soạn trong s65-d.ts đặt 'Sao anh không tin...' ở cuối (correct: 0), nhưng lessons-data sau balanceLessonQuizzes đã đổi chỗ, nên options[3] là đáp án đúng còn câu trách móc lên options[0]. Quiz bài học không xáo thêm khi hiển thị, nên 'Câu cuối' trỏ đúng vào đáp án người học vừa chọn. Tuy vậy, câu đầu lời giải khen rõ đáp án đúng, và hai câu giữa nêu nội dung từng phương án, nên người đọc kỹ vẫn đoán được 'câu cuối' là câu còn lại. Lời giải gây rối chứ không chấm sai ai, vì thế High là hơi nặng.",
+    "bang_chung": "lib/lessons-data/<slug>.json quiz[1]: options[0]='Sao anh không tin nhân viên của mình ạ?', options[3]='Anh đang gặp vấn đề cụ thể nào...', correct=3; lib/ai-work-lessons/s65-d.ts dòng 844-849: phương án trách móc ở cuối, correct: 0; grep shuffle/Math.random không thấy component quiz bài học nào xáo phương án"
+  }
+]

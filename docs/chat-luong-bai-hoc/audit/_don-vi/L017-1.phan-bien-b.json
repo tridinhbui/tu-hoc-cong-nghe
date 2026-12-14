@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "javascript-chay-o-dau",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đọc toàn bộ sections, keyTakeaways, summary, explanation, practicePrompt: không chỗ nào nhắc thẻ script, vị trí đặt, việc HTML đọc từ trên xuống hay việc script chặn dựng trang. Chỉ explanation của chính câu hỏi (hiện sau khi trả lời) mới nói, và nhắc 'các thuộc tính' không gọi tên defer/async. Kiến thức của đáp án đúng (đúng về mặt kỹ thuật) không có trong bài.",
+    "bang_chung": "Quét sections[0..11] + keyTakeaways[0..4] của lib/lessons-data/javascript-chay-o-dau.json: không có 'script', 'thẻ', 'từ trên xuống', 'cuối phần thân'."
+  },
+  {
+    "slug": "javascript-chay-o-dau",
+    "where": "quiz[0].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài không nói dịch vào lúc nào; chỉ keyTakeaways[2] nói 'dịch mã ngay trong lúc chạy'. Nhưng lời buộc thổi phồng: keyTakeaways được render trên trang (LessonPageClient.tsx, khối 'Key Takeaways'), và đáp án suy ra được từ định nghĩa Bộ máy trong conceptTable ('Phần dịch và chạy JavaScript. Mỗi trình duyệt có bộ máy riêng'): dịch do bộ máy trong trình duyệt nên loại được phương án biên dịch thủ công, dịch lúc tải lên máy chủ, và không dịch. Lỗi có thật là dạy mỏng, không phải hỏi kiến thức vắng mặt.",
+    "bang_chung": "sections[7].concepts[0].def = 'Phần dịch và chạy JavaScript. Mỗi trình duyệt có bộ máy riêng...'; components/LessonPageClient.tsx dòng 542-553 render lesson.keyTakeaways."
+  },
+  {
+    "slug": "javascript-chay-o-dau",
+    "where": "quiz[2].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi là 'vì sao nói chạy đơn luồng', tức hỏi định nghĩa. Phương án nhiễu 'không gọi được nhiều hàm cùng một lúc bên trong cùng một chương trình' về thực chất đúng với một luồng duy nhất: hai hàm không thể thực thi đồng thời, đúng như bài định nghĩa 'một đoạn mã chạy tại một thời điểm'. Đáp án khoá vẫn là phương án đầy đủ nhất (khớp nguyên văn thân bài, có hệ quả), nên người học vẫn chọn được, nhưng người hiểu bài bảo vệ được phương án nhiễu. Mức Medium chứ không High vì có một phương án tốt nhất rõ ràng.",
+    "bang_chung": "sections[9].text: 'chỉ một đoạn mã chạy tại một thời điểm'; nhiễu nói hai hàm không chạy cùng lúc, cùng một mệnh đề."
+  },
+  {
+    "slug": "bien-kieu-va-ep-kieu-ngam-dinh",
+    "where": "sections[8].items[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Danh sách 'năm giá trị bị coi là sai' bỏ false (cùng -0, 0n), còn câu kế tiếp 'Mọi thứ khác đều được coi là đúng' biến mệnh đề thành sai. Chính bài tập của bài liệt kê false là giá trị bị || thay. Đây là lỗi sự thật trong nội dung dạy. Hạ từ Critical xuống High: không làm khoá quiz sai (quiz[3] vẫn có một phương án tốt nhất), và một số người đọc hiểu 'bị coi là sai' là ngoài chính false; nhưng câu 'mọi thứ khác' thì không cứu được.",
+    "bang_chung": "node: [false,0,-0,0n,'',null,undefined,NaN].map(Boolean) -> toàn false. https://developer.mozilla.org/en-US/docs/Glossary/Falsy liệt kê null, undefined, false, NaN, 0, -0, 0n, \"\", document.all."
+  },
+  {
+    "slug": "bien-kieu-va-ep-kieu-ngam-dinh",
+    "where": "keyTakeaways[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Cùng lỗi: khẳng định đúng năm giá trị falsy, bỏ false. Đáp án khoá quiz[3] ('Số không, chuỗi rỗng, chưa định nghĩa, rỗng, và giá trị không phải số') là danh sách thiếu, tuy vẫn là phương án gần đúng nhất trong bốn (phương án 0 'chỉ false' còn sai hơn). Lỗi sự thật trong phần tóm tắt và trong đáp án, không đến mức Critical vì khoá không trỏ vào phương án sai.",
+    "bang_chung": "node Boolean(false) -> false; MDN Falsy: false là một trong các giá trị falsy."
+  },
+  {
+    "slug": "bien-kieu-va-ep-kieu-ngam-dinh",
+    "where": "quiz[0].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài không bao giờ gọi tên let hay var; câu hỏi chỉ nói 'từ khoá cho phép gán lại', và var cũng cho phép gán lại. Với var, phương án nhiễu đúng (const theo khối, var theo hàm). Đáp án khoá (const khoá tên, không khoá nội dung) cũng đúng với cả let và var, nên khi người học hiểu 'từ khoá kia' là var thì có hai phương án đúng. Với let thì phương án nhiễu sai. Câu hỏi mơ hồ có thật; Medium vì người học chỉ theo bài sẽ chọn đúng khoá.",
+    "bang_chung": "node: function f(){ {var w=1; let l=2;} return [typeof w, typeof l]} -> ['number','undefined']: var sống cả hàm, let/const theo khối."
+  },
+  {
+    "slug": "ham-trong-javascript",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thân bài (heading, paragraph, list, callout, comparison, code, exercise, flow, scenario, closing) không có dòng nào về tham số mặc định; chỉ keyTakeaways[4] có một câu. Nội dung đó đúng (MDN: tính lại lúc gọi), và keyTakeaways có render trên trang, nên không phải hoàn toàn vắng; nhưng một câu tóm tắt đưa ra khái niệm chưa dạy, không có ví dụ, nằm sau thẻ nhớ lại 60 giây, trong khi quiz ở thanh bên có thể làm trước. Hạ High xuống Medium.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters: 'The default argument is evaluated at call time.' node: function g(a=[]){a.push(1);return a.length}; g(),g() -> 1 1."
+  }
+]

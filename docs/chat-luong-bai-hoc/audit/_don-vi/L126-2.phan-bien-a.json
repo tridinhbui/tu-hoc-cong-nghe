@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "loc-ban-ghi-trung-do-nguoi-dien-hai-lan",
+    "where": "sections[8].nodes.good.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tiêu đề tình huống là '43 dòng cho 40 suất ăn', s1 nói 'ít nhất hai email lặp', flow sections[4] dạy 'Đếm lại... 43 - 3 = 40', whyItMatters và realWorldExample đều ra 40 người. Kết thúc good lại chốt 42 suất (43 - 1 cặp), tức vẫn dư 2 suất so với chính tiêu đề, cùng loại lỗi đặt dư mà bad_over chê. Ngay cả đọc 's1 ít nhất hai email lặp' theo nghĩa hẹp nhất thì 42 vẫn mâu thuẫn với con số 40 ở tiêu đề. Lỗi có thật nhưng nằm trong một khối tình huống, không phải câu quiz chấm điểm, và bài vẫn dạy đúng cách đếm ở flow, nên hạ xuống Medium.",
+    "bang_chung": "Tiêu đề scenario: '43 dòng cho 40 suất ăn'; good: 'Bạn chốt 42 suất (43 trừ một cặp trùng)'; flow step 5: 'Ví dụ 43 - 3 = 40'. 42 - 40 = 2 suất dư."
+  },
+  {
+    "slug": "mini-du-an-bang-diem-danh-tu-bieu-mau",
+    "where": "sections[4].steps[0].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bước 1 đặt cả Họ tên và Buổi học là bắt buộc. Câu hỏi bắt buộc thì biểu mẫu không cho gửi khi bỏ trống, nên dòng giả 'thiếu buổi' ở bước 4 (sections[4].steps[3]), nhánh bad_live ('ba người điền thiếu buổi học') và kết thúc good ('ba người thiếu buổi học được nhắc') đều không thể xảy ra qua biểu mẫu. Quiz câu 3 và openingQuestion cũng dựa trên dòng gửi có ô buổi học trống. Bài không nói gì về cách nhập tay dòng thử vào bảng để vòng qua. Đây là mâu thuẫn nội tại trong chính dự án mini. Nó làm người học bị kẹt ở bước thử, hoặc làm cột Trạng thái thành thừa, nhưng không dạy một kỹ năng sai gây hại, nên tôi đề Medium thay vì High.",
+    "bang_chung": "steps[0]: 'Đặt cả hai là bắt buộc để không có dòng trống'; steps[3]: 'một dòng thiếu buổi'; bad_live: 'ba người điền thiếu buổi học'."
+  },
+  {
+    "slug": "cong-thuc-tinh-tong-theo-dieu-kien-cho-thu-chi",
+    "where": "sections[8].nodes.bad_trust.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bố cục bảng do bài đặt ra là A Ngày, B Hạng mục, C Số tiền. Nếu vùng điều kiện lệch sang A hoặc C thì 'Ăn uống' được so với ngày hoặc số, không dòng nào khớp, nên SUMIF ra 0 chứ không ra tổng lớn hơn có lẫn Nhà ở. Chỉ lệch DÒNG (vùng điều kiện và vùng cộng lệch nhau một hàng) mới kéo được số tiền của dòng khác, như Nhà ở, vào tổng. Chính aiLab sections[5].responses[2] nói dạng lệch cột cho 'Kết quả bằng 0 hoặc vô nghĩa', nên bài tự mâu thuẫn. Nút s2 lặp lại chẩn đoán sai đó. Thêm nữa, với số liệu chart (Ăn uống 4,2, Nhà ở 5) thì 6,8 cũng không bằng 4,2 + 5 = 9,2. Thông điệp chính (cộng tay để kiểm) vẫn đúng, nên tôi đề Medium.",
+    "bang_chung": "Mô hình SUMIF trong verify-run/L126-2-a/sumif.py: đúng B,C -> 4200000; criteria lệch cột A -> 0; lệch cột C -> 0; lệch dòng (B3:.. với C2:..) -> 7200000 (có lẫn Nhà ở)."
+  }
+]

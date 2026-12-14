@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "thu-lua-dao-qua-email-nhan-ra-tu-ba-dau-hieu",
+    "where": "sections[3].segments[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn ngay trong bài: openingQuestion dựng thư lừa đảo mẫu có đúng vế 'tôi đang họp không nghe máy được', còn callout sections[4] và flow sections[5] dạy cách phòng chính là gọi số đã lưu. Câu 'anh đang họp, chưa xem điện thoại được' chặn trước đúng bước xác minh đó, nên người học hiểu bài sẽ đánh dấu nó, nhưng segment này không có 'error' nên UI gắn nhãn spotFalse (đánh dấu nhầm), tức dạy ngược rằng câu ấy vô hại. Hạ từ High xuống Medium: cổng cho phép falseFlags <= 1, nên đánh dấu riêng câu này vẫn qua bài, thiệt hại chính là phản hồi sai chứ không phải bị chặn. Không tra được nguồn ngoài vì hết lượt WebSearch; lời xác nhận chỉ dựa vào mâu thuẫn trong bài và mã.",
+    "bang_chung": "openingQuestion: \"...giữ kín, tôi đang họp không nghe máy được.\" | sections[3].segments[0] không có trường error | components/lesson-blocks/AiLabBlock.tsx:192-193: falseFlags = flags không có error; ok = caught === errorIdx.length && falseFlags <= 1; dòng 238 gắn c.spotFalse"
+  },
+  {
+    "slug": "thu-lua-dao-qua-email-nhan-ra-tu-ba-dau-hieu",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là các sections của bài không nói gì về tình huống đã nhập mật khẩu vào trang giả: flow chỉ có 'Báo IT và xoá thư' khi thư là giả, chưa ai bấm. Ý 'lỡ nhập mật khẩu thì đổi ngay và báo IT' chỉ có ở keyTakeaways[4], mà phần này bị khoá sau FreeRecallCard. 'Đổi mật khẩu sớm' có xuất hiện ở bài 13 nhưng chỉ trong practicePrompt.explanation; 'đăng xuất phiên lạ' không bài nào dạy. Hạ từ High xuống Low: cả ba phương án nhiễu (đợi vài ngày, đóng trình duyệt, xoá thư) đều loại được bằng hiểu biết thông thường, nên câu vẫn làm được và không phương án nhiễu nào đúng. Lỗi là quiz hỏi một quy trình mà thân bài không dạy, không phải bị khoá sai.",
+    "bang_chung": "sections[5].steps[3]: \"Báo IT và xoá thư\" / \"Nếu là giả, báo để IT cảnh báo người khác\" | keyTakeaways[4]: \"Lỡ nhập mật khẩu thì đổi ngay và báo IT.\" | xac-thuc-hai-lop...json practicePrompt.explanation: \"đổi mật khẩu sớm để chặn các lần thử sau\" | grep cả bài 14 không ra 'phiên' hay 'đăng xuất' trong sections"
+  },
+  {
+    "slug": "du-an-nho-don-dep-tai-khoan-va-bat-hai-lop-cho-ba-tai-khoan",
+    "where": "quiz[4].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections của bài 15 không nhắc tới việc chia sẻ mật khẩu, tài khoản chung hay cấp quyền riêng; ý này chỉ có ở keyTakeaways[4]. Ở bài 12, ý 'không chia sẻ' cũng chỉ nằm trong quiz[4].explanation và keyTakeaways, không có trong sections, nên lời buộc còn nói quá khi bảo bài 12 'dạy' điều này. Hạ xuống Low: người học vẫn chọn đúng được bằng cách loại trừ, vì ba phương án nhiễu đều là đưa mật khẩu hoặc làm nó yếu đi, còn phương án đúng là cách duy nhất không đưa mật khẩu ra. Không phương án nhiễu nào đúng.",
+    "bang_chung": "keyTakeaways[4]: \"Không chia sẻ mật khẩu: xin quyền riêng thay vì đưa chìa.\" | không sections nào của bài 15 có 'chia sẻ'/'quyền' | mat-khau-manh...json: 'Chia sẻ mật khẩu làm mất khả năng biết ai đã làm gì' chỉ có ở quiz[4].explanation"
+  }
+]

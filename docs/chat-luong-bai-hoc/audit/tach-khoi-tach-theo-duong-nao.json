@@ -1,0 +1,149 @@
+{
+  "slug": "tach-khoi-tach-theo-duong-nao",
+  "id": 1107,
+  "unit": "L045-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Chỉ vấn đề nhiều đội cản nhau là không có cách nào rẻ hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối mà không nêu giới hạn: có những lý do tách đứng được kể cả với một đội (cô lập tài nguyên CPU/GPU/bộ nhớ, thu hẹp phạm vi kiểm định PCI DSS, phần bắt buộc chạy trên runtime khác). Bài khi-nao-tach-dich-vu dạy đúng ba ngoại lệ này, nên hai bài nói ngược nhau; người học theo bài này sẽ bác bỏ một lần tách đúng.",
+      "nguon": null,
+      "de_xuat": "Giữ luận điểm chính (lý do phổ biến nhất là tổ chức) nhưng thêm một câu nêu các ngoại lệ mà tiến trình chung là vấn đề, khớp với bài khi-nao-tach-dich-vu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lợi ích kia có thật nhưng chúng đạt được rẻ hơn nhiều bằng cách khác",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Tách khối giải quyết vấn đề gì?' không giới hạn ('chủ yếu', 'phổ biến nhất'), và lời giải tự nhận ba lợi ích kia có thật. Phương án 'Vấn đề công nghệ: cho phép mỗi phần dùng công nghệ phù hợp nhất với nó' đúng trong trường hợp runtime khác; lời giải không bác nó (chỉ nói hiệu năng và chất lượng mã). Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Lý do nào thường là lý do duy nhất không có cách rẻ hơn?' hoặc viết lại nhiễu 'công nghệ' thành một sai lầm thật (vd. tách để đội được thử ngôn ngữ mới).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lý do kia đều là hệ quả của cùng điều này.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận ba phương án nhiễu là hệ quả đúng của cùng nguyên nhân, trong khi câu hỏi 'Vì sao...' không giới hạn. 'Vì đội nhỏ không có đủ người để duy trì nhiều dịch vụ chạy song song' là lý do người hiểu bài bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Viết lại ba nhiễu thành những lý do sai thật (vd. 'vì dịch vụ nhỏ chạy chậm hơn khối liền mạch'), hoặc hỏi 'lý do gốc' và bỏ câu tự nhận trong lời giải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì nếu đường cắt sai thì phát hiện trong một tuần và sửa bằng cách di chuyển tệp",
+      "loai": "su-pham",
+      "vi_sao": "Ý 'tách module bên trong khối liền mạch trước' chỉ xuất hiện ở closing và realWorldExample, không có trong thân bài; quiz hỏi trực tiếp về nó.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào thân bài như một heading + paragraph (khối liền mạch có module, cùng đường cắt chưa qua mạng), đặt sau phần dấu hiệu đường cắt sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Đường theo cơ cấu tổ chức: mỗi đội trong công ty sở hữu một dịch vụ riêng",
+      "loai": "dap-an",
+      "vi_sao": "Chính bài nói tách khối giải vấn đề tổ chức (nhiều đội cản nhau), và căn ranh giới dịch vụ theo đội là cách làm được thừa nhận (định luật Conway, 'inverse Conway maneuver'); lời giải câu mở đầu chỉ bác phương án lớp kỹ thuật, không bác phương án này. Người hiểu bài có thể bảo vệ nó.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành một sai lầm rõ hơn (vd. theo sơ đồ phòng ban hiện tại dù các phòng dùng chung dữ liệu) và thêm một câu trong explanation nói vì sao nó sai.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì các lớp phụ thuộc tuyến tính vào nhau nên chỉ cần một lớp hỏng là cả chuỗi phía sau hỏng theo",
+      "loai": "quiz",
+      "vi_sao": "Với tách theo lớp qua mạng, mọi yêu cầu đi qua cả ba dịch vụ nên độ sẵn sàng nhân với nhau - đây là một nhược điểm thật, không phải sai lầm. Lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong explanation nói vì sao đây không phải lý do chính, hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Khối liền mạch làm tốt trước",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải một ví dụ thật mà là lời khuyên chung, và chép lại gần nguyên ý của closing. Bài không có trường hợp thật nào trong phần mềm thật (T3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một trường hợp có thật, được ghi nhận công khai, về tách theo năng lực nghiệp vụ hoặc quay về khối liền mạch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Cách an toàn nhất là tách module rõ ràng bên trong một khối liền mạch trước",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ 'khối liền mạch', 'tách khối', 'năng lực nghiệp vụ' không lần nào đi kèm từ gốc (monolith, microservices, business capability); người học không tra cứu thêm được.",
+      "nguon": null,
+      "de_xuat": "Ghi từ gốc tiếng Anh ở lần xuất hiện đầu, vd. 'khối liền mạch (monolith)', 'tách theo năng lực nghiệp vụ (business capability)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[1]",
+      "quote": "Tách qua mạng rồi mới phát hiện thì sửa tính bằng quý.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở realWorldExample, quiz[2].explanation và closing; 'nghe hợp lý trên sơ đồ, tệ nhất trong thực tế' lặp ở comparison, quiz[0], summary; 'độ trễ, xử lý lỗi và một khả năng hỏng mới' lặp ở explanation, paragraph và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu ở vị trí sau sao cho thêm góc nhìn mới thay vì nhắc nguyên văn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Đường cắt",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; cơ chế vì sao dữ liệu dùng chung buộc hai bên phối hợp (đổi lược đồ cần hai lần phát hành) chỉ lộ ra trong scenario, thân bài chỉ nêu 'hai phần này thực ra là một'.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề ('Đường cắt tốt là đường ít lượt gọi qua nó nhất') và thêm một paragraph giải thích cơ chế ghép nối qua dữ liệu chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.nghiepvu.choices[1].label",
+      "quote": "Chuyển bảng tồn kho về một bên, bên kia hỏi qua giao diện",
+      "loai": "bien-tap",
+      "vi_sao": "'giao diện' thường được hiểu là giao diện người dùng; ở đây ý là API.",
+      "nguon": null,
+      "de_xuat": "Viết 'hỏi qua API'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "khi-nao-tach-dich-vu",
+      "noi_dung": "Bài đó nói cô lập tài nguyên và sự cố có giá trị cả khi chỉ có một đội, và nêu ba ngoại lệ (tài nguyên, PCI DSS, runtime khác); bài này nói chỉ vấn đề nhiều đội cản nhau là không có cách nào rẻ hơn."
+    }
+  ],
+  "diem_manh": "Đặt đúng câu hỏi 'tách ở đâu' và cho một scenario hai bước dẫn tới dấu hiệu dữ liệu dùng chung, cùng phép so sánh bếp nhà hàng dễ nhớ.",
+  "giong_van": "Câu ngắn, rõ, nhưng nhiều khẳng định tuyệt đối, chữ in hoa để nhấn và cùng một câu lặp lại ở bốn trường."
+}

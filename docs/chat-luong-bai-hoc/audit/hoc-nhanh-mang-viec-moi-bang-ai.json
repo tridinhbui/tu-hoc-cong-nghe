@@ -1,0 +1,128 @@
+{
+  "slug": "hoc-nhanh-mang-viec-moi-bang-ai",
+  "id": 1819,
+  "unit": "L076-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].parts[1].options[1].text",
+      "quote": "Chỉ ra chỗ tôi nói sai hoặc thiếu; chưa đưa đáp án hoàn chỉnh, để tôi tự sửa.",
+      "loai": "su-pham",
+      "vi_sao": "Cả phương pháp dựa vào AI làm người chấm phần nói lại, nhưng bài không nói giới hạn của chính bước đó: AI có thể bỏ sót chỗ sai, bắt nhầm một ý đúng, hoặc tự chêm chi tiết sai khi 'chỉ lỗi'. Bài chỉ nhắc tính dễ dãi (trả lời 'có') và số 'chuẩn ngành'; người học dễ coi lời bắt lỗi của AI là thước đo đúng về khái niệm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph hoặc callout: lời chỉ lỗi của AI cũng là giả thuyết; khái niệm then chốt thì đối chiếu với tài liệu công ty hoặc đồng nghiệp, không chỉ quy trình riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Sự khác biệt là đọc thì thụ động, còn làm việc cần bạn tự nhớ ra và áp dụng.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi (ảo giác trôi chảy khi đọc, vì sao tự nhớ ra/tự diễn đạt làm lộ chỗ hổng và giúp nhớ lâu) chỉ được nêu một câu, không giải thích từng bước; không nói khi nào cách này kém hiệu quả (khái niệm hoàn toàn mới chưa đủ nền để nói lại). Đây là mức T2 = 2.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph thứ hai giải thích: đọc lại làm câu chữ quen nên não đánh giá nhầm là đã hiểu; tự nói lại buộc phải lấy ý ra khỏi trí nhớ, chỗ không lấy ra được chính là chỗ hổng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vấn đề: hiểu trong lúc đọc, quên khi làm",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có đúng một heading; flow, aiLab, comparison, callout, scenario, list đứng nối nhau không có heading dẫn mạch, nên đọc riêng heading không ra được dàn ý lập luận (chuẩn mục 2, luật 2). Bài cũng không nối nội dung với bài trước/sau trong chặng.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước flow, trước comparison/callout ('AI không biết cách công ty bạn làm') và trước scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[3]",
+      "quote": "Bước 4 - Tự giải 3 tình huống nhỏ, sau đó hỏi đồng nghiệp cách công ty làm thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại flow 'Năm bước học một mảng mới' nhưng còn bốn bước (gộp bước 4 và 5), nên cùng một quy trình được đánh số hai cách trong một bài. Khối list đứng ngay trước closing (hai khối liệt kê liền nhau không có đoạn nối, chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph thêm góc nhìn mới (ví dụ: bước nào hay bị bỏ qua nhất); nếu giữ thì đánh số khớp năm bước của flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì AI chỉ giải thích đúng cho công ty lớn",
+      "loai": "quiz",
+      "vi_sao": "Vài phương án nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3), loại được ngay: 'Vì hỏi đồng nghiệp chỉ là phép lịch sự khi mới vào', 'Vì AI chỉ giải thích đúng cho công ty lớn', 'kiến thức đọc trên máy tính kém bền hơn sách giấy', và các nhiễu tuyệt đối 'luôn giải thích sai', 'không bao giờ nói đúng số liệu'. Cả năm câu quiz đều là 'cách nào tốt nhất' với đáp án đoán được từ thông điệp duy nhất của bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có thật, ví dụ 'Vì AI không có dữ liệu sau ngày huấn luyện' (đúng một phần nhưng không phải lý do chính) hoặc một tình huống chẩn đoán: cho đoạn AI chỉ lỗi và hỏi chỗ nào cần kiểm với đồng nghiệp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì cảm giác quen mắt dễ nhầm với hiểu, chỉ tự nói lại mới lộ chỗ hổng",
+      "loai": "quiz",
+      "vi_sao": "Đo độ dài: ở cả 5/5 câu quiz, đáp án đúng là phương án dài nhất duy nhất (69/68, 75/71, 62/56, 73/71, 70/64 ký tự). Chênh lệch nhỏ nên khó thấy bằng mắt, nhưng mẹo 'chọn dài nhất' vẫn cho 100% trong bài này.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu ở vài câu bằng chính sai lầm của nó (không cắt đáp án đúng), để đáp án đúng chỉ dài nhất khoảng một phần tư số câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Tự tóm lại bằng lời mình cho AI và nhờ nó chỉ chỗ sai hoặc thiếu",
+      "loai": "su-pham",
+      "vi_sao": "Câu luyện tập lặp gần y hệt câu mở đầu (cùng đáp án 'tự nói lại cho AI, nhờ chỉ chỗ sai', cùng ba nhiễu đọc lại / hỏi thêm nhiều thuật ngữ / lưu ghi chú), chỉ đổi 'đối soát công nợ' thành 'onboarding'. Ý 'AI biết khái niệm chung, không biết quy trình công ty' cũng lặp ở callout, quiz[2].explanation, keyTakeaways, feynman.oneLiner và closing.",
+      "nguon": null,
+      "de_xuat": "Đổi practicePrompt sang một bước khác của quy trình (ví dụ chọn tình huống tự làm có số liệu tốt) và viết lại closing để thêm góc nhìn thay vì nhắc lại oneLiner.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "giấy hay máy không khác nhau ở điểm này",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá chắc: các tổng hợp nghiên cứu về đọc trên giấy và màn hình ghi nhận một chênh lệch nhỏ nghiêng về giấy ở khả năng hiểu văn bản. Câu 'ở điểm này' có rào, và nhiễu vẫn sai với câu hỏi, nhưng lời giải không nên phủ định một hiệu ứng có thật.",
+      "nguon": null,
+      "de_xuat": "Viết: 'giấy hay màn hình không phải nguyên nhân chính: đọc ở đâu cũng vẫn là đọc thụ động'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì quy trình cụ thể của công ty bạn mà AI chưa từng thấy",
+      "loai": "bien-tap",
+      "vi_sao": "Câu thiếu vị ngữ: 'Vì quy trình cụ thể của công ty bạn mà AI chưa từng thấy' không thành mệnh đề (thiếu 'có' / 'là thứ').",
+      "nguon": null,
+      "de_xuat": "'Vì công ty bạn có quy trình riêng mà AI chưa từng thấy'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Sau 30 phút bạn làm được việc nhỏ",
+      "loai": "bien-tap",
+      "vi_sao": "Con số 30 phút không có căn cứ và không đi kèm chữ 'minh hoạ'; realWorldExample cũng đặt bối cảnh ở 'phòng kế toán' trong khi câu mở đầu và scenario ở 'phòng mua hàng', và lặp chữ 'Tình huống minh hoạ' ở cả company lẫn đầu description.",
+      "nguon": null,
+      "de_xuat": "Bỏ mốc 30 phút hoặc ghi rõ là ước lượng; thống nhất một phòng ban cho cả mạch ví dụ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "giấy hay máy không khác nhau ở điểm này — nghiên cứu tổng hợp về đọc trên giấy và màn hình có ghi nhận chênh lệch khả năng hiểu không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình năm bước cụ thể, có prompt mẫu dùng được ngay, và aiLab/scenario minh hoạ đúng hai bẫy thật: AI dễ dãi và AI bịa ngưỡng 'chuẩn ngành'.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ sư phụ - học việc dễ hiểu, nhưng bài chỉ có một heading và cùng một ý về 'quy trình riêng của công ty' lặp ở năm sáu chỗ."
+}

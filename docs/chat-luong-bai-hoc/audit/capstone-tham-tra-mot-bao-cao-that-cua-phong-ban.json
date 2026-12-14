@@ -1,0 +1,120 @@
+{
+  "slug": "capstone-tham-tra-mot-bao-cao-that-cua-phong-ban",
+  "id": 2679,
+  "unit": "L149-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Quy trình ba lượt đọc",
+      "loai": "bien-tap",
+      "vi_sao": "Heading nói ba lượt, nhưng đoạn ngay sau mô tả lượt một, hai, ba rồi đoạn kế tiếp thêm \"Lượt bốn dành cho biểu đồ\" và \"Cả bốn lượt xong\"; khối flow lại gộp thành bốn bước khác cách chia. Người học không biết quy trình có mấy bước.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số (bốn lượt) ở heading, hai đoạn văn và flow; heading nên là một mệnh đề, vd. \"Bốn lượt đọc, từ con số tới câu nhân quả\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Rà theo thứ tự: số gốc, kỳ so sánh, mẫu, nhóm bị loại, nhân quả.",
+      "loai": "su-pham",
+      "vi_sao": "whyItMatters và summary.keyIdea nói \"năm câu hỏi\" (bài 19 của chặng định nghĩa là số gốc, kỳ so sánh, nhóm bị loại, ai đo, đo thế nào), nhưng bài này liệt kê các bộ khác nhau ở từng chỗ: lead có \"biểu đồ cắt cụt\", sections[3] có \"ai đo\", keyTakeaways có \"mẫu\" và \"nhân quả\", summary.formula có bốn mục. Bộ kiểm của capstone không nhất quán với chính nó và với bài 19.",
+      "nguon": null,
+      "de_xuat": "Chốt một bộ kiểm duy nhất (năm câu của bài 19 cộng nhân quả và trục biểu đồ), nói rõ đó là gì ở thân bài, rồi dùng đúng bộ đó trong keyTakeaways, summary và quiz[0].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Lượt hai, với mỗi số khoanh, hỏi bốn điều: số gốc, kỳ so sánh, nhóm bị loại, ai đo.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nêu các bước, không giải thích vì sao thứ tự này (số gốc và kỳ so sánh sai thì phần sau sai theo - lý do chỉ xuất hiện ở quiz[0].explanation), không nói cách xếp ưu tiên khi có nhiều chỗ nghi ngờ, không có sai lầm thường gặp trong thân bài. Cơ chế chỉ được nêu, đúng mô tả mức 2 của T2.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối giải thích vì sao đi từ nền lên và cách chọn chỗ đáng hỏi nhất, cùng một callout \"Sai lầm thường gặp\" (vd. chỉ soát số xấu, bỏ qua số đẹp).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "Bạn đã có ba chỗ nghi ngờ: 92% thiếu số gốc, cột cắt cụt, câu \"nhờ dự án X\".",
+      "loai": "su-pham",
+      "vi_sao": "Capstone mang tên thẩm tra một báo cáo, nhưng không khối nào cho người học một báo cáo mẫu để tự tìm chỗ nghi ngờ: aiLab đưa sẵn ba chỗ, scenario cũng bắt đầu khi ghi chú đã xong. Kỹ năng cốt lõi (phát hiện) không được thực hành trong bài, chỉ kỹ năng viết ghi chú.",
+      "nguon": null,
+      "de_xuat": "Thay một đoạn văn hoặc mở rộng comparison thành một trích đoạn báo cáo ngắn có số liệu để người học tự khoanh; không chèn khối mới trước aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options",
+      "quote": "Mười trang như một báo cáo phản biện đầy đủ theo chuẩn học thuật",
+      "loai": "quiz",
+      "vi_sao": "Câu về độ dài ghi chú có hai nhiễu cực đoan (\"Nửa dòng\", \"Mười trang\") bị loại ngay khi đọc; cả năm câu quiz đều hỏi phép ứng xử khi viết ghi chú và đáp án luôn là phương án \"cụ thể, xây dựng\", chọn được bằng thường thức mà không cần áp một phép kiểm số nào. Không câu nào bắt người học đọc một con số hay biểu đồ và chẩn đoán.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[1] bằng một câu áp dụng: đưa một dòng báo cáo có số (vd. phần trăm và trục cột) và hỏi chỗ nào nên hỏi đầu tiên; nhiễu là các phép kiểm khác áp sai chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Số gốc → kỳ so sánh → mẫu và nhóm bị loại → nhân quả → ghi chú một trang.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một chuỗi bước xuất hiện ở diagram, sections[5] flow, summary.formula, keyTakeaways[0], quiz[0] đáp án và closing[0]; whyItMatters và summary.keyIdea cũng gần cùng một câu. Sáu trường lặp lại nhau thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ chuỗi bước ở flow; viết lại closing và summary.keyIdea để thêm góc nhìn (vd. ghi chú tốt làm người viết mời bạn đọc lần sau).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Lượt bốn dành cho biểu đồ: nhãn thấp nhất của trục là bao nhiêu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Không nhắc rằng quy tắc \"vẽ lại từ 0\" chỉ áp cho biểu đồ cột; bài 18 của chặng nói rõ biểu đồ đường có thể cắt trục. Người học áp lượt bốn có thể đòi vẽ lại cả biểu đồ đường từ 0.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu: \"với biểu đồ cột; biểu đồ đường thì xin ghi chú điểm bắt đầu của trục\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "(Tình huống minh hoạ.)",
+      "loai": "bien-tap",
+      "vi_sao": "Trường company đã là \"Tình huống minh hoạ\", câu cuối lặp lại đúng nhãn đó.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu ngoặc cuối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nam-cau-hoi-khi-nhan-bao-cao-tu-nguoi-khac",
+      "noi_dung": "Bài 19 định nghĩa năm câu hỏi là số gốc, kỳ so sánh, nhóm bị loại, ai đo, đo thế nào; capstone gọi là \"năm câu hỏi\" nhưng keyTakeaways[0] liệt kê số gốc, kỳ so sánh, mẫu, nhóm bị loại, nhân quả."
+    },
+    {
+      "slug": "bieu-do-cat-cut-truc-so-khong-bat-dau-tu-0",
+      "noi_dung": "Bài 18 nói biểu đồ đường được phép cắt trục; capstone kiểm \"nhãn thấp nhất của trục\" mà không phân biệt cột và đường."
+    }
+  ],
+  "diem_manh": "Ví dụ đối chiếu ghi chú khó dùng / dùng được rất cụ thể, và aiLab cùng scenario dạy đúng phần khó thật là cách gửi ghi chú mà không thành bắt lỗi.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng đồng nghiệp; nhưng cả bài chỉ có một heading dạng nhãn và heading đó mâu thuẫn số lượt với đoạn văn bên dưới."
+}

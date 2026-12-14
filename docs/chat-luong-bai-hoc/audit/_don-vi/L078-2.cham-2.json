@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "du-an-tu-dong-hoa-bao-cao-thang",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+    "total": 72.5,
+    "critical": false,
+    "ly_do_chinh": "Đúng và thực tế (exercise: starter trượt, solution khớp expectedOutput; phép tính 20% đúng), lý do chia việc công thức/AI/người duyệt được giải thích; nhưng 'Từng bước'/'Xong là khi…' là heading nhãn, list 7 bước và flow lặp nhau, ý 'máy tính - AI viết - người duyệt' lặp ở mọi trường, scenario 'Đêm cuối tháng' lệch lịch 'ngày làm việc thứ 2', 'Copilot qua node AI của n8n' cần tra nguồn. Quiz toàn áp dụng nhưng không có câu đọc mã dù bài có exercise Python, vài nhiễu yếu ('tự tìm số liệu trên mạng', 'Mọi bước đều dùng AI')."
+  }
+]

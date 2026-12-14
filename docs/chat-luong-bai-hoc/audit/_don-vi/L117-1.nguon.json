@@ -1,0 +1,32 @@
+{
+  "unit": "L117-1",
+  "claims": [
+    {
+      "slug": "giong-doc-tao-bang-ai-cho-ban-tin-noi-bo",
+      "where": "quiz[3].explanation",
+      "quote": "Không có quy định chung nào bắt mọi bản tin phải ghi như vậy, công cụ không tự khoá",
+      "claim": "Không có quy định chung nào bắt mọi bản tin âm thanh do AI tạo phải ghi chú/gắn nhãn là giọng AI.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://artificialintelligenceact.eu/article/50/",
+          "trich": "image, audio or video content constituting a deep fake"
+        }
+      ],
+      "de_xuat": "Làm mềm câu: 'Tuỳ nơi áp dụng, luật AI có thể bắt gắn nhãn; giọng mô phỏng người thật thì phải công khai (EU AI Act điều 50 từ 2/8/2026). Không chắc thì hỏi pháp chế.' Tránh khẳng định tuyệt đối 'không có quy định chung nào'.",
+      "ghi_chu": "Đã xác minh phần EU (qua trang tái bản điều 50, không phải EUR-Lex): khoản 4 bắt bên triển khai công khai khi âm thanh là deep fake (giống người thật đến mức tưởng là thật), áp dụng từ 2/8/2026; khoản 2 bắt nhà cung cấp gắn dấu máy đọc được, không bắt người dùng ghi chú trong bản tin. Nên với giọng AI chung chung, câu này gần đúng ở EU; với giọng mô phỏng người thật thì sai. Phần Việt Nam (Luật Trí tuệ nhân tạo 2025, Luật Công nghiệp công nghệ số 2025 có điều về gắn nhãn sản phẩm do AI tạo) CHƯA tra được: hết quota tìm kiếm của lượt chạy, thuvienphapluat trả 403. Cần một lượt sau kiểm phạm vi 'cung cấp cho công chúng' và nội dung dùng nội bộ."
+    },
+    {
+      "slug": "giong-doc-tao-bang-ai-cho-ban-tin-noi-bo",
+      "where": "quiz[1].options[1]",
+      "quote": "Người đó đồng ý rõ ràng, bằng văn bản, trước khi bạn làm",
+      "claim": "Muốn mô phỏng giọng một nhân viên thì cần người đó đồng ý rõ ràng, bằng văn bản, trước khi làm.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu muốn khớp luật hơn: 'đồng ý rõ ràng, lưu lại được (văn bản hoặc bản điện tử), trước khi làm'. Là đáp án đúng của quiz nên chỉ đổi khi đã xác minh, và giữ độ dài trong khoảng ±20% các phương án khác.",
+      "ghi_chu": "Không mở được nguồn chính thống: hết quota WebSearch của lượt chạy, trang Luật Bảo vệ dữ liệu cá nhân 2025 (số 91/2025/QH15) trên thuvienphapluat trả 403. Theo hiểu biết chưa kiểm lại: luật này (hiệu lực 1/1/2026) yêu cầu sự đồng ý rõ ràng, tự nguyện và thể hiện ở dạng in/sao chép được bằng văn bản, kể cả dạng điện tử hoặc kiểm chứng được; dữ liệu sinh trắc học thuộc nhóm nhạy cảm. Nếu đúng, 'bằng văn bản' là chặt hơn hoặc bằng luật, nên hướng dẫn trong bài an toàn với người học. Cần xác minh ở lượt sau trên vbpl.vn hoặc chinhphu.vn."
+    }
+  ]
+}

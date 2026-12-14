@@ -1,0 +1,105 @@
+{
+  "slug": "viet-mot-trang-de-xuat-cong-cu-ma-sep-doc-duoc-trong-ba-phut",
+  "id": 2417,
+  "unit": "L123-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Ba: chi phí dự kiến, gồm cả thời gian kiểm",
+      "loai": "ky-thuat",
+      "vi_sao": "Phần Hai đã yêu cầu 'số phút tiết kiệm ròng' - theo chi-phi-that-cua-mot-cong-cu-ai, số ròng đã trừ phút kiểm lại. Ghi thêm thời gian kiểm vào chi phí ở phần Ba khiến người viết dễ trừ khoản này hai lần, làm đề xuất trông kém hơn thực tế; sections[1].rows[2] ('Phí công cụ, thời gian kiểm') lặp lại sự mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Nói rõ một chỗ duy nhất: 'Hai: tiết kiệm ròng (đã trừ phút kiểm lại)' và 'Ba: chi phí tiền của công cụ và công dựng ban đầu'; hoặc định nghĩa 'thời gian kiểm' ở phần Ba là việc khác (IT, pháp chế duyệt).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì công cụ nào cũng cần đúng ba loại dữ liệu cố định",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý không ai tin; cùng câu có 'Để phần dữ liệu tính vào số trang tối thiểu của đề xuất theo mẫu công ty' cũng là rơm. Câu hỏi về rủi ro dữ liệu - phần quan trọng nhất của đề xuất - còn lại hai phương án thật (AGENTS.md luật 3-4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Vì công cụ có chứng nhận bảo mật thì không cần nói dữ liệu' hoặc 'Để IT tính dung lượng lưu trữ cần mua thêm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khung một trang",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading, dạng nhãn. Thân bài nêu năm phần nhưng không giải thích vì sao sếp đọc theo thứ tự đó hay vì sao mỗi phần tồn tại (vì sao rủi ro dữ liệu là phần sếp không thể bỏ qua, vì sao đề nghị phải nhỏ hơn số đo). Không có callout sai lầm thường gặp trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề như 'Sếp đọc để quyết, không để bị thuyết phục' và 'Đề nghị không được rộng hơn số đo', mỗi heading kèm paragraph nói cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Mọi tính từ như 'nhanh', 'tiện', 'chính xác' được thay bằng một con số.",
+      "loai": "bien-tap",
+      "vi_sao": "list đứng liền comparison sections[6] không có đoạn nối (chuẩn mục 2, luật 1); list cùng keyTakeaways và closing[0] ('mỗi tính từ thay bằng một con số') nói lại cùng ý ba lần.",
+      "nguon": null,
+      "de_xuat": "Chèn paragraph nối hoặc gộp list vào comparison; viết lại closing để thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Năm phần, mỗi phần một đến ba câu.",
+      "loai": "su-pham",
+      "vi_sao": "Khung bắt buộc có chi phí, nhưng aiLab sections[7] lấy chính tình huống 'chưa biết giá' mà thân bài không nói phải ghi gì khi chưa có báo giá (chỉ có quy tắc 'ghi chưa hỏi IT'). Người học biết bỏ con số bịa nhưng không biết thay bằng gì.",
+      "nguon": null,
+      "de_xuat": "Thêm vào list: 'Chưa có báo giá thì ghi chưa có báo giá và mức chi tối đa bạn xin duyệt'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "thử 40 hoá đơn",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample và quiz[1] dùng 40 hoá đơn, còn comparison, aiLab và practicePrompt dùng 30 hoá đơn cho cùng công cụ đọc hoá đơn, cùng 3 phút ròng.",
+      "nguon": null,
+      "de_xuat": "Dùng một con số cho cùng tình huống.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu đầu không có số nào để kiểm, còn ba câu sau",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Câu thay đổi hoàn toàn cách làm việc không có số nào để kiểm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chi-phi-that-cua-mot-cong-cu-ai",
+      "noi_dung": "Bài đó tính 'tiết kiệm ròng' đã trừ phút kiểm lại; bài này vừa đòi số ròng ở phần Hai vừa xếp thời gian kiểm vào chi phí ở phần Ba, dễ dẫn tới trừ hai lần."
+    }
+  ],
+  "diem_manh": "aiLab spotError bắt ba câu AI bịa (99,5%, 'IT đã duyệt', 400.000 đồng) là bài tập đúng kỹ năng nghề, và scenario dạy đề nghị phải nhỏ hơn số đo.",
+  "giong_van": "Câu ngắn, ví dụ đời thường, nhưng bài theo đúng khuôn chung của chặng với một heading nhãn nên đọc lead + heading + closing nghe như dàn ý."
+}

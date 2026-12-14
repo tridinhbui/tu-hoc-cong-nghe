@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-quy-trinh-theo-doi-cong-cu-ai-moi-mot-gio-moi-thang",
+    "where": "sections[4].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: bài tổng kết đặt quyết định 'dùng' ngay sau 25 phút thử của một người, trong khi Bài 16 cùng chặng (quyet-dinh-dung-bo-hay-cho-them-thoi-gian-bang-ba-dau-hieu) dạy quyết định dùng/bỏ/thêm thời gian đến sau hai tuần thí điểm, với dấu hiệu thói quen 'bao nhiêu người tự mở công cụ mà không cần ai nhắc', và Bài 15 dạy thí điểm hai tuần, hai người. Dấu hiệu thói quen không đo được trong 25 phút của một người. Bài tổng kết không nói thí điểm hai tuần chạy ở đâu so với lịch một giờ. realWorldExample ('hai công cụ được dùng chính thức'), comparison ('vài công cụ dùng chính thức') và nút good của scenario ('hai công cụ dùng chính thức') đều gán việc dùng chính thức cho chính lịch một giờ. Tôi hạ xuống Medium vì có hai yếu tố giảm nhẹ: bước này có sẵn lựa chọn 'thêm thời gian', và 'theo ngưỡng đã viết trước' trỏ về ba ngưỡng của Bài 16. Người làm đúng ba ngưỡng đó sẽ thiếu ngưỡng thói quen, nên rơi vào 'thêm hai tuần' chứ không phải 'dùng'. Vậy đây là chỗ mâu thuẫn và mập mờ trong bài, chưa phải hướng dẫn trực tiếp đưa công cụ vào dùng chính thức.",
+    "bang_chung": "Bài 16 sections list: 'Đạt cả ba dấu hiệu: dùng chính thức'; 'Đạt hai dấu hiệu: cho thêm hai tuần'. Paragraph Bài 16: 'Dấu hiệu thứ ba là thói quen: bao nhiêu người tự mở công cụ mà không cần ai nhắc'. Bài 15 flow: 'Chọn hai người', 'Thử hai tuần'. Bài tổng kết sections[4].steps[2].detail: 'Hai mươi lăm phút với một việc thật'; realWorldExample: 'hai công cụ được dùng chính thức'. Không có câu nào trong bài tổng kết nhắc tới thí điểm hai tuần ngoài danh sách 'ngưỡng thí điểm' ở lead."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "unit": "L101-1",
+  "claims": [
+    {
+      "slug": "nha-thuoc-viet-loi-dan-tu-thong-tin-tren-hop",
+      "where": "keyTakeaways[3]",
+      "quote": "Câu hỏi 'tôi nên dùng bao nhiêu' là của dược sĩ, không phải của AI hay của bạn.",
+      "claim": "Tư vấn liều cho khách tại nhà thuốc là việc của dược sĩ/người có chuyên môn dược, không phải của AI hay nhân viên không chuyên môn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://hethongphapluat.com/luat-duoc-2016/dieu-81", "trich": "Tư vấn, cung cấp thông tin về thuốc cho người mua, người sử dụng thuốc"},
+        {"url": "https://hethongphapluat.com/luat-duoc-2016/dieu-42", "trich": "Chỉ được bán thuốc kê đơn tại cơ sở bán lẻ thuốc khi có đơn thuốc."},
+        {"url": "https://thuvienphapluat.vn/phap-luat/tieu-chuan-gpp-la-gi-mot-nha-thuoc-nhu-the-nao-duoc-xem-la-nha-thuoc-dat-tieu-chuan-gpp-351817-14896.html", "trich": "Giám sát hoặc trực tiếp tham gia việc bán các thuốc kê đơn, tư vấn cho người mua."}
+      ],
+      "de_xuat": "Giữ nguyên. Nếu muốn chính xác hơn về pháp lý: 'là của dược sĩ hoặc người có chuyên môn dược được phân công, không phải của AI hay của bạn'.",
+      "ghi_chu": "Luật Dược 105/2016/QH13 khoản 2 Điều 81: người chịu trách nhiệm chuyên môn của nhà thuốc triển khai dược lâm sàng, gồm tư vấn thông tin thuốc cho người mua. GPP (Thông tư 02/2018/TT-BYT, sửa đổi gần nhất bởi Thông tư 11/2025/TT-BYT, hiệu lực 01/7/2025; chưa thấy thông tư thay thế toàn bộ) giao người quản lý chuyên môn giám sát/trực tiếp bán thuốc kê đơn và tư vấn. Sắc thái: ở quầy thuốc, người có văn bằng dược từ trung cấp trở lên cũng được cung cấp thông tin cho người mua thuốc kê đơn (Phụ lục I-1b GPP, theo trích trong kết quả tìm kiếm), nên 'dược sĩ' là cách nói gọn. Với đối tượng bài (nhân viên không chuyên môn dùng AI) thì khẳng định đúng. Không mở được toàn văn Phụ lục GPP (thuvienphapluat 403); trích GPP lấy từ đoạn trong kết quả tìm kiếm."
+    },
+    {
+      "slug": "nha-thuoc-chuyen-cau-hoi-suc-khoe-cho-duoc-si",
+      "where": "whyItMatters",
+      "quote": "Nếu bạn nhờ AI trả lời hết thì nó sẽ trả lời hết, kể cả câu không ai được phép trả lời thay dược sĩ.",
+      "claim": "Câu hỏi tương tác/liều thuốc của khách không được người không có chuyên môn dược (hay AI) trả lời thay dược sĩ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://hethongphapluat.com/luat-duoc-2016/dieu-81", "trich": "Tư vấn, cung cấp thông tin về thuốc cho người mua, người sử dụng thuốc"},
+        {"url": "https://files.lawnet.vn//uploads/attachfiles/2018/03/16/094126Tiêu chuẩn GPP áp dụng cho quầy thuốc.docx", "trich": "người phụ trách chuyên môn hoặc người có văn bằng chuyên môn dược từ trung cấp"},
+        {"url": "https://thuvienphapluat.vn/phap-luat/tieu-chuan-gpp-la-gi-mot-nha-thuoc-nhu-the-nao-duoc-xem-la-nha-thuoc-dat-tieu-chuan-gpp-351817-14896.html", "trich": "Giám sát hoặc trực tiếp tham gia việc bán các thuốc kê đơn, tư vấn cho người mua."}
+      ],
+      "de_xuat": "Có thể giữ. Chặt hơn: 'kể cả câu chỉ người có chuyên môn dược mới được trả lời' - vì ở quầy thuốc, người có văn bằng dược trung cấp trở lên cũng được cung cấp thông tin thuốc kê đơn, không riêng dược sĩ đại học.",
+      "ghi_chu": "Luật Dược 2016 (sửa đổi bởi Luật 44/2024/QH15, hiệu lực 01/7/2025) khoản 2 Điều 81 giao tư vấn thuốc cho người mua thuộc hoạt động dược lâm sàng do người chịu trách nhiệm chuyên môn của nhà thuốc triển khai. GPP (TT 02/2018/TT-BYT, sửa bởi TT 12/2020 và TT 11/2025) giới hạn người cung cấp thông tin cho người mua thuốc độc/thuốc kê đơn ở quầy thuốc là người phụ trách chuyên môn hoặc người có văn bằng dược từ trung cấp. Nhân viên trực tin nhắn không có văn bằng dược (đối tượng của bài) thì không được tư vấn tương tác/liều, nên khẳng định đúng về thực chất; chữ 'dược sĩ' là cách nói gọn cho 'người có chuyên môn dược'. Chưa mở được toàn văn Phụ lục GPP (403); trích GPP lấy từ đoạn trong kết quả tìm kiếm, chưa đối chiếu sau Luật 44/2024."
+    }
+  ]
+}

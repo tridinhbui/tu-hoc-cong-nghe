@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "case-tong-chi-phi-so-huu",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Mã, phép tính kịch bản và biểu đồ đều đúng (solution in khớp, starter trượt, điểm cắt 66 giờ). Nhưng cơ chế chỉ được nêu trong một paragraph cùng công thức: 'trừ phần dùng lại' là cách mô hình hoá lạ không được giải thích, 'luôn thắng/luôn thua' bị khái quát quá, chi phí chuyển đổi bị hỏi trong quiz mà không có trong công thức. Hai list đứng liền nhau dưới một heading không khớp, quiz không có câu đọc mã, bài tập đã cho sẵn công thức trong đề, và ý 'giá thuê là phần nhìn thấy' lặp lại ở 5–6 trường."
+  }
+]

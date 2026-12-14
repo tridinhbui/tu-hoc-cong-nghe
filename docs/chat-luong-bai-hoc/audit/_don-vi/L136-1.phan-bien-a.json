@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "chon-viec-lap-lai-dang-lam-thanh-cong-cu-nho",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc toàn bộ lead, feynman, paragraph, chart, list, comparison, aiLab, callout, scenario, closing, keyTakeaways, summary, practicePrompt, application: không chỗ nào nhắc tới công bỏ ra để làm công cụ hay phép chia hoà vốn; chữ 'hoà vốn' chỉ có trong câu quiz[4] và explanation của nó. summary.formula và keyTakeaways chỉ dạy 'Tiết kiệm mỗi tuần = (phút trước − phút sau) × số lần'. Đáp án được key đúng (360/72 = 5), nên lỗi là câu chấm điểm kiểm khái niệm chưa dạy, không phải key sai. Hạ xuống Medium vì phép tính chỉ là một bước chia, người học có thể suy ra từ trực giác, và explanation dạy bù ngay sau khi trả lời; bài sau cùng chặng hay Chặng 64 (bài 'Đo lợi ích thật sau ba tháng', id 2698) mới nói tới chuyện này, đều sau bài này.",
+    "bang_chung": "grep 'hoà vốn' trong tệp bài: chỉ 2 kết quả, 'hoà vốn thời gian?' (quiz[4].question) và 'hoà vốn trong chưa đầy một ngày.' (quiz[4].explanation). calc.py: 6*60/72 = 5.0 tuần, khớp đáp án đã key."
+  },
+  {
+    "slug": "chon-viec-lap-lai-dang-lam-thanh-cong-cu-nho",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu đứng trước là 'gõ lại bảng báo giá mỗi ngày làm việc, mỗi lần khoảng 12 phút', đọc tự nhiên nhất là một lần mỗi ngày, tức 12 phút/ngày và 60 phút/tuần. Con số này khớp với aiLab (báo giá 5 lần × 12 phút) và scenario (báo giá 60 phút mỗi tuần) của chính bài. Muốn 'hơn một giờ mỗi ngày' thì phải có ít nhất 6 lần/ngày, mà bài không nêu ở đâu. Có thể cãi rằng 'mỗi lần' ngầm cho phép nhiều lần một ngày, nhưng như thế ví dụ lại bỏ mất đúng con số (số lần) mà bài dạy phải đếm, nên vẫn là lỗi. Gần như chắc là gõ nhầm 'ngày' thay cho 'tuần'. Hạ xuống Medium: đây là ví dụ minh hoạ không tính điểm, có ghi 'chỉ để minh hoạ', và không quiz nào dựa vào nó; nhưng nó mâu thuẫn ngay trong một bài dạy đếm phút.",
+    "bang_chung": "calc.py: 1 lần/ngày → 12 phút/ngày, 60 phút/tuần (5 ngày); để >60 phút/ngày cần ≥6 lần/ngày. Trong bài, scenario s2 viết 'báo giá chiếm 60 phút mỗi tuần'; aiLab.task viết 'báo giá (5 lần mỗi tuần, 12 phút)'."
+  }
+]

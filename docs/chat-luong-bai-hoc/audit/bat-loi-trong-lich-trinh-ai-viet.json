@@ -1,0 +1,113 @@
+{
+  "slug": "bat-loi-trong-lich-trinh-ai-viet",
+  "id": 2106,
+  "unit": "L092-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].task",
+      "quote": "hai điểm cuối cách nhau nửa ngày đường",
+      "loai": "ky-thuat",
+      "vi_sao": "Đề nói hai điểm CUỐI (thác nước và khách sạn) cách nửa ngày đường, nhưng lỗi được đánh dấu là chặng từ nhà hàng gần hồ tới thác ('vài tiếng'); còn câu '15:00 Về lại khách sạn' - tức tham quan thác và quay về trong một tiếng - cũng vô lý theo chính giả thiết đó mà không được đánh dấu. Khối chỉ chấp nhận tối đa một đánh dấu thừa nên người học vẫn qua, nhưng bài tập tự mâu thuẫn ở đúng kỹ năng nó dạy (soát đường đi).",
+      "nguon": null,
+      "de_xuat": "Sửa task thành 'thác nước cách thành phố vài tiếng' và gắn error cho cả câu 15:00, hoặc sửa câu 15:00 cho khớp (ví dụ 19:00).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Chưa xác minh gì, vì AI không có nguồn thật để đối chiếu",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: trợ lý có tìm kiếm web vẫn trích được nguồn. Lý do đúng là câu tự xác nhận không kèm nguồn kiểm được thì không thêm bằng chứng - không phải AI không thể có nguồn. Người học gặp AI có trích dẫn sẽ thấy bài sai.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Chưa xác minh gì, vì câu tự xác nhận không kèm nguồn nào bạn kiểm được' và nói trong explanation rằng nếu AI dẫn trang chính thức thì vẫn phải mở trang đó ra xem.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "nhận lịch AI viết cho ngày thứ ba",
+      "loai": "bien-tap",
+      "vi_sao": "'Ngày thứ ba' vừa là thứ Ba vừa là ngày thứ 3 của chuyến; câu sau 'nghỉ vào ngày thứ ba hằng tuần' và tiêu đề aiLab 'Soát lịch trình ngày thứ ba' giữ nguyên sự nhập nhằng ở đúng chi tiết then chốt của ví dụ - trớ trêu trong một bài dạy soát ngày tháng.",
+      "nguon": null,
+      "de_xuat": "Viết 'lịch cho thứ Ba' (viết hoa) hoặc 'ngày thứ Ba trong tuần' ở realWorldExample, sections[5].title/task và scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "AI nhớ lịch cũ hoặc bịa giờ mở cửa",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu một mệnh đề: không giải thích vì sao mô hình sinh văn bản lại viết sai thời gian di chuyển (nó không tính tuyến đường, chỉ viết con số nghe hợp lý cho lịch khớp), cũng không nói khi nào AI có công cụ bản đồ/tìm kiếm thì rủi ro đổi ra sao. Đây là phần 'vì sao' duy nhất của bài.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này thành 2-3 đoạn mở bằng cụm in đậm: vì sao lỗi nghe trôi chảy, vì sao quãng đường bị viết ngắn, giới hạn của việc tra bản đồ (giờ cao điểm, mùa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Gạch chân mọi giờ, ngày và quãng đường trong lịch.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại đúng bốn bước của flow sections[4] (và diagram, keyTakeaways); lại đứng liền closing - hai khối liệt kê liền nhau không đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list này thành paragraph 'Sai lầm thường gặp' (ví dụ: sửa một điểm mà quên kiểm chặng liền kề, tin giờ trên bản đồ vào giờ khác giờ đi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Trong một lịch có mười chặng, bạn nên soát theo thứ tự nào?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi về 'thứ tự' nhưng đáp án nói về độ chi tiết (từng chặng); các nhiễu 'Chỉ ba chặng đầu', 'Tất cả cùng lúc... không cần chi tiết' gần như vô lý, nên câu thành câu nhận biết.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Bạn đổi chặng 4 sang ngày khác. Phải kiểm lại những chặng nào?' với nhiễu là sai lầm thật (chỉ chặng 4; cả lịch từ đầu; chặng 4 và 5 nhưng quên chặng 3).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Nhờ AI đổi tên điểm đó để khách không nhận ra là đóng cửa",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không ai thật sự chọn (gian lận khách); tương tự quiz[2].options[2] 'Câu cuối chúc khách một chuyến đi vui vẻ và an toàn' - bị loại ngay, câu thành ba lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Đổi sang điểm khác gần đó mà không kiểm giờ mở cửa của điểm mới'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai loại lỗi hay gặp",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading và là nhãn chứ không phải mệnh đề; đọc riêng heading không ra mạch lập luận. Trực giác chính nằm trong feynman, khối bị gập vào 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành heading mệnh đề, ví dụ 'Lỗi nằm ở con số, không ở câu chữ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Chưa xác minh gì, vì AI không có nguồn thật để đối chiếu — trợ lý AI phổ biến ở 2026-11 (có tìm kiếm web, bản đồ) có trích được nguồn kiểm được không; nếu có thì câu này cần điều kiện hoá."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống cụ thể, aiLab soát lỗi và scenario đều bám đúng hai loại lỗi bài dạy, và quy trình bốn bước có bước 'kiểm lại chặng liền kề' mà người mới hay quên.",
+  "giong_van": "Câu ngắn, tự nhiên, ít câu chung chung; nhưng cùng một quy trình bốn bước lặp ở diagram, flow, list và keyTakeaways, và chỉ có một heading dạng nhãn."
+}

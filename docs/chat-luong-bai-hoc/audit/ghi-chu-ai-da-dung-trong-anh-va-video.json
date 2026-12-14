@@ -1,0 +1,114 @@
+{
+  "slug": "ghi-chu-ai-da-dung-trong-anh-va-video",
+  "id": 2337,
+  "unit": "L115-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "không phải mọi công cụ đều bắt buộc ghi",
+      "loai": "thoi-diem",
+      "vi_sao": "Cả bài trình bày ghi chú AI như một quy ước tự nguyện của phòng ('Tuỳ quy ước phòng' ở quiz[3]) mà không nhắc tới việc từ 2026 có thể đã có nghĩa vụ gắn nhãn nội dung do AI tạo theo luật (Việt Nam: Luật Công nghiệp công nghệ số 2025; EU AI Act Điều 50 áp dụng từ 8/2026) và chính sách nền tảng (YouTube, TikTok, Meta yêu cầu khai báo nội dung tổng hợp trông như thật). Chưa tra nguồn nên chỉ ghi nghi ngờ.",
+      "nguon": null,
+      "de_xuat": "Tra căn cứ hiện hành; nếu có nghĩa vụ, thêm một callout 'Ngoài quy ước của phòng còn có luật và luật nền tảng' và hướng người học hỏi pháp chế.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Dòng ghi chú nào rõ ràng và thật nhất cho một ảnh do AI tạo được nhân viên duyệt?",
+      "loai": "quiz",
+      "vi_sao": "quiz[1] là bản sao của câu mở đầu: cùng tình huống, cùng bốn phương án ('Ảnh minh hoạ do AI tạo, đã được nhân viên phòng chúng tôi duyệt', 'công nghệ hiện đại', 'nguồn internet', 'sáng tạo hoàn toàn'). Người học vừa thấy đáp án ở câu mở đầu nên câu quiz không đo gì.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng mới, vd. chọn dòng ghi chú đúng cho video có giọng tổng hợp hoặc cho ảnh ghép một phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Gần ảnh hoặc ở cuối bài, dễ thấy",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất (32 ký tự cạnh 54–63); quiz[0] cũng vậy (51 cạnh 64–77), còn quiz[1] đáp án dài nhất (63 cạnh 36–52); openingOptions[2] chỉ 24 ký tự cạnh 63–65. Lệch dải ±20% (luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu ngắn bằng lập luận sai của nó; với quiz[2] kéo các nhiễu về cùng dải hoặc cho đáp án nói rõ 'ngay dưới ảnh hoặc video, nơi người xem nhìn cùng lúc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "Mơ hồ ('công nghệ hiện đại'), sai ('hoàn toàn thủ công'), hoặc đặt nơi không ai thấy.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba ví dụ ghi chú kém ('công nghệ hiện đại', 'hoàn toàn thủ công', 'nguồn internet') lặp ở openingOptions, explanation, quiz[1], comparison, summary.commonMistake và scenario s2; ý 'ghi chú không thay việc xin phép' lặp ở callout, keyTakeaways[4], closing[2].",
+      "nguon": null,
+      "de_xuat": "Giữ một chỗ chính; ở closing/keyTakeaways thêm góc nhìn mới (ví dụ vì sao ghi chú mơ hồ còn hại hơn không ghi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai mức AI tham gia, hai cách ghi",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading; list và comparison liền nhau không có đoạn nối. Thân bài không giải thích cơ chế: vì sao ghi trong tên tệp hay metadata không tới người xem (nền tảng thường xoá metadata khi tải lên), các mức trung gian (ghép một phần, thay nền, AI mở rộng khung) xếp vào mẫu nào.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề và một paragraph về ca trung gian: phần nào do AI tạo thì ghi phần đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Video ngắn có giọng đọc do AI tổng hợp, nghe giống một đồng nghiệp. Cần làm gì?",
+      "loai": "quiz",
+      "vi_sao": "'Nghe giống' mơ hồ giữa giọng nhân bản từ đồng nghiệp và giọng chung tình cờ giống họ. Với ca thứ hai, bài 2355 khuyên đổi sang giọng chung chứ không 'xin phép đồng nghiệp'; đáp án chỉ đúng cho ca nhân bản.",
+      "nguon": null,
+      "de_xuat": "Nói rõ 'giọng được tạo từ bản ghi âm của một đồng nghiệp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Hình dung nhãn trên hộp bánh: 'có hương liệu nhân tạo'.",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh nhãn hộp bánh — trực giác chính của bài — nằm trong khối feynman ở mục gập 'Học sâu hơn', phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh vào lead hoặc paragraph đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; đã đọc kỹ các khối aiLab/scenario (scenario: mọi nhánh đều tới ending, không vòng lặp)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "không phải mọi công cụ đều bắt buộc ghi — tra xem ở 2026-11 luật Việt Nam (Luật Công nghiệp công nghệ số 2025, luật/nghị định về AI nếu đã ban hành) và EU AI Act Điều 50 có buộc gắn nhãn ảnh/video do AI tạo khi đăng công khai hay không.",
+    "Tuỳ quy ước phòng, nhưng nên phân biệt ảnh tạo mới với ảnh chỉnh nhẹ — tra xem nghĩa vụ gắn nhãn (nếu có) có miễn cho chỉnh sửa nhẹ hay không, và chính sách khai báo nội dung AI của YouTube/TikTok/Meta hiện hành."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "hinh-nguoi-that-khuon-mat-va-su-dong-y",
+      "noi_dung": "quiz[4] bài này khoá 'Xin phép đồng nghiệp đó và ghi rõ là giọng tổng hợp' (tạo giọng giống người thật là được khi có phép), trong khi bài 2336 dạy 'không bao giờ tạo giả', 'Không làm, dù có ghi chú AI'. Bài này nhất quán với bài 2355; bài 2336 là bài cần sửa."
+    }
+  ],
+  "diem_manh": "Phân biệt rõ hai mức AI tham gia (tạo mới vs chỉnh nhẹ) và cho mẫu câu dùng được ngay, scenario bản tin có ba điểm quyết định thật.",
+  "giong_van": "Ngắn, rõ, giọng đồng nghiệp; nhưng mỏng về cơ chế, chỉ một heading và lặp các ví dụ ghi chú kém ở nhiều trường."
+}

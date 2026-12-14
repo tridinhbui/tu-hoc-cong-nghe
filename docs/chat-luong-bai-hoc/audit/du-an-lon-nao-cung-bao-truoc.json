@@ -1,0 +1,114 @@
+{
+  "slug": "du-an-lon-nao-cung-bao-truoc",
+  "id": 370,
+  "unit": "L034-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Khi nhận được đề nghị mới, vì đó là thời điểm cần cân nhắc kỹ nhất về khả năng tiếp nhận",
+      "loai": "quiz",
+      "vi_sao": "Chính bài dạy xem lại danh sách đúng lúc có đề nghị mới: application.secondary viết \"Nhân số giờ mỗi tuần với số tuần còn lại trước khi nhận thêm bất cứ gì\", nút liet_ke của scenario là liệt kê cả bốn cam kết khi lời mời thứ tư tới, và kết tốt khen \"một trang ghi mọi cam kết để mở ra trước khi nhận việc tiếp\". Người hiểu bài bảo vệ được phương án nhiễu này; explanation chỉ bác phương án \"lúc đã quá tải\", không nói gì về phương án đề nghị mới.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Ngoài lúc có lời mời mới, nên xem lại danh sách vào lúc nào?\" hoặc viết lại nhiễu này thành một thời điểm thật sự sai (ví dụ chỉ khi quản lý hỏi), và để explanation nói vì sao xem theo lịch bổ sung cho việc xem khi có lời mời.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Cam kết nào thường bị ước lượng thấp nhất?",
+      "loai": "quiz",
+      "vi_sao": "Khẳng định \"loại nhỏ đều đặn kéo dài bị ước lượng thấp nhất\" không được dạy trong sections (chỉ có ở explanation của practicePrompt, keyTakeaways và quiz). Nó cũng là một khẳng định thực nghiệm không có nguồn, và phương án nhiễu \"Loại đòi học một công nghệ bạn chưa từng dùng\" là loại việc mà người làm nghề thường biết là bị ước lượng thiếu nặng - người hiểu bài có thể bảo vệ nó.",
+      "nguon": null,
+      "de_xuat": "Thêm vào đoạn văn thân bài một hai câu giải thích vì sao việc nhỏ đều đặn kéo dài bị ước lượng thấp (mỗi tuần nghe nhỏ, không ai nhân với số tuần), và đổi nhiễu học-công-nghệ-mới thành một loại việc người ta thật sự ước lượng khá đúng.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].starter",
+      "quote": "print(\"Thiếu cả đợt:\", vuot_tuan)",
+      "loai": "su-pham",
+      "vi_sao": "Starter trượt đúng như yêu cầu và solution in khớp expectedOutput, nhưng sửa chỉ là thêm \"* tuan_con_lai\" vào một dòng, và gợi ý thứ hai nói thẳng điều đó. Bài tập không đòi người học tự dựng phép cộng dồn hay quyết định phần nào cần nhân.",
+      "nguon": null,
+      "de_xuat": "Cho các cam kết có số tuần khác nhau (ví dụ kèm người mới chỉ 4 tuần) để người học phải nhân từng cam kết với thời lượng của nó rồi so với quỹ cả đợt; bỏ gợi ý nói nguyên văn cách sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].title",
+      "quote": "Chuẩn bị cho việc lớn đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề, subtitle và feynman nói về việc lớn đoán trước được (ra mắt, chuyển việc, thi chứng chỉ) như mùa mưa, còn thân bài, quiz và bài tập nói về nhiều cam kết nhỏ hợp lý cộng dồn mà không ai cộng. Hai ý gần nhau nhưng không phải một; người học đọc tiêu đề sẽ chờ một bài về chuẩn bị cho dự án lớn.",
+      "nguon": null,
+      "de_xuat": "Chọn một trục: hoặc đổi tiêu đề/feynman sang ý \"tổng của các cam kết hợp lý\", hoặc thêm một đoạn nối cho thấy dự án lớn báo trước chính là một khoản trong tổng ấy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Không có quyết định nào sai",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; mọi cơ chế (tổng vô hình, vì sao việc nhỏ đều đặn bị ước lượng thấp, vì sao việc chính bị cắt, vì sao xem theo lịch) dồn vào một paragraph, một list và một callout. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Tách thành vài heading mệnh đề, ví dụ \"Tổng không nằm ở đâu cả\" → \"Việc nhỏ đều đặn là việc bị đánh giá thấp nhất\" → \"Việc chính không có ai nhắc\" → \"Xem lại khi còn rẻ\", mỗi heading một đoạn giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Ghi số giờ mỗi tuần, và nhân với số tuần còn lại",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng sau paragraph như một danh sách hành động, nhưng ba trong bốn ý (nhân với số tuần, xem theo lịch, từ chối kèm danh sách đang giữ) chỉ được nêu, không được giải thích ở đâu trong thân bài; phần giải thích nằm trong explanation của quiz.",
+      "nguon": null,
+      "de_xuat": "Đổi list thành các đoạn ngắn nói vì sao cho từng ý, hoặc thêm paragraph sau list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Những cam kết lớn của một người làm nghề gần như không bao giờ ập đến. Chúng được nhìn thấy trước hàng tháng, và vẫn gây quá tải.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng whyItMatters (\"Những cam kết lớn của một người làm nghề gần như luôn nhìn thấy được từ nhiều tháng trước\"); callout sections[5] cũng gần trùng explanation của quiz[3] (\"người nhận nhiều việc phụ thường bị đánh giá kém đi ở đúng...\").",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng trực giác mới (ví dụ bốn cái gật đầu), giữ whyItMatters cho phần vì sao quan trọng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in \"Thiếu cả đợt: 6\" - lệch expectedOutput đúng như ý đồ (starter phải trượt)."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 46 / 6 / 48, khớp expectedOutput từng ký tự."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "người nhận nhiều việc phụ thường bị đánh giá kém đi ở đúng phần việc chính của mình — có nghiên cứu hoặc nguồn nào cho khẳng định này không?",
+    "Loại kéo dài nhiều tháng với khối lượng nhỏ đều đặn mỗi tuần (bị ước lượng thấp nhất) — có bằng chứng thực nghiệm so với việc mới/lạ hay việc phụ thuộc người khác không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python và scenario đều bám đúng một cơ chế (tổng vô hình của các cam kết hợp lý) và cho người học thực hiện phép cộng dồn thay vì chỉ đọc về nó.",
+  "giong_van": "Câu ngắn, giọng người trong nghề, không thuật ngữ dịch tự chế, nhưng thân bài quá mỏng (một heading) và vài câu lặp nguyên giữa lead, whyItMatters, callout và quiz."
+}

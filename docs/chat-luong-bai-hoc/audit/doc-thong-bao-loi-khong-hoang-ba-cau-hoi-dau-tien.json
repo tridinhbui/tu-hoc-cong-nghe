@@ -1,0 +1,111 @@
+{
+  "slug": "doc-thong-bao-loi-khong-hoang-ba-cau-hoi-dau-tien",
+  "id": 2737,
+  "unit": "L155-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "subtitle",
+      "quote": "điều gì đã xảy ra, ở đâu, và dòng chữ nào cần chép lại?",
+      "loai": "su-pham",
+      "vi_sao": "Ba câu hỏi, cũng là khung của cả bài, được phát biểu khác nhau ở các trường: subtitle lấy câu thứ ba là 'dòng chữ nào cần chép lại', sections[3] là 'thông báo gợi ý gì', diagram là 'cần làm gì tiếp', whyItMatters là 'một dòng chữ mà người sửa rất cần'. quiz[0] hỏi đúng ba câu này nên người học đọc subtitle sẽ hiểu lệch.",
+      "nguon": null,
+      "de_xuat": "Thống nhất câu thứ ba là 'thông báo gợi ý làm gì tiếp' ở subtitle, whyItMatters và diagram; việc chép đúng dòng chữ là bước riêng sau ba câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].label",
+      "quote": "Lỗi nào cũng không cần mật khẩu của bạn",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhãn tuyệt đối và câu 'nếu có email hay cửa sổ đòi nhập mật khẩu 'để sửa lỗi', đó nhiều khả năng là lừa đảo' không phân biệt trường hợp hợp lệ rất phổ biến: phiên đăng nhập hết hạn trong ứng dụng thư/chat bạn đang mở, hay hệ điều hành hỏi mật khẩu quản trị khi cài đặt. Người học không có tiêu chí để tách cửa sổ thật với cửa sổ giả, trong khi tiêu chí ấy (cửa sổ do ứng dụng bạn vừa mở, so với đường dẫn trong email/trang web) mới là thứ cần dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành 'Người giúp bạn đọc lỗi không cần mật khẩu của bạn', và thêm một câu: ô đăng nhập lại trong chính ứng dụng bạn đang dùng là bình thường; đường dẫn trong email hay cửa sổ bật ra giữa trang web đòi mật khẩu thì không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Người sửa cần đúng chữ đó để tìm ra nguyên nhân, nhớ lại thường sai",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu đều mở bằng 'Vì', riêng đáp án đúng không — một dấu hiệu hình thức để đoán. Hai nhiễu options[0] 'chụp màn hình sẽ tự động làm lỗi biến mất' và options[1] 'thông báo nào cũng chứa mật khẩu' là người rơm, bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án cùng dạng 'Vì ...', và thay hai nhiễu bằng sai lầm thật: 'Vì IT sẽ tự xem được lỗi trên máy bạn nên ảnh chỉ để lưu làm bằng', 'Vì chỉ cần nhớ ý chính của thông báo, chữ chính xác không quan trọng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[1]",
+      "quote": "Đọc ra: xảy ra gì, ở đâu, gợi ý gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list sections[6] lặp gần nguyên diagram và flow sections[8] (dừng lại chưa đóng → đọc ba mẩu → chụp → hỏi). Cùng ví dụ 'tệp quá lớn' cũng lặp ở aiLab, scenario và realWorldExample. Bài ngắn nên quy trình bốn bước xuất hiện ba lần chiếm phần lớn thân bài.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list sections[6] bằng paragraph giải thích vì sao chép đúng chữ quan trọng (mã lỗi là khoá để tra; sai một chữ là tra ra lỗi khác) và đổi realWorldExample sang một loại lỗi khác (mất kết nối, hết quyền).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Trả lời xong ba câu này là bạn đã có một bản mô tả lỗi tốt hơn đa số người gọi hỗ trợ.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn văn xuôi duy nhất chỉ liệt kê ba câu hỏi; không giải thích thông báo lỗi do đâu viết ra (ứng dụng, hệ điều hành, trang web), vì sao mã lỗi giúp người sửa (tra được trong tài liệu, tìm được người gặp cùng lỗi), hay khi nào thông báo gây hiểu nhầm. Cơ chế chỉ nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text với hai đoạn: mã lỗi là khoá tra cứu, và cách dùng chính dòng chữ đó để tự tìm (dán vào ô tìm kiếm trong ngoặc kép).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Không bấm; vào trang chính thức bằng cách tự gõ địa chỉ để kiểm tra",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ nói email đòi mật khẩu 'nhiều khả năng là lừa đảo' (sections[7]); hành động đúng — tự gõ địa chỉ trang chính thức để kiểm tra — không được dạy ở đâu trong bài. Đáp án vẫn đoán được bằng loại trừ.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[7].text: 'đừng bấm đường dẫn trong email; tự gõ địa chỉ hoặc mở ứng dụng để kiểm tra'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Và hai câu về nguy hiểm, xoá dữ liệu, lây lan là những nỗi sợ",
+      "loai": "bien-tap",
+      "vi_sao": "Phương án options[3] có ba câu hỏi (nguy hiểm, xoá dữ liệu, lây sang máy khác) nhưng lời giải gọi là 'hai câu'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'ba câu về nguy hiểm, xoá dữ liệu, lây lan'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Dòng chữ trong cửa sổ lỗi là thứ duy nhất giúp người sửa biết chuyện gì đã xảy ra",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: phần lớn ứng dụng và hệ điều hành còn ghi nhật ký lỗi mà IT xem được; dòng chữ là manh mối nhanh nhất người dùng có, không phải duy nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi 'thứ duy nhất' thành 'manh mối nhanh nhất bạn có'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError dạy đúng một kỹ năng thật — nhận ra chỗ AI bịa nguyên nhân hay quy định khi đọc hộ một dòng lỗi — và các câu quiz dùng thông báo lỗi cụ thể ('Tệp đang được người dùng khác mở', 'ổ đĩa đã đầy').",
+  "giong_van": "Câu ngắn, ấm, trấn an đúng đối tượng; nhưng khung ba câu hỏi bị phát biểu lệch giữa các trường và quy trình bốn bước lặp ba lần trong một bài ngắn."
+}

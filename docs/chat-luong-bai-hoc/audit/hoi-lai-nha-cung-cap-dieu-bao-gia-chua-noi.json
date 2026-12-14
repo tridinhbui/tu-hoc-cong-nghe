@@ -1,0 +1,113 @@
+{
+  "slug": "hoi-lai-nha-cung-cap-dieu-bao-gia-chua-noi",
+  "id": 2141,
+  "unit": "L096-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Một báo giá đầy đủ nói bốn điều: giá, đơn vị, phí giao và thời hạn hiệu lực.",
+      "loai": "ky-thuat",
+      "vi_sao": "Định nghĩa \"đầy đủ\" bỏ mất thuế — đúng thứ bài trước (doc-nhanh-ba-bao-gia-khac-cach-trinh-bay) coi là cột bắt buộc — và mâu thuẫn ngay với flow bên dưới cùng quiz[1] vốn còn hỏi số lượng tối thiểu và cách thanh toán.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"ít nhất: giá, đơn vị, thuế đã gồm hay chưa, phí giao, hiệu lực — và tuỳ hàng là số lượng tối thiểu, thanh toán\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "Nhà cung cấp Hòa Phát Pack gửi báo giá hộp carton mã HP-204",
+      "loai": "bien-tap",
+      "vi_sao": "Tên nhà cung cấp hư cấu dựa trên thương hiệu thật lớn (Hòa Phát) mà không ghi là minh hoạ, trong một tình huống mô tả nhà cung cấp im lặng về phí giao; dễ bị đọc như nói về một doanh nghiệp thật.",
+      "nguon": null,
+      "de_xuat": "Đổi sang tên rõ là hư cấu (\"Công ty Bao bì X\") hoặc ghi \"tên minh hoạ\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Điều quan trọng là hỏi ngay, trước khi bạn báo sếp hoặc đặt hàng.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chung chung kiểu \"điều quan trọng là\"; đoạn không giải thích vì sao thiếu phí giao/hiệu lực thì con số giá không còn so được (cơ chế chỉ nêu).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ số: 4.500/cái nhưng phí giao 300.000/chuyến cho đơn 500 cái thì giá thực là 5.100/cái.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Chỗ báo giá im lặng là chỗ chi phí ẩn: hỏi từng ý và giữ câu trả lời bằng chữ.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn `summary.keyIdea` (\"Chỗ báo giá im lặng là chỗ chi phí ẩn: hỏi bằng chữ, hỏi từng ý.\"); closing không thêm góc nhìn (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để nối sang bài sau bằng nội dung, ví dụ câu trả lời bằng chữ sẽ điền vào ô \"chưa rõ\" của bảng so sánh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: giá có, điều kiện thì không",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; flow, comparison, aiLab, scenario không có heading dẫn, nên heading không tạo thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow và trước comparison (\"Một câu hỏi trả lời được bằng một dòng\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu thứ hai quá chung chung. Câu thứ ba tự đoán thay họ. Câu thứ tư xin giảm giá",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn khớp, nhưng dễ lệch nếu sau này sửa thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung (\"Câu hỏi chung về giao hàng…\", \"Câu đoán sẵn chưa có phí…\").",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "tối đa 120 chữ",
+      "loai": "bien-tap",
+      "vi_sao": "aiLab trong cùng bài đặt giới hạn \"Tối đa 100 chữ\"; hai con số khác nhau cho cùng một loại email mà không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một giới hạn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6].responses",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã hay phép tính; đọc kỹ ba phản hồi aiLab, khớp với feedback của từng lựa chọn."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "\"Nhà cung cấp Hòa Phát Pack\" — có doanh nghiệp thật mang tên này hoặc gắn với thương hiệu Hòa Phát không"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "doc-nhanh-ba-bao-gia-khac-cach-trinh-bay",
+      "noi_dung": "Bài trước coi cột thuế (đã gồm/chưa gồm) là bắt buộc; bài này định nghĩa báo giá đầy đủ là bốn điều không có thuế."
+    }
+  ],
+  "diem_manh": "Quiz và scenario xoay quanh sai lầm thật của người viết email nhờ AI (lời cam kết đặt hàng do AI tự thêm, im lặng không phải đồng ý), mỗi nhiễu đều là một hành vi có người làm.",
+  "giong_van": "Tự nhiên, ngắn, đúng giọng công sở; có vài câu chung chung và cấu trúc một heading làm phần thân đọc như chuỗi khối."
+}

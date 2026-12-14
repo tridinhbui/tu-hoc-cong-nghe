@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "cung-mot-bang-tinh-hoi-ba-cach",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đề nói 'bỏ sót 2% số dòng lỗi', tức 2% tính trên tập dòng lỗi, nhưng đáp án và lời giải lấy 2% của cả 500 dòng. Muốn ra số dòng lỗi bị bỏ sót thì phải biết có bao nhiêu dòng lỗi, mà đề không cho. 10 chỉ là cận trên (khi cả 500 dòng đều lỗi), còn lời giải lại trình bày nó như kết quả chính xác ('= 10 dòng'). Tuy vậy lời buộc nói quá khi bảo người hiểu đúng 'không chọn được phương án nào': ba phương án kia đều sai rõ ràng, chữ 'có thể' trong đề vẫn đọc được thành cận trên, nên người học vẫn chọn được 10. Đây là lỗi mô hình hoá dạy sai cách tính tỷ lệ, chứ chưa đến mức khoá sai đáp án. Mức đúng là Medium, không phải High.",
+    "bang_chung": "Số dòng lỗi bị bỏ sót = E × 0,02, với E = số dòng lỗi ≤ 500, nên kết quả ≤ 10. Ví dụ E = 20 thì chỉ 0,4 dòng. Lời giải lại viết '500 × 2 ÷ 100 = 10 dòng', tức coi E = 500."
+  },
+  {
+    "slug": "cung-mot-bang-tinh-hoi-ba-cach",
+    "where": "sections[5].params[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Thanh trượt ghi 'Tỷ lệ dòng lỗi bị bỏ sót', nhưng series 'x * miss / 100' với x là 'Số dòng dữ liệu' (tổng số dòng). Vậy trục y 'Số dòng lỗi có thể bị bỏ sót' thực ra là miss% của tổng số dòng, cùng sự nhầm lẫn với quiz[3]. Chữ 'có thể' và caption 'số liệu minh hoạ' làm nhẹ đi phần nào: đọc như cận trên thì vẫn chấp nhận được. Thông điệp định tính 'bảng càng lớn thì bỏ sót càng nhiều' (keyTakeaways[4]) vẫn đúng nếu tỷ lệ dòng lỗi cố định. Lỗi nằm ở nhãn và mô hình, tác động thấp, mức Low (tới Medium), không phải High.",
+    "bang_chung": "Expr 'x * miss / 100', xLabel 'Số dòng dữ liệu'. Ví dụ x = 1000, miss = 2 cho y = 20, chỉ đúng khi cả 1000 dòng đều lỗi."
+  },
+  {
+    "slug": "goi-ca-nhan-hay-goi-doanh-nghiep-cau-hoi-can-hoi",
+    "where": "quiz[4].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án nói rõ chỉ loại gói NGOÀI ngân sách. Gói ngoài ngân sách thì đằng nào cũng không chọn được, nên lọc theo ngân sách trước không thể 'loại nhầm' một gói lẽ ra được chọn. Lời giải bác phương án bằng 'gói an toàn hơn nhưng đắt hơn chút', tức ngầm đổi sang ngân sách mềm, không phải điều phương án nói. Hai bộ lọc cứng (ngân sách, rủi ro dữ liệu) có thể đổi thứ tự cho nhau mà tập gói còn lại không đổi. Lọc theo giá còn rẻ hơn vì bảng giá công khai, trong khi bảng hỏi phải gửi đi và chờ văn bản. practicePrompt cũng để chị Lan 'đã so xong ba bảng giá' rồi mới hỏi dữ liệu mà không coi đó là sai. Đáp án khoá vẫn đúng theo nguyên tắc bài dạy ('Giá là câu hỏi cuối'), nên đây là một nhiễu có thể bảo vệ được, không phải khoá sai. Mức Medium.",
+    "bang_chung": "Phương án: 'loại nhanh những gói ngoài ngân sách'. Lời giải: 'loại nhầm gói an toàn hơn nhưng đắt hơn chút'. practicePrompt: 'Chị đã so xong ba bảng giá'. Lọc A rồi B cho cùng tập kết quả với lọc B rồi A khi cả hai là điều kiện cứng."
+  }
+]

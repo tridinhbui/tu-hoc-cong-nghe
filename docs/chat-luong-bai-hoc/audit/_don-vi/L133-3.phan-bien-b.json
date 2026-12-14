@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "dat-tran-cho-agent-so-lan-va-quyen",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Trên trang bài học, thứ tự hiển thị cố định và đáp án đúng nằm ở index 0, nên 'Ba việc đầu' đọc đúng. Câu sau còn gọi đích danh 'Đọc, soạn nháp nội bộ và đếm', nên người đọc vẫn hiểu được. Tuy vậy cụm từ này dựa vào vị trí: app/api/stage-exam/route.ts xáo lại các phương án nhưng vẫn gửi nguyên lời giải, nên trong đề thi chặng đáp án có thể không đứng đầu mà lời giải vẫn nói 'ba việc đầu'. Lỗi không đổi đáp án, không ảnh hưởng điểm, chỉ là câu chữ dễ gây nhầm, nên mức Low chứ không phải High.",
+    "bang_chung": "lib/lessons-data/dat-tran-cho-agent-so-lan-va-quyen.json quiz[2]: correct=0, options[0]='Gửi thư, trả tiền và xoá dữ liệu'. lib/lesson-quiz-balance.js: targetSlot=(lessonId+questionIndex)%slotCount, nên vị trí phụ thuộc id. app/api/stage-exam/route.ts dòng 184-191: order=shuffle(q.options...), explanation: q.explanation."
+  },
+  {
+    "slug": "dat-tran-cho-agent-so-lan-va-quyen",
+    "where": "sections[8].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn trong bài là có thật. sections[3] nói giới hạn phải nằm trong quy trình, không nằm trong 'sự cẩn thận' của công cụ. Ví von cầu dao ở sections[1] cũng là một cơ chế ngắt từ bên ngoài. Nhưng bài thực hành duy nhất có kết quả là một trang quy tắc viết cho chính trợ lý ('Không tự thử lại, không tự nâng trần'). Scenario sections[9] còn đưa ra lựa chọn 'Trợ lý tự nâng trần lên 50 bước', tức ngầm nói trần là thứ agent tự vượt qua được. OWASP khuyên đặt kiểm soát ở hệ thống phía sau chứ không giao cho LLM tự quyết. Lý do hạ xuống Medium: callout sections[7] có bảo đọc tài liệu công cụ và hỏi IT xem giới hạn nào đặt được. Một trang quy tắc có con số cụ thể cũng dùng được làm đặc tả để cấu hình. Như vậy bài không hoàn toàn dạy rằng viết vào prompt là đủ, nhưng không nói rõ trang quy tắc phải được cấu hình ở công cụ chứ không chỉ dặn trợ lý.",
+    "bang_chung": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/ trích: 'Implement authorization in downstream systems rather than relying on an LLM'. Bài: sections[3] 'giới hạn phải nằm trong quy trình, không nằm trong sự cẩn thận của công cụ'; sections[9].nodes.s1 choice 'Trợ lý tự nâng trần lên 50 bước để thử tiếp'."
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "slug": "dung-du-lieu-cho-muc-dich-khac-voi-luc-thu-thap",
+  "id": 2707,
+  "unit": "L152-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.good.text",
+      "quote": "Từ tuần sau trang đặt hàng có ô khuyến mãi riêng",
+      "loai": "bien-tap",
+      "vi_sao": "Lựa chọn dẫn tới nút này nói 'thêm ô đó vào trang đặt hàng từ hôm nay' và response[0] của aiLab cũng nói 'từ hôm nay'; nút kết thúc lại nói 'Từ tuần sau'. Ngoài ra trang đặt hàng ở s1 chưa từng có ô khuyến mãi, nên 'nhóm khách đã tick nhận khuyến mãi khi đặt hàng' chỉ gồm người đặt từ hôm nay - bài không nói rõ, người học dễ hiểu là có sẵn danh sách.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Từ hôm nay trang đặt hàng có ô khuyến mãi riêng...' và nói rõ đợt Black Friday chỉ gửi cho khách tick từ hôm nay.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: dữ liệu \"đã có sẵn\" khiến việc mới trông hợp lý",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; sau một paragraph là flow, comparison, callout. Phép thử 'khách có ngạc nhiên không' và ranh giới 'một phần của việc gốc' được nêu nhưng không có ví dụ ở vùng xám (vd. khảo sát hài lòng sau giao hàng) để người học tập phân loại.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và paragraph cho vùng xám: việc gần mục đích gốc nhưng vẫn cần hỏi, giải thích vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Dữ liệu thu cho việc nào thì dùng cho việc đó.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu xuất hiện ở explanation, quiz[0].options[3], keyTakeaways[0] và closing.lines[0] gần như nguyên văn.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm góc nhìn, ví dụ nối với summary.keyIdea 'hợp đồng ngầm', thay vì lặp nguyên tắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Nguyên tắc mục đích trong xử lý dữ liệu cá nhân nói điều gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu định nghĩa thuần; ba nhiễu ('thu thật nhiều rồi tìm việc dùng sau', 'miễn là có lợi cho công ty') là phát biểu ít ai bảo vệ khi được hỏi trực tiếp.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu áp dụng ở vùng xám, hoặc giữ nhưng dùng nhiễu gần đúng như 'Dữ liệu dùng sang việc khác nếu đã ẩn tên khách'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Có, mỗi tháng phải xin khách xác nhận lại một lần, đó là bắt buộc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này và options[3] 'mọi lần dùng email đều cần một ô tick mới' là cùng một sai lầm, nên câu chỉ có hai hướng thật để chọn.",
+      "nguon": null,
+      "de_xuat": "Thay một nhiễu bằng sai lầm khác, ví dụ 'Không, vì kế toán là bộ phận nội bộ nên dùng gì cũng được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Ô nào sau đây thường đòi hỏi xin phép riêng vì là mục đích mới?",
+      "loai": "bien-tap",
+      "vi_sao": "'Ô' ở đây có nghĩa là lựa chọn/việc, dễ nhầm với ô tick đồng ý mà bài đang nói tới.",
+      "nguon": null,
+      "de_xuat": "Viết 'Việc nào sau đây...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "sections[6].text: \"có trường hợp được dùng sang việc liên quan mà không cần xin lại\" — theo quy định Việt Nam hiện hành ở 2026-11, có khái niệm mục đích tương thích không, hay chỉ có các trường hợp xử lý không cần đồng ý được liệt kê?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép thử 'nếu khách biết bạn đang dùng thế này, họ có ngạc nhiên không' cùng bảng so sánh cùng việc gốc/việc mới cho người học một công cụ quyết định dùng được ngay.",
+  "giong_van": "Giọng đồng nghiệp, tình huống anh Quân gần gũi; thân bài ngắn và nguyên tắc chính lặp nhiều lần."
+}

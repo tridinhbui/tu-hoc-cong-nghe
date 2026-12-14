@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "cau-hinh-va-quan-ly-bi-mat",
+    "where": "practicePrompt.options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi 'Rủi ro là gì?' không yêu cầu rủi ro gốc; lệch phiên bản thư viện giữa hai lần dựng là một rủi ro có thật của việc dựng lại, và chính lời giải gọi nó là 'một cơ chế cụ thể gây ra vấn đề đó'. Phương án này không phải một lỗi người học hay mắc mà là một câu trả lời đúng hẹp hơn, nên người hiểu bài bảo vệ được nó. Mức thấp: đây là practicePrompt (hình thành, không vào điểm), và lời giải đã nói thẳng quan hệ giữa hai phương án.",
+    "bang_chung": "practicePrompt.explanation: 'Lựa chọn thứ ba là một cơ chế cụ thể gây ra vấn đề đó' - lời giải thừa nhận phương án nhiễu mô tả một rủi ro có thật."
+  },
+  {
+    "slug": "quy-trinh-phat-hanh-va-quay-lai",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bốn bước thêm cột mới / ghi cả hai / đọc cột mới / xoá cột cũ là mẫu expand-contract để thay hoặc đổi tên một cột. Chính bài đặt tiêu đề flow là 'Đổi tên một cột...'. Còn practicePrompt của bài dạy xoá cột bằng 'bỏ dùng cột trong mã trước, xoá cột ở một lần sau đó'. Bài anh em di-tru-du-lieu-khi-trien-khai cũng gắn trình tự này với việc đổi tên. Như vậy lời giải, realWorldExample và sections[5]-[6] đang gán quy trình đổi tên cho việc xoá cột, tức bài tự mâu thuẫn. Đáp án được chấm vẫn đúng, nên đây là lỗi dạy sai khái niệm chứ không phải chấm sai: Medium.",
+    "bang_chung": "sections[11].title: 'Đổi tên một cột mà lần phát hành nào cũng quay lại được'. practicePrompt.options[0]: 'bỏ dùng cột trong mã trước, xoá cột ở một lần sau đó'. di-tru-du-lieu-khi-trien-khai practicePrompt: 'Bạn cần đổi tên một cột...'"
+  },
+  {
+    "slug": "quy-trinh-phat-hanh-va-quay-lai",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Vì sao phát hành thay đổi nhỏ lại an toàn hơn?' không có chữ 'chính'. Lời giải gọi phương án nhiễu 0 là 'đúng về mặt xác suất': một lần phát hành nhỏ đúng là ít khả năng chứa lỗi hơn, và điều đó góp phần làm từng lần phát hành an toàn hơn. Lập luận 'tổng số lỗi không đổi' chỉ cho thấy đây không phải lý do chính, chứ không làm phương án sai. Người học chọn một lý do đúng mà bị chấm sai trong một quiz có tính điểm. Có thể sửa bằng cách hỏi 'lý do chính' hoặc viết lại phương án nhiễu thành một quan niệm sai.",
+    "bang_chung": "quiz[0].explanation: 'đúng về mặt xác suất nhưng nó không phải lý do chính'. Câu hỏi không giới hạn ở 'lý do chính'."
+  },
+  {
+    "slug": "quy-trinh-phat-hanh-va-quay-lai",
+    "where": "quiz[4]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Khối closing là một phần trong mảng sections, nên nó được hiển thị như thân bài chứ không phải phần ngoài lề. Câu mở đầu của nó, 'Và ở lại theo dõi tỷ lệ lỗi cùng thời gian phản hồi ít nhất vài phút sau khi phát hành', chính là thói quen thứ hai mà sections[9] hứa. keyTakeaways[4] và diagram/summary cũng nhắc lại ý này. Nội dung có được dạy. Chỗ còn lại chỉ là chuyện trình bày: thói quen thứ hai bị tách xa thói quen thứ nhất, cách bởi exercise, flow và phần thẻ git. Đó là lỗi bố cục nhỏ, không phải lỗi 'không dạy'.",
+    "bang_chung": "sections[17] (closing).lines[0]: 'Và ở lại theo dõi tỷ lệ lỗi cùng thời gian phản hồi ít nhất vài phút'. keyTakeaways[4]: 'Ở lại theo dõi vài phút sau khi phát hành'."
+  },
+  {
+    "slug": "https-va-chung-chi-so",
+    "where": "sections[7].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "HSTS chỉ có hiệu lực sau khi trình duyệt đã nhận header qua một kết nối HTTPS. Lần truy cập HTTP đầu tiên của người chưa từng vào trang vẫn có thể bị tấn công (bootstrap/TOFU), và chỉ danh sách preload mới đóng được khe này. Bài nói header này 'đóng nốt khe hở' mà không nêu giới hạn đó, và lặp lại khẳng định ở quiz[2].explanation và keyTakeaways[3]. Lỗi có thật nhưng là phóng đại hoặc bỏ sót: với người đã từng vào trang thì HSTS đúng là đóng được lượt gọi HTTP khi họ gõ địa chỉ không có tiền tố. Không có đáp án nào bị chấm sai, nên Medium thay vì High.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security - 'the initial request is vulnerable to network attacks. Preloading mitigates this problem.'"
+  }
+]

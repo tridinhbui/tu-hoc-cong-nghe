@@ -1,0 +1,104 @@
+{
+  "slug": "mot-dashboard-cho-mot-nguoi-xem-viet-nguoi-do-la-ai",
+  "id": 2650,
+  "unit": "L147-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[0].text",
+      "quote": "Chủ quán hay trưởng nhóm nhờ bạn 'làm cho cái dashboard' mà không nói cần nó để làm gì.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters (cả ba câu), trái luật hình dạng 3 'mỗi ý xuất hiện một lần'; người học đọc cùng đoạn hai lần ở hai vị trí liền nhau.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thành câu mở trực giác (ví dụ chuyện chị Lan mở bảng sáng thứ Hai) và nói bài trả lời câu hỏi gì, giữ whyItMatters như hiện tại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: 'làm giúp cái dashboard' chưa phải là yêu cầu",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; mọi khối sau (scenario, flow, comparison, callout, aiLab, list) đứng dưới heading 'Vấn đề' nên đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2). Phần 'cách làm' và 'giới hạn' không có heading dẫn.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước flow (ví dụ 'Mỗi ô phải nối được với một quyết định') và trước callout (ví dụ 'Hai người xem thì hai trang').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Chọn một người thật sẽ xem bảng của bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước lặp lại đúng bốn bước của flow sections[5] và của diagram, rồi đứng liền closing (hai khối liệt kê liền nhau không đoạn nối, chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói hệ quả/giới hạn (khi người xem không trả lời được câu hỏi quyết định thì làm gì).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nếu bạn bỏ qua câu hỏi về quyết định, bạn sẽ đoán, và đoán nhiều thì ra bảng nhiều ô.",
+      "loai": "su-pham",
+      "vi_sao": "Phần dạy hiển thị chỉ có một paragraph; cơ chế 'ô nối với quyết định' được nêu chứ không giải thích vì sao bảng nhiều ô làm người xem bỏ bảng (chi phí lướt, mất tín hiệu), và không có giới hạn (khi nào bảng tổng quan/giám sát là hợp lý, khi người xem không biết mình quyết định gì). Trực giác bảng đồng hồ xe nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối thứ hai giải thích cơ chế: mỗi ô thừa tốn vài giây lướt và làm loãng ô cần nhìn; nêu một trường hợp giới hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "- Thuê thêm người thời vụ dịp lễ",
+      "loai": "ky-thuat",
+      "vi_sao": "Phần prompt 'good' yêu cầu 'danh sách 6-8 dòng', nhưng phản hồi mô phỏng khi chọn đủ phần tốt chỉ có 5 dòng - phản hồi mẫu không làm đúng điều prompt mẫu đòi.",
+      "nguon": null,
+      "de_xuat": "Thêm 1-3 dòng quyết định vào responses[0] hoặc đổi yêu cầu thành '4-6 dòng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].nodes.good.text",
+      "quote": "Chị thêm một số về món hết hàng. Bạn dựng bảng năm ô",
+      "loai": "bien-tap",
+      "vi_sao": "Tờ phác ở s3 có ba số, chị thêm một số thì thành bốn, nhưng bảng dựng ra 'năm ô' - con số không khớp trong cùng tình huống.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bảng bốn ô' hoặc cho tờ phác có bốn số.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Mỗi người quyết định khác nhau nên cần số khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu đều mở bằng 'Vì...', riêng đáp án đúng không có - một dấu hiệu hình thức cho người đoán. Hai nhiễu ('công cụ chỉ cho phép một người mở mỗi lần', 'sẽ không bao giờ yêu cầu thay đổi') cũng khó coi là sai lầm thật của người học.",
+      "nguon": null,
+      "de_xuat": "Thêm 'Vì' vào đáp án; thay nhiễu bằng sai lầm thật như 'Vì bảng chung cho cả nhóm khó phân quyền xem'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Anh Hiếu được sếp nhờ làm dashboard bán hàng. Anh mở dữ liệu, vẽ tám biểu đồ rồi mới hỏi sếp có cần không.",
+      "loai": "quiz",
+      "vi_sao": "openingQuestion, quiz[0], quiz[2] và practicePrompt cùng kiểm một ý 'hỏi quyết định trước'; năm câu đánh giá chỉ phủ khoảng ba ý, không có câu về xử lý hai người xem (callout) hay về việc nối quyết định mơ hồ thành số.",
+      "nguon": null,
+      "de_xuat": "Đổi practicePrompt thành một ca hai người xem khác quyết định, hoặc một ca quyết định có quá nhiều số.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario chị Lan có ba điểm rẽ với hậu quả cụ thể cho từng lựa chọn sai, và aiLab dạy dùng AI để gợi ý câu hỏi chứ không để AI quyết thay.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ đời thường; nhưng lead chép nguyên whyItMatters và bài chỉ có một heading nên phần thân đọc như chuỗi khối hơn là một lập luận."
+}

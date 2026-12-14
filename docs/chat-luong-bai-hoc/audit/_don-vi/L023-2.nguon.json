@@ -1,0 +1,73 @@
+{
+  "unit": "L023-2",
+  "claims": [
+    {
+      "slug": "goi-api-dau-tien-tu-dong-lenh-toi-ma",
+      "where": "sections[11].task",
+      "quote": "fetch không có tuỳ chọn timeout nào khác, thiếu signal là chờ vô hạn",
+      "claim": "Thiếu signal thì fetch chờ vô hạn",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://github.com/nodejs/undici/blob/main/docs/docs/api/Client.md", "trich": "headersTimeout ... Default: 300e3; bodyTimeout ... Default: 300e3"},
+        {"url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal/timeout_static", "trich": "fetch(url, { signal: AbortSignal.timeout(5000) })"}
+      ],
+      "de_xuat": "Sửa thành: 'fetch chuẩn không có tuỳ chọn timeout; thiếu signal thì có thể treo rất lâu (Node.js mặc định tới 5 phút mới bỏ cuộc)'. Giữ nguyên yêu cầu dùng AbortSignal.timeout(10000).",
+      "ghi_chu": "Node.js fetch chạy trên undici, Agent mặc định có headersTimeout và bodyTimeout 300 000 ms (5 phút), nên không phải chờ vô hạn. Trong Node vẫn chỉnh được qua tuỳ chọn dispatcher riêng của undici, nên 'không có tuỳ chọn timeout nào khác' chỉ đúng với fetch chuẩn. Chưa xác minh được thời gian chờ mặc định của trình duyệt. Bài thực hành vẫn dạy đúng việc dùng signal; chỉ có lý do đưa ra là nói quá. Đã hết lượt WebSearch nên tôi mở thẳng tài liệu chính thức bằng WebFetch."
+    },
+    {
+      "slug": "goi-api-dau-tien-tu-dong-lenh-toi-ma",
+      "where": "realWorldExample.description; sections[6].text; practicePrompt.explanation",
+      "quote": "Có những công cụ tự động quét kho công khai và tìm thấy khoá trong vòng vài phút",
+      "claim": "Khoá lộ trên kho công khai bị công cụ tự động tìm thấy trong vòng vài phút",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.comparitech.com/blog/information-security/github-honeypot/", "trich": "It took just one minute for attackers to find and start abusing"},
+        {"url": "https://www.ndss-symposium.org/ndss-paper/how-bad-can-it-git-characterizing-secret-leakage-in-public-github-repositories/", "trich": "a nearly six-month scan of real-time public GitHub commits"}
+      ],
+      "de_xuat": "Giữ nguyên. Nếu cần trích dẫn thì nêu thí nghiệm bẫy (honeypot): khoá AWS bị khai thác khoảng một phút sau khi lộ.",
+      "ghi_chu": "Nguồn cho mốc 'vài phút' là một thí nghiệm bẫy (Comparitech, nguồn phụ, không phải tài liệu chính thức). Bài NDSS 2019 xác nhận có thể quét commit công khai theo thời gian thực. Trang secret scanning của GitHub và báo cáo GitGuardian 2024 không nêu thời gian phát hiện."
+    },
+    {
+      "slug": "tham-so-bo-loc-va-phan-trang-api",
+      "where": "quiz[0].options[3]",
+      "quote": "Vì nhiều API tính phí theo số bản ghi trả về nên lọc trước sẽ giảm được chi phí",
+      "claim": "Nhiều API tính phí theo số bản ghi trả về",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.apify.com/platform/actors/publishing/monetize", "trich": "generating a single result or starting an Actor"}
+      ],
+      "de_xuat": "Phương án nhiễu này đúng một phần với một số dịch vụ dữ liệu, nên dễ gây tranh cãi. Nên viết lại thành một hiểu lầm sai rõ ràng, giữ độ dài tương đương, ví dụ 'Vì API sẽ báo lỗi nếu bạn tải về nhiều bản ghi hơn số mình thực sự dùng tới'.",
+      "ghi_chu": "Có tồn tại cách tính phí theo kết quả (Apify pay-per-event có thể tính tiền cho từng kết quả; các nhà cung cấp dữ liệu cũng làm vậy). Tôi chưa tìm được nguồn cho thấy 'nhiều' API tính phí theo cách này; phần lớn API phổ biến tính theo lượt gọi. Lời giải chỉ nói về băng thông và không phủ nhận chuyện chi phí, nên người học chọn D cũng có lý lẽ của mình."
+    },
+    {
+      "slug": "tham-so-bo-loc-va-phan-trang-api",
+      "where": "quiz[3].options[0] (đáp án đúng); keyTakeaways[3]",
+      "quote": "Vì nhiều API lặng lẽ cắt bớt kết quả thay vì báo lỗi khi bạn xin quá nhiều",
+      "claim": "Nhiều API lặng lẽ cắt bớt kết quả thay vì báo lỗi khi xin quá giới hạn",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api", "trich": "GitHub does not return an error. Instead, the value is automatically reduced to the maximum."}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể nêu ví dụ GitHub REST: per_page tối đa 100, xin nhiều hơn thì bị kẹp im lặng.",
+      "ghi_chu": "Ví dụ chính thức: GitHub REST API kẹp per_page về 100 mà không báo lỗi."
+    },
+    {
+      "slug": "xac-thuc-khoa-api-va-ma-thong-bao",
+      "where": "quiz[2].options[1]",
+      "quote": "Vì hầu hết dịch vụ đều chặn kỹ thuật việc đăng nhập tự động từ ứng dụng bên thứ ba",
+      "claim": "Hầu hết dịch vụ chặn kỹ thuật việc đăng nhập bằng mật khẩu từ ứng dụng bên thứ ba",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/accounts/answer/6010255", "trich": "Starting January 2025, less secure apps, third-party apps, or devices..."},
+        {"url": "https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online", "trich": "Basic authentication is now disabled in all tenants."}
+      ],
+      "de_xuat": "Với các nhà cung cấp lớn, phương án nhiễu này đúng một phần. Nên viết lại thành một hiểu lầm sai rõ ràng, giữ độ dài tương đương, ví dụ 'Vì mật khẩu của dịch vụ khác không dùng được trên máy chủ đặt ở quốc gia khác'. Cũng có thể giữ ý cũ nhưng nói rõ rằng việc bị chặn chỉ là phụ, không phải lý do gốc.",
+      "ghi_chu": "Google (tài khoản Workspace, từ 01/2025) và Microsoft Exchange Online đã chặn đăng nhập chỉ bằng tên và mật khẩu từ ứng dụng bên thứ ba. Tôi không có nguồn chứng minh 'hầu hết' dịch vụ đều làm vậy. Tuy vậy, với hai nhà cung cấp lớn nhất thì phương án này đúng một phần, nên người học chọn B không hẳn là sai sự thật, dù đáp án A mới nêu đúng lý do gốc."
+    }
+  ]
+}

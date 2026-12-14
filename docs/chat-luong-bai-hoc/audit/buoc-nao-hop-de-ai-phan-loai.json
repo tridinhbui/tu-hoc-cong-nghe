@@ -1,0 +1,111 @@
+{
+  "slug": "buoc-nao-hop-de-ai-phan-loai",
+  "id": 2501,
+  "unit": "L132-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.good.text",
+      "quote": "Bạn báo sếp hai con số: 14/15 khớp sau khi chỉnh, và thư nhiều ý đi về người.",
+      "loai": "ky-thuat",
+      "vi_sao": "Hướng dẫn được chỉnh dựa trên chính 4 thư sai trong 15 thư, rồi đo lại trên đúng 15 thư đó (s1: \"thử lại trên 15 thư đó\"). Con số 14/15 là độ khớp trên tập đã dùng để sửa, nên lạc quan có hệ thống; bài trình bày nó như bằng chứng để báo sếp mà không nêu giới hạn. Mẫu 15 thư cũng quá nhỏ để tỷ lệ 73% có nghĩa chắc chắn, điều bài tự nói với \"ba thư đầu\" nhưng không nói với 15.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: sau khi chỉnh, thử trên một lô thư mới chưa dùng để sửa; và nói rõ 15 thư chỉ đủ để thấy kiểu nhầm, không đủ để chốt tỷ lệ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Thư AI không chắc hoặc dính tiền chuyển cho người quyết định.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dựa vào việc AI tự gán \"Không rõ\" khi \"không chắc\", nhưng không báo rằng mức tự tin AI tự khai không đáng tin (chính bài nói hỏi lại AI chỉ cho \"một câu trả lời tự tin khác\"). Thư nó gán sai một cách tự tin sẽ không đi về người.",
+      "nguon": null,
+      "de_xuat": "Nói rõ \"Không rõ\" chỉ bắt được một phần thư khó; phần còn lại vẫn cần kiểm mẫu định kỳ bằng nhãn tự gán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Bạn nhờ AI gán loại cho 15 yêu cầu mẫu. Cách đánh giá nào đáng tin nhất?",
+      "loai": "quiz",
+      "vi_sao": "Câu quiz này gần trùng câu mở đầu: cùng tình huống, bốn phương án cùng nội dung (tự gán rồi so, đọc lướt, hỏi lại AI, ba thư đầu). Người học trả lời lần hai không học thêm gì.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng mới, vd. cho bảng 5 dòng nhãn người/AI và hỏi kiểu nhầm nào lặp lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "khớp 11 trên 15. Bốn thư lệch đều là thư khách hỏi về chính sách nhưng có chữ 'hoàn tiền'",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu chuyện 11/15 và bốn thư \"hoàn tiền\" xuất hiện ở realWorldExample, sections[6], scenario s1, quiz[1], quiz[3] và practicePrompt; realWorldExample không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một kiểu nhầm khác (vd. thư nhiều ý) để mở rộng thay vì lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Gán một trong 4-5 nhãn cho một thư là việc có khuôn: kết quả đối chiếu được, sai thì người xem phát hiện trong vài giây.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nêu \"từ khoá đánh lừa\" là kiểu nhầm chính nhưng không giải thích vì sao mô hình bị từ khoá kéo (bám vào tín hiệu bề mặt khi hướng dẫn thiếu ví dụ phân biệt), nên cách sửa \"thêm ví dụ\" chỉ được nêu, không được lý giải.",
+      "nguon": null,
+      "de_xuat": "Thêm hai câu giải thích vì sao ví dụ đối lập (thư có chữ \"hoàn tiền\" nhưng là hỏi chính sách) sửa được kiểu nhầm này.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Còn bỏ qua một lỗi lặp lại thì tỷ lệ sai sẽ âm thầm giữ nguyên.",
+      "loai": "bien-tap",
+      "vi_sao": "Đề nói một thư sai, phương án nói \"chỉ một thư sai\", nhưng lời giải gọi đó là \"lỗi lặp lại\" mà đề không cho biết.",
+      "nguon": null,
+      "de_xuat": "Sửa đề thành \"AI gán 'khiếu nại' cho các thư có chữ 'hoàn tiền'...\" để khớp lời giải.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Để tên loại ngắn gọn cho đẹp bảng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, gần như vô lý; bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận thật, vd. \"Để AI không phải đọc hết nội dung thư mới gán được\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1].options",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 11/12=91,7%→92%; 4/15=26,7%→27%; 11/15=73,3%; 11/16=68,75%→69%."
+    },
+    {
+      "where": "sections[9].nodes.s1.choices[0].label",
+      "ket_qua": "khop",
+      "ghi_chu": "4/15 ≈ 27% sai, khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab lắp prompt (danh sách đóng, nhãn \"Không rõ\", bảng 3 cột) cho thấy trực tiếp mỗi lựa chọn đổi đầu ra thế nào, và ranh giới \"gán nhãn được, quyết định tiền thì không\" được giữ nhất quán.",
+  "giong_van": "Giọng gần gũi, câu ngắn, phép so người phân thư hợp, nhưng một câu chuyện 11/15 bị kể lại ở quá nhiều trường."
+}

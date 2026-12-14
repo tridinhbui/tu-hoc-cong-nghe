@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "xuat-nhap-du-lieu-ra-file-de-khong-bi-nhot",
+    "where": "quiz[2].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi chỉ hỏi đúng một ánh xạ: chữ có dấu vỡ thành ký tự lạ thì thường là lỗi gì. Thân bài dạy đúng ánh xạ đó trong khối aiLab spotError. Câu 'Chữ tiếng Việt trong cột Họ tên hiển thị đầy đủ dấu' có lời báo 'bạn thấy chữ bị vỡ thành ký tự lạ. Đây là lỗi bảng mã', và AiLabBlock.tsx hiện lời báo này cho mọi câu sai sau khi nộp, nên người học nào làm khối thực hành đều đọc được nó. Câu hỏi không hỏi cơ chế (UTF-8, BOM) hay cách sửa, nên việc thân bài không dạy những thứ đó không làm câu này thành câu trả lời bằng loại trừ. Explanation còn định nghĩa bảng mã là 'cách lưu ký tự' và tách nó khỏi lỗi thiếu phông (ô vuông), về kỹ thuật là đúng. Điểm còn lại là chuyện nên dạy sâu hơn, không phải lỗi của câu hỏi.",
+    "bang_chung": "lib/lessons-data/xuat-nhap-du-lieu-ra-file-de-khong-bi-nhot.json sections[5] (aiLab) segments[3].error: 'Sai: bạn thấy chữ bị vỡ thành ký tự lạ. Đây là lỗi bảng mã, chưa được xử lý.'; components/lesson-blocks/AiLabBlock.tsx:257 hiện s.error cho từng câu sai."
+  },
+  {
+    "slug": "du-an-nho-cong-cu-co-nho-lai-du-lieu-sau-khi-tat-may",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án được chọn (tải lại trang không mô phỏng việc đóng hẳn) vẫn đúng. Chỗ sai chỉ là cơ chế nêu trong explanation. Chính bài này dùng 'bộ nhớ của trang' (bảng feynman, hàng 'Đang dùng') để chỉ dữ liệu đang sống trong trang, và bài 11 dùng 'Bộ nhớ tạm của trang web' theo nghĩa tương tự. Đọc theo từ vựng của chính bài, câu 'tải lại trang có thể vẫn giữ trạng thái trong bộ nhớ tạm của trang' ngụ ý trạng thái trong bộ nhớ sống qua tải lại, mà điều đó sai: tải lại xoá trạng thái JS (bài 235 viết 'biến toàn cục mất ngay khi tải lại trang'). Thứ thật sự sống qua tải lại rồi mất khi đóng tab hoặc trình duyệt là sessionStorage, theo MDN. Vẫn có thể đọc hào phóng 'bộ nhớ tạm của trang' là bộ nhớ phiên, nên đây là câu chữ không chính xác chứ không phải một khẳng định sai hoàn toàn. Hệ quả thực tế cũng thấp: phép thử đóng hẳn mà bài dạy bắt được đúng trường hợp AI dùng sessionStorage, nên người học vẫn chẩn đoán được bằng phép thử. Mức High là thổi phồng.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage: 'survives over page reloads and restores'; 'Closing the tab/window ends the session'. lib/lessons-data/luu-du-lieu-tren-trinh-duyet.json quiz explanation: 'biến toàn cục mất ngay khi tải lại trang'. Bài 2554 sections[1] rows[0]: 'Dữ liệu còn trong bộ nhớ của trang'."
+  },
+  {
+    "slug": "du-an-nho-cong-cu-co-nho-lai-du-lieu-sau-khi-tat-may",
+    "where": "realWorldExample.description",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Theo cách hiểu thông thường, tải lại trang không đóng trang hay tab, nên 'chỉ giữ dữ liệu khi trang còn mở' không mâu thuẫn với việc dữ liệu còn sau khi tải lại. Mô tả này khớp gần như từng chữ với định nghĩa của MDN về sessionStorage: sống chừng nào tab còn mở, qua được các lần tải lại, mất khi đóng tab. Đó cũng chính là triệu chứng người audit cho là đúng (bộ nhớ phiên), và khớp với khối aiLab ('hiện chỉ giữ dữ liệu khi trang còn mở') cùng scenario s1→s2 (tải lại còn, đóng hẳn thì trống). Bài này thuộc track personal, viết cho người không lập trình, và mô hình nó dạy (còn khi trang mở, mất khi đóng) là đúng.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage: 'A page session lasts as long as the tab or the browser is open'. Bài 2554 sections[6] s1: 'bấm tải lại thì dữ liệu còn'; s2: 'Sau khi đóng hẳn và mở lại, bảng trống'."
+  },
+  {
+    "slug": "nhoi-nguoi-dung-that-thu-mot-cong-cu-trong-mot-buoi",
+    "where": "quiz[3].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Con số có trong nội dung bài mà người học được xem: keyTakeaways[3] 'Ba đến năm người, mỗi người thử riêng, là đủ cho công cụ nhỏ'. LessonPageClient.tsx hiện toàn bộ keyTakeaways trên trang bài học (dòng 542-548), còn quiz nằm ở sidebar của cùng trang. Ý lặp lại cũng có trong thân bài: scenario 'thử lại với người thứ hai', và nhánh bad_blame 'người thứ hai, rồi người thứ ba cũng tưởng ô đó tự điền'. Đáp án cũng khớp quy tắc kiểm thử khả dụng phổ biến (khoảng năm người). Có thể góp ý là nên đưa con số vào sections, nhưng câu hỏi không kiểm một điều bài không dạy.",
+    "bang_chung": "lib/lessons-data/nhoi-nguoi-dung-that-thu-mot-cong-cu-trong-mot-buoi.json keyTakeaways[3]; sections[7].nodes.bad_blame.text: 'người thứ hai, rồi người thứ ba cũng tưởng ô đó tự điền'; components/LessonPageClient.tsx:542-548 render lesson.keyTakeaways."
+  }
+]

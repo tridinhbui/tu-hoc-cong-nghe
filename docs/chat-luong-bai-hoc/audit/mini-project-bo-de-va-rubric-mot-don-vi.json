@@ -1,0 +1,130 @@
+{
+  "slug": "mini-project-bo-de-va-rubric-mot-don-vi",
+  "id": 2029,
+  "unit": "L084-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].segments[3].text",
+      "quote": "Rubric - tiêu chí 1: nêu đủ ba trạng thái và một ví dụ cho mỗi trạng thái.",
+      "loai": "dap-an",
+      "vi_sao": "Đề câu 1 chỉ hỏi 'Kể tên ba trạng thái của nước.', không đòi ví dụ, nên phần 'một ví dụ cho mỗi trạng thái' của tiêu chí này không có câu nào trong đề đo. Theo đúng nguyên tắc bài dạy (quiz[1]: tiêu chí đòi ví dụ mà đề không đòi thì đề và rubric lệch nhau), đây là một dòng lệch, nhưng aiLab không gắn error cho nó. Người học áp dụng đúng bài sẽ bấm dòng này và bị coi là bấm sai.",
+      "nguon": null,
+      "de_xuat": "Hoặc sửa đề câu 1 thành 'Kể tên ba trạng thái của nước và cho một ví dụ mỗi trạng thái', hoặc bỏ vế 'và một ví dụ cho mỗi trạng thái' khỏi tiêu chí 1, để dòng này thật sự khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s1.choices[1].label",
+      "quote": "Dán ba mục tiêu, nhờ AI soạn đề trước, rồi dùng đề đó để làm rubric",
+      "loai": "su-pham",
+      "vi_sao": "Lối 'đúng' của scenario dựng rubric từ đề, trong khi flow bước 3 dạy 'Tiêu chí lấy từ ba mục tiêu' và câu mở đầu coi 'rubric và nhận xét làm theo đề' là phương án sai. Người học nhận hai thông điệp ngược nhau về nguồn của rubric.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành '... nhờ AI soạn đề trước, rồi làm rubric từ chính ba mục tiêu ấy và đối chiếu với đề'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].segments[5].error",
+      "quote": "tỉ lệ 30% là AI tự thêm",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài trình bày tỉ lệ 30% câu vận dụng như con số AI bịa. Theo hiểu biết của người audit, văn bản hướng dẫn của Bộ GD&ĐT về kiểm tra định kỳ (Công văn 7991/BGDĐT-GDTrH, 12/2024) có nêu tỉ lệ mức độ khoảng 40% biết, 30% hiểu, 30% vận dụng; nếu đúng, ví dụ này dạy giáo viên coi một tỉ lệ có thật là bịa. Cách xử lý bài dạy (kiểm với tổ chuyên môn) vẫn đúng; chỉ ví dụ con số là đáng ngờ.",
+      "nguon": null,
+      "de_xuat": "Tra văn bản hiện hành; nếu tỉ lệ 30% đúng là có trong hướng dẫn, đổi ví dụ sang một con số/quy định rõ ràng không tồn tại, hoặc chuyển trọng tâm sang 'AI nêu quy định mà không dẫn văn bản'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi mỗi thứ đều dán ba mục tiêu ở đầu, AI ít có cơ hội đi lạc sang chủ đề khác.",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài chỉ có một heading và một paragraph ba câu; cơ chế 'đề - rubric - nhận xét cùng đo một mục tiêu' được nêu, không được giải thích (vì sao lệch làm điểm mất nghĩa, khi nào một mục tiêu không đo được bằng câu trắc nghiệm mà cần bài làm, giới hạn của việc AI soạn từng ô). Phần lớn lập luận chỉ hiện ra qua lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading-mệnh đề và hai paragraph nối nhau: ví dụ một em đạt điểm cao ở đề nhưng thấp ở rubric vì hai bên đo hai thứ, và một giới hạn (mục tiêu 'giải thích' cần câu tự luận chứ không phải trắc nghiệm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết ba mục tiêu, dán vào đầu mọi yêu cầu gửi AI.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại gần nguyên văn năm bước của flow ở sections[4] (vd. 'Dán chúng vào đầu mọi yêu cầu gửi AI.'), và đứng liền khối closing mà không có paragraph nối - vi phạm luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói hệ quả của việc làm thử cả chuỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Ba thứ (đề, rubric, nhận xét) cùng xuất phát từ ba mục tiêu.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'mọi thứ xuất phát từ ba mục tiêu' lặp ở lead ('mọi mảnh đều xuất phát từ ba mục tiêu'), summary.keyIdea, closing[0], diagram, feynman.oneLiner và quiz[0] mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một trường; các trường sau thêm góc nhìn khác (cách phát hiện lệch, chi phí của lệch).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_all.text",
+      "quote": "Khi chấm bạn phải bỏ hai dòng và chấm theo cảm nhận.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu trước chỉ nêu một tiêu chí lệch (tiêu chí về biểu đồ) nhưng hệ quả lại là bỏ 'hai dòng'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'bỏ dòng đó' hoặc nêu tiêu chí lệch thứ hai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "nháp rubric bốn mức và ba nhận xét mẫu",
+      "loai": "bien-tap",
+      "vi_sao": "Bài dạy 'một nhận xét mẫu cho mỗi mức' (application, quiz[2]); rubric bốn mức thì cần bốn nhận xét mẫu, nhưng realWorldExample và nút good của scenario đều nói ba.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bốn nhận xét mẫu, mỗi mức một' ở cả realWorldExample và sections[8].nodes.good.text.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Cần thêm tiêu chí vào đề để rubric có thêm chỗ dùng trong mọi bài",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu khó hiểu ('thêm tiêu chí vào đề') và không phải sai lầm người học thật sự mắc; câu hỏi hỏi 'Vấn đề là gì?' nhưng ba nhiễu là cách sửa. Cùng câu có nhiễu gần vô nghĩa 'Không có vấn đề, rubric có thể dài hơn đề'; quiz[0].options[3] ('Để AI có ít chữ hơn phải đọc...') cũng là nhiễu bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Tiêu chí đó quá khó với học sinh lớp 6 nên cần hạ mức' hoặc 'Đề thiếu câu trắc nghiệm nên rubric không dùng được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Gửi cho học sinh xem trước để các em góp ý hoàn toàn",
+      "loai": "bien-tap",
+      "vi_sao": "'góp ý hoàn toàn' là tiếng Việt không tự nhiên; ý cũng là nhiễu rơm (không giáo viên nào gửi đề cho học sinh trước).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Nhờ một đồng nghiệp đọc lướt đề rồi dùng luôn, không chấm thử bài mẫu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "lib/lessons-data/mini-project-bo-de-va-rubric-mot-don-vi.json", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; chỉ kiểm tệp JSON hợp lệ bằng python3 -m json.tool."}
+  ],
+  "cau_can_tra_nguon": [
+    "Hướng dẫn: theo quy định, đề kiểm tra phải có 30% câu vận dụng. — Công văn 7991/BGDĐT-GDTrH (2024) hoặc văn bản hiện hành có quy định tỉ lệ mức độ vận dụng khoảng 30% cho đề kiểm tra định kỳ THCS không? Nếu có, ví dụ 'AI tự thêm' gây hiểu nhầm."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu hỏi quiz đều là tình huống áp dụng (câu lệch mục tiêu, quy định AI bịa, bước làm thử cả chuỗi) và aiLab cho người học soát đúng loại lỗi bài dạy.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ gần với giáo viên; nhưng bài chỉ có một heading nên đọc như danh sách bước hơn là một lập luận, và ý 'xuất phát từ ba mục tiêu' lặp lại ở nhiều trường."
+}

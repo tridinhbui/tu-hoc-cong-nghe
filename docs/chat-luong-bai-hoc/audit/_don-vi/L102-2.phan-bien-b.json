@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "bien-tap-viet-lai-cung-y-cho-tung-doi-tuong",
+    "where": "sections[5].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Không bác bỏ được. Task chỉ cho: thứ Sáu 9 giờ, Hội trường A, lý do phòng cũ có việc đột xuất. Phần 'audience' tốt chỉ dặn 'nhân viên xác nhận dự', không nêu hạn. Phần 'limit' tốt dặn 'chỗ nào thiếu thông tin thì ghi [cần bổ sung]'. Vậy bản 'đạt' lẽ ra phải ghi hạn xác nhận là [cần bổ sung] hoặc bỏ hạn; '17 giờ thứ Tư' là AI tự đặt, đúng lỗi bài này (flow bước 4, callout 'không thêm cam kết') và bài kế (quiz[3]: 'không tự đặt hạn, chưa có thì ghi [cần bổ sung]') dạy bắt. Kịch bản s1 có 'trước 16 giờ' nhưng đó là hạn gửi thông báo, không phải hạn xác nhận, nên không làm nguồn cho chi tiết này. Hạ xuống Medium: không chấm sai người học nào (prompt lab không chấm phản hồi), nhưng bản mẫu lý tưởng làm mẫu đúng lỗi bài dạy tránh.",
+    "bang_chung": "lib/lessons-data/bien-tap-viet-lai-cung-y-cho-tung-doi-tuong.json: task = 'dời sang thứ Sáu 9 giờ, phòng Hội trường A, vì phòng cũ có việc đột xuất'; parts[2].options[1] (good) = '...chỗ nào thiếu thông tin thì ghi [cần bổ sung]'; responses[0] (requires facts+audience+limit) = 'Bạn xác nhận tham dự trước 17 giờ thứ Tư.' Không chỗ nào khác trong task/parts nhắc thứ Tư hay 17 giờ."
+  },
+  {
+    "slug": "bien-tap-du-an-nho-mau-email-noi-bo-mot-trang",
+    "where": "sections[5].segments[4].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Không bác bỏ được. Task nêu nội dung đưa vào chỉ gồm: nhắc phòng Kinh doanh nộp báo cáo tháng, hạn chưa quyết, người nhận là trưởng nhóm; và bảo 'đánh dấu những câu AI tự thêm'. Nơi nộp 'hộp thư chung của phòng' không có trong nội dung đưa vào, là thông tin thực tế AI tự điền (cùng loại với hạn tự đặt ở segments[3]). Segment này thiếu trường error, nên trong SpotErrorLab nếu người học đánh dấu nó thì nhãn hiện ra là c.spotFalse = 'Đoạn này đúng' và được đếm là 'đoạn đúng bị đánh dấu nhầm'. Người học vẫn qua (falseFlags <= 1) nên không mất điểm, vì vậy hạ xuống Medium: phản hồi dạy sai đúng kỹ năng bài muốn rèn, nhưng không chặn việc qua bài.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx:192-193 'falseFlags = ...segments[i]?.error === undefined'; 'ok = caught === errorIdx.length && falseFlags <= 1'; :238 label c.spotFalse; lib/i18n/dictionaries/sections/lesson-block-practice.ts:29 spotFalse: 'Đoạn này đúng'. JSON segments[4] = {'text': 'Báo cáo gửi về hộp thư chung của phòng.'} không có 'error'."
+  }
+]

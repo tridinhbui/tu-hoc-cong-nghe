@@ -1,0 +1,130 @@
+{
+  "slug": "di-tru-he-thong-cay-da-bop-nghet",
+  "id": 1106,
+  "unit": "L045-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Ba lý do kia đều thật và đều làm mọi thứ tệ hơn, nhưng chúng là hệ quả.",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải tự nhận ba nhiễu đều thật trong khi câu hỏi 'Vì sao ... hay thất bại?' không giới hạn 'nguyên nhân gốc'. Thêm nữa, bài di-tru-lon-bop-nghet-dan khoá đúng 'hành vi nhỏ không ai nhớ' là lý do chính, gần với openingOptions[2] mà bài này coi là nhiễu.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'nguyên nhân gốc' và viết nhiễu là sai lầm thật; thống nhất với bài 116 (đích di chuyển + hành vi ẩn).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "nên đổi định tuyến một phần là một dòng cấu hình - và quay lại cũng vậy",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: quay lại chỉ là một dòng khi phần mới không ghi dữ liệu. Một khi hệ thống mới đã ghi dữ liệu mà hệ thống cũ không có, đổi định tuyến về không đủ - cần đồng bộ hoặc chuyển ngược dữ liệu. Bài không nói giới hạn này (chỉ quiz[0].explanation nhắc 'đồng bộ dữ liệu là vấn đề riêng').",
+      "nguon": null,
+      "de_xuat": "Nêu điều kiện: quay lại một dòng đúng với phần chỉ đọc; phần có ghi cần kế hoạch dữ liệu (ghi kép, đồng bộ) trước khi chuyển.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Phần ít người dùng nhất, vì nếu có sự cố thì ảnh hưởng sẽ nhỏ nhất",
+      "loai": "quiz",
+      "vi_sao": "Bắt đầu bằng phần ít lưu lượng, rủi ro thấp là lời khuyên phổ biến cho lát cắt đầu; người hiểu bài bảo vệ được nó, và lời giải không bác.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu sai rõ hơn hoặc bác trong explanation (ít người dùng không có nghĩa dễ, có thể phụ thuộc nhiều).",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Nền tảng nâng cao, Bài 6: Di trú hệ thống - cây đa bóp nghẹt",
+      "loai": "bien-tap",
+      "vi_sao": "Tên khuôn mẫu gốc 'Strangler Fig' không xuất hiện ở đâu; 'cây đa bóp nghẹt', 'khuôn hình', 'lớp trung gian' (facade/proxy) là dịch tự chế nên người học không tra được tài liệu ngoài.",
+      "nguon": null,
+      "de_xuat": "Ghi 'Strangler Fig pattern' ở lead và 'lớp trung gian (proxy/facade)' ở lần đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.text",
+      "quote": "Phần còn lại nằm nguyên đó mãi - và trạng thái nửa vời tệ hơn cả hai phương án ban đầu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối, và căng với bài di-tru-lon-bop-nghet-dan vốn dạy mỗi bước phải 'có giá trị ngay cả khi dừng ở đó'. Câu này cũng lặp ở quiz[3].explanation, practicePrompt.explanation và scenario.",
+      "nguon": null,
+      "de_xuat": "Nêu điều kiện (tệ hơn khi phần còn lại vẫn cần bảo trì song song) và nối với ý mỗi bước phải có giá trị riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "là kế hoạch thất bại thường xuyên nhất trong nghề",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định thống kê không nguồn ('thường xuyên nhất trong nghề', 'tỷ lệ thành công cao hơn hẳn').",
+      "nguon": null,
+      "de_xuat": "Làm mềm câu hoặc dẫn nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Hệ thống mới bị ràng buộc bởi thiết kế của hệ thống cũ nên không tối ưu được",
+      "loai": "quiz",
+      "vi_sao": "Ràng buộc giao diện/dữ liệu chung với hệ thống cũ là một cái giá thật của cách này, và 'chi phí hạ tầng tăng' cũng đúng một phần; lời giải chỉ bác phương án lớp trung gian.",
+      "nguon": null,
+      "de_xuat": "Bác hai nhiễu còn lại trong explanation hoặc viết chúng sai rõ hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Đặt một lớp trung gian ở trước hệ thống cũ, nhận mọi yêu cầu.",
+      "loai": "su-pham",
+      "vi_sao": "Không có giới hạn của khuôn mẫu: khi nào không dùng được (không chặn được lời gọi, chia sẻ cơ sở dữ liệu), chạy song song so kết quả, chuyển dữ liệu; flow sections[10] lặp lại list này.",
+      "nguon": null,
+      "de_xuat": "Thay list hoặc flow bằng đoạn nói khi nào khuôn mẫu không áp được và vấn đề dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Về thứ tự: đội đã quen thì chuyển phần khó trước",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc chọn phần khó/dễ trước mà quiz[4] hỏi chỉ được nói ở closing và realWorldExample; scenario chỉ minh hoạ mà không nêu lý do.",
+      "nguon": null,
+      "de_xuat": "Đưa lý do vào thân bài, cạnh scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Viết lại một hệ thống rồi chuyển đổi trong một đêm là kế hoạch thất bại thường xuyên nhất trong nghề — có số liệu nào?",
+    "nó có tỷ lệ thành công cao hơn hẳn — nguồn đo tỷ lệ thành công?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "di-tru-lon-bop-nghet-dan",
+      "noi_dung": "Bài 116 khoá 'hệ thống cũ chứa vô số hành vi nhỏ mà không ai còn nhớ' là lý do chính viết lại thất bại; bài này coi 'thiếu những tính năng nhỏ người dùng đã quen' là hệ quả, đích di chuyển mới là gốc. Bài 116 dạy mỗi bước phải có giá trị khi dừng; bài này nói trạng thái nửa vời tệ hơn cả hai."
+    }
+  ],
+  "diem_manh": "Flow /tra-cuu cụ thể và scenario ba tầng dạy đúng các quyết định: trung gian thay viết lại, ghi ngày kết thúc, chọn phần chỉ đọc trước.",
+  "giong_van": "Mạch lập luận rõ, câu tự nhiên, nhưng thiếu thuật ngữ gốc Strangler Fig và cùng câu 'tệ hơn cả hai phương án' lặp bốn lần."
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "du-an-thi-diem-nho-hai-tuan-hai-nguoi-mot-viec",
+  "id": 2414,
+  "unit": "L123-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Báo cáo đúng số đo được, nói rõ chưa kết luận và đề xuất kéo dài có mốc mới",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án đúng thưởng việc kéo dài khi 'tiết kiệm ít', trong khi chính bài dạy mốc dừng là 'Nếu tiết kiệm dưới mức đặt ra thì dừng' (sections[1].rows[2]) và callout sections[7] nói tới mốc mà tìm lý do đi tiếp thì thí điểm mất ý nghĩa; scenario s2→good cũng thưởng 'thêm một tuần với mốc mới'. Người học áp đúng callout không có phương án 'dừng theo mốc' để chọn, và bài kế tiếp (2415) lại dạy đạt dưới hai ngưỡng thì bỏ.",
+      "nguon": null,
+      "de_xuat": "Phân biệt rõ trong câu hỏi 'dữ liệu chưa đủ để đối chiếu mốc' (kéo dài hợp lý) với 'đã dưới mốc dừng' (dừng), và thêm một phương án 'dừng theo mốc đã viết' cho trường hợp sau; sửa callout cho nhất quán.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Kết quả thay đổi là do công cụ, không bị lẫn với nhiều yếu tố khác",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy vì sao chọn một việc (paragraph sections[3] chỉ ghi 'Một: việc nào.'; flow chỉ ghi 'Chọn một việc'), lý do chỉ xuất hiện ở lời giải quiz - khái niệm bị hỏi mà không dạy. Thêm nữa, đáp án khẳng định quy nhân quả chắc chắn từ đo trước-sau trên hai người, trong khi hiệu ứng mới lạ, khối lượng việc thay đổi theo tuần vẫn lẫn vào.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một đoạn giải thích một việc giúp tách tác động khỏi yếu tố khác và giới hạn của đo trước-sau với hai người; viết đáp án thành 'Ít yếu tố lẫn vào hơn, nên dễ thấy khác biệt có phải do công cụ'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[1]",
+      "quote": "Kết thúc chặng: bạn đã biết cách nghe tin công cụ mới, thử, cân nhắc và đề xuất mà không chạy theo.",
+      "loai": "bien-tap",
+      "vi_sao": "Đây là Bài 15 của Chặng 50; chặng còn ít nhất các bài 2415-2419 (Bài 16 trở đi, trong lib/ai-work-lessons/s50-d.ts), nên câu 'Kết thúc chặng' và 'Bây giờ là bước cuối' ở lead đều sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu nối nội dung sang bài sau: quyết định dùng, bỏ hay cho thêm thời gian bằng ngưỡng viết trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một: việc nào. Hai: ai thử. Ba: thời gian và mốc dừng. Bốn: cách đo trước và sau. Năm: dữ liệu nào được dùng và ai đã duyệt.",
+      "loai": "su-pham",
+      "vi_sao": "Năm phần chỉ được liệt kê, không phần nào nói vì sao cần (vì sao mốc dừng phải viết trước, vì sao đo trước khi thử); bài cũng không nói giới hạn của thí điểm hai người (mẫu nhỏ, hiệu ứng mới lạ). Paragraph rồi flow năm bước khác năm phần này, gây hai danh sách năm mục không khớp nhau.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành 2-3 paragraph nối nhau giải thích lý do của mốc dừng và đo trước, kèm một câu về giới hạn của mẫu hai người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6]",
+      "quote": "Viết kế hoạch đủ năm phần trên một trang.",
+      "loai": "bien-tap",
+      "vi_sao": "List đứng liền sau comparison không có đoạn nối (chuẩn mục 2 luật 1), lặp lại keyTakeaways gần nguyên văn; cấu trúc lead→feynman→heading→paragraph đánh số→flow→comparison→list→callout giống hệt bài 2413.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph nói điều mới, hoặc bỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Họ đo số phút soạn mỗi email trước và sau.",
+      "loai": "bien-tap",
+      "vi_sao": "Công cụ trong ví dụ là 'tóm tắt email nhà cung cấp' nhưng phép đo lại là số phút 'soạn' email - hai việc khác nhau, nên ví dụ tự lệch thước đo.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'số phút đọc và tóm tắt mỗi email'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì công cụ AI chỉ làm được duy nhất một việc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không ai tin (cùng 'Vì làm một việc thì chắc chắn thành công'); ở quiz[3] hai nhiễu 'Làm tròn số lên...' và 'Không báo cáo gì...' là lựa chọn gian lận bị loại ngay, biến câu bốn phương án thành hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì một việc thì cần ít tài khoản hơn, nên rẻ hơn' hoặc 'Vì nhiều việc thì thí điểm phải kéo dài hơn hai tuần'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một thí điểm giới hạn cho bạn số thật để nói chuyện với sếp, và cho sếp một quyết định nhỏ dễ đồng ý thay vì một quyết định lớn dễ từ chối.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'quyết định nhỏ dễ đồng ý + số thật' lặp ở explanation, summary.keyIdea, comparison.right, practicePrompt.explanation và closing mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea/closing để thêm góc mới, vd. thí điểm cũng là cách biết khi nào dừng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại (15−9)/15=40%, 9/15=60%, 15−9=6, 6/9≈66,7%≈67%: khớp các phép tính ghi kèm; bài không có khối code/exercise."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "quyet-dinh-dung-bo-hay-cho-them-thoi-gian-bang-ba-dau-hieu",
+      "noi_dung": "Bài này thưởng 'đề xuất kéo dài có mốc mới' khi tiết kiệm ít; bài 2415 dạy đạt một hoặc không ngưỡng nào thì bỏ, chỉ đạt hai mới thêm hai tuần. Bài này đặt thí điểm là hai người, trong khi bài 2415 đặt ngưỡng thói quen 'ít nhất ba người tự dùng'."
+    }
+  ],
+  "diem_manh": "Khung thí điểm một việc - hai người - hai tuần cụ thể, có bước đo trước, chọn một người hào hứng một người thận trọng, và nhắc hỏi IT về dữ liệu.",
+  "giong_van": "Câu ngắn và dễ đọc, nhưng thân bài là các danh sách đánh số dưới một heading nhãn, và closing nói sai vị trí bài trong chặng."
+}

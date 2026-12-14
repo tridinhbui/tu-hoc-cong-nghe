@@ -1,0 +1,21 @@
+{
+  "unit": "L018-4",
+  "claims": [
+    {
+      "slug": "tong-on-chang-javascript",
+      "where": "sections[9] (paragraph) và realWorldExample.description",
+      "quote": "Đó là phạm vi công việc của một vị trí lập trình viên giao diện mức đầu vào",
+      "claim": "Ứng dụng web dựng bằng HTML/CSS/JS thuần (giao diện thích ứng, fetch, lưu lựa chọn, triển khai) tương đương phạm vi công việc của vị trí lập trình viên giao diện mức đầu vào năm 2026.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://roadmap.sh/frontend",
+          "trich": "Having a go-to frontend framework (like React or Vue)"
+        }
+      ],
+      "de_xuat": "Làm mềm câu: nói đây là nền tảng cốt lõi mà vị trí giao diện đầu vào đòi hỏi, và nêu rõ tin tuyển dụng thường yêu cầu thêm một framework (React/Vue), TypeScript và kiểm thử cơ bản - thay vì khẳng định đã đủ phạm vi công việc.",
+      "ghi_chu": "Không tìm được nguồn thị trường tuyển dụng 2026 đủ tin (ngân sách WebSearch của lượt đã hết trước khi tìm được kết quả nào). Chỉ mở được roadmap.sh/frontend (lộ trình cộng đồng, không phải dữ liệu tuyển dụng): trang này liệt kê framework như React/Vue và 'Testing and debugging' là mục kỹ năng của lập trình viên giao diện, gợi ý khẳng định trong bài có thể nói quá. Nhưng chưa có bằng chứng thị trường nên không hạ thành sai."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "luong-tu-dong-so-voi-macro-va-nhac-viec",
+    "where": "quiz[4].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc cho rằng tiêu chí tần suất/chi phí dựng-bảo trì không được dạy, nhưng người học có thấy nó trước khi làm quiz. (1) keyTakeaways[2] 'Việc hiếm làm thường chỉ cần lời nhắc kèm ghi chú các bước' và summary.commonMistake không chỉ nằm ở thẻ tóm tắt cuối bài: LessonPageClient.tsx in keyTakeaways.slice(0,3) cùng commonMistake ngay trong khối Feynman của thân bài, trước LessonSections và trước quiz. (2) Phần thân bài cũng dạy nguyên tắc chi phí dựng và bảo trì: whyItMatters 'Chọn sai công cụ tốn nhiều giờ dựng mà không ai dùng'; lead 'chọn đúng công cụ trước khi bỏ công dựng'; bước 1 của flow 'Đừng dựng thứ phức tạp hơn vấn đề'; khối comparison 'Công cụ nhỏ nhất đủ dùng. Dễ bảo trì' đối với 'Nhiều thứ phức tạp phải chăm sóc'; scenario s_over (mất hai ngày dựng luồng cho một việc mà lời nhắc là đủ). Từ đó suy ra được đáp án cho một việc làm ba lần mỗi năm. Các phương án nhiễu (0, 2, 3) mâu thuẫn với 'công cụ nhỏ nhất đủ làm việc', nên không có phương án nào khác cũng đúng. Câu đang chấm theo đúng tinh thần của bài. Lỗi còn lại chỉ là chuyện trình bày: cụm 'việc hiếm làm' chưa có câu riêng trong heading/paragraph. Mức Low, không phải High.",
+    "bang_chung": "lib/lessons-data/luong-tu-dong-so-voi-macro-va-nhac-viec.json: keyTakeaways[2]; sections[4] flow step 1 detail 'Đừng dựng thứ phức tạp hơn vấn đề'; sections[6] comparison 'Công cụ nhỏ nhất đủ dùng. Dễ bảo trì'. components/LessonPageClient.tsx dòng 446: (lesson.keyTakeaways ?? []).slice(0, 3) và dòng 464: lesson.summary?.commonMistake, cả hai được dựng trong khối Feynman trước LessonSections/quiz."
+  }
+]

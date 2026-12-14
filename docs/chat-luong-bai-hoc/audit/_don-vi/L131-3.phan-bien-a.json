@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "gio-yen-tinh-khong-nhan-tin-ban-dem",
+    "where": "sections[4].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc đúng chữ, flow có lỗi logic thật: bước 3 chỉ gửi ngay khi 'trong khung VÀ không nhạy cảm', bước 4 hoãn mọi tin ngoài khung. Như vậy mã xác thực lúc 22 giờ bị hoãn, còn mã lúc 10 giờ không thuộc nhánh nào. Điều kiện bị đảo: ý đúng phải là 'trong khung HOẶC là tin ngoại lệ thì gửi ngay'. Dù vậy, nói flow là 'khối duy nhất mô tả cơ chế' là thổi phồng. Feynman (hàng 'Việc gấp' / 'Tin ngoại lệ như mã xác thực'), comparison ('Mã xác thực là ngoại lệ'), list bước 2, scenario và quiz[3] đều nói rõ ngoại lệ, và nói nhất quán với nhau. Người học đọc hết bài vẫn nắm được quy tắc. Lỗi nằm ở sơ đồ chứ không ở thông điệp, nên hạ xuống Medium.",
+    "bang_chung": "Chạy verify-run/L131-3-a/flow.py mô phỏng đúng bước 3-4: (10,thường)->gửi ngay; (23,thường)->hoãn; (22,OTP)->hoãn (buoc 4); (10,OTP)->KHONG CO NHANH. sections[6].left: 'Mã xác thực là ngoại lệ'."
+  },
+  {
+    "slug": "tranh-bi-danh-dau-thu-rac-khi-gui-hang-loat",
+    "where": "explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu được trích không sai: soát nội dung và cách gửi đúng là việc người học tự làm được ngay. Bài cũng không bỏ qua xác thực. Explanation liệt kê 'người gửi chưa được xác thực' là một dấu hiệu, feynman ghi 'Người gửi được xác thực' là cách qua cửa, sections[5] định nghĩa xác thực và uy tín người gửi. Flow bước 4 ('Đối chiếu hướng dẫn chính thức… kiểm các yêu cầu với người gửi') chính là chỗ yêu cầu của Gmail về SPF/DKIM xuất hiện, nên câu 'flow không có bước nào về nó' là đọc sót. Yêu cầu bắt buộc DMARC và huỷ đăng ký một chạm của Gmail (2024) áp cho người gửi số lượng lớn, khoảng 5.000 thư/ngày, không áp cho tình huống 100 khách của bài. Gửi từ Gmail hay một dịch vụ bản tin thì tên miền thường đã được nhà cung cấp xác thực sẵn. Bài 2587 đặt xác thực làm nguyên nhân chính trong ngữ cảnh khác: công cụ gửi thư thay tên miền công ty. Hai bài chia việc chứ không mâu thuẫn. Chỉ còn một điểm yếu nhẹ về độ nhấn: chữ viết hoa và dấu chấm than được nêu nổi hơn vai trò thật của chúng.",
+    "bang_chung": "Thân bài: explanation có 'người gửi chưa được xác thực'; sections[1].rows[2]: 'Người gửi được xác thực, có huỷ đăng ký'; sections[4].steps[3].detail: 'kiểm các yêu cầu với người gửi'. Bài 2587 (email-cong-ty-va-ten-mien-ai-dang-gui-thu-thay-ban) có openingQuestion về công cụ gửi thư xác nhận từ địa chỉ công ty. Ngưỡng 5.000 thư/ngày của Gmail lấy từ trí nhớ, không tra lại được vì đã hết lượt tìm kiếm web."
+  },
+  {
+    "slug": "dong-y-nhan-tin-va-cach-ngung",
+    "where": "sections[8].nodes.s2.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi tự mâu thuẫn trong bài là có thật và chứng minh được ngay trong bài, không cần tra luật nước nào. List bước 4 và callout sections[7] dặn 'không chắc về quy định thì hỏi pháp chế', còn quiz[4] chấm đúng phương án 'Hỏi bộ phận pháp chế'. Thế nhưng ở đúng tình huống pháp lý chưa rõ, 40 người chưa từng đồng ý, nhánh good lại thưởng việc chủ động nhắn cho họ mà không hỏi ai, và kết bằng 'danh sách sạch'. Về pháp lý: theo PECR của Anh, ICO năm 2017 đã phạt Honda (khoảng 13.000 bảng) vì email hỏi khách về lựa chọn nhận tin tiếp thị khi chưa có đồng ý, và phạt Flybe (khoảng 70.000 bảng) vì gửi tới người đã từ chối. Như vậy tin xin đồng ý có thể bị tính là tin tiếp thị. Đây là kiến thức từ trí nhớ, chưa tra lại được vì đã hết lượt tìm kiếm web. Với Việt Nam (NĐ 91/2020 về tin nhắn rác, NĐ 13/2023 về dữ liệu cá nhân), tôi không xác minh được tin xin đồng ý có bị coi là quảng cáo hay không. Hạ xuống Medium vì ba lẽ. Một, so với bad2 thì nhánh good vẫn ít rủi ro hơn. Hai, bài không trích điều luật nào sai. Ba, quy định khác nhau theo nơi. Cách sửa: thêm lựa chọn hoặc bước 'hỏi pháp chế xem có được nhắn xin đồng ý không', hoặc chỉ xin đồng ý ở lần mua hay lần liên hệ tiếp theo.",
+    "bang_chung": "sections[6].items[3]: 'Không chắc về quy định thì hỏi bộ phận pháp chế.'; sections[8].nodes.s2: 40 người 'chưa từng đồng ý gì cả'. Về ICO, Honda và Flybe năm 2017: kiến thức từ trí nhớ, không có URL vì đã hết lượt tìm kiếm web trong lượt này."
+  }
+]

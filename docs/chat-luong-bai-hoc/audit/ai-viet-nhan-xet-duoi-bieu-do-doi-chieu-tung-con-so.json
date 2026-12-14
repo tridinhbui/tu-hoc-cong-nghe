@@ -1,0 +1,111 @@
+{
+  "slug": "ai-viet-nhan-xet-duoi-bieu-do-doi-chieu-tung-con-so",
+  "id": 2657,
+  "unit": "L147-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Nhận xét đúng số nhưng viết 'tăng vọt' cho mức tăng 3%. Vấn đề là gì?",
+      "loai": "quiz",
+      "vi_sao": "Lỗi 'từ ngữ phóng đại' không có trong thân bài: heading sections[2] nói 'Ba kiểu lỗi' và list chỉ liệt kê số bịa, tính lệch, nguyên nhân thêm vào; ý này chỉ xuất hiện ở keyTakeaways[3] (và một gợi ý mờ 'mỗi từ chỉ xu hướng' trong flow).",
+      "nguon": null,
+      "de_xuat": "Thêm kiểu lỗi thứ tư vào list sections[3] (từ ngữ phóng đại so với con số) và đổi heading thành 'Bốn kiểu lỗi...'; hoặc gắn error cho cụm 'một bước nhảy lớn' trong aiLab.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Đúng: lấy 10 triệu chia 210 ra gần 5%, câu của AI vẫn chấp nhận được",
+      "loai": "quiz",
+      "vi_sao": "Phương án tự mâu thuẫn: tính ra gần 5% rồi kết luận 'tăng 10%' vẫn chấp nhận được - không phải lỗi người học thật mắc. Thêm nữa ba phương án đều mở bằng 'Đúng:' kể cả đáp án kết luận 'câu sai', gây rối nghĩa.",
+      "nguon": null,
+      "de_xuat": "Bỏ tiền tố 'Đúng:'; viết nhiễu chia sai mẫu số nhất quán, vd. 'Câu sai: tăng khoảng 4,8% (= 10 ÷ 210)' và đổi đáp án thành 'Câu sai: tăng 5% (= 10 ÷ 200)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Khi AI viết nhận xét dưới biểu đồ, cách đối chiếu nào đúng?",
+      "loai": "quiz",
+      "vi_sao": "Câu quiz và bốn phương án gần như chép nguyên openingQuestion/openingOptions; người học đã thấy đáp án ở đầu bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng: cho bảng và một nhận xét có hai số, hỏi câu nào cần sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Hỏi lại AI nó có chắc không thì nó thường khẳng định lại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô tả hành vi mô hình quá chắc: khi bị hỏi 'có chắc không', mô hình chat cũng hay xin lỗi và đổi sang số khác (kể cả đổi một số đúng thành sai). Kết luận 'đừng tin câu trả lời' vẫn đúng, nhưng lý do nêu sai nửa sự thật; quiz[0].explanation lặp lại.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Hỏi lại thì nó có thể khẳng định lại hoặc đổi sang số khác - cả hai đều không dựa trên bảng của bạn.'",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "'Gần 50%' cho mức tăng thật là 15%",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi 15% thành 'gần 50%' là tính sai, không phải lỗi làm tròn; dòng feynman ghi nhãn 'Làm tròn' và subtitle 'làm tròn lệch' dạy sai tên kiểu lỗi.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ làm tròn thành vd. '14,6% viết thành gần 20%', giữ 50% vs 15% cho dòng tính sai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba kiểu lỗi AI hay mắc dưới biểu đồ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; body chưa giải thích vì sao mô hình ngôn ngữ dễ sai số (dự đoán chữ chứ không tính) - ý này chỉ có trong explanation câu mở đầu. Feynman nằm ở mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm heading + paragraph giải thích cơ chế, và heading cho phần quy trình dò.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "nhờ AI viết nhận xét cho biểu đồ doanh số quý. AI viết 'tăng gần 50% so với tháng trước'",
+      "loai": "bien-tap",
+      "vi_sao": "Biểu đồ quý nhưng so sánh 'tháng trước' - lệch đơn vị thời gian trong chính ví dụ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'biểu đồ doanh số theo tháng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1].options",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 6/40=0.15, 6/46=0.1304, 46/40=1.15 - khớp 15%, 13%, 115% ghi trong phương án."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 10/200=0.05, 10/210=0.0476 - khớp 5% và 'gần 5%'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError với bảng 40→46 và câu nhiễu 'nhờ chiến dịch' cho người học tự bắt đúng hai loại lỗi bài dạy; quiz[1] có nhiễu mang phép tính sai thật.",
+  "giong_van": "Câu gọn, ví dụ hoá đơn điện thoại dễ hiểu; tuy vậy ý 'câu mượt không có nghĩa là đúng' lặp ở whyItMatters, explanation, comparison, keyTakeaways."
+}

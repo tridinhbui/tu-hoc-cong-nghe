@@ -1,0 +1,134 @@
+{
+  "slug": "danh-gia-tac-dong-xu-ly-du-lieu",
+  "id": 1445,
+  "unit": "L061-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Nhìn từ phía pháp chế, đây là hồ sơ phải nộp khi được yêu cầu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo Điều 24 Nghị định 13 (chính văn bản bài dẫn), hồ sơ đánh giá tác động phải được gửi bản chính tới Cục An ninh mạng (A05) trong 60 ngày kể từ khi xử lý, không chỉ 'nộp khi được yêu cầu'. Bài và explanation ('lưu giữ để phục vụ kiểm tra') bỏ mất nghĩa vụ gửi chủ động, khiến đội có thể chỉ lập rồi cất.",
+      "nguon": null,
+      "de_xuat": "Nêu nghĩa vụ gửi hồ sơ tới cơ quan có thẩm quyền và thời hạn theo văn bản hiện hành; sửa câu 'nộp khi được yêu cầu'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Nghị định 13 yêu cầu lập hồ sơ đánh giá tác động xử lý dữ liệu cá nhân từ khi bắt đầu xử lý",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài dạy Nghị định 13 như khung hiện hành ở 2026-11, trong khi Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 có hiệu lực từ 01/01/2026 (kho này tự ghi ở du-lieu-ca-nhan-va-toi-thieu-hoa, quan-tri-he-thong-llm). Thời điểm, nội dung và nghĩa vụ gửi hồ sơ có thể đã đổi.",
+      "nguon": null,
+      "de_xuat": "Dẫn luật mới và nghị định hướng dẫn; ghi Nghị định 13 là khung trước 01/01/2026.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba yếu tố đó chính là ba trục mà hồ sơ mô tả",
+      "loai": "quiz",
+      "vi_sao": "Phương án đúng nêu mục đích, loại dữ liệu, bên nhận; nhưng conceptTable 'Ba trục' là mục đích, cơ sở pháp lý, bên nhận. Lời giải gọi hai bộ ba khác nhau là một.",
+      "nguon": null,
+      "de_xuat": "Sửa conceptTable hoặc lời giải cho khớp; loại dữ liệu và cơ sở pháp lý đều nên là trục.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].title",
+      "quote": "Trả lời năm câu hỏi trước khi tạo bảng đầu tiên",
+      "loai": "bien-tap",
+      "vi_sao": "Flow nói năm câu, application nói 'Bốn câu hỏi', summary.action liệt kê bốn câu khác (không có cơ sở pháp lý), conceptTable nói ba trục: người học không biết hồ sơ thật sự gồm những gì.",
+      "nguon": null,
+      "de_xuat": "Chốt một danh mục nội dung hồ sơ (theo văn bản) và dùng nhất quán ở mọi trường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Ba trục mà hồ sơ mô tả",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không bao giờ nói hồ sơ theo luật gồm những mục nào (vd. các biện pháp bảo vệ, rủi ro và hậu quả không mong muốn, thời gian xử lý...) - chỉ đưa ra bộ câu hỏi thiết kế tự đặt; T2 chỉ đạt mức nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối bộ câu hỏi thiết kế với các mục bắt buộc của hồ sơ theo văn bản.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Bộ câu hỏi, không phải thủ tục",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất cho toàn bài; phần ẩn danh, cơ sở pháp lý, khi nào cập nhật không có heading lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, vd. 'Không có cột tên chưa phải là ẩn danh', 'Đổi trục nào thì mở lại hồ sơ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Phương án ba là bẫy quen thuộc",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Nghĩ rằng dữ liệu hành vi là ẩn danh là bẫy quen thuộc'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample",
+      "quote": "bốn thế hệ lập trình viên đã rời công ty",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ giả định không ghi là minh hoạ, con số 'ba tuần' tự đặt.",
+      "nguon": null,
+      "de_xuat": "Ghi là minh hoạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì cơ quan quản lý giảm mức phí thẩm định cho hồ sơ nộp sớm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học hay mắc (không có phí thẩm định), dễ loại.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, vd. 'Vì hệ thống mới ít dữ liệu nên hồ sơ không cần nêu bên nhận'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Nghị định 13 yêu cầu lập hồ sơ đánh giá tác động xử lý dữ liệu cá nhân từ khi bắt đầu xử lý, và lưu giữ để phục vụ kiểm tra — Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026 có thay thế Nghị định 13/2023/NĐ-CP không, và nghị định hướng dẫn hiện hành (tháng 11/2026) là văn bản nào?",
+    "Nhìn từ phía pháp chế, đây là hồ sơ phải nộp khi được yêu cầu. — theo văn bản hiện hành, hồ sơ có phải gửi chủ động tới cơ quan có thẩm quyền trong một thời hạn (Nghị định 13: 60 ngày, Cục A05) không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-lieu-ca-nhan-va-toi-thieu-hoa",
+      "noi_dung": "Bài kia ghi Luật 91/2025/QH15 hiệu lực 01/01/2026 thay khung Nghị định 13; bài này dạy Nghị định 13 như hiện hành."
+    },
+    {
+      "slug": "quan-tri-he-thong-llm",
+      "noi_dung": "Bài kia nói yêu cầu đánh giá tác động nay nằm trong Luật Bảo vệ dữ liệu cá nhân, 'như Nghị định 13 trước nó'."
+    }
+  ],
+  "diem_manh": "Callout và scenario về 'không có cột tên chưa phải ẩn danh', kể cả băm mã thiết bị, là một cơ chế giải thích đúng và có ích thật.",
+  "giong_van": "Giọng tự nhiên, câu gọn; nhưng mỏng, một heading, và số câu hỏi của hồ sơ đổi từ ba, bốn tới năm giữa các trường."
+}

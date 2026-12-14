@@ -1,0 +1,113 @@
+{
+ "slug": "noi-vao-dien-thoai-mot-phut-thanh-email-gon",
+ "id": 2380,
+ "unit": "L120-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[1].explanation",
+   "quote": "Email công việc tốt trả lời hai câu hỏi của người nhận: ai gửi, và mình cần làm gì.",
+   "loai": "quiz",
+   "vi_sao": "Đáp án được khoá là \"Người nhận là ai và bạn muốn họ làm gì\", nhưng lời giải bảo vệ \"ai gửi\". Hai ý khác nhau; người học đọc lời giải sẽ thấy nó không khớp phương án vừa chọn.",
+   "nguon": null,
+   "de_xuat": "Sửa lời giải thành \"người nhận cần biết thư gửi cho ai và mình cần làm gì\", khớp với phương án và với flow (người nhận, điều đã thống nhất, bước tiếp theo).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Máy chép lại đúng như vậy: dài, thiếu dấu câu và đôi khi sai một tên riêng.",
+   "loai": "ky-thuat",
+   "vi_sao": "Phần lớn công cụ đọc chính tả trên điện thoại hiện tự thêm dấu câu và một số tự lược tiếng đệm; nói bản chép \"thiếu dấu câu\" như một quy luật là khái quát quá mức. Điều đúng và đáng dạy là sai tên riêng và giữ nguyên chỗ đổi ý giữa câu.",
+   "nguon": null,
+   "de_xuat": "Viết \"có thể lẫn chỗ đổi ý, ngắt câu sai và sai tên riêng\" thay vì khẳng định thiếu dấu câu.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].explanation",
+   "quote": "khi thiếu thông tin nó có xu hướng điền thêm cho đầy đủ: một ưu đãi, một ngày hẹn",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế trung tâm của bài (vì sao AI thêm cam kết chưa nói) chỉ được nói trong lời giải quiz; thân bài chỉ có \"hơi thích thêm thắt\" trong khối feynman bị gập. Bài nêu hiện tượng nhiều lần nhưng không giải thích vì sao nó xảy ra hay khi nào dễ xảy ra hơn (lời dặn mơ hồ, yêu cầu \"chuyên nghiệp\", thiếu dữ liệu).",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph sau heading giải thích: AI viết theo khuôn một email đầy đủ, nên chỗ trống trong lời nói bị lấp bằng chi tiết điển hình của khuôn đó; dặn \"chỉ dùng điều tôi nói\" thu hẹp khuôn.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Bản chép lời nói trông thế nào",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài 12 khối chỉ có một heading, và nó là nhãn chứ không phải mệnh đề; đọc riêng heading không ra dàn ý. Trực giác chính nằm trong feynman ở sections[1], vốn bị gập vào \"Học sâu hơn\". Hai khối liệt kê list (sections[10]) và closing (sections[11]) đứng liền nhau không có đoạn nối, và list lặp lại flow.",
+   "nguon": null,
+   "de_xuat": "Thêm 2–3 heading dạng mệnh đề (vd. \"Bản chép là nguyên liệu, không phải thư\", \"AI lấp chỗ trống bằng điều bạn chưa hứa\"); đưa ý trợ lý-ngồi-cạnh lên paragraph thân bài; bỏ hoặc nối list với closing.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[1]",
+   "quote": "Vì máy luôn chép sai chính tả ở mọi câu tiếng Việt",
+   "loai": "quiz",
+   "vi_sao": "Nhiều phương án nhiễu bị loại ngay khi đọc (\"luôn ... ở mọi câu\", \"Bỏ tên khách ra khỏi thư để khỏi phải lo chép sai\", \"Gửi luôn rồi hỏi sếp sau\"), nên câu bốn lựa chọn thành hai. Ngoài ra 4/5 câu quiz có đáp án là phương án dài nhất hoặc ngắn nhất (q0 81 ký tự so với ~50).",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật: \"Vì AI không nghe được giọng nên hay đổi ý câu\", \"Chỉ cần soát bản chép, bản AI viết lại thì đúng theo\"; cân độ dài theo luật 6.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "AI viết thêm câu hứa giảm giá mà chị chưa hề nói",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một câu chuyện \"AI thêm ưu đãi giảm giá\" xuất hiện ở realWorldExample, aiLab.responses[1], scenario s2 và practicePrompt; feynman.oneLiner gần trùng summary.keyIdea (\"Nói cho nhanh, để AI sắp chữ...\"). Bài dài ra mà không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Giữ ví dụ giảm giá ở một chỗ; cho practicePrompt hoặc scenario một lỗi khác (ngày hẹn bị đổi, tên người nhận bị nghe nhầm thành người khác); viết lại oneLiner để thêm ý mới.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].explanation",
+   "quote": "Nói to, nói nhanh không giúp gì trong chỗ ồn.",
+   "loai": "ky-thuat",
+   "vi_sao": "Nói to hơn và đưa micro gần miệng thực tế có giúp nhận dạng giọng nói trong chỗ ồn; chỉ \"nói nhanh\" là có hại. Gộp hai ý làm lời giải nói quá.",
+   "nguon": null,
+   "de_xuat": "\"Nói nhanh làm máy dễ dính chữ; nói to chỉ giúp một phần, còn tên riêng vẫn phải đối chiếu.\"",
+   "muc_do": "Low",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[0]",
+   "quote": "Xoá câu đó, vì đó là cam kết anh chưa nói",
+   "loai": "quiz",
+   "vi_sao": "Đáp án của câu mở đầu và practicePrompt đều ở vị trí 0, giống hai bài cùng chặng (2381, 2382); hai trường này không bị đảo khi dựng, nên người làm cả chặng học được mẹo \"chọn phương án đầu\".",
+   "nguon": null,
+   "de_xuat": "Đổi vị trí đáp án đúng ở câu mở đầu/practicePrompt trong cả chặng.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "Máy chép lại đúng như vậy: dài, thiếu dấu câu và đôi khi sai một tên riêng. — công cụ đọc chính tả trên iOS/Android/ứng dụng AI năm 2026 có tự thêm dấu câu cho tiếng Việt không?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Quy trình nói–chép–sắp–soát cụ thể, aiLab cho thấy rõ đầu ra của từng lời dặn và ba thứ phải soát (tên, số, ngày) được nhắc nhất quán.",
+ "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng như đồng nghiệp hướng dẫn; nhưng chỉ một heading dạng nhãn và cùng một ý được nhắc lại ở năm sáu trường."
+}

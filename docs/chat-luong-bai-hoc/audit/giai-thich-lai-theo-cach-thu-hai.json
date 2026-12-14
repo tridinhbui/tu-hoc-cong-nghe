@@ -1,0 +1,119 @@
+{
+  "slug": "giai-thich-lai-theo-cach-thu-hai",
+  "id": 2032,
+  "unit": "L085-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "1/2 lớn hơn 1/3 chỉ khi so trên cùng một cái bánh.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với tư cách là số, 1/2 > 1/3 luôn đúng, không điều kiện. Điều cần điều kiện \"cùng một đơn vị/cùng cỡ\" là so 1/2 của một lượng với 1/3 của lượng khác. Lời giải (và đáp án \"Có thể đúng cho hai chiếc bánh cùng cỡ\") trộn hai nghĩa, có thể khiến giáo viên dạy rằng thứ tự phân số phụ thuộc hoàn cảnh - đúng loại quan niệm sai mà bài muốn giúp tránh. Scenario bad_pizza cũng coi \"1/2 luôn lớn hơn 1/3\" là câu sai của AI.",
+      "nguon": null,
+      "de_xuat": "Viết rõ: \"Là số thì 1/2 luôn lớn hơn 1/3; nhưng 1/2 cái bánh nhỏ có thể ít hơn 1/3 cái bánh to - phân số của một lượng chỉ so được khi cùng một tổng thể.\" Sửa đáp án thành \"Đúng về số, nhưng khi nói về bánh phải thêm điều kiện cùng một chiếc/cùng cỡ\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Cách 3 (tiền xu): so hai xu 500 đồng với một xu 1.000 đồng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phản hồi được trình bày là bản \"tốt\" nhưng ví dụ tiền xu chỉ cho thấy 2 × 500 = 1.000 (hai nửa bằng một đơn vị), không minh hoạ 1/2 = 2/4 - đúng chỗ kẹt mà prompt nêu. Bài dạy soát ví dụ AI nhưng tự đưa một ví dụ không trúng mà không chỉ ra.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ví dụ thể hiện được 1/2 = 2/4 (vd. bốn đoạn của thanh sô-cô-la), hoặc ghi chú ngay sau đó rằng cách 3 không trúng chỗ kẹt và đây là chỗ cần soát.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s2.choices[0].label",
+      "quote": "Dùng ngay ví dụ pizza AI đưa mà không xem có đúng không",
+      "loai": "bien-tap",
+      "vi_sao": "Nút s2 vừa nói AI đề xuất \"cốc nước, dây gấp và tiền xu\" - không có pizza; lựa chọn nhắc tới một ví dụ pizza chưa từng xuất hiện trong tình huống.",
+      "nguon": null,
+      "de_xuat": "Thêm pizza vào câu mô tả của s2 hoặc đổi lựa chọn thành \"Dùng ngay ví dụ tiền xu...\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Cách đã dùng, chỗ em bị kẹt, tuổi của em",
+      "loai": "quiz",
+      "vi_sao": "Đáp án 40 ký tự, ngắn nhất duy nhất; quiz[0] cũng ngắn nhất duy nhất. Hai trong năm câu có mẹo \"loại câu dài\".",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu ngắn nhất ở các câu khác hoặc kéo nhiễu dài về dải chung; không cắt đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Câu nào cần soát?",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi hỏi \"câu nào\" nhưng các phương án là các nhận định về câu của AI, không phải các câu để chọn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Nhận định nào đúng về câu này?\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Em không hiểu thường vì cách giảng chưa nối được với điều em đã biết, không phải vì em nghe chưa rõ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế (nối với kiến thức sẵn có) chỉ được nêu trong một đoạn duy nhất dưới heading duy nhất của bài; không giải thích khi nào đổi cách là không đủ (vd. thiếu kiến thức nền từ bài trước), cũng không dạy cách xác định \"chỗ kẹt\" dù flow coi đó là bước then chốt.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề và đoạn về cách hỏi để tìm chỗ kẹt (đọc đề, hình dung, phép tính) với ví dụ Mai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Nói cho AI cách đã dùng và chỗ em bị kẹt.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước lặp flow năm bước, diagram, summary.formula và keyTakeaways; list đứng liền closing (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Thay bằng paragraph thêm góc nhìn mới, vd. ghi lại cách đã thông để dùng cho em tương tự như scenario good gợi ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "như em hay nấu ăn hay hay chơi bóng",
+      "loai": "bien-tap",
+      "vi_sao": "\"hay hay\" đọc vấp (hay = hoặc + hay = thường).",
+      "nguon": null,
+      "de_xuat": "Viết \"như em hay nấu ăn hoặc hay chơi bóng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].explanation",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Kiểm bằng fractions trong python3: Fraction(1,2) > Fraction(1,3) luôn True, 1/2 == 2/4 True; 1/3 của 9 > 1/2 của 4 - điều kiện cùng tổng thể chỉ áp cho lượng, không cho số."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Cách 3 (tiền xu): so hai xu 500 đồng với một xu 1.000 đồng. — ở 2026-11 xu 500 và 1.000 đồng có còn lưu hành phổ biến để học sinh lớp 6 từng cầm không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống Mai có chi tiết thật (hay nấu ăn → chọn cốc nước) và kết thúc bằng kiểm tra hiểu qua việc em tự nói lại và làm bài mới thay vì gật đầu.",
+  "giong_van": "Câu ngắn, tự nhiên, phép so sánh đường tắc dễ nhớ; nhưng một heading duy nhất và quy trình lặp ở bốn trường."
+}

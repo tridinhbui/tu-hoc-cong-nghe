@@ -1,0 +1,129 @@
+{
+  "slug": "checklist-danh-gia-ba-cau-hoi-truoc-khi-dua-du-lieu-vao",
+  "id": 2410,
+  "unit": "L123-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Dữ liệu đi đâu, có dùng để huấn luyện không, gói miễn phí và gói trả phí có khác nhau không.",
+      "loai": "bien-tap",
+      "vi_sao": "Khung 'ba câu' là xương sống của bài, nhưng bước 'Trả lời ba câu' của flow đổi câu ba thành 'gói miễn phí và gói trả phí có khác nhau không', trong khi paragraph, diagram, feynman, summary và keyTakeaways đều nói câu ba là 'ai trong công ty đã duyệt'. Người học nhận hai bộ ba câu khác nhau.",
+      "nguon": null,
+      "de_xuat": "Thống nhất câu ba là 'ai đã duyệt' ở flow; nếu muốn nhắc gói thì đưa thành ý phụ của câu một/câu hai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "trả lời ba câu (dữ liệu đi đâu, có dùng huấn luyện không, gói nào khác gói nào)",
+      "loai": "bien-tap",
+      "vi_sao": "Bài tập 'Làm ngay' lặp lại bộ ba câu sai lệch như flow, nên người học thực hành đúng phiên bản không khớp với phần dạy chính (câu ba 'ai đã duyệt' biến mất khỏi bài tập).",
+      "nguon": null,
+      "de_xuat": "Sửa thành ba câu như thân bài: dữ liệu đi đâu và lưu bao lâu, có dùng huấn luyện không, ai trong công ty đã duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Câu hai: nó có được dùng để huấn luyện (training: dạy thêm cho mô hình) không.",
+      "loai": "su-pham",
+      "vi_sao": "Bài giải nghĩa từ 'training' nhưng không giải thích vì sao bị dùng để huấn luyện là rủi ro (dữ liệu được lưu lâu hơn, có thể được người của nhà cung cấp đọc khi rà soát, mô hình có thể tái hiện nội dung). Cơ chế chỉ được nêu, nên T2 dừng ở mức 2; người học thuộc ba câu mà không biết câu trả lời nào thì đáng lo.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn sau câu hai nói hệ quả cụ thể của 'dùng để huấn luyện' và 'lưu bao lâu', kèm việc nhiều công cụ có cài đặt tắt huấn luyện nhưng mặc định có thể bật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đó là văn bản nhà cung cấp chịu trách nhiệm, nên đó là nguồn duy nhất đáng tin.",
+      "loai": "ky-thuat",
+      "vi_sao": "'Nguồn duy nhất' là nói quá: với gói doanh nghiệp, hợp đồng/phụ lục xử lý dữ liệu mà công ty ký và danh sách công cụ đã duyệt của IT mới là căn cứ ràng buộc; trang chính sách công khai có thể không phản ánh điều khoản riêng. Chính bài sau (2411) cũng nói gói doanh nghiệp có 'điều khoản riêng'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'nguồn chính thức cần đọc trước; với gói doanh nghiệp, hợp đồng công ty ký mới là căn cứ cuối'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Trong bài đăng của người nổi tiếng chuyên khen các công cụ AI mới trên mạng xã hội",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu bị loại ngay khi đọc ('chuyên khen'), cùng với 'hỏi chính chatbot rồi tin' và 'bình luận dưới video'; câu hỏi chỉ còn một đáp án hợp lý. Tương tự quiz[3] có 'Bảng lương phòng bạn, chỉ dán mười dòng đầu thôi' và quiz[2] có 'Dữ liệu sẽ bị xoá ngay khi bạn đóng cửa sổ trình duyệt lại': quiz hầu như không phân biệt được người hiểu bài với người đoán theo lẽ thường.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật, ví dụ 'Trong trang hỏi đáp (FAQ) của gói khác cùng nhà cung cấp' hoặc 'Trong bài so sánh của một trang công nghệ uy tín cập nhật năm ngoái'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Dán vào ô chat là gửi dữ liệu ra ngoài công ty.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này gần trùng explanation ('Dán vào ô chat là gửi dữ liệu ra ngoài công ty'), và ý 'mười lăm phút' lặp ở whyItMatters, lead, comparison và closing. Các trường lặp lại thay vì thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại takeaway thứ nhất theo hệ quả: 'Dữ liệu đã gửi đi thì không gọi lại được, nên hỏi trước luôn rẻ hơn'; bớt 'mười lăm phút' ở closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba câu, theo thứ tự",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading, và heading đầu là nhãn chứ không phải mệnh đề; đọc riêng các heading không ra dàn ý lập luận. Không nói vì sao thứ tự ba câu quan trọng dù heading hứa 'theo thứ tự'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, ví dụ 'Ba câu, và câu nào chưa rõ thì chưa được dán', thêm heading trước khối thực hành.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[3].label",
+      "quote": "Ghi lại nguồn đối chiếu, rồi mới dán dữ liệu",
+      "loai": "su-pham",
+      "vi_sao": "Diagram kết thúc bằng 'rồi mới dán dữ liệu' ngay sau ghi chép, bỏ qua điều kiện IT đã duyệt và bước thử bằng dữ liệu giả mà flow và scenario coi là bắt buộc; đọc riêng diagram dễ hiểu là trả lời xong ba câu thì được dán dữ liệu thật.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Được duyệt và đã thử bằng dữ liệu giả, rồi mới dán dữ liệu thật'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] flow",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã; validateInteractiveBlock không báo lỗi."
+    },
+    {
+      "where": "sections[9] aiLab",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock không báo lỗi; ba segment error khớp với đoạn chính sách nêu trong task."
+    },
+    {
+      "where": "sections[10] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock không báo lỗi; mọi nhánh tới ending."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Năm 2023 có báo cáo nhân viên Samsung dán mã nguồn và nội dung họp nội bộ vào một chatbot công cộng, sau đó công ty hạn chế dùng AI tạo sinh trên thiết bị công ty. — sự kiện đúng theo hiểu biết của người audit (tin báo tháng 4–5/2023), nhưng realWorldExample không dẫn nguồn; cần gắn nguồn báo chí cụ thể."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống cụ thể và khối aiLab soát ghi chú bám sát lỗi thật (thêm chữ 'tuyệt đối', bịa '30 ngày', nhận vơ 'công ty đã duyệt').",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ẩn dụ phong bì dễ hiểu; nhưng mạch heading mỏng và vài ý (mười lăm phút, dán là gửi đi) lặp qua nhiều trường."
+}

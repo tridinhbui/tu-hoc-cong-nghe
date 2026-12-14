@@ -1,0 +1,111 @@
+{
+ "slug": "giao-an-45-phut-tu-mot-muc-tieu",
+ "id": 2020,
+ "unit": "L084-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 3,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 67.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[3].options[2]",
+   "quote": "Cách chia thời gian theo tỷ lệ cho từng phần",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi chỗ AI \"dễ gợi ý sai nhất\", nhưng chính bài dạy lỗi thời gian là một trong hai lỗi hay gặp nhất (explanation mở đầu: \"các bước cộng lại vượt quá thời lượng\"; keyTakeaways: \"AI có thể chia sai\"; callout \"Cộng lại, luôn luôn\"). Người hiểu bài bảo vệ được phương án này, nên đây là nhiễu cũng đúng.",
+   "nguon": null,
+   "de_xuat": "Đổi nhiễu thành một thứ bài nói AI làm tốt (vd. thứ tự các phần khởi động - luyện tập - tổng kết) hoặc đổi câu hỏi thành \"chỗ nào AI không thể biết\".",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].explanation",
+   "quote": "Chia tỷ lệ thời gian và diễn đạt mục tiêu là việc chữ và số đơn giản, bạn kiểm được ngay bằng mắt.",
+   "loai": "dap-an",
+   "vi_sao": "Mâu thuẫn với explanation câu mở đầu (\"tổng số phút và đồ dùng chỉ lộ ra khi bạn đứng trên lớp\") và với quiz[2], nơi bài nhấn mạnh cộng thiếu một bước là lỗi hay gặp khi đọc lướt. Lời giải tự hạ thấp đúng lỗi mà bài dạy phải kiểm.",
+   "nguon": null,
+   "de_xuat": "Viết lại lời giải nhất quán với thân bài: lỗi thời gian kiểm được bằng phép cộng, còn đồ dùng lớp thì AI không thể thấy.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[1]",
+   "quote": "Có cái để so và chọn theo lớp mình",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng 35 ký tự, ba nhiễu 50-59 ký tự: đáp án là phương án ngắn duy nhất và nằm ngoài dải ±20% (AGENTS.md luật 6), loại được bằng mẹo độ dài.",
+   "nguon": null,
+   "de_xuat": "Kéo dài một chút đáp án bằng chính khẳng định (\"Có nhiều cách chia để so, rồi chọn cái hợp lớp mình\") hoặc rút ngắn một nhiễu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[2]",
+   "quote": "Số trang giáo án đã in ra để lưu hồ sơ",
+   "loai": "quiz",
+   "vi_sao": "Hai nhiễu (số trang in, \"Cảm nhận chung\") không phải sai lầm thật của giáo viên khi rút kinh nghiệm tiết dạy; bị loại ngay, câu hỏi còn hai phương án.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, vd. \"Ghi điểm trung bình bài kiểm tra cuối tiết\" (không chỉ ra bước nào lệch giờ).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10]",
+   "quote": "Bước 4 - Cộng giờ, gạch hoạt động lớp không làm được, chọn một.",
+   "loai": "su-pham",
+   "vi_sao": "Khối list lặp lại gần nguyên văn năm bước của flow sections[6], summary.formula, diagram và keyTakeaways; lại đứng sát closing (hai khối liệt kê liền nhau không có đoạn nối - chuẩn mục 2 luật 1 và 3).",
+   "nguon": null,
+   "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói điều scenario vừa cho thấy (giữ ý hay của phương án dài bằng cách nhờ AI ghép, không cắt luyện tập).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5]",
+   "quote": "Từng bước từ mục tiêu đến phương án",
+   "loai": "su-pham",
+   "vi_sao": "Bài chỉ có hai heading, heading thứ hai là nhãn chứ không phải mệnh đề; phần vì sao AI hay chia sai số phút (sinh chữ nghe hợp lý, không tự cộng lại) không được giải thích ở đâu cả - chỉ được nêu.",
+   "nguon": null,
+   "de_xuat": "Thêm heading-mệnh đề kiểu \"AI viết con số nghe hợp lý chứ không tự cộng lại\" kèm một paragraph giải thích cơ chế, đặt trước flow (không chèn trước khối aiLab).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].nodes.s2.text",
+   "quote": "Bạn muốn giữ ý hay nhất của phương án 1: bài sai sẵn để cả lớp tìm lỗi.",
+   "loai": "bien-tap",
+   "vi_sao": "Trong aiLab ngay trước, \"bài sai sẵn\" là phương án B dài đúng 45 phút; ở scenario nó lại thuộc phương án 1 dài 52 phút cần video. Hai tình huống liền nhau dùng cùng nhãn cho nội dung khác, dễ gây rối.",
+   "nguon": null,
+   "de_xuat": "Đổi tên hoạt động trong scenario hoặc đánh chữ cái khác cho phương án.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[7].responses[0].text",
+   "ket_qua": "khop",
+   "ghi_chu": "Cộng lại ba phương án A/B/C: 45, 45, 45 phút."
+  },
+  {
+   "where": "quiz[2].explanation",
+   "ket_qua": "khop",
+   "ghi_chu": "10+15+20+10 = 55, khớp đáp án."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Tình huống lớp thật (38 em, không máy chiếu) chạy xuyên suốt từ câu mở đầu tới aiLab và scenario, các con số phút đều cộng đúng.",
+ "giong_van": "Câu ngắn, tự nhiên, nói thẳng với giáo viên; nhưng cùng một quy trình bốn bước được nhắc lại ở năm trường và chỉ có hai heading, nên đọc to heading thì nghe như mục lục."
+}

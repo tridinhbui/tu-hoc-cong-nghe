@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "to-chuc-ma-va-mo-dun",
+    "where": "application.secondary",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài dạy rõ 'Mỗi tệp có phạm vi riêng' và ví dụ mã dùng export/import. Khai báo cấp cao nhất của mô-đun không thành thuộc tính của window, nên gõ tinhTong(...) thẳng vào bảng điều khiển báo ReferenceError đúng với người đã tách đúng; chỉ cách để hàm toàn cục (script thường) mới 'gọi được'. Bài không hướng dẫn cách gọi đúng (await import('./gio-hang.js') trong bảng điều khiển). Vậy phép thử ngược với điều bài dạy. Hạ xuống Medium vì đây là gợi ý thực hành, không chấm điểm, và có cách gọi qua import động.",
+    "bang_chung": "Chạy node main.mjs (ESM): 'globalThis.tinhTong: undefined'; gọi như từ console qua indirect eval: 'ReferenceError: tinhTong is not defined'; qua import() động: 'qua import() dong: 2'. Đối chứng script thường (vm): typeof tinhTong = 'function'. Tệp: scratchpad/verify-run/L018-3-a/main.mjs, gio-hang.mjs."
+  },
+  {
+    "slug": "dung-mot-ung-dung-nho",
+    "where": "quiz[1].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phát biểu ở phương án 1 là đúng về kỹ thuật: đọc textContent đi qua lớp binding của DOM, duyệt cây con và cấp phát chuỗi mới, chậm hơn đọc một biến JS nhiều bậc; 'hạn chế truy cập DOM, lưu giá trị vào biến' là lời khuyên hiệu năng phổ biến. Câu hỏi 'Vì sao không nên đọc dữ liệu ngược từ cây tài liệu ra?' không giới hạn 'lý do chính' hay 'theo bài', và explanation chỉ nêu lý do định dạng/nguồn sự thật, không bác phương án hiệu năng. Phương án được chấm đúng (3) vẫn là đáp án tốt nhất theo thân bài ('Đừng đọc ngược từ giao diện'), nên người đọc bài vẫn chọn đúng; nhưng nhiễu không phải là một sai lầm (trái quy tắc 3) và người hiểu sâu có thể bảo vệ nó. Không đến mức High vì phương án đúng không sai và rõ ràng là lý do bài dạy.",
+    "bang_chung": "Đối chiếu thân bài: comparison 'Sai' nêu lý do 'đã được định dạng cho người đọc... phân tích ngược vừa thừa vừa dễ sai', không nhắc hiệu năng; explanation của quiz[1] cũng không bác phương án 1. Không đo được benchmark trong trình duyệt (tab tệp cục bộ không cho chạy script), nên kết luận về tốc độ dựa trên cơ chế binding DOM, không phải số đo."
+  }
+]

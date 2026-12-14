@@ -1,0 +1,111 @@
+{
+  "slug": "viet-noi-dung-cung-ai-dung-giong",
+  "id": 1772,
+  "unit": "L073-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Hộp 3 nến này mình chọn mùi dịu, có hộp quà sẵn, 199.000đ",
+      "loai": "su-pham",
+      "vi_sao": "Phần \"việc cần viết\" chỉ đưa hộp quà 3 nến, giá 199.000đ và lời mời nhắn tin; \"mùi dịu\" và \"có hộp quà sẵn\" là khẳng định sản phẩm AI tự điền từ chân dung, trong khi kết quả lại khen \"không có con số nào bạn chưa đưa\" - đúng kiểu lời hứa chưa kiểm mà bài 1 của chặng dạy phải bắt.",
+      "nguon": null,
+      "de_xuat": "Thêm \"mùi dịu, có hộp sẵn\" vào phương án good của phần viec, hoặc sửa nhận xét thành \"không có con số hay lời hứa nào bạn chưa đưa\" sau khi bỏ hai khẳng định đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Sau khi AI viết xong, bước kiểm tra giọng văn đơn giản nhất là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bước \"đọc to\" không có trong thân bài hiển thị (list câu lệnh bốn phần, paragraph, callout đều không nhắc); nó chỉ có ở nhãn diagram và khối feynman nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sau list: sau khi có bản nháp, đọc to để bắt câu không giống mình, và vì sao tai bắt nhanh hơn mắt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Không bản nào, bài quan trọng tự viết",
+      "loai": "quiz",
+      "vi_sao": "Đây là một lập trường người học có thể bảo vệ, nhưng explanation chỉ bác \"một bản\" và \"năm mươi bản\", không nói vì sao tự viết hết là sai.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation một câu bác phương án này, hoặc thay bằng nhiễu như \"Một bản, rồi nhờ AI tự sửa lại nhiều lần\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Không cần mẹo phức tạp nào.",
+      "loai": "su-pham",
+      "vi_sao": "Bài có một heading là nhãn (\"Câu lệnh bốn phần\") và một đoạn hai câu; cơ chế vì sao bài mẫu hiệu quả hơn tính từ (AI chọn cách hiểu phổ biến nhất của một tính từ) chỉ có ở explanation câu mở đầu và quiz[0], không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề \"Tính từ có nghìn cách hiểu, bài mẫu chỉ có một\" và một đoạn giải thích trước list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì AI không hiểu tính từ",
+      "loai": "quiz",
+      "vi_sao": "Mỗi câu quiz có một nhiễu ngắn bất thường (24–33 ký tự cạnh 54–64), ngoài dải ±20% của luật 6; cùng mẫu ở quiz[3].options[2] \"Lời kêu gọi mua hàng ở cuối bài\". Ở quiz[2] đáp án đúng lại là phương án ngắn nhất duy nhất (38 cạnh 53–54).",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu ngắn bằng sai lầm sinh ra chúng; ở quiz[2] làm dài một nhiễu thay vì đụng đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Một bản, vì bản đầu luôn tốt nhất",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu mang khẳng định tuyệt đối \"luôn tốt nhất\" bị loại ngay; tương tự \"Vì AI chỉ được phép chép lại nguyên văn các bài có sẵn\" ở quiz[0].",
+      "nguon": null,
+      "de_xuat": "Thay bằng \"Một bản, rồi sửa kỹ bản đó\" - sai lầm thật vì bỏ mất việc so sánh.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Đưa cho AI một bài mẫu bạn thích",
+      "loai": "bien-tap",
+      "vi_sao": "Phụ đề gợi ý dùng bất kỳ bài nào bạn thích (kể cả của người khác), trong khi thân bài dạy dán bài cũ của chính mình; bắt chước giọng bài người khác là chuyện khác hẳn.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Đưa cho AI vài bài cũ của chính bạn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Hai câu giữa chỉ thêm tính từ hoặc thêm một con số bịa; câu cuối đảo thứ tự",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí (\"câu đầu\", \"hai câu giữa\", \"câu cuối\"); practicePrompt không bị đảo nên hiện vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung của từng phương án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab lắp câu lệnh bốn phần cho thấy rõ từng phần thiếu thì kết quả hỏng ra sao, với phản hồi cụ thể cho từng lựa chọn sai.",
+  "giong_van": "Giọng gần gũi, câu ngắn, ví dụ cụ thể; thân bài hiển thị mỏng và bước \"đọc to\" chỉ nằm trong khối gập."
+}

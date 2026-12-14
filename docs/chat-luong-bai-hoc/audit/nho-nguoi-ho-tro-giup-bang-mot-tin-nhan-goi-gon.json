@@ -1,0 +1,100 @@
+{
+  "slug": "nho-nguoi-ho-tro-giup-bang-mot-tin-nhan-goi-gon",
+  "id": 2578,
+  "unit": "L139-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "- File mẫu: em gửi kèm 10 dòng đã che tên khách.",
+      "loai": "su-pham",
+      "vi_sao": "Bản nháp 'tốt' (khi chọn đủ ba phần good) chứa một dữ kiện không có trong prompt: không phần nào nói có file mẫu hay '10 dòng'. Đây đúng là lỗi bài dạy ở sections[4] ('chắc nó không thêm ... một con số bạn chưa thấy') và ở bước 'Đọc lại' của flow, nhưng khối thực hành chính (hiển thị) lại trình nó như kết quả mẫu, dạy người học chấp nhận dữ kiện AI tự thêm.",
+      "nguon": null,
+      "de_xuat": "Thêm dữ kiện file mẫu vào một phần prompt (ví dụ part 'tried' hoặc part mới cùng vị trí), hoặc sửa bản nháp thành '[đính kèm vài dòng mẫu đã che — bạn tự thêm]'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[1]",
+      "quote": "2 - Xảy ra gì: chép nguyên văn thông báo lỗi, nói rõ lúc nào và ở bước nào.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nêu năm ý kèm ví dụ, không giải thích vì sao từng ý cần (nguyên văn tra cứu được, danh sách đã thử loại trừ giả thuyết, mỗi ý thiếu tốn một lượt hỏi lại). Các lý do này chỉ nằm trong quiz[1..4].explanation, ví dụ vì sao không tóm tắt hay dịch thông báo lỗi.",
+      "nguon": null,
+      "de_xuat": "Thay khối comparison (lặp lại list) bằng paragraph giải thích cơ chế 'mỗi ý thiếu = một vòng hỏi lại vài giờ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.text",
+      "quote": "Mục tiêu, thông báo lỗi nguyên văn, hai cách đã thử, vài dòng mẫu đã che, câu hỏi kèm hạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Năm ý được nhắc lại gần nguyên văn ở list, comparison, keyTakeaways[0], summary.formula, closing[0] và practicePrompt.explanation; comparison đứng sau aiLab không thêm thông tin.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing/comparison để thêm góc nhìn (ví dụ thứ tự ưu tiên khi chỉ kịp viết ba ý).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram",
+      "quote": "Câu hỏi cụ thể và hạn chót",
+      "loai": "bien-tap",
+      "vi_sao": "Sơ đồ bốn bước bỏ mất ý 'dữ liệu mẫu đã che', và bảng feynman cũng chỉ có bốn hàng, trong khi bài dạy năm ý và practicePrompt hỏi đúng ý bị thiếu đó.",
+      "nguon": null,
+      "de_xuat": "Thêm bước 'Vài dòng dữ liệu mẫu đã che' vào diagram và một hàng vào feynman.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Lời phàn nàn rằng công cụ này luôn hay lỗi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, loại ngay trên hình thức (cùng loại 'Bỏ trống để người nhận khỏi thấy bạn sai', 'Một loạt năm câu hỏi khác nhau'); quiz chủ yếu kiểm nhận diện năm ý chứ không có câu chẩn đoán một tin nhắn thật còn thiếu gì ngoài practicePrompt.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có vẻ hợp lý, ví dụ 'Thông báo lỗi nguyên văn, vì đó là thứ người kỹ thuật tra trước tiên'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm ý trong một tin nhắn",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading nhãn; trực giác thợ máy giặt nằm trong feynman (gập), scenario là khối thực hành thứ hai cũng bị gập.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và đưa trực giác vào paragraph hiển thị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Thông báo nguyên văn có mã và tên chính xác mà người kỹ thuật tìm được ngay.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án đặt 'chụp màn hình' ngang với chép nguyên văn, nhưng ảnh chụp không tìm kiếm hay sao chép được; lời giải chỉ bảo vệ ý nguyên văn dạng chữ.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: chép chữ nguyên văn để tra được, kèm ảnh chụp khi cần bối cảnh màn hình.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ dòng 14 xuyên suốt aiLab và scenario, cùng nhánh rò rỉ dữ liệu khách, gắn chặt với việc người đi làm sẽ thật sự gặp.",
+  "giong_van": "Câu ngắn, giọng công sở tự nhiên; nhưng năm ý bị nhắc lại ở quá nhiều trường và thân bài thiếu đoạn giải thích."
+}

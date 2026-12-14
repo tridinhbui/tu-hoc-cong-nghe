@@ -1,0 +1,46 @@
+{
+  "unit": "L006-2",
+  "claims": [
+    {
+      "slug": "phan-quyen-chi-tiet",
+      "where": "whyItMatters",
+      "quote": "Khoảng trống giữa hai câu ấy là nơi loại lỗ hổng bị báo cáo nhiều nhất sinh ra.",
+      "claim": "Lỗ hổng kiểm soát truy cập (thiếu kiểm tra theo dữ liệu) là loại bị báo cáo nhiều nhất.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://top10.owasp.org/2025", "trich": "A01:2025 - Broken Access Control"},
+        {"url": "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/", "trich": "Maintaining its position at #1 in the Top Ten."}
+      ],
+      "de_xuat": "Nêu rõ thước đo: 'loại lỗ hổng đứng đầu OWASP Top 10 (2021 và 2025)' thay cho 'bị báo cáo nhiều nhất', vì theo số báo cáo bug bounty thì không đứng đầu (xem claim kế tiếp).",
+      "ghi_chu": "Đúng nếu hiểu theo OWASP Top 10:2025 (A01, 100% ứng dụng được kiểm có dạng lỗi này, 1.839.701 lần xuất hiện). Cụm 'bị báo cáo nhiều nhất' mơ hồ; xếp hạng OWASP là xếp hạng rủi ro dựa trên dữ liệu kiểm thử, không phải số báo cáo bug bounty."
+    },
+    {
+      "slug": "phan-quyen-chi-tiet",
+      "where": "quiz[0].explanation",
+      "quote": "Bỏ vế thứ hai là để lọt loại lỗ hổng bị báo cáo nhiều nhất trong các chương trình tìm lỗi bảo mật.",
+      "claim": "Lỗi kiểm soát truy cập là loại bị báo cáo nhiều nhất trong các chương trình bug bounty.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://www.hackerone.com/top-ten-vulnerabilities", "trich": "The top vulnerability reported to a bug bounty program is cross-site scripting (XSS)."},
+        {"url": "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/", "trich": "Maintaining its position at #1 in the Top Ten."}
+      ],
+      "de_xuat": "Đổi thành: 'Bỏ vế thứ hai là để lọt loại lỗ hổng đứng đầu OWASP Top 10 - kiểm soát truy cập hỏng.' Không gắn với 'chương trình tìm lỗi bảo mật'.",
+      "ghi_chu": "Trang top-ten của HackerOne nói XSS là lỗ hổng được báo cáo nhiều nhất trong bug bounty. Kiểm soát truy cập/IDOR nằm trong nhóm đầu nhưng không đứng số 1 theo số báo cáo. Nếu gộp IDOR với improper access control thì thứ hạng có thể khác, nhưng không tìm được nguồn chính thức xác nhận cách gộp ấy. Báo cáo HackerOne 2026 và Bugcrowd Priority One không đưa xếp hạng theo số lượng ở dạng văn bản. Ngân sách tìm kiếm của lượt đã hết nên chỉ mở trực tiếp được trang chính thức."
+    },
+    {
+      "slug": "ma-hoa-du-lieu-nam-yen",
+      "where": "quiz[3].explanation",
+      "quote": "Nó có giá trị thật với kịch bản mất thiết bị, nhưng phần lớn rò rỉ thực tế lại xảy ra qua ứng dụng đang chạy.",
+      "claim": "Phần lớn rò rỉ dữ liệu thực tế xảy ra qua ứng dụng đang chạy (khai thác lỗ hổng, thông tin đăng nhập bị đánh cắp), không phải do mất thiết bị.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.verizon.com/business/resources/reports/dbir/", "trich": "of breaches now start with software vulnerabilities, beating stolen passwords"}
+      ],
+      "de_xuat": "Giữ nguyên. Nếu muốn dẫn số liệu: DBIR 2026 ghi 31% vụ rò rỉ bắt đầu từ lỗ hổng phần mềm, xếp trên mật khẩu bị đánh cắp.",
+      "ghi_chu": "Trang tóm tắt DBIR 2026 (sự cố 01/11/2024 - 31/10/2025) cho thấy hai đường vào hàng đầu là khai thác lỗ hổng phần mềm (31%) và mật khẩu bị đánh cắp, đều đi qua hệ thống đang chạy. Trang không cho tỷ lệ cụ thể của nhóm mất/trộm thiết bị, nên phép so sánh trực tiếp chưa có con số, nhưng hướng của khẳng định khớp nguồn."
+    }
+  ]
+}

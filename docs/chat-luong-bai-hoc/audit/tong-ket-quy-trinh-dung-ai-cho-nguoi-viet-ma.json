@@ -1,0 +1,107 @@
+{
+  "slug": "tong-ket-quy-trinh-dung-ai-cho-nguoi-viet-ma",
+  "id": 1280,
+  "unit": "L058-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều gắn với một thế hệ mô hình cụ thể và sẽ lỗi thời.",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu openingOptions[3] (nhận biết dấu hiệu câu trả lời bị bịa) không gắn với một thế hệ mô hình: bài 2 của chặng (ai-lam-duoc-gi-va-khong-lam-duoc-gi) dạy rằng bịa tên hàm 'không phải lỗi sẽ được vá: nó là hệ quả trực tiếp của cách mô hình hoạt động', và chính sections[5] của bài này xếp câu về cơ chế vào cột 'Không có hạn'. Người hiểu chặng bảo vệ được phương án này là lâu bền; lời giải biện hộ đáp án bằng một khẳng định sai về nhiễu.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải: phương án 'dấu hiệu bị bịa' cũng bền một phần vì xuất phát từ cơ chế, nhưng nó chỉ là một trường hợp của câu hỏi kiểm chứng; hoặc đổi nhiễu thành một kỹ năng thật sự gắn với thế hệ mô hình (ví dụ mẹo diễn đạt cho một mô hình cụ thể).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "nó sinh chuỗi có xác suất cao nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình ngôn ngữ sinh từng token bằng cách lấy mẫu từ phân phối (có nhiệt độ, top-p), không tìm chuỗi có xác suất cao nhất; chính bài 2 của chặng dựa vào việc hỏi lại hai lần cho hai câu trả lời khác nhau, điều không xảy ra nếu nó luôn ra chuỗi xác suất cao nhất. Bài này còn gọi câu đó là phần 'Không có hạn' mà từ đó 'suy ra được phần lớn những gì còn lại', nên sự đơn giản hoá cần được báo trước.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'nó sinh tiếp từng đoạn chữ có khả năng cao, lấy mẫu từ một phân phối' và giữ hệ quả: trôi chảy không đồng nghĩa với đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Viết một lần, dùng cho mọi yêu cầu, và nó cắt được cả cảnh báo giả lẫn giả định sai - hai vấn đề lớn nhất trong cả chặng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu lặp gần nguyên văn ở ba trường: quiz[3].explanation, application.secondary và closing. Ở closing nó còn mất chủ ngữ: đứng sau khối flow, 'Viết một lần' không rõ đang nói về khối ràng buộc dự án. Thêm nữa 'cắt được cả' nói quá so với bài 15 (xay-thu-vien-cau-lenh-ca-nhan) vốn chỉ nói 'cắt được phần lớn'.",
+      "nguon": null,
+      "de_xuat": "Closing nêu chủ ngữ và thêm góc nhìn mới (vì sao khối ràng buộc không đổi suốt dự án), đổi 'cắt được cả' thành 'giảm phần lớn'; application.secondary viết khác đi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[2].def",
+      "quote": "Ranh giới này xuất hiện ở ba bài khác nhau trong chặng vì nó là ranh giới quan trọng nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu lặp nguyên văn ở quiz[2].explanation. Con số 'ba bài' không kiểm được: trong 19 bài trước của chặng chỉ bài 14 (luu-vet-khi-dung-ai-trong-du-an-chung) nói rõ ranh giới 'không gửi đi thứ không giải thích được'; nó trỏ về một bài ở chặng khác (le-thuoc-cong-cu-va-ky-nang-nen). Lặp lại một lý do vòng ('quan trọng vì quan trọng nhất') cũng không giải thích vì sao ranh giới nằm ở đó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng lý do thật: người không giải thích được thì cũng không phát hiện được chỗ sai, và trách nhiệm vẫn là của người gửi; bỏ con số 'ba bài' hoặc nêu đúng bài.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Viết một khối mô tả ràng buộc dự án và dán vào đầu mỗi cuộc trao đổi: ngôn ngữ và phiên bản, khung làm việc, quy ước, những thứ không được dùng.",
+      "loai": "su-pham",
+      "vi_sao": "Phần dạy chỉ có hai paragraph một-hai câu (sections[7], sections[9]); vì sao khối ràng buộc có tỷ lệ hoàn vốn cao nhất, vì sao tốc độ kiểm chứng là tiêu chí, và giới hạn của quy trình ba câu đều chỉ được nêu, không giải thích. Quiz[3] hỏi đúng điều mà thân bài chỉ khẳng định.",
+      "nguon": null,
+      "de_xuat": "Làm giàu trong khối: nói cơ chế (mô hình không thấy ràng buộc riêng nên điền giá trị phổ biến nhất, khối ràng buộc thay chỗ đoán đó) và một ví dụ ngắn về khối ràng buộc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba thứ",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn chứ không phải mệnh đề: 'Ba thứ', 'Thứ vẫn tự làm', 'Nếu chỉ làm một việc' đọc riêng không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'Hai câu hỏi ở hai đầu việc và một ranh giới ở giữa', 'Ràng buộc riêng là vấn đề thông tin, không phải chất lượng công cụ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Thiết lập quy trình kiểm chứng cho mọi đoạn mã trước khi đưa vào dự án",
+      "loai": "quiz",
+      "vi_sao": "Bài tự đặt hai ưu tiên số một khác nhau: closing nói nếu chọn một câu để mang theo thì là câu hỏi kiểm chứng, câu mở đầu nói thói quen kiểm chứng có giá trị lâu nhất, còn quiz[3] khoá 'nếu chỉ làm được một thứ' vào khối ràng buộc. Người học dễ bảo vệ phương án kiểm chứng; lời giải chỉ bác nó bằng 'đòi công sức lặp lại' mà không nói 'cho mọi đoạn mã' trái với nguyên tắc kiểm theo hậu quả.",
+      "nguon": null,
+      "de_xuat": "Lời giải nói rõ vì sao kiểm chứng mọi đoạn mã là sai (mâu thuẫn với kiểm theo hậu quả ở bài 19) và phân biệt 'thói quen mang theo' với 'việc làm một lần có hoàn vốn cao nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[0].en",
+      "quote": "before",
+      "loai": "bien-tap",
+      "vi_sao": "Cột thuật ngữ Anh 'before', 'after', 'boundary' không phải thuật ngữ chuyên môn, chỉ là dịch từng chữ của nhãn Việt - chiếm chỗ mà không thêm gì.",
+      "nguon": null,
+      "de_xuat": "Bỏ trống trường en hoặc dùng thuật ngữ thật (ví dụ 'verification cost', 'unverified assumption').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "ai-lam-duoc-gi-va-khong-lam-duoc-gi", "noi_dung": "Bài 2 dạy rằng bịa đặt là hệ quả trực tiếp của cơ chế, không phải lỗi sẽ được vá; lời giải câu mở đầu bài này nói kỹ năng nhận biết dấu hiệu bị bịa gắn với một thế hệ mô hình và sẽ lỗi thời."},
+    {"slug": "xay-thu-vien-cau-lenh-ca-nhan", "noi_dung": "Bài 15 nói khối ràng buộc 'cắt được phần lớn cảnh báo giả và giả định sai'; bài này nói 'cắt được cả'."}
+  ],
+  "diem_manh": "Tình huống truy vấn cập nhật hàng nghìn đơn lúc năm giờ chiều áp dụng đúng cả hai câu hỏi và ranh giới vào một việc cụ thể, có hậu quả rõ ở mỗi nhánh sai.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng đồng nghiệp; nhưng heading dạng nhãn và cùng một câu lặp nguyên văn ở nhiều trường khiến bài nghe như bản tóm tắt hơn là lời giải thích."
+}

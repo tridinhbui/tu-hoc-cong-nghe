@@ -1,0 +1,119 @@
+{
+ "slug": "dan-mot-lan-dung-mai-cho-viec-lap-lai",
+ "id": 2360,
+ "unit": "L118-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[4].explanation",
+   "quote": "AI sinh chữ theo xác suất nên câu chữ có thể khác dù dặn giống nhau",
+   "loai": "quiz",
+   "vi_sao": "Câu quiz hỏi vì sao cùng một bản dặn cho kết quả khác nhau, nhưng thân bài không dạy điều này ở đâu: callout chỉ nói trợ lý \"vẫn có thể sai hoặc bịa\", keyTakeaways chỉ nói \"kết quả vẫn có thể lệch\". Cơ chế sinh theo xác suất chỉ xuất hiện trong lời giải, và lời giải tự trỏ sang bài 4 (dan-qua-dai-tro-ly-lan-lon-yeu-cau) là nơi thực sự dạy nó.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu vào callout sections[7] (khối không phải thực hành, đứng trước scenario nhưng đã có sẵn): cùng một bản dặn, mỗi lần trả lời có thể khác câu chữ, bản dặn rõ chỉ giữ ổn định nội dung; hoặc đổi câu quiz sang ý đã dạy.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Dấu hiệu: bạn đang dán lại cùng một đoạn",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ có một heading; mọi khối sau đó (list, flow, comparison, callout, scenario, list, closing) đứng dưới cùng một nhãn, nên đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2, luật 2). Phần \"việc nào không đáng\" và \"trợ lý không thay bạn\" không có heading dẫn.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề trước comparison (vd. \"Việc hiếm hoặc cần phán đoán thì đừng đóng khuôn\") và trước callout.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].items[0]",
+   "quote": "Bước 1 - Tuần này ghi lại việc nào bạn dặn AI từ ba lần trở lên.",
+   "loai": "bien-tap",
+   "vi_sao": "Khối list cuối chép lại gần nguyên năm bước của flow sections[5] và đứng liền khối closing (hai khối liệt kê liền nhau, không đoạn nối); dòng \"Bước 4 - Bài sau...\" trùng với dòng thứ hai của closing.",
+   "nguon": null,
+   "de_xuat": "Thay list cuối bằng một paragraph thêm góc nhìn mới (vd. chi phí bảo trì trợ lý khi quy trình đổi), hoặc bỏ dòng \"Bài sau\" ở một trong hai chỗ.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "whyItMatters",
+   "quote": "Thứ Hai bạn dán đoạn dặn soạn thư trả lời khách vào khung chat, thứ Tư dán lại, thứ Sáu dán lần nữa",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng cảnh \"thứ Hai, thứ Tư, thứ Sáu dán lại\" xuất hiện ở whyItMatters, lead và openingQuestion; summary.formula, keyTakeaways[0] và diagram lặp lại tiêu chí \"dặn lần thứ ba\" gần nguyên câu.",
+   "nguon": null,
+   "de_xuat": "Viết lại lead để nói điều bài sẽ chứng minh (vì sao dán lại dễ sót) thay vì lặp cảnh mở.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Mỗi lần dán lại là một lần có thể sót câu",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế của \"trợ lý riêng\" chỉ được nêu, không được giải thích: bài không nói phần dặn cố định được gửi kèm trước mọi cuộc trò chuyện, cũng không nói giới hạn (phải cập nhật khi quy trình đổi, tốn công dựng). Tiêu chí ba dấu hiệu là danh sách, không có \"vì sao\" cho từng dấu hiệu.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph ngắn giải thích phần dặn cố định đi kèm mỗi lần hỏi và cái giá của nó (bảo trì khi quy trình thay đổi).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].steps[3].detail",
+   "quote": "Nhiều công cụ AI cho lưu sẵn phần dặn để dùng lại; tên gọi mỗi nơi một khác, bạn chỉ cần hiểu ý.",
+   "loai": "bien-tap",
+   "vi_sao": "Bài không nêu thuật ngữ gốc nào (system prompt, custom instructions) dù người học sẽ phải tìm đúng nút trong công cụ; bài 4 của chặng mới giới thiệu \"system prompt\".",
+   "nguon": null,
+   "de_xuat": "Thêm thuật ngữ gốc trong ngoặc: \"phần dặn cố định (system prompt / instructions)\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].explanation",
+   "quote": "Bản dặn quá dài sẽ bị bỏ sót chỗ (bài sau sẽ nói)",
+   "loai": "bien-tap",
+   "vi_sao": "Bài ngay sau (bài 2) nói về ba phần vai-việc-giọng; chủ đề bản dặn dài bị sót là bài 4 — chính quiz[4] của bài này viết đúng \"(bài 4)\".",
+   "nguon": null,
+   "de_xuat": "Đổi \"(bài sau sẽ nói)\" thành \"(bài 4)\".",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[3]",
+   "quote": "Đó là do AI đang thử bạn, lần sau sẽ tự giống hẳn lần trước",
+   "loai": "quiz",
+   "vi_sao": "Phương án gần như vô nghĩa (không ai thật sự tin AI \"đang thử\" mình), bị loại ngay, biến câu bốn phương án thành ba (AGENTS.md luật 3–4).",
+   "nguon": null,
+   "de_xuat": "Thay bằng một ngộ nhận thật, vd. \"Do bạn đổi tài khoản, cùng tài khoản thì kết quả sẽ giống hệt\".",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "toàn bài",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; scenario đã đi hết mọi nhánh bằng tay, mọi nhánh đều tới ending."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Nó không tự học thêm sau lưng bạn, vẫn có thể sai nên bạn vẫn phải đọc soát, và không mặc định đọc được mọi cuộc trò chuyện cũ của cả phòng — cần tra lại tính năng nhớ/tham chiếu lịch sử chat (memory) của các công cụ phổ biến ở 2026-11 có bật mặc định cho trợ lý riêng hay không."
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Tiêu chí chọn việc (lặp đều, ổn định, kiểm được) cụ thể và được dùng nhất quán từ comparison tới scenario, phân biệt rõ việc không nên đóng khuôn.",
+ "giong_van": "Câu ngắn, tự nhiên, ví dụ đời thường; nhưng chỉ một heading và lặp cảnh mở ở nhiều trường nên đọc lead + heading + closing nghe như ghi chú hơn là một mạch lập luận."
+}

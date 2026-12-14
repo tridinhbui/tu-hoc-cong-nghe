@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "chup-danh-thiep-va-bien-nhan-thanh-danh-sach",
+    "where": "quiz[0].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi hành vi MẶC ĐỊNH khi chưa dặn gì, và chính thân bài dạy đúng điều đó: phần explanation viết 'AI có xu hướng viết một giá trị nghe hợp lý thay vì nói là không đọc được', bảng feynman ghi dòng 'Chữ mờ hay chói' -> 'Có thể điền số nghe hợp lý', còn ghi 'không đọc được' là ở dòng 'Cách ngăn' (tức là chỉ xảy ra khi đã dặn). Phương án 'Bỏ trống ô và viết chú thích' vì vậy là đúng ngộ nhận mà bài muốn sửa: tưởng AI tự làm điều mà chỉ có được khi dặn. Bằng chứng người audit đưa ra cũng không đứng vững: trong bài chup-bang-trang-sau-hop-thanh-viec-can-lam, AI ghi 'không đọc rõ' là SAU KHI được dặn (bước flow 'Nhờ AI chép': 'Dặn ... chữ không đọc ra thì ghi \"không đọc rõ\"'), và quiz của bài đó còn nói 'Khi một ô trống trong nguồn, AI có xu hướng...' tự điền. Hai bài nhất quán với nhau. Tài liệu chính thống cũng ủng hộ phương án được khoá. 'thường ... có thể' là cách nói rào hợp lý cho một xu hướng, không phải hai câu trả lời khác nhau. Chỉ còn lại khuyết điểm nhỏ: lời giải không bác trực tiếp phương án 'bỏ trống' (chỉ ngầm bác qua câu 'Bạn phải dặn rõ'), và phương án này ngắn hơn hẳn ba phương án kia (28 ký tự so với khoảng 64-68), vi phạm quy tắc 6 về độ dài. Đó là chuyện văn phong (Low), không phải câu hỏi có hai đáp án.",
+    "bang_chung": "Thân bài (lib/lessons-data/chup-danh-thiep-va-bien-nhan-thanh-danh-sach.json): explanation 'AI có xu hướng viết một giá trị nghe hợp lý thay vì nói là không đọc được'; feynman rows: ['Chữ mờ hay chói', ..., 'Có thể điền số nghe hợp lý'], ['Cách ngăn', ..., \"Dặn ghi 'không đọc được'\"]. Bài kề, flow: \"Dặn ô không ghi trên bảng thì để trống, chữ không đọc ra thì ghi 'không đọc rõ'\". Nguồn: https://platform.claude.com/docs/en/build-with-claude/vision - 'Claude might hallucinate or make mistakes when interpreting low-quality, rotated...'"
+  }
+]

@@ -1,0 +1,182 @@
+{
+  "slug": "go-bo-diem-nghen-va-biet-khi-nao-dung",
+  "id": 1474,
+  "unit": "L063-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "đều bị chặn bởi cùng trần cứng. Bỏ bớt công việc thì không có trần - một truy vấn không chạy thì nhanh vô hạn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tự mâu thuẫn với chính phép tính của bài: 'nhanh vô hạn' là đúng trường hợp đạt trần, và callout sections[2] nói làm phần 20% nhanh vô hạn chỉ giảm được 20%. Bỏ hẳn một công việc chiếm p% thời gian thì giảm đúng p% - cùng trần với mọi cách tối ưu phần đó (biểu thức chart 1/((1-p/100)+p/(100*x)) khi x→∞ bằng 1/(1-p/100)). Khẳng định sai này lặp ở keyTakeaways[4], sections[11].lines[0] và application.secondary, và là lý lẽ duy nhất lời giải dùng để bảo vệ đáp án.",
+      "nguon": null,
+      "de_xuat": "Viết lại: bỏ bớt công việc đạt ngay trần mà không tốn công tối ưu và không thêm độ phức tạp, và thường bỏ được cả những phần phụ thuộc vào nó - nhưng vẫn chỉ bằng phần thời gian của công việc bị bỏ.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Đặt bộ nhớ đệm cho kết quả để có thể tránh tính lại những thứ đã tính",
+      "loai": "quiz",
+      "vi_sao": "Đặt bộ nhớ đệm chính là một cách 'không làm việc đó nữa' cho các lượt trúng; người hiểu bài bảo vệ được rằng nó thường cho cải thiện lớn hơn tối ưu mã. Song song trên nhiều máy cũng có thể vượt tối ưu mã. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu sai thật (vd. 'viết lại hàm đó bằng ngôn ngữ nhanh hơn', vẫn bị chặn bởi trần).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Tiêu chí này đúng bất kể mục tiêu ban đầu đặt thế nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với mục tiêu chi phí hoặc thông lượng (việc chạy nền, hoá đơn hạ tầng), nơi không có 'người dùng cảm nhận' và 4% có thể đáng tiền - chính practicePrompt.explanation của bài thừa nhận điều này. quiz[2] lấy câu này để loại nhiễu 'Đã đạt được mục tiêu hiệu năng đặt ra từ đầu', vốn là tiêu chí dừng hợp lệ.",
+      "nguon": null,
+      "de_xuat": "Nêu tiêu chí theo mục tiêu: dưới ngưỡng cảm nhận với độ trễ người dùng, dưới mức tiết kiệm đáng công với chi phí.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ hai đúng trong trường hợp mục tiêu là chi phí hạ tầng chứ không phải trải nghiệm",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi 'Có nên làm không?' không nói mục tiêu là trải nghiệm, và phương án ấy nói rõ 'hệ thống có lưu lượng lớn' - lời giải tự nhận nhiễu đúng trong bối cảnh câu hỏi cho phép.",
+      "nguon": null,
+      "de_xuat": "Thêm vào câu hỏi rằng mục tiêu là độ trễ người dùng cảm nhận, hoặc thay nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều hữu ích và đều là việc làm sau.",
+      "loai": "quiz",
+      "vi_sao": "Câu 'Vì sao phải tính mức cải thiện tối đa trước khi tối ưu?' không giới hạn; lời giải xác nhận ba nhiễu đều hữu ích. Đặc biệt nhiễu 'so sánh với chi phí hạ tầng tiết kiệm được để tính hiệu quả đầu tư' là lý do thật để tính trần trước.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thành lý do sai thật, hoặc hỏi 'lý do chính'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lựa chọn kia đều là lý do đúng để đo lại.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba nhiễu đúng; nhiễu 'kết quả đo cũ đã không còn phản ánh đúng phiên bản mã hiện tại' cũng giải thích được vì sao đo lại toàn bộ chứ không chỉ chỗ vừa sửa.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng lý do sai thật (vd. 'vì công cụ hồ sơ cần khởi động lại').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "là một cách diễn đạt hẹp hơn của cùng ý này",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nhận nhiễu 'Vì số người hiểu được phần mã đã tối ưu giảm xuống chỉ còn vài người' là cùng ý với đáp án - tức nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm khác hẳn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Không - trần là 4%, và con số đó gần như chắc chắn không ai cảm nhận được",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo định nghĩa của bài, trần là phần trăm chỗ đó đang chiếm (8%); 4% là mức giảm dự kiến khi nhanh gấp đôi. Dùng 'trần' cho hai đại lượng khác nhau gây nhầm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'mức giảm dự kiến là 4% (trần 8%)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].label",
+      "quote": "Bằng đúng phần trăm chỗ đó đang chiếm",
+      "loai": "bien-tap",
+      "vi_sao": "Bài dạy định luật Amdahl mà không nêu tên gốc, nên người học không tra được; 'hồ sơ hiệu năng' cũng không kèm 'profile'.",
+      "nguon": null,
+      "de_xuat": "Nêu 'định luật Amdahl' và công thức 1/((1-p)+p/s) ở thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Trần cứng",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn ('Trần cứng', 'Sau mỗi lần gỡ', 'Khi nào dừng'), đọc riêng không ra mạch lập luận; thân bài chỉ một callout, hai paragraph, một comparison.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề và thêm paragraph giải thích cơ chế công thức trước bài tập.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Không biết khi nào dừng là cách tiêu hết ngân sách kỹ thuật vào phần cải thiện mà không ai cảm nhận được.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters trùng nguyên văn lead; callout sections[2] lặp gần nguyên văn explanation câu mở đầu; realWorldExample lặp sections[7].",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].caption",
+      "quote": "Để ý đường trên cùng không bao giờ vượt trần dù bạn làm phần đó nhanh gấp trăm lần.",
+      "loai": "bien-tap",
+      "vi_sao": "Đường trên cùng chính là đường trần; trục x chỉ tới 51 chứ không tới trăm lần.",
+      "nguon": null,
+      "de_xuat": "Viết: 'đường tăng tốc tiến sát nhưng không vượt đường trần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Cần đo thêm để biếtxác mức cải thiện thật trước khi quyết định",
+      "loai": "bien-tap",
+      "vi_sao": "Lỗi gõ 'biếtxác'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'biết chính xác'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'giảm tối đa 80%... 5.00 lần' - trượt đúng."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput (1.25, 2.22, 1.05 lần)."
+    },
+    {
+      "where": "sections[9] chart",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức hữu hạn ở cả hai đầu; giới hạn khi x lớn bằng đường trần."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập và biểu đồ tính đúng công thức Amdahl, và kịch bản dạy được thói quen tính trần rồi đo lại từ đầu.",
+  "giong_van": "Câu ngắn, giọng như người nói với đồng nghiệp, nhưng heading là nhãn và nhiều câu được lặp nguyên văn giữa các trường."
+}

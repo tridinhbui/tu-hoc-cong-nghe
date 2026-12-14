@@ -1,0 +1,113 @@
+{
+  "slug": "du-an-nho-bot-tra-loi-ba-cau-hoi-hay-nhat",
+  "id": 2604,
+  "unit": "L142-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].text",
+      "quote": "Khi bot sai, đừng vội thêm câu dặn dài hơn. Hầu hết lỗi nằm ở tài liệu thiếu hoặc mơ hồ; sửa tài liệu trước.",
+      "loai": "su-pham",
+      "vi_sao": "Callout bảo sửa tài liệu trước, không thêm câu dặn; nhưng practicePrompt (đáp án: \"Dặn bot 'nếu tài liệu không có thì nói không biết'\") và scenario s2→good đều chọn thêm câu dặn làm cách sửa đúng. Hơn nữa flow bước 3 và aiLab đã có sẵn câu dặn này, nên scenario \"Thêm dặn ... và thử lại\" mâu thuẫn với tiền đề \"Bạn đã có tài liệu ba câu và lời dặn cho bot\".",
+      "nguon": null,
+      "de_xuat": "Phân biệt rõ hai loại lỗi: câu trong phạm vi mà sai thì sửa tài liệu; câu ngoài phạm vi mà bot bịa thì kiểm lại câu dặn (hoặc ghi rõ \"quán không bán bánh\" vào tài liệu). Sửa tiền đề scenario cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.good.text",
+      "quote": "Bot giờ trả lời 'em chưa rõ phần này, chủ quán sẽ phản hồi' cho câu ngoài phạm vi. 10 câu thử cho 9 đúng, 1 chuyển người đúng chỗ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài trình bày câu dặn \"chỉ dựa vào tài liệu, không có thì nói chưa rõ\" như thứ chữa dứt lỗi bịa. Thực tế câu dặn này giảm nhưng không loại hẳn việc bot bịa, nhất là với câu hỏi gần phạm vi; bài không nói giới hạn này, nên người học dễ thôi kiểm sau khi thêm câu dặn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: câu dặn giảm bịa chứ không bảo đảm, nên mỗi lần sửa tài liệu hay lời dặn đều chạy lại bộ 10 câu hỏi thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Dạ quán em mở từ 7h đến 22h mỗi ngày ạ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu trả lời mẫu \"đúng\" thêm \"mỗi ngày\", trong khi tài liệu chỉ ghi \"Giờ mở 7-22h\". Trong một bài dạy bot không được thêm thông tin ngoài tài liệu, chính đáp án mẫu lại thêm một chi tiết có thể sai (quán nghỉ thứ Hai chẳng hạn).",
+      "nguon": null,
+      "de_xuat": "Bỏ \"mỗi ngày\" khỏi câu trả lời mẫu, hoặc thêm vào tài liệu dòng \"mở tất cả các ngày trong tuần\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Tài liệu 3 câu có: giờ mở 7-22h, cà phê sữa 25k, đổi món trong 30 phút. Khách hỏi 'mua 4 ly cà phê sữa hết bao nhiêu?'. Đáp án đúng là?",
+      "loai": "quiz",
+      "vi_sao": "Câu này chỉ kiểm phép nhân 4 × 25k, không kiểm kỹ năng của bài; nhiễu \"625k (= 25 × 25, nhân giá với chính nó)\" không phải sai lầm người học thật mắc. Ý dạy thật (bot dễ sai số học, nên kiểm lại) chỉ nằm trong explanation.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu chẩn đoán: bot trả lời \"4 ly là 90k\" — bước kiểm nào bắt được, và nên dặn bot gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì ba câu luôn là con số tối ưu theo mọi nghiên cứu về chatbot",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu dạng \"luôn ... theo mọi nghiên cứu\" và \"bot không có khả năng trả lời quá ba câu\" bị loại ngay khi đọc, biến câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Dùng sai lầm thật: chọn ba câu dễ viết nhất thay vì ba câu hay gặp nhất; chọn câu khiếu nại vì nó tốn thời gian nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "3 câu + tài liệu ngắn + dặn chỉ dựa tài liệu + 10 câu hỏi thử.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một quy trình bốn bước lặp ở diagram, flow, summary.formula, keyTakeaways, feynman.rows và application; keyTakeaways[3] \"Mỗi câu sai chỉ ra chỗ thiếu trong tài liệu\" chép lại flow bước 5 và quiz[4].explanation.",
+      "nguon": null,
+      "de_xuat": "Giữ quy trình ở flow; các trường sau nêu góc nhìn khác (khi nào mở rộng sang câu thứ tư, tiêu chí đạt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Tài liệu ba câu trông như thế nào",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; phần hiển thị là lead, một đoạn ba câu, flow, aiLab, callout \"Lưu ý\". Không có chỗ giải thích vì sao bot bịa khi thiếu tài liệu (chỉ có ở quiz[2].explanation và practicePrompt), và không có ví dụ tài liệu ba câu hoàn chỉnh ngoài một dòng trong aiLab.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề và một đoạn nói cơ chế: bot sinh câu nghe hợp lý khi không có căn cứ, nên phạm vi hẹp cộng lối ra \"chưa rõ\" là cách kiểm được nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba câu hàng đầu thường chiếm phần lớn số tin lặp lại",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định định lượng không có nguồn; với một shop cụ thể có thể không đúng.",
+      "nguon": null,
+      "de_xuat": "Nói như kinh nghiệm (\"ở nhiều shop nhỏ\") hoặc dẫn danh sách 20 câu ở bài đầu chặng để người học tự đếm.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Ba câu hàng đầu thường chiếm phần lớn số tin lặp lại — có số liệu nào về tỷ lệ câu hỏi lặp lại của shop nhỏ không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phạm vi hẹp rõ ràng, tình huống quán cà phê cụ thể, và aiLab cho thấy ngay hệ quả của một tài liệu mơ hồ.",
+  "giong_van": "Giọng gần gũi, câu ngắn; nhưng quy trình bốn bước được lặp ở sáu chỗ và lời khuyên trong callout lệch với đáp án của practicePrompt."
+}

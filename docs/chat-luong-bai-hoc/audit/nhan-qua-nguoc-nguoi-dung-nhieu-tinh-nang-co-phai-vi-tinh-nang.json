@@ -1,0 +1,117 @@
+{
+  "slug": "nhan-qua-nguoc-nguoi-dung-nhieu-tinh-nang-co-phai-vi-tinh-nang",
+  "id": 2676,
+  "unit": "L149-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.a.choices[1].label",
+      "quote": "nửa kia để nguyên, theo dõi một tháng",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ số được nêu trong chính bài (sections[8].task) là ở lại tới tháng thứ sáu; theo dõi một tháng không đo được chỉ số đó, nhưng nút good vẫn kết luận \"màn hình có tác dụng nhỏ\" như đã có bằng chứng về giữ lại.",
+      "nguon": null,
+      "de_xuat": "Đổi thành theo dõi đủ tới mốc giữ lại đang đo (sáu tháng) hoặc nói rõ dùng một chỉ số sớm thay thế (giữ lại tháng 1) và giới hạn của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Nhóm này vốn đã có điểm chung về mức quan tâm và thời gian, nên so họ với nhóm còn lại là so hai loại người.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài gộp hai cơ chế khác nhau dưới tên \"chiều ngược\": nhân quả ngược (gắn bó → dùng nhiều) và biến gây nhiễu/tự chọn (mức quan tâm, thời gian rảnh gây ra cả hai). Không nói đó là hai chuyện khác nhau, cũng không nêu thuật ngữ reverse causality, confounder, selection bias để người học tra tiếp.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph sections[4] tách hai trường hợp và nêu thuật ngữ gốc tiếng Anh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Chiều gắn bó thường tới muộn hơn.",
+      "loai": "su-pham",
+      "vi_sao": "Bước \"tìm điểm khác nhau đo được\" là bước khó nhất của quy trình nhưng chỉ có một ví dụ mơ hồ; không nói so tuần đầu với ba tháng thì kết quả nào ủng hộ chiều nào.",
+      "nguon": null,
+      "de_xuat": "Viết rõ: nếu khách dùng nhiều ngay tuần đầu (trước khi kịp gắn bó) đã giữ lại tốt hơn thì nghiêng về chiều tính năng; nếu chỉ khách dùng nhiều về sau mới giữ tốt thì nghiêng về chiều gắn bó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Khách dùng nhiều tính năng là khách vốn gắn bó, không phải vì tính năng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi chỉ có một lần triển khai không nhóm đối chứng, và \"ép đi qua\" năm tính năng không phải là dùng chúng; khẳng định dứt khoát \"không phải vì tính năng\" là kiểu nói quá mà quiz[4] dạy tránh. Phương án \"Khách không đọc kỹ hướng dẫn nên bỏ qua năm tính năng\" vì vậy bảo vệ được một phần. Câu hỏi cũng viết \"Nguyên nhân dễ nhất?\" thay vì \"có khả năng nhất\".",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành \"Có thể khách dùng nhiều vốn gắn bó, nên ép dùng không đổi được giữ lại\" và sửa \"dễ nhất\" thành \"có khả năng nhất\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba đáp án kia nêu những chi tiết cụ thể mà báo cáo chưa hề nói tới.",
+      "loai": "quiz",
+      "vi_sao": "Tiêu chí này áp dụng y nguyên cho đáp án đúng: báo cáo cũng không hề nói về mức quan tâm hay thời gian rảnh. Câu hỏi hỏi một sự kiện (\"khác ở điều gì\") trong khi đáp án là một giả thuyết.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành \"điều gì có thể đã khác\" và lời giải nói vì sao mức quan tâm là giải thích chung nhất chứ không phải vì báo cáo có nói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Cùng một con số, hai câu chuyện",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; flow, comparison, callout, aiLab, scenario nối nhau không có mệnh đề dẫn lập luận, đọc heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (\"Chỉ thử chia ngẫu nhiên mới tách được hai câu chuyện\") và trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Hai câu còn lại khẳng định nhân quả hoặc bác bỏ quan hệ mà số liệu chưa chứng minh, một câu khác còn đánh giá nhóm khách",
+      "loai": "bien-tap",
+      "vi_sao": "Có ba phương án sai nhưng lời giải nói \"hai câu còn lại\" rồi \"một câu khác\", đọc như đếm nhầm.",
+      "nguon": null,
+      "de_xuat": "Viết \"Một câu khẳng định nhân quả, một câu bác bỏ quan hệ, câu còn lại đánh giá nhóm khách không có căn cứ.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Mỗi lần nghe \"ai làm X thì tốt hơn\", hãy nhớ hỏi chiều ngược.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing nhắc lại đúng keyTakeaways[0] và summary.keyIdea, không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing nói điều bài chưa nói, ví dụ cái giá của việc bỏ qua: tiền và công đổ vào một hành vi không phải nguyên nhân.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; không có phép tính cần chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Hai câu chuyện cùng khớp một con số được đặt rõ, và lối thoát duy nhất (chia ngẫu nhiên) được giải thích vì sao nó tách được hai nhóm.",
+  "giong_van": "Câu ngắn, tự nhiên, có tình huống họp cụ thể; nhưng chỉ một heading nên phần sau đọc như chuỗi khối hơn là mạch lập luận."
+}

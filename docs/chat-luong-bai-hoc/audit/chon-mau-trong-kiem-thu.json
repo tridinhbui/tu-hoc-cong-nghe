@@ -1,0 +1,124 @@
+{
+  "slug": "chon-mau-trong-kiem-thu",
+  "id": 1534,
+  "unit": "L069-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Lựa chọn “Vì nó giúp phát…” là một biểu hiện cụ thể của ý này.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận phương án nhiễu \"Vì nó giúp phát hiện những lỗi chỉ xuất hiện với các tổ hợp dữ liệu hiếm\" là biểu hiện của chính ý đúng, tức nhiễu cũng đúng; câu hỏi \"Vì sao vẫn cần chọn ngẫu nhiên\" không giới hạn gì nên người chọn phương án ấy bị chấm sai dù hiểu bài. Câu lời giải cũng mang giọng máy sinh.",
+      "nguon": null,
+      "de_xuat": "Thay phương án nhiễu bằng một sai lầm thật (vd. \"vì chọn ngẫu nhiên thay được kiểm biên khi số lần chạy đủ lớn\") và viết lại lời giải nói vì sao nó sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].starter",
+      "quote": "// TODO: kiểm lo - 1, lo, hi, hi + 1 thay vì giá trị giữa",
+      "loai": "su-pham",
+      "vi_sao": "Chú thích TODO (và gợi ý 1) đọc nguyên đáp án; người học chỉ cần chép biểu thức trong chú thích vào mảng là qua. Đầu ra chỉ là danh sách giá trị, không có hàm nào bị kiểm, nên bài tập không đòi hiểu vì sao biên bắt lỗi.",
+      "nguon": null,
+      "de_xuat": "Đưa một hàm giaVe có lỗi dấu so sánh ở một biên và yêu cầu viết bộ giá trị biên làm hàm đó lộ lỗi; bỏ đáp án khỏi TODO.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.boundary.text",
+      "quote": "ô này còn tương tác với 4 loại khách và 3 kiểu giao hàng",
+      "loai": "ky-thuat",
+      "vi_sao": "Với 6 giá trị số lượng × 4 loại khách × 3 kiểu giao hàng chỉ có 72 tổ hợp; nút \"pairs\" nói phủ theo cặp \"đưa vài trăm tổ hợp xuống hàng chục\" và nút \"all\" nói bộ kiểm \"chạy hàng giờ\". 72 không phải vài trăm, phủ cặp tối thiểu vẫn cần 24 ca (6×4), và chạy 72 ca không tốn hàng giờ - kết thúc \"bad\" của nhánh chạy hết vì thế không có căn cứ.",
+      "nguon": null,
+      "de_xuat": "Tăng số tham số/giá trị cho khớp lời (vd. 5 tham số mỗi cái 4 giá trị = 1.024 tổ hợp, phủ cặp còn 16) hoặc sửa con số trong hai nút.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.round.text",
+      "quote": "10, 50 và 90 đều qua",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhánh \"boundary\" xác nhận mã có lỗi \"50 không được giảm giá\" (viết > 50); nếu vậy thì kiểm đúng giá trị 50 ở nhánh \"round\" phải đỏ. Nhánh này vô tình cho thấy một số \"đẹp\" cũng bắt được lỗi biên, làm yếu đúng luận điểm của kịch bản.",
+      "nguon": null,
+      "de_xuat": "Đổi bộ số tròn thành 10, 40, 90 (không chạm ngưỡng) hoặc nói rõ 50 bắt được lỗi giảm giá nhưng 0 và 101 thì không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Giá trị điển hình giữa bậc là việc cần làm nhưng nó hiếm khi bắt được lỗi.",
+      "loai": "quiz",
+      "vi_sao": "Phương án \"Giá trị lớn nhất và nhỏ nhất mà hàm có thể nhận được theo đặc tả\" cũng là giá trị biên mà chính bài dạy; lời giải không nói vì sao với hàm phí theo bậc thì ngưỡng chuyển bậc phải đi trước biên min/max.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: min/max là biên của miền hợp lệ, còn lỗi tính phí nằm ở ngưỡng chuyển bậc - nơi công thức đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Công cụ đi kèm là LỚP TƯƠNG ĐƯƠNG: một nhóm giá trị mà hệ thống được kỳ vọng xử lý theo cùng một cách.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không đi qua một ví dụ từng bước (chia lớp tuổi → biên → giá trị cụ thể bắt lỗi nào), không giải thích vì sao phủ cặp hoạt động, và chọn ngẫu nhiên chỉ được biện hộ bằng một câu. Ví dụ giá vé chỉ xuất hiện ở exercise và flow.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph đi qua ví dụ giá vé: lớp 6-17, mã viết tuoi > 6, giá trị 6 lộ lỗi còn 11 không; nêu giới hạn của kiểm biên (lớp chia sai).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Chọn theo biên bắt lỗi ranh giới. Chọn theo rủi ro bắt lỗi ở chỗ đau nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample không phải ví dụ thật mà chép lại khối list ở sections[5] và keyTakeaways[2]; closing chép lại lời giải quiz[3] (\"chi phí thấy được và đo được\") và whyItMatters.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ phần mềm có thật về lỗi biên hoặc phủ cặp; viết lại closing để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao chọn ở biên hiệu quả hơn chọn ngẫu nhiên?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise) nhưng không câu quiz nào đọc mã/dự đoán đầu ra, ví dụ cho một điều kiện so sánh và hỏi giá trị nào lộ lỗi.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: cho `if (tuoi > 6)` trong rào mã, hỏi giá trị kiểm nào làm nó lộ lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "node: in giá trị giữa mỗi lớp, Tổng: 4 - trượt đúng như thiết kế"
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: khớp expectedOutput từng ký tự"
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Kỹ thuật phủ theo CẶP dựa trên một quan sát thực nghiệm: phần lớn lỗi tổ hợp phát sinh từ tương tác giữa hai tham số - cần dẫn nguồn (vd. nghiên cứu NIST của Kuhn và cộng sự) và nói rõ phần lớn lỗi đến từ một hoặc hai tham số."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý \"lỗi tập trung ở chỗ hành vi đổi\" và \"lớp tương đương là một giả định về mã\" được nêu đúng và nhất quán, kịch bản ô nhập 1-100 gắn với lỗi viết nhầm dấu so sánh.",
+  "giong_van": "Câu ngắn, rõ, heading có tính mệnh đề vừa phải; nhưng lời giải quiz[2] mang giọng mẫu máy sinh và nhiều câu lặp nguyên văn giữa closing, quiz và whyItMatters."
+}

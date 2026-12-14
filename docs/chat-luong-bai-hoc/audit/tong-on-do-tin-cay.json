@@ -1,0 +1,122 @@
+{
+  "slug": "tong-on-do-tin-cay",
+  "id": 180,
+  "unit": "L012-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].segments[1].text",
+      "quote": "Đo tỷ lệ yêu cầu thành công từ phía người dùng, theo phân vị.",
+      "loai": "dap-an",
+      "vi_sao": "Đoạn này được đánh là đúng (không có error), nhưng tỷ lệ thành công là một tỷ số, không đo \"theo phân vị\" - phân vị là của phân bố độ trễ. Người học hiểu bài và bấm vào đoạn này sẽ bị chấm sai trong một bài tập tìm lỗi. flow sections[10].steps[0] viết đúng: tỷ lệ thành công VÀ độ trễ phân vị 99.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Đo tỷ lệ yêu cầu thành công và độ trễ theo phân vị, từ phía người dùng.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì việc thống nhất trước giúp rút ngắn thời gian phản ứng khi có sự cố",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: thoả thuận trước ba vai và tiêu chí cảnh báo rút ngắn thời gian phản ứng là lý do có thật (và là mục đích của vai xử lý sự cố). Câu hỏi \"Vì sao...\" không giới hạn, lời giải không nói vì sao phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật (ví dụ \"để có người chịu trách nhiệm khi quy tắc sai\") hoặc hỏi \"Vì sao không thể quyết những quy tắc này ngay lúc sự cố?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều là kỹ thuật đúng trong chặng",
+      "loai": "ky-thuat",
+      "vi_sao": "Lời giải câu mở đầu xác nhận là đúng phương án \"Hệ thống càng nhiều lớp dự phòng thì càng ít khả năng xảy ra sự cố nghiêm trọng\", trong khi bài du-phong-bao-nhieu-la-du dạy ngược lại: mỗi lớp thêm vào mang độ phức tạp riêng và tự nó là nguồn sự cố.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: hai lựa chọn kia là kỹ thuật của chặng, còn \"càng nhiều dự phòng càng an toàn\" là đúng cái chặng bác bỏ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Cả ba đều được tính vào khi đánh giá rủi ro dù chưa được chứng minh là hoạt động",
+      "loai": "quiz",
+      "vi_sao": "Đáp án khẳng định như một thuộc tính chung rằng sao lưu, chuyển đổi dự phòng, cầu dao \"chưa được chứng minh là hoạt động\", trong khi comparison của chính bài viết \"đều có thể chưa từng\". Đội có diễn tập khôi phục thì không đúng; câu hỏi \"điểm chung là gì\" thành câu hỏi bẫy chữ.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Rủi ro chung của ba cơ chế này khi chưa từng được kích hoạt thử là gì?\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Chín bài trước là các kỹ thuật rời.",
+      "loai": "bien-tap",
+      "vi_sao": "Chặng 8 có 19 bài trước bài này (phần sau có 9); bài 179 lại nói bài cuối \"gom mười một bài trước\". Số bài lệch giữa ba chỗ.",
+      "nguon": null,
+      "de_xuat": "Bỏ con số hoặc dùng đúng phạm vi đang tổng ôn (cả chặng hay nửa sau).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "vì kỹ thuật sẽ đổi theo công nghệ còn cách nghĩ thì không",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên mệnh đề của whyItMatters. Lời khuyên \"đo độ trễ bằng phân vị từ phía người dùng, vì mọi thứ khác đều xây trên con số đó\" lặp ở quiz[4], summary.action, application.message và closing[0]; \"Mỗi con số chín thêm vào...\" lặp ở explanation, callout và aiLab; \"tệ hơn không có... giả định nó chạy\" lặp ba lần.",
+      "nguon": null,
+      "de_xuat": "Mỗi trường giữ một góc nhìn; closing nên thêm ý mới thay vì chép quiz[4].explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Ba việc rẻ khác đều đáng làm nhưng chúng đều giả định bạn đã có con số đúng để làm việc với.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép gần nguyên văn quiz[4].explanation và nhắc \"ba việc rẻ khác\" vốn chỉ có trong phương án quiz, không có trong thân bài. Lập luận cũng yếu: viết ra ba vai xử lý sự cố không phụ thuộc gì vào việc có con số đúng.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing độc lập với quiz; trong quiz[4].explanation nói riêng vì sao từng việc kia đứng sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ý tưởng xuyên suốt",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn (\"Ý tưởng xuyên suốt\", \"Chuỗi phụ thuộc\", \"Hai thói quen\"); đọc riêng không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: \"Độ tin cậy là chọn mức đủ, không phải mức cao nhất\" → \"Sai ở phép đo thì cả chuỗi sai theo\" → \"Hai thói quen giữ chuỗi đó đứng vững\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] aiLab",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã; đọc sáu đoạn và đối chiếu error với nội dung chặng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-phong-bao-nhieu-la-du",
+      "noi_dung": "Bài đó dạy thêm dự phòng không phải lúc nào cũng tốt; lời giải câu mở đầu bài này gọi \"càng nhiều lớp dự phòng càng ít sự cố nghiêm trọng\" là kỹ thuật đúng."
+    }
+  ],
+  "diem_manh": "Bài tìm lỗi trong bản kế hoạch và flow trang thanh toán ráp các ý của chặng thành một chuỗi phụ thuộc có thứ tự, đúng việc một bài tổng ôn cần làm.",
+  "giong_van": "Ngắn và rõ, nhưng nhiều câu được chép lại giữa sáu trường và heading là nhãn nên đọc như mục lục hơn là lập luận."
+}

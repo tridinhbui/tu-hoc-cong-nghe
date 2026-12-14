@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "dich-truc-tiep-cuoc-goi-voi-doi-tac-nuoc-ngoai",
+    "where": "sections[4].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Bước chỉ mô tả dịch một chiều (câu của bạn sang ngôn ngữ người kia) rồi 'xem nghĩa có còn giữ nguyên không' - người không đọc được ngôn ngữ đích không thể so. Thiếu vế dịch kết quả trở lại tiếng Việt ở phiên mới. Định nghĩa còn lệch nội bộ: quiz[1] đáp án đúng và keyTakeaways lại nói 'dịch câu đã hiểu về ngôn ngữ gốc' (cũng một chiều, chiều khác), trong khi bài anh em ban-dich-nghe-tron-nhung-sai-nghia-mot-tu dạy đúng quy trình khứ hồi. Đây là kỹ thuật được dạy và chấm điểm, nên giữ High.",
+    "bang_chung": "lib/lessons-data/dich-truc-tiep-cuoc-goi-voi-doi-tac-nuoc-ngoai.json: flow step 3 'Dịch câu của bạn sang ngôn ngữ của người kia...'; quiz[1].options[3] 'Dịch câu đã hiểu ngược về ngôn ngữ gốc...'; ban-dich-nghe-tron-nhung-sai-nghia-mot-tu.json: 'Mở phiên mới, dịch ngược về ngôn ngữ gốc', 'Dịch → dịch ngược trong phiên mới → so các từ then chốt'"
+  },
+  {
+    "slug": "dich-mot-doan-hoi-thoai-kiem-so-va-don-vi",
+    "where": "practicePrompt.question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phần 'quy ước mập mờ nên 2,5 có thể đúng' là thổi phồng: bản gốc '2.500 units, 1,2 kg' chỉ nhất quán dưới quy ước chấm ngăn nghìn/phẩy thập phân (2.500 có đúng ba chữ số sau dấu chấm; '1,2' theo quy ước Anh là dạng hỏng; '2,5 đơn vị' hàng là vô lý), nên đáp án sửa thành 2.500 vẫn suy ra được. Nhưng lỗi thật vẫn có: bản gốc dùng quy ước châu Âu/Việt mà thân bài chỉ dạy cặp Việt-Anh; bản dịch đổi '1,2' thành '1.2' là lỗi thứ hai mà đáp án được khoá không nhắc tới (đáp án thiếu), còn lời giải gọi '1.2 kg đúng quy ước Anh' trong khi đích dịch là tiếng Việt - rối. Nhiễu 'Chỉ cần sửa 1.2 kg' vẫn sai nhờ chữ 'chỉ', nên không thành hai đáp án đúng. Lỗi là đáp án/ lời giải thiếu và rối, không phải mất xác định được đáp án.",
+    "bang_chung": "practicePrompt: gốc '2.500 units, 1,2 kg' -> dịch '2,5 đơn vị, 1.2 kg'; options[0] chỉ nêu ngày và 2.500; explanation '1.2 kg lại đúng quy ước Anh nhưng lệch với cách đọc Việt'; sections[3] chỉ dạy 'tiếng Việt viết 1.500... tiếng Anh thì ngược lại'"
+  },
+  {
+    "slug": "dich-mot-doan-hoi-thoai-kiem-so-va-don-vi",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thay dấu phẩy trong '1,500' bằng chữ số 0 cho 10500, không ra 150; phép biến đổi ghi kèm không sinh ra con số (luật 3). Lời giải tự thừa nhận hai nhiễu là 'tự bịa ra cách quy đổi không có thật'. Khoá đáp án (một nghìn năm trăm) đúng, không chấm sai người hiểu bài, nên Medium chứ không High.",
+    "bang_chung": "python3: '1,500'.replace(',','0') -> 10500; explanation: 'hai đáp án còn lại là tự bịa ra cách quy đổi không có thật'"
+  },
+  {
+    "slug": "dich-mot-doan-hoi-thoai-kiem-so-va-don-vi",
+    "where": "quiz[4].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài không nhắc 'billion' hay thang dài/ngắn (chỉ 'triệu, tỷ mà nhầm một bậc'), và lời giải không nói 'khác' là 10^12. Nhưng khẳng định của đáp án đúng sự thật (billion = 10^12 theo cách dùng Anh cũ/thang dài), và câu vẫn trả lời được bằng nguyên tắc bài dạy (đếm lại bậc số), ba nhiễu sai rõ. Lỗ hổng dạy học nhỏ, không phải sai nội dung: Low.",
+    "bang_chung": "grep 'billion' trong dich-mot-doan-hoi-thoai-kiem-so-va-don-vi.json chỉ xuất hiện trong quiz[4]; explanation: 'Ngày nay billion thường là mười mũ chín, khớp với tỷ' - không nêu giá trị cũ"
+  },
+  {
+    "slug": "giong-doc-tao-bang-ai-cho-ban-tin-noi-bo",
+    "where": "quiz[2].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "300 × 150 = 45.000, không phải 450; nhiễu mang phép tính ra sai con số (luật 3). Tuy vậy đáp án được khoá (2 phút) đúng và nhiễu vẫn sai, không ai bị chấm sai, nên Critical là thổi phồng; Medium.",
+    "bang_chung": "python3: 300*150 -> 45000; option ghi 'Khoảng 450 phút (300 × 150, nhân thay vì chia)'"
+  },
+  {
+    "slug": "giong-doc-tao-bang-ai-cho-ban-tin-noi-bo",
+    "where": "quiz[3].explanation",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Low",
+    "ly_do": "EU AI Act Điều 50 có hiệu lực 2/8/2026, nhưng nghĩa vụ công khai của bên triển khai chỉ áp cho deep fake (giống người/vật có thật), còn nghĩa vụ đánh dấu âm thanh tổng hợp là dạng máy đọc được và thuộc nhà cung cấp công cụ - không phải 'mọi bản tin nội bộ phải ghi'. Về Luật Công nghiệp công nghệ số 2025, không kiểm được nguyên văn trong phiên này (hết hạn mức tìm kiếm). Nhiễu 'luật bắt buộc mọi bản tin nội bộ phải ghi như vậy' vẫn quá rộng nên khoá đáp án không bị ảnh hưởng; câu 'Không có quy định chung nào...' nên viết dè dặt hơn (có quy định ghi nhãn nội dung AI tuỳ nơi), nhưng chưa chứng minh được nó sai.",
+    "bang_chung": "https://artificialintelligenceact.eu/article/50/ - Điều 50(4): deployers of deep fake audio 'shall disclose that the content has been artificially generated'; 50(2): provider outputs 'marked in a machine-readable format'; áp dụng 2/8/2026. Không có nguồn kiểm được cho luật Việt Nam."
+  }
+]

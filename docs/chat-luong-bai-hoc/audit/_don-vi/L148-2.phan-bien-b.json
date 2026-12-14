@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "mini-viet-lai-ba-dong-so-trong-bao-cao-thang",
+    "where": "sections[6].nodes.good.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Số của kịch bản cho mức mỗi ngày tăng khoảng 7%, cùng độ lớn với mức giảm tổng 7%. Nói 'gần như không đổi' là đọc sai con số, ngay trong bài dạy đọc số. Hạ xuống Medium: lựa chọn được thưởng (thêm mức mỗi ngày) vẫn đúng, không ai bị chấm sai, chỉ câu kết luận mô tả sai.",
+    "bang_chung": "python3: 465/20 = 23.25; 500/23 = 21.739; (23.25/21.739) - 1 = +0.0695; 465/500 - 1 = -0.07"
+  },
+  {
+    "slug": "mini-viet-lai-ba-dong-so-trong-bao-cao-thang",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trên trang bài học thì hiện chưa sai: balanceLessonQuizzes đổi chỗ theo lesson id cộng chỉ số câu, kết quả cố định, và trong lessons-data đáp án đang ở chỉ số 0. Nhưng lỗi đã có thật ngay bây giờ, nặng hơn mức 'tiềm ẩn' mà lời buộc nói: app/api/stage-exam/route.ts lấy quiz bài học, xáo phương án rồi trả kèm đúng explanation này. Trong Thi vượt chặng, 'Dòng đầu' sẽ chỉ sai dòng khoảng 3/4 số lần. knowledge-challenge và solo-boss cũng xáo phương án như vậy.",
+    "bang_chung": "app/api/stage-exam/route.ts:184 `const order = shuffle(q.options.map((_, i) => i));` rồi :191 `explanation: q.explanation`; lessons-data quiz[0].correct = 0"
+  },
+  {
+    "slug": "so-sanh-thang-nay-thang-truoc-khi-so-ngay-khac-nhau",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tết dương lịch là ngày 1/1, nên nó bớt ngày làm việc của tháng 1 chứ không phải tháng 2. Thứ làm tháng 2 ngắn (con số 18 ngày trong bài) là Tết Nguyên Đán, kỳ nghỉ thường rơi vào cuối tháng 1 hoặc trong tháng 2. Câu nêu sai nguyên nhân. Hạ xuống Medium: phương pháp chính (chia cho số ngày làm việc) và mọi phép tính trong bài không bị ảnh hưởng, và có vế 'hay nghỉ lễ' đi kèm.",
+    "bang_chung": "Bộ luật Lao động 2019, Điều 112: Tết Dương lịch là 01 ngày (ngày 01 tháng 01 dương lịch). Lượt tìm web hết hạn mức nên chưa có URL. Tính: tháng 2 có 28 ngày, khoảng 20 ngày thường; ra 18 ngày cần thêm nghỉ lễ rơi trong tháng 2, tức Tết âm lịch, không phải 1/1."
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "slug": "mat-khau-manh-la-mat-khau-dai-de-nho-khong-lap",
+  "id": 2731,
+  "unit": "L155-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Mật khẩu dài, không dùng lại và chỉ đổi khi nghi bị lộ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng và lời giải (\"Ép đổi liên tục thường khiến người ta chọn biến thể dễ đoán của mật khẩu cũ\") dựa trên ý không cần đổi mật khẩu định kỳ. Thân bài không dạy ý này ở đâu cả: chỉ có \"Nghi bị lộ thì đổi ngay\". Nhiều công ty vẫn ép đổi định kỳ, nên người học không có cơ sở để loại phương án \"Đổi mật khẩu mỗi tuần\" ngoài chi tiết phụ \"chỉ thay một ký tự cuối\".",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một đoạn: đổi định kỳ khi không có dấu hiệu lộ làm người ta đổi theo quy luật dễ đoán, nên khuyến nghị hiện nay là chỉ đổi khi nghi bị lộ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Độ dài và tính ngẫu nhiên quan trọng hơn việc đổi chữ thành số.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã tính: bốn từ chọn ngẫu nhiên từ danh sách 7.776 từ ≈ 51,7 bit, tám ký tự ngẫu nhiên từ 94 ký tự ≈ 52,4 bit — ngang nhau; nếu từ lấy từ khoảng 2.000 âm tiết tiếng Việt không dấu thì chỉ ≈ 43,9 bit. Cụm từ chỉ mạnh khi các từ được chọn ngẫu nhiên, không phải \"không liên quan\" theo cảm giác người đặt. Bài không nói điều kiện này, và lời giải không nói vì sao phương án 8 ký tự đủ loại thua (vì người tự đặt thì không ngẫu nhiên và khó nhớ).",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong thân bài: các từ phải được chọn ngẫu nhiên (tung xúc xắc hoặc để trình quản lý mật khẩu sinh), không phải câu nói quen; lời giải nêu lý do phương án 8 ký tự thua ở vế \"dễ nhớ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Mật khẩu dài hơn mật khẩu phức tạp.",
+      "loai": "su-pham",
+      "vi_sao": "Khẳng định trung tâm của bài chỉ được nêu, không giải thích: không có ý số khả năng tăng theo luỹ thừa của độ dài, không có ví dụ so sánh. Cơ chế dùng lại mật khẩu (thử danh sách bị lộ lên trang khác) cũng chỉ một câu. Mức T2 = 2.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn có con số minh hoạ: mỗi ký tự thêm vào nhân số khả năng lên vài chục lần, còn thay a bằng 4 chỉ thêm một mẹo kẻ đoán đã biết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì mật khẩu dùng chung làm máy tính của bạn chạy chậm hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, loại ngay khi đọc; cùng câu có \"Vì nhà cung cấp dịch vụ bắt buộc mỗi trang có một mật khẩu khác nhau\" cũng gần như không ai tin. Câu còn lại hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu nhầm thật, ví dụ \"Để mỗi trang không đọc được mật khẩu của trang khác\" hoặc \"Vì mật khẩu dùng chung dễ bị đoán hơn khi đứng một mình\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[3].detail",
+      "quote": "Chỉ nhớ một mật khẩu chính, các mật khẩu còn lại để công cụ nhớ hộ.",
+      "loai": "su-pham",
+      "vi_sao": "Trình quản lý mật khẩu là đáp án của quiz[2] và bước cuối của flow, nhưng thân bài không giải thích nó là gì, nó tự sinh mật khẩu ngẫu nhiên, và mật khẩu chính phải đặc biệt dài, không dùng lại và nên có lớp thứ hai. Phần duy nhất mô tả nó là một hàng trong feynman (bị gập).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn về trình quản lý mật khẩu (password manager): sinh và nhớ mật khẩu riêng, điều kiện an toàn của mật khẩu chính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[3]",
+      "quote": "Nghi bị lộ thì đổi ngay, bắt đầu từ email chính.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền closing không có paragraph nối (luật hình dạng 1); list chép lại các ý đã có ở aiLab, callout và flow. Cả bài chỉ một heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước aiLab/flow và thay list bằng một paragraph nêu hệ quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Một chìa cho mỗi cửa, và đủ dài để khó thử hết.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng oneLiner của feynman (\"mỗi cửa một chìa, đủ dài\"), summary.keyIdea và keyTakeaways[1]; closing[1] lặp lại callout \"Đổi theo mức thiệt hại\".",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ: thiệt hại của một vụ lộ được quyết định bởi việc bạn dùng lại, không phải bởi trang bị lộ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Trình quản lý mật khẩu giúp bạn chỉ nhớ một mật khẩu chính.",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ phổ biến \"password manager\" không xuất hiện lần nào; người học tìm công cụ trên mạng sẽ cần từ gốc.",
+      "nguon": null,
+      "de_xuat": "Lần đầu nhắc ghi \"trình quản lý mật khẩu (password manager)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý ưu tiên đổi theo mức thiệt hại (email chính trước vì nó đặt lại được tài khoản khác) được dạy rõ và kiểm lại nhất quán qua quiz, practicePrompt và scenario.",
+  "giong_van": "Câu ngắn, tự nhiên, ví von chùm chìa dễ hiểu; nhưng bài là chuỗi khối không có heading dẫn và các trường cuối lặp cùng một câu."
+}

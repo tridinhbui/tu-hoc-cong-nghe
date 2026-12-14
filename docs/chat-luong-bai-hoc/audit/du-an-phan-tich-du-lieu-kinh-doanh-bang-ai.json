@@ -1,0 +1,137 @@
+{
+ "slug": "du-an-phan-tich-du-lieu-kinh-doanh-bang-ai",
+ "id": 1825,
+ "unit": "L077-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 3,
+  "T3": 4,
+  "T4": 3,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 71.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[0].explanation",
+   "quote": "Trong CSV, dấu ngoặc kép giữ nguyên ô là một chuỗi.",
+   "loai": "ky-thuat",
+   "vi_sao": "Sai về cơ chế: trong CSV, ngoặc kép chỉ là cách bao một trường, không quy định kiểu. Đã chạy pandas.read_csv trên dòng 2026-06,\"1.010\": cột ra float64 và giá trị 1.01 - không phải chuỗi. Excel/Google Sheets cũng đoán kiểu bất kể ngoặc kép. Người học tin điều này có thể dùng ngoặc kép để 'giữ' mã có số 0 đầu và mất dữ liệu.",
+   "nguon": null,
+   "de_xuat": "Viết lại: 'Ngoặc kép không giữ được kiểu chuỗi; vấn đề là dấu chấm. Công cụ theo vùng Mỹ đọc 1.010 là 1,01; công cụ khác coi là chữ và bỏ qua khi cộng.'",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "openingOptions[1]",
+   "quote": "Đúng 5.315, vì AI tự bỏ dòng thừa",
+   "loai": "dap-an",
+   "vi_sao": "Câu hỏi hỏi 'kết quả sẽ thế nào' như một điều chắc chắn, nhưng chính explanation viết 'AI có thể tự nhận ra dòng tổng, cũng có thể không'. Một trợ lý AI hiện nay có thể bỏ dòng Tong (ra 6.220) hoặc bỏ cả dòng trùng (ra 5.315), nên hai nhiễu này cũng có thể là kết quả thật; đáp án 11.535 chỉ đúng khi cộng máy móc mọi dòng.",
+   "nguon": null,
+   "de_xuat": "Đổi câu hỏi thành 'Nếu cộng nguyên cột doanh thu (kể cả mọi dòng) thì ra bao nhiêu?' hoặc sửa đáp án thành 'Không đoán trước được - có thể 11.535, 6.220 hay 5.315'.",
+   "muc_do": "High",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[0].text",
+   "quote": "Dự án cuối chặng",
+   "loai": "bien-tap",
+   "vi_sao": "Bài là Bài 6 của Chặng 26, trong khi chặng có 10 bài (sau nó còn doi-chieu-sao-ke-ngan-hang-voi-so-sach, tim-dong-bat-thuong-trong-bang-chi-phi, ...). Closing 'Bạn vừa làm trọn một vòng' cũng ngầm nói chặng kết thúc.",
+   "nguon": null,
+   "de_xuat": "Đổi thành 'Dự án giữa chặng' hoặc 'Dự án gom năm bài đầu'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[13].lines[0]",
+   "quote": "nó là năm bước, và AI chỉ làm nhanh một bước",
+   "loai": "bien-tap",
+   "vi_sao": "Mâu thuẫn số bước trong cùng bài: heading 'Sáu bước', list sáu bước và summary.formula sáu chặng, nhưng closing (và whyItMatters) nói năm.",
+   "nguon": null,
+   "de_xuat": "Thống nhất một con số trên mọi trường.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[11].title",
+   "quote": "Lợi nhuận hoạt động và chi phí bán hàng theo tháng",
+   "loai": "su-pham",
+   "vi_sao": "Bài liền trước dạy 'tiêu đề là kết luận, không phải tên dữ liệu', và tiêu chí 'Xong là khi' của chính dự án đòi biểu đồ có tiêu đề là kết luận - nhưng biểu đồ của bài lại đặt tiêu đề là tên dữ liệu.",
+   "nguon": null,
+   "de_xuat": "Đổi tiêu đề thành kết luận, ví dụ 'Tháng 4: chi phí bán hàng cao nhất kỳ, lợi nhuận hoạt động tụt về 101'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].question",
+   "quote": "Ô doanh thu tháng 6 ghi \"1.010\" trong ngoặc kép. Rủi ro là gì?",
+   "loai": "quiz",
+   "vi_sao": "Bài có khối mã Python và exercise nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1); vài nhiễu tự loại ('Sai vì AI không được phép nhận xét về chi phí bán hàng', 'Vì phần mềm kế toán bắt buộc mọi báo cáo phải ghi ô nguồn').",
+   "nguon": null,
+   "de_xuat": "Thêm một câu đưa vòng lặp starter của exercise và hỏi nó in ra tổng bao nhiêu (11535); thay nhiễu tự loại bằng sai lầm thật.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].starter",
+   "quote": "tong += int(dt.replace(\".\", \"\"))",
+   "loai": "ma",
+   "vi_sao": "Task nói bảng có ba lỗi cố ý, nhưng lỗi '1.010' đã được starter xử lý sẵn bằng replace, nên người học chỉ phải sửa hai lỗi; bước 'đổi số dạng chữ' không được luyện.",
+   "nguon": null,
+   "de_xuat": "Để starter dùng int(float(dt)) hoặc int(dt) và yêu cầu người học tự xử lý dấu chấm hàng nghìn.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].explanation",
+   "quote": "Trung bình cộng biên từng tháng cho tháng nhỏ nặng bằng tháng lớn",
+   "loai": "su-pham",
+   "vi_sao": "Đã tính: trung bình cộng sáu biên tháng là 38,83%, làm tròn cũng ra 38,8% - bằng biên tính từ tổng. Bộ dữ liệu không cho người học thấy hai cách khác nhau, nên bài học 'trung bình của tỷ lệ' không hiện ra ở đây.",
+   "nguon": null,
+   "de_xuat": "Ghi rõ trong explanation rằng ở bộ số này hai cách gần trùng, nhưng sai nguyên tắc; hoặc chỉnh số một tháng để lệch rõ.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[5] code",
+   "ket_qua": "khop",
+   "ghi_chu": "Chạy được; in biên 38,8% và LN hoạt động 765, khớp paragraph sections[6] và chart."
+  },
+  {
+   "where": "sections[10] exercise.starter",
+   "ket_qua": "lech",
+   "ghi_chu": "In Số dòng: 8, Tổng doanh thu: 11535, Không - trượt như mong muốn."
+  },
+  {
+   "where": "sections[10] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "Khớp expectedOutput."
+  },
+  {
+   "where": "sections[2] code",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Đối chiếu bộ dữ liệu: tổng 5315/3253/620/677 khớp dòng Tong. Thử pandas.read_csv với \"1.010\" ra float 1.01."
+  },
+  {
+   "where": "practicePrompt",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Tính lại 765, 904 = 765+139, 1.442 = 2.062−620 - đều đúng."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Bộ dữ liệu bẩn nhỏ, có lỗi cố ý và có phép đối chiếu tổng, được dùng nhất quán qua mã Python, exercise, chart, aiLab và practicePrompt.",
+ "giong_van": "Rõ và thực dụng, giọng hướng dẫn công việc; heading là nhãn ('Bộ dữ liệu mẫu', 'Sáu bước', 'Xong là khi') và số bước không thống nhất."
+}

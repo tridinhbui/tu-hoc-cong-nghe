@@ -1,0 +1,111 @@
+{
+  "slug": "noi-luu-tru-nho-thue-cho-o-dau-de-san-pham-chay",
+  "id": 2582,
+  "unit": "L140-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Chương trình chạy liên tục, nơi lưu dữ liệu và bước kiểm tra đăng nhập",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Chạy liên tục\" là quá đơn giản hoá không báo trước: công cụ có đăng nhập chạy tốt trên nền tảng serverless/hàm chạy theo lượt gọi, không có chương trình nào bật thường trực. Bài 290 `chon-noi-chay-ung-dung` dạy đúng điều đó (\"Trả theo số lượt gọi thật\"), nên người học hai bài nhận hai mô hình trái nhau; câu này cũng lặp ở openingQuestion explanation, flow bước 3, keyTakeaways[2] và summary.formula.",
+      "nguon": null,
+      "de_xuat": "Đổi \"chương trình chạy liên tục\" thành \"chương trình xử lý ở phía máy chủ\" (chạy thường trực hoặc chạy theo từng lượt gọi) ở mọi chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Nếu không, chỉ có chữ và ảnh cố định, thì đó là trang tĩnh: chỗ chứa tệp là đủ.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba kiểu chỗ đặt không bao giờ được gọi bằng tên người học sẽ gặp trên trang nhà cung cấp: static hosting, shared hosting, VPS/máy chủ ảo, PaaS, cơ sở dữ liệu. Bài dạy phân loại nhu cầu nhưng không nối được nhu cầu với gói thật, trong khi lead nói đúng là người học sẽ phải đọc bảng gói của nhà cung cấp.",
+      "nguon": null,
+      "de_xuat": "Làm giàu flow.steps[].detail hoặc sections[3].text: mỗi kiểu kèm tên tiếng Anh thường thấy trên bảng giá (chỗ chứa tệp tĩnh - static hosting; nền tảng quản lý - PaaS; máy chủ thuê riêng - VPS).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Người không rành kỹ thuật dễ chọn gói giữa cho chắc, rồi phát hiện hoặc thừa nhiều thứ không dùng hoặc thiếu đúng một thứ cần, như nơi lưu dữ liệu biểu mẫu.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một paragraph và nó nói vấn đề, không nói cơ chế: vì sao trang tĩnh rẻ và gần như không cần bảo trì (không có mã chạy phía máy chủ để vá), vì sao biểu mẫu cần nơi xử lý. Cũng không nói giới hạn: tách ba thứ ra ba chỗ thêm tài khoản và hoá đơn phải quản; biểu mẫu nhỏ có thể dùng dịch vụ biểu mẫu có sẵn.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn cơ chế vào sections[3].text (in đậm đầu đoạn), và một câu đánh đổi vào callout hoặc realWorldExample.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "Biểu mẫu thu thông tin, công cụ có tài khoản, trang đặt lịch.",
+      "loai": "su-pham",
+      "vi_sao": "Bài vừa dựng phân loại ba kiểu (tĩnh / biểu mẫu / tài khoản) rồi khối comparison gộp về hai cột \"nhẹ\"/\"nặng\", đặt biểu mẫu chung với công cụ có đăng nhập - ngược với ý chính là biểu mẫu cần ít hơn hẳn. Flow bước 1 và 2 (\"nhận dữ liệu\" và \"dữ liệu cần lưu lâu dài\") cũng chồng nhau.",
+      "nguon": null,
+      "de_xuat": "Đổi comparison thành conceptTable ba dòng khớp flow, hoặc để comparison so biểu mẫu với công cụ có tài khoản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Một chỗ chứa tệp tĩnh",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn duy nhất, 21 ký tự cạnh ba nhiễu 61-64 - vi phạm luật 6, chọn phương án ngắn nhất là đúng. Đáp án cũng ngắn nhất ở openingOptions và practicePrompt của bài.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án thành câu cùng dải độ dài, ví dụ \"Một chỗ chứa tệp tĩnh, giao nguyên các tệp có sẵn cho mọi người mở\" - hoặc làm ngắn nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Một ảnh lớn hơn để trang trông chuyên nghiệp hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (luật 3/4): \"Một ảnh lớn hơn\", \"Một màu nền nổi bật để người điền dễ nhận ra\" (quiz[1].options[2]), \"Máy chủ riêng chỉ chạy được cho công ty có trên 100 nhân viên\" (quiz[4].options[0]), \"Giao diện trang quản lý có nhiều màu sắc và hình động không\" (quiz[3].options[3]). Câu bốn phương án thực chất còn hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"Gửi biểu mẫu về email là đủ, không cần lưu ở đâu\", \"Chỉ cần thêm đăng nhập vào trang tĩnh\", \"Máy chủ riêng nhanh hơn nên lúc nào cũng đáng tiền\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Máy chủ riêng chứa trang tĩnh được, có địa chỉ và không giới hạn quy mô.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Không giới hạn quy mô\" dễ đọc thành máy chủ riêng chịu tải bất kỳ; ý tác giả là không giới hạn theo quy mô công ty (bác nhiễu \"trên 100 nhân viên\").",
+      "nguon": null,
+      "de_xuat": "Viết \"và công ty quy mô nào cũng thuê được\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; không có gì để chạy. Đã đo lại độ dài phương án mọi câu bằng python3."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chon-noi-chay-ung-dung",
+      "noi_dung": "Bài 290 dạy serverless \"Trả theo số lượt gọi thật\" - chạy theo lượt gọi; bài này khẳng định công cụ có tài khoản \"cần chương trình chạy liên tục\" (quiz[2] keyed, keyTakeaways[2], summary.formula)."
+    }
+  ],
+  "diem_manh": "Bộ ba câu hỏi phân loại (có nhận dữ liệu không, có lưu lâu không, có đăng nhập không) là công cụ người không rành kỹ thuật dùng được ngay, và hai câu hỏi về sao lưu/cách lấy dữ liệu ra là lời khuyên thật.",
+  "giong_van": "Câu ngắn, rõ, ẩn dụ kệ/hộp thư/quầy dễ nhớ (nhưng nằm trong feynman bị gập); thiếu thuật ngữ gốc nên người học không nối được với bảng gói thật."
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "bo-cuc-voi-flexbox",
+  "id": 207,
+  "unit": "L015-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 65.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "nó hoạt động ở mọi kích thước màn hình mà không cần đặt ngưỡng nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: flex-wrap chỉ xuống dòng khi kích thước giả định (flex-basis, chặn dưới bởi min-content) không vừa hàng. Thẻ đặt flex: 1 (basis 0) sẽ bị bóp tới min-content trước khi xuống dòng - đúng triệu chứng câu hỏi mô tả. Muốn wrap có ích phải đặt flex-basis hoặc min-width, tức một phần của phương án nhiễu 'Đặt chiều rộng tối thiểu'. Bài cũng không dạy flex-shrink, cơ chế gây ra việc 'bị bóp lại'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ wrap cần thẻ có cỡ gốc (flex-basis hoặc min-width), thêm một câu về flex-shrink mặc định là 1 làm thẻ co lại; sửa sections[9].text tương tự.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đặt một vùng chứa thành hộp linh hoạt",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ CSS bị dịch thành mô tả tự chế ở thân bài và quiz: 'hộp linh hoạt' (display: flex), 'thuộc tính nổi' (float), 'thuộc tính cho phép phần tử con co giãn theo tỷ lệ' (flex-grow), 'cho phép xuống dòng' (flex-wrap), 'định vị tuyệt đối'. Tên thật flex-grow/flex-wrap/display: flex chỉ xuất hiện ở feynman (bị gập), tiêu đề exercise và sim; người học đọc xong không viết được dòng CSS nào và không tra được tài liệu. Trái chuẩn mục 6 về giữ thuật ngữ Anh.",
+      "nguon": null,
+      "de_xuat": "Giữ tên thuộc tính gốc kèm giải nghĩa: 'display: flex biến vùng chứa thành hộp linh hoạt', 'flex-grow', 'flex-wrap: wrap', 'float'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Bốn thuộc tính đủ dùng hằng ngày",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy CSS mà không có khối code CSS nào: không một quy tắc .nav { display: flex; justify-content: space-between; align-items: center; } để người học thấy. Mã duy nhất là bài tập JavaScript mô phỏng phép tính flex-grow. Heading này cũng là nhãn, không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 một khối liệt kê (comparison) hoặc làm giàu paragraph bằng khối code css có caption nêu kết quả hiển thị; đổi heading thành mệnh đề, ví dụ 'Bốn thuộc tính trên vùng chứa quyết định mọi căn chỉnh'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Chiều chính và chiều phụ trong flexbox là gì?",
+      "loai": "quiz",
+      "vi_sao": "Quiz không có câu đọc mã/dự đoán kết quả dù bài có mã và có thuộc tính cụ thể; câu 1 và 3 là câu định nghĩa. Một câu kiểu 'flex-direction: column; justify-content: center căn theo chiều nào?' sẽ kiểm đúng cái bẫy mà callout cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu đọc đoạn CSS và dự đoán bố cục, mã đặt trong rào ```.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Lưu ý nó chia phần THỪA chứ không chia tổng chiều rộng, nên khi nội dung có kích thước sẵn thì tỷ lệ cuối không đúng bằng tỷ lệ bạn đặt.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp gần nguyên văn sections[6].text và keyTakeaways[2]; whyItMatters, lead, realWorldExample và closing cùng lặp ý 'thay mẹo vặt của thời trước'. Lời giải quiz nên thêm góc nhìn (ví dụ tính một trường hợp số) thay vì chép thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải bằng một phép tính cụ thể (600px, cỡ gốc 100px, hệ số 1-1-2 ra 175/175/250).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Căn giữa cả hai chiều chỉ cần hai thuộc tính căn chỉnh trên vùng chứa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu điều kiện: cần thêm display: flex, và căn dọc chỉ thấy được khi vùng chứa cao hơn nội dung (sim của chính bài phải thêm min-height: 100vh).",
+      "nguon": null,
+      "de_xuat": "Viết 'display: flex cùng justify-content và align-items: center, trên vùng chứa có chiều cao'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].concepts[2].def",
+      "quote": "Đổi được sang căn giữa hoặc căn hai đầu.",
+      "loai": "ky-thuat",
+      "vi_sao": "'Căn hai đầu' mơ hồ: align-items có flex-start/flex-end (căn đầu hoặc căn cuối), còn kiểu dàn ra hai đầu (space-between) thuộc justify-content/align-content. Người học dễ thử align-items: space-between.",
+      "nguon": null,
+      "de_xuat": "Viết 'căn giữa, căn đầu hoặc căn cuối (center, flex-start, flex-end)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in 150/150/300px, khác expectedOutput - starter trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in 175/175/250px, khớp expectedOutput; phép tính 600-300=300 chia 1:1:2 đúng mô hình flex-grow."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập flex-grow buộc người học tách cỡ gốc khỏi phần thừa, đúng cái hiểu lầm phổ biến nhất về co giãn.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng dịch tên thuộc tính CSS thành mô tả tiếng Việt khiến bài khó nối với mã thật."
+}

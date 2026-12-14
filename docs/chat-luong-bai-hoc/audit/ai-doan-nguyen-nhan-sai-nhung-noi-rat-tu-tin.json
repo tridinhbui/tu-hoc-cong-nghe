@@ -1,0 +1,124 @@
+{
+  "slug": "ai-doan-nguyen-nhan-sai-nhung-noi-rat-tu-tin",
+  "id": 2567,
+  "unit": "L138-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.s2.text",
+      "quote": "Đồng nghiệp ngồi bên cạnh cũng gặp lỗi y hệt, dù máy của họ bật tường lửa bình thường và vẫn chạy được công cụ khác.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép thử này không bác bỏ giả thuyết 'tường lửa công ty chặn kết nối': tường lửa công ty áp cho cả hai máy, nên đồng nghiệp cũng lỗi là điều giả thuyết DỰ ĐOÁN, và tường lửa có thể chỉ chặn một địa chỉ nên 'chạy được công cụ khác' cũng không loại gì. Nhánh 'good' lại thưởng việc 'loại giả thuyết tường lửa', còn bad2 gọi đó là 'bằng chứng ngược' - trong khi bài đang dạy chính cách thiết kế phép thử phân biệt được đúng và sai.",
+      "nguon": null,
+      "de_xuat": "Đổi phép thử thành một việc cho kết quả khác nhau theo giả thuyết: chạy công cụ qua mạng ngoài công ty (điểm phát từ điện thoại) - vẫn lỗi thì loại tường lửa; hoặc mở trang trạng thái của dịch vụ bên ngoài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba câu sau trích lại thứ đã có trong đoạn chữ bạn dán.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; sau balanceLessonQuizzes đáp án đúng nằm ở index 3, nên 'ba câu sau' không còn chỉ đúng ba phương án kia.",
+      "nguon": null,
+      "de_xuat": "Viết 'Ba câu kia trích lại...' hoặc gọi theo nội dung (tệp báo_cáo.xlsx, mã 404, dòng 42).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nó không mở được tệp, không biết máy của bạn dùng phiên bản nào",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định tuyệt đối về năng lực AI không kèm điều kiện: trợ lý có tải tệp, Copilot trong bảng tính hay agent chạy mã đều mở được tệp và đọc cấu hình. Kết luận của bài (vẫn phải kiểm) vẫn đúng, nhưng tiền đề sai với người dùng các công cụ đó.",
+      "nguon": null,
+      "de_xuat": "Viết 'Trong một khung chat thường, AI chỉ thấy những chữ bạn dán; kể cả khi công cụ mở được tệp, câu nguyên nhân vẫn là suy luận cần phép thử.'",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "\"Lỗi xảy ra ở dòng 42 của công thức.\"",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không cho xem đoạn lỗi đã dán, nên không có căn cứ biết 'dòng 42' là trích hay đoán; người học phải dựa vào cụm 'Nguyên nhân là' ở đáp án - một manh mối từ ngữ chứ không phải kỹ năng.",
+      "nguon": null,
+      "de_xuat": "Đưa đoạn lỗi vào câu hỏi trong rào ``` rồi hỏi câu nào nằm ngoài đoạn đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Thực hành: biến lời đoán của AI thành phép thử",
+      "loai": "su-pham",
+      "vi_sao": "Heading này đứng ngay trước exercise - khối thực hành thứ hai nên bị gập vào 'Học sâu hơn' - nên trên trang nó dẫn thẳng vào closing, không có nội dung bên dưới. Thân bài chỉ còn một heading thật ('Điều AI thấy và điều AI đoán').",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần flow (vd. 'Mỗi từ chắc chắn là một phép thử chưa làm'), và bỏ hoặc chuyển heading 'Thực hành' cho khớp chỗ khối hiện ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Giả thuyết dễ kiểm nhất, dù nó nghe kém hợp lý nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc 'rẻ nhất trước bất kể khả năng' là đơn giản hoá không báo trước: thứ tự tối ưu cân cả khả năng lẫn chi phí (khả năng chia chi phí); một phép thử 1 phút cho giả thuyết gần như không thể xảy ra ít đáng làm trước một phép thử 2 phút cho nguyên nhân phổ biến.",
+      "nguon": null,
+      "de_xuat": "Nêu trong explanation: khi chi phí gần nhau, ưu tiên cái khả năng cao; khi chênh nhiều, cái rẻ trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì từ \"chắc chắn\" luôn có nghĩa là xác suất trên 50%",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này vô tình trả lời được câu hỏi 'vì sao vẫn có thể sai' (trên 50% thì vẫn có thể sai), nên không phải một hiểu lầm rõ ràng; lời giải chỉ bác bằng 'không có ngưỡng xác suất'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì AI chỉ sai khi câu hỏi viết bằng tiếng Việt'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[0][1]",
+      "quote": "Anh ấy nhìn bản đồ bạn đưa",
+      "loai": "bien-tap",
+      "vi_sao": "intro không hề nhắc bản đồ; người bạn 'chỉ ngay' mà chưa từng tới - ẩn dụ đổi giữa chừng.",
+      "nguon": null,
+      "de_xuat": "Sửa intro: bạn đưa anh ấy tấm bản đồ chỉ có tên đường; tiệm bánh là thứ anh tự thêm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Starter in 'H1 ... duoc ung ho' và con_lai = ['H1 ...'], khác expectedOutput - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng từng dòng expectedOutput; H1 dự đoán 5.0 thực 3.33, H2 1.33 = 1.33, H3 4.0 thực 1.33."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nó không mở được tệp, không biết máy của bạn dùng phiên bản nào — đến 2026-11, các trợ lý AI phổ biến (tải tệp, Copilot trong bảng tính, agent) có mở được tệp/đọc cấu hình của người dùng không; nếu có, cần thêm điều kiện 'trong khung chat thường'."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError và exercise H1-H3 bắt người học tách điều AI thấy khỏi điều AI đoán và kiểm giả thuyết bằng dự đoán cụ thể.",
+  "giong_van": "Câu ngắn, ẩn dụ chỉ đường gần gũi; vài chỗ khẳng định tuyệt đối ('Nó không mở được tệp') và heading quá ít nên mạch dựa vào thứ tự khối hơn là lập luận."
+}

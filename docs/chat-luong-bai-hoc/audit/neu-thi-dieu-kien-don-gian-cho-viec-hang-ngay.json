@@ -1,0 +1,113 @@
+{
+  "slug": "neu-thi-dieu-kien-don-gian-cho-viec-hang-ngay",
+  "id": 2430,
+  "unit": "L125-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Chữ luôn được xem là lớn hơn mọi con số nên đơn nào cũng bị duyệt",
+      "loai": "quiz",
+      "vi_sao": "Trong Excel và Google Sheets, phép so sánh thật sự xếp mọi giá trị chữ lớn hơn mọi số (=\"6.200.000 đ\">5000000 trả TRUE), nên với người dùng bảng tính nhiễu này mô tả đúng hành vi thật; lời giải lại khẳng định \"Không có quy tắc chung kiểu 'chữ luôn lớn hơn'\". Đáp án khoá vẫn đúng hơn vì nó tổng quát, nhưng lời giải nói sai về một công cụ phổ biến.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: ở Excel/Sheets chữ được xếp lớn hơn số nên đơn nào cũng bị duyệt, ở công cụ khác thì báo lỗi hoặc sai kiểu khác - không có quy tắc CHUNG cho mọi công cụ; hoặc đổi nhiễu thành một nhầm lẫn khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].parts[1].options[0].text",
+      "quote": "Đơn thử: 5.000.000 đúng; 5.100.000 gồm ba dòng 2.400.000 + 1.900.000 + 800.000; một đơn để trống số tiền.",
+      "loai": "su-pham",
+      "vi_sao": "aiLab là khối thực hành chính (nằm ở mạch chính) và đứng trước heading \"Ba ca hay rơi vào khe\"; người học phải chọn ví dụ nhắm vào ba ca khe trước khi bài dạy ba ca đó.",
+      "nguon": null,
+      "de_xuat": "Chuyển phần list ba ca lên trước aiLab bằng cách đổi thứ tự heading/list/flow (không thêm khối trước khối thực hành), hoặc thêm một câu ở paragraph sections[3] nêu ba ca.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[2]",
+      "quote": "Ca dữ liệu trống hoặc là chữ: máy có thể coi trống là 0 hoặc báo lỗi, tuỳ công cụ.",
+      "loai": "su-pham",
+      "vi_sao": "Ba ca khe chỉ được nêu thành gạch đầu dòng, không giải thích vì sao chữ so với số lại hỏng hay cách đổi sang số; quiz[3] hỏi đúng ca này. Cơ chế chỉ nêu, chưa giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list nói hệ quả từng ca và cách chặn (đổi về số thuần, nhánh báo khi ô trống).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Nếu giá trị đơn lớn hơn 5.000.000 thì chuyển cho người duyệt, còn lại đi thẳng",
+      "loai": "su-pham",
+      "vi_sao": "Câu mở đầu khoá 'lớn hơn' là đúng ý sếp khi sếp nói 'trên 5 triệu', nhưng scenario và realWorldExample lại dạy rằng chính 'lớn hơn' làm đơn đúng 5 triệu lọt vì người ra quy tắc nghĩ 'từ 5 triệu trở lên'. Lời giải câu mở đầu không nhắc phải hỏi lại ca đúng bằng mốc, nên hai chỗ nghe như mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation câu mở đầu một câu: 'trên' thường hiểu là lớn hơn, nhưng ca đúng bằng 5 triệu vẫn nên hỏi lại sếp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Nhánh nào cũng được vì đó chỉ là một con số rất nhỏ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần vô nghĩa (đơn 5 triệu không phải 'con số rất nhỏ', và không ai nghĩ luồng chọn tuỳ ý); bị loại ngay, câu còn ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Nhánh người duyệt, vì lớn hơn bao gồm cả bằng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Chỉ yêu cầu 'kiểm giúp' mà không cần nói điều kiện gì cả",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, gần trùng với 'Chỉ tên công cụ và hỏi nó điều kiện này có được không'; cả hai bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ đưa điều kiện nhưng không kèm ca biên, hoặc đưa dữ liệu thật của khách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Luồng tự động chỉ làm đúng điều bạn viết, không làm điều bạn định nói.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên câu với lead: \"máy chỉ làm đúng chữ bạn viết, không làm điều bạn định nói\". Công thức 'dữ liệu - so sánh - mốc' còn lặp ở explanation, quiz[0], feynman.oneLiner, summary.formula, keyTakeaways[0] và closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu ở lead hoặc whyItMatters để thêm góc nhìn mới; closing nói hệ quả thay vì nhắc lại ba phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung một bác bảo vệ đứng ở cửa toà nhà",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính của bài nằm trong khối feynman, bị dời vào mục gập 'Học sâu hơn'; mạch chính mở thẳng bằng thuật ngữ ở sections[3].",
+      "nguon": null,
+      "de_xuat": "Đưa một câu ẩn dụ bác bảo vệ vào paragraph sections[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Zapier, Make, n8n hay Power Automate đều có bước rẽ nhánh theo điều kiện. — kiểm tính năng rẽ nhánh của từng công cụ còn đúng và có ở gói miễn phí ở 2026-11 không (Zapier Paths từng chỉ có ở gói trả phí)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ đơn 5 triệu xuyên suốt bài, phép tính tổng 5.100.000 và trung bình 1.700.000 đều đúng, và ca đúng bằng mốc được dùng làm bài học chính.",
+  "giong_van": "Câu ngắn, tự nhiên, xưng 'bạn' như đồng nghiệp; nhưng mạch chính mỏng (hai heading, một list chỉ nêu) và câu mở của whyItMatters lặp lại ở lead."
+}

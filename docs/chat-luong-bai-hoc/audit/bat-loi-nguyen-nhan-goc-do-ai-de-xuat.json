@@ -1,0 +1,113 @@
+{
+  "slug": "bat-loi-nguyen-nhan-goc-do-ai-de-xuat",
+  "id": 2172,
+  "unit": "L099-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "application.message",
+      "quote": "Gạch chân lớp đầu tiên mà bạn thật sự sửa được",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc dừng \"điều sửa được\" thiếu điều kiện \"sửa xong thì không tái diễn\", nên dẫn tới sửa nông: quiz[1] cho \"dây curoa đứt\" - thay dây là sửa được ngay - nhưng lại đòi hỏi tiếp, tức chính bài tự mâu thuẫn. Scenario cũng dừng ở \"hướng dẫn xử lý cảnh báo chưa có\" mà không hỏi vì sao cảm biến áp suất cảnh báo trước mỗi lần dừng, rồi kết \"lỗi này không lặp lại\". Người học áp dụng đúng chữ sẽ dừng ở lớp sửa được đầu tiên - đúng lỗi RCA nông bài muốn chống.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu chí dừng thành \"nguyên nhân mà sửa nó thì sự cố không lặp lại, có bằng chứng cho từng bước\" (sửa ở quiz[4], flow bước 5, diagram, application); trong scenario thêm một lớp hỏi vì sao áp suất tụt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Đúng ba lần hỏi, vì ba là con số thường được dùng trong các buổi phân tích sự cố",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy kỹ thuật \"5 Whys\" mà không nêu tên nó, nên người học không nhận ra khi gặp ở xưởng; phương án nhiễu lại gán quy ước cho số ba trong khi quy ước phổ biến là năm. Bài cũng không nói giới hạn của chuỗi vì sao một nhánh (sự cố nhiều nguyên nhân cần sơ đồ xương cá).",
+      "nguon": null,
+      "de_xuat": "Nêu tên \"5 Whys (5 lần vì sao)\" ở thân bài, nói rõ năm là quy ước chứ không phải luật; đổi nhiễu thành \"Đúng năm lần, vì phương pháp tên là 5 Whys\". Thêm một câu về giới hạn một nhánh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Người thao tác sai thường vì quy trình, đào tạo hoặc thiết kế máy chưa tốt",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"...là chưa đủ vì sao?\"; ba phương án nhiễu đều mở bằng \"Vì\", chỉ đáp án đúng không có - một dấu hiệu hình thức để đoán đáp án mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Thêm \"Vì\" vào đầu đáp án đúng cho đồng dạng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "Bấm vào những đoạn bạn nghĩ là bịa hoặc chưa có bằng chứng, rồi nộp.",
+      "loai": "su-pham",
+      "vi_sao": "Bài spotError chấm theo việc \"bạn đã cung cấp gì cho AI\" nhưng task không liệt kê dữ liệu đầu vào; người học không biết đoạn \"Ca sáng và ca chiều cũng có một lần dừng...\" (không bị đánh lỗi) có căn cứ hay không, trong khi đoạn \"đã bị nhắc nhở\" bị đánh lỗi vì \"bạn không nói gì\".",
+      "nguon": null,
+      "de_xuat": "Ghi rõ trong task dữ liệu đã đưa AI: nhật ký ca (ba lần dừng, giờ, ca) và ghi chú cảnh báo áp suất của tổ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Kết luận đầu tiên của AI là chỗ bắt đầu hỏi, không phải chỗ dừng.",
+      "loai": "bien-tap",
+      "vi_sao": "closing gần như chép summary.keyIdea; quiz[0] gần như chép openingQuestion (cùng tình huống, cùng đáp án \"hỏi vì sao nhiều lớp và đòi bằng chứng\").",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn (vì sao nguyên nhân \"do người\" là điểm dừng hấp dẫn), và đổi quiz[0] sang một tình huống khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao AI hay dừng quá sớm",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading; flow, aiLab, callout, scenario nối nhau không có heading dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow và aiLab, ví dụ \"Mỗi lớp vì sao cần một bằng chứng\" và \"Đọc bản phân tích của AI như một bản nháp\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Nói thao tác viên không bao giờ sai",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tả phương án là \"không bao giờ sai\" trong khi phương án ghi \"thường không sai gì cả\", và không nói vì sao phương án \"kỹ thuật viên mới là người chịu trách nhiệm\" sai.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải cho khớp câu chữ phương án và thêm một vế cho phương án kỹ thuật viên.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bad_blame.text",
+      "quote": "người đêm đó cảm thấy bị đổ lỗi oan",
+      "loai": "bien-tap",
+      "vi_sao": "\"người đêm đó\" thiếu chữ \"ca\"; bad_extra nói \"hai người ca đêm\" trong khi mọi chỗ khác là một thao tác viên ca đêm.",
+      "nguon": null,
+      "de_xuat": "\"người trực ca đêm đó\"; thống nhất số người ca đêm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "AI được huấn luyện để trả lời gọn và tự tin. — khẳng định chung về cách huấn luyện mô hình ngôn ngữ; nên có nguồn hoặc diễn đạt thành \"thường trả lời gọn và tự tin\"."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError và scenario cho người học tự bắt chi tiết AI bịa và thấy hậu quả của việc ghi tên người vào biên bản.",
+  "giong_van": "Tiếng Việt tự nhiên, ví dụ trần dột dễ hình dung; ít heading và một vài chỗ lặp ý giữa các trường."
+}

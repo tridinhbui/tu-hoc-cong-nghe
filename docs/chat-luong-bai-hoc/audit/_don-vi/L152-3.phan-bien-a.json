@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "dong-y-la-gi-trong-doi-thuong-va-dong-y-cho-viec-nao",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: trong lib/lessons-data, đáp án đúng nằm ở options[2], còn options[0] là nhiễu 'Bằng việc đăng ký...'. LessonPageLayout.tsx hiển thị q.options theo đúng thứ tự trong lessons-data (q.options.map, không xáo), nên 'câu đầu' người học thấy là một nhiễu. Khoá chấm vẫn đúng, và lời giải có kèm dấu nội dung (nhắc lịch, tin nhắn, số điện thoại) để người học nhận ra đáp án. Vì vậy lỗi gây rối và tự mâu thuẫn chứ không chấm sai, nên hạ từ High xuống Medium.",
+    "bang_chung": "s65-b.ts:355-360: options[0] là 'Tôi đồng ý nhận tin nhắn nhắc lịch...', correct: 0. lessons-data: options[0]='Bằng việc đăng ký, tôi chấp nhận các điều khoản...', options[2] là đáp án đúng, correct=2. LessonPageLayout.tsx:1178 '{q.options.map((opt, oi) => {', không có shuffle (chỉ BossBattleModal gọi shuffleQuiz)."
+  },
+  {
+    "slug": "mini-viet-cau-thong-bao-ngan-cho-nguoi-cho-du-lieu",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng một cơ chế: tác giả viết đáp án ở vị trí 0, còn sau khi cân bằng thì nó nằm ở options[2]. Dòng đầu hiển thị là 'Để cải thiện trải nghiệm...', và ngay câu sau, lời giải lại gọi chính dòng đó là mơ hồ, nên tự mâu thuẫn mà người học nhìn thấy được. Khoá chấm vẫn đúng, và lời giải có trích ba cụm từ mơ hồ nên người học vẫn suy ra được, vì vậy chọn Medium.",
+    "bang_chung": "s65-b.ts:1049-1054: options[0] là 'Để gửi đường dẫn buổi chia sẻ...', correct: 0. lessons-data: options[0]='Để cải thiện trải nghiệm của khách hàng trong thời gian tới', correct=2. Lời giải viết 'Dòng đầu nêu đúng hai việc cụ thể' rồi gọi 'cải thiện trải nghiệm' là mơ hồ."
+  },
+  {
+    "slug": "mini-viet-cau-thong-bao-ngan-cho-nguoi-cho-du-lieu",
+    "where": "sections[6].text",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo trí nhớ của tôi (chưa đối chiếu được văn bản), Nghị định 13/2023/NĐ-CP Điều 13 yêu cầu thông báo một lần trước khi xử lý, kèm danh mục nội dung (mục đích, loại dữ liệu, cách thức xử lý, tổ chức hoặc cá nhân liên quan, hậu quả có thể xảy ra, thời gian bắt đầu và kết thúc), có một số ngoại lệ. Nếu đúng như vậy thì 'một số trường hợp' là nói nhẹ đi, và khung bốn dòng thiếu ít nhất ba mục. Mặt khác, callout đã nói rõ đây là 'điểm xuất phát' và 'bản cuối để bộ phận pháp chế duyệt', nên giảm được rủi ro người học phát hành thông báo thiếu nội dung. Ngoài ra, Luật Bảo vệ dữ liệu cá nhân 2025 có thể đã thay thế Nghị định này và tôi chưa kiểm được. Không tra được nguồn chính thống nên không xác nhận được. Nếu có thật thì mức Medium hợp lý hơn High.",
+    "bang_chung": "WebSearch bị hết hạn mức; WebFetch tới thuvienphapluat.vn trả về HTTP 403. Không có trích dẫn nguyên văn. Trong bài: sections[6] có câu 'bản cuối để bộ phận pháp chế duyệt'; sections[4] bước 3 có câu 'Nếu có thời hạn luật định thì hỏi pháp chế'."
+  }
+]

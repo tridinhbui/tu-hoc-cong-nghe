@@ -1,0 +1,165 @@
+{
+  "slug": "kiem-tra-xu-phat-va-ho-so-du-lieu",
+  "id": 1448,
+  "unit": "L061-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Bản đồ dữ liệu, hồ sơ đánh giá tác động, danh sách bên nhận và quy trình sự cố",
+      "loai": "quiz",
+      "vi_sao": "Bốn hồ sơ được hỏi ở quiz[2] không xuất hiện ở bất kỳ khối nào trong sections; thân bài chỉ dạy ba loại nhật ký (truy cập, thực thi chính sách, đồng ý). Danh sách bốn hồ sơ chỉ có ở keyTakeaways và application. Người học đọc thân bài sẽ có xu hướng chọn theo ba nhật ký chứ không theo bốn hồ sơ.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 một khối (ví dụ conceptTable) thành khối nêu bốn hồ sơ và mỗi hồ sơ đến từ bài nào, hoặc nêu chúng trong paragraph sections[2].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[2].detail",
+      "quote": "Câu trả lời quyết định bạn phải thông báo cho những ai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Việc ai phải được thông báo khi lộ dữ liệu phụ thuộc vào việc dữ liệu của họ bị ảnh hưởng, không phụ thuộc họ đã đồng ý điều gì. Nhật ký đồng ý trả lời câu hỏi việc xử lý có hợp pháp không, không thu hẹp danh sách người bị ảnh hưởng. Viết như trong bước này có thể dẫn tới bỏ sót người phải thông báo.",
+      "nguon": null,
+      "de_xuat": "Viết lại: nhật ký đồng ý cho biết việc xử lý dữ liệu bị lộ có cơ sở hợp pháp không; danh sách cần thông báo lấy từ nhật ký truy cập và bản đồ dữ liệu.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Thời hạn thông báo sự cố tính từ khi phát hiện",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định pháp lý trung tâm của bài (lặp ở quiz[0].explanation) nhưng không nêu văn bản, thời hạn (72 giờ) hay cơ quan nhận thông báo. Nghị định 13/2023 Điều 23 theo trí nhớ của người audit viết '72 giờ sau khi xảy ra hành vi vi phạm', không phải từ khi phát hiện; ở 2026-11 khung hiện hành là Luật 91/2025/QH15 và văn bản hướng dẫn, mốc tính cần tra lại. Chưa chứng minh sai nên không gắn Critical.",
+      "nguon": null,
+      "de_xuat": "Tra văn bản hiện hành, nêu đúng mốc tính, thời hạn và cơ quan nhận, kèm tên văn bản.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Kiểm tra, xử phạt và hồ sơ phải có",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề và closing của bài trước ('Bài sau: kiểm tra, xử phạt') hứa phần xử phạt, nhưng bài không có một câu nào về mức phạt, hành vi bị phạt, hay quy trình một buổi kiểm tra diễn ra thế nào.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[2] hoặc callout sections[4] phần xử phạt theo văn bản hiện hành (có nguồn), hoặc đổi tiêu đề cho khớp nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "tức là phần Chặng 12 đã nói",
+      "loai": "ky-thuat",
+      "vi_sao": "Chặng 12 của lộ trình professional là 'Tâm lý người dùng và thiết kế hành vi nâng cao' (lib/track-stages.ts); giám sát/cảnh báo nằm ở phần SRE của Chặng 11. Không bài nào khác trong kho dạy 'cảnh báo thiếu tín hiệu' (grep chỉ ra bài này và một bài tài chính cá nhân). Quiz[3].explanation lặp lại tham chiếu sai: 'cảnh báo thiếu-tín-hiệu ở Chặng 12'.",
+      "nguon": null,
+      "de_xuat": "Sửa tham chiếu cả hai chỗ thành chặng/bài đúng có nói về giám sát, hoặc bỏ tham chiếu và giải thích cảnh báo khi một ngày không có dòng nhật ký ngay tại đây.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "Đổi điều kiện từ nhỏ hơn 0 sang so sánh bằng 0.",
+      "loai": "su-pham",
+      "vi_sao": "Starter đã làm xong nửa bài (danh sách 'Thiếu' đúng ngay), dòng lỗi có '# TODO: điều kiện sai', và gợi ý 2 đọc to đúng chỗ sửa. Bài tập thu về đổi một ký tự, không đòi suy nghĩ về nhật ký. Khối exercise cũng không có explanation nói vì sao starter sai. Bài có mã nhưng không câu quiz nào đọc mã.",
+      "nguon": null,
+      "de_xuat": "Bỏ chú thích TODO, để starter sai ở cả hai phần (ví dụ range(1, 10) bỏ sót ngày 10), viết gợi ý về hiện tượng chứ không về toán tử; thêm explanation cho exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[4].detail",
+      "quote": "chính sách không có dấu vết thực thi với họ chẳng khác chính sách chưa từng chạy",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở paragraph sections[2] ('không phân biệt được với một chính sách chưa từng chạy'), flow bước 5, scenario node vb, whyItMatters, explanation câu mở đầu, diagram, summary và realWorldExample. Ý chính được nhắc nguyên văn thay vì mỗi chỗ thêm một góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở paragraph; ở flow bước 5 nói cách ghép ba nhật ký thành dòng thời gian; ở scenario bỏ câu lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Lưu hồ sơ ngay trong cùng kho mã để mọi người đều nhìn thấy khi làm việc",
+      "loai": "quiz",
+      "vi_sao": "Bài tai-lieu-va-ban-giao-hieu-biet dạy tài liệu nằm cạnh mã chính là để nó được rà soát cùng thay đổi, tức gần như cùng cơ chế với đáp án đúng. Người học bài đó có thể bảo vệ phương án này; explanation không nói vì sao nó kém hơn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào explanation: lưu trong kho chỉ làm hồ sơ dễ thấy, còn bước bắt buộc trong quy trình mới buộc nó được cập nhật; hoặc thay bằng nhiễu khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.nk.text",
+      "quote": "ngày 4 và ngày 5 không có dòng nào, ngày 6 có chạy nhưng xoá 0 bản ghi",
+      "loai": "bien-tap",
+      "vi_sao": "Ngay trước đó bài tập dùng nhật ký có ngày thiếu 4, 7, 8 và ngày xoá 0 là 3, 6; scenario đọc như cùng một nhật ký nhưng ra số khác.",
+      "nguon": null,
+      "de_xuat": "Dùng cùng dữ liệu với exercise hoặc nói rõ đây là nhật ký khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Phương án ba tự mâu thuẫn",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng (index 2), nhưng dễ vỡ khi sửa thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Giữ bản sao của dữ liệu đã xoá tự mâu thuẫn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Bốn tài liệu này chính là kết quả của bảy bài trước cộng lại",
+      "loai": "bien-tap",
+      "vi_sao": "Bài 1–2 của chặng là quy ước mã và chuyển chuẩn linter, không sinh ra hồ sơ dữ liệu nào; nói 'bảy bài trước' là không chính xác (lead và whyItMatters cũng nói vậy).",
+      "nguon": null,
+      "de_xuat": "Viết 'năm bài về dữ liệu trước đó'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -I: in 'Thiếu: 4, 7, 8' và 'Chạy nhưng xoá 0: ' (rỗng) — starter trượt như mong đợi."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -I: đầu ra trùng từng ký tự expectedOutput 'Thiếu: 4, 7, 8\\nChạy nhưng xoá 0: 3, 6'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Thời hạn thông báo sự cố tính từ khi phát hiện — mốc tính (phát hiện hay xảy ra vi phạm), thời hạn 72 giờ và cơ quan nhận theo Luật 91/2025/QH15 và nghị định hướng dẫn hiện hành ở 2026-11; Nghị định 13/2023 Điều 23 viết 'sau khi xảy ra hành vi vi phạm'?",
+    "Câu trả lời quyết định bạn phải thông báo cho những ai. — luật có ràng buộc việc thông báo cho chủ thể dữ liệu vào trạng thái đồng ý không, hay theo việc dữ liệu bị ảnh hưởng.",
+    "Kiểm tra, xử phạt và hồ sơ phải có — mức xử phạt vi phạm bảo vệ dữ liệu cá nhân hiện hành (Luật 91/2025: tới 5% doanh thu với chuyển dữ liệu ra nước ngoài?) để bổ sung nội dung tiêu đề hứa.",
+    "danh sách bên nhận ở nước ngoài — văn bản luật yêu cầu hồ sơ đánh giá tác động chuyển dữ liệu ra nước ngoài, không phải danh sách; bộ bốn hồ sơ trong application có khớp danh mục hồ sơ bắt buộc không."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tai-lieu-va-ban-giao-hieu-biet",
+      "noi_dung": "Bài kia dạy tài liệu nên nằm trong kho mã vì như vậy nó được rà soát cùng thay đổi; quiz[4] bài này đặt 'lưu hồ sơ trong cùng kho mã' làm phương án sai mà không giải thích khác biệt."
+    }
+  ],
+  "diem_manh": "Flow 'một đêm có sự cố' nối từng loại nhật ký với đúng câu hỏi nó trả lời, và scenario phạt việc bổ sung nhật ký sau là làm giả — một bài học thực tế đáng giá.",
+  "giong_van": "Văn ngắn gọn, tự nhiên, có câu chốt hay ở closing; nhưng ý 'làm đúng mà không chứng minh được thì như chưa làm' lặp gần nguyên văn ở tám trường, và bài chỉ có một heading."
+}

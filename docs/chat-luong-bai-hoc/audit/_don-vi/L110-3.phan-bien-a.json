@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "kiem-so-lieu-trong-cau-tra-loi-voi-bang-goc",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lỗi có thật: 1 tỷ = 1.000 triệu nên 3,2 tỷ / 3,2 triệu = 1.000 lần, không phải ba nghìn. Câu nằm trong explanation của bài dạy kiểm đơn vị và mâu thuẫn với practicePrompt.explanation cùng bài ('120 nghìn và 120 triệu cách nhau 1.000 lần'). Tuy vậy khoá đáp án (correct: 3) vẫn đúng và lời sai chỉ là con số minh hoạ trong explanation, không chấm sai người học, nên hạ từ Critical xuống High.",
+    "bang_chung": "python3: 3.2e9/3.2e6 = 1000.0. File lib/lessons-data/kiem-so-lieu-trong-cau-tra-loi-voi-bang-goc.json, quiz[0].explanation: 'Bỏ đơn vị thì 3,2 tỷ và 3,2 triệu khác nhau ba nghìn lần'; practicePrompt.explanation: '120 nghìn và 120 triệu cách nhau 1.000 lần'."
+  },
+  {
+    "slug": "tai-lieu-scan-anh-chup-va-pdf-xau-doc-duoc-den-dau",
+    "where": "keyTakeaways[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài dùng 'chữ chọn được' làm tiêu chí tin cậy (keyTakeaways[2], sections[6].left 'File PDF có chữ chọn được' đối lập với 'Ảnh chụp hoặc bản scan', quiz[1]) và diagram[0] bảo người học tải bản scan lên rồi 'kiểm xem chữ có chọn được không'. Không chỗ nào trong bài nói rằng một bản scan cũng có thể có chữ chọn được, khi máy scan hoặc phần mềm scan chạy OCR và tạo PDF tìm kiếm được. Lớp chữ đó chính là kết quả OCR nên mang đúng các lỗi 3/8 và phẩy/chấm mà sections[3] mô tả. Chỉ sections[4] (flow) có nói 'file PDF gốc', ngầm chỉ PDF sinh từ phần mềm, nhưng tiêu chí người học mang theo là 'chọn được chữ'. Lỗi là thiếu sót có thật và có thể làm người học tin nhầm một bản scan có lớp chữ. Hạ xuống Medium vì: nhận định đúng với PDF sinh từ phần mềm, khoá quiz[1] vẫn đúng ('thường ít lỗi'), và thông điệp chính của bài (nhìn lại ảnh gốc ở mọi con số) vẫn bảo vệ người học.",
+    "bang_chung": "sections[6].left.label = 'File PDF có chữ chọn được'; diagram[0].label = 'Tải bản scan hoặc ảnh lên, kiểm xem chữ có chọn được không'; trong bài không có câu nào nói bản scan đã OCR cũng có chữ chọn được. Kiến thức nền: PDF tìm kiếm được tạo từ bản scan có lớp chữ do OCR sinh ra, không kèm URL."
+  }
+]

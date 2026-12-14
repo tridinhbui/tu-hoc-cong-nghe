@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "hai-tai-lieu-noi-nguoc-nhau-ai-dung",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi đã cố bác bỏ nhưng không được. Cả bài chỉ dặn kiểm những điểm công cụ đã liệt kê: phương án đúng của openingOptions là 'xác nhận từng điểm khác', quiz câu 4 là 'kiểm nốt ba điểm còn lại', application là 'kiểm ít nhất ba điểm'. Dòng 'Rủi ro' của bảng feynman chỉ nêu 'hiểu nhầm diễn đạt lại thành thay đổi, hoặc thêm chi tiết'; aiLab cũng chỉ bắt lỗi thêm hoặc sai. Không chỗ nào nói công cụ có thể bỏ sót một điểm khác. Ẩn dụ chiếc đèn ('thấy ngay chỗ hai bản khác nhau') còn ngầm gợi rằng danh sách là đầy đủ. Bài cũng không nhắc tính năng so sánh tài liệu tất định của trình soạn thảo, và bước kiểm chỉ dùng 'tìm chữ', vốn chỉ kiểm được điểm đã có trong danh sách. Bài sau (bài 13) nói về bỏ sót, nhưng là bỏ sót do vượt giới hạn dung lượng, không phải bỏ sót khi so hai bản ngắn. Tôi hạ mức từ High xuống Medium vì không có đáp án nào bị đánh dấu sai và không có câu nào sai hẳn. Lỗi là thiếu một rủi ro chính, cộng với câu 'rất tốt' nói quá.",
+    "bang_chung": "Tìm trong toàn bộ JSON của bài: 'bỏ sót' xuất hiện đúng 1 lần, ở closing ('Bài sau: ... có thể từ chối hoặc bỏ sót'), nói về bài 13. 'đầy đủ', 'so sánh tài liệu', 'Compare' xuất hiện 0 lần. rows[2] của feynman: ['Rủi ro','Nhìn nhầm một nét mờ thành chỗ khác','Hiểu nhầm diễn đạt lại thành thay đổi, hoặc thêm chi tiết']. quiz[3].correct = 'Kiểm nốt ba điểm còn lại trước khi thông báo cho mọi người'."
+  },
+  {
+    "slug": "gioi-han-kich-thuoc-va-so-luong-tai-lieu-khi-dua-vao",
+    "where": "sections[5].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Nếu công cụ trả lời đúng, nó đã đọc tới đó' chỉ đúng với mô hình đọc tuần tự rồi cắt, là mô hình của chart min(x, limit) và của scenario s2 ('Nó chỉ đọc phần đầu của thư mục'). Nhưng bài 1 của chính chặng 44 (hoi-mot-tai-lieu-thay-vi-doc-het-30-trang) dạy rằng công cụ chia tài liệu thành đoạn nhỏ và khi hỏi thì 'lấy vài đoạn có vẻ khớp nhất'. Theo cơ chế đó, câu hỏi về một chi tiết là đúng loại câu mà truy hồi trả lời tốt. Trả lời đúng chỉ chứng tỏ đoạn đó tìm được, không chứng tỏ câu hỏi tổng hợp đã xét đủ mọi file. Bài vì vậy mâu thuẫn với bài 1 (quy tắc 5). Ngay cả với công cụ nhồi cả tài liệu vào ngữ cảnh, trả lời đúng một chi tiết cũng không bảo đảm câu tổng hợp đã dùng mọi phần. Quiz câu 2 thì vẫn ổn, vì nó chỉ hứa kiểm 'có dùng một file nào đó không'. Tôi hạ xuống Medium vì bước 4 ngay sau vẫn bảo hỏi từng nhóm nhỏ, nên quy trình đầy đủ giảm được thiệt hại. Riêng câu suy luận ở bước 3 vẫn dạy một niềm tin sai.",
+    "bang_chung": "Đã chạy rag_sim2.py trong scratchpad/verify-run/L111-1-a: 40 file (12 báo cáo tháng, 27 phụ lục, 1 file chứa chi tiết cần tìm), truy hồi lấy 4 đoạn. Kết quả: 'needle dung 1000/1000; tong hop dung 325/1000 (top-k=4, 12 thang)'. Câu hỏi chi tiết luôn qua, câu 'tháng nào thấp nhất' chỉ đúng khoảng 1/3, xấp xỉ 4/12. Bài 1 viết: 'Nó lấy vài đoạn có vẻ khớp nhất với câu hỏi, chưa chắc đúng.'"
+  }
+]

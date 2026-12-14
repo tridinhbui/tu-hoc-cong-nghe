@@ -1,0 +1,121 @@
+{
+  "slug": "mot-luot-mot-viec-chia-du-an-thanh-buoc-kiem-duoc",
+  "id": 2741,
+  "unit": "L156-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "Lỗi chỉ có thể đến từ bước vừa thêm",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối, lặp ở explanation (\"mỗi lỗi mới chỉ có thể đến từ bước vừa thêm\") và keyTakeaways[3] (\"luôn có địa chỉ\"). Bước mới có thể làm lộ lỗi tiềm ẩn của bước cũ (vd. ngày lưu dạng chuỗi chỉ hỏng khi thêm tổng theo tuần), và AI thường sửa cả mã cũ khi thêm bước. Đúng là bước vừa thêm là nơi nghi đầu tiên, không phải nơi duy nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"lỗi mới gần như luôn bắt đầu từ thay đổi vừa làm - nên đó là chỗ nhìn trước tiên\" và thêm một câu về lỗi cũ chỉ lộ khi có bước mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Xoá lịch sử khiến AI mất bối cảnh của dự án.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng khi mã nằm trong hội thoại. Với công cụ AI làm việc trên tệp dự án, bối cảnh là chính các tệp, và mở phiên mới giữa hai bước là cách làm được khuyên dùng để tránh ngữ cảnh dài làm nhiễu. Phương án vẫn sai cho câu hỏi (việc trước tiên là xác nhận bước chạy đúng), nhưng lý do đưa ra dạy một quy tắc sai.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Xoá lịch sử không thay được việc kiểm tra - bước vừa làm vẫn chưa ai xác nhận.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].hints[1]",
+      "quote": "Dùng một biến tong bắt đầu từ 0, rồi với mỗi dòng cộng thêm MENU[dong.mon] * dong.soLuong.",
+      "loai": "quiz",
+      "vi_sao": "Gợi ý thứ hai chép nguyên dòng lời giải, nên bài tập (vốn đã là một vòng lặp cộng đơn giản) thành chép được; kỹ năng bài dạy là chia bước và kiểm từng bước, còn bài tập kiểm cú pháp vòng lặp.",
+      "nguon": null,
+      "de_xuat": "Gợi ý ở mức ý (\"mỗi dòng cần giá món và số lượng\"); thêm một giỏ thử có món không có trong MENU để người học phải quyết định cách xử lý - đúng tinh thần kiểm từng bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một vòng làm việc",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài và là nhãn, không phải mệnh đề; phép so sánh xây nhà (feynman, sections[1]) - phần giải thích vì sao lỗi chồng lỗi - nằm trong mục gập. Cơ chế \"lỗi chồng nhau nên không khoanh vùng được\" chỉ được nêu, không đi từng bước.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề (\"Bốn chức năng một lượt thì bốn nguồn lỗi trộn vào nhau\") với một paragraph giải thích vì sao không khoanh vùng được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Mỗi lượt một việc nhỏ, chạy thử rồi mới đi tiếp.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng keyTakeaways[1] \"Mỗi lượt một việc nhỏ, chạy thử rồi mới sang việc kế.\" và summary.formula; realWorldExample cũng lặp lại câu mở đầu (app chi tiêu nhiều chức năng một lượt).",
+      "nguon": null,
+      "de_xuat": "Closing thêm góc nhìn mới, ví dụ vì sao bước nhỏ còn giúp bạn hiểu mã mình đang có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Đổi tên các tệp trong dự án rồi chạy lại xem có hết lỗi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; cùng loại với \"Bước nhỏ khiến AI tính ít tiền hơn nên bản làm ra tốt hơn hẳn\" và \"Đúng bằng một dòng mã để AI không thể làm sai\". Quiz không có câu đọc mã dù bài có exercise.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật (vd. \"Dán lỗi và xin AI sửa luôn cả bước kế cho tiện\"); thêm một câu dự đoán đầu ra của starter tongTien.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Chia nhỏ là cách duy nhất để vẫn hiểu được thứ đang được xây",
+      "loai": "bien-tap",
+      "vi_sao": "\"cách duy nhất\" là nói quá.",
+      "nguon": null,
+      "de_xuat": "\"Chia nhỏ là cách đơn giản nhất để...\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: giỏ trống đạt, hai giỏ còn lại sai (nhận 0) - trượt đúng như gợi ý nói."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput; 2×25000 + 20000 = 70000 khớp."
+    },
+    {
+      "where": "en:sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt ở hai giỏ."
+    },
+    {
+      "where": "en:sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput tiếng Anh."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab dạy đúng ba thành phần của một bước tốt (phạm vi, điểm dừng, cách kiểm) và câu trả lời mô phỏng cho thấy thiếu điểm dừng thì AI tự làm thêm.",
+  "giong_van": "Rõ, ngắn, có hình ảnh xây nhà dễ nhớ; nhưng thân bài hiển thị mỏng, một heading nhãn và các trường tóm tắt lặp cùng một câu."
+}

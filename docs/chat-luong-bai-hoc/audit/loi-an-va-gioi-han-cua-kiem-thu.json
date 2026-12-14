@@ -1,0 +1,122 @@
+{
+  "slug": "loi-an-va-gioi-han-cua-kiem-thu",
+  "id": 1535,
+  "unit": "L069-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Lựa chọn “Vì nó do đúng…” gần đúng và nó nói về con người",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận phương án \"Vì nó do đúng một đội khác thực hiện nên rốt cuộc tránh được thiên kiến của đội phát triển\" là gần đúng; câu hỏi \"Vì sao đối chiếu độc lập bắt được lỗi...\" không giới hạn, và một đội khác tính lại chính là một cách để không chung giả định - người chọn nó có thể bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu đó bằng một sai lầm thật (vd. \"vì nó chạy trên nhiều dữ liệu hơn\") hoặc hỏi \"điểm mấu chốt về logic là gì\" để giới hạn câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "nó là nhóm duy nhất giải thích được vì sao mọi phép kiểm đều xanh mà kết quả vẫn không đúng với cái người dùng cần",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai về logic: phương án \"Dữ liệu thật có hình dạng khác dữ liệu dùng trong lúc kiểm thử\" và \"Có một đường mã khác ... mà kiểm thử chưa bao phủ\" cũng giải thích trọn vẹn việc mọi phép kiểm xanh mà người dùng thấy sai, và trong thực tế thường là nghi phạm đầu tiên. Lời giải còn xếp \"người dùng hiểu sai\" vào \"nhóm mã sai\", không đúng. Hai nhiễu cũng đúng với câu \"nghi ngờ gì trước\".",
+      "nguon": null,
+      "de_xuat": "Đổi bối cảnh câu hỏi để loại hai khả năng kia (vd. \"đã tái hiện bằng đúng dữ liệu của người dùng và mã chạy đúng đường đã kiểm\"), rồi mới kết luận là đặc tả.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Không có lượng kiểm thử nào bắt được điều này.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mạnh không báo trước: kiểm thử chấp nhận với người dùng, kiểm thử thăm dò và chính kiểm bất biến/kiểm theo tính chất mà bài dạy ở sections[6] đều là kiểm thử và đều bắt được lỗi đặc tả. Điều đúng là: phép kiểm viết TỪ đặc tả đó (verification) không bắt được; validation thì có thể.",
+      "nguon": null,
+      "de_xuat": "Viết rõ \"không phép kiểm nào viết từ chính đặc tả đó bắt được\"; phân biệt verification và validation, và gọi kiểm bất biến là một loại kiểm thử không lấy kỳ vọng từ đặc tả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "Một hệ thống hoá đơn báo tổng 750000, và phép kiểm tự động viết từ cùng đặc tả với mã nên xanh.",
+      "loai": "su-pham",
+      "vi_sao": "Lỗi trong bài tập là mã không áp giảm giá ở dòng 3 - một lỗi mã so với đặc tả, không phải lỗi đặc tả; một phép kiểm viết từ đặc tả (có giảm giá) sẽ đỏ, nên tiền đề \"xanh\" không đứng. Phép \"đối chiếu độc lập\" lại dùng đúng công thức của đặc tả, tức không độc lập khỏi giả định mà bài nói cần phá. Thêm nữa task và gợi ý 1 cho nguyên công thức, chỉ cần chép.",
+      "nguon": null,
+      "de_xuat": "Cho đường thứ hai thật sự độc lập (vd. đối chiếu tổng với số tiền đã thu trong sổ thanh toán) để lộ một lỗi mà phép kiểm theo đặc tả không thấy; bỏ công thức khỏi gợi ý đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "KHÔNG AI SỞ HỮU: nằm ở ranh giới giữa hai đội, hoặc trong phần không ai nhận.",
+      "loai": "su-pham",
+      "vi_sao": "Lập luận \"một lỗi có người sở hữu rõ ràng thì sớm muộn cũng được xử lý, kể cả khi nó khó thấy và ít gặp\" (sections[5], quiz[1], keyTakeaways, feynman) không đứng: người sở hữu không sửa được lỗi không ai thấy. Quiz[1] cũng chỉ hỏi lại danh sách ba điều kiện của bài - câu nhớ, không áp dụng.",
+      "nguon": null,
+      "de_xuat": "Nói rõ cơ chế: người sở hữu là người có lý do đi tìm (đặt cảnh báo, đối chiếu định kỳ) - đó là cách sở hữu biến lỗi khó thấy thành thấy được; đổi quiz[1] thành câu chẩn đoán một tình huống.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Công cụ thứ ba là mắt của người dùng thật, và đó là lý do phát hành dần vừa là kỹ thuật triển khai vừa là công cụ chất lượng.",
+      "loai": "su-pham",
+      "vi_sao": "Công cụ thứ ba của lớp phòng vệ thứ hai (có trong diagram và summary.formula) chỉ xuất hiện ở closing; thân bài không dạy phát hành dần đóng vai trò chất lượng thế nào.",
+      "nguon": null,
+      "de_xuat": "Chuyển ý này vào thân bài thành một paragraph sau đối chiếu độc lập, nêu cơ chế (một phần nhỏ người dùng thật phát hiện lỗi đặc tả trước khi lan rộng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.spec.text",
+      "quote": "thấy thuế chưa được trừ",
+      "loai": "ky-thuat",
+      "vi_sao": "Khách báo số hoàn trên báo cáo NHỎ hơn số họ tự tính; nếu đặc tả quên trừ thuế thì số hệ thống ra thường LỚN hơn, ngược chiều triệu chứng.",
+      "nguon": null,
+      "de_xuat": "Đổi nguyên nhân cho khớp chiều lệch (vd. \"phí xử lý bị trừ hai lần\") hoặc đổi triệu chứng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Thêm mười phép kiểm nữa từ cùng đặc tả thì cả mười đều xanh",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu lặp nguyên văn ở callout, quiz[0].explanation và nút morespec; câu \"Điều kiện thứ ba hay bị bỏ qua nhất...\" lặp ở paragraph, quiz[1], keyTakeaways và feynman.oneLiner.",
+      "nguon": null,
+      "de_xuat": "Giữ mỗi ý một chỗ; lời giải quiz thêm góc nhìn mới thay vì chép thân bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: Tính độc lập 790000, Chênh lệch -40000, Dòng lệch 1 - trượt đúng thiết kế"
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 690000/750000/60000/Dòng lệch 3, khớp expectedOutput; tính tay 360000+150000+180000=690000"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý vòng lặp kín (phép kiểm viết từ đặc tả sai thì xanh) và việc kiểm bất biến phá vòng đó được nêu sắc, kịch bản báo cáo hoàn tiền có nhánh phân biệt lỗi mã với lỗi đặc tả.",
+  "giong_van": "Ngắn và rõ, phép so sánh học sinh tự chấm bằng đáp án chép sai đắt; nhưng nhiều khẳng định tuyệt đối (\"không có lượng kiểm thử nào\", \"nhóm duy nhất\") và vài câu nhiễu ngữ pháp gượng (\"Vì nó chạy sau mỗi khi cả hệ thống...\")."
+}

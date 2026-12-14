@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "nguoi-quan-ly-phai-hoi-gi-khi-cap-duoi-nop-ket-qua-do-ai",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: nguồn s64-c.ts đặt đáp án đúng ở options[0] nên 'Ba câu đầu' là cách gọi theo vị trí; trong lessons-data đã xáo, correct=2 và options[0] là bộ câu chất vấn 'Em có chắc không...'. Người học đọc 'Ba câu đầu' dễ hiểu là phương án A. Tuy vậy phần còn lại của lời giải mô tả đúng nội dung đáp án (dữ liệu, đã kiểm, ý kiến riêng) và câu sau nói 'mang giọng chất vấn' về các bộ khác, nên người đọc kỹ vẫn nhận ra; không phải key sai. Hạ xuống Medium.",
+    "bang_chung": "lib/ai-work-lessons/s64-c.ts dòng ~1019-1027: options[0]='Dữ liệu nào đã đưa vào...', correct: 0. lib/lessons-data/<slug>.json quiz[0]: options[0]='Em có chắc không, em có dám ký tên bảo đảm không...', options[2]='Dữ liệu nào đã đưa vào...', correct: 2; explanation vẫn mở bằng 'Ba câu đầu trả lời đúng...'."
+  },
+  {
+    "slug": "nguoi-quan-ly-phai-hoi-gi-khi-cap-duoi-nop-ket-qua-do-ai",
+    "where": "quiz[1].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi câu 'hữu ích nhất', là câu xếp hạng. Đáp án 'Em kiểm con số nào, đối chiếu nguồn nào?' khớp cả hai nửa của câu 2 trong thân bài ('Phần nào ... với nguồn gốc') và khớp bước 'Kiểm ba con số: ... hỏi nguồn' trong flow. Phương án B chỉ trùng nửa 'bằng cách nào', không đòi chỉ ra phần cụ thể hay nguồn, và nửa sau 'chỗ nào khó nhất' lệch khỏi việc lấy bằng chứng. B có thể trả lời bằng 'em đối chiếu cẩn thận' mà không chỉ ra gì, nên lời giải gọi là chung chung là hợp lý. Một phương án nhiễu gần đúng nhưng kém hơn là đúng tinh thần quy tắc 3, không phải chấm sai.",
+    "bang_chung": "sections[4].items[1]: 'Phần nào em đã kiểm lại với nguồn gốc, bằng cách nào?'; sections[5].steps[2].detail: 'Chọn ba con số quan trọng nhất và hỏi nguồn.'; quiz[1].correct=3 -> 'Em kiểm con số nào, đối chiếu nguồn nào?'."
+  },
+  {
+    "slug": "nhat-ky-dung-ai-ghi-ngan-de-truy-lai-khong-de-canh-sat",
+    "where": "sections[4].steps[4].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn nội tại có thật: mẫu được dạy chỉ có ba cột Việc gì / Công cụ nào / Ai duyệt (feynman rows, list Bước 1, aiLab response tốt), không có cột ngày, nhưng bước cuối bảo 'tìm theo việc hoặc ngày'. Callout lại cấm ghi tên khách, số tiền, số hợp đồng, nên các dòng như 'soạn thư nhắc thanh toán nhóm khách quá hạn' lặp lại mà không có gì phân biệt; câu mở bài hỏi về 'báo giá tháng trước' cần đúng thông tin thời điểm. aiLab còn xếp 'ngày, giờ' vào mẫu 11 cột bị chê. Bài 2509 dùng cột 'thời điểm'. Bài không nói rằng bảng chung tự đóng dấu thời gian. Hạ xuống Medium vì sửa rất nhẹ (thêm ngày vào dòng) và tình huống trong bài vẫn chạy được ở quy mô nhỏ.",
+    "bang_chung": "sections[4].steps[4].detail: 'tìm theo việc hoặc ngày'; sections[9] list: 'Tạo bảng ba cột: Việc gì, Công cụ nào, Ai duyệt.'; aiLab responses[1]: 'Mẫu đề xuất gồm 11 cột: ngày, giờ, ...(Mẫu quá dài...)'; callout: 'đừng dán tên khách, số tiền hay số hợp đồng'; du-an-nho-mau-nhat-ky-va-phieu-duyet.json: 'Bảng nhật ký bốn cột: người duyệt, thời điểm, mã bản, quyết định.'"
+  }
+]

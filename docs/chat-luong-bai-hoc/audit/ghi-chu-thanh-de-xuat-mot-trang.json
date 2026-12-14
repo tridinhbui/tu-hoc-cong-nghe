@@ -1,0 +1,97 @@
+{
+  "slug": "ghi-chu-thanh-de-xuat-mot-trang",
+  "id": 1817,
+  "unit": "L076-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "AI không tra thị trường khi chưa bật tìm kiếm",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiều trợ lý AI phổ biến hiện tự quyết định tìm web mà người dùng không cần bật gì; khẳng định 'chưa bật tìm kiếm thì không tra' có thể khiến người học tin rằng số lạ chắc chắn là bịa, hoặc ngược lại không biết rằng số có thể đến từ một trang web chưa kiểm. Kết luận của câu (số không có trong ghi chú thì phải xoá hoặc thay bằng số thật) vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Dù AI có tra web hay không, số không có trong ghi chú của bạn thì chưa có nguồn bạn đã kiểm - xoá hoặc thay bằng số có nguồn'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì dàn ý ngắn nên ít khi chứa số liệu bị AI bịa ra như bản đầy đủ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này đúng một phần (dàn ý ngắn thật sự có ít chỗ cho số bịa hơn), nên người hiểu bài có thể bảo vệ nó như một lợi ích phụ; nó chỉ sai ở chỗ không phải lý do chính. Lời giải bác bằng 'vẫn có thể chứa số bịa', không chỉ ra vì sao nó không phải lý do.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một nhầm lẫn rõ hơn, ví dụ 'Vì AI viết từng phần theo dàn ý thì không còn bịa số được nữa' - đúng điều aiLab sections[5].responses[1] bác bỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chia làm hai bước để bạn giữ quyết định quan trọng nhất: cái gì đứng đầu trang.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn duy nhất nói cơ chế: vì sao AI lệch ý (phải tự quyết thứ tự, ý quan trọng, chỗ thiếu) được nêu tốt, nhưng 'bản đề xuất một trang' trông thế nào, vì sao người ra quyết định đọc 'xin gì, tốn bao nhiêu' trước, và giới hạn của dàn ý (dàn ý cũng chứa số bịa - chính aiLab cho thấy) không được giải thích trong thân bài. Người học không thấy một trang đề xuất hoàn chỉnh nào.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph thành 2-3 đoạn có cụm in đậm, kèm một trang đề xuất mẫu ngắn (đề xuất - chi phí - lý do - rủi ro - bước tiếp) dựng từ ví dụ 5 ghế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết một câu: xin gì, ai đọc, họ có bao lâu.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại flow sections[4] gần như từng bước và đứng ngay trước closing: hai khối liệt kê liền nhau không có đoạn nối. Bài chỉ có một heading, nên mạch lập luận dựa hoàn toàn vào chuỗi khối.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph về sai lầm thường gặp khi duyệt dàn ý (duyệt thứ tự mà quên kiểm số trong dàn ý; sửa nội dung trước khi chốt dàn ý).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Việc gì liên quan tới hợp đồng hay thuế, hỏi bộ phận pháp chế hoặc kế toán trưởng trước khi đưa vào đề xuất.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu dặn chung gần như chép lại câu cuối callout của bài trước (tra-loi-email-hang-loat-giu-giong-cua-ban), không gắn với ví dụ mua ghế của bài; đọc như mẫu dán sẵn.",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc thay bằng điều gắn với đề xuất: ví dụ cam kết thời hạn, ngân sách đã duyệt hay chưa.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Tổng thời gian thường ngắn hơn.",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định không kèm lý do hay điều kiện; với đề xuất rất ngắn, thêm một vòng duyệt dàn ý có thể dài hơn viết thẳng.",
+      "nguon": null,
+      "de_xuat": "Nêu điều kiện: 'thường ngắn hơn khi ghi chú dài hoặc người đọc có yêu cầu rõ về thứ tự'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã. Đã tính lại phép tính trong bài: 5 x 4,2 = 21 triệu (aiLab responses, spotError segments[1]); 5 x (4,2 - 3,8) = 2 triệu (spotError segments[2]) - đều khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không tra thị trường khi chưa bật tìm kiếm — các trợ lý AI phổ biến ở 2026-11 có tự tìm web mà không cần người dùng bật không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Hai khối aiLab nối nhau hợp lý: dựng dàn ý với chỗ [cần bổ sung], rồi soát bản nháp tìm số bịa (báo giá B, 'tăng năng suất 20%') - đúng kỹ năng bài muốn dạy.",
+  "giong_van": "Rõ, ví dụ mua ghế xuyên suốt và phép so sánh bản phác nhà dễ hiểu, nhưng một heading duy nhất và list lặp flow khiến bài nghe như quy trình hơn là lời giải thích."
+}

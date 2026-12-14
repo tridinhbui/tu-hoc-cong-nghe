@@ -1,0 +1,135 @@
+{
+  "slug": "go-loi-cung-ai",
+  "id": 1269,
+  "unit": "L057-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "summary.keyIdea",
+      "quote": "nó không thu hẹp được vì không chạy được hệ thống của bạn",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá thành khẳng định chung: các công cụ AI viết mã dạng agent chạy lệnh, đọc log, chạy kiểm thử trong môi trường được cấp quyền, nên chúng có thể kiểm và loại giả thuyết. Bài coi đây là cơ chế chính ('chỉ bạn chạy được hệ thống') và học viên dùng agent sẽ rút ra kết luận sai. Kho cũng có bài vong-lap-cua-mot-ai-agent dạy agent quan sát - gọi công cụ - lặp.",
+      "nguon": null,
+      "de_xuat": "Giới hạn khẳng định vào trợ lý chat không có quyền truy cập; với agent, nói rằng nó kiểm được nhưng chỉ trong phạm vi được cấp, và người vẫn phải quyết giả thuyết nào đáng tin dựa trên bằng chứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Lựa chọn “Vì bản sửa có thể ảnh…” cũng là rủi ro thật",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận phương án nhiễu cũng đúng, trong khi câu hỏi 'Vì sao nên cẩn thận khi áp dụng ngay bản sửa mà AI đề xuất?' không giới hạn 'nguy hiểm nhất'.",
+      "nguon": null,
+      "de_xuat": "Thay phương án đó bằng một sai lầm thật (ví dụ 'Vì AI không bao giờ sửa đúng lỗi lần đầu nên phải hỏi lại ít nhất một lần') hoặc thêm giới hạn vào câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "nó có thể làm triệu chứng biến mất mà không chạm tới nguyên nhân gốc",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm bản sửa che triệu chứng - đáp án của quiz[3] và nền lời giải practicePrompt - chỉ được dạy ở closing.",
+      "nguon": null,
+      "de_xuat": "Đưa vào paragraph sections[8] dưới heading 'Hai điều đáng lưu ý' (hiện mới có một điều), không cần thêm khối.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].steps[4].detail",
+      "quote": "Bạn gửi điều vừa thấy trong log, và nó thu hẹp tiếp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn trong bài: comparison sections[2] và summary.keyIdea nói AI 'Không thu hẹp được', còn bước cuối của flow nói nó thu hẹp tiếp khi có bằng chứng.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: AI không thu hẹp được khi thiếu bằng chứng; có kết quả kiểm từ bạn thì nó giúp loại giả thuyết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Hai điều đáng lưu ý",
+      "loai": "bien-tap",
+      "vi_sao": "Heading hứa hai điều nhưng chỉ có một paragraph theo sau (điều thứ hai bị đẩy xuống closing); các heading khác ('Cách hỏi') là nhãn.",
+      "nguon": null,
+      "de_xuat": "Đặt cả hai ý dưới heading này và đổi heading thành mệnh đề, ví dụ 'Viết mô tả đã là gỡ lỗi; bản sửa có thể chỉ che triệu chứng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì triệu chứng là thứ khách quan còn nguyên nhân là suy đoán chủ quan của bạn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: đây chính là tiền đề của đáp án (nguyên nhân đoán là suy đoán nên khoá hướng); người hiểu bài có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì AI không đọc được giả thuyết nên sẽ bỏ qua phần đó trong câu hỏi'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì cách kiểm chứng giúp bạn đánh giá xem giả thuyết đó có hợp lý không",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: cách kiểm chứng đúng là giúp đánh giá giả thuyết; khác biệt với đáp án ('danh sách việc làm được ngay') chỉ là cách diễn đạt.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì có cách kiểm chứng thì không cần tự chạy thử nữa'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "một hệ thống chạy ổn hai năm rồi hỏng hôm nay thì nguyên nhân gần như luôn nằm trong thứ vừa đổi",
+      "loai": "bien-tap",
+      "vi_sao": "Câu lặp gần nguyên văn ở quiz[4].explanation và flow sections[10].steps[1]; 'tự đặt neo rồi nhờ máy củng cố' lặp ở list, flow, quiz[0], keyTakeaways; 'cơ chế nằm ở việc diễn đạt' lặp ở paragraph, quiz[2], flow.",
+      "nguon": null,
+      "de_xuat": "Giữ một lần trong thân bài; các trường sau thêm góc nhìn (ví dụ dùng git bisect hoặc so sánh bản triển khai để kiểm thứ vừa đổi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "dấu vết ngăn xếp",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ dịch tự chế cho stack trace, không kèm từ gốc; 'bộ nhớ đệm' trong scenario cũng không kèm 'cache'.",
+      "nguon": null,
+      "de_xuat": "Viết 'stack trace' và 'cache' (có thể kèm giải nghĩa lần đầu).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; đã đọc kỹ scenario và flow."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nó không truy cập được hệ thống của bạn, không thấy dữ liệu thật, không biết thay đổi nào vừa triển khai. - Ở 2026-11 các công cụ AI viết mã dạng agent (chạy lệnh, đọc log, chạy kiểm thử) phổ biến tới đâu, và khẳng định này còn đúng cho nhóm công cụ nào?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "vong-lap-cua-mot-ai-agent",
+      "noi_dung": "Bài 1780 dạy mọi agent, kể cả công cụ viết mã, chạy vòng quan sát - gọi công cụ - lặp; bài này khẳng định chung AI không chạy được hệ thống và không thu hẹp được giả thuyết."
+    }
+  ],
+  "diem_manh": "Scenario lỗi 500 sau bản triển khai cụ thể, nhiều nhánh sai có hậu quả rõ, và quy trình triệu chứng - thay đổi gần đây - danh sách giả thuyết kèm cách kiểm dùng được ngay.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp; heading dạng nhãn, lặp ý nhiều giữa các trường và vài thuật ngữ dịch tự chế (dấu vết ngăn xếp, bộ nhớ đệm)."
+}

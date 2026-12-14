@@ -1,0 +1,49 @@
+{
+  "unit": "L051-3",
+  "claims": [
+    {
+      "slug": "xac-minh-danh-tinh-nguoi-dung-toi-muc-nao",
+      "where": "realWorldExample.description",
+      "quote": "Tỷ lệ người dùng thật bỏ giữa chừng vì quy trình xác minh thì thường không ai đo",
+      "claim": "Trong thực tiễn ngành, tỷ lệ người dùng thật bỏ giữa chừng vì xác minh thường không được đo.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết lại thành quan sát có điều kiện, ví dụ: 'thường ít được theo dõi sát bằng tỷ lệ chặn được' hoặc 'ở nhiều đội không ai theo dõi', thay vì khẳng định thực tiễn chung của ngành.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt chạy đã hết ngay từ truy vấn đầu tiên. Đây là khẳng định chung về thực tiễn ngành, không có số liệu kèm theo. Nhiều nhà cung cấp dịch vụ xác minh danh tính có bán số liệu phễu và tỷ lệ bỏ giữa chừng, nên khẳng định 'không ai đo' có thể đã quá mạnh; cần kiểm lại khi có thể tìm kiếm."
+    },
+    {
+      "slug": "xac-minh-danh-tinh-nguoi-dung-toi-muc-nao",
+      "where": "application.message",
+      "quote": "Phần lớn hệ thống không đo.",
+      "claim": "Phần lớn hệ thống không đo tỷ lệ người dùng bắt đầu quy trình xác minh mà không hoàn tất.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bỏ câu này, hoặc đổi thành lời gợi ý không cần số liệu, ví dụ: 'Nếu không đo, đó là phần thiệt hại đang không ai thấy.'",
+      "ghi_chu": "Câu được nêu như sự thật về 'phần lớn hệ thống' nhưng không có nguồn. Không tra được vì ngân sách WebSearch đã hết. Không được hạ thành 'sai' vì chưa có bằng chứng ngược lại."
+    },
+    {
+      "slug": "quy-trinh-xac-minh-tu-sang-loc-toi-bao-cao",
+      "where": "sections[2].text (cũng có ở explanation, diagram[0].label, keyTakeaways[0])",
+      "quote": "Luật chặt hơn nghĩa là nhiều hồ sơ bị đánh dấu hơn, và phần lớn là báo động giả.",
+      "claim": "Siết luật sàng lọc làm tăng số hồ sơ bị đánh dấu, và phần lớn số đó là báo động giả.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nêu rõ điều kiện ngay trong câu: '...và khi gian lận thật chỉ chiếm phần rất nhỏ trong tổng số hồ sơ (thường là vậy), phần lớn số hồ sơ bị đánh dấu thêm là báo động giả.'",
+      "ghi_chu": "Kết luận này dựa trên lập luận toán học, không dựa trên nguồn ngoài (ngân sách WebSearch đã hết). Ý thứ nhất luôn đúng: luật chặt hơn thì ngưỡng thấp hơn, nên đánh dấu nhiều hồ sơ hơn. Ý thứ hai chỉ đúng khi tỷ lệ gian lận gốc thấp. Đây là ảnh hưởng của tỷ lệ gốc: số hồ sơ sạch đông hơn rất nhiều, nên phần đánh dấu thêm chủ yếu rơi vào hồ sơ sạch. Bài học không nêu điều kiện này, vì vậy câu hiện tại chỉ đúng có điều kiện."
+    },
+    {
+      "slug": "quy-trinh-xac-minh-tu-sang-loc-toi-bao-cao",
+      "where": "practicePrompt.options[2] (phương án nhiễu; đáp án đúng là options[0])",
+      "quote": "Bộ luật hoạt động bình thường vì tỷ lệ này là mức thông thường trong ngành",
+      "claim": "Hỏi rằng 95% báo động giả có phải mức thường gặp trong sàng lọc AML/KYC không, và lời giải có mâu thuẫn với thực tế không.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên câu hỏi. Có thể thêm một vế vào explanation để phương án nhiễu không ngầm nói sai về thực tế: 'Kể cả khi 95% là mức hay gặp trong sàng lọc, điều đó vẫn không cho biết bộ luật này có ổn hay không.' Nếu sau này tìm được nguồn chính thống về tỷ lệ báo động giả trong AML, có thể trích dẫn nguồn đó.",
+      "ghi_chu": "Không tra được nguồn vì ngân sách WebSearch đã hết. Các con số trên 90% báo động giả thường được nhắc tới trong ngành AML, nhưng tôi chưa mở được nguồn chính thống nào trong lượt này nên chưa dùng làm bằng chứng. Lời giải hiện tại không tự mâu thuẫn: nó không nói 95% là bất thường, chỉ nói con số đứng một mình thì chưa đủ để kết luận. Phương án nhiễu sai vì suy luận 'mức phổ biến nên là bình thường', không nhất thiết sai ở tiền đề. Rủi ro còn lại là người học có thể hiểu nhầm rằng tiền đề 'mức thông thường trong ngành' là sai."
+    }
+  ]
+}

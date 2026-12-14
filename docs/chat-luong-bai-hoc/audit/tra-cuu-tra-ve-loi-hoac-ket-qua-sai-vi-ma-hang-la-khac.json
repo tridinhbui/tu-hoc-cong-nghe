@@ -1,0 +1,119 @@
+{
+  "slug": "tra-cuu-tra-ve-loi-hoac-ket-qua-sai-vi-ma-hang-la-khac",
+  "id": 2626,
+  "unit": "L144-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "thêm cột phụ cắt dấu cách (thường là hàm TRIM)",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài nói dấu cách thừa 'rất hay có khi mã được dán từ email hoặc phần mềm khác' (sections[3]) rồi giao cho TRIM, nhưng TRIM của Excel chỉ cắt dấu cách ASCII 32; dấu cách không ngắt (CHAR(160)) - đúng loại hay đi theo khi dán từ web/email - không bị cắt. Người học làm đúng quy trình, LEN vẫn là 8, và bước này dặn 'Dòng còn lỗi có thể là mã thiếu thật', nên họ sẽ đi hỏi người giữ bảng giá về một mã đang có sẵn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: nếu sau TRIM độ dài vẫn lệch, ký tự thừa có thể là dấu cách không ngắt; thay nó bằng SUBSTITUTE(ô; CHAR(160); \" \") trước khi TRIM, hoặc kiểm ký tự cuối bằng CODE(RIGHT(ô;1)).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "hai ô chỉ khớp khi từng ký tự giống hệt nhau, kể cả dấu cách ở đầu hoặc cuối",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu mở đầu, keyTakeaways[0] và summary nói khớp đòi giống hệt từng ký tự, trong khi quiz[1] và sections[3] dạy rằng hàm tra cứu phổ biến không phân biệt hoa thường. Hai khẳng định mâu thuẫn nhau ngay trong bài; cần nói rõ 'giống từng ký tự, trừ hoa thường'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'từng ký tự phải giống nhau (hàm tra cứu của bảng tính bỏ qua hoa thường), kể cả dấu cách'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Các hàm tra cứu phổ biến thường xem chữ hoa và chữ thường như nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng cho VLOOKUP/XLOOKUP/MATCH, nhưng bài không nói giới hạn: phép ghép của Power Query và so sánh '=' trong SQL (bài sau dùng trình mô phỏng SQL) phân biệt hoa thường. Người học mang lời dặn 'hoa thường thường không phải thủ phạm' sang công cụ ghép bảng sẽ bỏ qua đúng nguyên nhân.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu: 'trong hàm tra cứu của bảng tính; công cụ ghép bảng như Power Query hay SQL thì có phân biệt'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Kiểu thứ ba là dấu nối khác loại, như gạch ngang và gạch dài.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài liệt kê ba kiểu lệch nhưng bỏ kiểu phổ biến nhất khi mã có số: một bên lưu là số, một bên là chữ (mã '0417' thành 417 vì mất số 0 đầu, hoặc số lưu dạng chữ). Tiêu đề bài là 'mã hàng viết khác nhau' nói chung, và bài 4 của chặng đã dạy số lưu thành chữ, nhưng ở đây không nối lại.",
+      "nguon": null,
+      "de_xuat": "Thêm kiểu thứ tư (số với chữ, mất số 0 đầu) và nối về bài 4 bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "bằng nhau mà vẫn lệch thì nghi O với 0",
+      "loai": "su-pham",
+      "vi_sao": "'So từng ký tự' được nhắc ở đây và ở quiz[5] nhưng không có cách làm: không có EXACT, CODE/UNICODE hay MID. Bài cũng không cho thấy công thức LEN cụ thể ở ô nào. Người học biết phải so nhưng không biết thao tác; và gạch ngang với gạch dài cũng cùng độ dài mà bước này chỉ nghi O với 0.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối ngắn với =LEN(A2), =EXACT(A2;B2) và =CODE(MID(A2;k;1)) để tìm ký tự thứ k khác nhau, kèm kết quả mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Bảng giá đã quá cũ nên phần mềm từ chối cho tra",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu vô lý, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3-4); cùng loại với openingOptions[3] 'Mã hàng trên 6 ký tự thì công thức luôn báo lỗi', quiz[0].options[1] 'Đổi màu nền hai ô cho giống nhau rồi chạy lại' và quiz[5].options[2] 'Chữ O chỉ xuất hiện trong bảng in ra giấy'. Câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'công thức đang khớp gần đúng', 'tra nhầm cột', 'mã lưu dạng số ở một bên'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[1]",
+      "quote": "So độ dài ký tự của hai ô; đừng chỉ nhìn bằng mắt.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'so độ dài' lặp ở explanation, diagram, flow, quiz[0], practicePrompt, keyTakeaways[1], summary.action, list và closing; ý 'đừng gõ tay giá' lặp ở whyItMatters, callout, summary.commonMistake và scenario. Thân bài chỉ có một heading nhãn 'Ba kiểu lệch hay gặp', nên phần lặp chiếm chỗ của cơ chế (vì sao ký tự vô hình xuất hiện, làm sao thấy nó).",
+      "nguon": null,
+      "de_xuat": "Bỏ list trùng callout/flow; dùng chỗ đó cho một đoạn về cách bắt ký tự vô hình bằng công thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "tên viết thừa một khoảng trống hay một nét lạ thì ông vẫn trả lời 'không có tên này'",
+      "loai": "su-pham",
+      "vi_sao": "So sánh với người bảo vệ yếu: một người thật sẽ bỏ qua khoảng trống thừa, nên ví von nói ngược trực giác của người học. Khối feynman lại nằm trong mục gập 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Đổi sang máy quét mã vạch hay ô tìm kiếm khớp chính xác - thứ thật sự không đoán ý.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question. Đã kiểm bằng Python: len('SP-0417 ')=8, len('SP-0417')=7; str.strip(' ') không cắt '\\u00a0' (độ dài vẫn 8), mô phỏng hành vi TRIM chỉ cắt dấu cách ASCII."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "thêm cột phụ cắt dấu cách (thường là hàm TRIM) — TRIM của Google Sheets có cắt dấu cách không ngắt (U+00A0) không? (TRIM của Excel thì không)"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài bám sát một quy trình chẩn đoán thật (lọc lỗi, đếm, so độ dài, sửa ở nguồn, đếm lại) và dạy thói quen kiểm lời đoán của AI bằng chính dữ liệu của mình.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài phẳng với một heading nhãn và cùng vài ý được nhắc lại ở gần mọi trường."
+}

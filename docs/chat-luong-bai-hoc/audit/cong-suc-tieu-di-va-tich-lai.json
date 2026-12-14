@@ -1,0 +1,198 @@
+{
+  "slug": "cong-suc-tieu-di-va-tich-lai",
+  "id": 1048,
+  "unit": "L042-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Khi việc ấy chỉ lặp lại vài lần",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: câu mở đầu của chính bài nói phép tính 'chỉ có một biến' là lỗi có quay lại không, và bài tập cho thấy hoà vốn phụ thuộc số lần lặp × thời gian. Người làm đúng bài tập sẽ chọn phương án này và bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'điều gì quyết định' kèm tình huống cụ thể, hoặc thay nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Câu hỏi phân biệt là tuổi thọ của việc, không phải số lần lặp",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá đến mức dẫn tới làm sai: đại lượng quyết định là tổng số lần còn lặp (tần suất × tuổi thọ) × thời gian mỗi lần so với công dựng + duy trì. Bài tập của chính bài: việc chỉ sống 4 tháng vẫn 'nên tích' (+1,3 giờ), trái với quy tắc 'sáu tháng' ở callout/quiz[3]; còn quiz[3].explanation nói 'một việc lặp mỗi quý mà sống nhiều năm thì đáng' — với số của bài (10 phút, công cụ 12 giờ) lặp mỗi quý 5 năm chỉ tiết kiệm 3,3 giờ.",
+      "nguon": null,
+      "de_xuat": "Dạy tuổi thọ là một thừa số của số lần lặp còn lại, không phải thay thế nó; bỏ ngưỡng 'sáu tháng' tuyệt đối hoặc nói rõ là mặc định.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Thiếu sót đầu khác loại",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí trong khi thứ tự quiz bị balanceLessonQuizzes đảo; ở tệp dựng, đáp án (correct: 2) là phương án thứ ba chứ không phải đầu.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Sự chú ý khác loại'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba thiếu sót kia đều đúng và đều cộng thêm vào một phía.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'bỏ sót điều gì?' không giới hạn, lời giải tự nhận ba nhiễu đúng; 'Thời gian bảo trì chính công cụ đó' là thiếu sót thật mà chính biểu đồ của bài thêm vào (duytri).",
+      "nguon": null,
+      "de_xuat": "Thêm 'khác loại nhất' vào câu hỏi hoặc thay nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lý do kia đều góp phần.",
+      "loai": "quiz",
+      "vi_sao": "Câu 'Vì sao ... bị cắt đầu tiên' không giới hạn ('gốc'), lời giải thừa nhận ba nhiễu đều đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'lý do gốc là gì' hoặc viết lại nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Chúng đều cần thời gian",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng theo nghĩa đen với cả ba thứ (công cụ, kiểm thử, tài liệu đều cần thời gian); người hiểu bài bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Chúng làm việc lần đầu nhanh hơn làm tay'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[2].explanation",
+      "quote": "The first one is different in kind",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN giữ tham chiếu vị trí; ở vị trí đầu bản EN là phương án nhiễu về lỗi của người làm tay, không phải đáp án.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Attention is different in kind'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Một việc mười phút lặp lại mỗi ngày tốn nhiều hơn ba giờ mỗi tháng, vì nó cắt ngang mọi thứ khác.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mốc tuyến tính sai: 10 phút × 22 ngày làm việc ≈ 3,7 giờ (30 ngày = 5 giờ), nên 'hơn ba giờ' đúng ngay cả khi cộng tuyến tính và câu không chứng minh được tính phi tuyến. Sự chú ý phi tuyến chỉ được nêu, không giải thích (chi phí chuyển ngữ cảnh). Lặp lại ở quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Dùng mốc đúng và giải thích cơ chế chi phí quay lại việc sau mỗi lần bị cắt ngang.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "# TODO: trừ công sức làm công cụ",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập qua được bằng sửa một token theo đúng chú thích TODO và đề bài đã nói 'Mã khởi đầu quên trừ phần công sức bỏ ra'; không cần hiểu điểm hoà vốn.",
+      "nguon": null,
+      "de_xuat": "Bỏ TODO, yêu cầu in tháng hoà vốn hoặc thêm duy trì mỗi tháng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Họ nhận nhiều yêu cầu hơn",
+      "loai": "quiz",
+      "vi_sao": "Mỗi câu quiz có một nhiễu rất ngắn (23–34 ký tự) cạnh hai nhiễu 80+ ký tự, đáp án luôn ở giữa — loại ngắn nhất và dài nhất là tăng xác suất đoán (luật 6). Riêng câu này, đề chỉ nói 'cùng số giờ' chứ không nói cùng khối lượng việc, nên nhiễu này cũng khả dĩ.",
+      "nguon": null,
+      "de_xuat": "Đưa bốn phương án về cùng dải độ dài; ghi 'cùng khối lượng việc' trong câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[1]",
+      "quote": "Câu hỏi không phải việc này có lặp lại không, mà là nó còn tồn tại sau sáu tháng không.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chép lại callout sections[6], keyTakeaways[3], application và caption biểu đồ; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết closing thành hệ quả mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.b.text",
+      "quote": "công cụ hoà vốn sau khoảng ba tháng",
+      "loai": "ky-thuat",
+      "vi_sao": "8 giờ ÷ 3 giờ 20 phút/tháng = 2,4 tháng, gần hai tháng rưỡi hơn là ba tháng.",
+      "nguon": null,
+      "de_xuat": "Sửa 'khoảng hai tháng rưỡi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "17 tuần",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu số trần không mang phép tính sinh ra nó (luật 3).",
+      "nguon": null,
+      "de_xuat": "Ghi phép tính sai sinh ra 17.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.s.text",
+      "quote": "Mỗi tháng bạn dựng lại môi trường thử bằng tay, mất 10 phút, và 20 lần mỗi tháng như vậy.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu lặp 'mỗi tháng', đọc như dịch máy.",
+      "nguon": null,
+      "de_xuat": "'Bạn dựng lại môi trường thử bằng tay 20 lần mỗi tháng, mỗi lần 10 phút.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 6.7/13.3/40.0 giờ đều 'nên tích', trượt như dự kiến."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In -5.3/1.3/28.0, khớp expectedOutput."
+    },
+    {
+      "where": "en:sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Bản EN: starter trượt, solution khớp expectedOutput."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Mặc định giao điểm ≈ 3,7 tháng; không NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập, biểu đồ có thanh trượt và scenario cùng dùng một phép tính hoà vốn nên người học thấy điểm hoà vốn dịch theo tham số.",
+  "giong_van": "Văn gọn, có hình ảnh; nhưng quy tắc 'sáu tháng' lặp ở năm chỗ và bốn trên năm câu quiz có nhiễu đúng hoặc lời giải gọi theo vị trí."
+}

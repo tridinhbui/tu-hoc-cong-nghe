@@ -1,0 +1,111 @@
+{
+  "slug": "da-kenh-tra-loi-binh-luan-xau-ma-khong-cai-nhau",
+  "id": 2217,
+  "unit": "L103-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].text",
+      "quote": "Bạn chỉ trả lời ngắn rằng đã ghi nhận và sẽ có người liên hệ.",
+      "loai": "su-pham",
+      "vi_sao": "Callout gộp \"đăng thông tin cá nhân của người khác\" và \"lăng mạ\" vào cùng một cách xử lý: chỉ trả lời công khai \"đã ghi nhận\". Với bình luận chứa số điện thoại và địa chỉ của nhân viên (đúng ca quiz[3]), làm theo bài nghĩa là để thông tin ấy hiển thị công khai trong lúc chờ quản lý, và một câu trả lời còn đẩy bình luận lên cao hơn. Bài không nói tới việc ẩn/báo cáo bình luận vi phạm; ngược lại openingQuestion.explanation và keyTakeaways chỉ dạy \"không xoá\". Người học làm theo sẽ làm sai trong ca nặng nhất bài nêu.",
+      "nguon": null,
+      "de_xuat": "Tách hai loại trong callout: bình luận chê (giữ, trả lời bình tĩnh) và bình luận chứa thông tin cá nhân người khác hoặc lăng mạ (ẩn ngay bằng tính năng của nền tảng, báo quản lý, không trả lời công khai dưới nó). Thêm một vế như vậy vào quiz[3].explanation.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Không xoá bình luận chê chỉ vì nó khó nghe.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là trường duy nhất nói tới xoá, và nó chỉ có chiều \"không xoá\"; ranh giới giữa chê (giữ) và vi phạm (ẩn) không được dạy ở đâu trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Không xoá bình luận chê vì khó nghe; chỉ ẩn khi nó lộ thông tin cá nhân hoặc lăng mạ, và báo quản lý.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một bình luận chê có thể chứa ba thứ trộn lẫn: cảm xúc của khách, sự việc có thật, và một yêu cầu",
+      "loai": "su-pham",
+      "vi_sao": "Đây là đoạn cơ chế duy nhất và nó đúng, nhưng bài chỉ có một heading và một paragraph; các câu hỏi khó hơn - khách chê sai sự thật, bình luận của người chỉ muốn gây chuyện, trả lời trong bao lâu, vì sao người đọc thật của câu trả lời là người thứ ba - không được giải thích, chỉ lướt qua trong comparison.",
+      "nguon": null,
+      "de_xuat": "Đổi khối comparison thành paragraph có cụm in đậm: người đọc thứ ba, khi sự việc khách nêu không đúng, và thời gian phản hồi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Đọc kỹ và tách cảm xúc, sự việc, yêu cầu của khách.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước lặp lại flow sections[4] và diagram gần nguyên văn, rồi đứng sát closing thành hai khối liệt kê liền nhau. Ý \"chuyển lên người có thẩm quyền\" xuất hiện ở diagram, flow, callout, list, keyTakeaways, summary và closing.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph về một ca khó chưa có (khách chê sai sự thật) hoặc về cách ghi lại việc đã chuyển cho ai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Và nói bình luận công khai là quảng cáo miễn phí là sai.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bác phương án bằng cách tuyên bố nó sai mà không nói vì sao; phương án \"luôn bị tính là quảng cáo miễn phí\" cũng gần như nhiễu vô nghĩa, không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật, ví dụ \"Vì trả lời công khai nhiều dòng sẽ khiến nền tảng hạ thứ hạng trang\", và giải thích vì sao sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "AI sẽ tự đăng câu trả lời tốt nhất mà bạn không phải duyệt lại nữa",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu (tự đăng không cần duyệt; đăng cả ba bản) trái hẳn với mọi thứ bài vừa dạy, nên câu hỏi thực chất còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là một hiểu lầm thật về lợi ích của nhiều bản nháp, ví dụ \"AI chọn giúp bản an toàn nhất về mặt pháp lý\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Đọc kỹ + ba bản nháp + bỏ lời hứa vượt quyền + chuyển việc nặng = trả lời bình tĩnh và an toàn.",
+      "loai": "bien-tap",
+      "vi_sao": "Một danh sách bước viết thành phương trình giả; nó lặp lại flow chứ không cô đọng được điều gì mới.",
+      "nguon": null,
+      "de_xuat": "Viết thành một quy tắc: \"Bình tĩnh do bạn lo; tiền, an toàn, pháp lý, thông tin cá nhân thì chuyển đi.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Đó là việc của quản lý và bộ phận pháp chế, kế toán trưởng hoặc chuyên gia.",
+      "loai": "bien-tap",
+      "vi_sao": "Gộp mọi ca vào một danh sách người nhận mà không nói ca nào chuyển cho ai (lăng mạ không phải việc của kế toán trưởng).",
+      "nguon": null,
+      "de_xuat": "Ghép từng ca với người nhận: tiền - quản lý/kế toán; an toàn, sức khoẻ - quản lý và bộ phận sản phẩm; dọa kiện - pháp chế.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách bình luận thành cảm xúc - sự việc - yêu cầu là một cơ chế dùng được, và scenario đi qua đúng ba mức leo thang (giọng, lời hứa, tiền) với hậu quả cụ thể.",
+  "giong_van": "Giọng thân thiện, câu ngắn, ví dụ bản nháp có \"Bên em … anh/chị\" rất thật; nhưng một heading cho cả bài và ý chuyển lên quản lý lặp ở bảy chỗ."
+}

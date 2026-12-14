@@ -1,0 +1,122 @@
+{
+  "slug": "du-an-nho-viet-tai-lieu-mot-trang",
+  "id": 1278,
+  "unit": "L058-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Nó viết được cả bốn phần nếu bạn cung cấp đủ thông tin về ngữ cảnh dự án",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng theo chính bài: aiLab sections[10] dạy để AI viết phần lý do (\"Chỉ dùng lý do tôi đưa dưới đây\") và phần bẫy (\"hãy sắp xếp lại và diễn đạt gọn\") khi bạn cung cấp nguyên liệu. Người hiểu bài bảo vệ được câu này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật, vd. \"Nó tự suy ra được cả bốn phần nếu đọc đủ toàn bộ kho mã\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Trong chú thích ở đầu tệp mã nguồn để người đọc mã thấy ngay lập tức",
+      "loai": "quiz",
+      "vi_sao": "Chú thích đầu tệp nằm trong kho mã, cạnh phần nó mô tả và hiện trong bản khác biệt khi mã đổi - thoả đúng tiêu chí mà explanation dùng để bảo vệ đáp án; explanation không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng phương án nằm ngoài kho (vd. trang wiki riêng của đội) hoặc thêm vào explanation lý do cụ thể vì sao một trang tài liệu không nên nằm trong chú thích đầu tệp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Nên đặt tài liệu ở đâu?",
+      "loai": "quiz",
+      "vi_sao": "Ý \"đặt tài liệu trong kho mã, cạnh phần nó mô tả\" chỉ có ở closing.lines[0]; thân bài không có heading hay paragraph nào dạy nó, dù heading sections[8] hứa \"Hai chi tiết\".",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào thân bài dưới heading \"Hai chi tiết\" như chi tiết thứ hai, có giải thích vì sao.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì mọi chỗ bạn chưa hiểu rõ sẽ hiện ra thành câu văn mơ hồ khi bạn cố viết nó",
+      "loai": "quiz",
+      "vi_sao": "Cơ chế \"viết ra lộ chỗ chưa hiểu\" là đáp án đúng nhưng thân bài không dạy; lead/whyItMatters chỉ nói viết ra \"là kiểm chứng cuối cùng\" mà không giải thích vì sao.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài giải thích cơ chế (câu không viết rõ được = chỗ chưa hiểu), kèm ví dụ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "\"type\": \"list\"",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list (sections[4]) và comparison (sections[5]) đứng liền nhau không có paragraph nối - vi phạm luật hình dạng 1; heading \"Bốn phần\" là nhãn, không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph giải thích vì sao bốn phần được chọn theo câu hỏi của người đọc; đổi heading thành một mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Hai chi tiết",
+      "loai": "bien-tap",
+      "vi_sao": "Heading hứa hai chi tiết nhưng chỉ một paragraph theo sau; chi tiết thứ hai bị đẩy xuống closing.",
+      "nguon": null,
+      "de_xuat": "Thêm chi tiết thứ hai vào dưới heading hoặc đổi heading thành mệnh đề về lý do chưa rõ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Phần bẫy ở đâu",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không có ví dụ thật, chỉ chép lại ý của paragraph sections[7]; bài không cho thấy một trang tài liệu mẫu nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một trang tài liệu mẫu ngắn (khối code language text) cho một mô-đun cụ thể với đủ bốn phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Khoảng cách giữa tài liệu và mã tỷ lệ thuận với tốc độ nó lỗi thời",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Tỷ lệ thuận\" là khẳng định định lượng không có cơ sở; ý đúng là càng xa mã càng dễ bị quên sửa. Câu này cũng trùng nguyên văn quiz[4].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Tài liệu càng xa mã thì càng dễ bị quên sửa khi mã đổi\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Bốn phần của một trang tài liệu tốt là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu thuần định nghĩa; cùng với quiz[4] làm bộ quiz nghiêng về nhớ lại thay vì áp dụng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu chẩn đoán: cho một đoạn tài liệu, hỏi phần nào còn thiếu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Feynman so sánh với tờ ghi chú bàn giao nhà thuê cho thấy rõ phần nào suy ra được từ mã và phần nào chỉ người từng vấp mới biết.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng heading là nhãn (\"Bốn phần\", \"Hai chi tiết\") và nhiều câu chép nguyên văn giữa callout, explanation, closing và quiz."
+}

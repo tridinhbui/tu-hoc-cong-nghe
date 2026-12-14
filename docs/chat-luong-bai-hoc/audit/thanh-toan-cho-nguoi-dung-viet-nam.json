@@ -1,0 +1,154 @@
+{
+  "slug": "thanh-toan-cho-nguoi-dung-viet-nam",
+  "id": 1451,
+  "unit": "L062-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "summary.keyIdea",
+      "quote": "Giao dịch được chấp nhận và tiền về tài khoản là hai sự kiện cách nhau nhiều ngày",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tổng quát cho mọi đường tiền, nhưng chính bài liệt kê chuyển khoản nhanh (QR/số tài khoản qua NAPAS 247) là đường mà tiền vào thẳng tài khoản người bán trong vài giây, không có chu kỳ đối soát nhiều ngày; với ví và thẻ, chu kỳ thường là T+1 đến vài ngày. Người học áp dụng nguyên văn sẽ dựng cơ chế chờ bảng kê cho cả đường chuyển khoản, nơi vấn đề thật là khớp nội dung chứ không phải độ trễ tiền về.",
+      "nguon": null,
+      "de_xuat": "Giới hạn khẳng định cho ví và thẻ qua cổng; nói rõ chuyển khoản nhanh vào thẳng tài khoản thì tiền về tức thời và rủi ro nằm ở bước khớp nội dung (bước mà flow ở sections[6] đã dạy).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Cổng trong nước phí thấp hơn cổng ngoại",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này đúng theo chính bài: sections[1] ghi thẻ quốc tế 'Phí cao hơn'. Câu hỏi 'khác nhau ở điểm nào đáng chú ý' không loại trừ nó; phương án 'Mức phí thay đổi theo tổng doanh số' cũng có thật với phí đàm phán theo bậc doanh số. Người hiểu bài bảo vệ được ít nhất hai nhiễu.",
+      "nguon": null,
+      "de_xuat": "Hỏi thẳng hệ quả: 'Gói 10.000 đồng, cổng A 2%, cổng B 1.500 đồng/giao dịch: cổng nào rẻ hơn và vì sao?' để chỉ còn một đáp án.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Phí giao dịch của các cổng ở Việt Nam khác nhau ở điểm nào đáng chú ý?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy cấu trúc phí (tỷ lệ so với cố định mỗi giao dịch) ở bất kỳ khối nào; ý này chỉ xuất hiện trong lời giải của chính câu hỏi và trong keyTakeaways. Người học bị hỏi một khái niệm chưa được dạy.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3] hoặc sections[1] (def của từng đường) bằng một câu về cấu trúc phí kèm ví dụ số, hoặc thay câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì có thể so sánh mức phí giữa các cổng và chọn cổng rẻ nhất cho từng giao dịch",
+      "loai": "quiz",
+      "vi_sao": "Định tuyến giao dịch theo chi phí là một lý do thật và phổ biến để nối nhiều cổng, và nó nhất quán với lời giải quiz[2] ('chọn cổng phụ thuộc vào phân bố giá trị giao dịch'). Câu hỏi 'vì sao nên nối nhiều hơn một cổng' không giới hạn, nên nhiễu này cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật, ví dụ 'Vì nối nhiều cổng thì không cần đối soát với từng cổng riêng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].starter",
+      "quote": "elif gateway == \"failed\":",
+      "loai": "ma",
+      "vi_sao": "Dữ liệu không có dòng (failed, False). Chỉ cần thêm 'and not granted' vào nhánh paid và đổi else thành elif pending là qua, trong khi nhánh failed vẫn thu hồi bất kể granted - đã chạy thử, đầu ra khớp expectedOutput. Bài tập chỉ kiểm một nửa kỹ năng mà hint thứ hai nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng ('T6', 'failed', False) vào data; expectedOutput giữ nguyên (không in gì cho T6), nên starter lẫn bản sửa nửa vời đều trượt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Mọi cổng đều có một cách để hỏi lại trạng thái của một giao dịch",
+      "loai": "ky-thuat",
+      "vi_sao": "Chuyển khoản nhanh trực tiếp vào tài khoản ngân hàng (đường thứ ba của bài) không có 'cổng' để hỏi lại theo mã tham chiếu; nguồn sự thật là sao kê hoặc thông báo biến động số dư. Khẳng định 'mọi cổng' bỏ qua chính đường bài nói là khó đối soát nhất.",
+      "nguon": null,
+      "de_xuat": "Viết 'Mọi cổng ví và thẻ đều có API hỏi lại trạng thái; với chuyển khoản trực tiếp thì nguồn là sao kê tài khoản'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].title",
+      "quote": "Ba đường tiền và đặc điểm của từng đường",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói ba đường nhưng bảng có bốn khái niệm (thêm Thẻ quốc tế); subtitle bài cũng nói 'Ba đường tiền'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Bốn đường tiền' hoặc tách thẻ quốc tế ra khỏi bảng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Gộp chúng vào một trường nghe gọn hơn và làm việc đối soát trở thành bất khả thi",
+      "loai": "su-pham",
+      "vi_sao": "Đây là đoạn paragraph duy nhất của bài; bài chỉ có một heading và mở bằng conceptTable ngay sau lead một câu. Cơ chế quan trọng nhất (chu kỳ đối soát, vì sao phản hồi khác tiền về, idempotency key) không có đoạn văn giải thích trong thân bài, chỉ có trong explanation câu mở đầu và quiz. Ý 'bất khả thi' lặp gần nguyên văn ở application.secondary.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 conceptTable hoặc làm giàu sections[3] thành 2-3 đoạn có cụm in đậm: chu kỳ đối soát, hai trạng thái, khoá chống trùng; viết lại application.secondary để thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Xử lý thế nào khi người dùng bấm thanh toán hai lần?",
+      "loai": "quiz",
+      "vi_sao": "Khoá chống trùng (idempotency) theo mã tham chiếu được hỏi ở quiz[1] và là đáp án practicePrompt, nhưng thân bài chỉ chạm tới nó qua một câu trong flow ('làm sao cho chạy lại bước này không cấp lần hai'), không giải thích khoá được sinh ở đâu, theo đơn hay theo lần bấm.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[3] hoặc flow.steps[0].detail một câu: mã sinh theo đơn chứ không theo lần bấm, máy chủ từ chối mã đã dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao mỗi giao dịch cần một mã tham chiếu do phía bạn sinh ra?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã, dự đoán đầu ra hay tìm lỗi (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu 'Với dòng (\"T6\", \"failed\", False), mã khởi đầu in gì?'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In thêm 'T4: cấp quyền lợi' - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp expectedOutput từng dòng."
+    },
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Bản sửa nửa vời (chỉ sửa nhánh paid và else, giữ nhánh failed không kiểm granted) vẫn khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Với giao dịch giá trị nhỏ, một khoản cố định vài nghìn đồng có thể ăn phần lớn biên lợi nhuận - cổng nào ở VN 2026-11 tính phí cố định mỗi giao dịch, mức bao nhiêu?",
+    "Thẻ quốc tế: Phí cao hơn, tỷ lệ từ chối cao hơn với thẻ phát hành trong nước - có số liệu nào cho tỷ lệ từ chối thẻ quốc tế phát hành trong nước?",
+    "việc tiền thực sự chuyển sang tài khoản của bạn diễn ra theo một chu kỳ đối soát riêng, thường tính bằng ngày - chu kỳ quyết toán hiện hành của ví/cổng VN (T+1, T+2…)?",
+    "Mọi cổng đều có một cách để hỏi lại trạng thái của một giao dịch - đúng với ví/thẻ; với chuyển khoản trực tiếp thì sao?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập hai trạng thái và flow chuyển khoản nhanh dạy đúng cơ chế đối soát bằng một ví dụ cụ thể, có thất bại trước khi thành công.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp, nhưng thân bài gần như không có văn xuôi giải thích - một lead một câu, một paragraph, một heading."
+}

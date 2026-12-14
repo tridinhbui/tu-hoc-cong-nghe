@@ -1,0 +1,122 @@
+{
+  "slug": "chi-cho-viec-hoc",
+  "id": 374,
+  "unit": "L034-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Hội thảo trong ngành mang lại giá trị lớn nhất ở đâu?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không có một câu nào về hội thảo - chữ \"hội thảo\" chỉ xuất hiện ở tiêu đề. Toàn bộ lập luận (bản ghi xem lại được, giá trị ở trò chuyện bên lề) chỉ có trong explanation của chính câu này. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một đoạn ngắn về hội thảo theo cùng khung mục tiêu → hình thức (gặp người là mục tiêu thứ tư), hoặc thay câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "người ta cân nhắc con số trên hoá đơn và bỏ qua con số lớn hơn",
+      "loai": "su-pham",
+      "vi_sao": "Ý trung tâm của câu mở đầu, diagram và keyTakeaways[0] (thời gian lớn hơn học phí) không được dạy trong thân bài: lead chỉ ám chỉ \"con số lớn hơn\", rồi bài chuyển ngay sang mục tiêu → hình thức. Không có phép tính nào đặt giờ học cạnh học phí.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph với phép tính cụ thể: 50-60 giờ × giá trị một giờ của người học so với học phí, và nói khi nào học phí mới là phần lớn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "nó là phần duy nhất không hoàn lại được",
+      "loai": "ky-thuat",
+      "vi_sao": "Học phí khoá học và lệ phí thi thường cũng không hoàn lại sau khi đã bắt đầu; \"gần như luôn lớn hơn\" cũng không có điều kiện (phụ thuộc vào giá trị một giờ của người học và giá khoá).",
+      "nguon": null,
+      "de_xuat": "Viết \"và nó không lấy lại được\" thay cho \"phần duy nhất\", và nêu điều kiện của so sánh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].nodes.chung-chi.text",
+      "quote": "Chứng chỉ giúp hồ sơ của bạn qua bộ lọc. Công ty hiện tại nghe tin và đề nghị tài trợ lệ phí",
+      "loai": "su-pham",
+      "vi_sao": "Mạch thời gian không khớp: chứng chỉ đã thi xong và hồ sơ đã qua lọc ở nơi khác, rồi công ty hiện tại mới đề nghị tài trợ lệ phí kèm cam kết ở lại - trong lúc người học đang ứng tuyển đi. Nút mở đầu cũng không nói vị trí đó có lọc theo chứng chỉ, trái với chính practicePrompt (\"Xem nơi bạn nhắm tới có yêu cầu chứng chỉ không\").",
+      "nguon": null,
+      "de_xuat": "Nêu rõ trong nút muc-tieu rằng tin tuyển dụng ghi chứng chỉ là điều kiện, và đặt đề nghị tài trợ trước khi thi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Cái thứ nhất cần chứng chỉ và không gì thay thế được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: bộ lọc hồ sơ còn được vượt bằng giới thiệu nội bộ (referral) hoặc kinh nghiệm tương đương ở nhiều nơi; chỉ khi chứng chỉ là yêu cầu bắt buộc (khách hàng, đối tác) thì mới không thay được, như chính quiz[0].explanation nói.",
+      "nguon": null,
+      "de_xuat": "Viết \"khi chứng chỉ là điều kiện bắt buộc thì không gì thay thế được\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Thời điểm đăng ký hợp với chu kỳ ngân sách đào tạo",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"nên cân nhắc thêm gì?\" không giới hạn, và chọn thời điểm theo chu kỳ ngân sách là một cân nhắc hợp lý thật khi công ty chi trả; lời giải không bác bỏ nó. Nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một sai lầm thật (ví dụ \"Không cần cân nhắc gì thêm vì công ty đã trả\") có diễn đạt cụ thể, hoặc giới hạn câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì cần biết sẽ áp dụng vào đâu để chọn nội dung học",
+      "loai": "quiz",
+      "vi_sao": "Một lý do đúng cho việc xác định mục tiêu trước; khác đáp án ở chỗ nói về nội dung thay vì hình thức - khác biệt quá mảnh cho câu hỏi \"Vì sao nên...\".",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu mang một sai lầm rõ hơn, ví dụ nhầm mục tiêu với cấp độ khoá.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Dấu hiệu nào cho thấy một khoản chi cho học đã không hiệu quả?",
+      "loai": "su-pham",
+      "vi_sao": "\"Phép thử ba tháng\" chỉ có ở keyTakeaways, summary và application; thân bài không nhắc tới.",
+      "nguon": null,
+      "de_xuat": "Đưa phép thử ba tháng vào một paragraph trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "đã bàn ở chặng về hợp đồng lao động",
+      "loai": "bien-tap",
+      "vi_sao": "Callout (sections[3].text) gọi cùng chặng là \"chặng về lời mời làm việc\"; hai trường gọi tên khác nhau. Bài liên quan thực là cam-ket-dao-tao-va-rang-buoc (Chặng 14).",
+      "nguon": null,
+      "de_xuat": "Thống nhất một cách gọi, ví dụ \"bài về cam kết đào tạo ở Chặng 14\" (không dùng id).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung \"mục tiêu quyết định hình thức\" rõ và có ích, được feynman và practicePrompt dùng nhất quán.",
+  "giong_van": "Câu gọn, tự nhiên; nhưng thân bài mỏng (một heading) và ý lõi về thời gian chỉ nằm ở các trường bên ngoài thân bài."
+}

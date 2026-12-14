@@ -1,0 +1,122 @@
+{
+  "slug": "giai-phau-mot-su-co-thanh-toan",
+  "id": 1453,
+  "unit": "L062-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Việc này phải làm trước vì nó là việc duy nhất ngăn khối lượng đối soát tiếp tục phình ra",
+      "loai": "dap-an",
+      "vi_sao": "Sai theo chính bài: quiz[1].explanation nói 'Cổng dự phòng cứu được các giao dịch sắp tới'. Chuyển giao dịch mới sang cổng dự phòng cũng chặn nhóm treo ở cổng cũ phình thêm, và còn giữ doanh thu. Nhiễu 'Chuyển ngay sang cổng dự phòng…' vì thế cũng đúng (thậm chí tốt hơn khi có cổng dự phòng), và bài trước (thanh-toan-cho-nguoi-dung-viet-nam) dạy nối cổng thứ hai chính cho tình huống này.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện vào câu hỏi ('chưa có cổng dự phòng') hoặc đổi đáp án thành 'Ngừng gửi giao dịch mới tới cổng hỏng (chặn, hoặc chuyển sang cổng dự phòng) và báo người dùng đừng thử lại'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "độ lớn của nó phụ thuộc vào lưu lượng chứ không vào tốc độ bạn phản ứng",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với chart sections[6] (số treo = phút × lưu lượng × hệ số bấm lại, tăng theo thời gian) và practicePrompt ('mỗi phút để luồng chạy tiếp… đều cộng thêm vào nhóm treo'). Nhóm treo phụ thuộc cả lưu lượng lẫn thời gian tới khi phát hiện và ngắt luồng.",
+      "nguon": null,
+      "de_xuat": "Viết: 'khoảng treo luôn hình thành; độ lớn của nó là lưu lượng nhân với thời gian từ lúc cổng hỏng tới lúc bạn ngắt luồng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Đối soát trước tốn thêm ít phút và giữ cho hai tập hợp tách bạch",
+      "loai": "ky-thuat",
+      "vi_sao": "realWorldExample và comparison nói đối soát hai nghìn giao dịch treo kéo dài ba ngày; quiz[0] nói có công cụ thì còn 'một buổi'. Bảo giữ đóng luồng mới cho tới khi đối soát xong mà gọi đó là 'ít phút' dẫn người học tới quyết định đóng thanh toán hàng giờ. Ngoài ra, mã tham chiếu riêng mỗi giao dịch (bài 1) đã tách được hai tập, nên lý do 'trộn lẫn' yếu.",
+      "nguon": null,
+      "de_xuat": "Phân biệt 'hỏi lại trạng thái hàng loạt' (vài phút, làm trước) với 'đối soát và hoàn tiền' (có thể song song sau khi mở lại); sửa đáp án và lời giải cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Giao dịch mới thất bại rõ - xử lý được",
+      "loai": "ky-thuat",
+      "vi_sao": "Sơ đồ nói giao dịch mới trong lúc sự cố thất bại rõ ràng, còn chart sections[6] và practicePrompt coi mọi giao dịch đến mỗi phút đều thành giao dịch treo. Hai mô hình mâu thuẫn; bài không giải thích khi nào một yêu cầu thành 'thất bại rõ' (lỗi trả về ngay) và khi nào 'treo' (hết thời gian chờ sau khi đã gửi).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích cơ chế: timeout sau khi gửi thì treo, lỗi kết nối trước khi gửi thì thất bại rõ; ngắt mạch sớm biến treo thành thất bại rõ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Đo sự cố bằng thời gian gián đoạn",
+      "loai": "su-pham",
+      "vi_sao": "Bài không có khối paragraph nào; list (sections[2]) và comparison (sections[3]) đứng liền nhau không có đoạn nối (chuẩn mục 2, luật 1). Cơ chế vì sao giao dịch treo (yêu cầu đã gửi, phản hồi mất, không biết bên kia đã trừ tiền chưa) chỉ có ở explanation câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 comparison (lặp realWorldExample) thành paragraph giải thích cơ chế treo và hỏi lại trạng thái.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Một mắt xích hỏng, và mọi thứ dựng trên giả định nó luôn chạy cùng hỏng theo",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa 'giải phẫu sự cố dây chuyền' nhưng bài không dạy cơ chế lan truyền nào (chờ hết thời gian chiếm tài nguyên, ngắt mạch, hàng đợi thử lại); toàn bài chỉ về nhóm giao dịch treo.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi subtitle cho khớp nội dung, hoặc thêm một đoạn về thời gian chờ và ngắt mạch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Ghi toàn bộ yêu cầu và phản hồi với cổng",
+      "loai": "quiz",
+      "vi_sao": "Ghi toàn bộ yêu cầu (lúc gửi) cũng để lại dấu vết cho giao dịch treo, và 'Ghi thay đổi trạng thái theo trình tự' cũng vậy nếu trạng thái 'đã gửi' được ghi trước khi gửi. Hai nhiễu đúng một phần; và ý 'ghi trước khi gửi' không có trong thân bài, chỉ ở keyTakeaways và application.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thành sai lầm rõ: 'Ghi yêu cầu và phản hồi cùng lúc, sau khi nhận được phản hồi'; thêm ý ghi-trước-khi-gửi vào callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items",
+      "quote": "Nhóm thứ ba là toàn bộ chi phí thật của sự cố",
+      "loai": "bien-tap",
+      "vi_sao": "Heading 'Ba nhóm giao dịch' nhưng list có bốn mục, mục cuối là lời bình chứ không phải nhóm; 'toàn bộ chi phí' cũng quá tay khi comparison thừa nhận doanh thu mất là có thật.",
+      "nguon": null,
+      "de_xuat": "Bỏ mục thứ tư khỏi list, đưa ý đó thành câu nối trong một paragraph.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính tay hai biểu thức ở hai đầu thanh trượt (x 0-60, rate 10-100, retry 1-3): hữu hạn, không chia cho 0; retry=1 thì hai đường trùng nhau đúng như caption."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "thanh-toan-cho-nguoi-dung-viet-nam",
+      "noi_dung": "Bài 1 dạy nối cổng thứ hai vì 'Một cổng duy nhất nghĩa là doanh thu về không khi nó hỏng'; bài này khoá 'Chặn luồng giao dịch mới' là việc đầu tiên và coi chuyển sang cổng dự phòng là việc làm sau."
+    }
+  ],
+  "diem_manh": "Đổi thước đo sự cố từ thời gian gián đoạn sang số giao dịch treo là một góc nhìn thật và được dẫn qua aiLab soát báo cáo và chart tương tác.",
+  "giong_van": "Câu chắc, ví dụ sống, nhưng bài không có đoạn văn giải thích nào và vài khẳng định trong lời giải mâu thuẫn với nhau."
+}

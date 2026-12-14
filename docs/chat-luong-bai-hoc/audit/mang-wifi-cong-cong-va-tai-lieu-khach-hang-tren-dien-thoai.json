@@ -1,0 +1,124 @@
+{
+  "slug": "mang-wifi-cong-cong-va-tai-lieu-khach-hang-tren-dien-thoai",
+  "id": 2392,
+  "unit": "L121-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[2]",
+      "quote": "Gửi luôn, vì ứng dụng AI đã mã hoá nên mạng nào cũng như nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "Ứng dụng AI phổ biến gửi dữ liệu qua HTTPS/TLS; khi kết nối không báo lỗi chứng chỉ, nội dung hợp đồng không đọc được trên Wi-Fi quán, nên về mặt lộ nội dung nhiễu này phần lớn đúng. Bài không hề nhắc HTTPS và để kịch bản (bad1, bad2) coi việc tệp 'đi qua mạng chung' là lộ nội dung; lời giải chỉ nói mơ hồ 'không phải ai cũng chắc điều đó'. Người học có mô hình sai: đổi sang dữ liệu di động là xử lý được rủi ro chính.",
+      "nguon": null,
+      "de_xuat": "Dạy thẳng: HTTPS che nội dung trên mọi mạng; rủi ro thật của Wi-Fi công cộng là mạng giả cùng tên, trang đăng nhập lừa, bỏ qua cảnh báo chứng chỉ và ứng dụng không mã hoá. Sửa lời giải câu mở đầu nói đúng phần nào của nhiễu sai (chữ 'mạng nào cũng như nhau').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Mạng có mật khẩu luôn được mã hoá kỹ hơn mạng không mật khẩu",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu cũng đúng: mạng có mật khẩu (WPA2/WPA3) mã hoá đường vô tuyến, mạng mở thông thường thì không, nên một người hiểu Wi-Fi bảo vệ được câu này. Lời giải còn sai thêm khi nói mật khẩu chung 'chỉ kiểm soát việc vào mạng' — nó cũng sinh khoá mã hoá, và với WPA3 người biết mật khẩu vẫn không đọc được lưu lượng của người khác.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng sai lầm thật, vd. 'Mạng có mật khẩu nghĩa là chủ quán đã kiểm tra mọi người dùng'; sửa lời giải: mật khẩu mã hoá với người ngoài, nhưng mọi khách đều có nó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[5].options[2]",
+      "quote": "Khi khách đang ngồi ngay cạnh bạn và có thể nhìn thấy cả màn hình của bạn",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu cũng đúng theo chính thân bài: flow sections[4].steps[4].detail dạy 'Xoay máy hoặc chờ khi họ đi' — chờ chính là hoãn. Lời giải bác nó bằng 'không hẳn hoãn', mâu thuẫn với bài.",
+      "nguon": null,
+      "de_xuat": "Sửa nhiễu thành một lý do hoãn sai thật (vd. 'Khi pin dưới 50%'), hoặc sửa câu hỏi giới hạn vào rủi ro đường mạng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "dữ liệu di động của bạn giống như bạn tự mang đi",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép so quá tay: dữ liệu di động vẫn đi qua nhà mạng và Internet, không phải 'tự mang đi'. Hình ảnh này cùng với việc không nói HTTPS khiến người học tin mạng di động là kênh riêng tuyệt đối, dù quiz[3] lại nói 'không có gì tuyệt đối'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'đi đường của bạn, ít người lạ cùng đường hơn', và nói phong bì được niêm phong (mã hoá) ở cả hai đường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Không đường nào tuyệt đối.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không giải thích vì sao Wi-Fi công cộng rủi ro — 'nhiều người lạ dùng chung' chỉ được nêu, không có cơ chế (mạng giả cùng tên, trang đăng nhập đòi thông tin, ứng dụng/trang không mã hoá). Thiếu cơ chế nên T2 chỉ ở mức nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph hoặc flow 3 bước: kẻ xấu dựng mạng trùng tên → máy tự nối → trang đăng nhập/cảnh báo chứng chỉ; kèm cách nhận biết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.bad1.text",
+      "quote": "Sau này công ty biết bạn dùng ứng dụng AI chưa được duyệt và nhắc nhở bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Kết cục thêm một sự kiện mà lựa chọn không có (lựa chọn chỉ là nối Wi-Fi quán và dán hợp đồng); ở nhánh s2 cùng ứng dụng đó lại được công ty cho phép. Người học không suy ra được hậu quả từ lựa chọn của mình.",
+      "nguon": null,
+      "de_xuat": "Cho hậu quả xuất phát từ chính lựa chọn: dán bản đầy đủ chưa che tên, chưa kiểm quy định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].title",
+      "quote": "Wi-Fi công cộng đơn giản hơn bạn nghĩ",
+      "loai": "bien-tap",
+      "vi_sao": "Bài trùng gần hết với wifi-quan-ca-phe-lam-viec-duoc-gi-khong-nen-lam-gi: cùng tiêu đề feynman, cùng câu mở đầu quán cà phê với mật khẩu Wi-Fi và đáp án 'hẹn gửi khi về văn phòng'. Không mâu thuẫn, nhưng không nối với bài kia bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Cho bài này một góc riêng (che dữ liệu trước khi đưa vào AI, quy định công ty) và dẫn lại bài kia thay vì dạy lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Tự hỏi tài liệu có tên khách, số tiền hay điều khoản chưa công bố không.",
+      "loai": "bien-tap",
+      "vi_sao": "Một heading cho cả bài; scenario → comparison → callout → list → closing không có paragraph nối; list chép lại flow sections[4] và list đứng sát closing.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc đổi thành paragraph; thêm heading dạng mệnh đề (vd. 'Mật khẩu trên bàn không làm mạng thành của bạn').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Công ty có cho đưa tài liệu này vào ứng dụng đó, và ai đứng cạnh nhìn thấy gì",
+      "loai": "quiz",
+      "vi_sao": "Mẹo độ dài: đáp án đúng dài nhất ở câu mở đầu, practicePrompt, quiz[0], quiz[3]; quiz[3] 77 ký tự so với 53–63, practicePrompt 75 so với 53–62, ra khỏi dải ±20%.",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm một nhiễu bằng sai lầm của nó; không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Ứng dụng có mã hoá thì giảm rủi ro nhưng không phải ai cũng chắc điều đó. — Ứng dụng AI phổ biến 2026 có đều dùng HTTPS/TLS không, và khuyến nghị hiện hành (vd. cơ quan an ninh mạng) về Wi-Fi công cộng còn coi mạng công cộng là rủi ro lộ nội dung không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài đặt đúng thứ tự ưu tiên (quy định công ty trước mẹo kỹ thuật) và dạy một thao tác thật có giá trị: che tên và số bằng ký hiệu chung trước khi đưa tài liệu vào AI.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng phần kỹ thuật về mạng chỉ nêu kết luận, không giải thích cơ chế, và cấu trúc khối giống hệt hai bài trước."
+}

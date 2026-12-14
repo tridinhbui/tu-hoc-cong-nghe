@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "bo-nho-va-thu-gom-rac",
+    "scores": {"T1": 2, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 3},
+    "total": 52.5,
+    "critical": false,
+    "ly_do_chinh": "Cơ chế cốt lõi bị nêu sai/quá giản lược không báo trước: bài nói chỉnh tham số hay tăng bộ nhớ 'không đổi lượng việc' và 'ít rác thì dọn nhanh hơn mỗi lần', trái với chính mô hình nó dạy (chi phí nằm ở đối tượng còn sống, nên thu gom thưa hơn là ít việc hơn) và bỏ qua bộ thu gom đồng thời (Go, ZGC); khuyên 'dùng lại vùng đệm' mà không nêu bẫy thăng hạng mà bài 1412 nêu. Thân bài mỏng (hai heading nhãn, cơ chế thế hệ chỉ được nêu), câu 'vài yêu cầu chậm... gần như không dịch được trung bình' lặp ba lần, bài tập p99 sửa một chỉ số và gợi ý cho sẵn đáp án (exercise đã chạy: starter in p99: 12, solution khớp expectedOutput)."
+  }
+]

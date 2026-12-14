@@ -1,0 +1,132 @@
+{
+  "slug": "du-lieu-nao-khong-duoc-dan-vao-ai",
+  "id": 1850,
+  "unit": "L080-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "application.secondary",
+      "quote": "bài 5 nói vì sao báo sớm tốt hơn giấu",
+      "loai": "bien-tap",
+      "vi_sao": "Bài 5 của Chặng 29 là chinh-sach-dung-ai-mot-trang (chính sách một trang); nội dung 'báo sớm hay giấu' nằm ở Bài 7 lo-dan-nham-du-lieu-vao-ai-nam-buoc. Người học đi tìm sẽ không thấy.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bài 7'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn mức dữ liệu",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có một khối paragraph nào: heading → conceptTable → heading → comparison → heading → list → code. Cơ chế quan trọng nhất (vì sao vài cột ghép lại vẫn nhận ra người, vì sao tài khoản cá nhân là rủi ro: huấn luyện, lưu giữ, người rà soát) chỉ được nêu trong ô bảng hoặc trong lời giải quiz[3], không được giải thích trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list ẩn danh giải thích cơ chế ghép cột (ví dụ phòng 12 người chỉ có một trưởng phòng) và một paragraph nối conceptTable với comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Tài khoản cá nhân hay doanh nghiệp",
+      "loai": "bien-tap",
+      "vi_sao": "Ba heading 'Bốn mức dữ liệu' / 'Tài khoản cá nhân hay doanh nghiệp' / 'Ẩn danh hoá trong ba bước' là nhãn, đọc riêng không ra mạch lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, vd. 'Tắt lịch sử chỉ đổi cách lưu, không đổi nơi dữ liệu nằm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Tắt lịch sử không có nghĩa là dữ liệu không rời khỏi công ty.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'tắt lịch sử/xoá vẫn đã rời công ty' xuất hiện ở explanation câu mở đầu, comparison, quiz[1], practicePrompt.explanation, summary.commonMistake và keyTakeaways; closing cũng lặp 'hai giây để dán' của whyItMatters.",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở comparison và quiz; viết lại keyTakeaways/commonMistake theo góc khác (vd. thứ gì thực sự giảm rủi ro).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Hãy sửa vòng lặp để in mỗi người thành một dòng 'NV01 | 25000000'",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chỉ kiểm định dạng f-string {so_thu_tu:02d}; phán đoán cốt lõi của bài (cột nào ghép lại ra người, cột nào cần bỏ) đã được đề bài nói sẵn, nên đầu ra không phụ thuộc vào việc hiểu ẩn danh hoá.",
+      "nguon": null,
+      "de_xuat": "Thêm cột chức danh có một giá trị duy nhất và yêu cầu gộp nhóm, để đầu ra phụ thuộc vào việc nhận ra định danh gián tiếp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Phần lớn sự cố dữ liệu với AI không do hacker, mà do nhân viên tốt bụng muốn làm nhanh.",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định mang tính thống kê ('phần lớn') không có nguồn.",
+      "nguon": null,
+      "de_xuat": "Dẫn nguồn khảo sát hoặc viết thành nhận định có điều kiện.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].caption",
+      "quote": "Prompt mẫu: chỉ đưa cấu trúc và dữ liệu giả",
+      "loai": "bien-tap",
+      "vi_sao": "Caption tả lại mã thay vì nói vì sao (chuẩn mục 4 luật 3): không nói rằng công thức chỉ cần cấu trúc nên kết quả AI trả về áp được nguyên lên bảng thật.",
+      "nguon": null,
+      "de_xuat": "Viết caption nói vì sao bản giả đủ và người học làm gì với công thức nhận về.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Mẫu email chào hỏi là nội bộ nhưng lộ ra cũng không gây hại gì đáng kể.",
+      "loai": "quiz",
+      "vi_sao": "conceptTable của chính bài nói dữ liệu nội bộ 'Chỉ dán vào tài khoản AI công ty', trong khi câu hỏi kèm vế 'không được dán vào công cụ AI chưa được công ty duyệt' — vế này cũng áp vào tài liệu nội bộ. Đáp án vẫn đúng vì câu hỏi hỏi nhóm MẬT, nhưng lời giải nghe như nội bộ thì dán đâu cũng được.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế 'không được dán vào công cụ AI chưa được công ty duyệt' khỏi câu hỏi, hoặc lời giải nói rõ nội bộ vẫn chỉ dán vào tài khoản công ty.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in họ tên kèm lương, khác expectedOutput — starter trượt đúng như mong đợi."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng 'NV01 | 25000000\\nNV02 | 18000000\\nNV03 | 32000000'."
+    },
+    {
+      "where": "sections[8] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Prompt dạng text; kiểm số: bảo hiểm 2.625.000 = 10,5% × 25.000.000, khớp tỷ lệ BHXH+BHYT+BHTN người lao động."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nội dung có thể được dùng để huấn luyện mô hình; tắt lịch sử thì dữ liệu vẫn nằm trên máy chủ nhà cung cấp. — mặc định huấn luyện trên tài khoản cá nhân và thời hạn lưu khi tắt lịch sử của các công cụ phổ biến còn đúng ở 2026-11 không?",
+    "Có hợp đồng về lưu trữ, thường cam kết không huấn luyện — điều khoản gói doanh nghiệp hiện hành của ChatGPT/Gemini/Copilot.",
+    "kỹ sư ở bộ phận bán dẫn của Samsung đã dán mã nguồn nội bộ để nhờ ChatGPT tìm lỗi, và dán nội dung cuộc họp để nhờ tóm tắt — đối chiếu với bài báo gốc (Economist Korea, 2023).",
+    "Phần lớn sự cố dữ liệu với AI không do hacker, mà do nhân viên tốt bụng muốn làm nhanh. — có khảo sát nào làm căn cứ?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống bảng lương và email từ chối nhà cung cấp rất sát việc thật, và quiz[3] dạy đúng ý định danh gián tiếp bằng ví dụ cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ thuật ngữ gốc trong bảng; nhưng thân bài toàn khối liệt kê dưới heading nhãn nên nghe như mục lục hơn là lời giải thích."
+}

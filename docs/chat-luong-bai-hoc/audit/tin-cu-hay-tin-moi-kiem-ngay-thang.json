@@ -1,0 +1,111 @@
+{
+  "slug": "tin-cu-hay-tin-moi-kiem-ngay-thang",
+  "id": 2307,
+  "unit": "L112-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Sau 4 năm, sai lệch tối thiểu so với số hiện nay là bao nhiêu?",
+      "loai": "ky-thuat",
+      "vi_sao": "1,08^4 = 1,3605 nên số hiện nay cao hơn số cũ khoảng 36% tính trên số cũ; nhưng 'sai lệch so với số hiện nay' theo cách đọc thông thường lấy số hiện nay làm gốc thì là 1 − 1/1,36 ≈ 26,5%. Chữ 'tối thiểu' cũng không có căn cứ: với giả định tăng đều 8% thì độ lệch là đúng 36%, không phải mức tối thiểu. Đáp án được khoá vẫn là phương án hợp lý nhất trong bốn, nên không ai bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'số hiện nay cao hơn số năm 2019 khoảng bao nhiêu phần trăm?' và bỏ chữ 'tối thiểu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].yLabel",
+      "quote": "Độ lệch so với số hiện nay (%)",
+      "loai": "ky-thuat",
+      "vi_sao": "Biểu thức 100 * ((1 + rate / 100) ^ x - 1) đo mức số hiện nay vượt số cũ, tính trên số cũ. Ở rate 20%, x = 6 biểu đồ cho 198,6% 'lệch so với số hiện nay' — điều không thể nếu gốc là số hiện nay (số cũ nhỏ hơn thì lệch tối đa 100%).",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn trục thành 'Số hiện nay cao hơn số cũ (%)' và sửa caption tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Của 2022, vì số liệu thường được đăng chậm hơn thực tế một năm",
+      "loai": "quiz",
+      "vi_sao": "Lý do ghi trong phương án ('đăng chậm hơn thực tế một năm') nếu đúng thì suy ra số liệu của 2020, không phải 2022; số liệu mới hơn ngày đăng là điều không thể, nên phương án bị loại ngay. Nhiễu không mang phép suy luận sinh ra nó (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Của 2020, vì số liệu thường được đăng chậm hơn thực tế một năm' — một suy đoán có lý nhưng không có căn cứ trong trang, đúng điều lời giải bác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "4%, vì chia đôi mức tăng hằng năm cho nửa kỳ cho mức sai lệch",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học thật mắc, và chính lời giải thừa nhận 'Hai đáp án kia không dựa trên phép tính nào'. Câu tính toán duy nhất của bài còn lại hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm có phép tính, ví dụ 'Khoảng 26%, vì 1 − 1/1,36' nếu câu hỏi đổi gốc, hoặc '40%, vì 1,08 mũ 5' (đếm nhầm số năm 2019→2023).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba ngày cần phân biệt",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading-nhãn và không có paragraph nào: list → chart → comparison đứng liền không có đoạn nối, phần lãi gộp (vì sao 36% chứ không 32%) mà quiz[3] hỏi chỉ hiện qua biểu đồ; lý do AI nói 'mới nhất' mà không đáng tin (dữ liệu huấn luyện có điểm cắt) chỉ có trong lời giải quiz[2].",
+      "nguon": null,
+      "de_xuat": "Thay comparison bằng một paragraph nối: vì sao thời điểm đo mới là tuổi của số, vì sao độ lệch cộng dồn theo kiểu lãi kép, và vì sao AI không tự biết số của mình cũ tới đâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Mỗi con số có một ngày sinh; ghi nó cạnh con số.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng feynman.oneLiner ('Mỗi con số có một ngày sinh; biết ngày đó trước khi dùng.') và summary.keyIdea; 'theo nguồn X, năm Y' lặp ở tám chỗ; keyTakeaways[0] gần nguyên văn subtitle.",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc nhìn mới, ví dụ ghi năm cạnh số là để người đọc tự đánh giá thay vì tin bạn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "Nhờ AI viết đoạn cho bản chào giá 2024.",
+      "loai": "thoi-diem",
+      "vi_sao": "Bối cảnh 'bản chào giá 2024' đã cũ hai năm so với thời điểm học (2026-11); trong một bài dạy kiểm độ mới của số liệu, mốc năm cũ dễ gây nhầm phép tính 'ba năm'.",
+      "nguon": null,
+      "de_xuat": "Dùng mốc tương đối ('bản chào giá năm nay', số đo cách đây ba năm) hoặc cập nhật mọi mốc năm cùng lúc.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính bằng python3: rate 8, x 4 → 36,05%; rate 20, x 6 → 198,6%; rate 0 → 0%. Không NaN ở hai đầu thanh trượt; khớp đáp án quiz[3] nhưng lộ lỗi nhãn trục."
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "1,08^4 = 1,36049 ≈ 1,36; 8% × 4 = 32% ở options[1] cũng đúng phép tính."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt ngày đăng, ngày cập nhật và thời điểm đo là một khái niệm thật và hữu ích, có aiLab spotError và biểu đồ cho thấy độ lệch tích luỹ.",
+  "giong_van": "Câu ngắn, ví dụ bản chào giá tự nhiên; thiếu đoạn văn nối, chủ yếu là list và bảng."
+}

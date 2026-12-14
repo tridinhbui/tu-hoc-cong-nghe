@@ -1,0 +1,16 @@
+{
+  "unit": "L008-1",
+  "claims": [
+    {
+      "slug": "kiem-ke-tai-san-so-va-be-mat-tan-cong",
+      "where": "whyItMatters; sections[0].text; summary.keyIdea",
+      "quote": "Phần lớn lỗ hổng bị khai thác nằm ở những thứ không có trong danh sách nào",
+      "claim": "Đa số lỗ hổng bị khai thác nằm ở tài sản không được kiểm kê",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm thành nhận định định tính, ví dụ: 'Nhiều vụ khai thác bắt đầu từ những thứ không có trong danh sách nào', hoặc dẫn một số liệu cụ thể có nguồn (ghi rõ đó là tỷ lệ tổ chức bị tấn công qua tài sản không được quản lý, không phải tỷ lệ lỗ hổng).",
+      "ghi_chu": "Không tra được nguồn: đã hết hạn mức WebSearch của lượt chạy ngay ở truy vấn đầu, nên không mở được nguồn nào và không ghi URL. Theo hiểu biết sẵn có (chưa kiểm lại): các khảo sát hay được trích (vd. ESG/Randori 2022) đo TỶ LỆ TỔ CHỨC từng bị tấn công qua tài sản không rõ hoặc không được quản lý (~70%), chứ không đo tỷ lệ lỗ hổng bị khai thác. DBIR của Verizon không phân loại vụ vi phạm theo việc tài sản có được kiểm kê hay không. Vì vậy cách nói 'phần lớn lỗ hổng bị khai thác' mạnh hơn những gì các số liệu phổ biến chứng minh. Cần tra lại khi có hạn mức tìm kiếm."
+    }
+  ]
+}

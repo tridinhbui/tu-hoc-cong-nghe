@@ -1,0 +1,61 @@
+{
+  "unit": "L104-2",
+  "claims": [
+    {
+      "slug": "freelancer-nhan-hay-tu-choi-mot-viec-moi",
+      "where": "sections[7].text (cũng có ở sections[4].steps[1].detail)",
+      "quote": "Đừng để AI cộng chia giá theo giờ; hãy tự tính hoặc dùng bảng tính.",
+      "claim": "Trợ lý AI không đủ tin để làm phép chia giá theo giờ, nên phải cấm hẳn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth", "trich": "can produce incorrect or misleading outputs"},
+        {"url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt", "trich": "writes and runs Python code in a stateful Jupyter notebook environment"}
+      ],
+      "de_xuat": "Giữ ý kiểm lại nhưng bỏ lệnh cấm tuyệt đối, ví dụ: 'Nếu nhờ AI tính, bắt nó ghi từng phép tính rồi tự kiểm lại bằng bảng tính hoặc máy tính.'",
+      "ghi_chu": "Không có nguồn chính thức nào đo tỷ lệ nhầm của phép chia đơn giản ở 2026-11. Tài liệu OpenAI vừa nói đầu ra có thể sai, nên kiểm lại, vừa nói công cụ chạy mã giúp tính chính xác. Vì vậy lời khuyên tự kiểm là hợp lý, còn mức 'cấm hẳn' thì quá tay. Đã hết hạn mức WebSearch nên chỉ mở trực tiếp trang trợ giúp chính thức."
+    },
+    {
+      "slug": "freelancer-du-an-nho-mau-tin-nhan-dau-vao-cho-khach-moi",
+      "where": "sections[12].text",
+      "quote": "AI không tự nhớ giọng bạn qua các cuộc trò chuyện, nên bạn cần đưa lại.",
+      "claim": "Trợ lý AI phổ biến không nhớ gì giữa các cuộc trò chuyện.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context", "trich": "memory on by default for Free, Pro, Max (individual plans)"},
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "ChatGPT can remember relevant preferences and details from your chats"},
+        {"url": "https://support.google.com/gemini/answer/15637730", "trich": "The memory of your past Gemini chats"}
+      ],
+      "de_xuat": "Đổi thành: 'Bộ nhớ của AI (nếu đang bật) không giữ chắc giọng văn của bạn, nên dán lại ba câu mẫu vào prompt mỗi lần.' Lời khuyên dán câu mẫu vẫn đúng.",
+      "ghi_chu": "Ở 2026-11, Claude bật bộ nhớ mặc định cho gói cá nhân, ChatGPT có saved memories và reference chat history, Gemini có bộ nhớ chat cũ. Câu 'không tự nhớ' là sai về sự kiện. Cách làm đi kèm (đưa lại câu mẫu) vẫn có ích, nên mức thiệt hại cho người học thấp. Trích dẫn Claude đã được diễn ý từ trang hỗ trợ."
+    },
+    {
+      "slug": "freelancer-du-an-nho-mau-tin-nhan-dau-vao-cho-khach-moi",
+      "where": "quiz[3].explanation (ý tương tự ở quiz[1].explanation)",
+      "quote": "và AI không tự học giọng bạn giữa các cuộc trò chuyện.",
+      "claim": "AI không ghi nhớ hay học được gì giữa các cuộc trò chuyện.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context", "trich": "memory on by default for Free, Pro, Max (individual plans)"},
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "ChatGPT can remember relevant preferences and details from your chats"}
+      ],
+      "de_xuat": "Đổi lý do bác phương án [0] sang điều vẫn đúng: 'và trông vào bộ nhớ của AI cho lần sau không sửa được tin nhắn sai giọng bạn sắp gửi lần này.' Phương án [0] vẫn sai, chỉ cần đổi lý do.",
+      "ghi_chu": "Đáp án được chọn không đổi. Phương án [0] ('Để AI tự học cách xưng hô sau vài lần nên lần này cứ dùng đã') vẫn là lựa chọn sai vì bản lần này đi ra với giọng sai. Lý do trong explanation thì dựa trên một sự kiện đã lỗi thời."
+    },
+    {
+      "slug": "freelancer-tinh-gia-tu-gio-lam-that-cua-ban",
+      "where": "quiz[2].explanation",
+      "quote": "AI có thể nhầm khi nhân chuỗi nhiều bước dù câu chữ nghe trôi chảy.",
+      "claim": "AI có thể làm sai phép tính nhiều bước mà vẫn nghe tự tin, nên phải kiểm lại.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth", "trich": "sound confident—even when it's wrong"}
+      ],
+      "de_xuat": "Giữ nguyên. Nếu muốn, thêm: 'kể cả khi AI dùng công cụ tính, vẫn kiểm từng bước.'",
+      "ghi_chu": "Câu dùng chữ 'có thể' và gắn với việc kiểm lại, nên đúng với hướng dẫn chính thức ('Always verify ... data'). Không tìm được số liệu chính thức về mức độ thường gặp ở 2026-11. Mô tả trong sections[9].nodes.bad_trust ('AI đã nhân nhầm phần dự phòng') là một tình huống minh họa, không phải khẳng định sự kiện."
+    }
+  ]
+}

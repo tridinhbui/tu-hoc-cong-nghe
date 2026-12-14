@@ -1,0 +1,106 @@
+{
+  "slug": "song-song-va-dong-thoi",
+  "id": 152,
+  "unit": "L010-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "thêm luồng cho một việc bị chặn bởi chờ đợi",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới làm sai: luồng là một cơ chế đồng thời, và với việc bị chặn bởi I/O, tăng số luồng trong pool là cách chuẩn để tăng thông lượng khi phía sau không có tài nguyên hạn (8 luồng mỗi yêu cầu chờ 100 ms phục vụ 80 yêu cầu/giây, 64 luồng phục vụ 640). Tài liệu Python khuyên dùng threading cho việc I/O-bound. Thêm luồng chỉ vô ích khi nút thắt là một tài nguyên có hạn - điều summary.commonMistake nói đúng. Bài đồng nhất 'thêm luồng' với 'thêm sức tính toán/song song'.",
+      "nguon": null,
+      "de_xuat": "Viết 'thêm lõi cho một việc bị chặn bởi chờ đợi', hoặc 'thêm luồng khi nút thắt là một tài nguyên có hạn ở phía sau'; thêm một câu ở thân bài nói luồng là công cụ của cả hai cách.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nếu nó rảnh trong khi mọi thứ chậm thì bạn đang chờ",
+      "loai": "ky-thuat",
+      "vi_sao": "Mức dùng CPU tổng của máy che khuất một lõi đã bão hoà: tiến trình Python bị GIL hay vòng sự kiện Node một luồng chạy 100% một lõi trên máy 8 lõi chỉ hiện khoảng 12,5% - đúng con số 12% trong scenario - mà vẫn bị chặn bởi tính toán. Người học làm theo bài sẽ kết luận 'đang chờ' và đi sai hướng. quiz[2] và feynman.oneLiner dựa trên cùng quy tắc.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: nhìn CPU theo từng lõi và theo từng luồng/tiến trình (top -H, py-spy), không chỉ con số tổng; một luồng ở 100% là đang tính dù máy trông rảnh.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Giảm số truy vấn mỗi yêu cầu hoặc mở rộng nguồn kết nối",
+      "loai": "quiz",
+      "vi_sao": "Cách sửa này chỉ được dạy ở nút kết thúc tim_ra_cua của scenario; thân bài (callout) chỉ chỉ ra nút thắt chứ không nói phải làm gì. 'Nguồn kết nối' là dịch tự chế của connection pool, trong khi scenario dùng 'pool' - hai tên cho một khái niệm. Mở rộng pool cũng chỉ giúp khi cơ sở dữ liệu chịu được thêm kết nối.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout sections[4]: nới pool trong giới hạn cơ sở dữ liệu chịu được hoặc giảm số truy vấn mỗi yêu cầu; thống nhất dùng 'connection pool (nhóm kết nối)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].left.text",
+      "quote": "bỏ việc đang chờ xuống, nhận việc khác, quay lại khi có kết quả",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế đồng thời chỉ được nêu, không giải thích: ai bỏ việc xuống (bộ lập lịch của hệ điều hành với luồng, vòng sự kiện với async), vì sao một lõi phục vụ được hàng nghìn kết nối. Bài không có đoạn mã nào cho thấy mười lần chờ 0,1 giây chạy đồng thời mất 0,1 giây chứ không phải 1 giây.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code python runnable với asyncio.gather (hoặc ThreadPoolExecutor) đo thời gian chờ tuần tự và đồng thời, kèm một đoạn chạy CPU-bound cho thấy đồng thời không nhanh hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Chờ nhiều thì đồng thời, tính nhiều thì song song.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép nguyên văn summary.formula; keyTakeaways[0] trùng nguyên văn đáp án quiz[0]; câu chuyện 8 lên 64 luồng xuất hiện ở realWorldExample, callout, practicePrompt và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ 'cả hai đều không chữa được một cánh cửa hẹp ở phía sau'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Câu hỏi đầu tiên",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn; cùng 'Cả hai đều có giá', đọc riêng heading không ra mạch lập luận. Bài mở bằng comparison định nghĩa trước khi có trực giác.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'Bộ xử lý rảnh mà vẫn chậm nghĩa là bạn đang chờ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.tang_nua.text",
+      "quote": "độ trễ phân vị cao nhất tăng gấp nhiều lần",
+      "loai": "bien-tap",
+      "vi_sao": "'Phân vị cao nhất' đọc như giá trị lớn nhất; ý là độ trễ đuôi (p99).",
+      "nguon": null,
+      "de_xuat": "Viết 'độ trễ ở phân vị cao (p99) tăng gấp nhiều lần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mọi nút tới được từ chan_doan, mọi nhánh kết thúc bằng ending, không vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario chẩn đoán bằng số liệu cụ thể (200 yêu cầu/giây, CPU 12%, pool 10 kết nối) dạy đúng thói quen đo trước khi đổi.",
+  "giong_van": "Câu ngắn và rõ, phép ẩn dụ quán cà phê tốt, nhưng bài mỏng về cơ chế và lặp lại cùng một câu chuyện ở bốn trường."
+}

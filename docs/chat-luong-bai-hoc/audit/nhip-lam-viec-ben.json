@@ -1,0 +1,146 @@
+{
+  "slug": "nhip-lam-viec-ben",
+  "id": 383,
+  "unit": "L035-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì cơ thể cần vận động để tránh các vấn đề về tư thế và tuần hoàn máu",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vì sao nghỉ ngắn giữa các phiên làm việc lại quan trọng?\" không giới hạn ở lý do nhận thức, và chính explanation thừa nhận \"Vận động cũng là lý do thật và nó nối với bài trước\". Người học chọn phương án này là đúng theo lời giải mà vẫn bị chấm sai: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một lý do sai thật (vd. nghỉ ngắn để xử lý tin nhắn tồn - điều bài nói là KHÔNG phải nghỉ), hoặc đổi câu hỏi thành \"lý do chính về mặt nhận thức\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3]",
+      "quote": "Vì khả năng tập trung giảm dần trong một phiên, và nghỉ ngắn nạp lại được phần đó",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một dòng \"Nghỉ ngắn giữa các phiên, và nghỉ phải THẬT SỰ nghỉ\" ở sections[8]; cơ chế đáp án (tập trung giảm dần trong phiên, nghỉ nạp lại) không được dạy ở đâu trong sections. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sau list ở mục \"Bảo vệ khối\" một hai câu giải thích vì sao tập trung suy giảm trong một phiên và vì sao nghỉ phải là nghỉ thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "giả sử một ngày có 6 giờ có thể tập trung sâu",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy (callout, quiz[1], keyTakeaways[1]) rằng tập trung sâu chỉ \"vài giờ mỗi ngày\" và quiz[1] chấm \"Khoảng sáu giờ\" là phương án sai, nhưng biểu đồ lại lấy 6 giờ làm mốc. Người học thấy hai con số mâu thuẫn trong cùng bài. Ngoài ra ở x = 0 đường \"Gom họp thành một khối\" (6 - r/60) thấp hơn đường \"Bị ngắt rải rác\" (6), một hình ảnh ngược với thông điệp.",
+      "nguon": null,
+      "de_xuat": "Đổi mốc biểu đồ về 4 giờ (khớp \"vài giờ\"), và cho đường gom họp bắt đầu từ x = 1 hoặc nói rõ trong caption rằng gom họp được tính là một lần ngắt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Trong công việc chân tay, thêm giờ thì thêm sản lượng khá thẳng.",
+      "loai": "nguon",
+      "vi_sao": "Đây là tương phản mở đầu cơ chế của cả bài nhưng không có nguồn, và nghiên cứu hay được dẫn nhất về giờ làm dài (Pencavel, trên công nhân xưởng đạn - công việc chân tay) lại cho thấy sản lượng tăng chậm dần và gần như phẳng ở giờ làm rất dài. Cùng loại: explanation câu mở đầu viện dẫn \"các đo lường trong ngành\" mà không nói đo lường nào. Quá đơn giản hoá có thể dẫn người học tin rằng giờ dài chỉ có hại với dân văn phòng.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế khẳng định chân tay tăng thẳng, hoặc nói \"kể cả công việc chân tay cũng giảm dần, còn công việc tư duy thì thêm cái giá phải sửa lỗi\"; dẫn một nghiên cứu cụ thể thay cho \"các đo lường trong ngành\".",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Đặt ra quy định chung cho cả đội về khung giờ không được phép trao đổi với nhau",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi \"hiệu quả nhất\", và một khung giờ yên tĩnh chung cho cả đội chính là một khối liền mạch được đội thoả thuận - điều đáp án và list sections[8] khen (\"Khối thì thoả thuận được với đội\"). Explanation chỉ bác \"tắt thông báo cả ngày\", không nói vì sao phương án này sai. Người hiểu bài có thể bảo vệ nó.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một cách sai rõ (vd. dồn hết việc khó vào cuối ngày sau khi họp xong), hoặc giải thích trong explanation vì sao quy định cứng cho cả đội kém hơn khối cá nhân.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1]",
+      "quote": "Vài giờ, và con số này khá ổn định dù tổng thời gian làm việc dài bao nhiêu",
+      "loai": "nguon",
+      "vi_sao": "Câu hỏi nhớ một con số chưa có nguồn trong bài; nhiễu \"có thể tăng dần lên nếu luyện tập\" lại gần với quan điểm phổ biến (năng lực làm việc sâu rèn được). Phương án đúng hợp lý nếu hiểu \"ổn định\" theo độ dài ngày làm, nhưng bài không nói rõ điều kiện đó trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Dẫn nguồn cho \"vài giờ\", và nói rõ \"ổn định\" là theo độ dài ngày làm chứ không phải không rèn được; cân nhắc đổi câu này sang câu áp dụng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nghề này trả công cho tư duy chứ không cho thời gian có mặt, nhưng gần như mọi thói quen làm việc lại được xây quanh thời gian có mặt.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này trùng nguyên văn với whyItMatters và gần trùng summary.keyIdea; câu \"giờ thứ mười một tạo ra mã mà giờ thứ nhất của ngày hôm sau phải sửa\" lặp ở explanation, sections[3], keyTakeaways[0]; closing.lines[0] chép lại quiz[4].options[3]; realWorldExample.description chép comparison + sections[6]. Vi phạm luật \"mỗi ý xuất hiện một lần\".",
+      "nguon": null,
+      "de_xuat": "Viết lại callout và closing để thêm góc nhìn mới; cho realWorldExample một tình huống cụ thể thật thay vì nhắc lại comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "Việc lấy lại trạng thái tập trung sâu mất lâu hơn nhiều lần so với bản thân lần ngắt.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế trung tâm của bài (vì sao lấy lại tập trung tốn thời gian, vì sao giới hạn vài giờ) chỉ được nêu, không giải thích từng bước: không nói trạng thái tập trung là gì (giữ ngữ cảnh bài toán trong đầu), vì sao bị ngắt thì mất, khi nào quy tắc không áp dụng. Không có callout sai lầm thường gặp trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích cơ chế (ngữ cảnh làm việc trong đầu phải dựng lại) và một callout \"Sai lầm thường gặp\" (vd. lấp khoảng 40 phút bằng việc sâu rồi bỏ dở).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[9].hints[1]",
+      "quote": "Khoảng trống còn lại là cuoi - moc; so nó với dai bằng max.",
+      "loai": "quiz",
+      "vi_sao": "Starter đã có comment \"TODO: còn khoảng trống từ cuộc họp cuối tới giờ tan làm\" và gợi ý thứ hai cho nguyên dòng cần viết; bài tập sửa bằng một dòng chép từ gợi ý, không đòi hiểu gì thêm. Ngoài ra hàm sai khi các cuộc họp chồng nhau ([(9,12),(10,11)] cho 6 thay vì 5) mà bài không nêu giả định.",
+      "nguon": null,
+      "de_xuat": "Bỏ TODO lộ đáp án, để gợi ý nói ý chứ không cho mã; thêm một ngày có họp chồng nhau hoặc họp tràn qua giờ tan để bài tập đòi hiểu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "đó là lý do nó là thay đổi rẻ nhất trong bốn cách",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi \"cải thiện nhiều nhất\" còn lời giải lập luận \"rẻ nhất\"; phương án chuyển họp sang văn bản không được bác. \"Gom lại không tốn thêm gì của ai\" cũng không đúng hẳn - người khác phải dời lịch.",
+      "nguon": null,
+      "de_xuat": "Lập luận theo tiêu chí câu hỏi (độ dài khối liền mạch tạo ra) và nói vì sao chuyển sang văn bản vẫn để lại việc cắt vụn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài trước về thân thể trong lúc làm việc.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu thiếu động từ (\"Bài trước nói về...\"), đọc cụt; heading \"Hai con số khác nhau\" và \"Chi phí của việc bị cắt vụn\" là nhãn hơn là mệnh đề.",
+      "nguon": null,
+      "de_xuat": "\"Bài trước nói về thân thể trong lúc làm việc.\"; đổi heading thành mệnh đề, vd. \"Giờ có mặt không phải giờ làm được việc\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[9] exercise.starter", "ket_qua": "khop", "ghi_chu": "In \"Họp rải rác: 1 giờ liền\\nHọp gom lại: 0 giờ liền\" - khác expectedOutput, starter trượt như yêu cầu."},
+    {"where": "sections[9] exercise.solution", "ket_qua": "khop", "ghi_chu": "In đúng expectedOutput \"Họp rải rác: 2 giờ liền\\nHọp gom lại: 5 giờ liền\". Thử thêm họp chồng nhau [(9,12),(10,11)] cho 6 (đúng ra 5) - ngoài phạm vi kiểm."},
+    {"where": "sections[10] chart.series", "ket_qua": "khop", "ghi_chu": "Tính tay r = 10, 20, 30 trên x = 0..10: không NaN, không âm; đường gom họp nằm dưới đường rải rác ở x = 0."}
+  ],
+  "cau_can_tra_nguon": [
+    "Số giờ tập trung sâu thật sự mà một người duy trì được là vài giờ mỗi ngày, và con số đó khá ổn định dù bạn ngồi bao lâu. — có nghiên cứu nào đo con số này và tính ổn định của nó không?",
+    "Đây là lý do các đo lường trong ngành cho thấy làm thêm giờ kéo dài không tăng được tổng sản lượng — đo lường nào, ở ngành phần mềm hay ngành khác?",
+    "Trong công việc chân tay, thêm giờ thì thêm sản lượng khá thẳng. — mâu thuẫn với kết quả về giờ làm dài ở công nhân sản xuất (Pencavel) hay không?",
+    "Việc lấy lại trạng thái tập trung sâu mất lâu hơn nhiều lần so với bản thân lần ngắt. — số liệu thời gian phục hồi sau gián đoạn là bao nhiêu theo nghiên cứu gốc?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập tính khối trống dài nhất và kịch bản năm cuộc họp biến luận điểm gom họp thành con số và lựa chọn người học áp dụng được ngay vào lịch của mình.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng cùng vài câu then chốt lặp lại ở năm sáu trường và cơ chế chủ yếu được khẳng định thay vì giải thích."
+}

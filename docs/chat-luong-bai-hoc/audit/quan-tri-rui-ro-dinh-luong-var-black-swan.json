@@ -1,0 +1,154 @@
+{
+  "slug": "quan-tri-rui-ro-dinh-luong-var-black-swan",
+  "id": 804,
+  "unit": "L038-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Cách hiểu đầu thì không có gì sai cả",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí ('Cách hiểu đầu'), trong khi balanceLessonQuizzes đảo thứ tự; trong tệp dựng hiện tại đáp án đúng nằm ở vị trí cuối (correct: 3), còn vị trí đầu là 'tải trong năm đó thấp hơn mức thiết kế'. Người học đọc lời giải sẽ hiểu ngược.",
+      "nguon": null,
+      "de_xuat": "Gọi đáp án bằng nội dung: 'Cách hiểu mười hai tháng chưa đủ dài thì không có gì sai cả…'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Hệ thống bền, hoặc phép đo đang có lỗi",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi là 'Hai cách hiểu nào cùng khớp với dữ liệu đó?' - cả ba phương án nhiễu (tải thấp, phép đo lỗi, sự cố không được ghi nhận) đều khớp với dữ liệu 'mười hai tháng không có sự cố lớn'. Lời giải bảo vệ đáp án bằng một tiêu chí khác (không kiểm được từ trong dữ liệu) mà câu hỏi không nêu; và câu 'Ba cách hiểu kia đều giả định có gì đó sai' cũng sai với phương án 'tải thấp hơn mức thiết kế', vốn không giả định gì sai. Người hiểu bài bảo vệ được cả ba nhiễu.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Cách hiểu nào KHÔNG thể loại trừ bằng cách kiểm tra chính dữ liệu đó?' để khớp với lời giải, và sửa câu 'đều giả định có gì đó sai'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].variables[2].description",
+      "quote": "Con số duy nhất mô tả phần đuôi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối và tự mâu thuẫn: sections[2] vừa bảo 'phải nhìn giá trị lớn nhất, hoặc phân vị 99,9', và practicePrompt dùng p99,9 để đọc độ dày của đuôi. Phân vị cao (p99,9, p99,99) và trung bình của phần đuôi cũng mô tả phần đuôi; max chỉ là một điểm, nhạy với một mẫu đơn lẻ. Cùng khẳng định lặp ở closing[0] và quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết 'Con số duy nhất trong ba con số này nói về phần đuôi; muốn mô tả nó kỹ hơn thì thêm p99,9 hoặc trung bình của 1% chậm nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "xác suất họ gặp ít nhất một yêu cầu chậm là khoảng sáu mươi ba phần trăm",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số 63% (= 1 − 0,99^100, đã tính lại) chỉ đúng khi các yêu cầu chậm độc lập với nhau. Thân bài không nêu giả định này (chỉ bài tập và chú thích biểu đồ nêu); thực tế yêu cầu chậm thường dồn theo máy, theo thời điểm, theo người dùng, nên tỷ lệ phiên bị ảnh hưởng có thể thấp hơn nhiều mà số người bị ảnh hưởng nặng lại cao hơn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'nếu các yêu cầu chậm độc lập - thực tế chúng hay dồn cục, nên con số thật có thể thấp hơn nhưng dồn vào ít người hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì nó khó dùng để đặt cam kết do không có cách nào dự đoán được giá trị của kỳ sau",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này là hệ quả trực tiếp của việc 'nhiễu và dao động mạnh giữa các kỳ' (đáp án đúng); người hiểu bài có thể bảo vệ nó. Lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật, ví dụ 'Vì giá trị lớn nhất luôn bằng p99,9 nên hiển thị là thừa'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Chi phí để phòng ngừa kịch bản này so với thiệt hại ước tính nếu nó thực sự xảy ra",
+      "loai": "quiz",
+      "vi_sao": "So chi phí phòng ngừa với thiệt hại là câu hỏi chính đáng trong quản trị rủi ro và không cần biết xác suất để đặt ra; lời giải chỉ bác bỏ các câu hỏi về xác suất, không nói vì sao câu này sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhiễu dựa vào xác suất, hoặc nói rõ trong lời giải rằng câu này ngầm cần xác suất để ra quyết định.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Phép đo p99,9 chưa đủ mẫu nên con số 12 giây nhiều khả năng là một giá trị ngoại lai",
+      "loai": "quiz",
+      "vi_sao": "Đủ mẫu là mối lo có thật với p99,9 (bài do-luong-va-phan-vi dạy chính điều này), và lời giải không bác bỏ phương án này - nó chỉ khẳng định đuôi dày. Với đề không nói số mẫu, người hiểu bài có thể chọn nó.",
+      "nguon": null,
+      "de_xuat": "Thêm số mẫu vào đề (vd. 'trên 2 triệu yêu cầu') để loại khả năng thiếu mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Định lượng rủi ro hệ thống",
+      "loai": "bien-tap",
+      "vi_sao": "Slug 'quan-tri-rui-ro-dinh-luong-var-black-swan' hứa VaR và black swan, nhưng bài không nhắc VaR lần nào; nội dung thật là đọc phân vị độ trễ và rủi ro chưa quan sát. Người tìm bài theo tên sẽ lạc.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề/phụ đề nói rõ 'phân vị độ trễ và rủi ro chưa xảy ra', hoặc nối rõ phân vị độ trễ với VaR (VaR cũng là một phân vị và cũng im lặng về phần đuôi).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].title",
+      "quote": "Ba con số nên đứng cạnh nhau",
+      "loai": "bien-tap",
+      "vi_sao": "Khối có bốn biến (p50, p99, max, n) nhưng tiêu đề nói 'Ba con số'.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề hoặc tách n ra khỏi khối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].nodes.bao_dat.text",
+      "quote": "bạn chỉ có con số trung bình để đối đáp",
+      "loai": "bien-tap",
+      "vi_sao": "Con số trên bảng ở kịch bản là phân vị 99, không phải trung bình.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'chỉ có con số phân vị 99 để đối đáp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 1.0% / 10.0% / 100.0% - trượt đúng như thiết kế (phép nhân n*p)."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 1.0% / 9.6% / 63.4%, khớp expectedOutput."
+    },
+    {
+      "where": "sections[13] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "(1-(1-p/100)^x)*100 hữu hạn trên toàn miền p 0,1–5, x 0–300."
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "12000/800 = 15, khớp 'gấp mười lăm lần'; quiz[1] 1−0,99^100 = 0,634; căn bậc hai của 0,01 = 0,1 khớp nhiễu 10%."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mạch lập luận rõ từ 'phân vị là ranh giới' tới 'đơn vị phiên khác đơn vị yêu cầu' tới 'phần chưa xảy ra không có mặt trong phép đo', với bài tập starter dùng đúng sai lầm n×p.",
+  "giong_van": "Câu ngắn, tự nhiên, heading là mệnh đề; vài khẳng định tuyệt đối ('con số duy nhất') làm giảm độ chính xác."
+}

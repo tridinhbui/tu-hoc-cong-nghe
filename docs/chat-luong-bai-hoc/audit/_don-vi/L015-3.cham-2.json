@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "bo-cuc-voi-flexbox",
+    "scores": {"T1": 3, "T2": 3, "T3": 2, "T4": 3, "T5": 2, "T6": 2},
+    "total": 65,
+    "critical": false,
+    "ly_do_chinh": "Đúng kỹ thuật, bài tập JS chạy khớp (starter trượt, solution in đúng), cơ chế chiều chính/phụ và flex-grow chia phần THỪA được giải thích; nhưng một bài CSS không có lấy một khối mã CSS, tên thuộc tính bị thay bằng thuật ngữ dịch tự chế (\"thuộc tính nổi\", \"hộp linh hoạt\", \"thuộc tính khoảng cách\") và chỉ hiện trong conceptTable/feynman gập. Quiz thiên định nghĩa/lợi ích, không có câu đọc mã, bài tập là sửa một dòng với gợi ý cho sẵn công thức, và ý flex-grow/gap lặp nguyên văn ở 4 trường."
+  }
+]

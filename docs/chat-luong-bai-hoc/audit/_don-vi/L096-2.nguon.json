@@ -1,0 +1,20 @@
+{
+  "unit": "L096-2",
+  "claims": [
+    {
+      "slug": "soan-email-dat-hang-ro-rang-mot-lan-la-xong",
+      "where": "practicePrompt.options[0]; sections[5].right.text",
+      "quote": "Đặt 200 thùng mã NC-330, giao kho Bình Dương trước 10 giờ sáng thứ Sáu 17/10.",
+      "claim": "Ví dụ dùng 'kho Bình Dương' trong khi tỉnh Bình Dương đã nhập vào TP.HCM từ 7/2025; có cần đổi tên địa danh không?",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Nghi-quyet-202-2025-QH15-660927.aspx", "trich": "Nghị quyết 202/2025/QH15: TP.HCM, Bà Rịa - Vũng Tàu, Bình Dương sắp xếp thành TP.HCM"},
+        {"url": "https://vbpl.vn/TW/Lists/vbpq/Attachments/179501/202_2025_QH15_648951.doc", "trich": "Văn bản gốc Nghị quyết 202/2025/QH15 trên vbpl.vn"},
+        {"url": "https://thuvienphapluat.vn/phap-luat-nha-dat/phuong-binh-duong-moi-tai-tphcm-sau-sap-nhap-tu-172025-duoc-hinh-thanh-tu-nhung-phuong-nao-10154.html", "trich": "Phường Bình Dương mới tại TPHCM sau sáp nhập từ 1/7/2025"}
+      ],
+      "de_xuat": "Không cần đổi. 'Kho Bình Dương' là tên gọi một kho trong email hư cấu, không khẳng định cấp hành chính; tên vùng vẫn được dùng phổ biến và nay còn có phường Bình Dương thuộc TP.HCM. Nếu muốn tránh mọi thắc mắc, có thể viết 'kho Thủ Đức' hoặc 'kho Bình Dương (TP.HCM)', nhưng không bắt buộc. Lưu ý: nếu sửa, phải sửa đồng bộ cả practicePrompt.options[0] và sections[5].right.text.",
+      "ghi_chu": "Sự kiện sáp nhập đúng: Nghị quyết 202/2025/QH15 (12/6/2025) gộp Bình Dương vào TP.HCM, chính quyền mới vận hành từ 1/7/2025. Bài không nói 'tỉnh Bình Dương' nên không có khẳng định nào hết hạn; tên kho theo vùng là cách gọi thông thường trong doanh nghiệp."
+    }
+  ]
+}

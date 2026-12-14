@@ -1,0 +1,102 @@
+{
+  "slug": "dong-y-la-gi-trong-doi-thuong-va-dong-y-cho-viec-nao",
+  "id": 2706,
+  "unit": "L152-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Chỉ câu đầu nói đúng việc (nhắc lịch)",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí. Trong lib/ai-work-lessons/s65-b.ts đáp án tác giả viết ở vị trí 0, nhưng sau balanceLessonQuizzes nó nằm ở options[2] (correct: 2); câu đầu người học thấy là 'Bằng việc đăng ký, tôi chấp nhận các điều khoản của trung tâm' - một phương án sai. Lời giải chỉ thẳng vào nhiễu.",
+      "nguon": null,
+      "de_xuat": "Gọi đáp án bằng nội dung: 'Chỉ câu \"nhắc lịch học qua số điện thoại này\" nói đúng việc...'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Nhóm bạn định dùng email khách đã đồng ý nhận hoá đơn để gửi khảo sát.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi gửi hoá đơn là việc cần 'đồng ý', và quiz[2] đáp án tách 'nhận hoá đơn' thành một ô tick riêng. Gửi hoá đơn là việc cần để thực hiện dịch vụ/hợp đồng, thường không dựa trên ô đồng ý (có thể bỏ tick được); bài chỉ nhắc một câu ở sections[4].steps[2].detail. Người học dễ dựng biểu mẫu cho khách bỏ tick cả việc bắt buộc.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài phân biệt việc cần để cung cấp dịch vụ (thông báo, không cần ô tick) với việc thêm (khuyến mãi, khảo sát, đối tác - cần ô đồng ý riêng); sửa quiz[4] thành 'email khách cung cấp để nhận hoá đơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Chỉ gây phiền nếu màu ô khác màu các nút còn lại",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật của người học (AGENTS.md luật 3/4); cùng câu còn 'tải chậm hơn trên điện thoại cấu hình thấp'. Hai nhiễu bị loại ngay, câu thành chọn một trong hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Không sao, vì người dùng vẫn bỏ tick được nếu không muốn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Thiếu logo công ty cạnh ô nên khách không biết ai xin",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu hình thức hiển nhiên sai; cùng với 'Ô được đặt cuối biểu mẫu' và quiz[2].options[1] 'in đậm chữ khuyến mãi' tạo nhóm nhiễu loại được không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu là ngộ nhận thật: 'Vẫn hợp lệ vì người dùng có thể bỏ tick nếu không muốn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: một ô tick gánh quá nhiều việc",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; toàn bộ thân bài là một paragraph rồi flow, comparison, callout. Đọc heading không ra dàn ý; cơ chế (vì sao ô chọn sẵn/ô gộp không chứng minh được đồng ý, vì sao rút lại phải dễ) chỉ được nêu thành quy tắc.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading mệnh đề, ví dụ 'Ô chọn sẵn ghi lại sự im lặng, không ghi lại quyết định' và 'Rút lại khó hơn đồng ý thì đồng ý mất giá trị', mỗi heading một paragraph giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Mỗi việc một câu xin đồng ý riêng, không gộp nhiều việc một ô.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'một việc một câu, ô để trống, rút lại dễ' lặp ở explanation, diagram, sections[3], sections[4], keyTakeaways[1-3], summary.formula và closing.lines[0] gần như nguyên câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyTakeaways để thêm góc nhìn (vì sao bằng chứng đồng ý cần ghi ai/khi nào/biểu mẫu nào) thay vì chép lại công thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Quy định cụ thể về đồng ý: hỏi bộ phận pháp chế.",
+      "loai": "su-pham",
+      "vi_sao": "Bài viết cho người học ở Việt Nam nhưng không nêu tên khung pháp lý nào; trong khi 'ô để trống' và 'im lặng không phải đồng ý' là yêu cầu pháp lý (theo quy định bảo vệ dữ liệu cá nhân Việt Nam) chứ không chỉ là cách viết hay.",
+      "nguon": null,
+      "de_xuat": "Một câu trong callout nêu tên văn bản hiện hành (sau khi tra nguồn) và nói rõ các quy tắc trong bài trùng với yêu cầu luật ở điểm nào.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "sections[6].text: \"Quy định về đồng ý, độ tuổi người đồng ý, thời gian lưu bằng chứng khác nhau theo từng nước và ngành.\" — văn bản Việt Nam hiện hành ở 2026-11 (Nghị định 13/2023/NĐ-CP hay Luật Bảo vệ dữ liệu cá nhân 2025 đã có hiệu lực?) quy định gì về im lặng/ô chọn sẵn và xử lý không cần đồng ý khi thực hiện hợp đồng (hoá đơn)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh mượn thang và aiLab/scenario bám đúng một tình huống trung tâm tiếng Anh xuyên suốt bài.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài mỏng và lặp cùng một công thức ở nhiều trường."
+}

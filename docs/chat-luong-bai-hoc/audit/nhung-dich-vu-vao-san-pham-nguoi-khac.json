@@ -1,0 +1,133 @@
+{
+  "slug": "nhung-dich-vu-vao-san-pham-nguoi-khac",
+  "id": 1253,
+  "unit": "L051-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Trả về cả hai dạng rồi đo là cách duy nhất biết được thật sự còn ai dùng dạng cũ",
+      "loai": "ky-thuat",
+      "vi_sao": "Máy chủ không quan sát được client đọc trường nào trong phản hồi: trả cùng lúc hai dạng thì mọi client đều nhận cả hai và không có tín hiệu nào để 'đo'. Chỉ đo được khi dạng mới là opt-in qua yêu cầu (tham số, header, phiên bản) - điều bài không nói. Người học làm theo sẽ không có gì để đo; 'cách duy nhất' cũng là nói quá.",
+      "nguon": null,
+      "de_xuat": "Viết rõ cơ chế: thêm trường mới (hoặc cho client chọn dạng qua tham số/header), đánh dấu trường cũ deprecated, đo số client CHƯA gửi tín hiệu opt-in, rồi mới bỏ. Bỏ chữ 'cách duy nhất'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Nó cho phát triển tính năng mới không đụng bản cũ",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn ('giải quyết được điều gì?') và phương án nhiễu này mô tả đúng điều phiên bản hoá API mang lại: đổi/thêm ở bản mới mà client bản cũ không bị ảnh hưởng. Người hiểu bài bảo vệ được nó; lời giải không bác bỏ nó.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'giá trị cốt lõi' hoặc thay nhiễu bằng một hiểu lầm thật, vd. 'Nó loại bỏ nhu cầu thông báo trước cho khách hàng khi đổi'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Cho thử mọi tính năng như môi trường thật",
+      "loai": "quiz",
+      "vi_sao": "Một sandbox cho thử đủ tính năng như môi trường thật cũng là yêu cầu chính đáng; đáp án đúng ('hành xử giống môi trường thật') còn bao hàm nó. Câu hỏi không có 'quan trọng nhất', lời giải chỉ nói mô phỏng lỗi là 'quan trọng nhất'.",
+      "nguon": null,
+      "de_xuat": "Thêm 'quan trọng nhất / hay bị thiếu nhất' vào câu hỏi, hoặc thay nhiễu bằng một sai lầm thật (vd. 'Luôn trả về thành công để khách tích hợp nhanh').",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].starter",
+      "quote": "lon_nhat = con_v1[0]",
+      "loai": "quiz",
+      "vi_sao": "Đề yêu cầu sửa cả lỗi 'lấy khách đầu tiên chứ không phải khách lớn nhất', nhưng Acme vừa đứng đầu vừa lớn nhất nên starter đã in đúng dòng thứ hai (đã chạy: starter chỉ lệch ở 60% so với 28%). Nửa kỹ năng thứ hai không được chấm.",
+      "nguon": null,
+      "de_xuat": "Đổi thứ tự dữ liệu sao cho khách đầu tiên còn ở v1 không phải khách lớn nhất (vd. đưa Cora lên trước Acme).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba khác biệt kia đều đúng và đều là hệ quả kỹ thuật.",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu hỏi 'lớn nhất' nên chấp nhận được, nhưng khẳng định cả ba đều đúng là nói quá: 'doanh thu đến từ số ít khách hàng lớn' không phải đặc điểm chung của mọi dịch vụ nhúng (nhiều API có đuôi dài khách nhỏ).",
+      "nguon": null,
+      "de_xuat": "Nói rõ phương án nào là hệ quả, phương án nào chỉ đúng ở một số mô hình kinh doanh.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Bốn thứ khác hẳn so với sản phẩm cuối",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; bốn cơ chế được hỏi trong quiz (breaking change, chỉ số theo khách hàng, thông báo sự cố, sandbox) chỉ được NÊU một dòng trong conceptTable, không có đoạn giải thích từng bước (vd. vì sao p99 theo từng tenant, cách deprecate, Sunset/Deprecation header). Thân bài chỉ có một paragraph.",
+      "nguon": null,
+      "de_xuat": "Tách thành các heading-mệnh đề, mỗi cơ chế một paragraph giải thích vì sao/khi nào/giới hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "mỗi sự cố xảy ra dưới thương hiệu của người khác",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'người chịu hậu quả không biết bạn tồn tại' lặp ở whyItMatters, lead, explanation, diagram, sections[2], summary.keyIdea, keyTakeaways[0] và closing gần như cùng câu chữ.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở lead/sections[2], các trường sau thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].title",
+      "quote": "Sự cố của dịch vụ nhúng và phiên bản API cũ",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ: bài gọi 'giao diện lập trình' xuyên suốt nhưng scenario lại viết 'phiên bản API cũ'; chuẩn mục 6 yêu cầu giữ 'API' khi phổ biến. Không có câu hỏi đọc mã dù bài có exercise Python.",
+      "nguon": null,
+      "de_xuat": "Dùng 'API' nhất quán; thêm một câu quiz dự đoán đầu ra của đoạn tính tỷ lệ lưu lượng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6]",
+      "quote": "\"expr\": \"x*h\"",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ chỉ là hai đường thẳng tích x·h và x·s: không cho thấy điều gì người học chưa suy ra từ phép nhân, nên là hình minh hoạ chung chung.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hình cho thấy cơ chế thật, vd. lưu lượng còn trên v1 theo thời gian sau thông báo (đuôi dài không về 0).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In '3/5 khách, 60% lưu lượng' - trượt đúng như mong đợi, nhưng dòng khách lớn nhất đã đúng (Acme) ngay từ starter."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "4450/15950 = 27,9% -> 28%; khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise tính theo lưu lượng thay vì số khách và scenario widget thanh toán gắn đúng vào mắt xích liên lạc mà bài dạy.",
+  "giong_van": "Câu ngắn, rõ, nhưng một ý được nhắc lại ở tám trường và thân bài mỏng, chủ yếu là bảng khái niệm."
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "nhan-vien-tu-dung-ai-khong-ai-biet-buc-tranh-thuc-te",
+    "where": "sections[4].steps[0].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Bước 1 coi việc không hỏi tên hay giờ là đủ để giữ lời hứa ẩn danh, và không chỗ nào trong bài nhắc rằng công cụ biểu mẫu tự ghi dấu thời gian, có khi cả danh tính. Chính scenario của bài thừa nhận điều đó: nút bad_raw dựa vào 'giờ điền phiếu' có trong bản xuất thô, dù bước 1 đã dặn đừng hỏi giờ. Tuy vậy scenario cũng dạy cách tránh hậu quả: gửi bảng tổng hợp thay vì bản thô (s1 dẫn tới s2). Lời hứa chỉ bị phá khi người học chia sẻ bản thô, nên mức đúng là Medium, không phải High. Tôi không kiểm được cài đặt mặc định của từng công cụ, vì lượt tìm web đã hết hạn mức.",
+    "bang_chung": "sections[4].steps[0].detail: 'Đừng thu tên, đừng hỏi giờ hay máy.' Còn sections[8].nodes.bad_raw: 'Sếp nhìn giờ điền và đoán ra ngay người dán danh khách.' Lựa chọn trong s1 ghi: 'Xuất toàn bộ câu trả lời thô kèm giờ điền phiếu'. Bài không có chỗ nào nói tới việc tắt thu email hay xoá cột thời gian. Không có URL vì WebSearch đã hết hạn mức của lượt này."
+  },
+  {
+    "slug": "ba-cach-chuyen-thong-tin-cong-ty-ra-ngoai-qua-cong-cu-ai",
+    "where": "sections[9].nodes.good.text",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Người audit đã đánh đồng 'số tiền phạt' với 'giá'. Scenario tách ba thứ ra rõ ràng: s1 ghi 'tên khách, giá và điều khoản phạt', và bad_upload liệt kê lại đủ cả ba. Nút good chỉ khẳng định tên khách và giá không ra ngoài, cố ý không nhắc điều khoản phạt. Người học tự chọn bốn điều khoản cần tóm tắt, nên việc giá nằm ngoài phần dán là hợp lý. Câu này cũng không nói 'không có gì nhạy cảm đi ra'. Lỗi còn lại chỉ là điểm yếu nhỏ: bài không nói rõ các điều khoản được chọn không chứa giá.",
+    "bang_chung": "s1: 'có tên khách, giá và điều khoản phạt'. bad_upload: 'cả tên khách, giá và điều khoản phạt đã rời khỏi công ty'. good: 'không có tên khách hay giá nào rời khỏi công ty', không nhắc điều khoản phạt. s2: 'một số tiền phạt' là tiền phạt, không phải giá."
+  },
+  {
+    "slug": "ba-cach-chuyen-thong-tin-cong-ty-ra-ngoai-qua-cong-cu-ai",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài không có chữ 'tài khoản'. Cụm này chỉ xuất hiện ở quiz[3] (câu hỏi, phương án, lời giải) và ở keyTakeaways[4]. Tuy vậy vẫn trả lời được câu này bằng các nguyên tắc bài đã dạy. sections[6] dạy rằng nội dung đã rời công ty khi tới dịch vụ bên ngoài, và rằng tài liệu trong công ty 'chịu sự quản lý của công ty'. Phương án xoá lịch sử thì bị loại theo sections[6].steps[4]. Ý duy nhất bài chưa dạy là công ty mất khả năng đặt cài đặt và điều khoản riêng. Điểm số bị ảnh hưởng ít, nên mức đúng là Low, không phải High.",
+    "bang_chung": "grep 'tài khoản' trong tệp bài học: mọi kết quả đều nằm trong quiz[3] và keyTakeaways[4], không có trong sections. sections[6].steps[0]: 'nó chịu sự quản lý của công ty'. sections[6].steps[4]: 'không rút lại được chỉ bằng việc xoá cuộc trò chuyện'."
+  },
+  {
+    "slug": "cam-tat-ca-hay-cho-tat-ca-vi-sao-ca-hai-deu-that-bai",
+    "where": "sections[6].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Ranh giới giữa hai nhóm không được định nghĩa. Bước trong flow xếp 'dữ liệu khách' vào nhóm 'không bao giờ'. Nhưng nút s3, trên nhánh tốt của scenario, đưa 'việc có tên khách' vào nhóm 'hỏi trước', kèm che tên và nhờ trưởng phòng duyệt. Bài không nói rằng che tên làm việc đó chuyển từ 'không bao giờ' sang 'hỏi trước', cũng không nói 'có chạm dữ liệu riêng' khác 'dữ liệu khách' ở đâu. Bài liền trước (nhan-vien-tu-dung-ai..., sections[4].steps[3]) lại xếp 'khách, lương, hợp đồng' vào nhóm 'có chạm'. Đó đúng là ba loại mà ở đây được xếp vào 'không bao giờ'. Vẫn có một cách đọc cho hai chỗ khớp nhau: dữ liệu thô thì không bao giờ, bản đã che thì hỏi trước. Vì cách đọc đó tồn tại, tôi hạ xuống Medium.",
+    "bang_chung": "sections[6].steps[2].detail: 'hỏi trước (có chạm), không bao giờ (dữ liệu khách, lương, hợp đồng chưa ký)'. sections[9].nodes.s3, nhánh dẫn tới good: 'Đề xuất nhóm hỏi trước: người đó gửi phần đã che tên cho trưởng phòng duyệt'. Bài trước, sections[4].steps[3]: 'nhóm có chạm (khách, lương, hợp đồng)'."
+  }
+]

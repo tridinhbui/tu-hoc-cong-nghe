@@ -1,0 +1,128 @@
+{
+  "slug": "quan-tri-rui-ro-nha-cung-cap-dich-vu",
+  "id": 1208,
+  "unit": "L047-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lựa chọn kia đều làm con số đổi và đều là những thay đổi thấy được.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao ước lượng thời gian chuyển đổi cần được làm lại định kỳ?' không giới hạn ('duy nhất', 'chủ yếu'), mà lời giải tự nhận ba phương án nhiễu cũng làm con số đổi - tức cũng là lý do hợp lệ để ước lượng lại. Phương án 'quy mô hệ thống tăng lên nên khối lượng cần chuyển cũng tăng theo' là lý do người hiểu bài bảo vệ được: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Vì sao ước lượng cũ sai mà không ai nhận ra?' hoặc viết lại nhiễu thành sai lầm thật (vd. 'Vì nhà cung cấp tự báo khi chi phí chuyển đổi tăng').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Hai lựa chọn giữa là hai cực",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí ('hai lựa chọn giữa'). Thứ tự phương án quiz do balanceLessonQuizzes đảo lúc dựng; vị trí hiện tại khớp chỉ là ngẫu nhiên, sửa hay thêm câu là lệch.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Tránh mọi dịch vụ riêng và chấp nhận phụ thuộc hoàn toàn là hai cực…'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì phải trả thêm cho các lớp trung gian giúp trừu tượng hoá nhà cung cấp",
+      "loai": "quiz",
+      "vi_sao": "Lớp trừu tượng hoá (công cụ hạ tầng đa nhà cung cấp, tự vận hành phần mềm mã nguồn mở thay dịch vụ quản lý sẵn) là một chi phí có thật và phổ biến của việc giữ khả năng chuyển đổi. Lời giải chỉ bác phương án 'duy trì hai nhà cung cấp', không nói vì sao phương án này sai; người hiểu bài bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm thật, hoặc thêm vào lời giải vì sao lớp trung gian là một biểu hiện của cùng cái giá (không dùng phần tiện nhất) chứ không phải câu trả lời khác.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Chi phí chuyển đổi khỏi một nhà cung cấp lớn dần theo thời gian, và tới một lúc nào đó bạn mất khả năng nói không với mọi thay đổi họ đưa ra.",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters; callout ở sections[2] trùng gần nguyên văn quiz[0].explanation; paragraph sections[4] lặp realWorldExample.description; closing lặp quiz[4].explanation. Chuẩn mục 2 luật 3: mỗi ý một lần.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng một tình huống (một lần tăng giá thật), để whyItMatters giữ vai trò nêu lý do.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].params[0].label",
+      "quote": "Tháng cộng thêm cho mỗi dịch vụ riêng",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ cho tối đa 0,6 tháng/dịch vụ và mốc nền 1 tháng, nên sáu dịch vụ ra tối đa 4,6 tháng; trong khi scenario ngay trước đó nói sáu dịch vụ riêng làm việc chuyển đi mất khoảng chín tháng (≈1,3 tháng/dịch vụ). Hai khối minh hoạ cùng một cơ chế bằng hai thang số không khớp, và trục x tới 40 dịch vụ.",
+      "nguon": null,
+      "de_xuat": "Cho tham số tới khoảng 1,5 tháng và trục x 0-15 dịch vụ, để người học kéo ra được đúng tình huống của scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Vì sao rủi ro này khó thấy",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có ba heading, một callout, một paragraph, một comparison: cơ chế (vì sao chi phí chuyển đổi tăng, gồm những gì: dữ liệu cần chuyển, phí truyền dữ liệu ra, mã gắn API riêng, kỹ năng đội) chỉ được nêu, không giải thích từng bước. Không có ví dụ dịch vụ thật nào được gọi tên.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph tách chi phí chuyển đi thành các thành phần cụ thể và một ví dụ (vd. hàng đợi quản lý sẵn, cơ sở dữ liệu độc quyền) cho thấy mỗi thành phần cộng thêm bao nhiêu thời gian.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Cách tiếp cận cân bằng với vấn đề này là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không nêu 'vấn đề này' là gì - hiện ở /kiem-tra hay ôn câu sai thì mất ngữ cảnh. Khái niệm 'chọn có ý thức phần nào phụ thuộc' chỉ được dạy ở closing.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ: 'Cách cân bằng giữa dùng dịch vụ riêng và giữ khả năng chuyển là gì?' và đưa ý phần lõi/phần phụ trợ vào thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba rủi ro kia đều được cân nhắc khi chọn nhà cung cấp và đều có phương án dự phòng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mạnh: việc nhà cung cấp ngừng một dịch vụ bạn phụ thuộc hoàn toàn thường không có phương án dự phòng sẵn - nó cùng gốc với rủi ro chi phí chuyển đổi mà bài dạy.",
+      "nguon": null,
+      "de_xuat": "Viết 'thường được cân nhắc và có cam kết/SLA đi kèm' hoặc nói rằng ngừng dịch vụ cũng chỉ đau khi chi phí chuyển đổi đã cao.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.khongGhi.text",
+      "quote": "Hai năm sau thời gian chuyển đi lại quay về mười lăm tháng",
+      "loai": "bien-tap",
+      "vi_sao": "'quay về' ngụ ý trở lại một giá trị cũ, trong khi con số trước đó là chín tháng.",
+      "nguon": null,
+      "de_xuat": "Viết 'lại tăng lên mười lăm tháng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính 1+x*thang ở hai đầu thanh trượt (0,1-0,6; x 0-40): 1 đến 25 tháng, không NaN/Infinity."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario nhiều nhánh có hậu quả cụ thể (đàm phán dựa trên 9 tháng so với 90 ngày, ghi chi phí chuyển đi cho từng dịch vụ mới) làm cho ý chính 'đo thời gian chuyển đi' thành hành động.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài quá mỏng và cùng vài câu lặp nguyên văn giữa lead, whyItMatters, callout, quiz và closing."
+}

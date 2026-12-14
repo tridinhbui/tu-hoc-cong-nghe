@@ -1,0 +1,116 @@
+{
+  "slug": "freelancer-loc-cau-hoi-lam-ro-yeu-cau",
+  "id": 2222,
+  "unit": "L104-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "câu về cảm xúc trong ba giây quá trừu tượng, khách khó trả lời",
+      "loai": "dap-an",
+      "vi_sao": "Thân bài (comparison 'Nên giữ') xếp 'cảm xúc muốn tạo' vào nhóm câu nên giữ, còn lời giải câu luyện tập lại gạt câu về cảm xúc là khó trả lời - bài tự mâu thuẫn. Câu hỏi có chữ 'nhất' nên đáp án vẫn đứng, nhưng lời giải dạy ngược thân bài.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: 'câu về cảm xúc cũng đáng hỏi, nhưng nên hỏi bằng ví dụ thay vì yêu cầu khách tự mô tả'; hoặc bỏ 'cảm xúc muốn tạo' khỏi comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Bắt đầu với hai câu đã có, ghi câu còn lại vào mục chưa rõ để hỏi sau",
+      "loai": "su-pham",
+      "vi_sao": "Năm câu được chọn chính vì 'câu trả lời đổi hướng làm'; bắt đầu khi ba câu như vậy chưa có đáp là làm theo phỏng đoán, và trái bài trước (chỉ bắt đầu khi khách đã xác nhận). Đáp án đúng nếu thêm điều kiện (phần chưa rõ không chặn bước đầu), bài không nói điều kiện đó.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện vào đáp án/lời giải: 'bắt đầu phần không phụ thuộc ba câu còn lại, hỏi lại ba câu đó bằng một tin ngắn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì khách sẽ không phải suy nghĩ, chỉ gửi ảnh nên trả lời chắc chắn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu đúng một phần: xin ví dụ đúng là làm khách dễ trả lời hơn, và lời giải không nói vì sao phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Thêm vào lời giải một câu bác phương án này (dễ trả lời là lợi ích phụ, lý do chính là ví dụ cho thấy gu thật), hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[0]",
+      "quote": "Sản phẩm dùng để làm gì, ai là người xem.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền sau comparison không có đoạn nối - vi phạm luật hình dạng 1; nội dung list lặp lại vế 'Nên giữ' của comparison.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph nối giải thích list là năm câu mẫu rút từ nhóm 'Nên giữ', hoặc gộp hai khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.a.choices[1].label",
+      "quote": "Gửi nguyên 18 câu cho chắc",
+      "loai": "quiz",
+      "vi_sao": "Khối thực hành duy nhất là scenario có lựa chọn hiển nhiên; người học không hề thực hành việc chính của bài - lọc một danh sách câu hỏi AI đề xuất bằng hai tiêu chí.",
+      "nguon": null,
+      "de_xuat": "Thay scenario bằng (hoặc bổ sung trong cùng vị trí) một danh sách 10 câu AI đề xuất để người học chọn 5, có phản hồi theo hai tiêu chí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Câu hỏi tốt = khách trả lời được + câu trả lời đổi hướng làm.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu tiêu chí lặp ở diagram, explanation, feynman (hàng và oneLiner), keyTakeaways, summary.formula và quiz[0] - bảy lần gần nguyên văn.",
+      "nguon": null,
+      "de_xuat": "Giữ ở một hai vị trí, các vị trí khác thêm góc nhìn (vd. vì sao câu khách không trả lời được là câu bạn phải tự quyết).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Khi bạn đến khám bác sĩ, họ không hỏi hết chuyện cuộc đời.",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính (bác sĩ chọn vài câu đổi hướng chẩn đoán) chỉ nằm trong feynman bị gập vào 'Học sâu hơn'; con số 'năm' ở tiêu đề cũng không được giải thích vì sao.",
+      "nguon": null,
+      "de_xuat": "Đưa phép so sánh vào paragraph đầu và thêm một câu vì sao khoảng năm câu (vừa một tin, khách trả lời được một lượt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Làm luôn ba bản để khách chọn",
+      "loai": "quiz",
+      "vi_sao": "Phương án ngắn nhất (29 ký tự) cạnh ba phương án 60-75 ký tự, lệch dải độ dài (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm bằng lý do người ta chọn nó: 'Làm luôn ba bản khác hướng để khách nhìn rồi chọn, khỏi phải hỏi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "freelancer-tom-tat-brief-roi-rac-thanh-mot-trang",
+      "noi_dung": "Bài kia dạy chỉ bắt đầu khi khách đã trả lời 'đúng rồi' với trang xác nhận; quiz[4] bài này cho đáp án 'Bắt đầu với hai câu đã có' khi ba trong năm câu hỏi đổi hướng làm chưa có đáp."
+    }
+  ],
+  "diem_manh": "Tiêu chí lọc câu hỏi (khách trả lời được và câu trả lời đổi hướng làm) rõ, dùng được ngay, và quiz[1] hỏi đúng chỗ khách không chuyên không đáp được.",
+  "giong_van": "Câu ngắn, tự nhiên; cùng khuôn với hai bài trước nên heading là nhãn và ý tiêu chí bị lặp nhiều lần."
+}

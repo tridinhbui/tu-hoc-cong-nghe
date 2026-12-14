@@ -1,0 +1,65 @@
+{
+  "unit": "L007-1",
+  "claims": [
+    {
+      "slug": "phu-thuoc-co-lo-hong",
+      "where": "explanation",
+      "quote": "các máy quét tự động được cập nhật trong vòng vài giờ tới vài ngày",
+      "claim": "Sau khi lỗ hổng được công bố, máy quét/khai thác tự động xuất hiện trong vài giờ tới vài ngày.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023",
+          "trich": "In 2023 ... an average of just five days."
+        },
+        {
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023",
+          "trich": "Twelve percent (5) of n-days were exploited within one day"
+        }
+      ],
+      "de_xuat": "Giữ; có thể thêm 'với lỗ hổng nghiêm trọng, phổ biến' để không khái quát cho mọi CVE.",
+      "ghi_chu": "Google Threat Intelligence/Mandiant: TTE trung bình 2023 là 5 ngày; với n-day, 12% bị khai thác trong 1 ngày, 29% trong 1 tuần, 56% trong 1 tháng. Khẳng định 'vài giờ tới vài ngày' khớp với lỗ hổng nổi bật/bị khai thác, nhưng không phải mọi CVE: gần một nửa n-day mất hơn một tháng, và phần lớn CVE không bao giờ bị khai thác. Nguồn nói về thời gian tới khai thác, không trực tiếp đo 'máy quét được cập nhật'; dùng làm số liệu gần nhất. Hết quota tìm kiếm nên chỉ mở được một nguồn."
+    },
+    {
+      "slug": "phu-thuoc-co-lo-hong",
+      "where": "sections[2].text",
+      "quote": "các máy quét được cập nhật trong vòng vài giờ tới vài ngày",
+      "claim": "Sau khi lỗ hổng được công bố, máy quét/khai thác tự động xuất hiện trong vài giờ tới vài ngày.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023",
+          "trich": "In 2023 ... an average of just five days."
+        },
+        {
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023",
+          "trich": "Twelve percent (5) of n-days were exploited within one day"
+        }
+      ],
+      "de_xuat": "Giữ; có thể thêm 'với lỗ hổng nghiêm trọng, phổ biến' để không khái quát cho mọi CVE.",
+      "ghi_chu": "Google Threat Intelligence/Mandiant: TTE trung bình 2023 là 5 ngày; với n-day, 12% bị khai thác trong 1 ngày, 29% trong 1 tuần, 56% trong 1 tháng. Khẳng định 'vài giờ tới vài ngày' khớp với lỗ hổng nổi bật/bị khai thác, nhưng không phải mọi CVE: gần một nửa n-day mất hơn một tháng, và phần lớn CVE không bao giờ bị khai thác. Nguồn nói về thời gian tới khai thác, không trực tiếp đo 'máy quét được cập nhật'; dùng làm số liệu gần nhất. Hết quota tìm kiếm nên chỉ mở được một nguồn."
+    },
+    {
+      "slug": "phu-thuoc-co-lo-hong",
+      "where": "diagram[2].label",
+      "quote": "Máy quét cập nhật trong vài giờ tới vài ngày",
+      "claim": "Sau khi lỗ hổng được công bố, máy quét/khai thác tự động xuất hiện trong vài giờ tới vài ngày.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023",
+          "trich": "In 2023 ... an average of just five days."
+        },
+        {
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023",
+          "trich": "Twelve percent (5) of n-days were exploited within one day"
+        }
+      ],
+      "de_xuat": "Giữ; có thể thêm 'với lỗ hổng nghiêm trọng, phổ biến' để không khái quát cho mọi CVE.",
+      "ghi_chu": "Google Threat Intelligence/Mandiant: TTE trung bình 2023 là 5 ngày; với n-day, 12% bị khai thác trong 1 ngày, 29% trong 1 tuần, 56% trong 1 tháng. Khẳng định 'vài giờ tới vài ngày' khớp với lỗ hổng nổi bật/bị khai thác, nhưng không phải mọi CVE: gần một nửa n-day mất hơn một tháng, và phần lớn CVE không bao giờ bị khai thác. Nguồn nói về thời gian tới khai thác, không trực tiếp đo 'máy quét được cập nhật'; dùng làm số liệu gần nhất. Hết quota tìm kiếm nên chỉ mở được một nguồn."
+    }
+  ]
+}

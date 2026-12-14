@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "mini-project-bang-tien-do-va-rui-ro-mot-trang",
+    "where": "practicePrompt.options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép tính chú thích trong phương án nhiễu tự sai: (26 + 9) ÷ 40 = 87,5%, không phải 85%. Explanation còn ghi thẳng 'ra 87,5%, không phải 85%', nên câu tự mâu thuẫn. Lỗi có thật, nhưng không phải Critical: key vẫn đúng (index 0 = 65% = 26 ÷ 40), không chấm sai người học nào. Hại thật nằm ở chỗ khác: phương án nhiễu không còn mang đúng phép tính của sai lầm 'tính cả việc đang làm' (luật 3), lại còn bị loại ngay vì số học sai. Sửa bằng cách đổi con số thành 87,5%.",
+    "bang_chung": "python3: (26+9)/40 = 0.875; explanation: 'cộng vào thì ra 87,5%, không phải 85%'; correct=0 -> '65% (= 26 ÷ 40)'"
+  },
+  {
+    "slug": "email-gui-nhieu-ben-moi-ben-mot-nhu-cau",
+    "where": "sections[9].nodes.bad_date.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Node s2 ghi bản kế toán 'bàn giao 17/10' và bản khách '12/10', tức lệch 5 ngày. Tiêu đề của chính scenario là 'tin trễ 5 ngày', và phần khác của bài ghi '12/10 (trễ 5 ngày so với kế hoạch)'. Vậy 'ba ngày lệch' tự mâu thuẫn với bài. Mức High là quá tay: câu này nằm ở một nhánh kết thúc xấu của scenario, không phải đáp án được chấm điểm, và không làm đổi lựa chọn đúng. Dù vậy nó đáng sửa, vì nó sai đúng ở kỹ năng đối chiếu ngày mà bài đang dạy.",
+    "bang_chung": "17 - 12 = 5; title 'Chiều thứ Năm, tin trễ 5 ngày'; s2: 'Bản kế toán ghi 'bàn giao 17/10', bản khách ghi '12/10''"
+  }
+]

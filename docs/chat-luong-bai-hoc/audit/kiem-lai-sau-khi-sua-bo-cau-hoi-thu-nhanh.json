@@ -1,0 +1,150 @@
+{
+  "slug": "kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh",
+  "id": 2573,
+  "unit": "L139-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].task",
+      "quote": "Hãy thêm ca thứ năm tên “dung nguong” với đơn “[300, 100, 300]”, ngưỡng 300, kết quả mong đợi 600",
+      "loai": "ma",
+      "vi_sao": "Bài tập chấm đầu ra, mà đầu ra không chứa dữ liệu hay giá trị mong đợi của ca mới. Đã chạy: thêm ca (\"dung nguong\", [300, 100, 300], 300, 0) vào starter mà KHÔNG sửa “>” thành “>=” vẫn in đúng hệt expectedOutput (5 / 5 dat). Người học qua bài bằng cách ghi kết quả mong đợi theo đầu ra của hàm lỗi - đúng sai lầm mà bài đang dạy tránh - và bỏ qua hẳn phần sửa lỗi.",
+      "nguon": null,
+      "de_xuat": "Cho đầu ra phụ thuộc vào cả dữ liệu và phép sửa: in kèm giá trị “ra” và “mong” của mọi ca (vd. \"dung nguong: PASS (600)\"), hoặc cố định sẵn ca đúng ngưỡng trong mã kiểm tra riêng và chỉ yêu cầu sửa hàm, hoặc thêm dòng in tong_don_lon([300,100,300],300) ngoài bảng KIEM_TRA.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Ô công thức tổng hiện 'lỗi' khi dòng để trống. Kết luận hợp lý nhất là gì?",
+      "loai": "ky-thuat",
+      "vi_sao": "Cả bài (câu mở đầu, quiz[4], scenario, realWorldExample) dựng trên tiền đề ô trống làm công thức tổng hiện lỗi. Trong Excel/Google Sheets, SUM bỏ qua ô trống và phép + coi ô trống là 0, nên ca rỗng thường cho kết quả SAI LẶNG LẼ chứ không hiện lỗi; lỗi chỉ hiện với chuỗi rỗng \"\" từ công thức, phép chia (#DIV/0!) hay tra cứu (#N/A). Người học được dạy chờ \"hiện lỗi\" sẽ bỏ sót đúng loại lỗi nguy hiểm hơn. Bài cong-thuc-chay-dung-nhung-ket-qua-sai-dong-cuoi-bi-bo-qua nói ngược lại: ô trống được bỏ qua khi cộng.",
+      "nguon": null,
+      "de_xuat": "Nói rõ ca rỗng có hai biểu hiện: hiện lỗi (tra cứu, chia, chuỗi rỗng) hoặc lặng lẽ ra 0/bỏ qua (SUM, +, AVERAGE). Đổi ví dụ thành công thức thực sự lỗi với ô trống (vd. chia cho ô số lượng, XLOOKUP mã hàng mới), và thêm một câu về kết quả sai mà không báo lỗi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "báo cáo của tháng sau (có một ô trống) hiện lỗi",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng tiền đề \"công thức tổng + ô trống = hiện lỗi\" ở câu mở đầu; với SUM thông thường điều này không xảy ra.",
+      "nguon": null,
+      "de_xuat": "Gọi đúng tên công thức có thể lỗi (tra cứu/chia) hoặc đổi triệu chứng thành \"tổng thấp bất thường\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lương bằng 0 là ca rỗng",
+      "loai": "ky-thuat",
+      "vi_sao": "Số 0 và ô trống là hai ca khác nhau trong bảng tính (ISBLANK, COUNTA, AVERAGE xử lý khác nhau), và chính bài tập của bài dùng danh sách rỗng [] chứ không phải 0. Gộp hai ca làm người học nghĩ thử 0 là đã thử ô trống.",
+      "nguon": null,
+      "de_xuat": "Tách: \"lương để trống\" là ca rỗng, \"lương bằng 0\" là ca biên; với thuế, ca biên quan trọng nhất là đúng ngưỡng bậc thuế - nối với bài tập đúng ngưỡng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items",
+      "quote": "Lặp lại: chạy lần hai, hoặc dữ liệu trùng.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ liệt kê năm ca, không giải thích vì sao mỗi ca hay lỗi (vì sao ô trống làm công thức hỏng, vì sao chạy lần hai cộng dồn). Cơ chế \"cộng dồn hai lần\" mà quiz[1] hỏi chỉ xuất hiện trong lời giải quiz; một công thức bảng tính tự nó không đổi khi tính lại, ca này chỉ đúng với macro/dán dữ liệu - bài không nói.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list giải thích từng ca bắt loại lỗi nào, nói rõ ca \"lặp lại\" áp cho macro, tự động hoá, dán dữ liệu chứ không cho công thức thuần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "chưa có ca nào đúng ngưỡng",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập dạy ca đúng ngưỡng (ca biên), nhưng danh sách \"năm phép thử\" của thân bài, keyTakeaways và closing không có ca biên; ca này chỉ được nhắc lướt ở quiz[0].explanation. Người học thấy bài tập không khớp với khung năm ca vừa học, và bài tập Python trong khi toàn bài nói về công thức bảng tính.",
+      "nguon": null,
+      "de_xuat": "Đưa \"ca biên: đúng ngưỡng\" vào danh sách ca (thay hoặc gộp với \"rất lớn\"), và một câu nối từ công thức bảng tính sang hàm Python trong heading thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khoảnh khắc: lỗi quay lại ở chỗ lạ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading, một là nhãn \"Khoảnh khắc\", một là \"Thực hành\"; đọc riêng heading không ra được dàn ý lập luận. Chuỗi list → flow → aiLab → scenario đi liền mà không có đoạn nối giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề, vd. \"Ca vừa lỗi chỉ là một trong năm ca\", \"Sửa một chỗ có thể hỏng chỗ khác: chạy lại phép thử cũ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines",
+      "quote": "Năm ca: bình thường, rỗng, rất lớn, lặp lại, từng lỗi.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại keyTakeaways[0] và keyTakeaways[2], summary.formula cũng là cùng danh sách; không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm một góc mới, vd. năm ca là mẫu chứ không phải chứng minh, như lời giải bài tập đã nói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Nhờ AI kiểm công thức thay bạn vì nó đọc nhanh hơn người",
+      "loai": "thoi-diem",
+      "vi_sao": "Lời giải khẳng định \"AI không chạy file của bạn nên không kiểm thay được\"; nhiều trợ lý bảng tính/phân tích dữ liệu hiện nay mở và tính được trên file tải lên. Lập luận nên là \"AI không chịu trách nhiệm và không biết kết quả mong đợi\" thay vì \"không chạy được\".",
+      "nguon": null,
+      "de_xuat": "Viết lại lý do: kể cả khi AI chạy được file, nó không biết kết quả đúng cho dữ liệu của bạn; bạn vẫn phải đối chiếu.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter chạy, in 4 ca PASS và \"4 / 4 dat\" - khác expectedOutput, tức trượt đúng như yêu cầu."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Python 3.13: in đúng từng dòng expectedOutput."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử lách: thêm ca (\"dung nguong\",[300,100,300],300,0) không sửa hàm -> in đúng expectedOutput; bài tập qua được mà không sửa lỗi."
+    },
+    {
+      "where": "sections[6] aiLab.responses[0].text",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại: 30/09 tới 30/10 là 30 ngày; các mong đợi khác hợp lý."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không chạy file của bạn nên không kiểm thay được — còn đúng không ở 2026-11, khi các trợ lý trong Excel/Google Sheets và chế độ phân tích dữ liệu của chatbot mở và tính được trên file tải lên?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cong-thuc-chay-dung-nhung-ket-qua-sai-dong-cuoi-bi-bo-qua",
+      "noi_dung": "Bài kia viết \"Các ô trống trong vùng được bỏ qua khi cộng, nên không gây lỗi\"; bài này dựng cả tình huống trên \"công thức tổng hiện lỗi khi dòng để trống\"."
+    }
+  ],
+  "diem_manh": "Câu hỏi luyện ở aiLab có câu trả lời mẫu cụ thể (năm ca Số ngày nợ kèm kết quả mong đợi) và bài tập cho thấy rõ vì sao bốn ca đều PASS vẫn che một lỗi ở ngưỡng.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng thân bài là danh sách năm ca lặp ở sáu trường, ít đoạn giải thích và heading mang tính nhãn."
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "tep-nam-o-dau-may-hay-nhom-luu-tru-chung",
+    "where": "diagram[2].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Nhãn diagram[2] và sections[4].steps[2] ('Đồng bộ lên kho chung') gọi đích đồng bộ là 'kho chung' cho mọi thư mục đồng bộ, trong khi OneDrive cá nhân / My Drive là kho riêng, chưa ai thấy cho tới khi chia sẻ. Tuy vậy bài không hoàn toàn gộp hai thứ: sections[3] tách ba nơi và nói thư mục đồng bộ có bản sao trên 'kho trực tuyến' (không nói 'kho chung'); diagram[3] và flow step 4 đặt điều kiện 'đồng nghiệp có quyền'; checklist sections[7] hỏi 'Đồng nghiệp có quyền vào thư mục đó không'; scenario chốt chỉ báo 'đã lưu' khi thấy tệp ở thư mục chung. Người học làm đủ checklist sẽ bắt được trường hợp OneDrive cá nhân, nên lời buộc 'làm đúng theo bài vẫn gặp đúng tình huống' là quá mức. Quiz[1] nói 'chưa thấy bản mới', tức đồng nghiệp đã thấy bản cũ, nên tiền đề là thư mục đã chia sẻ: quiz[1] không sai. Vẫn nên sửa nhãn: phân biệt thư mục đồng bộ cá nhân (riêng, phải chia sẻ) với thư viện nhóm được đồng bộ.",
+    "bang_chung": "Đọc lib/lessons-data/tep-nam-o-dau-may-hay-nhom-luu-tru-chung.json: diagram[2]='Đồng bộ xong: kho chung có bản mới nhất'; sections[3] 'thư mục đồng bộ... bản sao được giữ trên kho trực tuyến'; sections[4].steps[3].detail 'Không có quyền thì họ vẫn không thấy dù tệp đã lên kho'. https://support.microsoft.com/en-us/office/share-onedrive-files-and-folders-9fcc2f7d-de0c-4cec-93b0-a82024800c07: \"OneDrive files are private until you share them.\""
+  },
+  {
+    "slug": "tep-nam-o-dau-may-hay-nhom-luu-tru-chung",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Vế 'nó không tự đọc ... thư mục công ty' là câu tuyệt đối, sai với Microsoft 365 Copilot (lấy tài liệu tổ chức qua Microsoft Graph theo quyền xem của người hỏi). Nó cũng mâu thuẫn với bài phan-quyen-trong-rag-va-da-nguoi-thue trong cùng kho (realWorldExample Microsoft 365 Copilot), trái quy tắc 5 của AGENTS.md. Hạ xuống Medium vì đáp án được khoá vẫn là phương án tốt nhất trong bốn: options[1] vẫn sai như đã viết ('mọi tệp', 'đã đọc' từ trước, trong khi Copilot chỉ truy xuất lúc hỏi và chỉ tệp người hỏi được xem), và vế 'không thấy máy bạn' đúng với chatbot thường. Người học hiểu bài không bị chấm sai; lỗi nằm ở chỗ explanation dạy một khái quát sai.",
+    "bang_chung": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy (updated_at 2026-11-04): \"Microsoft Copilot accesses content and context through Microsoft Graph.\" Cùng trang: \"only surfaces organizational data to which individual users have at least view permissions\". Bài phan-quyen-trong-rag-va-da-nguoi-thue.json: realWorldExample.company='Microsoft 365 Copilot'."
+  },
+  {
+    "slug": "tep-nam-o-dau-may-hay-nhom-luu-tru-chung",
+    "where": "quiz[4].explanation (cùng phương án đúng quiz[4].options[2])",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trích dẫn trong lời buộc đúng: đã mở trang Microsoft Learn, updated_at là 2026-11-04 và có đúng câu về Microsoft Graph. Trang còn nói Graph connector và agent đưa dữ liệu ngoài vào câu trả lời nếu người dùng có quyền. Vì vậy cả explanation và options[2] ('AI không nhìn thấy máy bạn...') là khái quát quá tay với trợ lý có kết nối. Phần agent trên máy tính đọc tệp cục bộ: không cần nguồn ngoài, vì chính môi trường trợ lý lập trình/agent đọc được tệp trên máy. Đề xuất viết thành câu có điều kiện là hợp lý. Vẫn để Medium chứ không High: các phương án nhiễu vẫn sai, khoá không đổi; mục này phần lớn trùng mục trước.",
+    "bang_chung": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy: \"Data from Graph connectors can be returned in Microsoft Copilot responses\"; metadata updated_at: 2026-11-04T21:31:00Z."
+  }
+]

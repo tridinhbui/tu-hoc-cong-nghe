@@ -1,0 +1,156 @@
+{
+  "slug": "ke-hoach-ung-tuyen-dau-tien",
+  "id": 339,
+  "unit": "L030-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba việc kia đều nên làm, nhưng chúng đều xoay quanh con số lương.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều nên làm, trong khi câu hỏi \"việc cần làm trước khi trả lời là gì?\" không giới hạn bằng \"quan trọng nhất\" hay \"trước tiên\" - nên nhiễu cũng đúng. Hai nhiễu còn được bài khác trong chặng dạy là việc đúng: so với báo cáo lương (doc-bao-cao-luong-nganh-it) và báo cho nơi khác đang có lời mời để họ đẩy nhanh (tu-nop-ho-so-toi-ngay-di-lam). Thêm nữa, \"Hỏi lại quản lý về phạm vi công việc\" và \"Thông báo cho các nơi khác\" không xoay quanh con số lương như lời giải nói.",
+      "nguon": null,
+      "de_xuat": "Sửa thân câu thành \"việc nào dễ bị bỏ qua nhất\"/\"việc nào không thể làm sau khi ký\", và viết lại nhiễu thành sai lầm thật (vd. chỉ đọc trang đầu có con số lương rồi ký); sửa lời giải cho đúng với từng nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Gửi thư cảm ơn để tạo ấn tượng tốt",
+      "loai": "quiz",
+      "vi_sao": "Gửi thư cảm ơn sau phỏng vấn là lời khuyên phổ biến và hợp lý; câu hỏi \"nên làm gì ngay?\" không có từ hạn định nào loại nó, và lời giải không nói vì sao nó sai. Người hiểu bài vẫn bảo vệ được phương án này - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi thân câu thành \"việc nào đem lại nhiều nhất cho các buổi phỏng vấn sau?\" hoặc thay nhiễu bằng một sai lầm thật (vd. đợi kết quả rồi mới ghi lại).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.lap-bang.choices[1].label",
+      "quote": "Sửa vòng phỏng vấn kỹ thuật trước vì đó là chỗ đã có bằng chứng cụ thể",
+      "loai": "su-pham",
+      "vi_sao": "Bảng trong kịch bản cho thấy chín hồ sơ dừng ở vòng sàng lọc và hai ở vòng kỹ thuật. Theo đúng luật bài vừa dạy (callout: \"dồn ở một vòng thì việc cần làm là sửa đúng vòng đó\"; exercise: \"chọn vòng có NHIỀU hồ sơ nhất, vì chỗ đó mới là chỗ cần sửa\") người học sẽ sửa vòng sàng lọc trước - nhưng kịch bản không có lựa chọn đó, và kết cục tốt duy nhất lại thưởng việc sửa vòng có ít hồ sơ hơn. Bài tự mâu thuẫn ở chính chỗ áp dụng.",
+      "nguon": null,
+      "de_xuat": "Thêm lựa chọn \"Sửa hồ sơ trước vì chín trên mười hai dừng ở sàng lọc\" làm nhánh tốt, hoặc nói rõ trong text vì sao vòng kỹ thuật được ưu tiên dù ít hồ sơ hơn (và sửa luật ở callout/exercise cho nhất quán).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "max(dem, key=dem.get) trả về khoá có giá trị lớn nhất.",
+      "loai": "ma",
+      "vi_sao": "Bài tập chỉ có một bộ dữ liệu, nên đổi dòng vong_don = vong[0] thành vong[2] hoặc gán thẳng \"Kỹ thuật\" cũng in đúng expectedOutput (đã chạy: khớp) - qua được bằng một sửa vặt không cần kỹ năng chọn khoá lớn nhất. Gợi ý thứ hai còn đưa nguyên dòng lời giải.",
+      "nguon": null,
+      "de_xuat": "Kiểm trên hai-ba bảng theo dõi khác nhau trong cùng lần chạy (vd. một bảng dồn ở \"Hồ sơ\", một bảng dồn ở \"Hành vi\") để gán cứng không qua được; gợi ý chỉ nêu ý tưởng max theo giá trị, không đưa mã.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[2].def",
+      "quote": "Lời mời cùng lúc là thứ duy nhất tạo sức thương lượng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước, lặp lại bốn lần (conceptTable, flow, keyTakeaways, quiz[0]). Bài khác trong chặng dạy các nguồn sức thương lượng khác: dữ liệu báo cáo lương (doc-bao-cao-luong-nganh-it) và thời điểm trước khi ký (cam-ket-dao-tao-va-rang-buoc: \"thời điểm duy nhất bạn có sức thương lượng là lúc họ đã chọn bạn và bạn chưa ký\").",
+      "nguon": null,
+      "de_xuat": "Viết \"Lời mời cùng lúc là nguồn sức thương lượng mạnh nhất\" và giữ một lần ở thân bài, các trường khác thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "là phần duy nhất mà sau khi ký thì không còn sửa được nữa",
+      "loai": "ky-thuat",
+      "vi_sao": "Sau khi ký thì mức lương cũng không còn sửa được, nên \"phần duy nhất\" sai về logic. Đồng thời cam kết đào tạo, thưởng hoàn lại, lịch vesting không được dạy trong thân bài này (chỉ có ở bài 7 và 8 của chặng: esop-va-vesting, cam-ket-dao-tao-va-rang-buoc), dù bài tự nhận là tổng kết.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"phần dễ bị đọc lướt nhất mà có sức ràng buộc lâu nhất\"; thêm một câu trong thân bài nhắc bước đọc thư mời ở cuối chuỗi bốn việc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[1].detail",
+      "quote": "Ghim hai kho mã, mỗi kho một README chạy được. Đủ để bắt đầu, không cần hoàn hảo.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối flow chép gần nguyên văn conceptTable ngay trước đó (\"Hai kho mã được ghim, mỗi kho một README chạy được. Đủ để bắt đầu, không cần hoàn hảo.\"), và diagram lại liệt kê đúng bốn bước ấy lần thứ ba. Ba khối cùng một ý, không khối nào giải thích cơ chế.",
+      "nguon": null,
+      "de_xuat": "Giữ một trong hai (conceptTable hoặc flow); dùng chỗ còn lại cho một đoạn giải thích vì sao thứ tự này đúng, hoặc cho phần đọc thư mời/xử lý từ chối mà quiz có hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Chuẩn bị vừa đủ để bắt đầu, rồi sửa trong lúc chạy",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và một paragraph lập luận; bài tự nhận \"xếp chín bài trước lại theo thứ tự\" nhưng không nối bằng nội dung với bài nào (không nhắc vòng phỏng vấn, mốc thời gian, lương gross/net, ESOP...). Xử lý bị từ chối và đọc thư mời được hỏi trong quiz mà không có mục riêng.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề (vd. \"Im lặng là chuyện thường, nên số hồ sơ đang chạy mới là biến điều khiển\", \"Bị dừng ở vòng nào thì sửa vòng đó\") mỗi heading nối một bài trước của chặng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao nên nộp song song nhiều nơi thay vì lần lượt từng nơi?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1), ví dụ đầu ra của mã khởi đầu vong_don = vong[0].",
+      "nguon": null,
+      "de_xuat": "Thêm một câu \"Mã khởi đầu in ra vòng nào và vì sao sai?\" với mã trong rào ```.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ít hồ sơ đang chạy thì việc cần làm là nộp thêm; nhiều hồ sơ dừng ở cùng một vòng thì việc cần làm là sửa đúng vòng đó.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn callout sections[4] (\"Con số thứ nhất ít thì việc cần làm là nộp thêm chứ không phải ôn thêm. Con số thứ hai dồn ở một vòng thì việc cần làm là sửa đúng vòng đó.\"); lời giải không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Dùng lời giải để nói vì sao số giờ ôn hay số công nghệ đã học là nhiễu sai (dễ đo nhưng không chỉ ra hành động).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].starter",
+      "quote": "print(\"Việc cần làm: ôn đúng vòng\", vong_don)",
+      "loai": "bien-tap",
+      "vi_sao": "Khi vòng dồn là \"Hồ sơ\" (sàng lọc), đầu ra thành \"ôn đúng vòng Hồ sơ\" - vòng sàng lọc cần sửa CV chứ không \"ôn\"; câu in không khớp với chính luật \"sửa đúng vòng đó\" của bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Việc cần làm: sửa đúng vòng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Sáu tuần sau, người thứ hai đang thương lượng lời mời.",
+      "loai": "su-pham",
+      "vi_sao": "Câu chuyện minh hoạ được kể như sự thật, không nói là ví dụ dựng; kết quả \"sáu tuần sau đang thương lượng\" là kết luận may mắn dùng để chứng minh lập luận.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đây là hai tình huống điển hình, không phải trường hợp có thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[5] exercise.starter", "ket_qua": "khop", "ghi_chu": "Chạy được, in \"Dồn nhiều nhất ở vòng: Hồ sơ (3 hồ sơ)\" - trượt như mong đợi."},
+    {"where": "sections[5] exercise.solution", "ket_qua": "khop", "ghi_chu": "In đúng từng ký tự expectedOutput (Kỹ thuật, 5 hồ sơ)."},
+    {"where": "sections[5] exercise.starter", "ket_qua": "lech", "ghi_chu": "Thử sửa vặt vong_don = vong[2] (không dùng max): vẫn in đúng expectedOutput - bài tập qua được bằng gán cứng."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "doc-bao-cao-luong-nganh-it", "noi_dung": "Bài 5 dạy dùng khoảng lương trong báo cáo làm mốc thương lượng; bài này nói lời mời cùng lúc là \"thứ duy nhất tạo sức thương lượng\" và dùng \"So mức lương với báo cáo thị trường\" làm nhiễu ở quiz[3]."},
+    {"slug": "tu-nop-ho-so-toi-ngay-di-lam", "noi_dung": "Bài 3 khuyên nói thật với nơi khác rằng bạn đang có lời mời để họ đẩy nhanh; quiz[3] dùng \"Thông báo cho các nơi khác đang trong quy trình để họ đẩy nhanh\" làm nhiễu."},
+    {"slug": "cam-ket-dao-tao-va-rang-buoc", "noi_dung": "Bài 8 nói thời điểm trước khi ký là lúc duy nhất có sức thương lượng; mâu thuẫn với \"lời mời cùng lúc là thứ duy nhất tạo sức thương lượng\"."}
+  ],
+  "diem_manh": "Thông điệp cốt lõi (đọc tin trước, nộp song song, theo dõi hai con số hồ sơ đang chạy và vòng đang dừng) rõ, làm được ngay, và có kịch bản nhiều nhánh gắn với việc người học sẽ làm.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng như người đi trước khuyên đồng nghiệp; điểm yếu là cùng một câu lặp ở ba-bốn trường và chỉ có một heading nên đọc heading không ra dàn ý."
+}

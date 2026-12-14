@@ -1,0 +1,148 @@
+{
+  "slug": "ssh-dang-nhap-bang-khoa",
+  "id": 316,
+  "unit": "L028-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].task",
+      "quote": "Khoá riêng là chìa của bạn, nên máy chủ từ chối dùng nó nếu người khác đọc được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khoá riêng nằm trên máy khách; chính ssh phía khách từ chối nạp khoá có quyền quá rộng (\"UNPROTECTED PRIVATE KEY FILE\"). Máy chủ không bao giờ thấy tệp khoá riêng (StrictModes của sshd chỉ kiểm ~/.ssh và authorized_keys phía máy chủ). Người học gặp lỗi sẽ đi tìm ở nhật ký máy chủ, sai chỗ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"ssh trên máy bạn từ chối dùng khoá nếu người khác đọc được\"; nếu muốn, thêm một câu rằng phía máy chủ sshd cũng kiểm quyền ~/.ssh và authorized_keys.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba biện pháp kia đều hữu ích nhưng đều là lớp phụ",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"việc nên làm tiếp là gì?\" không giới hạn kiểu \"quan trọng nhất\", nên lời giải tự nhận ba nhiễu \"đều hữu ích\" biến chúng thành nhiễu cũng đúng (giới hạn số lần đăng nhập sai là bước hợp lý thật). Thêm nữa, gọi \"đặt thêm mật khẩu thật dài để phòng mất khoá\" là hữu ích mâu thuẫn với nút xau2 của kịch bản trong chính bài.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"việc quan trọng nhất cần làm tiếp\" và viết lại lời giải nói vì sao từng nhiễu không thay được việc tắt mật khẩu; bỏ chữ \"hữu ích\" khỏi phương án giữ mật khẩu làm lối dự phòng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao nên tắt đăng nhập thẳng bằng tài khoản quản trị?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có dòng PermitRootLogin no trong khối mã và trong kịch bản, không câu nào giải thích VÌ SAO (tên tài khoản ai cũng biết, dấu vết nhật ký). Lý do chỉ xuất hiện trong lời giải quiz; keyTakeaways và application chỉ nêu việc cần làm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph hoặc caption của khối code giải thích lý do tắt root login, trước khi hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Cùng cặp khoá của Chặng 15, lần này dùng để vào máy chủ",
+      "loai": "su-pham",
+      "vi_sao": "Bài này là Chặng 12; chuỗi khối và khoá riêng/chữ ký là Chặng 15 (chuoi-khoi-la-gi-ve-mat-ky-thuat id 340, vi-khoa-rieng-tu-va-tu-luu-ky id 341) - sau bài này. sections[2] (\"đúng cặp vai đã gặp khi nói về chuỗi khối\") và explanation cũng nói người học \"đã gặp\" thứ họ chưa học.",
+      "nguon": null,
+      "de_xuat": "Bỏ tham chiếu Chặng 15, tự dạy ngắn vai ký/kiểm của cặp khoá (đã có mầm ở flow), hoặc nói \"sẽ gặp lại ở Chặng 15\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[2].label",
+      "quote": "Không có bí mật nào truyền qua mạng",
+      "loai": "ky-thuat",
+      "vi_sao": "Chuỗi diagram và explanation (\"không có gì để thử, vì không có bí mật nào truyền qua đường mạng để mà đoán\") gán nhân quả sai: đoán từ xa được hay không không phụ thuộc vào việc bí mật có đi qua mạng, mà vào việc máy chủ còn nhận mật khẩu (bí mật ít entropy) hay chỉ nhận chữ ký từ khoá không thể đoán. Mật khẩu SSH cũng được mã hoá trên đường, nên \"không có gì để nghe lén\" không phải điểm khác biệt.",
+      "nguon": null,
+      "de_xuat": "Tách hai lợi ích: (1) khoá không đoán được vì không gian khoá quá lớn, (2) máy chủ (kể cả máy giả mạo) không bao giờ nhận được bí mật của bạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].code",
+      "quote": "$ # Trong /etc/ssh/sshd_config trên máy chủ:",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu bẫy thật hay gặp: trên nhiều ảnh máy chủ, tệp trong /etc/ssh/sshd_config.d/ được Include ở đầu sshd_config và giá trị đọc trước thắng, nên sửa dòng PasswordAuthentication ở tệp chính có thể không có tác dụng. Khối mã cũng trộn dòng cấu hình (không có $) vào khối bash như thể là lệnh, và không cho thấy đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thêm callout \"Bẫy\" về sshd_config.d và lệnh sudo sshd -T | grep -i passwordauthentication để xem giá trị hiệu lực; tách dòng cấu hình ra khỏi khối bash hoặc ghi rõ là nội dung tệp.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Bạn vừa thêm khoá công khai lên máy chủ và đăng nhập bằng khoá thành công. Việc tiếp theo là gì?",
+      "loai": "quiz",
+      "vi_sao": "Trùng gần nguyên ý và đáp án với quiz[1] và với nút đầu của scenario: ba lần hỏi cùng một điều (tắt mật khẩu sau khi xác nhận khoá), trong khi host key, known_hosts, cụm mật khẩu khoá chỉ được hỏi một lần.",
+      "nguon": null,
+      "de_xuat": "Đổi practicePrompt sang một tình huống khác, ví dụ cảnh báo host key đổi sau khi dựng lại máy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Cùng một cặp khoá, một mục đích khác",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading cho cả thân bài; conceptTable, callout, code, scenario, flow, sim nối nhau không có heading dẫn lập luận, nên đọc lead + heading + closing không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước callout/code (vd. \"Thứ tự quyết định: xác nhận khoá rồi mới tắt mật khẩu\") và trước flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing",
+      "quote": "Lối vào an toàn nhất là lối không có gì để đoán, chứ không phải lối có mật khẩu dài nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần nguyên văn câu trong sections[6].nodes.xau2.text; ý \"không có gì để đoán / không có gì để nghe lén\" lặp ở explanation, diagram, paragraph, flow, summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới (vd. bài toán quản lý khoá khi đội lớn lên).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Phương án ba là sai nghiêm trọng nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng (index 2 là sao chép khoá riêng lên máy chủ), nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Sao chép khoá riêng lên máy chủ là sai nghiêm trọng nhất\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Lệnh ssh-keygen/ssh-copy-id/sshd -t/systemctl cần máy chủ thật; đọc kỹ: cú pháp đúng, cờ -t ed25519 -C đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "$ sudo sshd -t && sudo systemctl reload ssh — tên dịch vụ \"ssh\" đúng trên Debian/Ubuntu nhưng là \"sshd\" trên RHEL; trên Ubuntu bản hiện hành (socket activation) reload có còn là cách đúng không?",
+    "$ # Trong /etc/ssh/sshd_config trên máy chủ: PasswordAuthentication no — ảnh đám mây Ubuntu hiện hành có còn tệp /etc/ssh/sshd_config.d/50-cloud-init.conf đặt PasswordAuthentication yes ghi đè dòng này không?",
+    "Một máy chủ vừa mở cổng SSH ra Internet thường nhận hàng nghìn lượt thử đăng nhập mỗi ngày — cần một số liệu đo để dẫn."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chuoi-khoi-la-gi-ve-mat-ky-thuat",
+      "noi_dung": "Bài (Chặng 12) nói người học đã gặp cặp khoá ở \"Chặng 15\"/phần chuỗi khối, nhưng Chặng 15 đứng sau (id 340-341)."
+    }
+  ],
+  "diem_manh": "Kịch bản \"xác nhận trước, tắt sau\" và flow năm bước ký–kiểm cho người học đúng thứ tự thao tác an toàn trên máy ở xa.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp, thuật ngữ Anh giữ trong conceptTable; nhưng thân bài chỉ một heading và ý \"không có gì để đoán\" lặp ở năm trường."
+}

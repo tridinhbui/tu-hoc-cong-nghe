@@ -1,0 +1,124 @@
+{
+  "slug": "dao-duc-du-lieu-va-thien-lech-thuat-toan",
+  "id": 1506,
+  "unit": "L066-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].task",
+      "quote": "Chỉ đo tỷ lệ duyệt chung thì cả hai nhóm trông giống nhau.",
+      "loai": "ma",
+      "vi_sao": "Sai với chính dữ liệu: tỷ lệ duyệt chung từng nhóm là A 7/11 = 63,6% và B 1/6 = 16,7% (đã tính lại), rất khác nhau. Mã khởi đầu in 66,7% cho cả hai chỉ vì hàm bỏ qua tham số nhom, không phải vì số chung che chênh lệch. Câu 'Mã khởi đầu đang tính trên toàn bộ hồ sơ' cũng sai (nó đã lọc h[1], chỉ hồ sơ đạt chuẩn), và tiêu đề nói 'Độ chính xác chung' trong khi mã tính tỷ lệ duyệt. Người học rút ra bài học sai về cái gì bị che.",
+      "nguon": null,
+      "de_xuat": "Viết lại task cho khớp: mã khởi đầu gộp hai nhóm nên cho cùng một con số; hoặc dựng dữ liệu để tỷ lệ duyệt chung hai nhóm bằng nhau thật mà tỷ lệ duyệt trong hồ sơ đạt chuẩn chênh lệch (đúng cơ chế bài dạy). Đổi tiêu đề khỏi 'độ chính xác'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "cách duy nhất phát hiện là đo kết quả đầu ra theo từng nhóm",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tay: biến thay thế cũng phát hiện được bằng cách đo từng biến đầu vào dự đoán được thuộc tính nhạy cảm tới đâu. Câu 'Kiểm tra danh sách biến đầu vào cho cảm giác an toàn nhưng không phát hiện được gì' (sections[3]) và 'Cách kiểm tra duy nhất đáng tin' (quiz[4].explanation) lặp lại khẳng định này.",
+      "nguon": null,
+      "de_xuat": "Nói đo đầu ra theo nhóm là phép kiểm bắt buộc, còn đọc tên biến thì không đủ - nhưng kiểm tương quan của biến với thuộc tính nhạy cảm là bước bổ sung hữu ích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[1].def",
+      "quote": "Đo kết quả theo từng nhóm, không chỉ đo độ chính xác tổng thể.",
+      "loai": "su-pham",
+      "vi_sao": "Bài bảo đo 'tỷ lệ chấp thuận và tỷ lệ sai' theo nhóm nhưng không nói các chỉ số công bằng này có thể xung đột nhau khi tỷ lệ gốc hai nhóm khác nhau (không thể cân bằng đồng thời), nên người học không biết phải chọn chỉ số nào - thiếu giới hạn (T2).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: chọn chỉ số theo chi phí sai sót (loại nhầm người đạt chuẩn - như bài tập đo - hay duyệt nhầm), và nói rõ đây là lựa chọn có đánh đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[2].en",
+      "quote": "Explainability",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề hứa 'trách nhiệm giải trình' (accountability) nhưng bài dạy khả năng giải thích (explainability) dưới nhãn 'Giải trình được'; cùng bảng gắn 'Thiên lệch' với en 'Fairness' (thiên lệch là bias, fairness là công bằng). Thuật ngữ Việt-Anh lệch nhau.",
+      "nguon": null,
+      "de_xuat": "Dùng 'Khả năng giải thích - Explainability', 'Công bằng - Fairness', và nếu giữ 'trách nhiệm giải trình' thì dạy ai chịu trách nhiệm khi mô hình sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "quyền riêng tư, thiên lệch và trách nhiệm giải trình",
+      "loai": "su-pham",
+      "vi_sao": "Quyền riêng tư nằm trong tiêu đề nhưng chỉ có một dòng ở conceptTable và một keyTakeaway; không quiz, không thực hành, không cơ chế (ví dụ ẩn danh hoá thất bại vì ghép dữ liệu).",
+      "nguon": null,
+      "de_xuat": "Hoặc bỏ khỏi tiêu đề, hoặc thêm một đoạn và một câu hỏi về thu thập tối thiểu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao bỏ biến giới tính khỏi mô hình sàng lọc hồ sơ vẫn chưa loại được thiên lệch giới?",
+      "loai": "quiz",
+      "vi_sao": "Hỏi lại đúng câu mở đầu với cùng đáp án; options[3] 'Vì quy định buộc theo dõi kết quả theo giới' 43 ký tự cạnh ba phương án 70 (luật 6). Bài có khối exercise Python nhưng không có câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thay quiz[4] bằng câu đọc mã: cho đoạn ty_le_duyet bỏ qua nhom và hỏi nó in gì cho A và B.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].hints[0]",
+      "quote": "Thêm điều kiện h[0] == nhom vào phép lọc.",
+      "loai": "ma",
+      "vi_sao": "Gợi ý đầu tiên đưa nguyên văn dòng sửa; bài tập qua được bằng cách chép gợi ý. Starter trượt (in 66,7%/66,7%/0,0) và solution khớp expectedOutput - đã chạy.",
+      "nguon": null,
+      "de_xuat": "Gợi ý 1 chỉ hỏi 'tham số nhom đang được dùng ở đâu?', để dòng mã cho gợi ý 2.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Mô hình duyệt hồ sơ học từ dữ liệu lịch sử",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ 'thực tế' là mô tả chung, không có trường hợp thật; bài nói về sàng lọc hồ sơ ứng tuyển nhưng không dẫn một vụ việc có thật nào.",
+      "nguon": null,
+      "de_xuat": "Dùng một vụ việc thật đã kiểm nguồn về công cụ tuyển dụng học lại thiên lệch từ dữ liệu cũ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 'A: 66.7% / B: 66.7% / Chênh lệch: 0.0 điểm', khác expectedOutput - starter trượt đúng như yêu cầu."
+    },
+    {
+      "where": "sections[4] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng 'A: 87.5%\\nB: 25.0%\\nChênh lệch: 62.5 điểm'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đây là yêu cầu pháp lý ở nhiều thị trường và là yêu cầu đạo đức ở mọi nơi. — luật nào (GDPR Điều 22/13-15, EU AI Act, quy định thông báo từ chối tín dụng ở Mỹ) hiện còn bắt buộc giải thích quyết định tự động ở 2026-11, và có áp cho sàng lọc hồ sơ ứng tuyển không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow năm bước cho thấy đúng cơ chế biến thay thế lọt qua bản kiểm danh sách biến, và bài tập Python bắt người học tự đo theo nhóm.",
+  "giong_van": "Câu rõ, ngắn, tiếng Việt tự nhiên; thuật ngữ Anh trong conceptTable gắn lệch nghĩa và bài chỉ có một heading dạng nhãn."
+}

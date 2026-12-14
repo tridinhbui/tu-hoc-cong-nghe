@@ -1,0 +1,116 @@
+{
+  "slug": "hieu-nham-vi-cau-dich-o-quay",
+  "id": 2108,
+  "unit": "L092-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "bản dịch không tự thêm số tiền mà bạn chưa nói",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định phẳng rằng bản dịch không tự thêm nội dung, trong khi bài liền trước dạy đúng điều ngược lại (AI dịch thêm 'nhận phòng sớm miễn phí', thêm lời mời đồ uống). Phương án nhiễu sai vì chữ 'luôn', không phải vì việc thêm nội dung không xảy ra.",
+      "nguon": null,
+      "de_xuat": "Viết 'bản dịch không phải lúc nào cũng thêm số tiền - lỗi ở đây sinh từ chính câu mơ hồ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì khách nước ngoài không quen với cách nói lịch sự của người Việt",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này đúng một phần: 'sẽ xem xét' là cách từ chối/hoãn mềm của người Việt, và khách không quen lối nói gián tiếp ấy là một nguyên nhân thật của hiểu nhầm (chính scenario cũng dùng 'gật đầu vì lịch sự'). Lời giải bác bằng 'không liên quan tới sự lịch sự' là quá tay.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm rõ, ví dụ 'Vì 'xem xét' là từ chuyên ngành mà ứng dụng dịch không có trong từ điển'; hoặc giữ và sửa lời giải: lịch sự gián tiếp là bối cảnh, còn gốc là câu không có mốc.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[1].requires",
+      "quote": "\"goal\"",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi thứ hai chỉ cần goal tốt, nên chọn đúng goal + đúng style nhưng sai check cũng nhận câu 'AI tự thêm giải quyết thoả đáng' - mâu thuẫn với feedback của goal tốt ('AI không tự thêm cam kết') và không cho thấy hậu quả của việc gửi không kiểm.",
+      "nguon": null,
+      "de_xuat": "Thêm response requires [goal, style] mô tả 'câu đúng nhưng chưa ai biết khách hiểu gì' trước response hiện tại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.s2.choices[0].label",
+      "quote": "Nhờ khách nhắc lại bằng lời của họ điều đã thống nhất",
+      "loai": "su-pham",
+      "vi_sao": "Khách nói ngôn ngữ khác, nên lời nhắc lại của họ lại đi qua bản dịch - đúng lớp gây hiểu nhầm. Bài không nói giới hạn này hay cách xử lý (cho khách xem câu viết có số và ngày, đưa giấy ghi chú).",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] hoặc sections[4].steps[2].detail: lời nhắc lại cũng qua bản dịch, nên đối chiếu các con số và chữ 'chưa' chứ không phải toàn câu; đưa khách bản viết ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi nói qua bản dịch, câu mơ hồ mất luôn sắc thái đi kèm giọng nói của bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn cơ chế duy nhất của bài, chỉ nêu chứ không giải thích vì sao câu mơ hồ bị dịch nghiêng về 'đồng ý' (người nghe điền điều họ mong, ứng dụng chọn nghĩa phổ biến nhất của cụm từ). Không có ví dụ một cụm cụ thể bị dịch thành gì.",
+      "nguon": null,
+      "de_xuat": "Làm giàu thành 2-3 đoạn có cụm in đậm, kèm một ví dụ cụm 'sẽ xem xét' qua dịch thành câu nghe như cam kết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Nhận ra câu mơ hồ như 'sẽ xem xét', 'sẽ cố gắng'.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại bốn bước của flow sections[4] và diagram; đứng liền closing - hai khối liệt kê liền nhau.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph 'Sai lầm thường gặp' (ví dụ nói 'chưa hứa' nhưng kèm câu 'anh yên tâm' khiến khách nghe thành hứa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[5].question",
+      "quote": "Giữa hai câu, bạn nên chọn câu nào khi nói qua bản dịch với khách đang bực?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi nói 'giữa hai câu' nhưng có bốn phương án; nhiễu mang tính tự loại ('Câu nói vòng để khỏi phải từ chối trực tiếp'). Tương tự quiz[3].options[2] 'Nhờ AI viết một bản dài để lưu nhưng không ai đọc' là nhiễu không ai chọn.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'Giữa hai câu', đưa bốn câu mẫu thật để người học chọn; thay nhiễu tự loại bằng sai lầm thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: bản dịch quá thoáng",
+      "loai": "bien-tap",
+      "vi_sao": "Heading duy nhất của bài; thân bài là feynman (bị gập) → flow → scenario → comparison → callout → aiLab → list nên mạch lập luận nằm hết ở các khối, không có heading nào dẫn từ vấn đề sang cách xác nhận.",
+      "nguon": null,
+      "de_xuat": "Đổi các khối lặp ý thành paragraph có cụm in đậm làm tiêu đề phụ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "khach-nuoc-ngoai-nhan-tin-bang-ngon-ngu-la",
+      "noi_dung": "Bài kia cho thấy AI/công cụ dịch tự thêm nội dung ('nhận phòng sớm miễn phí', lời mời đồ uống); quiz[0].explanation bài này nói 'bản dịch không tự thêm số tiền mà bạn chưa nói'."
+    }
+  ],
+  "diem_manh": "Thói quen dạy được cụ thể hoá thành một câu mẫu dùng được ngay ('trả lời trước 17:00 ngày 15, chưa hứa hoàn tiền') và scenario đi qua đủ ba bước nói rõ, nhờ nhắc lại, ghi cho ca sau.",
+  "giong_van": "Tình huống quầy lễ tân viết sống và tự nhiên; nhưng cùng bốn bước lặp ở diagram, flow, list và keyTakeaways, cơ chế chỉ được nêu một câu."
+}

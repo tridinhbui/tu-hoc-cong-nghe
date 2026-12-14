@@ -1,0 +1,106 @@
+{
+  "slug": "du-an-nho-bien-ban-mot-cuoc-hop-15-phut",
+  "id": 2344,
+  "unit": "L116-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].segments[2].text",
+      "quote": "Việc 2: anh Khánh nhận báo giá từ hai nhà hàng, hạn thứ Năm.",
+      "loai": "dap-an",
+      "vi_sao": "Đề bài của chính khối này nói 'anh Khánh nhận chốt địa điểm, chị Thu chỉ nhận hỏi giá' (realWorldExample cũng vậy). Việc 2 gán việc lấy báo giá cho anh Khánh, tức AI đã tráo người ở cả hai việc, nhưng dòng này không có trường error. Người học đánh dấu đúng dòng này bị giao diện ghi là 'đánh dấu nhầm' (AiLabBlock chỉ chịu được một đánh dấu nhầm nên vẫn qua, nhưng phản hồi dạy sai).",
+      "nguon": null,
+      "de_xuat": "Thêm error cho segments[2] ('Hỏi giá là việc chị Thu nhận; AI tráo người ở cả hai việc'), hoặc sửa dòng thành việc có trong đề, ví dụ 'Việc 2: chị Thu hỏi giá hai nhà hàng, hạn thứ Năm.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.s2.text",
+      "quote": "Bạn thấy việc in thiệp không có câu nào trong bản chép",
+      "loai": "bien-tap",
+      "vi_sao": "aiLab nói 'không ai nhận việc in thiệp' (việc có được nhắc, chỉ thiếu người), còn scenario nói việc in thiệp 'không có câu nào trong bản chép'. Theo flow sections[4].steps[2] ('Không có câu thì xoá việc hoặc hỏi lại'), một việc không có câu nào là AI bịa, vậy mà nhánh good giữ nó với '[chưa rõ người phụ trách]'.",
+      "nguon": null,
+      "de_xuat": "Sửa s2.text thành 'việc in thiệp được nhắc nhưng không ai nhận' cho khớp aiLab và quiz[2].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Danh sách ngồi và thời gian ngồi không giúp ai hành động.",
+      "loai": "ky-thuat",
+      "vi_sao": "Danh sách người dự họp (thành phần tham dự) là mục chuẩn của biên bản họp ở nơi làm việc Việt Nam; lời giải gạt nó đi như thứ vô ích. Bài thực ra dạy biên bản hành động (action items) nhưng không nói rõ phạm vi đó.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong paragraph sections[3] rằng bài dạy phần hành động của biên bản (ngoài thời gian, thành phần tham dự theo mẫu của công ty), và sửa nhiễu thành 'Thời gian nói của từng người trong cuộc họp'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nhưng nó có thể gán nhầm, nên mỗi việc cần một câu trong bản chép làm bằng chứng mà bạn kiểm được.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu ('có thể gán nhầm'), không giải thích vì sao: nhãn người nói trong bản chép bị lẫn, đại từ 'anh/chị/em' không rõ chỉ ai, lời gợi ý 'hay là Thu làm nhé' chưa được nhận. Đây là nội dung giúp người học biết nhìn vào đâu khi đối chiếu.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph thành 2-3 đoạn mở bằng cụm in đậm nêu ba nguồn gán nhầm, mỗi nguồn một câu bản chép mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Yêu cầu mỗi việc có một câu trích nguyên văn từ bản chép",
+      "loai": "su-pham",
+      "vi_sao": "Đây là 'dự án nhỏ' nhưng không có đoạn bản chép mẫu nào để làm, và không có mẫu yêu cầu gửi AI viết ra đầy đủ; người học chỉ đọc mô tả các bước.",
+      "nguon": null,
+      "de_xuat": "Đổi khối comparison sections[7] (lặp ý scenario) thành paragraph hoặc code text chứa một mẫu yêu cầu đầy đủ và một đoạn bản chép ngắn để thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Biên bản tốt là bản chép được rút thành bốn mục và đối chiếu từng việc với nguồn.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'bốn mục + mỗi việc một câu bằng chứng' lặp gần nguyên văn ở whyItMatters, sections[3], summary.keyIdea, summary.formula, closing[0], keyTakeaways[0,2]; realWorldExample kể lại đúng câu chuyện Thu/Khánh của aiLab.",
+      "nguon": null,
+      "de_xuat": "Cho closing và keyIdea thêm góc nhìn khác (ví dụ chi phí đối chiếu nhỏ so với chi phí một việc không ai làm); cho realWorldExample một ca khác (hạn bị bịa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Dịch sang tiếng Anh cho mọi người dễ đọc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không gắn với sai lầm thật trong bối cảnh (nhóm người Việt), bị loại ngay; tương tự quiz[0].options[3] 'Đánh giá của người viết về ai làm việc tốt hơn'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Tóm tắt từng người đã nói gì theo thứ tự phát biểu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; đã đọc toàn bộ aiLab/scenario/flow, không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mạch Thu/Khánh xuyên suốt aiLab, scenario và ví dụ thật giúp người học thấy đúng kiểu lỗi gán nhầm người và bịa ngân sách.",
+  "giong_van": "Câu ngắn, gần gũi (ví dụ giấy dán tủ lạnh dễ nhớ), nhưng chỉ một heading và nhiều trường nói lại cùng một câu nên bài nghe như danh sách bước hơn là lời giải thích."
+}

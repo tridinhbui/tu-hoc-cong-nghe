@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mat-khau-va-khoa-bi-mat-la-gi-vi-sao-khong-dan-vao-ma",
+    "where": "sections[11].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật. Đề bài và lời giải tự nhất quán (lời giải in đúng expectedOutput, bài chấm được), nhưng cả task ('Mã khởi đầu chỉ nhìn tên nên báo thừa') lẫn explanation ('báo cả dòng đọc từ môi trường và dòng chú thích') đều xếp dòng 7 '# API_KEY = \"sk-live-FAKE-1111-DEMO\"' vào nhóm báo thừa, cùng loại với dòng đọc os.environ. Như vậy bài coi khoá bị comment là dương tính giả. Điều đó mâu thuẫn ngay với câu liền trước trong chính explanation ('khoá trong đó vẫn nằm trong lịch sử'). Thực ra câu này còn nói nhẹ: khoá bị comment không chỉ nằm trong lịch sử mà nằm ngay trong tệp hiện tại. Nó cũng mâu thuẫn với bài bi-mat-va-khoa-truy-cap, nơi dạy rằng gitleaks và secret scanning quét toàn bộ lịch sử và mọi thứ chúng tìm thấy đều phải vô hiệu hoá. Các công cụ quét thật dò theo mẫu trên nội dung, không bỏ qua chú thích. Tôi hạ từ High xuống Medium vì: không có câu hỏi nào bị chấm sai đáp án, explanation có câu bù rằng phép dò theo mẫu 'có thể sót' và rằng khoá đã lộ thì phải thu hồi, và giá trị trong bài là khoá giả. Dù vậy, quy tắc người học mang về ('bỏ qua dòng #') vẫn sai với một bộ dò bí mật.",
+    "bang_chung": "Chạy mã: starter in 7 dòng gồm 'dong 7: # API_KEY'; solution in 'dong 3: API_KEY / dong 6: SECRET_KEY / dong 10: MAIL_PASSWORD / tong: 3 dong' (khớp expectedOutput, dòng 7 bị loại). Nguồn: https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning — \"scans your entire Git history on all branches of your repository\". Bài liên quan lib/lessons-data/bi-mat-va-khoa-truy-cap.json: 'Mỗi thứ nó tìm thấy đều cần được vô hiệu hoá'."
+  }
+]

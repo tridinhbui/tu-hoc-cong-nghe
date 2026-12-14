@@ -1,0 +1,26 @@
+[
+ {
+  "slug": "viet-lai-doan-van-trong-tai-lieu-dang-mo",
+  "where": "sections[8].responses[1].text",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "AiLabBlock.tsx dòng 82 lấy phản hồi đầu tiên mà mọi requires đều tốt. Chọn audience đúng + keep đúng + style sai thì responses[0] trượt (thiếu style), responses[1] (chỉ cần keep) khớp. Người học bị báo 'thiếu người đọc và độ dài' dù vừa chọn đúng phần đó. Trường hợp audience sai + keep đúng thì phản hồi bảo 120 và hạn 'đã mất dù bạn đã dặn', trái với feedback của chính phương án keep ('bản gọn phải chứa cả ba'), và trái với hành vi thường gặp: dặn đích danh ba ý thì trợ lý thường giữ chúng. Lỗi có thật nhưng nằm trong khối luyện tập hình thành, không chấm điểm, nên hạ từ High xuống Medium.",
+  "bang_chung": "components/lesson-blocks/AiLabBlock.tsx:82 responses.find((r) => (r.requires ?? []).every((id) => isGood(snap, id))). Tổ hợp {audience:tốt, keep:tốt, style:xấu}: responses[0] requires [audience,keep,style] -> false; responses[1] requires [keep] -> true -> hiện văn bản 'thiếu người đọc và độ dài'. parts[1].options[0].feedback: 'nên bản gọn phải chứa cả ba'."
+ },
+ {
+  "slug": "tom-tat-van-ban-dai-va-do-lai-voi-ban-goc",
+  "where": "quiz[2].question",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Đã đọc hết sections[0..10], openingQuestion, explanation, keyTakeaways, summary, realWorldExample và diagram. Không chỗ nào nói đến việc chỉ dán vài trang đầu, hay việc kết luận và ngoại lệ thường nằm ở cuối. Khái niệm này chỉ xuất hiện trong quiz[2] và lời giải của nó. Khái quát 'kết luận thường ở cuối' cũng yếu, vì báo cáo kinh doanh thường đặt tóm tắt điều hành ở đầu (đây là quy ước chung, chưa có nguồn: lượt tìm kiếm web đã hết hạn mức). Lý do vững hơn là bản tóm tắt chỉ phản ánh phần được đưa vào. Vẫn chưa đến mức High: ba nhiễu kia sai rõ ('tự động nhớ hết', 'chỉ chạy khi đủ số trang', 'luôn ít quan trọng nhất'), nên người học loại trừ được, và không ai hiểu bài mà bị chấm sai.",
+  "bang_chung": "grep 'trang đầu|vài trang|cuối|ngoại lệ' trên lib/lessons-data/tom-tat-van-ban-dai-va-do-lai-voi-ban-goc.json: chỉ khớp ở quiz[2] (câu hỏi, đáp án, lời giải) và các chuỗi 'cuối tháng 10' trong aiLab. Không có câu nào ở thân bài. Không có URL: hết hạn mức WebSearch."
+ },
+ {
+  "slug": "soan-thu-tra-loi-trong-hop-thu",
+  "where": "quiz[3].options[3]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Thân bài thật sự dạy rằng thư nhạy cảm thì không dùng nháp: keyTakeaways[2] đối lập 'Thư quen thuộc dùng nháp' với 'thư nhạy cảm bạn tự cân nhắc từng câu'; realWorldExample cho anh Khoa nhờ nháp 8 thư và 'tự viết 4 thư cần cân nhắc'; comparison xếp 'thư xin lỗi khách lớn, thư liên quan tiền bạc' vào cột tự cân nhắc. Thư trả lời một khách giận là thư xin lỗi, thường dính tới bồi thường, nên người học áp đúng bài sẽ bảo vệ được nhiễu 'tự viết toàn bộ bằng tay'. Mức Medium chứ không High: danh sách không nêu đích danh thư khiếu nại hay 'thư có cảm xúc'; đáp án đúng vẫn giữ quyết định và khâu đọc lại ở người dùng; nhiễu lại là một luật cấm chung ('không dùng với thư có cảm xúc') mà bài không nói nguyên văn. Chỗ cần sửa là thân bài: thêm một câu phân biệt 'chỉnh giọng theo quyết định của bạn' với 'để nháp tự viết nội dung', hoặc đưa thư khiếu nại vào cột hợp để nhờ nháp kèm điều kiện.",
+  "bang_chung": "keyTakeaways[2]: 'Thư quen thuộc dùng nháp; thư nhạy cảm bạn tự cân nhắc từng câu.' realWorldExample: 'tự viết 4 thư cần cân nhắc'. sections[6].right.text: 'Thư từ chối, thư xin lỗi khách lớn, thư liên quan tiền bạc...'"
+ }
+]

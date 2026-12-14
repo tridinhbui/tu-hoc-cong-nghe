@@ -1,0 +1,137 @@
+{
+  "unit": "L079-2",
+  "ghi_chu_chung": "Ngày tra 2026-11-30. Ngân sách WebSearch của lượt đã hết ngay từ truy vấn đầu (giới hạn chung 200/lượt), nên chỉ dùng WebFetch mở trực tiếp trang chính thức. thuvienphapluat.vn trả 403 và vbpl.vn chỉ trả khung trang, nên các khẳng định luật VN chưa có nguồn mở được, để ở chua-xac-minh kèm nhận định.",
+  "claims": [
+    {
+      "slug": "ai-cho-van-hanh-trich-xuat-chung-tu",
+      "where": "sections[10].items[2] (cũng ở sections[15].nodes.bat_dau.choices[1].label: 'mã số thuế đủ số')",
+      "quote": "mã số thuế đủ 10 hoặc 13 chữ số và có trong danh mục nhà cung cấp",
+      "claim": "Mã số thuế người bán hợp lệ có 10 hoặc 13 chữ số",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Sau khi xác minh Thông tư 86/2024/TT-BTC: nới phép kiểm thành 'đủ 10 chữ số, 10 chữ số kèm 3 số đơn vị phụ thuộc (dạng 0101234567-001), hoặc 12 chữ số số định danh với hộ/cá nhân kinh doanh', hoặc chỉ giữ phép đối chiếu danh mục nhà cung cấp.",
+      "ghi_chu": "Không mở được văn bản (thuvienphapluat 403, vbpl trả khung trang). Theo hiểu biết trước đó: TT 86/2024/TT-BTC quy định từ 01/7/2025 số định danh cá nhân 12 chữ số dùng thay mã số thuế cho cá nhân, hộ kinh doanh, cá nhân kinh doanh. Nếu đúng, phép kiểm '10 hoặc 13 chữ số' sẽ đánh dấu ngoại lệ oan mọi hoá đơn của hộ kinh doanh. Mã 13 chữ số còn có dấu gạch ngang, mà câu lệnh trích xuất không dặn giữ. Khả năng cao khẳng định đã thiếu (het-han); cần người tra lại văn bản gốc trước khi chốt."
+    },
+    {
+      "slug": "ai-cho-van-hanh-trich-xuat-chung-tu",
+      "where": "quiz[1].question; sections[11] (exercise)",
+      "quote": "Hoá đơn ghi: trước thuế 2.000.000, VAT 10% là 200.000, tổng 2.020.000.",
+      "claim": "Ví dụ dùng thuế suất VAT 10%",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa. Bài chỉ dùng 10% làm số cho phép cộng. Nếu muốn, thêm một câu rằng thuế suất ghi trên từng hoá đơn (có thể 0%, 5%, 8%, 10%) và máy kiểm theo thuế suất ghi trên chính hoá đơn đó.",
+      "ghi_chu": "Phép thử là phép cộng, không phụ thuộc vào mức thuế. HD003 trong bài tập dùng 8% (64.000/800.000), khớp với mức giảm 2% mà Việt Nam áp dụng theo các nghị quyết giảm thuế GTGT. Chưa tra hạn hiệu lực hiện hành của mức giảm."
+    },
+    {
+      "slug": "ai-cho-van-hanh-trich-xuat-chung-tu",
+      "where": "quiz[2].explanation; sections[5].concepts[1]",
+      "quote": "So đơn đặt hàng, phiếu nhập kho và hoá đơn: đặt gì, nhận gì, bị đòi tiền gì.",
+      "claim": "Đối chiếu ba chiều (three-way match) gồm đơn đặt hàng, phiếu nhập kho và hoá đơn",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Đây là định nghĩa chuẩn của nghiệp vụ phải trả (PO, goods receipt, invoice). Không mở được nguồn do hết lượt tìm kiếm, nhưng độ tin rất cao."
+    },
+    {
+      "slug": "ai-cho-van-hanh-trich-xuat-chung-tu",
+      "where": "sections[7].text",
+      "quote": "Gộp nhiều bảng: Power Query trong Excel. Số lượng lớn và đều đặn: n8n hoặc Power Automate lấy tệp từ hộp thư",
+      "claim": "ChatGPT/Claude/Gemini đọc được PDF; Power Query gộp bảng; n8n/Power Automate lấy tệp đính kèm từ hộp thư và gọi AI",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Đây là tính năng lâu năm của các sản phẩm này. Phiên này không mở trang tài liệu nào để xác nhận."
+    },
+    {
+      "slug": "du-an-bot-hoi-dap-tai-lieu-noi-bo",
+      "where": "sections[8].text",
+      "quote": "NotebookLM của Google làm đúng việc này: tải tài liệu lên một sổ (notebook), hỏi, và mỗi câu trả lời có trích dẫn trỏ về đoạn gốc.",
+      "claim": "NotebookLM: tải tài liệu vào sổ, hỏi và nhận câu trả lời có trích dẫn trỏ về nguồn",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/notebooklm/answer/16164461", "trich": "get grounded information based on your sources with clear in-line citations"}
+      ],
+      "de_xuat": "Tính năng giữ nguyên. Tên sản phẩm cần cập nhật (xem khẳng định kế tiếp).",
+      "ghi_chu": "Trang trợ giúp liệt kê các nguồn tải lên được: PDF, website, YouTube, âm thanh, Google Docs, Google Slides."
+    },
+    {
+      "slug": "du-an-bot-hoi-dap-tai-lieu-noi-bo",
+      "where": "sections[8].text; realWorldExample.description; summary.action; application.message; sections[12].items[2]",
+      "quote": "Dựng một sổ NotebookLM hoặc Project với 3-5 tài liệu và chạy 10 câu thử.",
+      "claim": "Tên sản phẩm là NotebookLM",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://support.google.com/notebooklm/answer/16164461", "trich": "Gemini Notebook is an AI-powered research assistant"},
+        {"url": "https://notebook.google/", "trich": "Gemini Notebook | AI Research Tool & Thinking Partner"}
+      ],
+      "de_xuat": "Viết 'Gemini Notebook (trước đây là NotebookLM)' ở lần nhắc đầu, rồi dùng tên mới ở các chỗ còn lại.",
+      "ghi_chu": "notebooklm.google chuyển hướng 301 sang notebook.google. Trang trợ giúp ở đường dẫn /notebooklm nay dùng tên Gemini Notebook và không còn nhắc NotebookLM. Người học vẫn tìm được sản phẩm qua chuyển hướng, nên chỉ là chi tiết phụ."
+    },
+    {
+      "slug": "du-an-bot-hoi-dap-tai-lieu-noi-bo",
+      "where": "sections[8].text",
+      "quote": "Claude Projects và ChatGPT Projects cũng cho bạn đính kèm tài liệu và viết chỉ dẫn riêng; tuỳ gói tài khoản mà chia sẻ được cho đồng nghiệp.",
+      "claim": "Claude/ChatGPT Projects có tài liệu và chỉ dẫn riêng; khả năng chia sẻ tuỳ gói",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects", "trich": "Chỉ gói Team và Enterprise chia sẻ được project trong tổ chức (tóm ý)"},
+        {"url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt", "trich": "Project sharing is available on ChatGPT Free, Go, Plus, Pro, Business, Enterprise, and Edu"}
+      ],
+      "de_xuat": "Có thể nói rõ hơn: với Claude, chỉ gói Team/Enterprise chia sẻ được project trong tổ chức; ChatGPT chia sẻ được ở hầu hết các gói.",
+      "ghi_chu": "Cả hai đều hỗ trợ tài liệu và chỉ dẫn riêng cho project. 'Tuỳ gói' đúng hẳn với Claude, còn với ChatGPT gần như gói nào cũng chia sẻ được (trừ Teachers). Giới hạn số tệp mỗi project của ChatGPT: Free 5, Go/Plus 25, Pro/Business/Enterprise/Edu 40."
+    },
+    {
+      "slug": "du-an-bot-hoi-dap-tai-lieu-noi-bo",
+      "where": "sections[12].items[6]; sections[17].items[1]",
+      "quote": "7. Chia sẻ cho một nhóm nhỏ dùng thử một tuần, gom câu hỏi thật.",
+      "claim": "Sổ NotebookLM chia sẻ được cho đồng nghiệp, và tách quyền được theo từng sổ",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/notebooklm/answer/16206563", "trich": "Personal Gmail accounts can share a notebook with up to 50 users"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Quyền chia sẻ là Viewer hoặc Editor, đặt cho từng notebook, nên lời khuyên 'tách sổ theo nhóm quyền' khớp với sản phẩm. Tài khoản Workspace có thể chịu điều khoản khác."
+    },
+    {
+      "slug": "du-an-bot-hoi-dap-tai-lieu-noi-bo",
+      "where": "sections[18].task và sections[18].segments[1].text (dòng này được coi là trả lời đúng, không có error)",
+      "quote": "Theo mục 4 của tài liệu này, nghỉ chăm con ốm được tính vào phép năm.",
+      "claim": "Quy định giả định của công ty: nghỉ chăm con ốm được tính vào phép năm",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đổi mục 4 của tài liệu giả định thành một nội dung không chạm luật, ví dụ 'nghỉ chăm con ốm: nộp giấy của cơ sở y tế cho phòng nhân sự trong 5 ngày để làm hồ sơ BHXH'. Như vậy bài tập vẫn dạy bot trích đúng tài liệu mà không trình bày như quy định bình thường một điều có thể trái luật.",
+      "ghi_chu": "Không mở được Luật BHXH 2024 (vbpl/thuvienphapluat không truy cập được). Theo hiểu biết trước đó, Luật BHXH 2024 (41/2024/QH15, hiệu lực 01/7/2025) cho người lao động đóng BHXH hưởng chế độ ốm đau khi chăm con dưới 7 tuổi ốm, do quỹ BHXH chi trả (tối đa khoảng 20 ngày/năm với con dưới 3 tuổi, 15 ngày với con 3-7 tuổi). Phép năm là quyền riêng theo Bộ luật Lao động. Quy định công ty buộc trừ vào phép năm có thể làm mất quyền hưởng BHXH của người lao động. Là ví dụ hư cấu, nhưng bài lại coi dòng đó là câu trả lời 'đúng' mà không cảnh báo. Cần người tra văn bản gốc."
+    },
+    {
+      "slug": "du-an-bot-hoi-dap-tai-lieu-noi-bo",
+      "where": "sections[6].left.text",
+      "quote": "Nghỉ phép \"thường là 12 ngày\" - có thể đúng luật, có thể khác quy định công ty bạn.",
+      "claim": "Mức phép năm theo luật là 12 ngày",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên. Câu đã rào 'có thể đúng luật' và cố ý minh hoạ câu trả lời chung chung.",
+      "ghi_chu": "Theo hiểu biết trước đó, Bộ luật Lao động 2019 Điều 113 cho 12 ngày làm việc với điều kiện bình thường (14 và 16 ngày với một số đối tượng), cộng 1 ngày cho mỗi đủ 5 năm (Điều 114). Không mở được văn bản trong phiên này."
+    },
+    {
+      "slug": "do-gia-tri-du-an-ai-trong-phong",
+      "where": "sections[8].items[3]",
+      "quote": "Nếu muốn trình bày, dựng một trang Looker Studio từ bảng.",
+      "claim": "Looker Studio dựng được báo cáo từ bảng Google Sheets/Excel",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Bài không có khẳng định nào về luật, thuế, phí hay giá thật. Giờ công 100.000 đ và công cụ 900.000 đ được ghi rõ là giả định; các phép tính tự nhất quán (16 giờ, 700.000 đ, 1,4 tháng; bài tập ra 10 giờ, 600.000 đ, 0,8 tháng). Looker Studio có trình kết nối Google Sheets là tính năng lâu năm, nhưng phiên này không mở trang để xác nhận."
+    }
+  ]
+}

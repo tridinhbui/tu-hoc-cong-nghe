@@ -1,0 +1,122 @@
+{
+  "slug": "doc-ke-hoach-thuc-thi",
+  "id": 148,
+  "unit": "L009-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 50.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì số kết nối đồng thời tăng lên làm mọi truy vấn chậm lại",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao một truy vấn có thể chậm đi mà mã không đổi?' không giới hạn nguyên nhân. Tải đồng thời tăng (tranh chấp CPU, khoá, I/O) là một lý do có thật và rất phổ biến khiến truy vấn chậm mà mã không đổi. Lời giải không bác bỏ nó - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'chậm đi mà mã và tải không đổi', hoặc thay nhiễu bằng một sai lầm thật như 'Vì cơ sở dữ liệu biên dịch lại truy vấn mỗi lần nên chậm dần theo thời gian'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì bộ nhớ đệm của truy vấn hết hạn sau một khoảng thời gian",
+      "loai": "quiz",
+      "vi_sao": "Dữ liệu bị đẩy khỏi buffer cache (cache lạnh) là lý do có thật khiến cùng một truy vấn chậm hơn mà mã không đổi. Người hiểu cơ sở dữ liệu bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhiễu sai rõ ràng trong bối cảnh câu hỏi, hoặc thêm vào lời giải vì sao cache không giải thích được mức chậm kéo dài nhiều ngày.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba nguyên nhân còn lại đều có thể xảy ra, nhưng đây là nguyên nhân duy nhất giải thích được kiểu chậm đột ngột mà không có thay đổi nào cả.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba nhiễu đều có thể đúng, trong khi câu hỏi chỉ nói 'Mã không đổi' chứ không nói tải, chỉ mục hay bộ nhớ đệm không đổi. 'Cơ sở dữ liệu đang chịu tải cao hơn' giải thích được 10 ms thành 4 giây mà không đổi mã. Theo brief, câu mở đầu không bị đảo nhưng nhiễu cũng đúng vẫn là lỗi khoá.",
+      "nguon": null,
+      "de_xuat": "Thêm vào openingQuestion 'tải, chỉ mục và cấu hình đều như cũ', hoặc thay hai nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chạy kèm thống kê thực tế cho bạn cả con số thật",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy đọc kế hoạch thực thi mà không bao giờ gọi tên lệnh (EXPLAIN, EXPLAIN ANALYZE ở PostgreSQL/MySQL 8, EXPLAIN QUERY PLAN ở SQLite) và không cho xem một kế hoạch nào. application bảo 'chạy nó kèm lệnh xem kế hoạch có thống kê thực tế' nhưng người học không biết lệnh đó là gì. Riêng sim nhắc SCAN/SEARCH.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code language 'sql' với EXPLAIN ANALYZE và một kế hoạch mẫu có rows ước lượng cạnh actual rows, kèm caption chỉ chỗ lệch; và lưu ý EXPLAIN ANALYZE chạy thật truy vấn (nguy hiểm với UPDATE/DELETE).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.doc.text",
+      "quote": "Bảng đã lớn qua một ngưỡng nên bộ tối ưu chọn cách khác dựa trên thống kê cũ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu chuyện trong bài tự mâu thuẫn: realWorldExample nói 'thống kê được cập nhật, bộ tối ưu đổi kế hoạch' (thống kê mới gây chậm), còn scenario nói thống kê cũ gây chậm và cập nhật thống kê là cách chữa. Câu này còn mơ hồ: nếu thống kê cũ thì bộ tối ưu không 'thấy' bảng đã qua ngưỡng. Hai cơ chế (ước lượng lỗi thời và ngưỡng chọn kế hoạch) bị trộn mà không tách.",
+      "nguon": null,
+      "de_xuat": "Tách rõ hai tình huống: (1) thống kê mới, kế hoạch đổi theo ngưỡng chọn - đúng thiết kế; (2) thống kê cũ, ước lượng lệch - cần ANALYZE. Cho realWorldExample và scenario cùng kể một tình huống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lệch ước lượng thì luôn là vấn đề",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mạnh: lệch ước lượng ở một nút không làm đổi lựa chọn kế hoạch (vd. nút cuối, hoặc lệch theo hướng không vượt ngưỡng) thì vô hại. Chính lời giải này lại bảo ba dấu hiệu kia 'có thể hoàn toàn hợp lý'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Lệch ước lượng lớn đáng nghi nhất, vì mọi quyết định phía sau...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].title",
+      "quote": "Từ một câu truy vấn đến kế hoạch thực thi",
+      "loai": "bien-tap",
+      "vi_sao": "Khối flow đặt sau scenario kể lại đúng nội dung của paragraph sections[2] và callout sections[3] (thống kê → ước lượng → chọn kế hoạch → chạy kèm thống kê thực tế). Câu chuyện 10 ms thành 4 giây cũng lặp ở openingQuestion, realWorldExample, sections[6], scenario.",
+      "nguon": null,
+      "de_xuat": "Cho flow thêm điều mới: các nút của một kế hoạch thật (Seq Scan, Index Scan, Nested Loop) và cách đọc từ trong ra ngoài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].left.label",
+      "quote": "Quét toàn bảng",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ đều là bản dịch đứng một mình: 'bộ tối ưu', 'quét toàn bảng', 'đi qua chỉ mục', 'chạy kèm thống kê thực tế' - không kèm query planner/optimizer, full table scan/Seq Scan, index scan, EXPLAIN ANALYZE. Người học sẽ không nhận ra chúng khi đọc kế hoạch thật, vốn in bằng tiếng Anh.",
+      "nguon": null,
+      "de_xuat": "Kèm từ gốc lần đầu mỗi thuật ngữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] sim.task",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy EXPLAIN QUERY PLAN bằng sqlite3 của Python: trước chỉ mục in 'SCAN orders', sau CREATE INDEX in 'SEARCH orders USING INDEX idx_orders_customer (customer_id=?)', đúng như task mô tả. Mission create-index-search có trong lib/tools/mission-ids.json."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "truy-van-cham-va-ke-hoach-thuc-thi",
+      "noi_dung": "Bài kia ghi trong diagram 'Quét toàn bảng trên bảng lớn là dấu hiệu rõ nhất', còn bài này (practicePrompt) dạy lệch ước lượng mới là dấu hiệu đáng nghi nhất và quét toàn bảng có thể hợp lý. Không trái hẳn nhau nhưng 'rõ nhất' và 'đáng nghi nhất' chỉ hai thứ khác nhau."
+    }
+  ],
+  "diem_manh": "Giải thích đúng vì sao quét toàn bảng có thể rẻ hơn đi qua chỉ mục, và đặt việc so ước lượng với thực tế làm trung tâm.",
+  "giong_van": "Câu gọn và dễ đọc, nhưng bài về đọc kế hoạch không cho xem một kế hoạch nào, thuật ngữ dịch hết sang tiếng Việt, và một câu chuyện lặp bốn lần."
+}

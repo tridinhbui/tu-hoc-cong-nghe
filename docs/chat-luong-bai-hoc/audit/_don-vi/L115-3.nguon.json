@@ -1,0 +1,80 @@
+{
+  "unit": "L115-3",
+  "claims": [
+    {
+      "slug": "hinh-nguoi-that-khuon-mat-va-su-dong-y",
+      "where": "sections[6].text (callout 'Khi có người muốn rút lại'); cùng ý ở keyTakeaways[3], quiz[2].explanation, practicePrompt.explanation",
+      "quote": "Họ có quyền đổi ý. Việc của bạn là gỡ khỏi nơi công ty kiểm soát và báo lại.",
+      "claim": "Người trong ảnh có quyền rút lại sự đồng ý; căn cứ Luật BVDLCN 2025 / Nghị định 13/2023 và phạm vi với ấn phẩm đã in.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên. Cách nói 'gỡ khỏi nơi công ty kiểm soát' đã khoanh đúng phạm vi (không hứa thu hồi bản đã in/phát hành). Nếu muốn nêu căn cứ, tra lại điều khoản rút lại sự đồng ý trong Luật Bảo vệ dữ liệu cá nhân 2025 trước khi trích.",
+      "ghi_chu": "Không tra được văn bản gốc: hết lượt WebSearch của lượt chạy (giới hạn 200 dùng chung), thuvienphapluat trả 403, vbpl.vn không tải nội dung. Theo hiểu biết trước đó (chưa đối chiếu nguồn trong phiên này): Nghị định 13/2023 có quyền rút lại sự đồng ý, và việc rút lại không làm mất tính hợp pháp của xử lý trước đó; luật BVDLCN 2025 dự kiến hiệu lực 01/01/2026. Bài không viện dẫn điều luật cụ thể và đẩy câu hỏi pháp lý sâu cho pháp chế, nên rủi ro thấp."
+    },
+    {
+      "slug": "hinh-nguoi-that-khuon-mat-va-su-dong-y",
+      "where": "quiz[4].options[1] (phương án nhiễu; đáp án đúng là options[0])",
+      "quote": "Đăng hết, vì đã ở nơi công cộng thì ai chụp cũng được",
+      "claim": "Phương án nhiễu này sai: ngoại lệ Điều 32 khoản 2 BLDS 2015 không biến mọi ảnh chụp nơi công cộng thành ảnh dùng tự do.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/dan-su/bo-luat-dan-su-2015-101333-d1.html",
+          "trich": "Việc sử dụng hình ảnh của cá nhân phải được người đó đồng ý."
+        },
+        {
+          "url": "https://luatvietnam.vn/dan-su/bo-luat-dan-su-2015-101333-d1.html",
+          "trich": "Hình ảnh được sử dụng từ các hoạt động công cộng, bao gồm hội nghị, hội thảo"
+        }
+      ],
+      "de_xuat": "Giữ khoá. Có thể thêm vào explanation một vế: ngoại lệ của luật là 'hoạt động công cộng' (hội nghị, thi đấu...) chứ không phải 'nơi công cộng', và dùng ảnh cho quảng bá/tuyển dụng là mục đích thương mại nên vẫn cần đồng ý (khoản 1 còn buộc trả thù lao nếu không có thoả thuận khác).",
+      "ghi_chu": "Điều 32 kh.1: dùng hình ảnh phải được đồng ý; dùng vì mục đích thương mại phải trả thù lao trừ khi có thoả thuận khác. Kh.2 điểm b miễn đồng ý cho ảnh từ hoạt động công cộng, không làm tổn hại danh dự, nhân phẩm, uy tín. Phương án nhiễu gộp 'nơi công cộng' với 'hoạt động công cộng' và nói về việc chụp chứ không phải việc dùng, nên nó vẫn sai. Điểm có thể bị phản bác: explanation nói 'người rõ mặt vẫn cần được hỏi' một cách tuyệt đối, trong khi với sự kiện thật sự là hoạt động công cộng (hội thảo mở) luật không buộc xin đồng ý. Phần còn tranh luận được là kh.2 có miễn luôn nghĩa vụ trả thù lao của kh.1 khi dùng thương mại hay không. Bối cảnh bài (áp phích tuyển dụng, buổi tập huấn nội bộ) nằm ngoài ngoại lệ, nên lời khuyên của bài vẫn an toàn."
+    },
+    {
+      "slug": "ghi-chu-ai-da-dung-trong-anh-va-video",
+      "where": "quiz[0].explanation (bác phương án nhiễu options[2] 'Vì công cụ AI bắt buộc người dùng phải ghi dòng chữ đó ở mọi ảnh')",
+      "quote": "Nó không chuyển lỗi sang AI, không phải mọi công cụ đều bắt buộc ghi",
+      "claim": "Không phải mọi công cụ AI đều buộc người dùng gắn nhãn; đối chiếu với nghĩa vụ pháp lý (luật VN, EU AI Act Điều 50) khi đăng công khai.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://artificialintelligenceact.eu/article/50/",
+          "trich": "Deployers of AI systems that create deepfakes must disclose (tóm lược Điều 50 kh.4)"
+        },
+        {
+          "url": "https://artificialintelligenceact.eu/article/50/",
+          "trich": "Comes into force 2 August 2026"
+        }
+      ],
+      "de_xuat": "Giữ khoá. Nên thêm nửa câu để người học không hiểu thành 'không bắt buộc ở đâu cả': nghĩa vụ ghi chú có thể đến từ luật (EU AI Act Điều 50 áp dụng từ 02/8/2026 với deepfake) hoặc từ quy định nền tảng, chứ không phải từ công cụ.",
+      "ghi_chu": "Câu trong bài nói về công cụ, và đúng như vậy: điều khoản của từng công cụ khác nhau. Nhưng ở EU, từ 02/8/2026, Điều 50 kh.2 buộc nhà cung cấp gắn dấu máy đọc được lên ảnh/video tổng hợp, và kh.4 buộc bên triển khai công bố khi đăng deepfake (riêng tác phẩm hiển nhiên là nghệ thuật/châm biếm thì chỉ cần nói có nội dung tạo bởi AI). Luật VN (Luật Công nghiệp công nghệ số 2025, luật/nghị định về AI nếu đã ban hành) CHƯA XÁC MINH do hết lượt tìm kiếm của lượt chạy. Trang artificialintelligenceact.eu là trang tham khảo, không phải EUR-Lex; nội dung được tóm lược qua công cụ đọc trang."
+    },
+    {
+      "slug": "ghi-chu-ai-da-dung-trong-anh-va-video",
+      "where": "quiz[3].options[0] (đáp án đúng); cùng ý ở sections[3].text, keyTakeaways[1]",
+      "quote": "Tuỳ quy ước phòng, nhưng nên phân biệt ảnh tạo mới với ảnh chỉnh nhẹ",
+      "claim": "Có nên tách 'chỉnh nhẹ' khỏi 'tạo mới': nghĩa vụ gắn nhãn có miễn cho chỉnh sửa nhẹ không; chính sách YouTube/TikTok/Meta.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.google.com/youtube/answer/14328491",
+          "trich": "Beauty filters, color adjustment, and lighting filters (ví dụ chỉnh sửa nhẹ không cần khai báo)"
+        },
+        {
+          "url": "https://artificialintelligenceact.eu/article/50/",
+          "trich": "perform an assistive function for standard editing (ngoại lệ Điều 50 kh.2)"
+        },
+        {
+          "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+          "trich": "Nội dung chỉ được AI chỉnh/retouch thì nhãn 'AI info' chuyển vào menu (tóm lược)"
+        }
+      ],
+      "de_xuat": "Giữ nguyên. Có thể nói trong explanation rằng chính các nền tảng cũng tách hai mức này: YouTube không buộc khai báo chỉnh màu/ánh sáng, Meta hiện nhãn nhẹ hơn cho ảnh chỉ retouch.",
+      "ghi_chu": "Phân biệt này khớp với nguồn: YouTube chỉ buộc khai báo nội dung trông như thật và miễn cho chỉnh sửa thẩm mỹ như chỉnh màu, ánh sáng; EU AI Act Điều 50 kh.2 miễn cho chức năng hỗ trợ chỉnh sửa thông thường không thay đổi đáng kể dữ liệu đầu vào; Meta hiện nhãn 'AI info' kín hơn với nội dung chỉ được chỉnh sửa. TikTok chưa xác minh (trang hỗ trợ chuyển hướng tới trang không đọc được nội dung). Bài đã ghi 'Tuỳ quy ước phòng', không khẳng định nghĩa vụ pháp lý, nên không mâu thuẫn."
+    }
+  ]
+}

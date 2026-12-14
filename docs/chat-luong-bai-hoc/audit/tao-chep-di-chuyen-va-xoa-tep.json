@@ -1,0 +1,127 @@
+{
+  "slug": "tao-chep-di-chuyen-va-xoa-tep",
+  "id": 266,
+  "unit": "L022-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[12].hints[1]",
+      "quote": "Đổi mẫu thành biểu thức chính quy: * thành .*, ? thành ., dấu chấm phải thoát; bọc trong ^ và $.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập thực hành đầu tiên (khối người học thấy) đòi viết JavaScript, dùng RegExp và thoát ký tự đặc biệt, trong khi đây là Chặng 1 - lập trình chỉ bắt đầu ở Chặng 3. Tiền đề chưa dạy; người học Chặng 1 không làm được bài vì JS, không phải vì không hiểu ký tự đại diện.",
+      "nguon": null,
+      "de_xuat": "Đổi bài tập thành dạng không cần lập trình (vd. sim terminal dự đoán ls *.log khớp tệp nào), hoặc giữ JS nhưng cho sẵn hàm chuyển mẫu và chỉ yêu cầu phần quy tắc tệp ẩn/khớp trọn tên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "chính dòng lệnh khai triển dấu sao thành danh sách tên tệp trước khi chạy lệnh",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không dạy ký tự đại diện * và ?, cũng không dạy việc shell khai triển mẫu trước khi lệnh chạy; chỉ có ls *.log trong khối code. Quiz[4] và lời giải practicePrompt ('cả hai đều nhận cùng kết quả khai triển dấu sao') dựa vào cơ chế này. Đề bài exercise có định nghĩa * và ? nên không tới mức High.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong phần Xoá giải thích * / ? và việc shell khai triển trước - đó chính là lý do ls trước rm là phép xem trước chính xác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[3][2]",
+      "quote": "Di chuyển hoặc đổi tên, không chép dữ liệu",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng khi nguồn và đích cùng một hệ thống tệp; mv sang ổ/phân vùng khác thì chép rồi xoá bản gốc. comparison có nói 'trong cùng một ổ đĩa' nhưng feynman và quiz[0].explanation ('Với hệ điều hành, đổi tên và di chuyển là cùng một việc') khẳng định không điều kiện.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện 'trong cùng một ổ đĩa; khác ổ thì mv chép rồi xoá'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[1]",
+      "quote": "Dùng đường dẫn tương đối ngắn thay vì đường dẫn tuyệt đối dài, vì đường dài dễ gõ nhầm hơn.",
+      "loai": "su-pham",
+      "vi_sao": "Lời khuyên an toàn đáng ngờ: đường dẫn tương đối phụ thuộc thư mục hiện tại, và rm chạy đúng lệnh ở sai thư mục là kiểu xoá nhầm kinh điển - chính ý mà gạch đầu dòng thứ ba (gõ pwd) đang chống. Hai ý kéo ngược nhau.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: kiểm pwd trước khi dùng đường dẫn tương đối, và dùng Tab để tự hoàn thành thay vì gõ tay đường dẫn dài.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].title",
+      "quote": "Năm lệnh và điều dễ quên nhất ở mỗi lệnh",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[9]) và conceptTable (sections[10]) đứng liền nhau không có đoạn nối (vi phạm luật hình dạng 1), và conceptTable chép lại gần như nguyên ý của paragraph, comparison và callout phía trên (-p, -r, ghi đè, không thùng rác).",
+      "nguon": null,
+      "de_xuat": "Bỏ conceptTable hoặc chuyển nó thành bảng tóm tắt có đoạn nối nói nó thêm gì; giữ mỗi ý một lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Lệnh rm thì gỡ luôn mục lục trỏ tới tệp trên ổ đĩa.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'không có thùng rác, không hoàn tác' lặp ở whyItMatters, lead, feynman.intro, feynman rows, sections[8], realWorldExample, keyTakeaways và summary.keyIdea - gần như cùng một câu, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở lead + một chỗ cơ chế; realWorldExample nên đưa một tình huống thật (vd. biến rỗng trong rm -rf \"$DIR/\"*) thay vì nhắc lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Bốn lệnh thay đổi thật sự trên ổ đĩa",
+      "loai": "bien-tap",
+      "vi_sao": "Phụ đề nói bốn lệnh, lead và summary nói năm lệnh (mkdir, touch, cp, mv, rm).",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Năm lệnh'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Dựng: mkdir và touch",
+      "loai": "bien-tap",
+      "vi_sao": "Ba heading 'Dựng: ...', 'Sắp xếp: ...', 'Xoá: ...' là nhãn theo nhóm lệnh hơn là mệnh đề lập luận; đọc riêng heading chưa ra được mạch 'đọc → ghi → ghi không hoàn tác'.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, vd. 'mv không chép gì, nên nó nhanh và cũng ghi đè như cp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng như mong đợi: starter chạy được nhưng *.log khớp cả app.log.gz và .an.log, a?.txt không khớp gì - trượt expectedOutput."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng expectedOutput. Đối chiếu bằng bash thật với cùng tám tệp: tập tệp khớp mỗi mẫu trùng khớp (bash chỉ khác thứ tự sắp xếp)."
+    },
+    {
+      "where": "sections[11] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "bash; đọc kỹ, cú pháp đúng. Đã thử mkdir/mkdir -p/cp -r/cp x . trên macOS để xác nhận các khẳng định trong bài."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Opening question và practicePrompt bám đúng hai cái bẫy thật (cp ghi đè không hỏi, ls trước rm), và exercise trượt-trước-đúng-sau, phụ thuộc vào hiểu quy tắc khớp trọn tên và tệp ẩn.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ nguyên tên lệnh; nhưng ý 'không có thùng rác' lặp ở sáu trường và heading còn là nhãn nhóm lệnh."
+}

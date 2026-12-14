@@ -1,0 +1,130 @@
+{
+ "slug": "logo-va-bieu-tuong-nen-tu-lam-hay-thue",
+ "id": 2330,
+ "unit": "L115-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[4].options[2]",
+   "quote": "Bản nền trong suốt và bản một màu đen hoặc trắng",
+   "loai": "quiz",
+   "vi_sao": "Quiz hỏi cần những bản nào để dùng trên nhiều nền, nhưng thân bài (lead, flow, comparison, callout, aiLab, scenario) không hề nói tới bản nền trong suốt hay bản một màu; ý này chỉ xuất hiện ở keyTakeaways[4] và trong chính lời giải quiz. Người học chỉ đọc thân bài không có cơ sở để trả lời.",
+   "nguon": null,
+   "de_xuat": "Thêm vào flow bước 'So 3 hướng' hoặc một câu sau comparison: chốt logo thì xuất bản nền trong suốt (PNG/SVG) và bản một màu đen/trắng, vì logo sẽ đặt lên nền tối, ảnh và giấy in một mực.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[2]",
+   "quote": "AI xuất ảnh điểm ảnh; in lớn cần bản vector do người dựng.",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định tuyệt đối trong khi thân bài chỉ nói 'thường'. Đã có công cụ tạo ảnh AI xuất thẳng SVG/vector (Recraft, tính năng text-to-vector của Adobe Illustrator) và công cụ tự chuyển raster sang vector (Image Trace). Bản vector AI vẫn cần người soát nét, nhưng 'AI xuất ảnh điểm ảnh' không còn đúng chung.",
+   "nguon": null,
+   "de_xuat": "Viết: 'Phần lớn công cụ AI xuất ảnh điểm ảnh; dù có bản vector, logo in lớn vẫn cần người thiết kế dựng và soát lại đường nét.'",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].nodes.s1.text",
+   "quote": "Bạn đang có một logo AI đẹp dạng PNG 1024 điểm ảnh.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế vỡ nét chỉ được nêu, không cho người học quy tắc để tự quyết: 1024 điểm ảnh in ở 300 dpi được khoảng 8,7 cm, đủ cho một logo nhỏ trên hộp quà. Kịch bản kết luận hộp in ra răng cưa mà không nói logo in to cỡ nào, nên bài dạy 'PNG là vỡ' thay vì 'số điểm ảnh chia cho kích thước in'.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu cơ chế: số điểm ảnh ÷ cỡ in (inch) = dpi, in cần khoảng 300 dpi; và cho kịch bản một cỡ in cụ thể (vd. logo 20 cm trên mặt hộp).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Một buổi chiều cần logo",
+   "loai": "bien-tap",
+   "vi_sao": "Cả bài chỉ có một heading, là nhãn tình huống chứ không phải mệnh đề. Đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2); các ý raster/vector, kiểm trùng, ranh giới nội bộ/ra ngoài nằm chung dưới một nhãn.",
+   "nguon": null,
+   "de_xuat": "Tách thành 2–3 heading mệnh đề, vd. 'Nơi dùng quyết định ai làm logo', 'Ảnh điểm ảnh vỡ khi phóng, vector thì không', 'AI không biết logo của nó giống ai'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[3]",
+   "quote": "Nét rõ hơn khi phóng to vì điểm ảnh tự chia nhỏ ra",
+   "loai": "quiz",
+   "vi_sao": "Phương án nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); cùng câu còn 'AI vẽ ở độ phân giải vô hạn'. Hai nhiễu bị loại ngay nên câu chỉ còn hai lựa chọn. Tương tự quiz[4].options[3] 'Đúng ba bản cùng kích thước cố định nhỏ, cho gọn thư mục'.",
+   "nguon": null,
+   "de_xuat": "Thay bằng nhầm lẫn có thật, vd. 'Xuất PNG ở độ phân giải cao hơn từ cùng ảnh là đủ nét' hoặc 'Đổi đuôi file sang .svg là thành vector'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[2]",
+   "quote": "dù thu nhỏ thì khó đọc",
+   "loai": "quiz",
+   "vi_sao": "Phương án nhiễu tự nói ra nhược điểm của chính nó, nên người làm loại được mà không cần hiểu bài.",
+   "nguon": null,
+   "de_xuat": "Bỏ vế tự phủ định, giữ nhầm lẫn thật: 'Vẽ logo nhiều chi tiết, nhiều màu để nổi bật trên slide'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[0]",
+   "quote": "Tự làm nội bộ, giao người thiết kế khi đi ra ngoài, và luôn tự kiểm trùng.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một quy tắc xuất hiện gần nguyên văn ở feynman.oneLiner, summary.formula, keyTakeaways[0–1], comparison và closing; closing không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+   "nguon": null,
+   "de_xuat": "Cho closing một góc nhìn khác, vd. cái giá của logo sai tăng theo khoảng cách từ nội bộ ra ngoài, nên mức cẩn thận cũng tăng theo.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].right.text",
+   "quote": "In áo, bảng hiệu, bao bì. Đăng ký nhãn hiệu.",
+   "loai": "su-pham",
+   "vi_sao": "Bài coi kiểm trùng là rủi ro pháp lý duy nhất của logo AI, không nhắc rằng quyền tác giả với hình do AI tạo và điều khoản sử dụng của công cụ có thể hạn chế việc độc quyền logo. Với logo đăng ký nhãn hiệu, đây là lý do quan trọng thứ hai để có người thiết kế dựng lại.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu và dẫn sang bài ban-quyen-hinh-anh-van-ban-do-ai-tao bằng nội dung: hình AI tạo có thể không được bảo hộ quyền tác giả như hình người vẽ, nên logo dùng lâu dài nên được người thiết kế dựng lại.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].text",
+   "quote": "gồm vô số chấm nhỏ",
+   "loai": "ky-thuat",
+   "vi_sao": "Ảnh điểm ảnh có một số điểm cố định, hữu hạn - chính vì thế mới vỡ khi phóng. 'Vô số' nói ngược cơ chế, và mâu thuẫn với quiz[0].explanation ('một số điểm cố định').",
+   "nguon": null,
+   "de_xuat": "Viết 'gồm một lưới điểm có số lượng cố định'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "toan-bai",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code/exercise, không có mã trong question; không có gì để chạy."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "AI xuất ảnh điểm ảnh; in lớn cần bản vector do người dựng. — Ở 2026-11, các công cụ tạo logo AI phổ biến (Recraft, Adobe Illustrator/Firefly, Canva…) có xuất SVG/vector trực tiếp không, và chất lượng có dùng được cho in không?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Ranh giới nội bộ/ra ngoài rõ, và aiLab soát lời khẳng định của AI (độc nhất, đủ điều kiện đăng ký, nét mọi cỡ) dạy đúng thói quen kiểm chứng.",
+ "giong_van": "Câu ngắn, tự nhiên, thuật ngữ raster/vector giữ gốc kèm giải thích; nhưng chỉ một heading nhãn nên đọc như hướng dẫn thao tác hơn là một lập luận."
+}

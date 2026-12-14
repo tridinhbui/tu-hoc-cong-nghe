@@ -1,0 +1,130 @@
+{
+  "slug": "nha-thuoc-nhac-han-dung-va-ke-hang-can-date",
+  "id": 2193,
+  "unit": "L101-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[5].segments[5].error",
+      "quote": "Lô E hạn 15/01/2027 bị xếp trước lô D hạn 20/12/2026, nên thứ tự cuối danh sách bị đảo.",
+      "loai": "dap-an",
+      "vi_sao": "Bản AI sắp gồm C, A, B, F, G, E - không có lô D nào (đã đối chiếu bằng Python: thứ tự đúng là C, A, B, F, D, E). Lô E đứng cuối là đúng vị trí; lỗi thật là D bị bỏ sót và G bị thêm vào, nên đếm vẫn ra 6 dòng bằng bảng gốc. Lời giải khẳng định một điều mà danh sách hiển thị bác bỏ, và vì SpotErrorLab chỉ cho qua khi bắt đủ mọi đoạn có error (AiLabBlock.tsx dòng 193), người học suy luận đúng (E đúng chỗ, D bị thiếu) sẽ bị chấm trượt. Đây lại đúng là lỗi bỏ sót dòng mà bài dạy.",
+      "nguon": null,
+      "de_xuat": "Bỏ error khỏi đoạn lô E. Chuyển ý bỏ sót vào error của đoạn lô G, ví dụ: 'Bảng gốc không có lô G; AI thêm G đúng chỗ lô D (20/12/2026) bị bỏ sót, nên đếm vẫn đủ 6 dòng - phải đối chiếu từng lô chứ không chỉ đếm.' Đó cũng là bài học đáng dạy nhất của khối này.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Ghi rõ trong yêu cầu kiểu ngày, hoặc viết ngày đầy đủ như 05/11/2026",
+      "loai": "ky-thuat",
+      "vi_sao": "Thêm năm không gỡ được nhập nhằng ngày/tháng: 05/11/2026 vẫn đọc được là 5 tháng 11 hoặc 11 tháng 5. Chính khối aiLab của bài cho thấy điều đó: bảng gốc ghi 05/11/2026 mà AI vẫn ra 11/05/2026. Chữ 'hoặc' và lời giải ('hoặc viết đủ ngày, tháng, năm') dạy rằng chỉ cần thêm năm là đủ - người học làm theo vẫn gặp đúng lỗi bài cảnh báo. Cùng ý ở flow steps[0].detail và list items[0].",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'và': ghi rõ kiểu ngày trong yêu cầu, và viết ngày không thể đọc ngược như 2026-11-05 hoặc 05 thg 11 2026. Sửa lời giải và keyTakeaways[1] theo; nói rõ năm đầy đủ chỉ tránh nhầm năm, không tránh nhầm ngày với tháng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[2].error",
+      "quote": "AI đọc ngược ngày và tháng nên xếp sai vị trí.",
+      "loai": "dap-an",
+      "vi_sao": "Lô B đang đứng giữa A (12/10) và F (08/11), đúng vị trí của ngày 5/11. Nếu AI thật sự hiểu là 11/05/2026 thì B phải lên đầu, trước cả C (30/09/2026). Lỗi thật là ngày in ra bị đảo trong khi vị trí vẫn đúng; câu 'xếp sai vị trí' không khớp với danh sách hiển thị.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Bảng gốc ghi 05/11/2026. AI in ngược ngày và tháng; ai đọc danh sách sẽ tưởng lô này quá hạn từ tháng 5.' Hoặc đưa lô B lên đầu danh sách để khớp với cách đọc sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì AI có thể bỏ sót dòng mà không báo",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất (duy nhất) ở quiz[0], quiz[1], quiz[4] và cả câu mở đầu - 4/8 câu. Loại phương án ngắn nhất là một mẹo đoán được (AGENTS.md luật 2, cổng z(ngắn)).",
+      "nguon": null,
+      "de_xuat": "Làm dài một phương án nhiễu bằng chính sai lầm của nó ở quiz[0], quiz[1], quiz[4], không cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Lỗi thứ nhất là bỏ sót dòng: AI trả về 38 trong 40 dòng và vẫn trình bày trôi chảy.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nêu hai lỗi nhưng không giải thích vì sao chúng xảy ra: mô hình viết lại danh sách từng đoạn chứ không chạy một phép sắp xếp, nên có thể rơi hoặc gộp dòng; và kiểu ngày tháng/ngày (mm/dd) phổ biến trong dữ liệu tiếng Anh nên 05/11 dễ bị đọc theo kiểu Mỹ. Không có cơ chế thì người học không biết khi nào rủi ro tăng (danh sách dài hơn, ngày nhỏ hơn 13). Cả bài chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading giải thích hai nguyên nhân và hệ quả: ngày có cả hai số ≤ 12 là chỗ phải soát kỹ; danh sách càng dài càng dễ rơi dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Yêu cầu: sắp hạn sớm nhất lên trước, giữ đủ mọi dòng, không sửa ngày, dòng nào không đọc được thì báo.",
+      "loai": "su-pham",
+      "vi_sao": "Sắp 40 dòng theo ngày là việc mà chức năng Sort của bảng tính làm chính xác và không bao giờ bỏ dòng. Bài không nhắc lựa chọn đó, cũng không gợi ý dùng AI để chuẩn hoá cột ngày rồi để bảng tính sắp - nên người học được dạy dùng công cụ dễ sai cho việc đã có công cụ không sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu (trong callout hoặc paragraph): nếu bảng đã nằm trong Excel/Google Sheets thì dùng Sort; AI hữu ích khi dữ liệu là chữ chép tay, ảnh, hoặc cần chuẩn hoá kiểu ngày trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI trong cuộc trò chuyện này không tự nhắc bạn theo ngày, nó chỉ trả lời khi bạn hỏi.",
+      "loai": "thoi-diem",
+      "vi_sao": "Một số trợ lý AI phổ biến đã có tính năng tác vụ hẹn giờ/nhắc việc; câu này đúng với một cuộc trò chuyện thường nhưng có thể sai với công cụ người học đang dùng. Chưa xác minh tình trạng ở 2026-11.",
+      "nguon": null,
+      "de_xuat": "Đổi lý do của phương án nhiễu sang điều bất biến: AI không nhìn thấy kệ, nên dù có nhắc theo ngày thì nó cũng chỉ nhắc theo bảng chứ không xác nhận được hộp thật.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "AI sắp nhanh; bạn đếm dòng và soát từng ngày.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện bốn lần gần như nguyên văn: feynman oneLiner 'AI sắp thứ tự nhanh, bạn đếm và soát từng dòng.', summary.keyIdea, keyTakeaways[4] và closing. Thêm vào đó list sections[8] chép lại bốn bước của flow sections[4] và đứng liền khối closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn mới (ví dụ: đếm khớp chưa chắc đủ - phải đối chiếu từng lô); bỏ hoặc thay list sections[8] bằng một paragraph về loại lỗi cần ghi lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Bảo AI bỏ nốt 2 dòng còn lại vì chúng chắc gần hết hạn, nên không cần tìm",
+      "loai": "quiz",
+      "vi_sao": "Phương án tự mâu thuẫn (dòng gần hết hạn lại là dòng quan trọng nhất) nên bị loại ngay, không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ: 'Nhờ AI sắp lại từ đầu, lần này chắc sẽ đủ 40 dòng nên khỏi đối chiếu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise. Đã dựng lại thứ tự đúng của 6 lô bằng Python (datetime): đúng là C, A, B, F, D, E; bản AI là C, A, B, F, G, E - thiếu D, thêm G, B đúng vị trí nhưng ngày in ngược. Đã đọc AiLabBlock.tsx: spotError chỉ qua khi bắt đủ mọi đoạn có error."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI trong cuộc trò chuyện này không tự nhắc bạn theo ngày, nó chỉ trả lời khi bạn hỏi. — Các trợ lý AI phổ biến (ChatGPT, Gemini...) ở 2026-11 có tính năng tác vụ hẹn giờ/nhắc theo ngày không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống quầy thuốc cụ thể, có dữ liệu thật để soát và nhắc đúng ranh giới thẩm quyền (hộp quá hạn hỏi dược sĩ, tin chữ trên hộp hơn bảng).",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc cho người không chuyên; nhưng một heading duy nhất và cùng một câu chốt lặp ở bốn chỗ làm bài nghe như mục lục hơn là một mạch giải thích."
+}

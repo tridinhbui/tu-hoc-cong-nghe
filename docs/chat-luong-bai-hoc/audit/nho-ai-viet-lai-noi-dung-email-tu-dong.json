@@ -1,0 +1,100 @@
+{
+ "slug": "nho-ai-viet-lai-noi-dung-email-tu-dong",
+ "id": 2428,
+ "unit": "L124-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[2].text",
+   "quote": "AI không biết giọng của bạn, trừ khi bạn cho xem",
+   "loai": "su-pham",
+   "vi_sao": "Bài chỉ có một heading và một paragraph hai câu; phần còn hiện ra là lead, flow, callout, aiLab. Không đoạn nào giải thích cơ chế: luồng thay chỗ trống bằng cách khớp đúng từng ký tự nhãn (nên {Ten} hiện thô), và vì sao AI hay tự thêm ưu đãi/hạn chót (nó viết theo khuôn thư nhắc thanh toán phổ biến). Hai ý đó chỉ có trong practicePrompt.explanation và scenario (mục gập).",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph sections[3] thêm hai đoạn in đậm: **Chỗ trống khớp từng ký tự.** và **Vì sao AI thêm lời hứa.**",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.explanation",
+   "quote": "{Ten} không khớp nhãn {Tên} nên thư hiện chữ thô",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài dạy đặt tên chỗ trống có dấu tiếng Việt ({Tên}, {Số tiền}) mà không cảnh báo rằng cùng một chữ có dấu có thể được mã hoá hai cách (Unicode dựng sẵn và tổ hợp), nên '{Tên}' trông giống hệt vẫn có thể không khớp; nhiều công cụ gửi thư cũng chỉ nhận tên trường không dấu. Chính ví dụ {Ten}/{Tên} cho thấy rủi ro này.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: đặt tên chỗ trống không dấu, không khoảng trắng (ví dụ {ten}, {so_tien}) theo đúng cú pháp của công cụ gửi thư.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[0]",
+   "quote": "Để tránh bị tính phí gửi thư khi luồng chạy thật cho khách",
+   "loai": "quiz",
+   "vi_sao": "Nhiều phương án nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3): 'tránh bị tính phí', quiz[0] 'Đánh dấu đoạn chữ cần được dịch sang tiếng Anh', 'Ngăn khách chỉnh sửa nội dung thư', quiz[4] 'Đặt tên cho AI là tên của bạn để nó nhập vai' – loại được ngay mà không cần hiểu bài.",
+   "nguon": null,
+   "de_xuat": "Thay bằng ngộ nhận thật: 'Để AI kiểm lại chính tả thư trước khi gửi', 'Chỗ trống giúp AI biết đoạn nào cần viết lại'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].responses[1].requires",
+   "quote": "template",
+   "loai": "su-pham",
+   "vi_sao": "Phản hồi chỉ yêu cầu phần 'template' đúng nên cũng hiện khi người học chọn đúng cả 'Giọng của bạn' mà sai 'Điều cần giữ' – nhưng văn bản nói 'giọng khuôn mẫu', mâu thuẫn với lựa chọn giọng đúng họ vừa chọn.",
+   "nguon": null,
+   "de_xuat": "Thêm phản hồi cho tổ hợp template+voice (giọng đúng nhưng AI thêm ưu đãi), hoặc đổi chú thích phản hồi này cho không nhắc tới giọng.",
+   "muc_do": "Low",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].lines[0]",
+   "quote": "AI viết lời quanh chỗ trống; chỗ trống, số và lời hứa là phần bạn giữ.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng summary.keyIdea ('AI viết lời quanh chỗ trống; bạn giữ chỗ trống, lời hứa và giọng.'); closing[1] lặp paragraph và keyTakeaways[3], closing[2] lặp keyTakeaways[4].",
+   "nguon": null,
+   "de_xuat": "Viết lại closing thêm góc nhìn mới, ví dụ vì sao một lỗi trong mẫu bị nhân lên theo số khách.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].oneLiner",
+   "quote": "AI là người viết lời thiệp: nhờ nó soạn lời thì được, nhưng chỗ trống thì phải giữ nguyên để luồng điền.",
+   "loai": "su-pham",
+   "vi_sao": "Trực giác chính (thiệp mời in sẵn) nằm trong feynman – mục gập; scenario chọn biến thể cũng nằm trong mục gập.",
+   "nguon": null,
+   "de_xuat": "Đưa hình ảnh thiệp mời vào lead hoặc paragraph.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Một cửa hàng nội thất nhỏ (hypothetical)",
+   "loai": "bien-tap",
+   "vi_sao": "Chữ tiếng Anh chen giữa câu tiếng Việt.",
+   "nguon": null,
+   "de_xuat": "Bỏ '(hypothetical)'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "aiLab lắp yêu cầu có ba phần với phản hồi cho thấy cụ thể AI bịa tên, số tiền, hạn chót, phí trễ hạn khi thiếu mẫu và luật giữ.",
+ "giong_van": "Giọng thân, câu ngắn, ví dụ đúng bối cảnh người đi làm; nhưng thân bài quá mỏng và closing chép lại summary."
+}

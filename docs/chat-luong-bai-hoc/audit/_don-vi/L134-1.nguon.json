@@ -1,0 +1,36 @@
+{
+  "unit": "L134-1",
+  "claims": [
+    {
+      "slug": "trang-gioi-thieu-dau-tien-cho-ai",
+      "where": "explanation",
+      "quote": "Nó thường không hỏi lại mà cứ dựng luôn, và nó không biết chị bán bánh gì.",
+      "claim": "Công cụ dựng trang bằng AI phổ biến (2026-11) thường không hỏi lại trước khi dựng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.createwith.com/tool/v0/updates/v0-adds-clarifying-questions-before-generating-web-apps", "trich": "v0 can now ask clarifying questions before it starts generating (17/12/2025)"},
+        {"url": "https://docs.lovable.dev/features/plan-mode", "trich": "Lovable may ask clarifying questions ... before proposing a plan"},
+        {"url": "https://v0.app/docs/agentic-features", "trich": "progresses through multi-step tasks automatically"}
+      ],
+      "de_xuat": "Giữ ý chính nhưng có thể thêm sắc thái: một số công cụ (v0, chế độ Plan của Lovable) có thể hỏi lại, nhưng không phải lúc nào cũng hỏi và không hỏi đủ ba câu về người xem, nhu cầu, nút bấm.",
+      "ghi_chu": "Từ 12/2025 v0 'có thể' hỏi làm rõ, nhưng nguồn nói rõ là không hỏi với mọi prompt; Lovable chỉ hỏi chắc chắn ở Plan mode (người dùng phải chọn), Build mode thì 'implement changes'. Không nguồn nào nói hỏi lại là mặc định luôn xảy ra, nên chữ 'thường' vẫn đứng được. Nguồn v0 là bên thứ ba; trang docs chính thức của v0 không nói về việc hỏi lại. Đã hết lượt tìm kiếm web trước khi kịp tra Bolt/ChatGPT/Claude."
+    },
+    {
+      "slug": "chon-noi-dung-that-truoc-khi-dung",
+      "where": "explanation",
+      "quote": "Nó không có quyền xem hồ sơ kinh doanh hay mạng xã hội của chị, và giờ mở cửa mỗi tiệm mỗi khác.",
+      "claim": "Công cụ dựng trang bằng AI không tra được hồ sơ kinh doanh hay mạng xã hội công khai của tiệm.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://docs.replit.com/core-concepts/agent/web-search", "trich": "built into Agent ... there's nothing to toggle on"},
+        {"url": "https://docs.replit.com/core-concepts/agent/web-search", "trich": "Retrieve detailed information from specific websites and URLs"},
+        {"url": "https://v0.app/docs/agentic-features", "trich": "v0 can search the web in real time"},
+        {"url": "https://v0.app/docs/agentic-features", "trich": "can also visit external URLs to capture visual references"}
+      ],
+      "de_xuat": "Viết lại cho đúng với công cụ có tìm web: 'Có công cụ tự tìm trên web được, nhưng nó không vào được tài khoản hay trang cần đăng nhập của chị, có thể nhầm sang tiệm trùng tên, và không biết thông tin nào đã cũ. Vì vậy bảng thông tin thật phải do chị chuẩn bị và đưa vào.' Xem lại cả openingOptions[1] ('AI tra được thông tin thật của tiệm qua mạng xã hội') để khung sai của nó là 'tin hoàn toàn vào những gì AI tự tìm', không phải 'AI không tìm web được'.",
+      "ghi_chu": "Câu đúng nếu hiểu là AI không có quyền vào tài khoản (Google Business Profile, trang quản trị Facebook). Nhưng như một khẳng định chung thì đã sai: tìm web của Replit Agent bật sẵn và đọc được URL cụ thể; v0 tìm web và mở URL bên ngoài khi được yêu cầu (docs không nói là bật mặc định). Chưa xác minh được Facebook/Instagram có chặn các công cụ này hay không (nhiều trang cần đăng nhập), cũng chưa tra được Lovable vì đã hết lượt tìm kiếm. Kết luận sư phạm (chị tự chuẩn bị thông tin thật) vẫn đúng; chỉ lý do đưa ra là quá tuyệt đối."
+    }
+  ]
+}

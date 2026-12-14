@@ -1,0 +1,137 @@
+{
+  "slug": "hoa-don-dam-may-nhung-khoan-khong-thay-truoc",
+  "id": 322,
+  "unit": "L029-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "vì đó là khoản duy nhất tăng được mà không cần ai đổi gì",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Duy nhất\" sai: tự động mở rộng tăng số máy, ảnh/tệp người dùng tải lên và log tăng dung lượng lưu trữ, bản sao lưu tích tụ - chính sections[5] của bài liệt kê \"Bản sao lưu cũ không có chính sách xoá, tích tụ từng tháng một\". Lời giải còn khẳng định \"Máy chủ và dung lượng lưu trữ đều cần một hành động của ai đó mới tăng lên\", mâu thuẫn với thân bài; nhiễu \"dung lượng lưu trữ\" vì thế cũng đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành \"khoản tăng theo người dùng mà không cần ai đổi cấu hình, và hay tăng đột biến nhất\"; sửa lời giải để thừa nhận lưu trữ cũng tăng tự nhiên nhưng hiếm khi gấp đôi trong một tháng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Tính với mức giá thấp hơn so với truyền ra internet nên thường không đáng kể",
+      "loai": "quiz",
+      "vi_sao": "Vế đầu của nhiễu là đúng: ở các nhà cung cấp lớn, phí truyền giữa hai vùng thường thấp hơn đáng kể so với truyền ra internet (vd. cỡ 0,02 USD/GB so với cỡ 0,09 USD/GB ở bậc đầu). Đáp án khoá \"Tính như dữ liệu đi ra\" dễ bị đọc là cùng giá. Chỉ vế \"không đáng kể\" là sai, nên câu hỏi phân biệt bằng một nửa phương án.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án \"Tính phí theo GB như một loại dữ liệu đi ra, nên đặt khác vùng sinh chi phí đều đặn\", và đổi nhiễu thành \"Miễn phí nếu cùng một tài khoản\".",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Xoá một máy ảo thường không xoá ổ đĩa gắn với nó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ở AWS ổ gốc tạo cùng máy mặc định DeleteOnTermination = true, ở GCP ổ khởi động mặc định auto-delete; ổ còn lại sau khi xoá máy chủ yếu là ổ dữ liệu gắn thêm hoặc ổ gốc đã đổi cài đặt. Câu \"thường không xoá\" (lặp ở sections[5].items[0] và quiz[2]) nói quá phạm vi.",
+      "nguon": null,
+      "de_xuat": "Viết \"Xoá máy ảo thường không xoá các ổ đĩa dữ liệu gắn thêm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "nhiều nhà cung cấp tính phí đúng cho trường hợp này",
+      "loai": "thoi-diem",
+      "vi_sao": "Từ 2024 AWS tính phí mọi địa chỉ IPv4 công khai, kể cả đang gắn vào máy, nên \"tính phí đúng cho trường hợp không gắn\" đã không còn là đặc điểm phân biệt ở nhà cung cấp lớn nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm \"và một số nhà cung cấp nay tính phí mọi địa chỉ IPv4 công khai, kể cả đang dùng\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].right.text",
+      "quote": "Ngay từ đầu, đừng đợi có dữ liệu vài tháng.",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu sai lầm thường gặp quan trọng nhất về cảnh báo ngân sách: nó chỉ báo, không chặn chi tiêu, và dữ liệu chi phí có độ trễ nhiều giờ. Với ví dụ \"vòng lặp lỗi chạy suốt cuối tuần\", một email cảnh báo không dừng được vòng lặp.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: cảnh báo không phải trần chi tiêu; cần người nhận hoặc hành động tự động khi vượt ngưỡng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì nó chỉ được tính vào cuối kỳ thanh toán nên bạn không theo dõi được lúc đang phát sinh",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này gần với chính đáp án quiz[4] (\"vì hoá đơn bất ngờ chỉ lộ ra vào cuối kỳ thanh toán\") và keyTakeaways[4]; người học nhớ đúng câu bài dạy lại bị chấm sai ở câu khác. Bảng chi phí thật ra cập nhật trong ngày.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một hiểu lầm khác, và sửa quiz[4]/keyTakeaways thành \"chỉ lộ ra khi bạn mở bảng chi phí, thường là vào cuối kỳ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].explanation",
+      "quote": "tổng nhìn gần đúng mà từng dòng đều sai",
+      "loai": "ma",
+      "vi_sao": "Chạy mã khởi đầu: chỉ dòng \"Dữ liệu đi ra\" (10800) và \"Bộ cân bằng tải\" (0) sai; \"Máy ảo: 4320 xu\" và \"Lưu trữ: 1000 xu\" đúng. \"Từng dòng đều sai\" không khớp đầu ra.",
+      "nguon": null,
+      "de_xuat": "Viết \"tổng chỉ lệch 12,60 USD mà hai dòng sai hẳn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Khoản làm hoá đơn phình ra không phải giá máy - đó là con số duy nhất ai cũng nhìn.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần nguyên văn câu thứ hai của lead; whyItMatters và lead cũng mở bằng cùng một câu \"Hoá đơn đám mây tăng gấp đôi mà không ai đổi gì...\". Ổ đĩa mồ côi lặp ở realWorldExample, list, quiz[2], keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea thành góc nhìn mới, vd. \"khoản bất ngờ là khoản do người dùng hoặc sự quên quyết định, không do bạn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in Dữ liệu đi ra 10800, Bộ cân bằng tải 0, Tổng 16120 xu = 161,20 USD - khác expectedOutput, tức trượt đúng như yêu cầu."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra trùng từng ký tự expectedOutput (Tổng: 17380 xu = 173,80 USD)."
+    },
+    {
+      "where": "sections[10] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính tay hai đầu: x=0 → 0; x=1000, mb=10, price=0.12 → ≈1171,9 USD; không NaN/Infinity."
+    },
+    {
+      "where": "sections[9] sim cloud/stop-vm",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission có trong mission-ids.json; engine.ts tính ổ đĩa khi máy dừng (vmDiskStopped), khớp lời task."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "gọi dịch vụ giữa hai VÙNG khác nhau cũng được tính như dữ liệu đi ra — đơn giá truyền giữa vùng so với ra internet ở 2026-11 của các nhà cung cấp lớn?",
+    "Địa chỉ mạng tĩnh đã cấp mà không gắn vào máy nào - nhiều nhà cung cấp tính phí đúng cho trường hợp này. — AWS tính phí mọi IPv4 công khai từ 2024; còn đúng ở 2026-11?",
+    "Xoá một máy ảo thường không xoá ổ đĩa gắn với nó. — mặc định xoá ổ gốc/ổ dữ liệu khi xoá máy ở AWS, GCP, Azure hiện nay?",
+    "Đưa dữ liệu lên đám mây thường không mất phí; lấy ra thì tính theo mỗi gigabyte, không có trần. — vẫn đúng với các nhà cung cấp lớn ở 2026-11?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập dựng hoá đơn theo dòng có hai lỗi lệch ngược chiều buộc người học đọc từng dòng, cùng biểu đồ có tham số cho thấy phí đi ra tăng theo người dùng - đúng cơ chế bài dạy.",
+  "giong_van": "Câu ngắn, cụ thể, heading dẫn ý (\"Sự bất đối xứng cơ bản\" → \"Thứ chạy mà không ai dùng\" → \"Hai việc làm một lần\"); lead, whyItMatters và summary lặp cùng câu mở."
+}

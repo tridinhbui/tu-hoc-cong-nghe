@@ -1,0 +1,113 @@
+{
+  "slug": "dua-trang-len-mang-can-nhac-gi-truoc",
+  "id": 2537,
+  "unit": "L135-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].hints[0]",
+      "quote": "Rồi tìm trên bản gọn mẫu (?<!\\d)(?:\\+84|0)[35789]\\d{8}(?!\\d).",
+      "loai": "quiz",
+      "vi_sao": "Hai gợi ý đưa nguyên văn cả ba biểu thức chính quy và lệnh re.sub của lời giải; người học chép gợi ý vào là qua, nên bài tập không còn đo được việc hiểu cách nhận dạng số điện thoại.",
+      "nguon": null,
+      "de_xuat": "Gợi ý nói ý (bỏ dấu phân cách trước, chặn chữ số ở hai đầu) mà không đưa biểu thức hoàn chỉnh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "so dien thoai (di động Việt Nam: 0 hoặc +84, rồi một chữ số trong 3, 5, 7, 8, 9, rồi 8 chữ số nữa",
+      "loai": "su-pham",
+      "vi_sao": "Bài trong chặng dựng trang cho người bán hàng nhỏ, thân bài không dạy biểu thức chính quy, lookbehind hay re.sub, rồi bài tập đòi viết chúng; tiền đề chưa dạy xuất hiện.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong task hoặc caption nói ngắn re.search và (?<!\\d) làm gì, hoặc cho sẵn hàm tìm số điện thoại và chỉ để người học viết phần CCCD/địa chỉ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].segments[3].error",
+      "quote": "Số dùng cho việc riêng, nên dùng số riêng cho bán hàng.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Số riêng\" trong bài mang hai nghĩa ngược nhau: số cá nhân cần giấu (whyItMatters \"số điện thoại riêng\", explanation \"số điện thoại nào là số riêng\") và số tách riêng cho bán hàng (realWorldExample \"số riêng cho việc bán hàng\", task aiLab \"số bán hàng riêng\"). Ở câu này cả hai nghĩa đứng cạnh nhau.",
+      "nguon": null,
+      "de_xuat": "Gọi thống nhất \"số cá nhân\" và \"số bán hàng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Bước 3 - Đọc hướng dẫn chính thức của nơi đăng trang để biết cách bật, tắt hiển thị; không đoán theo dịch vụ khác.",
+      "loai": "bien-tap",
+      "vi_sao": "List đặt \"đọc hướng dẫn\" ở bước 3 và \"kiểm lại toàn trang\" ở bước 4, flow ngay sau đảo ngược thứ tự; cùng ý \"đọc hướng dẫn chính thức\" lặp ở diagram, list, flow, keyTakeaways và quiz[3] mà bài không nói được gì cụ thể về việc bật/tắt hiển thị.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc flow; thống nhất một thứ tự; thay một lần lặp bằng ví dụ cụ thể (trang để chế độ riêng tư, link không công khai).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba thứ cần rà trước khi chia sẻ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading và heading đầu là nhãn liệt kê; chuỗi list → flow → aiLab → callout → scenario không có heading dẫn nào, nên dàn ý không đọc ra từ heading.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và thêm heading trước callout, ví dụ \"Gỡ xuống không thu hồi được bản đã bị chụp\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].title",
+      "quote": "Khách hỏi xin số điện thoại riêng",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề kịch bản không khớp nội dung: không có khách nào hỏi xin số; kịch bản là chính bạn phát hiện số dùng chung với gia đình rồi xử lý ảnh hàng xóm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Rà lần cuối trước khi gửi link\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Khi bạn đã che màu đi một phần khuôn mặt",
+      "loai": "bien-tap",
+      "vi_sao": "\"Che màu\" không tự nhiên và mơ hồ (tô màu? làm mờ?).",
+      "nguon": null,
+      "de_xuat": "Viết \"Khi bạn đã làm mờ một phần khuôn mặt\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: chỉ in dong 3, dong 8 (email), tong: 2 - trượt như mong đợi; đúng câu \"bỏ sót bốn trong sáu dòng\"."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra trùng từng ký tự expectedOutput (6 dòng + tong: 6). Mã vận đơn 13 chữ số ở dòng 7 không bị bắt nhờ (?<!\\d)/(?!\\d)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Giao hàng trong khu vực Quận 3 và Quận 10. - TP.HCM bỏ cấp quận từ 1/7/2025; dữ liệu minh hoạ có nên dùng tên phường mới không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập quét thông tin cá nhân chạy đúng, có trường hợp biên thật (mã vận đơn 13 chữ số) và lời giải nói rõ giới hạn: danh sách rỗng không chứng minh trang sạch.",
+  "giong_van": "Rõ và gần gũi với người bán hàng nhỏ, nhưng các ý chính lặp ở năm vị trí và hai heading không tạo thành mạch lập luận."
+}

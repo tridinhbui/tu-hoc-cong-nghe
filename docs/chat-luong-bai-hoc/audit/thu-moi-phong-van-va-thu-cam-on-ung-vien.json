@@ -1,0 +1,122 @@
+{
+  "slug": "thu-moi-phong-van-va-thu-cam-on-ung-vien",
+  "id": 2011,
+  "unit": "L083-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Ngày giờ, địa điểm hoặc đường link, người gặp và cách xác nhận",
+      "loai": "su-pham",
+      "vi_sao": "Bài mang tên thư mời và thư từ chối nhưng thân bài không dạy thư mời gồm những gì: paragraph sections[3] chỉ nói 'ba chỗ dễ nhầm: tên, giờ và địa điểm', aiLab chỉ dựng mẫu thư từ chối, không có mẫu thư mời nào. 'Đường link', 'người gặp', 'cách xác nhận' chỉ xuất hiện ở keyTakeaways và hàng của feynman (bị gập trong 'Học sâu hơn'). Quiz[1] hỏi đúng phần không được dạy.",
+      "nguon": null,
+      "de_xuat": "Mở rộng paragraph sections[3] (không thêm khối trước aiLab) bằng các thành phần bắt buộc của thư mời: ngày giờ, địa điểm hoặc link họp, người gặp, cách xác nhận và hạn xác nhận; tốt hơn nữa là đưa một mẫu thư mời có chỗ trống vào phần sau aiLab.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Mẫu cho mỗi loại thư giữ phần chung ổn định (giờ, địa điểm, lời cảm ơn)",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với chính bài: feynman và aiLab coi giờ, địa điểm là chỗ trống điền từ bảng cho từng người, còn câu này xếp chúng vào 'phần chung ổn định'. Người học đọc câu mở đầu dễ hiểu là giờ, địa điểm nằm cố định trong mẫu.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'giữ phần chung ổn định (lời chào, lời cảm ơn, cách xác nhận), còn tên, giờ, địa điểm là chỗ trống lấy từ bảng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "80 phút (= 40 × (8 − 3) ÷ 2.5, chia sai cho số thư)",
+      "loai": "quiz",
+      "vi_sao": "Phép tính ra đúng 80 nhưng chú thích sai: 2,5 không phải số thư (40), và không có lối nghĩ nào của người học dẫn tới chia cho 2,5 - phương án nhiễu không là sai lầm thật (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. '220 phút (= 40 × (8 − 3) + 20, cộng phút dựng mẫu thay vì trừ)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Xoá câu đó",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng chỉ 10 ký tự trong khi ba phương án nhiễu 35-54 ký tự (0,27 lần trung bình) - tách hẳn khỏi dải ±20% của luật 6, chọn phương án ngắn bất thường là trúng.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án đủ một mệnh đề, vd. 'Xoá câu đó, vì công ty chưa có quy định lưu hồ sơ', và giữ phương án nhiễu trong cùng dải độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: 30 thư là 30 cơ hội nhầm",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; chart, aiLab, comparison, callout và list đứng nối nhau không có mệnh đề dẫn, nên đọc heading không ra dàn ý (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, vd. 'Chữ để AI viết, số để bảng điền' trước aiLab và 'Lý do từ chối không phải việc của mẫu' trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[2]",
+      "quote": "Bước 3 - Điền tên, giờ, địa điểm từ bảng theo dõi.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước chép lại diagram bốn bước và keyTakeaways; vì scenario bị gập, trên trang thấy comparison → callout → list → closing, list và closing là hai khối liệt kê liền nhau không đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói điều chưa có ở diagram (vd. vì sao gửi thử 3 thư bắt được lỗi lệch cột).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s1.choices[0].label",
+      "quote": "Ghép dữ liệu từ bảng vào chỗ trống của từng mẫu",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói 'ghép dữ liệu từ bảng' như một thao tác hiển nhiên nhưng không nói làm bằng gì (trộn thư/mail merge trong Word, Gmail hoặc Google Sheets), nên người học không có cách thật để làm 30 thư mà không qua AI.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3] hoặc comparison: chỗ trống {ten}, {ngay_gio} được điền bằng chức năng trộn thư (mail merge) của trình soạn thảo hoặc email, không phải bằng AI.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Thư mời phỏng vấn và thư từ chối lịch sự, đủ rõ",
+      "loai": "bien-tap",
+      "vi_sao": "Slug là 'thu-cam-on-ung-vien' trong khi tiêu đề và nội dung nói về thư từ chối; không ảnh hưởng người học nhưng dễ gây nhầm khi tra cứu.",
+      "nguon": null,
+      "de_xuat": "Ghi vào tồn đọng; không đổi slug vì slug là khoá dữ liệu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính hai biểu thức ở hai đầu thanh trượt (hand 2-15, edit 1-8, base 5-60, x 5-60): đều hữu hạn, không NaN; với giá trị mặc định x=40 cho 5,33 giờ so với 2,33 giờ, khớp quiz[3]."
+    },
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "khop",
+      "ghi_chu": "40×8=320, 20+40×3=140, chênh 180 (đáp án đúng); 320−120=200 và 40×5÷2,5=80 đúng số ghi cạnh, nhưng chú thích của 80 không mô tả sai lầm thật."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab dựng prompt thư từ chối tách rõ chữ (AI viết) khỏi dữ liệu (bảng điền) và có phản hồi cho thấy đúng câu AI tự hứa lưu hồ sơ; chart với thanh trượt gắn đúng con số của quiz.",
+  "giong_van": "Giọng tử tế, câu ngắn, tình huống quen với người làm nhân sự; một heading duy nhất và list chép lại diagram khiến nửa sau nghe như liệt kê."
+}

@@ -1,0 +1,167 @@
+{
+  "slug": "value-at-risk-var-stress-testing",
+  "id": 1217,
+  "unit": "L050-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 60,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Khoảng 30 giây (= chia số kết nối cho độ trễ thay vì cho tốc độ đến của yêu cầu)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi bên cạnh không ra con số ghi: chia số kết nối cho độ trễ là 200 ÷ 2 = 100 giây, không phải 30 (đã tính lại). Không phép nhầm tự nhiên nào từ 200, 2 và 150 ra 30. Nhiễu số phải mang đúng số học sinh ra nó (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Khoảng 100 giây (= 200 ÷ 2, chia số kết nối cho độ trễ thay vì cho tốc độ đến)', và sửa cùng lúc bản EN.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:practicePrompt.options[3]",
+      "quote": "About 30 seconds (= dividing the connection count by the delay rather than by the arrival rate)",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN mang nguyên lỗi số học của bản Việt: 200 ÷ 2 = 100, không phải 30.",
+      "nguon": null,
+      "de_xuat": "Sửa đồng thời với bản Việt: 'About 100 seconds (= 200 ÷ 2, ...)'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì hệ thống không phát hiện được là có vấn đề",
+      "loai": "quiz",
+      "vi_sao": "Lời giải của chính câu này viết 'Chậm lại thì không có lỗi nào để nhận' - tức là xác nhận ý của nhiễu này. options[0] (thử lại tự động nhân thêm yêu cầu vào phụ thuộc đang chậm) cũng là cơ chế thật, và bài cong-cu-giam-thiet-hai-khi-phu-thuoc-ngoai-hong dạy nó như đáp án đúng ở quiz[4]. Người hiểu bài bảo vệ được ít nhất hai nhiễu.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật, vd. 'Vì phụ thuộc chậm trả về dữ liệu sai thay vì lỗi', và viết lời giải nói vì sao không phát hiện được không phải là nguyên nhân gốc (cạn tài nguyên mới là).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.text",
+      "quote": "Kết quả là một con số ngưỡng, và nó không dự đoán được sự cố thật nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: thử nhân tải vẫn bắt được sự cố dạng dung lượng (đợt khuyến mãi, cao điểm theo mùa). Cùng ý ở quiz[0] đáp án 'sự cố thật hiếm khi có hình dạng đó'. Người học có thể bỏ hẳn thử dung lượng.",
+      "nguon": null,
+      "de_xuat": "'...và nó chỉ dự đoán được loại sự cố có hình dạng tải tăng đều - không phải loại hay gặp nhất.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đây là lý do thời gian chờ tối đa quan trọng hơn hầu hết tham số khác.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cạn kết nối chỉ được nêu; phép tính dùng trong exercise và practicePrompt (kết nối bị giữ = tốc độ đến × thời gian giữ, định luật Little) không được dạy trong thân bài, chỉ xuất hiện trong hints. Timeout và ngắt mạch (circuit breaker) xuất hiện trong scenario mà không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] một câu có phép tính: '20 yêu cầu/giây × 5 giây = 100 kết nối bị giữ cùng lúc (định luật Little)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Tần suất",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; đọc riêng các heading không ra lập luận ở đoạn cuối.",
+      "nguon": null,
+      "de_xuat": "'Kết quả thử chỉ đúng cho phiên bản đã thử'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Sự cố thật hiếm khi có hình dạng của tải bình thường nhân lên.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép gần nguyên văn keyTakeaways[0] và [1], không thêm góc nhìn; realWorldExample cũng lặp lại câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Viết closing nối ý: hình dạng + thời gian trở lại + chạy lại theo lịch là ba câu hỏi của một phép thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao thiết kế phép thử bằng cách nhân tải lên là chưa đủ?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python về số kết nối bị giữ nhưng không câu quiz nào đọc mã hay tính số kết nối; năm câu đều là 'vì sao' khái niệm.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: 30 yêu cầu/giây, độ trễ 4 giây, hồ 100 → giữ 120, cạn; nhiễu mang phép tính sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Kịch bản cực đoan trả lời câu khác",
+      "loai": "bien-tap",
+      "vi_sao": "Không nêu thuật ngữ Anh phổ biến: load test, stress test, timeout, circuit breaker (scenario 'ngắt mạch'), recovery time. Người học không tra được tài liệu gốc.",
+      "nguon": null,
+      "de_xuat": "Thêm thuật ngữ gốc trong ngoặc ở lần đầu: 'phép thử chịu tải (load test)', 'kịch bản cực đoan (stress test)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "slug",
+      "quote": "value-at-risk-var-stress-testing",
+      "loai": "bien-tap",
+      "vi_sao": "Slug nói về VaR/stress testing tài chính trong khi nội dung là kiểm thử chịu tải phần mềm; slug là khoá dữ liệu nên không đổi được, chỉ ghi nhận.",
+      "nguon": null,
+      "de_xuat": "Giữ slug, ghi tồn đọng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:duration",
+      "quote": "9 min",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN ghi 9 phút trong khi bản Việt là 14 phút; nội dung hai bản cùng độ dài.",
+      "nguon": null,
+      "de_xuat": "Bỏ duration khỏi bản EN hoặc đồng bộ 14 min.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: in 'giữ 20 kết nối, ổn' cho cả ba độ trễ - trượt đúng ý."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in đúng expectedOutput (1 / 10 / 100 kết nối, CẠN ở 5s)."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại: 200/150 = 1,33 s (đáp án đúng); 200/2 = 100, không phải 30 như options[3] ghi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Một phụ thuộc chậm lại nhưng không chết - hình dạng gây sập nhiều nhất và hiếm khi được thử — khẳng định thống kê ('nhiều nhất') không có nguồn; cần tra một khảo sát sự cố/postmortem hoặc viết mềm lại."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cong-cu-giam-thiet-hai-khi-phu-thuoc-ngoai-hong",
+      "noi_dung": "Bài kia dạy thử lại nhân lưu lượng vào dịch vụ đang quá tải là đáp án đúng (quiz[4]); bài này dùng 'thử lại tự động sẽ nhân thêm số yêu cầu gửi tới phụ thuộc đang chậm' làm nhiễu ở quiz[1] mà lời giải không nói vì sao nó không phải lý do."
+    }
+  ],
+  "diem_manh": "Lập luận 'thử theo hình dạng sự cố, đo thời gian trở lại' rõ và cụ thể; exercise và practicePrompt tính đúng cơ chế cạn kết nối.",
+  "giong_van": "Giọng tự nhiên như đồng nghiệp giải thích, câu gọn; thiếu thuật ngữ Anh gốc và closing chép keyTakeaways."
+}

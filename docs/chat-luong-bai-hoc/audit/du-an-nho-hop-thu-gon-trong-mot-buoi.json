@@ -1,0 +1,127 @@
+{
+  "slug": "du-an-nho-hop-thu-gon-trong-mot-buoi",
+  "id": 2484,
+  "unit": "L130-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 2
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].segments[4].text",
+      "quote": "Quy tắc Lịch họp nên thêm điều kiện người gửi để giảm nhầm.",
+      "loai": "dap-an",
+      "vi_sao": "Nhiệm vụ yêu cầu 'Đánh dấu chỗ AI thêm' và bảng chỉ có số liệu; câu khuyến nghị này cũng là thứ AI thêm vào (bảng không có), nhưng không được gắn error. Người làm đúng theo đề sẽ bị báo đánh dấu sai (SpotErrorLab cho qua khi falseFlags ≤ 1 nên vẫn qua, nhưng phản hồi nói sai).",
+      "nguon": null,
+      "de_xuat": "Đổi đề thành 'Đánh dấu chỗ AI bịa số liệu hoặc thêm quy tắc không có trong bảng', hoặc thay câu này bằng một câu suy ra trực tiếp từ bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[5].explanation",
+      "quote": "Liếc từng thư mục là cách duy nhất biết thư nào đi nhầm chỗ.",
+      "loai": "ky-thuat",
+      "vi_sao": "'Cách duy nhất' quá mạnh, và liếc thư mục quy tắc chỉ bắt được thư bắt nhầm, không bắt được thư bỏ sót (vẫn nằm ở hộp thư chính) — trong khi bài dạy đếm cả ba: đúng, nhầm, sót.",
+      "nguon": null,
+      "de_xuat": "Viết 'Liếc từng thư mục là cách trực tiếp nhất để thấy thư bắt nhầm; thư bỏ sót thì tìm ở hộp thư chính'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Hai khái niệm: bảng thử (ghi số thư bắt đúng, nhầm, sót) và bật dần (mỗi ngày bật một quy tắc). Hai thứ đó làm cho bộ quy tắc của bạn đáng tin.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: vì sao bật dần giúp truy nguyên, vì sao 30 thư cũ là đủ, vì sao điều kiện rộng bắt nhầm và hẹp bỏ sót không được giải thích trong thân bài (lý do truy nguyên chỉ có ở explanation câu mở đầu và quiz).",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3]/[5]: một đoạn về truy nguyên khi nhiều quy tắc cùng chạy và về đánh đổi nhầm–sót.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7]",
+      "quote": "Năm quy tắc là đủ cho tuần đầu.",
+      "loai": "bien-tap",
+      "vi_sao": "list rồi comparison đứng liền nhau không có đoạn nối (chuẩn mục 2 luật 1); cả diagram, flow, list và comparison đều nhắc lại cùng quy trình năm bước.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph nối flow với comparison, nói hệ quả của bật hàng loạt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Năm quy tắc đã thử tốt hơn hai mươi quy tắc chưa thử.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng subtitle 'Năm quy tắc đã thử trên 30 thư cũ tốt hơn hai mươi quy tắc chưa ai kiểm.' và comparison; closing[0] lặp lại keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết keyIdea thêm góc nhìn (đo được thì mới tin được).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Đây là dự án nhỏ gom cả chặng đầu",
+      "loai": "bien-tap",
+      "vi_sao": "'gom cả chặng đầu' khó hiểu: đây là bài 5 của Chặng 54, gom các bài 1-4 về hộp thư chứ không phải 'chặng đầu'.",
+      "nguon": null,
+      "de_xuat": "Viết 'gom bốn bài vừa học về hộp thư'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "đáp án “Quy tắc bỏ sót 2…” nhầm nhầm-với-sót",
+      "loai": "bien-tap",
+      "vi_sao": "Câu 'nhầm nhầm-với-sót' đọc vấp.",
+      "nguon": null,
+      "de_xuat": "Viết 'lẫn thư bắt nhầm với thư bỏ sót'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Những việc của đồng nghiệp",
+      "loai": "quiz",
+      "vi_sao": "Phương án 26 ký tự cạnh các phương án 50-64 ký tự, lệch dải độ dài (AGENTS.md luật 6) và gần như vô lý nên bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Viết thành sai lầm thật, ví dụ 'Những việc sếp hay giao gấp, vì chúng quan trọng nhất trong tuần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 10−8=2 bắt nhầm, 8/10=80%."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "12−9=3, 12+9=21."
+    },
+    {
+      "where": "sections[10].segments[3].error",
+      "ket_qua": "khop",
+      "ghi_chu": "(9+6+5)/(10+8+5)=20/23≈86,96%, khớp 'khoảng 87%'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bảng thử bắt đúng–nhầm–sót trên 30 thư cũ là một phép đo cụ thể, có quiz tính toán và aiLab soát số liệu AI bịa (97% so với 87%).",
+  "giong_van": "Ngắn gọn, dễ hiểu nhưng khô; keyTakeaways là các mảnh câu, và nhiều khối lặp lại cùng quy trình năm bước thay vì giải thích vì sao."
+}

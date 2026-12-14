@@ -1,0 +1,133 @@
+{
+  "slug": "thu-tu-tin-nhan",
+  "id": 185,
+  "unit": "L013-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].nodes.race.text",
+      "quote": "người tiêu thụ xử lý tin giao nhanh hơn rồi bị tin huỷ ghi đè ngược lại thứ tự",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế bị mô tả ngược: nút bug nói trạng thái cuối là 'đã giao' dù khách đã huỷ, nhưng câu này nói tin giao xong trước rồi tin huỷ ghi đè - tức trạng thái cuối là 'huỷ', đúng thứ tự và không có lỗi. Để ra triệu chứng, tin huỷ phải xong trước rồi tin giao (chậm hơn) ghi đè. Câu 'Tin huỷ đơn đến sau tin giao hàng' cũng lệch với 'khách đã huỷ trước đó' ở nút bug.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Tin giao đến trước tin huỷ chưa đầy một giây, nhưng người tiêu thụ nhận tin giao chậm hơn; tin huỷ xong trước rồi bị tin giao ghi đè.' và thống nhất thứ tự sự kiện với nút bug.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Đợi một khoảng thời gian rồi sắp xếp lại các tin nhắn nhận được theo dấu thời gian",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận phương án này 'có dùng được', trong khi câu hỏi 'Cách nào giúp người tiêu thụ chịu được sai thứ tự?' không giới hạn 'rẻ nhất'. options[3] (đánh số thứ tự và yêu cầu gửi lại khi thiếu) cũng là kỹ thuật thật. Phương án nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'Cách nào rẻ nhất và chịu được cả nhận trùng?' hoặc thay hai nhiễu bằng cách làm thật sự sai (ví dụ 'tin nào đến sau thì ghi đè').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "Dùng số phiên bản trong tin nhắn và bỏ qua tin nhắn cũ hơn trạng thái hiện tại",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: với nhiều người tiêu thụ song song, đọc trạng thái rồi so phiên bản rồi ghi vẫn có tranh chấp - phép so phải là ghi có điều kiện nguyên tử (UPDATE ... WHERE phien_ban < moi). Ngoài ra tin trùng có cùng phiên bản, không 'cũ hơn', nên phải bỏ qua cả phiên bản bằng nhau thì mới 'chịu được nhận trùng'. Bài không nói phiên bản lấy từ đâu (nguồn phải tăng đơn điệu theo từng thực thể).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: phiên bản do nguồn gán, tăng theo từng đơn; người tiêu thụ ghi có điều kiện 'chỉ khi phiên bản mới lớn hơn phiên bản đang lưu', trong một câu lệnh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "hanh_dong.setdefault(khoa, []).append(viec)",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập không cho thấy hậu quả nó dạy: mã khởi đầu vẫn in 'tạo > thanh toán > giao' đúng thứ tự dù khoá bị tách, nên người học không thấy sai thứ tự xảy ra; cổng chấm chỉ đếm số khoá bị tách. Lời giải là đúng một dòng mà gợi ý đưa sẵn.",
+      "nguon": null,
+      "de_xuat": "Mô phỏng hai người tiêu thụ có thời gian xử lý khác nhau và in trạng thái cuối của từng đơn, để mã khởi đầu in sai (đơn huỷ thành đã thanh toán) và lời giải in đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Chia phân vùng theo khoá giải quyết vấn đề gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm câu: cho đoạn phân vùng 'i % 2' và hỏi đơn nào bị tách, hoặc hỏi đổi SO_PHAN_VUNG từ 2 lên 3 thì đơn nào đổi phân vùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].solution",
+      "quote": "[1]) % SO_PHAN_VUNG",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu giới hạn quan trọng của phân vùng theo khoá: với ánh xạ khoá % số phân vùng, tăng số phân vùng làm khoá đổi phân vùng và phá thứ tự trong khoá ở thời điểm chuyển. quiz[1].options[1] chạm tới chủ đề này nhưng bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu sau đoạn phân vùng nóng: đổi số phân vùng là đổi ánh xạ, nên các tin đang bay của một khoá có thể bị xử lý lệch thứ tự.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Các thay đổi của cùng một đơn hàng cần đúng thứ tự; thay đổi của hai đơn hàng khác nhau thì không liên quan gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp nguyên văn sections[6]; realWorldExample không nêu hệ thống thật (khoá phân vùng Kafka, MessageGroupId của SQS FIFO). Ý 'chạy đúng với một người tiêu thụ rồi hỏng khi lên năm, giả định từ nhiều tháng trước' lặp ở whyItMatters, sections[3], flow, scenario và quiz[4].explanation.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ví dụ sản phẩm thật và viết lại các lần nhắc sau để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì việc bảo đảm thứ tự làm giảm thông lượng xuống dưới mức chấp nhận được",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: bài tự nói 'Bảo đảm thứ tự là thứ đắt nhất' và scenario single cho thấy một người tiêu thụ không theo kịp tải; người học có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một sai lầm rõ hơn, ví dụ 'Vì hàng đợi luôn giao sai thứ tự khi có nhiều phân vùng'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Cột bên phải đáng ưu tiên",
+      "loai": "bien-tap",
+      "vi_sao": "Tham chiếu vị trí bố cục ('cột bên phải', cả 'Cột bên trái' ở sections[6]); trên màn hình hẹp khối comparison có thể xếp dọc.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nhãn: 'Chịu được sai thứ tự đáng ưu tiên'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 'khoá bị tách ra nhiều phân vùng: 2', khác expectedOutput nên trượt như mong muốn."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra khớp đúng expectedOutput. Sửa vặt 'pv = 0' không qua; 'pv = len(khoa) % 2' cũng không qua."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow năm bước với thời gian xử lý cụ thể (80 ms và 20 ms) cho thấy đúng cơ chế hai người tiêu thụ đảo thứ tự dù hàng đợi giao đúng.",
+  "giong_van": "Câu ngắn, tự nhiên; vài câu lặp lại nguyên văn giữa các trường và một nút scenario tả ngược cơ chế."
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "khach-nuoc-ngoai-nhan-tin-bang-ngon-ngu-la",
+  "id": 2107,
+  "unit": "L092-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "Có một cách kiểm không cần biết ngoại ngữ: dịch ngược.",
+      "loai": "su-pham",
+      "vi_sao": "Bài trình bày dịch ngược như phép kiểm đủ mà không nói giới hạn: bản dịch ngược có thể 'sửa hộ' lỗi (trả về đúng ý dù bản dịch sai giọng, sai mức lịch sự, sai từ nhạy cảm), và từ mơ hồ ở cả hai chiều vẫn khớp. Câu trích là ở whyItMatters; lead và closing ('kiểm chắc nhờ dịch ngược') cũng khẳng định tương tự. Bài cùng mạch dich-va-viet-lai-tai-lieu-tieng-anh có hẳn câu 'Khi nào dịch ngược là chưa đủ để yên tâm?'.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn giới hạn vào paragraph sections[3] hoặc callout sections[7]: dịch ngược bắt được lệch số, giờ, phủ định; không bắt được giọng và sắc thái; việc tiền/chính sách vẫn cần mẫu câu đã duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_send.text",
+      "quote": "Bản dịch ghi 14 giờ thành 4 giờ sáng. Khách tưởng được nhận phòng lúc nửa đêm",
+      "loai": "ky-thuat",
+      "vi_sao": "4 giờ sáng không phải nửa đêm; câu tự mâu thuẫn trong một bài dạy giữ đúng giờ qua bản dịch.",
+      "nguon": null,
+      "de_xuat": "Viết 'Khách tưởng được nhận phòng từ 4 giờ sáng và đến từ rạng sáng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.choices[0].label",
+      "quote": "Viết lại câu gốc với giờ 14:00 rõ ràng, dịch lại, dịch ngược lần nữa",
+      "loai": "su-pham",
+      "vi_sao": "Ở s1 câu gốc đã là 'phòng sẵn sàng từ 14:00', nên lựa chọn 'đúng' sửa một thứ không sai; lỗi nằm ở bước dịch. Người học không thấy được nên làm gì khi câu gốc đã rõ mà bản dịch vẫn lệch (yêu cầu dịch sát, giữ số; thử công cụ khác rồi dịch ngược).",
+      "nguon": null,
+      "de_xuat": "Đổi s1 thành câu gốc mơ hồ ('chiều mới dọn xong'), hoặc đổi lựa chọn đúng thành 'Dịch lại với yêu cầu giữ nguyên 14:00, rồi dịch ngược lần nữa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[1].requires",
+      "quote": "\"source\"",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi thứ hai chỉ cần phần source tốt, nên cả trường hợp chọn đúng source + đúng rule ('không thêm ý mới') nhưng sai check cũng nhận câu 'AI tự thêm lời mời đồ uống' - mâu thuẫn với ràng buộc vừa chọn, và không cho thấy hậu quả của việc tự xác nhận.",
+      "nguon": null,
+      "de_xuat": "Thêm một response requires [source, rule] mô tả 'bản dịch có thể đúng nhưng bạn không có cách biết' trước response hiện tại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cần một cách kiểm mà kết quả đọc được bằng tiếng Việt.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao phải dịch ngược ở phiên mới (mô hình còn ngữ cảnh bản gốc nên 'dịch ngược' theo ý gốc) chỉ có trong explanation và quiz, không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph này một đoạn **Vì sao phiên mới.** nói rõ cơ chế ngữ cảnh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Dịch tin khách sang tiếng Việt để hiểu họ hỏi gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại năm bước của flow sections[4] (thu gọn thành bốn) và diagram; đứng liền closing - hai khối liệt kê liền nhau.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph 'Sai lầm thường gặp' (ví dụ dịch ngược ngay trong cùng cuộc; viết giờ '2 giờ' không rõ sáng chiều).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì dịch ngược trong cùng cuộc sẽ bị tính thêm tiền",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (AGENTS.md luật 3); cùng loại với quiz[0].options[2] 'Đọc bản dịch từ cuối lên đầu' và practicePrompt.options[2] 'Đổi màu chữ bản dịch'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu lầm thật, ví dụ 'Để AI dùng một mô hình khác, chính xác hơn mô hình vừa dịch'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Gửi luôn vì hai lần AI đều trả lời là đúng",
+      "loai": "quiz",
+      "vi_sao": "Tình huống chỉ có một lần AI trả lời 'bản dịch đúng', nên 'hai lần' không khớp đề.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Gửi luôn vì AI đã xác nhận bản dịch là đúng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Mở cuộc trò chuyện mới, dán bản dịch và nhờ dịch ngược về tiếng Việt để so với ý gốc. / AI không thấy bản gốc — với tính năng nhớ giữa các cuộc trò chuyện (memory, tham chiếu lịch sử chat) của trợ lý phổ biến ở 2026-11, cuộc trò chuyện mới có còn bảo đảm AI không thấy bản gốc không; có cần nói tắt memory hoặc dùng công cụ dịch khác."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đưa ra một phép kiểm cụ thể người không biết ngoại ngữ làm được ngay, và aiLab tách đúng ba quyết định (câu gốc rõ, yêu cầu dịch sát, kiểm ở phiên riêng) có phản hồi cho từng lựa chọn sai.",
+  "giong_van": "Câu ngắn, ví dụ số giờ cụ thể, giọng như đồng nghiệp chỉ việc; nhưng quy trình lặp ở diagram, flow, list và keyTakeaways, và heading duy nhất chưa dẫn lập luận tới giới hạn của dịch ngược."
+}

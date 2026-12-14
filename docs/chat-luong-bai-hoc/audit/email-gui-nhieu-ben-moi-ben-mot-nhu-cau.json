@@ -1,0 +1,111 @@
+{
+  "slug": "email-gui-nhieu-ben-moi-ben-mot-nhu-cau",
+  "id": 2055,
+  "unit": "L087-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.bad_date.text",
+      "quote": "Khách cầm thư ghi 12/10 và hỏi lý do ba ngày lệch",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai ngày trong tình huống là 17/10 (bản kế toán) và 12/10 (bản khách): lệch 5 ngày, không phải ba. Lỗi nằm đúng ở kỹ năng bài đang dạy (đối chiếu ngày giữa các bản), nên người học cẩn thận sẽ thấy bài tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'hỏi lý do năm ngày lệch'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s3.text",
+      "quote": "Ba bản đã khớp ngày.",
+      "loai": "bien-tap",
+      "vi_sao": "Nút s1 nói AI 'đã dựng hai phiên bản: một cho khách, một cho kế toán', s2 chỉ đối chiếu hai bản, lựa chọn ở s3 là 'gửi cả hai thư cùng lúc', nhưng s3 và kết good nói ba bản / cả kỹ thuật cùng nhận tin.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: hoặc s1 dựng ba bản (thêm bản kỹ thuật), hoặc s3 và good chỉ nói hai bản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Anh/chị vui lòng chốt mẫu vật tư trước ngày 8/10 để chúng tôi kịp lắp đặt.",
+      "loai": "su-pham",
+      "vi_sao": "Phần 'Nguồn sự thật' tốt chỉ cho hai sự thật (12/10, vật tư về muộn) và dặn 'Chỉ dùng những điều này', nhưng phần 'Người đọc' lại đưa thêm hạn 8/10, và thư mẫu còn tự thêm 'mẫu vật tư' không có ở đâu - đúng kiểu AI tự thêm mà bài dạy phải bắt.",
+      "nguon": null,
+      "de_xuat": "Đưa 'khách chốt mẫu vật tư trước 8/10' vào phương án tốt của part facts, để thư mẫu chỉ dùng sự thật đã cho.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[1].text",
+      "quote": "Nhà cung cấp làm việc thiếu chuyên nghiệp và chúng tôi đang làm việc lại với họ...",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi requires tốt, nên khi người học chọn tốt cả 'Nguồn sự thật' lẫn 'Người đọc' (đã dặn 'không nhắc chuyện tranh cãi với nhà cung cấp') nhưng chọn sai khuôn dạng, họ vẫn nhận thư có lời trách nhà cung cấp - phản hồi mâu thuẫn với chính prompt họ lắp.",
+      "nguon": null,
+      "de_xuat": "Thêm một phản hồi requires [facts, reader] (đúng nội dung nhưng dài, chi tiết diễn biến) đặt trước phản hồi chỉ requires [facts].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[0].detail",
+      "quote": "Năm dòng: chuyện gì xảy ra, ngày mới, lý do đã biết, việc còn dở, ai quyết điều gì.",
+      "loai": "su-pham",
+      "vi_sao": "Khuôn bản tin gốc không có dòng tác động theo từng bên (vd. khoản thanh toán nào dời), trong khi bản kế toán cần đúng thông tin đó; quiz[3] lại coi câu về thanh toán là AI bịa. Bài không nói sự thật cho kế toán đến từ đâu.",
+      "nguon": null,
+      "de_xuat": "Thêm vào detail: 'tác động đã chốt cho từng bên (lịch thợ, kỳ thanh toán, việc khách phải chốt)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[0]",
+      "quote": "Bước 1 - Viết bản tin gốc năm dòng: sự thật đã chốt, ngày, việc còn dở.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước ở cuối chép lại flow sections[5] và đứng liền closing - hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph nói sai lầm thường gặp (vd. một ngày lệch giữa các bản, chuyển tiếp thư làm lộ bản khác).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Nếu chuyện đó lọt vào thư gửi khách, khách đọc thấy một đội đang lục đục thay vì một kế hoạch mới.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói giới hạn của cách làm: khi nào một thư chung lại tốt hơn (mọi bên cần cùng thông tin, cần thấy nhau được báo gì), và rủi ro riêng của nhiều bản (một bên chuyển tiếp thư, bên kia thấy cách nói khác nhau). Chỉ nêu 'vì sao', thiếu 'khi nào' và 'giới hạn'.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[4] bằng một đoạn in đậm 'Khi nào một thư chung vẫn đúng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì thư chung thường bị máy chủ email chặn lại",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này và 'Vì gửi nhiều thư thì người nhận thấy được coi trọng hơn' không phải sai lầm người học thật sự mắc, bị loại ngay; câu còn lại thành chọn giữa hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, vd. 'Vì mỗi bên có quyền được biết một phiên bản sự thật khác nhau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab cho người học lắp prompt và thấy ngay thư mẫu thật dưới 100 chữ, còn scenario bắt đúng ba lỗi thật: lời trách lọt ra ngoài, ngày lệch giữa các bản, người nhận thừa.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn và có hình ảnh (bản tin thời tiết), nhưng chỉ một heading nên mạch lập luận khó thấy khi đọc lướt."
+}

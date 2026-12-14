@@ -1,0 +1,140 @@
+{
+  "slug": "ho-so-cpu-do-truoc-khi-doan",
+  "id": 1411,
+  "unit": "L050-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lựa chọn “Vì các công cụ…” cũng đúng và nó là điều kiện kỹ thuật.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận một phương án nhiễu cũng đúng trong khi câu hỏi 'Vì sao phải đo trên tải giống thật?' không giới hạn, nên câu có hai đáp án. Thêm nữa, điều lời giải xác nhận lại sai: số mẫu phụ thuộc vào thời lượng đo chứ không phụ thuộc tải có giống thật hay không.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu tự nhận; thay phương án nhiễu bằng một ngộ nhận thật, vd. 'Vì tải thật chỉ làm mọi hàm chậm đều nhau, tỷ lệ giữa các hàm vẫn như lúc chạy đơn lẻ'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Chạy lại toàn bộ bộ kiểm thử để đảm bảo thay đổi không làm hỏng chức năng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là 'việc bắt buộc phải làm', và lời giải viết 'Ba việc kia đều nên làm'. Chạy lại kiểm thử sau một lượt tối ưu cũng bắt buộc - một bản nhanh hơn mà sai còn tệ hơn bản chậm; người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay phương án nhiễu bằng một sai lầm thật (vd. 'Đo lại trên máy cá nhân vì nhanh hơn và đủ để so') hoặc hỏi 'việc mà bài này bảo không được bỏ qua để giữ thay đổi'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Vì thật sự cần có số liệu ban đầu để chứng minh được đã được mức cải thiện sau mỗi khi tối ưu xong",
+      "loai": "quiz",
+      "vi_sao": "Có số liệu nền để so là một lý do chính đáng để đo trước khi tối ưu - chính bài yêu cầu 'đo lại trên cùng điều kiện', việc chỉ làm được khi đã có số nền. Phương án nhiễu cũng đúng; câu chữ còn lủng củng ('chứng minh được đã được').",
+      "nguon": null,
+      "de_xuat": "Đổi thành một ngộ nhận thật, vd. 'Vì đo trước giúp chọn được đoạn mã trông phức tạp nhất để viết lại'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Một hồ sơ phẳng, không hàm nào quá vài phần trăm, thường là dấu hiệu của chuyện này.",
+      "loai": "ky-thuat",
+      "vi_sao": "Hồ sơ CPU lấy mẫu chỉ ghi mẫu khi luồng đang chạy trên CPU, và phần trăm tính trên tổng mẫu CPU - thời gian chờ bị loại khỏi cả tử lẫn mẫu, nên nó không làm hồ sơ phẳng hơn. Dấu hiệu của chờ là thời gian CPU nhỏ hơn hẳn thời gian thật (đúng như practicePrompt.explanation nói). Hồ sơ phẳng thường là chi phí rải đều; practicePrompt lại khoá phương án 'Chi phí đang rải đều...' là sai.",
+      "nguon": null,
+      "de_xuat": "Nói dấu hiệu là 'tổng thời gian CPU trong hồ sơ nhỏ hơn hẳn thời gian thật đã trôi'; sửa practicePrompt cho khớp, hoặc nêu rõ công cụ tính phần trăm trên thời gian thật.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Khi khoảng thời gian đo quá ngắn nên số mẫu thu được không đủ nhiều",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần: quá ít mẫu thì hồ sơ lấy mẫu thật sự không giải thích được chỗ chậm. Khác với đáp án ở chỗ đây là giới hạn chữa được bằng cách đo lâu hơn, nhưng câu hỏi không nói điều đó.",
+      "nguon": null,
+      "de_xuat": "Hỏi rõ 'giới hạn nào không chữa được bằng cách đo lâu hơn', hoặc thay phương án.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Một lượt chạy đơn lẻ trên máy cá nhân không có bộ nhớ đệm lạnh",
+      "loai": "bien-tap",
+      "vi_sao": "Mơ hồ: không nói bộ nhớ đệm nào (CPU cache, cache ứng dụng, page cache), và 'một lượt chạy đơn lẻ' thường được hiểu là lượt chạy lạnh. Ý thật là dữ liệu thử nhỏ nằm gọn trong cache nên mọi thứ 'nóng' - như scenario nói.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Dữ liệu thử nhỏ nằm gọn trong cache nên mọi lần đọc đều trúng; tải thật có tập dữ liệu lớn hơn cache nên trượt nhiều'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].steps[1].detail",
+      "quote": "Bộ lấy mẫu chụp ngăn xếp gọi mỗi vài mili giây.",
+      "loai": "su-pham",
+      "vi_sao": "Bài về hồ sơ CPU không nêu tên một công cụ nào (cProfile, py-spy, perf, pprof, Chrome DevTools) và không cho thấy một hồ sơ hay flame graph thật; người học không biết bắt đầu từ đâu dù application bảo 'chạy một lượt đo hồ sơ'.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code chạy được (cProfile/pstats sắp theo tottime vs cumtime) với đầu ra in kèm, đặt sau khối thực hành đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Tối ưu nhầm chỗ không chỉ vô ích.",
+      "loai": "bien-tap",
+      "vi_sao": "lead gần như trùng nguyên văn whyItMatters; closing[1] chép lại quiz[4].explanation; realWorldExample không phải ví dụ thực tế mà lặp lại comparison và quiz[0].explanation. Heading là nhãn ('Đọc hồ sơ', 'Đo ở đâu'), không thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Viết lead bằng một tình huống cụ thể; realWorldExample kể một ca thật; heading thành mệnh đề, vd. 'Xếp theo cột riêng, không theo cột gộp'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Thời gian riêng khác thời gian gộp ở chỗ nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise) nhưng không câu quiz nào đọc mã hay đọc một bảng hồ sơ; năm câu chủ yếu hỏi định nghĩa và lý do.",
+      "nguon": null,
+      "de_xuat": "Thêm câu đưa một bảng hồ sơ nhỏ (gộp/riêng) và hỏi hàm nào nên sửa trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy python3: in main 1000 ms 100% / xu_ly_yeu_cau 950 ms 95% / phan_tich_json 400 ms 40% - trượt như thiết kế."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput. Kiểm dữ liệu: tổng thời gian riêng = 1000 ms, con của xu_ly_yeu_cau cộng đúng 880."
+    },
+    {
+      "where": "sections[12] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại: bỏ 45% của 6 s còn ~3,3 s nên '3,5 giây' hợp lý; 2 triệu lượt x vài chục ns ≈ 0,7-1% của 6 s."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Một hồ sơ phẳng, không hàm nào quá vài phần trăm, thường là dấu hiệu của chuyện này. — Với các profiler lấy mẫu on-CPU phổ biến (perf, pprof, py-spy mặc định), phần trăm tính trên mẫu CPU hay trên thời gian thật?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập xếp theo thời gian riêng có dữ liệu nhất quán, khởi đầu trượt đúng chỗ, và scenario dẫn từng bước sai thường gặp tới kết quả đo lại.",
+  "giong_van": "Câu ngắn, rõ, tiếng Việt tự nhiên; nhưng heading là nhãn và cùng vài câu lặp ở lead, closing, realWorldExample và lời giải quiz."
+}

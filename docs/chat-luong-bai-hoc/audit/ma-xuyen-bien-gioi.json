@@ -1,0 +1,156 @@
+{
+  "slug": "ma-xuyen-bien-gioi",
+  "id": 1339,
+  "unit": "L043-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lý do kia đều đúng và đều là lý do để cẩn thận.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao không nên viết lại phần mã trông kỳ quặc ngay?' không giới hạn ('quan trọng nhất'...), vậy mà lời giải tự nhận ba phương án nhiễu đều đúng - người chọn 'chưa đủ bài kiểm thử' bị chấm sai cho một lý do lời giải thừa nhận là đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn vào câu hỏi ('Lý do chính...') hoặc thay ba nhiễu bằng sai lầm thật; sửa cả bản en.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Lý do đầu là lý do để không làm",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; balanceLessonQuizzes đã đảo, đáp án đúng giờ ở options[2], còn options[0] là 'chưa có đủ bài kiểm thử'. Người học đọc 'lý do đầu' sẽ hiểu sai. Bản en lặp lại: 'The first is a reason not to do it at all'.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Lý do chỗ kỳ quặc là một bản sửa lỗi thật mới là lý do để không làm'; sửa cả en.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Giá trị đầu thì hết hạn",
+      "loai": "quiz",
+      "vi_sao": "Tham chiếu vị trí; đáp án đúng nằm ở options[3], còn options[0] là 'đo chênh lệch hiệu năng'. Bản en: 'The first one expires'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Việc phơi ra khác biệt trong lúc đội cũ còn trả lời được thì hết hạn'; sửa cả en.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Dựng lại nó từ đầu trên máy mình, không đọc mã",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án đúng nói 'không đọc mã' - không dựng lại được hệ thống mà không đọc script build, cấu hình. Đồng thời sections[5].items[2] xếp việc ghi người dùng vào ba thứ phải lấy trước khi người cuối rời đi, nên nhiễu 'Gặp những người dùng chính' là một bước đầu mà người hiểu bài có thể bảo vệ (explanation có giải thích, nên mức Medium).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Dựng lại nó từ đầu trên một máy trắng, trước khi đọc kỹ mã'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì nó tạo ra một môi trường sạch để so sánh với môi trường cũ khi có khác biệt",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần: flow sections[12] dùng chính bản dựng lại để chạy song song và so kết quả. Câu hỏi 'Vì sao...' không giới hạn và lời giải không nói vì sao phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Thêm 'lý do chính' vào câu hỏi, hoặc nói trong explanation rằng so sánh là lợi ích về sau chứ không phải lý do làm trước.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "là việc có tỷ lệ thất bại cao nhất trong nghề",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định so sánh tuyệt đối không có nguồn, khó kiểm chứng; mức tu từ, không phải nội dung chính.",
+      "nguon": null,
+      "de_xuat": "Bỏ so sánh nhất hoặc nói 'là một trong những việc hay trễ và hỏng nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "Mã khởi đầu chỉ nhìn chu kỳ, chưa tính lần chạy gần nhất.",
+      "loai": "su-pham",
+      "vi_sao": "Đề và hints[1] ('Số ngày còn lại là chu_ky trừ da_qua') nói thẳng cách sửa; bài tập thành chép. Quiz không có câu đọc mã nào dù bài có khối python.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu gợi lỗi khỏi task, để hint nói ít hơn; thêm một câu quiz dự đoán đầu ra của starter.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Dựng lại từ máy trắng là phép thử duy nhất chứng minh bạn có đủ mọi thứ",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý lặp ở explanation, quiz[0], closing.lines[1]; 'không còn ai để hỏi' lặp ở sections[6], quiz[1].explanation, keyTakeaways[2].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn thay vì nhắc 'phép thử duy nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].left.text",
+      "quote": "luôn giải quyết được bằng thời gian",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá: rào cản kỹ thuật như phụ thuộc vào phần mềm đã ngừng hỗ trợ hay giấy phép không chuyển được không phải luôn giải quyết bằng thời gian.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'thường giải quyết được bằng thời gian'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "slug",
+      "quote": "ma-xuyen-bien-gioi",
+      "loai": "bien-tap",
+      "vi_sao": "Slug còn từ bài M&A xuyên biên giới cũ, không khớp nội dung.",
+      "nguon": null,
+      "de_xuat": "Ghi tồn đọng; slug là khoá dữ liệu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 4 dòng, có sao-ke-cuoi-thang: 30 - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 3 dòng 80/325/25."
+    },
+    {
+      "where": "en:sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter EN trượt, solution EN khớp."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 8 hằng ngày và 3 hằng tuần đều đã chạy sau 4 tuần, còn 1 hằng quý - đáp án 1 đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "là việc có tỷ lệ thất bại cao nhất trong nghề — có số liệu nào so sánh tỷ lệ thất bại của tiếp nhận hệ thống với các loại dự án khác không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt rào cản kỹ thuật/vận hành và nhấn vào công việc chạy hằng tháng/hằng quý là điểm thực tế, có bài tập tính đúng việc đó.",
+  "giong_van": "Câu gọn, giọng tự nhiên, heading đa số là mệnh đề; ba lời giải quiz gọi phương án theo vị trí hoặc tự nhận nhiễu đều đúng."
+}

@@ -1,0 +1,171 @@
+{
+  "slug": "danh-sach-truoc-khi-bam-phat-hanh",
+  "id": 367,
+  "unit": "L033-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].text",
+      "quote": "Cả hai kho đều cho phép đưa bản mới tới một phần nhỏ người dùng rồi tăng dần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá kiểu dẫn tới làm sai: phát hành theo giai đoạn của App Store (phased release) chỉ áp cho người bật tự động cập nhật, theo lịch bảy ngày cố định, người dùng vẫn cập nhật tay được và người cài mới nhận ngay bản mới; nó cũng không áp dụng cho lần phát hành đầu tiên. Chỉ Google Play cho chọn tỷ lệ phần trăm. Một lỗi ở luồng người dùng mới - đúng loại lỗi bài này nói tới - vẫn chạm tới mọi người cài mới trên iOS.",
+      "nguon": null,
+      "de_xuat": "Nói rõ khác biệt hai kho: Play có staged rollout theo phần trăm; App Store có phased release cho bản cập nhật tự động, không chặn người cài mới và cập nhật tay. Lỗi luồng người dùng mới thì máy sạch mới là lá chắn, không phải phát hành theo tỷ lệ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.phat_dan.text",
+      "quote": "Chỉ năm phần trăm người dùng mới gặp lỗi đăng ký.",
+      "loai": "ky-thuat",
+      "vi_sao": "Kết cục 'good' dạy rằng phát hành theo tỷ lệ giới hạn được lỗi đăng ký của người dùng mới ở 5%. Trên App Store, người cài mới nhận bản mới bất kể phased release, nên lỗi đăng ký chạm tới toàn bộ người dùng iOS mới; nếu đây là lần phát hành đầu thì cả hai kho đều không có nhóm 'cũ' để chia tỷ lệ. Nhánh này còn thưởng việc bỏ qua kiểm trên máy sạch.",
+      "nguon": null,
+      "de_xuat": "Sửa kết cục thành lỗi ở luồng người dùng cũ sau cập nhật (thứ phát hành theo tỷ lệ thật sự chặn được), hoặc nói rõ đây là Google Play và bản cập nhật, không phải lần phát hành đầu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vị trí của ứng dụng trong kết quả tìm kiếm của kho ứng dụng",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu đúng một phần: trên Google Play, nội dung mô tả được dùng để xếp hạng tìm kiếm; ở cả hai kho tỷ lệ chuyển đổi từ trang sang lượt cài cũng ảnh hưởng thứ hạng. Câu hỏi gộp 'ảnh chụp màn hình và mô tả' nên người hiểu ASO bảo vệ được phương án này, và lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'mô tả' khỏi câu hỏi (chỉ hỏi ảnh chụp màn hình), hoặc thay nhiễu bằng một nhầm lẫn thật không đúng ở kho nào.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Ảnh chụp màn hình và mô tả trên kho quyết định điều gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nói gì về ảnh chụp màn hình hay mô tả trang kho; bảng 'Hồ sơ đầy đủ' chỉ nói riêng tư, quyền, tài khoản thử, xoá tài khoản. Lời giải nói 'Đây là một bước riêng trong chuỗi' mà bài không có chuỗi nào như vậy.",
+      "nguon": null,
+      "de_xuat": "Thêm ý về trang kho (lượt xem → lượt cài) vào sections[2] hoặc sections[3], hoặc đổi câu hỏi sang thứ bài dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Sau khi phát hành, con số nào nên theo dõi trong tuần đầu?",
+      "loai": "quiz",
+      "vi_sao": "Tỷ lệ dừng đột ngột (crash rate) và tỷ lệ mở lại hôm sau (D1 retention) không có trong thân bài; chỉ có ở keyTakeaways và một ô feynman nằm trong mục gập. Lời giải viện dẫn 'bài về hết đà ra mắt' nhưng bài đó nói tỷ lệ còn dùng sau ba mươi ngày, không nói hai con số này.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout sections[4] hoặc paragraph sections[2] bằng một câu về hai con số tuần đầu và vì sao chúng đòi hành động ngay.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Nên chuẩn bị gì cho trường hợp bản vừa phát hành có lỗi nặng?",
+      "loai": "quiz",
+      "vi_sao": "Ý đáp án (biết thời gian duyệt + tới máy người dùng, và nói gì trong lúc chờ) cùng lý do không quay lại được bản cũ trên kho chỉ có ở whyItMatters một vế ('cần vài ngày để thay bằng bản mới'); thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một câu: kho không cho quay lại bản cũ, chỉ cho đẩy bản mới số hiệu cao hơn, và thời gian ấy là bao nhiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì cách này giúp hạ tầng có thời gian mở rộng dần theo số lượng người dùng thực tế tăng lên",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần: tăng tải dần lên máy chủ là một lý do có thật của phát hành dần khi bản mới gọi API mới; lời giải không nói vì sao đây không phải lý do chính.",
+      "nguon": null,
+      "de_xuat": "Để lời giải nói rõ tải hạ tầng phụ thuộc số người dùng chứ không phụ thuộc phiên bản trong phần lớn ứng dụng, hoặc thay bằng một nhầm lẫn thật.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "nhan = nguoi_dung * ty_le_phat_hanh / 100",
+      "loai": "su-pham",
+      "vi_sao": "Gợi ý thứ hai là nguyên văn dòng sửa duy nhất; bài tập là một phép nhân phần trăm nên với gợi ý này người học chép được lời giải. Bài có mã nhưng không câu quiz nào đọc mã hay dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Gợi ý bằng câu hỏi ('5% của 20.000 là bao nhiêu người?'), và thêm một câu quiz dự đoán đầu ra của vòng lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].oneLiner",
+      "quote": "Phát hành theo tỷ lệ là quyền được dừng lại - đổi vài ngày chậm hơn lấy khoảng cách giữa năm phần trăm người gặp lỗi và tất cả người gặp lỗi.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn label và text của callout sections[4]; whyItMatters và summary.keyIdea cũng cùng một câu ('mất một phút và khó rút lại... đổi có lợi'); ý máy sạch lặp ở explanation, paragraph, realWorldExample, practicePrompt, keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết lại oneLiner và summary.keyIdea để thêm góc nhìn, ví dụ khi nào phát hành theo tỷ lệ không bảo vệ được gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[0].en",
+      "quote": "Store listing",
+      "loai": "bien-tap",
+      "vi_sao": "Store listing là trang kho (mô tả, ảnh chụp, từ khoá); định nghĩa ở đây lại là yêu cầu duyệt/tuân thủ (chính sách riêng tư, giải thích quyền, tài khoản thử, xoá tài khoản).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'App review readiness' hoặc tách phần trang kho ra khỏi phần hồ sơ duyệt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "mà là những khoản đều đặn có được tính trước hay không",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chốt nói về 'những khoản đều đặn' (chi phí định kỳ) trong khi bài này không nhắc tới chi phí đều đặn; nghe như kết của bài khác.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing gắn với bốn dòng rà của chính bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Sau vài tháng phát triển, không ai trong đội còn là người dùng mới được nữa.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và một paragraph; bốn dòng rà được nêu trong bảng mà không có đoạn nào giải thích vì sao thứ tự là như vậy hay mỗi dòng bắt được loại lỗi gì.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph bằng các đoạn mở bằng cụm in đậm cho từng dòng rà (chuẩn 3.1).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 400 người ở cả ba giai đoạn - khác expectedOutput, starter trượt như mong muốn."
+    },
+    {
+      "where": "sections[5].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 20 / 100 / 400 người gặp lỗi, khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Cả hai kho đều cho phép đưa bản mới tới một phần nhỏ người dùng rồi tăng dần. — App Store phased release ở 2026-11 có còn chỉ áp cho người bật tự động cập nhật, theo lịch bảy ngày, không chặn người cài mới không? Google Play staged rollout có áp cho lần phát hành đầu và cho người cài mới không?",
+    "Cả hai kho đều cho phép phát hành theo tỷ lệ phần trăm người dùng và tăng dần. — App Store có cho chọn tỷ lệ phần trăm không, hay chỉ lịch cố định 1%→100%?",
+    "một lỗi nghiêm trọng cần vài ngày để thay bằng bản mới — thời gian duyệt điển hình của App Store và Google Play ở 2026-11, có duyệt khẩn (expedited review) không?",
+    "Vị trí của ứng dụng trong kết quả tìm kiếm của kho ứng dụng — Google Play có còn dùng mô tả đầy đủ để xếp hạng tìm kiếm ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý trung tâm - người dùng mới là luồng đội ít chạy nhất nên máy sạch là bước không thay được - được dẫn bằng ví dụ thật, câu mở đầu, câu luyện tập và kịch bản nhất quán.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, ví dụ cụ thể, nhưng ý lặp nhiều giữa các trường và chỉ có một heading nên bài đọc như danh sách hơn là lập luận."
+}

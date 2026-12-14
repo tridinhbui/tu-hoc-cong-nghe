@@ -1,0 +1,220 @@
+{
+  "slug": "cau-dieu-kien-if-else",
+  "id": 6,
+  "unit": "L001-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 0,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 45.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Mỗi tầng điều kiện nhân đôi số đường chạy, nên ba tầng cho hai mũ ba là tám.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với câu hỏi đặt ra: ba câu điều kiện lồng nhau (mỗi câu lồng trong một nhánh của câu trước, đúng hình dạng bài tả ở comparison và scenario) chỉ có 4 đường chạy; đã chạy liệt kê: 4. 2^3 = 8 là số đường của ba câu if/else ĐẶT NỐI TIẾP độc lập, hoặc của cây lồng đầy đủ - nhưng cây đó cần 7 câu điều kiện chứ không phải 3. Đáp án khoá correctOption 0 'Tám' vì vậy trỏ vào con số sai; phương án đúng (4) không có trong bốn lựa chọn. Bản EN dịch nguyên.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu mở đầu quanh điều kiện nối tiếp ('ba câu if/else đặt liên tiếp, độc lập') nếu muốn dạy 2^n; còn với lồng sâu thì dạy đúng lý do: người đọc phải giữ cùng lúc mọi điều kiện bao ngoài, và nhánh else nằm xa if của nó.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Mỗi tầng điều kiện nhân đôi số đường chạy. Hai tầng cho bốn đường, ba tầng cho tám, bốn tầng cho mười sáu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng khẳng định sai, ở thân bài, và là cơ chế trung tâm của heading 'Vì sao lồng sâu là dấu hiệu xấu'. Lồng d tầng theo kiểu kiểm tra - bọc (if hợp lệ: if đủ quyền: ...) cho d + 1 đường; trả về sớm cho đúng d + 1 đường đó, nên lời khuyên làm phẳng không giảm số đường như bài ngụ ý. Thứ tăng theo cấp số nhân là các if nối tiếp - thứ trả về sớm không chữa được. Lặp lại ở keyTakeaways[1] và chart sections[13] (tiêu đề 'Số đường chạy tăng gấp đôi mỗi tầng điều kiện lồng nhau').",
+      "nguon": null,
+      "de_xuat": "Viết lại paragraph: lồng sâu tệ vì chi phí đọc (phải nhớ mọi điều kiện bao ngoài, else xa if) chứ không vì số đường; nếu giữ chart 2^n thì đổi nhãn thành 'số câu if/else nối tiếp'. Sửa keyTakeaways[1] và chart theo.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì số đường chạy tăng theo cấp số nhân nên không ai thử hết được",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án khoá dựa trên khẳng định sai ở trên; explanation cũng nói 'Bốn tầng lồng nhau cho mười sáu đường chạy khác nhau'. Người học được chấm đúng vì học thuộc một cơ chế không có thật.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án đúng thành lý do thật (khó đọc: phải giữ trong đầu mọi điều kiện bao ngoài, phần chính bị chôn sâu) và giữ ba nhiễu hiện có.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].nodes.a.text",
+      "quote": "Bốn tầng nghĩa là mười sáu đường chạy, và không ai nghĩ hết.",
+      "loai": "ky-thuat",
+      "vi_sao": "Hàm trong scenario (if hợp lệ, trong đó if đủ quyền, trong đó if còn hàng, thêm if địa chỉ) có 5 đường: bốn lối từ chối và một lối xử lý chính - không phải 16. Lựa chọn tốt (b, trả về sớm) cũng có đúng 5 đường.",
+      "nguon": null,
+      "de_xuat": "Giữ hậu quả 'else đặt nhầm tầng' (đó là lỗi thật của lồng sâu) và bỏ con số mười sáu.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Số đường chạy = 2 mũ số tầng điều kiện lồng nhau.",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức sai với điều kiện lồng nhau (đúng là số tầng + 1 khi mỗi tầng lồng trong một nhánh); 2^n là của n câu if/else nối tiếp. Đây là dòng 'công thức' người học mang theo.",
+      "nguon": null,
+      "de_xuat": "Đổi thành '2 mũ số câu if/else nối tiếp, độc lập' hoặc thay bằng một quy tắc khác của bài (thử giá trị đúng bằng ngưỡng).",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Khi biểu thức điều kiện trả về giá trị rỗng thay vì đúng hoặc sai",
+      "loai": "quiz",
+      "vi_sao": "Trong Python (ngôn ngữ của bài) và JavaScript, if None: chạy nhánh else (đã chạy); chính callout sections[3] của bài dạy rằng giá trị rỗng được coi là sai. Nhiễu này đúng trong bối cảnh bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn không đúng ở đâu cả, ví dụ 'Khi khối lệnh phía trên chạy xong mà không in gì ra'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Câu chọn nhiều nhánh có lợi gì so với một chuỗi else if dài?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có một câu nào về câu chọn nhiều nhánh (switch/match), cả trong heading, paragraph lẫn code; nó chỉ xuất hiện ở quiz và keyTakeaways[3]. Thêm nữa nhiễu options[0] ('tính giá trị đó đúng một lần') đúng một phần với switch/match.",
+      "nguon": null,
+      "de_xuat": "Hoặc bỏ câu này và keyTakeaways[3], hoặc thêm một đoạn ngắn có ví dụ match của Python (từ 3.10) trước exercise - lưu ý không chèn khối mới trước khối thực hành nếu ràng buộc vị trí áp dụng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Đúng một nhánh được chạy - không bao giờ cả hai, không bao giờ không nhánh nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng với if/else đầy đủ. Một if không có else, hay một chuỗi if/elif không có else, có thể không chạy nhánh nào - đúng loại 'quên nhánh mặc định' mà quiz[3].explanation gọi là lỗi hay gặp.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: 'Với if/else, đúng một nhánh chạy; thiếu else thì có thể không nhánh nào chạy.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].label",
+      "quote": "Điều kiện luôn phải là luận lý",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn khẳng định ngược với chính nội dung callout và với Python, nơi điều kiện nhận mọi giá trị (truthiness).",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành 'Nên viết điều kiện luận lý tường minh'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Đổi diem rồi chạy lại để đi qua từng nhánh.",
+      "loai": "su-pham",
+      "vi_sao": "Không cho thấy đầu ra (diem = 7.5 in 'Khá', đã chạy) và elif không được giải thích bằng lời ở đâu; bài có mã nhưng không câu quiz nào đọc mã (chuẩn mục 4.2, 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm # → Khá và một câu về elif (chỉ xét khi các điều kiện trên đều sai); thêm một câu quiz 'diem = 8 in ra gì?'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.text",
+      "quote": "Kiểm tra từng trường hợp không hợp lệ ở đầu hàm và thoát ngay.",
+      "loai": "su-pham",
+      "vi_sao": "Trả về sớm - kỹ thuật chính của bài - chỉ được tả bằng hai đoạn văn trong comparison, không có mã trước/sau nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code ngắn hai phiên bản (lồng ba tầng và trả về sớm) cùng hàm xử lý đơn hàng của scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Thứ bị bỏ quên là các giá trị nằm ở rìa, và chúng chiếm phần lớn lỗi thật trong sản phẩm.",
+      "loai": "nguon",
+      "vi_sao": "'Phần lớn lỗi thật' là một khẳng định định lượng không có nguồn; tài liệu kiểm thử nói lỗi tập trung ở biên chứ không nói chúng là đa số.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'và lỗi tập trung dày ở đó' hoặc dẫn nguồn.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Bốn tầng lồng nhau cho mười sáu đường chạy khác nhau",
+      "loai": "bien-tap",
+      "vi_sao": "Ngoài lỗi cơ chế đã nêu, lời giải quiz lặp gần nguyên văn thân bài: quiz[1] ≈ sections[6], quiz[2] ≈ sections[7], quiz[4] ≈ sections[9]/[11]; whyItMatters ≈ summary.keyIdea (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Khi viết lại phần lồng sâu, để lời giải quiz nói vì sao nhiễu sai thay vì chép lại đoạn dạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].title",
+      "quote": "Phân loại điểm: lồng sâu hay trả về sớm",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói phân loại điểm nhưng scenario xử lý đơn hàng và tồn kho; heading sections[1] 'Cấu trúc cơ bản' là nhãn chứ không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề thành 'Hàm xử lý đơn hàng: thêm tầng hay trả về sớm'; đổi heading đầu thành một mệnh đề.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].code",
+      "ket_qua": "khop",
+      "ghi_chu": "diem = 7.5 in 'Khá'."
+    },
+    {
+      "where": "sections[12].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 200 -> 30 và 500 -> 15: sai đúng hai biên như task nói, trượt như yêu cầu."
+    },
+    {
+      "where": "sections[12].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput."
+    },
+    {
+      "where": "explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "Liệt kê bằng mã: ba if lồng (mỗi câu trong nhánh đúng của câu trước) cho 4 đường; ba if/else nối tiếp cho 8."
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "ket_qua": "lech",
+      "ghi_chu": "x = None; if x: ... else: ... chạy nhánh else trong Python."
+    },
+    {
+      "where": "en:sections[4].code",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Good'."
+    },
+    {
+      "where": "en:sections[12].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như yêu cầu."
+    },
+    {
+      "where": "en:sections[12].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Thứ bị bỏ quên là các giá trị nằm ở rìa, và chúng chiếm phần lớn lỗi thật trong sản phẩm. — có nguồn nào cho tỷ lệ 'phần lớn' không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phần trường hợp biên là mẫu tốt: list cụ thể, thói quen hỏi giá trị đúng bằng ngưỡng, rồi exercise bốn giá trị sai đúng ở hai biên và scenario so_luong >= / > ton_kho.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp, ví dụ đời thường; nhưng cơ chế trung tâm (số đường nhân đôi theo tầng lồng) sai và được lặp ở sáu vị trí, còn lời giải quiz chủ yếu chép lại thân bài."
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "on-tap-quy-mo-va-nhieu-doi",
+    "where": "sections[10].lines[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài là id 120, bài cuối của Chặng 5 track professional. lib/track-stages.ts cho thấy track tiếp tục ngay với Chặng 6 'Bảo mật ứng dụng' (121-140), Chặng 7, 8, 9... cùng track. Trong PROFESSIONAL_BRANCHES, Chặng 5 thuộc nhánh 'services', và nhánh này còn Chặng 11, 20, 26, 28-31, 39, 40 sau nó. Nhánh tên 'Kỹ năng nghề' (craft) lại là Chặng 23, không phải Chặng 5. Không có cấu trúc nào trong repo mà 'phần kỹ năng nghề' kết thúc ở đây, nên câu này sai. Tôi hạ xuống Medium: câu nằm trong closing, chỉ định hướng sai về lộ trình chứ không dạy sai kỹ thuật, và không có câu quiz nào chấm điểm theo nó.",
+    "bang_chung": "lib/track-stages.ts: Chặng 5 'Quy mô và nhiều đội' days [101,120]; Chặng 6 'Bảo mật ứng dụng' days [121,140], available: true. Bài 121 = mo-hinh-moi-de-doa (professional). Nhánh services stageLabels: Chặng 1-5, 11, 20, 26, 28, 29, 30, 31, 39, 40; nhánh craft 'Kỹ năng nghề' = ['Chặng 23']."
+  },
+  {
+    "slug": "on-tap-quy-mo-va-nhieu-doi",
+    "where": "whyItMatters",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đây là cùng lỗi lộ trình với closing. 'Khép lại phần kỹ năng nghề' sai vì track professional còn Chặng 6 trở đi. Vế 'chặng duy nhất mà câu trả lời đúng phụ thuộc vào quy mô tổ chức' là một tuyên bố tuyệt đối mà ngay track này cũng không giữ được: Chặng 10 'Kỹ sư nền tảng & hệ thống lớn' (1101-1110) dạy di trú kiểu bóp nghẹt, cách tách khối và vì sao các thay đổi lớn thất bại, là những quyết định cũng phụ thuộc quy mô. Lỗi có thật nhưng chỉ ở phần giới thiệu, nên là Medium chứ không phải High.",
+    "bang_chung": "whyItMatters: 'Chặng này khép lại phần kỹ năng nghề trong kho bài. Nó là chặng duy nhất...'. Chặng 10 'Nâng cao: Ứng dụng nghề Kỹ sư nền tảng & hệ thống lớn' days [1101,1110]: 1106 di-tru-he-thong-cay-da-bop-nghet, 1107 tach-khoi-tach-theo-duong-nao, 1109 vi-sao-nhieu-cuoc-thay-doi-lon-that-bai."
+  },
+  {
+    "slug": "on-tap-quy-mo-va-nhieu-doi",
+    "where": "quiz[2].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi là 'Điều gì làm một ranh giới trở thành thật?'. Có giao diện rõ là điều kiện cần nhưng không đủ, và đó đúng là ngộ nhận mà bài học muốn bác bỏ. Bài 109 trong chính chặng nói thẳng: sơ đồ có mũi tên rõ ràng, nhưng cả ba dịch vụ dùng chung một cơ sở dữ liệu thì 'ranh giới thật thì đã mất'. Phương án đúng (ngăn cách cả mã lẫn dữ liệu) đã bao hàm việc phải giao tiếp qua giao diện, còn chiều ngược lại thì không. Trong bài này, sections[4].items[0] định nghĩa ranh giới là 'phải ngăn cách cả dữ liệu'; hợp đồng và giao diện được xếp riêng vào nhóm 'Giao tiếp qua ranh giới', tức là thứ đi qua một ranh giới đã có. Lời giải 'chia mã thành trăm phần mà tất cả cùng đọc ghi một cơ sở dữ liệu thì không có ranh giới nào' trả lời ngầm cho phương án giao diện. Nhiễu này hợp lệ theo rule 3. Điểm có thể góp ý: lời giải có thể nêu đích danh trường hợp giao diện rõ mà vẫn dùng chung cơ sở dữ liệu, nhưng đó là cải thiện nhỏ chứ không phải lỗi High.",
+    "bang_chung": "lib/lessons-data/du-lieu-dung-chung-giua-cac-doi.json: 'Ranh giới trên hình vẫn còn; ranh giới thật thì đã mất.' Bài này, sections[4].items[0]: 'Ranh giới: ... phải ngăn cách cả dữ liệu'; items[1]: 'Giao tiếp qua ranh giới: hợp đồng có kiểm thử...'."
+  }
+]

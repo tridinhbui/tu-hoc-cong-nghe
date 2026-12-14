@@ -1,0 +1,135 @@
+{
+  "slug": "bang-tong-hop-pivot-tra-loi-cau-doanh-thu-theo-thang-theo-nhom",
+  "id": 2630,
+  "unit": "L145-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 65.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "chị chỉ cần dán thêm dòng mới và bấm làm mới",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong Excel và Google Sheets, nguồn của pivot là một vùng cố định (vd. A1:D2000); dán dòng mới bên dưới rồi làm mới thì pivot KHÔNG lấy các dòng đó, trừ khi nguồn là Table (Ctrl+T) hoặc cột mở (A:D). Lời khuyên này dẫn thẳng tới lỗi 'vùng chọn dừng sớm' mà chính callout sections[9] và scenario bad1 cảnh báo, và bài sau (pivot-dem-tren-du-lieu-thieu-o-trong-dem-thieu-dong) nói ngược lại.",
+      "nguon": null,
+      "de_xuat": "Nói rõ điều kiện: dựng pivot từ bảng định dạng Table/cột mở thì mới 'dán thêm rồi làm mới' được; nếu không phải mở rộng vùng nguồn. Sửa cả feynman.rows[3].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[3][2]",
+      "quote": "Thêm dòng mới rồi làm mới bảng",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi với realWorldExample: làm mới không mở rộng vùng nguồn cố định, nên bước 'Làm lại' trong bảng so sánh dạy đúng thao tác gây thiếu dòng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Thêm dòng vào bảng nguồn dạng Table rồi làm mới'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "có đủ giá trị ở cột dùng để gom",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong Excel/Google Sheets mặc định, dòng trống ở trường hàng/cột hiện thành mục '(blank)' và vẫn được cộng vào tổng chung; chỉ pandas pivot_table (đã chạy: dòng NaN bị bỏ cả khỏi All) hoặc khi lọc bỏ mục trống thì mới mất. Vế 'dòng để trống ở cột ngày' trong đáp án và lời giải trình bày như quy luật chung.",
+      "nguon": null,
+      "de_xuat": "Nêu điều kiện: dòng trống thường hiện thành mục '(trống)'; nó chỉ làm tổng thấp khi mục đó bị lọc, hoặc khi dùng công cụ bỏ khoá trống.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một bảng tổng hợp cần ba lựa chọn: gom theo cái gì (hàng), chia thêm theo cái gì (cột), và cộng cái gì (giá trị).",
+      "loai": "su-pham",
+      "vi_sao": "Paragraph và list sections[4] ngay sau nói lại đúng ba lựa chọn hàng/cột/giá trị cho cùng ví dụ; diagram, flow và summary.formula lặp thêm lần nữa. Phần cơ chế thật (pivot gom các dòng cùng khoá rồi áp hàm tổng hợp; vì sao tổng bảng phải bằng tổng nguồn) chỉ nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Thay list sections[4] (1 đổi 1) bằng paragraph giải thích cơ chế gom-rồi-cộng và vì sao phép kiểm tổng bắt được dòng thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Nó không phải nơi cộng số của bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không chỉ bước nào trong phần mềm thật (menu Chèn > PivotTable, cách lấy tháng từ cột Ngày bằng nhóm theo tháng hoặc cột phụ). Người học biết 'hàng, cột, giá trị' nhưng không biết tháng sinh ra từ đâu, trong khi cột nguồn là ngày chứ không phải tháng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph một câu: cột Ngày phải được nhóm theo tháng (Group by Months) hoặc tạo cột Tháng phụ trước khi đặt vào Cột.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Nhóm A giảm 75% (= 90 ÷ 120 ... lấy phần còn lại), cần ngưng nhập hàng ngay",
+      "loai": "bien-tap",
+      "vi_sao": "Chú thích phép tính bị cắt cụt ('... lấy phần còn lại'), đọc không ra lỗi suy luận mà phương án muốn mô phỏng.",
+      "nguon": null,
+      "de_xuat": "Viết lại: '(= 90 ÷ 120, nhầm phần còn lại thành phần giảm)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Chỉ đặt tháng ở hàng, bỏ nhóm hàng",
+      "loai": "quiz",
+      "vi_sao": "Phương án 32 ký tự cạnh ba phương án 64-71 ký tự; ngoài dải ±20% (AGENTS.md luật 6) nên dễ loại.",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm bằng chính sai lầm: 'Chỉ đặt tháng ở hàng và doanh thu ở giá trị, bỏ nhóm hàng vì đã có bộ lọc'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "kết quả kiểm lại được bằng số dòng nguồn",
+      "loai": "bien-tap",
+      "vi_sao": "Với pivot cộng doanh thu, thứ kiểm được là tổng cột doanh thu nguồn, không phải số dòng; câu này lẫn với phép kiểm của bài đếm.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'bằng tổng cột nguồn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 120 − 90 = 30; 30/120 = 25%; 90×0,75 = 67,5 ≈ 67; 90/120 = 75% phần còn lại. Các con số trong phương án khớp."
+    },
+    {
+      "where": "sections[5] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính hai đầu thanh trượt: A 60..180, B 120..0 (max chặn âm), không NaN."
+    },
+    {
+      "where": "quiz[4].explanation",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Chạy pandas pivot_table với khoá None: dòng trống bị bỏ cả khỏi tổng All; groupby(dropna=False) giữ lại. Hành vi Excel/Sheets chưa chạy được ở máy này (không có LibreOffice)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "chị chỉ cần dán thêm dòng mới và bấm làm mới — Excel/Google Sheets có tự mở rộng vùng nguồn pivot khi nguồn không phải Table không?",
+    "Pivot chỉ cộng đúng những dòng nằm trong vùng bạn chọn và có đủ giá trị ở cột dùng để gom — Excel/Google Sheets có hiện dòng trống ở trường hàng/cột thành mục (blank) và vẫn cộng vào tổng chung không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "pivot-dem-tren-du-lieu-thieu-o-trong-dem-thieu-dong",
+      "noi_dung": "Bài này nói 'chỉ cần dán thêm dòng mới và bấm làm mới'; bài kia nói 'khi bạn dán thêm dòng mới vào cuối bảng, vùng dữ liệu của bảng tổng hợp đôi khi vẫn dừng ở dòng cũ'."
+    }
+  ],
+  "diem_manh": "Một tình huống xuyên suốt (sếp hỏi nhóm nào tụt) nối câu mở đầu, aiLab, scenario và quiz đọc số, kèm thói quen kiểm tổng với nguồn.",
+  "giong_van": "Câu ngắn, tự nhiên, xưng 'bạn' như đồng nghiệp; nhưng chỉ hai heading và phần cơ chế dồn vào feynman bị gập nên thân bài đọc như danh sách bước."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "chi-phi-that-cua-mot-cong-cu-ai",
+    "where": "sections[5].params[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Biểu đồ chỉ có hai thanh trượt theo việc (tk, kl) và không có thanh nào cho phút soạn với AI, nên tk bắt buộc phải là phút tiết kiệm trước khi kiểm (tự làm - soạn với AI). Nhãn lại mở đầu bằng 'Phút tự làm', trong khi application bảo người học ghi ba con số (tự làm, làm với AI, soát) rồi kéo thanh trượt: ánh xạ tự nhiên là đưa con số tự làm (30) vào thanh có nhãn 'Phút tự làm', và đường 'Ròng' khi đó ra 200 thay vì 80, đúng sai lầm '20 phút (= 30 - 10)' mà quiz[0] gọi tên. Có hai chỗ giảm nhẹ: caption ghi 'phút tiết kiệm mỗi việc' và series thứ nhất tên là 'Phút tiết kiệm (chưa kiểm lại)', nên người đọc kỹ có thể tự suy ra. Biểu đồ có ghi 'Số liệu minh hoạ' và không được chấm điểm. Vì vậy lỗi có thật nhưng xếp High là hơi nặng: đây là công cụ tự đo của bài, sai ở nhãn chứ không phải ở đáp án có chấm điểm.",
+    "bang_chung": "Chạy lib/lesson-blocks/expr.js: parseExpr('x*(tk-kl)-cp',['tk','kl','cp']) với x=10, kl=10, cp=0 -> tk=30 cho 200, tk=18 (=30-12) cho 80. aiLab cùng bài viết '10 x (30 - 12) = 180', tức tk đúng ra phải là 18. Các params chỉ có tk, kl, cp; không có tham số nào cho phút soạn với AI."
+  },
+  {
+    "slug": "quy-tac-chon-cong-cu-theo-viec-mot-trang",
+    "where": "quiz[1].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Dòng trong đề ('công cụ B, vì tốt hơn') hỏng ở chỗ lý do rỗng, và phương án được chấm là đúng ('Tốt hơn ở điểm nào, đo thế nào, và ngày đã thử') sửa đúng chỗ đó, bám theo các cột lý do, cách kiểm và ngày thử của bài. Phương án nhiễu chỉ đúng được một nửa: 'tên người đã thử' không nằm trong sáu cột mà bài dạy (keyTakeaways[0], sections[3]). Feynman chỉ nhắc 'người thử' ở cột hộp dụng cụ, còn ở cột công cụ AI thì ghi 'Ngày thử và mức chắc chắn'. 'Số lần người đó đã dùng công cụ' là mức quen dùng công cụ nói chung, không phải mức chắc chắn cho việc cụ thể này ('mới thử một lần hay đã lặp lại' cho dòng đó). Kể cả gán cho nó nửa phần đúng, phương án này vẫn bỏ qua chỗ hỏng chính là 'tốt hơn' không có tiêu chí. Với dạng chọn một đáp án tốt nhất, người hiểu bài vẫn chọn ra được đáp án rõ ràng. Điểm yếu nhỏ có thật: explanation không nói gì về 'số lần', nên có thể bổ sung một câu.",
+    "bang_chung": "keyTakeaways[0]: 'loại việc, công cụ, lý do, cách kiểm, dữ liệu được phép, ngày thử' (không có tên người thử). Feynman, cột AI: 'Ngày thử và mức chắc chắn của dòng đó'. summary.commonMistake: 'Ghi tên công cụ mà thiếu lý do và ngày thử'."
+  }
+]

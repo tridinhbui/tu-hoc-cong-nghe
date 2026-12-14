@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "o-trong-o-sai-khi-du-lieu-thieu",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời khuyên 'đặt kiểu số cho trường' chặn được 'abc', nên xét theo nghĩa đen thì không sai. Nhưng nó dẫn người học tới việc lưu số điện thoại theo kiểu số: số 0 ở đầu mất ngay khi giá trị bị đổi sang số (cột số, int/float), và kiểu số vẫn nhận số sai độ dài, số âm hay số thập phân. Bài 40 trong cùng repo (on-tap-nen-tang-du-lieu) dạy rõ điều ngược lại, nên đây là mâu thuẫn giữa hai bài (quy tắc 5). Mức High thì hơi nặng: đây chỉ là một vế phụ trong explanation, đáp án được chấm vẫn đúng, và câu cũng có nêu 'hoặc thêm bước kiểm tra'.",
+    "bang_chung": "python3: int('0912345678') -> 912345678; float('0912345678') -> 912345678.0. lib/lessons-data/on-tap-nen-tang-du-lieu.json (id 40): 'Nếu cột là số nguyên thì số 0 đầu biến mất, nên số điện thoại được lưu là chuỗi'; còn có câu 'số điện thoại là chuỗi chứ không phải số vì có số không đứng đầu'."
+  },
+  {
+    "slug": "dinh-dang-ngay-so-tien-lech-giua-hai-noi",
+    "where": "quiz[3].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Người audit bỏ sót khối feynman (sections[1]). Khối này nêu đích danh '1.500', quy ước ẩn 'dấu chấm-phẩy', hậu quả 'số sai gấp nghìn lần' và cách chữa 'Chốt một quy ước chung'. Cơ chế của quiz[2] (1.500 thành 1,5) xuất hiện ba lần: ở whyItMatters, ở feynman, và ở một segment đúng của aiLab mà người học phải đọc để tìm đoạn sai. 'Số tiền không dấu nghìn' có trong closing và keyTakeaways. summary.formula được render qua LessonLearningBlocks (summary.formula -> formulaLabel), nên vẫn là nội dung người học thấy. Đúng là bài tập bị gập (Chặng 51 nằm trong COLLAPSED_EXERCISE_LABELS), và ý 'đơn vị ở cột riêng' chỉ có ở summary.formula. Vì vậy phần số tiền mỏng hơn phần ngày, nhưng không phải 'không được dạy'. Các distractor còn lại đều loại được bằng chính nội dung bài.",
+    "bang_chung": "sections[1].rows: ['Quy ước ẩn','Đơn vị: cm hay inch','Thứ tự ngày-tháng hay dấu chấm-phẩy'], ['Hậu quả',...,'Lịch sai ngày, số sai gấp nghìn lần']. sections[6] segment: 'Số tiền 1.500 ở Việt Nam là một nghìn năm trăm, nhưng hệ thống dùng dấu chấm thập phân có thể đọc thành 1,5.' closing[2]: '...số tiền không dấu nghìn.' components/LessonSections.tsx:20-26 (Chặng 51 collapsed); components/LessonLearningBlocks.tsx:115 renders summary.formula."
+  },
+  {
+    "slug": "dinh-dang-ngay-so-tien-lech-giua-hai-noi",
+    "where": "sections[3] (paragraph sau heading \"Lệch mà không báo lỗi mới nguy hiểm\"); cùng ý ở quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đã chạy lại. Python strptime với %m/%d/%Y báo lỗi thật. JS new Date chỉ trả về Invalid Date chứ không ném lỗi. dateutil và pandas lặng lẽ đọc 25/06/2026 thành 25 tháng 6 (pandas có kèm UserWarning). Vậy cụm 'nên hệ thống kêu lên' khái quát quá. Còn một hệ quả bài không nói: với dateutil, cùng một cột thì 25/06 được đọc đúng còn 05/06 bị đọc sai, và không có tín hiệu nào. Dù vậy, ý cốt lõi (ngày 1-12 lệch mà im lặng) vẫn đúng, và chính các phép chạy cho thấy điều đó. quiz[0].explanation viết 'báo lỗi hoặc buộc phải đọc đúng', khớp với kết quả chạy (strptime báo lỗi; dateutil/pandas đọc đúng ngày 25). Nên nếu sửa thì chủ yếu là sections[3], còn quiz[0].explanation thì chấp nhận được. Mức High là thổi phồng.",
+    "bang_chung": "python3 -I t.py: strptime('25/06/2026','%m/%d/%Y') -> ValueError; dateutil parser.parse('25/06/2026') -> 2026-06-25; parser.parse('05/06/2026') -> 2026-05-06; pd.to_datetime('25/06/2026') -> 2026-06-25 kèm UserWarning 'Parsing dates in %d/%m/%Y format when dayfirst=False'. node: new Date('25/06/2026') -> Invalid Date; new Date('05/06/2026') -> May 06 2026."
+  }
+]

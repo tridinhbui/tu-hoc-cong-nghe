@@ -1,0 +1,110 @@
+{
+  "slug": "nho-ai-viet-cong-thuc-va-sql-roi-tu-kiem",
+  "id": 1822,
+  "unit": "L077-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].code",
+      "quote": "=SUMIFS(E:E, B:B, \"Miền Bắc\", A:A, \">=\"&DATE(2026,7,1), A:A, \"<\"&DATE(2026,8,1))",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức dùng dấu phẩy phân cách đối số. Excel lấy dấu phân cách theo cài đặt vùng; máy đặt vùng Việt Nam (thập phân là dấu phẩy) dùng dấu chấm phẩy, nên dán nguyên công thức sẽ báo lỗi. Bài trước của chính chặng đã dạy lỗi lệch cài đặt vùng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào caption: 'Máy đặt vùng Việt Nam thay dấu phẩy giữa các đối số bằng dấu chấm phẩy.'",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].caption",
+      "quote": "Cùng câu hỏi, nhưng cho mọi khu vực, khi dữ liệu nằm trong cơ sở dữ liệu thay vì bảng tính.",
+      "loai": "su-pham",
+      "vi_sao": "Người học 'chưa từng viết SQL', SUMIFS được đọc từng điều kiện ở sections[5] nhưng câu SQL không có lời đọc tương ứng (WHERE, GROUP BY, ORDER BY), không cho thấy đầu ra; quiz[2] lại hỏi GROUP BY làm gì. Chỉ task của sim nói thoáng 'nhóm theo một cột rồi tính theo từng nhóm'.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph đọc câu SQL như với SUMIFS (GROUP BY ứng với phần Hàng của pivot) và ghi đầu ra với ba dòng mẫu: Miền Bắc 2500000 2, Miền Nam 820000 1.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Xin cách ngắn hơn, hoặc tách thành vài cột phụ dễ kiểm",
+      "loai": "quiz",
+      "vi_sao": "Ý 'tách công thức dài thành cột phụ' không xuất hiện ở thân bài; người học chỉ suy ra được gián tiếp từ 'Bạn nói lại được mỗi điều kiện bằng lời thường chưa?'.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng vào list kiểm tra hoặc callout: công thức không đọc được thì xin tách thành cột phụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].steps[2].detail",
+      "quote": "Cộng cột E khi cột B là Miền Bắc, cột A từ đầu 1/7 và trước đầu 1/8.",
+      "loai": "bien-tap",
+      "vi_sao": "Flow chép lại gần nguyên văn sections[5] (công thức, câu đọc điều kiện, bẫy 31/7); bẫy mốc ngày cuối tháng xuất hiện ở caption sections[4], paragraph sections[5], flow, quiz[1] và keyTakeaways[4] - cùng một ý năm lần.",
+      "nguon": null,
+      "de_xuat": "Để flow tập trung vào bước đối chiếu bằng số (bước 5, rất tốt) và bỏ phần lặp công thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].code",
+      "quote": "WHERE ngay >= '2026-07-01'",
+      "loai": "ky-thuat",
+      "vi_sao": "So ngày bằng chuỗi chỉ đúng khi cột ngày là kiểu ngày giờ hoặc chuỗi ISO (YYYY-MM-DD ...); bài không nói điều kiện này, trong khi prompt mẫu ngay trên mô tả ngày dạng 31/07/2026 15:20 - nếu lưu nguyên dạng đó, phép so chuỗi sai im lặng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào caption: 'Giả định cột ngay là kiểu ngày (hoặc chuỗi YYYY-MM-DD)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bước 1: mô tả bảng, không dán cả tệp",
+      "loai": "su-pham",
+      "vi_sao": "Ba heading 'Bước 1/2/3' cho một chuỗi thao tác rõ nhưng không nối với bài trước bằng nội dung (khung số đo-chiều-lọc chỉ nhắc trong diagram và keyTakeaways[1], không ở thân bài).",
+      "nguon": null,
+      "de_xuat": "Trong Bước 1 thêm một câu: câu hỏi gửi AI đã tách số đo, chiều, bộ lọc như ở bài pivot.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy sqlite3 với ba dòng mẫu của prompt (ngày ISO) + một đơn 2026-08-01 00:00: ra Miền Bắc|2500000|2, Miền Nam|820000|1; đơn 1/8 bị loại đúng."
+    },
+    {
+      "where": "quiz[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "Cùng dữ liệu với điều kiện <= '2026-07-31' thì Miền Bắc chỉ còn 1500000 - đơn 31/7 15:20 bị sót, đúng như đáp án và flow bước 5."
+    },
+    {
+      "where": "sections[4] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Cú pháp SUMIFS đúng (cặp vùng-điều kiện, nối & với DATE); không có Excel để chạy."
+    },
+    {
+      "where": "sections[11].steps[4].detail",
+      "ket_qua": "khop",
+      "ghi_chu": "1.500.000 + 1.000.000 = 2.500.000 đúng với hai dòng Miền Bắc trong mẫu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bẫy mốc '<= 31/7' với cột có giờ được dạy cụ thể, có công thức đúng, câu SQL tương đương và phép đối chiếu bằng số trên chính ba dòng mẫu.",
+  "giong_van": "Mạch Bước 1-2-3 dễ theo, câu ngắn; lặp ý về mốc ngày nhiều lần và phần SQL bị lướt."
+}

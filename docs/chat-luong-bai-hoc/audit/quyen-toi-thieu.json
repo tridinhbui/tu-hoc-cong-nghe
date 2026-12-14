@@ -1,0 +1,127 @@
+{
+  "slug": "quyen-toi-thieu",
+  "id": 135,
+  "unit": "L007-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Để hệ thống giám sát phân biệt được lưu lượng của từng bên",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: danh tính riêng cho mỗi dịch vụ đúng là để quy được hành động/lưu lượng về từng bên - chính bài 134 dạy 'danh tính thật, không phải tài khoản dùng chung' cho nhật ký truy vết. Câu hỏi 'Vì sao' không giới hạn 'trong bối cảnh quyền tối thiểu'.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật (vd. 'Để mỗi dịch vụ tự cấp thêm quyền khi cần'), hoặc hỏi 'Về mặt giới hạn thiệt hại, vì sao...'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Ngăn người dùng nội bộ thao tác nhầm trên dữ liệu thật",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng một phần: quyền tối thiểu có tác dụng ngăn thao tác nhầm (tài khoản chỉ đọc không thể vô tình ghi/xoá) - đây là lý do kinh điển trong Saltzer & Schroeder ('giới hạn thiệt hại do tai nạn hoặc lỗi'). Lời giải không nói vì sao phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. 'Mã hoá dữ liệu để kẻ chiếm không đọc được', hoặc ghi rõ trong lời giải rằng ngăn nhầm lẫn là hệ quả của cùng cơ chế giới hạn phạm vi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Quyền tối thiểu không giảm xác suất sự cố; nó giới hạn phạm vi hậu quả.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: quyền hẹp vẫn giảm xác suất của một số sự cố (sai thao tác, leo thang/di chuyển ngang sang thành phần khác). Câu đúng hơn: không giảm xác suất THÀNH PHẦN ĐÓ bị chiếm. Lặp lại ở sections[2], opening explanation, quiz[0], feynman.oneLiner, diagram.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện 'xác suất thành phần ấy bị chiếm' và nêu giới hạn của mô hình đơn giản hoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Không giảm xác suất, giảm hậu quả",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; conceptTable, callout, exercise, feynman, sim, closing nối nhau không có mạch heading. Không có cơ chế cụ thể làm thế nào thu hẹp (vai trò/IAM, GRANT SELECT trên một bảng, tài khoản dịch vụ riêng, cấp quyền có hạn) - ba chiều chỉ được nêu trong bảng.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng bước lập luận và một khối code SQL/IAM ngắn (vd. GRANT SELECT ON don_hang TO dv_bao_cao) có caption nói vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Vì quyền tạm không phân biệt được với quyền cấp chính thức",
+      "loai": "quiz",
+      "vi_sao": "Đây thực ra là một nguyên nhân có thật (quyền tạm không gắn nhãn/hạn nên không nhận ra để thu); lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu rõ ràng là sai lầm, hoặc bác nó trong explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Mọi bài trước trong chặng này nói về cách đóng một đường vào cụ thể.",
+      "loai": "bien-tap",
+      "vi_sao": "Không đúng với chặng: bài 134 (nhật ký truy vết), bài mã hoá và quản lý khoá không phải 'đóng một đường vào'. Lead này cũng gần trùng lead bài kế tiếp phong-thu-nhieu-lop ('chuyện gì xảy ra khi một trong những cánh cửa ấy vẫn hở, và luôn có cánh hở').",
+      "nguon": null,
+      "de_xuat": "Viết lead riêng nối bằng nội dung với bài 134 (nhật ký cho biết sau, quyền hẹp giới hạn trước).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Có người thúc khi cần cấp và không ai thúc khi cần thu.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở callout, practicePrompt.explanation, quiz[2].options[1] và quiz[2].explanation; realWorldExample lặp sections[2].",
+      "nguon": null,
+      "de_xuat": "Giữ câu ở callout, viết lại các vị trí sau để thêm góc nhìn (vd. cách gắn hạn trong công cụ thật).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "Hai tập hợp trong Python trừ nhau được bằng dấu trừ.",
+      "loai": "su-pham",
+      "vi_sao": "Gợi ý thứ hai đưa thẳng cú pháp lời giải; bài tập thành một phép trừ tập hợp. Đã chạy: starter lệch, solution khớp.",
+      "nguon": null,
+      "de_xuat": "Bỏ gợi ý cú pháp hoặc thêm một chiều khó hơn (quyền theo bảng.thao_tác, hoặc quyền đã quá hạn).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In toàn bộ quyền cấp - trượt như mong đợi."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput 3 dòng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nhat-ky-truy-vet-ai-lam-gi-luc-nao",
+      "noi_dung": "Bài 134 dạy danh tính riêng để nhật ký quy được hành động về đúng một chủ thể; quiz[1] của bài này coi 'để giám sát phân biệt được lưu lượng của từng bên' là sai."
+    }
+  ],
+  "diem_manh": "Khung 'không giảm xác suất, giảm hậu quả' rõ và được feynman thẻ khách sạn minh hoạ đúng ba chiều thu hẹp.",
+  "giong_van": "Giọng tự nhiên, câu gọn, nhưng một câu chủ đề bị lặp ở năm sáu vị trí và thân bài chỉ có một heading."
+}

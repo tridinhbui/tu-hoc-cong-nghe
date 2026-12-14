@@ -1,0 +1,155 @@
+{
+  "slug": "case-mot-hang-doi-bi-ton-dong",
+  "id": 197,
+  "unit": "L014-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Kết luận: có gì đó hỏng ở phía dưới người tiêu thụ",
+      "loai": "ky-thuat",
+      "vi_sao": "Vào phẳng, ra giảm chỉ nói phía tiêu thụ xử lý chậm đi; nó cũng xảy ra khi một số instance consumer chết hoặc bị scale xuống, khi có tin độc (poison message) làm consumer kẹt, hay khi bản deploy mới của consumer chậm. Ở các trường hợp đó thêm consumer là đúng. Bài trình bày đây là kết luận chắc chắn (cả trong diagram[1] và keyTakeaways[1]) nên người học sẽ hành động sai.",
+      "nguon": null,
+      "de_xuat": "Viết thành bước chẩn đoán thứ hai: vào phẳng, ra giảm thì kiểm số consumer còn sống và độ trễ/lỗi của dịch vụ phía dưới; chỉ khi phía dưới chậm thì thêm consumer mới làm nặng thêm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lựa chọn kia đều là những nguyên nhân cụ thể có thể đúng, và tất cả đều nằm trong nhóm phía dưới chậm.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu có thể đúng, trong khi câu hỏi 'Điều này nghĩa là gì?' không giới hạn. Thêm nữa 'Số lượng người tiêu thụ đang hoạt động đã giảm' không thuộc nhóm phía dưới chậm, và với nguyên nhân đó thêm consumer lại là cách chữa - nên nhiễu này đúng còn đáp án sai trong bối cảnh ấy.",
+      "nguon": null,
+      "de_xuat": "Thay các nhiễu bằng sai lầm thật (vd. 'nhà sản xuất tăng nên cần thêm consumer', 'hàng đợi sắp đầy nên phải tăng dung lượng') và sửa lời giải cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Tạm dừng người tiêu thụ hoàn toàn cho tới khi mọi thứ ở phía dưới hoạt động bình thường trở lại",
+      "loai": "quiz",
+      "vi_sao": "Phương án này bị chấm sai và lời giải nói 'Tạm dừng hoàn toàn thì hiếm khi cần', nhưng nhánh thắng của chính kịch bản trong bài (sections[10].nodes.relief) viết 'Bạn tạm dừng việc gửi, để nhà cung cấp hồi phục' - tức là đúng điều phương án này nói. Người học đi qua kịch bản sẽ bảo vệ được nhiễu.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm khác (vd. xoá bớt tin tồn để giảm con số), hoặc sửa nhánh relief thành giảm concurrency/giới hạn tốc độ thay vì tạm dừng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Cảnh báo theo tuổi tin nhắn cũ nhất và theo tốc độ tăng, thay vì theo số lượng",
+      "loai": "su-pham",
+      "vi_sao": "Cảnh báo theo tuổi tin cũ nhất chỉ xuất hiện ở nhánh kết của kịch bản (khối thực hành thứ hai, nằm trong mục gập 'Học sâu hơn') và keyTakeaways; thân bài không giải thích vì sao ngưỡng số lượng 'đổi ý nghĩa mỗi khi tốc độ xử lý đổi' còn tuổi tin thì không. Quiz hỏi khái niệm chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau closing-ý hoặc trong thân bài (sau khối thực hành đầu là được) giải thích: 10.000 tin chờ là 20 giây nếu ra 500 tin/giây nhưng là 20 phút nếu ra 8 tin/giây; tuổi tin cũ nhất đo thẳng điều người dùng cảm thấy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "Nhà sản xuất tăng - mở rộng người tiêu thụ",
+      "loai": "ma",
+      "vi_sao": "Mã khởi đầu in cứng câu kết luận. Chỉ cần đổi dấu phép trừ và thay chuỗi in cứng bằng câu 'Người tiêu thụ chậm đi...' là khớp expectedOutput mà không viết hai phép so sánh 20%/10% - nửa kỹ năng chính của bài tập (đọc hình dạng hai đường) không bị chấm. Chỉ có một bộ dữ liệu nên không phân biệt được.",
+      "nguon": null,
+      "de_xuat": "Cho hai hoặc ba bộ (vao, ra) - một bộ ra tụt, một bộ vào tăng, một bộ mơ hồ - và in kết luận cho từng bộ; bỏ dòng print in cứng khỏi starter.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.text",
+      "quote": "Giảm tải cho chỗ yếu trước. Khi nó hồi phục rồi mới tăng thông lượng để giải phần tồn đọng.",
+      "loai": "su-pham",
+      "vi_sao": "'Giảm tải' chỉ được nêu, không nói cách làm (giảm concurrency, giới hạn tốc độ, circuit breaker, tạm dừng) hay vì sao thêm consumer làm nặng thêm (thêm kết nối vào pool đã đầy, retry khuếch đại tải). Đây là cơ chế cốt lõi của case.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau comparison giải thích cơ chế khuếch đại tải và hai-ba cách giảm tải cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nhà sản xuất nhiều lên hay người tiêu thụ chậm đi?",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ phổ biến bị dịch tự chế mà không kèm gốc: producer/consumer thành 'nhà sản xuất/người tiêu thụ', dead-letter queue thành 'hàng đợi thư chết'. Người học sẽ không nhận ra chúng trong tài liệu hay bảng điều khiển thật.",
+      "nguon": null,
+      "de_xuat": "Giữ producer, consumer, dead-letter queue (DLQ) hoặc ghi gốc Anh ở lần xuất hiện đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[1]",
+      "quote": "chỉ kêu khi tồn đọng đã lớn - tức là hai giờ sau khi xu hướng đã đổi",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép gần nguyên câu realWorldExample.description; lead trùng whyItMatters; practicePrompt.explanation và application.secondary lặp lại sections[7]. Sáu trường nói một ý bằng cùng câu chữ.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. vì sao xu hướng là tín hiệu sớm hơn mức), và cho realWorldExample một tình huống có số liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Phút thứ nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn thời điểm ('Phút thứ nhất', 'Trật tự dễ làm ngược', 'Trước khi đóng sự cố'), đọc riêng không ra lập luận; thân bài rất mỏng (ba đoạn ngắn) cho một bài case 13 phút.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, vd. 'Hai đường vào và ra cho biết lỗi nằm phía nào'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Biểu đồ nào trả lời nhanh nhất câu tồn đọng tăng vì đâu?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise Python) nhưng không câu quiz nào đọc mã hay dự đoán đầu ra; năm câu đều nhắc lại ý trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cho đoạn mã tính tồn đọng với dấu ngược và hỏi dòng nào sai hoặc in ra gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Cảnh báo tới trễ hai giờ",
+      "loai": "bien-tap",
+      "vi_sao": "Không phải ví dụ thật; 'hai giờ' là con số tuỳ ý xuất hiện như sự kiện.",
+      "nguon": null,
+      "de_xuat": "Dùng một tình huống cụ thể có số liệu, hoặc ghi rõ là minh hoạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy python3: in tồn âm (-90...-940) và câu 'Nhà sản xuất tăng', trượt như mong đợi."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: khớp từng dòng expectedOutput (0, 90, 285, 590, 940, 'Người tiêu thụ chậm đi')."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý chính phân biệt nhà sản xuất tăng với tiêu thụ chậm bằng hai đường vào/ra là đúng và có bài tập Python chạy được minh hoạ nó.",
+  "giong_van": "Câu ngắn, rõ, nhưng thuật ngữ producer/consumer/DLQ bị dịch tự chế và heading là nhãn; nhiều trường lặp nguyên câu."
+}

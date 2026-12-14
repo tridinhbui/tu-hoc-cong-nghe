@@ -1,0 +1,98 @@
+{
+ "unit": "L030-4",
+ "claims": [
+  {
+   "slug": "ke-hoach-ung-tuyen-dau-tien",
+   "where": "sections[5] (exercise).hints[1]",
+   "quote": "max(dem, key=dem.get) trả về khoá có giá trị lớn nhất.",
+   "claim": "Hàm max() của Python với key=dem.get trên một dict trả về khoá có giá trị lớn nhất.",
+   "ket_luan": "dung",
+   "muc_do": "Low",
+   "nguon": [
+    {
+     "url": "https://docs.python.org/3/library/functions.html",
+     "trich": "The key argument specifies a one-argument ordering function like that used for list.sort()"
+    }
+   ],
+   "de_xuat": "",
+   "ghi_chu": "Khi hoà, max trả về phần tử gặp đầu tiên (tài liệu: 'returns the first one encountered'); bài không có trường hợp hoà nên không ảnh hưởng."
+  },
+  {
+   "slug": "ke-hoach-ung-tuyen-dau-tien",
+   "where": "sections[5] (exercise).expectedOutput",
+   "quote": "Dồn nhiều nhất ở vòng: Kỹ thuật (5 hồ sơ)",
+   "claim": "Lời giải in đúng expectedOutput và mã khởi đầu chưa đạt.",
+   "ket_luan": "dung",
+   "muc_do": "Low",
+   "nguon": [],
+   "de_xuat": "",
+   "ghi_chu": "Đã chạy cục bộ bằng python3: solution khớp expectedOutput; starter in 'Hồ sơ (3 hồ sơ)' nên không đạt, đúng yêu cầu."
+  },
+  {
+   "slug": "ke-hoach-ung-tuyen-dau-tien",
+   "where": "quiz[3].explanation",
+   "quote": "là phần duy nhất mà sau khi ký thì không còn sửa được nữa",
+   "claim": "Các điều khoản cam kết đào tạo, thưởng có điều kiện hoàn lại, lịch vesting là phần duy nhất của thư mời/hợp đồng không thể sửa sau khi ký.",
+   "ket_luan": "chua-xac-minh",
+   "muc_do": "Low",
+   "nguon": [],
+   "de_xuat": "Làm mềm thành 'là phần khó thương lượng lại nhất sau khi đã ký' hoặc 'sau khi ký chỉ sửa được nếu hai bên cùng đồng ý', vì về mặt pháp lý mọi điều khoản đã ký đều không tự sửa đơn phương được, chứ không riêng phần này.",
+   "ghi_chu": "Không tra được nguồn: hết hạn mức tìm kiếm và thuvienphapluat.vn trả 403. Theo hiểu biết (chưa kiểm chứng trực tuyến), Bộ luật Lao động 2019 cho phép sửa đổi, bổ sung hợp đồng theo thoả thuận (Điều 33) và quy định hoàn trả chi phí đào tạo (Điều 40, 62) - nên câu 'duy nhất ... không còn sửa được' là cách nói quá về pháp lý, nhưng ý dạy (đọc kỹ điều khoản ràng buộc trước khi ký) vẫn đúng."
+  },
+  {
+   "slug": "ke-hoach-ung-tuyen-dau-tien",
+   "where": "quiz[3].explanation",
+   "quote": "cam kết đào tạo, thưởng có điều kiện hoàn lại, lịch vesting",
+   "claim": "Thư mời/hợp đồng ở Việt Nam có thể có cam kết đào tạo kèm bồi hoàn, thưởng phải hoàn lại có điều kiện, lịch vesting.",
+   "ket_luan": "chua-xac-minh",
+   "muc_do": "Low",
+   "nguon": [],
+   "de_xuat": "",
+   "ghi_chu": "Là các loại điều khoản phổ biến; hợp đồng đào tạo kèm hoàn trả chi phí có cơ sở trong Bộ luật Lao động 2019 theo hiểu biết, nhưng không mở được văn bản để trích dẫn trong lượt này."
+  },
+  {
+   "slug": "ke-hoach-ung-tuyen-dau-tien",
+   "where": "quiz[0].explanation",
+   "quote": "vì nhiều nơi không hồi âm hoặc hồi âm rất chậm",
+   "claim": "Nhiều nhà tuyển dụng không hồi âm hoặc hồi âm chậm với ứng viên.",
+   "ket_luan": "chua-xac-minh",
+   "muc_do": "Low",
+   "nguon": [],
+   "de_xuat": "",
+   "ghi_chu": "Nhận định định tính, không nêu số liệu; không có nguồn chính thống để đối chiếu và hết hạn mức tìm kiếm. Không có rủi ro hết hạn."
+  },
+  {
+   "slug": "ke-hoach-ung-tuyen-dau-tien",
+   "where": "quiz[1].explanation",
+   "quote": "các nơi khác hỏi những câu trùng nhau nhiều hơn ta tưởng",
+   "claim": "Các công ty khác nhau thường hỏi các câu phỏng vấn trùng nhau.",
+   "ket_luan": "chua-xac-minh",
+   "muc_do": "Low",
+   "nguon": [],
+   "de_xuat": "",
+   "ghi_chu": "Nhận định kinh nghiệm, không định lượng; không kiểm chứng được bằng nguồn chính thống."
+  },
+  {
+   "slug": "ke-hoach-ung-tuyen-dau-tien",
+   "where": "sections[8] (closing).lines[1]",
+   "quote": "Thị trường IT Việt Nam nhỏ hơn cảm giác lúc đang tìm việc",
+   "claim": "Thị trường IT Việt Nam nhỏ (cộng đồng hẹp, dễ gặp lại nhau).",
+   "ket_luan": "chua-xac-minh",
+   "muc_do": "Low",
+   "nguon": [],
+   "de_xuat": "",
+   "ghi_chu": "Câu mang tính cảm nhận, không nêu số liệu thị trường; không cần nguồn và không dễ hết hạn."
+  },
+  {
+   "slug": "ke-hoach-ung-tuyen-dau-tien",
+   "where": "realWorldExample.description",
+   "quote": "Sáu tuần sau, người thứ hai đang thương lượng lời mời.",
+   "claim": "Ví dụ so sánh hai ứng viên.",
+   "ket_luan": "chua-xac-minh",
+   "muc_do": "Low",
+   "nguon": [],
+   "de_xuat": "Có thể ghi rõ đây là ví dụ minh hoạ (company đã là 'Hai cách bắt đầu', không gắn tên thật).",
+   "ghi_chu": "Tình huống minh hoạ, không phải dữ kiện; không gán cho tổ chức thật nên không có rủi ro."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "unit": "L120-3",
+  "claims": [
+    {
+      "slug": "dich-bien-bao-thuc-don-va-huong-dan-khi-di-cong-tac",
+      "where": "sections[5].text",
+      "quote": "Khi không đọc được, máy vẫn viết ra câu nghe hợp lý thay vì báo lỗi.",
+      "claim": "Ứng dụng dịch ảnh, khi không đọc được chữ, vẫn sinh ra câu nghe hợp lý thay vì báo lỗi.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.google.com/translate/answer/6142483",
+          "trich": "The translation accuracy depends on the clarity of the text."
+        }
+      ],
+      "de_xuat": "Làm mềm thành khả năng thay vì khẳng định tuyệt đối, ví dụ: 'Khi chữ nhoè, máy có thể đoán ra một câu nghe hợp lý mà không báo là mình không chắc; có ứng dụng chỉ bỏ qua vùng không đọc được, nên đừng coi phần đã dịch là đủ.'",
+      "ghi_chu": "Trang trợ giúp chính thức của Google Dịch (camera) chỉ nói chữ nhỏ/không rõ/kiểu cách có thể dịch không đúng; không nói ứng dụng bịa câu hay báo lỗi. Theo hiểu biết chung, chế độ camera của Google Dịch phủ bản dịch lên phần chữ nhận được và để nguyên vùng không nhận được, còn trợ lý đa phương thức (LLM) thì dễ đoán ra câu trôi chảy - nên khẳng định đúng với một nhóm công cụ, không đúng tuyệt đối cho mọi ứng dụng. Ngân sách WebSearch của lượt đã hết trước khi tra được nguồn thứ hai; chỉ mở được một trang chính thức bằng WebFetch."
+    },
+    {
+      "slug": "ban-dich-nghe-tron-nhung-sai-nghia-mot-tu",
+      "where": "quiz[1].explanation",
+      "quote": "Nếu AI vẫn thấy bản gốc, nó sẽ chép lại gần như nguyên văn thay vì dịch từ bản tiếng Việt",
+      "claim": "Khi dịch ngược trong cùng cuộc trò chuyện còn bản gốc, trợ lý AI sẽ chép lại gần như nguyên văn bản gốc.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đổi 'sẽ chép lại' thành 'có thể dựa vào bản gốc và chép lại gần như nguyên văn', giữ nguyên lời khuyên mở phiên mới. Đáp án đúng của câu (mở phiên mới) vẫn đứng vững dù hành vi chỉ là 'có thể'.",
+      "ghi_chu": "Không tìm được nguồn chính thức nào ghi nhận đây là hành vi chắc chắn của trợ lý AI 2026-11; ngân sách WebSearch của lượt đã hết ngay lần tra đầu tiên. Về cơ chế, mô hình có ngữ cảnh chứa bản gốc thì có thể (không nhất thiết) sao chép từ đó, nên chữ 'sẽ' là quá mạnh; lời khuyên dùng phiên mới là thực hành hợp lý và không bị ảnh hưởng."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "quy-trinh-dung-giua-chung-ai-biet",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc cả bài: mọi cơ chế được dạy (người nhận có tên + người thay thế, nội dung thông báo, hạn 2 giờ chưa bấm nhận thì báo người thay thế, gây lỗi thử) đều bắt đầu SAU khi một thông báo lỗi đã được phát ra. 'Hạn' trong bài là hạn để người nhận xác nhận một thông báo đã có, không phải hạn để phát hiện yêu cầu chưa tới bước cuối. Phép thử 'cố tình làm quy trình dừng' cũng chỉ thử đường báo lỗi. Không chỗ nào (lead, paragraph, chart, aiLab, callout, scenario, list, quiz, keyTakeaways) nói tới kiểm theo thời gian/nhịp sống cho ca dừng không phát lỗi, dù chính câu ở sections[3] mô tả đúng ca đó ('không kêu gì cả... chỉ không chạy tiếp'). Lời buộc đúng. Hạ xuống Medium: phần lớn ví dụ của bài (bảng không ai mở, hộp thư người đã nghỉ) là lỗi định tuyến mà cách chữa của bài giải quyết được; thiếu sót là một nửa câu hỏi 'làm sao biết', không phải điều dạy sai.",
+    "bang_chung": "Bài: sections[3] 'Quy trình dừng thường không kêu gì cả. Nó chỉ không chạy tiếp.'; quiz[3]/aiLab 'Sau 2 giờ chưa bấm nhận thì nhắc lại' - hạn áp lên thông báo đã gửi. Kỹ thuật chuẩn cho ca im lặng là dead man's switch: https://healthchecks.io/docs/ - 'It raises an alert as soon as a ping does not arrive on time.'"
+  },
+  {
+    "slug": "thu-lai-mot-lan-hay-tu-tay-lam",
+    "where": "sections[6].left.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã kiểm cách trang dựng bài (lib/lesson-block-budget.ts planLessonBlocks): khối thực hành chính là aiLab (index 5), nên scenario (index 7) và sim idempotentOrder (index 9) đều bị dời vào mục gập 'Học sâu hơn'; keyTakeaways cũng nằm trong mục gập đó. Mạch chính chỉ còn lead, paragraph, flow, aiLab, comparison, list - và ở đó nguy cơ gửi trùng chỉ được gắn cho lỗi NỘI DUNG; lỗi tạm thời được trình bày là 'Nội dung đúng. Thử lại... thường xong'. Không nơi nào trong mạch chính nói hết thời gian chờ nghĩa là không biết lần trước đã thực hiện hay chưa. quiz[0]/quiz[2] chỉ cảnh báo trùng khi thử 'mỗi giây'/'vô hạn', ngụ ý thử một hai lần là an toàn. Nguồn chính thống nói ngược: sau timeout kết quả là không xác định và chỉ thử lại an toàn khi có khoá chống trùng. Hạ xuống Medium vì ví dụ của bài là thư/phiếu xác nhận (gửi trùng gây phiền, không mất tiền) và sim cuối bài có nêu đúng ý cho người mở mục gập; 'gửi tiền' trong lời buộc không có trong bài.",
+    "bang_chung": "https://docs.stripe.com/error-low-level - 'Restoring connectivity doesn't tell you whether the original request succeeded.'; cùng trang: idempotency 'makes it safe to retry... when the first request gets no response'. Bài: sim.task 'Tự động thử lại chỉ đúng khi việc làm lại không gây hậu quả thêm' nằm trong deep (planLessonBlocks: sim/scenario không phải mainPractice)."
+  },
+  {
+    "slug": "thu-lai-mot-lan-hay-tu-tay-lam",
+    "where": "whyItMatters",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cơ chế bị đặt ngược và bài tự mâu thuẫn. (1) Một yêu cầu bị từ chối vì thiếu dữ liệu không được thực hiện, nên lặp lại nó không sinh bản thứ hai; nguồn chính thống xác nhận lỗi kiểm tra tham số xảy ra trước khi thao tác bắt đầu. (2) realWorldExample nói số phiếu gửi trùng giảm 'vì quy trình không còn gửi lại những phiếu vốn thiếu email' - một phiếu thiếu email thì không thể tới tay khách, nên không thể bị gửi trùng. (3) Chính scenario của bài cho thấy bản trùng sinh ra ở phiếu 4 ('hết thời gian chờ', 'gửi trùng ba lần') còn phiếu 8 thiếu email chỉ 'vẫn không có email'. Lập luận bào chữa duy nhất (chạy lại cả quy trình nhiều bước sẽ lặp các bước trước đã thành công) không được bài nêu ra, và không cứu được realWorldExample. Mức Medium: hành động bài dạy cho lỗi nội dung (chuyển người) vẫn đúng; cái sai là lý do, nhưng lý do sai ấy củng cố hiểu lầm ở mục 2 rằng lỗi tạm thời mới là loại an toàn để thử lại.",
+    "bang_chung": "https://docs.stripe.com/error-low-level - 'Errors that occur before execution begins, such as invalid parameters... don't cache a result.' Bài: scenario.bad_both 'Phiếu 4 gửi trùng ba lần... Phiếu 8 vẫn không có email'; openingQuestion explanation 'Chạy lại liên tục với lỗi nội dung chỉ tạo thêm bản trùng'."
+  },
+  {
+    "slug": "thu-lai-mot-lan-hay-tu-tay-lam",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đọc sót. aiLab là khối thực hành CHÍNH của bài (nằm ở mạch chính, không gập), và ngoài feedback của phương án sai ('Phán đoán của AI có thể đổi mỗi lần'), chính feedback của phương án ĐÚNG nói 'Luật cụ thể giúp câu trả lời nhất quán giữa các lần', và một response của aiLab ghi '(... lần sau có thể đổi ý.)' - tức tính không nhất quán giữa các lần chạy được dựng ngay trong bài tập chính. Phần còn lại của đáp án ('chỉ thử lại khi lỗi là do kỹ thuật') là đúng khung trung tâm của cả bài (thử lại cho lỗi tạm thời). Ba phương án nhiễu bị bác bỏ bằng chính các ý đó. Câu hỏi hơi vượt chút so với phần dạy tường minh (chưa có một câu văn xuôi nói thẳng 'chạy lại tới khi vừa ý không phải kiểm soát chất lượng'), nên đáng ghi Low chứ không phải High.",
+    "bang_chung": "Bài sections[5] (aiLab, mạch chính theo planLessonBlocks): option good 'Luật cụ thể giúp câu trả lời nhất quán giữa các lần'; responses[1] '(Đúng khung nhưng chưa dứt khoát, lần sau có thể đổi ý.)'."
+  }
+]

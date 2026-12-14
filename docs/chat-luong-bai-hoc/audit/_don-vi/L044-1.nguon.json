@@ -1,0 +1,59 @@
+{
+  "unit": "L044-1",
+  "claims": [
+    {
+      "slug": "so-su-kien-thuc-chien",
+      "where": "sections[6].text",
+      "quote": "Đây là dạng lỗi đếm hai lần phổ biến nhất trong đo đạc hệ thống, và nó luôn làm con số đẹp lên chứ không xấu đi.",
+      "claim": "Ghi lượt phục vụ ở cả lúc hoàn tất và lúc bên gọi nhận kết quả là dạng lỗi đếm hai lần phổ biến nhất; hệ thống thật ghi sự kiện thành cặp vế Vào/Ra.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bỏ so sánh nhất: 'Đây là một dạng lỗi đếm hai lần hay gặp trong đo đạc...'. Nói rõ cặp vế Vào/Ra là mô hình của bài (mượn từ ghi sổ kép), không phải cách hệ thống log/metrics thông thường ghi sự kiện.",
+      "ghi_chu": "Không tìm được nguồn xếp hạng tần suất các lỗi đếm hai lần, nên 'phổ biến nhất' là nhận định. Về 'cặp vế': log và metrics thông thường (Prometheus, OpenTelemetry) ghi từng sự kiện/bộ đếm riêng, không theo bút toán kép; cách ghi hai vế chỉ có ở hệ thống sổ cái kiểu kế toán. Đây là phép ẩn dụ của bài, cần nói rõ. Ngân sách WebSearch của lượt đã hết khi tra, nên chưa tìm thêm được."
+    },
+    {
+      "slug": "ghi-log-co-cau-truc",
+      "where": "sections[3].text (lặp lại ở quiz[1].explanation và keyTakeaways[2])",
+      "quote": "Đây là lý do nhiều đội quay về dạng câu chữ sau vài tuần, và nó là chi phí phải chấp nhận chứ không phải khuyết điểm sửa được.",
+      "claim": "Vì log có cấu trúc khó đọc trực tiếp, nhiều đội quay về log dạng câu chữ sau vài tuần.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết thành nhận định có điều kiện, ví dụ 'Nếu không có công cụ hiển thị, đội dễ bị kéo về log dạng câu chữ', bỏ mốc 'sau vài tuần'. Cân nhắc sửa cả câu 'không phải khuyết điểm sửa được': trình xem log và chế độ in đẹp khi phát triển (pretty-print) giảm được đáng kể cái giá này.",
+      "ghi_chu": "Không có số liệu khảo sát về việc các đội bỏ log có cấu trúc; 'nhiều đội' và 'sau vài tuần' là nhận định. Ý nói khó đọc là có thật nhưng nói rằng nó không sửa được thì quá tay, vì các thư viện log hay có chế độ in dễ đọc cho người khi phát triển. Ý này dựa trên hiểu biết chung, chưa có nguồn mở được trong lượt này (hết ngân sách WebSearch)."
+    },
+    {
+      "slug": "duong-di-tu-su-kien-toi-dashboard",
+      "where": "explanation; quiz[1].explanation",
+      "quote": "Đây là kiểu hỏng im lặng phổ biến nhất của hệ thống theo dõi, và nó tệ ở chỗ nó hỏng theo hướng làm bạn yên tâm.",
+      "claim": "Biểu đồ phẳng vì không có dữ liệu (trông như không có lỗi) là kiểu hỏng im lặng phổ biến nhất của hệ thống theo dõi.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://prometheus.io/docs/prometheus/latest/querying/functions/",
+          "trich": "useful for alerting on when no time series exist for a given metric"
+        }
+      ],
+      "de_xuat": "Đổi 'phổ biến nhất' thành 'một trong những kiểu hỏng im lặng hay gặp nhất' hoặc 'một kiểu hỏng im lặng điển hình'.",
+      "ghi_chu": "Phần cơ chế đúng: Prometheus có hẳn hàm absent()/absent_over_time() để cảnh báo khi thiếu dữ liệu, tức đây là vấn đề có thật và được công nhận. Nhưng không có nguồn nào xếp hạng nó là 'phổ biến nhất'."
+    },
+    {
+      "slug": "duong-di-tu-su-kien-toi-dashboard",
+      "where": "application.message",
+      "quote": "Đó là cảnh báo rẻ nhất mà phần lớn đội chưa có.",
+      "claim": "Cảnh báo khi không nhận được dữ liệu là cảnh báo rẻ nhất, và phần lớn đội chưa có.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://prometheus.io/docs/prometheus/latest/querying/functions/",
+          "trich": "useful for alerting on when no time series exist ... for a certain amount of time"
+        }
+      ],
+      "de_xuat": "Bỏ 'phần lớn đội' vì không có số liệu: 'Đó là một cảnh báo rẻ mà nhiều hệ thống hay bỏ sót' hoặc chỉ giữ 'Đó là một trong những cảnh báo rẻ nhất bạn có thể đặt'.",
+      "ghi_chu": "Kỹ thuật đúng: absent_over_time() cho phép cảnh báo khi một chuỗi số liệu vắng mặt trong một khoảng thời gian, đúng như cảnh báo 'mười phút không có dòng nào'. Không tìm được khảo sát nào về tỷ lệ đội có hoặc chưa có cảnh báo này, nên 'phần lớn đội' là nhận định."
+    }
+  ]
+}

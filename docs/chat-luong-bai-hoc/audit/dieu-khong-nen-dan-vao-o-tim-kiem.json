@@ -1,0 +1,124 @@
+{
+  "slug": "dieu-khong-nen-dan-vao-o-tim-kiem",
+  "id": 2318,
+  "unit": "L113-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[3]",
+      "quote": "Giọng điệu bạn muốn dùng và độ dài mong muốn của thư cùng tên khách cho tiện",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi là 'Thứ nào KHÔNG nên có trong ô hỏi?', và phương án nhiễu này có chứa 'tên khách' — đúng thứ bài dạy không được dán. Vậy nó cũng là đáp án đúng; lời giải còn mô tả sai nó là 'giọng điệu đều không nhận ra được ai'.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'cùng tên khách cho tiện', thay bằng một chi tiết vô hại cùng độ dài (vd. 'và muốn thư mở đầu bằng lời cảm ơn').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Bạn đã tắt lịch sử trò chuyện. Có nên dán thêm dữ liệu khách không?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không nói gì về cài đặt lịch sử trò chuyện, chính sách lưu trữ hay khác biệt giữa tài khoản; ý 'tắt lịch sử chỉ là một cài đặt' chỉ có trong lời giải của chính câu này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3] hoặc comparison: tắt lịch sử đổi cách hiển thị và lưu, không làm dữ liệu chưa từng rời máy; chính sách lưu tuỳ công cụ và loại tài khoản.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Tên khách, giá nội bộ và bất cứ chi tiết nào nhận ra được một người hay một hợp đồng",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài gấp đôi mọi nhiễu (khoảng 85 ký tự so với 40) và ba nhiễu đều là thông tin công khai hiển nhiên; câu này còn gần trùng câu mở đầu. Chọn phương án dài nhất là đúng.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật cùng độ dài, ví dụ 'Bảng giá đã gửi cho khách nên coi như không còn là dữ liệu nội bộ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Mỗi lần bạn dán thứ gì đó vào ô hỏi AI, bạn đang gửi nó ra ngoài.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế rủi ro chỉ được nêu: bài không giải thích dữ liệu đi đâu (lưu trên máy chủ nhà cung cấp, có thể dùng để huấn luyện ở tài khoản cá nhân, có thể được người xem để kiểm duyệt) và khi nào rủi ro khác (tài khoản doanh nghiệp có hợp đồng, mô hình chạy trên máy). Thiếu phần 'vì sao' này, quy tắc chỉ là lời dặn.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn giải thích ba nơi dữ liệu có thể tới và vì sao tài khoản công ty khác tài khoản cá nhân.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Năm 2023, nhân viên Samsung dán mã nguồn nội bộ và nội dung cuộc họp vào ChatGPT",
+      "loai": "su-pham",
+      "vi_sao": "Bài trùng chủ đề và phương pháp (ẩn danh, hỏi, điền lại) với du-lieu-nao-khong-duoc-dan-vao-ai, và cùng ví dụ Samsung xuất hiện ở ít nhất bốn bài khác (ai-tao-sinh-lam-duoc-gi-o-van-phong, freelancer-kiem-soat-cong-cu-ai-khi-lam-cho-khach, du-lieu-nao-khong-duoc-dan-vao-ai). Không nối nội dung với bài trước.",
+      "nguon": null,
+      "de_xuat": "Dùng một ví dụ khác hoặc nói rõ bài này bổ sung gì (kỹ năng viết lại yêu cầu) so với bài phân loại dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba thứ thường bị dán nhầm",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; feynman nằm trong mục gập. Không có chuỗi lập luận qua heading (dữ liệu đi đâu → AI cần gì → cách viết lại → công cụ đã duyệt vẫn có giới hạn).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ 'AI cần tình huống, không cần danh tính' và 'Công cụ đã duyệt vẫn giới hạn theo loại dữ liệu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Chỉ bỏ họ của khách, giữ tên gọi và giá nội bộ như cũ vì họ đã đủ nhận ra khách",
+      "loai": "bien-tap",
+      "vi_sao": "Mệnh đề lý do lủng củng: 'vì họ đã đủ nhận ra khách' đọc như lý do để bỏ họ, không phải lý do để giữ phần còn lại.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Chỉ bỏ họ của khách, giữ tên gọi và giá nội bộ vì tên gọi thôi thì không ai nhận ra'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Chúng tôi xin phép giữ mức giá hiện tại",
+      "loai": "bien-tap",
+      "vi_sao": "Phần 'Con số' đúng đã chọn nói công ty có thể giảm tối đa một nửa mức khách xin, nhưng thư kết quả lại giữ nguyên giá, không phản ánh lựa chọn của người học.",
+      "nguon": null,
+      "de_xuat": "Sửa thư: 'chúng tôi có thể giảm [mức tự điền], thấp hơn mức anh/chị đề nghị'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chỉ bản đầu giữ tình huống",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gọi phương án theo vị trí (bản đầu, bản hai, bản ba, bản bốn); practicePrompt không bị đảo nên hiện vẫn đúng nhưng dễ vỡ.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án theo nội dung ('bản Khách A...').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Năm 2023, nhân viên Samsung dán mã nguồn nội bộ và nội dung cuộc họp vào ChatGPT, sau đó công ty hạn chế dùng AI tạo sinh trên thiết bị công ty. — cần một nguồn báo chí (tháng 4–5/2023) để gắn vào ví dụ; tôi tin là đúng nhưng bài không dẫn nguồn."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Thói quen 'AI có thật cần chi tiết này không' được biến thành thao tác cụ thể (khách A, mức giả định, điền lại sau) với aiLab và câu luyện tập sát việc thật.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ đời thường; thân bài mỏng một heading và closing lặp keyTakeaways."
+}

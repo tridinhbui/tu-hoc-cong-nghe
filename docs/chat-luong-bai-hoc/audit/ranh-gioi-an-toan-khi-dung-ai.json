@@ -1,0 +1,113 @@
+{
+  "slug": "ranh-gioi-an-toan-khi-dung-ai",
+  "id": 1266,
+  "unit": "L057-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].left.text",
+      "quote": "Đây là nhóm không có cách nào chữa sau khi lộ, nên nó không phụ thuộc vào chính sách của ai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với khoá và mật khẩu: chúng chữa được bằng thu hồi và cấp mới — chính bài dạy vậy ở sections[10] và keyTakeaways[3]. Lý do phân nhóm (dùng lại ở quiz[0].explanation và keyTakeaways[1]) mâu thuẫn với chỉ dẫn xử lý của cùng bài; chỉ dữ liệu cá nhân thật là không thu hồi được.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Khoá và mật khẩu lộ ra là sự cố bảo mật phải xử lý ngay; dữ liệu cá nhân thật thì không thu hồi được. Vì vậy nhóm này không phụ thuộc chính sách của ai.' Sửa cùng quiz[0].explanation và keyTakeaways[1].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Dữ liệu không rời khỏi hệ thống của bạn, đổi lại là chi phí và công vận hành",
+      "loai": "quiz",
+      "vi_sao": "Mô hình chạy trên hạ tầng riêng chỉ được nhắc một câu ở closing (mục ít người đọc kỹ), và vế 'đổi lại là chi phí và công vận hành' không xuất hiện ở đâu trong bài. Khái niệm bị hỏi mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài (sau heading 'Nếu đã lỡ', trước khối exercise thì vi phạm ràng buộc — đặt sau aiLab hoặc chuyển ý vào paragraph sections[5]) nói bản tự vận hành giải gì, tốn gì.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Dữ liệu giả cùng hình dạng = giữ nguyên câu trả lời, bỏ hết rủi ro.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: khi lỗi phụ thuộc vào chính giá trị (mật khẩu có ký tự @ hay : phá chuỗi kết nối, số 0 đầu bị cắt — hàm fake biến 0912… thành 999…) thì dữ liệu giả làm mất lỗi; và hình dạng vẫn có thể lộ cấu trúc nội bộ. 'Câu trả lời không đổi chút nào' lặp ở bốn trường mà không nêu giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm callout 'Bẫy': khi lỗi nằm ở giá trị, giữ lại đúng loại ký tự gây lỗi trong bản giả; và đổi 'bỏ hết rủi ro' thành 'bỏ rủi ro lộ giá trị'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Dán mã nhưng xoá hết phần giá trị dữ liệu, chỉ giữ lại phần logic xử lý",
+      "loai": "quiz",
+      "vi_sao": "Đây là cách an toàn và thường đủ cho lỗi logic; lời giải bác hai phương án kia nhưng không nói vì sao cách này kém hơn dữ liệu giả cùng hình dạng (mất hình dạng nên lỗi phụ thuộc định dạng không tái hiện được).",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu vào explanation nối với bài tập: xoá giá trị là cái *** của mã khởi đầu, mất hình dạng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Vì mô hình sẽ dùng nội dung đó để trả lời cho những người dùng khác về sau",
+      "loai": "quiz",
+      "vi_sao": "Với gói cho phép dùng dữ liệu để huấn luyện, nguy cơ này có thật một phần; câu hỏi 'Vì sao… là vấn đề' không giới hạn ở lý do chính. Lời giải có thừa nhận 'tuỳ nhà cung cấp', nên đây là nhiễu đúng một phần ở câu không bị đảo.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Lý do chính…' hoặc thay nhiễu bằng một hiểu lầm thật hoàn toàn sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "xoá tên trường làm hỏng câu hỏi mà vẫn để lộ giá trị",
+      "loai": "su-pham",
+      "vi_sao": "Sai lầm 'xoá tên trường, giữ giá trị' là một hình nộm ít ai làm, nhưng được nhắc năm lần (sections[8], quiz[1], hints[2], feynman, aiLab). Sai lầm thật hay gặp hơn — để AI agent tự đọc .env trong kho, hoặc dán log có token — không được nói tới.",
+      "nguon": null,
+      "de_xuat": "Giữ một lần nhắc; thay chỗ còn lại bằng sai lầm thật: công cụ AI trong trình soạn mã tự đọc tệp .env, log chứa token.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "vì ô chat trông như một cuộc trò chuyện riêng tư",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'ô chat trông riêng tư nhưng là gửi dữ liệu ra ngoài' lặp gần nguyên văn ở whyItMatters, explanation, sections[2], summary.keyIdea, keyTakeaways[0].",
+      "nguon": null,
+      "de_xuat": "Để summary.keyIdea và keyTakeaways thêm góc nhìn mới (vd. nhật ký, bên xử lý thứ ba) thay vì chép lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in phone=*** ... — khác expectedOutput, trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng ba dòng phone=9999999999 / email=xx@xxxxxx.xx / key=xx99XX-99xx khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Việc mô hình có học từ dữ liệu đó hay không tuỳ nhà cung cấp và gói dịch vụ — chính sách huấn luyện trên dữ liệu người dùng của các nhà cung cấp lớn ở 2026-11 còn đúng như vậy không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập fake() thất bại-trước-thành-công và phụ thuộc đúng kỹ năng giữ hình dạng; aiLab chuỗi kết nối là tình huống thật.",
+  "giong_van": "Câu ngắn, tự nhiên, heading thành mạch 'vì sao quên → hai nhóm → cách giữ → nếu đã lỡ'; lặp ý giữa các trường khá nhiều."
+}

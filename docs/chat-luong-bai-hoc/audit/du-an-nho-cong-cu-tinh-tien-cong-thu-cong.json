@@ -1,0 +1,132 @@
+{
+  "slug": "du-an-nho-cong-cu-tinh-tien-cong-thu-cong",
+  "id": 2544,
+  "unit": "L136-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "19.000 (= 7 + 12.000, cộng thay vì nhân), công cụ sai",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi trong phương án sai: 7 + 12.000 = 12.007, không phải 19.000 (19.000 = 7.000 + 12.000). Đã tính lại bằng python3. Bài dạy chính kỹ năng tự tính tay để bắt lỗi, nên một phép tính sai trong chính câu quiz là lỗi nặng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành '12.007 (= 7 + 12.000, cộng thay vì nhân), công cụ sai' hoặc giữ con số dạng sai lầm khác có phép tính đúng.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[1]",
+      "quote": "Số lẻ, ví dụ 2,5 × 10.000 = 25.000: kiểm làm tròn và phần thập phân.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không giải thích cơ chế thật khiến công cụ ra 20.000 trong bối cảnh tiếng Việt: dấu phẩy thập phân và dấu chấm ngăn nghìn. Đã chạy node: parseFloat(\"2,5\") = 2 và parseFloat(\"12.000\") = 12. Cách sửa mà bài dạy ('Thêm \"cho phép số lẻ\" vào mô tả') không chữa được lỗi này nếu nguyên nhân là cách đọc dấu phẩy, và người học không được dặn thử đơn giá có dấu ngăn nghìn.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn: công cụ đọc '2,5' và '12.000' thế nào; trong mô tả ghi rõ quy ước nhập (dấu phẩy thập phân, có/không dấu ngăn nghìn) và thêm phép thử đơn giá gõ '12.000'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Đó cũng là ba lỗi nên thử khi kiểm công cụ.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với khung 'ba con số' bài dạy (số tròn, số lẻ, số 0) ở quiz[0], keyTakeaways và list; ở đây 'ba lỗi nên thử' lại là cộng/nhân, dấu thập phân, thừa số 0 - người học không rõ bộ ba nào mới là phép thử.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Đó là ba kiểu sai bạn sẽ nhận ra ngay nếu tự tính tay.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "20.000 = 2 × 10.000 nghĩa là công cụ làm tròn 2,5 thành 2.",
+      "loai": "ky-thuat",
+      "vi_sao": "Làm tròn thông thường đưa 2,5 thành 3 (30.000); ra 2 là cắt bỏ phần thập phân - đúng như phương án đúng nói ('bỏ phần thập phân'). Lời giải dùng chữ 'làm tròn' gây nhầm hai cơ chế.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'công cụ cắt bỏ phần thập phân, coi 2,5 là 2'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Công cụ đúng khi bạn tự thử ba con số và kết quả khớp, không phải khi AI nói nó đúng.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'số tròn, số lẻ, số 0' và 'đừng tin AI nói đã kiểm' lặp gần nguyên văn ở diagram, feynman, list, keyTakeaways, summary, closing và hai câu quiz (quiz[0], quiz[5]); các trường không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing và summary thêm góc nhìn mới, ví dụ ba cặp số là bộ kiểm thử chạy lại mỗi lần sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: công cụ chạy trơn nhưng có thể đúng sai",
+      "loai": "bien-tap",
+      "vi_sao": "'có thể đúng sai' không tự nhiên và lệch ý (muốn nói 'vẫn có thể sai'); hai heading của bài ('Vấn đề...', 'Ba con số cần thử') là nhãn hơn là mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Công cụ chạy trơn vẫn có thể tính sai' và thêm heading cho phần sửa mô tả rồi dựng lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "AI từ chối dựng công cụ nhiều nút",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa và ngắn hẳn các phương án khác; cùng bài còn 'Không phải lỗi, không ai nhập 0' (quiz[4]), 'Đúng chắc chắn vì AI không bao giờ nói sai' và 'chữ in đậm' (quiz[5]), 'tính tay mãi mãi' (quiz[2]) - nhiều nhiễu bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì công cụ một nút chạy nhanh hơn nên ít sai làm tròn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Đây cũng là cách bạn chọn số để thử: số tròn, số lẻ và số 0 đều nằm trên đường này.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trục x đi bước 1 (0..20), nên số lẻ như 2,5 không có điểm trên biểu đồ; biểu đồ y = x × đơn giá là đường thẳng hiển nhiên, không cho thấy cơ chế lỗi bài dạy.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu về số lẻ hoặc thêm một đường 'công cụ cắt phần thập phân' (floor(x) * price) để thấy chỗ lệch.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1].options",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: 7 + 12000 = 12007 (phương án ghi 19.000); 7 × 12000 = 84000, 7 × 1200 = 8400, 7 × 120000 = 840000 khớp."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 2,5 × 10000 = 25000; int(2,5) × 10000 = 20000, khớp lời giải về việc mất phần thập phân."
+    },
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "x * price tại x = 0/20, price = 5/500 cho 0, 0, 100, 10000 - không NaN/Infinity."
+    },
+    {
+      "where": "sections[6].items",
+      "ket_qua": "khop",
+      "ghi_chu": "node: parseFloat(\"2,5\") = 2, Number(\"2,5\") = NaN, parseFloat(\"12.000\") = 12 - dùng làm bằng chứng cho finding về dấu thập phân."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Thói quen tự thử số đã biết kết quả được dạy qua kịch bản có hệ quả rõ (báo giá thiếu tiền) và aiLab buộc ghi luật cho ô trống, số âm.",
+  "giong_van": "Câu ngắn, dễ hiểu, nhưng cùng bộ 'số tròn, số lẻ, số 0' lặp ở gần mọi trường và có một heading không tự nhiên."
+}

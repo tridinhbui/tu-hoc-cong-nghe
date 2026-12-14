@@ -1,0 +1,158 @@
+{
+  "slug": "qua-tu-tin-va-neo-vao-cach-lam-dau-tien",
+  "id": 1236,
+  "unit": "L054-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lựa chọn kia đều là hệ quả của cùng một cơ chế",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều là biểu hiện của neo, trong khi câu hỏi là \"Neo trong lập trình biểu hiện thế nào?\". Đặc biệt quiz[1].options[3] 'Bạn ước lượng thời gian dựa vào con số mà người khác đã nêu ra trước đó' chính là thí nghiệm neo kinh điển (Tversky & Kahneman, 1974). Người hiểu bài chọn nó là đúng và bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Cơ chế của neo là gì?' hoặc thay ba nhiễu bằng những thứ không phải neo (vd. thiên kiến xác nhận, sai lầm lập kế hoạch).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Chia nhỏ công việc nghe hợp lý nhưng nó thường làm ước lượng thiếu HƠN, vì mỗi phần nhỏ lại bỏ sót chi phí kết nối giữa chúng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định dạy như sự thật nhưng đi ngược một phần lớn nghiên cứu: các thí nghiệm 'unpacking' (Kruger & Evans 2004) và 'segmentation effect' (Forsyth & Burt 2008) cho thấy tách việc thành phần thường làm tổng ước lượng DÀI hơn và giảm sai lầm lập kế hoạch. Bằng chứng trong ước lượng phần mềm là lẫn lộn (bỏ sót chi phí tích hợp là có thật), nên 'thường làm thiếu hơn' là quá đơn giản hoá dẫn người học bỏ một kỹ thuật được dùng rộng rãi. Cùng khẳng định lặp ở quiz[0].explanation và nút scenario bad-chia-nho.",
+      "nguon": null,
+      "de_xuat": "Viết lại: chia nhỏ có ích khi mỗi phần giống việc đã làm và có cộng phần tích hợp; chia nhỏ rồi cộng bằng trực giác vẫn bỏ sót. Kết hợp với dữ liệu quá khứ thay vì đặt hai cách đối nghịch.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Chia công việc thành các phần nhỏ rồi cộng ước lượng của từng phần lại với nhau",
+      "loai": "quiz",
+      "vi_sao": "Mâu thuẫn luật 5 AGENTS.md: bài 91 uoc-luong-va-vi-sao-no-sai khoá đáp án đúng cho practicePrompt là \"Chia việc thành các phần nhỏ, mỗi phần giống một việc đội đã làm\" và nói \"lời khuyên đầu tiên luôn là chia nhỏ\"; bài 92 chia-nho-va-giao-tung-phan mở bằng \"lời khuyên chia nhỏ để ước lượng đỡ sai\". Ở đây cùng ý được dùng làm nhiễu và bị lời giải gọi là làm ước lượng thiếu hơn.",
+      "nguon": null,
+      "de_xuat": "Thống nhất với bài 91: nhiễu nên là 'chia nhỏ rồi ước từng phần bằng trực giác, không cộng phần tích hợp' để nó là sai lầm thật chứ không phải lời khuyên bài khác bảo vệ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Hiệu ứng nào khiến người mới học hay đánh giá quá cao khả năng của mình?",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy giải thích siêu nhận thức của hiệu ứng Dunning–Kruger như sự thật ('vòng lặp kín'), không nêu tên và không nêu rằng độ lớn của hiệu ứng bị tranh luận (một phần được cho là hiện tượng thống kê hồi quy về trung bình). Thân bài chỉ có một dòng trong list sections[9] mà quiz hỏi riêng một câu. quiz[3].options[0] (chưa có sự cố nên thiếu cơ sở đánh giá) cũng gần với lời giải 'lối ra ... ở phản hồi từ bên ngoài'.",
+      "nguon": null,
+      "de_xuat": "Nêu tên Dunning–Kruger effect, thêm một câu giới hạn, và làm giàu sections[9] thành paragraph có cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Cách chữa là một quy tắc máy móc: bắt mình nghĩ ra ĐỦ BA cách trước khi viết dòng nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số ba được trình bày là 'không tuỳ tiện' (quiz[2].explanation) và whyItMatters nói cách chữa 'đã được kiểm chứng', nhưng đây là quy tắc kinh nghiệm; cách khử neo có nghiên cứu là 'consider the opposite' (Mussweiler, Strack & Pfeiffer 2000). Lập luận 'hai cách thì bạn chỉ đang bảo vệ cái đầu tiên' không được chứng minh.",
+      "nguon": null,
+      "de_xuat": "Gọi đúng là quy tắc kinh nghiệm, nêu cơ chế khử neo (buộc tìm lý do cái neo sai) và bỏ khẳng định 'không tuỳ tiện'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Quá tự tin và neo vào cách làm đầu tiên",
+      "loai": "bien-tap",
+      "vi_sao": "Thiên kiến chính bài dạy là sai lầm lập kế hoạch (planning fallacy), không phải 'quá tự tin' nói chung; bài nói 'thiên kiến có tên' nhưng không nêu tên gốc của thiên kiến nào (planning fallacy, anchoring, Dunning–Kruger, hindsight bias), trong khi bài 91 gọi đúng 'sai lầm lập kế hoạch (planning fallacy)'.",
+      "nguon": null,
+      "de_xuat": "Giữ thuật ngữ Anh kèm tên Việt cho cả bốn thiên kiến ở lần nhắc đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "lấy con số đầu tiên bạn nghĩ ra, nhân đôi, rồi đổi lên đơn vị tiếp theo - hai ngày thành bốn tuần",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample là một câu đùa trong nghề chứ không phải ca thật, và nó khẳng định không nguồn rằng nhân ~10 lần 'thường sát hơn'. Điều đó ngược với chính dữ liệu của bài: bài tập ra hệ số 2,25, tình huống ba ngày thành sáu-chín ngày; dạy một hệ số cố định cũng trái với thông điệp 'đo hệ số của chính bạn'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ca có số liệu (vd. reference class forecasting của Flyvbjerg) hoặc nói rõ đây là câu đùa và vì sao hệ số riêng tốt hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].nodes.good.text",
+      "quote": "Việc mất chín ngày, nằm giữa khoảng bạn đã báo",
+      "loai": "bien-tap",
+      "vi_sao": "Nút b nói bạn báo 'khoảng một tuần rưỡi' - một con số, không phải khoảng; còn khoảng lịch sử là bảy tới chín ngày thì chín ngày nằm ở đầu trên, không 'nằm giữa'.",
+      "nguon": null,
+      "de_xuat": "Cho người học báo một khoảng (vd. 7-10 ngày) ở nút b, hoặc sửa thành 'nằm trong khoảng bạn đã báo'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì viết ra giúp bạn sắp xếp các giả thuyết theo thứ tự ưu tiên để kiểm tra dần",
+      "loai": "quiz",
+      "vi_sao": "Viết giả thuyết ra trước khi gỡ lỗi cũng thật sự giúp sắp thứ tự kiểm; câu hỏi không nói 'chủ yếu', chỉ có chữ TRƯỚC in hoa gợi ý vế nhận thức muộn. Nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Thêm 'lý do chính liên quan tới thiên kiến nào' vào câu hỏi, hoặc thay nhiễu bằng một sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao viết ra dự đoán TRƯỚC khi gỡ lỗi lại hữu ích?",
+      "loai": "quiz",
+      "vi_sao": "Bài có bài tập Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra (vd. hệ số lệch của bộ số đã cho); câu lặp nhiều: 'một thì không có gì để so, hai thì chỉ đang bảo vệ cái đầu' ở sections[7], quiz[2].explanation, keyTakeaways[3], flow steps[4].",
+      "nguon": null,
+      "de_xuat": "Thêm một câu dự đoán đầu ra của mã khởi đầu (0.44 và 1.8 giờ) và viết lại các câu lặp để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 'Hệ số lệch: 0.44 / Nên báo: 1.8 giờ', trượt như yêu cầu."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: 27/12 = 2.25, 4 × 2.25 = 9.0; khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Chia nhỏ công việc nghe hợp lý nhưng nó thường làm ước lượng thiếu HƠN, vì mỗi phần nhỏ lại bỏ sót chi phí kết nối giữa chúng. — nghiên cứu unpacking/segmentation (Kruger & Evans 2004; Forsyth & Burt 2008) và Jørgensen về ước lượng bottom-up nói gì?",
+    "Càng biết ít thì càng khó nhận ra mình chưa biết gì, vì nhận ra cũng cần kiến thức — giải thích siêu nhận thức của Dunning–Kruger còn được chấp nhận ở 2026-11 không, hay coi là phần lớn hồi quy thống kê?",
+    "Nghe như đùa, nhưng nó thường sát hơn con số ban đầu — có dữ liệu nào cho hệ số ~10 lần không?",
+    "Cả hai đều là thiên kiến có tên và có cách chữa đã được kiểm chứng. — quy tắc 'nghĩ đủ ba cách' có được kiểm chứng như cách khử neo không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "uoc-luong-va-vi-sao-no-sai",
+      "noi_dung": "Bài 91 coi chia nhỏ là 'lời khuyên đầu tiên' và khoá nó là đáp án đúng ở practicePrompt; bài 1236 nói chia nhỏ làm ước lượng thiếu hơn và dùng nó làm nhiễu ở quiz[0] và nhánh bad-chia-nho."
+    },
+    {
+      "slug": "chia-nho-va-giao-tung-phan",
+      "noi_dung": "Bài 92 mở bằng 'lời khuyên chia nhỏ để ước lượng đỡ sai', ngược với sections[4] của bài 1236."
+    }
+  ],
+  "diem_manh": "Bài tập hệ số lệch gắn trực tiếp với cách chữa bài dạy, starter sai đúng chỗ người ta hay đảo tử/mẫu, và tình huống xuất báo cáo nối liền ước lượng với chọn cách giải.",
+  "giong_van": "Giọng gọn và tự nhiên, nhưng nhồi bốn thiên kiến vào một bài với heading dạng nhãn ('Neo: cách làm đầu tiên', 'Hai thiên kiến đi kèm'), không giữ tên tiếng Anh, và lặp cùng một câu ở nhiều trường."
+}

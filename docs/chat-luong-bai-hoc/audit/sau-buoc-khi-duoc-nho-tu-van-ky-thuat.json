@@ -1,0 +1,122 @@
+{
+  "slug": "sau-buoc-khi-duoc-nho-tu-van-ky-thuat",
+  "id": 1249,
+  "unit": "L053-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Ràng buộc về thời gian vì thời hạn thường được đặt ra một cách tuỳ tiện",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng theo chính bài: flow bước 3 xếp 'thời hạn' vào nhóm 'cái chưa ai hỏi', và lời giải của câu này lấy 'phải xong trong quý này' làm ví dụ ràng buộc bị giả định sai. Đáp án đúng ('ràng buộc tưởng cố định nhưng thương lượng được') lại chỉ là định nghĩa lại cụm 'giả định sai', nên câu đo khả năng nhận ra câu lặp, không đo hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Hỏi một tình huống cụ thể: cho ba ràng buộc (luật, hợp đồng, thời hạn do quản lý tự đặt) và hỏi cái nào nên hỏi lại trước; nhiễu là ràng buộc thật sự cố định.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì nó là căn cứ để đánh giá lại chất lượng của quyết định về sau này",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: bước 5 và 6 của chính bài nói ghi lại để 'khi bối cảnh đổi thì biết cần xem lại' và để biết lời khuyên đúng hay sai. Phương án 'tài liệu cho người mới' cũng là lý do chuẩn. Lời giải không nói vì sao các phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành lý do thật sự sai (vd. ghi lại để có bằng chứng quy trách nhiệm), hoặc đổi câu hỏi thành 'thứ gì mất đi nếu chỉ ghi quyết định mà không ghi lý do'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].lines[1]",
+      "quote": "Bài sau: giá trị mặc định trong sản phẩm, và ranh giới giữa giúp đỡ với thao túng.",
+      "loai": "bien-tap",
+      "vi_sao": "Trong Chặng 17 (lib/track-stages.ts) bài kế tiếp sau 1249 là 1284 ghep-cac-quyet-dinh-roi-thanh-mot-kien-truc; bài về giá trị mặc định là kien-truc-lua-chon-va-gia-tri-mac-dinh (1252), không nằm trong chặng này.",
+      "nguon": null,
+      "de_xuat": "Sửa câu nối sang nội dung bài 1284 (tối ưu cục bộ và tổng thể).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].title",
+      "quote": "Sáu bước, qua một lần tư vấn có thật",
+      "loai": "su-pham",
+      "vi_sao": "Khối flow lặp lại đúng sáu ý của khối list sections[2]; cùng một danh sách xuất hiện hai lần, còn bước 3-5 (ràng buộc, đánh đổi, ghi lại) không được giải thích thêm ở đâu trong thân bài ngoài một dòng.",
+      "nguon": null,
+      "de_xuat": "Giữ một trong hai; dùng chỗ trống để giải thích cơ chế bước 3-5 bằng một ví dụ xuyên suốt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[3].label",
+      "quote": "Khuyến nghị một cái, ghi lại, và hẹn xem lại",
+      "loai": "bien-tap",
+      "vi_sao": "Sơ đồ có 4 nút trong khi tiêu đề và thân bài nói sáu bước; bước 'hỏi vì sao chỉ có bấy nhiêu lựa chọn' biến mất và ba bước cuối bị gộp.",
+      "nguon": null,
+      "de_xuat": "Cho sơ đồ khớp sáu bước hoặc đổi tiêu đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Câu hỏi mang tới đã là một kết luận",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; heading này đứng trên danh sách sáu bước rồi không có heading nào khác dẫn lập luận. Chỉ bước 1 và 6 có cơ chế; bước 3-5 chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho từng cụm bước và một đoạn giải thích vì sao nêu đánh đổi buộc người tư vấn lộ giả định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Người có kinh nghiệm được hỏi ý kiến rất nhiều, và phần lớn lời khuyên trôi qua mà không đổi được gì.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép gần nguyên whyItMatters; cụm 'trả lại nguyên vẹn câu hỏi ban đầu kèm thêm việc phải đọc' lặp ở quiz[1].explanation, callout và scenario; 'trả lời tốt một câu hỏi sai' lặp ở paragraph, flow và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn; mỗi câu chỉ ở một vị trí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "nó là nguồn phản hồi duy nhất mà công việc tư vấn có",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: phản hồi còn đến từ sự cố, đồng nghiệp, kết quả đo; cùng kiểu với 'dừng lại ở mức hiện tại vĩnh viễn'.",
+      "nguon": null,
+      "de_xuat": "Viết 'nguồn phản hồi rẻ và chắc chắn nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì sáu tháng sau chỉ còn quyết định, và không còn lý do",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn duy nhất (55 ký tự so với 68-71); quiz[4] cũng vậy (56 so với 67-68) — mẹo loại phương án ngắn nhất ngược chiều.",
+      "nguon": null,
+      "de_xuat": "Kéo nhiễu ngắn lại hoặc đáp án vào dải ±20%.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ 'hỏi về hàng đợi mà nguyên nhân thật là truy vấn thiếu chỉ mục' và scenario cho thấy cụ thể vì sao bước một quyết định giá trị lời khuyên.",
+  "giong_van": "Câu tự nhiên, giọng người có kinh nghiệm, nhưng nhiều câu tuyệt đối hoá ('vĩnh viễn', 'duy nhất') và cùng một câu lặp ở ba bốn trường."
+}

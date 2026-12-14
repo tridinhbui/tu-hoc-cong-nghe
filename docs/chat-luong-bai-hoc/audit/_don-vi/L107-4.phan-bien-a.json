@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "capstone-bao-cao-de-xuat-cong-cu-cho-nhom",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Các dữ kiện của lời buộc đều đúng khi đối chiếu với bài. Thân bài không có câu nào dạy con số nào đứng đầu báo cáo. Khuôn một trang (sections[3]) đặt 'Số ròng' ở mục thứ 4/5. Câu trả lời mẫu tốt của aiLab (sections[5].responses[0]) đặt '1. Bảng điểm', và 'Số ròng' ở mục 3. Chỉ keyTakeaways[2] nói 'Con số ròng kèm cách đo đứng đầu báo cáo', nên thân bài và phần tóm tắt mâu thuẫn nhau đúng ở ý mà câu hỏi kiểm. Tuy vậy mức High là thổi phồng: không phương án nào là 'bảng điểm' hay một vị trí khác trong khuôn. Ba phương án sai (lần thử tốt nhất, số tính năng, số người dùng toàn cầu) đều bị chính thân bài bác bỏ (aiLab gọi số từ bên ngoài là 'số bịa', comparison yêu cầu 'số ròng kèm cách đo'). Người học theo đúng khuôn vẫn chọn đúng đáp án được khoá (index 3) bằng cách loại trừ, nên không ai hiểu bài mà bị chấm sai. Lỗi thật nằm ở chỗ chữ 'lên đầu' trong đề và keyTakeaways[2] trái với khuôn bài dạy, không nằm ở khoá đáp án.",
+    "bang_chung": "sections[3].items[3] = 'Số ròng: phút tiết kiệm sau khi trừ thời gian kiểm lại, kèm cách đo.' (mục 4/5, sau Ba việc thật, Bảng tiêu chí, Rủi ro dữ liệu). sections[5].responses[0].text: '1. Bảng điểm ... 3. Số ròng: chưa đo cho việc thứ ba.' keyTakeaways[2]: 'Con số ròng kèm cách đo đứng đầu báo cáo.' Tìm 'đứng đầu|đầu báo cáo|lên đầu' trong JSON của bài: chỉ khớp quiz[4].question và keyTakeaways[2], không khớp chỗ nào trong sections. quiz[4].correct = 3 → 'Số phút tiết kiệm ròng sau khi trừ thời gian kiểm lại, kèm cách bạn đo'; không phương án nào nhắc tới bảng điểm."
+  }
+]

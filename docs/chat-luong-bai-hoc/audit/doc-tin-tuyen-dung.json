@@ -1,0 +1,136 @@
+{
+  "slug": "doc-tin-tuyen-dung",
+  "id": 338,
+  "unit": "L030-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Tin đăng lại nhiều lần trong vài tháng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là dấu hiệu nào \"đáng để hỏi thêm trước khi nộp\"; tin đăng lại nhiều lần là dấu hiệu thường được khuyên hỏi (vị trí khó giữ người, tin ảo). Explanation chỉ nói nó \"có những lý do vô hại\" - có lý do vô hại không làm nó thôi đáng hỏi. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một thứ không đáng hỏi, ví dụ \"Tin dùng tiếng Anh cho tên công nghệ\", hoặc sửa câu hỏi thành \"dấu hiệu nào nói nhiều nhất về chính công việc\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "liệt kê cả giao diện, hệ thống và triển khai",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có câu nào dạy đọc độ rộng của danh sách mảng việc như tín hiệu về quy mô đội hay việc kiêm nhiệm; ý \"đội ít người, một người kiêm nhiều mảng\" chỉ xuất hiện trong explanation của chính câu này. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào đoạn sections[2] về việc danh sách trải nhiều mảng thường phản ánh đội nhỏ, kèm câu nên hỏi ở phỏng vấn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Yêu cầu số năm kinh nghiệm nên được đọc thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Ý \"số năm là cách viết tắt cho mức độ tự chủ\" chỉ có ở keyTakeaways và explanation; thân bài chỉ xếp \"3 năm kinh nghiệm\" vào nhóm có thì tốt trong bài tập mà không giải thích. Thêm nữa nhiễu \"Là ngưỡng cứng nhân sự dùng để lọc hồ sơ\" đúng ở nhiều nơi dùng hệ thống lọc hồ sơ với câu hỏi loại trực tiếp về số năm.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một đoạn về số năm kinh nghiệm: vì sao nó là ước lượng tự chủ, và khi nào nó thật sự là bộ lọc cứng (hệ thống lọc tự động) để người học biết cách viết hồ sơ vượt qua.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Là công ty muốn ứng viên đưa ra con số trước để có lợi thế trong quá trình thương lượng",
+      "loai": "quiz",
+      "vi_sao": "Giữ kín khoảng lương để ứng viên ra giá trước là động cơ có thật và thường được nêu trong tài liệu thương lượng; nhiễu đúng một phần. Đáp án đúng vẫn tốt nhất, nhưng explanation chỉ nói \"suy diễn gần như luôn sai\" mà không bác động cơ này.",
+      "nguon": null,
+      "de_xuat": "Để explanation thừa nhận động cơ này có thể có, và nói vì sao nó không đổi việc cần làm (hỏi khoảng lương sớm).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "Đối chiếu với mo_ta: if muc in mo_ta.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập là đổi đúng một từ (yeu_cau → mo_ta) và hint thứ hai đưa nguyên dòng đáp án; hint đầu đã chỉ ra lỗi. Không đòi hiểu gì thêm về cách tách nhóm cốt lõi.",
+      "nguon": null,
+      "de_xuat": "Bỏ hint đưa đáp án; cho thêm một mục không khớp nguyên văn (ví dụ \"viết test\" so với \"kiểm thử\") để người học phải nghĩ về giới hạn của so khớp chuỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Chi phí của một hồ sơ bị loại gần như bằng không",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: nhiều công ty có thời gian chờ trước khi nộp lại vào cùng vị trí sau khi bị loại, và hồ sơ chỉnh theo tin tốn công. Bài lặp lại ý này ở flow sections[6] mà không nêu giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm \"ở phần lớn nơi\" và một câu về thời gian chờ nộp lại ở một số công ty.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[3].def",
+      "quote": "Câu hỏi bình thường và trả lời được ngay.",
+      "loai": "bien-tap",
+      "vi_sao": "conceptTable sections[3] và flow sections[6] có cùng bốn nhãn và gần như cùng câu (\"Đây là câu hỏi bình thường và người tuyển thường trả lời được ngay.\"); callout và bước cuối flow lặp cùng lập luận bất đối xứng; opening explanation, whyItMatters và keyTakeaways[3] lặp ý \"tự loại mình\".",
+      "nguon": null,
+      "de_xuat": "Giữ một trong hai khối bảng/flow cho dàn ý, khối còn lại dùng để đi qua một tin cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba phần với ba mức độ thật khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; các ý về số năm, kiêm nhiều mảng, tin không ghi lương bị hỏi ở quiz nhưng không có mục nào trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Chia thân bài thành vài heading dạng mệnh đề, mỗi heading một tín hiệu đọc được trong tin.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.khong-nop.text",
+      "quote": "Người được nhận có đúng bộ kỹ năng như bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Người không nộp không có cách nào biết bộ kỹ năng của người được nhận; chi tiết làm kịch bản kém thật.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu này hoặc đổi thành điều người học quan sát được.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Xếp cả năm mục vào cốt lõi, dòng có thì tốt rỗng - trượt như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput từng ký tự (python3 -I)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Suy diễn từ việc thiếu thông tin này gần như luôn sai vì phần lớn tin ở Việt Nam đều không ghi. — tỷ lệ tin tuyển dụng IT ở Việt Nam (TopCV, ITviec...) có ghi khoảng lương tính tới 2026-11 là bao nhiêu?",
+    "Bảy trên mười là tỷ lệ tốt hơn phần lớn hồ sơ mà vị trí đó nhận được. — có số liệu nào về mức đáp ứng yêu cầu trung bình của hồ sơ nộp vào không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy tắc \"đọc mô tả công việc trước, tách cốt lõi khỏi có thì tốt\" được biến thành bài tập chạy được và một kịch bản với tin backend junior sát thực tế.",
+  "giong_van": "Văn gọn, tự nhiên, giọng khuyên nhủ đúng đối tượng; nhưng dàn ý được kể ba lần qua bảng, flow và callout trong khi một số ý bị hỏi lại không có trong thân bài."
+}

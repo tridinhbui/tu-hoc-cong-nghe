@@ -1,0 +1,113 @@
+{
+  "slug": "kiem-tra-loi-giao-viec-mo-ho",
+  "id": 2061,
+  "unit": "L088-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].steps[2].detail",
+      "quote": "Chỗ nào nó trích được là chỗ có thật. Chỗ nào nó nói mà không trích được thường là chỗ nó tự thêm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc 'trích được thì có thật' sai với chỗ mơ hồ dạng thiếu thông tin: thứ không có trong tin nhắn thì không có chữ nào để trích. Chính bài coi những chỗ như vậy là có thật: feynman có hàng 'Không ghi ai duyệt, hỏi ai khi vướng', aiLab coi Chỗ 2 'chưa nói kho nào và tính đến ngày nào' là đúng, và đáp án practicePrompt có 'gửi lúc nào'. Ngược lại, AI có thể trích đúng một chữ rồi suy diễn bịa, như Chỗ 6 trích tên Hà. Người học làm theo flow sẽ bỏ đi đúng loại chỗ thiếu mà bài muốn họ sửa. Quy tắc trong callout (AI hỏi lại thì có giá, AI khẳng định thêm thì phải kiểm) mới là quy tắc đúng, và nó mâu thuẫn với flow.",
+      "nguon": null,
+      "de_xuat": "Thay bằng phép kiểm của callout: AI hỏi 'chỗ này là gì?' về một chữ có thật hoặc một thông tin còn thiếu thì đáng giữ. AI khẳng định một sự kiện mà tin nhắn không nói (quy định, mốc giờ, bộ phận) thì phải kiểm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "Nhờ AI đọc như người nhận",
+      "loai": "bien-tap",
+      "vi_sao": "comparison và list đứng liền nhau, không có paragraph nối, nên vi phạm luật hình dạng 1. Sau đó flow sections[6] lặp lại gần đúng bốn bước của list. Cả bài chỉ có một heading ('Vì sao chính bạn khó thấy lỗi'), nên phần cách làm, aiLab, callout và scenario đều nằm dưới heading nói về nguyên nhân.",
+      "nguon": null,
+      "de_xuat": "Bỏ list vì flow đã có đủ bốn bước. Thêm heading dạng mệnh đề trước flow, ví dụ 'AI hỏi lại đúng chỗ thiếu, nhưng cũng tự thêm điều mới'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "AI không đọc được nội quy công ty bạn nếu bạn không đưa vào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu này tuyệt đối hoá. Trợ lý AI doanh nghiệp có kết nối tài liệu nội bộ (như Copilot với SharePoint, Gemini trong Workspace) có thể truy xuất nội quy mà người dùng không cần dán vào. Vì vậy phương án nhiễu 'AI đã tra được từ nội quy công ty của bạn' có thể đúng trong bối cảnh đó. Đáp án vẫn đứng vững nhờ vế 'kiểm với nguồn thật', nhưng lý do đưa ra thì không phải lúc nào cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Viết 'Trừ khi công cụ được nối với tài liệu công ty và trích được nguồn, một quy định bạn chưa đưa vào thường là chữ nghe hợp lý. Dù thế nào cũng phải mở nguồn ra kiểm.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Bảng lương và đánh giá hiệu suất của người nhận",
+      "loai": "quiz",
+      "vi_sao": "Hai phương án nhiễu (thông tin liên lạc cá nhân, bảng lương) không phải sai lầm người học thường mắc khi nhờ AI soát tin nhắn, nên bị loại ngay. Câu hỏi bốn phương án thực chất còn hai. Phương án nhiễu thật hơn sẽ là 'dán bản viết lại AI đề xuất lần trước' hoặc 'dán cả email gốc của sếp có số liệu khách hàng'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm có thật, ví dụ 'Dán kèm toàn bộ tài liệu gốc có tên khách hàng để AI hiểu đủ bối cảnh'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "vì người viết tự điền phần thiếu bằng những gì mình biết",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'người viết tự điền chỗ thiếu nên không thấy mơ hồ' xuất hiện ở subtitle, whyItMatters, lead, paragraph sections[3] và comparison.left, mỗi lần gần như cùng một câu. Trong khi đó cơ chế ấy (người viết biết quá nhiều nên không thấy chỗ thiếu) chỉ được nêu, không được giải thích thêm.",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở paragraph và đào sâu ở đó, ví dụ vì sao đọc lại sau một giờ vẫn không thấy. Ở các trường khác, nói hệ quả thay vì nhắc lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Soát tin nhắn giao việc đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh 'người lạ đọc địa chỉ nhà' là phần trực giác rõ nhất của bài, nhưng khối feynman nằm trong mục gập 'Học sâu hơn', nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh vào lead hoặc paragraph sections[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba chỗ đầu đều có trong chính tin nhắn: khách nào, bản nào, khi nào.",
+      "loai": "quiz",
+      "vi_sao": "'Ba chỗ đầu' đọc như đang chỉ ba phương án đầu, trong khi ý tác giả là ba ý con của phương án đúng. Phương án 2 và 3 thì không có thật. Câu hỏi cũng nói 'AI liệt kê 3 chỗ' rồi đưa ra bốn phương án, nên dễ đọc nhầm.",
+      "nguon": null,
+      "de_xuat": "Viết 'Phương án nêu khách nào, bản nào, gửi lúc nào là ba chỗ có thật trong tin nhắn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].segments[4].text",
+      "quote": "Chỗ 5: theo quy định công ty, báo cáo gấp phải nộp trong vòng 24 giờ.",
+      "loai": "quiz",
+      "vi_sao": "Ví dụ 'quy định 24 giờ' do AI bịa được dùng ba lần: aiLab, scenario s2 và quiz[4]. Quiz[4] vì thế trở thành câu nhớ lại ví dụ thay vì câu áp dụng sang tình huống mới.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[4] sang một kiểu bịa khác, ví dụ AI khẳng định 'anh Nam đã duyệt mẫu này tuần trước'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "AI không đọc được nội quy công ty bạn nếu bạn không đưa vào. — các trợ lý AI doanh nghiệp có kết nối tài liệu nội bộ ở 2026-11 truy xuất được nội quy mà không cần dán; cần xác nhận phạm vi để viết lại cho đúng."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab spotError bắt người học phân biệt chỗ AI chỉ đúng với chỗ AI bịa. Các chỗ bịa được viết đa dạng: mốc giờ, quy định, suy diễn về bộ phận. Đây là kỹ năng thật và khó.",
+  "giong_van": "Câu ngắn, ví dụ quen thuộc, tiếng Việt tự nhiên. Nhưng cả bài chỉ có một heading, và cùng một ý 'người viết tự điền chỗ thiếu' bị nhắc ở năm vị trí."
+}

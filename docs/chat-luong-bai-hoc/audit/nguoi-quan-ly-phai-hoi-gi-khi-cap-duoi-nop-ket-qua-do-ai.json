@@ -1,0 +1,111 @@
+{
+  "slug": "nguoi-quan-ly-phai-hoi-gi-khi-cap-duoi-nop-ket-qua-do-ai",
+  "id": 2694,
+  "unit": "L151-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba câu đầu trả lời đúng ba điều quản lý cần",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí. Trong nguồn lib/ai-work-lessons/s64-c.ts đáp án đúng ở options[0] nên \"Ba câu đầu\" là phương án đầu; sau balanceLessonQuizzes đáp án nằm ở options[2], còn options[0] là bộ câu chất vấn \"Em có chắc không, em có dám ký tên bảo đảm không...\". Người học đọc lời giải sẽ hiểu phương án đầu là đúng.",
+      "nguon": null,
+      "de_xuat": "Viết lại không dùng vị trí: \"Bộ câu hỏi về dữ liệu đã đưa vào, phần đã kiểm và phần ý riêng trả lời đúng ba điều quản lý cần...\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Em kiểm bằng cách nào, em thấy chỗ nào khó nhất?",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: \"bằng cách nào\" chính là nửa sau của câu hỏi 2 mà bài dạy (sections[4].items[1] \"Phần nào em đã kiểm lại với nguồn gốc, bằng cách nào?\"). Lời giải gạt nó đi như \"câu chung chung\", tức là chấm sai người học làm đúng theo thân bài.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật không trùng với lời khuyên của bài, vd. \"Em có dùng AI để kiểm lại không?\" hoặc \"Vậy em gửi luôn lên giám đốc nhé?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Em nhờ AI và không kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "practicePrompt gần như trùng quiz[4] (\"Em nhờ AI viết, em không kiểm vì em tin nó.\") cả tình huống lẫn đáp án (cảm ơn, cùng kiểm); callout sections[7] cũng nói đúng ý đó. Câu luyện tập không thử thêm điều gì.",
+      "nguon": null,
+      "de_xuat": "Cho practicePrompt hỏi bước dữ liệu: người nộp kể đã dán bảng khách vào công cụ chưa duyệt — bạn xử lý gì trước?",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Ba câu hỏi, hỏi đều cho mọi báo cáo, và cảm ơn sự thật thà.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"ba câu hỏi, hỏi đều, cảm ơn sự thật thà\" lặp ở subtitle, whyItMatters, lead, list, keyTakeaways, summary.keyIdea và closing; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing nêu hệ quả: câu hỏi đều biến việc khai báo dùng AI thành dữ liệu quản lý có được, chứ không phải lời thú nhận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "dừng lại ở đây: đó là việc cần xử lý trước cả chất lượng báo cáo.",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu giới hạn và nhánh khó: bài nói dừng lại khi dữ liệu đã rời công ty nhưng không nói làm gì tiếp (báo ai, có ảnh hưởng tới việc không phạt sự thật thà không). Cũng không bàn khi nào hỏi ba câu là không đủ (báo cáo rủi ro cao cần kiểm hết chứ không chỉ ba con số).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào detail: báo người phụ trách an toàn thông tin, tách việc xử lý sự cố khỏi việc đánh giá người nộp; và một câu ở flow step 3 về báo cáo rủi ro cao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6]",
+      "quote": "Câu hỏi giữ được sự trung thực",
+      "loai": "su-pham",
+      "vi_sao": "Sau heading duy nhất, list → flow → comparison → callout → scenario đứng liền nhau không có paragraph nối; heading duy nhất cho cả bài nên dàn ý đọc từ heading chỉ có một dòng.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading mệnh đề trước comparison (vd. \"Câu hỏi chất vấn dạy người ta giấu\") và một câu nối giữa flow và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Yêu cầu họ tự kiểm lại toàn bộ ở nhà rồi nộp lại vào sáng ngày mai",
+      "loai": "quiz",
+      "vi_sao": "\"ở nhà\" là chi tiết lạ; và khi không gấp thì trả về cho người nộp tự kiểm cũng là cách hợp lý — lời giải chỉ bác bằng \"mất cơ hội dạy tại chỗ\".",
+      "nguon": null,
+      "de_xuat": "Bỏ \"ở nhà\"; giữ câu hỏi trong bối cảnh mười phút trước cuộc họp để đáp án đúng là duy nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Ba câu hỏi nào giúp người quản lý duyệt kết quả có AI hỗ trợ mà không làm người nộp phòng thủ?",
+      "loai": "quiz",
+      "vi_sao": "Câu nhớ lại danh sách, nhiễu về chi phí và thời gian dễ loại; quiz có năm câu đều là tình huống quản lý, không câu nào bắt chẩn đoán một câu trả lời mơ hồ của người nộp.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu chẩn đoán: người nộp trả lời câu 3 \"cả bài đều là ý em\" nhưng giọng văn là AI — hỏi tiếp gì.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài nối mỗi câu hỏi với một rủi ro cụ thể và giải thích bằng cơ chế động lực vì sao câu chất vấn làm người nộp giấu việc dùng AI.",
+  "giong_van": "Giọng nói chuyện tự nhiên, tình huống thứ Sáu chiều cụ thể; ý \"ba câu hỏi\" lặp quá nhiều trường và cả bài chỉ có một heading."
+}

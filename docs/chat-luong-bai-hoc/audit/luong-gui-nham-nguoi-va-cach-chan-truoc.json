@@ -1,0 +1,122 @@
+{
+ "slug": "luong-gui-nham-nguoi-va-cach-chan-truoc",
+ "id": 2436,
+ "unit": "L125-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[4].question",
+   "quote": "Thư có nội dung nhạy cảm của khách (ví dụ khiếu nại) nên được xử lý thế nào trong luồng?",
+   "loai": "quiz",
+   "vi_sao": "Thân bài (sections) không có khối nào dạy việc thư nhạy cảm không đi hàng loạt và luồng chỉ soạn bản nháp chờ duyệt; ý này chỉ xuất hiện ở keyTakeaways[4]. Người học bị hỏi một khái niệm chưa được dạy.",
+   "nguon": null,
+   "de_xuat": "Làm giàu callout hoặc flow.steps[1].detail để nêu loại thư nhạy cảm (khiếu nại, giá, nhận xét về khách) phải dừng ở bản nháp, hoặc đổi câu hỏi sang khái niệm đã dạy.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[1]",
+   "quote": "Giảm số người nhận xuống còn 200 để thư trông nhỏ gọn hơn",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi đã nói luồng gửi tới 200 người, nên 'giảm xuống còn 200' là phương án vô nghĩa, bị loại ngay; phương án 'nhịp nhanh hơn để thư đi hết trước khi ai kịp sửa' cũng không phải sai lầm người học thật sự mắc (AGENTS.md luật 3–4).",
+   "nguon": null,
+   "de_xuat": "Thay bằng nhiễu thật, ví dụ 'Chia 200 người thành bốn đợt 50 người, mỗi đợt cách nhau 10 phút' (sai vì vẫn gửi nhầm, chỉ chậm hơn).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[11]",
+   "quote": "Xem trước ai sẽ nhận thư",
+   "loai": "quiz",
+   "vi_sao": "Bài có khối exercise JavaScript (bẫy includes so với endsWith, chuẩn hoá chữ hoa) nhưng không câu quiz nào hỏi đọc mã hay dự đoán đầu ra; chuẩn mục 5.1 yêu cầu ≥ 1 câu như vậy.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: 'lan@congty.vn.example.com đi qua kiểm tra nào?' với phương án includes/endsWith.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].text",
+   "quote": "Chạy thử gửi thư không gửi thật",
+   "loai": "su-pham",
+   "vi_sao": "exercise là khối thực hành thứ ba (sau aiLab và scenario) nên nằm trong mục gập 'Học sâu hơn'; heading này ở luồng chính sẽ đứng trơ ngay trước closing, và phần kỹ năng mạnh nhất của bài (bẫy tên miền) phần lớn người học không thấy.",
+   "nguon": null,
+   "de_xuat": "Đổi heading thành mệnh đề có nội dung tự đứng được, hoặc làm giàu paragraph sections[3] để nêu bẫy 'includes(\"congty.vn\") cho qua lan@congty.vn.example.com' ngay trong thân bài.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].title",
+   "quote": "Ba lớp chặn trước khi thư đi",
+   "loai": "bien-tap",
+   "vi_sao": "Tiêu đề và lead nói 'ba lớp chặn' nhưng flow có bốn bước, feynman có bốn hàng (thêm ngưỡng số người nhận), còn summary.formula lại kể ba thứ khác (danh sách, duyệt, chạy thử). Người học không biết ngưỡng số người nhận có phải một lớp không.",
+   "nguon": null,
+   "de_xuat": "Thống nhất số lớp: hoặc ngưỡng là một phần của bước duyệt (ghi rõ), hoặc gọi là bốn lớp ở mọi trường.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Vì vậy lớp chặn đầu tiên là cho người nhận một nơi ở riêng mà chỉ bạn sửa.",
+   "loai": "su-pham",
+   "vi_sao": "Chỉ có một paragraph và một heading mệnh đề trong cả bài; các lớp chặn còn lại chỉ được nêu trong flow.detail một câu, không nói giới hạn (danh sách cố định lỗi thời khi nhân sự đổi, bước duyệt bị bấm cho qua theo thói quen).",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph này thành 2–3 đoạn có cụm in đậm: vì sao mỗi lớp bắt được loại lỗi nào, và lớp đó hỏng khi nào.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[12].lines[0]",
+   "quote": "Thư đi rồi không kéo lại được, nên lớp chặn luôn đứng trước bước gửi.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng keyTakeaways[1] 'Duyệt phải đứng trước bước gửi, vì thư đi rồi không kéo lại được.' và lời giải quiz[1]; closing không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+   "nguon": null,
+   "de_xuat": "Viết closing theo góc khác, ví dụ: mỗi lớp chặn biến một lỗi dữ liệu thành một lần dừng chờ người.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "openingOptions[3]",
+   "quote": "Yên tâm vì khách thường sẽ tự báo lại khi nhận nhầm thư nội bộ",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu gần như vô nghĩa, không ai bảo vệ được; câu mở đầu thực chất còn ba phương án.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Thêm cột Loại (nội bộ/khách) vào bảng chung và lọc theo cột đó'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[11] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "node: 10 dòng khớp expectedOutput (chỉ khác dòng mới cuối tệp)."
+  },
+  {
+   "where": "sections[11] exercise.starter",
+   "ket_qua": "lech",
+   "ghi_chu": "node: in 'Sẽ gửi 8, loại 1', cho qua lan@congty.vn.example.com và trùng lặp - trượt đúng như thiết kế."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Bài tập chạy thử có bẫy thật (includes cho qua lan@congty.vn.example.com, trùng do chữ hoa) và tình huống mở đầu sát công việc văn phòng.",
+ "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài gần như không có văn xuôi giải thích - một paragraph duy nhất, phần còn lại là khối liệt kê và thực hành."
+}

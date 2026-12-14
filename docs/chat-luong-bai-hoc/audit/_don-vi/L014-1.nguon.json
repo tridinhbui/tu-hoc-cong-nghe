@@ -1,0 +1,34 @@
+{
+  "unit": "L014-1",
+  "claims": [
+    {
+      "slug": "bat-bien-khi-lap-lai-dieu-kien-bat-buoc",
+      "where": "sections[8].text; quiz[3].explanation (cùng câu)",
+      "quote": "Cách duy nhất là ghi lại rằng mình đã gửi TRƯỚC khi gửi, và kiểm tra bản ghi đó ở lần sau.",
+      "claim": "Với hành động ra ngoài hệ thống như gửi email, cách duy nhất để không gửi trùng là tự ghi lại trước khi gửi.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://resend.com/docs/dashboard/emails/idempotency-keys", "trich": "Send the key in the `Idempotency-Key` HTTP header in your API requests."},
+        {"url": "https://www.twilio.com/docs/sendgrid/api-reference/mail-send/mail-send", "trich": "Trang Mail Send v3 không nêu header Idempotency-Key hay cơ chế chống trùng nào."},
+        {"url": "https://postmarkapp.com/developer/api/email-api", "trich": "Header được nêu chỉ có Content-Type, Accept, X-Postmark-Server-Token; không có chống trùng."}
+      ],
+      "de_xuat": "Bỏ chữ 'duy nhất'. Viết lại: nếu dịch vụ gửi thư có khoá chống trùng (ví dụ Resend nhận Idempotency-Key, giữ 24 giờ) thì gửi kèm một khoá sinh từ ý định; nếu không có (SendGrid, Postmark theo tài liệu hiện tại) thì phải tự ghi lại ở phía mình. Nên nói thêm: ghi TRƯỚC khi gửi cho ra 'nhiều nhất một lần' - sập giữa lúc ghi và lúc gửi thì thư bị mất, đó là đánh đổi chứ không phải lời giải trọn vẹn.",
+      "ghi_chu": "Không tìm qua WebSearch được (hết hạn mức tìm kiếm của lượt); xác minh bằng cách mở thẳng tài liệu chính thức qua WebFetch. Resend: Idempotency-Key cho Send Email/Batch, giữ 24 giờ, khoá trùng khác payload trả 409 invalid_idempotent_request, đang xử lý trả 409 concurrent_idempotent_requests. SendGrid và Postmark: tài liệu API gửi thư không có cơ chế này. Vì vậy câu tuyệt đối 'cách duy nhất' sai với một phần nhà cung cấp; ý chính (không thu hồi được thư đã gửi, phải có bản ghi chống trùng ở đâu đó) vẫn đúng. Chưa kiểm tra AWS SES, Mailgun."
+    },
+    {
+      "slug": "khoa-chong-trung",
+      "where": "keyTakeaways[2]; liên quan: sections[3].text, sections[9].hints[0], sections[10].steps[0].detail, quiz[3] (phương án 'bộ sinh số ngẫu nhiên' bị coi là sai và explanation)",
+      "quote": "Khoá sinh từ Ý ĐỊNH, không sinh ngẫu nhiên và không theo dấu thời gian.",
+      "claim": "Khoá chống trùng không được sinh ngẫu nhiên; phải dẫn xuất từ ý định.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://docs.stripe.com/api/idempotent_requests", "trich": "we suggest using V4 UUIDs, or another random string with enough entropy"},
+        {"url": "https://datatracker.ietf.org/doc/draft-ietf-httpapi-idempotency-key-header/", "trich": "It is RECOMMENDED that a UUID [RFC9562] or a similar random identifier be used"}
+      ],
+      "de_xuat": "Tách hai ý đang bị gộp: (1) khoá gắn với MỘT ý định và giữ nguyên qua mọi lần thử lại - đây là điều cốt lõi; (2) cách tạo giá trị khoá. Stripe và bản nháp IETF đều khuyên dùng UUID v4/chuỗi ngẫu nhiên đủ entropy, sinh MỘT lần khi ý định xuất hiện rồi lưu lại để gửi lại. Sửa takeaway thành kiểu: 'Khoá gắn với Ý ĐỊNH: sinh một lần (UUID hoặc từ mã đơn hàng) rồi dùng lại; đừng sinh mới ở mỗi lần thử.' Sửa quiz[3]: phương án sai nên là 'sinh một khoá ngẫu nhiên mới ở mỗi lần gửi', không phải 'bộ sinh số ngẫu nhiên'. Nếu giữ ví dụ dẫn xuất (DH7-tru-tien) thì thêm lưu ý của Stripe: không dùng dữ liệu nhạy cảm như email làm khoá.",
+      "ghi_chu": "Về mã phản hồi: bản nháp IETF trên datatracker (trang hiện ghi bản -09, cập nhật 2026-11-21, vẫn là Internet-Draft chưa thành RFC) nêu: thiếu khoá -> 400; khoá dùng lại với payload khác -> 422; yêu cầu gốc còn đang xử lý -> 409. Stripe v1: so tham số với yêu cầu gốc và báo lỗi nếu khác; yêu cầu xung đột với yêu cầu đang chạy đồng thời thì không lưu kết quả, có thể thử lại; khoá có thể bị xoá sau ít nhất 24 giờ. Bài nói 'gặp khoá cũ thì trả kết quả cũ, đừng báo lỗi' (keyTakeaways[1], scenario sections[11] coi 409 cho khoá đã xử lý là sai) khớp với nguồn cho trường hợp yêu cầu đã XONG và cùng tham số, nhưng bỏ sót hai trường hợp mà chuẩn bảo PHẢI báo lỗi (khác payload: 422; đang xử lý: 409). Nên thêm một câu để người học không suy ra 'không bao giờ báo lỗi'. Không dùng được WebSearch (hết hạn mức); đã mở thẳng hai trang nguồn bằng WebFetch."
+    }
+  ]
+}

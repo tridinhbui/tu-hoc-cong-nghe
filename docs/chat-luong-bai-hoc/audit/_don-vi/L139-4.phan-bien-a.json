@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-tong-ket-so-tay-xu-ly-loi-cua-rieng-ban",
+    "where": "sections[9].nodes.s2.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật với bài 18 cùng chặng: nút s2 ghi rõ 'Bạn chưa hiểu hết' cách đổi cài đặt AI đưa, và hai lựa chọn duy nhất đều là chạy cách đó trên công cụ phiếu giao hàng đang dùng thật (có/không sao lưu); nhánh có sao lưu dẫn tới ending 'good'. Không có lựa chọn 'dừng, nhờ AI giải thích hoặc hỏi người' mà bài 18 chấm đúng. Tôi không bác được: chính bài này (flow bước 5, diagram) bảo gọi người khi 'chạm năm dấu hiệu', và dấu hiệu 5 là đúng tình huống này. Giảm từ High xuống Medium vì: (a) nhánh good có sao lưu trước, nên lý do bài 18 nêu ('không biết cách quay lại nếu nó làm hỏng thêm') được giảm nhẹ một phần; (b) 'chưa hiểu hết' mềm hơn 'không giải thích được'; (c) đây là scenario thực hành, không phải câu quiz chấm điểm; nhưng nó vẫn dạy ngược một keyTakeaway của bài trước.",
+    "bang_chung": "s2.text: 'Bạn chưa hiểu hết nhưng bước 4 trong sổ tay nói phải có bản cũ trước khi thử.' -> choices[0] next 'good'. Bài 18 (khi-nao-nen-dung-thu-nua-va-khi-nao-goi-nguoi) sections list: 'Dấu hiệu 5 - Không hiểu mình sắp làm gì: AI đưa cách làm mà bạn không giải thích được.'; keyTakeaways[2]: 'Không chạy thứ bạn không giải thích được trên hệ thống thật.'; quiz 'AI đưa một lệnh dài... bạn không hiểu nó làm gì' correct=0 'Dừng lại, nhờ AI giải thích từng bước hoặc hỏi người biết', và phương án 'Chạy trên hệ thống thật...' là distractor."
+  },
+  {
+    "slug": "du-an-tong-ket-so-tay-xu-ly-loi-cua-rieng-ban",
+    "where": "sections[3].items[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng là năm bước (sections[3]), flow (sections[5]), diagram và summary.formula đều không có thao tác 'chép bản cũ trước khi thử': bước 3 là Thử, bước 4 chỉ là khôi phục. Bài 12 (luu-ban-cu-truoc-khi-sua-va-cach-quay-lai) đặt việc chép có ngày TRƯỚC khi sửa làm công thức. s2 gán cho 'bước 4' yêu cầu 'phải có bản cũ trước khi thử' mà văn bản bước 4 không nói. Phần bác bỏ được một nửa: bài có nhắc 'nơi lưu bản cũ' (feynman 'Bạn biết bản sao cũ để ở đâu', paragraph, practicePrompt, quiz câu 2 'ghi sẵn từ trước'), và 'khôi phục bản cũ ở chỗ đã ghi sẵn' ngầm giả định đã có bản sao, có thể là bản sao định kỳ. Nhưng 'bản chạy được lần trước' không đảm bảo chụp đúng trạng thái ngay trước lần thử, đúng điều bài 12 nhấn mạnh. Lỗi thiếu sót có thật; hạ xuống Medium vì bài vẫn nói rõ phải có nơi lưu bản cũ, nên người học khó đi tới chỗ hoàn toàn không có bản sao.",
+    "bang_chung": "sections[3].items: 'Bước 3 - Thử: đổi đúng một thứ mỗi lần...' / 'Bước 4 - Quay lại: nếu thử không tiến triển, khôi phục bản cũ ở chỗ đã ghi sẵn.'; summary.formula: 'Đọc lỗi → hỏi AI có bối cảnh → thử một thay đổi → quay lại bản cũ → gọi người.' Bài 12 summary.formula: 'Chép có ngày → sửa → kiểm → đúng thì giữ, hỏng thì mở lại bản chép.'; commonMistake: 'Dán thay đổi của AI vào rồi lưu đè, không còn bản nào để quay về.'"
+  }
+]

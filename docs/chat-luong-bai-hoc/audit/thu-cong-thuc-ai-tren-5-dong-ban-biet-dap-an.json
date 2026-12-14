@@ -1,0 +1,102 @@
+{
+  "slug": "thu-cong-thuc-ai-tren-5-dong-ban-biet-dap-an",
+  "id": 2636,
+  "unit": "L145-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.bad_early.text",
+      "quote": "tổng hoàn cao hơn số phiếu trả hàng 18 triệu: các dòng số lượng âm bị cộng thay vì trừ",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong cùng tình huống, nút s2 nói công thức cho dòng số lượng âm \"ra tiền hoàn âm\". Cộng các số âm làm tổng NHỎ đi, nên tổng không thể \"cao hơn\" 18 triệu vì lý do đó. realWorldExample lặp lại cùng hình ảnh mơ hồ (\"tiền hoàn âm và cộng vào tổng thay vì trừ\"). Chiều của lỗi - đúng thứ bài dạy người học phải tự đoán trước - bị kể ngược.",
+      "nguon": null,
+      "de_xuat": "Chọn một chiều nhất quán: hoặc tổng hoàn THẤP hơn phiếu trả hàng vì các dòng âm kéo tổng xuống, hoặc công thức dùng ABS nên dòng điều chỉnh bị tính thành tiền hoàn thêm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một dòng có ô trống. Một dòng số âm hoặc bằng 0, như hàng trả lại.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói các dòng lạ là \"nơi công thức hay sai\" nhưng không giải thích công thức sai THẾ NÀO ở từng kiểu: ô trống trong phép nhân được tính là 0 nên ra 0 mà không báo lỗi, ô chứa chuỗi rỗng hay chữ thì ra #VALUE!, dòng trùng chỉ gây sai ở phép tra cứu (VLOOKUP lấy dòng đầu) hoặc phép tổng, còn với công thức theo từng dòng như tiền hoàn thì không. Thiếu cơ chế này người học chọn đúng dòng mà không biết kết quả nào là đáng ngờ.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph ở sections[3] (không chèn khối mới): mỗi kiểu dòng một câu \"ô trống → ra 0 im lặng\", \"dòng trùng → nghĩa với tra cứu và tổng, không với phép nhân theo dòng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "xem công thức có tràn hay làm tròn không",
+      "loai": "ky-thuat",
+      "vi_sao": "Bảng tính không tràn ở 100.000 × 50.000 × 0,9 = 4,5 tỉ; Excel giữ 15 chữ số có nghĩa. Lý do thật để thử dòng cực lớn là phát hiện dữ liệu nhập sai (thừa số 0) hoặc định dạng ô cắt hiển thị, không phải tràn số.",
+      "nguon": null,
+      "de_xuat": "Đổi lý do thành \"số lớn bất thường thường là nhập thừa số 0; xem công thức có chặn hay ít nhất có đánh dấu không\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "50.000 đ (= 10 × 50.000 × 0,9 ÷ 9, chia nhầm thay vì nhân)",
+      "loai": "quiz",
+      "vi_sao": "Phép tính đúng là 50.000, nhưng đây không phải sai lầm người học thật sự mắc: vừa nhân 0,9 vừa chia 9, và nhãn \"chia nhầm thay vì nhân\" không mô tả đúng biểu thức. Lời giải chỉ nói chung \"lỗi nhân chia phổ biến\" (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm có thật, ví dụ \"45.000 đ (= 50.000 × 0,9, quên nhân số lượng 10)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm dòng, năm kiểu",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading, dạng nhãn. Ý \"năm dòng năm kiểu, ghi đáp án trước\" lặp gần nguyên văn ở diagram, paragraph, flow, comparison, summary, keyTakeaways và closing mà không trường nào thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (\"Công thức sai ở rìa dữ liệu, không ở dòng thường\") và viết lại closing/summary.keyIdea để thêm một ý mới, ví dụ vì sao đáp án phải viết trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "là bộ thử nhỏ nhất bắt được phần lớn lỗi thường gặp",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định định lượng (\"nhỏ nhất\", \"phần lớn lỗi\") không có căn cứ trong bài; chỉ nên nói đây là cách rẻ để bắt các lỗi hay gặp ở rìa dữ liệu.",
+      "nguon": null,
+      "de_xuat": "Viết \"là một bộ thử nhỏ mà bắt được nhiều lỗi hay gặp\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Python: 10×50000×0,9=450000; 10×50000=500000; 10×50000×0,9÷9=50000; 10×50000×10=5000000; khớp mọi phương án."
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Dòng thường 450.000 và dòng âm -2×50.000×0,9=-90.000 khớp; 100.000×50.000×0,9=4,5e9 không tràn."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không chạy công thức trên tệp của bạn. Nó sẽ trả lời nghe như đã thử, đó là một lời bịa. — ở 2026-11, trợ lý AI trong Excel/Google Sheets hoặc chat có công cụ chạy mã trên tệp tải lên có thực sự chạy thử được không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ tiền hoàn xuyên suốt với con số tính tay được, và tình huống dòng âm dạy đúng ý \"lệch thì hỏi quy ước, không đổi đáp án cho khớp\".",
+  "giong_van": "Câu ngắn, tự nhiên, phép so thử giày dễ nhớ; bài mỏng phần cơ chế và lặp ý giữa các trường."
+}

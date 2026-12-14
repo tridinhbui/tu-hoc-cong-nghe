@@ -1,0 +1,131 @@
+{
+  "slug": "cam-ket-dao-tao-va-rang-buoc",
+  "id": 337,
+  "unit": "L030-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Nó được tính vào thu nhập chịu thuế nên phần thực nhận thấp hơn con số được công bố",
+      "loai": "quiz",
+      "vi_sao": "Ở Việt Nam các khoản thưởng bằng tiền, kể cả thưởng ký hợp đồng, là thu nhập từ tiền lương, tiền công chịu thuế TNCN và bị khấu trừ khi chi trả, nên phần thực nhận đúng là thấp hơn con số công bố. Câu hỏi \"có đặc điểm gì\" không loại trừ đặc điểm này: nhiễu cũng đúng, người hiểu luật thuế bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ \"Nó thuộc về bạn ngay khi nhận nên tiêu được như lương\", hoặc sửa câu hỏi thành \"Vì sao nên để riêng khoản thưởng ký hợp đồng có điều kiện hoàn lại?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.ky-phan-con-lai.text",
+      "quote": "cấm làm cho đối thủ trong 12 tháng ở toàn bộ ngành, nên bạn không thể nhận hầu hết lời mời tốt",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài trình bày một điều khoản không cạnh tranh rộng toàn ngành như ràng buộc chắc chắn có hiệu lực, và không nói gì về luật Việt Nam. Bộ luật Lao động 2019 (Điều 21 khoản 2) chỉ nêu thoả thuận bảo vệ bí mật kinh doanh, bí mật công nghệ, trong khi quyền tự do chọn việc làm được bảo vệ; hiệu lực thi hành của điều khoản không cạnh tranh sau nghỉ việc ở Việt Nam đang gây tranh cãi. quiz[1].options[3] (\"hạn chế quyền làm việc được pháp luật bảo vệ\") vì vậy có cơ sở pháp lý chứ không thuần là sai lầm.",
+      "nguon": null,
+      "de_xuat": "Tra nguồn pháp lý hiện hành rồi thêm một câu vào conceptTable dòng Không cạnh tranh: tình trạng pháp lý ở Việt Nam và việc vẫn nên đọc kỹ vì tranh chấp tốn kém dù điều khoản có thể không thi hành được; sửa nhánh ky-phan-con-lai cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "số tiền phải hoàn thường không rõ ràng khi ký",
+      "loai": "ky-thuat",
+      "vi_sao": "Điều 62 Bộ luật Lao động 2019 yêu cầu hợp đồng đào tạo bằng văn bản ghi chi phí đào tạo, thời gian cam kết làm việc và trách nhiệm hoàn trả, và chi phí phải có chứng từ hợp lệ. Bài (cả practicePrompt \"không nêu con số cụ thể\") bỏ qua đòn bẩy pháp lý này và để người học nghĩ con số không rõ là bình thường.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào đoạn sections[2] hoặc dòng Cam kết đào tạo của bảng: luật yêu cầu ghi chi phí trong hợp đồng đào tạo, nên hợp đồng không ghi là căn cứ để đòi ghi rõ.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Chỉ phải hoàn nếu bạn chủ động nghỉ việc",
+      "loai": "quiz",
+      "vi_sao": "Nhiều điều khoản hoàn thưởng ký hợp đồng chỉ áp dụng khi người lao động tự nghỉ hoặc bị sa thải vì lỗi, không áp dụng khi công ty cắt giảm. Tuỳ hợp đồng, nhiễu này có thể đúng, và explanation không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm không phụ thuộc hợp đồng, hoặc để explanation nói rõ điều kiện hoàn tuỳ văn bản.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Số phải hoàn được chia đều cho tháng còn lại",
+      "loai": "quiz",
+      "vi_sao": "Câu này đọc được theo nghĩa \"khoản hoàn tỷ lệ với số tháng còn lại\" - đúng cơ chế giảm dần mà bài tập sections[5] cài đặt (cam_ket × tháng còn lại / thang_cam_ket). Nhiễu mơ hồ, người hiểu bài có thể chọn.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành sai lầm rõ, ví dụ \"Số phải hoàn được trả góp chia đều cho các tháng còn lại, tổng không đổi\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Ghi lại lời giải thích của bộ phận nhân sự vào thư điện tử để làm bằng chứng khi cần tới",
+      "loai": "quiz",
+      "vi_sao": "Xác nhận qua thư điện tử là một dạng văn bản và là thực hành tốt khi không sửa được hợp đồng; nhiễu chỉ kém đáp án đúng chứ không sai, và explanation không nói vì sao thư điện tử yếu hơn phụ lục ký kết.",
+      "nguon": null,
+      "de_xuat": "Để explanation nói thư điện tử không phải phần của hợp đồng nên yếu hơn điều khoản ghi rõ, hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Chúng đều có cùng một hình dạng",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; không cạnh tranh và sở hữu trí tuệ mỗi thứ chỉ có một dòng trong conceptTable, nhưng quiz[1] hỏi riêng về không cạnh tranh. Phép so sánh với khoản vay là trực giác tốt nhưng không được triển khai thành các bước.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và đoạn cho từng loại điều khoản (vách đứng/con dốc của cam kết đào tạo, thưởng có điều kiện, không cạnh tranh) trong các khối trước bài tập bằng cách viết lại khối hiện có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.ky-luon.text",
+      "quote": "dù bạn đã ở được gần một năm",
+      "loai": "bien-tap",
+      "vi_sao": "Nhánh mở bằng \"Tám tháng sau\"; tám tháng không phải \"gần một năm\".",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"dù bạn đã ở được tám tháng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Luôn in 30000000, trượt ở 5 và 12 tháng như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput; 30.000.000 × 7 // 12 = 17.500.000 đã tính lại."
+    },
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đọc hai biểu thức: han tối thiểu 6 nên không chia cho 0; đường giữ nguyên về 0 đúng tại x = han."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "cấm làm cho đối thủ trong 12 tháng ở toàn bộ ngành, nên bạn không thể nhận hầu hết lời mời tốt — điều khoản không cạnh tranh sau nghỉ việc có hiệu lực thi hành ở Việt Nam tới mức nào theo Bộ luật Lao động 2019 và Thông tư 10/2020/TT-BLĐTBXH, tính tới 2026-11?",
+    "số tiền phải hoàn thường không rõ ràng khi ký — Điều 62 Bộ luật Lao động 2019 có bắt hợp đồng đào tạo ghi chi phí đào tạo và đòi chứng từ hợp lệ không, và còn hiệu lực ở 2026-11 không?",
+    "Cả hai đề nghị này đều phổ biến và thường được chấp nhận — có nguồn nào cho thấy công ty ở Việt Nam thường chấp nhận cơ chế hoàn giảm dần không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh cam kết với khoản vay và hình ảnh vách đứng/con dốc được cài thành bài tập và biểu đồ có tham số, nên người học thấy cơ chế giảm dần bằng con số.",
+  "giong_van": "Giọng thẳng, câu ngắn, tiếng Việt tự nhiên; nhưng thiếu heading và thiếu bối cảnh pháp lý Việt Nam cho một bài về điều khoản hợp đồng."
+}

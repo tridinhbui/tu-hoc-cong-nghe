@@ -1,0 +1,117 @@
+{
+  "slug": "case-phan-tich-mot-dich-vu",
+  "id": 1027,
+  "unit": "L041-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Cách triển khai và quay lui, vì đó là thao tác hay dùng khi trực",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: quay lui thường là bước giảm thiểu đầu tiên trong ca trực, và chính bài dạy điều đó - nút \"guess\" của scenario cho thấy đoán sai lệnh quay lui để lại cơ sở dữ liệu ở phiên bản mới còn mã ở phiên bản cũ. Một người hiểu bài bảo vệ được phương án này; explanation không bác nó.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật không mâu thuẫn với scenario (vd. \"Toàn bộ cấu hình hạ tầng để biết dịch vụ chạy trên máy nào\"), hoặc gộp quay lui vào đáp án đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Nó tập trung vào thiết kế mong muốn chứ không phải cách chạy",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: tài liệu kiến trúc mô tả thiết kế dự định thay vì hệ thống thật là một lý do có thật khiến nó không đáng tin, và rất gần với đáp án (\"mô tả hệ thống tại thời điểm viết\"). Câu hỏi \"vì sao ... thường không đủ tin\" không giới hạn lý do chính; explanation không nói vì sao phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật (vd. \"Nó thường được viết bằng công cụ vẽ mà đội mới không mở được\"), hoặc đổi câu hỏi thành \"lý do chính\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[0].detail",
+      "quote": "Lọc nhật ký theo mã request của một đơn hôm qua, tìm dòng đầu tiên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cả phương pháp dựa vào giả định không được nêu: nhật ký có mã request (correlation id) được truyền qua mọi chặng. Nhiều dịch vụ không có, và đường qua hàng đợi bất đồng bộ (đúng thứ scenario nhắc tới) thường làm đứt mã ấy. Không có câu nào nói khi nào phương pháp không dùng được và làm gì thay.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn sau list hoặc trong flow: nếu nhật ký không có mã request thì lần theo bằng thời điểm + khoá nghiệp vụ (mã đơn), hoặc gửi một request thử có đánh dấu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Sáu câu hỏi, nửa ngày",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; thân bài là list sáu câu hỏi rồi comparison, scenario, flow. Đọc riêng heading không ra dàn ý lập luận, và cơ chế \"vì sao bản đồ làm mã đọc nhanh hơn\" chỉ được nêu một câu ở sections[3] chứ không giải thích.",
+      "nguon": null,
+      "de_xuat": "Tách thân bài bằng hai heading mệnh đề (vd. \"Đọc tuần tự cho cú pháp, không cho bản đồ\" và \"Chỗ ghi dữ liệu là chỗ hỏng đắt nhất\") và giải thích vì sao ở mỗi phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Trước ca trực đầu tiên, thứ đáng học nhất là gì?",
+      "loai": "quiz",
+      "vi_sao": "Trùng gần nguyên văn với practicePrompt (cùng tình huống ca trực, cùng đáp án \"danh sách kiểu hỏng và biểu hiện\", explanation cùng câu \"hai giờ sáng\"). Người học gặp một câu hai lần, mất một câu đo hiểu biết.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[4] bằng câu áp dụng khác, vd. cho một dòng nhật ký và hỏi đó là câu hỏi nào trong sáu câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Nó không cần môi trường chạy",
+      "loai": "quiz",
+      "vi_sao": "Phương án 27 ký tự đứng cạnh các phương án 50-55 ký tự (luật 6, ±20%), và còn sai sự thật theo hướng dễ loại: lần theo request cần nhật ký của hệ thống đang chạy, đúng như bài mô tả.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành một nhầm lẫn thật cùng độ dài, vd. \"Nó cho biết toàn bộ các nhánh lỗi mà mã có thể đi vào\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Đây là câu hỏi hay bị bỏ qua nhất trong sáu câu.",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định không có căn cứ trong bài; thân bài không nói câu nào hay bị bỏ qua.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu này hoặc thay bằng lý do cụ thể (bên gọi không hiện trong mã của dịch vụ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Sáu câu hỏi cố định nhanh hơn việc đọc lan man rất nhiều.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"đọc mã tuần tự ba ngày vẫn không có bản đồ\" lặp ở explanation, summary.commonMistake, sections[4].left, nút \"read\" của scenario gần nguyên văn; \"câu không trả lời được là câu đáng đi hỏi\" lặp ở application, nút \"ok\" và closing[1].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và một nút scenario để thêm góc nhìn mới thay vì chép lại câu của comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toan bai",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; đã đọc kỹ scenario (không vòng, mọi nhánh có kết) và flow."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario tiếp quản dịch vụ đơn hàng và flow lần theo một đơn qua từng chặng biến danh sách sáu câu hỏi thành quy trình làm được ngay.",
+  "giong_van": "Câu ngắn, rõ, giọng đồng nghiệp; nhưng chỉ một heading và nhiều câu chép lại giữa các trường."
+}

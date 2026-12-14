@@ -1,0 +1,128 @@
+{
+  "slug": "ghi-chu-cuoc-hop-do-ai-lam-doc-lai-truoc-khi-gui",
+  "id": 2273,
+  "unit": "L109-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Tên (nghe nhầm hoặc trùng tên), hạn chót (\"tuần sau\" thành một ngày cụ thể bịa ra), và điều kiện (\"sẽ cố gắng\" thành \"sẽ làm\").",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn duy nhất của thân bài là một câu không có vị ngữ, chỉ liệt kê ba loại lỗi; cơ chế vì sao công cụ sai (nhận dạng giọng nói nghe nhầm tên, bước tóm tắt nén bỏ từ chỉ điều kiện/mức chắc chắn, việc nhắc lướt cuối họp bị coi là phụ) không được giải thích ở đâu trong thân bài - chỉ được nêu trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Viết thành ≥2 đoạn: vì sao bước ghi âm nghe nhầm tên riêng và vì sao bước tóm tắt bỏ \"nếu\", \"cố gắng\"; mỗi cơ chế kèm hệ quả cho người đọc lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "Ba chỗ biên bản hay sai",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, lại là nhãn chứ không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận. Phần còn lại là chuỗi khối list → chart → flow → comparison không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Chia thân bài thành 2–3 heading dạng mệnh đề (vd. \"Công cụ nghe nhầm tên riêng nhiều nhất\" → \"Tóm tắt nén mất chữ 'nếu'\") và thêm đoạn nối giữa các khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].series[0].expr",
+      "quote": "x / 60 * tasks * miss / 100",
+      "loai": "su-pham",
+      "vi_sao": "Đồ thị giữ tỉ lệ sót cố định, nên chỉ cho thấy họp dài thì có nhiều việc hơn - tăng tuyến tính hiển nhiên. Thân bài và quiz lại khẳng định họp dài thì dễ sót hơn (tỉ lệ tăng, nhất là cuối buổi); đồ thị không minh hoạ đúng cơ chế đó.",
+      "nguon": null,
+      "de_xuat": "Hoặc cho tỉ lệ sót tăng theo thời gian (vd. phần việc nhắc trong 15 phút cuối có tỉ lệ sót cao hơn), hoặc đổi tiêu đề thành \"Họp dài hơn, nhiều việc cần đối chiếu hơn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Bản tóm tắt có dùng đúng phông chữ và màu của công ty không",
+      "loai": "quiz",
+      "vi_sao": "Hai trong ba phương án nhiễu của câu mở đầu (phông chữ/màu, lời cảm ơn) không phải sai lầm người học thật sự mắc, loại ngay khi nhìn (AGENTS.md luật 3–4); câu hỏi còn lại hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Bản tóm tắt có nêu đủ các ý thảo luận chính không\" hoặc \"Danh sách người dự có đầy đủ không\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì việc có tên người sẽ tự động được nhắc trên điện thoại của họ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, không phải nhầm lẫn thật; tương tự quiz[3] \"Xoá bớt bốn việc trong danh sách cho khớp con số mà công cụ ghi\" và quiz[0] \"Đoạn kết cảm ơn mọi người\". Quiz hỏi tình huống áp dụng là điểm tốt, nhưng phần lớn nhiễu bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu từ sai lầm thật: tin vào bản tóm tắt vì nó trôi chảy, chỉ sửa tên mà bỏ qua điều kiện, ghi tên nhóm thay cho một người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Cuộc họp càng dài thì càng dễ sót",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"họp dài dễ sót việc\" và \"đọc lại tên, hạn, điều kiện\" lặp ở whyItMatters, keyTakeaways[1], chart, quiz[3].explanation, summary.keyIdea và closing.lines[0] gần như cùng câu; closing.lines[1] chỉ nối bài sau bằng câu \"Bài sau: ...\".",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. người gửi là người chịu trách nhiệm, không phải công cụ) và nối bài 15 bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Sửa được ngay và không làm ai làm sai việc.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu cụt không chủ ngữ, đứng tách khỏi câu trước; đọc như mảnh vỡ sau khi cắt câu.",
+      "nguon": null,
+      "de_xuat": "Gộp: \"Độ ngắn, phông chữ và lời cảm ơn là chuyện hình thức, sửa lúc nào cũng được và không khiến ai làm sai việc.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.text",
+      "quote": "\"Nguyễn Minh (kinh doanh) gửi báo giá cho khách trước thứ Tư 15/10",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngày 15/10/2026 là thứ Năm (đã tính bằng datetime); bài không nêu năm, nhưng người học năm 2026 tra lịch sẽ thấy lệch - đúng loại lỗi hạn chót mà bài dạy soát.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"thứ Tư 14/10\" hoặc bỏ thứ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Dòng đầu có chủ việc (chị Hà), việc và hạn (thứ Tư). Dòng hai mất chủ việc",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn khớp, nhưng dễ vỡ nếu thứ tự đổi.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án theo nội dung (\"Dòng 'trong tuần này'...\").",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính bằng python ở hai đầu thanh trượt (tasks 1–10, miss 0–50, x 15–120): 0 tới 10, không NaN/Infinity; tuyến tính theo x."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống áp dụng cụ thể và nhất quán (hai người tên Minh, vế \"nếu có số liệu\", 12 việc thành 8) xuyên suốt aiLab, scenario và quiz.",
+  "giong_van": "Câu ngắn, dễ hiểu, nhưng thân bài mỏng và đọc như danh sách kiểm; chỉ một heading nhãn và có câu cụt."
+}

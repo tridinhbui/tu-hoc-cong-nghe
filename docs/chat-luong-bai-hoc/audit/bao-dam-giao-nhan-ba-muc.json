@@ -1,0 +1,151 @@
+{
+  "slug": "bao-dam-giao-nhan-ba-muc",
+  "id": 184,
+  "unit": "L013-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Cần cấu hình số lần thử lại tối đa để tránh tin nhắn được giao vô hạn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: ít nhất một lần nghĩa là một tin xử lý hỏng sẽ được giao lại mãi, nên giới hạn số lần thử lại là hệ quả thực dụng thật - bài kế tiếp hang-doi-thu-chet dạy đúng điều này ('một tin nhắn hỏng sẽ được thử lại vô hạn'). Câu hỏi không giới hạn 'quan trọng nhất', chỉ lời giải mới nói vậy.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu này bằng một sai lầm thật, ví dụ 'Hàng đợi tự lọc tin trùng nên bên nhận không cần làm gì thêm', hoặc sửa câu hỏi thành 'Hệ quả nào bên nhận không thể giao cho cấu hình hàng đợi?'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Thời gian lưu trữ tất cả các tin nhắn ngắn hơn khoảng thời gian xử lý của người tiêu thụ",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: khi thời hạn lưu (retention) ngắn hơn thời gian tin chờ và được xử lý, hàng đợi xoá tin dù chưa có xác nhận (SQS MessageRetentionPeriod, Kafka retention), nên tin mất và bảo đảm ít nhất một lần trở nên vô nghĩa. Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một cấu hình không phá bảo đảm, ví dụ kích thước tin lớn hơn giới hạn (đã có ở options[2]) hoặc 'số người tiêu thụ ít hơn số phân vùng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì việc phối hợp giữa nhiều hệ thống đòi hỏi giao dịch phân tán rất tốn kém",
+      "loai": "quiz",
+      "vi_sao": "Có thể bảo vệ được: đúng một lần đầu-cuối cần ghi kết quả và xác nhận/offset một cách nguyên tử qua hai hệ thống - tức một dạng giao dịch phân tán (2PC, sink giao dịch như Flink+Kafka) hoặc lưu offset cùng giao dịch với dữ liệu. Đó chính là lý do sâu hơn của việc bảo đảm dừng ở biên, và thân bài không dạy khái niệm này để người học phân biệt.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một hiểu lầm rõ sai (ví dụ 'Vì giao thức mạng giữa các hệ thống không bảo đảm gói tin tới nơi'), hoặc dạy trong thân bài rằng mở rộng đúng một lần ra ngoài cần ghi nguyên tử cả hai phía.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "ngay khi người tiêu thụ ghi ra một cơ sở dữ liệu bên ngoài thì bảo đảm đó không còn với tới nữa",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: bảo đảm của hàng đợi không với tới, nhưng vẫn có cách đạt đúng một lần tới cơ sở dữ liệu ngoài - lưu offset/mã tin đã xử lý trong cùng giao dịch với dữ liệu, hoặc sink giao dịch hai pha. Bài nên nói rõ đây là giới hạn của lời hứa của hàng đợi, không phải bất khả thi.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph sections[5]: muốn đúng một lần tới hệ thống ngoài thì bên nhận phải ghi kết quả và dấu 'đã xử lý' nguyên tử trong cùng giao dịch - đó cũng là một dạng chống trùng ở bên nhận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì đó là mức mặc định trong cấu hình của hầu hết sản phẩm hàng đợi",
+      "loai": "quiz",
+      "vi_sao": "Chính lời giải câu mở đầu viết 'Ít nhất một lần là mức mặc định và thực tế của gần như mọi hệ thống hàng đợi', nên nhiễu này là một khẳng định bài coi là đúng; nó chỉ sai ở chỗ không trả lời 'vì sao'. Người học dễ bị đánh sai vì tin vào chính bài.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một nguyên nhân sai thật, hoặc bỏ chữ 'mặc định' khỏi explanation của câu mở đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[2].def",
+      "quote": "Có thật - nhưng chỉ trong PHẠM VI hệ thống hàng đợi đó.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không giải thích hàng đợi làm thế nào để có đúng một lần bên trong (nhà sản xuất idempotent, giao dịch ghi offset cùng kết quả), nên người học không thấy vì sao lời hứa dừng đúng ở biên. Thân bài chỉ có một callout và hai đoạn ngắn cho ý chính của bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau callout giải thích từng bước: bên trong hệ thống, ghi kết quả và xác nhận nằm trong cùng một giao dịch; ra ngoài thì không còn giao dịch chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một hệ thống có thể bảo đảm mỗi tin nhắn ảnh hưởng tới trạng thái nội bộ của nó đúng một lần.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn callout sections[4]; realWorldExample cũng không nêu hệ thống thật nào (ví dụ giao dịch Kafka, hàng đợi FIFO của SQS với cửa sổ chống trùng) nên không thêm góc nhìn. Ý 'bên nhận phải tự chịu nhận trùng' còn lặp ở paragraph, quiz[2], keyTakeaways và flow.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ sản phẩm thật và chỗ lời hứa của nó dừng lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba mức",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; cùng với 'Kết luận thực dụng' (sections[6]) đọc riêng các heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'Ba mức là ba chỗ đặt xác nhận' và 'Bên nhận phải tự chống trùng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn cuối quá tuyệt đối",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng (options[3]), nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Trích nội dung phương án thay vì vị trí.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "bài về bất biến khi lặp lại",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ dịch không kèm từ gốc idempotent/idempotency, trong khi người học sẽ gặp từ gốc trong tài liệu mọi hàng đợi.",
+      "nguon": null,
+      "de_xuat": "Viết 'bất biến khi lặp lại (idempotent)' ở lần đầu xuất hiện.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "nguồn phần dữ liệu gốc",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm từ thừa chữ, tiếng Việt không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "'từ dữ liệu gốc'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Ít nhất một lần là mức mặc định và thực tế của gần như mọi hệ thống hàng đợi - cần tra mặc định hiện hành (vd. Kafka bật enable.idempotence mặc định ở nhà sản xuất, consumer mặc định enable.auto.commit) xem 'mặc định' còn đúng không"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "hang-doi-thu-chet",
+      "noi_dung": "Bài 187 dạy rằng không giới hạn số lần giao thì tin hỏng được thử lại vô hạn - đúng nội dung nhiễu quiz[2].options[1] của bài này."
+    }
+  ],
+  "diem_manh": "Flow năm bước dùng một tin thanh toán cụ thể cho thấy chính xác chỗ lời hứa đúng một lần dừng lại, và scenario kết thúc bằng khoá chống trùng thật.",
+  "giong_van": "Câu ngắn, rõ, nhưng thân bài mỏng và nhiều heading là nhãn; một ý chính lặp ở năm vị trí."
+}

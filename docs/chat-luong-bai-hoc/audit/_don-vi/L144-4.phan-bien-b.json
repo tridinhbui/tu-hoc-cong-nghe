@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-nho-bang-doi-chieu-hoa-don-va-tien-ve",
+    "where": "sections[4].steps[2].detail",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc giả định cột tiền về là một ô trống thật trong Excel, nhưng không công cụ nào chặng này dạy lại tạo ra ô trống đó. Bước 2 là phép ghép giữ trọn bên trái, đúng như bài 8 dạy qua trình mô phỏng SQL. Ở đó dòng không có cặp mang NULL, và NULL trừ đi bất cứ gì vẫn là NULL, nên chênh lệch để trống đúng như bài nói và nhóm 'chưa thấy tiền' không rỗng. Nếu làm theo kiểu tra cứu như câu trả lời mẫu của aiLab, hàm tra trả #N/A (bài 6 dạy '#N/A là không tìm thấy'). Khi đó E ra #N/A chứ không phải số tiền hoá đơn, nên dòng đó không lẫn vào nhóm 'khác 0'. Trường hợp E = C chỉ xảy ra khi người học tự dán một ô trống thật, hoặc tự bọc IFERROR(...;0). Bài không dạy cách nào trong hai cách đó. Còn lại một chỗ thiếu chính xác nhỏ: câu mẫu aiLab ghi 'E = C − D ... trống là chưa thấy tiền', trong khi với phép tra trên bảng tính, E sẽ hiện #N/A chứ không trống. Nên ghi rõ bằng chữ là '#N/A/trống', nhưng đây không phải lỗi High làm rỗng cả một nhóm.",
+    "bang_chung": "Chạy sqlite3 với LEFT JOIN: hoá đơn HD4 không có tiền về cho ra 'HD4|4000000||', tức cột E (h.tien - s.tien) để trống chứ không ra 4000000. Mô phỏng phép tra dừng ở dòng khớp đầu tiên cho 'HD4 4000000 #N/A #N/A'. Bài 6 (tra-gia-theo-ma-hang-thay-vi-do-mat) viết: '#N/A là không tìm thấy, không phải tệp hỏng'."
+  },
+  {
+    "slug": "du-an-nho-bang-doi-chieu-hoa-don-va-tien-ve",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật, nhưng nó nằm ở câu trả lời mẫu aiLab responses[0] ('tra số tiền về theo số hoá đơn'), không nằm ở chính câu bước 2. Bước 2 cùng bước 5 ('Lệch nghĩa là còn dòng bị ghép nhân đôi') giả định phép ghép giữ trọn hoá đơn. Với phép ghép này, hoá đơn trả hai lần hoặc trả làm hai đợt sinh ra hai dòng, số dòng vượt tổng hoá đơn, và phép kiểm tổng bắt được. Còn câu trả lời mẫu mà bài đánh dấu 'good' lại dùng phép tra, và bài 9 của chính chặng dạy rằng phép tra 'dừng ở dòng khớp đầu tiên'. Theo cách đó, hoá đơn trả trùng hiện là 'khớp' và lần trả thứ hai biến mất. Hoá đơn trả hai đợt hiện là 'lệch' dù đã trả đủ. Số dòng vẫn bằng tổng hoá đơn nên phép kiểm ở bước 5 không báo gì. practicePrompt hỏi đúng tình huống trả trùng, nhưng phương pháp mẫu không làm lộ được nó. Hạ xuống Medium vì câu nguyên văn ở bước 2 vẫn đọc được theo nghĩa phép ghép (là cách đúng), và nhóm 'lệch' vẫn được gửi người có thẩm quyền xem. Dù vậy, khoản trả trùng là tiền phải hoàn cho khách và sẽ bị bỏ sót âm thầm.",
+    "bang_chung": "Dữ liệu thử gồm HD1 trả đủ, HD2 trả hai lần, HD3 trả 2 đợt mỗi đợt 1 triệu, HD4 chưa trả. LEFT JOIN cho 6 dòng so với 4 hoá đơn, phép kiểm tổng bắt được. Phép tra lấy dòng khớp đầu tiên cho 4 dòng: HD2 ra 0 (khớp, mất lần trả thứ hai), HD3 ra 1000000 (lệch dù đã trả đủ), phép kiểm tổng 4 = 4 không báo gì. Bài 9 (tra-cuu-hai-dieu-kien-cung-luc-vd-ma-hang-va-thang) viết: 'Tra cứu thông thường dừng ở dòng khớp đầu tiên'."
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-cuoi-bot-hoi-dap-cho-shop-cua-ban-kem-so-tay-van-hanh",
+    "where": "quiz[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đúng một phần về vị trí: theo lib/lesson-block-budget.ts, scenario (khối thực hành thứ hai) và feynman bị dời vào mục gập 'Học sâu hơn', còn mạch chính (lead, heading, paragraph, flow, callout, comparison, aiLab, closing) không nói tới việc nhờ người mới thử sổ tay. Nhưng nói câu hỏi chấm điểm một bước 'không được dạy' thì sai. Bước này được nêu thẳng ở bốn chỗ người học đều thấy: keyTakeaways[4] ('Nhờ một người chưa biết bot làm thử theo sổ tay trước khi bàn giao'), summary.action, application.message ('nhờ một người chưa biết bot đọc và nói họ sẽ làm gì vào thứ Hai'), cùng nhánh đúng của scenario. Thẻ tóm tắt, thẻ áp dụng và danh sách Ghi nhớ được LessonPageClient dựng trong mạch chính, ngay sau FreeRecallCard, không nằm trong mục gập. Cơ chế trong explanation ('chỗ họ vấp là chỗ sổ tay thiếu') cũng được diễn ra trong scenario: Linh đọc thử, hỏi một trường hợp sổ tay chưa ghi, và người viết phải thêm một dòng. Khuyết điểm thật chỉ là lý do không được nói thành lời trong mạch chính, nên mức High bị thổi phồng; Low là hợp lý.",
+    "bang_chung": "lib/lesson-block-budget.ts planLessonBlocks: feynman và mọi PRACTICE có i !== mainPractice vào 'deep'; mainPractice = aiLab (index 7), nên scenario (index 8) vào deep. components/LessonPageClient.tsx khoảng dòng 526-552: LessonSummaryCard, LessonApplicationCard và danh sách keyTakeaways được dựng ngoài khối blockPlan.deep. Dữ liệu bài: keyTakeaways[4], summary.action 'Viết bốn mục của sổ tay vào một trang và nhờ một người làm thử.', scenario node s2 'Sổ tay chưa ghi trường hợp này.'"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "nguoi-quan-ly-phai-hoi-gi-khi-cap-duoi-nop-ket-qua-do-ai",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong nguồn s64-c.ts dòng 1020 đáp án đúng là options[0] (correct: 0), nên 'Ba câu đầu' được viết theo vị trí đã soạn. Trong lessons-data đã cân bằng, correct = 2 và options[0] là bộ câu chất vấn 'Em có chắc không...'. Giao diện quiz bài học không xáo thêm (không có shuffle trong component bài học), nên người học thấy đúng thứ tự lessons-data: 'Ba câu đầu' chỉ vào phương án A là phương án sai. Lỗi có thật, nhưng hạ xuống Medium: phần còn lại của lời giải nêu rõ nội dung (dữ liệu an toàn, đã kiểm, ai chịu trách nhiệm), đủ để nhận ra phương án C; vả lại mỗi phương án đều là một bộ ba câu hỏi nên 'ba câu đầu' đọc lên đã mơ hồ, chứ không gọi thẳng 'phương án A'.",
+    "bang_chung": "lib/ai-work-lessons/s64-c.ts:1020-1025 options[0]='Dữ liệu nào đã đưa vào...', correct: 0; lib/lessons-data/nguoi-quan-ly-phai-hoi-gi-khi-cap-duoi-nop-ket-qua-do-ai.json quiz[0]: options[0]='Em có chắc không, em có dám ký tên bảo đảm không...', correct: 2, explanation bắt đầu 'Ba câu đầu trả lời đúng ba điều quản lý cần'."
+  },
+  {
+    "slug": "nguoi-quan-ly-phai-hoi-gi-khi-cap-duoi-nop-ket-qua-do-ai",
+    "where": "quiz[1].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi đòi câu hỏi tiếp theo HỮU ÍCH NHẤT sau lời khẳng định trống 'Em đã kiểm hết rồi ạ'. Thân bài dạy đúng đáp án đã chấm: flow sections[5] bước 'Kiểm ba con số' nói 'Chọn ba con số quan trọng nhất và hỏi nguồn', và từ 'đối chiếu' (sections[3]) được định nghĩa là đặt con số cạnh nguồn gốc, khớp với 'Em kiểm con số nào, đối chiếu nguồn nào?'. Phương án nhiễu chỉ mượn cụm 'bằng cách nào' rồi ghép với 'chỗ nào khó nhất', một câu hỏi về cảm nhận chứ không bắt người nộp chỉ ra bằng chứng; nó vẫn để họ trả lời chung chung được ('em tra lại trên mạng'). Đây là câu chọn phương án tốt nhất, nên một phương án nhiễu đúng một phần không làm khoá đáp án sai. Lời giải gọi nó là 'chung chung' thì hơi gắt nhưng vẫn bảo vệ được.",
+    "bang_chung": "sections[5].steps[2].detail: 'Chọn ba con số quan trọng nhất và hỏi nguồn.'; sections[3]: 'đối chiếu là đặt con số hoặc câu khẳng định cạnh nguồn gốc'; quiz[1].correct=3 'Em kiểm con số nào, đối chiếu nguồn nào?'"
+  },
+  {
+    "slug": "nhat-ky-dung-ai-ghi-ngan-de-truy-lai-khong-de-canh-sat",
+    "where": "sections[4].steps[4].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mẫu nhật ký mà bài dạy có đúng ba cột (sections[9] Bước 1: 'Việc gì, Công cụ nào, Ai duyệt'; câu trả lời tốt của aiLab sections[5] cũng chỉ có ba cột). Chữ 'ngày' xuất hiện trong mẫu 11 cột bị chê là quá dài, và không có ở đâu khác trong mẫu được khuyên dùng. Vì vậy 'tìm theo việc hoặc ngày' ở bước cuối mâu thuẫn với chính mẫu đó. quiz[1] còn chấm bản ghi không có ngày ('Soạn thư nhắc nợ; công cụ đã được duyệt của phòng; chị Hà duyệt') là đủ để truy lại sau sáu tháng, dù phòng 8 người soạn thư 'vài lần mỗi ngày' sẽ có nhiều dòng giống hệt nhau. Bài cùng lộ trình du-an-nho-mau-nhat-ky-va-phieu-duyet thì có cột 'thời điểm'. Lỗi có thật trong phần dạy, nhưng hạ xuống Medium: không có đáp án quiz nào bị khoá sai, và một bảng tính dùng chung thường vẫn giữ thứ tự dòng hoặc lịch sử sửa, nên ngày tháng truy được một phần dù bài không dạy điều đó.",
+    "bang_chung": "grep 'ngày' trong lessons-data của bài: chỉ có ở steps[4] ('tìm theo việc hoặc ngày'), ở bối cảnh aiLab ('vài lần mỗi ngày') và ở mẫu xấu ('Mẫu đề xuất gồm 11 cột: ngày, giờ, họ tên...'); du-an-nho-mau-nhat-ky-va-phieu-duyet.json: 'Bảng nhật ký bốn cột: người duyệt, thời điểm, mã bản, quyết định.'"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "unit": "L065-2",
+  "claims": [
+    {
+      "slug": "dashboard-va-bao-cao-tu-phuc-vu",
+      "where": "quiz[1].options[1]",
+      "quote": "Vì mỗi biểu đồ thêm vào sẽ làm tăng đáng kể thời gian tải trang của toàn bộ dashboard",
+      "claim": "Tài liệu hiệu năng của các công cụ BI (Power BI, Tableau) khuyến nghị giảm số visual mỗi trang vì mỗi visual phát sinh truy vấn / làm chậm tải trang, nên nhiễu này đúng một phần.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/power-bi-optimization",
+          "trich": "highly recommended you limit the number of visuals on a particular report page"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/directquery-model-guidance",
+          "trich": "increases the time taken to refresh the entire page"
+        },
+        {
+          "url": "https://help.tableau.com/current/pro/desktop/en-us/perf_visualization.htm",
+          "trich": "the more sheets, the longer it takes to render the visualization"
+        }
+      ],
+      "de_xuat": "Nhiễu này nêu một hệ quả có thật (Microsoft và Tableau đều khuyên bớt visual/sheet vì hiệu năng), nên một người học có kiến thức BI có thể chọn nó với lý do chính đáng. Hoặc sửa câu hỏi cho rõ là hiệu quả truyền đạt/thu hút sự chú ý (ví dụ 'kém hiệu quả trong việc giúp người xem nắm thông điệp'), hoặc thay nhiễu bằng một ngộ nhận thực sự sai (ví dụ 'Vì người xem chỉ đọc biểu đồ dạng bảng, bỏ qua các biểu đồ đồ thị'), giữ độ dài tương đương.",
+      "ghi_chu": "Power BI: trang tối ưu hoá khuyên giới hạn visual mỗi trang; với DirectQuery, mọi visual được làm mới khi mở trang và số truy vấn song song có giới hạn, nên nhiều visual thì làm mới tuần tự và chậm hơn. Tableau: càng nhiều sheet thì render càng lâu. Cụm 'đáng kể' và 'toàn bộ' phụ thuộc chế độ dữ liệu (Import có bộ nhớ đệm nhẹ hơn DirectQuery), nên đây là đúng một phần chứ không tuyệt đối. Không tra được Looker vì đã hết hạn mức tìm kiếm; hai nguồn chính thức trên đã đủ cho kết luận."
+    }
+  ]
+}

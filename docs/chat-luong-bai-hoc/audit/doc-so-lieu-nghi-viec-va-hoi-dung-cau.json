@@ -1,0 +1,134 @@
+{
+  "slug": "doc-so-lieu-nghi-viec-va-hoi-dung-cau",
+  "id": 2018,
+  "unit": "L083-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Nguyên tệp là gửi dữ liệu người thật ra ngoài",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngụ ý bảng đã bỏ họ tên không còn là dữ liệu người thật. Trong công ty 80 người, phòng + tháng + thâm niên + lý do (vd. 3 người cùng cửa hàng Quận 7 nghỉ tháng 9) vẫn chỉ ra từng người; keyTakeaways[3] cũng chỉ nói 'Bỏ họ tên và lương'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ bảng bỏ tên vẫn là dữ liệu cá nhân: gộp thâm niên thành khoảng, chỉ dùng công cụ đã duyệt; dẫn sang bài về ghép mảnh dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một tháng tăng cao chưa phải một xu hướng",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói một cột cao chưa phải xu hướng, nhưng kịch bản bad_wait lại gọi cùng dữ kiện là 'tín hiệu rõ ràng' và comparison để ngỏ 'tín hiệu thật hay ... trùng hợp'. Bài không giải thích cách phân biệt (5 người so với mức nền 1-2, ba người dồn vào một cửa hàng) nên hai thông điệp dễ đọc thành mâu thuẫn; cơ chế nhóm nhỏ dao động mạnh chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn nối: không kết luận nguyên nhân, nhưng 5 so với mức nền 1-2 và ba người cùng nơi đủ để điều tra ngay - phân biệt 'chưa đủ để kết luận' với 'đủ để hỏi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Đếm bằng bảng, viết \"Đã biết\" và \"Chưa biết\", rồi hỏi người biết chuyện trước khi kết luận.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp summary.formula và keyTakeaways[2]; whyItMatters ('bảng số cho biết ai nghỉ chứ hiếm khi cho biết vì sao'), keyTakeaways[0] và summary.keyIdea cũng cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm hệ quả (một suy đoán trình như sự thật có thể thành quyết định tăng lương toàn công ty).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Bảng danh sách nghỉ việc chỉ chứa dữ kiện đếm được: số người, phòng, thời điểm, quân số.",
+      "loai": "ky-thuat",
+      "vi_sao": "Danh sách người nghỉ không chứa quân số; muốn có 'tỷ lệ so với quân số' ở đáp án đúng phải thêm bảng quân số. Câu hỏi chỉ nói đưa AI 'bảng danh sách nghỉ việc theo phòng và tháng'.",
+      "nguon": null,
+      "de_xuat": "Thêm quân số vào dữ kiện câu hỏi, hoặc bỏ 'tỷ lệ so với quân số' khỏi đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "1/8 thành 2/8 là 12,5% lên 25%",
+      "loai": "ky-thuat",
+      "vi_sao": "Giả định phòng vẫn 8 người sau khi tháng trước đã có 1 người nghỉ; nếu chưa tuyển bù thì tháng này là 2/7 ≈ 28,6%.",
+      "nguon": null,
+      "de_xuat": "Ghi 'phòng vẫn 8 người do đã tuyển bù' hoặc dùng quân số bình quân.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Thâm niên trung bình của những người đã nghỉ trong quý",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nói mục này đếm được từ bảng, nhưng bảng ở câu mở đầu chỉ theo phòng và tháng; nếu không có cột thâm niên thì mục này cũng thuộc 'Chưa biết'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ bảng có cột thâm niên trong câu hỏi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "mỗi cột là số người nghỉ chia cho quân số đầu tháng",
+      "loai": "ky-thuat",
+      "vi_sao": "Mọi cột đều chia cho 80 dù quân số giảm khi có người nghỉ; cách tính phổ biến là chia cho quân số bình quân. Các số 1,3 / 2,5 / 6,3 đúng với 1, 2, 5 trên 80.",
+      "nguon": null,
+      "de_xuat": "Ghi 'giả định quân số giữ 80 nhờ tuyển bù' trong caption.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Ngày mai, hãy nhớ xem sếp hoặc đồng nghiệp có hỏi thêm câu nào thuộc mục \"Chưa biết\".",
+      "loai": "bien-tap",
+      "vi_sao": "Câu không tự nhiên, việc cần làm không rõ.",
+      "nguon": null,
+      "de_xuat": "Viết 'Ghi lại các câu sếp hỏi thêm; câu nào rơi vào \"Chưa biết\" là dữ liệu cần thu tiếp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].data",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 1/80=1,25%≈1,3; 2/80=2,5; 5/80=6,25%≈6,3 - khớp chart và realWorldExample 'khoảng 6,3%'."
+    },
+    {
+      "where": "quiz[1].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "1/8=12,5%, 2/8=25% đúng với giả định quân số 8."
+    },
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise nào để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bỏ họ tên và lương giảm rủi ro lộ dữ liệu cá nhân, mà câu trả lời vẫn tốt. — Theo Luật Bảo vệ dữ liệu cá nhân 2025 (hiệu lực 1/1/2026), bảng nghỉ việc đã bỏ họ tên nhưng còn phòng, tháng, thâm niên, lý do có còn là dữ liệu cá nhân (đã khử nhận dạng một phần) cần công cụ được duyệt không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tach-ten-so-dien-thoai-ma-khach-du-lieu-nao-ghep-lai-duoc",
+      "noi_dung": "Bài kia dạy 'Xoá cột họ tên chưa biến bảng thành vô danh'; quiz[3] bài này coi bảng bỏ tên giữ phòng/tháng/thâm niên là không còn 'dữ liệu người thật'. Không trái hẳn (bài này có callout dùng công cụ đã duyệt) nhưng lời giải đơn giản hoá."
+    }
+  ],
+  "diem_manh": "Biểu đồ 9 tháng với số liệu tính đúng và aiLab soát câu AI bịa ('nhiều năm', 'lương thấp hơn 15%') luyện đúng kỹ năng tách đếm khỏi đoán.",
+  "giong_van": "Câu ngắn, rõ, giọng đồng nghiệp; heading là mệnh đề nhưng chỉ có hai, mạch chủ yếu dựa vào khối."
+}

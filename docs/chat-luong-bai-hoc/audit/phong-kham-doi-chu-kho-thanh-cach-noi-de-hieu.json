@@ -1,0 +1,106 @@
+{
+  "slug": "phong-kham-doi-chu-kho-thanh-cach-noi-de-hieu",
+  "id": 2186,
+  "unit": "L100-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].responses[0].text",
+      "quote": "Huỷ sau 24 giờ: phòng khám có thể thu phí theo bảng giá hiện hành.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu gốc 'huỷ sau thời hạn này' nghĩa là huỷ khi đã quá mốc 24 giờ trước giờ hẹn (còn dưới 24 giờ). 'Huỷ sau 24 giờ' đọc được là 'huỷ sau 24 giờ kể từ lúc đặt'. Chính bản mẫu 'tốt' tạo ra loại lệch nghĩa bài dạy phải bắt, trong khi ghi chú ngay dưới tự khen 'Giữ đủ mốc 24 giờ'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Huỷ trước giờ hẹn ít nhất 24 giờ: ...' và 'Huỷ khi còn chưa tới 24 giờ trước giờ hẹn: ...', và nêu ngay trong bài rằng mốc thời gian phải nói rõ tính từ đâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "AI viết lại rất trôi, và đúng vì trôi nên bạn dễ tin.",
+      "loai": "su-pham",
+      "vi_sao": "Toàn thân bài chỉ có một heading và một paragraph. Cơ chế chỉ được nêu: không giải thích vì sao lệnh 'ngắn/đơn giản' khiến mô hình nén mất mệnh đề phụ, và không dạy cách nhận diện các từ mang điều kiện ('trừ khi', 'nếu', 'chỉ khi', 'có thể' so với 'sẽ') - thứ người học phải gạch khi đối chiếu.",
+      "nguon": null,
+      "de_xuat": "Thêm sau paragraph này một paragraph giải thích vì sao bản rút gọn hay mất điều kiện và một danh sách ngắn các từ báo hiệu điều kiện/ngoại lệ cần gạch; thêm heading mệnh đề cho nửa sau bài (soát, duyệt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Dễ hiểu là mục tiêu; giữ nguyên nghĩa là điều kiện.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn keyTakeaways[0] 'Dễ hiểu là mục tiêu, giữ nguyên nghĩa là điều kiện bắt buộc.' và cùng ý với summary.keyIdea; closing không thêm góc nhìn nào (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ: câu dễ đọc nhất thường là câu đã bỏ bớt điều kiện, nên càng trôi càng phải soát.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Câu chào 'Xin chào quý khách' ở đầu tờ",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu 'câu chào' và 'Dòng ghi giờ mở cửa của phòng khám' không phải sai lầm thật nào của người học (AGENTS.md luật 3); câu hỏi thành chọn giữa hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, ví dụ 'Mục giải thích quy trình khám, vì dài nhất trên tờ' hoặc 'Mục ghi chú bằng chữ nhỏ cuối tờ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Viết lại thành câu ngắn, giữ mọi điều kiện, con số, ngày tháng, và đánh dấu chỗ bạn không chắc",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 94 ký tự, ba nhiễu 50-62: là phương án dài nhất duy nhất, ngoài dải ±20% (AGENTS.md luật 6). Chọn phương án dài nhất là trúng.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng chính sai lầm của nó (ví dụ lời dặn 'giữ ý chính, được gộp các điều kiện giống nhau cho gọn'), không cắt đáp án đúng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Giống như bạn kể lại cho bà một bản hợp đồng thuê nhà",
+      "loai": "su-pham",
+      "vi_sao": "Hình ảnh trực giác duy nhất của bài nằm trong khối feynman, mà khối này hiển thị trong mục gập 'Học sâu hơn' ở cuối; phần lớn người học vào thẳng heading mà không có trực giác.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh (được đổi cách nói, không được bỏ tiền cọc và ngày trả nhà) vào lead hoặc paragraph đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Trả lại điều kiện 24 giờ vì bản mới bỏ mất nó",
+      "loai": "quiz",
+      "vi_sao": "openingOptions và practicePrompt đều đặt đáp án ở vị trí 0 (hai trường này không bị đảo khi dựng), và đáp án practicePrompt là phương án ngắn nhất duy nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi vị trí đáp án ở một trong hai trường và kéo dài nhiễu ngắn nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong question; đã đọc mọi khối và kiểm phép tính trong phương án."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài bám đúng một tình huống quầy lễ tân với aiLab dùng chính câu điều khoản thật và scenario có ngoại lệ 'trừ mục 3', nên người học thấy rõ một chữ bị bỏ đổi nghĩa ra sao.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài chỉ có một heading nên đọc lead + heading + closing nghe như khung chứ chưa thành mạch lập luận."
+}

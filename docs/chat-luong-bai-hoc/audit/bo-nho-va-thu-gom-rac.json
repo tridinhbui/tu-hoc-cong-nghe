@@ -1,0 +1,127 @@
+{
+  "slug": "bo-nho-va-thu-gom-rac",
+  "id": 146,
+  "unit": "L009-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lượng rác phải dọn không đổi, chỉ có nhịp trả chi phí là đổi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với chính mô hình bài dạy. Bài nói bộ thu gom 'phải duyệt qua những gì còn sống' và 'chỉ cần bỏ qua' đối tượng chết, nên chi phí một lần dọn tỷ lệ với lượng đối tượng sống chứ không với lượng rác. Vùng nhớ lớn hơn không làm tăng lượng đối tượng sống, nhưng làm giảm số lần dọn, nên tổng công việc thu gom giảm chứ không giữ nguyên. Cùng khẳng định lặp ở sections[6].text ('chỉ đổi nhịp trả chi phí, không đổi lượng việc') và nút scenario 'bigger' ('mỗi lần dừng dài hơn vì có nhiều thứ hơn phải duyệt'). Người học sẽ gạt bỏ việc tăng heap, vốn là cách chỉnh hợp lệ và phổ biến.",
+      "nguon": null,
+      "de_xuat": "Viết lại: tăng vùng nhớ giảm số lần dọn và thường giảm tổng chi phí thu gom; nó không chữa được việc đối tượng sống quá nhiều hay lần dọn toàn bộ vùng nhớ cũ dài. Giữ thông điệp 'ít rác hơn ở đường nóng' như cách bền nhất, không phải cách duy nhất.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Chuyển bộ thu gom sang một chế độ cấu hình khác",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng. Chuyển sang bộ thu gom đồng thời có khoảng dừng thấp (ZGC, Shenandoah trên JVM) cắt khoảng dừng xuống cỡ mili giây trở xuống - giảm trực tiếp ảnh hưởng lên độ trễ phân vị cao, là thứ câu hỏi hỏi. Explanation tự thừa nhận các cách này 'đổi ... độ dài của lần dừng', mà độ dài lần dừng chính là ảnh hưởng tới người dùng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'cách nào giảm lượng việc bộ thu gom phải làm', hoặc thay nhiễu bằng một sai lầm thật (vd. 'Gọi thu gom rác thủ công sau mỗi yêu cầu').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].right.text",
+      "quote": "Bị duyệt lại ở mỗi vòng dọn, nên chi phí được trả nhiều lần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá và không báo trước. Ở bộ thu gom theo thế hệ (JVM, .NET, V8), đối tượng sống dai được thăng lên vùng cũ và không bị duyệt lại ở mỗi lần dọn vùng trẻ; chi phí thật là bị sao chép vài lần trước khi thăng hạng và làm vùng cũ đầy dần. Bài cũng không nêu khái niệm thu gom theo thế hệ, dù khẳng định 'đối tượng chết sớm gần như miễn phí' dựa vào nó. keyTakeaways[3] còn viết 'vì chúng bị dọn nhiều lần' - đối tượng còn sống thì không bị dọn.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph về giả thuyết thế hệ (generational hypothesis): vùng trẻ dọn thường, đối tượng sống sót bị chép rồi thăng hạng; sửa keyTakeaways[3] thành 'bị duyệt và sao chép nhiều lần'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].hints[1]",
+      "quote": "trung bình chỉ nhích nhẹ",
+      "loai": "ky-thuat",
+      "vi_sao": "Chính bài tập cho trung bình đi từ 12 ms lên 16,16 ms, tăng khoảng 35% - không phải 'nhích nhẹ', và nó làm yếu đúng luận điểm 'thu gom rác không hiện ở thời gian trung bình'. Bài tập dùng 2% yêu cầu chậm trong khi thân bài và kịch bản nói 'một phần trăm'.",
+      "nguon": null,
+      "de_xuat": "Dùng 1 yêu cầu chậm trong 1.000 (hoặc 10 trong 1.000) để trung bình gần như không đổi, và sửa gợi ý cho khớp con số in ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì nó thường chỉ là việc dịch một con trỏ đi về phía trước",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với bộ thu gom sao chép/nén (JVM, .NET, V8), nhưng bài không nói giới hạn đó. Bài tập viết bằng Python, nơi CPython chủ yếu đếm tham chiếu và giải phóng ngay, cấp phát qua pymalloc chứ không phải dịch con trỏ; Go có bộ thu gom đồng thời, không theo thế hệ. Người học dễ áp mô hình này cho mọi ngôn ngữ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong sections[2]: mô hình này mô tả bộ thu gom theo thế hệ kiểu JVM/.NET/V8; CPython và Go khác ở những điểm nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "chứ không lặp lại theo nhịp đều đặn như vậy",
+      "loai": "ky-thuat",
+      "vi_sao": "Phương án 'Bộ nhớ đệm hết hạn theo chu kỳ' (openingOptions[3]) chính là một nguyên nhân lặp theo nhịp đều khi TTL cố định, nên lời giải bác nó bằng lý do không đúng. Câu hỏi có 'khả dĩ nhất' nên đáp án vẫn đứng, nhưng lý do phân biệt phải là đặc điểm khác (yêu cầu bị chậm là bất kỳ yêu cầu nào, không gắn một khoá).",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: hết hạn bộ đệm cũng có nhịp, nhưng nó đánh vào yêu cầu chạm đúng khoá đó; thu gom rác đánh vào bất kỳ yêu cầu nào đang chạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].task",
+      "quote": "p99, là phần tử thứ 99 sau khi sắp xếp tăng dần",
+      "loai": "quiz",
+      "vi_sao": "Bài tập là sửa một ký tự: đề nói 'phần tử thứ 99' và gợi ý một nói thẳng 'nằm ở chỉ số 98'. Không có câu quiz nào đọc mã hay nhật ký thu gom rác.",
+      "nguon": null,
+      "de_xuat": "Cho dữ liệu chưa sắp xếp và kích thước khác 100 để người học phải tự tính chỉ số theo công thức hạng gần nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Vài yêu cầu chậm hai trăm mili giây trong hàng nghìn yêu cầu nhanh gần như không dịch được trung bình.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp gần nguyên văn ở quiz[0].explanation và nút scenario 'average'; flow (sections[8]) chép lại paragraph và comparison ('Bộ nhớ đệm giữ mọi thứ mãi mãi', 'dịch một con trỏ'). Heading 'Sửa ở đâu' là nhãn chứ không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Viết lại flow để thêm thông tin mới (vd. vùng trẻ/vùng cũ), đổi heading thành mệnh đề như 'Giảm rác, đừng dời hoá đơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: in p99: 12, trượt expectedOutput."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 'trung binh: 16.16' / 'p99: 210'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cap-phat-bo-nho-va-ap-luc-thu-gom-rac",
+      "noi_dung": "Bài 1412 dạy mô hình thế hệ: đối tượng sống sót bị sao chép rồi thăng hạng, và nhóm đối tượng dùng lại có thể làm áp lực thu gom tệ hơn; bài 146 nói đối tượng sống dai 'bị duyệt lại ở mỗi vòng dọn' và khuyên 'dùng lại vùng đệm' không kèm điều kiện."
+    }
+  ],
+  "diem_manh": "Kịch bản và bài tập cho thấy đúng hiện tượng người học sẽ gặp: trung bình phẳng trong khi phân vị cao gợn theo nhịp thu gom.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng một câu về phân vị lặp ở ba nơi và flow chép lại thân bài thay vì thêm cơ chế."
+}

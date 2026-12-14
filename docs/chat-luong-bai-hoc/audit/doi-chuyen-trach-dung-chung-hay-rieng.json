@@ -1,0 +1,133 @@
+{
+  "slug": "doi-chuyen-trach-dung-chung-hay-rieng",
+  "id": 1287,
+  "unit": "L053-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "nếu nhu cầu tới theo đợt thì đội chung vừa quá tải lúc dồn vừa rảnh lúc im",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá ngược với lý thuyết hàng đợi: gộp năng lực (pooling) giảm thời gian chờ chính khi nhu cầu biến động mà các đợt KHÔNG trùng nhau giữa các sản phẩm; đội chung chỉ quá tải khi các đợt dồn cùng lúc (scenario phải dựng \"ba đội ra mắt cùng tháng\"). Bài không nêu điều kiện tương quan, cũng không nêu mức tận dụng cao làm thời gian chờ tăng phi tuyến - người học có thể bỏ đội chung đúng ở chỗ nó tốt nhất.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ cơ chế: thời gian chờ tăng phi tuyến khi tận dụng gần 100%, và đội chung hỏng khi các đợt nhu cầu trùng nhau; khi chúng lệch nhau thì gộp lại giảm chờ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Việc các đội sản phẩm mất dần khả năng tự làm những việc đó",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi \"Chi phí thật... là gì?\" không giới hạn \"trực tiếp\", trong khi lời giải tự nhận hai nhiễu \"Sự phụ thuộc…\" và \"Việc các đội…\" là \"hậu quả thật\": nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi (\"chi phí trực tiếp, bị bỏ khỏi bảng tính\") hoặc thay hai nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Thời gian xử lý trung bình mỗi yêu cầu của đội chung tăng lên",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu cũng đúng: application của chính bài bảo đo \"từ lúc một đội sản phẩm gửi yêu cầu tới lúc việc đó xong\" làm chi phí thật; thời gian xử lý tăng là dấu hiệu điểm nghẽn trực tiếp. Câu hỏi \"Dấu hiệu nào\" không giới hạn, còn lời giải chỉ nói đáp án là \"bằng chứng mạnh nhất\".",
+      "nguon": null,
+      "de_xuat": "Hỏi \"bằng chứng mạnh nhất\" và giải thích vì sao số liệu do đội chung báo cáo yếu hơn, hoặc thay nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Một cam kết về thời gian chờ, và một đường đi vòng khi cam kết đó không giữ được",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm \"cam kết thời gian chờ\" và \"đường đi vòng\" chỉ xuất hiện ở closing (và keyTakeaways), không có trong thân bài; đáp án cũng là phương án dài nhất. Hai nhiễu \"quy trình rõ ràng để gửi yêu cầu\" và \"cơ chế ưu tiên\" cũng là thứ nên đi kèm, lời giải không nói chúng sai.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn dạy cam kết thời gian chờ + đường đi vòng vào thân bài trước scenario sẽ dời chỉ số khối thực hành - nên đặt sau scenario hoặc trong đoạn \"Lựa chọn thứ ba\"; giới hạn câu hỏi thành \"thiếu thứ gì thì đội sản phẩm tự đi vòng\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Khi năng lực đó đòi hỏi chuyên môn sâu mà tất cả các cả đội từng sản phẩm hoàn toàn không có",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải tự nhận \"cả ba đều đúng ở một mức nào đó\" trong khi câu hỏi \"Khi nào...\" không giới hạn: nhiễu cũng đúng. Thêm lỗi chữ \"tất cả các cả đội\" và phương án bị độn dài.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi thành \"điều kiện quyết định\", sửa \"tất cả các cả đội\" thành \"các đội\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Quyết định này quyết định tốc độ của mọi đội sản phẩm, và nó thường được đưa ra dựa trên chi phí nhân sự - con số duy nhất dễ đo trong cả bài toán.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead trùng nguyên văn; summary.commonMistake lặp lại vế cuối; realWorldExample chép lại đoạn sections[5] (\"tránh được thời gian chờ mà vẫn giữ được chiều sâu chuyên môn\") và quiz[2].explanation chép tiếp - không có ví dụ thật nào.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead bằng một tình huống, thay realWorldExample bằng một ví dụ cụ thể (vd. kỹ sư bảo mật nhúng theo đợt ra mắt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Câu hỏi quyết định",
+      "loai": "su-pham",
+      "vi_sao": "Ba heading (\"Câu hỏi quyết định\", \"Chi phí không có hoá đơn\", \"Lựa chọn thứ ba\") là nhãn, mỗi heading chỉ đỡ một khối; cơ chế cả bài nằm trong một callout hai câu. Bài \"Khó\" nhưng không có bước giải thích vì sao thời gian chờ sinh ra.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và thêm ≥ 2 đoạn nối giải thích cơ chế hàng chờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].right.text",
+      "quote": "cùng lý do với chi phí phối hợp",
+      "loai": "su-pham",
+      "vi_sao": "Dựa vào khái niệm \"chi phí phối hợp\" chưa dạy trong bài và các bài lân cận (1280-1289); bài dạy nó là chi-phi-phoi-hop-giua-nhieu-doi (id 1752). quiz[1].explanation cũng dựa vào nó.",
+      "nguon": null,
+      "de_xuat": "Giải thích ngắn tại chỗ hoặc bỏ tham chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Cho phép đội sản phẩm tự làm với một bộ quy tắc, giữ đội chung cho việc khó",
+      "loai": "su-pham",
+      "vi_sao": "Mô hình tự làm kèm bộ quy tắc không được dạy trong thân bài (bài dạy nhúng người); phương án nhúng người của chính bài không có mặt, còn \"Bổ sung người cho đội chung\" là cách sửa hợp lệ khi tận dụng quá cao.",
+      "nguon": null,
+      "de_xuat": "Nối đáp án với \"đường đi vòng\" đã dạy, hoặc dạy mô hình tự phục vụ trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].rows[2][1]",
+      "quote": "Lương như đội chung, không tốn thêm",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhúng người với cùng số người không tránh được chờ khi các đợt trùng nhau (đúng tình huống ba đội ra mắt cùng tháng); bài nói nó \"tránh được thời gian chờ\" vô điều kiện.",
+      "nguon": null,
+      "de_xuat": "Nêu giới hạn: nhúng chỉ giúp khi các đợt lệch nhau hoặc khi có đủ người cho các đợt trùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý trung tâm sắc - chi phí thật của đội chung là thời gian chờ không có hoá đơn - được đưa vào scenario có nhánh tài chính phản đối rất thực tế.",
+  "giong_van": "Câu ngắn và rõ, nhưng dùng chữ IN HOA để nhấn thay cho lập luận, heading là nhãn, và nhiều câu lặp nguyên văn giữa các trường."
+}

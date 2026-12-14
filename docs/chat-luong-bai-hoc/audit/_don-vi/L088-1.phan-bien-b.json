@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "kiem-tra-loi-giao-viec-mo-ho",
+    "where": "sections[6].steps[2].detail",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc cho rằng chỗ thiếu thông tin thì không có chữ nào để trích. Thực ra mọi chỗ thiếu mà chính bài coi là có thật đều neo vào một cụm chữ trong tin nhắn: Chỗ 2 trích 'báo cáo tồn kho' (thiếu kho nào, ngày nào), Chỗ 4 trích 'gửi anh Nam xem' (thiếu ai duyệt, đúng hàng feynman 'Không ghi ai duyệt'), Chỗ 1 trích 'sớm'/'gấp', đáp án practicePrompt trích 'khách', 'mới' và 'gửi' (gửi lúc nào). Bước liền trước của flow (steps[1]) yêu cầu AI trích đúng chữ trong tin nhắn, và các chỗ thiếu được trích theo cách đó. Nên người học làm theo flow không bỏ mất loại chỗ thiếu. Chỗ 6 không trích một cụm gây hai cách hiểu nào; nó khẳng định một suy diễn ('chắc chắn thuộc bộ phận kho vận') mà không có chữ nào trong tin nhắn đỡ, nên quy tắc vẫn bắt được. Callout bổ sung cho flow chứ không mâu thuẫn: cả hai cùng nói lời khẳng định ngoài tin nhắn phải kiểm. Chỉ còn một điểm nhỏ: vế 'trích được là chỗ có thật' nói tuyệt đối, trong khi vế sau đã rào 'thường là'. Có thể viết chặt hơn thành 'trích được chữ gây hai cách hiểu'. Đây là chuyện câu chữ ở mức Low, không phải lỗi High.",
+    "bang_chung": "lib/lessons-data/kiem-tra-loi-giao-viec-mo-ho.json: aiLab segments Chỗ 2 \"'báo cáo tồn kho' chưa nói kho nào và tính đến ngày nào\", Chỗ 4 \"'gửi anh Nam xem' chưa nói anh Nam chỉ đọc hay là người duyệt\"; flow steps[1].detail \"Yêu cầu nó trích đúng chữ trong tin nhắn\"; practicePrompt options[0] \"'Khách' là khách nào, 'mới' là bản nào, gửi lúc nào\""
+  },
+  {
+    "slug": "nhan-viec-gap-luc-dang-ban",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã kiểm trong tệp dựng sẵn: correct = 3, options[3] = 'Nếu làm việc này thì em lùi việc A sang thứ Hai, anh chọn giúp em', còn options[0] = 'Em sẽ cố hết sức, nếu chậm thì mong anh thông cảm giúp em'. Lời giải mở đầu bằng 'Câu đầu cho sếp thấy cái giá...', tức gọi đáp án theo vị trí soạn gốc (đáp án đứng đầu), và vị trí đó không còn sau khi balanceLessonQuizzes xáo thứ tự. Người học thấy 'câu đầu' là phương án 'cố hết sức', đúng phương án câu cuối của lời giải chê. Vậy lời giải tự mâu thuẫn trên màn hình. Lỗi có thật. Hạ xuống Medium vì khoá đáp án vẫn đúng, không ai bị chấm sai, và nội dung của câu đầu lời giải ('cái giá của lựa chọn', 'trao quyền chọn') vẫn đủ để người đọc kỹ nhận ra phương án 'lùi việc A... anh chọn'. Sửa: thay 'Câu đầu' bằng tên nội dung, ví dụ 'Nói rõ lùi việc A và để sếp chọn'.",
+    "bang_chung": "python3 đọc lib/lessons-data/nhan-viec-gap-luc-dang-ban.json quiz[1]: correct=3; options[0]='Em sẽ cố hết sức, nếu chậm thì mong anh thông cảm giúp em'; explanation bắt đầu 'Câu đầu cho sếp thấy cái giá của lựa chọn'. Nguồn soạn: lib/ai-work-lessons/s33-a.ts:653"
+  }
+]

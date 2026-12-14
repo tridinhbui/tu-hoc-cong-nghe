@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "xac-thuc-va-mat-khau",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài dạy tuyệt đối 'không đặt giới hạn tối đa', 'không mang lại lợi ích nào', 'nên được gỡ' (explanation mở đầu, keyTakeaways[3], application.message, comparison right, aiLab segments[2] không gắn error). Nguồn chính thống ngược lại: OWASP khuyên đặt trần hợp lý (>=64) và cảnh báo DoS với mật khẩu dài; NIST chỉ yêu cầu cho phép ít nhất 64 ký tự; Django từng vá CVE-2013-1443 bằng trần 4096 byte. Câu 'chỉ chặn người đang cố làm điều đúng' sai: trần chặn cả DoS. Đáp án được key (A: trần cản mật khẩu dài mạnh) vẫn là phương án tốt nhất nên không chấm sai người học; lỗi nằm ở thông điệp dạy và lời khuyên hành động, vì vậy hạ xuống Medium thay vì High.",
+    "bang_chung": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html : 'Implement a reasonable maximum password length, at least 64 characters.' | https://pages.nist.gov/800-63-4/sp800-63b.html : 'SHOULD permit a maximum password length of at least 64 characters' | https://www.djangoproject.com/weblog/2013/sep/15/security/ : 'denial-of-service attacks through repeated submission of large passwords' (CVE-2013-1443, 4096 bytes)"
+  },
+  {
+    "slug": "xac-thuc-va-mat-khau",
+    "where": "quiz[3].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Yếu tố thứ hai bảo vệ trước điều gì?'. Mật khẩu ngắn dễ đoán bị đoán ra thì kẻ tấn công vẫn thiếu yếu tố thứ hai - đúng cơ chế bài dạy ở flow sections[6].steps[4] 'Yếu tố thứ hai làm mật khẩu đúng chưa đủ để vào'. Phương án C là một trường hợp con của phương án được key B (mật khẩu đã bị kẻ tấn công biết, bằng lộ hay đoán), nên là phát biểu đúng chứ không phải lầm tưởng. explanation chỉ bác phương án D (phiên bị đánh cắp), không bác C. B vẫn là đáp án bao quát nhất nên người hiểu bài thường chọn được, vì vậy Medium thay vì High.",
+    "bang_chung": "Bài: flow steps[4].detail 'Yếu tố thứ hai làm mật khẩu đúng chưa đủ để vào'; quiz[3].explanation chỉ nhắc 'Phiên bị đánh cắp sau khi đăng nhập là một vấn đề khác', không đề cập mật khẩu dễ đoán."
+  },
+  {
+    "slug": "xac-thuc-va-mat-khau",
+    "where": "quiz[2].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "explanation câu này mở đầu bằng chính sự kiện của phương án nhiễu C ('Mật khẩu được băm trước khi lưu nên độ dài đầu vào không ảnh hưởng tới dung lượng lưu trữ') và dùng nó làm lý lẽ chống trần, nên người chọn C có cơ sở từ chính lời giải. Về logic chặt, 'không có lý do lưu trữ để đặt trần' khác 'lý do không nên đặt trần', nên A vẫn là đáp án tốt hơn - đây là mơ hồ chứ không phải key sai. Đã kiểm: thân bài 122 (sections, flow, aiLab, comparison, explanation mở đầu) không có chữ 'băm' nào; khái niệm băm chỉ được dạy ở bài 124 'luu-mat-khau-dung-cach'. Thêm nữa, với bcrypt/PBKDF2 độ dài đầu vào có ảnh hưởng (cắt 72 byte, chi phí băm) nên lời giải còn đơn giản hoá.",
+    "bang_chung": "python3 đọc lib/lessons-data/xac-thuc-va-mat-khau.json: 'băm' chỉ xuất hiện ở quiz[2].options[2] và quiz[2].explanation; id 124 = luu-mat-khau-dung-cach 'Lưu mật khẩu: giả định cơ sở dữ liệu sẽ bị lấy'."
+  },
+  {
+    "slug": "phien-dang-nhap-va-ma-thong-bao",
+    "where": "quiz[0].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Thân bài khẳng định nhất quán mã phiên mang quyền ngang mật khẩu: whyItMatters 'tương đương mật khẩu về mặt quyền hạn', paragraph 'có quyền ngang bí mật thứ nhất', flow steps[3] 'Bí mật thứ hai này có quyền ngang mật khẩu', keyTakeaways[0]. Bước kiểm lại cho thao tác nhạy cảm (flow steps[4]) là một biện pháp phòng thủ bổ sung bạn chọn thêm, không phải bản chất của phiên; phương án B ('một phần quyền, tuỳ cấu hình') chính là lầm tưởng đánh giá thấp mã phiên mà bài muốn bác. Người hiểu bài sẽ chọn D. Có một sắc thái nhỏ (re-auth làm phiên bị đánh cắp yếu hơn trên vài thao tác) nên ghi Low nếu muốn làm rõ lời giải.",
+    "bang_chung": "Bài: flow steps[3].detail 'Bí mật thứ hai này có quyền ngang mật khẩu'; paragraph 'tạo ra một bí mật thứ hai có quyền ngang bí mật thứ nhất'."
+  }
+]

@@ -1,0 +1,121 @@
+{
+  "slug": "nhan-bao-cao-lo-hong",
+  "id": 137,
+  "unit": "L007-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao nên cảm ơn cả những báo cáo không hợp lệ?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không có câu nào nói về báo cáo không hợp lệ hay việc cảm ơn chúng; ý này chỉ xuất hiện ở keyTakeaways. Người học bị hỏi một lập luận chưa được dạy.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout sections[5] hoặc flow.steps[2].detail bằng một câu: báo cáo không hợp lệ vẫn được cảm ơn và giải thích vì sao không phải lỗ hổng, vì người bị đối xử lạnh sẽ không báo lần sau.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì việc xác minh của chính bạn cũng có thể sai trong một số trường hợp",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu cũng đúng: báo cáo bị đội nội bộ đánh giá không hợp lệ rồi hoá ra là thật là chuyện có thật, và đó là một lý do chính đáng để giữ quan hệ tốt với người báo. Câu hỏi 'Vì sao nên...' không giới hạn 'chủ yếu', nên người hiểu bài bảo vệ được phương án này; lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật nhưng sai rõ (ví dụ 'Vì cảm ơn được coi là đã chấp nhận trả thưởng'), hoặc sửa câu hỏi thành 'lý do chính' và lời giải nói vì sao xác minh sai chỉ là lý do phụ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Có một quy ước đặt tệp mô tả cách liên hệ về bảo mật ở một đường dẫn cố định trên tên miền.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế không nêu tên quy ước (security.txt, RFC 9116, đường dẫn /.well-known/security.txt), nên người học không tra được và không làm được việc mà bài bảo 'tốn mười phút'. Bài cũng không có thuật ngữ gốc nào: vulnerability disclosure policy, safe harbor, coordinated disclosure, bug bounty.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ security.txt (RFC 9116) và đường dẫn /.well-known/security.txt, kèm một ví dụ vài dòng (Contact, Expires, Policy) trong khối code language text; giữ thuật ngữ Anh cạnh từ Việt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "cùng vài dòng nói rằng bạn sẽ xử lý công bằng với người báo cáo có thiện chí, đã gỡ được hai rào cản lớn nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không nói cam kết không truy cứu cần phạm vi (hệ thống nào được thử, không được lấy hay giữ dữ liệu người khác, không gây gián đoạn) và rằng cam kết của công ty không ràng buộc cơ quan pháp luật hay bên thứ ba. Thiếu giới hạn này, người viết chính sách dễ viết một cam kết vô điều kiện.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[4]: nêu ba thành phần tối thiểu của một chính sách tiếp nhận (địa chỉ, phạm vi được phép thử, cam kết safe harbor có điều kiện) và giới hạn của cam kết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[3]",
+      "quote": "Họ bán thông tin ấy đi - kết cục tệ nhất, và cũng ít phổ biến nhất.",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định tần suất không có nguồn; không chắc đúng và không cần cho lập luận của bài.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế 'ít phổ biến nhất' hoặc dẫn nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cửa mở tốn rất ít",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có hai heading và mạch dừng ở 'cần một địa chỉ'. Không có phần nào giải thích quy trình sau khi nhận (phân loại mức độ, mốc thời gian, công bố phối hợp, ghi nhận người báo) dù flow nhắc tới; phần cơ chế nằm trong một paragraph duy nhất.",
+      "nguon": null,
+      "de_xuat": "Làm giàu flow.steps[].detail bằng mốc thời gian thường gặp và lý do của từng bước, hoặc thay list sections[2] bằng paragraph giải thích vì sao im lặng đẩy người báo sang công bố.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Bạn không chọn được ai tìm ra lỗ hổng của mình. Bạn chỉ chọn được việc họ có đường nào để nói với bạn hay không.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn subtitle và summary.keyIdea ('Bạn không chọn được ai tìm thấy lỗ hổng, chỉ chọn được họ có đường báo cho bạn hay không'); 'hai rào cản' cũng lặp ở explanation, quiz[0], paragraph và flow.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn mới, ví dụ chi phí của việc mất một kênh phát hiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Hai rào cản lớn nhất với người muốn báo lỗ hổng là gì?",
+      "loai": "quiz",
+      "vi_sao": "Cả năm câu quiz đều hỏi lại câu chữ của bài (định nghĩa, hệ quả) chứ không có câu áp dụng hay chẩn đoán, ví dụ đọc một chính sách mẫu và tìm chỗ thiếu.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng tình huống: đưa trích đoạn chính sách tiếp nhận và hỏi chỗ nào khiến người báo vẫn ngại gửi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Họ bán thông tin ấy đi - kết cục tệ nhất, và cũng ít phổ biến nhất. — có số liệu nào về tỷ lệ lỗ hổng bị bán so với bị bỏ qua hay công bố không?",
+    "Im lặng là lý do phổ biến nhất khiến người báo chuyển sang công bố công khai — có khảo sát nào ủng hộ 'phổ biến nhất' không?",
+    "Rất nhiều lỗ hổng được người ngoài phát hiện trước bạn. — có số liệu (ví dụ báo cáo của nền tảng bug bounty) để cụ thể hoá không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario hai tầng có hậu quả cụ thể cho từng lựa chọn sai (im lặng, đòi ký bí mật, vá lặng lẽ, đe doạ pháp lý), khớp đúng luận điểm của bài.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng gần như không có thuật ngữ gốc (security.txt, safe harbor, disclosure policy) và cùng một ý được nhắc ở năm sáu trường."
+}

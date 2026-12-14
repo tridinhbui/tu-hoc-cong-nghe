@@ -1,0 +1,16 @@
+{
+  "unit": "L077-4",
+  "claims": [
+    {
+      "slug": "bao-cao-tuoi-no-va-soan-nhac-thanh-toan",
+      "where": "practicePrompt.explanation",
+      "quote": "xoá nợ là quyết định của kế toán trưởng, không phải vì đã quá hạn.",
+      "claim": "Việc xoá nợ phải thu khó đòi do kế toán trưởng quyết định, không phải tự động vì đã quá hạn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nên đổi 'của kế toán trưởng' thành 'của người có thẩm quyền theo quy chế công ty, có hồ sơ chứng minh', cho khớp với sections.1.rows.3.2 của chính bài. Xác minh lại Điều 6 Thông tư 48/2019/TT-BTC (và sửa đổi bởi Thông tư 24/2022/TT-BTC nếu có) trước khi chốt.",
+      "ghi_chu": "Không xác minh được: hạn mức WebSearch của lượt đã hết ngay ở truy vấn đầu tiên; mở trực tiếp thuvienphapluat.vn bị HTTP 403. Không có URL nào được xác nhận nên để trống nguon. Theo hiểu biết sẵn có (CHƯA xác minh từ nguồn): Điều 6 TT48 yêu cầu doanh nghiệp lập Hội đồng xử lý (gồm Tổng giám đốc/Giám đốc, kế toán trưởng, ...) và người có thẩm quyền theo điều lệ (Hội đồng quản trị/Hội đồng thành viên/chủ sở hữu/Giám đốc) ra quyết định, kèm hồ sơ như biên bản của Hội đồng và chứng từ chứng minh khách nợ phá sản/giải thể/chết/mất tích. Nếu đúng như vậy thì vế 'của kế toán trưởng' quy thẩm quyền sai người (kế toán trưởng là một thành viên Hội đồng, không phải người quyết định), còn vế 'không phải vì đã quá hạn' là đúng. Cùng bài này, sections.1.rows.3.2 đã viết đúng hơn: 'xoá nợ là quyết định của người có thẩm quyền'. Các chỗ liên quan: practicePrompt.options.3 (distractor 'Chuyển thẳng sang xoá nợ vì quá hạn hơn 60 ngày thì coi như mất') và sections.6.right.text ('kế hoạch xử lý do kế toán trưởng quyết định'), chỗ sau nói về kế hoạch thu nợ chứ không phải xoá nợ nên ít rủi ro hơn."
+    }
+  ]
+}

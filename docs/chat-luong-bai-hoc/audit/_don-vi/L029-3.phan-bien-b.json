@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "chon-dich-vu-quan-ly-san-hay-tu-dung",
+    "where": "practicePrompt.options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Nên tính thêm gì trước khi quyết?' không có từ hạn định (quan trọng nhất / hay bị bỏ sót nhất). Phương án 3 (thời gian dựng ban đầu quy ra chi phí) là một khoản đúng phải tính, và chính lời giải thừa nhận 'Thời gian dựng ban đầu cũng nên tính'; bài tập sections[18] cũng cộng 20 giờ x 40 USD vào chi phí tự dựng. Người hiểu bài chọn phương án 3 bị chấm sai rồi được đọc lời giải công nhận nó đúng. Cách bênh vực duy nhất là đọc 'tính thêm' như 'phần hay bị bỏ quên' (callout sections[2]: người ta ước lượng phần đầu, trả cho phần sau), nhưng câu hỏi không nói vậy. Hạ từ High xuống Medium vì practicePrompt là phép thử hình thành (theo AGENTS.md), không nuôi avg_quiz_score; lỗi vẫn có thật và sửa được bằng cách thêm hạn định vào câu hỏi hoặc viết lại phương án 3 thành một sai lầm thật (ví dụ chỉ tính giờ dựng mà bỏ vận hành).",
+    "bang_chung": "lib/lessons-data/chon-dich-vu-quan-ly-san-hay-tu-dung.json: practicePrompt.correct=0; explanation mở đầu 'Thời gian dựng ban đầu cũng nên tính, nhưng nó là một lần...'; sections[18].solution: 'tu_dung = 20 * 40 + thang * (150 + gio * 40)' (giờ dựng ban đầu được cộng vào chi phí)."
+  }
+]

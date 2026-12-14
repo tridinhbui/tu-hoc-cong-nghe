@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "dinh-dang-co-dieu-kien-de-thay-han-qua-han",
+    "where": "sections[4].items[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật. Excel và Google Sheets ép ô trống thành 0 khi so sánh với số, và TODAY() là số sê-ri ngày (46356 vào 30/11/2026), nên $D2<TODAY() là TRUE với ô hạn trống. Ô trạng thái trống cũng thoả $E2<>\"Xong\". Vì vậy dòng chưa điền hạn, và mọi dòng trống nếu vùng áp quy tắc rộng hơn dữ liệu, đều bị tô đỏ. Tôi đã đọc hết bài: thân bài (sections, flow, scenario, summary) không dạy điều kiện kiểu $D2<>\"\". Chỉ có lời giải quiz[4] nhắc ô ngày trống 'cần xử lý riêng bằng một điều kiện khác', mà không đưa ra công thức. Tôi hạ xuống Medium vì bài tập thực hành là bảng 8 dòng có điền hạn đủ, bước thử bằng ngày giả có thể làm lộ lỗi, và lỗi này chỉ tô thừa chứ không làm sót việc quá hạn.",
+    "bang_chung": "Tôi tự tính: Excel lấy mốc 1899-12-30, nên 30/11/2026 có sê-ri 46356, và ô trống được ép thành 0, mà 0 < 46356 là TRUE. Cách ô trống được ép thành 0 khi so sánh là hành vi đã biết của Excel/Sheets. Tôi không lấy được URL vì phiên này đã hết lượt tìm kiếm web, và tôi không có ứng dụng bảng tính nào trên máy để chạy thử trực tiếp. Bài không có chỗ nào chứa $D2<>\"\" hay ISBLANK."
+  },
+  {
+    "slug": "dinh-dang-co-dieu-kien-de-thay-han-qua-han",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải mâu thuẫn với chính bài. Quy tắc đỏ ở sections[4].items[0] là $D2<TODAY(), tức nhỏ hơn hẳn, nên hạn đúng hôm nay không đỏ. Còn quy tắc vàng ở sections[4].items[1] có $D2>=TODAY(), nên hạn hôm nay là vàng. Lời giải quiz[0] cũng nói điều kiện 'bằng đúng hôm nay' là một cách tô đỏ sai, vì nó bỏ sót các việc đã trễ. Câu 'điều kiện đúng bằng 10/9 là quy tắc của tô đỏ cho hạn trong ngày' vì vậy dạy sai. Có một mâu thuẫn phụ nữa: đề quiz[3] nói vàng tính 'từ ngày mai', còn sections[3] và [4] tính từ hôm nay. Phần này không làm đổi đáp án 11/9 và 13/9, nhưng góp thêm vào sự lẫn lộn ở chỗ hạn hôm nay. Đáp án được chấm vẫn đúng. Lỗi chỉ nằm ở một mệnh đề phụ, chỗ giải thích một phương án nhiễu, nên tôi đánh Medium chứ không High.",
+    "bang_chung": "Đối chiếu trong bài: sections[4].items[0] ghi '$D2<TODAY()'; sections[4].items[1] ghi '$D2>=TODAY(), $D2<=TODAY()+3'. Với D2 = TODAY() thì quy tắc đỏ ra FALSE, quy tắc vàng ra TRUE. quiz[0].explanation ghi 'Bằng đúng hôm nay chỉ bắt được việc tới hạn hôm nay'."
+  }
+]

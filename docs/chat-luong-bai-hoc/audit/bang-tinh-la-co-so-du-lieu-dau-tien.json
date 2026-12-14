@@ -1,0 +1,127 @@
+{
+  "slug": "bang-tinh-la-co-so-du-lieu-dau-tien",
+  "id": 1803,
+  "unit": "L075-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "tổng ra 1.500.000 trong khi thực tế gần 4,3 triệu",
+      "loai": "ky-thuat",
+      "vi_sao": "Việc ô \"1.500.000\" được coi là số chỉ đúng khi bảng tính đặt vùng dùng dấu chấm ngăn nghìn (vi-VN); ở vùng en-US nó là chữ và SUM ra 0. Bài không nói điều kiện này, trong khi chính bài tập lại coi \"1.200.000\" là chuỗi cần bỏ dấu chấm.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu: \"với bảng tính đặt vùng Việt Nam\", và một câu trong thân bài rằng cùng một chuỗi có thể là số hay chữ tuỳ cài đặt vùng - cùng cơ chế với ngày 03/04 ở quiz 3.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Báo lỗi ngay ở ô đầu tiên có chữ để bạn vào sửa lại",
+      "loai": "dap-an",
+      "vi_sao": "Nếu người học tính tổng bằng =A1+A2+A3+A4 thì Excel/Sheets thật sự trả #VALUE! - phương án này đúng một phần. Lời giải chỉ nói về SUM mà không nói SUM và phép + xử lý chữ khác nhau.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ trong câu hỏi \"dùng hàm SUM\", hoặc thêm vào explanation một câu: phép + báo lỗi, còn SUM im lặng bỏ qua - nên SUM nguy hiểm hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Năm quy tắc",
+      "loai": "su-pham",
+      "vi_sao": "Hai heading của bài là nhãn (\"Bảng cho mắt người và bảng cho máy\", \"Năm quy tắc\"), đọc riêng không ra mạch lập luận; năm quy tắc chỉ được liệt kê, không quy tắc nào có câu giải thích máy hỏng ra sao khi vi phạm (vd. ô gộp chỉ giữ giá trị ở ô trên cùng bên trái nên các dòng dưới trống khi lọc) - lý do chỉ xuất hiện rải rác trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. \"Mỗi quy tắc chặn một kiểu lỗi im lặng\") và thêm paragraph sau list nêu cơ chế hỏng của ô gộp và dòng tổng giữa bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Một trang Google Sheets hay Excel sắp đúng cách đã là một cơ sở dữ liệu",
+      "loai": "su-pham",
+      "vi_sao": "Bài gọi bảng tính là cơ sở dữ liệu mà không nói giới hạn của phép so sánh: bảng tính không ép kiểu theo cột, không có ràng buộc khoá/quan hệ, không chặn ghi đè đồng thời - chính là những thứ khiến bài sau phải bàn chuyện chuyển công cụ.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn: bảng tính giống cơ sở dữ liệu ở cấu trúc dòng-cột, khác ở chỗ không tự ép kiểu và ràng buộc; data validation là cách vá tay phần đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì AI chỉ đọc được file có dưới một trăm dòng dữ liệu",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu của câu này (dưới một trăm dòng, máy chậm hơn người, phần mềm không mở được file bảng tính) không phải sai lầm người học thật sự mắc; ngoài ra chỉ đáp án đúng không mở đầu bằng \"Vì\", thành dấu hiệu nhận dạng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, vd. \"Vì AI tự sửa được dữ liệu bẩn nên chỉ quy trình tự động mới cần dữ liệu sạch\", và cho đáp án cùng dạng câu với các nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].steps[3].detail",
+      "quote": "dù ở một dòng tên khách bị gõ 'Minh An' thay vì 'Cty TNHH Minh An'",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng mẫu ở sections[3] ghi cả hai dòng KH0042 là \"Cty TNHH Minh An\"; không dòng nào bị gõ \"Minh An\". Lời và ví dụ lệch nhau.",
+      "nguon": null,
+      "de_xuat": "Sửa một dòng HD0103 trong bảng mẫu thành \"Minh An\" để flow khớp với ví dụ, giữ nguyên Ma_KH.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Quy tắc nào là nền của một bảng dữ liệu máy đọc được?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu \"Đoạn mã này in ra gì?\" với cột ['1500000','2tr','800000'] và vòng isdigit.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "và quy trình dừng hoặc tệ hơn là chạy ra số sai",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý \"máy không đoán, chạy ra số sai mà không báo\" lặp ở whyItMatters, lead, callout sections[7], quiz[3].explanation và practicePrompt; năm quy tắc lặp nguyên ở list, keyTakeaways, summary.formula và diagram.",
+      "nguon": null,
+      "de_xuat": "Giữ cơ chế ở callout, viết lại whyItMatters/summary.keyIdea theo góc khác (chi phí sửa về sau, hay ai chịu hậu quả).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 'Tổng: 2300000' và 'Số ô bị bỏ qua: 2' - trượt như mong đợi."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Tổng: 5500000\\nSố ô bị bỏ qua: 0', khớp expectedOutput."
+    },
+    {
+      "where": "sections[3] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bảng mẫu dạng text, không chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python sửa đúng lỗi im lặng mà câu mở đầu nêu, và flow đi theo một hoá đơn từ ô nhập tới báo cáo nên cơ chế chặn-từ-cửa-nhập hiện rõ.",
+  "giong_van": "Câu ngắn, ví dụ Việt Nam tự nhiên, nhưng heading là nhãn và cùng một ý \"máy không đoán\" xuất hiện ở năm trường."
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "ho-so-nghe-nghiep-github-va-cv",
+  "id": 330,
+  "unit": "L030-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Một dự án làm theo hướng dẫn từng bước có nên đưa vào hồ sơ?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không nói gì về dự án làm theo hướng dẫn và cách ghi rõ phần mình tự thêm; ý này chỉ có trong lời giải của chính câu quiz. Người học bị chấm điểm về một quy tắc chưa được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sau heading hoặc vào callout: dự án theo hướng dẫn vẫn đưa vào được nếu nói rõ điểm xuất phát và phần tự mở rộng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Nói rõ vấn đề, cách giải và kết quả đo được",
+      "loai": "quiz",
+      "vi_sao": "'Kết quả đo được' không được dạy trong thân bài; paragraph chỉ nói 'mô tả bằng vấn đề đã giải'. Cấu trúc vấn đề - cách giải - kết quả chỉ xuất hiện ở lời giải quiz và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Đưa một ví dụ dòng CV dạng vấn đề - cách giải - kết quả có con số vào thân bài (vd. ngay sau paragraph đầu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Người đọc hồ sơ có bao nhiêu giây, và họ tìm cái gì trong đó",
+      "loai": "su-pham",
+      "vi_sao": "Phụ đề hứa trả lời 'bao nhiêu giây' nhưng không chỗ nào trong bài nêu con số hay khoảng thời gian đọc một hồ sơ; feynman chỉ nói 'vài giây'.",
+      "nguon": null,
+      "de_xuat": "Hoặc nêu một con số có nguồn (và nói rõ giới hạn của nó), hoặc sửa phụ đề cho khớp nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một danh sách công nghệ dài không trả lời được, vì nó không phân biệt thứ bạn dùng hằng ngày với thứ bạn cài thử một buổi tối.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không nhắc tới việc lọc hồ sơ theo từ khoá (ATS / người sàng đối chiếu từ khoá với mô tả công việc), vốn là lý do thật khiến người ta liệt kê nhiều công nghệ. Thiếu cơ chế này, lời khuyên 'liệt kê ít' chưa nói được khi nào nên ghi đúng tên công nghệ mô tả công việc nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn: ghi đúng tên các công nghệ mà mô tả công việc nêu đích danh (để qua vòng đối chiếu), bỏ những thứ không liên quan.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Nó thay được kinh nghiệm với người chưa đi làm",
+      "loai": "quiz",
+      "vi_sao": "Với sinh viên mới ra trường, đóng góp mã nguồn mở thường được ghi đúng ở mục kinh nghiệm, nên phương án nhiễu này có phần bảo vệ được; lời giải không nói vì sao nó sai, chỉ nói về phương án đúng.",
+      "nguon": null,
+      "de_xuat": "Bổ sung một câu trong explanation giải thích vì sao 'thay kinh nghiệm' không phải điểm chính, hoặc viết lại nhiễu thành một nhầm lẫn rõ hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Một kho mã không chạy được trong vài phút thì trên thực tế không được xem",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện nguyên văn ở quiz[1].explanation; 'Ba thứ chắc chắn có sức nặng hơn hai mươi thứ mơ hồ' lặp gần nguyên văn ở quiz[0].explanation; 'Vấn đề - cách giải - kết quả là hình dạng...' lặp ở quiz[2].explanation. keyTakeaways chép lại lời giải thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways thành câu hành động hoặc góc nhìn mới, không chép lời giải quiz.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].type",
+      "quote": "feynman",
+      "loai": "su-pham",
+      "vi_sao": "Khối hình duy nhất của thân bài là feynman, vốn nằm trong mục gập 'Học sâu hơn'; người học phần lớn không thấy. Bài chỉ có một heading, nên đọc lead + heading + closing không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm một flow 'từ mô tả công việc tới hai kho được ghim' trong thân bài (có thể dựa trên diagram) và tách thân bài thành 2-3 heading dạng mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Người lạ chạy được dự án mà không phải hỏi thêm câu nào",
+      "loai": "quiz",
+      "vi_sao": "Ở cả quiz[1] và quiz[2], phương án đúng là phương án ngắn nhất duy nhất, và không câu nào trong năm câu có phương án đúng dài nhất; phương án luyện tập cũng vậy. Loại phương án dài nhất là tăng xác suất đoán đúng. Nhiều câu vượt dải ±20% (vd. quiz[4]: 33 so với 81 ký tự).",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu ngắn bằng sai lầm thật hoặc thu hẹp chênh lệch độ dài; không cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Một vị trí lập trình viên ở Việt Nam thường nhận vài chục tới vài trăm hồ sơ — cần số liệu thị trường tuyển dụng IT Việt Nam.",
+    "GitHub cho phép ghim vài kho lên đầu trang, và phần lớn người xem không cuộn quá đó — kiểm số kho được ghim tối đa hiện hành và có nguồn cho hành vi người xem không.",
+    "Người sàng hồ sơ vòng đầu thường không phải kỹ sư — khẳng định khái quát, cần nguồn hoặc nới lời."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ hai hồ sơ và bài aiLab soát CV do AI viết gắn sát với việc người học sắp làm, và lời giải quiz giải thích vì sao chứ không chỉ nêu đáp án.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ thuật ngữ pull request/README; nhưng chỉ một heading, các câu then chốt bị chép lặp giữa quiz và keyTakeaways."
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "chon-cau-truc-cho-bai-toan-that",
+    "where": "sections[10].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài tự đặt công thức ở sections[3] (tổng chi phí = chi phí mỗi thao tác NHÂN số lần). Áp chính số liệu của bước 2 vào: lấy top mười mới là thao tác chiếm tổng chi phí, gấp vài trăm lần việc cộng bộ đếm, nên lý do 'chỉ vài lần mỗi giây' dạy đúng điều mà callout cảnh báo không được làm (ít lần không có nghĩa là rẻ về tổng). Tôi hạ xuống Medium vì kết luận 'chấp nhận được' vẫn đúng theo con số tuyệt đối (~150.000 lần duyệt đơn giản mỗi giây là không đáng kể với CPU), và bước 5 đã nói phải đo rồi thêm đống cỡ mười. Lỗi nằm ở lập luận chứ không ở khuyến nghị.",
+    "bang_chung": "python: 1e6/3600 = 277.8 lần cộng/giây x O(1); 3 x 50000 = 150000 lần thăm/giây; 150000/277.8 = 540 lần. Chính bước 2 nói 'Cộng bộ đếm xảy ra nhiều hơn lấy top mười hàng trăm lần' (về số lần), nhưng tính theo tổng thì chiều ngược lại."
+  },
+  {
+    "slug": "chon-cau-truc-cho-bai-toan-that",
+    "where": "sections[11].nodes.hashnow.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nhánh 'hashnow' (bad) và 'both' (good) cho ra cùng một thiết kế: bảng băm để tra, rồi lấy khoá và sắp xếp khi in báo cáo. Có thể bảo vệ nhãn bad vì đó là lỗi QUY TRÌNH (câu hỏi ở start là 'Việc đầu tiên bạn làm là gì?', và chọn chỉ vì 'ai cũng nói nó nhanh nhất' là bỏ qua bước phân tích). Nhưng văn bản của kết cục không nói vậy: nó đánh trượt bằng chính cái giá (sắp xếp lại từ đầu khi báo cáo) mà nhánh good gọi là 'hiếm nên đắt cũng chấp nhận được'. Lời phán mâu thuẫn với kết cục good. Medium chứ không High, vì nhãn bad vẫn bảo vệ được ở góc độ quy trình và chỉ có phần giải thích cần viết lại.",
+    "bang_chung": "nodes.hashnow: 'phải lấy hết khoá rồi sắp xếp từ đầu' -> bad; nodes.both: 'Việc sắp xếp chỉ xảy ra khi in báo cáo, hiếm nên đắt cũng chấp nhận được' -> good; lựa chọn dẫn tới both: 'Bảng băm cho tra cứu, thêm mảng sắp xếp lại chỉ khi in báo cáo'."
+  },
+  {
+    "slug": "chon-cau-truc-cho-bai-toan-that",
+    "where": "sections[11].nodes.tree.text",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Quy tắc chọn mà bài dạy (sections[2] bước 3) là 'Chọn cấu trúc rẻ ở thao tác có tần suất cao nhất, chấp nhận đắt ở những cái hiếm'. Cây tự cân bằng không phải lựa chọn rẻ nhất cho việc tra (thao tác nhiều nhất), còn sắp xếp theo nhu cầu chỉ trả giá ở việc in báo cáo, thao tác 'thỉnh thoảng' mới làm. Vì vậy theo quy tắc của chính bài, 'both' là đáp án tốt nhất duy nhất. Lập luận đồng bộ mà người audit đưa ra là sai: 'both' không giữ hai cấu trúc sống song song, mảng chỉ được dựng lúc in báo cáo, nên không có cái giá đồng bộ nào để cây tránh được. Câu 'Kích thước quyết định' (sections[7]) nói về vài trăm phần tử, còn kịch bản này không nêu số sản phẩm. Phần còn đúng của lời buộc nhỏ hơn nhiều: kết cục tự nhận cây 'đủ nhanh', và vế 'chưa ai đo để biết có cần' tối nghĩa. Đó là chuyện cách diễn đạt (mức Low), không phải nhãn bad sai.",
+    "bang_chung": "python: 10000/60 = 166.7 lần tra/giây; log2(50000) = 15.6 phép so (cây chạy được thật, nhưng không rẻ nhất cho thao tác nhiều nhất). sections[2]: 'Chọn cấu trúc rẻ ở thao tác có tần suất cao nhất, chấp nhận đắt ở những cái hiếm.' Lựa chọn 'both': 'thêm mảng sắp xếp lại chỉ khi in báo cáo'."
+  }
+]

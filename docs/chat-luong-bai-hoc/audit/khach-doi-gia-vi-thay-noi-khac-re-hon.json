@@ -1,0 +1,86 @@
+{
+  "slug": "khach-doi-gia-vi-thay-noi-khac-re-hon",
+  "id": 2112,
+  "unit": "L093-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Bạn quyết định giảm 50.000 đồng cho khách đặt 3 đêm. Điều gì nên đi kèm mức giảm?",
+      "loai": "su-pham",
+      "vi_sao": "Nguyên tắc 'giảm thì đổi lấy điều kiện' chỉ được nhắc lướt (comparison 'chỉ giảm có điều kiện', diagram, lựa chọn trong scenario); thân bài không giải thích vì sao điều kiện bảo vệ cơ sở (giữ phòng chắc bán, tránh phí kênh, không dạy khách cứ đòi là được). Lý do chỉ có trong explanation của quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau callout: giảm có điều kiện là trao đổi, và nêu hai điều kiện điển hình cùng lý do.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Nêu hai điểm khác: bữa sáng và huỷ miễn phí, rồi để khách chọn",
+      "loai": "su-pham",
+      "vi_sao": "Câu luyện tập chép đúng nguyên văn lựa chọn đúng của scenario s1 và realWorldExample kể lại đúng tình huống đó; ba nơi cùng một ví dụ 700.000/850.000, nên câu luyện tập không đòi thêm kỹ năng nào.",
+      "nguon": null,
+      "de_xuat": "Cho practicePrompt một tình huống khác, vd. hai giá thật sự cùng điều kiện, để người học phải quyết có giảm hay không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Không đưa gì, vì AI biết cơ sở của bạn có gì",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa; cùng loại với quiz[2].options[0] 'Không điều kiện gì để khách thấy mình hào phóng' và quiz[4].options[1] 'Giữ lại vì nghe thân thiện và khách sẽ yên tâm'. Người học loại ngay, câu bốn phương án còn hai-ba (AGENTS.md luật 3-4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Chỉ ảnh giá của nơi kia và giá của bạn, để AI tự so phần chênh'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "nếu bạn chưa được giao quyền, hãy nói 'em xin phép hỏi lại và báo anh/chị trong 15 phút' thay vì hứa",
+      "loai": "su-pham",
+      "vi_sao": "Bài khuyên giảm giá khi khách 'đặt trực tiếp' mà không nhắc rằng hợp đồng với kênh bán phòng trực tuyến (OTA) có thể có điều khoản ngang giá; người làm lễ tân có thể vô tình vi phạm. Chưa xác minh điều khoản cụ thể nào áp dụng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong callout: ưu đãi đặt trực tiếp phải nằm trong điều khoản cơ sở đã ký với các kênh bán.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Bốn thứ cần so trước khi trả lời",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; phần còn lại (flow → scenario → comparison → callout → closing) không có mệnh đề dẫn mạch, và thân bài chủ yếu là quy tắc liệt kê, không có paragraph giải thích nào.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần nói giá trị ('Nói điều khách nhận được, không nói điều nơi kia thiếu') và phần quyền giảm giá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toan-bai",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã; đã kiểm chênh lệch 850.000 - 700.000 = 150.000 ở scenario.bad_cut và practicePrompt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "sections[7] / sections[5].nodes.good: giảm giá cho khách 'đặt trực tiếp' — hợp đồng OTA mà cơ sở nhỏ ở Việt Nam thường ký có còn điều khoản ngang giá (rate parity) cấm hoặc giới hạn ưu đãi đặt trực tiếp ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản nhiều nhánh bám đúng tình huống lễ tân gặp thật, và khối flow nhắc kiểm từng lời hứa AI tự thêm trước khi gửi.",
+  "giong_van": "Giọng thân thiện và tự nhiên, nhưng bài mỏng: một heading, gần như không có paragraph, cùng một ví dụ lặp ở bốn trường."
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "dam-may-thuc-chat-la-gi",
+  "id": 320,
+  "unit": "L029-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì quyền sở hữu thiết bị vẫn luôn thuộc về nhà cung cấp chứ không hề chuyển sang cho bạn",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi vì sao nói đám mây \"vẫn là máy tính của ai đó\" - nghĩa đen của câu nói ấy chính là quyền sở hữu: máy thuộc về người khác. Một người hiểu bài bảo vệ được phương án này tốt ngang (hoặc hơn) đáp án \"giới hạn vật lý vẫn còn nguyên\", vốn là cách diễn giải riêng của bài. Phương án \"phần cứng phổ thông\" cũng đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Câu 'đám mây chỉ là máy tính của người khác' đúng ở phần nào, theo bài?\" hoặc thay nhiễu sở hữu bằng một hiểu lầm thật như \"Vì đám mây tự thay máy hỏng nên ứng dụng không bao giờ gián đoạn\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Dữ liệu của bạn bị lưu ở định dạng riêng nên không xuất ra được khi muốn rời đi",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận \"Khoá dữ liệu cũng có thật ở một số dịch vụ\"; phí dữ liệu đi ra cũng là một dạng ràng buộc rời đi có thật. Câu hỏi định nghĩa không giới hạn \"cơ chế chính\", nên nhiễu này đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Thêm \"chủ yếu\" vào câu hỏi, hoặc làm nhiễu sai rõ hơn (vd. \"nhà cung cấp giữ bản quyền dữ liệu bạn tải lên\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì các quy định về dữ liệu buộc họ phải tự quản lý lấy toàn bộ phần hạ tầng của mình",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là \"vì sao một số công ty chuyển ngược\": yêu cầu chủ quyền dữ liệu thật sự là lý do của một số công ty, nên nhiễu này không sai hẳn trong bối cảnh \"một số\".",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Theo bài, lý do kinh tế phổ biến nhất...\" hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Đám mây đắt hơn máy thuê, thường là đắt hơn nhiều.",
+      "loai": "ky-thuat",
+      "vi_sao": "So sánh dùng giá theo giờ trả theo nhu cầu; không nêu rằng gói cam kết/đặt trước thu hẹp khoảng cách đáng kể với tải ổn định. Người học có thể kết luận \"tải ổn định thì rời đám mây\" mà không xét lựa chọn này (bài 323 mới dạy cam kết).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: \"so với giá theo nhu cầu; gói cam kết thu hẹp khoảng cách - bài 4 của chặng nói khi nào nên dùng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "máy bạn thuê được ở nơi khác",
+      "loai": "su-pham",
+      "vi_sao": "\"Máy thuê\"/\"máy chủ thuê\" là vế so sánh trung tâm của cả bài nhưng không được định nghĩa; máy ảo đám mây cũng là máy thuê. Người học không biết khác biệt nằm ở giá cố định theo tháng, cấp phát chậm, không trả lại theo giờ.",
+      "nguon": null,
+      "de_xuat": "Định nghĩa một câu: máy chủ riêng thuê theo tháng, giá cố định, cấp trong vài giờ/ngày.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Đám mây giống việc thuê nhà thay vì xây nhà.",
+      "loai": "su-pham",
+      "vi_sao": "Ẩn dụ đặt đám mây đối lập với tự sở hữu, trong khi luận điểm của bài là đám mây đối lập với máy thuê cố định (cũng là \"thuê nhà\"). Ẩn dụ vì vậy che mất đúng điểm phân biệt bài muốn dạy: co giãn chứ không phải thuê.",
+      "nguon": null,
+      "de_xuat": "Đổi ẩn dụ sang thuê nhà dài hạn vs khách sạn trả theo đêm: khách sạn đắt hơn mỗi đêm nhưng trả phòng được bất cứ lúc nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một số công ty có lưu lượng ổn định đã chuyển ngược từ đám mây về máy chủ thuê và cắt được phần lớn hoá đơn.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ không nêu công ty, con số hay năm nào; câu này lặp gần nguyên văn ở paragraph sections[7] và quiz[4], nên realWorldExample không thêm thông tin.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp có công bố công khai, kèm con số và năm, sau khi tra nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Rất nhiều dự án nhỏ trả gấp ba lần cần thiết",
+      "loai": "nguon",
+      "vi_sao": "Con số \"gấp ba\" không có nguồn và không được dùng lại ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Bỏ con số hoặc dẫn nguồn.",
+      "muc_do": "Low",
+      "tin_cay": "chua-kiem",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "máy thuê còn dự đoán được tốt hơn nữa vì giá của nó cố định hoàn toàn",
+      "loai": "ky-thuat",
+      "vi_sao": "Máy chủ thuê thường có hạn mức băng thông và phí vượt hạn mức, nên \"cố định hoàn toàn\" là nói quá.",
+      "nguon": null,
+      "de_xuat": "Viết \"giá gần như cố định theo tháng\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] sim cloud/launch-vm",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission launch-vm có trong lib/tools/mission-ids.json và lib/tools/cloud/missions.ts (kiểm ubuntu + small + running); không có mã để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Rất nhiều dự án nhỏ trả gấp ba lần cần thiết — con số này có nguồn không?",
+    "Một số công ty có lưu lượng ổn định đã chuyển ngược từ đám mây về máy chủ thuê và cắt được phần lớn hoá đơn. — trường hợp công khai nào, tiết kiệm bao nhiêu phần trăm?",
+    "Đám mây đắt hơn máy thuê, thường là đắt hơn nhiều. — còn đúng ở 2026-11 khi so cả gói cam kết/đặt trước không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Luận điểm trung tâm (đám mây bán tính co giãn, không bán máy rẻ hơn) rõ ràng và được giữ xuyên suốt, kèm hệ quả thực dụng cho lưu lượng ổn định.",
+  "giong_van": "Câu ngắn, giọng tự nhiên, heading có mạch (\"Câu đùa đúng một nửa\" → \"Và bạn trả giá cho nó\" → \"Cái giá thứ hai, trả dần\"), nhưng cùng vài câu (\"máy vẫn hỏng, đĩa vẫn đầy...\", \"hai mươi máy trong năm phút\") lặp ở nhiều trường."
+}

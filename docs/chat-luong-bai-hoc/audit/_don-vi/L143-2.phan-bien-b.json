@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-nho-bo-25-cau-hoi-kho-de-thu-bot-truoc-khi-dung",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong lib/lessons-data (thứ tự người học thấy), options[0] là 'Hoa hồng đỏ có giá thế nào theo bảng giá hiện tại...' (một ý), còn phương án hai ý nằm ở index 2 và correct=2. Lời giải mở đầu 'Câu đầu có hai câu hỏi khác nhau' nên chỉ vào phương án sai. Khóa đáp án vẫn đúng và lời giải mô tả nội dung (khác biệt hai loại hoa, giao chiều nay) nên người học vẫn lần ra được; vì vậy là lỗi gây rối, không làm chấm sai - hạ từ High xuống Medium.",
+    "bang_chung": "lessons-data quiz[0]: options[0]='Hoa hồng đỏ có giá thế nào theo bảng giá hiện tại của tiệm mình?', options[2]='Hoa hồng đỏ khác trắng thế nào, và giao trong chiều nay được không?', correct=2; explanation bắt đầu 'Câu đầu có hai câu hỏi khác nhau'."
+  },
+  {
+    "slug": "du-an-nho-bo-25-cau-hoi-kho-de-thu-bot-truoc-khi-dung",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Ba câu không phải quá ít theo nghĩa thống kê' nói theo nghĩa đen rằng 3 lần thử không phải mẫu nhỏ - sai về thống kê (3 quan sát là mẫu rất nhỏ). Lý do đúng để loại phương án nhiễu là vế 'không thể dùng để đánh giá gì cả' (3 câu vẫn cho biết 3 lỗi cũ đã hết) và vấn đề cốt lõi là phạm vi chứ không phải cỡ mẫu. Bài kế tiếp (Chặng 60 Bài 16) khẳng định '25 câu là mẫu nhỏ', nên bài này ngầm mâu thuẫn với bài liền sau (vi phạm tinh thần quy tắc 5). Phần đánh giá là practicePrompt (loại hình thành) và khóa đúng, nên Medium thay vì High.",
+    "bang_chung": "practicePrompt.explanation: 'Ba câu không phải 'quá ít' theo nghĩa thống kê'; lib/lessons-data/cham-diem-bot-bang-bang-dung-sai-thieu-nguy-hiem.json quiz explanation: '25 câu là mẫu nhỏ: nó cho bạn thấy bot hay hỏng ở đâu'."
+  }
+]

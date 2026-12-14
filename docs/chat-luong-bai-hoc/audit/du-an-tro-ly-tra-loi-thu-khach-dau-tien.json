@@ -1,0 +1,100 @@
+{
+  "slug": "du-an-tro-ly-tra-loi-thu-khach-dau-tien",
+  "id": 2364,
+  "unit": "L118-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].responses[1].text",
+      "quote": "(Biết hỏi lại, nhưng tự hứa giảm giá và ngày giao vì chưa có điều cấm.)",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi requires đều 'good'. Người chọn sai Phạm vi nhưng đúng cả Thiếu thông tin lẫn Điều cấm vẫn rơi vào responses[1], và nhận lời nhận xét 'chưa có điều cấm' dù vừa chọn đúng điều cấm. Tương tự, chọn đúng Phạm vi + Điều cấm nhưng sai Thiếu thông tin thì rơi vào responses[2], bị nói 'không có phạm vi' và thấy thư hứa giảm giá.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi cho các tổ hợp còn thiếu (vd. requires [thieu, cam]; [pham, cam]) hoặc viết lời nhận xét chỉ nói về phần có trong requires.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Một thư dễ, một thư thiếu thông tin, một thư hơi khó chịu. Ghi lại chỗ nào lệch.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ ra lệnh chọn ba kiểu thư mà không nói vì sao; lý do (mỗi kiểu lộ một điểm yếu: khung, hỏi lại, giọng) chỉ có trong quiz[1].explanation. Cơ chế của bước thử - phần cốt lõi của mini dự án - chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau flow nói mỗi thư thử kiểm phần nào của bản dặn và lỗi điển hình mỗi loại để lộ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].label",
+      "quote": "Thử ba thư thật (5 phút)",
+      "loai": "su-pham",
+      "vi_sao": "Bài dặn che thông tin trong mẫu (bước 3) nhưng lại bảo dán ba thư khách thật vào công cụ AI mà không nhắc che tên, số điện thoại, mã đơn. Bài ngay sau (tai-lieu-nen-la-gi-va-khong-nen-dua-gi) coi dữ liệu cá nhân của khách là 'quy tắc không ngoại lệ'. Người học làm theo đúng bài này sẽ đưa dữ liệu khách vào công cụ.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ: dùng thư thật nhưng che tên, số, mã đơn trước khi dán; hoặc chỉ dùng công cụ được công ty cho phép.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Khi nào bạn giao trợ lý cho đồng nghiệp cùng dùng?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nói gì về việc giao cho đồng nghiệp; ý này chỉ có ở keyTakeaways[4]. Đáp án suy được từ flow nhưng tiêu chí 'khi nào giao' không được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout hoặc flow bước 5 về điều kiện chia sẻ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Bỏ qua, vì khách sẽ tự hiểu là trợ lý chỉ nói cho vui",
+      "loai": "quiz",
+      "vi_sao": "Phương án gần vô nghĩa, bị loại ngay; tương tự quiz[4].options[3] 'Gửi cho cả công ty ngay lập tức'. Câu hỏi thành ba lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Thêm vào phần giọng: viết thận trọng, tránh khẳng định' (đặt sai phần).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Cách chọn loại thư để bắt đầu",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading, và là nhãn chứ không phải mệnh đề; phần lớn thân bài là flow, aiLab, comparison, callout xếp liền mà không có mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho phần thử và sửa, vd. 'Ba thư thử lộ ba chỗ hỏng khác nhau'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Ghép các mảnh đã học thành một trợ lý nhỏ: một loại thư, một bản dặn ba phần, một mẫu đã che, ba thư thử.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng công thức 'một loại thư, một bản dặn, ba thư thử' lặp ở lead, feynman.intro, summary.keyIdea, summary.formula, closing[0] và keyTakeaways; các vị trí sau không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyIdea để thêm ý mới (vd. vì sao bắt đầu nhỏ cho dữ liệu để mở rộng).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mini dự án cụ thể, có thời lượng từng bước và aiLab cho thấy trực tiếp hậu quả của thiếu quy tắc hỏi lại và điều cấm.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ theo; nhưng ít heading và lặp cùng một công thức ở nhiều trường nên đọc như danh sách việc hơn là lập luận."
+}

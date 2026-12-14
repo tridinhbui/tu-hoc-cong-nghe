@@ -1,0 +1,171 @@
+{
+  "slug": "phan-phoi-va-duoi-day-trong-so-lieu",
+  "id": 1421,
+  "unit": "L056-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 48.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Với phân phối lệch, phần trên ngưỡng đó nhiều hơn hẳn, nên cảnh báo kêu suốt",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án khoá (\"ngưỡng đó vẫn nằm dưới nhóm gây ra vấn đề, nên báo động liên tục\") và lời giải sai với đúng loại dữ liệu bài dạy. Với đuôi dày, độ lệch chuẩn bị các giá trị cực lớn thổi phồng nên ngưỡng trung bình + 2 độ lệch chuẩn bị đẩy lên cao và phần vượt ngưỡng ÍT hơn phân phối chuẩn. Chính dữ liệu exercise của bài (sections[4]) có ngưỡng ≈ 10.560 và chỉ 1/100 tài khoản vượt. Mô phỏng 200.000 mẫu: chuẩn 2,2% vượt; log-chuẩn σ=2 1,0%; Pareto α=1,5 0,9%; chỉ phân phối lệch nhẹ (mũ) mới ~5%. Phương án nhiễu options[1] (\"độ lệch chuẩn ... rất lớn nên ngưỡng bị đẩy lên quá cao\") mới là mô tả đúng cho đuôi dày.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu: với đuôi dày, ngưỡng mean+2SD vừa quá cao để bắt sớm đuôi, vừa không cho biết tỷ lệ vượt như với hình chuông; khoá vào phương án đó và đặt ngưỡng theo phân vị.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lý do kia đều có thật và đều xử lý được",
+      "loai": "quiz",
+      "vi_sao": "Lời giải (trường explanation của câu mở đầu) tự nhận ba phương án nhiễu đều là lý do có thật, trong khi câu hỏi \"Vì sao ... hay mô tả sai\" không giới hạn. Một trong số đó (\"chứa nhiều giá trị bất thường cần được loại bỏ trước\") còn trái với callout sections[3] của chính bài: loại bỏ giá trị bất thường là vứt đi nhóm cần biết nhất.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu \"Ba lý do kia đều có thật\"; giải thích vì sao từng nhiễu không phải nguyên nhân, nhất là nhiễu về loại bỏ giá trị bất thường.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ràng buộc ấy đủ để tạo ra hình dạng lệch mà không cần bất kỳ hiện tượng bất thường nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sàn ở không tự nó không đủ tạo lệch: chỉ khi phần lớn dữ liệu nằm sát sàn so với độ phân tán thì mới lệch (CPU 40-60%, thời gian 950-1050 ms đều không âm mà vẫn gần đối xứng). Lệch phải của số liệu vận hành chủ yếu đến từ quá trình nhân/hỗn hợp nhóm. Quiz[3] khoá đúng vào khẳng định này và explanation gọi nó là \"ràng buộc cấu trúc\", nên người học mang về một quy tắc sai.",
+      "nguon": null,
+      "de_xuat": "Viết: \"sàn ở không, cộng với việc phần lớn giá trị nằm sát sàn và một số quá trình nhân lên, làm lệch phải phổ biến\"; sửa quiz[3] tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Dữ liệu có hai đỉnh rõ rệt thường có nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm phân phối hai đỉnh không được dạy trong thân bài; chỉ xuất hiện trong nhánh kịch bản sections[6] (khối thực hành thứ hai, nằm trong mục gập \"Học sâu hơn\") và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau callout sections[3] (không chèn trước exercise) về hai đỉnh = trộn hai nhóm, hoặc thay câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Hệ thống có hai chế độ hoạt động khác nhau tuỳ theo tải ở từng thời điểm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: hai chế độ hoạt động (vd. có/không cache, tải thấp/cao) chính là hai nhóm trộn vào một phép đo - lời giải còn nêu \"yêu cầu có trong bộ nhớ đệm và không có\" làm ví dụ. options[1] (hai loại sự cố) cũng là một dạng trộn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. \"Phương sai quá lớn nên phải lấy thêm mẫu\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Muốn biết dữ liệu của mình có hình dạng gì thì làm cách nào rẻ nhất?",
+      "loai": "quiz",
+      "vi_sao": "Biểu đồ tần suất không được nhắc trong thân bài; chỉ có trong kịch bản sections[6] (bị gập) và summary/application. Trung vị và phân vị (quiz[0]) cũng chỉ hiện ở diagram và nhãn chart, chưa được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn dạy đọc trung vị, phân vị cao và biểu đồ tần suất sau callout sections[3].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.bat_dau.text",
+      "quote": "Trung bình là 3 MB (số minh hoạ), nhưng có vài nghìn tệp nặng hơn 5 GB",
+      "loai": "ky-thuat",
+      "vi_sao": "Số liệu bất khả: 2 triệu tệp × 3 MB = 6 TB tổng, nhưng chỉ 2.000 tệp × 5 GB đã là 10 TB. Trung bình không thể là 3 MB.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"vài trăm tệp nặng hơn 1 GB\" hoặc trung bình lớn hơn tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.tach_nhom.text",
+      "quote": "Nhóm tài liệu dự trù theo phân vị 95 của nó",
+      "loai": "ky-thuat",
+      "vi_sao": "Kết cục \"good\" dạy sai cho bài toán dung lượng: tổng dung lượng = trung bình × số tệp, nên với tổng thì trung bình (tính trên toàn bộ dữ liệu, không làm sạch) là con số đúng; phân vị 95 mỗi tệp không cho ra tổng. Bài áp thông điệp \"trung bình mô tả sai quan sát điển hình\" vào chỗ cần tổng.",
+      "nguon": null,
+      "de_xuat": "Viết: dự trù theo tổng (hoặc trung bình × số tệp) từng nhóm và tốc độ tăng của nhóm lớn; nói rõ trung bình đúng cho tổng, sai cho quan sát điển hình.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.ve_truoc.text",
+      "quote": "Nhóm tệp lớn là tài khoản doanh nghiệp, đúng nhóm làm đầy ổ đĩa.",
+      "loai": "bien-tap",
+      "vi_sao": "Kịch bản đổi chủ thể: nút loai_bo nói nhóm bị cắt là \"tài khoản video\", ve_truoc nói hai đỉnh là văn bản/video rồi bảo nhóm lớn là \"tài khoản doanh nghiệp\".",
+      "nguon": null,
+      "de_xuat": "Chọn một nhóm (video) và giữ nhất quán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Lệch phải là mặc định, không phải ngoại lệ",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; percentile, biểu đồ tần suất, hai đỉnh, ngưỡng hai độ lệch chuẩn đều bị hỏi nhưng không có mục riêng. Mạch lập luận dừng sau một đoạn và một callout.",
+      "nguon": null,
+      "de_xuat": "Thêm hai mục (bằng heading-mệnh đề) sau callout: đọc bằng phân vị; hai đỉnh là hai nhóm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bảng điều khiển nào cũng bắt đầu bằng trung bình, và cảnh báo nào cũng bắt đầu bằng độ lệch chuẩn.",
+      "loai": "bien-tap",
+      "vi_sao": "lead gần trùng ý và câu chữ với whyItMatters; closing[1] chỉ là câu \"Bài sau: ...\" không nối nội dung.",
+      "nguon": null,
+      "de_xuat": "Cho lead thêm một ví dụ cụ thể (tài khoản tám bản ghi) thay vì nhắc lại whyItMatters.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Đại lượng nào mô tả số liệu lệch phải tốt hơn trung bình?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (ví dụ bước lọc mean+2SD cắt mất tài khoản nào).",
+      "nguon": null,
+      "de_xuat": "Thêm câu: \"Mã khởi đầu in trung bình bao nhiêu sau khi lọc?\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy và trượt: Trung bình 136, Trung vị 100, 1% chiếm 3.7%."
+    },
+    {
+      "where": "sections[4] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 635 / 100 / 78.7%. Ngưỡng lọc mean+2*pstdev ≈ 10560, chỉ cắt tài khoản 50000."
+    },
+    {
+      "where": "quiz[1].explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "Mô phỏng tỷ lệ vượt mean+2SD: chuẩn 2,2%, mũ 5,0%, log-chuẩn σ=2 1,0%, Pareto α=1,5 0,9% - đuôi dày cho ít vượt hơn, trái với lời giải."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập cho thấy bằng con số vì sao bước làm sạch tự động xoá đúng nhóm chiếm 78,7% tổng bản ghi.",
+  "giong_van": "Câu gọn, tự nhiên, nhưng thân bài quá mỏng (một heading) nên nhiều ý chỉ được nói ở quiz và kịch bản."
+}

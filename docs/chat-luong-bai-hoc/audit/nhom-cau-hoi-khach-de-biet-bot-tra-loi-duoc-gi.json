@@ -1,0 +1,131 @@
+{
+  "slug": "nhom-cau-hoi-khach-de-biet-bot-tra-loi-duoc-gi",
+  "id": 2601,
+  "unit": "L142-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "5 câu đổi trả, khiếu nại",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi xếp mọi câu đổi trả vào ngăn 'cần người' và khoá 55%, trong khi khối comparison của chính bài ghi 'chính sách đổi trả đã viết sẵn' ở cột 'Hợp với bot', và bài 2600 (practicePrompt) bảo viết câu trả lời chuẩn cho đổi trả trước. Người học áp dụng đúng comparison sẽ tính khác đáp án khoá; câu hỏi không phân biệt hỏi chính sách đổi trả với một yêu cầu đổi trả cụ thể.",
+      "nguon": null,
+      "de_xuat": "Đổi đề thành '5 câu khiếu nại, xin đổi trả đơn bị lỗi' (rõ là ca cụ thể cần người), hoặc tách 'hỏi chính sách đổi trả' sang nhóm bot và tính lại các phương án.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Bài thực hành dưới đây cho bạn một buổi sáng với bốn tin nhắn.",
+      "loai": "bien-tap",
+      "vi_sao": "Đoạn dẫn và tiêu đề scenario ('Buổi sáng với bốn tin nhắn') nói bốn tin, nhưng scenario chỉ có tin số 1, 2, 3 rồi kết thúc.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'ba tin nhắn' ở cả paragraph và title, hoặc thêm tin thứ tư (vd. xin giảm giá riêng) vào scenario mà không thêm khối trước nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].label",
+      "quote": "Có trong tài liệu của shop?",
+      "loai": "ky-thuat",
+      "vi_sao": "Flow kiểm 'có trong tài liệu' trước khi kiểm 'tiền/ngoại lệ' và 'y tế, pháp lý, thuế'. Một câu y tế có thông tin trên bao bì (đúng tình huống nhiễu ở quiz[1]) sẽ đi qua bước 2 như câu bot trả lời được; thứ tự đúng là lọc nhạy cảm trước. Flow cũng không nói câu không có trong tài liệu mà không nhạy cảm thì vào ngăn nào.",
+      "nguon": null,
+      "de_xuat": "Đảo thứ tự: kiểm y tế/pháp lý/thuế trước, rồi tiền/ngoại lệ, cuối cùng mới 'có trong tài liệu?'; nói rõ không có trong tài liệu thì chuyển người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Dù shop bán thực phẩm chức năng hay dịch vụ kế toán, câu tư vấn chuyên môn nên chuyển tới chuyên gia.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với shop bán dịch vụ kế toán, chuyên gia chính là người của shop, nên câu thuế thuộc ngăn 'cần người' chứ không phải 'không trả lời'; ví dụ này làm mờ ranh giới giữa ngăn hai và ngăn ba mà bài vừa dựng.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ: 'kể cả khi bạn biết câu trả lời, bot không phải người chịu trách nhiệm tư vấn - chuyển cho người có chuyên môn, có thể là chính bạn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì bot không đọc được chữ 'hoàn tiền' nên sẽ trả lời hoàn toàn sai",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu của câu này (cùng với 'khách hỏi hoàn tiền luôn là khách xấu') không phải sai lầm người học thật sự mắc nên bị loại ngay; câu chỉ còn hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, vd. 'Vì chính sách hoàn tiền dài quá, bot không chép hết được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "55% (= 11 ÷ 20)",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 15 ký tự, ba nhiễu 39-45 ký tự: phương án duy nhất ngắn nhất, lệch xa dải ±20%.",
+      "nguon": null,
+      "de_xuat": "Thêm chú thích ngắn cho đáp án (vd. '55% (= 11 ÷ 20, chỉ nhóm thông tin cố định)').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba ngăn và dấu hiệu nhận ra",
+      "loai": "su-pham",
+      "vi_sao": "Hai heading của bài ('Ba ngăn và dấu hiệu nhận ra', 'Thử xếp một buổi sáng thật') là nhãn, không thành mạch lập luận; paragraph[8] chỉ giới thiệu khối thực hành.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, vd. 'Câu có tiền hoặc ngoại lệ là quyết định của bạn, không của bot'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s1.text",
+      "quote": "Bạn đã có bot mẫu trả lời giờ mở cửa.",
+      "loai": "su-pham",
+      "vi_sao": "Bài 2 của chặng giả định đã có bot, trong khi chặng mới tới bước phân loại câu hỏi; tiền đề chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bạn đã có câu trả lời mẫu cho giờ mở cửa'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "11÷20 = 55%; 16÷20 = 80%; 5÷20 = 25%; 20÷20 = 100%."
+    },
+    {
+      "where": "sections[4] flow, sections[9] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock trả về rỗng; scenario không có ngõ cụt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chep-20-cau-khach-hay-hoi-tu-tin-nhan-cu",
+      "noi_dung": "practicePrompt bài 2600 khoá 'Viết câu trả lời chuẩn cho giá, ship và đổi trả trước', còn quiz[3] bài này xếp đổi trả vào ngăn cần người; closing bài này 'Chia ba ngăn trước khi viết một dòng câu trả lời' ngược thứ tự với quiz[4] bài 2600."
+    },
+    {
+      "slug": "viet-cau-tra-loi-mau-giong-giong-cua-chu-shop",
+      "noi_dung": "Bài 2602 nhờ AI viết câu mẫu cho đổi trả để dùng cho bot, khớp comparison nhưng không khớp quiz[3] bài này."
+    }
+  ],
+  "diem_manh": "Ba ngăn được neo bằng lý do cụ thể (tiền, cảm xúc, tác hại) và callout 'phân vân thì chọn người' giải thích vì sao lời hứa của bot khó rút lại.",
+  "giong_van": "Ngắn gọn, tình huống đời thường dễ hình dung, nhưng heading là nhãn và đoạn dẫn scenario đếm sai số tin."
+}

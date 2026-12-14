@@ -1,0 +1,105 @@
+{
+  "slug": "dung-tin-loi-khen-cua-nguoi-thu-sai-cach",
+  "id": 2557,
+  "unit": "L137-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Tin chỗ lời nói và hành vi khớp nhau; điều tra chỗ chúng lệch.",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc trung tâm của bài được nói hai cách ngược nhau: flow bảo tin chỗ khớp và điều tra chỗ lệch, trong khi explanation câu mở đầu nói \"tin chỗ hai thứ lệch nhau\" và summary.formula \"tin chỗ chúng lệch nhau\"; flow bước 2 lại gọi chỗ lệch là \"chỗ đáng tin nhất\". Người học không biết khi lệch thì tin cái gì.",
+      "nguon": null,
+      "de_xuat": "Chốt một câu: khi lời nói và hành vi lệch nhau, tin hành vi và coi chỗ lệch là chỗ cần hỏi tiếp. Sửa explanation, summary.formula và flow bước 2, 5 cho cùng một cách nói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bạn thấy mình muốn giải thích khi người thử chê một chỗ. Điều đó cho thấy gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nói gì về phản ứng của chính người làm công cụ (muốn giải thích, nghe để bảo vệ); cả bài chỉ dạy đọc lời nói và hành vi của người thử. Ý này được dạy ở bài 2536 (Chặng 56) nhưng không có ở đây, nên câu hỏi kiểm một điều bài này không dạy. Để Medium vì bài liền trước trong lộ trình đã dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout hoặc paragraph: khi bị chê mà muốn giải thích là đang nghe để bảo vệ; chỗ người thử hiểu sai là chỗ công cụ chưa tự nói rõ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nhưng nó làm lời khen gần như không chứa thông tin.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài khẳng định lời khen chung chung \"coi như thông tin bằng không\" (sections[5].items[0]) mà không nói giới hạn: lời nói cụ thể (một lời chê chỉ đúng chỗ, một câu hỏi) vẫn có giá trị cao, và lời quiz[0].explanation mới nói \"không có nghĩa lời nói vô giá trị\". Thân bài thiếu phần khi nào lời nói đáng tin.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu phân biệt: lời khen chung chung ít thông tin, lời chê hoặc câu hỏi cụ thể thì nhiều thông tin vì đi ngược áp lực lịch sự.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Hai tuần sau, chị xem lịch sử chỉnh sửa và thấy chỉ chính chị nhập dữ liệu vào bảng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một tình huống \"ba người khen, chỉ mình bạn ghi dữ liệu, họ vẫn dùng sổ tay\" lặp ở whyItMatters, realWorldExample, practicePrompt, callout và scenario.bad_ship; năm trường kể một chuyện mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Đổi realWorldExample sang một tình huống khác (ví dụ lời khen khớp với việc dùng, để cho thấy khi nào tin được lời khen).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Lời hứa mơ hồ (\"để em xem rồi báo\") là từ chối nhẹ nhàng.",
+      "loai": "bien-tap",
+      "vi_sao": "list ngay sau flow nhắc lại flow và gần như trùng keyTakeaways[3]; ba khối liên tiếp nói cùng bốn ý.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph giải thích vì sao câu hỏi về việc đã làm khó trả lời cho vừa lòng (phải nhớ lại sự việc, không chọn được câu dễ nghe).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao lời khen không đủ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; flow, list, aiLab, callout, scenario nối nhau không có heading dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow và trước callout, ví dụ \"Hỏi về việc đã làm, không hỏi ý kiến\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Bài sau: khi công cụ hỏng đúng lúc đồng nghiệp cần.",
+      "loai": "su-pham",
+      "vi_sao": "Nối với bài sau chỉ bằng câu \"bài sau nói về\" (rubric T4).",
+      "nguon": null,
+      "de_xuat": "Nối bằng nội dung, ví dụ việc dùng thật cũng là lúc công cụ bắt đầu có thể hỏng giữa giờ cần.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nho-nguoi-khac-xem-va-ghi-lai-ho-vap-o-dau",
+      "noi_dung": "Không mâu thuẫn: bài 2536 dạy ghi lại thay vì giải thích, là nơi duy nhất trong lộ trình dạy ý mà quiz[4] bài này hỏi."
+    }
+  ],
+  "diem_manh": "aiLab spotError đối chiếu bản tóm tắt với bản ghi gốc là bài tập thật, bắt đúng lỗi \"nghe điều mình muốn nghe\", và câu hỏi về việc đã làm được dạy bằng ví dụ cụ thể.",
+  "giong_van": "Giọng thân thiện, câu ngắn, ví dụ đời thường đĩa còn đầy rất trúng; nhưng quy tắc chốt bị nói ngược nhau giữa các trường và một tình huống lặp ở năm chỗ."
+}

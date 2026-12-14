@@ -1,0 +1,120 @@
+{
+  "slug": "tu-tich-luy-sang-truyen-lai",
+  "id": 393,
+  "unit": "L036-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 2},
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4]",
+      "quote": "Ba giai đoạn này có gắn với số năm kinh nghiệm không?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy quan hệ giữa giai đoạn và số năm; ý này chỉ xuất hiện ở closing, và câu closing \"Không có mốc năm nào đánh dấu các giai đoạn này\" lại nghiêng về phương án nhiễu \"Không, vì ... không thể so sánh theo bất kỳ mốc nào\" chứ không về đáp án \"Chỉ gắn lỏng lẻo\". Người học đọc kỹ closing dễ chọn sai, trong khi ba bài trước của chặng vẫn dùng mốc năm (\"Sau mười năm\", \"hai năm đầu\").",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[2] một câu nói số năm là chỉ báo thô (người ba năm có phản hồi tốt vs người tám năm lặp việc), và sửa closing thành \"Số năm chỉ gắn lỏng lẻo với các giai đoạn này\" cho khớp đáp án.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vài việc dừng lại khi bạn nghỉ một tuần",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 39 ký tự bên cạnh ba nhiễu đúng 84 ký tự mỗi cái: đáp án là phương án ngắn duy nhất, lệch xa dải ±20% (AGENTS.md luật 6) - loại được ba nhiễu dài mà không cần hiểu bài. quiz[0] cũng vậy ở mức nhẹ hơn (53 so với 80-90).",
+      "nguon": null,
+      "de_xuat": "Rút ngắn các phương án nhiễu về khoảng 45-55 ký tự, giữ nguyên sai lầm mỗi cái mang; không kéo dài đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Bạn là người duy nhất nắm được toàn bộ kiến trúc của hệ thống mà đội đang phát triển",
+      "loai": "quiz",
+      "vi_sao": "Là người duy nhất nắm một phần hệ thống gần như chính là định nghĩa của nút thắt hiểu biết mà bài nói tới; người hiểu bài có thể bảo vệ phương án này. Lời giải bác hai nhiễu (nhiều câu hỏi, bận) nhưng không nói gì về nhiễu này. Câu hỏi có giới hạn \"rõ nhất\" nên chưa tới mức High.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation một câu: \"Tự thấy mình là người duy nhất nắm kiến trúc vẫn là cảm nhận; việc dừng lại thì là quan sát.\" hoặc thay nhiễu bằng một sai lầm khác.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba cách kia đều truyền được thông tin, và thông tin không phải thứ đang thiếu.",
+      "loai": "su-pham",
+      "vi_sao": "Khẳng định tuyệt đối rằng thông tin không thiếu đi ngược với bài ngay trước (nghe-giai-doan-sau) nơi việc viết lại hiểu biết được dạy là cách gỡ rủi ro \"hiểu biết đang nằm trong đầu một người\". Câu hỏi hỏi \"hiệu quả nhất\" nên đáp án vẫn đứng, nhưng lời giải hạ giá tài liệu quá mức.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Ba cách kia truyền được thông tin, và cần cho phần biết-cái-gì; nhưng kinh nghiệm ra quyết định chỉ hình thành khi chính người đó phải quyết.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "interactiveType",
+      "quote": "\"interactiveType\": \"chart\"",
+      "loai": "su-pham",
+      "vi_sao": "Trường này làm trang dựng widget InteractiveChart (\"Tải nhân bội tách khỏi tải tuyến tính từ lúc nào\" - kế hoạch dung lượng máy chủ) trong mục thử nghiệm tương tác của một bài về giai đoạn nghề nghiệp. Khối hình không phục vụ nội dung bài, và người học gặp nó ở luồng chính.",
+      "nguon": null,
+      "de_xuat": "Bỏ interactiveType khỏi bài 393 trong lib/career-stage-lessons.ts; flow và scenario đã đủ khối hình và khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].label",
+      "quote": "Cách cũ không ngừng hiệu quả, nó chỉ hết trần",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"cách cũ vẫn hiệu quả nhưng hết dư địa/trần\" lặp ở whyItMatters, realWorldExample, callout, quiz[0], keyTakeaways[1], flow steps[3], scenario bad_back và summary.commonMistake; ý \"nghỉ một tuần xem việc nào dừng\" lặp ở quiz[2], practicePrompt, keyTakeaways[2], summary.action, application và flow steps[4]. Các trường chép lại nhau thay vì thêm góc nhìn (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ ý hết trần ở callout và quiz; cho whyItMatters, keyTakeaways và realWorldExample mỗi chỗ một góc khác (vd. dấu hiệu sớm nhận ra đã chạm trần).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "Một trục duy nhất chạy qua cả ba",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và một paragraph; cơ chế (vì sao mỗi giờ đặt vào người khác cho kết quả lớn hơn, vì sao tín hiệu ngắn hạn trỏ ngược) chỉ được nêu trong một câu, không giải thích từng bước. Phần lớn nội dung dạy dồn vào scenario và flow. Không có mục sai lầm thường gặp trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[2] thành 2-3 đoạn mở bằng cụm in đậm (đòn bẩy, tín hiệu ngắn hạn, phép thử một tuần); đổi heading hiện có thành mệnh đề mang lập luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba thứ kia đều thay đổi nhưng chúng thay đổi theo cùng một chiều và không đòi hỏi đổi cách làm việc",
+      "loai": "quiz",
+      "vi_sao": "Phương án \"Phạm vi trách nhiệm và số người mà bạn phải phối hợp\" tăng lên thì rõ ràng có đòi đổi cách làm việc (phối hợp nhiều người hơn), nên lý do lời giải đưa ra để loại nó không đứng vững; nhiễu này đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Lời giải nên nói phạm vi và số người phối hợp là hệ quả của việc tỷ lệ dịch chuyển, không phải trục gốc.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Cách làm cũ vẫn hiệu quả",
+      "loai": "su-pham",
+      "vi_sao": "Trường company là một khẩu hiệu, ví dụ là một nhân vật giả định không tên, không bối cảnh công ty hay dự án; nó nhắc lại callout chứ không thêm bằng chứng thực tế.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ có bối cảnh cụ thể (khái niệm bus factor, hoặc một mô tả đã công bố về staff engineer chuyển từ tự làm sang nhân bản cách làm).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[4] scenario", "ket_qua": "khop", "ghi_chu": "Duyệt đồ thị bằng python3: 3 đường từ s1 đều tới ending (1 good, 2 bad), không nút cụt, không vòng, không nút mồ côi."},
+    {"where": "lesson", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise hay mã trong question; không có gì để chạy."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "nghe-giai-doan-sau", "noi_dung": "Bài 392 dạy viết lại hiểu biết để gỡ rủi ro hiểu biết nằm trong đầu một người; quiz[3].explanation bài này nói tài liệu chỉ truyền thông tin và \"thông tin không phải thứ đang thiếu\"."}
+  ],
+  "diem_manh": "Scenario và flow cụ thể hoá đúng cơ chế của bài - tín hiệu ngắn hạn bảo lấy lại việc trong khi đường dài cần giữ nguyên - và phép thử một tuần là hành động đo được.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn, giọng người nói với đồng nghiệp; nhưng ít heading và lặp cùng hai ý qua gần mọi trường."
+}

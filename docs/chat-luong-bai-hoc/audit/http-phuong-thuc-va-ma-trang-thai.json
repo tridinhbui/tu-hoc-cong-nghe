@@ -1,0 +1,141 @@
+{
+  "slug": "http-phuong-thuc-va-ma-trang-thai",
+  "id": 270,
+  "unit": "L023-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "summary.commonMistake",
+      "quote": "kể cả nhóm 4xx vốn không bao giờ tự khỏi",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai như một khẳng định tuyệt đối: 429 và 408 thuộc nhóm 4 và tự khỏi sau khi chờ, đúng điều chính bài dạy ở realWorldExample và quiz[4]. Cùng lỗi ở keyTakeaways[0] ('đừng thử lại tự động'), openingOptions[0] ('gửi lại y hệt cũng vẫn lỗi') và sections[6]. Bài ma-trang-thai-phan-hoi nêu rõ ngoại lệ 429 và 408.",
+      "nguon": null,
+      "de_xuat": "Nói 'phần lớn mã 4xx' và nêu ngoại lệ 429/408 (chờ rồi gửi lại) ngay trong list sections[5] và trong keyTakeaways[0], summary, câu mở đầu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].code",
+      "quote": "lỗi phía gọi - sửa yêu cầu",
+      "loai": "ma",
+      "vi_sao": "Mã in '429 lỗi phía gọi - sửa yêu cầu': 429 cần chờ rồi thử lại, không cần sửa yêu cầu. Bài ma-trang-thai-phan-hoi dùng đúng câu '429 dừng, sửa yêu cầu - vì 429 thuộc nhóm 4 như 404' làm phương án nhiễu, nên khối mã này dạy đúng sai lầm mà bài kia chấm là sai.",
+      "nguon": null,
+      "de_xuat": "Thêm nhánh riêng cho 429 (và 408): 'chờ theo thời gian bên kia báo rồi thử lại'; ghi đầu ra vào caption.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].task",
+      "quote": "Bài đã phân biệt PUT với PATCH.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không hề nhắc tới PATCH (chỉ có GET, POST, PUT, DELETE trong conceptTable); nhiệm vụ sim viện dẫn một nội dung chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu này, hoặc thêm một dòng PATCH vào conceptTable sections[2] (sửa một phần, khác PUT thay toàn bộ).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].code",
+      "quote": "[200, 201, 304, 400, 401, 404, 429, 500, 503]",
+      "loai": "ky-thuat",
+      "vi_sao": "304 Not Modified được in là 'chuyển hướng', và list sections[5].items[1] mô tả nhóm 3 là 'thứ bạn cần nằm ở địa chỉ khác'; 304 không chuyển đi đâu mà báo bản lưu trong cache vẫn dùng được.",
+      "nguon": null,
+      "de_xuat": "Dùng 301/302 làm ví dụ nhóm 3, hoặc nói rõ 304 là ngoại lệ trong nhóm 3.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "DELETE lặp lại vẫn 204 (bất biến khi lặp)",
+      "loai": "ky-thuat",
+      "vi_sao": "Gợi ý rằng bất biến khi lặp đòi trả cùng mã, trái với conceptTable sections[2] ('dù mã trả về có thể khác nhau') và với phương án nhiễu quiz[2].options[2]; DELETE lần hai trả 404 vẫn bất biến.",
+      "nguon": null,
+      "de_xuat": "Viết 'DELETE lặp lại trả 204 (chọn thiết kế này; 404 cũng hợp lệ - bất biến nói về trạng thái, không về mã)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Cuối cùng là phần đầu: chỗ đặt thông tin VỀ yêu cầu",
+      "loai": "bien-tap",
+      "vi_sao": "'Phần đầu' (header) và 'bất biến khi lặp lại' (idempotent) là dịch tự chế không kèm từ gốc; tên header thật (Content-Type, Authorization, Retry-After) không xuất hiện ở đâu, nên người học không nhận ra chúng trong tài liệu API thật. Phần header chỉ có một paragraph, không heading.",
+      "nguon": null,
+      "de_xuat": "Giữ header, idempotent, idempotency key; cho một ví dụ yêu cầu HTTP thật với ba header kèm tên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Nhưng thử lại phải giãn dần khoảng cách",
+      "loai": "quiz",
+      "vi_sao": "Ý thử lại có giãn cách (backoff) chỉ có ở lời giải quiz và keyTakeaways[1], thân bài không dạy; callout sections[6] nói nhóm 5 đáng thử lại mà không nêu điều kiện giãn cách hay tính bất biến của thao tác.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout sections[6] về giãn cách và về việc chỉ thử lại thao tác bất biến hoặc có mã định danh yêu cầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Phương thức GET khác POST ở điểm quan trọng nhất nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có hai khối mã chạy được nhưng không câu quiz nào đọc mã hay dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: hàm nhom trong sections[9] in gì với 429 - sau khi đã sửa nhánh 429.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Đã chạy bằng node: in đúng chín dòng phân nhóm; nhưng nhãn cho 304 và 429 sai về nội dung (xem findings)."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đã chạy: mọi dòng trả 200 - trượt như mong muốn."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đã chạy: đầu ra khớp đúng expectedOutput bảy dòng."
+    },
+    {
+      "where": "sections[13] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission putReplace có trong lib/tools/mission-ids.json."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ma-trang-thai-phan-hoi",
+      "noi_dung": "Bài kia dạy nhóm 4 phải đổi yêu cầu 'trừ 429 và 408' và chấm '429 dừng, sửa yêu cầu - vì 429 thuộc nhóm 4 như 404' là sai; bài này in 429 là 'sửa yêu cầu' và nói 4xx không bao giờ tự khỏi."
+    },
+    {
+      "slug": "gioi-han-tan-suat-va-thu-lai",
+      "noi_dung": "Bài kia thử lại khi lỗi là 429 hoặc 5xx; bài này nói đừng thử lại tự động mọi 4xx."
+    }
+  ],
+  "diem_manh": "Gắn mã trạng thái với quyết định thực dụng (lỗi của ai, có thử lại không) và nối thẳng sang tính bất biến, kèm bài tập định tuyến bắt người học chọn đúng 404/400/201/204/405.",
+  "giong_van": "Giọng rõ, câu ngắn và có hệ quả thực dụng, nhưng phần lớn thân bài là conceptTable, list, comparison nối nhau bằng callout, và thuật ngữ header/idempotent bị dịch tự chế."
+}

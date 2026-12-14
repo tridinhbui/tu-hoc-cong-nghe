@@ -1,0 +1,154 @@
+{
+  "slug": "mot-lan-toi-uu-lon",
+  "id": 1001,
+  "unit": "L038-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Báo con số sau khi đã loại tính năng đó khỏi phép đo của cả hai kỳ",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu này chính là cách so sánh cùng phạm vi mà quiz[3].explanation của cùng bài khuyên làm ('phải dựng lại chỉ số của kỳ trước trên cùng phạm vi với kỳ này'). Lời giải quiz[2] lại gọi nó là 'chỉnh sửa phép đo'. Người hiểu bài bảo vệ được nhiễu này, và bài tự mâu thuẫn giữa hai câu.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành 'Chỉ báo con số sau khi loại tính năng, bỏ con số tổng' để nó sai rõ ràng, và sửa lời giải cho khớp quiz[3].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Kiểm tra lại xem hệ thống đo lường có thay đổi cách tính trong quý không",
+      "loai": "quiz",
+      "vi_sao": "Với 'một mức cải thiện lớn bất thường', kiểm tra phép đo có đổi không là bước đầu tiên hợp lý và phổ biến (và quiz[3] của chính bài dạy rằng phạm vi đo đổi làm hai kỳ không so được). Lời giải tự nhận nó 'hợp lý nhưng đến sau' mà không nói vì sao phải sau.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu hoặc nói trong lời giải vì sao tách phần một lần đi trước kiểm tra phép đo; hoặc đổi đề thành 'trước khi đặt mục tiêu quý sau'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Các chỉ số trước và sau không so trực tiếp được vì phạm vi đo đã đổi",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm 'phạm vi đo thay đổi giữa hai kỳ' và cách dựng lại chỉ số kỳ trước trên cùng phạm vi chỉ xuất hiện trong quiz này; thân bài chỉ dạy tách phần một lần bằng phép trừ, không nói về khả năng so sánh giữa hai kỳ.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài (sau formula) về phạm vi đo và cách dựng lại kỳ trước.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba việc kia đều hợp lý nhưng đến sau.",
+      "loai": "quiz",
+      "vi_sao": "Một trong 'ba việc kia' là 'Ghi nhận kết quả rồi đặt mục tiêu quý sau ở mức tương đương' - đúng sai lầm mà summary.commonMistake của bài nêu. Gọi nó là hợp lý dạy ngược lại bài.",
+      "nguon": null,
+      "de_xuat": "Viết 'Đặt mục tiêu ở mức tương đương chính là sai lầm bài này cảnh báo; hai việc còn lại hợp lý nhưng đến sau…'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].variables[1].description",
+      "quote": "Đo bằng cách chạy lại phép đo với tính năng đã gỡ được tính vào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sau khi đã gỡ tính năng thì không thể 'chạy lại phép đo' trên sản phẩm với nó; cách khả thi là tính lại chỉ số kỳ trước sau khi loại các yêu cầu của tính năng đó (như quiz[3].explanation nói), hoặc đo ở môi trường thử. Bài đưa hai phương pháp khác chiều mà không nối chúng.",
+      "nguon": null,
+      "de_xuat": "Viết 'Đo bằng cách tính lại chỉ số kỳ trước khi đã loại phần của tính năng bị gỡ; nếu không làm được thì ước lượng và ghi rõ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.muc-tieu-ao.text",
+      "quote": "thời gian tải đứng yên ở 1,8 giây",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với chính mô hình của bài: phần lặp lại được 0,3 giây vẫn tiếp diễn, nên quý sau phải về khoảng 1,5 giây chứ không 'đứng yên'; điều sai là mục tiêu 40% chứ không phải đà biến mất. Tương tự ở ket-bad-cat ('Chỉ số đứng yên').",
+      "nguon": null,
+      "de_xuat": "Viết 'thời gian tải chỉ xuống khoảng 1,5 giây, xa mục tiêu 40%'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "100%, vì phải cộng cả hai phần lại",
+      "loai": "quiz",
+      "vi_sao": "Gần như nhiễu vô nghĩa (cộng 60% với 40% của hai đại lượng khác nhau), bị loại ngay; sai lầm thật hay gặp là 24% (= 60% × 40%) hoặc 'phần còn lại nhanh lên 40% trên phần của nó', không có mặt. Đáp án 16% cũng là điểm phần trăm trên tổng chứ không phải 'phần còn lại nhanh lên bao nhiêu' theo nghĩa đen.",
+      "nguon": null,
+      "de_xuat": "Thay bằng '24% (= 60% × 40%, lấy nhầm phần một lần)' và nói rõ trong đề 'tính trên độ trễ ban đầu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "Hỏi mức cải thiện nào lặp lại được, không hỏi mức cải thiện tổng là bao nhiêu",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp gần nguyên văn ở keyTakeaways[0]; list này lặp tiếp ở keyTakeaways[1]; closing[1] lặp keyTakeaways[3]; summary.keyIdea lặp closing[0]. Thân bài còn có chuỗi list → formula → comparison liền nhau không paragraph nối, và chỉ hai heading.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways/closing để thêm góc nhìn, thêm paragraph giữa list và formula, và tách thêm heading cho phần cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "lap_lai = tong",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập qua được bằng đúng một sửa một dòng mà gợi ý thứ nhất đọc gần như nguyên văn ('phần còn lại sau khi trừ đi các thay đổi một lần'); nó có gắn với kỹ năng nhưng quá dễ, và không có câu đọc mã/dự đoán đầu ra trong quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một trường hợp khó hơn (hai khoản một lần, hoặc khoản một lần tính theo phần trăm) để đầu ra phụ thuộc vào việc hiểu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "tắt một tính năng xuất báo cáo mà chỉ vài chục người dùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Để p99 đi từ 800 xuống 480ms, các yêu cầu của tính năng bị gỡ phải chiếm cỡ trên 1% tổng số yêu cầu; bài không nói điều kiện này, nên ví dụ dễ bị đọc là 'một tính năng vài chục người dùng nào cũng kéo được p99'.",
+      "nguon": null,
+      "de_xuat": "Thêm một mệnh đề: 'mỗi lần xuất sinh hàng nghìn yêu cầu nặng, đủ chiếm hơn 1% lưu lượng'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Lặp lại được: 300 ms' và 'Dự báo cuối quý sau: 300 ms' - trượt."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 300/150/150/50%/450 ms, khớp expectedOutput."
+    },
+    {
+      "where": "sections[9] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "100-min(x,1)*mot-x*lap: nhỏ nhất 20 ở x=4, mot=40, lap=10; không âm, không NaN."
+    },
+    {
+      "where": "openingOptions[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "0,4 × 0,4 = 0,16; kịch bản 3,0→1,8 giây = 40%, 1,2 − 0,9 = 0,3 giây; practicePrompt 35 − 30 = 5 điểm."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý tưởng 'phần nào lặp lại được vào quý sau' được đóng khung bằng một phép tách rõ (Total, One, Run, Ratio) và một kịch bản báo cáo quý gần với việc người học sẽ gặp.",
+  "giong_van": "Giọng tự nhiên, có những câu đáng nhớ ('Nó chưa bao giờ có đà - chỉ có một nhát cắt'), nhưng thân bài mỏng (hai heading) và cùng một câu lặp lại ở list, keyTakeaways, closing và summary."
+}

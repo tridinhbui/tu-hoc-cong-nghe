@@ -1,0 +1,134 @@
+{
+  "slug": "cau-truc-so-huu-ha-tang",
+  "id": 1209,
+  "unit": "L047-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Hậu quả đầu thì đi vào kiến trúc",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí ('Hậu quả đầu'), nhưng sau khi balanceLessonQuizzes đảo thứ tự, đáp án đúng nằm ở options[3]; options[0] hiện là 'Chi phí trên mỗi đơn vị việc tăng lên…' - một hậu quả tài chính. Người học đọc lời giải sẽ được chỉ sang đúng phương án mà câu trước vừa gọi là tài chính.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Ép chuyển tải hoặc giữ hệ thống lẽ ra nên tắt thì đi vào kiến trúc…'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Phần cam kết không dùng tới vẫn phải trả trong mười tám tháng, và nó lớn hơn toàn bộ khoản tiết kiệm mà mức giảm kia từng mang lại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tính lại với số trong chính ví dụ: cam kết 70 (trên mức trung bình 100), lượng dùng giảm 40% còn 60, nên phần không dùng chỉ là 10 đơn vị. Với mức giảm d: tiết kiệm 12 tháng đầu = 840d, phần thừa 18 tháng = 180(1-d); phần thừa chỉ lớn hơn khi d < 17,6%. Với 'mức giảm lớn' 30% thì tiết kiệm 252 so với thừa 126, và ngay sau cú giảm cam kết vẫn rẻ hơn trả theo nhu cầu (49 so với 60 mỗi tháng). Ví dụ minh hoạ cho điều ngược với kết luận của nó; hơn nữa 70% mức trung bình gần đúng là 'phần nền' mà bài khuyên cam kết.",
+      "nguon": null,
+      "de_xuat": "Đổi số cho khớp kết luận (vd. cam kết 100% mức trung bình, lượng dùng giảm 60%), hoặc nêu mức giảm và tính lại trong mô tả.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[2]",
+      "quote": "Dung lượng co giãn tức thời: đắt nhất, có ngay. Dùng cho đỉnh hiếm, và chấp nhận rằng đôi khi nó không có",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình ba tầng không khớp bảng giá đám mây phổ biến: dung lượng 'đôi khi không có' (Spot/preemptible) là tầng RẺ NHẤT chứ không đắt nhất, còn tầng 'có ngay, ngừng bất cứ lúc nào' chính là trả theo nhu cầu. Bài không gọi tên sản phẩm thật nào nên người học không ánh xạ được, và có thể bỏ sót tầng rẻ nhất cho tải chạy lại được. Bài tiet-kiem-ha-tang-cach-nao-that-su-hieu-qua dạy 'Máy giá rẻ có thể bị thu hồi'.",
+      "nguon": null,
+      "de_xuat": "Gọi tên ba tầng theo sản phẩm thật (cam kết dài hạn / theo nhu cầu / máy giá rẻ có thể bị thu hồi), hoặc nói rõ tầng thứ ba là gì (dịch vụ serverless? dung lượng từ bên thứ ba?) và vì sao nó đắt nhất.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Vì mức sử dụng thay đổi dần dần nên chỉ nhận ra được khi so sánh qua nhiều kỳ liên tiếp",
+      "loai": "quiz",
+      "vi_sao": "Đây là một lý do đúng để xem lại theo nhịp, và chính nút 'good' của scenario minh hoạ nó ('Lần rà soát đầu tiên cho thấy nhu cầu nền ổn định hơn dự kiến'). Còn đáp án được khoá ('sự kiện thường chính là thứ làm phần cam kết trở nên thừa') không giải thích vì sao xem lại theo nhịp cứu được: hợp đồng ba năm đã ký thì xem lại mỗi sáu tháng cũng không giảm được phần đã cam kết khi khách hàng lớn bỏ đi. Nhiễu cũng đúng, và lập luận của đáp án có lỗ hổng.",
+      "nguon": null,
+      "de_xuat": "Viết rõ cơ chế: xem lại theo nhịp cho phép cam kết bậc thang (chia nhỏ, lệch kỳ hạn) và không gia hạn/không thêm khi xu hướng đi xuống; rồi viết lại nhiễu thành sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].caption",
+      "quote": "rồi để ý điểm thấp nhất của đường: nó nằm đúng ở phần nền ổn định",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng trong biểu đồ chỉ vì mô hình coi nhu cầu không đổi bằng 'nen'. Với nhu cầu dao động, điểm rẻ nhất là mức được dùng ở ít nhất tỷ lệ r số giờ - thường cao hơn mức nền. Chạy chính dữ liệu của exercise với bước 1: rẻ nhất ở 62 (552,4) chứ không phải 60 (554); với r = 0,5 trên lưới 10 thì rẻ nhất là 70. Bài trình bày quy tắc an toàn (cam kết phần nền kịch bản xấu) như thể nó là điểm tối ưu chi phí, mà không nói đó là hai câu hỏi khác nhau.",
+      "nguon": null,
+      "de_xuat": "Nói trong caption rằng mô hình giả định nhu cầu bằng phẳng, và thêm một câu: 'cam kết thêm một đơn vị có lợi khi nó được dùng ở hơn r phần thời gian; cam kết đúng phần nền là chọn an toàn, đổi một ít tiết kiệm lấy khả năng chịu kịch bản xấu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Phần nào nên được trả bằng cam kết dài hạn?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra (chuẩn mục 5.1); exercise cũng không có trường giải thích vì sao starter sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'tong_chi(70) in ra gì?' hoặc 'Bỏ max(…, 0) thì tong_chi(90) sai thế nào?'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba tầng",
+      "loai": "bien-tap",
+      "vi_sao": "Heading đầu là nhãn, không phải mệnh đề; đọc riêng heading không ra được lập luận ở phần đầu.",
+      "nguon": null,
+      "de_xuat": "Vd. 'Cùng dung lượng, ba mức giá đổi lấy ba mức ràng buộc'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "40",
+      "loai": "quiz",
+      "vi_sao": "Đáp án và nhiễu '70' là số trần cạnh hai phương án dài 80-90 ký tự (luật 6); '70' không mang phép tính tạo ra nó (luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết '70 (= nền 40 + toàn bộ dao động 30)' và rút gọn hai phương án dài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 'Toàn bộ theo nhu cầu: 0 … Mức rẻ nhất: 0 (0)' - trượt như mong muốn."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra khớp đúng expectedOutput (842 / 554 / 653 / 60 (554)). Kiểm thêm: tối ưu theo bước 1 là 62 (552,4)."
+    },
+    {
+      "where": "sections[11] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính x*r+max(nen-x,0) và nen ở hai đầu thanh trượt (nen 20-90, r 0,4-0,9, x 0-100): không NaN; cực tiểu luôn tại x = nen."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Dung lượng co giãn tức thời: đắt nhất, có ngay. Dùng cho đỉnh hiếm, và chấp nhận rằng đôi khi nó không có — tầng nào trong bảng giá AWS/GCP/Azure 2026 vừa đắt hơn trả theo nhu cầu vừa có thể không có? Dung lượng thu hồi được (Spot) thì rẻ nhất."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tiet-kiem-ha-tang-cach-nao-that-su-hieu-qua",
+      "noi_dung": "Bài kia dạy 'Máy giá rẻ có thể bị thu hồi' (tầng có thể không có là tầng rẻ), bài này gắn đặc tính 'đôi khi nó không có' cho tầng đắt nhất."
+    }
+  ],
+  "diem_manh": "Callout 'cam kết thừa biến thành áp lực kỹ thuật' giải thích một cơ chế ít ai nói, và exercise Python thất bại-trước-thành-công cho người học tự tính được đường chi phí.",
+  "giong_van": "Tiếng Việt tự nhiên, câu gọn, lập luận theo hai chiều giá/ràng buộc rõ; vài heading còn là nhãn."
+}

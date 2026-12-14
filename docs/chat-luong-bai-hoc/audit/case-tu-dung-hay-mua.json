@@ -1,0 +1,124 @@
+{
+  "slug": "case-tu-dung-hay-mua",
+  "id": 1028,
+  "unit": "L041-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].left.text",
+      "quote": "Sáu tuần công so với ba trăm nghìn mỗi tháng - nghe như tự dựng có lãi sau hai năm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép tính không ra hai năm với số của chính bài: chart (sections[7]) đặt 1 tuần công = 40 giờ, mặc định 0,15 triệu/giờ → 6 tuần = 36 triệu; phí thuê 0,3 triệu/tháng → hoà vốn sau 120 tháng (10 năm). Muốn ra 24 tháng thì giờ công phải là 30 nghìn đồng, dưới cả mức min 0,1 triệu của chart. Cùng con số lặp ở aiLab sections[6].segments[0] và realWorldExample.",
+      "nguon": null,
+      "de_xuat": "Sửa con số cho khớp chart: hoặc phí thuê lớn hơn (vd. 1,5 triệu/tháng → 24 tháng với 36 triệu), hoặc bỏ \"hai năm\" và ghi đúng kết quả phép tính ngây thơ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].caption",
+      "quote": "Kéo giờ bảo trì về 0 để thấy phép tính ngây thơ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ở giá trị mặc định, đường \"chỉ tính công dựng\" (36 triệu) luôn cao hơn đường \"Mua\" (0,3x, tới 10,8 triệu ở tháng 36): ngay cả phép tính ngây thơ cũng nói mua rẻ hơn, nên chart không cho thấy cơ chế bài dạy (phép tính bỏ bảo trì làm tự dựng *trông* có lãi). Đã tính lại tại x = 0/12/24/36.",
+      "nguon": null,
+      "de_xuat": "Đặt mặc định phi sao cho đường ngây thơ cắt đường Mua trong khoảng 36 tháng (vd. phi = 1,5 triệu → cắt ở tháng 24), còn đường có bảo trì thì không cắt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lợi ích kia đều có thật và là phần thưởng kèm theo.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều đúng, trong khi câu hỏi \"Vì sao nên bọc dịch vụ mua sau một lớp của mình?\" không giới hạn \"lý do chính\" - người chọn \"chạy kiểm thử mà không gọi thật ra dịch vụ bên ngoài\" trả lời đúng mà bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Lý do chính để bọc ... là gì?\" (hoặc thay ba nhiễu bằng lợi ích không có thật).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Đội thường lạc quan về tốc độ của chính mình khi lập kế hoạch",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: lạc quan khi ước lượng (planning fallacy) là lý do có thật và phổ biến khiến chi phí tự dựng bị đánh giá thấp; chính openingOptions[2] của bài nói \"tự dựng luôn tốn nhiều thời gian hơn dự tính ban đầu\". Câu hỏi không giới hạn \"lý do chính\" và explanation không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Phần chi phí nào hay bị bỏ sót hoàn toàn khỏi ước tính?\" hoặc thay nhiễu bằng một nhầm lẫn thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Làm hệ thống phức tạp hơn mức cần thiết cho quy mô",
+      "loai": "quiz",
+      "vi_sao": "Có thể bảo vệ được là một tác hại thật của tự dựng phần không phải lõi; câu hỏi \"có hại thế nào\" mở, explanation chỉ nói chi phí cơ hội là \"chi phí thật\" mà không bác. Phương án cũng ngắn hơn nhóm (51 so với ~60 ký tự).",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Tác hại lớn nhất\" hoặc thay nhiễu bằng một sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Thứ họ mua được bằng sáu tuần là một dịch vụ tương đương thứ tốn ba trăm nghìn mỗi tháng.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu rối, không rõ chủ ngữ và ý (có lẽ muốn nói \"sáu tuần ấy đổi lấy một thứ thuê được với ba trăm nghìn mỗi tháng\").",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Sáu tuần ấy dựng ra đúng thứ họ thuê được với ba trăm nghìn mỗi tháng.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Tự dựng phần tạo ra khác biệt, mua phần ai cũng phải có.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng closing[0] (\"Tự dựng thứ làm bạn khác biệt. Mua thứ ai cũng phải có.\"); \"bọc sau một lớp\" lặp ở keyTakeaways[3], summary.formula, sections[5], practicePrompt, aiLab và quiz[2]; \"dồn công vào chỗ ... không ai để ý\" lặp ở explanation, keyTakeaways[1], quiz[3].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. \"lõi\" thay đổi theo thời gian), bỏ một trong các lần nhắc \"bọc sau một lớp\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Loại hai mua, vì làm tốt hơn cũng không ai để ý.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích giới hạn: không bàn khi nào phần \"ai cũng phải có\" vẫn nên tự dựng (quy mô làm phí thuê vượt xa chi phí vận hành, yêu cầu pháp lý về lưu trữ dữ liệu, nhà cung cấp không đáp ứng). Quiz[4] lại dùng đúng các yếu tố đó làm nhiễu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn về giới hạn của quy tắc lõi/không lõi sau comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] chart",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính tay ở mặc định (tuan=6, baotri=8, gia=0.15, phi=0.3): x=0: 36/36/0; x=12: 36/50.4/3.6; x=24: 36/64.8/7.2; x=36: 36/79.2/10.8. Đường Mua không cắt đường ngây thơ trong 36 tháng - lệch với câu \"có lãi sau hai năm\". Không có NaN ở hai đầu."
+    },
+    {
+      "where": "sections[6] aiLab",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "spotError: ba đoạn có error đúng là ba đoạn trái nguyên tắc; ba đoạn không error đúng với bài."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Thứ họ mua được bằng sáu tuần là một dịch vụ tương đương thứ tốn ba trăm nghìn mỗi tháng. — giá thuê dịch vụ gửi email giao dịch cỡ ba trăm nghìn đồng/tháng ở 2026-11 có còn sát thực tế không (con số minh hoạ, cần ghi rõ là minh hoạ hoặc tra bảng giá)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tiêu chí \"vị trí trước, chi phí sau\" được dựng rõ và aiLab soát đề xuất do AI viết là bài thực hành sát việc thật.",
+  "giong_van": "Câu ngắn, tự nhiên, ít thuật ngữ tự chế; một câu realWorldExample bị rối và ý chính lặp gần nguyên văn giữa summary và closing."
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "chon-hai-nguon-tin-ve-ai-va-bo-phan-con-lai",
+  "id": 2401,
+  "unit": "L122-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Xoá hết bản tin tuần này và không đọc lại gì cả, vì tuần sau sẽ có bản mới hơn",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu này chính là lời khuyên của callout sections[8] ('Lướt bản mới nhất, bỏ phần cũ: thông tin AI mới cũ rất nhanh nên bản tuần trước thường đã bị bản tuần này thay thế'), trong khi lời giải bác nó bằng 'Xoá hết thì bạn có thể mất đúng số duy nhất cần' - mâu thuẫn trực tiếp với thân bài. Người học làm đúng theo callout bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Sửa nhiễu để nó sai rõ ràng theo bài (ví dụ 'Huỷ đăng ký cả hai nguồn vì không giữ được giờ đọc'), hoặc sửa callout cho khớp lời giải; không để hai chỗ nói ngược nhau.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Khi ba tuần liền bạn đọc xong mà không dùng được điều gì cho việc của mình",
+      "loai": "quiz",
+      "vi_sao": "Tiêu chí thay nguồn (ba tuần liền không dùng được gì) không có ở bất kỳ khối nào trong sections; nó chỉ xuất hiện ở keyTakeaways[4]. Thân bài không có đoạn nào về việc khi nào thay một nguồn đang giữ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào đoạn sau flow (hoặc vào callout) nói khi nào thay nguồn và vì sao tiêu chí là giá trị dùng được chứ không phải độ hấp dẫn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Bớt nguồn không tự làm đọc nhiều hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lời giải này đi ngược realWorldExample ('Số bản tin anh đọc thật tăng lên dù số bản tin nhận giảm'), whyItMatters ('càng đăng ký nhiều bạn càng đọc ít') và keyTakeaways[0]; người học nhận hai thông điệp ngược nhau về cùng một quan hệ.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải thành 'Bớt nguồn không bảo đảm đọc nhiều hơn; trong ví dụ này số đọc giữ nguyên' và giữ realWorldExample như một trường hợp có tăng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[0]",
+      "quote": "Có tên tác giả hoặc tên tổ chức chịu trách nhiệm, và có ngày đăng rõ ràng.",
+      "loai": "su-pham",
+      "vi_sao": "Ba tiêu chí tin cậy được dạy như đủ, không nói giới hạn: bản tin của chính nhà bán công cụ thường có tác giả, ngày và trích số liệu của chính họ, qua cả ba tiêu chí mà vẫn thiên lệch. Bài không nhắc xung đột lợi ích hay lịch sử đúng/sai của nguồn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về giới hạn: nguồn có lợi ích bán hàng qua được ba tiêu chí nên cần hỏi thêm 'ai trả tiền cho bản tin này'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Hộp thư đầy nên không bản tin nào đủ nổi bật để được mở",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế thân bài dạy là trì hoãn và áy náy ('Đọc thì mất hàng giờ, bỏ thì áy náy, nên bạn trì hoãn, và càng trì hoãn càng dồn'), còn đáp án quiz dựa trên một cơ chế khác (không bản tin nào nổi bật) không được giải thích ở đâu. Cơ chế cũng chỉ được nêu trong một câu.",
+      "nguon": null,
+      "de_xuat": "Cho đáp án và đoạn sections[3] nói cùng một cơ chế, và giải thích từng bước vì sao thêm nguồn làm giảm số đọc thật (chi phí bắt đầu, cảm giác nợ, hoãn cả lượt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Hai nguồn tin cậy cộng một giờ cố định là đủ để bạn biết điều quan trọng và bỏ qua phần ồn ào.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'hai nguồn + một giờ cố định' lặp ở whyItMatters, openingOptions, summary.keyIdea, summary.formula, keyTakeaways[2] và closing gần như cùng câu; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn (ví dụ: chọn ít nguồn là chấp nhận bỏ lỡ có chủ đích), không nhắc lại công thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Ba tiêu chí chọn một nguồn",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn chứ không phải mệnh đề; cùng với heading 'Vấn đề: tin nhiều mà chẳng đọc gì', đọc riêng hai heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, ví dụ 'Nguồn đáng giữ là nguồn bạn kiểm lại được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3].options[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 8 ÷ 10 = 0,8 = 80%, khớp con số ghi trong phương án."
+    },
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có khối code/exercise; chart chỉ có số liệu minh hoạ, caption có ghi rõ; JSON hợp lệ."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chart minh hoạ đúng cơ chế 'nhận nhiều, đọc ít', và aiLab dạy được cách đưa dữ kiện thật để AI không bịa tên bản tin.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc; heading dạng nhãn và một callout nói ngược với lời giải quiz."
+}

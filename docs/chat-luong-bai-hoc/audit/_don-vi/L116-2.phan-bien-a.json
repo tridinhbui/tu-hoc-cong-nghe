@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-bien-ban-mot-cuoc-hop-15-phut",
+    "where": "sections[5].segments[2].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đề của khối (task) nói rõ 'anh Khánh nhận chốt địa điểm, chị Thu chỉ nhận hỏi giá'. Việc 2 gán việc lấy báo giá (tức việc hỏi giá) cho anh Khánh, nên AI đã tráo người ở cả Việc 1 lẫn Việc 2. Thử đọc 'nhận báo giá' theo nghĩa 'được nhận báo giá' để bác bỏ: không đứng được, vì trong biên bản 'Việc N: X nhận ...' là giao việc, và đề cũng dùng đúng chữ 'nhận' theo nghĩa nhận việc ('anh Khánh nhận chốt địa điểm'). Việc hỏi giá của chị Thu cũng không có dòng nào khác trong biên bản. Vậy segment[2] là một lỗi gán người thật mà lại không có trường error. Mã chấm chứng minh hệ quả: dòng không có error mà bị đánh dấu thì giao diện ghi 'Đoạn này đúng' và tính vào falseFlags. Vì ok cho phép falseFlags <= 1, người đánh dấu đủ 3 lỗi đã khai cộng Việc 2 vẫn qua, nhưng được bảo rằng dòng sai là đúng, mà đây lại đúng kỹ năng đối chiếu người-việc bài muốn dạy. Thêm một đánh dấu hợp lý nữa (ví dụ hạn thứ Năm/thứ Sáu, vì đề không nhắc hạn nào) là trượt. Tôi hạ xuống Medium vì đường qua bài vẫn mở và điểm không bị ghi sai, chỉ có phản hồi là dạy sai.",
+    "bang_chung": "lib/lessons-data/du-an-nho-bien-ban-mot-cuoc-hop-15-phut.json sections[5]: task='...anh Khánh nhận chốt địa điểm, chị Thu chỉ nhận hỏi giá...'; segments[1].error='...người chốt địa điểm là anh Khánh...'; segments[2]={text:'Việc 2: anh Khánh nhận báo giá từ hai nhà hàng, hạn thứ Năm.'} (không có error). components/lesson-blocks/AiLabBlock.tsx:192-193 falseFlags=[...flags].filter(i=>segments[i]?.error===undefined).length; ok=caught===errorIdx.length && falseFlags<=1; dòng 236-238 nhãn c.spotFalse. lib/i18n/dictionaries/sections/lesson-block-practice.ts:29 spotFalse: 'Đoạn này đúng'. Tính: đánh dấu {1,2,3,4} -> caught=3/3, falseFlags=1 -> qua nhưng Việc 2 hiện 'Đoạn này đúng'."
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "slug": "du-an-nho-danh-gia-suc-khoe-may-tinh-ca-nhan",
+  "id": 2724,
+  "unit": "L154-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Khoảng 51% (= 461 − 512 + 100, cộng trừ sai thứ tự)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi trong phương án sai: 461 − 512 + 100 = 49, không phải 51. Con số 51 thật ra là 512 − 461 = 51 GB đọc nhầm thành phần trăm, nên chú thích không mô tả đúng sai lầm sinh ra nó.",
+      "nguon": null,
+      "de_xuat": "Sửa chú thích thành '(= 512 − 461 = 51, đọc số GB còn trống thành phần trăm)'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Khoảng 1% (= 512 ÷ 461 − 1, chia ngược rồi trừ)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi trong phương án sai: 512 ÷ 461 − 1 = 0,111, tức khoảng 11%, không phải 1%. quiz[4].explanation lặp lại con số sai ('1% do chia ngược').",
+      "nguon": null,
+      "de_xuat": "Đổi thành một sai lầm có số khớp, ví dụ 'Khoảng 11% (= 51 ÷ 461, chia cho phần đã dùng thay vì cả ổ)', và sửa explanation theo.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một tháng sau ổ cứng ngoài của đồng nghiệp hỏng, còn hồ sơ của cô vẫn an toàn.",
+      "loai": "su-pham",
+      "vi_sao": "Kết của ví dụ không chứng minh gì: ổ cứng ngoài của đồng nghiệp hỏng không liên quan tới máy hay hồ sơ của nhân vật, nên ví dụ không cho thấy việc sao lưu trước đã cứu được điều gì.",
+      "nguon": null,
+      "de_xuat": "Cho chính máy nhân vật gặp sự cố (ổ lỗi, cập nhật hỏng) và hồ sơ được khôi phục từ kho chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[1]",
+      "quote": "Dòng 2 - Tuổi máy và tình trạng: dùng mấy năm, còn nhận cập nhật không (hỏi IT nếu không chắc).",
+      "loai": "su-pham",
+      "vi_sao": "Đây là dự án đo đạc nhưng bài không chỉ cách lấy số cho dòng nào (xem phần trăm ổ trống ở đâu, biết máy còn nhận cập nhật bằng cách nào); dòng 5 'lần khởi động lại gần nhất' được đo nhưng không được dùng trong bất kỳ quy tắc xếp ưu tiên nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cho mỗi dòng về chỗ xem số trên Windows và macOS, và nói dòng 5 dùng để làm gì (ví dụ trên 7 ngày thì khởi động lại theo bài 4).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Đưa cả mật khẩu đăng nhập máy để AI kiểm tra giúp cho nhanh",
+      "loai": "quiz",
+      "vi_sao": "Nhiều nhiễu là lựa chọn mà không người học nào chọn: đưa mật khẩu cho AI, 'Đặt mua luôn vì AI đã phân tích kỹ hơn bạn nhiều', 'Xin công ty duyệt ngân sách ngay mà chưa xem số liệu nào', 'Chỉ khi máy hỏng hẳn'. Quiz chỉ còn hai phương án thật ở mỗi câu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Đưa danh sách tên từng tệp trong thư mục hồ sơ khách để AI biết tệp nào quan trọng' (lộ tên khách hàng qua tên tệp).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Sao lưu trước, cập nhật sau, dọn dẹp sau cùng.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'sao lưu trước rồi mới cập nhật/dọn' lặp ở explanation, flow, callout, keyTakeaways[1], summary.formula, summary.commonMistake, closing và cả practicePrompt; các trường không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở callout và closing; viết lại keyTakeaways và closing thành góc khác, ví dụ vì sao sao lưu chưa mở thử thì chưa tính là sao lưu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[1]",
+      "quote": "Bài sau: sang Chặng mạng, vì sao Wi-Fi chậm không phải lúc nào cũng do máy bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài sau (wifi-cham-do-modem-do-nha-mang-hay-do-may-ban) vẫn là Chặng 66, Bài 6, không phải một chặng khác.",
+      "nguon": null,
+      "de_xuat": "Viết 'Bài sau: sang phần mạng của chặng, ...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "Dưới khoảng 15% thì nên dọn sớm.",
+      "loai": "su-pham",
+      "vi_sao": "Ngưỡng được nêu mà không nói vì sao (chỗ cho tệp tạm, bộ nhớ ảo, bản cập nhật cần chỗ để giải nén), nên người học không biết khi nào ngưỡng này không áp dụng.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu lý do, nối với bài 2.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[4].options",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại bằng python3: (512-461)/512=0,0996 khớp; 461/512=0,9004 khớp; 461-512+100=49 lệch với 51 ghi trong phương án; 512/461-1=0,1106 lệch với 1% ghi trong phương án. Bài không có khối mã."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Gom bốn bài trước thành một quy tắc xếp ưu tiên theo mức không lấy lại được, và scenario dạy đúng thói quen hỏi AI dựa vào dòng nào.",
+  "giong_van": "Câu ngắn, rõ, tiếng Việt tự nhiên; ý sao lưu trước lặp ở hầu hết các trường và heading là nhãn."
+}

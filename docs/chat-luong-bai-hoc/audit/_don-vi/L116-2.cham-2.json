@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "tieng-viet-giong-vung-mien-ten-rieng-hay-bi-sai",
+    "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 57.5,
+    "critical": false,
+    "ly_do_chinh": "Không có mã để chạy. Ví dụ trong scenario sai về logic: tìm 'minh phát' không thể khớp cụm 'phát minh mới'. diagram bảo 'Dán bảng vào yêu cầu' trong khi quiz[3] lại coi việc đưa bảng cho AI là sai, và aiLab bắt thay tên khách bằng tên giả, trái với mục đích lập bảng tên thật. Cơ chế chỉ có một đoạn ba câu dưới một heading, giọng vùng miền và thuật ngữ nêu trong tiêu đề mà gần như không được dạy, nhiều phương án nhiễu quiz là phương án rơm, và các trường lặp ý nhau (tuần hay tháng cũng không nhất quán)."
+  }
+]

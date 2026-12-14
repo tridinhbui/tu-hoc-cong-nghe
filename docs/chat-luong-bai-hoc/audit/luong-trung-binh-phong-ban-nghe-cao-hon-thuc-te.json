@@ -1,0 +1,111 @@
+{
+  "slug": "luong-trung-binh-phong-ban-nghe-cao-hon-thuc-te",
+  "id": 2660,
+  "unit": "L148-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Hai số lệch xa nhau là dấu hiệu có giá trị bất thường.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá khái quát: phân bố lệch phải tự nhiên (lương thường lệch phải) cho trung bình > trung vị mà không có giá trị nào 'bất thường'; ngược lại một tập đối xứng có cả số rất lớn và rất nhỏ vẫn cho hai số bằng nhau. Bài không báo trước giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Nói 'dấu hiệu dữ liệu bị lệch về một phía (vài giá trị rất lớn hoặc cả phân bố kéo dài)' và nêu một câu về phân bố lệch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Khi các giá trị phân bố khá đều, không có số nào rất lớn hay rất nhỏ",
+      "loai": "ky-thuat",
+      "vi_sao": "Điều kiện đúng là phân bố gần đối xứng, không phải 'khá đều' hay 'không có số rất lớn/rất nhỏ'; đáp án được khoá là một đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Viết 'Khi các giá trị phân bố cân đối quanh mức giữa, không bị vài số lớn kéo về một phía'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung 20 người ngồi quán cà phê, rồi hai chủ doanh nghiệp giàu bước vào. \"Thu nhập trung bình trong quán\" tăng vọt, nhưng không ai trong 18 người còn lại giàu hơn cả.",
+      "loai": "bien-tap",
+      "vi_sao": "Số đếm không khớp: 20 người rồi thêm 2 người là 22, nhưng câu sau nói '18 người còn lại' (khớp mô hình 20 người gồm 2 người giàu).",
+      "nguon": null,
+      "de_xuat": "Viết '18 người ngồi quán cà phê, rồi hai chủ doanh nghiệp giàu bước vào' hoặc '20 người còn lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì trung vị dùng phần mềm còn trung bình thì tính bằng tay",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật của người học (AGENTS.md luật 3); bị loại ngay, câu hỏi còn ba phương án. Tương tự quiz[4].options[2] 'vì tiền luôn chia đều giữa các thành viên của nhóm'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Vì trung vị bỏ qua giá trị cao nhất và thấp nhất trước khi tính'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bạn chỉ cần hai từ mới: trung bình và trung vị",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần còn lại (biểu đồ, quy trình, callout 'đừng kết luận ngược', scenario) không có heading dẫn lập luận, đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước chart ('Mỗi người lương cao thêm đẩy trung bình lên, trung vị đứng yên') và trước callout ('Trung vị không thay được trung bình khi cần tổng').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Trung bình là chia đều cái hũ; trung vị là người đứng giữa.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như chép lại feynman.oneLiner và summary.keyIdea; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing nói hệ quả: chọn con số theo câu hỏi (tổng quỹ lương hay người điển hình).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Với 20 người, nó nằm giữa người thứ 10 và 11.",
+      "loai": "su-pham",
+      "vi_sao": "Không nói cách lấy trung vị khi hai người giữa nhận mức khác nhau (lấy trung bình hai số); ví dụ trùng nhau nên học viên không biết quy tắc.",
+      "nguon": null,
+      "de_xuat": "Thêm: 'nếu hai người giữa khác lương, trung vị là trung bình của hai mức đó'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Kiểm bằng python statistics: với base 8–14, big 30–100, x 0–5, expr trung bình khớp mean và trung vị luôn bằng base."
+    },
+    {
+      "where": "quiz[0], quiz[1], practicePrompt, sections[9].nodes.bad_b",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: trung bình 15, trung vị 10; 110/5 = 22, trung vị 12; 10 × 20 = 200, thiếu 100 so với 300."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Biểu đồ có thanh trượt cho thấy đúng cơ chế (trung bình leo theo số người lương cao, trung vị đứng yên) và callout 'đừng kết luận ngược' chặn sai lầm đối xứng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, mở bằng tình huống văn phòng; ý chính lặp ở feynman, summary và closing."
+}

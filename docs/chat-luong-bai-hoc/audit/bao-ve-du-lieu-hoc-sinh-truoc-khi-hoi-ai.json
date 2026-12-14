@@ -1,0 +1,125 @@
+{
+  "slug": "bao-ve-du-lieu-hoc-sinh-truoc-khi-hoi-ai",
+  "id": 2038,
+  "unit": "L085-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[5].question",
+      "quote": "Một phụ huynh hỏi bạn có dùng AI để viết nhận xét về con họ không. Bạn nên làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nói gì về việc trao đổi với phụ huynh hay minh bạch cách dùng AI; ý này chỉ xuất hiện trong lời giải của chính câu hỏi. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào thân bài (vd. trong callout hoặc node good của scenario) về việc nói rõ với phụ huynh cách bạn dùng AI và cách bảo vệ dữ liệu, hoặc thay câu hỏi bằng một tình huống thân bài đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Giữ bảng đối chiếu mã và tên ở nơi chỉ bạn thấy",
+      "loai": "ky-thuat",
+      "vi_sao": "Thay tên bằng mã mà vẫn giữ bảng đối chiếu là đổi mã (pseudonymisation), không phải ẩn danh: dữ liệu vẫn nhận lại được danh tính nên vẫn là dữ liệu cá nhân. Bài gọi chung là \"ẩn danh\" và nói nó \"không chỉ ra em nào\", bỏ qua rằng rủi ro chỉ giảm chứ không mất, và bảng đối chiếu trở thành thứ phải bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Đổi thuật ngữ thành \"thay tên bằng mã\" và thêm một câu: đây là giảm rủi ro, dữ liệu vẫn là của các em, bảng đối chiếu phải giữ như dữ liệu gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Đừng dựa vào trí nhớ của AI hay cài đặt trong công cụ",
+      "loai": "su-pham",
+      "vi_sao": "Bài bảo hỏi nhà trường công cụ nào được duyệt nhưng không giải thích vì sao công cụ được duyệt khác tài khoản cá nhân (thoả thuận xử lý dữ liệu, cam kết không dùng để huấn luyện, thời hạn lưu), và không nhắc khung pháp lý về dữ liệu cá nhân trẻ em. Cơ chế chỉ được nêu, nên giáo viên không tự đánh giá được khi trường chưa có quy định.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn giải thích điều khác nhau giữa công cụ được duyệt và tài khoản cá nhân, và nhắc rằng dữ liệu cá nhân của trẻ em có quy định pháp luật riêng (sau khi tra nguồn hiện hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Cô gửi câu hỏi cho tổ trưởng về công cụ được dùng. Bản nhận xét về,",
+      "loai": "su-pham",
+      "vi_sao": "Thứ tự trong ví dụ thật ngược với chính quy trình bài dạy: cô gửi câu hỏi rồi \"bản nhận xét về\" mà không có câu trả lời của tổ trưởng, trong khi flow nói \"Nếu chưa có quy định, chưa dán gì cả\" và summary.formula đặt hỏi nhà trường trước khi hỏi AI.",
+      "nguon": null,
+      "de_xuat": "Viết lại: tổ trưởng trả lời công cụ nào được dùng, rồi cô mới dán bản đã thay mã vào đúng công cụ đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Cái gì không bao giờ dán",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài chỉ có một heading, và nó là nhãn chứ không phải mệnh đề; callout, flow, scenario, aiLab, list, closing nối nhau không có heading dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề, vd. \"Bỏ tên chưa đủ: một chi tiết cũng chỉ ra được em\", \"Tắt lịch sử không giữ dữ liệu ở lại máy bạn\", \"AI viết xong vẫn phải soát vì nó tự thêm chuyện\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Bước 2 - Tạo bản ẩn danh: 'Em 1, Em 2'.",
+      "loai": "su-pham",
+      "vi_sao": "List lặp lại flow (sections[5]), diagram và summary.formula, rồi đứng sát closing - hai khối liệt kê liền nhau không có đoạn nối; cùng quy trình bốn bước xuất hiện bốn lần.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph về điều aiLab vừa cho thấy: AI tự thêm cả tật xấu lẫn chuyện gia đình, nên bước soát không phải hình thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.s3.text",
+      "quote": "Bản nháp đã sẵn. Bạn chưa chắc trường cho dùng công cụ nào.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Bản nháp\" ở đây có thể đọc là bản nhận xét AI đã viết (tức đã dán trước khi hỏi trường), trong khi nút good cho thấy ý là bản dữ liệu đã thay mã. Câu mơ hồ đúng ở điểm bài muốn dạy thứ tự.",
+      "nguon": null,
+      "de_xuat": "Viết \"Bản ẩn danh đã sẵn, bạn chưa dán vào đâu cả.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Tệp có mật khẩu dán vào ô chat cũng chỉ là chữ đã hiện ra.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tối nghĩa; ý định có lẽ là mật khẩu chỉ bảo vệ tệp, còn nội dung dán vào ô chat thì gửi đi nguyên văn.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Mật khẩu chỉ khoá tệp; nội dung bạn dán vào ô chat vẫn được gửi đi nguyên văn.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Xoá cột điểm và chỉ giữ lại họ tên các em trong lớp",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu làm ngược hẳn mục tiêu, không phải nhầm lẫn người học thật sự mắc; bị loại ngay khi đọc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"Bỏ họ tên nhưng giữ ngày sinh để AI biết tuổi khi nhận xét\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Các em chưa đủ tuổi tự quyết - đối chiếu quy định hiện hành về xử lý dữ liệu cá nhân của trẻ em ở Việt Nam (Nghị định 13/2023/NĐ-CP và Luật Bảo vệ dữ liệu cá nhân 2025, nếu đã có hiệu lực ở 2026-11) về việc có cần sự đồng ý của cả trẻ từ 7 tuổi lẫn cha mẹ, để bài nói đúng ai quyết và ai phải được hỏi.",
+    "Việc tắt lịch sử thay đổi cách công cụ lưu, nhưng dữ liệu vẫn được gửi tới máy chủ bên ngoài để xử lý. - đúng về nguyên tắc; tra tên và hành vi hiện tại của chế độ tắt lịch sử/trò chuyện tạm ở các công cụ phổ biến (thời hạn lưu) nếu bài muốn nêu con số."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError cho thấy đúng cơ chế bài cần dạy: AI tự thêm một tật xấu và một chi tiết gia đình mà ghi chú không có, và scenario đặt ra ca khó thật (\"ba mẹ đang ly hôn\").",
+  "giong_van": "Giọng gần gũi, câu ngắn, ví dụ \"em duy nhất chuyển trường giữa năm\" rất cụ thể; nhưng một heading-nhãn cho cả bài và quy trình bốn bước lặp bốn lần làm phần thân mỏng."
+}

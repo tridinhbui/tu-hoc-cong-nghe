@@ -1,0 +1,129 @@
+{
+  "slug": "ban-chep-loi-tu-ai-doc-lai-va-danh-dau-nghi-ngo",
+  "id": 2341,
+  "unit": "L116-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].task",
+      "quote": "Bản ghi âm gốc không có câu nào về khuyến mãi hay hoàn tiền.",
+      "loai": "su-pham",
+      "vi_sao": "Khối thực hành đầu tiên (khối duy nhất người học chắc chắn thấy) tự lộ đáp án: chỉ cần tìm đoạn có chữ 'khuyến mãi' là qua, không cần kỹ năng nào của bài. Ngược lại, người học áp dụng đúng quy tắc bài vừa dạy - đánh dấu mọi số, tên riêng, ngày giờ - sẽ bấm cả segments[0], [1], [2] (Minh Phát, 40 thùng, ngày 15, 9 giờ) và bị chấm trượt, vì SpotErrorLab chỉ cho qua khi falseFlags <= 1 (components/lesson-blocks/AiLabBlock.tsx dòng 193). Bài tập vừa qua được mà không làm, vừa phạt người làm đúng.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu gợi ý khỏi task; cho người học một nguồn đối chiếu thật (ví dụ 'ghi chú tay của bạn: 45 thùng, giao ngày 25') để lỗi số/ngày phát hiện được, và đổi tiêu chí đề bài thành 'đánh dấu các đoạn cần nghe lại' cho khớp quy tắc của bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi tiếng không rõ, nó vẫn viết ra một chữ thật hợp lý thay vì viết 'không nghe được'.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ giải thích lỗi thay một từ. Nhưng aiLab (cả câu khuyến mãi/hoàn tiền bị 'ghép thêm'), scenario bad_keep ('AI ghép hai lời thành một cam kết') và quiz[2] đều kiểm một loại lỗi khác: AI sinh nguyên câu không ai nói ở đoạn ồn, im lặng hay nói chồng. Loại lỗi nguy hiểm nhất được kiểm mà không được dạy ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn thứ hai sau đoạn này: ở đoạn ồn, im lặng hay nói chồng, mô hình có thể viết ra cả câu trôi chảy không có trong âm thanh; dấu hiệu là câu 'quá tròn' chứa cam kết, con số hoặc lời hứa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Mọi số, tên riêng, ngày giờ, mã hàng và đoạn nhiều người nói chồng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Danh sách chỗ rủi ro thiếu lỗi gán nhầm người nói: công cụ chép lời tách người nói tự động thường đổi nhãn khi hai người có giọng gần nhau hoặc nói chồng, và biên bản ghi sai 'ai cam kết gì' dù từng chữ đúng. Chính bản chép trong aiLab có nhãn người nói.",
+      "nguon": null,
+      "de_xuat": "Thêm 'ai nói câu đó' vào danh sách gạch chân, nhất là câu có cam kết hoặc con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao bản sạch vẫn có thể sai",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading; trực giác (người gõ băng thuê) nằm trong feynman ở sections[1], vào mục gập 'Học sâu hơn'. Sau một đoạn ba câu, bài chuyển thẳng sang chart rồi flow, không có heading nối 'vì sao sai' -> 'sai ở đâu' -> 'làm gì với chỗ không rõ'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho bước 'chỗ rủi ro là nơi sai một chữ đổi cả việc' và 'không rõ thì đánh dấu, không đoán', mỗi heading một đoạn ngắn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].params[0].label",
+      "quote": "Tỷ lệ sai khi yên tĩnh",
+      "loai": "ky-thuat",
+      "vi_sao": "Trục x bắt đầu ở 1 = 'yên tĩnh' nên giá trị tại đó là base + k (mặc định 4 + 3 = 7%), không phải base = 4% như nhãn nói. Đã tính lại biểu thức min(100, base + k * x) ở mọi đầu thanh trượt.",
+      "nguon": null,
+      "de_xuat": "Đổi biểu thức thành base + k * (x - 1), hoặc đổi nhãn thành 'Tỷ lệ sai nền'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "khách nói 'mười năm' là tên của một mã hàng chứ không phải ngày",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ duy nhất của bài khó hình dung: một mã hàng tên 'mười năm' là không tự nhiên, và công cụ chép lời thường ghi số dưới dạng chữ số ('ngày 15'), nên người đọc phải dừng lại giải mã ví dụ thay vì thấy ngay bài học. Cùng ví dụ lặp lại ở scenario bad_skim.",
+      "nguon": null,
+      "de_xuat": "Dùng một nhầm lẫn quen thuộc hơn: tên khách 'Minh Phước' bị chép thành 'Minh Phát', hoặc '15 thùng' thành '50 thùng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Khi chép sai, AI thường tự tin vào chữ đã viết và không có thêm thông tin nào từ âm thanh gốc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với việc hỏi lại một chatbot chỉ đọc văn bản, nhưng quá chung: nhiều công cụ chép lời có điểm tin cậy theo từ và tô nhạt chỗ nghe không chắc. Bài không nhắc tới tín hiệu đó, trong khi nó giúp đúng việc bài dạy - tìm chỗ cần nghe lại.",
+      "nguon": null,
+      "de_xuat": "Nói rõ phạm vi ('một chatbot chỉ đọc bản chép') và thêm một câu: nếu công cụ tô màu chỗ không chắc, dùng nó làm danh sách nghe lại đầu tiên, nhưng không coi chỗ không tô là đã đúng.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Đoạn cuối cùng vì AI thường mệt và nghe kém hơn về cuối",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu nhân hoá 'AI mệt' gần như không ai tin, nên bị loại ngay; cùng với 'đoạn dài nhất' câu hỏi còn ít lựa chọn thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận thật, ví dụ 'Đoạn người nói nhanh nhất, vì AI chỉ sai khi nói nhanh'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính min(100, base + k * x) với base ∈ {2,4,10}, k ∈ {1,3,6}, x = 1..10: giá trị từ 3 tới 70, không NaN/Infinity; tại x = 1 giá trị là base + k, lệch nhãn tham số."
+    },
+    {
+      "where": "sections[6]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "aiLab spotError: một segment có error (segments[3]); đọc SpotErrorLab: qua khi bắt đủ lỗi và falseFlags <= 1."
+    },
+    {
+      "where": "sections[7]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "scenario: s1 -> bad_skim | s2 -> bad_keep | good; mọi nút tới kết thúc."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Khi chép sai, AI thường tự tin vào chữ đã viết và không có thêm thông tin nào từ âm thanh gốc. — Cần tra: các công cụ chép lời phổ biến ở 2026-11 có hiển thị độ tin cậy theo từ hoặc tô chỗ nghe không chắc không; nếu có, bài nên nói cách dùng tín hiệu đó."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài chỉ đúng chỗ đáng tiền: lỗi chép lời trông như chữ đúng chính tả, nên kiểm bằng cách nghe lại số, tên, ngày giờ và đoạn nói chồng, và chỗ không rõ thì đánh dấu thay vì đoán.",
+  "giong_van": "Câu ngắn và rõ, ví dụ gần việc văn phòng; thân bài quá mỏng (một heading, một đoạn) và khối thực hành chính tự lộ đáp án."
+}

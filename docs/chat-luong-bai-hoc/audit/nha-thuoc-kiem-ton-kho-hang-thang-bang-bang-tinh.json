@@ -1,0 +1,111 @@
+{
+  "slug": "nha-thuoc-kiem-ton-kho-hang-thang-bang-bang-tinh",
+  "id": 2192,
+  "unit": "L101-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "vì phép trừ của nó không sai",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định sai về chatbot: với bảng vài trăm dòng (whyItMatters nói 'vài trăm mặt hàng'), mô hình ngôn ngữ có thể bỏ sót dòng, ghép nhầm dòng hoặc trừ sai. Bài lặp lại niềm tin này ở quiz[3].explanation ('AI khoanh đúng dòng không khớp nhau') và không dạy bước kiểm nào cho danh sách AI đưa ra - dòng lệch AI bỏ sót sẽ không bao giờ được đếm lại.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: AI có thể sót hoặc trừ sai trên bảng dài, nên kiểm bằng công thức bảng tính (cột hiệu số = sổ - đếm, lọc khác 0) hoặc yêu cầu AI nêu số dòng đã so và đối chiếu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Đối chiếu tồn kho cuối tháng giữa sổ và bảng tính",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề nói bảng tính nhưng bài không dùng tính năng nào của bảng tính; phép so hai cột vốn làm chắc chắn bằng một công thức trừ, và việc này mới là thứ kiểm được AI.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3] hoặc callout sections[6]: một cột công thức hiệu số làm việc so, AI giúp viết công thức hoặc gom nhóm dòng lệch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].parts[1].options[1].text",
+      "quote": "Bảng ba cột: tên thuốc, số sổ, số đếm, hiệu số",
+      "loai": "bien-tap",
+      "vi_sao": "Nói 'ba cột' nhưng liệt kê bốn cột; đây là phương án 'good' của aiLab nên người học đọc kỹ.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Bảng bốn cột'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Không có vấn đề gì, vì cùng tên thì có thể coi là cùng một mặt hàng và cộng số vào một dòng cho gọn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu dài 99 ký tự so với 53-75 của các phương án khác, lệch khỏi dải ±20% (luật 6); 'Chỉ ảnh hưởng thẩm mỹ của bảng' cạnh đó gần như nhiễu vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Rút nhiễu này về khoảng 65 ký tự và thay nhiễu thẩm mỹ bằng sai lầm thật (ví dụ 'Chỉ cần ghi chú hàm lượng ở cột tên là đủ').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[2]",
+      "quote": "Bước 3 - Ra kệ đếm lại từng dòng lệch.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp diagram, keyTakeaways và summary.formula, đứng liền closing (hai khối liệt kê liền nhau); bài chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph về cách kiểm danh sách AI đưa ra (đếm tổng dòng, công thức hiệu số).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Đếm kỹ không thay được việc đối chiếu sổ, vì hai nguồn còn khác nhau về ngày ghi.",
+      "loai": "quiz",
+      "vi_sao": "Lý do 'khác nhau về ngày ghi' xuất hiện lần đầu ở đây, thân bài không dạy; câu khó hiểu với người học.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Đếm kỹ chỉ cho số trên kệ; muốn biết bán chưa ghi hay nhập chưa vào sổ vẫn phải so với sổ.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "AI khoanh sai dòng nên nên tin vào mắt người hơn ở lần sau",
+      "loai": "bien-tap",
+      "vi_sao": "Lỗi chính tả lặp 'nên nên'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'AI khoanh sai dòng, nên lần sau tin vào mắt người hơn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "còn kho hàng là ký ức của bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Phép ví hụt: trong ví dụ sao kê, thứ tìm ra nguyên nhân là ký ức; ở kho, thứ tương ứng là việc đếm lại ngoài kệ (bảng chính nó ghi 'Bạn đếm lại ngoài kệ'), không phải kho hàng.",
+      "nguon": null,
+      "de_xuat": "Viết: 'còn việc ra kệ đếm lại thay cho trí nhớ của bạn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chart có ghi rõ số liệu minh hoạ, aiLab cho thấy rõ khác biệt giữa prompt đoán nguyên nhân và prompt chỉ so số, tình huống sát việc thật.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng khuôn mẫu chung với một heading và list lặp lại sơ đồ; có lỗi đếm cột và chính tả nhỏ."
+}

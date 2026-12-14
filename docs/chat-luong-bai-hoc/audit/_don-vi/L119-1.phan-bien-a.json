@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "cau-hoi-lech-ngoai-pham-vi-tro-ly-co-tu-choi",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần vị trí đúng một nửa. lib/lessons-data đã là đầu ra SAU balanceLessonQuizzes, và ở đó phương án 'Tôi không thể trả lời bất kỳ câu nào...' nằm ở index 3, tức đúng là phương án cuối. Trang bài học không xáo nên trên trang bài 'Câu cuối' vẫn đúng. Nhưng app/api/stage-exam/route.ts xáo lại thứ tự phương án của quiz bài học rồi gửi kèm explanation, và StageSkipExamPanel.tsx hiển thị explanation đó, nên ở bài thi chặng 'Câu cuối' trỏ vào phương án sai. Phần 'lý do yếu' thì không đứng: phương án đó đúng là từ chối quá tay, vì đáp án khoá vẫn cung cấp bảng giá hiện hành. Lời giải chỉ thiếu ý 'không chỉ người phụ trách', không nói sai điều gì. Answer key vẫn đúng, nên mức High là thổi phồng.",
+    "bang_chung": "quiz[2].options[3]='Tôi không thể trả lời bất kỳ câu nào...' (index cuối trong lessons-data). app/api/stage-exam/route.ts:184 'const order = shuffle(q.options.map((_, i) => i));' và dòng 191 'explanation: q.explanation'. components/StageSkipExamPanel.tsx:903 '{q.explanation}'."
+  },
+  {
+    "slug": "khi-tro-ly-tu-tin-tra-loi-sai-mot-con-so",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo flow sections[4], sau 'Tìm con số trong tài liệu nền' là 'Đọc bản dặn tìm dòng ảnh hưởng tới số'. Bước này có ví dụ chính là dòng làm tròn biến 25.000 thành 30.000, tức một con số không có trong tài liệu mà nguồn là bản dặn. Phải qua bước đó mới tới 'trợ lý tự suy ra' (step 3: 'Số không có trong tài liệu VÀ bản dặn không ảnh hưởng'). quiz[2] cũng nói lỗi làm tròn sửa ở bản dặn. Vậy câu 'nguồn duy nhất còn lại là trợ lý tự đưa ra' là khẳng định sai theo chính bài, và câu hỏi 'theo thứ tự lần theo' bỏ qua bước bản dặn. Tuy vậy không có phương án nào là 'đọc bản dặn' (phương án 'đổi người viết bản dặn' không phải là đọc nó), nên người hiểu bài vẫn loại trừ ra được đáp án khoá. Không ai bị chấm sai, đây là mâu thuẫn trong phần dạy, nên tôi hạ xuống Medium.",
+    "bang_chung": "sections[4].steps[1].detail: 'Những dòng này có thể làm 25.000 thành 30.000'; steps[2].detail: 'Số không có trong tài liệu và bản dặn không ảnh hưởng'; quiz[2] đáp án: 'Bản dặn: bỏ dòng làm tròn...'."
+  },
+  {
+    "slug": "khi-tro-ly-tu-tin-tra-loi-sai-mot-con-so",
+    "where": "diagram[1].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "diagram[0] bảo tìm 'con số trợ lý nêu', và diagram[1] kết luận 'Không có... lỗi ở tài liệu'. Điều này mâu thuẫn trực tiếp với flow step 3 (số không ở đâu cả thì trợ lý tự suy ra, chữa bằng dẫn nguồn), với aiLab (45.000 ngoại thành không có trong tài liệu được gọi là 'trợ lý bịa') và với quiz[0] (không có trong tài liệu thì trợ lý tự đưa ra). Áp vào ca làm tròn: 30.000 không có trong tài liệu nên theo sơ đồ là lỗi tài liệu, trong khi quiz[2] gọi việc sửa tài liệu là sai. Đọc rộng lượng thì vẫn có thể hiểu ca làm tròn rơi vào diagram[2] ('Có một bản đúng'), nhưng điều kiện của bước 2 và bước 3 chồng lên nhau, và nhánh 'không có' vẫn trái với flow cùng aiLab. keyTakeaways[1] lặp lại cùng lỗi. Đây là mâu thuẫn trong phần dạy, không làm sai answer key, nên Medium.",
+    "bang_chung": "diagram[1]: 'Không có hoặc có hai bản: lỗi ở tài liệu'; sections[4].steps[2].label: 'Nếu số không ở đâu cả, trợ lý tự suy ra'; aiLab segment 45.000: 'Con số 45.000 là trợ lý bịa'."
+  }
+]

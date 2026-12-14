@@ -1,0 +1,108 @@
+{
+  "slug": "tra-loi-email-hang-loat-giu-giong-cua-ban",
+  "id": 1816,
+  "unit": "L076-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Thư đầu đúng không bảo đảm thư thứ 17 đúng.",
+      "loai": "su-pham",
+      "vi_sao": "Lời giải bác phương án 'đọc thư đầu' bằng lập luận cũng áp dụng y nguyên cho đáp án: gửi thử 'vài thư' (bài nói 3 thư trên 30) cũng không bảo đảm thư thứ 17 đúng. Bài dạy kiểm bằng lấy mẫu như thể đủ, trong khi lỗi dữ liệu ở một dòng lẻ (gõ nhầm, thiếu số) chỉ lộ ra nếu đối chiếu toàn bộ; 3 thư thử chủ yếu bắt lỗi ánh xạ trường và lỗi lệch cột toàn khối. realWorldExample còn nói cô 'bắt được một khách bị ghi nhầm số hoá đơn' bằng 3 thư thử - là may, không phải phương pháp.",
+      "nguon": null,
+      "de_xuat": "Tách hai lớp kiểm: gửi thử vài thư để bắt lỗi mẫu/ghép trường; còn số liệu thì xem trước toàn bộ bản ghép (preview từng bản ghi) hoặc đối chiếu cột đã ghép với bảng gốc, nhất là cột tiền. Sửa lời giải quiz[2] để không tự phủ định đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Dùng chức năng ghép thư của bảng tính hoặc phần mềm email, hoặc tự điền.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bảng tính (Excel, Google Sheets) không có sẵn chức năng ghép thư; bảng tính là nguồn dữ liệu, còn ghép thư nằm ở trình soạn văn bản (Word: Mailings) hoặc ở phần mềm email (ví dụ tính năng mail merge của Gmail ở một số gói Workspace). Người học đi tìm nút 'ghép thư' trong Excel sẽ không thấy.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Dùng chức năng ghép thư (mail merge) của Word hoặc phần mềm email, lấy bảng tính làm nguồn dữ liệu'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Không, dữ liệu khách hàng chỉ đưa vào công cụ đã được duyệt",
+      "loai": "quiz",
+      "vi_sao": "Nguyên tắc 'chỉ đưa dữ liệu khách vào công cụ đã được duyệt' là đáp án được chấm nhưng thân bài chỉ chạm tới bằng một câu trong comparison ('Danh sách khách cũng bị đưa ra ngoài'); phần dạy thật nằm trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout sections[7] (làm giàu trong khối): dữ liệu khách chỉ vào công cụ công ty đã duyệt; dựng mẫu bằng dữ liệu giả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "nó có thể lẫn số tiền của khách này sang khách khác mà câu chữ vẫn trơn tru",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài (vì sao AI viết cả loạt lại lẫn số giữa các dòng, vì sao chỗ trống loại bỏ được rủi ro đó) chỉ được nêu, không được giải thích: không nói AI sinh chữ theo xác suất chứ không sao chép ô dữ liệu, danh sách càng dài càng dễ trượt dòng. Ý giải thích duy nhất nằm ở quiz[0].explanation. Bài chỉ có một heading, phần còn lại là chuỗi khối quy trình.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text thành 2-3 đoạn có cụm in đậm: vì sao AI lẫn dòng, vì sao chỗ trống tách số khỏi phần AI viết, và giới hạn (lỗi vẫn có thể nằm ở bảng gốc).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Chọn một loại email bạn gửi lặp lại và tìm 2-3 bản đã ưng ý.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước lặp lại gần nguyên văn flow sections[4], diagram và summary.formula; nó lại đứng ngay trước closing - hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1). Cùng ý 'mẫu + bảng + gửi thử' xuất hiện ở whyItMatters, explanation, feynman, flow, comparison, list, closing, keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list thành paragraph 'Sai lầm thường gặp' (ví dụ cột lệch dòng, định dạng số tiền mất dấu phân cách khi ghép), để có thêm góc nhìn thay vì nhắc lại quy trình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì tên khách là thông tin mật nên AI luôn từ chối viết ra",
+      "loai": "quiz",
+      "vi_sao": "Một số phương án nhiễu gần như vô lý, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3): 'AI luôn từ chối viết ra' tên khách, 'Chọn công cụ AI đắt nhất vì nó tự học ra giọng của bạn ngay', 'Gửi cho từng khách riêng lẻ trong nhiều ngày để khỏi trùng thư'. Chúng bị loại ngay, câu bốn phương án thành câu hai-ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có thật, ví dụ 'Vì AI hay đổi định dạng số tiền (12.500.000 thành 12,5 triệu)', 'Nhờ AI phân tích giọng từ hồ sơ công ty trên website'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_mix.text",
+      "quote": "Một khách nhận thư đòi 48 triệu trong khi họ nợ 4,8 triệu",
+      "loai": "bien-tap",
+      "vi_sao": "Nguyên nhân nêu là AI lấy số tiền của khách bên cạnh, nhưng con số minh hoạ lại đúng gấp 10 lần - hình dạng của lỗi dấu phân cách, không phải lỗi lẫn dòng. Hai cơ chế lỗi khác nhau bị trộn trong một ví dụ.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi thành số tiền khác hẳn của khách bên cạnh (vd. 4,8 triệu thành 17,2 triệu), hoặc nói rõ đây là lỗi dấu phân cách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; đã đọc các mẫu thư trong aiLab.responses, không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Dùng chức năng ghép thư của bảng tính hoặc phần mềm email, hoặc tự điền. — Excel/Google Sheets có chức năng ghép thư sẵn không, và mail merge trong Gmail hiện có ở những gói nào (2026-11)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách bạch rõ 'AI lo chữ, bảng lo số' và minh hoạ bằng aiLab có ba bản trả lời cho thấy hậu quả từng thiếu sót (phí phạt tự thêm, số bị cố định).",
+  "giong_van": "Câu ngắn, ví dụ đời thường dễ theo, nhưng chỉ có một heading và cùng một quy trình được nhắc lại ở gần như mọi trường, nên đọc lead + heading + closing nghe như danh sách việc hơn là một lập luận."
+}

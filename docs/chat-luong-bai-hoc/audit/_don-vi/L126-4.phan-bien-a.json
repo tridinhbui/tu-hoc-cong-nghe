@@ -1,0 +1,10 @@
+[
+ {
+  "slug": "mini-du-an-bang-tinh-cong-no-nho-tu-cap-nhat",
+  "where": "quiz[0].options[1]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Các quan sát của audit đúng: sections[2-3] 'Bảng gồm ba khối' là dữ liệu / phần tính / tín hiệu, không có tra cứu; aiLab chỉ dựng SUMIFS; list Bước 1-4 không có bước tra cứu; opening nói 'tra cứu giá', quiz/explanation nói 'tra cứu thông tin khách' mà thân bài không chỉ ra bảng tra gì từ đâu. Tuy nhiên mức High là thổi phồng: đáp án keyed vẫn là phương án đúng duy nhất (ba distractor 'chỉ tô màu', 'chỉ cộng cả cột', 'ảnh chụp' đều sai rõ), không ai hiểu bài bị chấm sai; và 'tra cứu' có cơ sở vì bài 7 của chặng (id 2446 cong-thuc-tra-cuu-gia-tu-bang-san-pham) dạy nó, keyTakeaways[0] và summary.formula ('tra cứu khách') cũng nêu. Lỗi thật là khoảng trống dạy học: bài hứa ghép ba công cụ nhưng không ghép công cụ thứ hai, và mâu thuẫn với chính mô hình 'ba khối' của nó.",
+  "bang_chung": "sections[3]: 'Khối thứ nhất là dữ liệu... Khối thứ hai là phần tính... Khối thứ ba là tín hiệu' - không có tra cứu. sections[6] list 4 bước: dữ liệu, công thức tổng, tô màu, thử dòng xấu. openingQuestion: 'tổng theo điều kiện, tra cứu giá và tô màu quá hạn'. quiz[0].explanation: 'tra thông tin từ danh sách khách'. Chặng 52 bài 6/7/9 = id 2445 tổng theo điều kiện, 2446 tra cứu giá, 2448 tô màu - nên quiz khớp chuỗi bài nhưng thân bài 2449 không dạy chỗ đặt tra cứu. Thư mục verify-run/L126-4-a không tồn tại; không có mã liên quan để chạy."
+ }
+]

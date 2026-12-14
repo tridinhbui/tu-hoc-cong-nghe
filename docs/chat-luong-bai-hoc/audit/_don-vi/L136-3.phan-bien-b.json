@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "may-tinh-bao-gia-nhieu-dong-va-chiet-khau",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép tính ghi kèm sai thật: 4 × 250 − 2 × 100 − 50 = 750, không phải 950; nhãn 'cộng thiếu một dòng' cũng không khớp (bỏ dòng hai cho 1.000). Chính explanation thừa nhận phương án này không có cách tính nào đỡ, tức là nhiễu không phản ánh sai lầm thật (luật 3). Nhưng đáp án được khoá (index 3, '1.200 nghìn') đúng, nên không ai bị chấm sai; thổi lên Critical là quá. Lỗi nằm ở chất lượng phương án nhiễu và một phép tính sai hiển thị cho người học.",
+    "bang_chung": "4×250=1000; 2×100=200; 1000−200−50=750 ≠ 950. quiz[0].correct=3 -> '1.200 nghìn' = 1000+200, đúng. explanation: '950 là phép cộng trừ lung tung không có cách tính nào đỡ lấy'."
+  },
+  {
+    "slug": "may-tinh-bao-gia-nhieu-dong-va-chiet-khau",
+    "where": "whyItMatters",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Với cùng một tỷ lệ giảm cho mọi dòng, Σ(q·p)(1−d) = (Σ q·p)(1−d) theo tính phân phối; chỉ lệch do làm tròn từng dòng (tối đa nửa đơn vị làm tròn mỗi dòng). Bài tự nói vậy ở comparison ('có thể lệch vài đồng khi làm tròn từng dòng') và quiz[4] khoá đáp án 'Kết quả trùng vì phép nhân phân phối', còn phương án nhiễu 'với số khác thì hai cách chắc chắn ra hai kết quả' bị chấm sai. whyItMatters khẳng định thẳng 'Hai cách ra hai kết quả khác nhau' về chính việc 'tính chiết khấu trước hay sau khi cộng các dòng' - mâu thuẫn với đáp án quiz[4]; lead (giảm 8% cả đơn, tám dòng, lệch 'vài trăm nghìn') là điều thứ tự áp giảm đều không thể gây ra: làm tròn đến đồng lệch tối đa 8×0,5 đồng, làm tròn đến nghìn lệch tối đa ~4 nghìn. Người học tin whyItMatters sẽ chọn sai quiz[4].",
+    "bang_chung": "python: dong=[(10,100),(5,200)]; sum(q*p*0.9)=1800.0 = sum(q*p)*0.9=1800.0. Chặn lệch làm tròn: n dòng × 0,5 đơn vị; n=8 → ≤4 đồng (hoặc ≤4 nghìn nếu tròn tới nghìn). quiz[4].correct=3."
+  },
+  {
+    "slug": "bang-theo-doi-viec-can-lam-cho-ca-nhom-nho",
+    "where": "quiz[0].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Hiện tại câu này đúng với mọi người học: lessons-data có correct=0 và options[0] là 'Tên việc, trạng thái, người phụ trách, ngày hẹn'. balanceLessonQuizzes là phép hoán đổi tất định theo id bài và chỉ số câu, nên thứ tự cố định giữa các lần build; LessonPageLayout render options theo thứ tự cố định. Lý do 'BossBattleModal còn xáo lại' là sai: BossBattleModal chỉ nhận ba câu cứng viết trong DashboardClient (hoặc buildDefaultBossQuestions), không dùng quiz bài học và không hiện explanation. Các widget khác xáo câu (LessonRecallWidget, StageMilestoneExamModal) chỉ xáo thứ tự câu hỏi chứ không xáo phương án. Còn lại là rủi ro tiềm ẩn nếu sau này lesson id/thứ tự câu đổi, và cụm 'bốn cột đầu' hơi mơ hồ - nên đổi thành nêu tên bốn cột, nhưng đó là việc Low chứ không phải lỗi High.",
+    "bang_chung": "lessons-data quiz[0].correct=0, options[0]='Tên việc, trạng thái, người phụ trách, ngày hẹn'. lib/lesson-quiz-balance.js: 'seeded by lesson id and question index, so it is deterministic'. components/DashboardClient.tsx:3054 questions={[ { prompt: t.dashboard.boss.q1, ... } ]} - không phải quiz bài học; BossBattleModal.tsx không có 'explanation'."
+  }
+]

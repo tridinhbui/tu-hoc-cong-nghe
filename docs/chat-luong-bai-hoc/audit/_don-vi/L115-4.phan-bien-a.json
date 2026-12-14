@@ -1,0 +1,18 @@
+[
+ {
+  "slug": "bai-tong-ket-bo-an-pham-cho-mot-su-kien-nho",
+  "where": "sections[7].segments[4].text",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Critical",
+  "ly_do": "Task liệt kê đủ những gì người dùng cung cấp (banner, năm slide, video 30 giây; ảnh nền thư viện thương mại, phải ghi tên tác giả; nhạc nền chưa chọn) và không nhắc ghi chú AI, vị trí 'cạnh ảnh' hay 'quy ước phòng'. Câu này đúng loại 'AI tự thêm điều bạn chưa từng nói' mà đề bảo bấm, nhưng segment không có trường error. Trong AiLabBlock.tsx, bấm nó bị tính falseFlag và sau khi Kiểm hiện nhãn 'Đoạn này đúng' - dạy ngược điều bài muốn dạy. Đáp án khoá sai, không phải đọc nhầm của audit.",
+  "bang_chung": "lessons-data JSON sections[7]: segments[4] chỉ có 'text', không có 'error'. AiLabBlock.tsx dòng 192-193: falseFlags = flags lọc segments[i].error === undefined; ok = caught === errorIdx.length && falseFlags <= 1. lesson-block-practice.ts dòng 29: spotFalse = 'Đoạn này đúng'. Bấm [2],[3],[5] (3 lỗi có key) + [1] + [4] -> falseFlags = 2 -> ok = false, hiện 'Chưa đạt'."
+ },
+ {
+  "slug": "bai-tong-ket-bo-an-pham-cho-mot-su-kien-nho",
+  "where": "sections[7].segments[1].text",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Đề chỉ nói ảnh nền 'phải ghi tên tác giả' (một yêu cầu). Segment khẳng định việc ghi đã xong và thêm vị trí 'ở cuối ấn phẩm', là chi tiết người dùng chưa từng nói. Đây cũng chính là kiểu biến yêu cầu/chưa xong thành đã xong mà segments[2] được key là lỗi. Tuy vậy, nửa đầu câu khớp với đề, nên một người học có thể hợp lý coi nó là diễn đạt lại; và nếu chỉ bấm nhầm câu này (falseFlags = 1) thì vẫn qua. Thiệt hại thật chỉ xảy ra khi đi cùng segments[4]: lỗi có thật, nhưng mức High hơi thổi phồng khi xét riêng câu này.",
+  "bang_chung": "task: '...ảnh nền lấy từ thư viện cho dùng thương mại và phải ghi tên tác giả...'; segment[1]: '...có ghi tên tác giả ở cuối ấn phẩm.' - không có trường error. Tính theo AiLabBlock.tsx: bấm [2],[3],[5],[1] -> falseFlags=1 -> qua; bấm thêm [4] -> falseFlags=2 -> trượt."
+ }
+]

@@ -1,0 +1,206 @@
+{
+  "unit": "L027-2",
+  "claims": [
+    {
+      "slug": "dam-phan-tang-luong-o-cong-ty-hien-tai",
+      "where": "sections[4].text (callout)",
+      "quote": "Nhiều nơi giữ người bằng mức lương cao hơn rồi bắt đầu tìm người thay thế.",
+      "claim": "Doanh nghiệp đưa counteroffer thường sau đó tìm người thay thế",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://hrdive.com/news/counteroffers-dont-get-employees-to-stay-after-all/528014", "trich": "Robert Half, 5.500 người tuyển dụng: nhân viên ở lại trung bình 1,7 năm sau counteroffer"}
+      ],
+      "de_xuat": "Đổi thành khẳng định có số liệu: khảo sát Robert Half (2018) cho thấy người nhận counteroffer thường rời đi trong khoảng hai năm; hoặc làm mềm thành 'có nơi'.",
+      "ghi_chu": "Khảo sát tìm được nói về thời gian ở lại (1,7 năm, khảo sát nhà cung cấp, mẫu tự chọn), không nói về việc công ty chủ động tìm người thay thế; ý đó chỉ có ở dạng giai thoại của công ty tuyển dụng. Không có khảo sát Việt Nam nào được tìm thấy."
+    },
+    {
+      "slug": "dam-phan-tang-luong-o-cong-ty-hien-tai",
+      "where": "application.secondary",
+      "quote": "Hỏi bộ phận nhân sự công ty chốt ngân sách lương vào tháng nào - đó là thông tin công khai",
+      "claim": "Lịch chốt ngân sách lương là thông tin công khai trong công ty",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đổi 'đó là thông tin công khai' thành 'ở phần lớn công ty đây không phải bí mật và hỏi được'.",
+      "ghi_chu": "Khẳng định chung về thực tiễn nội bộ, khác nhau theo công ty; không có nguồn để kiểm."
+    },
+    {
+      "slug": "dam-phan-tang-luong-o-cong-ty-hien-tai",
+      "where": "sections[5].expectedOutput (exercise)",
+      "quote": "Thời gian chốt sổ (ngày): 10 -> 6, giảm 40%",
+      "claim": "Phép tính tỷ lệ giảm 40%/60%/25%",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Tự tính: (10-6)/10=40%, (25-10)/25=60%, (8-6)/8=25%. Bài này không có khẳng định luật/thuế nào khác cần tra; distractor quiz[0] về thâm niên do luật quy định là sai đúng như bài muốn."
+    },
+    {
+      "slug": "tong-dai-ngo-khong-chi-luong-gross",
+      "where": "explanation; quiz[0].explanation; sections[2].text; sections[7].nodes.chon-ten.text",
+      "quote": "nhiều nơi chỉ đóng trên mức tối thiểu để giảm chi phí",
+      "claim": "Doanh nghiệp đóng BHXH trên mức tối thiểu / chỉ trên phần lương cơ bản, phần còn lại là phụ cấp",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://luatvietnam.vn/tin-van-ban-moi/tien-luong-lam-can-cu-dong-bao-hiem-xa-hoi-bat-buoc-tu-01-7-2025-186-98540-article.html", "trich": "bao gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác"},
+        {"url": "https://lsvn.vn/huong-dan-cac-khoan-tien-luong-phu-cap-dong-bao-hiem-xa-hoi-bat-buoc-a162978.html", "trich": "phúc lợi ghi thành mục riêng trong hợp đồng không tính đóng BHXH"}
+      ],
+      "de_xuat": "Thêm một câu: theo Điều 31 Luật BHXH 2024 (hiệu lực 1/7/2025), căn cứ đóng gồm lương theo công việc/chức danh, phụ cấp lương và khoản bổ sung trả thường xuyên, ổn định; sàn là lương tối thiểu vùng. Khai thấp phần lương thật để giảm chi phí là trái luật, không phải một 'lựa chọn' hợp lệ - người học nên hỏi và có quyền khiếu nại.",
+      "ghi_chu": "Thực tiễn này có tồn tại (luật mới nhắm vào việc chia nhỏ lương thành phụ cấp để lách), nên mô tả không sai. Nhưng bài trình bày như một khác biệt đãi ngộ bình thường giữa hai nơi, không nói rằng đóng dưới tiền lương thực tế (khi phần còn lại là phụ cấp lương/khoản trả thường xuyên) là vi phạm. Chỉ hợp pháp nếu phần ngoài là phúc lợi được loại trừ (ăn trưa, xăng xe, điện thoại... ghi mục riêng theo Thông tư 10/2020)."
+    },
+    {
+      "slug": "tong-dai-ngo-khong-chi-luong-gross",
+      "where": "quiz[0].options[2] (distractor)",
+      "quote": "Vì mức đóng cao hơn giúp giảm số thuế thu nhập cá nhân phải nộp mỗi tháng",
+      "claim": "Distractor ngụ ý mức đóng BHXH cao hơn không làm giảm thuế TNCN",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://www.vcci.com.vn/tin-tuc/luong-thang-13-tien-thuong-tet-chiu-thue-tncn-nhu-the-nao", "trich": "thu nhập tính thuế = thu nhập chịu thuế trừ BHXH, BHYT, BHTN bắt buộc"}
+      ],
+      "de_xuat": "Thay distractor bằng một ngộ nhận thật sự sai, ví dụ: 'Vì mức đóng cao hơn làm tăng tiền lương thực nhận hằng tháng' (thực tế giảm, vì người lao động đóng 10,5%).",
+      "ghi_chu": "Khoản đóng bảo hiểm bắt buộc của người lao động được trừ khi tính thu nhập tính thuế, nên cùng mức gross, căn cứ đóng cao hơn đúng là làm giảm thuế TNCN. Distractor là một mệnh đề đúng về mặt thuế; người hiểu luật thuế có thể chọn nó và bị chấm sai."
+    },
+    {
+      "slug": "tong-dai-ngo-khong-chi-luong-gross",
+      "where": "quiz[1] (correct option) ; explanation; keyTakeaways[2]",
+      "quote": "Là thu nhập chịu thuế thu nhập cá nhân giống như tiền lương",
+      "claim": "Thưởng tháng 13 là thu nhập chịu thuế TNCN từ tiền lương, tiền công",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.vcci.com.vn/tin-tuc/luong-thang-13-tien-thuong-tet-chiu-thue-tncn-nhu-the-nao", "trich": "lương tháng 13, thưởng Tết ... sẽ được cộng vào thu nhập chịu thuế TNCN"},
+        {"url": "https://www.ey.com/vi_vn/technical/tax/tax-and-law-updates/luat-thue-thu-nhap-ca-nhan-109-2025-qh15", "trich": "Luật 109/2025/QH15 hiệu lực 1/7/2026; phần tiền lương áp dụng kỳ tính thuế 2026"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Còn đúng dưới Luật Thuế TNCN 109/2025/QH15 (thông qua 10/12/2025). Luật mới miễn thuế cho tiền làm đêm, làm thêm giờ, tiền phép chưa nghỉ - không miễn thưởng tháng 13."
+    },
+    {
+      "slug": "tong-dai-ngo-khong-chi-luong-gross",
+      "where": "realWorldExample.description",
+      "quote": "Tính cả năm, nơi B hơn khoảng ba mươi lăm tới bốn mươi triệu",
+      "claim": "Chênh lệch tổng đãi ngộ A-B khoảng 35-40 triệu/năm",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://luatvietnam.vn/tin-van-ban-moi/chinh-thuc-tang-luong-toi-thieu-vung-cao-nhat-350000-dong-tu-01-01-2026-186-105235-article.html", "trich": "lương tối thiểu vùng tăng tối đa 350.000 đồng từ 01/01/2026"}
+      ],
+      "de_xuat": "Ghi rõ các khoản cộng (vd: thưởng thêm 25 triệu + ăn trưa ~X triệu/năm; phần bảo hiểm tính riêng) hoặc bỏ con số và giữ 'chênh hơn một tháng lương'. Đồng bộ với subtitle ('bốn mươi triệu') và closing.",
+      "ghi_chu": "Bài không cho đầu vào nên không tái lập được. Thưởng chênh 25 triệu. Nếu 'mức tối thiểu' là lương tối thiểu vùng I 2026 (5,31 triệu), phần BHXH hưu trí do NSDLĐ đóng thêm cho B là 14% × 19,69 × 12 ≈ 33 triệu/năm (tổng 21,5% ≈ 51 triệu), trong khi người lao động ở B bị trừ thêm 10,5% ≈ 25 triệu/năm tiền về tay. Vì vậy 35-40 triệu chỉ khớp nếu cộng thưởng + ăn trưa và bỏ qua bảo hiểm - nhưng câu lại ngụ ý đã 'tính cả năm' gồm bảo hiểm."
+    },
+    {
+      "slug": "tong-dai-ngo-khong-chi-luong-gross",
+      "where": "explanation (câu đầu)",
+      "quote": "Chênh lệch một tháng thưởng đã là 25 triệu mỗi năm, tức hơn 8% tổng thu nhập.",
+      "claim": "25 triệu là hơn 8% tổng thu nhập",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [],
+      "de_xuat": "Sửa thành 'tức khoảng 7-8% tổng thu nhập cả năm' hoặc 'hơn 8% lương cơ bản cả năm'.",
+      "ghi_chu": "Tự tính: 25/300 = 8,3% chỉ đúng khi so với 12 tháng lương cơ bản. So với tổng thu nhập: A 325 triệu → 7,7%; B 350 triệu → 7,1%. Không trường hợp nào 'hơn 8% tổng thu nhập'."
+    },
+    {
+      "slug": "tong-dai-ngo-khong-chi-luong-gross",
+      "where": "whyItMatters; keyTakeaways[0]",
+      "quote": "phần đãi ngộ nằm ngoài lương cơ bản thường chiếm hai tới ba tháng lương mỗi năm",
+      "claim": "Đãi ngộ ngoài lương thường bằng 2-3 tháng lương/năm",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://lsvn.vn/thuong-tet-nam-2026-binh-quan-dat-8-69-trieu-dong-a169172.html", "trich": "Thưởng Tết năm 2026 bình quân đạt 8,69 triệu đồng"}
+      ],
+      "de_xuat": "Làm mềm thành 'với nhiều vị trí văn phòng có thể lên tới hai ba tháng lương', hoặc dẫn khảo sát lương cụ thể.",
+      "ghi_chu": "Số liệu Bộ Nội vụ: thưởng Tết bình quân 2026 khoảng 8,69 triệu/người (khối dân doanh 7,37 triệu) - xấp xỉ một tháng thu nhập bình quân, chưa tính phúc lợi khác. Không tìm thấy nguồn xác nhận mức 'thường' 2-3 tháng."
+    },
+    {
+      "slug": "tong-dai-ngo-khong-chi-luong-gross",
+      "where": "quiz[4].options[1] (distractor)",
+      "quote": "Mức đóng bảo hiểm xã hội, vì công ty tự quyết định tỷ lệ đóng",
+      "claim": "Tỷ lệ đóng bảo hiểm do luật quy định, công ty không tự quyết",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://luatvietnam.vn/bao-hiem/ty-le-dong-bhxh-cua-doanh-nghiep-va-nguoi-lao-dong-563-100379-article.html", "trich": "NLĐ 10,5%, NSDLĐ 21,5% tiền lương làm căn cứ đóng (2026)"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Distractor sai đúng như thiết kế: tỷ lệ cố định (tổng 32%) theo Luật BHXH 2024, BHYT, Luật Việc làm."
+    },
+    {
+      "slug": "tong-dai-ngo-khong-chi-luong-gross",
+      "where": "quiz[3].options[0] và options[1] (distractor); realWorldExample (mười hai ngày phép)",
+      "quote": "Vì luật đã quy định số ngày phép tối thiểu nên nơi nào cho ít hơn thế là vi phạm",
+      "claim": "Luật quy định tối thiểu 12 ngày phép; phép chưa nghỉ chỉ được thanh toán khi thôi việc/mất việc",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://luatvietnam.vn/lao-dong-tien-luong/thanh-toan-phep-con-thua-khi-nghi-viec-562-95988-article.html", "trich": "thanh toán tiền ngày phép chưa nghỉ khi thôi việc, mất việc làm"}
+      ],
+      "de_xuat": "Cân nhắc thay options[0] vì mệnh đề của nó đúng về luật (Điều 113 BLLĐ 2019: 12 ngày làm việc trong điều kiện bình thường) - chỉ sai ở vai trò 'lý do'. Một distractor là mệnh đề đúng dễ làm người học hiểu luật bị chấm sai.",
+      "ghi_chu": "options[1] ('luôn được thanh toán bằng tiền mặt') sai đúng như thiết kế (Điều 113 khoản 3). Nơi A 'mười hai ngày phép' đúng bằng mức tối thiểu luật định. Quy đổi 6 ngày × 25/22 ≈ 6,8 triệu khớp 'khoảng bảy triệu'."
+    },
+    {
+      "slug": "tong-dai-ngo-khong-chi-luong-gross",
+      "where": "practicePrompt.explanation; sections[5].expectedOutput",
+      "quote": "A cho 364 triệu, B cho 375 triệu",
+      "claim": "Phép tính tổng đãi ngộ trong practicePrompt và bài tập",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Tự tính: 28×13=364, 25×15=375; bài tập A=30×12+30×1=390,0; B=28×12+28×2+3×28/22=395,8."
+    },
+    {
+      "slug": "nghe-tay-trai-chon-cai-cong-don",
+      "where": "sections[4].text (callout); sections[5].nodes.doc.text",
+      "quote": "trong phần lớn trường hợp thì chỉ cần thông báo là đủ",
+      "claim": "Làm việc phụ thường chỉ cần thông báo cho công ty",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://thuvienphapluat.vn/lao-dong-tien-luong/co-duoc-phep-ky-hop-dong-lao-dong-2-noi-cung-luc-khong-59721.html", "trich": "Điều 19: được giao kết nhiều HĐLĐ, phải thực hiện đầy đủ nội dung đã giao kết"}
+      ],
+      "de_xuat": "Viết rõ nền pháp lý: Điều 19 BLLĐ 2019 cho phép giao kết nhiều hợp đồng và luật không buộc thông báo; nghĩa vụ thông báo/xin phép (nếu có) đến từ hợp đồng, nội quy hoặc thoả thuận bảo mật/không cạnh tranh (Điều 21 khoản 2). Bỏ 'phần lớn trường hợp' vì không có số liệu.",
+      "ghi_chu": "Không có nguồn cho mức 'phần lớn trường hợp'. Về luật, mức nền còn thấp hơn 'thông báo': BLLĐ không yêu cầu thông báo; ràng buộc nằm ở điều khoản hợp đồng và bí mật kinh doanh."
+    },
+    {
+      "slug": "nghe-tay-trai-chon-cai-cong-don",
+      "where": "quiz[1].options[0] (distractor)",
+      "quote": "Nó buộc bạn phải đăng ký hộ kinh doanh và nộp thuế theo hình thức khoán",
+      "claim": "Hộ kinh doanh nộp thuế theo hình thức khoán",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://thuvienphapluat.vn/ma-so-thue/phap-luat-thue/tu-01012026-ca-nhan-kinh-doanh-co-ap-dung-hinh-thuc-thue-khoan-khong-216107.html", "trich": "Hộ kinh doanh, cá nhân kinh doanh không áp dụng phương pháp khoán thuế từ 01/01/2026"}
+      ],
+      "de_xuat": "Thay bằng 'Nó buộc bạn phải đăng ký hộ kinh doanh và tự kê khai, nộp thuế theo doanh thu' hoặc một ngộ nhận khác không gắn với chế độ đã bỏ.",
+      "ghi_chu": "Nghị quyết 198/2025/QH15 Điều 10 khoản 6 bỏ thuế khoán từ 01/01/2026; ở thời điểm 2026-11 'thuế khoán' không còn tồn tại. Vì là distractor nên người học không làm theo, nhưng bài đang nhắc tới một chế độ đã chết như thể còn hiện hành."
+    },
+    {
+      "slug": "nghe-tay-trai-chon-cai-cong-don",
+      "where": "realWorldExample.description",
+      "quote": "Một người khác chạy xe công nghệ buổi tối, thu nhập tương đương",
+      "claim": "Chạy xe công nghệ 10 giờ/tuần thu khoảng 6 triệu/tháng",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://nguoiquansat.vn/tu-70-75-xuong-con-50-gia-cuoc-thu-nhap-cua-tai-xe-grab-giam-bao-nhieu-316116.html", "trich": "tỷ lệ thực nhận khoảng 50-75% giá cước tùy cuốc"},
+        {"url": "https://fptshop.com.vn/tin-tuc/danh-gia/chay-grab-thu-nhap-bao-nhieu-2025-191525", "trich": "thực nhận có thể khoảng 12-20 triệu/tháng (ước tính, chạy toàn thời gian)"}
+      ],
+      "de_xuat": "Thêm 'số liệu minh hoạ' hoặc hạ con số (vd 'khoảng ba bốn triệu'), hoặc ghi rõ là trước khi trừ xăng, khấu hao.",
+      "ghi_chu": "6 triệu cho ~43 giờ/tháng ≈ 140 nghìn/giờ. Các ước tính báo chí cho xe máy chạy toàn thời gian (12-20 triệu/tháng, tức khoảng 50-80 nghìn/giờ ròng) cho thấy mức này cao, nhất là sau chi phí xăng/khấu hao. Không có số liệu chính thức của nền tảng."
+    },
+    {
+      "slug": "nghe-tay-trai-chon-cai-cong-don",
+      "where": "quiz[0].options[2] (distractor)",
+      "quote": "Vì các khoản thu nhập ngoài lương đều phải chịu thuế suất cao hơn tiền lương",
+      "claim": "Thu nhập ngoài lương không phải luôn chịu thuế suất cao hơn",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Distractor sai đúng như thiết kế theo hiểu biết chung (thu nhập kinh doanh cá nhân tính trên doanh thu với tỷ lệ thấp; thù lao từ 2 triệu/lần bị khấu trừ 10%), nhưng không tra riêng nguồn trong lượt này. Không ảnh hưởng đáp án."
+    }
+  ]
+}

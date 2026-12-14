@@ -1,0 +1,107 @@
+{
+ "slug": "chup-bang-trang-sau-hop-thanh-viec-can-lam",
+ "id": 2382,
+ "unit": "L120-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 2,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 58.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[0].explanation",
+   "quote": "Nó vẫn đọc được mũi tên, nên lý do không phải là không thấy.",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định tuyệt đối: công cụ chép chữ từ ảnh có thể bỏ sót mũi tên vẽ tay hoặc đổi nó thành ký tự, nên nhiễu quiz[0].options[1] là một nguyên nhân có thật, chỉ không phải nguyên nhân bài muốn dạy. Lời giải bác nó bằng một khẳng định chưa chắc đúng với mọi công cụ.",
+   "nguon": null,
+   "de_xuat": "\"Kể cả khi AI thấy rõ mũi tên, nó vẫn phải chọn một nghĩa\" — bác nhiễu bằng việc nó không giải thích được chuyện AI hiểu sai, thay vì khẳng định AI luôn thấy.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[2]",
+   "quote": "Chụp nghiêng một bên để tránh bóng",
+   "loai": "ky-thuat",
+   "vi_sao": "Với bảng trắng bóng, chụp hơi chếch để tránh vệt phản chiếu đèn/đèn flash là lời khuyên phổ biến, và chế độ quét bảng trắng của các ứng dụng quét tài liệu tự nắn phối cảnh. Đáp án \"Chụp thẳng góc ... tránh phản chiếu đèn\" gộp hai mục tiêu thường xung đột nhau, còn lời giải chỉ nói \"chụp nghiêng làm chữ méo\". Nhiễu này đúng một phần.",
+   "nguon": null,
+   "de_xuat": "Nêu trong thân bài: nếu thẳng góc bị chói thì chếch nhẹ rồi dùng chế độ quét tài liệu/bảng trắng để nắn; đổi nhiễu thành sai lầm rõ hơn (vd. \"Chụp xa cả bảng bằng zoom số\").",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Hai chỗ đó là nơi bạn dành thời gian soát, không phải mọi dòng.",
+   "loai": "su-pham",
+   "vi_sao": "Mâu thuẫn trong bài: câu mở đầu khoá đáp án \"Đối chiếu từng dòng với ảnh\" và application bảo \"đối chiếu từng dòng với ảnh\", nhưng thân bài nói không cần soát mọi dòng.",
+   "nguon": null,
+   "de_xuat": "Thống nhất một lời dặn: đọc lướt mọi dòng, soát kỹ tên người, mũi tên và ô AI tự điền.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[2]",
+   "quote": "Lỗi bình thường vì AI luôn đoán đúng người làm việc đó",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu tự mâu thuẫn (\"lỗi\" nhưng \"luôn đoán đúng\") và \"Lỗi do nhóm viết chữ quá đẹp nên máy thêm tên vào\" là nhiễu vô nghĩa, nên câu còn hai lựa chọn; đáp án cũng là phương án ngắn nhất (41 ký tự). Kịch bản s1 cũng có lựa chọn xấu lộ liễu (\"không cần nhìn lại\").",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật: \"AI đọc được tên mờ ở dòng bên nên ghép nhầm sang dòng này\", \"Hương là người viết dòng đó nên AI ghi là người làm\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "AI hiểu là Khoa làm banner.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một ví dụ \"mũi tên từ X sang Khoa\" lặp ở realWorldExample (banner), quiz[0] (thiết kế) và scenario s2 (báo giá), chỉ đổi danh từ. Ba chỗ cùng dạy một ý, không thêm góc nhìn; người làm quiz đã thấy đáp án trong ví dụ.",
+   "nguon": null,
+   "de_xuat": "Giữ mũi tên ở một chỗ; cho realWorldExample một lỗi khác (chữ gạch đi viết lại bị chép cả hai bản, hạn \"sớm\" thành ngày cụ thể).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Chữ viết tay và mũi tên: hai chỗ dễ sai",
+   "loai": "su-pham",
+   "vi_sao": "Một heading cho 11 khối; trực giác \"người khách không dự họp\" nằm trong feynman bị gập; vì sao AI điền người vào ô trống chỉ có ở quiz[2].explanation (\"AI có xu hướng điền cho đủ\"). Không có aiLab cho thấy đầu ra thật của AI, nên phần thực hành duy nhất là scenario. list sections[9] đứng liền closing, lặp flow và keyTakeaways.",
+   "nguon": null,
+   "de_xuat": "Thêm heading-mệnh đề và một paragraph giải thích vì sao ô trống bị lấp; thêm một ví dụ đầu ra AI (bảng việc–người–hạn có lỗi) trong thân bài; bỏ hoặc nối list.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[2]",
+   "quote": "Đổi thành 'thứ Hai' để có thêm thời gian",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; đáp án practicePrompt và câu mở đầu đều ở vị trí 0 như hai bài cùng chặng, hai trường này không bị đảo.",
+   "nguon": null,
+   "de_xuat": "Thay bằng \"Giữ 'thứ Sáu' nhưng ghi chú 'tạm' trong ngoặc\"; đổi vị trí đáp án.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "Nó vẫn đọc được mũi tên, nên lý do không phải là không thấy. — các mô hình đọc ảnh phổ biến 2026-11 có luôn nhận ra mũi tên vẽ tay trên bảng trắng không?"
+ ],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "chup-danh-thiep-va-bien-nhan-thanh-danh-sach",
+   "noi_dung": "Bài này (quiz[4]) cho AI tự ghi chú 'không đọc rõ', còn bài kia (quiz[0]) coi việc AI để trống và ghi chú là phương án sai cho câu \"AI thường làm gì\"."
+  }
+ ],
+ "diem_manh": "Ý cốt lõi đúng và đáng dạy: mũi tên trên bảng mang nghĩa mơ hồ (giao việc hay thứ tự) mà chỉ người dự họp phân giải được, kèm bước nhờ từng người xác nhận phần mình.",
+ "giong_van": "Câu ngắn, tự nhiên, ví dụ gần công việc văn phòng; mỏng hơn hai bài cùng chặng, một heading duy nhất và cùng ví dụ mũi tên lặp ba lần."
+}

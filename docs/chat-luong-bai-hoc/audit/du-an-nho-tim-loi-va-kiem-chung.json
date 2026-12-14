@@ -1,0 +1,124 @@
+{
+  "slug": "du-an-nho-tim-loi-va-kiem-chung",
+  "id": 1277,
+  "unit": "L058-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì tỷ lệ thật trên giả cho bạn biết nên tin công cụ tới mức nào ở loại mã của mình",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm tỷ lệ thật trên giả là đáp án đúng của câu quiz nhưng thân bài chỉ nêu nó ở khối closing (một câu khẳng định, không giải thích cách đo hay dùng); không heading, paragraph hay khối thực hành nào dạy nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau conceptTable nói cách ghi tỷ lệ thật/giả qua nhiều lần và nó đổi mức tin công cụ thế nào; hoặc đổi câu quiz sang ý đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Hỏi AI xác nhận một nghi ngờ chính nó vừa nêu là cách chắc chắn nhận được câu đồng ý.",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Chắc chắn\" là quá mức: khi bị hỏi lại kiểu \"có chắc không\", mô hình cũng hay rút lại hoặc đổi ý theo gợi ý của người hỏi (sycophancy). Lý do đúng là câu trả lời xác nhận không độc lập với lượt sinh trước, theo cả hai chiều - chứ không phải luôn là câu đồng ý.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Hỏi AI xác nhận ... không cho bạn bằng chứng độc lập: nó dễ nhất quán với điều đã nằm trong ngữ cảnh, hoặc đổi ý theo cách bạn hỏi.\"",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì việc kiểm chứng giúp bạn hiểu sâu hơn về đoạn mã đang làm việc",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này cũng đúng một phần cho câu \"vì sao bước này quan trọng với cả nghi ngờ giả\", và explanation không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật (vd. \"Vì nghi ngờ giả nào cũng nên sửa phòng thủ cho chắc\") hoặc thêm một câu trong explanation bác nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Ba loại kết luận sau khi kiểm là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise Python về True/False/None) nhưng không câu quiz nào đọc mã hay dự đoán đầu ra; một câu thuần định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Đổi câu định nghĩa thành câu đọc mã: đoạn if kq: ... else: với giá trị None in ra gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Ba loại kết luận",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật; nó chép lại conceptTable và paragraph sau đó (\"có giá trị hơn là ép nó vào một trong hai nhóm kia\" xuất hiện ở ba chỗ).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống cụ thể (vd. một báo cáo bảo mật tự động với tỷ lệ cảnh báo giả đo được) hoặc ví dụ có thật đã kiểm chứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Không có nó thì bạn hoặc tin quá nhiều hoặc tin quá ít, và cả hai đều tốn kém.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn ở quiz[4].explanation, keyTakeaways[4] và application.secondary; callout sections[2] trùng nguyên văn quiz[0].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và callout để thêm góc nhìn thay vì chép câu ở trường khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Đoạn mã đang dồn None vào nhóm giả nên nhóm chưa xác định luôn rỗng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập kiểm kỹ năng truthiness của Python (is True/is False), chỉ gián tiếp nối với kỹ năng của bài (thiết kế cách chứng minh); task còn nói thẳng lỗi nằm ở đâu.",
+      "nguon": null,
+      "de_xuat": "Giữ bài tập nhưng để người học tự tìm vì sao nhóm chưa xác định rỗng; hoặc bổ sung bước ghi lý do cho nhóm None.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Đây là cùng cơ chế với cái neo ở chặng rà soát code, lần này do chính mô hình tự đặt cho mình.",
+      "loai": "su-pham",
+      "vi_sao": "Tham chiếu tới \"cái neo ở chặng rà soát code\" nhưng bài neo tìm được (qua-tu-tin-va-neo-vao-cach-lam-dau-tien, go-loi-cung-ai) không thuộc chặng rà soát code; cơ chế neo không được nhắc lại ở đây.",
+      "nguon": null,
+      "de_xuat": "Nhắc lại một câu cơ chế neo ngay tại chỗ, bỏ chỉ dẫn chặng mơ hồ.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in Thật: 1 / Giả: 3 / Chưa xác định: 0 - trượt expectedOutput đúng như ý."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput Thật: 1 / Giả: 1 / Chưa xác định: 2."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Hỏi AI xác nhận một nghi ngờ chính nó vừa nêu là cách chắc chắn nhận được câu đồng ý. — nghiên cứu sycophancy cho thấy mô hình cũng hay rút lại khi bị hỏi lại; cần nguồn cho chiều \"luôn đồng ý\"."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow và aiLab spotError dùng một ví dụ cụ thể (mã giảm giá cộng dồn, bấm đúp) cho thấy rõ thế nào là cách chứng minh dứt khoát.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng đồng nghiệp; nhưng bài mỏng và nhiều câu chép nguyên văn giữa callout, quiz, closing và application."
+}

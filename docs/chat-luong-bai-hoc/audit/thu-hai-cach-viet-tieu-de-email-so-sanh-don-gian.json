@@ -1,0 +1,126 @@
+{
+  "slug": "thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian",
+  "id": 2672,
+  "unit": "L149-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "A là 8,3% (= 500 ÷ 60) và B là 6,7% (= 500 ÷ 75), chia ngược",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi bên cạnh không ra con số ghi: 500 ÷ 60 = 8,33 (tức 833%), 500 ÷ 75 = 6,67 (667%), không phải 8,3% và 6,7%. Phương án nhiễu mang phép tính sai (brief: phép tính sai trong phương án). Bài cùng chặng khao-sat-chi-nguoi-thich-tra-loi viết đúng dạng này: '1.000% (= 200 ÷ 20, chia ngược…)'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'A là 833% (= 500 ÷ 60) và B là 667% (= 500 ÷ 75), chia ngược'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.choices[1].label",
+      "quote": "Ghi cả hai số gốc, thử lại tuần sau với hai tiêu đề mới và xem chênh có lặp lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Thử lại với hai tiêu đề MỚI không kiểm được chênh lệch A–B có lặp lại hay không; vậy mà nút 'good' kết luận 'B nhỉnh hơn một lần nữa'. realWorldExample lặp cùng lỗi ('thử lại tuần sau với hai tiêu đề mới để xem khoảng chênh có lặp lại không'). Người học làm theo sẽ chạy một phép thử khác và tưởng đã lặp lại phép thử cũ. Có thể tác giả muốn nói 'cùng hai kiểu tiêu đề, câu chữ mới' nhưng bài không nói ra.",
+      "nguon": null,
+      "de_xuat": "Viết 'thử lại tuần sau với đúng hai tiêu đề này (hoặc cùng hai kiểu viết: ngắn-thẳng và có câu hỏi)' ở scenario và realWorldExample.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "Nếu danh sách dưới 40 người, hãy ghi lại kết quả như quan sát chứ chưa coi là bằng chứng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngụ ý từ 40 người (20 mỗi nhóm) trở lên là bằng chứng. Theo quy tắc 100/√n mà bài trước cùng chặng (ba-khach-hang-khen-co-du-de-doi-quy-trinh-khong) dạy, 20 người cho sai số cỡ ±22 điểm phần trăm mỗi nhóm - chênh giữa hai tiêu đề gần như luôn chìm trong nhiễu. Ngưỡng này dẫn người học coi kết quả vô nghĩa là bằng chứng.",
+      "nguon": null,
+      "de_xuat": "Bỏ con số 40 hoặc nói rõ: với vài chục người mỗi nhóm, chỉ chênh rất lớn (cỡ 20 điểm) mới đáng chú ý; dưới vài trăm người mỗi nhóm thì coi là quan sát.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Hai nửa 500 người mà chênh 15 lượt mở có thể chỉ là may rủi. Bạn không cần công thức để nói điều đó",
+      "loai": "su-pham",
+      "vi_sao": "Đúng (kiểm bằng kiểm định hai tỷ lệ: 12% vs 15%, n=500 mỗi nhóm, z ≈ 1,39, p ≈ 0,16), nhưng bài không cho người học cách nào ước 'chênh bao nhiêu là lớn', dù bài 11 cùng chặng vừa dạy quy tắc 100/√n. 'Thử lại một lần' cũng yếu: nếu hai tiêu đề như nhau, B vẫn thắng cả hai lần với xác suất khoảng 1/4. Cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Nối với bài trước: với 500 người, 100/√500 ≈ ±4,5 điểm cho mỗi nhóm, nên chênh 3 điểm nằm trong nhiễu; và nói rõ lặp lại một lần chỉ tăng độ tin chút ít.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hãy nghĩ tới hai quầy bán nước mía đặt cạnh nhau ở cùng một con phố, cùng buổi chiều.",
+      "loai": "su-pham",
+      "vi_sao": "Ở hai quầy cạnh nhau, mỗi khách thấy cả hai và tự chọn quầy - đúng thiết kế mà quiz[0] gọi là sai ('Để khách thấy hai tiêu đề rồi tự chọn tiêu đề họ thích hơn'). Ẩn dụ không có bước chia người ngẫu nhiên, nên nó mô tả sai cơ chế của phép thử A/B (mỗi người chỉ nhận một bản).",
+      "nguon": null,
+      "de_xuat": "Đổi ẩn dụ sang hai chi nhánh nhận khách được phân ngẫu nhiên, hoặc phát hai mẫu tờ rơi xen kẽ cho người qua đường, mỗi người chỉ nhận một tờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "B tốt hơn 25% vì 15 ÷ 12 = 1,25 nên ta nên nói là nhanh hơn 25%",
+      "loai": "quiz",
+      "vi_sao": "Mức tăng tương đối 25% là cách nói đúng khi ghi rõ (bài phan-tram-cua-phan-tram-va-diem-phan-tram cùng chặng dạy: 'Cả hai đúng; chỉ cần nói rõ đang dùng phép nào'). Phương án sai vì khẳng định chắc chắn, không vì con số; thêm nữa 'nhanh hơn' là chữ sai (tỷ lệ mở không có tốc độ).",
+      "nguon": null,
+      "de_xuat": "Viết 'B chắc chắn tốt hơn 25% (= 15 ÷ 12 − 1), nên đổi hẳn sang B' để nhiễu nằm ở chỗ khẳng định quá mức, và sửa 'nhanh hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Lượt mở chưa chắc phản ánh ai đã đọc (việc đếm lượt mở không phải lúc nào cũng chính xác)",
+      "loai": "su-pham",
+      "vi_sao": "Lý do lượt mở không đáng tin (ứng dụng thư tự tải ảnh theo dõi, chặn ảnh) không được dạy trong thân bài, trong khi cả bài dùng lượt mở làm thước đo chính. Người học không biết vì sao nên đổi sang lượt bấm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài (callout hoặc flow bước 4): một số ứng dụng thư tự mở thư để tải trước, nên lượt mở bị thổi phồng đều ở cả hai nhóm và làm mờ chênh lệch; lượt bấm phản ánh hành động thật hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Một phép thử hai tiêu đề từ đầu đến cuối",
+      "loai": "bien-tap",
+      "vi_sao": "flow ngay sau list sections[3] lặp đúng bốn ý (một khác biệt, chia ngẫu nhiên, cùng lúc, số gốc); cùng bốn ý lại xuất hiện ở diagram, keyTakeaways, summary.keyIdea và closing. Bài chỉ có một heading, nên thân bài là list → flow → aiLab → comparison không có đoạn lập luận nào giải thích vì sao chia ngẫu nhiên làm hai nhóm giống nhau.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph giải thích cơ chế ngẫu nhiên hoá (mọi khác biệt về người - tuổi, thói quen mở thư - chia đều cho hai nửa), giữ flow; thêm heading thứ hai trước comparison/callout. Thuật ngữ 'A/B test' nên được gọi tên trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại bằng python: 60/500=12%, 75/500=15%, 60/1000=6%, 75/1000=7,5% khớp; 500/60=8,33 và 500/75=6,67 (tức 833%, 667%) - không khớp '8,3%', '6,7%'. Kiểm định hai tỷ lệ 60/500 vs 75/500: z≈1,39; 36/300 vs 45/300: z≈1,08 - xác nhận 'có thể chỉ là may rủi'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phan-tram-cua-phan-tram-va-diem-phan-tram",
+      "noi_dung": "Bài đó dạy mức tăng tương đối (2 ÷ 5 = 40%) là cách nói đúng khi ghi rõ; quiz[3] ở đây dùng 'B tốt hơn 25% vì 15 ÷ 12 = 1,25' làm phương án sai mà lời giải chỉ nói 'dễ hiểu nhầm'."
+    },
+    {
+      "slug": "ba-khach-hang-khen-co-du-de-doi-quy-trinh-khong",
+      "noi_dung": "Bài đó dạy sai số cỡ 100/√n (±20 điểm ở 25 người); ngưỡng 'dưới 40 người thì chỉ là quan sát' ở application.secondary ngụ ý 20 người mỗi nhóm đã là bằng chứng."
+    }
+  ],
+  "diem_manh": "Thiết kế phép thử được dạy qua một tình huống công việc rất thật (cãi nhau về tiêu đề bản tin) với số gốc cụ thể, và aiLab tập đúng thói quen không để AI bịa số vào phiếu ghi.",
+  "giong_van": "Câu ngắn, tự nhiên, không thuật ngữ thừa; nhưng bốn bước lặp ở sáu chỗ, thân bài chỉ một heading và gần như không có đoạn giải thích cơ chế."
+}

@@ -1,0 +1,35 @@
+{
+  "unit": "L057-2",
+  "claims": [
+    {
+      "slug": "doc-tai-lieu-ky-thuat-bang-ai",
+      "where": "sections[9] (scenario 'Cấu hình thử lại khi bị giới hạn tần suất').nodes.tomtat.text",
+      "quote": "lỗi vượt giới hạn chỉ được thử lại với yêu cầu đọc, còn yêu cầu ghi thì không. Bạn bật thử lại cho cả hai và gây ra ghi trùng.",
+      "claim": "Thử lại yêu cầu ghi sau lỗi vượt giới hạn tần suất (429) gây ghi trùng.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://docs.stripe.com/error-low-level", "trich": "Errors that occur before execution begins, such as ... rate limiting, don't cache a result."},
+        {"url": "https://docs.stripe.com/error-low-level", "trich": "Treat the outcome of a request that returns 500 as indeterminate"},
+        {"url": "https://www.rfc-editor.org/rfc/rfc6585", "trich": "the user has sent too many requests in a given amount of time"}
+      ],
+      "de_xuat": "Đổi điều kiện ngoại lệ sang lỗi có kết quả bất định: ví dụ 'lỗi hết thời gian chờ (hoặc lỗi máy chủ 5xx) chỉ được thử lại với yêu cầu đọc, còn yêu cầu ghi thì không ... gây ra ghi trùng'; hoặc giữ 429 nhưng đổi hậu quả (ví dụ dồn thêm tải, bị khoá lâu hơn) thay vì ghi trùng. Sửa đồng bộ các nút 'dau'/'dan'/'kiem' nếu đổi loại lỗi.",
+      "ghi_chu": "429 thường bị từ chối trước khi thực thi nên thử lại không tạo ghi trùng; ghi trùng là rủi ro của timeout/lỗi mạng/5xx khi không có idempotency key. RFC 6585 không quy định yêu cầu đã được xử lý hay chưa, nên một nhà cung cấp hư cấu vẫn có thể có quy tắc riêng, nhưng hậu quả 'ghi trùng' dạy sai cơ chế. Tình huống là hư cấu, không phải lệnh người học làm theo, nên Medium. Hết lượt WebSearch trong lượt này; chỉ dùng WebFetch mở trực tiếp trang chính thức."
+    },
+    {
+      "slug": "ranh-gioi-an-toan-khi-dung-ai",
+      "where": "explanation",
+      "quote": "Việc mô hình có học từ dữ liệu đó hay không tuỳ nhà cung cấp và gói dịch vụ",
+      "claim": "Việc dữ liệu người dùng có được dùng để huấn luyện mô hình hay không phụ thuộc nhà cung cấp và gói dịch vụ (2026-11).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://openai.com/enterprise-privacy/", "trich": "We do not train our models on your data by default."},
+        {"url": "https://www.anthropic.com/news/updates-to-our-consumer-terms", "trich": "We will train new models using data from Free, Pro, and Max accounts"},
+        {"url": "https://www.anthropic.com/news/updates-to-our-consumer-terms", "trich": "do not apply to services under our Commercial Terms"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Gói cá nhân (Free/Pro/Max của Anthropic; ChatGPT cá nhân) có thể dùng dữ liệu để huấn luyện nếu bật cài đặt, còn gói doanh nghiệp/API mặc định không huấn luyện. Khẳng định viết chung chung nên bền theo thời gian. Không mở được trang chính sách ChatGPT cá nhân để trích (hết lượt tìm kiếm)."
+    }
+  ]
+}

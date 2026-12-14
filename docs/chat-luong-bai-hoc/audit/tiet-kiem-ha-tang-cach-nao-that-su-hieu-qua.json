@@ -1,0 +1,147 @@
+{
+  "slug": "tiet-kiem-ha-tang-cach-nao-that-su-hieu-qua",
+  "id": 323,
+  "unit": "L029-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì việc mở thêm máy mất vài phút nên hệ thống luôn phải giữ dư một lượng máy",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: thời gian khởi động máy mới buộc phải giữ dư công suất, và đó là lý do thật khiến tự động mở rộng tiết kiệm ít hơn kỳ vọng (nhà cung cấp có cả tính năng giữ sẵn máy ấm vì chuyện này). Chính sections[8] thừa nhận cơ chế này: \"quá chậm thì người dùng chịu ảnh hưởng trước khi máy mới kịp sẵn sàng\". Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ \"Vì nhà cung cấp tính tiền theo số máy cao nhất từng chạy trong ngày chứ không theo giờ chạy thật\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Máy chủ phục vụ người dùng, vì lưu lượng hoàn toàn có thể chuyển sang máy khác khi bị thu hồi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: máy chủ web không trạng thái đứng sau bộ cân bằng tải, chạy trong nhóm trộn máy thường với máy có thể bị thu hồi (spot), là cách dùng được nhà cung cấp khuyến nghị. Người biết thực tế này chọn được phương án này một cách có lý.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành trường hợp thật sự sai, ví dụ cơ sở dữ liệu chính duy nhất, và thêm một câu ở sections[8] rằng phục vụ người dùng chỉ dùng được khi trộn với máy thường.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Đổi sang loại máy được tối ưu cho đúng loại công việc mà ứng dụng đang chạy",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: định nghĩa rightsizing của nhà cung cấp lớn là khớp cả LOẠI lẫn CỠ máy với nhu cầu (chọn dòng tối ưu CPU hay bộ nhớ là một phần của nó), và chỉnh cho vừa có thể là nâng chứ không chỉ hạ. Câu hỏi \"nghĩa là gì\" nên người biết định nghĩa đầy đủ bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành nhầm lẫn thật (ví dụ \"Chuyển sang loại máy thế hệ mới nhất\") hoặc sửa đáp án thành \"Khớp loại và cỡ máy với mức dùng thật, thường là hạ xuống\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Đặt bộ nhớ đệm, vì nó vừa giảm số máy cần chạy vừa giảm phí truyền dữ liệu ra",
+      "loai": "ky-thuat",
+      "vi_sao": "Bộ nhớ đệm phía máy chủ (ví dụ trước cơ sở dữ liệu) không làm giảm dữ liệu đi ra tới người dùng; chỉ bộ đệm ở mạng phân phối nội dung mới giảm phí ra từ gốc, và bản thân nó vẫn tính phí. Lời giải còn khẳng định đó là \"hai khoản lớn nhất trong hoá đơn\" mà không có cơ sở, và câu \"bị đánh giá thấp nhất\" là ý kiến nên các nhiễu (chuyển dữ liệu cũ sang lưu trữ lạnh) cũng bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Nói rõ loại bộ nhớ đệm nào giảm khoản nào; đổi câu hỏi sang dạng có đáp án kiểm chứng được.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì nhà cung cấp không cho phép huỷ gói cam kết khi nhu cầu của bạn thay đổi",
+      "loai": "quiz",
+      "vi_sao": "Đây là một sự thật (gói cam kết nhìn chung không huỷ được) và chính là tiền đề của đáp án đúng, nên nó không phải sai lầm của người học mà là đáp án chưa đủ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ \"Vì gói cam kết chỉ áp dụng cho máy mới tạo sau ngày mua\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "còn máy có thể bị thu hồi thì không dùng được cho phần phục vụ người dùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối, cùng gốc với quiz[2]: máy có thể bị thu hồi dùng được cho tầng phục vụ không trạng thái nếu trộn với máy thường; bài nên nói điều kiện thay vì cấm.",
+      "nguon": null,
+      "de_xuat": "\"…không nên là phần DUY NHẤT phục vụ người dùng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].left.text",
+      "quote": "nhà cung cấp lấy lại khi cần và thường chỉ báo trước vài phút",
+      "loai": "thoi-diem",
+      "vi_sao": "Thời gian báo trước thực tế ngắn hơn: khoảng hai phút ở AWS, khoảng ba mươi giây ở Google Cloud và Azure. \"Vài phút\" làm người học tưởng có thời gian xử lý thủ công.",
+      "nguon": null,
+      "de_xuat": "\"thường chỉ báo trước từ nửa phút tới hai phút\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].left.label",
+      "quote": "Máy giá rẻ có thể bị thu hồi",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không lần nào nêu thuật ngữ gốc mà người học sẽ gặp trên bảng điều khiển: spot instance, reserved instance / savings plan, rightsizing, autoscaling. Diễn giải tiếng Việt đứng một mình làm người học không tra được tài liệu (chuẩn mục 6).",
+      "nguon": null,
+      "de_xuat": "Kèm thuật ngữ gốc lần đầu xuất hiện: \"máy giá rẻ có thể bị thu hồi (spot)\", \"cam kết dài hạn (reserved / savings plan)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].steps[3].detail",
+      "quote": "Làm đầu tiên thì bạn khoá giá cho cả phần đang lãng phí và trả tiền cho nó suốt ba năm",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý: câu khoá giá cho phần lãng phí xuất hiện ở whyItMatters, explanation, callout sections[3], quiz[0] và flow; con số bảy mươi phần trăm ở bốn chỗ; flow sections[11] chép lại gần nguyên list sections[2] và diagram — ba lần cùng bốn bước.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc flow; dùng chỗ còn lại để thêm cơ chế (vì sao tự động mở rộng phải đi trước cam kết: nó lộ ra phần nền).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].task",
+      "quote": "Mã khởi đầu so sánh ngược chiều.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài nói thẳng lỗi nằm ở đâu, và sửa là đổi một ký tự > thành <; bài tập không đòi hiểu chỉnh cho vừa. Bài có khối mã nhưng không câu quiz nào đọc mã hay dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu gợi lỗi; thêm yêu cầu xét cả mức dùng đỉnh (đã nhắc trong explanation) để đầu ra phụ thuộc vào hiểu bài; thêm một câu quiz đọc mã.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[13] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy python3: chọn nhầm web-2, tổng 40 USD - trượt như mong đợi."
+    },
+    {
+      "where": "sections[13] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng expectedOutput, tổng 130 USD; db = 20% giữ nguyên nên <= cũng trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "thường chỉ báo trước vài phút — thời gian báo trước khi thu hồi máy spot ở AWS / Google Cloud / Azure hiện là bao lâu?",
+    "Nó cắt cùng lúc hai khoản lớn nhất trong hoá đơn — máy và phí dữ liệu ra có phải hai khoản lớn nhất điển hình không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lập luận về thứ tự (cam kết là quyết định về quy mô nên phải đứng cuối) rõ và được bài tập số liệu với ngưỡng biên 20% cụ thể hoá.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thiếu thuật ngữ gốc tiếng Anh và lặp cùng vài câu ở năm sáu trường."
+}

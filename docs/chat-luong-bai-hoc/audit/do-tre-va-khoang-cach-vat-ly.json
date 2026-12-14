@@ -1,0 +1,130 @@
+{
+  "slug": "do-tre-va-khoang-cach-vat-ly",
+  "id": 325,
+  "unit": "L029-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].text",
+      "quote": "mạng phân phối nội dung chỉ giúp cho nội dung TĨNH",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới quyết định sai: mạng phân phối nội dung còn rút ngắn yêu cầu động — kết thúc bắt tay TLS ở điểm gần người dùng, giữ sẵn kết nối ấm về máy chủ gốc, chạy mã ở biên. Người học có thể bỏ qua nó cho API trong khi chính các lượt bắt tay là phần trễ lớn với người dùng xa. Khẳng định lặp ở quiz[2].explanation và keyTakeaways[3].",
+      "nguon": null,
+      "de_xuat": "\"giúp nhiều nhất cho nội dung tĩnh; với dữ liệu động nó chỉ cắt được phần bắt tay, phần xử lý vẫn về máy chủ gốc\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].explanation",
+      "quote": "Hà Nội - Tokyo \"đạt\" ở 35 ms chỉ là đạt về mặt lý thuyết",
+      "loai": "ky-thuat",
+      "vi_sao": "Khoảng cách đường tròn lớn Hà Nội - Tokyo là khoảng 3.665 km (đã tính), dài hơn \"đường cáp giả định\" 3.500 km — không cáp nào ngắn hơn đường thẳng. Với khoảng cách thật, RTT sàn là khoảng 36,7 ms, nên Tokyo không đạt ngay cả về lý thuyết; kết luận về thành phố thật là sai.",
+      "nguon": null,
+      "de_xuat": "Đặt Hà Nội - Tokyo khoảng 4.000 km (RTT 40 ms, không đạt) và chọn cặp gần hơn cho trường hợp đạt sát biên; khi đó mã khởi đầu (một chiều 20 ms, đạt) cũng ra kết luận sai, cho bài tập có hệ quả.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Phân tán tải giữa nhiều máy chủ để không máy nào bị quá tải khi lưu lượng lên cao",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: mạng phân phối nội dung thật sự gánh tải cho máy chủ gốc và hấp thụ lưu lượng đột biến; quiz[2].options[2] (nén nội dung) cũng là việc nó làm. Đáp án đúng vẫn là tốt nhất trong mạch bài, nhưng hai nhiễu không phải sai lầm.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ \"Đặt bản sao cơ sở dữ liệu ghi được ở mọi điểm biên để mọi yêu cầu khỏi về máy chủ gốc\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một chuyến đi và về giữa hai châu lục mất hàng trăm mili giây",
+      "loai": "ky-thuat",
+      "vi_sao": "Không phải mọi cặp châu lục: London - New York khoảng 5.570 km, RTT sàn khoảng 56 ms và thực tế khoảng 70-80 ms. \"Hàng trăm\" đúng cho các cặp xa như châu Á - châu Âu; nói chung chung làm con số lệch.",
+      "nguon": null,
+      "de_xuat": "\"từ vài chục tới vài trăm mili giây tuỳ cặp, ví dụ Hà Nội - Frankfurt trên 150 ms\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].right.text",
+      "quote": "tăng băng thông không làm nó nhỏ đi chút nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: trên đường truyền đang nghẽn, thêm băng thông giảm độ trễ xếp hàng; ngược lại vế \"băng thông quyết định thời gian tải một tệp lớn\" bỏ qua việc trên đường xa, thông lượng TCP bị RTT chặn. Mô hình đơn giản cần báo giới hạn.",
+      "nguon": null,
+      "de_xuat": "\"tăng băng thông không rút ngắn được phần trễ do khoảng cách\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].task",
+      "quote": "Mã khởi đầu chỉ tính một chiều.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài nói thẳng lỗi, gợi ý 2 cho sẵn công thức, và sửa chỉ là thêm \"2 *\". Mã khởi đầu cho ra đúng cùng ba kết luận đạt/không đạt như lời giải, nên lỗi không làm sai quyết định nào - bài tập không cho thấy hệ quả. Không câu quiz nào đọc mã.",
+      "nguon": null,
+      "de_xuat": "Chọn khoảng cách để một cặp đổi kết luận khi quên nhân đôi; bỏ câu gợi lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "dùng mạng phân phối nội dung đặt bản sao ở nhiều nơi",
+      "loai": "bien-tap",
+      "vi_sao": "Không lần nào nêu CDN, latency, bandwidth - các từ người học sẽ gặp trong mọi công cụ đo và bảng giá; \"mạng phân phối nội dung\" đứng một mình (chuẩn mục 6).",
+      "nguon": null,
+      "de_xuat": "\"mạng phân phối nội dung (CDN)\", \"độ trễ (latency)\", \"băng thông (bandwidth)\" ở lần đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Nâng máy gấp đôi cắt được vài chục; đổi vùng cắt được hàng trăm.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn ở quiz[4].explanation; \"mười lượt ... năm mươi mili giây thành nửa giây\" xuất hiện ở realWorldExample, list, quiz[1].explanation và scenario. Thân bài cũng không giải thích vì sao mỗi lượt gọi tốn trọn một hay nhiều RTT (bắt tay TCP/TLS), và cách chạy song song chỉ có ở application.",
+      "nguon": null,
+      "de_xuat": "Thay một lần lặp bằng đoạn cơ chế: một lượt HTTPS mới tốn thêm RTT cho bắt tay, nên gộp và tái dùng kết nối đều cắt RTT.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[14] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy python3: 8/17/45 ms - trượt, nhưng ba kết luận đạt/không đạt trùng lời giải."
+    },
+    {
+      "where": "sections[14] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: khớp expectedOutput 16/35/90 ms."
+    },
+    {
+      "where": "sections[11] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*rtt và rtt hữu hạn ở mọi đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Một chuyến đi và về giữa hai châu lục mất hàng trăm mili giây — đối chiếu RTT đo thực tế giữa các cặp châu lục.",
+    "các giao thức hiện đại đã tái sử dụng kết nối — mức độ tái dùng kết nối (HTTP/2, HTTP/3) giữa trình duyệt và API hiện nay."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt băng thông với độ trễ rồi cho thấy bằng biểu đồ có thanh trượt RTT vì sao lượt gọi nối tiếp cộng dồn, gắn với một tình huống đo trước khi sửa.",
+  "giong_van": "Câu ngắn, giọng giải thích cho đồng nghiệp, nhưng thiếu thuật ngữ gốc CDN/latency và lặp vài câu số liệu giữa các trường."
+}

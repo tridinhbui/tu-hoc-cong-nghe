@@ -1,0 +1,132 @@
+{
+  "slug": "pham-vi-closure-va-ngu-canh",
+  "id": 226,
+  "unit": "L017-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[14].nodes.report.text",
+      "quote": "bấm nút nào cũng hiện \"Nút số 3\"",
+      "loai": "ky-thuat",
+      "vi_sao": "Với for (var i = 1; i <= 3; i++) thì sau vòng lặp i = 4, nên ba nút hiện \"Nút số 4\" (đã chạy). Chính node diagnosed kế tiếp nói \"i đã bằng 4\", và starter của exercise in Nút 4. Triệu chứng trong đề mâu thuẫn với cơ chế bài đang dạy - người học hiểu đúng sẽ thấy đề sai.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Nút số 4\" (và giải thích vì sao là 4 chứ không phải 3 - chính là điểm hay của lỗi này).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].nodes.wrongslow.text",
+      "quote": "Con số hiện ra lúc nhảy lúc không tuỳ máy",
+      "loai": "ky-thuat",
+      "vi_sao": "Bọc vòng lặp var trong setTimeout không làm kết quả bất định: ba hàm vẫn cùng đọc một i đã bằng 4 (đã chạy). Câu này dạy sai rằng lỗi closure-var là lỗi thời gian/không tất định.",
+      "nguon": null,
+      "de_xuat": "Viết \"Ba nút vẫn hiện số 4, vì lỗi không nằm ở thời gian mà ở việc ba hàm dùng chung một biến.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Hàm mũi tên không có ngữ cảnh riêng - đoán được, nhưng không làm phương thức được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Hàm mũi tên gán làm thuộc tính vẫn là phương thức gọi được; nó chỉ không có this trỏ tới đối tượng. Câu này lại gần trùng phương án nhiễu bị chấm sai ở practicePrompt.options[2] \"Vì hàm mũi tên chỉ dùng được cho hàm gọi lại chứ không dùng làm phương thức\".",
+      "nguon": null,
+      "de_xuat": "Viết \"không nên làm phương thức cần this trỏ tới đối tượng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options",
+      "quote": "Hàm được khai báo sau vẫn gọi được từ những dòng trước đó nhờ trình dịch sắp xếp lại",
+      "loai": "quiz",
+      "vi_sao": "Vế đầu là đúng với function declaration (ví dụ hoisting kinh điển nhất), chỉ cơ chế \"sắp xếp lại\" là sai - người hiểu hoisting của hàm dễ chọn câu này. Thân bài không dạy hoisting của khai báo hàm.",
+      "nguon": null,
+      "de_xuat": "Hoặc dạy hoisting của function declaration một câu trong callout, hoặc đổi nhiễu sang một nhầm lẫn không có vế đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "nhất là khi một hàm thông thường nằm bên trong một hàm khác",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc xác định this (gọi qua đối tượng, gọi rời, call/bind) chỉ được nêu \"tuỳ cách gọi\", không giải thích; trường hợp hàm lồng được nhắc mà không có ví dụ. Mã tạo chaoRoi = nguoi.chao nhưng không in chaoRoi() - đúng dòng cho thấy this bị mất.",
+      "nguon": null,
+      "de_xuat": "Thêm vào khối code dòng gọi chaoRoi() kèm đầu ra (lỗi/undefined), và một câu nêu quy tắc: this là thứ đứng trước dấu chấm lúc gọi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[2]",
+      "quote": "Khai báo biến: mặc định dùng hằng, chuyển sang biến gán lại được khi cần, và không bao giờ dùng cách cũ.",
+      "loai": "bien-tap",
+      "vi_sao": "Prose không bao giờ gọi tên var/let/const hay this - chỉ \"cách khai báo cũ\", \"hai cách hiện đại\", \"hằng\", \"ngữ cảnh\"; tên thật chỉ có trong mã, caption và feynman (nằm trong mục gập). Người học phải tự ánh xạ.",
+      "nguon": null,
+      "de_xuat": "Gọi thẳng const, let, var và this trong thân bài và quiz.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Phạm vi theo khối nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có code var/let và this nhưng không câu quiz nào đọc mã/dự đoán đầu ra; quiz[0], quiz[3] hỏi \"nghĩa là gì\". Exercise chỉ cần đổi một từ var→let, và hint thứ hai nói thẳng cách sửa.",
+      "nguon": null,
+      "de_xuat": "Thêm câu dự đoán đầu ra của vòng var (đáp án [3,3,3], nhiễu [0,1,2] và [2,2,2]); cho exercise một biến thể cần hiểu, vd. bắt buộc giữ var và tạo phạm vi bằng hàm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "vì mã trông hoàn toàn đúng và chỉ hành vi là sai",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng gần nguyên văn whyItMatters (\"vì mã trông hoàn toàn đúng và chỉ hành vi là sai\"); bài toán ba nút cũng lặp ở realWorldExample, sections[6], quiz[4], summary, application, code, exercise và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (ba câu hỏi khác nhau) và bỏ câu lặp với whyItMatters.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] code",
+      "ket_qua": "khop",
+      "ghi_chu": "node v24: [ 3, 3, 3 ] / [ 0, 1, 2 ] / Tôi là An / Tôi là Bình, khớp chú thích"
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong muốn: in Nút 4 ba lần"
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput"
+    },
+    {
+      "where": "sections[14] scenario",
+      "ket_qua": "lech",
+      "ghi_chu": "Tái hiện vòng var 1..3 (kể cả bọc setTimeout): luôn ra Nút số 4, không phải 3, và không bất định"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách ba câu hỏi (thấy biến nào, giữ lại gì, this trỏ đâu) bằng heading mệnh đề và bảng feynman, với cơ chế closure giữ tham chiếu được giải thích đúng.",
+  "giong_van": "Giọng giải thích tự nhiên, nhưng tránh gọi tên var/let/const/this làm prose vòng vo, và lead lặp whyItMatters."
+}

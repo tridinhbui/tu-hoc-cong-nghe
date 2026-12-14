@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "dung-mot-trang-tinh-hoan-chinh",
+    "where": "quiz[1].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc nói lý do 'chỉ xuất hiện trong explanation' là sai. keyTakeaways của chính bài (hiển thị trên trang bài học, LessonPageClient.tsx dòng 542-548) ghi: 'Đặt lại mặc định để có cùng điểm xuất phát, nhưng đừng xoá sạch mọi thứ.' Như vậy cả mục đích (cùng điểm xuất phát) lẫn lời cảnh báo (đừng xoá sạch, tức loại phương án nhiễu 'Xoá toàn bộ kiểu dáng') đều có trong nội dung người học đọc. Đúng là các khối sections (list, flow) chỉ nêu tên bước mà không giải thích, và không bài nào khác trong chặng 201-215 dạy reset. Đó là một chỗ hụt nhỏ ở phần dạy, chưa tới mức một câu quiz hỏi điều chưa từng dạy.",
+    "bang_chung": "lib/lessons-data/dung-mot-trang-tinh-hoan-chinh.json keyTakeaways[3] = 'Đặt lại mặc định để có cùng điểm xuất phát, nhưng đừng xoá sạch mọi thứ.'; summary.formula cũng nêu bước này. grep 'mặc định' trên các bài id 200-216: không bài nào khác dạy reset CSS."
+  },
+  {
+    "slug": "ba-loi-bo-cuc-hay-gap",
+    "where": "quiz[2].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi hỏi z-index 'chỉ có tác dụng khi nào' và khoá vào 'đã đặt kiểu định vị khác tĩnh'. Nhưng theo MDN, z-index cũng áp cho flex item và grid item mà không cần position, nên phương án 1 ('nằm trong vùng chứa flexbox hoặc lưới') cũng là một điều kiện đủ đúng. Explanation của chính câu này thừa nhận ngoại lệ đó, nên bài tự mâu thuẫn. Một người hiểu tới mức biết ngoại lệ có thể chọn phương án 1 và bị chấm sai. Chữ 'chỉ' khiến đáp án khoá sai theo nghĩa đen.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/CSS/z-index - 'z-order of a positioned element and its descendants or flex and grid items'. explanation quiz[2]: 'Ngoại lệ là phần tử con của flexbox và lưới, chúng nhận được thuộc tính này mà không cần đổi kiểu định vị.'"
+  },
+  {
+    "slug": "ba-loi-bo-cuc-hay-gap",
+    "where": "quiz[3].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. 'Không bao giờ vượt lên trên anh em của cha' là khẳng định tuyệt đối và sai trong trường hợp chung. Nếu ngữ cảnh chồng lớp của cha đã nằm trên anh em của cha, con cũng nằm trên anh em đó. Nếu cha không tạo ngữ cảnh, z-index của con được so ở ngữ cảnh bên ngoài. Điều đúng là con không thoát được vị trí của ngữ cảnh cha. Thân bài và Feynman đều có điều kiện ('anh em của cha có giá trị hai', 'toà B cao hơn'), và keyTakeaways nói đúng hơn ('không vượt ra ngoài được'). Tuy vậy ba phương án nhiễu kia đều sai rõ, nên không ai bảo vệ được một phương án khác và điểm không bị chấm sai. Tác hại là dạy một khái quát quá đà, nên Medium chứ không phải High.",
+    "bang_chung": "Phản ví dụ suy ra từ quy tắc stacking context trên MDN z-index (cùng nguồn): cha z-index 3, anh em của cha z-index 2, cùng một ngữ cảnh gốc, thì cả ngữ cảnh của cha (gồm con) được vẽ trên anh em z-index 2. Lời đúng có điều kiện nằm ở sections[9].right.text: 'anh em của cha có giá trị hai'."
+  },
+  {
+    "slug": "trinh-duyet-khac-nhau-va-ky-vong-thuc-te",
+    "where": "sections[5].left.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "@supports chỉ kiểm trình duyệt có phân tích được cặp thuộc tính-giá trị hay không. Ví dụ flexbox gap là có thật: Safari 14.0 đã hỗ trợ gap cho grid nhưng tới 14.1 mới hỗ trợ cho flexbox, nên @supports (gap: …) không phân biệt được hai trường hợp này. Vì vậy 'luôn đúng' là sai, và quiz[1].explanation lặp lại lời đó ('dò tính năng thì luôn đúng'). Bài học cốt lõi (dò tính năng tốt hơn dò tên trình duyệt) vẫn đúng, và đây là câu so sánh tương đối trong một khối comparison. Nên tôi hạ từ High xuống Medium: một khái quát quá đà cần sửa chữ 'luôn đúng', chứ không phải sai nội dung chính.",
+    "bang_chung": "https://caniuse.com/flexbox-gap - flexbox gap từ Safari 14.1 (bản 14 trở xuống không hỗ trợ). https://ishadeed.com/article/flexbox-gap/ - 'it's not possible to detect gap with CSS @supports rule'."
+  },
+  {
+    "slug": "trinh-duyet-khac-nhau-va-ky-vong-thuc-te",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phần 'chế độ giả lập chỉ đổi kích thước, không tái hiện được cảm ứng' trái với tài liệu chính thức của Chrome DevTools. Device Mode phát sự kiện chạm (Mobile, khác với 'Mobile (no touch)'), đặt user agent, đặt DPR và điều tiết CPU/mạng. Câu đúng là nó chỉ là xấp xỉ, không chạy trên thiết bị thật, không có ngón tay và phần cứng thật. Thân bài (sections[8]) nói đúng hơn đáp án. Tuy vậy ba phương án nhiễu đều sai rõ hơn, nên đáp án khoá vẫn là lựa chọn tốt nhất và người học không bị chấm sai. Tác hại là đáp án đúng chứa một mệnh đề sai mà ai dùng DevTools cũng nhận ra, nên Medium chứ không phải High.",
+    "bang_chung": "https://developer.chrome.com/docs/devtools/device-mode - 'Mid-tier mobile simulates fast 3G and throttles your CPU'; 'a first-order approximation'; loại thiết bị Mobile phát touch events."
+  }
+]

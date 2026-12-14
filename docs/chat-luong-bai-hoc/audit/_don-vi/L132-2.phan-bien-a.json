@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-nho-quy-trinh-mot-trang-co-ba-buoc-ai",
+    "where": "quiz[0].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần dữ kiện của lời buộc đúng: sections[0..8] chỉ ra lệnh 'Chọn đúng ba bước' (sections[3] Bước 2, sections[4] bước 2, aiLab part 'limit') mà không nêu vì sao là ba; lý do 'đủ thấy lợi ích, vẫn kiểm soát được' chỉ xuất hiện trong explanation của chính câu quiz. Nhưng mức High bị thổi phồng: đáp án không sai khoá, không mâu thuẫn với câu mở đầu (lý do 'buộc chọn bước đáng nhất và nêu lý do' và 'ít để kiểm soát và giải thích' bổ sung nhau, không loại trừ nhau), và ba nhiễu chính là ba nhận định mà explanation của câu mở đầu đã bác bỏ từng cái một - nên loại trừ ở đây là nhờ đã học phần mở đầu, không phải nhờ nhiễu vô lý. Lỗi thật là một khoảng hở dạy nhỏ, không chấm sai ai.",
+    "bang_chung": "Tìm 'kiểm soát' trong sections: chỉ có ở scenario s1 bad_dismiss ('một câu trả lời về kiểm soát'); 'lợi ích' chỉ có ở phương án sai của aiLab. openingOptions [0],[2],[3] = 'công cụ chỉ cho dùng ba lần', 'mọi công ty quy định', 'AI làm sai hết' - trùng nghĩa quiz[0].options[1..3]; explanation mở đầu bác bỏ cả ba."
+  },
+  {
+    "slug": "cong-duyet-khi-nao-bat-buoc-co-nguoi",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn nội tại có thật: sections[6].items[2] liệt kê đích danh 'tên' trong nhóm 'Dữ liệu khách' luôn có người xem; flow sections[4] bước 'Rẽ nhánh' nói một trong ba câu là có thì đầu ra dừng chờ duyệt; comparison sections[7] đặt 'thư chứa thông tin cá nhân' bên 'Phải qua người duyệt'; quiz[0] khoá 'mọi thứ có ... dữ liệu cá nhân của khách'. Câu quiz[3] nói AI điền tên khách nhưng khoá 'cho gửi thẳng'. Áp đúng chữ của bài thì phải duyệt. Hạ xuống Medium vì: đáp án khoá vẫn là thực hành hợp lý và khớp vế 'Cho đi thẳng: thư theo mẫu cố định... kiểm mẫu định kỳ' của comparison; nhiễu B lại được diễn đạt là 'đọc từng thư để chắc không có sai sót' (duyệt tất cả), mà commonMistake của bài gọi là sai; nên đa số người học vẫn chọn A, nhưng người đọc kỹ danh sách có cơ sở chính đáng để chọn B và bị chấm sai. Sửa ở thân bài (thu hẹp 'tên' khỏi nhóm dữ liệu khách hoặc nói rõ trường điền từ hệ thống theo mẫu là ngoại lệ) hoặc ở đề (bỏ việc điền tên).",
+    "bang_chung": "sections[6].items[2]: 'Dữ liệu khách: tên, số điện thoại, đơn hàng, thông tin cá nhân...'; sections[4].steps[2].detail: 'Một trong ba là có: đầu ra dừng lại ở trạng thái chờ duyệt'; quiz[3].question: 'AI chỉ điền tên khách'; quiz[3].correct = 0."
+  }
+]

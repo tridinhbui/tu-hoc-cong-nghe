@@ -1,0 +1,45 @@
+{
+  "unit": "L025-2",
+  "claims": [
+    {
+      "slug": "https-va-chung-chi-so",
+      "where": "sections[8].text (cũng ở realWorldExample.description và sections[11].segments[3].text)",
+      "quote": "Chứng chỉ miễn phí hiện nay thường có hạn ba tháng với gia hạn tự động",
+      "claim": "Chứng chỉ miễn phí hiện nay (2026-11) thường có hạn ba tháng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://letsencrypt.org/2025/12/02/from-90-to-45/", "trich": "We currently issue certificates valid for 90 days."},
+        {"url": "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/", "trich": "from 398 days to 47 days"}
+      ],
+      "de_xuat": "Giữ 'ba tháng'; có thể thêm một vế: thời hạn đang được rút ngắn dần (Let's Encrypt: 64 ngày từ 02/2027, 45 ngày từ 02/2028), nên gia hạn phải tự động hoàn toàn.",
+      "ghi_chu": "Let's Encrypt: hồ sơ mặc định classic vẫn 90 ngày tới 10/02/2027 (64 ngày), 16/02/2028 (45 ngày); hồ sơ tlsserver tuỳ chọn đã 45 ngày từ 13/05/2026. CA/B Forum SC-081: trần giảm từ 398 xuống 47 ngày, từ 03/2026 tới 03/2029. Ở 2026-11 'ba tháng' vẫn đúng nhưng sẽ hết hạn từ 02/2027."
+    },
+    {
+      "slug": "https-va-chung-chi-so",
+      "where": "explanation; keyTakeaways[1]; sections[3].text; sections[11].segments[2].error",
+      "quote": "phần lớn trang lừa đảo hiện nay đều có ổ khoá",
+      "claim": "Phần lớn trang lừa đảo có HTTPS (ổ khoá).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.apwg.org/reports/apwg_trends_report_q4_2019.pdf", "trich": "by the end of 2019, 74% of all phishing sites were using TLS/SSL"}
+      ],
+      "de_xuat": "Giữ 'phần lớn'.",
+      "ghi_chu": "Số liệu APWG/PhishLabs là Q4/2019 (74%, tăng từ 68% Q3/2019); không tra được báo cáo mới hơn vì hết lượt tìm kiếm. Xu hướng tăng và chứng chỉ miễn phí phổ biến hơn nên 'phần lớn' gần như chắc chắn vẫn đúng, nhưng con số mới nhất chưa xác minh."
+    },
+    {
+      "slug": "https-va-chung-chi-so",
+      "where": "quiz[2].options[0] (cùng lập luận ở sections[7].text)",
+      "quote": "Vì người dùng gõ địa chỉ thường không gõ tiền tố, và lần gọi đầu đó có thể bị chặn",
+      "claim": "Khi gõ tên miền trần, trình duyệt gọi HTTP trước nên lượt đầu có thể bị chặn; vì vậy cần chuyển hướng HTTP sang HTTPS.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://blog.google/security/https-by-defau/", "trich": "Always Use Secure Connections mặc định cho site công khai từ Chrome 154 (10/2026)"}
+      ],
+      "de_xuat": "Đổi lý do thành: vẫn còn liên kết cũ dạng http://, trình duyệt/thiết bị cũ và người gõ http:// tường minh; chuyển hướng bắt các lượt đó, còn HSTS đóng khe hở lượt đầu. Ghi chú rằng trình duyệt hiện đại đã thử HTTPS trước khi gõ tên miền trần.",
+      "ghi_chu": "Trang Google trên (chuyển hướng từ security.googleblog.com/2025/10/https-by-default.html) nói Chrome 154 (10/2026) bật 'Always Use Secure Connections' mặc định cho site công khai, Chrome 147 (04/2026) cho người bật Enhanced Safe Browsing; trích là diễn giải, không nguyên văn. Việc Chrome mặc định thử https:// cho địa chỉ gõ không tiền tố (Chrome 90, 2021) là kiến thức nền; không mở được thân bài blog.chromium.org để xác nhận. Không xác minh được Chrome 154 đã thực sự phát hành đúng hẹn. Chuyển hướng + HSTS vẫn là thực hành đúng, chỉ có lý do 'gõ tên miền trần bị chặn lượt đầu' là đã cũ với trình duyệt chính."
+    }
+  ]
+}

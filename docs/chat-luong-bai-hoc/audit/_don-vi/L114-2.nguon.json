@@ -1,0 +1,71 @@
+{
+  "unit": "L114-2",
+  "claims": [
+    {
+      "slug": "ai-de-lam-anh-cua-hang-so-khi-nao-khong-nen",
+      "where": "quiz[3].options[2] (correct); cũng ở keyTakeaways[3], sections[4].steps[3].detail, sections[5].items[3]",
+      "quote": "Ghi chú 'ảnh minh hoạ' gần ảnh",
+      "claim": "Ghi 'ảnh minh hoạ' là đủ; chưa rõ quy định VN về ghi nhãn nội dung do AI tạo và chính sách sàn TMĐT ở 2026-11 có đòi ghi rõ 'do AI tạo' không.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra lại văn bản gốc (Luật Công nghiệp công nghệ số 71/2025/QH15 và văn bản về trí tuệ nhân tạo nếu đã ban hành) cùng chính sách người bán của Shopee/TikTok Shop/Lazada. Trong lúc chờ, có thể viết thận trọng hơn: 'ghi rõ ảnh minh hoạ do AI tạo, và làm theo quy định của sàn nếu sàn yêu cầu ghi nhãn'.",
+      "ghi_chu": "Không xác minh được: lượt tìm kiếm web của lượt chạy này đã hết, và trang thuvienphapluat.vn trả về 403. Có thể có quy định bắt buộc gắn dấu hiệu nhận biết sản phẩm do AI tạo, nhưng không mở được văn bản để trích dẫn, nên không kết luận đúng hay sai."
+    },
+    {
+      "slug": "du-an-nho-bo-ba-anh-cho-mot-bai-dang",
+      "where": "sections[3].text",
+      "quote": "Công cụ tạo ảnh không nhớ ảnh trước nên mỗi lần tạo có thể ra một kiểu mới.",
+      "claim": "Công cụ tạo ảnh không nhớ ảnh trước.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://openai.com/index/introducing-4o-image-generation/", "trich": "can build upon images and text in chat context, ensuring consistency throughout"},
+        {"url": "https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/", "trich": "maintaining the appearance of a character or object across multiple prompts and edits"},
+        {"url": "https://blog.google/technology/ai/nano-banana-pro/", "trich": "blend up to 14 images ... consistency and resemblance of up to 5 people"}
+      ],
+      "de_xuat": "Viết lại cho khớp với hiện nay: 'Trong cùng một cuộc trò chuyện, công cụ có thể bám theo ảnh trước và ảnh mẫu bạn đính kèm, nhưng không bảo đảm. Sang cuộc trò chuyện mới hoặc công cụ khác thì gần như bắt đầu lại. Dán cùng một đoạn chuẩn (và đính kèm ảnh đầu làm mẫu) vẫn là cách chắc nhất.' Lời khuyên dán đoạn chuẩn vẫn đúng; chỉ có lý do đưa ra là đã cũ.",
+      "ghi_chu": "ChatGPT (GPT-4o image) và Gemini đều nói rõ là giữ được sự nhất quán trong ngữ cảnh chat và nhận ảnh tham chiếu. Câu viết tuyệt đối 'không nhớ ảnh trước' đã lỗi thời so với các mô hình chạy trong khung chat."
+    },
+    {
+      "slug": "du-an-nho-bo-ba-anh-cho-mot-bai-dang",
+      "where": "sections[7].text; cũng ở sections[8].segments[3].error, quiz[3]",
+      "quote": "Trong ảnh AI, chữ hay bị méo và khuôn mặt có thể giống người thật ngoài ý muốn.",
+      "claim": "Chữ trong ảnh AI hay bị méo, nhất là tiếng Việt có dấu.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://openai.com/index/introducing-4o-image-generation/", "trich": "Limitations ... multilingual text rendering ... dense information with small text"},
+        {"url": "https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/", "trich": "actively working to improve long-form text rendering"},
+        {"url": "https://blog.google/technology/ai/nano-banana-pro/", "trich": "the best model for creating images with correctly rendered and legible text"}
+      ],
+      "de_xuat": "Giữ nguyên ý, nhưng có thể đổi 'hay bị méo' thành 'vẫn có thể méo hoặc sai dấu, nhất là chữ tiếng Việt và chữ nhỏ' để thừa nhận mô hình mới đã tiến bộ. Lời khuyên thêm chữ bằng công cụ thiết kế vẫn đúng.",
+      "ghi_chu": "Nhà cung cấp vẫn tự liệt kê việc hiển thị chữ đa ngôn ngữ là điểm yếu (OpenAI) hoặc là việc đang cải thiện (Gemini 2.5 Flash Image). Nano Banana Pro (20/11/2025) tuyên bố vẽ chữ tốt, có nhiều ngôn ngữ, nên 'hay' giờ đã hơi mạnh với các mô hình hàng đầu. Không có nguồn chính thức nào nói riêng về dấu tiếng Việt."
+    },
+    {
+      "slug": "mau-mau-phong-cach-de-anh-nhat-quan",
+      "where": "quiz[1].options[2] (correct)",
+      "quote": "Tên màu kèm mã, ví dụ xanh đậm #1F4E79",
+      "claim": "Ghi tên màu kèm mã hex giúp AI tạo ảnh đi đúng màu nhất.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Phần explanation đã rào đúng ('Mã màu chỉ là hướng dẫn, nên bạn vẫn phải so kết quả với bảng màu thật'). Có thể thêm gợi ý đính kèm ảnh mẫu hoặc logo làm tham chiếu kèm mã màu, vì các công cụ hiện nhận ảnh tham chiếu.",
+      "ghi_chu": "Không tìm được tài liệu chính thức của OpenAI hay Google nói về độ chính xác khi diễn giải mã hex. Các trang đã mở không đề cập điều này. So với ba lựa chọn còn lại thì đáp án này vẫn là lựa chọn hợp lý nhất, và câu hỏi không khẳng định hex được tái tạo chính xác."
+    },
+    {
+      "slug": "mau-mau-phong-cach-de-anh-nhat-quan",
+      "where": "explanation; cũng ở keyTakeaways[0], quiz[0].explanation",
+      "quote": "Công cụ tạo ảnh thường không tự nhớ quy định của lần trước, nên mỗi yêu cầu mới là một lần bắt đầu lại.",
+      "claim": "Công cụ tạo ảnh thường không tự nhớ quy định của lần trước.",
+      "ket_luan": "het-han",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://openai.com/index/introducing-4o-image-generation/", "trich": "can build upon images and text in chat context, ensuring consistency throughout"},
+        {"url": "https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/", "trich": "excellent at adhering to visual templates"}
+      ],
+      "de_xuat": "Tách hai trường hợp: trong cùng cuộc trò chuyện, công cụ thường bám theo yêu cầu trước nhưng có thể trôi dần. Sang cuộc trò chuyện mới, công cụ khác, hoặc khi đổi người làm, thì phải nói lại. Đoạn quy định dán đầu mỗi yêu cầu giữ cho kết quả không phụ thuộc vào trí nhớ của công cụ. keyTakeaways[0] và quiz[0].explanation ('Công cụ không bảo đảm nhớ ảnh cũ') đã rào ổn hơn.",
+      "ghi_chu": "Chữ 'thường' làm câu mềm đi, nhưng vế 'mỗi yêu cầu mới là một lần bắt đầu lại' sai với cách ChatGPT/Gemini làm việc trong cùng cuộc trò chuyện. Không mở được trang chính thức về bộ nhớ hay chỉ dẫn tuỳ chỉnh (lượt tìm kiếm đã hết), nên không trích nguồn cho phần bộ nhớ dài hạn."
+    }
+  ]
+}

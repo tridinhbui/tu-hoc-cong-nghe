@@ -1,0 +1,121 @@
+{
+  "slug": "quy-tac-hop-thu-tu-cau-noi-thuong",
+  "id": 2481,
+  "unit": "L130-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].nodes.s1.choices[1].label",
+      "quote": "Thêm điều kiện người gửi, thử lại trên 30 thư cũ rồi bật lại",
+      "loai": "su-pham",
+      "vi_sao": "Thư bị bắt nhầm là thư hỏi 'hoá đơn đã nhận chưa' CỦA CHÍNH nhà cung cấp; thêm điều kiện người gửi là nhà cung cấp không loại được nó, trừ khi hai thư đến từ hai địa chỉ khác nhau - điều bài không nói (nút good mới ngầm thêm 'phòng kế toán của nhà cung cấp'). realWorldExample lặp cùng lập luận. Người học rút ra cách sửa không giải quyết được ca được nêu; gốc vấn đề còn là hành động chuyển vào thư mục không ai mở.",
+      "nguon": null,
+      "de_xuat": "Cho nút s1 nói rõ thư nhầm đến từ người bán hàng còn hoá đơn đến từ ketoan@…, hoặc đổi cách sửa thành thu hẹp cụm tiêu đề ('Hoá đơn số') kèm hành động chỉ gắn nhãn, không chuyển khỏi hộp thư chính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[5].explanation",
+      "quote": "cả hai đều dùng được cho mọi trường của thư",
+      "loai": "ky-thuat",
+      "vi_sao": "Phụ thuộc phần mềm: trong quy tắc Outlook mọi điều kiện được nối bằng VÀ, muốn HOẶC giữa hai trường khác nhau phải tạo hai quy tắc; Gmail chỉ làm được qua toán tử trong ô 'Có các từ'. Chính điều kiện trong câu hỏi ('tiêu đề có chữ hoá đơn HOẶC nội dung có chữ thanh toán') có thể không dựng được thành một quy tắc ở phần mềm người học đang dùng.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Hai cách bắt các tập thư khác nhau. Lưu ý vài phần mềm chỉ nối điều kiện bằng VÀ; muốn HOẶC thì tạo hai quy tắc riêng'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI không nhớ quy tắc sang lần sau trừ khi bạn dán lại",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiều trợ lý AI năm 2026 có bộ nhớ dài hạn hoặc hướng dẫn dự án lưu sẵn, nên khẳng định tuyệt đối này có thể sai tuỳ công cụ. Lý do thật để bác phương án là: nhớ hay không thì việc đọc lại cũng không nhằm để AI nhớ.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Đọc lại không nhằm giúp AI nhớ; mục đích là để bạn so với ý mình'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Đếm đúng mẫu số: 3 nhầm trên 12 thư được bắt là 25%",
+      "loai": "su-pham",
+      "vi_sao": "Ý tưởng chọn mẫu số (tỷ lệ nhầm trong số thư bị bắt, khác tỷ lệ nhầm trên toàn bộ thư thử) chỉ xuất hiện trong lời giải quiz; thân bài chỉ nói 'Đếm thư bắt đúng, bắt nhầm, bỏ sót' mà không dạy cách tính hay vì sao mẫu số quan trọng. Bài cũng không nói rằng muốn đếm 'bỏ sót' thì phải tự đánh dấu trước 30 thư thư nào là báo giá.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau flow: tự đánh dấu 30 thư trước, rồi so; tỷ lệ nhầm tính trên số thư quy tắc bắt, bỏ sót tính trên số thư đúng loại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[1].detail",
+      "quote": "Yêu cầu AI in điều kiện theo từng dòng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không cho biết điều kiện AI viết ra được nhập vào đâu (bộ lọc Gmail, Quy tắc Outlook) hay cách 'thử trên 30 thư cũ' trong phần mềm thật (ví dụ dán điều kiện vào ô tìm kiếm để xem thư nào khớp). Ứng dụng dừng ở mức mô tả, người học phải tự đoán bước chuyển từ chữ của AI sang giao diện.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn: dán điều kiện vào ô tìm kiếm hộp thư để xem trước những thư nó bắt - đó chính là cách thử trên thư cũ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[3]",
+      "quote": "Quy tắc mới chỉ gắn nhãn, chưa xoá thư.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý lặp ở flow bước 5 ('Gắn nhãn hoặc chuyển thư mục, chưa xoá.'), keyTakeaways ('Mới thử thì gắn nhãn, không xoá.'), closing và quiz[4]; list sections[7] gần như tóm lại flow ngay trên nó.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph giải thích vì sao HOẶC mở rộng/VÀ thu hẹp bằng một ví dụ hai tập thư.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].segments[3].error",
+      "quote": "AI không thể thử trên hộp thư của bạn",
+      "loai": "thoi-diem",
+      "vi_sao": "Trợ lý gắn với hộp thư (trợ lý tích hợp trong Gmail/Outlook, hay trợ lý chat có kết nối hộp thư) đọc được thư thật; khẳng định tuyệt đối dễ lỗi thời. Trong bối cảnh bài (bạn chưa đưa thư nào) thì câu vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Bạn chưa đưa thư nào cho AI, nên nó không thể đã thử trên 500 thư của bạn - đây là câu bịa'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[5].options[2]",
+      "quote": "nên phạm vi rộng hơn rất nhiều",
+      "loai": "quiz",
+      "vi_sao": "HOẶC bắt nhiều hơn hoặc bằng VÀ, không nhất thiết 'rất nhiều'; đáp án nói quá mức cần.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'nên phạm vi rộng hơn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 9/12 = 0,75 (75%), 3/30 = 0,1 (10%), 3/12 = 0,25 (25%) - các con số trong phương án và lời giải đúng. Bài không có khối mã."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "cả hai đều dùng được cho mọi trường của thư — Outlook/Gmail có cho nối HOẶC giữa điều kiện tiêu đề và điều kiện nội dung trong một quy tắc không?",
+    "AI không nhớ quy tắc sang lần sau trừ khi bạn dán lại — trợ lý AI phổ biến 2026-11 có bộ nhớ dài hạn mặc định không?",
+    "AI không thể thử trên hộp thư của bạn — trợ lý tích hợp hộp thư (Gemini trong Gmail, Copilot trong Outlook) có chạy thử bộ lọc trên thư thật được không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập spotError bám đúng các lỗi thật AI hay mắc (từ đơn lẻ nối HOẶC, câu bịa đã thử trên 500 thư, tự mở rộng phạm vi) và quiz có câu tính tỷ lệ nhầm với mẫu số.",
+  "giong_van": "Câu ngắn, ẩn dụ người gác cổng hợp, nhưng thân bài mỏng và list/keyTakeaways/closing nhắc lại cùng một ý gắn nhãn chưa xoá."
+}

@@ -1,0 +1,158 @@
+{
+  "slug": "bieu-mau-dung-duoc",
+  "id": 218,
+  "unit": "L016-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Đánh dấu những trường không bắt buộc, vì chúng thường ít hơn nên gọn hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này là khuyến nghị thật của một hệ thiết kế lớn: GOV.UK Design System khuyên đánh dấu trường tuỳ chọn bằng '(optional)' và không gắn dấu sao cho trường bắt buộc, với đúng lý do là phần lớn trường nên bắt buộc. Người học theo chuẩn đó bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Sửa nhiễu thành một sai lầm thật (ví dụ chỉ dùng màu đỏ để đánh dấu) hoặc đổi câu hỏi để chấp nhận cả hai quy ước.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Đánh dấu trường bắt buộc nên làm thế nào?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có câu nào về đánh dấu trường bắt buộc, dấu hiệu nhìn thấy hay thuộc tính required/aria-required cho máy đọc màn hình; ý này chỉ xuất hiện trong quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một gạch đầu dòng vào sections[7] hoặc bỏ câu quiz.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì chữ gợi ý luôn hiển thị bằng màu xám nhạt nên không đủ độ tương phản",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn 'lý do chính', và chính lời giải thừa nhận 'Độ tương phản thấp cũng là vấn đề thật' - nhiễu cũng đúng. Người chọn nó vẫn hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'lý do chính' hoặc thay nhiễu bằng một hiểu lầm thật (ví dụ 'vì máy đọc màn hình đọc chữ gợi ý hai lần').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[3]",
+      "quote": "bắt gõ lại từ đầu là lý do bỏ cuộc phổ biến nhất",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định so sánh nhất không nguồn, lại là đáp án được khoá của quiz[4] và lặp ở scenario. Các khảo sát bỏ giỏ hàng/biểu mẫu tôi biết thường xếp đầu lý do khác (quy trình dài, bắt tạo tài khoản).",
+      "nguon": null,
+      "de_xuat": "Viết 'là một trong những lý do bỏ cuộc tệ nhất' hoặc dẫn nguồn.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì nó ngăn người dùng dùng trình quản lý mật khẩu, khiến họ chọn mật khẩu yếu hơn",
+      "loai": "ky-thuat",
+      "vi_sao": "Chặn dán không chặn tự điền: phần lớn trình quản lý mật khẩu điền bằng autofill, vẫn chạy khi trang chặn sự kiện paste. Hướng kết luận đúng (NIST khuyên cho dán), nhưng 'ngăn dùng' là nói quá.",
+      "nguon": null,
+      "de_xuat": "Viết 'cản trở người dùng chép mật khẩu từ trình quản lý', và ở sections[9] nói rõ trường hợp dán từ trình quản lý.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Nhãn phải là nhãn thật, nối tường minh với ô như bài 204 đã nói.",
+      "loai": "su-pham",
+      "vi_sao": "Bài về biểu mẫu HTML không có một dòng mã nào: không label for/id, type=\"email\", autocomplete, required, aria-describedby cho lỗi. Phần thực hành có mã (sim) nằm trong mục gập. Ứng dụng dừng ở lời khuyên chung.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code html 6-8 dòng một ô email có label, autocomplete, thông báo lỗi nối bằng aria-describedby, kèm caption nói vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Biểu mẫu là nơi người dùng bỏ cuộc nhiều nhất, và gần như mọi nguyên nhân đều tránh được.",
+      "loai": "bien-tap",
+      "vi_sao": "keyIdea chép nguyên subtitle; whyItMatters gần trùng lead; quiz[0].explanation chép callout sections[4]; quiz[2].explanation chép sections[9]; realWorldExample lặp ý practicePrompt.explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea và các lời giải để thêm góc nhìn thay vì chép câu thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì nó biến mất ngay khi người dùng bắt đầu gõ, nên họ quên mất ô này đang hỏi gì",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài nhất ở quiz[0], quiz[2], quiz[3] (3/5), ở quiz[3] dài hơn hẳn (92 ký tự so với 72-82). Mẹo chọn dài nhất vẫn có lợi trong bài này.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu ở mỗi câu bằng chính lập luận sai của nó, không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Biểu mẫu đăng ký nhiều bước",
+      "loai": "bien-tap",
+      "vi_sao": "Tên ví dụ nói 'nhiều bước' nhưng mô tả nói bỏ bớt trường; không có dịch vụ hay số liệu cụ thể nào, nên không phải ví dụ thật.",
+      "nguon": null,
+      "de_xuat": "Đổi tên cho khớp nội dung và dùng một trường hợp có thật nếu có nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.ba-ô.text",
+      "quote": "Chỉ còn ba ô: tên, email và mật khẩu.",
+      "loai": "bien-tap",
+      "vi_sao": "Tình huống mở bằng 'Biểu mẫu đăng ký nhận bản tin' nhưng sau khi rút gọn lại có ô mật khẩu - đăng ký bản tin thường chỉ cần email. Câu chuyện tự mâu thuẫn nhẹ.",
+      "nguon": null,
+      "de_xuat": "Đổi tình huống thành biểu mẫu tạo tài khoản.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].right.text",
+      "quote": "Đây gần như luôn là thời điểm đúng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Kiểm tra khi rời ô là lựa chọn phổ biến nhưng không 'gần như luôn' đúng: nó báo lỗi khi người dùng chỉ đang tab qua ô trống, và một số hệ thiết kế (GOV.UK) chọn kiểm tra khi gửi kèm tóm tắt lỗi có liên kết.",
+      "nguon": null,
+      "de_xuat": "Nêu một giới hạn: không báo lỗi ô trống chỉ vì người dùng tab qua.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 100*(1-p/100)^x với p 1-15, x 1-12: 99 tới 14,2, không NaN/Infinity; caption ghi rõ số minh hoạ."
+    },
+    {
+      "where": "sections[10] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Duyệt tay đồ thị: mọi nhánh tới ending, một ending good, không vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đánh dấu những trường không bắt buộc - GOV.UK Design System hiện hành có khuyên đánh dấu '(optional)' và không gắn dấu sao cho trường bắt buộc không?",
+    "bắt gõ lại từ đầu là lý do bỏ cuộc phổ biến nhất - có khảo sát nào (Baymard hoặc tương đương) xếp nó đứng đầu không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống ba bước (bỏ ô, cho dán, báo lỗi) và chart rơi rụng cộng dồn cho thấy đúng cơ chế bài muốn dạy.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, nhưng nhiều câu lặp nguyên văn giữa thân bài, lời giải và tóm tắt."
+}

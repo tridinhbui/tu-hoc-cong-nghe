@@ -1,0 +1,135 @@
+{
+  "slug": "tach-mot-cot-dia-chi-thanh-nhieu-cot-va-kiem-lai",
+  "id": 2622,
+  "unit": "L144-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Cầu Giấy, nhưng cột phường và thành phố có thể lệch vì thiếu phần",
+      "loai": "dap-an",
+      "vi_sao": "Theo đúng mô hình tách theo vị trí mà bài dạy ở quiz[1] và aiLab (phần 2 → phường, phần 3 → quận, phần 4 → thành phố), \"Số 5 ngõ 10 Trần Duy Hưng, Cầu Giấy\" chỉ có hai phần nên \"Cầu Giấy\" rơi vào cột phường và cột \"Quận\" để trống. Chính explanation viết \"Cầu Giấy rơi vào cột thứ hai, có thể là cột phường thay vì quận\" - mâu thuẫn với đáp án được khoá. Không phương án nào là \"trống\". Đã tái hiện bằng split(\",\") trong Python.",
+      "nguon": null,
+      "de_xuat": "Sửa phương án đúng thành \"Trống: Cầu Giấy rơi vào cột phường, quận và thành phố bỏ trống\" và viết lại explanation cho khớp.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "AI không tự thêm \"Hà Nội\" nếu ô không có.",
+      "loai": "dap-an",
+      "vi_sao": "Mâu thuẫn với khối aiLab của chính bài, nơi AI tự thêm \"thành phố: Hồ Chí Minh\" cho địa chỉ không ghi thành phố và người học được dạy đánh dấu đó là lỗi. Người học nhận hai thông điệp ngược nhau về cùng một hành vi của AI.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: quy tắc tách theo dấu phẩy không thêm \"Hà Nội\", còn AI thì có thể tự suy ra - và đó là thứ phải kiểm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].segments[3].error",
+      "quote": "quận 5 có ở nhiều nơi",
+      "loai": "ky-thuat",
+      "vi_sao": "Quận đánh số (Quận 1–12) chỉ có ở TP.HCM, nên lý do được đưa ra là sai; suy luận \"Q.5 → TP.HCM\" thật ra đúng với dữ liệu cũ. Điểm đúng của segment là AI thêm thông tin không có trong ô gốc, không phải vì \"quận 5 có ở nhiều nơi\". Thêm nữa, từ 1/7/2025 cấp quận đã bị bãi bỏ, nên \"Quận 5\" không còn là đơn vị hành chính.",
+      "nguon": null,
+      "de_xuat": "Viết lại lý do: ô gốc không có thành phố; AI suy ra được nhưng đó là đoán, phải để trống hoặc đánh dấu là suy ra.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Muốn đếm khách theo quận hay chia tuyến giao hàng, bạn cần địa chỉ tách thành cột.",
+      "loai": "thoi-diem",
+      "vi_sao": "Từ 1/7/2025 Việt Nam bỏ cấp huyện/quận, chính quyền địa phương còn hai cấp (tỉnh/thành phố và xã/phường), nhiều phường và tỉnh đã sáp nhập (vd. P. Bến Nghé nay thuộc phường Sài Gòn). Bài dạy cấu trúc \"phường, quận, thành phố\" và \"địa chỉ đủ bốn phần\" như hiện hành, không nói gì tới địa chỉ kiểu mới ba phần - mà ở dữ liệu năm 2026 đó chính là nhóm \"dòng khó\" sẽ bị quy tắc của bài đẩy lệch cột.",
+      "nguon": null,
+      "de_xuat": "Nói rõ dữ liệu cũ còn quận, địa chỉ mới chỉ có phường/xã và tỉnh/thành; đưa một dòng kiểu mới vào danh sách dòng khó và vào aiLab.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Nhận diện theo từ khoá như \"P.\", \"Q.\", \"TP\", có xử lý dòng không khớp",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc từ khoá được trình bày như cách đáng tin, nhưng chính ví dụ practicePrompt (\"Cầu Giấy\" không có tiền tố) và \"quận nhất\" ở whyItMatters cho thấy nhiều địa chỉ không có từ khoá; bài không nói nhóm này rơi vào đâu ngoài câu \"có xử lý dòng không khớp\".",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: dòng không có từ khoá đi vào cột ngoại lệ, và cho ví dụ \"Cầu Giấy\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "AI đã tách 6 địa chỉ.",
+      "loai": "bien-tap",
+      "vi_sao": "Đề nói 6 địa chỉ nhưng chỉ liệt kê 3 bản gốc; hai segment cùng là \"7 Trần Hưng Đạo\" với hai đầu ra khác nhau; segment 1 bỏ tiền tố (\"quận: 1\") còn segment 2 giữ nguyên \"Q.1\" - như hai quy tắc khác nhau. Người học khó biết đang soát bảng nào.",
+      "nguon": null,
+      "de_xuat": "Liệt kê đủ bản gốc, mỗi segment một dòng gốc, cùng một quy tắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì mười dòng đầu tiên trong bảng thường bị khoá",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, không phải sai lầm thật (luật 3–4); tương tự quiz[0].options[0] \"Vì AI chỉ tách đúng những dòng ở cuối bảng\" và quiz[1].options[2] \"Địa chỉ tự bị xoá khỏi bảng vì thiếu một phần\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Vì mười dòng đầu thường được nhập cẩn thận nên đại diện cho cả cột\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao dòng khó quan trọng hơn dòng dễ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; cơ chế tách theo từ khoá (cách nhận diện, cách đưa dòng sang cột ngoại lệ, hàm nào làm được) không được giải thích ở đâu trong thân bài, chỉ được nhắc trong quiz và scenario.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và paragraph \"Tách theo nghĩa, không theo vị trí\" với một ví dụ trước/sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Số nhà dài: \"Số 5 ngõ 10 hẻm 3\" có dấu phẩy hoặc dấu gạch bên trong.",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ trộn \"ngõ\" (Hà Nội) với \"hẻm\" (TP.HCM) và không chứa dấu phẩy hay dấu gạch như câu tự nói.",
+      "nguon": null,
+      "de_xuat": "Dùng ví dụ thật, vd. \"Số 5, ngõ 10, Trần Duy Hưng\" hoặc \"12/3 Lê Lợi\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "practicePrompt.question",
+      "ket_qua": "lech",
+      "ghi_chu": "Tái hiện tách theo dấu phẩy vào 4 cột [địa chỉ, phường, quận, thành phố]: 'Số 5 ngõ 10 Trần Duy Hưng, Cầu Giấy' → phường='Cầu Giấy', quận='', thành phố=''; không khớp đáp án khoá."
+    },
+    {
+      "where": "quiz[1].question",
+      "ket_qua": "khop",
+      "ghi_chu": "'12 Lê Lợi, Q.1, TP.HCM' → phường='Q.1', quận='TP.HCM', thành phố='': khớp đáp án quiz[1]. 38/900 = 4,2% < 5% khớp quiz[3]."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "\"Muốn đếm khách theo quận hay chia tuyến giao hàng\" - xác nhận cách trình bày địa chỉ sau khi bỏ cấp quận/huyện từ 1/7/2025 (Luật Tổ chức chính quyền địa phương 2025) và tên phường mới tương ứng với P. Bến Nghé, Q.1, Q.5 dùng trong ví dụ."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý \"dòng khó mới cho biết cách tách có đáng tin\" được dạy qua ví dụ lệch cột cụ thể và aiLab soát lỗi, gắn trực tiếp vào việc chia tuyến giao hàng.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng chỉ một heading và ví dụ địa chỉ dựa trên cấu trúc hành chính đã thay đổi từ 2025."
+}

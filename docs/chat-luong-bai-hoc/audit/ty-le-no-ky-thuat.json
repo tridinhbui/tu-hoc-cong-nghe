@@ -1,0 +1,134 @@
+{
+  "slug": "ty-le-no-ky-thuat",
+  "id": 1014,
+  "unit": "L039-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "Đội thứ nhất dành hai mươi phần trăm mỗi quý cho việc dọn, tức khoảng hai tuần rưỡi - họ mất chừng ba quý.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tính lại: nợ ba tháng ≈ 13 tuần công việc, năng lực dọn 20% của quý ≈ 2,6 tuần, nên R ≈ 13 / 2,6 = 5 quý, không phải 'chừng ba quý'. Theo chính ngưỡng của bài, 5 quý là vùng 'khó thoát', còn 3 quý là 'cần kế hoạch' - phép tính sai lật cả kết luận của ví dụ minh hoạ công thức chính.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'họ mất khoảng năm quý - đã quá ngưỡng 4', hoặc đổi năng lực đội thứ nhất thành khoảng một tháng mỗi quý (như explanation câu mở đầu) để ra ba quý.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].variables[2].description",
+      "quote": "Đây là câu trả lời cho: nếu dừng mọi việc khác thì bao lâu mới hết.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với định nghĩa mẫu số ngay trên: C là 'phần công việc dọn hoàn thành trong quý' theo nhịp hiện tại (vd. 20% hay 5% thời gian). Nếu dừng mọi việc khác, năng lực dọn tăng nhiều lần và số quý giảm tương ứng. R thực chất trả lời 'giữ nhịp dọn hiện tại và không sinh nợ mới thì bao lâu mới hết' - đúng như openingOptions[0] 'bằng năng lực hiện có'. explanation câu mở đầu lặp cùng lỗi ('nếu đội dừng làm tính năng và chỉ dọn nợ').",
+      "nguon": null,
+      "de_xuat": "Sửa cả hai chỗ thành 'nếu giữ nhịp dọn như quý vừa rồi, và không phát sinh nợ mới, thì bao nhiêu quý mới hết'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Nợ kỹ thuật tự sinh thêm do mã nguồn cũ đi theo thời gian mà không ai đụng tới",
+      "loai": "quiz",
+      "vi_sao": "Thân câu chỉ nói 'không nhận thêm việc mới', không nói tử số đứng yên; nợ vẫn có thể tăng khi thư viện hết hỗ trợ - đúng điều callout sections[7] dạy - và formula sections[4] tự nói 'Tỷ lệ tăng dù đội vẫn dọn đều nghĩa là nợ mới sinh ra nhanh hơn tốc độ trả'. Người hiểu bài bảo vệ được nhiễu này. Thêm nữa, 'không nhận thêm việc mới' khó đi cùng đáp án 'việc gấp ăn hết phần dành cho dọn'.",
+      "nguon": null,
+      "de_xuat": "Viết lại thân câu: 'Nợ đã ghi lại đứng yên ba quý liền nhưng tỷ lệ vẫn tăng. Nguyên nhân phổ biến nhất là gì?'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].variables[1].description",
+      "quote": "Con số hứa trong kế hoạch gần như luôn cao hơn con số thật, thường là hai tới ba lần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn trong cùng bài: sections[6] và quiz[3].explanation nói 'hai mươi phần trăm trên giấy thường là năm phần trăm' - tức bốn lần. Cả hai con số đều không có nguồn mà được nêu như quy luật.",
+      "nguon": null,
+      "de_xuat": "Chọn một cách nói nhất quán và ghi rõ là kinh nghiệm/minh hoạ, vd. 'thường chỉ còn một phần ba tới một phần tư'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Dưới 2 quý là lành; 2-4 quý cần kế hoạch; trên 4 quý khó thoát bằng nỗ lực thường",
+      "loai": "ky-thuat",
+      "vi_sao": "Các ngưỡng 2 và 4 quý là quy ước của bài, được dạy như chuẩn và dùng làm khoá trong exercise mà không nói đó là quy tắc kinh nghiệm. Mô hình R = D/C cũng bỏ qua nợ mới sinh trong lúc dọn (thời gian thật ≈ D / (C − tốc độ sinh nợ)); bài không nói giới hạn này, trong khi practicePrompt viết 'tức hai năm nếu không có gì đổi'.",
+      "nguon": null,
+      "de_xuat": "Ghi 'ngưỡng minh hoạ, tuỳ đội'; thêm một câu về nợ mới: nếu nợ sinh nhanh bằng tốc độ dọn thì không bao giờ hết dù R nhỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.danh-nghia.text",
+      "quote": "Theo tỷ lệ hứa hẹn, đội dọn được nhiều hơn nên bạn tính ra khoảng 6 quý.",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số 6 quý không suy ra được từ dữ kiện kịch bản: đề chỉ cho '20% thời gian' mà không quy ra số hạng mục; 6 quý ngầm định năng lực hứa 50 hạng mục/quý.",
+      "nguon": null,
+      "de_xuat": "Cho thêm dữ kiện, vd. '20% thời gian tương đương khoảng 50 hạng mục mỗi quý', để 300 / 50 = 6 quý tính được.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "    r = no / NANG_LUC_HUA",
+      "loai": "ma",
+      "vi_sao": "Bài tập qua được bằng đổi đúng một tên biến (NANG_LUC_HUA → nang_luc) vì biến nang_luc đã được giải nén sẵn mà không dùng; phân loại và xu hướng mà đề yêu cầu đã có đủ trong starter. Đúng kỹ năng nhưng quá dễ, và đề 'phân loại ... và in xu hướng' gợi người học phải viết thêm điều đã có.",
+      "nguon": null,
+      "de_xuat": "Bỏ phần phân loại khỏi starter để người học tự viết ngưỡng, hoặc yêu cầu thêm xu hướng so với trung bình ba quý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Tỷ Lệ Nợ Kỹ Thuật",
+      "loai": "bien-tap",
+      "vi_sao": "Viết hoa mọi chữ đầu theo kiểu tiêu đề tiếng Anh, không tự nhiên trong tiếng Việt và khác các bài cùng đơn vị.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Tỷ lệ nợ kỹ thuật'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In Q1 1.8 lành, Q2 2.2, Q3 2.4 cần kế hoạch - trượt như mong muốn."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput 1.8/3.0/4.5, Xu hướng: xấu đi."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "no/x tại hai đầu thanh trượt (20..120, x 5..45) cho 0,44..24, không NaN/Infinity."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "24/3 = 8; 24/12 = 2; các chú thích sai lầm khớp con số."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Con số hứa trong kế hoạch gần như luôn cao hơn con số thật, thường là hai tới ba lần. — có nghiên cứu/khảo sát nào cho tỷ lệ này, hay chỉ là kinh nghiệm?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Callout 'Hạn chót mới là thứ giết dự án' thêm đúng giới hạn của tỷ lệ, và exercise cùng chart cho thấy trực tiếp mẫu số thật đẩy tỷ lệ vượt ngưỡng ra sao.",
+  "giong_van": "Câu ngắn, mạch lập luận rõ qua hai heading mệnh đề; tiêu đề viết hoa kiểu Anh và vài con số kinh nghiệm được nói như quy luật."
+}

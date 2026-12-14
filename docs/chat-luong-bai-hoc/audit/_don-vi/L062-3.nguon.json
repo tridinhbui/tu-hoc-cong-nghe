@@ -1,0 +1,91 @@
+{
+  "unit": "L062-3",
+  "claims": [
+    {
+      "slug": "tieng-viet-trong-san-pham",
+      "where": "explanation; sections[1] comparison",
+      "quote": "Một chữ có dấu trong tiếng Việt biểu diễn được theo hai cách: một ký tự đã gộp sẵn cả chữ và dấu, hoặc chữ gốc kèm một hay hai ký tự dấu đứng riêng.",
+      "claim": "Chữ có dấu có dạng gộp sẵn (NFC) và dạng tách (NFD); hai dạng hiển thị như nhau nhưng so sánh byte khác nhau.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/normalize", "trich": "single code points are split into multiple combining ones"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Chạy Node: \"Hương\" === \"Hu\\u031Bo\\u031Bng\" cho false, sau normalize(\"NFC\") cho true; \"ệ\" NFD dài 3 code unit (một chữ gốc + hai dấu) - khớp 'một hay hai ký tự dấu'."
+    },
+    {
+      "slug": "tieng-viet-trong-san-pham",
+      "where": "sections[6] flow, bước 'Chuẩn hoá về một dạng'",
+      "quote": "Ngay tại cửa vào, đổi mọi chuỗi về cùng một dạng (chữ đã gộp sẵn dấu).",
+      "claim": "Mọi chữ cái tiếng Việt có dấu đều có một code point gộp sẵn, nên NFC đưa mỗi chữ về một ký tự.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể nêu tên dạng NFC để người học tra được.",
+      "ghi_chu": "Kiểm cục bộ bằng Python unicodedata (Unicode 15.1): toàn bộ 134 chữ hoa/thường có dấu thanh/dấu mũ kiểm thử đều NFC về đúng 1 code point. Không có URL nguồn ngoài cho phép kiểm tổng này."
+    },
+    {
+      "slug": "tieng-viet-trong-san-pham",
+      "where": "sections[5] exercise.task + hints[0]",
+      "quote": "Các dấu sau khi tách NFD nằm trong khoảng U+0300 đến U+036F; chữ đ không tách được nên cần replace riêng.",
+      "claim": "Dấu tiếng Việt sau NFD nằm trong khối U+0300–U+036F; đ (U+0111) không có phân rã chuẩn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/normalize", "trich": "Canonical Decomposition."}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Python unicodedata.decomposition('\\u0111') trả chuỗi rỗng; mọi dấu sau NFD của bộ chữ tiếng Việt đều nằm trong U+0300–U+036F (gồm U+031B COMBINING HORN, U+0323 DOT BELOW). Tóm tắt trang MDN có ví dụ xoá dấu bằng [\\u0300-\\u036F] nhưng tôi không xác nhận được đó là nguyên văn trên trang; tệp PDF của bảng mã Unicode không đọc được qua WebFetch."
+    },
+    {
+      "slug": "tieng-viet-trong-san-pham",
+      "where": "sections[5] exercise.solution / expectedOutput",
+      "quote": "- nguyen thi huong\n- huong giang\n- dang huong\nKhớp: 3/5",
+      "claim": "Lời giải (toLowerCase, NFD, bỏ dấu, đ→d) in đúng expectedOutput.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Đã chạy lời giải bằng Node cục bộ: đầu ra khớp từng dòng. Gọi toLowerCase trước normalize vẫn đúng vì Đ→đ rồi mới replace."
+    },
+    {
+      "slug": "tieng-viet-trong-san-pham",
+      "where": "quiz[1].explanation; keyTakeaways[2]; sections[3]",
+      "quote": "Thứ tự mặc định sắp theo mã ký tự chứ không theo quy tắc của ngôn ngữ nào, nên toàn bộ chữ có dấu bị dồn xuống sau các chữ không dấu.",
+      "claim": "Sắp xếp mặc định theo mã ký tự đẩy chữ có dấu ra sau mọi chữ ASCII; cần collation theo ngôn ngữ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort", "trich": "comparing strings in UTF-16 code units order"},
+        {"url": "https://www.postgresql.org/docs/current/collation.html", "trich": "sort by byte values rather than natural language order"}
+      ],
+      "de_xuat": "Nên nói rõ 'mặc định' là của hàm sắp xếp trong ngôn ngữ lập trình (Array.prototype.sort, sorted của Python); ở cơ sở dữ liệu thứ tự mặc định phụ thuộc collation lúc tạo database, nên phương án nhiễu 'phụ thuộc vào cấu hình của hệ quản trị dữ liệu' không hoàn toàn sai.",
+      "ghi_chu": "Node: ['Ánh','Bình','Zung','Đức','Dũng','An'].sort() ra [An, Bình, Dũng, Zung, Ánh, Đức]; dùng Intl.Collator('vi') ra đúng thứ tự. Với PostgreSQL, collation mặc định là 'specified at database creation time', nên với database thì câu 'không theo quy tắc của ngôn ngữ nào' không phải lúc nào cũng đúng. Thêm nữa, 'toàn bộ chữ có dấu' chỉ đúng khi dữ liệu ở NFC; ở dạng NFD chữ gốc đứng đầu nên nó xếp gần chữ không dấu."
+    },
+    {
+      "slug": "tieng-viet-trong-san-pham",
+      "where": "quiz[3].options[0] + explanation",
+      "quote": "Vì một chữ có dấu có thể gồm nhiều ký tự nên đếm ký tự không ra số chữ",
+      "claim": "Độ dài chuỗi (đếm theo code unit) khác nhau theo cách biểu diễn; chuẩn hoá NFC ở cửa vào làm độ dài nhất quán.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length", "trich": "contains the length of the string in UTF-16 code units"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Node: 'Hương'.length = 5 ở NFC, 7 ở dạng tách. Với chữ cái tiếng Việt, NFC cho mỗi chữ 1 code unit, nên câu 'chuẩn hoá giải quyết luôn chuyện này' đúng với tiếng Việt (nhưng không đúng với emoji/grapheme nói chung)."
+    },
+    {
+      "slug": "tieng-viet-trong-san-pham",
+      "where": "quiz[2].explanation",
+      "quote": "Phần lớn người dùng gõ không dấu khi tìm kiếm, nhất là trên điện thoại",
+      "claim": "Đa số người dùng Việt gõ không dấu khi tìm kiếm.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm nhẹ thành 'Nhiều người dùng gõ không dấu...' nếu không có số liệu dẫn được.",
+      "ghi_chu": "Khẳng định định lượng về hành vi người dùng; hết lượt tìm kiếm web trong lượt này nên chưa tra được số liệu. Kết luận sư phạm (hỗ trợ tìm không dấu) không phụ thuộc vào con số."
+    }
+  ]
+}

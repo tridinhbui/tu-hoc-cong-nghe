@@ -1,0 +1,116 @@
+{
+  "slug": "phien-dang-nhap-va-ma-thong-bao",
+  "id": 123,
+  "unit": "L006-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Một phần quyền hạn, tuỳ theo cấu hình của hệ thống",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu cũng đúng theo chính bài: flow sections[6].steps[4] dạy 'Đổi email hay xoá tài khoản chỉ chấp nhận khi phiên còn rất mới hoặc người dùng xác nhận lại' - tức phiên chỉ mang một phần quyền, tuỳ cấu hình. Người học hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Mã phiên chưa bị giới hạn thêm cho phép kẻ cầm nó làm gì?' hoặc đổi nhiễu thành 'Chỉ quyền đọc trang đang mở lúc mã bị lấy'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Nhưng kẻ tấn công đang giữ một mã phiên còn hạn, và mã ấy không bị ảnh hưởng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phụ thuộc hệ thống: nhiều framework huỷ các phiên khác khi đổi mật khẩu (Django mặc định từ 1.10 qua session auth hash), và OWASP khuyến nghị làm vậy. Bài trình bày như quy luật chung; cùng khẳng định ở scenario node 'matkhau'.",
+      "nguon": null,
+      "de_xuat": "Viết 'và nếu hệ thống không được thiết kế để huỷ phiên khi đổi mật khẩu thì mã ấy vẫn dùng được - hãy kiểm hệ thống của bạn làm gì'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Đặt cờ bảo vệ trên cookie để mã không đọc được từ mã kịch bản.",
+      "loai": "bien-tap",
+      "vi_sao": "Tên thật của các cờ (HttpOnly, Secure, SameSite) không xuất hiện ở đâu trong bài - chỉ có 'cờ chống đọc bằng kịch bản' và 'cờ chỉ gửi qua kết nối an toàn', nên người học không áp được vào cấu hình. quiz[3] hỏi 'Cờ bảo vệ' số ít trong khi bài dạy hai cờ, nên câu hỏi mơ hồ. Cụm 'mã ... từ mã kịch bản' dùng 'mã' cho hai nghĩa.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ 'cờ HttpOnly' và 'cờ Secure' ở list sections[3] và flow; thêm một khối code text 'Set-Cookie: sid=...; HttpOnly; Secure; SameSite=Lax' (không đặt trước khối thực hành nào — scenario hiện ở sections[5], đặt sau flow).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[3].detail",
+      "quote": "Máy chủ tra mã trong kho phiên: còn hạn không, đã bị huỷ chưa.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ mô tả phiên lưu phía máy chủ; với token tự chứa (JWT, mà slug 'ma-thong-bao' gợi tới) thì 'huỷ được ngay lập tức' không có sẵn - cần danh sách chặn hoặc hạn ngắn kèm refresh token. Giới hạn quan trọng này của một bài mức 'Khó' bị bỏ qua. HttpOnly cũng không chặn kịch bản chèn vào trang gửi yêu cầu thay người dùng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph hoặc flow một câu về token tự chứa và cái giá của việc huỷ ngay; một câu nói HttpOnly chặn đọc mã chứ không chặn kịch bản hành động.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì nó được lưu ở dạng văn bản thuần trên máy chủ",
+      "loai": "quiz",
+      "vi_sao": "Thường đúng trên thực tế (nhiều kho phiên lưu mã thô, khác mật khẩu đã băm) và là một đường lộ thật khi cơ sở dữ liệu bị lấy; explanation không nói vì sao nó không phải lý do 'hay lộ hơn'.",
+      "nguon": null,
+      "de_xuat": "Bổ sung explanation: lưu thô là rủi ro khi kho bị lấy, nhưng không làm mã hay lộ hơn trong vận hành thường ngày; hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Chìa khoá sau cánh cửa",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ một heading và nó là ẩn dụ, không phải mệnh đề; list bốn biện pháp đứng ngay sau một paragraph mà không giải thích từng biện pháp chặn kịch bản nào (phần đó dồn vào flow sau scenario).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước list, ví dụ 'Mỗi biện pháp chặn một đường mã phiên bị lấy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].lines[1]",
+      "quote": "Bài sau chuyển từ câu hỏi bạn là ai sang câu hỏi bạn được làm gì",
+      "loai": "bien-tap",
+      "vi_sao": "Bài kế tiếp theo thứ tự chặng (id 124, luu-mat-khau-dung-cach) là về lưu mật khẩu, không phải quyền hạn; lời hứa ở closing không khớp.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu nối sang bài lưu mật khẩu (giả định cơ sở dữ liệu sẽ bị lấy).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "slug",
+      "quote": "phien-dang-nhap-va-ma-thong-bao",
+      "loai": "bien-tap",
+      "vi_sao": "'mã thông báo' là dịch máy của 'token' và nội dung bài không hề nói về token; từ 'token' và 'session fixation' (hiện chỉ mô tả là 'gán phiên từ trước') không xuất hiện.",
+      "nguon": null,
+      "de_xuat": "Giữ slug (là khoá dữ liệu) nhưng thêm '(session token)' và '(session fixation)' ở lần nhắc đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "luu-mat-khau-dung-cach",
+      "noi_dung": "Closing của bài này hứa bài sau nói về quyền hạn, trong khi bài kế tiếp (id 124) là lưu mật khẩu; chính bài 124 mới nói 'Bài sau quay lại câu hỏi quyền hạn'."
+    }
+  ],
+  "diem_manh": "Scenario sự cố ba giờ sáng dạy đúng phản xạ huỷ phiên trước đổi mật khẩu, và flow vòng đời phiên giải thích từng biện pháp ở đúng thời điểm của nó.",
+  "giong_van": "Tự nhiên và mạch lạc, nhưng thuật ngữ gốc HttpOnly/Secure/SameSite bị thay bằng cụm tự đặt nên người học khó áp vào cấu hình thật."
+}

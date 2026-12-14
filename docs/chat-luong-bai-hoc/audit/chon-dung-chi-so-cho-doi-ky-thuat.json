@@ -1,0 +1,122 @@
+{
+  "slug": "chon-dung-chi-so-cho-doi-ky-thuat",
+  "id": 1205,
+  "unit": "L047-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Ba lý do kia đều có thật và đều nhỏ hơn nhiều",
+      "loai": "dap-an",
+      "vi_sao": "Câu mở đầu hỏi \"Vì sao theo dõi quá nhiều chỉ số lại nguy hiểm?\" không giới hạn (không có \"chủ yếu\"/\"lớn nhất\"), trong khi lời giải tự nhận ba phương án nhiễu đều là lý do có thật. Người hiểu bài có thể bảo vệ \"chi phí thu thập và lưu trữ tăng\" là một câu trả lời đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành \"Lý do chính khiến…\" hoặc thay ba nhiễu bằng những lý do sai thật (ví dụ \"Vì nhiều chỉ số thì càng khó bị tối ưu theo kiểu đối phó\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba điều kiện kia làm một chỉ số tốt về mặt kỹ thuật và không làm nó hữu ích.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"cần thoả điều kiện gì?\" và lời giải thừa nhận ba nhiễu là thuộc tính tốt của chỉ số; \"Phản ánh chính xác một khía cạnh quan trọng của hệ thống\" là điều kiện cần thật - một chỉ số có người hành động nhưng đo sai thì cũng không đáng lên bảng. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Điều kiện nào là thứ quyết định một ô có đáng giữ trên bảng chính?\" hoặc đổi nhiễu thành điều kiện sai (ví dụ \"Có xu hướng tăng đều qua các tuần\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Chỉ số dẫn dắt đo hoạt động còn chỉ số kết quả đo thành quả cuối cùng",
+      "loai": "quiz",
+      "vi_sao": "Đây là cách mô tả leading/lagging indicator rất phổ biến (leading = đầu vào/hoạt động, lagging = đầu ra/kết quả), không phải một sai lầm. Người học đã đọc định nghĩa chuẩn ở nơi khác sẽ bị chấm sai; lời giải không nói vì sao phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật, ví dụ \"Chỉ số dẫn dắt là chỉ số ban lãnh đạo nhìn đầu tiên\", hoặc nói rõ trong lời giải vì sao đo hoạt động chưa đủ để là chỉ số dẫn dắt.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Đầy đủ và hữu ích là hai thứ khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; bốn ý chính (ai hành động, dẫn dắt/kết quả, dễ đo/đáng đo, bị tối ưu) dồn vào một list rồi một conceptTable đứng liền nhau, không có đoạn nối - vi phạm luật hình dạng 1 và 2. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list (sections[3]) thành paragraph nhiều đoạn có cụm in đậm mở đầu, giải thích cơ chế leading vs lagging và easy vs right.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Chỉ số dẫn dắt đổi trước chỉ số kết quả, nên còn kịp hành động",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm chỉ số dẫn dắt chỉ được NÊU (list, conceptTable, flow) chứ không giải thích vì sao một chỉ số đổi trước (quan hệ nhân quả, độ trễ). Quiz[3] hỏi đúng khái niệm này; T2 ở mức 2.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph một ví dụ cơ chế: p99 latency tăng → người dùng bỏ đi sau vài tuần → churn; nói khi nào chỉ số dẫn dắt đánh lừa (tương quan không nhân quả).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.bo.text",
+      "quote": "Bảng sạch hơn nhưng đội mất đi tín hiệu sớm về việc dồn ứ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ô bị bỏ là \"số vé đã đóng mỗi người\" - chính flow của bài (sections[7].steps[2].detail) gọi \"Số vé đóng là kết quả\", còn tín hiệu sớm về dồn ứ là tuổi vé đang mở. Nhánh kịch bản dạy ngược với flow.",
+      "nguon": null,
+      "de_xuat": "Đổi ô trong kịch bản thành \"tuổi vé đang mở\", hoặc sửa hệ quả của nhánh \"bo\" cho khớp với một chỉ số kết quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Có người biết phải làm gì khi nó xấu đi",
+      "loai": "quiz",
+      "vi_sao": "Độ dài phương án lệch: đáp án đúng ngắn nhất duy nhất ở quiz[0] (39 ký tự so với 65-73) và quiz[1] (50 so với 71-74); practicePrompt đáp án 60 ký tự cạnh ba nhiễu 31-33. Vi phạm AGENTS.md luật 6 (±20%), loại trừ được bằng độ dài.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn ở practicePrompt và rút nhiễu dài ở quiz[0], quiz[1] về cùng dải; không cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Chỉ số dẫn dắt đổi trước, nên còn kịp làm gì đó",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp nguyên văn đáp án quiz[3]; \"bốn mươi ô\" xuất hiện ở whyItMatters, explanation, diagram, paragraph, realWorldExample, scenario, keyTakeaways; câu \"tháng trước nó có làm ai đổi việc\" lặp ở realWorldExample, practicePrompt, summary.action. Vi phạm luật hình dạng 3.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways và summary để thêm góc nhìn (ví dụ cặp chỉ số đối trọng chống tối ưu), không chép câu đã có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chi-so-dan-dat",
+      "noi_dung": "Bài 88 cùng track dùng \"chỉ số dẫn dắt (North Star metric)\" và gọi lagging là \"chỉ số trễ\"; bài này dùng \"chỉ số dẫn dắt\" cho leading indicator và gọi lagging là \"chỉ số kết quả\". Cùng một thuật ngữ Việt cho hai khái niệm khác nhau."
+    }
+  ],
+  "diem_manh": "Câu hỏi phân loại \"khi nó xấu đi thì ai làm gì\" và kịch bản hai tầng (dọn bảng rồi chống gắn chỉ số vào đánh giá cá nhân) là công cụ dùng được ngay trong việc thật.",
+  "giong_van": "Câu ngắn, tự nhiên, có vài câu sắc (\"Bảng ấy vẫn chạy, vẫn đúng, và không thay đổi một quyết định nào\"), nhưng một heading duy nhất khiến bài đọc như ghi chú hơn là một mạch lập luận."
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "freelancer-du-an-nho-bo-bao-gia-va-hoa-don-mau",
+  "id": 2229,
+  "unit": "L104-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4]",
+      "quote": "Khi có chỗ nào phải sửa tay lặp lại nhiều lần trong khi dùng",
+      "loai": "quiz",
+      "vi_sao": "Quy tắc 'chỗ nào sửa tay lặp lại thì đưa vào mẫu' chỉ xuất hiện ở keyTakeaways[4] và trong chính câu quiz; không khối nào trong sections dạy khi nào và vì sao cập nhật mẫu. Câu hỏi kiểm một ý thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (vd. một câu trong flow step 'Thử và ghi lại chỗ cần chỉnh' hoặc một paragraph sau comparison) ý: ghi lại mỗi lần phải sửa tay, sửa lặp lại thì đưa vào mẫu; cập nhật theo dấu hiệu chứ không theo lịch.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[1]",
+      "quote": "(Chỗ trống đúng nhưng AI tự thêm phí phạt bạn chưa hề quyết.)",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock.tsx dòng 82 chọn phản hồi đầu tiên có mọi requires đã đúng, nên chọn 'blank' tốt + 'flag' tốt + 'voice' sai vẫn ra phản hồi này: nó trách AI thêm phí phạt (điều người học đã cấm) và không nói gì về lỗi giọng thật. Tương tự, chọn 'voice' + 'flag' tốt nhưng 'blank' sai thì rơi vào phản hồi cuối, nói 'giọng đã thành giọng công ty' dù giọng đã chọn đúng. Phản hồi quy lỗi sai chỗ.",
+      "nguon": null,
+      "de_xuat": "Tách thành các phản hồi theo từng phần thiếu: requires ['blank','flag'] (giọng lệch), ['blank','voice'] (thêm phí phạt), ['voice','flag'] (số cũ còn sót), và phản hồi cuối chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps",
+      "quote": "Thay mọi con số cũ bằng chỗ trống có tên.",
+      "loai": "bien-tap",
+      "vi_sao": "list ở sections[3] và flow ở sections[4] là cùng bốn bước theo cùng thứ tự, flow chỉ thêm vài chữ; hai khối liệt kê liền nhau nói một ý, không có paragraph nào nối. Cả bài không có khối paragraph nào, nên cơ chế (vì sao chỗ trống có tên an toàn hơn, dấu hiệu nào cho thấy cần duyệt) chỉ được nêu chứ không giải thích.",
+      "nguon": null,
+      "de_xuat": "Bỏ list, giữ flow; thay bằng một hai paragraph giải thích vì sao số cũ là rủi ro (trông như thật nên mắt bỏ qua) và cách tìm số/tên sót (tìm chữ số, tên riêng trước khi lưu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Mỗi lần dùng, bạn buộc phải điền số thật.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỗ trống không buộc ai điền: sai lầm thường gặp đúng ở kiểu mẫu này là gửi nguyên '{so_tien}' hoặc '{ten}' cho khách. Bài không có bước soát 'còn dấu ngoặc nhọn nào không' trước khi gửi, nên nói quá công dụng của chỗ trống và bỏ sót sai lầm thật.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'chỗ trống lộ rõ khi chưa điền' và thêm một callout Sai lầm thường gặp: soát lại tìm ký tự { trước khi gửi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Ghi lại chỗ khác và đưa AI thêm một tin bạn đã viết để chỉnh giọng",
+      "loai": "quiz",
+      "vi_sao": "Kỹ thuật đưa AI một tin tự viết làm mẫu giọng chỉ có ở sections[8] (scenario, nằm trong mục gập 'Học sâu hơn' vì không phải khối thực hành đầu tiên); aiLab chỉ dạy 'giữ nguyên giọng tin gốc'. Phần lớn người học trả lời câu này mà không thấy nó được dạy.",
+      "nguon": null,
+      "de_xuat": "Nêu kỹ thuật này trong thân bài hiển thị (flow step 4 hoặc aiLab part 'voice').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì AI không chấp nhận mẫu có số liệu điền sẵn",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3), loại được ngay bằng lẽ thường: cái này, quiz[0].options[3] 'khách mới luôn muốn thấy chỗ trống', quiz[4].options[0] 'cập nhật mỗi tuần dù chưa có gì thay đổi', quiz[4].options[3] 'Không bao giờ', practicePrompt.options[3] 'Gửi thử cho khách A vì họ đã trả rồi'. Quiz hỏi vì sao/khi nào nhưng chấm được bằng lẽ thường.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật: 'giữ số cũ nhưng tô vàng để nhớ đổi', 'đặt chỗ trống không tên như ___', 'chỉ cập nhật khi khách phàn nàn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Hãy nghĩ tới hộp dụng cụ sửa nhà",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác duy nhất của bài nằm trong khối feynman, bị đưa xuống mục gập 'Học sâu hơn'; phần hiển thị đi thẳng từ lead sang heading nhãn 'Bốn việc cho dự án nhỏ' và hai khối liệt kê. Bài chỉ có một heading và heading đó là nhãn, không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề (vd. 'Số cũ trông như thật nên mắt bỏ qua', 'Phần có hệ quả tiền bạc thì không tự sửa') và đưa ý hộp dụng cụ vào paragraph đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Bộ mẫu tốt có chỗ trống, có nhãn cần duyệt, và đã thử với khách giả định.",
+      "loai": "bien-tap",
+      "vi_sao": "closing[0] ('Chỗ trống, nhãn cần duyệt và một lần thử là ba thói quen...') nói lại đúng ý này, không thêm góc nhìn; 'mười phút' lặp ở whyItMatters, lead và scenario.good.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing[0] để thêm góc nhìn, vd. mẫu là nơi tích luỹ mọi lần sửa tay.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "hỏi bộ phận pháp chế, luật sư hoặc kế toán trưởng trước khi đưa vào mẫu dùng lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Người làm tự do thường không có bộ phận pháp chế hay kế toán trưởng, và kế toán không phải người duyệt điều khoản quyền sử dụng hay bí mật thông tin. Danh sách phần cần duyệt ở đây (quyền sử dụng, phí phạt, bảo hành, bí mật) cũng lệch với ba nhóm bài 8 của chặng dạy (quyền sử dụng, thanh toán, chấm dứt).",
+      "nguon": null,
+      "de_xuat": "Ghép đúng người với đúng loại điều khoản (luật sư: quyền sử dụng, bí mật, chấm dứt; kế toán: thuế, hoá đơn) và dùng cùng nhóm với bài 8.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[5] aiLab.responses", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise. Đọc logic chọn phản hồi ở components/lesson-blocks/AiLabBlock.tsx dòng 82 (find theo requires, rơi về phần tử cuối) để kiểm các tổ hợp lựa chọn."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "freelancer-hop-dong-cho-luat-su-xem-danh-sach-can-hoi", "noi_dung": "Bài 8 dạy ba nhóm cần hỏi luật sư là quyền sử dụng, thanh toán, chấm dứt; bài này liệt kê phần cần duyệt là quyền sử dụng, phí phạt, bảo hành, bí mật thông tin và bỏ chấm dứt. Không trái nhau hẳn nhưng không nhất quán."}
+  ],
+  "diem_manh": "aiLab cho thấy tin nhắc thật trước và sau khi đổi thành chỗ trống có tên, gắn trực tiếp với việc người học sẽ làm ngay.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc, nhưng thân bài chủ yếu là danh sách bước lặp lại hai lần, không có đoạn văn nào giải thích vì sao."
+}

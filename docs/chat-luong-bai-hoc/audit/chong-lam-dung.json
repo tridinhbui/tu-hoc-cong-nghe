@@ -1,0 +1,117 @@
+{
+  "slug": "chong-lam-dung",
+  "id": 133,
+  "unit": "L007-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì người nhận có thể báo cáo nội dung thư đó là vi phạm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: chính kịch bản của bài (nút 'ngap') nói uy tín tên miền bị hạ vì 'tỷ lệ báo rác tăng' - tức người nhận báo cáo thư. options[2] ('nhà cung cấp dịch vụ thư sẽ khoá tài khoản') cũng là hậu quả có thật khi tỷ lệ khiếu nại cao. Câu hỏi 'Vì sao...' không giới hạn, nên người hiểu bài bảo vệ được ít nhất một nhiễu.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Hậu quả khó khôi phục nhất là gì?' và viết lại hai nhiễu thành sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Tính năng này có gọi tới dịch vụ bên ngoài nào không?",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: list ở sections[2] coi 'gọi ra dịch vụ tính phí' là một dạng lạm dụng, và application dùng đúng tiêu chí này để chọn tính năng cần rà ('Với mỗi tính năng gửi thư, gửi tin nhắn hoặc gọi ra dịch vụ ngoài'). Câu hỏi 'Câu hỏi nào giúp phát hiện...' không giới hạn là câu tốt nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Câu hỏi nào bao quát nhất...' hoặc thay nhiễu bằng một câu thật sự không giúp (vd. 'Tính năng này có được viết bằng framework mới không?').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "trả về cùng một thông báo cho mọi trường hợp",
+      "loai": "ky-thuat",
+      "vi_sao": "Thông báo đồng nhất chưa đóng hết kênh: thời gian phản hồi khác nhau (có tài khoản thì gửi thư, không thì trả ngay) và trang đăng ký báo 'địa chỉ đã được dùng' vẫn cho dò. Bài tự nêu chức năng đăng ký ở sections[2] nhưng chỉ đưa cách sửa cho quên mật khẩu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về kênh thời gian (gửi thư bất đồng bộ) và cách xử lý trang đăng ký (gửi thư thông báo thay vì báo lỗi trên màn hình).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Giới hạn tốc độ theo tài khoản và theo nguồn gọi",
+      "loai": "su-pham",
+      "vi_sao": "Giới hạn tốc độ được quiz hỏi là 'biện pháp cơ bản nhất' nhưng không có paragraph nào dạy nó: đếm theo khoá nào, cửa sổ bao lâu, vượt thì làm gì. Chỉ xuất hiện trong nhánh scenario và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph/flow giải thích giới hạn tốc độ theo người nhận, theo nguồn, theo tài khoản, và vì sao cần nhiều khoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Nó chặn đúng đặc điểm chung của mọi kiểu lạm dụng: khối lượng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá: lạm dụng có thể ở khối lượng thấp mỗi nguồn (phân tán qua nhiều IP/tài khoản) hoặc không cần khối lượng (dò một tài khoản cụ thể). Giới hạn theo nguồn gọi khi đó không chặn được, và bài không nói giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Viết 'phần lớn kiểu lạm dụng' và nhắc giới hạn theo đích (người nhận) vì kẻ tấn công đổi được nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba dạng thường gặp",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, theo sau là list; thân bài chỉ hai heading. Dạng thứ ba 'Làm cạn tài nguyên' chỉ được nêu một dòng rồi giao cho chart, không có giải thích.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và thêm paragraph cho dạng làm cạn tài nguyên (gọi API tính phí, gửi SMS OTP).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Không phải rủi ro nào cũng là lỗ hổng; một số là tính năng dùng ngoài ý định.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng câu đầu của lead ('Không phải rủi ro nào cũng là một lỗ hổng.') và keyTakeaways[0]; câu 'mười nghìn lần' lặp ở paragraph, summary.formula, application, quiz[4] và nút 'tot'.",
+      "nguon": null,
+      "de_xuat": "Viết lại summary/keyTakeaways để thêm góc nhìn (vd. ai trả tiền, đo bằng gì).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Giới hạn tốc độ theo tài khoản và theo địa chỉ là lớp phòng thủ cơ bản.",
+      "loai": "bien-tap",
+      "vi_sao": "Khoá giới hạn được gọi ba cách khác nhau: 'theo tài khoản và theo địa chỉ' (keyTakeaways), 'theo tài khoản và theo nguồn gọi' (quiz[2]), 'theo người nhận và theo nguồn gọi' (scenario). Người học không rõ 'địa chỉ' là địa chỉ thư hay IP.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một cách gọi: theo người nhận và theo nguồn gọi (IP/tài khoản gọi).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*1000*price và min(x*1000, cap)*price hữu hạn ở mọi đầu thanh trượt; không có mã chạy được."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản quên mật khẩu dẫn đúng hai bước (thông báo đồng nhất rồi giới hạn theo người nhận) và nhánh CAPTCHA cho thấy vì sao một lớp chưa đủ.",
+  "giong_van": "Câu rõ, tiếng Việt tự nhiên, nhưng heading là nhãn và nhiều câu lặp lại cùng một khẩu hiệu thay vì giải thích cơ chế."
+}

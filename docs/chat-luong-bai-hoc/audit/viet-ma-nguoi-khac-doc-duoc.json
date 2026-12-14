@@ -1,0 +1,127 @@
+{
+  "slug": "viet-ma-nguoi-khac-doc-duoc",
+  "id": 18,
+  "unit": "L002-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Tên tốt là chú thích không bao giờ lỗi thời",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối và bị chính bài phản bác: bài tập ở sections[10] dựng đúng một cái tên lỗi thời (SO_GIAY_MOI_NGAY = 3600). Tên cũng mục như chú thích khi hàm đổi việc mà không đổi tên; người học tin câu này sẽ tin tên một cách mù quáng.",
+      "nguon": null,
+      "de_xuat": "Viết lại: tên khó lỗi thời hơn chú thích vì nó xuất hiện ở mọi chỗ dùng, nhưng vẫn lỗi thời được - và nối sang bài tập như ví dụ một cái tên nói dối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Công cụ định dạng tự động tồn tại chính để chấm dứt loại tranh cãi này",
+      "loai": "ky-thuat",
+      "vi_sao": "Đoạn văn nói về \"năm phong cách đặt tên\", nhưng công cụ định dạng (Black, Prettier) chỉ sửa khoảng trắng, xuống dòng, dấu nháy - không đổi tên biến. Quy ước đặt tên do linter gác (ví dụ pylint, ESLint rule camelcase). Bật formatter để giải quyết chuyện đặt tên là làm sai; quiz[3].explanation lặp lại câu này.",
+      "nguon": null,
+      "de_xuat": "Tách hai việc: formatter chấm dứt tranh cãi về định dạng, linter gác quy ước đặt tên; nêu tên một công cụ mỗi loại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[2].label",
+      "quote": "Cấu trúc phẳng, ít tầng lồng nhau",
+      "loai": "su-pham",
+      "vi_sao": "Sơ đồ tóm tắt bài nêu \"cấu trúc phẳng\" như một trong bốn trụ, nhưng thân bài không có câu nào về lồng nhau, return sớm hay guard clause - mục \"Cấu trúc và sự nhất quán\" chỉ nói tách hàm và nhất quán.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm một đoạn ngắn (kèm mã trước/sau) về return sớm để bớt tầng if lồng nhau, hoặc đổi bước sơ đồ thành điều bài thật sự dạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Sửa giá trị để tên và giá trị cùng nói một điều",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy viết mã dễ đọc nhưng không có một đoạn mã trước/sau nào cho thấy đổi tên, tách hàm hay đặt hằng số; khối mã duy nhất là bài tập sửa một con số, và gợi ý đã cho sẵn phép tính 24×60×60. Bài tập luyện số học, không luyện kỹ năng đọc/viết tên.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code trước/sau (biến t, d, số 86400 trần → tên có nghĩa, hằng số) sau heading đầu; đổi bài tập thành đổi tên/đặt hằng số cho một hàm khó đọc mà đầu ra phụ thuộc vào việc sửa đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Số kỳ diệu trong mã nguồn nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (bài tập Python) nhưng không câu quiz nào đọc mã; câu này và quiz[0] là câu định nghĩa/khẳng định lại thân bài. Thiếu dạng \"đoạn mã này khó đọc ở đâu\", \"tên nào nói dối\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng một câu có mã trong rào ```: cho một hàm ngắn với tên biến một chữ và số trần, hỏi sửa chỗ nào trước; nhiễu là các sai lầm thật (thêm chú thích mô tả dòng, rút ngắn tên).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Nó có nhiều hơn ba tham số đầu vào được khai báo trong phần định nghĩa",
+      "loai": "quiz",
+      "vi_sao": "Danh sách tham số dài là một mùi mã được ghi nhận rộng (Fowler: Long Parameter List; Clean Code khuyên không quá ba), và thường báo hiệu hàm làm quá nhiều việc. Người hiểu bài có thể bảo vệ phương án này; lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một dấu hiệu thật sự không liên quan, hoặc thêm vào explanation: nhiều tham số là mùi mã nhưng cách chữa thường là gom tham số, không phải tách hàm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Người đọc mã của bạn nhiều nhất trong sáu tháng tới là chính bạn, và bạn sẽ quên hết.",
+      "loai": "bien-tap",
+      "vi_sao": "summary.keyIdea chép nguyên văn subtitle; realWorldExample.description gần như chép lead (\"không hiểu nổi mình đã nghĩ gì\", \"chỉ còn lại nếu bạn đã viết nó ra\"); ý git blame xuất hiện bốn lần (callout, flow, scenario, practicePrompt); quiz[2], quiz[3] explanation chép đoạn văn thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea và realWorldExample để thêm góc nhìn (ví dụ một trường hợp cụ thể); gộp callout git blame vào flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].nodes.bat-dau.text",
+      "quote": "Không chú thích, tên biến là t và d.",
+      "loai": "bien-tap",
+      "vi_sao": "Dòng mã được trích ngay trước đó là \"if don.tong == 49999: phi = 0\" - không có biến t hay d nào, nên chi tiết \"tên biến là t và d\" mâu thuẫn với chính đoạn mã trong kịch bản.",
+      "nguon": null,
+      "de_xuat": "Viết lại dòng mã thành \"if d.t == 49999: p = 0\" hoặc bỏ mệnh đề về tên biến.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 24/48/168 ngay - trượt như mong đợi."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng từng ký tự expectedOutput (1, 2, 7 ngay)."
+    },
+    {
+      "where": "sections[12].nodes.bat-dau.text",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Dòng if trong kịch bản chỉ là minh hoạ, không chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản 49.999 đồng và flow git blame cho thấy rõ vì sao điều kiện trông thừa thường là bản vá một lỗi thật.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ git blame và commit nguyên tiếng Anh; nhưng heading thứ ba là nhãn và nhiều câu lặp giữa các trường."
+}

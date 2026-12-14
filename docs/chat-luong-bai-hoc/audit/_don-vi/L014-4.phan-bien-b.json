@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "on-tap-xu-ly-bat-dong-bo",
+    "where": "quiz[4].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đây là câu 'chọn phương án đúng nhất', và thân bài dạy đúng tiêu chí phân biệt: mục 'Quyết định phải làm sớm' nêu đích danh số lần thử lại, thời gian giữ bản ghi và mức ngưỡng cảnh báo là ba thứ 'đổi được bất cứ lúc nào', còn tách phần gây hiệu ứng là thay đổi cấu trúc mã không làm kịp lúc sự cố; keyTakeaways cũng ghi 'Tách phần gây hiệu ứng ra ngoài TRƯỚC khi cần phát lại - lúc có sự cố thì đã muộn'. Ba phương án nhiễu khớp nguyên văn ba mục bài liệt kê là đổi được bất cứ lúc nào, nên người đã đọc bài chọn được đáp án 0 không mơ hồ. Bài case-mot-hang-doi-bi-ton-dong không mâu thuẫn mà còn ủng hộ: cảnh báo đặt sai được sửa bằng cách đổi cấu hình ngay trước khi đóng sự cố, tức là một thay đổi cấu hình, không phải thay đổi cấu trúc. Phần đúng của lời buộc: câu dẫn 'TRƯỚC khi cần dùng tới nó' đứng riêng thì lỏng (theo nghĩa đen, cấu hình nào cũng phải có sẵn trước khi dùng), nên có thể siết lại thành kiểu 'quyết định nào không thể làm kịp lúc đang có sự cố'. Đó là câu dẫn viết chưa sắc, không phải đáp án bị đánh sai, nên không tới mức High.",
+    "bang_chung": "lib/lessons-data/on-tap-xu-ly-bat-dong-bo.json, sections callout 'Tách phần gây hiệu ứng ra ngoài': 'Số lần thử lại, thời gian giữ bản ghi, mức ngưỡng cảnh báo - tất cả đều đổi được bất cứ lúc nào.' keyTakeaways[4]: 'Tách phần gây hiệu ứng ra ngoài TRƯỚC khi cần phát lại - lúc có sự cố thì đã muộn.' case-mot-hang-doi-bi-ton-dong.json, scenario: 'Trước khi đóng sự cố, bạn đổi cảnh báo sang tuổi tin cũ nhất' (cảnh báo được sửa bằng cấu hình sau sự cố)."
+  }
+]

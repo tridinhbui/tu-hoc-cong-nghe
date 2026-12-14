@@ -1,0 +1,133 @@
+{
+  "slug": "quy-trinh-dung-giua-chung-ai-biet",
+  "id": 2511,
+  "unit": "L133-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Quy trình dừng thường không kêu gì cả. Nó chỉ không chạy tiếp.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tự nêu rằng quy trình dừng thường im lặng, nhưng toàn bộ cách chữa là 'thông báo lỗi' - thứ chỉ bắn khi có lỗi được bắt. Bài không nói cơ chế bắt một ca dừng im lặng (kiểm theo thời gian: yêu cầu quá X giờ chưa tới bước cuối thì báo). Người học làm theo bài sẽ cài thông báo lỗi và vẫn bỏ sót đúng loại dừng mà bài mô tả - trả lời thiếu nửa 'làm sao biết' trong tiêu đề.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[3] hoặc flow/diagram một câu về kiểm quá hạn: ngoài thông báo khi có lỗi, đặt một lần kiểm định kỳ báo những yêu cầu đứng ở một bước quá lâu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "9 yêu cầu (= 3 ngày × 3 bước, nhầm số bước trong quy trình thành số yêu cầu)",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không nhắc tới '3 bước' nào, nên nhiễu này không phải sai lầm người học có thể mắc từ dữ kiện; cả câu là một phép nhân 2 × 3 hiển nhiên, không kiểm tra hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Đổi câu thành tình huống có thông báo tới sau d ngày (khớp chart: mức chồng = a × d) và nhiễu là a × x khi đã có người xử lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Một người có tên và một người thay thế",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 38 ký tự cạnh ba nhiễu 71-82; quiz[2] đúng 41 ký tự cạnh 76-85. Đáp án là phương án ngắn nhất duy nhất, vi phạm luật 6.",
+      "nguon": null,
+      "de_xuat": "Rút ngắn nhiễu về cùng dải độ dài; không cắt thêm đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Chỉ chờ thêm và hy vọng họ sẽ xử lý",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này và 'Đánh dấu yêu cầu là đã xử lý xong để bảng theo dõi trông gọn gàng hơn' bị loại ngay khi đọc, biến câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd 'Gửi lại thông báo cho chính người nhận cũ mỗi 15 phút cho tới khi họ bấm nhận'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vì sao yêu cầu nằm im",
+      "loai": "bien-tap",
+      "vi_sao": "Chỉ một heading cho cả bài; chart, aiLab, callout, scenario, list, closing nối nhau không heading; list (sections[8]) đứng sát closing không đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước aiLab (vd 'Thông báo cần tên người, nội dung đủ hành động và hạn') và trước callout thử lỗi giả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Quy trình dừng là chuyện thường, yêu cầu nằm im là chuyện tránh được.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như chép nguyên summary.keyIdea ('Quy trình dừng là chuyện thường; yêu cầu nằm im là chuyện có thể tránh.'); keyTakeaways[0] cũng chép câu đầu explanation của câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, vd thời gian nằm im đo bằng khoảng từ lúc dừng tới lúc có người biết, nên mọi cải tiến đều là rút khoảng đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[1].expr",
+      "quote": "min(a*x, a*d)",
+      "loai": "su-pham",
+      "vi_sao": "Mô hình giả định quy trình vẫn hỏng và người nhận dọn kịp với độ trễ d ngày, nên đường 'có thông báo' đi ngang ở a × d; caption không nói ý nghĩa của mức ngang này, người học khó hiểu vì sao có thông báo mà vẫn còn yêu cầu nằm im.",
+      "nguon": null,
+      "de_xuat": "Thêm vào caption: mức ngang = số kẹt mỗi ngày × số ngày trễ tới khi có người xử lý.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Đây là cách duy nhất để biết thông báo có tới nơi hay chỉ nằm trên giấy.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: xác nhận đã nhận (bấm 'đã nhận') từ một lỗi thật cũng chứng minh được; lỗi thử là cách chủ động nhất chứ không phải duy nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi 'cách duy nhất' thành 'cách chắc nhất trước khi có lỗi thật'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "thường lỗi xảy ra đúng lúc người ta yên tâm nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chung chung không có cơ sở, đứng ở chỗ lẽ ra giải thích vì sao phương án sai là sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng lý do cụ thể: lịch sử chạy ổn không thay đổi người nhận thông báo hay hạn xử lý.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính a*x và min(a*x,a*d) với a 1-5, d 1-4, x 0-7 trong python: không NaN/Infinity, đường có thông báo đi ngang ở a*d như mô tả."
+    },
+    {
+      "where": "sections[7] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mọi nhánh tới ending, không vòng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab lắp thông báo theo ba phần (người nhận, nội dung, hạn) cho ra bản thông báo mẫu cụ thể với số yêu cầu, bước, giờ và người thay thế - người học mang về dùng được ngay.",
+  "giong_van": "Ẩn dụ chuông báo cháy rõ và câu chữ tự nhiên, nhưng bài chỉ có một heading và closing chép lại keyIdea."
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "nho-nguoi-khac-xem-va-ghi-lai-ho-vap-o-dau",
+  "id": 2536,
+  "unit": "L135-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Khoảng 18 giây (60 × 0,3, cộng dồn 3 × 20% = 60%)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi kèm không ra con số ghi bên cạnh: cộng dồn 3 × 20% = 60% thì còn 40% của 60 = 24 giây, không phải 60 × 0,3 = 18. Chính explanation cũng mô tả sai lầm này là \"lấy 40% còn lại của 60\" (= 24), nên phương án và lời giải mâu thuẫn nhau, và con số 24 lại trùng với phương án \"trừ thẳng 12 mỗi lần\".",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm khác có số khớp, ví dụ \"Khoảng 24 giây (60 × (1 − 3 × 20%), cộng dồn 60%)\" rồi đổi phương án trừ thẳng sang sai lầm khác, hoặc \"Khoảng 48 giây (60 × 0,8, chỉ tính một lần sửa)\".",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Khoảng 0 giây (60 × 20% × 3 = 36, rồi trừ hết)",
+      "loai": "dap-an",
+      "vi_sao": "60 × 20% × 3 = 36 là đúng, nhưng 60 − 36 = 24 chứ không phải 0; \"rồi trừ hết\" không phải một phép tính nào dẫn tới 0. Phương án nhiễu mang phép tính sai, và 0 giây gần như là nhiễu vô nghĩa (loại ngay khi nhìn).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm có số khớp, ví dụ \"Khoảng 12 giây (60 × 0,2, nhầm lấy phần còn lại là 20%)\".",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Em gái thử trong ba giây, còn một khách quen mất gần bốn mươi giây vì nút đặt lịch chìm dưới ảnh.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chính ví dụ cho thấy hai người khác nhau trên cùng một trang chênh nhau hơn mười lần (3 giây và 40 giây), vậy mà câu kết luận \"Số giây giảm cho thấy sửa đúng chỗ\" dựa trên so 40 giây của người này với 10 giây của người khác. Bài (flow bước 4, quiz[4], practicePrompt) dạy so số giây giữa hai người khác nhau như bằng chứng sửa có tác dụng mà không nói số giây dao động theo người; callout chỉ nói một người không phải thống kê.",
+      "nguon": null,
+      "de_xuat": "Nói rõ số giây giữa hai người chỉ là tín hiệu thô; bằng chứng mạnh hơn là người mới không còn dừng ở đúng chỗ cũ, hoặc nhiều người cùng giảm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Lần thử đầu mất 60 giây. Bạn sửa 3 lần, mỗi lần giảm khoảng 20% số giây hiện tại. Còn khoảng bao nhiêu giây?",
+      "loai": "su-pham",
+      "vi_sao": "Câu hỏi đo phép tính phần trăm kép, không đo kỹ năng của bài (giao việc, im lặng, ghi chỗ vấp). Thân bài không dạy phép tính này, chỉ có công thức ẩn trong biểu đồ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một câu chẩn đoán: cho ghi chép một buổi thử và hỏi nên sửa chỗ nào trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[0]",
+      "quote": "Bước 1 - Chọn người chưa từng thấy trang, không phải người đã giúp bạn dựng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bốn bước xuất hiện ở diagram, list sections[6], flow sections[7], keyTakeaways và summary.formula; list và flow đứng liền nhau nói lại cùng nội dung mà không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Giữ flow (có detail), bỏ list hoặc thay bằng một paragraph nói hệ quả của việc sửa nhiều chỗ một lúc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Giao đúng một việc, rồi im lặng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; các khối sau (chart, list, flow, callout, scenario) không có heading dẫn, nên dàn ý lập luận không đọc ra được từ heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước chart/flow, ví dụ \"Sửa từng chỗ một để biết chỗ nào có tác dụng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Đưa điện thoại của bạn để họ thử trên máy khác",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, không phải sai lầm người học hay mắc khi đang quan sát người thử lúng túng; dễ loại.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Hỏi họ đang nghĩ gì để hiểu vì sao họ chưa tìm ra\" (làm gián đoạn).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "max(start * (1 - cut / 100) ^ x, 5) hữu hạn ở mọi đầu thanh trượt (10–120 giây, 5–40%); khớp caption."
+    },
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 60 × 0,8³ = 30,72 ≈ 31, đáp án đúng; hai nhiễu [0] và [3] có phép tính không ra số ghi bên cạnh."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản chị hàng xóm cho thấy rõ hệ quả của việc chỉ chỗ và của việc sửa nhiều thứ cùng lúc, đúng hai sai lầm thật.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài chủ yếu là chỉ dẫn lặp lại qua nhiều khối, ít giải thích vì sao người làm trang không thấy chỗ khó."
+}

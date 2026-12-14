@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "doi-chuyen-trach-dung-chung-hay-rieng",
+    "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 57.5,
+    "critical": false,
+    "ly_do_chinh": "Luận điểm trung tâm 'nhu cầu theo đợt thì đội chung tệ' quá đơn giản hoá: gộp chung (pooling) chính là cách hấp thụ đợt không tương quan, chỉ đợt dồn cùng lúc mới gây hàng chờ, mà bài không nói điều kiện này; cơ chế thời gian chờ chỉ được nêu, không giải thích. whyItMatters trùng nguyên văn lead, nhiều ý lặp giữa các trường, lời giải câu mở đầu tự nhận ba phương án nhiễu 'đều đúng', và quiz[4] hỏi khái niệm chỉ có ở closing."
+  }
+]

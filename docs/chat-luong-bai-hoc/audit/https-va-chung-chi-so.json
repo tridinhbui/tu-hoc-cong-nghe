@@ -1,0 +1,126 @@
+{
+  "slug": "https-va-chung-chi-so",
+  "id": 294,
+  "unit": "L025-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].text",
+      "quote": "một phần đầu đặc biệt bảo trình duyệt nhớ rằng tên miền này chỉ dùng kết nối mã hoá là cách đóng nốt khe hở.",
+      "loai": "ky-thuat",
+      "vi_sao": "Header HSTS chỉ được trình duyệt nhận qua HTTPS sau lần truy cập đầu, nên lượt gọi HTTP đầu tiên của người chưa từng vào trang vẫn hở (trust on first use); chỉ danh sách HSTS preload mới đóng được nó. Bài nói HSTS 'đóng nốt khe hở' mà không báo giới hạn - cùng khẳng định lặp ở quiz[2].explanation và keyTakeaways[3].",
+      "nguon": null,
+      "de_xuat": "Nói rõ: HSTS bảo vệ từ lần truy cập thứ hai; muốn bảo vệ cả lần đầu thì đăng ký preload. Đồng thời gọi đúng tên Strict-Transport-Security (HSTS).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Một phần đầu đặc biệt bảo trình duyệt nhớ rằng tên miền này chỉ dùng kết nối mã hoá là cách đóng nốt khe hở đó.",
+      "loai": "bien-tap",
+      "vi_sao": "'Phần đầu đặc biệt' là dịch tự chế của HTTP header; bài không bao giờ gọi tên HSTS hay Strict-Transport-Security, nên người học không tra hay cấu hình được.",
+      "nguon": null,
+      "de_xuat": "Giữ nguyên thuật ngữ: 'header Strict-Transport-Security (HSTS)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Nó chứng minh đúng hai điều",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không giải thích cơ chế nào đứng sau hai điều đó: chứng chỉ chứa gì (tên, SAN, hạn, khoá công khai), CA ký ra sao, trình duyệt kiểm chuỗi tin cậy thế nào, khoá riêng chứng minh gì. Cơ chế chỉ được nêu; SAN và ký tự đại diện chỉ xuất hiện trong đề bài tập.",
+      "nguon": null,
+      "de_xuat": "Thêm một flow 'trình duyệt kiểm chứng chỉ thế nào' (khớp tên với SAN -> còn hạn -> chữ ký CA -> máy chủ chứng minh có khoá riêng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Trình duyệt chặn người dùng bằng màn hình cảnh báo, tức trang ngừng phục vụ hoàn toàn",
+      "loai": "ky-thuat",
+      "vi_sao": "Trình duyệt hiện màn hình cảnh báo mà người dùng vẫn có thể bấm bỏ qua (trừ khi tên miền có HSTS); lời giải 'không ai vào được, kể cả người dùng cũ' nói quá. Ứng dụng/API gọi qua HTTPS thì hỏng hẳn - đó mới là chỗ 'tuyệt đối'.",
+      "nguon": null,
+      "de_xuat": "Nói 'trình duyệt chặn bằng cảnh báo, phần lớn người dùng dừng lại, và mọi API client từ chối kết nối'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì các trang lừa đảo thường được đặt trên những máy chủ đã có sẵn chứng chỉ hợp lệ từ trước",
+      "loai": "quiz",
+      "vi_sao": "Lừa đảo đặt trên site hợp pháp bị chiếm hoặc trên nền tảng lưu trữ có sẵn chứng chỉ là hiện tượng có thật, nên nhiễu này đúng một phần; lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu sai rõ hơn hoặc thêm câu trong lời giải nói vì sao đó không phải lý do gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Lúc đó trình duyệt chặn toàn bộ người dùng bằng một màn hình cảnh báo đỏ",
+      "loai": "bien-tap",
+      "vi_sao": "closing mở bằng 'Lúc đó' trỏ tới ngày hết hạn ở một đoạn cách xa (khối liền trước là aiLab nằm trong mục gập), nên đọc riêng không biết 'lúc đó' là lúc nào.",
+      "nguon": null,
+      "de_xuat": "Viết 'Khi chứng chỉ hết hạn, trình duyệt...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì người dùng gõ địa chỉ thường không gõ tiền tố, và lần gọi đầu đó có thể bị chặn",
+      "loai": "thoi-diem",
+      "vi_sao": "Trình duyệt chính hiện đã mặc định thử HTTPS trước khi người dùng gõ tên miền trần, nên lý do 'không gõ tiền tố thì đi HTTP' đang yếu dần; chuyển hướng vẫn cần cho liên kết http:// cũ và trình duyệt cũ.",
+      "nguon": null,
+      "de_xuat": "Bổ sung: chuyển hướng cần cho liên kết và dấu trang http:// cũ, không chỉ việc gõ tay.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].title",
+      "quote": "Kiểm chứng chỉ trước khi nó hết hạn",
+      "loai": "ma",
+      "vi_sao": "Bài có mã nhưng quiz không có câu đọc mã/dự đoán đầu ra (vd. '*.vi-du.vn có khớp a.b.vi-du.vn không?').",
+      "nguon": null,
+      "de_xuat": "Thêm một câu quiz dự đoán kết quả khopTen trên ba tên miền.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chỉ so tên chính xác: api.vi-du.vn và shop.vi-du.vn thành 'sai tên', không có số ngày - trượt."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: 64 ngày, 12 ngày, sai tên, hết hạn - khớp expectedOutput; tính lại tay 2026-09-28 -> 2026-12-01 = 64 ngày."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Chứng chỉ miễn phí hiện nay thường có hạn ba tháng với gia hạn tự động — Let's Encrypt và CA/B Forum đã công bố lộ trình rút ngắn thời hạn chứng chỉ (45/47 ngày); kiểm xem ở 2026-11 'ba tháng' còn là mặc định không.",
+    "phần lớn trang lừa đảo hiện nay đều có ổ khoá — cần số liệu nguồn (vd. báo cáo APWG) để giữ chữ 'phần lớn'.",
+    "Vì người dùng gõ địa chỉ thường không gõ tiền tố, và lần gọi đầu đó có thể bị chặn — trình duyệt hiện có mặc định HTTPS-first khi gõ tên miền trần chưa; nếu có thì lý do này cần cập nhật."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách rạch ròi ổ khoá chứng minh gì và không chứng minh gì, với bài tập kiểm SAN/ký tự đại diện và ngày hết hạn sát việc thật.",
+  "giong_van": "Câu ngắn, mạch rõ, nhưng tránh thuật ngữ gốc (HSTS, header, CA, SAN) bằng diễn giải tự chế làm người học không tra tiếp được."
+}

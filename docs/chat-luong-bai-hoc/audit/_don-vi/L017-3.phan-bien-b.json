@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "nhung-cai-bay-cua-javascript",
+    "where": "sections[10].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã chạy: với mảng [9.5, 10, 8.1, 100, 7.3, 0.1, 0.2] phép cộng dồn ra đúng 135.2, không có đuôi thập phân dài. Câu 'in tổng với đuôi thập phân dài' trong task và gợi ý 2 mô tả một lỗi không xảy ra; chỉ sửa sort là đã khớp expectedOutput. Bài tập vẫn chấm đúng (starter in sai Top 3 nên không tự qua), nên đây là đề sai một nửa, làm giảm giá trị dạy về số thực chứ không chấm sai người học; hạ xuống Medium.",
+    "bang_chung": "node: diem.reduce((s,x)=>s+x,0) -> 135.2; chỉ sửa sort((a,b)=>b-a), không toFixed -> 'Top 3: 100, 10, 9.5' và 'Tổng: 135.2' = expectedOutput. Starter: sort().reverse() -> '9.5, 8.1, 7.3'."
+  },
+  {
+    "slug": "loi-va-ngoai-le-trong-javascript",
+    "where": "quiz[2].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Khẳng định kỹ thuật của audit đúng: async function ném lỗi trước await đầu tiên vẫn chạy đồng bộ trong try nhưng không bị bắt vì lỗi thành promise bị từ chối, nên đáp án 'try đã kết thúc từ lâu' không phải lý do chung. Bài kế tiếp (229, quiz[4]) dùng chính cụm 'hàm bất đồng bộ' để chỉ async function, nên cách gọi trong câu hỏi thật sự mơ hồ. Tuy vậy explanation, phần comparison và keyTakeaways của bài 228 đều đóng khung rõ là 'hàm gọi lại' (callback kiểu hẹn giờ), và với callback thì đáp án đúng; người học đọc bài sẽ hiểu đúng ý. Lỗi là dùng từ không chính xác, không phải dạy sai mô hình nghiêm trọng; High là thổi phồng.",
+    "bang_chung": "node: async function f(){throw new Error('truoc await')}; try{ f() }catch{} -> 'try body done, no catch' rồi 'unhandledRejection: truoc await'. Bài 229 quiz[4]: 'Bọc phép tính trong một hàm bất đồng bộ' = async."
+  },
+  {
+    "slug": "loi-va-ngoai-le-trong-javascript",
+    "where": "quiz[3].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi MỤC ĐÍCH của bộ bắt lỗi toàn cục, và 'nhận lỗi không được bắt ở đâu cả để ghi lại và gửi về máy chủ' đúng là mục đích đó (như dịch vụ theo dõi lỗi). Đúng là sự kiện error của window không nhận promise bị từ chối (cần unhandledrejection), nhưng bài 228 chưa dạy promise; cái bẫy bất đồng bộ mà bài cảnh báo là hàm gọi lại kiểu hẹn giờ, và lỗi ném trong callback hẹn giờ vẫn tới window error. Việc không nêu unhandledrejection là thiếu sót nhỏ ở phần dạy/summary (nên bổ sung ở bài 230), không làm phương án này sai.",
+    "bang_chung": "MDN Window: unhandledrejection event - 'sent to the global scope of a script when a JavaScript Promise that has no rejection handler is rejected' (https://developer.mozilla.org/en-US/docs/Web/API/Window/unhandledrejection_event)"
+  },
+  {
+    "slug": "vi-sao-trinh-duyet-khong-dung-cho",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chữ 'luôn' chỉ đúng với chuỗi promise mà mọi bước đã có kết quả sẵn (chỉ toàn vi tác vụ). Chuỗi có bước chờ việc thật (hẹn giờ, mạng) thì phần sau đó chỉ vào hàng đợi khi việc kia xong, nên chạy sau setTimeout 0. Đã chạy và thấy đúng như vậy. Đây là phần giải thích, không làm sai đáp án được khoá (phương án 0 đúng), nhưng phát biểu một quy tắc sai về thứ tự chạy ngay trong bài dạy thứ tự chạy; Medium hợp lý hơn High.",
+    "bang_chung": "node: setTimeout(0) + (async()=>{await new Promise(r=>setTimeout(r,5)); log})() + Promise.resolve().then().then(log) -> 'chuoi promise thuan xong', 'setTimeout 0', 'chuoi async xong (co await hen gio 5ms)'."
+  }
+]

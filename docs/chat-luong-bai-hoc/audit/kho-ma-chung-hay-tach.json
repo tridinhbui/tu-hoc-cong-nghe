@@ -1,0 +1,118 @@
+{
+  "slug": "kho-ma-chung-hay-tach",
+  "id": 105,
+  "unit": "L003-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].left.text",
+      "quote": "Đổi một giao diện dùng khắp nơi là một lần sửa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới làm sai: một commit nguyên tử trong kho chung chỉ nguyên tử ở mã nguồn, không ở triển khai. Khi các dịch vụ trong kho chung triển khai độc lập (điều bài khẳng định ở practicePrompt, quiz[3] và nhánh scenario 'ok': 'mỗi đội vẫn tự chọn ngày phát hành riêng'), đổi một giao diện giữa các dịch vụ trong một lần gộp mã sẽ làm hỏng hệ thống trong lúc bản mới và bản cũ cùng chạy - vẫn cần giai đoạn tương thích ngược. Cùng khẳng định lặp ở quiz[2].explanation ('Với kho chung thì đó là một lần sửa duy nhất') và diagram. Đúng với thư viện biên dịch cùng nhau, sai với API giữa dịch vụ, và bài không nói giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Nói rõ phạm vi: kho chung làm rẻ thay đổi mã dùng chung (thư viện, hàm); với giao diện giữa các dịch vụ triển khai độc lập vẫn cần phát cả hai dạng một thời gian, như bài hợp đồng giữa các đội đã dạy. Sửa câu tương ứng ở quiz[2].explanation.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Số lượng lập trình viên hiện có trong tổ chức",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: chính quiz[1].explanation nói công cụ cho kho khổng lồ là 'khoản đầu tư thật mà tổ chức nhỏ thường không cần tới', callout nhắc 'công ty có quy mô khác bạn', scenario 'giu' dùng việc thêm hai đội làm hệ quả. Quy mô là một yếu tố bài tự thừa nhận, nhưng lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một tiêu chí thật sự không liên quan mà người học hay viện ra (vd. 'Mô hình mà các công ty lớn nổi tiếng đang dùng'), hoặc thêm một câu lời giải nói vì sao quy mô chỉ đổi giá công cụ chứ không đổi hướng chọn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Lợi thế chính của kho mã chung là gì?",
+      "loai": "quiz",
+      "vi_sao": "Lặp gần nguyên văn câu mở đầu ('Lợi thế lớn nhất của việc để mọi đội chung một kho mã là gì?') với cùng bốn ý phương án; quiz còn lại đều là câu 'là gì' nhắc lại khẳng định, không có câu áp dụng hay chẩn đoán (chuẩn mục 5.2).",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng một tình huống: cho số liệu thay đổi xuyên đội và số lần bị chặn phát hành, hỏi nên chọn mô hình nào và vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Chi phí chuyển chỗ chứ không mất đi",
+      "loai": "su-pham",
+      "vi_sao": "Bài không có một khối paragraph nào: heading đi thẳng vào comparison, rồi list, callout. 'Cần công cụ mạnh' chỉ được nêu - công cụ gì (build có cache như Bazel, sparse checkout, CODEOWNERS) và vì sao kho lớn chậm chỉ xuất hiện trong quiz[1].explanation. 'Phiên bản lệch nhau' của kho tách cũng không được giải thích (phụ thuộc kim cương, nâng phiên bản lan truyền).",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph sau comparison giải thích từng bước một thay đổi xuyên năm phần đi qua hai mô hình, nêu tên công cụ thật và cái giá cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Có những công ty rất lớn dùng một kho duy nhất cho toàn bộ mã, và những công ty cùng quy mô dùng hàng nghìn kho tách.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thật nhưng giấu tên nên không kiểm được và không gắn với gì cụ thể; trường company là một câu chứ không phải tên.",
+      "nguon": null,
+      "de_xuat": "Nêu tên và một chi tiết có nguồn (vd. Google mô tả kho Piper trong bài 'Why Google Stores Billions of Lines of Code in a Single Repository', 2016).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.giu.text",
+      "quote": "Một năm sau công ty mua thêm hai đội và thời gian xây kho tăng gấp đôi, nhưng lúc đó chuyển mô hình đã thành dự án nhiều tháng",
+      "loai": "su-pham",
+      "vi_sao": "Lập luận nhánh xấu ngược với nhánh tốt: nhánh 'ok' cũng giữ kho chung, và cách chữa thời gian build tăng là đầu tư công cụ chứ không phải chuyển mô hình. 'Xây kho' là dịch tự chế của build.",
+      "nguon": null,
+      "de_xuat": "Viết lại hệ quả: không đo nên không ai đầu tư cache build, và thời gian build (xây dựng) tăng gấp đôi mà không ai biết vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Chọn theo thứ bạn làm nhiều hơn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý xuất hiện ở summary.formula, keyTakeaways[3], closing dòng 1, feynman.oneLiner, application và quiz[4]; whyItMatters và callout cùng nói 'khó đảo ngược'.",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở một hai chỗ, dùng các trường còn lại cho góc nhìn khác (vd. cái giá chuyển đổi, dấu hiệu cần xem lại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Hai lợi ích còn lại trong danh sách - triển khai độc lập và tự do công nghệ",
+      "loai": "bien-tap",
+      "vi_sao": "Có ba phương án còn lại, lời giải chỉ gọi hai và bỏ qua 'Kho mã nhỏ gọn nên các công cụ chạy nhanh hơn'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Ba ý còn lại - triển khai độc lập, công cụ nhanh vì kho nhỏ, tự do công nghệ - ...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Có những công ty rất lớn dùng một kho duy nhất cho toàn bộ mã, và những công ty cùng quy mô dùng hàng nghìn kho tách. — cần tên công ty và nguồn còn đúng ở 2026-11"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "hop-dong-giua-cac-doi",
+      "noi_dung": "Bài kia dạy 'Thay đổi phá vỡ tương thích vẫn cần giai đoạn song song, kể cả giữa hai đội cùng công ty'; bài này nói đổi một giao diện dùng khắp nơi trong kho chung là 'một lần sửa duy nhất' trong khi các đội vẫn phát hành theo lịch riêng."
+    }
+  ],
+  "diem_manh": "Tách bạch rõ 'nơi lưu mã' với 'đơn vị triển khai' và scenario bốn mươi người buộc người học đo trước khi chọn.",
+  "giong_van": "Câu gọn, tự nhiên, phép so sánh tủ sách dễ hiểu; nhưng bài toàn khối liệt kê, không có đoạn văn giải thích nào."
+}

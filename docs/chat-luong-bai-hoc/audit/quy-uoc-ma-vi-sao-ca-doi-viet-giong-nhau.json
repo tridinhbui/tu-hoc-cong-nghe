@@ -1,0 +1,122 @@
+{
+  "slug": "quy-uoc-ma-vi-sao-ca-doi-viet-giong-nhau",
+  "id": 1441,
+  "unit": "L061-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Khi ngôn ngữ đã có sẵn cơ chế biên dịch bắt được cùng loại vấn đề đó",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: tắt một luật lint trùng việc với trình biên dịch/kiểm kiểu là lý do chuẩn và phổ biến (vd. typescript-eslint khuyên tắt no-undef trong dự án TypeScript vì tsc đã kiểm). Câu hỏi 'Khi nào một luật linter nên bị tắt đi?' không giới hạn, nên người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một lý do thật sự sai, vd. 'Khi luật đó bắt được một lỗi mà cả đội chưa từng gặp trong kho mã này'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Khi nó báo nhiều trường hợp đúng hơn trường hợp sai trong kho mã này",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá đọc tự nhiên là 'báo đúng nhiều hơn báo sai' - ngược hẳn lời giải ('Một luật báo sai nhiều hơn báo đúng sẽ dạy cả đội bỏ qua cảnh báo'). Chỉ khi hiểu 'trường hợp đúng' = 'mã đang đúng bị báo' thì mới khớp; người học đã hiểu bài dễ loại chính đáp án.",
+      "nguon": null,
+      "de_xuat": "Viết lại rõ chiều: 'Khi số lần nó báo oan nhiều hơn số lần nó bắt trúng lỗi thật trong kho mã này'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Áp quy ước mới cho một kho mã cũ nên làm thế nào?",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm bị hỏi mà thân bài không dạy: không khối nào trong sections nói về lượt định dạng riêng cho kho cũ; closing ghi rõ đó là nội dung bài sau ('Bài sau: chuyển cả kho mã sang một chuẩn mới mà không làm vỡ lịch sử'). Chỉ keyTakeaways nhắc một dòng.",
+      "nguon": null,
+      "de_xuat": "Chuyển câu này sang bài 1442, hoặc thêm vào paragraph sections[2] (làm giàu trong khối) một đoạn về commit định dạng riêng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Định dạng dần từng tệp mỗi khi có người chạm vào tệp đó lần tới",
+      "loai": "quiz",
+      "vi_sao": "Định dạng dần khi chạm tệp là chiến lược có thật nhiều đội dùng; nó sai trong bối cảnh bài chỉ vì trộn nhiễu định dạng vào diff logic, nhưng lời giải không nói điều đó, nên người học không biết vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Bổ sung vào explanation một câu: định dạng dần làm mọi pull request sau mang nhiễu định dạng lẫn thay đổi thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một pull request sửa đúng một tên biến, nhưng diff hiện ba mươi dòng",
+      "loai": "bien-tap",
+      "vi_sao": "Tự mâu thuẫn: pull request 'sửa đúng một tên biến' nhưng ngay sau đó 'Ba dòng trong ba mươi ấy là thay đổi logic thật'. Nếu chỉ đổi tên biến thì không có ba dòng logic.",
+      "nguon": null,
+      "de_xuat": "Viết 'Một pull request sửa một lỗi nhỏ ba dòng, nhưng diff hiện ba mươi dòng...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].title",
+      "quote": "Ba công cụ, ba câu hỏi khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Bài về quy ước mã cho track professional mà không nêu tên công cụ thật nào (Prettier, ESLint, Black, Ruff, gofmt), không có cấu hình mẫu, không nói chạy ở đâu (pre-commit hook, CI) - ví dụ chỉ ở mức khái niệm, T3 thấp.",
+      "nguon": null,
+      "de_xuat": "Làm giàu conceptTable.def bằng ví dụ công cụ cụ thể theo ngôn ngữ, và thêm vào paragraph một dòng về pre-commit + CI.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Chuẩn không phải để đẹp",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và một paragraph; phần cơ chế (vì sao diff nhiễu làm rà soát bỏ sót, vì sao cảnh báo oan làm hỏng mọi cảnh báo) nằm rải ở callout, scenario và feynman (feynman nằm trong mục gập). Heading không tạo thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 callout hoặc làm giàu paragraph thành nhiều đoạn có cụm in đậm mở đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].label",
+      "quote": "Một cổng kêu oan là một cổng đã mất tác dụng",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý: 'luật báo oan dạy cả đội bỏ qua cảnh báo' xuất hiện ở conceptTable, callout, quiz[2].explanation, keyTakeaways[2], scenario và feynman.oneLiner; 'diff chỉ còn thay đổi thật' lặp ở explanation, paragraph, keyTakeaways[0], summary.keyIdea gần như cùng câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại các vị trí sau để thêm góc nhìn (vd. cách đo tỷ lệ báo oan) thay vì nhắc lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Việc bắt lỗi cú pháp sớm là của trình biên dịch và linter, hai thứ khác với công cụ định dạng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Công cụ định dạng (Prettier, Black) phải phân tích cú pháp và dừng báo lỗi khi gặp mã sai cú pháp, nên 'không liên quan tới lỗi cú pháp' hơi quá tay; đúng hơn là bắt lỗi cú pháp không phải mục đích của nó.",
+      "nguon": null,
+      "de_xuat": "Viết 'bắt lỗi cú pháp chỉ là tác dụng phụ của công cụ định dạng, không phải lý do dùng nó'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario linter báo oan có nhánh 'hạ xuống cảnh báo vàng' rất sát thực tế và dạy đúng hệ quả của mệt mỏi cảnh báo.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ thuật ngữ diff/pull request/linter; nhưng bài mỏng, một heading, ý chính lặp ở nhiều trường."
+}

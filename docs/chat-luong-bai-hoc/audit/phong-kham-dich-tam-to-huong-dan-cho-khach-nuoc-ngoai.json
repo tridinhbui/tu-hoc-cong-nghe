@@ -1,0 +1,126 @@
+{
+  "slug": "phong-kham-dich-tam-to-huong-dan-cho-khach-nuoc-ngoai",
+  "id": 2188,
+  "unit": "L100-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 1,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 47.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Nhờ AI dịch ngược sang tiếng Việt rồi so từng câu với bản gốc ban đầu",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Cách kiểm nào bắt được lỗi nghĩa mà người không biết ngôn ngữ đích không thấy?' không giới hạn 'tốt nhất', và dịch ngược đúng là cách bắt được một phần lỗi nghĩa mà người không biết ngôn ngữ đích không thấy (đổi số, đổi phủ định). Bài khach-nuoc-ngoai-nhan-tin-bang-ngon-ngu-la dạy nguyên văn 'Có một cách kiểm không cần biết ngoại ngữ: dịch ngược', còn mini-du-an-so-tay-cau-mau-da-ngon-ngu gọi việc nói dịch ngược không bắt lỗi nào là 'quá đà'. Người hiểu bài (và hiểu bài kia) bảo vệ được phương án này: nhiễu cũng đúng, đồng thời mâu thuẫn bài khác (AGENTS.md luật 5).",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Bước nào bắt buộc trước khi phát tờ in cho khách?', hoặc đổi nhiễu thành sai lầm thật: 'Nhờ AI dịch ngược ngay trong cùng cuộc trò chuyện, khi nó còn thấy bản gốc, rồi tin là khớp'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Dịch ngược bằng chính AI chỉ cho thấy nó hiểu bản dịch của mình thế nào, không phát hiện được chỗ hiểu sai từ đầu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: dịch ngược ở một lượt mới, khi AI không thấy bản gốc, phát hiện được nhiều lỗi nghĩa; giới hạn thật là dịch ngược cùng phiên (AI còn thấy bản gốc nên có thể dịch về đúng ý gốc và che lỗi) và việc nó không bắt được giọng, độ lễ phép. quiz[1].explanation lặp lập luận 'vì cùng một mô hình hiểu nhầm hai chiều giống nhau' mà không phân biệt cùng phiên/phiên mới.",
+      "nguon": null,
+      "de_xuat": "Nói đúng giới hạn: dịch ngược ở lượt mới là lớp kiểm đầu tiên, bắt được lỗi số và phủ định, nhưng không thay người biết ngôn ngữ và không đủ cho phần dặn dò chuyên môn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Với tiếng Anh bạn còn thử được, nhưng với tiếng Hàn hay tiếng Nhật thì bản dịch chỉ là một dãy ký tự.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một paragraph; không có một ví dụ cụ thể nào về bản dịch trôi mà sai nghĩa (con số, phủ định, tên giấy tờ, từ chuyên môn), cũng không giải thích vì sao AI dịch trôi mà vẫn sai. Phần còn lại là list, comparison, flow mang tính quy định: cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph với một câu tiếng Việt thật trong tờ 'giấy tờ cần mang' và một lỗi dịch điển hình (ví dụ 'bản sao' thành 'bản gốc', 'không cần nhịn ăn' mất chữ 'không'), giải thích vì sao lỗi đó không làm câu kém trôi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[3].detail",
+      "quote": "Dặn dò về thuốc hay chăm sóc sau khám do bác sĩ hoặc dược sĩ soạn và xác nhận ngôn ngữ đó.",
+      "loai": "su-pham",
+      "vi_sao": "Bài loại AI khỏi phần dặn dò chuyên môn nhưng không nói ai đưa đoạn bác sĩ soạn (thường bằng tiếng Việt) sang ngôn ngữ của khách: callout nói 'bác sĩ hoặc dược sĩ soạn, và người biết ngôn ngữ đích kiểm lại', flow nói bác sĩ 'xác nhận ngôn ngữ đó' (cụm thiếu chữ). Người học không biết bước dịch do ai làm - dịch giả hay người phiên dịch.",
+      "nguon": null,
+      "de_xuat": "Nói rõ một quy trình: bác sĩ soạn bản tiếng Việt, người dịch có chuyên môn (hoặc bác sĩ biết ngôn ngữ đó) dịch, bác sĩ hoặc người dịch xác nhận; sửa cụm 'xác nhận ngôn ngữ đó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.text",
+      "quote": "Dịch tờ đã duyệt, có người đọc lại, ghi tên và ngày.",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[4]) và comparison (sections[5]) đứng liền nhau không có paragraph nối (chuẩn mục 2 luật 1); comparison lặp lại đúng các ý của list.",
+      "nguon": null,
+      "de_xuat": "Đặt giữa hai khối một paragraph nói vì sao từng bước trong list tồn tại, hoặc bỏ comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "AI dịch nhanh; người biết ngôn ngữ mới xác nhận nghĩa.",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng gần nguyên văn summary.keyIdea 'AI dịch nhanh, người biết ngôn ngữ mới xác nhận nghĩa.'; keyTakeaways cũng lặp list sections[4].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ: thứ bạn không đọc được thì bạn không thể chịu trách nhiệm, nên người đọc lại là người ký tên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Cho biết bản dịch đúng vì AI luôn dịch chính xác",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu tuyệt đối 'luôn dịch chính xác' bị loại ngay; quiz[2] có ba nhiễu (đường đi, giờ mở cửa, số điện thoại) đều rõ ràng ít rủi ro, nên câu chỉ còn một phương án hợp lý (AGENTS.md luật 3-4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Cho biết bản dịch đúng ở phần câu ngắn, chỉ cần soát câu dài'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Dịch sát nghĩa, giữ nguyên tên riêng và con số, không thêm ý",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 60 ký tự bên cạnh nhiễu 30 và 35 ký tự: dài nhất duy nhất, ngoài dải ±20% (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài hai nhiễu ngắn bằng lý do sai của chúng (ví dụ 'Dịch tự do cho hay hơn bản gốc, vì khách đọc văn tự nhiên dễ hiểu hơn').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong question; đã đọc mọi khối và kiểm phép tính trong phương án."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "khach-nuoc-ngoai-nhan-tin-bang-ngon-ngu-la",
+      "noi_dung": "Bài kia dạy dịch ngược ở lượt mới là cách kiểm không cần biết ngoại ngữ và bắt được lỗi (14 giờ thành 4 giờ); bài này nói dịch ngược bằng AI 'không phát hiện được chỗ hiểu sai từ đầu' và đặt dịch ngược làm nhiễu sai ở quiz[1]."
+    },
+    {
+      "slug": "mini-du-an-so-tay-cau-mau-da-ngon-ngu",
+      "noi_dung": "Bài kia gọi việc nói dịch ngược không bắt lỗi nào là 'quá đà' và coi dịch ngược là lớp kiểm đầu tiên trước người đọc lại; bài này bỏ hẳn dịch ngược. (doi-ten-mon-dich-sang-tieng-anh cùng lập trường với bài này, nên kho đang tự mâu thuẫn ở điểm này.)"
+    }
+  ],
+  "diem_manh": "Bài tách đúng phần dặn dò chuyên môn ra khỏi dịch tự động và scenario cho thấy hậu quả cụ thể của việc in 30 bản chưa ai đọc.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng bài gần như toàn khối quy định liệt kê dưới một heading, ít giải thích và không có ví dụ bản dịch sai nào."
+}

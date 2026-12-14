@@ -1,0 +1,113 @@
+{
+ "slug": "hoi-dap-quy-trinh-noi-bo-co-dan-nguon",
+ "id": 2368,
+ "unit": "L118-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[3].explanation",
+   "quote": "Dẫn nguồn là cách duy nhất cho người đọc kiểm được.",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài trình bày tên mục trong câu trả lời như bằng chứng kiểm được nhưng không cảnh báo rằng trợ lý có thể ghi tên mục sai hoặc gắn tên mục cho câu không có trong mục đó (trích dẫn bịa là lỗi đã biết của mô hình ngôn ngữ). Callout \"Nếu một câu trả lời không nêu tên mục, hãy coi nó như chưa kiểm\" dễ bị hiểu ngược: có tên mục thì coi như đã kiểm. \"cách duy nhất\" cũng là khẳng định quá mức.",
+   "nguon": null,
+   "de_xuat": "Thêm vào callout: tên mục chỉ cho bạn chỗ để kiểm, không phải bằng chứng; khi thử, mở đúng mục đó ra xem câu trả lời có nằm ở đó không. Đổi \"cách duy nhất\" thành \"cách nhanh nhất\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].responses[2].text",
+   "quote": "công ty nào cũng cho nghỉ 12 ngày mỗi năm",
+   "loai": "ky-thuat",
+   "vi_sao": "Câu trả lời mẫu được chú thích \"(Không nguồn, con số tự nghĩ ra.)\", nhưng 12 ngày phép năm là mức tối thiểu theo Bộ luật Lao động 2019 cho công việc điều kiện bình thường. Lỗi thật của câu trả lời là lấy hiểu biết chung thay cho sổ tay (đúng lỗi \"thiếu phần một\" bài đang dạy), không phải bịa số; chú thích sai dạy người học rằng một con số có thật là bịa.",
+   "nguon": null,
+   "de_xuat": "Đổi chú thích thành \"(Không nguồn: con số lấy từ hiểu biết chung, không phải sổ tay của công ty)\" hoặc đổi con số thành một số không trùng luật.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].responses",
+   "quote": "Thường thì bạn chỉ cần báo trước cho quản lý là được",
+   "loai": "su-pham",
+   "vi_sao": "AiLabBlock chọn response đầu tiên có mọi requires đều \"good\", nếu không thì lấy response cuối. Chọn đúng \"scope\" và \"unknown\" nhưng sai \"cite\" sẽ rơi vào response cuối, là câu trả lời kể theo thông lệ và bịa số, trái với hai lựa chọn đúng người học vừa chọn. Phản hồi mô phỏng không khớp lựa chọn ở vài tổ hợp.",
+   "nguon": null,
+   "de_xuat": "Thêm response cho tổ hợp [scope, unknown] (trả lời đúng, có \"không thấy\", nhưng không có tên mục) và [unknown] trước response mặc định.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[2]",
+   "quote": "Nếu không, trợ lý thường cố trả lời cho đủ câu thay vì dừng lại",
+   "loai": "quiz",
+   "vi_sao": "Câu \"Vì sao...\" có ba nhiễu đều mở đầu \"Vì\", chỉ đáp án đúng thì không: lộ đáp án qua hình thức. Lời giải nói \"Hai lý do còn lại là bịa\" trong khi có ba nhiễu, và nhiễu \"không có khái niệm không biết nên phải được lập trình thêm vào\" không được giải thích vì sao sai.",
+   "nguon": null,
+   "de_xuat": "Cho đáp án mở đầu bằng \"Vì\"; sửa lời giải thành ba lý do và nói vì sao \"phải lập trình thêm\" sai (lời dặn đã đủ, không cần lập trình).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Thiếu phần nào, trợ lý mở ra một lỗ hổng tương ứng.",
+   "loai": "su-pham",
+   "vi_sao": "Vì sao trợ lý \"cố bịa cho đủ câu\" khi không được phép nói không biết, tức mô hình sinh chữ tiếp theo nghe hợp lý, chỉ xuất hiện trong lời giải quiz[2], không có trong thân bài. Thân bài chỉ nêu ba phần và lỗ hổng tương ứng, không giải thích cơ chế; cũng không nói giới hạn: lời dặn giảm chứ không loại bỏ hẳn bịa.",
+   "nguon": null,
+   "de_xuat": "Đưa một paragraph cơ chế vào thân bài ngay sau list, và một câu giới hạn: kể cả có lời dặn ba phần vẫn phải thử bằng câu ngoài tài liệu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[2]",
+   "quote": "Câu trả lời có thể làm trợ lý tốn nhiều sức hơn cho các lần sau",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu vô lý, như quiz[0].options[3] \"bằng đúng giọng của trưởng phòng\" và quiz[2].options[3] \"từ chối mọi câu hỏi khi chưa được dặn\"; không phải sai lầm người học thật sự mắc (AGENTS.md luật 3).",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Câu trả lời có thể đúng nhưng diễn đạt khác tài liệu nên người hỏi hiểu sai\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[1]",
+   "quote": "Thêm: trả lời thật tự tin để người hỏi không thấy mình thiếu thông tin gì cả hết",
+   "loai": "bien-tap",
+   "vi_sao": "\"gì cả hết\" là độn chữ, tiếng Việt không tự nhiên (có vẻ thêm để kéo dài phương án).",
+   "nguon": null,
+   "de_xuat": "Viết \"Thêm: trả lời thật tự tin để người hỏi không thấy thiếu thông tin\".",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Ba phần của lời dặn",
+   "loai": "su-pham",
+   "vi_sao": "Thân bài hiển thị chỉ có một heading dạng nhãn; ẩn dụ thủ thư nằm trong feynman bị gập xuống cuối trang.",
+   "nguon": null,
+   "de_xuat": "Thêm heading dạng mệnh đề, ví dụ \"Thiếu một phần là mở một lỗ hổng\", \"Tên mục là chỗ để kiểm, không phải bằng chứng\".",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "công ty nào cũng cho nghỉ 12 ngày mỗi năm — đối chiếu Điều 113 Bộ luật Lao động 2019 (12 ngày làm việc/năm cho công việc điều kiện bình thường) để sửa chú thích \"con số tự nghĩ ra\"."
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Lời dặn ba phần được gắn trực tiếp với ba lỗi cụ thể, và aiLab cho thấy rõ câu trả lời đổi thế nào khi thiếu từng phần.",
+ "giong_van": "Rõ, câu ngắn, giọng đồng nghiệp; vài phương án độn chữ và thân bài thiếu heading dẫn lập luận."
+}

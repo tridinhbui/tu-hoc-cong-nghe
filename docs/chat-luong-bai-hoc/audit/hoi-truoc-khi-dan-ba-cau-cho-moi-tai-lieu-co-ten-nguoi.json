@@ -1,0 +1,87 @@
+{
+  "slug": "hoi-truoc-khi-dan-ba-cau-cho-moi-tai-lieu-co-ten-nguoi",
+  "id": 2702,
+  "unit": "L152-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "AI chỉ cần nội dung, không cần biết khách là ai, nên thay tên bằng nhãn chung vẫn giữ nguyên nghĩa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài trình bày việc thay tên bằng \"Khách A\" như đủ để làm mờ (quiz[1], keyTakeaways[2], nhánh good của scenario) mà không nhắc rằng email/đánh giá còn chi tiết khác nhận ra người (số đơn, địa chỉ, chức danh, dự án). Điều đó đi ngược thông điệp chính của bài liền trước \"Bỏ tên vẫn nhận ra người\"; practicePrompt làm đúng hơn (thay cả tên lẫn địa chỉ) nhưng không nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[5] hoặc explanation: thay tên và mọi chi tiết đủ để nhận ra (địa chỉ, số điện thoại, mã đơn, chức danh duy nhất), rồi mới dán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Câu một: cần gì? Nếu chỉ cần sửa văn phong hay đặt tiêu đề thì không cần nội dung thật",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao dán là rủi ro (dữ liệu nằm trên máy chủ nhà cung cấp, có thể được lưu, dùng để huấn luyện hoặc được người xem xét tuỳ điều khoản) không được giải thích, chỉ nêu \"dữ liệu đã rời công ty\". Ba câu hỏi được lặp lại liên tiếp ở paragraph, list và flow (sections[5]–[7]), cộng feynman, diagram, summary, keyTakeaways, closing — cùng một ý ở chín chỗ.",
+      "nguon": null,
+      "de_xuat": "Thay list sections[6] bằng một đoạn giải thích dữ liệu đi đâu sau khi dán và vì sao \"công cụ đã duyệt\" khác \"công cụ cá nhân\" (hợp đồng, chế độ không huấn luyện, nơi lưu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Tài liệu này được viết bằng ngôn ngữ nào",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của quiz[0] (ngôn ngữ, số trang, phòng tạo) không phải sai lầm người học mắc (AGENTS.md luật 3), nên câu chỉ hỏi lại tên câu hỏi thứ hai. quiz[1].options[2] (\"AI không bao giờ xử lý được tên khách\") và quiz[2].options[2] (\"chọn kết quả nào ngắn hơn để gửi sếp\") cùng dạng.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu nhầm giữa ba câu hỏi, vd. \"Công cụ có được phép không\" (câu ba, đúng nhưng không trả lời việc làm mờ) hoặc \"Mình có cần AI làm gì không\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Công ty có công cụ AI đã được duyệt cho tài liệu nội bộ",
+      "loai": "quiz",
+      "vi_sao": "Câu ba của chính bài là \"được phép cho loại dữ liệu này\", nhưng câu hỏi coi \"duyệt cho tài liệu nội bộ\" là đủ cho dữ liệu cá nhân. Một người hiểu bài có thể phân vân: duyệt cho tài liệu nội bộ chưa chắc bao gồm dữ liệu nhân sự nhạy cảm.",
+      "nguon": null,
+      "de_xuat": "Sửa thân câu thành \"đã được duyệt cho dữ liệu nội bộ, kể cả dữ liệu khách và nhân viên\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ba câu hỏi, từng câu một",
+      "loai": "bien-tap",
+      "vi_sao": "Hai heading là nhãn và theo cùng khuôn \"Khoảnh khắc: ...\" với hai bài trước; closing nối sang bài sau bằng câu mơ hồ \"các nguyên tắc chung gói gọn trên một trang\".",
+      "nguon": null,
+      "de_xuat": "Heading dạng mệnh đề, vd. \"Câu khó nhất là câu ba, vì nó cần người khác trả lời\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Ngày mai bạn sẽ được hỏi tài liệu nào đổi kết quả.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hứa một câu hỏi ngày mai mà bài không gắn với khối hay cơ chế nhắc lại nào; cùng câu khuôn ở bài 1 của chặng.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu hoặc thay bằng việc ghi kết quả ra giấy nhớ.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tach-ten-so-dien-thoai-ma-khach-du-lieu-nao-ghep-lai-duoc",
+      "noi_dung": "Bài kia dạy \"xoá cột họ tên chưa biến bảng thành vô danh\"; bài này dạy thay tên bằng \"Khách A\" là đủ để nhờ AI (quiz[1], keyTakeaways[2]) mà không nhắc các chi tiết còn lại."
+    }
+  ],
+  "diem_manh": "aiLab spotError (AI bịa mức phạt 50 triệu và câu \"tắt lịch sử là được\") và scenario có nhánh \"từ chối hẳn\" cũng là kết cục xấu, dạy cân bằng giữa an toàn và làm được việc.",
+  "giong_van": "Ngắn, thực tế, nhưng ba câu hỏi bị nhắc lại gần nguyên văn ở chín chỗ nên bài đọc như một khẩu hiệu được lặp."
+}

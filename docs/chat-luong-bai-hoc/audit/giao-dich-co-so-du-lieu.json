@@ -1,0 +1,138 @@
+{
+  "slug": "giao-dich-co-so-du-lieu",
+  "id": 286,
+  "unit": "L024-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[12].text",
+      "quote": "Cách phòng hiệu quả nhất là luôn khoá các bảng theo cùng MỘT thứ tự ở mọi nơi trong mã.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bế tắc thường xảy ra giữa các HÀNG trong cùng một bảng, và chính ví dụ của bài là trường hợp đó: chuyển A→B và B→A đồng thời cùng UPDATE bảng tài khoản nhưng khoá hai hàng theo thứ tự ngược nhau. \"Khoá các bảng theo cùng thứ tự\" không ngăn được bế tắc này; quy tắc đúng là lấy khoá các tài nguyên (hàng) theo một thứ tự toàn cục, ví dụ theo id tăng dần. Câu lặp lại ở quiz[3].explanation và keyTakeaways[4].",
+      "nguon": null,
+      "de_xuat": "Viết \"luôn khoá các hàng/bảng theo cùng một thứ tự - với chuyển tiền là cập nhật tài khoản có id nhỏ trước\", sửa đồng bộ ở quiz[3].explanation, keyTakeaways[4] và practicePrompt.options[0].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "rà lại xem mã có khoá các bảng theo nhiều thứ tự khác nhau không",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án đúng của câu luyện tập lặp lại cùng sự đơn giản hoá: rà thứ tự khoá theo bảng sẽ không thấy bế tắc giữa hai lượt chuyển tiền ngược chiều trên cùng một bảng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"khoá các hàng theo nhiều thứ tự khác nhau\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].solution",
+      "quote": "db.execute(\"BEGIN\")",
+      "loai": "ma",
+      "vi_sao": "Bài tập qua được mà không dùng giao dịch: thêm một SELECT kiểm tra tài khoản đích tồn tại trước khi trừ tiền vào starter (không BEGIN/ROLLBACK) cho ra đúng expectedOutput - đã chạy. Lý do: lỗi CHECK ở lượt thứ ba xảy ra ngay ở bước trừ nên không để lại gì dở dang, chỉ lượt thứ hai cần hoàn tác. Cách \"kiểm trước rồi làm\" lại chính là cách bài muốn người học bỏ (chương trình vẫn có thể chết giữa hai bước).",
+      "nguon": null,
+      "de_xuat": "Thêm một ca mà lỗi xảy ra ở BƯỚC HAI sau khi bước một đã thành công và không kiểm trước được, ví dụ tài khoản đích có ràng buộc so_du <= hạn mức, để chỉ ROLLBACK mới cho ra số dư đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Tính bền vững chính là thứ phân biệt cơ sở dữ liệu với tệp. Ghi tệp thì hệ điều hành có thể còn giữ dữ liệu trong bộ đệm, và mất điện là mất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phát biểu tuyệt đối: chương trình ghi tệp cũng gọi được fsync để ép xuống đĩa, và SQLite (bài đang dùng) chính là một tệp. Thứ cơ sở dữ liệu cho thêm là nhật ký + fsync trước khi báo xác nhận được làm sẵn và đúng, không phải tệp thì không bền được. quiz[4] hỏi đúng câu tuyệt đối này.",
+      "nguon": null,
+      "de_xuat": "Viết \"Ghi tệp thông thường thì hệ điều hành có thể còn giữ dữ liệu trong bộ đệm... muốn bền phải tự gọi fsync và tự lo ghi dở; cơ sở dữ liệu làm sẵn việc đó\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].right.text",
+      "quote": "Đổi lại bạn có thể đọc phải dữ liệu đọc hai lần ra hai kết quả khác nhau trong cùng một giao dịch.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu bị lặp chữ, khó hiểu (\"đọc phải dữ liệu đọc hai lần ra...\"). Ngoài ra phần cô lập chỉ nêu đánh đổi mà không gọi tên hiện tượng (đọc bẩn, đọc không lặp lại, bóng ma) hay mức nào (READ COMMITTED, REPEATABLE READ, SERIALIZABLE), nên câu \"mức mặc định khác nhau\" không có gì để người học tra.",
+      "nguon": null,
+      "de_xuat": "Viết \"bạn có thể đọc cùng một hàng hai lần trong một giao dịch và ra hai giá trị khác nhau (non-repeatable read)\" và kể tên ba mức chuẩn kèm mặc định của PostgreSQL/MySQL/SQLite.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Cô lập: giao dịch này không nhìn thấy trạng thái dở dang của giao dịch kia.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng ở các mức từ READ COMMITTED trở lên; READ UNCOMMITTED cho phép đọc bẩn. Phần so sánh ngay sau nói cô lập có mức nhưng không sửa lại câu tuyệt đối này.",
+      "nguon": null,
+      "de_xuat": "Thêm \"ở các mức cô lập thông dụng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một sai lầm hay gặp: mở giao dịch, rồi gọi một dịch vụ ngoài bên trong nó, rồi mới xác nhận.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn sections[11], quiz[2].explanation, keyTakeaways[3], summary.commonMistake và application.secondary; tương tự đoạn bền vững chép nguyên vào quiz[4].explanation và đoạn bế tắc chép nguyên vào quiz[3].explanation. realWorldExample không phải ví dụ thật mà là một câu lặp.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một sự cố cụ thể (ví dụ gọi cổng thanh toán trong giao dịch giữ khoá hàng tồn kho) và viết lại các quiz explanation để thêm điều thân bài chưa nói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Vấn đề",
+      "loai": "su-pham",
+      "vi_sao": "Heading nhãn; dàn ý heading đọc riêng là \"Vấn đề → Bốn tính chất → Cô lập là một đánh đổi → Hai lỗi vận hành\". Bài không có khối mã mẫu BEGIN/COMMIT/ROLLBACK trong thân; cú pháp và nghĩa của isolation_level=None chỉ xuất hiện ở hint bài tập.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (\"Hai câu lệnh không biết chúng thuộc về nhau\") và thêm cú pháp BEGIN…COMMIT/ROLLBACK vào paragraph hoặc caption.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Tính nguyên tử của giao dịch nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã Python/SQL nhưng không câu quiz nào đọc mã; ba trong năm câu hỏi định nghĩa (nguyên tử, mức cô lập, bế tắc là gì).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đọc mã: đoạn chuyển tiền không BEGIN, lỗi ở bước hai - hỏi số dư cuối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[13] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như thiết kế: số dư cuối [(1, 200), (2, 300)]."
+    },
+    {
+      "where": "sections[13] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput, thông báo CHECK là \"CHECK constraint failed: so_du >= 0\" trên SQLite 3.50.4."
+    },
+    {
+      "where": "sections[13] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Biến thể: starter + SELECT kiểm tra tài khoản đích trước khi trừ, không BEGIN/ROLLBACK - cũng in đúng expectedOutput (qua được mà không dùng giao dịch)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow mất điện giữa chừng giải thích từng bước khôi phục bằng nhật ký, và sim ROLLBACK cho người học thấy tận mắt thay đổi tạm biến mất.",
+  "giong_van": "Rõ và tự nhiên, nhưng nhiều đoạn lặp nguyên văn giữa thân bài, quiz và các trường tóm tắt, và một câu ở phần cô lập bị rối chữ."
+}

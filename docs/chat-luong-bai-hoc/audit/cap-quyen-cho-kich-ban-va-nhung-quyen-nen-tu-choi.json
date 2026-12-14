@@ -1,0 +1,110 @@
+{
+  "slug": "cap-quyen-cho-kich-ban-va-nhung-quyen-nen-tu-choi",
+  "id": 2452,
+  "unit": "L127-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Sau khi quyền xin khớp với việc cần làm và đã thử trên bản sao",
+      "loai": "dap-an",
+      "vi_sao": "Không thực hiện được: muốn thử kịch bản trên bản sao thì phải cấp quyền cho kịch bản trong bản sao trước — Apps Script không chạy dịch vụ cần quyền khi chưa uỷ quyền. Đáp án mâu thuẫn với chính flow của bài (\"Cấp rồi thử trên bản sao\") và diagram (\"Cấp đúng quyền còn lại và thử trên bản sao\"). Trong khi đó nhiễu \"Ngay lần đầu, để kịch bản chạy thử và biết nó cần quyền gì\" lại gần đúng: chính lần chạy đầu làm hiện hộp thoại mà bài dạy đọc, và bạn vẫn có thể huỷ.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành \"Khi quyền xin khớp với việc cần làm, và cấp trên bản sao trước bảng thật\"; sửa nhiễu thành \"Ngay khi hộp thoại hiện ra, vì Google đã kiểm kịch bản\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Hai chú thích @AllFiles và @ReadOnlyMail không phải cách giới hạn đó",
+      "loai": "quiz",
+      "vi_sao": "Câu này ngụ ý @AllFiles và @ReadOnlyMail có tồn tại; thực tế Apps Script không có hai chú thích đó (chỉ có @OnlyCurrentDoc và @NotOnlyCurrentDoc). Ba nhiễu là tên bịa, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Lời giải nói rõ ba tên kia không tồn tại; thay một nhiễu bằng nhầm lẫn thật như \"@NotOnlyCurrentDoc ở đầu tệp\" hoặc \"Chia sẻ bảng ở chế độ chỉ xem\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Nhờ AI thêm chú thích @OnlyCurrentDoc ở đầu tệp để hộp thoại chỉ xin quyền với tệp đang dùng.",
+      "loai": "ky-thuat",
+      "vi_sao": "@OnlyCurrentDoc chỉ thu hẹp quyền Sheets/Docs/Slides/Forms về tệp chứa kịch bản (và chỉ có tác dụng với kịch bản gắn vào tệp); nó không gỡ quyền Gmail, Drive hay gọi ra ngoài nếu mã dùng tới chúng. Câu \"chỉ xin quyền với tệp đang dùng\" quá rộng; scenario s2 đúng là phải gỡ thêm đoạn đọc thư.",
+      "nguon": null,
+      "de_xuat": "Viết: \"...để quyền với bảng tính thu về đúng tệp này; quyền thư hay Drive chỉ mất khi gỡ đoạn mã dùng tới chúng.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Từ chối mọi quyền thì kịch bản không chạy được.",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài coi hộp thoại là đồng ý hết hoặc dừng. Từ 2025 Google đưa đồng ý theo từng quyền (granular consent) vào Apps Script: người dùng bỏ chọn từng quyền và kịch bản chỉ lỗi ở đoạn cần quyền bị từ chối. Đúng chủ đề của tiêu đề \"quyền nào nên từ chối\" mà bài không nhắc. Chưa tra được phạm vi triển khai hiện tại.",
+      "nguon": null,
+      "de_xuat": "Tra tài liệu Apps Script hiện hành; nếu đúng, thêm một câu vào paragraph: bỏ chọn quyền thừa ngay trong hộp thoại được, nhưng sửa mã cho khỏi xin vẫn là cách sạch.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "khi kịch bản cần quyền thì một hộp thoại xin phép hiện ra lúc chạy",
+      "loai": "su-pham",
+      "vi_sao": "Với kịch bản tự viết trong tài khoản cá nhân, trước danh sách quyền người học thường gặp màn hình \"Google chưa xác minh ứng dụng này\" và phải bấm Nâng cao để đi tiếp. Bài không nhắc, nên người học gặp cảnh báo đó sẽ không biết khi nào nó là bình thường (kịch bản của mình) và khi nào là dấu hiệu nguy hiểm (kịch bản người lạ gửi).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: kịch bản của chính bạn sẽ hiện cảnh báo chưa xác minh; chỉ đi tiếp khi bạn biết mã đến từ đâu và đã đọc nó.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đọc hộp thoại như đọc danh sách xin chìa",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và không có khối code nào, kể cả dòng /** @OnlyCurrentDoc */ mà bài dạy thêm vào; người học không thấy chú thích đó đặt ở đâu, viết thế nào. list cuối chép lại flow rồi đứng liền closing.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code hai-ba dòng cho thấy /** @OnlyCurrentDoc */ ở đầu tệp, caption nói nó thu hẹp gì và không thu hẹp gì; thêm heading trước comparison; thay list bằng paragraph về thu hồi quyền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tài liệu chính thức của Apps Script cho biết khi kịch bản cần được cấp quyền",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample chỉ trích tài liệu, gần trùng nguyên câu với paragraph sections[3] (\"Tài liệu chính thức của Apps Script nói rằng khi kịch bản cần quyền...\"), không phải một tình huống thật; lặp ý và không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành tình huống: một kịch bản ghi ngày xin quyền Gmail vì AI để sót hàm gửi thư không dùng, gỡ hàm đó thì quyền biến mất khỏi hộp thoại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong câu hỏi; đã kiểm JSON hợp lệ bằng python3 -m json.tool."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Từ chối mọi quyền thì kịch bản không chạy được. — Apps Script hiện (2026-11) có cho bỏ chọn từng quyền trong hộp thoại đồng ý (granular OAuth consent) không, áp dụng cho loại kịch bản nào?",
+    "khi kịch bản cần quyền thì một hộp thoại xin phép hiện ra lúc chạy — kịch bản tự viết trong tài khoản cá nhân có còn hiện màn hình \"Google chưa xác minh ứng dụng này\" trước danh sách quyền không?",
+    "Thu hồi quyền trong phần quản lý quyền truy cập của tài khoản Google — tên mục hiện tại trong myaccount.google.com (Ứng dụng và dịch vụ bên thứ ba / Kết nối) là gì?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so chìa cổng và chìa két cùng chú thích @OnlyCurrentDoc có thật cho người học một hành động cụ thể để thu hẹp quyền.",
+  "giong_van": "Giọng gần gũi, câu ngắn; nhưng ít heading, lặp ý giữa flow, list và keyTakeaways, và thiếu ảnh thật của chú thích trong mã."
+}

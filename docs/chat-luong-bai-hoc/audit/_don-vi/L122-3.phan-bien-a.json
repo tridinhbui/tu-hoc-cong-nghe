@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "thu-hai-cong-cu-cung-mot-viec-va-so-ket-qua-cach-nhau",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép tính ghi kèm phương án nhiễu sai thật: B = 2+2+1+2 = 7; bỏ sót điểm 'ngắn gọn' (2) thì còn 5, không phải 6. Con số 6 chỉ ra nếu bỏ sót điểm 'giọng phù hợp' (1). Tuy vậy phương án vẫn là nhiễu sai (B thật là 7), khoá correct: 0 đúng ('A 5, B 7'), nên không ai bị chấm sai. Đây là vi phạm quy tắc 3 (nhiễu phải mang đúng phép tính sinh ra nó), không phải lỗi khoá đáp án, nên Critical là thổi phồng.",
+    "bang_chung": "python3: B=[2,2,1,2]; sum(B)=7; sum(B[:3])=5 (bỏ ngắn gọn); sum(B)-B[2]=6 (bỏ giọng phù hợp). quiz[2].correct=0 = 'A được 5 điểm, B được 7 điểm'."
+  },
+  {
+    "slug": "thu-hai-cong-cu-cung-mot-viec-va-so-ket-qua-cach-nhau",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải tự tính ngay trước đó 'B: 2 + 2 + 1 + 2 = 7' rồi viết 'B được 6 bỏ sót 2 điểm của tiêu chí ngắn gọn' - 7 − 2 = 5, tự mâu thuẫn trong cùng đoạn. Phần lời giải cho đáp án đúng (A=5, B=7) và kết luận về điểm 0 vẫn đúng, nên người học không bị dạy sai đáp án; mức hợp lý là Medium, cùng một lỗi với options[3].",
+    "bang_chung": "explanation: 'B: 2 + 2 + 1 + 2 = 7 ... Đáp án B được 6 bỏ sót 2 điểm của tiêu chí ngắn gọn'; python3: 7-2=5."
+  },
+  {
+    "slug": "dung-du-lieu-that-hay-du-lieu-gia-khi-thu",
+    "where": "openingQuestion",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn nội bộ có thật: câu mở đầu đặt điều kiện 'công cụ chưa được công ty duyệt' và khoá đáp án 'Tạo bản giả', kịch bản sections[4] cũng đi từ s1 'Công cụ chưa được công ty duyệt' qua bản giả tới ending good 'quyết định dùng công cụ làm bản nháp' mà không có bước hỏi IT; trong khi flow bước 5 'Thử với công cụ được phép dùng' và callout sections[7] 'Dù bản giả sạch đến đâu, vẫn hỏi IT...' nói ngược lại. Giảm nhẹ: explanation của câu mở đầu có nhắc 'phải hỏi IT chứ không đoán' (dù chỉ về chuyện lưu dữ liệu), câu mở đầu chỉ là câu hình thành và bản giả là phương án ít tệ nhất trong bốn, quiz[3] chấm đúng điều cần hỏi IT. Ý phụ về 'kiểu câu điều khoản' làm lộ điều khoản thương mại là hợp lý nhưng suy luận, bài chỉ liệt kê che tên, số tiền, ngày, địa chỉ, mã số. High là hơi nặng.",
+    "bang_chung": "sections[4].nodes.s1: 'Công cụ chưa được công ty duyệt.' -> good: 'quyết định dùng công cụ làm bản nháp'; sections[5].steps[4].label: 'Thử với công cụ được phép dùng'; sections[7].text: 'Dù bản giả sạch đến đâu, vẫn hỏi IT hoặc bộ phận bảo mật'."
+  },
+  {
+    "slug": "thu-chi-tiet-bang-cau-hoi-co-dap-an-biet-truoc",
+    "where": "sections[5].parts[1].options[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án 'good' nêu đúng chuỗi đáp án mong đợi ('tài liệu không nêu') ngay trong câu hỏi thử, trái với flow sections[4] bước 2 'không gợi ý đáp án trong câu hỏi' và làm yếu phép đo mà paragraph sections[3] mô tả ('kiểm xem công cụ dám nói tài liệu không nêu hay sẽ bịa'). Khi đã được bảo trả lời như vậy, câu 'không nêu' không còn là bằng chứng công cụ tự không bịa, và đồng nghiệp dùng thật sẽ không thêm câu đó - cùng lý lẽ 'bản quá sạch thì thử không đúng' của bài trước. Câu hỏi trần (bị đánh xấu) mới đo được điều callout gọi là dấu hiệu tốt, nên người hiểu bài bảo vệ được nó. Giảm nhẹ: cho phép nói 'không biết' là thực hành tốt khi DÙNG công cụ, và đây là khối thực hành hình thành không vào điểm quiz; nên Medium chứ không High.",
+    "bang_chung": "sections[4].steps[1].detail: 'Hỏi lần lượt, không gợi ý đáp án trong câu hỏi.'; sections[5].parts[1].options[0].feedback: 'Không cho phép nói không có nên công cụ dễ đoán'; sections[8]: 'Công cụ dám nói tài liệu không nêu là dấu hiệu tốt'."
+  }
+]

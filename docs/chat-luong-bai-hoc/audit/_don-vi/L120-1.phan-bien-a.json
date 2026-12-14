@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "chup-danh-thiep-va-bien-nhan-thanh-danh-sach",
+    "where": "quiz[0].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi hành vi mặc định khi CHƯA dặn. Bài dạy nhất quán rằng mặc định AI lấp chỗ thiếu bằng giá trị nghe hợp lý, và toàn bộ lời khuyên của bài (dặn ghi KHÔNG ĐỌC ĐƯỢC) chỉ có nghĩa vì hành vi để trống/ghi chú KHÔNG phải mặc định. Nên 'Bỏ trống ô và viết chú thích' là đúng loại hiểu lầm (tưởng AI tự thận trọng), không phải đáp án bảo vệ được bằng nội dung bài. Bằng chứng người audit đưa từ bài cùng chặng bị đọc thiếu ngữ cảnh: ở chup-bang-trang-sau-hop-thanh-viec-can-lam, AI ghi 'không đọc rõ' là SAU KHI được dặn (bước flow 'Nhờ AI chép': dặn chữ không đọc ra thì ghi 'không đọc rõ'), và chính bài đó nói 'Khi một ô trống trong nguồn, AI có xu hướng điền cho đủ' - nhất quán với đáp án khoá, không mâu thuẫn. Phần còn lại có thật nhưng nhỏ: explanation không bác riêng phương án 2, và 'Có thể' trong đáp án hơi lệch với 'thường' trong câu hỏi; đó là chuyện trau chuốt lời giải, không phải khoá sai hay câu hai đáp án.",
+    "bang_chung": "lib/lessons-data/chup-danh-thiep-va-bien-nhan-thanh-danh-sach.json: explanation mở bài 'khi không đọc ra, AI có xu hướng viết một giá trị nghe hợp lý thay vì nói là không đọc được'; feynman row 'Chữ mờ hay chói' -> 'Có thể điền số nghe hợp lý'; editor segment 'AI điền một dãy số trông hợp lệ thay vì báo là không đọc được'. lib/lessons-data/chup-bang-trang-sau-hop-thanh-viec-can-lam.json: flow 'Dặn ô không ghi trên bảng thì để trống, chữ không đọc ra thì ghi không đọc rõ'; quiz explanation 'Khi một ô trống trong nguồn, AI có xu hướng điền cho đủ'. Không có mã/phép tính nào liên quan; thư mục verify-run/L120-1-a/ không tồn tại."
+  }
+]

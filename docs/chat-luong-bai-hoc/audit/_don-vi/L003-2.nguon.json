@@ -1,0 +1,25 @@
+{
+  "unit": "L003-2",
+  "claims": [
+    {
+      "slug": "kho-ma-chung-hay-tach",
+      "where": "realWorldExample.description",
+      "quote": "Có những công ty rất lớn dùng một kho duy nhất cho toàn bộ mã, và những công ty cùng quy mô dùng hàng nghìn kho tách.",
+      "claim": "Có công ty rất lớn dùng một kho mã duy nhất (monorepo), và công ty cùng quy mô dùng hàng nghìn kho tách (polyrepo).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://research.google/pubs/why-google-stores-billions-of-lines-of-code-in-a-single-repository/",
+          "trich": "Google's monolithic repository provides a common source of truth (Potvin & Levenberg, 2016)"
+        },
+        {
+          "url": "https://engineering.fb.com/2022/11/15/open-source/sapling-source-control-scalable/",
+          "trich": "primarily used for our large monolithic repository (or monorepo, for short)"
+        }
+      ],
+      "de_xuat": "Giữ câu viết chung (không nêu tên công ty) là an toàn. Nếu muốn nêu ví dụ: vế monorepo có nguồn chính thức (Google 2016, Meta 2022). Vế 'hàng nghìn kho tách ở công ty cùng quy mô' cần một nguồn chính thức (ví dụ blog kỹ thuật của Amazon hoặc Netflix) trước khi gắn tên; nếu không tìm được, có thể đổi thành 'nhiều công ty lớn khác chia mã thành rất nhiều kho riêng' để bỏ con số 'hàng nghìn'.",
+      "ghi_chu": "Vế thứ nhất ĐÃ xác minh: Google (bài research.google, 2016) và Meta (engineering.fb.com, 11/2022) đều mô tả một monorepo lớn. Nguồn Google là từ 2016; không tìm được nguồn 2026 khẳng định lại, nhưng không thấy dấu hiệu đã thay đổi. Vế thứ hai (công ty cùng quy mô dùng hàng nghìn kho tách) CHƯA xác minh: hết hạn mức tìm kiếm của lượt chạy (giới hạn WebSearch chung), bài blog Netflix về distributed repositories trả 403 ở cả netflixtechblog.com và medium.com. Không hạ thành sai vì đây là nhận định phổ biến (Amazon, Netflix thường được nêu làm ví dụ polyrepo) nhưng chưa có trích dẫn chính thức trong phiên này."
+    }
+  ]
+}

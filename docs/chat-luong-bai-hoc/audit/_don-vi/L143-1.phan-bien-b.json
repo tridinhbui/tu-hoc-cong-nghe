@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "dat-cau-bot-khong-biet-thi-noi-khong-biet",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Nếu không được dặn, nó hiếm khi tự nhận là không biết' là khẳng định chung cho mọi bot, không kèm điều kiện nào. Thân bài cũng nhắc lại ý này (callout 'Không biết là hành vi bạn phải dạy', đoạn 'nếu không có chỉ dẫn, nó nghiêng về câu trơn tru'). Nguồn chính thống của OpenAI cho thấy hành vi này khác hẳn giữa các mô hình: o4-mini gần như không bao giờ từ chối trả lời (1%), nhưng gpt-5-thinking-mini, cũng không được dặn gì riêng, từ chối 52% số câu trên SimpleQA. Như vậy 'hiếm khi nhận' không đúng với các mô hình trợ lý hiện nay. Hơn nữa, tình huống của bài có tài liệu shop nằm sẵn trong ngữ cảnh (sơ đồ: 'Bot tìm trong tài liệu và không thấy'). Khi đó trả lời theo kiểu openingOptions[1] 'tài liệu không có thông tin này' là hành vi hợp lý và hay gặp, nên đáp án được chấm đúng là 'nhiều khả năng nhất' bot sẽ bịa thì chưa chắc đã đúng. Dù vậy, lỗi này không đáng mức High: bịa vẫn thật sự xảy ra (OpenAI viết là mô hình 'được khuyến khích đoán'), và lời khuyên chính của bài (viết rõ nguồn, cách xử lý khi không thấy, lối ra cho khách) vẫn đúng và có ích. Lỗi nằm ở chỗ khái quát quá tay và ở cách chấm câu mở đầu, không phải ở kỹ năng bài dạy. Nên sửa bằng cách nói giảm, ví dụ 'thường vẫn có thể đoán' hoặc 'không đảm bảo sẽ tự nhận', và viết lại câu mở đầu thành 'rủi ro lớn nhất là gì' thay vì 'nhiều khả năng nhất'. Không tìm thêm được nguồn đo riêng trường hợp có tài liệu trong ngữ cảnh, vì đã hết lượt tìm web.",
+    "bang_chung": "https://openai.com/index/why-language-models-hallucinate/ - abstention SimpleQA: gpt-5-thinking-mini 52%, o4-mini 1%; models 'encouraged to guess rather than say I don't know'. Bài: lib/lessons-data/dat-cau-bot-khong-biet-thi-noi-khong-biet.json, explanation + correctOption 0 + diagram[1] 'Bot tìm trong tài liệu và không thấy'."
+  }
+]

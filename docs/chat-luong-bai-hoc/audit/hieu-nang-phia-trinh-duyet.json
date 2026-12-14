@@ -1,0 +1,124 @@
+{
+  "slug": "hieu-nang-phia-trinh-duyet",
+  "id": 156,
+  "unit": "L010-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba nguyên nhân còn lại có thật",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn (\"Vì sao đo hiệu năng giao diện trên máy phát triển cho kết quả lệch?\"), và lời giải tự nhận ba nhiễu (chế độ gỡ lỗi, mã chưa nén, cache sẵn) đều là nguyên nhân thật. Người hiểu bài chọn bất kỳ phương án nào cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Nguyên nhân nào không sửa được bằng cách đo trên bản dựng thật với cache trống?\" (giữ lời giải hiện có), hoặc thay ba nhiễu bằng nguyên nhân sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Tối ưu thuật toán có giúp",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Cách xử lý một tác vụ tính toán nặng ở phía trình duyệt là gì?\" không giới hạn, và lời giải thừa nhận nhiễu \"Tối ưu thuật toán\" có giúp; thực tế đó thường là việc nên làm đầu tiên. Nhiễu \"Chuyển ... về phía máy chủ\" cũng là cách làm chuẩn trong nhiều trường hợp (lọc/sắp xếp danh sách lớn).",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Cách nào giữ trang phản hồi được mà không phải đổi thuật toán hay thêm vòng đi về mạng?\", hoặc đổi nhiễu thành sai lầm thật như \"Bọc nó trong một Promise để chạy bất đồng bộ\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Trình duyệt chạy mã giao diện trên một luồng duy nhất, và luồng ấy cũng nhận thao tác của người dùng và vẽ lại màn hình.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình đơn giản hoá không báo trước: trình duyệt hiện đại có compositor thread nên cuộn trang và animation transform/opacity vẫn mượt khi luồng chính bận; feynman lại ghi luồng chính lo cả \"cuộn\". Người học sẽ đoán sai triệu chứng khi chỉ bấm bị đơ mà cuộn vẫn mượt.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: cuộn và một số hiệu ứng chạy trên luồng riêng (compositor), nên trang có thể cuộn mượt mà bấm vẫn không ăn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "nó không liên quan gì tới máy chủ hay tới đường truyền",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: với trang dựng sẵn ở máy chủ, nội dung hiện nhanh nhưng nút chưa bấm được cho tới khi gói JavaScript tải xong qua mạng và hydrate - chính chủ đề bài sau (\"lượng mã phải tải về\").",
+      "nguon": null,
+      "de_xuat": "Viết \"thường không phải do máy chủ trả dữ liệu chậm\", và nhắc rằng mã chưa tải xong cũng làm nút chưa phản hồi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Khoảng năm mươi mili giây, vì quá đó người dùng bắt đầu cảm nhận",
+      "loai": "su-pham",
+      "vi_sao": "Lý do của ngưỡng 50 ms không được dạy ở thân bài (chỉ xuất hiện như con số trong exercise và application), và lý do ghi trong đáp án không chính xác: ngưỡng cảm nhận là khoảng 100 ms, 50 ms là ngân sách của một long task để thao tác đến giữa chừng vẫn được xử lý trong 100 ms. Nhiễu \"năm mili giây, tương ứng với một khung hình\" cũng mang phép tính sai (một khung hình ở 60 Hz ≈ 16,7 ms), nên không phải sai lầm thật.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[2] về long task 50 ms và ngân sách 100 ms; sửa nhiễu thành \"Khoảng 16 mili giây, tương ứng với một khung hình ở 60 Hz\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao trang có thể hiện nội dung nhanh mà vẫn cho cảm giác đơ?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise JavaScript nhưng không câu quiz nào đọc mã, dự đoán đầu ra hay tìm lỗi (chuẩn mục 5.1); quiz[0] còn lặp gần nguyên câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng câu đọc mã: cho mảng thời gian việc và ngân sách 50 ms, hỏi đoạn dài nhất bao nhiêu ms.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Thiết bị của bạn không phải thiết bị của họ",
+      "loai": "su-pham",
+      "vi_sao": "Danh sách cách chữa (chia nhỏ, luồng nền, tránh việc khi cuộn) nằm dưới heading về thiết bị, nên dàn ý heading không có bước \"chữa thế nào\"; luồng nền không được gọi tên (Web Worker) và không có mốc đo chuẩn nào được nêu (long task, INP, LCP).",
+      "nguon": null,
+      "de_xuat": "Thêm heading \"Chia nhỏ hoặc đẩy đi: hai cách trả lại luồng chính\" trước sections[6], gọi tên Web Worker và các chỉ số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Đội phát triển trên máy tính cao cấp với mạng nội bộ.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample lặp gần nguyên văn sections[5] (\"Đội phát triển ngồi trên máy cao cấp với mạng nội bộ\"); ý \"hiện ra không phải dùng được\" cũng lặp ở diagram, callout, keyTakeaways, quiz[4].explanation.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ có số đo thật (vd. cùng một trang trên điện thoại tầm trung chậm bao nhiêu lần).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In \"Số đoạn: 1 / Đoạn dài nhất: 155 ms / Tổng thời gian: 155 ms\" - trượt như mong muốn."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đoạn [20,15,10] [25] [30,10,5] [40]; in đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "bật chế độ giả lập thiết bị chậm gấp bốn lần - kiểm DevTools 2026-11 còn mức CPU throttling 4x không."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Feynman người pha chế duy nhất và exercise chia việc theo ngân sách 50 ms cho thấy đúng cơ chế: tổng thời gian không đổi, chỉ đoạn chặn dài nhất ngắn đi.",
+  "giong_van": "Câu ngắn, ví dụ gần gũi, nhưng thiếu thuật ngữ chuẩn (Web Worker, long task, INP) và có vài khẳng định tuyệt đối."
+}

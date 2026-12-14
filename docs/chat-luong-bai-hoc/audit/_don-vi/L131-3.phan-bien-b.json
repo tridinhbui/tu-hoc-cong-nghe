@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "gio-yen-tinh-khong-nhan-tin-ban-dem",
+    "where": "sections[4].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: đọc đúng chữ, bước 3 chỉ cho 'gửi ngay' khi tin KHÔNG nhạy cảm thời gian, bước 4 hoãn mọi tin ngoài khung, không có nhánh ngoại lệ. Mã xác thực lúc 22 giờ rơi vào bước 4 (bị hoãn), lúc 10 giờ không thuộc nhánh nào - ngược scenario s2->good và quiz[3]. Nhưng 'khối duy nhất mô tả cơ chế' là thổi phồng: comparison sections[7] ghi 'Mã xác thực là ngoại lệ', feynman sections[1] có hàng 'Việc gấp -> Tin ngoại lệ như mã xác thực', list bước 2 'Ghi ra loại tin được ngoại lệ', keyTakeaways[3] và summary.formula đều nêu ngoại lệ. Người học đọc cả bài khó cài sai; lỗi là sơ đồ mâu thuẫn với phần còn lại (và diagram cũng thiếu nhánh ngoại lệ), nên Medium chứ không High.",
+    "bang_chung": "lib/lessons-data/gio-yen-tinh-khong-nhan-tin-ban-dem.json: steps[2].detail '...tin không phải loại nhạy cảm về thời gian, gửi ngay'; steps[3].detail 'Xếp tin vào hàng chờ tới giờ mở khung'; sections[7].left.text 'Mã xác thực là ngoại lệ'; sections[1].rows[2] 'Tin ngoại lệ như mã xác thực'."
+  },
+  {
+    "slug": "tranh-bi-danh-dau-thu-rac-khi-gui-hang-loat",
+    "where": "explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu bị trích tự nó đúng: nó nói nội dung VÀ cách gửi là việc người học tự làm được ngay, không nói nội dung là nguyên nhân chính. Ngay câu trước của explanation đã liệt kê 'người gửi chưa được xác thực' là dấu hiệu; feynman ghi 'Cách qua cửa: Người gửi được xác thực'; flow sections[4] bước 4 'kiểm các yêu cầu với người gửi' (nên 'flow không có bước nào về nó' là sai); paragraph sections[5] định nghĩa xác thực và uy tín người gửi. Bốn phương án mở đầu không có phương án xác thực, nên đáp án là phương án đúng duy nhất. Yêu cầu Gmail cho người gửi số lượng lớn (DMARC, huỷ một chạm) áp cho >5.000 thư/ngày, không phải 100 thư; yêu cầu SPF hoặc DKIM cho mọi người gửi là có thật nhưng với 100 thư gửi qua dịch vụ thư/ESP thông thường thì phần này do nhà cung cấp lo. Bài 2587 (Chặng 59) là tình huống khác: công cụ mới gửi thay tên miền công ty, nên không mâu thuẫn rule 5. Có thể bàn về độ nhấn, nhưng không phải lỗi High.",
+    "bang_chung": "https://support.google.com/a/answer/81126 - 'All senders: SPF or DKIM'; bulk: 'more than 5,000 messages per day'. Bài: flow steps[3].detail 'kiểm các yêu cầu với người gửi'; explanation 'người gửi chưa được xác thực'."
+  },
+  {
+    "slug": "dong-y-nhan-tin-va-cach-ngung",
+    "where": "sections[8].nodes.s2.choices[0].label",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo hiểu biết của tôi, ICO Anh năm 2017 phạt Flybe (khoảng £70.000) và Honda (khoảng £13.000) vì gửi email hỏi khách về lựa chọn nhận tin tiếp thị, nên ở Anh tin xin đồng ý có thể bị coi là tin tiếp thị. Nhưng tôi không mở được trang chính thức nào xác nhận việc này (các trang ICO trả 404 hoặc không nhắc tới, và hết lượt tìm web). Hướng dẫn ICO tôi đọc được chỉ nêu quy tắc chung, cộng ngoại lệ soft opt-in cho khách đã mua hàng; ngoại lệ này lại có thể áp cho 40 khách trong kịch bản, tức ở Anh có trường hợp được gửi cả khuyến mãi. Với Việt Nam (Nghị định 91/2020, Nghị định 13/2023), tôi không mở được văn bản (403/không tìm thấy), nên không biết tin xin đồng ý có bị tính là tin quảng cáo không. Kịch bản chỉ có hai lựa chọn, và nhánh good rõ ràng tốt hơn bad2. Còn nhánh good không nhắc hỏi pháp chế trong khi cả bài khuyên làm vậy: đó là điểm yếu sư phạm có thật, nhưng chưa chứng minh được là sai luật.",
+    "bang_chung": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/ - quy tắc chung 'must not send marketing emails or texts...without specific consent' + soft opt-in cho khách hiện hữu; trang không nói gì về tin xin đồng ý. Không xác minh được nguồn chính thức cho vụ Flybe/Honda."
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "slug": "mot-trang-pham-vi-truoc-khi-bat-dau",
+  "id": 2040,
+  "unit": "L086-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].responses[0].text",
+      "quote": "trang chủ có ảnh gốm và giới thiệu tiệm; trang liên hệ có số điện thoại và địa chỉ; nút gọi nhanh trên điện thoại",
+      "loai": "su-pham",
+      "vi_sao": "Đầu ra 'tốt' của aiLab đặt vào phần LÀM những mục khách chưa hề nói (khách chỉ nói 'làm cho tôi cái website'), tức chính điều bài dạy phải gạch; người học thấy mẫu đúng vi phạm luật của bài.",
+      "nguon": null,
+      "de_xuat": "Đưa các mục này thành câu hỏi hoặc ghi rõ chúng là đề xuất chờ khách xác nhận; hoặc cho khách trong task nói thêm vài ý cụ thể để phần LÀM có nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10]",
+      "quote": "Bước 1 - Chép nguyên văn câu khách nói, kèm hạn và ngân sách.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại đúng bốn bước của flow sections[6], diagram, summary.formula và keyTakeaways; cùng một quy trình xuất hiện năm lần. List lại đứng liền closing (hai khối liệt kê liền nhau, không đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph nói một điều flow chưa nói (vd. khi khách đổi ý giữa chừng thì cập nhật trang phạm vi thế nào), hoặc bỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thuật ngữ mới duy nhất ở đây là phạm vi: danh sách những việc sẽ làm trong lần này, và cả những việc sẽ không làm.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu (mỗi người tự lấp chỗ trống, AI lấp chỗ trống); bài không giải thích vì sao phần 'chưa làm' chặn được yêu cầu bồi thêm, cũng không dạy tiêu chí 'thế nào là xong' dù feynman nhắc tới, và không nói làm gì khi phạm vi phải đổi sau khi đã ký.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph về cơ chế yêu cầu bồi thêm (scope creep) và cách xử lý thay đổi phạm vi bằng bản cập nhật có đồng ý; thêm tiêu chí nghiệm thu cho mỗi mục 'làm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Gạch ra, hỏi lại khách rồi mới quyết",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất (36 ký tự so với 55-62 của ba nhiễu) - mẹo độ dài theo chiều ngắn; quiz[3] cũng vậy ('Một trang, đọc dưới năm phút' ngắn nhất).",
+      "nguon": null,
+      "de_xuat": "Kéo dài một phương án nhiễu thay vì sửa đáp án, theo AGENTS.md luật 6; viết ngắn lại nhiễu dài ở chỗ khác để cân.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Bản phạm vi chỉ hợp lệ khi có ít nhất mười câu hỏi đi kèm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; cùng với 'AI tự trả lời giúp bạn nên bạn đỡ phải hỏi ai cả' biến câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận thật, vd. 'Để AI tự chọn phương án hợp lý nhất cho chỗ mơ hồ, đỡ làm phiền khách'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Trang phạm vi nên dài khoảng bao nhiêu để cả đội và khách đều đọc hết?",
+      "loai": "quiz",
+      "vi_sao": "Câu nhớ lại con số; 'đọc dưới năm phút' không có trong thân bài. Nhiễu 'Ba trang, mỗi bên một trang riêng' khó hiểu (ba bên là ai). Câu hỏi không kiểm việc vận dụng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu chẩn đoán: cho một trang phạm vi có mục mơ hồ và hỏi dòng nào cần sửa.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.good1.text",
+      "quote": "Cả ba người trong đội và khách cùng đọc một trang một trang",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp từ 'một trang một trang'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'cùng đọc một trang'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Phần lớn dự án trượt không phải vì làm dở mà vì mỗi người tưởng mình đang làm cùng một thứ.",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định định lượng ('phần lớn') không có nguồn, nêu như sự thật.",
+      "nguon": null,
+      "de_xuat": "Viết thành nhận định có điều kiện ('Rất nhiều dự án...') hoặc dẫn nguồn.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Phần lớn dự án trượt không phải vì làm dở mà vì mỗi người tưởng mình đang làm cùng một thứ. — có số liệu nào ủng hộ 'phần lớn' không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống tiệm gốm xuyên suốt và aiLab tách bạch 'chưa làm' với 'câu hỏi cho khách' giúp người học thấy ngay một trang phạm vi dùng được trông thế nào.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ có hai heading và quy trình bốn bước bị nhắc lại ở năm trường nên đọc như khuôn mẫu."
+}

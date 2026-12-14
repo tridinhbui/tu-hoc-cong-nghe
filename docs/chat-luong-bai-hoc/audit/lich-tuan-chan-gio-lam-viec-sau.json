@@ -1,0 +1,149 @@
+{
+ "slug": "lich-tuan-chan-gio-lam-viec-sau",
+ "id": 2493,
+ "unit": "L131-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 1,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 2
+ },
+ "total": 48.75,
+ "critical": true,
+ "findings": [
+  {
+   "where": "practicePrompt.explanation",
+   "quote": "Bỏ sót họp hoặc việc vặt cho ra 24 hay 26",
+   "loai": "dap-an",
+   "vi_sao": "Phép tính sai: bỏ sót việc vặt cho 40 - 16 = 24, nhưng bỏ sót họp cho 40 - 10 = 30, không phải 26. Con số 26 chép từ quiz[1] (40 - 14) với dữ kiện khác. Lời giải dạy một phép tính sai.",
+   "nguon": null,
+   "de_xuat": "Sửa phương án nhiễu thành 30 giờ (40 - 10, quên trừ họp) và sửa lời giải thành 'cho ra 24 hay 30'.",
+   "muc_do": "Critical",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[2]",
+   "quote": "Còn 26 giờ vì việc vặt không được tính vào tuần làm",
+   "loai": "dap-an",
+   "vi_sao": "Lý do ghi bên cạnh (không tính việc vặt) cho 40 - 16 = 24, trùng với phương án [1], không ra 26. Phương án nhiễu không mang đúng phép tính tạo ra nó (AGENTS.md luật 3).",
+   "nguon": null,
+   "de_xuat": "Đổi thành '30 giờ (40 - 10), vì họp cũng là việc chính'.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3]",
+   "quote": "Cuộc họp nào đáng được bỏ hoặc rút gọn đầu tiên?",
+   "loai": "quiz",
+   "vi_sao": "Thân bài không dạy cách phân loại cuộc họp (họp nghe báo cáo một chiều thay được bằng văn bản, họp quyết định cần có mặt). Khái niệm chỉ xuất hiện trong chính câu hỏi và lời giải.",
+   "nguon": null,
+   "de_xuat": "Thêm vào paragraph sections[3] một đoạn về loại họp nào thay bằng văn bản, hoặc đổi câu hỏi sang nội dung bài đã dạy.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[3]",
+   "quote": "54 giờ (40 + 14), vì họp và việc vặt cộng thêm vào tuần",
+   "loai": "quiz",
+   "vi_sao": "Lý do nói cộng cả họp và việc vặt (40 + 14 + 12 = 66) nhưng phép tính chỉ cộng họp; hơn nữa tuần 54 giờ vượt quá tuần làm 40 giờ đã cho, gần như nhiễu vô lý.",
+   "nguon": null,
+   "de_xuat": "Thay bằng một sai lầm thật, ví dụ '20 giờ (40 - 14 - 12 + 6, cộng lại khung chặn)' hoặc sửa lý do khớp phép tính.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].explanation",
+   "quote": "Hai đáp án còn lại bỏ sót một khoản",
+   "loai": "quiz",
+   "vi_sao": "Có ba phương án sai chứ không phải hai; phương án 54 giờ không được giải thích.",
+   "nguon": null,
+   "de_xuat": "Viết 'Hai phương án 28 và 26 bỏ sót một khoản; 54 giờ là cộng thay vì trừ'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4]",
+   "quote": "Còn lại cho việc chính",
+   "loai": "su-pham",
+   "vi_sao": "Biểu đồ chỉ cho thấy tổng giờ còn lại, trong khi luận điểm chính của bài là tổng giờ không đủ mà phải xem khoảng liền mạch (keyTakeaways[0], summary.commonMistake). Khối hình minh hoạ đúng điều bài bảo đừng nhìn.",
+   "nguon": null,
+   "de_xuat": "Đổi caption để nói rõ đây là trần trên, và số giờ liền mạch thường ít hơn; hoặc thêm series số khoảng ≥ 90 phút còn lại.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Hai thuật ngữ: giờ làm sâu (khoảng liền mạch cho việc khó) và khung chặn",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế vì sao bị ngắt làm mất công (chi phí chuyển việc, thời gian vào lại việc) chỉ có trong feynman (bị gập) và lời giải quiz[0]; thân bài chỉ có một paragraph ba câu, cơ chế chỉ được nêu.",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph này: vì sao một khoảng 40 phút không dùng được cho việc khó, chi phí mỗi lần bị ngắt, và thuật ngữ gốc deep work.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "explanation",
+   "quote": "thường một đến hai giờ trở lên",
+   "loai": "bien-tap",
+   "vi_sao": "Ngưỡng khoảng liền mạch đổi giữa các trường: 'liền hai giờ' (openingOptions, diagram), 'ít nhất 90 phút' (flow, application), '2-3 giờ' (comparison), 'mỗi khung 3 giờ' (practicePrompt).",
+   "nguon": null,
+   "de_xuat": "Chọn một ngưỡng (ví dụ 90 phút trở lên) và dùng nhất quán.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].nodes.s1.choices[1].label",
+   "quote": "Chặn chiều thứ Tư và sáng thứ Năm làm sâu rồi nhờ AI soạn thư từ chối",
+   "loai": "su-pham",
+   "vi_sao": "Tình huống mở bằng bốn cuộc họp đã xếp vào sáng thứ Hai, nhưng lựa chọn đúng chặn thứ Tư/thứ Năm rồi từ chối một cuộc họp không rõ là cuộc nào; kết thúc 'dời sang chiều thứ Ba' không nối với các khung vừa chặn.",
+   "nguon": null,
+   "de_xuat": "Nói rõ cuộc họp nào bị từ chối và vì sao nó đè lên khung đã chặn.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways",
+   "quote": "Chặn hai khung cố định và giữ chúng.",
+   "loai": "bien-tap",
+   "vi_sao": "Ý 'chặn hai khung và giữ' lặp gần nguyên văn ở whyItMatters, diagram, feynman.oneLiner, closing[0], summary.action.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing để thêm một góc nhìn mới, ví dụ cách đo số lần khung bị đè.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "practicePrompt",
+   "ket_qua": "lech",
+   "ghi_chu": "Tính lại bằng python3: 40-16-10=14, bỏ việc vặt 24, bỏ họp 30 (lời giải ghi 26)."
+  },
+  {
+   "where": "quiz[1]",
+   "ket_qua": "khop",
+   "ghi_chu": "40-14-12=14, 40-12=28, 40-14=26, 40+14=54; lý do của phương án 54 không khớp phép tính."
+  },
+  {
+   "where": "sections[4] chart",
+   "ket_qua": "khop",
+   "ghi_chu": "Thử các biên x∈{0,20}, len∈{0.5,2}, chore∈{0,20}: không NaN, giá trị trong [0,40]."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Ứng dụng cụ thể (đếm giờ, chặn hai khung 90 phút, câu từ chối kèm giờ thay thế) và tình huống luyện giọng từ chối sát việc thật.",
+ "giong_van": "Câu ngắn, dễ hiểu, nhưng thân bài mỏng và cùng một ý chặn hai khung lặp ở gần như mọi trường."
+}

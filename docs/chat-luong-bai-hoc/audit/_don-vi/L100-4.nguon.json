@@ -1,0 +1,29 @@
+{
+  "unit": "L100-4",
+  "claims": [
+    {
+      "slug": "phong-kham-du-an-nho-bo-to-huong-dan-ba-trang",
+      "where": "sections[5] (aiLab 'Soạn tờ hướng dẫn thanh toán').task; lặp lại ở sections[5].parts[0].options[1].text (phương án good) và sections[5].responses[1].text",
+      "quote": "Xuất hoá đơn khi khách yêu cầu tại quầy.",
+      "claim": "Phòng khám chỉ xuất hoá đơn khi khách yêu cầu tại quầy.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://www.ey.com/vi_vn/technical/tax/tax-and-law-updates/nghi-dinh-254-2026-nd-cp-ve-hoa-don-dien-tu-va-chung-tu-dien-tu",
+          "trich": "Nghị định 254/2026/NĐ-CP ban hành 30/6/2026, hiệu lực 1/7/2026, thay thế Nghị định 123/2020 (sửa bởi 70/2025)"
+        },
+        {
+          "url": "https://sme.misa.vn/350843/nguoi-mua-khong-lay-hoa-don/",
+          "trich": "người mua không lấy hóa đơn, người bán vẫn phải lập hóa đơn theo quy định"
+        },
+        {
+          "url": "https://vov.vn/kinh-te/nhieu-truong-hop-khong-phai-su-dung-hoa-don-dien-tu-tu-ngay-17-post1312057.vov",
+          "trich": "Danh sách trường hợp không phải dùng hoá đơn điện tử không có khám chữa bệnh"
+        }
+      ],
+      "de_xuat": "Sửa câu nguồn (ở cả task, options[1] và responses) thành dạng hợp lệ, ví dụ: 'Phòng khám lập hoá đơn điện tử cho mọi lần thanh toán; khách cần hoá đơn ghi tên/mã số thuế thì báo quầy khi thanh toán.' Bản nháp mẫu responses[0] ('Cần hoá đơn: báo với quầy khi thanh toán') nên đổi tương ứng để không ngụ ý chỉ lập hoá đơn khi được yêu cầu. Giữ nguyên số phần tử options/parts để không đổi vị trí khối aiLab.",
+      "ghi_chu": "Từ 1/7/2026 văn bản hiện hành là Nghị định 254/2026/NĐ-CP (kèm Thông tư 91/2026/TT-BTC), thay Nghị định 123/2020 và 70/2025. Theo khoản 1 Điều 4 NĐ 254 (viện dẫn qua MISA, bài 16/10/2026), khi bán hàng hoá/cung cấp dịch vụ người bán phải lập hoá đơn điện tử, trừ các trường hợp ở Điều 7; danh sách Điều 7 (theo VOV) không có dịch vụ khám chữa bệnh. Miễn lập hoá đơn cho giao dịch dưới 200.000 đồng đã hết từ 1/7/2022. Do đó 'chỉ xuất hoá đơn khi khách yêu cầu' không đúng luật; khách yêu cầu chỉ quyết định việc ghi thông tin người mua/giao bản hoá đơn. Chưa mở được toàn văn NĐ 254 trên vbpl.vn/thuvienphapluat (403), các trích dẫn đến từ bài phân tích của EY, MISA, VOV. Mức High thay vì Critical: câu nằm trong 'nguồn từ quản lý' của bài tập soạn prompt, bài học không dạy luật hoá đơn, nhưng phương án đúng bắt người học chép nguyên câu này vào tờ thanh toán phát cho khách."
+    }
+  ]
+}

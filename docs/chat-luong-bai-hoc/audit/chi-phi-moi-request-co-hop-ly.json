@@ -1,0 +1,125 @@
+{
+  "slug": "chi-phi-moi-request-co-hop-ly",
+  "id": 1006,
+  "unit": "L039-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chi phí mỗi request đã là con số đã chia cho lưu lượng, nên tăng trưởng không giải thích được nó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn trực tiếp với chính bài: sections[2] nói dịch vụ tăng trưởng nhanh 'gần như luôn có chi phí mỗi request cao hơn mức ổn định' vì dung lượng đặt trước theo đỉnh tương lai, và quiz[0] khoá 'dịch vụ đang đặt trước dung lượng cho tăng trưởng' là lý do chính đáng. Hệ số tăng trong lúc lưu lượng tăng còn có thể do mỗi request làm nhiều việc hơn (tính năng mới gọi mô hình) - đúng điều bài dạy ở sections[6]. Đáp án khoá 'có chỗ đang rò' vì thế là kết luận quá vội mà chính bài dạy người học tránh.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án và lời giải thành 'đáng điều tra': trước khi kết luận rò, kiểm phần đặt trước cho tăng trưởng và lượng việc mỗi request có đổi không; bỏ câu 'tăng trưởng không giải thích được nó'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Hệ số đi lên trong lúc lưu lượng tăng là dấu hiệu xấu rõ ràng, vì quy mô lớn hơn lẽ ra phải làm nó rẻ đi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối không kèm điều kiện: chỉ đúng khi có chi phí cố định được dàn mỏng ra; với hạ tầng trả theo mức dùng (serverless, API mô hình) hệ số gần như phẳng theo quy mô, còn khi lượng việc mỗi request tăng hoặc đang đặt trước dung lượng thì nó tăng hợp lý. Cùng câu lặp ở keyTakeaways[3] và aiLab, nên người học mang nó đi như luật.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: 'nếu lượng việc mỗi request không đổi và không có dung lượng mới đặt trước'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Không thể biết được",
+      "loai": "quiz",
+      "vi_sao": "Phương án vô nghĩa (AGENTS.md luật 4), bị loại ngay; cùng với 'Chỉ cần chi phí mỗi request thấp là ổn' (38 ký tự) bên cạnh phương án 83 ký tự, câu mở đầu vi phạm luật 6 về dải độ dài.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành một sai lầm thật, ví dụ 'So với dịch vụ cùng ngành, vì cùng ngành thì cùng cấu trúc chi phí'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].items[0]",
+      "quote": "Chia hoá đơn theo tầng trước khi chia theo request",
+      "loai": "bien-tap",
+      "vi_sao": "Một khối list đứng SAU closing (sections[10]), liền kề closing - hai khối liệt kê liền nhau không đoạn nối, và closing không còn là khối khép bài. Ngoài ra sections[8] là list bốn câu hỏi độ nhạy đứng ngay sau heading, không có đoạn nào giải thích cách làm phân tích độ nhạy.",
+      "nguon": null,
+      "de_xuat": "Gộp sections[11] vào trước closing hoặc vào một paragraph; thêm một đoạn trước sections[8] chỉ cách chạy một câu hỏi độ nhạy bằng số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Nếu chi phí mỗi request ngụ ý mỗi request đang tốn nửa giây CPU trong khi bạn biết nó chỉ tra một khoá trong cache",
+      "loai": "su-pham",
+      "vi_sao": "Bài là 'case chuyên sâu' nhưng không có phép tính cụ thể nào: cách 'đọc ngược từ hoá đơn' chỉ được nêu, không có hoá đơn mẫu nào được chia ra từng bước; không có bài tập thực hành có số (chỉ aiLab chọn câu sai).",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ số: hoá đơn X, Y request, đơn giá vCPU-giờ → suy ra thời gian CPU mỗi request, so với kỳ vọng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Cái thứ hai mỗi request phải gọi một mô hình ngôn ngữ và ba truy vấn cơ sở dữ liệu - con số ấy là rẻ đáng ngạc nhiên.",
+      "loai": "thoi-diem",
+      "vi_sao": "0,4 đồng mỗi request cho một lệnh gọi mô hình ngôn ngữ thấp hơn đơn giá token của hầu hết mô hình thương mại phổ biến (vài trăm token đã vượt mức này); con số không được ghi là minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ 'số minh hoạ' hoặc đổi sang con số khớp đơn giá token hiện hành.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "hệ số nào cũng vô nghĩa khi đứng một mình",
+      "loai": "bien-tap",
+      "vi_sao": "Câu lặp gần nguyên văn ở keyTakeaways[0]; 'máy chạy không tải, môi trường thử nghiệm quên tắt' lặp giữa sections[5] và sections[6]; ý 'hệ số đi lên khi lưu lượng tăng là xấu' xuất hiện bốn lần (sections[9], aiLab, keyTakeaways[3], practicePrompt).",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn thay vì chép câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].title",
+      "quote": "Tỷ lệ trúng bộ đệm kéo chi phí mỗi request xuống",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài dùng 'cache' nhưng chart dùng 'bộ đệm' đứng một mình; thuật ngữ không nhất quán. Bài cũng thiếu trường whyItMatters.",
+      "nguon": null,
+      "de_xuat": "Dùng 'cache' thống nhất; thêm whyItMatters.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[13] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức tuyến tính theo x, không chia cho biến; không NaN ở hai đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Hai dịch vụ đều tốn khoảng 0,4 đồng mỗi request ... Cái thứ hai mỗi request phải gọi một mô hình ngôn ngữ và ba truy vấn cơ sở dữ liệu - con số ấy là rẻ đáng ngạc nhiên. — 0,4 đồng có khả thi cho một lệnh gọi mô hình ngôn ngữ ở đơn giá token 2026-11 không?",
+    "Cái thứ nhất trả nội dung tĩnh qua CDN - con số ấy là đắt gấp mười lần mức nên có. — đơn giá CDN mỗi request hiện hành có ra cỡ 0,04 đồng không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "case-chi-phi-moi-request",
+      "noi_dung": "Bài 1003 dùng 'Hệ thống đang được chuẩn bị sẵn năng lực cho một đợt tăng trưởng sắp tới' làm phương án nhiễu cho câu chi phí mỗi request tăng, trong khi bài này (sections[2], quiz[0]) dạy đặt trước dung lượng cho tăng trưởng là lý do chính đáng khiến hệ số cao."
+    }
+  ],
+  "diem_manh": "Ý chính 'hệ số phải chuẩn hoá theo lượng việc mỗi request' đúng và được minh hoạ tốt bằng cặp CDN/gọi mô hình cùng một con số.",
+  "giong_van": "Câu gọn, tự nhiên, nhưng thân bài là chuỗi list/comparison ít đoạn giải thích, có khối đứng sau closing và vài câu lặp nguyên văn giữa các trường."
+}

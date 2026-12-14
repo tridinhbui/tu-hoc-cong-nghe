@@ -1,0 +1,154 @@
+{
+  "slug": "chuan-bao-cao-chi-so-va-cach-chon",
+  "id": 1327,
+  "unit": "L043-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì kiểm tra theo chu kỳ bỏ sót mọi sự cố ngắn hơn chu kỳ ấy",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai: một sự cố dài d < T với kiểm tra mỗi T giây bị bắt với xác suất d/T, không phải 0. Chính practicePrompt của bài khoá 'Khoảng hai phần ba' cho sự cố 40 giây/chu kỳ 60 giây và gắn nhiễu '0% (= giả định sự cố ngắn hơn chu kỳ thì luôn lọt qua...)' là sai lầm. Đáp án đúng của quiz[2] nói đúng điều practicePrompt gọi là sai lầm. Cùng khẳng định sai ở keyTakeaways[2] và realWorldExample.description ('bỏ sót mọi sự cố ngắn hơn một phút'). Mô phỏng 200.000 lần: tỷ lệ bắt được 0,669.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bỏ sót một phần đáng kể các sự cố ngắn hơn chu kỳ (sự cố dài d chỉ bị bắt với xác suất d/T)' ở cả ba chỗ.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "một sự cố bốn mươi giây có xác suất cao là không rơi vào lần kiểm tra nào",
+      "loai": "dap-an",
+      "vi_sao": "Mâu thuẫn trực tiếp với practicePrompt: sự cố 40 giây với chu kỳ 60 giây bị bắt với xác suất 2/3, tức chỉ 1/3 là lọt - 'xác suất cao là không rơi vào' là sai về số.",
+      "nguon": null,
+      "de_xuat": "Viết 'cứ ba sự cố bốn mươi giây thì khoảng một cái không rơi vào lần kiểm tra nào'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì các khoảng bảo trì được báo trước đều bị loại ra khỏi phép tính khả dụng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: câu hỏi 'Vì sao con số trong hợp đồng thường đẹp hơn' không giới hạn 'lớn nhất', lời giải tự nhận 'Hai lý do cuối đều có thật và đều góp phần', comparison của bài ghi chuẩn hợp đồng 'có loại trừ bảo trì', và exercise của chính bài cho thấy 60 trong 150 phút chênh là do loại bảo trì, tần suất lấy mẫu không đóng vai trò gì. Khẳng định 'lý do lớn nhất là tần suất lấy mẫu' cũng không được bài chứng minh, trong khi heading bài nói khác biệt 'luôn nằm ở định nghĩa'.",
+      "nguon": null,
+      "de_xuat": "Hoặc hỏi 'Lý do nào khiến phép kiểm tra mỗi phút đẹp hơn đo trên yêu cầu thật', hoặc thay hai nhiễu thật bằng nhận định sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Hai lý do cuối đều có thật và đều góp phần",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí ('Hai lý do cuối') trong khi balanceLessonQuizzes đảo thứ tự phương án; ở dữ liệu hiện tại nó tình cờ trỏ đúng options[2],[3], nhưng sẽ sai ngay khi thứ tự đổi. Bản EN lặp lại ('The last two are both real').",
+      "nguon": null,
+      "de_xuat": "Gọi tên nội dung: 'Vị trí máy giám sát và việc loại bảo trì đều có thật...'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Định nghĩa thế nào là hỏng ở mỗi bên",
+      "loai": "quiz",
+      "vi_sao": "Mẹo độ dài: đáp án đúng là phương án ngắn nhất duy nhất ở quiz[1] (36 so với 68-71), quiz[2], quiz[4], practicePrompt (18 so với 62-70) và câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn nhất hoặc cân lại độ dài để đáp án đúng không luôn ngắn nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "Sửa hàm kha_dung để mỗi chuẩn đếm đúng loại sự việc của nó.",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1). Bài tập cũng dễ: gợi ý thứ hai cho nguyên văn 'if loai in loai_tinh'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu hỏi: đoạn kha_dung in gì cho chuẩn hợp đồng nếu quên loại bảo trì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].rows[1][2]",
+      "quote": "Rộng, gồm cả chậm, đo liên tục: nhạy và luôn xấu hơn",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng feynman chép lại gần nguyên văn comparison (sections[7] 'Nhạy và luôn xấu hơn', 'có loại trừ bảo trì'); closing[0] trùng keyTakeaways[0]; keyTakeaways[1] lặp heading sections[4]. Ý lặp thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho feynman thêm góc nhìn (vd. ai bị hại khi đưa nhầm chuẩn), viết lại closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[3].options[1]",
+      "quote": "Automated alerts based",
+      "loai": "ban-dich",
+      "vi_sao": "Phương án EN bị cắt cụt thành mảnh câu (bản Việt: 'Các cảnh báo tự động dựa trên ngưỡng cũ sẽ ngừng hoạt động...'), bị loại ngay. en:sections[9].rows[0][2] dịch 'tranh cãi được' thành 'open to dispute' - ngược nghĩa với 'defensible in front of a court' ở en:sections[7]. Khoá đáp án EN đúng ở cả 5 câu; exercise EN chạy khớp.",
+      "nguon": null,
+      "de_xuat": "Dịch đủ phương án; thống nhất 'defensible'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "return round(100 - 100 * mat / TONG, 2)",
+      "loai": "ky-thuat",
+      "vi_sao": "Chuẩn hợp đồng 'loại bảo trì' thường loại khoảng bảo trì khỏi cả mẫu số (thời gian đo), không chỉ khỏi tử số; bài không nói đây là đơn giản hoá. Sai số nhỏ (99,95% cả hai cách khi làm tròn) nhưng mô hình chưa nêu giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu caption/task: 'bản đơn giản: SLA thật thường trừ bảo trì khỏi cả tổng thời gian'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "Ổn định và tranh cãi được trước toà.",
+      "loai": "bien-tap",
+      "vi_sao": "'tranh cãi được' dễ đọc thành 'có thể bị tranh cãi', ngược ý 'bảo vệ được'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bảo vệ được trước toà'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 99.61% cho cả hai chuẩn, trượt expectedOutput như thiết kế."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Hợp đồng: 99.95%' và 'Vận hành: 99.61%', khớp expectedOutput."
+    },
+    {
+      "where": "en:sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter EN trượt, solution EN in đúng 'Contract: 99.95%\\nOperations: 99.61%'."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Mô phỏng Monte Carlo sự cố 40 s, chu kỳ 60 s: tỷ lệ bắt 0,669 ≈ 2/3, khớp đáp án practicePrompt, bác bỏ quiz[2] và keyTakeaways[2]."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bốn chỗ hai con số lệch nhau (định nghĩa, điểm đo, tần suất, loại trừ) được dạy rõ và exercise cho thấy cùng số liệu ra hai con số.",
+  "giong_van": "Câu ngắn, tự nhiên, phép so sánh bệnh án ba bản ghi hợp; nhưng nhiều câu chốt lặp nguyên văn giữa comparison, feynman, closing và keyTakeaways."
+}

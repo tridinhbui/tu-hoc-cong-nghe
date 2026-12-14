@@ -1,0 +1,116 @@
+{
+  "slug": "chia-quy-trinh-thanh-buoc-nho-truoc",
+  "id": 2500,
+  "unit": "L132-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].text",
+      "quote": "Bước nào chiếm quá một phần tư tổng thời gian thì gạch dưới.",
+      "loai": "su-pham",
+      "vi_sao": "Ba chỗ trong bài đưa ba tiêu chí gạch dưới khác nhau: ở đây là \"quá một phần tư\", sections[7] là \"chiếm nhiều phút và lặp đi lặp lại\", application là \"hai bước tốn nhiều phút nhất\"; practicePrompt lại coi đúng 25% (không \"quá\") là đáng xem. Người học không biết áp dụng ngưỡng nào.",
+      "nguon": null,
+      "de_xuat": "Chốt một tiêu chí (vd. hai bước tốn nhiều phút nhất, rồi lọc theo có khuôn/dễ kiểm) và dùng nhất quán ở paragraph, list, application.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].left.text",
+      "quote": "Lặp lại nhiều lần mỗi ngày. Có khuôn rõ ràng. Tốn nhiều phút. Kết quả sai thì người xem phát hiện được trong vài giây.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu chí chọn bước chỉ được liệt kê, không giải thích vì sao \"sai dễ phát hiện\" hay \"có khuôn\" quyết định chuyện giao máy (chi phí kiểm < chi phí làm; sai không lan ra khách). Cơ chế chỉ được nêu, nên T2 ở mức 2.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau comparison giải thích phép so: thời gian tiết kiệm phải lớn hơn thời gian kiểm lại cộng rủi ro khi sai lọt qua.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7]",
+      "quote": "Bước 4 - Tự hỏi với từng bước gạch dưới: sai ở bước này thì ai chịu thiệt, và có phát hiện kịp không?",
+      "loai": "bien-tap",
+      "vi_sao": "list đứng liền comparison (sections[7] → sections[8]) không có paragraph nối, vi phạm luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Chèn một câu nối nói hai cột comparison chính là câu trả lời cho Bước 4.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Mỗi bước ghi hai thứ: ai làm và mất bao nhiêu phút.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chép nguyên văn từ sections[3].text; ý \"vẽ trước, chọn công cụ sau\" cũng lặp ở whyItMatters, keyTakeaways[0], summary.keyIdea, summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways để thêm góc nhìn (vd. vì sao cảm giác lệch khỏi số phút) thay vì chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "36% (= 12 ÷ 33, cộng nhầm 3 phút chờ vào tổng số phút)",
+      "loai": "quiz",
+      "vi_sao": "Đề không hề nhắc tới 3 phút chờ, nên đây không phải sai lầm người học có thể mắc với dữ liệu đã cho (AGENTS.md luật 3); phép tính 12 ÷ 33 ≈ 36% thì đúng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm có thật từ dữ liệu đề, vd. \"12% (= lấy thẳng số phút làm phần trăm)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì phần mềm AI chỉ chạy khi có số phút đo được từ phòng mình trước",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô lý, bị loại ngay; câu hỏi còn ba phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận có thật, vd. \"Vì bước tốn nhiều phút nhất luôn là bước nên giao AI\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Chia quy trình cũng đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh bếp trưởng–món phở là trực giác chính của bài nhưng nằm trong khối feynman, bị gập vào \"Học sâu hơn\" nên phần lớn người học không thấy; thân bài mở thẳng vào \"Vẽ ra từng bước\".",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh vào paragraph sau heading đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 12/42=28,6%→29%; 18/30=60%; 12/30=40%; 12/33=36,4%→36%."
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "10/40=25%."
+    },
+    {
+      "where": "sections[9].nodes.s2.text",
+      "ket_qua": "khop",
+      "ghi_chu": "Với tổng 30 phút: tra đơn 12 phút = 40%, soạn thư 3 phút = 10%, khớp bad_tool."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài gắn chặt vào một tình huống thật (12 yêu cầu đổi hàng), có flow từng bước có detail và scenario cho thấy hệ quả của việc bỏ cổng duyệt.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, heading là mệnh đề hành động, nhưng thân bài mỏng (hai heading) và nhiều ý lặp giữa các trường."
+}

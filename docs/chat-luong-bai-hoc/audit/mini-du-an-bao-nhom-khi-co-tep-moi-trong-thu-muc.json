@@ -1,0 +1,100 @@
+{
+  "slug": "mini-du-an-bao-nhom-khi-co-tep-moi-trong-thu-muc",
+  "id": 2464,
+  "unit": "L128-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Gộp thành một bản tóm tắt vào cuối ngày",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án và comparison khuyên gộp tóm tắt cuối ngày, nhưng bài không nói điều đó đổi hẳn cơ chế: kích hoạt chuyển từ 'có tệp mới' sang lịch chạy hằng ngày, và luồng phải tự tìm các tệp tạo từ lần chạy trước. Người học làm theo sẽ không biết dựng.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau comparison: bản tóm tắt dùng kích hoạt theo lịch, lọc tệp theo thời điểm tạo trong 24 giờ qua, rồi gửi một tin liệt kê.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.label",
+      "quote": "Báo từng tệp ngay lập tức",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhiều kích hoạt 'có tệp mới' của công cụ tự động hoá kiểm định kỳ nên báo chậm vài phút, và một lần chạy có thể nhận nhiều tệp. Bài bảo thử ca 'hai tệp cùng lúc' nhưng không giải thích vì sao đó là ca dễ hỏng.",
+      "nguon": null,
+      "de_xuat": "Nói rõ kích hoạt có thể kiểm định kỳ, có độ trễ, và giải thích ca hai tệp: luồng phải gửi một tin cho mỗi tệp chứ không chỉ tệp đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Tệp tạm do phần mềm tự sinh bị bỏ qua.",
+      "loai": "su-pham",
+      "vi_sao": "Điều kiện lọc, phần sửa chính của bài (quiz[0], practicePrompt, scenario), chỉ được nêu chứ không cho thấy viết thế nào: không có ví dụ tệp tạm trông ra sao (tên bắt đầu '~$', đuôi .tmp) hay điều kiện cụ thể theo đuôi tệp.",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ điều kiện cụ thể: 'đuôi tệp là .pdf hoặc .png, và tên không bắt đầu bằng ~$', kèm ví dụ tên tệp tạm Office.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba quyết định của mini dự án",
+      "loai": "su-pham",
+      "vi_sao": "Một heading cho cả bài; mini dự án không có bước dựng trên công cụ nào, phần thực hành chỉ là chọn phương án. Mạch thiếu heading dẫn từ quyết định → lọc → thử → nhịp báo.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng quyết định (báo khi nào / báo gì / thử thế nào) và gắn mỗi phần với một bước dựng cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[2]",
+      "quote": "Bước 3 - Thử bằng tệp giả, gồm tệp tạm và hai tệp cùng lúc.",
+      "loai": "bien-tap",
+      "vi_sao": "List lặp lại flow sections[4] và diagram, rồi đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối). Ý 'tên tệp, người tải, liên kết' còn lặp ở openingOptions, diagram, flow, keyTakeaways, summary, closing.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc biến nó thành bảng ca thử có kết quả mong đợi cho từng ca.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Giữ lại nhưng in nhỏ",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu 'Giữ lại nhưng in nhỏ' và 'Giữ lại cho nhóm yên tâm' gần như vô nghĩa, bị loại ngay, nên câu hỏi thực chất còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Đổi thành \"tệp từ người trong nhóm nên an toàn\"', 'Giữ lại vì thư mục công ty đã có quét virus'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "còn báo từng tệp với nhóm ít người là nhiều thông báo rác",
+      "loai": "bien-tap",
+      "vi_sao": "Vấn đề là nhiều tệp mỗi ngày, không phải nhóm ít người; câu khó hiểu và dễ hiểu sai.",
+      "nguon": null,
+      "de_xuat": "Viết: 'còn báo từng tệp khi có 40 tệp mỗi ngày là thông báo rác'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab dạy dùng chỗ trống {ten_tep}, {nguoi_tai} để AI không bịa, và scenario cho thấy thông báo rác làm cả nhóm tắt tiếng.",
+  "giong_van": "Câu ngắn, rõ, ví dụ gần đời thường, nhưng thiếu heading dẫn mạch và cùng một bộ ba thông tin lặp ở nhiều trường."
+}

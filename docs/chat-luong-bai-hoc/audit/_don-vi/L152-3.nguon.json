@@ -1,0 +1,49 @@
+{
+  "unit": "L152-3",
+  "claims": [
+    {
+      "slug": "dong-y-la-gi-trong-doi-thuong-va-dong-y-cho-viec-nao",
+      "where": "sections[6].text",
+      "quote": "Quy định về đồng ý, độ tuổi người đồng ý, thời gian lưu bằng chứng khác nhau theo từng nước và ngành.",
+      "claim": "Quy định về đồng ý khác nhau theo nước/ngành; câu hỏi kèm: văn bản VN hiện hành nói gì về im lặng/ô chọn sẵn và xử lý không cần đồng ý khi thực hiện hợp đồng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra lại khi có ngân sách tìm kiếm: Luật Bảo vệ dữ liệu cá nhân 2025 (nếu đã có hiệu lực ở 2026-11) và văn bản hướng dẫn; đối chiếu Nghị định 13/2023/NĐ-CP Điều 11 (im lặng không phải đồng ý) và Điều 17 (thực hiện hợp đồng). Cân nhắc nêu rõ trong bài rằng ở VN im lặng/không phản hồi không được coi là đồng ý, sau khi xác minh.",
+      "ghi_chu": "Không xác minh được: ngân sách WebSearch của lượt đã hết ngay từ truy vấn đầu; thuvienphapluat.vn trả 403. Theo hiểu biết sẵn có (chưa đối chiếu nguồn trong phiên này): NĐ 13/2023 Điều 11 coi im lặng/không phản hồi là không đồng ý, Điều 17 cho phép xử lý không cần đồng ý để thực hiện hợp đồng; Luật BVDLCN 2025 được cho là có hiệu lực từ 01/01/2026. Câu trong bài ở mức chung chung nên rủi ro thấp."
+    },
+    {
+      "slug": "dung-du-lieu-cho-muc-dich-khac-voi-luc-thu-thap",
+      "where": "sections[6].text",
+      "quote": "Quy định về mục đích sử dụng khác nhau giữa các nước và ngành, và có trường hợp được dùng sang việc liên quan mà không cần xin lại.",
+      "claim": "Có trường hợp được dùng dữ liệu sang việc liên quan mà không cần xin lại (khái niệm mục đích tương thích).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Xác minh xem pháp luật VN hiện hành có khái niệm 'mục đích tương thích' hay chỉ có danh sách trường hợp xử lý không cần đồng ý. Nếu chỉ có danh sách, sửa câu thành: 'một số trường hợp luật liệt kê được xử lý không cần xin đồng ý (ví dụ thực hiện hợp đồng, nghĩa vụ pháp lý)', bỏ ý 'việc liên quan'.",
+      "ghi_chu": "Không xác minh được do hết ngân sách tìm kiếm. Rủi ro tiềm ẩn đáng chú ý: theo hiểu biết sẵn có, NĐ 13/2023 không có khái niệm 'mục đích tương thích' kiểu GDPR Điều 6(4); dùng cho mục đích khác cần đồng ý lại trừ các trường hợp được liệt kê. Nếu đúng vậy, câu 'việc liên quan mà không cần xin lại' có thể dẫn người học VN hiểu sai — cần ưu tiên tra lại."
+    },
+    {
+      "slug": "mini-viet-cau-thong-bao-ngan-cho-nguoi-cho-du-lieu",
+      "where": "sections[6].text",
+      "quote": "Một số trường hợp luật yêu cầu nội dung thông báo cụ thể.",
+      "claim": "Chỉ một số trường hợp luật yêu cầu nội dung thông báo cụ thể.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Xác minh phạm vi nghĩa vụ thông báo theo văn bản VN hiện hành. Nếu thông báo là nghĩa vụ chung (trừ ngoại lệ liệt kê) với danh mục nội dung bắt buộc, sửa thành 'Luật Việt Nam quy định nội dung bắt buộc của thông báo xử lý dữ liệu; khung bốn dòng là điểm xuất phát'.",
+      "ghi_chu": "Không xác minh được do hết ngân sách tìm kiếm. Theo hiểu biết sẵn có (chưa đối chiếu): NĐ 13/2023 Điều 13 yêu cầu thông báo một lần trước khi xử lý, với danh mục nội dung bắt buộc và một số ngoại lệ — tức là quy tắc chung chứ không phải 'một số trường hợp'."
+    },
+    {
+      "slug": "mini-viet-cau-thong-bao-ngan-cho-nguoi-cho-du-lieu",
+      "where": "sections[9].lines[0]",
+      "quote": "Bốn dòng là đủ: thu gì, để làm gì, giữ bao lâu, hỏi ai.",
+      "claim": "Bốn mục thu gì, để làm gì, giữ bao lâu, hỏi ai là đủ cho thông báo.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đối chiếu danh mục nội dung bắt buộc của thông báo theo văn bản VN hiện hành; nếu thiếu (cách thức xử lý, tổ chức/cá nhân liên quan hoặc bên nhận, hậu quả không mong muốn có thể xảy ra), đổi 'là đủ' thành 'là khung tối thiểu dễ hiểu' và nhắc các mục còn thiếu.",
+      "ghi_chu": "Không xác minh được do hết ngân sách tìm kiếm. Theo hiểu biết sẵn có, NĐ 13/2023 Điều 13 còn yêu cầu cách thức xử lý, thông tin tổ chức/cá nhân liên quan, hậu quả không mong muốn, thời gian bắt đầu/kết thúc — nếu đúng thì 'là đủ' có thể gây hiểu nhầm (có thể Critical). Cần ưu tiên tra lại."
+    }
+  ]
+}

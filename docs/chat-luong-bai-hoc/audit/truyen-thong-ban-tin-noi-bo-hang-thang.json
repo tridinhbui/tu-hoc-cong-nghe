@@ -1,0 +1,111 @@
+{
+ "slug": "truyen-thong-ban-tin-noi-bo-hang-thang",
+ "id": 2207,
+ "unit": "L102-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 1,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 51.25,
+ "critical": true,
+ "findings": [
+  {
+   "where": "sections[8].segments[4].text",
+   "quote": "Phòng kinh doanh sẽ báo cáo chi tiết trong buổi họp sau.",
+   "loai": "dap-an",
+   "vi_sao": "Nhiệm vụ của khối là 'Đánh dấu những chỗ AI tự thêm', và bốn ghi chú gốc trong task không có buổi họp hay báo cáo nào (ghi chú kinh doanh chỉ có 'gần đủ kế hoạch'). Câu này là chi tiết AI tự thêm, đúng loại lỗi bài dạy, nhưng đoạn không có trường error nên người học đánh dấu nó bị AiLabBlock báo 'Đoạn này đúng'. Người hiểu bài bị chấm là sai.",
+   "nguon": null,
+   "de_xuat": "Thêm error cho đoạn này ('Ghi chú không nhắc buổi họp hay báo cáo nào, AI tự thêm một sự kiện') hoặc thay bằng một câu có trong ghi chú.",
+   "muc_do": "Critical",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].question",
+   "quote": "Thời gian dựng bản tin thay đổi thế nào khi số phòng đóng góp tăng?",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi không nói 'khi dùng AI'. Với cách ghép tay, thời gian tăng đều theo số phòng là đúng (chính chart sections[5] vẽ đường 'Tự ghép tay' tuyến tính), nên phương án [1] chỉ sai nhờ cụm 'trong mọi trường hợp'; còn đường 'Có AI' cũng tăng tuyến tính theo số phòng.",
+   "nguon": null,
+   "de_xuat": "Ghi rõ bối cảnh: 'Khi dùng AI ghép rồi xác nhận với từng phòng, thời gian ... thay đổi thế nào?'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].text",
+   "quote": "Với câu đó, chỗ trống hiện ra để bạn hỏi thay vì bị lấp bằng chữ nghe hợp lý.",
+   "loai": "su-pham",
+   "vi_sao": "Câu này hứa lời dặn làm chỗ trống hiện ra, nhưng mô hình vẫn có thể lấp chỗ trống dù được dặn (chính aiLab và scenario cho thấy AI tự thêm). Vì sao AI lấp chỗ thiếu bằng chi tiết tự tin chỉ được nêu ở explanation câu mở đầu, không được giải thích trong thân bài.",
+   "nguon": null,
+   "de_xuat": "Nói rõ lời dặn giảm chứ không loại bỏ việc bịa, vì sao (mô hình viết văn xuôi trôi chảy, lấp khoảng trống), và vì thế bước đối chiếu vẫn bắt buộc.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Bốn mục quen thuộc của một bản tin",
+   "loai": "bien-tap",
+   "vi_sao": "Hai heading đều là nhãn/hướng dẫn; phần cốt lõi của bài - đối chiếu ngày, tên, số và xác nhận với phòng gửi - không có heading nào, chỉ nằm trong flow và aiLab.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề cho phần soát, vd. 'Mọi ngày, tên, số không có trong ghi chú là AI tự thêm'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "closing[0]",
+   "quote": "AI ghép và dán nhãn; ngày, tên, số phải do phòng gửi xác nhận.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng summary.keyIdea ('AI ghép nhanh, nhưng ngày và số trong bản tin phải do phòng gửi xác nhận') và feynman.oneLiner; keyTakeaways[4] lặp đúng ý quiz[0].",
+   "nguon": null,
+   "de_xuat": "Để closing thêm góc nhìn, vd. ngày tương đối ('thứ Sáu', 'tuần sau') là nguồn lỗi hay gặp nhất cần đổi thành ngày cụ thể.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[0]",
+   "quote": "Vì quy định là mỗi phòng phải gửi tin hai lần",
+   "loai": "quiz",
+   "vi_sao": "Một quy định bịa không ai tin, bị loại ngay khi đọc; không phải sai lầm thật của người học (luật 3).",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, vd. 'Để phòng đó tự đối chiếu thay bạn, bạn khỏi phải soát với ghi chú gốc'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].series[0].expr",
+   "quote": "x * hand + 20",
+   "loai": "su-pham",
+   "vi_sao": "Đường 'Tự ghép tay' không có thời gian xác nhận, nên biểu đồ ngầm nói ghép tay thì không cần xác nhận với phòng gửi; so sánh hai đường vì thế không cùng phạm vi việc.",
+   "nguon": null,
+   "de_xuat": "Thêm ghi chú trong caption rằng ghép tay chép nguyên văn nên ít cần xác nhận, hoặc cộng phần xác nhận vào cả hai đường.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; không có mã để chạy."
+  },
+  {
+   "where": "sections[5].series",
+   "ket_qua": "khop",
+   "ghi_chu": "Tính hai biểu thức ở bốn góc thanh trượt (hand 10/60, confirm 3/30, x 1/12): mọi giá trị hữu hạn, dương; caption 'xác nhận thì luôn tăng' khớp."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Bài nhắm trúng lỗi thật của việc ghép tin bằng AI - ngày tương đối bị đổi thành ngày cụ thể, số mơ hồ bị làm tròn - và ví dụ, practicePrompt, scenario đều dựa trên đúng lỗi đó.",
+ "giong_van": "Câu ngắn, rõ, tình huống quen thuộc; thân bài ít văn xuôi, heading là nhãn, và ý chính lặp gần nguyên văn giữa summary, closing và feynman."
+}

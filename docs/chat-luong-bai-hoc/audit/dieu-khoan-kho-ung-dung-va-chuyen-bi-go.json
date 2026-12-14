@@ -1,0 +1,133 @@
+{
+  "slug": "dieu-khoan-kho-ung-dung-va-chuyen-bi-go",
+  "id": 361,
+  "unit": "L033-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 50.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Phí chuyển tiền quốc tế nếu tài khoản nhận nằm ở nước ngoài và cần quy đổi sang tiền đồng",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu cũng đúng: chính conceptTable của bài liệt kê 'Chuyển tiền (Payout)' là một trong bốn khoản trừ vào giá bán. Trong khi đó đáp án khoá gồm 'tỷ lệ người dùng hủy sau tháng đầu', và explanation nói cả ba khoản 'đều trừ thẳng vào con số 49.000' - churn không trừ vào một lần thanh toán mà làm giảm số tháng thu được, nên lời giải sai về cơ chế và mâu thuẫn với thân bài.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Phí nền tảng, thuế và hoàn tiền' (khớp conceptTable và chart), hoặc đổi nhiễu chuyển tiền sang một khoản thật sự thuộc phép tính khác; sửa explanation cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Hai lý do kia đều có thật nhưng chúng là chuyện hiệu quả.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận hai phương án nhiễu là lý do có thật trong khi câu hỏi 'Vì sao nên có kênh liên hệ...' không giới hạn ('chủ yếu', 'quan trọng nhất') - nhiễu cũng đúng. Thêm nữa câu có ba nhiễu nên 'Hai lý do kia' không chỉ rõ là hai phương án nào, và sau khi đảo thứ tự người học không xác định được.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Lý do quan trọng nhất...' hoặc thay hai nhiễu bằng lý do sai; gọi phương án bằng nội dung (vd. 'lý do về tỷ lệ đọc thư').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Người dùng mới không tải được nữa, còn người đã cài thì thường vẫn dùng được",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm bị hỏi mà thân bài không dạy: paragraph chỉ nói 'ứng dụng gỡ được', không có chỗ nào nói hệ quả với người đã cài, thuê bao đang chạy hay việc tải lại. Người học chỉ biết điều này qua lời giải.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (vd. sau callout) một đoạn nói gỡ khỏi kho làm gì và không làm gì: người đã cài, thuê bao, cập nhật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Các khoản thanh toán định kỳ đang có hiệu lực bị hủy và hoàn lại cho người dùng",
+      "loai": "thoi-diem",
+      "vi_sao": "Không chắc đây là nhiễu sai trong mọi trường hợp: với ứng dụng bị nền tảng gỡ/đình chỉ vì vi phạm, chính sách thuê bao của Google Play/Apple có thể huỷ gia hạn. Cần tra trước khi giữ làm nhiễu.",
+      "nguon": null,
+      "de_xuat": "Tra chính sách thuê bao khi ứng dụng bị gỡ của hai kho; nếu có huỷ, đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Kho trừ phí nền tảng trước",
+      "loai": "ky-thuat",
+      "vi_sao": "Với thuế gián thu (VAT/GST) mà kho thu hộ, thuế được tách khỏi giá trước rồi phí nền tảng mới tính trên phần còn lại; sơ đồ nói phí trừ trước và 'Thuế ... trừ tiếp sau đó'. Phép nhân trong chart không đổi kết quả theo thứ tự, nhưng sơ đồ dạy sai trình tự.",
+      "nguon": null,
+      "de_xuat": "Ghi: thuế kho thu hộ tách trước, phí nền tảng tính trên phần còn lại, thuế thu nhập của bạn và phí chuyển tiền sau cùng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "đây là khoản lớn nhất trong mọi khoản trừ vào doanh thu",
+      "loai": "ky-thuat",
+      "vi_sao": "Không luôn đúng: ở nước có VAT 20-27% và nhà phát triển hưởng mức 15% (chương trình nhà phát triển nhỏ hoặc thuê bao), thuế lớn hơn phí nền tảng. Lặp lại ở conceptTable 'Khoản lớn nhất'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'thường là khoản lớn nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].title",
+      "quote": "Từ giá bán tới số tiền về tay bạn",
+      "loai": "su-pham",
+      "vi_sao": "Chart vẽ hai đường thẳng theo giá bán, nhưng tỷ lệ về tay là hằng số (mặc định 59,85% ở mọi mức giá) nên trục giá bán không cho thấy gì thêm; nó không minh hoạ được điều bài dạy (các khoản nhân nhau và mức giảm cho nhà phát triển nhỏ). Bài cũng không đưa con số thật nào (30%/15%, ngưỡng doanh thu) nên T3 thiếu cụ thể.",
+      "nguon": null,
+      "de_xuat": "Cho trục x là doanh thu năm với bậc 15%/30% quanh ngưỡng chương trình nhà phát triển nhỏ, hoặc đặt giá bán 49.000 cố định và cho thấy phần về tay theo từng khoản; nêu mức thật kèm 'tra lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai hệ quả cụ thể của việc đó",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ một heading; thân bài là một paragraph, một conceptTable, một callout. Không có cơ chế khiếu nại/kháng nghị, không nêu cụ thể mức phí hay cách đăng ký chương trình giảm phí - quiz[1] hỏi đặc điểm chương trình mà thân bài chỉ có một mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho phần tiền (cách phí và thuế xếp lớp) và phần quyền (gỡ, khiếu nại, kênh riêng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "phát hiện ở kỳ đối soát đầu tiên",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'phát hiện ở kỳ đối soát đầu tiên' lặp ở explanation, realWorldExample, quiz[0].explanation và summary.commonMistake; ý 'chấp nhận chứ không thương lượng' lặp ở whyItMatters, lead, quiz[3], keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn mới thay vì nhắc cùng câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính bằng lib/lesson-blocks/expr.js ở giá trị mặc định: 20→11,97 ... 200→119,7; không NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Cả hai kho đều có chương trình giảm tỷ lệ cho nhà phát triển dưới một ngưỡng doanh thu — mức và ngưỡng hiện hành (Apple Small Business Program, Google Play 15% cho 1 triệu USD đầu) ở 2026-11, và Google Play có cần đăng ký/khai báo nhóm tài khoản không?",
+    "Thường phải chủ động đăng ký chứ không được áp dụng tự động — đúng với cả hai kho ở 2026-11?",
+    "Người dùng mới không tải được nữa, còn người đã cài thì thường vẫn dùng được — thuê bao đang chạy xử lý ra sao khi ứng dụng bị gỡ vì vi phạm?",
+    "Kho trừ phí nền tảng trước — thứ tự thuế/phí khi kho thu hộ thuế tại Việt Nam?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt rõ mất kênh phân phối với mất người dùng, và scenario cho thấy hệ quả của việc không có kênh liên hệ riêng.",
+  "giong_van": "Câu gọn và tự nhiên, nhưng bài cố ý tránh mọi con số thật nên nhiều đoạn nói chung chung ('một phần đáng kể', 'một ngưỡng nhất định')."
+}

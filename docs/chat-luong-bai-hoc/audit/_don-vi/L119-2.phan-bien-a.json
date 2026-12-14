@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "do-ty-le-cau-tra-loi-dung-tren-bo-thu",
+    "where": "sections[5].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi bỏ sót có thật: toàn bài (thân bài, flow, list Bước 4, keyTakeaways, scenario, realWorldExample, quiz[3]) đặt quy tắc giữ/quay lại theo chênh lệch số câu đúng của MỘT lần chạy, không nhắc rằng câu trả lời của trợ lý thay đổi giữa các lần chạy, cũng không dặn chạy lại lần hai trước khi kết luận. Chính track này thừa nhận tính dao động ở bài kề (khi-tro-ly-tu-tin-tra-loi-sai-mot-con-so: 'Hỏi lại nhiều lần có thể ra số khác nhau'), nên đây không phải giả định ngoài bài. Trên 10 câu, mỗi câu là 10 điểm phần trăm, chênh 1 câu (8->7 ở scenario, 7->6 ở realWorldExample) nằm trong mức có thể do chạy lại cùng bản dặn. Tuy vậy hạ xuống Medium: bước 'xem câu nào đổi từ đúng sang sai' và cột ghi chú lý do câu sai một phần giúp người học phát hiện một lần lật không có nguyên nhân; quiz[3] dùng chênh 2 câu; hậu quả của quyết định sai là quay về bản cũ hoặc giữ một thay đổi trung tính, rẻ và đảo ngược được, không gây hại nghiêm trọng.",
+    "bang_chung": "Tìm 'ngẫu nhiên|dao động|nhiễu|may rủi|chạy hai lần' trong bài: 0 kết quả về tính dao động giữa các lần chạy. Bài kề 2372 có câu 'Hỏi lại nhiều lần có thể ra số khác nhau'. Tài liệu Anthropic API (https://docs.anthropic.com/en/api/messages, tham số temperature): 'even with temperature of 0.0, the results will not be fully deterministic'. 1/10 = 10 điểm phần trăm mỗi câu."
+  },
+  {
+    "slug": "do-ty-le-cau-tra-loi-dung-tren-bo-thu",
+    "where": "quiz[1].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là ngoài mảng quiz, bài không có ký tự '%' hay cụm 'phần trăm' nào; mọi khối (chart yLabel 'Số câu đúng (trên 10)', feynman, flow, aiLab, scenario) chỉ đếm số câu trên mười, và khái niệm điểm phần trăm so với mức tăng tương đối không được dạy. Vậy câu quiz hỏi một phân biệt chưa dạy. Nhưng thổi phồng ở mức High: đáp án được khoá đúng (5/10=50%, 7/10=70%, 70-50=20 điểm phần trăm; 2/5=40% là tăng tương đối, đúng như distractor ghi), phép đổi 5/10 ra 50% là số học phổ thông, tiêu đề bài là 'Đo tỷ lệ', và explanation dạy ngay sự phân biệt sau khi trả lời. Đây là lệch giữa quiz và thân bài, không làm sai kiến thức nào.",
+    "bang_chung": "python: '%' in json(bài trừ quiz) -> False; 'phần trăm' in json(bài trừ quiz) -> False. Tính: 5/10=0,5; 7/10=0,7; 0,7-0,5=0,2 -> 20 điểm phần trăm; (7-5)/5=0,4 -> 40% tương đối. correct=2 trỏ '20 điểm phần trăm (= 70% - 50%...)', khớp."
+  }
+]

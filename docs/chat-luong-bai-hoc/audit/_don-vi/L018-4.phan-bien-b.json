@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tong-on-chang-javascript",
+    "where": "quiz[3].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi nguyên tắc một nguồn sự thật NGHĨA LÀ GÌ. Bài 238 dạy định nghĩa là 'một đối tượng trạng thái, giao diện chỉ là kết quả' (keyTakeaways), khớp phương án đúng [3]. Việc 'bước hai không đụng cây tài liệu, mọi thay đổi đi qua hàm vẽ' là một kỷ luật triển khai rút ra từ nguyên tắc, không phải nghĩa của nó. Phương án nhiễu còn đặt trọng tâm sai: nó nói về ai được sửa DOM, không nói dữ liệu nằm ở đâu, và 'toàn ứng dụng' là mở rộng quá mức. Người hiểu bài 238 chọn [3] mà không phải phân vân; đây là kiểu nhầm hệ quả với định nghĩa, tức một nhiễu hợp lệ theo luật 3.",
+    "bang_chung": "lib/lessons-data/dung-mot-ung-dung-nho.json keyTakeaways: 'Chọn một nguồn sự thật duy nhất: một đối tượng trạng thái, giao diện chỉ là kết quả.'; tong-on-chang-javascript explanation: 'Giữ dữ liệu ở ba nơi thì mỗi thay đổi phải nhân bản ra cả ba'"
+  },
+  {
+    "slug": "tong-on-chang-javascript",
+    "where": "quiz[2].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "MDN (Node.textContent, mục Differences from innerHTML) nêu rõ hai lý do không dùng innerHTML cho chữ: dễ bị XSS, và chậm hơn vì phải gọi bộ phân tích HTML. Vậy phương án [1] về bản chất là một lý do có nguồn chính thống, không phải ngộ nhận. Câu hỏi 'Vì sao nên dùng...' không giới hạn ở lý do chính. Chỉ có chữ 'nhiều' (chậm hơn nhiều) là nói quá; MDN chỉ viết 'slower', và trên thực tế chênh lệch thường nhỏ. Lời buộc có thật, nhưng mức High bị thổi phồng: phương án đúng [2] rõ ràng là lý do chính, lời giải ủng hộ nó, nên phần lớn người học vẫn chọn đúng. Nên viết lại nhiễu [1] thành một ngộ nhận thật sự sai, thay vì một lý do đúng thứ yếu.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent - innerHTML 'can be susceptible to XSS attacks' ... 'slower because it needs to invoke the HTML parser'"
+  }
+]

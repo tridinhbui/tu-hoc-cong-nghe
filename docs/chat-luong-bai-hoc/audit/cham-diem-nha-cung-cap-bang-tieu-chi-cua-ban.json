@@ -1,0 +1,108 @@
+{
+  "slug": "cham-diem-nha-cung-cap-bang-tieu-chi-cua-ban",
+  "id": 2149,
+  "unit": "L096-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Ví dụ: tỷ lệ đơn giao đúng hẹn, tỷ lệ đơn có hàng lỗi, thời gian phản hồi email trung bình. Mỗi tiêu chí phải ra được một con số.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy cộng có trọng số nhưng không dạy bước bắt buộc ở giữa: quy mỗi số đo về cùng một thang điểm (0-100) và cùng chiều. Tỷ lệ lỗi và thời gian phản hồi càng thấp càng tốt; người học làm theo bài sẽ nhân thẳng tỷ lệ lỗi (vd. 5%) hay số giờ phản hồi với trọng số, khiến nhà lỗi nhiều hơn được điểm cao hơn. quiz[2] và aiLab đưa sẵn '70 điểm lỗi hàng' mà không nói con số này từ đâu ra, nên người học không tự dựng được bảng và cũng không kiểm được bảng AI dựng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] hoặc detail bước 'Đặt trọng số' một câu và ví dụ quy đổi: điểm giao đúng hẹn = tỷ lệ đúng hẹn × 100; điểm lỗi hàng = (1 − tỷ lệ lỗi) × 100 hoặc theo bậc; thời gian phản hồi quy theo bậc (dưới 4 giờ = 100...). Có thể thêm một câu quiz hỏi vì sao không nhân thẳng tỷ lệ lỗi với trọng số.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Trọng số 50% giao đúng hẹn, 30% lỗi hàng, 20% phản hồi; nhà A được 90, 70, 80 điểm. Điểm tổng là bao nhiêu?",
+      "loai": "quiz",
+      "vi_sao": "Phép cộng có trọng số chỉ được trình bày từng bước trong feynman (nằm trong mục gập), trong phản hồi của aiLab và trong summary.formula; thân bài hiển thị (paragraph, flow) không có một phép tính mẫu nào. Câu quiz chính của bài dựa vào cơ chế mà phần lớn người học chỉ thấy gián tiếp.",
+      "nguon": null,
+      "de_xuat": "Đưa một phép tính mẫu 0,5 × 90 + 0,3 × 70 + 0,2 × 80 = 82 vào paragraph sau heading hoặc vào detail bước 'Nhờ AI dựng bảng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Điểm ba nhà lần lượt là 82, 74 và 68.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bộ số 82/74/68 nhưng aiLab responses[0] tính ra nhà B = 74,5 (đã tính lại: 0,5 × 80 + 0,3 × 75 + 0,2 × 60 = 74,5), còn responses[1] và realWorldExample ghi 74. Bài dạy 'tự tính lại một nhà bằng máy tính' mà chính các con số trong bài lệch nhau không báo làm tròn.",
+      "nguon": null,
+      "de_xuat": "Thống nhất 74,5 ở mọi chỗ, hoặc ghi rõ 'làm tròn 74'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba việc bạn làm, một việc AI làm",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; đọc riêng heading không ra dàn ý lập luận. Các ý chọn thước đo, quy đổi, trọng số, kiểm và dùng bảng để trao đổi không có heading dẫn, nên bài đọc như một chuỗi khối nối tiếp.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng bước lập luận, vd. 'Tiêu chí tốt là tiêu chí ra số từ sổ sách', 'Trọng số là điều bạn coi trọng, viết thành con số', 'Điểm thấp là câu hỏi, chưa phải câu trả lời'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Mỗi tiêu chí phải ra được một con số từ sổ sách.",
+      "loai": "bien-tap",
+      "vi_sao": "List sections[8] chép lại gần nguyên văn ý của flow sections[4] (con số, 100%, 'chưa có', tự tính lại bằng máy tính); cùng ý còn lặp ở keyTakeaways[0], quiz[0].explanation. 'Căn cứ để nói chuyện, không phải bản án' xuất hiện ở callout, flow bước 5, quiz[4].explanation và keyTakeaways[4].",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một nội dung mới (vd. sai lầm thường gặp khi quy đổi thang điểm, cỡ mẫu nhỏ) hoặc viết lại để thêm góc nhìn thay vì nhắc lại flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Nhờ AI chấm khi chưa đưa tiêu chí và số liệu thật.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có callout 'Sai lầm thường gặp' dù đây là bài quy trình; các bẫy thật của bảng điểm (số đo ngược chiều, cỡ mẫu nhỏ như 18/20 đơn khiến một lô lỗi kéo cả điểm, trọng số chọn sau khi đã thấy kết quả) không được nêu. Kịch bản sections[9] cho thấy đúng bẫy một lô lỗi nhưng nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm (hoặc thay list sections[8] bằng) một callout 'Sai lầm thường gặp' nêu hai bẫy: số đo ngược chiều và ít đơn quá để kết luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chia cho 3 không sửa được vì trọng số vẫn sai tỷ lệ",
+      "loai": "ky-thuat",
+      "vi_sao": "Lý do không chính xác: tỷ lệ giữa các trọng số không sai, chỉ tổng sai; chia điểm cho tổng trọng số (1,2) sẽ đưa về đúng thang. Chia cho 3 sai vì nhầm số tiêu chí với tổng trọng số, không phải vì 'sai tỷ lệ'.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Chia cho 3 nhầm số tiêu chí với tổng trọng số; điểm sẽ bị kéo xuống còn khoảng 40% thang.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "và AI không có phân biệt trong nước hay ngoài nước ở đây",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tiếng Việt không tự nhiên, nghĩa mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Viết: 'và AI chấm được nhà cung cấp ở bất kỳ đâu, miễn có số liệu.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[1].options", "ket_qua": "khop", "ghi_chu": "Bài không có khối mã; tính lại bằng python3: 18/20 = 0,9; 20/18 = 1,111; 2/20 = 0,1; 18/100 = 0,18 - khớp mọi phương án."},
+    {"where": "quiz[2].options", "ket_qua": "khop", "ghi_chu": "82 (đúng), 79 (gán ngược), 80 (trung bình), 240 (cộng thẳng) - đều khớp phép tính ghi kèm."},
+    {"where": "sections[5].responses[0].text", "ket_qua": "khop", "ghi_chu": "A = 82, B = 74,5, C = 68 khớp; nhưng responses[1] và realWorldExample ghi B = 74."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mọi phép tính trong quiz đúng và mỗi phương án nhiễu mang đúng phép tính sai sinh ra nó; aiLab cho thấy rõ khác biệt giữa prompt có số liệu và prompt để AI bịa.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ gần đời thường; nhưng bài chỉ có một heading và nhiều ý lặp giữa flow, list, callout và keyTakeaways."
+}

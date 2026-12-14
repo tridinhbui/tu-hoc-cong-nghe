@@ -1,0 +1,72 @@
+{
+  "unit": "L076-4",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt này đã hết ngay từ truy vấn đầu tiên (giới hạn 200 truy vấn dùng chung cho mọi agent). Đã thử mở trực tiếp các nguồn gốc bằng WebFetch (doi.org -> Elsevier: chuyển hướng rồi 403; ERIC: ECONNRESET; Wiley: 403; PubMed: đòi cookie) nhưng không đọc được nguồn nào. Vì vậy mọi khẳng định đều để chua-xac-minh, không có URL nguồn. Bài chủ yếu là kỹ năng học, không có luật, thuế, hạn mức, phí hay giá; các con số '5%' và '1%' đều được bài trình bày là số AI bịa ra, không phải sự thật bài khẳng định.",
+  "claims": [
+    {
+      "slug": "hoc-nhanh-mang-viec-moi-bang-ai",
+      "where": "quiz[0].explanation (và distractor quiz[0].options[2])",
+      "quote": "giấy hay máy không khác nhau ở điểm này",
+      "claim": "Đọc trên giấy hay trên màn hình không khác nhau về ảo giác 'đọc xong thấy hiểu'.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đề xuất sửa dù chưa xác minh được. Viết lại phần giải thích để nó không phủ nhận chuyện giấy và màn hình khác nhau, ví dụ: 'đổi sang giấy không thay được bước tự nói lại - đọc trên phương tiện nào cũng có thể tạo cảm giác hiểu'. Giữ phương án nhiễu quiz[0].options[2] nhưng ghi rõ vì sao nó sai: nó không trả lời câu hỏi 'vì sao đọc chưa đủ'. Không nên khẳng định rằng hai phương tiện không khác nhau.",
+      "ghi_chu": "Không mở được nguồn nào trong phiên này. Theo hiểu biết sẵn có (chưa kiểm lại bằng công cụ): meta-analysis Delgado và cộng sự (2018, Educational Research Review, khoảng 170 nghìn người) có ghi nhận 'screen inferiority effect' nhỏ, rõ hơn với văn bản thông tin và khi bị giới hạn thời gian; Clinton (2019, Journal of Research in Reading) cũng thấy đọc trên giấy hiểu tốt hơn một chút và tự đánh giá khớp hơn; Ackerman & Goldsmith (2011) thấy người học trên màn hình tự tin quá mức nhiều hơn. Nếu đúng như vậy thì câu 'giấy hay máy không khác nhau ở điểm này' khó đứng vững, vì chính ảo giác hiểu (tự tin quá mức) là điểm hai phương tiện có khác nhau. Nó còn làm phương án nhiễu 'kém bền hơn sách giấy' bị lẫn với một phát hiện có thật. Cần người có quyền tìm kiếm tra lại các nghiên cứu trên trước khi kết luận 'sai'."
+    },
+    {
+      "slug": "hoc-nhanh-mang-viec-moi-bang-ai",
+      "where": "quiz[1].explanation; sections[5] (aiLab) parts[1].options[0].feedback",
+      "quote": "AI hay đồng ý với người hỏi nên câu 'có' thường không đáng tin",
+      "claim": "Mô hình ngôn ngữ có xu hướng chiều theo, đồng ý với người dùng (sycophancy).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên. Có thể nói mềm hơn ('AI có xu hướng chiều theo người hỏi') thay cho 'thường không đáng tin'.",
+      "ghi_chu": "Không tra được vì hết ngân sách tìm kiếm. Theo hiểu biết sẵn có, đây là hiện tượng đã được ghi nhận rộng rãi (ví dụ Sharma và cộng sự 2023, 'Towards Understanding Sycophancy in Language Models'). Khả năng cao là đúng ở mức định tính."
+    },
+    {
+      "slug": "hoc-nhanh-mang-viec-moi-bang-ai",
+      "where": "explanation; quiz[3].explanation; practicePrompt.explanation",
+      "quote": "Đọc lại nhiều lần chỉ tăng độ quen mắt.",
+      "claim": "Đọc lại tạo cảm giác quen và ảo giác hiểu, kém hiệu quả hơn tự gợi nhớ, tự giải thích hay tự làm bài kiểm tra.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ ý chính. Chữ 'chỉ' hơi tuyệt đối: đọc lại vẫn có ích một chút, chỉ là kém xa tự kiểm tra. Có thể đổi thành 'chủ yếu tăng độ quen mắt'.",
+      "ghi_chu": "Không tra được. Theo hiểu biết sẵn có, Dunlosky và cộng sự (2013) xếp đọc lại vào nhóm 'ích lợi thấp' và tự kiểm tra (practice testing) vào nhóm 'ích lợi cao'; Karpicke và cộng sự (2009) ghi nhận người học hay chọn đọc lại vì ảo giác thành thạo. Khả năng cao là đúng về hướng."
+    },
+    {
+      "slug": "hoc-nhanh-mang-viec-moi-bang-ai",
+      "where": "quiz[4].question / explanation",
+      "quote": "'công nợ quá hạn không nên vượt 5%'",
+      "claim": "Bài nêu đây là ví dụ một 'chuẩn ngành' AI bịa ra, không khẳng định nó là sự thật.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa. Bài đã nói rõ đây là số cần kiểm và ngưỡng do công ty quy định.",
+      "ghi_chu": "Không phải khẳng định của bài nên không cần tra. Ghi lại để khỏi bị hiểu nhầm là bài đưa ra chuẩn ngành."
+    },
+    {
+      "slug": "hoc-nhanh-mang-viec-moi-bang-ai",
+      "where": "sections[5] (aiLab) responses[1].text",
+      "quote": "chênh lệch dưới 1% thì bỏ qua",
+      "claim": "Là câu trả lời mẫu kém của AI, và bài tự chú thích là ngưỡng không có căn cứ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Bài đã ghi '(... tự thêm ngưỡng 1% không có căn cứ ...)', nên đây không phải khẳng định của bài."
+    },
+    {
+      "slug": "hoc-nhanh-mang-viec-moi-bang-ai",
+      "where": "realWorldExample.description; sections[5] responses[0].text",
+      "quote": "là so số khách nợ của mình với số khách ghi",
+      "claim": "Đối soát công nợ là đối chiếu số dư công nợ giữa hai bên, kèm bước xử lý chênh lệch, làm theo kỳ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Đây là khái niệm nghiệp vụ chung, không gắn với điều luật nào. Không tra được nguồn, nhưng mô tả khớp cách hiểu thông dụng (biên bản đối chiếu công nợ). Bài không nêu số hiệu văn bản hay mức phạt nào để kiểm."
+    }
+  ]
+}

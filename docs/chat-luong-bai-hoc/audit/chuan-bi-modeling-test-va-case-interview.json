@@ -1,0 +1,151 @@
+{
+  "slug": "chuan-bi-modeling-test-va-case-interview",
+  "id": 1483,
+  "unit": "L064-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].right.text",
+      "quote": "Cấu trúc có sạch không, các phần có ghép với nhau đúng không, bạn xử lý thế nào khi thiếu thông tin, và bạn có ra được kết quả trong thời hạn không.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài khái quát mọi bài kiểm tra lập trình có giờ thành dạng dựng dự án nhỏ, và nói độ tối ưu thuật toán không phải điều bị chấm. Dạng phổ biến nhất của vòng loại có giờ là bài thuật toán chấm tự động bằng ca kiểm thử ẩn, kể cả ca hiệu năng trên đầu vào lớn: ở đó lời giải đúng nhưng chậm mất điểm. Người học áp dụng nguyên văn sẽ làm sai ở dạng bài đó.",
+      "nguon": null,
+      "de_xuat": "Nói rõ bài đang nói về dạng bài dựng sản phẩm nhỏ (take-home/project có giờ), và thêm một câu: với bài chấm tự động thì độ phức tạp có bị chấm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì nói ra giúp ứng viên tự phát hiện lỗi trong tính toán của chính mình",
+      "loai": "quiz",
+      "vi_sao": "Nói to suy nghĩ giúp tự bắt lỗi là hiệu ứng có thật (rubber duck debugging), và câu hỏi \"Vì sao nên nói ra suy nghĩ…\" không giới hạn vào lý do chính, nên đây là nhiễu cũng đúng. Bản EN còn tự nhận \"not primarily about catching your own slips\".",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"lý do chính\" và giải thích trong explanation, hoặc thay nhiễu bằng một sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao nên nói ra suy nghĩ khi làm bài tình huống có người quan sát?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy việc nói ra suy nghĩ hay phỏng vấn tình huống: ý này chỉ có ở application (tuần 4) và một lựa chọn của scenario. Tiêu đề hứa \"phỏng vấn tình huống\" nhưng không khối nào trong sections nói về nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading và paragraph về phỏng vấn tình huống/nói to lập luận (người chấm cần thấy gì, nói thế nào mà không chậm), hoặc bỏ phần này khỏi tiêu đề và quiz.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đây chính là nguyên tắc phát triển theo bản khả dụng tối thiểu",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Bản khả dụng tối thiểu\" (MVP) là sản phẩm nhỏ nhất để học từ người dùng; nguyên tắc luôn có chương trình chạy trọn luồng là walking skeleton/tracer bullet. Bài chia-nho-va-giao-tung-phan dạy đúng ý này dưới tên walking skeleton, nên hai bài gọi cùng một thứ bằng hai tên.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"bộ khung đi được (walking skeleton)\" cho khớp bài chia-nho-va-giao-tung-phan.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Nguyên tắc viết code dưới áp lực thời gian là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise JavaScript nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu hỏi về mã của exercise, vd. dòng starter nào cho \"trễ 11\" thay vì 15.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Phân bổ thời gian cho một bài 90 phút",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; list, callout, comparison, exercise, chart, scenario nối liền mà không có paragraph nào giải thích vì sao chia như vậy hay vì sao làm theo lát mỏng phát hiện lỗi ghép nối sớm. Cơ chế chỉ có trong explanation của quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm hai heading mệnh đề (vì sao bản chạy được trước; điều thực sự bị chấm) mỗi cái kèm một paragraph giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Phần lớn ứng viên trượt không vì thiếu kiến thức mà vì quản lý thời gian sai",
+      "loai": "nguon",
+      "vi_sao": "Tỷ lệ \"phần lớn\" được nêu như sự thật, không nguồn; explanation câu mở đầu cũng khẳng định \"Ứng viên trượt nhiều nhất vì…\" và \"luôn được chấm cao hơn\".",
+      "nguon": null,
+      "de_xuat": "Nói như kinh nghiệm/quan sát, không như thống kê, hoặc dẫn nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].data[0].label",
+      "quote": "Đọc đề",
+      "loai": "su-pham",
+      "vi_sao": "Chart chỉ vẽ lại năm con số đã có trong list sections[2]; nó không cho thấy cơ chế nào (vd. độ trễ cộng dồn mà exercise dạy).",
+      "nguon": null,
+      "de_xuat": "Cho chart so kế hoạch cộng dồn với thực tế cộng dồn (12/34/75 so với 10/30/60) để thấy trễ tích luỹ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[1].explanation",
+      "quote": "It is not a procedural requirement and it is not primarily about catching your own slips or about the assessor's note-taking.",
+      "loai": "ban-dich",
+      "vi_sao": "Lời giải EN thêm câu bác bỏ từng nhiễu không có trong bản Việt (tương tự quiz[2], quiz[3], quiz[4] explanation); nội dung EN không khớp bản Việt hiện tại. Khoá đáp án EN khớp.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ: đưa phần bác bỏ nhiễu vào bản Việt (nó tốt hơn), hoặc cắt khỏi EN.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: in trễ 2/2/11 và \"thiếu 30\", khác expectedOutput - starter trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: đầu ra trùng expectedOutput từng ký tự. Chỉ sửa dòng late mà không sửa dòng cuối thì vẫn trượt (thiếu 30), nên phải hiểu cả hai chỗ."
+    },
+    {
+      "where": "en:sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter EN trượt."
+    },
+    {
+      "where": "en:sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Solution EN in đúng expectedOutput EN."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bài kiểm tra lập trình có giới hạn thời gian là vòng loại thực tế của gần như mọi vị trí kỹ sư. — có số liệu về mức phổ biến không?",
+    "Phần lớn ứng viên trượt không vì thiếu kiến thức mà vì quản lý thời gian sai — có nguồn cho tỷ lệ này không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chia-nho-va-giao-tung-phan",
+      "noi_dung": "Bài kia gọi nguyên tắc chương trình chạy trọn luồng mỗi tầng một việc là \"bộ khung đi được (walking skeleton)\"; bài này gọi cùng nguyên tắc là \"bản khả dụng tối thiểu\" (MVP)."
+    }
+  ],
+  "diem_manh": "Exercise cộng dồn độ trễ chạy đúng, thất bại-trước-thành-công và phụ thuộc vào hiểu trễ tích luỹ; realWorldExample hai ứng viên cụ thể.",
+  "giong_van": "Câu rõ, tiếng Việt tự nhiên, nhưng nhiều khẳng định tuyệt đối không nguồn và slug/tiêu đề còn dấu vết \"modeling test\" của bài tài chính cũ."
+}

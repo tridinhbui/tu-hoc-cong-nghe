@@ -1,0 +1,153 @@
+{
+  "slug": "phim-tat-excel-va-ky-luat-ban-phim",
+  "id": 1431,
+  "unit": "L060-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Chọn toàn bộ cột rồi cộng, chấp nhận cộng cả ô trống",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu này cũng đúng, thậm chí an toàn hơn đáp án: SUM trên cả cột (=SUM(B:B)) bỏ qua ô trống và ô chữ, nên 'cộng cả ô trống' không làm sai tổng. Chính lời giải thừa nhận Ctrl + Shift + mũi tên dừng ở ô trống đầu tiên, tức đáp án được khoá sẽ cộng thiếu trên đúng loại cột có lỗ hổng mà bài tập Python ngay trong bài dựng ra. Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật (vd. chọn vùng bằng Ctrl + Shift + mũi tên xuống khi cột có ô trống ở giữa rồi tin tổng), hoặc đổi câu hỏi để nói rõ cột liên tục không có ô trống và tổng đặt ngay dưới cột.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao nên tránh trộn ô (merge cells) trong bảng tính xử lý dữ liệu?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài hiển thị (conceptTable, callout, flow) không dạy gì về ô trộn; ý này chỉ có ở nút 'c' của scenario (khối thực hành thứ hai, nằm trong mục gập 'Học sâu hơn'), ở keyTakeaways và summary.commonMistake. Cách thay thế 'căn giữa theo vùng chọn' (Center Across Selection) chỉ xuất hiện trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout bố cục một câu nêu vì sao ô trộn phá chọn vùng/sắp xếp/kéo công thức và cách thay bằng Center Across Selection.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].task",
+      "quote": "nếu ô kế tiếp có dữ liệu thì nhảy tới ô cuối của khối liên tục đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình Ctrl + mũi tên xuống sai khi xuất phát từ một ô TRỐNG mà ô kế tiếp có dữ liệu: Excel dừng ở ô có dữ liệu đầu tiên (đầu khối), còn solution nhảy tới cuối khối. Đã chạy: từ dòng 6 (trống) solution trả dòng 8, Excel đi tới dòng 7. Năm điểm thử trong bài không chạm trường hợp này nên lỗi không lộ, nhưng quy tắc trong đề dạy sai hành vi phím.",
+      "nguon": null,
+      "de_xuat": "Viết quy tắc theo ô hiện tại: ô hiện tại và ô kế tiếp đều có dữ liệu thì tới cuối khối; còn lại thì tới ô có dữ liệu kế tiếp. Thêm điểm thử từ dòng 6.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "luôn chính xác đến đúng dòng cuối có dữ liệu",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu ngay sau trong cùng lời giải nói thao tác dừng ở ô trống giữa cột, tức không 'luôn' tới dòng cuối có dữ liệu. Hai câu mâu thuẫn nhau.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'tới đúng ô cuối của khối liên tục', rồi giữ câu cảnh báo về ô trống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Vì thao tác bằng chuột chậm hơn nhiều lần",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án câu mở đầu chỉ nêu tiền đề (chuột chậm), không trả lời 'vì sao bài kiểm tra đánh giá tốc độ'; lời giải lại bảo vệ một lý do khác (thời gian để rà soát), đúng là đáp án của quiz[4] cho cùng câu hỏi. Con số 'ba đến năm lần' không có nguồn.",
+      "nguon": null,
+      "de_xuat": "Cho câu mở đầu hỏi một điều khác quiz[4], hoặc đổi đáp án thành lý do về thời gian rà soát và bỏ con số không nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "dựng bảng tổng hợp ba tầng liên kết và dự phóng tải cho năm kỳ tới trong 90 phút",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là một khuôn đề chung chung, không có tổ chức hay tình huống thật; 'ba tầng liên kết', 'dự phóng năm kỳ', 'cắt liên kết vòng lặp' (sections[2]), 'bài kiểm tra dựng mô hình' và 'chạy kịch bản' (quiz[4]) là dấu vết của đề mô hình tài chính chưa chuyển hẳn sang bối cảnh dữ liệu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống dữ liệu cụ thể (vd. tệp nhật ký 5.000 dòng cần làm sạch và tổng hợp) và bỏ các thuật ngữ mô hình tài chính sót lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn nhóm phím tắt đủ dùng cho 90% công việc",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; toàn bộ phần dạy là một conceptTable và một callout, không có paragraph nào giải thích cơ chế (vì sao Ctrl + mũi tên dừng ở rìa khối, F4 đổi $ thế nào). Heading đọc như nhãn và con số 90% không có nguồn.",
+      "nguon": null,
+      "de_xuat": "Thêm 2–3 heading dạng mệnh đề và paragraph giải thích quy tắc dừng của Ctrl + mũi tên và bốn dạng tham chiếu F4 xoay vòng ($A$1 → A$1 → $A1 → A1).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Tốc độ ở đây không phải để gây ấn tượng: nó quyết định bạn có đủ thời gian kiểm tra lại kết quả hay không.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý (tốc độ để dành thời gian rà soát) lặp ở whyItMatters, explanation, quiz[4], keyTakeaways[3], summary.keyIdea và application.secondary, không vị trí nào thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở whyItMatters; viết lại các vị trí sau theo góc khác (vd. phím nào tiết kiệm nhiều nhất, cách tập).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Tính lại toàn bộ bảng tính",
+      "loai": "quiz",
+      "vi_sao": "Ba câu đầu quiz chỉ hỏi định nghĩa phím (Ctrl + mũi tên, F2, F4), và mỗi câu có một nhiễu ngắn hẳn (vd. 'Tính lại toàn bộ bảng tính', 'Chuyển sang sheet kế tiếp trong tệp', 'Áp dụng định dạng số cho vùng dữ liệu') nằm ngoài dải ±20% (luật 6). Bài có mã Python nhưng không có câu đọc mã/dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu dự đoán: 'Con trỏ ở dòng 4, nhấn Ctrl + mũi tên xuống, dừng ở dòng nào?' dựa trên cột trong bài tập.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in 'từ dòng 4 -> dòng 5' và 'từ dòng 5 -> dòng 6' nên trượt expectedOutput như mong muốn."
+    },
+    {
+      "where": "sections[4] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput. Thử thêm từ dòng 6 (ô trống, kế tiếp có dữ liệu): trả dòng 8, khác hành vi Excel (dòng 7)."
+    },
+    {
+      "where": "en:sections[4] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Bản EN dịch chuỗi in; starter trượt."
+    },
+    {
+      "where": "en:sections[4] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Bản EN: solution in đúng expectedOutput tiếng Anh (cặp solution/expectedOutput nhất quán)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bài kiểm tra xử lý dữ liệu cho vị trí kỹ thuật thường giới hạn 60 đến 90 phút — có nguồn nào về thời lượng phổ biến của bài kiểm tra dữ liệu không?",
+    "Người dùng chuột mất khoảng ba đến năm lần thời gian cho cùng một thao tác — con số này lấy từ nghiên cứu nào?",
+    "vì sao bài kiểm tra dữ liệu cấm dùng chuột — bài kiểm tra dữ liệu trong tuyển dụng kỹ thuật có thật sự cấm chuột không, hay đây là thông lệ riêng của đề mô hình tài chính?",
+    "Bốn nhóm phím tắt đủ dùng cho 90% công việc — con số 90% có nguồn không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "dung-mo-hinh-lien-ket-trong-bang-tinh",
+      "noi_dung": "Bài này nói 'Dán giá trị là thao tác bắt buộc khi cắt liên kết vòng lặp' (sections[2]), trong khi quiz[3] của bài 1433 coi 'Đặt giá trị cố định cho đại lượng đó' là cách sai để tránh vòng lặp và dạy dùng giá trị kỳ trước."
+    }
+  ],
+  "diem_manh": "Khối flow 'Soát một bảng lạ trong hai phút' biến bộ phím tắt thành một quy trình rà soát cụ thể có lý do cho từng bước, và bài tập mô phỏng Ctrl + mũi tên làm người học nghĩ về quy tắc dừng ở ô trống.",
+  "giong_van": "Câu ngắn, rõ, thuật ngữ Excel giữ nguyên, nhưng phần dạy chỉ là bảng và callout dưới một heading, cùng một ý về 'thời gian để rà soát' lặp ở sáu trường; bản EN khoá đúng mọi câu và khớp bản Việt, chỉ thêm vài câu giải thích nhiễu."
+}

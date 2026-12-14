@@ -1,0 +1,41 @@
+{
+  "unit": "L154-1",
+  "claims": [
+    {
+      "slug": "o-cung-day-vi-sao-may-bao-day-du-luong",
+      "where": "application.secondary",
+      "quote": "Nếu ổ còn trống dưới 15% thì nên dọn sớm; hỏi IT nếu công ty có quy định về nơi lưu video họp.",
+      "claim": "Ngưỡng còn trống dưới 15% là lúc nên dọn ổ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.microsoft.com/en-us/windows/free-up-drive-space-in-windows-85529ccb-c365-490d-b548-831022bc9b32",
+          "trich": "running out of storage space, you may notice slower performance"
+        }
+      ],
+      "de_xuat": "Giữ con số nhưng gắn nhãn là quy tắc kinh nghiệm, ví dụ: 'Một quy tắc kinh nghiệm phổ biến: nếu ổ còn trống dưới khoảng 15% thì nên dọn sớm'. Không gán nó cho Microsoft hay Apple.",
+      "ghi_chu": "Trang hỗ trợ chính thức của Microsoft về dọn ổ không nêu ngưỡng phần trăm nào; nó chỉ nói ổ gần đầy có thể làm máy chậm hoặc lỗi cài cập nhật. Không tìm được nguồn nhà sản xuất hệ điều hành nào nêu 15%, vì hết lượt tìm kiếm nên chưa kiểm được trang của Apple. Bài không gán con số cho nhà sản xuất nào và lời khuyên an toàn, nên khó thành lỗi; chỉ cần ghi rõ đây là quy tắc kinh nghiệm."
+    },
+    {
+      "slug": "tep-nam-o-dau-may-hay-nhom-luu-tru-chung",
+      "where": "quiz[4].explanation (cùng phương án đúng quiz[4].options[2])",
+      "quote": "AI chỉ thấy những gì bạn gõ hoặc đưa vào cuộc trò chuyện; nó không tự đọc máy bạn hay thư mục công ty.",
+      "claim": "AI không bao giờ tự đọc tệp trên máy hay thư mục chung của công ty.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+          "trich": "Microsoft Copilot accesses content and context through Microsoft Graph."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+          "trich": "only surfaces organizational data to which individual users have at least view permissions"
+        }
+      ],
+      "de_xuat": "Viết điều kiện thay cho câu tuyệt đối, ví dụ: 'Một chatbot thường chỉ thấy những gì bạn gõ hoặc đưa vào. Nhưng nếu công ty bật trợ lý có kết nối (như Microsoft 365 Copilot) hoặc bạn cấp quyền Drive hay quyền cho agent trên máy, AI có thể đọc tệp mà bạn có quyền xem. Hãy hỏi IT xem trợ lý của bạn được nối với những gì.' Sửa phương án đúng quiz[4].options[2] cho khớp, ví dụ: 'Trừ khi được kết nối, AI không thấy máy bạn nên bạn phải đưa đường dẫn'. Sau khi sửa, kiểm lại độ dài các phương án.",
+      "ghi_chu": "Trang chính thức Microsoft Learn (cập nhật 2026-11-04) xác nhận Microsoft 365 Copilot đọc tài liệu, email, chat của tổ chức qua Microsoft Graph trong phạm vi quyền của người dùng, và đọc thêm dữ liệu ngoài qua Graph connector hoặc agent. Như vậy câu 'không tự đọc thư mục công ty' sai với trợ lý doanh nghiệp đã có kết nối. Với trợ lý nối Drive và agent trên máy tính, lần này chưa tra được tài liệu chính thức vì hết lượt tìm kiếm. Mức High: người học có thể nghĩ dữ liệu công ty không lộ ra trước AI và đánh giá thấp quyền truy cập khi công ty bật Copilot hoặc khi chính họ cấp quyền kết nối."
+    }
+  ]
+}

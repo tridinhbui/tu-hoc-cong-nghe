@@ -1,0 +1,115 @@
+{
+  "slug": "di-tru-lon-bop-nghet-dan",
+  "id": 116,
+  "unit": "L004-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "mà không ảnh hưởng gì tới người dùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới làm sai: chạy song song trên lưu lượng thật chỉ không ảnh hưởng người dùng khi hệ thống mới bị chặn mọi tác dụng phụ (ghi cơ sở dữ liệu, gửi email, trừ tiền, gọi dịch vụ ngoài) và chỉ so kết quả. Bài áp dụng kỹ thuật này cho hệ thống đơn hàng mà không nhắc điều kiện đó - làm theo nguyên văn có thể tạo đơn hoặc hoá đơn trùng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào list/callout: bản mới chạy ở chế độ \"bóng\", chỉ đọc hoặc ghi vào chỗ tách riêng, mọi tác dụng phụ ra ngoài bị chặn; chỉ bản cũ trả kết quả cho người dùng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bốn bước của bóp nghẹt dần",
+      "loai": "ky-thuat",
+      "vi_sao": "Tên kỹ thuật là bản dịch tự đặt của Strangler Fig pattern (Martin Fowler) nhưng thuật ngữ gốc không xuất hiện ở bất kỳ đâu trong bài, nên người học không tra cứu tiếp được; bài di-tru-he-thong-cay-da-bop-nghet trong cùng kho lại gọi nó là \"cây đa bóp nghẹt\".",
+      "nguon": null,
+      "de_xuat": "Nêu \"bóp nghẹt dần (strangler fig pattern)\" ở lần đầu và thống nhất tên với bài 1106.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "thì ba phần đã chuyển vẫn đang mang lại lợi ích.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ nói mặt lợi của việc dừng giữa chừng, bỏ qua cái giá: hai hệ thống cùng sống phải bảo trì song song. Bài di-tru-he-thong-cay-da-bop-nghet nói trạng thái nửa vời \"tệ hơn cả hai phương án ban đầu\", và bài kế go-he-thong-cu nói bỏ dở phần cuối biến khoản đầu tư thành \"khoản nợ vĩnh viễn\". Biểu đồ cũng chỉ vẽ phần đã chuyển, không vẽ chi phí duy trì hai hệ thống.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: dừng ở bước ba giữ được giá trị đã chuyển, nhưng phải trả chi phí chạy hai hệ thống cho tới khi gỡ được bản cũ - nối sang bài sau bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao viết lại toàn bộ thường thất bại?",
+      "loai": "quiz",
+      "vi_sao": "Hỏi lại gần nguyên văn openingQuestion với cùng đáp án; quiz[2] cũng trùng practicePrompt. Năm câu quiz đều là nhắc lại định nghĩa/khẳng định trong thân bài, không câu nào đặt một tình huống di trú cụ thể để người học chọn bước tiếp theo.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] và quiz[2] bằng câu áp dụng: cho một hệ thống và một phát hiện lệch khi chạy song song, hỏi bước tiếp theo hợp lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Viết lại toàn bộ chỉ hợp lý khi hệ thống cũ đủ nhỏ để hiểu hết.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tuyệt đối hoá \"chỉ\": còn những trường hợp viết lại là lựa chọn hợp lý khác, như khi không thể đặt lớp trung gian trước hệ thống cũ hoặc khi yêu cầu nghiệp vụ đã đổi tới mức phần lớn hành vi cũ không cần giữ.",
+      "nguon": null,
+      "de_xuat": "Viết \"thường chỉ hợp lý khi...\" và nêu thêm điều kiện không đặt được lớp trung gian.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Dự án viết lại hai năm",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là \"mô hình quen thuộc\" không có tổ chức hay nguồn nào, và lặp đúng ý \"bản cũ vẫn nhận tính năng mới\" đã có ở explanation, sections[2], scenario và summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp có nguồn hoặc ghi rõ là minh hoạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Xây bản thay thế song song trong khi bản cũ vẫn tiếp tục thay đổi.",
+      "loai": "bien-tap",
+      "vi_sao": "Chữ \"song song\" vừa gọi tên sai lầm (xây bản thay thế song song) vừa gọi tên kỹ thuật được khuyên (chạy song song, so kết quả), dễ khiến người học nghĩ hai thứ là một.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Xây trọn bản thay thế ở bên cạnh rồi chuyển một lần, trong khi bản cũ vẫn thay đổi\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại hai biểu thức với T trong [6,24], d trong [3,24], x từ 0 tới 24: không NaN/Infinity; với T=18, d=12 bóp nghẹt dừng ở 66,7% còn viết lại ở 0%, đúng như caption mô tả. Bài không có khối code/exercise."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "di-tru-he-thong-cay-da-bop-nghet",
+      "noi_dung": "Bài kia nói trạng thái di trú dở dang (60%) 'tệ hơn cả hai phương án ban đầu'; bài này nói dừng ở bước ba thì các phần đã chuyển 'vẫn đang mang lại lợi ích' mà không nêu cái giá. Hai bài cũng đặt hai tên Việt khác nhau cho cùng một pattern."
+    },
+    {
+      "slug": "go-he-thong-cu",
+      "noi_dung": "Bài sau nói 'Bỏ dở phần cuối biến một khoản đầu tư thành một khoản nợ vĩnh viễn', trong khi bài này trình bày việc dừng giữa chừng như một ưu điểm thuần."
+    }
+  ],
+  "diem_manh": "Kịch bản thay hệ thống đơn hàng tám tuổi dẫn người học qua đúng chuỗi quyết định thật (lớp định tuyến, phần nhỏ nhất, xử lý luật làm tròn bị lộ), và biểu đồ có thanh trượt cho thấy trực quan giá trị còn lại khi dự án bị dừng.",
+  "giong_van": "Văn rõ, câu ngắn, giải thích được vì sao viết lại hỏng; nhưng thuật ngữ gốc vắng mặt và quiz lặp lại câu mở đầu và câu luyện tập."
+}

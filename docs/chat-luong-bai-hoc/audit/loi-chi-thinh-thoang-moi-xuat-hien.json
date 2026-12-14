@@ -1,0 +1,105 @@
+{
+  "slug": "loi-chi-thinh-thoang-moi-xuat-hien",
+  "id": 2575,
+  "unit": "L139-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Chạy cùng một file, một lần lúc 10 giờ, một lần sau 5 giờ chiều",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án đúng là so sánh có kiểm soát nhưng chỉ chạy một lần mỗi phía, trong khi chính quiz[1] và chart dạy rằng với lỗi thỉnh thoảng (10%) ba lần ổn vẫn xảy ra 73%. Một lần mỗi bên không xác nhận được gì nếu lỗi không chắc chắn xảy ra; flow bước 4 cũng chỉ chạy mỗi bản một lần.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"chạy cùng một file vài lần lúc 10 giờ và vài lần sau 5 giờ chiều\", và thêm một câu trong flow: lỗi thỉnh thoảng cần lặp mỗi phía nhiều lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].task",
+      "quote": "Nếu mỗi lần chạy dùng một hạt giống (seed) cố định thì lỗi tái hiện được.",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm seed/bộ sinh số chỉ xuất hiện trong bài tập, thân bài không dạy; và starter (random.Random(0)) không phải lỗi thỉnh thoảng mà là lỗi \"không bao giờ hiện\" - đã chạy: 0/51 seed lỗi. Câu chuyện \"thỉnh thoảng báo lỗi\" trong task không khớp với hành vi của mã mẫu, nên người học không thấy được bước biến hên xui thành tái hiện được.",
+      "nguon": null,
+      "de_xuat": "Cho starter dùng random.Random() không seed (lỗi thật sự thỉnh thoảng) và nhiệm vụ là truyền seed; hoặc thêm một paragraph trước heading thực hành giải thích seed.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].hints[0]",
+      "quote": "Dòng “rng = random.Random(...)” đang truyền hằng số 0; hãy truyền tham số “seed”.",
+      "loai": "quiz",
+      "vi_sao": "Gợi ý đầu nói thẳng dòng và từ cần đổi; phép sửa là một token. Bài tập không đòi hiểu cách quét seed hay đọc kết quả.",
+      "nguon": null,
+      "de_xuat": "Để gợi ý đầu chỉ hướng (\"tham số seed có được dùng không?\"), giữ chi tiết cho gợi ý thứ hai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[4]",
+      "quote": "Sau 6-8 dòng: tìm điều kiện có trong MỌI lần hỏng mà KHÔNG có trong lần ổn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc này chỉ đúng khi điều kiện kích hoạt đủ và chắc chắn; nếu lỗi chỉ xảy ra một phần số lần dưới điều kiện đó (đúng mô hình bài dùng ở chart), điều kiện cũng có mặt ở các lần ổn. quiz[3].explanation lặp lại: \"nếu lần ổn cũng dùng file dài thì 'file dài' không phải thủ phạm\".",
+      "nguon": null,
+      "de_xuat": "Thêm \"thường gặp hơn ở lần hỏng\" thay cho \"KHÔNG có trong lần ổn\", hoặc nói rõ giới hạn: điều kiện có thể cần kết hợp với yếu tố khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Nhật ký bốn cột và điểm chung",
+      "loai": "bien-tap",
+      "vi_sao": "Heading và list nói nhật ký bốn cột, summary.action và application nói bảng 5 cột (ngày, giờ, file, kết quả, ghi chú), keyTakeaways lại kể năm mục khác (có người chạy).",
+      "nguon": null,
+      "de_xuat": "Thống nhất một mẫu nhật ký và dùng cùng các cột ở mọi trường.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Công cụ gộp báo cáo của bạn chạy ổn thứ Hai, Ba, báo lỗi thứ Tư, rồi thứ Năm lại chạy ổn.",
+      "loai": "bien-tap",
+      "vi_sao": "lead lặp gần nguyên văn tình huống câu mở đầu; quiz[0] cũng hỏi lại đúng câu mở đầu (bước đầu tiên = ghi nhật ký).",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0] sang một tình huống khác (vd. đọc một nhật ký ngắn để tìm điều kiện) để thêm phép thử thay vì lặp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[13] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Python 3.13: in 0 seed lỗi, None, [False, False, False], False - khác expectedOutput, trượt đúng yêu cầu."
+    },
+    {
+      "where": "sections[13] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 9 seed lỗi, seed đầu 2, [True, True, True], True. Sửa riêng dòng seed trong starter cũng in đúng."
+    },
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 100*(1-0.9^3)=27.1, khớp đoạn \"khoảng 27%\" và quiz[1] \"khoảng 73%\"."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Biến trực giác \"chạy lại thấy ổn\" thành phép tính xác suất có chart kéo được, rồi nối sang thử có kiểm soát và bài tập quét seed.",
+  "giong_van": "Tự nhiên, heading có mạch (\"Vì sao chạy lại cho qua là cái bẫy\"), ví dụ người thật việc thật; vài chỗ không nhất quán số cột nhật ký."
+}

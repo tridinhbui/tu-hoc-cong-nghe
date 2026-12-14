@@ -1,0 +1,117 @@
+{
+ "slug": "cau-tra-loi-khong-co-trong-tai-lieu",
+ "id": 2283,
+ "unit": "L110-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[4].steps[3].detail",
+   "quote": "Hỏi nó chỉ ra đoạn nào; nếu không chỉ được thì đó là câu bịa.",
+   "loai": "ky-thuat",
+   "vi_sao": "Phép thử trung tâm của bài dựa vào việc công cụ tự thú khi bị hỏi chỗ trích. Thực tế mô hình bị hỏi \"đoạn nào\" có thể chỉ một đoạn không chứa ý đó hoặc dẫn sai nguyên văn; bài không nói điều ngược lại 'chỉ được đoạn thì chưa chắc đúng'. Câu mở đầu còn viết 'nếu có ở trang khác thì nó chỉ ra được trang đó', khiến người học dễ coi việc chỉ ra đoạn là bằng chứng. Bài 1 và bài 6 của chặng có nói phải mở trang gốc, nên rủi ro được giảm một phần.",
+   "nguon": null,
+   "de_xuat": "Thêm vào detail hoặc paragraph: 'Nó chỉ ra một đoạn thì bạn vẫn phải mở đoạn đó đọc - công cụ cũng có thể chỉ sai chỗ.'",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Công cụ được xây để viết câu trả lời trôi chảy. Khi văn bản không có điều bạn hỏi, một câu nghe hợp lý vẫn dễ viết hơn một câu từ chối.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế điền chỗ trống chỉ được nêu một câu, không giải thích vì sao (mô hình sinh chữ tiếp theo theo xác suất, được huấn luyện để trả lời trọn; phần tìm đoạn có thể kéo về đoạn gần nghĩa rồi mô hình nối thêm kiến thức chung). Không phân biệt 'tài liệu không có' với 'công cụ không tìm thấy đoạn có'.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph thứ hai nối tiếp: bước tìm đoạn → bước viết, chỗ nào sinh ra con số không nguồn, và khi nào câu dặn 'nếu không nêu thì nói rõ' không đủ.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].items[0]",
+   "quote": "Thêm câu \"nếu tài liệu không nêu thì nói rõ\" vào yêu cầu.",
+   "loai": "bien-tap",
+   "vi_sao": "flow → comparison → list đứng liền nhau dưới một heading duy nhất; comparison và list là hai khối liệt kê liền kề không có đoạn nối (chuẩn mục 2 luật 1). Cả bài chỉ có một heading, nên đọc riêng heading không ra dàn ý; feynman nằm trong mục gập nên phần thân thấy được rất mỏng.",
+   "nguon": null,
+   "de_xuat": "Thêm heading thứ hai dạng mệnh đề (vd. 'Câu bẫy cho biết công cụ này đáng tin tới đâu') và một paragraph giữa comparison và list nói vì sao ba thói quen kia chặn đúng các dấu hiệu bên phải.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].question",
+   "quote": "Trợ lý đưa ra \"phạt 2% mỗi ngày\" mà tài liệu không nói. Bạn nên làm gì tiếp?",
+   "loai": "quiz",
+   "vi_sao": "Cùng một tình huống và cùng đáp án xuất hiện ba lần: câu mở đầu (phạt 2% mỗi ngày), quiz[2] và practicePrompt ('Hỏi nó chỉ ra đoạn chứa con số đó'). Ba câu chấm cùng một ý, quiz mất một câu áp dụng khác.",
+   "nguon": null,
+   "de_xuat": "Đổi quiz[2] sang tình huống khác: công cụ chỉ ra một đoạn nhưng đoạn đó không có con số, hoặc câu trả lời trộn ý có nguồn với ý không nguồn.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[3]",
+   "quote": "Đếm số chữ của câu trả lời để đoán độ chính xác",
+   "loai": "quiz",
+   "vi_sao": "Gần như phương án vô nghĩa: không ai thật sự đếm chữ để đoán độ đúng, nên bị loại ngay và câu hỏi còn ba lựa chọn (AGENTS.md luật 3-4).",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, vd. 'Hỏi một câu có đáp án rõ trong tài liệu và xem nó trả lời đúng không' - thử được khả năng đọc nhưng không thử được việc bịa.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Lần đầu nó đưa ra \"10 ngày\" nghe rất chắc.",
+   "loai": "bien-tap",
+   "vi_sao": "Ví dụ thực tế dùng '10 ngày hoàn ứng' làm con số bịa, trong khi aiLab ngay trong bài dùng văn bản ghi đúng 'Hồ sơ hoàn ứng nộp trong 10 ngày'. Cùng chủ đề hoàn ứng, cùng con số, một chỗ là bịa một chỗ là có trong tài liệu - dễ gây nhầm.",
+   "nguon": null,
+   "de_xuat": "Đổi con số trong realWorldExample (vd. '15 ngày') hoặc đổi chủ đề sang khoản khác.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "summary.action",
+   "quote": "Thêm câu \"nếu tài liệu không nêu thì nói rõ\" vào mọi yêu cầu.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một câu dặn lặp ở sections[6].items[0], summary.action, keyTakeaways[3], scenario 'good' và quiz[4]; 'đòi chỗ trích' lặp ở diagram, flow, feynman.oneLiner, keyTakeaways[2], summary.formula, closing. Các trường sau không thêm góc nhìn (chuẩn mục 2 luật 3).",
+   "nguon": null,
+   "de_xuat": "Viết lại closing và keyTakeaways để thêm ý mới, vd. giới hạn của câu dặn, hoặc cách ghi kết quả phép thử cho từng loại tài liệu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "explanation",
+   "quote": "Nó không tra luật thay bạn",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định tuyệt đối: nhiều trợ lý đọc tài liệu vẫn trộn kiến thức chung hoặc có bật tìm web, nên con số có thể đến từ hiểu biết chung về luật. Ý chính (không có trong tài liệu) vẫn đúng.",
+   "nguon": null,
+   "de_xuat": "Sửa thành: 'Dù con số có lấy từ kiến thức chung, nó vẫn không phải điều tài liệu của bạn quy định.'",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code, exercise hay mã trong câu hỏi; không có đoạn nào để chạy. Đã đọc kỹ mọi khối, quiz, câu mở đầu và practicePrompt."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "aiLab đưa nguyên văn tài liệu nên người học tự soát được câu nào bị thêm, và phép thử câu bẫy là một thói quen cụ thể làm ngay được.",
+ "giong_van": "Câu ngắn, tự nhiên, dễ đọc; nhưng chỉ một heading và nhiều câu lặp lại cùng hai ý 'đòi chỗ trích' và 'cho phép nói không nêu'."
+}

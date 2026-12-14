@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "nha-thuoc-kiem-ton-kho-hang-thang-bang-bang-tinh",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng và thực tế (lệch chưa phải hao hụt, chuẩn hoá đơn vị, đếm lại trước khi ghi), nhưng thân bài chỉ có một heading, nguyên nhân lệch chỉ được liệt kê chứ không giải thích (độ trễ ngày ghi chỉ xuất hiện trong lời giải quiz), cùng một ý 'AI khoanh dòng lệch, bạn tìm lý do' lặp ở năm trường. Quiz có vài phương án nhiễu yếu ('Chỉ ảnh hưởng thẩm mỹ', 'Không cần theo dõi'), lời giải câu 5 không khớp phương án, câu 6 hỏi theo dõi hàng tuần mà thân bài gần như không dạy, và aiLab ghi 'Bảng ba cột' nhưng liệt kê bốn cột."
+  }
+]

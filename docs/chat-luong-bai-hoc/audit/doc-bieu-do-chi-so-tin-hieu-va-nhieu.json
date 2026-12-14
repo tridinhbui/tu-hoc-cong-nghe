@@ -1,0 +1,117 @@
+{
+  "slug": "doc-bieu-do-chi-so-tin-hieu-va-nhieu",
+  "id": 1215,
+  "unit": "L049-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba cách kia đều làm biểu đồ dễ nhìn hơn và không thêm thông tin nào mới.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Cách nào giúp đọc biểu đồ trung thực hơn?' không giới hạn, và nhiễu 'Tăng thời gian hiển thị để có thể thấy được xu hướng dài hạn rõ hơn' là cách người học phải làm để biết dao động nền và chu kỳ tuần - hai việc đầu tiên chính bài này dạy. Khung dài hơn đưa thêm dữ liệu chứ không chỉ 'dễ nhìn hơn'; người hiểu bài bảo vệ được phương án này, nên lời giải khẳng định sai về nó.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu đó bằng một sai lầm thật (vd. 'Đổi trục dọc về 0 cho mọi biểu đồ để không phóng đại') hoặc giới hạn câu hỏi ('cách nào thêm ngữ cảnh mà các cách kia không thêm'), và sửa câu lời giải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì các thay đổi thường được triển khai vào lúc hệ thống đang có vấn đề",
+      "loai": "quiz",
+      "vi_sao": "Đây là một nửa của chính cơ chế đúng (người ta hành động ngay sau giá trị cực đoan); đáp án chỉ thêm vế 'giá trị sau đó tự về gần trung bình'. Nhiễu đúng một phần, ranh giới với đáp án mỏng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một nhầm lẫn khác hẳn, vd. 'Vì chỉ số luôn dao động quanh một xu hướng tăng dần'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].right.text",
+      "quote": "Giá trị cực đoan vốn hiếm.",
+      "loai": "su-pham",
+      "vi_sao": "Hồi quy về trung bình - ý mà closing gọi là 'cái bẫy đắt hơn' - chỉ được nêu bằng hai câu trong ô so sánh. Bài không giải thích cơ chế: giá trị quan sát = mức thật + nhiễu, ngày tệ nhất được chọn chính vì nhiễu lớn, nên lần đo sau gần như chắc có nhiễu nhỏ hơn. Toàn bài không có khối paragraph nào; mọi cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading 'Hai cái bẫy' giải thích từng bước vì sao chọn theo giá trị cực đoan sinh ra hồi quy, và vì sao khoảng đối chứng tách được nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].title",
+      "quote": "Ba cái bẫy khi đọc một biểu đồ",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy đọc biểu đồ chỉ số nhưng không có khối chart nào cho thấy một chuỗi nhiễu thật, một dải dao động nền hay trục bị cắt. Hình minh hoạ duy nhất là bảng feynman và sơ đồ chữ, nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm chart (số liệu minh hoạ) vẽ một chuỗi ngẫu nhiên có dải dao động nền và tham số cắt trục, để người học tự thấy chuỗi ba điểm và vách núi giả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "ba mươi giây đó rất dễ đọc ra thứ không có ở đó",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead trùng nguyên văn; keyTakeaways, summary.keyIdea (= subtitle) và feynman.oneLiner chép lại các câu thân bài, nên cùng một câu hiện tới bốn lần.",
+      "nguon": null,
+      "de_xuat": "Viết lại whyItMatters theo hậu quả cụ thể (một quyết định mở rộng hoặc rollback sai), để lead mở bài bằng một góc khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Trục bị cắt",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample không phải ví dụ từ phần mềm thật mà chép lại ô so sánh 'Trục bị cắt' trong thân bài; bài không có tình huống thật nào ngoài aiLab.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống vận hành cụ thể: dashboard độ sẵn sàng 99,5–100% sau một lần triển khai, đội rollback vì vách núi giả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ba việc trước khi đọc",
+      "loai": "su-pham",
+      "vi_sao": "Heading 'Ba điểm không phải một xu hướng' là mệnh đề, nhưng 'Ba việc trước khi đọc' và 'Hai cái bẫy' là nhãn; mỗi heading chỉ theo sau một khối callout/list/comparison, không có đoạn nối, nên bài đọc như một danh sách mẹo.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề dẫn lập luận và thêm đoạn nối giữa list và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Cách phân biệt duy nhất là so với một khoảng đối chứng, không phải chờ lâu hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "'duy nhất' là khẳng định quá mạnh (còn A/B ngẫu nhiên, mô hình chuỗi thời gian, lặp lại can thiệp); thêm nữa lines[0] 'Cái bẫy thứ hai' mơ hồ vì feynman ngay trước liệt kê ba bẫy mà bẫy thứ hai là chu kỳ tuần.",
+      "nguon": null,
+      "de_xuat": "Viết 'Cách đáng tin là so với một khoảng đối chứng' và gọi tên bẫy (hồi quy về trung bình) thay vì đánh số.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[2].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Mô phỏng 100.000 tháng 30 ngày ngẫu nhiên độc lập: 88% có ít nhất 3 bước liên tiếp cùng chiều, ~100% có 3 điểm cùng chiều - khẳng định 'xác suất rất cao' đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError trộn câu đúng và câu sai rất sát thực tế, buộc người học áp dụng đúng ba phép kiểm của bài.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ cụ thể, nhưng toàn bài là chuỗi callout/list/comparison không có đoạn văn giải thích nên nghe như bản tóm tắt mẹo hơn là người giải thích cho đồng nghiệp."
+}

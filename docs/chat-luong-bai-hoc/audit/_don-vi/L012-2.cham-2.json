@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "thay-doi-la-nguyen-nhan-pho-bien-nhat",
+    "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 57.5,
+    "critical": false,
+    "ly_do_chinh": "Mã chạy đúng (starter in 'Ứng viên: 0', solution khớp expectedOutput) và khoá đáp án đúng, nhưng quiz[3] và practicePrompt tự nhận nhiễu 'đều là hệ quả có thật'/'đều đúng' (High), bài khẳng định tuyệt đối 'hệ thống không tự nhiên hỏng' và 'danh sách trống nghĩa là có thay đổi chưa được ghi lại' mà không nêu giới hạn (hỏng phần cứng, tải tăng), cảnh 'sắp hết hạn' lệch với 'hết hạn sáng nay'. Thân bài mỏng: cơ chế dữ liệu vượt ngưỡng đổi kế hoạch thực thi chỉ được nêu, heading là nhãn, list rồi comparison liền nhau, closing nói 'Ba biện pháp đó' và kiểm thử/rà soát chưa dạy trong thân bài, cùng một câu lặp ở năm trường, bài tập chỉ cần xoá một điều kiện mà gợi ý đã nói thẳng."
+  }
+]

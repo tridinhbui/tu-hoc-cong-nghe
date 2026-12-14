@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "do-hieu-qua-truoc-va-sau-co-ai",
+    "where": "sections[9].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: callout (trong file nằm ở sections[8], chỉ số 0) dặn đo xen kẽ hai cách trong cùng thời gian, nhưng mọi chỗ khác dạy thiết kế theo khối với AI luôn đi sau. Flow sections[7]: chọn 20 yêu cầu đến liên tiếp, 10 cách cũ rồi 10 có AI. Đáp án practicePrompt: 10 thư đầu cách cũ, 10 thư sau có AI. Lời giải còn khẳng định chia đôi 'giữ độ khó tương đương hai bên', điều mà chia nửa đầu/nửa sau không bảo đảm. Mâu thuẫn rõ nhất là application: hôm nay 5 yêu cầu cách cũ, ngày mai 5 yêu cầu có AI, tức đúng kiểu nhiễu theo ngày mà callout cảnh báo và mà chính lời giải practicePrompt dùng để loại phương án 'mỗi ngày một thư' ('lẫn nhiều yếu tố khác như ngày bận, ngày rảnh'). Thứ tự cố định còn trộn lẫn hiệu ứng quen tay hoặc mệt mỏi với hiệu ứng của AI. Tôi hạ xuống Medium thay vì High: cái khung chính của bài (cùng loại việc, cùng thước đo, hai cột thời gian và lỗi) vẫn đúng. Làm theo khối trong một buổi chỉ là thiên lệch nhẹ, không phải sai kiến thức. Còn lời audit nói người học sẽ có kết quả 'vô nghĩa' là phóng đại, trừ phần application chia sang hai ngày. Thêm một điểm phụ: câu hỏi practicePrompt nói 'Bạn có 10 thư' nhưng đáp án lại dùng 20 thư.",
+    "bang_chung": "Đã đọc lib/lessons-data/do-hieu-qua-truoc-va-sau-co-ai.json. sections[8].text: 'Hãy đo xen kẽ hai cách trong cùng thời gian.' sections[7].steps: 'Lấy các yêu cầu cùng loại, đến liên tiếp' / '10 yêu cầu làm cách cũ' / '10 yêu cầu làm có AI'. practicePrompt.options[0] (correct=0): 'Lấy 20 thư liên tiếp, làm 10 thư đầu cách cũ và 10 thư sau có AI'. practicePrompt.explanation: 'chia đôi giữ độ khó tương đương hai bên' và 'lẫn nhiều yếu tố khác như ngày bận, ngày rảnh'. application.message: 'Hôm nay ghi 5 yêu cầu đầu tiên ... Ngày mai sẽ ghi 5 yêu cầu còn lại có AI.' Ghi chú: sections[9] là khối aiLab, không có trường text, nên where chỉ lệch một chỉ số."
+  }
+]

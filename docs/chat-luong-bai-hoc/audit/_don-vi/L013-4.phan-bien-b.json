@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "theo-doi-he-thong-bat-dong-bo",
+    "where": "quiz[2].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án nhiễu nêu một lý do đúng và được chính bài ủng hộ: sections[5] nói chỉ số tổng hợp không trả lời được câu hỏi về một trường hợp, và explanation của chính câu này mô tả ca hỏng là 'không có tồn đọng bất thường ở tổng thể' trong khi một loại việc không được làm, tức số tổng gộp che một nhóm cá biệt. Người hiểu bài bảo vệ được phương án này. Hạ từ High xuống Medium: phương án 0 vẫn là đáp án sát bài nhất (khớp nguyên văn comparison ở sections[7]), và chữ 'tính trung bình' hơi lệch vì tồn đọng/thông lượng là tổng chứ không phải trung bình, nên đây là câu 'đáp án tốt nhất' mơ hồ chứ không phải đánh dấu sai.",
+    "bang_chung": "sections[5]: 'Các chỉ số tổng hợp về hàng đợi cần thiết nhưng chúng không trả lời được câu hỏi về một trường hợp'; quiz[2].explanation: 'không có tồn đọng bất thường ở tổng thể, và một loại việc không được làm'."
+  },
+  {
+    "slug": "theo-doi-he-thong-bat-dong-bo",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo đúng mô hình bài dùng (người tiêu thụ tự báo thời gian xử lý của lần nhận, sections[9]), thời gian xử lý đo theo từng lần nhận nên không gồm các lần thất bại trước và khoảng chờ trước lần giao lại; đo từ lúc gửi tới lúc xong (cách tính trong exercise sections[10]: xong - gui) thì gồm cả. Vì vậy đây là một lý do thật để đo đầu-cuối. Đọc cả bài: không có đoạn nào nói về thử lại (closing chỉ hẹn phần sau về nhận trùng), nên người học không có căn cứ trong bài để loại. Hạ xuống Medium: chữ tuyệt đối 'hoàn toàn... tất cả' có thể sai nếu thử lại nằm trong cùng một lần xử lý, và phương án 2 vẫn là lý do bài dạy trực tiếp, nên đây là mơ hồ đáp án tốt nhất.",
+    "bang_chung": "sections[9]: 'Người tiêu thụ báo xử lý xong trong hai trăm mili giây'; exercise solution 'tong = xong - gui' (tính từ lúc gửi, gồm mọi chờ đợi kể cả giao lại); grep thân bài không có nội dung về thử lại/backoff."
+  }
+]

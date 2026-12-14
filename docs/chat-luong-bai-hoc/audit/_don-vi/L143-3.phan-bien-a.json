@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tin-nhan-cua-khach-that-hoi-khac-cau-ban-tu-nghi",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Nội dung của đáp án đúng có dạy trong sections. 'Dùng để thấy dạng nhắn thật' nằm ở heading 'Tám tin nhắn, bốn dạng khác câu bạn nghĩ', ở paragraph về các dạng và ở flow 'Gắn nhãn dạng'. 'Gom dần thêm mỗi tuần' nằm ở nút good của scenario ('để tuần sau bổ sung tiếp từ tin khách mới'). Ý 'tin thật không phải tài liệu' được dạy ngầm: flow đưa tin thật vào bộ thử, còn scenario sửa lỗi bằng cách bổ sung vào tài liệu. Riêng câu 'chưa đủ để đo tỷ lệ' thì đúng là không có trong sections, nhưng có trong keyTakeaways[4]. LessonPageClient.tsx (khoảng dòng 542-548) hiện toàn bộ keyTakeaways trên trang bài, nên người học vẫn đọc được trước quiz. Chỗ hở là có thật nhưng nhỏ, đáng là một ghi chú nhỏ chứ không đáng mức High.",
+    "bang_chung": "Đếm trong JSON sections: 'tỷ lệ'=0, 'mở bot'=0, 'mỗi tuần'=0. Nhưng sections[10].nodes.good.text = 'để tuần sau bổ sung tiếp từ tin khách mới'; sections[2] heading 'Tám tin nhắn, bốn dạng khác câu bạn nghĩ'; components/LessonPageClient.tsx:542-548 render lesson.keyTakeaways.map(...) đầy đủ."
+  },
+  {
+    "slug": "khi-shop-doi-bang-gia-cap-nhat-noi-dung-bot-the-nao",
+    "where": "quiz[3].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: phép tính ghi kèm (12 × 3) ra 36, tức 36 lượt khách-ngày, không ra 36.000đ. Quên nhân mức chênh 20.000đ thì không có đơn vị đồng nào cả. Đây là lỗi quy tắc 3: phép tính đi kèm phải sinh ra đúng con số ghi trên phương án. Lời giải lặp lại cùng ý sai ('36.000đ thiếu mức chênh'). Dù vậy, khoá đáp án vẫn đúng (720.000đ, index 0), nên không người học nào hiểu bài bị chấm sai. Phương án lỗi chỉ trở thành một mồi nhử dễ loại. Mức Critical là thổi phồng; Medium là hợp lý, vì đây là một khẳng định số học sai hiện ra trong một câu dạy tính toán.",
+    "bang_chung": "python3: 12*3 = 36; 12*20000*3 = 720000; 20000*3 = 60000; 12*20000 = 240000. Các phương án khác (720.000đ, 240.000đ, 60.000đ) đều khớp phép tính kèm theo; chỉ options[3] lệch."
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "unit": "L112-3",
+  "claims": [
+    {
+      "slug": "hoi-them-de-bat-ai-neu-cho-chua-chac",
+      "where": "sections[3].text",
+      "quote": "Dòng này không làm AI trở nên không thể sai, nhưng buộc nó đánh dấu ranh giới và cho bạn biết nên kiểm chỗ nào trước.",
+      "claim": "Yêu cầu AI tách 'có nguồn / suy đoán / không tìm thấy' làm nó đánh dấu đúng ranh giới giữa điều có căn cứ và điều đoán.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2306.13063", "trich": "LLMs, when verbalizing their confidence, tend to be overconfident"},
+        {"url": "https://arxiv.org/abs/2305.14975", "trich": "verbalized confidences ... typically better-calibrated than the model's conditional probabilities"},
+        {"url": "https://arxiv.org/abs/2304.09848", "trich": "a mere 51.5% of generated sentences are fully supported by citations"}
+      ],
+      "de_xuat": "Đổi 'buộc nó đánh dấu ranh giới' thành ý: AI sẽ tự gắn nhãn, nhãn có ích để chọn chỗ kiểm trước nhưng thường nghiêng về quá tự tin, nên một ý ghi 'có nguồn' vẫn có thể là đoán. Sửa tương tự quiz[0].explanation ('khiến AI phải đánh dấu chỗ nào đã có dấu vết nguồn') thành 'khiến AI tự gắn nhãn cho từng ý'.",
+      "ghi_chu": "Nghiên cứu cho thấy nhãn tự nêu khớp MỘT PHẦN với độ đúng: Tian và cs. 2023 thấy độ tin nói bằng lời của ChatGPT/GPT-4/Claude hiệu chuẩn khá hơn xác suất token (giảm ECE ~50% tương đối trên TriviaQA, SciQ, TruthfulQA); Xiong và cs. (ICLR 2024) thấy độ tin nói bằng lời vẫn thiên về quá tự tin; Liu, Zhang, Liang 2023 thấy công cụ tìm kiếm sinh văn bản chỉ có 51,5% câu được trích dẫn hỗ trợ đầy đủ và 74,5% trích dẫn đúng câu gắn kèm. Chưa tìm được nghiên cứu đo đúng lời nhắc ba nhóm của bài. Bài đã tự rào (không biến AI thành không thể sai; nhãn 'có nguồn' vẫn cần mở nguồn; kịch bản AI gán sai nguồn), nên mức độ là Medium chứ không cao hơn: điểm sai là động từ 'buộc ... đánh dấu ranh giới' ngầm nói nhãn phản ánh đúng ranh giới. Ngân sách tìm kiếm web đã cạn giữa chừng; ba nguồn trên được mở trực tiếp trên arxiv.org."
+    }
+  ]
+}

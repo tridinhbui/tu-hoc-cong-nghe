@@ -1,0 +1,113 @@
+{
+  "slug": "khi-cac-nguon-noi-nguoc-nhau",
+  "id": 2315,
+  "unit": "L113-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "1. Định nghĩa: bài A ghi 'khách mua lại trong 30 ngày'; bài B ghi 'khách mua lại trong 12 tháng'.",
+      "loai": "su-pham",
+      "vi_sao": "Cùng một khác biệt 30 ngày/12 tháng được xếp vào ba ô khác nhau: paragraph xếp 'đo trong bao lâu' vào thời điểm, feynman xếp vào 'Cách đếm', còn aiLab xếp vào định nghĩa rồi kết luận 'vì khung thời gian khác nhau'. Bài dạy khung ba câu hỏi mà chính các khối không thống nhất câu nào chứa khung đo.",
+      "nguon": null,
+      "de_xuat": "Chốt một chỗ: khung đo (30 ngày/12 tháng) thuộc định nghĩa, thời điểm là năm của số liệu; sửa paragraph, feynman và response cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Hai bài báo cho hai con số khác nhau về cùng một chỉ tiêu. Cách làm nào đúng nhất?",
+      "loai": "quiz",
+      "vi_sao": "Lặp câu mở đầu với cùng bốn phương án đã viết lại; người học vừa trả lời câu mở đầu là biết đáp án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng mới, ví dụ cho hai đoạn trích và hỏi chênh lệch nằm ở câu hỏi nào trong ba.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Hai con số đo hai thứ khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 32 ký tự giữa ba nhiễu 65-75 ký tự, và ba nhiễu đều là khẳng định tuyệt đối ('chắc chắn', 'luôn', 'tự đổi ngẫu nhiên') dễ loại ngay - vi phạm luật 4 và 6 của AGENTS.md.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật và cùng độ dài, ví dụ 'Hai số so được trực tiếp vì cùng đo tỷ lệ khách quay lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Hai con số cho cùng một câu hỏi: thường cả hai cùng đúng, chỉ là đo khác nhau.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tần suất ('thường cả hai cùng đúng', 'Phần lớn các cặp', 'hầu hết') không có căn cứ và đẩy người học mặc định cả hai đúng; trường hợp một nguồn sai chỉ có ở callout cuối thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết 'thường có một lời giải thích về cách đo, nên tìm nó trước khi kết luận có số sai'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Từ hai con số lệch tới một câu báo cáo trung thực",
+      "loai": "su-pham",
+      "vi_sao": "Flow chỉ so định nghĩa giữa hai bài báo, không có bước lần ngược về nguồn gốc mà hai bài trích (khảo sát, báo cáo gốc) - kỹ năng của bài 14 ngay trước; ý này chỉ xuất hiện ở callout cho trường hợp 'mâu thuẫn là thật'.",
+      "nguon": null,
+      "de_xuat": "Thêm vào bước 2 của flow: nếu bài báo dẫn một khảo sát, mở khảo sát gốc để đọc định nghĩa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba câu hỏi để giải thích chênh lệch",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; feynman chứa trực giác (hai người tả cái quán) nằm trong mục gập. Lý do khung dài hơn cho tỷ lệ cao hơn chỉ có ở quiz[1].explanation, không ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho các phần sau và đưa câu 'khung thời gian dài hơn thì nhiều khách mua lại hơn' vào paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[2]",
+      "quote": "Không lấy trung bình, không chọn lặng lẽ.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại keyTakeaways[2] 'Không lấy trung bình và không chọn lặng lẽ.' và keyTakeaways[1]; bốn dòng closing là bản rút gọn của keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Giữ dòng đầu của closing và thay các dòng còn lại bằng một góc nhìn mới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Khi ghi cả hai con số cùng khung thời gian vào báo cáo",
+      "loai": "bien-tap",
+      "vi_sao": "'cùng khung thời gian' đọc thành 'có cùng một khung thời gian', ngược với ý (mỗi số kèm khung thời gian của nó); trường description còn lặp 'Tình huống minh hoạ:' đã có ở company.",
+      "nguon": null,
+      "de_xuat": "Viết 'Khi ghi cả hai con số, mỗi số kèm khung thời gian của nó'; bỏ tiền tố lặp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Phần lớn các cặp con số mâu thuẫn có lời giải thích rất đời thường — có nguồn nào ước lượng tỷ lệ chênh lệch số liệu do khác định nghĩa/phạm vi so với do sai số không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung ba câu hỏi đi kèm aiLab cho thấy rõ đầu ra AI khi được và không được đưa nguồn, cùng quiz[3] dạy rằng AI trả lời nhất quán không có nghĩa là đúng.",
+  "giong_van": "Tự nhiên, ví dụ quán ăn dễ hình dung; thân bài hiển thị mỏng và closing lặp keyTakeaways."
+}

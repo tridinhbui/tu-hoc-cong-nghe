@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tong-ket-ghep-dich-vu-ngoai",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Điều gì quyết định việc này dễ hay khó?' đặt sau khi đã nhận thông báo ngừng dịch vụ, không có giới hạn 'yếu tố bạn kiểm soát được' hay 'quan trọng nhất'. Lời giải tự thừa nhận 'Ba yếu tố kia đều thật', tức ba phương án nhiễu không phải ngộ nhận (trái quy tắc 3 của AGENTS.md) mà là yếu tố đúng. Lý do loại chúng ('không đổi được nhiều theo hành động của bạn hôm nay') cũng không phân biệt được: lúc thông báo đến, lớp trung gian cũng đã cố định như lượng dữ liệu hay số điểm truy cập; và số điểm truy cập đang dùng cũng là thứ bạn tự chọn khi viết mã, y như lớp trung gian. Lượng dữ liệu phải xuất và thời gian xuất có thể chặn việc chuyển bất kể mã có lớp bọc hay không. Chính bài cũng đưa 'Nếu phải đổi sang nhà cung cấp khác thì mất bao lâu?' vào danh sách kiểm như một câu hỏi riêng, không quy về lớp trung gian. Lỗi có thật, nhưng hạ xuống Medium: practicePrompt là câu hỏi hình thành, không tính vào avg_quiz_score hay cổng mở bài (AGENTS.md mô tả nó là loại 'hình thành'), và đáp án được chọn vẫn là đáp án tốt nhất theo nội dung bài dạy.",
+    "bang_chung": "lib/lessons-data/tong-ket-ghep-dich-vu-ngoai.json practicePrompt: explanation mở đầu bằng 'Ba yếu tố kia đều thật nhưng...'; câu hỏi không có từ hạn định (kiểm soát được / quan trọng nhất). Mục list trong sections có 'Nếu phải đổi sang nhà cung cấp khác thì mất bao lâu?' tách riêng. Không tra được nguồn ngoài vì WebSearch hết hạn mức của lượt."
+  }
+]

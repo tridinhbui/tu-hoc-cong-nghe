@@ -1,0 +1,234 @@
+{
+  "unit": "L027-1",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt chạy đã cạn ngay từ truy vấn đầu tiên (giới hạn chung 200 lượt/lượt chạy). Chỉ mở trực tiếp được hai nguồn: Bộ luật Lao động 2019 trên luatvietnam.vn và bài Anchoring effect trên Wikipedia. Các khẳng định về số liệu lương VN 2026, độ trễ của báo cáo lương và khả năng tra lương cũ qua BHXH vì thế để ở mức chua-xac-minh, không hạ thành sai.",
+  "claims": [
+    {
+      "slug": "don-bay-ky-nang-trong-nghe-lap-trinh",
+      "where": "whyItMatters; openingQuestion; sections[0].text (lead)",
+      "quote": "Hai người cùng năm kinh nghiệm có thể chênh nhau gấp đôi về mức lương",
+      "claim": "Cùng số năm kinh nghiệm, lương lập trình viên có thể chênh nhau gấp đôi",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ 'có thể' và thêm nguồn khảo sát lương (TopDev/ITviec) cho dải theo số năm, hoặc đổi thành 'chênh nhau rất xa' để khỏi gắn vào một hệ số cụ thể.",
+      "ghi_chu": "Không tra được báo cáo lương CNTT VN vì hết lượt tìm kiếm. 'Có thể ... gấp đôi' là khẳng định yếu (chỉ cần tồn tại), nên rủi ro thấp; vẫn nên có nguồn vì bài dựng cả câu mở đầu trên con số này."
+    },
+    {
+      "slug": "don-bay-ky-nang-trong-nghe-lap-trinh",
+      "where": "sections[6].right.text (comparison); quiz[1].explanation",
+      "quote": "Đứng trong nhóm mười phần trăm ở HAI lĩnh vực khác nhau. Hiếm hơn nhiều so với đứng trong nhóm một phần trăm ở một lĩnh vực",
+      "claim": "Top 10% ở hai lĩnh vực hiếm hơn nhiều so với top 1% ở một lĩnh vực",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [],
+      "de_xuat": "Sửa thành 'hiếm ngang với nhóm một phần trăm ở một lĩnh vực, mà thường dễ đạt tới hơn nhiều'. Nếu muốn giữ 'hiếm hơn', đổi thành top 10% ở BA lĩnh vực (0,1%).",
+      "ghi_chu": "Lỗi số học, kiểm được không cần nguồn: nếu hai kỹ năng độc lập, 10% × 10% = 1%, tức hiếm ngang chứ không 'hiếm hơn nhiều'. Nếu hai kỹ năng tương quan dương thì nhóm giao còn đông hơn 1%. Ý 'dễ đạt tới hơn' thì đúng. Câu này lặp lại ở quiz[1].explanation, nên sửa cả hai chỗ."
+    },
+    {
+      "slug": "biet-gia-thi-truong-cua-minh",
+      "where": "realWorldExample.description; quiz[3].question",
+      "quote": "Người thứ hai tra được dải thật cho vị trí ấy là 16 đến 22 triệu, đề nghị 20 và nhận được 19.",
+      "claim": "Dải lương thị trường cho kiểm thử viên 3 năm kinh nghiệm ở Hà Nội là 16–22 triệu/tháng",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ghi rõ là minh hoạ (ví dụ 'Số liệu chỉ là minh hoạ', như bài 3 đã làm ở sections[6]), hoặc dẫn báo cáo lương năm 2025/2026 kèm năm. Câu 'dải thật' khiến người học dễ coi con số là tham chiếu.",
+      "ghi_chu": "Không mở được báo cáo lương TopDev (403) và không còn lượt tìm kiếm. Con số đứng trong phần ví dụ thực tế và được gọi là 'dải thật', nên một khi lỗi thời thì người học sẽ mang nó đi đàm phán. Phép tính trong ví dụ (13 → 15 so với 16–22) và điểm giữa 19 ở quiz[3].options[3] đều khớp."
+    },
+    {
+      "slug": "biet-gia-thi-truong-cua-minh",
+      "where": "sections[3].concepts[1].def (conceptTable); sections[7].steps[2].detail (flow)",
+      "quote": "Nhược điểm là thường trễ một năm và gộp nhiều loại hình doanh nghiệp vào một nhóm.",
+      "claim": "Báo cáo lương ngành thường trễ khoảng một năm",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết mềm hơn và hướng dẫn cách kiểm: 'số liệu thường thu từ năm trước khi công bố - xem kỳ khảo sát ghi trong báo cáo'.",
+      "ghi_chu": "Hợp lý về hướng (báo cáo năm thường công bố cuối năm hoặc đầu năm sau, dựa trên khảo sát thu trong năm), nhưng 'một năm' là con số cụ thể mà chưa có nguồn. Không tra được do hết lượt tìm kiếm."
+    },
+    {
+      "slug": "biet-gia-thi-truong-cua-minh",
+      "where": "sections[3].concepts[0].def (conceptTable); sections[7].steps[2].detail",
+      "quote": "nhiều tin ghi dải rất rộng hoặc không ghi, và mức chào thường là mức khởi điểm.",
+      "claim": "Mức lương ghi trong tin tuyển dụng thường là mức khởi điểm",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên, hoặc thêm 'theo kinh nghiệm của nhiều nhà tuyển dụng'.",
+      "ghi_chu": "Là nhận định thực hành, không có nguồn chính thống để kiểm."
+    },
+    {
+      "slug": "biet-gia-thi-truong-cua-minh",
+      "where": "quiz[0].options[0] (phương án nhiễu)",
+      "quote": "Vì phần trăm tăng lương hằng năm do nhà nước quy định chứ không do thị trường",
+      "claim": "(nhiễu) Nhà nước quy định phần trăm tăng lương hằng năm",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/lao-dong/bo-luat-lao-dong-2019-179015-d1.html",
+          "trich": "được thỏa thuận trong hợp đồng lao động, thỏa ước lao động tập thể"
+        }
+      ],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Nhiễu này sai đúng như mong muốn: Điều 103 BLLĐ 2019 để việc nâng lương cho hợp đồng, thoả ước tập thể hoặc quy chế của người sử dụng lao động thoả thuận, và Điều 93 giao thang, bảng lương cho người sử dụng lao động tự xây dựng. Với khu vực doanh nghiệp, nhà nước chỉ quy định lương tối thiểu vùng."
+    },
+    {
+      "slug": "biet-gia-thi-truong-cua-minh",
+      "where": "quiz[1].options[3] (phương án nhiễu)",
+      "quote": "Vì mức lương tối thiểu vùng đã bao hàm toàn bộ chi phí sinh hoạt cơ bản",
+      "claim": "(nhiễu) Lương tối thiểu vùng đã bao hàm toàn bộ chi phí sinh hoạt cơ bản",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/lao-dong/bo-luat-lao-dong-2019-179015-d1.html",
+          "trich": "Mức lương tối thiểu là mức lương thấp nhất được trả cho người lao động"
+        }
+      ],
+      "de_xuat": "Không bắt buộc sửa. Có thể viết rõ hướng sai hơn, ví dụ 'Vì lương tối thiểu vùng đã là mức sàn mà mọi công ty phải tính theo chi phí sinh hoạt'.",
+      "ghi_chu": "Điều 91 BLLĐ 2019 nói lương tối thiểu nhằm bảo đảm mức sống tối thiểu của người lao động và gia đình họ, nên vế 'bao hàm chi phí sinh hoạt cơ bản' gần đúng với ý định của luật. Nhiễu vẫn sai vì nó không trả lời câu 'vì sao' (đáp án đúng là nhu cầu không đo giá trị công việc), nên không phải đáp án bị khoá nhầm. Chỉ ghi lại để người soạn biết nhiễu này đúng một phần."
+    },
+    {
+      "slug": "biet-gia-thi-truong-cua-minh",
+      "where": "quiz[0].options[2] (phương án nhiễu)",
+      "quote": "Vì mức lương cũ luôn được ghi trong hồ sơ bảo hiểm xã hội nên không giấu được",
+      "claim": "(nhiễu) Mức lương cũ luôn nằm trong hồ sơ BHXH nên công ty mới biết được",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Xem mục tương ứng ở dam-phan-luong-khi-nhan-viec-moi quiz[1].options[2]. Hai bài dùng cùng một nhiễu, nên sửa thì sửa cùng lúc.",
+      "ghi_chu": "Cơ quan BHXH ghi tiền lương làm căn cứ đóng, và con số này có thể thấp hơn lương thực nhận. Chưa xác minh được năm 2026 đơn vị mới có xem được lịch sử mức đóng của người lao động qua hệ thống kê khai hay không (hết lượt tìm kiếm)."
+    },
+    {
+      "slug": "dam-phan-luong-khi-nhan-viec-moi",
+      "where": "sections[2].text (paragraph)",
+      "quote": "Neo do bên thiếu thông tin đặt ra gần như luôn lệch về phía bất lợi cho chính họ.",
+      "claim": "Neo do bên thiếu thông tin đặt ra gần như luôn bất lợi cho họ",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anchoring_effect",
+          "trich": "negotiators who set the first offer frequently achieve economically more advantageous results"
+        }
+      ],
+      "de_xuat": "Viết lại có điều kiện: 'Neo do bên chưa tra thị trường đặt ra dễ lệch về phía bất lợi cho chính họ. Khi bạn đã có dải từ khảo sát, đưa dải đó ra trước thường có lợi, vì neo kéo cả cuộc trao đổi về phía nó.' Cách viết này khớp với concepts[1] (đưa dải thị trường) của chính bài.",
+      "ghi_chu": "Các nghiên cứu về đề nghị đầu (Galinsky & Mussweiler 2001 trở đi, Wikipedia tóm lại như trích) cho thấy bên đưa con số trước thường được lợi. Lợi thế này yếu đi hoặc đảo chiều khi bên đưa ra thiếu thông tin, nên ý của bài có cơ sở; chỗ sai là 'gần như luôn' quá tuyệt đối. Chính bài cũng tự mâu thuẫn: ở tình huống sections[6] nhánh consotron, neo 25 triệu của ứng viên lại CAO hơn trần 20 triệu. Không mở được bản tóm tắt gốc của Galinsky & Mussweiler (PubMed, PsycNet không tải được), nên tôi không trích bài gốc."
+    },
+    {
+      "slug": "dam-phan-luong-khi-nhan-viec-moi",
+      "where": "quiz[0].explanation",
+      "quote": "nên neo do bạn đặt gần như chắc chắn thấp hơn mức họ sẵn sàng trả.",
+      "claim": "Neo do ứng viên đặt ở vòng đầu gần như chắc chắn thấp hơn mức nhà tuyển dụng sẵn sàng trả",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anchoring_effect",
+          "trich": "initial offers have a stronger influence on the outcome of negotiations than subsequent counteroffers"
+        }
+      ],
+      "de_xuat": "Sửa thành 'nên neo do bạn đặt có thể thấp hơn mức họ sẵn sàng trả mà bạn không biết, hoặc cao quá trần và bị dùng để dò trần'. Giữ nguyên đáp án đúng của quiz[0] (con số đầu tiên thành neo), vì ý này đúng.",
+      "ghi_chu": "Đáp án được khoá (options[2]) đúng với nghiên cứu về neo. Chỉ phần giải thích 'gần như chắc chắn thấp hơn' là sai, theo cùng lý do với sections[2]: thiếu thông tin thì sai lệch có thể theo cả hai chiều, và nhánh consotron của chính bài cho thấy chiều cao hơn."
+    },
+    {
+      "slug": "dam-phan-luong-khi-nhan-viec-moi",
+      "where": "sections[3].concepts[0].def (conceptTable); sections[7].steps[1].detail (flow); explanation",
+      "quote": "Phần lớn nhà tuyển dụng có sẵn dải và việc hỏi là bình thường, không bị coi là né tránh.",
+      "claim": "Phần lớn nhà tuyển dụng (CNTT VN) có sẵn dải ngân sách và việc hỏi ngược là bình thường",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết mềm hơn: 'Nhiều nhà tuyển dụng đã có dải được duyệt cho vị trí, nên hỏi ngược là câu hỏi hợp lý'.",
+      "ghi_chu": "Không tìm được số liệu khảo sát cho thị trường tuyển dụng CNTT VN 2026 (hết lượt tìm kiếm). Ý 'có ngân sách được duyệt' hợp lý về quy trình, nhưng 'phần lớn' và 'không bị coi là né tránh' là khẳng định định lượng mà chưa có nguồn."
+    },
+    {
+      "slug": "dam-phan-luong-khi-nhan-viec-moi",
+      "where": "quiz[1].options[2] (phương án nhiễu)",
+      "quote": "Vì công ty mới sẽ tự tra được mức lương cũ qua hồ sơ bảo hiểm xã hội",
+      "claim": "(nhiễu) Năm 2026 công ty mới tự tra được mức lương đóng BHXH ở công ty cũ",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu không xác minh được, đổi sang một hiểu lầm chắc chắn sai mà vẫn có thật, ví dụ 'Vì luật cấm nhà tuyển dụng hỏi về mức lương trước đây của ứng viên'. Với BLLĐ 2019 câu này sai: Điều 16 chỉ quy định nghĩa vụ cung cấp thông tin, không cấm hỏi lương cũ.",
+      "ghi_chu": "Rủi ro nằm ở chỗ nhiễu có thể đúng một phần: nếu đơn vị mới xem được lịch sử tiền lương đóng BHXH qua hệ thống kê khai, người học chọn phương án này cũng không hẳn sai về sự thật, chỉ sai về lý do. Lương đóng BHXH cũng thường thấp hơn lương thực nhận. Chưa kiểm được quy trình năm 2026 vì hết lượt tìm kiếm. Đáp án được khoá (options[3]) không bị ảnh hưởng."
+    },
+    {
+      "slug": "dam-phan-luong-khi-nhan-viec-moi",
+      "where": "quiz[4].options[1] (phương án nhiễu)",
+      "quote": "Vì quy định lao động buộc nhà tuyển dụng phải cho ứng viên ít nhất bảy ngày",
+      "claim": "(nhiễu) Luật buộc cho ứng viên ít nhất bảy ngày để cân nhắc lời mời",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/lao-dong/bo-luat-lao-dong-2019-179015-d1.html",
+          "trich": "Người sử dụng lao động phải cung cấp thông tin trung thực cho người lao động"
+        }
+      ],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Nhiễu sai đúng như mong muốn: phần giao kết hợp đồng của BLLĐ 2019 (Điều 16) chỉ quy định nghĩa vụ cung cấp thông tin, không có thời hạn bắt buộc để ứng viên cân nhắc. Các điều tôi đọc được không nêu thời hạn như vậy, nhưng tôi chưa đọc hết toàn văn."
+    },
+    {
+      "slug": "dam-phan-luong-khi-nhan-viec-moi",
+      "where": "quiz[2].options[2] (phương án nhiễu)",
+      "quote": "Sau khi đã làm việc được ba tháng và vượt qua thời gian thử việc",
+      "claim": "(nhiễu, ngầm định) Thời gian thử việc kết thúc trong vòng ba tháng",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/lao-dong/bo-luat-lao-dong-2019-179015-d1.html",
+          "trich": "Không quá 60 ngày đối với công việc có chức danh nghề nghiệp"
+        }
+      ],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Điều 25 BLLĐ 2019 cho thử việc tối đa 60 ngày với công việc cần trình độ từ cao đẳng trở lên (180 ngày với người quản lý doanh nghiệp), nên sau ba tháng thì lập trình viên đã qua thử việc. Phương án không ngầm khẳng định 'thử việc ba tháng'."
+    },
+    {
+      "slug": "dam-phan-luong-khi-nhan-viec-moi",
+      "where": "sections[4].label / sections[4].text (callout); quiz[3].explanation; sections[6].nodes.tot3.text",
+      "quote": "Lời hứa xem xét lại sau sáu tháng gần như không bao giờ thành hiện thực",
+      "claim": "Lời hứa xem xét lại lương sau sáu tháng gần như không bao giờ được thực hiện",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết mềm hơn: 'thường bị lùi hoặc bị quên nếu chỉ là lời hứa miệng'. Lời khuyên đi kèm (xin ghi bằng văn bản, có mốc thời gian và tiêu chí) giữ nguyên.",
+      "ghi_chu": "Khẳng định tuyệt đối ('gần như không bao giờ'), không có nguồn đo, lặp ở ba chỗ. Lời khuyên ghi vào thư mời có cơ sở pháp lý gián tiếp: Điều 103 BLLĐ 2019 để chế độ nâng lương cho hợp đồng hoặc quy chế thoả thuận."
+    },
+    {
+      "slug": "dam-phan-luong-khi-nhan-viec-moi",
+      "where": "whyItMatters",
+      "quote": "cuộc trao đổi quyết định điều đó thường kéo dài chưa tới mười phút",
+      "claim": "Cuộc trao đổi lương khi nhận việc thường dưới mười phút",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể giữ như một hình ảnh tu từ, nhưng nên bỏ 'thường' hoặc viết 'chỉ vài phút'.",
+      "ghi_chu": "Con số 'mười phút' dùng làm khung cho cả bài (realWorldExample, sections[6], sections[7]) nhưng không có nguồn."
+    },
+    {
+      "slug": "dam-phan-luong-khi-nhan-viec-moi",
+      "where": "realWorldExample.description; sections[6].nodes.hientai.text",
+      "quote": "Bốn năm sau, khoản chênh lệch ba triệu mỗi tháng ấy đã cộng thành hơn một trăm bốn mươi triệu",
+      "claim": "3 triệu/tháng × 48 tháng > 140 triệu; 15 → 17 triệu là tăng hơn 13%",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Kiểm số học: 3 × 48 = 144 triệu (chưa tính tăng lương hay lương tháng 13); 17/15 − 1 = 13,3%. Các con số 18–24 và 18/20/21/22 trong ví dụ là minh hoạ, và sections[6] có ghi 'Số liệu trong tình huống chỉ là minh hoạ'. realWorldExample thì chưa ghi câu này."
+    },
+    {
+      "slug": "dam-phan-luong-khi-nhan-viec-moi",
+      "where": "sections[5].items[3] (list); sections[7].steps[4].detail; practicePrompt.explanation",
+      "quote": "Khi ngân sách lương cứng, hãy chuyển sang thưởng ký hợp đồng, ngày phép và mốc xem xét lại",
+      "claim": "Thưởng ký hợp đồng (sign-on bonus) và thêm ngày phép là đòn bẩy thương lượng phổ biến ở thị trường CNTT VN",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Thêm các khoản phổ biến hơn ở VN (lương tháng 13, thưởng theo hiệu suất, phụ cấp, mức đóng BHXH trên lương thực) để lời khuyên dùng được ở doanh nghiệp vừa và nhỏ.",
+      "ghi_chu": "Thưởng ký hợp đồng ít gặp ở doanh nghiệp CNTT VN cỡ vừa và nhỏ hơn so với thị trường Mỹ. Không có nguồn để định lượng."
+    }
+  ]
+}

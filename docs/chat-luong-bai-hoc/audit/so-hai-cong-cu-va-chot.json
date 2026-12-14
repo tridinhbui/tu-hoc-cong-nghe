@@ -1,0 +1,138 @@
+{
+  "slug": "so-hai-cong-cu-va-chot",
+  "id": 1763,
+  "unit": "L026-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[1]",
+      "quote": "Mức giá thấp hơn tính trên toàn bộ thời gian dự kiến sử dụng của cả đội trong hai năm tới",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: câu hỏi chỉ cố định 'ngang nhau về tính năng', không cố định giá; tổng chi phí hai năm theo mức dùng của đội chính là phép quy về cùng gốc mà bài dạy ở bước đầu. Lời giải bảo giá 'đã được cân nhắc ở các bước trước', nhưng câu hỏi không nói vậy.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'ngang nhau về tính năng và tổng chi phí', hoặc thay nhiễu bằng 'giá niêm yết mỗi người thấp hơn'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vào chi phí vận hành, chia đều các năm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: phân bổ chi phí một lần trên số năm dự kiến dùng là cách tính tổng chi phí sở hữu nhiều năm phổ biến và hợp lý. Bài chỉ so năm đầu mà không nói đây là một lựa chọn khung (năm đầu phạt nặng việc chuyển đổi), và lời giải không phản bác cách chia đều.",
+      "nguon": null,
+      "de_xuat": "Nêu trong thân bài vì sao chọn khung năm đầu và khi nào nên so 2–3 năm; thay nhiễu bằng sai lầm thật (vd. 'Không tính vì nhà cung cấp mới thường hỗ trợ chuyển miễn phí').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].variables[2].description",
+      "quote": "Nhân với số người, thường lớn hơn phần phí dịch vụ ở đội nhỏ",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định bị chính số liệu của bài bác bỏ: trong exercise, chi phí học của A là 8 × 4 × 200 = 6.400 so với phí 60.000, của B là 12.800 so với 48.000 — nhỏ hơn nhiều lần phí dịch vụ. Phương trình cũng thiếu '× số người' dù mô tả biến nói phải nhân.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'có thể lớn hơn phần chênh lệch phí giữa hai bên' và thêm '× Số người' vào phương trình.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Khi phần đắt hơn mua được thứ bạn không tự làm nổi trong cùng số giờ",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm bị hỏi mà không dạy: phép quy phần chênh giá ra giờ công để so với tự làm không có trong sections; chỉ xuất hiện ở keyTakeaways[2] và practicePrompt (ẩn ý).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài: quy phần chênh giá ra giờ của đội và hỏi trong ngần ấy giờ có tự làm được thứ tương đương không.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].title",
+      "quote": "Quy hai bảng giá về tổng chi phí năm đầu",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra (chuẩn mục 5.1); exercise cũng không có trường explanation nói vì sao mã khởi đầu sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu 'đoạn mã khởi đầu in ra Chọn gì và vì sao sai' với nhiễu là các tổng tính thiếu một khoản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[0]",
+      "quote": "Quy hai bảng giá về tổng chi một năm theo mức dùng của bạn",
+      "loai": "su-pham",
+      "vi_sao": "comparison (sections[5]) và list (sections[6]) là hai khối liệt kê đứng liền nhau không có đoạn nối (chuẩn mục 2 luật 1); list lại nhắc lại bước của heading trước, không thuộc heading 'Ngang nhau thì chọn bên dễ rời hơn'.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giữa hai khối nói chi phí rời đi được đo từ ba thứ trong comparison, hoặc chuyển list lên phần đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.thang.text",
+      "quote": "Giá đắt hơn một chút mỗi tháng, nhưng khi phát hiện thiếu tính năng, nhóm chuyển đi trong một tuần mà không mất tiền trả trước.",
+      "loai": "su-pham",
+      "vi_sao": "Nhánh bắt đầu bằng 'Chọn Y vì cảm giác dùng thử dễ chịu hơn' vẫn tới kết thúc good, nên scenario thưởng cho việc bỏ qua bước quy về cùng gốc mà chính bài nói phải làm trước.",
+      "nguon": null,
+      "de_xuat": "Cho nhánh thang kết thúc trung tính hoặc nêu rõ bước bị bỏ qua đã tốn gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ngang nhau thì chọn bên dễ rời hơn",
+      "loai": "su-pham",
+      "vi_sao": "Phụ đề nói 'chọn theo chi phí rời đi', nhưng formula, exercise và chart đều chỉ tính chi phí vào (phí, chuyển đổi, học); chi phí rời đi không bao giờ được ước lượng bằng con số, nên cơ chế chính của bài chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm vào exercise hoặc formula một dòng chi phí rời đi (số chỗ gắn trực tiếp × giờ sửa mỗi chỗ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[1]",
+      "quote": "Ghi lại lý do chọn cùng một mốc xem lại - đó là phần rẻ nhất và hay bị bỏ qua nhất.",
+      "loai": "su-pham",
+      "vi_sao": "quiz[4] hỏi việc ghi lý do và mốc xem lại, nhưng thân bài chỉ nói ý này ở closing và ở một nút scenario nằm trong phần gập.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài (gần callout) nói ghi gì và vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'A: 60000 / B: 48000 / Chọn: B' — trượt như mong đợi."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 'A: 66400\\nB: 76800\\nChọn: A'; không qua được nếu không cộng đủ ba khoản."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính 60000+8xg và 64000+16xg với x 1–10, g 100–400: B luôn đắt hơn A, khớp tiêu đề và số liệu exercise."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise có số liệu cụ thể, mã khởi đầu chọn sai đúng như cảm giác của người đọc bảng giá, và chart nối thẳng vào chính bài tập.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, heading là mệnh đề, nhưng chỉ hai heading cho mười hai khối."
+}

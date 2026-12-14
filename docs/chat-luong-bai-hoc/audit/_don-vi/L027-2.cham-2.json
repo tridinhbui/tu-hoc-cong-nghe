@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "dam-phan-tang-luong-o-cong-ty-hien-tai",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 68.75,
+    "critical": false,
+    "ly_do_chinh": "Lập luận đúng, exercise chạy khớp (starter trượt, solution in đúng), scenario và ví dụ cụ thể tốt; nhưng chỉ một heading, ba ý thâm niên/chi phí/so sánh lặp ở gần mọi trường, vài khẳng định tuyệt đối ('thông tin công khai', 'lập luận duy nhất'), không dạy cách lấy dải thị trường. Quiz[1].options[3] ('mọi nhân viên đều chịu chung mức trượt giá') chính là lý do bài tự đưa ra ở nút scenario chi-phi nên cũng đúng (High), quiz không có câu đọc mã và bài tập sửa được bằng một từ mà đề đã chỉ sẵn."
+  }
+]

@@ -1,0 +1,150 @@
+{
+  "slug": "doc-so-lieu-nha-cung-cap-trung-ra",
+  "id": 1762,
+  "unit": "L026-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].steps[2].detail",
+      "quote": "Người dùng của bạn gặp cả vùng chậm, nên trung vị gần với thực tế hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lập luận tự mâu thuẫn: nếu người dùng gặp và nhớ vùng đuôi chậm (bài nói ở comparison và quiz[0].explanation), thì trung vị cũng giấu vùng đó như giá trị tốt nhất; thứ cần đo là phân vị cao (p95/p99). Bài chỉ dạy 'đo trung vị' ở callout, flow, application, dẫn người học bỏ qua đuôi khi đánh giá độ trễ — ngược với các bài khác trong kho.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: trung vị cho trải nghiệm điển hình, phân vị cao (p95/p99) cho vùng đuôi; phép thử nên ghi cả hai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].equation",
+      "quote": "Con số công bố ÷ (Hệ số dữ liệu × Hệ số mạng × Hệ số tải)",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức không phải mô hình đúng: con số công bố ở đây là tỷ lệ 'nhanh gấp 8 lần' giữa hai công cụ, còn các hệ số môi trường tác động lên cả hai bên nên tỷ lệ có thể giảm, giữ nguyên hoặc tăng; độ trễ mạng cộng thêm chứ không nhân. Khối formula trông như phép tính chính xác mà không có câu nào báo đây chỉ là hình dung.",
+      "nguon": null,
+      "de_xuat": "Bỏ khối formula, hoặc đổi thành câu minh hoạ có ghi rõ 'không phải công thức', và nói các hệ số ảnh hưởng cả hai bên.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Cấu hình máy chủ: số lõi và bộ nhớ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: dung lượng bộ nhớ của máy đo chính là thứ quyết định tập dữ liệu có nằm gọn trong bộ nhớ hay không (đáp án đúng), và số lõi có thể tạo khác biệt nhiều lần với tải song song. Lời giải 'chúng thường tạo ra khác biệt vài chục phần trăm' không đúng với phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng thứ thật sự ít ảnh hưởng (vd. 'Tên công cụ đo được dùng'), hoặc bỏ 'bộ nhớ' khỏi phương án.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Cam kết về mức độ sẵn sàng dịch vụ nên được đọc kèm thứ gì?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm bị hỏi mà không dạy: thân bài (sections) không có câu nào về cam kết mức sẵn sàng (SLA) hay cách tính thời gian gián đoạn; ý chỉ có ở keyTakeaways[4] và trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài về SLA: những gì thường không tính vào gián đoạn (bảo trì báo trước, suy giảm một phần).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Lịch sử thực tế về các sự cố đã xảy ra trong khoảng thời gian một hoặc hai năm gần đây",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: câu hỏi không giới hạn ('nên được đọc kèm thứ gì'), và lịch sử sự cố thực tế (trang trạng thái) cũng như mức bồi thường (options[1]) đều là thứ nên đọc kèm SLA; người hiểu bài bảo vệ được cả hai.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi ('thứ gì quyết định con số cam kết có nói đúng trải nghiệm của bạn'), hoặc thay hai nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì trung vị tính trên toàn bộ số lần đo",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu là một mệnh đề đúng (trung vị dùng thứ hạng của mọi lần đo), chỉ không phải lý do chính; dễ gây tranh cãi khi chấm.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. 'Vì trung vị luôn bằng giá trị trung bình nên dễ tính'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "vì vượt qua nó là chuyển từ một loại thao tác sang một loại thao tác khác hẳn về bản chất",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chính của bài (vì sao ranh giới nằm gọn trong bộ nhớ tạo khác biệt nhiều lần) chỉ được nêu, không giải thích: không nói RAM nhanh hơn ổ đĩa bao nhiêu bậc, không nói truy vấn phải đọc đĩa khi dữ liệu vượt bộ nhớ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu với bậc độ lớn: đọc bộ nhớ cỡ trăm nano giây, đọc SSD cỡ trăm micro giây, nên vượt ngưỡng là đổi bậc chứ không đổi phần trăm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "là cách tạo ra so sánh có lợi mà không cần nói dối câu nào",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu xuất hiện gần nguyên văn ở sections[5], sections[8].segments[6].error, quiz[2].explanation và keyTakeaways[3]; 'chưa tới một ngày' và 'chia đôi là đoán' cũng lặp ba lần.",
+      "nguon": null,
+      "de_xuat": "Giữ một lần ở thân bài, viết lại các chỗ khác để thêm góc nhìn (vd. cách yêu cầu cấu hình của bên bị so).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].segments[5].text",
+      "quote": "Trong bài đo, A chạy với cấu hình mặc định còn B đã được tinh chỉnh.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không dùng các thuật ngữ người học sẽ gặp trên trang nhà cung cấp: benchmark ('bài đo'), SLA, p50/p99; người học khó đối chiếu với tài liệu thật.",
+      "nguon": null,
+      "de_xuat": "Lần đầu ghi 'bài đo (benchmark)', 'cam kết sẵn sàng (SLA)', 'trung vị (p50)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một đội chọn công cụ vì số liệu công bố cho thấy nó nhanh gấp mười lần lựa chọn hiện tại.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là tình huống vô danh lặp lại đúng bộ điều kiện trong comparison; không có một trang benchmark hay tranh cãi benchmark thật nào.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp công khai có thật về benchmark gây tranh cãi, hoặc ghi rõ đây là tình huống minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] aiLab.segments",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã; kiểm tay 400 GB ÷ 2 GB = 200 lần đúng như lời giải đoạn lỗi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bảo trì có báo trước thường không được tính, sự cố ở phần bạn tự cấu hình cũng không, và nhiều nơi chỉ tính khi dịch vụ hỏng hoàn toàn — cần đối chiếu với định nghĩa downtime trong vài SLA công khai hiện hành."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "do-luong-va-phan-vi",
+      "noi_dung": "Bài kia dạy đọc phân vị cao vì trải nghiệm tệ nhất quyết định; bài này bảo đo trung vị vì 'người dùng gặp cả vùng chậm'."
+    },
+    {
+      "slug": "do-tre-duoi-vi-sao-trung-binh-noi-doi",
+      "noi_dung": "Bài kia: 'Nhìn phân vị cao'; bài này chỉ khuyên đo trung vị trong phép thử."
+    }
+  ],
+  "diem_manh": "Khối aiLab bắt lỗi suy luận trên một bản tóm tắt cụ thể (2 GB so với 400 GB) luyện đúng kỹ năng bài dạy.",
+  "giong_van": "Mạch lạc, câu gọn, giọng tự nhiên; vài câu then chốt lặp nguyên văn ở bốn trường."
+}

@@ -1,0 +1,153 @@
+{
+  "slug": "mot-luong-dat-hang-bat-dong-bo",
+  "id": 199,
+  "unit": "L014-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].nodes.answer.text",
+      "quote": "Kiểm tra kho, trừ tiền và lưu đơn quyết định khách được xác nhận hay bị từ chối nên làm ngay.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn nội bộ về chính câu hỏi của bài: flow sections[10].steps[0] nói kiểm hàng là 'phần duy nhất chạy trong yêu cầu' và steps[3] cho giữ hàng/thu tiền chạy bất đồng bộ có hành động ngược, còn nhánh thắng của kịch bản lại trừ tiền đồng bộ. Với nhánh này, openingOptions[1] ('ví dụ trừ tiền và đồng thời giữ hàng') - bị chấm sai - lại được bài bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Chọn một thiết kế và viết nhất quán ở flow, kịch bản và câu mở đầu; nếu giữ cả hai, nói rõ khi nào trừ tiền đồng bộ (cần xác nhận thanh toán ngay) và khi nào bất đồng bộ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].expectedOutput",
+      "quote": "3. Gửi thư xác nhận (không thu hồi được)",
+      "loai": "ma",
+      "vi_sao": "Đáp án bài tập đặt gửi thư (bước 3) trước 'Giao cho vận chuyển' (bước 4), cả hai đều không thu hồi được. Nếu bước 4 thất bại thì thư đã gửi cho một đơn không thành - đúng lỗi mà practicePrompt.options[0] ('phải là bước cuối cùng có thể thất bại'), sections[5].items[2] và flow steps[4] ('chỉ chạy khi mọi bước trước đã thành công') cảnh báo. Bài tập dạy ngược luật của chính bài.",
+      "nguon": null,
+      "de_xuat": "Chỉ để một bước không thu hồi được (gửi thư) ở cuối, hoặc yêu cầu bước không thu hồi được có thể thất bại đứng trước bước chỉ thông báo; đổi expectedOutput cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì các cơ chế có thể bị cấu hình sai và đối chiếu là cách phát hiện điều đó",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này đúng: đối chiếu chính là cách bắt lỗi cấu hình làm rơi sự kiện - bài trước (cong-viec-theo-lich-so-voi-su-kien, nhánh boqua) dùng đúng ví dụ 'đổi cấu hình bộ lọc làm rơi cả một loại đơn'. Lời giải không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. 'Vì hộp thư đi đã bảo đảm không mất sự kiện nên đối chiếu chỉ để làm báo cáo'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Và cái tệ nhất của khe hở đó là không cơ chế nào phát hiện được",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với quiz[4] và sections[6]/flow steps[5] của chính bài, nơi đối chiếu hằng đêm được dạy là cơ chế bắt được đơn mất sự kiện.",
+      "nguon": null,
+      "de_xuat": "Viết 'không cơ chế nào trong chuỗi sự kiện phát hiện được - chỉ một lượt đối chiếu nhìn từ ngoài'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "hộp thư đi giảm khả năng sự kiện bị mất nhưng không đưa về không",
+      "loai": "ky-thuat",
+      "vi_sao": "Mơ hồ: outbox theo giao dịch loại hẳn khe hở giữa ghi đơn và phát sự kiện (relay thử lại tới khi gửi được, đổi mất lấy trùng như bài mau-hop-thu-di nói). Phần mất còn lại nằm ở nơi khác (consumer lọc nhầm, lỗi cấu hình, hết hạn lưu giữ) mà bài không chỉ ra, nên người học dễ hiểu là outbox tự nó làm mất tin.",
+      "nguon": null,
+      "de_xuat": "Nói rõ outbox đóng khe hở nào và sự kiện còn có thể mất ở đâu sau đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].steps[0].detail",
+      "quote": "Nó trả về ngay và đơn chuyển sang trạng thái đang xử lý.",
+      "loai": "su-pham",
+      "vi_sao": "Kiểm hàng đồng bộ rồi giữ hàng bất đồng bộ tạo cửa sổ race: người dùng đã được báo 'đặt được' nhưng giữ hàng có thể thất bại sau đó. Bài không nêu đánh đổi này. Ngoài ra đơn 'chuyển trạng thái' ở bước 1 trong khi đơn được ghi ở bước 2.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về race kiểm-rồi-giữ và trạng thái người dùng thấy khi giữ hàng thất bại; đổi thứ tự câu chữ giữa bước 1 và 2.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Ghi đơn hàng VÀ ghi sự kiện vào hộp thư đi trong cùng một giao dịch.",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ phổ biến bị dịch tự chế không kèm gốc: outbox thành 'hộp thư đi', compensating action/saga thành 'hành động ngược'/'chuỗi bù trừ', idempotent thành 'bất biến khi lặp lại'. Bài tổng hợp là chỗ nên nối các tên này với tên người học sẽ gặp ngoài đời.",
+      "nguon": null,
+      "de_xuat": "Ghi transactional outbox, saga, compensating action, idempotent kèm từ Việt ở lần đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Mỗi người tiêu thụ bất biến khi lặp lại. Luồng năm bước có năm chỗ lặp lại chứ không phải một.",
+      "loai": "su-pham",
+      "vi_sao": "Phần 'ghép mọi thứ' là một list bốn ý, mỗi ý một câu khẳng định; cơ chế ràng buộc giữa các mảnh (vì sao outbox buộc consumer idempotent, vì sao bù trừ quyết định thứ tự) chỉ được nêu. Lead trùng whyItMatters; realWorldExample trùng comparison sections[8].",
+      "nguon": null,
+      "de_xuat": "Thay list bằng các paragraph nối nhau, mỗi đoạn cho thấy quyết định trước ràng buộc quyết định sau thế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao mỗi người tiêu thụ trong luồng phải bất biến khi lặp lại?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã JavaScript nhưng không câu quiz nào đọc mã/dự đoán đầu ra; bài tập chỉ có một mảng dữ liệu nên đổi tay thứ tự phần tử trong literal cũng ra đúng đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thêm câu đọc mã (vd. đoạn filter đảo điều kiện in ra gì) và thêm bộ dữ liệu thứ hai cho bài tập.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Ở cuối, vì nó không thu hồi được nên phải là bước cuối cùng có thể thất bại",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chữ khó hiểu: ý đúng là gửi thư phải đứng sau mọi bước có thể thất bại, không phải bản thân nó là 'bước cuối cùng có thể thất bại'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Ở cuối, sau mọi bước còn có thể thất bại, vì thư đã gửi thì không thu hồi được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy node: in bốn bước theo thứ tự gốc, không chú thích - trượt như mong đợi."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: khớp expectedOutput, nhưng thứ tự đó đặt gửi thư trước giao vận chuyển (xem finding)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bu-tru-loi-thay-vi-giao-dich-phan-tan",
+      "noi_dung": "Bài kia dạy 'gửi thư nên đặt ở cuối chuỗi vì nó không thu hồi được'; expectedOutput của bài tập ở đây đặt gửi thư trước 'Giao cho vận chuyển'."
+    },
+    {
+      "slug": "cong-viec-theo-lich-so-voi-su-kien",
+      "noi_dung": "Bài kia cho thấy đối chiếu bắt lỗi cấu hình bộ lọc làm rơi đơn; ở đây quiz[4] chấm sai đúng lý do đó."
+    }
+  ],
+  "diem_manh": "Flow sáu bước đi theo một đơn hàng cụ thể và tiêu chí 'người dùng cần biết gì ngay' để cắt đồng bộ được giải thích bằng phản ví dụ rõ.",
+  "giong_van": "Mạch lạc, câu ngắn, nhưng phần tổng hợp chủ yếu là liệt kê, thuật ngữ outbox/saga/idempotent bị dịch tự chế, và các khối mâu thuẫn nhau về việc nào chạy đồng bộ."
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "ty-le-loi-la-bao-nhieu-va-vi-sao-so-nho-van-dang-lo",
+  "id": 2166,
+  "unit": "L098-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao nên để bảng tính làm phép nhân phần trăm thay vì AI trong khung chat?",
+      "loai": "quiz",
+      "vi_sao": "Lý do được hỏi (bảng tính chính xác và kiểm được từng ô, AI đoán số như đoán chữ) chỉ xuất hiện trong explanation của chính câu quiz này; thân bài chỉ có list bước 4 và nhánh bad_ai của scenario (người chọn đúng nhánh không thấy), không có đoạn nào giải thích vì sao.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[5] callout hoặc sections[3] paragraph bằng một câu nói vì sao phép nhân để bảng tính làm: kết quả xác định, công thức xem lại được, còn AI trong khung chat có thể sai mà vẫn tự tin.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "mỗi hộp mất khoảng 30.000 đồng công và vật tư để làm lại, tức 6 triệu đồng mỗi tuần, khoảng 24 triệu mỗi tháng",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bộ số 10.000 / 2% / 200 / 30.000 đồng / 6 triệu / 24 triệu lặp ở openingQuestion, explanation, realWorldExample, sections[3], sections[6], sections[7]; realWorldExample gần như chép lại paragraph sections[3], không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một bộ số khác hoặc một góc khác (ví dụ lỗi phế thay vì lỗi làm lại, hoặc so với chi phí của biện pháp xử lý).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].right.text",
+      "quote": "Cụ thể, đặt được cạnh chi phí xử lý",
+      "loai": "su-pham",
+      "vi_sao": "Bài nhắc 'so với chi phí xử lý' (đáp án quiz[1]) nhưng không bao giờ cho thấy phép so đó: không có ví dụ chi phí biện pháp, không nói khi nào 2% là chấp nhận được, không nói chi phí ẩn (hàng trả về, khiếu nại). Cơ chế chỉ dừng ở một phép nhân, thiếu phần khi nào/giới hạn.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3] thêm một đoạn: 15 phút kiểm thêm mỗi ca tốn bao nhiêu, đặt cạnh 6 triệu, và khi nào chi phí xử lý lớn hơn thiệt hại thì 'bỏ qua' là quyết định đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Bước 2 - Nhân trong bảng tính để ra số sản phẩm lỗi.",
+      "loai": "su-pham",
+      "vi_sao": "Khối list đứng liền khối closing (hai khối liệt kê liền nhau không có đoạn nối, chuẩn mục 2 luật 1), và bốn bước lặp lại diagram và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Đổi list thành paragraph nối các bước với lý do của từng bước, hoặc thay bằng callout 'Sai lầm thường gặp' về nhầm dấu phẩy và 2%/20%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: 2% không có cảm giác gì cho tới khi nhân lên",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; chart, callout, comparison, scenario, list đứng nối nhau không có heading dẫn lập luận, đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối comparison (chỉ nhắc lại paragraph) bằng heading mệnh đề hoặc paragraph có cụm in đậm mở đoạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "một tháng khoảng 24 triệu",
+      "loai": "ky-thuat",
+      "vi_sao": "24 triệu là 4 tuần; một tháng trung bình khoảng 4,33 tuần nên ra khoảng 26 triệu. Có chữ 'khoảng' nên không sai, nhưng nên nói rõ giả định 4 tuần.",
+      "nguon": null,
+      "de_xuat": "Ghi 'một tháng (tính 4 tuần) khoảng 24 triệu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "Kéo thử thanh trượt trong bài để xem nếu tỷ lệ lỗi giảm một nửa thì mỗi tuần tiết kiệm được bao nhiêu sản phẩm.",
+      "loai": "bien-tap",
+      "vi_sao": "Thanh trượt của chart là sản lượng; đường 'giảm một nửa' là đường cố định. Câu gợi ý người học kéo một thanh trượt tỷ lệ không tồn tại.",
+      "nguon": null,
+      "de_xuat": "Viết 'Kéo thanh trượt sản lượng và so hai đường trong biểu đồ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "rẻ hơn bao nhiêu sản phẩm mỗi tuần",
+      "loai": "bien-tap",
+      "vi_sao": "'Rẻ hơn bao nhiêu sản phẩm' là cụm không tự nhiên; biểu đồ đo số sản phẩm, không đo tiền.",
+      "nguon": null,
+      "de_xuat": "'ít hơn bao nhiêu sản phẩm lỗi mỗi tuần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[4] chart.series", "ket_qua": "khop", "ghi_chu": "Tính out*x/100 và out*x/200 ở hai đầu thanh trượt (out 2.000/20.000, x 0,5/5): 10/5, 100/50, 100/50, 1.000/500; không NaN."},
+    {"where": "openingOptions, quiz[0], quiz[2], practicePrompt, sections[7].nodes.bad_ai", "ket_qua": "khop", "ghi_chu": "Tính lại bằng python3: 200/20/2.000/9.800; 150/15/1.500/4.850; 4.000.000/400.000/500/200.000.000; 180; 60 triệu khi nhầm 20%. Mọi phép tính trong phương án đúng."}
+  ],
+  "cau_can_tra_nguon": [
+    "AI viết chữ rất trôi nhưng dự đoán con số như đoán chữ nên có lúc sai mà vẫn tự tin — còn đúng ở mức nào với các trợ lý AI 2026-11 có công cụ chạy mã/máy tính tích hợp?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mọi phép tính trong phương án nhiễu đều đúng và mỗi nhiễu là một lỗi tính có thật (nhầm dấu phẩy, 2% thành 20%, trừ ra số đạt, quên sản lượng).",
+  "giong_van": "Câu ngắn, giọng nói chuyện tự nhiên, nhưng một bộ số minh hoạ bị nhắc lại ở sáu chỗ và bài chỉ có một heading nên đọc như chuỗi khối hơn là một lập luận."
+}

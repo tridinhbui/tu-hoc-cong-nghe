@@ -1,0 +1,128 @@
+{
+  "slug": "phan-bo-chi-phi-nen-tang-dung-chung",
+  "id": 1515,
+  "unit": "L067-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].concepts[1].def",
+      "quote": "Trừ tiếp các chi phí mà người quản lý bộ phận quyết định được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thứ tự tầng không nhất quán: tầng 1 đã trừ toàn bộ chi phí trực tiếp, rồi tầng 2 'trừ tiếp' chi phí kiểm soát được - trong báo cáo bộ phận chuẩn, chi phí kiểm soát được là một phần của chi phí truy được (trực tiếp), nên hoặc trừ hai lần, hoặc tầng 2 là chi phí không trực tiếp mà vẫn do bộ phận quyết định. Hệ quả ở scenario nút dong_gop: 'đóng bộ phận chỉ làm mất chi phí trực tiếp' và dùng con số sau chi phí trực tiếp (30 trên biểu đồ) để so giữ/đóng, bỏ qua 10 triệu chi phí kiểm soát được - khoản mà đóng bộ phận gần như chắc chắn cũng biến mất. Người học áp dụng sẽ so sai con số khi ra quyết định đóng/giữ.",
+      "nguon": null,
+      "de_xuat": "Sắp lại theo khung chuẩn: doanh thu − chi phí biến đổi → − chi phí cố định kiểm soát được (đánh giá người quản lý) → − chi phí truy được không kiểm soát được (lề bộ phận, dùng cho quyết định giữ/đóng) → − chi phí chung phân bổ. Và sửa scenario: con số so giữ/đóng là phần chi phí tránh được khi đóng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Rủi ro của việc phân bổ chi phí chung quá chi tiết là gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có khối nào nói về mức chi tiết của phân bổ hay chi phí duy trì nó; ý này chỉ có trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài về đánh đổi giữa độ chi tiết và công duy trì, hoặc thay câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao nên công khai tiêu thức phân bổ cho các bộ phận thay vì chỉ gửi con số cuối cùng?",
+      "loai": "quiz",
+      "vi_sao": "Việc công khai tiêu thức chỉ xuất hiện ở diagram và keyTakeaways; không khối nào trong sections giải thích vì sao công khai làm tranh cãi chuyển thành loại giải quyết được.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau callout nói cơ chế: người bị phân bổ không kiểm tra được con số thì phản đối con số; thấy tiêu thức thì tranh luận về dữ liệu đầu vào.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Cho ra kết quả ổn định qua các kỳ để tiện so sánh giữa các năm với nhau",
+      "loai": "quiz",
+      "vi_sao": "Nhất quán tiêu thức qua các kỳ là một đặc điểm thật của phân bổ tốt (đổi tiêu thức mỗi năm làm số liệu không so được); câu hỏi 'cần có đặc điểm gì' không giới hạn 'quan trọng nhất', nên người hiểu bài có thể bảo vệ phương án này. Lời giải bản Việt không bác nó; bản EN bác bằng một khẳng định quá mạnh.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'đặc điểm quan trọng nhất', hoặc đổi nhiễu thành 'Giữ nguyên số tiền phân bổ cho mỗi bộ phận qua các kỳ dù mức sử dụng đổi'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Chi phí trực tiếp truy được về một bộ phận cụ thể mà không cần dùng tiêu thức phân bổ nào",
+      "loai": "quiz",
+      "vi_sao": "Định nghĩa chi phí trực tiếp / chi phí chung được hỏi nhưng thân bài không định nghĩa; conceptTable chỉ dùng thuật ngữ 'chi phí trực tiếp' mà không nói nó là gì, ví dụ lương bán hàng/lương nhân sự chỉ có trong lời giải.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading đầu định nghĩa chi phí trực tiếp và chi phí chung bằng ví dụ nền tảng dùng chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba tầng của một báo cáo lợi nhuận bộ phận",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có paragraph nào và chỉ một heading; cơ chế phân bổ (gom chi phí chung, chọn tiêu thức, chia theo tỷ lệ mức dùng) không được giải thích hay tính mẫu. Kỹ năng ở tên bài - chọn tiêu thức và thấy kết quả đổi - chỉ có trong realWorldExample bằng lời, không có con số.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading và một ví dụ tính: một khoản chi phí nền tảng 100 triệu chia theo doanh thu và theo giờ máy cho hai đội, cho thấy thứ hạng đảo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[0].en",
+      "quote": "Contribution",
+      "loai": "ky-thuat",
+      "vi_sao": "'Contribution' (contribution margin) trong kế toán quản trị thường là doanh thu trừ chi phí biến đổi; doanh thu trừ chi phí trực tiếp/truy được thường gọi là direct margin hoặc segment margin. Gắn nhãn này dễ làm người học lẫn với lề đóng góp theo biến phí.",
+      "nguon": null,
+      "de_xuat": "Dùng 'Direct margin' hoặc 'Segment margin', và nếu giữ 'contribution' thì nói rõ định nghĩa dùng trong bài.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Chưa kết luận được: phải xem chi phí chung đó có giảm đi thật không nếu bỏ dòng sản phẩm",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài gấp đôi ba phương án còn lại (luật 6 AGENTS.md); ý này cũng được dạy lại ba lần (callout, scenario, practicePrompt) trong khi các khái niệm quiz hỏi thì không được dạy.",
+      "nguon": null,
+      "de_xuat": "Rút đáp án về tầm 50 ký tự hoặc kéo dài nhiễu bằng chính sai lầm của chúng; cắt bớt một trong ba lần lặp ý.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[1].explanation",
+      "quote": "stability across periods is exactly the wrong property if usage itself has shifted",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN thêm một khẳng định không có trong bản Việt và quá mạnh: nhất quán tiêu thức qua các kỳ là đặc tính mong muốn, chỉ số tiền phân bổ thì nên đổi theo mức dùng.",
+      "nguon": null,
+      "de_xuat": "Viết lại: tiêu thức nên giữ nhất quán, còn số tiền phân bổ phải chạy theo mức dùng thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] chart.data",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu đồ cột số liệu tĩnh, không có biểu thức; kiểm bằng mắt khớp với caption và scenario."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cái bẫy đóng bộ phận lỗ sau phân bổ được dạy rõ qua callout và một scenario có nhánh sai hợp lý.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài chỉ là một bảng, một callout, một scenario, một biểu đồ - không có đoạn văn nào nối chúng thành lập luận."
+}

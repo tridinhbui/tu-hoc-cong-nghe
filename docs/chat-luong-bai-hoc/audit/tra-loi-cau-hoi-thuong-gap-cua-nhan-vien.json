@@ -1,0 +1,98 @@
+{
+  "slug": "tra-loi-cau-hoi-thuong-gap-cua-nhan-vien",
+  "id": 2015,
+  "unit": "L083-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "phần nhắn quản lý khớp nên giữ",
+      "loai": "dap-an",
+      "vi_sao": "Quy định ghi 'trước ít nhất 3 ngày làm việc', còn bản AI viết 'trước 3 ngày' — mất cả 'ít nhất' lẫn 'làm việc'. Xin vào thứ Sáu để nghỉ thứ Hai là 3 ngày lịch nhưng chỉ 1 ngày làm việc. Lời giải khẳng định đoạn này 'khớp', ngược với chính điều bài dạy ở flow ('số ngày, hạn nộp, người nhận, điều kiện'), và làm nhiễu 'Cả hai đoạn' bị gán lý do sai 'mất phần đúng'.",
+      "nguon": null,
+      "de_xuat": "Giữ khoá (đoạn 'gấp vẫn được duyệt' vẫn phải xoá) nhưng sửa đoạn AI thành 'Bạn nhắn quản lý trước ít nhất 3 ngày làm việc' hoặc sửa lời giải nói rõ đoạn đầu cần sửa lại cho đủ 'ngày làm việc'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.s1.text",
+      "quote": "Chị ơi, em xin nghỉ 4 ngày từ thứ Hai tuần sau, có cần ai duyệt thêm không ạ?",
+      "loai": "ky-thuat",
+      "vi_sao": "Tin nhắn đến lúc 5 giờ chiều thứ Năm, nghỉ từ thứ Hai: trước thứ Hai chỉ còn 1 ngày làm việc (thứ Sáu, đã đếm lại), nên theo quy định 'trước ít nhất 3 ngày làm việc' của chính bài, đơn đã trễ hạn. Lựa chọn tốt nói người học 'đối chiếu hai điều kiện về hạn xin nghỉ và số ngày liên tiếp', nhưng s3 và kết 'good' chỉ xét số ngày liên tiếp và kết luận 'Nhân viên gửi đủ hai cấp duyệt và được xác nhận' — dạy đúng kiểu soát thiếu một điều kiện mà bài cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Đổi thời điểm (nghỉ từ 'thứ Hai tuần sau nữa' hoặc tin nhắn đến sáng thứ Hai) hoặc để s3 nêu cả việc đơn đã trễ hạn 3 ngày làm việc và chuyển quản lý quyết định.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "kiến thức chung về công ty khác không phải quy định của công ty bạn",
+      "loai": "ky-thuat",
+      "vi_sao": "Phương án đang bị bác là 'luật lao động chung', không phải thông lệ của công ty khác. Luật lao động là mức sàn áp cho mọi công ty (vd. Bộ luật Lao động 2019: phép năm tối thiểu, làm thêm ngày lễ ít nhất 300%); bài không lần nào nói quy định công ty nằm dưới luật, nên người học có thể dựng bản mẫu theo một quy chế thấp hơn mức luật định mà không biết cần hỏi pháp chế.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: 'AI nhớ luật có thể sai hoặc lỗi thời, và luật chỉ là mức sàn — câu trả lời phải theo quy chế công ty, đã được đối chiếu với luật bởi người phụ trách'; thêm một câu vào callout 'Không tự trả lời'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Phép chưa dùng hết được bảo lưu tới 31/3 năm sau (theo quy định phép năm hiện hành).",
+      "loai": "su-pham",
+      "vi_sao": "Comparison dùng các con số 31/3 và 'quá 3 ngày' trước khi quy định minh hoạ được nêu (chỉ có ở aiLab sections[9].task), nên người đọc chưa có gì để thấy bản trái 'bám quy định'.",
+      "nguon": null,
+      "de_xuat": "Đưa đoạn quy định minh hoạ thành một callout hoặc paragraph ngay sau heading đầu, rồi để comparison và aiLab cùng dựa vào nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Trả lời câu hỏi thường gặp của nhân viên: phép năm, giờ làm, quy trình",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa ba nhóm câu hỏi nhưng thân bài chỉ làm phép năm; giờ làm chỉ xuất hiện ở quiz[3], 'quy trình' không có ví dụ nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ ngắn về giờ làm ngày lễ hoặc một quy trình trong comparison/aiLab, hoặc thu hẹp tiêu đề.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "một nửa tin nhắn trong ngày là cùng vài câu hỏi",
+      "loai": "bien-tap",
+      "vi_sao": "Con số 'một nửa' đặt như sự thật, không nói là ước lượng minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Viết 'phần lớn tin nhắn' hoặc 'rất nhiều tin nhắn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10].nodes.s1.text",
+      "ket_qua": "lech",
+      "ghi_chu": "Bài không có khối mã; đếm lịch bằng python: từ thứ Năm tới thứ Hai kế tiếp chỉ có 1 ngày làm việc (thứ Sáu), không đủ 'ít nhất 3 ngày làm việc'. quiz[1]: 30/6 so với 31/3 lệch 3 tháng, khớp lời giải."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "làm thêm được trả gấp ba — đối chiếu Điều 98 Bộ luật Lao động 2019 (làm thêm ngày lễ ít nhất 300%) còn hiện hành ở 2026-11 nếu bổ sung câu về mức sàn của luật",
+    "Nhân viên thử việc cũng được hưởng đủ 12 ngày như nhân viên chính thức — nếu thêm ghi chú về luật: kiểm quy định hiện hành về tính phép năm theo tỷ lệ tháng làm việc và thời gian thử việc (Điều 113 BLLĐ 2019, Nghị định 145/2020)"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError dựng trên một quy định minh hoạ rõ ràng với ba lỗi đúng kiểu AI hay mắc (thêm quyền lợi, thêm chuyện tiền, đổi con số), và scenario nối thẳng lỗi đổi số đó vào hậu quả thật.",
+  "giong_van": "Giọng như đồng nghiệp hướng dẫn, câu ngắn, ví dụ cụ thể; heading 'Dặn AI ba điều, rồi soát' dẫn mạch tốt, dù heading đầu 'Bản mẫu thay cho trí nhớ' hơi nhãn."
+}

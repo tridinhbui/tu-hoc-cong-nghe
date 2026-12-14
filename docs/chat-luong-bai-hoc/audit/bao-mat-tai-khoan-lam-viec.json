@@ -1,0 +1,108 @@
+{
+  "slug": "bao-mat-tai-khoan-lam-viec",
+  "id": 1855,
+  "unit": "L080-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "một ứng dụng AI vừa đọc nội dung lạ vừa sửa, xoá được mọi tệp là đủ bộ ba nguy hiểm",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài 3 của chặng (khi-tai-lieu-ra-lenh-cho-ai) định nghĩa bộ ba là: đọc nội dung lạ, xem dữ liệu riêng, gửi được ra ngoài - và nói thiếu một trong ba thì cuộc tấn công đứt. Câu này kể hai thứ khác (đọc nội dung lạ + sửa/xoá) rồi gọi là 'đủ bộ ba', tức dạy sai lại chính khái niệm nó dẫn ra. Rủi ro của quyền sửa/xoá mọi tệp là thật, nhưng nó không phải bộ ba.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Quyền xem mọi tệp đã là dữ liệu riêng; nếu ứng dụng còn đọc nội dung lạ và gửi được ra ngoài là đủ bộ ba ở bài 3 - còn quyền sửa, xoá thì biến một lần bị lừa thành mất dữ liệu.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "hoặc bản tích hợp trong Google, Microsoft giải quyết cả hai: mã hoá, chia sẻ theo nhóm, gỡ được từng người",
+      "loai": "ky-thuat",
+      "vi_sao": "Trình quản lý mật khẩu tích hợp của Google (Google Password Manager) chỉ chia sẻ trong nhóm gia đình, và trình quản lý trong Edge/Microsoft không có chia sẻ theo nhóm làm việc với gỡ từng người; theo hiểu biết của tôi đây là tính năng của Bitwarden, 1Password và các sản phẩm doanh nghiệp tương tự. Câu này có thể khiến một phòng chọn công cụ không làm được điều bài hứa. Chưa tra được tài liệu hiện hành nên để nghi-ngo.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'bản tích hợp trong Google, Microsoft' khỏi câu nói về chia sẻ theo nhóm, hoặc nói rõ chúng hợp cho cá nhân, còn chia sẻ trong phòng cần trình quản lý có gói doanh nghiệp.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "khi một người nghỉ thì phải đổi mọi mật khẩu trong đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu này đặt 'phải đổi mật khẩu khi có người nghỉ' như nhược điểm riêng của file Excel, ngụ ý dùng trình quản lý thì gỡ người là đủ. Người đã xem được mật khẩu trong kho chung vẫn biết nó sau khi bị gỡ; chính list sections[8].items[2] của bài yêu cầu đổi mật khẩu mọi tài khoản dùng chung họ từng biết.",
+      "nguon": null,
+      "de_xuat": "Viết lại: với trình quản lý, bạn biết chính xác người đó đã truy cập những mục nào nên chỉ cần đổi đúng các mục ấy; với Excel thì phải đoán và đổi tất cả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Đồng ý, dùng xong thì gỡ quyền sau",
+      "loai": "quiz",
+      "vi_sao": "Đây là phương án người cẩn thận dễ bảo vệ nhất, nhưng explanation không nói vì sao nó sai (trong lúc dùng ứng dụng đã có toàn quyền, và một lần bị lừa là đủ).",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation một câu bác phương án 'gỡ sau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].concepts[0].def",
+      "quote": "Mạnh nhất: gắn với đúng trang thật, nên trang đăng nhập giả không lấy được gì.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích; cũng không nói rằng mã từ ứng dụng xác thực vẫn bị trang giả chuyển tiếp được - điểm phân biệt hai hạng đầu. Bài chặng 16 (trang-dang-nhap-gia-va-ma-otp) đã dạy điều này, nên nhắc một câu nối sẽ cho thấy vì sao thứ tự như vậy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: mã OTP không biết nó đang được gõ vào trang nào, passkey thì biết tên miền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].steps[2].detail",
+      "quote": "Tài khoản quảng cáo, công cụ thiết kế, nhóm chat với khách, trang mạng xã hội của công ty.",
+      "loai": "bien-tap",
+      "vi_sao": "Chép gần nguyên văn list sections[8].items[3]; flow lặp lại list nghỉ việc theo giờ trong ngày mà không thêm cơ chế nào.",
+      "nguon": null,
+      "de_xuat": "Cho flow thêm thứ list không có, vd. vì sao chuyển quyền sở hữu phải trước khi khoá, hoặc cách tìm ứng dụng đã kết nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Khi có người nghỉ việc",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, khác ba heading trước đã là mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Vd. 'Khoá email không thu hồi những gì đăng ký bằng Gmail cá nhân'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Trình quản lý mật khẩu (password manager) như Bitwarden, 1Password, hoặc bản tích hợp trong Google, Microsoft giải quyết cả hai: mã hoá, chia sẻ theo nhóm, gỡ được từng người. — Google Password Manager và trình quản lý mật khẩu của Microsoft ở 2026-11 có chia sẻ theo nhóm làm việc và gỡ từng người không?",
+    "Chia sẻ theo email đối tác và đặt ngày hết hạn — Google Drive/OneDrive ở 2026-11 có cho đặt ngày hết hạn truy cập ở mọi gói tài khoản, hay chỉ ở gói Workspace/doanh nghiệp?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "khi-tai-lieu-ra-lenh-cho-ai",
+      "noi_dung": "Bài 3 định nghĩa bộ ba nguy hiểm là nội dung lạ + dữ liệu riêng + gửi ra ngoài; quiz[2].explanation của bài này gọi 'đọc nội dung lạ + sửa, xoá mọi tệp' là đủ bộ ba."
+    }
+  ],
+  "diem_manh": "Thực tế và đúng trọng tâm: xếp hạng loại xác thực hai lớp, MFA fatigue, quyền OAuth còn nguyên sau khi đóng tab, và danh sách thu hồi khi nghỉ việc đều là những việc người đi làm làm được ngay.",
+  "giong_van": "Câu ngắn, ví dụ văn phòng cụ thể, heading phần lớn là mệnh đề; cơ chế (vì sao passkey chống trang giả) chỉ được nêu một dòng."
+}

@@ -1,0 +1,35 @@
+{
+  "unit": "L099-3",
+  "claims": [
+    {
+      "slug": "giu-bi-mat-cong-thuc-va-ban-ve-khi-dung-ai",
+      "where": "quiz[2].explanation",
+      "quote": "Tắt lịch sử chỉ là một cài đặt hiển thị và không thay được hợp đồng bảo mật của công ty bạn với khách.",
+      "claim": "Tắt lịch sử chỉ là một cài đặt hiển thị",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq", "trich": "OpenAI may keep a copy of a temporary chat for up to 30 days for safety purposes."},
+        {"url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq", "trich": "A temporary chat is not used to improve OpenAI models while it remains temporary"},
+        {"url": "https://support.google.com/gemini/answer/13278892", "trich": "your conversations will be saved with your account for up to 72 hours"}
+      ],
+      "de_xuat": "Viết lại: 'Tắt lịch sử (hay chat tạm thời) thường làm cuộc trò chuyện không dùng để huấn luyện và không hiện trong lịch sử, nhưng dữ liệu vẫn đã gửi tới máy chủ bên khác và vẫn có thể được giữ một thời gian (ví dụ ChatGPT tới 30 ngày, Gemini tới 72 giờ). Nó không thay được hợp đồng bảo mật của công ty bạn với khách.'",
+      "ghi_chu": "Không phải chỉ là hiển thị: ở ChatGPT (chat tạm thời) và Gemini (Keep Activity tắt), cài đặt này đổi cả việc dùng để huấn luyện và thời hạn lưu. Ý chính của bài (dán vào là đã gửi đi, vẫn bị lưu một thời gian, không thay hợp đồng) vẫn đúng. Câu ở explanation chính ('cài đặt cá nhân, chưa chắc thay đổi cách công ty cung cấp dịch vụ xử lý dữ liệu') chấp nhận được nhưng nên nêu rõ là vẫn có bản lưu tạm. Tài khoản công việc/trường học Gemini do quản trị viên đặt."
+    },
+    {
+      "slug": "giu-bi-mat-cong-thuc-va-ban-ve-khi-dung-ai",
+      "where": "realWorldExample.description",
+      "quote": "Năm 2023, theo các báo cáo báo chí, nhân viên Samsung dán mã nguồn và nội dung họp nội bộ vào ChatGPT, và công ty sau đó hạn chế việc dùng AI tạo sinh trên thiết bị công ty.",
+      "claim": "Năm 2023 nhân viên Samsung dán mã nguồn và nội dung họp nội bộ vào ChatGPT; công ty sau đó hạn chế AI tạo sinh trên thiết bị công ty.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://bloomberg.com/news/articles/2023-05-02/samsung-bans-chatgpt-and-other-generative-ai-use-by-staff-after-leak", "trich": "Samsung Bans Staff's AI Use After Spotting ChatGPT Data Leak (2/5/2023)"},
+        {"url": "https://www.theregister.com/2023/05/02/samsung_generative_ai_ban/", "trich": "fix bugs in source code and generate meeting minutes (unconfirmed Korean media reports)"},
+        {"url": "https://www.techradar.com/news/samsung-bans-chatgpt-use-after-employee-leak", "trich": "Samsung bans ChatGPT use after employee leak"}
+      ],
+      "de_xuat": "Giữ nguyên; có thể ghi nguồn: Bloomberg, 2/5/2023 (rò rỉ xảy ra tháng 4/2023).",
+      "ghi_chu": "Bloomberg (2/5/2023) đưa tin bản ghi nhớ nội bộ cấm dùng AI tạo sinh trên máy tính, điện thoại, máy tính bảng của công ty và trên mạng nội bộ; rò rỉ mã nguồn xảy ra vào tháng 4/2023. The Register nêu là lệnh cấm 'tạm thời', còn chuyện biên bản họp dựa trên báo chí Hàn Quốc chưa được xác nhận. Cách viết 'theo các báo cáo báo chí' và 'hạn chế' là phù hợp."
+    }
+  ]
+}

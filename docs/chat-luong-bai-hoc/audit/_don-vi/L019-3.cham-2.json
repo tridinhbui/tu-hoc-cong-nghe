@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "dong-va-hang-doi-uu-tien",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 68.75,
+    "critical": false,
+    "ly_do_chinh": "Mã chạy đúng (code in 1 3 2 5 9 8, solution khớp expectedOutput, starter trượt ở dòng 2) và flow mô tả đúng từng bước nổi/chìm, nhưng scenario nêu 'điểm số thay đổi liên tục' rồi chấm đống cỡ mười là đúng dù đống đó không xử lý được điểm thay đổi, và nhánh 'popall' làm rỗng đống; flow đặt sau exercise đòi viết chìm xuống, không có câu quiz đọc mã, đoạn dựng đống tuyến tính lạc dưới heading k phần tử, caption code không cho thấy đầu ra, nhiều câu chép lại giữa thân bài và lời giải quiz, 'bộ đệm' không kèm cache."
+  }
+]

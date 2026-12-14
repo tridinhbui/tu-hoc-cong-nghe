@@ -1,0 +1,114 @@
+{
+  "slug": "ba-tuyen-phong-ve-trong-chat-luong",
+  "id": 1536,
+  "unit": "L069-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lựa chọn kia đều là hậu quả thật và đều có thể chịu được.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Điều gì xảy ra khi ranh giới giữa ba tuyến bị mờ?\" không giới hạn (không có \"nguy hiểm nhất\"), trong khi lời giải tự nhận ba phương án nhiễu đều là hậu quả thật - người chọn chúng đúng mà bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành \"Hậu quả nguy hiểm nhất ... là gì?\" hoặc thay ba nhiễu bằng hậu quả không xảy ra.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Kiểu hỏng phổ biến nhất của tuyến thứ nhất là gì?",
+      "loai": "nguon",
+      "vi_sao": "\"Phổ biến nhất\" là khẳng định thực nghiệm không có nguồn; lời giải tự nhận ba nhiễu (áp lực thời hạn, thiếu kỹ năng, quen mã) đều là vấn đề thật, và áp lực thời hạn khó nói là hiếm hơn. Đáp án đúng được bảo vệ bằng lập luận cấu trúc, không bằng tần suất.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"kiểu hỏng nào không sửa được bằng đào tạo hay quy trình\" - đúng điều lời giải đang bảo vệ.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[0]",
+      "quote": "TUYẾN MỘT: chính đội xây ra sản phẩm. Họ sở hữu chất lượng thứ mình làm.",
+      "loai": "su-pham",
+      "vi_sao": "Bài mượn mô hình ba tuyến phòng vệ của quản trị rủi ro (IIA) mà không nói nguồn gốc hay việc mô hình đã đổi thành \"Three Lines Model\" năm 2020; tuyến hai ở mô hình gốc còn giám sát và chất vấn, không chỉ \"xây năng lực\". Thân bài nêu vai trò từng tuyến mà không có ví dụ phần mềm cụ thể (công cụ CI, khung kiểm thử, mẫu phép kiểm) cho \"xây năng lực\".",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nói mô hình đến từ đâu và cách chuyển sang chất lượng phần mềm, kèm ví dụ cụ thể việc của tuyến hai.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì tuyến thứ ba cần có thẩm quyền cao hơn để yêu cầu các đội khắc phục",
+      "loai": "quiz",
+      "vi_sao": "Báo cáo lên cấp cao hơn đúng là cho tuyến ba thẩm quyền đó; lời giải không bác phương án này nên nó gần như cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào lời giải một câu: thẩm quyền là hệ quả phụ, lý do thiết kế là tính độc lập; hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "lead",
+      "quote": "Khi trách nhiệm về chất lượng không được chia rõ, kết quả không phải là ba lớp bảo vệ mà là ba bên cùng cho rằng bên kia đang lo.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters; ý này lặp tiếp ở quiz[4].options[0] và keyTakeaways[4]. closing chép lại đáp án practicePrompt; realWorldExample lặp lại khối comparison.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở cơ chế (vì sao ba lớp biến thành ba bên đợi nhau), closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba tuyến",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn; thân bài rất mỏng (một list, một callout, một comparison, hai paragraph) - mỗi kiểu hỏng nêu một câu khẳng định, không có cơ chế từng bước hay giới hạn của mô hình (đội nhỏ không có tuyến ba riêng thì sao).",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. \"Ba tuyến trả lời ba câu hỏi khác nhau\") và thêm đoạn nói giới hạn với đội nhỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10]",
+      "quote": "Ba tuyến như ba lớp kiểm tra trong một bếp ăn",
+      "loai": "bien-tap",
+      "vi_sao": "Khối hình duy nhất là feynman, nằm trong mục gập \"Học sâu hơn\"; phần thân bài người học thấy không có khối hình nào ngoài diagram.",
+      "nguon": null,
+      "de_xuat": "Thêm một flow cho đường đi của một thay đổi qua ba tuyến trong thân bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ hai đi tìm người và nó làm mọi người che thông tin ở lần sau. Lựa chọn thứ ba",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí (practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ); lời giải bỏ qua phương án thứ tư.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung và nói một câu về phương án \"Quy trình hiện tại có chỗ nào chưa được ghi đủ\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Đây là kiểu hỏng phổ biến nhất. - có nguồn nào cho thấy hiểu tuyến một là đội khác là kiểu hỏng phổ biến nhất không?",
+    "Mô hình ba tuyến phòng vệ (IIA) - kiểm tên gọi và nội dung hiện hành (Three Lines Model 2020) trước khi bài dẫn nguồn."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản tuyến hai bị xin viết thay rồi kiểm toán báo cáo sai chỗ cho thấy đúng ba kiểu hỏng, và phép so sánh bếp ăn trong feynman dễ nhớ.",
+  "giong_van": "Câu ngắn, giọng tự nhiên, nhưng bài lặp cùng vài câu khẳng định ở nhiều trường và ít lập luận nối giữa các khối."
+}

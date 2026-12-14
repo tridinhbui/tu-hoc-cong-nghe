@@ -1,0 +1,122 @@
+{
+  "slug": "bat-bien-khi-lap-lai-dieu-kien-bat-buoc",
+  "id": 191,
+  "unit": "L014-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].text",
+      "quote": "Cách duy nhất là ghi lại rằng mình đã gửi TRƯỚC khi gửi, và kiểm tra bản ghi đó ở lần sau.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ghi 'đã gửi' trước rồi mới gửi biến việc gửi thư thành 'nhiều nhất một lần': tiến trình chết giữa lúc ghi và lúc gửi thì bản ghi nói đã gửi, lần giao lại bỏ qua, và khách không bao giờ nhận thư - một lỗi im lặng đúng loại mà chặng này đang dạy cách tránh. Bài không nêu cái giá này, lại gọi đó là 'cách duy nhất' (trong khi còn cách gửi trước rồi chấp nhận trùng, hoặc chuyển khoá chống trùng sang nhà cung cấp gửi thư). Bài ngay sau (khoa-chong-trung) nói chính khe hở này là lỗi: 'ghi khoá rồi chết thì thao tác không bao giờ được làm'.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'cách duy nhất'; nói rõ hai thứ tự cho hai đảm bảo khác nhau: ghi trước rồi gửi = không bao giờ trùng nhưng có thể mất; gửi trước rồi ghi = không mất nhưng có thể trùng. Chọn theo cái nào hại hơn cho nghiệp vụ, và nhắc tới khoá chống trùng của bên gửi thư nếu có.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.recordfirst.text",
+      "quote": "với cách này mỗi khách chỉ nhận một email dù tin đến bao nhiêu lần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Kết thúc 'good' hứa mỗi khách nhận đúng một email, nhưng thứ tự ghi-trước chỉ bảo đảm KHÔNG QUÁ một: chết sau khi ghi và trước khi gửi thì khách nhận không email nào. Nhánh 'sendfirst' bị chấm 'bad' trong khi đó thường là lựa chọn hợp lý hơn cho thư cảm ơn (trùng một thư ít hại hơn mất thư). Người học rời tình huống với một mô hình sai về đảm bảo.",
+      "nguon": null,
+      "de_xuat": "Sửa câu kết thành 'mỗi khách nhận nhiều nhất một email' và thêm một câu về cái giá: nếu chết đúng giữa hai bước thì thư bị mất, nên với thư quan trọng cần trạng thái 'đang gửi' và đối chiếu, hoặc khoá chống trùng ở dịch vụ gửi thư.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì các thao tác trong hàng đợi thường nằm ngoài phạm vi của giao dịch",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: tin bị giao lại chính vì việc xác nhận tin (ack) với hàng đợi nằm ngoài giao dịch cơ sở dữ liệu - giao dịch đã commit rồi tiến trình chết trước khi ack. Người hiểu sâu có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn rõ ràng sai, ví dụ 'Vì giao dịch tự huỷ khi tin nhắn được giao lại lần thứ hai'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "thay vì tăng số lượt xem lên một, ghi lại một lượt xem có mã định danh riêng rồi đếm",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu hai điều kiện làm cho cách này bất biến: mã phải đến từ tin nhắn/bên gửi (nếu bên nhận tự sinh mã mới mỗi lần giao thì vẫn đếm trùng) và ghi phải là ghi-đè/ràng buộc duy nhất theo mã. sections[5] có nêu điều kiện thứ hai, nhưng realWorldExample và quiz[2].explanation thì không; trong khi quiz[0] lại coi 'Ghi thêm một dòng' là không bất biến - người học dễ thấy hai câu mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Thêm 'mã lấy từ chính tin nhắn, và ghi cùng mã hai lần chỉ để lại một bản' vào mọi chỗ nêu ví dụ này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Thay vì tăng số lượt xem lên một, ghi lại một lượt xem có mã riêng rồi đếm - cùng kết quả, và lặp lại vô hại.",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là 'viết lại thành dạng đặt giá trị', nhưng ví dụ minh hoạ lại là chống trùng theo mã (gần với phương án nhiễu 'Thêm một khoá chống trùng'), không phải đặt giá trị. Lời giải làm mờ ranh giới mà câu hỏi đang hỏi.",
+      "nguon": null,
+      "de_xuat": "Dùng ví dụ đặt giá trị thật (đặt trạng thái đơn thành đã thanh toán, đặt tổng đơn bằng số đếm lại) hoặc nói rõ ghi theo mã là một dạng đặt giá trị trên tập hợp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Thao tác nào bất biến khi lặp lại?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise nhưng không có câu quiz nào đọc mã hay dự đoán đầu ra; năm câu đều là câu khái niệm. Đáp án quiz[0] còn mang luôn lý do ('vì lặp lại vẫn ra cùng kết quả'), trái luật 1.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đưa đoạn mã người tiêu thụ (cộng dồn vs gán) trong rào ``` và hỏi chạy lại cả lô thì in gì; bỏ mệnh đề lý do khỏi đáp án quiz[0].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Hai vấn đề khác nhau hay bị gộp làm một: giao dịch bảo đảm tính nguyên tử của MỘT lần thực hiện",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu lặp ở callout, quiz[1].explanation và keyTakeaways[1]; 'Chuyển được thì rẻ hơn nhiều' lặp ở realWorldExample, sections[6], quiz[2].explanation, application.secondary; 'giao lại là hành vi bình thường' lặp ở closing, quiz[4].explanation, keyTakeaways[4]. Thân bài ngắn (ba đoạn văn) nên phần lặp chiếm tỷ lệ lớn.",
+      "nguon": null,
+      "de_xuat": "Viết lại các câu ở vị trí sau để thêm góc nhìn (ví dụ quiz[1].explanation nói vì sao tin bị giao lại dù giao dịch đã commit).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ hai mô tả một vấn đề khác",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí. practicePrompt không bị đảo nên hiện vẫn đúng (options[1] là tranh chấp ghi đồng thời), nhưng giòn khi ai đó sắp lại phương án.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Phương án về nhiều sự kiện tới cùng lúc mô tả một vấn đề khác'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Điểm phân biệt",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn chứ không phải mệnh đề ('Điểm phân biệt', 'Ranh giới của khái niệm'); đọc riêng các heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ 'Đặt giá trị thì lặp vô hại, cộng dồn thì không' và 'Hành động ra bên ngoài không viết lại được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[9] exercise.starter", "ket_qua": "lech", "ghi_chu": "In 6 rồi 12 - trượt đúng như mong đợi."},
+    {"where": "sections[9] exercise.solution", "ket_qua": "khop", "ghi_chu": "In 3 và 3, khớp expectedOutput. Sửa thay thế dem() thành len(set(kho)) cũng qua - vẫn là đếm theo mã, chấp nhận được."}
+  ],
+  "cau_can_tra_nguon": [
+    "Cách duy nhất là ghi lại rằng mình đã gửi TRƯỚC khi gửi - các dịch vụ gửi email giao dịch phổ biến năm 2026 có hỗ trợ khoá chống trùng (Idempotency-Key) cho lời gọi gửi thư không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "khoa-chong-trung", "noi_dung": "Bài 192 (closing, quiz[4]) nói ghi khoá trước rồi chết thì thao tác không bao giờ được làm - tức thứ tự ghi-trước-làm-sau là một khe hở; bài 191 lại dạy ghi-trước-gửi-sau là 'cách duy nhất' và cho nó kết thúc 'good'."}
+  ],
+  "diem_manh": "Phân biệt rõ đặt giá trị với cộng dồn và tách bạch tính nguyên tử của giao dịch với việc chạy nhiều lần, có bài tập đếm theo mã thất bại trước khi thành công.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài mỏng và cùng vài câu then chốt lặp lại gần nguyên văn ở năm sáu trường."
+}

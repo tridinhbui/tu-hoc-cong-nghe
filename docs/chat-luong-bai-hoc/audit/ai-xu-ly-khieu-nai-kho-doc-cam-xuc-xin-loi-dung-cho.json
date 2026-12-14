@@ -1,0 +1,113 @@
+{
+  "slug": "ai-xu-ly-khieu-nai-kho-doc-cam-xuc-xin-loi-dung-cho",
+  "id": 1846,
+  "unit": "L079-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].responses[1].text",
+      "quote": "Có nhắc đơn trễ nhưng dùng",
+      "loai": "su-pham",
+      "vi_sao": "Thư mẫu ở phản hồi này không hề nhắc đơn trễ (chỉ 'rất tiếc về sự việc'), nên chú thích tự mô tả sai chính nó. Ngoài ra AiLabBlock chọn phản hồi đầu tiên có requires thoả mãn: người học chọn đúng 'Bối cảnh' và 'Việc cần làm' nhưng sai 'Giọng' sẽ nhận phản hồi này, vốn nói 'không có bước tiếp theo' dù phần việc họ chọn có nêu hoàn phí và trưởng nhóm liên hệ.",
+      "nguon": null,
+      "de_xuat": "Sửa thư mẫu cho khớp chú thích (nhắc đơn trễ) và thêm một phản hồi requires [context, task] thể hiện đúng hệ quả của giọng sai (sáo rỗng, dài), để mỗi tổ hợp nhận phản hồi đúng với lựa chọn của mình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Hai chỗ AI hay trượt",
+      "loai": "bien-tap",
+      "vi_sao": "Heading hứa hai chỗ nhưng khối list ngay sau có bốn mục ('nếu', 'tuy nhiên', hứa mức bù, bịa sự việc).",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề khớp nội dung, ví dụ 'Bốn chỗ bản nháp AI hay trượt - và vì sao mỗi chỗ làm hỏng lời xin lỗi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "biến lỗi của bạn thành cảm giác của khách. Xoá.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao một lời xin lỗi gọi đúng tên sự việc thì có tác dụng, còn 'nếu'/'tuy nhiên' thì phá nó, chỉ được nêu bằng một câu trong list; thân bài chỉ có một paragraph. Trực giác điều dưỡng/bác sĩ nằm trong feynman (mục gập 'Học sâu hơn').",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3] hoặc thay list bằng paragraph có cụm in đậm: vì sao khách cần thấy sự việc được gọi tên (bằng chứng mình đã đọc), vì sao điều kiện 'nếu' chuyển trách nhiệm, vì sao 'tuy nhiên' xoá vế trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "AI đọc bình tĩnh hơn người đang bị mắng",
+      "loai": "su-pham",
+      "vi_sao": "Bài khẳng định AI 'đọc cảm xúc' (cả subtitle) nhưng không nêu giới hạn: AI có thể đọc sai mỉa mai, làm nhẹ một lời doạ, hoặc tóm tắt mất chi tiết quan trọng; chỉ có ý 'bịa sự việc' trong list.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn vào callout sections[11] hoặc list: bản tách của AI là bản nháp cần đọc lại cùng thư gốc, nhất là khi có lời doạ hay mỉa mai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "AI giúp bạn bình tĩnh đọc cơn giận",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'AI giúp bạn bình tĩnh' lặp ở lead ('để AI giúp bạn bình tĩnh và đọc đúng'), summary.keyIdea và closing ('AI giúp bạn giữ bình tĩnh'), không vị trí nào thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (ví dụ: thứ khách nhớ là lời xin lỗi đúng sự việc và người gọi lại đúng hẹn, không phải độ dài thư).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "dữ liệu khách nên ở lại trong hệ thống của công ty",
+      "loai": "quiz",
+      "vi_sao": "Lý do phải xoá số điện thoại, địa chỉ, số đơn trước khi dán vào AI chỉ xuất hiện trong lời giải quiz; thân bài chỉ ghi '(đã xoá thông tin cá nhân)' trong câu lệnh và flow mà không nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3] hoặc flow.steps[0].detail: dữ liệu cá nhân không cần cho việc tách thư, và dán vào công cụ AI bên ngoài là đưa nó ra khỏi hệ thống công ty.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.bad_promise.text",
+      "quote": "shop bị buộc thực hiện điều nhân viên chưa có quyền hứa",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định mang tính pháp lý (lời hứa của nhân viên ràng buộc shop) được nêu như chắc chắn; trên thực tế tuỳ hoàn cảnh, thường là áp lực danh tiếng và chăm sóc khách hơn là nghĩa vụ pháp lý.",
+      "nguon": null,
+      "de_xuat": "Viết mềm lại: 'shop khó từ chối mà không mất uy tín, và trưởng nhóm phải giải thích'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Khối text là câu lệnh mẫu tiếng Việt, không phải mã chạy được; nhãn text phù hợp."
+    },
+    {
+      "where": "sections[6] aiLab",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đối chiếu logic chọn phản hồi trong components/lesson-blocks/AiLabBlock.tsx (responses.find theo requires): tổ hợp context+task đúng, format sai nhận responses[1] không khớp lựa chọn."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "shop bị buộc thực hiện điều nhân viên chưa có quyền hứa — lời hứa đền bù của nhân viên chưa được duyệt có ràng buộc pháp lý với shop theo luật Việt Nam (bảo vệ người tiêu dùng, đại diện) không, hay chỉ là áp lực uy tín?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách thư giận thành sự việc - cảm xúc - điều khách muốn, mỗi thứ một cách đáp, và quiz/tình huống đều là sai lầm thật của người trả lời khiếu nại.",
+  "giong_van": "Câu ngắn, ví dụ cụ thể (5 ngày, 3 cuộc gọi), tiếng Việt tự nhiên; thân bài mỏng văn xuôi, phần lớn ý nằm trong list và flow."
+}

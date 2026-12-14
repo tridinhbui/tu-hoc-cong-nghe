@@ -1,0 +1,128 @@
+{
+  "slug": "nhat-quan-cuoi-cung",
+  "id": 111,
+  "unit": "L004-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Dung lượng dữ liệu đang chờ trong hàng đợi",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn ('Điều gì nên được đo'), mà độ dài hàng đợi / consumer lag là chỉ số chuẩn phải theo dõi trong hệ thống đồng bộ qua sự kiện; options[1] 'Số lượng sự kiện được phát ra trong mỗi giờ' cũng nên đo, và chính khối chart của bài (bản ghi lệch = độ trễ × lưu lượng) cho thấy lưu lượng là một thừa số. Người hiểu bài bảo vệ được cả hai nhiễu.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi: 'Con số nào phản ánh trực tiếp thời gian người dùng thấy dữ liệu cũ?', hoặc thay nhiễu bằng chỉ số không liên quan tới độ lệch.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Điều gì nên được đo trong hệ thống nhất quán cuối cùng?",
+      "loai": "su-pham",
+      "vi_sao": "Việc đo độ trễ từ nguồn tới đích chỉ xuất hiện ở closing ('Đo nó'), keyTakeaways và application; thân bài không có đoạn nào nói đo thế nào (dấu thời gian trong sự kiện, so ở đích) hay ngưỡng cảnh báo đặt ra sao. Khối chart dùng độ trễ làm trục x nhưng không dạy cách đo.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3] callout hoặc sections[2] paragraph: gắn dấu thời gian lúc ghi vào sự kiện, đích tính hiệu số khi áp dụng, theo dõi phân vị cao và đặt ngưỡng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.tru2.text",
+      "quote": "Khách bị trừ hai lần cho một đơn",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế được tả (hai dịch vụ cùng đọc số dư cũ và cùng cho phép trừ) dẫn tới chi vượt số dư, như practicePrompt nói đúng ('hai lệnh đồng thời có thể cùng thấy đủ số dư'); 'trừ hai lần cho một đơn' là lỗi xử lý trùng/thiếu idempotency, một cơ chế khác.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: 'Hai lệnh trừ cùng thấy số dư đủ và cùng được duyệt, tài khoản bị âm.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bạn không mất nhất quán; bạn dời nó từ tức thì sang cuối cùng.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu trong một paragraph: không giải thích khoảng lệch sinh ra từ đâu (sự kiện qua hàng đợi, bản sao áp dụng sau), không nêu các kỹ thuật thật để sống với nó (read-your-writes, số phiên bản, đọc từ nguồn cho người vừa ghi). Đây là mức 2 của T2.",
+      "nguon": null,
+      "de_xuat": "Đổi khối comparison hoặc làm giàu paragraph với hai đoạn in đậm: nguồn gốc độ trễ, và hai-ba kỹ thuật thiết kế cho khoảng chờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Nhất quán cuối cùng: hai đội, hai câu trả lời, cùng một lúc",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ gốc 'eventual consistency' không xuất hiện ở đâu trong bài (đã grep), trong khi chuẩn mục 6 yêu cầu giữ thuật ngữ Anh phổ biến; người học không tra cứu thêm được. Tương tự 'bộ nhớ đệm' đứng một mình không kèm 'cache'.",
+      "nguon": null,
+      "de_xuat": "Thêm '(eventual consistency)' ở lần đầu trong lead và '(cache)' ở openingOptions[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Kết quả của việc bộ nhớ đệm chưa được làm mới đúng lúc",
+      "loai": "quiz",
+      "vi_sao": "Đề bài không nói hai hệ thống đồng bộ qua sự kiện, nên cache chưa hết hạn cũng giải thích được đúng triệu chứng (vài giây dữ liệu cũ); cache có TTL chính là một bản sao nhất quán cuối cùng. Ngoài ra đáp án đúng là phương án dài nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm bối cảnh vào câu hỏi: 'Hồ sơ và đơn hàng do hai đội giữ, đồng bộ qua sự kiện...'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Khi mỗi đội giữ dữ liệu riêng và đồng bộ qua sự kiện",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên câu mở lead ('Khi mỗi đội giữ dữ liệu của mình và đồng bộ qua sự kiện'); practicePrompt.explanation lặp gần nguyên văn comparison.left ('khó chịu nhẹ ... hậu quả sai'); realWorldExample lặp ý callout (hiện giá trị mới từ máy khách).",
+      "nguon": null,
+      "de_xuat": "Viết lại lead sao cho thêm góc nhìn (ví dụ một ca cụ thể) thay vì nhắc lại whyItMatters.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bạn đã trả cho cái gì",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading, lại là câu hỏi dạng nhãn; đọc riêng heading không ra dàn ý. Từ lead tới closing các khối đứng cạnh nhau (callout, comparison, scenario, chart) không có paragraph nối.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, ví dụ 'Độc lập được trả bằng một khoảng lệch'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Đã lưu nhưng chưa thấy",
+      "loai": "bien-tap",
+      "vi_sao": "Trường company không phải một tổ chức hay sự kiện thật mà là một tình huống chung, nên ví dụ không neo vào phần mềm thật.",
+      "nguon": null,
+      "de_xuat": "Dùng một ca có thật hoặc nói rõ đây là tình huống điển hình.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*rate, x 0..30, rate 1..50: hữu hạn ở mọi đầu mút; đúng dạng định luật Little (số bản ghi đang lệch ≈ lưu lượng × độ trễ)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario đi từ ca chấp nhận được (ảnh đại diện) sang ca không chấp nhận được (trừ tiền) và chart dạng lưu lượng × độ trễ cho thấy đúng thứ cần giảm.",
+  "giong_van": "Câu ngắn, giọng tự nhiên và có hình ảnh ('hoá đơn cho thứ bạn đã mua'), nhưng thiếu thuật ngữ gốc và cùng một ý lặp ở nhiều trường."
+}

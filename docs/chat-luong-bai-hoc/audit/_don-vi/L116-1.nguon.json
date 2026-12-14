@@ -1,0 +1,48 @@
+{
+  "unit": "L116-1",
+  "claims": [
+    {
+      "slug": "ghi-am-cuoc-hop-nho-xin-phep-truoc",
+      "where": "explanation",
+      "quote": "Ghi lén dù mục đích tốt vẫn làm mất lòng tin và có thể vi phạm quy định của công ty.",
+      "claim": "Ghi lén cuộc họp có thể vi phạm quy định của công ty (chỉ nêu quy định công ty, không nêu pháp luật về dữ liệu cá nhân).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Sau khi xác minh văn bản gốc, cân nhắc đổi thành 'có thể vi phạm quy định của công ty và pháp luật về dữ liệu cá nhân'. Câu cuối của explanation đã khuyên hỏi pháp chế, nên phần còn lại vẫn đúng hướng.",
+      "ghi_chu": "Không mở được văn bản gốc: hạn mức WebSearch của lượt đã hết; thuvienphapluat.vn trả 403, các URL vbpl.vn/chinhphu.vn đoán thử không trỏ đúng văn bản. Theo hiểu biết sẵn có (CHƯA đối chiếu nguồn trong lượt này): Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026, định nghĩa dữ liệu cá nhân rộng (thông tin xác định hoặc giúp xác định một người cụ thể) và lấy sự đồng ý làm căn cứ xử lý chính; Nghị định 13/2023 trước đó đã nêu cả hình ảnh, âm thanh gắn với một người. Nếu xác nhận được, câu chỉ nói 'quy định của công ty' là thiếu. Cần một lượt tra lại có nguồn trước khi sửa."
+    },
+    {
+      "slug": "ban-chep-loi-tu-ai-doc-lai-va-danh-dau-nghi-ngo",
+      "where": "quiz[4].explanation",
+      "quote": "Khi chép sai, AI thường tự tin vào chữ đã viết và không có thêm thông tin nào từ âm thanh gốc.",
+      "claim": "Công cụ chép lời không có tín hiệu nào về chỗ nó nghe không chắc.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://docs.cloud.google.com/speech-to-text/docs/word-confidence",
+          "trich": "Cloud STT can also provide the confidence level of individual words"
+        }
+      ],
+      "de_xuat": "Giữ ý chính (tự kiểm lại bằng chính AI không thay được việc nghe lại), nhưng thêm một câu: nếu công cụ tô hoặc đánh dấu chỗ độ tin cậy thấp, dùng đó làm điểm bắt đầu nghe lại, không coi chỗ không bị tô là đã đúng.",
+      "ghi_chu": "Ở mức API, độ tin cậy theo từ có tồn tại (Google Cloud Speech-to-Text, bật enableWordConfidence) - tức là bộ nhận dạng có tín hiệu rút từ âm thanh về chỗ nó không chắc, trái với vế 'không có thêm thông tin nào'. Chưa xác minh được các ứng dụng chép lời phổ biến cho người dùng cuối có hiển thị tín hiệu này hay không (hết hạn mức tìm kiếm; trang trợ giúp Otter trả 403). Trong ngữ cảnh câu hỏi (nhờ AI đọc lại văn bản đã chép) thì ý 'kiểm lại không thêm thông tin từ âm thanh' vẫn hợp lý, nên không hạ thành sai."
+    },
+    {
+      "slug": "am-thanh-tot-hon-truoc-khi-nho-ai-nghe",
+      "where": "quiz[3].explanation",
+      "quote": "Công cụ không tự cải thiện trong một tuần theo cách đó.",
+      "claim": "Dịch vụ chép lời không thay đổi chất lượng trong vòng một tuần.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developers.openai.com/api/docs/models/gpt-4o-transcribe",
+          "trich": "Snapshots let you lock in a specific version of the model"
+        }
+      ],
+      "de_xuat": "Bỏ câu tuyệt đối, thay bằng: 'Bạn không biết công cụ có được cập nhật hay không, còn chỗ ngồi, khoảng cách và tiếng ồn thì bạn biết và điều khiển được.' Đáp án đúng của câu hỏi không đổi.",
+      "ghi_chu": "Tài liệu OpenAI nói phải chọn snapshot mới khóa được phiên bản, ngụ ý dùng tên không khóa thì mô hình có thể đổi theo thời gian; nhưng không có nguồn nào mở được trong lượt này xác nhận các dịch vụ chép lời cho người dùng cuối cập nhật mô hình không báo trước (hết hạn mức WebSearch). Câu khẳng định tuyệt đối không kiểm chứng được và cũng không cần cho lập luận, nên đề xuất viết lại cho an toàn."
+    }
+  ]
+}

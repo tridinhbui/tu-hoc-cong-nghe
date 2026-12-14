@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-mot-bao-cao-tu-ban-nhap-den-ban-gui",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải gọi đáp án theo vị trí ('Câu hỏi đầu') rồi điểm ba phương án nhiễu theo đúng thứ tự hiển thị. Trong trang bài học, vị trí hiện khớp: balanceLessonQuizzes xác định chỗ đáp án bằng (id + chỉ số câu) % 4 = (2264+4)%4 = 0. Nhưng lời buộc còn xem nhẹ phạm vi: ngay lúc này đã có một đường giao xáo lại phương án. app/api/stage-exam/route.ts lấy câu quiz của bài, xáo thứ tự phương án mỗi lần thi, rồi trả kèm explanation, và components/StageSkipExamPanel.tsx hiển thị explanation đó. Ở đó 'Câu hỏi đầu' chỉ trúng phương án đầu khoảng 1/4 số lần. Vì vậy lỗi là có thật và đang chạy, không chỉ là rủi ro trong tương lai. Hạ xuống Medium vì đáp án vẫn được chấm đúng (token mang correct đã ánh xạ lại), và vế sau của lời giải mô tả đáp án theo nội dung ('so nháp với thứ bạn đã đưa và chỉ ra chỗ thêm vào'). Người học bị rối chứ không bị chấm sai.",
+    "bang_chung": "lib/lessons-data/du-an-nho-mot-bao-cao-tu-ban-nhap-den-ban-gui.json: id=2264, quiz[4].correct=0; lib/lesson-quiz-balance.js targetSlot = (lessonId + questionIndex) % slotCount -> 2268 % 4 = 0; app/api/stage-exam/route.ts dòng ~184: 'Reshuffle the options too' và trả 'explanation: q.explanation'; components/StageSkipExamPanel.tsx:903 hiển thị {q.explanation}; nguồn lib/ai-work-lessons/s43-a.ts:1104-1111 viết đáp án đúng trước rồi mới tới các phương án nhiễu."
+  }
+]

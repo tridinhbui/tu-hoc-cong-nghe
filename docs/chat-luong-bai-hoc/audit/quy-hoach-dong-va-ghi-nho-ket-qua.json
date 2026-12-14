@@ -1,0 +1,150 @@
+{
+  "slug": "quy-hoach-dong-va-ghi-nho-ket-qua",
+  "id": 257,
+  "unit": "L020-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 4
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].code",
+      "quote": "console.log(fibNho(80), \"- có nhớ: \" + goi + \" lời gọi\");",
+      "loai": "ma",
+      "vi_sao": "F(80) = 23416728348467685 vượt Number.MAX_SAFE_INTEGER (2^53 - 1), nên mã in 23416728348467684 - sai một đơn vị mà không báo gì (đã chạy và so với Python số nguyên lớn). Người học thấy một số Fibonacci sai ngay trong ví dụ mẫu.",
+      "nguon": null,
+      "de_xuat": "Dùng n = 70 (F(70) còn an toàn) hoặc BigInt (0n, 1n), và nêu đầu ra trong caption.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Một mảng có kích thước cố định để giữ hai giá trị Fibonacci gần nhất",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này cũng làm Fibonacci thành tuyến tính - lời giải tự nhận \"Lựa chọn thứ ba cũng cho ra lời giải tuyến tính\". Câu hỏi \"Thêm gì để nó thành tuyến tính?\" không giới hạn ở \"kỹ thuật dùng lại được\", nên người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Thêm gì vào chính hàm đệ quy đó, không viết lại, để nó thành tuyến tính?\", hoặc thay nhiễu bằng một sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì sắp xếp trộn đã đạt cận dưới n nhân logarit n của sắp xếp bằng so sánh, không thể nhanh hơn",
+      "loai": "quiz",
+      "vi_sao": "Đây là một mệnh đề đúng (sắp xếp trộn đạt cận dưới Ω(n log n) của sắp xếp bằng so sánh) và là một lý do hợp lệ vì sao không kỹ thuật nào - kể cả ghi nhớ - làm nó nhanh hơn về bậc. Lời giải chỉ bảo vệ đáp án mà không nói vì sao phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn sai thật (ví dụ \"Vì từ điển không lưu được mảng làm khoá\"), hoặc giải thích trong explanation rằng câu hỏi hỏi về cơ chế bài con, không về cận dưới.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].caption",
+      "quote": "Ghi nhớ: cùng một hàm, từ hàng tỷ lời gọi xuống vài chục",
+      "loai": "ma",
+      "vi_sao": "Mã thực tế in 242785 lời gọi (fib(25) không nhớ) và 159 lời gọi (fibNho(80)): không có \"hàng tỷ\", và 159 không phải \"vài chục\". Hai bản cũng tính hai n khác nhau nên con số không so trực tiếp được. Lời và mã lệch nhau (chuẩn mục 4.9).",
+      "nguon": null,
+      "de_xuat": "Cùng một n cho cả hai bản (ví dụ 25: 242785 so với 49) và caption nêu đúng hai con số đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Lệnh so sánh khác biệt giữa hai tệp mà bạn dùng trong Git chính là quy hoạch động: nó tìm dãy con chung dài nhất giữa hai danh sách dòng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: git diff mặc định dùng thuật toán Myers O(ND) (tìm kịch bản sửa ngắn nhất trên đồ thị sửa, có các lựa chọn patience/histogram), không điền bảng LCS O(N·M) - bảng đó quá tốn bộ nhớ cho tệp lớn. Câu \"bảng kết quả biến nó từ bất khả thi thành tức thì\" vì vậy không mô tả đúng Git. Lặp lại ở sections[10].",
+      "nguon": null,
+      "de_xuat": "Viết \"Bài toán dãy con chung dài nhất - nền của các công cụ so sánh tệp - là ví dụ kinh điển của quy hoạch động; Git dùng một biến thể tối ưu (Myers)\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Bài toán chia được thành các bài toán con cùng dạng, nhỏ hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Điều kiện chuẩn thứ nhất là cấu trúc con tối ưu - lời giải bài lớn ghép được từ lời giải các bài con - chứ không chỉ \"chia được\". Thiếu nó, người học có thể áp ghi nhớ vào bài như đường đi đơn dài nhất (bài con trùng nhưng không ghép được). Tình huống sections[14] có nhắc \"đáp án bài lớn ghép từ bài con\" nhưng thân bài và quiz[0] thì không.",
+      "nguon": null,
+      "de_xuat": "Viết lại điều kiện một: \"lời giải bài lớn ghép được từ lời giải của các bài con cùng dạng, nhỏ hơn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].nodes.bignum.text",
+      "quote": "vì nó gần như nhân đôi mỗi khi thêm một bậc",
+      "loai": "ky-thuat",
+      "vi_sao": "Số lời gọi tăng theo tỉ lệ vàng ≈ 1,618 mỗi bậc, không phải gần gấp đôi. Cùng nút \"repeat\": bậc 30 khi tính 45 bậc được gọi F(16) = 987 lần, \"hàng nghìn lần\" hơi quá.",
+      "nguon": null,
+      "de_xuat": "Viết \"tăng khoảng 1,6 lần mỗi khi thêm một bậc\" và \"gần một nghìn lần\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].label",
+      "quote": "Đừng tính lại thứ bạn đã tính",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu/ý xuất hiện ở whyItMatters, callout sections[2], summary.keyIdea, explanation, và paragraph sections[5] gần trùng quiz[2].explanation (\"chỉ tốn bộ nhớ mà không tiết kiệm được phép tính nào\").",
+      "nguon": null,
+      "de_xuat": "Giữ câu này ở một chỗ; các trường sau thêm góc nhìn khác (vì sao cây lời gọi rơi xuống tuyến tính: mỗi nút có nhớ chỉ mở hai con một lần).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Lựa chọn thứ ba cũng cho ra lời giải tuyến tính",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí. Câu mở đầu không bị đảo nên hiện vẫn đúng, nhưng sẽ sai nếu ai đó sắp lại openingOptions.",
+      "nguon": null,
+      "de_xuat": "Gọi tên: \"Giữ hai giá trị gần nhất cũng cho ra lời giải tuyến tính\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] code",
+      "ket_qua": "lech",
+      "ghi_chu": "In \"Không nhớ: 242785 lời gọi\" và \"23416728348467684 - có nhớ: 159 lời gọi\"; F(80) đúng là 23416728348467685 (vượt 2^53)."
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 45: 3 tờ, 1585302 bước / 6: 2 tờ, 24 bước / 3: -1 tờ, 1 bước - trượt do số bước; \"hơn một triệu lời gọi\" đúng."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput."
+    },
+    {
+      "where": "sections[13] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 2·F(n+1) − 1 cho n = 5, 10, 15, 20 ra 15, 177, 1973, 21891 và 2n − 1 ra 9, 19, 29, 39 - khớp."
+    },
+    {
+      "where": "sections[14].nodes.bignum.text",
+      "ket_qua": "khop",
+      "ghi_chu": "Số cách leo 45 bậc = F(46) = 1836311903, vừa số nguyên 32 bit có dấu - khớp \"cỡ vài tỷ\" (gần 2 tỷ)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Lệnh so sánh khác biệt giữa hai tệp mà bạn dùng trong Git chính là quy hoạch động: nó tìm dãy con chung dài nhất giữa hai danh sách dòng. - cần tra thuật toán mặc định của git diff (Myers) và mô tả cho đúng."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập đổi tiền được thiết kế rất tốt: starter đúng đáp án nhưng 1.585.302 bước, nên chỉ quy hoạch động thật mới in ra đúng số ô; chart Fibonacci có số liệu đúng và cho thấy đúng cơ chế.",
+  "giong_van": "Ngắn và rõ, lead nối thẳng câu hỏi bài trước, nhưng heading là nhãn (\"Toàn bộ ý tưởng\", \"Hai cách viết\") và ý \"đừng tính lại\" lặp ở năm trường."
+}

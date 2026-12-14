@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "hop-voi-ben-ngoai-khong-cung-mot-ngon-ngu",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Trên trang bài học hiện tại 'câu cuối' trỏ đúng: lessons-data đặt 'Sao anh không nói đơn giản hơn...' ở index 3 (nguồn s32-d.ts cũng ở index 3; balanceLessonQuizzes chỉ đổi chỗ đáp án đúng 0<->1). Nhưng lỗi tham chiếu theo vị trí là có thật và đang sống ở một đường giao khác: app/api/stage-exam/route.ts xáo lại thứ tự phương án rồi trả kèm explanation, StageSkipExamPanel.tsx hiển thị q.explanation, nên ở bài thi vượt chặng 'câu cuối' trỏ sai khoảng 3/4 số lần. Thiệt hại nhẹ vì cùng câu vẫn mô tả nội dung ('nghe như trách'), người học vẫn nhận ra được. Hạ từ High xuống Low.",
+    "bang_chung": "lessons-data options[3]='Sao anh không nói đơn giản hơn cho mọi người dễ hiểu?'; s32-d.ts dòng 344-349 correct:0, options[3] giống; stage-exam/route.ts dòng 184: 'const order = shuffle(q.options.map((_, i) => i))' và trả 'explanation: q.explanation'; StageSkipExamPanel.tsx dòng 903 render {q.explanation}."
+  },
+  {
+    "slug": "bao-cao-tuan-cho-sep-viet-dieu-can-quyet",
+    "where": "sections[6].segments[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Critical",
+    "ly_do": "Ghi chú trong task chỉ có: xong 9, đang làm 6, bị chặn 3; duyệt 1 người thời vụ trước thứ Tư; khách chưa trả lời về gia hạn. Không có nguyên nhân của ba việc bị chặn, cũng không có kế hoạch tuần tới. Vậy segments[3] và segments[5] đều là câu ghi chú không hỗ trợ, đúng thứ task bảo bấm, nhưng cả hai không có trường error. Theo SpotErrorLab: ok = caught === errorIdx.length && falseFlags <= 1. Người học gạch đủ 4 câu không căn cứ có caught=2, falseFlags=2, nên ok=false và bị chấm 'Chưa đạt'. Ngay cả khi chỉ gạch một trong hai, câu đó vẫn bị gắn nhãn 'Đoạn này đúng', tức dạy ngược đúng điều bài và bước 4 ('Gạch mọi câu hoặc số không có căn cứ') yêu cầu. Đây là khối thực hành có lưu lượt đạt (onPass).",
+    "bang_chung": "AiLabBlock.tsx dòng 192-193: falseFlags = flags không có error; ok = caught === errorIdx.length && falseFlags <= 1. Gạch {2,3,4,5}: errorIdx=[2,4], caught=2, falseFlags=2 nên ok=false. lesson-block-practice.ts dòng 29: spotFalse 'Đoạn này đúng'. Task: 'bị chặn 3; ... khách chưa trả lời về gia hạn', không có nguyên nhân hay kế hoạch tuần tới."
+  },
+  {
+    "slug": "bao-cao-tuan-cho-sep-viet-dieu-can-quyet",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong nguồn s32-d.ts phương án đúng ở index 0 nên 'Câu đầu' từng đúng. Trong lessons-data (thứ tự người học thấy) đáp án đúng ở index 2, còn index 0 là 'Nhóm đang thiếu người; mong anh quan tâm...', một phương án sai. Vì thế trên trang 'Câu đầu có ... thứ sếp cần' trỏ vào phương án sai, ngay trước khi lời giải phê phán chính phương án đó ('mong anh quan tâm' là lời than). 'câu cuối là kể lể' hiện trỏ đúng index 3, nhưng cũng là tham chiếu theo vị trí và sẽ sai ở bài thi vượt chặng (xáo phương án). Thêm nữa, 'bốn thứ' nhưng chỉ kể ba (xin gì, hạn nào, không làm thì sao). Lời buộc đúng. Đáp án vẫn được khoá đúng và phần sau của lời giải gọi theo nội dung nên người học vẫn lần ra được, vì vậy hạ xuống Medium.",
+    "bang_chung": "lessons-data quiz[1]: correct=2; options[0]='Nhóm đang thiếu người; mong anh quan tâm và hỗ trợ giúp nhóm'. s32-d.ts dòng 588-593: options[0]='Xin duyệt thêm 1 người...', correct: 0. Lời giải liệt kê 3 mục sau dấu ':' nhưng nói 'bốn thứ'."
+  },
+  {
+    "slug": "bao-tin-xau-som-va-co-phuong-an",
+    "where": "quiz[5].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã quét toàn bộ JSON bài học (sections, keyTakeaways, summary, explanation, whyItMatters, realWorldExample, application, diagram, practicePrompt) tìm 'cá nhân', 'người cụ thể', 'đánh giá', 'nêu tên', 'buộc tội', 'đổ lỗi'. Mọi kết quả đều nằm trong chính quiz[5]. Thân bài dạy năm thành phần (đã biết, chưa biết, tác động, phương án có giá, đề xuất và hạn), kênh và thời điểm báo, và việc gạch câu AI bịa. Không có chỗ nào dạy cách nêu một cá nhân trong tin xấu. Lời buộc đúng. Mức Medium vì đây là một câu, và đáp án đúng ('sự kiện và tác động') vẫn suy ra được phần nào từ khung 'nêu tác động' của bài.",
+    "bang_chung": "node quét chuỗi JSON: các từ khoá trên chỉ xuất hiện ở quiz[5] (question, options, explanation). Không khối nào trong 12 sections nhắc tới người cụ thể hay cá nhân."
+  }
+]

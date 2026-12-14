@@ -1,0 +1,111 @@
+{
+  "slug": "hai-thu-cung-tang-kem-bang-chung-nhan-qua",
+  "id": 2675,
+  "unit": "L149-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "diagram[3].label",
+      "quote": "Chỉ kết luận nhân quả khi mối liên hệ còn đứng vững",
+      "loai": "ky-thuat",
+      "vi_sao": "Sơ đồ nói giữ một yếu tố (cùng mức nóng) mà mối liên hệ còn thì kết luận nhân quả. Đó là quá đơn giản hoá: còn yếu tố gây nhiễu khác và nhân quả ngược. Chính flow sections[5].steps[3] chỉ cho viết 'có thể', và quiz[4] đòi thêm thử nghiệm hoặc so sánh công bằng — sơ đồ mâu thuẫn với thân bài.",
+      "nguon": null,
+      "de_xuat": "Sửa nhãn thành 'Mối liên hệ còn thì mới viết \"có thể\"; muốn nói \"gây ra\" cần thử nghiệm có nhóm so sánh'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Hai số có liên quan với nhau, chưa biết cái nào gây ra cái nào",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng nói 'chưa biết cái nào gây ra cái nào', ngầm cho rằng một trong hai là nguyên nhân của cái kia — đúng điều bài muốn phá: có thể không cái nào gây ra cái nào mà cùng do yếu tố thứ ba.",
+      "nguon": null,
+      "de_xuat": "Viết 'Hai số đi cùng nhau; chưa biết có quan hệ nhân quả nào giữa chúng hay không'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "có thể phòng ổn định mới cho người đi học",
+      "loai": "su-pham",
+      "vi_sao": "Nhân quả ngược chỉ xuất hiện ở lời giải câu luyện tập; thân bài chỉ dạy yếu tố thứ ba, nên người học gặp một cơ chế khác mà không được dạy (bài sau mới bàn nhân quả ngược).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3]: ngoài yếu tố thứ ba, còn có thể B gây ra A — bài sau đi sâu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bước một: chỉ ra mối liên hệ, chưa gọi tên nguyên nhân",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading, và nó hứa 'Bước một' mà không có 'Bước hai' nào; các bước còn lại dồn vào flow. Đọc riêng heading không ra dàn ý (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading 'Bước hai: tìm cái thứ ba kéo cả hai' trước sections[4] và 'Bước ba: so trong nhóm cùng điều kiện' trước flow, hoặc đổi heading hiện có thành mệnh đề không đánh số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Tới đây bạn mới có một thuật ngữ mới: yếu tố gây nhiễu",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ không kèm từ gốc confounder/confounding variable, và lệch với bài tuong-quan-khong-phai-nhan-qua vốn gọi là 'biến gây nhiễu'. Câu 'Tới đây bạn mới có một thuật ngữ mới' cũng gượng.",
+      "nguon": null,
+      "de_xuat": "Viết 'Cái thứ ba đó có tên: biến gây nhiễu (confounder).'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].title",
+      "quote": "Hai đứa trẻ cùng ướt áo mưa",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề khối feynman không khớp nội dung (nội dung nói về ô bán chạy và người mặc áo mưa, không có đứa trẻ nào); câu 'bác bán ô lẫn người đi xe máy mặc áo mưa tăng vọt' cũng sai ngữ pháp (bác bán ô không 'tăng vọt').",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề thành 'Ô bán chạy và áo mưa: cùng một cơn mưa', và viết 'số ô bán ra lẫn số người mặc áo mưa đều tăng vọt'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Kem bán chạy và đuối nước cùng tăng vào mùa hè. Yếu tố thứ ba hợp lý nhất là gì?",
+      "loai": "quiz",
+      "vi_sao": "Quiz[0] hỏi lại gần y hệt câu mở đầu (cùng ví dụ kem, cùng đáp án thời tiết nóng), và nhiều nhiễu vô lý: 'Kem chứa nhiều đường nên làm người ăn mất sức', 'Tỷ lệ mở email trung bình được báo cáo bằng một số tròn', 'Cộng hai số lại rồi xem tổng có tăng theo mùa không', 'người có chức vụ cao'.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng một ví dụ mới (ví dụ số nhân viên và chi phí văn phòng cùng tăng — yếu tố thứ ba là quy mô) và đổi các nhiễu vô lý thành sai lầm thật như 'so tháng nóng nhất với tháng lạnh nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.b.text",
+      "quote": "doanh số tháng đó tăng chỉ khoảng nhẹ so với tháng thường",
+      "loai": "bien-tap",
+      "vi_sao": "'tăng chỉ khoảng nhẹ' là tiếng Việt không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "Viết 'doanh số tháng đó chỉ nhỉnh hơn tháng thường một chút'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ email khuyến mãi trùng mùa lễ được theo suốt từ realWorldExample tới aiLab và scenario, và kết thúc đúng bằng một thử nghiệm có nhóm so sánh.",
+  "giong_van": "Câu ngắn, giọng gần gũi; một số câu gượng ('Tới đây bạn mới có một thuật ngữ mới', 'tăng chỉ khoảng nhẹ') và tiêu đề feynman lệch nội dung."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "case-doc-bao-cao-su-co",
+    "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 57.5,
+    "critical": false,
+    "ly_do_chinh": "Bài 'Case chuyên sâu' không có case thật nào; khẳng định 'khoảng chưa ai biết dài gấp nhiều lần khoảng đang sửa' trong hầu hết sự cố là khái quát quá mức không báo trước nhưng được khoá làm đáp án quiz[2], và quiz[4] có hai nhiễu cũng đúng theo chính bài (bỏ qua dòng thời gian, sao chép hành động khắc phục). Thân bài chỉ một paragraph, cơ chế 'lớp phòng thủ hụt' và 'không quy trách nhiệm' (bị hỏi ở quiz[3]) chỉ được nêu chứ không giải thích; scenario và flow cụ thể, dùng được."
+  }
+]

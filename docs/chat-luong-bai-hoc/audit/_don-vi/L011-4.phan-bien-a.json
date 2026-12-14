@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "chu-dong-gay-loi-de-hoc",
+    "where": "quiz[4].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đây là quiz có chấm điểm, và câu hỏi 'Loại lỗi nào đáng thử trước tiên?' không có ràng buộc nào loại được tiêu chí hậu quả. Explanation chỉ nói tới việc đã có dữ liệu thật và chỉ bác phương án 'chưa từng xảy ra'. Không chỗ nào giải thích vì sao ưu tiên theo hậu quả nặng nhất là sai. Nguồn chính thống của chaos engineering coi hậu quả là một tiêu chí ưu tiên hợp lệ, nên người học làm theo nguồn đó sẽ bị chấm sai. Phương án này là một cách làm được chấp nhận, không phải một hiểu lầm mà người học hay mắc (vi phạm quy tắc 3).",
+    "bang_chung": "https://principlesofchaos.org/ (mục Vary Real-world Events): 'Prioritize events either by potential impact or estimated frequency.' Đã mở trang và xác nhận câu này. Explanation của quiz[4] không có câu nào bác tiêu chí hậu quả."
+  },
+  {
+    "slug": "chu-dong-gay-loi-de-hoc",
+    "where": "sections[11].lines[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections[0..10] không có heading, đoạn văn, bước flow hay nhánh scenario nào bàn cách chọn sự cố để thử. Thứ tự ưu tiên chỉ xuất hiện ở closing (sections[11]), và closing gần như chép lại explanation của quiz[4]. Nhưng lời buộc phóng đại khi coi đây là lỗi High. Closing hiển thị trước quiz nên người học có đọc nó, và summary.action cùng application cũng lặp ý 'lấy một sự cố đã từng xảy ra'. Lỗi thật chỉ là phần dạy mỏng: có một câu kết luận nhưng không bàn các tiêu chí khác (hậu quả, tần suất). Vì vậy quiz[4] mới chấm một điều bài chưa thật sự lập luận.",
+    "bang_chung": "Tìm 'từng xảy ra' trong JSON: có ở quiz[4], summary.action, application.message và closing; không có trong sections[0..10]. Câu đầu explanation quiz[4] gần trùng câu thứ hai của closing[0] ('Bạn có bằng chứng về khả năng xảy ra và cũng biết hậu quả thật của nó')."
+  },
+  {
+    "slug": "chu-dong-gay-loi-de-hoc",
+    "where": "openingOptions[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Vì sao phải chủ động gây lỗi thay vì chờ lỗi tự xảy ra?' không có chữ 'chủ yếu' hay 'quan trọng nhất'. Chạy định kỳ các đường dự phòng để chúng không mục đi là lý do được thừa nhận cho việc diễn tập chủ động, và lead/whyItMatters của chính bài cũng nói cơ chế chưa thử thì chưa được chứng minh. Explanation chỉ khẳng định phương án 0 và không bác phương án 3. Có thể vặn lại rằng kích hoạt chỉ PHÁT HIỆN hỏng chứ không NGĂN hỏng, nhưng bài không nói điều đó nên người học không có căn cứ để loại phương án này. Mức Medium vì đây là câu mở đầu thử-trước, nhẹ hơn quiz chấm điểm.",
+    "bang_chung": "sections[0].text: 'mọi cơ chế tự động chưa kích hoạt thử thì chưa được chứng minh'. explanation của câu mở đầu chỉ bàn chuyện chọn thời điểm và không nhắc tới cơ chế dự phòng."
+  },
+  {
+    "slug": "chu-dong-gay-loi-de-hoc",
+    "where": "openingOptions[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Rèn người trực khi sự cố thật quá thưa là mục đích quen thuộc của diễn tập và game day, và câu hỏi không giới hạn chỉ một lý do. Explanation không giải thích vì sao phương án này sai. Có thể bắt bẻ tiền đề 'quá hiếm', vì sections[3] nói không thử cũng không tránh được sự cố. Nhưng sự cố không tránh được vẫn có thể hiếm, nên hai ý này không mâu thuẫn và tiền đề đó không bác được phương án. Mức Medium vì đây là câu mở đầu.",
+    "bang_chung": "explanation của câu mở đầu: 'cùng một sự cố nhưng bạn chọn lúc nào...' Không có câu nào bàn chuyện rèn kỹ năng hay tần suất sự cố."
+  },
+  {
+    "slug": "chu-dong-gay-loi-de-hoc",
+    "where": "quiz[4] 'Loại lỗi nào đáng thử trước tiên?', options[2] (correct: 2)",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đáp án được chấm đúng chỉ là một heuristic hợp lý. Ít nhất hai distractor (0: hậu quả nặng nhất, 1: xác suất cao nhất) trùng đúng hai tiêu chí ưu tiên mà nguồn chính thống nêu, nên câu này có hơn một đáp án bảo vệ được. Thêm nữa, chữ 'biết chắc nó sẽ xảy ra lại' là khẳng định quá đà và mâu thuẫn với chính explanation, vốn chỉ nói 'bằng chứng về khả năng xảy ra'. Cách sửa: viết lại câu hỏi để giới hạn rõ (ví dụ đội mới bắt đầu, chưa có phân tích rủi ro), hoặc thay hai distractor bằng những sai lầm thật, và bỏ 'biết chắc'.",
+    "bang_chung": "https://principlesofchaos.org/: 'Prioritize events either by potential impact or estimated frequency.' So sánh 'biết chắc nó sẽ xảy ra lại' (options[2]) với 'bằng chứng về khả năng xảy ra' (explanation quiz[4])."
+  }
+]

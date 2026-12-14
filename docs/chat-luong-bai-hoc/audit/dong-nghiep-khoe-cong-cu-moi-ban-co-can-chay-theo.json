@@ -1,0 +1,106 @@
+{
+  "slug": "dong-nghiep-khoe-cong-cu-moi-ban-co-can-chay-theo",
+  "id": 2400,
+  "unit": "L122-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].label",
+      "quote": "Bỏ qua cũng là một quyết định tốt",
+      "loai": "su-pham",
+      "vi_sao": "Nhãn callout nói về 'bỏ qua' nhưng thân callout lại dạy 'xem sau' kèm ngày xem lại; bài không có chỗ nào nêu tiêu chí phân biệt 'bỏ qua' và 'xem sau', trong khi quiz[1] chấm đúng sự phân biệt đó (công cụ không gắn việc nào → 'xem sau', còn flow sections[5] lại nói 'Không viết được thì dừng ở đây').",
+      "nguon": null,
+      "de_xuat": "Đặt nhãn khớp với nội dung, và thêm một câu trong thân bài: khi nào kết luận 'bỏ qua' (không có việc nào liên quan, cả về sau) và khi nào 'xem sau' (có thể liên quan tới việc sắp tới, ghi ngày xem lại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[2].detail",
+      "quote": "Dữ liệu nhạy cảm thì che trước hoặc hỏi người phụ trách.",
+      "loai": "ky-thuat",
+      "vi_sao": "Che dữ liệu và hỏi người phụ trách được trình bày như hai cách thay thế nhau (cả ở quiz[2] và nút đúng của scenario). Che tên khách không làm phần nội dung nội bộ còn lại thành dữ liệu được phép đưa ra ngoài, và nhiều công ty cấm dùng công cụ chưa duyệt bất kể dữ liệu đã che hay chưa; người học có thể làm sai chính sách mà tin là an toàn.",
+      "nguon": null,
+      "de_xuat": "Nói rõ thứ tự: biết chính sách trước (hoặc hỏi người phụ trách), rồi mới thử bằng dữ liệu đã che; che tên không thay cho việc công cụ được phép dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Đồng nghiệp khoe một công cụ mới. Câu hỏi đầu tiên bạn nên tự hỏi?",
+      "loai": "quiz",
+      "vi_sao": "Câu quiz đầu hỏi lại gần nguyên câu mở đầu (cùng tình huống, cùng đáp án 'giúp việc nào'), nên không đo thêm điều gì người học chưa vừa trả lời.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một câu áp dụng mới, ví dụ phân loại một công cụ cụ thể vào bỏ qua/xem sau/thử ngay theo ba câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Câu 1 - Nó giúp việc nào tôi đang làm tuần này?",
+      "loai": "bien-tap",
+      "vi_sao": "Ba câu hỏi lọc được nêu lại ở feynman.rows, list, flow, diagram, summary.formula, keyTakeaways[1] và application gần như cùng câu chữ; list và flow liền nhau nói cùng một nội dung theo hai hình thức.",
+      "nguon": null,
+      "de_xuat": "Giữ list là nơi nêu ba câu; để flow dạy cái list không có (ví dụ ví dụ một công cụ đi qua từng bước và ra kết luận nào), và viết lại summary/keyTakeaways để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Thường là không mất gì, và đó cũng là một câu trả lời.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu ở một đoạn (lời khoe là khoảnh khắc đẹp nhất), các câu hỏi lọc được liệt kê mà không giải thích vì sao từng câu loại được sai lầm nào, và không nói giới hạn: khi nào bỏ qua một tháng thật sự mất (công cụ cả đội sắp chuẩn hoá, việc đang tốn nhiều giờ).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nói khi nào câu 3 cho kết quả 'mất nhiều' và vì sao chi phí thử thật sự gồm cả thời gian làm quen lẫn rủi ro dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Đòi cả phòng đổi công cụ ngay ngày đầu tiên nghe tin",
+      "loai": "quiz",
+      "vi_sao": "Hành vi này cũng là một biểu hiện hợp lý của nỗi sợ bị tụt lại; lời giải chỉ bác nó là 'bước nhảy quá xa' chứ không chỉ ra vì sao nó không phải hệ quả của FOMO, nên người hiểu bài có thể bảo vệ nó. Chữ 'thường' trong câu hỏi giữ được đáp án nhưng nhiễu này yếu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm không liên quan tới FOMO, hoặc sửa lời giải nói rõ vì sao thử rộng mà nông là hệ quả điển hình hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "FOMO: nỗi sợ bị bỏ lại phía sau",
+      "loai": "ky-thuat",
+      "vi_sao": "FOMO (fear of missing out) nghĩa sát là nỗi sợ bỏ lỡ; 'bị bỏ lại phía sau' gần với fear of being left behind. Khác biệt nhỏ, không dẫn tới làm sai.",
+      "nguon": null,
+      "de_xuat": "Viết 'FOMO (fear of missing out): nỗi sợ bỏ lỡ, ở đây là sợ bị tụt lại so với đồng nghiệp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; tệp JSON qua python3 -m json.tool."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống mở đầu, aiLab soát lời khoe và scenario hai nhánh rủi ro (mất buổi sáng, lộ tên khách) gắn chặt với việc văn phòng thật.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng như đồng nghiệp nói chuyện; chỉ hai heading và ba câu hỏi lọc lặp lại ở quá nhiều trường."
+}

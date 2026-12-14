@@ -1,0 +1,132 @@
+{
+  "slug": "doc-tai-lieu-va-thong-bao-loi",
+  "id": 17,
+  "unit": "L002-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 46.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Ở phần lớn ngôn ngữ, phần dài phía trên là dấu vết ngăn xếp - chuỗi hàm đã gọi nhau dẫn tới chỗ hỏng - còn dòng cuối mới là loại lỗi và mô tả cụ thể.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với phần lớn ngôn ngữ: JavaScript/Node, Java, C#, Go in loại lỗi và thông điệp ở ĐẦU, khung mới nhất ngay dưới; chỉ Python (và vài ngôn ngữ khác) in \"most recent call last\" với loại lỗi ở dòng cuối. Đã chạy Node v24: dòng \"SyntaxError: ...\" đứng trên, các dòng \"at ...\" ở dưới, dòng cuối là \"at Module.load (node:internal...)\" - vô dụng. Cùng khẳng định nằm ở explanation câu mở đầu (\"Ở phần lớn ngôn ngữ, khối chữ đỏ dài là dấu vết ngăn xếp\") và keyTakeaways[0]. Đây là nội dung chính của nửa đầu bài, và JavaScript là ngôn ngữ thứ hai bài 1 giới thiệu.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: \"Python in dòng loại lỗi ở cuối; JavaScript, Java in nó ở đầu. Quy tắc chung: tìm dòng loại lỗi trước, rồi tới khung đầu tiên thuộc mã của bạn tính từ phía lỗi.\" Sửa cả explanation câu mở đầu và keyTakeaways[0].",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Dòng đầu tiên, vì nó chỉ ra chỗ sâu nhất trong chuỗi gọi hàm đã xảy ra lỗi",
+      "loai": "dap-an",
+      "vi_sao": "Với JavaScript/Node và Java, dòng đầu là loại lỗi và dòng \"at\" đầu tiên chính là khung sâu nhất - phương án nhiễu này đúng trong các ngôn ngữ đó, trong khi câu hỏi không giới hạn ngôn ngữ.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi vào Python (\"Python in một thông báo lỗi dài mười dòng...\") hoặc viết lại nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Trong dấu vết ngăn xếp, tìm dòng đầu tiên thuộc mã dự án của bạn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Không nói chiều đọc. Với Python (thứ tự \"most recent call last\"), dòng đầu tiên từ trên xuống thuộc dự án là khung ngoài cùng (điểm vào main.py), không phải chỗ mã của bạn gọi sai thư viện. Đã chạy: main.py → cau_hinh.py → json.loads lỗi; quét từ trên xuống gặp main.py dòng 2 trước, chỗ cần xem là cau_hinh.py dòng 3. Cùng câu mơ hồ ở sections[3] và sections[11].steps[1].",
+      "nguon": null,
+      "de_xuat": "Ghi rõ: \"tính từ dòng loại lỗi đi ra (với Python là từ dưới lên)\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Tài liệu chính thức có một ưu thế mà không nguồn nào thay được: nó khớp với phiên bản bạn đang dùng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tài liệu chính thức mặc định hiển thị phiên bản mới nhất (vd. docs.python.org/3/), không tự khớp phiên bản người học đang cài; người học phải tự chọn phiên bản. Khẳng định này cũng là đáp án quiz[1].",
+      "nguon": null,
+      "de_xuat": "Viết: \"nó có phiên bản rõ ràng - chọn đúng phiên bản bạn đang chạy ở góc trang\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].segments[3].text",
+      "quote": "lệnh này không trả về danh sách mà trả về giá trị rỗng",
+      "loai": "ky-thuat",
+      "vi_sao": "sort() trả về None, không phải \"giá trị rỗng\" - người mới dễ hiểu thành danh sách rỗng []. Đoạn error của segments[4] lặp cách gọi này (\"gán giá trị rỗng vào diem\"). Đã chạy: diem = diem.sort() cho None.",
+      "nguon": null,
+      "de_xuat": "Giữ nguyên tên None: \"trả về None (không có giá trị)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Đọc thông báo lỗi",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy đọc thông báo lỗi nhưng không có một dấu vết ngăn xếp thật nào để đọc (chỉ có \"KeyError: 'email'\" trong flow), và không câu quiz nào cho một thông báo lỗi rồi hỏi dòng nào cần mở. Heading là nhãn (\"Đọc thông báo lỗi\", \"Đọc tài liệu\").",
+      "nguon": null,
+      "de_xuat": "Thêm khối code (language text) với một traceback Python ngắn có khung thư viện, và một câu quiz \"mở dòng nào trước\"; đổi heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Phần lớn dòng trong dấu vết thuộc về thư viện chứ không phải mã của bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Callout lặp gần nguyên văn ở quiz[0].explanation; sections[5] lặp ở quiz[1].explanation (\"cách đây bốn năm\"); sections[8].right lặp ở quiz[4].explanation; subtitle trùng summary.keyIdea; realWorldExample nhắc lại sections[2].",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải quiz để nói vì sao các nhiễu sai, và cho summary.keyIdea một góc nhìn khác subtitle.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Nguy hiểm nhất không phải hàm không tồn tại - cái đó chạy là báo lỗi ngay.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong Python, gọi hàm không tồn tại chỉ báo lỗi khi dòng đó thực sự chạy - nằm trong nhánh hiếm thì có thể lọt tới lúc dùng thật. Ngoài ra tên gói do trợ lý bịa có thể đã bị người khác đăng ký (cài được, không báo lỗi). \"Ngay\" là quá đơn giản hoá.",
+      "nguon": null,
+      "de_xuat": "Viết: \"cái đó báo lỗi khi dòng ấy chạy tới\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] aiLab.segments",
+      "ket_qua": "khop",
+      "ghi_chu": "sorted(diem, reverse=True) trả danh sách mới, giữ gốc; diem.sort() trả None; diem = diem.sort(...) cho None - hai đoạn đánh dấu error đúng là sai."
+    },
+    {
+      "where": "sections[11].steps[4].detail",
+      "ket_qua": "khop",
+      "ghi_chu": "hoc_vien.get(\"email\", \"(chưa có)\") trả \"(chưa có)\" khi thiếu khoá."
+    },
+    {
+      "where": "sections[2].text",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy JSON.parse lỗi trên Node v24: thông điệp ở đầu, khung mới nhất ngay dưới - trái với \"dòng cuối mới là loại lỗi\" cho phần lớn ngôn ngữ. Python 3.13 khớp mô tả của bài."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "doc-thong-bao-loi-va-stack-trace",
+      "noi_dung": "Bài kia dạy đúng: \"Node in khung mới nhất ở trên; Python in nó ở dưới, và loại lỗi là dòng cuối\", và câu mở đầu của nó coi \"Dòng cuối cùng\" là phương án sai với Node; bài này nói dòng cuối là loại lỗi ở phần lớn ngôn ngữ."
+    }
+  ],
+  "diem_manh": "Khối aiLab bắt người học đối chiếu câu trả lời của trợ lý với hành vi sorted/sort thật, và lỗi diem = diem.sort() là đúng loại \"mã chạy mà hỏng\" bài cảnh báo.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng heading là nhãn và nhiều câu thân bài được chép nguyên vào lời giải quiz."
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "du-an-nho-sua-ba-bieu-do-lam-tuong-thanh-ba-bieu-do-trung-thuc",
+  "id": 2649,
+  "unit": "L146-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Chọn ba biểu đồ thật từ báo cáo cũ.",
+      "loai": "su-pham",
+      "vi_sao": "Khối list chép lại nguyên bốn bước của flow ở sections[4] (và của diagram, summary.formula); đứng liền trước closing nên tạo hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1 và 3).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list này thành một paragraph 'Sai lầm thường gặp' hoặc phần giải thích vì sao AI hay trả lời dễ dãi; khối nằm sau mọi khối thực hành nên không dịch chỉ số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Năm câu đó đủ phát hiện phần lớn biểu đồ dễ gây hiểu lầm.",
+      "loai": "su-pham",
+      "vi_sao": "Phần dạy duy nhất của bài chỉ nêu năm câu hỏi, không nói vì sao mỗi điểm đánh lừa mắt người xem (so chiều cao cột, so góc lát, thang trục chọn tuỳ ý) hay khi nào ngoại lệ được phép (trục đường không cần từ 0, đã dạy ở bài 6). Cơ chế chỉ được nêu, nên T2 ở mức 2.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này: mỗi mục một cụm in đậm kèm một câu cơ chế và một câu ngoại lệ, ví dụ trục đường được cắt nếu ghi rõ trên hình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bảng soát năm mục",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có đúng một heading và đó là nhãn, không phải mệnh đề; đọc riêng các heading không ra được dàn ý. Trực giác (so sánh kiểm xe) nằm trong feynman ở sections[1], tức mục gập 'Học sâu hơn' mà phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành một mệnh đề, ví dụ 'Năm câu hỏi bắt được phần lớn biểu đồ đánh lừa'; đưa ý so sánh kiểm xe vào lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Biểu đồ thứ nhất có trục bị cắt, thứ hai là biểu đồ tròn chín lát, thứ ba có hai trục tung.",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ thực tế chép lại đúng ba biểu đồ và ba cách sửa của scenario (sections[6].nodes.s1, s2) nên không thêm góc nhìn nào; cùng quy trình bốn bước xuất hiện ở diagram, feynman, flow, list, summary.formula và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một tình huống khác hẳn, ví dụ biểu đồ khung thời gian cắt khéo, hoặc kể chỗ người xem 30 giây bắt được mà bảng soát bỏ sót.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bốn bài qua bạn đã học năm kiểu biểu đồ dễ làm hiểu lầm.",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn bài liền trước (Chặng 62 bài 6-9) dạy bốn kiểu: trục cắt, tròn nhiều lát, hai trục, khung thời gian. Mục 'tiêu đề' của bảng soát đến từ bài 4 và 'loại biểu đồ' từ bài 2, nên con số 'bốn bài - năm kiểu' không khớp chương trình.",
+      "nguon": null,
+      "de_xuat": "Viết 'Các bài trước của chặng đã chỉ ra năm chỗ biểu đồ hay đánh lừa' hoặc nêu đúng bài nguồn của từng mục.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "nên có mấy mục tối thiểu để bạn soát đủ?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi 'mấy mục' (một con số) nhưng bốn phương án là danh sách nội dung; đây cũng là câu hỏi nhớ lại danh sách, và ba nhiễu ('Chỉ màu sắc và phông chữ', 'Chỉ tên người làm và ngày tạo') bị loại ngay khi nhìn.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Bảng soát nên có những mục nào?' hoặc đổi thành câu chẩn đoán: đưa mô tả một biểu đồ và hỏi mục nào trong năm mục bị vi phạm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Hãy viết cho tôi nhận xét khen ngợi biểu đồ này để gửi sếp",
+      "loai": "quiz",
+      "vi_sao": "Nhiều nhiễu trong quiz và practicePrompt không phải sai lầm người học thật sự mắc (xin lời khen, đếm màu tới khi còn một màu, thêm hiệu ứng ba chiều), nên quiz đoán được mà không cần hiểu bài (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu gần đúng, ví dụ 'Hãy sửa biểu đồ này cho trung thực hơn' (AI sẽ tự đổi số) hoặc 'Biểu đồ này có lỗi trục không?' (câu hỏi gợi ý trước đáp án).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "trục bắt đầu từ 95, 100 và 110",
+      "loai": "bien-tap",
+      "vi_sao": "Câu đọc như trục bắt đầu ở ba giá trị 95, 100 và 110; ý thật là trục từ 95, hai cột 100 và 110 (đã tính lại: chiều cao nhìn thấy 15/5 = 3 lần, chênh thật 10%, khớp lời giải).",
+      "nguon": null,
+      "de_xuat": "Viết 'cột doanh thu hai quý là 100 và 110, trục bắt đầu từ 95'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[1].explanation", "ket_qua": "khop", "ghi_chu": "Bài không có khối mã. Tính lại bằng python3: (110-95)/(100-95) = 3,0 (gấp ba) và (110-100)/100 = 10%, khớp lời giải quiz[1] và phản hồi aiLab sections[5].responses[0]."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab và scenario dùng một ví dụ số cụ thể (trục từ 95, hai cột 100 và 110), có phản hồi cho từng lựa chọn sai, và nhất quán với bài 6, 7, 8 của chặng.",
+  "giong_van": "Câu ngắn, tự nhiên, không dịch máy; nhưng bài lặp cùng quy trình bốn bước ở sáu chỗ và chỉ có một heading nhãn, nên đọc lead + heading + closing nghe như một mục lục hơn là một lập luận."
+}

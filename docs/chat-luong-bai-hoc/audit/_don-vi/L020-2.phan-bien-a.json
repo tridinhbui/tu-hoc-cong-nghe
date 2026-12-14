@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "de-quy-va-cach-nghi-de-quy",
+    "where": "practicePrompt.options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án 'chia thành nhiều phần nhỏ rồi đệ quy trên từng phần' là một cách sửa chạy được: chia đôi đệ quy cho độ sâu ~20 và tính đúng; chia khúc 1.000 phần tử cũng đúng. Thân bài sections[9] chính nó dạy chia để trị cho độ sâu logarit. Lời giải không nói vì sao phương án này sai, lại còn gọi đệ quy đuôi (D) là 'lời giải hợp lý'. Chỗ hở duy nhất để bảo vệ bài: chia thành ít phần lớn (10 phần x 100.000) vẫn tràn, nên phương án mơ hồ - nhưng 'phần nhỏ' và chia để trị đều đúng. Hạ xuống Medium vì practicePrompt là câu hình thành, không vào avg_quiz_score.",
+    "bang_chung": "node sum.js (N=1e6): đệ quy tuyến tính -> RangeError Maximum call stack size exceeded; chia đôi đệ quy -> 1000000; khúc 1000 + đệ quy mỗi khúc -> 1000000; 10 phần x 100.000 -> RangeError."
+  },
+  {
+    "slug": "quy-hoach-dong-va-ghi-nho-ket-qua",
+    "where": "sections[11].code",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "F(80) = 23416728348467685 > Number.MAX_SAFE_INTEGER = 9007199254740991, nên phép cộng Number làm tròn và mã in 23416728348467684 mà không báo lỗi. Giá trị đầu tiên bị sai là F(79). Lỗi có thật, nhưng ý chính của ví dụ là số lời gọi (159), và con số đó đúng, nên Medium thay vì High. Thêm nữa: caption ghi 'từ hàng tỷ lời gọi', trong khi fib(25) chỉ có 242.785 lời gọi.",
+    "bang_chung": "node fib.js -> '23416728348467684 - có nhớ: 159 lời gọi'; BigInt và Python cho 23416728348467685; F(79) sai đầu tiên: 14472334024676220 so với 14472334024676221; 'Không nhớ: 242785 lời gọi'."
+  },
+  {
+    "slug": "quy-hoach-dong-va-ghi-nho-ket-qua",
+    "where": "openingOptions[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc còn mạnh hơn người audit nói. Lời giải gạt phương án này đi với lý do đó là 'viết lại bài toán chứ không phải kỹ thuật dùng lại được', nhưng thêm đúng một mảng 2 ô (giữ hai cặp n/giá trị vừa tính) vào hàm đệ quy thuần, không viết lại gì, đã làm số lời gọi tuyến tính, 2n-1, bằng đúng từ điển ghi nhớ. Câu hỏi 'Thêm gì để nó thành tuyến tính?' vì thế có hai đáp án đúng. Tôi để Medium vì đây là câu mở bài, không phải quiz chấm điểm.",
+    "bang_chung": "node fib2.js (fib đệ quy + mảng 2 ô): n=10 -> 55, 19 lời gọi; n=20 -> 6765, 39; n=30 -> 832040, 59; n=40 -> 102334155, 79 (= 2n-1)."
+  },
+  {
+    "slug": "quy-hoach-dong-va-ghi-nho-ket-qua",
+    "where": "quiz[2].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Vế 'merge sort đạt cận dưới n log n' thì đúng, nhưng nó không trả lời câu hỏi 'vì sao ghi nhớ KHÔNG giúp gì'. Một: cận dưới chỉ nói về bậc trong trường hợp xấu nhất, không nói ghi nhớ không tiết kiệm được phép tính nào. Thuật toán tối ưu về bậc vẫn có thể bớt việc nếu bài con trùng nhau. Hai: ghi nhớ theo nội dung mảng dùng băm, mà băm nằm ngoài mô hình so sánh, nên cận dưới so sánh còn không áp vào biến thể đó. Đây là kiểu nhiễu 'mệnh đề đúng nhưng không phải nguyên nhân', hợp lệ theo quy tắc 3. Đáp án D (bài con không lặp lại) là cơ chế mà sections[5] dạy. Lời giải chỉ có thể tốt hơn ở chỗ nói thẳng vì sao B lạc đề: đó là chuyện văn phong, không phải đáp án sai.",
+    "bang_chung": "Thân bài sections[5]: 'hai nửa của một mảng không bao giờ trùng nhau. Ghi nhớ kết quả ở đó chỉ tốn bộ nhớ'. Lập luận: Ω(n log n) là cận cho trường hợp xấu nhất trong mô hình so sánh, không kéo theo 'tiết kiệm 0 phép tính'."
+  }
+]

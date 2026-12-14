@@ -1,0 +1,133 @@
+{
+  "slug": "dat-muc-tieu-nhom-tu-viec-dang-lam",
+  "id": 2070,
+  "unit": "L089-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Chỉ mục tiêu đầu có số nền, số đích và hạn",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí (\"mục tiêu đầu\") trong khi balanceLessonQuizzes đã đặt đáp án đúng ở options[1]; người học đọc lời giải sẽ nhìn vào options[0] \"Cải thiện chất lượng phục vụ khách hàng...\" - đúng một mục tiêu mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Chỉ mục tiêu giảm tỷ lệ đơn trả lại có số nền, số đích...\", và \"ba mục tiêu kia\" thay cho \"ba mục tiêu còn lại\" nếu cần.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Đường đích là số việc bạn muốn hoàn thành",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy mục tiêu là kết quả chứ không phải việc, nhưng biểu đồ (và quiz[2]) lại lấy \"số việc hoàn thành\" làm đích quý - chính là đo đầu ra công việc mà bài bảo đừng chép thành mục tiêu. Khối hình duy nhất ở thân bài vì vậy minh hoạ ngược thông điệp.",
+      "nguon": null,
+      "de_xuat": "Đổi biểu đồ sang một chỉ số kết quả (vd. thời gian trả lời khách giảm dần theo tuần so với số đích), hoặc nói rõ trong caption đây là đo năng lực nhóm để kiểm số đích có khả thi, không phải mục tiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Nhóm hoàn thành trung bình 6 việc mỗi tuần. Trong 12 tuần, ước tính hợp lý là bao nhiêu việc?",
+      "loai": "quiz",
+      "vi_sao": "Câu chỉ kiểm phép nhân 6 × 12, không kiểm kỹ năng của bài (gom việc theo kết quả, kiểm số nền); đáp án đúng cũng là phương án ngắn nhất.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng: cho một danh sách 5-6 việc và hỏi cách gom nào thành mục tiêu kết quả, hoặc hỏi số đích nào khả thi khi biết số nền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[0]",
+      "quote": "Bước 1 - Gom: đặt các việc cùng phục vụ một kết quả cạnh nhau, đặt tên kết quả đó.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list ba bước và khối flow năm bước ngay sau nói lại cùng một quy trình (gom → đo → kiểm/tra số nền → chốt), không có đoạn nối nói hai khối khác nhau ở đâu.",
+      "nguon": null,
+      "de_xuat": "Bỏ list, giữ flow; hoặc dùng list cho tiêu chí một mục tiêu tốt và để flow lo quy trình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao danh sách việc chưa phải mục tiêu",
+      "loai": "su-pham",
+      "vi_sao": "Kỹ năng cốt lõi \"gom theo kết quả\" chỉ được nêu, chưa được làm mẫu trong thân bài trên chính 23 việc của lead: không có ví dụ việc nào gộp với việc nào và vì sao, không nói sai lầm như gom theo phòng ban/người làm thay vì theo kết quả, hay chọn số đo đầu ra thay vì kết quả. Bài chỉ có hai heading; trực giác ở feynman nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph làm mẫu gom 6-8 việc cụ thể thành 2 kết quả, nêu một cách gom sai thường gặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Mục tiêu là kết quả đo được; việc đang làm chỉ là cách để tới đó.",
+      "loai": "bien-tap",
+      "vi_sao": "closing.lines[0] \"Mục tiêu là kết quả đo được; việc đang làm chỉ là con đường.\" gần như chép lại keyIdea, keyTakeaways[0] cũng nói cùng câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, vd. hệ quả: mục tiêu có số nền cho bạn quyền nói không với việc không phục vụ nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Giảm tỷ lệ đơn trả lại từ 12% xuống 8% (số minh hoạ)",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nói đáp án có \"số nền, số đích và hạn\" nhưng phương án không ghi hạn; hạn chỉ suy ra từ \"cuối quý\" trong câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm \"trước cuối quý\" vào phương án hoặc bỏ chữ \"và hạn\" trong lời giải.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Ngày mai dashboard sẽ hỏi bạn có bao nhiêu ô như vậy.",
+      "loai": "bien-tap",
+      "vi_sao": "Thẻ YesterdayTaskCard chỉ hỏi \"thử chưa / chưa\" về việc Làm ngay của bài hôm trước, không hỏi số lượng cụ thể như câu này hứa.",
+      "nguon": null,
+      "de_xuat": "Viết \"Ngày mai dashboard sẽ hỏi bạn đã thử chưa\" hoặc bỏ câu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.bad_submit.text",
+      "quote": "chỉ khoảng 30 giờ, nên mục tiêu 24 giờ gần như đã đạt mà chẳng ai làm gì",
+      "loai": "bien-tap",
+      "vi_sao": "Từ 30 xuống 24 giờ vẫn là giảm 20%, không phải \"gần như đã đạt mà chẳng ai làm gì\"; ý đúng (số nền sai làm mục tiêu mất nghĩa) bị phóng đại.",
+      "nguon": null,
+      "de_xuat": "Đổi số thật thành khoảng 25 giờ, hoặc nói \"mục tiêu đặt trên số nền sai nên không ai biết 24 giờ là tham vọng hay dễ dãi\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 6×12=72, 6+12=18, 12÷6=2, 6×13=78 - mọi phép tính ghi trong phương án đúng."
+    },
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "x*rate ở biên rate∈{1,12}, x∈{1,12} cho 1..144, target là hằng; không NaN/Infinity."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống mở đầu, aiLab và scenario cùng bám một bài toán thật của trưởng nhóm (con số AI điền khi chưa có số nền) và đều đưa ra lối xử lý cụ thể \"đo số nền hai tuần đầu\".",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng nói chuyện với đồng nghiệp; nhưng heading ít và phần thân đi list → flow → comparison → callout nên đọc giống một chuỗi khối hơn một mạch lập luận."
+}

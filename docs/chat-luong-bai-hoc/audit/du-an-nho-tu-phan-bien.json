@@ -1,0 +1,156 @@
+{
+  "slug": "du-an-nho-tu-phan-bien",
+  "id": 1279,
+  "unit": "L058-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].text",
+      "quote": "rồi xếp chúng theo mức HẬU QUẢ nếu sai - không phải theo khả năng sai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: xếp rủi ro chuẩn kết hợp khả năng × hậu quả. Với chính số liệu của exercise, kỳ vọng thiệt hại là 0,1×9=0,9 (xoá bản ghi), 0,6×2=1,2 (hiển thị), 0,3×5=1,5 (cấu hình) - tức lệnh xoá lại đứng cuối. Bài dạy bỏ hẳn khả năng sai, nên một chỗ 0,1% mà hậu quả 10 vượt một chỗ 90% hậu quả 9. Lý do chính đáng (hậu quả không đảo ngược được, như mất dữ liệu) không được nêu.",
+      "nguon": null,
+      "de_xuat": "Viết: \"xếp theo hậu quả trước khi xếp theo khả năng sai, nhất là khi sai thì không đảo ngược được\" và nói rõ giới hạn; sửa quiz[1], comparison, exercise.task cho nhất quán.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì các câu trả lời được diễn đạt trôi chảy nên dễ tạo ra cảm giác đã hiểu rõ",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng theo chính bài: sections[3] viết \"Cảm giác tự tin đến từ việc mọi thứ diễn ra trôi chảy, mà trôi chảy là đặc điểm của MỌI câu trả lời\", và quiz[4].explanation dùng đúng lập luận này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. \"Vì AI luôn trả lời đúng ở những câu đơn giản nên ta quen tin\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì nó thường sẽ đồng ý với kết luận trước đó thay vì đưa ra một ý kiến trái chiều",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng và mâu thuẫn bài khác: du-an-nho-tim-loi-va-kiem-chung (bài 17) và go-loi-cung-ai (bài 9) dạy rằng mô hình nhất quán với tiền đề đã nằm trong ngữ cảnh và \"tìm cách giải thích tại sao giả thuyết đó đúng\" - tức đúng điều phương án này nói.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng sai lầm thật, vd. \"Vì nó không đọc lại được câu trả lời trước của chính nó\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì người khác không bị ảnh hưởng bởi những gì AI đã nói trong quá trình làm việc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng một phần: bài dạy lượt AI tự phản biện \"không phải một góc nhìn độc lập\"; một người chưa thấy cuộc trò chuyện chính là góc nhìn độc lập đó. Explanation không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật hoặc thêm vào explanation vì sao độc lập thôi chưa đủ (cần ngữ cảnh ngoài mã).",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Cảm giác ít chắc chắn thì không đáng tin, đúng vì lý do câu trước.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi tới \"câu trước\" theo vị trí; ở /kiem-tra, ôn câu sai hay thi vượt chặng câu hỏi hiện đơn lẻ nên tham chiếu này mất nghĩa.",
+      "nguon": null,
+      "de_xuat": "Nêu thẳng lý do: \"vì mọi câu trả lời đều có cùng vẻ chắc chắn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba câu kia đều hữu ích nhưng chúng hỏi về quá trình; câu đầu hỏi về nền của kết luận",
+      "loai": "dap-an",
+      "vi_sao": "openingOptions[1] (\"Kết luận của tôi có mâu thuẫn với thông tin nào...\") cũng hỏi về nền của kết luận, không phải quá trình, nên lời giải gộp sai; ngoài ra gọi phương án bằng vị trí \"câu đầu\" (câu mở đầu không bị đảo nên chỉ Low cho phần này).",
+      "nguon": null,
+      "de_xuat": "Viết lời giải phân biệt riêng phương án mâu thuẫn (chỉ bắt được điều đã thu thập, không bắt được điều chưa kiểm) và bỏ \"câu đầu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "vì mọi câu trả lời đều có cùng vẻ chắc chắn, đúng như bài 2 đã nói",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: mô hình đôi khi rào đón hoặc nói không chắc; ý đúng là giọng tự tin không phải tín hiệu đáng tin về độ đúng. Bài 2 (ai-lam-duoc-gi-va-khong-lam-duoc-gi) dạy \"trôi chảy không có nghĩa là đúng\" và dùng hỏi lại hai lần để đo mức chắc chắn, chứ không nói mọi câu có cùng vẻ chắc chắn.",
+      "nguon": null,
+      "de_xuat": "Viết: \"giọng chắc chắn của câu trả lời gần như không cho biết nó đúng hay sai\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Sau một buổi làm việc với AI, bạn không còn nhớ điều nào mình tự xác minh và điều nào mình đọc rồi gật đầu.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample không phải ví dụ thật, chép gần nguyên văn callout sections[2]; comparison sections[6] chép nguyên văn quiz[1].explanation; paragraph sections[8]-[9] trùng quiz[2]/[3].explanation.",
+      "nguon": null,
+      "de_xuat": "Thay realWorldExample bằng tình huống cụ thể; viết lại các trường sau để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Nên ưu tiên kiểm lại những chỗ nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python (sorted theo key) nhưng không câu quiz nào đọc mã hay dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: đoạn sorted(cho, key=lambda c: c[1], reverse=True) in ra thứ tự nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].hints[1]",
+      "quote": "Đổi key của sorted sang chỉ số của hậu quả.",
+      "loai": "su-pham",
+      "vi_sao": "Gợi ý thứ hai cho sẵn lời giải một ký tự (c[1] thành c[2]); bài tập không đòi hiểu gì ngoài đọc task.",
+      "nguon": null,
+      "de_xuat": "Để gợi ý chỉ nói về chỉ số; cân nhắc yêu cầu kết hợp hậu quả và khả năng sai để bài tập phụ thuộc vào việc hiểu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 1. định dạng ngày hiển thị / 2. quyền đọc tệp cấu hình / 3. lệnh xoá bản ghi cũ - trượt như ý."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput; tính tay khả năng × hậu quả cho thứ tự ngược (cấu hình 1,5 > hiển thị 1,2 > xoá 0,9)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "vì mọi câu trả lời đều có cùng vẻ chắc chắn, đúng như bài 2 đã nói — các mô hình hiện tại có thể nói mức không chắc chắn; cần nguồn về mức hiệu chỉnh (calibration) của giọng điệu.",
+    "Nó bắt được tầng lỗi rõ ràng nên vẫn đáng làm — nghiên cứu về tự sửa lỗi không có phản hồi ngoài (vd. Huang và cộng sự 2023) cho kết quả trái chiều; cần nguồn cho mức hiệu quả."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-an-nho-tim-loi-va-kiem-chung",
+      "noi_dung": "Bài 17 dạy AI được hỏi lại sẽ nhất quán với tiền đề và đồng ý; bài này dùng đúng ý đó làm phương án sai ở quiz[3].options[1]."
+    },
+    {
+      "slug": "go-loi-cung-ai",
+      "noi_dung": "Bài 9 dạy mô hình \"tìm cách giải thích tại sao giả thuyết đó đúng\" khi được gợi ý; mâu thuẫn với việc coi \"thường sẽ đồng ý với kết luận trước đó\" là sai."
+    }
+  ],
+  "diem_manh": "Scenario có nhánh rẽ thật (gửi ngay, nhờ AI, đánh dấu) và feynman ba cột cho thấy rõ mỗi lớp phản biện bắt được gì và bỏ sót gì.",
+  "giong_van": "Giọng đồng nghiệp, câu ngắn; nhưng heading nửa nhãn và nhiều đoạn thân bài chép nguyên văn từ explanation của quiz."
+}

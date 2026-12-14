@@ -1,0 +1,98 @@
+{
+  "slug": "uoc-luong-luong-hang-can-nhap",
+  "id": 2093,
+  "unit": "L091-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "summary.formula",
+      "quote": "Lượng nhập = số phần dự kiến × gam mỗi phần × (1 + hao hụt) − tồn trong tủ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhân (1 + hao hụt) chỉ đúng khi hao hụt tính theo phần trăm của lượng đã sơ chế. Bài lại mô tả hao là 'Gọt vỏ, bỏ xương' (feynman), tức phần trăm của hàng mua vào; khi đó lượng mua = lượng dùng ÷ (1 − hao hụt): 22,5 ÷ 0,9 − 3 = 22 kg chứ không phải 21,75 kg. Chênh 1% ở mức 10%, gần 4% ở mức 20% mà thanh trượt cho phép. Bài không nói rõ hao hụt tính trên số nào và không báo đây là xấp xỉ.",
+      "nguon": null,
+      "de_xuat": "Định nghĩa rõ hao hụt là phần trăm của hàng mua vào và dùng ÷ (1 − hao hụt), hoặc giữ × (1 + hao hụt) nhưng ghi một câu đây là xấp xỉ, đúng khi hao hụt nhỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ba số đầu bạn biết hoặc đo được, số dự kiến là ước lượng có căn cứ từ tuần trước và sự kiện.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu trước liệt kê theo thứ tự số phần dự kiến, gam mỗi phần, hao hụt, tồn; 'ba số đầu' vì vậy gồm chính số dự kiến mà vế sau bảo là ước lượng. Ý đúng là ba số sau.",
+      "nguon": null,
+      "de_xuat": "Đổi 'Ba số đầu' thành 'Ba số sau' hoặc gọi tên: gam mỗi phần, hao hụt và tồn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Lấy số bán tuần trước làm gốc, thêm một hệ số ước lượng bạn tự chọn và ghi rõ đó là ước lượng",
+      "loai": "quiz",
+      "vi_sao": "Cách dựng số phần dự kiến bằng hệ số trên số tuần trước chỉ có một nửa câu trong thân bài ('ước lượng có căn cứ từ tuần trước và sự kiện'); phần 'hệ số' và 'ghi rõ là ước lượng' chỉ xuất hiện ở keyTakeaways. Thân bài không cho ví dụ chọn hệ số hay vì sao không nhân đôi.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sau heading một ví dụ: 120 phần × 1,25 = 150 phần, kèm lý do chọn hệ số và vì sao ghi rõ là giả định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "AI tính nhanh và gọn nếu được đưa đủ số, còn tủ lạnh thật của bạn thì chỉ mình bạn thấy.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng whyItMatters ('AI tính nhanh nếu bạn đưa đủ số, nhưng nó không nhìn thấy tủ lạnh của bạn. Bài này dạy cách đưa số cho đúng và đối chiếu với tủ thật.'); lead không thêm góc nhìn mới. Callout và quiz[2] lặp lại cùng ý lần nữa.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng tình huống hoặc cơ chế (vì sao hàng tươi thừa/thiếu đều tốn tiền), không nhắc lại câu của whyItMatters.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn con số cho một phép tính",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần sau (chart, aiLab, comparison, callout, list, closing) không có heading nào nên không đọc ra được dàn ý lập luận. Phần dạy cơ chế chỉ là một paragraph ba câu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho từng phần, ví dụ 'Hao hụt và tồn kéo con số theo hai chiều ngược nhau', 'AI không thấy tủ nên số tồn phải đếm lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[3]",
+      "quote": "Bước 4 - Chốt đơn theo bước nhập của nhà cung cấp, ghi số bán thật cho tuần sau.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối closing, hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2 luật 1). Việc làm tròn theo bước nhập của nhà cung cấp chỉ xuất hiện trong scenario (mục gập) và dòng list này, thân bài không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trước list giải thích làm tròn lên theo bước nhập và ghi số dư để trừ tuần sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì AI không biết làm phép nhân với đơn vị gam và kg",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, không phải sai lầm người học thật sự mắc; cùng câu có 'Vì tủ lạnh của mỗi quán được AI kết nối tự động nên có thể bị lệch' cũng khó tin, nên câu hỏi gần thành hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một hiểu lầm thật, ví dụ 'Vì số tồn ghi hôm thứ Ba vẫn đúng nếu không có đơn lớn, chỉ cần đếm khi nghi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[1]", "ket_qua": "khop", "ghi_chu": "Tính lại bằng python3: 150 × 0,15 = 22,5; × 1,1 = 24,75; − 3 = 21,75; nhiễu 19,5 (= 22,5 − 3) và 16,8 (= 120 × 0,15 × 1,1 − 3) đúng với chú thích."},
+    {"where": "sections[8].nodes", "ket_qua": "khop", "ghi_chu": "24,75 − 1 = 23,75; làm tròn bước 5 kg lên 25 kg dư ~1,25 kg; đặt 40 kg dư 16,25 kg, khớp 'hơn 15 kg'."},
+    {"where": "sections[5].responses[0].text", "ket_qua": "khop", "ghi_chu": "Phép tính 22,5 / 24,75 / 21,75 và 5% ≈ 1,09 kg khớp."},
+    {"where": "sections[4].series[0].expr", "ket_qua": "khop", "ghi_chu": "Tính ở hai đầu mọi thanh trượt: không âm (nhờ max(0, …)), không NaN; 40–200 phần cho 0–60 kg."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép tính được làm mẫu bằng số cụ thể, có chart kéo được và một scenario cho thấy hậu quả của số tồn cũ.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng ít heading và cùng một ý 'AI không thấy tủ' lặp ở whyItMatters, lead, callout, quiz và closing."
+}

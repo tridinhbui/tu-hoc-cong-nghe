@@ -1,0 +1,126 @@
+{
+  "slug": "dam-phan-luong-khi-nhan-viec-moi",
+  "id": 302,
+  "unit": "L027-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "nên neo do bạn đặt gần như chắc chắn thấp hơn mức họ sẵn sàng trả",
+      "loai": "ky-thuat",
+      "vi_sao": "Lập luận không đứng: thiếu thông tin làm con số của bạn lệch về một phía chưa biết, không phải \"gần như chắc chắn thấp hơn\" - chính scenario của bài (nút consotron) cho ứng viên nói 25 triệu, trên trần 20 của họ. Ngoài ra nghiên cứu đàm phán thường dẫn (Galinsky & Mussweiler 2001, \"first offers as anchors\") cho thấy bên đưa con số trước thường được lợi nhờ neo; bất lợi chỉ đến khi bên đó thiếu thông tin. Đáp án quiz[0] (\"con số nói ra đầu tiên trở thành neo\") tự nó không giải thích được vì sao bất lợi cho người đặt neo.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Neo có lợi cho người đặt nó khi họ có thông tin; ở vòng đầu bạn chưa biết ngân sách, nên con số của bạn có thể thấp hơn mức họ sẵn sàng trả - và họ sẽ không sửa giúp bạn.\" Sửa câu tương ứng ở sections[2].text (\"gần như luôn lệch về phía bất lợi\").",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Neo do bên thiếu thông tin đặt ra gần như luôn lệch về phía bất lợi cho chính họ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối không có nguồn và đi ngược kết quả thường dẫn rằng đưa đề nghị đầu tiên thường có lợi cho người đưa; quá đơn giản hoá đến mức dạy một quy tắc \"không bao giờ nói trước\" mà bài chính nó phải phá ở bước \"Nếu buộc phải nói, đưa dải có nguồn\".",
+      "nguon": null,
+      "de_xuat": "Nói rõ điều kiện: bất lợi đến từ thiếu thông tin, không từ việc nói trước; khi đã có dải có nguồn thì đưa dải trước là hợp lý.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Vì sao nên xin thời gian suy nghĩ trước khi trả lời một lời mời?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nói xin một ngày \"là chuẩn mực, không phải đòi hỏi\" (list, flow); lý do mà đáp án đúng nêu - đối chiếu toàn bộ đãi ngộ thay vì phản ứng theo cảm xúc - chỉ xuất hiện trong explanation và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Làm giàu flow sections[7].steps[3].detail bằng lý do: cảm giác nhẹ nhõm khi có lời mời, cần đối chiếu dải và đãi ngộ ngoài lương.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "chưa kể nó còn nâng nền cho lần đổi việc kế tiếp",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn ngầm với chính bài: bài dạy không đưa lương hiện tại làm cơ sở ở chỗ mới (conceptTable \"Nói lương hiện tại - Tệ nhất\"), nhưng whyItMatters, realWorldExample và closing lại nói mức chốt hôm nay là nền \"ở cả nơi này lẫn nơi kế tiếp\". Nếu người học làm đúng bài, nó không phải nền ở nơi kế tiếp.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: ở nơi kế tiếp, mức này ảnh hưởng qua kỳ vọng và lựa chọn của bạn, không phải vì bạn sẽ khai nó ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.xau3.text",
+      "quote": "Con số bạn nói trước đã bị họ dùng để biết trần của mình",
+      "loai": "bien-tap",
+      "vi_sao": "Câu khó hiểu: nhà tuyển dụng vốn đã biết trần ngân sách của họ; con số 25 triệu không cho họ biết thêm \"trần\" nào. Bài học của nhánh (hạ ngay về trần mà không đổi lấy gì) bị che bởi câu này.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Bạn nhượng một lần năm triệu mà không đổi lấy khoản nào - trong khi phần chi một lần vẫn còn để mặc cả.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì nhà tuyển dụng bắt buộc phải từ chối mọi mức lương do ứng viên đề xuất",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, không phải sai lầm người học thật sự mắc (luật 3); tương tự quiz[4].options[1] và [3] bịa ra quy định pháp lý (\"ít nhất bảy ngày\", \"giá trị pháp lý sau một ngày\") nên bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ \"Vì nói trước làm nhà tuyển dụng nghĩ bạn chỉ quan tâm tới tiền và loại bạn sớm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Hoãn con số càng lâu càng tốt, lý tưởng là tới khi đã có lời mời",
+      "loai": "bien-tap",
+      "vi_sao": "list lặp gần nguyên văn flow sections[7] (hỏi ngược về dải, đưa dải có nguồn, xin một ngày \"là chuẩn mực, không phải đòi hỏi\", chuyển sang thưởng ký hợp đồng), cùng conceptTable và diagram; chuỗi conceptTable → callout → list không có paragraph nối; cả bài chỉ một heading.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph giải thích vì sao đòn bẩy cao nhất giữa lời mời và chữ ký (chi phí mất ứng viên với họ), mở bằng cụm in đậm làm tiêu đề phụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].label",
+      "quote": "Lời hứa xem xét lại sau sáu tháng gần như không bao giờ thành hiện thực",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối về hành vi doanh nghiệp, không có nguồn; lý do được giải thích (đòn bẩy mất sau khi ký) là hợp lý nhưng \"gần như không bao giờ\" là quá tay.",
+      "nguon": null,
+      "de_xuat": "Viết \"thường không thành hiện thực nếu không có văn bản\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "realWorldExample.description",
+      "ket_qua": "khop",
+      "ghi_chu": "python: 3 triệu × 48 tháng = 144 triệu, khớp \"hơn một trăm bốn mươi triệu\"."
+    },
+    {
+      "where": "sections[6].nodes.hientai.text",
+      "ket_qua": "khop",
+      "ghi_chu": "python: (17-15)/15 = 13,3%, khớp \"tăng hơn 13%\"."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Neo do bên thiếu thông tin đặt ra gần như luôn lệch về phía bất lợi cho chính họ. — đối chiếu với nghiên cứu về first offer (Galinsky & Mussweiler 2001 và các tổng quan sau), vốn thường cho thấy bên đưa con số trước được lợi.",
+    "Phần lớn nhà tuyển dụng có sẵn dải và việc hỏi là bình thường, không bị coi là né tránh. — có số liệu nào cho thị trường tuyển dụng CNTT Việt Nam 2026 không.",
+    "Vì công ty mới sẽ tự tra được mức lương cũ qua hồ sơ bảo hiểm xã hội — (nhiễu) kiểm xem năm 2026 công ty mới có thực sự thấy được mức lương đóng BHXH cũ không, để nhiễu không vô tình đúng một phần."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario ba nhánh với số liệu cụ thể (17 so với dải 18–24, trần 20 so với 25) cho thấy hệ quả của từng cách trả lời, và practicePrompt dạy chuyển sang phần đãi ngộ khi quỹ lương cứng.",
+  "giong_van": "Văn rõ, có nhịp, thuật ngữ Anh để trong conceptTable; nhưng chỉ một heading, và list, flow, conceptTable, diagram nhắc cùng bốn bước gần như cùng câu chữ."
+}

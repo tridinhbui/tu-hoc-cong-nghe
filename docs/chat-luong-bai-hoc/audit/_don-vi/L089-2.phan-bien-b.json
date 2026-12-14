@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "khi-hai-nguoi-trong-nhom-bat-dong",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc đủ 11 khối sections: không khối nào nói về lời hứa giữ kín. Chữ 'hứa' chỉ xuất hiện ở sections[4] ('chưa đưa kết luận và chưa hứa gì'), và câu đó nói về chưa hứa kết quả, không nói về bảo mật. Ý này chỉ có ở keyTakeaways[3], thẻ này có hiện trên trang (LessonPageClient.tsx, khối Key Takeaways sau FreeRecallCard), nhưng chỉ là một câu khẳng định, không có giải thích. Lỗi có thật. Hạ xuống Medium: câu hỏi suy luận được bằng phán đoán thường, ba phương án nhiễu dễ loại, và explanation dạy lại ý này ngay sau khi trả lời.",
+    "bang_chung": "grep 'hứa|giữ kín' trong sections: chỉ có 'Nghe hết trước, chưa đưa kết luận và chưa hứa gì.'; keyTakeaways[3] = 'Không hứa giữ kín điều bạn không giữ được.'; components/LessonPageClient.tsx dòng 542-556 hiển thị keyTakeaways"
+  },
+  {
+    "slug": "mini-du-an-nhat-ky-quyet-dinh",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'AI không lưu chuyện của nhóm bạn giữa các lần dùng' là khẳng định tuyệt đối, và tính đến 2026-11 nó sai với các trợ lý phổ biến: ChatGPT có Memory/Reference chat history, Claude bật memory mặc định ở gói cá nhân. Đáp án đúng và phương án nhiễu 'Nhờ AI nhớ giúp' vẫn đứng được, vì bộ nhớ gắn với tài khoản từng người, không phải nguồn chung, và nó không biết lý do thật. Đây là mệnh đề phụ, nên Medium chứ không phải High.",
+    "bang_chung": "https://help.openai.com/en/articles/8590148-memory-faq : 'lets ChatGPT use relevant information from past conversations'; https://support.claude.com/en/articles/11817273 : 'Memory is on by default for Free, Pro, Max, and Ultra plans'"
+  },
+  {
+    "slug": "mini-du-an-nhat-ky-quyet-dinh",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections của bài này không nhắc gì tới tên hay chuyện riêng (grep 'riêng', 'tên', 'cá nhân', 'nghỉ' trong sections đều rỗng). Nhưng đây là mini-dự án gom lại cả chặng, và bài liền trước (khi-hai-nguoi-trong-nhom-bat-dong, id 2073, closing ghi 'Bài sau: lập nhật ký quyết định') có dạy đúng điều này ở callout sections[7]: không đưa tên, chuyện gia đình hay sức khoẻ vào công cụ AI, mà mô tả theo vai trò. Câu hỏi còn được củng cố bởi keyTakeaways[3] và application.secondary của chính bài. Để loại phương án 'đổi tên vẫn giữ lý do nghỉ đẻ' không cần ý 'đổi tên vẫn lộ người': luật của bài trước loại thẳng chi tiết sức khoẻ/gia đình, có tên hay không cũng vậy. Kiểm lại kiến thức các bài trước trong một bài mini-dự án là hợp lệ.",
+    "bang_chung": "khi-hai-nguoi-trong-nhom-bat-dong sections[7] callout: 'chuyện gia đình hay sức khoẻ của đồng nghiệp không đưa vào công cụ AI'; mini-du-an keyTakeaways[3]: 'Chuyện riêng và tên người không đưa vào công cụ AI.'"
+  },
+  {
+    "slug": "thong-bao-thay-doi-de-nguoi-ta-doc-het",
+    "where": "quiz[4].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc nói lời giải không bác phương án này, và điều đó sai: câu đầu explanation nhắm thẳng vào 'năm người còn lại không cần biết'. Câu hỏi hỏi cách VIẾT thông báo cho nhóm 8 người. Bài dạy rõ phải nêu cả ai không bị ảnh hưởng: sections[5] 'Dòng ba: ai bị ảnh hưởng và ai không', keyTakeaways[3], bảng feynman, bản mẫu ở comparison. Có một chỗ căng nhẹ: aiLab chê 'Viết cho tất cả mọi người' vì nhóm không bị ảnh hưởng phải đọc thừa. Nhưng aiLab nói chuyện giữa các nhóm khác nhau, còn quiz nói chuyện trong một nhóm 8 người, và chính bản mẫu của aiLab vẫn ghi 'Các nhóm khác giữ nguyên'. Đáp án được chọn rõ ràng tốt hơn theo đúng điều bài dạy. Có thể làm câu chữ aiLab cho mạch lạc hơn, nhưng đó là mức Low.",
+    "bang_chung": "quiz[4].explanation: 'Năm người không bị ảnh hưởng vẫn cần biết mình không phải làm gì, nếu không họ sẽ lo hoặc hỏi lại.'; keyTakeaways[3]: 'Nói cả ai không bị ảnh hưởng, để họ khỏi phải lo.'"
+  },
+  {
+    "slug": "mini-du-an-nhat-ky-quyet-dinh",
+    "where": "explanation (giải thích câu mở đầu, câu thứ hai)",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trùng với lời buộc thứ hai. Tôi tự kiểm hai nguồn chính thống và cả hai xác nhận ChatGPT và Claude đều nhớ giữa các phiên. Cách viết lại mà lời buộc đề xuất là hợp lý: AI nhớ theo từng tài khoản, không phải sổ chung, và không biết lý do thật của nhóm. Phương án nhiễu vẫn đúng là nhiễu. Tôi chưa tự mở trang Gemini và Copilot. Mức Medium vì đây là mệnh đề phụ, không làm sai đáp án.",
+    "bang_chung": "https://help.openai.com/en/articles/8590148-memory-faq : 'ChatGPT can remember relevant preferences and details from your chats'; https://support.claude.com/en/articles/11817273 : 'Memory is on by default for Free, Pro, Max, and Ultra plans'"
+  }
+]

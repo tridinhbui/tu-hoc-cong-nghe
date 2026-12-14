@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "phu-thuoc-cheo-giua-cac-doi",
+    "where": "quiz[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là mảng sections không nhắc tới nhân bản chức năng (kịch bản chỉ có lựa chọn 'chuyển hẳn mã đó sang đội bạn', là vẽ lại ranh giới chứ không phải sao chép). Nhưng 'không dạy' là sai: khái niệm được dạy trong nội dung người học chắc chắn thấy trước quiz. Câu mở đầu có phương án 'Tự viết một bản sao của chức năng đó bên phía đội mình', và lesson.explanation - luôn được hiển thị ngay sau câu mở đầu (LessonPageClient.tsx dòng 294-299, và khối explanation dòng 313-319) - kết luận đúng điều quiz[2] hỏi. keyTakeaways (hiển thị dòng 542-548) cũng nêu nguyên ý. Đáp án được khoá (index 1, hai bản lệch nhau, hai câu trả lời khác nhau) khớp với lời dạy đó. Bố cục còn mỏng vì ý này không nằm trong phần thân bài, nên chỉ đáng ghi Low, không phải High.",
+    "bang_chung": "lib/lessons-data/phu-thuoc-cheo-giua-cac-doi.json: explanation = '...Tự viết bản sao thì tạo ra hai nguồn sự thật, và chúng sẽ lệch nhau.'; keyTakeaways[2] = 'Nhân bản chức năng để né phụ thuộc tạo ra hai nguồn sự thật sẽ lệch nhau.'; components/LessonPageClient.tsx:294-299 hiển thị openingQuestion kèm explanation={lesson.explanation}; :542-548 hiển thị keyTakeaways."
+  }
+]

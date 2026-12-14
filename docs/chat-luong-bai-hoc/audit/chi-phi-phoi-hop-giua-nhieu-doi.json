@@ -1,0 +1,154 @@
+{
+  "slug": "chi-phi-phoi-hop-giua-nhieu-doi",
+  "id": 1752,
+  "unit": "L005-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều đúng và đều là đặc điểm phụ.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"khác ở chỗ nào\" không giới hạn (không có \"quan trọng nhất\"), mà lời giải tự nhận ba nhiễu đều đúng - ví dụ \"Chi phí thêm đội xuất hiện ngay còn chi phí phối hợp xuất hiện dần theo thời gian\" là một khác biệt thật. Người hiểu bài chọn nhiễu này vẫn bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại ba nhiễu thành khác biệt SAI (vd. đảo chiều: chi phí phối hợp trả một lần khi thành lập đội), hoặc đổi câu hỏi thành \"khác biệt nào quyết định hình dạng của bài toán\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia đều là lợi ích thật và đều mềm.",
+      "loai": "quiz",
+      "vi_sao": "Câu \"Vì sao chia theo nghiệp vụ tốt hơn\" không giới hạn, lời giải thừa nhận ba nhiễu là lợi ích thật, nên chúng cũng là câu trả lời đúng cho câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Lý do nào gắn trực tiếp với số đường liên lạc?\" hoặc thay nhiễu bằng lý do sai (vd. tầng kỹ thuật thay đổi nhiều hơn nên phải chia nhỏ hơn).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Giảm số đội bằng cách gộp những đội có công việc liên quan tới nhau",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này bảo vệ được: chính bài tập của bài cho thấy với mô hình n(n-1)/2, từ 8 đội xuống 5 đội tăng năng lực ròng từ 24 lên 30, và nút \"giam\" của scenario (\"Bạn gom các việc chung một lĩnh vực về một đội\") được chấm kết thúc tốt. Gộp hai đội luôn phải phối hợp với nhau là cách chữa hợp lệ, nên khẩu hiệu \"không cắt số đội\" mâu thuẫn với mô hình bài tự dựng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật khác (vd. thêm một đội điều phối ở giữa), và trong thân bài nói rõ khi nào gộp đội là đúng (hai đội luôn phải phát hành cùng nhau).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Dấu hiệu nào cho thấy ranh giới giữa các đội đang đặt sai?",
+      "loai": "su-pham",
+      "vi_sao": "Dấu hiệu \"phần lớn thay đổi cần nhiều hơn một đội cùng phát hành\" chỉ xuất hiện ở khối closing (sections[10]) và keyTakeaways, thân bài không dạy. Thêm nữa lời giải gọi ba nhiễu là \"triệu chứng\", tức là chúng cũng là dấu hiệu - \"Các đội thường xuyên phải chờ nhau\" là dấu hiệu ranh giới sai mà người hiểu bài bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Đưa dấu hiệu vào một paragraph trong thân bài (sau khối exercise để không dịch vị trí khối thực hành), và đổi câu hỏi thành \"Dấu hiệu nào đo thẳng vào ranh giới, không có nguyên nhân khác?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].expectedOutput",
+      "quote": "Năng lực ròng cao nhất ở 5 đội",
+      "loai": "ma",
+      "vi_sao": "Với 10 đơn vị/đội và 2/đường, 5 đội và 6 đội cùng ra 30; max() trả phần tử đầu nên in 5. Câu kết luận \"cao nhất ở 5 đội\" che mất điểm hoà, mà điểm hoà chính là chỗ dạy được: đội thứ sáu mang đúng bằng phần chi phí 5 đường mới.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation/caption: 5 và 6 đội hoà ở 30, đội thứ 6 đem 10 nhưng thêm 5 đường = 10 chi phí; hoặc in cả hai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].task",
+      "quote": "số đường giữa n đội là n(n-1)/2",
+      "loai": "su-pham",
+      "vi_sao": "Đề cho sẵn công thức, nên bài tập chỉ còn chép một biểu thức vào dòng có ghi chú \"# sai\" - không đòi người học suy ra vì sao số cặp là n(n-1)/2.",
+      "nguon": null,
+      "de_xuat": "Bỏ công thức khỏi task, gợi ý bằng cách đếm tay 2, 3, 4 đội trong hints.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Chi phí phối hợp tăng nhanh hơn số đội, nên một tổ chức có thể tăng gấp đôi nhân lực mà tổng năng lực đi ngang.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters; callout lặp explanation câu mở đầu; realWorldExample lặp paragraph sections[5]; closing lặp quiz[4]. Cùng một câu xuất hiện ở nhiều trường.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thành câu dẫn vào phép đếm, realWorldExample thành ví dụ thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Cắt đường, không cắt đội",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thực tế nào (không công ty, không sự kiện) mà là khẩu hiệu nhắc lại thân bài. Bài cũng không nhắc tới nguồn gốc kinh điển của phép đếm n(n-1)/2 (Brooks, The Mythical Man-Month) hay định luật Conway, dù bài ôn tập pham-vi-va-danh-doi đã dùng Brooks.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ thật (Brooks/OS-360 về số đường liên lạc, hoặc một tổ chức tái cấu trúc đội theo nghiệp vụ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Phép đếm",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading, đều là nhãn (\"Phép đếm\", \"Cắt đường bằng ranh giới\"); đọc riêng heading không ra mạch lập luận, và \"hợp đồng\" giữa hai đội (contract/API) được dùng như thuật ngữ mà không giải thích là gì.",
+      "nguon": null,
+      "de_xuat": "Heading dạng mệnh đề (vd. \"Số đường tăng theo bình phương, số đội thì không\"), và một câu định nghĩa hợp đồng = giao diện/API đã thống nhất (contract).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Chia theo tầng thì một tính năng bất kỳ cần cả ba đội",
+      "loai": "su-pham",
+      "vi_sao": "\"ba đội\" xuất hiện như tiền đề chưa nêu: bài chưa nói hệ thống có ba tầng (giao diện, máy chủ, dữ liệu) nào.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ ví dụ ba tầng trước câu này.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được và trượt như mong đợi: in 2 đường cho 2 đội, kết luận cao nhất ở 8 đội."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp expectedOutput từng ký tự; 5 và 6 đội hoà ở 30."
+    },
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính tay: x*nl - c*x(x-1)/2 hữu hạn ở mọi biên (c=0..5, x=1..12); đỉnh tại x = nl/c + 1/2 nên tăng c làm đỉnh đến sớm hơn, khớp caption."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "on-tap-quy-mo-va-nhieu-doi",
+      "noi_dung": "Bài ôn tập chấm đúng \"Có một thay đổi phá vỡ tương thích chưa được chia thành các bước\" cho câu \"Nhu cầu triển khai đồng thời giữa hai đội cho thấy điều gì?\", còn bài này coi việc nhiều đội cùng phát hành là dấu hiệu ranh giới đặt sai. Không mâu thuẫn trực tiếp (\"phần lớn thay đổi\" khác một lần), nhưng người học dễ thấy hai câu trả lời khác nhau cho cùng một triệu chứng."
+    }
+  ],
+  "diem_manh": "Phép đếm n(n-1)/2 được biến thành bài tập chạy được và một biểu đồ có thanh trượt cho thấy đúng điểm đảo chiều.",
+  "giong_van": "Câu ngắn, rõ, nhưng bài mỏng: hai heading nhãn, nhiều câu chép lại giữa lead, callout, realWorldExample, closing và quiz."
+}

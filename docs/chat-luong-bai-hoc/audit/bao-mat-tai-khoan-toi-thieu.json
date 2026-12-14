@@ -1,0 +1,125 @@
+{
+  "slug": "bao-mat-tai-khoan-toi-thieu",
+  "id": 355,
+  "unit": "L032-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].concepts[2].def",
+      "quote": "Ngăn người khác làm lại sim số của bạn để nhận mã thay. Ít người biết, và bịt được bằng một lần liên hệ nhà mạng.",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài dạy cho người học Việt Nam như một dịch vụ có sẵn ('Tới nhà mạng đăng ký khoá đổi sim'), và quiz[3] chấm điểm trên nó, nhưng tôi không biết nhà mạng Việt Nam nào có dịch vụ đăng ký 'khóa đổi sim' (khác với SIM PIN hay quy trình xác minh khi đổi sim); nếu không có, người học được giao một việc không làm được.",
+      "nguon": null,
+      "de_xuat": "Tra nguồn nhà mạng; nếu không có dịch vụ, đổi thành việc làm được: đặt mã PIN sim, chuyển mã xác thực khỏi SMS, hỏi nhà mạng về xác minh khi đổi sim.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Các bài trước nói về việc bạn bị thuyết phục tự mở cửa.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu đầu của lead trùng nguyên văn câu đầu whyItMatters, và hai đoạn nói cùng một ý.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng một tình huống, giữ whyItMatters làm câu vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].steps[0].detail",
+      "quote": "Diễn đàn bạn đăng ký từ nhiều năm trước bị lộ danh sách email và mật khẩu.",
+      "loai": "su-pham",
+      "vi_sao": "Cùng một câu chuyện (diễn đàn cũ lộ mật khẩu → email → mọi tài khoản) được kể bốn lần: realWorldExample, scenario sections[7], nhánh email của scenario sections[8] và flow sections[9].",
+      "nguon": null,
+      "de_xuat": "Giữ một lần kể đầy đủ; dùng chỗ còn lại cho cơ chế chưa dạy (vd. vì sao mật khẩu dài khó dò, mã dự phòng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Email là chìa khóa của mọi thứ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có hai heading; sáu khối sections[4]–[9] (bảng, callout, flow, hai scenario, flow) nối liền không heading, đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước bảng năm việc và trước phần sim/phiên đăng nhập.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].hints[1]",
+      "quote": "Dùng toán tử luỹ thừa ** của Python: to_hop = bo_ky_tu ** do_dai.",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise nhưng không câu quiz nào đọc mã; bản thân bài tập chỉ cần đổi * thành ** và gợi ý thứ hai cho sẵn nguyên dòng đáp án.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu quiz dự đoán đầu ra (vd. 26 ** 7 so với 26 * 7) và bỏ dòng mã khỏi gợi ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].starter",
+      "quote": "return str(giay // 60) + \" phut\"",
+      "loai": "ma",
+      "vi_sao": "Hàm thoi_gian trả '0 phut' cho mọi giá trị 1–59 giây; dữ liệu hiện tại không chạm nhánh này nên đầu ra vẫn khớp, nhưng người học sửa dữ liệu sẽ thấy kết quả vô lý.",
+      "nguon": null,
+      "de_xuat": "Thêm nhánh 'if giay < 60: return str(giay) + \" giay\"' vào cả starter lẫn solution.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Năm việc, xếp theo hiệu quả trên công sức",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng xếp xác thực hai lớp đứng đầu, còn flow 'theo đúng thứ tự' và câu mở đầu đặt trình quản lý mật khẩu và mật khẩu email trước; hai thứ tự khác nhau không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Nói rõ bảng xếp theo hiệu quả, flow xếp theo thứ tự làm - hoặc thống nhất một thứ tự.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Vài việc làm một lần chặn được phần lớn cách người khác vào được tài khoản của bạn",
+      "loai": "bien-tap",
+      "vi_sao": "keyIdea gần trùng subtitle và application.secondary, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết keyIdea quanh ý 'email là chìa khóa chủ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Starter trượt như dự kiến: in 80/182/360/744 tổ hợp, mọi dòng 'duoi 1 giay'."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng bốn dòng expectedOutput; đã kiểm 36^10/1e10 ≈ 4,2 ngày và 62^12/1e10 ≈ 10230 năm."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "\"Khóa đổi sim ... bịt được bằng một lần liên hệ nhà mạng\" / \"Tới nhà mạng đăng ký khoá đổi sim cho số điện thoại này\" — Viettel, VinaPhone, MobiFone có dịch vụ đăng ký khóa đổi sim ở thời điểm 2026-11 không?",
+    "\"Quyền cấp cho ứng dụng bên thứ ba nằm ở tài khoản, không ở điện thoại, và với nhiều dịch vụ nó vẫn sống sau khi bạn đổi mật khẩu\" — hành vi thu hồi token OAuth khi đổi mật khẩu của Google/Microsoft hiện nay."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lập luận email là chìa khóa chủ được giải thích rõ và bài tập luỹ thừa có nói giới hạn của chính phép tính (chỉ đúng với mật khẩu ngẫu nhiên).",
+  "giong_van": "Câu chữ tự nhiên nhưng bài lặp: một câu chuyện kể bốn lần, lead trùng whyItMatters, ít heading nên đọc như danh sách việc cần làm."
+}

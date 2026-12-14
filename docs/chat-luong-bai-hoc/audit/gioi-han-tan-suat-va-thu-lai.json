@@ -1,0 +1,167 @@
+{
+  "slug": "gioi-han-tan-suat-va-thu-lai",
+  "id": 275,
+  "unit": "L023-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "application.message",
+      "quote": "và nó có loại trừ nhóm lỗi 4xx không",
+      "loai": "ky-thuat",
+      "vi_sao": "429 (Too Many Requests) là mã 4xx và chính là mã mà bài này dạy phải thử lại - bài tập của bài thử lại 429, sim bắt chờ Retry-After rồi gọi lại. Người học làm đúng checklist này sẽ loại trừ 429 (và 408) khỏi thử lại, tức là làm sai đúng điều bài dạy.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: 'nó có loại trừ nhóm lỗi 4xx không - trừ 429 và 408, hai mã chỉ cần đổi thời điểm'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Chia đều cũng là kỹ thuật đúng và hay dùng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Cách hiệu quả nhất để không chạm giới hạn tần suất' không giới hạn bối cảnh, và lời giải tự nhận phương án 'Chia đều các lượt gọi' cũng đúng. Bộ nhớ đệm chỉ thắng khi dữ liệu ít đổi; với dữ liệu thay đổi liên tục, chia đều/điều tốc phía máy khách mới là cách đúng - người hiểu bài bảo vệ được phương án nhiễu.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi: 'Với dữ liệu ít đổi như tỷ giá hay danh mục, cách nào cắt được nhiều lượt gọi nhất?' và viết lại nhiễu 'Chia đều' thành sai lầm thật (ví dụ chia đều vẫn giữ nguyên tổng số lượt gọi).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3]",
+      "quote": "Cách hiệu quả nhất để không chạm giới hạn tần suất là gì?",
+      "loai": "su-pham",
+      "vi_sao": "Bộ nhớ đệm - đáp án của câu này - không được dạy trong thân bài: nó chỉ xuất hiện ở closing ('Và cách giảm tải rẻ nhất vẫn là bộ nhớ đệm') và application.secondary. Heading 'Hai lớp phòng vệ nữa' hứa hai lớp nhưng phần dưới chỉ có cầu dao ngắt mạch.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sau heading 'Hai lớp phòng vệ nữa' (sections[10]) bằng đoạn thứ hai về bộ nhớ đệm: vì sao lượt gọi không thực hiện không tốn hạn mức, khi nào dữ liệu đủ ít đổi để cache.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì nó chiếm giữ kết nối lâu hơn nhiều so với một lỗi được máy chủ trả về ngay lập tức",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này đúng về sự thật: một lượt gọi hết thời gian chờ giữ kết nối/luồng suốt khoảng chờ, còn 500 trả về ngay - và chính bài (sections[10], realWorldExample) dùng việc 'treo hàng loạt luồng' làm lý do nguy hiểm. Câu hỏi 'Vì sao ... nguy hiểm hơn' không giới hạn vào chuyện thử lại, nên người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi vào bối cảnh thử lại ('Khi quyết định thử lại, vì sao hết thời gian chờ khó xử lý hơn mã 500?') hoặc thay nhiễu bằng một sai lầm thật, ví dụ 'Vì hết thời gian chờ luôn có nghĩa là yêu cầu chưa tới máy chủ'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Mã 500 nghĩa là máy chủ đã nhận và đã hỏng khi xử lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: một 500 không bảo đảm chưa có tác dụng phụ nào (máy chủ có thể đã ghi một phần rồi mới lỗi), và 502/504 từ cổng trung gian còn mơ hồ y như hết thời gian chờ. Bài để người học hiểu chỉ hết thời gian chờ mới cần mã định danh yêu cầu, trong khi thử lại thao tác ghi sau 5xx cũng có thể tạo trùng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'Với thao tác ghi, cứ thử lại là gửi kèm mã định danh - kể cả sau 5xx, vì máy chủ có thể đã ghi một phần trước khi hỏng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].starter",
+      "quote": "[\"429 có Retry-After\", [{ status: 429, retryAfter: 1500 }, { status: 200 }]]",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong bài tập retryAfter tính bằng mili giây (1500 được đẩy thẳng vào mảng chờ cạnh 200, 400, 800 ms), nhưng header Retry-After thật tính bằng giây (hoặc là một ngày giờ HTTP) - chính khối sim ngay sau nói 'chờ đủ số giây đó'. Không câu nào nói phải quy đổi, nên người học dễ mang thói quen dùng thẳng giá trị header như mili giây.",
+      "nguon": null,
+      "de_xuat": "Đổi dữ liệu mẫu thành retryAfter: 1.5 (giây) và bắt solution nhân 1000, hoặc ghi rõ trong task 'retryAfter ở đây đã quy ra ms; header thật tính bằng giây'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].caption",
+      "quote": "Lùi theo cấp số nhân, có nhiễu",
+      "loai": "ma",
+      "vi_sao": "Caption tả lại mã chứ không nói vì sao, và không cho thấy đầu ra (đã chạy: 'Lần 1: chờ tối đa 500ms, thực tế 245ms' ...). Mã cũng là kiểu 'full jitter' (chờ ngẫu nhiên trong [0, trần]) trong khi diagram và list nói 'Cộng thêm một lượng ngẫu nhiên' - hai cách khác nhau mà bài không phân biệt.",
+      "nguon": null,
+      "de_xuat": "Caption: 'Trần tăng gấp đôi, còn thời gian chờ thật được rải ngẫu nhiên từ 0 tới trần, nên các máy khách gặp lỗi cùng lúc không gọi lại cùng lúc. → Lần 1: tối đa 500ms, thực tế 245ms…'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao cần thêm lượng ngẫu nhiên vào thời gian chờ khi thử lại?",
+      "loai": "quiz",
+      "vi_sao": "Bài có một khối code và một exercise nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra (chuẩn mục 5.1); cả năm câu đều là câu khái niệm mà phần lớn đáp án chép gần nguyên văn từ thân bài.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu đọc mã: với goiCoThuLai(…, 4) và kịch bản [503, 429 retryAfter 1500, 200], mảng chờ in ra là gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Không có lượng ngẫu nhiên thì mọi máy khách gặp lỗi cùng lúc sẽ chờ cùng một khoảng rồi cùng gọi lại",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý (nghìn máy khách cùng gọi lại, 'đúng vào lúc nó vừa mới hồi phục') lặp ở explanation, sections[3], sections[4], quiz[0].explanation; câu 'treo hàng loạt luồng để chờ một thứ đằng nào cũng lỗi' lặp ở realWorldExample, sections[10] và quiz[2].explanation; summary.keyIdea gần trùng whyItMatters.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một chỗ trong thân bài; viết lại các trường sau để thêm góc nhìn (ví dụ quiz[0].explanation nói vì sao nhiễu 'kẻ tấn công' sai).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này về cách sống chung với giới hạn đó, và cách phản ứng khi có chuyện.",
+      "loai": "su-pham",
+      "vi_sao": "Bài mang tên 'Giới hạn tần suất' nhưng thân bài không giải thích giới hạn tần suất hoạt động thế nào ở phía dịch vụ (cửa sổ, hạn mức, mã 429, header Retry-After); 429 và Retry-After chỉ xuất hiện trong task của exercise và sim.",
+      "nguon": null,
+      "de_xuat": "Làm giàu lead hoặc paragraph sections[2] bằng hai câu: vượt hạn mức thì nhận 429, kèm Retry-After nói sau bao lâu được gọi lại - và đó là lý do 429 là mã 4xx duy nhất đáng thử lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[15].lines[0]",
+      "quote": "Với dữ liệu như tỷ giá hay danh mục, mức cắt thường trên chín mươi phần trăm.",
+      "loai": "nguon",
+      "vi_sao": "Con số 'trên chín mươi phần trăm' không có nguồn và phụ thuộc hoàn toàn vào tỷ lệ đọc/ghi và thời gian sống của cache; lặp lại ở quiz[3].explanation như một sự thật.",
+      "nguon": null,
+      "de_xuat": "Ghi 'thường cắt được phần lớn lượt gọi' hoặc đưa ví dụ tính: 1.000 lượt đọc/giờ, cache 5 phút → 12 lượt gọi thật.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: in 5 dòng, trần 500/1000/2000/4000/8000ms, thực tế 245/561/231/976/3546ms; caption không ghi đầu ra."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput (4 dòng)."
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter trượt như mong đợi: chờ [0,0], 400 bị thử lại thành 200, '500 mãi' ra 'treo' với 21 lần chờ."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Với dữ liệu như tỷ giá hay danh mục, mức cắt thường trên chín mươi phần trăm. — con số này có nguồn đo nào không, hay chỉ là minh hoạ?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ma-trang-thai-phan-hoi",
+      "noi_dung": "Bài kia dạy nhóm 4xx dừng 'trừ 429 và 408, hai mã nói chờ rồi gọi lại'; application.message của bài này bảo kiểm tra mã thử lại 'có loại trừ nhóm lỗi 4xx không' mà không nêu ngoại lệ."
+    }
+  ],
+  "diem_manh": "Bài tập goiCoThuLai có mã khởi đầu in đúng hình dạng nhưng sai giá trị ở cả bốn kịch bản (503 hồi phục, 429 Retry-After, 400, 500 mãi), nên chỉ qua được khi hiểu cả giãn dần, trần và lọc lỗi.",
+  "giong_van": "Câu ngắn, tự nhiên, mở bằng nghịch lý 'giải pháp trực giác là giải pháp tệ nhất' rất tốt, nhưng cùng một câu bị chép lại ở bốn năm trường và hai heading ('Lỗi nào đáng thử lại', 'Hai lớp phòng vệ nữa') là nhãn chứ chưa phải mệnh đề."
+}

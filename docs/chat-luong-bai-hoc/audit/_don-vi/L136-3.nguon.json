@@ -1,0 +1,27 @@
+{
+  "unit": "L136-3",
+  "claims": [
+    {
+      "slug": "bieu-mau-cho-nhap-sai-ngay-thang-va-so-dien-thoai",
+      "where": "sections[6].parts[0].options[1].text",
+      "quote": "Ngày phải có thật và không ở quá khứ. Số điện thoại phải đủ 10 chữ số, chỉ gồm số.",
+      "claim": "Số điện thoại hợp lệ là đúng 10 chữ số (luật áp cho cả số cố định lẫn di động?).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu xác minh được: ghi rõ luật 10 số là cho số di động (ô số liên hệ giao hàng), số cố định có mã vùng hiện là 11 chữ số. Bài tập ở sections[9] đã tự rào là 'luật rút gọn về hình dạng'.",
+      "ghi_chu": "Không tìm được nguồn: ngân sách WebSearch của lượt chạy đã hết (giới hạn chung 200 lượt), chưa thực hiện được truy vấn nào. Theo hiểu biết sẵn có (chưa đối chiếu nguồn): từ 2017-2018 số cố định đổi mã vùng thành 0+2xx+8 chữ số = 11 chữ số, còn thuê bao di động đã chuyển hết về 10 chữ số từ 2018. Nếu đúng vậy thì khẳng định đúng cho ngữ cảnh di động của bài (ví dụ 0912345678), chỉ thiếu câu rào về số cố định. Cần chạy lại khi có ngân sách tìm kiếm."
+    },
+    {
+      "slug": "may-tinh-bao-gia-nhieu-dong-va-chiet-khau",
+      "where": "sections[10].task",
+      "quote": "VAT 8% tính trên số tiền SAU giảm (mức thuế thật tuỳ mặt hàng và thời điểm, hãy hỏi kế toán)",
+      "claim": "Mức VAT 8% (giảm từ 10%) còn hiệu lực tại 2026-11.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ câu rào hiện có ('quy ước của bài tập... không phải lời khuyên về thuế', 'mức thuế thật tuỳ mặt hàng và thời điểm'). Khi xác minh được hạn của chính sách giảm, cân nhắc thêm mốc hết hạn nếu có.",
+      "ghi_chu": "Không tìm được nguồn: ngân sách WebSearch của lượt chạy đã hết, chưa truy vấn được. Theo hiểu biết sẵn có (chưa đối chiếu nguồn): Nghị quyết 204/2025/QH15 gia hạn giảm GTGT 2% (10% -> 8%) từ 01/7/2025 đến hết 31/12/2026, nên ở 2026-11 có lẽ vẫn còn hiệu lực nhưng sắp hết hạn. Dù vậy bài đã nêu rõ đây là quy ước bài tập và có câu rào, nên rủi ro cho người học thấp. Cần chạy lại khi có ngân sách tìm kiếm."
+    }
+  ]
+}

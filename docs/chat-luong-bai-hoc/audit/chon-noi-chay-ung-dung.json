@@ -1,0 +1,141 @@
+{
+  "slug": "chon-noi-chay-ung-dung",
+  "id": 290,
+  "unit": "L025-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[3]",
+      "quote": "Nền tảng không máy chủ, vì nó chỉ tính tiền theo số lượt gọi thật nên rẻ nhất khi ít người dùng",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu cũng đúng: với dự án nhỏ không có người vận hành, nền tảng không máy chủ cũng không cần vận hành và lý do 'rẻ nhất khi ít người dùng' là đúng; chính explanation thừa nhận 'Nền tảng không máy chủ cũng là lựa chọn hợp lý'. Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật, ví dụ 'Tự dựng cụm máy chủ ảo với cân bằng tải ngay từ đầu, vì sau này sẽ phải mở rộng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Thời gian cần để nền tảng phân bổ đủ máy khi lưu lượng tăng lên đột ngột",
+      "loai": "quiz",
+      "vi_sao": "Khởi động nguội xảy ra mỗi khi nền tảng phải tạo một môi trường chạy mới, gồm cả lúc mở rộng khi lưu lượng tăng vọt, không chỉ sau khoảng im lặng. Nhiễu này mô tả đúng một dạng khởi động nguội, nên người hiểu sâu bảo vệ được; định nghĩa trong bài (sections[5].left.text) cũng hẹp quá.",
+      "nguon": null,
+      "de_xuat": "Sửa nhiễu thành một khái niệm khác hẳn (ví dụ thời gian xoá bộ nhớ đệm CDN) và thêm vào thân bài một câu: mỗi bản sao mới khi mở rộng cũng chịu khởi động nguội.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Thường là không, vì phần lớn nền tảng có giới hạn thời gian chạy cho mỗi lượt gọi",
+      "loai": "thoi-diem",
+      "vi_sao": "Đáp án dựa trên việc mười phút vượt trần, nhưng theo hiểu biết của người audit AWS Lambda cho tối đa 15 phút mỗi lượt và Cloud Run/Cloud Run functions cho tới 60 phút với HTTP; một việc mười phút nằm trong trần của các nền tảng lớn. Lời giải 'thường tính bằng phút chứ không phải giờ' không đủ để kết luận mười phút là quá. Cần tra lại hạn mức hiện hành.",
+      "nguon": null,
+      "de_xuat": "Đổi đề thành công việc chạy 'hơn một giờ', hoặc giữ mười phút nhưng đổi đáp án thành 'Được ở vài nền tảng, nhưng sát trần và mỗi lần vượt là mất trắng - nên chia nhỏ'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[2].def",
+      "quote": "Trả theo số lượt gọi thật.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình không máy chủ thường tính tiền theo số lượt gọi CỘNG thời gian chạy nhân bộ nhớ; bài, bài tập và biểu đồ đều chỉ mô hình theo lượt. Trong khi đó practicePrompt.options[2] lại nói trả tiền 'cho đúng mười phút' - bài tự mâu thuẫn về cách tính.",
+      "nguon": null,
+      "de_xuat": "Sửa def thành 'Trả theo lượt gọi và thời gian chạy thật'; caption bài tập/biểu đồ ghi rõ là bỏ qua phần thời gian chạy để đơn giản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Với công việc chạy nền thì không sao, nhưng với trang người dùng đang chờ thì đó là một khác biệt rất dễ nhận ra.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý khởi động nguội lặp gần nguyên văn ở realWorldExample, sections[5].left.text và quiz[1].explanation; ý 'so sai đơn vị' lặp ở explanation, sections[3], quiz[0].explanation và keyTakeaways[0].",
+      "nguon": null,
+      "de_xuat": "realWorldExample nên là một trường hợp cụ thể (số đo khởi động nguội thật, cách giữ ấm) thay vì nhắc lại định nghĩa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "là lý do tốt cho dự án cá nhân và là lý do tệ cho sản phẩm có người dùng thật",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép ý quiz[3].explanation gần nguyên văn, và ý này không được dạy trong thân bài trước đó - người học gặp nó lần đầu ở quiz.",
+      "nguon": null,
+      "de_xuat": "Đưa ý 'học vận hành trên hệ thống người khác phụ thuộc' vào thân bài; closing thêm một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba lựa chọn",
+      "loai": "su-pham",
+      "vi_sao": "Heading dạng nhãn ('Ba lựa chọn', 'Hai quyết định đi kèm'); đọc riêng heading không ra mạch lập luận, và thân bài không nói PaaS làm thay bạn cụ thể những việc gì (cơ chế).",
+      "nguon": null,
+      "de_xuat": "Ví dụ 'Ba nơi chạy khác nhau ở chỗ ai làm việc vận hành'; thêm một paragraph liệt kê những việc PaaS gánh (vá hệ điều hành, chứng chỉ, khởi động lại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Cái giá thật của việc tự quản máy chủ ảo là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có bài tập tính chi phí và biểu đồ điểm hoà vốn nhưng không câu quiz nào hỏi đọc mã hay áp dụng phép tính đó (ví dụ ở mức lưu lượng nào thì đảo chiều).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: với 600.000đ/máy/3 triệu lượt và 0,4đ/lượt, 7 triệu lượt thì phương án nào rẻ hơn, nhiễu mang phép tính sai (quên miễn phí, quên làm tròn lên).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Khởi động nguội",
+      "loai": "bien-tap",
+      "vi_sao": "Trường 'company' là tên một khái niệm chứ không phải phần mềm hay tổ chức thật; ví dụ thực tế không gắn với sản phẩm nào.",
+      "nguon": null,
+      "de_xuat": "Gắn với một trường hợp có thật hoặc ghi rõ là tình huống minh hoạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: in 80.000 / 600.000 / 2.000.000 / 4.000.000 cho không máy chủ và 600.000 cố định cho máy - không khớp expectedOutput, starter trượt đúng."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: khớp expectedOutput; tính tay 5 triệu lượt -> 2 máy = 1.200.000, (5-1) triệu x 0,4 = 1.600.000."
+    },
+    {
+      "where": "sections[10] chart",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x tính theo nghìn lượt, x/1000*gia ra USD theo triệu lượt - đúng đơn vị; mặc định hoà vốn ở 5.000 nghìn lượt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Mỗi lượt gọi có trần thời gian, thường tính bằng phút. — trần hiện hành của AWS Lambda (15 phút?), Cloud Run functions, Azure Functions, Vercel có làm việc 10 phút 'thường là không' hợp không?",
+    "lượt gọi đầu tiên sau một khoảng im lặng phải chờ hệ thống khởi động - có thể vài giây — độ lớn khởi động nguội điển hình năm 2026 còn tới 'vài giây' không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập chi phí có bậc thang máy thuê và phần miễn phí, cùng biểu đồ điểm hoà vốn có thanh trượt, biến 'so sai đơn vị' thành phép tính cụ thể.",
+  "giong_van": "Tiếng Việt tự nhiên và gọn, nhưng nhiều ý được nhắc lại gần nguyên câu giữa explanation, thân bài, quiz và closing."
+}

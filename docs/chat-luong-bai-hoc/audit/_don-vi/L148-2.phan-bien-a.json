@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "mini-viet-lai-ba-dong-so-trong-bao-cao-thang",
+    "where": "sections[6].nodes.good.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tính lại bằng số của chính node s2: mức mỗi ngày tăng khoảng 6,95%, ngang với mức tổng giảm 7%. Gọi đó là 'gần như không đổi' là mô tả sai con số, và nằm ở đúng kết thúc 'good' của một bài dạy viết dòng số cho chính xác. Hướng của bài học vẫn đúng: chuẩn hoá theo ngày thì giải thích được vì sao tổng giảm. Kịch bản là phần hình thành, không chấm điểm. Vì vậy hạ xuống Medium.",
+    "bang_chung": "python3: 465/20=23.25; 500/23=21.739; 23.25/21.739-1=+0.0695; 465/500-1=-0.07"
+  },
+  {
+    "slug": "mini-viet-lai-ba-dong-so-trong-bao-cao-thang",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Người audit nói sai cơ chế nhưng lỗi vẫn có thật. balanceLessonQuizzes là hàm tất định, slot=(id+qi)%4=(2664+0)%4=0, nên trên trang bài học đáp án luôn ở vị trí đầu và lời giải khớp; dựng lại không làm nó đổi. Tuy vậy, câu hỏi này còn được phát qua hai đường xáo thứ tự phương án mỗi lần và hiển thị kèm lời giải: app/api/stage-exam/route.ts (shuffle(q.options...), trả explanation, StageSkipExamPanel.tsx dòng 903 in q.explanation) và app/api/knowledge-challenge/route.ts (trang /kiem-tra dòng 558 in q.explanation). Ở đó, khoảng 3/4 số lần 'Dòng đầu' chỉ vào một phương án sai. Màn ôn tập vẫn in nguyên văn đáp án đúng nên người học tự gỡ được. Vì vậy chọn Medium, không phải High.",
+    "bang_chung": "lib/lesson-quiz-balance.js targetSlot=(lessonId+questionIndex)%slotCount; 2664%4=0. app/api/stage-exam/route.ts: 'Reshuffle the options too, so repeat attempts don't memorise positions.'"
+  },
+  {
+    "slug": "so-sanh-thang-nay-thang-truoc-khi-so-ngay-khac-nhau",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tết dương lịch là ngày 1/1, nên nó trừ ngày làm việc của tháng 1 chứ không phải tháng 2. Câu này nêu sai nguyên nhân. Tháng 2 ít ngày làm việc vì chỉ có 28/29 ngày, cộng với Tết Nguyên Đán (âm lịch) thường rơi vào cuối tháng 1 hoặc tháng 2. Kết luận chính của bài (tháng 2 thường ngắn hơn, nên chuẩn hoá theo ngày) vẫn đúng, và nhánh 'hay nghỉ lễ' vẫn đứng được. Chỉ một vế nguyên nhân là sai. Cách nói 'giải thích chính cho con số 18 ngày' là thổi phồng: con số 18 được đưa ra như dữ liệu minh hoạ, không được suy ra từ câu này. Vì vậy chọn Medium.",
+    "bang_chung": "python3 calendar: tháng 2 năm 2025 và 2026 đều có 28 ngày; ngày 1/1 luôn thuộc tháng 1 (Tết dương lịch = 1/1)."
+  }
+]

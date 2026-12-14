@@ -1,0 +1,117 @@
+{
+  "slug": "phan-tram-cua-phan-tram-va-diem-phan-tram",
+  "id": 2663,
+  "unit": "L148-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "100 đơn, vì 12% × 500 × 10/6 (nhân thêm cho chắc)",
+      "loai": "quiz",
+      "vi_sao": "Phép tính đúng (60 × 10/6 = 100) nhưng không phải sai lầm người học thật sự mắc; tương tự \"20 đơn, vì 500 × 2% × 2 (nhân đôi mức chốt đơn)\". Hai nhiễu bị loại ngay, câu còn hai lựa chọn (AGENTS luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: \"12 đơn (= 500 × 12% ÷ 5, lấy số mới chia cho tỷ lệ cũ)\" hoặc \"60 đơn (= 500 × 12%, báo tổng số chốt thay vì phần tăng)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Khi con số được tính bằng Excel thay vì tính tay",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (công cụ tính không liên quan tới từ ngữ); cùng với \"Khi bảng có nhiều hơn hai cột số\" khiến câu thành câu định nghĩa dễ đoán.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu là nhầm lẫn thật: \"Khi so một tỷ lệ với mức cũ của chính nó (thực ra là phần trăm tương đối)\", \"Khi tỷ lệ dưới 10% thì gọi là điểm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "40% (= 2 ÷ 5)",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 13 ký tự cạnh nhiễu 39–55 ký tự (luật 6), và ở quiz[0] đáp án đúng \"2 điểm phần trăm (= 7 − 5)\" cũng là phương án ngắn hẳn nhất: hai câu liền nhau đoán được bằng chọn phương án ngắn nhất.",
+      "nguon": null,
+      "de_xuat": "Rút nhiễu về cùng dải độ dài hoặc thêm một vế diễn giải ngắn cho nhiễu thay vì để đáp án trơ trọi; không cắt thêm đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "\"tăng 40% so với buổi sáng\" là so với mức ban đầu",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhiệt độ độ C là thang khoảng, 0 °C không phải mức không thật, nên \"tăng 40% so với buổi sáng\" không có nghĩa vật lý (đổi sang độ F cho ra phần trăm khác). Phép so sánh dạy phần trăm tương đối bằng chính ví dụ mà phần trăm tương đối vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ trực giác sang đại lượng có số không thật: số người xếp hàng 5 lên 7, hoặc giá 5 nghìn lên 7 nghìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Tỷ lệ hoàn đơn, tỷ lệ mở email, tỷ lệ chốt đơn đều là phần trăm của một phần trăm.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu sai về khái niệm: các tỷ lệ này là phần trăm; \"phần trăm của phần trăm\" là mức thay đổi tương đối của một tỷ lệ. Câu mở đầu làm lẫn đúng thứ bài định gỡ.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Tỷ lệ hoàn đơn, mở email, chốt đơn đều là phần trăm, và mức thay đổi của chúng có hai cách nói rất khác nhau.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai phép tính, hai câu khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài chỉ có một heading; phần dạy là một paragraph bốn câu cộng một flow. Không có đoạn nói vì sao phần trăm tương đối phóng đại khi mức cũ nhỏ (1% lên 2% là \"tăng 100%\") hay vì sao cần báo cả hai, nên cơ chế chỉ được nêu, không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề và một paragraph: \"Mức cũ càng nhỏ, phần trăm tương đối càng to\" với ví dụ 1%→2%, và khi nào con số nào dễ gây hiểu lầm theo hướng nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Hai tỷ lệ so nhau: điểm phần trăm là hiệu, phần trăm tương đối là hiệu chia mức cũ.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn với closing.lines[0] \"Điểm phần trăm là hiệu, phần trăm tương đối là hiệu chia mức cũ.\", với feynman.oneLiner và keyTakeaways[0–1]; realWorldExample cũng chép lại đúng ví dụ 5%→7%→5,1% của lead và câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm góc nhìn (vd. mức cũ nhỏ thì phần trăm tương đối phóng đại); đổi realWorldExample sang một tỷ lệ khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Mức tăng tương đối là 2 ÷ 5 = 40%, nghĩa là cứ 100 đơn thì nay hoàn thêm 2 đơn.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Thêm 2 đơn trên 100\" là nghĩa của 2 điểm phần trăm, không phải của 40%; câu gắn nhầm diễn giải vào con số tương đối.",
+      "nguon": null,
+      "de_xuat": "\"Mức tăng tương đối là 2 ÷ 5 = 40%: cứ 5 đơn hoàn trước đây thì nay là 7.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz, openingOptions, practicePrompt, scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có khối mã; tính lại mọi phép tính bằng python3: 2/5=40%, 5×1,02=5,1%, 2/7=28,6%, 5/20=25%, 5/15=33%, 500×(12%−10%)=10, 12%×500×10/6=100, 500×2%×2=20, 7%×2000=140 — đều khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép tính hai bước và câu báo cáo mẫu rõ ràng, có quy về số đơn thật, cùng aiLab soát câu AI tự bịa rất gắn với việc người học làm.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng mạch dạy mỏng (một heading) và ý chính lặp gần nguyên văn ở năm trường."
+}

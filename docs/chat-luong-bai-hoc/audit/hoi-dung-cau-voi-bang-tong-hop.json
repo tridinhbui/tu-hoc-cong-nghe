@@ -1,0 +1,118 @@
+{
+  "slug": "hoi-dung-cau-voi-bang-tong-hop",
+  "id": 1821,
+  "unit": "L077-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Pivot chỉ nhận số dòng cố định lúc tạo, dòng sau bị bỏ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: tạo pivot từ một vùng thường (mặc định khi dữ liệu chưa định dạng Table) thì nguồn là địa chỉ cố định, 200 dòng thêm ở dưới nằm ngoài vùng. Chính explanation thừa nhận: 'Nếu nguồn là một vùng cố định thay vì một Bảng (Table), dòng mới nằm ngoài vùng và có làm mới cũng không vào.' Trong trường hợp đó đáp án khoá (làm mới) không đủ và nhiễu mới là nguyên nhân.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong câu hỏi 'nguồn là một Bảng (Table)' hoặc 'dòng mới được chèn vào giữa vùng nguồn'; hoặc thay nhiễu bằng một hiểu lầm thật như 'Pivot chỉ đọc lại khi mở lại tệp, nên phải lưu và đóng tệp'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Bảng tổng hợp trong Excel vẫn hiện số cũ. Vì sao?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm bị hỏi mà không dạy: thân bài không có câu nào về việc pivot Excel lưu bản chụp và phải Refresh, hay về vùng cố định với Table. Chỉ keyTakeaways[4] và realWorldExample ('tuần sau chỉ cần làm mới') nhắc tới.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout hoặc một paragraph sau conceptTable: pivot Excel không tự tính lại, cần Refresh; đặt nguồn là Table (Ctrl+T) để dòng mới tự vào.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Google Sheets thì tự cập nhật.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá đúng ở tình huống câu hỏi đặt ra: pivot Google Sheets tự tính lại khi ô trong vùng đổi, nhưng dòng nối thêm bên dưới một vùng cố định (A1:F3000) vẫn không được tính, trừ khi vùng là cột mở (A:F).",
+      "nguon": null,
+      "de_xuat": "Thêm 'nếu vùng nguồn đã bao cả dòng mới (vd. A:F)'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Cột tỷ lệ (biên lãi, tỷ lệ chuyển đổi) không lấy trung bình được.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nêu luật, không nói vì sao (mỗi dòng nặng như nhau bất kể quy mô); cơ chế và ví dụ số 1 triệu/100 triệu chỉ nằm trong quiz[2].explanation. 'Không lấy trung bình được' cũng tuyệt đối hoá: trung bình có trọng số theo mẫu số cho đúng kết quả.",
+      "nguon": null,
+      "de_xuat": "Đưa ví dụ 50%/10% → 30% so với 10,4% vào callout, và nói đúng: 'không lấy trung bình đơn giản'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "cần nhân với 100.0 để phép chia không bị cắt thành số nguyên",
+      "loai": "su-pham",
+      "vi_sao": "Sim cancel-rate đòi SQL có truy vấn con và ROUND (đáp án trong lib/tools/sql/missions.ts), trong khi SQL chưa được dạy ở bài này (bài sau mới tới). Nó cũng chỉ tính một tỷ lệ chung nên không thực sự luyện bẫy trung bình các tỷ lệ mà task viện dẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi sang một mission tính tỷ lệ theo nhóm từ tổng tử/mẫu, hoặc dời sim sang bài 3 của chặng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].title",
+      "quote": "Từ lời nói sang bảng tổng hợp",
+      "loai": "su-pham",
+      "vi_sao": "conceptTable (sections[2]) và list (sections[3]) đứng liền nhau không có paragraph nối - luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'Áp ba phần đó vào câu sếp hỏi anh Minh:' trước list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Anh Minh làm FP&A.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài độ khó 'Dễ', chặng đầu về dữ liệu cho công việc, nhưng dùng viết tắt FP&A không giải thích.",
+      "nguon": null,
+      "de_xuat": "Viết 'làm kế hoạch và phân tích tài chính (FP&A)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng như yêu cầu: starter in Bắc 35.0%, Nam 40.0% (trung bình tỷ lệ), trượt expectedOutput."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng 'Bắc: 32.5%\\nNam: 35.0%'."
+    },
+    {
+      "where": "quiz[2].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: (50%+10%)/2 = 30%; (0,5+10)/101 = 10,396% ≈ 10,4%."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Copilot trong Excel và Gemini trong Google Sheets dựng được bảng tổng hợp từ một câu lệnh. — tính năng tạo pivot từ câu lệnh của hai công cụ này có còn đúng/còn tên gọi đó ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung số đo - chiều - bộ lọc được áp liên tục vào câu hỏi thật, và exercise trung bình tỷ lệ có starter in ra số sai trông hợp lý.",
+  "giong_van": "Rõ, câu ngắn, giữ thuật ngữ Measure/Dimension kèm; heading chỉ hai cái và phần cơ chế nằm nhiều trong lời giải quiz hơn thân bài."
+}

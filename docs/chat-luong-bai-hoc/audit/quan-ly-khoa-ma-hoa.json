@@ -1,0 +1,122 @@
+{
+ "slug": "quan-ly-khoa-ma-hoa",
+ "id": 127,
+ "unit": "L006-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 3,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 68.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[7].nodes.tach-kich-ban.text",
+   "quote": "Bạn đề xuất chuyển khoá sang kho khoá chuyên dụng.",
+   "loai": "ky-thuat",
+   "vi_sao": "Kịch bản dựng vấn đề là \"một lần chiếm máy lấy được cả khoá lẫn dữ liệu\" rồi coi việc chuyển khoá sang kho khoá chuyên dụng là lời giải. Nhưng ứng dụng vẫn phải giải mã được, nên kẻ chiếm máy chủ ứng dụng vẫn gọi được kho khoá bằng danh tính của ứng dụng và đọc được dữ liệu. Kho khoá (KMS) bảo vệ trước bản sao lưu thất lạc, kết xuất cơ sở dữ liệu, ổ đĩa bị lấy - không bảo vệ trước chính máy chủ ứng dụng bị chiếm. Bài không nói giới hạn này ở đâu cả (sơ đồ còn khẳng định \"Lấy được A mà không có B → không đọc được\"), nên người học dễ thiết kế sai mô hình đe doạ.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu vào paragraph hoặc callout: kho khoá tách được kịch bản mất bản sao lưu/cơ sở dữ liệu, nhưng kẻ chạy mã với danh tính ứng dụng vẫn giải mã được; cái kho khoá thêm vào là khoá không bị mang đi vĩnh viễn, mọi lần giải mã bị ghi nhật ký và có thể giới hạn tần suất.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].items[0]",
+   "quote": "Dùng kho khoá chuyên dụng để có phân quyền theo dịch vụ và dấu vết truy cập.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế trung tâm của quản lý khoá thực tế - mã hoá phong bì (khoá dữ liệu được mã hoá bằng khoá chủ nằm trong KMS/HSM và không bao giờ rời đó) - không được dạy. Lợi ích của kho khoá chỉ được liệt kê trong một list, không giải thích vì sao kho khoá làm được điều tệp cấu hình không làm được.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph (sau list, trước exercise không được nên đặt vào callout/flow hiện có hoặc sau scenario) giải thích khoá dữ liệu/khoá chủ và vì sao xoay khoá chủ chỉ cần mã hoá lại khoá dữ liệu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].question",
+   "quote": "Kho quản lý khoá chuyên dụng mang lại gì?",
+   "loai": "bien-tap",
+   "vi_sao": "Bài gọi KMS / secrets manager / HSM bằng cụm tự đặt \"kho khoá chuyên dụng\", \"kho quản lý khoá chuyên dụng\" mà không lần nào nêu từ gốc hay tên sản phẩm (AWS KMS, Vault...), trái chuẩn mục 6 về thuật ngữ Anh phổ biến; người học không tra cứu tiếp được.",
+   "nguon": null,
+   "de_xuat": "Lần đầu xuất hiện viết \"kho quản lý khoá (KMS)\" và nêu một hai ví dụ sản phẩm.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "tệp ấy nằm trong bản sao lưu hằng đêm",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một câu chuyện \"khoá trong tệp cấu hình cùng máy chủ, tệp nằm trong bản sao lưu\" lặp ở whyItMatters, explanation, realWorldExample, summary.commonMistake, sections[2] và cả nút mở của scenario - sáu lần, không lần nào thêm góc nhìn. realWorldExample cũng không phải một ca thật.",
+   "nguon": null,
+   "de_xuat": "Thay realWorldExample bằng một sự cố thật có nguồn (khoá/bí mật bị commit lên kho mã công khai), và rút gọn các lần lặp còn lại.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[3]",
+   "quote": "Bản sao lưu cũ không còn khôi phục được nữa",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu này đúng một phần: chính flow bước 5 cảnh báo phải giữ bản sao khoá cũ \"nếu bản sao lưu cũ có thể cần khôi phục\", tức là xoay vòng làm bản sao lưu cũ không khôi phục được nếu huỷ khoá cũ. Người hiểu bài có thể bảo vệ phương án này.",
+   "nguon": null,
+   "de_xuat": "Đổi thành một sai lầm rõ ràng hơn, ví dụ \"Dữ liệu cũ được tự động mã hoá lại bằng khoá mới nên khoá cũ xoá được ngay\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].question",
+   "quote": "Phần nào của hệ thống mã hoá thường là chỗ hỏng thật sự?",
+   "loai": "quiz",
+   "vi_sao": "Năm câu quiz đều hỏi lại nguyên văn một ý trong keyTakeaways (là gì, mang lại gì, rủi ro gì); không câu nào bắt áp dụng vào một thiết kế cụ thể, và bài có mã (exercise) nhưng không có câu đọc mã/dự đoán đầu ra nào.",
+   "nguon": null,
+   "de_xuat": "Thay một câu bằng câu đọc mã: cho đoạn giải mã dùng KHOA[HIEN_TAI] và hỏi bản ghi nào in ra chữ vô nghĩa; thay một câu khác bằng tình huống chọn chỗ đặt khoá.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].text",
+   "quote": "Tách kịch bản mất",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ có một heading, mà heading ấy là nhãn ngắn chứ không phải mệnh đề; phần còn lại là một list bốn thực hành được nêu chứ không giải thích. Đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+   "nguon": null,
+   "de_xuat": "Chia thân bài theo mạch: vì sao tách kịch bản mất → kho khoá làm được gì và không làm được gì → xoay vòng cần nhãn phiên bản → khôi phục khoá.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[0]",
+   "quote": "Khoá phải nằm ở nơi chịu kịch bản xâm nhập khác với dữ liệu.",
+   "loai": "bien-tap",
+   "vi_sao": "Trùng nguyên văn với openingOptions[0] (đáp án câu mở đầu).",
+   "nguon": null,
+   "de_xuat": "Viết lại keyTakeaways[0] để thêm góc nhìn, ví dụ nêu câu hỏi kiểm tra \"có kịch bản đơn lẻ nào lấy được cả hai không\".",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[5] exercise.starter",
+   "ket_qua": "lech",
+   "ghi_chu": "Trượt đúng thiết kế: dòng đầu in \"dkl zkjc wj\", đếm 0."
+  },
+  {
+   "where": "sections[5] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "Chạy python3, in đúng expectedOutput 3 dòng."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Flow xoay vòng khoá giải thích từng bước kèm lý do, và exercise về nhãn phiên bản khoá gắn đúng vào cơ chế đó.",
+ "giong_van": "Câu ngắn, mạch lạc, nhưng dùng cụm tự đặt \"kho khoá chuyên dụng\", \"kịch bản mất\" thay cho thuật ngữ gốc và lặp cùng một ví dụ nhiều lần."
+}

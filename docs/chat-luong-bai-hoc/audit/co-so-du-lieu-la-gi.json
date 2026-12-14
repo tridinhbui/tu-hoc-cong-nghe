@@ -1,0 +1,127 @@
+{
+  "slug": "co-so-du-lieu-la-gi",
+  "id": 279,
+  "unit": "L024-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "không tình huống nào trong số đó sửa được bằng cách viết mã cho khéo hơn",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai về kỹ thuật và mâu thuẫn ngay với callout sections[5] (\"Viết lại được, nhưng sẽ tệ hơn\"). Mất điện giữa lúc ghi có cách chữa chuẩn bằng mã: ghi ra tệp tạm, fsync, rồi rename nguyên tử; hai tiến trình cùng ghi chữa được bằng khoá tệp (flock/lockf); dữ liệu lớn hơn bộ nhớ thì đọc theo dòng/theo khối. Lập luận đúng của bài là \"tự viết được nhưng tốn và dễ sai\", không phải \"không sửa được\". Câu explanation của câu mở đầu (\"hai thứ mà tệp không giải quyết được bằng cách viết thêm mã cho khéo\") lặp lại cùng khẳng định.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành: mỗi tình huống đều chữa được bằng mã (ghi tệp tạm rồi đổi tên, khoá tệp, đọc theo khối), nhưng gộp cả bốn lại là bạn đang tự viết một cơ sở dữ liệu - và viết tệ hơn. Sửa câu explanation của câu mở đầu cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Dữ liệu lớn hơn bộ nhớ: không đọc cả tệp lên được nữa, và không có cách nào lách.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới hiểu sai: một tệp lớn hơn RAM vẫn xử lý được bằng đọc tuần tự, seek, mmap hay định dạng theo dòng (JSONL). Chính bài nói SQLite \"ghi vào đúng một tệp\" và callout kế bên liệt kê \"đọc theo phần\" là thứ bạn sẽ tự viết - tức là có cách lách. quiz[2].explanation cũng gọi đây là \"ràng buộc vật lý\" mà \"mọi cách viết mã cho khéo cũng không đổi được\".",
+      "nguon": null,
+      "de_xuat": "Nói rõ: một tệp JSON nguyên khối phải đọc hết mới dùng được; muốn đọc theo phần thì phải tự đặt định dạng và tự viết chỉ mục - đúng thứ cơ sở dữ liệu cho sẵn. Sửa quiz[2].explanation tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].starter",
+      "quote": "doc_2 = tep[\"so_du\"]",
+      "loai": "ma",
+      "vi_sao": "Bài tập qua được bằng một sửa vặt không cần sqlite3: chuyển dòng đọc doc_2 xuống sau lần ghi đầu tiên là in đúng \"Số dư: 1150\" (đã chạy). Lời giải cũng không chứng minh cơ chế được nêu (\"cơ sở dữ liệu tự tuần tự hoá\"): hai câu UPDATE chạy tuần tự trên một kết nối, và bản dict tep[\"so_du\"] += 100; tep[\"so_du\"] += 50 cũng cho 1150. Đầu ra không phụ thuộc vào việc dùng cơ sở dữ liệu.",
+      "nguon": null,
+      "de_xuat": "Cho hai kết nối thật tới cùng một tệp SQLite (hoặc mô phỏng xen kẽ đọc-ghi qua hai kết nối) để bản đọc-ra-ngoài-rồi-ghi mất cập nhật còn bản UPDATE cộng thẳng thì không; hoặc nói rõ trong task rằng bài tập chỉ minh hoạ dạng câu lệnh, không minh hoạ đồng thời.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Chặng trước kết thúc bằng một câu: dữ liệu sắp rời khỏi bộ nhớ.",
+      "loai": "su-pham",
+      "vi_sao": "Chặng trước (Chặng 7, kết thúc ở bài 278 tong-ket-ghep-dich-vu-ngoai) đóng bằng câu về triển khai và tên miền, không phải câu này. Câu \"dữ liệu sắp rời khỏi bộ nhớ\" là của bài tong-ket-cau-truc-du-lieu-va-thuat-toan (chặng cấu trúc dữ liệu); chặng API đã được chèn vào giữa nên lời nối giờ sai.",
+      "nguon": null,
+      "de_xuat": "Nối với chặng API vừa học (dữ liệu từ dịch vụ ngoài giờ cần được lưu lại) hoặc bỏ câu dẫn chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Nội dung của tệp bị trộn lẫn thành một chuỗi ký tự không còn đọc lại được nữa",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: hai tiến trình cùng mở tệp ở chế độ ghi và ghi xen kẽ có thể để lại tệp lẫn nội dung, JSON hỏng. Câu hỏi \"vấn đề lớn nhất\" nên vẫn có đáp án tốt nhất, nhưng người hiểu bài có lý do bảo vệ phương án này; explanation không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một hiểu lầm sai hẳn, hoặc thêm vào explanation vì sao mất cập nhật là ca thường gặp hơn tệp hỏng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "khoá ghi, nhật ký phục hồi, đọc theo phần, và bộ lọc có chỉ mục",
+      "loai": "bien-tap",
+      "vi_sao": "\"Bốn thứ\" của bài không thống nhất: callout kể khoá ghi, nhật ký phục hồi, đọc theo phần, bộ lọc có chỉ mục; keyTakeaways[2] và diagram kể truy vấn, giao dịch, chỉ mục, nhiều người ghi. Hai danh sách không ánh xạ một-một, người học không biết \"bốn thứ\" là bốn thứ nào.",
+      "nguon": null,
+      "de_xuat": "Chốt một danh sách bốn thứ và dùng đúng nó ở callout, comparison, diagram và keyTakeaways.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].right.label",
+      "quote": "Giao dịch và đồng thời",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế bên cơ sở dữ liệu chỉ được nêu tên: giao dịch, chỉ mục, nhật ký ghi trước không được giải thích từng bước trong thân bài; \"nhật ký ghi trước\" chỉ xuất hiện trong quiz[1].explanation. Thuật ngữ giao dịch/chỉ mục/nhật ký ghi trước đứng một mình, không kèm transaction/index/WAL.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn nói nhật ký ghi trước làm gì khi mất điện (ghi ý định, rồi mới sửa, phục hồi bằng cách đọc lại nhật ký) và kèm thuật ngữ gốc transaction, index, write-ahead log.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Tệp vẫn là lựa chọn đúng khi chỉ một tiến trình ghi, dữ liệu vừa bộ nhớ, và không cần lọc phức tạp",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn keyTakeaways[4] và quiz[4].options[3]; realWorldExample cũng chép lại ý paragraph sections[8] và quiz[3].explanation về SQLite trong điện thoại/trình duyệt. closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn (ví dụ: dấu hiệu sớm cho biết sắp vượt ngưỡng), và cho realWorldExample một tình huống cụ thể thay vì lặp đoạn SQLite.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In \"Số dư: 1050\", trượt như mong đợi."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng \"Số dư: 1150\". Nhưng chuyển dòng doc_2 trong starter xuống sau lần ghi đầu cũng in 1150 mà không dùng sqlite3."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tong-ket-ghep-dich-vu-ngoai",
+      "noi_dung": "Bài 278 (cuối chặng trước) đóng bằng câu về triển khai và tên miền, trong khi lead bài này nói chặng trước kết thúc bằng câu \"dữ liệu sắp rời khỏi bộ nhớ\" - câu đó thuộc tong-ket-cau-truc-du-lieu-va-thuat-toan."
+    }
+  ],
+  "diem_manh": "Cơ chế mất cập nhật khi hai tiến trình đọc-sửa-ghi được nói rõ và gắn với tiêu chí đổi sang cơ sở dữ liệu thực dụng (một tiến trình ghi, vừa bộ nhớ, không lọc phức tạp).",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng có xu hướng tuyệt đối hoá (\"không có cách nào lách\", \"không tình huống nào sửa được\") và heading còn là nhãn (\"Tệp hỏng ở đâu\", \"Cơ sở dữ liệu cho gì\")."
+}

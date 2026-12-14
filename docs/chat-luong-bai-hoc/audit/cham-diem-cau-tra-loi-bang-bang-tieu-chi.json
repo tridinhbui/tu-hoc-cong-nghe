@@ -1,0 +1,111 @@
+{
+  "slug": "cham-diem-cau-tra-loi-bang-bang-tieu-chi",
+  "id": 2241,
+  "unit": "L106-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.question",
+      "quote": "bản A 4 điểm nhưng thiếu ý chốt cuối, bản B 3 điểm nhưng đủ ý",
+      "loai": "dap-an",
+      "vi_sao": "Theo bảng của chính bài, mỗi mục 0/1 và \"Đủ ý: những điều bạn cần nói có mặt hết\" — bản thiếu ý chốt phải mất điểm ở mục đó nên không thể đạt 4/4. Tiền đề bất khả, và đáp án được khoá chỉ dựa vào \"điểm cao hơn\"; người áp đúng bảng sẽ chấm A ≤ 3 và thấy phương án \"Em chọn B vì đủ ý\" có căn cứ.",
+      "nguon": null,
+      "de_xuat": "Sửa tiền đề cho khớp bảng, ví dụ \"bản A 3 điểm (thiếu ý chốt, dễ bổ sung một câu), bản B 2 điểm (sai một con số)\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[3].detail",
+      "quote": "Bản điểm cao hơn thắng. Nếu ngang điểm, chọn bản bạn sửa nhanh hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc cộng bốn mục ngang nhau rồi phân xử bằng thời gian sửa mâu thuẫn với sections[4] (\"một bản sai số không thể được coi là đáng chọn\"). Chính aiLab cho thấy: bản A 3 điểm, bản B 3 điểm nhưng sai hạn 30/11 và có \"ít phải sửa 1\" — làm đúng flow thì chọn B, bản sai dữ kiện. quiz[3] khoá \"Xem bản nào cần ít thời gian sửa hơn\" theo cùng quy tắc mà không xét bản nào sai dữ kiện.",
+      "nguon": null,
+      "de_xuat": "Dạy \"đúng dữ kiện\" là cổng: 0 ở mục này thì loại hoặc phải sửa số trước, rồi mới cộng ba mục còn lại; sửa câu hỏi quiz[3] nêu rõ cả hai bản đều đúng dữ kiện.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.text",
+      "quote": "Bản A: 4/4 nhưng thiếu ý chốt.",
+      "loai": "dap-an",
+      "vi_sao": "Cùng mâu thuẫn với bảng: thiếu ý chốt thì mục \"đủ ý\" phải là 0, nên A không thể 4/4.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Bản A: 3/4, thiếu ý chốt\" và giữ B sai doanh số ở 3/4 hoặc 2/4 cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[3]",
+      "quote": "Ít phải sửa: bạn mất mấy phút để biến bản này thành bản gửi được?",
+      "loai": "su-pham",
+      "vi_sao": "Mục chấm 0/1 không có mốc (bao nhiêu phút thì được 1), và trùng với ba mục kia vì sai số, thiếu ý, sai giọng đều sinh ra việc sửa — nên điểm bị đếm đôi rồi lại dùng lần nữa làm tiêu chí phân xử. Không có mốc thì hai người chấm không ra gần nhau như feynman khẳng định.",
+      "nguon": null,
+      "de_xuat": "Cho mỗi mục một mốc cụ thể (vd. \"ít phải sửa = gửi được sau dưới 3 phút chỉnh chữ\") và nói vì sao mốc làm hai người chấm khớp nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Có emoji, có gạch đầu dòng, có tiêu đề, có lời chào",
+      "loai": "quiz",
+      "vi_sao": "Câu 1 chỉ hỏi định nghĩa bốn mục và các nhiễu (emoji, độ giống bản kia) bị loại ngay; đáp án đúng còn là phương án ngắn nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu áp dụng, ví dụ đưa một bản nháp và hỏi mục nào bị 0.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì công cụ AI đòi hỏi lý do thì mới ghi nhận điểm",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học thực sự mắc; nhiễu lấp chỗ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Để sau này tính điểm trung bình chính xác hơn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn mục, mỗi mục một câu hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, còn feynman (trực giác thang điểm chấm văn) nằm trong mục gập \"Học sâu hơn\"; đọc riêng heading không ra mạch lập luận, phần vì sao đúng dữ kiện đứng đầu bị nhét trong paragraph.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng bước lập luận, vd. \"Sai số nặng hơn sai giọng vì nó nằm im\" và \"Lập bảng trước khi nhìn kết quả\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này đưa bạn một bảng bốn dòng để trả lời trong ba mươi giây.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý whyItMatters (\"lý do bạn nói được trong ba mươi giây\"); summary.keyIdea, keyTakeaways[0] và closing lines[0] cũng nhắc lại cùng câu \"bốn mục\".",
+      "nguon": null,
+      "de_xuat": "Viết lại lead hoặc closing để thêm góc nhìn thay vì nhắc lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống sếp hỏi \"vì sao chọn bản này\" sát việc thật, aiLab tách việc AI điền bảng khỏi quyền quyết định của người dùng.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc; nhưng chỉ một heading nên bài đọc như danh sách quy tắc hơn là một lập luận."
+}

@@ -1,0 +1,154 @@
+{
+  "slug": "do-nhay-va-phi-tuyen-khi-tai-tang",
+  "id": 1289,
+  "unit": "L049-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Giả định tuyến tính thì làm kế hoạch lệch theo bậc - và nó lệch theo chiều lạc quan",
+      "loai": "dap-an",
+      "vi_sao": "Thêm 50% máy cho 50% tải giữ nguyên mức sử dụng mỗi máy, nên theo chính mô hình xếp hàng của bài độ trễ không tăng - còn giảm nhẹ nhờ gộp (đã tính Erlang C, s = 20 ms: 4 máy ở 70% → 27,14 ms; 6 máy ở 70% → 23,73 ms). Tính phi tuyến là quan hệ độ trễ - mức sử dụng ở công suất cố định, không phải quan hệ số máy - tải. Đáp án khoá practicePrompt.options[0] áp sai khái niệm của bài, trong khi nhiễu \"không phân biệt giữa tải trung bình và tải ở giờ cao điểm\" mới là thiếu sót thật.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu hỏi để kế hoạch giữ nguyên số máy (\"đang chạy 40%, tải tăng 50% thì độ trễ tăng 50%\"), hoặc đổi tình huống thành tài nguyên chung không nhân bản được (cơ sở dữ liệu).",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba lựa chọn kia đều là thiếu sót thật",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vấn đề?\" không giới hạn, lời giải tự nhận ba nhiễu đều là thiếu sót thật - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Gộp vào cách sửa của finding trên; mỗi nhiễu phải là một sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều là hiệu ứng phụ thật và đều nhỏ hơn hiệu ứng xếp hàng này.",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu \"Vì sao không phải gấp đôi?\" không giới hạn nguyên nhân chính; lời giải nhận ba nhiễu là hiệu ứng thật. Thử lại (retry storm) là nguyên nhân có thật làm độ trễ tăng siêu tuyến tính.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"nguyên nhân gốc, kể cả khi không có lỗi hay thử lại\", hoặc thay nhiễu bằng hiểu lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều làm mọi thứ tệ thêm nhưng chúng không phải nguyên nhân gốc.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vì sao mức sử dụng cao lại làm thời gian chờ tăng nhanh?\" không hỏi nguyên nhân gốc, lời giải nhận các nhiễu cũng làm thời gian chờ tăng.",
+      "nguon": null,
+      "de_xuat": "Thêm \"kể cả khi mọi yêu cầu giống nhau và không có thử lại\" vào câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].caption",
+      "quote": "Tăng độ biến động của thời gian xử lý để thấy đuôi độ trễ dài ra ở cùng một mức sử dụng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Biểu đồ vẽ độ trễ TRUNG BÌNH theo công thức Pollaczek-Khinchine (yLabel ghi rõ \"Độ trễ trung bình\"); nó không cho thấy đuôi (p99). Caption gán cho biểu đồ một điều nó không vẽ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"để thấy độ trễ trung bình tăng ở cùng mức sử dụng; đuôi còn tăng mạnh hơn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].hints[1]",
+      "quote": "Công thức đúng là tre = s * 100 / (100 - u).",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài đã cho công thức \"20 * 100 / (100 - u)\" và gợi ý cho luôn dòng mã; bài tập là chép một dòng, không đòi hiểu vì sao ngoại suy sai.",
+      "nguon": null,
+      "de_xuat": "Bỏ công thức khỏi gợi ý thứ hai; cho người học tự suy độ trễ từ mô hình, hoặc yêu cầu tìm mức sử dụng mà ngoại suy tuyến tính lệch quá 2 lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "nó xảy ra kể cả khi mọi yêu cầu giống hệt nhau và không có tranh chấp nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không nói nguyên nhân thật của hàng chờ là yêu cầu tới ngẫu nhiên: nếu cả thời điểm tới lẫn thời gian xử lý đều đều thì không có chờ cho tới 100%. Subtitle/summary còn nói hệ thống \"phản ứng tuyến tính cho tới một điểm\", trong khi đường s/(1-u) cong ở mọi nơi. Cơ chế được nêu chứ chưa giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: chờ sinh ra vì yêu cầu tới dồn cục ngẫu nhiên; thời gian chờ tỉ lệ u/(1-u), nên mẫu số tiến về 0 là lý do cong. Gọi tên mức sử dụng/ρ và hockey stick.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.tuyen_tinh.text",
+      "quote": "hệ thống chạm gần 85% công suất và độ trễ vọt lên hàng giây",
+      "loai": "su-pham",
+      "vi_sao": "Tải gấp đôi từ 40% là 80%, không phải 85%; theo mô hình của chính bài (80 ms ở 40% → s = 48 ms) thì 80% cho 240 ms, 85% cho 320 ms. Tiêu đề \"gấp năm\" cũng không được dẫn ra: với s/(1-u), từ 40% lên 80% là gấp 3, phải từ ≈44% mới gấp 5.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ \"hàng giây\" là do thử lại chồng lên, hoặc dùng con số khớp mô hình; thêm một dòng dẫn ra vì sao gấp đôi tải thành gấp năm độ trễ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "chưa đã được làm nóng nên rốt cuộc",
+      "loai": "bien-tap",
+      "vi_sao": "Sai ngữ pháp (\"chưa đã được\") và từ đệm \"rốt cuộc\" để kéo dài phương án; quiz[2].options[1] cũng có \"hoàn toàn không dự đoán đã được\".",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"chưa được làm nóng nên chưa đạt hiệu năng tối đa\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Hệ quả cho việc đo",
+      "loai": "bien-tap",
+      "vi_sao": "Heading dạng nhãn; thuật ngữ \"điểm gãy\", \"đuôi độ trễ\" không kèm từ gốc (knee, tail latency) và chữ in hoa dùng thay in đậm.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (\"Đo ở 30% không nói gì về 80%\"), thêm thuật ngữ gốc lần đầu xuất hiện.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In \"Mức sử dụng tối đa: 95%\" - trượt như mong muốn."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In \"Mức sử dụng tối đa: 80%\"; 20*100/(100-u) <= 100 ⇔ u <= 80, đúng."
+    },
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Đường thật là P-K s + s(1+c²)/2·ρ/(1-ρ), c=1 trùng M/M/1; đường ngoại suy đi qua đúng hai điểm 20% và 40% (s=10, c=1: 12,5 và 16,67); không NaN ở x=10..95."
+    },
+    {
+      "where": "practicePrompt (kiểm Erlang C)",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính M/M/c: thêm máy tỉ lệ với tải giữ ρ, độ trễ giảm (27,14 → 23,73 ms)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Biểu đồ dùng đúng công thức Pollaczek-Khinchine với tham số biến động và đường ngoại suy dựng từ hai điểm thật, cho thấy trực quan vì sao đo ở mức thấp lạc quan.",
+  "giong_van": "Câu ngắn và rõ, nhưng hai heading dạng nhãn, nhiều chữ in hoa, và lời giải quiz lặp lại mẫu \"ba lựa chọn kia đều thật\"."
+}

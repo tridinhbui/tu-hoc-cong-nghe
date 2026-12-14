@@ -1,0 +1,108 @@
+{
+  "slug": "viet-bai-dang-gioi-thieu-mon-moi",
+  "id": 2095,
+  "unit": "L091-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].parts[2].options[1].text",
+      "quote": "Mỗi bản dưới 60 chữ, không thêm ưu đãi hay con số tôi chưa đưa, nguyên liệu chỉ ghi 'hỏi nhân viên'.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn trong bài: list dạy 'Dòng đầu: tên món và một câu mô tả đúng nguyên liệu' và chỉ ghi 'Hỏi nhân viên về nguyên liệu' khi bếp chưa xác nhận dị ứng; quiz[2] bắt đưa 'nguyên liệu thật'. Nhưng prompt mẫu và bản 'đã làm sạch' ở comparison giấu hẳn nguyên liệu dù dữ kiện đã có thịt heo và nước mắm. Người học không biết quy tắc thật là mô tả nguyên liệu hay né nó.",
+      "nguon": null,
+      "de_xuat": "Cho bản mẫu nêu nguyên liệu đã biết ('thịt heo nướng than, nước mắm pha') và chỉ dùng 'hỏi nhân viên' cho phần chất gây dị ứng chưa xác nhận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Từ thứ Sáu, quán có bún chả than, 55.000 đồng một phần. Về nguyên liệu, bạn cứ hỏi nhân viên nhé.",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng gần như chép nguyên văn sections[6].right.text, còn nhiễu thứ hai chép sections[6].left.text; người học nhận ra câu đã thấy chứ không phải phán đoán.",
+      "nguon": null,
+      "de_xuat": "Dùng món hoặc lỗi khác trong practicePrompt (ví dụ sai ngày bán, hoặc câu 'không chứa hạt' chưa xác nhận) để bắt người học áp dụng tiêu chí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Bỏ hết: ưu đãi chưa duyệt, so sánh với quán khác, lời khen không chứng minh được.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền flow trước nó và comparison sau nó, ba khối liệt kê/sơ đồ nối nhau không có paragraph nói chúng liên hệ thế nào (chuẩn mục 2 luật 1). Cả bài chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước list (ví dụ 'Bốn dòng là đủ, mọi thứ thêm vào là rủi ro') và một paragraph nối list với comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Bài đăng tốt là lời mời thật của chủ quán, viết ra.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở subtitle, feynman.oneLiner, summary.keyIdea và closing; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing một hệ quả mới, ví dụ mỗi câu trên bài đăng là thứ nhân viên phải trả lời được khi khách hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Hàng nghìn bài đăng quảng cáo món ăn đều có khuyến mãi",
+      "loai": "ky-thuat",
+      "vi_sao": "Giải thích cơ chế (mô hình lấp chỗ trống theo mẫu phổ biến) là đúng hướng, nhưng 'đều có' là khái quát quá mức và không nói giới hạn: nói rõ 'chưa có ưu đãi' giảm chứ không loại hẳn rủi ro, nên vẫn phải đọc lại.",
+      "nguon": null,
+      "de_xuat": "Viết 'Rất nhiều bài đăng ... có khuyến mãi' và thêm một câu: kể cả khi đã dặn, vẫn đọc lại từng dòng vì mô hình có thể bỏ qua lời dặn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Bản đầu chỉ dùng dữ kiện bạn đã đưa",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gọi phương án theo vị trí ('Bản đầu', 'Bản hai', 'Bản ba', 'Bản bốn'). practicePrompt không bị đảo nên hiện vẫn khớp, nhưng dễ lệch nếu ai đó đổi thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Bản chỉ nêu ngày, giá…', 'Bản có \"ngon nhất\"…'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].label",
+      "quote": "Lưu ý",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn callout là nhãn chung, không phải mệnh đề; nội dung (bài đăng bị chụp lại và giữ) đáng một nhãn nói thẳng hệ quả.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành 'Khách chụp lại bài đăng, nên mỗi câu là một lời hứa'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Ngày mai dashboard sẽ hỏi bạn đã chọn bản nào và xoá những gì.",
+      "loai": "thoi-diem",
+      "vi_sao": "Hứa một tính năng sản phẩm cụ thể (dashboard hỏi lại nội dung bài đăng hôm trước); tìm nhanh trong components/app không thấy cơ chế hỏi lại theo đúng nội dung này. Nếu không có, người học bị hứa điều không xảy ra.",
+      "nguon": null,
+      "de_xuat": "Xác minh tính năng; nếu dashboard chỉ nhắc chung việc áp dụng thì viết đúng như vậy.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[8].responses", "ket_qua": "chi-doc", "ghi_chu": "Không có mã; đã đối chiếu giá 55.000đ, ngày thứ Sáu và nguyên liệu giữa aiLab, comparison, practicePrompt và scenario: khớp."}
+  ],
+  "cau_can_tra_nguon": [
+    "Ngày mai dashboard sẽ hỏi bạn đã chọn bản nào và xoá những gì. — app có thật hỏi lại nội dung việc áp dụng của bài này trên dashboard không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài giải thích được vì sao AI tự thêm ưu đãi và dựng quy trình năm bước có detail, kèm scenario bắt cả ưu đãi bịa lẫn sai ngày bán.",
+  "giong_van": "Giọng gần gũi, câu ngắn, đúng bối cảnh chủ quán; trừ việc chỉ có một heading và câu 'lời mời thật của chủ quán' lặp ở bốn trường."
+}

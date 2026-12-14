@@ -1,0 +1,138 @@
+{
+  "slug": "stablecoin-neo-vao-cai-gi",
+  "id": 343,
+  "unit": "L031-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 60,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[5].starter",
+      "quote": "const gia = [100.2, 99.8, 100.1, 250, 100.0];",
+      "loai": "ma",
+      "vi_sao": "Mảng chưa xếp đã có 100.1 nằm đúng chỉ số 2, nên lời giải sai điển hình 'lấy phần tử giữa mà quên xếp' (const giaDung = gia[Math.floor(gia.length / 2)];) in đúng y expectedOutput - đã chạy, ra 'Giá hợp đồng dùng: 100.10' và 'Lệch ... 0.1'. Bài tập qua được mà không làm đúng bước cốt lõi của trung vị là sắp xếp.",
+      "nguon": null,
+      "de_xuat": "Đổi thứ tự mảng để phần tử giữa của mảng chưa xếp không phải trung vị, ví dụ [100.2, 250, 99.8, 100.0, 100.1]: không xếp ra 99.80 (trượt), sort() theo chữ ra 100.20 (trượt), xếp đúng vẫn ra 100.10. Sửa luôn chuỗi giá trong scenario nhieu_nguon cho khớp.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Cùng nguyên tắc dự phòng của Chặng 8",
+      "loai": "su-pham",
+      "vi_sao": "Chặng 8 ở lộ trình hiện tại (lib/track-stages.ts) là 'Cơ sở dữ liệu ... lưu và truy vấn'; không phần nào của chặng đó dạy nguyên tắc dự phòng/điểm hỏng duy nhất. Lời giải dẫn người học về một bài không tồn tại.",
+      "nguon": null,
+      "de_xuat": "Bỏ số chặng hoặc trỏ đúng chặng/bài thật sự dạy dự phòng (tra trong track-stages trước khi ghi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "đánh đổi của bộ nhớ đệm ở Chặng 4",
+      "loai": "su-pham",
+      "vi_sao": "Chặng 4 hiện là 'Trang web đầu tiên ... HTML và CSS', không dạy bộ nhớ đệm. Tham chiếu chéo sai làm câu nối 'bạn đã gặp' rỗng.",
+      "nguon": null,
+      "de_xuat": "Trỏ tới bài thật dạy cache (tìm bằng grep) hoặc viết lại không cần tham chiếu chặng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[0].def",
+      "quote": "Rẻ và nhanh nhất. Cũng là một điểm hỏng duy nhất",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ nói rủi ro oracle là 'nguồn sai hoặc bị chiếm' và 'dữ liệu cũ', bỏ qua lớp tấn công oracle phổ biến nhất trong thực tế: dùng giá giao ngay của một sàn phi tập trung trên chuỗi làm oracle rồi thao túng nó trong một giao dịch (vay nhanh). Cũng không nói hợp đồng nên tự kiểm độ cũ (thời điểm cập nhật) và biên lệch của giá đọc được.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau conceptTable: giá giao ngay trên chuỗi thao túng được trong một khối; cách phòng là giá trung bình theo thời gian hoặc mạng oracle; hợp đồng đọc giá phải từ chối giá quá cũ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một hợp đồng bảo hiểm chuyến bay chạy hoàn hảo",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là tình huống giả định, trong khi có vụ thật đúng chủ đề (vd. Mango Markets 10/2022: giá token bị đẩy lên trên nguồn giá rồi vay cạn giao thức). Bài mất cơ hội cho thấy hậu quả thật.",
+      "nguon": null,
+      "de_xuat": "Thay hoặc bổ sung một vụ thật đã được ghi nhận, nêu năm và cơ chế, kiểm nguồn trước khi ghi.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Hợp đồng dừng lại và chờ oracle ghi lại một giá trị mới thay thế",
+      "loai": "dap-an",
+      "vi_sao": "Nhiều giao thức thật có cơ chế ngắt (kiểm độ cũ, biên lệch so với giá neo, tạm dừng bởi quản trị), nên với hợp đồng có cơ chế đó phương án này đúng; còn đáp án 'kết quả sai đó không thu hồi được' lại quá tuyệt đối. Câu hỏi không nói hợp đồng không có bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi: 'một hợp đồng không có kiểm tra nào trên giá đọc vào', hoặc đổi nhiễu này sang một sai lầm không đúng trong bối cảnh nào.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[2].def",
+      "quote": "Chậm hơn, nhưng không cần tin trước bên nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Oracle lạc quan vẫn dồn niềm tin vào cơ chế phân xử tranh chấp (thường là bỏ phiếu của người giữ token) và giả định có người theo dõi để phản đối trong cửa sổ; 'không cần tin bên nào' là đơn giản hoá không báo trước. Nhãn 'Người dùng tự khai' cũng là dịch tự chế cho optimistic oracle.",
+      "nguon": null,
+      "de_xuat": "Nói rõ niềm tin chuyển sang người phản đối và cơ chế phân xử; giữ thuật ngữ 'optimistic oracle'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Rủi ro đầu thì không",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí (Low vì practicePrompt không bị đảo). Ngoài ra 'Ba rủi ro kia đều có thật' gồm cả 'so sánh số thực dễ sai' - Solidity không có số thực dấu phẩy động.",
+      "nguon": null,
+      "de_xuat": "Gọi tên rủi ro ('rủi ro ở nguồn dữ liệu') thay vì vị trí; sửa nhiễu số thực thành sai lầm về làm tròn số nguyên/đơn vị thập phân.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "slug",
+      "quote": "stablecoin-neo-vao-cai-gi",
+      "loai": "bien-tap",
+      "vi_sao": "Slug nói về stablecoin nhưng bài dạy oracle; URL và mọi chỗ hiển thị slug gây hiểu nhầm. Slug là khoá dữ liệu nên không đổi tuỳ tiện.",
+      "nguon": null,
+      "de_xuat": "Ghi tồn đọng; nếu đổi slug thì cần chuyển hướng và di trú tiến độ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in 130.02 và 30.0, trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[5].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in đúng expectedOutput."
+    },
+    {
+      "where": "sections[5].starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử lời giải sai 'lấy phần tử giữa không xếp' (gia[Math.floor(gia.length/2)]): in đúng expectedOutput - bài tập qua được bằng ngộ nhận. sort() không so sánh số thì ra 100.20, trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mở bài giải thích đúng gốc rễ (đồng thuận cần tất định) rồi dẫn tới oracle, trung vị và đánh đổi độ cũ bằng flow và scenario mạch lạc.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng giải thích cho đồng nghiệp; nhưng cả thân bài chỉ có một heading nên dàn ý không tự hiện ra."
+}

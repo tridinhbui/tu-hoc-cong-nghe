@@ -1,0 +1,121 @@
+{
+  "slug": "mini-tuan-nay-chuyen-nao-dang-yeu-nhat",
+  "id": 2169,
+  "unit": "L098-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "dừng máy tính theo tuần hoặc theo ca",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy xử lý ngày thiếu nhưng chưa bao giờ dạy chuẩn hoá theo số ngày có số liệu: phút dừng máy và sản lượng của chuyền 3 là tổng 5 ngày, của chuyền 1–2 là tổng 7 ngày. Tính 'theo tuần' khi một chuyền thiếu ngày khiến chuyền thiếu ngày trông tốt hơn thật (ít ngày cộng dồn hơn) - đúng cái thiên lệch mà bài cảnh báo. Đã tính: dừng máy 95÷5 = 19 phút/ngày so với 25÷7 ≈ 3,57 và 40÷7 ≈ 5,71; sản lượng 9.000÷5 = 1.800/ngày, cao hơn chuyền 1 (12.000÷7 ≈ 1.714) dù tổng 9.000 nhỏ nhất. Bài liệt kê 'sản lượng' là tiêu chí ở sections[1], flow và câu mở đầu nhưng không áp dụng, nên người học so tổng 9.000 với 14.000 sẽ kết luận sai chuyền 3 yếu về sản lượng. Với số liệu thật, so tổng giữa các khoảng khác nhau có thể đảo kết luận.",
+      "nguon": null,
+      "de_xuat": "Sửa detail thành 'dừng máy và sản lượng tính trên mỗi ngày có số liệu (chuyền 3: 95 ÷ 5 = 19 phút/ngày)', và thêm số phút/ngày, sản phẩm/ngày vào list ở sections[3].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.bad_over.text",
+      "quote": "chuyền 3 dừng máy gần 4 lần chuyền 2",
+      "loai": "ky-thuat",
+      "vi_sao": "'Gần 4 lần' là 95 ÷ 25 = 3,8, so tổng 5 ngày với tổng 7 ngày. Theo ngày là 19 ÷ 3,57 ≈ 5,3 lần. Con số đúng về số học nhưng mẫu số khác nhau, ngay trong bài dạy ghi rõ chỗ thiếu.",
+      "nguon": null,
+      "de_xuat": "Viết 'chuyền 3 dừng máy mỗi ngày gấp hơn 5 lần chuyền 2 (19 so với khoảng 3,6 phút/ngày)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Coi ngày thiếu là 0 lỗi làm chuyền 3 nhìn tốt hơn thật.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thước đo bài dạy là tỷ lệ lỗi = số lỗi ÷ số sản phẩm. Thêm 0 lỗi cho hai ngày không có sản phẩm thì tỷ lệ vẫn là 99 ÷ 9.000 = 1,1%; chỉ trung bình theo ngày (lỗi/ngày, phút dừng/ngày: 19 → 13,6) hoặc khi đồng thời điền sản lượng mới bị kéo xuống. Lời giải đúng trong một bối cảnh nhưng không nói bối cảnh nào; sections[6].nodes.bad_zero.text ('hai ngày 0 kéo trung bình xuống') cũng vậy.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: 'Chia tổng phút dừng cho 7 thay vì 5 làm chuyền 3 nhìn như dừng 13,6 phút/ngày thay vì 19'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Điều gì cần chốt trước khi nhờ AI?",
+      "loai": "quiz",
+      "vi_sao": "Câu quiz đầu hỏi lại đúng câu mở đầu ('Trước khi nhờ AI, việc đầu tiên cần làm là gì?') với cùng đáp án 'tiêu chí đo: lỗi, dừng máy hay sản lượng'. Người học vừa được giải thích đáp án ở câu mở đầu nên câu này không đo thêm gì; hai phương án nhiễu 'Tên tổ trưởng phụ trách từng chuyền' và 'Một câu kết luận đủ ngắn để ghi vào một dòng' cũng không phải sai lầm người học hay mắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng: cho số liệu và hỏi chuyền nào yếu về phút dừng mỗi ngày khi một chuyền thiếu ngày.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Một trang: chuyền nào yếu, bằng chứng gì, còn thiếu dữ liệu gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu ba phần xuất hiện gần nguyên văn ở subtitle, summary.keyIdea, keyTakeaways[3], sections[1].oneLiner, sections[4].steps[3].detail, closing[0] và application.message - lặp ý giữa các trường (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ khung ba phần ở subtitle và keyIdea; viết lại closing và keyTakeaways[3] để thêm góc nhìn mới (vd. vì sao mỗi phần làm sếp tin trang hơn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Chuyền 2 có tỷ lệ lỗi cao nhất, chuyền 3 dừng máy nhiều nhất nhưng thiếu số liệu hai ngày.",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ thực tế chép lại đúng tình huống và kết luận của thân bài (cùng chuyền 2, chuyền 3, cùng hai ngày thiếu), nên không thêm ngữ cảnh mới nào.",
+      "nguon": null,
+      "de_xuat": "Dùng một tình huống khác, vd. chuyền có sản lượng thấp vì đổi mã hàng, để người học thấy tiêu chí thứ ba.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Số liệu bạn có trong tay",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài chỉ có một heading và nó là nhãn, không phải mệnh đề; không có khối paragraph nào, nên cơ chế (vì sao tiêu chí đổi kết luận, vì sao một tuần là bằng chứng nhỏ) chỉ được nêu trong list, flow detail và callout. Cuối bài comparison đứng liền closing - hai khối liệt kê không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề và paragraph sau scenario (vd. 'Cùng bảng số, ba tiêu chí cho ba câu trả lời'), giải thích bằng số của chính bài; thêm paragraph nối giữa comparison và closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Yêu cầu AI chỉ dùng số bạn đưa.",
+      "loai": "su-pham",
+      "vi_sao": "Mini-dự án hứa 'một trang, ba phần' nhưng không có ở đâu một câu lệnh mẫu cho AI hay một trang báo cáo mẫu hoàn chỉnh; người học phải tự hình dung sản phẩm cuối.",
+      "nguon": null,
+      "de_xuat": "Thêm sau scenario một khối code language text với prompt mẫu và trang kết quả mẫu ba mục, dùng số của bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.good.text",
+      "quote": "Trang của bạn đã trả lời câu đầu và chỉ ra chỗ còn thiếu.",
+      "loai": "bien-tap",
+      "vi_sao": "'Câu đầu' trong ba câu sếp hỏi là 'nhật ký chuyền 2 nói gì', nhưng trang chỉ ghi 'cần thêm số liệu và nhật ký' - chưa trả lời câu đó. Có lẽ ý là trang đã trả lời câu hỏi ban đầu của sếp; câu chữ gây hiểu nhầm.",
+      "nguon": null,
+      "de_xuat": "Viết 'Trang của bạn đã trả lời câu sếp hỏi sáng nay và chỉ ra đúng ba chỗ cần tìm tiếp.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[3].items", "ket_qua": "khop", "ghi_chu": "Bài không có khối mã. Tính lại bằng python3: 120÷12.000 = 1,0%; 252÷14.000 = 1,8%; 99÷9.000 = 1,1% - khớp."},
+    {"where": "quiz[2].options", "ket_qua": "khop", "ghi_chu": "252÷1.400 = 0,18 = 18%; 252÷140.000 = 0,18%; 14.000÷252 ≈ 55,6; 252÷14.000 = 1,8% - mọi phép tính ghi trong phương án đúng, correct: 3 trỏ đúng 1,8%."},
+    {"where": "sections[6].nodes.bad_over.text", "ket_qua": "lech", "ghi_chu": "95÷25 = 3,8 trên tổng; theo ngày 19 so với 3,57 = 5,3 lần."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "bat-loi-ket-luan-ai-rut-ra-tu-bang-loi", "noi_dung": "Bài kia dạy 'Đừng so số lỗi đếm được giữa các máy khi số sản phẩm mỗi máy khác nhau' và cần cột số giờ chạy; bài này so tổng phút dừng máy và sản lượng giữa chuyền 5 ngày và chuyền 7 ngày mà không chuẩn hoá theo ngày ('gần 4 lần')."}
+  ],
+  "diem_manh": "Tình huống thống nhất xuyên suốt, phép tính tỷ lệ lỗi đúng và có câu quiz tính toán với phương án nhiễu mang phép tính sai thật; scenario dạy rõ ranh giới giữa số liệu và nguyên nhân AI đoán.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, gần gũi người đứng chuyền; nhưng thiếu đoạn văn giải thích nên đọc giống chuỗi gạch đầu dòng, và khung 'yếu - bằng chứng - còn thiếu' lặp lại ở quá nhiều trường."
+}

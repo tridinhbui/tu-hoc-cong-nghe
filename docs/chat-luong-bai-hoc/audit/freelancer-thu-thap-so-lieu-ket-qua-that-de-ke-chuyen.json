@@ -1,0 +1,122 @@
+{
+  "slug": "freelancer-thu-thap-so-lieu-ket-qua-that-de-ke-chuyen",
+  "id": 2233,
+  "unit": "L105-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].segments[2].text",
+      "quote": "Đó là mức tăng khoảng 30% theo số khách cung cấp.",
+      "loai": "su-pham",
+      "vi_sao": "Bài đặt luật tuyệt đối 'AI không được tự thêm phần trăm' (keyTakeaways[3], whyItMatters, realWorldExample 'không thêm phần trăm nào'), nhưng ở aiLab câu AI tự tính 30% lại được coi là hợp lệ, và practicePrompt cũng chấp nhận 30%. Bài không phân biệt phần trăm suy ra từ số khách cho với phần trăm bịa, cũng không nói rằng từ hai số 'khoảng 100' và 'khoảng 130' thì 30% chỉ là xấp xỉ. Người học nhận hai thông điệp trái nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào thân bài: phần trăm tính lại được từ đúng hai số khách cho thì được ghi, kèm hai số gốc; phần trăm không tính ngược được về số của khách là bịa. Sửa keyTakeaways[3] theo đúng ranh giới đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "nhưng cùng lúc họ chạy quảng cáo",
+      "loai": "su-pham",
+      "vi_sao": "Câu hỏi kiểm tra việc tách đóng góp khi có hai thay đổi cùng lúc (nhiễu nguyên nhân), nhưng thân bài chỉ nhắc lướt 'không nói nguyên nhân chưa chắc' trong flow bước 4; không có đoạn nào giải thích vì sao đơn tăng sau khi ra mắt trang chưa chứng minh trang là nguyên nhân (quảng cáo, mùa vụ, dịp lễ).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau flow giải thích 'sau khi' khác 'nhờ' và các nguyên nhân song song thường gặp, kèm cách viết câu trung thực.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Hỏi khách đoán xem đã tăng khoảng bao nhiêu phần trăm vì trông chuyên nghiệp hơn hẳn",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu của câu này đều được độn thêm một mệnh đề không liên quan ('cho đỡ phải chờ đợi lâu', 'vì trông chuyên nghiệp hơn hẳn', 'để mọi việc xong gọn trong ngày') để kéo dài; đáp án đúng là phương án duy nhất không bị độn, nên nhận ra được mà không cần hiểu bài. Cùng kiểu độn ở quiz[1].options[3] và quiz[2].options[1].",
+      "nguon": null,
+      "de_xuat": "Bỏ mệnh đề độn; làm nhiễu dài bằng chính sai lầm (vd. 'Hỏi khách cảm nhận tăng khoảng bao nhiêu phần trăm rồi ghi con số đó như số đo').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Câu ngắn gọn, đủ mạnh, không có chữ nào bị giải thích quá dài để mọi việc xong gọn trong ngày",
+      "loai": "quiz",
+      "vi_sao": "Mệnh đề 'để mọi việc xong gọn trong ngày' không liên quan tới độ tin cậy của câu kết quả, làm phương án thành câu vô nghĩa và bị loại ngay khi đọc.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành một sai lầm thật: 'Câu ngắn, mạnh, dùng động từ quả quyết như \"giúp tăng\" thay cho số cụ thể'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[2]",
+      "quote": "Bước 3 - Nhờ AI diễn đạt, cấm thêm số.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list ở sections[9] chép lại năm bước của flow sections[4] gần nguyên văn, rồi đứng liền khối closing (hai khối liệt kê liền nhau không có đoạn nối). Cùng khuôn list 'Bước 1-4' + closing lặp ở các bài lân cận của chặng.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói điều mới (vd. cách xử lý khi khách không trả lời).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: câu hay mà không có nguồn",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần còn lại là chuỗi khối (flow, aiLab, comparison, callout, scenario, list) không có đoạn nối, nên đọc riêng các heading không ra dàn ý. Cơ chế chỉ được nêu một câu ('nó vẫn có thể viết ra một con số'); không giải thích cách đọc số trước-sau cho đúng (cùng độ dài kỳ đo, mùa vụ).",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề (vd. 'Một con số chỉ có nghĩa khi có mốc trước, mốc sau và kỳ đo', 'Sau khi chưa phải là nhờ') với paragraph giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "hỏi bộ phận pháp chế hoặc người am hiểu khi hợp đồng có điều khoản bảo mật",
+      "loai": "bien-tap",
+      "vi_sao": "Bài viết cho freelancer, người thường không có bộ phận pháp chế; lời khuyên nghe như chép từ bối cảnh công ty.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'đọc lại điều khoản bảo mật trong hợp đồng, không chắc thì hỏi thẳng khách'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này chỉ cách xin số thật và diễn đạt mà không thêm gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng câu cuối whyItMatters ('Bài này chỉ cách xin số thật, hỏi ý khách và nhờ AI diễn đạt...'); hai vị trí giao diện liền nhau nói cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn, vd. câu hỏi ngược 'tăng bao nhiêu, so với lúc nào?' mà khách tiềm năng sẽ hỏi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "practicePrompt.explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã; tính lại (130-100)/100 = 30% bằng python3, khớp."
+    },
+    {
+      "where": "sections[5]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "aiLab spotError: hai câu có error đúng là thông tin không đến từ khách."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài đặt đúng nguyên tắc nguồn và sự đồng ý của khách, có tin nhắn mẫu cụ thể và aiLab tìm số bịa sát việc thật.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng nhiều phương án quiz bị độn mệnh đề vô nghĩa ('để mọi việc xong gọn trong ngày') nghe máy móc."
+}

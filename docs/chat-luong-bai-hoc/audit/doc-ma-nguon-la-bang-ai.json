@@ -1,0 +1,122 @@
+{
+  "slug": "doc-ma-nguon-la-bang-ai",
+  "id": 1265,
+  "unit": "L057-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Bài đầu chặng nói giá trị nằm ở chỗ giao của hai điều kiện: việc tốn thời gian, và bạn kiểm chứng được nhanh.",
+      "loai": "nguon",
+      "vi_sao": "Bài đầu chặng (ai-trong-cong-viec-lap-trinh-bat-dau-tu-dau) nói ngược lại: 'Đừng hỏi việc này tốn bao lâu', tiêu chí là kiểm chứng nhanh 'chứ không phải việc đó tốn bao nhiêu thời gian', và 'việc tốn thời gian nhất' là phương án SAI ở câu mở đầu bài đó. Bài này trích sai bài trước và dựng câu mở đầu, keyTakeaways[0] trên phần trích sai (AGENTS.md luật 5).",
+      "nguon": null,
+      "de_xuat": "Viết lại thành: 'Bài đầu chặng đặt tiêu chí là kiểm chứng nhanh; đọc mã lạ đạt tiêu chí đó, và vì nó lại tốn nhiều thời gian nên phần tiết kiệm lớn' — tách rõ tiêu chí với lợi ích; sửa cùng explanation và keyTakeaways[0].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Lựa chọn “Vì lời giải thích…” cũng là rủi ro thật",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận một phương án nhiễu cũng đúng, trong khi câu hỏi 'Vì sao nói hiểu sai mã vẫn gây hậu quả' không giới hạn ở hậu quả trực tiếp nhất; phương án 'thời gian bỏ ra để đọc theo hướng sai' cũng là hậu quả thật. Người hiểu bài bị chấm sai nếu chọn chúng.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn 'trực tiếp nhất' vào câu hỏi, hoặc thay hai nhiễu bằng điều sai thật (vd. 'Vì AI ghi lại cách bạn hiểu và dùng nó cho lần sau').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "tra từng chi tiết vào mô tả hàm",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy đọc mã lạ mà không có một dòng mã nào: khối aiLab thay hàm bằng mô tả bằng lời, nên người học không thực hành đúng kỹ năng 'tra chi tiết vào mã' mà bài dạy. Không có câu quiz đọc mã.",
+      "nguon": null,
+      "de_xuat": "Đưa thân hàm tinh_phi (5–6 dòng Python) vào task để người học tra từng câu giải thích vào mã thật; thêm một câu quiz có mã trong rào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Từ các bài kiểm thử vì chúng mô tả hành vi mong đợi của toàn bộ hệ thống",
+      "loai": "quiz",
+      "vi_sao": "Đọc kiểm thử trước là chiến lược được nhiều người khuyên; lời giải chỉ bác phương án lần theo luồng thực thi, không nói vì sao bắt đầu từ kiểm thử kém hơn.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation: kiểm thử cho thấy hành vi từng phần nhưng không cho bản đồ phần nào gọi phần nào, và kho bàn giao thường thiếu kiểm thử.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Đoạn mã này có chứa lỗi bảo mật nào nghiêm trọng cần được xử lý ngay không",
+      "loai": "quiz",
+      "vi_sao": "Nhận ra mẫu lỗi bảo mật phổ biến cũng là nhận ra chỗ lệch khuôn; lời giải không nói vì sao câu này không khai thác điểm mạnh (câu hỏi dẫn dắt mời mô hình sinh ra phát hiện, nhiều báo động giả).",
+      "nguon": null,
+      "de_xuat": "Bổ sung một câu vào explanation phân biệt câu hỏi mở 'có gì bất thường' với câu hỏi dẫn dắt có/không.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].steps[0].detail",
+      "quote": "Dán danh sách tệp và hỏi kho này gồm những phần nào",
+      "loai": "su-pham",
+      "vi_sao": "Bài hướng dẫn dán danh sách tệp, thư mục, hàm của kho mã nhận bàn giao mà không nhắc ranh giới ở bài ngay sau (mã có thể bị hợp đồng cấm đưa ra bên thứ ba); lead còn gọi đây là chỗ 'rủi ro thấp nhất'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: kiểm chính sách công ty về mã nguồn trước khi dán, nối sang bài ranh giới an toàn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Việc đó mất mười giây và bắt được phần lớn lỗi",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số 'mười giây' và 'phần lớn lỗi' không có căn cứ, lặp lại ở quiz[3], keyTakeaways[4], practicePrompt; tra một chi tiết không bắt được lỗi ở chi tiết khác.",
+      "nguon": null,
+      "de_xuat": "Viết 'bắt được loại lỗi hay gặp nhất: mô tả một nhánh không tồn tại' thay cho khẳng định định lượng.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Và chỗ lệch khuôn thường là một trong hai thứ: một lý do lịch sử mà không ai ghi lại, hoặc một lỗi.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý lặp ở realWorldExample, quiz[1].explanation, sections[8] và flow steps[3]; heading 'Câu hỏi hay nhất', 'Một cái bẫy' là nhãn chứ không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. 'Hỏi chỗ lệch khuôn, vì mô hình đã thấy rất nhiều khuôn') và cho realWorldExample một ví dụ thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] aiLab",
+      "ket_qua": "khop",
+      "ghi_chu": "Mô phỏng tinh_phi bằng Python: 10 triệu và 20 triệu cùng ra 100.000, 100.000 đồng ra 5.000; hai câu được đánh dấu error đúng là sai, ba câu còn lại đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ai-trong-cong-viec-lap-trinh-bat-dau-tu-dau",
+      "noi_dung": "Bài kia nói tiêu chí giao việc là kiểm chứng nhanh, KHÔNG phải tốn bao nhiêu thời gian; bài này nói bài đầu chặng đặt tiêu chí là giao của 'tốn thời gian' và 'kiểm chứng nhanh'."
+    }
+  ],
+  "diem_manh": "Lý giải vì sao bản tóm tắt cả kho đúng ở phần điển hình và sai ở phần đặc thù là một cơ chế gọn, đúng và đáng nhớ.",
+  "giong_van": "Rõ ràng, câu ngắn, nhưng một số heading là nhãn và vài câu khoá lặp ở bốn trường."
+}

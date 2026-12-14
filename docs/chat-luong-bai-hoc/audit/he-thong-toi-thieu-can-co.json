@@ -1,0 +1,139 @@
+{
+  "slug": "he-thong-toi-thieu-can-co",
+  "id": 400,
+  "unit": "L037-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao tách môi trường phát triển khỏi môi trường thật lại hiệu quả?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có khối nào dạy việc tách môi trường phát triển và môi trường thật; ý này chỉ xuất hiện ở keyTakeaways (\"Tách môi trường biến ranh giới trong đầu thành ranh giới vật lý\"). Người học bị hỏi điều chưa được dạy, và nó cũng lạc khỏi chủ đề bộ công cụ tối thiểu.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm một đoạn trong thân bài (sau conceptTable, trước sim) giải thích vì sao tách môi trường, hoặc thay câu hỏi bằng một câu áp dụng về khả năng dựng lại bộ công cụ trên máy trống.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Đủ ít để bạn chắc chắn duy trì được - thường là mười lăm phút mỗi tháng",
+      "loai": "quiz",
+      "vi_sao": "Con số \"mười lăm phút mỗi tháng\" không xuất hiện ở bất kỳ chỗ nào trong thân bài; đáp án đúng chứa một định lượng người học chưa từng được dạy, và chỉ đoán được qua cụm \"đủ ít để duy trì\".",
+      "nguon": null,
+      "de_xuat": "Bỏ con số khỏi đáp án hoặc dạy nó trong thân bài (ví dụ trong callout \"Thiết kế cho tuần bận nhất\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Không cần cố định, chỉ chỉnh lại khi gặp việc mà công cụ hiện tại chưa làm được",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này đúng với chính lời khuyên của bài: quiz[3].explanation nói \"Bắt đầu thô rồi thêm khi thấy thiếu luôn tốt hơn\", application.secondary nói chỉ thêm extension sau khi duy trì được sáu tuần. Người hiểu bài bảo vệ được phương án này, và explanation không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm thật (ví dụ dành cả buổi cuối tuần để chỉnh lại toàn bộ cấu hình mỗi khi thấy một extension mới), hoặc explanation phải nêu rõ vì sao chỉnh-khi-cần là không đủ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Bốn công cụ và một tệp ghi chú - ít hơn thì không đủ",
+      "loai": "bien-tap",
+      "vi_sao": "Subtitle và heading sections[2] (\"Bốn công cụ, một tệp ghi chú\") gợi ra năm thứ, nhưng conceptTable, quiz[1], feynman và summary.action đều đếm bốn thứ, trong đó tệp ghi chú là thứ tư. Người học không biết bộ tối thiểu là bốn hay năm.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: \"Ba công cụ và một tệp ghi chú\" hoặc \"Bốn thứ tối thiểu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao quản lý phiên bản là thứ quan trọng nhất trong bốn?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không xếp hạng bốn thứ; conceptTable chỉ nói quản lý phiên bản là \"Nơi giữ lịch sử\". Câu hỏi khẳng định một thứ bậc mà bài chưa lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài giải thích vì sao lịch sử quay lại được là thứ khó thay nhất, hoặc đổi câu hỏi thành \"Quản lý phiên bản cho bạn điều gì mà ba thứ kia không cho?\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn công cụ, một tệp ghi chú",
+      "loai": "su-pham",
+      "vi_sao": "Phần thân hiển thị chỉ có lead → một heading dạng nhãn → conceptTable → callout → sim. Cơ chế vì sao cấu hình sâu chết (chi phí ẩn mỗi lần đổi máy, cái thiếu lộ ngay còn cái thừa trả giá âm thầm) chỉ nằm trong quiz explanation; feynman nằm ở mục gập. Không có paragraph nào giải thích từng bước, không có ví dụ cụ thể (lệnh, tệp cấu hình).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau conceptTable giải thích cơ chế chi phí duy trì, và đổi heading thành mệnh đề (ví dụ \"Mỗi thứ thêm vào là một thứ phải dựng lại khi đổi máy\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một cấu hình bạn bỏ sau ba tuần thì tệ hơn một cấu hình thô mà bạn dùng được nhiều năm.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"cấu hình hoàn hảo bỏ sau ba tuần thua bộ thô dùng nhiều năm\" lặp ở whyItMatters, explanation, diagram, realWorldExample, summary.keyIdea và closing[0] mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và summary.keyIdea để thêm hệ quả mới (ví dụ phép thử dựng lại trong mười phút trên máy trống).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "Trong dòng lệnh, tạo thư mục tên ghi-chu rồi tạo một tệp bên trong",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập thực hành duy nhất chỉ là gõ mkdir và touch theo câu lệnh đã cho sẵn; nó không luyện kỹ năng của bài (chọn bộ tối thiểu, kiểm khả năng dựng lại).",
+      "nguon": null,
+      "de_xuat": "Giữ sim nhưng đổi nhiệm vụ để người học tự ghi vào tệp một lệnh họ đã phải tra lại, hoặc thêm câu hỏi áp dụng ở practicePrompt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[2].label",
+      "quote": "Cái thứ hai luôn thắng",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định tuyệt đối \"luôn\" không được bài chứng minh; một cấu hình sâu mà duy trì được vẫn có thể tốt hơn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Cái thứ hai thường thắng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì nó biến ranh giới giữa thử nghiệm và dữ liệu thật thành ranh giới vật lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Tách môi trường thường là tách logic (cơ sở dữ liệu, thông tin xác thực, tài khoản riêng), không nhất thiết vật lý; chữ \"vật lý\" thiếu chính xác.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"ranh giới cụ thể phải chủ động vượt qua\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] sim.mission",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã python/js; đã kiểm mission mkdir-notes tồn tại trong lib/tools/terminal/missions.ts và yêu cầu thư mục ghi-chu có một tệp bên trong, khớp nhiệm vụ."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Callout \"Thiết kế cho tuần bận nhất\" đưa ra một phép thử cụ thể và dùng được ngay: dựng lại được trong mười phút trên máy trống.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn, nhưng thân bài mỏng và một ý chính lặp lại ở sáu trường thay vì được giải thích sâu hơn."
+}

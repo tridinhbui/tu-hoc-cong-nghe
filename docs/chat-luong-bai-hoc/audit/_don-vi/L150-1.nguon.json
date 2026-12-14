@@ -1,0 +1,45 @@
+{
+  "unit": "L150-1",
+  "claims": [
+    {
+      "slug": "nhan-vien-tu-dung-ai-khong-ai-biet-buc-tranh-thuc-te",
+      "where": "sections[1].rows[1][2]",
+      "quote": "Biểu mẫu không yêu cầu tên",
+      "claim": "Một biểu mẫu không có ô hỏi tên là đủ để khảo sát ẩn danh; ngầm định công cụ biểu mẫu không tự ghi danh tính người trả lời.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.google.com/docs/answer/2839588",
+          "trich": "usernames won't be recorded unless you turn on ... collect email addresses"
+        },
+        {
+          "url": "https://support.google.com/docs/answer/139706",
+          "trich": "Downloaded responses are not sorted by timestamp"
+        }
+      ],
+      "de_xuat": "Nói rõ phải kiểm cài đặt chứ không chỉ bỏ ô tên: 'Biểu mẫu không thu tên hay email (Google Forms: tắt Thu thập email; Microsoft Forms: bỏ chọn Ghi tên)'.",
+      "ghi_chu": "Phần Google Forms đã xác minh: kể cả khi bắt đăng nhập (giới hạn trong tổ chức), tên người dùng không được ghi trừ khi bật thu email, còn dấu thời gian thì vẫn được ghi. Phần Microsoft Forms CHƯA xác minh được: hai URL trang cài đặt đều trả 404, và lượt tìm kiếm đã hết hạn mức (200 lượt/lượt chạy) nên không tìm lại được. Theo những gì tôi nhớ, khi đặt 'Only people in my organization can respond' thì tùy chọn 'Record name' được bật sẵn. Nếu đúng vậy, một biểu mẫu không có ô hỏi tên vẫn ghi tên người trả lời, và câu này sẽ gây hiểu lầm. Cần tra trang 'Adjust your form or quiz settings in Microsoft Forms' trước khi kết luận."
+    },
+    {
+      "slug": "cam-tat-ca-hay-cho-tat-ca-vi-sao-ca-hai-deu-that-bai",
+      "where": "quiz[1].explanation",
+      "quote": "vì đa số công cụ nhân viên tự dùng là tài khoản cá nhân",
+      "claim": "Đa số công cụ AI nhân viên tự dùng (không do công ty cấp) là tài khoản cá nhân, nên công ty không phải trả tiền cho chúng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part",
+          "trich": "78% of AI users are bringing their own AI tools to work (BYOAI)"
+        },
+        {
+          "url": "https://www.cyberhaven.com/blog/shadow-ai-how-employees-are-leading-the-charge-in-ai-adoption-and-putting-company-data-at-risk",
+          "trich": "32.3% of ChatGPT usage and 24.9% of Gemini usage occur through personal accounts"
+        }
+      ],
+      "de_xuat": "Bỏ chữ định lượng 'đa số' hoặc dẫn khảo sát: 'vì công cụ nhân viên tự mang vào (78% người dùng AI làm vậy, Microsoft Work Trend Index 2024) thường là tài khoản cá nhân'.",
+      "ghi_chu": "Microsoft/LinkedIn Work Trend Index 2024 (31.000 người, 31 thị trường, khảo sát 15/02-28/03/2024) ủng hộ ý chính: 78% người dùng AI tự mang công cụ của mình đi làm. Công cụ tự mang vào thì theo định nghĩa không do công ty cấp. Tuy vậy, không nguồn nào đo được tỷ lệ tài khoản cá nhân trong số công cụ tự dùng. Cyberhaven đo trên TOÀN BỘ lượt dùng ở nơi làm việc, kể cả tài khoản doanh nghiệp, ra 32,3% với ChatGPT: không bác được câu này, nhưng cũng không chứng minh được 'đa số'. Đây là lời giải cho một phương án sai, không phải đáp án đúng, nên rủi ro thấp."
+    }
+  ]
+}

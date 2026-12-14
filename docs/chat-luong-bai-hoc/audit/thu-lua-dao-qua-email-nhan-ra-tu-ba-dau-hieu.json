@@ -1,0 +1,117 @@
+{
+  "slug": "thu-lua-dao-qua-email-nhan-ra-tu-ba-dau-hieu",
+  "id": 2733,
+  "unit": "L155-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].segments[0].text",
+      "quote": "Chào em, anh đang họp, chưa xem điện thoại được.",
+      "loai": "su-pham",
+      "vi_sao": "Câu này không được đánh dấu là dấu hiệu, trong khi chính câu mở đầu của bài dùng \"tôi đang họp không nghe máy được\" như một phần của thư lừa đảo: báo trước rằng mình không nghe máy là cách kinh điển để chặn đúng bước xác minh bằng điện thoại mà bài dạy. Người học hiểu bài và đánh dấu câu này bị tính là đánh dấu nhầm (cổng chỉ tha một lần), và bài ngầm dạy rằng câu đó vô hại - một nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Gắn error cho đoạn này: \"Chặn trước việc bạn gọi điện xác minh - đúng kênh mà kẻ giả mạo không kiểm soát được.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Bạn lỡ bấm vào một đường dẫn trong thư đáng ngờ và nhập mật khẩu. Nên làm gì ngay?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có đoạn nào nói phải làm gì sau khi đã nhập mật khẩu vào trang giả (đổi mật khẩu, báo IT, đăng xuất phiên lạ); ý này chỉ có ở keyTakeaways. Quiz hỏi một quy trình bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout \"Lỡ bấm rồi thì sao\" sau khối flow (không đứng trước khối thực hành đầu tiên), nêu ba việc và vì sao đổi mật khẩu phải làm trước.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Tên miền bị làm nhái, thư có thể là giả mạo",
+      "loai": "quiz",
+      "vi_sao": "Tên miền nhái chỉ xuất hiện thoáng qua trong một nút của scenario (\"địa chỉ gửi có một ký tự khác\") và keyTakeaways; thân bài không dạy cách đọc địa chỉ gửi, phân biệt tên hiển thị với địa chỉ thật, hay ví dụ congty-vn.com.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn trong thân bài về tên hiển thị so với địa chỉ thật và tên miền na ná, dùng chính ví dụ congty-vn.com.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Tệp đính kèm lạ có thể chứa mã độc, và chỉ mở ra cũng đủ gây hại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối hoá: phần lớn tệp độc cần người dùng bật macro/nội dung hoặc khai thác một trình xem chưa vá; \"chỉ mở ra cũng đủ\" đúng trong một số trường hợp chứ không phải quy luật. Hướng hành động vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Viết \"có khi chỉ mở ra là đủ gây hại, nhất là khi tệp đòi bật macro hoặc \\\"bật nội dung\\\"\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[3].detail",
+      "quote": "Nếu là giả, báo để IT cảnh báo người khác, rồi mới xoá.",
+      "loai": "su-pham",
+      "vi_sao": "Flow dạy xoá thư sau khi báo, còn scenario cho nhánh tốt là \"lưu thư làm bằng chứng\". Hai khối trong cùng bài khuyên hai việc khác nhau với bức thư; IT thường cần chính bức thư (chuyển tiếp dạng đính kèm hoặc nút báo cáo) để chặn và cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: báo IT bằng nút báo cáo hoặc chuyển tiếp nguyên thư, giữ thư tới khi IT bảo xoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Thư gửi lúc giờ làm việc nên khó là giả mạo",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là \"dấu hiệu đáng ngờ nhất là gì\", nhưng hai nhiễu (giờ làm việc, tiếng Việt chuẩn) là lời trấn an chứ không phải một dấu hiệu, nên bị loại ngay khi đọc. quiz[0].options[3] \"Chào hỏi lịch sự, viết bằng tiếng Việt và ký tên đầy đủ\" cùng kiểu - gần với nhiễu vô nghĩa (luật 4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng dấu hiệu phụ mà người học hay nhầm là chính: lỗi chính tả, logo lạ, đường dẫn rút gọn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba dấu hiệu nên ghi nhớ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn chứ không phải mệnh đề. Cơ chế vì sao gấp và giữ kín hiệu quả (cắt bước hỏi người khác), vì sao trả lời thư lại về tay kẻ gửi, hay vì sao một tài khoản thật bị chiếm vẫn qua mắt kiểm tra địa chỉ, đều chỉ được nêu chứ không giải thích.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. \"Cả ba dấu hiệu cùng cắt một việc: bạn hỏi lại người khác\") và thêm một đoạn giải thích cơ chế đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[0].detail",
+      "quote": "Mỗi phút đầu tiên đều quý.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu đi ngược thông điệp \"dừng tay\" của chính bước đó, dễ đọc thành lời giục làm nhanh.",
+      "nguon": null,
+      "de_xuat": "Viết \"Hai phút dừng lại rẻ hơn mọi khoản chuyển nhầm.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; tệp JSON đọc hợp lệ qua python3 -m json.tool."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh người gõ cửa giả và khối soát thư biến ba dấu hiệu thành thứ người học tự nhận ra được trên một bức thư cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, gần người đi làm; nhưng bài chỉ có một heading dạng nhãn nên đọc như một danh sách mẹo hơn là một lập luận."
+}

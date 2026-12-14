@@ -1,0 +1,111 @@
+{
+  "slug": "cong-cu-nho-hay-dung-phan-mem-co-san",
+  "id": 2543,
+  "unit": "L136-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Luật riêng của phòng là thứ phần mềm đại trà không có và không bao giờ có.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối và mâu thuẫn ngay trong bài: kịch bản sections[7].nodes.s2 nói phòng IT trả lời tính chiết khấu theo bậc riêng 'chưa, cần chờ đợt cập nhật sau ba tháng' - tức phần mềm đại trà có thể có. Nhiều phần mềm cho cấu hình luật riêng; người học có thể bỏ qua bước hỏi cấu hình.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'thường không có sẵn, hoặc phải cấu hình/chờ cập nhật' và nói khi đồ sẵn bổ sung tính năng thì gỡ công cụ tự làm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Ba câu hỏi trước khi tự làm",
+      "loai": "bien-tap",
+      "vi_sao": "Khối flow có bốn bước (Đã có sẵn chưa? / Thiếu đúng chỗ nào? / Ai bảo trì? / Dữ liệu nằm ở đâu?), trong khi tiêu đề, whyItMatters và lead đều hứa 'ba câu hỏi'.",
+      "nguon": null,
+      "de_xuat": "Thống nhất số câu hỏi (bốn) ở cả whyItMatters, lead và tiêu đề flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Công cụ mới sẽ có màu nào cho hợp với logo công ty?",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của câu (khoe trong họp, màu logo, đặt tên tiếng Việt hay Anh) đều là nhiễu vô nghĩa, không phải sai lầm thật (AGENTS.md luật 3-4); câu thành chọn-một-trong-một.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Mất bao lâu để AI dựng xong?', 'Ai trong phòng sẽ dùng công cụ nhiều nhất?', 'Có thể làm bằng bảng tính thay vì ứng dụng không?'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Công cụ tự làm bị cấm dùng trong mọi công ty hiện nay",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu phi lý, bị loại ngay; cùng câu có 'luôn chạy chậm hơn mọi phần mềm có sẵn' và 'không bao giờ dùng được cho nhiều người' - ba nhiễu tuyệt đối hoá, không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật, ví dụ 'Vì AI dựng công cụ thường có lỗi bảo mật không sửa được' hoặc 'Vì phải trả phí cho AI mỗi lần dùng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "mỗi người có 12 ngày mỗi năm. Hai người đã nghỉ 3 và 5 ngày.",
+      "loai": "quiz",
+      "vi_sao": "Các con số không được dùng trong bất kỳ phương án hay lời giải nào - chi tiết trang trí; câu thực chất lặp lại câu mở đầu và nhiễu 'Chờ tới cuối năm' là nhiễu vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Bỏ số liệu thừa, hoặc biến thành câu chẩn đoán: bảng riêng ghi 3 ngày, phần mềm ghi 4 ngày - nguồn nào đúng và vì sao.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Phòng bạn có ba nhu cầu: (a) chấm công hằng ngày, phần mềm nhân sự đã có; (b) bảng báo giá theo mẫu riêng của phòng, chưa có nơi nào làm; (c) họp trực tuyến, công ty đã có công cụ họp.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như chép nguyên nút s1 của scenario (sections[7]) và nội dung comparison; người học gặp cùng một bài toán ba lần.",
+      "nguon": null,
+      "de_xuat": "Cho practicePrompt một tình huống khác, ví dụ đồ sẵn làm được 80% và phải quyết định phần 20%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đó là cái giá ẩn mà đồ sẵn đã có người lo.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading và một paragraph; cơ chế 'hai nơi lưu dữ liệu lệch nhau' và chi phí bảo trì chỉ được nêu, không có ví dụ từng bước (lệch thế nào, ai phát hiện, sửa ra sao); không có callout 'Sai lầm thường gặp' trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading-mệnh đề và một paragraph minh hoạ cụ thể hai bảng lệch nhau; thêm callout sai lầm thường gặp (dựng xong mới hỏi IT).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Không theo dõi nghỉ phép nữa vì đã có đồng nghiệp nhớ giùm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Xuất dữ liệu nghỉ phép ra bảng tính rồi tự theo dõi ở đó'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài đặt đúng câu hỏi thực tế 'đã có sẵn chưa' trước khi nhờ AI dựng, với kịch bản nhiều nhánh có hệ quả cụ thể (nhập hai nơi, lệch cuối tháng).",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài mỏng (một heading) và cùng một ví dụ ba nhu cầu lặp ở comparison, scenario và practicePrompt."
+}

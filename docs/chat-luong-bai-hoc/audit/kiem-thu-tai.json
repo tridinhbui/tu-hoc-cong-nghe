@@ -1,0 +1,124 @@
+{
+  "slug": "kiem-thu-tai",
+  "id": 155,
+  "unit": "L010-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "application.message",
+      "quote": "Nếu con số ấy nhỏ hơn vài nghìn thì bạn đang đo bộ nhớ đệm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngưỡng này sai hướng: vài nghìn hay vài chục nghìn bản ghi khác nhau vẫn nằm gọn trong bộ đệm của cơ sở dữ liệu (vd. 5.000 dòng × 1 KB ≈ 5 MB, trong khi shared_buffers mặc định của PostgreSQL là 128 MB). Người học có 5.000 bản ghi sẽ kết luận mình đã đo đúng trong khi vẫn đo cache.",
+      "nguon": null,
+      "de_xuat": "So số khoá khác nhau với lượng dữ liệu thật và kích thước cache, vd. \"Nếu toàn bộ dữ liệu thử nằm gọn trong cache trong khi dữ liệu thật thì không, bạn đang đo cache\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].caption",
+      "quote": "khoảng cách từ tải hiện tại tới chỗ đường cong cắt mốc là khoảng đệm",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã tính lại expr 20*cap/(cap-x) với x tối đa 59: ở giá trị mặc định cap=80 độ trễ chỉ lên 76 ms, và với mọi cap từ 70 trở lên đường cong không bao giờ chạm mốc 200 ms. Trục x dừng ở 74% giới hạn nên tiêu đề \"cong lên rất nhanh khi tải gần giới hạn\" cũng không hiện ra. Biểu đồ không cho thấy được đúng thứ caption bảo người học đọc; cũng không có \"tải hiện tại\" nào được vẽ.",
+      "nguon": null,
+      "de_xuat": "Đặt x.to gần cap (vd. to: 95 và cap min 100) hoặc vẽ theo tỷ lệ tải/giới hạn từ 0,1 tới 0,95, để mốc 200 ms bị cắt ở mọi giá trị slider.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "Quy mô dữ liệu: đủ lớn để chỉ mục không nằm gọn trong bộ nhớ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với nguyên tắc chính của bài là dữ liệu thử phải giống dữ liệu thật: nếu chỉ mục của hệ thống thật nằm gọn trong bộ nhớ thì ép nó tràn là đo một hệ thống không tồn tại.",
+      "nguon": null,
+      "de_xuat": "Viết \"Quy mô dữ liệu: bằng dữ liệu thật, để chỉ mục và cache chịu đúng áp lực như ở môi trường thật.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba nguyên nhân còn lại đều có thể góp phần, nhưng chúng giải thích chênh lệch vài chục phần trăm chứ không phải chênh lệch năm lần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định độ lớn không có căn cứ: phần cứng \"yếu hơn nhiều\" hay tải dồn cùng lúc có thể tạo chênh lệch nhiều lần. Lời giải nên phân biệt bằng dấu hiệu chẩn đoán chứ không bằng một con số tự đặt.",
+      "nguon": null,
+      "de_xuat": "Nói cách nhận ra: tỷ lệ cache hit trong phép thử gần 100%, số khoá khác nhau rất nhỏ so với dữ liệu thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Tăng tải dần cho bạn điểm gãy",
+      "loai": "su-pham",
+      "vi_sao": "Bài \"Khó\" về kiểm thử tải nhưng không nói đo gì: không có phân vị độ trễ (p95/p99) so với trung bình, không có tỷ lệ lỗi, không nêu mô hình tải mở/đóng hay coordinated omission, không có kịch bản hay công cụ nào (k6, Locust, JMeter). Cơ chế vì sao độ trễ cong lên gần giới hạn chỉ nằm trong caption của chart.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph về chỉ số cần theo dõi (p99, lỗi, độ bão hoà tài nguyên) và một khối code ngắn một kịch bản tải tăng nấc có đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Lặp lại vài yêu cầu giống nhau trên một tập dữ liệu nhỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý (vài yêu cầu lặp lại trên dữ liệu nhỏ → đo cache) xuất hiện ở explanation, diagram, realWorldExample, sections[2], aiLab, summary và quiz[0]; closing dòng 1 chép lại subtitle và quiz[3].",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở sections[2] và aiLab; viết lại realWorldExample và closing để thêm góc nhìn mới (vd. một sự cố thật, hoặc cách đọc báo cáo thử tải).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Cả quy mô lẫn hình dạng, gồm những bản ghi lớn bất thường",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu đều mở bằng \"Chỉ cần\", đáp án là phương án duy nhất bao gồm cả; người học chọn đúng nhờ hình thức mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thành sai lầm thật có nội dung riêng, vd. \"Sinh dữ liệu đều theo phân bố chuẩn với đúng số dòng của bảng thật\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Con số thu được là tốc độ của bộ nhớ đệm",
+      "loai": "bien-tap",
+      "vi_sao": "\"Bộ nhớ đệm\" đứng một mình không kèm \"cache\" ở mọi chỗ trong bài; \"kiểm thử tải\" không kèm \"load testing\"; chuẩn mục 6 yêu cầu giữ thuật ngữ Anh phổ biến.",
+      "nguon": null,
+      "de_xuat": "Ghi \"bộ nhớ đệm (cache)\" ở lần đầu và \"kiểm thử tải (load testing)\" trong lead.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính 20*cap/(cap-x) với x 5..59 bước 3, cap 60..100: không NaN/Infinity; nhưng chỉ cap 60 và 65 mới cắt mốc 200 ms (x=56 và 59), mặc định cap 80 đỉnh 76,2 ms."
+    },
+    {
+      "where": "sections[7].segments[3].error",
+      "ket_qua": "khop",
+      "ghi_chu": "3.500/3.000 = 1,167 → khoảng đệm ≈ 17%, đúng như ghi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Dữ liệu nhỏ và yêu cầu lặp lại là \"Sai lầm phổ biến nhất trong kiểm thử tải\" - khẳng định về tần suất, cần nguồn khảo sát nếu giữ chữ \"nhất\"."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError bắt người học tìm đúng hai chỗ nói quá trong một báo cáo thử tải, kèm phép tính khoảng đệm 17% kiểm lại được.",
+  "giong_van": "Câu rõ và ngắn, nối với bài trước bằng nội dung, nhưng một ý được nhắc lại ở gần như mọi trường và thiếu thuật ngữ gốc."
+}

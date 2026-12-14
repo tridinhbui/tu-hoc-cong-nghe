@@ -1,0 +1,125 @@
+{
+  "slug": "don-vi-do-trong-css",
+  "id": 210,
+  "unit": "L015-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 3},
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "subtitle",
+      "quote": "Pixel dễ hiểu nhất, và cũng là lý do trang của bạn không phóng to được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phóng to trang (Ctrl/Cmd +) của trình duyệt co giãn cả px: trang đặt cỡ chữ bằng px vẫn phóng to được. Thứ px bỏ qua là cài đặt cỡ chữ mặc định, không phải thu phóng. Bài lẫn hai cơ chế này ở subtitle và ở callout sections[3] (\"không phóng to được\"), nên người học tự thử bằng Ctrl + sẽ thấy trang px phóng to bình thường và kết luận bài sai, hoặc tin rằng px chặn thu phóng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"…lý do trang của bạn không lớn theo cỡ chữ người dùng đã chọn\" và thêm một câu phân biệt: thu phóng trang co giãn mọi thứ kể cả px; cài đặt cỡ chữ mặc định chỉ tác động tới đơn vị tính theo cỡ chữ (rem, em, %).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].concepts[2].vi",
+      "quote": "Theo phần tử cha",
+      "loai": "ky-thuat",
+      "vi_sao": "em chỉ tính theo cỡ chữ của phần tử cha khi dùng cho chính font-size; với padding, margin, width… 1em bằng cỡ chữ đã tính của chính phần tử đó. Bài gọi em là \"đơn vị theo phần tử cha\" ở mọi chỗ (bảng, quiz[0], keyTakeaways) mà không nêu điều kiện, nên người học sẽ đoán sai giá trị của padding: 1em.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ: em tính theo cỡ chữ của chính phần tử; với font-size thì đó là cỡ chữ thừa kế từ cha, nên mới cộng dồn khi lồng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao không nên đổi cỡ chữ gốc của trang xuống một giá trị nhỏ hơn mặc định?",
+      "loai": "quiz",
+      "vi_sao": "Đáp án được khoá (\"ghi đè lên cỡ chữ mà người dùng đã tự chọn\") chỉ đúng khi cỡ gốc đặt bằng giá trị tuyệt đối như 10px - đúng ví dụ trong thân bài. Mẹo phổ biến hơn là html { font-size: 62.5% }: giá trị tương đối, vẫn co giãn theo cài đặt người dùng (16px thành 10px, 20px thành 12,5px), nên không ghi đè gì. Câu hỏi tổng quát hoá thành \"một giá trị nhỏ hơn mặc định\" nên khẳng định ngầm sai với trường hợp phần trăm.",
+      "nguon": null,
+      "de_xuat": "Hỏi đúng trường hợp: \"Vì sao không nên đặt cỡ chữ gốc của trang bằng 10px?\", và nêu trong explanation rằng 62.5% không ghi đè lựa chọn người dùng (vấn đề của nó là chỗ khác).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "một pixel là một chấm trên màn hình",
+      "loai": "ky-thuat",
+      "vi_sao": "px của CSS là pixel tham chiếu, không phải điểm ảnh thiết bị: trên màn hình devicePixelRatio 2 (Retina, phần lớn điện thoại) 1px CSS là 2×2 điểm ảnh. quiz[1].explanation lặp lại cách hiểu này (\"Viền một pixel nên là một pixel thật\"). Đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Viết \"một px là một đơn vị cố định mà trình duyệt quy ra điểm ảnh màn hình\" và bỏ \"pixel thật\" trong quiz[1].explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].starter",
+      "quote": "const tieuDe = 1.5 * 16;",
+      "loai": "su-pham",
+      "vi_sao": "Bài về đơn vị CSS không có một dòng CSS nào (không có font-size: 1.5rem, max-width, ch); thực hành duy nhất là phép nhân JS, sửa bằng cách thay một hằng 16 thành biến goc - gợi ý gần như cho sẵn đáp án. Nửa so sánh với px (\"nut 14px = 14px\") là chuỗi cố định trong cả starter lẫn solution, không tính gì. Quiz cũng không có câu đọc mã nào dù bài có mã (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm khối code CSS ngắn (cỡ chữ bằng rem, viền bằng px, max-width bằng ch) có caption nêu kết quả khi cỡ gốc 20px; đổi bài tập sang tính cỡ thật của một chuỗi lồng em/rem; thêm một quiz \"đoạn CSS này cho chữ cỡ bao nhiêu px\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].series[1].expr",
+      "quote": "16 * r",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã tính bằng lib/lesson-blocks/expr.js: ở x = 0 (chưa lồng) đường em = 16 còn đường rem = 14,4; tới x = 1 hai đường mới bằng nhau. Biểu đồ cho thấy rem làm chữ nhỏ hơn em khi không lồng, trái với chính điều nó minh hoạ (ở tầng 0 hai đơn vị phải trùng nhau).",
+      "nguon": null,
+      "de_xuat": "Cho x chạy từ 1, hoặc đổi chuỗi rem thành biểu thức bằng 16 * r ở mọi x ≥ 1 và bằng 16 ở x = 0; nói rõ trong caption trục x bắt đầu ở tầng thứ nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[2].label",
+      "quote": "Phần trăm và phân số: cho chiều rộng",
+      "loai": "su-pham",
+      "vi_sao": "Sơ đồ nêu bốn nhóm, nhưng thân bài (bảng sections[5]) dạy px, rem, em, vw/vh; % và fr không được dạy ở đâu. Tương tự practicePrompt.explanation nhắc \"cú pháp kẹp giá trị giữa một mức sàn và một mức trần\" (clamp()) mà không gọi tên và thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm % (và ch cho độ dài dòng) vào bảng đơn vị, hoặc cho sơ đồ khớp bốn nhóm của bảng; gọi tên clamp() và nói phải trộn rem vào để còn nghe cài đặt người dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Đơn vị tương đối theo cỡ chữ gốc khác đơn vị tương đối theo phần tử cha ở điểm nào?",
+      "loai": "bien-tap",
+      "vi_sao": "rem, em, vw chỉ xuất hiện ở cột en của bảng; mọi heading, đoạn văn, quiz và scenario dùng cụm mô tả tự đặt (\"đơn vị theo cỡ chữ gốc\", \"đơn vị theo khung nhìn\"). Trái chuẩn mục 6 (thuật ngữ Anh phổ biến giữ nguyên): người học viết CSS phải gõ rem, không gõ \"đơn vị theo cỡ chữ gốc\".",
+      "nguon": null,
+      "de_xuat": "Dùng rem, em, vw, vh, px trực tiếp trong thân bài và quiz, kèm diễn giải ở lần đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Trang dùng pixel thì bất động, và cài đặt kia trở thành vô dụng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như nguyên văn sections[2] (\"Trang dùng pixel thì bất động - cài đặt kia trở thành vô dụng\"); ý \"họ không báo lỗi, chỉ rời đi\" lặp ở explanation, realWorldExample, callout sections[3] và nút lock của scenario; hai ô comparison sections[8] lặp gần nguyên văn quiz[3] và quiz[4].explanation. Chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Để explanation nói cơ chế (cài đặt trình duyệt đặt cỡ chữ của html; rem/em quy từ đó, px không tham chiếu nó) và để một chỗ duy nhất giữ ý \"rời đi không báo\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[9] exercise.starter", "ket_qua": "lech", "ghi_chu": "Như mong đợi: in 24px cho cả ba cỡ gốc, trượt expectedOutput."},
+    {"where": "sections[9] exercise.solution", "ket_qua": "khop", "ghi_chu": "node: in đúng 24/30/36px, khớp expectedOutput từng ký tự."},
+    {"where": "sections[10] chart.series", "ket_qua": "khop", "ghi_chu": "Tính bằng parseExpr/evalExpr: không NaN; r=0,9: em 16 → 9,45 ở x=5, rem hằng 14,4 (lệch ở x=0, xem finding)."},
+    {"where": "sections[6].text", "ket_qua": "khop", "ghi_chu": "0,9^3 = 0,729 ≈ 73%, đúng."}
+  ],
+  "cau_can_tra_nguon": [
+    "Một tỷ lệ đáng kể người dùng đã tăng cỡ chữ mặc định trong trình duyệt của họ — tỷ lệ thực đo được là bao nhiêu (số liệu công khai từng có cỡ vài phần trăm)?",
+    "Khoảng sáu mươi tới bảy mươi lăm ký tự một dòng là mức dễ đọc nhất — nguồn nào (hướng dẫn typography thường nêu 45–75)?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "mau-phong-chu-va-he-thong", "noi_dung": "Bài trước dạy thang khoảng cách bằng px (số gốc 8px, --space-n: 8px…64px), trong khi bài này nói \"Chữ và khoảng cách: đơn vị tương đối\" và rem là mặc định cho khoảng cách. Không sai hẳn, nhưng hai bài liền nhau cho hai lời khuyên khác nhau mà không nối."}
+  ],
+  "diem_manh": "Đi đúng vào hệ quả khả năng truy cập của px và minh hoạ việc em cộng dồn bằng con số cụ thể (0,9^3 ≈ 73%) cùng biểu đồ kéo được.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng heading là nhãn (\"Đơn vị nào cho việc gì\", \"Hai lời khuyên cụ thể\") và thuật ngữ rem/em/vw bị thay bằng cụm mô tả tự đặt."
+}

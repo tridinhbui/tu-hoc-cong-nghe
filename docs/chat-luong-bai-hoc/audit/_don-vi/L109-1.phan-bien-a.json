@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "bai-trinh-bay-nhieu-chu-lam-gon-lai-nhu-the-nao",
+    "where": "sections[6].left.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thân bài không nêu bản gốc cho phép so sánh ở sections[6]; bản gốc duy nhất của ví dụ này trong bài là practicePrompt.question, có cụm 'khoảng cuối quý 3'. Bản 'Rút gọn đúng' viết 'xong cuối quý 3', tức bỏ 'khoảng', trong khi sections[4].items[1] và application.message dặn giữ nguyên 'dự kiến, khoảng, ước tính', và keyTakeaways[2] nêu 'khoảng' là từ dễ bị đổi khi rút gọn. Vậy câu 'mọi mức chắc chắn còn nguyên' sai theo đúng nghĩa đen, và ví dụ mẫu đi ngược quy tắc bài dạy. Tôi hạ xuống Medium: 'dự kiến' vẫn giữ mốc thời gian ở dạng chưa chắc nên nghĩa đổi rất ít; số 240 và 'ước tính' còn nguyên; phương án được chấm đúng ở practicePrompt vẫn là phương án tốt nhất trong bốn, nên không người học nào bị chấm sai. Lỗi nằm ở chỗ ví dụ mẫu và lời khẳng định không nhất quán với quy tắc của chính bài, không phải ở việc chấm điểm.",
+    "bang_chung": "practicePrompt.question: 'Dự kiến hoàn thành khoảng cuối quý 3, chi phí ước tính 240 triệu'. sections[6].left.text: '\"Dự kiến xong cuối quý 3, chi phí ước tính 240 triệu.\" ... mọi mức chắc chắn còn nguyên'. sections[4].items[1]: 'giữ nguyên các từ chỉ mức chắc chắn: dự kiến, khoảng, ước tính'. Grep trong lib/ai-work-lessons/s43-c.ts: không có bản gốc nào khác cho ví dụ quý 3 (chỉ dòng 458, 460, 564)."
+  }
+]

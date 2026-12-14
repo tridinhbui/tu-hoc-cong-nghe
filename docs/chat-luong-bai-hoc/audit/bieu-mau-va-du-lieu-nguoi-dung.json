@@ -1,0 +1,143 @@
+{
+  "slug": "bieu-mau-va-du-lieu-nguoi-dung",
+  "id": 233,
+  "unit": "L018-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Bắt sự kiện bấm của nút thì mất hẳn hành vi phím Enter.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai theo chuẩn HTML (implicit submission): nhấn Enter trong ô nhập làm trình duyệt bắn sự kiện click lên nút gửi mặc định, nên hàm gắn vào click của nút vẫn chạy. Lý do thật để dùng submit: lớp kiểm tra có sẵn (required, type=email) chạy trước submit và không bị bỏ qua, form.requestSubmit() và mọi cách gửi đều đi qua một chỗ. Cùng lý do sai lặp ở sections[5].items[0] ('để phím Enter vẫn hoạt động'), sections[12].steps[0].detail và keyTakeaways[2].",
+      "nguon": null,
+      "de_xuat": "Thay lý do 'mất phím Enter' bằng: submit là điểm hội tụ của mọi cách gửi và đến sau lớp kiểm tra có sẵn của trình duyệt; gắn vào click thì preventDefault ở đó bỏ qua luôn lớp kiểm tra này.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Giảm tải cho máy chủ vì phần lớn dữ liệu sai đã bị chặn từ trước khi gửi",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi 'Kiểm tra ở trình duyệt có tác dụng gì nếu nó không phải bảo mật?' không giới hạn ở 'mục đích chính', và giảm số yêu cầu sai gửi lên là một tác dụng có thật - chính lời giải thừa nhận 'Giảm tải máy chủ là hệ quả phụ'. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Lý do chính để kiểm tra ở trình duyệt là gì?' hoặc thay nhiễu bằng một sai lầm thật (vd. 'Cho phép máy chủ bỏ bớt bước kiểm tra định dạng').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì trình duyệt không gửi giá trị của các ô bị vô hiệu hoá lên máy chủ",
+      "loai": "quiz",
+      "vi_sao": "Phát biểu này đúng sự thật (ô disabled không được gửi), nên một người hiểu bài có thể bảo vệ nó như lý do không dựa vào giá trị ô vô hiệu hoá; câu hỏi gộp 'vô hiệu hoá hoặc ẩn'. Thân bài chỉ dạy ô ẩn, không nói gì về ô vô hiệu hoá.",
+      "nguon": null,
+      "de_xuat": "Tách câu hỏi chỉ về ô ẩn, hoặc thay nhiễu bằng một ngộ nhận sai hẳn; nếu giữ ô vô hiệu hoá thì dạy nó trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Biểu mẫu là cửa vào duy nhất của dữ liệu người dùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Trái với chính luận điểm của bài: dữ liệu còn vào qua URL, cookie, yêu cầu gửi thẳng bằng công cụ dòng lệnh. Câu lặp ở sections[0].text. Hiểu theo nghĩa đen dễ dẫn tới 'chỉ cần bảo vệ biểu mẫu'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'cửa vào phổ biến nhất' và nói ngay rằng không phải cửa duy nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "ghi chú hiển thị ra phải được thoát ký tự < và >",
+      "loai": "ma",
+      "vi_sao": "Chỉ thoát < và > là chưa đủ để chèn an toàn vào HTML (thiếu & và dấu nháy khi rơi vào thuộc tính), trong khi bài dạy cách đúng là textContent. Bài tập dạy một bộ thoát tự viết không có ghi chú giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm & (và nháy) vào hienThi, hoặc ghi rõ trong task/explanation rằng đây là minh hoạ và thực tế dùng textContent.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Dữ liệu từ trình duyệt là yêu cầu của người dùng, không phải sự thật cần tin.",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng nguyên văn summary.keyIdea; lead lặp whyItMatters; callout sections[4] lặp practicePrompt.explanation và quiz[3].explanation ('mười giây', 'tra lại từ cơ sở dữ liệu'); sections[6] lặp quiz[1].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. ranh giới tin cậy nằm ở máy chủ, nên mọi thứ phía trước nó là đầu vào chưa kiểm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Sự kiện gửi biểu mẫu nên được xử lý thế nào khi bạn muốn gửi bằng mã lệnh?",
+      "loai": "quiz",
+      "vi_sao": "Bài có code và exercise nhưng không câu quiz nào đọc mã/dự đoán đầu ra, dù chính code có chỗ đáng hỏi (FormData trả mọi giá trị là chuỗi, '0' là truthy).",
+      "nguon": null,
+      "de_xuat": "Thêm câu dự đoán: `if (!dl.soLuong)` với soLuong = \"0\" có bắt lỗi không, mã trong rào ```.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Gom dữ liệu bằng đối tượng chuyên dụng",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài và quiz gọi FormData là 'đối tượng gom dữ liệu', 'thuộc tính tên', 'ngăn hành vi mặc định', trong khi flow và code dùng FormData, name, preventDefault - hai bộ tên không được nối với nhau.",
+      "nguon": null,
+      "de_xuat": "Giữ tên gốc trong chữ: 'FormData', 'thuộc tính name', 'preventDefault()'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].code",
+      "quote": "const soLuong = Number(dl.soLuong);",
+      "loai": "ma",
+      "vi_sao": "Biến soLuong tính ra rồi không dùng, và khối không cho thấy đầu ra; caption tả lại mã. Đã chạy dưới jsdom: preventDefault có hiệu lực, textContent hiện '<b>hi</b>' thành chữ.",
+      "nguon": null,
+      "de_xuat": "Dùng soLuong (vd. kiểm tra Number.isInteger) hoặc bỏ; ghi kết quả hiển thị vào caption.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In HỢP LỆ cho cả bốn mẫu và ghi chú nguyên dạng - trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Bốn dòng khớp expectedOutput (kể cả khoảng trắng cuối dòng 2); phải sửa cả email, số lượng lẫn thoát ký tự."
+    },
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy dưới jsdom với form giả: submit bị preventDefault, binhLuan.textContent = '<b>hi</b>' hiện thành chữ."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cay-tai-lieu-tim-va-doc-phan-tu",
+      "noi_dung": "Bài này (đúng) chỉ vector innerHTML là <img onerror=...>, còn bài 231 dạy rằng thẻ mã lệnh nhập vào qua thuộc tính hiểu HTML 'sẽ chạy thật'."
+    }
+  ],
+  "diem_manh": "Ranh giới tin cậy trình duyệt/máy chủ được đặt lên đầu và minh hoạ bằng lỗ hổng ô ẩn chứa giá, còn bài tập buộc xử lý đúng bẫy '0' là truthy và '2.5' không phải số nguyên.",
+  "giong_van": "Câu ngắn, tự nhiên, heading phần lớn là mệnh đề; nhưng nhiều câu lặp nguyên văn giữa thân bài, closing, summary và lời giải."
+}

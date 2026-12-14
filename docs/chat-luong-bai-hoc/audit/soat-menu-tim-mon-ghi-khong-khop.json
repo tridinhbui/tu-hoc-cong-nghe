@@ -1,0 +1,111 @@
+{
+  "slug": "soat-menu-tim-mon-ghi-khong-khop",
+  "id": 2081,
+  "unit": "L090-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 60,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "17 dòng còn lại chắc đúng, vì AI sai ít hơn 15% số món",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính trong phương án sai: 3 dòng sai trên 20 món là 3/20 = 15% đúng bằng, không phải \"ít hơn 15%\" (đã tính: 3/20 = 0,15). Brief xếp phép tính sai trong phương án vào Critical; người tính đúng loại phương án này vì số học chứ không vì hiểu khái niệm.",
+      "nguon": null,
+      "de_xuat": "Sửa thành «17 dòng còn lại chắc đúng, vì AI chỉ sai 15% số món (= 3/20)» để nhiễu mang đúng phép tính của sai lầm.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bạn tìm ra 3 dòng sai trong 20 món. Kết luận nào chính xác?",
+      "loai": "quiz",
+      "vi_sao": "Đề không nói bạn mới soát một phần; đọc tự nhiên là đã soát cả 20 món và thấy 3 dòng sai. Khi đó đáp án «Vẫn phải soát hết vì 17 dòng còn lại chưa được kiểm» trái với tiền đề, và người hiểu bài có thể bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ tiền đề: «Bạn mới soát 3 món đầu và cả 3 đều sai...» hoặc «Soát nhanh 20 món, bạn thấy 3 dòng sai, 17 dòng còn lại mới đọc lướt».",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Gạch các dòng có nguồn gốc, cách nấu, cam kết, rồi hỏi bếp từng dòng",
+      "loai": "quiz",
+      "vi_sao": "Đáp án bỏ mất nhóm nguyên liệu - nhóm đầu tiên trong flow bước 1 và đúng loại lỗi của ví dụ mozzarella - và bỏ cả lỗi \"Thiếu\" (chất gây dị ứng menu không nhắc) mà chính bài dạy; vậy mà explanation nói cách này «nhanh mà không sót». Làm theo đáp án là bỏ sót đúng hai loại lỗi bài vừa dạy.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án và lời giải: gạch cụm về nguyên liệu, xuất xứ, cách nấu, cam kết, rồi đối chiếu công thức để tìm cả chỗ menu thiếu chất gây dị ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].responses[0].text",
+      "quote": "| Hoàn toàn không chứa đậu phộng | dầu chiên dùng chung | Lệch |",
+      "loai": "ky-thuat",
+      "vi_sao": "Cột tiêu đề là «Chi tiết không có trong công thức», nhưng «dầu chiên dùng chung» lại CÓ trong công thức (task ghi rõ); chi tiết không có trong công thức là lời cam kết «an toàn cho người dị ứng». Theo định nghĩa bài vừa dạy (Thừa = menu nói điều công thức không có), nhãn hợp hơn là Thừa; bảng mẫu dạy sai chính cách gán nhãn.",
+      "nguon": null,
+      "de_xuat": "Ghi cột 2 là «an toàn cho người dị ứng (công thức: dầu chiên dùng chung)» và giải thích vì sao chọn nhãn, hoặc đổi nhãn thành Thừa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].segments[4].text",
+      "quote": "Dùng gà tươi mua mỗi ngày trong tuần.",
+      "loai": "quiz",
+      "vi_sao": "Đoạn này không bị đánh dấu lỗi, nhưng «mỗi ngày trong tuần» thêm một cam kết (quán mua gà cả bảy ngày) mà công thức chỉ nói \"mua trong ngày\"; bài trước và flow bước 1 dạy cụm độ tươi là cụm phải đối chiếu. Người học đánh dấu nó là có lý mà bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi thành «Gà mua tại chợ đầu mối trong ngày.» để đoạn này khớp hoàn toàn với công thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "«Ít sữa» là con số bịa.",
+      "loai": "bien-tap",
+      "vi_sao": "«Ít sữa» không phải con số; đó là một khẳng định định lượng không có căn cứ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành «\"Ít sữa\" là một khẳng định bịa: nhãn không nói lượng.»",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].responses[1].text",
+      "quote": "chỉ ra thiếu cụ thể",
+      "loai": "bien-tap",
+      "vi_sao": "Câu bị đảo trật tự, đọc không thành nghĩa; ý là \"thiếu chỉ ra cụ thể dòng nào\".",
+      "nguon": null,
+      "de_xuat": "Sửa thành «AI trả lời chung chung, không chỉ ra dòng nào cụ thể».",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Không dùng chính AI đó để tự xác nhận nội dung nó vừa viết.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"đừng để AI tự xác nhận\" xuất hiện ở explanation câu mở đầu, quiz[2], callout, keyTakeaways, summary.commonMistake và lời bình aiLab; đồng thời lặp gần nguyên văn với quiz[4] của bài trước (viet-lai-mo-ta-mon-tren-menu).",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở callout và quiz[2]; viết lại các trường còn lại để thêm góc nhìn khác (vd. khi nào nhờ AI lập bảng đối chiếu là hữu ích).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh kiểm hàng nhập kho và bộ bốn nhãn khớp/thừa/thiếu/lệch biến việc soát menu thành quy trình đối chiếu có thể làm theo, có spotError luyện đúng kỹ năng.",
+  "giong_van": "Rõ, câu ngắn, có đoạn giải thích vì sao văn trôi chảy dễ giấu lỗi; vài câu trong lời bình aiLab bị lỗi trật tự từ và ý tự soát bằng AI lặp nhiều."
+}

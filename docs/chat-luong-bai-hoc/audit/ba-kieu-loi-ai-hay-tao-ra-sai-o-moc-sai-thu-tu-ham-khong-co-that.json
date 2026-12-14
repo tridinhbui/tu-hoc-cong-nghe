@@ -1,0 +1,161 @@
+{
+  "slug": "ba-kieu-loi-ai-hay-tao-ra-sai-o-moc-sai-thu-tu-ham-khong-co-that",
+  "id": 2746,
+  "unit": "L156-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[9].starter",
+      "quote": "const thatSu = { 3: \"tính phí giao trước khi giảm giá\", 6: \"loại nhầm giờ 7, vì <= thay cho <\", 7: \"Math.roundTo không có thật\" };",
+      "loai": "ma",
+      "vi_sao": "Đáp án của bài tập nằm nguyên trong mã khởi đầu, ngay dưới dòng dongLoi, kèm cả mô tả từng lỗi. Người học chỉ cần chép ba khoá 3, 6, 7 của thatSu vào dongLoi là qua; bản solution khác starter đúng ở dòng đó. Bài tập qua được mà không cần soi dòng nào.",
+      "nguon": null,
+      "de_xuat": "Đừng để khoá đáp án đọc được trong mã người học sửa: so bằng giá trị băm hoặc mã hoá nhẹ (ví dụ so tổng/tích các số dòng), và chỉ in mô tả lỗi sau khi đã tìm đúng.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].segments[4].text",
+      "quote": "Tôi đã chạy thử ba ca thường, biên và sai nên kết quả đáng tin.",
+      "loai": "dap-an",
+      "vi_sao": "Câu này không được đánh dấu là lỗi, nhưng nó tự mâu thuẫn với chính báo cáo: báo cáo nói đã gọi Math.roundTo, mà chính bài dạy hàm không có thật 'sẽ báo lỗi ngay khi chạy' (explanation câu mở đầu) - chạy thử bất kỳ ca nào đi tới dòng làm tròn đều ném TypeError, và ca biên đúng 7 giờ sẽ lộ lỗi mốc. Đây là câu 'nghe chắc chắn nhưng sai' rõ nhất trong báo cáo; người học hiểu bài bấm vào nó sẽ bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Gắn error cho đoạn này (lời tự báo đã chạy thử không phải bằng chứng, và không thể đúng khi mã gọi hàm không tồn tại), hoặc viết lại thành một câu trung tính thật sự.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Ba kiểu lỗi đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Bảng duy nhất đặt ba kiểu lỗi cạnh ví dụ đời thường nằm trong feynman, khối bị gập vào 'Học sâu hơn'. Thân bài hiển thị chỉ có một heading ('Vì sao AI sai mà vẫn nói chắc chắn'); kiểu 'sai thứ tự' không có đoạn văn nào giải thích vì sao các hàm đúng riêng lẻ vẫn ghép ra số sai.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối comparison (lặp ý với paragraph) thành paragraph có ba đoạn in đậm mở đầu: Mốc / Thứ tự / Hàm bịa, mỗi đoạn một cơ chế và một cách thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Đặt tên các hàm không theo thứ tự bảng chữ cái trong tệp",
+      "loai": "quiz",
+      "vi_sao": "Hai trong ba nhiễu (cùng với 'Viết các hàm theo thứ tự chữ cái thay vì theo độ dài của chúng') không phải sai lầm người học thật sự mắc; chúng bị loại ngay, câu hỏi còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Kiểm tra giờ sau khi đã tính tiền' (thứ tự vô hại vì có return sớm) để buộc phân biệt thứ tự làm đổi kết quả với thứ tự không làm đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Điều kiện nào của AI sẽ loại nhầm đơn đặt lúc đúng 7 giờ?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã (exercise) nhưng không câu quiz nào cho người học đọc chính dòng mã trong rào ```; câu này lẽ ra là chỗ tự nhiên để đưa dòng if (don.gio <= 7 || don.gio > 21) vào.",
+      "nguon": null,
+      "de_xuat": "Đưa dòng điều kiện vào câu hỏi trong rào ``` và hỏi 'Đơn nào bị từ chối nhầm?' với phương án là giờ cụ thể (7, 21, 6, 22).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Ba kiểu lỗi hay gặp: lệch mốc, sai thứ tự, hàm không có thật.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại gần nguyên văn keyTakeaways[0] và summary.keyIdea, không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thành một góc nhìn mới, ví dụ cả ba kiểu đều lộ ra khi đặt quy tắc cạnh mã và thử đúng giá trị biên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "thường cũng không tự chạy mã trên máy bạn",
+      "loai": "thoi-diem",
+      "vi_sao": "Với các công cụ AI lập trình dạng agent đang phổ biến, AI thường có chạy lệnh và kiểm thử trên máy người dùng; nói chung chung 'thường không' dễ làm người học hiểu sai về công cụ họ đang dùng. Nhiễu 'luôn chạy thử' vẫn sai vì chữ 'luôn'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: có công cụ chạy được mã, nhưng kể cả khi đã chạy, lời báo 'đã thử' vẫn phải đối chiếu bằng kết quả chạy bạn tự thấy.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].starter",
+      "quote": "\"  const tong = tongTien(gio);\",",
+      "loai": "bien-tap",
+      "vi_sao": "Tham số gio (giỏ hàng) và trường don.gio (giờ) cùng viết không dấu thành 'gio' trong cùng một hàm; bản EN còn chú thích gio = \"hour\", khiến tongTien(gio) đọc thành tính tổng tiền của giờ.",
+      "nguon": null,
+      "de_xuat": "Đổi tên tham số thành gioHang (EN: sửa chú thích thành gio = \"basket\").",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[0].options[0]",
+      "quote": "Reject when the hour is below 7 (using <), which is what the rule says",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN thêm vào nhiễu cụm tự nhận là đúng quy tắc ('which is what the rule says', 'exactly the rule', 'which only touches the end'), nên ba nhiễu tự loại mình và đáp án đúng là phương án duy nhất không có lời bào chữa.",
+      "nguon": null,
+      "de_xuat": "Bỏ các cụm tự giải thích khỏi phương án, giữ chúng trong explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[1].options[0]",
+      "quote": "Writing the functions in alphabetical order instead of the order in which the shop's steps happen",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Việt là 'thay vì theo độ dài'; bản EN đổi thành 'thay vì theo thứ tự các bước của quán', đọc như mô tả đúng một lỗi sai thứ tự, nên nhiễu này gần như cũng đúng với người đọc tiếng Anh.",
+      "nguon": null,
+      "de_xuat": "Dịch sát bản Việt: 'instead of by their length'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: in 8 dòng mã và 'Tìm đúng 0/3 lỗi', không khớp expectedOutput - starter trượt đúng như yêu cầu."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra khớp expectedOutput từng ký tự; solution chỉ khác starter ở dòng dongLoi = [3, 6, 7], các số đọc thẳng từ thatSu."
+    },
+    {
+      "where": "en:sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: trượt (Found 0/3)."
+    },
+    {
+      "where": "en:sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: khớp expectedOutput EN."
+    },
+    {
+      "where": "quiz[2].question",
+      "ket_qua": "khop",
+      "ghi_chu": "node -e 'typeof Math.roundTo' in undefined: hàm không tồn tại, đúng như bài nói."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "thường cũng không tự chạy mã trên máy bạn — các công cụ AI lập trình hiện hành (dạng agent) có chạy mã/kiểm thử trên máy người dùng không, và câu này còn đúng ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một dự án xuyên suốt (quán cà phê) nối câu mở đầu, quiz, aiLab và bài tập vào cùng ba lỗi cụ thể, kèm lời khuyên thử đúng mốc và hai bên mốc.",
+  "giong_van": "Câu ngắn, dễ hiểu, giọng người giải thích cho người mới; nhưng phần cơ chế mỏng, chỉ một heading và closing lặp lại keyTakeaways."
+}

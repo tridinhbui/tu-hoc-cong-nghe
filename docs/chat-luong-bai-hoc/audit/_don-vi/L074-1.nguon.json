@@ -1,0 +1,29 @@
+{
+  "unit": "L074-1",
+  "claims": [
+    {
+      "slug": "dung-agent-dau-tien-tu-dau-den-cuoi",
+      "where": "quiz[2].explanation (cùng ý ở quiz[2].options[0] và keyTakeaways[2])",
+      "quote": "Mỗi lần gọi mô hình là độc lập - nó không nhớ gì từ lần trước. Muốn nó biết đã gọi công cụ nào và nhận kết quả gì, bạn phải gửi lại cả lịch sử.",
+      "claim": "Mỗi lần gọi mô hình là độc lập, nên phải gửi lại toàn bộ lịch sử mỗi vòng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developers.openai.com/api/docs/guides/conversation-state",
+          "trich": "chain responses and create a threaded conversation"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/guides/conversation-state",
+          "trich": "all previous input tokens for responses in the chain are billed as input tokens"
+        },
+        {
+          "url": "https://aistudio.google.com/docs/interactions-overview",
+          "trich": "the server uses this ID to retrieve the conversation history"
+        }
+      ],
+      "de_xuat": "Giữ nguyên ý chính, thêm một câu điều kiện vào explanation: 'Một số API có trạng thái (như Responses API của OpenAI hay Interactions API của Gemini) giữ lịch sử ở máy chủ nên bạn chỉ cần gửi id của lượt trước, nhưng mô hình vẫn đọc lại toàn bộ lịch sử và bạn vẫn trả tiền cho nó.' Có thể đổi keyTakeaways[2] thành 'Mô hình không tự nhớ: lịch sử phải đi kèm mỗi vòng, do bạn gửi hoặc do API giữ hộ.'",
+      "ghi_chu": "Phần về MÔ HÌNH là đúng: bản thân mô hình không giữ trạng thái giữa các lần gọi. Nhưng vế 'bạn phải gửi lại cả lịch sử' cần điều kiện ở 2026-11: OpenAI (previous_response_id, Conversations API) và Gemini Interactions API (previous_interaction_id, store=true mặc định) giữ lịch sử phía máy chủ, nên mã không cần gửi lại toàn bộ. Hệ quả 'lịch sử càng dài, mỗi vòng càng tốn' vẫn đúng: OpenAI ghi rõ token đầu vào của cả chuỗi vẫn bị tính tiền. Với API không trạng thái (như Messages API kiểu chat completions) câu nói đúng nguyên văn; ý này về Anthropic không được tra lại trong phiên này vì đã hết hạn mức tìm kiếm. Không hạ thành sai vì bài đang dạy vòng lặp mà mã tự quản lý lịch sử."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "unit": "L022-3",
+  "claims": [
+    {
+      "slug": "do-thoi-gian-truoc-khi-lap-ke-hoach-hoc",
+      "where": "explanation (cũng ở keyTakeaways[0]: 'Quỹ thời gian tưởng tượng thường lớn hơn quỹ thật vài lần')",
+      "quote": "con số ra được thường gấp vài lần thứ thực sự dùng được",
+      "claim": "Quỹ giờ rảnh ước lượng (tổng giờ trừ giờ làm, giờ ngủ) thường gấp vài lần quỹ giờ dùng được.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Planning_fallacy", "trich": "predict that a future task will take less time than it actually does"}
+      ],
+      "de_xuat": "Ghi rõ đây là con số minh hoạ hoặc kinh nghiệm, ví dụ 'thường lớn hơn đáng kể, có khi gấp vài lần', và để bài tập đo hai tuần cho ra tỷ lệ thật của người học.",
+      "ghi_chu": "Không tìm thấy nghiên cứu đo tỷ lệ giữa giờ rảnh ước lượng và giờ dùng được. Planning fallacy nói về việc đánh giá thấp thời gian làm một việc, không nói về việc ước lượng quỹ giờ rảnh. Hết lượt WebSearch giữa chừng nên chưa tra được văn liệu time-use."
+    },
+    {
+      "slug": "do-thoi-gian-truoc-khi-lap-ke-hoach-hoc",
+      "where": "whyItMatters",
+      "quote": "Phần lớn kế hoạch học thất bại không phải vì sai nội dung mà vì được lập trên một quỹ thời gian tưởng tượng.",
+      "claim": "Nguyên nhân chính khiến phần lớn kế hoạch học thất bại là quỹ thời gian bị ước lượng sai.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Planning_fallacy", "trich": "underestimate the time needed"}
+      ],
+      "de_xuat": "Viết thành nhận định của bài chứ không phải sự thật thực nghiệm, ví dụ 'Nhiều kế hoạch học thất bại...', hoặc bỏ 'Phần lớn'.",
+      "ghi_chu": "Gần với planning fallacy, nhưng không có nguồn nào đo tỷ lệ kế hoạch học thất bại theo nguyên nhân. Trang Planning fallacy không nói về việc ước lượng giờ rảnh."
+    },
+    {
+      "slug": "tu-dong-hoa-thoi-quen-hoc",
+      "where": "sections[7].lines[0]",
+      "quote": "Kỷ luật là thứ hữu hạn; một hệ thống tốt là hệ thống tiêu ít nó nhất.",
+      "claim": "Ý chí hay kỷ luật là một nguồn lực hữu hạn và bị tiêu hao (mô hình ego depletion).",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Ego_depletion", "trich": "failed to find any evidence for ego depletion"},
+        {"url": "https://en.wikipedia.org/wiki/Ego_depletion", "trich": "also failed to find an ego-depletion effect (d = 0.06"},
+        {"url": "https://en.wikipedia.org/wiki/Ego_depletion", "trich": "has since cast doubt on the replicability of the effect"}
+      ],
+      "de_xuat": "Giữ lời khuyên thiết kế (giảm số chỗ phải tự quyết) nhưng bỏ tiền đề 'kỷ luật là thứ hữu hạn', ví dụ: 'Đừng xây hệ thống dựa vào kỷ luật; hệ thống tốt là hệ thống ít phải quyết định nhất.'",
+      "ghi_chu": "Mô hình nguồn lực từng được tin rộng rãi đến giữa thập niên 2010. Hai đợt tái lập đa phòng thí nghiệm đã thất bại: Hagger và cộng sự 2016 (2.141 người, khoảng 23 phòng thí nghiệm) và Vohs và cộng sự 2021 (36 phòng thí nghiệm, 3.531 người, d = 0,06). Chưa có đồng thuận, và đã có mô hình thay thế (process model). Lời khuyên hành vi vẫn dùng được, chỉ cơ chế được nêu là lỗi thời."
+    },
+    {
+      "slug": "tu-dong-hoa-thoi-quen-hoc",
+      "where": "explanation (cũng ở summary.commonMistake)",
+      "quote": "Thứ họ hết không phải động lực mà là số lần quyết định họ chịu được trong một tuần.",
+      "claim": "Mỗi người có một giới hạn đo được về số lần quyết định chịu được trong một tuần (decision fatigue), và người học bỏ cuộc vì chạm giới hạn đó.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Decision_fatigue", "trich": "the average effect size is small"},
+        {"url": "https://en.wikipedia.org/wiki/Ego_depletion", "trich": "failed to find any evidence for ego depletion"}
+      ],
+      "de_xuat": "Diễn đạt thành giả thuyết thực hành, ví dụ 'Thứ hay cạn trước là sức chịu những quyết định nhỏ lặp lại', bỏ ý một 'số lần' đo được; hoặc chuyển trọng tâm sang ma sát khi bắt đầu.",
+      "ghi_chu": "Không có nguồn nào xác định một số lần quyết định cố định. Bằng chứng về decision fatigue chỉ nói về sự sụt giảm trong một phiên dài, ở cỡ hiệu ứng nhỏ và không đồng nhất, và nó dựa trên ego depletion vốn đã không tái lập được. Theo hướng dẫn, không hạ thành 'sai' nhưng cơ sở khoa học yếu."
+    },
+    {
+      "slug": "chong-quen-giu-lai-thu-da-hoc",
+      "where": "subtitle (cũng ở diagram[1].label: 'Vài tuần sau: phần lớn rơi rụng, không ai đo')",
+      "quote": "Phần lớn thứ học được rơi rụng trong vài tuần, và không ai đo phần đó",
+      "claim": "Nếu không ôn, phần lớn thứ đã học sẽ bị quên trong vài tuần.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Forgetting_curve", "trich": "halve their memory of newly learned knowledge in a matter of days or weeks"},
+        {"url": "https://en.wikipedia.org/wiki/Forgetting_curve", "trich": "studied the memorisation of nonsense syllables"},
+        {"url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644", "trich": "Each list consisted of 104 nonsense syllables"}
+      ],
+      "de_xuat": "Làm mềm thành 'một phần đáng kể (có khi tới một nửa) rơi rụng trong vài ngày đến vài tuần nếu không ôn', và nói rõ tốc độ quên tuỳ loại tài liệu.",
+      "ghi_chu": "Đường cong quên (Ebbinghaus, và bản tái lập Murre & Dros 2015) được đo trên âm tiết vô nghĩa, không phải tài liệu có nghĩa như bài học. Nguồn thứ cấp nói khoảng 'một nửa' trong vài ngày đến vài tuần, chứ không phải 'phần lớn'. Chưa tìm được nguồn đo tỷ lệ quên với tài liệu có nghĩa (hết lượt tìm)."
+    },
+    {
+      "slug": "chong-quen-giu-lai-thu-da-hoc",
+      "where": "quiz[1].explanation (cũng ở keyTakeaways[2])",
+      "quote": "Điểm mấu chốt là phải quên đi một phần thì lần lấy lại mới có giá trị.",
+      "claim": "Việc lấy lại (retrieval) chỉ có giá trị khi đã quên đi một phần.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Testing_effect", "trich": "difficult but successful retrievals are better for memory than easier successful retrievals"},
+        {"url": "https://en.wikipedia.org/wiki/Testing_effect", "trich": "Even unsuccessful retrieval can enhance learning."},
+        {"url": "https://en.wikipedia.org/wiki/Spacing_effect", "trich": "successful but effortful retrieval tasks during practice enhance memory"}
+      ],
+      "de_xuat": "Sửa thành phát biểu so sánh: 'Lần lấy lại có giá trị hơn khi đã quên đi một phần, vì lấy lại khó mà vẫn thành công thì nhớ lâu hơn'. keyTakeaways[2] cũng sửa tương tự, ví dụ 'Lấy lại sau khi đã quên một phần có giá trị hơn lấy lại ngay'.",
+      "ghi_chu": "Văn liệu (giả thuyết retrieval effort, Pyc & Rawson 2009) ủng hộ ý so sánh: lấy lại khó mà thành công thì tốt hơn lấy lại dễ, và giãn cách tốt hơn dồn. Văn liệu không ủng hộ ý tuyệt đối rằng lấy lại ngay không có giá trị. Người học có thể bỏ việc tự kiểm tra ngay sau khi học. Phần còn lại của lời giải (ôn dồn cho cảm giác tốt nhưng kết quả kém) vẫn đúng."
+    }
+  ]
+}

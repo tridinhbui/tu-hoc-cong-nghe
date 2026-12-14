@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "nha-thuoc-viet-loi-dan-tu-thong-tin-tren-hop",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu khẳng định tuyệt đối rằng khi được giao đoạn nguồn thì AI 'không có chỗ để thêm liều hay chỉ định'. Chính bài phản bác điều đó ít nhất bốn lần: realWorldExample (AI thêm 'uống sau bữa ăn sáng'), aiLab sections[5] (AI thêm 'Uống hai viên mỗi lần, ngày hai lần' khi đã được giao tờ gốc), quiz[1] (AI thêm 'tránh dùng khi đang lái xe'), practicePrompt (AI thêm 'phù hợp với trẻ em trên 6 tuổi'). Lỗi có thật. Hạ xuống Medium vì câu cuối của cùng lời giải vẫn đòi dược sĩ xác nhận từng dòng, và toàn bộ thân bài dạy soát từng câu, nên quy trình người học mang về vẫn đúng; cái sai là lý do được nêu, không phải hành động.",
+    "bang_chung": "Tự mâu thuẫn trong lib/lessons-data/nha-thuoc-viet-loi-dan-tu-thong-tin-tren-hop.json: explanation 'không có chỗ để thêm liều' và sections[5].segments[2] 'Uống hai viên mỗi lần, ngày hai lần.' với error 'AI tự thêm liều'; realWorldExample 'AI thêm câu uống sau bữa ăn sáng'."
+  },
+  {
+    "slug": "nha-thuoc-viet-loi-dan-tu-thong-tin-tren-hop",
+    "where": "sections[5].segments[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là 'một ly nước đầy' thay một lượng không định lượng ('nhiều nước') bằng một lượng cụ thể, và theo chuẩn chính bài đặt ra (quiz[3]: 'Viết lại là đổi câu chữ cho dễ đọc chứ không thêm chi tiết'; callout 'Không thêm dù chỉ một con số') thì đây là chi tiết tự thêm nhưng không bị gắn error. Vậy ranh giới mà bài dạy bị mờ đúng ở kỹ năng chính của bài. Tuy vậy, vế 'người học đánh dấu nó sẽ bị chấm sai' là sai: AiLabBlock cho phép tối đa một cờ thừa (falseFlags <= 1), nên người bắt đủ ba lỗi và gắn thêm câu này vẫn qua. Thiệt hại chỉ còn là phần tổng kết đếm nó là cờ thừa. Hạ xuống Low.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx dòng 193: const ok = caught === errorIdx.length && falseFlags <= 1; task ghi tờ gốc 'uống với nhiều nước', segment ghi 'Uống kèm một ly nước đầy.' không có trường error."
+  },
+  {
+    "slug": "nha-thuoc-chuyen-cau-hoi-suc-khoe-cho-duoc-si",
+    "where": "quiz[2].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật: flow sections[4].steps[2].detail dạy 'Gửi nguyên văn câu khách ... không tóm tắt lại', explanation của quiz[4] nói 'tóm tắt có thể làm mất chi tiết như tên thuốc hay số ngày', trong khi đáp án được khoá ở quiz[2] (và explanation của nó: 'tóm tắt câu hỏi cho dược sĩ đọc nhanh') lại giao cho AI việc tóm tắt. Cụm 'tóm tắt nguyên văn' tự nó cũng mâu thuẫn. Việc dán câu hỏi sức khoẻ của khách vào AI cũng ngược với chính hướng cẩn trọng dữ liệu của chặng (aiLab yêu cầu 'không nhắc tên thuốc'). Không phải High: ba phương án còn lại sai rõ (trả lời thay dược sĩ, phân loại theo độ dài, sửa câu dược sĩ), nên người học hiểu bài vẫn chọn đúng và không bị chấm sai; lỗi nằm ở thông điệp dạy, không ở việc chấm.",
+    "bang_chung": "lib/lessons-data/nha-thuoc-chuyen-cau-hoi-suc-khoe-cho-duoc-si.json: sections[4].steps[2].detail 'Gửi nguyên văn câu khách và thời điểm khách nhắn, không tóm tắt lại.' và quiz[2].explanation 'tóm tắt câu hỏi cho dược sĩ đọc nhanh'."
+  },
+  {
+    "slug": "nha-thuoc-kiem-ton-kho-hang-thang-bang-bang-tinh",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "'phép trừ của nó không sai' là một khẳng định vô điều kiện về chatbot, và chính bài phản bác nó: quiz[4] dựng tình huống AI gộp nhầm hai mặt hàng khác hàm lượng thành một dòng, tức AI ghép sai dòng. Với bảng vài trăm mặt hàng (whyItMatters), mô hình ngôn ngữ đọc bảng dạng văn bản có thể bỏ sót hoặc ghép nhầm dòng; quiz[3].explanation lặp lại niềm tin 'AI khoanh đúng dòng không khớp nhau'. Bài cũng không có bước nào kiểm danh sách dòng lệch của AI có đủ không (list sections chỉ 'Ra kệ đếm lại từng dòng lệch' AI đã khoanh), nên dòng bị bỏ sót sẽ không được đếm lại. Đáp án khoá vẫn đúng và ba phương án nhiễu vẫn sai, nên lỗi nằm ở một mệnh đề trong lời giải; hạ xuống Medium.",
+    "bang_chung": "lib/lessons-data/nha-thuoc-kiem-ton-kho-hang-thang-bang-bang-tinh.json: quiz[1].explanation 'vì phép trừ của nó không sai' đối lập quiz[4].question 'AI gộp chúng thành một dòng'; sections list chỉ có 'Bước 3 - Ra kệ đếm lại từng dòng lệch.'"
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "slug": "mo-ta-trang-bang-loi-thuong",
+  "id": 2521,
+  "unit": "L134-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Toàn bộ thông tin cá nhân của bạn như số chứng minh",
+      "loai": "quiz",
+      "vi_sao": "Phương án vô lý trong bối cảnh nhờ AI đề xuất bố cục; không ai nhầm như vậy (AGENTS.md luật 3-4), nên bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Ba câu của bài 1, kèm toàn bộ nội dung chữ cho từng phần\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Sắp xếp các phần theo thứ tự chữ cái tên của chúng",
+      "loai": "quiz",
+      "vi_sao": "quiz[0] là câu định nghĩa với hai nhiễu không ai chọn (thứ tự chữ cái, phần quan trọng nhất ở dưới cùng); câu chỉ kiểm việc đọc hiểu cụm từ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu áp dụng: đưa một danh sách phần lộn thứ tự, hỏi người xem điện thoại sẽ thấy gì trước hoặc phần nào nên chuyển lên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Bỏ ngẫu nhiên năm mục cho ngắn rồi xem kết quả",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, không phải cách cắt nào người học thật sự nghĩ tới.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Giữ các phần AI đặt tên nghe chuyên nghiệp nhất, bỏ các phần đơn giản\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "bạn gạch bớt dễ hơn nhiều so với sửa một trang đã dựng xong",
+      "loai": "su-pham",
+      "vi_sao": "Lý do chính của bài (cắt ở mức danh sách rẻ hơn sửa trang đã dựng) chỉ được khẳng định, thân bài không giải thích vì sao (trang dựng rồi có chữ, ảnh, khoảng cách phụ thuộc nhau; xoá một phần kéo theo sửa phần khác).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau flow giải thích cái giá của việc sửa trang đã dựng so với gạch một dòng trong danh sách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Kể trang theo thứ tự cuộn",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; trực giác chỉ đường nằm trong feynman ở sections[1] (bị gập). Nội dung quiz[1] hỏi (đầu trang gồm tên, một câu nói bán gì, nút đăng ký) chỉ xuất hiện trong feynman và trong một nhánh response của aiLab, không có ở thân bài hiển thị.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần cắt (vd. \"Giữ phần đưa người xem tới nút chính\") và một câu ở paragraph sections[3] nói đầu trang phải có gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s1.text",
+      "quote": "Anh Tuấn chỉ có ảnh một giáo viên, bảng giá và lịch tập.",
+      "loai": "bien-tap",
+      "vi_sao": "Nhánh đúng giữ sáu mục (gồm giới thiệu, câu hỏi thường gặp, liên hệ) và comparison nói \"Mỗi mục bạn đã có nội dung thật\", trong khi s1 liệt kê anh chỉ có ba thứ; mâu thuẫn nhẹ với chính quy tắc \"chỉ giữ phần có nội dung thật\".",
+      "nguon": null,
+      "de_xuat": "Thêm vào s1 rằng anh tự viết được phần giới thiệu và vài câu hỏi thường gặp, hoặc giảm số mục giữ lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.choices[1].label",
+      "quote": "Dán danh sách nhưng xáo thứ tự cho trang trông khác biệt",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn sai là người rơm, không ai cố ý xáo thứ tự; quyết định ở nút này không kiểm điều gì.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. dán danh sách mà không ghi nút chính, để AI tự xếp nút xuống cuối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Mô tả trang từ trên xuống, để AI đề xuất và bạn gạch bớt.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại subtitle và summary.keyIdea gần như nguyên ý; keyTakeaways cũng lặp lại flow (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn, vd. danh sách đã gạch chính là kế hoạch của các bài dựng từng phần tiếp theo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; đã đọc kỹ các khối aiLab/scenario (đồ thị scenario không có ngõ cụt hay vòng lặp)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab lắp prompt cho thấy rõ hệ quả của từng phần (thiếu giới hạn thì ra mười mục, thiếu bối cảnh thì ra khuôn trang công ty), gắn chặt với việc người học sẽ làm.",
+  "giong_van": "Rõ, câu ngắn, ví dụ phòng tập nhất quán; giọng đạt nhưng mạch chỉ có một heading và nhiều ý được lặp ở closing, summary, keyTakeaways."
+}

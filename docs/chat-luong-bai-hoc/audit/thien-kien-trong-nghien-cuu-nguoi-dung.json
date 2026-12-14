@@ -1,0 +1,180 @@
+{
+  "slug": "thien-kien-trong-nghien-cuu-nguoi-dung",
+  "id": 1243,
+  "unit": "L055-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 1,
+    "T6": 2
+  },
+  "total": 53.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Có hai người cùng tham gia mỗi buổi phỏng vấn để đối chiếu ghi nhận",
+      "loai": "dap-an",
+      "vi_sao": "Có người thứ hai ghi chép và đối chiếu là thực hành chuẩn để giảm thiên kiến của người phỏng vấn - nó tác động đúng vào việc \"nhớ chọn lọc\" mà bài nói. Câu hỏi \"Cách chữa cho thiên kiến của người hỏi là gì?\" không giới hạn, và lời giải tự nhận \"Ba cách kia đều giúp\".",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật (vd. \"Tự đọc lại bản tóm tắt của mình vào hôm sau cho khách quan\"), hoặc đổi câu hỏi thành \"Vì sao một bản tóm tắt do chính bạn viết không chữa được thiên kiến này?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì người dùng không hài lòng thường đã rời đi nên không còn để phỏng vấn",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải tự nhận phương án này \"cũng là một dạng của cùng vấn đề\"; options[2] (\"đến từ một nhóm khách hàng nhất định\") cũng là thiên kiến chọn mẫu. Câu hỏi \"Vì sao thiên kiến chọn mẫu quan trọng\" không giới hạn, nên có ít nhất ba phương án đúng.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành những hiểu lầm thật về chọn mẫu (vd. \"Vì mẫu nhỏ thì kết quả luôn sai\" - nhầm cỡ mẫu với độ lệch mẫu) hoặc đổi câu hỏi thành \"Điều gì khiến chọn mẫu lệch theo cả hai chiều yêu và ghét?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Và nhớ chọn mẫu: người đồng ý dành một giờ nói chuyện với đội sản phẩm là người quan tâm bất thường.",
+      "loai": "su-pham",
+      "vi_sao": "Thiên kiến chọn mẫu là chủ đề của cả quiz[4] và một nhiễu ở quiz[2], nhưng chỉ xuất hiện ở closing - thân bài không dạy nó, không nói vì sao, không nói cách giảm.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài (heading + paragraph) về thiên kiến chọn mẫu: ai đồng ý tham gia, ai đã rời đi, cách tuyển người gồm cả người không dùng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lựa chọn kia đều xảy ra và đều là những phiên bản hẹp hơn.",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi \"Vì sao người được hỏi hay trả lời theo hướng làm hài lòng?\" không giới hạn (\"cơ chế chung là gì\"), và lời giải xác nhận ba nhiễu đều đúng. Người hiểu bài bảo vệ được cả bốn.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Cơ chế CHUNG nào đứng sau...\" hoặc thay nhiễu bằng giải thích sai (vd. \"Vì họ cố tình nói dối để buổi phỏng vấn kết thúc sớm\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "là một lợi ích phụ rất hữu ích",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải xác nhận options[0] đúng; options[2] (\"câu hỏi về hành vi cụ thể hơn nên dễ trả lời chính xác hơn\") cũng là lý do được các hướng dẫn phỏng vấn nêu. Câu hỏi \"Vì sao...\" không giới hạn.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Lý do CỐT LÕI...\" và viết nhiễu thành hiểu lầm thật (vd. \"Vì người dùng thường nói dối về ý định của mình\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều là khuyết điểm thật",
+      "loai": "dap-an",
+      "vi_sao": "Câu mở đầu \"Vì sao hỏi người dùng có muốn tính năng này không lại là câu hỏi tệ?\" không giới hạn, và lời giải xác nhận ba nhiễu đều là khuyết điểm thật của câu hỏi đó.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Khuyết điểm nào KHÔNG sửa được bằng cách hỏi kỹ hơn?\" - đúng ý lời giải muốn dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Cách chữa duy nhất cho vế phải: ghi lại NGUYÊN VĂN và để một người khác đọc.",
+      "loai": "ky-thuat",
+      "vi_sao": "\"duy nhất\" sai: người phỏng vấn thứ hai, ghi giả thuyết trước, nhiều người cùng mã hoá dữ liệu đều là cách giảm thiên kiến người hỏi - chính quiz[3] thừa nhận \"Ba cách kia đều giúp\". Nguyên văn cũng không chữa được vế \"hỏi sâu hơn khi câu trả lời đi đúng hướng\" nếu người đọc chỉ đọc câu trả lời. realWorldExample lặp lại \"Cách chữa duy nhất\".",
+      "nguon": null,
+      "de_xuat": "Viết \"Cách chữa hiệu quả nhất...\" và nói thêm một cách bổ trợ (người thứ hai, viết câu hỏi đào sâu sẵn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "interactiveType",
+      "quote": "\"interactiveType\":\"prospect\"",
+      "loai": "su-pham",
+      "vi_sao": "Widget InteractiveProspect là cặp lựa chọn được/mất của lý thuyết triển vọng (hiệu ứng phản chiếu) - không liên quan tới nghiên cứu người dùng; nó phù hợp với bài ac-cam-mat-mat-va-hieu-ung-dong-khung chứ không phải bài này.",
+      "nguon": null,
+      "de_xuat": "Bỏ interactiveType hoặc chọn widget về câu hỏi phỏng vấn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Thiên kiến của chính người phỏng vấn",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật: không có công ty, sản phẩm, con số; nó chép lại comparison.right và sections[6]. Bài không có ví dụ thật nào từ phần mềm (vd. tính năng được 90% nói \"sẽ dùng\" rồi ít người dùng).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ca có thật có nguồn, hoặc ghi rõ là minh hoạ và đặt vào bối cảnh sản phẩm cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Một buổi phỏng vấn người dùng làm sai cách còn tệ hơn không phỏng vấn, vì nó cho bạn bằng chứng để tin vào thứ mình đã tin từ trước.",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters; summary.keyIdea trùng subtitle; keyTakeaways chép callout; application.secondary chép sections[6].",
+      "nguon": null,
+      "de_xuat": "Viết lại lead và các trường cuối để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Và người ta dự đoán hành vi tương lai của chính mình rất kém, kể cả khi hoàn toàn thành thật.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích vì sao (khoảng cách ý định–hành vi, câu trả lời giả định không có chi phí); các thiên kiến không được gọi tên (social desirability, confirmation bias), thân bài chỉ có hai heading và một comparison.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giải thích vì sao dự đoán bản thân kém, gọi tên thuật ngữ gốc, nêu giới hạn (hành vi quá khứ cũng bị nhớ sai).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[2].label",
+      "quote": "Người được hỏi muốn làm hài lòng người hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Diagram nối bằng mũi tên một lời khuyên (\"Hỏi về hành vi ĐÃ XẢY RA\") với hai thiên kiến như một chuỗi nhân quả, nên không cho thấy cơ chế nào.",
+      "nguon": null,
+      "de_xuat": "Hoặc làm thành chuỗi một buổi phỏng vấn (soạn câu hỏi → hỏi → ghi → đọc lại) hoặc tách thiên kiến và cách chữa thành hai cột.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì hành vi quá khứ hoàn toàn có thể đối chiếu đã được với chính dữ liệu sử dụng của hệ thống",
+      "loai": "bien-tap",
+      "vi_sao": "Câu bị độn chữ đến sai ngữ pháp (\"có thể đối chiếu đã được\"); practicePrompt.options[3] cũng độn \"trên thang từ đúng một tới năm\", openingOptions[1] \"thường xuyên ... chắc chắn sẽ\".",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Vì hành vi quá khứ đối chiếu được với dữ liệu sử dụng của hệ thống\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu đầu hỏi về một sự kiện đã xảy ra",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Câu hỏi về lần gần nhất...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "người ta dự đoán hành vi tương lai của chính mình rất kém, kể cả khi hoàn toàn thành thật — mức độ khoảng cách ý định–hành vi cần nguồn",
+    "Nhóm bạn nghe được nhiều nhất là nhóm ít giống người dùng trung bình nhất - theo đúng cả hai chiều, yêu và ghét. — khẳng định thực nghiệm không nguồn"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản mười hai buổi phỏng vấn đi đúng từ câu hỏi về ý định tới cách lưu kết quả, và nhánh tốt cho thấy nghiên cứu làm hẹp giả thuyết.",
+  "giong_van": "Câu ngắn, giọng nói chuyện; nhưng thân bài rất mỏng, nhiều câu chép nguyên văn giữa các trường, và bốn trong năm lời giải quiz tự nhận phương án nhiễu cũng đúng."
+}

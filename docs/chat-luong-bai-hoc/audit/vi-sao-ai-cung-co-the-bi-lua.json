@@ -1,0 +1,108 @@
+{
+  "slug": "vi-sao-ai-cung-co-the-bi-lua",
+  "id": 350,
+  "unit": "L032-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "Phần lớn tài khoản bị chiếm không phải vì ai đó bẻ được mã hóa, mà vì chính chủ tài khoản đọc mã xác thực, bấm duyệt một lần đăng nhập hay cài một thứ được nhờ cài",
+      "loai": "ky-thuat",
+      "vi_sao": "Lưỡng phân 'bẻ mã hoá' hoặc 'chính chủ tự mở' bỏ sót các đường phổ biến không cần nạn nhân thao tác lúc đó: mật khẩu dùng lại đã lộ (credential stuffing), mã độc đánh cắp phiên/mật khẩu. Con số 'phần lớn' không có nguồn.",
+      "nguon": null,
+      "de_xuat": "Nói 'Rất nhiều tài khoản...' và thêm một câu: mật khẩu dùng lại đã lộ là đường vào lớn thứ hai, bài 6 của chặng xử lý nó.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Cửa thường được mở từ bên trong",
+      "loai": "su-pham",
+      "vi_sao": "Đây là heading duy nhất của cả bài; mười khối sau đó (bảng trạng thái, danh sách hành động, callout cô lập, flow năm bước, scenario, aiLab) không có heading nào dẫn mạch, nên đọc riêng các heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước bảng ba trạng thái (vd. 'Ba trạng thái, một mục đích: xoá thời gian kiểm chứng'), trước list ('Thứ họ xin luôn là một hành động của bạn') và trước flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Mã xác thực một lần vừa gửi về điện thoại hoặc email của bạn",
+      "loai": "su-pham",
+      "vi_sao": "Khối list đứng liền sau conceptTable mà không có câu nối hay tiêu đề nói đây là danh sách 'thứ họ xin'; người đọc phải tự đoán vai trò của danh sách (vi phạm luật hình dạng 1).",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph ngắn giữa conceptTable và list: 'Trạng thái chỉ là phương tiện; thứ họ cần là một hành động từ chính tay bạn:'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì báo IT sẽ làm hệ thống tự khóa tài khoản và họ mất quyền truy cập",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần đúng một phần: kẻ tấn công tránh IT chính vì IT sẽ khoá/đặt lại tài khoản và cắt quyền của họ. Người hiểu bài có thể bảo vệ ý này; điểm sai duy nhất là chữ 'tự' khóa.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một nhầm lẫn rõ ràng hơn, vd. 'Vì IT thật thường đòi thêm giấy tờ nên kẻ tấn công sợ bị chậm'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "IT thật không bao giờ cần mã của bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu (và ý 'trạng thái không lây') xuất hiện nguyên văn ở callout và ở quiz[2].explanation; ý 'quy tắc chạy được khi đang hoảng' lặp ở explanation, quiz[3], quiz[4], keyTakeaways, closing, feynman.oneLiner.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu ở vị trí sau để thêm góc nhìn, vd. quiz[2].explanation nói vì sao IT không cần mã (họ có quyền quản trị riêng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "Kịch bản không dựa vào việc bạn thiếu hiểu biết mà tạo ra sợ hãi, gấp gáp hay bí mật.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy ba trạng thái là sợ hãi, gấp gáp, nể quyền; aiLab đổi bộ ba thành sợ, gấp, bí mật, và câu lỗi thứ hai (đẩy bấm liên kết, nhập OTP) là 'xin một hành động' chứ không phải 'tạo trạng thái' như tiêu đề nói.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề thành 'Tìm ba dấu hiệu trong một tin nhắn giả' hoặc thêm một câu giả quyền ('Bộ phận an ninh ngân hàng') để khớp bộ ba của bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "đó là cơ chế sinh học, không phải khiếm khuyết cá nhân",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định 'cơ chế sinh học' chỉ được nêu, không giải thích (stress làm giảm suy xét có chủ đích) và không có nguồn; đây là chỗ T2 có thể đạt mức cơ chế nhưng chỉ dừng ở nhãn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cơ chế: khi bị dồn thời gian, người ta chuyển sang phản ứng theo thói quen và bỏ qua bước đối chiếu.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Phần lớn tài khoản bị chiếm không phải vì ai đó bẻ được mã hóa, mà vì chính chủ tài khoản đọc mã xác thực, bấm duyệt một lần đăng nhập hay cài một thứ được nhờ cài - có số liệu nào (vd. Verizon DBIR) hỗ trợ 'phần lớn' theo đúng nghĩa này, tách khỏi mật khẩu lộ/dùng lại không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mạch 'trạng thái chứ không phải kiến thức' nhất quán từ câu mở đầu tới scenario, và scenario cho thấy rõ vì sao hỏi thêm vẫn thua.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, thuật ngữ social engineering có kèm gốc; nhưng cả bài chỉ một heading và ý 'quy tắc chạy được khi đang hoảng' lặp ở nhiều trường."
+}

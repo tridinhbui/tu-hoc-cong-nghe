@@ -1,0 +1,142 @@
+{
+  "slug": "tinh-chi-phi-that-cua-mot-cong-cu-dung-cho-ca-phong",
+  "id": 2412,
+  "unit": "L123-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Dòng một: giá mỗi người nhân số người thật sự dùng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài tên là 'chi phí thật' nhưng dạy công thức giá × số người thật sự dùng như không có điều kiện. Thực tế báo giá theo người thường kèm số ghế tối thiểu ở gói nhóm/doanh nghiệp, cam kết theo năm hoặc giá theo tháng cao hơn, giá chưa gồm thuế, giá bằng ngoại tệ (tỷ giá, phí thẻ), và hạn mức dùng. Người học làm đúng bài sẽ báo sếp con số thấp hơn hoá đơn — đúng lỗi mà scenario 'bad_one' cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout 'Bốn thứ báo giá theo người không nói': số ghế tối thiểu, chu kỳ thanh toán, thuế/tỷ giá, hạn mức; và sửa keyTakeaways[0] thành 'giá mỗi ghế × số ghế phải mua'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Quy giờ tiết kiệm ra tiền theo lương giờ rồi so với tổng chi phí",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ quy giờ đào tạo ra tiền; việc quy giờ tiết kiệm ra tiền để so với chi phí chỉ xuất hiện ở keyTakeaways[2] và quiz, và bài không làm một phép so sánh lợi ích–chi phí nào (dù quiz[3] có sẵn dữ kiện 2 giờ/tuần). Vế 'có đáng không' — mục đích của cả bài — không có ví dụ tính.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] một dòng ba: 3 người × 2 giờ/tuần × 4 tuần × lương giờ minh hoạ, so với 1,2 triệu, kèm câu nói giờ tiết kiệm chỉ thành tiền khi được dùng vào việc khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "Rẻ hơn, đo được kết quả thật trước khi mở rộng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài khuyên mua trước cho ba người nhưng không nói mua gói nào; bài liền trước (2411) coi việc dùng gói cá nhân cho người trong phòng là sai lầm thường gặp. Nếu ba tài khoản đó là gói cá nhân thì người học quay lại đúng rủi ro bài trước vừa dạy; nếu là gói nhóm thì có thể vướng số ghế tối thiểu.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: mua cho người dùng nhiều trên gói có quản trị; nếu gói đó có số ghế tối thiểu thì tính theo số ghế đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[1]",
+      "quote": "Bước 2: đếm số người thật sự có việc lặp lại để dùng.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng ngay sau comparison mà không có đoạn nối (hai khối liệt kê liền nhau, chuẩn mục 2 luật 1) và lặp lại phép tính hai dòng ở sections[3].",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph tính một ví dụ đầy đủ (chi phí và lợi ích), hoặc chèn đoạn nối nói vì sao cần tiêu chí chọn người dùng nhiều.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Giá nhân số người thật sự dùng, cộng giờ đào tạo, so với giờ tiết kiệm đo được.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing gần như chép nguyên summary.keyIdea ('Chi phí thật là giá nhân số người thật sự dùng, cộng giờ đào tạo, so với giờ tiết kiệm đo được.') và feynman.oneLiner; diagram cũng là cùng chuỗi đó.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn, ví dụ 'Con số nhỏ trên trang báo giá là giá một ghế; việc của bạn là biết phải mua bao nhiêu ghế và chúng mang lại bao nhiêu giờ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Tăng số người bán hứa lên gấp đôi cho đủ an toàn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật: 'cho đủ an toàn' mà lại tăng con số lợi ích là ngược chiều đến mức tự loại; cùng với 'Bỏ phần tiết kiệm đi' câu chỉ còn hai phương án đáng cân nhắc.",
+      "nguon": null,
+      "de_xuat": "Dùng sai lầm thật: 'Lấy số người bán hứa rồi giảm một nửa cho thận trọng' (vẫn là số không đo) hoặc 'Lấy số trung bình từ bài đánh giá trên mạng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Quy giờ tiết kiệm ra tiền bằng lương giờ để so cùng đơn vị.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy đổi theo lương giờ là đơn giản hoá không báo trước: giờ tiết kiệm chỉ thành tiền khi được dùng vào việc có giá trị; nếu không, nó là thời gian rảnh chứ không phải khoản giảm chi phí.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu điều kiện: 'nếu giờ đó được dùng vào việc khác'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "đo kết quả sau hai tháng rồi mới quyết định mở rộng",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ đo sau hai tháng, scenario lại thí điểm hai tuần rồi quyết định; hai mốc lệch nhau mà không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một mốc, hoặc nói hai tuần đủ đo giờ tiết kiệm, hai tháng để xem thói quen có giữ không.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock không báo lỗi; min(x, heavy) * price và x * price hữu hạn ở mọi đầu thanh trượt; mặc định x=8 cho 3.200 và 1.200 nghìn, khớp quiz[0] và aiLab."
+    },
+    {
+      "where": "quiz[0].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 3×400=1.200; 8×400=3.200; 400÷3≈133; khớp chú thích từng phương án."
+    },
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 3+4=7; 8×4=32; 3×4=12."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 2×500=1.000; 6×500=3.000; 500÷2=250."
+    },
+    {
+      "where": "sections[8] aiLab",
+      "ket_qua": "khop",
+      "ghi_chu": "Phản hồi đầy đủ: 3,2 − 1,2 = 2 triệu; 8×4=32 giờ; 3×4=12 giờ — đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "goi-mien-phi-goi-ca-nhan-goi-doanh-nghiep-khac-nhau-o-dau",
+      "noi_dung": "Bài 2411 coi đăng ký gói cá nhân cho người trong phòng là sai lầm thường gặp; bài này khuyên mua cho ba người dùng nhiều mà không nói gói nào, nên dễ bị hiểu là ba tài khoản cá nhân. Không mâu thuẫn trực tiếp, nhưng cần nói rõ."
+    }
+  ],
+  "diem_manh": "Phương án nhiễu số đều mang phép tính sinh ra chúng, và chart có thanh trượt cho thấy trực tiếp khoảng tiền bỏ không giữa mua cả phòng và mua cho người dùng nhiều.",
+  "giong_van": "Câu ngắn, giọng nói với đồng nghiệp, dễ theo; nhưng closing, keyIdea, oneLiner và diagram là cùng một câu nhắc lại."
+}

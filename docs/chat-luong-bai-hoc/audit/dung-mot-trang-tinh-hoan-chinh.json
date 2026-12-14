@@ -1,0 +1,117 @@
+{
+  "slug": "dung-mot-trang-tinh-hoan-chinh",
+  "id": 211,
+  "unit": "L016-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 2
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Xoá các khác biệt về lề và đệm mặc định giữa các trình duyệt để cùng một điểm xuất phát",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ nêu tên bước 'Đặt lại mặc định của trình duyệt' (list, flow) mà không nói nó để làm gì, đặt lại những gì, hay vì sao không nên xoá sạch; lý do chỉ xuất hiện trong explanation của chính câu này. Không bài nào khác trong chặng (201-215) dạy khái niệm này - chuỗi 'đặt lại mặc định' chỉ có trong bài này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (paragraph sau list bốn bước, hoặc trong mục 'Phép thử miễn phí') hai câu: trình duyệt có kiểu mặc định khác nhau cho lề tiêu đề, đệm danh sách, cỡ chữ ô nhập; một reset/normalize ngắn đưa về cùng điểm xuất phát nhưng giữ outline focus và các hành vi truy cập.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Nhiều nhóm chuyên nghiệp còn đi xa hơn: họ dựng thành phần trước theo hướng từ dưới lên",
+      "loai": "su-pham",
+      "vi_sao": "Ngay trước đó comparison và scenario (nút 'thanh-phan', ending bad) dạy 'thành phần trước' là cách sai, quiz[3] cũng khoá 'khung trước'. Đoạn này và realWorldExample lại khen dựng thành phần trước như cách của dân chuyên nghiệp mà không phân biệt thư viện thành phần độc lập với việc tạo kiểu thành phần cho một trang cụ thể - người học nhận hai lời khuyên ngược nhau.",
+      "nguon": null,
+      "de_xuat": "Nói rõ ranh giới: thư viện thành phần dựng sẵn được thiết kế để co giãn theo chỗ chứa (không giả định chiều rộng), nên nó không mâu thuẫn với nguyên tắc 'biết chỗ trước rồi mới tạo kiểu'; hoặc bỏ 'đi xa hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[1]",
+      "quote": "Đặt lại mặc định của trình duyệt và khai báo biến thiết kế ở đầu tệp CSS.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy cách dựng một trang mà không có một dòng HTML hay CSS nào: không khung HTML ngữ nghĩa mẫu, không đoạn reset, không khối :root khai báo biến, không grid khung ngoài. Người học phải tự hình dung toàn bộ; chỉ sim ở cuối (nằm trong 'Học sâu hơn') chạm tới mã.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code html (khung header/nav/main/footer) và một khối code css theo đúng bốn tầng (reset ngắn, :root biến, grid khung, một thành phần), caption nói vì sao thứ tự này khớp cascade.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "khớp với cách CSS quyết định thắng thua nên ít gây bất ngờ",
+      "loai": "su-pham",
+      "vi_sao": "Lý do thứ tự tệp CSS (quy tắc sau thắng khi độ cụ thể bằng nhau, nên chung trước riêng sau) là cơ chế chính của thứ tự bốn tầng, nhưng chỉ được nhắc trong lời giải quiz; thân bài chỉ liệt kê thứ tự.",
+      "nguon": null,
+      "de_xuat": "Đưa câu giải thích cascade vào thân bài cạnh list bốn bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Sau vài chục lần, cấu trúc trang thành một rừng hộp vô nghĩa",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý 'thêm hộp chung chung chỉ để móc quy tắc → rừng hộp vô nghĩa' lặp gần nguyên văn ở explanation câu mở đầu, callout, quiz[0].explanation, scenario nút 'xen' và summary.commonMistake; câu 'gần đúng với thứ mà máy đọc màn hình' lặp ở sections[5], flow và quiz[4]; realWorldExample chép lại sections[8].",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở callout, viết lại các vị trí khác để thêm góc nhìn (ví dụ quiz[0] nói hệ quả cho CSS về sau).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn bước",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn; đọc riêng các heading ('Bốn bước', 'Phép thử miễn phí', 'Vì sao khung trước, thành phần sau') chưa ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'Nội dung trước hình thức: bốn tầng từ HTML tới thành phần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "flexbox căn giữa cả hai chiều bằng hai dòng",
+      "loai": "ky-thuat",
+      "vi_sao": "Căn giữa hai chiều bằng flexbox cần ba khai báo (display: flex; justify-content: center; align-items: center); hai dòng là của grid (display: grid; place-items: center).",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'ba dòng' hoặc nêu grid place-items.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "Một thẻ rộng bốn trăm pixel cần bố cục bên trong khác hẳn một thẻ rộng hai trăm.",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ CSS phổ biến không kèm từ gốc: 'đặt lại mặc định' (CSS reset/normalize), 'biến thiết kế' (CSS custom properties / design tokens), 'lưới' (grid) - người học không tra được.",
+      "nguon": null,
+      "de_xuat": "Kèm từ gốc ở lần đầu: 'đặt lại mặc định (CSS reset)', 'biến CSS (custom properties)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise; mission css-grid-cards có trong lib/tools/mission-ids.json."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lập luận 'biết chỗ trước rồi mới tạo kiểu' và phép thử tắt CSS là cụ thể, có lý do, và scenario đi đúng từng nhánh sai thật.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng ý cốt lõi lặp ở năm sáu vị trí và heading đầu là nhãn; thuật ngữ CSS bị Việt hoá không kèm gốc."
+}

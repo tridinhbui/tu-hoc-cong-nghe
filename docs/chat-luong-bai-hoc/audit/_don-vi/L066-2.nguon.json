@@ -1,0 +1,23 @@
+{
+  "unit": "L066-2",
+  "claims": [
+    {
+      "slug": "dao-duc-du-lieu-va-thien-lech-thuat-toan",
+      "where": "quiz[3].explanation",
+      "quote": "Đây là yêu cầu pháp lý ở nhiều thị trường và là yêu cầu đạo đức ở mọi nơi.",
+      "claim": "Giải thích được quyết định tự động là yêu cầu pháp lý ở nhiều thị trường (GDPR, EU AI Act, thông báo từ chối tín dụng ở Mỹ), áp cả cho sàng lọc hồ sơ ứng tuyển.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://gdpr-info.eu/art-15-gdpr/", "trich": "meaningful information about the logic involved"},
+        {"url": "https://gdpr-info.eu/art-22-gdpr/", "trich": "the right not to be subject to a decision based solely on automated processing"},
+        {"url": "https://www.law.cornell.edu/uscode/text/15/1691", "trich": "contains the specific reasons for the adverse action taken"},
+        {"url": "https://artificialintelligenceact.eu/article/86/", "trich": "clear and meaningful explanations of the role of the AI system"},
+        {"url": "https://artificialintelligenceact.eu/annex/3/", "trich": "AI systems intended to be used for the recruitment or selection of natural persons"},
+        {"url": "https://artificialintelligenceact.eu/implementation-timeline/", "trich": "2 December 2027: Chapter III applies to Annex III high-risk systems"}
+      ],
+      "de_xuat": "Giữ nguyên câu chung. Nếu muốn cụ thể, chỉ nêu GDPR Điều 15(1)(h)/22 và luật ECOA (Mỹ, chỉ cho tín dụng); tránh khẳng định EU AI Act đã áp nghĩa vụ cho hệ thống tuyển dụng ở thời điểm hiện tại.",
+      "ghi_chu": "Còn hiệu lực 2026-11: GDPR Điều 15(1)(h) (thông tin có ý nghĩa về logic) và Điều 22 (quyết định hoàn toàn tự động có tác động đáng kể, áp được cho từ chối hồ sơ ứng tuyển). Mỹ: ECOA 15 USC 1691(d) bắt buộc lý do cụ thể khi từ chối tín dụng - KHÔNG áp cho tuyển dụng; Mỹ không có luật liên bang buộc giải thích sàng lọc hồ sơ. EU AI Act: Điều 86 (quyền được giải thích) và Phụ lục III mục 4(a) xếp tuyển dụng là rủi ro cao; nhưng trang timeline (cập nhật 31/8/2026) ghi nghĩa vụ Chương III cho hệ thống Phụ lục III áp từ 2/12/2027, nên với tuyển dụng ở EU hiện tại chỗ dựa chính là GDPR. Chưa xác minh được Điều 86 có lùi theo hay không (Digital Omnibus) - hết quota tìm kiếm. Không kiểm được trạng thái luật bang (Colorado AI Act, NYC LL144) và các circular CFPB 2022-03/2023-03 (trang CFPB ghi 'Archived content'). Câu trong bài viết chung chung ('nhiều thị trường') nên đúng; cũng xuất hiện ở sections[2].concepts[2].def."
+    }
+  ]
+}

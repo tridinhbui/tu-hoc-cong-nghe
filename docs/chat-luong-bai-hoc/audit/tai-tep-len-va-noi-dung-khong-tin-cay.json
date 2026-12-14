@@ -1,0 +1,122 @@
+{
+  "slug": "tai-tep-len-va-noi-dung-khong-tin-cay",
+  "id": 131,
+  "unit": "L007-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Giảm tải và bộ nhớ đệm là lợi ích phụ có thật",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao nên phục vụ tệp tải lên từ một tên miền riêng?' không giới hạn ở lý do bảo mật hay lý do chính, trong khi lời giải tự nhận hai phương án nhiễu (giảm tải, bộ nhớ đệm) là lợi ích có thật: người chọn chúng có lý do để cãi rằng mình đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Lý do bảo mật để phục vụ tệp tải lên từ tên miền riêng là gì?' hoặc viết lại hai nhiễu thành sai lầm thật (vd. 'để trình duyệt tự chặn tệp có mã độc').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].concepts[0].en",
+      "quote": "content sniffing",
+      "loai": "ky-thuat",
+      "vi_sao": "'Content sniffing' (MIME sniffing) trong bảo mật web thường chỉ hành vi TRÌNH DUYỆT tự đoán loại tệp bất chấp Content-Type - chính là rủi ro mà tiêu đề X-Content-Type-Options: nosniff dùng để chặn. Kiểm tra phía máy chủ bằng byte đầu thường gọi là magic bytes / file signature. Gắn nhãn này cho một biện pháp phòng thủ dễ làm người học hiểu ngược khi gặp 'nosniff'.",
+      "nguon": null,
+      "de_xuat": "Đổi en thành 'magic bytes / file signature'; nếu muốn, thêm một câu nhắc nosniff là lớp chặn trình duyệt tự đoán loại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Không bao giờ để nội dung tải lên được thực thi bởi máy chủ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài chỉ nói tới thực thi ở máy chủ; rủi ro phổ biến không kém là TRÌNH DUYỆT thực thi tệp HTML/SVG tải lên (stored XSS) khi nó được phục vụ cùng origin. Bài không nhắc Content-Type cố định, Content-Disposition: attachment hay nosniff - lớp phục vụ chỉ được nêu bằng 'tên miền riêng'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu/ý trong flow bước cuối: phục vụ với Content-Type do hệ thống đặt, nosniff, và attachment cho loại không phải ảnh; nêu SVG/HTML là ví dụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].concepts[3].def",
+      "quote": "Phục vụ từ tên miền khác để nội dung không chạm được cookie phiên của ứng dụng chính.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với một tên miền đăng ký riêng (kiểu googleusercontent.com), nhưng một tên miền con như uploads.example.com vẫn nhận cookie đặt với Domain=example.com và vẫn là same-site. Người học có thể chọn tên miền con và tưởng đã tách được phiên.",
+      "nguon": null,
+      "de_xuat": "Nói rõ 'tên miền đăng ký riêng, không phải tên miền con của ứng dụng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].starter",
+      "quote": "CHO_PHEP = {\"gif\": b\"GIF8\", \"pdf\": b\"%PDF\"}",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói về ảnh đại diện nhưng danh sách cho phép không có png; theo lời giải, một ảnh PNG thật cũng bị 'từ chối'. Bài tập vẫn đúng logic, nhưng ví dụ ngược với chính tính năng bài đang dạy và không cho thấy một tệp .png hợp lệ được nhận.",
+      "nguon": null,
+      "de_xuat": "Thêm \"png\": b\"\\x89PNG\" vào CHO_PHEP và một tệp PNG thật vào danh sách thử, cập nhật expectedOutput.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[2]",
+      "quote": "có thể chứa ký tự chuyển thư mục",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế path traversal chỉ được nêu ở bốn chỗ, chưa lần nào cho thấy (vd. tên '../../app/config.php' ghép vào đường dẫn lưu thì ghi ra ngoài thư mục). Tương tự, vì sao lưu trong webroot lại nguy hiểm (máy chủ chạy .php) chỉ được ngầm hiểu. Đây là lý do T2 dừng ở mức 2.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn với ví dụ tên tệp cụ thể và đường dẫn kết quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao chức năng tải ảnh đại diện lại đáng chú ý về bảo mật?",
+      "loai": "quiz",
+      "vi_sao": "Năm câu quiz đều là 'vì sao' nhắc lại câu trong bài, không câu nào áp dụng hay đọc mã, dù bài có bài tập Python xác định loại tệp. Câu này còn chép gần nguyên whyItMatters.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một câu đọc mã: cho hàm kiểm tra đuôi/chữ ký và hỏi tệp nào lọt qua (vd. 'avatar.php.png' hay một polyglot GIF chứa PHP).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Tệp tải lên là dữ liệu không tin cậy, và cả những thứ mô tả nó cũng vậy.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea ('Tệp tải lên là dữ liệu không tin cậy, và mọi thuộc tính đi kèm nó cũng vậy.'); flow ở sections[7] cũng lặp lại gần nguyên bốn dòng conceptTable ở sections[4], và heading 'Ba thứ đều là lời khai' -> list -> heading 'Bốn lớp xử lý' -> conceptTable là một chuỗi liệt kê thiếu đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm một góc nhìn mới (vd. mỗi lớp giả định lớp trước có thể thủng); thêm paragraph giữa list và conceptTable; heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy python3: avatar.png -> png, hoso.png -> png; trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput 5 dòng; muốn qua phải dùng dau_tep, không qua được bằng sửa vặt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu và lời giải của nó nói đúng giới hạn của kiểm tra theo nội dung (tệp vừa là ảnh vừa chứa mã) và kịch bản dẫn tới mã hoá lại ảnh là một lựa chọn thật.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng heading là nhãn và thân bài chủ yếu là list/bảng nên đọc như bản tóm tắt hơn là lời giải thích."
+}

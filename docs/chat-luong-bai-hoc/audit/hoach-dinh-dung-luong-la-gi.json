@@ -1,0 +1,131 @@
+{
+  "slug": "hoach-dinh-dung-luong-la-gi",
+  "id": 1213,
+  "unit": "L047-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].task",
+      "quote": "tính số ngày còn lại tới 100% từ chính mức dùng của nó",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy 'hạn' là ngày tài nguyên chật nhất chạm 100%, ngoại suy tuyến tính, mà không nói rằng trần dùng được nằm dưới 100%: gần bão hoà thì hàng đợi làm độ trễ tăng phi tuyến, và hồ kết nối cơ sở dữ liệu ở 100% nghĩa là yêu cầu bắt đầu chờ hoặc lỗi. Người học làm theo sẽ đặt hạn muộn nhất có thể và lên lịch mở rộng quá trễ; đà tăng cũng thường là kép chứ không cộng đều mỗi ngày. Không có câu nào báo trước đây là mô hình đơn giản hoá.",
+      "nguon": null,
+      "de_xuat": "Tính hạn tới một ngưỡng an toàn (ví dụ 70–80%, nói rõ là số minh hoạ) và trừ thời gian chuẩn bị (đặt hàng, thử, triển khai); thêm một câu nói giả định tăng tuyến tính chỉ đúng trong khoảng ngắn và trỏ sang bài về phi tuyến khi tải tăng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lựa chọn kia đều đúng và đều là lý do phụ.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao đội sở hữu dịch vụ nên làm việc này?' không giới hạn ('quan trọng nhất', 'không thay thế được'), trong khi lời giải tự nhận ba phương án nhiễu đều đúng. Người chọn 'hiểu kiến trúc' hay 'chịu trách nhiệm khi quá tải' trả lời đúng mà bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'Lý do nào KHÔNG bộ phận tập trung nào thay được…' hoặc viết lại ba nhiễu thành những lý do thật sự sai (ví dụ nhầm hoạch định dung lượng với giám sát).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lựa chọn kia đều là những phần của kết quả và đều không tự tạo ra hành động.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Kết quả của một lượt hoạch định dung lượng nên trông thế nào?' không giới hạn, và lời giải tự nhận báo cáo mức dùng, đề xuất số máy chủ và biểu đồ dự báo đều là phần của kết quả - tức cũng đúng. Phương án nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Phần nào của kết quả tạo ra hành động?' hoặc thay ba nhiễu bằng những sai lầm thật (chỉ nêu mức trung bình, chỉ nêu mức chịu tải tối đa không kèm thời gian).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Tìm tài nguyên chật nhất → đo đà tăng → ra một ngày cụ thể.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một callout, một comparison và một paragraph; cơ chế được nêu chứ không giải thích: không có đoạn nào dạy đo đà tăng thế nào (cửa sổ thời gian, giờ cao điểm hay trung bình ngày), vì sao trừ thời gian chuẩn bị, hay khi nào ngoại suy hỏng. Bước giữa của công thức không được dạy ở đâu ngoài bài tập.",
+      "nguon": null,
+      "de_xuat": "Thêm sau sections[4] hai paragraph nối nhau hoặc một flow có detail: lấy mức ở giờ cao điểm, đo độ dốc qua vài tuần, chia khoảng còn lại tới ngưỡng cho độ dốc, trừ thời gian chuẩn bị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đo cái gì",
+      "loai": "bien-tap",
+      "vi_sao": "Ba heading 'Câu hỏi có hai vế', 'Đo cái gì', 'Ai làm' là nhãn, không phải mệnh đề; đọc riêng các heading không ra mạch lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Ví dụ 'Tài nguyên chật nhất là trần, mức trung bình thì không', 'Chỉ đội sở hữu biết tải sắp đổi hình dạng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Không ai làm việc này thì nó vẫn được làm - bằng cách phản ứng lúc ba giờ sáng, với chi phí cao hơn nhiều và một sự cố kèm theo.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters gần trùng nguyên văn lead (sections[0]) và summary.keyIdea; quiz[3].explanation chép lại closing.lines[0]; realWorldExample.description lặp sections[6]; quiz[1].explanation lặp sections[4]. Cùng vài câu xuất hiện ở năm–sáu trường (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ câu ba giờ sáng ở một chỗ; viết lại keyIdea, closing và realWorldExample để mỗi trường thêm một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Đội sở hữu dịch vụ làm, không phải bộ phận riêng",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật mà là nhắc lại luận điểm của sections[6]; bài không có một trường hợp phần mềm cụ thể nào. Khẳng định 'không phải bộ phận riêng' cũng tuyệt đối hơn thực tế: nhiều tổ chức lớn có đội hoạch định dung lượng tập trung làm cùng đội dịch vụ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống cụ thể (ví dụ hồ kết nối cơ sở dữ liệu cạn trong đợt ra tính năng) và nói rõ mô hình phối hợp: đội trung tâm lo tổng hợp và mua sắm, đội sở hữu lo dự báo nhu cầu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Đây là lý do việc này không giao được cho một mô hình tự động",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mức: dự báo tự động vẫn dùng được cho phần tăng tự nhiên, cái nó thiếu là thông tin về thay đổi sản phẩm mà con người bổ sung vào. Đồng thời nhiễu 'Vì mức tăng trưởng của hệ thống không đều nên khó ngoại suy chính xác' cũng là một lý do có thật mà lời giải không phản bác.",
+      "nguon": null,
+      "de_xuat": "Viết 'mô hình tự động chỉ thấy quá khứ, nên cần đội sở hữu bổ sung kế hoạch sản phẩm'; nói rõ vì sao tăng trưởng không đều chưa phải lý do chính, hoặc thay nhiễu đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].starter",
+      "quote": "# TODO: dùng mức của chính tài nguyên",
+      "loai": "quiz",
+      "vi_sao": "Chú thích TODO và gợi ý thứ hai nói thẳng cách sửa (đổi trung_binh thành muc), nên bài tập chỉ còn là đổi một tên biến. Kỹ năng liên quan nhưng không cần hiểu để qua.",
+      "nguon": null,
+      "de_xuat": "Bỏ chú thích TODO; để người học tự viết công thức số ngày, hoặc thêm yêu cầu tính tới ngưỡng an toàn và trừ thời gian chuẩn bị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn cuối nghe cẩn thận",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ nếu thứ tự đổi.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Phương án chờ thêm số liệu bộ nhớ và băng thông…'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[7] exercise.starter", "ket_qua": "lech", "ghi_chu": "Chạy được, in 82/102/136/204 ngày thay vì 20/95/150/350 - trượt như mong muốn."},
+    {"where": "sections[7] exercise.solution", "ket_qua": "khop", "ghi_chu": "In đúng từng ký tự expectedOutput; trung bình 59,25% làm tròn 59%."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "do-nhay-va-phi-tuyen-khi-tai-tang", "noi_dung": "Bài 1289 dạy rằng gần bão hoà độ trễ tăng phi tuyến, ngoại suy tuyến tính luôn lạc quan và phải đặt ngưỡng trước điểm gãy; bài này tính hạn bằng ngoại suy tuyến tính tới 100% mà không nhắc ngưỡng."}
+  ],
+  "diem_manh": "Ý tài nguyên chật nhất quyết định trần được giữ nhất quán từ comparison qua bài tập, feynman (số khớp đầu ra bài tập) tới scenario có nhánh thông tin sản phẩm làm dời hạn.",
+  "giong_van": "Câu ngắn, rõ, giọng đồng nghiệp, nhưng thân bài mỏng, heading là nhãn và cùng vài câu lặp ở năm–sáu trường; số viết bằng chữ ('ba mươi phần trăm') và lẫn 'bộ xử lý'/'CPU' làm đọc hơi gượng."
+}

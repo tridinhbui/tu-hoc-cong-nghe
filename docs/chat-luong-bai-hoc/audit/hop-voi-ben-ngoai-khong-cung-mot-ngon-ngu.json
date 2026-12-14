@@ -1,0 +1,106 @@
+{
+  "slug": "hop-voi-ben-ngoai-khong-cung-mot-ngon-ngu",
+  "id": 2056,
+  "unit": "L087-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 4,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Câu cuối nghe như trách và làm người kia phòng thủ.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí. Thứ tự phương án quiz do balanceLessonQuizzes đảo lúc dựng; trong nguồn s32-d.ts phương án đúng đứng ở 0, trong lessons-data đứng ở 1. Câu 'Sao anh không nói đơn giản hơn...' hiện tình cờ vẫn ở cuối, nhưng chỉ cần cân bằng lại là 'câu cuối' trỏ sang phương án khác.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: \"Hỏi 'sao anh không nói đơn giản hơn' nghe như trách và làm người kia phòng thủ.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Hãy nghĩ tới lúc thợ sửa xe nói 'bạc đạn đã rơ, phải thay cùng bộ láp'.",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính của bài (phép so sánh sửa xe) nằm trong khối feynman, mà feynman hiển thị trong mục gập 'Học sâu hơn' — phần lớn người học không thấy. Thân bài hiển thị chỉ có một heading và hai paragraph ngắn.",
+      "nguon": null,
+      "de_xuat": "Đưa câu so sánh sửa xe vào lead (tối đa hai đoạn) hoặc vào paragraph đầu bằng thao tác làm giàu trong khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Trong họp - ghi nguyên văn cụm khó, hỏi: việc gì, ai làm, xong ngày nào.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list cuối chép lại gần nguyên bốn bước của flow ở sections[5] và cả diagram; ý 'việc, ngày và người' lặp ở whyItMatters, lead, feynman.oneLiner, summary.keyIdea, keyTakeaways[0] và closing[0].",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list này thành paragraph về sai lầm thường gặp (vd. hỏi 'ổn không?' chỉ nhận về 'ổn', im lặng không phải đồng ý) — thứ thân bài chưa có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Cách thoát là ba câu hỏi nhỏ, nói đi nói lại trong họp: việc cụ thể là gì, ai làm, xong ngày nào.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không giải thích vì sao câu hỏi có ô điền (ai/việc/ngày) buộc người trả lời cụ thể, hay vì sao nhắc lại bằng lời của mình bắt được hiểu lệch — các lý do này chỉ xuất hiện trong lời giải quiz và trong nút scenario.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này bằng một đoạn in đậm nêu cơ chế: câu hỏi đóng có chỗ điền, và lời nhắc lại là phép thử mà người nói có thể sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Hai tuần nữa xong, đúng như anh nói trong cuộc họp hôm nay, vì đó là cam kết của nhà thầu",
+      "loai": "quiz",
+      "vi_sao": "Gần trùng với phương án 'Ghi nguyên văn 'khoảng hai tuần', vì đó là điều họ đã cam kết' — hai nhiễu cùng một sai lầm (coi 'khoảng' là cam kết), nên câu bốn phương án thực chất còn ba ý.",
+      "nguon": null,
+      "de_xuat": "Thay một trong hai bằng sai lầm khác, vd. tự tính ngày từ hôm họp mà không hỏi mốc bắt đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Ngày xong cụ thể, tên người làm và điều bạn cần chuẩn bị",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi nói về ghi chú của chị Mai nhưng phương án đổi sang 'bạn'.",
+      "nguon": null,
+      "de_xuat": "Viết 'điều chị cần chuẩn bị'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s3.text",
+      "quote": "Kiểm tra điện thứ Năm, nhưng trát thì phải chờ thêm hai ngày cho khô.",
+      "loai": "ky-thuat",
+      "vi_sao": "Không rõ cái gì phải khô trước khi trát (vữa chèn ống?) — chi tiết thi công nêu không đủ điều kiện, dù chỉ là minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Nói rõ 'chờ vữa chèn ống khô thêm hai ngày rồi mới trát'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; tệp JSON hợp lệ qua python3 -m json.tool."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario cho thấy đúng cơ chế: lời nhắc lại ở nút s3 làm lộ một hiểu lệch (chờ khô hai ngày) mà câu hỏi ban đầu không bắt được.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ đời thường; nhưng chỉ một heading, ý 'việc, ngày và người' lặp ở gần như mọi trường."
+}

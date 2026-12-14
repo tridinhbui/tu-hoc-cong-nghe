@@ -1,0 +1,145 @@
+{
+  "slug": "video-ngan-tu-kich-ban-mot-phut",
+  "id": 2333,
+  "unit": "L115-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].segments[5].text",
+      "quote": "Cảnh 6 (8 giây): Nếu có thắc mắc, liên hệ phòng nhân sự để được hỗ trợ.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài yêu cầu \"Đánh dấu những đoạn AI tự thêm\" và chỉ đưa ba ý; cảnh 6 (và phần \"đăng nhập bằng tài khoản công ty\" ở cảnh 1) cũng là AI tự thêm nhưng không gắn error. SpotErrorLab chỉ cho tối đa 1 đánh dấu thừa, nên người làm đúng theo đề và đánh cả hai đoạn này bị chấm trượt.",
+      "nguon": null,
+      "de_xuat": "Đổi đề thành \"Đánh dấu những khẳng định AI tự thêm mà quy trình không có\", hoặc viết cảnh 6 thành một câu có trong ý người dùng đưa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Càng nhiều cảnh thì mỗi cảnh càng ngắn, nhưng thêm cảnh cũng thêm thời lượng nếu mỗi cảnh không ngắn theo.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn dạy duy nhất của bài gần như vòng tròn và không nói cách ước số giây cho một cảnh (lời dẫn bao nhiêu chữ thì đọc hết bao nhiêu giây, chữ phụ cần mấy giây để đọc). Mọi phép tính trong bài lấy số giây mỗi cảnh làm đầu vào cho sẵn, nên người học không biết lấy con số đó từ đâu khi làm thật.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading: ước giây từ độ dài lời dẫn (tốc độ đọc xấp xỉ, có ghi là ước lượng) và thời gian tối thiểu để đọc một dòng chữ phụ, rồi mới sang chart.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một phút là bao nhiêu cảnh?",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; sau nó là chuỗi chart → flow → comparison → callout không có đoạn nối. Đọc riêng heading không ra được dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho phần \"vì sao sửa chữ rẻ hơn sửa video\" và phần \"AI nháp, bạn đối chiếu\", mỗi phần có một paragraph nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options",
+      "quote": "Kịch bản bắt buộc phải có thì công cụ mới cho xuất file",
+      "loai": "quiz",
+      "vi_sao": "Hai trong ba phương án nhiễu của câu này (cùng \"Có kịch bản thì công cụ dựng chạy nhanh hơn rất nhiều\") không phải sai lầm người học thật sự mắc, bị loại ngay; câu còn lại thành chọn giữa hai (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, ví dụ \"Để AI có đủ dữ liệu tự dựng video mà không cần duyệt\" hoặc \"Để quay một lần là đủ, khỏi cần cộng thời lượng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options",
+      "quote": "Tin các đoạn quảng cáo của hãng vì công cụ nào cũng làm được mọi thứ họ nêu ra",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu kiểu rơm, không ai bảo vệ câu này; câu hỏi còn lại dễ đoán.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thành một sai lầm có thật, ví dụ dựa vào video hướng dẫn cũ trên mạng về phiên bản trước của công cụ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Kịch bản trước, cộng thời lượng, rồi mới dựng.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại tiêu đề, keyTakeaways[0] và summary.keyIdea, không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Cho closing nói một hệ quả: ví dụ con số tổng thời lượng là thứ sếp duyệt được trước khi bạn tốn công dựng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.text",
+      "quote": "Bạn cần rút 15 giây. Có ba cách.",
+      "loai": "bien-tap",
+      "vi_sao": "Nút này chỉ có hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Có hai cách\" hoặc thêm lựa chọn thứ ba.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].segments[4].error",
+      "quote": "số ngày thật phụ thuộc hợp đồng và quy định công ty, cần hỏi bộ phận nhân sự",
+      "loai": "ky-thuat",
+      "vi_sao": "Bỏ sót sàn luật định: Bộ luật Lao động 2019 (Điều 113) quy định tối thiểu 12 ngày phép năm với điều kiện bình thường, 14/16 ngày với một số nhóm. Ghi chú không sai nhưng nói như thể chỉ có hợp đồng quyết định.",
+      "nguon": null,
+      "de_xuat": "Thêm \"(luật có mức tối thiểu, công ty có thể cho nhiều hơn)\" hoặc bỏ phần giải thích, chỉ giữ \"không có trong ý bạn đưa\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Một video một phút gồm 8 cảnh, mỗi cảnh 8 giây, cộng một đoạn mở 4 giây.",
+      "loai": "bien-tap",
+      "vi_sao": "Tiền đề gọi là \"video một phút\" trong khi đáp án là 68 giây; nên nói \"video định làm trong một phút\".",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Kịch bản cho video mục tiêu một phút gồm…\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[0].options",
+      "ket_qua": "khop",
+      "ghi_chu": "8×8=64, 8×8+4=68, 9×8=72, 8×7,5=60 đều đúng con số ghi cạnh."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "6×12=72, +10=82, 6×10=60, 72+5=77; vượt 22 giây đúng như lời giải."
+    },
+    {
+      "where": "sections[9].nodes.s1",
+      "ket_qua": "khop",
+      "ghi_chu": "7×10+5=75, vượt 15 giây."
+    },
+    {
+      "where": "sections[4] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "x*sec+frame ở mọi đầu thanh trượt cho 3..190, không NaN/Infinity."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Mỗi nhân viên được nghỉ tối đa 14 ngày phép mỗi năm. / số ngày thật phụ thuộc hợp đồng và quy định công ty — kiểm mức phép năm tối thiểu theo Bộ luật Lao động hiện hành (Điều 113 BLLĐ 2019: 12/14/16 ngày) còn hiệu lực ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Các phép cộng thời lượng có nhiễu mang đúng phép tính sai, và chart có tham số khớp với quiz nên người học tự thấy khi nào vượt 60 giây.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ công sở rõ; nhưng thân bài mỏng, một heading, ý \"kịch bản trước\" lặp ở hầu hết sáu trường."
+}

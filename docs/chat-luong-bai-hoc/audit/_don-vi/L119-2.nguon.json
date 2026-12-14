@@ -1,0 +1,29 @@
+{
+  "unit": "L119-2",
+  "claims": [
+    {
+      "slug": "tro-ly-dung-chung-tai-lieu-nhay-cam-nam-o-dau",
+      "where": "keyTakeaways[0] (lặp lại ý ở explanation của openingQuestion)",
+      "quote": "Trợ lý dùng chung trả lời bất kỳ ai hỏi; nó không biết ai có quyền xem gì.",
+      "claim": "Trợ lý dùng chung không phân biệt quyền xem của người hỏi; liệu các trợ lý doanh nghiệp đọc tài liệu qua kết nối có lọc theo quyền từng người không.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+          "trich": "Copilot only surfaces organizational data to which individual users have at least view permissions."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+          "trich": "Data from Graph connectors can be returned ... if the user has permission"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/8843948-knowledge-in-gpts",
+          "trich": "source material to use during a conversation"
+        }
+      ],
+      "de_xuat": "Giới hạn câu vào tệp tải lên làm tài liệu nền, ví dụ: \"Tài liệu bạn tải lên làm tài liệu nền cho trợ lý dùng chung thì ai dùng trợ lý cũng hỏi ra được; trợ lý không xét người hỏi có quyền xem tệp đó không.\" Có thể thêm một câu phân biệt: trợ lý đọc tài liệu qua kết nối với kho công ty (vd. Microsoft 365 Copilot) thường lọc theo quyền của từng người, nhưng tệp tải thẳng vào kho nền thì không.",
+      "ghi_chu": "Trong ngữ cảnh bài (tải bảng lương làm tài liệu nền) ý chính đúng: tệp knowledge của trợ lý dùng chung được dùng cho mọi người dùng trợ lý. Nhưng câu takeaway phát biểu chung cho mọi trợ lý dùng chung là sai với loại đọc qua kết nối: tài liệu chính thức Microsoft (cập nhật 2026-11-04) nói Copilot chỉ hiện dữ liệu người dùng có quyền xem và Semantic Index tôn trọng ranh giới quyền theo danh tính. Trang OpenAI về knowledge trong GPTs không nói rõ ai tải/xem được tệp, chỉ cho biết nội dung tệp được dùng và có thể trích trong hội thoại. Hạn mức tìm kiếm web của lượt này đã hết nên không tra thêm ChatGPT Enterprise connectors, Gemini Gems, Claude Projects; kết luận dựa trên tài liệu Microsoft đã mở trực tiếp. Người học làm theo câu hiện tại sẽ thận trọng quá mức chứ không bị hại, nên Medium."
+    }
+  ]
+}

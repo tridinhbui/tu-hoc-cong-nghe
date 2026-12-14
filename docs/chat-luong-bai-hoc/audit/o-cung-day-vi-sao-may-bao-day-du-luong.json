@@ -1,0 +1,124 @@
+{
+  "slug": "o-cung-day-vi-sao-may-bao-day-du-luong",
+  "id": 2721,
+  "unit": "L154-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "176 video (= (256 − 80) ÷ 1)",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng ngắn hơn nửa so với ba nhiễu (28 ký tự so với 57-60) vì chỉ nhiễu mang lời chú thích lỗi; ngoài ra openingOptions và practicePrompt cũng có đáp án đúng là phương án ngắn nhất duy nhất. Ngoài luật 6 (±20%) và lặp lại đúng mẹo 'loại phương án dài'.",
+      "nguon": null,
+      "de_xuat": "Kéo dài các nhiễu ít hơn hoặc thêm chú thích cùng cỡ cho đáp án đúng ('176 video (= (256 − 80) ÷ 1, trừ phần đã chiếm rồi chia)'); ở practicePrompt/opening, viết dài nhiễu ngắn nhất thay vì cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Dung lượng được tính bằng GB. Một tệp Word thường chỉ vài trăm KB, còn một video họp có thể vài GB: gấp hàng nghìn lần.",
+      "loai": "su-pham",
+      "vi_sao": "So KB với GB mà bài chưa từng nói 1 GB ≈ 1.000 MB ≈ 1.000.000 KB, nên với người học mức 'Dễ' câu 'gấp hàng nghìn lần' là khẳng định phải tin. Cơ chế 'xoá vào thùng rác chưa trả chỗ' cũng chỉ được nêu (list, quiz) chứ không giải thích vì sao (tệp chỉ được dời chỗ, vẫn chiếm ổ cho tới khi dọn).",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph: thêm bậc đơn vị KB → MB → GB và một câu về việc xoá chỉ là dời tệp vào thùng rác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Một video hoặc bản ghi họp thường nặng gấp hàng trăm lần một tệp Word",
+      "loai": "bien-tap",
+      "vi_sao": "Mâu thuẫn trong bài: sections[3] nói 'gấp hàng nghìn lần'. Với vài trăm KB so với vài GB thì tỷ lệ là cỡ 10.000 lần (đã tính: 3 GB ÷ 300 KB = 10.000), nên 'hàng nghìn' đúng hơn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'gấp hàng nghìn lần' cho khớp sections[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Mở phần xem dung lượng ổ trên máy bạn (hoặc thư mục Tải về và Video).",
+      "loai": "su-pham",
+      "vi_sao": "Không nêu tên hay đường đi tới công cụ xem dung lượng (Windows: Settings > System > Storage; macOS: System Settings > General > Storage). Cả diagram, summary.action và scenario đều dựa vào bước này.",
+      "nguon": null,
+      "de_xuat": "Ghi đường đi cụ thể cho hai hệ điều hành trong paragraph hoặc callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.label",
+      "quote": "Thường dọn được sau khi kiểm",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[6]) rồi comparison (sections[7]) đứng liền nhau không có đoạn nối - vi phạm luật hình dạng 1; comparison nhắc lại phần lớn nội dung list. Heading 'Cái gì thường chiếm chỗ' và 'Bốn nhóm cần kiểm tra trước khi xoá' là nhãn, không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 comparison thành paragraph nói tiêu chí 'còn bản khác không' quyết định dọn hay giữ; đổi heading thành mệnh đề, ví dụ 'Vài video nặng hơn cả vạn văn bản'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Đầy ổ là lúc kiểm kê: nhóm nào nặng, còn bản khác không, rồi mới xoá.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn feynman.oneLiner ('Đầy ổ là lúc kiểm kê: xem cái gì nặng, cái gì đã có bản khác, rồi mới dọn.') và summary.keyIdea; 'lập danh sách trước, xoá sau' lặp ở subtitle và lead.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ quy tắc hai bản là thứ biến một lần dọn ổ thành việc không rủi ro.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "còn nén chỉ giảm bớt chứ không giải phóng 5 GB trống và không phải lúc nào cũng đủ",
+      "loai": "ky-thuat",
+      "vi_sao": "Bỏ qua lý do thật: nén tạo thêm một tệp zip trong khi bản gốc vẫn còn, nên lúc nén cần thêm chỗ trống; còn video và nhiều tệp đã nén sẵn thì gần như không nhỏ đi.",
+      "nguon": null,
+      "de_xuat": "Viết: 'nén tạo thêm một bản zip bên cạnh bản gốc nên lúc đầu còn tốn thêm chỗ, và video gần như không nén nhỏ được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Email đã gửi vì mỗi thư đều được lưu nguyên trong máy",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: với Outlook trên Windows, tệp dữ liệu ngoại tuyến (.ost) chứa cả thư và tệp đính kèm có thể lên hàng chục GB ở người đi làm. Đáp án video vẫn là câu tốt hơn với chữ 'thường', nên không phải lỗi khoá.",
+      "nguon": null,
+      "de_xuat": "Đổi lý do của nhiễu thành nhầm lẫn rõ ràng hơn, hoặc nhắc trong explanation rằng hộp thư ngoại tuyến có thể lớn nhưng hiếm khi bằng video.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính max(0, disk - base - x * vid) ở mọi tổ hợp biên của thanh trượt (disk 128/1024, base 20/120, vid 0.2/3, x 0/300): giá trị trong [0, 1004], không NaN/Infinity."
+    },
+    {
+      "where": "quiz[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "256 − 80 = 176; 256 + 80 = 336; 256 ÷ 1 = 256; 80 ÷ 1 = 80 - mọi con số ghi cạnh phương án đều đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nếu ổ còn trống dưới 15% thì nên dọn sớm - ngưỡng 15% là quy tắc kinh nghiệm hay khuyến nghị của nhà sản xuất hệ điều hành?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình 'kiểm kê → còn bản khác không → chép, mở thử → mới xoá' được nhất quán từ diagram, scenario tới quiz, và câu tính 176 video có nhiễu mang đúng phép tính sai.",
+  "giong_van": "Giọng gần gũi, tình huống 4 giờ chiều có thật; nhưng heading là nhãn, list và comparison liền nhau, và closing chép lại oneLiner."
+}

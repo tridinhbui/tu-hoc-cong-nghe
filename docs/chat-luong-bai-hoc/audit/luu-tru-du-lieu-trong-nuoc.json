@@ -1,0 +1,126 @@
+{
+  "slug": "luu-tru-du-lieu-trong-nuoc",
+  "id": 1446,
+  "unit": "L061-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Yêu cầu lưu trữ trong nước gắn với danh mục nhóm dịch vụ cụ thể, và với doanh nghiệp nước ngoài thì còn kèm điều kiện",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo Điều 26 Nghị định 53/2022, danh mục lĩnh vực (viễn thông, lưu trữ chia sẻ dữ liệu, thương mại điện tử, thanh toán, mạng xã hội, trò chơi...) và điều kiện có văn bản yêu cầu áp cho doanh nghiệp NƯỚC NGOÀI; doanh nghiệp trong nước cung cấp dịch vụ trên mạng có thu dữ liệu người dùng Việt Nam thì phải lưu tại Việt Nam, không giới hạn theo danh mục. Thông điệp chính của bài ('với nhiều đội, câu trả lời là không') có thể dẫn một đội Việt Nam tới quyết định hạ tầng sai.",
+      "nguon": null,
+      "de_xuat": "Tách rõ hai trường hợp doanh nghiệp trong nước / nước ngoài theo văn bản hiện hành; sửa openingQuestion, explanation, realWorldExample, feynman hàng 4 và practicePrompt cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "phần thật sự cần xử lý chỉ là một thoả thuận chuyển dữ liệu với nhà cung cấp",
+      "loai": "ky-thuat",
+      "vi_sao": "Chuyển dữ liệu cá nhân ra nước ngoài theo khung Việt Nam cần hồ sơ đánh giá tác động chuyển dữ liệu ra nước ngoài gửi cơ quan có thẩm quyền, không chỉ một thoả thuận với nhà cung cấp; ví dụ quá đơn giản hoá đúng chỗ người học sẽ hành động.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'phần cần xử lý là hồ sơ chuyển dữ liệu ra nước ngoài - bài sau'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Có, vì bản sao lưu cũng là nơi dữ liệu đang nằm",
+      "loai": "ky-thuat",
+      "vi_sao": "Yêu cầu là lưu trữ dữ liệu tại Việt Nam; việc giữ thêm một bản ở nước ngoài là câu hỏi chuyển dữ liệu ra ngoài, đúng phân biệt mà conceptTable của chính bài dạy. Exercise và scenario coi mọi bản ở ngoài là vi phạm lưu trữ trong nước mà không nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: hệ thống phải có dữ liệu lưu tại Việt Nam, còn bản sao lưu ở nước ngoài thì kéo theo nghĩa vụ chuyển dữ liệu ra ngoài.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Nghị định 53/2022 hướng dẫn Luật An ninh mạng đặt yêu cầu lưu trữ dữ liệu tại Việt Nam",
+      "loai": "thoi-diem",
+      "vi_sao": "Không chắc Nghị định 53/2022 và Luật An ninh mạng 2018 còn là căn cứ hiện hành ở 2026-11 (có thể đã có luật an ninh mạng mới); bài cũng không nêu thời hạn lưu tối thiểu.",
+      "nguon": null,
+      "de_xuat": "Tra văn bản hiện hành và ghi số hiệu/ngày hiệu lực.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3]",
+      "quote": "Vùng đặt máy chủ ảnh hưởng thế nào tới trải nghiệm người dùng?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nói gì về độ trễ; câu dựa vào Chặng 7 và lạc khỏi trọng tâm pháp lý của bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng nội dung bài, hoặc thêm một câu về độ trễ vào thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Thiết kế để chuyển vùng được, thay vì đoán trước một phương án cố định",
+      "loai": "quiz",
+      "vi_sao": "Ý 'giữ chi phí đổi ý thấp' chỉ có ở application, không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph/heading trong thân bài về tách cấu hình vùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Bản sao lưu có thuộc phạm vi yêu cầu lưu trữ không?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hay dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: đoạn mã starter (lọc theo trong_so_do) in ra bao nhiêu tài nguyên ngoài vùng, và vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Phạm vi hẹp hơn tin đồn",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất; phần ba khái niệm, bản sao lưu, chuyển vùng không có heading lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng bước lập luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in 'Ngoài vùng cho phép: 0' - starter trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput (2 mục: sao-luu-dem eu-west, nhat-ky-giam-sat us-east). Sửa là bỏ một điều kiện, dễ nhưng gắn đúng ý bài."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Yêu cầu lưu trữ trong nước gắn với danh mục nhóm dịch vụ cụ thể, và với doanh nghiệp nước ngoài thì còn kèm điều kiện về yêu cầu bằng văn bản từ cơ quan có thẩm quyền — danh mục lĩnh vực ở Điều 26 Nghị định 53/2022 áp cho doanh nghiệp nước ngoài hay cả doanh nghiệp trong nước?",
+    "Nghị định 53/2022 hướng dẫn Luật An ninh mạng đặt yêu cầu lưu trữ dữ liệu tại Việt Nam — văn bản này còn hiệu lực ở tháng 11/2026 không, hay đã có luật an ninh mạng mới thay?",
+    "phần thật sự cần xử lý chỉ là một thoả thuận chuyển dữ liệu với nhà cung cấp — chuyển dữ liệu cá nhân ra nước ngoài theo luật hiện hành cần những hồ sơ gì?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách lưu trữ trong nước, chuyển dữ liệu ra ngoài và chủ quyền dữ liệu thành ba bài toán khác nhau, có feynman và exercise kiểm kê bản sao lưu.",
+  "giong_van": "Rõ, tự nhiên, ví von thùng hàng dễ hiểu; nhưng khẳng định pháp lý trung tâm quá gọn và có thể sai cho doanh nghiệp trong nước."
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "bien-tap-viet-lai-cung-y-cho-tung-doi-tuong",
+  "id": 2203,
+  "unit": "L102-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Bạn xác nhận tham dự trước 17 giờ thứ Tư.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là câu trả lời 'đạt' khi người học chọn đủ ba phần tốt, trong đó phần giới hạn dặn 'chỗ nào thiếu thông tin thì ghi [cần bổ sung]' và sự thật cố định chỉ có thứ Sáu 9 giờ, Hội trường A, lý do. Hạn xác nhận 17 giờ thứ Tư không có trong lời nhờ: bản mẫu lý tưởng tự đặt hạn chót, đúng lỗi mà bài này (sự thật cố định) và bài kế tiếp (aiLab và quiz[3] của bien-tap-du-an-nho-mau-email-noi-bo-mot-trang: 'không tự đặt hạn') dạy người học phải bắt.",
+      "nguon": null,
+      "de_xuat": "Đổi câu thành 'Bạn xác nhận tham dự trước [cần bổ sung].' hoặc thêm hạn xác nhận vào phần sự thật cố định của task.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết ba dòng sự thật cố định: gì, khi nào, ở đâu.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước chép lại gần nguyên văn flow ở sections[4] (viết sự thật cố định, ghi từng nhóm, cấm cam kết, đối chiếu), và cùng ý ấy còn ở diagram, keyTakeaways, summary.formula. Một ý xuất hiện năm lần.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói hệ quả: vì sao bước đối chiếu phải làm sau cùng, khi nào cần người duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 4 - Đối chiếu cả ba bản với ba dòng sự thật rồi mới gửi.",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[9]) đứng liền closing (sections[10]) mà không có paragraph nối: vi phạm luật hình dạng 1 (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Chèn paragraph nối hoặc bỏ list trùng flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao một bản chung không đủ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần sau (flow, aiLab, comparison, callout, scenario, list) không có heading nào nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow và trước callout, ví dụ 'AI tự điền chỗ trống bằng điều nó đoán' và 'Cam kết là việc của người có quyền, không phải của AI'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Khi không có sự thật cố định trong lời nhờ, AI tự điền chỗ trống bằng điều nó đoán, và mỗi bản đoán một kiểu.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế duy nhất của bài (vì sao AI làm lệch giờ/phòng hay thêm đền bù) chỉ được nêu ở practicePrompt và trong feedback aiLab; thân bài không giải thích vì sao mô hình điền chỗ trống bằng nội dung nghe hợp lý, nên T2 dừng ở mức nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading đầu: mô hình viết câu nghe tự nhiên nhất, nên chỗ trống được lấp bằng chi tiết hợp lý chứ không bỏ trống; mỗi bản sinh riêng nên mỗi bản lấp một kiểu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Viết cho nhiều đối tượng đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh trực giác (kể chuyện cho bà, bạn thân, sếp) nằm trong khối feynman, bị gập vào 'Học sâu hơn' ở cuối trang; phần lớn người học không thấy trực giác mà subtitle hứa.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu trực giác vào lead hoặc paragraph đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "xác nhận lại mặt",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm từ không tự nhiên/thiếu chữ, ý là 'xác nhận có mặt'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'xác nhận có mặt'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một trợ lý điều hành phải báo dời buổi họp quý.",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn 'Tình huống minh hoạ' đã nằm ở company rồi lặp lại ở đầu description; ví dụ cũng trùng gần nguyên tình huống whyItMatters và aiLab, không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Bỏ tiền tố lặp, đổi ví dụ sang một tin khác (đổi quy trình, nhắc hạn) để người học thấy cách áp sang tình huống thứ hai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toan-bai",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; tệp JSON qua python3 -m json.tool; đã lần từng nhánh scenario (không ngõ cụt, không vòng)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bien-tap-du-an-nho-mau-email-noi-bo-mot-trang",
+      "noi_dung": "Bài kế tiếp đánh dấu 'AI tự đặt hạn' là lỗi cần bắt (aiLab segment 'Hạn nộp là 17 giờ thứ Sáu tuần này.' và quiz[3]), trong khi câu trả lời đạt của aiLab bài này tự thêm 'trước 17 giờ thứ Tư' không có trong lời nhờ."
+    }
+  ],
+  "diem_manh": "Nguyên tắc 'sự thật đứng yên, cách nói đổi' được giữ nhất quán qua aiLab, scenario và quiz, với các nhánh sai (đền bù, quà xin lỗi, giờ lệch) là sai lầm thật khi nhờ AI viết.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng ý lặp dày giữa whyItMatters, explanation, flow, list, keyTakeaways và summary, và bài gần như không có heading nên đọc như chuỗi khối hơn là một lập luận."
+}

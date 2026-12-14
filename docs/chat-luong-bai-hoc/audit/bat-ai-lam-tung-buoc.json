@@ -1,0 +1,159 @@
+{
+  "slug": "bat-ai-lam-tung-buoc",
+  "id": 1271,
+  "unit": "L058-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì việc rà soát dễ hơn việc tạo ra lời giải nên tỷ lệ đúng cao hơn hẳn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này nói đúng điều mà chính explanation của câu (\"rà một văn bản cụ thể đang nằm trước mắt dễ hơn nhiều so với sinh ra một lời giải đúng\") và keyTakeaways[4] khẳng định. Người hiểu bài chọn nó bị chấm sai rồi đọc lời giải bảo vệ đúng câu mình chọn.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm thật, ví dụ \"Vì lần rà thứ hai được chấm bởi một mô hình khác, độc lập với lần sinh\"; hoặc sửa explanation để phân biệt rõ hai ý.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Hỏi lại toàn bộ lời giải một lần nữa và xem phần nào thay đổi giữa hai lần",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn (\"Cách nào giúp phát hiện...\"), và explanation tự nhận \"Hỏi lại cả lời giải cũng là kỹ thuật tốt\". So khớp nhiều lần lấy mẫu là một cách phát hiện bất định được dùng thật. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Cách nào rẻ nhất trong một lượt...\" hoặc thay nhiễu bằng một cách thật sự không phát hiện được bất định.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì viết mã theo một kế hoạch có sẵn thì ít lỗi hơn so với viết trực tiếp",
+      "loai": "quiz",
+      "vi_sao": "Đây chính là cơ chế chính của bài (callout sections[2]: những gì đã sinh ra trở thành ngữ cảnh, nên bước sau dựa trên thứ cụ thể và đúng hơn). Người đọc kỹ callout có lý do để chọn phương án này; explanation không giải thích vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật (ví dụ \"Vì mô hình chỉ viết mã đúng khi có danh sách bước\") hoặc để explanation nói rõ vì sao lợi ích ở câu này là bắt hiểu nhầm, không phải giảm lỗi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "hai bước sai có thể triệt tiêu nhau và cho ra một kết quả trông đúng",
+      "loai": "su-pham",
+      "vi_sao": "quiz[2] hỏi vì sao kiểm bước trung gian; ý \"kết quả cuối trông hợp lý vẫn có thể đến từ một bước giữa sai\" chỉ xuất hiện ở closing (và summary/keyTakeaways), thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào paragraph sections[3] kèm một ví dụ cụ thể hai lỗi bù nhau (ví dụ lọc sai rồi chia sai mẫu số).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Vì trình bày dài hơn nên mô hình có nhiều thời gian xử lý hơn trước khi trả lời",
+      "loai": "quiz",
+      "vi_sao": "Một phần lời giải thích phổ biến cho chain-of-thought là thêm token thì thêm lượt tính tuần tự; nhiễu này vì vậy đúng một phần, và explanation không bác nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong explanation: thêm tính toán chỉ giúp khi các token đó chứa bước trung gian có nghĩa; hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].parts[2].options[2].feedback",
+      "quote": "Trong cuộc trò chuyện nó không chạy được mã của bạn.",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định tuyệt đối: nhiều trợ lý có công cụ chạy mã, và các agent lập trình chạy lệnh, kiểm thử trên máy người dùng. Ý đúng là: nếu không có công cụ chạy mã thì kết quả báo về có thể là bịa.",
+      "nguon": null,
+      "de_xuat": "Viết có điều kiện: \"Nếu công cụ không thực sự chạy mã, kết quả nó báo có thể là điều nó viết ra cho hợp lý; nếu có chạy, hãy xem nhật ký chạy\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Một câu thêm vào cuối yêu cầu, và chất lượng đổi rõ với việc nhiều bước.",
+      "loai": "thoi-diem",
+      "vi_sao": "Với các mô hình suy luận (có bước suy nghĩ nội bộ), câu \"làm từng bước\" thêm ít hiệu quả; bài không nói giới hạn này. Phần còn giá trị là xin kế hoạch để NGƯỜI kiểm, không phải để mô hình đúng hơn.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph \"khi nào kỹ thuật này yếu đi\": mô hình suy luận, việc một bước; giữ trọng tâm vào kiểm chứng được.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Yêu cầu tự rà lại có tác dụng vì rà một văn bản cụ thể dễ hơn tự sinh lời giải.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tự sửa lỗi nội tại (không có phản hồi từ ngoài như kết quả chạy, kiểm thử) cho kết quả không ổn định, có khi làm câu đúng thành sai. Bài có lưu ý \"không thay được việc bạn tự kiểm\" nhưng keyTakeaway khẳng định không điều kiện.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: tự rà hiệu quả nhất khi có thứ để đối chiếu (kế hoạch, đầu ra chạy thật, tài liệu); không có thì chỉ lọc lỗi bề mặt.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "thêm một câu vào cuối yêu cầu",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói tới \"một câu\" nhưng không lúc nào cho thấy câu đó, cũng không có một cặp yêu cầu - câu trả lời trước/sau thật; aiLab chỉ có ba lựa chọn rời.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code language text (đặt sau aiLab hoặc thay paragraph) cho thấy câu yêu cầu nguyên văn và đoạn kế hoạch bốn bước nó trả về.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Sửa một hiểu nhầm ở mức kế hoạch tốn một câu; sửa nó ở mức mã tốn cả vòng đọc và mô tả lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp gần nguyên văn ở list, practicePrompt.explanation, quiz[1].explanation, keyTakeaways[2] và feedback aiLab; \"chỉ thêm chữ để đọc mà không thêm độ đúng\" lặp ở comparison, quiz[0].explanation, keyTakeaways[1].",
+      "nguon": null,
+      "de_xuat": "Giữ một lần trong thân bài, các trường khác thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Dùng khi nào",
+      "loai": "su-pham",
+      "vi_sao": "Ba heading \"Vì sao nó có tác dụng\" / \"Dùng khi nào\" / \"Ba biến thể đáng dùng\" là nhãn, đọc riêng không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, ví dụ \"Việc một bước thì phần trình bày chỉ là chữ thêm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].steps[1].detail",
+      "quote": "giữ lại bản ghi có trạng thái khác huy với chữ thường",
+      "loai": "bien-tap",
+      "vi_sao": "Giá trị dữ liệu \"huy\"/\"Huy\" viết trần không dấu, không ngoặc, đọc như lỗi chính tả.",
+      "nguon": null,
+      "de_xuat": "Đặt giá trị trong ngoặc kép: \"huy\" và \"Huy\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Trong cuộc trò chuyện nó không chạy được mã của bạn. — các trợ lý/agent ở 2026-11 có công cụ chạy mã không; cần viết có điều kiện?",
+    "Một câu thêm vào cuối yêu cầu, và chất lượng đổi rõ với việc nhiều bước. — còn đúng với mô hình suy luận hiện hành không, hướng dẫn của nhà cung cấp nói gì?",
+    "Yêu cầu tự rà lại có tác dụng vì rà một văn bản cụ thể dễ hơn tự sinh lời giải. — nghiên cứu về tự sửa lỗi nội tại của LLM (không phản hồi ngoài) kết luận thế nào?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab và flow bám một ví dụ đơn hàng cụ thể, cho thấy dừng lại đúng ở bước lọc sai.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng heading là nhãn và cùng vài câu lặp lại ở năm sáu trường."
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "tu-dien-khoa-va-gia-tri",
+  "id": 9,
+  "unit": "L001-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Cái giá là mất khả năng kiểm soát thứ tự, và tốn bộ nhớ hơn danh sách cùng kích thước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy bằng Python, mà từ Python 3.7 dict được ngôn ngữ bảo đảm giữ thứ tự chèn (Map của JavaScript cũng vậy). Chính exercise sections[11] có expectedOutput 'cà phê 3 / trà 2 / bánh 1' phụ thuộc vào thứ tự chèn đó. Câu 'mất khả năng kiểm soát thứ tự' lặp ở explanation câu mở đầu ('không giữ thứ tự theo cách bạn kiểm soát được') và quiz[0].explanation, khiến người học tin dict không có thứ tự rồi viết thêm mã thừa hoặc bối rối khi đầu ra luôn ổn định.",
+      "nguon": null,
+      "de_xuat": "Nói đúng điều kiện: 'Từ điển Python giữ thứ tự bạn thêm khoá vào, nhưng không truy cập theo vị trí và không tự sắp xếp; cái giá thật là tốn bộ nhớ hơn.' Sửa cả ba chỗ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.bat-dau.text",
+      "quote": "Báo cáo cuối tháng ra 480 khách, nhưng hệ thống kế toán đếm được 512.",
+      "loai": "su-pham",
+      "vi_sao": "Tình huống tự mâu thuẫn: nút kiem-khoa cho thấy 512 là số dòng đơn và chỉ có 480 mã khách khác nhau, nên báo cáo 480 khách là đúng; thứ bị mất là đơn (giá trị bị ghi đè), không phải khách. Nút kết quả tốt vẫn ra 480 khoá. Tiêu đề 'Báo cáo thiếu mất vài khách hàng' và câu mở dạy sai hệ quả của ghi đè khoá.",
+      "nguon": null,
+      "de_xuat": "Đổi triệu chứng thành số đơn/doanh thu: 'Báo cáo cộng ra 480 đơn, kế toán ghi 512 đơn', và đổi tiêu đề thành 'Báo cáo thiếu mất 32 đơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Từ điển đưa khoá qua một hàm băm để tính thẳng ra vị trí lưu giá trị, thay vì so sánh lần lượt từng khoá.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chính của bài (vì sao tra gần như không đổi) chỉ được nêu một câu với thuật ngữ 'hàm băm' chưa dạy; không có ví dụ khoá → số → ô, không nhắc khoá phải bất biến/băm được (Python báo TypeError khi dùng list làm khoá). Quiz[0] hỏi đúng cơ chế này.",
+      "nguon": null,
+      "de_xuat": "Thêm hai câu trực giác (khoá 'An' → hàm cho số 3 → ô 3, tra lại cũng ra ô 3) và nêu hệ quả 'khoá phải là thứ không sửa được', để bài 245 sau đó đào sâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Từ điển đưa khoá qua một hàm băm để ra vị trí lưu, nên nó đi thẳng tới đó thay vì so sánh lần lượt.",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải quiz chép gần nguyên văn thân bài: quiz[0] ≈ callout sections[3], quiz[1] ≈ sections[2], quiz[2] ≈ sections[7].items[2], quiz[3] ≈ sections[5], quiz[4] ≈ sections[10]; whyItMatters, realWorldExample và sections[5] cùng nói 'mọi dữ liệu từ mạng là từ điển lồng nhau'. Lời giải không dạy thêm vì sao nhiễu sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải để giải thích nhiễu (vd. vì sao 'giữ khoá đã sắp xếp rồi chia đôi' chậm hơn: O(log n)), bỏ câu trùng ở whyItMatters/realWorldExample.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Từ điển lồng nhau nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Ba trong năm câu quiz là câu định nghĩa ('nghĩa là gì', 'cho kết quả gì', 'chuyện gì xảy ra'), và bài có mã Python lẫn exercise nhưng không câu nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1–5.2).",
+      "nguon": null,
+      "de_xuat": "Thay câu định nghĩa lồng nhau bằng câu đọc mã: d = {'a': 1}; d['a'] = 2; d['b'] = d.get('c', 0); print(d) — nhiễu là {'a': 1, 'b': 0}, KeyError, {'a': [1, 2], 'b': 0}.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].hints[1]",
+      "quote": "dem.get(mon, 0) trả về 0 khi chưa có khoá.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chỉ cần một dòng, và .get(khoá, mặc định) đã có sẵn trong khối mã sections[6]; gợi ý thứ hai gần như đưa luôn lời giải. Bài tập không đòi xử lý trường hợp nào ngoài mẫu đã thấy (vd. khoá trùng cần gom danh sách như scenario).",
+      "nguon": null,
+      "de_xuat": "Cho starter đã dùng dem[mon] = dem[mon] + 1 (chạy ra KeyError) để người học phải hiểu vì sao lỗi, hoặc thêm yêu cầu in món gọi nhiều nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Cặp khoá và giá trị",
+      "loai": "bien-tap",
+      "vi_sao": "Cả ba heading ('Cặp khoá và giá trị', 'Hình dạng của dữ liệu thật', 'Chọn giữa danh sách và từ điển') là nhãn, đọc riêng không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Vd. 'Khoá là duy nhất, nên gán lại là ghi đè lặng lẽ' → 'Dữ liệu thật lồng nhiều tầng, và tầng nào cũng có thể thiếu' → 'Hỏi theo tên thì dùng từ điển, duyệt theo thứ tự thì dùng danh sách'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Tuỳ ngôn ngữ: hoặc báo lỗi dừng chương trình, hoặc trả về giá trị rỗng",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án đúng liệt kê hai cách như thể là đủ, nhưng C++ std::map operator[] tự chèn khoá với giá trị mặc định (đúng hành vi của nhiễu options[2], chỉ sai ở chữ 'Luôn'), Python defaultdict cũng vậy; 'rỗng' cũng không chính xác với Go (trả giá trị 0 của kiểu). Đủ đúng để giữ khoá, nhưng nên nói 'thường gặp nhất là'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Tuỳ ngôn ngữ: thường là báo lỗi hoặc trả về giá trị rỗng/mặc định' và nhắc defaultdict trong lời giải.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In An, SQL, (chưa có email)."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt: không in gì vì dem rỗng."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 'cà phê 3 / trà 2 / bánh 1' — thứ tự này dựa vào dict giữ thứ tự chèn (Python 3.7+)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chon-cau-truc-cho-bai-toan-that",
+      "noi_dung": "Bài kia dạy 'Map lặp theo thứ tự chèn' và tận dụng nó để cài LRU, trong khi bài này nói cái giá của từ điển là 'mất khả năng kiểm soát thứ tự'."
+    }
+  ],
+  "diem_manh": "Lý do 'trả về rỗng nguy hiểm hơn báo lỗi' và hệ quả ghi đè lặng lẽ khi khoá trùng là những sai lầm thật, được nối vào một tình huống báo cáo cụ thể.",
+  "giong_van": "Câu rõ và tự nhiên, analogy danh bạ/hàng ghế dễ nhớ; nhưng heading là nhãn và lời giải quiz chép lại thân bài gần nguyên văn."
+}

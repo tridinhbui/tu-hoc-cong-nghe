@@ -1,0 +1,135 @@
+{
+  "slug": "du-an-nho-bo-25-cau-hoi-kho-de-thu-bot-truoc-khi-dung",
+  "id": 2614,
+  "unit": "L143-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Câu đầu có hai câu hỏi khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí. Trong lib/ai-work-lessons/s60-c.ts phương án hai ý được viết ở vị trí đầu, nhưng balanceLessonQuizzes đã đảo nó sang index 2; phương án đầu người học thấy là 'Hoa hồng đỏ có giá thế nào theo bảng giá hiện tại của tiệm mình?' - một câu một ý. Lời giải chỉ vào đúng phương án sai.",
+      "nguon": null,
+      "de_xuat": "Viết 'Câu \"Hoa hồng đỏ khác trắng thế nào, và giao trong chiều nay được không?\" có hai câu hỏi khác nhau...' - gọi bằng nội dung, không bằng vị trí.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba câu không phải 'quá ít' theo nghĩa thống kê",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định sai: ba lần thử là mẫu rất nhỏ theo bất kỳ nghĩa thống kê nào. Phương án nhiễu sai vì vế 'không thể dùng để đánh giá gì cả', không phải vì ba câu là đủ. Câu này còn ngược với bài kế tiếp, nơi '25 câu là mẫu nhỏ'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng: 'Ba câu đúng là ít, nhưng vấn đề chính không phải số lượng mà là chúng không cho biết các câu khác có bị hỏng không.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "bot không nhớ đáp án giữa các lần thử",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá khái quát: nếu người học chạy các câu thử trong cùng một cuộc hội thoại, các lượt trước nằm trong ngữ cảnh và ảnh hưởng câu trả lời sau; một số sản phẩm chat còn có tính năng nhớ. Đây chính là cái bẫy người học dễ mắc khi tự thử bot, và bài lại bảo nó không tồn tại.",
+      "nguon": null,
+      "de_xuat": "Nói rõ điều kiện: mỗi câu thử chạy trong một cuộc hội thoại mới thì bot không mang theo lần trước; chạy liền trong một cửa sổ chat thì kết quả bị ảnh hưởng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "Chạy lại thấy bot đúng 24 trên 25 câu",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không nói câu trả lời của bot có thể khác nhau giữa hai lần hỏi cùng một câu. Chấm mỗi câu một lần rồi so 17 → 22 → 24 coi như mọi thay đổi đều do sửa câu dặn, trong khi một phần có thể chỉ là dao động ngẫu nhiên.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout hoặc flow: câu nào kết quả lưng chừng thì hỏi lại 2–3 lần trước khi kết luận đã sửa được hay đã hỏng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Khả năng hiểu viết tắt và trả lời đủ hai ý",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng ngắn hẳn nhất (42 ký tự so với 53–68), trong khi ba nhiễu ('dịch sang tiếng Anh', 'đếm số chữ', 'chép lại nguyên văn câu hỏi') không phải sai lầm người học thật sự mắc - câu này đoán được mà không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là nhầm lẫn thật về mục đích câu thử, ví dụ 'Khả năng bot trả lời đúng giá hoa theo bảng giá mới nhất của tiệm' hoặc 'Khả năng bot từ chối câu hỏi ngoài tài liệu của tiệm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Để hệ thống tự động ghi điểm mà người thử không cần tham gia chấm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: trong thực hành đánh giá bot, kết quả mong muốn viết trước chính là thứ cho phép chấm tự động (so khớp hoặc dùng mô hình khác chấm). Người hiểu việc đánh giá có thể bảo vệ phương án này; lời giải chỉ nói 'người vẫn là bên chấm' mà không giải thích vì sao ở bối cảnh này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một nhầm lẫn rõ sai, hoặc giới hạn câu hỏi vào bối cảnh chủ shop tự chấm bằng tay.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Bộ câu khó cho bạn thước đo trước khi khách thật gặp bot.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ba lần: whyItMatters ('Bộ 25 câu khó viết sẵn cho bạn một thước đo để chấm bot trước khi nó gặp khách'), summary.keyIdea và closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ bộ câu là tài sản dùng lại mỗi lần đổi tài liệu hoặc câu dặn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Hỏi vòng: 'Nếu mình đặt hôm nay mà người nhận đi vắng thì sao?'",
+      "loai": "su-pham",
+      "vi_sao": "'Hỏi vòng' không được định nghĩa ở đâu trong bài, và ví dụ là một câu giả định/trường hợp biên chứ không phải câu hỏi vòng vo. Bài chỉ có một heading nhãn 'Năm dạng câu khó' và năm dạng được liệt kê mà không giải thích vì sao mỗi dạng làm bot hỏng (bám chữ trong tài liệu, bỏ ý thứ hai...).",
+      "nguon": null,
+      "de_xuat": "Định nghĩa từng dạng một câu kèm cơ chế hỏng, ví dụ hỏi vòng = khách không nêu thẳng điều muốn biết; bot trả lời phần nói ra mà bỏ phần ẩn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[3]",
+      "quote": "Ngoài lề: 'Hôm nay trời mưa quá, tiệm có mở không?' hoặc 'bạn là người hay máy?'",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ 'tiệm có mở không' là câu về giờ mở cửa (trong phạm vi shop), mâu thuẫn với application định nghĩa ngoài lề là 'chuyện không liên quan tới shop'.",
+      "nguon": null,
+      "de_xuat": "Thống nhất định nghĩa: hoặc ngoài lề = câu chuyện phiếm bọc quanh câu hỏi thật, hoặc đổi ví dụ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8].nodes.s1.text",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có khối mã. Đã tính lại 17/25 = 0,68 > 2/3, khớp 'hơn hai phần ba'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "bot không nhớ đáp án giữa các lần thử — các nền tảng chat/bot phổ biến năm 2026 (tính năng nhớ, ngữ cảnh hội thoại) có giữ thông tin giữa các lần thử không, và ở điều kiện nào."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cham-diem-bot-bang-bang-dung-sai-thieu-nguy-hiem",
+      "noi_dung": "practicePrompt bài này nói 'Ba câu không phải quá ít theo nghĩa thống kê', còn quiz[4] bài kế tiếp dạy '25 câu là mẫu nhỏ' và chưa đủ để coi tỷ lệ là mức thật."
+    }
+  ],
+  "diem_manh": "Dự án gắn sát việc người học sẽ làm: năm dạng câu từ tin nhắn thật, kết quả mong muốn ghi trước, và tình huống cho thấy sửa chỗ này làm hỏng chỗ khác.",
+  "giong_van": "Câu ngắn, ví dụ viết tắt rất thật; nhưng chỉ một heading nhãn, feynman bị gập, và một câu chốt lặp ba lần."
+}

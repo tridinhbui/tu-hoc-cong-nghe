@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "html-cau-truc-mot-trang",
+    "where": "quiz[0].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là phần đầu thường chứa script, và một script thường (không defer/async) đặt trong head sẽ chặn việc vẽ trang. Nên nhiễu này đúng một phần, và lời giải không nói vì sao nó sai. Nhưng câu hỏi chọn đáp án đúng nhất: phương án 2 (siêu dữ liệu: tiêu đề, bảng mã, CSS) khớp với thân bài và rõ ràng tốt hơn, vì head không định nghĩa là chỗ chứa mã lệnh và script cũng đặt được trong body. Người hiểu bài vẫn chọn đúng. Lỗi có thật nhưng nhỏ, thêm một câu vào lời giải là sửa được; mức High là thổi phồng.",
+    "bang_chung": "sections[3].items[2] dạy phần đầu gồm 'tiêu đề hiện trên thẻ trình duyệt, khai báo bảng mã, liên kết tới CSS', không nhắc tới script. Lời giải quiz[0] chỉ nói phần đầu không chứa nội dung hiển thị, không bác vế mã lệnh."
+  },
+  {
+    "slug": "html-cau-truc-mot-trang",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc cả bài. 'Thẻ tự đóng' chỉ xuất hiện như một nhãn trong conceptTable (img: 'Thẻ tự đóng.'), không có câu nào giải thích. Bài cũng không cho thấy mã có thẻ mở/thẻ đóng. Chỉ có sim nhắc 'cặp thẻ h1' và 'chữ giữa chúng', từ đó người học đoán được thẻ thường đi theo cặp. Ý 'không bao nội dung nên không cần thẻ đóng' chỉ được dạy trong lời giải. Hạ xuống Medium vì tên gọi cộng với chữ 'cặp thẻ' giúp suy ra được, và các nhiễu loại được bằng suy luận.",
+    "bang_chung": "sections[10].def của img = 'Thẻ tự đóng. Luôn có thuộc tính mô tả...'; sections[11].task = 'tìm cặp thẻ h1 ... đổi chữ giữa chúng'. Ngoài hai chỗ này, thân bài không nói gì về thẻ đóng."
+  },
+  {
+    "slug": "the-ngu-nghia-va-cay-tai-lieu",
+    "where": "sections[4].items[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Vế 'chỉ hoạt động khi bạn đánh dấu đúng' sai so với mã thật. Readability.js là lõi chế độ đọc của Firefox. Nó chọn p, pre, article (cộng phần tử cha của div>br), lọc theo regex trên class/id, rồi cộng sqrt(độ dài chữ − 140) và so với ngưỡng 20. Mã không xét thẻ main, nên trang toàn div có nhiều p vẫn đọc được. Chiều ngược lại cũng sai: trang nhỏ đánh dấu đúng vẫn không qua ngưỡng. Ví dụ một đoạn 540 ký tự chỉ được sqrt(400) = 20, chưa vượt 20. Vì vậy application.secondary dễ khiến người học kết luận sai. Lỗi có thật và được lặp ở ba chỗ, nhưng đây là lợi ích phụ chứ không phải lõi bài, nên để Medium.",
+    "bang_chung": "https://raw.githubusercontent.com/mozilla/readability/main/Readability-readerable.js: doc.querySelectorAll(\"p, pre, article\"); minContentLength: 140, minScore: 20; score += Math.sqrt(textContentLength - options.minContentLength)"
+  },
+  {
+    "slug": "the-ngu-nghia-va-cay-tai-lieu",
+    "where": "quiz[1].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc nói phép thử chỉ được dạy trong lời giải quiz. Điều đó sai. Phép thử có trong thân bài ở hai chỗ. Thứ nhất là aiLab sections[10].segments[2]: 'Mỗi tin có thể đứng riêng, đọc hiểu khi tách khỏi trang, đặt trong thẻ article'. Câu này không gắn error, nên sau khi nộp người học được xác nhận đây là câu đúng. Thứ hai là keyTakeaways[3]: 'Phép thử cho thẻ bài viết: tách khối ra khỏi trang, nó còn nghĩa không'. Đúng là article vắng trong conceptTable và không có đoạn văn nào dạy nó, nên phần dạy hơi mỏng. Nhưng đáp án đúng ('đứng riêng vẫn có nghĩa') khớp gần nguyên văn với cả hai chỗ.",
+    "bang_chung": "sections[10].segments[2].text không có trường error; keyTakeaways[3] = 'Phép thử cho thẻ bài viết: tách khối ra khỏi trang, nó còn nghĩa không.'"
+  },
+  {
+    "slug": "html-cau-truc-mot-trang",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Vế 'máy đọc màn hình sẽ đọc lên đúng như vậy' sai về thực tế. TPGi đã thử JAWS, NVDA, Narrator và VoiceOver: không trình đọc nào báo em/strong theo mặc định, và báo định dạng chỉ có khi người dùng tự bật. Phần còn lại của câu (em mang nghĩa nhấn giọng, khác tên tác phẩm) đúng theo chuẩn HTML, và đáp án cite đúng. Đây là một mệnh đề phụ trong câu luyện tập chấm để tự kiểm tra, không làm sai đáp án nào. Nhưng nó gieo một hiểu lầm về công cụ hỗ trợ tiếp cận, nên để Medium thay vì High.",
+    "bang_chung": "https://vispero.com/resources/screen-readers-support-for-text-level-html-semantics/ (26/01/2023): \"None of the Screen Readers tested convey strong or em semantics to users.\""
+  },
+  {
+    "slug": "the-ngu-nghia-va-cay-tai-lieu",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng lỗi với sections[4].items[2]. Câu 'hoạt động được nhờ trang dùng thẻ ngữ nghĩa để đánh dấu đâu là nội dung chính' gán sai cơ chế. Readability (Firefox) không đọc thẻ main. article chỉ là một trong ba bộ chọn, ngang hàng với p và pre. Điểm số dựa trên độ dài chữ và regex class/id. Vế 'trang toàn hộp chung chung thì nút không hiện' chỉ đúng khi trang không có p/pre/article. Trang div có p vẫn qua được. Không kiểm chứng được Safari/Chrome, nhưng chỉ cần Firefox là đủ phản ví dụ cho khẳng định chung. Nên viết lại theo hướng: chế độ đọc đoán bằng heuristic, thẻ ngữ nghĩa chỉ giúp nó đoán đúng hơn.",
+    "bang_chung": "https://raw.githubusercontent.com/mozilla/readability/main/Readability-readerable.js: selector \"p, pre, article\"; không có kiểm tra thẻ main (chuỗi 'main' chỉ nằm trong regex okMaybeItsACandidate áp lên class/id)."
+  }
+]

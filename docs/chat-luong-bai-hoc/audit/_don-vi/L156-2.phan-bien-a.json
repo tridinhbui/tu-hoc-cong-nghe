@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "doc-ma-ai-viet-tung-buoc-va-noi-lai-bang-loi-cua-minh",
+    "where": "sections[10].nodes.bad_skip.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Hai nhánh của scenario dùng cùng một hàm, chỉ khác ở chỗ người học có hiểu dòng '||' hay không; mã không đổi. Chính nút 'good' khẳng định giỏ rỗng thì lấy vế phải 'giỏ trống', và bài tập sections[9] ngay trước đó bắt người học xác nhận tomTatGio([]) === 'giỏ trống'. Vậy kết cục 'giỏ rỗng hiện ô trống' là không thể xảy ra với mã này: bài gán hậu quả runtime cho việc không hiểu, tức quan hệ nhân quả sai, và mâu thuẫn trực tiếp với bài tập liền trước. Không có câu nào trong scenario nói mã ở nhánh bad bị sửa hay khác đi. Bản en có cùng câu. Hạ xuống Medium: scenario là khối thực hành hình thành, không chấm vào avg_quiz_score; thông điệp 'không biết nhìn vào đâu' vẫn đúng, chỉ có hậu quả minh hoạ là sai. Ghi chú thêm (ngoài lời buộc): sections[5].left cũng có dạng tương tự, 'món số lượng 0 hiện ra dòng thừa', trong khi filter đã loại món đó.",
+    "bang_chung": "node t.js với hàm chép nguyên văn từ sections[9].solution: tomTatGio([]) -> \"giỏ trống\"; tomTatGio([{mon:'banh-mi',soLuong:0}]) -> \"giỏ trống\". Nút good: 'giỏ rỗng thì vế trái trống nên lấy vế phải, giỏ trống'. sections[9].expectedOutput 'Lần 2: đúng' với doan[1]='giỏ trống'. en:sections[10].nodes.bad_skip.text: 'An empty cart makes the customer's screen show a blank box'."
+  }
+]

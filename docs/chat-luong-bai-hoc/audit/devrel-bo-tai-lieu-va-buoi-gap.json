@@ -1,0 +1,157 @@
+{
+  "slug": "devrel-bo-tai-lieu-va-buoi-gap",
+  "id": 1714,
+  "unit": "L070-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 2
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lựa chọn kia đều là lợi ích cho PHÍA BẠN.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều là lợi ích thật của việc nói điều kiện ưu tiên, trong khi câu hỏi 'Vì sao ... lại hữu ích hơn một mốc thời gian?' không giới hạn 'hữu ích cho người hỏi'. Người hiểu bài bảo vệ được 'linh hoạt điều chỉnh thứ tự' hay 'tránh rủi ro pháp lý khi cam kết không được thực hiện' là đáp án đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'hữu ích hơn CHO NGƯỜI HỎI', hoặc thay ba nhiễu bằng những lý do sai thật (vd. 'vì điều kiện ràng buộc đội phải làm ngay').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Lựa chọn “Vì nó không cung…” đúng và nó vô hại.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự gọi một phương án nhiễu là 'đúng'; thêm vào đó options[3] 'tạo cảm giác né tránh và làm giảm mức độ tin cậy của người nói' cũng là một mối nguy có thật của câu trả lời mơ hồ. Câu hỏi 'Vì sao ... lại nguy hiểm?' không giới hạn 'nguy hiểm nhất', nên có hơn một phương án bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Mối nguy lâu dài nhất ...' và viết nhiễu là nhận định sai (vd. 'vì nó vi phạm quy định công bố thông tin'); bỏ câu tự nhận nhiễu 'đúng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Khi bị hỏi một câu mà câu trả lời trung thực làm sản phẩm trông kém, nên làm gì?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ dạy câu hỏi về mốc tính năng, tài liệu theo câu hỏi và danh sách câu chưa trả lời; không khối nào dạy cách trả lời khi sự thật làm sản phẩm trông kém, và đáp án nhắc 'nhóm này sẽ tự kiểm được' trong khi bài chưa hề định nghĩa đối tượng nào 'tự kiểm được'. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn (sau phần 'Câu nguy hiểm nhất') về trả lời thẳng với khán giả kỹ thuật có thể tự kiểm chứng, hoặc thay câu quiz bằng câu hỏi về nội dung đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Trong một buổi gặp kỹ thuật, thứ gây thiệt hại lâu nhất không phải câu trả lời sai mà là câu trả lời nghe như một lời hứa.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters; hai vị trí giao diện hiện cùng một câu, ý chính còn lặp lại ở keyTakeaways[0] và summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để nêu câu hỏi bài trả lời (chuẩn bị tài liệu gì, trả lời câu khó thế nào), giữ whyItMatters như hiện tại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Sau mỗi buổi gặp, danh sách những câu bạn không trả lời được là sản phẩm giá trị nhất của buổi đó.",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật: 'company' là 'Danh sách câu chưa trả lời được' và nội dung lặp lại closing[0] và quiz[3].",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống cụ thể (một buổi gặp đối tác tích hợp API, câu hỏi bị trích lại) hoặc một thực hành có tên của một đội DevRel.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Sau một buổi chiều bạn chỉ còn nhớ hai trong năm câu, và ba câu mất đi thường là ba câu khó nhất.",
+      "loai": "nguon",
+      "vi_sao": "Con số 'hai trong năm' được nêu như sự thật mà không có nguồn hay ghi là minh hoạ, và lặp lại gần nguyên văn ở practicePrompt.explanation.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ là minh hoạ hoặc bỏ con số; giữ ý ở một trường.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Tổ chức tài liệu theo câu hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có 8 khối, 2 heading; phần 'Bộ tài liệu' chỉ có một paragraph hai câu, không cho thấy một trang theo câu hỏi trông thế nào, chứa gì (câu hỏi, câu trả lời ngắn, giới hạn, liên kết), khi nào cập nhật. Cơ chế chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm ví dụ một trang mẫu cho nhóm câu hỏi 'giới hạn tốc độ gọi' và một đoạn về vì sao tổ chức theo câu hỏi giảm thời gian tìm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Sản phẩm giá trị nhất của một buổi gặp là gì?",
+      "loai": "quiz",
+      "vi_sao": "quiz[2] và quiz[3] chỉ hỏi lại khẩu hiệu của bài (cách tổ chức, 'sản phẩm giá trị nhất'), không có câu áp dụng vào tình huống mới.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu thành tình huống: cho ba câu trả lời của người thuyết trình, hỏi câu nào là cam kết mềm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.hoi.choices[1].label",
+      "quote": "Chưa có mốc; anh cho biết khối lượng cần, tôi đưa vào ưu tiên",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn 'tốt' của scenario tự nó nghe như một lời hứa ('tôi đưa vào ưu tiên'), trái với chính bài học không hứa quá.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'tôi chuyển số liệu đó cho đội sản phẩm để họ cân nhắc khi xếp ưu tiên'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Đưa ra một mốc ước lượng để có thể người hỏi có cơ sở lập kế hoạch của họ",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tiếng Việt lủng củng ('để có thể người hỏi có cơ sở').",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'để người hỏi có cơ sở lập kế hoạch'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Lựa chọn thứ hai nghe an toàn nhất và nó là câu nguy hiểm nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; câu mở đầu không bị đảo nên hiện vẫn đúng, nhưng giòn khi sửa thứ tự. Lời giải cũng không nói vì sao openingOptions[2] và [3] sai.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung ('Câu đang trong lộ trình ...') và thêm một câu về mốc ước lượng và việc chuyển đội sản phẩm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "lib/lessons-data/devrel-bo-tai-lieu-va-buoi-gap.json",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -m json.tool hợp lệ; bài không có khối code/exercise"
+    },
+    {
+      "where": "sections[6] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Duyệt đồ thị: 7 nút đều tới được từ 'hoi', mọi nhánh kết thúc (1 good, 4 bad), không nút cụt, không vòng"
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Sau một buổi chiều bạn chỉ còn nhớ hai trong năm câu - con số này có nguồn nghiên cứu về trí nhớ nào không, hay chỉ là minh hoạ?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario hai tầng bám đúng tình huống thật (câu hỏi mốc tính năng rồi câu chưa trả lời được) và mọi nhánh xấu đều cho hệ quả cụ thể.",
+  "giong_van": "Câu ngắn, giọng người làm nghề, nhưng thân bài quá mỏng và cùng vài câu khẩu hiệu lặp lại ở lead, whyItMatters, closing, keyTakeaways, summary và quiz."
+}

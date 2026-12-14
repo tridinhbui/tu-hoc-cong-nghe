@@ -1,0 +1,124 @@
+{
+  "slug": "bieu-mau-dang-ky-hoi-dung-nhung-thu-can-va-bo-thu-tien-tay",
+  "id": 2705,
+  "unit": "L152-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].segments[4].text",
+      "quote": "Số điện thoại: không bắt buộc, chỉ dành cho ai muốn nhận tin nhắc giờ.",
+      "loai": "quiz",
+      "vi_sao": "Đoạn này không được đánh dấu lỗi, trong khi task nói biểu mẫu \"chỉ cần gửi đường dẫn tham dự qua email\" và summary.commonMistake gọi \"để trường không bắt buộc mà vẫn thu\" là sai lầm. Người học áp đúng luật của bài sẽ đánh dấu ô này và bị chấm sai; phải có lập luận \"có mục đích ghi rõ\" (quiz[2]) mới thấy nó hợp lệ.",
+      "nguon": null,
+      "de_xuat": "Sửa task để biểu mẫu có thêm việc nhắc giờ qua tin nhắn, hoặc đổi commonMistake thành \"để trường không bắt buộc mà không ghi mục đích\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Theo biểu đồ minh hoạ trong bài, thêm nhiều ô bắt buộc vào biểu mẫu thường dẫn tới điều gì?",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ là mô hình tuyến tính giả định sẵn kết luận (100 - drop × x), caption tự nói không phải đo thật; câu hỏi chấm người học theo một giả định, không theo bằng chứng. Thân bài cũng không giải thích vì sao ô thêm làm người ta bỏ dở (công sức, băn khoăn) ngoài phần lời giải.",
+      "nguon": null,
+      "de_xuat": "Hỏi về cơ chế (\"vì sao một ô ngày sinh bắt buộc làm người ta bỏ dở\") và đưa lý do đó vào thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "người tổ chức thấy chỉ cần tên, email và cỡ áo",
+      "loai": "ky-thuat",
+      "vi_sao": "Với giải chạy, số điện thoại/liên hệ khẩn cấp và có khi thông tin sức khoẻ là cần cho an toàn ngày thi; dạy rằng chỉ cần ba ô là quá đơn giản hoá, người học có thể bỏ đúng trường cần.",
+      "nguon": null,
+      "de_xuat": "Giữ một ô liên hệ khẩn cấp có ghi lý do, để ví dụ cho thấy thu gọn là thu đúng việc chứ không phải thu ít nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.label",
+      "quote": "Hỏi vì \"phòng khi cần\"",
+      "loai": "su-pham",
+      "vi_sao": "Khối list (sections[6]) và comparison (sections[7]) đứng liền nhau không có đoạn nối - vi phạm luật hình dạng 1; heading \"Ba bước rà một biểu mẫu\" và callout \"Lưu ý\" là nhãn.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối giữa list và comparison nói vì sao ba bước thay đổi kết quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.s1.text",
+      "quote": "Thêm ngày sinh và địa chỉ nhà đi, sau này tụi chị gửi quà",
+      "loai": "su-pham",
+      "vi_sao": "Tình huống (đồng nghiệp xin thêm ngày sinh, địa chỉ nhà để tặng quà khi chương trình chưa có, cách đúng là làm biểu mẫu riêng sau) gần như trùng scenario và câu mở đầu của bài 4 cùng chặng; bài này không xây tiếp trên bài trước mà dạy lại.",
+      "nguon": null,
+      "de_xuat": "Dùng tình huống mới đòi kỹ năng riêng của bài này: hỏi ở mức thô nhất (nhóm tuổi), hoặc gỡ một ô bắt buộc trong biểu mẫu đã chạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Mỗi ô trong biểu mẫu phải trả lời được: để làm việc gì, ngay bây giờ.",
+      "loai": "bien-tap",
+      "vi_sao": "closing[0] gần trùng keyTakeaways[0] và explanation; \"\"Phòng khi cần\" là lý do để tích trữ, không phải lý do để thu\" lặp nguyên văn ở explanation và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới (vd. thêm sau dễ hơn gỡ bỏ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Chỉ hỏi những gì cần để gửi đường dẫn buổi chia sẻ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng ở câu mở đầu là phương án ngắn nhất (50 so với 55-70) - chiều mà AGENTS.md ghi đang đỏ ở openingOptions.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn nhất bằng lập luận sai thật, không cắt đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Một ô \"Số điện thoại\" được thêm vào biểu mẫu. Cách làm đúng là gì?",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi nói ô đã được thêm, rồi đáp án là \"Chỉ thêm nếu...\" - lệch thì.",
+      "nguon": null,
+      "de_xuat": "Viết \"Bạn định thêm một ô Số điện thoại. Cách làm đúng là gì?\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính max(0, 100 - drop*x) ở hai đầu: drop=1 → 99..88, drop=8 → 92..4; không NaN/âm."
+    },
+    {
+      "where": "toàn tệp",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có khối code/exercise; JSON hợp lệ."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Biểu mẫu ngắn thường được điền xong nhiều hơn. — có nghiên cứu chuyển đổi biểu mẫu nào ủng hộ ở mức \"thường\" không, hay mức độ phụ thuộc chủ yếu vào loại ô?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu nhóm tuổi thay vì ngày sinh và aiLab soát lý do từng ô dạy được ý \"hỏi ở mức thô nhất đủ dùng\" vượt khỏi chỉ \"hỏi ít\".",
+  "giong_van": "Tự nhiên, có nhân vật và lời thoại đời thường; một số heading/callout là nhãn và câu chốt lặp giữa các trường."
+}

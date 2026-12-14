@@ -1,0 +1,118 @@
+{
+  "slug": "kiem-tra-con-so-ai-tinh-gia-moi-met-vuong",
+  "id": 2127,
+  "unit": "L094-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].intro",
+      "quote": "3 ký giá 90 nghìn, bạn nhẩm ngay một ký hơn 30 nghìn",
+      "loai": "ky-thuat",
+      "vi_sao": "90 ÷ 3 = 30 nghìn đúng, không phải 'hơn 30 nghìn'. Lỗi số học nhỏ, nhưng nằm trong ví dụ trực giác của chính bài dạy kiểm phép chia.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'một ký 30 nghìn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "việc dùng loại nào phụ thuộc hợp đồng, tin đăng, không chia theo loại nhà",
+      "loai": "ky-thuat",
+      "vi_sao": "Diện tích thông thủy là khái niệm gắn với căn hộ chung cư, và theo quy định về nhà ở, hợp đồng mua bán căn hộ ghi giá theo diện tích thông thủy; nhà phố thường tính theo diện tích đất/sàn xây dựng. Nhiễu 'thông thủy chỉ dùng cho chung cư' vì vậy đúng một phần, và lời bác 'phụ thuộc hợp đồng' dạy sai cơ sở pháp lý. Chưa tra văn bản nên ghi nghi ngờ.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một nhầm lẫn rõ sai, và trong paragraph sections[3] thêm một câu: giá căn hộ trong hợp đồng tính theo thông thủy, nên tin đăng dùng tim tường cho đơn giá thấp hơn thực trả.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Không so được nếu chưa biết tên chủ đầu tư",
+      "loai": "quiz",
+      "vi_sao": "Phương án vô nghĩa (AGENTS.md luật 4), không ai hiểu bài chọn; explanation cũng tự nhận 'Tên chủ đầu tư không liên quan tới phép chia'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Cao hơn đúng 5 triệu, vì thông thủy nhỏ hơn tim tường 5 m²'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0]",
+      "quote": "Giá 3.200 triệu, diện tích thông thủy 63 m². Giá mỗi m² thông thủy là bao nhiêu?",
+      "loai": "quiz",
+      "vi_sao": "Cùng phép chia 3.200 ÷ 63 đã có ở câu mở đầu, bảng feynman và aiLab; quiz[2] lại hỏi chiều của cùng phép chia ấy. Hai trong năm câu quiz kiểm một ý đã lặp bốn lần, đáp án đúng là phương án duy nhất không có ngoặc chú thích nên lộ.",
+      "nguon": null,
+      "de_xuat": "Đổi số liệu (một căn khác) hoặc hỏi tình huống ba căn lẫn hai loại diện tích như realWorldExample.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Khoảng 42 triệu (chia sai, ra thấp hơn cả giá theo tim tường)",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu số không mang phép tính sinh ra nó (AGENTS.md luật 3) - explanation tự nhận 'không ra từ phép chia nào hợp lý'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm có phép tính, ví dụ 'Khoảng 53,3 triệu (= 3.200 ÷ 60, trừ thêm 3 m² tường)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Bấm lại phép chia bằng máy tính, rồi nhân ngược để kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'nhân ngược' xuất hiện ở lead, feynman, list, flow, quiz[4], keyTakeaways, summary.keyIdea và closing gần như cùng một câu; chỉ một heading nên list → aiLab → flow → callout đọc thành chuỗi liệt kê.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph nói khi nào AI dễ chia lẫn (tin đăng ghi hai diện tích, đơn vị tỷ/triệu) và viết lại closing để thêm góc nhìn thay vì nhắc keyIdea.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "AI không tính toán như máy tính mà dự đoán chữ nghe hợp lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với mô hình trả lời trực tiếp, nhưng nhiều trợ lý hiện chạy công cụ tính/mã cho phép chia; bài không nói giới hạn này. Bài học (kiểm lại) vẫn đúng vì lỗi hay nằm ở chọn sai diện tích chứ không phải ở phép chia.",
+      "nguon": null,
+      "de_xuat": "Thêm vế: 'kể cả khi AI dùng công cụ tính, nó vẫn có thể chọn nhầm diện tích - lỗi bạn cần bắt nằm ở đầu vào'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[0].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 3.200÷63 = 50,79; 3.200÷68 = 47,06; 63÷3.200 = 0,0197 ≈ 0,02; 42×63 = 2.646; 50,8×63 = 3.200,4."
+    },
+    {
+      "where": "sections[5].segments",
+      "ket_qua": "khop",
+      "ghi_chu": "Ba đoạn đánh dấu lỗi đúng là ba đoạn sai; bốn đoạn còn lại đúng với dữ liệu task."
+    },
+    {
+      "where": "sections[1].intro",
+      "ket_qua": "lech",
+      "ghi_chu": "90÷3 = 30, không phải 'hơn 30'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "việc dùng loại nào phụ thuộc hợp đồng, tin đăng, không chia theo loại nhà — Cần tra: Luật Nhà ở 2023 và văn bản hướng dẫn hiện hành có bắt buộc hợp đồng mua bán căn hộ chung cư tính giá theo diện tích thông thủy không, và thông thủy có bao gồm ban công/lô gia, tường ngăn trong căn không."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab soát lỗi dựng đúng ba kiểu sai thật (chia nhầm, đảo chiều quan hệ, câu so sánh bịa) và quiz[0] có nhiễu mang phép tính, mọi con số đều khớp khi tính lại.",
+  "giong_van": "Rõ, câu ngắn và gần việc thật của môi giới; ý 'nhân ngược' bị nhắc ở gần như mọi trường nên phần cuối bài lặp."
+}

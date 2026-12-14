@@ -1,0 +1,143 @@
+{
+  "slug": "xu-ly-theo-lo",
+  "id": 151,
+  "unit": "L010-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Lô một nghìn chỉ cắt thêm chưa tới một phần trăm nữa",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép tính sai. Lô 10 còn 1/10 = 10% chi phí cố định mỗi phần tử, lô 1000 còn 1/1000 = 0,1%, nên từ lô 10 lên lô 1000 cắt thêm 9,9 điểm phần trăm (gần 10% chi phí cố định ban đầu), không phải chưa tới 1%. Chính bài tập của bài cho lô 10: 600 ms và lô 1000: 105 ms (phần cố định 500 ms xuống 5 ms), tức nhanh gần 6 lần. Con số 'chưa tới 1%' chỉ đúng cho bước lô 100 lên lô 1000 (1% xuống 0,1%).",
+      "nguon": null,
+      "de_xuat": "Viết: 'Lô mười đã cắt chín mươi phần trăm chi phí cố định, lô một trăm cắt thêm chín phần trăm; từ lô một trăm lên lô một nghìn chỉ cắt thêm chưa tới một phần trăm' - khớp với dòng cuối của bài tập (lô 100 lên lô 1000 chỉ lợi 45 ms).",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "chia cho một nghìn chỉ cắt thêm chưa tới một phần trăm",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải của câu quiz lặp lại cùng phép tính sai: từ chia cho 10 (còn 10%) lên chia cho 1000 (còn 0,1%) là cắt thêm 9,9 điểm phần trăm. Người học tự tính lại sẽ thấy lời giải mâu thuẫn với số học và với đầu ra bài tập (600 ms so với 105 ms).",
+      "nguon": null,
+      "de_xuat": "Sửa thành so sánh lô một trăm với lô một nghìn, hoặc nêu đúng: lô 10 cắt 90%, lô 100 thêm 9%, lô 1000 thêm chưa tới 1%.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "chia cho một nghìn chỉ cắt thêm chưa tới một phần trăm nữa",
+      "loai": "dap-an",
+      "vi_sao": "Cùng phép tính sai lần thứ ba, ở lời giải câu luyện tập: chi phí cố định chia cho 1000 so với chia cho 10 cắt thêm 9,9% chứ không phải dưới 1%.",
+      "nguon": null,
+      "de_xuat": "Sửa như sections[3]: so lô một trăm với lô một nghìn.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Vì cơ sở dữ liệu giới hạn số dòng trong một lệnh duy nhất",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: nhiều hệ quản trị có giới hạn cứng thật (SQL Server tối đa 1.000 dòng trong một VALUES và 2.100 tham số; SQLite và PostgreSQL giới hạn số tham số ràng buộc; MySQL giới hạn max_allowed_packet). Người hiểu bài có thể bảo vệ đây là một lý do lô không thể lớn mãi, dù nó là trần chứ không phải đánh đổi.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một sai lầm thật không đúng trong bối cảnh nào, ví dụ 'Vì lô lớn làm mỗi dòng phải kiểm tra ràng buộc nhiều lần hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Phép tính trong bộ nhớ thì gần như không có phần cố định để tiết kiệm",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: trong Python, mỗi lời gọi hàm có chi phí thông dịch cố định, và vector hoá (numpy) chính là gộp lô để chia phần đó; cấp phát theo vùng hoặc theo pool (phương án nhiễu 'cấp phát đối tượng trong vòng lặp') cũng là gộp lô chi phí cấp phát. Ngoài ra thân bài không dạy gộp lô cho gửi thông báo hay ghi bản ghi sự kiện mà đáp án đúng nêu; chỉ realWorldExample nhắc lời gọi dịch vụ ngoài.",
+      "nguon": null,
+      "de_xuat": "Viết 'Phép tính trong bộ nhớ có phần cố định nhỏ hơn nhiều bậc so với một lần đi ra ngoài tiến trình', và thêm một câu ở thân bài: mọi thao tác rời tiến trình (gọi dịch vụ, gửi thông báo, ghi sự kiện) đều là ứng viên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Lỗi: một phần tử hỏng có thể làm cả lô thất bại, nên cần cách khoanh vùng lỗi.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nêu cần khoanh vùng lỗi mà không dạy cách nào (chia đôi lô hỏng, chế độ ghi nhận lỗi từng phần tử, thử lại an toàn nhờ tính idempotent). Các cách này chỉ xuất hiện trong quiz[2].explanation, sau khi người học đã trả lời.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph hoặc callout 'Sai lầm thường gặp' sau danh sách: thử lại cả lô khi một dòng hỏng, và cách chia đôi lô để tìm dòng hỏng trong log2(n) lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].task",
+      "quote": "Hàm tong_thoi_gian(lo) phải tính tổng thời gian khi gom lo dòng vào một lần gọi",
+      "loai": "su-pham",
+      "vi_sao": "Bài không có đoạn mã gộp lô thật nào (INSERT nhiều dòng VALUES, executemany, gom lời gọi API); bài tập là mô hình chi phí, chỉ sửa một dòng math.ceil. Quiz không có câu đọc mã hay dự đoán đầu ra dù bài có mã.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code (ví dụ sqlite3 với vòng lặp INSERT từng dòng so với executemany trong một giao dịch, in thời gian) và một câu quiz dự đoán đầu ra của mô hình chi phí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Một việc chạy đêm rút từ sáu giờ xuống hai mươi phút mà không có thuật toán nào đổi",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý: realWorldExample đã kể đúng câu chuyện này, whyItMatters và sections[6] cùng nói 'cải thiện lớn trên một đơn vị công sức'; con số 90%/1% xuất hiện ba lần (callout, practicePrompt, quiz[3]).",
+      "nguon": null,
+      "de_xuat": "Viết lại sections[6] để thêm góc nhìn mới, ví dụ phần cố định nào thường lớn nhất (vòng đi về mạng, ghi nhật ký đồng bộ khi commit).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Cái giá phải trả",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có hai heading và cả hai là nhãn ('Chi phí cố định và chi phí theo dữ liệu', 'Cái giá phải trả'); đọc riêng heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'Phần cố định không đổi theo số dòng, nên chia được' và 'Lô đổi độ trễ, bộ nhớ và phạm vi lỗi lấy thông lượng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: starter trượt, in 5100.0 ms cho mọi kích thước lô và 0.0 ms ở dòng cuối."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra khớp đúng expectedOutput (5100/600/150/105 ms, lợi 45.0 ms)."
+    },
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "c/x+v với x từ 1 tới 40, c>=1, v>=0.05: không có NaN/Infinity."
+    },
+    {
+      "where": "sections[9] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Nhiệm vụ insert-select-reorder có trong lib/tools/sql/missions.ts, tham chiếu INSERT ... SELECT DISTINCT khớp với task."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập mô hình chi phí trượt-trước-đúng-sau và biểu đồ có thanh trượt cho thấy đúng cơ chế chia chi phí cố định.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng heading là nhãn và cùng một con số (sai) được nhắc lại ở ba trường."
+}

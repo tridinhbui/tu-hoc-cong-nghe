@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tap-mau-ai-cho-to-truong-va-qc-capstone",
+    "where": "practicePrompt.options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần có thật: thân bài (lead, feynman, paragraph, list, flow 5 bước, comparison, callout, aiLab, scenario), diagram, keyTakeaways, summary và application không có chỗ nào dạy đưa một báo cáo mẫu đã kiểm vào mẫu; flow liệt kê thành phần mẫu là bối cảnh có chỗ trống + việc + giới hạn + cách kiểm, và summary.formula chốt đúng bốn phần đó, không có ví dụ. Quiz[0] coi 'báo cáo cũ của ca khác để AI chép lại' là nhiễu với lời giải 'báo cáo cũ còn khiến AI chép dữ kiện sai', nên người học không có ranh giới nào để biết ví dụ đã kiểm (khác báo cáo cũ ở đâu) được phép. Phần bị thổi phồng: lời giải practicePrompt nói ví dụ là để NGƯỜI MỚI bắt chước, còn quiz[0] nói về việc đưa báo cáo cho AI CHÉP, nên đây là chỗ mơ hồ chứ không phải hai chỉ dẫn trái ngược thẳng. Đáp án vẫn đúng duy nhất: vế 'chỗ trống rõ cho từng loại dữ liệu' được dạy kỹ, còn ba phương án kia (giới thiệu dài, từ hoa mỹ, lời nhắc chung) đều sai rõ, nên loại trừ vẫn ra đúng và không ai bị chấm sai. practicePrompt là câu luyện tập, không vào điểm. Vì vậy Low chứ không phải High.",
+    "bang_chung": "grep trên lib/lessons-data/tap-mau-ai-cho-to-truong-va-qc-capstone.json: 'báo cáo mẫu' chỉ có ở practicePrompt.options[0]; 'bắt chước' chỉ có ở practicePrompt.explanation; 'báo cáo cũ' chỉ có ở quiz[0].options[0] và quiz[0].explanation; mọi chữ 'ví dụ' khác trong bài đều mang nghĩa 'chẳng hạn' ('ví dụ báo cáo ca, phiếu sự cố...'). summary.formula: 'Mẫu = bối cảnh + việc + giới hạn + cách kiểm'."
+  }
+]

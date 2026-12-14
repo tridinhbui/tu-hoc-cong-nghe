@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "bieu-do-tren-slide-ai-ve-sai-cho-nao",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đúng về mặt sự kiện: không khối nào trong sections nhắc biểu đồ tròn, tổng 100% hay sai số làm tròn; thân bài chỉ dạy kiểm số từng cột và trục của biểu đồ cột. Quy tắc 'biểu đồ tròn phải cộng đủ 100%' chỉ có ở keyTakeaways[3] và summary.formula, còn biên độ '1-2%' chỉ có trong quiz. Tuy vậy mức High là thổi phồng: keyTakeaways và summary vẫn hiển thị trong bài nên quy tắc có được nêu, nó là hiểu biết phổ thông (biểu đồ tròn là một tổng thể), và câu hỏi vẫn làm được nhờ suy luận từ nguyên tắc chung 'biểu đồ phải khớp số gốc' mà thân bài dạy. Con số '1-2%' cũng hợp lý: với n phần làm tròn tới số nguyên, sai lệch tổng tối đa n × 0,5%, tức 2-3% với 4-6 phần, xa dưới 12%. Đây là lỗ hổng dạy nhỏ (thiếu một câu/khối trong thân bài), không phải lỗi chấm điểm.",
+    "bang_chung": "Chạy python trên lib/lessons-data/bieu-do-tren-slide-ai-ve-sai-cho-nao.json: trong json.dumps(sections) 'tròn'=False, '100%'=False, 'làm tròn'=False, '1-2'=False, 'tổng'=False; keyTakeaways chứa 'tròn' và '100%' = True; summary chứa 'tròn' và '100%' = True; whyItMatters/explanation/diagram/realWorldExample/application/practicePrompt đều False. Sai số làm tròn tối đa: n phần × 0,5% → 6 phần = 3% < 12%."
+  }
+]

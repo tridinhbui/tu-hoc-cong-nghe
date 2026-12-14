@@ -1,0 +1,60 @@
+{
+  "unit": "L079-4",
+  "claims": [
+    {
+      "slug": "ai-viet-mo-ta-san-pham-shop-online-khong-hua-qua-su-that",
+      "where": "sections[9] (callout 'Về quy định quảng cáo').text",
+      "quote": "Quy định về quảng cáo và ghi nhãn hàng hoá thay đổi và khác nhau theo ngành.",
+      "claim": "Quy định quảng cáo và ghi nhãn hàng hoá ở VN thay đổi theo thời gian và khác nhau giữa các ngành hàng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên. Câu nói chung, không nêu số hiệu văn bản nên ít có nguy cơ hết hạn; khi tra lại được thì có thể kèm tên văn bản (Luật Quảng cáo và văn bản sửa đổi, nghị định về nhãn hàng hoá).",
+      "ghi_chu": "Hết hạn mức WebSearch dùng chung của lượt chạy ngay lần tìm đầu tiên; WebFetch tới thuvienphapluat.vn trả về 403. Không có nguồn nào được mở. Theo hiểu biết nền: Luật Quảng cáo 2012 đã được sửa đổi và có quy định riêng cho thực phẩm, mỹ phẩm, thuốc... nên câu này nhiều khả năng đúng, nhưng chưa đối chiếu được."
+    },
+    {
+      "slug": "ai-viet-mo-ta-san-pham-shop-online-khong-hua-qua-su-that",
+      "where": "quiz[4].explanation",
+      "quote": "Cam kết bồi hoàn, so sánh trực tiếp với đối thủ và công dụng liên quan sức khoẻ là những chỗ quy định quảng cáo thường chặt",
+      "claim": "Ba nhóm nội dung (cam kết bồi hoàn, so sánh trực tiếp với đối thủ, công dụng sức khoẻ) là chỗ quy định quảng cáo thường chặt hơn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ cách nói rào 'thường chặt' và chỉ dẫn hỏi pháp chế; không thêm số điều luật nếu chưa tra được bản hiện hành.",
+      "ghi_chu": "Theo hiểu biết nền: Luật Quảng cáo cấm quảng cáo so sánh trực tiếp với hàng cùng loại của tổ chức, cá nhân khác, và có quy định riêng cho sản phẩm liên quan sức khoẻ (thực phẩm chức năng, thuốc, mỹ phẩm). Riêng 'cam kết bồi hoàn' là nhóm ít chắc chắn nhất có quy định riêng. Chưa mở được nguồn vì hết hạn mức tìm kiếm."
+    },
+    {
+      "slug": "ai-viet-mo-ta-san-pham-shop-online-khong-hua-qua-su-that",
+      "where": "quiz[3].explanation",
+      "quote": "Xuất xứ chỉ được nói khi có giấy tờ chứng minh.",
+      "claim": "Ghi 'nhập khẩu chính hãng' / xuất xứ cần có chứng từ nhập khẩu hoặc giấy tờ nguồn gốc lô hàng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên: là nguyên tắc thực hành thận trọng, không khẳng định một điều luật cụ thể.",
+      "ghi_chu": "Phù hợp với quy định về ghi nhãn và xuất xứ hàng hoá và luật bảo vệ người tiêu dùng (cấm cung cấp thông tin sai lệch), theo hiểu biết nền. Bài đặt đây là nguyên tắc, nên rủi ro thấp. Chưa có nguồn được mở."
+    },
+    {
+      "slug": "ai-viet-mo-ta-san-pham-shop-online-khong-hua-qua-su-that",
+      "where": "sections[5] (aiLab spotError).segments[2].error",
+      "quote": "Chất liệu thật là da PU. \"Da thật\" là sai sự thật",
+      "claim": "Da PU (polyurethane) là da tổng hợp/nhân tạo, không phải da thật.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Là kiến thức phổ thông về vật liệu (PU leather là da nhân tạo phủ polyurethane). Không mở được nguồn vì hết hạn mức tìm kiếm, nhưng đây không phải thông tin dễ hết hạn."
+    },
+    {
+      "slug": "ai-viet-mo-ta-san-pham-shop-online-khong-hua-qua-su-that",
+      "where": "sections[7] (scenario).nodes.bad_post.text",
+      "quote": "Shop phải hoàn đơn, nhận đánh giá thấp và một khách phản ánh lên sàn.",
+      "claim": "Sàn thương mại điện tử có kênh để khách phản ánh người bán, và người bán có thể phải hoàn đơn khi hàng không đúng mô tả.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên; đây là tình huống minh hoạ, không nêu chính sách cụ thể của sàn nào.",
+      "ghi_chu": "Các sàn lớn đều có quy trình trả hàng/hoàn tiền khi 'hàng không đúng mô tả' theo hiểu biết nền; bài không nêu tên sàn, thời hạn hay mức phí nên không có chi tiết nào dễ hết hạn. Chưa mở nguồn."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "slug": "kiem-thu-tai-va-ke-hoach-dung-luong",
+  "id": 174,
+  "unit": "L012-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "cũng đúng và là lợi ích thật",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn (\"Vì sao cách hỏng chậm dần tốt hơn sập đột ngột?\") và lời giải tự nhận hai phương án nhiễu cũng đúng. Người hiểu bài chọn chúng sẽ bị chấm sai: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi (\"Lợi ích nào quyết định việc bạn chuẩn bị gì?\") hoặc thay hai nhiễu bằng hiểu lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba câu kia đều là thông tin cần có và cần ghi kèm con số.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Thông tin nào còn thiếu?\" không giới hạn, và lời giải tự nhận ba nhiễu đều là thông tin còn thiếu cần có. Bốn phương án đều đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Thông tin nào quyết định bạn phải chuẩn bị gì?\" hoặc viết lại ba nhiễu thành sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Điều kiện thứ hai cũng là cơ sở của kế hoạch dung lượng",
+      "loai": "su-pham",
+      "vi_sao": "Kế hoạch dung lượng - nửa tiêu đề bài - chỉ được dạy trong hai dòng closing, rồi quiz[4] hỏi về nó. Bài cũng không nối đỉnh tải × tăng trưởng × biên an toàn với trần đo được của một máy để ra số máy cần có, nên phương án nhiễu quiz[4].options[0] (trần đo được trừ khoảng an toàn) thực ra là nửa còn lại của cùng phép tính.",
+      "nguon": null,
+      "de_xuat": "Đưa phần kế hoạch dung lượng vào thân bài (thay 1 đổi 1 khối list hoặc làm giàu paragraph), có một phép tính mẫu: nhu cầu đỉnh dự kiến chia trần mỗi máy, cộng biên.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "nó là câu duy nhất cho ra hiểu biết không lỗi thời sau lần phát hành tới",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mạnh và tự mâu thuẫn: phần cạn trước cũng đổi theo phát hành (một truy vấn mới có thể biến cơ sở dữ liệu thành nút thắt), và chính flow sections[10].steps[4] thừa nhận \"vẫn nên kiểm lại khi kiến trúc thay đổi\". Luận điểm \"cách hỏng ổn định hơn con số trần\" của cả bài chỉ được khẳng định, không được giải thích vì sao.",
+      "nguon": null,
+      "de_xuat": "Hạ mức: \"cách hỏng đổi chậm hơn con số trần\" và nói khi nào phải đo lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "hiếm khi là bộ vi xử lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát không có nguồn; nhiều dịch vụ (mã hoá, nén, xử lý ảnh, ứng dụng nặng tính toán) cạn CPU trước. Khẳng định lặp ở diagram, realWorldExample, keyTakeaways và quiz[1] như một quy luật.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"thường không phải bộ vi xử lý trong các dịch vụ web đọc ghi cơ sở dữ liệu\" và giữ thông điệp \"đo, đừng đoán\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì dữ liệu giả thường có kích thước nhỏ hơn nên không tạo đủ tải cho hệ thống",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections[8].items[0]) yêu cầu dữ liệu \"lớn như thật\", nên người học có cơ sở bảo vệ phương án về kích thước; chỉ vế \"không tạo đủ tải\" là sai cơ chế. Nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu để sai rõ, ví dụ \"Vì dữ liệu thật làm truy vấn chạy nhanh hơn nhờ bộ nhớ đệm\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].hints[0]",
+      "quote": "Đổi dấu so sánh trong reduce.",
+      "loai": "quiz",
+      "vi_sao": "Gợi ý đầu tiên nói thẳng lời giải một ký tự (> thành <); bài tập vốn chỉ có một sửa đó, nên mở gợi ý là qua mà không cần hiểu \"giới hạn nhỏ nhất cạn trước\". Bài có mã nhưng không có câu quiz đọc mã nào.",
+      "nguon": null,
+      "de_xuat": "Để gợi ý 1 chỉ nói khái niệm (phần cạn trước là giới hạn nhỏ nhất), và thêm yêu cầu phụ thuộc vào hiểu, ví dụ in thêm tải tối đa của cả hệ thống hoặc tài nguyên cạn thứ hai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].starter",
+      "quote": "so: 64, giu: 0.02",
+      "loai": "ma",
+      "vi_sao": "Mô hình không nhất quán: một yêu cầu giữ luồng xử lý suốt lúc chờ cơ sở dữ liệu, nên thời gian giữ luồng (0,02 s) không thể ngắn hơn thời gian giữ kết nối (0,025 s). Đầu ra và kết luận không đổi (với 0,025 s luồng cho 2560 vẫn trên 2000), nhưng người học chép mô hình sẽ đo sai.",
+      "nguon": null,
+      "de_xuat": "Đặt giu của luồng xử lý ≥ 0,025 (ví dụ 0,03 → 2133/giây) và nói trong task rằng luồng bị giữ cả lúc chờ kết nối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Hệ thống đang tốt rồi sập đột ngột thì không có khoảng nào cả.",
+      "loai": "su-pham",
+      "vi_sao": "Bài bảo hỏi \"hỏng theo cách nào\" trước nhưng không dạy các cách hỏng có thể có và vì sao chúng xảy ra (hàng đợi phình, cạn bể kết nối, thử lại dồn, cắt tải/backpressure làm hỏng nhẹ nhàng), cũng không nêu các loại kiểm thử (load, stress, spike, soak) hay công cụ. Cơ chế chỉ nêu.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[6] bằng hai cách hỏng điển hình và điều biến sập đột ngột thành chậm dần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Đội chuẩn bị bằng cách nâng cấu hình máy sẽ thấy mức sử dụng bộ vi xử lý vẫn thấp trong khi hệ thống đã ngừng phục vụ.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này xuất hiện nguyên văn ở realWorldExample, sections[5] và quiz[1].explanation; closing chép lại quiz[4].explanation (\"Trung bình là con số sai ở đây\"); callout trùng lời giải câu mở đầu và quiz[2]. flow sections[10] chủ yếu nhắc lại thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại realWorldExample thành một tình huống cụ thể có số đo, và cho closing một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.peak.text",
+      "quote": "thêm bộ gộp kết nối",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ chuẩn không kèm từ gốc: kiểm thử tải (load testing), kế hoạch dung lượng (capacity planning), nút thắt (bottleneck), bộ gộp kết nối (connection pooler), biên an toàn (headroom). \"Kiểm thử tải thử trên máy kiểm thử\" ở nút plan cũng là câu lủng củng.",
+      "nguon": null,
+      "de_xuat": "Kèm từ gốc ở lần xuất hiện đầu; sửa câu thành \"Bạn chạy thử kiểm thử tải trên môi trường thử nghiệm\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt như mong đợi: in \"Cạn trước: Bộ vi xử lý\"."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng expectedOutput (4000, 3200, 2000, Kết nối cơ sở dữ liệu)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Trong phần lớn hệ thống thật, thứ cạn trước là số kết nối cơ sở dữ liệu, chiều dài hàng đợi, hoặc số luồng xử lý - hiếm khi là bộ vi xử lý. — có nguồn khảo sát nào ủng hộ khái quát này không, hay nên giới hạn phạm vi?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập biến \"phần cạn trước\" thành một phép tính cụ thể (số lượng chia thời gian giữ) và kịch bản khuyến mãi cho thấy đúng cái giá của việc nâng CPU khi nút thắt là kết nối.",
+  "giong_van": "Câu rõ và tự nhiên, nhưng cùng vài câu lặp nguyên văn ở nhiều trường, luận điểm chính chỉ được khẳng định, và nửa tiêu đề (kế hoạch dung lượng) dồn vào closing."
+}

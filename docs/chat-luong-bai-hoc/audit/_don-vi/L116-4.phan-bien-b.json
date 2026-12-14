@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-quy-trinh-hop-moi-tuan-co-ghi-chep",
+    "where": "quiz[0].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi đã tự giới hạn phạm vi bằng cụm 'trong quy trình họp có ghi chép', và chính bài định nghĩa quy trình đó là bốn bước (subtitle, diagram, flow, list, keyTakeaways đều mở bằng 'Xin phép'). Gửi lịch họp và chọn công cụ không phải bước nào trong bốn bước; với họp tuần lặp lại mỗi thứ Hai (bối cảnh của cả bài) lịch là điều kiện có sẵn, đúng như lời giải nói 'đã có từ trước'. Lời giải không đồng ý với người chọn 'Gửi lịch họp': nó xếp lịch vào tiền đề chứ không phải bước của quy trình. Nhiễu này là nhầm lẫn thật giữa điều kiện tiên quyết và bước quy trình. Còn một chút mơ hồ vì câu hỏi không ghi 'trong bốn bước' và không nhắc 'họp tuần', nên thêm vài chữ sẽ chặt hơn, nhưng đó là vấn đề câu chữ mức Low, không phải mức High như lời buộc: người học đã đọc bài không có lý do hợp lý để coi gửi lịch là một bước của quy trình.",
+    "bang_chung": "subtitle: 'Bốn bước lặp lại mỗi tuần: xin phép, ghi, kiểm bản chép, gửi biên bản.'; flow.steps[0].label: 'Bước 1 - Xin phép'; openingQuestion: 'Nhóm bạn họp tuần mỗi thứ Hai'; quiz[0].question: 'Bước nào trong quy trình họp có ghi chép phải làm đầu tiên?'"
+  }
+]

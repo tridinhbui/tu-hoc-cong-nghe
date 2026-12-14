@@ -1,0 +1,122 @@
+{
+  "slug": "khoa-chinh-khoa-ngoai-va-quan-he",
+  "id": 281,
+  "unit": "L024-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì dấu phẩy có thể xuất hiện trong chính giá trị nên việc tách chuỗi sẽ bị sai",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: giá trị chứa dấu phẩy làm tách chuỗi sai là một nhược điểm thật, được nêu phổ biến, của cột danh sách ngăn cách bằng dấu phẩy. Câu hỏi \"Vì sao ... là cách sai?\" không giới hạn \"lý do chính\", nên người hiểu bài bảo vệ được phương án này. (options[1] về chuỗi bị cắt cụt cũng xảy ra thật với VARCHAR ở MySQL chế độ không strict.)",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"lý do gốc\" hoặc thay nhiễu bằng một hiểu lầm sai hẳn, ví dụ \"Vì cơ sở dữ liệu quan hệ cấm ký tự dấu phẩy trong cột chuỗi\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Một hoặc nhiều cột định danh duy nhất từng hàng, không trùng và không được trống",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng theo chuẩn SQL nhưng sai với SQLite mà bài dùng để thực hành: cột TEXT PRIMARY KEY (không phải INTEGER PRIMARY KEY, không STRICT/WITHOUT ROWID) nhận NULL và nhận nhiều NULL (đã chạy: chèn hai NULL, đếm được 2). Bài đã báo giới hạn tương tự cho khoá ngoại (\"SQLite tắt mặc định\") nhưng không báo cái này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: trong SQLite, khoá chính không phải INTEGER thì nên khai báo thêm NOT NULL.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "cách nhận ra kiểu thứ ba khi nó đang giả dạng kiểu thứ hai",
+      "loai": "su-pham",
+      "vi_sao": "Lời hứa của phụ đề không được thân bài thực hiện: không đoạn nào dạy cách nhận ra một quan hệ nhiều nhiều đang bị cài như một nhiều; thân bài chỉ có callout về cột danh sách dấu phẩy, và application.secondary nói nó \"giả dạng một cột chuỗi\" chứ không phải kiểu thứ hai.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: dấu hiệu là bên \"một\" bắt đầu cần nhiều giá trị (cột danh sách, hàng bị nhân bản), kèm ví dụ đơn hàng - sản phẩm; hoặc sửa phụ đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Bảng nhân viên có cột phòng ban ghi thẳng tên phòng dưới dạng chuỗi. Vấn đề là gì?",
+      "loai": "su-pham",
+      "vi_sao": "Ý được hỏi (cùng một sự thật chép ra nhiều chỗ: đổi tên phải sửa mọi hàng, gõ sai tạo phòng mới) chỉ xuất hiện ở closing, không được dạy trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Đưa ví dụ phòng ban vào thân bài, ngay sau phần một nhiều, như một ca khoá ngoại thay cho chuỗi lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "báo cáo doanh thu tháng trước khác đi mỗi lần có người sửa bảng giá",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"giá tại thời điểm mua\" xuất hiện gần nguyên văn ở sáu chỗ: explanation câu mở đầu, realWorldExample, sections[9], flow steps[3], quiz[4].explanation, keyTakeaways[4]. Paragraph sections[3] cũng chép nguyên văn quiz[0].explanation, và whyItMatters trùng lead (\"đắt nhất\", \"tốn nhiều ngày\").",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở một chỗ trong thân bài; realWorldExample thay bằng ca khác (ví dụ xoá lan nhầm), quiz explanation thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai loại khoá",
+      "loai": "bien-tap",
+      "vi_sao": "Ba heading \"Hai loại khoá\" → \"Ba kiểu quan hệ\" → \"Ràng buộc khoá ngoại làm gì\" là nhãn, đọc riêng không ra mạch lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Ví dụ: \"Khoá chính là định danh, không phải số tự tăng\" → \"Kiểu quan hệ quyết định khoá đặt ở đâu\" → \"Khoá ngoại chặn mồ côi và quyết định lúc xoá\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].right.text",
+      "quote": "Chặn lại, xoá lan sang bảng con, hay đặt cột con về trống.",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ dịch tự chế đứng một mình: \"xoá lan\", \"dữ liệu mồ côi\", \"bảng nối\" không kèm ON DELETE CASCADE / RESTRICT / SET NULL, orphan, junction table; \"khoá chính/khoá ngoại\" không kèm primary key/foreign key trong thân bài. Người học sẽ gặp đúng các từ tiếng Anh này trong mã ngay ở bài tập.",
+      "nguon": null,
+      "de_xuat": "Kèm từ gốc lần đầu xuất hiện: xoá lan (ON DELETE CASCADE), chặn (RESTRICT), đặt trống (SET NULL).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba nhược điểm đó đều nghiêm trọng nhưng cái đầu là nặng nhất",
+      "loai": "bien-tap",
+      "vi_sao": "\"cái đầu\" chỉ ý đầu trong chính phương án đúng (thứ tự trong chuỗi không bị đảo) nên không sai, nhưng là tham chiếu vị trí dễ đọc nhầm sang phương án đầu sau khi đảo.",
+      "nguon": null,
+      "de_xuat": "Gọi tên: \"nhưng không ràng buộc được là nặng nhất\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In \"nhận\" và còn [(1, 1), (2, 1), (3, 2), (4, 99)], trượt như mong đợi."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput trên SQLite 3.50.4. Kiểm thêm: khai báo REFERENCES mà không PRAGMA foreign_keys = ON thì đơn khách 99 vẫn được nhận - khớp gợi ý của bài."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lý do đặt khoá ngoại ở bên nhiều được giải thích bằng cơ chế (mỗi hàng chỉ trỏ tới một hàng), flow nối khoá chính → khoá ngoại → bảng nối → xoá, và bài tập buộc phải bật PRAGMA foreign_keys mới qua.",
+  "giong_van": "Câu rõ, tự nhiên; heading là nhãn và một ý (giá tại thời điểm mua) bị chép lại ở sáu trường."
+}

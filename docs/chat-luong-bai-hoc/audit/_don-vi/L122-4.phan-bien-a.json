@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-phieu-thu-mot-trang-cho-moi-cong-cu-moi",
+    "where": "quiz[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections của bài này không có đoạn riêng dạy cân thời gian tiết kiệm với lỗi phải sửa. Nhưng lời buộc bỏ sót ba điều. (1) Block flow sections[5] bước 4 bảo đặt các phiếu cạnh nhau và nhìn cả thời gian lẫn số ý sai, nên bài có dạy xem hai đại lượng cùng lúc, chỉ không đưa công thức. (2) Đây là Bài 10, mini dự án tổng hợp, và chính flow đó dẫn lại 'bài 6 đến bài 9'. Bài 6 (2405) có kịch bản: nhanh hơn 16 phút nhưng sót một việc, nên dùng làm bản nháp và tự soát. Bài 9 (2408) dạy tính tỉ lệ sai rồi đặt mức dùng. (3) Phép so sánh không cần một tiêu chí chấm tinh vi: A chậm hơn B 3 phút (18 so với 21 phút tiết kiệm, đã tính lại) nhưng sai 2/10 so với 5/10. Cả ba phương án sai đều là lỗi suy luận rõ ràng và explanation gọi tên từng lỗi. Còn một khoảng trống nhỏ: trong thân bài chưa có câu nào nói thẳng ý này, nên nếu sửa thì chỉ cần đưa câu ở keyTakeaways vào paragraph. Mức High là thổi phồng.",
+    "bang_chung": "Tính lại: A 30−12=18 phút, sai 2/10. B 30−9=21 phút, sai 5/10. Chênh lệch: 3 phút và 3 ý sai. sections[5].steps[3].detail: 'Nhìn thời gian, số ý sai và điều khó chịu lặp lại.' sections[5].steps[0].detail: 'Làm theo bài 6 đến bài 9'. Bài 6 (thu-mot-cong-cu-trong-ba-muoi-phut-bang-mot-viec-that), scenario good: 'nhanh hơn 16 phút nhưng sót một việc... làm bản nháp và tự soát'. Bài 9 (thu-chi-tiet-bang-cau-hoi-co-dap-an-biet-truoc), flow: 'Tính tỉ lệ và đặt mức dùng'. keyTakeaways[4]: 'Nhanh hơn mà sai nhiều thì chưa chắc đã có lợi.' Thư mục verify-run/L122-4-a không tồn tại, nên không có mã nào để chạy."
+  }
+]

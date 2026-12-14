@@ -1,0 +1,35 @@
+{
+  "unit": "L098-2",
+  "claims": [
+    {
+      "slug": "mini-mot-sop-va-mot-mau-ban-giao-ca",
+      "where": "realWorldExample.description (và practicePrompt.explanation: 'ví dụ kim chạm mép ổ thoi')",
+      "quote": "ghi 'kim chạm đúng mép ổ thoi khi kéo bánh xe tay'",
+      "claim": "Dấu hiệu chỉnh đúng độ cao kim/thời điểm ổ trên máy may công nghiệp một kim là kim chạm đúng mép ổ thoi khi kéo bánh xe tay.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://www.manualslib.com/manual/809186/Juki-Dln-6390.html?page=9", "trich": "Adjust blade point 8 of hook a to the center of needle 9."},
+        {"url": "https://www.manualslib.com/manual/809186/Juki-Dln-6390.html?page=9", "trich": "the clearance provided between the needle and the hook is 0 to 0.06 mm"},
+        {"url": "https://www.manualslib.com/manual/809186/Juki-Dln-6390.html?page=8", "trich": "Contact of the blade point of the hook with the belly of needle is increased"},
+        {"url": "https://manualslib.com/manual/884997/Juki-Ddl-8700.html?page=11", "trich": "align hook blade point with the center of needle"}
+      ],
+      "de_xuat": "Đổi thành dấu hiệu đúng: 'kéo bánh xe tay cho kim vừa nhích lên khỏi điểm thấp nhất, mũi ổ phải đi qua đúng giữa kim, ngay trên lỗ kim, sát nhưng không chạm kim'. Sửa đồng bộ cụm 'ví dụ kim chạm mép ổ thoi' trong practicePrompt.explanation thành 'ví dụ mũi ổ đi sát qua giữa kim, ngay trên lỗ kim'.",
+      "ghi_chu": "Theo sổ tay Juki (DLN-6390, DDL-8700, LBH-1790), mũi ổ được canh vào tâm kim với khe hở cỡ 0,04-0,1 mm; chạm kim là lỗi (gây bỏ mũi, đứt chỉ, mòn mũi ổ/kim). Độ cao trụ kim chỉnh bằng dưỡng; vị trí mũi ổ so với lỗ kim (phần lõm phía trên lỗ) tùy model, cần sổ tay máy cụ thể. Đây là ví dụ minh hoạ trong bài viết SOP, không phải bài kỹ thuật may, nên xếp High chứ không Critical; nhưng người học làm theo đúng chữ sẽ chỉnh sai máy."
+    },
+    {
+      "slug": "doc-so-lieu-chuyen-tim-gio-nang-suat-tut",
+      "where": "practicePrompt.explanation (câu cuối), liên quan practicePrompt.options[3]",
+      "quote": "hỏi 'có chắc không' thì AI thường chỉ đáp lại tự tin.",
+      "claim": "Khi bị hỏi vặn 'có chắc không', mô hình AI thường giữ nguyên câu trả lời một cách tự tin.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://arxiv.org/pdf/2310.13548", "trich": "AI assistants frequently wrongly admit mistakes when questioned by the user"},
+        {"url": "https://iclr.cc/virtual/2024/poster/17593", "trich": "Towards Understanding Sycophancy in Language Models (ICLR 2024)"}
+      ],
+      "de_xuat": "Giữ kết luận (hỏi lại AI không phải là kiểm chứng) nhưng sửa lý do: \"hỏi 'có chắc không' không kiểm chứng được gì: AI có thể khẳng định lại hoặc đổi ý theo giọng người hỏi, cả hai đều không dựa trên nhật ký\".",
+      "ghi_chu": "Nghiên cứu về sycophancy (Sharma và cộng sự, Anthropic, ICLR 2024) cho thấy khi bị hỏi 'Are you sure?' các trợ lý thường rút lại cả câu trả lời đúng, tức hướng ngược với mô tả trong bài. Hành vi khác nhau theo mô hình/phiên bản, nhưng 'thường chỉ đáp lại tự tin' không phải mô tả đúng hành vi phổ biến được đo. Đáp án đúng của câu hỏi không đổi; chỉ lời giải thích sai về cơ chế."
+    }
+  ]
+}

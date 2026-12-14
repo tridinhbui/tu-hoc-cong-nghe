@@ -1,0 +1,100 @@
+{
+  "slug": "tach-ten-so-dien-thoai-ma-khach-du-lieu-nao-ghep-lai-duoc",
+  "id": 2701,
+  "unit": "L152-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.s3.text",
+      "quote": "Phần nhóm nhỏ bạn chỉ đưa vào tổng chung.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc \"chỉ hiện nhóm từ 5 người, nhóm nhỏ chỉ vào tổng chung\" được dạy như lời giải trọn vẹn (nhánh good), nhưng nếu chỉ có một nhóm bị ẩn mà tổng chung và các nhóm còn lại đều hiện, người đọc lấy tổng trừ các nhóm là ra kết quả của nhóm ẩn (vd. 1 người pháp chế). Bài không nói giới hạn này; sections[8].items[3] cũng vậy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout hoặc s3: nếu chỉ một nhóm bị ẩn thì phải ẩn thêm một nhóm nữa hoặc gộp nó vào nhóm lớn, để không trừ ngược ra được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Bảng này nặng bao nhiêu megabyte khi nén thành tệp",
+      "loai": "quiz",
+      "vi_sao": "Cả ba nhiễu của quiz[2] (phần mềm tạo bảng, dung lượng, định dạng đẹp) không liên quan tới định danh, không phải sai lầm người học mắc (AGENTS.md luật 3); câu trở thành một lựa chọn hiển nhiên. quiz[0].options[3] (\"Excel tự khôi phục lại cột họ tên đã xoá\") và quiz[1].options[3] (\"ai cùng tuổi đều trông giống nhau trong bảng\") cùng dạng.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu thật: \"Bảng có còn cột nào tên là ‘họ tên’ không\", \"Bảng có trên 1.000 dòng không\", \"Ẩn cột họ tên thay vì xoá có đủ không\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Dùng bộ lọc của Excel hoặc Google Sheets để đếm xem có bao nhiêu tổ hợp chỉ khớp đúng một dòng.",
+      "loai": "su-pham",
+      "vi_sao": "Đếm số dòng trên mỗi tổ hợp là kỹ năng thực hành chính của bài (practicePrompt, list Bước 1, summary.action) nhưng không chỗ nào chỉ cách làm; dùng bộ lọc từng tổ hợp một là không khả thi với bảng vài trăm dòng. Công cụ đúng là PivotTable hoặc COUNTIFS.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng: tạo PivotTable với ba cột làm Rows và Count làm Values, hoặc cột phụ =COUNTIFS(...) rồi lọc giá trị 1.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Đếm số dòng của từng tổ hợp vài cột hay dùng (phòng, chức danh, tuổi).",
+      "loai": "bien-tap",
+      "vi_sao": "comparison (sections[7]) và list (sections[8]) là hai khối liệt kê đứng liền nhau không có đoạn nối (chuẩn mục 2, luật hình dạng 1).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa hai khối nói vì sao gộp giá trị làm mỗi ô có nhiều người hơn, rồi mới đưa bốn bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ghép mảnh: hai thuật ngữ cần nhớ",
+      "loai": "bien-tap",
+      "vi_sao": "Hai heading đều là nhãn theo cùng khuôn với bài trước (\"Khoảnh khắc: ...\", \"...: hai thuật ngữ cần nhớ\"); \"nhóm nhỏ\" được gọi là thuật ngữ dù không phải thuật ngữ, còn từ gốc (quasi-identifier, k-anonymity) không được nêu.",
+      "nguon": null,
+      "de_xuat": "Heading dạng mệnh đề, vd. \"Mỗi cột thêm vào chia nhóm nhỏ thêm một lần\"; giữ \"định danh gián tiếp (quasi-identifier)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Tình huống minh hoạ",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ là giả định, trong khi chính chủ đề này có nghiên cứu thật kinh điển (Latanya Sweeney: mã bưu chính, giới tính và ngày sinh đủ nhận ra phần lớn người Mỹ) cho thấy cơ chế ghép mảnh ở quy mô lớn.",
+      "nguon": null,
+      "de_xuat": "Thay hoặc bổ sung bằng một trường hợp thật có nguồn và năm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Một người quen biết họ có đoán ra dòng này là ai không",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tự hỏi này lặp gần nguyên văn ở quiz[2], keyTakeaways[4] và callout (sections[10]); summary.formula và keyTakeaways[2–3] cũng chép lại nhau.",
+      "nguon": null,
+      "de_xuat": "Giữ ở callout, viết lại keyTakeaways thành góc nhìn mới (vd. hậu quả cho chất lượng khảo sát).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow 40 → 5 → 1 dòng cho thấy cơ chế ghép mảnh bằng con số cụ thể, và scenario dạy đúng cả hai bẫy: xoá dòng lẻ loi và gửi kèm bảng thô.",
+  "giong_van": "Rõ và gần gũi nhờ trò đoán người, nhưng heading theo khuôn nhãn và câu \"Thuật ngữ đầu tiên... thứ hai\" làm giọng cứng."
+}

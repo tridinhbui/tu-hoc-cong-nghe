@@ -1,0 +1,91 @@
+{
+  "slug": "tro-ly-dung-chung-tai-lieu-nhay-cam-nam-o-dau",
+  "id": 2375,
+  "unit": "L119-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Trợ lý dùng chung trả lời bất kỳ ai hỏi; nó không biết ai có quyền xem gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với tệp tải lên làm tài liệu nền của một trợ lý tự tạo, nhưng được nói như tính chất chung của mọi trợ lý; một số trợ lý doanh nghiệp đọc tài liệu qua kết nối với kho tài liệu và lọc theo quyền của từng người dùng. Bài không nói giới hạn của phát biểu.",
+      "nguon": null,
+      "de_xuat": "Nói rõ phạm vi: 'tệp bạn tải lên làm tài liệu nền' thì mọi người dùng trợ lý đều hỏi ra được; trợ lý đọc qua kết nối có lọc quyền là trường hợp khác cần hỏi bộ phận IT.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Các lý do kia đều là điều không có thật hoặc quy cho ác ý",
+      "loai": "quiz",
+      "vi_sao": "Chính lời giải thừa nhận hai nhiễu ('tự gửi tài liệu nền cho khách hàng bên ngoài', 'tự xoá sau vài ngày nên không bao giờ hữu ích') là chuyện không có thật, tức không phải sai lầm người học thật mắc (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, vd. 'Vì đồng nghiệp sẽ chép câu trả lời ra ngoài' hoặc 'Vì trợ lý sẽ đem tài liệu đi huấn luyện mô hình chung'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Trợ lý chung đọc lại cho mọi người những gì bạn đưa vào, không hơn không kém.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn sections[10].lines[0] 'Trợ lý chung đọc lại cho mọi người những gì bạn đã đưa vào.'; ý 'lời dặn đừng nói không phải khoá' còn lặp ở explanation, feynman, quiz[0], quiz[1], quiz[3], comparison, callout, keyTakeaways và summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. việc rút một tài liệu đã tải lên không thu hồi được câu trả lời đã đưa ra).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Không chắc thì hỏi người phụ trách dữ liệu hoặc pháp chế của công ty, đừng tự đoán.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; list và comparison đứng liền nhau không có đoạn nối (luật hình dạng 1), và sau heading duy nhất là chuỗi flow, list, comparison, aiLab, callout, scenario, closing.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison ('Lời dặn là lời nhắc, không phải ổ khoá') và một đoạn nối giữa list và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_reid.text",
+      "quote": "Phòng 30 người, nhiều chức danh chỉ có một người, nên nhìn dòng lương là đoán ra ai.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế tái nhận dạng sau khi xoá tên - điểm sâu nhất của bài - chỉ có trong một nhánh xấu của scenario, nằm trong mục gập; thân bài không dạy, và cũng không nói khung lương theo bậc vẫn lộ khi một bậc chỉ có một người. Ngoài ra s2 nói trợ lý cho 80 người nhưng ở đây gọi là 'Phòng 30 người'.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu về tái nhận dạng vào paragraph 'Câu hai' và sửa 'Phòng 30 người' thành 'File 30 người'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.good.text",
+      "quote": "Bạn thử hỏi vòng \"người đứng đầu nhận bao nhiêu\" và nó không có dữ liệu để trả lời.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với khung lương theo bậc, trợ lý vẫn trả lời được khoảng lương của bậc cao nhất, tức gần đúng lương người đứng đầu nếu bậc đó chỉ có một người; câu 'không có dữ liệu' quá lạc quan.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'nó chỉ trả lời được khoảng lương của bậc, không nêu ai' và nhắc gộp bậc chỉ có một người.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Trợ lý dùng chung trả lời bất kỳ ai hỏi; nó không biết ai có quyền xem gì. — Ở 2026-11, các trợ lý doanh nghiệp đọc tài liệu qua kết nối (vd. kho tài liệu công ty) có lọc theo quyền của từng người dùng không; nếu có, cần giới hạn câu này vào tệp tải lên làm tài liệu nền."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ bảng lương, bài soát lỗi sáu tài liệu và phân biệt 'khoá thật' với 'khoá giả' rất sát việc người học sẽ làm; nhánh tái nhận dạng sau khi xoá tên là một bẫy thật.",
+  "giong_van": "Câu ngắn, tự nhiên, ẩn dụ cuốn sổ ở bàn chung dễ nhớ; nhưng cùng một ý lặp ở gần mười chỗ và chỉ một heading."
+}

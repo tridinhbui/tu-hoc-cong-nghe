@@ -1,0 +1,171 @@
+{
+  "slug": "phan-mem-tiet-kiem-nang-luong",
+  "id": 805,
+  "unit": "L038-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "2kW (= giả định tám máy tắt đi tiết kiệm trọn công suất đỉnh của chúng)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi kèm không ra con số bên cạnh: tám máy × 400W đỉnh = 3,2kW, không phải 2kW (đã tính lại).",
+      "nguon": null,
+      "de_xuat": "Sửa thành '3,2kW (= 8 × 400W, coi máy tắt đi tiết kiệm trọn công suất đỉnh)'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "800W (= chỉ tính phần chênh lệch công suất của hai máy còn lại sau khi gộp)",
+      "loai": "dap-an",
+      "vi_sao": "Hai máy còn lại đi từ 220W lên 300W mỗi máy, chênh 2 × 80W = 160W (và theo chiều tăng), không phải 800W. Phép tính ghi kèm không sinh ra con số.",
+      "nguon": null,
+      "de_xuat": "Viết lại một nhiễu có số học đúng, ví dụ '1,8kW (= 2,2kW − 2 × 200W, quên phần tăng theo tải của hai máy còn lại)'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "400W (= tính đúng phần tiết kiệm của một máy rồi quên nhân với số máy tắt)",
+      "loai": "dap-an",
+      "vi_sao": "Một máy ở 10% tiêu thụ 220W, nên 'phần tiết kiệm của một máy' là 220W, không phải 400W; 400W là công suất đỉnh. Phép tính ghi kèm không ra con số.",
+      "nguon": null,
+      "de_xuat": "Sửa thành '220W (= công suất của một máy ở 10%, quên nhân với tám máy tắt)' hoặc đổi chú thích cho khớp.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao chuyển dịch vụ sang vùng điện tái tạo không giảm tổng phát thải?",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định vô điều kiện là quá đơn giản hoá: chuyển tải khỏi vùng A sang vùng B làm giảm phát thải biên ở A và tăng phát thải biên ở B; tổng chỉ 'không đổi' khi cả hai cùng một lưới và điện tái tạo ở B đã dùng hết. Nếu vùng cũ chạy than còn vùng mới có tái tạo dư (bị cắt giảm), tổng phát thải giảm thật. Thân bài có nêu điều kiện ('khi lượng tái tạo trong vùng ấy là hữu hạn', callout về điện sạch đang dư) nhưng câu mở đầu và quiz này dạy như định luật.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện vào đề: 'Trong cùng một lưới, khi điện tái tạo đã được dùng hết…', và một câu trong thân bài về phát thải biên ở vùng cũ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Viết lại mã dễ sinh lỗi mới mà phần tiết kiệm không lớn",
+      "loai": "quiz",
+      "vi_sao": "Vế 'phần tiết kiệm không lớn' chính là kết luận của bài (máy vẫn bật nên hoá đơn gần như không đổi). Người hiểu bài có thể bảo vệ phương án này như một câu trả lời đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật, ví dụ 'Viết lại mã chỉ có ích khi cụm đã chạy trên 90%'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Giảm trên sổ sách, nhưng tổng điện tiêu thụ không đổi",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi là về phát thải, đáp án lại nói về 'tổng điện tiêu thụ' - điều hiển nhiên đúng với mọi lần đổi vùng và không phải lý lẽ của bài. Lời giải nói 'tổng phát thải của lưới không đổi'. Bài trộn hai đại lượng (feynman.intro và comparison cũng nói 'tổng tiêu thụ không đổi').",
+      "nguon": null,
+      "de_xuat": "Viết 'Giảm trên sổ sách, nhưng tổng phát thải của lưới gần như không đổi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].variables[3].description",
+      "quote": "Đây là thừa số duy nhất đổi được mà không phải sửa mã.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tự mâu thuẫn: practicePrompt.explanation nói gộp tải tiết kiệm gần ba phần tư 'và không dòng mã nào phải sửa', và PUE cũng đổi được bằng cách chuyển trung tâm dữ liệu.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu này hoặc viết 'thừa số duy nhất đổi được mà không đổi lượng công việc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].nodes.ket_tot.text",
+      "quote": "Số máy giảm một nửa, điện giảm theo, và đó là khoản giảm thật vì công việc thừa đã được xoá.",
+      "loai": "ky-thuat",
+      "vi_sao": "Gộp tải từ mức 10% không phải 'giảm một nửa' (10 máy → 2 máy là giảm 80%), điện không 'giảm theo' tỷ lệ số máy, và gộp tải không xoá công việc thừa - đó là hai việc khác nhau mà chính bài phân loại riêng.",
+      "nguon": null,
+      "de_xuat": "Viết 'Số máy giảm từ mười xuống hai, điện giảm khoảng ba phần tư, và đó là khoản giảm thật vì máy rảnh đã được tắt'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[15].lines[0]",
+      "quote": "Máy nhàn rỗi ăn nửa công suất, nên mức sử dụng thấp là lãng phí lớn nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn keyTakeaways[0]; còn feynman.rows lặp lại hai list ở sections[5] và sections[7]. Thân bài thì heading → list → heading → list liền nhau, không đoạn nối nói vì sao hai nhóm khác nhau ngoài callout.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. 'mọi khoản giảm thật đều kiểm được bằng hoá đơn'), và thêm một paragraph giữa hai list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].title",
+      "quote": "Bốn thừa số",
+      "loai": "su-pham",
+      "vi_sao": "Khối formula không đưa ra phương trình nào nối bốn thừa số (vd. phát thải ≈ số máy × P(U) × giờ × PUE × CI); U và P thực ra không nhân thẳng với nhau, nên chữ 'thừa số' gây hiểu sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng công thức tường minh trước bốn biến và đổi tiêu đề thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "đang lãng phí gần như toàn bộ điện của nó",
+      "loai": "ky-thuat",
+      "vi_sao": "Với mô hình của chính bài, máy ở 10% ăn 55% công suất đỉnh; nếu điện tỉ lệ thuận với việc thì chỉ cần 10%, nên phần 'lãng phí' khoảng 82%, không phải 'gần như toàn bộ'.",
+      "nguon": null,
+      "de_xuat": "Viết 'lãng phí phần lớn điện của nó - khoảng bốn phần năm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 216/216/0 kWh (0%) - trượt, và chính đầu ra này cho thấy mô hình tỉ lệ thuận không thấy được lợi ích của gộp tải."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 1188 / 324 / 864 kWh (73%), khớp expectedOutput; gợi ý 165W và 225W đúng."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại: 10×220W = 2,2kW, 2×300W = 0,6kW, chênh 1,6kW (đúng). Chú thích nhiễu: 8×400W = 3,2kW ≠ 2kW; chênh hai máy còn lại 160W ≠ 800W; một máy ở 10% = 220W ≠ 400W."
+    },
+    {
+      "where": "quiz[3].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "1,8/1,2 = 1,5, khớp 'tốn thêm một nửa'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Hạ tầng máy tính tiêu thụ điện ở quy mô của một quốc gia trung bình - so với số liệu IEA mới nhất về điện năng trung tâm dữ liệu (2024–2026), có phải lớn hơn 'quốc gia trung bình' không?",
+    "máy nhàn rỗi vẫn ăn khoảng một nửa mức đỉnh - còn đúng với máy chủ thế hệ 2025–2026 (SPECpower) không, hay đã thấp hơn?",
+    "Trung tâm dữ liệu hiện đại quanh 1,2; phòng máy tự dựng thường trên 1,8 - đối chiếu khảo sát PUE gần nhất (Uptime Institute).",
+    "Chênh nhau tới mười lần giữa các vùng và tới ba lần trong cùng một ngày - đối chiếu số liệu cường độ phát thải lưới hiện tại (chênh giữa vùng có thể vượt mười lần).",
+    "Phần lớn cụm máy nội bộ chạy dưới hai mươi phần trăm - cần nguồn."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế công suất nhàn rỗi được dạy bằng một bài tập mà chính mã khởi đầu (mô hình tỉ lệ thuận) cho ra 0% tiết kiệm, nên người học thấy tận mắt vì sao gộp tải mới là khoản giảm thật.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn, có phép thử 'còn giá trị khi mọi vùng đều sạch' rất đáng nhớ; nhưng các chú thích số học của nhiễu viết ẩu và vài khẳng định tuyệt đối tự mâu thuẫn."
+}

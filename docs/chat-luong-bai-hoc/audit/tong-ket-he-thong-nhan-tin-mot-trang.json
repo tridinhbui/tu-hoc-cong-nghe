@@ -1,0 +1,120 @@
+{
+  "slug": "tong-ket-he-thong-nhan-tin-mot-trang",
+  "id": 2499,
+  "unit": "L131-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].steps[3].detail",
+      "quote": "Tin gửi khách chỉ đi trong giờ yên tĩnh đã đặt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đảo ngược định nghĩa: giờ yên tĩnh là khung KHÔNG gửi tin (bài 17 của chặng: 'khi nào tin nhắn không được gửi đi', khung gửi 8-21 giờ, ngoài khung thì xếp hàng). Câu này nói tin chỉ đi trong giờ yên tĩnh; diagram[2] 'Chạy theo khung giờ yên tĩnh' cũng mơ hồ theo cùng hướng.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Tin gửi khách chỉ đi trong khung giờ gửi (vd. 8-21 giờ); phát sinh trong giờ yên tĩnh thì xếp hàng tới sáng.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "4. Giờ yên tĩnh: 8-21 giờ; mã xác thực là ngoại lệ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trang mẫu 'đạt' mà bài bảo người học làm theo ghi khung GỬI 8-21 giờ dưới nhãn 'Giờ yên tĩnh'. Người tiếp quản đọc theo nghĩa đúng của từ sẽ hiểu là không gửi tin từ 8 tới 21 giờ - đúng kiểu hiểu sai khi bàn giao mà bài muốn tránh. sections[6] lại ghi đúng 'tự gửi trong 8-21 giờ', nên bài tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành '4. Khung gửi: 8-21 giờ (ngoài khung là giờ yên tĩnh, tin xếp hàng tới 8 giờ); mã xác thực là ngoại lệ.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Số giờ là phần còn lại sau khi bạn đã dành thời gian duyệt các thư cần người duyệt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Biểu thức của chart là x * mins / 60 với x là số thư TỰ XỬ LÝ; không có hạng nào trừ thời gian duyệt. Chú thích mô tả một con số ròng mà chart không tính, và mâu thuẫn với công thức gộp mà quiz[2], quiz[3], keyTakeaways dạy.",
+      "nguon": null,
+      "de_xuat": "Sửa caption: 'Số giờ gộp: thư tự xử lý × phút tiết kiệm ÷ 60, chưa trừ thời gian bạn kiểm lại thư tự gửi.' Có thể nói thêm đó là giới hạn của phép đo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[1].text",
+      "quote": "Đúng nội dung nhưng viết tản văn nên khó tra cứu.",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi 'requires' đã chọn tốt. Phản hồi này chỉ cần 'input', nên người chọn đúng dữ liệu + đúng bốn mục + SAI ở 'gap' (để AI tự điền) nhận lời nhận xét 'viết tản văn' dù họ đã chọn bốn mục - phản hồi không khớp lỗi họ mắc.",
+      "nguon": null,
+      "de_xuat": "Thêm một phản hồi requires ['input','shape'] cho thấy AI tự điền chỗ trống (vd. bịa quy tắc thư hoàn tiền), đặt trước phản hồi tản văn; đổi phản hồi tản văn thành requires ['input','gap'].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một trang gom lại biến chúng thành một thứ đọc được.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn văn xuôi duy nhất của bài có ba câu; cả bài chỉ một heading. Không có đoạn nào giải thích cách quyết định một loại thư là tự xử lý hay cần người duyệt, vì sao đường đi menu mục nhanh, hay vì sao phép đo giờ cần kiểm được. comparison (sections[6]) và list (sections[7]) là hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list sections[7] (lặp ý flow) bằng paragraph có cụm in đậm: tiêu chí người duyệt (số tiền, cam kết, khiếu nại), vì sao ghi việc thay vì menu, giới hạn của phép đo giờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Thư có số tiền, cam kết hoặc phản hồi khiếu nại của khách",
+      "loai": "quiz",
+      "vi_sao": "Tiêu chí 'số tiền / cam kết / khiếu nại' để xếp thư vào nhóm người duyệt không được dạy trong thân bài; chỉ có ở keyTakeaways[1] (thiếu khiếu nại) và trong lời giải quiz. Bài tổng kết nên có thể dựa vào bài trước của chặng, nhưng thân bài này chỉ đưa ví dụ 'Báo giá: AI soạn, chị Lan duyệt' mà không nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Nêu tiêu chí trong paragraph thân bài (xem đề xuất sections[3]/[7]).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Trang của bạn ghi: 'Thư báo giá: AI soạn, chị Lan duyệt'. Đó thuộc nhóm nào?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi đã chứa đáp án ('chị Lan duyệt'), nên chọn 'Người duyệt trước khi gửi' không cần hiểu gì. Cùng kiểu với quiz[0].options[0] 'Nhiều trang sẽ làm hệ thống chạy chậm hơn' và openingOptions[3] 'Mô tả thật dài về lý do bạn thích từng tính năng của AI': nhiễu không phải sai lầm thật, loại ngay khi đọc (AGENTS.md luật 3-4).",
+      "nguon": null,
+      "de_xuat": "Hỏi một ca chưa gắn nhãn, vd. 'Thư xác nhận đổi lịch giao hàng có kèm phí phát sinh 30.000đ thuộc nhóm nào?'; thay hai nhiễu kia bằng nhầm lẫn thật (vd. 'Một trang để AI đọc làm prompt hệ thống').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Tên công cụ, phiên bản hay đường đi menu đổi liên tục nên nhanh lỗi thời.",
+      "loai": "su-pham",
+      "vi_sao": "Bài gộp tên công cụ với đường đi menu và khuyên bỏ cả hai, nhưng người tiếp quản cần biết mỗi quy tắc nằm ở đâu (hộp thư nào, công cụ nào) mới sửa được; chính quiz[4].explanation lại nói 'Tên công cụ không phải thông tin mật'. Quá đơn giản hoá có thể khiến trang bàn giao thiếu chỗ cấu hình.",
+      "nguon": null,
+      "de_xuat": "Phân biệt: ghi nơi quy tắc được cấu hình (tên công cụ, tài khoản), bỏ đường đi menu và ảnh chụp từng bước.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Đo bằng số thư tự xử lý × phút tiết kiệm ÷ 60.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng công thức xuất hiện ở sections[7].items[3], application.message, keyTakeaways[2], quiz[2] và quiz[3]; bốn mục của trang lặp ở openingOptions, summary.formula, keyTakeaways[0], application, aiLab. Các vị trí sau không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Ở keyTakeaways nói giới hạn của phép đo (chưa trừ thời gian kiểm lại) thay vì chép công thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[4] chart.series[0].expr", "ket_qua": "khop", "ghi_chu": "Tính x * mins / 60 ở bốn góc (x 0/100, mins 0/10): 0, 0, 0, 16,67 - không NaN/Infinity; nhưng không trừ thời gian duyệt như caption nói."},
+    {"where": "quiz[3].options", "ket_qua": "khop", "ghi_chu": "3×40÷60 = 2; 40÷3 = 13,33; 3×40 = 120; 40÷60×3÷4 = 0,5 - mọi phép tính ghi trong phương án ra đúng con số bên cạnh."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "gio-yen-tinh-khong-nhan-tin-ban-dem", "noi_dung": "Bài 17 định nghĩa giờ yên tĩnh là lúc tin KHÔNG được gửi, khung gửi 8-21 giờ; bài này ghi 'Giờ yên tĩnh: 8-21 giờ' và 'Tin gửi khách chỉ đi trong giờ yên tĩnh'."}
+  ],
+  "diem_manh": "Ví dụ trang mẫu cụ thể (chị Lan duyệt báo giá, nhắc một tuần và một ngày trước) và phép tính giờ tiết kiệm kiểm được, nhiễu số mang đúng phép tính sai.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài gần như toàn khối liệt kê với một heading duy nhất và một đoạn văn ba câu, nên đọc giống danh mục hơn là lời giải thích."
+}

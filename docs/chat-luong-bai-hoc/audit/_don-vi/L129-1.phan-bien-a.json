@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "dat-ten-tep-tu-dong-de-ba-thang-sau-van-tim-ra",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải mở bằng 'Chỉ tên đầu tiên...' nhưng đáp án đúng không đứng đầu ở bất kỳ thứ tự nào: lessons-data có correct=3, bản gốc lib/ai-work-lessons/s53-c.ts có correct=2; phương án [0] ở cả hai là 'BaoGia_final_moi_nhat_sua_lan_3', chính là tên mà câu tiếp theo của lời giải chê. Không có bản override hay bản dịch en cho slug này, renderer không xáo phương án (LessonRecallWidget chỉ xáo câu hỏi). Lỗi có thật, nhưng tôi hạ xuống Medium: điểm vẫn chấm đúng (key trỏ đúng đáp án), và các tiêu chí 'ngày, đối tác, loại, số bản' giúp người học nhận ra tên được khen. Dù vậy câu đầu vẫn chỉ sang một phương án sai.",
+    "bang_chung": "lib/lessons-data/dat-ten-tep-tu-dong-de-ba-thang-sau-van-tim-ra.json quiz[1]: options[0]='BaoGia_final_moi_nhat_sua_lan_3', options[3]='2025-10-14_MinhPhat_BaoGia_v2', correct=3; lib/ai-work-lessons/s53-c.ts:61-67 options[0] giống hệt, options[2]='2025-10-14_MinhPhat_BaoGia_v2', correct=2; explanation: 'Chỉ tên đầu tiên có đủ ngày, đối tác, loại và số bản'"
+  }
+]

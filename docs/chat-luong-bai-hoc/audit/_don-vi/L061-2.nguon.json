@@ -1,0 +1,149 @@
+{
+  "unit": "L061-2",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt chạy đã cạn ngay từ truy vấn đầu tiên (giới hạn chung 200 lượt/turn). Thử WebFetch trực tiếp: thuvienphapluat.vn trả 403, vbpl.vn chưa tải xong nội dung, chinhphu.vn trang chủ không có tin liên quan. Vì vậy KHÔNG có nguồn nào được mở để xác nhận; mọi khẳng định để chua-xac-minh. Trong ghi_chu có nhận định theo kiến thức mô hình (mốc tri thức 6/2026), chỉ dùng để ưu tiên tra lại, không phải nguồn.",
+  "claims": [
+    {
+      "slug": "su-dong-y-va-quyen-chu-the-du-lieu",
+      "where": "explanation",
+      "quote": "Sự đồng ý theo Nghị định 13 phải là hành động chủ động, rõ ràng và cho từng mục đích cụ thể",
+      "claim": "Căn cứ pháp lý hiện hành về sự đồng ý là Nghị định 13/2023/NĐ-CP.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra vbpl.vn: Luật BVDLCN 91/2025/QH15 (hiệu lực 01/01/2026) và nghị định hướng dẫn. Nếu xác nhận, đổi căn cứ thành 'Luật Bảo vệ dữ liệu cá nhân 2025' thay cho 'Nghị định 13'.",
+      "ghi_chu": "Theo kiến thức mô hình (chưa mở được nguồn): Luật 91/2025/QH15 thông qua 26/6/2025, hiệu lực 01/01/2026; Nghị định 356/2025/NĐ-CP hướng dẫn luật và thay Nghị định 13/2023. Nếu đúng thì căn cứ 'Nghị định 13' là het-han (Critical vì bài dạy luật đã thay). Nội dung thực chất (đồng ý chủ động, rõ ràng, theo mục đích, im lặng không là đồng ý, rút được) nhiều khả năng vẫn giữ trong luật mới."
+    },
+    {
+      "slug": "su-dong-y-va-quyen-chu-the-du-lieu",
+      "where": "explanation; sections[2].text; keyTakeaways[0]",
+      "quote": "vì đồng ý rút được bất cứ lúc nào, hệ thống phải có đường rút",
+      "claim": "Chủ thể dữ liệu có quyền rút đồng ý bất cứ lúc nào.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nội dung; cập nhật căn cứ sang luật hiện hành sau khi tra.",
+      "ghi_chu": "Theo kiến thức mô hình: có ở NĐ 13 (Điều 12) và được giữ trong Luật 91/2025. Chưa mở được nguồn."
+    },
+    {
+      "slug": "su-dong-y-va-quyen-chu-the-du-lieu",
+      "where": "explanation",
+      "quote": "ô tích sẵn, im lặng coi như đồng ý, hay gộp mọi mục đích vào một dòng chấp nhận điều khoản đều không đạt",
+      "claim": "Im lặng/ô tích sẵn không phải là sự đồng ý; đồng ý phải theo từng mục đích.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đối chiếu điều về sự đồng ý trong Luật 91/2025 trước khi giữ nguyên.",
+      "ghi_chu": "Theo kiến thức mô hình: NĐ 13 Điều 11 ghi im lặng/không phản hồi không được coi là đồng ý và đồng ý cho nhiều mục đích phải liệt kê từng mục đích. Chưa mở được nguồn."
+    },
+    {
+      "slug": "su-dong-y-va-quyen-chu-the-du-lieu",
+      "where": "sections[3] (conceptTable 'Bốn quyền và việc tương ứng phải làm')",
+      "quote": "Bốn quyền và việc tương ứng phải làm",
+      "claim": "Bài nêu bốn quyền (biết, rút đồng ý, xoá, ...) như các quyền của chủ thể dữ liệu.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ghi rõ đây là bốn quyền chọn lọc, luật có nhiều quyền hơn; tra danh mục quyền trong Luật 91/2025.",
+      "ghi_chu": "NĐ 13 Điều 9 liệt kê 11 quyền; bài chỉ chọn bốn quyền có hệ quả kỹ thuật nên không sai nếu không nói đó là toàn bộ."
+    },
+    {
+      "slug": "danh-gia-tac-dong-xu-ly-du-lieu",
+      "where": "explanation",
+      "quote": "Nghị định 13 yêu cầu lập hồ sơ đánh giá tác động xử lý dữ liệu cá nhân từ khi bắt đầu xử lý, và lưu giữ để phục vụ kiểm tra",
+      "claim": "Căn cứ hiện hành của nghĩa vụ lập hồ sơ đánh giá tác động là Nghị định 13/2023.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra điều về đánh giá tác động xử lý DLCN trong Luật 91/2025 và nghị định hướng dẫn; đổi căn cứ và mô tả nghĩa vụ cho đúng văn bản hiện hành.",
+      "ghi_chu": "Theo kiến thức mô hình: NĐ 13 Điều 24 yêu cầu lập, lưu giữ hồ sơ từ khi bắt đầu xử lý VÀ gửi 01 bản chính tới Cục A05 Bộ Công an trong 60 ngày. Luật 91/2025 (hiệu lực 01/01/2026) giữ nghĩa vụ lập hồ sơ và gửi cơ quan chuyên trách; có miễn/hoãn cho doanh nghiệp nhỏ, khởi nghiệp. Nếu xác nhận: căn cứ het-han, và cách mô tả 'lưu giữ để phục vụ kiểm tra' thiếu nghĩa vụ gửi (Critical)."
+    },
+    {
+      "slug": "danh-gia-tac-dong-xu-ly-du-lieu",
+      "where": "sections[2].text",
+      "quote": "Nhìn từ phía pháp chế, đây là hồ sơ phải nộp khi được yêu cầu.",
+      "claim": "Hồ sơ đánh giá tác động chỉ phải nộp khi cơ quan yêu cầu.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu luật hiện hành yêu cầu gửi chủ động: sửa thành 'hồ sơ phải lập trước khi xử lý và gửi cơ quan chuyên trách theo thời hạn luật định'; rà lại sections[5].nodes.muon.text và realWorldExample cùng giả định 'khi được yêu cầu'.",
+      "ghi_chu": "Theo kiến thức mô hình: cả NĐ 13 (gửi Cục A05 trong 60 ngày kể từ khi xử lý) và Luật 91/2025 đều yêu cầu gửi hồ sơ chủ động, không chỉ khi được yêu cầu. Nếu xác nhận thì khẳng định này sai, mức Critical: người học sẽ không nộp hồ sơ. Ưu tiên tra lại."
+    },
+    {
+      "slug": "danh-gia-tac-dong-xu-ly-du-lieu",
+      "where": "quiz[4].explanation; sections[3].subtitle; practicePrompt.explanation",
+      "quote": "Đổi bất kỳ trục nào cũng phải cập nhật lại hồ sơ",
+      "claim": "Hồ sơ phải cập nhật khi mục đích, cơ sở pháp lý hoặc bên nhận thay đổi.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra quy định cập nhật hồ sơ (định kỳ hay khi có thay đổi) trong luật/nghị định hiện hành.",
+      "ghi_chu": "Theo kiến thức mô hình: NĐ 13 yêu cầu cập nhật khi có thay đổi; Luật 91/2025 có thể đặt thêm chu kỳ cập nhật định kỳ. Chưa mở được nguồn."
+    },
+    {
+      "slug": "danh-gia-tac-dong-xu-ly-du-lieu",
+      "where": "sections[3].concepts[1].def; quiz[2].explanation",
+      "quote": "Đồng ý, nghĩa vụ hợp đồng, hay nghĩa vụ luật định.",
+      "claim": "Các cơ sở pháp lý xử lý gồm đồng ý, thực hiện hợp đồng, nghĩa vụ luật định.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đối chiếu danh sách trường hợp xử lý không cần đồng ý trong luật hiện hành.",
+      "ghi_chu": "Theo kiến thức mô hình: NĐ 13 Điều 17 có các trường hợp không cần đồng ý gồm thực hiện hợp đồng, nghĩa vụ theo luật; Luật 91/2025 giữ cấu trúc tương tự. Bài nêu ba loại, không khẳng định là đầy đủ."
+    },
+    {
+      "slug": "luu-tru-du-lieu-trong-nuoc",
+      "where": "explanation",
+      "quote": "Nghị định 53/2022 hướng dẫn Luật An ninh mạng đặt yêu cầu lưu trữ dữ liệu tại Việt Nam",
+      "claim": "Văn bản hiện hành về lưu trữ dữ liệu trong nước là NĐ 53/2022 hướng dẫn Luật An ninh mạng 2018.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra Luật An ninh mạng 2025 và nghị định hướng dẫn mới; nếu NĐ 53 đã bị thay, cập nhật tên văn bản và điều khoản.",
+      "ghi_chu": "Theo kiến thức mô hình: Quốc hội thông qua Luật An ninh mạng 2025 (gộp Luật An ninh mạng 2018 và Luật An toàn thông tin mạng 2015) cuối 2025, hiệu lực 01/7/2026. Đến 11/2026 NĐ 53/2022 có thể đã bị thay hoặc chỉ còn áp dụng chuyển tiếp. Chưa mở được nguồn; nếu xác nhận thì het-han, Critical."
+    },
+    {
+      "slug": "luu-tru-du-lieu-trong-nuoc",
+      "where": "sections[2].text; explanation; openingQuestion",
+      "quote": "Yêu cầu lưu trữ trong nước gắn với danh mục nhóm dịch vụ cụ thể, và với doanh nghiệp nước ngoài thì còn kèm điều kiện về yêu cầu bằng văn bản từ cơ quan có thẩm quyền.",
+      "claim": "Danh mục nhóm dịch vụ giới hạn phạm vi lưu trữ trong nước cho cả doanh nghiệp trong nước.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu xác nhận: tách rõ hai trường hợp. Doanh nghiệp trong nước phải lưu tại Việt Nam, không có danh mục lĩnh vực. Danh mục và điều kiện có văn bản yêu cầu chỉ áp cho doanh nghiệp nước ngoài. Sửa cả realWorldExample và keyTakeaways[0].",
+      "ghi_chu": "Theo kiến thức mô hình về NĐ 53/2022 Điều 26: khoản 2 buộc doanh nghiệp trong nước lưu trữ dữ liệu tại Việt Nam và không gắn danh mục lĩnh vực. Danh mục ở khoản 3 (viễn thông, lưu trữ/chia sẻ dữ liệu, tên miền, TMĐT, thanh toán, trung gian thanh toán, kết nối vận tải, mạng xã hội, trò chơi, nhắn tin/gọi, email) chỉ áp cho doanh nghiệp nước ngoài, kèm điều kiện vi phạm và yêu cầu bằng văn bản. Nếu đúng thì bài sai với đối tượng chính (đội ở Việt Nam), mức Critical. Ưu tiên tra lại."
+    },
+    {
+      "slug": "luu-tru-du-lieu-trong-nuoc",
+      "where": "explanation",
+      "quote": "mạng xã hội, dịch vụ nội dung, thương mại điện tử, thanh toán, trò chơi trên mạng và một số nhóm khác",
+      "claim": "Danh mục nhóm dịch vụ phải lưu trữ trong nước.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu NĐ 53 còn hiệu lực: đổi 'dịch vụ nội dung' thành đúng thuật ngữ trong văn bản và nói rõ danh mục này dành cho doanh nghiệp nước ngoài.",
+      "ghi_chu": "Theo kiến thức mô hình: các nhóm được nêu khớp một phần với danh mục ở Điều 26 khoản 3 NĐ 53. Chưa mở được nguồn."
+    },
+    {
+      "slug": "luu-tru-du-lieu-trong-nuoc",
+      "where": "realWorldExample.description",
+      "quote": "phần thật sự cần xử lý chỉ là một thoả thuận chuyển dữ liệu với nhà cung cấp",
+      "claim": "Chuyển dữ liệu cá nhân ra nước ngoài chỉ cần một thoả thuận với nhà cung cấp.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu xác nhận: sửa thành 'lập hồ sơ đánh giá tác động chuyển dữ liệu ra nước ngoài và gửi cơ quan chuyên trách, kèm hợp đồng với nhà cung cấp'.",
+      "ghi_chu": "Theo kiến thức mô hình: NĐ 13 Điều 25 yêu cầu hồ sơ đánh giá tác động chuyển dữ liệu ra nước ngoài, gửi Cục A05 trong 60 ngày. Luật 91/2025 giữ nghĩa vụ lập và gửi hồ sơ, có một số trường hợp miễn. 'Chỉ một thoả thuận' bỏ sót hồ sơ bắt buộc; nếu đúng thì sai, Critical. Ví dụ này cũng giả định dịch vụ ở Việt Nam không phải lưu trong nước, điều có thể sai với doanh nghiệp trong nước."
+    },
+    {
+      "slug": "luu-tru-du-lieu-trong-nuoc",
+      "where": "quiz[2]",
+      "quote": "Có, vì bản sao lưu cũng là nơi dữ liệu đang nằm",
+      "claim": "Bản sao lưu thuộc phạm vi yêu cầu lưu trữ trong nước.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa nếu văn bản hiện hành không loại trừ bản sao.",
+      "ghi_chu": "Văn bản không có ngoại lệ nào cho bản sao lưu theo kiến thức mô hình; đây là suy luận hợp lý. Chưa mở được nguồn."
+    }
+  ]
+}

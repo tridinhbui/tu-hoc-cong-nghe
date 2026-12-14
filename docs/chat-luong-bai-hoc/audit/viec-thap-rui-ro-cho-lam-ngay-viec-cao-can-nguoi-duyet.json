@@ -1,0 +1,119 @@
+{
+  "slug": "viec-thap-rui-ro-cho-lam-ngay-viec-cao-can-nguoi-duyet",
+  "id": 2686,
+  "unit": "L150-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "summary.keyIdea",
+      "quote": "Mỗi mức đi kèm một hành động: thấp thì làm ngay, cao thì có người thứ hai duyệt và có tên người đó.",
+      "loai": "su-pham",
+      "vi_sao": "Bài trước (cham-diem-mot-viec-dung-ai-theo-du-lieu-va-hau-qua) chấm thang 1-3 và gán hành động cho mức 1, 2, 3; bài này chỉ nói 'thấp' và 'cao', không lần nào nói mức 1/2/3 nào rơi vào nhóm nào, nên người học không biết việc mức 2 xử lý ra sao dù whyItMatters hứa 'mỗi mức đi kèm một hành động'.",
+      "nguon": null,
+      "de_xuat": "Nối thẳng với thang của bài trước: 'Mức 1-2: làm ngay, tự đọc lại; mức 3: người thứ hai duyệt', và nói rõ mức 2 khác mức 1 ở chỗ đọc kỹ hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nhóm này gồm những việc mà đưa vào không chứa dữ liệu nhạy cảm và sai thì bạn thấy ngay",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu chí chia nhóm chỉ được nêu qua ví dụ; cơ chế vì sao duyệt dàn trải làm hỏng bước duyệt (sự chú ý có hạn, duyệt thành thủ tục) chỉ được khẳng định ở whyItMatters/explanation chứ không được giải thích từng bước trong thân bài - T2 ở mức 'nêu'.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài giải thích chuỗi: duyệt nhiều việc rẻ → người duyệt quen bấm đồng ý → việc đắt cũng bị bấm đồng ý; và tiêu chí 'sai thì sửa được ngay và rẻ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Thư thường bỏ thẳng hộp, hàng quý có người ký: làm ngay và có người duyệt.",
+      "loai": "bien-tap",
+      "vi_sao": "closing gần như chép lại oneLiner của khối feynman ('Thư thường bỏ thẳng, hàng quý có người ký: việc thấp làm ngay, việc cao có người duyệt.'), không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm một góc nhìn, ví dụ: bước duyệt chỉ có giá trị khi nó hiếm và có tên người chịu trách nhiệm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì AI luôn đúng nên không cần ai duyệt việc nào cả",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu vô nghĩa, cùng với 'Vì việc thấp rủi ro không thể sai, nên duyệt là thừa' trong cùng câu: không người học nào chọn sau khi đọc bài, câu hỏi thực chất còn hai phương án (AGENTS.md luật 3-4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì người duyệt cấp cao tốn chi phí hơn người soạn' hoặc 'Vì AI tự kiểm lại được nếu được yêu cầu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Mức thấp: làm ngay, tự đọc lại",
+      "loai": "bien-tap",
+      "vi_sao": "Sơ đồ là một chuỗi mũi tên thẳng: mức thấp → mức cao → ghi tên → kết quả, nên đọc như một việc đi qua cả hai mức, trong khi cơ chế bài dạy là rẽ nhánh theo mức.",
+      "nguon": null,
+      "de_xuat": "Viết nhãn thể hiện rẽ nhánh, ví dụ 'Mức thấp: tự đọc rồi gửi luôn' và 'Mức cao: chuyển người duyệt có tên', hoặc dùng khối flow có detail.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.text",
+      "quote": "Chị Mai nói đang họp, hai mươi phút nữa mới xem được. Còn 40 phút đến 5 giờ.",
+      "loai": "su-pham",
+      "vi_sao": "Tình huống không buộc phải dùng người thay: chờ 20 phút vẫn còn 20 phút trước hạn, nhưng lựa chọn 'chờ chị Mai' không có. Ngoài ra nút s1 vừa nói chị Mai 'đang trong phòng' thì s2 lại 'đang họp'.",
+      "nguon": null,
+      "de_xuat": "Rút thời gian còn lại xuống (ví dụ còn 15 phút) và sửa s1 cho khớp, để lựa chọn người thay là cần thiết thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "một người chịu trách nhiệm xem thì chắc chắn có người xem",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định quá tay: ghi tên giảm hiện tượng đùn đẩy trách nhiệm, không bảo đảm 'chắc chắn' có người xem (người có tên vẫn có thể bấm đồng ý mà không đọc - đúng điều bài cảnh báo ở câu mở đầu).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'thì rõ ai phải xem, và thiếu xác nhận là nhìn thấy ngay'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Nhóm nào sau đây hợp lý nhất để xếp vào việc làm ngay?",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi nói 'nhóm' nhưng mỗi phương án là một việc đơn lẻ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Việc nào sau đây hợp lý nhất để xếp vào nhóm làm ngay?'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python: 6×10=60, 40×10=400, 40×6=240, 10+6=16 - mọi phép tính trong phương án đúng với con số ghi bên cạnh."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Còn bỏ hẳn AI là phản ứng cực đoan, ít gặp hơn kiểu lách quy trình. — khẳng định thực nghiệm về hành vi nhân viên, không có nguồn; cần dẫn khảo sát hoặc nói rõ là nhận định."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống thư hoàn tiền có hai nhánh sai khác nhau (sai số tiền, hứa bảo hành thừa) cho thấy vì sao người duyệt khác người soạn và cần người thay có tên sẵn.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng nói với đồng nghiệp; nhưng thân bài mỏng, chỉ hai heading dạng nhãn nhóm và closing lặp oneLiner."
+}

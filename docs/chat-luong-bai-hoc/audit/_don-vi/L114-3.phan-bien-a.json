@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "bieu-do-tren-slide-ai-ve-sai-cho-nao",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần sự thật của lời buộc đúng: quét toàn bộ chuỗi trong lesson JSON, 'tròn'/'100%'/'1-2%' chỉ xuất hiện ở quiz[3], keyTakeaways[3] và summary.formula; 9 khối sections (lead, feynman, heading, paragraph, flow, callout, scenario, comparison, list, closing) chỉ nói về biểu đồ cột, trục và đơn vị. Nhưng mức High bị thổi phồng: keyTakeaways[3] 'Biểu đồ tròn phải cộng đủ 100%' và summary.formula là nội dung người học được hiển thị, nên quy tắc cốt lõi có được dạy (dù chỉ một dòng). Chỉ cần quy tắc 100% là loại được phương án 1 ('Bình thường, AI làm tròn nên tổng hay vượt') và phương án 0; con số '1-2%' chỉ là chi tiết bổ trợ trong phương án đúng, không phải kiến thức bắt buộc để trả lời. Phương án 2 (gộp 'khác') đòi suy luận rằng gộp nhóm không đổi tổng, điều không được dạy ở đâu, nhưng suy ra trực tiếp từ 'phải cộng đủ 100%'. Lỗ hổng thật là thân bài không có ví dụ biểu đồ tròn nào, mức độ thấp.",
+    "bang_chung": "Duyệt đệ quy mọi chuỗi trong lib/lessons-data/bieu-do-tren-slide-ai-ve-sai-cho-nao.json với regex 'tròn|100%|làm tròn|1-2%' -> chỉ khớp: .quiz[3].question, .quiz[3].options[1], .quiz[3].options[3], .quiz[3].explanation, .keyTakeaways[3] ('Biểu đồ tròn phải cộng đủ 100%.'), .summary.formula ('...biểu đồ tròn cộng đủ 100%.'). Không khớp nào trong .sections. Thư mục verify-run/L114-3-a không tồn tại nên không có mã để chạy; không có phép tính nào ngoài 112% - 100% = 12% vượt xa sai số làm tròn."
+  }
+]

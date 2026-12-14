@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "kiem-ban-nghien-cuu-dai-tim-cho-yeu",
+    "where": "sections[7].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Câu 'Lỗi hay gặp nhất của báo cáo AI không phải nguồn bịa hoàn toàn...' là một khẳng định so sánh nhất, nói chung cho mọi 'báo cáo AI', không dẫn nguồn và không giới hạn phạm vi. Với mô hình không truy xuất web, trích dẫn bịa hoàn toàn là lỗi rất phổ biến (Walters & Wilder 2023), nên câu này không đúng phổ quát. Với công cụ có truy xuất (ngữ cảnh mà bài nhắm tới: báo cáo dài có nguồn đánh số [2], [3]), gán sai câu là lỗi rất phổ biến (Liu và cộng sự 2023), nên câu này hợp lý trong ngữ cảnh đó, nhưng chữ 'hay gặp nhất' vẫn chưa được chứng minh. Mức High là quá nặng: lời khuyên thực hành đi kèm ('tìm đúng câu hoặc số trong nguồn, không chỉ xác nhận nguồn tồn tại') bắt được cả hai loại lỗi, vì muốn tìm câu thì phải mở nguồn, và nguồn bịa sẽ lộ ngay ở bước đó. Phần còn lại của bài cũng nhất quán: explanation của openingQuestion viết 'câu không liên kết lại là chỗ AI dễ bịa nhất', quiz câu 2 và practicePrompt đều dạy đúng phép kiểm. Người học không bị dẫn tới hành động sai; chỉ có một câu nói quá. Cách sửa gợi ý: làm mềm thành 'Một lỗi rất hay gặp...' hoặc giới hạn vào 'báo cáo AI có trích dẫn nguồn'.",
+    "bang_chung": "Thư mục verify-run/L113-1-a không tồn tại, và mục này không có mã hay con số nào để chạy. Đọc lib/lessons-data/kiem-ban-nghien-cuu-dai-tim-cho-yeu.json: sections[7] là callout, không có nguồn; bài nhắm tới báo cáo có trích dẫn đánh số (quiz[1], practicePrompt). Nguồn (trích dẫn từ trí nhớ, không mở lại trong lần kiểm này): (1) Walters & Wilder 2023, Scientific Reports 13:14045, https://doi.org/10.1038/s41598-023-41032-5 - ghi nhận 55% trích dẫn của GPT-3.5 và 18% của GPT-4 là bịa. (2) Liu, Zhang, Liang 2023, 'Evaluating Verifiability in Generative Search Engines', https://arxiv.org/abs/2304.09848 - chỉ khoảng 74.5% trích dẫn thực sự hỗ trợ câu đi kèm."
+  }
+]

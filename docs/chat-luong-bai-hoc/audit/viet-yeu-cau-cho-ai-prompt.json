@@ -1,0 +1,118 @@
+{
+  "slug": "viet-yeu-cau-cho-ai-prompt",
+  "id": 1811,
+  "unit": "L076-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].responses[0].text",
+      "quote": "(Hơn 100 chữ, đủ ý, không hứa gì ngoài lời cảm ơn.)",
+      "loai": "ky-thuat",
+      "vi_sao": "Đếm lại thư mẫu (bỏ phần chú thích trong ngoặc) được 68 chữ, không phải 'hơn 100'. Bài vừa dạy 'nói định dạng bằng con số' rồi tự ghi sai con số kiểm được.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Khoảng 70 chữ, dưới giới hạn 120'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].responses[0].text",
+      "quote": "Kính gửi anh Nam, cảm ơn anh đã gửi báo giá.",
+      "loai": "su-pham",
+      "vi_sao": "Bản nháp được trình bày là kết quả tốt nhất lại chứa tên người nhận 'anh Nam' mà prompt không hề cung cấp - đúng kiểu AI tự thêm tên mà bài 1 dạy phải soát, nhưng không có ghi chú nào chỉ ra.",
+      "nguon": null,
+      "de_xuat": "Đưa tên người nhận vào phương án bối cảnh tốt, hoặc dùng 'Kính gửi Quý công ty' trong thư mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Viết đủ sáu phần, bỏ bớt khi việc đơn giản",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ định nghĩa sáu phần bằng conceptTable rồi đưa list mẹo; vì sao từng phần làm kết quả tốt hơn (ví dụ mẫu thắng mô tả, vai trò không thêm kiến thức) chỉ có trong lời giải quiz. Không nối với cơ chế dự đoán chữ của bài 1, và không nói khi nào được bỏ phần nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau bảng: thiếu bối cảnh thì mô hình chọn chữ phổ biến nhất cho mọi người đọc; ví dụ mẫu kéo phân phối về giọng của bạn; việc ngắn có thể bỏ vai trò và ví dụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].intro",
+      "quote": "AI thì luôn đoán thay vì hỏi, nên bạn phải nói trước những điều người mới hay hỏi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: chatbot hiện nay đôi khi hỏi lại, và có thể yêu cầu nó 'hỏi tôi những gì còn thiếu trước khi viết' - một kỹ thuật hữu ích mà bài bỏ qua.",
+      "nguon": null,
+      "de_xuat": "Viết 'AI thường đoán thay vì hỏi' và thêm mẹo bảo AI hỏi lại trước khi viết.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "ChatGPT, Claude, Gemini hay Copilot đều đọc prompt theo cùng một cách.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: các mô hình khác nhau về độ nhạy với định dạng và chỉ dẫn; điều đúng là nguyên tắc sáu phần áp dụng cho cả bốn.",
+      "nguon": null,
+      "de_xuat": "Viết 'Nguyên tắc này đúng với ChatGPT, Claude, Gemini hay Copilot'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Góp ý trong cùng cuộc chat, rồi sửa prompt gốc cho lần sau.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn list sections[8] mục 4-5 và lời giải quiz[3]; closing lặp whyItMatters và summary.commonMistake ('hai phút ... mười phút sửa').",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways/closing để thêm góc nhìn mới thay vì chép list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Sáu phần của một prompt (câu lệnh cho AI)",
+      "loai": "bien-tap",
+      "vi_sao": "Heading thứ hai là nhãn, và bài chỉ có hai heading cho toàn bộ thân bài; đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Tách thành các heading mệnh đề, vd. 'Bối cảnh là phần AI không thể đoán', 'Ví dụ mẫu nói rõ hơn mô tả'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Prompt văn bản, nhãn text phù hợp."
+    },
+    {
+      "where": "sections[6] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Prompt văn bản đủ sáu phần, nhãn text phù hợp."
+    },
+    {
+      "where": "sections[10] aiLab.responses",
+      "ket_qua": "lech",
+      "ghi_chu": "Đếm chữ thư mẫu đầy đủ: 68 chữ, chú thích ghi 'Hơn 100 chữ'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nếu công ty dùng Microsoft 365, Copilot trong Outlook có lợi thế là đã ở ngay trong hộp thư - kiểm tên gọi và điều kiện giấy phép Copilot trong Outlook ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ prompt đủ sáu phần rất cụ thể và aiLab bốn phần có phương án nhiễu là sai lầm thật (lời khen, vai luật sư, lộ báo giá bên khác).",
+  "giong_van": "Tự nhiên, gần gũi, phép so sánh giao việc cho người mới dễ nhớ; thân bài mỏng heading và nghiêng về bảng định nghĩa cộng list mẹo."
+}

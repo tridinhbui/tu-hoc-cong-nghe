@@ -1,0 +1,117 @@
+{
+  "slug": "khao-sat-chi-nguoi-thich-tra-loi",
+  "id": 2671,
+  "unit": "L149-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 2
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].segments[2].text",
+      "quote": "Trong 20 người trả lời, 17 người chọn mức hài lòng và 3 người chọn mức chưa hài lòng.",
+      "loai": "dap-an",
+      "vi_sao": "Dữ liệu gốc trong task chỉ nói '17 người chọn 'hài lòng'', không nói 3 người còn lại chọn 'chưa hài lòng' (có thể là trung lập, bỏ trống). Câu này suy vượt dữ liệu nhưng không được đánh dấu error, nên người học hiểu bài mà bấm nó sẽ bị tính là đánh dấu nhầm - trong chính bài dạy không nói thay dữ liệu. Thành phần chấm cho phép một lần đánh dấu nhầm nên vẫn qua được, nhưng phản hồi dạy sai.",
+      "nguon": null,
+      "de_xuat": "Sửa task thành '17 người chọn hài lòng, 3 người chọn chưa hài lòng', hoặc đổi segment thành 'Trong 20 người trả lời, 17 người chọn mức hài lòng.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao kết quả của những người tự nguyện trả lời dễ lệch?",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án 'Người có ý kiến mạnh, hoặc có thời gian rảnh, dễ trả lời hơn' chỉ được dạy trong feynman.intro (khối gập 'Học sâu hơn'). Thân bài hiển thị chỉ nói người trả lời 'thường không phải đại diện' (lead) và liệt kê lý do người KHÔNG trả lời (callout), không giải thích cơ chế: khả năng trả lời tương quan với chính câu trả lời.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sau heading một câu cơ chế: ai trả lời phụ thuộc vào việc họ có ý kiến mạnh, có thời gian và tin khảo sát - và những thứ đó thường đi cùng mức hài lòng, nên nhóm trả lời lệch theo đúng điều đang đo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].series[0].expr",
+      "quote": "100*x/tong",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ chỉ vẽ phép chia số trả lời / tổng số mời (hai đường thẳng bù nhau) - phép tính một dòng, không cho thấy cơ chế bài dạy là lệch do không phản hồi. Hình minh hoạ chung chung (T6).",
+      "nguon": null,
+      "de_xuat": "Thay bằng biểu đồ cho thấy kết quả đo lệch thế nào: tham số 'mức hài lòng của người im lặng', đường 'tỷ lệ hài lòng thật của cả công ty' so với 85% đo được, theo tỷ lệ phản hồi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Gửi lại cùng phiếu khảo sát dài thêm một lần, in đậm chữ 'bắt buộc'",
+      "loai": "quiz",
+      "vi_sao": "Câu đọc được hai nghĩa: 'gửi lại cùng phiếu thêm một lần' (nhắc lại - cách tăng phản hồi chuẩn và có hiệu quả) hoặc 'phiếu dài thêm'. Lời giải hiểu theo nghĩa phiếu dài hơn. Với nghĩa thứ nhất, phương án này không sai hẳn.",
+      "nguon": null,
+      "de_xuat": "Viết rõ: 'Gửi lại một phiếu dài hơn, thêm câu hỏi, in đậm chữ bắt buộc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Hỏi trực tiếp vài người ở từng nhóm vắng mặt bằng một câu hỏi ngắn",
+      "loai": "ky-thuat",
+      "vi_sao": "Hỏi trực tiếp trong công ty mất tính ẩn danh, nên nhân viên có thể nói điều cấp trên muốn nghe - một độ lệch mới. Bài không nêu giới hạn này, cũng không nêu cách giữ ẩn danh.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài hoặc lời giải: hỏi qua người trung lập hoặc phiếu ẩn danh ngắn, và ghi rõ đây là ý kiến định tính.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Khảo sát tự nguyện nói cho người trả lời, không phải cho cả nhóm.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng closing.lines[0] ('Khảo sát tự nguyện nói cho người chịu trả lời.') và feynman.oneLiner; closing[1], [2] chép lại keyTakeaways[0], [3]. Chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn: tỷ lệ phản hồi thấp tự nó không gây lệch - lệch đến khi người im lặng khác người trả lời.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai câu hỏi trước khi tin một kết quả khảo sát",
+      "loai": "su-pham",
+      "vi_sao": "Toàn thân bài chỉ một heading; tỷ lệ phản hồi, nhóm vắng mặt, cách viết kết luận và cách nghe người im lặng không có heading riêng nên không thành mạch lập luận. Bài cũng không nối với bài trước cùng chặng (mẫu số của ba lời khen) bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Thêm heading cho 'Tỷ lệ phản hồi thấp chưa phải lỗi; lỗi là người im lặng khác người nói' và 'Viết kết luận đúng cỡ dữ liệu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Nếu khảo sát liên quan tới quy định hay quyền lợi của nhân viên, hỏi bộ phận nhân sự hoặc pháp chế trước khi đưa ra kết luận.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu rời khỏi ý của callout (không kết luận người im lặng bất mãn) và chung chung.",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc chuyển sang một callout riêng có lý do cụ thể.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[0].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 20÷100=20%, 180÷200=90%, 200÷20=10=1.000%, 20÷200=10%; practicePrompt 12÷60=20%, 60÷12=5; chart expr 100*x/tong và 100-100*x/tong không NaN với tong 100..500, x 10..100."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu, quiz và aiLab spotError dùng chung bộ số 17/20/200 và nhóm kho 45 người, buộc người học viết lại kết luận đúng cỡ dữ liệu.",
+  "giong_van": "Rõ, câu ngắn và tự nhiên; nhưng cơ chế 'vì sao người trả lời lệch' chỉ nằm trong feynman bị gập, và ý chính lặp ở keyIdea, closing, oneLiner."
+}

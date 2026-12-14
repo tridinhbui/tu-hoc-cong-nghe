@@ -1,0 +1,127 @@
+{
+  "slug": "dat-gia-phong-theo-mua-vu",
+  "id": 2110,
+  "unit": "L093-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Giảm còn 8,1 triệu, chỉ thu thêm 100.000 dù bán thêm một phòng",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá nói doanh thu GIẢM còn 8,1 triệu, trong khi doanh thu cũ là 8 triệu: 9 × 900.000 = 8.100.000 > 8.000.000, tức là TĂNG 100.000 - chính lời giải viết 'chỉ hơn 8.000.000 một chút'. Phương án đúng tự mâu thuẫn với nửa sau của nó và với lời giải; người học tính đúng sẽ thấy chữ 'Giảm' và nghi ngờ đáp án của mình.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành 'Tăng nhẹ lên 8,1 triệu, chỉ hơn 100.000 dù bán thêm một phòng'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Bảng cho thấy 900.000 đồng cho doanh thu hơi cao hơn 800.000, còn 1.000.000 đồng thì thấp hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng cơ sở 20 phòng/800.000/15 phòng, khối aiLab ngay trước và quiz[1] đều tính 900.000 cho 13 phòng = 11,7 triệu, THẤP hơn 12 triệu ở 800.000 (aiLab còn kết luận 'giữ 800.000 cho doanh thu cao nhất'). Kịch bản lại nói bảng cho thấy 900.000 cao hơn và nhánh tốt là thử 900.000, không nêu giả định nào khác. Người học nhận hai kết luận ngược nhau trong cùng một bài.",
+      "nguon": null,
+      "de_xuat": "Nêu giả định khác trong kịch bản (vd. 'mất 1 phòng mỗi 100.000', khi đó 900.000 × 14 = 12,6 triệu) hoặc đổi số cho khớp bảng aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Cân nhắc giá phòng khi mùa vắng và mùa đông",
+      "loai": "bien-tap",
+      "vi_sao": "'Mùa đông' đứng một mình trong tiếng Việt là mùa lạnh (winter); bài muốn nói 'mùa đông khách' (cao điểm). Tiêu đề, lead ('Mùa đông tới rồi, tăng giá đi.') và callout 'Mùa vắng khác mùa đông' đều đọc được thành mùa đông lạnh, ở nhiều vùng lại là mùa vắng.",
+      "nguon": null,
+      "de_xuat": "Dùng 'mùa cao điểm' hoặc 'mùa đông khách' nhất quán ở tiêu đề, lead, callout, keyTakeaways.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Doanh thu là kết quả của hai lực này.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tối ưu doanh thu nhưng không nói giới hạn: mỗi phòng có khách tốn chi phí biến đổi (dọn phòng, giặt là, tiện nghi), nên mức giá có doanh thu cao nhất chưa chắc có lãi cao nhất. Ý này chỉ lộ ra một câu trong lời giải practicePrompt ('tốn thêm công dọn phòng'), thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu sau đoạn 'Hai lực kéo ngược nhau': doanh thu chưa trừ chi phí mỗi phòng có khách; khi hai mức gần nhau, mức bán ít phòng hơn thường lãi hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Bán 15 trong 20 phòng thì tỷ lệ lấp đầy là bao nhiêu?",
+      "loai": "quiz",
+      "vi_sao": "Định nghĩa tỷ lệ lấp đầy (phòng bán ÷ tổng phòng) chỉ có ở summary.formula; thân bài chỉ dùng thuật ngữ trong aiLab mà không định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Định nghĩa tỷ lệ lấp đầy bằng một câu trong đoạn 'Hai lực kéo ngược nhau' hoặc trong chú thích chart.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "AI chỉ trả lời được khi bạn hỏi bằng tiếng Anh",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, không ai hiểu bài chọn; cùng loại với quiz[0].options[3] 'Không đổi, vì doanh thu chỉ phụ thuộc vào số phòng có sẵn' và quiz[4].options[3] 'Chỉ giá phòng, vì số phòng bán không ảnh hưởng doanh thu'. Câu bốn phương án thành câu hai-ba phương án (AGENTS.md luật 3-4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'AI lấy giá trung bình của khu vực nên con số đó hợp với cơ sở bạn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Hai lực kéo ngược nhau",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; phần còn lại là chuỗi chart → aiLab → comparison → callout → scenario → list → closing không có mệnh đề dẫn mạch. Khối list đứng liền closing (hai khối liệt kê liền nhau, chuẩn mục 2 luật 1). Feynman nằm trong mục gập nên phần lớn người học vào thẳng heading duy nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading mệnh đề (vd. 'Bảng thử chỉ tốt bằng giả định của nó', 'Mùa vắng và mùa cao điểm cần hai bảng') và một paragraph nối trước list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Giảm còn 11,7 triệu (13 × 900.000), trước đó là 12 triệu (15 × 800.000)",
+      "loai": "quiz",
+      "vi_sao": "Phương án đúng mang cả phép tính - lý lẽ thuộc về explanation (AGENTS.md luật 1).",
+      "nguon": null,
+      "de_xuat": "Rút còn 'Giảm còn 11,7 triệu, thấp hơn 12 triệu lúc trước'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python: drop 2 → đỉnh 1.500, drop 6 → 1.000, drop 12 → 700; đúng như caption 'khách càng nhạy giá thì điểm cao nhất dịch về mức giá thấp'; không NaN ở hai đầu."
+    },
+    {
+      "where": "sections[5] aiLab.responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "12.000.000 / 11.700.000 / 11.000.000 / 9.900.000 và 75/65/55/45% đều đúng."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "lech",
+      "ghi_chu": "9 × 900.000 = 8.100.000 > 8.000.000: con số đúng nhưng chữ 'Giảm' sai hướng; 7,2 và 9 triệu khớp chú thích."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Biểu đồ có thanh trượt độ nhạy giá cho thấy đúng cơ chế hai lực kéo ngược, và các phương án số đều mang phép tính sinh ra chúng.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng bài gần như không có heading dẫn mạch và chữ 'mùa đông' dễ đọc nhầm thành mùa lạnh."
+}

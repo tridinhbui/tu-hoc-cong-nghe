@@ -1,0 +1,138 @@
+{
+  "slug": "su-kien-giua-cac-doi",
+  "id": 110,
+  "unit": "L003-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections",
+      "quote": "Ngay khi có bên đọc, hình dạng sự kiện thành lời hứa - đúng như phản hồi của một API.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một paragraph. Cơ chế chính (vì sao sự kiện mệnh lệnh giữ nguyên phụ thuộc, bên phát/broker/bên nghe tương tác ra sao) chỉ được NÊU trong một comparison, không giải thích từng bước; không có mục nào nói khi nào một mệnh lệnh qua hàng đợi (command message, orchestration) là lựa chọn đúng, tức giới hạn của quy tắc 'kể sự thật'.",
+      "nguon": null,
+      "de_xuat": "Mở rộng paragraph sections[4] (hoặc đổi callout sections[5] thành paragraph) để: (1) lần theo từng bước thứ phải đổi ở phía đơn hàng khi thêm một bên nghe, ở hai cách; (2) nêu giới hạn: khi bên gửi thật sự chịu trách nhiệm việc kia xảy ra và cần biết kết quả thì đó là một lệnh, gửi như lệnh tới đúng một bên nhận, đừng đội lốt sự kiện. Sửa tại chỗ, không chèn khối trước exercise sections[6].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3]",
+      "quote": "Bên nghe sự kiện phải chuẩn bị cho điều gì?",
+      "loai": "quiz",
+      "vi_sao": "Nhận trùng và nhận lệch thứ tự không được dạy ở bất kỳ khối nào của thân bài; chỉ có ở keyTakeaways và lời giải ('đã gặp ở chặng mạng'). Đã kiểm: hang-doi-va-xu-ly-bat-dong-bo (id 55) có dạy at-least-once và thứ tự chỉ là cố gắng, nên đây là câu ôn tiền đề chứ không phải khái niệm chưa dạy, nhưng bài này không nhắc lại một chữ nào trong thân.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[4] (hoặc callout) nhắc lại hai tính chất này và hệ quả cho bên nghe (idempotent, không giả định thứ tự), kèm tham chiếu tới bài hàng đợi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Mất kết nối tới hàng đợi trong thời gian dài",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn ('phải chuẩn bị cho điều gì?'), nên một người hiểu bài có thể bảo vệ rằng bên nghe cũng phải chịu được việc broker gián đoạn. Lời giải dựa vào chữ 'tính chất cố hữu', mà câu hỏi không nói.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'Tính chất vốn có nào của việc giao sự kiện mà bên nghe phải tự xử lý?', hoặc đổi nhiễu thành một sai lầm thật như 'Sự kiện luôn đến đúng một lần nên không cần kiểm trùng'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "thêm trường thì an toàn vì bên nghe cũ bỏ qua",
+      "loai": "ky-thuat",
+      "vi_sao": "Phát biểu không điều kiện. Thêm trường chỉ an toàn khi bên nghe là tolerant reader; bên nghe kiểm lược đồ chặt (từ chối trường lạ) sẽ vỡ, và với lược đồ kiểu Avro thì trường mới cần giá trị mặc định. Bài phien-ban-api (id 57) nói đúng điều kiện này ('với máy khách biết bỏ qua trường lạ'), bài này bỏ mất nó. Lặp lại không điều kiện ở practicePrompt và quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết 'thêm trường thường an toàn, với điều kiện bên nghe bỏ qua trường lạ (tolerant reader)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Sự kiện gỡ phụ thuộc chỉ khi nó kể sự thật; mang mệnh lệnh thì phụ thuộc vẫn còn nguyên.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên câu với closing.lines[0] ('Sự kiện gỡ được phụ thuộc chỉ khi nó kể chuyện đã xảy ra. Mang mệnh lệnh thì bạn chỉ có một lời gọi đi đường vòng.'); ý 'lời gọi vòng' còn lặp ở whyItMatters, explanation và summary.commonMistake - bốn lần cùng một hình ảnh.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. cái giá: bên phát mất quyền biết việc đã được làm chưa, dẫn sang bài nhất quán cuối cùng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Hình dạng của một sự kiện nên được coi là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise JavaScript nhưng không câu quiz nào đọc mã/dự đoán đầu ra; năm câu đều là 'vì sao/là gì' nhắc lại thân bài. Câu đọc mã tự nhiên nhất (mã khởi đầu in gì cho v2) đã có sẵn chất liệu.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu thành 'Bên nghe cũ đọc sk.items || [] in ra gì khi nhận v2?' với nhiễu là lỗi thật (lỗi TypeError, in 2, in undefined).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "trường thừa như ghiChu không được làm hỏng gì",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập qua được bằng một sửa một token (thêm '|| sk.lines'), và yêu cầu về ghiChu đã được mã khởi đầu thoả sẵn nên không kiểm gì. Bài tập không chạm trường hợp giai đoạn song song mà chính bài mô tả (sự kiện mang CẢ hai trường) - với items: [] và lines có phần tử thì lời giải trả 0.",
+      "nguon": null,
+      "de_xuat": "Thêm một biến thể v3 mang cả items và lines trong giai đoạn song song, hoặc một trường đổi kiểu, để bài tập buộc phải nghĩ về thứ tự ưu tiên và tính tương thích chứ không chỉ thêm một vế ||.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Sự kiện tên là hãy làm gì đó",
+      "loai": "su-pham",
+      "vi_sao": "Trường ví dụ thực tế không chứa ví dụ thực tế nào (không hệ thống, không công cụ, không sự cố); nó lặp lại quy tắc đặt tên đã có ở callout sections[5].",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ cụ thể, vd. một sự kiện OrderPlaced trên một topic Kafka/SNS có ba consumer và điều xảy ra khi thêm consumer thứ tư.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bat-dau.choices[1].label",
+      "quote": "DonHangDaDuocTao, nội dung gồm mã và các dòng hàng",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một sự kiện mang hai tên trong một bài: exercise gọi là DonHangDaTao, scenario gọi là DonHangDaDuocTao.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một tên.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in 'v1: 3 mặt hàng' / 'v2: 0 mặt hàng' - trượt đúng như hint nói."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra khớp đúng từng ký tự expectedOutput. Thử thêm {items: [], lines: [1,2]} thì trả 0 (mảng rỗng là truthy)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phien-ban-api",
+      "noi_dung": "phien-ban-api nói thêm trường chỉ vô hại với máy khách biết bỏ qua trường lạ; bài này nói thêm trường an toàn không điều kiện (không mâu thuẫn đáp án, chỉ mất điều kiện)."
+    }
+  ],
+  "diem_manh": "Phân biệt sự thật/mệnh lệnh được neo bằng một ví dụ rõ, và scenario dẫn tiếp sang hệ quả hợp đồng khi đổi tên trường với kết thúc phát song song rất thực tế.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài quá mỏng (một paragraph) và cùng hình ảnh 'lời gọi đi đường vòng' lặp ở bốn trường."
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "duong-di-tu-su-kien-toi-dashboard",
+  "id": 1722,
+  "unit": "L044-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 2, "T4": 3, "T5": 2, "T6": 3},
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Vì mỗi biểu đồ chỉ hiển thị được một số lượng điểm dữ liệu nhất định",
+      "loai": "quiz",
+      "vi_sao": "Đây là một chỗ mất mát có thật ở chặng truy vấn/hiển thị: công cụ dashboard giới hạn số điểm (vd. maxDataPoints của Grafana) rồi gộp dữ liệu theo bước thời gian, nên một gai ngắn bị làm phẳng. Câu hỏi không giới hạn ('Vì sao ... cũng là một chỗ mất mát?'), nên nhiễu này cũng đúng; nhiễu 'thời gian chạy truy vấn giới hạn lượng dữ liệu' cũng có thật (giới hạn/timeout truy vấn trả kết quả một phần).",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi ('chỗ mất mát do chính bạn viết ra') hoặc thay hai nhiễu bằng sai lầm thật nhưng sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Lấy mẫu vô hại - bạn nhân lại được. Đếm lỗi mỗi phút vẫn đúng về hình dạng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng khi tỷ lệ lấy mẫu cố định và đã biết. Với lấy mẫu thích ứng theo tải (thứ bài vừa mô tả: 'LẤY MẪU khi lưu lượng cao') thì phải ghi lại tỷ lệ theo từng dòng mới nhân lại được, và với lỗi hiếm (vài dòng mỗi phút) lấy mẫu làm số đếm dao động mạnh. Quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: tỷ lệ phải được ghi kèm, và sự kiện hiếm thì không nên lấy mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Số liệu tổng hợp cập nhật nhanh hơn vì không cần qua bước lập chỉ mục",
+      "loai": "quiz",
+      "vi_sao": "Trên thực tế số liệu tổng hợp thường hiện lên nhanh hơn log vì không phải lập chỉ mục từng dòng toàn văn; người hiểu hệ thống theo dõi có thể bảo vệ một phần nhiễu này. Lý do 'không cần lập chỉ mục' chưa chính xác (TSDB vẫn lập chỉ mục nhãn), nên chưa chắc là nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một hiểu lầm rõ sai (vd. số liệu tổng hợp giữ được từng sự việc).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì hệ thống thu thập cần được theo dõi giống như mọi dịch vụ khác",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần: theo dõi chính bộ thu thập là một lý do có thật để có cảnh báo riêng; nhiễu 'loại khoảng đó khỏi báo cáo' cũng gần với việc 'đánh dấu khoảng thiếu' mà kịch bản sections[8] chấm là đúng.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thành sai lầm rõ ràng hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[2]",
+      "quote": "LẬP CHỈ MỤC: dữ liệu được sắp xếp để truy vấn được. Chặng này tạo ra ĐỘ TRỄ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Độ trễ đến từ cả gom lô và gửi ở chặng thu thập, hàng đợi trung gian, rồi khoảng làm mới của chỉ mục; quy hết về lập chỉ mục khiến người học đo sai chỗ. Cơ chế của mỗi chặng (vì sao bộ đệm đầy thì bỏ dòng, vì sao bộ thu thập ngừng sau triển khai) chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Nói độ trễ cộng dồn qua các chặng; thêm một đoạn cơ chế cho bộ đệm và bộ thu thập.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Ba phút trong lúc xử lý sự cố là rất dài.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép nguyên văn quiz[2].explanation; lead chép gần nguyên whyItMatters; callout sections[4] lặp explanation câu mở đầu. Ý mới (độ trễ) được đưa ra lần đầu ở closing như một mục thân bài, và flow dùng 'sáu phút' trong khi closing dùng 'ba phút'.",
+      "nguon": null,
+      "de_xuat": "Đưa độ trễ thành mục thân bài; viết lại closing và lead để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn chặng",
+      "loai": "bien-tap",
+      "vi_sao": "Heading dạng nhãn ('Bốn chặng', 'Kiểu hỏng im lặng'); bài không có một ví dụ cụ thể nào của cảnh báo vắng dữ liệu (vd. absent() trong PromQL hoặc cảnh báo 'no data') dù đó là hành động chính được khuyên.",
+      "nguon": null,
+      "de_xuat": "Heading thành mệnh đề; thêm một khối code cho một luật cảnh báo vắng dữ liệu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Số liệu tổng hợp chỉ dùng được cho tất cả các chỉ số kỹ thuật chứ hoàn toàn không cho nghiệp vụ",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tự mâu thuẫn ('chỉ dùng được cho tất cả'), dấu vết độn độ dài.",
+      "nguon": null,
+      "de_xuat": "Viết lại tự nhiên.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Đây là kiểu hỏng im lặng phổ biến nhất của hệ thống theo dõi - có nguồn cho 'phổ biến nhất'?",
+    "Đó là cảnh báo rẻ nhất mà phần lớn đội chưa có - có số liệu cho 'phần lớn đội'?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý 'không có dữ liệu trông giống hệt không có lỗi' được dựng thành kịch bản sau triển khai có ba nhánh sai rất thật và một hành động cụ thể (cảnh báo vắng dữ liệu).",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp, nhưng dựa nhiều vào chữ IN HOA và lặp nguyên câu giữa lead, callout, quiz và closing."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "nhat-ky-dung-ai-ghi-ngan-de-truy-lai-khong-de-canh-sat",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Đúng và thực dụng (aiLab, scenario, bảng ba cột) nhưng cơ chế chỉ có một paragraph, một heading duy nhất, ý 'ba dòng: việc, công cụ, người duyệt' lặp ở gần mọi trường; quiz[1] khoá 'công cụ đã được duyệt của phòng' dù lời giải chê 'một công cụ AI' không nêu công cụ nào, flow bảo tra 'theo ngày' mà mẫu không có cột ngày, và nhiều phương án nhiễu là người rơm (q1 'hệ thống chỉ nhận ba dòng', q4 'để AI biết người nhận')."
+  }
+]

@@ -1,0 +1,108 @@
+{
+ "slug": "dich-cuoc-tro-chuyen-voi-doi-tac-nuoc-ngoai-tai-cho",
+ "id": 2385,
+ "unit": "L120-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[4].explanation",
+   "quote": "nên cần người thật chịu trách nhiệm",
+   "loai": "su-pham",
+   "vi_sao": "Thân bài (sections) không dạy khi nào nhờ phiên dịch viên thật; ý này chỉ có ở keyTakeaways[4]. Tệ hơn, phép so sánh của chính bài nói người phiên dịch 'không đứng ra bảo đảm điều mình nói' (feynman.intro, subtitle) và hàng 'Ai chịu trách nhiệm' ghi 'Bạn, vì ông ấy chỉ chuyển lời' - nên lý do 'người thật chịu trách nhiệm' mâu thuẫn với bài.",
+   "nguon": null,
+   "de_xuat": "Thêm vào callout hoặc paragraph một đoạn phân biệt phiên dịch viên chuyên nghiệp (có trách nhiệm nghề nghiệp, dịch được điều khoản) với người chuyển lời; sửa lời giải quiz[4] cho khớp.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Tình huống: buổi gặp năm mươi phút, hai ngôn ngữ",
+   "loai": "su-pham",
+   "vi_sao": "Heading hứa một tình huống nhưng đoạn ngay dưới giải thích chuỗi nghe - chép - dịch; 'năm mươi phút' không xuất hiện ở đâu nữa. Đây là heading duy nhất của bài, nên dàn ý đọc qua heading không ra mạch lập luận.",
+   "nguon": null,
+   "de_xuat": "Đổi thành heading mệnh đề, vd. 'Một câu đi qua ba bước, mỗi bước có thể sai'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Vì mỗi bước đều có thể nghe sai, lỗi đầu tiên dễ bị nhân lên ở các bước sau.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế chỉ được nêu, không giải thích vì sao con số là chỗ hay sai (vd. 'twelve'/'twenty', số đếm theo đơn vị vạn của tiếng Hàn, dấu phẩy thập phân) dù practicePrompt và scenario đều xoay quanh lỗi số. Bước dịch cũng không 'nghe'.",
+   "nguon": null,
+   "de_xuat": "Thêm một đoạn in đậm '**Vì sao con số hay sai.**' với một ví dụ cụ thể; sửa 'nghe sai' thành 'sai'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].items[2]",
+   "quote": "Con số, ngày, số lượng: viết ra cho đối tác xác nhận.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng keyTakeaways[2] 'Con số, ngày, số lượng: viết ra và để đối tác xác nhận.'; list cũng lặp flow và diagram.",
+   "nguon": null,
+   "de_xuat": "Thay 1 đổi 1 list thành paragraph về sai lầm thường gặp (tin bản dịch vì nó nghe tự nhiên) hoặc cách chuẩn bị tờ xác nhận.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[1]",
+   "quote": "Điện thoại chỉ nghe khi cả hai cùng nói đồng thời với nhau",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu vô nghĩa, loại ngay; cùng loại với quiz[1].options[3] 'Luôn đúng nếu điện thoại nhận giọng nói rõ ràng hết'. Năm câu quiz đều kiểm thái độ, không câu nào chẩn đoán lỗi dịch cụ thể.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, vd. 'Dùng chế độ dịch ngoại tuyến thì không cần hỏi IT về hợp đồng có điều khoản bảo mật'; thêm một câu chẩn đoán dạng 'mười hai/hai mươi'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].nodes.bad1.text",
+   "quote": "Hai tuần sau ông Kim giao đúng như ông hiểu: một tháng.",
+   "loai": "bien-tap",
+   "vi_sao": "Câu đọc như ông Kim giao hàng sau hai tuần; ý thật là tới mốc hai tuần thì hàng chưa tới vì ông hiểu một tháng.",
+   "nguon": null,
+   "de_xuat": "Viết: 'Hết hai tuần hàng chưa tới: ông Kim vẫn giao theo mốc một tháng như ông hiểu.'",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].text",
+   "quote": "Nhiều dịch vụ dịch cần gửi âm thanh hoặc văn bản ra máy chủ bên ngoài.",
+   "loai": "thoi-diem",
+   "vi_sao": "Đúng và đã rào, nhưng bài không nhắc chế độ dịch trên máy/ngoại tuyến mà nhiều điện thoại đã có - lựa chọn thực tế nhất khi bàn chuyện nhạy cảm.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: nếu ứng dụng có chế độ xử lý trên máy hoặc ngoại tuyến, bật nó cho buổi gặp có thông tin nhạy cảm, vẫn hỏi IT.",
+   "muc_do": "Low",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[7]",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có mã; đã đọc kỹ các nút scenario: 2 tuần/1 tháng/4 tuần và 500-1000 thùng nhất quán giữa các nút."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Nhiều dịch vụ dịch cần gửi âm thanh hoặc văn bản ra máy chủ bên ngoài — ở 2026-11, các ứng dụng dịch trực tiếp phổ biến trên điện thoại (Google Dịch, Apple Translate, Samsung Interpreter) có chế độ xử lý trên máy không, và chính sách lưu âm thanh của chúng ra sao?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Tình huống ông Kim cho thấy cụ thể cách viết số ra giấy bắt được lỗi dịch, và quy tắc 'viết con số cho đối tác xác nhận' áp dụng được ngay.",
+ "giong_van": "Tự nhiên, câu ngắn; nhưng bài chỉ có một heading lệch nội dung và list nhắc lại keyTakeaways."
+}

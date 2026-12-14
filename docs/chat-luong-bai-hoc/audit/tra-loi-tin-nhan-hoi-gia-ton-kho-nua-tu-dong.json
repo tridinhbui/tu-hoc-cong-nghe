@@ -1,0 +1,100 @@
+{
+  "slug": "tra-loi-tin-nhan-hoi-gia-ton-kho-nua-tu-dong",
+  "id": 1837,
+  "unit": "L078-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Tin có chữ giảm, đổi, giao gấp, hoá đơn hay câu máy không hiểu được gửi sang người duyệt",
+      "loai": "su-pham",
+      "vi_sao": "Bước khó nhất của nửa tự động - máy nhận ra câu ngoài mẫu - chỉ được nêu: một quy tắc theo từ khoá không 'biết' mình không hiểu, và cách nói khác ('bớt', 'ship', 'trả lại', 'xuất VAT') lọt qua sang mẫu. Bài không nêu giới hạn này hay cách bù (mặc định chuyển người khi không khớp chắc chắn một mẫu).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích cách phân loại tin (khớp mẫu chắc chắn mới tự trả, còn lại chuyển người) và ví dụ một câu lọt từ khoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Chỉ nói còn hàng khiến khách đặt cả 6 cái.",
+      "loai": "bien-tap",
+      "vi_sao": "Con số 6 không có trong câu hỏi (bảng ghi còn 4); câu giải thích đọc như sót từ một bản nháp khác, người học không hiểu 6 từ đâu ra.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Chỉ nói còn hàng mà không kèm số và mốc giờ thì khách có thể đặt nhiều hơn số thật còn lại.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Chỉ tin dài trên 5 dòng, vì tin ngắn ít cam kết",
+      "loai": "quiz",
+      "vi_sao": "Cùng với 'Chỉ tin cho khách cũ, khách mới chưa đòi được' (quiz[1].options[3]) và 'Chỉ tin giận dữ', các nhiễu không phải sai lầm người học thật sự mắc; câu hỏi thành chọn một trong một.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, ví dụ 'Giá và số tồn, vì chúng có thể đã cũ' hoặc 'Chỉ giảm giá; ngày giao ước lượng thì máy tự nói được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Sau hai tuần chạy, cách nào đánh giá trả lời nửa tự động tốt nhất?",
+      "loai": "su-pham",
+      "vi_sao": "Việc đánh giá định kỳ bằng cách đọc lại tin thật và tin khách hỏi lại không có trong thân bài (sections); chỉ ở realWorldExample, keyTakeaways và summary.",
+      "nguon": null,
+      "de_xuat": "Thêm bước 'đọc lại sau hai tuần' và lý do (số tin gửi không đo chất lượng) vào flow sections[4] hoặc một paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "máy điền những gì có trong bảng tính, còn lời hứa và mọi câu lạ đều qua tay người",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện gần nguyên văn ở subtitle, openingOptions[0], keyTakeaways[0], summary.keyIdea và closing; các trường lặp nhau thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở whyItMatters, viết lại closing và keyIdea để thêm hệ quả (ví dụ chi phí của một lời hứa bịa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba tầng của một tin trả lời",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ hai heading cho cả bài; phần 'vì sao tầng ba phải qua người' (ràng buộc pháp lý của lời hứa) chỉ nêu, không có ví dụ thiệt hại ở thân bài ngoài kịch bản.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và thêm một đoạn nói vì sao một lời hứa máy gửi ràng buộc shop.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].title",
+      "quote": "Khách hỏi lúc nửa đêm",
+      "loai": "bien-tap",
+      "vi_sao": "Thân kịch bản ghi '22 giờ', không phải nửa đêm.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề thành 'Khách hỏi lúc 22 giờ' hoặc sửa giờ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mô hình ba tầng (dữ kiện, mẫu, cam kết) rõ và aiLab spotError dạy đúng kỹ năng bắt chỗ AI bịa chính sách.",
+  "giong_van": "Giọng gần gũi, câu ngắn, ví von nhân viên mới có bảng giá rất trúng; nhưng ý chính lặp ở năm sáu trường và quiz có nhiễu yếu."
+}

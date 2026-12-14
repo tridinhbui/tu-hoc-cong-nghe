@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "doc-bang-ton-kho-cuoi-tuan-tim-mat-hang-sap-het",
+    "where": "quiz[0].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lõi lời buộc đúng: theo định nghĩa chuẩn, 'đủ hàng để không đứt khi chờ hàng về' là nhu cầu trong thời gian chờ (thành phần chính của điểm đặt hàng lại), còn tồn kho an toàn là phần đệm nằm TRÊN nhu cầu đó. Chính thân bài cũng dùng 'mức an toàn' theo nghĩa điểm đặt lại: chú thích biểu đồ ghi 'mức an toàn (tính bằng ngày chờ hàng)', đường ngưỡng là expr 'lead', không có phần đệm. Nên vế 'thân bài không định nghĩa ở đâu' bị nói quá: bài có định nghĩa ngầm, chỉ là định nghĩa ngầm đó cũng lệch thuật ngữ chuẩn. Hạ xuống Medium: chấm điểm không sai (ba phương án nhiễu đều sai rõ, không có phương án 'tồn kho an toàn' chuẩn để cạnh tranh), câu hỏi nói 'mức an toàn' chứ không nói 'tồn kho an toàn', và tác hại chỉ xảy ra khi người học gặp bảng thật có cột safety stock theo nghĩa chuẩn rồi áp prompt 'tồn < cột mức an toàn' của aiLab.",
+    "bang_chung": "https://en.wikipedia.org/wiki/Safety_stock : 'a level of extra stock'; ROP 'first term ... is the average demand during the lead time'. Trong bài: sections[4].caption 'mức an toàn (tính bằng ngày chờ hàng)', series[1].expr = 'lead'."
+  },
+  {
+    "slug": "doc-bang-ton-kho-cuoi-tuan-tim-mat-hang-sap-het",
+    "where": "sections[6].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'AI lọc chính xác theo những gì bảng ghi' là khẳng định quá mức: mô hình ngôn ngữ lọc bảng dán vào chat có thể bỏ sót dòng hoặc thêm dòng không có; lỗi bỏ sót dòng là loại lỗi được đo trong nghiên cứu và vẫn còn khi đã nhắc mô hình đừng bỏ sót. keyTakeaways[2] và explanation mở đầu lặp lại cùng ý. Tuy nhiên bài không hoàn toàn 'chỉ kiểm sai phía': list ngay sau callout có bước 'Chọn thêm một hoặc hai dòng AI không lọc ra, để kiểm có sót không', aiLab yêu cầu số dòng gốc để đối chiếu, và phản hồi xấu của aiLab nói AI 'thêm cả mặt hàng có thể không có trong bảng'. Vì vậy lỗi là một câu sai sự thật mâu thuẫn với phần còn lại của bài, không phải một quy trình kiểm sai hoàn toàn; Medium thay vì High.",
+    "bang_chung": "https://arxiv.org/abs/2606.32029 (Data Referencing Errors): omitted information vẫn 12.50% khi đã nhắc không bỏ sót. Trong bài: sections[7].items[1] 'Chọn thêm một hoặc hai dòng AI không lọc ra, để kiểm có sót không.'"
+  },
+  {
+    "slug": "nhan-ra-dong-ton-kho-do-ai-nhap-sai-don-vi",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tự tính bằng chính số của bài: cách 1 (thùng 24 thành 24 thùng) cho 576 so với 720 chai, lệch 20%, đúng con số bài tự dùng trong scenario (576 vs 720). Cách 2 (hộp 20, tồn 12 thành 20 hộp) cho 400 so với 240 cây, lệch 67%; realWorldExample của bài cũng chỉ ra đặt 20 hộp thay vì 5, gấp 4 lần. Chỉ cách 3 (30 thay vì 720) lệch 24 lần. Vậy 'mỗi cách đều lệch cả chục lần' sai với ít nhất hai trong bốn ví dụ của chính bài; whyItMatters và keyTakeaways[4] lặp lại. Hạ xuống Medium: phương pháp bài dạy (hỏi từng số đếm cái gì, quy đổi về đơn vị nhỏ nhất, callout 'đừng dựa vào tổng') không dựa vào độ lớn của sai lệch, nên người làm đúng quy trình vẫn bắt được lỗi 20%; tác hại nằm ở trực giác sai mà câu này gieo.",
+    "bang_chung": "24*24=576, 30*24=720, (720-576)/720=20%; 20*20=400, 12*20=240, (400-240)/240=66.7%; 720/30=24 lần. Scenario s1 trong bài: '24 thùng, tức 576 chai' vs '30 thùng, tức 720 chai'."
+  }
+]

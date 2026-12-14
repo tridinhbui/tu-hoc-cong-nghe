@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "thong-bao-nhay-cam-hien-tren-man-hinh-khoa",
+    "where": "quiz[1].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Khái niệm Không làm phiền có trong bài: aiLab sections[5] đưa nguyên đoạn 'Chế độ không làm phiền sẽ xoá tin nhắn...' và phản hồi giải thích nó chỉ tắt chuông/rung/đèn, tin vẫn còn. aiLab là phần luyện bắt buộc đứng trước quiz, nên người học đã thấy phản hồi trước khi làm quiz. Ngoài ra câu trả lời đúng suy ra được từ nguyên lý chính của bài (chữ trên màn hình khoá phụ thuộc thiết lập hiển thị, phải tự cài ẩn nội dung), và các nhiễu 'tin bị xoá', 'tự động ẩn' đều bị bài bác trực tiếp. Có thể ghi nhận nhẹ là thân bài không có một câu khẳng định riêng về DND, nhưng không phải lỗi hỏi khái niệm không dạy.",
+    "bang_chung": "sections[5].segments[5].error: 'Không làm phiền chỉ tắt chuông, rung và đèn tuỳ thiết lập; tin vẫn nằm trong máy'; sections[4].steps[1].detail: thiết lập hiện đủ chữ / chỉ tên ứng dụng / không hiện gì."
+  },
+  {
+    "slug": "ung-dung-tro-ly-ai-xin-quyen-gi-tren-may-ban",
+    "where": "quiz[2].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trên Android 11 trở lên, micro là quyền 'while-in-use': hộp thoại chỉ có Khi dùng ứng dụng / Chỉ lần này / Không cho phép; không tồn tại mức nền cho micro (chỉ vị trí có ACCESS_BACKGROUND_LOCATION). Trên iOS micro là một công tắc bật/tắt. Vậy cặp 'chỉ khi đang dùng' và 'luôn luôn' cho micro không có trên máy hiện hành; câu quiz dạy một lựa chọn người học sẽ không tìm thấy. Đáp án có khoá không sai về khái niệm (khác biệt tiền cảnh/nền là có thật ở quyền vị trí, và ở Android 10 trở xuống cấp micro là cấp luôn), và callout có rào 'các mức khác nhau theo từng máy', nên hạ từ High xuống Medium: tiền đề sai sự thật nhưng không đánh dấu sai người hiểu bài.",
+    "bang_chung": "https://developer.android.com/develop/background-work/services/fgs/restrictions-bg-start : 'while-in-use permissions (for example, body sensor, camera, microphone, or location permissions)' ; 'ACCESS_BACKGROUND_LOCATION ... can access location information all the time' (chỉ có ở vị trí). https://developer.android.com/training/permissions/requesting : Android 11 dialog cho location, microphone, camera có 'Only this time'."
+  },
+  {
+    "slug": "ung-dung-tro-ly-ai-xin-quyen-gi-tren-may-ban",
+    "where": "sections[5].nodes.s2.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng gốc với quiz[2]: kịch bản dựng hộp thoại xin quyền micro có lựa chọn 'luôn luôn', và kết cục bad2 'ứng dụng có thể nghe cả khi bạn không mở nó'. Trên Android 11+ micro chỉ cấp được ở mức khi đang dùng (dịch vụ nền phải khởi chạy khi ứng dụng đang hiển thị), iOS chỉ có bật/tắt, nên nhánh lựa chọn này mô tả một hộp thoại không có. Bài học cốt lõi (chọn phạm vi hẹp nhất) vẫn đúng, nên Medium chứ không High.",
+    "bang_chung": "https://developer.android.com/develop/background-work/services/fgs/restrictions-bg-start : 'If your app has a while-in-use permission, it only has that permission while it's in the foreground'."
+  },
+  {
+    "slug": "mang-wifi-cong-cong-va-tai-lieu-khach-hang-tren-dien-thoai",
+    "where": "openingOptions[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án nhiễu nói tuyệt đối 'mạng nào cũng như nhau' và 'Gửi luôn', bỏ qua bước kiểm quy định công ty mà chính bài đặt lên đầu (callout, scenario bad1); vì vậy nó không phải đáp án đúng ngang hàng. FTC xác nhận Wi-Fi công cộng 'usually safe' nhờ mã hoá, nhưng cũng nói khó biết một ứng dụng di động có mã hoá không, khớp với lời giải 'không phải ai cũng chắc điều đó'. Phương án có khoá (hoãn hoặc dùng dữ liệu di động) là lựa chọn thận trọng hợp lý cho hợp đồng khách hàng. Điểm có thật nhưng nhẹ: bài không nhắc HTTPS và kịch bản phóng đại việc 'đi qua mạng chung' là lộ nội dung; đó là vấn đề khung bài, mức Low, không phải nhiễu đúng.",
+    "bang_chung": "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know : 'connecting through a public Wi-Fi network is usually safe' ; 'It can be hard to tell if a mobile app uses encryption'."
+  },
+  {
+    "slug": "mang-wifi-cong-cong-va-tai-lieu-khach-hang-tren-dien-thoai",
+    "where": "quiz[1].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án chứa 'luôn', và nhận định tuyệt đối đó sai: mạng mở có thể mã hoá bằng Wi-Fi Enhanced Open (OWE), còn mạng có mật khẩu có thể chỉ dùng WEP đã bị phá. Câu hỏi cũng hỏi việc mật khẩu dán trên bàn 'nói gì'; đáp án có khoá (ai cũng biết nên không chứng tỏ riêng tư) rõ ràng tốt hơn. Với WPA2-PSK, người biết mật khẩu chung bắt được bắt tay là giải mã được lưu lượng người khác, nên mật khẩu chung về thực tế không tạo riêng tư giữa các khách. Lời giải 'chỉ kiểm soát việc vào mạng' là đơn giản hoá (PSK cũng sinh khoá, WPA3-SAE chống việc này) — một chỗ thiếu chính xác nhỏ, Low.",
+    "bang_chung": "Lập luận kỹ thuật: khoá PTK của WPA2-PSK suy ra từ PSK + nonce trong bắt tay 4 bước, nonce truyền rõ, nên ai biết PSK và bắt được bắt tay thì suy ra được khoá; OWE (WPA3 Enhanced Open) mã hoá mạng không mật khẩu. (Không tra thêm nguồn web vì đã hết hạn mức tìm kiếm.)"
+  },
+  {
+    "slug": "mang-wifi-cong-cong-va-tai-lieu-khach-hang-tren-dien-thoai",
+    "where": "quiz[5].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Flow sections[4].steps[4] đưa hai cách ngang nhau: 'Xoay máy hoặc chờ khi họ đi'. Như vậy khi người bên cạnh nhìn thấy màn hình, xoay máy là đủ, nên hoãn không phải 'lựa chọn đúng' cho tình huống đó; đúng như lời giải 'cần quay máy ... chứ không hẳn hoãn'. 'Chờ vài phút khi họ đi' cũng khác 'hoãn' theo nghĩa của bài (về chỗ làm rồi mới gửi, bảng feynman và comparison). Câu hỏi hỏi điều kiện khi nào hoãn là đúng, và phương án có khoá khớp trực tiếp với thân bài (không gấp + chưa chắc mạng/quy định). Có chút chồng lấn nên ghi Low, không phải mâu thuẫn với bài.",
+    "bang_chung": "sections[4].steps[4].detail: 'Người ngồi cạnh có thể thấy màn hình. Xoay máy hoặc chờ khi họ đi.'; feynman row 'Hoãn lại' = 'Gửi khi về chỗ làm an toàn'."
+  }
+]

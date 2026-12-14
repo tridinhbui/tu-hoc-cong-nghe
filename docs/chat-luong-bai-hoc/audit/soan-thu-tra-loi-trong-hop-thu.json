@@ -1,0 +1,122 @@
+{
+  "slug": "soan-thu-tra-loi-trong-hop-thu",
+  "id": 2262,
+  "unit": "L108-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Không dùng trợ lý với thư có cảm xúc nên tự viết toàn bộ bằng tay",
+      "loai": "quiz",
+      "vi_sao": "Chính bài dạy thư nhạy cảm phải tự làm: comparison xếp 'Thư từ chối, thư xin lỗi khách lớn, thư liên quan tiền bạc' vào 'Nên tự cân nhắc từng câu', keyTakeaways[2] nói 'thư nhạy cảm bạn tự cân nhắc từng câu', và realWorldExample cho anh Khoa 'tự viết 4 thư cần cân nhắc'. Một thư khiếu nại nặng lời là đúng loại đó, nên người học theo bài bảo vệ được nhiễu này. (Đáp án đúng khớp bài ai-xu-ly-khieu-nai-kho-doc-cam-xuc-xin-loi-dung-cho, nên chỗ cần sửa là thân bài này.)",
+      "nguon": null,
+      "de_xuat": "Sửa comparison/takeaway cho khớp: thư nhạy cảm vẫn có thể nhờ nháp giọng, nhưng nội dung quyết định và từng câu hứa do bạn viết; hoặc đổi nhiễu thành sai lầm không có trong bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[1].text",
+      "quote": "(Đúng ngày, nhưng \"cam kết\" là chữ nháp tự thêm vì thiếu giới hạn.)",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên mà mọi requires đều tốt; người học chọn đúng 'facts' và 'limit' nhưng sai 'tone' cũng nhận phản hồi này và bị báo 'thiếu giới hạn' dù vừa chọn đúng giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi riêng cho facts+limit (đúng dữ kiện, không hứa thêm nhưng dài và cứng), đặt trước phản hồi chỉ có facts.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Soạn nháp trong hộp thư đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh trợ lý hành chính - kể cả dòng quan trọng 'Khi thiếu thông tin: Hỏi lại bạn / Thường tự điền một chi tiết nghe hợp lý' - nằm trong feynman, bị gập vào 'Học sâu hơn', nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đưa ý 'người hỏi lại, trợ lý tự điền' vào paragraph sau heading.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Quyết định (ngày giao, giá, hoàn tiền) chỉ có bạn biết, và khi bạn không nói, nó điền một cái cho câu liền mạch.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế 'tự điền chi tiết nghe hợp lý' chỉ được nêu, không giải thích vì sao (mô hình sinh câu trả lời hoàn chỉnh theo mẫu thư thường gặp, không có cơ chế hỏi lại) và không nói khi nào nó có thông tin thật (khi nội dung nằm trong chuỗi thư).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối giải thích cơ chế và giới hạn, rồi mới đến chart.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Bước 1: ghi quyết định của bạn bằng 1-2 dòng trước khi nhờ soạn.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước đứng liền comparison không có paragraph nối (hai khối liệt kê liền nhau), và cả bài chỉ có một heading 'Vấn đề: nhanh nhưng hay tự điền', nên chart, list, comparison, callout, aiLab, scenario không có mệnh đề dẫn.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước list ('Đưa quyết định trước, nhờ chữ sau') và trước comparison ('Thư nào nhờ nháp, thư nào tự viết'), kèm một câu nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[1].expr",
+      "quote": "x * review",
+      "loai": "ky-thuat",
+      "vi_sao": "Chart chỉ tính thời gian đọc sửa, bỏ qua thời gian viết lời dặn và ghi quyết định mà chính bài yêu cầu ở bước 1-2; caption nói 'phần đọc sửa vẫn là thời gian thật' nhưng không nói phần soạn lời dặn bị bỏ ra, nên khoản tiết kiệm bị phóng đại.",
+      "nguon": null,
+      "de_xuat": "Thêm tham số 'phút ghi quyết định và lời dặn' vào series nháp, hoặc nêu rõ giới hạn trong caption.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Số lượng lời chào ở đầu và cuối thư",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, bị loại ngay; tương tự 'Dời câu hứa sang thư khác cho khách quên' ở quiz[1]. Câu thành ít hơn bốn lựa chọn thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Lỗi chính tả và giọng có hợp với khách không' hoặc 'Chỉ những câu nó tự thêm ở cuối thư'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chỉ lời dặn đầu có dữ kiện đã chốt",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gọi phương án theo vị trí ('lời dặn đầu'); practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ nếu thứ tự thay đổi.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Chỉ lời dặn có ngày giao đã chốt...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[4].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 8×(5−2)=24, 8×2=16, 8×5=40, 5−2=3 - khớp con số ghi cạnh mỗi phương án."
+    },
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính x*manual và x*review ở hai đầu thanh trượt (x=1,30; manual 2-15; review 1-10): hữu hạn, không NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài chỉ đúng rủi ro đặc thù của thư nháp - lời hứa tự điền - và dựng nó thành chuỗi cụ thể: câu mở đầu hoàn tiền 3 ngày, aiLab lịch giao 18/10, scenario bảo hành 6 tháng thành 4 tháng.",
+  "giong_van": "Câu ngắn, tình huống văn phòng thật, xưng hô tự nhiên; nhưng một heading duy nhất và ý 'lời hứa là của bạn' lặp ở subtitle, oneLiner, keyIdea, takeaways và closing."
+}

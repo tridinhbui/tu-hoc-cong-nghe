@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tong-on-chang-web",
+    "where": "quiz[4].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là cụm 'cây tài liệu' không có trong thân bài 220, nhưng đây là bài tổng ôn cuối chặng (checkpointIndex 10): quiz của nó được thiết kế để kiểm tra nội dung của cả chặng, và câu 'không nhắc lại mười chín bài' có nghĩa là bài không dạy lại, chứ không hứa chỉ hỏi điều có trong thân bài. Khái niệm này được dạy trong chính chặng: bài 201, 203 (slug the-ngu-nghia-va-cay-tai-lieu) và 214 (cong-cu-nha-phat-trien). 'Công cụ nhà phát triển' cũng có trong conceptTable của bài 220 (Bài 212 tới 214). Ba phương án nhiễu đều sai rõ, nên người học đã qua chặng có đủ căn cứ để chọn. Cùng lắm đây là góp ý nhẹ: có thể thêm cây tài liệu vào keyTakeaways cho đủ.",
+    "bang_chung": "Đếm chuỗi trong lib/lessons-data: 'cây tài liệu' xuất hiện 0 lần ở tong-on-chang-web, 3 lần ở web-hoat-dong-the-nao (201), 3 lần ở the-ngu-nghia-va-cay-tai-lieu (203), 4 lần ở cong-cu-nha-phat-trien (214). conceptTable của bài 220: 'Lỗi bố cục, khác biệt trình duyệt, công cụ nhà phát triển. Bài 212 tới 214.'"
+  },
+  {
+    "slug": "tong-on-chang-web",
+    "where": "quiz[2].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Chính lời buộc thừa nhận keyTakeaways[2] ('Lưới cho hai chiều, flexbox cho một chiều') và keyTakeaways[3] ('quan sát bằng thẻ phần tử') có dạy hai ý này. keyTakeaways là nội dung bài, được hiển thị cho người học, nên nói 'thân bài không dạy lại' là đọc sai. Thực tế chỉ quiz[4] là không có căn cứ trong bài 220, chứ không phải ba trên năm câu, và quiz[4] vẫn được dạy trong chặng. Đáp án cũng đúng về chuyên môn: MDN mô tả lưới là hai chiều, flexbox là một chiều. Bài 207 và 208 dạy tiêu chí 'một chiều' (lần lượt 9 và 5 lần xuất hiện).",
+    "bang_chung": "keyTakeaways[2]: 'Lưới cho hai chiều, flexbox cho một chiều; một trang thật thường dùng cả hai.' keyTakeaways[3]: 'Giao diện lệch thì quan sát bằng thẻ phần tử'. https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Relationship_of_grid_layout_with_other_layout_methods - 'grid is designed for two-dimensional layout' (MDN)."
+  }
+]

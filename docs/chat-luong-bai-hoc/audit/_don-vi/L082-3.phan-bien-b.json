@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "soan-bo-cau-hoi-phong-van-theo-tinh-huong",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật, và nặng hơn người audit nghĩ ở một chỗ: vị trí không chỉ trùng 'tình cờ' ở trang bài học mà đã trỏ sai ngay bây giờ ở các đường giao có xáo phương án. Trên trang bài học: id 2007, câu index 1, targetSlot = (2007+1) % 4 = 0, trùng correct 0 do tác giả viết, nên balanceQuestion trả nguyên câu và 'Câu đầu' / 'câu cuối' đúng. Đó là trùng hợp: nếu câu này nằm ở index 0 thì slot = 2007 % 4 = 3, câu đúng bị đổi sang ô cuối và câu 'gắn bó bao nhiêu năm' lên ô đầu, khi đó lời giải nói ngược hoàn toàn. Quan trọng hơn: /api/knowledge-challenge (dùng cho /kiem-tra với track=personal) và /api/stage-exam lấy lesson.quiz, xáo lại thứ tự phương án mỗi lần (order = shuffle(...)) rồi trả nguyên explanation; /kiem-tra hiển thị q.explanation ngay dưới đáp án. Vậy khoảng 3/4 số lượt rút câu này, 'Câu đầu' và 'câu cuối' trỏ vào phương án khác. Hạ xuống Medium vì chấm điểm vẫn đúng (correct được ánh xạ lại) và giao diện /kiem-tra in chữ của đáp án đúng ngay trên lời giải, nên người học bị rối chứ không bị chấm sai.",
+    "bang_chung": "lib/lesson-quiz-balance.js: targetSlot = (lessonId + questionIndex) % slotCount; (2007+1)%4 = 0 = correct đã viết ở lib/ai-work-lessons/s30-b.ts:601, nên không đổi chỗ. app/api/knowledge-challenge/route.ts:255-262 và app/api/stage-exam/route.ts:183-191: 'const order = shuffle(q.options.map((_, i) => i))' trả kèm 'explanation: q.explanation'. app/(app)/kiem-tra/page.tsx:558 render {q.explanation}. Lời giải: 'Câu đầu có bối cảnh cụ thể ... và câu cuối là dự đoán tương lai'."
+  }
+]

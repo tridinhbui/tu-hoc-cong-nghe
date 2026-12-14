@@ -1,0 +1,104 @@
+{
+  "slug": "capstone-dieu-phoi-mot-du-an-nho-tu-a-den-z",
+  "id": 2059,
+  "unit": "L087-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Một dự án nhỏ đi qua sáu chỗ.",
+      "loai": "bien-tap",
+      "vi_sao": "Sáu chỗ trong đoạn này (phạm vi, họp khởi động, biên bản, tiến độ và rủi ro, báo cáo, tổng kết) không khớp với sáu bước của flow ngay bên dưới (gộp họp và biên bản làm một, thêm 'Báo tin xấu sớm'), và diagram lại có bốn bước. Người học đếm hai lần dưới cùng heading 'Sáu mảnh ghép' và ra hai danh sách khác nhau; 'báo tin xấu' là một trụ của chặng mà đoạn văn bỏ sót.",
+      "nguon": null,
+      "de_xuat": "Viết lại đoạn văn theo đúng sáu bước của flow (gộp họp + biên bản, thêm báo tin xấu sớm), để heading, đoạn văn và flow cùng một danh sách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Sáu mảnh ghép, một vòng đầy đủ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, nên đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2). Phần comparison, callout, scenario và list nằm dưới cùng một nhãn chung; ý quan trọng nhất của bài - ranh giới AI đề xuất / bạn quyết - không có heading nào dẫn tới.",
+      "nguon": null,
+      "de_xuat": "Thêm hai đến ba heading là mệnh đề, vd. 'Ở mỗi bước, AI đề xuất còn bạn chốt' trước comparison, 'Chỗ dễ trao nhầm nhất là con số và lời hứa' trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "explanation",
+      "quote": "Ranh giới là: AI đề xuất, bạn quyết định và chịu trách nhiệm.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện gần nguyên văn ở explanation, sections[3], comparison.left.label, keyTakeaways[4] ('AI đề xuất; bạn quyết định, xác nhận và chịu trách nhiệm.'), summary.keyIdea và closing[0]. whyItMatters và lead cũng mở bằng cùng câu 'Bạn đã học từng mảnh... Bài cuối gom chúng lại trên một dự án nhỏ'. Vi phạm luật 'mỗi ý xuất hiện một lần'.",
+      "nguon": null,
+      "de_xuat": "Giữ câu ranh giới ở một hoặc hai chỗ; closing và keyTakeaways thêm góc nhìn mới (vd. vì sao sai sót do AI vẫn quy về người gửi). Viết lại lead để không chép whyItMatters.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết trang phạm vi năm dòng, gồm cả điều dự án không làm.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước chép lại nội dung flow sections[5] (phạm vi, chia việc, theo dõi hằng tuần, báo tin xấu và tổng kết) mà không thêm gì, và đứng liền khối closing - hai khối liệt kê cạnh nhau không có đoạn nối (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph nói điều flow chưa nói (vd. bước nào hay bị bỏ khi dự án gấp và hậu quả), giữ nguyên số khối trước khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[5].detail",
+      "quote": "Điều giúp, điều cản, điều đổi khác. Mỗi điều đổi khác có một người nhận và một hạn để không nằm trên giấy.",
+      "loai": "su-pham",
+      "vi_sao": "Tổng kết không đổ lỗi là một trong sáu mảnh và được hỏi ở quiz[3], nhưng không bài nào trong Chặng 32 (bài 1-19) dạy nó - whyItMatters cũng không liệt kê nó trong 'những mảnh đã học'. Trong bài này nó chỉ có một dòng detail của flow; cơ chế vì sao đổ lỗi làm người ta giấu lỗi chỉ xuất hiện trong nhánh sai của scenario và trong explanation của quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn giải thích cơ chế (hỏi 'ai' thì người ta giấu, hỏi 'bước nào' thì sửa được quy trình), hoặc nối tới bài hau-su-co-khong-do-loi ở chặng khác bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì sao dự án không đạt hết mục tiêu mà bạn đã đặt ra ban đầu",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần: so sánh kế hoạch với kết quả và hỏi vì sao có khoảng chênh là một câu hỏi chuẩn của after-action review. Lời giải bác nó bằng 'nghe như chất vấn' - một nhận định về giọng, không phải về nội dung - nên người hiểu bài có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một câu rõ ràng hướng vào người, vd. 'Ai đã đặt mục tiêu quá cao ngay từ đầu dự án và vì sao không ai cản', hoặc lời giải nói rõ câu hỏi chênh lệch chỉ tốt khi hướng vào quy trình.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Chủ trì nhắc lại rằng ai cũng cần cố gắng hơn tuần sau",
+      "loai": "quiz",
+      "vi_sao": "Nhiều nhiễu là câu rơm loại được ngay, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3): cùng kiểu với quiz[0].options[0] 'Lời hứa nhóm sẽ cố gắng hết sức để hoàn thành sớm' và quiz[1].options[1] 'Mọi người gật đầu với nhau về hướng đi chung'. Scenario cũng chỉ có hai lựa chọn mỗi nút, phương án đúng hiển nhiên. Quiz hỏi nhắc lại quy tắc, không có câu chẩn đoán một bản nháp cụ thể.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu là thói quen thật: 'Biên bản gửi cuối tuần cho đủ ý', 'Giao việc cho cả nhóm cùng nhận'. Thêm một câu đưa một đoạn biên bản/báo cáo nháp và hỏi chỗ sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "Lần sau không lặp lại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: thêm một bước vào mẫu dự án làm giảm khả năng lặp lại chứ không bảo đảm; nói vậy đi ngược tinh thần tổng kết là việc lặp đi lặp lại. realWorldExample.description cũng mở bằng 'Tình huống minh hoạ:' trùng với trường company và kể lại đúng tình huống của scenario.",
+      "nguon": null,
+      "de_xuat": "Viết 'Dự án sau, bước này bắt được một lần đổi lịch trước khi khách biết.' và cho realWorldExample một tình huống khác (vd. đợt chuyển chỗ làm).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario hội nghị nối đúng ba mảnh của chặng (báo tin xấu sớm, gạch lời hứa AI tự thêm, tổng kết hướng vào quy trình) thành một tình huống liền mạch có hậu quả cụ thể.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài mang dáng tóm tắt chặng: ý ranh giới AI/người lặp ở sáu chỗ và chỉ một heading nên đọc như mục lục hơn là lập luận."
+}

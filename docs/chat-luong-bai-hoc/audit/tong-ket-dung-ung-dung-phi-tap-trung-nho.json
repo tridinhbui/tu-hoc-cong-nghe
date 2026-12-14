@@ -1,0 +1,119 @@
+{
+  "slug": "tong-ket-dung-ung-dung-phi-tap-trung-nho",
+  "id": 347,
+  "unit": "L031-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 60,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Mã băm là một chiều nên không khôi phục được nội dung - đó chính là tính chất khiến nó an toàn để công khai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Một chiều không có nghĩa là an toàn khi đầu vào ít entropy. Chứng nhận gồm họ tên, tên khoá, ngày hoàn thành, điểm: ai có danh sách học viên có thể băm thử từng tổ hợp và xác nhận ai nhận chứng nhận nào. Thiết kế đúng cần băm kèm một giá trị ngẫu nhiên (salt/nonce) giữ ngoài chuỗi. Ngoài ra mã băm của dữ liệu cá nhân thường vẫn bị coi là dữ liệu bút danh hoá, không phải dữ liệu đã ẩn danh, nên \"không đặt dữ liệu cá nhân vào chỗ không xoá được\" (quiz[0].options[3]) là quá tay. Người học làm đúng theo bài sẽ dựng hệ băm trần.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[2] hoặc flow bước \"Băm chứng nhận\": băm nội dung cộng một chuỗi ngẫu nhiên lưu cùng bản gốc; nói rõ băm làm giảm, không xoá hẳn, rủi ro dữ liệu cá nhân. Sửa câu trong explanation tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "trả phí cho từng byte cho tới hết đời hệ thống",
+      "loai": "ky-thuat",
+      "vi_sao": "Trên Ethereum và phần lớn chuỗi EVM, phí lưu trữ trả một lần lúc ghi (gas), không có phí thuê định kỳ; dữ liệu đặt nhầm không bị tính tiền tiếp mỗi tháng. Câu này, cùng summary.commonMistake \"rồi trả phí vĩnh viễn cho dữ liệu không ai kiểm chứng\", đọc như phí duy trì định kỳ. Cái giá thật của dữ liệu đặt nhầm là không xoá được và công khai mãi mãi, không phải hoá đơn hằng tháng.",
+      "nguon": null,
+      "de_xuat": "Viết: \"đặt nhầm dữ liệu lên chuỗi là đặt vĩnh viễn: trả phí một lần lúc ghi, nhưng không bao giờ gỡ ra được\"; sửa summary.commonMistake theo cùng ý.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Thứ tự thao tác trong mọi hàm có chuyển giá trị ra bên ngoài",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm được hỏi (kiểm tra - cập nhật trạng thái - rồi mới gọi ra ngoài) không xuất hiện ở bất kỳ khối nào trong sections; nó chỉ có ở keyTakeaways và application. Đúng ra nó là dòng thứ tư của bảng \"Bốn câu hỏi, theo đúng thứ tự\", nhưng dòng đó bị thiếu. Người học chỉ đọc bài này không được dạy lại điều quiz hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm dòng thứ tư vào conceptTable sections[3]: \"Hàm nào chuyển giá trị ra ngoài\" - kiểm tra, cập nhật trạng thái, rồi mới gọi ra ngoài - Bài 6.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].title",
+      "quote": "Bốn câu hỏi, theo đúng thứ tự",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng có tiêu đề bốn câu nhưng chỉ có ba concepts; application.message liệt kê đủ bốn. Người học thấy ngay chỗ hụt.",
+      "nguon": null,
+      "de_xuat": "Thêm dòng thứ tư như finding trên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[4].detail",
+      "quote": "Nhà tuyển dụng băm lại tờ chứng nhận họ cầm và so với dấu vân tay trên chuỗi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu hai điều kiện để bước kiểm chứng có nghĩa: (1) phải băm đúng tệp gốc từng byte - một tờ giấy hay PDF xuất lại cho mã băm khác, nên \"lệch là đã bị sửa\" sẽ báo sai; (2) phải kiểm rằng mã băm được ghi bởi địa chỉ của trường (hợp đồng giới hạn quyền ghi), nếu không ai cũng ghi được một mã băm khớp với chứng nhận giả.",
+      "nguon": null,
+      "de_xuat": "Đổi \"tờ chứng nhận\" thành \"tệp chứng nhận gốc\"; thêm vào bước \"Hợp đồng ghi lên chuỗi\" rằng chỉ ví của trường được phép ghi, và bước kiểm chứng xem bản ghi đến từ địa chỉ đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Cũng vì vậy phần đăng nhập của bạn không có luồng quên mật khẩu",
+      "loai": "thoi-diem",
+      "vi_sao": "Đúng với ví tự giữ khoá kiểu EOA. Ví hợp đồng thông minh (account abstraction) và ví nhúng đăng nhập bằng email hoặc passkey đã phổ biến và có cơ chế khôi phục, nên khẳng định tuyệt đối có thể không còn đúng ở 2026-11; phương án nhiễu \"tài khoản đăng ký bằng email\" khi đó cũng không hoàn toàn sai về trải nghiệm người dùng.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu: \"với ví tự giữ khoá thông thường, không có luồng quên mật khẩu; ví có khôi phục xã hội đổi điều này bằng cách tin thêm một nhóm người giữ quyền khôi phục\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Lên chuỗi đúng một thứ - mã băm của chứng nhận cùng địa chỉ người nhận.",
+      "loai": "bien-tap",
+      "vi_sao": "Không nhất quán với aiLab (sections[5].segments[2]: \"Hợp đồng lưu mã băm của chứng nhận và thời điểm cấp\") và flow (sections[6].steps[3]: \"chỉ lưu dấu vân tay và thời điểm cấp\"). \"Đúng một thứ\" rồi liệt kê hai thứ; và địa chỉ ví người nhận gắn với một người là dữ liệu bút danh hoá được đặt vĩnh viễn lên chuỗi, điều bài không bàn.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một danh sách trường lưu trên chuỗi ở cả ba chỗ, và nói vì sao có hay không có địa chỉ người nhận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ranh giới trên chuỗi và ngoài chuỗi",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading và là nhãn chứ không phải mệnh đề; bảng câu hỏi, callout dự án, aiLab và flow không có heading dẫn, nên dàn ý lập luận không đọc ra được. Ý \"chỉ mã băm lên chuỗi, nội dung để ngoài\" lặp ở explanation, diagram, sections[2], keyTakeaways[1], summary.keyIdea và practicePrompt mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (\"Quyết định khó đảo nhất đi trước: cái gì lên chuỗi\"), thêm heading trước bảng và trước dự án; viết lại các trường lặp để mỗi chỗ thêm một hệ quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "mọi đánh đổi ở sáu bài trước trở thành thứ sờ được",
+      "loai": "bien-tap",
+      "vi_sao": "Đây là Bài 8, có bảy bài trước; lead viết \"Bảy bài trước\" và subtitle \"Bảy bài lý thuyết\", còn whyItMatters và realWorldExample (\"cả sáu bài trước\") nói sáu.",
+      "nguon": null,
+      "de_xuat": "Thống nhất là bảy.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "trả phí cho từng byte cho tới hết đời hệ thống — cần xác nhận mô hình phí lưu trữ của chuỗi bài nhắm tới (Ethereum: trả một lần lúc ghi, không có phí thuê định kỳ)",
+    "Vì băm rẻ hơn nhiều lần và không đặt dữ liệu cá nhân vào chỗ không xoá được — cần tra hướng dẫn hiện hành (EDPB, Nghị định 13/2023 hoặc luật dữ liệu cá nhân Việt Nam) về việc mã băm của dữ liệu cá nhân có còn là dữ liệu cá nhân hay không",
+    "Cũng vì vậy phần đăng nhập của bạn không có luồng quên mật khẩu — cần tra mức phổ biến của ví hợp đồng thông minh / account abstraction và cơ chế khôi phục ở 2026-11"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Dự án chứng nhận khoá học buộc từng bài trong chặng vào một thiết kế thật, và aiLab soát lỗi cho người học tự bắt ba sai lầm điển hình (dữ liệu cá nhân lên chuỗi, hợp đồng gọi API, nhà phát hành ví cấp lại khoá).",
+  "giong_van": "Gọn và tự nhiên, nhưng bài tổng kết nghiêng về liệt kê lại kết luận của các bài trước hơn là lập luận, và ý trên chuỗi/ngoài chuỗi bị nói lại ở sáu trường."
+}

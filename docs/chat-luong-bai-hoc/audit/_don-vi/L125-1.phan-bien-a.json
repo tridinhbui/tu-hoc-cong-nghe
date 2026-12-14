@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "rai-nhanh-khi-dieu-kien-khong-ai-nghi-toi",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Phần lớn công cụ dừng ở nhánh khớp đầu tiên' sai với Zapier Paths, công cụ được bài trước nêu tên đầu tiên. Tài liệu chính thức nói nhiều path cùng chạy được nếu khớp. n8n Switch mặc định chỉ đi đầu ra khớp đầu tiên. Với Make, trang Router chỉ nói route xử lý tuần tự; câu về fallback route gợi ý các route khác đều nhận dữ liệu khớp nhưng không khẳng định thẳng, nên phần Make chưa xác minh. Như vậy trong bốn công cụ bài trước nêu, khẳng định 'phần lớn' không đứng vững. Lời buộc bị thổi phồng ở hai điểm. (1) Nhiễu viết 'cùng lúc', còn Zapier nói các path chạy lần lượt từng cái, nên nhiễu không đúng nguyên văn. (2) Thân bài có ngầm dạy mô hình if/else-if: flow ở sections[7] tả 'không khớp nên luồng thử nhánh kế', và task của exercise nêu rõ 'nhánh đầu tiên khớp thì thắng'. Trong mô hình của bài, đáp án đã chấm vẫn bảo vệ được. Lỗi nằm ở câu khái quát về công cụ thật: người dùng Zapier sẽ thấy hai nhánh cùng chạy. Mức Medium chứ không High, vì đáp án đúng vẫn đứng được trong ngữ cảnh bài.",
+    "bang_chung": "https://help.zapier.com/hc/en-us/articles/8496288555917 : \"Path branches run one at a time, left to right.\" (nhiều nhánh cùng chạy nếu khớp). https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.switch/ : \"send the data to the first output matching the conditions (turned off)\". https://help.make.com/router : \"Routes are processed sequentially, not in parallel.\""
+  },
+  {
+    "slug": "rai-nhanh-khi-dieu-kien-khong-ai-nghi-toi",
+    "where": "keyTakeaways[4]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Vế 'thứ tự nhánh quan trọng' đúng ở mọi công cụ, kể cả Zapier, nơi path chạy từ trái sang phải. Vế lý do 'luồng thường dừng ở nhánh khớp đầu tiên' sai với Zapier Paths (đã xác minh). Câu có rào bằng chữ 'thường' và khớp với mô hình if/else-if mà exercise dùng, nên thiệt hại nhẹ hơn quiz[3]. Nên thêm một vế rằng có công cụ chạy mọi nhánh khớp, hoặc dặn viết điều kiện không chồng lấn.",
+    "bang_chung": "https://help.zapier.com/hc/en-us/articles/8496288555917 : \"Path branches run one at a time, left to right.\""
+  },
+  {
+    "slug": "rai-nhanh-khi-dieu-kien-khong-ai-nghi-toi",
+    "where": "quiz[3].explanation (cùng ý ở keyTakeaways[4])",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc này là bản chính xác nhất trong ba bản. Phần Zapier và n8n tôi đã xác minh qua tài liệu chính thức. Make thì tôi cũng thấy trang Router không nói thẳng bundle đi một route hay mọi route khớp. Phần Power Automate tôi chưa xác minh được, vì trang learn.microsoft.com mở ra bị 404. Lời buộc cũng đúng khi nói đáp án đã chấm vẫn bảo vệ được nhờ tiền đề 'xét theo thứ tự', cộng với cách exercise đặt quy tắc. Lỗi nằm ở câu khái quát trong explanation và keyTakeaways[4]. Đề xuất viết lại theo hướng 'tuỳ công cụ' là hợp lý.",
+    "bang_chung": "Zapier: \"Path branches run one at a time, left to right.\" (help.zapier.com/hc/en-us/articles/8496288555917). n8n: \"send the data to the first output matching the conditions (turned off)\" (docs.n8n.io/.../n8n-nodes-base.switch/). Make: \"A fallback route processes data that doesn't fit the condition of all other routes.\" (help.make.com/router)."
+  }
+]

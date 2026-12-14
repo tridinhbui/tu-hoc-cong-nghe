@@ -1,0 +1,119 @@
+{
+  "slug": "ro-ri-khoa-bi-mat-viec-phai-lam-trong-mot-gio-dau",
+  "id": 2592,
+  "unit": "L141-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.s3.text",
+      "quote": "Em có biết khoá cũ có bị dùng trong 35 phút vừa rồi không?",
+      "loai": "su-pham",
+      "vi_sao": "Ảnh gửi 10:05, khoá thu hồi 10:15, sản phẩm chạy lại 10:40: khoảng khoá cũ có thể bị dùng là 10 phút, đúng như quiz[2] và nút chọn đúng ('10 giờ 05 tới 10 giờ 15') dạy. Câu hỏi của anh Long dùng 35 phút, ngược với chính khái niệm bài vừa dạy.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'trong 10 phút từ lúc ảnh lên nhóm tới lúc anh thu hồi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Thu hồi khoá cũ, tạo khoá mới thay vào, kiểm lịch sử dùng, báo người phụ trách",
+      "loai": "su-pham",
+      "vi_sao": "Thứ tự được khoá đúng đặt 'báo người phụ trách' cuối cùng, trong khi đáp án câu mở đầu ('Báo người phụ trách và thu hồi khoá') và quiz[4] ('Nên báo ngay') dạy báo ngay từ đầu; flow cũng để 'Báo' ở bước cuối. Người học nhận hai thứ tự khác nhau.",
+      "nguon": null,
+      "de_xuat": "Phân biệt rõ: gọi người có quyền ngay để thu hồi (bước 1), báo kết quả kiểm ở cuối; sửa phương án thành '... kiểm lịch sử dùng, báo kết quả cho người phụ trách'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Khoảng có thể bị lạm dụng là thời gian từ khi lộ tới khi thu hồi",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: trong khoảng bị lộ, người có khoá đủ quyền có thể tạo khoá/tài khoản khác hoặc lấy phiên, token tạm vẫn còn hiệu lực sau khi khoá gốc bị thu hồi, nên thiệt hại và việc cần kiểm không dừng ở khoảng đó. Câu hỏi cũng nói 'được đổi' trong khi đáp án nói 'thu hồi' — đổi mà chưa thu hồi thì khoá cũ vẫn dùng được.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'khi kiểm lịch sử, tìm cả những khoá hay tài khoản mới được tạo trong khoảng đó'; đổi 'được đổi' thành 'bị thu hồi' trong câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì tin nhắn chỉ xoá ở máy bạn còn máy những người khác thì không",
+      "loai": "quiz",
+      "vi_sao": "Ở nhiều ứng dụng chat, 'xoá ở phía tôi' đúng là chỉ xoá trên máy mình — một lý do có thật khiến xoá không đủ. Explanation gạt đi ('không quyết định gì') thay vì nói vì sao nó không phải lý do gốc.",
+      "nguon": null,
+      "de_xuat": "Explanation nói rõ: kể cả khi xoá được với mọi người, ai đã sao chép khoá vẫn giữ nó; hoặc thay nhiễu bằng một hiểu lầm khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Từ lúc lộ tới lúc thu hồi, tức là khoảng 30 phút",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất ở 4/5 câu quiz (quiz[0], [2], [3], [4]) và ở câu mở đầu; chọn phương án ngắn nhất đạt 80% mà không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn nhất ở các câu mà đáp án đã gần mức thứ hai (quiz[3], quiz[4]) bằng sai lầm cụ thể; không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Khoá hiện ra ở nơi người khác thấy: coi là đã lộ, dù bạn xoá ngay.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list gần như chép lại keyTakeaways[0]–[4] và đứng liền closing — hai khối liệt kê liền nhau, lặp ý ở trường thứ ba (keyTakeaways, list, closing).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng callout 'Sai lầm thường gặp' (vd. thu hồi mà quên một nơi thứ hai đang dùng khoá), thay 1 đổi 1.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vì sao mỗi giờ đều đáng giá",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; 'thu hồi' là gì về cơ chế (nhà cung cấp kiểm khoá ở phía họ nên vô hiệu hoá có tác dụng tức thì với mọi bản sao) không được giải thích, chỉ có ẩn dụ thay ổ khoá nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3] thêm một đoạn cơ chế vì sao thu hồi làm mọi bản sao vô dụng còn xoá ảnh thì không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[0].expr",
+      "quote": "luot * gia * x",
+      "loai": "su-pham",
+      "vi_sao": "Mô hình tuyến tính tốc độ đều; thực tế khoá lộ ở nơi công khai thường bị công cụ tự động quét và dùng trong vài phút đầu, nên đồ thị đánh giá thấp tầm quan trọng của những phút đầu mà bài muốn nhấn.",
+      "nguon": null,
+      "de_xuat": "Ghi trong caption rằng lạm dụng thường dồn vào lúc đầu, không đều theo giờ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "luot * gia * x với x 0..24, tham số ≥ 1: hữu hạn ở cả hai đầu (0 và 60*20*24 = 28800), không NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Sau khi thu hồi, khoá cũ không còn dùng được. — có nhà cung cấp phổ biến nào có độ trễ lan truyền khi thu hồi, hoặc phiên/token tạm đã cấp từ khoá cũ còn hiệu lực sau thu hồi không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Thứ tự 'làm khoá cũ vô dụng trước, điều tra sau' được dạy nhất quán với các bài cùng chủ đề (bi-mat-va-khoa-truy-cap, cau-hinh-va-quan-ly-bi-mat) và tình huống có mốc giờ cụ thể.",
+  "giong_van": "Văn ngắn, bình tĩnh, hợp người không chuyên; tình huống có mốc giờ nhưng con số 35 phút lệch với chính khái niệm bài dạy."
+}

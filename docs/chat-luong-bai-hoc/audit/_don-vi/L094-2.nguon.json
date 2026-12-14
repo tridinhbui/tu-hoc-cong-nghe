@@ -1,0 +1,77 @@
+{
+  "unit": "L094-2",
+  "claims": [
+    {
+      "slug": "tra-loi-khach-hoi-gia-luc-nua-dem",
+      "where": "quiz[4].explanation",
+      "quote": "Đừng trông vào AI 'nhớ' cuộc trò chuyện giữa các phiên.",
+      "claim": "Không nên dựa vào bộ nhớ giữa các phiên của AI để lưu lại cuộc trò chuyện với khách.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://openai.com/index/memory-and-new-controls-for-chatgpt/", "trich": "All ChatGPT Free users outside the above regions will have memory enabled by default"},
+        {"url": "https://support.claude.com/en/articles/11817273-understanding-claude-s-memory", "trich": "Memory is on by default for Free, Pro, and Max plans"},
+        {"url": "https://blog.google/intl/en-ca/feed/use-past-chats-to-get-more-personalized-responses/", "trich": "this setting is on by default"}
+      ],
+      "de_xuat": "Giữ lời khuyên, nhưng nên nói rõ lý do đúng: ChatGPT, Claude, Gemini đều đã có bộ nhớ giữa các phiên (thường bật mặc định, trừ một số vùng như EEA), nhưng bộ nhớ đó chọn lọc, không phải bản ghi nguyên văn mà chủ nhà xem được. Ví dụ: 'Bộ nhớ của AI chỉ giữ vài ý nó chọn, không phải biên bản để đưa chủ nhà.'",
+      "ghi_chu": "Câu là lời khuyên, không khẳng định AI không có bộ nhớ, nên vẫn đúng. Tuy vậy học viên 2026 thấy AI 'nhớ' thật, nên câu dễ bị đọc là lỗi thời nếu không nêu lý do. Nguồn ChatGPT/Gemini chủ yếu từ 2025; Google có một bài khác ghi 'off by default', nên trạng thái mặc định có thể khác theo vùng/thời điểm."
+    },
+    {
+      "slug": "tra-loi-khach-hoi-gia-luc-nua-dem",
+      "where": "sections[3].text (cũng có trong explanation và quiz[3].options[2])",
+      "quote": "Khách hỏi giá thường hỏi nhiều nơi cùng lúc.",
+      "claim": "Người hỏi giá (ban đêm) thường đang hỏi nhiều nơi cùng lúc.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://event.batdongsan.com.vn/report/bao-cao-tam-ly-nguoi-tieu-dung-bds-nua-cuoi-nam-2022.pdf", "trich": "Báo cáo tâm lý người tiêu dùng BĐS; không tìm thấy số liệu về hỏi nhiều nơi"}
+      ],
+      "de_xuat": "Nếu giữ, nên viết như kinh nghiệm nghề ('nhiều khách hỏi cùng lúc vài tin đăng') thay vì một quy luật; không gắn với 'ban đêm' như thể có số liệu.",
+      "ghi_chu": "Các báo cáo tâm lý người tiêu dùng của Batdongsan.com.vn (2022, Q2/2026) nói về khu vực, vay vốn, mục đích mua; không thấy số liệu về hỏi nhiều môi giới cùng lúc hay hành vi theo giờ. Có vẻ là kinh nghiệm thực tế hợp lý, chưa có nguồn khảo sát."
+    },
+    {
+      "slug": "mini-tin-dang-va-loat-tin-nhan-tra-loi",
+      "where": "quiz[3].explanation",
+      "quote": "AI không giữ lại cách làm giữa các phiên nếu bạn không lưu.",
+      "claim": "AI không giữ lại cách làm giữa các phiên trừ khi người dùng tự lưu.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://openai.com/index/memory-and-new-controls-for-chatgpt/", "trich": "All ChatGPT Free users outside the above regions will have memory enabled by default"},
+        {"url": "https://support.claude.com/en/articles/11817273-understanding-claude-s-memory", "trich": "Memory is on by default for Free, Pro, and Max plans"},
+        {"url": "https://9to5google.com/2025/08/13/gemini-personal-context/", "trich": "The new feature, which will be on by default"}
+      ],
+      "de_xuat": "Sửa thành: 'Bộ nhớ của AI (nếu bật) chỉ giữ vài ý nó chọn, không giữ nguyên khuôn của bạn; lưu khuôn ở chỗ bạn kiểm soát được, như ghi chú hoặc hướng dẫn của một dự án.' Phương án nhiễu quiz[3].options[0] vẫn sai đúng nghĩa, nhưng lời giải không nên khẳng định AI không có bộ nhớ.",
+      "ghi_chu": "Ở 2026-11, ChatGPT (saved memories + reference chat history), Claude (memory, chat search, Projects) và Gemini (past chats, Gems) đều giữ thông tin giữa các phiên, phần lớn bật mặc định. Câu 'không giữ lại' vì vậy sai về mặt sự kiện, dù kết luận thực hành (tự lưu khuôn) vẫn đúng. Mặc định khác ở EEA/Thuỵ Sĩ/Anh."
+    },
+    {
+      "slug": "so-sanh-hai-khu-vuc-bang-so-lieu-that",
+      "where": "sections[6].parts[0].options[2].feedback",
+      "quote": "AI không tự đi đo giúp bạn; nó sẽ trả lời như thể đã tra, còn con số thì không ai kiểm được.",
+      "claim": "Khi được bảo 'lấy số liệu mới nhất trên mạng', AI không tra thật và con số không kiểm được.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://openai.com/index/introducing-chatgpt-search/", "trich": "now available to everyone in regions where ChatGPT is available"},
+        {"url": "https://help.openai.com/en/articles/9237897", "trich": "click Sources beneath the response to open a panel with cited sources"},
+        {"url": "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php", "trich": "incorrect answers to more than 60 percent of queries"}
+      ],
+      "de_xuat": "Sửa thành: 'AI có thể tìm vài tin đăng trên mạng và gắn link, nhưng nó không đo đủ 12 căn mỗi phường theo cùng cách; bạn phải mở từng link mới biết số có đúng, đúng ngày, đúng loại căn không.'",
+      "ghi_chu": "ChatGPT Search (miễn phí từ 12/2024), Gemini, Claude, Perplexity đều tìm web và trích nguồn, nên vế 'trả lời như thể đã tra' và 'không ai kiểm được' không còn đúng khi tìm kiếm bật. Ý sư phạm vẫn đúng: AI không tự thu mẫu có hệ thống, và trích dẫn hay sai (Tow Center 2025: >60% câu trả lời sai về nguồn). Không tìm được nguồn chính thức về việc AI trích riêng tin đăng BĐS Việt Nam."
+    },
+    {
+      "slug": "so-sanh-hai-khu-vuc-bang-so-lieu-that",
+      "where": "whyItMatters",
+      "quote": "Nếu bạn nhờ AI kể về hai phường, nó sẽ trả lời trôi chảy nhưng số liệu là thứ nó đoán.",
+      "claim": "Số liệu AI đưa ra về hai phường là đoán.",
+      "ket_luan": "het-han",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://openai.com/index/introducing-chatgpt-search/", "trich": "now available to everyone in regions where ChatGPT is available"},
+        {"url": "https://fortune.com/2025/03/18/ai-search-engines-confidently-wrong-citing-sources-columbia-study/", "trich": "AI search engines confidently wrong citing sources"}
+      ],
+      "de_xuat": "Sửa thành: '...nhưng số liệu hoặc là nó đoán, hoặc lấy từ vài trang nó tìm được mà bạn chưa kiểm.'",
+      "ghi_chu": "Đúng với AI không bật tìm kiếm. Với công cụ có tìm kiếm web (mặc định trên ChatGPT, Gemini, Perplexity ở 2026), số liệu thường lấy từ trang thật nhưng có thể sai nguồn, cũ, hoặc chọn mẫu tuỳ tiện. Ý chính của bài (tự ghi số để có nguồn) vẫn đứng; chỉ chữ 'đoán' là quá tuyệt đối. Mức Low vì là phần mở bài, người học làm theo không bị sai."
+    }
+  ]
+}

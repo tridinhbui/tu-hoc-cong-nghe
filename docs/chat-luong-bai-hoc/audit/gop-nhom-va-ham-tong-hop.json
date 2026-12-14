@@ -1,0 +1,127 @@
+{
+  "slug": "gop-nhom-va-ham-tong-hop",
+  "id": 285,
+  "unit": "L024-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].right.text",
+      "quote": "Ghép trái từ một bảng danh sách đầy đủ các tháng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cách chữa nhóm rỗng thiếu đúng cái bẫy bài vừa dạy: sau LEFT JOIN, tháng không có đơn vẫn có một hàng (NULL ở cột bảng phải), nên COUNT(*) ra 1 và SUM ra NULL chứ không phải 0. Đã chạy thử trên sqlite3: tháng rỗng cho (2, 1, 0, None) với COUNT(*), COUNT(don.tien), SUM(don.tien). Người học làm theo lời dạy với COUNT(*) sẽ báo 1 giao dịch cho tháng không có giao dịch nào.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong cùng khối (hoặc realWorldExample): sau ghép trái phải đếm theo cột của bảng phải, COUNT(don.id), và bọc tổng bằng COALESCE(SUM(...), 0) - nối thẳng với điểm COUNT(*) khác COUNT(cột) ở trên.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ba chỗ con số bị sai",
+      "loai": "bien-tap",
+      "vi_sao": "Heading (và subtitle \"ba chỗ con số đó sai\") nói ba, nhưng phần dưới có bốn bẫy: COUNT theo cột, AVG bỏ NULL, nhóm rỗng, và \"cái bẫy nặng nhất\" là gộp sau khi ghép bảng. Người đọc lướt heading sẽ đếm lệch.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Bốn chỗ con số bị sai, không cái nào báo lỗi\" hoặc tách bẫy fan-out thành mục riêng bằng heading mệnh đề.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Thứ tự thực hiện",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn chứ không phải mệnh đề; bài chỉ có hai heading nên dàn ý đọc riêng heading không ra lập luận. Khối list ngay dưới chỉ liệt kê bốn bước, cơ chế \"vì sao WHERE không thấy SUM\" chỉ nằm ở callout.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, ví dụ \"WHERE không thấy tổng vì nó chạy trước khi có nhóm\", và cân nhắc thay list bằng paragraph giải thích thứ tự logic.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].steps[0].detail",
+      "quote": "Bảng đơn hàng có 6 hàng: 4 đơn Hà Nội (3 xong, 1 huỷ), 2 đơn Huế (đều xong).",
+      "loai": "su-pham",
+      "vi_sao": "Flow dùng một bộ dữ liệu tưởng tượng khác hẳn bộ dữ liệu của exercise ngay trước (7 đơn, có khách NULL thành phố, Huế có đơn huỷ), và bước HAVING không đưa con số nào. Người học không đối chiếu được flow với kết quả mình vừa chạy.",
+      "nguon": null,
+      "de_xuat": "Dựng flow trên đúng dữ liệu của exercise và cho số ở mỗi bước (7 hàng → 5 hàng xong → 3 nhóm → Huế 50 bị HAVING loại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Gần như mọi báo cáo, biểu đồ và bảng điều khiển đều là một câu gộp nhóm.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp gần nguyên văn ở whyItMatters; closing.lines[0] lặp gần nguyên văn application.secondary; nhiều quiz explanation chép lại câu trong thân bài (\"Hai cách viết trông gần giống nhau...\"). Sáu trường không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để nêu câu hỏi bài trả lời; closing thêm góc nhìn thay vì chép cách kiểm nhanh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Đếm theo dấu sao khác đếm theo tên cột ở chỗ nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã SQL (exercise, COUNT/AVG trong flow) nhưng không câu quiz nào đọc một câu truy vấn và hỏi kết quả/tìm lỗi; hai trong năm câu là định nghĩa (WHERE vs HAVING, COUNT(*) vs COUNT(cột)).",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu đọc mã trong rào ```: một bảng nhỏ có NULL, hỏi COUNT(*), COUNT(cot), AVG(cot) ra gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Đếm theo dấu sao là đếm số HÀNG; đếm theo tên cột là đếm số giá trị KHÔNG NULL của cột đó.",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài viết bằng lời (\"đếm theo dấu sao\", \"đếm theo tên cột\") mà không bao giờ cho cú pháp COUNT(*) / COUNT(cot) / AVG trong văn xuôi; cú pháp chỉ xuất hiện lần đầu trong flow và exercise. \"Hàm tổng hợp\" cũng không kèm thuật ngữ gốc aggregate function.",
+      "nguon": null,
+      "de_xuat": "Ghi cú pháp ngay trong câu: COUNT(*) đếm hàng, COUNT(tien) đếm giá trị không NULL; kèm \"(aggregate function)\" lần đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "khách không có thành phố gộp vào '(chưa rõ)'",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập cần COALESCE và COUNT(DISTINCT ...) nhưng thân bài không nhắc tới cả hai (COALESCE dạy ở bài 280/284; DISTINCT chỉ có ở hint). Không sai, nhưng phần khó nhất của bài tập không được bài này dạy.",
+      "nguon": null,
+      "de_xuat": "Nhắc một câu trong paragraph fan-out: đếm khách sau khi ghép thì dùng COUNT(DISTINCT khach.id); tổng tiền thì gộp trước rồi ghép.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như thiết kế: in \"Lỗi: misuse of aggregate: SUM()\"."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: ('Hà Nội', 2, 400, 133.0) và ('(chưa rõ)', 1, 150, 150.0); chỉ sửa một chỗ (chuyển sang HAVING) vẫn trượt vì đếm trùng và đơn huỷ."
+    },
+    {
+      "where": "sections[7].right.text",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Chạy thử LEFT JOIN bảng tháng trên sqlite3: tháng rỗng cho COUNT(*)=1, SUM=None."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập SQL buộc sửa ba lỗi thật cùng lúc (WHERE/HAVING, đếm trùng, đơn huỷ) và không qua được bằng một sửa vặt.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thuật ngữ được nói bằng lời thay vì cú pháp và nhiều câu lặp nguyên văn giữa thân bài, quiz và các trường tóm tắt."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-du-an-bang-theo-doi-don-cap-nhat-tu-dong",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi đã đọc cả bài. Chỗ duy nhất nhắc tới nguồn của Mã đơn là sections[4].steps[0]: 'Khách gửi biểu mẫu; luồng được kích hoạt với các trường Mã đơn, Tên, Email, Số tiền'. Câu đó coi Mã đơn là một trường có sẵn trong biểu mẫu, nhưng không nói ai cấp mã và mã có sẵn từ trước khi gửi hay không. Trong khi đó bài dùng việc kiểm Mã đơn làm cách chữa duy nhất cho tình huống khách bấm gửi hai lần, ở năm chỗ: flow, aiLab rule, scenario full->good2, quiz câu 3, keyTakeaways. Với biểu mẫu thông thường như Google Forms hay Typeform, mỗi lần bấm gửi tạo ra một phản hồi mới có ID riêng, còn khách thì không có mã đơn nào để tự gõ. Nếu người học lấy ID phản hồi, hoặc ID do luồng tự sinh, làm Mã đơn, hai lần gửi sẽ ra hai mã khác nhau và bước kiểm không bao giờ bắt được dòng trùng. Bài vẫn tự nhất quán theo kiểu riêng: scenario nói 'hai dòng giống hệt', nghĩa là ngầm coi hai lần gửi có cùng mã. Nhưng chính điều kiện quyết định đó lại không được dạy. Câu kiểm tra vẫn đúng khi mã do hệ thống bán hàng cấp trước, hoặc khi bước kiểm dựa trên một khoá tự nhiên. Vì vậy tôi không cho rằng khẳng định của bài sai hoàn toàn. Lỗi nằm ở chỗ bài thiếu một tiền đề then chốt, và người học dùng biểu mẫu phổ biến sẽ dựng ra một bước kiểm không có tác dụng. Tôi hạ mức High xuống Medium vì luồng vẫn chạy và không làm mất dữ liệu, cái giá chỉ là dòng trùng vẫn còn.",
+    "bang_chung": "Google Forms API, FormResponse.responseId: 'Output only. The response ID.' Mỗi lần gửi là một FormResponse riêng (https://developers.google.com/workspace/forms/api/reference/rest/v1/forms.responses). Trong bài, sections[4].steps[0].detail chỉ ghi 'luồng được kích hoạt với các trường Mã đơn, Tên, Email, Số tiền'. Không chỗ nào trong bài nói Mã đơn do ai cấp hoặc phải có trước khi gửi."
+  }
+]

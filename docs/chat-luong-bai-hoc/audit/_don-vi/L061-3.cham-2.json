@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "chuyen-du-lieu-ra-nuoc-ngoai",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Bài không có mã và không có lỗi đáp án. Ý chính đúng: gọi API kèm dữ liệu cá nhân cũng là chuyển dữ liệu ra ngoài, và bên kiểm soát vẫn chịu trách nhiệm. Nhưng bài dạy về một nghĩa vụ pháp lý mà không nêu căn cứ pháp lý, không nói hồ sơ gồm gì, nộp cho ai, hạn nào, và chỉ có một heading. Ý lặp giữa explanation, thân bài và scenario; quiz[4] trùng practicePrompt; chart ở giá trị mặc định chỉ ra khoảng 417 lượt/phút, trong khi caption nói hàng nghìn lượt mỗi phút."
+  }
+]

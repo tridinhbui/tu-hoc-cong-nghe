@@ -1,0 +1,111 @@
+{
+  "slug": "hanh-dong-nho-mot-buoc-mot-ket-qua",
+  "id": 2423,
+  "unit": "L124-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Một bước, một việc, một kết quả",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ NÊU lợi ích (bước nào không có kết quả là chỗ hỏng) mà không nói cơ chế thật khiến người học 'nhìn thấy' kết quả từng bước: lịch sử chạy/nhật ký từng bước của công cụ, bước sau tự dừng khi bước trước lỗi. Cũng không nói giới hạn: tách quá vụn làm luồng dài, và nhiều công cụ tính mỗi bước là một lượt trong hạn mức.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau flow: kết quả từng bước được xem ở đâu (lịch sử lần chạy), vì sao bước sau dừng khi bước trước lỗi, và khi nào KHÔNG nên tách thêm (hai việc luôn đi cùng nhau, chi phí số bước).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Nếu ô trống thì dừng và báo bạn, không đi tiếp.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói như thể bước 'lấy email' tự dừng và báo khi ô trống, nhưng việc dừng/báo cần một bước điều kiện (bộ lọc) riêng mà bài không dạy; quiz[3] và scenario lại hỏi đúng hành vi này. Người học dễ tưởng bước lấy dữ liệu tự làm việc kiểm.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: muốn dừng khi ô trống phải thêm một bước kiểm (điều kiện/bộ lọc) giữa 'lấy email' và 'gửi email' - chính là một hành động nhỏ nữa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bạn tách việc thành bước nhỏ, nhưng đặt tên bước là 'Bước 1', 'Bước 2', 'Bước 3'. Điều gì đáng lo?",
+      "loai": "quiz",
+      "vi_sao": "Việc đặt tên bước theo việc nó làm chỉ được dạy lướt trong comparison ('tên nói rõ việc đó') và callout; lý do 'sáu tháng sau không nhớ' chỉ xuất hiện ở closing và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài (paragraph sau heading) về đặt tên bước bằng động từ + danh từ và vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Luồng tự tắt nếu tên bước trùng số đếm",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu của câu này ('Luồng tự tắt...', 'Các bước sẽ tự đổi thứ tự khi bạn mở luồng') và nhiễu 'Email sẽ tự động bị đưa vào thư rác' ở quiz[2] không phải sai lầm người học thật sự mắc (AGENTS.md luật 3), bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Tên chỉ hiển thị cho bạn nên đặt gì cũng được, đồng nghiệp đọc mô tả bước là đủ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.look.text",
+      "quote": "Bạn thấy ô email của đơn này bị khách gõ thiếu dấu @, nên bước lấy email trả về một địa chỉ sai.",
+      "loai": "bien-tap",
+      "vi_sao": "Lựa chọn đúng ở nút start là 'xem kết quả bước lấy email có phải ô trống không', nhưng nút tiếp theo lại phát hiện một địa chỉ sai chứ không phải ô trống - hai nút không khớp nhau.",
+      "nguon": null,
+      "de_xuat": "Sửa nhãn lựa chọn thành 'Xem kết quả bước lấy email: trống hay sai'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Số liệu trong tình huống này chỉ để minh hoạ.",
+      "loai": "bien-tap",
+      "vi_sao": "Tình huống không có con số nào; câu rào chép theo khuôn. Ngoài ra luồng 'ngừng gửi email' nhưng nguyên nhân tìm ra là bước 'tính tổng' trả ô trống - chưa nói vì sao tổng trống lại làm mất email.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu rào hoặc nói 'Tình huống minh hoạ'; nối nhân quả: tổng trống làm bước viết thư dừng nên không có thư.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Một bước, một việc, một kết quả nhìn thấy được.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở heading sections[2], summary.keyIdea, closing.lines[0] và keyTakeaways[0] (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing hoặc keyIdea để thêm góc nhìn (ví dụ: 'chỗ hỏng là bước đầu tiên không có kết quả').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung một dây chuyền làm bánh",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác duy nhất của bài nằm trong khối feynman, mà feynman bị đưa vào mục gập 'Học sâu hơn'; phần nhìn thấy chỉ còn một heading, một paragraph ba câu, flow và comparison. Bài chỉ có một heading nên không có mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đưa ẩn dụ dây chuyền thành một paragraph ngắn sau lead; thêm heading thứ hai kiểu 'Kết quả bước trước là đầu vào bước sau' dẫn tới quy tắc dừng khi trống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Nguyên tắc một bước - một việc - một kết quả được áp dụng nhất quán qua flow, scenario và practicePrompt với tình huống chẩn đoán cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng mỏng: một heading duy nhất, câu chính lặp ở bốn trường, trực giác nằm trong khối bị gập."
+}

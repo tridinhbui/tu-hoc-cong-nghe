@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-mot-sop-va-mot-mau-ban-giao-ca",
+    "where": "realWorldExample.description (và practicePrompt.explanation: 'ví dụ kim chạm mép ổ thoi')",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc bài: realWorldExample ghi 'kim chạm đúng mép ổ thoi khi kéo bánh xe tay' làm dấu hiệu cho bước 'chỉnh độ sâu kim', và practicePrompt.explanation lặp lại 'kim chạm mép ổ thoi'. Ở máy may 1 kim mũi thắt, mũi ổ đi qua sát tâm kim, ngay trên lỗ kim, với một khe hở nhỏ; kim mà chạm ổ thì gây xước kim, gãy kim, bỏ mũi, đứt chỉ. Nên dấu hiệu bài nêu sai về kỹ thuật, và nó chính là ví dụ mẫu của một 'dấu hiệu nhìn thấy được'. Không bác bỏ được bằng nhãn 'Tình huống minh hoạ': bài đưa câu này ra như bản sửa đúng, 'bản cuối dùng được', nên người học trong xưởng may có thể chép theo. Tôi hạ từ High xuống Medium vì ba lẽ. Lỗi nằm trong ví dụ minh hoạ và trong lời giải, không nằm trong một đáp án có chấm điểm: đáp án đúng của practicePrompt ('Hỏi thợ dấu hiệu nhận ra vừa rồi ghi dấu hiệu đó vào bước') vẫn đúng. Bài dạy cách viết SOP, không dạy chỉnh máy. Và việc sửa chỉ cần đổi một cụm từ. Cách sửa audit đề xuất ('mũi ổ đi qua đúng giữa kim, ngay trên lỗ kim, sát nhưng không chạm') là hợp lý. Cần sửa đồng bộ cả hai chỗ. Lưu ý: chỉ đọc được bài trong repo, không tra được nguồn chính thống. Hết lượt tìm web dùng chung của lượt này, nên tôi không mở được sổ tay Juki để kiểm số trang và các giá trị khe hở audit trích dẫn (0-0,06 mm; 0,04-0,1 mm). Nhận định trên dựa vào cơ chế canh ổ chuẩn, nhất quán với lời buộc.",
+    "bang_chung": "Văn bản trong lib/lessons-data/mini-mot-sop-va-mot-mau-ban-giao-ca.json: realWorldExample.description '...ghi 'kim chạm đúng mép ổ thoi khi kéo bánh xe tay'...'; practicePrompt.explanation '...(ví dụ kim chạm mép ổ thoi)...'. Không có URL đã kiểm chứng (hết lượt tìm web); số liệu sổ tay Juki lấy từ lời buộc, chưa kiểm độc lập."
+  }
+]

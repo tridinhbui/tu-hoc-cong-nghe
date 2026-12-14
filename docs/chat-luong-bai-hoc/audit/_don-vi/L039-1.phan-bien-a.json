@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "chi-phi-moi-request-co-hop-ly",
+    "where": "practicePrompt.explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Không có mâu thuẫn trực tiếp. sections[2] nói về MỨC hệ số so với trạng thái ổn định, còn câu hỏi hỏi về XU HƯỚNG qua sáu tháng khi lưu lượng gấp đôi. Chính bài khoá đúng kết luận này ở sections[9] callout ('Hệ số đi lên trong lúc lưu lượng tăng là dấu hiệu xấu rõ ràng, vì quy mô lớn hơn lẽ ra phải làm nó rẻ đi') và ở aiLab sections[12] (câu này là câu KHÔNG có lỗi). Q0.explanation cũng dạy phần đặt trước 'tự giảm khi tải bắt kịp phần đã đặt' - nên lưu lượng gấp đôi phải kéo hệ số xuống, đúng như câu thứ hai của lời giải. Lời giải còn nói trung tính 'có thứ khác đang lớn nhanh hơn cả lưu lượng', bao được cả trường hợp mỗi request làm nhiều việc hơn. Ba phương án còn lại đều sai rõ (B nhầm tổng với hệ số; C sai vì tổng chi phí tăng 2,6 lần, nhanh hơn lưu lượng; D lấy biến không liên quan). Phần còn lại có thật nhưng nhỏ: chữ 'rò' trong phương án A hơi vội so với sections[6].",
+    "bang_chung": "sections[9]: 'Hệ số đi lên trong lúc lưu lượng tăng là dấu hiệu xấu rõ ràng'; 1.3 x 2 = 2.6 > 2, nên tổng chi phí tăng nhanh hơn lưu lượng"
+  },
+  {
+    "slug": "doc-dong-tai-nguyen-he-thong-lon",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng. Trong lib/lessons.ts đáp án được viết ở index 0 nên lúc tác giả viết, 'Câu đầu' là đáp án đúng. Trong lib/lessons-data (thứ tự được phục vụ, LessonPageLayout hiển thị q.options theo đúng thứ tự, không xáo) đáp án đúng đã bị balanceLessonQuizzes chuyển sang index 2, còn index 0 là nhiễu 'Có bao nhiêu bản sao...'. Lời giải vì thế nói một nhiễu 'chỉ cần một truy vấn'. Đáp án không bị khoá sai, nhưng lời giải chỉ sai phương án, nên Medium chứ không phải High.",
+    "bang_chung": "lib/lessons.ts:59077-59082 correct=0 'Bảng lớn nhất...'; lessons-data quiz[3] correct=2, options[0]='Có bao nhiêu bản sao...'; lib/lesson-quiz-balance.js: 'Options render in fixed order... nothing shuffles'"
+  },
+  {
+    "slug": "doc-dong-tai-nguyen-he-thong-lon",
+    "where": "quiz[1].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Có căng thẳng thật trong văn bản: sections[4] mô tả dịch vụ bên ngoài 'tăng theo hợp đồng và theo số lượng công cụ', tức không gắn với lượng việc. Trong khi đó sections[5] và quiz[1].explanation khẳng định nhóm này 'giảm khi lượng việc giảm'. Lý do mà nhiễu đưa ra lấy thẳng từ sections[4], nên người đọc kỹ bảo vệ được nó. Tuy vậy sections[5] nêu đích danh lưu trữ là nhóm 'khác biệt về bản chất', nên đáp án khoá vẫn là phương án bài dạy rõ nhất và không bị khoá sai. Vì thế mức Medium, không phải High. Thêm một lỗi chữ ở sections[5]: 'Ba nhóm đầu' theo thứ tự danh sách lại gồm cả lưu trữ, đúng ra phải là 'ba nhóm kia'.",
+    "bang_chung": "sections[4][3]: 'Dịch vụ bên ngoài: tăng theo hợp đồng và theo số lượng công cụ'; sections[5]: 'Ba nhóm đầu giảm khi lượng việc giảm'"
+  },
+  {
+    "slug": "doc-dong-tai-nguyen-he-thong-lon",
+    "where": "quiz[2].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Đội đã định làm gì sai?' chỉ trả lời được qua realWorldExample ('chuẩn bị một kế hoạch tối ưu phần xử lý'), mà đề không nhắc lại. Cả 'Cắt giảm số máy chủ đang chạy' lẫn 'Chuyển sang loại máy có cấu hình thấp hơn' đều là trường hợp con của 'tối ưu phần xử lý'. Chính scenario của bài coi hai việc ấy là sai (nút 'tinh-toan' giảm cấu hình; 'Cắt thêm máy' dẫn tới ket-sai-cho). Người hiểu bài chọn A hoặc D vẫn đúng tinh thần nhưng bị chấm sai. B là phương án bao quát nhất và khớp nguyên văn ví dụ, nên vẫn chọn được, do đó Medium. Phụ: cụm 'nhóm tăng chậm nhất' không suy ra được từ dữ kiện đề, vì đề chỉ cho tính toán x1.5 và lưu trữ x9; điều chứng minh được chỉ là x1.5 < x3 trung bình.",
+    "bang_chung": "120/40 = 3.0; tính toán 1.5 < 3; scenario node 'tinh-toan': 'Bạn giảm cấu hình... hầu như chẳng tiết kiệm được gì'"
+  },
+  {
+    "slug": "case-tong-chi-phi-so-huu",
+    "where": "sections[2].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Vế đầu đúng: bỏ công vận hành thì tự dựng (thuê thấp hơn, lại trừ phần dùng lại) luôn rẻ hơn, 28 < 90. Vế 'bỏ phần thứ ba thì nó luôn thua' sai theo chính số của bài. Với chart sections[9] (đơn giá 1) không trừ dùng lại, tự dựng = 40 + x, rẻ hơn 94 khi x < 54 giờ. Nhánh 'don-gian' của scenario ra hoà 70 = 70 chứ không thua. Chiều lệch thì đúng: bỏ phần dùng lại làm tự dựng trông đắt hơn. Cái sai nằm ở chữ 'luôn', nên chỉ là khẳng định quá đà trong phần dạy chứ không phải câu bị khoá sai. Medium.",
+    "bang_chung": "python3 tco.py: x=40 -> 80 < 94 tự dựng thắng; x=54 -> hoà; scenario don-gian: 70 vs 70"
+  },
+  {
+    "slug": "case-tong-chi-phi-so-huu",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Phương án 'Chia đều cho số năm dự kiến sử dụng' không hề bỏ qua chi phí chuyển đổi: nó đưa khoản ấy vào tổng chi phí sở hữu theo tháng bằng phân bổ, là cách làm chuẩn khi so trên một kỳ nhiều năm. sections[7] chỉ dặn 'tính cho ba năm', và công thức ở sections[3] tính theo tháng mà không có vế chi phí chuyển đổi. Thân bài không dạy ở đâu rằng phân bổ là sai. Lời giải chỉ phê phán việc BỎ QUA ('Bỏ qua nó làm phương án khó rời bỏ nhất trông rẻ nhất'), điều mà phương án 0 không làm. Người hiểu TCO chọn phương án 0 sẽ bị chấm sai, nên có hai đáp án bảo vệ được.",
+    "bang_chung": "sections[7]: 'Với quyết định lớn, tính cho ba năm chứ không cho một tháng'; quiz[3].explanation chỉ nói 'Bỏ qua nó làm phương án khó rời bỏ nhất trông rẻ nhất'"
+  }
+]

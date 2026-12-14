@@ -1,0 +1,123 @@
+{
+  "slug": "khoa-chong-trung",
+  "id": 192,
+  "unit": "L014-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 3, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Sinh ở bên nhận, hoặc sinh từ dấu thời gian, hoặc sinh ngẫu nhiên - cả ba đều cho ra một khoá mới ở mỗi lần thử lại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Gộp hai câu hỏi khác nhau: khoá sinh LÚC NÀO (một lần khi ý định ra đời hay lại ở mỗi lần thử) và sinh BẰNG GÌ (ngẫu nhiên hay suy từ nghiệp vụ). Một UUID ngẫu nhiên sinh một lần ở bên gọi, lưu lại và gửi lại ở mọi lần thử là cách làm chuẩn (Stripe khuyên dùng UUID v4 cho Idempotency-Key); nó không cho khoá mới ở mỗi lần thử. keyTakeaways[2] biến điều này thành luật 'không sinh ngẫu nhiên', và flow sections[10].steps[0].detail tự mâu thuẫn ('sinh ở bên gọi và lưu lại, vì nếu sinh ... ngẫu nhiên thì mỗi lần thử lại sẽ ra một khoá khác').",
+      "nguon": null,
+      "de_xuat": "Nói đúng điều kiện: khoá sinh MỘT LẦN khi ý định ra đời và được lưu để gửi lại; sinh ngẫu nhiên hay suy từ mã đơn đều được, miễn không sinh lại ở mỗi lần thử. Sửa keyTakeaways[2] thành 'Khoá sinh một lần cho một ý định, không sinh lại ở lần thử'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Từ đúng một bộ sinh số ngẫu nhiên để có thể đảm bảo hoàn toàn không bao giờ trùng nhau",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: sinh khoá bằng bộ sinh ngẫu nhiên (UUID) một lần cho mỗi ý định là thực hành phổ biến nhất; câu không nói sinh lại ở mỗi lần thử. Lời giải 'Sinh ngẫu nhiên hoặc theo dấu thời gian thì mỗi lần thử lại ra một khoá khác' chấm sai người đã làm đúng như tài liệu Stripe.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành 'Sinh một khoá ngẫu nhiên mới cho mỗi lần gửi để không bao giờ trùng' - đó mới là sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba lựa chọn kia đều là vấn đề thật nhưng nhỏ hơn nhiều.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vấn đề gì?' không giới hạn 'quan trọng nhất', nên lời giải tự nhận ba phương án nhiễu đều là vấn đề thật - nghĩa là chúng cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Vấn đề nghiêm trọng nhất là gì?' hoặc thay ba nhiễu bằng những khẳng định sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao ghi khoá và thực hiện thao tác nên nằm trong cùng một giao dịch?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy điều này trước bài tập: heading sections[7] hứa 'Hai chi tiết dễ làm hỏng' nhưng chỉ có một đoạn (thời gian giữ khoá); chi tiết thứ hai chỉ nằm ở closing và câu kết của scenario. Bài cũng không nói giới hạn: khi thao tác là lời gọi ra hệ thống ngoài (cổng thanh toán) thì không đặt chung giao dịch được.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[8].text thành hai đoạn có cụm in đậm: '**Thời gian giữ khoá.** …' và '**Ghi khoá cùng giao dịch với thao tác.** …', kèm giới hạn khi thao tác ở hệ thống khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].starter",
+      "quote": "if khoa in da_xu_ly:",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế 'kiểm rồi làm' không chịu được hai lần thử đến đồng thời khi lần đầu còn đang chạy - cả hai cùng thấy khoá chưa có. Bài không nhắc tới ràng buộc duy nhất / giành khoá nguyên tử, cũng không nói gặp lại khoá cũ với nội dung khác thì phải báo lỗi chứ không trả kết quả cũ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong sections[8] hoặc exercise.explanation: khoá phải được giành nguyên tử (ràng buộc duy nhất), và khoá trùng nhưng tham số khác là lỗi của bên gọi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì bên nhận hoàn toàn không biết được yêu cầu đó thuộc về nghiệp vụ nào của chính bên gọi",
+      "loai": "quiz",
+      "vi_sao": "Gần với chính lý do bài dạy (khoá phải đại diện cho ý định mà chỉ bên gọi biết); người hiểu bài có thể bảo vệ một phần. Khác biệt chỉ nằm ở chữ 'nghiệp vụ', một chỗ phân biệt quá mảnh.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn rõ hơn, ví dụ 'Vì bên nhận không có chỗ lưu khoá đã xử lý'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao bên nhận không nên sinh khoá?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không có câu quiz nào đọc mã hay dự đoán đầu ra (ví dụ: với khoá don + '-lan' + str(lan) thì trừ tiền mấy lần).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đặt đoạn goi_voi_thu_lai trong rào ``` và hỏi 'số lần thực sự trừ tiền' in ra bao nhiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cơ chế chạy đủ, tốn tài nguyên đủ, và không chặn được một trường hợp trùng lặp nào.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp nguyên văn ở practicePrompt.explanation; 'đó là toàn bộ điều làm cho cơ chế hoạt động' lặp nguyên văn giữa explanation và callout sections[2]; nội dung list sections[5] lặp lại diagram và summary.formula.",
+      "nguon": null,
+      "de_xuat": "Viết lại ở vị trí sau để thêm góc nhìn; đổi list sections[5] thành paragraph giải thích vì sao phải lưu CẢ kết quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Bên nhận lưu khoá đã xử lý CÙNG với kết quả của nó.",
+      "loai": "su-pham",
+      "vi_sao": "list (sections[5]) rồi comparison (sections[6]) là hai khối liệt kê liền nhau không có đoạn nối; heading 'Ba phần của cơ chế' và 'Chỗ dựng sai phổ biến nhất' là nhãn.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph nối ba bước và dẫn sang so sánh trả kết quả cũ / báo lỗi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[9] exercise.starter", "ket_qua": "lech", "ghi_chu": "Số lần thực sự trừ tiền: 6 - trượt đúng như mong đợi."},
+    {"where": "sections[9] exercise.solution", "ket_qua": "khop", "ghi_chu": "Khớp expectedOutput (2 lần). Thử sửa vặt khoá hằng số thì DH8 nhận kết quả của DH7 nên trượt; khoá = don cũng qua, vẫn đúng kỹ năng."}
+  ],
+  "cau_can_tra_nguon": [
+    "Khoá sinh từ Ý ĐỊNH, không sinh ngẫu nhiên và không theo dấu thời gian. - tài liệu Idempotent requests của Stripe và bản nháp IETF 'The Idempotency-Key HTTP Header Field' hiện (2026-11) khuyên sinh khoá thế nào (UUID v4?), và mã phản hồi cho khoá trùng đang xử lý/khác tham số là gì?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "bat-bien-khi-lap-lai-dieu-kien-bat-buoc", "noi_dung": "Bài 191 dạy 'ghi lại rằng mình đã gửi TRƯỚC khi gửi' là cách duy nhất cho hành động ra ngoài; bài 192 nói ghi khoá trước rồi chết thì thao tác không bao giờ được làm."},
+    {"slug": "goi-hai-lan-va-tinh-bat-bien", "noi_dung": "Bài kia nói máy khách sinh 'một mã duy nhất ngay khi ý định ra đời' và gửi kèm mọi lần gửi - tức chấp nhận mã sinh ngẫu nhiên một lần; bài 192 cấm 'sinh ngẫu nhiên'."}
+  ],
+  "diem_manh": "Flow sáu bước đi đúng một lần thử lại qua cơ chế và bài tập cho thấy khoá chứa số lần thử làm trừ tiền ba lần.",
+  "giong_van": "Câu gọn, có giọng người giải thích, nhưng vài câu then chốt chép nguyên văn sang trường khác và heading phần lớn là nhãn."
+}

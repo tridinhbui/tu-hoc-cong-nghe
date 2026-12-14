@@ -1,0 +1,105 @@
+{
+ "slug": "hai-ban-quy-dinh-cu-moi-tro-ly-tin-ban-nao",
+ "id": 2367,
+ "unit": "L118-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[0].explanation",
+   "quote": "Ngày hiệu lực là thông tin khách quan, ai cũng so sánh được.",
+   "loai": "ky-thuat",
+   "vi_sao": "Thân bài và quiz coi ngày hiệu lực trong TÊN FILE là tín hiệu giúp trợ lý chọn đúng bản, nhưng không nói điều kiện: nhiều công cụ chỉ đưa cho mô hình đoạn văn được truy xuất, không kèm tên file. Chính practicePrompt của bài lại nói trợ lý vẫn trích bản 2025 dù tên file ghi 2026, vì ngày chưa ghi trong nội dung; bài 2365 cũng nói chữ trong tên file chưa chắc khiến trợ lý né. Người học có thể chỉ đổi tên file rồi yên tâm.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu ở thân bài: ghi ngày hiệu lực ở đầu nội dung tài liệu, không chỉ ở tên file, vì trợ lý thường chỉ thấy đoạn trích; tên file chủ yếu giúp người quản lý bộ nền.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Ba việc này không cần kỹ thuật, chỉ cần kỷ luật.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế khiến trợ lý lấy nhầm bản chỉ được nêu (\"dùng bản nào nó gặp trước\", \"phụ thuộc vào thứ tự đọc\"), không giải thích vì sao: hai bản có nội dung gần giống nên cùng được truy xuất, câu hỏi diễn đạt khác thì đoạn được xếp trên cũng khác. Thiếu bước này nên người học không hiểu vì sao \"chỉ giữ một bản\" hiệu quả hơn \"dặn quy tắc\".",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph sau heading giải thích bằng ngôn ngữ thường: trợ lý tìm các đoạn giống câu hỏi nhất, hai bản cùng loại đều giống nên đều được lấy, và đoạn nào xếp trên thay đổi theo cách hỏi.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].items[0]",
+   "quote": "Một nguồn: bản cũ ra thư mục lưu trữ, không nằm trong bộ nền.",
+   "loai": "bien-tap",
+   "vi_sao": "paragraph ngay trước đã nêu đúng ba việc này, rồi list nhắc lại cùng ba việc, rồi comparison đứng liền sau list mà không có đoạn nối (hai khối liệt kê liền nhau). Cùng ba việc còn lặp ở whyItMatters, diagram, flow và keyTakeaways.",
+   "nguon": null,
+   "de_xuat": "Gộp paragraph và list thành một; chèn một câu nối trước comparison nói hệ quả của việc bỏ qua ba bước.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[2]",
+   "quote": "Nó chỉ suy luận từ chữ trong file nên có thể sai mà vẫn nói chắc",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi \"Vì sao...\" có ba phương án nhiễu đều mở đầu bằng \"Vì\", chỉ đáp án đúng thì không: người học nhận ra đáp án bằng hình thức câu. Hai nhiễu (\"không đọc được ngày tháng ở bất kỳ định dạng nào\", \"tính phí riêng cho câu hỏi về ngày tháng\") lại là nhiễu vô lý mà lời giải tự gọi là \"bịa ra\", không phải sai lầm người học thật sự mắc (AGENTS.md luật 3).",
+   "nguon": null,
+   "de_xuat": "Cho đáp án cũng mở đầu bằng \"Vì\"; thay hai nhiễu bằng sai lầm thật, ví dụ \"Vì trợ lý luôn chọn file sửa gần nhất theo ngày lưu\" hoặc \"Vì nó chỉ đọc tên file, không đọc nội dung\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[1]",
+   "quote": "Người trẻ nhất phòng, vì họ rành công nghệ nhất và thao tác nhanh",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu loại bỏ được ngay; tương tự quiz[2].options[3] \"lấy số trung bình cho công bằng\" và quiz[1].options[3] \"Chờ cho tới khi có khách phàn nàn\". Bốn trong năm câu chỉ còn hai phương án thật để cân nhắc, nên quiz đo được rất ít.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm có thật: \"Người phụ trách IT vì họ quản lý thư mục\", \"Người soạn file gần nhất vì họ biết bản nào mới\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].segments[1].text",
+   "quote": "Mức phí gói cơ bản là 500.000 đồng mỗi tháng (số minh hoạ).",
+   "loai": "su-pham",
+   "vi_sao": "Khối aiLab bắt người học bấm câu này là lỗi vì \"Con số lấy từ bảng phí cũ\", nhưng nhiệm vụ không cho xem hai bảng phí nên người học không có căn cứ nào để biết con số thuộc bản cũ; câu \"Bảng phí này áp dụng từ đầu năm\" cũng chỉ sai theo một thông tin (\"File không hề ghi thời hạn\") không được đưa. Bài tập thành đoán ý tác giả.",
+   "nguon": null,
+   "de_xuat": "Đưa vào task hai dòng trích bảng phí cũ và mới (kèm ngày) để người học đối chiếu, hoặc đổi lỗi thành dạng nhận ra được từ chính câu trả lời (không nêu nguồn, không nêu ngày hiệu lực).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].intro",
+   "quote": "Hãy nghĩ tới thực đơn dán ở cửa quán.",
+   "loai": "su-pham",
+   "vi_sao": "Trực giác chính của bài nằm trong khối feynman, khối này bị đưa xuống mục gập \"Học sâu hơn\" cuối trang; thân bài hiển thị chỉ có một heading (\"Ba việc để trợ lý không lấy nhầm bản\") nên không thành chuỗi lập luận.",
+   "nguon": null,
+   "de_xuat": "Đưa ý thực đơn vào lead hoặc paragraph đầu; tách thân bài thành 2-3 heading dạng mệnh đề, ví dụ \"Vì sao hai bản cùng loại làm trợ lý chao đảo\" → \"Một nguồn thắng mọi lời dặn\".",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "tai-lieu-nen-la-gi-va-khong-nen-dua-gi",
+   "noi_dung": "Bài 2365 (quiz câu bản nháp) nói chữ \"nháp\" trong tên file chưa chắc khiến trợ lý né; bài này lại dựa vào ngày trong tên file để trợ lý biết bản hiện hành mà không nêu điều kiện."
+  }
+ ],
+ "diem_manh": "Tình huống cụ thể và quen thuộc (bang-gia-final.pdf, bảng phí theo quý) với lời khuyên làm được ngay và scenario có hậu quả rõ.",
+ "giong_van": "Câu ngắn, tự nhiên, dễ đọc; nhưng thân bài chỉ một heading và cùng ba việc lặp lại ở gần như mọi trường."
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "lien-ket-anh-va-bieu-mau",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo chuẩn HTML hiện hành, target=\"_blank\" trên <a>/<area>/<form> ngầm mang hành vi rel=\"noopener\", nên trang đích mặc định KHÔNG có window.opener. Câu 'mặc định trang đích có một đường tác động ngược lại tab gốc' mô tả hành vi cũ như hiện hành. Tuy vậy đáp án được khoá (thêm dấu hiệu + thuộc tính an toàn) vẫn là thực hành phòng thủ chấp nhận được (trình duyệt cũ, rel=noreferrer để không lộ Referer, window.open() từ JS vẫn giữ opener), nên không chấm sai người học; lỗi nằm ở lý do trong lời giải. Hạ từ High xuống Medium.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/noopener - \"target=\\\"_blank\\\" ... implicitly provides the same rel behavior as setting rel=\\\"noopener\\\"\". Lời giải trong bài không nhắc giới hạn nào (đã đọc nguyên văn quiz[3])."
+  },
+  {
+    "slug": "mo-hinh-hop-le-vien-dem",
+    "where": "subtitle",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đã đọc toàn bộ bài: dòng CSS được hứa ở subtitle, explanation, callout (sections[5]), quiz[2], keyTakeaways[1], summary.action, application.secondary, scenario node 'boxsizing', realWorldExample - nhưng chỉ được diễn đạt bằng lời ('đặt cách tính kích thước bao gồm cả đệm và viền'). Không có tên thuộc tính box-sizing, giá trị border-box hay bộ chọn *, *::before, *::after ở bất kỳ đâu. application.secondary yêu cầu 'thêm dòng đặt cách tính bao gồm cả viền' - người học không biết tên thuộc tính thì không gõ được, cũng không tra được. Quiz[2] vẫn trả lời được từ lời văn nên không làm sai điểm, nhưng hành động chính của bài không thực hiện được.",
+    "bang_chung": "grep -c \"box-sizing\\|border-box\" lib/lessons-data/mo-hinh-hop-le-vien-dem.json -> 0"
+  },
+  {
+    "slug": "mo-hinh-hop-le-vien-dem",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đọc sai cách trang dựng bài. Khối closing (sections[13]) nằm ở MẠCH CHÍNH, không vào mục gập: planLessonBlocks chỉ dời feynman, khối thực hành ngoài khối chính (ở đây scenario[12], vì exercise[10] là khối chính) và chart/flow thừa vào 'Học sâu hơn'. Closing nói thẳng 'tránh đặt chiều cao cố định cho hộp chứa chữ. Nội dung thật luôn dài hơn nội dung mẫu, và người dùng có quyền tăng cỡ chữ' - chính là đáp án được khoá. 'Chiều cao tối thiểu' chỉ xuất hiện trong explanation (đọc sau khi trả lời) và keyTakeaways, không có trong phương án nào nên không cần học trước. Câu hỏi được dạy trước trong mạch chính, chỉ ở dạng ngắn; có thể ghi Low về độ mỏng của phần dạy.",
+    "bang_chung": "lib/lesson-block-budget.ts dòng 40-43: extra = feynman || (PRACTICE && i!==mainPractice) || (VISUAL && i!==mainVisual); closing không thuộc nhóm nào -> blockPlan.main, render ở components/LessonPageClient.tsx qua <LessonSections indices={blockPlan.main}>."
+  }
+]

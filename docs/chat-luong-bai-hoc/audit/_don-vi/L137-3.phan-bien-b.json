@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "gom-phan-hoi-cua-nguoi-thu-thanh-danh-sach-viec-sua",
+    "where": "sections[6].parts[2].options[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi logic có thật nhưng bị nói quá. Phương án 'good' và sections[4].steps[3] dùng HOẶC: 'Sửa ngay (chặn việc hoặc nhiều người)'. Theo luật đó, một nhận xét thẩm mỹ mà hai người cùng nêu (người dùng vẫn làm xong việc) sẽ rơi vào 'sửa ngay', trong khi cùng bước ấy định nghĩa 'sửa sau (khó chịu nhưng vẫn làm được)'. Vậy là hai nhóm chồng lên nhau. Điều này cũng trái với quiz câu 1, nơi 'sửa ngay' chỉ xét việc chặn người dùng, và trái với cách NN/g đánh giá mức nặng: tần suất là một yếu tố, nhưng lỗi thuần thẩm mỹ vẫn xếp mức thấp nhất. Phần nói quá: bài không dạy 'hai cách mâu thuẫn' một cách rõ ràng. sections[4] và aiLab nhất quán với nhau (cùng HOẶC). sections[5].left chỉ liệt kê hai đặc điểm, không nói phải đủ cả hai. Còn explanation nói 'xếp theo hai câu hỏi' là nêu hai yếu tố, không phải luật VÀ. Không câu chấm điểm nào bắt sai người hiểu bài: aiLab chấm phần lắp prompt, và chính phản hồi mẫu xếp 'đổi màu nút' vào SỬA SAU. Thiệt hại là một heuristic hơi sai trong khối luyện tập, nên Medium chứ không phải High.",
+    "bang_chung": "Trong bài, sections[4].steps[3].detail ghi 'Sửa ngay (chặn việc hoặc nhiều người), sửa sau (khó chịu nhưng vẫn làm được)'. Phản ví dụ: 2/4 người xin đổi màu nút. Theo HOẶC thì xếp sửa ngay; theo định nghĩa sửa sau thì cũng thuộc sửa sau. Quiz[0] xếp sửa ngay theo tiêu chí 'không hoàn tất được việc hoặc làm sai', không xét số người. Nguồn: https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/ có câu 'Cosmetic problem only: need not be fixed unless extra time is available'."
+  }
+]

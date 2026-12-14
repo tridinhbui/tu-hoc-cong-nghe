@@ -1,0 +1,120 @@
+{
+  "slug": "mau-mau-phong-cach-de-anh-nhat-quan",
+  "id": 2325,
+  "unit": "L114-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Mã màu cho AI một điểm tựa cụ thể",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhiều mô hình tạo ảnh từ chữ không diễn giải mã hex đáng tin cậy; tên màu, ảnh mẫu đính kèm hoặc bảng màu của công cụ thường hiệu quả hơn. callout [6] đã rào \"không chắc khớp đến từng số\" nhưng đáp án quiz vẫn khẳng định mã là điểm tựa tốt nhất.",
+      "nguon": null,
+      "de_xuat": "Tra lại; nếu đúng là không đáng tin, đổi đáp án thành \"tên màu cụ thể kèm ảnh mẫu, mã màu để so lại sau\" và nói rõ mã chủ yếu để người kiểm so màu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Muốn chúng giống nhau, bạn phải thu hẹp những lựa chọn đó bằng chữ.",
+      "loai": "ky-thuat",
+      "vi_sao": "\"bằng chữ\" loại bỏ cách giữ phong cách mạnh nhất hiện nay là đính kèm ảnh mẫu làm tham chiếu. flow [7] bước 1 còn gom 3–5 ảnh ưng ý nhưng chỉ để chép thành chữ, không đưa ảnh cho công cụ.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[3].text hoặc flow[7].steps[2].detail: nếu công cụ nhận ảnh tham chiếu, đính kèm một ảnh đã đúng nhà cùng đoạn quy định.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này dạy cách viết một đoạn quy định ngắn để mọi ảnh bạn tạo về sau trông cùng một nhà.",
+      "loai": "su-pham",
+      "vi_sao": "Bài ngay trước (du-an-nho-bo-ba-anh-cho-mot-bai-dang) đã dạy và cho làm đúng kỹ năng này dưới tên \"đoạn chuẩn\" (cùng \"cùng một nhà\", cùng \"tranh phẳng\", cùng \"không chữ, không mặt quen\"). Bài này dạy lại như điều mới, đổi tên thành \"đoạn quy định\", không nối với bài trước; phần thật sự mới (mã màu, điều cấm, dùng chung cả phòng) không được đặt làm trọng tâm.",
+      "nguon": null,
+      "de_xuat": "Mở lead bằng nối nội dung với dự án bài trước, dùng cùng thuật ngữ, và dồn chiều sâu vào phần mới: mã màu, điều cấm, quản bản chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Số điện thoại, địa chỉ khách hàng để ảnh có thông tin thật",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa; quiz[3].options[2] \"Họ tên người duyệt ảnh để AI biết ai sẽ chịu trách nhiệm\" và quiz[0].options[0] \"Vì AI tự nhớ mọi ảnh cũ nên đoạn này chỉ để cho đẹp khi gửi yêu cầu\" cũng bị loại ngay. quiz[3] thành câu một đáp án hiển nhiên.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: \"Mô tả chi tiết nội dung từng ảnh sẽ tạo\" (lẫn phần chung với phần riêng), \"Tính từ cảm xúc như ấm áp, trẻ trung\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].right.text",
+      "quote": "Mỗi lần AI tự chọn màu và kiểu khác.",
+      "loai": "bien-tap",
+      "vi_sao": "comparison [9] đứng sau scenario và liền closing (hai khối liệt kê liền nhau), nhắc lại flow [7] và paragraph [3]. Ý \"AI không tự nhớ\" lặp ở explanation, quiz[0], keyTakeaways[0], feynman.intro.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 comparison [9] thành callout \"Sai lầm thường gặp\" về sửa màu (sửa đoạn quy định, chỉnh màu cuối bằng công cụ thiết kế).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Tên màu kèm mã, ví dụ xanh đậm #1F4E79",
+      "loai": "quiz",
+      "vi_sao": "Đáp án ngắn nhất rõ rệt (38 ký tự so với 60–75); quiz[4].options[1] thì dài nhất rõ rệt (83 so với 43–65). Lệch khỏi dải ±20% (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo nhiễu ngắn nhất ở quiz[1] và nhiễu dài nhất ở quiz[4] về cùng dải; không cắt đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "Ảnh làm lại khớp màu logo.",
+      "loai": "ky-thuat",
+      "vi_sao": "Kết thúc tốt hứa rằng nói \"xanh nhạt hơn logo\" là AI ra đúng màu logo, mâu thuẫn với callout [6] (\"không chắc khớp đến từng số\"). Với màu thương hiệu, bước chắc chắn là chỉnh màu cuối bằng công cụ thiết kế.",
+      "nguon": null,
+      "de_xuat": "\"Ảnh làm lại gần màu logo hơn; bạn chỉnh nốt sắc xanh bằng công cụ thiết kế rồi lưu…\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một nhân viên truyền thông nội bộ làm bản tin mỗi tháng.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp nhãn \"Tình huống minh hoạ\" đã có ở trường company.",
+      "nguon": null,
+      "de_xuat": "Bỏ cụm mở đầu trong description.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Duyệt đồ thị bằng Python: mọi nút tới được, ba kết thúc. #1F4E79 là xanh dương đậm (R31 G78 B121). Bài không có mã."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Tên màu kèm mã, ví dụ xanh đậm #1F4E79 — các công cụ tạo ảnh phổ biến ở 2026-11 có diễn giải mã hex trong mô tả một cách đáng tin cậy không?",
+    "Công cụ tạo ảnh thường không tự nhớ quy định của lần trước — còn đúng ở 2026-11 khi ChatGPT/Gemini có bộ nhớ, chỉ dẫn tuỳ chỉnh và ảnh tham chiếu không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đoạn \"hàng nghìn cách vẽ hợp lệ, AI chọn ngẫu nhiên\" cho người học đúng lý do phải thu hẹp đề bài, và phép so sánh công thức nước dùng – người phụ bếp mới rất dễ nhớ.",
+  "giong_van": "Tự nhiên, câu ngắn, ví dụ văn phòng sát thực tế; nhưng lặp ý \"AI không nhớ\" và dạy lại kỹ năng của bài trước dưới tên khác."
+}

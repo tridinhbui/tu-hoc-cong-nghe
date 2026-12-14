@@ -1,0 +1,122 @@
+{
+  "slug": "nhan-vien-nghi-viec-tai-khoan-tep-va-du-lieu-con-lai",
+  "id": 2716,
+  "unit": "L153-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Tắt mọi quyền truy cập trước khi ai kịp bàn giao",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: với nghỉ việc không êm (sa thải, tranh chấp, hoặc sang đối thủ như chính realWorldExample của bài), khoá quyền ngay rồi mới bàn giao dưới giám sát là thông lệ offboarding. Bài không nêu ngoại lệ này nên lời giải 'Tắt quyền trước bàn giao làm công việc dang dở đứng lại' dạy một quy tắc tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: nghỉ việc có tranh chấp hoặc sang đối thủ thì IT khoá trước, bàn giao sau; và giới hạn câu hỏi vào trường hợp nghỉ việc tự nguyện, bàn giao êm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Quyền truy cập: nhờ IT thu hồi, không tự đổi mật khẩu hay đăng nhập tài khoản người khác.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói 'thu hồi quyền' nhưng không giải thích vì sao cửa vẫn mở sau khi khoá: liên kết chia sẻ 'ai có link cũng xem được', quy tắc tự chuyển tiếp email ra hộp thư riêng, phiên đăng nhập còn trên điện thoại cá nhân. Đây là phần cơ chế khiến 'tài khoản vẫn đăng nhập được' — đúng sự cố ở lead — nhưng chỉ được nêu kết quả.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph 'Vì sao khoá tài khoản chưa đủ' nêu ba lối còn mở này và ai kiểm chúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Còn bao nhiêu tệp chưa phân loại, cần xem tiếp?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi chỉ kiểm phép trừ, không kiểm kỹ năng của bài; đáp án 45 trùng đúng con số '45 tệp là việc phòng còn cần' trong đề nên đoán được mà không tính. Phương án đúng '45 tệp (= 120 − 45 − 30)' dài 24 ký tự cạnh ba nhiễu 60–64 ký tự, lệch luật 6.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu phân loại một tệp cụ thể (việc còn cần / dữ liệu khách hết mục đích / phải giữ) và hỏi ai quyết định; nếu giữ phép tính thì đổi số để đáp án không trùng số trong đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Bảng đó có dữ liệu khách, anh xin hỏi nhân sự và pháp chế rồi báo em sau",
+      "loai": "quiz",
+      "vi_sao": "Mẹo độ dài: đáp án đúng 72 ký tự cạnh ba nhiễu 46–53; openingOptions[0] cũng 94 ký tự cạnh 63–66. Người học chọn phương án dài nhất là đúng ở cả câu mở đầu và câu này.",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu bằng chính sai lầm (vd. 'Được, nhưng em xoá cột số điện thoại trước khi mang đi' — sai lầm thật), không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Tập trung vào bàn giao công việc mà quên tài khoản, thư mục chia sẻ và tệp tải về.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên câu với whyItMatters ('cả phòng tập trung vào bàn giao công việc, còn tài khoản, thư mục chia sẻ, tệp tải về máy...'); realWorldExample kể lại đúng câu chuyện của lead (tài khoản vẫn đăng nhập được thư mục khách chung); keyTakeaways[1], diagram[3], summary.formula và closing[0] cùng nói 'IT thu hồi, nhân sự và pháp chế quyết dữ liệu cá nhân'.",
+      "nguon": null,
+      "de_xuat": "Viết lại commonMistake thành một sai lầm khác (vd. khoá email nhưng quên liên kết chia sẻ), và cho realWorldExample một tình tiết lead chưa có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba nhóm cần nghĩ tới",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và nó là nhãn, không phải mệnh đề; đọc riêng heading không ra dàn ý. Paragraph ngay dưới liệt kê ba nhóm rồi list liệt kê lại bốn ý chồng lên ba nhóm đó. Trực giác chính (phép so sánh người thuê nhà) nằm trong khối feynman, bị gập vào 'Học sâu hơn' nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề ('Người đi rồi, nhưng ba thứ vẫn ở lại') và thêm heading thứ hai trước flow ('Ai làm bước nào, và vì sao không để người đi tự dọn'); đưa một câu của phép so sánh lên paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Việc nào nên làm đầu tiên trong ngày cuối của nhân viên nghỉ việc?",
+      "loai": "quiz",
+      "vi_sao": "Hỏi lại đúng câu mở đầu (bước đầu là lập danh sách) với cùng đáp án; một trong năm câu quiz bị tiêu cho điều đã kiểm.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu hỏi về lối còn mở sau khi khoá tài khoản hoặc về tệp phải giữ theo lịch lưu trữ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Được, bảng em làm thì em giữ, anh không cần biết",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa (cùng kiểu quiz[1].options[3] 'Đồng nghiệp ngồi cạnh, vì quen thuộc công việc nhất'): không người đi làm nào trả lời như vậy, nên bị loại ngay và câu hỏi còn ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Được, nhưng chỉ mang bản đã bỏ số điện thoại khách'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 120 − 45 − 30 = 45; nhiễu 75 = 45 + 30 đúng như chú thích. Bài không có khối code/exercise."
+    },
+    {
+      "where": "sections[7].nodes.s3.choices[0].label",
+      "ket_qua": "khop",
+      "ghi_chu": "15 tệp − 6 tệp có dữ liệu khách = 9 tệp việc; 6 = 4 xoá + 2 giữ — các con số của scenario nhất quán."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario có các nhánh sai cụ thể (người đi tự dọn, đăng nhập tài khoản người khác, xoá cả tệp phải giữ) và con số nhất quán, application dùng được ngay.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng nói với đồng nghiệp; nhưng một heading nhãn và cùng một ý 'IT thu hồi, nhân sự quyết dữ liệu' lặp ở năm trường làm bài đọc như danh sách kiểm hơn là lập luận."
+}

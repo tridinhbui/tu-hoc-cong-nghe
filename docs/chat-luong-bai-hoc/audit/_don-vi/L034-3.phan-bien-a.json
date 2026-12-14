@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "ban-do-cac-du-an-lon",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lời giải nói cả ba phương án kia đều có ngày xong, kể cả kèm người mới. Nhưng câu mở đầu của chính bài này nói kèm người mới 'chuyển dạng chứ không dừng'. Bài 4 (kem-cap-mot-nguoi-moi) còn đi xa hơn: nó chấm SAI đúng ý 'về gần bằng không khi họ đã làm việc độc lập', là ý mà phương án ở đây ngầm coi là điểm kết thúc. Chữ 'cho tới khi họ làm việc được độc lập' trong phương án có gợi ra một điểm dừng, nhưng bài 4 dạy rằng tới lúc đó chi phí vẫn chưa hết. Người đã học bài 4 có cơ sở để chọn phương án kèm người mới rồi bị chấm sai. Lời giải mâu thuẫn với bài khác, vi phạm luật 5.",
+    "bang_chung": "ban-do-cac-du-an-lon.explanation: 'nặng nhất ở ba tháng đầu rồi chuyển dạng chứ không dừng'. kem-cap-mot-nguoi-moi.summary.keyIdea: 'nó chuyển dạng chứ không kết thúc'. Trong kem-cap-mot-nguoi-moi, câu 'Sau năm đầu, chi phí kèm cặp thay đổi ra sao?' chấm sai phương án 'Về gần bằng không khi họ đã làm việc độc lập'; lời giải của câu đó: 'dự án có ngày kết thúc còn quan hệ này thì chuyển dạng chứ không dừng'."
+  },
+  {
+    "slug": "ban-do-cac-du-an-lon",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thân bài nêu tiêu chí được chấm đúng ba lần: ở list, ở flow, và trong lời giải ('giữ lại thứ còn tiếp tục chạy sau khi bạn rút tay'). Nên người học kỹ thường vẫn chọn đúng, và tôi hạ mức xuống Medium. Nhưng callout của chính bài nói câu hỏi đúng duy nhất là 'từ hôm nay trở đi, ngần ấy giờ mỗi tuần có đáng không'. Đó đúng là tiêu chí nhìn về phía trước như phương án 0 ('có lợi rõ nhất cho hướng đi sắp tới'). Lời giải chỉ bác phương án chi phí chìm, không nói gì về phương án 0. Như vậy phương án nhiễu này được chính bài ủng hộ và bảo vệ được.",
+    "bang_chung": "Callout trong sections: 'Câu hỏi duy nhất còn đúng là: từ hôm nay trở đi, ngần ấy giờ mỗi tuần có đáng không.' Lời giải quiz[3] chỉ bác chi phí chìm: 'Thời gian đã bỏ ra không quay lại được...'. Không có câu nào bác 'hướng đi sắp tới'."
+  },
+  {
+    "slug": "ban-do-cac-du-an-lon",
+    "where": "quiz[0].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đây là một tác dụng có thật mà chặng này dạy. Trong bài 1 (du-an-lon-nao-cung-bao-truoc), lựa chọn 'Ghi lại tất cả cam kết, nói chuyện với quản lý' dẫn vào nhánh tốt. Bài 4 dạy đề nghị điều chỉnh phần việc chính. practicePrompt của chính bài này chấm đúng 'Kiểm xem khối lượng công việc chính đã được giảm tương ứng chưa'. Vì vậy câu 'Đây là toàn bộ tác dụng của tờ giấy đó' trong lời giải là nói quá tay. Tôi hạ mức xuống Medium: câu hỏi hỏi về cơ chế 'vì sao có tác dụng', và đáp án được chấm đúng chép gần nguyên văn ý chính đã dạy ở bài 1 và ở keyTakeaways. Phương án 2 là tác dụng phụ, có điều kiện ('khi cần'), nên người học vẫn phân biệt được câu tốt nhất.",
+    "bang_chung": "du-an-lon-nao-cung-bao-truoc, scenario node nhan_ngay: lựa chọn 'Ghi lại tất cả cam kết, nói chuyện với quản lý' dẫn tới liet_ke rồi ket_tot (good). kem-cap-mot-nguoi-moi.summary.action: 'đề nghị cụ thể việc điều chỉnh phần việc chính'. ban-do-cac-du-an-lon quiz[0].explanation: 'Đây là toàn bộ tác dụng của tờ giấy đó.'"
+  }
+]

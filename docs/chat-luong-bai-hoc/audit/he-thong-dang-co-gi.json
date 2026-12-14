@@ -1,0 +1,184 @@
+{
+  "slug": "he-thong-dang-co-gi",
+  "id": 1055,
+  "unit": "L042-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Lý do đầu là lý do gốc",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải gọi phương án theo vị trí. Sau balanceLessonQuizzes, đáp án đúng nằm ở options[1]; 'lý do đầu' giờ trỏ vào options[0] 'Vì việc nâng hạn mức thường phải qua nhà cung cấp' - người học đọc lời giải sẽ hiểu đó là đáp án.",
+      "nguon": null,
+      "de_xuat": "Gọi đáp án bằng nội dung: 'Chặn dứt khoát thay vì chậm dần là lý do gốc'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Câu đầu đo đúng thứ cần biết",
+      "loai": "dap-an",
+      "vi_sao": "Tham chiếu theo vị trí trong quiz; hiện tình cờ trùng options[0], nhưng vị trí do balanceLessonQuizzes quyết định nên không bảo đảm.",
+      "nguon": null,
+      "de_xuat": "Thay 'Câu đầu' bằng nội dung đáp án ('Câu hỏi mất hết phần mượn còn bao nhiêu phần trăm').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba đặc điểm kia đều đúng và đều là bất lợi.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều đúng, trong khi câu hỏi 'Vì sao dung lượng co giãn được coi là đi mượn?' không giới hạn ('cốt lõi', 'quan trọng nhất'). Người hiểu bài có thể bảo vệ phương án thu hồi tài nguyên.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'Lý do cốt lõi...' hoặc viết lại nhiễu thành sai lầm thật (ví dụ nhầm 'đi mượn' với 'trả theo giờ').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lý do kia đều làm tình hình tệ hơn.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận các nhiễu cũng là lý do hạn mức nguy hiểm hơn (ví dụ options[3] công cụ giám sát không theo dõi hạn mức), trong khi câu hỏi 'Vì sao hạn mức nguy hiểm hơn...' không giới hạn ở lý do gốc.",
+      "nguon": null,
+      "de_xuat": "Thêm 'lý do gốc' vào câu hỏi hoặc thay nhiễu bằng nhận định sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba câu kia đều cho ra con số nhưng đều đo thứ khác.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Câu hỏi nào biến mối lo về phần đi mượn thành một con số?' - theo chính lời giải, cả bốn phương án đều cho ra con số về phần đi mượn (cam kết khả dụng, thời gian chuyển...). Câu hỏi không phân biệt được đáp án.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Câu hỏi nào đo mức nghiêm trọng của kịch bản mất hết phần mượn?'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].variables[1].description",
+      "quote": "Luôn có mặt, không phụ thuộc ai, và giới hạn của nó là một con số biết trước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: máy tự sở hữu vẫn hỏng, trung tâm dữ liệu vẫn mất điện; còn tài nguyên đám mây 'đặt sẵn và trả tiền trước' (Savings Plans, Reserved Instance theo vùng của AWS) là chiết khấu giá, không phải giữ chỗ dung lượng. Người học có thể tin trả trước là có máy bảo đảm.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: 'sở hữu' ở đây là dung lượng đã giữ chỗ thật (máy riêng, capacity reservation); trả trước để được giảm giá không bảo đảm có máy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[2].explanation",
+      "quote": "The first is the root cause",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN cũng gọi theo vị trí; en options[0] là 'raising a quota goes through the vendor', đáp án đúng ở index 1. Lời giải tiếng Anh trỏ vào phương án sai.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Blocking flatly rather than slowing down is the root cause'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Cách đọc dưới đây mượn hình dạng từ một phép đối soát",
+      "loai": "su-pham",
+      "vi_sao": "Lead nói 'hai vế phải khớp' nhưng không nói hai vế là gì; khối formula ngay sau không có equation, chỉ có bốn biến. Người học không biết Tổng = Sở hữu + Mượn hay Đệm = dung lượng − tải đỉnh. Lead cũng không nêu câu hỏi bài sẽ trả lời.",
+      "nguon": null,
+      "de_xuat": "Thêm equation 'Tổng = Sở hữu + Mượn; Đệm = Dung lượng − Tải ngày bận nhất' vào khối formula (làm giàu trong khối), viết lại lead nêu trực giác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba điều kiện ấy đều có thể hụt cùng lúc",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi (các điều kiện của phần mượn hụt đồng thời vì chung nguyên nhân là nhu cầu tăng vọt) chỉ nằm ở lời giải câu mở đầu và lời giải quiz[0]; thân bài chỉ nêu 'có thể vắng mặt đúng lúc cần'.",
+      "nguon": null,
+      "de_xuat": "Viết một đoạn trong paragraph sections[4] giải thích vì sao ba điều kiện tương quan với nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Cùng một lượng tải không có nghĩa là cùng một tình trạng.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép gần nguyên văn keyTakeaways[0] và keyTakeaways[2]; callout sections[5] cũng lặp lại trong scenario node d.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới thay vì nhắc lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao dung lượng co giãn được coi là đi mượn?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra; năm câu đều là 'vì sao/là gì' về khái niệm.",
+      "nguon": null,
+      "de_xuat": "Thêm câu dự đoán đầu ra khi một nguồn có hạn mức (min(dung lượng, hạn mức)).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:openingOptions[0]",
+      "quote": "because that kind can be absent at the moment it is needed most",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN thêm lý do vào phương án đúng (VI chỉ có 'Cái ít phụ thuộc vào dung lượng co giãn theo nhu cầu hơn'), làm nó dài nhất và chép lời giải vào phương án (AGENTS.md luật 1). en:quiz[0] cũng vậy.",
+      "nguon": null,
+      "de_xuat": "Rút về đúng nội dung bản Việt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].rows[2][1]",
+      "quote": "chưa ai biết vì chưa từng đủ chín",
+      "loai": "bien-tap",
+      "vi_sao": "Ví von tự mâu thuẫn: biển 'tối đa tám người' được ghi trên thang máy thì ai cũng thấy; hạn mức tài khoản thì không hiện ra ở đâu.",
+      "nguon": null,
+      "de_xuat": "Đổi ví von sang một giới hạn ẩn (cầu dao tự ngắt ở mức mà không ai từng thử).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 1000 / 0 / 40% - trượt như mong đợi."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 920 / 80 / 43%, khớp expectedOutput; 400*100//920 = 43."
+    },
+    {
+      "where": "en:sections[8] exercise",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bản EN chỉ dịch title/task/hints, mã lấy từ bản Việt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Trong đợt cao điểm thật, việc thêm máy dừng ở con số ba mươi và không đi tiếp. - tình huống được kể như sự kiện thật nhưng không có nguồn; cần xác nhận hoặc ghi là minh hoạ."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu hỏi 'mất hết phần mượn còn phục vụ bao nhiêu phần trăm' biến rủi ro thành con số, và bài tập hạn mức đo đúng kỹ năng đó.",
+  "giong_van": "Câu gọn, tự nhiên, nhưng lead dựa vào một phép ví 'đối soát' sót lại không giải thích và heading còn ít."
+}

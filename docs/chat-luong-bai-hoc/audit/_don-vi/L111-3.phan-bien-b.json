@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "che-thong-tin-nhay-cam-truoc-khi-dua-vao-cong-cu",
+    "where": "practicePrompt.options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đề hỏi 'Điều gì có THỂ đã xảy ra?' và không loại trừ việc anh Nam từng dùng công cụ với hợp đồng này. Bộ nhớ giữa các cuộc trò chuyện là tính năng có thật và bật sẵn ở Claude gói tiêu dùng; chính kho bài (bài 2247 'bo-nho-cua-cong-cu-nho-gi-ve-ban') dạy rằng một số công cụ lưu thông tin về người dùng giữa các cuộc trò chuyện. Vì vậy phương án [2] là một khả năng bảo vệ được, không phải nhiễu thuần. Hạ xuống Medium: chi tiết 'che ở trang đầu' làm [0] rõ ràng là đáp án tốt nhất, và practicePrompt là câu hình thành, không vào avg_quiz_score.",
+    "bang_chung": "https://support.claude.com/en/articles/11817273 : \"Memory is on by default for Free, Pro, Max, and Ultra plans\"; lib/lessons-data/bo-nho-cua-cong-cu-nho-gi-ve-ban.json keyTakeaways[0]: 'Một số công cụ có bộ nhớ: lưu vài điều về bạn giữa các cuộc trò chuyện'"
+  },
+  {
+    "slug": "chia-se-so-tay-voi-dong-nghiep-an-toan",
+    "where": "quiz[2].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án được khoá không sai: người trong nhóm chat đúng là có thể chuyển tiếp liên kết ra ngoài, và cả ba phương án nhiễu (giới hạn ba người, hết hạn sau một ngày, liên kết bị hỏng) đều sai. Không ai bảo vệ được chúng là đúng hơn. Trong ngữ cảnh của bài (phương án mở đầu 'Gửi liên kết vào nhóm chat chung để ai cần thì tự mở ra xem'), liên kết được ngầm hiểu là mở được với ai có nó, nên rủi ro chuyển tiếp có thật. Điều kiện 'Restricted' chặn người ngoài là đúng về kỹ thuật, nhưng đó là chỗ bài dạy chưa đủ chứ không phải câu bị khoá sai, và không mâu thuẫn với bao-mat-tai-khoan-lam-viec (bài đó dạy cùng cơ chế chuyển tiếp). Đáng thêm một câu về thiết lập quyền truy cập chung, ở mức Low.",
+    "bang_chung": "https://support.google.com/drive/answer/2494822 : Restricted: \"Only people who have been given access can open the file.\"; bao-mat-tai-khoan-lam-viec quiz explanation: 'Liên kết không cần đoán - nó bị chuyển tiếp'"
+  },
+  {
+    "slug": "che-thong-tin-nhay-cam-truoc-khi-dua-vao-cong-cu",
+    "where": "practicePrompt.options[2] + practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã tự kiểm chứng được nguồn của Claude: bộ nhớ bật sẵn cho Free/Pro/Max/Ultra. Câu trong explanation 'không có căn cứ trong tình huống này, và sẽ là vấn đề chính sách' gạt đi một cơ chế có thật mà kho bài dạy ở bài 2247, nên học viên chọn [2] bị bảo là vô căn cứ (nghiêng về vi phạm rule 5). Với phương án [3] (tự đổi BÊN A thành tên thật) thì đồng ý là không có căn cứ. Hướng sửa hợp lý: viết lại [2] thành một nhầm lẫn khác, hoặc thêm 'phiên mới, bộ nhớ đã tắt' vào đề, và cho explanation nhắc kiểm hoặc xoá bộ nhớ. Không phải High, vì đáp án [0] vẫn đúng và là câu trả lời tốt nhất, còn câu này không được chấm điểm. Chưa tự kiểm phần của ChatGPT và Gemini, nhưng nguồn của Claude đã đủ để xác nhận lỗi.",
+    "bang_chung": "https://support.claude.com/en/articles/11817273 : \"Memory is on by default for Free, Pro, Max, and Ultra plans\"; practicePrompt.explanation: 'Giả thuyết công cụ lưu sẵn tên và tự đổi ký hiệu thì không có căn cứ'"
+  }
+]

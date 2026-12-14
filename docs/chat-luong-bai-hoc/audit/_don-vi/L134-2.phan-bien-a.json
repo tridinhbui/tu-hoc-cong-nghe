@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-ban-nhap-giay-cua-trang",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc toàn bộ 10 khối sections của bài (lead, feynman, heading, paragraph, flow, list, comparison, callout, scenario, closing): không khối nào giải thích vì sao dựng từng phần tốt hơn dựng cả trang. Khối comparison chỉ so có/không có bản phác; scenario và closing chỉ nói 'bài sau dựng phần đầu trang', không nêu lý do. Lý do (lỗi bắt sớm, lỗi đầu lan xuống, dựng lại phá phần đúng) chỉ xuất hiện trong explanation của chính câu quiz, và keyTakeaways[3] chỉ nêu kết luận không kèm lý do. Bài 7 của chặng (dung-tung-phan-mot-khong-dung-ca-trang) mới dạy nội dung này. Ý 'dựng lại phá phần đã đúng' có trong bài 4 nhưng chỉ ở explanation quiz[2], quiz[4], không ở thân bài. Lời buộc đúng. Tuy vậy hạ xuống Medium: đáp án đúng vẫn suy ra được bằng lý lẽ chung và loại trừ (các distractor 'AI không thể dựng quá một phần', 'luôn rẻ hơn', 'chỉ dùng cho phần đầu' bị phản bác trực tiếp), keyTakeaways có nêu kết luận, và đây là câu dẫn sang bài sau chứ không phải kiến thức sai.",
+    "bang_chung": "Quét JSON: trong sections của bài không có chuỗi 'lan xuống', 'dựng lại', 'cả trang'; 'từng phần' trong bài chỉ có 6 lần, nằm ở keyTakeaways[3] ('Dùng bản phác để nhờ AI dựng từng phần, không cả trang một lần.') và quiz[4]. Bài 7 'Dựng từng phần một, xem kết quả rồi mới làm tiếp' chứa 'từng phần' 10 lần."
+  }
+]

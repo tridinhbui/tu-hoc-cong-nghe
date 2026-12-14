@@ -1,0 +1,25 @@
+{
+  "unit": "L126-3",
+  "claims": [
+    {
+      "slug": "cong-thuc-lan-lon-kieu-so-va-chu-trong-o",
+      "where": "explanation (câu cuối); liên quan openingOptions[3]",
+      "quote": "AI không tự sửa ô nào trong bảng của bạn nếu bạn không đưa dữ liệu cho nó.",
+      "claim": "AI không tự sửa ô nào trong bảng tính nếu người dùng không đưa dữ liệu cho nó (áp cho Copilot trong Excel / Gemini trong Google Sheets ở 2026-11).",
+      "ket_luan": "het-han",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.microsoft.com/en-us/office/get-started-with-copilot-in-excel-d7110502-0334-4b4f-a175-a73abdfc118a",
+          "trich": "insert and modify cell values and ranges"
+        },
+        {
+          "url": "https://support.google.com/docs/answer/14218565",
+          "trich": "edit your spreadsheet through prompts"
+        }
+      ],
+      "de_xuat": "Đổi thành: \"AI trong bảng tính (Copilot, Gemini) chỉ sửa ô khi bạn ra lệnh và bấm áp dụng, không âm thầm sửa lúc bạn dán dữ liệu.\" Giữ nguyên openingOptions[3] làm phương án sai.",
+      "ghi_chu": "Ý chính (AI không âm thầm sửa ô khi dán) vẫn đúng: tài liệu chính thức mô tả mọi chỉnh sửa đều bắt đầu từ prompt của người dùng; Gemini hiện thẻ xem trước và chỉ đổi ô khi bấm Apply/Insert; Copilot có chat mode không đổi gì, edit mode đổi workbook sau khi nhận prompt, có plan mode để duyệt trước. Nhưng điều kiện 'nếu bạn không đưa dữ liệu cho nó' đã lỗi thời: AI tích hợp sẵn đọc thẳng dữ liệu trong tệp, không cần ai 'đưa', và có thể sửa ô trực tiếp khi được yêu cầu. Không tài liệu nào nói chúng sửa ô khi không có prompt. Lưu ý: hạn mức WebSearch của lượt đã hết nên không tìm kiếm được; hai trang trên được mở trực tiếp bằng WebFetch."
+    }
+  ]
+}

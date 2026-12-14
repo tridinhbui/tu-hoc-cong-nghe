@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-quy-trinh-hop-moi-tuan-co-ghi-chep",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Thân bài đặt Bước 1 (xin phép) ở 'Đầu buổi', nên gửi lịch họp chắc chắn xảy ra trước về thời gian; lời giải tự thừa nhận 'Công cụ và lịch đã có từ trước'. Câu hỏi hỏi bước nào 'phải làm đầu tiên' trong 'quy trình họp có ghi chép' mà không nói rõ là bốn bước của bài, nên phương án 'Gửi lịch họp' không phải một ngộ nhận (vi phạm quy tắc 3) mà là một câu đúng theo nghĩa đen. Tuy vậy cụm 'trong quy trình họp có ghi chép' và việc bài dạy đúng bốn bước (flow, list, feynman đều bắt đầu bằng Xin phép) khiến người đã học vẫn nhận ra đáp án dự kiến; điểm không bị phá với người hiểu bài, chỉ có một nhiễu biện hộ được. Vì vậy Medium, không phải High.",
+    "bang_chung": "lessons-data: flow Bước 1 'Đầu buổi nói một câu cố định...'; feynman 'Xin phép, ghi, kiểm, gửi'; quiz[0] correct=1 ('Xin phép...'), option[2] 'Gửi lịch họp, vì không có lịch thì không ai biết đến họp'; explanation: 'Công cụ và lịch đã có từ trước' - tức lịch có trước bước được chấm là đầu tiên. Sửa: giới hạn câu hỏi vào bốn bước của bài hoặc thay nhiễu 'Gửi lịch họp' bằng một bước trong quy trình bị đảo thứ tự (vd. kiểm bản chép)."
+  }
+]

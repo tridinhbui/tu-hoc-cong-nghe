@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "doc-lich-su-chay-luong-va-tim-loi-thuong-gap",
+    "where": "sections[7].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Ví dụ minh hoạ thì yếu thật, nhưng lời buộc nói quá tay. Ở công cụ phổ biến nhất, ô người nhận của hành động gửi thư là trường bắt buộc: nếu nó trống lúc chạy, hành động đó báo lỗi và lần chạy bị ghi Thất bại, không phải Thành công. Vì vậy ví dụ trung tâm của callout và tiền đề của quiz[2] ('Thành công nhưng thư không đến' rồi đi kiểm ô người nhận trống) khó xảy ra như bài mô tả. Ví dụ đúng hơn là thư gửi tới sai địa chỉ: bước gửi vẫn thành công rồi thư bị trả về sau. Lý do hạ xuống Medium: (1) bài viết 'vẫn có thể', có rào đón, và không gắn với công cụ nào; (2) ý chung 'Thành công chỉ nói các bước đã chạy hết, hãy kiểm kết quả thật' là đúng; (3) explanation của quiz[2] đã nêu thêm 'hoặc sai địa chỉ'; (4) dù sao thì kiểm đầu vào của bước gửi thư vẫn là thao tác gỡ lỗi hợp lý. Chưa kiểm được Zapier và Make vì hết lượt tìm web, nên kết luận chỉ dựa vào tài liệu chính thức của Microsoft.",
+    "bang_chung": "https://learn.microsoft.com/en-us/connectors/office365/ - mục Send an email (V2), hàng tham số: 'To | To | True | email' (cột Required = True). Bài: sections[7] 'Một thư gửi tới ô người nhận trống vẫn có thể được ghi là thành công'; quiz[2] đáp án đúng 'Đầu vào của bước gửi thư, xem ô người nhận có trống không'. Không có mã nào để chạy, thư mục verify-run/L129-3-a không tồn tại."
+  }
+]

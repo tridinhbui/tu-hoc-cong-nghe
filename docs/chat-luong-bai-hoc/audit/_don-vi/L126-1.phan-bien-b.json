@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "cau-hoi-lua-chon-de-bang-khong-lan-lon",
+    "where": "sections[5].segments[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đoạn [1] gộp 3 dòng 'HN' vào Hà Nội và chốt '10 người', đúng việc mà segments[3].error ('HN' chưa rõ chỉ nơi nào), callout sections[7] ('AI gộp HN... nó chỉ đoán... để riêng nhóm chưa rõ') và nhánh bad_guess của scenario bảo là sai. Chữ 'nhiều khả năng' không cứu được vì con số 10 vẫn được báo như kết quả. Nhưng lời buộc 'bị chấm sai' bị thổi phồng: SpotErrorLab cho phép tối đa 1 lần bấm nhầm (falseFlags <= 1), nên người học bấm đoạn này vẫn qua; họ chỉ bị gắn nhãn 'bấm nhầm' trái với luật của chính bài. Đó là phản hồi sai chứ chưa phải trượt bài, nên Medium.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx:193 `const ok = caught === errorIdx.length && falseFlags <= 1;`; 5 'Hà Nội' + 3 'HN' + 2 'ha noi' = 10 chỉ đúng khi coi HN là Hà Nội; segments[3].error: \"'HN' chưa rõ chỉ nơi nào; chỉ người điền mới biết\"."
+  },
+  {
+    "slug": "doc-bang-tra-loi-va-dem-nhanh-theo-nhom",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "COUNTIF trong cả Excel lẫn Google Sheets đều không phân biệt hoa thường, nên ô khác chữ hoa thường KHÔNG bị hàm đếm có điều kiện bỏ sót. Phần nói về dấu cách thừa thì đúng (Microsoft cảnh báo riêng về dấu cách đầu/cuối). Đáp án được chọn ('ô thừa dấu cách hoặc viết hơi khác') vẫn đúng, nên không ai bị chấm sai; cái sai nằm ở lời giải và nó đưa người học đi tìm sai nguyên nhân. Ngoại lệ: UNIQUE/QUERY của Sheets có phân biệt hoa thường, nhưng bài nói về 'công thức đếm' nói chung, nên khẳng định sai như đang viết. Medium chứ chưa tới High.",
+    "bang_chung": "https://support.microsoft.com/en-us/office/countif-function-e0de10c6-f885-4e71-abb4-1f464816df34 : \"Criteria aren't case sensitive.\"; https://support.google.com/docs/answer/3093480 : \"COUNTIF is not case sensitive.\""
+  },
+  {
+    "slug": "doc-bang-tra-loi-va-dem-nhanh-theo-nhom",
+    "where": "keyTakeaways[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng một khẳng định sai về hoa thường, lần này nằm ở phần ghi nhớ. Nó cũng mâu thuẫn với bài tra-cuu-tra-ve-loi-hoac-ket-qua-sai-vi-ma-hang-la-khac, bài đó dạy 'Nhiều phần mềm không phân biệt hoa thường, nên đây thường không phải nguyên nhân' (vi phạm quy tắc 5 của AGENTS.md). Nửa về dấu cách thì đúng. Medium vì đây là mẹo xử lý lỗi bị dạy sai một nửa, chứ không phải đáp án bị chấm sai.",
+    "bang_chung": "lib/lessons-data/tra-cuu-tra-ve-loi-hoac-ket-qua-sai-vi-ma-hang-la-khac.json chứa 'Nhiều phần mềm không phân biệt hoa thường, nên đây thường không phải nguyên nhân'; nguồn Microsoft/Google như mục trên."
+  },
+  {
+    "slug": "doc-bang-tra-loi-va-dem-nhanh-theo-nhom",
+    "where": "sections[8].nodes.bad_nocheck.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cảnh s1 cho 45, 38, 22, 15 và s2 xác nhận tổng bằng 120, đúng số dòng. Nếu công thức bỏ sót hai ô có dấu cách thừa thì hai dòng đó không vào nhóm nào và tổng phải là 118. Nếu 'Sáng thứ Bảy' thật ra là 47 mà các nhóm khác không đổi thì tổng là 122, quá 120 dòng. Dấu cách thừa chỉ làm số bị thiếu, không đẩy dòng sang nhóm khác. Vậy kết cục này mâu thuẫn với con số của chính cảnh, và ngầm nói rằng phép cộng không bắt được lỗi sót dòng, ngược với callout sections[7]. Nó nằm trong một kết cục 'bad' không chấm điểm, nên Medium.",
+    "bang_chung": "45+38+22+15 = 120; 120-2 = 118 (nếu sót 2 ô); 47+38+22+15 = 122 > 120. Callout sections[7]: 'Nếu nhỏ hơn, có dòng không rơi vào nhóm nào, thường do ô thừa dấu cách'."
+  },
+  {
+    "slug": "doc-bang-tra-loi-va-dem-nhanh-theo-nhom",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Trong trang bài học, 'Câu cuối' vẫn đúng: balanceLessonQuizzes chạy tất định (một lần đổi chỗ có seed), lần này đổi vị trí 0 và 2 nên phương án 'Không cần cộng...' vẫn ở cuối, còn LessonPageLayout hiển thị phương án theo đúng thứ tự. Nhưng app/api/solo-boss/questions/route.ts có xáo thứ tự phương án của quiz bài học và gửi kèm lời giải; PvpDuelModal gọi tới route này, mở được từ DashboardArenaCard và TechRpgWorldMap, và hiện currentQuestion.explanation. Ở đó 'Câu cuối' có thể chỉ sai phương án. Low, vì nội dung phía sau ('tổng chỉ bằng số dòng khi...') vẫn đủ để nhận ra đó là phương án nào.",
+    "bang_chung": "lib/ai-work-lessons/s52-a.ts:579-585: phương án 'Không cần cộng' ở index 3 và vẫn là index 3 trong lessons-data; app/api/solo-boss/questions/route.ts:53 `const order = shuffle(question.options.map((_, i) => i));` và :60 `explanation: question.explanation`; components/PvpDuelModal.tsx:78 fetch('/api/solo-boss/questions'), :374 hiện explanation."
+  }
+]

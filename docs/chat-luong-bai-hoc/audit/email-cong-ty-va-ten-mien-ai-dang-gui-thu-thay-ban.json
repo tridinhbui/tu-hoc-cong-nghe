@@ -1,0 +1,133 @@
+{
+  "slug": "email-cong-ty-va-ten-mien-ai-dang-gui-thu-thay-ban",
+  "id": 2587,
+  "unit": "L140-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Nó không nhìn được cấu hình thật, nên không báo được tình trạng",
+      "loai": "ky-thuat",
+      "vi_sao": "SPF và DMARC (và khoá công khai DKIM) là bản ghi TXT công khai trong DNS - chính bài viết \"khai báo mà tên miền công ty đã công bố\" và \"chưa báo điều đó cho thế giới\", còn bài 7 cùng chặng cho người học tra DNS bằng dig. Bất kỳ ai, kể cả một trợ lý AI có công cụ tra cứu hay một trang kiểm tra miễn phí, đều đọc được các khai báo này. Lời giải dạy điều ngược lại, mâu thuẫn với thân bài và làm phương án nhiễu \"Nhờ AI kiểm tên miền thật của công ty\" trở nên đúng một phần với công cụ có tra cứu.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: các khai báo là công khai và tra được, nhưng AI (nhất là khi không có công cụ tra cứu) có thể đọc sai hoặc bịa kết quả, và không biết công cụ nào của công ty đang gửi thư - nên kết luận vẫn phải do IT kiểm. Có thể viết lại phương án nhiễu thành \"Nhờ AI khẳng định cấu hình hiện tại đã đúng chưa mà không đưa nó dữ liệu tra được\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Qua hết: thư vào hộp chính.",
+      "loai": "ky-thuat",
+      "vi_sao": "Qua SPF/DKIM/DMARC là điều kiện cần ngày càng bắt buộc nhưng không đủ: uy tín địa chỉ IP và tên miền gửi, tỷ lệ người nhận báo spam, nội dung vẫn quyết định thư vào hộp nào. diagram[3] và summary.keyIdea (\"Thư chỉ đến hộp chính khi...\") cũng nói theo kiểu khẳng định; chỉ summary.formula viết \"tin cậy hơn\". Người học sau khi IT đã khai đúng mà thư vẫn vào spam sẽ kết luận sai rằng IT chưa sửa.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Qua hết: thư được coi là thật, nhưng hộp thư vẫn xét thêm uy tín bên gửi và nội dung\"; sửa diagram[3] và summary.keyIdea tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Có ba khai báo hay gặp (người ta gọi là SPF, DKIM, DMARC)",
+      "loai": "su-pham",
+      "vi_sao": "Ba cái tên SPF, DKIM, DMARC chỉ xuất hiện ở keyTakeaways và câu quiz này; thân bài dạy ba chức năng (danh sách bên được gửi, chữ ký số, quy định xử lý thư đáng ngờ) mà không gắn tên nào với chức năng nào, và không nói các khai báo này nằm chính trong danh bạ tên miền (DNS) của bài 7. Người học được dặn báo IT nhưng không có từ vựng để hỏi đúng câu.",
+      "nguon": null,
+      "de_xuat": "Làm giàu flow.steps[2..4].detail: ghi tên (SPF) ở bước so khớp bên gửi, (DKIM) ở bước kiểm chữ ký, (DMARC) ở bước quyết định; một câu trong paragraph nói các khai báo là dòng trong danh bạ tên miền đã học ở bài trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Bước 2 - Chuẩn bị tên công cụ, địa chỉ gửi, ảnh thư trong spam, giờ gửi.",
+      "loai": "su-pham",
+      "vi_sao": "Bài bỏ qua việc thực tế nhất người không chuyên tự làm được: mở \"Xem thư gốc\"/\"Show original\" của thư nằm trong spam, nơi hộp thư ghi sẵn kết quả spf, dkim, dmarc là pass hay fail. Đó là bằng chứng IT cần nhất và cho người học thấy tận mắt cơ chế bài dạy; ảnh chụp thư trong spam thì không chứa thông tin này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào bước 2 (và application) việc chép phần kết quả xác thực trong thư gốc gửi kèm cho IT.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Một dòng sai có thể làm thư của cả công ty bị từ chối.",
+      "loai": "su-pham",
+      "vi_sao": "Cảnh báo đúng nhưng chung chung, thiếu ví dụ sai lầm thật để người học hiểu vì sao: lỗi phổ biến nhất là thêm một bản ghi SPF thứ hai cho công cụ mới thay vì gộp vào bản ghi cũ - tên miền có hai bản ghi SPF thì kết quả kiểm là lỗi và thư của mọi công cụ đều mất xác thực.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout bằng đúng ví dụ này trong một câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.text",
+      "quote": "Ghi lại tên công cụ, địa chỉ gửi, ảnh thư trong spam, giờ gửi.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một danh sách bốn thông tin xuất hiện ở comparison, list sections[8], scenario, quiz[3], application.message và realWorldExample; câu \"không gửi mật khẩu\" lặp ở ít nhất bốn chỗ. Lặp thay cho phần cơ chế còn thiếu.",
+      "nguon": null,
+      "de_xuat": "Giữ danh sách ở một chỗ (list hoặc application); dùng chỗ còn lại cho cơ chế hoặc ví dụ đọc thư gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: thư đúng nội dung nhưng vẫn bị nghi ngờ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và một paragraph; mạch lập luận nằm trong flow và comparison. Heading duy nhất là mệnh đề tốt nhưng không có chuỗi.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list sections[8] (đang lặp comparison) thành paragraph mang tên ba khai báo và phần \"vì sao qua hết vẫn có thể vào spam\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Khách dùng email miễn phí nên không thể nhận thư của công ty",
+      "loai": "quiz",
+      "vi_sao": "Một số nhiễu là phương án rơm mà người chưa học cũng loại được (\"Khách dùng email miễn phí nên không thể nhận thư\", \"Một bản tóm tắt dài về cảm nhận của bạn với công cụ\", \"Toàn bộ danh sách khách đã nhận thư\"); thiếu nhiễu là ngộ nhận thật như \"thư vào spam vì gửi số lượng lớn cùng lúc\" hay \"đã có SPF thì không cần DKIM\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu là ngộ nhận thật về xác thực thư.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Thư có thể mang chữ ký số do công ty cấp.",
+      "loai": "ky-thuat",
+      "vi_sao": "DKIM: chữ ký do máy chủ của công cụ gửi tạo bằng khoá bí mật, còn tên miền công bố khoá công khai để người nhận kiểm; \"do công ty cấp\" mơ hồ, dễ hiểu thành công ty ký từng thư.",
+      "nguon": null,
+      "de_xuat": "Viết: \"chữ ký do công cụ gửi tạo, kiểm bằng khoá mà tên miền công ty công bố\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise/sim; khối thực hành duy nhất là scenario sections[7], đã đọc mọi nút: không ngõ cụt, có kết thúc good."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cau-hinh-sai-tro-tenmien-ve-noi-khac",
+      "noi_dung": "Bài 7 cho người học tra bản ghi tên miền bằng dig (các bản ghi là công khai), còn quiz[4].explanation bài này nói AI \"không nhìn được cấu hình thật\" của khai báo email vốn cũng là bản ghi công khai trong cùng danh bạ."
+    }
+  ],
+  "diem_manh": "Phép so con dấu và sổ người được ký cùng paragraph về giả danh địa chỉ gửi giải thích được vì sao hộp thư không tin địa chỉ gửi, và bài giữ người học đúng vai: chuẩn bị bằng chứng cho IT thay vì tự sửa DNS.",
+  "giong_van": "Giọng rõ, câu ngắn, ví dụ công sở thật; nhưng lặp cùng danh sách thông tin ở nhiều khối và tránh hẳn tên SPF/DKIM/DMARC trong thân bài."
+}

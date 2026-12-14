@@ -1,0 +1,133 @@
+{
+  "slug": "muc-nghiem-trong-va-rui-ro-trong-kiem-thu",
+  "id": 1532,
+  "unit": "L069-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 1,
+    "T6": 2
+  },
+  "total": 41.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Một tích số có thừa số rất lớn thì thừa số nhỏ kia không kéo nó xuống nhiều.",
+      "loai": "dap-an",
+      "vi_sao": "Sai về toán: tích tỉ lệ thuận với từng thừa số, thừa số nhỏ kéo tích xuống đúng theo tỉ lệ. Chính bài tập của bài (sections[8]) cho 'xoá tài khoản' 1 × 5 = 5, xếp thứ 5/6 ngang 'trang cài đặt giao diện', và hint thứ ba còn nói 'Xoá tài khoản chỉ được 5 điểm'. Đáp án 'Cao' của practicePrompt và nút 'risk' của scenario ('xếp thanh toán và xoá tài khoản lên đầu') mâu thuẫn với mô hình xác suất × thiệt hại mà bài dạy; nhiễu 'Thấp, vì tần suất sử dụng thấp nên xác suất gặp lỗi cũng rất thấp' là đúng kết quả của mô hình đó.",
+      "nguon": null,
+      "de_xuat": "Hoặc dạy rõ quy tắc ghi đè: thiệt hại không sửa lại được được xếp cao bất kể tích (và nói đó là ngoại lệ của công thức), rồi sửa lời giải cho khớp; hoặc giữ mô hình tích và đổi câu hỏi/đáp án. Đồng thời sửa câu 'thừa số nhỏ không kéo xuống nhiều'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Nghiêm trọng nói về mức độ ảnh hưởng còn ưu tiên nói về thời hạn phải sửa xong",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: định nghĩa phổ biến (ISTQB và hầu hết công cụ theo dõi lỗi) chính là severity = mức ảnh hưởng, priority = mức khẩn cấp/thứ tự phải sửa. Cùng câu, nhiễu 'Nghiêm trọng do đội kiểm thử đánh giá còn ưu tiên do đội sản phẩm quyết định' được lời giải tự nhận 'mô tả đúng', và 'Nghiêm trọng là thang cố định còn ưu tiên thay đổi theo từng bản phát hành' cũng là cách phân biệt thường gặp. Ba trên bốn phương án bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Giữ một nhiễu thật sự sai (ví dụ đảo hai thang: 'nghiêm trọng tính cả tần suất, ưu tiên chỉ đo hậu quả'), viết lại hai nhiễu còn lại thành nhầm lẫn rõ ràng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Nó gọi tới nhiều dịch vụ bên ngoài mà đội không kiểm soát được",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: phụ thuộc ngoài không kiểm soát là yếu tố tăng xác suất hỏng kinh điển, và lời giải không nói vì sao nó sai. Nhiễu 'Nó nằm ở ngay trong phần đã được người dùng phản ánh nhiều nhất' bị lời giải gọi là 'chỉ báo trễ', nhưng nguyên lý gom cụm lỗi (defect clustering) dùng chính lịch sử lỗi để dự báo nơi lỗi tiếp theo xuất hiện.",
+      "nguon": null,
+      "de_xuat": "Thay hai nhiễu bằng dấu hiệu thật sự không liên quan tới xác suất hỏng (ví dụ 'Nó có nhiều lượt truy cập' - chính là bẫy bài dạy), và lời giải giải thích phân biệt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.even.text",
+      "quote": "Mỗi khu vực được bảy tiếng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ba ngày chia bốn khu vực với ngày làm 8 tiếng là 6 tiếng mỗi khu vực, không phải 7 (7 × 4 = 28 tiếng cần ngày 9,3 tiếng).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'sáu tiếng' và chỉnh 'cần nhiều hơn bảy tiếng' tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Phần được kiểm kỹ nhất thành phần DỄ kiểm nhất, không phải phần quan trọng nhất",
+      "loai": "quiz",
+      "vi_sao": "Cơ chế 'công trôi về phía rẻ' (mười lăm phút so với hai ngày) chỉ nằm ở closing và whyItMatters, không có khối thân bài nào dạy.",
+      "nguon": null,
+      "de_xuat": "Đưa ví dụ chi phí viết kiểm thử vào paragraph trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].right.text",
+      "quote": "Mất tiền, mất dữ liệu, lộ dữ liệu. Và mức cao nhất: KHÔNG SỬA LẠI ĐƯỢC.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không giải thích cách cho điểm từng thừa số, vì sao nhân chứ không cộng, và không nói giới hạn của tích (thiệt hại thảm hoạ bị tích kéo xuống) - chính lỗ hổng dẫn tới mâu thuẫn ở practicePrompt.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giải thích ma trận rủi ro, ví dụ một phép tính, và giới hạn của công thức với thiệt hại không đảo ngược.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một lỗi làm sai số tiền hiển thị trên hoá đơn là nghiêm trọng cao.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample chép gần nguyên văn sections[6]; tên 'company' là 'Nghiêm trọng không bằng ưu tiên', không có ví dụ thật. closing lặp quiz[4].explanation và whyItMatters; summary.keyIdea lặp lead.",
+      "nguon": null,
+      "de_xuat": "Thay realWorldExample bằng một tình huống cụ thể khác; viết closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai thừa số",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn ('Hai thừa số', 'Hai thang, đừng gộp'); chuỗi heading không đọc ra được lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề: 'Ưu tiên kiểm = xác suất hỏng nhân thiệt hại', 'Nghiêm trọng đo hậu quả, ưu tiên đo thứ tự'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].intro",
+      "quote": "Hình dung một tiệm sửa xe nhận hai xe cùng lúc.",
+      "loai": "bien-tap",
+      "vi_sao": "Phép so sánh mở ra 'hai xe' nhưng bảng không dùng tới hai xe nào; ba hàng nói về phanh và gạt mưa của một xe.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'nhận hai xe cùng lúc' hoặc viết bảng theo hai xe.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Xếp theo xác suất: trang cài đặt 5, tìm kiếm 4, đăng nhập 3 - trượt như mong đợi."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng đăng nhập 12, thanh toán 10, tìm kiếm 8; xoá tài khoản ra 5, xếp thứ 5."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập xếp theo tích xác suất × thiệt hại có đầu ra phụ thuộc vào việc hiểu và starter trượt rõ ràng.",
+  "giong_van": "Câu gọn, dễ đọc, nhưng thân bài là chuỗi comparison - callout - paragraph ngắn với heading nhãn, và ý lặp giữa realWorldExample, closing, whyItMatters."
+}

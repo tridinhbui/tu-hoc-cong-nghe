@@ -1,0 +1,117 @@
+{
+  "slug": "mini-ho-so-mot-su-co-tu-bao-den-khac-phuc",
+  "id": 2174,
+  "unit": "L099-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "34% (= 3 + 4 = 7, lấy nhầm tổng số lần đếm)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi kèm không ra con số bên cạnh: 3 + 4 = 7 không cho 34%, và 3/7 = 42,9%, 4/7 = 57,1% (tính lại bằng python3). Lời giải của chính câu này thừa nhận phương án \"tính không có ý nghĩa\" - tức nó không phải sai lầm người học thật sự mắc (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Sửa con số và phép tính thành một nhầm lẫn thật, vd. \"43% (= 3 / 7, chia cho tổng 3 + 4 thay vì cho 4)\", và sửa explanation cho khớp.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "phương án “34% (= 3 +…” tính không có ý nghĩa",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải trích cụt nguyên văn một phương án kèm dấu ba chấm, đọc như lỗi máy sinh; và chỉ gọi nó là vô nghĩa thay vì nói sai ở đâu.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"chia cho tổng 3 + 4 là trộn số việc xong vào mẫu số\" sau khi sửa phương án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Điều đã xảy ra, chuỗi nguyên nhân có bằng chứng, hành động khắc phục có người và hạn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 84 ký tự, gấp gần đôi phương án dài nhất còn lại (46); openingOptions (79 so với ≤55) và practicePrompt (81 so với ≤45) cùng mẫu này - chọn phương án dài nhất là đúng ở cả ba. Câu quiz[0] còn gần trùng openingQuestion, cùng nhiễu \"ba tài liệu dán lại\". quiz[3] thì ngược lại: đáp án \"75% (= 3 / 4)\" ngắn nhất rõ rệt.",
+      "nguon": null,
+      "de_xuat": "Viết dài các phương án nhiễu bằng chính sai lầm của chúng (AGENTS.md luật 6), và đổi quiz[0] sang một câu áp dụng khác với câu mở đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu đúng có việc cụ thể, người và hạn.",
+      "loai": "ky-thuat",
+      "vi_sao": "quiz[1] dạy hành động tốt cần bốn thứ \"Việc cụ thể, người phụ trách, hạn và cách kiểm đã xong\", và flow cũng ghi \"cách kiểm đã xong\"; nhưng đáp án luyện tập chỉ có ba thứ và lời giải coi thế là đủ. Hạn \"thứ Sáu\" của chị Mai ở đây còn lệch với scenario (sếp giao chị Mai hạn thứ Năm).",
+      "nguon": null,
+      "de_xuat": "Thêm cách kiểm vào đáp án luyện tập (vd. \"... hạn thứ Năm, kiểm bằng bản dán tại máy\") và sửa lời giải nói đủ bốn thứ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Việc còn lại là ghép chúng lại và thêm một phần cuối: hành động khắc phục.",
+      "loai": "su-pham",
+      "vi_sao": "Phần cơ chế của mini-dự án chỉ là một câu \"ghép lại\". Bài không giải thích cách nối: mỗi hành động phải nhắm vào một lớp cụ thể trong chuỗi vì sao, hành động nhắm vào lớp bề mặt (\"nhắc nhở\") thì sự cố lặp lại; và vì sao ngày kiểm là thứ đóng vòng.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này: nối từng hành động với lớp nguyên nhân nó xử lý, kèm một ví dụ hành động nhắm sai lớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Một hồ sơ tốt nối điều đã xảy ra, vì sao, và việc sẽ làm có người và hạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu \"điều đã xảy ra, vì sao, việc sẽ làm\" lặp ở whyItMatters, explanation, feynman.oneLiner, summary.keyIdea, keyTakeaways[0] và closing[0] - sáu chỗ, gần như cùng chữ.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing[0] và keyTakeaways[0] để thêm góc nhìn, vd. hồ sơ chỉ khép lại khi ngày kiểm cho thấy việc đã xong.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ghép ba mảnh thành một",
+      "loai": "bien-tap",
+      "vi_sao": "Một heading duy nhất, dạng nhãn; trực giác hồ sơ bệnh án nằm trong feynman bị gập. Đọc heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 thành mệnh đề, vd. \"Hành động không có người, hạn và cách kiểm thì không ai làm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Sau vài tháng tổ nhận ra ba sự cố khác nhau cùng dẫn tới một nguyên nhân là hướng dẫn thiếu.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là lợi ích đáng giá nhất của việc lập hồ sơ (đọc chéo nhiều hồ sơ để thấy nguyên nhân chung), nhưng thân bài không nhắc tới.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph hoặc closing về việc đọc lại các hồ sơ cũ để tìm nguyên nhân lặp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: 3/4 = 75%, 4/3 = 133%, 1/4 = 25% khớp; \"34% (= 3 + 4 = 7)\" không khớp - 3+4 = 7, 3/7 = 42,9%."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab cho thấy ba bản đầu ra cụ thể, và quy tắc ghi \"chưa phân công\" thay vì để AI tự gán người được dạy nhất quán ở quiz, aiLab và scenario.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn, nhưng cùng một câu ba phần lặp ở sáu trường và phần dạy mỏng so với một mini-dự án."
+}

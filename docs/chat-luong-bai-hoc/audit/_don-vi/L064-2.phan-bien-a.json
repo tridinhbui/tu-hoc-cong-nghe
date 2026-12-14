@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "lo-trinh-nghe-tu-chuyen-vien-den-truong-nhom",
+    "where": "quiz[2].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về sự kiện: cả 7 khối trong sections (lead, conceptTable, callout, comparison, scenario, flow, closing) không có từ 'hồ sơ'; ý 'hồ sơ thể hiện quan điểm' chỉ có ở application và keyTakeaways[2], dù subtitle hứa dạy 'cách xây hồ sơ nghề nghiệp'. Còn tệ hơn lời buộc mô tả: quiz có 5 câu nên midpointIndex = floor(5/2) = 2, tức chính quiz[2] là câu giữa bài, chèn inline sau sections[4] (checkpointIndex 4) - trước khi người học gặp application/keyTakeaways, vốn nằm trong mục 'Học sâu hơn' gập sẵn và sau FreeRecallCard. Hạ xuống Medium vì đáp án đúng (quan điểm tạo khác biệt, kỹ năng là điều kiện cần) suy được từ luận điểm chung của thân bài (cấp giữa được đánh giá bằng 'quan điểm bảo vệ được', 'làm khác đi chứ không phải nhiều hơn'), và các phương án nhiễu khá dễ loại; người học không hoàn toàn đoán mò, nhưng phần hồ sơ mà subtitle hứa thì thân bài không dạy.",
+    "bang_chung": "python3: grep 'hồ sơ' trong sections -> 0 lần; xuất hiện ở subtitle, quiz[2], application.title/message, keyTakeaways[2]. len(quiz)=5 -> components/LessonPageClient.tsx:172 midpointIndex = Math.floor(5/2) = 2; :190 inlineCheckpointIndex = lesson.checkpointIndex (=4) -> câu giữa bài chèn sau khối scenario; application/keyTakeaways render ở :526/:542 bên trong FreeRecallCard thuộc mục 'Học sâu hơn' gập sẵn."
+  }
+]

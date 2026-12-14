@@ -1,0 +1,96 @@
+{
+  "slug": "tim-dong-bat-thuong-trong-bang-chi-phi",
+  "id": 1827,
+  "unit": "L077-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "Bảng tính lọc được ngưỡng, dòng trùng và số tròn trong vài giây",
+      "loai": "su-pham",
+      "vi_sao": "Bài hứa bảng tính lọc được bốn quy tắc nhưng không chỉ cách lọc nào: không có công thức (ví dụ COUNTIFS theo nhà cung cấp và số tiền cho dòng trùng, MOD(số tiền; 1000000)=0 cho số tròn, lọc khoảng 90–100% ngưỡng) hay thao tác bộ lọc. application và summary.action giao việc 'lọc các khoản' mà người học chưa được dạy làm.",
+      "nguon": null,
+      "de_xuat": "Ghép công thức lọc vào chính từng ý của list sections[3] (không thêm khối trước aiLab), ví dụ ý trùng lặp kèm COUNTIFS theo nhà cung cấp và số tiền, ý số tròn kèm MOD; nêu kết quả trên ví dụ 9 khoản 19,5 triệu và cặp 8.640.000.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "có thể là hợp đồng thuê hằng tháng đúng giá",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi nói có 9 khoản 19,5 triệu trong MỘT tháng của cùng một nhà cung cấp; một hợp đồng thuê trả hằng tháng chỉ sinh một khoản mỗi tháng, nên lời giải thích 'bình thường' không khớp số liệu của chính câu hỏi. realWorldExample lại nói là 'trả theo tuần', cũng chỉ ra 4–5 khoản mỗi tháng.",
+      "nguon": null,
+      "de_xuat": "Đổi lý do bình thường thành một ví dụ khớp 9 khoản/tháng, ví dụ 'chín chuyến giao hàng theo đơn giá cố định trong hợp đồng khung'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "hoá ra là tiền thuê kho trả theo tuần đúng giá hợp đồng, chỉ cần đổi cách ghi",
+      "loai": "ky-thuat",
+      "vi_sao": "Một hợp đồng thuê kho có tổng giá trị vượt xa ngưỡng 20 triệu nhưng được trả thành các khoản tuần dưới ngưỡng chính là hình dạng mà quy tắc sát ngưỡng muốn bắt; ở nhiều quy chế, ngưỡng duyệt áp cho giá trị hợp đồng chứ không cho từng lần trả. Gọi đó là bình thường mà chỉ 'đổi cách ghi' (không rõ là đổi gì) có thể dạy người học bỏ qua đúng mẫu cần hỏi.",
+      "nguon": null,
+      "de_xuat": "Nói rõ hợp đồng đã được cấp có thẩm quyền duyệt theo tổng giá trị, nên các khoản tuần là thanh toán theo hợp đồng đã duyệt; nêu cụ thể 'đổi cách ghi' là gì (ví dụ gắn số hợp đồng vào từng dòng).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Lọc bằng quy tắc: sát ngưỡng, trùng lặp, số tròn, ngoài giờ",
+      "loai": "bien-tap",
+      "vi_sao": "Sơ đồ nêu quy tắc 'ngoài giờ' không có trong thân bài; thân bài và keyTakeaways[1] dạy bốn quy tắc khác (quy tắc thứ tư là 'lệch xa mức thường').",
+      "nguon": null,
+      "de_xuat": "Đổi 'ngoài giờ' thành 'lệch xa mức thường' cho khớp bốn quy tắc của bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Hoá đơn có thuế thường ra số lẻ",
+      "loai": "ky-thuat",
+      "vi_sao": "Giá trước thuế tròn thì tổng sau thuế GTGT 10% cũng tròn (10.000.000 thành 11.000.000), nên khẳng định 'thường ra số lẻ' quá rộng. Lý do số tròn đáng hỏi đứng được mà không cần câu này.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Hoá đơn hàng hoá theo đơn giá và số lượng hiếm khi tròn chục triệu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn quy tắc lọc, mỗi quy tắc một câu hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Đây là heading duy nhất của bài; sau đó là list → chart → paragraph → comparison → aiLab → callout không có heading nào dẫn, nên phần 'bất thường khác sai' (ý chính của bài) không có mệnh đề mở. Phần cốt lõi là một list bốn ý, cơ chế 'vì sao mỗi quy tắc bắt được lỗi' chỉ được nêu dưới dạng câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison, ví dụ 'Bất thường đo bằng bảng tính, sai chỉ biết qua chứng từ'; viết một paragraph giải thích vì sao người chia nhỏ khoản chi tạo ra cột nhô ngay dưới ngưỡng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Bảng tính tìm chỗ lạ, chứng từ nói chỗ lạ đó có đúng hay không.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea ('Dùng quy tắc để tìm dòng đáng hỏi, dùng chứng từ để biết dòng đó đúng hay sai') và keyTakeaways[0]; cùng ý còn ở feynman.oneLiner, comparison và subtitle.",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc nhìn mới, ví dụ về chi phí của việc gọi nhầm một người là gian lận so với chi phí của một câu hỏi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[7] aiLab.segments[3].error", "ket_qua": "khop", "ghi_chu": "python3: 9 × 19,5 + 2 × 8,64 = 192,78 triệu, đúng như lời sửa; 214,3 đúng là không suy ra được."},
+    {"where": "sections[4] chart.data", "ket_qua": "khop", "ghi_chu": "Cột 15–19,9 triệu (71) cao hơn cột 10–14,9 (44) như caption nói; các khoảng cùng bề rộng 5 triệu nên so sánh hợp lệ."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError bắt đúng hai lỗi điển hình của AI (kết luận vượt dữ liệu và con số bịa) với phép tính kiểm được, và bài giữ vững ranh giới bất thường khác gian lận.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ phiếu xét nghiệm hợp; nhưng bài mỏng heading và ý 'bất thường chưa phải sai' lặp ở năm sáu trường."
+}

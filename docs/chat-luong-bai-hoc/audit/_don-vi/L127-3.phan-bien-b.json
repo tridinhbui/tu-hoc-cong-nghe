@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "kich-ban-chay-cham-hoac-het-han-muc-cua-ngay",
+    "where": "sections[9].nodes.bad_noteskip.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nút s2 ghi rõ 'Ô Dòng đã xử lý ghi dòng 400', tức là số thứ tự dòng. Chèn 15 dòng ở đầu bảng thì checkpoint '400' làm lô kế bắt đầu ở dòng 401 mới (dòng 386 cũ): 15 dòng cũ 386-400 bị làm lại, 15 dòng mới chèn ở đầu bị bỏ sót. Đó đúng là hậu quả mà bad_noteskip mô tả, nên nhánh 'đúng' gặp y hệt. Nhánh xấu (cố định 401) cũng hỏng, nhưng hỏng vì lô 3 trở đi cứ bắt đầu lại ở 401, chứ không phải vì chèn dòng. Kết cục quy sai nguyên nhân và mâu thuẫn với quiz[3] cùng flow bước 4 ('ghi mã của dòng cuối'). Tuy vậy nhánh đúng vẫn tốt hơn hẳn nhánh xấu, và thân bài cùng quiz đã dạy đúng nguyên tắc mã định danh, nên hạ xuống Medium.",
+    "bang_chung": "s2.text: 'Ô Dòng đã xử lý ghi dòng 400.'; quiz[3]: 'ghi mã định danh của dòng ... an toàn hơn số dòng'; mô phỏng: chèn 15 dòng ở đầu, checkpoint=400 -> xử lý dòng mới 401-800 = dòng cũ 386-785, làm lại 386-400 (15), sót 15 dòng mới chèn."
+  },
+  {
+    "slug": "sao-luu-bang-moi-tuan-va-cach-khoi-phuc-ban-cu",
+    "where": "sections[5].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "'Chép sang đúng vị trí' chỉ an toàn khi các dòng cũ vẫn giữ nguyên vị trí. Nếu 40 dòng mới chỉ được thêm ở cuối thì chép theo vị trí vẫn đúng, và scenario s2 ngầm theo giả định đó ('40 dòng mới chưa có hạn chót'). Nhưng bài không nêu điều kiện này. Chỉ cần xoá một dòng, chèn giữa bảng hoặc sắp xếp lại sau ngày sao lưu là mọi hạn chót bên dưới chỗ đó gán cho sai việc. Đối chiếu 3 dòng chỉ bắt được lệch nếu đúng một trong ba dòng đó nằm dưới chỗ lệch. Bài trước (quiz[3] của bài 18) vừa dạy dùng mã định danh thay số thứ tự, còn bài này không nhắc ghép theo mã việc. Lỗi có thật nhưng là thiếu điều kiện áp dụng chứ không sai trong ca phổ biến (chỉ thêm dòng ở cuối), nên High hơi quá.",
+    "bang_chung": "Ví dụ: bản sao có việc A,B,C,D ở dòng 2-5; sau đó B bị xoá -> bảng hiện tại A,C,D ở dòng 2-4; dán cột theo vị trí -> C nhận hạn của B, D nhận hạn của C. Đối chiếu dòng 2 vẫn khớp. aiLab feedback tự thừa nhận rủi ro 'lỗi chép lệch hàng'."
+  },
+  {
+    "slug": "kich-ban-chay-cham-hoac-het-han-muc-cua-ngay",
+    "where": "sections[6].segments[4].error",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trang quotas chính thức ghi thời gian chạy tối đa mỗi lần là 6 phút cho cả tài khoản cá nhân lẫn Workspace. Thứ khác nhau theo loại tài khoản là tổng thời gian chạy của trigger mỗi ngày (90 phút so với 6 giờ). Vì vậy lý do 'hạn mức tuỳ loại tài khoản', gắn vào con số 6 phút, là sai sự thật. Câu AI vẫn đáng bị đánh dấu vì 'luôn kịp' với lô 400 dòng không có căn cứ (chưa đo), và lời khuyên 'tự đo thời gian một lô' vẫn đúng. Phần lý do cần viết lại để nhắm vào 'luôn kịp' thay vì phủ nhận con số 6 phút.",
+    "bang_chung": "https://developers.google.com/apps-script/guides/services/quotas : 'Script runtime | 6 min / execution | 6 min / execution'; 'Triggers total runtime | 90 min / day | 6 hr / day'"
+  }
+]

@@ -1,0 +1,166 @@
+{
+  "slug": "mo-hinh-tc-nganh-dac-thu",
+  "id": 1342,
+  "unit": "L043-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "hoặc là hai nghìn suốt ngày và tám mươi nghìn trong ba phút",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số không khớp với 'mười nghìn mỗi giây trung bình': 2.000 rps cả ngày cộng 80.000 rps trong 180 giây cho trung bình ≈ 2.162 rps, không phải 10.000. Để trung bình là 10.000 với nền 2.000 thì ba phút ấy phải ≈ 3,8 triệu rps. Bài dạy đúng phép tính này ở practicePrompt nên người học làm theo sẽ thấy ví dụ mở đầu tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ cho khớp, ví dụ 'hai nghìn suốt ngày và gần bốn triệu trong ba phút', hoặc bỏ chữ 'trung bình' và nói 'mười nghìn ở giờ cao điểm'. Sửa cả bản en.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.b.text",
+      "quote": "Đỉnh là khoảng 150 yêu cầu mỗi giây.",
+      "loai": "ky-thuat",
+      "vi_sao": "Từ đề scenario: 20 yêu cầu/phút × 1.440 phút = 28.800/ngày; 90% = 25.920 dồn vào 120 giây ≈ 216 rps, không phải 'khoảng 150' (lệch ~30%). Bài về phép tính dung lượng mà phép tính trong chính scenario sai.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'khoảng 220 yêu cầu mỗi giây' (hoặc đổi dữ liệu đề cho ra 150). Sửa cả en.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Câu đầu quyết định phép tính nào dùng được",
+      "loai": "quiz",
+      "vi_sao": "Tham chiếu vị trí; đáp án đúng nằm ở options[2], còn options[0] là 'Hệ thống đang chạy trên loại máy nào...'. Bản en lặp: 'The first decides which calculation is usable at all'.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Câu về thứ không nhân lên theo mới quyết định...'; sửa cả en.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Chi phí đồng bộ trạng thái giữa các máy tăng theo bình phương số lượng máy",
+      "loai": "quiz",
+      "vi_sao": "Đây gần như nguyên văn số hạng coherency trong Universal Scalability Law - nguyên nhân kinh điển khiến thêm máy làm dung lượng giảm ('thậm chí giảm' trong đề). Với hệ thống có trạng thái dùng chung, người hiểu sâu bảo vệ được phương án này; lời giải không nói vì sao nó sai ở đây.",
+      "nguon": null,
+      "de_xuat": "Giới hạn đề vào bối cảnh bài (máy phục vụ không trạng thái, một cơ sở dữ liệu ghi) hoặc thay nhiễu bằng sai lầm khác.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì các phép đo trung bình thường được lấy mẫu ở tần suất quá thấp để bắt được đỉnh",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần và có thật: trung bình theo phút che đỉnh theo giây - chính bài tập sections[9] dùng dữ liệu theo phút. Lời giải không nói vì sao phương án này không phải lý do.",
+      "nguon": null,
+      "de_xuat": "Nói trong explanation rằng lấy mẫu dày hơn vẫn không cứu được trung bình, hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "toàn bộ lượng truy cập của cả ngày dồn vào bốn phút",
+      "loai": "ky-thuat",
+      "vi_sao": "Không khớp tiêu đề 'Trung bình mười nghìn, đỉnh tám mươi nghìn': cả ngày dồn vào 4 phút là gấp 360 lần trung bình (≈ 3,6 triệu rps), không phải gấp 8. Có thể đọc là cách nói phóng đại, nhưng trong bài về con số thì dễ gây nghi ngờ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'lượng truy cập của vài giờ dồn vào bốn phút' hoặc sửa con số đỉnh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Mọi hệ thống có một cơ sở dữ liệu ghi duy nhất đều thuộc loại này.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá: cơ sở dữ liệu ghi duy nhất chỉ là nút thắt khi tải ghi chạm giới hạn của nó; nhiều dịch vụ một DB ghi vẫn mở rộng được tầng phục vụ một khoảng dài.",
+      "nguon": null,
+      "de_xuat": "Viết 'Hệ thống mà mọi yêu cầu đều ghi vào một cơ sở dữ liệu duy nhất, khi tải ghi đã gần giới hạn của nó, thuộc loại này'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].hints[0]",
+      "quote": "Dòng thứ ba phải dùng biến đo mức cao nhất, không phải mức trung bình.",
+      "loai": "su-pham",
+      "vi_sao": "Task đã nói dòng cuối đang tính theo trung bình, hint nói biến cần đổi: bài tập là đổi một chữ 'tb' thành 'dinh'. Không có câu quiz đọc mã dù bài có khối python.",
+      "nguon": null,
+      "de_xuat": "Để starter sai ở chỗ cần hiểu (ví dụ tính đỉnh từ trung bình theo phút trong khi cần theo giây), và thêm một câu quiz dự đoán đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Dịch vụ chịu được 5.000 yêu cầu mỗi giây.",
+      "loai": "bien-tap",
+      "vi_sao": "Mơ hồ: không nói 5.000 là sức chứa một máy hay của cả dịch vụ, trong khi câu hỏi là 'bao nhiêu máy'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Một máy chịu được 5.000 yêu cầu mỗi giây'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "slug",
+      "quote": "mo-hinh-tc-nganh-dac-thu",
+      "loai": "bien-tap",
+      "vi_sao": "Slug và interactiveType 'multiples' còn từ bài mô hình tài chính cũ.",
+      "nguon": null,
+      "de_xuat": "Ghi tồn đọng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Dòng cuối in 1 thay vì 5 - trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Trung bình 41,23 rps, đỉnh 233,33 rps, tỉ số 5,66 → 5.7; 1 và 5 máy."
+    },
+    {
+      "where": "en:sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter EN trượt, solution EN khớp."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "172,8 triệu/ngày; 80%/240 s = 576.000; nhiễu 57.600 (2.400 s) và 144.000 (20%/240 s) đúng phép tính ghi kèm."
+    },
+    {
+      "where": "explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "2.000 rps cả ngày + 80.000 rps trong 180 s cho trung bình ≈ 2.162, không phải 10.000."
+    },
+    {
+      "where": "sections[11].nodes.b.text",
+      "ket_qua": "lech",
+      "ghi_chu": "20/phút, 90% trong 120 s → ≈ 216 rps, không phải 150."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "tỷ số ấy phải đo, không đoán, vì nó dao động từ ba lần tới vài trăm lần tuỳ loại sự kiện — khoảng 3 lần tới vài trăm lần có nguồn đo nào không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung ba giả định (tải đều, chi phí như nhau, máy độc lập) và ba câu hỏi phân loại là cách tổ chức rõ, có chart kéo được cho thấy đúng khoảng cách đỉnh/trung bình.",
+  "giong_van": "Câu ngắn, tự nhiên, heading là mệnh đề theo ba loại; nhưng ba ví dụ số trong một bài về phép tính lại không khớp với chính đề của chúng."
+}

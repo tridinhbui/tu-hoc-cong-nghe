@@ -1,0 +1,37 @@
+{
+  "unit": "L140-1",
+  "claims": [
+    {
+      "slug": "ten-mien-nhu-bien-so-nha-mua-o-dau-va-ai-giu",
+      "where": "sections[4].steps[0].detail",
+      "quote": "Tra thông tin đăng ký hoặc hỏi IT. Người đứng tên nên là công ty, không phải một nhân viên.",
+      "claim": "Có thể tra thông tin đăng ký công khai (WHOIS/RDAP) để biết ai đứng tên tên miền.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.icann.org/resources/pages/registration-data-policy-2024-02-21-en",
+          "trich": "Registrar MAY Redact the Registrant Organization value."
+        }
+      ],
+      "de_xuat": "Giữ lời khuyên, có thể thêm một vế: tra cứu công khai thường bị che tên người đứng tên; chỗ chắc nhất là tài khoản ở nhà đăng ký, hoặc hỏi IT.",
+      "ghi_chu": "Với gTLD như .com, Registration Data Policy của ICANN có hiệu lực từ 21/8/2025. Theo đó registrar phải công bố Registrant Organization nếu chủ thể đồng ý, nếu không thì được phép che. Tên người đứng tên chỉ bắt buộc che khi luật yêu cầu, còn lại là tuỳ registrar. Vì vậy tra cứu công khai có thể hiện hoặc không hiện tên tổ chức. Bài đã có lối 'hoặc hỏi IT' nên câu này không sai. Phần .vn (VNNIC) CHƯA xác minh: hết ngân sách tìm kiếm, và trang thuvienphapluat trả 403."
+    },
+    {
+      "slug": "ten-mien-nhu-bien-so-nha-mua-o-dau-va-ai-giu",
+      "where": "keyTakeaways[0]",
+      "quote": "Tên miền là thuê theo năm, không phải mua đứt.",
+      "claim": "Tên miền được đăng ký theo kỳ và phải gia hạn, không sở hữu vĩnh viễn; câu hỏi phụ: kỳ tối đa và thời gian ân hạn có nên nhắc.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.icann.org/resources/pages/errp-2013-02-28-en",
+          "trich": "a Redemption Grace Period (\"RGP\") of 30 days immediately following the deletion"
+        }
+      ],
+      "de_xuat": "Câu giữ nguyên. Nếu muốn nhắc ân hạn thì chỉ nói chung: sau ngày hết hạn thường còn một khoảng ngắn để gia hạn, khôi phục có thể tốn phí, không nên trông vào đó. Đừng ghi con số cụ thể cho .vn khi chưa có nguồn.",
+      "ghi_chu": "Theo ERRP của ICANN (gTLD): sau khi hết hạn, chủ thể còn gia hạn được ít nhất 8 ngày, và registry phải có 30 ngày RGP sau khi xoá. Mức tối đa 10 năm cho gTLD CHƯA xác minh: trang RAA 2013 và trang .com Registry Agreement đã mở không nêu con số này. Kỳ đăng ký và quy trình sau hết hạn của .vn cũng CHƯA xác minh, vì hết ngân sách tìm kiếm. Nói 'thuê theo năm' là cách đơn giản hoá chấp nhận được (có thể đăng ký nhiều năm một lần), không làm người học làm sai."
+    }
+  ]
+}

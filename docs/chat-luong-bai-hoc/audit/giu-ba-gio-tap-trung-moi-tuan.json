@@ -1,0 +1,120 @@
+{
+ "slug": "giu-ba-gio-tap-trung-moi-tuan",
+ "id": 2078,
+ "unit": "L089-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 60.0,
+ "critical": false,
+ "findings": [
+  {
+   "where": "explanation",
+   "quote": "Nó không tự thấy lịch của bạn và không thể huỷ cuộc họp nào",
+   "loai": "thoi-diem",
+   "vi_sao": "Khẳng định không điều kiện này sai với trợ lý gắn lịch phổ biến ở nơi làm việc (Copilot trong Outlook, Gemini trong Google Calendar đọc được lịch; Outlook/Viva Insights còn tự đặt khối focus time). Trong bối cảnh đó nhiễu 'AI trả về đúng lịch tuần của bạn nhưng đã sắp xếp lại giờ' là điều thực sự xảy ra, nên câu mở đầu có nhiễu cũng đúng và dạy một giả định sai về quyền truy cập dữ liệu (liên quan tới chính callout bảo mật của bài).",
+   "nguon": null,
+   "de_xuat": "Giới hạn rõ: 'Một chatbot không nối với lịch thì không thấy lịch của bạn...', và thêm một câu: trợ lý gắn lịch thì thấy toàn bộ, kể cả cuộc họp nhạy cảm.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.question",
+   "quote": "Bạn muốn một ngày ít họp nhất để giữ ba giờ tập trung. Chọn ngày nào?",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài coi 'ngày có tổng giờ họp ít nhất' là ngày giữ được ba giờ liền, nhưng điều quyết định là khoảng trống liên tục: ngày 2 giờ họp dồn đầu buổi có thể còn khối dài hơn ngày 1 giờ họp đặt giữa trưa. Chart và summary.formula ('ngày ít họp nhất') lặp lại cùng giản lược mà không báo trước.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: 'tổng giờ chỉ là bộ lọc đầu; xem cuộc họp rơi vào giờ nào để tìm khoảng trống liền', và cho practicePrompt dữ liệu giờ bắt đầu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[1]",
+   "quote": "Vì 15 phút không đủ để nhắn một tin",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu vô lý, loại ngay khi đọc; đáp án đúng nhắc tới thời gian liền mạch nhưng thân bài không giải thích vì sao (chi phí chuyển việc, thời gian vào guồng) — ý này chỉ có trong explanation của quiz.",
+   "nguon": null,
+   "de_xuat": "Thay nhiễu bằng sai lầm thật (vd. 'Vì nhiều đoạn ngắn làm tổng giờ tập trung ít đi'), và thêm vào paragraph một câu về chi phí lấy lại tập trung sau mỗi lần bị ngắt.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[2]",
+   "quote": "Ghi lại giờ họp thật trong tuần vừa rồi",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng ngắn hơn hẳn ba nhiễu (39 so với 62–65 ký tự) — câu đoán được bằng mẹo loại theo độ dài.",
+   "nguon": null,
+   "de_xuat": "Rút ngắn nhiễu dài nhất hoặc thêm một nhiễu ngắn ngang đáp án để độ dài cân.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Nhìn thời gian bằng số",
+   "loai": "su-pham",
+   "vi_sao": "Một heading duy nhất, dạng nhãn; trực giác ngăn kéo (subtitle nhắc tới) nằm trong feynman bị gập. Bốn thao tác bỏ/gộp/rút ngắn/chặn chỉ là list, không giải thích khi nào chọn thao tác nào.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề trước list và comparison, kèm paragraph nối.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": true
+  },
+  {
+   "where": "sections[5].items[0]",
+   "quote": "Bỏ: cuộc họp lặp lại mà không ai nhớ mục đích, sau khi hỏi những người dự.",
+   "loai": "bien-tap",
+   "vi_sao": "list → comparison liền nhau không có đoạn nối (luật hình dạng 1).",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph giữa list và comparison: AI giúp được bước nào trong bốn thao tác và vì sao cần dữ kiện.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": true
+  },
+  {
+   "where": "sections[10].lines[0]",
+   "quote": "Ghi giờ họp thật rồi mới quyết định cắt gì.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng keyTakeaways[0] ('Ghi giờ họp thật trước khi tìm cách giảm.') và summary.keyIdea; closing không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing với ý mới, vd. khối có tên là cách bảo vệ giờ khỏi người khác xếp họp.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "rồi chặn ba giờ sáng thứ Ba, thứ Năm",
+   "loai": "bien-tap",
+   "vi_sao": "Mơ hồ: ba giờ liền ở mỗi buổi hay ba giờ chia cho hai buổi; bài nhấn mạnh 'ba giờ liền' nên cách ghi này dễ hiểu sai.",
+   "nguon": null,
+   "de_xuat": "Ghi rõ 'một khối ba giờ sáng thứ Ba và một khối sáng thứ Năm' hoặc tương tự.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[4]",
+   "ket_qua": "khop",
+   "ghi_chu": "Chart 3+2+4+2+1 = 12 giờ, khớp aiLab '12 giờ họp trong 8 cuộc' và practicePrompt; bài không có mã."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Nó không tự thấy lịch của bạn và không thể huỷ cuộc họp nào — trợ lý AI tích hợp lịch (Microsoft 365 Copilot trong Outlook, Gemini trong Google Calendar) ở 2026-11 đọc/sửa được lịch tới mức nào?",
+  "AI bịa các cuộc họp điển hình rồi đề xuất — các chatbot hiện hành khi thiếu dữ kiện thường bịa lịch hay hỏi lại/cho mẫu chung?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Chart dùng đúng số lượng thật của tình huống và thống nhất với aiLab, practicePrompt; callout về dữ liệu nhạy cảm khi dán lịch vào AI là lời khuyên đúng chỗ.",
+ "giong_van": "Câu ngắn, ví dụ ngăn kéo dễ hiểu và lời khuyên cụ thể; nhưng cấu trúc rập khuôn hai bài trước và vài khẳng định về AI quá tuyệt đối."
+}

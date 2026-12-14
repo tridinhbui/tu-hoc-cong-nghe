@@ -1,0 +1,165 @@
+{
+  "slug": "ton-dong-cong-viec-vong-quay-va-so-ngay-ton",
+  "id": 1019,
+  "unit": "L040-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 43.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[7].right.text",
+      "quote": "Chỉ hướng này đổi được dấu của chênh lệch.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định cốt lõi của bài sai: chênh lệch vào-ra đổi dấu khi tốc độ ra vượt tốc độ vào, dù bằng giảm đầu vào hay tăng năng lực (thêm người, tự động hoá, bỏ bước thừa). Chính khối chart ngay sau cho phép kéo 'Hạng mục xong mỗi tuần' tới 20 với 'vào' = 8 và đường max(0, dau + (vao - ra)*x) đi xuống - bài tự bác bỏ mình. Bài case-mot-hang-doi-bi-ton-dong còn dạy 'mở rộng người tiêu thụ' là cách chữa đúng khi đầu vào tăng.",
+      "nguon": null,
+      "de_xuat": "Nói đúng điều kiện: khi năng lực đã chạm trần và không tăng được nữa thì chỉ đầu vào còn đổi được dấu; nêu rằng tăng năng lực thật là cách chữa hợp lệ nhưng chậm và tốn, còn tối ưu cục bộ (đặt hạn, chia nhóm) thì không tăng năng lực.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Đống việc sẽ tăng vô hạn, và làm nhanh hơn không giải quyết được",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá chứa vế sai 'làm nhanh hơn không giải quyết được' (cùng lỗi với sections[7]); trong khi phương án nhiễu 'Đội cần được bổ sung thêm người để tăng năng lực xử lý công việc' là một cách chữa đúng khi tốc độ vào vượt tốc độ ra kéo dài - người hiểu hàng đợi bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Giữ vế 'đống việc tăng không giới hạn chừng nào chênh lệch còn' và bỏ vế 'làm nhanh hơn không giải quyết được'; viết lại nhiễu thành một sai lầm thật (vd. 'tăng bộ đệm/giới hạn hàng đợi là đủ').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Tăng tốc độ ra bằng cách tối ưu quy trình làm việc của đội",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: tối ưu quy trình làm tăng chính trần năng lực, và nếu tốc độ ra mới vượt tốc độ vào thì đống việc giảm. Lời giải 'cả ba đều bị chặn bởi cùng một trần năng lực' chỉ đúng với đặt thời hạn và chia nhóm.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành biện pháp không đổi năng lực (vd. 'Làm thêm giờ một tuần để dọn bớt') hoặc thêm điều kiện 'khi đội đã ở trần năng lực' vào câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lựa chọn kia đều đúng về những hạng mục cũ.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba nhiễu đều đúng trong khi câu hỏi 'Vì sao ... lại quan trọng?' không giới hạn ('quan trọng nhất', 'nguyên nhân gốc'), nên người chọn 'Vì nó cho biết đội đã tồn đọng công việc từ khoảng thời gian nào' bị chấm sai dù đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'Vì sao trung bình KHÔNG thay được tuổi hạng mục cũ nhất?' và viết lại ba nhiễu thành các hiểu lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].caption",
+      "quote": "rồi thử tăng ra thêm hai hạng mục mỗi tuần: đường vẫn đi lên",
+      "loai": "ky-thuat",
+      "vi_sao": "Với giá trị mặc định vao = 8, ra = 6, tăng ra thêm hai thành 8 làm (vao - ra) = 0: đường nằm ngang, không đi lên. Người học làm đúng chỉ dẫn sẽ thấy điều trái với chú thích; tăng thêm nữa thì đường đi xuống.",
+      "nguon": null,
+      "de_xuat": "Viết lại chú thích theo đúng hành vi của biểu thức: khi ra = vao đường phẳng, khi ra > vao đường đi xuống; nói rõ câu hỏi thật là năng lực có tăng được hay không.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Tồn đọng công việc: vòng quay và số ngày tồn",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa 'vòng quay' nhưng thân bài, quiz và mọi trường khác không một lần định nghĩa hay dùng khái niệm vòng quay (số lần đống việc được thay mới trong một kỳ).",
+      "nguon": null,
+      "de_xuat": "Hoặc dạy vòng quay = tốc độ ra ÷ số lượng (nghịch đảo số ngày tồn) trong một đoạn, hoặc bỏ khỏi tiêu đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Số lượng chia cho tốc độ ra; nó trả lời bao giờ tới lượt một hạng mục mới",
+      "loai": "ky-thuat",
+      "vi_sao": "Số lượng ÷ tốc độ ra chỉ là thời gian chờ của một hạng mục mới khi đội làm theo thứ tự đến trước (FIFO). Chính bài nói đội 'luôn lấy việc mới nhất hoặc dễ nhất' - khi đó hạng mục mới có thể được làm ngay còn hạng mục cũ chờ mãi. Bài không nêu giới hạn này; theo định luật Little nó chỉ là thời gian chờ trung bình ở trạng thái ổn định.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu điều kiện: con số là thời gian chờ trung bình (định luật Little), bằng thời gian chờ của hạng mục mới chỉ khi làm theo thứ tự đến.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.cu-nhat.text",
+      "quote": "Hạng mục cũ nhất đã chờ 9 tháng, trong khi trung bình chỉ 10 tuần.",
+      "loai": "ky-thuat",
+      "vi_sao": "10 tuần là số ngày tồn (120 ÷ 12) - thời gian chờ dự kiến - chứ không phải tuổi trung bình; bài và quiz[0] đã tách hai khái niệm này rồi lại trộn ở đây.",
+      "nguon": null,
+      "de_xuat": "Viết 'trong khi số ngày tồn chỉ 10 tuần' hoặc đưa một con số tuổi trung bình riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Mọi đội đều có một đống việc đang chờ, và phần lớn chỉ đo nó bằng số lượng - con số ít thông tin nhất trong ba con số có thể đo.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead là cùng một câu nguyên văn; closing chép lại ý của practicePrompt.explanation và quiz[3]; keyTakeaways lặp diagram.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở trực giác (ví dụ 120/60 so với 120/3) thay vì chép whyItMatters; để closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "Mã khởi đầu bỏ quên đổi sang ngày và báo tuổi trung bình thay cho tuổi hạng mục cũ nhất. Sửa cả hai.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài nói sẵn cả hai lỗi và cách sửa, gợi ý còn nói 'lấy giá trị lớn nhất'; người học chỉ thêm '* 7' và 'max(...)' mà không cần hiểu số ngày tồn. Bài tập không phụ thuộc vào việc hiểu.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu chỉ lỗi khỏi task; để người học tự phát hiện từ đầu ra (vd. so 'Số ngày tồn: 4 ngày' với 12 hạng mục, 3/tuần).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn cuối là cách phổ biến nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Chuyển sang danh sách riêng...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 'Số ngày tồn: 4 ngày' và 'Hạng mục cũ nhất: 71 ngày' - trượt như dự kiến."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra khớp từng dòng expectedOutput (28 ngày, 71 ngày, 340 ngày)."
+    },
+    {
+      "where": "sections[9] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính tay max(0, dau + (vao - ra)*x): mặc định 8/6 đi lên; ra = 8 phẳng; ra > 8 đi xuống - trái với chú thích và tiêu đề biểu đồ."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "case-mot-hang-doi-bi-ton-dong",
+      "noi_dung": "Bài kia dạy 'Nhà sản xuất tăng - mở rộng người tiêu thụ' (tăng tốc độ ra là cách chữa đúng); bài này nói chỉ giảm đầu vào mới đổi được dấu chênh lệch."
+    }
+  ],
+  "diem_manh": "Phân biệt rõ số lượng, số ngày tồn và tuổi hạng mục cũ nhất bằng ví dụ 120/60 so với 120/3, và bài tập cho thấy trung bình 71 ngày che hạng mục 340 ngày.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng heading là nhãn và bài lặp nguyên văn giữa whyItMatters, lead, closing; thân bài mỏng, cơ chế hàng đợi chỉ được nêu."
+}

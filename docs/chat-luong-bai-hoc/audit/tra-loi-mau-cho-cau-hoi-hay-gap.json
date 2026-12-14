@@ -1,0 +1,89 @@
+{
+  "slug": "tra-loi-mau-cho-cau-hoi-hay-gap",
+  "id": 2485,
+  "unit": "L130-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Khi bạn đã gõ lại gần như cùng nội dung từ ba lần trở lên",
+      "loai": "quiz",
+      "vi_sao": "Ngưỡng 'ba lần' được hỏi nhưng thân bài không dạy: sections[3] chỉ nói 'hãy đếm' và list nói 'chọn 5 câu bạn gõ lại nhiều nhất'; ngưỡng chỉ có ở keyTakeaways và summary.action. Câu vẫn trả lời được bằng nguyên tắc lặp lại, nên không phải High.",
+      "nguon": null,
+      "de_xuat": "Thêm ngưỡng ba lần và lý do của nó vào sections[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đếm trước khi viết",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; toàn bộ phần viết mẫu, chỗ trống, quyền điền của người thật nằm trong list và aiLab, không có đoạn giải thích vì sao AI bịa khi thiếu dữ kiện (chỉ có trong feedback của aiLab).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list sections[5] thành paragraph có cụm in đậm cho từng luận điểm (phần giữ nguyên/chỗ trống/ai điền).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Mỗi lần chỉ vài phút, nhưng cộng lại là một buổi sáng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tám lần một câu, vài phút mỗi lần là khoảng 20-30 phút, chưa tới 'một buổi sáng'; chính quiz[3] tính bốn câu × 5 lần × 3 phút mới ra 60 phút.",
+      "nguon": null,
+      "de_xuat": "Viết 'cộng lại gần nửa tiếng chỉ cho một câu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Hình dung tờ đơn in sẵn ở quầy",
+      "loai": "su-pham",
+      "vi_sao": "So sánh tờ đơn in sẵn là trực giác tốt nhưng nằm trong feynman bị gập vào 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Đưa câu so sánh lên lead hoặc sections[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Đếm câu lặp trước, viết mẫu sau.",
+      "loai": "bien-tap",
+      "vi_sao": "closing lặp heading 'Đếm trước khi viết' và keyTakeaways[0], không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết closing nói hệ quả: mẫu làm mọi khách nhận cùng một thông tin, nên mẫu sai thì sai cho tất cả.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 4×5×3=60, 4+5+3=12, 5×3=15, 4×5=20; khớp chú thích."
+    },
+    {
+      "where": "sections[4] chart.expr",
+      "ket_qua": "khop",
+      "ghi_chu": "x*lan*phut/60 tính ở mọi góc thanh trượt (x 1..10, lan 1..20, phut 1..8): 0,017 đến 26,7 giờ, không NaN/Infinity."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ gắn chặt việc thật: chart tham số hoá thời gian gõ lại, aiLab cho thấy ba bản nháp khác nhau theo dữ kiện đưa vào, scenario vùng xa dạy sửa mẫu thay vì sửa tay mãi.",
+  "giong_van": "Giọng tự nhiên, ví dụ đời thường, câu rõ; nhưng phần giải thích dồn vào list và feedback của aiLab thay vì văn xuôi có heading."
+}

@@ -1,0 +1,20 @@
+{
+  "unit": "L097-4",
+  "claims": [
+    {
+      "slug": "bo-mau-lam-viec-ai-cho-nguoi-mua-hang-va-kho-van",
+      "where": "quiz[1].explanation",
+      "quote": "Công cụ AI không đọc ghi chú của bạn để nhớ.",
+      "claim": "Câu tuyệt đối: công cụ AI không đọc ghi chú của người dùng để ghi nhớ.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "Saved memories are details that you explicitly ask ChatGPT to remember"},
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "use relevant information from past conversations to personalize future responses"},
+        {"url": "https://claude.com/blog/memory", "trich": "Claude creates a separate memory for each project."}
+      ],
+      "de_xuat": "Thay bằng câu có điều kiện, ví dụ: 'Ngày cập nhật và người phụ trách là để người đọc mẫu biết độ mới và hỏi ai; dù một số công cụ AI có tính năng ghi nhớ hay dự án lưu tệp, chúng không thay được việc mẫu tự ghi rõ độ mới.' Giữ ý chính của phương án nhiễu (mục đích của ghi chú không phải để AI nhận ra bạn).",
+      "ghi_chu": "Ở 2026-11, ChatGPT có Saved memories, Reference chat history, Projects và tệp trong Library; Claude có Memory (Team/Enterprise rồi Pro/Max) với bộ nhớ riêng theo dự án. Nên câu 'không đọc ghi chú để nhớ' không còn đúng tuyệt đối. Tuy vậy ý sư phạm vẫn đứng: ngày cập nhật/người phụ trách trong tệp mẫu viết cho người, AI không tự đọc tệp cục bộ trừ khi được dán/tải lên, và bộ nhớ tùy gói, tùy cài đặt, có thể tắt. Phần explanation chính của bài đã viết đúng mức hơn ('AI không chắc nhớ giữa các lần dùng'). Đáp án đúng của câu hỏi không bị ảnh hưởng; chỉ câu giải thích cần bớt tuyệt đối."
+    }
+  ]
+}

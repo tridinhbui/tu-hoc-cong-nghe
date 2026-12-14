@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-nho-bang-dieu-khien-mot-trang-cho-viec-cua-ban",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải gọi đáp án là 'Bộ đầu tiên', nhưng trong lessons-data đáp án đúng ở options[3], còn options[0] là bộ chỉ số chung chung (Doanh thu, lợi nhuận...). Ngay cả ở thứ tự soạn gốc (lib/ai-work-lessons/s62-c.ts) đáp án cũng ở index 2, không phải đầu tiên, nên lỗi không chỉ do balanceLessonQuizzes. Quiz bài học không xáo trộn khi hiển thị. Tuy vậy phần còn lại của câu nêu nội dung (đặt sữa, xếp ca, món hết) đủ để người học nhận ra bộ nào được khen, nên mức gây hại thấp hơn một lỗi gán sai đáp án: hạ xuống Medium.",
+    "bang_chung": "lessons-data quiz[1]: correct=3, options[0]='Doanh thu, lợi nhuận, tăng trưởng, hài lòng, nhận diện thương hiệu'; s62-c.ts dòng 1501-1504: đáp án ở index 2, correct: 2; explanation mở đầu 'Bộ đầu tiên mỗi ô nối được tới một việc'"
+  },
+  {
+    "slug": "doc-bieu-do-thanh-loi-ke-chuyen-co-dau-co-giua-co-cuoi",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bước flow yêu cầu 'Một con số và một mốc so sánh', rồi đưa ví dụ ngay sau đó là 'số cuộc gọi tuần này cao hơn tuần trước' - có mốc so sánh nhưng không có con số nào. realWorldExample dùng đúng câu đó, và phản hồi 'tốt' của aiLab ('cao hơn tuần trước, và cao nhất trong sáu tuần') cũng không có con số, dù prompt tốt đã dán bảng số thật. quiz[1] chấm đáp án 'Một con số cụ thể kèm mốc so sánh', diagram và application cũng nhắc 'có con số và mốc so sánh'. Vậy mẫu tự mâu thuẫn với quy tắc của chính bài. Đây là mẫu dạy lệch chứ không phải quiz gán sai đáp án, nên Medium thay vì High.",
+    "bang_chung": "sections[4].steps[1].detail: 'Ví dụ: số cuộc gọi tuần này cao hơn tuần trước.' (không có chữ số); aiLab responses[0]: 'Số cuộc gọi tuần này cao hơn tuần trước, và cao nhất trong sáu tuần.'; quiz[1].options[0] (correct=0): 'Một con số cụ thể kèm mốc so sánh'"
+  }
+]

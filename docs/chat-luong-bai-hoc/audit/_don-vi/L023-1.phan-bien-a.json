@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "api-la-gi-va-hop-dong-giua-hai-he-thong",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Khối closing là một phần tử của mảng sections (sections[11]), tức là thân bài người học đọc trước quiz, không phải phụ lục. Nó nói thẳng 'Điều này đúng cả với API nội bộ giữa hai đội cùng công ty' kèm đúng lập luận mà explanation dùng. Ngoài ra đáp án đúng (hai đội triển khai độc lập, bên này đổi bất ngờ làm bên kia hỏng) suy ra được từ callout sections[4] ('Mọi thứ bạn đoán về bên trong đều là thứ có thể đổi mà không ai báo') và phần thay đổi phá vỡ. Chuyện explanation lặp lại câu trong closing gần như nguyên văn chỉ là vấn đề văn phong, không phải nội dung chưa dạy.",
+    "bang_chung": "lib/lessons-data/api-la-gi-va-hop-dong-giua-hai-he-thong.json: sections[11].type='closing', lines[0]='Điều này đúng cả với API nội bộ giữa hai đội cùng công ty: trao đổi trực tiếp không chịu được quy mô...'; sections[4].callout: 'có thể đổi mà không ai báo'."
+  },
+  {
+    "slug": "http-phuong-thuc-va-ma-trang-thai",
+    "where": "summary.commonMistake",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'nhóm 4xx vốn không bao giờ tự khỏi' sai: 429 và 408 thuộc nhóm 4 nhưng sẽ hết nếu chờ rồi gửi lại. Câu này còn mâu thuẫn ngay với summary.formula của cùng bài ('429 → đọc thời gian chờ'), với realWorldExample, quiz[5] và closing[0]. Cách khái quát hoá này cũng lặp lại ở keyTakeaways[0], openingOptions[0], sections[5] (callout) và sections[11].steps[4]. Lời buộc ghi 'sections[6]' là chỉ nhầm, vì sections[6] chỉ là tiêu đề 'Bất biến khi lặp lại'. Tôi hạ xuống Medium: bài có dạy riêng về 429, nên người học vẫn được cho đủ thông tin để thấy chỗ mâu thuẫn. Dù vậy, một câu tuyệt đối sai vẫn phải sửa (chẳng hạn thêm 'trừ 429/408').",
+    "bang_chung": "summary.formula trong cùng tệp: '4xx → sửa yêu cầu. 5xx → thử lại có giãn cách. 429 → đọc thời gian chờ.' RFC 9110 §15.5.9 (https://www.rfc-editor.org/rfc/rfc9110#section-15.5.9) về 408: 'the client MAY repeat that request'. ma-trang-thai-phan-hoi.json: 'trừ 429 và 408, hai mã nói chờ rồi gọi lại'."
+  },
+  {
+    "slug": "http-phuong-thuc-va-ma-trang-thai",
+    "where": "sections[9].code",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Tôi đã chạy khối mã. Nó tự chọn 429 làm một trong các ví dụ rồi in nhãn 'lỗi phía gọi - sửa yêu cầu', tức là dạy rằng gặp 429 thì phải sửa yêu cầu. Điều này trái với summary.formula và quiz[5] của chính bài (429 thì chờ theo thời gian báo). Nó cũng là đúng phương án nhiễu mà bài ma-trang-thai-phan-hoi chấm sai ('429 dừng, sửa yêu cầu - vì 429 thuộc nhóm 4 như 404'). Đây là khối runnable nên người học thấy kết luận sai được in ra như kết quả hiển nhiên. Mức High là hợp lý.",
+    "bang_chung": "node code9.js (scratchpad/verify-run/L023-1-a) in ra: '429 lỗi phía gọi - sửa yêu cầu'. ma-trang-thai-phan-hoi.json có phương án nhiễu: 'Một dòng: 429 dừng, sửa yêu cầu - vì 429 thuộc nhóm 4 như 404'."
+  },
+  {
+    "slug": "http-phuong-thuc-va-ma-trang-thai",
+    "where": "sections[12].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "PATCH chỉ xuất hiện đúng một lần trong cả tệp bài, chính là trong câu 'Bài đã phân biệt PUT với PATCH.' conceptTable (sections[2]) chỉ có GET, POST, PUT, DELETE, nên câu này viện dẫn một nội dung bài chưa dạy. Phần còn lại của nhiệm vụ vẫn làm được nhờ định nghĩa PUT 'ghi đè toàn bộ tài nguyên', nên lỗi không chặn được việc học. Đây là một câu viện dẫn sai gây bối rối hơn là kiến thức sai, nên tôi xếp Medium thay vì High.",
+    "bang_chung": "grep -c PATCH http-phuong-thuc-va-ma-trang-thai.json → 1 (chỉ trong sections[12].task). Các khái niệm trong sections[2].concepts.en: GET, POST, PUT, DELETE."
+  }
+]

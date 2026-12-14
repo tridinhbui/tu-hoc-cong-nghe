@@ -1,0 +1,100 @@
+{
+  "slug": "email-tu-choi-lich-su-khong-mat-quan-he",
+  "id": 2487,
+  "unit": "L130-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Câu thứ hai chỉ từ chối cụt, câu thứ ba hứa xin cấp trên điều đã biết là không được, còn câu thứ tư cam kết mức 20%",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí. Trong thứ tự hiển thị hiện tại, phương án thứ hai chính là đáp án đúng («...; mua từ 50 thùng thì giảm 10%»), nên người học chọn đúng rồi đọc thấy phương án mình chọn bị gọi là «chỉ từ chối cụt»; phương án cụt thật đứng thứ nhất.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung: «Câu chỉ xin thông cảm là từ chối cụt, câu xin cấp trên hứa điều đã biết là không được, câu giảm 20% cam kết mức không có trong chính sách».",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "AI không biết biên lợi nhuận của công ty",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dựa trên khái niệm biên lợi nhuận mà thân bài không nhắc lần nào (đã kiểm: không có trong sections). Lý do thân bài dạy ở callout là «Đó là cam kết bạn phải giữ» và quyền quyết thuộc cấp có thẩm quyền; người học theo bài sẽ không thấy phương án nào nói đúng lý do đó.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành lý do bài dạy: «Con số AI nghĩ ra thành cam kết bạn phải giữ, dù chính sách không cho» - hoặc dạy biên lợi nhuận trong callout.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Nói rõ điều không làm được và đưa một lựa chọn khác kèm theo",
+      "loai": "quiz",
+      "vi_sao": "quiz[0] gần như chép lại câu mở đầu: cùng đáp án và cùng ba nhiễu (một dòng cụt, xin lỗi nhiều, giải thích/hứa). Người học đã thấy lời giải ở câu mở đầu nên câu quiz đầu không đo thêm gì; quiz[2] cũng xoay quanh đúng cặp phương án ấy.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng câu áp dụng mới, ví dụ chọn lý do ngắn phù hợp (không kể chi phí nội bộ), phần formula dạy mà quiz chưa hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "hoặc phần gấp em tách ra giao trước nếu anh cần",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án đưa ra một lựa chọn thay thế (tách phần gấp giao trước) mà đề không cho biết là có thật, trong khi bài dạy lựa chọn thay thế phải có thật và do bạn quyết từ chính sách; lời giải lại gọi nó là «một lựa chọn có thật».",
+      "nguon": null,
+      "de_xuat": "Thêm vào đề một dữ kiện «bạn có thể giao trước một phần trong 1 ngày», để đáp án dựa trên điều đã cho.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nhờ AI soạn ba bản với cùng dữ kiện: một bản ấm áp cho khách quen, một bản gọn cho khách mới, một bản trang trọng khi có người thứ ba đọc thư.",
+      "loai": "su-pham",
+      "vi_sao": "Paragraph duy nhất nêu cách làm mà không giải thích cơ chế: vì sao một «không» kèm đường đi khác giữ được khách (khách giữ quyền chọn, thấy giới hạn là thật), và «lý do ngắn» trong summary.formula chỉ được dạy ở feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph thêm một đoạn in đậm về vì sao lựa chọn thay thế giữ quan hệ và lý do ngắn nên nói gì, không nói gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba cách từ chối cho cùng một yêu cầu",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất cho cả bài; cấu trúc «từ chối = đóng + mở» chỉ có trong feynman (gập) và comparison, không thành chuỗi lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và đưa hình ảnh quán cơm hết món vào lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Mức AI đề xuất luôn quá cao, nên công ty sẽ lỗ mỗi đơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu dùng «luôn» và «mỗi đơn» nên bị loại ngay; cùng câu, «AI không tính được phần trăm nên con số nào cũng sai» cũng là dạng tuyệt đối dễ loại.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu như một nhầm lẫn thật: «AI thường đề xuất mức hợp lý, chỉ cần soát lại chính tả con số».",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario anh Tuấn gắn chặt chính sách 50 thùng/10% với lựa chọn giọng theo quan hệ, và ví dụ so sánh hai email cụ thể, dùng được ngay.",
+  "giong_van": "Văn ngắn, xưng hô tự nhiên, ví dụ đời thường; nhưng thân bài mỏng (một paragraph) và quiz lặp câu mở đầu."
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "mau-tra-loi-khong-nghe-nhu-may",
+  "id": 2486,
+  "unit": "L130-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Một: câu mở và câu kết dùng được cho mọi khách. Hai: những tính từ lớn nhưng rỗng",
+      "loai": "su-pham",
+      "vi_sao": "Khối paragraph duy nhất của thân bài chỉ liệt kê ba dấu hiệu bằng Một/Hai/Ba; không giải thích vì sao AI sinh ra câu chung chung (nó trả về giọng trung bình khi không có mẫu) hay vì sao mẫu thư thật hiệu quả hơn tính từ. Cơ chế đó chỉ nằm trong quiz[1].explanation.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph: thêm đoạn **Vì sao AI viết như loa phát thanh** (không có dữ kiện riêng thì nó trả câu dùng được cho mọi người) và đoạn **Vì sao mẫu thắng tính từ** (tính từ có nhiều cách hiểu, ba thư thật chỉ có một).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "AI bắt chước mẫu tốt hơn là làm theo tính từ.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi so mẫu thư với tính từ («chuyên nghiệp, thân thiện, chân thành») và lời nhắc vai («người bán hàng giỏi nhất»), nhưng thân bài chỉ nói trong flow «AI chỉ có thể bắt chước điều bạn đưa cho nó»; phần đối chiếu với tính từ chỉ có ở lời giải và summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Đưa đối chiếu mẫu-vs-tính từ vào sections[3] hoặc flow.steps[0].detail.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Kiểm tra lỗi chính tả, việc tai làm tốt hơn mắt",
+      "loai": "quiz",
+      "vi_sao": "Lời giải khẳng định «Lỗi chính tả mắt thường nhìn ra tốt hơn» như một sự thật, trong khi đọc to là cách soát lỗi phổ biến (bắt được từ thiếu, lặp). Nhiễu có phần đúng và lời giải bác nó bằng một khẳng định không có cơ sở trong bài.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một sai lầm rõ ràng hơn, hoặc sửa lời giải: đọc to có bắt được lỗi, nhưng mục đích bài dạy là nghe ra câu mình không bao giờ nói.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Đếm xem thư đủ 120 chữ chưa",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (luật 3); cùng loại với «Để AI học giọng đọc của bạn cho lần sau» và «Nhắc tên khách ngay câu đầu, đúng chỗ khách ghi» ở quiz[0]. Loại được ngay, câu hỏi còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ «Kiểm tra thư đã đủ lời xin lỗi để khách nguôi chưa».",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "Em gửi lại cho chị một cái mới, chị chụp giúp em tấm ảnh hộp bị móp nhé.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mẫu «nghe như người viết» hứa gửi cái mới trước khi có ảnh, trong khi aiLab ngay sau đặt chính sách «đổi cái mới nếu khách gửi ảnh trong 3 ngày» và bài dạy mọi lời hứa phải khớp chính sách. Mẫu tốt của bài vi phạm đúng luật bài dạy.",
+      "nguon": null,
+      "de_xuat": "Sửa thành «chị chụp giúp em ảnh cái bình vỡ, em đổi cái mới cho chị ngay khi nhận ảnh».",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "họ thấy mình chỉ là một dòng trong danh sách",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu lặp ở sections[1].rows[2][2] «Khách thấy mình chỉ là một dòng trong danh sách»; ví dụ «hoàn tiền trong 24 giờ» xuất hiện ở quiz[2], practicePrompt, aiLab và callout - bốn lần cùng một tình huống.",
+      "nguon": null,
+      "de_xuat": "Viết lại whyItMatters theo góc khác (chi phí của việc khách không trả lời), đổi ví dụ cam kết bịa ở quiz[2] sang một loại khác (phí ship, quà tặng).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba dấu hiệu giọng máy",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading và là nhãn; trực giác nằm trong feynman (bị gập vào «Học sâu hơn»), nên phần lớn người học đi thẳng từ lead sang danh sách ba dấu hiệu.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. «Giọng máy là câu dùng được cho mọi khách») và đưa trực giác loa nhà ga vào lead hoặc paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "thêm tên sự việc của anh",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm «tên sự việc» không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "Đổi thành «nhắc đúng việc của anh».",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab spotError dựng đúng ba loại lỗi bài dạy (câu sáo, dữ kiện bịa, cam kết ngoài chính sách) trên một thư thật.",
+  "giong_van": "Câu ngắn, tự nhiên, xưng hô em/chị đúng văn hoá chăm sóc khách; nhưng chỉ một heading nhãn và lặp ví dụ «24 giờ» nhiều lần."
+}

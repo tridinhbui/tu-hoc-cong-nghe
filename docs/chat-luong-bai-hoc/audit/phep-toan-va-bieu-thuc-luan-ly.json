@@ -1,0 +1,163 @@
+{
+  "slug": "phep-toan-va-bieu-thuc-luan-ly",
+  "id": 5,
+  "unit": "L001-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[13].nodes.a.text",
+      "quote": "Hôm sau một thành viên mua 100 nghìn vào ngày khuyến mãi, và biểu thức vẫn cho kết quả sai ở một ca khác.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ca được nêu không phải ca sai: thành viên, đơn 100, ngày khuyến mãi -> luật (T and F) or T = True, biểu thức của đồng nghiệp T or (F and T) = True; hai bên trùng nhau (đã chạy đủ 8 tổ hợp). Hai ca lệch thật là: thành viên, đơn nhỏ, ngày thường (luật False, mã True) và không phải thành viên, đơn nhỏ, ngày khuyến mãi (luật True, mã False). Người học tự tính lại - đúng kỹ năng bài dạy - sẽ thấy ví dụ minh hoạ sai. Bản EN (en:sections[13].nodes.a.text) dịch nguyên lỗi này.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ thành 'một thành viên mua 100 nghìn vào ngày thường và vẫn được giảm' (hoặc khách không phải thành viên mua 100 nghìn vào ngày khuyến mãi mà không được giảm); sửa cả bản EN.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Phép chia lấy dư dùng để làm gì?",
+      "loai": "su-pham",
+      "vi_sao": "Phép chia lấy dư chỉ xuất hiện trong một chú thích mã ('# chia lấy phần nguyên, lấy phần dư') và trong exercise; các công dụng (chẵn lẻ, chữ số cuối, xoay vòng) chỉ có trong lời giải quiz. Phần 'Phép toán' của tiêu đề gần như không được dạy trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn sau khối code về // và %, kèm một công dụng (n % 2 == 0 xét chẵn), trước khi tới exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Một dấu bằng và hai dấu bằng khác nhau thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code và exercise nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1); câu 1, 2, 3, 5 là định nghĩa. Một câu như 'True or False and False in ra gì?' sẽ kiểm đúng độ ưu tiên mà bài dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm câu đọc mã có rào ``` về độ ưu tiên and/or hoặc về 7 // 2, 7 % 2.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "nhiều ngôn ngữ chấp nhận cả hai cách viết trong câu điều kiện",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với C/JavaScript, nhưng Python - ngôn ngữ mọi đoạn mã của bài - báo SyntaxError với if x = 5:. Bài không nói điều này, trong khi application.secondary bảo người học thử viết nhầm một dấu bằng.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu: Python chặn lỗi này bằng SyntaxError, còn C và JavaScript thì im lặng chạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Dòng đầu là lý do dòng thứ hai in False. Chạy thử trước khi tin.",
+      "loai": "su-pham",
+      "vi_sao": "Đầu ra không hiện trên trang: dòng 1 in 0.30000000000000004 và dòng 4 in '3 1' (đã chạy) nhưng không có # → bên cạnh, nên người học không chạy thì không thấy lý do (chuẩn mục 4.2).",
+      "nguon": null,
+      "de_xuat": "Thêm # → 0.30000000000000004, # → False, # → True, # → 3 1 cạnh từng dòng print.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Đặt phép kiểm tra tồn tại ở vế đầu rồi mới dùng giá trị đó ở vế sau",
+      "loai": "su-pham",
+      "vi_sao": "Lối viết an toàn nhờ đánh giá tắt chỉ được tả bằng lời, không có dòng mã nào (ví dụ x is not None and x > 0), nên cơ chế 'vế sau không bao giờ chạy' không được cho thấy.",
+      "nguon": null,
+      "de_xuat": "Thêm hai dòng mã: một bản lỗi (None > 0 báo TypeError) và một bản có kiểm tra ở vế đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Phép và cần mọi vế đúng; phép hoặc chỉ cần một vế đúng.",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng nguyên văn keyTakeaways[1]; quiz[3].explanation chép lại comparison (năm phép so sánh, daDuTuoi, daCoGiayTo), quiz[2].explanation chép sections[6] (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại summary.formula thành công thức khác góc nhìn, ví dụ 'A or B and C = A or (B and C)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].title",
+      "quote": "Toàn bộ logic của chương trình dựng từ ba phép này",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói ba phép nhưng bảng có bốn dòng (thêm Đánh giá tắt, vốn không phải một phép ghép).",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề hoặc tách Đánh giá tắt ra khỏi bảng sang paragraph ngay sau.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ ba thì không ai thoả",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng (options[2]), nhưng dễ vỡ khi sửa thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Cách viết Hà Nội VÀ TP.HCM thì không ai thoả'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].code",
+      "ket_qua": "khop",
+      "ghi_chu": "In 0.30000000000000004 / False / True / 3 1; caption đúng."
+    },
+    {
+      "where": "sections[11].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 4.7 / 0 / 0 - trượt như yêu cầu."
+    },
+    {
+      "where": "sections[11].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput (4 / 7 / 5)."
+    },
+    {
+      "where": "sections[13].nodes.a.text",
+      "ket_qua": "lech",
+      "ghi_chu": "Bảng chân trị 8 tổ hợp: thành viên/100/khuyến mãi cho cùng True ở luật và mã; chỉ thành viên/100/ngày thường và không thành viên/100/khuyến mãi lệch."
+    },
+    {
+      "where": "sections[13].nodes.c.text",
+      "ket_qua": "khop",
+      "ghi_chu": "Không thành viên/600/ngày thường: cả luật và mã đều False, đúng như node c và b."
+    },
+    {
+      "where": "en:sections[4].code",
+      "ket_qua": "khop",
+      "ghi_chu": "Cùng đầu ra."
+    },
+    {
+      "where": "en:sections[11].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như yêu cầu."
+    },
+    {
+      "where": "en:sections[11].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Độ ưu tiên and/or được dạy qua một chuỗi liền mạch: phép tương tự nhân trước cộng, dòng feynman A or B and C, practicePrompt có dấu ngoặc và scenario bắt người học tự tính.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, có ví dụ đời thường (cổng rạp, bộ lọc bán hàng); nhưng nhiều lời giải quiz chép lại thân bài và tên biến lẫn camelCase (daDuTuoi) với snake_case của mã Python."
+}

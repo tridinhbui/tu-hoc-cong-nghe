@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "sua-anh-chup-dien-thoai-de-dung-duoc",
+    "where": "sections[8].segments[4].text",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đề aiLab nêu rõ tiêu chí đánh dấu: 'những chỗ AI báo đã làm nhưng thực ra thay đổi sản phẩm hoặc không đúng thật'. Thay nền sàn kho bằng nền trắng không đổi sản phẩm và không sai sự thật; xoay thẳng vài độ cũng vậy. Thân bài còn liệt kê thay nền là cách sửa hợp lệ (sections[5]: 'Nền rối: nhờ xoá nền hoặc thay nền trơn, giữ nguyên hình sản phẩm') và sections[1] lấy 'xoay thẳng' làm ví dụ yêu cầu đúng. Bông sen bị đánh lỗi vì nó thêm vật vào ảnh hàng, 'dễ gây hiểu nhầm về phần đi kèm', tức là đổi cách thể hiện sản phẩm, chứ không chỉ vì không được yêu cầu. Lời buộc đọc tiêu chí là 'thay đổi không được yêu cầu', trong khi đề không nói vậy. Đề cũng không liệt kê đủ mọi yêu cầu (lỗi xanh lá dựa vào 'Bạn yêu cầu giữ màu hộp', câu này không có trong đề), nên đề không có nghĩa là chỉ yêu cầu làm sáng. Phần có thật chỉ là cách viết: đề chỉ nói 'làm sáng', còn lý do của segment bông sen mở đầu bằng 'Bạn không yêu cầu thêm vật', nên có thể gây hiểu lầm nhẹ.",
+    "bang_chung": "task: 'Đánh dấu những chỗ AI báo đã làm nhưng thực ra thay đổi sản phẩm hoặc không đúng thật.' sections[5].items[2]: 'Nền rối: nhờ xoá nền hoặc thay nền trơn, giữ nguyên hình sản phẩm.' Segment [1] ghi lý do là 'Bạn yêu cầu giữ màu hộp', câu này không có trong task, nên task không phải danh sách đầy đủ các yêu cầu."
+  },
+  {
+    "slug": "sua-anh-chup-dien-thoai-de-dung-duoc",
+    "where": "quiz[2].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi chọn một đáp án tốt nhất về 'dấu hiệu' AI đã vẽ thêm. Đổi sàn kho thành nền trắng trơn là xoá nền rồi tô một màu, không phải vẽ thêm nội dung vào sản phẩm. Thay đổi này cũng hiện rõ trên toàn ảnh, nên khó gọi là 'dấu hiệu' cần suy ra. Ngược lại, chữ nhỏ thành nét lạ, không đọc được là dấu vết điển hình của việc AI đoán và vẽ lại, đúng như sections[3] dạy ('chữ mờ được \"đoán\" là nét gì'). Thân bài coi thay nền trơn là việc người dùng chủ động nhờ (sections[5]). Phương án 0 vì vậy kém hẳn phương án 3 và không cạnh tranh được làm đáp án đúng. Có thể sửa thân câu cho chặt hơn, ví dụ thêm 'mà bạn không yêu cầu', nhưng câu hiện tại không bị chấm sai.",
+    "bang_chung": "sections[3]: 'Vùng tối được \"đoán\" là màu gì, chữ mờ được \"đoán\" là nét gì.' sections[5]: 'thay nền trơn' là một việc hợp lệ cần nhờ. explanation quiz[2]: 'Làm sáng, cắt khung và đổi nền là những việc bạn yêu cầu.'"
+  },
+  {
+    "slug": "nhan-ra-anh-do-ai-tao-dau-hieu-co-ban",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'một nguồn sáng thì bóng của mọi vật đều cùng hướng' chỉ gần đúng với nguồn sáng ở rất xa (mặt trời), và chỉ trong không gian 3D. Với đèn trong nhà, tức một nguồn điểm, bóng toả ra theo hướng tia từ nguồn: hai vật ở hai phía của đèn có bóng ngược chiều nhau dù chỉ có một nguồn sáng. Với mặt trời, bóng song song trong 3D nhưng trên ảnh có phối cảnh thì hội tụ về điểm tụ, nên không cùng hướng trên mặt ảnh. Phép kiểm đúng trong giám định ảnh là các đường nối đỉnh bóng với đỉnh vật phải đồng quy về một điểm (hình chiếu của nguồn sáng), chứ không phải cùng hướng. Lỗi này ảnh hưởng thật tới cách làm của bài: tình huống ở sections[8] lấy chính 'một cây cột có bóng hướng ngược lại với các vật khác' trong một kho hàng (thường có đèn trần) làm tín hiệu đáng ngờ, trong khi đèn trần hoàn toàn tạo ra bóng ngược chiều như vậy. Đáp án đúng quiz[4].options[2] ('nhất quán một hướng với một nguồn sáng') cũng diễn đạt theo cách đó. Mức độ là Medium chứ không phải High: bài nhiều lần nói tín hiệu 'chỉ để nghi ngờ, không đủ để kết luận' (sections[5]), và hướng xử lý vẫn là xin ảnh gốc, không buộc tội. Vì vậy hậu quả là người học nghi oan rồi đi kiểm thêm, chứ không đi tới kết luận sai.",
+    "bang_chung": "Chạy Python với đèn điểm L=(0,0,3), vật A đỉnh (-1,0,1) và cột B đỉnh (1,0,1). Kết quả: đỉnh bóng A ở x=-1.5 (hướng -0.5), đỉnh bóng B ở x=+1.5 (hướng +0.5). Một nguồn sáng nhưng hai bóng ngược chiều. Nguồn chuyên môn: Hany Farid, 'Photo Forensics' (MIT Press, 2016), chương về bóng đổ: các đường bóng đồng quy về hình chiếu của nguồn sáng."
+  },
+  {
+    "slug": "nhan-ra-anh-do-ai-tao-dau-hieu-co-ban",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án đúng (options[1]: xin ảnh gốc, giờ chụp, đối chiếu nguồn khác) vẫn đúng là cách tốt nhất. Hỏi công cụ tạo ảnh chỉ trả lời được cho ảnh của chính hãng đó, và không thấy thuỷ vân thì không chứng minh được ảnh là thật. Phần có vấn đề là lý do dùng để bác phương án 3. 'Không lưu lại ảnh' không phải lý do quyết định, vì việc tự nhận diện ảnh dựa vào thuỷ vân ẩn và siêu dữ liệu nguồn gốc gắn trong ảnh, không cần lưu ảnh. Theo hiểu biết của tôi, Google đã cho tải ảnh lên ứng dụng Gemini để hỏi ảnh có do AI của Google tạo không (kiểm SynthID, công bố khoảng tháng 11/2025), và OpenAI gắn Content Credentials (C2PA) vào ảnh tạo bằng DALL·E/ChatGPT từ năm 2024. Câu lý do vì vậy gây hiểu lầm hoặc đã lỗi thời. Đây chỉ là lý do phụ trong lời giải, không làm đổi đáp án, nên mức đúng là Low chứ không phải High. Việc bài không dạy cách kiểm thuỷ vân/C2PA là thiếu phạm vi, không phải lỗi sai.",
+    "bang_chung": "Không tra cứu trực tuyến được trong lượt này (đã hết hạn mức tìm kiếm web), nên không kèm URL để tránh bịa đường dẫn. Dựa vào kiến thức: Google công bố xác minh ảnh SynthID trong ứng dụng Gemini (11/2025); OpenAI thêm siêu dữ liệu C2PA vào ảnh DALL·E 3 (02/2024). Lập luận trong bài: 'Công cụ tạo ảnh không lưu lại ảnh nào là của bạn hỏi', trong khi cơ chế nhận diện nằm trong chính tệp ảnh."
+  }
+]

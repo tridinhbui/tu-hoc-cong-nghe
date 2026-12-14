@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh",
+    "where": "sections[10].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: expectedOutput chỉ in tên ca và PASS/FAIL, không in đầu vào hay giá trị mong đợi, nên grader không phân biệt được ca 'dung nguong' khoá 600 (đúng đề) với ca khoá 0 (theo đầu ra của hàm lỗi). Thêm ca với mong=0 vào starter và giữ nguyên '>' thì đầu ra trùng khớp từng ký tự với expectedOutput. Vi phạm quy tắc 2 phần Code blocks (đầu ra phải phụ thuộc vào việc làm). Hạ xuống Medium vì để lách người học phải cố tình ghi trái với con số 600 mà đề nêu rõ; người làm theo đề với 600 vẫn buộc phải sửa '>' thành '>='. Cách sửa: in thêm giá trị ra/mong trong mỗi dòng PASS (vd 'dung nguong: PASS (600)').",
+    "bang_chung": "Đã chạy starter + (\"dung nguong\", [300, 100, 300], 300, 0), giữ 'd > nguong': in 'rong: PASS ... dung nguong: PASS\\n5 / 5 dat', trùng hệt expectedOutput. Với '>' thì tong_don_lon([300,100,300],300)=0."
+  },
+  {
+    "slug": "kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi đặt hiện tượng làm giả thiết ('Ô công thức tổng hiện lỗi khi dòng để trống') chứ không khẳng định SUM của Excel báo lỗi với ô trống. 'Công thức tổng' ở đây là công thức tự viết; ô trống làm công thức ra lỗi là chuyện có thật trong nhiều dạng (tra cứu mã hàng chưa có phát sinh ra #N/A, chuỗi rỗng \"\" cộng bằng + ra #VALUE!, chia cho số đếm bằng 0 ra #DIV/0!) - realWorldExample về mã hàng mới chưa phát sinh khớp đúng ca tra cứu. Với giả thiết đó, đáp án khoá 'công thức chưa xử lý ca rỗng' là đúng và các phương án nhiễu đều sai. Bài cũng không chỉ dạy chờ 'hiện lỗi': flow ở sections[5] dạy ghi trước kết quả mong đợi rồi đối chiếu ('Ca nào lệch thì đó là chỗ còn lỗi'), tức là bắt cả lỗi sai lặng lẽ, và bài tập sections[10] chính là một ca sai lặng lẽ (ra 0 thay vì 600, không báo lỗi). Không mâu thuẫn với bài cong-thuc-chay-dung-nhung-ket-qua-sai-dong-cuoi-bi-bo-qua: bài đó nói ô trống trong vùng được bỏ qua khi CỘNG BẰNG SUM, bài này không khẳng định ngược lại. Phần còn lại hợp lý: việc cả câu mở đầu, scenario và ví dụ thực tế đều chọn kịch bản 'hiện lỗi' có thể thêm một câu nhắc rằng ca rỗng hay cho kết quả sai mà không báo - mức Low, gợi ý biên tập chứ không phải lỗi kiến thức.",
+    "bang_chung": "https://support.microsoft.com/en-us/office/sum-function-043e1c7d-7726-4e80-8f32-07b23e057f89 - \"SUM will ignore text values and give you the sum\" (chỉ nói về SUM, không về công thức tự viết). Lesson sections[5].steps[2].detail: 'Ca nào lệch thì đó là chỗ còn lỗi.' Bài kia: 'Các ô trống trong vùng được bỏ qua khi cộng, nên không gây lỗi.'"
+  }
+]

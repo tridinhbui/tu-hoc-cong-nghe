@@ -1,0 +1,127 @@
+{
+  "slug": "lam-sach-du-lieu-va-cai-gia-cua-du-lieu-ban",
+  "id": 1493,
+  "unit": "L065-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 2
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Rằng bảng dữ liệu đã được sao lưu sang một tệp riêng trước khi thực hiện thao tác xóa",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: kiểm tra đã có bản sao lưu trước một thao tác xoá là việc một người hiểu bài bảo vệ được (chính quiz[3] dạy không sửa trực tiếp dữ liệu gốc), và lời giải bản EN còn tự nhận 'a backup is sensible housekeeping'. Câu hỏi 'cần kiểm tra điều gì' không giới hạn vào nguyên nhân.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật về nguyên nhân trùng, ví dụ 'Rằng các dòng trùng có cùng giá trị ở mọi cột, nên chắc chắn là nhập liệu hai lần', hoặc hỏi rõ 'điều gì quyết định có nên xoá'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "hai cụm cách nhau đúng một nghìn lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Callout lấy ví dụ tỷ lệ 0,15 với 15 (cách nhau 100 lần) rồi nói dấu hiệu là hai cụm 'cách nhau đúng một nghìn lần' — chỉ đúng với đồng/nghìn đồng; người học tìm cụm ×1000 sẽ bỏ sót trường hợp phần trăm mà chính bài tập dạy.",
+      "nguon": null,
+      "de_xuat": "Viết 'cách nhau đúng một hệ số tròn như 100 hay 1000'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "sẽ vượt qua mọi kiểm tra tự động",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai callout nói sai đơn vị vượt qua mọi kiểm tra tự động và 'cách phát hiện duy nhất là nhìn phân bố', nhưng bài tập ngay sau đó bắt lỗi bằng một kiểm tra khoảng giá trị tự động (v > 1) — lời và mã mâu thuẫn; kiểm tra miền giá trị là cách chuẩn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'vượt qua kiểm tra kiểu' và nói thêm kiểm tra miền giá trị theo nghiệp vụ (tỷ suất phải trong 0–1) là cách tự động hoá phát hiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Sai đơn vị là dạng bẩn khó thấy nhất",
+      "loai": "bien-tap",
+      "vi_sao": "sections[7] lặp gần nguyên văn callout sections[3] ('Sai đơn vị: dạng bẩn khó thấy nhất', cùng ví dụ đồng/nghìn đồng và 0,15/15) — một khối dư hiện ngay trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Gộp thành một callout (giữ bản sections[7] đầy đủ hơn) và thay sections[3] bằng một paragraph về trùng hoặc ngoại lai để không đổi vị trí các khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].rows[0][2]",
+      "quote": "trung bình lệch về giữa",
+      "loai": "ky-thuat",
+      "vi_sao": "Mất cả hai đầu dải thu nhập chủ yếu làm co độ phân tán; trung bình dịch theo phía đuôi nào nặng hơn (với thu nhập lệch phải là dịch xuống), không phải 'lệch về giữa'. Đồng thời paragraph và feynman nói cả người rất giàu lẫn rất nghèo bỏ trống, còn câu mở đầu, realWorldExample và quiz[4] nói chỉ nhóm thu nhập cao — hai cơ chế khác nhau cho cùng một ví dụ.",
+      "nguon": null,
+      "de_xuat": "Chọn một kịch bản (nhóm thu nhập cao bỏ trống) xuyên suốt bài, và viết 'trung bình bị kéo xuống, độ phân tán co lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].concepts[0].en",
+      "quote": "Giả định thiếu hoàn toàn ngẫu nhiên",
+      "loai": "bien-tap",
+      "vi_sao": "Trường en của conceptTable (chỗ hiển thị thuật ngữ gốc) chứa câu tiếng Việt ở cả ba dòng; thuật ngữ chuẩn MCAR/MAR/MNAR và 'missing completely at random' không xuất hiện ở đâu trong bài tiếng Việt.",
+      "nguon": null,
+      "de_xuat": "Đặt en là 'Listwise deletion — MCAR', 'Mean/median imputation', 'Missing indicator', chuyển câu giả định vào def.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Thiếu, trùng, sai kiểu, sai đơn vị: bốn dạng bẩn",
+      "loai": "bien-tap",
+      "vi_sao": "Subtitle liệt kê bốn dạng gồm 'sai đơn vị', còn conceptTable và diagram có bốn dạng gồm 'ngoại lai' — người đọc gặp hai danh sách bốn dạng khác nhau.",
+      "nguon": null,
+      "de_xuat": "Viết 'năm dạng bẩn' hoặc đồng bộ danh sách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Cột tỷ suất trộn hai đơn vị",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise Python) nhưng không câu quiz nào đọc mã hay dự đoán đầu ra; ngưỡng v > 1 cũng không nói giới hạn (tỷ suất thật 0,5% ghi dạng 0.5 sẽ bị bỏ sót).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: starter in trung bình bao nhiêu và vì sao không báo lỗi; nêu giới hạn của ngưỡng trong hint hoặc explanation.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Đã chuẩn hoá: 0 dòng\\nTrung bình: 973.7%', trượt như thiết kế."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Đã chuẩn hoá: 3 dòng\\nTrung bình: 16.7%' đúng expectedOutput (tổng 1.00/6)."
+    },
+    {
+      "where": "en:sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Bản EN dịch cả solution và expectedOutput theo cặp; in 'Normalised: 3 rows\\nAverage: 16.7%' khớp, starter trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phần dữ liệu thiếu giải thích được vì sao mỗi cách xử lý là một giả định (xoá = MCAR, điền trung bình = co phương sai, cột đánh dấu = giữ tín hiệu) và quiz hỏi hệ quả chứ không hỏi định nghĩa.",
+  "giong_van": "Giọng tự nhiên, có heading dạng mệnh đề, nhưng một callout bị lặp gần nguyên văn và ví dụ thu nhập đổi cơ chế giữa các khối."
+}

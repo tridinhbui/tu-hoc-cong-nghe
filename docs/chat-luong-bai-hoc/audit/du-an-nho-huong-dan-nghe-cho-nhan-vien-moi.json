@@ -1,0 +1,111 @@
+{
+  "slug": "du-an-nho-huong-dan-nghe-cho-nhan-vien-moi",
+  "id": 2354,
+  "unit": "L117-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].lines[1]",
+      "quote": "Bài sau: họp xong, giữ hay xoá bản ghi thế nào cho đúng.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài kế tiếp (Bài 16, giong-noi-cua-nguoi-that-khong-tao-khong-nhai) dạy về đồng ý khi dùng giọng người thật; chủ đề lưu/xoá bản ghi là Bài 17 (luu-tru-ghi-am-ai-giu-bao-lau-ai-duoc-nghe).",
+      "nguon": null,
+      "de_xuat": "Sửa thành: 'Bài sau: giọng của người thật - không tạo, không nhại khi chưa được đồng ý.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "Chào bạn, chào mừng bạn đến với công ty. Hôm nay bạn có ba việc.",
+      "loai": "bien-tap",
+      "vi_sao": "Kết quả 'tốt' của aiLab chỉ khoảng 57 chữ (chưa tới nửa phút đọc), trong khi phương án đúng của chính khối này và cả bài yêu cầu 'Khoảng 280 chữ'; ví dụ mẫu mâu thuẫn với con số bài dạy.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ đây là đoạn mở đầu được rút gọn, hoặc viết bản mẫu đủ độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Từ ý tới bản nghe trong bốn bước",
+      "loai": "bien-tap",
+      "vi_sao": "Heading nói bốn bước nhưng flow ngay dưới có năm bước (chọn ý, viết, sửa, tạo-nghe, người phụ trách duyệt).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'năm bước', hoặc viết heading dạng mệnh đề như 'Lỗi chặn được ở văn bản rẻ hơn lỗi chặn ở bản nghe'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Viết kịch bản 250-300 chữ, câu ngắn",
+      "loai": "bien-tap",
+      "vi_sao": "Con số độ dài dao động 250 / 250-300 / 280 giữa diagram, realWorldExample, application và flow, khiến người học không rõ mốc nào là mốc bài dạy.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một mốc (280 chữ ở 140 chữ/phút) và nói rõ là ước lượng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Mỗi bước có một lỗi hay gặp, và bài này chỉ cách chặn nó.",
+      "loai": "su-pham",
+      "vi_sao": "Bài hứa chỉ lỗi hay gặp của mỗi bước nhưng thân bài chỉ liệt kê bước; không giải thích vì sao sửa ở văn bản rẻ hơn sửa ở bản nghe, vì sao 3-5 ý (giới hạn trí nhớ khi nghe), cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau flow: mỗi bước một lỗi cụ thể và vì sao bước sau không bắt được nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Mỗi ý là một việc làm được: nhận thẻ ở đâu, gặp ai, cài gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền comparison mà không có đoạn nối (hai khối liệt kê liền nhau), và list lặp ý của flow (giọng AI, nơi hỏi người thật); cả bài chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề và paragraph nối giữa list và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Càng nhiều càng tốt, tới hết mọi quy định của công ty",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của câu này (hết mọi quy định, một ý chung chung, mười ý trở lên) đều là thái cực dễ loại, nên câu chỉ đo được việc đọc lướt; tương tự 'Không ai cần xem' ở quiz[3] và 'Không cần nói gì' ở quiz[4].",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Bảy ý, vì hai phút đủ để đọc bảy câu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Bản hướng dẫn tốt là bản ngắn, đã nghe thử và đã có người thật xác nhận.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng với feynman.oneLiner ('Bản hướng dẫn âm thanh tốt là bản ngắn, rõ, và đã có người nghe thử') và summary.keyIdea; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, vd. vì sao người phụ trách duyệt là bước không thay được bằng nghe kỹ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Dự án gắn với việc thật, có phép tính độ dài kịch bản với nhiễu mang đúng phép tính sai, và kịch bản phát hành phân biệt lỗi phát âm với lỗi quy trình.",
+  "giong_van": "Rõ và tự nhiên nhưng mang tính danh sách kiểm, ý 'ngắn, nghe thử, người phụ trách duyệt, ghi giọng AI' lặp ở gần mọi trường."
+}

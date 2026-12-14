@@ -1,0 +1,106 @@
+{
+  "slug": "freelancer-du-an-nho-trang-portfolio-ba-du-an",
+  "id": 2234,
+  "unit": "L105-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.bad1.text",
+      "quote": "đoạn đó có câu không có trong ghi chú",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn dẫn tới nhánh này là bỏ qua bước nhờ người đọc thử, nhưng hậu quả lại là một câu không có nguồn - lỗi mà người đọc thử không thể bắt được (họ không có ghi chú của bạn) và theo flow sections[4] thuộc bước 'Soát nguồn' trước đó. Hậu quả không đi ra từ quyết định, nên tình huống dạy sai mối nhân quả.",
+      "nguon": null,
+      "de_xuat": "Đổi hậu quả thành điều người đọc thử bắt được: khách mới đọc đoạn hai không hiểu bạn làm gì và hỏi lại, hoặc bỏ đi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Chọn ba dự án khác nhau nhất, mỗi dự án một đoạn kể rõ",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài khẳng định 'khác nhau nhất' là tiêu chí chọn (openingOptions, quiz[0], keyTakeaways[0]) mà không nêu điều kiện: khi nhắm một loại khách cụ thể, ba dự án gần với việc khách đó cần thường thuyết phục hơn ba dự án đa dạng. Quá đơn giản hoá không báo trước, và bài không giải thích vì sao ba lại tốt hơn mười ngoài câu khẳng định 'Ba việc chọn tốt còn hơn mười việc rải rác'.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: chọn theo loại việc khách mục tiêu cần; đa dạng khi chưa có ngách. Giải thích cơ chế (người xem dành vài chục giây, đoạn kể cho thấy cách nghĩ).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Ba dự án có ảnh đẹp nhất bất kể bạn nhớ gì về chúng vì trông chuyên nghiệp hơn hẳn",
+      "loai": "quiz",
+      "vi_sao": "Mệnh đề 'vì trông chuyên nghiệp hơn hẳn' được độn vào cho dài, không phải phần của sai lầm; tương tự quiz[3].options[0] 'cho đỡ phải chờ đợi lâu'. Phương án đọc lủng củng và bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Bỏ mệnh đề độn, kéo dài bằng chính lập luận sai (vd. 'vì người xem lướt ảnh trước khi đọc chữ').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[1]",
+      "quote": "Bước 2 - Viết đoạn nháp từ ghi chú, soát nguồn.",
+      "loai": "bien-tap",
+      "vi_sao": "List sections[9] chép lại các bước của flow sections[4], rồi đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối). Toàn bộ khuôn bài (lead, feynman, một heading, paragraph, flow, aiLab, comparison, callout, scenario, list 'Bước 1-4', closing) trùng y bài 2233 và 2230 của cùng chặng.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng nội dung mới cho bài dự án: một mẫu trang hoàn chỉnh ba đoạn, hoặc tiêu chí 'xong' của trang.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: nhiều dự án, ít chuyện",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ có một heading cho cả bài; không có heading/đoạn nào dạy cách viết một đoạn kể tốt (vấn đề, cách làm, kết quả) bằng một ví dụ trước-sau trong thân bài - phần đó chỉ có trong realWorldExample và aiLab. Với bài 'dự án nhỏ', người học không thấy một trang mẫu hoàn chỉnh.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và một ví dụ đoạn kể trước/sau khi người đọc thử góp ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Đây là bài ghép: bạn đã biết cách kể một dự án, xin đánh giá và gom số liệu.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng câu mở whyItMatters ('Bạn đã học cách kể một dự án, xin đánh giá, và gom số liệu. Giờ ghép lại'); hai trường đứng cạnh nhau trên giao diện nói cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thêm góc nhìn mới, vd. thứ người xem portfolio thật sự làm trong 30 giây đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Mỗi đoạn kể dự án nên dài khoảng bao nhiêu?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi nhớ con số; mức 'bốn năm câu' mà explanation dựa vào chỉ xuất hiện ở realWorldExample, application và aiLab ('Bốn câu'), không ở paragraph nào của thân bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu chẩn đoán: đưa một đoạn kể cụ thể và hỏi phần nào thiếu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã; aiLab đọc tay: mỗi phần có đúng một lựa chọn good, responses khớp requires."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Callout về cách hỏi người đọc thử ('bạn nghĩ tôi làm gì trong dự án này?') là lời khuyên cụ thể, dùng được ngay.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng khuôn bài lặp nguyên xi các bài cùng chặng và vài phương án quiz bị độn mệnh đề vô nghĩa."
+}

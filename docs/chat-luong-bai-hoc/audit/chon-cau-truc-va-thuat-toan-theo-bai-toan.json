@@ -1,0 +1,159 @@
+{
+  "slug": "chon-cau-truc-va-thuat-toan-theo-bai-toan",
+  "id": 261,
+  "unit": "L020-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Mảng đã sắp xếp, vì nó cho duyệt theo thứ tự và tìm nhị phân theo khoá",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi chỉ nói cần tra theo khoá và duyệt theo thứ tự, không nói gì về chèn thường xuyên. Với điều kiện đó mảng đã sắp xếp cho tìm nhị phân O(log n) và duyệt có thứ tự O(n), không kém cây; chính lời giải thừa nhận \"Mảng đã sắp xếp là lựa chọn tốt nếu dữ liệu ít thay đổi\" và chỉ loại nó bằng một điều kiện (chèn thường xuyên) mà câu hỏi không đặt ra. Người hiểu bài - nhất là lời nhắc \"câu trả lời thường là cái có sẵn\" của chính bài - bảo vệ được phương án này: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện vào câu hỏi, ví dụ \"dữ liệu được thêm và xoá liên tục\", để chi phí chèn tuyến tính của mảng đã sắp xếp thành lý do loại nó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Để cài lại được chúng khi ngôn ngữ bạn dùng không có sẵn cấu trúc cần thiết",
+      "loai": "dap-an",
+      "vi_sao": "Đây là một lý do có thật, không phải sai lầm: JavaScript - ngôn ngữ của chính bài tập trong bài - không có đống/hàng đợi ưu tiên dựng sẵn, nên người muốn dùng đống ở đó phải biết nó đủ để tự cài. Câu hỏi \"Vì sao đáng biết...\" không giới hạn ở \"lý do chính\", và lời giải không bác bỏ phương án này (cũng không bác bỏ phương án phỏng vấn). Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Bài này cho rằng lý do chính là gì?\" hoặc thay nhiễu bằng một hiểu lầm thật, ví dụ \"Để mỗi bài toán đều dùng cấu trúc chuyên biệt thay cho mảng\"; và cho lời giải nói vì sao các phương án kia không phải lý do chính.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Mảng đã sắp xếp, vì phần tử cực trị luôn nằm ở một đầu cố định của mảng",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi chỉ nói \"liên tục lấy ra phần tử có mức ưu tiên cao nhất\", không nói phần tử mới được thêm vào trong lúc đó. Nếu tập cố định, sắp xếp một lần rồi lấy dần từ cuối mảng là O(1) mỗi lần và tốt hơn đống. Lời giải loại phương án này bằng chi phí chèn, một thao tác câu hỏi không nhắc tới. Ít nghiêm trọng hơn quiz[1] vì \"hàng đợi ưu tiên\" ngầm hiểu có chèn.",
+      "nguon": null,
+      "de_xuat": "Viết rõ trong câu hỏi: \"phần tử mới đến liên tục, và bạn liên tục lấy ra phần tử có mức ưu tiên cao nhất\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "Với hai mươi phần tử, duyệt tuyến tính một mảng thường nhanh hơn dựng bảng băm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã đo: với 20 phần tử, một lần tra trong set nhanh hơn duyệt list ở cả Python (khoảng 11 ns so với 54 ns) và JavaScript (Set.has khoảng 30 ms so với Array.includes 77 ms trên 10 triệu lần). Câu chỉ đúng khi tính cả chi phí dựng bảng cho vài lần tra, hoặc ở ngôn ngữ biên dịch với khoá nhỏ nằm gọn trong cache. Viết như một quy luật chung (lặp lại ở quiz[2].explanation) dễ khiến người học chọn mảng vì tin nó nhanh hơn, trong khi lý do đúng ở n nhỏ là cả hai đều đủ nhanh nên chọn cái đơn giản.",
+      "nguon": null,
+      "de_xuat": "Nói rõ điều kiện: \"nếu chỉ tra vài lần thì chi phí dựng bảng băm lớn hơn lợi ích\"; và đổi luận điểm chính thành \"ở n nhỏ mọi cấu trúc đều đủ nhanh, nên chọn cái dễ đọc - đo mới biết cái nào nhanh hơn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "Đánh dấu người dùng có từ 3 lần đăng nhập trở lên trong cửa sổ bất kỳ dài 60 giây (tính cả hai đầu).",
+      "loai": "ma",
+      "vi_sao": "Dữ liệu không có cặp mốc nào cách nhau đúng 60 giây (gần nhất là chi 300 và 365, cách 65), nên điều kiện \"tính cả hai đầu\" không được kiểm: đổi `q[0] < t - 60` thành `q[0] <= t - 60` vẫn in \"an\". Bài tập cũng không có trường `explanation` nói vì sao mã khởi đầu sai (chuẩn mục 5), và đề bài không yêu cầu người học áp bốn câu hỏi của bài - nó là bài cửa sổ trượt rời khỏi mạch quy trình chọn. Lời giải dùng `q.shift()` trên mảng làm hàng đợi, tốn tuyến tính mỗi lần - một chi tiết đáng nói ra trong bài dạy chọn cấu trúc.",
+      "nguon": null,
+      "de_xuat": "Thêm một người dùng có ba mốc cách nhau đúng 60 giây (ví dụ 500, 530, 560) để phân biệt < với <=; thêm `explanation` nối bài tập với câu 1 (thao tác nhiều nhất: thêm mốc và bỏ mốc cũ ở đầu -> hàng đợi theo từng người).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Bước cuối trong quy trình bốn câu hỏi là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (khối exercise) nhưng không câu quiz nào đọc mã, dự đoán đầu ra hay tìm lỗi (chuẩn mục 5.1); hai trong năm câu (quiz[3], quiz[4]) chỉ hỏi nhớ lại câu chữ của bài. Không câu nào bắt người học tự áp bốn câu hỏi vào một bài toán mới ngoài các cặp đã có sẵn trong conceptTable.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[3] bằng một câu chẩn đoán mới (vd. hệ thống cần lịch sử hoàn tác và kiểm tra trùng cùng lúc - chọn gì), hoặc một câu đọc mã hỏi đoạn `while (q[0] < t - 60) q.shift()` in ra gì với một bộ mốc cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].title",
+      "quote": "Từ thao tác chính tới cấu trúc",
+      "loai": "su-pham",
+      "vi_sao": "Bài gần như lặp lại bài 250 (chon-cau-truc-cho-bai-toan-that): cùng quy trình bắt đầu từ thao tác nhiều nhất, cùng bảng tra thao tác -> cấu trúc, cùng ví dụ top mười bằng đống, cùng lời nhắc n nhỏ. Bài không nói nó thêm gì so với bài 250 ngoài câu \"đo rồi dừng\", nên phần lớn bài là ôn lại mà không gọi là ôn lại.",
+      "nguon": null,
+      "de_xuat": "Nói rõ ở lead rằng đây là bài ôn/tổng hợp, và dùng chỗ trống cho phần bài 250 chưa có: các tình huống quy trình cho câu trả lời sai (dữ liệu bị sửa/xoá khiến đống top mười hỏng, ghép hai cấu trúc), hoặc độ phức tạp cụ thể của từng dòng trong bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Hai lời nhắc dễ quên",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn (\"Vài cặp bài toán - lời giải\", \"Hai lời nhắc dễ quên\") chứ không phải mệnh đề; đọc riêng các heading không ra dàn ý. Toàn bài chỉ có một khối paragraph; phần thân là chuỗi list -> callout -> conceptTable -> comparison, mỗi định nghĩa trong conceptTable một câu không có độ phức tạp hay lý do, nên cơ chế \"vì sao cấu trúc này rẻ ở thao tác đó\" chỉ được nêu chứ không giải thích.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. \"Thao tác nhiều nhất loại được gần hết lựa chọn\", \"Ở n nhỏ, hằng số thắng bảng độ phức tạp\"); làm giàu def trong conceptTable bằng chi phí thao tác chính và lý do.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Bốn câu hỏi này vẫn dùng được sau khi bạn quên hết tên thuật toán",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"vẫn dùng được sau khi quên hết tên\" xuất hiện ở subtitle, whyItMatters và closing; whyItMatters và lead nói gần như cùng câu \"biết mười... mà không có quy trình thì mỗi lần gặp bài toán mới bạn lại đoán\"; realWorldExample lặp lại sections[8] và quiz[4]. realWorldExample không phải ví dụ thật (company là \"Câu trả lời thường là cái có sẵn\").",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới (vd. giới hạn của quy trình), và thay realWorldExample bằng một trường hợp thật cụ thể (vd. hàng đợi ưu tiên trong bộ lập lịch, heapq.nlargest cho top-k).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].concepts[2].en",
+      "quote": "priority queue",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ \"heap\" không xuất hiện ở đâu trong bài; \"đống\" đứng một mình suốt bài, còn trường en của dòng đống ghi \"priority queue\" (là kiểu dữ liệu trừu tượng, không phải cấu trúc). Người học tra tài liệu hay thư viện (heapq) sẽ không nối được hai từ.",
+      "nguon": null,
+      "de_xuat": "Ghi \"đống (heap)\" ở lần đầu, và để en là \"heap / priority queue\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in \"an,binh,chi\", khác expectedOutput \"an\" - mã khởi đầu trượt đúng như thiết kế; không ngưỡng đếm tổng nào (an 3, binh 3, chi 4) cho riêng \"an\", nên không qua bằng sửa vặt."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in \"an\", khớp expectedOutput."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Thăm dò: đổi < thành <= vẫn in \"an\"; cửa sổ 65 giây trở lên mới thêm chi - biên \"tính cả hai đầu\" không được kiểm."
+    },
+    {
+      "where": "sections[7].left.text",
+      "ket_qua": "lech",
+      "ghi_chu": "Đo n=20: Python `13 in list` ~54 ns, `13 in set` ~11 ns, dựng set ~180 ns; JS Array.includes 77 ms vs Set.has 30 ms trên 1e7 lần. Tra trong bảng băm nhanh hơn kể cả ở n=20; chỉ thua khi tính chi phí dựng cho vài lần tra."
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "log2(1.000.000) = 19,93 ≈ hai mươi bước, đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối flow áp đủ bốn câu hỏi vào bài toán top mười đơn hàng, kể cả bước 4 thừa nhận sắp xếp một lần có thể đã đủ, và scenario đi đúng nhánh đống nhỏ nhất cỡ mười với lý do chính xác.",
+  "giong_van": "Câu ngắn, tự nhiên, có chất giọng người giải thích (\"công việc không có người trả tiền\"), nhưng thân bài là chuỗi khối liệt kê với heading dạng nhãn và chỉ một đoạn văn xuôi."
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "slide-day-chu-cach-bo-bot-cho-nguoi-nghe",
+  "id": 2327,
+  "unit": "L114-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].segments[1].error",
+      "quote": "Bản gốc chỉ có 45 trên 60, tức ba phần tư, không phải toàn bộ. AI làm câu mạnh hơn sự thật.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu bị đánh dấu là 'Phần lớn nhân viên đã hoàn thành toàn bộ khoá học.' Ba phần tư đúng là 'phần lớn' (chính realWorldExample dùng 'phần lớn' như cách nói trung tính), nên lời giải chỉ sai chỗ. Lỗi thật của câu là đổi đơn vị: bản gốc đếm 45 trên 60 khoá học, câu AI nói về nhân viên và 'toàn bộ khoá học'. Người học đọc lời giải sẽ học rằng 'phần lớn' là thổi phồng với 75%.",
+      "nguon": null,
+      "de_xuat": "Sửa error: 'Bản gốc đếm khoá học, không đếm người: 45 trên 60 khoá học không cho biết bao nhiêu nhân viên đã học hết. AI đổi đơn vị và thêm chữ toàn bộ.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "hỏi lại AI không có bản gốc để so, nó có thể vẫn giữ nguyên",
+      "loai": "ky-thuat",
+      "vi_sao": "Người học vừa đưa bản gốc cho AI để rút gọn, nên trong cùng cuộc trò chuyện AI có bản gốc. Lý do AI tự soát không đáng tin là nó có xu hướng xác nhận chính đầu ra của nó, không phải thiếu dữ liệu.",
+      "nguon": null,
+      "de_xuat": "Viết: hỏi lại AI thường chỉ nhận lại câu cũ, vì nó soát chính bản nó vừa viết; người đối chiếu với bản gốc phải là bạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Mỗi trang, tìm ý người nghe cần nhớ nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn bước của list chép lại bốn bước của flow (sections[4]) và của diagram; list đứng liền closing (hai khối liệt kê không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph nói một sai lầm thường gặp: rút gọn bằng cách giữ từ khoá rời rạc thay vì một câu có chủ ngữ và động từ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Slide có 12 dòng chữ, bạn chỉ giữ một ý. Phần còn lại nên để ở đâu?",
+      "loai": "quiz",
+      "vi_sao": "quiz[0] lặp lại openingQuestion với cùng bốn phương án (ghi chú người nói, xoá hẳn, thu nhỏ chữ, slide phụ không nhắc tới); câu này không đo thêm điều gì người học chưa được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng: cho một trang 12 dòng cụ thể và hỏi dòng nào nên lên màn hình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Số và tên có còn giống bản gốc",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng ngắn hẳn (30 ký tự so với 58-66 của ba nhiễu): loại phương án ngắn nhất là tìm được đáp án mà không cần hiểu bài. Thân bài còn nhấn cả 'từ chỉ mức độ', đáp án lại bỏ phần đó.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án đầy đủ hơn theo đúng nội dung bài: 'Số, tên và từ chỉ mức độ có còn khớp bản gốc không'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Slide gọn là chuyển chữ từ màn hình sang lời nói, không phải xoá thông tin.",
+      "loai": "su-pham",
+      "vi_sao": "Quá tuyệt đối: rút gọn thật thường có phần nên bỏ hẳn (chi tiết người nghe không cần). Bài coi mọi dòng còn lại đều phải thành lời nói hoặc ghi chú, nên openingOptions[1] 'Xoá hẳn' bị xem là sai hoàn toàn thay vì sai vì xoá cả thông tin cần.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: dòng nào người nghe không cần để hiểu ý chính thì bỏ; dòng nào cần thì thành lời nói.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s1.text",
+      "quote": "Bạn nhận bộ 8 slide dày chữ và sáng mai phải trình bày.",
+      "loai": "bien-tap",
+      "vi_sao": "Scenario là khối thực hành thứ hai nên bị gập vào 'Học sâu hơn'; phần lớn người học không thấy tình huống duy nhất cho thấy cái giá của việc dán bản AI vào slide.",
+      "nguon": null,
+      "de_xuat": "Ghi nhận cho đợt sửa: hệ quả bad_paste nên có một câu ở callout sections[7] để không chỉ nằm trong khối gập.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2] và practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có khối mã. Tính lại: 38 − 30 = 8 điểm %, 8/30 ≈ 26,7% (khoảng một phần tư), gấp đôi 30% là 60%; 45/60 = 0,75 = ba phần tư. Đều đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài dạy được một bẫy cụ thể của rút gọn bằng AI, câu bị làm mạnh hơn sự thật, có danh sách chữ đáng nghi và quiz[2] kiểm đúng kỹ năng đó bằng số.",
+  "giong_van": "Văn ngắn, rõ, tình huống quen thuộc; phần cơ chế mỏng và bốn bước lặp ở diagram, flow, list."
+}

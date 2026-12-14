@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "freelancer-du-an-nho-mau-tin-nhan-dau-vao-cho-khach-moi",
+    "where": "quiz[4].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Chính bài này mô hình hoá mẫu 2 (trang xác nhận) như một danh sách có ô trống để khách gật/điền từng mục: kịch bản sections[10] dạy đúng tình huống 'ok làm đi' -> gửi mẫu trang xác nhận -> 'Khách trả lời hai mục và bỏ trống hạn' -> sửa mẫu 'thêm dòng hạn có ô trống'. Bài 2 cũng cho phép trang có mục 'chưa rõ, cần khách xác nhận', nên trang chỉ gồm các mục chờ khách xác nhận không vi phạm quy tắc 'mọi con số, ngày, tên phải có trong tin gốc' (không điền gì do AI bịa). Phương án B là gửi lại nguyên tin hỏi lại vừa nhận về câu trả lời rỗng; đổi sang dạng checklist buộc khách gật từng mục là cách xử lý tốt hơn, nên khóa A bảo vệ được. Có một chút mơ hồ (thân câu hỏi không nói 'ok làm đi' trả lời cho tin nào, và B không phải sai về bản chất), nên chỉ là điểm yếu nhẹ trong cách viết, không phải lỗi High.",
+    "bang_chung": "sections[10] node a: 'Gửi mẫu trang xác nhận để khách gật từng mục' -> b -> good ending; node b: 'Khách trả lời hai mục và bỏ trống hạn'; Bài 2 (freelancer-tom-tat-brief-roi-rac-thanh-mot-trang) sections[6]: 'Mục chưa rõ, cần khách xác nhận'."
+  },
+  {
+    "slug": "freelancer-du-an-nho-mau-tin-nhan-dau-vao-cho-khach-moi",
+    "where": "sections[12].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'AI không tự nhớ giọng bạn qua các cuộc trò chuyện' nói như một sự thật chung, nhưng ChatGPT có Memory từ 2024 và từ 10/4/2025 có thể tham chiếu mọi cuộc trò chuyện trước, kể cả người dùng miễn phí từ 6/2025. Vậy lý do bài đưa ra sai với các sản phẩm phổ biến (trừ khi tắt memory hoặc dùng công cụ không có tính năng này). Cùng lý do đó còn được dùng để loại nhiễu trong lời giải của quiz[1] và quiz[3]. Lời khuyên dán ba câu mẫu vẫn tốt, vì memory không ổn định và không chắc giữ được giọng viết, nên mức thiệt hại là Medium chứ không phải High. Nên sửa thành 'đừng trông vào việc AI tự nhớ'. Ghi chú: lượt này đã hết hạn mức tìm kiếm web, nên chỉ kiểm được trang chính thức của OpenAI; chưa kiểm được tài liệu memory của Claude.",
+    "bang_chung": "https://openai.com/index/memory-and-new-controls-for-chatgpt/ - mô tả chat history: 'insights ChatGPT gathers from past chats to improve future ones'; cập nhật 10/4/2025 tham chiếu mọi cuộc trò chuyện cũ."
+  }
+]

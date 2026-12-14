@@ -1,0 +1,153 @@
+{
+  "slug": "xoay-vong-log-va-chi-phi-luu-tru",
+  "id": 1723,
+  "unit": "L044-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Lựa chọn “Chuyển log cũ sang…” cũng tốt",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là \"ít gây hại nhất\" và lời giải tự nhận phương án lưu trữ lạnh \"cũng tốt\". Lưu trữ lạnh giữ lại TOÀN BỘ dữ liệu, còn lấy mẫu vứt vĩnh viễn phần lớn dòng thành công, nên người hiểu bài hoàn toàn bảo vệ được rằng chuyển sang lưu trữ lạnh mới là ít hại nhất (và nhiều lớp lưu trữ lạnh đọc ra trong mili giây). Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành tình huống có ràng buộc (vd. phải giảm dung lượng mà vẫn điều tra được sự cố đang diễn ra trong giờ) để lưu trữ lạnh thật sự sai, hoặc thay nhiễu bằng một cách cắt thật sự gây hại (rút thời hạn log truy cập).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia đều là chi tiết vận hành đáng biết",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vì sao phải kiểm tra được rằng log cũ thật sự lấy ra được?\" không giới hạn; \"cần biết thời gian lấy dữ liệu để lập kế hoạch\" và \"chi phí lấy dữ liệu ra cao hơn dự kiến\" đều là lý do thật để chạy thử khôi phục, và lời giải tự nhận chúng đáng biết. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"lý do gốc\" hoặc thay hai nhiễu bằng sai lầm thật (vd. \"vì lưu trữ lạnh hay mất dữ liệu\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Cuối cùng, kiểm rằng log cũ THẬT SỰ lấy ra được.",
+      "loai": "su-pham",
+      "vi_sao": "Ý kiểm tra khôi phục log cũ — chủ đề của quiz[3] — chỉ xuất hiện ở closing, không có trong thân bài; người học bị hỏi một ý chưa được dạy.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào một paragraph hoặc callout \"Bẫy\" trong thân bài, trước exercise, kèm vì sao bản lưu chưa khôi phục thử là giả định.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "title",
+      "quote": "Xoay vòng và lưu trữ",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa dạy xoay vòng log (rotation) nhưng thân bài không nói gì về cơ chế xoay vòng: xoay theo kích thước/thời gian, nén tệp cũ, tiến trình đang giữ file handle. Chỉ có sim cuối bài chạm tới việc xoá tệp cũ bằng find.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn về cơ chế xoay vòng (logrotate hoặc tương đương) hoặc đổi tiêu đề cho khớp nội dung về thời hạn lưu trữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Lưu trữ lạnh có bẫy: mất hàng giờ mới lấy ra, nên vô dụng lúc đang có sự cố.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định không điều kiện. Chỉ một số lớp lưu trữ lưu trữ (archive) mất hàng giờ; nhiều lớp lạnh/ít truy cập đọc ra tức thì. Thân bài (comparison) có \"có thể\" nhưng keyTakeaways bỏ mất điều kiện.",
+      "nguon": null,
+      "de_xuat": "Viết \"lớp lưu trữ dạng archive có thể mất hàng giờ\" và nêu rằng có lớp lạnh đọc ngay nhưng phí truy xuất cao.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Giữ TOÀN BỘ dòng lỗi, chỉ lấy mẫu các dòng thành công.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không nêu hai giới hạn của lấy mẫu: phải ghi lại tỷ lệ lấy mẫu để nhân ngược khi đếm (nếu không mọi số đếm từ log bị lệch), và không được lấy mẫu log truy cập/kiểm toán mà chính bài bảo giữ nhiều năm. Thiếu sai lầm thường gặp.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout \"Bẫy\" sau comparison: ghi tỷ lệ lấy mẫu vào từng dòng, và loại log truy cập ra khỏi lấy mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].series[1].expr",
+      "quote": "(min(x,3)*gl+min(x,60)*3+x*tc)*gia",
+      "loai": "bien-tap",
+      "vi_sao": "Biểu đồ giả định log lỗi 3 GB mỗi ngày (hằng số 3 trong biểu thức) nhưng caption chỉ nói log lỗi giữ 60 ngày, không nói dung lượng; người học không biết con số đó từ đâu.",
+      "nguon": null,
+      "de_xuat": "Thêm vào caption \"log lỗi 3 GB mỗi ngày\" hoặc biến nó thành một thanh trượt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Chi phí log là khoản dễ vượt ngân sách nhất trong hạ tầng, và cách cắt sai sẽ xoá đúng phần dữ liệu mà cuộc điều tra sáu tháng sau cần tới.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead gần như cùng một câu; subtitle trùng nguyên văn summary.keyIdea; realWorldExample nhắc lại summary.commonMistake; closing chép lại lời giải quiz[3]. Vi phạm luật \"mỗi ý xuất hiện một lần\".",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (vd. phần nào của hoá đơn thường phình), và đổi realWorldExample thành một trường hợp cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì hệ thống lưu trữ lạnh hoàn toàn có thể thay đổi định dạng dữ liệu theo đúng thời gian",
+      "loai": "bien-tap",
+      "vi_sao": "Nhiều phương án bị độn chữ để cân độ dài (\"hoàn toàn có thể\", \"theo đúng thời gian\", \"tất cả các\"), làm câu tiếng Việt không tự nhiên và vô nghĩa ở chỗ (\"theo đúng thời gian\"). Cùng kiểu ở quiz[4].options[0], quiz[4].options[1], quiz[4].options[2].",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu bằng chính sai lầm của nó thay vì bằng từ độn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chia theo loại",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn (\"Chia theo loại\"), cạnh \"Vì sao một thời hạn chung luôn sai\"; đọc riêng các heading không ra mạch lập luận đầy đủ, và thân bài chỉ có một paragraph.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề (vd. \"Giá trị của mỗi loại log tắt dần với tốc độ khác nhau\") và thêm paragraph giải thích vì sao.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in 'Giữ lại: 3 / 12' và 'dòng lỗi: 0' — trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput 'Giữ lại: 4 / 12 / Trong đó dòng lỗi: 2'."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đọc biểu thức: dung lượng lưu ổn định = số ngày giữ × GB/ngày × giá; đúng về mô hình, có hằng số 3 GB log lỗi không nêu."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Số liệu tổng hợp: giữ lâu nhất. Nó rẻ hơn log hàng nghìn lần. — tỷ lệ \"hàng nghìn lần\" có cơ sở nào?",
+    "giữ số liệu tổng hợp một năm rẻ hơn giữ log một tuần ở phần lớn hệ thống — có nguồn đo nào?",
+    "Lưu trữ lạnh có bẫy: mất hàng giờ mới lấy ra — đúng với lớp nào của nhà cung cấp nào ở 2026-11 (có lớp lạnh đọc tức thì)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập lấy mẫu có chủ đích trượt-trước-đúng-sau và biểu đồ chi phí có thanh trượt gắn đúng ý chính của bài.",
+  "giong_van": "Câu ngắn, rõ, nhưng nhiều khẳng định tuyệt đối (\"luôn sai\", \"không ai đọc sau ba ngày\") và phương án quiz bị độn từ nghe không tự nhiên."
+}

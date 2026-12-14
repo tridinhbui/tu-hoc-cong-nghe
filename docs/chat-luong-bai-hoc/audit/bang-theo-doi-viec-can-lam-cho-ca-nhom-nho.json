@@ -1,0 +1,111 @@
+{
+  "slug": "bang-theo-doi-viec-can-lam-cho-ca-nhom-nho",
+  "id": 2548,
+  "unit": "L136-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Bốn cột đầu trả lời ba câu nhóm hỏi mỗi ngày",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí (\"bốn cột đầu\" = bốn cột của phương án đầu). Hiện đáp án tình cờ ở chỉ số 0 nên còn khớp, nhưng thứ tự phương án do balanceLessonQuizzes quyết định và BossBattleModal còn xáo lại, nên câu này chỉ sai phương án khác (brief mục 7).",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Tên việc, trạng thái, người phụ trách và ngày hẹn trả lời ba câu...\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Tên việc, số điện thoại, địa chỉ, ngày sinh người phụ trách",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu (biểu tượng cảm xúc, liên kết mạng xã hội, ngày sinh người phụ trách) là phương án điền chỗ, không phải sai lầm thật khi thiết kế bảng theo dõi (luật 3, 4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"Tên việc, trạng thái, ngày tạo, người tạo\" (thiếu người phụ trách và ngày hẹn), \"Tên việc, người phụ trách, ghi chú, mức ưu tiên\" (thiếu ngày hẹn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "chỉ người đó đổi trạng thái",
+      "loai": "ky-thuat",
+      "vi_sao": "Phản hồi mô phỏng như thể AI đã dựng được quyền sửa theo từng dòng dựa trên cột Người phụ trách. Bảng tính phổ biến chỉ bảo vệ được theo vùng ô hoặc trang tính, không theo giá trị trong dòng nếu không có script; người học dễ tin bảng của mình đã có khoá mà thực ra không có.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đây là quy ước của nhóm, hoặc nêu cách làm được thật (bảo vệ cột, xem lịch sử sửa) và giới hạn của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba câu một bảng phải trả lời",
+      "loai": "su-pham",
+      "vi_sao": "Đây là heading duy nhất của cả bài; mọi khối sau (flow, comparison, callout, scenario, aiLab) đứng dưới một nhãn, không có chuỗi lập luận. Cơ chế \"hai tên thì không ai chịu trách nhiệm\" chỉ có trong quiz[1].explanation và scenario, thân bài chỉ nêu \"đúng một người\".",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề và paragraph giải thích vì sao một người chịu trách nhiệm (khuếch tán trách nhiệm) và vì sao trạng thái phải là giá trị cố định (lọc, đếm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Bảng tốt trả lời ba câu: việc nào, ai giữ, bao giờ xong.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu trùng nguyên văn với keyTakeaways[0]; ý \"nói rõ cột, trạng thái, quyền sửa cho AI\" lặp ở callout, quiz[4], aiLab và keyTakeaways[4].",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways[0] thêm góc nhìn, vd. \"Thiếu cột người phụ trách thì có giẫm chân; thiếu ngày hẹn thì có việc trễ không ai thấy\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Từ 3 đến 5 giá trị, như Mới, Đang làm, Chờ khách, Xong",
+      "loai": "quiz",
+      "vi_sao": "Con số \"3 đến 5\" mà quiz kiểm chỉ xuất hiện ở keyTakeaways và application; thân bài chỉ cho một bộ 4 trạng thái mà không nói vì sao ít hơn 3 hay nhiều hơn 5 là quá.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài, cạnh flow, nói giới hạn và lý do.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[3].label",
+      "quote": "Xong hoặc bị chặn: ghi rõ lý do và người liên quan",
+      "loai": "bien-tap",
+      "vi_sao": "Sơ đồ có trạng thái \"bị chặn\" không có trong bộ trạng thái cố định Mới / Đang làm / Chờ khách / Xong mà flow, aiLab và quiz dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Chờ khách: ghi rõ đang chờ gì\" cho khớp bộ trạng thái.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Đặt rule đầu ngày mỗi người tự rà các việc của mình trong bảng",
+      "loai": "bien-tap",
+      "vi_sao": "\"rule\" chen tiếng Anh không cần thiết trong câu tiếng Việt; \"quy ước\" tự nhiên hơn.",
+      "nguon": null,
+      "de_xuat": "\"Đặt quy ước: đầu ngày mỗi người tự rà các việc của mình trong bảng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ẩn dụ bảng phiếu món ở bếp ánh xạ đúng từng cột (ai làm, đang ở đâu, trễ chưa), và scenario đơn 204/207 đi thẳng vào hai lỗi bài muốn chữa.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ gần việc thật, nhưng bài gần như chỉ có một heading và nhiều câu lặp lại cùng một ý giữa các trường."
+}

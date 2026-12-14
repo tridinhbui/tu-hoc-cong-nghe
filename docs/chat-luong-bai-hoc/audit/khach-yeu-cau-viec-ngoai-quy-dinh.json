@@ -1,0 +1,117 @@
+{
+  "slug": "khach-yeu-cau-viec-ngoai-quy-dinh",
+  "id": 2116,
+  "unit": "L093-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Khi khách nói to hoặc tỏ ra khó chịu",
+      "loai": "quiz",
+      "vi_sao": "Trong nghiệp vụ lễ tân, mời quản lý khi khách bắt đầu gay gắt là cách xuống thang phổ biến và có thể bảo vệ được; lời giải phủ nhận hẳn ('không phải vì khách to tiếng') nên một người hiểu nghề có thể cho rằng phương án này cũng đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm rõ hơn (vd. 'Khi khách hỏi lần thứ hai, để quản lý nhắc lại đúng câu bạn vừa nói') hoặc để lời giải nói rõ: khách gay gắt có thể cần người hỗ trợ, nhưng tiêu chí chuyển trong câu này là quyền quyết ngoại lệ.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Khách nói: 'Lần trước tôi ở nơi khác họ cho được mà'. Nên trả lời thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có đoạn nào dạy cách xử lý khi khách so sánh với nơi khác; ý 'không bàn về nơi khác' chỉ xuất hiện ở keyTakeaways[3]. Đáp án vẫn suy ra được từ quy trình đã dạy (nhắc quy định + đưa lựa chọn) nên chưa tới mức High.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3].text hoặc sections[6] về tiền lệ và về việc không tranh luận chuyện nơi khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì phải hỏi đủ ba câu mới được từ chối",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (không ai nghĩ có số câu hỏi bắt buộc); nó bị loại ngay, biến câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận thật, vd. 'Vì hỏi nhu cầu giúp bạn có lý do để nhận yêu cầu nếu khách nói hợp lý'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Yêu cầu và nhu cầu là hai chuyện khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và một paragraph; phần 'vì sao từ chối kèm lối ra giữ được khách' và 'khi nào không có lối ra hợp lệ thì làm gì' không được giải thích, các khối còn lại (flow, comparison, list) chỉ nêu bước.",
+      "nguon": null,
+      "de_xuat": "Thay khối list sections[10] (lặp application) bằng paragraph giải thích cơ chế: khách được chọn thì cảm giác mất kiểm soát giảm; tiền lệ một lần thành quy định ngầm; giới hạn khi không còn phòng/không có lựa chọn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[0]",
+      "quote": "Bước 1 - Chọn một quy định khách hay xin ngoại lệ ở nơi bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "list đứng liền closing (hai khối liệt kê liền nhau, không đoạn nối) và nội dung chép lại application.message gần như từng bước.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph mang cơ chế hoặc sai lầm thường gặp; giữ phần 'làm ngay' ở application.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "AI giúp chỉnh giọng, còn nội dung quy định vẫn của bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'AI chỉnh giọng, quy định giữ nguyên' xuất hiện ở whyItMatters, lead, feynman.oneLiner và keyTakeaways[2]; closing[0] gần trùng summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và oneLiner để thêm góc nhìn mới, vd. hệ quả của tiền lệ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].title",
+      "quote": "Khi khách nhờ AI trong thư trả lời",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề sai chủ thể: trong tình huống, người dùng AI là nhân viên, không phải khách.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Khi AI tự thêm lời hứa vào thư trả lời'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Nhóm nói họ muốn tiết kiệm và ở hai đêm. Bạn có hai lựa chọn hợp lệ.",
+      "loai": "bien-tap",
+      "vi_sao": "Văn bản nói có hai lựa chọn hợp lệ nhưng hai nút là một lựa chọn hợp lệ và một lời từ chối thẳng; khách muốn tiết kiệm nhưng kết thúc tốt là mua thêm một phòng đôi, không bàn giường phụ rẻ hơn mà sections[3] gợi ý.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bạn còn một phòng đôi trống' và thêm nhánh giường phụ có phí.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách yêu cầu khỏi nhu cầu và aiLab cho thấy cụ thể AI tự thêm giảm giá, bữa sáng vào thư từ chối - đúng rủi ro thật khi dùng AI ở quầy.",
+  "giong_van": "Câu ngắn, xưng hô quầy lễ tân tự nhiên, nhưng các trường lặp lại cùng một câu và chỉ có một heading nên đọc như danh sách bước hơn là lập luận."
+}

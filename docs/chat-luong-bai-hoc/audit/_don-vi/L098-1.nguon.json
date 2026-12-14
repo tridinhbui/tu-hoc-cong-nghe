@@ -1,0 +1,29 @@
+{
+  "unit": "L098-1",
+  "claims": [
+    {
+      "slug": "ban-giao-ca-khong-sot-viec-bang-mot-trang",
+      "where": "whyItMatters",
+      "quote": "Phần lớn sự cố đầu ca không do máy hỏng mà do thông tin rơi mất lúc đổi ca",
+      "claim": "Đa số sự cố đầu ca là do thông tin bị mất khi bàn giao ca, không phải do máy hỏng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm",
+          "trich": "Many accidents have occurred because of failure of communication at shift handover"
+        },
+        {
+          "url": "https://blog.yokogawa.com/blog/ensuring-quality-shift-handover",
+          "trich": "every second incident ... related to communication errors during shift handovers (không dẫn nguồn)"
+        },
+        {
+          "url": "https://www.energyinst.org/industry/publications/topics/human-and-organisational-factors/human-factors-briefing-note-no.-10-communications",
+          "trich": "poor communication, especially at handover, among contributors to Piper Alpha, Texas City, Buncefield"
+        }
+      ],
+      "de_xuat": "Làm mềm thành định tính, ví dụ: 'Nhiều sự cố đầu ca không do máy hỏng mà do thông tin rơi mất lúc đổi ca' - khớp với HSE (Anh): nhiều tai nạn xảy ra vì giao tiếp hỏng lúc bàn giao ca. Không đưa con số tỷ lệ vào bài.",
+      "ghi_chu": "Không tìm được nghiên cứu sơ cấp nào lượng hoá 'phần lớn sự cố đầu ca' trong sản xuất. HSE (nguồn chính thống) chỉ nói định tính 'many accidents', không có tỷ lệ; Cullen Report (Piper Alpha) coi bàn giao ca là một trong nhiều yếu tố. Con số 'cứ hai sự cố thì một liên quan bàn giao ca' chỉ xuất hiện ở blog nhà cung cấp, không dẫn nguồn. Con số 40% sự cố trong <5% thời gian (NPRA 2009) là về giai đoạn khởi động/dừng/chuyển đổi, KHÔNG phải bàn giao ca - không dùng được để đỡ khẳng định. Khảo sát 451 Research (ngành quy trình) được báo thương mại tóm tắt mâu thuẫn nhau (khoảng >60% người trả lời nói tới một phần tư sự cố do đứt gãy giao tiếp), tức thấp hơn 'phần lớn'. Hướng chung đúng (bàn giao ca là điểm rủi ro đã được ghi nhận), nhưng chữ 'phần lớn' chưa có nguồn đủ tin."
+    }
+  ]
+}

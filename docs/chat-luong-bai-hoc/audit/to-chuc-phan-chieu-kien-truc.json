@@ -1,0 +1,120 @@
+{
+  "slug": "to-chuc-phan-chieu-kien-truc",
+  "id": 118,
+  "unit": "L004-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Kết quả là kiến trúc trôi về đúng số thành phần bằng số đội, bất kể sơ đồ ban đầu vẽ gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: định luật Conway nói hệ thống phản chiếu cấu trúc giao tiếp, không nói số thành phần bằng đúng số đội; một đội vẫn giữ được nhiều mô-đun/dịch vụ (chính bài khi-nao-tach-dich-vu có ví dụ một đội tám dịch vụ). Bài không nói giới hạn nào của quan sát.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"ranh giới bền thường trùng ranh giới đội\" và thêm một câu nêu giới hạn (ranh giới trong đội giữ được nếu có công cụ cưỡng chế, nhưng tốn kỷ luật).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Có một quan sát cũ trong ngành",
+      "loai": "su-pham",
+      "vi_sao": "Bài không bao giờ gọi tên định luật Conway (Melvin Conway, 1968) hay \"inverse Conway maneuver\" - đúng thuật ngữ người học sẽ gặp và cần để tra cứu.",
+      "nguon": null,
+      "de_xuat": "Gọi tên Conway's law ở lead, và gọi tên cách dùng chủ động ở callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba thứ còn lại đều bị vượt qua khi có việc gấp, vì chúng chỉ là hàng rào mềm.",
+      "loai": "quiz",
+      "vi_sao": "Tách kho mã riêng (options[3]) tạo chi phí vượt ranh giới thật (phải qua PR/phát hành của bên kia); bài on-tap-quy-mo-va-nhieu-doi lại dạy ranh giới thành thật khi mã và dữ liệu được ngăn cách. Nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi options[3] thành một hàng rào mềm rõ ràng hơn, hoặc nói trong explanation vì sao kho riêng vẫn bị vượt khi cùng một đội giữ cả hai.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Vì sao lực này tồn tại",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ một heading; cơ chế gói trong một paragraph rồi chuyển thẳng sang comparison, callout và scenario. Không có phần \"khi nào quan sát này không đúng\" hay sai lầm thường gặp trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho cách dùng chủ động và cho giới hạn, mỗi heading có paragraph giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Mười tám tháng sau, sáu dịch vụ ấy vẫn tồn tại trên giấy nhưng đã chia sẻ dữ liệu và phải triển khai theo cụm ba - đúng bằng số đội.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế không có tổ chức, nguồn hay chi tiết kiểm chứng được; nó chỉ minh hoạ lại đúng luận điểm của bài.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp có nguồn (bài báo gốc của Conway, hoặc một tổ chức đã công bố việc chia đội theo kiến trúc) hoặc ghi rõ là tình huống minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao đổi sơ đồ kiến trúc mà giữ nguyên tổ chức thường không bền?",
+      "loai": "quiz",
+      "vi_sao": "Bốn trên năm câu (quiz[0], [1], [3], [4]) có cùng một đáp án về chi phí giao tiếp, chỉ đổi cách hỏi; không câu nào bắt người học áp dụng vào một sơ đồ đội/hệ thống cụ thể.",
+      "nguon": null,
+      "de_xuat": "Thay hai câu bằng câu chẩn đoán: cho sơ đồ ba đội và năm dịch vụ, hỏi ranh giới nào sẽ mòn trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].oneLiner",
+      "quote": "Muốn kiến trúc có hình dạng nào, hãy chia đội theo hình dạng ấy trước khi chia mã.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối hình duy nhất của bài là feynman, nằm trong mục gập \"Học sâu hơn\"; phần lớn người học không thấy hình nào cho cơ chế.",
+      "nguon": null,
+      "de_xuat": "Thêm một flow ngắn trong thân bài cho chuỗi: chi phí giao tiếp chênh → quyết định nhỏ → ranh giới mòn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Sơ đồ không tự giữ được ranh giới; chỉ chi phí giao tiếp mới giữ được.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"sơ đồ là tuyên bố, chi phí giao tiếp là lực\" lặp ở quiz[1].explanation, keyTakeaways[3], summary.keyIdea và closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới thay vì chép lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "khi-nao-tach-dich-vu",
+      "noi_dung": "Bài kia khuyên dựng ranh giới trong cùng một tiến trình do một đội giữ và nói nó \"thường là đủ\"; bài này nói ranh giới trong nội bộ một đội bị bào mòn và chỉ chi phí giao tiếp giữ được ranh giới. Hai bài liền nhau không hoà giải hai ý."
+    },
+    {
+      "slug": "on-tap-quy-mo-va-nhieu-doi",
+      "noi_dung": "Bài ôn tập keyed \"Cả mã và dữ liệu đều được ngăn cách\" là thứ làm ranh giới thành thật; quiz[3] bài này keyed chi phí giao tiếp và gọi mọi biện pháp khác là hàng rào mềm."
+    }
+  ],
+  "diem_manh": "Lập luận chi phí giao tiếp chênh lệch làm từng quyết định nhỏ hợp lý mà tổng của chúng là kiến trúc trôi được nói rõ, và scenario hai tầng cho người học thấy vì sao quy định và mô-đun thua.",
+  "giong_van": "Giọng gọn, có câu đắt (\"Sơ đồ là một tuyên bố; cấu trúc tổ chức là một lực\"), nhưng bài mỏng, một heading, và không gọi tên khái niệm."
+}

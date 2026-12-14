@@ -1,0 +1,126 @@
+{
+  "slug": "du-an-bot-hoi-dap-tai-lieu-noi-bo",
+  "id": 1844,
+  "unit": "L079-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 4,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 80.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[18].segments[1].text",
+      "quote": "nghỉ chăm con ốm được tính vào phép năm",
+      "loai": "ky-thuat",
+      "vi_sao": "aiLab đánh dòng này là đúng theo một quy định công ty hư cấu, nhưng Luật BHXH cho người lao động hưởng chế độ ốm đau khi chăm con dưới 7 tuổi ốm, tách khỏi phép năm; một quy định 'tính vào phép năm' có thể trái luật và bài dạy nó như ví dụ chuẩn mà không lưu ý. Chưa tra điều luật hiện hành.",
+      "nguon": null,
+      "de_xuat": "Đổi nội dung mục 4 hư cấu sang một quy định không đụng luật (vd. thủ tục báo nghỉ), hoặc ghi chú đây là ví dụ hư cấu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Khi có câu hỏi, tìm vài đoạn liên quan nhất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế tìm chỉ được nêu: không nói 'liên quan' được xác định thế nào (theo nghĩa hay theo từ khoá), vì sao câu hỏi vòng có thể trượt, hay đoạn bị cắt ngang làm mất ngữ cảnh. Ngoài ra Projects với ít tài liệu nhỏ thường nạp nguyên tệp vào ngữ cảnh chứ không tìm đoạn, nên mô hình 'tìm vài đoạn' là đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối giải thích tìm theo nghĩa và giới hạn của nó, nêu rõ đây là mô hình đơn giản.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[20].lines[1]",
+      "quote": "Bài cuối: đo xem những dự án AI này có thật sự đáng giá không.",
+      "loai": "bien-tap",
+      "vi_sao": "Chặng 28 còn bài 7–10 (id 1846–1849) sau bài 6, nên câu 'Bài cuối' sai với cấu trúc hiện tại.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bài sau: đo xem…'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.label",
+      "quote": "Hỏi AI thông thường",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[5]) đứng liền comparison (sections[6]) không có paragraph nối (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối: ba bước đó là cái khác biệt giữa hai cách hỏi dưới đây.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[16].text",
+      "quote": "Rủi ro",
+      "loai": "su-pham",
+      "vi_sao": "Heading 'Công cụ', 'Các bước', 'Rủi ro' là nhãn; các heading còn lại tốt hơn nhưng dàn ý chưa thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành mệnh đề, vd. 'Ai hỏi được bot thì đọc được mọi tài liệu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "vì cả bản cũ lẫn bản mới cùng nằm trong nguồn",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'bản cũ còn trong nguồn làm bot trả lời sai' lặp ở explanation câu mở đầu, realWorldExample, sections[10], quiz[1], keyTakeaways[3], aiLab và sections[17] — gần cùng câu nhiều lần.",
+      "nguon": null,
+      "de_xuat": "Giữ ở danh sách chuẩn bị và quiz[1]; các trường khác thêm góc nhìn (vd. cách phát hiện bản cũ còn sót).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].items[5]",
+      "quote": "6. Sửa tài liệu (không phải câu lệnh) ở những câu sai, chạy lại cả 10.",
+      "loai": "su-pham",
+      "vi_sao": "Tuyệt đối hoá: có những câu sai do chỉ dẫn (bot không chịu nói 'chưa có', không ghi nguồn), lúc đó phải sửa chỉ dẫn.",
+      "nguon": null,
+      "de_xuat": "Viết 'Ưu tiên sửa tài liệu; chỉ sửa chỉ dẫn khi lỗi nằm ở cách trả lời'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].caption",
+      "quote": "Chỉ dẫn cho bot",
+      "loai": "bien-tap",
+      "vi_sao": "Caption chỉ là nhãn, không nói vì sao có dòng 'nếu hai tài liệu mâu thuẫn, nêu cả hai'.",
+      "nguon": null,
+      "de_xuat": "Caption nói lý do của từng ràng buộc.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[13] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Chỉ dẫn AI dạng text, không có mã chạy được."
+    },
+    {
+      "where": "sections[2].text",
+      "ket_qua": "khop",
+      "ghi_chu": "40 × 5 = 200 phút, 'hơn ba giờ' đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Claude Projects và ChatGPT Projects cũng cho bạn đính kèm tài liệu và viết chỉ dẫn riêng; tuỳ gói tài khoản mà chia sẻ được cho đồng nghiệp — tính năng chia sẻ theo gói còn đúng ở 2026-11?",
+    "NotebookLM của Google làm đúng việc này: tải tài liệu lên một sổ (notebook), hỏi, và mỗi câu trả lời có trích dẫn trỏ về đoạn gốc — còn đúng?",
+    "nghỉ chăm con ốm được tính vào phép năm — quy định công ty như vậy có trái chế độ ốm đau chăm con dưới 7 tuổi của Luật BHXH 2024 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đặt trọng tâm đúng chỗ — chất lượng bot bằng chất lượng tài liệu — với bộ câu thử năm kiểu, tiêu chí 'xong là khi' và aiLab bắt đúng hai lỗi điển hình.",
+  "giong_van": "Giọng như đồng nghiệp hướng dẫn, ẩn dụ thủ thư tốt; vài heading dạng nhãn và ý bản cũ lặp nhiều trường."
+}

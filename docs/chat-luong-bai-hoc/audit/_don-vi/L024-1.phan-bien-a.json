@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "co-so-du-lieu-la-gi",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'không tình huống nào... sửa được bằng cách viết mã cho khéo hơn' tự mâu thuẫn với callout sections[5] ngay sau ('Viết lại được, nhưng sẽ tệ hơn'), và sai về kỹ thuật: mất điện giữa lúc ghi chữa được bằng ghi tệp tạm + fsync + rename nguyên tử; ghi đồng thời chữa bằng khoá tệp; dữ liệu lớn đọc theo dòng/khối. Explanation câu mở đầu lặp lại cùng khẳng định. Lỗi có thật nhưng là nói quá trong phần dẫn dắt, kết luận của bài (nên dùng CSDL) vẫn đúng, nên hạ xuống Medium.",
+    "bang_chung": "Chạy chunked.py trong verify-run/L024-1-a: tempfile + os.fsync + os.replace ghi đè nguyên tử, in ra {\"so_du\": 1150}. sections[5]: 'Viết lại được, nhưng sẽ tệ hơn và tốn nhiều tháng.'"
+  },
+  {
+    "slug": "co-so-du-lieu-la-gi",
+    "where": "sections[4].items[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "'không có cách nào lách' là sai: đọc tuần tự, seek, mmap hay JSONL đều xử lý được tệp lớn hơn RAM. Chính callout sections[5] liệt kê 'đọc theo phần' là thứ có thể tự viết, và SQLite cũng chỉ là mã đọc một tệp theo trang. quiz[2].explanation ('mọi cách viết mã cho khéo cũng không đổi được điều đó') lặp lại cùng khẳng định sai. Ràng buộc thật chỉ là 'không đọc CẢ tệp lên một lần được'.",
+    "bang_chung": "chunked.py duyệt tệp từng dòng (for line in f) với bộ nhớ không phụ thuộc kích thước tệp, tính được tổng 19999900000. sections[5] nêu 'đọc theo phần' là thứ tự viết lại được."
+  },
+  {
+    "slug": "co-so-du-lieu-la-gi",
+    "where": "sections[9].starter",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài tập chấm theo đầu ra, và đầu ra đạt được mà không cần sqlite3: chỉ cần chuyển dòng đọc doc_2 xuống sau lần ghi đầu, hoặc dùng += hai lần trên dict. Như vậy là vi phạm quy tắc 'output phải phụ thuộc vào công việc' trong AGENTS.md. Lời giải chạy hai câu UPDATE tuần tự trên một kết nối nên không minh hoạ được việc cơ sở dữ liệu tuần tự hoá ghi đồng thời. Đây là bài tập yếu chứ không dạy sai, nên chỉ Medium.",
+    "bang_chung": "starter.py in 'Số dư: 1050'; fix_trivial.py (chuyển doc_2 xuống sau lần ghi đầu) in 'Số dư: 1150'; fix_dict.py (+= 100; += 50) in 'Số dư: 1150' = expectedOutput."
+  },
+  {
+    "slug": "khoa-chinh-khoa-ngoai-va-quan-he",
+    "where": "quiz[3].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi nói 'cột chứa danh sách' mà không giới hạn vào mã số nguyên, và không hỏi 'lý do chính'. Giá trị chứa dấu phẩy làm tách chuỗi sai là nhược điểm thật, được nêu kinh điển ở anti-pattern 'Jaywalking' trong cuốn SQL Antipatterns của Karwin (phần chọn ký tự phân cách). Người hiểu bài bảo vệ được phương án này. Chỉ có callout sections[6] nói 'danh sách mã', và câu hỏi không mang ràng buộc đó theo. Explanation còn viết 'Ba nhược điểm đó đều nghiêm trọng', vừa mơ hồ vừa như thừa nhận nhiều lý do đều đúng. Phương án được chấm vẫn là phương án tốt nhất, nên Medium chứ không phải High. options[1] (cắt cụt) cũng có thật với MySQL ở chế độ không strict, nhưng ở đó cắt cụt có cảnh báo chứ không phải hoàn toàn im lặng.",
+    "bang_chung": "sections[6]: 'Nhét danh sách mã vào một cột chuỗi, ngăn cách bằng dấu phẩy.' Câu hỏi: 'Vì sao cột chứa danh sách ngăn cách bằng dấu phẩy là cách sai?' (không có 'mã', không có 'chính'). Không trích URL vì không truy cập nguồn trong phiên này."
+  }
+]

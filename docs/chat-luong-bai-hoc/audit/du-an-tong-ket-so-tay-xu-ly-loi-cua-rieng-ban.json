@@ -1,0 +1,164 @@
+{
+  "slug": "du-an-tong-ket-so-tay-xu-ly-loi-cua-rieng-ban",
+  "id": 2579,
+  "unit": "L139-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.s2.choices[0].label",
+      "quote": "Sao lưu cấu hình theo sổ tay, thử cách đó một lần, ghi kết quả",
+      "loai": "su-pham",
+      "vi_sao": "Nút s2 nói 'Bạn chưa hiểu hết' cách đổi cài đặt AI đưa, rồi nhánh này được chấm 'good'. Chính bài này bảo gọi người khi chạm năm dấu hiệu, và dấu hiệu 5 của bài 18 (khi-nao-nen-dung-thu-nua-va-khi-nao-goi-nguoi) là 'Không hiểu mình sắp làm gì: AI đưa cách làm mà bạn không giải thích được', kèm keyTakeaway 'Không chạy thứ bạn không giải thích được trên hệ thống thật'. Tình huống thưởng đúng hành vi mà bài trước dạy phải dừng lại.",
+      "nguon": null,
+      "de_xuat": "Sửa s2: người học đọc lại đề xuất, nhờ AI giải thích từng bước cho tới khi hiểu rồi mới sao lưu và thử; hoặc thêm nhánh 'chưa hiểu thì dừng, gửi tin năm ý' làm nhánh good. Giữ nguyên số khối và id nút để không đổi khoá dữ liệu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[3]",
+      "quote": "Bước 4 - Quay lại: nếu thử không tiến triển, khôi phục bản cũ ở chỗ đã ghi sẵn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Năm bước của sổ tay không có thao tác 'chép bản cũ trước khi sửa': bước 3 là thử, bước 4 mới nói tới bản cũ, và chỉ là khôi phục. Bài 12 (luu-ban-cu-truoc-khi-sua-va-cach-quay-lai) có công thức 'Chép có ngày → sửa → kiểm' và commonMistake là lưu đè không còn bản để quay về. Người học chép đúng năm bước này vào sổ tay của mình sẽ thử trước khi có bản sao - đúng lỗi bài 12 cảnh báo. Tình huống ở sections[9].nodes.s2 còn gán cho 'bước 4 trong sổ tay' một yêu cầu ('phải có bản cũ trước khi thử') mà danh sách không hề nói.",
+      "nguon": null,
+      "de_xuat": "Đưa việc chép bản có ngày vào bước 3 ('Thử: chép bản có ngày trước, rồi đổi đúng một thứ') và giữ bước 4 là quay lại; sửa formula, diagram, flow và quiz[0] cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.text",
+      "quote": "bước 4 trong sổ tay nói phải có bản cũ trước khi thử",
+      "loai": "ky-thuat",
+      "vi_sao": "Bước 4 trong sections[3] và sections[5] chỉ nói khôi phục bản cũ khi thử không tiến triển; không bước nào bảo phải có bản cũ trước khi thử. Tình huống dẫn chiếu một nội dung không có trong sổ tay của chính bài.",
+      "nguon": null,
+      "de_xuat": "Sửa câu thành điều sổ tay thật sự nói sau khi đã bổ sung bước sao lưu vào bước 3.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[0].detail",
+      "quote": "Bài 11-12 đã dạy cách đọc.",
+      "loai": "bien-tap",
+      "vi_sao": "Trong Chặng 58, bài 11 là 'Sửa một chỗ mỗi lần' và bài 12 là 'Lưu bản cũ trước khi sửa và cách quay lại'; cách đọc thông báo lỗi là bài 1 (thong-bao-loi-do-tren-man-hinh-doc-tu-dau). Dẫn chiếu sai bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bài 1 đã dạy cách đọc', và nếu muốn dẫn chiếu bài 11-12 thì đặt ở bước 'Thử một thay đổi' và 'Quay lại bản cũ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[4]",
+      "quote": "khi hết giờ hoặc chạm dấu hiệu tiền, dữ liệu khách, bảo mật",
+      "loai": "ky-thuat",
+      "vi_sao": "Diagram và flow nói 'năm dấu hiệu' nhưng bản sổ tay chỉ ghi ba (cùng 'hết giờ' là bốn); thiếu đúng dấu hiệu 'không hiểu mình sắp làm gì' - dấu hiệu liên quan nhất tới bước hỏi AI. Sổ tay một trang chép theo danh sách này sẽ thiếu nó, và tình huống ở sections[9] cho thấy hệ quả.",
+      "nguon": null,
+      "de_xuat": "Ghi đủ năm dấu hiệu trong bước 5, hoặc thêm 'không hiểu cách AI đưa ra' vào bước 2.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Năm bước trong sổ tay xử lý lỗi theo thứ tự hợp lý là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu chỉ kiểm tra nhớ thứ tự một danh sách đã in ba lần trong bài (list, flow, diagram), không có áp dụng. Thứ tự tuyến tính 'gọi người' cuối cùng cũng che mất điều bài 18 dạy: kiểm năm dấu hiệu trước khi thử và dừng ngay khi dính tiền/dữ liệu khách/bảo mật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu tình huống: lỗi báo kèm cảnh báo đăng nhập lạ, bước nào đi trước - để người học phân biệt khi nào bước 5 nhảy lên ngay sau bước 1.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].parts[2].options[1].feedback",
+      "quote": "Buộc AI chỉ ra phần tự thêm - bạn biết phải đối chiếu chỗ nào.",
+      "loai": "su-pham",
+      "vi_sao": "Phương án sai bên cạnh bị bác vì 'AI tự chấm bài của mình thì không phát hiện được chỗ nó bịa', nhưng phương án good cũng là AI tự báo phần mình thêm - cùng một cơ chế tự khai. Phản hồi mẫu kết thúc bằng 'đã thêm ngoài ghi chú của bạn: không có', dạy người học tin vào lời tự khai đó. quiz[3] lại bảo phải đối chiếu từng bước, nên hai chỗ kéo ngược nhau.",
+      "nguon": null,
+      "de_xuat": "Giữ yêu cầu liệt kê phần thêm nhưng nói rõ trong feedback: danh sách này chỉ là gợi ý nơi cần soi, bạn vẫn đối chiếu cả trang với ghi chú gốc vì AI có thể bỏ sót chính chỗ nó bịa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Lời hứa sẽ không bao giờ thay đổi gì trong công cụ nữa",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, bị loại ngay; tương tự quiz[4].options[0] 'Không bao giờ, vì sổ tay tốt là sổ tay không cần sửa' và quiz[1].options[3] mua công cụ sao lưu mới. Nhiều câu thực chất còn hai phương án đáng cân nhắc (AGENTS.md luật 3-4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Ghi đường dẫn bản sao nhưng không ghi cách mở lại' hoặc 'Ghi nơi bản sao tự động của công cụ mà chưa từng thử khôi phục'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bốn bài trước dạy từng kỹ năng.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead mở bằng cùng câu 'Bốn bài trước dạy từng kỹ năng' và cùng hình ảnh '4 giờ chiều'; năm bước còn lặp ở diagram, list, flow, summary.formula, keyTakeaways[0] và closing (luật hình dạng 3). Con số 'bốn bài' cũng không khớp: đây là bài 20, năm kỹ năng trải trên 19 bài trước.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để nói điều whyItMatters chưa nói (vì sao phần riêng của bạn mới có giá trị); bỏ một trong hai bản năm bước (list hoặc flow) và để bản còn lại có detail giải thích vì sao bước đó đứng ở đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm bước thành một trang",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading, sau đó là chuỗi list → paragraph → flow → aiLab → comparison → callout → scenario không có mạch lập luận; đọc heading không ra dàn ý. Phần trực giác hay nhất (feynman tờ dán cạnh bếp gas) nằm trong mục gập nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ 'Phần chỉ bạn biết mới là phần có giá trị', 'AI sắp xếp, bạn đối chiếu', 'Sổ tay chết nếu không ai sửa nó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_skip.text",
+      "quote": "Bạn đã xoá luôn dữ liệu cấu hình chưa sao lưu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cài lại không phải lúc nào cũng xoá cấu hình; khẳng định như hệ quả chắc chắn.",
+      "nguon": null,
+      "de_xuat": "Viết 'và lần cài lại đã xoá luôn cấu hình bạn chưa sao lưu' như một chi tiết của tình huống này.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[2].text",
+      "quote": "Gọi anh Hải bộ phận IT theo số 0900 000 000.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample dùng 'anh Hải bộ phận IT' như người thật mà chị Quyên ghi vào sổ tay, còn aiLab dùng đúng tên ấy làm ví dụ AI bịa. Người đọc cả hai dễ lẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi tên trong phản hồi aiLab sang một tên khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "khi-nao-nen-dung-thu-nua-va-khi-nao-goi-nguoi",
+      "noi_dung": "Bài 18 dạy dừng khi 'Không hiểu mình sắp làm gì: AI đưa cách làm mà bạn không giải thích được'; tình huống sections[9] của bài này chấm good cho việc thử một cách đổi cài đặt người học 'chưa hiểu hết'."
+    },
+    {
+      "slug": "luu-ban-cu-truoc-khi-sua-va-cach-quay-lai",
+      "noi_dung": "Bài 12 đặt 'Chép có ngày' trước 'sửa'; năm bước của sổ tay ở bài này không có bước sao lưu trước khi thử, chỉ có khôi phục sau khi thử."
+    }
+  ],
+  "diem_manh": "Bài gắn chặt với việc người học sẽ làm: aiLab dạy cấm AI tự điền tên người và đường dẫn, scenario cho thấy hệ quả của việc bỏ qua sổ tay và bỏ qua sao lưu.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng năm bước bị lặp ở sáu chỗ và chỉ có một heading nên bài đọc như danh sách hơn là lập luận."
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "freelancer-viet-mo-ta-du-an-cho-portfolio",
+  "id": 2230,
+  "unit": "L105-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].segments[2].text",
+      "quote": "Chủ tiệm chọn bản có chữ lớn hơn vì dễ nhìn từ xa.",
+      "loai": "dap-an",
+      "vi_sao": "Ghi chú trong task chỉ có 'chủ tiệm chọn bản chữ lớn hơn'; lý do 'vì dễ nhìn từ xa' là chi tiết AI tự thêm, đúng loại lỗi bài dạy phải gạch. Đoạn này không có trường error nên người học áp đúng luật của bài và bấm vào nó bị tính là báo nhầm (falseFlags trong AiLabBlock), còn bài ngầm dạy rằng thêm lý do là chấp nhận được.",
+      "nguon": null,
+      "de_xuat": "Bỏ mệnh đề 'vì dễ nhìn từ xa' khỏi đoạn, hoặc gắn error cho đoạn này và sửa scenario s2 thành ba câu không tìm được trong ghi chú.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Ghi 3 đến 5 dòng thô về một dự án cũ.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list nhắc lại gần nguyên năm bước của flow ở sections[4], rồi đứng liền khối closing: hai khối liệt kê liền nhau không có đoạn nối và một ý xuất hiện hai lần.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph nêu điều flow chưa nói (ví dụ cách viết phần kết quả khi không có số liệu), hoặc bỏ list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: ảnh đẹp mà chữ thì trống",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần cách làm, cách soát, chuyện xin phép khách đều không có heading nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng bước lập luận, ví dụ 'AI lấp chỗ trống bằng chuyện của dự án khác' và 'Mỗi câu phải trỏ được về một dòng ghi chú'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "những gì nó thêm vào là chuyện của dự án khác, không phải của bạn",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao AI tự thêm chi tiết chỉ được nêu một câu, không giải thích (mô hình viết tiếp theo kiểu văn bản phổ biến, mô tả portfolio thường có câu kết quả nên nó điền vào). Bài cũng không đưa một prompt mẫu viết hoàn chỉnh dù flow bảo 'Yêu cầu rõ'.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích cơ chế lấp chỗ trống và một khối prompt mẫu nguyên văn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Thấy được tất cả ảnh của dự án ở kích thước lớn hơn",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu 'ảnh kích thước lớn hơn' và 'biết ngay giá' không phải sai lầm người học thật sự mắc khi hiểu khung vấn đề - cách làm - kết quả; câu gần như chỉ còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, ví dụ 'Thấy được bạn dùng công cụ thiết kế nào' hay 'Thấy bạn làm nhanh hơn người khác'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Nhờ chính AI đó đọc lại và cam đoan mọi thứ đều chính xác như nhiều người vẫn làm quen tay",
+      "loai": "bien-tap",
+      "vi_sao": "Ba nhiễu của câu này được kéo dài bằng đuôi đệm không liên quan ('vì cách đó có vẻ nhanh hơn', 'như nhiều người vẫn làm quen tay', 'để khỏi mất thêm công sức'). Câu đọc không tự nhiên, và đuôi đệm tự đánh dấu phương án sai. Cùng mẫu đuôi đệm xuất hiện ở quiz[4].options[1].",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu bằng chính sai lầm, ví dụ 'Nhờ AI tự kiểm lại bản nháp vì nó vừa viết nên nhớ rõ nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Chuyện bịa thường nằm ở giữa bài",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quy luật vị trí của chi tiết bịa không có cơ sở và không được thân bài dạy; nó cũng khiến người học nghĩ soát phần giữa là đủ.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu này, giữ ý 'văn trôi chảy không chứng minh nội dung đúng'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một bạn thiết kế bao bì",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn 'Tình huống minh hoạ' lặp lại ngay đầu description trong khi company đã là 'Tình huống minh hoạ'.",
+      "nguon": null,
+      "de_xuat": "Bỏ tiền tố lặp trong description.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài bám một nguyên tắc rõ (mỗi câu phải có trong ghi chú) và luyện nó bằng aiLab bắt lỗi, scenario và câu luyện tập cùng một tình huống nhãn bánh.",
+  "giong_van": "Câu ngắn, tự nhiên, xưng bạn thân thiện; nhưng chỉ một heading và các nhiễu quiz có đuôi đệm đọc như máy sinh."
+}

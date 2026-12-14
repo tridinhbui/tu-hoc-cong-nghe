@@ -1,0 +1,44 @@
+{
+  "unit": "L066-1",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt chạy đã cạn ngay từ truy vấn đầu tiên (giới hạn chung cho mọi agent). Chỉ mở được trực tiếp trang Evan Miller; JSTOR (DOI 10.2307/2343787) chặn tải nội dung. Không khẳng định nào bị hạ thành 'sai' vì thiếu nguồn.",
+  "claims": [
+    {
+      "slug": "phan-tich-cohort-va-cai-bay-trung-binh",
+      "where": "quiz[3].explanation",
+      "quote": "kênh rẻ nhất thường mang về nhóm khách rời bỏ sớm nhất",
+      "claim": "Kênh thu hút rẻ nhất thường mang về nhóm khách rời bỏ sớm nhất.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết lại thành kinh nghiệm thực tế, không phải quy luật, ví dụ: 'kênh rẻ thường hay mang về nhóm khách rời bỏ sớm, nên đo cohort theo kênh trước khi dồn ngân sách'. Hoặc thêm một nguồn nghiên cứu cụ thể về giữ chân khách theo kênh.",
+      "ghi_chu": "Không tìm được nguồn vì hết ngân sách tìm kiếm. Đây là nhận định hay gặp trong thực hành marketing, nhưng không phải quy luật chung: có kênh rẻ (giới thiệu, tự nhiên) lại giữ chân tốt. Chính ví dụ ở sections[5] của bài cho kênh giới thiệu giữ chân 50% so với quảng cáo 20%, mà không nói kênh nào rẻ hơn."
+    },
+    {
+      "slug": "ab-testing-va-y-nghia-thong-ke",
+      "where": "explanation (cũng có ở keyTakeaways[2] và sections[3].concepts[0].def)",
+      "quote": "nó có thể đẩy tỷ lệ kết luận sai từ mức 5% dự kiến lên trên 30%",
+      "claim": "Nhìn kết quả giữa chừng (peeking) có thể đẩy tỷ lệ dương tính giả từ 5% lên trên 30%.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html",
+          "trich": "Trang mô phỏng trường hợp xấu nhất, xem sau mỗi quan sát: dương tính giả 26.1%"
+        }
+      ],
+      "de_xuat": "Nói rõ con số phụ thuộc số lần nhìn và dẫn nguồn: Armitage, McPherson & Rowe (1969), 'Repeated Significance Tests on Accumulating Data', JRSS Series A, DOI 10.2307/2343787. Ví dụ: 'nhìn khoảng vài chục lần ở ngưỡng 5% có thể đẩy tỷ lệ sai lên trên 30%'. Nếu không kiểm được bảng gốc, an toàn hơn là viết 'lên vài chục phần trăm' hoặc dùng mốc 26% của Evan Miller kèm nguồn.",
+      "ghi_chu": "Hướng của khẳng định đúng: trang Evan Miller xác nhận nhìn nhiều lần làm tăng dương tính giả và liệt kê Armitage et al. 1969 trong phần đọc thêm. Mốc 'trên 30%' thì chưa kiểm được ở nguồn đã mở: mô phỏng của Evan Miller cho 26.1% trong trường hợp xấu nhất. Theo trí nhớ, chưa xác minh: bảng của Armitage 1969 cho khoảng 32% ở 50 lần nhìn và khoảng 37% ở 100 lần. DOI 10.2307/2343787 có chuyển hướng tới JSTOR nhưng không đọc được nội dung. Con số này xuất hiện ở 3 chỗ trong bài và cả ba chỗ đều không nói số lần nhìn."
+    },
+    {
+      "slug": "ab-testing-va-y-nghia-thong-ke",
+      "where": "realWorldExample.description",
+      "quote": "Sau bốn ngày, tỷ lệ hoàn tất đăng ký của phiên bản mới cao hơn 18%",
+      "claim": "Ví dụ: sau 4 ngày phiên bản mới cao hơn 18%, đến ngày 14 chênh lệch còn 3% và không đạt ý nghĩa thống kê.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ghi rõ đây là tình huống minh hoạ, ví dụ thêm 'Tình huống minh hoạ:' ở đầu realWorldExample.description, hoặc đổi company thành 'Tình huống minh hoạ: thử nghiệm giao diện đăng ký'. Có thể nói thêm 18% là chênh lệch tương đối hay điểm phần trăm.",
+      "ghi_chu": "Tên trong trường company chung chung ('một ứng dụng di động') và không dẫn nguồn, nên gần như chắc đây là ví dụ tự dựng; không có gì để kiểm. Về logic thì hợp lý vì chênh lệch co lại theo kiểu hồi quy về trung bình. Bài đã ghi rõ 'Đây là minh hoạ' cho biểu đồ ở sections[6] nhưng chưa ghi cho ví dụ này. Con số 18% không nói là tương đối hay tuyệt đối."
+    }
+  ]
+}

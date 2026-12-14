@@ -1,0 +1,106 @@
+{
+  "slug": "du-an-nho-trang-co-bon-phan-chay-duoc",
+  "id": 2529,
+  "unit": "L134-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].segments[1].text",
+      "quote": "Chữ của bạn được giữ nguyên ở cả bốn phần.",
+      "loai": "quiz",
+      "vi_sao": "Câu này mâu thuẫn trực tiếp với đoạn ngay sau (AI tự nhận đã rút gọn đoạn giới thiệu còn một nửa), tức là một lời tự báo sai của AI - đúng loại lời mà bài muốn người học không tin. Nhưng khối chấm nó là đoạn không có lỗi, nên người học cảnh giác nhất bị tính một lần đánh dấu nhầm (giao diện cho phép một lần nên vẫn qua, nhưng phần giải thích dạy ngược ý bài).",
+      "nguon": null,
+      "de_xuat": "Gắn error cho đoạn này (\"AI báo giữ nguyên chữ trong khi chính nó vừa rút gọn phần giới thiệu - lời tự báo không thay được việc tự đối chiếu\"), hoặc đổi thành một câu trung tính đúng sự thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Xem chữ có đọc được, nút có bấm được, ảnh có tràn không.",
+      "loai": "su-pham",
+      "vi_sao": "Bài (tiêu đề: trang 'chạy được trên máy bạn') bảo mở trang trên điện thoại ở mọi trường nhưng không nói một lần làm thế nào: tệp trang nằm trên máy tính không tự mở được trên điện thoại; cần đường dẫn xem trước của công cụ AI, đưa tệp sang điện thoại, hoặc chế độ xem thiết bị di động của trình duyệt. Người mới đứng ở bước cốt lõi của dự án mà không biết làm tiếp.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong sections[3] (trước khối thực hành) nêu hai cách thường dùng: mở đường dẫn xem trước mà công cụ đưa trên điện thoại, hoặc dùng chế độ xem điện thoại của trình duyệt để soát nhanh rồi vẫn bấm thử trên máy thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Lúc ghép, AI dễ \"dọn\" lại chữ của từng phần.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế trung tâm của bài (vì sao ghép làm đổi chữ đã duyệt, vì sao màn hình nhỏ làm lộ lỗi bố cục) chỉ được nêu, không được giải thích: AI viết lại cả trang thay vì chép từng phần, nên mỗi lần ghép là một lần sinh chữ mới; trang co lại theo bề ngang màn hình nên chữ, nút, ảnh đổi chỗ. Thân bài chỉ có một heading và một đoạn văn.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn giải thích AI sinh lại toàn bộ trang khi ghép (nên đoạn dài hay bị tóm, chỗ trống hay bị lấp), và một cách kiểm chữ cụ thể: đặt bản đã duyệt cạnh trang, đọc từng câu hoặc tìm (Ctrl+F) vài câu đặc trưng của mỗi phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Tên miền của trang web sau khi đăng",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu (tên miền, số khách mỗi ngày, cách khách tìm thấy tiệm trên mạng xã hội) không phải sai lầm người học thật sự mắc khi ghép trang; chúng nằm ngoài chủ đề nên bị loại ngay, câu bốn phương án thành câu một phương án (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành nhầm lẫn thật: 'Chỉ phần mới thêm vào, các phần đã kiểm thì giữ nguyên', 'Chỉ màu sắc, còn chữ thì AI luôn chép y nguyên', 'Chỉ thứ tự các phần, nội dung từng phần không đổi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Đọc bản rút gọn, nếu thấy ổn thì giữ luôn cả bản đó",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: bạn là người duyệt chữ, nên đọc bản rút gọn rồi chủ động chấp nhận chính là một lần duyệt mới - một người hiểu bài có thể bảo vệ lựa chọn này. Lời giải chỉ bác bằng 'dễ bỏ sót ý', không chỉ ra vì sao nó sai về nguyên tắc.",
+      "nguon": null,
+      "de_xuat": "Làm nhiễu sai rõ hơn, ví dụ 'Giữ bản rút gọn vì AI đã báo trước nên coi như bạn đồng ý', hoặc thêm điều kiện vào câu hỏi (đoạn bị cắt chứa giờ mở cửa và giá).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Ghi vào danh sách và nhờ thêm đúng mục thiếu, giữ nguyên phần khác",
+      "loai": "quiz",
+      "vi_sao": "Đáp án bảo nhờ AI thêm ngay mục thiếu, trong khi thân bài, application và scenario dạy 'Ghi chứ chưa sửa', 'Chưa cần sửa ngay', sửa từng điều ở bài sau. Câu hỏi 'bước đầu tiên' lại có đáp án gồm hai bước. Người học nhận hai chỉ dẫn trái nhau về cùng tình huống.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Ghi mục thiếu vào danh sách năm điều, kèm chụp màn hình chỗ đó, để sửa riêng ở bước sau', hoặc nói rõ trong thân bài rằng thiếu nội dung so với tờ phác là ngoại lệ cần bổ sung ngay.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Ghi năm điều muốn sửa thay vì sửa lung tung.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở keyTakeaways[3], closing[2] ('Ghi năm điều muốn sửa thay vì sửa lung tung một lúc.') và gần trùng với feynman.oneLiner, lead; flow và list ngay sau nó cũng lặp nhau (bước 'Mở trên điện thoại' và mục 'Kiểm điện thoại'). Quiz[3] và quiz[4] chép gần nguyên tình huống của scenario và aiLab.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vì sao năm điều chứ không phải bảy: mỗi điều là một vòng sửa-kiểm riêng); đổi list thành tiêu chí kiểm có cách làm thay vì nhắc lại flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Viết năm điều muốn sửa, sắp theo mức quan trọng, để làm ở chặng sau.",
+      "loai": "bien-tap",
+      "vi_sao": "Việc sửa diễn ra ở các bài kế tiếp của chính Chặng 56 (phần 'Sửa và làm cho đẹp'), không phải chặng sau. Bài dùng lẫn 'chặng sau' (whyItMatters, flow, realWorldExample) với 'bài sau' (list, scenario), trong khi 'Chặng' là đơn vị chính thức của lộ trình.",
+      "nguon": null,
+      "de_xuat": "Thống nhất thành 'ở các bài sau' hoặc 'ở phần sửa tiếp theo của chặng này'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code, exercise hay mã trong câu hỏi; không có gì để chạy. Đã đo độ dài phương án: đáp án là phương án dài nhất ở quiz[2] và practicePrompt, ở giữa ở các câu còn lại - không có mẹo độ dài."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một tình huống tiệm hoa xuyên suốt từ câu mở đầu, aiLab, scenario tới quiz, và kỷ luật 'ghép giữ nguyên chữ, kiểm lại cả trang, ghi chứ chưa sửa' rất hợp với người mới làm việc cùng AI.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, thân thiện; nhưng thân bài quá mỏng (một heading, một đoạn văn) và cùng vài ý được nhắc lại gần nguyên văn ở nhiều trường."
+}

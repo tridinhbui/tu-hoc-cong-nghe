@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tai-lieu-nao-khong-bao-gio-nen-tai-len",
+    "where": "sections[1].rows[2][2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật: bảng feynman (rows[2] 'Tuyệt đối không'), flow sections[4].steps[2].detail, keyTakeaways[2] và realWorldExample (hợp đồng nằm trong 3 tệp 'không đụng tới') xếp hợp đồng khách hàng vào ngăn cấm; trong khi quiz[3] khoá 'Không, hỏi pháp chế hoặc công nghệ thông tin trước', aiLab coi câu 'Hợp đồng khách hàng cần hỏi bộ phận pháp chế trước khi dùng' là câu ĐÚNG (không có error), scenario s2 ghi 'dữ liệu cá nhân và hợp đồng thì cần hỏi', và ending good/bad_contract nói 'gửi câu hỏi về hợp đồng cho pháp chế' / 'lẽ ra phải hỏi trước' - tức ngăn 'hỏi trước'. Có thể biện hộ một phần: aiLab và scenario là chính sách giả định của một công ty cụ thể (bài nói chính sách luôn được xem trước), và keyTakeaways[2] có điều kiện 'công cụ chưa được duyệt'. Nhưng feynman và flow không kèm điều kiện nào, còn quiz[3] là câu tổng quát không gắn chính sách nào, nên người học thực sự không biết hợp đồng thuộc ngăn nào. Hạ xuống Medium vì không câu chấm điểm nào bị khoá sai: quiz[3] không có phương án 'tuyệt đối không tải', đáp án khoá vẫn mở đầu bằng 'Không' và vẫn là phương án đúng nhất theo cả hai cách hiểu; hành động thực tế (không tải thẳng hợp đồng) giống nhau ở cả hai ngăn.",
+    "bang_chung": "Đọc lib/lessons-data/tai-lieu-nao-khong-bao-gio-nen-tai-len.json: sections[1].rows[2] = ['Tuyệt đối không','Sổ đỏ, giấy tờ tuỳ thân','Bảng lương, hồ sơ cá nhân, hợp đồng khách hàng']; sections[4].steps[2].detail '...dữ liệu cá nhân, tài chính, hợp đồng thì không tải'; keyTakeaways[2] '...hợp đồng khách hàng không đi vào công cụ chưa được duyệt'; quiz[3].correct=2 -> 'Không, hỏi pháp chế hoặc công nghệ thông tin trước'; aiLab segments[1] 'Hợp đồng khách hàng cần hỏi bộ phận pháp chế trước khi dùng' (không có trường error); scenario nodes.s2.text '...dữ liệu cá nhân và hợp đồng thì cần hỏi'. Thư mục verify-run/L111-2-a không tồn tại; không có mã cần chạy."
+  }
+]

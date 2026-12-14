@@ -1,0 +1,165 @@
+{
+  "unit": "L027-3",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt chạy đã hết ngay ở truy vấn đầu tiên (giới hạn chung 200 lượt cho mọi agent). Chỉ mở được trực tiếp 3 trang NBER bằng WebFetch; thuvienphapluat.vn trả 403, baohiemxahoi.gov.vn trả ECONNRESET, upwork.com trả 403. Mọi khẳng định về BHXH/BHYT/thuế vì vậy để chua-xac-minh, kèm số liệu theo hiểu biết nền cần người kiểm tra lại với văn bản gốc.",
+  "claims": [
+    {
+      "slug": "dinh-gia-dich-vu-freelance",
+      "where": "sections[3].variables[2].description (cũng ở explanation, keyTakeaways[1], quiz[0].explanation, application.secondary, summary.action)",
+      "quote": "Thường quanh 60% tổng thời gian làm việc trong tháng",
+      "claim": "Tỷ lệ giờ bán được (billable) của người làm tự do thường quanh 60%.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ghi rõ đây là quy tắc kinh nghiệm/ước lượng để khởi điểm (ví dụ: 'một mốc ước lượng hay dùng là khoảng 60%'), và giữ câu application.secondary bảo người học thay bằng số thật của mình. Bài đang dùng con số như một sự thật thống kê ở 5 chỗ.",
+      "ghi_chu": "Không tra được khảo sát (hết ngân sách tìm kiếm, upwork.com 403). Theo hiểu biết nền, 60-70% billable là mốc kinh nghiệm phổ biến trong cộng đồng freelancer/agency, không phải một số liệu khảo sát chuẩn. Kịch bản sections[7] lại nói 'khoảng một nửa' - không mâu thuẫn vì là số minh hoạ."
+    },
+    {
+      "slug": "dinh-gia-dich-vu-freelance",
+      "where": "sections[2].text",
+      "quote": "Thứ ba là phần bảo hiểm công ty từng đóng, nay bạn tự lo toàn bộ.",
+      "claim": "Người làm tự do phải tự đóng toàn bộ phần bảo hiểm mà công ty từng đóng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nêu cụ thể: người làm tự do chỉ tham gia được BHXH tự nguyện (chế độ hưu trí, tử tuất, trợ cấp thai sản) và BHYT hộ gia đình; không có ốm đau, TNLĐ-BNN, bảo hiểm thất nghiệp. Nên thêm một câu gợi ý tự tính mức đóng theo văn bản hiện hành thay vì một con số cố định.",
+      "ghi_chu": "Theo hiểu biết nền (cần đối chiếu Luật BHXH số 41/2024/QH15, hiệu lực 1/7/2025): BHXH tự nguyện đóng 22% mức thu nhập tự chọn, mức thấp nhất bằng chuẩn nghèo khu vực nông thôn (1,5 triệu) nên tối thiểu khoảng 330 nghìn/tháng, có hỗ trợ một phần từ Nhà nước. BHYT hộ gia đình 4,5% lương cơ sở cho người thứ nhất (với lương cơ sở 2,34 triệu là khoảng 105 nghìn/tháng). Lương cơ sở/chuẩn nghèo có thể đã đổi trong 2026 - chưa kiểm được. Nguồn chính thống không mở được (thuvienphapluat.vn 403, baohiemxahoi.gov.vn ECONNRESET). Ý chính của câu (bảo hiểm chuyển sang vai người làm tự do) là đúng về bản chất."
+    },
+    {
+      "slug": "dinh-gia-dich-vu-freelance",
+      "where": "quiz[3].question; sections[3].example.calculation",
+      "quote": "Cần về tay 24 triệu · chi phí 3 triệu · làm 160 giờ nhưng bán được 96 giờ · (24 + 3) ÷ 96",
+      "claim": "Chi phí 3 triệu/tháng đủ bù công cụ + bảo hiểm tự đóng cho người có lương cũ 24 triệu.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu giữ 3 triệu, ghi rõ là số minh hoạ và giả định đóng BHXH tự nguyện ở mức thấp. Nếu muốn ví dụ sát thực tế, nêu rằng giữ mức hưu tương đương lương 24 triệu thì riêng BHXH tự nguyện đã khoảng 22% x 24 triệu ≈ 5,3 triệu/tháng, nên chi phí thật có thể cao hơn nhiều.",
+      "ghi_chu": "Theo hiểu biết nền: phần người sử dụng lao động đóng cho lương 24 triệu khoảng 21,5% (BHXH 17% + TNLĐ-BNN 0,5% + BHYT 3% + BHTN 1%) ≈ 5,2 triệu/tháng. Vậy 3 triệu cho cả công cụ lẫn bảo hiểm KHÔNG đủ bù phần công ty đóng nếu người học muốn giữ cùng mức hưởng; chỉ đủ nếu đóng mức tối thiểu (~330 nghìn BHXH + ~105 nghìn BHYT). Không mở được văn bản gốc nên không hạ thành sai. Phép tính trong bài tự nhất quán: 27/96 ≈ 281, 24/96 = 250, 27/160 ≈ 169, 24/160 = 150; expectedOutput 281/425/183 đúng."
+    },
+    {
+      "slug": "dinh-gia-dich-vu-freelance",
+      "where": "sections[3].variables[0].description",
+      "quote": "Lấy mức bạn cần để giữ nguyên mức sống, chưa trừ thuế",
+      "claim": "Thu nhập mong muốn tính trước thuế; lương 24 triệu dùng làm mốc.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm rõ 24 triệu là lương gộp hay thực nhận. Nếu là lương gộp thì người làm công đã bị trừ 10,5% bảo hiểm phần người lao động, nên phép so sánh 'giữ nguyên mức sống' cần cùng một gốc.",
+      "ghi_chu": "Không phải lỗi luật; là điểm mơ hồ về gốc so sánh, ảnh hưởng tới việc người học tự tính."
+    },
+    {
+      "slug": "dinh-gia-dich-vu-freelance",
+      "where": "quiz[1].explanation",
+      "quote": "Thuế thì cả hai đều phải nộp, chỉ khác cách thu.",
+      "claim": "Người làm công và người làm tự do đều phải nộp thuế TNCN, chỉ khác cách thu.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể giữ. Nếu muốn cụ thể, nêu cách thu phổ biến với người làm tự do (khấu trừ tại nguồn khi nhận thù lao, hoặc khai theo hộ/cá nhân kinh doanh) và nhắc rằng Luật Thuế TNCN mới có thể đổi ngưỡng/mức từ 2026 - cần kiểm văn bản hiện hành trước khi viết số.",
+      "ghi_chu": "Theo hiểu biết nền, bản chất đúng (thu nhập từ tiền công và từ kinh doanh đều thuộc diện chịu thuế TNCN). Không mở được nguồn chính thống. Bài không nêu mức thuế cụ thể nào nên rủi ro hết hạn thấp."
+    },
+    {
+      "slug": "dinh-gia-dich-vu-freelance",
+      "where": "realWorldExample.description",
+      "quote": "Doanh thu khoảng 14 triệu, trừ phần mềm và bảo hiểm tự đóng còn khoảng 11 triệu.",
+      "claim": "95 giờ x 150 nghìn ≈ 14 triệu; trừ chi phí còn ≈ 11 triệu, dưới một nửa lương 24 triệu.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Kiểm số học: 95 x 150 = 14,25 triệu; 11 < 12 (một nửa của 24). Ví dụ minh hoạ, nhất quán nội bộ."
+    },
+    {
+      "slug": "thu-nhap-tu-san-pham-phu",
+      "where": "quiz[2].explanation (cũng ở sections[2].concepts[1].def, sections[5].segments[2].text)",
+      "quote": "Một khoá về công nghệ đang đổi nhanh mất giá trị trong một tới hai năm",
+      "claim": "Khoá học kỹ thuật quay sẵn mất giá trị trong 1-2 năm.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ghi là ước lượng: 'thường chỉ còn đúng trong khoảng một tới hai năm, tuỳ tốc độ thay đổi của công nghệ' và tránh trình bày như số liệu đo được.",
+      "ghi_chu": "Không tìm được số liệu về vòng đời doanh thu khoá học kỹ thuật (hết ngân sách tìm kiếm). Đây là nhận định hợp lý nhưng là ước lượng."
+    },
+    {
+      "slug": "thu-nhap-tu-san-pham-phu",
+      "where": "realWorldExample.description",
+      "quote": "khi bạn ấy bận ba tháng thì số người tài trợ giảm quá nửa",
+      "claim": "Ngừng bảo trì ba tháng thì người tài trợ thư viện mã nguồn mở giảm quá nửa.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đây là ví dụ kể chuyện không có nguồn; nên đánh dấu 'ví dụ minh hoạ' để người học không coi 'giảm quá nửa' là tỷ lệ chung.",
+      "ghi_chu": "Không có số liệu công khai được tra."
+    },
+    {
+      "slug": "thu-nhap-tu-san-pham-phu",
+      "where": "sections[4].text; quiz[3].explanation",
+      "quote": "hoặc khoản thu đến từ chính tiền của những người tham gia sau",
+      "claim": "Lời hứa thu cao không cần làm gì thì hoặc có người khác làm, hoặc là mô hình lấy tiền người sau trả người trước.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Đúng với định nghĩa mô hình Ponzi/kim tự tháp. Không cần số liệu."
+    },
+    {
+      "slug": "thu-nhap-tu-san-pham-phu",
+      "where": "explanation; sections[2].concepts",
+      "quote": "mức độ tự chạy và mức thu về gần như luôn đánh đổi nhau",
+      "claim": "Mức tự chạy và mức thu về đánh đổi nhau giữa bốn nhóm sản phẩm phụ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ như một khung tư duy; không trình bày như quy luật thống kê.",
+      "ghi_chu": "Nhận định khái niệm, không có số liệu thị trường cụ thể trong bài để tra."
+    },
+    {
+      "slug": "dau-tu-vao-ban-than-hoc-gi-co-roi",
+      "where": "explanation",
+      "quote": "Uy tín và giá là tín hiệu gián tiếp, và chúng thường tương quan yếu với mức tăng thu nhập thật.",
+      "claim": "Uy tín và giá của đơn vị đào tạo tương quan yếu với mức tăng thu nhập.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.nber.org/papers/w7322", "trich": "students who attended more selective colleges do not earn more than other students"},
+        {"url": "https://www.nber.org/papers/w17159", "trich": "estimates of the return to college selectivity fall substantially ... indistinguishable from zero"}
+      ],
+      "de_xuat": "Phần 'uy tín' có nghiên cứu hỗ trợ (Dale & Krueger về đại học chọn lọc ở Mỹ). Phần 'giá' thì cùng nghiên cứu ấy lại thấy học phí CÓ liên quan đáng kể tới thu nhập sau này. Nên viết hẹp lại: 'uy tín của nơi đào tạo, khi đã tính tới năng lực của chính người học, thường giải thích ít hơn người ta nghĩ' và bỏ hoặc làm mềm vế 'giá'.",
+      "ghi_chu": "Bằng chứng là về đại học Mỹ, không phải khoá học ngắn ở Việt Nam; NBER 7322 ghi rõ tuition is significantly related to later earnings, đi ngược vế 'giá' trong bài. Có ngoại lệ: nhóm có cha mẹ học vấn thấp thì lợi suất vẫn lớn (w17159)."
+    },
+    {
+      "slug": "dau-tu-vao-ban-than-hoc-gi-co-roi",
+      "where": "quiz[4].explanation (cũng ở keyTakeaways[3], quiz[4].options[0])",
+      "quote": "Kỹ năng diễn đạt hoạt động như một hệ số nhân lên mọi kỹ năng chuyên môn",
+      "claim": "Kỹ năng diễn đạt nhân giá trị mọi kỹ năng chuyên môn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.nber.org/papers/w21473", "trich": "particularly strong for jobs requiring high levels of both math skill and social skill"}
+      ],
+      "de_xuat": "Giữ ý nhưng ghi là nhận định có cơ sở, không phải hệ số đo được: 'nghiên cứu thị trường lao động cho thấy việc làm đòi hỏi cả kỹ năng chuyên môn lẫn kỹ năng giao tiếp tăng lương nhanh nhất'. Bỏ chữ 'mọi'.",
+      "ghi_chu": "Deming (NBER 21473) đo kỹ năng xã hội nói chung, không riêng 'viết và trình bày', và cho thấy sự bổ trợ với kỹ năng toán chứ không chứng minh 'nhân lên mọi kỹ năng'. Hỗ trợ một phần."
+    },
+    {
+      "slug": "dau-tu-vao-ban-than-hoc-gi-co-roi",
+      "where": "quiz[3].explanation",
+      "quote": "12 triệu chia 1,5 triệu là 8 tháng.",
+      "claim": "Hoàn vốn tiền mặt sau 8 tháng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể thêm 'trước thuế và bảo hiểm' vì 1,5 triệu tăng lương gộp không về tay đủ 1,5 triệu.",
+      "ghi_chu": "Kiểm số học: 12 / 1,5 = 8. Bài đã ghi chưa tính giá trị 100 giờ học trong caption biểu đồ."
+    },
+    {
+      "slug": "dau-tu-vao-ban-than-hoc-gi-co-roi",
+      "where": "quiz[2].explanation; explanation",
+      "quote": "Giá trị của chứng chỉ đến từ việc nó tiết kiệm công sàng lọc cho người tuyển",
+      "claim": "Chứng chỉ có giá trị chủ yếu ở ngành dùng nó để sàng lọc.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ; có thể nhắc rằng ở một số nghề chứng chỉ là điều kiện hành nghề theo luật (kế toán, kiểm toán...), khi đó giá trị không chỉ là sàng lọc.",
+      "ghi_chu": "Khớp với lý thuyết tín hiệu (signaling) nhưng không mở được nguồn trong lượt này."
+    }
+  ]
+}

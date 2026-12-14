@@ -1,0 +1,139 @@
+{
+ "slug": "tiem-lenh",
+ "id": 128,
+ "unit": "L006-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 3,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 68.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[2].text",
+   "quote": "và cả câu lệnh gửi cho một mô hình ngôn ngữ",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài xếp câu lệnh gửi cho mô hình ngôn ngữ vào cùng họ, rồi khẳng định cách chữa tận gốc là không trộn dữ liệu vào câu lệnh (closing: \"Mọi thứ khác chỉ là thu hẹp hậu quả\"). Với LLM không có kênh tham số tách riêng: lời nhắc và dữ liệu luôn là một chuỗi token, prompt injection không có cách đóng tận gốc, và phòng thủ chính chính là giới hạn quyền/duyệt hành động - thứ bài này gọi là \"chỉ giảm thiệt hại\". Người học áp mô hình này vào ứng dụng LLM sẽ tin có lời giải không tồn tại.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu nói rõ ngoại lệ: với mô hình ngôn ngữ không có cơ chế tham số, nên ở đó giới hạn quyền và người duyệt hành động là lớp chính (liên hệ bài khi-tai-lieu-ra-lenh-cho-ai).",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[1]",
+   "quote": "Truyền tham số là cách chữa tận gốc; lọc ký tự thì luôn thiếu.",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài khái quát \"truyền tham số\" cho cả họ (lệnh hệ điều hành, truy vấn thư mục, mẫu tài liệu), nhưng ở đó cách chữa có tên khác (truyền mảng đối số thay vì gọi shell; không dùng dữ liệu làm mẫu; với LDAP thường là escape theo ngữ cảnh), và bài không phân biệt escape/mã hoá đầu ra (cách chữa chính của bài sau) với lọc ký tự. Người học dễ hiểu là mọi biến đổi ký tự đều \"luôn thiếu\".",
+   "nguon": null,
+   "de_xuat": "Thêm một conceptTable hoặc câu nối: mỗi bộ diễn giải, cách tách kênh tương ứng; và phân biệt lọc (danh sách cấm) với escape đúng ngữ cảnh.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].nodes.keywords.text",
+   "quote": "chèn chú thích vào giữa từ khoá để lách qua",
+   "loai": "ky-thuat",
+   "vi_sao": "Chú thích SQL đóng vai khoảng trắng, nên chèn vào giữa từ khoá làm hỏng từ khoá chứ không lách được: chạy thử trên sqlite3 \"select 1 UN/**/ION select 2\" báo lỗi cú pháp, còn \"UNION/**/select\" mới chạy. Ngoài ra bộ lọc đã chặn được \"Union Trading\" thì không phân biệt hoa thường, nên \"viết hoa lẫn chữ thường để lách\" mâu thuẫn ngay trong cùng nút.",
+   "nguon": null,
+   "de_xuat": "Đổi thành kỹ thuật thật: dùng chú thích thay khoảng trắng giữa các từ khoá, hoặc lồng từ khoá (\"UNUNIONION\") khi bộ lọc chỉ xoá một lần.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[3]",
+   "quote": "Vì các hệ thống cũ không thể nâng cấp cách viết truy vấn",
+   "loai": "quiz",
+   "vi_sao": "Mã cũ không được sửa là một lý do thật khiến lỗ hổng này còn phổ biến; câu hỏi \"vì sao vẫn phổ biến\" mang tính nhận định nên người hiểu bài bảo vệ được phương án này (cũng như \"kẻ tấn công liên tục tìm kỹ thuật mới\").",
+   "nguon": null,
+   "de_xuat": "Thu hẹp câu hỏi (ví dụ \"Bài này cho rằng lý do chính...\") hoặc đổi nhiễu thành sai lầm rõ ràng như \"Vì truyền tham số làm truy vấn chậm hơn đáng kể\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].question",
+   "quote": "Nguyên nhân gốc của mọi lỗ hổng tiêm lệnh là gì?",
+   "loai": "quiz",
+   "vi_sao": "Năm câu quiz đều là câu nhắc lại định nghĩa/keyTakeaways; bài có exercise SQL nhưng không câu nào cho một đoạn truy vấn ghép chuỗi và hỏi đầu vào nào phá được nó hay dòng nào cần sửa.",
+   "nguon": null,
+   "de_xuat": "Thay một câu bằng câu đọc mã có rào ```: cho hàm tim ghép chuỗi và hỏi với tên x' OR '1'='1 nó trả về gì.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "title",
+   "quote": "Tiêm lệnh: dữ liệu bị đọc thành câu lệnh",
+   "loai": "bien-tap",
+   "vi_sao": "Cả bài không lần nào nêu thuật ngữ gốc \"injection\", \"SQL injection\", \"parameterized query\" hay \"prepared statement\" - những từ người học sẽ gặp trong mọi tài liệu và công cụ quét. \"Tiêm lệnh\", \"truyền tham số\" đứng một mình trái chuẩn mục 6.",
+   "nguon": null,
+   "de_xuat": "Lần đầu xuất hiện viết \"tiêm lệnh (injection, quen nhất là SQL injection)\" và \"truy vấn tham số (parameterized query / prepared statement)\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].text",
+   "quote": "Mọi cách chữa dựa trên danh sách cấm đều thua cuộc chơi ấy",
+   "loai": "bien-tap",
+   "vi_sao": "Ý \"lọc ký tự luôn thiếu\" xuất hiện ở whyItMatters, explanation, comparison, callout, practicePrompt, keyTakeaways, summary.commonMistake, feynman và scenario - gần như cùng một câu, không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Giữ ý này ở comparison + callout, viết lại các trường còn lại để nói hệ quả khác (ví dụ cách viết truy vấn động an toàn với tên cột).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].text",
+   "quote": "Một hình dạng, nhiều tên gọi",
+   "loai": "su-pham",
+   "vi_sao": "Bài chỉ có một heading; cơ chế dấu nháy đóng chuỗi sớm chỉ xuất hiện trong gợi ý của exercise, còn thân bài nêu nguyên lý mà không cho thấy một chuỗi tấn công cụ thể biến đổi câu lệnh ra sao trước khi người học làm bài tập.",
+   "nguon": null,
+   "de_xuat": "Thêm heading thứ hai dạng mệnh đề và một ví dụ câu lệnh trước/sau khi ghép ngay trong paragraph đầu (không chèn khối trước exercise).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[5] exercise.starter",
+   "ket_qua": "lech",
+   "ghi_chu": "Trượt đúng thiết kế: lần gọi thứ hai trả cả bảng."
+  },
+  {
+   "where": "sections[5] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "python3 + sqlite3, in đúng expectedOutput."
+  },
+  {
+   "where": "sections[7].nodes.wrap.text",
+   "ket_qua": "khop",
+   "ghi_chu": "Kiểm trên sqlite3: ORDER BY ? với tham số chuỗi không sắp theo cột nào, đúng như nút wrap mô tả."
+  },
+  {
+   "where": "sections[7].nodes.keywords.text",
+   "ket_qua": "lech",
+   "ghi_chu": "Kiểm trên sqlite3: UN/**/ION báo lỗi cú pháp, chú thích chèn giữa từ khoá không lách được."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Đây là họ lỗ hổng cổ điển nhất và vẫn nằm trong nhóm phổ biến nhất sau hai mươi năm. — cần tra thứ hạng Injection trong OWASP Top 10 bản mới nhất (2025) và mốc thời gian (SQL injection được mô tả công khai từ 1998, tức gần 30 năm)."
+ ],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "khi-tai-lieu-ra-lenh-cho-ai",
+   "noi_dung": "Bài kia dạy AI không phân biệt chắc chắn lệnh với chữ trong tài liệu và phòng thủ chính là giới hạn quyền + người duyệt; bài này gộp câu lệnh gửi mô hình ngôn ngữ vào họ tiêm lệnh rồi nói cách chữa tận gốc là không trộn, giới hạn quyền chỉ là giảm thiệt hại."
+  }
+ ],
+ "diem_manh": "Feynman phiếu yêu cầu và nhánh ORDER BY trong scenario dạy đúng chỗ người làm thật hay vấp: tham số không dùng được cho tên cột nên phải dùng danh sách cho phép.",
+ "giong_van": "Câu gọn, tự nhiên, giọng người giải thích cho đồng nghiệp; nhưng né hẳn thuật ngữ gốc (SQL injection, prepared statement) và lặp ý lọc ký tự quá nhiều lần."
+}

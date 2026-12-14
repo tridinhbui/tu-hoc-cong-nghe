@@ -1,0 +1,124 @@
+{
+  "slug": "soat-lich-ca-ai-vua-xep",
+  "id": 2091,
+  "unit": "L091-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 65.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "1) Thứ Tư sáng: Hoa -> Lan (Hoa nghỉ đủ 11 tiếng sau ca tối thứ Ba).",
+      "loai": "ky-thuat",
+      "vi_sao": "Phản hồi 'tốt' của aiLab đổi ca sáng thứ Tư của Hoa sang Lan, nhưng chính bảng ở sections[5].segments[2] ('Thứ Tư: Hoa ca sáng, Lan ca sáng, Minh ca tối.') đã có Lan ở ca sáng thứ Tư. Bản sửa được khen là mẫu xếp trùng Lan hai lần và làm ca sáng thứ Tư mất một người — đúng loại lỗi 'sửa một ô làm sai ô khác' bài dạy phải bắt, nhưng được trình bày như kết quả đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi người thay thành một người không có ca sáng thứ Tư và không làm ca tối thứ Ba (ví dụ Minh không hợp vì ca tối thứ Tư; chọn người khác trong bảng).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Ví dụ: nghỉ ít nhất 11 tiếng giữa hai ca, mỗi người nghỉ ít nhất 1 ngày trong tuần, tối thứ Bảy cần 3 người.",
+      "loai": "thoi-diem",
+      "vi_sao": "Bộ luật Lao động 2019 (Điều 109 khoản 2, theo hiểu biết của người audit, chưa mở văn bản) quy định người làm theo ca được nghỉ ít nhất 12 giờ trước khi chuyển sang ca khác. Bài đưa 11 tiếng làm 'luật quán' mẫu cho người học Việt Nam chép lại; nếu mức luật định là 12 giờ thì luật mẫu này thấp hơn mức tối thiểu, và callout dặn hỏi nhân sự không sửa được con số đã được khen là 'good'. Con số 11 tiếng lặp ở quiz[0], aiLab spotError và aiLab prompt.",
+      "nguon": null,
+      "de_xuat": "Tra Điều 109 BLLĐ 2019; nếu đúng 12 giờ thì đổi thành 12 tiếng (quiz[0] vẫn đúng: 8 < 12), hoặc nói rõ luật quán không được thấp hơn mức luật định.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[6].text",
+      "quote": "Tổng kết: Nam làm cả bảy ngày, không có ngày nghỉ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bảng spotError chỉ cho Nam ở thứ Ba và thứ Sáu, thứ Hai và thứ Tư không có Nam, còn thứ Năm và Chủ nhật không được liệt kê. Người học dò đúng cách bài dạy sẽ thấy dòng tổng kết mâu thuẫn bảng, và lỗi 'không có ngày nghỉ' không thể kiểm từ dữ liệu được đưa.",
+      "nguon": null,
+      "de_xuat": "Đưa đủ bảy ngày và để Nam xuất hiện cả bảy, bỏ dòng 'Tổng kết' để người học tự phát hiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[1].text",
+      "quote": "mà Nam đã làm ca tối thứ Ba.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bảng spotError ghi 'Thứ Ba: Hoa ca tối, Nam ca sáng, Tú ca tối.' — Nam làm ca sáng thứ Ba, nên lý do lỗi mới trong phản hồi này không khớp bảng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành Tú (người làm ca tối thứ Ba).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "Bạn đã tìm ra ba chỗ sai trong bảng.",
+      "loai": "su-pham",
+      "vi_sao": "aiLab spotError ngay trước có bốn dòng lỗi (Hoa ca liền, tối thứ Bảy thiếu người, Mai thứ Bảy, Nam không nghỉ); phạm vi 'chỉ sửa 3 chỗ' bỏ mất lỗi Mai ca sáng thứ Bảy, nên bản sửa 'tốt' vẫn để Mai làm thứ Bảy.",
+      "nguon": null,
+      "de_xuat": "Đổi thành bốn chỗ và đưa Mai thứ Bảy vào phạm vi và phản hồi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì xếp lại làm AI mất giọng của bạn",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu vô nghĩa ('Vì xếp lại làm AI mất giọng của bạn', 'Vì AI chỉ sửa được một ô mỗi lần') bị loại ngay; đáp án đúng là phương án dài nhất và là phương án duy nhất không mở đầu bằng 'Vì' — hai dấu hiệu lộ đáp án.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật (ví dụ 'Vì xếp lại tốn nhiều lượt hỏi AI hơn sửa từng ô') và đồng nhất cách mở câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba loại lỗi hay gặp",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài là nhãn, không phải mệnh đề; sau nó là chuỗi flow → aiLab → comparison → callout → aiLab → list → closing không heading. Khối list đứng liền closing. Vì sao AI tự khẳng định 'không vi phạm' chỉ được nêu ở callout, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần dò theo hàng/cột và phần sửa khoanh vùng; bỏ list lặp flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Bảng mới luôn dài hơn bảng cũ nên nhân viên khó đọc hơn nhiều",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, không phải sai lầm người học thật mắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'Bảng mới có thể vẫn còn đúng ba lỗi cũ vì AI không nhớ đã sai ở đâu' hoặc sai lầm thật tương tự.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có khối mã. python3: 23h→7h = 8 tiếng < 11, khoá đúng."
+    },
+    {
+      "where": "quiz[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "6 × 7 = 42 cần, 8 × 5 = 40 có, 8 × 6 = 48 trong nhiễu đúng số học; khoá đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Ví dụ: nghỉ ít nhất 11 tiếng giữa hai ca — Bộ luật Lao động 2019 Điều 109 có quy định nghỉ tối thiểu 12 giờ trước khi chuyển ca không, còn hiệu lực ở 2026-11?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình dò theo hàng (người) rồi theo cột (ca) rõ, có flow năm bước có detail và một aiLab spotError cho người học tự bắt lỗi.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng dữ liệu minh hoạ giữa các khối không nhất quán và cấu trúc thiếu heading."
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "ai-trong-cong-viec-lap-trinh-bat-dau-tu-dau",
+  "id": 1261,
+  "unit": "L057-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[3]",
+      "quote": "Những việc lặp đi lặp lại theo đúng một khuôn mà bạn đã làm nhiều lần trước đây",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu cũng đúng theo chính tiêu chí của bài: việc lặp theo khuôn bạn đã làm nhiều lần là việc bạn đánh giá kết quả nhanh nhất, và đáp án đúng lẫn bảng so sánh đều xếp \"sinh khuôn mẫu\" vào nhóm giao được. explanation không bác phương án này; người hiểu bài bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật không giao với tiêu chí, vd. \"Những việc cần quyết định nhanh nên không có thời gian tự cân nhắc kỹ\", hoặc thêm vào explanation vì sao \"đã làm nhiều lần\" chưa đủ (vd. khi khuôn có ràng buộc riêng).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Đọc mã lạ, sinh khuôn mẫu, đề xuất trường hợp biên, dịch mã sang ngôn ngữ khác - luôn có sẵn thứ để đối chiếu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Dịch mã sang ngôn ngữ khác không kiểm chứng nhanh được bằng mắt: khác biệt ngữ nghĩa (chia số nguyên, tràn số, thứ tự đánh giá, xử lý null/chuỗi) chỉ lộ ra khi chạy kiểm thử. Xếp nó cạnh \"đọc mã lạ\" là quá đơn giản hoá mà không báo trước.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"dịch mã\" khỏi nhóm kiểm chứng nhanh, hoặc nói rõ điều kiện: kiểm chứng nhanh chỉ khi có sẵn bộ kiểm thử chạy được trên cả hai bản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].label",
+      "quote": "Nó sai với vẻ tự tin y hệt lúc nó đúng",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở explanation, diagram, callout, keyTakeaways[1], quiz[0].explanation - năm vị trí cùng nguyên câu, không vị trí nào thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ ở callout; viết lại các vị trí sau để thêm ý mới, vd. hệ quả cho quy trình (luôn có bước đối chiếu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Rủi ro gốc",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn (\"Rủi ro gốc\", \"Tiêu chí phân loại\", \"Điều ngược trực giác\"), đọc riêng không ra mạch lập luận; thân bài hiển thị chỉ có bốn đoạn ngắn và một comparison vì feynman nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, vd. \"AI sai với giọng y hệt lúc đúng\" → \"Vì vậy hỏi: mất bao lâu để biết nó sai?\" → \"Chỗ bạn yếu nhất là chỗ nguy hiểm nhất\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Chỗ bạn yếu nhất không phải chỗ AI giúp nhiều nhất mà là chỗ nguy hiểm nhất: chưa biết làm thì không có gì để đối chiếu, sai hay đúng bạn cũng nhận.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không cho một ví dụ cụ thể (mã, câu hỏi, câu trả lời sai) cho thấy cái sai trông thế nào và đối chiếu mất bao lâu; vì sao mô hình nói trôi chảy cả khi sai cũng không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ví dụ cụ thể: một câu trả lời sai về một mô-đun và bước đối chiếu mười giây với mã.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Tiêu chí nào quyết định một việc có nên giao cho AI không?",
+      "loai": "quiz",
+      "vi_sao": "Cả năm câu quiz đều hỏi lại khẳng định của bài (\"Vì sao…\", \"Tiêu chí nào…\"); không câu nào đưa một việc cụ thể để người học tự phân loại - áp dụng chỉ có ở practicePrompt và scenario.",
+      "nguon": null,
+      "de_xuat": "Thay một hai câu bằng tình huống: cho một việc cụ thể (vd. viết migration cho bảng đang chạy) và hỏi giao phần nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.bo.text",
+      "quote": "Không sai, nhưng bạn đã bỏ qua chính việc AI làm tốt và rẻ nhất.",
+      "loai": "su-pham",
+      "vi_sao": "Nhánh này gắn ending \"bad\" dù tự nhận \"Không sai\"; kết cục đúng nhưng chậm được tính ngang với kết cục ghi tài liệu sai, làm mờ thông điệp về rủi ro.",
+      "nguon": null,
+      "de_xuat": "Đổi ending thành trung tính nếu kiểu khối cho phép, hoặc viết lại để hậu quả chậm trễ cụ thể hơn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "AI trong sản phẩm, Bài 1: Bắt đầu từ đâu",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói \"AI trong sản phẩm\" trong khi slug và nội dung là dùng AI trong công việc lập trình hằng ngày, không phải đưa AI vào sản phẩm.",
+      "nguon": null,
+      "de_xuat": "Đổi tên chặng/tiêu đề cho khớp nội dung, vd. \"AI trong công việc lập trình\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Phần lớn người dùng AI để viết mã dừng lại ở mức hỏi vặt — có khảo sát nào ủng hộ khẳng định \"phần lớn\" này không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tiêu chí \"mất bao lâu để biết nó sai\" được giữ nhất quán qua câu mở đầu, scenario và practicePrompt, và scenario có các nhánh hậu quả cụ thể, sát việc thật.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng heading là nhãn và cùng một câu \"sai với vẻ tự tin y hệt lúc đúng\" lặp ở năm trường."
+}

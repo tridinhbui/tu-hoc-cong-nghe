@@ -1,0 +1,29 @@
+{
+  "unit": "L099-1",
+  "claims": [
+    {
+      "slug": "bat-loi-nguyen-nhan-goc-do-ai-de-xuat",
+      "where": "sections[3] (paragraph, sau heading \"Vì sao AI hay dừng quá sớm\")",
+      "quote": "AI được huấn luyện để trả lời gọn và tự tin.",
+      "claim": "Mô hình ngôn ngữ được huấn luyện để trả lời gọn và tự tin.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://arxiv.org/abs/2509.04664",
+          "trich": "training and evaluation procedures reward guessing over acknowledging uncertainty"
+        },
+        {
+          "url": "https://openai.com/index/why-language-models-hallucinate/",
+          "trich": "accuracy-based evals ... penalize humility and reward guessing"
+        },
+        {
+          "url": "https://arxiv.org/abs/2511.12573v1",
+          "trich": "reward models ... favor longer responses (length bias in RLHF)"
+        }
+      ],
+      "de_xuat": "Viết lại: \"AI thường trả lời tự tin, kể cả khi không chắc: cách huấn luyện và chấm điểm mô hình hay thưởng cho việc đưa ra một đáp án hơn là thừa nhận chưa biết.\" Bỏ vế \"được huấn luyện để trả lời gọn\".",
+      "ghi_chu": "Đúng một nửa. Vế 'tự tin' có nguồn: Kalai và cộng sự (OpenAI/Georgia Tech, 2025) cho thấy huấn luyện và đánh giá thưởng cho việc đoán hơn là nói 'không biết'. Vế 'gọn' thì ngược với bằng chứng: nhiều nghiên cứu về RLHF ghi nhận reward model thiên về câu trả lời DÀI hơn (length bias). Ý sư phạm của đoạn (AI chốt một nguyên nhân phổ biến, nghe hợp lý) vẫn đứng được, nên người học không bị dẫn sai về thao tác; chỉ phần giải thích cơ chế là không chính xác. Câu trích nguồn là diễn ý, không phải nguyên văn."
+    }
+  ]
+}

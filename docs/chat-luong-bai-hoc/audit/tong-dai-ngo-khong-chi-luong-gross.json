@@ -1,0 +1,146 @@
+{
+  "slug": "tong-dai-ngo-khong-chi-luong-gross",
+  "id": 304,
+  "unit": "L027-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[3].concepts[1].def",
+      "quote": "Không ảnh hưởng tiền về tay tháng này",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai. Người lao động tự đóng 8% hưu trí-tử tuất, 1,5% BHYT và 1% BHTN (tổng 10,5%) trên chính tiền lương làm căn cứ đóng. Đóng trên 25 triệu thay vì khoảng 5 triệu làm người lao động mất thêm khoảng 2,1 triệu mỗi tháng trước thuế (bù một phần nhờ khoản đóng được trừ khi tính thuế TNCN). Bài luong-gross-net-thue-va-bao-hiem nói đúng điều ngược lại: \"Hạ lương đóng xuống mức tối thiểu thì net tháng này cao hơn\". Người học áp dụng bảng này sẽ tưởng đóng trên toàn lương là lợi thuần, không có giá trong tiền về tay.",
+      "nguon": "Luật Bảo hiểm xã hội và Luật Việc làm: tỷ lệ đóng của người lao động 8% + 1,5% + 1% trên tiền lương tháng đóng bảo hiểm; mâu thuẫn trực tiếp với luong-gross-net-thue-va-bao-hiem trong kho",
+      "de_xuat": "Viết: \"Đóng trên lương cao hơn thì tiền về tay tháng này ít hơn (người lao động đóng 10,5%), đổi lại lương hưu, thai sản, thất nghiệp tính trên con số lớn hơn và công ty đóng thêm phần của họ.\"",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Tiền về tay hằng tháng nhìn giống nhau, nhưng khoản tích lũy dài hạn thì không.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi với conceptTable: nơi đóng trên phần cơ bản thấp cho tiền về tay CAO hơn (người lao động đóng ít hơn), không phải \"giống nhau\". Lời giải che mất chính đánh đổi mà người học cần cân khi so hai lời mời.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Nơi đóng trên phần cơ bản thấp cho tiền về tay nhiều hơn một chút mỗi tháng, đổi lại khoản tích lũy dài hạn nhỏ hơn hẳn.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì mức đóng cao hơn giúp giảm số thuế thu nhập cá nhân phải nộp mỗi tháng",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu này đúng về sự kiện: các khoản bảo hiểm bắt buộc người lao động đóng được trừ khỏi thu nhập trước khi tính thuế TNCN, nên mức đóng cao hơn làm thuế tháng đó giảm. Đó cũng là một lý do thật để đưa mức đóng vào phép so sánh (nó đổi net). Người hiểu luật thuế bảo vệ được câu này.",
+      "nguon": "Luật Thuế TNCN: các khoản đóng bảo hiểm bắt buộc được trừ khi xác định thu nhập tính thuế từ tiền lương, tiền công",
+      "de_xuat": "Thay bằng ngộ nhận thật, ví dụ \"Vì phần công ty đóng bảo hiểm được cộng thẳng vào lương trả hằng tháng\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Thưởng ký hợp đồng, ngày phép và mốc xem xét lại mức lương",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dựa vào \"thưởng ký hợp đồng\" và \"mốc xem xét lại mức lương\", hai khái niệm thân bài không dạy (chỉ xuất hiện ở keyTakeaways[3] và trong chính câu này). Thân bài chỉ nói ngày phép \"thường là khoản dễ thương lượng nhất\". Câu chỉ trả lời được nhờ loại trừ ba phương án pháp lý.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph (làm giàu trong khối sections[2]) hai câu về khoản chi một lần và mốc xem xét lại khi quỹ lương cứng, hoặc đổi câu hỏi về điều thân bài đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "nhiều nơi chỉ đóng trên mức tối thiểu để giảm chi phí",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài trình bày việc đóng trên mức tối thiểu như một biến số bình thường giữa các lời mời mà không nói rằng căn cứ đóng theo luật gồm tiền lương cộng phụ cấp lương và các khoản bổ sung cố định; đóng thấp hơn lương thực trả là vi phạm, chỉ một số phụ cấp (ăn trưa, đi lại, điện thoại...) mới được loại khỏi căn cứ. Người học không biết đó là quyền của mình để hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: \"Theo luật, căn cứ đóng gồm lương và các phụ cấp cố định; nếu phần lớn lương bị gọi là phụ cấp để né đóng, đó là dấu hiệu đáng hỏi lại.\" Kiểm lại theo Luật BHXH 2024 (hiệu lực 1/7/2025).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "tức hơn 8% tổng thu nhập",
+      "loai": "ky-thuat",
+      "vi_sao": "Nơi A nhận 13 tháng = 325 triệu, nơi B 14 tháng = 350 triệu; 25/325 = 7,7% và 25/350 = 7,1%. Chỉ \"hơn 8%\" khi chia cho 300 triệu lương 12 tháng, mà đó không phải \"tổng thu nhập\".",
+      "nguon": null,
+      "de_xuat": "Viết \"khoảng 7-8% tổng thu nhập\" hoặc \"hơn 8% lương mười hai tháng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "nơi B hơn khoảng ba mươi lăm tới bốn mươi triệu",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số không kiểm lại được từ dữ liệu ví dụ: chênh thưởng là 25 triệu, hỗ trợ ăn trưa không ghi mức, và không rõ có tính phần công ty đóng bảo hiểm hay không (nếu tính, riêng phần công ty đóng khoảng 21,5% trên phần chênh căn cứ đã hơn 40 triệu/năm). Ví dụ cũng bỏ qua phần người lao động đóng thêm ở nơi B.",
+      "nguon": null,
+      "de_xuat": "Ghi mức ăn trưa và nói rõ phép cộng: \"25 triệu thưởng + 12 triệu ăn trưa, chưa tính bảo hiểm và sáu ngày phép\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "Mã hiện cộng cả thưởng hứa miệng và bỏ ngày phép, nên xếp sai lời mời.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nhấn mạnh mức đóng bảo hiểm là khoản \"ảnh hưởng dài nhất\", nhưng exercise, chart và mọi phép tính đều bỏ qua bảo hiểm; không có quiz đọc mã dù bài có exercise. Cả bài cũng chỉ có một heading, nên cơ chế bảo hiểm (ai đóng bao nhiêu, trên lương nào) không có chỗ được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu quiz dự đoán đầu ra của exercise (nhiễu 420 = 30×12 + 30×2, cộng thưởng hứa miệng); bổ sung vào paragraph phần cơ chế đóng bảo hiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In A 420.0, B 336.0, \"Cao hơn: A\" - trượt đúng ý đồ."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput (390.0 / 395.8 / B). Sửa một nửa (bỏ hứa miệng, quên phép) ra 392.0, vẫn trượt - đầu ra phụ thuộc đủ ba quy tắc."
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính tay: 28×13 = 364, 25×15 = 375."
+    },
+    {
+      "where": "quiz[3].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "6 × 25/22 = 6,8 triệu, \"khoảng bảy triệu\" chấp nhận được."
+    },
+    {
+      "where": "sections[6] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "360/30/0 và 336/56/3,8 khớp lời giải exercise."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "nhiều nơi chỉ đóng trên mức tối thiểu để giảm chi phí - căn cứ đóng BHXH bắt buộc theo Luật BHXH 2024 (hiệu lực 1/7/2025) gồm những khoản nào; đóng trên mức tối thiểu có hợp pháp không?",
+    "Thưởng tháng 13 không được miễn thuế - nó là thu nhập chịu thuế như lương - còn đúng dưới Luật Thuế TNCN sửa đổi (nếu có hiệu lực 2026) không?",
+    "nơi B hơn khoảng ba mươi lăm tới bốn mươi triệu - phép tính gồm những khoản nào?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "luong-gross-net-thue-va-bao-hiem",
+      "noi_dung": "Bài 333 viết \"Hạ lương đóng xuống mức tối thiểu thì net tháng này cao hơn\"; bài này viết mức đóng bảo hiểm \"Không ảnh hưởng tiền về tay tháng này\" và \"Tiền về tay hằng tháng nhìn giống nhau\"."
+    }
+  ],
+  "diem_manh": "Exercise xây đúng ba quy tắc định giá của bài, trượt khi sửa nửa vời, và chart dùng lại đúng số liệu của exercise.",
+  "giong_van": "Câu gọn, tự nhiên; ví dụ số liệu nhất quán giữa practicePrompt, exercise và chart, nhưng phần bảo hiểm bị nói sai cơ chế."
+}

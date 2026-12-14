@@ -1,0 +1,126 @@
+{
+  "unit": "L080-4",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt đã hết ngay từ truy vấn đầu tiên (giới hạn chung 200 lượt/turn). Chỉ mở được bằng WebFetch một trang chính thức (Gboard Help). Các trang văn bản pháp luật (thuvienphapluat.vn) trả 403. Mọi khẳng định pháp lý vì vậy để chua-xac-minh, kèm ghi chú từ hiểu biết nền cần người kiểm tra lại.",
+  "claims": [
+    {
+      "slug": "ai-tren-dien-thoai-ca-nhan-va-cong-cu-cong-ty-duyet",
+      "where": "quiz[2].question",
+      "quote": "Bàn phím AI trên điện thoại hay gửi nội dung bạn gõ lên máy chủ.",
+      "claim": "Bàn phím AI thường xuyên (\"hay\") gửi nội dung gõ lên máy chủ.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://support.google.com/gboard/answer/12373137",
+          "trich": "federated learning doesn't send the text you speak or type to Google"
+        }
+      ],
+      "de_xuat": "Đổi thành \"Một số bàn phím AI trên điện thoại gửi nội dung bạn gõ lên máy chủ để xử lý.\" cho khớp với phần dạy (\"có loại gửi\") và lời giải (\"Một số bàn phím thông minh\").",
+      "ghi_chu": "Gboard, bàn phím phổ biến nhất trên Android, theo trang trợ giúp chính thức giữ văn bản gõ trên máy và chỉ gửi cập nhật mô hình. Chữ \"hay\" khái quát quá mức; rủi ro có thật với một số bàn phím bên thứ ba, bàn phím có tính năng viết bằng AI/LLM trên đám mây, hoặc tính năng đồng bộ/sao lưu. Không xác minh được SwiftKey/Samsung do hết ngân sách tìm kiếm. Phần dạy (sections[5].items[1]) và lời giải đã viết đúng mức; chỉ thân câu hỏi bị lệch."
+    },
+    {
+      "slug": "ai-tren-dien-thoai-ca-nhan-va-cong-cu-cong-ty-duyet",
+      "where": "sections[5].items[1]",
+      "quote": "Bàn phím thông minh: có loại gửi những gì bạn gõ lên máy chủ để gợi ý.",
+      "claim": "Có những bàn phím thông minh gửi nội dung gõ lên máy chủ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.google.com/gboard/answer/12373137",
+          "trich": "Federated learning keeps typed text on device; learned updates go to Google"
+        }
+      ],
+      "de_xuat": "Giữ nguyên; cách viết \"có loại\" là đúng mức. Có thể nêu ví dụ loại rủi ro: tính năng viết bằng AI chạy trên đám mây, đồng bộ từ điển cá nhân.",
+      "ghi_chu": "Nguồn mở được chỉ xác nhận Gboard KHÔNG gửi văn bản gõ (mặc định). Khẳng định 'có loại gửi' hợp lý nhưng chưa có nguồn chính thức cụ thể trong lượt này."
+    },
+    {
+      "slug": "ai-tren-dien-thoai-ca-nhan-va-cong-cu-cong-ty-duyet",
+      "where": "explanation",
+      "quote": "ghi âm cần người tổ chức đồng ý và một công cụ công ty biết và kiểm soát được",
+      "claim": "Ghi âm cuộc họp cần sự đồng ý của người tổ chức.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Cân nhắc viết: \"ghi âm cần người tổ chức và những người tham dự biết, đồng ý\" - vì giọng nói, lời nói là dữ liệu cá nhân của từng người dự họp, không chỉ của người tổ chức.",
+      "ghi_chu": "Không tra được văn bản (WebSearch hết ngân sách, thuvienphapluat 403). Theo hiểu biết nền, cần kiểm lại: Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026 (thay khung của Nghị định 13/2023/NĐ-CP, được hướng dẫn bằng nghị định mới); sự đồng ý về xử lý dữ liệu cá nhân là của chủ thể dữ liệu - tức từng người bị ghi âm - trừ các ngoại lệ luật định. Người tổ chức đồng ý là điều kiện nội bộ hợp lý nhưng không thay thế sự đồng ý/thông báo cho người tham dự, nhất là người ngoài công ty (khách hàng). Nếu xác nhận, mức độ nên là Medium (thiếu, không phải sai)."
+    },
+    {
+      "slug": "ai-tren-dien-thoai-ca-nhan-va-cong-cu-cong-ty-duyet",
+      "where": "sections[5].items[0]",
+      "quote": "Ứng dụng ghi âm và tóm tắt cuộc họp: bản ghi chứa lời của nhiều người, cần người tổ chức đồng ý.",
+      "claim": "Bản ghi chứa lời nhiều người nên cần người tổ chức đồng ý.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "\"...bản ghi chứa lời của nhiều người, cần người tổ chức đồng ý và người dự họp được báo trước.\"",
+      "ghi_chu": "Câu tự nêu lý do là 'lời của nhiều người' nhưng kết luận chỉ đòi người tổ chức - lệch logic ngay trong câu. Về pháp lý xem ghi chú ở claim explanation; chưa tra được nguồn."
+    },
+    {
+      "slug": "ai-tren-dien-thoai-ca-nhan-va-cong-cu-cong-ty-duyet",
+      "where": "sections[9].text",
+      "quote": "Quy định cụ thể về ghi âm cuộc họp, dữ liệu khách hàng và thiết bị cá nhân khác nhau giữa các công ty.",
+      "claim": "Quy định về ghi âm, dữ liệu khách hàng, thiết bị cá nhân khác nhau theo công ty.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Thêm một vế: \"...khác nhau giữa các công ty, và ngoài quy định công ty còn có luật bảo vệ dữ liệu cá nhân áp dụng cho mọi nơi. Khi không chắc, hỏi IT hoặc bộ phận pháp chế.\"",
+      "ghi_chu": "Đúng về quy định nội bộ, nhưng có thể khiến người học nghĩ đây chỉ là chuyện chính sách công ty. Dữ liệu khách hàng và giọng nói người dự họp là dữ liệu cá nhân theo pháp luật chung (Luật 91/2025/QH15, cần kiểm lại). Nên nêu tên khung pháp luật một cách chung, không cần trích điều khoản."
+    },
+    {
+      "slug": "ai-tren-dien-thoai-ca-nhan-va-cong-cu-cong-ty-duyet",
+      "where": "explanation",
+      "quote": "Xoá sau họp không thu hồi được thứ đã gửi lên máy chủ của ứng dụng.",
+      "claim": "Xoá bản ghi trên máy không xoá bản đã tải lên máy chủ ứng dụng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Nguyên tắc chung đúng với ứng dụng xử lý trên đám mây; thời gian lưu phụ thuộc điều khoản từng ứng dụng. Không cần nguồn riêng."
+    },
+    {
+      "slug": "ai-tren-dien-thoai-ca-nhan-va-cong-cu-cong-ty-duyet",
+      "where": "sections[5].items[2]; quiz[4].options[3]",
+      "quote": "Ảnh chụp bảng trắng, màn hình, tài liệu: điện thoại có thể tự sao lưu lên đám mây cá nhân.",
+      "claim": "Ảnh trên điện thoại có thể tự động sao lưu lên đám mây cá nhân.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Phù hợp với tính năng sao lưu ảnh phổ biến (iCloud Photos, Google Photos); chữ 'có thể' đúng mức. Không tra được nguồn trong lượt này."
+    },
+    {
+      "slug": "ai-tren-dien-thoai-ca-nhan-va-cong-cu-cong-ty-duyet",
+      "where": "sections[5].items[3]",
+      "quote": "Ứng dụng dịch và ứng dụng chat miễn phí: nội dung bạn dán có thể được lưu theo điều khoản của họ.",
+      "claim": "Ứng dụng dịch/chat miễn phí có thể lưu nội dung theo điều khoản.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Khẳng định chung, dùng 'có thể', không nêu tên sản phẩm; rủi ro hết hạn thấp."
+    },
+    {
+      "slug": "ai-tren-dien-thoai-ca-nhan-va-cong-cu-cong-ty-duyet",
+      "where": "sections[5].items[4]",
+      "quote": "Trợ lý cài sẵn trên điện thoại: bật quyền đọc thông báo hay tin nhắn là cho nó thấy cả tin nhắn công việc.",
+      "claim": "Cấp quyền đọc thông báo/tin nhắn cho trợ lý cho phép nó thấy tin nhắn công việc.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Đúng về cơ chế quyền truy cập thông báo trên Android/iOS theo hiểu biết chung; không tra được nguồn."
+    },
+    {
+      "slug": "ai-tren-dien-thoai-ca-nhan-va-cong-cu-cong-ty-duyet",
+      "where": "quiz[0].options[3]; quiz[0].explanation",
+      "quote": "Công ty không quản lý được, không thu hồi được, và điều khoản dữ liệu khác",
+      "claim": "Tài khoản AI cá nhân có điều khoản dữ liệu khác tài khoản doanh nghiệp, công ty không quản lý/thu hồi được.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Phù hợp với cách các nhà cung cấp lớn tách gói cá nhân và gói doanh nghiệp (quản trị viên, không dùng dữ liệu để huấn luyện mặc định ở gói doanh nghiệp); lời giải đã viết thận trọng 'có thể khác nhau'. Không tra được nguồn trong lượt này."
+    }
+  ]
+}

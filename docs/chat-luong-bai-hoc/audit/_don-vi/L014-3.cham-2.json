@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "case-mot-hang-doi-bi-ton-dong",
+    "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 2},
+    "total": 55,
+    "critical": false,
+    "ly_do_chinh": "Quy tắc lõi 'vào phẳng, ra giảm → phía dưới hỏng, thêm người tiêu thụ làm nặng thêm' bị khái quát quá mức (người tiêu thụ chết/rebalance hay tin độc cũng cho đúng hình đó, mà thêm người tiêu thụ lại đúng); lời giải quiz[1] xếp sai 'số người tiêu thụ giảm' vào nhóm phía dưới và tự nhận ba nhiễu 'có thể đúng', quiz[2] coi 'tạm dừng hoàn toàn' là sai trong khi nhánh good của scenario làm đúng việc đó. Thân bài mỏng (2 paragraph), lặp ý dày giữa whyItMatters/lead, realWorldExample/closing, DLQ ở bốn chỗ; consumer/producer/dead-letter queue dịch tự chế không kèm từ gốc; bài tập chạy khớp nhưng qua được bằng sửa dấu và in cứng kết luận."
+  }
+]

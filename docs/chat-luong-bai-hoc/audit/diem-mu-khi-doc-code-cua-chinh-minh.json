@@ -1,0 +1,133 @@
+{
+  "slug": "diem-mu-khi-doc-code-cua-chinh-minh",
+  "id": 1235,
+  "unit": "L054-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[12].nodes.b.choices[1].label",
+      "quote": "Để cách một đêm rồi đọc lại bằng cách đổi cỡ chữ hoặc đọc từ dưới lên",
+      "loai": "su-pham",
+      "vi_sao": "Tình huống thưởng nhánh good cho việc đọc từ dưới lên (nút good: \"Sáng hôm sau đọc từ dưới lên, bạn thấy ngay một điều kiện so sánh ngược dấu\"), trong khi practicePrompt.explanation của chính bài loại đúng cách này: \"Đọc ngược từ dưới lên có tác dụng với việc soát chính tả nhưng nó phá luôn mạch logic, nên không dùng được cho code.\" Người học nhận hai đáp án ngược nhau cho cùng một kỹ thuật trong một bài.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn và nút good sang cách đã được bài bảo vệ (để cách một đêm rồi đọc bản khác biệt, hoặc đổi cỡ chữ/phông), bỏ 'đọc từ dưới lên'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì bản khác biệt ngắn hơn nên bạn đọc hết được trong thời gian ngắn hơn nhiều",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: lời giải tự nhận \"Việc nó ngắn hơn cũng có ích thật\", trong khi câu hỏi \"Vì sao nên đọc bản khác biệt...\" không giới hạn ở lý do chính. Người học chọn phương án này nêu một lý do có thật và bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Thêm 'chủ yếu' vào câu hỏi, hoặc thay nhiễu bằng một sai lầm thật (vd. 'vì diff cho thấy cả ngữ cảnh của mọi hàm bị ảnh hưởng').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[2]",
+      "quote": "Đổi cách trình bày: đọc bản khác biệt thay vì đọc lại cả tệp, để cô lập đúng phần vừa đổi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy đọc riêng diff như cách chữa mà không nêu giới hạn: lỗi thường nằm ở chỗ phần vừa đổi tương tác với phần không đổi (hàm gọi tới, giả định ở chỗ khác), mà diff giấu đi. practicePrompt còn khuyên đọc diff 'thay vì đọc lại toàn bộ tệp'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: đọc diff để thấy cái mới, rồi mở các chỗ gọi tới/được gọi để kiểm giả định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "Đừng đọc lướt: đọc to từng dòng, đặc biệt dòng for, như thể bạn đọc mã của người lạ.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài chỉ thẳng dòng có lỗi và cho sẵn đích (tổng 400, trung bình 100), nên bài tập thành tìm off-by-one có chỉ dẫn; nó cũng không tái tạo được điểm mù bài dạy vì đây không phải mã người học tự viết.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'đặc biệt dòng for'; cân nhắc cho người học viết một hàm trước rồi mới soát, hoặc thừa nhận trong explanation rằng bài tập chỉ luyện kỹ thuật đọc to.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "nên hãy để người khác và máy đọc hộ",
+      "loai": "su-pham",
+      "vi_sao": "feynman xếp 'Viết test để máy kiểm từng trường hợp' như một cách thoát điểm mù và khuyên 'để máy đọc hộ', trong khi thân bài, quiz[4] và closing nói kiểm thử do chính bạn viết mang cùng điểm mù. Thêm nữa feynman nằm trong mục gập 'Học sâu hơn', nên đặt ở vị trí trực giác thứ hai của bài là đặt chỗ ít ai thấy.",
+      "nguon": null,
+      "de_xuat": "Sửa hàng 'Kiểm thử' trong feynman cho khớp ('test do người khác viết hoặc viết trước code'), bỏ 'máy đọc hộ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Cơ chế",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn ('Cơ chế', 'Bốn cách đổi góc nhìn', 'Hệ quả khó chịu nhất'), đọc riêng không ra mạch lập luận; cơ chế chỉ có một đoạn ba câu, không nói vì sao ý định lấp được khoảng trống (đọc theo dự đoán, không theo ký tự) hay khi nào điểm mù yếu đi.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. 'Não đọc theo ý định, không theo ký tự') và làm giàu paragraph sections[3] bằng một bước cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "nếu cơ chế là nhờ câu hỏi của người nghe thì hiện tượng đó đã không xảy ra",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp nguyên văn giữa các trường: câu này ở sections[8] và quiz[2].explanation; 'Bạn nhìn vào một biến sai tên nhưng đọc ra cái tên đúng, vì đó là cái bạn định gõ' ở explanation và sections[3]; 'Cẩu thả thì cố gắng hơn sẽ đỡ' ở sections[4] và quiz[0].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải quiz để thêm góc nhìn thay vì chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao giải thích code cho người khác lại hay tìm ra lỗi?",
+      "loai": "quiz",
+      "vi_sao": "Bài có bài tập mã nhưng không câu quiz nào đọc mã/dự đoán đầu ra/tìm lỗi; cả năm câu đều 'vì sao' nhắc lại luận điểm thân bài.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu tìm lỗi trên một đoạn mã ngắn có lỗi kiểu 'đọc ra tên đúng' (vd. biến gõ sai chữ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Đọc to thành tiếng",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample là một mẹo chung, không phải ví dụ thật trong phần mềm thật; nó cũng lặp lại sections[7]/sections[8].",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ca cụ thể (vd. quy trình rubber duck debugging được đặt tên trong The Pragmatic Programmer) và giữ thuật ngữ gốc.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 'Tổng: 280 / Trung bình: 70.0', khác expectedOutput - starter trượt đúng như yêu cầu."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 'Tổng: 400\\nTrung bình: 100.0', khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế 'đọc theo ý định' được nêu rõ và nối nhất quán tới cách chữa (đổi góc nhìn thay vì tăng nỗ lực) và tới hệ quả cho kiểm thử.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng giải thích cho đồng nghiệp; heading còn là nhãn và nhiều câu lặp nguyên văn giữa thân bài và lời giải quiz."
+}

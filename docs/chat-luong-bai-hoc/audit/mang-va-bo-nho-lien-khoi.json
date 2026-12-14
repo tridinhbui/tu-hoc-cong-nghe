@@ -1,0 +1,137 @@
+{
+  "slug": "mang-va-bo-nho-lien-khoi",
+  "id": 242,
+  "unit": "L019-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Mỗi hàng là một khối riêng nằm rải rác, được nối với nhau bằng con trỏ",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này đúng với chính ngôn ngữ bài dùng: trong JavaScript (cũng như Python list và Java int[][]) mảng hai chiều là mảng các mảng, mỗi hàng là một đối tượng riêng được tham chiếu từ mảng ngoài. Đáp án được khoá 'Vẫn là một khối liền, các hàng nối tiếp nhau' chỉ đúng với mảng tĩnh kiểu C hay NumPy theo thứ tự hàng; Fortran/MATLAB còn lưu theo cột. Câu hỏi không giới hạn ngôn ngữ nên người hiểu JS bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi: 'Một mảng hai chiều kiểu C (int a[1000][1000]) nằm trong bộ nhớ thế nào?' và đổi phương án nhiễu kia thành một sai lầm thật; hoặc ghi trong lời giải rằng JS/Python dùng mảng các mảng nhưng mỗi hàng vẫn liền khối nên duyệt theo hàng vẫn nhanh hơn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Mảng hai chiều nằm trong bộ nhớ thế nào?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài (sections[0..13]) không dạy cách mảng hai chiều nằm trong bộ nhớ hay thứ tự hàng/cột; ý này chỉ xuất hiện ở closing, keyTakeaways[4], summary.action và application - tức bị hỏi mà không được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau sections[6] (trước khối thực hành đầu tiên là sections[11], nên không vướng ràng buộc vị trí) giải thích thứ tự hàng và vì sao duyệt theo cột trượt bộ đệm, nêu khác biệt mảng C với mảng các mảng của JS.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Mảng động nhân đôi dung lượng khi đầy",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối không đúng chung: CPython list cấp dư khoảng 1/8, Java ArrayList tăng 1,5 lần, MSVC std::vector 1,5 lần; chỉ một số cài đặt (libstdc++, Go với mảng nhỏ) nhân đôi. Lập luận khấu hao vẫn đúng với mọi hệ số nhân > 1, nhưng bài không nói vậy; sections[8] viết 'thường được nhân đôi', các trường khác bỏ chữ 'thường'.",
+      "nguon": null,
+      "de_xuat": "Viết 'nhân dung lượng lên một hệ số cố định (thường 1,5-2)' và thêm một câu: chính việc NHÂN (không phải cộng) làm chi phí khấu hao là hằng số - đúng điều exercise cho thấy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].code",
+      "quote": "if (chenDau) { dich += a.length; a.unshift(i); } else a.push(i);",
+      "loai": "ma",
+      "vi_sao": "Mã không đo chi phí mà tự cộng a.length vào bộ đếm rồi in ra (49995000 với unshift, 0 với push - đã chạy). Con số chỉ là công thức 0+1+...+9999 được tính bằng vòng lặp, nên nó không chứng minh được gì mà người học chưa tin; caption không nêu đầu ra và không nói đây là mô hình.",
+      "nguon": null,
+      "de_xuat": "Hoặc đo thời gian thật (performance.now() quanh 10000 push và 10000 unshift trên mảng 100.000 phần tử), hoặc caption nói rõ 'đếm theo mô hình: mỗi unshift dời mọi phần tử đang có' và ghi đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "Đổi chiến lược mở rộng thành nhân đôi dung lượng",
+      "loai": "quiz",
+      "vi_sao": "Đề bài nói thẳng cách sửa; lời giải là đổi đúng một ký tự `+ 1` thành `* 2`. Bài tập không đòi hiểu vì sao nhân đôi cho tổng chép < 2n, và không có explanation nói vì sao mã khởi đầu sai (chuẩn mục 5).",
+      "nguon": null,
+      "de_xuat": "Để đề chỉ nêu mục tiêu (tổng số phần tử chép sau 1000 lần thêm phải dưới 2000) và để người học tự tìm chiến lược; thêm một dòng in tỉ lệ daChep/1000 để thấy hằng số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Nếu đó là thao tác chính thì hàng đợi hai đầu hoặc danh sách liên kết hợp hơn",
+      "loai": "ky-thuat",
+      "vi_sao": "Hàng đợi hai đầu chỉ rẻ ở hai đầu, không giúp chèn xoá ở giữa; còn danh sách liên kết cho chèn giữa thì bài kế tiếp (danh-sach-lien-ket sections[5..7]) nói rõ là thường thua mảng vì phải duyệt tới vị trí. Lời khuyên này mâu thuẫn với bài sau.",
+      "nguon": null,
+      "de_xuat": "Nói 'chèn xoá ở hai đầu: hàng đợi hai đầu; chèn ở giữa khi đã giữ sẵn tham chiếu tới nút: danh sách liên kết - bài sau giải thích vì sao điều kiện này quan trọng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].yLabel",
+      "quote": "Số lần dời/ghi cho một lần chèn",
+      "loai": "bien-tap",
+      "vi_sao": "Trục y ghi 'cho một lần chèn' nhưng biểu thức là k * x với k là 'Số lần chèn'; thanh trượt k chỉ nhân cả hai đường với cùng hệ số nên không cho thấy điều gì mới, chart chỉ là một đường thẳng so với một đường ngang.",
+      "nguon": null,
+      "de_xuat": "Bỏ tham số k, hoặc đổi chart sang tổng chi phí của n lần chèn (n²/2 so với n) để thấy khác biệt bậc - đúng điều bài muốn dạy.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Nó cũng là lý do bộ đệm của bộ xử lý lại quan trọng tới vậy.",
+      "loai": "bien-tap",
+      "vi_sao": "Đảo quan hệ nhân quả (mảng không phải lý do bộ đệm quan trọng; bộ đệm là lý do mảng duyệt nhanh), và 'bộ đệm' đứng một mình không kèm 'cache' (chuẩn mục 6). Ý 'hiểu vì sao nhanh ở chỗ này chậm ở chỗ kia giải thích phần lớn quyết định hiệu năng' lặp gần nguyên văn ở lead.",
+      "nguon": null,
+      "de_xuat": "Viết 'Và vì các phần tử nằm sát nhau, mảng tận dụng được bộ đệm (cache) của bộ xử lý tốt hơn mọi cấu trúc khác'; đổi lead để không chép whyItMatters.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "node: 'push 10000 lần: dời 0 phần tử' / 'unshift 10000 lần: dời 49995000 phần tử' (bộ đếm tự tính)"
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "trượt như mong đợi: 999 lần / 499500 phần tử / 1000"
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "in đúng expectedOutput 10 lần / 1023 / 1024"
+    },
+    {
+      "where": "sections[13] scenario queue.shift",
+      "ket_qua": "khop",
+      "ghi_chu": "đo trên node v24: 20000 shift+push mất ~1 ms với mảng 10.000 phần tử, ~260 ms với 100.000 và ~2,5 s với 1.000.000 - khẳng định shift chậm theo độ dài ở quy mô vài trăm nghìn là đúng (mảng nhỏ V8 có tối ưu nên gần như tức thì)"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "danh-sach-lien-ket",
+      "noi_dung": "Bài 242 quiz[4].explanation khuyên danh sách liên kết cho chèn xoá ở giữa; bài 243 sections[5..7] dạy rằng chèn giữa danh sách liên kết thường chậm hơn mảng vì phải duyệt tới vị trí."
+    }
+  ],
+  "diem_manh": "Mọi hệ quả đều được suy từ một nguyên nhân (liền khối + cùng kích thước), và phần khấu hao có lập luận tổng chép < 2n được bài tập chứng minh bằng số.",
+  "giong_van": "Mạch heading tốt và câu rõ; điểm yếu là 'bộ đệm' không kèm 'cache', và các ý về bộ đệm/ma trận chỉ nằm ở closing, keyTakeaways, realWorldExample thay vì thân bài."
+}

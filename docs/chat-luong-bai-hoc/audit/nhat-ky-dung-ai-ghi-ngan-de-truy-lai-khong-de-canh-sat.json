@@ -1,0 +1,116 @@
+{
+  "slug": "nhat-ky-dung-ai-ghi-ngan-de-truy-lai-khong-de-canh-sat",
+  "id": 2695,
+  "unit": "L151-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Mở bảng chung, tìm theo việc hoặc ngày, đọc một dòng và gọi đúng người duyệt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mẫu ba cột (Việc gì, Công cụ nào, Ai duyệt) không có cột ngày hay mã tài liệu, nên không tìm \"theo ngày\" được, và sau sáu tháng sẽ có hàng chục dòng \"soạn thư nhắc nợ\" không phân biệt được — đúng lời hứa trung tâm của bài (subtitle \"Đủ để sáu tháng sau còn trả lời được sếp\"). aiLab còn xếp \"ngày, giờ\" vào mẫu 11 cột bị chê là quá dài. Bài 2509 (du-an-nho-mau-nhat-ky-va-phieu-duyet) dùng nhật ký có cột \"thời điểm\".",
+      "nguon": null,
+      "de_xuat": "Thêm ngày (và tên tài liệu/khách đã ẩn mã) vào dòng \"việc gì\", hoặc nói rõ bảng tính tự ghi dấu thời gian; sửa responses của aiLab và list bước 1 cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Soạn thư nhắc nợ; công cụ đã được duyệt của phòng; chị Hà duyệt",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng không nêu tên công cụ, trong khi lời giải chê nhiễu \"'một công cụ AI' không chỉ ra công cụ nào\" và flow step \"Dòng 2: công cụ nào\" yêu cầu ghi tên công cụ. Nó cũng không nêu thư nào, ngày nào, nên chưa \"đủ để người khác truy lại sau sáu tháng\" như câu hỏi nói. Đáp án vẫn là phương án tốt nhất (chỉ nó có tên người duyệt) nhưng mẫu nó dạy thiếu đúng thứ lời giải đòi.",
+      "nguon": null,
+      "de_xuat": "Sửa phương án thành vd. \"12/6, thư nhắc nợ nhóm khách quá hạn; Copilot của phòng; chị Hà duyệt\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Ba dòng mỗi lần dùng: việc gì, công cụ nào, ai đã duyệt.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài gọi cùng một bản ghi lúc là \"ba dòng\" (subtitle, opening, quiz[0], flow \"Dòng 1/2/3\"), lúc là \"ba cột\" và \"mỗi việc một dòng\" (application, list bước 1), summary.formula lại viết \"= một dòng truy lại được\". Người dựng bảng không biết mỗi lần dùng là một hàng ba cột hay ba hàng.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: mỗi lần dùng là một dòng trong bảng, gồm ba cột; sửa subtitle, openingOptions[0], quiz[0].question và nhãn các bước flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Tạo bảng ba cột: Việc gì, Công cụ nào, Ai duyệt.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list sections[9] đứng liền closing sections[10] (hai khối liệt kê không có đoạn nối) và chỉ chép lại nội dung flow sections[4], callout sections[7] và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph nói hệ quả (vì sao bốn bước này đủ để nhật ký sống quá tuần thứ hai), không liệt kê lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao nhật ký hay chết sau hai tuần",
+      "loai": "su-pham",
+      "vi_sao": "Heading tốt nhưng là heading duy nhất cho 11 khối; sau paragraph sections[3], chuỗi flow → aiLab → comparison → callout → scenario → list → closing không có đoạn nối, nên phần sau của bài không còn mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison (vd. \"Cùng một bảng, hai mục đích, hai kết quả\") và trước callout dữ liệu nhạy cảm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Nhật ký tốt ghi xong trong nửa phút: việc gì, công cụ nào, ai duyệt.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ ba \"việc gì, công cụ nào, ai duyệt\" và \"nửa phút\" lặp ở subtitle, whyItMatters, explanation, diagram, paragraph, flow, aiLab, comparison, list, keyTakeaways, summary; keyTakeaways không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho keyTakeaways[0] nêu cơ chế: nhật ký phải ngắn hơn lý do để không ghi, vì người dùng AI nhiều nhất là người bận nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì hệ thống lưu trữ chỉ nhận được ba dòng mỗi bản ghi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); cùng với \"quy định chung bắt buộc của mọi công ty\" nó bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: \"Vì nhật ký ngắn giúp giấu bớt việc dùng AI khỏi quản lý\" hoặc \"Vì AI chỉ cần ba thông tin để tự soạn lại kết quả\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một nhóm chăm sóc khách hàng",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample.company đã là \"Tình huống minh hoạ\", description lặp lại nhãn đó ở đầu.",
+      "nguon": null,
+      "de_xuat": "Bỏ nhãn ở đầu description, hoặc đặt company là \"Tình huống minh hoạ: nhóm chăm sóc khách hàng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-an-nho-mau-nhat-ky-va-phieu-duyet",
+      "noi_dung": "Bài 2509 dựng nhật ký bốn cột có \"thời điểm\" và \"mã bản\"; bài này dạy ba cột không có ngày nhưng vẫn hứa \"tìm theo việc hoặc ngày\" sau sáu tháng."
+    }
+  ],
+  "diem_manh": "Giải thích được vì sao nhật ký chết (người bận nhất là người dùng AI nhiều nhất) và aiLab prompt cho thấy rõ mục đích canh chừng sinh ra mẫu khác hẳn mục đích truy lại.",
+  "giong_van": "Câu ngắn, ví dụ sổ giao ca khách sạn đúng chỗ; nửa sau bài là chuỗi khối không có đoạn nối và bộ ba \"việc, công cụ, người duyệt\" lặp ở gần mọi trường."
+}

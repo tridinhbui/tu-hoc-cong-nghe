@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "doc-ma-ai-viet-tung-buoc-va-noi-lai-bang-loi-cua-minh",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Mã và khoá đáp án đúng (starter trượt cả 4, solution khớp expectedOutput, bản EN khoá đúng), nhưng lọc/đổi/nối chỉ được nêu qua phép so sánh nấu ăn (nằm trong feynman bị gập) chứ thân bài không đọc mẫu một đoạn mã nào, toán tử || chỉ có ở hints/scenario, và nhánh bad_skip của scenario phi logic (bỏ qua việc hiểu một dòng không làm mã hỏng). Quiz toàn câu nguyên tắc, không câu nào đọc mã dù bài có mã, có nhiễu vô lý ('AI sẽ phạt người dùng'); chỉ một heading, list và comparison đứng liền nhau; exercise qua được bằng doan = lanGoi.map(tomTatGio)."
+  }
+]

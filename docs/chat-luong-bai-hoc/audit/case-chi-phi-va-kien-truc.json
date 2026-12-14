@@ -1,0 +1,125 @@
+{
+  "slug": "case-chi-phi-va-kien-truc",
+  "id": 1004,
+  "unit": "L038-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].left.text",
+      "quote": "Cắt máy, hạ cấu hình, tắt môi trường thử. Chi phí giảm ngay tháng sau, rồi quay lại - vì nhu cầu sinh ra chi phí vẫn còn nguyên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tắt một môi trường thử không phục vụ request nào là sửa tận gốc chứ không phải chữa triệu chứng: không có nhu cầu nào sinh lại chi phí đó. Bài trước (case-chi-phi-moi-request) dạy đúng điều này và kết thúc tốt bằng việc tắt môi trường thử bị quên; bài này (và scenario nodes.dau/nodes.cat) gắn nó vào lựa chọn xấu - vi phạm AGENTS.md luật 5.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"tắt môi trường thử\" khỏi phía triệu chứng (cả ở scenario choice \"Hạ cấu hình máy và tắt bớt các môi trường thử\"), hoặc nói rõ chỉ tắt môi trường đang được dùng mới là chữa triệu chứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Nó khiến hệ thống không còn đủ dự phòng cho các đợt cao điểm",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi \"Vì sao cắt tài nguyên không phải cách sửa?\" không giới hạn, và lời giải tự nhận \"Mất dự phòng là hậu quả có thật\" - phương án nhiễu cũng đúng, nhất là khi bài case-uoc-luong-dung-luong dạy dự phòng là thứ phải giữ.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"lý do gốc\" hoặc thay nhiễu bằng một hiểu lầm thật (vd. \"cắt máy làm tăng đơn giá\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba khả năng kia có thật nhưng ít gặp hơn hẳn.",
+      "loai": "nguon",
+      "vi_sao": "Đáp án khoá \"một quyết định trong mã\" là nguyên nhân phổ biến nhất là khẳng định thực nghiệm không có nguồn; các khảo sát lãng phí cloud thường xếp tài nguyên chọn cấu hình quá lớn hoặc chạy không tải lên đầu, nên phương án \"Cấu hình máy chủ được chọn không phù hợp với khối lượng công việc\" bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Tra nguồn; nếu không có, đổi câu hỏi sang tình huống cụ thể (chi phí tăng đúng sau một bản phát hành) để đáp án không dựa vào thống kê chung.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[3]",
+      "quote": "Nhật ký ghi quá chi tiết ở mức mặc định, và phí ghi log tính theo số dòng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phần lớn dịch vụ log tính phí theo dung lượng nạp (GB), một số tính theo số sự kiện được đánh chỉ mục; \"theo số dòng\" là đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"phí log tính theo dung lượng nạp vào\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Truy vấn N+1 mới xuất hiện sau một lần sửa, nhân số lượt đi về lên hàng trăm lần.",
+      "loai": "su-pham",
+      "vi_sao": "Bốn nguyên nhân chỉ được nêu tên; truy vấn N+1, gom request theo lúc ngừng gõ, đệm hỏng lặng lẽ không có câu nào giải thích cơ chế hay cách đo, dù flow steps[3] nói \"Mỗi nguyên nhân có một phép đo riêng để kiểm\" mà không nêu phép đo nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list giải thích một nguyên nhân từng bước (N+1: 1 truy vấn danh sách + N truy vấn chi tiết) và phép đo để phát hiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[0]",
+      "quote": "Gắn nhãn trước, tối ưu sau - không có nhãn thì không đo được kết quả của chính việc tối ưu.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai khối list sections[5] và sections[6] đứng liền nhau không paragraph nối, khối thứ hai không heading - vi phạm luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Chèn paragraph nối hoặc chuyển list thứ hai vào flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Không gắn nhãn tài nguyên thì biết chi phí tăng mà không biết tăng ở đâu.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu lặp ở explanation, keyTakeaways[0], quiz[0].options[0], application.message, paragraph sections[2] và flow steps[1].",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways[0] thêm góc nhìn mới, vd. nhãn phải có trước sự cố mới đo được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "gần như lần nào cũng vậy: một hai dịch vụ chiếm phần lớn mức tăng, phần còn lại là nhiễu",
+      "loai": "bien-tap",
+      "vi_sao": "Khái quát quá mức, lặp lại ở paragraph sections[2] và quiz[1]; đáng nói là \"thường\" chứ không phải \"gần như lần nào\".",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"thường thì\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã; sim cloud/cost-tags có trong lib/tools/mission-ids.json."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nhật ký ghi quá chi tiết ở mức mặc định, và phí ghi log tính theo số dòng. — Các dịch vụ log phổ biến ở 2026-11 tính phí theo GB nạp hay theo số dòng/sự kiện?",
+    "Ba khả năng kia có thật nhưng ít gặp hơn hẳn. — Có số liệu nào cho thấy thay đổi trong mã là nguyên nhân tăng chi phí cloud phổ biến hơn tài nguyên quá cỡ hoặc không tải không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "case-chi-phi-moi-request",
+      "noi_dung": "Bài kia dạy tắt môi trường thử bị quên là cách sửa tận gốc; bài này xếp \"tắt môi trường thử\" vào phản ứng với triệu chứng, chi phí sẽ quay lại."
+    }
+  ],
+  "diem_manh": "Ví dụ gọi tìm kiếm mỗi lần gõ phím và scenario đối chiếu mốc chi phí với nhật ký triển khai rồi đếm truy vấn là chuỗi chẩn đoán thật, nối đúng với bài trước bằng nội dung.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, closing có hình ảnh tốt (hạ trần không hạ nhu cầu); nhưng ý gắn nhãn lặp ở nhiều trường và các nguyên nhân chỉ được liệt kê."
+}

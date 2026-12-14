@@ -1,0 +1,10 @@
+[
+ {
+  "slug": "du-an-nho-bot-doc-thuc-don-hoac-danh-muc-cua-shop",
+  "where": "sections[1].oneLiner",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Lỗi có thật nhưng bị thổi phồng. Có thật: oneLiner (và hàng 'Dạy lại' của bảng feynman, diagram[3], keyTakeaways[3]) quy lỗi của bot về tài liệu. practicePrompt tự mâu thuẫn: tài liệu đã ghi 'có hạt điều' mà bot vẫn nói 'không', nên lỗi nằm ở cách bot lấy hoặc đọc tài liệu, không nằm ở tài liệu. Vậy mà explanation lại viết 'cần cả sửa tài liệu'. Phương án được chấm đúng thì lại là sửa hành vi của bot. Không phải High vì thân bài không dạy rằng tài liệu là nguyên nhân duy nhất: quiz[3].explanation ghi 'chỗ hổng trong tài liệu hoặc chỉ dẫn', quiz[2].explanation nêu khả năng bot 'lấy nhầm đoạn', aiLab dạy sửa prompt, và flow steps[4].detail ghi 'chỗ gây lỗi' chứ không quy hết về tài liệu. Với danh mục khoảng 20 món, lỗi do thiếu cột hoặc dữ liệu cũ là thường gặp nhất, nên đây là một cách nói gọn quá đà. Nó không phải quy tắc chẩn đoán duy nhất của bài.",
+  "bang_chung": "Trích lib/lessons-data/du-an-nho-bot-doc-thuc-don-hoac-danh-muc-cua-shop.json. practicePrompt.question: 'tài liệu ghi có hạt điều'. practicePrompt.explanation: 'cần cả sửa tài liệu và có bước người xác nhận'. quiz[3].explanation: 'chỗ hổng trong tài liệu hoặc chỉ dẫn'. quiz[2].explanation: 'khả năng nó lấy nhầm đoạn'. Không tra được nguồn ngoài vì lượt WebSearch đã hết."
+ }
+]

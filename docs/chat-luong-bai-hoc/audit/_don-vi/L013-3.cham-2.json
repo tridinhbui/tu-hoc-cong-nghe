@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "hang-doi-thu-chet",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 68.75,
+    "critical": false,
+    "ly_do_chinh": "Mã bài tập chạy đúng (starter trượt, solution khớp expectedOutput) và cơ chế đếm-ngưỡng-thư chết-cảnh báo được giải thích qua flow, nhưng khẳng định 'thử lại vô hạn' quá khái quát (SQS xoá theo retention, RabbitMQ 4 quorum queue có delivery-limit mặc định) và không nói giới hạn như phá thứ tự khi tách tin. Quiz có hai nhiễu đúng một phần (quiz[2] 'Không ghi lại được nguyên nhân lỗi', quiz[4] 'nguyên nhân lỗi quyết định ... thử lại'), không có câu đọc mã, và giai thoại 'bốn nghìn tin sau sáu tháng' lặp ở sáu trường."
+  }
+]

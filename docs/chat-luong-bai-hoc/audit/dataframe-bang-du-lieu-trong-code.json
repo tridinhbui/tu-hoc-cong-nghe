@@ -1,0 +1,122 @@
+{
+  "slug": "dataframe-bang-du-lieu-trong-code",
+  "id": 1492,
+  "unit": "L065-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].solution",
+      "quote": "for d in don_hang:",
+      "loai": "ma",
+      "vi_sao": "Bài dạy 'tư duy theo cột' và whyItMatters gọi vòng lặp duyệt từng dòng là lỗi cần bỏ ('viết vòng lặp duyệt từng dòng... chậm hàng chục lần'), nhưng bài tập duy nhất và lời giải của nó chính là vòng lặp duyệt từng dòng trên list dict; không chỗ nào trong bài có một phép toán theo cột hay một DataFrame thật. Người học làm xong bài tập là đã luyện đúng thói quen bài bảo bỏ (chuẩn mục 4.9 nhất quán giữa lời và mã).",
+      "nguon": null,
+      "de_xuat": "Viết bài tập bằng pandas: starter df.groupby('thanh_pho')['tien'].sum() trên toàn bảng, solution lọc df[df.trang_thai=='paid'] trước rồi groupby; hoặc nếu không chạy pandas được thì task phải nói rõ đây là cơ chế bên dưới, không phải cách viết nên dùng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "phép tính trên cả cột được thực hiện ở tầng thấp hơn",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế trung tâm của bài (vì sao phép toán theo cột nhanh và ngắn) chỉ được nêu trong một câu ở realWorldExample; thân bài không có paragraph nào, không có khối code nào cho thấy df['a'] - df['b'], không nêu tên pandas hay thư viện nào, trong khi scenario nói 'đọc bảng đơn hàng vào DataFrame' như thể người học đã biết.",
+      "nguon": null,
+      "de_xuat": "Thêm heading + paragraph giải thích vector hoá (vòng lặp ở tầng C/NumPy thay vì từng phần tử Python) và một khối code python ngắn so sánh vòng lặp với phép trừ theo cột, có ghi đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Chuỗi ngày dạng văn bản sắp xếp theo bảng chữ cái",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài khẳng định chung rằng cột ngày đọc thành chuỗi sẽ sắp xếp sai, nhưng chuỗi ISO 8601 ('2026-02-05' < '2026-10-01') sắp theo chữ vẫn đúng thứ tự thời gian — chính định dạng bài trước dùng. Cái sai chỉ xảy ra với dd/mm/yyyy hay m/d; quá đơn giản hoá không báo trước (quiz[1], quiz[4], callout sections[3]).",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: 'với định dạng ngày/tháng/năm' và một câu nói ISO sắp đúng nhưng vẫn nên ép kiểu để tính khoảng cách và lọc theo khoảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Cột ngày bị đọc thành chuỗi ký tự thay vì kiểu ngày. Lỗi biểu hiện ra sao?",
+      "loai": "quiz",
+      "vi_sao": "Hai trong năm câu (quiz[1] và quiz[4]) cùng hỏi một ý ngày-thành-chuỗi-sắp-sai; trong khi bài có mã nhưng không có câu đọc mã/dự đoán đầu ra nào (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Đổi một câu thành câu đọc mã: đoạn starter in ra gì cho Hà Nội, hoặc dòng nào thiếu bước lọc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.c.text",
+      "quote": "Bảng tính mở được ba trăm nghìn dòng",
+      "loai": "bien-tap",
+      "vi_sao": "Scenario nói bảng đơn hàng 40000 dòng (node a, d) nhưng node c lại nói ba trăm nghìn dòng — con số lấy từ bài trước, không khớp tình huống này.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bốn mươi nghìn dòng' hoặc bỏ con số.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.e.text",
+      "quote": "cao hơn thực tế 30%",
+      "loai": "ky-thuat",
+      "vi_sao": "Số dòng tăng 40000→52000 là +30% số dòng, nhưng tổng tiền tăng bao nhiêu phụ thuộc đơn nào bị nhân bản, không nhất thiết đúng 30%.",
+      "nguon": null,
+      "de_xuat": "Viết 'cao hơn thực tế' hoặc 'tới khoảng 30% nếu các đơn bị nhân có giá trị trung bình'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Mỗi bảng chỉ được chứa duy nhất một cột số",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu ngắn, không phải sai lầm người học thật mắc (luật 3), bị loại ngay và lệch dải độ dài so với ba phương án kia (luật 6).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật, ví dụ 'Viết công thức cho dòng đầu rồi sao chép xuống các dòng còn lại bằng vòng lặp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[1].options[1]",
+      "quote": "A date column read as text will sort wrongly",
+      "loai": "ban-dich",
+      "vi_sao": "Ba phương án EN mở đầu bằng 'Because', riêng đáp án đúng không — tạo dấu hiệu ngữ pháp để đoán đáp án.",
+      "nguon": null,
+      "de_xuat": "Thêm 'Because' cho đáp án đúng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Hà Nội 230\\nĐà Nẵng 160', trượt expectedOutput như thiết kế."
+    },
+    {
+      "where": "sections[4] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Hà Nội 150\\nĐà Nẵng 120' đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bẫy nhân bản dòng khi ghép theo khoá trùng được dạy cụ thể, có cách kiểm (đếm giá trị duy nhất của khoá) và luyện qua practicePrompt và scenario.",
+  "giong_van": "Câu rõ và tự nhiên, nhưng bài về DataFrame không có một dòng pandas nào và chỉ một heading nên đọc như bảng khái niệm hơn là lập luận."
+}

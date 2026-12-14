@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "danh-gia-ba-tru-cot-cua-mot-dich-vu",
+    "where": "quiz[1].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng về mặt chữ: thân bài không nói câu 'phần lớn thời gian chờ nằm ngoài máy chủ'. Nhưng hậu quả bị buộc (người học khó chọn) không đứng: thân bài dạy đo độ trễ ở nơi người dùng đứng (sections[3]), flow nói tính 'từ lúc khách bấm gửi tới lúc email vào hộp thư, không chỉ thời gian máy chủ xử lý', và scenario nút e nói đo trong trung tâm dữ liệu 'bỏ qua mọi thứ người dùng thật gặp', nút d nói phép đo phía người dùng 'gồm cả mạng đứt'. Tức là thân bài đã dạy phần ngoài máy chủ đáng kể và bị đo trong nhà bỏ sót. Ba phương án nhiễu (đồng bộ đồng hồ, lấy mẫu, cân bằng tải chuyển hướng) đều không phải lý do bài nêu và không phải lý do thực sự của nguyên tắc đo phía người dùng, nên phương án 3 là phương án duy nhất bảo vệ được. Khẳng định 'phần lớn' với trang web trên trình duyệt khớp quy tắc vàng hiệu năng của Steve Souders (80-90% thời gian phản hồi người dùng nằm ở phía frontend); câu hỏi nói rõ 'đo từ trình duyệt', nên phản ví dụ API truy vấn nặng nằm ngoài bối cảnh câu. Có thể cải thiện nhẹ (ví dụ 'Vì người dùng chịu cả phần chờ nằm ngoài máy chủ') nhưng không phải lỗi High.",
+    "bang_chung": "lib/lessons-data/danh-gia-ba-tru-cot-cua-mot-dich-vu.json: sections[3] 'Độ trễ đo từ trình duyệt hoặc thiết bị, không đo từ trong trung tâm dữ liệu'; flow step 2 'không chỉ thời gian máy chủ xử lý'; scenario e 'bỏ qua mọi thứ người dùng thật gặp'. Nguồn ngoài: quy tắc vàng hiệu năng của Steve Souders (High Performance Web Sites, O'Reilly 2007) - không tra được URL do hết lượt tìm kiếm web, nên không dẫn URL."
+  }
+]

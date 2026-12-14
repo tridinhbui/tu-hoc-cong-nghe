@@ -1,0 +1,102 @@
+{
+  "slug": "chuan-bi-ho-so-giay-to-de-gap-ben-tu-van",
+  "id": 2133,
+  "unit": "L095-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].rows[0][2]",
+      "quote": "Lập danh sách giấy và câu hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Bài lấy 'danh sách giấy cần mang và câu cần hỏi' làm sản phẩm chính nhưng không ở đâu trong thân bài cho thấy một danh sách mẫu, một prompt mẫu hay một câu hỏi mẫu cho công chứng viên; người học biết phải lập danh sách mà không thấy danh sách tốt trông thế nào, và cũng không biết vì sao danh sách thay đổi theo trường hợp (chung cư hay đất, đồng sở hữu vợ chồng, uỷ quyền).",
+      "nguon": null,
+      "de_xuat": "Thêm vào khối paragraph sau heading (không chèn trước scenario) một ví dụ prompt và 4-5 dòng danh sách minh hoạ, kèm câu nói rõ danh sách đổi theo loại tài sản và tình trạng sở hữu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Chuyên gia cần xem giấy tờ thật để nói chính xác.",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là 'bản sao giấy tờ căn nhà' nhưng lời giải lại biện hộ bằng 'giấy tờ thật' và chê phương án AI tóm tắt vì 'không phải bản gốc' - người đọc không rõ bản sao có được tính là giấy tờ thật hay phải mang bản gốc. Thân bài cũng chưa dạy khách cần mang những gì.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: nói rõ buổi tư vấn ban đầu xem bản sao, buổi công chứng cần bản gốc; sửa lời giải cho khớp với đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Cần, tôi làm nhiều lần rồi",
+      "loai": "su-pham",
+      "vi_sao": "Với phần lớn giao dịch mua bán nhà giữa cá nhân, hợp đồng phải công chứng hoặc chứng thực - một thông tin thủ tục cơ bản mà môi giới thường biết. Bài dạy né cả câu này như thể mọi câu có chữ 'công chứng' đều là kết luận pháp lý, và phương án nhiễu có nội dung đúng trong đa số trường hợp; lỗi của nó chỉ nằm ở lý do 'làm nhiều lần rồi'.",
+      "nguon": null,
+      "de_xuat": "Đổi câu luyện tập sang một câu thật sự cần chuyên gia (ví dụ căn có đồng sở hữu, đang thế chấp), hoặc phân biệt rõ thông tin thủ tục chung với kết luận về một hồ sơ cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options",
+      "quote": "Đây là câu hỏi cho công chứng viên hoặc luật sư, tôi sẽ giúp bạn chuẩn bị",
+      "loai": "quiz",
+      "vi_sao": "Đáp án 73 ký tự đứng cạnh ba nhiễu 21-28 ký tự (AGENTS.md luật 6): chọn phương án dài nhất là trúng, không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Viết dài ba nhiễu bằng chính sai lầm thật của chúng (dẫn AI, dẫn kinh nghiệm, dẫn thói quen khách) cho cùng dải độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items",
+      "quote": "Không trích điều luật hay tính thuế thay ai.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list cuối chép lại callout 'Việc bạn không làm', keyTakeaways và summary; cùng một ý 'bạn chuẩn bị, chuyên gia kết luận' lặp ở oneLiner, summary.keyIdea, keyTakeaways, list và closing. List đứng sát closing là hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc thay list bằng một paragraph thêm góc nhìn mới (ví dụ ghi lại chỗ chuyên gia sửa để biết AI hay lệch ở đâu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao ranh giới này quan trọng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần còn lại là chuỗi feynman → flow → callout → comparison → scenario → list → closing, không đọc được thành dàn ý lập luận (chuẩn mục 2, luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng bước lập luận, ví dụ 'AI giỏi phần danh sách, không giỏi phần kết luận' và 'Danh sách chỉ đáng tin khi chuyên gia đã sửa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Đó là việc của luật sư, công chứng viên hoặc kế toán trưởng.",
+      "loai": "bien-tap",
+      "vi_sao": "'Kế toán trưởng' là chức danh trong doanh nghiệp, không phải người tính thuế phí cho một giao dịch nhà của cá nhân; thuế phí do cơ quan thuế xác định khi khai.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'cán bộ thuế hoặc văn phòng công chứng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "practicePrompt: \"có cần công chứng không?\" — kiểm Luật Nhà ở 2023 Điều 164 và Luật Đất đai 2024 Điều 27: hợp đồng mua bán nhà giữa cá nhân có bắt buộc công chứng/chứng thực không, và ngoại lệ nào (mua từ doanh nghiệp kinh doanh bất động sản) còn hiệu lực ở 2026-11"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ranh giới chuẩn bị/kết luận được nêu nhất quán và kịch bản scenario cho thấy đúng hậu quả của việc gửi danh sách AI chưa xác nhận.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng mỏng và lặp cùng một ý ở năm vị trí; đọc lead + heading + closing nghe như khẩu hiệu hơn là lời giải thích."
+}

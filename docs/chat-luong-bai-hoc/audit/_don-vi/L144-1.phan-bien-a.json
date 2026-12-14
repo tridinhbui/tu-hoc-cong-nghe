@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "tach-mot-cot-dia-chi-thanh-nhieu-cot-va-kiem-lai",
+    "where": "practicePrompt.options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Bài tự định nghĩa mô hình tách theo vị trí ở quiz[1] (thiếu phường thì Q.1 vào cột phường, TP.HCM vào cột quận) và ở aiLab segment 2. Áp đúng mô hình đó, 'Số 5 ngõ 10 Trần Duy Hưng, Cầu Giấy' chỉ có 2 phần, nên 'Cầu Giấy' vào cột phường và cột Quận để trống. Đáp án được khoá lại nói cột Quận là 'Cầu Giấy'. Chính explanation cũng viết 'có thể là cột phường thay vì quận', tức là tự mâu thuẫn với đáp án, và không phương án nào là 'trống'. Lỗi có thật, nhưng hạ xuống High: practicePrompt là câu luyện tập (hình thành), không tính vào avg_quiz_score hay cổng mở khoá, nên chưa tới mức Critical. Dù vậy người học suy luận đúng vẫn bị chấm sai.",
+    "bang_chung": "Chạy python3 split.py (scratchpad verify-run/L144-1-a): tách theo vị trí 'Số 5 ngõ 10 Trần Duy Hưng, Cầu Giấy' -> {'phuong': 'Cầu Giấy', 'quan': '', 'thanh_pho': ''}; '12 Lê Lợi, Q.1, TP.HCM' -> {'phuong': 'Q.1', 'quan': 'TP.HCM'}, khớp với đáp án của quiz[1]. Tách theo từ khoá thì 'Cầu Giấy' vào cột ngoại lệ, không vào cột quận."
+  },
+  {
+    "slug": "tach-mot-cot-dia-chi-thanh-nhieu-cot-va-kiem-lai",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'AI không tự thêm \"Hà Nội\" nếu ô không có' khẳng định chung về hành vi của AI. Nó trái với aiLab (sections[6].segments[3]): ở đó AI tự thêm 'thành phố: Hồ Chí Minh' và người học được dạy đánh dấu đó là lỗi. Cũng có thể đọc theo ngữ cảnh: một quy tắc tách theo dấu phẩy chạy máy móc thì không thêm gì, nên phép tách đơn thuần không sinh ra 'Hà Nội'. Nhưng câu này nói về 'AI', không nói về quy tắc, nên hai thông điệp vẫn ngược nhau. Đây là lỗi diễn đạt trong một lời giải thích, nên để ở Medium thay vì High.",
+    "bang_chung": "Đối chiếu trong chính bài: practicePrompt.explanation 'AI không tự thêm \"Hà Nội\"' và sections[6].segments[3] 'AI tự suy ra từ tên quận'."
+  },
+  {
+    "slug": "tach-mot-cot-dia-chi-thanh-nhieu-cot-va-kiem-lai",
+    "where": "sections[6].segments[3].error",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Trước 1/7/2025, quận đánh số (Quận 1, 3-8, 10-12) chỉ có ở TP.HCM; Hà Nội, Đà Nẵng, Hải Phòng, Cần Thơ không có quận nào mang số. Nhiều nơi chỉ có 'Phường 5', không có 'Quận 5'. Vậy lý do 'quận 5 có ở nhiều nơi' là sai, vì suy ra Q.5 -> TP.HCM là đúng với dữ liệu cũ. Điểm cốt lõi của segment vẫn đúng: AI thêm thông tin không có trong ô gốc, và việc đánh dấu lỗi vẫn hợp lệ. Vì vậy hạ xuống Low: chỉ cần thay lý do, kết luận không đổi.",
+    "bang_chung": "Kiến thức địa giới hành chính trước 2025 (quận đánh số chỉ có ở TP.HCM). Không mở được nguồn web vì hết lượt tìm kiếm của lượt chạy, nên không kèm URL."
+  },
+  {
+    "slug": "tach-mot-cot-dia-chi-thanh-nhieu-cot-va-kiem-lai",
+    "where": "whyItMatters",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Từ 1/7/2025, chính quyền địa phương còn hai cấp (tỉnh/thành và xã/phường), không còn cấp quận/huyện. Bài dạy khung phường-quận-thành phố và 'địa chỉ đủ bốn phần' như thể đó là cấu trúc hiện hành, và không nhắc tới địa chỉ kiểu mới. Tuy vậy lời buộc phóng đại một ý: 'quy tắc của bài sẽ đẩy lệch cột'. Quy tắc tách theo vị trí đúng là đẩy lệch địa chỉ kiểu mới, nhưng bài đã chê quy tắc đó. Quy tắc bài khuyên dùng (từ khoá P./Q./TP cộng cột ngoại lệ, quiz[2] và scenario) tách đúng địa chỉ kiểu mới. Kỹ năng vẫn đúng và dữ liệu cũ còn nhiều chữ 'quận', nên đây là chỗ cần cập nhật khung, mức Medium chứ không phải High.",
+    "bang_chung": "python3 split.py: '12 Lê Lợi, P. Sài Gòn, TP.HCM' tách theo vị trí -> {'phuong': 'P. Sài Gòn', 'quan': 'TP.HCM', 'thanh_pho': ''} (lệch cột); tách theo từ khoá -> {'phuong': 'P. Sài Gòn', 'quan': '', 'thanh_pho': 'TP.HCM'} (đúng). Việc bỏ cấp huyện từ 1/7/2025 dựa vào kiến thức sẵn có; không mở được nguồn vì hết lượt tìm kiếm."
+  },
+  {
+    "slug": "tach-mot-cot-dia-chi-thanh-nhieu-cot-va-kiem-lai",
+    "where": "whyItMatters (cùng khung: title, sections[0].text, sections[7])",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng vấn đề với mục trước, áp cho title ('phường, quận, thành phố'), sections[0] ('tập trung ở quận nào') và sections[7] (scenario 'xếp nhầm quận'). Mô hình hai cấp từ 1/7/2025 là có thật, nên khung cột là lỗi thời với địa chỉ mới. Lời buộc tự ghi rằng chưa đối chiếu được số hiệu 72/2025/QH15 và NQ 1685/NQ-UBTVQH15; tôi cũng không mở được nguồn để đối chiếu, nên chỉ xác nhận phần cốt lõi (bỏ cấp huyện), không xác nhận số hiệu văn bản. Đề xuất thêm cột 'quận cũ' và coi việc địa chỉ cũ lẫn với địa chỉ mới là một loại dòng khó là hợp lý. Mức Medium, vì kỹ năng của bài vẫn dùng được và cách tách theo từ khoá vẫn chịu được địa chỉ mới.",
+    "bang_chung": "Như mục trên (đầu ra split.py). Không có URL: lượt tìm kiếm web đã hết, nên không trích nguồn."
+  }
+]

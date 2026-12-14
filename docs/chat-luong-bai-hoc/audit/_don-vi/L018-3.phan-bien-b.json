@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "to-chuc-ma-va-mo-dun",
+    "where": "application.secondary",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật. Bài dạy rằng mỗi mô-đun có phạm vi riêng, và ví dụ của chính bài là export function tinhTong. Hàm export nằm trong phạm vi mô-đun, không gắn lên window, nên gõ tinhTong(...) trong bảng điều khiển sẽ báo ReferenceError. Người tách đúng sẽ gặp lỗi và tưởng mình làm sai; muốn gọi được thì phải gắn hàm lên window (đúng thói quen bài khuyên bỏ) hoặc dùng await import() trong console, mà bài không dạy cách này. Tôi hạ xuống Medium vì đây chỉ là gợi ý thực hành phụ, không chấm điểm, và lỗi lộ ra ngay chứ không âm thầm cho điểm sai.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules - \"you won't be able to access module-scoped variables in the JavaScript console\". Lời trích này khớp với ví dụ code trong bài: export function tinhTong trong gio-hang.js, được giao-dien.js import."
+  },
+  {
+    "slug": "dung-mot-ung-dung-nho",
+    "where": "quiz[1].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án nhiễu này nói đúng sự thật: đọc el.textContent phải đi qua lớp binding của DOM nên chậm hơn hẳn đọc một biến JS. Lời khuyên 'lưu giá trị DOM vào biến' cũng phổ biến trong tài liệu tối ưu hiệu năng. Câu hỏi hỏi 'Vì sao không nên', không giới hạn ở 'lý do chính', và explanation không hề bác lý do tốc độ, nên người học có hiểu biết bảo vệ được phương án này. Phương án nhiễu vì thế không phải một ngộ nhận, trái quy tắc 3. Tôi để Medium, không phải High: đáp án được chấm (index 3, định dạng làm phân tích ngược dễ sai) đúng là lý do bài dạy và rõ ràng hay nhất; với một lần đọc khi bấm nút thì vài chục nano giây không đáng kể, nên đây là câu mơ hồ chứ không phải câu chấm sai.",
+    "bang_chung": "Đo trong Browser pane (Chromium), 1e6 lần lặp: đọc el.textContent.length khoảng 17,2 ns/lần, đọc một biến khoảng 1,2 ns/lần, tức chậm hơn khoảng 14 lần. Phép đo chạy qua công cụ javascript_tool, có thể ở isolated world nên tỉ lệ chỉ là ước lượng. Explanation của câu chỉ nói 'Phân tích ngược chúng thành dữ liệu là công việc thừa và dễ sai' và không nhắc gì tới tốc độ."
+  }
+]

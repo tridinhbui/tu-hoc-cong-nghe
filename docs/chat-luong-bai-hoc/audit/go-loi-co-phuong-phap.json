@@ -1,0 +1,124 @@
+{
+  "slug": "go-loi-co-phuong-phap",
+  "id": 15,
+  "unit": "L002-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Ghi lại nguyên nhân vào tài liệu dự án để đồng nghiệp đọc khi cần tới",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Nên làm gì sau khi đã sửa xong một lỗi?\" không giới hạn (\"quan trọng nhất\", \"để lỗi không quay lại\"), và chính lời giải thừa nhận hai phương án nhiễu là việc nên làm: \"Xoá dòng in và ghi tài liệu cũng nên làm, nhưng chúng không chặn được lỗi tái diễn.\" Người hiểu bài bảo vệ được options[0] (và options[1]) - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi: \"Việc nào chặn được chính lỗi này quay lại?\" hoặc thay hai nhiễu bằng sai lầm thật (vd. \"Chạy lại một lần thấy đúng là đủ, vì lỗi đã tái hiện được trước đó\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "nên với một hàm hai trăm dòng thì tám lần là đủ khoanh về một dòng",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép tính ceil(log2 200)=8 đúng (đã chạy), nhưng mô hình chia đôi theo dòng chỉ đúng với luồng xử lý tuần tự có trạng thái quan sát được ở giữa. Với vòng lặp, rẽ nhánh hay lời gọi hàm, in ở dòng 100 không chia đôi phạm vi nghi ngờ một cách sạch. Bài (và chart sections[11]) không nói giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: chia đôi theo các bước của chuỗi xử lý (đầu ra của từng bước), không theo số dòng; trong vòng lặp thì chia theo lượt lặp hoặc theo dữ liệu đầu vào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn bước",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; và trong bốn bước của conceptTable, bước \"Giả thuyết\" không có đoạn thân bài nào giải thích cách đặt và loại bỏ một giả thuyết - chỉ có một dòng định nghĩa và một nút trong scenario.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. \"Gỡ lỗi là bốn bước, không phải một chuỗi đoán\"), thêm một paragraph ngắn: giả thuyết tốt phải dự đoán được một quan sát cụ thể có thể sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "In kèm nhãn nói rõ đang in cái gì - mười con số trần trên màn hình không giúp được ai.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối comparison (sections[7]) và list (sections[8]) là hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2 luật 1). Cùng ý \"mười con số trần\" lặp ở list, keyTakeaways[3] và quiz[3].explanation.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối giữa comparison và list, viết lại một trong ba chỗ lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Nếu lỗi chỉ thỉnh thoảng xuất hiện, một lần chạy đúng không chứng minh được gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải chép gần nguyên văn sections[4]; quiz[4].explanation chép nguyên văn sections[9] (\"Bạn vừa bỏ công tìm ra một trường hợp...\"). Lời giải không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải để giải thích vì sao các nhiễu sai (vd. công cụ gỡ lỗi vẫn chạy được với lỗi ngẫu nhiên).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "In kèm nhãn nói rõ đang in cái gì",
+      "loai": "su-pham",
+      "vi_sao": "Bài gỡ lỗi của chặng lập trình nhưng không có một dòng mã nào: không có ví dụ print có nhãn, không có đoạn mã lỗi để người học tự chia đôi, không có câu quiz đọc mã. Người học chỉ đọc mô tả kỹ thuật in giá trị.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code python ngắn (hàm ba bước có lỗi, kèm print có nhãn và đầu ra) và một câu quiz \"dòng in nào cho biết lỗi ở nửa nào\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Nên làm gì sau khi đã sửa xong một lỗi?",
+      "loai": "su-pham",
+      "vi_sao": "Quiz hỏi về việc viết bài kiểm thử, khái niệm chỉ được nêu ở sections[9] (một đoạn) và được dạy thật ở bài 19 (kiem-thu-chung-minh-ma-lam-dung); người học Chặng 3 chưa biết \"bộ kiểm thử\" là gì.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nói kiểm thử là gì ở mức tối thiểu (một đoạn mã tự chạy và so kết quả) hoặc nối rõ sang bài 19.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "đúng như bài đầu tiên của chặng đã nói",
+      "loai": "bien-tap",
+      "vi_sao": "Bài 1 của chặng (chuong-trinh-la-gi) chỉ nói về khâu dịch theo nền tảng, không nói rõ \"khác biệt nằm ngoài mã\"; tham chiếu mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Nói thẳng nội dung: phiên bản trình thông dịch, thư viện, dữ liệu, cấu hình.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] chart.data",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính ceil(log2 n) cho 25,50,100,200,400,800 ra 5,6,7,8,9,10 - khớp dữ liệu chart và câu \"tám lần\" ở sections[5]."
+    },
+    {
+      "where": "sections[10] scenario.nodes.chia_doi",
+      "ket_qua": "khop",
+      "ghi_chu": "3.000 - 2.870 = 130 dòng bị loại, khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Trong công việc thật, thời gian gỡ lỗi thường nhiều hơn thời gian viết mã mới. — cần nguồn số liệu (khảo sát/nghiên cứu) hoặc làm mềm câu."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario báo cáo ngày 31 đi đúng bốn bước của bài với dữ liệu cụ thể và mỗi nhánh sai là một sai lầm thật.",
+  "giong_van": "Câu ngắn, rõ, tự nhiên; nhưng heading phần lớn là nhãn và nhiều câu lặp nguyên văn giữa thân bài và lời giải quiz."
+}

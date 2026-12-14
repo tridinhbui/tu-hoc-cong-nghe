@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-project-phieu-phong-van-mot-vi-tri",
+    "where": "quiz[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc nói ý 'hoàn tất ghi chú trong ngày, trước người tiếp theo' không có trong phần thân hiển thị, nhưng chính khối closing sections[9] nói đúng câu đó. Theo lib/lesson-block-budget.ts (planLessonBlocks), closing không phải feynman, không phải khối thực hành phụ, cũng không phải khối hình phụ, nên nó nằm ở mạch chính, không bị gập. LessonSections.tsx còn hiển thị dòng cuối của closing to và đậm (text-xl font-black), tức là câu được nhấn mạnh nhất trang. Câu hỏi chỉ hỏi KHI NÀO, và câu trả lời đúng khớp từng chữ với dòng đó. Chỉ có phần LÝ DO (trí nhớ phai, chi tiết lẫn giữa các ứng viên) và việc bác phương án 'cuối tuần' là nằm ở scenario sections[8], bị dời vào 'Học sâu hơn', rồi được nhắc lại trong explanation của câu hỏi, thứ người học đọc ngay sau khi trả lời. Ngoài ra keyTakeaways cũng nêu ý này. Lỗ hổng có thật nhưng nhỏ: phần thân nêu kết luận mà không giải thích. Gọi là 'khái niệm bị hỏi mà không được dạy' ở mức High là thổi phồng.",
+    "bang_chung": "sections[9].lines[2] = 'Ghi chú xong trong ngày, trước người tiếp theo.' và quiz[3].options[0] = 'Trong ngày, trước khi phỏng vấn người tiếp theo'. planLessonBlocks: extra = feynman || (PRACTICE && i!==mainPractice) || (VISUAL && i!==mainVisual), nên closing (i=9) vào main; scenario (i=8) vào deep vì mainPractice=7 (aiLab). LessonSections.tsx case 'closing': dòng cuối mang class text-xl font-black. keyTakeaways[3] = 'Hoàn tất ghi chú trong ngày, trước người tiếp theo.'"
+  }
+]

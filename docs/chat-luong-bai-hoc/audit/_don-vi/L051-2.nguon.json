@@ -1,0 +1,31 @@
+{
+  "unit": "L051-2",
+  "claims": [
+    {
+      "slug": "kiem-soat-noi-bo-va-danh-gia-rui-ro-lam-dung",
+      "where": "whyItMatters; sections[0] (lead).text",
+      "quote": "Phần lớn thiệt hại nội bộ không đến từ ý đồ xấu mà từ một người có quá nhiều quyền làm một thao tác sai trong lúc vội.",
+      "claim": "Phần lớn thiệt hại nội bộ (theo chi phí) đến từ sơ suất chứ không phải ý đồ xấu.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu không có nguồn: viết theo SỐ VỤ, ví dụ 'Phần lớn sự cố nội bộ không đến từ ý đồ xấu mà từ...' — cách diễn đạt này an toàn hơn 'phần lớn thiệt hại'.",
+      "ghi_chu": "Hết lượt WebSearch dùng chung trong lượt này nên không tìm được báo cáo gốc; thử mở trang báo cáo Ponemon/DTEX Cost of Insider Risks thì URL trả về 404. Theo hiểu biết sẵn có (chưa kiểm lại): báo cáo này ghi sơ suất là phần lớn SỐ VỤ và cũng là nhóm tốn kém nhất tính theo tổng năm, khoảng một nửa tổng chi phí. Còn tính theo từng vụ thì vụ có ý đồ xấu đắt hơn. Vì vậy 'phần lớn thiệt hại' chỉ đúng ở mức xấp xỉ một nửa. Ý chính của bài vẫn giữ được."
+    },
+    {
+      "slug": "cham-diem-rui-ro-tu-dong-va-nguong-quyet-dinh",
+      "where": "quiz[3].options[3] (đáp án đúng, correct: 3)",
+      "quote": "Vì người bị từ chối có quyền biết lý do, và đội cần gỡ lỗi khi có khiếu nại",
+      "claim": "Người bị mô hình chấm điểm từ chối có quyền biết lý do.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.consumerfinance.gov/rules-policy/regulations/1002/9/", "trich": "A statement of specific reasons for the action taken"},
+        {"url": "https://gdpr-info.eu/art-15-gdpr/", "trich": "meaningful information about the logic involved"},
+        {"url": "https://gdpr-info.eu/art-22-gdpr/", "trich": "the right to obtain human intervention on the part of the controller"}
+      ],
+      "de_xuat": "Giữ nguyên đáp án. Có thể thêm vào explanation một câu nói quyền này tuỳ theo luật từng nơi: ở Mỹ, ECOA/Regulation B §1002.9 bắt bên cho vay nêu lý do cụ thể khi từ chối tín dụng; ở EU, GDPR điều 15(1)(h) cho quyền nhận 'thông tin có ý nghĩa về logic', còn điều 22 cho quyền yêu cầu người xem lại và quyền khiếu nại.",
+      "ghi_chu": "Mỹ, phần tín dụng: đúng. Reg B §1002.9(a)(2) bắt nêu lý do cụ thể hoặc thông báo quyền được yêu cầu lý do; FCRA thêm thông báo khi quyết định dựa vào báo cáo tín dụng (phần này chưa mở nguồn). EU: điều 22 không ghi thẳng quyền được giải thích; quyền này đến từ điều 15(1)(h) cùng bảo đảm ở điều 22(3). Án lệ CJEU C-203/22 (2025) đi theo hướng này nhưng chưa mở nguồn. Việt Nam: chưa xác minh được quyền được biết lý do cho quyết định tự động, vì hết lượt tìm kiếm (NĐ 13/2023 và Luật Bảo vệ dữ liệu cá nhân 2025 chưa kiểm). Ở mức nguyên tắc trong bối cảnh tín dụng, câu này đúng."
+    }
+  ]
+}

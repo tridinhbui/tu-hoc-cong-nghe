@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "thu-lua-dao-qua-email-nhan-ra-tu-ba-dau-hieu",
+    "where": "sections[3].segments[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Vị trí thực tế là sections[4] (khối aiLab spotError); sections[3] là list, nhưng nội dung trích khớp đúng segments[0]. Câu 'anh đang họp, chưa xem điện thoại được' không có trường error, trong khi openingQuestion của chính bài đặt 'tôi đang họp không nghe máy được' vào thư lừa đảo, và bài dạy xác minh bằng cách gọi số đã lưu (callout, flow bước 3, scenario). Câu báo trước không nghe máy chặn đúng bước xác minh đó, nên người hiểu bài sẽ đánh dấu nó và bị UI ghi là đánh dấu nhầm. Hạ xuống Medium vì cổng chấm vẫn cho qua khi chỉ có một lần đánh dấu nhầm: lỗi là bài dạy sai, không chặn người học qua bài.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx:193 `const ok = caught === errorIdx.length && falseFlags <= 1;`; sections[4].segments[0] = {\"text\":\"Chào em, anh đang họp, chưa xem điện thoại được.\"} không có error; openingQuestion: \"...giữ kín, tôi đang họp không nghe máy được.\"; sections[5] callout: \"Gọi số đã lưu từ trước, hỏi trực tiếp...\""
+  },
+  {
+    "slug": "thu-lua-dao-qua-email-nhan-ra-tu-ba-dau-hieu",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là trong bài này không có khối nào trong sections, explanation, diagram hay realWorldExample nói phải làm gì sau khi đã nhập mật khẩu vào trang giả; ý đó chỉ có ở keyTakeaways[4]. Nhưng lời buộc bị thổi phồng: ngay bài liền trước của chặng (Bài 13, xac-thuc-hai-lop-vi-sao-biet-mat-khau-van-chua-du) dạy đúng quy trình này trong thân bài (đổi mật khẩu, báo IT, IT xoá các phiên lạ). Flow của chính bài này cũng có bước 'Báo IT'. Ba phương án nhiễu (đợi vài ngày, đóng trình duyệt, xoá thư) bị loại được bằng nội dung đã dạy. Đây là chỗ hở về phạm vi bài, không phải câu hỏi về điều chưa ai dạy.",
+    "bang_chung": "thu-lua-dao sections: không có 'nhập mật khẩu' hay 'đổi mật khẩu'; keyTakeaways[4] \"Lỡ nhập mật khẩu thì đổi ngay và báo IT.\"; Bài 13 sections scenario: \"IT giúp kiểm tra nhật ký đăng nhập và xoá các phiên lạ.\"; Bài 13 sections list: \"Mã lạ: không dùng, không đọc, đổi mật khẩu, báo IT.\""
+  },
+  {
+    "slug": "du-an-nho-don-dep-tai-khoan-va-bat-hai-lop-cho-ba-tai-khoan",
+    "where": "quiz[4].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Thân bài 15 (lead, feynman, flow, callout, scenario, list, comparison, closing) không nói gì về chia sẻ mật khẩu, tài khoản dùng chung hay xin quyền riêng; ý này chỉ có ở keyTakeaways[4]. Trong 20 bài của Chặng 66, chỉ bài 15 nhắc tới 'quyền riêng'. Lời buộc về Bài 12 cũng đúng: thân bài 12 có một đoạn aiLab dạy không gửi mật khẩu qua tin nhắn nhưng không dạy cấp quyền riêng. Hạ xuống Low vì ba phương án nhiễu đều là đưa mật khẩu hoặc dùng mật khẩu chung, điều Bài 12 đã dạy là sai, nên người học chọn đúng được bằng cách loại trừ. Phần không được dạy là lý do (biết ai làm gì, thu hồi được), và lý do đó nằm trong explanation của câu hỏi.",
+    "bang_chung": "Quét 20 bài Chặng 66 tìm 'quyền riêng': chỉ du-an-nho-don-dep... có (True), các bài khác False; Bài 12 sections: \"Gửi mật khẩu cho đồng nghiệp qua tin nhắn là an toàn miễn là người đó tin cậy.\" có error; Bài 15 keyTakeaways[4]: \"Không chia sẻ mật khẩu: xin quyền riêng thay vì đưa chìa.\""
+  }
+]

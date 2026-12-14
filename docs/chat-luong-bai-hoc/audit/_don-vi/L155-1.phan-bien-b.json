@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "mat-khau-manh-la-mat-khau-dai-de-nho-khong-lap",
+    "where": "quiz[4].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án đúng về mặt chuyên môn: NIST SP 800-63B khuyên không ép đổi định kỳ và chỉ buộc đổi khi có dấu hiệu lộ. Thân bài có dạy 'Nghi bị lộ thì đổi ngay' (list, aiLab), dạy 'dài' và 'không dùng lại', nên cả ba vế của đáp án đều có trong bài, chỉ thiếu chữ 'chỉ'. Vế 'chỉ thay một ký tự cuối' trong phương án nhiễu không phải chi tiết phụ mà là lỗi chính: nó giống hệt mẹo mà quiz[2] của chính bài này đã bác ('thêm tên trang vào cuối... vẫn để lộ quy luật'). Người học loại được phương án này bằng nội dung đã học, và hai phương án còn lại (chia sẻ mật khẩu, mật khẩu ngắn) đều bị bài phủ định thẳng. Cùng lắm chỉ là một thiếu sót nhỏ: thân bài chưa nói rõ chuyện đổi định kỳ.",
+    "bang_chung": "https://pages.nist.gov/800-63-3/sp800-63b.html §5.1.1.2: 'Verifiers SHOULD NOT require memorized secrets to be changed arbitrarily (e.g., periodically)'. Trong bài: quiz[2].explanation 'Thêm tên trang cuối mỗi mật khẩu vẫn để lộ quy luật'; sections[8] list 'Nghi bị lộ thì đổi ngay'."
+  },
+  {
+    "slug": "xac-thuc-hai-lop-vi-sao-biet-mat-khau-van-chua-du",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Viết 'chỉ được gửi khi ai đó đã nhập đúng mật khẩu' là sai nếu hiểu như một quy tắc chung. Mã một lần còn được gửi trong luồng quên mật khẩu (chính bài 12 cùng chặng có nhắc tới luồng 'quên mật khẩu') và khi dịch vụ cho đăng nhập không cần mật khẩu bằng mã SMS hoặc email, ví dụ tài khoản Microsoft. Trong những trường hợp đó mã là lớp duy nhất, nên các ý 'lớp thứ hai đang chặn họ' và 'mật khẩu có thể đã bị lộ' không đứng vững, và người học có thể yên tâm sai. practicePrompt.explanation còn khẳng định mạnh hơn ('nghĩa là có người đã nhập đúng mật khẩu'). Dù vậy, hành động bài khuyên (không đọc hay nhập mã, đổi mật khẩu, báo IT) vẫn đúng và vô hại trong mọi trường hợp. Câu 'Tài khoản chưa bị vào vì mã chưa được nhập' vẫn đúng khi mã là lớp duy nhất. Thiệt hại nằm ở mô hình hiểu sai, không ở hành vi, nên Medium hợp lý hơn High.",
+    "bang_chung": "https://support.microsoft.com/en-us/account-billing/how-to-go-passwordless-with-your-microsoft-account-674ce301-3574-4387-a93d-916751764c43 : liệt kê 'SMS or Email codes' là cách đăng nhập không cần mật khẩu."
+  },
+  {
+    "slug": "xac-thuc-hai-lop-vi-sao-biet-mat-khau-van-chua-du",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Với ứng dụng tạo mã (TOTP), mã được tính ngay trên máy từ khoá chung và đồng hồ, nên máy chủ không gửi gì cả. Khi kẻ xấu nhập đúng mật khẩu, người dùng không nhận được tín hiệu nào. Bài lại ghép 'ứng dụng' vào bước 'Hệ thống gửi mã cho bạn', trong khi chính bài khuyên ưu tiên ứng dụng tạo mã (list, quiz[3], application). comparison.right còn hứa 'nhận tín hiệu báo động ngay tại thời điểm có người thử', điều chỉ đúng với SMS, email hoặc thông báo đẩy. Có một điểm biện hộ: ứng dụng xác thực kiểu thông báo đẩy (push) thì có nhận yêu cầu, và nhiều dịch vụ gửi email cảnh báo đăng nhập. Nhưng bài gọi rõ là 'ứng dụng tạo mã', nên khẳng định vẫn sai với đúng phương án bài khuyên dùng. Mức Medium: lớp chặn vẫn hoạt động, chỉ có lời hứa về báo động là không thành hiện thực.",
+    "bang_chung": "https://www.rfc-editor.org/rfc/rfc6238 §4.2: 'we define TOTP as TOTP = HOTP(K, T)', với K là khoá chung và T tính từ thời gian hiện tại, không có bước máy chủ gửi mã."
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "slug": "ban-giao-ca-khong-sot-viec-bang-mot-trang",
+  "id": 2161,
+  "unit": "L098-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "Phần lớn sự cố đầu ca không do máy hỏng mà do thông tin rơi mất lúc đổi ca",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định định lượng ('phần lớn') không có nguồn và không được nêu là minh hoạ; người học có thể nhắc lại như sự thật.",
+      "nguon": null,
+      "de_xuat": "Dẫn nguồn (nghiên cứu về bàn giao ca trong y tế/công nghiệp) hoặc hạ thành 'Nhiều sự cố đầu ca…'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khuôn cố định làm việc nhớ thay con người: ô nào trống thì phải hỏi.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế (khuôn có tên mục biến việc nhớ thành việc trả lời câu hỏi; ô trống là tín hiệu) chỉ nêu trong một đoạn bốn câu; bài có một heading, một paragraph. Không nhắc tới cách bàn giao có cấu trúc đã được dùng rộng (ví dụ trong bệnh viện) để người học thấy đây không phải mẹo riêng.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3] thêm một đoạn in đậm về vì sao ô có tên hiệu quả hơn ô 'ghi chú' và vì sao ghi 'không' thay vì để trống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Mỗi tờ có: tình trạng máy, sự cố, việc dở, thay đổi so với thường lệ.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ bốn mục lặp gần nguyên văn ở feynman, flow, practicePrompt, summary.formula, application, diagram và keyTakeaways; list sections[9] chép lại flow và đứng liền closing.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list sections[9] thành callout 'Sai lầm thường gặp' (ví dụ ký nhận khi chưa đứng cạnh máy) để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Không ai cả, vì tờ bàn giao chỉ là giấy nháp",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, loại ngay; tương tự quiz[0].options[0] 'có cớ phàn nàn', quiz[0].options[2] 'máy chỉ chạy được khi…', quiz[2].options[0] 'bảng lương'. Nhiều câu còn hai lựa chọn thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Cả hai ký ngay khi giao tờ, trước khi đi xem máy' hoặc 'Người giao ký để chứng minh đã ghi đủ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "'Đã chỉnh nhiệt từ 180 lên 185 vì nhựa lô mới đặc.'",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ 'ghi chú dùng được' lại thiếu đơn vị nhiệt độ, đúng loại thiếu sót bài đang dạy tránh.",
+      "nguon": null,
+      "de_xuat": "Ghi '180 lên 185 °C'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Bạn đi công tác và dán một tờ giấy lên tủ lạnh cho người ở nhà",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính nằm trong feynman (mục gập 'Học sâu hơn'), và khối thực hành chính hiển thị là scenario; aiLab dựng mẫu - kỹ năng AI của bài - bị gập.",
+      "nguon": null,
+      "de_xuat": "Đưa câu so sánh tờ giấy tủ lạnh vào lead hoặc paragraph.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Phần lớn sự cố đầu ca không do máy hỏng mà do thông tin rơi mất lúc đổi ca — có nghiên cứu nào cho tỷ lệ này trong sản xuất không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "So sánh ghi chú yếu và ghi chú dùng được cụ thể, và scenario cho thấy hậu quả của 'hạ tốc độ 5%' không nói từ mức nào.",
+  "giong_van": "Rõ, câu ngắn, ví dụ xưởng thật; nhưng cùng khuôn với bài trước và bộ bốn mục bị nhắc lại ở hầu hết các trường."
+}

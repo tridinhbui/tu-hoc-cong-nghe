@@ -1,0 +1,106 @@
+{
+  "slug": "tap-mau-ai-cho-to-truong-va-qc-capstone",
+  "id": 2179,
+  "unit": "L099-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Chỗ trống rõ cho từng loại dữ liệu và ví dụ một báo cáo mẫu đã kiểm",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dựa vào ý 'kèm một báo cáo mẫu đã kiểm' mà thân bài không dạy ở đâu (flow, list, comparison đều không nói tới ví dụ mẫu). Tệ hơn, quiz[0] lại coi 'Một đoạn báo cáo cũ của ca khác để AI chép lại' là nhiễu và lời giải nói 'báo cáo cũ còn khiến AI chép dữ kiện sai' - người học nhận hai chỉ dẫn ngược nhau về việc có nên đưa báo cáo mẫu vào mẫu prompt hay không, mà bài không giải thích ranh giới (ví dụ để bắt chước khuôn, có nhãn 'chỉ minh hoạ', so với báo cáo thật để AI chép số).",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (paragraph sau flow hoặc callout) một đoạn nói khi nào đặt ví dụ mẫu trong mẫu prompt: ví dụ dạy khuôn, phải ghi rõ số trong ví dụ là giả và không được chép; rồi sửa lời giải quiz[0] để phân biệt 'báo cáo ca khác để AI chép' với 'ví dụ khuôn đã kiểm'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Dòng cấm chặn lỗi này ngay từ đầu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Một dòng dặn trong prompt làm giảm chứ không chặn được việc mô hình bịa số hay nguyên nhân. Bài nói 'chặn' ở nhiều chỗ (sections[8].parts[1].options[0].feedback 'Chặn AI bịa nguyên nhân kẹt', kết thúc tốt của scenario 'báo cáo ca chỉ còn ghi nguyên nhân khi ai đó thật sự biết'), trong khi callout sections[7] lại nói đúng là 'Mẫu tốt giảm lỗi nhưng không bỏ được nó'. Đơn giản hoá này có thể khiến người học bỏ bước đối chiếu khi mẫu đã có dòng cấm.",
+      "nguon": null,
+      "de_xuat": "Đổi 'chặn' thành 'giảm hẳn', và thêm vào lời giải quiz[1] cùng kết thúc tốt của scenario một câu rằng vẫn phải đối chiếu từng số, tên với ghi chú gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Mẫu 1: viết lại SOP từ lời kể của thợ lành nghề.",
+      "loai": "su-pham",
+      "vi_sao": "Bài capstone hứa 'gom mọi thứ của chặng thành một tập giấy dùng lâu dài' nhưng năm mẫu chỉ được nêu tên; không có mẫu nào được viết đầy đủ (bối cảnh có chỗ trống, việc, giới hạn, cách kiểm). aiLab lắp được từng mảnh của mẫu báo cáo ca nhưng không cho ra văn bản mẫu hoàn chỉnh để người học chép về dùng.",
+      "nguon": null,
+      "de_xuat": "Thêm (sau aiLab hoặc thay list bằng) một khối code language text chứa trọn văn bản mẫu báo cáo ca và một mẫu thứ hai, đúng công thức 'bối cảnh + việc + giới hạn + cách kiểm' mà summary.formula nêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Mẫu nào nên có, mẫu nào không",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading cho 11 khối. Heading này chỉ đúng với paragraph và list ngay sau; flow 'Dựng một mẫu', comparison 'tự viết vs dùng chung' và callout 'không thay được việc kiểm' là ba ý khác nằm dưới cùng một nhãn, nên đọc heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước flow (vd. 'Một mẫu có bốn phần, và phần giới hạn là phần quan trọng nhất') và trước comparison/callout (vd. 'Mẫu dùng chung chỉ có lợi khi lỗi được sửa một lần cho cả tổ').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Lỗi thật là nguyên liệu để sửa mẫu mỗi tháng.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'sửa mẫu mỗi tháng theo lỗi thật' lặp gần nguyên câu ở diagram[3], summary.formula, feynman rows[3], flow steps[4], realWorldExample, closing[0] và keyTakeaways[3]; summary.commonMistake 'Để mỗi người tự viết prompt nên kết quả mỗi người một kiểu' lặp câu trong explanation và comparison.left. Các trường sau không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở flow và một takeaway; viết lại closing và summary.commonMistake theo góc khác (vd. sai lầm thường gặp: sửa lỗi lặng lẽ trong báo cáo thay vì sửa mẫu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Một lời khen AI để nó cố gắng viết hay hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiều nhiễu là lựa chọn người học loại ngay mà không cần hiểu bài: 'Một lời khen AI...', quiz[2] 'Không bao giờ, để cả tổ quen một cách làm cố định', quiz[3] 'Cấm người đó dùng AI vì họ không biết cách dùng', quiz[1] 'Vì dòng đó giúp AI viết nhanh hơn khi trả lời'. Năm câu đều hỏi nhận biết nguyên tắc, không có câu nào đưa một mẫu prompt cụ thể để người học tìm chỗ thiếu.",
+      "nguon": null,
+      "de_xuat": "Thay ít nhất một câu bằng câu chẩn đoán: đưa nguyên văn một mẫu prompt thiếu cách kiểm hoặc có câu 'tự suy ra nếu thiếu', hỏi sửa chỗ nào; viết nhiễu là sai lầm thật (vd. 'thêm dòng nhắc AI có thể sai' thay cho dòng cấm cụ thể).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "số liệu chuyền, sự cố, an toàn, cải tiến, bảo mật",
+      "loai": "su-pham",
+      "vi_sao": "Lead nói tập mẫu gom cả 'bảo mật' (bài 19 của chặng: giữ bí mật công thức, bản vẽ) và 'số liệu chuyền', và tiêu đề nói 'cho tổ trưởng và QC', nhưng không mẫu nào có dòng dặn che dữ liệu mật trước khi dán vào AI, và không có mẫu phiếu kiểm tra chất lượng (bài 9). Mẫu 1 viết lại SOP từ lời thợ lành nghề là chỗ dễ dán công thức, dung sai nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm vào công thức mẫu một phần 'che dữ liệu mật' (thay mã vật liệu, tên khách, dung sai bằng nhãn), và một mẫu cho phiếu kiểm tra chất lượng hoặc đọc số liệu chuyền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bạn đã đi qua hai mươi bài",
+      "loai": "bien-tap",
+      "vi_sao": "Đây là bài 20 của chặng, nên lúc đọc lead người học mới đi qua mười chín bài. Ngoài ra whyItMatters nói 'Một tập mẫu năm tờ' và list có năm mẫu, nhưng feynman rows[0] và đáp án quiz[4] chỉ kể bốn.",
+      "nguon": null,
+      "de_xuat": "Viết 'Bạn đã đi qua mười chín bài' hoặc 'cả chặng'; thống nhất số mẫu là năm ở feynman và quiz[4].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[5] flow, sections[8] aiLab, sections[9] scenario", "ket_qua": "khop", "ghi_chu": "Bài không có khối code/exercise. Chạy validateInteractiveBlock của lib/lesson-blocks/validate.js trên ba khối tương tác: không lỗi; scenario không có ngõ cụt hay vòng, mỗi part của aiLab có đúng một phương án good. Tệp JSON hợp lệ qua python3 -m json.tool."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab dùng ghi chú ca cụ thể và cho thấy đúng hệ quả của từng phần thiếu - thiếu dòng giới hạn thì AI tự thêm 'dây đai băng tải bị mòn' - rồi scenario nối tiếp chính lỗi đó với công nhân mới.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên và sát việc ở xưởng, nhưng một heading duy nhất và các câu tổng kết lặp lại khiến lead + heading + closing nghe như danh mục hơn là một lập luận."
+}

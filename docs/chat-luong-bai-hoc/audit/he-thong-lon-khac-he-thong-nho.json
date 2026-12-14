@@ -1,0 +1,138 @@
+{
+  "slug": "he-thong-lon-khac-he-thong-nho",
+  "id": 101,
+  "unit": "L003-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[0].text",
+      "quote": "Mười chặng trước ngầm giả định một đội đủ nhỏ",
+      "loai": "bien-tap",
+      "vi_sao": "Bài thuộc Chặng 5 của track professional (lib/track-stages.ts: Chặng 5 = ngày 101-120), trước nó chỉ có Chặng 1-4. \"Mười chặng trước\" là tham chiếu sai, lặp lại ở whyItMatters (\"Mọi kỹ thuật của mười chặng trước\").",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Bốn chặng trước\" hoặc bỏ con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Đây là quan hệ toán học chứ không phải vấn đề quản lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ số cặp CÓ THỂ trao đổi là quan hệ toán học n(n-1)/2; còn \"chi phí phối hợp tăng theo bình phương\" (keyTakeaways[0], explanation) là một mô hình giả định mọi cặp đều phải nói chuyện. Giới hạn này chỉ được nói ở caption của chart; thân bài và keyTakeaways khẳng định như định luật.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: số kênh tiềm năng tăng theo bình phương; chi phí thật phụ thuộc bao nhiêu kênh thật sự dùng - và đó chính là thứ ranh giới cắt bớt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "thành bốn đội năm người với ranh giới rõ ràng",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế \"ranh giới cắt bớt số cặp\" chỉ được nêu, không được tính: bài không cho thấy bốn đội năm người còn 4×10 = 40 cặp trong đội cộng vài kênh giữa các đội, so với 190. Đây là bước làm cho kết luận của cả bài trở nên hiển nhiên mà bài bỏ qua.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngay sau paragraph phép toán: 4×10 + 6 kênh liên đội = 46 so với 190, và nói giới hạn (kênh liên đội đắt hơn kênh trong đội).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao thêm người vào dự án đang trễ thường làm nó trễ thêm?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không nói gì về thêm người vào dự án trễ; ý này chỉ có ở realWorldExample và ở bài 93 của chặng trước. Không phải khái niệm hoàn toàn chưa dạy, nhưng quiz hỏi điều thân bài không bàn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối trong paragraph phép toán (người mới = thêm n cặp) hoặc đổi câu hỏi sang tính toán số cặp tăng thêm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "Phép toán của việc phối hợp",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; sau đó comparison, callout, list, exercise, chart, scenario đứng liền không có heading dẫn lập luận. Đọc riêng heading không ra được dàn ý (bài toán → vì sao hiểu biết chung biến mất → lời giải ranh giới).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison (\"Thứ mất đi đầu tiên là hiểu biết chung\") và trước list (\"Ranh giới trước, quy trình sau\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "đều giả định một đội đủ nhỏ để ai cũng biết chuyện gì đang xảy ra",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead gần như cùng một câu; practicePrompt.options[0] và quiz[2] lặp lại lần nữa. Vi phạm luật \"mỗi ý xuất hiện một lần\" (chuẩn mục 2).",
+      "nguon": null,
+      "de_xuat": "Viết lại whyItMatters theo hệ quả cho người học (ví dụ chi phí họp, chờ), giữ lead cho giả định bị vỡ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Lời giải đúng cho bài toán quy mô là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không có câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1). Câu này và quiz[2] là câu nhớ lại kết luận chứ không phải áp dụng.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu dự đoán đầu ra của duong(n) với n*n//2, hoặc tính số cặp sau khi chia đội.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Thêm người vào dự án trễ",
+      "loai": "su-pham",
+      "vi_sao": "Trường ví dụ thực tế không chứa ví dụ thực tế nào: nó chỉ nhắc lại ý của chặng trước, không tên tổ chức, không số liệu.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp có thật về chia đội theo quy mô, hoặc nối hẳn với định luật Brooks và nói phần nào là chi phí phối hợp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].yLabel",
+      "quote": "Số đường liên lạc / số người",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn trục dùng dấu \"/\" dễ đọc thành tỷ lệ (số đường chia số người), trong khi chart vẽ hai chuỗi riêng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Số lượng (đường liên lạc hoặc người)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 12/200/x16 - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 10, 190, x4/x19."
+    },
+    {
+      "where": "sections[7] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*(x-1)/2*tl/100 với x 2..40, tl 10..100: hữu hạn ở cả hai đầu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập đếm cặp thất bại-trước-thành-công đúng chỗ cơ chế, và scenario cho thấy vì sao họp thêm không thay được ranh giới.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài mỏng với một heading duy nhất và ý \"đội đủ nhỏ để ai cũng biết\" lặp ở nhiều trường."
+}

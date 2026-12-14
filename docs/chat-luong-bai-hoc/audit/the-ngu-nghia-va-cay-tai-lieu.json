@@ -1,0 +1,146 @@
+{
+  "slug": "the-ngu-nghia-va-cay-tai-lieu",
+  "id": 203,
+  "unit": "L015-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Chế độ đọc của trình duyệt: lược bỏ mọi thứ trừ nội dung chính - chỉ hoạt động khi bạn đánh dấu đúng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chế độ đọc (Readability của Firefox, Safari Reader) chọn nội dung bằng heuristic: mật độ chữ trong đoạn, tên class/id, số dấu phẩy...; thẻ article/main chỉ là một tín hiệu. Nó vẫn hoạt động trên rất nhiều trang toàn div, và ngược lại không hiện trên trang quá ít chữ dù đánh dấu đúng. realWorldExample nói tương tự (\"Trang toàn hộp chung chung thì nút đó hoặc không hiện, hoặc lấy nhầm\"), và application.secondary bảo người học kiểm chứng trên trang nhỏ của bài trước - nhiều khả năng nút không hiện và người học rút ra kết luận sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Chế độ đọc dùng heuristic để đoán đâu là bài viết; thẻ ngữ nghĩa giúp nó đoán đúng hơn.\" Bỏ hoặc sửa thí nghiệm trong application.secondary (cần trang đủ dài).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Thẻ đánh dấu một bài viết dùng cho nội dung như thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Thẻ article không có trong conceptTable (chỉ header, nav, main, footer) và không có paragraph nào dạy nó; nó chỉ xuất hiện như một câu người học phải tự phán đúng/sai trong aiLab (sections[10].segments[2]) và ở keyTakeaways. Phép thử \"tách khối ra còn nghĩa không\" chỉ được dạy trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm article (và section, mà lời giải quiz[1] cũng nhắc) vào thân bài trước khi quiz hỏi, vd. mở rộng conceptTable sections[2] thêm hai dòng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì thẻ nút tự động gửi dữ liệu của biểu mẫu đi mà không cần viết thêm mã lệnh",
+      "loai": "quiz",
+      "vi_sao": "Phần sự kiện của nhiễu này là đúng: <button> nằm trong <form> mặc định có type=\"submit\" và gửi biểu mẫu mà không cần mã. Nó không phải lý do chọn button thay div, nhưng người hiểu HTML sẽ thấy câu không sai, và bài bỏ lỡ cơ hội cảnh báo cái bẫy phổ biến này (nút trong form vô tình gửi đi).",
+      "nguon": null,
+      "de_xuat": "Đổi thành một nhầm lẫn thuần sai, vd. \"Vì thẻ nút tự có sẵn kiểu dáng đẹp nên không cần viết CSS\", hoặc thêm callout về type=\"button\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Cây tài liệu là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi định nghĩa này gần trùng quiz[4] của web-hoat-dong-the-nao (cùng khái niệm, cùng kiểu nhiễu \"bản đồ các quy tắc CSS\"), và cả hai bài đều không nêu tên DOM. Bài này đã dạy cơ chế khoan dung của trình phân tích, nên một câu dự đoán cây từ HTML lồng sai sẽ đo được nhiều hơn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu đọc mã: cho ```<p><b><i>x</b>y</i></p>``` và hỏi cây trình duyệt dựng ra (đã chạy parse5: <p><b><i>x</i></b><i>y</i></p>).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].steps[2].detail",
+      "quote": "Nó chèn thêm hoặc tách thẻ cho khớp, rồi dựng cây tài liệu trong bộ nhớ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế tự sửa chỉ được nêu; bài không có khối code nào cho thấy HTML vào và cây ra. Ví dụ b/i ở bước 1 chỉ mô tả bằng lời, trong khi đây là chỗ một khối mã hai dòng làm cơ chế hiện ra rõ nhất.",
+      "nguon": null,
+      "de_xuat": "Trong detail của bước 1 và 3 ghi đúng mã: vào <b><i>x</b>y</i>, cây ra <b><i>x</i></b><i>y</i> (không thêm khối trước sim).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Một hộp chung chung gắn sự kiện bấm hoạt động với chuột và chỉ với chuột.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này trùng nguyên văn ở quiz[2].explanation (cùng câu tiếp theo \"Người dùng bàn phím không tới được nó...\"); keyTakeaways[0], whyItMatters và lead cùng nói \"thẻ ngữ nghĩa không đổi giao diện\".",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải quiz[2] thêm góc khác (vd. tự thêm tabindex, role và xử lý phím vẫn thường thiếu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ai được lợi",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn; sau nó là list bốn ý rồi callout, và trước đó heading → conceptTable: các khối liệt kê đứng liền nhau chỉ cách bởi heading, không có paragraph nói chúng liên hệ thế nào (chuẩn mục 2 luật 1, 2).",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (\"Lợi ích rơi vào những người không nhìn thấy trang\") và thêm một paragraph nối conceptTable với list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "hãy mở thẻ phần tử trong công cụ nhà phát triển",
+      "loai": "bien-tap",
+      "vi_sao": "Trong một bài mà \"thẻ\" là thẻ HTML, \"thẻ phần tử\" lại chỉ tab Elements của DevTools; flow viết \"thẻ Elements\". Quiz cũng dùng cách gọi vòng (\"Thẻ đánh dấu nội dung chính\", \"thẻ nút\") thay cho main, button.",
+      "nguon": null,
+      "de_xuat": "Dùng \"tab Elements\" cho DevTools và tên thẻ thật (main, article, button) trong câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].steps[3].detail",
+      "quote": "Quy tắc CSS 'nhìn đúng' mà không ăn là vì cây lệch.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá: CSS không ăn thường do độ ưu tiên (specificity), thứ tự, gõ sai selector; cây lệch chỉ là một nguyên nhân.",
+      "nguon": null,
+      "de_xuat": "Viết \"có thể là vì cây lệch - kiểm tra cây trước khi sửa CSS\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Phép thử nhanh nhất cho cấu trúc: tắt hết CSS đi",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng closing của bài trước (html-cau-truc-mot-trang: \"Một trang HTML tốt đọc được ngay cả khi tắt hết CSS - đó là phép thử nhanh nhất cho cấu trúc.\").",
+      "nguon": null,
+      "de_xuat": "Đổi closing sang một góc mới, vd. nối sang biểu mẫu ở bài sau: thẻ đúng cho input/label quyết định ai điền được.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11].steps[0].detail",
+      "ket_qua": "khop",
+      "ghi_chu": "parse5: \"<p><b><i>x</b>y</i></p>\" => \"<p><b><i>x</i></b><i>y</i></p>\" - trình duyệt tách thẻ i đúng như flow mô tả. Bài không có khối code/exercise."
+    },
+    {
+      "where": "quiz[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "parse5 giữ nguyên hai <main> mà không báo lỗi; chuẩn chỉ cho phép một main hiển thị, nên \"đúng một lần\" là cách nói hợp lý."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Trang toàn hộp chung chung thì nút đó hoặc không hiện, hoặc lấy nhầm phần nội dung. — Chế độ đọc của Chrome/Safari/Firefox bản 2026 chọn nội dung bằng heuristic nào, có phụ thuộc thẻ ngữ nghĩa không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài nối với bài trước bằng nội dung (\"lựa chọn đứng trước hộp chung chung\"), và phần khoan dung của HTML giải thích được vì sao lỗi lồng thẻ im lặng, kèm phản xạ mở cây thật trong DevTools.",
+  "giong_van": "Giọng gần như người giải thích cho đồng nghiệp, câu ngắn; nhưng heading \"Ai được lợi\" là nhãn, các khối liệt kê đứng liền, và quiz gọi thẻ bằng cách diễn tả thay cho tên thật."
+}

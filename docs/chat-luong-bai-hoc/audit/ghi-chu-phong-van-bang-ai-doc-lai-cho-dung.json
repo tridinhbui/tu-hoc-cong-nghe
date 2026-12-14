@@ -1,0 +1,113 @@
+{
+  "slug": "ghi-chu-phong-van-bang-ai-doc-lai-cho-dung",
+  "id": 2010,
+  "unit": "L083-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Mỗi dòng của AI phải tìm được dòng tương ứng trong ghi chú.",
+      "loai": "su-pham",
+      "vi_sao": "Quy trình chỉ đối chiếu một chiều (bản AI → ghi chú), nên chỉ bắt được dòng thêm/gộp nghĩa, không bắt được điều kiện bị bỏ sót - trong khi whyItMatters nêu đúng rủi ro 'bỏ mất một điều kiện họ đã nêu' và comparison nhắc 'bị bỏ sót điều kiện thật'. Người học làm đúng quy trình vẫn để lọt lỗi bỏ sót.",
+      "nguon": null,
+      "de_xuat": "Thêm vào chính detail này (không thêm khối mới) một lượt ngược: duyệt ghi chú gốc, mỗi con số/điều kiện phải có mặt trong bản AI; có thể thêm một câu hỏi quiz về lỗi bỏ sót.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: câu trôi chảy không có nghĩa là câu đúng",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2). Phần sau (flow, aiLab, callout ghi âm, comparison) không có heading dẫn, nên mạch 'vì sao AI thêm → các loại thêm bớt → cách đối chiếu → giới hạn pháp lý' không lộ ra.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading mệnh đề, vd. 'Ba kiểu sai: thêm, gộp rộng nghĩa, suy đoán tính cách' trước flow và 'Bản ghi âm là chuyện của pháp chế' trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Ghi tay vài dòng số liệu ngay trong lúc phỏng vấn.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước chép lại flow năm bước ở sections[4] và diagram; vì scenario bị gập xuống 'Học sâu hơn', trên trang người học thấy comparison → list → closing: ba khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nêu điều flow chưa nói (vd. khi nào nên hỏi lại ứng viên), để comparison và closing có đoạn nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "và đưa mô tả công việc cho nó còn dễ khiến nó viết điều ứng viên 'lẽ ra phải có' theo vị trí.",
+      "loai": "su-pham",
+      "vi_sao": "Hai ý dùng để loại phương án nhiễu (đưa mô tả công việc làm tăng bịa đặt; công cụ mới hơn vẫn bịa) không được dạy ở thân bài; paragraph sections[3] chỉ ngầm gợi qua ví dụ 'quản lý nhóm'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3]: AI đoán theo những gì 'hợp' với vị trí, nên đưa thêm mô tả công việc làm nó dễ lấp chỗ trống hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Ghi lại khoảng số ứng viên nêu",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất (30 ký tự, trung bình ~47, ngoài dải ±20% của luật 6) - loại phương án dài kiểu giải thích là đoán được.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án đủ ý mà không giải thích, vd. 'Ghi đúng khoảng 15 đến 18 triệu mà ứng viên đã nêu', hoặc rút ngắn phương án nhiễu dài nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Tóm tắt của AI là bản nháp; nguồn gốc là ghi chú hoặc bản ghi của buổi phỏng vấn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'AI là bản nháp, nguồn gốc là ghi chú' lặp gần nguyên câu ở summary.keyIdea, feynman.oneLiner, closing[0] và diagram; các trường sau không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một chỗ; viết lại keyTakeaways[0] hoặc summary.keyIdea theo góc khác, vd. ba loại dòng hay sai và vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Hỏi lại 'có chắc không' thì AI thường xác nhận cho trôi chảy chứ không tra lại nguồn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình hội thoại khi bị hỏi 'có chắc không' cũng thường đổi ý hoặc xin lỗi theo người hỏi; điểm đúng là cả hai cách đều không phải đối chiếu nguồn, còn 'thường xác nhận' là khẳng định một chiều.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Hỏi lại thì AI có thể giữ ý hoặc đổi ý theo bạn, nhưng cả hai đều không phải là tra lại nguồn.'",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Nếu bạn chắc chắn có nói mà quên ghi",
+      "loai": "bien-tap",
+      "vi_sao": "Chủ ngữ mơ hồ: 'bạn chắc chắn có nói' đọc như người phỏng vấn đã nói, trong khi ý là ứng viên đã nói.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Nếu bạn chắc ứng viên có nói mà bạn quên ghi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Ghi âm hay đưa bản ghi của ứng viên vào một công cụ AI có thể cần sự đồng ý của họ — theo quy định bảo vệ dữ liệu cá nhân hiện hành ở Việt Nam (2026-11), ghi âm/xử lý giọng nói ứng viên có bắt buộc phải có đồng ý không, hay chỉ 'có thể cần'?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống thật của người làm nhân sự, aiLab soát lỗi dùng đúng ghi chú đã cho và mọi phương án nhiễu quiz đều là phản xạ sai có thật khi đọc bản tóm tắt AI.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ có một heading và ý 'AI là bản nháp' lặp ở năm trường, nên phần cuối nghe như tóm tắt lại hơn là lập luận tiếp."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-thi-diem-nho-hai-tuan-hai-nguoi-mot-viec",
+    "where": "quiz[3].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi không nói kết quả đã chạm mốc dừng viết trước; nó nói 'chưa rõ ràng: tiết kiệm ít, chưa biết vì sao'. Chính thân bài coi kéo dài là một kết cục hợp lệ: bước cuối của flow (sections[4]) ghi 'quyết định dừng, kéo dài hoặc mở rộng', và bài kế tiếp (2415) dạy 'đạt hai thì thêm hai tuần'. Nó không dạy rằng kết quả mập mờ thì phải bỏ. Lời buộc rằng 2415 'dạy dưới hai ngưỡng thì bỏ' là đúng, nhưng câu hỏi không cho ngưỡng nào nên không áp được quy tắc đó. Ba phương án còn lại (làm tròn số, im lặng, kết luận hiệu quả mà không có số) đều sai theo bài, nên người học áp đúng callout vẫn chọn được phương án được khoá mà không mâu thuẫn. Còn một độ căng nhỏ có thật: cụm 'mốc mới' có thể bị hiểu là dời mốc, điều mà callout sections[7] và bài 2415 ('Đừng hạ ngưỡng giữa chừng') cấm. Đó là vấn đề câu chữ ở mức Low, không phải đáp án sai ở mức High.",
+    "bang_chung": "sections[4].steps[4].detail = 'Báo đúng số đo được rồi quyết định dừng, kéo dài hoặc mở rộng.'; quiz[3].question = 'kết quả thí điểm chưa rõ ràng: tiết kiệm ít, chưa biết vì sao' (không nêu mốc đã đặt); bài 2415 keyTakeaway: 'Đạt cả ba thì dùng; đạt một hoặc không thì bỏ; đạt hai thì thêm hai tuần.'"
+  },
+  {
+    "slug": "du-an-thi-diem-nho-hai-tuan-hai-nguoi-mot-viec",
+    "where": "quiz[1].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đã kiểm bằng cách tìm trong toàn bộ JSON của bài: các cụm 'lẫn' và 'yếu tố' chỉ xuất hiện trong chính phương án này. Thân bài nói chọn một việc nhưng không nói vì sao chỉ chọn một: sections[3] chỉ ghi 'Một: việc nào.', bước 'Chọn một việc' của flow chỉ nói về loại việc nên chọn, còn trường explanation của bài lấy lý do là giới hạn rủi ro. Phần gần nhất là keyTakeaway 'Đo trước và sau trên cùng một việc'. Vậy lý do bị hỏi thật sự chỉ được nêu ở lời giải quiz. Phương án cũng nói quá: hai người đo trước và sau vẫn bị lẫn hiệu ứng mới lạ và khối lượng việc thay đổi, trong khi lời giải nói mềm hơn ('giúp thấy rõ khác biệt'). Dù vậy, câu hỏi vẫn trả lời được bằng suy luận và loại trừ, vì ba phương án sai đều sai rõ, và không có người học nào hiểu bài mà bị chấm sai. Nên lỗi là có thật nhưng ở mức Low chứ không phải High.",
+    "bang_chung": "Tìm 'lẫn' và 'yếu tố' trong lesson JSON: chỉ khớp trong quiz[1].options[3]; sections[3].text bắt đầu bằng 'Một: việc nào. Hai: ai thử.'; sections[4].steps[0].detail = 'Việc lặp lại, tốn thời gian, dùng dữ liệu đã duyệt hoặc dữ liệu giả.'; quiz[1].explanation = 'Một việc giúp thấy rõ khác biệt trước và sau do công cụ.'"
+  }
+]

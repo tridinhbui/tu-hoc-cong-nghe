@@ -1,0 +1,122 @@
+{
+  "slug": "lap-lich-bao-tri-phong-ngua-tu-so-gio-chay",
+  "id": 2171,
+  "unit": "L099-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 53.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Khoảng cách tối ưu nằm ở điểm hai loại chi phí gặp nhau, không ở hai đầu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai về toán: tổng a/x + b·x² nhỏ nhất ở chỗ hai ĐỘ DỐC triệt tiêu (a/x = 2·b·x²), không ở chỗ hai chi phí bằng nhau. Với chính biểu đồ của bài (plan=5, fail=50) điểm thấp nhất ở x≈215 giờ (trên lưới: 200 giờ, tổng 35; bảo trì 25 so với hỏng 10), còn hai đường cắt nhau ở x≈271 giờ. Người học kéo thanh trượt sẽ thấy điểm cắt không phải điểm thấp nhất. \"Bằng nhau\" chỉ đúng khi một chi phí tăng tuyến tính (kiểu EOQ).",
+      "nguon": null,
+      "de_xuat": "Viết \"Khoảng cách tối ưu là chỗ đường tổng thấp nhất - tức chỗ bớt một lần bảo trì tiết kiệm đúng bằng phần hỏng tăng thêm\", và nói điểm cắt chỉ là điểm gần đúng.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "Chọn khoảng cách bảo trì là chọn điểm hai loại chi phí bằng nhau, không phải chọn hai đầu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng khẳng định sai như keyTakeaways[1]: với mô hình trong chart của bài, điểm hai chi phí bằng nhau (≈271 giờ) không phải điểm tổng chi phí nhỏ nhất (≈215 giờ). summary.formula (\"chọn khoảng cách làm tổng nhỏ nhất\") thì đúng, nên bài tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi oneLiner thành \"chọn chỗ tổng hai loại chi phí thấp nhất, không phải chọn hai đầu\".",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Máy hao mòn theo giờ chạy chứ không theo lịch treo tường",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: dầu, gioăng, ăn mòn, ắc quy lão hoá theo thời gian lịch kể cả khi máy đứng; hướng dẫn nhà sản xuất thường ghi \"theo giờ chạy hoặc theo tháng, tuỳ cái nào tới trước\" (cả ví dụ thay nhớt xe máy cũng vậy). keyTakeaways[2] \"không theo lịch tháng cố định\" có thể khiến người học bỏ bảo trì máy ít chạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu \"giờ chạy là thước chính, nhưng nhiều hạng mục có hạn theo tháng - làm theo mốc nào tới trước\", và sửa keyTakeaways[2] tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[1].expr",
+      "quote": "fail*x^2/200000",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không giải thích vì sao chi phí hỏng tăng nhanh dần theo khoảng cách (linh kiện mòn dần, xác suất hỏng tăng theo tuổi), cũng không nêu giới hạn: hỏng ngẫu nhiên không theo hao mòn thì bảo trì dày hơn không giảm được. Cơ chế đường cong chữ U chỉ được nêu, không được giải thích (T2).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau chart giải thích vì sao đường hỏng cong lên và khi nào bảo trì theo giờ không có tác dụng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Bỏ bảo trì vì 4 đơn vị mỗi lần đã lớn hơn 30",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu nêu một so sánh số sai hiển nhiên (4 > 30), bị loại ngay khi đọc - không phải sai lầm người học thật sự mắc (luật 3, 4). Lời giải gọi nó là \"so sai đại lượng\" trong khi nó là so sai con số.",
+      "nguon": null,
+      "de_xuat": "Đổi thành sai lầm thật, ví dụ \"Bỏ bảo trì vì 4 × 5 lần = 20 một năm, đắt hơn hỏng một lần\" (so chi phí cả năm với chi phí một lần hỏng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai loại dừng máy",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading và đó là nhãn, không phải mệnh đề; chart, list, callout, scenario không có heading dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ \"Bảo trì dày đổi tiền lấy ít lần hỏng\" và \"AI so phương án, số thật do bạn đưa\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Lịch bảo trì tốt nằm ở điểm cân bằng, tính theo số giờ chạy thực tế.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại summary.keyIdea, và keyTakeaways[0] gần trùng whyItMatters (\"chọn trước lúc dừng máy, thay vì để máy tự dừng\"); không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm điều mới, ví dụ việc xem lại lịch khi số giờ chạy mùa cao điểm thay đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Lịch bảo trì là cách đổi nhiều lần dừng ngắn lấy ít lần dừng dài.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Đổi A lấy B\" nghĩa là bỏ A để nhận B, nên câu đọc như thể bảo trì là để nhận về các lần dừng dài; ý đúng là chấp nhận nhiều lần dừng ngắn để bớt các lần dừng dài.",
+      "nguon": null,
+      "de_xuat": "\"Lịch bảo trì là chấp nhận nhiều lần dừng ngắn để tránh vài lần dừng dài.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].series",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại trên lưới x=100..1000: plan=5, fail=50 cho tổng nhỏ nhất ở 200 (35,0), giải tích ≈215; hai đường bằng nhau ở ≈271. Không NaN ở mọi đầu thanh trượt. Biểu thức đúng hướng với quiz[3] (fail tăng thì tối ưu dịch về ngắn), nhưng lệch với keyTakeaways[1] và feynman.oneLiner."
+    },
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "3000/600=5; 600/3000=0,2; 3000−600=2400 - khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Biểu đồ chữ U có tham số thật và quiz[3] bắt người học dự đoán điểm tối ưu dịch chuyển - đúng câu áp dụng.",
+  "giong_van": "Rõ, câu ngắn, ví dụ thay nhớt xe máy gần gũi; một vài câu đảo nghĩa và lặp ý giữa các trường."
+}

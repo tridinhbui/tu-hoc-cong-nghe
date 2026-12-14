@@ -1,0 +1,122 @@
+{
+  "slug": "doc-danh-gia-khach-san-de-tim-viec-can-sua",
+  "id": 2113,
+  "unit": "L093-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Nước nóng chậm, 14 ÷ 23 = 61% (chia cho tổng ba chủ đề, không phải 40)",
+      "loai": "dap-an",
+      "vi_sao": "Tổng ba chủ đề trong đề là 14 + 9 + 3 = 26, không phải 23. Sai lầm mà phương án nhiễu muốn mô phỏng (chia cho tổng các chủ đề) cho ra 14 ÷ 26 ≈ 54%, nên phép tính ghi trong phương án sai ở chính con số nó ghi.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Nước nóng chậm, 14 ÷ 26 ≈ 54% (chia cho tổng ba chủ đề, không phải 40)\".",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Cách chia cho 23 là chia cho tổng các chủ đề",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải lặp lại cùng con số sai: tổng các chủ đề là 26. Người học tự cộng lại sẽ thấy lời giải mâu thuẫn với đề.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Cách chia cho 26 là chia cho tổng các chủ đề\"; có thể thêm lý do thứ hai: một đánh giá có thể nhắc nhiều chủ đề nên tổng chủ đề không phải số đánh giá.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Ghi nhận và tìm việc trong tầm, như nhắc trước hoặc phát nút bịt tai",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài và câu mở đầu dạy việc ngoài tầm như tiếng ồn thì \"ghi nhận nhưng chưa xử lý được\" và \"ghi để theo dõi\"; ý \"phần nhỏ trong tầm của một việc ngoài tầm\" mà đáp án dựa vào không được dạy ở đâu trong bài, và còn hơi ngược với realWorldExample (\"để riêng vì ngoài tầm\").",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[5].steps[3].detail hoặc callout: việc ngoài tầm vẫn thường có một phần nhỏ trong tầm (báo trước khi đặt phòng, xếp phòng phía trong, nút bịt tai).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "AI làm tốt việc đọc nhanh và xếp chồng. Nó làm dở việc biết chủ đề nào bạn sửa nổi.",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bộ phần dạy hiển thị chỉ có một heading và một paragraph ba câu; cơ chế vì sao phải đếm lại (AI gộp nhầm, đếm sai thứ tự, một đánh giá nhắc nhiều chủ đề) và cách tính tỷ lệ chỉ nêu, không giải thích. Công thức tỷ lệ mà quiz[2] hỏi chỉ có ở summary.formula và keyTakeaways, thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề và một paragraph về đếm: mẫu số là tổng số đánh giá, một đánh giá có thể thuộc nhiều chủ đề, và vì sao AI hay sai thứ tự khi tóm tắt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Cảm ơn anh đã góp ý về nước nóng; chúng tôi đang kiểm lại và sẽ báo bạn khi xong",
+      "loai": "bien-tap",
+      "vi_sao": "Đáp án đúng đổi xưng hô giữa câu từ \"anh\" sang \"bạn\" — đúng loại câu trả lời thiếu chỉn chu mà bài đang dạy tránh.",
+      "nguon": null,
+      "de_xuat": "Đổi \"sẽ báo bạn khi xong\" thành \"sẽ báo anh khi xong\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Nhờ AI viết thêm vài câu trích giả cho đủ bộ",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu gần như vô nghĩa — không người học nào chọn bịa lời khách — nên câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ \"Hỏi AI xem chủ đề đó có đúng không và tin câu trả lời\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một khách sạn nhỏ nhờ AI gom 40 đánh giá của tháng.",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn \"Tình huống minh hoạ\" lặp ba lần: ở company, đầu description và câu cuối \"Số liệu chỉ để minh hoạ\".",
+      "nguon": null,
+      "de_xuat": "Bỏ tiền tố trong description, giữ câu cuối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Nhờ AI gom theo chủ đề, bạn thấy chủ đề nào lặp nhiều nhất rồi chọn ba việc làm được ngay trong tuần.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"gom chủ đề, đếm, chọn ba việc trong tuần\" lặp ở whyItMatters, lead, summary.keyIdea, keyTakeaways[0], keyTakeaways[2] và closing mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại whyItMatters theo hệ quả (lặp lại lỗi cũ làm mất khách quay lại), để keyIdea giữ phần phương pháp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: 14+9+3 = 26; 14/23 = 0,609 nhưng 14/26 = 0,538 — mẫu số 23 trong phương án và lời giải không khớp đề"
+    },
+    {
+      "where": "quiz[2].options[1..3]",
+      "ket_qua": "khop",
+      "ghi_chu": "9/40 = 22,5%; 3/40 = 7,5%; 14/40 = 35%"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab và scenario bám sát một quy trình thật (đòi câu trích, đối chiếu bản gốc, để thợ tìm nguyên nhân) và có callout riêng tư của khách.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc, nhưng thân bài quá mỏng: chỉ một heading, nghe như ghi chú hơn là một mạch giải thích."
+}

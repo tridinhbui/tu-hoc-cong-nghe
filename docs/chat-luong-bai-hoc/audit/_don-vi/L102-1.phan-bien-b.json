@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "bien-tap-cat-ban-tin-dai-thanh-ba-cau",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đứng được, nhưng mức High bị thổi phồng. Hành động trong phương án nhiễu (đưa con số của bản gốc trở lại bản rút) chính là việc bài khuyên làm: bước 4 trong flow ghi 'Mỗi chi tiết đã gạch phải có mặt' và 'lệch hoặc mất thì sửa hoặc hỏi người viết'; callout bảo 'trả về đúng chữ gốc'; lời dặn trong aiLab là 'Giữ nguyên mọi ngày giờ, tên người, con số'. Bài cũng lấy bản gốc làm chuẩn đối chiếu ở mọi chỗ. Vì vậy lý do bác phương án này trong lời giải ('đưa thông tin có thể đã đổi') dựa vào một tiền đề không có trong câu hỏi lẫn thân bài, rằng bản gốc có thể đã cũ. Còn chữ 'chắc chắn' và 'ghi tạm' thì làm phương án nghe vội, nên đáp án đã khoá (hỏi người viết gốc) vẫn là phương án tốt nhất: nó khớp với cảnh huống trong bài, nơi người viết gốc là người bắt được chi tiết còn thiếu. Lỗi có thật nằm ở chỗ: người học làm đúng bước 4 bị chấm sai, rồi được đọc một lời giải mâu thuẫn với tiền đề của bài. Đáp án không bị đảo, nên Medium chứ không phải High.",
+    "bang_chung": "lessons-data/bien-tap-cat-ban-tin-dai-thanh-ba-cau.json sections[4].steps[3].detail: 'Mỗi chi tiết đã gạch phải có mặt và đúng chữ... lệch hoặc mất thì sửa hoặc hỏi người viết'; sections[7].text: 'trả về đúng chữ gốc'; quiz[3].explanation: 'ghi tạm số cũ mà không kiểm là đưa thông tin có thể đã đổi'. Câu hỏi và thân bài không có chỗ nào nói bản gốc có thể đã lỗi thời."
+  },
+  {
+    "slug": "bien-tap-sua-loi-chinh-ta-va-giu-y-nguoi-viet",
+    "where": "quiz[1].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án đã khoá trả lời đúng câu 'vì sao': danh sách chỗ đổi có ích vì người soát so từng chỗ thay vì đọc lại cả bài. Ba phương án còn lại đều sai rõ, nên câu quiz này không bị khoá sai. Phần có thật của lời buộc là ở lời giải và thân bài: lời giải nói 'chỗ AI lén đổi ý lộ ra', còn khối so sánh dạy 'Bạn soát vài chỗ đã đổi thay vì cả bài', mà không cảnh báo rằng danh sách do chính AI tự kê có thể thiếu. Một chỗ đổi không được kê thì lọt qua đúng cách soát mà bài dạy. Bài trước trong cùng chuỗi đã nói AI thường tự tin khẳng định không đổi gì, và nghiên cứu cũng cho thấy lời mô hình tự giải thích về mình không đáng tin. Đây là thiếu một lời cảnh báo (ví dụ: dùng công cụ so bản, như tính năng Compare của Word, thay vì dựa vào danh sách của AI), không phải câu trả lời sai. Vì vậy Low, không phải High.",
+    "bang_chung": "sections[5].left.text: 'Bạn soát vài chỗ đã đổi thay vì cả bài'; quiz[1].explanation: 'chỗ AI lén đổi ý lộ ra'; bien-tap-cat-ban-tin-dai-thanh-ba-cau quiz[0].explanation: 'Hỏi lại AI thì nó thường trả lời tự tin rằng không đổi gì'. Madsen et al., https://arxiv.org/abs/2401.07927: 'self-explanations should not be trusted in general'."
+  }
+]

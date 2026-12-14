@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "du-an-nho-ban-nhap-giay-cua-trang",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng, quy trình vẽ-ghi-chụp rõ và có scenario bám mạch, nhưng cơ chế chỉ được nêu (ý 'sửa một nét bút rẻ hơn' lặp ở bốn trường), chỉ có một heading dạng nhãn, list và comparison đứng liền không có đoạn nối. Quiz câu 5 hỏi việc dựng từng phần và khẳng định 'lỗi ở đầu lan xuống mọi phần sau' trong khi thân bài không dạy ý này; nhiều phương án nhiễu yếu ('AI sẽ từ chối', 'chỉ dùng cho phần đầu')."
+  }
+]

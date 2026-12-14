@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "da-kenh-tra-loi-binh-luan-xau-ma-khong-cai-nhau",
+    "where": "sections[7].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Callout gom doxxing và lăng mạ chung với bồi thường/doạ kiện rồi chỉ dạy một hành động công khai: trả lời ngắn 'đã ghi nhận'. Toàn bài không có một chữ nào về ẩn hay báo cáo bình luận vi phạm (grep 'ẩn', 'báo cáo' trong JSON đều rỗng), nên với ca số điện thoại + địa chỉ nhân viên (quiz[3]) người học không được dạy cách giảm phơi nhiễm, lại còn được bảo trả lời công khai ngay dưới bình luận đó. Phần audit nói quá ở hai chỗ: (1) bài không dạy 'không xoá' tuyệt đối - keyTakeaways ghi 'Không xoá bình luận chê CHỈ VÌ NÓ KHÓ NGHE', nghĩa là có điều kiện; openingQuestion.explanation nói về bình luận chê thường, không phải doxxing; (2) callout và quiz[3] đều bảo chuyển ngay lên quản lý, nên người học không 'để mặc' thông tin, quản lý vẫn có thể ẩn. Vì vậy đây là thiếu sót hướng dẫn cho ca nặng chứ không phải dạy hành động sai trái hẳn; Medium hợp hơn High.",
+    "bang_chung": "sections[7].text: 'đăng thông tin cá nhân của người khác, hoặc lăng mạ... Bạn chỉ trả lời ngắn rằng đã ghi nhận'. keyTakeaways[4]: 'Không xoá bình luận chê chỉ vì nó khó nghe.' quiz[3] đáp án đúng: 'Báo quản lý ngay để xử lý, và không nhắc lại các thông tin cá nhân đó' (không nhắc tới trả lời công khai). Tìm 'ẩn'/'báo cáo' trong da-kenh-tra-loi-binh-luan-xau-ma-khong-cai-nhau.json: 0 kết quả."
+  },
+  {
+    "slug": "da-kenh-do-hieu-qua-bai-viet-bang-so-nho",
+    "where": "sections[5].steps[4].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bước 'Thử và so hai kỳ' dạy đổi một thứ rồi so các kỳ liên tiếp - một thiết kế trước/sau. 'Giữ nguyên thứ còn lại' là không làm được qua các kỳ: chủ đề, sự kiện, ngày lễ của mỗi kỳ khác nhau, đúng những nguyên nhân mà quiz[2].explanation của chính bài liệt kê ('khác giờ gửi, khác chủ đề hoặc khác nhóm nhận'). Thông điệp này lặp ở feynman rows[3] ('thử một thay đổi và so hai kỳ') và list bước 4. Bài thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian (Chặng 63 Bài 13, cùng track personal) dạy ngược lại và gọi đích danh cách làm này là sai: openingOptions[1] 'Gửi tiêu đề A tuần này, rồi tiêu đề B tuần sau và so hai tuần' là phương án sai, summary.commonMistake cũng ghi như vậy. Vi phạm quy tắc 5 của repo (không mâu thuẫn bài khác). Hạ xuống Medium: bài có rào là so 2-3 kỳ rồi mới kết luận, có nói nhóm nhỏ dao động, và bối cảnh là bản tin nội bộ ít rủi ro; cách này yếu và mâu thuẫn chứ không gây hại nặng.",
+    "bang_chung": "da-kenh-do-hieu-qua-bai-viet-bang-so-nho sections[5].steps[4].detail: 'giữ nguyên thứ còn lại, so hai hoặc ba kỳ liên tiếp'. quiz[2].explanation: 'có thể khác giờ gửi, khác chủ đề hoặc khác nhóm nhận'. thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian explanation: 'Gửi lần lượt hai tuần thì tuần nào có ngày lễ hay sự kiện cũng ảnh hưởng kết quả'; summary.commonMistake: 'Gửi bản A tuần này và bản B tuần sau rồi so'."
+  },
+  {
+    "slug": "da-kenh-do-hieu-qua-bai-viet-bang-so-nho",
+    "where": "sections[9].nodes.s2.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nhánh này dẫn thẳng tới node 'good'. Câu chữ hơi mập mờ nếu đứng riêng ('thử hai kiểu tiêu đề trong hai tuần' về lý thuyết có thể là chia đôi mỗi tuần), nhưng vế 'giữ nguyên giờ gửi' chỉ có nghĩa khi hai tiêu đề được gửi ở hai kỳ khác nhau, và flow sections[5] của cùng bài dạy rõ cách so kỳ liên tiếp. Nên bài chấm 'đúng' một thiết kế lần lượt hai tuần, chỉ khống chế giờ gửi mà để chủ đề và sự kiện của từng tuần lẫn vào - đúng điều bài Chặng 63 Bài 13 gọi là 'Thử thiếu công bằng' ('Gửi lần lượt hai tuần'). Lựa chọn còn lại (nhờ AI chọn) tệ hơn hẳn nên nhánh này vẫn là lựa chọn tốt hơn, và ending good chỉ nói sếp ghi thử nghiệm vào kế hoạch chứ không nói kết luận nhân quả chắc chắn. Mâu thuẫn có thật, mức Medium.",
+    "bang_chung": "sections[9].nodes.s2.choices[0]: next='good'. thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian comparison.right: 'Thử thiếu công bằng' - 'Gửi lần lượt hai tuần, hoặc chọn nhóm tự mình'. Flow cùng bài: 'Gửi cùng lúc - Hai bản gửi cùng ngày và cùng giờ để thời điểm không chen vào kết quả'."
+  }
+]

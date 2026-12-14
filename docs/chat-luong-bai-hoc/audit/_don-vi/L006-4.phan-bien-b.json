@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "gia-mao-yeu-cau",
+    "where": "quiz[2].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về kỹ thuật: SameSite xét theo site (tên miền đăng ký + scheme), không theo nguồn gốc, và Lax vẫn gửi cookie khi điều hướng cấp cao nhất bằng phương thức an toàn. Bài lặp chữ 'giới hạn theo nguồn gốc' ở sections[4], feynman, keyTakeaways[2], application và nút 'samesite' của scenario. Điều đó mâu thuẫn ngay trong bài: nút 'samesite' coi các miền con của chính công ty là kẽ hở, mà kẽ hở ấy chỉ có vì SameSite xét theo site. Hạ xuống Medium: trong quiz[2], phương án được chấm vẫn là đáp án đúng duy nhất có thể bảo vệ (ba phương án nhiễu đều sai rõ), nên người học không bị chấm sai. Cái hại là bài gieo sai khái niệm chứ không phải đáp án bị đánh sai.",
+    "bang_chung": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html - 'SameSite is scoped to the registrable domain, not the origin'; https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie - 'requests originating from a different site, including the scheme'"
+  },
+  {
+    "slug": "gia-mao-yeu-cau",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi là 'Giả định sai nào tạo ra lỗ hổng này?'. Phương án 3 ('trình duyệt luôn kiểm tra nguồn gốc trước khi gửi mọi yêu cầu') là một niềm tin sai có thật: trình duyệt vẫn gửi yêu cầu biểu mẫu tới bất kỳ nguồn gốc nào. Lập trình viên tin như vậy sẽ bỏ qua bước kiểm nguồn gốc ở máy chủ, nên người hiểu bài bảo vệ được phương án này. Lời giải chỉ nhắc lại đáp án chứ không bác phương án 3. Đáp án được chấm (phiên hợp lệ = yêu cầu từ giao diện mình) vẫn là đáp án sát nhất và khớp summary.commonMistake, nên đây là câu mơ hồ, có hai đáp án bảo vệ được, chứ không phải bị đánh sai đáp án. Vì vậy Medium chứ không High.",
+    "bang_chung": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html - về yêu cầu đơn giản như <form>: 'browsers permit them to be sent to any origin'"
+  },
+  {
+    "slug": "gia-mao-yeu-cau",
+    "where": "keyTakeaways[2] (cùng ý: quiz[2].question/options[0], sections[4].items[0])",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chữ 'mặc định' sai theo cả hai cách đọc. (a) Hiểu là mặc định của trình duyệt: chỉ Chromium coi cookie thiếu SameSite là Lax, Firefox và Safari thì không. (b) Hiểu là lớp phòng thủ chuẩn: OWASP gọi SameSite là lớp phòng thủ chiều sâu, không thay được token trong đa số triển khai. Bài lại đảo thứ tự, gọi SameSite là lớp chính và token chỉ là 'lớp thứ hai cho thao tác nhạy cảm nhất'. Cộng thêm lỗi 'nguồn gốc' thay vì 'site'. Có điểm giảm nhẹ: application dặn tự kiểm và đặt thuộc tính, tức là đặt tường minh, và bài có nhắc token. Nên Medium chứ không High.",
+    "bang_chung": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html - 'Chromium-based browsers treat cookies without a SameSite attribute as Lax, but Firefox and Safari do not'; 'does not replace a proper CSRF defense in most deployments'"
+  }
+]

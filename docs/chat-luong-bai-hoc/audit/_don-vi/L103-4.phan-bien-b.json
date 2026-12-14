@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "truyen-thong-du-an-cuoi-chien-dich-noi-bo-tron-mot-thang",
+    "where": "quiz[0].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị đếm sai: đáp án đúng là phương án ngắn nhất duy nhất ở 3/5 câu (quiz[0], quiz[2], quiz[4]), không phải 4/5. Ở quiz[3] đáp án đúng (index 2) dài 53, còn phương án nhiễu index 1 dài 51 nên đáp án đúng không ngắn nhất; ở quiz[1] phương án nhiễu index 3 dài 43 ngắn hơn đáp án 56. Chọn ngắn nhất được 60% chứ không phải 80%, vẫn gấp đôi mức may rủi, và quiz[0] lệch ngoài dải ±20% của quy tắc 6. Một bài 5 câu nên mức High là thổi phồng; Medium.",
+    "bang_chung": "Độ dài đo bằng python3 trên lib/lessons-data/<slug>.json: q0 [58,62,59,*44]; q1 [*56,65,66,43]; q2 [58,*46,61,62]; q3 [65,51,*53,64]; q4 [66,66,53,*51] (* = correct). Ngắn nhất duy nhất: q0,q2,q4 = 3/5. q0 trung bình 55,75, 44 thấp hơn 21%."
+  },
+  {
+    "slug": "truyen-thong-du-an-cuoi-chien-dich-noi-bo-tron-mot-thang",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu tuyệt đối 'AI không nhớ giữa các cuộc trò chuyện' sai với các trợ lý phổ biến năm 2026: Claude bật bộ nhớ mặc định cho Free/Pro/Max/Ultra, ChatGPT tham chiếu lịch sử trò chuyện từ 2025. Đáp án đúng không đổi và phương án nhiễu index 1 vẫn sai (bảng soát là để người kiểm trước khi đăng, không phải để AI nhớ), nên không chấm sai người học. Lỗi nằm ở phần giải thích dạy một điều không còn đúng, vì vậy Medium chứ không High.",
+    "bang_chung": "https://support.claude.com/en/articles/11817273 : memory cho Free, Pro, Max, Ultra, mặc định bật. https://openai.com/index/memory-and-new-controls-for-chatgpt/ : \"now references all your past conversations\" (10/04/2025)."
+  }
+]

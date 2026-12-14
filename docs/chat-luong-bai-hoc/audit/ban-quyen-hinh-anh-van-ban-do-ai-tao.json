@@ -1,0 +1,115 @@
+{
+  "slug": "ban-quyen-hinh-anh-van-ban-do-ai-tao",
+  "id": 1857,
+  "unit": "L080-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].steps[3].detail",
+      "quote": "Theo chính sách công ty và nơi đăng.",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài (và quiz[4] đáp án 'Khi quy định của công ty hay nơi đăng yêu cầu, hoặc khi người xem dễ hiểu nhầm') chỉ nêu chính sách công ty và nền tảng, bỏ qua khả năng pháp luật bắt buộc gắn nhãn nội dung do AI tạo (EU AI Act Điều 50 áp dụng từ 2026-08; luật Việt Nam về công nghiệp công nghệ số/AI có thể có quy định tương tự). Nếu có, người học sẽ bỏ qua một nghĩa vụ pháp lý vì tin rằng chỉ cần theo quy định nơi đăng.",
+      "nguon": null,
+      "de_xuat": "Sau khi tra, thêm 'và pháp luật nơi phát hành' vào bước này, đáp án quiz[4] và keyTakeaways[3].",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao nói \"AI tạo ra nên không ai có quyền\" là câu không nên tin?",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi gộp hai vấn đề khác nhau: ai sở hữu hình AI (ở Mỹ, sản phẩm thuần AI hiện không được bảo hộ quyền tác giả, nên vế này gần đúng) và hình có xâm phạm quyền của người khác không (rủi ro thật mà câu mở đầu đã nói đúng). Bài không bao giờ nói với người học rằng công ty có thể không sở hữu được banner AI, nên người khác dùng lại cũng khó ngăn.",
+      "nguon": null,
+      "de_xuat": "Tách hai ý: 'hình AI có thể giống thứ đã có chủ' (rủi ro xâm phạm) và 'hình thuần AI có thể không được bảo hộ cho chính bạn' (rủi ro sở hữu); sửa quiz[1] hỏi một ý.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].parts[1].options[0].feedback",
+      "quote": "Bắt chước phong cách riêng của một người còn sống là chỗ dễ bị khiếu nại nhất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phong cách nói chung không được luật quyền tác giả bảo hộ, còn nhân vật và logo thì được (quyền tác giả, nhãn hiệu). Xếp phong cách là chỗ rủi ro 'nhất' đảo thứ tự rủi ro pháp lý; bài cũng không giải thích khác biệt này (quiz[0] gộp hai thứ vào một phương án).",
+      "nguon": null,
+      "de_xuat": "Viết: 'Bắt chước phong cách riêng của một người còn sống dễ gây phản ứng và tranh chấp; dùng nhân vật hay logo có chủ thì đụng thẳng quyền tác giả, nhãn hiệu'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].responses[1].text",
+      "quote": "hình có nét rất giống một hoạ sĩ cụ thể và dòng chữ bị sai dấu",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi 'requires' đều tốt (components/lesson-blocks/AiLabBlock.tsx dòng 82). Người chọn chủ đề tốt + phong cách tốt + chữ chưa tốt vẫn nhận câu nói hình 'rất giống một hoạ sĩ cụ thể'; người chọn chữ tốt nhưng phong cách chưa tốt vẫn nhận câu nói 'dòng chữ bị sai dấu'. Phản hồi mô tả lỗi người học không mắc.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi riêng cho [subject, style] và [subject, text], hoặc viết responses[1] không nêu lỗi cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].parts[2].options[0].feedback",
+      "quote": "AI hay viết sai dấu tiếng Việt trong hình.",
+      "loai": "thoi-diem",
+      "vi_sao": "Khả năng vẽ chữ của mô hình tạo ảnh đã cải thiện nhanh; mức 'hay viết sai' có thể không còn đúng ở 2026-11. Lời khuyên tự thêm chữ vẫn đúng vì lý do kiểm soát.",
+      "nguon": null,
+      "de_xuat": "Viết: 'AI vẫn có thể viết sai dấu tiếng Việt trong hình, và chữ khuyến mãi phải đúng từng dấu'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Xem hình có giống logo, nhân vật hay người thật nào không, và công cụ có cho dùng thương mại không",
+      "loai": "quiz",
+      "vi_sao": "98 ký tự cạnh ba nhiễu 60–63 ký tự: đáp án đúng dài gần gấp rưỡi, ngoài dải ±20% (luật 6). Trong quiz, đáp án đúng là phương án dài nhất ở 3/5 câu (quiz[0], quiz[1], quiz[4]).",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu bằng sai lầm thật (vd. 'Đổi sang màu khác ... vì hình khác màu thì luật coi là tác phẩm mới'); không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "nhưng đôi khi nét vẽ vô tình nhìn quen",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế duy nhất cho câu hỏi 'vì sao hình AI có thể giống tác phẩm có chủ' nằm trong feynman, vốn bị gập trong 'Học sâu hơn'. Thân bài không có paragraph nào; vì sao mô hình tái tạo nhân vật quen (đã thấy rất nhiều trong dữ liệu huấn luyện) và vì sao điều khoản thương mại khác nhau giữa gói chỉ được nêu. Thêm nữa, aiLab (sections[4]) đặt trước khi bốn câu hỏi kiểm tra được dạy ở sections[5]-[6].",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading đầu giải thích cơ chế tái tạo và phân biệt xâm phạm/sở hữu; chuyển ý bốn câu hỏi lên trước aiLab bằng một đoạn ngắn trong khối đã có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Bản đẹp nhất có tai và màu áo rất giống một nhân vật hoạt hình nổi tiếng.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên tình huống của scenario (bản A có linh vật giống nhân vật hoạt hình) và lead; realWorldExample là 'Tình huống minh hoạ' nên không thêm bằng chứng thật nào.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ca văn bản (đoạn blog AI chép gần nguyên văn) để phủ nửa 'văn bản' của bài, vốn chỉ có ở quiz[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Theo chính sách công ty và nơi đăng. — ở 2026-11 pháp luật Việt Nam (luật công nghiệp công nghệ số/AI) và EU AI Act Điều 50 có bắt buộc gắn nhãn nội dung do AI tạo không, áp dụng cho ai?",
+    "Luật khác nhau giữa các nước và còn thay đổi, nên không nên tự kết luận — tình trạng bảo hộ quyền tác giả cho sản phẩm thuần AI ở Việt Nam và Mỹ tại 2026-11?",
+    "AI hay viết sai dấu tiếng Việt trong hình. — các mô hình tạo ảnh phổ biến ở 2026-11 còn hay sai dấu tiếng Việt không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung ba mức dùng (nội bộ, công khai, quảng cáo) và bốn câu hỏi trước khi đăng là thói quen cụ thể, dùng được ngay, và scenario cho thấy rõ hai bẫy: hình giống nhân vật và gói miễn phí không cho dùng thương mại.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng thân bài chỉ gồm khối và không có đoạn giải thích nào; heading và closing đọc to nghe như danh mục kiểm tra hơn là lập luận."
+}

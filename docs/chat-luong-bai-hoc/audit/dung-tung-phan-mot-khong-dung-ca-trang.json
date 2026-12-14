@@ -1,0 +1,100 @@
+{
+  "slug": "dung-tung-phan-mot-khong-dung-ca-trang",
+  "id": 2526,
+  "unit": "L134-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Kiểm từng phần giúp lỗi mới luôn nằm trong phần vừa nhờ.",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Luôn\" mâu thuẫn chính bài: aiLab cho thấy AI làm thêm phần liên hệ và giới thiệu, và cả bài phải dặn \"giữ nguyên\" chính vì AI vẫn có thể sửa phần cũ khi nhờ phần mới. Dựng từng phần thu hẹp chỗ lỗi, không bảo đảm lỗi chỉ ở phần vừa nhờ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"thường nằm trong phần vừa nhờ, nếu bạn dặn giữ nguyên phần cũ và vẫn liếc lại phần đã duyệt\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "còn phần liên hệ làm sau buổi trưa",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài ở s1 đòi đủ ba phần đầu, dịch vụ và liên hệ trước 13 giờ; kết thúc \"good\" lại thiếu phần liên hệ, tức là không đạt yêu cầu mà vẫn được chấm tốt. Nhánh bad_all \"mất 50 phút\" tính từ 11 giờ vẫn trước 13 giờ nên \"lỡ hẹn 13 giờ\" không khớp con số.",
+      "nguon": null,
+      "de_xuat": "Cho nhánh tốt làm xong cả ba phần trước 13 giờ, và sửa nhánh xấu thành con số thời gian thật sự vượt hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Mỗi lần nhờ sửa, AI có thể viết lại cả trang và thay đổi những chỗ bạn đã ưng.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: không giải thích vì sao AI viết lại cả trang (nó sinh lại toàn bộ tệp chứ không sửa một chỗ), cũng không nói giới hạn — khi nào dựng cả trang một lần vẫn ổn, và vì sao dựng từng phần vẫn cần dặn giữ nguyên.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối sau paragraph này giải thích AI trả lại cả tệp mỗi lần và vì vậy phần cũ luôn có thể bị đụng tới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao cả trang một lần khó sửa",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; feynman và scenario nằm trong mục gập, nên phần hiển thị là lead, một heading rồi chuỗi flow, list, aiLab, callout. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho nhịp một vòng và cho dấu hiệu AI làm vượt phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Mỗi vòng chỉ một phần: phần đầu, rồi giới thiệu, dịch vụ, liên hệ.",
+      "loai": "bien-tap",
+      "vi_sao": "List đứng ngay sau flow nói lại đúng nhịp của flow; closing, keyTakeaways, summary.formula và diagram lặp tiếp cùng câu \"nhờ, xem, ghi nhận xét, làm tiếp\".",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc đổi nó thành một góc nhìn mới (thứ tự các phần và lý do).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì công cụ AI không thể tạo ra một trang dài",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này và \"Vì AI sẽ tính tiền theo số lượng chữ trong mỗi lần nhờ\" không phải sai lầm người học thật sự mắc, bị loại ngay khi đọc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ \"Vì AI làm từng phần thì viết chữ chính xác hơn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Giữ nguyên phần đầu; chỉ dựng phần dịch vụ với ba tên dịch vụ này, không thêm giá",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 81 ký tự so với 50–54 ở ba nhiễu, vượt xa dải ±20% của luật 6.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng sai lầm của nó hoặc rút gọn câu nhờ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ tiệm cắt tóc với giá bịa 80.000đ xuyên suốt aiLab, scenario và quiz, nên người học thấy đúng loại lỗi mà nhịp từng phần bắt được.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc; nhưng cùng một công thức lặp ở năm vị trí và bài chỉ có một heading."
+}

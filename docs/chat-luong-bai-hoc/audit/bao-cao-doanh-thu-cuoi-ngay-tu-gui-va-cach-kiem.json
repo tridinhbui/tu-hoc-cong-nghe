@@ -1,0 +1,111 @@
+{
+  "slug": "bao-cao-doanh-thu-cuoi-ngay-tu-gui-va-cach-kiem",
+  "id": 1839,
+  "unit": "L078-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.fixed.text",
+      "quote": "Báo cáo chạy sau giờ chốt, ghi rõ 49 đơn, dữ liệu tính đến 18:15",
+      "loai": "su-pham",
+      "vi_sao": "Cách sửa được dạy (dời giờ chạy từ 18:00 sang sau 'giờ chốt') chỉ đúng khi shop ngừng nhận đơn trước giờ đó; thân bài không định nghĩa 'giờ chốt' và không phân biệt hai nguyên nhân khác nhau: đơn đặt trước giờ chạy nhưng đồng bộ trễ, và đơn đặt sau giờ chạy. Với shop online nhận đơn cả tối, báo cáo 18:15 vẫn không phải doanh thu cả ngày; mẫu bền là báo cửa sổ đã đóng (cả ngày hôm qua) hoặc gắn nhãn 'tạm tính'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph 'Ba kiểu sai thầm lặng' hoặc callout: giờ chốt là lúc ngừng nhận đơn của ngày; nếu shop bán cả tối thì báo cáo ngày hôm trước vào sáng hôm sau, hoặc ghi 'tạm tính đến 18:00'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thứ hai, đếm sai: một đơn bị ghi hai lần hoặc lẫn sang ngày khác do lệch giờ.",
+      "loai": "su-pham",
+      "vi_sao": "Ba kiểu sai được liệt kê trong một đoạn mà không giải thích cơ chế: vì sao đơn bị ghi hai lần (workflow chạy lại, đồng bộ trùng), lệch giờ là UTC so với giờ Việt Nam, và vì sao dòng 'số đơn' tính từ cùng một luồng dữ liệu không tự bắt được trùng hay thiếu nếu không đếm mã đơn duy nhất hoặc so với một nguồn độc lập.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối: mỗi kiểu sai lộ ra ở chốt kiểm nào (mốc giờ bắt thiếu cuối ngày, đếm mã đơn khác nhau bắt trùng, tổng từ tệp thanh toán bắt quy tắc lệch).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Để công cụ tự quyết vì nó luôn có mặc định hợp lý cho mọi loại shop",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu là người rơm bị loại ngay nhờ chữ tuyệt đối hoặc vô lý, không phải sai lầm thật (luật 3-4): quiz[0] 'Lời chúc cuối ngày vui vẻ...', quiz[2] 'AI chỉ hay sai khi phần trăm tăng lớn hơn 50%...', quiz[4] 'Loại bỏ mọi đơn có bất kỳ ghi chú nào...', câu mở đầu 'Tin báo cáo vì tự động nên không thể sai'. Câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Trừ đơn huỷ nhưng tính đơn hoàn tiền theo ngày hoàn' (lẫn ngày), 'Tóm tắt của AI có con số kèm theo nên đáng tin', 'Lấy số từ trang quản trị sàn vì nó đã trừ huỷ sẵn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Chọn một quy tắc cho cả hai và ghi vào báo cáo",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất rõ rệt (46 ký tự so với 60-72 của ba nhiễu), lệch luật 6 (±20%) và là mẹo 'loại dài, chọn ngắn'. Thêm vào đó 'một quy tắc cho cả hai' lệch với chính flow (đơn huỷ loại ra, đơn hoàn tiền trừ đi - hai quy tắc khác nhau).",
+      "nguon": null,
+      "de_xuat": "Viết 'Ghi rõ quy tắc cho đơn huỷ và đơn hoàn tiền ngay trong báo cáo' và kéo nhiễu về cùng dải độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Báo cáo tự gửi đáng tin khi nó tự nói mình tính từ đâu và được đối chiếu với nguồn gốc.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên câu với closing.lines[0] ('người đọc chỉ nên tin khi nó tự nói mình tính từ đâu và đã được đối chiếu'); list 'Chốt kiểm tối thiểu' cũng lặp gần nguyên keyTakeaways[1], [2], [4] và flow - cùng ba ý xuất hiện ở năm vị trí.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. dòng kiểm biến lỗi im lặng thành lỗi nhìn thấy được), và cho list chỉ ra mỗi chốt bắt kiểu sai nào thay vì chép takeaways.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba kiểu sai thầm lặng",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading, cả hai là nhãn ('Ba kiểu sai thầm lặng', 'Chốt kiểm tối thiểu'); đọc riêng heading không ra mạch lập luận. Thân bài nối list → scenario → callout → closing mà không có paragraph giải thích, và quiz[2] về AI suy diễn nguyên nhân chỉ được dạy qua khối aiLab chứ không có đoạn nào nói tương quan khác nhân quả.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề ('Báo cáo sai mà vẫn chạy đúng giờ', 'Mỗi chốt kiểm bắt một kiểu sai') và thêm một heading + paragraph ngắn về đoạn tóm tắt AI.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Báo cáo doanh thu tự gửi mỗi 18 giờ.",
+      "loai": "bien-tap",
+      "vi_sao": "'mỗi 18 giờ' đọc thành 'cứ 18 tiếng một lần', không phải 'lúc 18 giờ mỗi ngày' như phần còn lại của bài.",
+      "nguon": null,
+      "de_xuat": "Viết 'Báo cáo doanh thu tự gửi lúc 18 giờ mỗi ngày.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "AI viết thêm nhờ chiến dịch quảng cáo hôm qua, doanh thu hôm nay tăng 35%.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu AI viết không được đặt trong ngoặc kép nên đọc thành 'AI viết thêm nhờ chiến dịch quảng cáo' - nghĩa sai lúc đọc lướt.",
+      "nguon": null,
+      "de_xuat": "Viết: AI viết thêm câu: \"Nhờ chiến dịch quảng cáo hôm qua, doanh thu hôm nay tăng 35%.\" Vì sao không nên tin câu này?",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ số nhất quán xuyên bài (46/49 đơn, 18,4 triệu so với 13,6 triệu = tăng 35,3%), và khối aiLab bắt AI bịa nguyên nhân là bài thực hành sát việc thật.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví von thu ngân đếm két dễ hiểu; nhưng heading là nhãn và ba ý chính lặp ở năm trường. Bài không có mã nên không có gì để chạy; đã tính lại 18,4/13,6 ≈ +35% và 3/49 ≈ 6,1% < 7% - đều khớp."
+}

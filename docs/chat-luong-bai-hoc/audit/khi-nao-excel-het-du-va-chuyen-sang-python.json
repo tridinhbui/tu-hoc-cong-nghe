@@ -1,0 +1,100 @@
+{
+  "slug": "khi-nao-excel-het-du-va-chuyen-sang-python",
+  "id": 1491,
+  "unit": "L065-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 4,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao tính lặp lại quan trọng hơn kích thước dữ liệu khi chọn giữa bảng tính và code?",
+      "loai": "quiz",
+      "vi_sao": "Câu 5 hỏi lại gần nguyên văn câu 1 (\"Vì sao tính lặp lại quan trọng hơn kích thước dữ liệu khi chọn công cụ?\") với cùng đáp án; một trong năm câu chấm điểm bị lãng phí và người học trả lời câu 1 xong là có đáp án câu 5.",
+      "nguon": null,
+      "de_xuat": "Thay câu 5 bằng câu áp dụng khác chưa được hỏi, ví dụ một tình huống ghép nhiều nguồn hoặc câu đọc mã về exercise ngày tháng (text[:7] cho ra khoá gì với '05/03/2026').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].left.text",
+      "quote": "Bài toán làm một lần",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có một khối paragraph nào: conceptTable rồi comparison đứng liền nhau không đoạn nối (vi phạm luật hình dạng 1), và chỉ có một heading; cơ chế 'mỗi lần làm tay là một cơ hội sai, sai tích luỹ' chỉ nằm ở explanation câu mở đầu và quiz, không được dạy trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa conceptTable và comparison giải thích vì sao chuỗi thao tác tay không tái lập được (ví dụ mười hai bước, mỗi bước một xác suất sai) và một heading dạng mệnh đề cho phần Excel/code.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Ghép hai nguồn có định dạng ngày khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise Python với strptime) nhưng không có câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đoạn key = text[:7] cho ra khoá gì với '05/03/2026', vì sao tổng tháng bị lệch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Câu hỏi đúng không phải Excel hay Python",
+      "loai": "bien-tap",
+      "vi_sao": "closing lặp gần nguyên văn kết thúc scenario sections[7].nodes.e ('Câu hỏi đúng không phải Excel hay Python, mà là việc này còn lặp bao nhiêu lần'), và ý 'tính lặp lại, không phải số dòng' xuất hiện ở explanation, summary.keyIdea, keyTakeaways[0], quiz[0], quiz[4]; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm một góc nhìn, ví dụ 'giá trị lớn nhất của script là trả lời được con số đến từ đâu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Script không làm bạn giỏi hơn",
+      "loai": "quiz",
+      "vi_sao": "Lời giải chỉ bảo vệ đáp án, không nói vì sao các nhiễu sai (chuẩn mục 5.3); bản EN đã thêm câu bác các nhiễu, bản Việt thì không, ở cả năm câu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu bác nhiễu vào explanation tiếng Việt, tương tự bản EN.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:duration",
+      "quote": "10 min",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN ghi thời lượng 10 phút trong khi bản Việt 13 phút.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ thời lượng hoặc bỏ trường khỏi bản dịch.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in khoá '05/03/2', '17/04/2' lệch nên trượt expectedOutput như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In '2026-03: 150\\n2026-04: 160' đúng expectedOutput; dữ liệu có ngày 17 và 28 nên đảo nhầm %m/%d không qua được."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Luận điểm 'tính lặp lại chứ không phải số dòng' đúng, thực tế, và exercise ghép hai định dạng ngày gắn đúng vào luận điểm đó.",
+  "giong_van": "Câu tự nhiên, giọng người làm nghề, nhưng bài gần như toàn khối liệt kê và lặp một ý ở nhiều trường."
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "phan-hoi-bai-lam-nhanh-ma-van-cu-the",
+  "id": 2028,
+  "unit": "L084-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì AI không đọc bài của từng em kỹ như bạn, nên lời nhận xét không gắn với chi tiết riêng nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án khoá đổ nguyên nhân cho việc AI 'đọc không kỹ', trong khi lời giải (và aiLab) nói nguyên nhân thật là AI không được đưa bài hay ghi chú ('Nếu bạn chỉ dán vài dòng, AI đoán...'). Khi được dán cả bài, mô hình đọc toàn văn và trích được chi tiết; đáp án dạy một nguyên nhân lệch.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Vì AI chỉ có vài dòng yêu cầu chứ không có bài, nên viết câu hợp với mọi bài'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì AI luôn viết dài hơn giáo viên nên học sinh ngại đọc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu kiểu 'luôn' và 'Vì AI dùng từ khó nên học sinh không hiểu hết' không phải sai lầm giáo viên hay mắc; câu này còn đáp án là phương án dài thứ nhì, hai nhiễu ngắn bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì AI dùng cùng một mẫu câu dù đã được dán bài của từng em'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[0].label",
+      "quote": "Đọc bài, ghi 1 chi tiết riêng của từng em",
+      "loai": "su-pham",
+      "vi_sao": "Bài trộn hai quy trình mà không nói lúc nào dùng cái nào: diagram, aiLab, list và quiz[3] làm 'ghi chi tiết trước rồi nhờ AI dựng khung', còn openingQuestion, practicePrompt và scenario bắt đầu từ '40 lời AI đã nháp' rồi chèn chi tiết sau. Người học không biết thứ tự nào bài khuyên.",
+      "nguon": null,
+      "de_xuat": "Chọn một quy trình chính và nói rõ quy trình kia là cách cứu khi đã lỡ có 40 lời chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[1].expr",
+      "quote": "x*(nhap+them)",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ chỉ là hai đường thẳng tỉ lệ với số bài, không cho thấy điều gì ngoài phép nhân; đường 'Khung AI' bỏ qua thời gian đọc bài (cần đọc mới ghi được chi tiết), nên mức tiết kiệm bị phóng đại so với 'viết tay hoàn toàn' vốn đã gồm đọc.",
+      "nguon": null,
+      "de_xuat": "Thêm tham số 'phút đọc mỗi bài' chung cho cả hai đường, hoặc thay chart bằng flow giải thích từng bước tốn bao lâu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Một điểm làm tốt, một điểm cần sửa và một việc cụ thể để làm ở lần sau",
+      "loai": "su-pham",
+      "vi_sao": "Khung ba phần là trụ cột của bài nhưng thân bài không giải thích vì sao ba phần (chỉ có trong feynman bị gập, một lựa chọn trong aiLab và list); đoạn văn duy nhất của thân bài chỉ nói về thời gian.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading mệnh đề và đoạn giải thích vì sao 'giữ gì - sửa gì - làm gì tiếp' giúp em hành động, và sai lầm thường gặp là liệt kê mọi lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nhanh hơn bao nhiêu?",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất là câu hỏi nhãn; đoạn dưới nó ('Viết tay hết mất nhiều phút mỗi bài') chung chung. Đọc heading không ra được mạch lập luận của bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho các ý chính: AI bịa chi tiết khi chưa thấy bài; một chi tiết thật biến lời chung thành lời riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Bước 2 - Nhờ AI dựng khung ba phần từ ghi chú, cấm thêm chi tiết.",
+      "loai": "bien-tap",
+      "vi_sao": "List lặp diagram và đứng liền closing (hai khối liệt kê liền nhau); ý 'AI lo khung, bạn lo một chi tiết' lặp ở whyItMatters, lead, keyTakeaways[0], summary.keyIdea, feynman.oneLiner và closing.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc đổi thành đoạn thêm góc nhìn (bước 4 'kiểm dán sang bài khác' là ý mới đáng giữ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Thêm một chi tiết riêng vào mỗi lời, khoảng 45 giây mỗi bài",
+      "loai": "su-pham",
+      "vi_sao": "Phép tính 40 × 45 giây = 30 phút đúng, nhưng giả định cô đã có ghi chú chi tiết; nếu chưa đọc bài thì 45 giây không đủ đọc một bài tự luận để tìm chi tiết thật. Câu hỏi không nói cô đã đọc bài chưa.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ trong câu hỏi 'cô đã đọc và đánh dấu bài lúc chấm điểm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*tay và x*(nhap+them) với x 5..60, nhap 0..3, them 1..4: luôn hữu hạn, không NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab cho thấy cụ thể ba câu trả lời khác nhau của AI, trong đó bản thiếu giới hạn bịa 'chiếc áo bà mặc và căn bếp nhỏ' - đúng cơ chế bịa chi tiết bài muốn dạy.",
+  "giong_van": "Câu ngắn, ví dụ gần gũi với giáo viên; thân bài chỉ một đoạn văn về thời gian, phần cơ chế dồn vào aiLab và lời giải quiz."
+}

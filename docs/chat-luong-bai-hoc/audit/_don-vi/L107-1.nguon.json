@@ -1,0 +1,75 @@
+{
+  "unit": "L107-1",
+  "claims": [
+    {
+      "slug": "dinh-kem-tep-nen-cho-cong-cu-doc-gi",
+      "where": "quiz[0].explanation",
+      "quote": "Nhưng nếu nó tự cộng hay tính phần trăm, đó là phép tính sinh ra từ dự đoán chữ chứ không phải phép tính của bảng tính, nên vẫn phải kiểm.",
+      "claim": "Mọi phép tính công cụ AI làm thêm trên bảng tính đính kèm đều là dự đoán chữ, không phải phép tính thật.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt", "trich": "ChatGPT writes and runs Python code in a stateful Jupyter notebook environment"},
+        {"url": "https://support.claude.com/en/articles/8241126-uploading-files-to-claude", "trich": "You must enable code execution and file creation ... to upload XLSX files"}
+      ],
+      "de_xuat": "Viết lại có điều kiện: nếu công cụ chỉ đọc tệp rồi trả lời thì con số nó tự cộng là dự đoán chữ; nhiều công cụ nay viết và chạy mã để tính, khi đó hãy mở phần mã và kết quả xem nó tính trên cột nào. Trường hợp nào cũng vẫn phải kiểm.",
+      "ghi_chu": "ChatGPT (với một số tác vụ phân tích) và Claude (khi bật code execution, bắt buộc cho XLSX) chạy mã thật. Kết luận 'vẫn phải kiểm' vẫn đúng - chính OpenAI khuyên xem lại mã, đầu ra và giả định - nhưng cơ chế 'luôn là dự đoán chữ' đã cũ. Giải thích quiz khẳng định tuyệt đối, có thể làm người học hiểu sai cách công cụ hoạt động."
+    },
+    {
+      "slug": "dinh-kem-tep-nen-cho-cong-cu-doc-gi",
+      "where": "sections[6].steps[2].detail",
+      "quote": "Công cụ chỉ xử lý được một lượng nhất định cùng lúc. Tài liệu rất dài có thể bị xem lướt hoặc cắt bớt.",
+      "claim": "Tài liệu rất dài có thể bị xem lướt hoặc cắt bớt vì giới hạn xử lý.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/8241126-uploading-files-to-claude", "trich": "total content must fit within Claude's context window"},
+        {"url": "https://help.openai.com/en/articles/8555545-file-uploads-faq", "trich": "Text and document files are capped at 2 million tokens per file."}
+      ],
+      "de_xuat": "Có thể giữ, hoặc nói cụ thể hơn: có giới hạn kích thước/độ dài; với PDF dài (Claude: trên 100 trang) công cụ có thể chỉ đọc chữ, bỏ qua hình và biểu đồ. Hỏi về một phần cụ thể và kiểm lại trích dẫn trang.",
+      "ghi_chu": "Phần 'có giới hạn' được xác nhận. Cơ chế xử lý tài liệu dài (cắt bớt hay truy xuất từng đoạn) không được tài liệu chính thức mô tả. Tài liệu ~80 trang thường nằm trong giới hạn của cả hai công cụ; điểm có nguồn là Claude chỉ đọc chữ với PDF trên 100 trang."
+    },
+    {
+      "slug": "tim-kiem-web-ket-qua-co-nguon-hay-khong",
+      "where": "sections[3].text",
+      "quote": "Khi bật tìm kiếm, công cụ đọc một số trang rồi viết lại.",
+      "claim": "Người dùng phải tự bật tìm kiếm thì công cụ mới tìm web.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/9237897-chatgpt-search", "trich": "ChatGPT may search the web automatically when your question would benefit from current information."},
+        {"url": "https://support.claude.com/en/articles/10684626-enabling-and-using-web-search", "trich": "Claude searches the web when it helps."}
+      ],
+      "de_xuat": "Viết lại: 'Khi công cụ tìm web (tự động, hoặc khi bạn bật/yêu cầu tìm), nó đọc một số trang rồi viết lại.' Thêm cách nhận biết: câu trả lời có tìm web sẽ kèm trích dẫn; nếu không thấy, hãy yêu cầu nó tìm.",
+      "ghi_chu": "Ở ChatGPT tìm kiếm tự động theo mặc định, vẫn có thể chọn tay. Ở Claude, bản chuẩn vẫn có nút bật (Team/Enterprise cần Owner bật trước), bản trải nghiệm mới thì không có nút. Cùng cách diễn đạt 'bật tìm kiếm' lặp lại ở whyItMatters, diagram[0].label, quiz[0].question, practicePrompt, sections[5].steps[0].label, sections[8].nodes.s1.text."
+    },
+    {
+      "slug": "tim-kiem-web-ket-qua-co-nguon-hay-khong",
+      "where": "quiz[4].explanation",
+      "quote": "Công cụ chọn nguồn theo mức liên quan tới câu hỏi chứ không xếp theo độ tin cậy, nên bạn phải tự cân nhắc.",
+      "claim": "Công cụ AI chọn nguồn chỉ theo mức liên quan, không tính độ tin cậy.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/9237897-chatgpt-search", "trich": "ranks search results using multiple factors intended to help users find relevant, reliable information"},
+        {"url": "https://support.claude.com/en/articles/10684626-enabling-and-using-web-search", "trich": "Use authoritative sources for critical decisions."}
+      ],
+      "de_xuat": "Viết lại: 'Công cụ xếp nguồn theo nhiều yếu tố, nhưng không bảo đảm nguồn nó đưa ra là nguồn đáng tin nhất, nên bạn phải tự cân nhắc.' Cách nói ở sections[5].steps[1].detail ('chưa chắc theo độ tin cậy') đã đúng, dùng nó làm mẫu.",
+      "ghi_chu": "OpenAI nói rõ việc xếp hạng có nhắm tới độ tin cậy ('reliable'), nên vế 'không xếp theo độ tin cậy' là sai về sự thật. Claude không công bố tiêu chí chọn nguồn. Kết luận của câu (người học phải tự cân nhắc) vẫn đúng, nên đáp án của quiz không đổi."
+    },
+    {
+      "slug": "khong-gian-du-an-gom-tai-lieu-mot-cho",
+      "where": "explanation",
+      "quote": "gom chúng vào một chỗ dùng chung để công cụ nhìn thấy mỗi lần bạn hỏi",
+      "claim": "Tài liệu trong Projects được công cụ nhìn thấy ở mỗi câu hỏi.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/9517075-what-are-projects", "trich": "When your project knowledge approaches context limits, Claude seamlessly enables RAG mode"},
+        {"url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt", "trich": "ChatGPT prioritizes the project chats and files"}
+      ],
+      "de_xuat": "Giữ nguyên ở mức giới thiệu. Nếu muốn chính xác hơn, thêm một câu: khi kho tài liệu lớn, công cụ có thể chỉ lấy những đoạn liên quan tới câu hỏi, nên tài liệu cần chia rõ, đặt tên rõ.",
+      "ghi_chu": "Đúng ở mức đơn giản hóa: tài liệu luôn sẵn trong mọi cuộc trò chuyện của dự án. Ở Claude, dự án nhỏ nằm trong ngữ cảnh; khi gần giới hạn thì chuyển sang RAG (chỉ ở gói trả phí), lúc đó chỉ đoạn liên quan được đưa vào. ChatGPT không công bố cơ chế. Bài đã có câu 'tên gọi và cách làm khác nhau giữa các công cụ'."
+    }
+  ]
+}

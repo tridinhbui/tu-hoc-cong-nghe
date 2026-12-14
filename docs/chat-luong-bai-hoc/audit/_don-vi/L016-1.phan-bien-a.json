@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "dung-mot-trang-tinh-hoan-chinh",
+    "where": "quiz[1].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thân bài chỉ nhắc tên bước ở list (sections[2]) và flow ('Đặt lại mặc định trình duyệt, khai báo biến...') mà không nói đặt lại cái gì, để làm gì, hay vì sao không xoá sạch; lý do chỉ nằm trong explanation của câu quiz. Đã quét 11 bài id 202-215: không bài nào dạy khái niệm này (bài 206 chỉ nói cách tính kích thước hộp mặc định, không phải đặt lại kiểu mặc định). Lỗi có thật nhưng hạ xuống Medium: đáp án khoá không sai, tên bước tự gợi ý phần nào, và explanation dạy đúng ngay sau khi trả lời - đây là lỗ hổng phủ nội dung chứ không phải chấm sai.",
+    "bang_chung": "Quét lib/lessons-data cho id 200-216 với regex 'mặc định của trình duyệt|kiểu mặc định|đặt lại|reset|normalize|lề mặc định': chỉ bài 208 có 1 khớp ('đặt lại số cột', không liên quan); grep 'mặc định' ở 205/206/202/214 không có câu nào giải thích reset."
+  },
+  {
+    "slug": "ba-loi-bo-cuc-hay-gap",
+    "where": "quiz[2].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo MDN, z-index áp cho phần tử đã định vị VÀ cho phần tử con của flex/grid; nên phương án 'nằm trong vùng chứa flexbox hoặc lưới' cũng là một điều kiện đủ đúng, và chữ 'chỉ' trong câu hỏi khiến đáp án khoá không trọn theo nghĩa đen. Explanation tự thừa nhận ngoại lệ này. Hạ xuống Medium vì đáp án khoá là điều kiện chính thức ('Applies to: positioned elements' trong định nghĩa hình thức của MDN) và cũng là điều thân bài dạy, nên người học giỏi vẫn chọn được nó; nhưng câu có hai phương án bảo vệ được - nên sửa câu hỏi (bỏ 'chỉ', hoặc hỏi về phần tử không nằm trong flex/grid) hoặc viết lại phương án nhiễu.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/CSS/z-index : 'sets the z-order of a positioned element ... or flex and grid items'"
+  },
+  {
+    "slug": "ba-loi-bo-cuc-hay-gap",
+    "where": "quiz[3].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phát biểu tuyệt đối 'không bao giờ vượt lên trên anh em của cha' là sai trong trường hợp chung: z-index của con chỉ so trong ngữ cảnh của cha, còn thứ tự với anh em của cha do chính cha quyết định. Phản ví dụ: cha position:relative; z-index:3, anh em của cha z-index:2 -> mọi con của cha (kể cả z-index:-1 hay 1) đều vẽ trên anh em đó. Ngay cả cha chỉ có opacity<1 (ngữ cảnh ở mức z-index 0) cũng vẽ trên anh em không định vị. Thân bài và feynman nêu đúng điều kiện ('anh em của cha có giá trị hai', 'toà B cao hơn') nhưng đáp án khoá bỏ mất điều kiện đó và dạy một quan niệm sai. Không phải High: ba phương án nhiễu sai rõ hơn, nên người hiểu bài vẫn chọn đúng phương án khoá; tác hại là đáp án củng cố một khái quát sai.",
+    "bang_chung": "Luật CSS 2.1 Appendix E / MDN 'Stacking context': phần tử con được xếp trong ngữ cảnh cha, ngữ cảnh cha được xếp như một khối theo z-index của cha so với anh em. Cha z=3 > anh em z=2 => cả khối cha (gồm con) nằm trên."
+  },
+  {
+    "slug": "trinh-duyet-khac-nhau-va-ky-vong-thuc-te",
+    "where": "sections[5].left.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "@supports chỉ kiểm trình duyệt có chấp nhận cặp thuộc tính: giá trị là hợp lệ không, không kiểm nó chạy được trong mọi ngữ cảnh. Safari hỗ trợ gap cho grid từ lâu nhưng gap cho flexbox mới có từ 14.1 (iOS 14.5), nên @supports (gap: 1rem) trả true trong khi flex gap chưa chạy. 'Luôn đúng' là quá đơn giản hoá, và quiz[1].explanation lặp lại 'còn dò tính năng thì luôn đúng'. Hạ xuống Medium: so với dò tên trình duyệt, ý chính (dò tính năng tốt hơn) vẫn đúng, và bài đã khuyên kiểm tra trên thiết bị thật; lỗi là từ 'luôn', sửa bằng một mệnh đề giới hạn.",
+    "bang_chung": "MDN @supports: 'checks if a browser supports the specified <property>: <value> declaration'; caniuse.com/flexbox-gap: Safari 14.1 là bản đầu hỗ trợ gap trong flexbox (grid gap đã có trước đó)."
+  },
+  {
+    "slug": "trinh-duyet-khac-nhau-va-ky-vong-thuc-te",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Vế 'chế độ giả lập chỉ đổi kích thước' sai theo tài liệu chính thức: device mode của Chrome phát sự kiện touch, điều tiết CPU và mạng, chọn được DPR và user agent. Các vế 'không tái hiện cảm ứng, hiệu năng, phông chữ THẬT' thì đúng (ngón tay thật, phần cứng thật, phông của thiết bị), và thân bài nói đúng hơn ('chạy trên máy tính của bạn với chuột của bạn'). Không phải mis-key: ba phương án nhiễu đều sai rõ hơn, nên người học vẫn chọn đúng; nhưng đáp án khoá chứa một khẳng định sai mà người dùng DevTools thấy ngay. Sửa bằng cách bỏ 'chỉ đổi kích thước'.",
+    "bang_chung": "https://developer.chrome.com/docs/devtools/device-mode : 'Think of device mode as a first-order approximation'; tài liệu mô tả Mobile fire touch events, Mid-tier/Low-end mobile throttle CPU và mạng, DPR drop-down."
+  }
+]

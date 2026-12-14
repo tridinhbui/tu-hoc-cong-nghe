@@ -1,0 +1,145 @@
+{
+  "slug": "nghiem-thu-truoc-khi-nhan-chay-thu-va-doc-bao-cao-cua-ai",
+  "id": 2743,
+  "unit": "L156-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].items[1]",
+      "quote": "Trường hợp biên: giá trị đúng ở mốc, như đơn đúng bằng mức miễn phí vận chuyển.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói mép giới hạn là nơi lỗi hay ẩn nhưng không giải thích vì sao (người viết chọn nhầm > hay >=, đọc nhầm 'từ' thành 'trên'); cơ chế này chỉ xuất hiện trong câu trả lời mô phỏng của aiLab. Thân bài không có khối paragraph nào.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list hoặc comparison bằng paragraph giải thích vì sao lỗi dồn ở mốc (một dấu so sánh quyết định cả ranh giới) và vì sao nên thử cả hai phía mốc (499.999 và 500.000).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "chạy thử ba trường hợp mới là bằng chứng",
+      "loai": "ky-thuat",
+      "vi_sao": "Ba ca qua chỉ là bằng chứng cho đúng ba ca đó, không chứng minh bản sửa đúng; bài không nói giới hạn này ở đâu, nên người học dễ coi ba ca xanh là nghiệm thu đủ.",
+      "nguon": null,
+      "de_xuat": "Viết lại: ba ca là mức tối thiểu để bắt lỗi rẻ, không phải bảo đảm đúng; chức năng quan trọng cần thêm ca, nhất là hai phía của mỗi mốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].starter",
+      "quote": "if (tong > 500000) return 0;",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise phiGiao) nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra, ví dụ 'đơn 500000 in ra gì với hàm này'.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu quiz định nghĩa thành câu đọc mã có rào ``` hỏi đầu ra của phiGiao(500000) với dấu >.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].hints[2]",
+      "quote": "Thêm một dòng đầu hàm: nếu tong nhỏ hơn 0 thì trả về chữ",
+      "loai": "su-pham",
+      "vi_sao": "Gợi ý thứ hai và thứ ba đọc to đúng hai chỗ cần sửa, và task cũng nói trước cả hai lỗi, nên bài tập thành chép theo chỉ dẫn thay vì tự đối chiếu kết quả với mong đợi - đúng kỹ năng bài dạy. Khối exercise còn là khối thực hành thứ hai nên nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Để task chỉ nói quy tắc (từ 500000 trở lên miễn phí, tổng âm không hợp lệ) và bắt người học tự tìm dòng in lệch; gợi ý chỉ hướng tới việc so dòng 500000.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Nhưng chắc chắn không phải bằng chứng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'lời báo cáo là khẳng định, không phải bằng chứng' lặp ở whyItMatters, lead, explanation, callout sections[6], feynman oneLiner, summary.keyIdea, keyTakeaways[0] và closing[0] mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở lead; viết lại closing và callout để thêm góc mới (ví dụ chi phí sửa lỗi tăng theo thời điểm phát hiện).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba trường hợp là đủ để bắt đầu",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; sau nó là list → flow → comparison → callout liền nhau không có đoạn nối, và trực giác (phép so với thợ sửa vòi) nằm trong feynman bị gập nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đổi comparison thành paragraph nối list với flow; đưa ý trực giác thợ/vòi vào lead hoặc một paragraph hiển thị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì lời báo cáo của AI luôn bị cắt bớt khi gửi tới bạn",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học thật sự mắc; phương án bị loại ngay, câu hỏi còn ba lựa chọn (hai lựa chọn kia cũng cực đoan).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có thật, ví dụ 'Vì AI chỉ chạy thử được trên máy của nó, không phải máy của bạn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].solution",
+      "quote": "if (tong < 0) return \"tổng tiền không hợp lệ\";",
+      "loai": "ky-thuat",
+      "vi_sao": "Hàm phiGiao trả về số ở hai nhánh và chuỗi ở nhánh lỗi; bên gọi cộng phí vào tổng sẽ nối chuỗi thay vì báo lỗi. Chấp nhận được cho bài nhập môn nhưng không có câu nào lưu ý.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong explanation/caption rằng ở mã thật nên báo lỗi rõ (throw hoặc giá trị riêng) thay vì trả chữ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[0].options[0]",
+      "quote": "Because everything an AI says is wrong",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Anh cắt mất vế 'và cần được kiểm tra lại từng chữ', biến nhiễu thành câu tuyệt đối rỗng bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Dịch đủ: 'Because everything an AI says is wrong and must be checked word by word'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 500000 -> 30000 và -1000 -> 30000: trượt như mong muốn."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput từng dòng (node)."
+    },
+    {
+      "where": "en:sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt như mong muốn."
+    },
+    {
+      "where": "en:sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In '-1000 -> invalid total', khớp expectedOutput bản Anh."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI thường báo \"đã sửa xong, mọi thứ hoạt động\" bằng giọng rất chắc chắn, kể cả khi chưa hề chạy mã. — các trợ lý lập trình dạng agent năm 2026 thường tự chạy kiểm thử; cần tra xem khẳng định 'thường' còn đúng và có nên nói rõ loại công cụ."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một ví dụ xuyên suốt (mốc miễn phí 500.000) đi nhất quán qua aiLab, exercise và scenario, và mẫu báo lỗi 'đã nhập gì, mong đợi gì, nhận gì' rất dùng được.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc cho người không lập trình, nhưng ý chính lặp ở gần như mọi trường và bài thiếu đoạn văn giải thích."
+}

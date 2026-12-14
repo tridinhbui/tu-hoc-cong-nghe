@@ -1,0 +1,122 @@
+{
+  "slug": "khi-ai-tra-loi-sai-hay-bo-trong",
+  "id": 2510,
+  "unit": "L133-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao không nên gắn nhãn mặc định 'Khác' cho mọi kết quả rỗng?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không nhắc tới nhãn 'Khác' lần nào; ý 'Khác là chỗ yêu cầu nằm im' chỉ có trong explanation của câu mở đầu và summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3] (đoạn 'Hai kiểu hỏng') nói vì sao dồn ca hỏng vào nhãn 'Khác' là bãi chứa không người nhận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Một ô trống, một nhãn lạ, một yêu cầu viết dở dang và khó hiểu",
+      "loai": "quiz",
+      "vi_sao": "Kiểu hỏng thứ ba 'yêu cầu dở dang' (đầu vào thiếu thông tin) không được dạy trong thân bài; thân bài dạy trống, lạ và hai nhãn cùng lúc. Người học chỉ thấy nó ở keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Nêu kiểu 'đầu vào dở dang' trong sections[3], hoặc đổi đáp án thành bộ ba khớp với aiLab (trống, lạ, hai nhãn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "việc công cụ có báo lỗi hay không tuỳ cách bạn dựng chứ không phải lý do chọn",
+      "loai": "quiz",
+      "vi_sao": "Câu lời giải bác bỏ một phương án không tồn tại: không phương án nào nói về việc công cụ báo lỗi. Phương án thật ('không có trong danh sách chuẩn của công cụ AI') không được giải thích vì sao sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại vế cuối để bác đúng phương án 'nhãn Khác không có trong danh sách chuẩn của công cụ AI'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "23 phút (= 20 + 3 yêu cầu, rồi tính thêm mỗi yêu cầu một phút xem lại cho chắc chắn)",
+      "loai": "quiz",
+      "vi_sao": "Phép tính ghi kèm không phải sai lầm người học thật sự mắc (cộng tổng yêu cầu với số ca rồi nhân 1 phút), và lời giải lại gọi 23 là 'cộng thay vì nhân' - không khớp với chú thích của chính phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có thật, vd '46 phút (= 23 × 2, cộng cả 20 yêu cầu và 3 ca rồi nhân 2)', và sửa lời giải cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Coi là nhãn lạ và chuyển sang hàng người xem",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 44 ký tự cạnh ba nhiễu 77-86 ký tự; quiz[4] đúng 29 ký tự cạnh 76-84; openingOptions và practicePrompt cũng có đáp án đúng ngắn nhất. 4/7 câu đáp án là phương án ngắn nhất duy nhất - vi phạm luật 6 (±20%) và gợi mẹo loại theo độ dài.",
+      "nguon": null,
+      "de_xuat": "Rút ngắn nhiễu dài nhất ở quiz[0] và quiz[4] về cùng dải độ dài; không kéo dài đáp án đúng quá phần khẳng định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "Bạn thêm nhãn 'khách bực' vào danh sách có kiểm soát.",
+      "loai": "su-pham",
+      "vi_sao": "Kết cục 'tốt' thêm một nhãn cảm xúc vào danh sách nhãn chủ đề (hoàn tiền, giao chậm...), nên một khách bực đòi hoàn tiền sẽ nhận hai nhãn - đúng ca bài dạy là phải chuyển người. Kết cục mẫu tự mâu thuẫn với luật một nhãn của bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành thêm nhãn chủ đề còn thiếu (vd 'giao sai hàng'), hoặc nói rõ mức độ bực là một trường riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Hai kiểu hỏng: trống và lạ",
+      "loai": "bien-tap",
+      "vi_sao": "Cả thân bài chỉ có một heading; flow, comparison, callout, scenario, list, closing nối nhau không có heading nào dẫn lập luận, và list (sections[9]) đứng sát closing không đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow và trước comparison (vd 'Kiểm hai lần trước khi cho đi tiếp', 'Dự phòng không người nhận chỉ là bãi chứa').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Kết quả hỏng chắc chắn sẽ tới, nên lối bên cạnh phải có sẵn.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea ('Kết quả hỏng là chuyện chắc chắn sẽ xảy ra, nên đường đi cho nó phải được vẽ trước.'); whyItMatters và lead cũng kể cùng một cảnh sáng thứ Hai.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới, vd đếm ca hỏng mỗi tuần là cách biết bước AI nào cần sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã. Đã dò scenario: mọi nhánh từ s1 tới ending, không vòng, không ngõ cụt."
+    },
+    {
+      "where": "sections[4] aiLab",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "3 dòng có error khớp đúng luật ba nhãn cho phép; 2 dòng hợp lệ không có error."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống gắn nhãn yêu cầu cụ thể và nhất quán từ câu mở đầu, aiLab soát lỗi tới scenario, luật 'rỗng hoặc lạ thì sang người' được thực hành chứ không chỉ nêu.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng mạch heading gần như không có và cùng một ý được nhắc lại ở whyItMatters, lead, summary, closing."
+}

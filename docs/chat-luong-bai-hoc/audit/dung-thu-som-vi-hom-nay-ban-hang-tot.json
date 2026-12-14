@@ -1,0 +1,127 @@
+{
+  "slug": "dung-thu-som-vi-hom-nay-ban-hang-tot",
+  "id": 2673,
+  "unit": "L149-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Ví dụ chỉ đổi nếu phương án mới hơn ít nhất một phần mười. Chênh nhỏ hơn thì giữ cách cũ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài trình bày bộ ba 'mốc + tối thiểu 200 + chênh 10%' như thể đủ để quyết, nhưng không nói giới hạn: với khoảng 200 đơn mỗi bên, chênh 10% (200 so với 220) chỉ khoảng 1 độ lệch chuẩn nhiễu Poisson (tính lại: z ≈ 0,98), tức vẫn nằm trong dao động ngẫu nhiên. Luật viết sẵn chống được việc nhìn trộm và dừng sớm, nhưng không chống được việc chọn nhầm một phương án chỉ hơn do may rủi.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nêu giới hạn: luật viết sẵn chống dừng theo hứng, còn mức chênh phải đủ lớn so với dao động thường ngày (ví dụ so với mức chênh giữa các ngày của chính phương án A) thì mới đáng tin.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nếu bạn để phương án nào dẫn đầu thì dừng, bạn đang chọn thời điểm đẹp cho một phương án.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chính của bài (xem số mỗi ngày và dừng khi đẹp làm tăng khả năng kết luận sai vì mỗi lần xem là thêm một cơ hội cho may rủi vượt ngưỡng) chỉ được nêu, không được giải thích từng bước. Phép so sánh đồng xu làm việc này lại nằm trong khối feynman, bị gập vào 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau đoạn này: hai phương án ngang nhau vẫn có ngày lệch; nếu được dừng ở bất kỳ ngày nào thì chỉ cần một ngày lệch đủ lớn là dừng, nên càng xem nhiều lần càng dễ 'thắng' nhầm. Có thể đưa ví dụ ba mặt ngửa liên tiếp (xác suất khoảng 50% trong 10 lần tung) vào thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hãy nghĩ tới việc tung đồng xu mười lần.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở nói tung mười lần, rồi luật viết sẵn lại là 'tung đủ 100 lần rồi mới đếm', và bảng ghi 'Tung đủ 100 lần'. Hai con số khác nhau trong cùng một phép so sánh làm người đọc lúng túng về việc tình huống ban đầu là bao nhiêu lần tung.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: 'tung đồng xu nhiều lần' ở câu đầu, hoặc giữ 100 ở cả hai chỗ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Hay mình hạ mức chênh từ 10% xuống 3% để B thắng được không?",
+      "loai": "bien-tap",
+      "vi_sao": "Nút mở đầu tình huống (s1) chỉ ghi luật 'thử 14 ngày, tối thiểu 200 khách mỗi bên', không có mức chênh 10%; tới s2 mức 10% xuất hiện như đã viết sẵn từ đầu.",
+      "nguon": null,
+      "de_xuat": "Thêm 'chỉ đổi nếu hơn ít nhất 10%' vào luật ở s1.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao một ngày tốt chưa đủ",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; các khối flow, aiLab, comparison, callout đứng sau mà không có heading nào dẫn mạch, nên đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước flow (ví dụ 'Luật dừng có ba con số, viết trước ngày đầu tiên') và trước callout ('Được đổi luật, nhưng phải đổi trên giấy').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bài này dạy cách viết sẵn quy tắc dừng trước khi bắt đầu, để quyết định không phụ thuộc vào tâm trạng của ngày hôm đó.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'viết luật dừng trước, không quyết theo con số đẹp hôm đó' lặp gần nguyên văn ở whyItMatters, lead, explanation, summary.keyIdea, keyTakeaways[4], feynman.oneLiner và closing[0]; closing chỉ chép lại keyTakeaways thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và summary.keyIdea để thêm góc nhìn mới (ví dụ: luật viết sẵn bảo vệ cả khi con số đang xấu, không chỉ khi đang đẹp).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Kéo dài thử thêm ít nhất một tháng để chắc chắn hơn mức cần thiết",
+      "loai": "quiz",
+      "vi_sao": "Cụm 'hơn mức cần thiết' tự báo phương án là sai, nên phương án nhiễu bị loại ngay không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'hơn mức cần thiết', ví dụ 'Kéo dài thêm một tháng nữa cho chắc rồi mới quyết'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Tên người thích phương án nào để tính phiếu bầu sau cùng",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này không phải sai lầm người học thật sự mắc khi viết luật dừng, nên bị loại ngay; tương tự 'Nhân số đơn với 3 để ước tính cho đủ 200 rồi dừng luôn' ở quiz[3].",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Thời gian thử và mức chênh để đổi; số lượng tối thiểu thì tính sau khi có số'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].segments[1].text",
+      "ket_qua": "khop",
+      "ghi_chu": "52/40 = 1,3 nên 'hơn 30%' đúng về số học; lỗi của câu là kết luận dừng, đúng như error ghi."
+    },
+    {
+      "where": "sections[1].intro",
+      "ket_qua": "khop",
+      "ghi_chu": "Đếm toàn bộ 1024 dãy: xác suất có ba mặt ngửa liên tiếp trong 10 lần tung ≈ 0,508, nên ví dụ chuỗi may mắn là hợp lý."
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "200 so với 220 đơn: (220−200)/√420 ≈ 0,98 độ lệch chuẩn — chênh 10% ở cỡ mẫu này vẫn trong nhiễu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống dừng sớm được cài vào mọi khối thực hành (aiLab bắt lỗi với phép tính 52/40 đúng, scenario có cả cám dỗ dừng sớm lẫn cám dỗ hạ ngưỡng giữa chừng).",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ đời thường; nhưng mạch thân bài mỏng (một heading) và cùng một ý lặp ở bảy trường."
+}

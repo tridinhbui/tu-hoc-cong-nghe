@@ -1,0 +1,117 @@
+{
+  "slug": "khoi-dong-lai-may-co-that-su-giup-khong",
+  "id": 2723,
+  "unit": "L154-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].nodes.good.text",
+      "quote": "Bản đã lưu và bản sao khớp nhau, chỉ thiếu hai dòng cuối",
+      "loai": "su-pham",
+      "vi_sao": "Bản chính và bản sao được lưu cùng một lúc ở s2 nên chúng giống hệt nhau; đối chiếu hai bản không thể phát hiện hai dòng thiếu ở cả hai. Nhánh bad_trust (bỏ bản sao thì thiếu hai dòng) và nhánh good (đối chiếu thì thấy thiếu) dạy một quan hệ nhân quả không tồn tại.",
+      "nguon": null,
+      "de_xuat": "Cho nhánh good phát hiện chỗ thiếu bằng cách khác (đối chiếu với bản phục hồi hoặc ghi chú phần đã sửa), hoặc bỏ chi tiết 'thiếu hai dòng'; nhánh bad_trust nên là bỏ qua bản phục hồi chứ không phải bỏ bản sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ổ lưu trữ giữ nguyên các tệp đã lưu, nên dung lượng trống không đổi",
+      "loai": "ky-thuat",
+      "vi_sao": "Khởi động lại có làm dung lượng trống thay đổi: macOS xoá các tệp swap trong /private/var/vm khi khởi động, nhiều hệ điều hành dọn tệp tạm, và cập nhật đang chờ được cài thì chiếm hoặc trả lại chỗ. Ý thực tế (khởi động lại không chữa được ổ đầy) đúng, nhưng 'không đổi' là quá tuyệt đối; practicePrompt dùng cùng giả định.",
+      "nguon": null,
+      "de_xuat": "Viết 'gần như không đổi: khởi động lại có thể trả lại vài GB tệp tạm, nhưng không chữa được ổ đầy vì tệp đã lưu vẫn còn đó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].label",
+      "quote": "Đóng nắp không phải khởi động lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài phân biệt đóng nắp với khởi động lại nhưng không nói Tắt máy (Shut down) trên Windows với Fast Startup bật cũng không dọn sạch như Restart, vì phiên nhân hệ điều hành được ngủ đông rồi nạp lại. Người học làm theo application ('khởi động lại hẳn') có thể tắt rồi bật và tưởng đã dọn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout: trên Windows, chọn Restart chứ không phải Shut down rồi bật lại, vì Shut down mặc định giữ lại một phần trạng thái.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Bản phục hồi luôn đầy đủ và không bao giờ thiếu một chữ nào",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu của quiz[4] đều là khẳng định tuyệt đối ('luôn', 'không bao giờ', 'đã lo hết mọi thứ') và đáp án là phương án dài nhất (77 ký tự so với 50–59); quiz[3] cũng có hai nhiễu tuyệt đối ('Chắc chắn', 'Không bao giờ'). Người học loại được bằng từ khoá mà không cần hiểu bản phục hồi hoạt động thế nào (AGENTS.md luật 3, 6).",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng sai lầm thật, ví dụ 'Mở bản phục hồi rồi đóng lại, vì phần mềm đã tự lưu nó thành tệp chính' hoặc 'Xoá bản phục hồi để mở tệp gốc cho sạch'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Trước khi bấm Khởi động lại",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading và cả hai là nhãn; đọc riêng heading không ra mạch lập luận. Thứ tự cũng đảo: flow 'khởi động lại đúng cách' (làm thế nào) đứng trước comparison 'khi nào giúp, khi nào không' (có nên làm không), trong khi tiêu đề bài hỏi 'khi nào nó giúp'.",
+      "nguon": null,
+      "de_xuat": "Đưa comparison lên trước flow, đặt heading dạng mệnh đề, ví dụ 'Khởi động lại chỉ chữa được những gì nằm trên mặt bàn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "phần mềm để lại vụn trong bộ nhớ làm việc, và có chương trình ngầm bị kẹt chiếm sức máy",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi (vì sao máy chạy lâu thì giật, vì sao cập nhật phải chờ khởi động lại) chỉ được nêu trong một câu, không giải thích: không nói rò rỉ bộ nhớ là gì, không nói tệp hệ thống đang dùng thì không thay được nên cập nhật phải chờ.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn: chương trình xin bộ nhớ mà không trả lại; tệp đang chạy bị khoá nên bản cập nhật chỉ thay được khi chương trình tắt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Khởi động lại dọn mặt bàn, nhưng đừng để nó dọn luôn việc bạn chưa lưu.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'dọn mặt bàn, cứu việc chưa lưu trước' lặp ở feynman.oneLiner, summary.keyIdea, keyTakeaways[0..1] và closing; whyItMatters và lead cũng nói gần cùng câu về lời khuyên 'tắt đi bật lại' và cái giá mất việc chưa lưu.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn mới, ví dụ 'Khởi động lại là phép thử rẻ: nếu lỗi quay lại ngay sau đó, nguyên nhân không nằm trên mặt bàn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Cửa sổ và tệp chưa lưu mất khi khởi động lại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: macOS mở lại cửa sổ và các ứng dụng có Auto Save giữ được nội dung chưa lưu; Office có AutoRecover. Thân bài đã nói 'bản phục hồi nếu phần mềm có', nên câu takeaway mâu thuẫn nhẹ với chính bài.",
+      "nguon": null,
+      "de_xuat": "Viết 'Phần chưa lưu có thể mất; đừng trông vào bản phục hồi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống hạn nộp gắn chặt với việc người học gặp thật, và scenario cùng aiLab dạy đúng thứ tự cứu việc trước khi khởi động lại.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ẩn dụ mặt bàn nối đúng với bài 1 của chặng, nhưng heading là nhãn và ý chính lặp ở nhiều trường."
+}

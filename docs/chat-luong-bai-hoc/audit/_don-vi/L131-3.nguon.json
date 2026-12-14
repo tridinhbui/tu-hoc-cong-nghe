@@ -1,0 +1,78 @@
+{
+  "unit": "L131-3",
+  "claims": [
+    {
+      "slug": "gio-yen-tinh-khong-nhan-tin-ban-dem",
+      "where": "sections[8].text (callout 'Hỏi người có trách nhiệm')",
+      "quote": "Một số quốc gia và nền tảng có quy định riêng về giờ gửi tin quảng cáo.",
+      "claim": "Có quy định riêng về giờ gửi tin quảng cáo; ở VN khung giờ là bao nhiêu và tin giao dịch có thuộc phạm vi không.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://hethongphapluat.com/nghi-dinh-91-2020-nd-cp-ve-chong-tin-nhan-rac-thu-dien-tu-rac-cuoc-goi-rac/dieu-13", "trich": "Chỉ được gửi tin nhắn trong khoảng thời gian từ 07 giờ đến 22 giờ mỗi ngày"},
+        {"url": "https://hethongphapluat.com/nghi-dinh-91-2020-nd-cp-ve-chong-tin-nhan-rac-thu-dien-tu-rac-cuoc-goi-rac/dieu-3", "trich": "nhằm giới thiệu đến công chúng sản phẩm, hàng hóa, dịch vụ có mục đích sinh lợi"},
+        {"url": "https://bocongan.gov.vn/media/bca-media/library-20260909084715-c3d4dec4-0f78-459d-96de-3293d10b69b5-4-ban-so-sanh-du-thao.docx", "trich": "Dự thảo nghị định thay thế Nghị định số 91/2020/NĐ-CP"}
+      ],
+      "de_xuat": "Câu đúng như viết. Có thể thêm một câu cụ thể: ở Việt Nam, Nghị định 91/2020/NĐ-CP (Điều 13 khoản 6) chỉ cho gửi tin nhắn quảng cáo từ 7h đến 22h (gọi quảng cáo 8h–17h), trừ khi đã thỏa thuận khác với người nhận; tin báo trạng thái đơn hàng không phải tin quảng cáo nên không bị khung giờ này ràng buộc, nhưng vẫn nên tôn trọng giờ yên tĩnh. Giữ lời khuyên hỏi pháp chế vì đang có dự thảo thay thế.",
+      "ghi_chu": "Nghị định 91/2020/NĐ-CP còn hiệu lực tại 2026-11; Điều 13.6: tin nhắn 07–22h, gọi 08–17h, trừ khi có thỏa thuận khác. Điều 3.1 định nghĩa tin quảng cáo là tin giới thiệu sản phẩm/dịch vụ có mục đích sinh lợi (loại trừ tin thời sự, chính sách xã hội, thông tin cá nhân, CSKH của DN viễn thông) - tin giao dịch thuần như 'đơn đã đóng gói' không phải tin quảng cáo nên không thuộc phạm vi khung giờ; nếu kèm khuyến mãi thì thành tin quảng cáo. Bộ Công an đã đăng dự thảo nghị định thay thế NĐ 91 (tháng 9/2026), chưa xác minh được đã ban hành."
+    },
+    {
+      "slug": "tranh-bi-danh-dau-thu-rac-khi-gui-hang-loat",
+      "where": "explanation (câu mở đầu)",
+      "quote": "Bộ lọc đánh giá thư qua nhiều dấu hiệu: tiêu đề giật gân, chữ viết hoa, quá nhiều đường dẫn, thiếu cách huỷ đăng ký, người gửi chưa được xác thực.",
+      "claim": "Bộ lọc thư rác dựa trên nhiều dấu hiệu nội dung và xác thực người gửi; yêu cầu người gửi của Gmail/Yahoo/Outlook năm 2026-11.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/a/answer/81126", "trich": "Set up SPF or DKIM email authentication for your sending domains."},
+        {"url": "https://support.google.com/a/answer/81126", "trich": "Message headers and message content should be accurate, and not misleading or deceptive."},
+        {"url": "https://senders.yahooinc.com/best-practices", "trich": "ensure you are remaining below 0.3% if you are a bulk sender"},
+        {"url": "https://techcommunity.microsoft.com/blog/outlook/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730", "trich": "people sending more than 5,000 emails per day"}
+      ],
+      "de_xuat": "Giữ câu. Nên cân lại thứ tự: với các hộp thư lớn hiện nay, xác thực người gửi (SPF/DKIM, thêm DMARC khi gửi lớn) và uy tín (tỷ lệ bị báo rác) nặng hơn các dấu hiệu nội dung; có thể đưa 'người gửi chưa được xác thực' lên đầu. Lưu ý practicePrompt.explanation viết 'Hai dấu hiệu nặng nhất nằm đúng ở tiêu đề giật gân và thiếu cách huỷ' - chỉ đúng trong phạm vi tình huống của bài, không nên hiểu là thứ hạng chung.",
+      "ghi_chu": "Gmail (support.google.com/a/answer/81126): mọi người gửi cần SPF hoặc DKIM, TLS, reverse DNS hợp lệ, tỷ lệ báo rác < 0,3% (khuyến nghị < 0,1%); người gửi >5.000 thư/ngày cần SPF và DKIM, DMARC, và huỷ một chạm cho thư marketing. Yahoo: tương tự, ngưỡng khiếu nại 0,3% cho bulk sender, List-Unsubscribe (khuyến nghị RFC 8058). Outlook (từ 5/5/2025): domain >5.000 thư/ngày phải qua SPF, DKIM, DMARC (tối thiểu p=none), không đạt bị chuyển vào Junk. Với ~100 thư, không chạm ngưỡng bulk nhưng vẫn cần SPF/DKIM với Gmail. Google không công bố trọng số định lượng của dấu hiệu nội dung so với xác thực/uy tín; các yêu cầu bắt buộc chủ yếu là xác thực và tỷ lệ báo rác, nội dung chỉ là hướng dẫn 'không gây hiểu lầm'."
+    },
+    {
+      "slug": "tranh-bi-danh-dau-thu-rac-khi-gui-hang-loat",
+      "where": "quiz[4].explanation",
+      "quote": "gửi dồn cùng lúc còn dễ bị nghi hơn",
+      "claim": "Gửi dồn một lúc dễ bị bộ lọc nghi ngờ hơn; với khoảng 100 thư tốc độ gửi có ảnh hưởng không.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/a/answer/81126", "trich": "Send email at a consistent rate. Avoid sending email in bursts."},
+        {"url": "https://support.google.com/a/answer/81126", "trich": "Avoid introducing sudden volume spikes if you do not have a history"}
+      ],
+      "de_xuat": "Giữ nguyên. Nếu muốn chính xác hơn: điều bị nghi là đột biến so với lịch sử gửi của chính tên miền đó; với ~100 thư từ một tên miền đã xác thực, tốc độ gửi chỉ là yếu tố nhỏ so với xác thực và tỷ lệ bị báo rác.",
+      "ghi_chu": "Hướng dẫn người gửi của Gmail khuyên gửi đều, tránh gửi theo đợt dồn và tránh đột biến khối lượng khi chưa có lịch sử gửi lớn. Không có nguồn chính thức định lượng ngưỡng cho 100 thư; hướng phát biểu đúng, mức độ ảnh hưởng ở quy mô nhỏ là hạn chế."
+    },
+    {
+      "slug": "dong-y-nhan-tin-va-cach-ngung",
+      "where": "sections[8].nodes.s2.choices[0].label (scenario 'Danh sách 300 khách và một lời từ chối', lựa chọn dẫn tới 'good')",
+      "quote": "Gửi họ một tin xin đồng ý trước, chỉ gửi khuyến mãi khi họ nói có",
+      "claim": "Tin nhắn chủ động xin đồng ý gửi tới người chưa đồng ý có bị coi là tin quảng cáo cần đồng ý trước không.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://hethongphapluat.com/nghi-dinh-91-2020-nd-cp-ve-chong-tin-nhan-rac-thu-dien-tu-rac-cuoc-goi-rac/dieu-13", "trich": "chỉ được phép gửi tin nhắn đăng ký quảng cáo đầu tiên và duy nhất"},
+        {"url": "https://hethongphapluat.com/nghi-dinh-91-2020-nd-cp-ve-chong-tin-nhan-rac-thu-dien-tu-rac-cuoc-goi-rac/dieu-11", "trich": "sau khi Người quảng cáo gửi tin nhắn đăng ký quảng cáo đầu tiên và duy nhất"},
+        {"url": "https://thitruongtaichinhtiente.vn/quy-dinh-moi-ve-chong-spam-tin-nhan-quang-cao-38843.html", "trich": "Nếu người dùng không phản hồi thì được hiểu là từ chối."}
+      ],
+      "de_xuat": "Lựa chọn đúng hướng. Nên thêm vào nút 'good' hoặc phần giải thích: chỉ được gửi MỘT tin xin đồng ý duy nhất; nếu khách không trả lời thì coi như từ chối và không được nhắn tiếp. Với SMS ở VN, tin này còn phải theo quy cách (nhãn DKQC, gửi từ tên định danh, 7h–22h) - nếu doanh nghiệp gửi số lượng lớn thì hỏi pháp chế.",
+      "ghi_chu": "NĐ 91/2020 Điều 11.2.a và 13.2: với số không thuộc Danh sách không quảng cáo, người quảng cáo được gửi một tin nhắn đăng ký quảng cáo đầu tiên và duy nhất mà không cần đồng ý trước; Điều 13.3: từ chối hoặc không trả lời thì không được gửi thêm tin đăng ký hay tin quảng cáo. TT 22/2021/TT-BTTTT Điều 8: nhãn DKQC đầu tin, chỉ 7–22h, bản sao về 5656 (theo nguồn thứ cấp). Đồng thời Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 (hiệu lực 1/1/2026) và NĐ 356/2025/NĐ-CP yêu cầu sự đồng ý của chủ thể khi xử lý dữ liệu cho tiếp thị - chưa xác minh chi tiết điều khoản về việc dùng số điện thoại khách cũ để gửi tin xin đồng ý. Dự thảo nghị định thay thế NĐ 91 (BCA, 9/2026) có thể thay đổi cơ chế này; chưa ban hành theo những gì tìm được."
+    },
+    {
+      "slug": "dong-y-nhan-tin-va-cach-ngung",
+      "where": "quiz[2].explanation",
+      "quote": "Huỷ có hiệu lực ngay, không phải sau đợt khuyến mãi.",
+      "claim": "Thời hạn ngừng gửi sau khi người nhận từ chối theo quy định VN.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://hethongphapluat.com/nghi-dinh-91-2020-nd-cp-ve-chong-tin-nhan-rac-thu-dien-tu-rac-cuoc-goi-rac/dieu-13", "trich": "ngay sau khi nhận được yêu cầu từ chối của Người sử dụng"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "NĐ 91/2020 Điều 13 khoản 4: chấm dứt gửi tin nhắn/thư/cuộc gọi quảng cáo ngay sau khi nhận yêu cầu từ chối; không có mốc số giờ (mốc 24 giờ ở khoản 5 là giới hạn số tin: tối đa 3 tin nhắn/3 thư/1 cuộc gọi mỗi 24 giờ). Điều 11 còn yêu cầu lưu thông tin đăng ký/từ chối tối thiểu 1 năm. Luật BVDLCN 2025 cũng trao quyền rút lại sự đồng ý."
+    }
+  ]
+}

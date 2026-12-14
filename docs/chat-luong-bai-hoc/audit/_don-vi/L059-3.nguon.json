@@ -1,0 +1,37 @@
+{
+  "unit": "L059-3",
+  "claims": [
+    {
+      "slug": "pull-request-va-code-review",
+      "where": "lib/lessons-data/pull-request-va-code-review.json > explanation (cũng lặp ở summary.commonMistake)",
+      "quote": "Đây là hiệu ứng đã được quan sát nhiều lần trong thực tế: pull request càng lớn thì càng dễ được duyệt qua loa.",
+      "claim": "PR càng lớn thì review càng kém kỹ (được duyệt qua loa).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/",
+          "trich": "beyond 400 LOC, the ability to find defects diminishes."
+        }
+      ],
+      "de_xuat": "Thêm dẫn nguồn ngắn: nghiên cứu của SmartBear trên một nhóm lập trình Cisco cho thấy vượt khoảng 400 dòng thì khả năng tìm lỗi giảm. Nên viết 'được quan sát trong nghiên cứu review mã (SmartBear/Cisco)' thay cho 'nhiều lần trong thực tế'.",
+      "ghi_chu": "Nguồn đo khả năng phát hiện lỗi giảm khi review lớn, khớp ý 'duyệt qua loa'. Đây là nghiên cứu do nhà cung cấp công cụ review (SmartBear) thực hiện, nên coi là nguồn ngành chứ không phải nghiên cứu học thuật độc lập. Chưa xác minh được phần 'phần lớn góp ý rơi vào chuyện bề mặt như đặt tên biến' - nguồn đã mở không nói điều đó. Hết ngân sách WebSearch sau truy vấn đầu; chỉ mở trực tiếp trang SmartBear."
+    },
+    {
+      "slug": "pull-request-va-code-review",
+      "where": "lib/lessons-data/pull-request-va-code-review.json > sections[4].text (lặp ở quiz[2].explanation)",
+      "quote": "vượt quá vài trăm dòng thì họ không giữ nổi bức tranh tổng thể và chuyển từ hiểu sang lướt.",
+      "claim": "Ngưỡng khoảng vài trăm dòng là nơi chất lượng review bắt đầu giảm.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/",
+          "trich": "developers should review no more than 200 to 400 lines of code (LOC) at a time."
+        }
+      ],
+      "de_xuat": "Nêu rõ ngưỡng và xuất xứ: 'khoảng 200-400 dòng mỗi lần (theo nghiên cứu SmartBear trên nhóm Cisco)'. Cân nhắc làm mềm phần giải thích nhân quả 'trí nhớ làm việc', vì nghiên cứu đo tỷ lệ phát hiện lỗi chứ không đo trí nhớ làm việc.",
+      "ghi_chu": "Ngưỡng 'vài trăm dòng' khớp với khuyến nghị 200-400 LOC của SmartBear/Cisco. Cách giải thích bằng 'trí nhớ làm việc' là suy diễn của bài, nguồn không khẳng định cơ chế đó."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "slug": "hoi-bang-tinh-bang-tieng-viet-thuong",
+  "id": 2265,
+  "unit": "L108-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Trợ lý viết một công thức bạn chưa hiểu. Việc hợp lý nhất trước khi dùng cho cả cột là gì?",
+      "loai": "quiz",
+      "vi_sao": "Kỹ năng cốt lõi của bài là đọc lại công thức trợ lý viết, nhưng không câu quiz nào đưa ra một công thức để đọc (ví dụ =MIN(B2:B12) sót dòng 13, hay công thức trỏ cột C thay vì B). Năm câu đều hỏi thái độ/quy trình, nên quiz không đo được người học có đọc được công thức hay không (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu có công thức trong rào ```: 'Công thức này tìm tháng thấp nhất của cột nào, dòng nào? =INDEX(A2:A12; MATCH(MIN(C2:C12); C2:C12; 0))', các nhiễu là cột B, dòng 2–13…",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Nhờ giải thích từng phần: hàm nào, vùng nào, điều kiện nào.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài nói phải 'đọc công thức' nhưng không bao giờ cho thấy một công thức và cách đọc nó; ví dụ duy nhất (INDEX/MATCH/MIN) nằm trong phản hồi aiLab, chỉ hiện sau khi người học lắp đủ ba phần đúng. Cơ chế đọc vùng tham chiếu (A2:A13 nghĩa là gì, cách nhận ra vùng sót dòng) chưa được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code language text (sau heading, trước aiLab để không dời chỉ số khối thực hành thì phải thay một khối không-thực-hành cùng vị trí) cho thấy một công thức sót dòng 13 và cách đọc vùng tham chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nếu dòng cuối bị trống hoặc là chữ, nó có thể bỏ sót.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu mơ hồ: một dòng cuối trống thì không có gì để sót. Hai cơ chế thật là (1) một dòng trống ở giữa làm trợ lý/vùng dữ liệu tự nhận dừng sớm, bỏ các dòng phía dưới; (2) số nhập dạng chữ bị MIN/SUM bỏ qua (đã kiểm bằng mô phỏng: '95' dạng chữ làm MIN trả 100 và kết quả thành Tháng 1).",
+      "nguon": null,
+      "de_xuat": "Viết: 'Nếu giữa bảng có một dòng trống, nó có thể chỉ đọc tới dòng đó; nếu một số được nhập dạng chữ, hàm MIN/SUM bỏ qua nó mà không báo.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì trợ lý chỉ đọc được duy nhất cột đầu tiên của mọi bảng tính",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, không ai hiểu bài chọn; cùng câu có 'Vì tên cột dài thì công thức được tính nhanh hơn nhiều lần'. Đáp án 'Để trợ lý biết đúng cột cần đọc' (31 ký tự) ngắn gần một nửa các nhiễu (~60 ký tự), lệch dải ±20% (AGENTS.md luật 3, 6). Tương tự quiz[0].options[3] 'vì sai chữ là sai số' và quiz[2].options[0].",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Để trợ lý tự định dạng cột đó thành số tiền', 'Vì trợ lý luôn đọc cột có tên dài nhất'; viết đáp án đủ dài để nằm trong dải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Nêu tên cột và vùng dòng trong câu hỏi.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước ở cuối chép lại flow sections[4] (và diagram, summary.formula), rồi đứng liền closing — hai khối liệt kê kề nhau không đoạn nối; cả bài chỉ một heading nên dàn ý lập luận không đọc ra được từ heading (chuẩn mục 2 luật 1–3).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph nói điểm mới (ví dụ ghi lại vùng ô để dùng lại), thêm heading-mệnh đề trước flow và trước aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "=INDEX(A2:A13; MATCH(MIN(B2:B13); B2:B13; 0))",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức dùng dấu ';' làm dấu phân cách đối số, đúng với bảng tính đặt vùng Việt Nam (dấu thập phân là phẩy) nhưng báo lỗi cú pháp trong bảng đặt vùng tiếng Anh; bài không nói điều này dù người học được khuyên ghi lại và dùng lại công thức.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'Bảng đặt vùng tiếng Anh dùng dấu phẩy thay cho dấu chấm phẩy'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: chị Hạnh làm kế toán bán hàng",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn 'Tình huống minh hoạ' đã có ở trường company, lặp lại ở đầu description.",
+      "nguon": null,
+      "de_xuat": "Bỏ tiền tố lặp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bài này dạy cách hỏi cho rõ và cách đọc lại công thức để tự kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead cùng kết bằng câu 'Bài này dạy cách hỏi... và cách đọc lại công thức' gần trùng (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ câu giới thiệu ở lead, để whyItMatters nói hậu quả của một con số sai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].responses[0].text",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Công thức bảng tính, không chạy trên bảng tính thật; mô phỏng ngữ nghĩa INDEX/MATCH/MIN bằng Python: ra 'Tháng 2' với dữ liệu tháng 2 = 95 nhỏ nhất, và xác nhận ô chữ/ô trống bị MIN bỏ qua như lời giải thích nói."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 100 + 95 + 110 = 305, lệch 315 là 10, trung bình 315 và 305 là 310 — mọi con số trong phương án đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Viết công thức và điền kết quả — trợ lý tích hợp trong bảng tính (Copilot trong Excel, Gemini trong Google Sheets) ở thời điểm 2026-11 có nhận câu hỏi tiếng Việt và tự đặt công thức vào ô trống không, hay chỉ trả lời trong khung chat?",
+    "Yêu cầu trợ lý đặt kết quả vào một ô có công thức để bạn còn nhìn thấy nó tính từ đâu. — tính năng chèn công thức vào ô có ở mọi gói/phiên bản người học thường dùng không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một bảng doanh thu thống nhất xuyên bài (tháng 2 = 95 triệu ở cả aiLab và practicePrompt, cột B thực tế với cột C dự kiến ở cả aiLab và scenario), và phản hồi aiLab giải thích từng phần INDEX/MATCH/MIN kèm hành vi với ô trống, ô chữ.",
+  "giong_van": "Câu ngắn, ví dụ đồng nghiệp ngồi cạnh tự nhiên, thuật ngữ công thức giữ nguyên; điểm yếu là chỉ một heading và chuỗi bước được nói lại ở flow, diagram, list và summary."
+}

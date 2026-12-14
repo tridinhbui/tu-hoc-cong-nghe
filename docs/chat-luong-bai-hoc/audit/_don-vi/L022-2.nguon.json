@@ -1,0 +1,38 @@
+{
+  "unit": "L022-2",
+  "claims": [
+    {
+      "slug": "nguoi-dung-va-quyen-truy-cap-tep",
+      "where": "whyItMatters (cũng lặp ở sections[0].text)",
+      "quote": "permission denied là thông báo lỗi phổ biến thứ hai với người mới, sau lỗi thiếu tệp.",
+      "claim": "permission denied là lỗi phổ biến thứ hai với người mới, sau no such file or directory",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bỏ thứ hạng định lượng nếu không có số liệu: 'permission denied là một trong những thông báo lỗi người mới gặp nhiều nhất, cùng với lỗi thiếu tệp.' Đồng thời làm mềm sections[0].text ('nhiều hơn mọi thứ khác cộng lại').",
+      "ghi_chu": "Hết ngân sách WebSearch của lượt (giới hạn 200 lượt dùng chung) ngay ở truy vấn đầu, không tra được. Theo hiểu biết chung, không có khảo sát chính thống nào xếp hạng tần suất thông báo lỗi shell; đây có vẻ là nhận định kinh nghiệm được viết như số liệu. sections[0].text còn mạnh hơn: 'gặp nhiều hơn mọi thứ khác cộng lại'."
+    },
+    {
+      "slug": "muc-tieu-hoc-va-cach-do-tien-bo",
+      "where": "subtitle",
+      "quote": "Học công nghệ thất bại phần lớn vì không đo được, chứ không phải vì khó.",
+      "claim": "Phần lớn thất bại khi tự học công nghệ là do không đo được tiến bộ, không phải do khó",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết như một luận điểm của bài thay vì một sự thật thống kê, ví dụ: 'Nhiều người bỏ dở việc học công nghệ không phải vì nó quá khó, mà vì không biết mình đã tiến tới đâu.'",
+      "ghi_chu": "Không tìm kiếm được (hết ngân sách WebSearch). Theo hiểu biết chung, nghiên cứu về bỏ học MOOC thường nêu thiếu thời gian, thiếu động lực, khó/thiếu nền tảng là lý do hàng đầu; 'không đo được tiến bộ' không phải phát hiện chuẩn được trích dẫn. 'Phần lớn' là định lượng không có nguồn - chưa xác minh được trong lượt này."
+    },
+    {
+      "slug": "muc-tieu-hoc-va-cach-do-tien-bo",
+      "where": "realWorldExample.description",
+      "quote": "Một hồ sơ ứng viên chuyển nghề thường được đọc trong chưa tới một phút.",
+      "claim": "Nhà tuyển dụng thường đọc một hồ sơ trong chưa tới một phút",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên được (mức 'chưa tới một phút' là thận trọng); nếu muốn có số cụ thể thì chỉ thêm sau khi mở được nghiên cứu eye-tracking của Ladders (2012/2018) và trích đúng con số.",
+      "ghi_chu": "Hết ngân sách WebSearch; thử WebFetch tệp PDF nghiên cứu eye-tracking của TheLadders thì nhận HTTP 403, nên không ghi URL. Theo hiểu biết chung, nghiên cứu này báo khoảng 6-7 giây cho lượt sàng lọc đầu, tức khẳng định 'chưa tới một phút' nhiều khả năng đúng và còn là mức thận trọng, nhưng lượt này chưa xác nhận được bằng nguồn đã mở."
+    }
+  ]
+}

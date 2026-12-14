@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "kiem-chung-tim-cau-khang-dinh-qua-muc-trong-bai",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Không có lỗi sai hay khoá sai (bài không có mã), nhưng thân bài hiển thị chỉ có một heading dạng nhãn, một paragraph và một flow; cơ chế gánh nặng chứng minh chỉ xuất hiện trong lời giải quiz, và whyItMatters tự nói quá ('AI giúp bạn tìm ra mọi câu như vậy') mà không nêu giới hạn AI có thể sót câu khẳng định ngầm. Quiz có lời giải gọi theo vị trí ('Câu đầu chứa', quiz[0], High), một nhiễu gần vô lý ('luật cấm không cho đăng') và một dấu hiệu ngữ pháp ở quiz[2] (đáp án duy nhất không mở bằng 'Vì')."
+  }
+]

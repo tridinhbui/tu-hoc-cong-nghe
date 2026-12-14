@@ -1,0 +1,127 @@
+{
+  "slug": "cong-cu-va-thoi-quen-lam-viec",
+  "id": 239,
+  "unit": "L018-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[12].nodes.gate.text",
+      "quote": "Từ nay một giá trị sai kiểu làm bộ kiểm đỏ ngay trên máy chủ CI trước khi tới khách",
+      "loai": "ky-thuat",
+      "vi_sao": "Lỗi trong kịch bản là dữ liệu của khách tới lúc chạy dưới dạng chuỗi \"12\". Kiểm tra kiểu tĩnh bị xoá khi dựng (chính quiz[1].explanation nói vậy) nên không chặn được giá trị sai kiểu từ JSON/API lúc chạy nếu nguồn được gõ là any hoặc ép kiểu; nó chỉ bắt khi luồng từ nguồn có kiểu (vd input.value: string) tới phép cộng. Kết thúc 'good' hứa quá mức và có thể khiến người học tin type checker thay được kiểm tra dữ liệu đầu vào.",
+      "nguon": null,
+      "de_xuat": "Nói rõ phần bắt được (biến khai báo kiểu string cộng vào number) và phần không (dữ liệu từ mạng), thêm 'kiểm tra/chuyển kiểu ở chỗ nhận dữ liệu'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].title",
+      "quote": "Gỡ lỗi bằng cách in đúng chỗ",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy điểm dừng ưu việt hơn in giá trị, nhưng khối thực hành duy nhất lại là thêm console.log; kỹ năng chính (đặt breakpoint, bước từng dòng) không được luyện. Lỗi cần sửa là off-by-one `<=` mà bài 7 của chặng lập trình đã luyện, và khối code ngay trên còn có đúng vòng lặp ấy - bài tập dễ, gần như chép được.",
+      "nguon": null,
+      "de_xuat": "Chọn lỗi mà console.log một chỗ khó thấy nhưng breakpoint thấy ngay (vd biến bị ghép chuỗi \"12\" như scenario), hoặc đổi tiêu đề và nối với comparison 'In giá trị ra'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].code",
+      "quote": "for (let i = 0; i <= ds.length; i++) tong += ds[i]; // bước từng dòng, xem i và tong",
+      "loai": "ma",
+      "vi_sao": "Khối code mang sẵn lỗi `<=` (trả về NaN) nhưng caption và chú thích không nói đó là lỗi cố ý cần tìm; người đọc lướt có thể chép mẫu sai. Không nêu điều sẽ thấy khi dừng (i = 3, ds[i] = undefined).",
+      "nguon": null,
+      "de_xuat": "Caption: 'Vòng lặp này có lỗi: bước tới i = 3 bạn sẽ thấy ds[3] là undefined và tong thành NaN'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Thử phiên bản cũ hơn của thư viện xem hành vi có khác đi hay không",
+      "loai": "quiz",
+      "vi_sao": "Thử phiên bản cũ là một bước gỡ lỗi hợp lý khi nghi hồi quy, và câu hỏi 'Nên làm gì tiếp?' không giới hạn; explanation không nói vì sao nó kém hơn đọc mã nguồn. Đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Explanation nói vì sao: đổi phiên bản vẫn là thử mò, không cho biết thư viện làm gì với cấu hình; hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Thực tế mã của chúng nằm ngay trong thư mục thư viện của dự án và đọc được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thường thứ nằm trong node_modules là bản đã build (dist, có thể đã rút gọn hoặc chuyển cú pháp), không phải mã nguồn gốc; và dự án trình duyệt nạp thư viện qua CDN thì không có thư mục nào. Đơn giản hoá không báo trước; lặp ở sections[7].items[0], practicePrompt.explanation.",
+      "nguon": null,
+      "de_xuat": "Thêm: 'nếu bản trong node_modules đã rút gọn, mở kho mã gốc theo đúng phiên bản hoặc dùng source map'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một cổng chỉ chạy khi có người nhớ chạy thì không phải là cổng.",
+      "loai": "bien-dich",
+      "vi_sao": "Câu khẩu hiệu này xuất hiện ở callout, làm đáp án quiz[2] và lặp ở flow steps[3]; quiz[2].explanation chép nguyên callout ('Ba tầng đó bảo đảm...'); paragraph sections[8] chép nguyên quiz[4].explanation; whyItMatters gần trùng lead.",
+      "nguon": null,
+      "de_xuat": "Giữ khẩu hiệu một chỗ; đáp án quiz nên nêu cơ chế (tự động chạy ở mọi lần đẩy nên không phụ thuộc trí nhớ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn lớp kiểm tra, bổ sung cho nhau",
+      "loai": "su-pham",
+      "vi_sao": "Phần dạy chủ yếu là liệt kê: conceptTable bốn công cụ, comparison, list bốn thói quen. Cơ chế chỉ được nêu (linter 'đọc toàn bộ mã', type checker 'bắt lỗi kiểu') mà không giải thích vì sao đọc mã tĩnh thấy được điều kiểm thử không thấy, hay type checker suy luận thế nào. Heading 'Gỡ lỗi bằng điểm dừng', 'Thói quen đáng giá nhất' là nhãn.",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ cụ thể cho mỗi lớp (cảnh báo ESLint với `==`, lỗi TypeScript với chuỗi cộng số) và viết heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Công cụ định dạng tự động giải quyết vấn đề gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code và exercise nhưng không câu quiz nào đọc mã/dự đoán/tìm lỗi; năm câu đều là 'giải quyết gì/lợi ích gì' gần định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: đưa vòng lặp `i <= ds.length` và hỏi breakpoint sẽ cho thấy gì ở lần lặp cuối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9].code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Chỉ định nghĩa hàm, chạy không in gì; chứa lỗi <= cố ý không được ghi chú."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter in 'TB: NaN', trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 3 dòng dấu vết và 'TB: 8', khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "conceptTable giữ nguyên thuật ngữ Linter/Formatter/Type checker và scenario lỗi \"12\" ghép chuỗi là một ca thật, có nhánh xấu hợp lý.",
+  "giong_van": "Rõ và ngắn nhưng phần lớn là liệt kê, nhiều câu lặp nguyên văn giữa callout, quiz và flow, và 'móc trước khi đẩy' thay cho pre-push hook không kèm từ gốc."
+}

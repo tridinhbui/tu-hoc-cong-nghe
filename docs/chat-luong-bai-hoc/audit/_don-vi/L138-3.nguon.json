@@ -1,0 +1,25 @@
+{
+  "unit": "L138-3",
+  "claims": [
+    {
+      "slug": "ai-doan-nguyen-nhan-sai-nhung-noi-rat-tu-tin",
+      "where": "sections[3].text (paragraph sau heading \"Điều AI thấy và điều AI đoán\")",
+      "quote": "AI chỉ thấy những chữ bạn dán vào. Nó không mở được tệp, không biết máy của bạn dùng phiên bản nào",
+      "claim": "Trợ lý AI không mở được tệp, chỉ thấy chữ người dùng dán vào.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/8555545-file-uploads-faq",
+          "trich": "ChatGPT can work with documents, spreadsheets, presentations, images, and audio files you attach"
+        },
+        {
+          "url": "https://support.microsoft.com/en-us/office/get-started-with-copilot-in-excel-d7110502-0334-4b4f-a175-a73abdfc118a",
+          "trich": "Chat only mode can analyze your workbook data and provide insights"
+        }
+      ],
+      "de_xuat": "Thêm điều kiện thay vì nói tuyệt đối, ví dụ: \"Trong khung chat thường, AI chỉ thấy những gì bạn dán hoặc đính kèm. Nó không tự mở tệp trên máy bạn, không biết máy bạn dùng phiên bản nào, không biết hôm qua đồng nghiệp đã đổi gì.\" Có thể thêm một câu: Copilot trong bảng tính hay agent được cấp quyền thì đọc được tệp đang mở, nhưng vẫn không thấy những gì nằm ngoài phần được cấp.",
+      "ghi_chu": "Nói tuyệt đối thì sai: từ 2023 các trợ lý phổ biến đã đọc được tệp đính kèm (ChatGPT), Copilot trong Excel đọc dữ liệu của workbook đang mở, còn các agent lập trình đọc được tệp và cấu hình trong thư mục được cấp. Ý sư phạm chính của bài vẫn đúng (AI không tự thấy máy, mạng, phiên bản, thay đổi gần đây của người dùng, nên mọi câu 'nguyên nhân là...' chỉ là phỏng đoán), vì vậy chỉ cần thêm điều kiện chứ không phải viết lại. Lần chạy này đã hết lượt WebSearch (giới hạn chung của lượt), nên hai nguồn trên được mở thẳng bằng WebFetch từ trang chính thức; chưa tra thêm tài liệu agent (Claude Code, Copilot agent)."
+    }
+  ]
+}

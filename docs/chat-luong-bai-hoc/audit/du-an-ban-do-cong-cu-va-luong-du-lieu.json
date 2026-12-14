@@ -1,0 +1,132 @@
+{
+  "slug": "du-an-ban-do-cong-cu-va-luong-du-lieu",
+  "id": 1805,
+  "unit": "L075-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].text",
+      "quote": "Bảng 2 có hệ thống gốc cho mỗi loại dữ liệu và mọi mũi tên đã biết.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu chí \"xong\" đòi Bảng 2 có hệ thống gốc, nhưng mẫu Bảng 2 (sections[7]) và Bảng 1 (sections[3]) đều không có cột nào cho hệ thống gốc; Bước 2 chỉ là list, không có bảng. Người học điền đúng hai bảng mẫu vẫn không đạt tiêu chí.",
+      "nguon": null,
+      "de_xuat": "Thêm một bảng nhỏ \"Loai_du_lieu | Noi_chua | He_thong_goc | Nhay_cam\" ở Bước 2, hoặc sửa callout cho khớp mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].task",
+      "quote": "Mã đang chỉ tìm chữ 'tay' nên bỏ sót hai mũi tên.",
+      "loai": "quiz",
+      "vi_sao": "Đề bài nêu sẵn ba từ khoá và hint đầu cho đúng dòng cần thêm; bài tập qua được bằng chép gợi ý, không cần hiểu vì sao \"xuất CSV, kế toán nhập\" là chép tay. Bài cũng không có câu quiz đọc mã.",
+      "nguon": null,
+      "de_xuat": "Bỏ liệt kê từ khoá khỏi task, để người học tự đọc Bảng 2 và quyết định; hoặc thêm một mũi tên \"Xuất rồi gửi Zalo\" mà ba từ khoá không bắt được (Bước 4 có \"xuất rồi gửi\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].nodes.xoa.text",
+      "quote": "Muộn một nhịp, nhưng không rò gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nếu tệp là Google Sheets/Docs, người được chia quyền sửa xem được lịch sử phiên bản, nên mật khẩu đã gõ rồi xoá vẫn còn trong lịch sử. Kết thúc \"good\" dạy rằng xoá là đủ; đúng ra phải đổi mật khẩu đã lộ hoặc tạo tệp mới.",
+      "nguon": null,
+      "de_xuat": "Sửa nút xoa: \"tạo tệp mới không có mật khẩu (vì lịch sử phiên bản vẫn giữ bản cũ) và đổi các mật khẩu đã ghi\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Chọn và ghi rõ một hệ thống gốc: nơi được sửa đầu tiên, nơi đúng khi các nơi lệch nhau.",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm hệ thống gốc (source of truth) được hỏi ở hai câu quiz nhưng thân bài chỉ có một dòng list; vì sao cần một nơi gốc, chọn nơi nào làm gốc và đồng bộ ra sao chỉ có trong lời giải quiz[1] và quiz[4].",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph sau list Bước 2: ví dụ số điện thoại khách lệch ở CRM và Sheets, chọn CRM vì nó được sửa đầu tiên, các nơi khác lấy theo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Màu giao diện và ngôn ngữ đang cài trên phần mềm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật, loại ngay khi đọc; tương tự \"Tích hợp API vì dữ liệu là CSV\" ở quiz[3].",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, vd. \"Cột Xuất dữ liệu, vì người nghỉ mang theo tệp xuất\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].nodes.gio.text",
+      "quote": "Mũi tên đứng đầu tốn 6 giờ mỗi tuần (số minh hoạ)",
+      "loai": "bien-tap",
+      "vi_sao": "Mọi chỗ khác trong bài (Bảng 2, flow, bài tập) mũi tên đứng đầu là 5 giờ/tuần; số 6 lệch với ví dụ xuyên suốt.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 5 giờ mỗi tuần, khớp Bảng 2.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].code",
+      "quote": "Zalo nhom phong    | Chat        | Bao don gap           | (khong ro) | Ca nhan     | Khong",
+      "loai": "bien-tap",
+      "vi_sao": "Hai bảng mẫu viết tiếng Việt không dấu (\"Chi Ha go tay\", \"Phan mem ke toan\") trong khi caption, flow và bài tập có dấu; caption lại trích \"Không rõ\" và \"Cá nhân\" có dấu, không khớp chữ trong bảng.",
+      "nguon": null,
+      "de_xuat": "Viết bảng mẫu có dấu (tên cột có thể giữ không dấu), hoặc caption trích đúng chữ trong bảng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Công cụ + dữ liệu ở đâu + ai giữ + mũi tên + mũi tên nào chép tay = bản đồ.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng chuỗi bốn bước lặp ở diagram, summary.formula, keyTakeaways[0] và lead.",
+      "nguon": null,
+      "de_xuat": "Cho summary.formula một góc khác, vd. cách xếp hạng mũi tên (giờ/tuần × độ rõ luật).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: chỉ in mũi tên Email -> Sheets và tổng 5 - trượt như mong đợi."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In ba mũi tên và 'Tổng giờ chép tay mỗi tuần: 8', khớp expectedOutput."
+    },
+    {
+      "where": "sections[3] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bảng mẫu dạng text."
+    },
+    {
+      "where": "sections[7] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bảng mẫu dạng text; 5+2+1=8 khớp flow."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một ví dụ xuyên suốt (Bảng 2) được dùng lại nhất quán ở bài tập, flow và lời giải, nên người học thấy đúng cách áp bản đồ vào phòng mình.",
+  "giong_van": "Giọng hướng dẫn dự án rõ ràng, heading theo bước dễ theo, nhưng phần vì sao của từng bước mỏng và bảng mẫu viết không dấu."
+}

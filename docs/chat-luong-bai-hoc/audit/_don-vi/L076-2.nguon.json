@@ -1,0 +1,217 @@
+{
+  "unit": "L076-2",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt đã hết ngay từ truy vấn đầu; mọi xác minh dưới đây dựa trên WebFetch mở trực tiếp trang trợ giúp chính thức (help.openai.com, support.claude.com, support.google.com, perplexity.ai, learn.microsoft.com) và Wikipedia cho hai vụ việc. Ngày tra: 2026-11-30.",
+  "claims": [
+    {
+      "slug": "du-an-tro-ly-nghien-cuu-bang-ai",
+      "where": "sections[5].items[0]",
+      "quote": "ChatGPT, Claude, Gemini: chế độ tìm kiếm web và chế độ nghiên cứu sâu (tên gọi đổi theo từng thời điểm).",
+      "claim": "Cả ba công cụ đều có tìm kiếm web và nghiên cứu sâu ở 2026-11.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/9237897-chatgpt-search", "trich": "ChatGPT may search the web automatically when your question would benefit"},
+        {"url": "https://help.openai.com/en/articles/10500283-deep-research-faq", "trich": "deep research takes more time to read and analyze many sources"},
+        {"url": "https://support.claude.com/en/articles/11088861-using-research-on-claude", "trich": "runs multiple searches that build on each other"},
+        {"url": "https://support.google.com/gemini/answer/15719111", "trich": "Deep Research ... usually within about 5 to 10 minutes"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Claude: trong 'new Claude experience' không còn công tắc web search, Claude tự quyết khi nào tìm."
+    },
+    {
+      "slug": "du-an-tro-ly-nghien-cuu-bang-ai",
+      "where": "sections[5].items[1]",
+      "quote": "Perplexity: công cụ trả lời bằng tìm kiếm, luôn kèm nguồn đánh số - tiện cho câu hỏi nhanh.",
+      "claim": "Mọi câu trả lời Perplexity đều kèm trích dẫn đánh số.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work", "trich": "Each answer includes numbered citations linking to the original sources"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Trang trợ giúp chính thức vẫn dùng chữ 'each/every answer'."
+    },
+    {
+      "slug": "du-an-tro-ly-nghien-cuu-bang-ai",
+      "where": "sections[5].items[2]",
+      "quote": "Microsoft Copilot: có tìm web; bản doanh nghiệp còn tìm được trong tài liệu công ty nếu được cấu hình.",
+      "claim": "Copilot tìm web; bản doanh nghiệp tìm được trong dữ liệu công ty.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview", "trich": "Premium uses both web and organizational data via Microsoft Graph"},
+        {"url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview", "trich": "The Microsoft 365 Copilot app is now called Microsoft Copilot"}
+      ],
+      "de_xuat": "Có thể nói rõ hơn: tìm trong tài liệu công ty cần giấy phép Microsoft 365 Copilot (Premium); Copilot Chat (Basic) chỉ dùng web, tài liệu phải tự tải lên.",
+      "ghi_chu": "'Nếu được cấu hình' đúng nhưng điều kiện thật là giấy phép; bản Basic không đọc Microsoft Graph. Tên app doanh nghiệp nay là 'Microsoft Copilot' / 'Microsoft Copilot Chat'."
+    },
+    {
+      "slug": "du-an-tro-ly-nghien-cuu-bang-ai",
+      "where": "quiz[2].explanation",
+      "quote": "Nó chậm hơn chat thường, không tự đọc dữ liệu nội bộ, và không ai kiểm nguồn hộ bạn",
+      "claim": "Nghiên cứu sâu không tự đọc dữ liệu nội bộ.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/10500283-deep-research-faq", "trich": "Eligible connected apps are available automatically when their permissions and workspace settings allow"},
+        {"url": "https://support.claude.com/en/articles/11088861-using-research-on-claude", "trich": "searches the web and your connected tools, including Google Workspace"},
+        {"url": "https://support.google.com/gemini/answer/15719111", "trich": "Only Google Search is on by default"}
+      ],
+      "de_xuat": "Sửa thành: 'chỉ đọc dữ liệu nội bộ khi công ty đã kết nối (connectors, Gmail/Drive...) và bạn chọn nguồn đó'. Kiểm lại distractor quiz[2].options[1] ('Nó dùng dữ liệu nội bộ công ty bạn mà không cần tải lên') - với ChatGPT workspace đã kết nối Drive/SharePoint, phương án này có thể đúng; nên đổi thành 'tự đọc mọi dữ liệu nội bộ dù chưa ai kết nối'.",
+      "ghi_chu": "Gemini: Gmail/Drive phải tự chọn. ChatGPT: app đã kết nối có thể tự dùng nếu quyền cho phép. Claude: dùng connector đang bật trong chat, không hỏi duyệt từng lần."
+    },
+    {
+      "slug": "du-an-tro-ly-nghien-cuu-bang-ai",
+      "where": "quiz[2].explanation",
+      "quote": "Nghiên cứu sâu chạy nhiều vòng tìm kiếm và đọc trong vài phút tới vài chục phút, rồi viết báo cáo kèm trích dẫn.",
+      "claim": "Nghiên cứu sâu chạy nhiều vòng, vài phút tới vài chục phút, có trích dẫn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/gemini/answer/15719111", "trich": "usually within about 5 to 10 minutes"},
+        {"url": "https://support.claude.com/en/articles/11088861-using-research-on-claude", "trich": "runs multiple searches that build on each other"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Trang OpenAI không nêu thời lượng cụ thể."
+    },
+    {
+      "slug": "du-an-tro-ly-nghien-cuu-bang-ai",
+      "where": "sections[4].text",
+      "quote": "Các công cụ AI giờ có chế độ tìm kiếm web: thay vì chỉ dựa vào dữ liệu đã học, AI tìm trang hiện tại, đọc, rồi viết câu trả lời kèm đường dẫn.",
+      "claim": "Chế độ tìm web trả lời kèm đường dẫn nguồn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/9237897-chatgpt-search", "trich": "Responses that use web search may include citations"},
+        {"url": "https://support.claude.com/en/articles/10684626-enabling-and-using-web-search", "trich": "Every response includes citations"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "ChatGPT ghi 'may include', không bảo đảm mọi câu đều có trích dẫn - càng ủng hộ yêu cầu bắt trích nguồn trong prompt của bài."
+    },
+    {
+      "slug": "kiem-chung-dau-ra-ai-bia",
+      "where": "application.message",
+      "quote": "Hỏi AI (chế độ chat thường, không tìm web) một câu về ngành của bạn và yêu cầu kèm 3 số liệu có nguồn.",
+      "claim": "Người học chọn được chế độ chat không tìm web.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/9237897-chatgpt-search", "trich": "ChatGPT may search the web automatically"},
+        {"url": "https://support.claude.com/en/articles/10684626-enabling-and-using-web-search", "trich": "The new Claude experience has no web search toggle"}
+      ],
+      "de_xuat": "Thêm: 'nếu công cụ cho phép tắt tìm web; nếu không, xem câu trả lời có dùng tìm web không (có trích dẫn, có dòng đang tìm) và dặn rõ: chỉ trả lời từ kiến thức đã học, không tìm web'.",
+      "ghi_chu": "Trang trợ giúp ChatGPT không mô tả cách tắt tìm web; Claude bản mới tự quyết. Bài tập vẫn làm được nhưng không bảo đảm 'không tìm web'."
+    },
+    {
+      "slug": "kiem-chung-dau-ra-ai-bia",
+      "where": "realWorldExample.description",
+      "quote": "Năm 2023, luật sư của nguyên đơn trong vụ kiện hãng hàng không Avianca ở New York nộp cho toà một bản lập luận trích nhiều bản án do ChatGPT đưa ra.",
+      "claim": "Mata v. Avianca 2023, New York, luật sư bị xử phạt, ChatGPT xác nhận các vụ có thật.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Mata_v._Avianca,_Inc.", "trich": "U.S. District Court for the Southern District of New York; $5,000 fine, June 22, 2023"},
+        {"url": "https://en.wikipedia.org/wiki/Mata_v._Avianca,_Inc.", "trich": "ChatGPT's assurance that the cases \"indeed exist\""}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Nguồn phụ là Wikipedia (không tra được văn bản toà do hết ngân sách tìm kiếm); sự kiện khớp hiểu biết phổ biến."
+    },
+    {
+      "slug": "kiem-chung-dau-ra-ai-bia",
+      "where": "quiz[2].explanation",
+      "quote": "AI xác nhận lại điều nó vừa bịa là chuyện thường gặp - chính vụ Mata kiện Avianca là như vậy.",
+      "claim": "Trong vụ Mata, ChatGPT xác nhận lại các bản án bịa.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Mata_v._Avianca,_Inc.", "trich": "ChatGPT's assurance that the cases \"indeed exist\""}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "kiem-chung-dau-ra-ai-bia",
+      "where": "openingQuestion",
+      "quote": "Theo Điều 45 của nghị định về hoá đơn điện tử, doanh nghiệp phải...",
+      "claim": "Ví dụ giả định về một trích dẫn pháp lý do AI viết.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa: bài dùng như ví dụ AI bịa, không khẳng định nội dung điều 45.",
+      "ghi_chu": "Không phải khẳng định pháp lý; không tra."
+    },
+    {
+      "slug": "thu-vien-prompt-cho-ca-phong",
+      "where": "sections[8].text",
+      "quote": "dự án (Projects) trong ChatGPT và Claude, GPT tuỳ chỉnh trong ChatGPT, Gem trong Gemini, trợ lý tuỳ chỉnh trong Copilot",
+      "claim": "GPT tuỳ chỉnh là nơi lưu mẫu dùng chung trong ChatGPT.",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8554397-creating-a-gpt", "trich": "We're planning to retire custom GPTs and help creators move their workflows to plugins"},
+        {"url": "https://help.openai.com/en/articles/8554397-creating-a-gpt", "trich": "New GPT creation and publishing are not available on personal ChatGPT accounts"}
+      ],
+      "de_xuat": "Bỏ 'GPT tuỳ chỉnh' (hoặc ghi 'đang bị ngừng từ 11/12/2026'); dùng 'dự án (Projects)' cho ChatGPT. Sửa đồng bộ ở sections[7].text, quiz[3].question, keyTakeaways[3], sections[9].text.",
+      "ghi_chu": "Theo OpenAI: ngừng tạo mới cho workspace Enterprise bị ảnh hưởng từ 26/10/2026, ngừng chuẩn 11/12/2026 (FedRAMP/hoãn: 28/02/2027). Tài khoản cá nhân Free/Go/Plus/Pro không tạo GPT mới được. Người học làm theo sẽ không tạo được GPT."
+    },
+    {
+      "slug": "thu-vien-prompt-cho-ca-phong",
+      "where": "sections[8].text",
+      "quote": "dự án (Projects) trong ChatGPT và Claude, GPT tuỳ chỉnh trong ChatGPT, Gem trong Gemini, trợ lý tuỳ chỉnh trong Copilot",
+      "claim": "Projects (ChatGPT, Claude), Gem (Gemini), trợ lý tuỳ chỉnh (Copilot) hiện có.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt", "trich": "Projects keep related chats, files, and instructions together"},
+        {"url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects", "trich": "can see project contents, knowledge, and instructions"},
+        {"url": "https://support.google.com/gemini/answer/16504957", "trich": "Gem instructions and files ... can be viewed by any user with access"},
+        {"url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview", "trich": "agents are scoped or focused versions of Microsoft Copilot that act as AI assistants"}
+      ],
+      "de_xuat": "Với Copilot nên dùng đúng tên 'agent' (trợ lý tuỳ chỉnh - agent); Copilot Chat bản Basic chỉ kèm agent dựa trên hướng dẫn và web công khai.",
+      "ghi_chu": "Microsoft gọi là 'agents' (declarative agents, Copilot Studio)."
+    },
+    {
+      "slug": "thu-vien-prompt-cho-ca-phong",
+      "where": "sections[9].text",
+      "quote": "Tài liệu tham khảo gắn vào dự án hay GPT dùng chung ai trong nhóm cũng xem được - đừng gắn dữ liệu khách hàng.",
+      "claim": "Người được chia sẻ dự án/Gem xem được tệp đính kèm.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt", "trich": "Chat access lets members see and interact with the project's chats, files, and instructions"},
+        {"url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects", "trich": "can see project contents, knowledge, and instructions"},
+        {"url": "https://support.google.com/gemini/answer/16504957", "trich": "Gem instructions and files ... can be viewed by any user with access"}
+      ],
+      "de_xuat": "Nói chính xác hơn: 'ai được chia sẻ dự án hay Gem đều xem được' (thay cho 'ai trong nhóm'); bỏ chữ 'GPT' vì GPT đang bị ngừng.",
+      "ghi_chu": "Với GPT, trang trợ giúp OpenAI không nói người dùng có tải được tệp knowledge hay không - phần GPT chưa xác minh."
+    },
+    {
+      "slug": "thu-vien-prompt-cho-ca-phong",
+      "where": "realWorldExample.description",
+      "quote": "Năm 2024, một toà giải quyết tranh chấp ở Canada buộc Air Canada bồi thường cho một khách hàng vì chatbot trên trang web của hãng trả lời sai về chính sách giá vé cho người có tang.",
+      "claim": "Moffatt v. Air Canada 2024; hãng lập luận chatbot tự chịu trách nhiệm, toà bác.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Moffatt_v._Air_Canada", "trich": "Civil Resolution Tribunal of British Columbia, February 14, 2024"},
+        {"url": "https://en.wikipedia.org/wiki/Moffatt_v._Air_Canada", "trich": "a separate legal entity that is responsible for its own actions"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Nguồn phụ là Wikipedia."
+    },
+    {
+      "slug": "thu-vien-prompt-cho-ca-phong",
+      "where": "application.secondary",
+      "quote": "Nếu công ty có bản doanh nghiệp của ChatGPT, Claude, Gemini hay Copilot, thử gắn một mẫu vào dự án hoặc trợ lý tuỳ chỉnh dùng chung.",
+      "claim": "Bản doanh nghiệp các công cụ cho chia sẻ dự án/trợ lý trong tổ chức.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects", "trich": "share a project with others in your organization unless an admin has turned off"},
+        {"url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt", "trich": "Invitees receive either chat or edit access"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Claude: admin có thể tắt chia sẻ dự án."
+    }
+  ]
+}

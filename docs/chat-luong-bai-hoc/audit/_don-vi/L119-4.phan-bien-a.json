@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-goi-tro-ly-cho-phong-va-mot-trang-huong-dan",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu 'Trợ lý không nhớ các lần thử' nói tuyệt đối, và thân bài không có câu nào giới hạn nó lại (không nhắc tới tính năng nhớ, cũng không dặn thử trong cuộc trò chuyện mới). Các trợ lý phổ biến đều có tính năng nhớ giữa các cuộc trò chuyện: ChatGPT Memory (2024, mở rộng sang tham chiếu lịch sử trò chuyện năm 2025), Claude có memory theo từng project (2025). Một trợ lý dựng bằng Claude Project bật memory thì có thể nhớ các lần thử trước. Vì vậy câu này sai với một số công cụ người học đang dùng. Mức High là thổi phồng. Khoá đáp án (index 2) đúng. Ý chính của lời giải thích vẫn đúng: chạy bộ thử không huấn luyện mô hình, và lý do chạy lại là bản dặn hoặc tài liệu đã đổi, khớp với bước 'Chạy lại bộ câu hỏi thử' trong flow của bài. Câu sai là một vế phụ dùng để bác phương án A, và người học vẫn bác được A nhờ vế 'không luyện trước'. Cách sửa: 'Chạy thử không huấn luyện trợ lý' thay cho 'không nhớ'.",
+    "bang_chung": "lib/lessons-data/du-an-goi-tro-ly-cho-phong-va-mot-trang-huong-dan.json quiz[3]: correct=2 'Biết trợ lý còn trả lời đúng với bản dặn và tài liệu hiện tại'; explanation: 'Trợ lý không nhớ các lần thử và không luyện trước'. Tìm 'nhớ', 'memory', 'cuộc trò chuyện' trong toàn bài: chỉ có đúng câu này, không có câu giới hạn nào. Bằng chứng về tính năng nhớ (ChatGPT Memory, Claude project memory) lấy từ hiểu biết chung; lượt này đã hết hạn mức WebSearch nên không kèm URL, và không bịa URL."
+  }
+]

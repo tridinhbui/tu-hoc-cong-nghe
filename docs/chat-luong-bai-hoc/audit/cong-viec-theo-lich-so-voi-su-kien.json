@@ -1,0 +1,155 @@
+{
+  "slug": "cong-viec-theo-lich-so-voi-su-kien",
+  "id": 198,
+  "unit": "L014-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 50.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Bất biến khi lặp lại, vì nó sẽ chạy chồng lên phần dữ liệu mà lượt trước đã xử lý",
+      "loai": "su-pham",
+      "vi_sao": "Nguyên tắc công việc theo lịch phải bất biến khi lặp lại chỉ xuất hiện ở closing (sections[10].lines[0]) và keyTakeaways; thân bài không dạy nó, cũng không nói vì sao lượt chạy chồng lên nhau (dừng giữa chừng, khoảng quét chồng để không sót).",
+      "nguon": null,
+      "de_xuat": "Thêm một heading + paragraph trong thân bài giải thích lượt chạy chồng và cách làm cho lượt chạy an toàn khi lặp (upsert, khoá theo khoá tự nhiên).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "là cùng một ý và chúng hữu ích",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'nên viết theo nguyên tắc nào' không giới hạn, và lời giải tự nhận hai nhiễu (xử lý gia tăng, ghi mốc lần chạy cuối) là hữu ích - chúng là nguyên tắc thật của batch job (watermark). Người hiểu bài bảo vệ được chúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'nguyên tắc nào không thể thiếu khi lượt chạy có thể bị dừng giữa chừng', hoặc thay hai nhiễu bằng sai lầm thật (vd. 'xoá toàn bộ rồi ghi lại trong mỗi lượt là đủ an toàn').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì hai cơ chế này xử lý được hai loại công việc có yêu cầu về tốc độ phản hồi khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này đúng và khớp với chính summary.formula của bài ('Cần phản hồi ngay → sự kiện. Cần chạy kể cả khi không có gì xảy ra → theo lịch'). Lời giải chỉ bác phương án 'Vì có hai đường…', không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. 'Vì công việc theo lịch xử lý lại toàn bộ sự kiện nên thay được phát lại'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Nhược điểm cố hữu của công việc theo lịch là độ trễ bằng đúng khoảng cách giữa hai lần chạy",
+      "loai": "ky-thuat",
+      "vi_sao": "Khoảng cách giữa hai lần chạy (cộng thời gian xử lý) là độ trễ TỐI ĐA; trung bình là một nửa. Chính chart sections[9] vẽ hai đường x+proc và x/2+proc, nên thân bài, quiz[2].options[0] và keyTakeaways[2] mâu thuẫn với biểu đồ của bài.",
+      "nguon": null,
+      "de_xuat": "Viết 'độ trễ tối đa xấp xỉ khoảng cách giữa hai lần chạy cộng thời gian xử lý'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Đó không phải thừa - đó là cơ chế duy nhất bắt được sự kiện bị mất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mạnh: phát hiện mất sự kiện còn có số thứ tự/khe hở sequence, so đếm phát và nhận, theo dõi độ trễ outbox. Đối chiếu là lưới an toàn phổ quát nhất, không phải duy nhất. Câu này còn lặp nguyên văn ở realWorldExample.description.",
+      "nguon": null,
+      "de_xuat": "Viết 'cơ chế tổng quát nhất, vì nó không phụ thuộc vào chính luồng sự kiện', và xoá bản sao ở realWorldExample.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Và công việc theo lịch cũng phải BẤT BIẾN khi lặp lại.",
+      "loai": "bien-tap",
+      "vi_sao": "'Bất biến' là từ tiếng Việt cho immutable (bài bang-bam-hoat-dong-the-nao dùng 'khoá phải bất biến' theo nghĩa đó); ở đây nó dịch idempotent mà không kèm gốc. Bài cũng không nêu cron/scheduled job, reconciliation bằng tiếng Anh.",
+      "nguon": null,
+      "de_xuat": "Ghi 'idempotent (chạy lại nhiều lần cho cùng kết quả)' ở lần đầu, giữ cron/reconciliation kèm từ Việt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một hệ thống dùng sự kiện làm đường chính vẫn nên có một công việc theo lịch chạy hằng đêm",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample chép nguyên văn sections[7]; lead gần trùng whyItMatters; callout trùng explanation câu mở đầu và diagram. realWorldExample cũng không phải ví dụ thật.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một tình huống cụ thể (vd. đối chiếu thanh toán với cổng thanh toán hằng đêm) và viết lại các trường lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].left.text",
+      "quote": "Một tiến trình, một khoảng thời gian.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có ba đoạn ngắn; không giải thích đối chiếu làm thế nào (so tập nào, khoảng quét chồng, sửa hay chỉ báo), không có mã hay công cụ thật (cron, CronJob, Airflow). Cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code SQL/pseudo đối chiếu đơn đã giao với điểm đã cộng (LEFT JOIN … IS NULL) có caption nêu đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều là đặc điểm thật của đối chiếu nhưng không phải lý do quyết định.",
+      "loai": "quiz",
+      "vi_sao": "Không đúng với từng phương án: 'các sự kiện đến không theo thứ tự' là đặc điểm của luồng sự kiện chứ không phải của đối chiếu. Lời giải gộp ba nhiễu bằng một câu chung thay vì nói vì sao từng cái sai.",
+      "nguon": null,
+      "de_xuat": "Viết lời giải bác từng nhiễu một.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].series[0].expr",
+      "quote": "x+proc",
+      "loai": "bien-tap",
+      "vi_sao": "Biểu đồ là hai đường thẳng y = x + hằng số; nó không cho người học thấy gì ngoài câu caption, và không đối chiếu với sự kiện (độ trễ ~0).",
+      "nguon": null,
+      "de_xuat": "Thêm đường sự kiện để so, hoặc thay bằng flow mô tả lượt đối chiếu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ hai là phát lại toàn bộ",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Xử lý lại tất cả sự kiện của hôm trước là phát lại toàn bộ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức x+proc và x/2+proc hữu hạn ở mọi đầu thanh trượt (x 60–1440, proc 1–60); không có mã chạy được khác."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bang-bam-hoat-dong-the-nao",
+      "noi_dung": "Bài kia dùng 'bất biến' nghĩa là không sửa được (immutable); bài này dùng 'bất biến khi lặp lại' cho idempotent mà không kèm từ gốc."
+    }
+  ],
+  "diem_manh": "Lập luận 'cơ chế kích hoạt bởi sự kiện không tìm được sự kiện thiếu' rõ, và kịch bản điểm thưởng bị thiếu minh hoạ nó cụ thể.",
+  "giong_van": "Ngắn và mạch lạc nhưng mỏng, nhiều chữ IN HOA thay cho giải thích, câu lặp nguyên văn giữa các trường và thuật ngữ idempotent bị dịch thành 'bất biến'."
+}

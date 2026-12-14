@@ -1,0 +1,154 @@
+{
+  "slug": "mau-sai-so-chuan-va-khoang-tin-cay",
+  "id": 1422,
+  "unit": "L056-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].question",
+      "quote": "Định lý giới hạn trung tâm nói gì?",
+      "loai": "quiz",
+      "vi_sao": "Định lý giới hạn trung tâm không được nhắc ở bất kỳ khối nào trong sections; người học gặp nó lần đầu trong quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau sections[3] về phân phối của trung bình mẫu và điều kiện của nó (không chèn trước exercise sections[5]).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Khoảng tin cậy 95% nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Cách hiểu đúng của khoảng tin cậy (tính phủ khi lặp lại quy trình) không được dạy; thân bài chỉ có diagram \"phạm vi hợp lý của sự thật\", gần với cách hiểu sai mà quiz đánh trượt.",
+      "nguon": null,
+      "de_xuat": "Thêm callout về cách đọc khoảng tin cậy và cái bẫy \"95% xác suất tham số nằm trong khoảng\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Cách diễn đạt thứ nhất là cách hiểu Bayes",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; thứ tự quiz bị balanceLessonQuizzes đảo nên \"thứ nhất\" không bảo đảm trỏ đúng phương án.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: \"Cách nói '95% xác suất tham số nằm trong khoảng' là cách hiểu Bayes\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[1].explanation",
+      "quote": "The first wording is the Bayesian reading",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN cũng gọi theo vị trí, và còn thêm \"The second ...\", \"the third ...\"; đồng thời lời giải EN của quiz[0]-[4] dài hơn hẳn và chứa nội dung không có trong bản Việt hiện tại (giải thích từng nhiễu).",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung; đồng bộ lại lời giải EN với bản Việt (hoặc đưa phần thêm về bản Việt).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Đây là lý do thống kê suy diễn hoạt động được ngay cả với số liệu vận hành có đuôi dày như độ trễ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu điều kiện: định lý cần quan sát độc lập và phương sai hữu hạn; với đuôi rất dày (Pareto α ≤ 2) nó không áp dụng, và với đuôi dày vừa thì hội tụ chậm, cần mẫu lớn hơn nhiều. Bài trước (phan-phoi-va-duoi-day-trong-so-lieu) vừa dạy về đuôi dày nên đây là chỗ cần nói giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm \"miễn là phương sai hữu hạn và mẫu đủ lớn - đuôi càng dày càng cần nhiều mẫu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].variables[1].description",
+      "quote": "Khi ước lượng xu hướng trung bình, n thực chất là số chu kỳ độc lập (số tuần), không phải số lần đo",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng cho ước lượng độ trôi (drift) của một chuỗi tích luỹ, hoặc khi biến động giữa các tuần lấn át; nhưng bài áp nó vào cả so sánh mức (độ trễ trung bình, tỷ lệ hoàn tất so với nhóm đối chứng) mà không nêu điều kiện. Trong thử nghiệm A/B ngẫu nhiên theo người dùng, n là số người dùng, nên kết luận \"cần khoảng 36 tuần\" chỉ đúng với phân tích theo tổng hợp tuần.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ hai trường hợp: ước lượng xu hướng/so sánh trước-sau theo tuần (n = số tuần) và thử nghiệm ngẫu nhiên theo người dùng (n = số người dùng).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "Mã khởi đầu tính SE bằng s chia cho n.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài nói thẳng lỗi và hints[0] lặp lại; sửa một chỗ \"s / n\" → \"s / math.sqrt(n)\" mà không phải hiểu gì thêm. Phần đáng giá (khoảng chứa 0 nên chưa kết luận được) không đòi người học quyết định gì.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu chỉ lỗi; cho người học tự viết dòng kết luận hoặc tự tính cỡ mẫu cần để khoảng loại trừ 0.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nghịch lý của việc lấy mẫu dày hơn",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading; công thức (sections[1]) đứng trước mọi heading, còn khoảng tin cậy - nửa tên bài - không có mục riêng.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho phần khoảng tin cậy và cách đọc nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.e.text",
+      "quote": "Sau hai tháng bạn lại đứng ở câu hỏi cũ.",
+      "loai": "bien-tap",
+      "vi_sao": "Từ ba tuần, gấp đôi dữ liệu là thêm ba tuần chứ không phải hai tháng; \"hai tháng\" chỉ khớp nhánh gấp bốn (nút d).",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Ba tuần sau\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Muốn giảm sai số chuẩn xuống còn một nửa, cần bao nhiêu dữ liệu?",
+      "loai": "quiz",
+      "vi_sao": "Cùng một ý (căn bậc hai, gấp bốn dữ liệu) được hỏi ba lần: câu mở đầu, quiz[2] và nút b của kịch bản; bài có exercise Python mà không có câu đọc mã/dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[2] bằng câu dự đoán đầu ra của mã khởi đầu (SE 0.17, khoảng loại trừ 0 - kết luận sai).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy và trượt: SE 0.17, khoảng 0.48 tới 1.14, kết luận sai 'khác 0'."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 0.81 / 0.48 / -0.12 tới 1.75 / chưa đủ để nói khác 0."
+    },
+    {
+      "where": "en:sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Bản EN: starter trượt, solution in đúng expectedOutput tiếng Anh."
+    },
+    {
+      "where": "realWorldExample.description",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 6/√3 = 3,46; 2 ± 1,96×3,46 = −4,8 tới 8,8; n cần ≈ (1,96×6/2)² = 34,6 → 'khoảng 36' chấp nhận được. practicePrompt: 20/√10 = 6,32, t ≈ 0,63."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đoạn nghịch lý lấy mẫu dày hơn giải thích được cơ chế (tín hiệu mỗi kỳ co nhanh hơn nhiễu) và mọi con số minh hoạ đều tính lại khớp.",
+  "giong_van": "Giọng thẳng, có hình ảnh (\"ý kiến được trang điểm\"), nhưng thân bài mỏng nên CLT và cách đọc khoảng tin cậy chỉ xuất hiện ở quiz."
+}

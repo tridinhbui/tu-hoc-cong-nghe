@@ -1,0 +1,127 @@
+{
+  "slug": "doi-nen-tang-noi-bo",
+  "id": 107,
+  "unit": "L003-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].starter",
+      "quote": "for k in (4, 10):",
+      "loai": "ma",
+      "vi_sao": "Đầu ra được chấm không chạm tới bội số của NANG_LUC: sửa sai kinh điển `return thu_tu // NANG_LUC + 1` (làm tròn lên bằng cách cộng 1) in đúng từng ký tự expectedOutput (đã chạy: 2, 4, 4), dù nó cho đội thứ 3 chờ 2 tuần thay vì 1 - đúng cái lỗi mà gợi ý 1 ('Yêu cầu thứ 3 xong trong tuần 1') cảnh báo. Người học làm sai vẫn được báo là đúng.",
+      "nguon": null,
+      "de_xuat": "In thêm một bội số của 3, ví dụ `for k in (3, 4, 10):` và thêm dòng 'Đội thứ 3 chờ 1 tuần' vào expectedOutput; khi đó starter (1) vẫn trượt ở k=4 và bản `//+1` trượt ở k=3.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì các đội mới thành lập luôn phải dùng nền tảng theo quy định",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu là một trường hợp riêng của chính đáp án đúng (sử dụng do bắt buộc): người hiểu bài có thể bảo vệ rằng quy định bắt buộc đội mới cũng là lý do tỷ lệ cao không chứng minh chất lượng. Chỉ chữ 'luôn' và 'đội mới' làm nó sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm khác hẳn về cơ chế, ví dụ 'Vì tỷ lệ cao thường do các đội lớn dùng nhiều hơn các đội nhỏ'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Điểm khác biệt của nền tảng nội bộ là khách hàng bị buộc phải mua.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tổng quát hoá: chính bài dạy rằng nền tảng tốt là nền tảng được chọn tự nguyện, nên 'bị buộc' là một kiểu quản trị chứ không phải đặc điểm định nghĩa. Bài cũng không nói khi nào bắt buộc là chính đáng (bảo mật, tuân thủ, chi phí) - thiếu giới hạn của luận điểm 'được chọn, không phải được áp'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Nền tảng nội bộ thường được áp bằng quy định...' và thêm một câu về những chỗ bắt buộc là hợp lý và cách giữ tín hiệu ở đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].right.text",
+      "quote": "Nền tảng cung cấp thư viện, khuôn mẫu, đường mặc định tốt.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế tự phục vụ chỉ được nêu, không giải thích: không có ví dụ cụ thể một 'đường mặc định' trông thế nào (mẫu dự án dựng sẵn pipeline, log, cấp quyền) và vì sao nó gỡ được trần năng lực. Phần lớn chiều sâu nằm ở bài tập và biểu đồ về hàng đợi, còn nửa giải pháp thì mỏng.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn cụ thể về một mẫu dịch vụ sẵn: đội mới chạy một lệnh và nhận gì, đội nền tảng làm gì thay vì xử lý yêu cầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Đo thời gian một đội mới dựng được dịch vụ đầu tiên - đó là chỉ số trải nghiệm khách hàng của bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cả thân bài chỉ có một heading ('Sản phẩm có khách hàng nội bộ'), và khối comparison đứng liền khối list không có đoạn nối (luật hình dạng 1). Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần hàng đợi/tự phục vụ và phần đo lường, và một câu nối giữa comparison và list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].left.text",
+      "quote": "năng lực một đội trở thành trần của cả tổ chức",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu lặp ở comparison, tiêu đề bài tập, tiêu đề biểu đồ và quiz[1].explanation ('năng lực của đội ấy trở thành trần của cả tổ chức'); ý 'lựa chọn tự nguyện, không phải tỷ lệ' lặp ở explanation, diagram, keyTakeaways, summary và closing mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ câu ở một chỗ; ở quiz và closing viết lại để thêm hệ quả mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao tỷ lệ sử dụng cao không chứng minh nền tảng tốt?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (bài tập Python làm tròn lên) nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra, ví dụ 'với NANG_LUC = 3, đội thứ 6 chờ mấy tuần?'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu dự đoán đầu ra của tuan_cho cho một bội số của NANG_LUC, với nhiễu là kết quả của `//` và `// + 1`.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba đáp án còn lại đều đo hoạt động của chính đội nền tảng.",
+      "loai": "dap-an",
+      "vi_sao": "'Tỷ lệ các đội trong công ty đã đăng ký sử dụng' đo mức chấp nhận chứ không đo hoạt động của đội nền tảng; lý do nó sai là lý do của quiz[0] (có thể do bắt buộc).",
+      "nguon": null,
+      "de_xuat": "Viết: 'Số tính năng và số yêu cầu đo việc của đội nền tảng; tỷ lệ đăng ký có thể chỉ phản ánh quy định.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong đợi: in 1, 3, 3 thay vì 2, 4, 4."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput."
+    },
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Sửa sai `thu_tu // NANG_LUC + 1` cũng in đúng expectedOutput - bài tập không phân biệt được."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập và biểu đồ ceil(x/cap) biến luận điểm 'hàng đợi là trần năng lực' thành con số người học tự thấy.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài chỉ một heading và nhiều câu chủ chốt lặp lại ở bốn năm trường."
+}

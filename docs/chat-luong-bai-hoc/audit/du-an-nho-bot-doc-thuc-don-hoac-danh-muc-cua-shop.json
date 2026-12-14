@@ -1,0 +1,131 @@
+{
+  "slug": "du-an-nho-bot-doc-thuc-don-hoac-danh-muc-cua-shop",
+  "id": 2609,
+  "unit": "L142-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "chỗ nào bot sai là chỗ tài liệu cần sửa",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc chẩn đoán duy nhất của bài quy mọi lỗi của bot về tài liệu, trong khi lỗi còn đến từ việc bot lấy nhầm đoạn/đọc sai một tài liệu đúng, hoặc từ chỉ dẫn (prompt). Chính practicePrompt của bài cho thấy hậu quả: tài liệu đã ghi đúng 'có hạt điều' mà lời giải vẫn bảo 'cần cả sửa tài liệu'. Người học làm theo sẽ đi sửa một tài liệu không sai và bỏ qua nguyên nhân thật. Cùng thông điệp lặp ở keyTakeaways[3], flow steps[4].detail, diagram[3].",
+      "nguon": null,
+      "de_xuat": "Dạy phân loại nguyên nhân khi chấm: (a) tài liệu thiếu/sai → sửa tài liệu; (b) tài liệu đúng mà bot đọc sai → sửa chỉ dẫn, tách bảng gọn hơn, yêu cầu trích dòng; (c) câu ngoài phạm vi mà bot bịa → sửa quy tắc. Thêm một paragraph sau flow (sections[4]), tức sau khối thực hành đầu là không cần.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "nên cần cả sửa tài liệu và có bước người xác nhận",
+      "loai": "dap-an",
+      "vi_sao": "Đề bài nói tài liệu ghi 'có hạt điều' và bot vẫn trả lời 'không' — tài liệu không có gì để sửa; lỗi nằm ở việc bot đọc. Lời giải mâu thuẫn với chính tiền đề của câu (phương án đúng thì nói đúng: 'Sửa để bot nói thành phần theo tài liệu').",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Tài liệu đã đúng, nên lỗi nằm ở cách bot đọc: siết chỉ dẫn (trả lời theo đúng dòng, trích dòng) và thêm bước mời nhân viên xác nhận với câu dị ứng.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bước 1: dựng bảng danh mục",
+      "loai": "su-pham",
+      "vi_sao": "Đây là heading duy nhất của bài, đánh số 'Bước 1' nhưng không có Bước 2..5; các bước còn lại chỉ nằm trong flow. Đọc riêng heading không ra dàn ý; phần soạn câu thử, chấm và sửa không có mục riêng. Khối feynman (trực giác chính) lại nằm trong phần gập 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho từng bước, vd. 'Câu bẫy mới lộ chuyện bịa', 'Chấm theo dòng thật, không theo cảm giác', 'Lỗi ở đâu thì sửa ở đó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Đúng, thiếu, sai hoặc bịa.",
+      "loai": "su-pham",
+      "vi_sao": "Bốn nhãn chấm là công cụ trung tâm của dự án nhưng không được định nghĩa: 'sai' khác 'bịa' ở đâu, 'thiếu' là thiếu thông tin trong tài liệu hay câu trả lời thiếu ý. quiz[3] còn gộp 2 'thiếu' + 1 'bịa' thành '3 câu sai', làm lẫn chính các nhãn này.",
+      "nguon": null,
+      "de_xuat": "Thêm bảng nhỏ định nghĩa bốn nhãn kèm một ví dụ mỗi nhãn và việc cần sửa tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thiếu cột nào thì bot không có dữ liệu trả lời câu hỏi về cột đó.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao bot bịa khi thiếu dữ liệu (mô hình lấp chỗ trống bằng kiến thức chung) chỉ được nêu, không giải thích; cũng không nói vì sao cần 'bảng chữ' thay vì ảnh chụp thực đơn, hay vì sao cột 'còn hàng' trong tài liệu tĩnh nhanh lỗi thời (dù realWorldExample cho thấy đúng lỗi đó).",
+      "nguon": null,
+      "de_xuat": "Một paragraph giải thích: bot trả lời từ đoạn được đưa vào; khi không có đoạn phù hợp nó vẫn sinh câu nghe hợp lý; dữ liệu thay đổi theo ngày (còn hàng) cần ngày cập nhật hoặc không đưa vào bot.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì câu hỏi này dài hơn các câu hỏi khác",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu gần như vô nghĩa, bị loại ngay (cùng loại: quiz[0].options[2] 'Để tăng số câu hỏi cho đủ mười cho đẹp', quiz[4].options[0] 'Vì bot không biết chữ 'đậu phộng' trong tiếng Việt'), biến câu bốn phương án thành câu hai phương án (AGENTS.md luật 3–4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì tài liệu đã ghi thành phần nên bot chỉ cần trả lời đúng theo tài liệu là đủ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "20 món → 10 câu thử (có 2 câu bẫy) → chấm → sửa tài liệu → hỏi lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một chuỗi '20 món, 10 câu, có câu bẫy, sửa tài liệu, hỏi lại' và danh sách cột 'tên, giá, cỡ, thành phần, còn hàng' xuất hiện gần nguyên văn ở subtitle, whyItMatters, lead, diagram, flow, paragraph, quiz[1], keyTakeaways, application, closing — các trường không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ chuỗi một lần ở flow; cho closing/keyTakeaways thêm góc nhìn (vd. bộ 10 câu là bộ hồi quy dùng lại sau mỗi lần cập nhật giá).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "bot không học lại từ câu bạn hỏi",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng về trọng số mô hình, nhưng trong cùng một cuộc hội thoại các câu hỏi và câu trả lời trước nằm trong ngữ cảnh và có thể ảnh hưởng câu sau; một số công cụ còn có tính năng ghi nhớ. Bài cũng không dặn chạy mỗi câu thử trong phiên mới, nên kết quả chấm có thể lệch.",
+      "nguon": null,
+      "de_xuat": "Nói 'bot không tự sửa tài liệu từ câu bạn hỏi' và thêm vào flow: hỏi mỗi câu thử ở một cuộc trò chuyện mới.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Sửa để bot nói thành phần theo tài liệu và mời nhân viên xác nhận với dị ứng",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 76 ký tự, gấp ba phương án ngắn nhất 'Bỏ qua vì 80% là khá tốt' (24) — mẹo chọn phương án dài nhất trả lời được câu này (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài các nhiễu bằng chính lập luận sai của chúng, vd. 'Bỏ qua vì 8/10 câu đúng đã cao hơn mức nhân viên mới thường đạt'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Thành phần dị ứng có thể ảnh hưởng sức khoẻ, nên tài liệu có thể thiếu sót",
+      "loai": "bien-tap",
+      "vi_sao": "Quan hệ nhân quả 'nên' bị đặt sai: việc ảnh hưởng sức khoẻ không làm tài liệu thiếu sót; ý đúng là 'tài liệu có thể thiếu sót, mà sai thì ảnh hưởng sức khoẻ'.",
+      "nguon": null,
+      "de_xuat": "'Tài liệu có thể thiếu sót (nước sốt pha sẵn, khay nướng chung), và sai ở câu dị ứng thì ảnh hưởng sức khoẻ khách.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "lib/lessons-data/du-an-nho-bot-doc-thuc-don-hoac-danh-muc-cua-shop.json", "ket_qua": "khop", "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi. Đã kiểm JSON hợp lệ bằng python3 -m json.tool, đồ thị scenario (s1→bad_trust/s2, s2→good/bad_static, không ngõ cụt, không vòng) và độ dài phương án mọi câu."},
+    {"where": "sections[7] aiLab.responses[0].text", "ket_qua": "chi-doc", "ghi_chu": "Câu trả lời mẫu tuân quy tắc 'dưới 40 chữ' (đoạn chính 15 và 23 từ), giá minh hoạ nhất quán giữa ba phản hồi."}
+  ],
+  "cau_can_tra_nguon": [
+    "bot không học lại từ câu bạn hỏi — các công cụ chatbot phổ biến ở 2026-11 có tính năng ghi nhớ giữa các phiên hay không, và có ảnh hưởng kết quả thử không"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Dự án gắn chặt với việc thật của chủ shop, có câu bẫy về món không tồn tại, aiLab cho thấy ba mức câu trả lời và scenario dị ứng có hậu quả cụ thể.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ quán trà sữa gần gũi; nhưng chỉ có một heading dạng nhãn 'Bước 1' và cùng một chuỗi ý lặp ở gần mười trường."
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "bien-tap-du-an-nho-mau-email-noi-bo-mot-trang",
+  "id": 2204,
+  "unit": "L102-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].segments[4].text",
+      "quote": "Báo cáo gửi về hộp thư chung của phòng.",
+      "loai": "dap-an",
+      "vi_sao": "Task chỉ cho ba thông tin: nhắc phòng Kinh doanh nộp báo cáo tháng, hạn chưa quyết, người nhận là các trưởng nhóm. Nơi nộp 'hộp thư chung của phòng' không có trong nội dung đưa vào, tức là AI tự thêm - đúng loại câu task bảo đánh dấu. Nhưng đoạn này không có trường error, nên người học hiểu bài đánh dấu nó sẽ nhận nhãn 'Đoạn này đúng' (spotFalse trong AiLabBlock.tsx; vẫn qua nhờ ngưỡng falseFlags <= 1 nhưng phản hồi nói sai).",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm 'nộp về hộp thư chung của phòng' vào task, hoặc gắn error cho đoạn này ('Bạn chưa nói nộp ở đâu; AI tự chọn nơi nhận').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết khung bốn mục: cách mở, ý chính, việc cần làm, hạn chót.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước lặp gần nguyên flow sections[4], diagram, keyTakeaways và summary.formula; cùng cấu trúc lặp y hệt bài trước (bien-tap-viet-lai-cung-y-cho-tung-doi-tuong).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng chính 'mẫu một trang' thành phẩm (khung + 3 dòng dặn + ví dụ) để người học có sản phẩm của dự án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 4 - Lưu mẫu một trang và cập nhật khi gặp lỗi mới.",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[9]) đứng liền closing (sections[10]) không có paragraph nối: vi phạm luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Chèn paragraph nối hoặc bỏ list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao cần mẫu thay vì viết mới mỗi lần",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất cho cả bài dự án; flow, aiLab, comparison, callout, scenario không có heading dẫn, nên không đọc ra được dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề như 'Mẫu chỉ đúng sau khi chạy với việc thật' và 'Mỗi lỗi lặp lại thành một dòng dặn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Khung, dòng dặn và một ví dụ hay nhất trên cùng một trang để lần sau dán lại.",
+      "loai": "su-pham",
+      "vi_sao": "Bài là 'dự án nhỏ' nhưng không cho thấy thành phẩm: không có mẫu một trang hoàn chỉnh (khung bốn mục kèm các dòng dặn) để người học đối chiếu với bản của mình; ứng dụng chỉ mô tả bằng lời.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối (không đứng trước khối thực hành) trình bày nguyên văn một mẫu một trang đã thử, có ba dòng dặn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[5].options[0]",
+      "quote": "Mỗi ngày một lần, để mẫu luôn được làm mới",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, gần mức vô nghĩa; cùng câu còn 'Khi có mẫu mới nổi tiếng trên mạng thì thay ngay', và quiz[1] có 'Vì công ty yêu cầu thử mẫu ít nhất hai lần mới được dùng' - không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Mỗi khi AI viết một câu không ưng, thêm ngay một dòng dặn' (dặn theo lỗi lẻ, không theo lỗi lặp).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Dòng dặn trong mẫu sửa nguyên nhân, nên mọi lần sau đều được hưởng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá chắc: dòng dặn trong prompt giảm khả năng AI viết lời chào dài nhưng không bảo đảm mọi lần sau; bài không nói giới hạn này (vẫn phải đọc lại mỗi email).",
+      "nguon": null,
+      "de_xuat": "Viết 'giảm lỗi cho mọi lần sau, dù vẫn cần đọc lại'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Mẫu email đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh khuôn bánh của subtitle nằm trong feynman, bị gập ở cuối trang nên đa số người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu khuôn bánh vào lead.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toan-bai",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; tệp JSON qua python3 -m json.tool; đã lần từng nhánh scenario (không ngõ cụt, không vòng)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bien-tap-viet-lai-cung-y-cho-tung-doi-tuong",
+      "noi_dung": "Bài này dạy AI tự đặt hạn chót là lỗi phải chặn, trong khi câu trả lời đạt của aiLab bài trước tự thêm hạn 'trước 17 giờ thứ Tư' không có trong lời nhờ."
+    }
+  ],
+  "diem_manh": "Vòng thử-ghi lỗi-thêm dòng dặn được cụ thể hoá bằng lỗi thật (câu sáo 'rất mong nhận được sự hợp tác', tự đặt hạn) và scenario có nhánh nhân sự nhạy cảm gắn với callout.",
+  "giong_van": "Tiếng Việt gọn và tự nhiên, nhưng bài dùng lại nguyên khuôn khối của bài trước (một heading, flow rồi list trùng flow rồi closing), nên đọc như mục lục hơn là một dự án có thành phẩm."
+}

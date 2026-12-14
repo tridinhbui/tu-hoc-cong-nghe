@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tim-thong-tin-thua-trong-mot-bao-cao-loi",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc cả 9 block trong sections (lead, feynman, list 'Năm thứ thường thiếu', aiLab, callout, scenario, flow, closing): không block nào nói chuyện chọn bản báo nào xử lý trước khi có nhiều bản; nguyên tắc chỉ xuất hiện ở keyTakeaways[3] 'Ưu tiên bản báo làm lại được ngay.' và quiz[4]. Phần thứ hai của lời buộc cũng đúng: quy tắc được phát biểu như nguyên tắc chung về thứ tự xử lý, trong khi phân loại ưu tiên thông thường dựa trên mức ảnh hưởng và độ khẩn; độ rõ chỉ quyết định bản nào bắt đầu sửa được ngay. Tuy vậy lỗi bị thổi phồng ở mức High: trong khung câu hỏi không phương án nào nhắc mức ảnh hưởng, ba nhiễu (nhiều chữ 'gấp', dài nhất, đến đầu tiên) đều là thước đo sai rõ ràng, nên không có đáp án đúng thứ hai và người hiểu bài vẫn chọn đúng. Thiệt hại là một nguyên tắc chưa được dạy và hơi đơn giản hoá, không phải một câu chấm sai người học.",
+    "bang_chung": "sections[0..8] không có từ 'ưu tiên'; chỉ keyTakeaways[3] và quiz[4].explanation ('Bản làm lại được cho phép bắt đầu sửa ngay') nêu nguyên tắc; quiz[1].explanation chính bài thừa nhận số người mong sửa 'chỉ ảnh hưởng độ ưu tiên', tức độ ưu tiên do yếu tố khác quyết định."
+  },
+  {
+    "slug": "dan-thong-bao-loi-cho-ai-can-kem-nhung-gi",
+    "where": "openingOptions[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đề nói đoạn lỗi có 'dòng chứa địa chỉ email của một khách hàng' và không nêu thông tin nhạy cảm nào khác. Phương án 3 'Thay email khách bằng chỗ trống như [EMAIL], giữ nguyên các dòng còn lại' trùng đúng cách bài dạy: explanation ('thay bằng nhãn như [EMAIL KHÁCH]'), keyTakeaways[1] ('Thay chữ nhạy cảm bằng nhãn như [EMAIL], đừng xoá trắng'), flow bước 'Thay bằng nhãn', quiz[1] và practicePrompt. Phương án được khoá (index 2) 'Xoá hoặc thay phần nhạy cảm' còn cho phép xoá, điều keyTakeaways[1] và quiz[1] nói là kém hơn. Vậy có hai phương án đúng, và phương án bị chấm sai lại khớp bài hơn. Chữ 'chỗ trống' trong phương án 3 không đủ để coi là sai vì nó đi kèm chính nhãn [EMAIL]. Hạ xuống Medium vì đây là câu mở đầu (hình thành), không phải quiz chấm điểm nuôi avg_quiz_score; nhưng người đã biết cách làm vẫn bị báo sai rồi được đọc lời giải nói đúng điều họ chọn.",
+    "bang_chung": "correctOption=2; openingOptions[3] chứa '[EMAIL]'; keyTakeaways[1]: 'Thay chữ nhạy cảm bằng nhãn như [EMAIL], đừng xoá trắng.'"
+  }
+]

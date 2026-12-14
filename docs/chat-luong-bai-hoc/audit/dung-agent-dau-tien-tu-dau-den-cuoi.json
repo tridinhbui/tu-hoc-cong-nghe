@@ -1,0 +1,102 @@
+{
+  "slug": "dung-agent-dau-tien-tu-dau-den-cuoi",
+  "id": 1782,
+  "unit": "L074-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Mỗi lần gọi mô hình là độc lập - nó không nhớ gì từ lần trước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với API phi trạng thái kiểu chat completions/messages, nhưng một số API nhà cung cấp giữ trạng thái hội thoại phía máy chủ (chuỗi phản hồi nối bằng id trước đó), nên với chúng nhiễu 'chỉ gửi câu hỏi cuối cùng là đủ' lại đúng. Bài tự nhận 'không gắn với thư viện nào', nên cần nói giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: 'Với API phi trạng thái (phổ biến nhất), mô hình không nhớ...; API có trạng thái thì máy chủ nhà cung cấp giữ lịch sử hộ bạn, nhưng chi phí vẫn tính trên toàn bộ ngữ cảnh.'",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Ai thực sự chạy công cụ trong một agent?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra/tìm lỗi, chẳng hạn chuyện bỏ lượt tro_ly thì API báo lỗi gì.",
+      "nguon": null,
+      "de_xuat": "Thêm câu có mã trong rào: vòng lặp chỉ append kết quả công cụ mà không append lượt trợ lý - in ra gì? (đáp án: dòng Lỗi API).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].segments[0].text",
+      "quote": "Bước 1: viết lời dặn hệ thống",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một khái niệm system prompt mang hai tên tự chế trong một bài ('câu lệnh hệ thống' ở thân bài/quiz, 'lời dặn hệ thống' ở aiLab), không lần nào kèm từ gốc; các bài khác trong kho dùng 'system prompt' (vd. cau-truc-mot-loi-goi-llm).",
+      "nguon": null,
+      "de_xuat": "Thống nhất 'system prompt' (kèm 'lời dặn hệ thống' ở lần đầu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bộ khung năm bước",
+      "loai": "su-pham",
+      "vi_sao": "Một heading-nhãn duy nhất; thân bài hiển thị chỉ là list năm bước, một đoạn, một callout, rồi exercise. Vì sao phải gắn id, vì sao lịch sử phải gửi lại (đang chỉ có trong quiz[2]) chưa được giải thích trong thân bài; feynman và aiLab nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Tách thành hai heading-mệnh đề (vd. 'Mô hình chỉ viết giấy yêu cầu, mã của bạn đi làm' → 'Mô hình không nhớ, nên lịch sử phải đi theo mỗi vòng') với đoạn giải thích; sửa trong các khối sẵn có trước exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "theo đúng thứ tự bạn sẽ gõ mã",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead dùng cùng cụm 'theo đúng thứ tự bạn sẽ gõ mã'; ý 'vòng lặp chỉ vài chục dòng, phần tốn công là prompt và mô tả' lặp ở sections[4], aiLab segment cuối và realWorldExample.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (vd. điều người mới hay nhầm: vòng lặp nằm trong mã của bạn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Đây là điều kiện dừng tự nhiên: mô hình đã có đủ thông tin và trả lời.",
+      "loai": "ky-thuat",
+      "vi_sao": "Coi mọi câu trả lời không kèm yêu cầu công cụ là xong; thực tế API còn báo lý do dừng, và một câu trả lời bị cắt vì chạm giới hạn token cũng không có lời gọi công cụ.",
+      "nguon": null,
+      "de_xuat": "Thêm một mệnh đề: kiểm cả lý do dừng mà API trả về.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Gọi goi_1 Đà Lạt năm lần rồi 'Hết 5 bước', trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput. Thử bản chỉ append kết quả công cụ: in 'Lỗi API', nên không qua được nếu bỏ lượt trợ lý."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Mỗi lần gọi mô hình là độc lập - nó không nhớ gì từ lần trước. — Các API có trạng thái của nhà cung cấp (giữ lịch sử phía máy chủ) ở 2026-11 có làm câu này cần điều kiện không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập mô phỏng đúng giao thức tool use (lượt trợ lý trước, kết quả mang cùng id) nên chỉ qua được khi hiểu vì sao lịch sử phải đầy đủ.",
+  "giong_van": "Ví von quản lý - chuyên gia phòng kín rõ và đúng cơ chế; câu ngắn, nhưng system prompt mang hai tên tự chế và thân bài chỉ một heading."
+}

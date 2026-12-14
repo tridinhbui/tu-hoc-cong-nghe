@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "tra-loi-ung-vien-hoi-luong-va-che-do",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Lời khuyên đúng, mọi khoá đáp án khớp lời giải, có tình huống và bài luyện sát việc thật; nhưng cơ chế vì sao AI tự điền con số/chế độ chỉ được nêu trong một paragraph duy nhất, bài chỉ có một heading, list cuối chép lại flow rồi nối thẳng closing, và ý 'mỗi con số là lời công ty nói' lặp ở lead, explanation, keyTakeaways, quiz."
+  }
+]

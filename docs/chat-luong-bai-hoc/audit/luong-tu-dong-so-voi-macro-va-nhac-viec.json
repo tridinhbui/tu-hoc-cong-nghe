@@ -1,0 +1,122 @@
+{
+  "slug": "luong-tu-dong-so-voi-macro-va-nhac-viec",
+  "id": 2461,
+  "unit": "L128-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Lời nhắc kèm ghi chú các bước thường đã đủ dùng và rẻ hơn luồng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi chấm tiêu chí tần suất/chi phí dựng và bảo trì ('việc làm ba lần mỗi năm'), nhưng thân bài không dạy tiêu chí này: heading, paragraph và cây quyết định chỉ có 'quên hay thao tác', 'chạy ở đâu', 'ai dùng'. Ý 'việc hiếm làm chỉ cần lời nhắc' chỉ có trong keyTakeaways và summary.commonMistake; quiz[0].explanation cũng dựa vào nó ('Việc một phút làm tay thường không đáng dựng gì cả').",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một đoạn về phép so sánh số lần lặp × thời gian tiết kiệm với công dựng và bảo trì, kèm một ví dụ số, trước khi hỏi trong quiz.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Email về, tệp mới trong thư mục, đơn mới gửi tới: đây là chỗ luồng tự động chạy khi bạn không có mặt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài phân loại luồng = chạy theo sự kiện, nhắc việc = theo giờ, nhưng luồng cũng có kích hoạt theo lịch và kích hoạt bấm tay (bài giai-phau-mot-workflow-tu-dong dạy 'trình kích hoạt theo lịch'). Không báo trước giới hạn của cách phân loại, nên người học dễ nghĩ việc định kỳ không thể là luồng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: luồng có thể chạy theo sự kiện, theo lịch hoặc khi bấm; điều phân biệt nó với macro là chạy trên máy chủ, không cần máy bạn mở.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Macro chạy khi bạn mở và bấm, hợp với việc riêng của bạn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối và thiếu giới hạn: macro VBA có thể tự chạy khi mở tệp (Workbook_Open); ngược lại VBA không chạy trong Excel trên trình duyệt, cần tệp .xlsm, và macro trong tệp tải từ Internet bị Office chặn mặc định. Bài không nói giới hạn nào, trong khi đó chính là lý do macro 'gắn với máy một người'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ macro chạy trong ứng dụng Excel trên máy, nêu hai giới hạn thực tế (không chạy trên Excel web, bị chặn khi tệp đến từ Internet).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Trước khi dựng bất cứ thứ gì, hỏi hai câu.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn nói 'hai câu hỏi' và heading là 'Hai câu hỏi phân loại', nhưng khối flow ngay sau là 'Cây quyết định ba bước' với câu đầu 'Vấn đề là quên hay là thao tác?' không nằm trong hai câu; hai cách tổ chức chồng lên nhau. Heading là nhãn, và thân bài chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một khung (ba câu hỏi theo thứ tự) và đặt heading dạng mệnh đề cho từng phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Chị chọn lời nhắc cho việc thứ nhất, macro trong tệp cho việc thứ hai vì chỉ chị dùng tệp đó, và luồng tự động cho việc thứ ba",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bộ ba việc (nhắc/định dạng bảng chấm công/lưu báo giá từ email) lặp lại ở realWorldExample, quiz[3], scenario và aiLab; ví dụ thực tế không thêm góc nhìn nào, quiz[3] chấm lại đúng cái người học vừa đọc.",
+      "nguon": null,
+      "de_xuat": "Đổi realWorldExample sang một ca khó hơn (việc vừa cần nhắc vừa cần luồng, hoặc macro phải chuyển thành luồng khi nhóm cùng dùng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Macro trong chính tệp đó",
+      "loai": "quiz",
+      "vi_sao": "Việc 'đổi màu ô theo mẫu' mỗi tuần thường làm được bằng định dạng có điều kiện hoặc mẫu bảng có sẵn, tức công cụ nhỏ hơn macro theo đúng nguyên tắc bài dạy; đáp án vẫn hợp lý nhất trong bốn phương án nhưng ví dụ chọn chưa khéo. Đáp án 24 ký tự cũng là phương án ngắn nhất rõ rệt (43–51).",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ sang thao tác nhiều bước (sắp xếp, tách sheet, đổi định dạng hàng loạt) và cân độ dài phương án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Thuê người viết phần mềm riêng cho công ty",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa cho việc 'nhớ gửi báo cáo'; tương tự quiz[4].options[3] 'Chưa đủ, phải dựng thêm hai luồng nữa dự phòng'. Câu bốn lựa chọn thành hai–ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Một luồng tự gửi email nhắc chính bạn mỗi thứ Sáu' (làm được nhưng nặng hơn cần).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 4 - Việc nào cần luồng thì hỏi CNTT trước khi dựng.",
+      "loai": "bien-tap",
+      "vi_sao": "list và closing là hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1); bốn bước lặp lại application và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Gộp list vào application hoặc thêm một đoạn nối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã python/js/sql/bash. Đã kiểm đồ thị scenario bằng script: mọi next đều tồn tại, không nút nào cụt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "giai-phau-mot-workflow-tu-dong",
+      "noi_dung": "Bài đó dạy workflow có 'trình kích hoạt theo lịch' (8 giờ sáng); bài này đặt việc theo giờ cho nhắc việc và luồng chỉ cho sự kiện bên ngoài, không nói luồng cũng chạy theo lịch được."
+    }
+  ],
+  "diem_manh": "Ẩn dụ báo thức / máy pha cà phê / máy giặt hẹn giờ và câu 'chọn công cụ nhỏ nhất đủ làm việc' cho người học một khung chọn dễ nhớ.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng bài chỉ có một heading dạng nhãn và cùng một ví dụ ba việc bị kể lại ở bốn chỗ."
+}

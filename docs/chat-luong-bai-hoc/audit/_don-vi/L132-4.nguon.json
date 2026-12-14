@@ -1,0 +1,25 @@
+{
+  "unit": "L132-4",
+  "claims": [
+    {
+      "slug": "du-an-nho-mau-nhat-ky-va-phieu-duyet",
+      "where": "quiz[2].explanation",
+      "quote": "Nó không nhằm chống quy trình mới hay tạo cớ từ chối, và AI không học từ ghi chú riêng của bạn.",
+      "claim": "AI không học từ ghi chú riêng của người dùng.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/8590148-memory-faq",
+          "trich": "Saved memories và chat history: ChatGPT ghi nhớ chi tiết từ các cuộc trò chuyện trước"
+        },
+        {
+          "url": "https://anthropic.com/news/updates-to-our-consumer-terms",
+          "trich": "Chat và phiên code mới có thể dùng để huấn luyện mô hình, trừ khi tắt"
+        }
+      ],
+      "de_xuat": "Bỏ vế khẳng định tuyệt đối. Ví dụ: 'Nó không nhằm chống quy trình mới, tạo cớ từ chối, hay để gửi cho AI học. (Lưu ý: nếu bạn dán ghi chú vào một trợ lý AI đang bật ghi nhớ hoặc cho phép dùng dữ liệu để huấn luyện, nội dung đó có thể được lưu lại - hãy kiểm tra cài đặt quyền riêng tư.)'",
+      "ghi_chu": "Ghi chú chỉ nằm ở máy hay giấy của người học thì đúng là không AI nào học được. Nhưng câu được viết như một sự thật chung. Vào 2026-11, ChatGPT có bộ nhớ (saved memories, reference chat history), còn Claude bản tiêu dùng dùng chat để huấn luyện theo mặc định từ đợt đổi điều khoản 2025, trừ khi người dùng tắt. Nên nội dung đã dán vào trợ lý có thể được ghi nhớ hoặc đưa vào huấn luyện. Đây là phần lời giải đáp, không ảnh hưởng đáp án đúng (index 3). Rủi ro: người học tưởng dán ghi chú nhạy cảm vào AI là an toàn. Chưa xác nhận mặc định huấn luyện hiện hành của OpenAI vì trang hướng dẫn về huấn luyện không trả về nội dung."
+    }
+  ]
+}

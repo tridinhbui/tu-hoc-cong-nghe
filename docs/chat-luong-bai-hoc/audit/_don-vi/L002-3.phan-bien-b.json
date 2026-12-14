@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "kiem-thu-chung-minh-ma-lam-dung",
+    "where": "quiz[3].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi về 'bài kiểm thử hồi quy' (một ca kiểm, đối tượng), và chính bài định nghĩa nó tường minh trong conceptTable 'Ba tầng kiểm thử': 'Tái hiện đúng một lỗi đã từng xảy ra, để nó không quay lại lần nữa' - trùng nguyên văn đáp án được khoá (options[2]); flow 'Giữ bài kiểm lại' cũng gọi ca (5,'Dat') giữ lại là 'bài kiểm hồi quy'. Phương án nhiễu nói 'chạy lại toàn bộ CHƯƠNG TRÌNH sau mỗi lần sửa', không phải 'chạy lại các bài kiểm cũ'. Nghĩa chuẩn (ISTQB, theo hiểu biết của tôi, không tra lại được vì hết lượt tìm web) là chạy lại kiểm thử sau thay đổi để tìm lỗi ở vùng không đổi - một HOẠT ĐỘNG, và nó chạy lại phép kiểm (thường chọn lọc), không phải 'chạy lại toàn bộ chương trình'. Nên nhiễu chỉ gần đúng một cách lỏng lẻo, không đúng tương đương với đáp án khoá. Lời buộc mâu thuẫn chéo bài cũng bị đọc quá: kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh hỏi 'Bước cuối nên là gì?' và khoá 'Chạy lại toàn bộ phép thử cũ của file', giải thích '(kiểm hồi quy)' - nói về hoạt động chạy lại bộ phép thử cũ, không định nghĩa 'bài kiểm hồi quy' là chạy lại toàn bộ chương trình. Hai bài nhất quán: bài kiểm hồi quy là ca giữ lại, kiểm hồi quy là chạy lại bộ ca. Còn lại một rủi ro nhỏ có thật: từ 'hồi quy' có hai nghĩa phổ biến (ca chống lỗi tái phát / hoạt động chạy lại sau thay đổi) và phương án nhiễu chạm vào nghĩa thứ hai, nên có thể làm sắc lại chữ (vd. 'chạy lại toàn bộ chương trình bằng tay xem còn chạy không') - mức Low, không phải High.",
+    "bang_chung": "lib/lessons-data/kiem-thu-chung-minh-ma-lam-dung.json: conceptTable 'Kiểm thử hồi quy' def 'Tái hiện đúng một lỗi đã từng xảy ra, để nó không quay lại lần nữa' = quiz[3].options[2] (correct: 2); flow 'Giữ bài kiểm lại' ... 'đó là bài kiểm hồi quy'. lib/lessons-data/kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh.json: câu 'Bước cuối nên là gì?' khoá 'Chạy lại toàn bộ phép thử cũ của file', explanation 'chạy lại cả bộ phép thử cũ (kiểm hồi quy)'. Không tra được nguồn web (hết hạn mức WebSearch), nên không trích URL."
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "theo-doi-he-thong-bat-dong-bo",
+    "where": "quiz[2].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi: vì sao bảng hàng đợi xanh không có nghĩa mọi việc ổn. Chính bài dạy đúng ý của phương án nhiễu này: sections[5] nói chỉ số tổng hợp không trả lời được câu hỏi về một trường hợp, và explanation của câu này viết 'không có tồn đọng bất thường ở tổng thể', tức là cái tổng che đi một loại việc đang kẹt. Người hiểu bài bảo vệ được phương án 2 và bị chấm sai. Cách bác bỏ duy nhất là chữ 'tính trung bình': tồn đọng, tỷ lệ lỗi, thông lượng là tổng/tỷ lệ chứ không hẳn là trung bình. Đó là chỗ bắt bẻ câu chữ, không phải một quan niệm sai mà bài dạy người học tránh. Phương án 0 vẫn khớp bài hơn (cụ thể hơn), nên tôi hạ xuống Medium: có hai đáp án bảo vệ được, chứ đáp án được chấm không sai.",
+    "bang_chung": "sections[5]: 'Các chỉ số tổng hợp về hàng đợi cần thiết nhưng chúng không trả lời được câu hỏi về một trường hợp.' quiz[2].explanation: 'không có tồn đọng bất thường ở tổng thể, và một loại việc không được làm'. quiz[1].explanation nhắc lại: chỉ số tổng hợp 'không trả lời được câu hỏi về một trường hợp'."
+  },
+  {
+    "slug": "theo-doi-he-thong-bat-dong-bo",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Với mẫu thử lại kiểu giao lại tin (nack/visibility timeout rồi người tiêu thụ nhận lại), thời gian xử lý đo ở người tiêu thụ là theo từng lần thử. Lần thành công cuối cùng không gồm thời gian của các lần thất bại trước, cũng không gồm khoảng backoff. Đo từ lúc gửi tới lúc xong (tong = xong - gui, như trong exercise sections[10]) thì gồm hết. Vậy phương án 3 là một lý do có thật để đo đầu-cuối. Bài không nhắc gì tới thử lại, nên người học không dựa vào bài để loại được nó. Có hai điểm để bác bỏ một phần. (1) Chữ tuyệt đối 'hoàn toàn... tất cả' sai khi việc thử lại nằm trong chính handler: khi đó thời gian xử lý có tính các lần thử. (2) Khoảng backoff khi giao lại tin thực chất là thời gian nằm trong hàng, nên đáp án được chấm (thời gian chờ) phần nào đã gồm nó. Vì vậy đây là phương án nhiễu mơ hồ, đúng trong trường hợp phổ biến chứ không đúng mọi nơi. Nó vẫn đáng sửa, nhưng là Medium chứ không phải High.",
+    "bang_chung": "Tính trên mẫu giao lại: lần 1 gửi t=0, nhận t=1, lỗi t=2; backoff 30s; lần 2 nhận t=32, xong t=33. Thời gian xử lý theo lần thử = 33-32 = 1s; đầu-cuối = 33-0 = 33s. Thời gian xử lý bỏ qua lần thất bại (1s) và backoff (30s). Bài: không section nào có chữ 'thử lại'/'retry' (đã đọc cả 14 section)."
+  }
+]

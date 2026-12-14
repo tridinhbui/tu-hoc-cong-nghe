@@ -1,0 +1,102 @@
+{
+  "slug": "freelancer-hoi-khach-cu-xin-loi-gioi-thieu",
+  "id": 2231,
+  "unit": "L105-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].responses[1].text",
+      "quote": "(Dài, cứng, và hứa ưu đãi mà bạn chưa quyết.)",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi requires đều tốt, nên phản hồi này hiện cho mọi tổ hợp 'goal tốt' mà voice hoặc exit chưa tốt. Người chọn giọng ngắn, thân nhưng chọn sai phần quyền từ chối vẫn bị nói là tin 'dài, cứng'; người chọn đúng 'Nói rõ khách có thể bỏ qua' nhưng sai giọng vẫn bị nói là đã 'hứa ưu đãi'. Phản hồi mô tả sai lựa chọn của người học ở khối thực hành duy nhất hiện ra.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi riêng cho requires [goal, voice] (tin ngắn nhưng hứa ưu đãi) và [goal, exit] (đúng quyền từ chối nhưng dài, cứng) trước phản hồi [goal].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Nhờ AI viết lại thành 'tuyệt vời, vượt mọi mong đợi vì cách đó có vẻ nhanh hơn'",
+      "loai": "bien-tap",
+      "vi_sao": "Đuôi đệm 'vì cách đó có vẻ nhanh hơn' bị chèn vào bên trong câu trích, nên phương án đọc như thể lời đánh giá viết lại chứa cụm đó; câu vô nghĩa và tự lộ là nhiễu.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Nhờ AI viết lại thành 'tuyệt vời, vượt mọi mong đợi' để đoạn đánh giá nổi bật hơn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Chỉ đăng lời khen dài dòng cũng dễ dẫn tới việc tự viết lời.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bác nhiễu D bằng một lập luận yếu; không đăng một đánh giá nhạt là lựa chọn hợp lệ, nên người hiểu bài có thể bảo vệ một phần của D. Lời giải nên nói vì sao hỏi thêm tốt hơn là bỏ đi (mất một khách có thật).",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu D thành sai lầm rõ hơn, hoặc sửa lời giải: bỏ đánh giá thì mất một lời thật trong khi một câu hỏi mở có thể có được chi tiết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Chọn một khách vừa hài lòng.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại các bước của flow sections[4] và diagram, rồi đứng liền closing: hai khối liệt kê liền nhau, một ý xuất hiện ba lần (diagram, flow, list).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph thêm góc nhìn mới (ví dụ xử lý khi khách im lặng không trả lời), hoặc bỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: ngại xin nên không xin",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; phần cấu trúc tin nhắn, chuyện tên/ẩn danh và chuyện đánh giá có thưởng không có heading, nên heading không tạo mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho các phần: 'Một tin ba phần: cảm ơn, xin nhỏ, cho phép từ chối', 'Đồng ý viết không phải là đồng ý đăng tên'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một tin nhắn có ba phần là đủ: cảm ơn thật, một yêu cầu nhỏ, và cho phép khách nói không.",
+      "loai": "su-pham",
+      "vi_sao": "Vì sao yêu cầu nhỏ và quyền từ chối làm khách dễ nhận lời chỉ được nêu, không giải thích; bài không đưa một tin nhắn mẫu của chính người học trước khi vào aiLab (mẫu chỉ có trong responses).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích chi phí trả lời của khách và một ví dụ tin nhắn trước/sau khi làm mềm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Xin lời giới thiệu từ khách cũ một cách không gượng",
+      "loai": "bien-tap",
+      "vi_sao": "'Lời giới thiệu' trong tiếng Việt thường hiểu là giới thiệu khách mới (referral), trong khi bài dạy xin lời đánh giá (testimonial); slug và tiêu đề lệch với thân bài.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề thành 'Xin lời đánh giá từ khách cũ...' (giữ slug).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Đánh giá có thưởng có thể vi phạm quy định của nền tảng đăng tải — kiểm quy định hiện hành (2026-11) của các nền tảng người học hay đăng (Google, Facebook, Behance, các sàn freelance) và quy định về đánh giá có thưởng nếu có."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Nguyên tắc 'lời đánh giá là của khách' được giữ nhất quán qua câu mở đầu, quiz, practicePrompt, scenario và có tình huống khó thật (khách bảo bạn viết hộ).",
+  "giong_van": "Giọng thân thiện, ví dụ tin nhắn mẫu nghe như người thật nói; trừ một phương án quiz bị chèn đuôi đệm vô nghĩa."
+}

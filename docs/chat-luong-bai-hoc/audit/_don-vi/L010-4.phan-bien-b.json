@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tong-on-chang-hieu-nang",
+    "where": "sections[8].lines[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: lib/track-stages.ts xếp Chặng 8 (ngày 161–180) ngay sau Chặng 7 với tên 'Độ tin cậy và quản trị sự cố', và bài 161 do-tin-cay-do-bang-gi hỏi về độ tin cậy. Câu nối 'cách hệ thống được xây để nhiều người cùng làm việc trên đó' khớp với Chặng 5 'Quy mô và nhiều đội' của cùng track, tức là câu nối bị chép nhầm từ chặng khác. Tuy vậy đây là câu chuyển tiếp ở khối closing, không chấm điểm và không dạy sai kiến thức hiệu năng, nên High là thổi phồng; Medium hợp lý hơn.",
+    "bang_chung": "lib/track-stages.ts dòng 1048-1050: label 'Chặng 8', name 'Độ tin cậy và quản trị sự cố', days [161,180]; dòng ~1007-1008: 'Chặng 5' name 'Quy mô và nhiều đội'. lessons-data/do-tin-cay-do-bang-gi.json id 161: 'Máy chủ chạy suốt tháng không sập lần nào. Hệ thống có đáng tin không?'"
+  },
+  {
+    "slug": "tong-on-chang-hieu-nang",
+    "where": "quiz[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần lõi đúng: ngoài mảng quiz, bài không hề nhắc hàng đợi, thời gian chờ, từ chối, giới hạn, quá tải, áp lực ngược hay thông lượng (đếm = 0), nên câu hỏi kiểm đúng nội dung bài 154 ap-luc-nguoc mà thân bài tổng ôn không ôn lại. Nhưng lời buộc phóng đại hai chỗ: (1) 'bỏ trọn nửa sau' là sai, vì thân bài có ôn gộp lô (bài 151), tranh chấp (153) và điểm dừng (158), đều thuộc nửa 151–160; chỉ mảng quá tải/kiểm thử tải (154–155) bị bỏ. (2) Đây là bài tổng ôn của chặng, người học đi đúng lộ trình đã học bài 154 nên câu hỏi trả lời được và đáp án khớp bài gốc; khoảng trống nằm ở độ phủ của thân bài chứ không phải câu hỏi chấm sai. Mức Low.",
+    "bang_chung": "python: bỏ key 'quiz', đếm trong phần còn lại: 'hàng đợi' 0, 'thời gian chờ' 0, 'từ chối' 0, 'giới hạn' 0, 'quá tải' 0, 'áp lực' 0, 'thông lượng' 0. Thân bài có 'gộp lô', 'giảm tranh chấp', bước 'Dừng'. track-stages.ts: phần 2 Chặng 7 'Thông lượng, quá tải và điểm dừng' days [151,160]; 154 = 'Áp lực ngược: nói không thay vì gục ngã'."
+  }
+]

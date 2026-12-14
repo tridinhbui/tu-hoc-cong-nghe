@@ -1,0 +1,45 @@
+{
+  "unit": "L016-1",
+  "claims": [
+    {
+      "slug": "trinh-duyet-khac-nhau-va-ky-vong-thuc-te",
+      "where": "quiz[2].options[1] (phương án nhiễu; correct = 3)",
+      "quote": "Vì trình duyệt không cho phép trang web đọc tên và phiên bản của nó nữa",
+      "claim": "Phương án nhiễu cho rằng trình duyệt không còn cho trang đọc tên và phiên bản; bài chấm phương án này là sai.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developer.chrome.com/docs/privacy-security/user-agent-client-hints",
+          "trich": "returns the browser brand, significant / major version, platform"
+        }
+      ],
+      "de_xuat": "Không cần sửa. Nội dung phương án sai về thực tế (Chrome rút gọn UA vẫn giữ tên và phiên bản chính, navigator.userAgentData.brands trả mặc định), và bài đã chấm đúng là phương án sai. Đây là một hiểu lầm có thật của người học nên hợp lệ theo quy tắc 3.",
+      "ghi_chu": "Ở 2026-11: UA rút gọn của Chrome vẫn có dạng 'Chrome/93.0.0.0' (giữ phiên bản chính, các số phụ về 0); UA-CH low-entropy trả brand + major version + platform + mobile mà không cần xin; chỉ phiên bản đầy đủ, model, kiến trúc cần getHighEntropyValues(). Vì vậy câu 'không cho đọc tên và phiên bản nữa' là sai, đúng như bài chấm. Lời giải (UA không đáng tin vì các trình duyệt giả làm nhau) vẫn đúng."
+    },
+    {
+      "slug": "trinh-duyet-khac-nhau-va-ky-vong-thuc-te",
+      "where": "quiz[3].options[0] (đáp án đúng, correct = 0); liên quan keyTakeaways[3], sections[8].text",
+      "quote": "Vì chế độ giả lập chỉ đổi kích thước, không tái hiện được cảm ứng, hiệu năng và phông chữ thật",
+      "claim": "Device Mode chỉ đổi kích thước, không tái hiện được cảm ứng, hiệu năng và phông chữ thật.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://developer.chrome.com/docs/devtools/device-mode",
+          "trich": "a first-order approximation of how your page looks and feels"
+        },
+        {
+          "url": "https://developer.chrome.com/docs/devtools/device-mode",
+          "trich": "throttles your CPU so that it is 4 times slower than normal"
+        },
+        {
+          "url": "https://developer.chrome.com/docs/devtools/device-mode",
+          "trich": "whether the page fires touch or click events"
+        }
+      ],
+      "de_xuat": "Sửa con số trong đáp án, giữ nguyên chỗ đặt key: ví dụ 'Vì giả lập chạy trên máy tính, chỉ mô phỏng gần đúng cảm ứng, hiệu năng và phông chữ' (cùng dải độ dài với các phương án nhiễu). Cũng nên sửa keyTakeaways[3] hoặc thêm một câu vào sections[8] rằng DevTools có giả lập sự kiện chạm và giới hạn CPU, nhưng giới hạn đó tính theo máy của bạn nên vẫn chỉ là xấp xỉ.",
+      "ghi_chu": "Ý chính đúng: tài liệu chính thức gọi Device Mode là xấp xỉ bậc một, code không thật sự chạy trên di động, và khuyên thử trên thiết bị thật. Nhưng vế 'chỉ đổi kích thước' là quá tay: Device Mode có giả lập sự kiện touch (loại thiết bị Mobile), giới hạn CPU 4x/6x và mạng, và đổi cả UA/DPR. Gọn hơn thì: nó mô phỏng cảm ứng và hiệu năng chứ không tái hiện chúng (ngón tay thật, vùng chạm, máy yếu thật). Phần phông chữ không có trong tài liệu Device Mode nhưng hợp lý, vì trang hiển thị bằng phông chữ của máy tính. sections[8].text ('chạy trên máy tính của bạn với chuột của bạn') thì đúng."
+    }
+  ]
+}

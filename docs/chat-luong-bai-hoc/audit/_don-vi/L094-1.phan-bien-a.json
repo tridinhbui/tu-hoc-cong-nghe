@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "viet-lai-tin-dang-nha-tu-anh-chup",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là cả 9 khối sections (lead, feynman, heading, paragraph, flow, aiLab, comparison, callout, scenario, closing) không có chữ nào về khuôn mặt, biển số, quyền riêng tư hay người lọt vào ảnh; ý này chỉ xuất hiện ở keyTakeaways[4] (một câu mệnh lệnh, không lý do) và ở explanation của chính câu quiz. Tuy vậy mức High bị thổi phồng: keyTakeaways[4] vẫn được render trong khối 'keyTakeaways' đầy đủ của LessonPageClient (dòng 542-548), nên bài có nêu quy tắc; và câu hỏi giải được bằng lẽ thường vì ba distractor đều là thái độ phớt lờ người khác dễ loại. Đây là lỗ hổng phủ nội dung (quiz hỏi điều thân bài không dạy), không phải sai kiến thức hay khoá sai.",
+    "bang_chung": "grep 'khuôn mặt|biển số|riêng tư|hàng xóm' trong lib/lessons-data/viet-lai-tin-dang-nha-tu-anh-chup.json chỉ trúng quiz[4].question, quiz[4].explanation và keyTakeaways[4] ('Che khuôn mặt và biển số xe của người khác trong ảnh.'); không trúng sections nào. components/LessonPageClient.tsx:542-548 render toàn bộ lesson.keyTakeaways (dòng 446 chỉ slice(0,3) nên mục [4] không có ở thẻ tóm tắt đầu)."
+  },
+  {
+    "slug": "soat-loi-mo-ta-tin-dang-ai-viet",
+    "where": "sections[4].segments[2].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần sự kiện của lời buộc đúng: task chỉ ghi 'hướng Tây Nam', không nói phòng khách quay hướng nào; câu 'buổi chiều ánh sáng tràn vào phòng khách' là suy diễn thêm (phòng khách + 'tràn vào'), trong khi flow bước 2 của chính bài bảo gạch chân câu có 'hướng' và bước 3 bảo tìm căn cứ cho từng câu. Đoạn này không có trường error nên ai bấm vào sẽ nhận nhãn spotFalse = 'Đoạn này đúng', tức bài khẳng định một câu không có căn cứ là đúng. Nhưng 'khoá đáp án phạt người áp dụng đúng bài' bị thổi phồng: SpotErrorLab cho đạt khi falseFlags <= 1, nên bấm đoạn này cùng ba lỗi thật vẫn Đạt. Ngoài ra ý 'buổi chiều có nắng' có căn cứ vật lý (ở Việt Nam mặt trời buổi chiều ở phía tây, nhà hướng Tây Nam nhận nắng chiều), nên đây là suy diễn hợp lý một nửa chứ không phải câu bịa như 'view sông'. Rủi ro thật: người học bấm cả đoạn này lẫn đoạn 'thuận tiện cho gia đình có con nhỏ' (cũng là suy diễn) sẽ có 2 false flag và bị Chưa đạt. Lỗi có thật nhưng nhẹ: nhãn mâu thuẫn với luật của bài, không chặn đạt trong trường hợp chỉ bấm một đoạn mơ hồ.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx: 'const ok = caught === errorIdx.length && falseFlags <= 1;' và nhánh không lỗi mà được bấm gán label c.spotFalse; lib/i18n/dictionaries/sections/lesson-block-practice.ts:29 spotFalse: 'Đoạn này đúng'. Task: 'hướng Tây Nam, cách trung tâm 9 km, gần một trường tiểu học' - không có 'phòng khách'. 3 lỗi thật (segments 1,3,5) + bấm segment 2 => caught=3, falseFlags=1 => Đạt; thêm segment 4 => falseFlags=2 => Chưa đạt."
+  }
+]

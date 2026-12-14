@@ -1,0 +1,116 @@
+{
+  "slug": "ma-cau-truc-earnout",
+  "id": 1338,
+  "unit": "L043-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Đội mới tự xử lý ba sự cố liên tiếp mà không cần gọi người của đội cũ",
+      "loai": "su-pham",
+      "vi_sao": "Mốc này chỉ tiến khi có sự cố xảy ra. Một dịch vụ ổn định có thể không có ba sự cố trong nhiều tháng, nên mốc đạt rất chậm hoặc không bao giờ đạt - bài không nêu giới hạn này của chính mốc nó đề xuất, trong khi đây là chỗ người áp dụng sẽ vấp đầu tiên.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu sau list: với dịch vụ ít sự cố, bù bằng diễn tập có chủ đích (game day, sự cố giả lập) hoặc đặt mốc theo số ca trực đã tự xử lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Đội cũ ở lại để trả lời chứ không làm thay, kể cả lúc hai giờ sáng",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc được nêu tuyệt đối, không có ngưỡng leo thang cho sự cố nghiêm trọng kéo dài ảnh hưởng người dùng. Trong vận hành thật thường có giới hạn thời gian rồi mới cho người cũ cầm lái; vì bài không nói, phương án nhiễu quiz[2].options[3] 'Tuỳ mức độ nghiêm trọng...' là thứ một người làm vận hành có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout sections[6] một câu về ngưỡng: đội mới cầm lái trong một khoảng thời gian định trước, quá ngưỡng thì người cũ hướng dẫn qua tay đội mới chứ không tự gõ; hoặc viết lại quiz[2].options[3] thành một sai lầm rõ hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "Mã khởi đầu đang đếm tổng số lần tự xử lý, và một lần gọi nhờ không làm bộ đếm quay về không.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài nói thẳng lỗi và cách sửa, hint thứ hai nói luôn dòng cần thêm, nên bài tập chỉ còn là chép. Ngoài ra đổi '== 3' thành '== 6' trong starter cũng in đúng expectedOutput (đã chạy), tức qua được mà không hiểu 'liên tiếp'. Quiz không có câu đọc mã nào dù bài có khối python.",
+      "nguon": null,
+      "de_xuat": "Bỏ nửa sau câu task, để người học tự tìm vì sao in ra sự cố thứ 4; đổi dữ liệu để mốc đạt ở vị trí mà bộ đếm tích luỹ không thể trùng; thêm một câu quiz 'đoạn mã khởi đầu in ra gì'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[1]",
+      "quote": "Đội cũ ở lại để trả lời, không phải để làm thay - đó là cả thoả thuận.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng keyTakeaways[1]; closing.lines[0] cũng gần trùng keyTakeaways[0]; câu 'đo cái đội mới làm được chứ không đo cái đội cũ đã nói' lặp ở sections[5] và sections[11].nodes.b. Closing chép lại ý thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc mới (ví dụ: mốc cũng là cách đội cũ được phép rời đi đúng hạn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.b.text",
+      "quote": "còn đội mới cần hai mươi",
+      "loai": "bien-tap",
+      "vi_sao": "Callout sections[6] nói đội mới mất bốn mươi phút cho cùng tình huống; scenario nói hai mươi. Hai con số cho cùng một ví dụ trong một bài.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số ở cả hai chỗ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[1].options[1]",
+      "quote": "As a good sign that the transfer",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN của phương án bị cụt giữa câu (bản Việt: 'dấu hiệu tốt cho thấy quá trình chuyển giao kiến thức đã diễn ra thành công'). Một phương án cụt ngữ pháp bị loại ngay khi nhìn.",
+      "nguon": null,
+      "de_xuat": "Dịch đủ câu: 'As a good sign that the knowledge transfer has succeeded'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "slug",
+      "quote": "ma-cau-truc-earnout",
+      "loai": "bien-tap",
+      "vi_sao": "Slug còn từ bài tài chính cũ (cấu trúc earnout M&A), không khớp nội dung bàn giao hệ thống; người học thấy trên URL.",
+      "nguon": null,
+      "de_xuat": "Ghi vào tồn đọng; đổi slug là việc riêng vì slug là khoá dữ liệu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Đạt mốc vào sự cố thứ 4 - 03-21' - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 'Đạt mốc vào sự cố thứ 8 - 04-25'. Starter đổi '== 3' thành '== 6' cũng in đúng chuỗi này."
+    },
+    {
+      "where": "en:sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter EN trượt, solution EN khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lập luận 'thời gian chỉ đo thời gian' và điều khoản 'ở lại nhưng không làm thay' được dẫn bằng một ví dụ cụ thể (3 phút vs 40 phút) và scenario đi đúng hai bước của nó.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng một người giải thích cho đồng nghiệp; heading là mệnh đề nhưng thân bài mỏng và ý chính lặp ở closing/keyTakeaways."
+}

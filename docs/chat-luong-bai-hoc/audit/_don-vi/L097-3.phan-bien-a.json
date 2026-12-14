@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "khong-dua-chung-tu-that-vao-cong-cu-ai-ben-ngoai",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections không có đoạn riêng về quy trình sau khi lỡ dán, nhưng bài vẫn dạy đủ để trả lời và bác từng phương án sai. (1) keyTakeaways[4] 'Lỡ dán thì báo sớm; đừng trông vào câu lệnh hãy quên' được hiển thị toàn bộ trên trang (components/LessonPageClient.tsx, khối Key Takeaways ở dòng ~542), nó không bị giấu. (2) Hai phương án 'hãy quên' và 'xoá cuộc trò chuyện là dữ liệu mất hẳn' bị chính thân bài bác: aiLab nói mỗi công cụ có chính sách lưu dữ liệu riêng, comparison ghi 'Khó thu hồi khi đã gửi', closing ghi 'không thu hồi được'. (3) Phương án đúng 'báo người phụ trách' khớp với oneLiner của khối feynman ('điều chưa chắc thì hỏi người phụ trách') và với kết thúc bad_paste ('phải báo cáo và giải trình'). Phương án 'im lặng' bị loại ngay. Câu hỏi không chấm điểm kiến thức ngoài bài. Lỗ hổng duy nhất là thiếu một đoạn trong thân bài giải thích vì sao xoá cuộc trò chuyện chưa đủ. Đó là chỗ nên viết thêm, không phải lỗi mức High.",
+    "bang_chung": "lessons-data JSON: keyTakeaways[4]='Lỡ dán thì báo sớm; đừng trông vào câu lệnh hãy quên'; sections comparison.right: 'Khó thu hồi khi đã gửi'; closing: 'Ba giây để dán, nhưng không thu hồi được'; feynman.oneLiner: 'điều chưa chắc thì hỏi người phụ trách'; LessonPageClient.tsx:542 render lesson.keyTakeaways.map(...)"
+  },
+  {
+    "slug": "ke-hoach-cai-tien-mot-quy-trinh-mua-hang-nho",
+    "where": "quiz[4].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi về PHẠM VI thử ('thử thay đổi trên phạm vi nào'), không hỏi thiết kế nào cho kết luận nhân quả chặt nhất. Chia ngẫu nhiên một nửa số đề nghị của cả công ty nghĩa là để 50% khối lượng, tức mọi nhóm và mọi người duyệt, chịu thay đổi khi chưa biết thay đổi đó có tốt không. Điều này đi ngược đúng nguyên tắc 'thử nhỏ, sai thì ít người bị ảnh hưởng' mà bài dạy (comparison: 'Nhiều người phải đổi thói quen cùng lúc'). Lý do explanation đưa ra ('nhiều người phải đổi cách làm khi chưa biết có tốt không') là lý do về rủi ro phạm vi, và đó chính là tiêu chí câu hỏi đang hỏi, không phải chuyện vận hành lạc đề. Thêm nữa, chia ngẫu nhiên từng đề nghị trong cùng một người duyệt dễ làm hai cách làm lẫn vào nhau (một người duyệt xử lý song song hai quy trình), nên trong bối cảnh này nó không chắc chặt hơn. Phương án đúng vẫn có nhóm đối chứng ('giữ cách cũ cho phần còn lại'). Đúng là explanation có thể nói rõ hơn rằng ngẫu nhiên hoá là ý hay khi đã mở rộng, nhưng phương án đúng không sai và không có hai đáp án đều đúng.",
+    "bang_chung": "quiz[4].question: 'Bạn nên thử thay đổi trên phạm vi nào trong hai tuần?'; explanation: 'Nhóm nhỏ ... sai thì ít người bị ảnh hưởng, và phần giữ cách cũ là mốc đối chứng'; summary.keyIdea: 'thử trên nhóm nhỏ trong hai tuần rồi mới mở rộng'"
+  }
+]

@@ -1,0 +1,140 @@
+{
+  "slug": "nguoi-dung-va-quyen-truy-cap-tep",
+  "id": 267,
+  "unit": "L022-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 65.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "sudo che được triệu chứng nhưng khiến kịch bản chạy với toàn quyền một cách không cần thiết",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai: tệp không có bit x nào thì kể cả root cũng không exec được (kernel chỉ cho root quyền thực thi khi ít nhất một bit x được bật), và sudo ./chay.sh báo 'command not found' / từ chối chứ không chạy. Lời giải dạy mô hình sai 'sudo vượt qua mọi thứ', đúng ở bài mà mục tiêu là sửa phản xạ sudo.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'sudo cũng không cứu được: thiếu bit x thì kể cả root cũng không chạy được tệp - lỗi nằm ở quyền chứ không ở người chạy.' Đây còn là điểm dạy tốt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "tài khoản không bị bất kỳ luật quyền nào chặn lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: root vẫn bị chặn exec tệp không có bit x nào, bị SIP chặn sửa /System trên macOS (bài nói rõ là gồm macOS), bị cờ immutable chặn. Cùng gốc với lỗi ở practicePrompt.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'tài khoản bỏ qua gần như mọi kiểm tra quyền đọc/ghi thông thường'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].right.text",
+      "quote": "w là tạo hoặc xoá được tệp trong đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu điều kiện: tạo/xoá tệp trong thư mục cần cả w lẫn x trên thư mục đó; và với thư mục có sticky bit như /tmp, có w vẫn không xoá được tệp của người khác. Callout sections[7] lặp lại khẳng định 'cần quyền w trên thư mục' không điều kiện.",
+      "nguon": null,
+      "de_xuat": "Thêm 'cần w và x' và một câu về /tmp (sticky bit) như giới hạn của quy tắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].text",
+      "quote": "thêm quyền bằng chmod, đổi chủ bằng chown",
+      "loai": "ky-thuat",
+      "vi_sao": "Bỏ qua điều kiện quyết định: chỉ chủ sở hữu (hoặc root) mới chmod được, và đổi chủ sang người khác bằng chown cần root. Trong đúng tình huống bài nêu (thư mục do sudo tạo, thuộc root), người học chmod sẽ lại nhận permission denied; cách sửa thực tế là sudo chown -R tên-bạn thư-mục - một lần sudo có chủ đích.",
+      "nguon": null,
+      "de_xuat": "Nói rõ chmod chỉ chạy được trên tệp của mình, và chỉ cách sửa thư mục bị root chiếm bằng sudo chown.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].hints[1]",
+      "quote": "Chiều ngược lại: với mỗi chữ số d, kiểm d & 4, d & 2, d & 1.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập thực hành đầu tiên (khối người học thấy) đòi JavaScript với vòng lặp, slice, destructuring và phép AND bit, trong khi Chặng 1 đi trước chặng lập trình (Chặng 3). Kỹ năng bài dạy là đổi rwx↔số, nhưng rào cản là cú pháp JS chưa học.",
+      "nguon": null,
+      "de_xuat": "Đổi thành dạng không lập trình (sim chmod, hoặc bảng đổi rwx↔số), hoặc cho sẵn khung mã và chỉ để trống biểu thức trọng số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[15].lines[1]",
+      "quote": "Bài cuối của chặng quay lại chính bạn",
+      "loai": "su-pham",
+      "vi_sao": "Bài 7 (muc-tieu-hoc-va-cach-do-tien-bo) không phải bài cuối Chặng 1: track-stages.ts xếp thêm Bài 8 (tu-dong-hoa-thoi-quen-hoc) và Bài 9 (chong-quen-giu-lai-thu-da-hoc) sau nó.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Bài sau quay lại chính bạn: ...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "permission denied là thông báo lỗi phổ biến thứ hai với người mới, sau lỗi thiếu tệp.",
+      "loai": "nguon",
+      "vi_sao": "Xếp hạng tần suất nêu như sự kiện, không nguồn; lead còn nâng lên 'gặp nhiều hơn mọi thứ khác cộng lại'.",
+      "nguon": null,
+      "de_xuat": "Bỏ con số thứ hạng hoặc nói mềm ('một trong hai lỗi người mới gặp nhiều nhất').",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Đây là hệ quả trực tiếp và rất hay gặp của thói quen thêm sudo cho tới khi lệnh chạy được.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'thêm sudo cho tới khi chạy → tệp thuộc root' lặp gần nguyên câu ở whyItMatters, lead, explanation, sections[9], sections[10], quiz[4].explanation, keyTakeaways và summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Giữ cơ chế ở sections[9]-[10]; các trường khác nên thêm góc nhìn (vd. cách gỡ: sudo chown -R).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].code",
+      "quote": "-rw-r--r-- 1 an an   812 Sep 28 ghi-chu.md",
+      "loai": "bien-tap",
+      "vi_sao": "Đầu ra ls -l thiếu cột giờ (thật là 'Sep 28 10:15' hoặc 'Sep 28  2025'), lệch với thứ người học sẽ thấy trên máy; caption chỉ tả lại mã, không nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Thêm cột giờ; caption nói điều cần đọc (cột 1, 3, 4).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[13] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng như mong đợi: starter in 211/320/211/333 và sangChu trả lại số - trượt expectedOutput."
+    },
+    {
+      "where": "sections[13] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng bốn dòng expectedOutput, kể cả hai cảnh báo."
+    },
+    {
+      "where": "sections[12] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "bash; cú pháp chmod 600, chmod u+x, chown user:group đúng. Không chạy sudo."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "permission denied là thông báo lỗi phổ biến thứ hai với người mới, sau lỗi thiếu tệp. — có số liệu nào về thứ hạng này không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu và chuỗi lập luận sudo → tệp thuộc root → permission denied lần sau giải thích một lỗi thật bằng cơ chế, và phần quyền trên thư mục (r không x) dạy đúng chỗ hay nhầm.",
+  "giong_van": "Giọng giải thích tự nhiên, heading thành mạch; nhưng câu 'thêm sudo cho tới khi chạy' lặp tám lần và vài khẳng định tuyệt đối ('không bị bất kỳ luật quyền nào') thiếu điều kiện."
+}

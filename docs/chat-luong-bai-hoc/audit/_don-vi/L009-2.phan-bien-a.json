@@ -1,0 +1,66 @@
+[
+ {
+  "slug": "tran-cua-viec-toi-uu",
+  "where": "sections[7].nodes.compute.text",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "High",
+  "ly_do": "Lỗi số học có thật: 30% của 2 giây là 0,6 giây, nhanh gấp mười còn 0,06 giây, tổng còn 1,46 giây, tức giảm 27%. Con số 1,73 giây và 'chưa tới mười bốn phần trăm' đến từ việc lấy 0,27 (tỷ lệ) trừ thẳng vào 2 giây. Nó còn mâu thuẫn với chính bài tập ở sections[5], nơi công thức ty_trong*(1-1/gap) cho 0,3*0,9 = 27%. Kết cục 'bad' vẫn có thể bào chữa vì tính toán không phải mục lớn nhất, nhưng lý do 'phần nhỏ' và các con số thì sai. Hạ xuống High vì scenario không chấm điểm.",
+  "bang_chung": "python3: compute x10 total: 1.46, giam %: 27.0; lesson 1.73 = 2 - 0.3*0.9; 0.27/2 = 0.135; query->0 total: 1.6"
+ },
+ {
+  "slug": "tran-cua-viec-toi-uu",
+  "where": "sections[7].nodes.oldmap.text",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Theo số liệu của chính kịch bản, danh sách cũ xếp theo tỷ trọng là chờ dịch vụ ngoài (1,0 s), tính toán (0,6 s), truy vấn (0,4 s). Sau khi làm xong mục một (tổng ≈1,2 s), mục kế tiếp của danh sách cũ là tính toán, đúng là mục lớn nhất bây giờ (50%), tức trùng với nút 'remeasure'. Câu 'làm việc với mục thứ ba theo danh sách cũ' không suy ra được. Bài học 'đo lại' vẫn đúng về nguyên tắc, nhưng ví dụ cụ thể này không minh hoạ được nó. Mức Medium vì đây là scenario không chấm điểm.",
+  "bang_chung": "python3: after external e=0.2, shares q,c,e: 0.333 0.5 0.167; old list: external 1.0, compute 0.6, query 0.4"
+ },
+ {
+  "slug": "chi-phi-that-cua-mot-thao-tac",
+  "where": "sections[2].title",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "High",
+  "ly_do": "Chính bảng của bài cho các tỷ số liền kề là: bộ nhớ đệm→bộ nhớ chính ~20 lần (def ghi 'khoảng hai chục lần'), bộ nhớ chính→SSD ~500-1000 lần, SSD (vài chục µs)→mạng trong trung tâm dữ liệu (vài trăm µs) ~10 lần. Các số chuẩn kiểu Dean/Norvig cũng ra SSD→RTT trong trung tâm dữ liệu chỉ ~3-30 lần. 'Mỗi bậc khoảng một nghìn lần' sai với hai trong ba bước, và còn lặp lại ở explanation, keyTakeaways[0], summary.formula. Thứ tự các bậc thì vẫn đúng, nên xếp High chứ không Critical.",
+  "bang_chung": "python3 (trung điểm của bảng): ram/cache 20.0, ssd/ram 500, net/ssd 10.0; Dean: net/ssd 3.3-31"
+ },
+ {
+  "slug": "chi-phi-that-cua-mot-thao-tac",
+  "where": "quiz[0].options[1]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "High",
+  "ly_do": "Câu quiz có chấm điểm khoá vào khẳng định sai ở mục 3. Theo chính số liệu của bài, khoảng cách liền kề là ~20, ~500-1000 và ~10 lần, nên không phương án nào đúng gọn gàng. 'Khoảng một trăm lần trở lên' còn bao trùm luôn khoảng một nghìn lần, tức hai phương án chồng lên nhau. Người hiểu số liệu thật có thể bị chấm sai. Tôi không đồng ý rằng 'mười lần' sát hơn ở mọi trường hợp, nhưng đáp án khoá thì không đứng được.",
+  "bang_chung": "Cùng phép tính: tỷ số 20 / 500 / 10; trung bình hình học ≈ (20*500*10)^(1/3) ≈ 46"
+ },
+ {
+  "slug": "chi-phi-that-cua-mot-thao-tac",
+  "where": "quiz[4].options[1]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Vế 'khoảng cách tương đối vẫn giữ nguyên' sai về sự thật. Độ trễ DRAM gần như đứng yên trong khi CPU và bộ nhớ đệm nhanh lên (bức tường bộ nhớ, Hennessy & Patterson), còn SSD thu hẹp khoảng cách với đĩa quay hàng trăm lần, điều chính bài thừa nhận ('Nhanh hơn đĩa quay rất nhiều'). Explanation viết đúng hơn option: 'khoảng cách vẫn còn đó'. Dù vậy, so với ba nhiễu còn lại thì đáp án khoá vẫn rõ ràng là tốt nhất, nhiễu A sai vì một khẳng định quá rộng, nên người hiểu bài khó bị chấm sai. Mức Medium: cần sửa chữ thành 'khoảng cách vẫn lớn' thay vì 'giữ nguyên'.",
+  "bang_chung": "Lý luận dựa trên số liệu chuẩn: DRAM ~100 ns ổn định nhiều thế hệ; chính bài: SSD 'Nhanh hơn đĩa quay rất nhiều'"
+ },
+ {
+  "slug": "chi-phi-that-cua-mot-thao-tac",
+  "where": "quiz[1].options[3]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "High",
+  "ly_do": "Câu hỏi 'Vì sao đọc mã không cho biết chi phí?' không có giới hạn kiểu 'chủ yếu' hay 'theo bài này', mà chính explanation lại viết 'Số lần chạy cũng là một yếu tố thật'. Số lần lặp phụ thuộc dữ liệu đầu vào và không hiện trong mã, nên nhiễu D là một lý do đúng. Câu chấm điểm có hai đáp án bảo vệ được.",
+  "bang_chung": "quiz[1].explanation: 'Số lần chạy cũng là một yếu tố thật nhưng nó là vấn đề riêng'"
+ },
+ {
+  "slug": "bo-nho-va-thu-gom-rac",
+  "where": "quiz[1].explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Bài tự dạy rằng bộ thu gom 'duyệt qua những gì còn sống' và đối tượng chết 'chỉ cần bỏ qua'. Theo mô hình đó, chi phí mỗi lần dọn tỷ lệ với lượng sống, nên vùng nhớ lớn hơn thì ít lần dọn hơn và tổng việc giảm (Appel 1987, 'Garbage collection can be faster than stack allocation'). Vì vậy 'chỉ có nhịp trả chi phí là đổi' (không đổi lượng việc) sai, tương tự sections[6] và nút 'bigger'. Lời buộc hơi thổi phồng: với lần dọn toàn phần ở bộ thu gom không đồng thời, pha quét hay nén có thể lâu hơn khi vùng nhớ lớn, nên đáp án khoá 'mỗi lần dừng lâu hơn' không sai hoàn toàn. Đáp án khoá vẫn đứng được, chỉ explanation thì sai. Mức Medium.",
+  "bang_chung": "python3, mô hình sống L=100: H=200 thì 100 lần dọn, tổng 10000; H=400 thì 33.3 lần, tổng 3333; H=800 thì 14.3 lần, tổng 1429"
+ },
+ {
+  "slug": "bo-nho-va-thu-gom-rac",
+  "where": "practicePrompt.options[2]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Đổi sang bộ thu gom có khoảng dừng thấp (ZGC, Shenandoah) là một cách thật để giảm ảnh hưởng lên phân vị cao, và explanation tự thừa nhận các cách này 'đổi độ dài của lần dừng', mà độ dài lần dừng chính là ảnh hưởng tới người dùng. Câu hỏi hỏi 'hiệu quả nhất' nên vẫn còn tranh luận được, và nhiễu viết mơ hồ ('một chế độ cấu hình khác'). Tôi không chứng minh được nhiễu luôn tốt hơn, nhưng nó bảo vệ được. Explanation còn tự mâu thuẫn ('Ít rác thì... dọn nhanh hơn mỗi lần', trong khi chi phí tỷ lệ với lượng sống). Đây là practicePrompt không chấm điểm, nên Medium.",
+  "bang_chung": "JEP 376/377 OpenJDK ZGC: mục tiêu khoảng dừng dưới mili giây (không mở URL; dựa trên kiến thức chuẩn)"
+ }
+]

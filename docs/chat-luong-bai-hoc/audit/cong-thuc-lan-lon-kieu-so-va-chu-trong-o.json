@@ -1,0 +1,129 @@
+{
+  "slug": "cong-thuc-lan-lon-kieu-so-va-chu-trong-o",
+  "id": 2447,
+  "unit": "L126-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Công thức cộng được thiết kế để bỏ qua ô chữ chứ không dừng lại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với SUM khi cộng một vùng, nhưng bài không bao giờ gọi tên SUM. Phép cộng bằng toán tử + (=C2+C3) cư xử ngược lại: ô chữ như \"1.500.000 đ\" cho #VALUE!, còn ô chữ thuần số như \"1500\" lại được tự đổi và cộng vào. Không nêu điều kiện này thì nhiễu quiz[0].options[1] (#VALUE!) thực ra là hành vi đúng của dấu +.",
+      "nguon": null,
+      "de_xuat": "Gọi tên SUM ở đoạn này và thêm một câu: cộng bằng dấu + thì báo #VALUE!, nên lỗi im lặng là đặc trưng của SUM trên một vùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Tách chữ đ và khoảng trắng, đổi sang số. Làm trên bản sao để bản gốc còn nguyên.",
+      "loai": "su-pham",
+      "vi_sao": "Cách làm sạch, phần khó nhất, chỉ được nêu một dòng; thân bài không dạy cách nào thật (VALUE, SUBSTITUTE, TRIM, Tìm và thay thế ' đ', Text to Columns), cũng không nhắc bẫy khoảng trắng không ngắt (CHAR(160)) từ email/web mà TRIM không xoá. Quiz[4] và practicePrompt nói 'đổi định dạng không đủ' nhưng không cho người học biết làm gì thay thế.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn hoặc khối code text với công thức =VALUE(SUBSTITUTE(SUBSTITUTE(C2,\" đ\",\"\"),\".\",\"\")) và nêu bẫy CHAR(160).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Dấu hiệu nào gợi ý có ô chứa chữ?",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài bỏ qua dấu hiệu rõ nhất trong Excel: tam giác xanh 'Number Stored as Text' ở góc ô, và cách đếm nhanh COUNT so với COUNTA để biết có bao nhiêu ô chữ (đúng con số 37/40 mà aiLab nhắc tới).",
+      "nguon": null,
+      "de_xuat": "Thêm tam giác xanh và COUNT/COUNTA vào khối comparison hoặc flow bước 2.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Chữ đ đi kèm khiến bảng coi cả ô là văn bản, không phải số để cộng",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 69 ký tự là phương án dài nhất duy nhất (nhiễu 44-55); quiz[5] thì đáp án đúng lại là ngắn nhất duy nhất. Nhiều câu vượt dải ±20% (luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo nhiễu ngắn nhất dài ra bằng một sai lầm thật thay vì sửa đáp án đúng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Thử tay: tách ô số thật khỏi ô chữ trông như số",
+      "loai": "su-pham",
+      "vi_sao": "Bài Dễ về bảng tính chuyển sang bài tập Python với regex fullmatch mà không có đoạn nối; regex là tiền đề chưa dạy (gợi ý đưa sẵn mẫu, nên bài tập thành chép mẫu). Bài tập nằm trong mục gập vì aiLab là khối thực hành đầu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối: regex ở đây đóng vai 'đọc được như một số' mà bảng tính tự làm; hoặc bỏ mẫu regex khỏi gợi ý đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Chị nhận ra vài ô ở phòng thứ hai căn lề trái, còn các ô khác căn lề phải.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'căn trái + ISNUMBER + làm trên bản sao + đối chiếu tổng' lặp ở diagram, realWorldExample, flow, comparison, scenario, keyTakeaways, summary và closing; không trường nào thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample hoặc closing một góc khác, ví dụ hậu quả sắp xếp sai hoặc ô chữ khi dùng làm khoá tra cứu ở bài trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao không có lỗi báo?",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ hai heading; feynman (bị gập) và comparison/scenario/callout đứng nối tiếp không có heading dẫn, nên dàn ý không đọc ra từ heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison và trước callout dán dữ liệu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "AI không tự sửa ô nào trong bảng của bạn nếu bạn không đưa dữ liệu cho nó",
+      "loai": "thoi-diem",
+      "vi_sao": "Trợ lý AI tích hợp trong bảng tính (Copilot trong Excel, Gemini trong Sheets) có thể sửa ô khi được yêu cầu; câu này đúng với chatbot ngoài, nhưng mơ hồ với công cụ tích hợp.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: AI chỉ sửa ô khi bạn cho nó quyền hoặc dán dữ liệu vào; dù vậy vẫn phải đối chiếu tổng.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in 'Hop le: 2 o, tong 2150' và không liệt kê ô nào, lệch expectedOutput (trượt như mong muốn)."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in đúng expectedOutput (4 ô, tổng 5850, ba ô 3/4/7). Lời giải thích về starter đúng: int() bỏ ' 1.200 ' và '2.500'."
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "=ISNUMBER(C2) đúng cú pháp Excel/Google Sheets."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không tự sửa ô nào trong bảng của bạn nếu bạn không đưa dữ liệu cho nó — còn đúng với Copilot trong Excel / Gemini trong Google Sheets ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đoạn 'Vì sao không có lỗi báo?' giải thích được lý do thiết kế khiến tổng sai im lặng, và quiz[3] có phép tính chênh đúng 3 triệu nối thẳng với tình huống mở bài.",
+  "giong_van": "Giọng gần gũi, ví dụ tờ tiền photocopy dễ nhớ, câu ngắn; nhưng cùng một quy trình bốn bước được kể lại ở gần như mọi trường."
+}

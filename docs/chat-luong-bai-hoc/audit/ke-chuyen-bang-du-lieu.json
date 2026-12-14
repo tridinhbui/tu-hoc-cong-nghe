@@ -1,0 +1,122 @@
+{
+  "slug": "ke-chuyen-bang-du-lieu",
+  "id": 1505,
+  "unit": "L066-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Kết luận đặt trước là quy tắc chung, nhưng nó có ngoại lệ",
+      "loai": "quiz",
+      "vi_sao": "Ngoại lệ 'người nghe có niềm tin ngược lại thì dựng bằng chứng trước' không có ở bất kỳ khối thân bài nào; ngược lại thân bài, câu mở đầu và keyTakeaways dạy kết luận luôn đứng đầu, và quiz[3] - cùng tình huống - khoá 'Nêu rõ kết luận, đồng thời trình bày cả bằng chứng ủng hộ quan điểm cũ' trong khi keyTakeaways[4] nói 'Trình bày cả lập luận đối lập, đặc biệt khi kết luận đi ngược mong đợi' không nhắc gì tới đổi thứ tự. Người học làm đúng theo bài sẽ bị chấm sai ở quiz[4].",
+      "nguon": null,
+      "de_xuat": "Hoặc dạy ngoại lệ trong thân bài (một paragraph sau comparison) và chỉnh keyTakeaways cho khớp, hoặc bỏ quiz[4] - nó đã trùng tình huống với quiz[3].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Đưa khuyến nghị ngay từ đầu như mọi bản trình bày khác",
+      "loai": "quiz",
+      "vi_sao": "Đây chính là điều bài dạy (openingOptions[1], keyTakeaways[1], conceptTable 'Answer first'), và tương thích với đáp án quiz[3]; theo nội dung bài, nhiễu này là đúng.",
+      "nguon": null,
+      "de_xuat": "Nếu giữ câu, viết nhiễu là sai lầm thật mà bài có dạy (vd. 'Làm nhẹ khuyến nghị đi để người nghe dễ chấp nhận').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Khuyến nghị của bạn đi ngược mong đợi của người nghe. Cách trình bày phù hợp là gì?",
+      "loai": "quiz",
+      "vi_sao": "Trùng tình huống với quiz[3] ('Khi khuyến nghị đi ngược mong đợi của người nghe, nên làm gì?'); bốn phương án 40-57 ký tự trong khi bốn câu kia 77-90, và options[3] 'Gửi tài liệu trước để họ chuẩn bị tâm lý' là nhiễu yếu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một câu áp dụng khác, vd. sửa tiêu đề slide từ tên biểu đồ thành thông điệp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Cấu trúc kim tự tháp ngược",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất, dạng nhãn; không có paragraph nào. Thân bài là conceptTable → callout → comparison: nêu cấu trúc nhưng không giải thích cơ chế vì sao người nghe cần khung trước (chỉ khẳng định ở câu mở đầu), không nói khi nào cấu trúc này không hợp.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề và một-hai paragraph giải thích cơ chế (người nghe xử lý con số theo câu hỏi đang có trong đầu) và giới hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Người lướt qua bộ slide chỉ đọc tiêu đề",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'tiêu đề là thông điệp, người lướt chỉ đọc tiêu đề' lặp ở callout, quiz[2], aiLab feedback, flow.steps[1], keyTakeaways[2] và application.secondary - gần như cùng câu.",
+      "nguon": null,
+      "de_xuat": "Giữ ở callout, các chỗ khác thêm góc nhìn mới (vd. cách kiểm: đọc riêng các tiêu đề xem có thành lập luận không).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].lines[0]",
+      "quote": "Phân tích không được hành động theo thì về mặt kết quả không khác gì phân tích chưa từng làm.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý với whyItMatters ('Một phân tích đúng mà không ai hành động theo thì không tạo ra giá trị nào') và lead; closing không thêm góc nhìn (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để rút ra điều mới, vd. thứ tự dựng và thứ tự kể là hai việc khác nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "ước tính giảm 12 tỷ nợ xấu mỗi năm",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ dựng sẵn ('Hai cách trình bày cùng một phân tích công nợ') kể như chuyện thật, có số liệu và kết cục ('Quyết định được đưa ra trong hai mươi phút') mà không nói là minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ đây là ví dụ minh hoạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[1].def",
+      "quote": "Ba là con số vừa đủ để nhớ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quy tắc ba như sự thật không có điều kiện; đây là quy ước trình bày chứ không phải giới hạn trí nhớ đã chứng minh.",
+      "nguon": null,
+      "de_xuat": "Viết 'Ba thường là đủ: ít hơn thì mỏng, nhiều hơn thì khó nhớ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[0].explanation",
+      "quote": "The other explanations describe side effects rather than reasons",
+      "loai": "ban-dich",
+      "vi_sao": "Lời giải EN của quiz[0]-[3] thêm đoạn bác nhiễu không có trong bản Việt; duration EN '11 min' trong khi bản Việt '13 phút'. Khoá EN đúng vị trí ở mọi câu.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ lời giải và duration với bản Việt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab lắp prompt và flow 'cuộc họp bị cắt còn năm phút' biến cấu trúc bốn tầng thành việc làm cụ thể có ví dụ số xuyên suốt.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng người làm nghề; nhưng bài thiếu đoạn giải thích, chỉ một heading, và cùng một ý tiêu đề-thông-điệp lặp ở sáu chỗ."
+}

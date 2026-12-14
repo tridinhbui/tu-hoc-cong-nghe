@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "hoi-de-tim-ra-viec-can-biet-that",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: nguồn lib/ai-work-lessons/s45-a.ts viết đáp án đúng ở options[0] với correct: 0, nên 'Câu đầu' đúng theo thứ tự tác giả. Sau balanceLessonQuizzes, tệp dựng lib/lessons-data/hoi-de-tim-ra-viec-can-biet-that.json đặt đáp án đúng ở options[1] (correct: 1), còn options[0] là câu 'Thị trường... sẽ ra sao'. Lời giải vì thế chỉ sai vị trí. Hạ xuống Medium: khoá đáp án vẫn đúng, và lời giải còn nêu đặc điểm 'ngân sách, số người dùng', nên người học vẫn nhận ra câu được nói tới. Ngay câu sau, lời giải cũng gọi 'câu về tương lai', nên gây rối chứ không chấm sai.",
+    "bang_chung": "lessons-data quiz[1]: options[0]='Thị trường máy pha cà phê sẽ ra sao...', options[1]='Máy pha cà phê nào dưới 15 triệu hợp cho văn phòng 20 người?', correct=1, explanation bắt đầu 'Câu đầu có ngân sách, số người dùng...'. Nguồn s45-a.ts dòng 56-61: options[0] là câu 'dưới 15 triệu', correct: 0."
+  }
+]

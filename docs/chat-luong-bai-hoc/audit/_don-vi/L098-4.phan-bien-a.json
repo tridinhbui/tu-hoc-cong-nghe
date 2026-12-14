@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-tuan-nay-chuyen-nao-dang-yeu-nhat",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Bước 'Tính bằng bảng tính' chỉ chuẩn hoá tỷ lệ lỗi (chia cho sản phẩm, nên không phụ thuộc số ngày); với dừng máy thì dạy 'tính theo tuần hoặc theo ca', tức tổng, trong khi chính bài cho chuyền 3 chỉ có 5 ngày (sections[3]). Không chỗ nào trong bài (flow, scenario s2 'Tính trên 5 ngày', quiz câu 2) dạy chia cho số ngày có số liệu, và chính bài cũng so tổng khác kỳ: scenario bad_over nói 'chuyền 3 dừng máy gần 4 lần chuyền 2' = 95/25 = 3,8 trong khi theo ngày là 19/3,57 ≈ 5,3. Nhưng trong số liệu của bài, so tổng không đảo kết luận nào: chuyền 3 vẫn dừng máy nhiều nhất dù tính theo tổng hay theo ngày, nên câu kết luận được dạy vẫn đúng (chỉ là nói nhẹ đi). Về sản lượng, bài chưa từng đưa ra kết luận nào để mà sai; nguy cơ 'chuyền 3 yếu sản lượng' chỉ nảy sinh khi người học tự suy ra từ tổng, và bước 1 nói 'sản lượng so kế hoạch', mà kế hoạch thì phải tính trên đúng những ngày đó. Vậy đây là lỗ hổng phương pháp có thể chuyển sang việc thật (phần 'Làm ngay' bảo người học làm với số liệu tuần thật), chứ không phải một đáp án sai trong bài. Mức Medium chứ không phải High.",
+    "bang_chung": "python3: 95/5=19,0; 25/7=3,571; 40/7=5,714 phút/ngày -> chuyền 3 đứng đầu cả theo tổng (95>40>25) lẫn theo ngày. Tỷ số với chuyền 2: tổng 95/25=3,8 ('gần 4 lần' trong bad_over) so với theo ngày 19/3,571=5,32. Sản lượng: 9000/5=1800 > 12000/7=1714,3, < 14000/7=2000 -> so tổng xếp chuyền 3 thấp nhất, còn theo ngày nó đứng thứ hai. sections[4].steps[1].detail: 'dừng máy tính theo tuần hoặc theo ca'; sections[3]: 'Chuyền 3: 9.000 sản phẩm ... mới có 5 ngày số liệu'."
+  }
+]

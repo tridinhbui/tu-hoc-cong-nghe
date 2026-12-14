@@ -1,0 +1,16 @@
+{
+  "unit": "L117-2",
+  "claims": [
+    {
+      "slug": "giong-noi-cua-nguoi-that-khong-tao-khong-nhai",
+      "where": "whyItMatters (cung y o sections[1].rows[1][2])",
+      "quote": "Có công cụ AI làm giọng đọc nghe giống một người cụ thể chỉ từ một đoạn ghi âm ngắn.",
+      "claim": "Co cong cu AI nhan ban giong mot nguoi cu the tu mot doan ghi am ngan; kem cau hoi: toi 2026-11 Viet Nam da co quy dinh bat buoc gan nhan noi dung/giong do AI tao chua.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giu nguyen cau ve nang luc cong cu (cach viet chung, khong neu ten san pham hay so giay). Chua them so hieu van ban phap luat vao callout cho toi khi co nguoi tra duoc nguon chinh thong (vbpl.vn / thuvienphapluat.vn / chinhphu.vn). Cau hien tai o sections[7] ('hoi bo phan phap che') va prompt lab canh bao AI bia so hieu la an toan, khong sai.",
+      "ghi_chu": "Khong tra duoc: ngan sach WebSearch cua luot nay da het ngay o truy van dau tien, nen khong co URL nao de dan va khong mo trang nao. Ve nang luc cong cu: theo hieu biet chung, cac dich vu nhan ban giong tu mau ghi am ngan da pho bien, nen kha nang cao la dung, nhung chua co nguon trong luot nay. Ve phap che VN: theo tri nhan (CHUA kiem), Luat Cong nghiep cong nghe so (2025, hieu luc 1/1/2026) co dieu ve dan nhan san pham do AI tao, va Quoc hoi da xem xet/thong qua Luat Tri tue nhan tao cuoi 2025 co yeu cau minh bach noi dung do AI tao. Ca hai can nguoi xac minh lai dieu khoan, so hieu va ngay hieu luc truoc khi dua vao bai. Bai hien khong khang dinh gi ve luat nen khong co loi."
+    }
+  ]
+}

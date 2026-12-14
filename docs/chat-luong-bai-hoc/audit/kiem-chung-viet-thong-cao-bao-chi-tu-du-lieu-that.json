@@ -1,0 +1,106 @@
+{
+  "slug": "kiem-chung-viet-thong-cao-bao-chi-tu-du-lieu-that",
+  "id": 2213,
+  "unit": "L103-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lời trích để người trong cuộc chọn lại vẫn là lời chưa ai nói",
+      "loai": "su-pham",
+      "vi_sao": "Chính bài đặt luật lời trích phải do người đó \"nói hoặc duyệt\" (summary.keyIdea, feynman.oneLiner). Một lời trích soạn sẵn rồi người trong cuộc chọn và duyệt là đúng cách làm phổ biến của bộ phận truyền thông và thoả luật của bài; lời giải nói ngược lại, khiến người học hiểu rằng mọi lời trích soạn trước đều sai.",
+      "nguon": null,
+      "de_xuat": "Sửa lý do loại phương án: điểm sai là chuẩn bị lời trích do AI đề xuất *trước* khi có dữ kiện, chứ không phải soạn nháp rồi xin duyệt; và thêm một câu trong thân bài nói rõ soạn nháp lời trích rồi người đó duyệt nguyên văn là chấp nhận được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao AI hay thêm lời trích",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; cơ chế (AI tái tạo khuôn mẫu thông cáo nên tự điền phần lời trích và số liệu) được nêu trong một đoạn ba câu. Không dạy cấu trúc một thông cáo (tiêu đề, đoạn dẫn, thân, phần giới thiệu công ty, liên hệ) dù quiz[0] lấy các phần đó làm phương án.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và đoạn giải thích cấu trúc thông cáo và phần nào của nó là dữ kiện, phần nào là diễn đạt; đổi heading thành mệnh đề dẫn lập luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Thông cáo chỉ ghi điều đã xảy ra; lời của ai phải do người đó nói hoặc duyệt.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như nguyên văn feynman.oneLiner (\"Thông cáo chỉ ghi điều đã xảy ra, và lời của ai thì phải do người đó nói hoặc duyệt.\") và summary.keyIdea, cùng ý với subtitle: closing không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn, ví dụ chi phí của một lần đính chính so với vài phút chờ người trong cuộc duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Không cần ai, vì thông cáo đã dựa trên dữ kiện thật",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu gần như vô nghĩa, bị loại ngay; cùng với \"Chỉ AI, bằng cách nhờ nó đọc lại lần cuối\" biến câu bốn phương án thành câu hai phương án. Tương tự quiz[2].options[1] \"Giữ lại vì con số lớn làm thông cáo hấp dẫn hơn nhiều\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Bộ phận pháp chế, vì thông cáo có nhắc tới hợp đồng\" (đúng một phần nhưng thiếu người được trích lời).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Câu mở đầu vì nó không có tính từ hoa mỹ nào cả",
+      "loai": "quiz",
+      "vi_sao": "Lý do gạch câu là \"không có tính từ hoa mỹ\" không phải sai lầm người học thật sự mắc; phương án này và hai phương án \"vì bạn đã đưa AI đúng\" đều tự tố cáo mình sai.",
+      "nguon": null,
+      "de_xuat": "Dùng một nhiễu hợp lý hơn, ví dụ câu tính từ phóng đại \"đối tác hàng đầu khu vực\" mà dữ kiện không có - cũng cần gạch nhưng ít nguy hại hơn lời trích bịa.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Một bài thông cáo hay của công ty khác để AI viết lại đổi tên công ty rồi dùng",
+      "loai": "quiz",
+      "vi_sao": "Độ dài phương án lệch xa nhau (77 ký tự so với 51 của phương án ngắn nhất); quiz[3].options[3] cũng dài 86 ký tự bên cạnh 45 - ngoài dải ±20% của AGENTS.md luật 6.",
+      "nguon": null,
+      "de_xuat": "Rút các nhiễu dài về cùng dải độ dài với đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_edit.text",
+      "quote": "khác với điều ông Nam viết",
+      "loai": "bien-tap",
+      "vi_sao": "Kịch bản gọi \"tổng giám đốc\" ở s1, s2 rồi đột ngột thành \"ông Nam\" ở bad_edit; tên này chỉ xuất hiện ở aiLab và practicePrompt (nơi ông là \"Giám đốc\", không phải Tổng giám đốc).",
+      "nguon": null,
+      "de_xuat": "Thống nhất tên và chức danh trong cả bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong question; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài khoanh đúng một rủi ro cụ thể và nguy hại (lời trích, con số do AI bịa) và cho bài soát aiLab spotError với dữ kiện rõ ràng để người học tự bắt lỗi.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ biên nhận dễ hiểu; nhưng chỉ một heading nên đọc lead + heading + closing nghe như ghi chú hơn là một mạch lập luận, và ý chính lặp gần nguyên văn ở bốn trường."
+}

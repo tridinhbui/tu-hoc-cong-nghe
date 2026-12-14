@@ -1,0 +1,100 @@
+{
+  "slug": "chi-cat-mot-doan-thoi-gian-thuan-loi-cho-cau-chuyen",
+  "id": 2648,
+  "unit": "L146-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Doanh thu có mùa vụ rõ: tháng 12 luôn cao hơn tháng 11. Biểu đồ so tháng 12 với tháng 11 đã đủ để kết luận tăng trưởng chưa?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm so cùng kỳ năm trước để tách mùa vụ khỏi tăng trưởng không được dạy trong thân bài: sections chỉ có một vế 'tốt hơn là hai năm nếu số liệu có mùa vụ' (sections[5].steps[1].detail) không giải thích; ý 'so với cùng kỳ năm trước' chỉ xuất hiện ở keyTakeaways và trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau chart giải thích mùa vụ: so tháng với tháng trước trộn mùa vụ và xu hướng, so cùng kỳ năm trước giữ mùa vụ cố định.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Mười hai tháng cho thấy cả mùa vụ và xu hướng",
+      "loai": "ky-thuat",
+      "vi_sao": "Một năm số liệu chỉ có mỗi tháng một lần nên không tách được mùa vụ khỏi xu hướng; chính bài nói 'tốt hơn là hai năm nếu số liệu có mùa vụ' và quiz[4] đòi so cùng kỳ năm trước (cần ≥ 13 tháng). Lời giải tự mâu thuẫn với bài.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Mười hai tháng cho thấy xu hướng cả năm; muốn tách mùa vụ thì cần thêm cùng kỳ năm trước'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "thấy doanh thu tháng 12 vẫn thấp hơn tháng 1",
+      "loai": "su-pham",
+      "vi_sao": "Bài lấy 'T12 thấp hơn T1' làm bằng chứng 'phục hồi sau suy giảm', nhưng ở quiz[4] lại dạy rằng với số liệu có mùa vụ, so hai tháng khác nhau trộn lẫn mùa vụ và xu hướng. Không có câu nào nói ví dụ giả định không có mùa vụ, nên người học có thể áp kết luận này cho doanh thu có Tết.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'giả sử ngành này không có mùa vụ mạnh; nếu có thì so T12 năm nay với T12 năm ngoái'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Ba tháng này có đủ dài để đặt tên cho đà tăng trưởng của cả công ty không",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu đúng một phần: đây chính là câu hỏi về khung thời gian mà bài dạy, và lời giải chỉ bác bằng 'chỉ chạm phần phụ'. Câu mở đầu không bị đảo nên chỉ ảnh hưởng tới câu này.",
+      "nguon": null,
+      "de_xuat": "Đổi thành nhầm lẫn rõ hơn, vd. 'Ba tháng này có tháng nào giảm không, nếu không thì tiêu đề đúng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Khi người làm biểu đồ không ghi tên mình ở góc dưới cùng của trang",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, cùng options[2] 'nhiều hơn một đường dữ liệu'; loại ngay, câu còn hai phương án thật (AGENTS.md luật 3). quiz[0].options[3] 'trông gần nhau quá' cũng yếu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'Khi khung không bắt đầu từ tháng 1' hoặc 'Khi trục tung không bắt đầu từ 0'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Đọc khung thời gian của biểu đồ.",
+      "loai": "bien-tap",
+      "vi_sao": "List lặp lại flow sections[5] và diagram, đứng liền closing (hai khối liệt kê liền nhau). Bài có một heading duy nhất; chart, flow, comparison, scenario, callout không có heading dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph về mùa vụ; thêm heading-mệnh đề cho phần kiểm khung và phần khi nào khung ngắn hợp lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Doanh thu theo tháng: cả năm so với ba tháng cuối",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa so hai khung nhưng chart chỉ có một chuỗi cả năm; người học không thấy hình 'ba tháng cuối' đứng riêng trông dốc ra sao, nên hiệu ứng cắt khung chỉ được kể bằng caption.",
+      "nguon": null,
+      "de_xuat": "Thêm chart thứ hai chỉ T10–T12 (trục tự co) đặt cạnh, hoặc đổi tiêu đề cho khớp nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chart 12 tháng có số khớp với quiz[0] và tình huống, mọi phép tính phần trăm trong quiz và practicePrompt đều đúng, nhiễu số mang đúng phép tính sai.",
+  "giong_van": "Câu ngắn, tự nhiên, ẩn dụ khung ảnh dễ hiểu; nhưng khuôn liệt kê với một heading và quy trình lặp ba lần làm bài nghe như mục lục ở nửa sau."
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "mini-project-goi-ho-tro-ba-hoc-sinh",
+  "id": 2034,
+  "unit": "L085-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "AI không viết hộ được phần nhu cầu vì nó không biết em",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với chính bài: aiLab sections[5] có tiêu đề 'Yêu cầu AI dựng khung và điền phần riêng cho em C' và list sections[8] ghi 'Nhờ AI dựng khung ba dòng và điền phần riêng'. Người học nhận hai thông điệp ngược nhau về việc ai viết phần riêng.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: 'AI chỉ điền được phần riêng từ điều bạn mô tả, nên nhu cầu vẫn do bạn quan sát và soát lại' — khớp với aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Khung chung đảm bảo mỗi trang đủ mục tiêu, việc làm và cách theo dõi, phần riêng là nhu cầu của em",
+      "loai": "quiz",
+      "vi_sao": "Đáp án 98 ký tự, các nhiễu 58–66: dài nhất rõ rệt (luật 1, 6). quiz[1] ngược lại: đáp án 'Ba bài trọng tâm phải học bù' 28 ký tự bên cạnh nhiễu 67–79. Đoán theo độ dài trả lời đúng hai câu đầu.",
+      "nguon": null,
+      "de_xuat": "Cắt đáp án quiz[0] về phần khẳng định, làm dài một nhiễu; thêm mệnh đề cho đáp án quiz[1] hoặc rút ngắn nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bài cuối phần này ghép mọi thứ đã học: nhận xét đúng hồ sơ, cách giải thích thứ hai, bài tập không gắn nhãn, thành một trang hỗ trợ ngắn cho mỗi em.",
+      "loai": "su-pham",
+      "vi_sao": "Bài hứa ghép ba kỹ năng của các bài trước nhưng thân bài không dùng 'cách giải thích thứ hai' ở trang nào, và 'bài tập không gắn nhãn' không xuất hiện trong ba trang; nối với bài trước chỉ bằng câu nhắc tên, không bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Trong flow bước 'Điền phần riêng' chỉ rõ trang em A dùng cách giải thích thứ hai cho bài trọng tâm, trang em B dùng mức Khám phá của bài phân hoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Bước 1 - Ghi nhu cầu ba em bằng mã, chỉ điều quan sát được.",
+      "loai": "su-pham",
+      "vi_sao": "List lặp lại flow sections[4], diagram, summary.formula và keyTakeaways; đứng sát closing (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph giải thích vì sao câu đoán nguyên nhân gây hại và vì sao câu giống nhau giữa ba trang là dấu hiệu mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Khung chung giúp bạn không phải nghĩ lại cấu trúc mỗi lần, để tập trung vào điều riêng của từng em.",
+      "loai": "su-pham",
+      "vi_sao": "Phần dạy chỉ một paragraph năm câu dưới một heading; lý do không ghi suy đoán nguyên nhân và lý do câu lặp là dấu hiệu mẫu chỉ được giải thích trong quiz explanation, không trong thân bài; trực giác nằm ở feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3] bằng hai đoạn in đậm: vì sao AI tự thêm nguyên nhân (nó điền chỗ trống bằng mẫu phổ biến) và cách nhận ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Đó là chỗ AI hiểu đúng nhất về cả ba em",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật; cùng với 'Cả ba em đều thiếu cố gắng như nhau nên cần nhắc lại' bị loại ngay, câu còn hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Đó là lời động viên chung, nên giữ một câu như vậy ở cuối mỗi trang'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "em C tự giơ tay ít nhất một lần",
+      "loai": "bien-tap",
+      "vi_sao": "Dấu hiệu xem lại cho em C không thống nhất: flow nói giơ tay trước lớp, aiLab sections[5] đặt mục tiêu 'nói một câu trong nhóm nhỏ mỗi tuần', scenario good nói 'nói được một câu trong nhóm nhỏ'.",
+      "nguon": null,
+      "de_xuat": "Dùng cùng một dấu hiệu cho em C ở cả ba chỗ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise, không có mã trong question; không có gì để chạy. Đã đo độ dài phương án mọi câu bằng python3."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab ba lựa chọn cho em C cho thấy rõ khác biệt giữa ghi hành vi quan sát được và gắn nhãn hay đoán nguyên nhân, kèm phản hồi AI cụ thể cho từng cách.",
+  "giong_van": "Gọn, tự nhiên, ví dụ ba em rõ; nhưng là bài 'mini project' mà vẫn là một lượt hướng dẫn, ít heading và chuỗi bước lặp ở nhiều trường."
+}

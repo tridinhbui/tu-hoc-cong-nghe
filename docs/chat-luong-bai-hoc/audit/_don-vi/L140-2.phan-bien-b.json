@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "du-an-nho-dua-mot-trang-tinh-len-mang-thu-nghiem",
+    "where": "sections[7].nodes.s2.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép thử ở s2 (4G không mở được) chỉ chứng minh người ngoài chưa mở được, không chứng minh nguyên nhân là mạng. Bài đang dạy bật công khai một trang tĩnh trên chỗ chứa tệp (sim cloud/static-website, bảng Feynman: 'Công khai trang: ai có đường dẫn đều mở được'). Với chỗ chứa như vậy, 'chưa công khai' nghĩa là người không có quyền bị từ chối ở bất kỳ mạng nào. Máy công ty mở được thường là nhờ phiên đăng nhập của chủ hoặc đường dẫn có ký, không phải nhờ mạng. Kết luận 'chỉ mở được trong mạng công ty' là một bước suy luận không có căn cứ và gắn sai khái niệm công khai với mạng. Tuy vậy lời buộc cũng nói quá: chặn theo IP hay mạng nội bộ vẫn có thật, nên 'đồng nghiệp cùng mạng cũng không mở được' không đúng trong mọi trường hợp. Hành động bài dẫn tới (kiểm lại bước bật công khai) vẫn đúng, nên lỗi ở mức Medium chứ không phải High.",
+    "bang_chung": "Chính bài: sections[1] định nghĩa công khai là 'ai có đường dẫn đều mở được' (theo quyền, không theo mạng); sections[4].steps[2] 'Bật chế độ trang web và công khai'. s2 gán lỗi cho mạng dù phép thử không tách được mạng với quyền."
+  },
+  {
+    "slug": "o-khoa-https-nghia-la-gi-va-khong-nghia-la-gi",
+    "where": "sections[11].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã chạy đúng biểu thức trong lời giải: với đuôi hai cấp như .com.vn hoặc .gov.vn, quy tắc 'hai nhãn cuối' trả về chính phần đuôi, không trả về miền gốc. Bài không ghi giới hạn này, trong khi .com.vn rất phổ biến với ngân hàng và cơ quan ở Việt Nam, còn phần giải thích thì chỉ nói đây 'chỉ là một phép kiểm tên miền'. Dữ liệu của bài tập (.vn, .net, .org một cấp) cho đáp án đúng và đầu ra của bài tập không sai, nên đây là một khái quát có thể dạy sai chứ không phải bài tập hỏng. Vì vậy hạ xuống Medium.",
+    "bang_chung": "node: host.split('.').slice(-2).join('.') -> vietcombank.com.vn -> com.vn; vietcombank.com.vn.gia-mao.com.vn -> com.vn; dichvucong.gov.vn -> gov.vn"
+  },
+  {
+    "slug": "o-khoa-https-nghia-la-gi-va-khong-nghia-la-gi",
+    "where": "sections[4].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Blog Chromium xác nhận Chrome 117 (9/2023) đã thay ổ khoá trên thanh địa chỉ bằng biểu tượng 'tune', trên desktop lẫn Android, và bỏ hẳn trên iOS. Bài này nói 'Ổ khoá hiện lên' như mặc định và không nhắc chuyện đó. Bài ma-hoa-duong-truyen trong kho thì có nhắc ('năm 2023 Chrome đã thay nó bằng một biểu tượng trung tính'), nên hai bài đang nói khác nhau. Bài cũng không nhắc nhãn 'Không bảo mật' mà Chrome hiện cho trang http. Phần khái niệm (ổ khoá chỉ nói về đường truyền và tên miền) vẫn đúng, nên chọn Medium chứ không phải High. Chưa kiểm được Safari, Firefox và Edge năm 2026 vì đã hết lượt tìm kiếm.",
+    "bang_chung": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html : 'we will be replacing the lock icon in Chrome's address bar with a new \"tune\" icon'"
+  },
+  {
+    "slug": "o-khoa-https-nghia-la-gi-va-khong-nghia-la-gi",
+    "where": "openingQuestion (và toàn bài: sections[4].steps[3], sections[9].items[3], quiz[0].question, application.message)",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng nguồn: 'The new icon is scheduled to launch in Chrome 117' cho desktop. Android được thay cùng lúc, iOS bỏ hẳn. Người dùng Chrome sẽ không thấy ổ khoá như câu mở bài mô tả. Lỗi có thật và lặp lại nhiều chỗ trong bài. Tuy vậy câu hỏi và đáp án đúng (mã hoá đường truyền) vẫn đúng về bản chất, và các trình duyệt khác có thể vẫn hiện ổ khoá (chưa kiểm được). Vì vậy đây là lỗi lỗi thời về giao diện ở mức Medium, chưa tới High. Cách sửa hợp lý: thêm một câu nói Chrome đã bỏ ổ khoá, và dạy tín hiệu 'https:// cộng không có cảnh báo Không bảo mật'.",
+    "bang_chung": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html : 'On iOS, the lock icon is not tappable, so we will be removing it entirely.'"
+  },
+  {
+    "slug": "o-khoa-https-nghia-la-gi-va-khong-nghia-la-gi",
+    "where": "keyTakeaways[4] (cùng ý: sections[9].items[3], quiz[4])",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trên Chrome 117 trở lên, trang HTTPS không còn hiện ổ khoá, nên 'không có ổ khoá' không còn tách được trang HTTP với HTTPS. Áp quy tắc này theo nghĩa đen thì người dùng Chrome sẽ ngại mọi trang. Tín hiệu đúng là cảnh báo 'Không bảo mật' (cùng nguồn: Chrome vẫn đánh dấu HTTP là không an toàn). Lỗi này khiến người học thận trọng quá mức chứ không làm lộ dữ liệu, và kết luận của quiz[4] (hỏi IT trước khi nhập thông tin nhạy cảm) vẫn hợp lý. Vì vậy chọn Medium.",
+    "bang_chung": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html : 'On all platforms, we will continue to mark plaintext HTTP as insecure.'"
+  }
+]

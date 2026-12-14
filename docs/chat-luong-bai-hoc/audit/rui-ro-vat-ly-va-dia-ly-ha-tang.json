@@ -1,0 +1,152 @@
+{
+  "slug": "rui-ro-vat-ly-va-dia-ly-ha-tang",
+  "id": 1328,
+  "unit": "L043-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 65.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Câu đầu là câu duy nhất đo đúng thứ đang bàn",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí. Trong dữ liệu đã dựng, đáp án đúng nằm ở options[2]; 'câu đầu' giờ trỏ vào options[0] 'Mỗi vùng có thể gánh được bao nhiêu phần trăm tải...' - một nhiễu. Người học đọc lời giải được bảo nhiễu là đáp án. Bản EN lặp lại ('The first is the only one').",
+      "nguon": null,
+      "de_xuat": "Gọi tên nội dung: 'Câu về bán kính 50 km là câu duy nhất...'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Các vùng cách nhau bao xa",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: câu hỏi là 'Câu hỏi nào hữu ích hơn hệ thống có mấy vùng' (không giới hạn 'hữu ích nhất'), và lời giải tự nhận 'Ba câu kia đều đáng hỏi'. Khoảng cách giữa các vùng, hay sức gánh tải khi vùng khác ngừng, rõ ràng hữu ích hơn việc đếm số vùng, nên cả ba nhiễu đều bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Câu nào đo trực tiếp phần hệ thống ngừng khi có sự kiện vật lý', hoặc thay nhiễu bằng câu kém hữu ích thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "15km là khoảng cách quá gần",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: chính bài dùng tiêu chuẩn bán kính 50 km (callout, exercise, flow) và comparison đòi 'đủ xa để một sự kiện thời tiết không phủ hết'; lời giải còn thừa nhận 15 km 'quá gần cho một trận lụt'. Câu hỏi 'Vấn đề nằm ở đâu?' không giới hạn 'chính', nên người hiểu bài chọn 15 km quá gần là có cơ sở.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Vấn đề nào vẫn còn kể cả khi hai nơi cách nhau 300 km' hoặc thay nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].steps[0].detail",
+      "quote": "Mở hợp đồng hoặc bảng điều khiển của nhà cung cấp, ghi địa điểm cụ thể của từng nơi đang chạy hệ thống",
+      "loai": "nguon",
+      "vi_sao": "Các nhà cung cấp đám mây lớn thường không công bố địa chỉ cơ sở vật lý của từng vùng khả dụng trong bảng điều khiển hay hợp đồng tiêu chuẩn; tên vùng (và ánh xạ AZ theo tài khoản) là thứ duy nhất người dùng thấy. Bước 'một giờ tra vị trí thật' có thể không làm được với đám mây công cộng, nên lời khuyên dẫn người học tới một việc bất khả thi mà không nói cách thay thế (tài liệu cam kết độc lập nguồn điện của nhà cung cấp, chọn vùng khác thành phố).",
+      "nguon": null,
+      "de_xuat": "Phân biệt trung tâm dữ liệu tự thuê/colocation (tra được) với đám mây công cộng (dựa vào cam kết công bố của nhà cung cấp và chọn region khác), và bỏ 'khoảng một giờ'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "ban_kinh = 5",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập qua được bằng đổi một hằng số 5 thành 50, mà task ('Đoạn mã đang dùng bán kính 5 km... Sửa bán kính') và hint ('biến ban_kinh đang là 5') đã nói thẳng. Không phụ thuộc vào việc hiểu bán kính ảnh hưởng hay dùng chung hạ tầng.",
+      "nguon": null,
+      "de_xuat": "Để người học tự viết phép đếm theo vùng (vd. gom trung tâm theo vùng và in số vùng còn sống), hoặc cho nhiều sự kiện cần chọn bán kính đúng theo loại sự kiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "gom thành ba vùng trên giấy",
+      "loai": "ma",
+      "vi_sao": "Lời và mã lệch nhau: task nói bốn trung tâm 'gom thành ba vùng trên giấy' và 'Ba vùng trên giấy không giúp gì nếu cả ba nằm trong cùng một vùng thời tiết', nhưng mã không có khái niệm vùng nào - chỉ đếm 3/4 trung tâm. Người học không thấy được ba vùng nào chung vùng thời tiết.",
+      "nguon": null,
+      "de_xuat": "Thêm ánh xạ trung tâm → vùng vào mã và in số vùng bị ảnh hưởng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì nó không nằm trong bất kỳ tệp nào đội đọc được",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm câu: đổi su_kien thành (150, 120) thì đoạn mã in gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Sự kiện vật lý biến những sự cố lẽ ra độc lập thành một sự cố duy nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này trùng sections[3] và keyTakeaways[0]; 'không có nút quay lại' xuất hiện ở sections[5], flow steps[4], scenario node b, closing[1], keyTakeaways[3] và quiz[1]; 'hầu như không đội nào từng làm' ở callout, flow và application.secondary. Lặp ý dày đặc.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyTakeaways để thêm góc nhìn (vd. chi phí của dự phòng thật), bỏ bớt lặp trong flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "hệ thống mất luôn cả hai vì quá tải, và kết quả thật là 0%",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: câu hỏi hỏi dung lượng còn lại (vẫn là 40%); quá tải có thể dây chuyền nhưng với giới hạn tốc độ/load shedding hệ thống vẫn phục vụ được ~40%. 'kết quả thật là 0%' trình bày một khả năng như chắc chắn.",
+      "nguon": null,
+      "de_xuat": "Viết 'có thể sập dây chuyền về gần 0% nếu không có cơ chế cắt tải'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Sự cố lưới điện khu vực",
+      "loai": "quiz",
+      "vi_sao": "Dải độ dài phương án lệch nhiều (23 ký tự cạnh 82-83; quiz[2].options[1] 25 cạnh 80; quiz[3].options[1] 27 cạnh 81) - vi phạm luật 6 AGENTS.md, nhiễu cụt dễ bị nhận ra.",
+      "nguon": null,
+      "de_xuat": "Viết đủ mệnh đề cho các nhiễu ngắn, kèm lập luận sai dẫn tới chúng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Trung tâm ngừng: 1/4' và 25%, trượt như thiết kế (chỉ B cách 4,47 km)."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Trung tâm ngừng: 3/4' và 'Phần hệ thống ngừng: 75%', khớp expectedOutput; khoảng cách A 11,18, B 4,47, C 25, D 239 km."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "2/5 = 40% đúng; nhiễu 80% = 4/5 khớp chú thích."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Mở hợp đồng hoặc bảng điều khiển của nhà cung cấp, ghi địa điểm cụ thể của từng nơi đang chạy hệ thống — AWS/GCP/Azure có công bố địa điểm cơ sở vật lý của từng vùng khả dụng cho khách hàng không (2026-11)?",
+    "Ba vùng khả dụng trong một thành phố cô lập được sự cố phần cứng, sự cố điện của một toà nhà và phần lớn lỗi vận hành. Chúng không cô lập được ... một sự cố lưới điện khu vực — tài liệu nhà cung cấp lớn hiện cam kết gì về nguồn điện/trạm biến áp độc lập và khoảng cách giữa các AZ trong một region?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế sự cố tương quan (một sự kiện vật lý làm vô hiệu thiết kế chịu hai lỗi) được nối nhất quán từ câu mở đầu, realWorldExample trạm biến áp tới scenario.",
+  "giong_van": "Câu ngắn, rõ, có hình ảnh cụ thể (bình nhiên liệu bốn giờ); nhưng các câu chốt lặp lại tới năm lần và heading đầu là nhãn liệt kê."
+}

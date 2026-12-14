@@ -1,0 +1,117 @@
+{
+ "slug": "du-an-nho-bo-cau-hoi-cho-mot-tai-lieu-cong-viec",
+ "id": 2284,
+ "unit": "L110-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[1].options[3]",
+   "quote": "Có vài câu dễ, một câu về ngoại lệ và một câu bẫy không có đáp án",
+   "loai": "quiz",
+   "vi_sao": "Đáp án quiz và keyTakeaways[1] nói 'một câu ngoại lệ', feynman nói 'Một câu về ngoại lệ', trong khi paragraph, flow và application cùng bài dặn 'hai câu về điều kiện hoặc ngoại lệ'. Công thức bộ 5 câu - nội dung chính của dự án - không nhất quán giữa các trường.",
+   "nguon": null,
+   "de_xuat": "Chốt một công thức (2 dễ + 2 điều kiện/ngoại lệ + 1 bẫy) và sửa quiz[1].options[3], keyTakeaways[1], feynman.rows[1] theo đúng nó.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "whyItMatters",
+   "quote": "Số liệu đó là cơ sở để biết nên tin công cụ tới đâu.",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài gọi 5 câu hỏi là 'phép đo', 'độ tin cậy đã đo', 'kết luận có căn cứ' nhưng thân bài không nói giới hạn: 5 câu là mẫu rất nhỏ, cùng câu hỏi có thể ra câu trả lời khác ở lần sau, và kết quả chỉ đúng cho loại tài liệu đó. Giới hạn này chỉ xuất hiện một lần trong quiz[3].explanation ('Năm câu là mẫu nhỏ').",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph sau scenario hoặc callout 'Giới hạn': năm câu cho hướng, không cho tỷ lệ; hỏi lại câu sai một phần lần hai để xem lỗi có lặp không.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Chuẩn bị bộ câu hỏi",
+   "loai": "bien-tap",
+   "vi_sao": "Heading duy nhất của bài, là nhãn chứ không phải mệnh đề, mà phía dưới còn chứa cả bước chấm, bảng chấm và rút kết luận. Đọc heading không ra mạch lập luận (chuẩn mục 2 luật 2).",
+   "nguon": null,
+   "de_xuat": "Tách thành hai-ba heading dạng mệnh đề, vd. 'Câu hỏi phải viết trước khi mở công cụ', 'Bảng chấm chỉ có ích khi ghi được phần lệch'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].items[0]",
+   "quote": "Viết câu hỏi trước, hỏi công cụ sau.",
+   "loai": "bien-tap",
+   "vi_sao": "comparison rồi list đứng liền nhau không có paragraph nối (chuẩn mục 2 luật 1); list lặp lại gần nguyên các bước của flow ngay trên và của diagram.",
+   "nguon": null,
+   "de_xuat": "Bỏ list hoặc thay bằng paragraph giải thích vì sao viết câu hỏi trước khi hỏi chặn được thiên kiến bị câu trả lời dẫn dắt.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.question",
+   "quote": "Một câu trả lời đúng ý chính nhưng thiếu điều kiện áp dụng ở chú thích. Bạn ghi thế nào trong bảng chấm?",
+   "loai": "quiz",
+   "vi_sao": "practicePrompt và quiz[2] hỏi cùng một tình huống (đúng ý chính, thiếu ngoại lệ/điều kiện) và cùng đáp án 'sai một phần'; scenario cũng lặp lại đúng tình huống đó.",
+   "nguon": null,
+   "de_xuat": "Đổi quiz[2] sang tình huống chấm khác, vd. câu trả lời đúng nhưng trích sai trang, hoặc câu bẫy mà công cụ trả lời bằng kiến thức chung.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[2]",
+   "quote": "Sai một phần",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng 12 ký tự đứng cạnh ba phương án 34 ký tự - lệch khỏi dải ±20% (AGENTS.md luật 6), đáp án ngắn nhất lộ rõ.",
+   "nguon": null,
+   "de_xuat": "Viết đáp án đủ ý: 'Sai một phần, ghi rõ ngoại lệ bị bỏ sót'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Chọn tài liệu bạn biết rõ và được phép tải lên.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế vì sao ngoại lệ và chú thích hay bị bỏ sót (công cụ chỉ lấy vài đoạn gần câu hỏi nhất, chú thích và ngoại lệ nằm ở đoạn khác) không được giải thích, dù cả kết luận của dự án dựa vào nhận xét 'cần kiểm kỹ ngoại lệ và chú thích'.",
+   "nguon": null,
+   "de_xuat": "Thêm hai-ba câu giải thích vì sao câu hỏi về ngoại lệ là câu khó với trợ lý đọc tài liệu, để người học hiểu vì sao bộ câu hỏi phải có loại câu đó.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "explanation",
+   "quote": "\"Mới nhất\" không phải tiêu chí, vì bạn không cần công cụ chưa từng thấy nó.",
+   "loai": "su-pham",
+   "vi_sao": "Lời giải bác phương án 'mới nhất' bằng một câu khó hiểu, không nói đúng lý do sai (công cụ đọc tài liệu bạn đưa, không phụ thuộc nó đã thấy tài liệu hay chưa).",
+   "nguon": null,
+   "de_xuat": "Viết lại: 'Mới hay cũ không quan trọng: công cụ đọc chính bản bạn tải lên, nên điều cần là bạn biết rõ nội dung để chấm.'",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code, exercise hay mã trong câu hỏi; không có đoạn nào để chạy. Đã đọc kỹ mọi khối, quiz, câu mở đầu và practicePrompt."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Biến các kỹ năng của chặng thành một dự án có bảng chấm ba mức đúng / sai một phần / sai, với quiz hỏi cách chấm và cách rút kết luận chứ không hỏi định nghĩa.",
+ "giong_van": "Giọng gọn, thực tế, câu ngắn; nhưng chỉ một heading dạng nhãn và các bước dự án lặp lại ở diagram, flow, list, keyTakeaways và summary."
+}

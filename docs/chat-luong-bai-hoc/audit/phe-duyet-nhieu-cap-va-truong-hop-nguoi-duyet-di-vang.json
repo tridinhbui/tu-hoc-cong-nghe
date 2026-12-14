@@ -1,0 +1,111 @@
+{
+  "slug": "phe-duyet-nhieu-cap-va-truong-hop-nguoi-duyet-di-vang",
+  "id": 2466,
+  "unit": "L128-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Luồng xem người duyệt cấp một có đang vắng không.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là bước cốt lõi của cả bài nhưng chỉ được nêu: bài không nói luồng biết \"đang vắng\" từ đâu (bảng vắng mặt có ngày bắt đầu/kết thúc do người giữ luồng cập nhật, trạng thái trả lời tự động, lịch nghỉ phép), nên người học không dựng lại được bước này và không biết giới hạn của từng nguồn (quên cập nhật bảng thì luồng vẫn gửi cho người vắng).",
+      "nguon": null,
+      "de_xuat": "Viết rõ trong detail hoặc trong paragraph sections[3]: luồng đọc một bảng người duyệt có cột người thay thế và khoảng ngày vắng; nêu một câu về rủi ro khi bảng không được cập nhật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Người thay thế có đúng quyền hạn của cấp đó, không hơn.",
+      "loai": "su-pham",
+      "vi_sao": "Bài bỏ qua trường hợp hay gặp nhất của phê duyệt có người thay: người thay thế chính là người nộp đơn (hoặc cấp dưới của người nộp), dẫn tới tự duyệt đơn của mình. Không có quy tắc tách vai trò, luồng \"đúng quyền\" vẫn có thể cho một người vừa nộp vừa duyệt.",
+      "nguon": null,
+      "de_xuat": "Thêm vào mục list một ý: luồng kiểm người duyệt hoặc người thay thế không trùng người nộp; trùng thì chuyển lên đường lui.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khi nào cần nhiều cấp, khi nào không",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, nên đọc riêng heading không ra dàn ý (người thay thế, đường lui, cập nhật danh sách đều không có heading). Khối feynman ở sections[1] là nơi duy nhất giải thích thứ tự nối tiếp của hai cấp bằng hình ảnh, nhưng nó bị gập vào \"Học sâu hơn\".",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho phần người thay thế và đường lui (vd. \"Người vắng là điểm tắc, nên mỗi cấp cần người thay\") và đưa ý thứ tự nối tiếp vào paragraph hiển thị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Mỗi cấp một người thay thế, và một đường lui cuối cùng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn summary.keyIdea \"Mỗi cấp duyệt cần một người thay thế đăng ký sẵn và một đường lui cuối.\" và keyTakeaways[1], [3]; closing không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn, vd. chi phí của việc không thiết kế người thay là đơn dồn đúng lúc ít người xử lý nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Màu của tin nhắc để dễ phân biệt từng loại đơn",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu \"Màu của tin nhắc...\" và \"Giao diện biểu mẫu nộp đơn để trông mới hơn\" không phải sai lầm người học thật sự mắc (AGENTS.md luật 3), nên câu thực chất còn hai phương án; tương tự quiz[0].options[0] \"Đơn được gửi hai lần cho cùng một người để chắc chắn\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Chỉ cập nhật người duyệt chính, giữ nguyên người thay thế cũ\" hoặc \"Cập nhật sau khi người cũ đã rời đi\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.choices[0].label",
+      "quote": "Người thay thế duyệt, rồi đơn đi tiếp lên giám đốc khối vì từ 3 ngày",
+      "loai": "su-pham",
+      "vi_sao": "Ngưỡng \"từ 3 ngày\" chỉ xuất hiện trong task của aiLab (sections[7]); scenario không nhắc lại quy định, nên người học vào thẳng scenario không có căn cứ để chọn.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[8].nodes.s1.text một câu nêu quy định: đơn từ 3 ngày phải qua giám đốc khối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Đơn nhỏ thì kết thúc ở cấp một. Đơn vượt mức do quản lý đặt thì đi tiếp lên cấp hai.",
+      "loai": "bien-tap",
+      "vi_sao": "Flow có tiêu đề \"Một đơn đi qua hai cấp có người thay thế\" nhưng không có bước chờ cấp hai và kiểm người thay của cấp hai; người học thấy cơ chế người thay chỉ áp cho cấp một.",
+      "nguon": null,
+      "de_xuat": "Ghi trong detail rằng cấp hai lặp lại đúng bước kiểm vắng và thời hạn chờ như cấp một.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "người đã nghỉ việc vẫn nhận đơn là lỗi hay gặp nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định \"hay gặp nhất\" không có căn cứ trong bài; nên nói là một lỗi hay gặp.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"là một lỗi rất hay gặp\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab soát lỗi mô tả luồng do AI viết rất sát thực tế: mỗi lỗi (đổi ngưỡng 3 thành 5 ngày, tự duyệt sau 48 giờ, thêm cấp nhân sự) là đúng kiểu AI bịa cho luồng trông hoàn chỉnh.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ một heading nên bài đọc như một chuỗi khối hơn là một mạch lập luận; closing chép lại keyIdea."
+}

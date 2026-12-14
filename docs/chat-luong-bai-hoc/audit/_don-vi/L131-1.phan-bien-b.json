@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "dat-lich-hop-khong-qua-lai-mot-tuan",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là 9 khối trong sections (lead, feynman, heading, paragraph, list, comparison, flow, aiLab, callout, scenario, closing) không có chữ 'múi giờ', 'giờ quốc tế' hay 'quy đổi giờ'; khái niệm chỉ có ở keyTakeaways[4], quiz[4] và một nhiễu/explanation của quiz[0]. Nhưng lời buộc thổi phồng mức độ: đáp án đúng ('Tự kiểm phép đổi... ghi rõ hai giờ') suy ra được từ nguyên tắc bài dạy nhiều lần (đề xuất của AI là bản nháp, bạn tự kiểm; scenario s2 AI tính sai giờ), loại được 'Tin phép đổi của AI' và 'Bỏ hẳn giờ'. Phần chưa dạy chỉ là chi tiết 'ghi cả hai giờ'. Lỗ hổng phủ nội dung có thật nhưng nhẹ, không phải chấm một kỹ năng hoàn toàn mới.",
+    "bang_chung": "python3 dò regex 'múi|lệch giờ|giờ quốc tế|UTC|GMT' trên lib/lessons-data/dat-lich-hop-khong-qua-lai-mot-tuan.json: mọi trúng nằm ở quiz[0], quiz[4], keyTakeaways[4]; không trúng nào trong sections."
+  },
+  {
+    "slug": "bien-ban-hop-thanh-viec-co-ten-nguoi",
+    "where": "sections[5].segments[4].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Ghi chú gốc trong task chỉ có ba câu (Nam gửi nháp, Hùng+Mai bàn ngân sách, Lan hỏi pháp chế); không câu nào về 'các việc còn lại' hay 'buổi họp sau'. Theo đúng quy tắc sections[6].steps[2] và đề bài ('bấm những dòng AI viết sai hoặc tự thêm'), dòng này là AI tự thêm. Segment không có trường error nên SpotErrorLab coi nó là đúng; người bấm vào bị gắn nhãn 'Đoạn này đúng'. Tuy vậy ok = caught === errorIdx.length && falseFlags <= 1, nên người học bấm thêm dòng này vẫn qua bài; thiệt hại là phản hồi mâu thuẫn với quy tắc của bài, không chặn tiến độ hay điểm. Hạ từ High xuống Medium.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx: 'const ok = caught === errorIdx.length && falseFlags <= 1'; nhánh 'else if (on)' dùng c.spotFalse; lib/i18n/dictionaries/sections/lesson-block-practice.ts:29 spotFalse: \"Đoạn này đúng\"."
+  }
+]

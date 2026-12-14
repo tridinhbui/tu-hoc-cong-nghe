@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đẳng thức ghi trong phương án sai về toán: 500 ÷ 60 = 8,33 (tức 833% nếu đọc là tỷ lệ), không phải 8,3%; tương tự 500 ÷ 75 = 6,67. Đây là phương án nhiễu, khoá vẫn đúng ở index 2 (12% và 15%, khớp explanation), nên không chấm sai người hiểu bài; chỉ là chú thích phép tính của phương án nhiễu không khớp con số nó ghi. Có thể bào chữa rằng người học bấm máy ra 8,33 rồi gắn thêm dấu %, nhưng dấu '=' trong ngoặc vẫn khẳng định một đẳng thức sai. Mức Critical bị thổi phồng: không ảnh hưởng điểm, không khoá sai.",
+    "bang_chung": "python3: 500/60 = 8.333, 500/75 = 6.667, 60/500 = 0.12, 75/500 = 0.15; correct = 2 -> 'A là 12% (= 60 ÷ 500), B là 15% (= 75 ÷ 500)'"
+  },
+  {
+    "slug": "thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian",
+    "where": "sections[8].nodes.s2.choices[1].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chính bài học định nghĩa 'thử lại' là lặp lại cùng phép so: quiz 'hãy thử lại một lần để xem chênh lệch có lặp lại không', flow 'Nếu chênh lặp lại thì mới dùng tiêu đề thắng làm mặc định', callout 'thử lại một lần, và nếu khoảng chênh lặp lại thì tin hơn'. Nhãn nút 'good' lại nói thử với 'hai tiêu đề mới', và nút kết 'good' kết luận 'B nhỉnh hơn một lần nữa' - với hai tiêu đề mới thì không còn B cũ để so, nên không kiểm được sự lặp lại; realWorldExample mắc cùng lỗi. Bài mâu thuẫn với chính nó ở bước then chốt của phương pháp. Tuy vậy lựa chọn 'good' vẫn đúng tinh thần (không kết luận vội, thử tiếp) so với lựa chọn 'bad' và kịch bản không chấm điểm quiz, nên High hơi nặng; Medium hợp lý.",
+    "bang_chung": "sections[8].nodes.good.text: 'B nhỉnh hơn một lần nữa'; realWorldExample: 'thử lại tuần sau với hai tiêu đề mới để xem khoảng chênh có lặp lại không'"
+  }
+]

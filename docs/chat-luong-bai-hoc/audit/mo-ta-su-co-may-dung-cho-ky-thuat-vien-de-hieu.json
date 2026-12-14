@@ -1,0 +1,122 @@
+{
+  "slug": "mo-ta-su-co-may-dung-cho-ky-thuat-vien-de-hieu",
+  "id": 2170,
+  "unit": "L099-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Báo sự cố có ba phần: thấy gì, lúc nào, đã thử gì.",
+      "loai": "su-pham",
+      "vi_sao": "Mẫu ba dòng bỏ mất phần định danh: máy nào/vị trí nào trên dây chuyền và mã lỗi hiển thị trên màn hình/bảng điều khiển. Chính feynman.intro nói người trực cấp cứu hỏi \"ở đâu\", nhưng mẫu và mọi câu quiz không còn vế đó; ở xưởng nhiều máy, tin nhắn thiếu tên máy và mã lỗi vẫn buộc kỹ thuật viên hỏi lại.",
+      "nguon": null,
+      "de_xuat": "Thêm vào mẫu dòng \"Máy/vị trí + mã lỗi trên màn hình (nếu có)\" trong list sections[5] và trong responses của aiLab, hoặc nói rõ vì sao bài coi nó là mặc định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao \"máy hư\" chưa đủ",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; chart, list, aiLab, callout, scenario nối nhau không có heading nào dẫn lập luận, nên đọc heading không ra dàn ý (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading mệnh đề, ví dụ \"Quan sát thì kiểm được, kết luận thì không\" trước list và \"AI soạn mẫu, bạn gạch chỗ đoán\" trước aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Báo sự cố tốt chỉ kể điều thấy, giờ xảy ra và việc đã thử.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu \"thấy gì, lúc nào, đã thử gì\" lặp ở whyItMatters, explanation, summary.keyIdea, summary.formula, keyTakeaways[0], feynman.oneLiner và closing; closing không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing/keyIdea để thêm góc nhìn, ví dụ cái giá của một chữ đoán sai hướng, thay vì chép lại ba thành phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Tổng phút dừng của hai ca?",
+      "loai": "quiz",
+      "vi_sao": "Câu này chỉ kiểm phép nhân cộng, không kiểm kỹ năng mô tả sự cố; còn quiz[0] gần như chép lại openingQuestion và practicePrompt. Năm câu quiz phần lớn hỏi lại cùng một ý \"chọn dòng chỉ có quan sát\".",
+      "nguon": null,
+      "de_xuat": "Thay quiz[4] bằng câu chẩn đoán: cho một tin nhắn thật, hỏi thiếu thông tin nào khiến kỹ thuật viên phải gọi lại; thay quiz[0] bằng câu về cách ghi \"chưa rõ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].label",
+      "quote": "Lưu ý",
+      "loai": "su-pham",
+      "vi_sao": "Khối callout duy nhất trong thân bài là lưu ý an toàn; không có callout \"Sai lầm thường gặp\" trong thân bài (chuẩn mục 2), sai lầm chính chỉ nằm ở summary.commonMistake và feedback của aiLab.",
+      "nguon": null,
+      "de_xuat": "Thêm callout \"Bẫy\" về việc viết nguyên nhân đoán như sự thật, kèm ví dụ bạc đạn/cảm biến đang ở scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[1].expr",
+      "quote": "x*max(mins-saved,0)",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ chỉ vẽ hai đường thẳng x*hằng số nên không cho thấy cơ chế nào ngoài phép nhân; khi kéo \"phút tiết kiệm\" ≥ \"phút mỗi lần dừng\" đường báo rõ về 0, ngụ ý báo rõ xoá hết thời gian dừng.",
+      "nguon": null,
+      "de_xuat": "Giới hạn saved theo phần thời gian hỏi lại (ví dụ ≤ một nửa mins) hoặc đổi sang flow/feynman cho bài không có đại lượng thật (chuẩn khối chart luật 4).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Bạn trả lời được ngay vì đã nhìn kỹ.",
+      "loai": "bien-tap",
+      "vi_sao": "Scenario mâu thuẫn nội bộ: s2 khẳng định bạn đã nhìn kỹ, rồi lựa chọn \"dù thực ra chưa để ý\"; tiêu đề \"Sếp hỏi lúc máy dừng\" và s1 là tin cho sếp, nhưng s2 lại \"Kỹ thuật viên đọc xong\".",
+      "nguon": null,
+      "de_xuat": "Bỏ vế \"vì đã nhìn kỹ\", và cho s1 nhắn kỹ thuật viên (hoặc đổi tiêu đề).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba phương án nhiễu lần lượt bỏ bớt lần dừng, đếm sai đại lượng hoặc quên nhân ở một ca.",
+      "loai": "quiz",
+      "vi_sao": "\"lần lượt\" gắn mô tả với thứ tự phương án, nhưng thứ tự đã bị balanceLessonQuizzes đảo (đang là 5 lần, 35, 85, 65), nên thứ tự mô tả không khớp màn hình.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng con số: \"35 bỏ bớt lần dừng, 5 đếm số lần, 65 quên nhân ở ca chiều\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại hai biểu thức ở hai đầu thanh trượt (mins 5-40, saved 0-15, x 1-8): không NaN/âm; đường thứ hai về 0 khi saved ≥ mins."
+    },
+    {
+      "where": "quiz[4].options",
+      "ket_qua": "khop",
+      "ghi_chu": "3×15+2×20=85; 3×15+20=65; 15+20=35; 3+2=5 - khớp phép tính ghi trong ngoặc."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt rõ quan sát với kết luận bằng tình huống thật và aiLab cho thấy hậu quả của từng cách viết yêu cầu.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng một ý ba thành phần bị nhắc lại ở gần như mọi trường."
+}

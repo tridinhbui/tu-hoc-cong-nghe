@@ -1,0 +1,100 @@
+{
+  "slug": "du-an-nho-bang-kiem-bi-mat-truoc-khi-ra-mat",
+  "id": 2593,
+  "unit": "L141-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 4,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Tám mục là đủ cho một sản phẩm nhỏ: khoá và mật khẩu, tài khoản quản trị, dữ liệu khách, email cá nhân, nhật ký, sao lưu, người phụ trách, và việc cần làm khi lộ khoá.",
+      "loai": "su-pham",
+      "vi_sao": "Bài là \"dự án nhỏ\" nhưng chỉ nêu tên tám mục; người học không thấy một bảng mẫu nào với câu hỏi có/không, cách kiểm và người giữ cho từng mục, nên sản phẩm của dự án chưa được trình diễn lần nào trước khi bị bảo tự làm.",
+      "nguon": null,
+      "de_xuat": "Thay paragraph này (giữ nguyên vị trí) bằng một paragraph ngắn + bảng mẫu tám dòng: câu hỏi có/không, cách kiểm cụ thể, người giữ; hoặc đặt bảng mẫu sau aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[4].detail",
+      "quote": "Ra mắt khi các mục quan trọng đều đạt.",
+      "loai": "su-pham",
+      "vi_sao": "Quyết định ra mắt dựa trên \"mục quan trọng\" nhưng bài không nói mục nào là chặn ra mắt và mục nào được phép ra mắt kèm kế hoạch sửa; người học không có tiêu chí để phân loại.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong flow hoặc paragraph: đánh dấu mục \"chặn\" (khoá lộ, quyền quản trị thừa, dữ liệu khách công khai) khác với mục \"sửa trong tuần\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Tám mục cho một trang",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; flow, comparison, callout đứng không có heading dẫn, và khối aiLab (nhờ AI gợi ý) đến trước flow giải thích quy trình lập và chấm bảng, nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (vd. \"Một ô chỉ đạt khi ghi được cách kiểm\") và trước comparison; cân nhắc đưa phần quy trình lên trước khối aiLab bằng cách thay nội dung, không chèn khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Bảng kiểm không thay cho hiểu biết: nó chặn việc bỏ sót một mục nhỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép gần nguyên văn feynman.oneLiner \"Bảng kiểm không thay cho hiểu biết, nó chặn việc bỏ sót một mục nhỏ.\" - chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, vd. ô \"chưa rõ\" là nơi bảng kiểm trả công nhiều nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Sản phẩm có màu sắc đúng với thương hiệu công ty hay chưa",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu (màu thương hiệu, số lượt dùng thử, duyệt tên) lạc chủ đề chứ không phải sai lầm thật về bí mật (AGENTS.md luật 3); đáp án đúng lại ngắn hẳn (40 ký tự so với 52-57), nên câu được loại trừ bằng chủ đề và độ dài.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng sai lầm thật: \"Khoá nằm trong tệp .env đã đẩy lên kho riêng nên coi như an toàn\", \"Mật khẩu quản trị dùng chung cho cả nhóm cho tiện\"...",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Đổi thành đạt cho gọn vì chưa thấy gì sai",
+      "loai": "quiz",
+      "vi_sao": "41 ký tự cạnh ba phương án 58-62 ký tự, lệch khỏi dải ±20% (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu bằng lý do người học hay dùng, vd. \"vì bảy ô kia đều đạt và chưa ai báo lỗi gì\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Ba bài vừa rồi cho bạn từng mảnh: khoá bí mật, tài khoản quản trị, danh sách thứ cần che, việc khi lộ khoá.",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn mảnh đến từ bốn bài (bài 10 khoá bí mật, 11 tài khoản quản trị, 12 thứ cần giữ kín, 13 lộ khoá), không phải ba.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Bốn bài vừa rồi\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản tự chấm cho thấy rõ vì sao ô \"chưa rõ\" nguy hiểm và vì sao \"đường dẫn khó đoán không phải khoá\", gắn chặt với việc người học sẽ làm trước ngày ra mắt.",
+  "giong_van": "Câu ngắn, tự nhiên, ví von phi công hợp; nhưng bài chỉ có một heading nên đọc như một chuỗi khối hơn là một mạch lập luận."
+}

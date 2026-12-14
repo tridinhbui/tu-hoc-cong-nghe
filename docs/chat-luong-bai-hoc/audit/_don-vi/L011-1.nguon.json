@@ -1,0 +1,37 @@
+{
+  "unit": "L011-1",
+  "claims": [
+    {
+      "slug": "do-tin-cay-do-bang-gi",
+      "where": "sections[2].text (callout 'Thời gian hoạt động'); lặp lại ở explanation và quiz[0].explanation",
+      "quote": "Một hệ thống trả về lỗi cho một phần mười số yêu cầu, hoặc mất mười giây để tải một trang, vẫn được tính là đang chạy theo mọi phép đo về thời gian hoạt động.",
+      "claim": "Mọi phép đo uptime đều tính hệ thống trả lỗi 10% yêu cầu là đang chạy.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://aws.amazon.com/s3/sla/",
+          "trich": "Monthly Uptime Percentage is calculated by subtracting from 100% the average of the Error Rates"
+        }
+      ],
+      "de_xuat": "Bỏ chữ 'mọi'. Viết: 'vẫn được tính là đang chạy theo phép đo thời gian hoạt động kiểu kiểm tra tiến trình hoặc ping máy chủ'. Có thể nói thêm rằng nhiều SLA đám mây (ví dụ Amazon S3) đã tính uptime từ tỷ lệ lỗi chính vì lý do này.",
+      "ghi_chu": "SLA của Amazon S3 tính Monthly Uptime Percentage bằng 100% trừ tỷ lệ lỗi trung bình (InternalError/ServiceUnavailable) của từng khoảng 5 phút, nên một hệ thống lỗi 10% yêu cầu sẽ bị trừ uptime ở đó. Vì vậy 'mọi phép đo' là khái quát quá mức. Ý chính của bài (kiểm tra tiến trình còn sống không phản ánh trải nghiệm người dùng) vẫn đúng với uptime đo theo heartbeat/ping. Tôi cũng định đối chiếu SLA của Google Cloud nhưng không mở được trang (nội dung bị cắt), và lượt tìm kiếm web của lượt này đã hết."
+    },
+    {
+      "slug": "sli-slo-va-sla",
+      "where": "sections[11].lines[0] (closing); lặp lại ở quiz[4].explanation",
+      "quote": "Người dùng truy cập qua mạng di động không phân biệt được giữa ba con số chín và bốn con số chín, vì đường truyền của họ đã gây gián đoạn nhiều hơn thế.",
+      "claim": "Người dùng mạng di động không phân biệt được 99,9% với 99,99%.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://sre.google/sre-book/embracing-risk/",
+          "trich": "a user on a 99% reliable smartphone cannot tell the difference between 99.99% and 99.999%"
+        }
+      ],
+      "de_xuat": "Đổi thành 'không phân biệt được giữa bốn con số chín và năm con số chín (99,99% và 99,999%), vì điện thoại và mạng của họ chỉ tin cậy khoảng 99%', cho khớp với ví dụ gốc trong sách SRE của Google.",
+      "ghi_chu": "Ví dụ gốc trong chương 'Embracing Risk' của sách SRE là điện thoại tin cậy 99% so với 99,99% và 99,999%, tức bốn và năm con số chín, không phải ba và bốn. Lập luận của bài vẫn hợp lý về hướng, nhưng con số lệch khỏi nguồn và yếu hơn: 0,1% lỗi ở mức ba con số chín đã là một phần mười của mức 1% gián đoạn từ mạng. Không tìm được số liệu độc lập về độ tin cậy mạng di động vì lượt tìm kiếm web của lượt này đã hết."
+    }
+  ]
+}

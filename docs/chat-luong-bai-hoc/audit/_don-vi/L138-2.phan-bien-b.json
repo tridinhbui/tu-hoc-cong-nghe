@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tim-thong-tin-thua-trong-mot-bao-cao-loi",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc hết 9 khối sections (lead, feynman, heading, list 'Năm thứ thường thiếu', aiLab, callout, scenario, flow, closing): không khối nào bàn chuyện chọn bản báo nào xử lý trước khi có nhiều bản; nguyên tắc chỉ xuất hiện ở keyTakeaways[3] 'Ưu tiên bản báo làm lại được ngay.' và quiz[4]. Phần 'không dạy' là có thật. Tuy nhiên trong bốn phương án, đáp án khoá vẫn là phương án tốt nhất (ba nhiễu là 'nhiều chữ gấp', 'dài nhất', 'đến đầu tiên' đều sai rõ), nên người hiểu bài không bị chấm sai; lỗi là kiểm một nguyên tắc chưa dạy và nêu nó như quy tắc chung trong keyTakeaways, bỏ qua mức ảnh hưởng/độ nghiêm trọng vốn là tiêu chí ưu tiên chuẩn trong xử lý sự cố (ma trận ảnh hưởng × mức khẩn). Vì đáp án không sai giữa các lựa chọn được đưa ra, hạ từ High xuống Medium.",
+    "bang_chung": "lib/lessons-data/tim-thong-tin-thua-trong-mot-bao-cao-loi.json: sections không có từ 'ưu tiên'/'trước' theo nghĩa xếp thứ tự bản báo; keyTakeaways[3]='Ưu tiên bản báo làm lại được ngay.'; quiz[4].explanation chỉ nói 'cho phép bắt đầu sửa ngay'. Không tra được nguồn ngoài (hết hạn mức WebSearch), lập luận về ảnh hưởng × khẩn cấp dựa trên thực hành ITIL phổ biến, không kèm URL."
+  },
+  {
+    "slug": "dan-thong-bao-loi-cho-ai-can-kem-nhung-gi",
+    "where": "openingOptions[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đề chỉ nêu một dòng chứa email khách là dữ liệu nhạy cảm. Phương án [3] 'Thay email khách bằng chỗ trống như [EMAIL], giữ nguyên các dòng còn lại' trùng gần như nguyên văn với cách bài dạy: explanation 'thay bằng nhãn như [EMAIL KHÁCH]', keyTakeaways[1] 'Thay chữ nhạy cảm bằng nhãn như [EMAIL], đừng xoá trắng', flow bước 3 'Viết [TÊN KHÁCH], [EMAIL]'. Phương án khoá [2] lại cho phép 'Xoá', điều keyTakeaways[1] và quiz[1] nói là kém hơn nhãn. Lối đọc bảo vệ duy nhất (các dòng khác có thể còn thông tin nhạy cảm) không có căn cứ trong đề. Người học trả lời đúng điều bài dạy bị đánh sai rồi đọc explanation khẳng định chính lựa chọn của mình. Hạ xuống Medium vì đây là câu mở đầu dạng thử-trước (OpeningQuestionBlock trong components/LessonPageClient.tsx chỉ nhận correct/explanation), không ghi vào quiz_score.",
+    "bang_chung": "openingOptions[3] vs keyTakeaways[1] 'Thay chữ nhạy cảm bằng nhãn như [EMAIL], đừng xoá trắng.'; openingOptions[2] (khoá, correctOption=2) bắt đầu bằng 'Xoá hoặc thay'; quiz[1].correct=2 'Nhãn cho AI biết chỗ đó từng có một tên khách'. components/LessonPageClient.tsx:294-300 render OpeningQuestionBlock riêng, không qua quiz chấm điểm."
+  }
+]

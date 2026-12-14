@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "chuyen-tep-khach-hang-qua-zalo-email-ca-nhan-vi-sao-la-diem-ro",
+    "where": "sections[5].right.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: sections[5].right khẳng định không điều kiện 'Công ty vẫn còn một bản duy nhất', diagram[3] lặp lại 'tệp vẫn một bản duy nhất', closing nói 'chia sẻ có quyền thì giữ được một bản'. Trên Google Drive, chặn tải/in/sao chép là một hộp kiểm người chia sẻ phải tự bỏ chọn, nên mặc định người xem tải về được; kể cả khi chặn, chụp màn hình vẫn tạo bản sao, và thu hồi quyền không xoá bản đã tải. Bài chỉ nói giới hạn này trong quiz[1].explanation ('không tự động mã hoá hoặc cấm tải về') - thân bài chưa dạy, và practicePrompt còn chấm 'quyền chỉ xem, hết hạn sau ba ngày' là cách tự thu hồi được. Tuy vậy lời khuyên chính (chia sẻ đường dẫn có quyền thay vì gửi đính kèm) vẫn đúng và giảm rủi ro thật, nên 'dẫn tới làm sai' là thổi phồng: người học làm theo bài vẫn tốt hơn gửi Zalo, chỉ thiếu bước bật chặn tải về và hiểu sai rằng thu hồi là xoá sạch. Hạ xuống Medium.",
+    "bang_chung": "https://support.google.com/drive/answer/2494893 - mục 'Prevent downloading or copying': 'clear the checkbox for Viewers, Commenters, or both' (phải tự bỏ chọn => mặc định được tải). Đối chiếu trong bài: sections[5].right.text, diagram[3].label, quiz[1].explanation, practicePrompt.options[0]."
+  },
+  {
+    "slug": "chuyen-tep-khach-hang-qua-zalo-email-ca-nhan-vi-sao-la-diem-ro",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là không khối nào trong sections (lead, feynman, heading, paragraph, flow, comparison, callout, scenario, aiLab, closing) dạy phải làm gì khi đã lỡ gửi nhầm; ý 'báo sớm cho người phụ trách' chỉ có ở keyTakeaways[3] và application.secondary. Nhưng mức High là quá: lý do 'tự xoá tin không đủ' suy ra được từ sections[3] và sections[4] (tệp đã nằm trong máy người nhận, không có nút xoá chung), và ba distractor (coi như chưa có gì, nhắn 'đừng mở', chờ phàn nàn) bị loại bằng chính logic bài đã dạy. Câu vẫn chấm đúng người hiểu bài; khiếm khuyết là thiếu một khối dạy, không làm sai điểm.",
+    "bang_chung": "Duyệt sections[0..9]: không có chuỗi 'gửi nhầm' hay 'báo'. keyTakeaways[3] = 'Lỡ gửi nhầm thì báo sớm cho người phụ trách.' sections[4].steps[4].detail = 'không có nút xoá chung'."
+  },
+  {
+    "slug": "chuyen-tep-khach-hang-qua-zalo-email-ca-nhan-vi-sao-la-diem-ro",
+    "where": "whyItMatters",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu 'Phần lớn dữ liệu khách rời công ty không qua một vụ tấn công' là khẳng định định lượng không nguồn, và chính người audit thừa nhận không chứng minh được là sai. Tôi không lấy được số liệu chính thống (Verizon DBIR) trong lượt này để kiểm. Cách đo cũng mơ hồ: 'dữ liệu rời công ty' rộng hơn 'vụ vi phạm được báo cáo', nên số liệu breach không trực tiếp bác bỏ. Đây là câu mở bài, không bị quiz chấm; nên viết mềm lại ('rất nhiều' hoặc 'thường') thay vì 'phần lớn', mức Low chứ không High.",
+    "bang_chung": "Không có phép đo hay nguồn kiểm chứng được trong lượt này (giới hạn tìm kiếm web đã hết); bài không trích nguồn cho con số."
+  }
+]

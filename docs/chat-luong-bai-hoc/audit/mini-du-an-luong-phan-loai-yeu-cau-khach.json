@@ -1,0 +1,133 @@
+{
+  "slug": "mini-du-an-luong-phan-loai-yeu-cau-khach",
+  "id": 2434,
+  "unit": "L125-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Chiếm 44% (= 18 chia 40, lấy nhầm nhóm Đơn hàng), nên tách ngay",
+      "loai": "dap-an",
+      "vi_sao": "18 chia 40 bằng 0,45 tức 45%, không phải 44%; phép tính ghi trong phương án nhiễu sai.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Chiếm 45% (= 18 chia 40, lấy nhầm nhóm Đơn hàng)'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].responses[0].text",
+      "quote": "4. Xin xuất hoá đơn công ty (Còn lại, vì chưa có nhóm riêng)",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngay trong câu trả lời 'tốt' này, danh sách từ khoá nhóm Thanh toán có 'hoá đơn' ('Thanh toán: hoàn tiền, thanh toán, hoá đơn, ...'), nên yêu cầu 'Xin xuất hoá đơn công ty' sẽ khớp nhóm Thanh toán chứ không vào Còn lại. Kết quả mong đợi của ca thử mẫu sai theo chính luật của nó; scenario s2, quiz[1] và realWorldExample đều dựa trên giả định ca hoá đơn công ty rơi vào nhánh còn lại. Khối aiLab là khối thực hành đầu tiên nên người học thấy và chép mẫu này.",
+      "nguon": null,
+      "de_xuat": "Hoặc bỏ 'hoá đơn' khỏi từ khoá Thanh toán (dùng 'hoá đơn thiếu', 'hoá đơn sai'), hoặc giữ và biến chính chỗ trùng này thành bài học: ca thử số 4 lộ ra từ khoá chồng nhóm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Một luồng phân loại tốt có ba nhóm, một nhánh còn lại, một người nhận thật và năm ca thử.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không thống nhất 'ba nhóm' có gồm nhánh còn lại hay không: summary và application ('Ghi ba nhóm, người nhận của từng nhóm, người nhận nhánh còn lại') coi là ba nhóm cộng nhánh còn lại; flow và aiLab chỉ có Đơn hàng, Thanh toán và Còn lại; realWorldExample có Đơn hàng, Thanh toán, Khác. quiz[1].options[1] 'từ khoá của cả ba nhóm' giả định ba nhóm có từ khoá, không khớp flow.",
+      "nguon": null,
+      "de_xuat": "Chốt một mô hình (hai nhóm có điều kiện + nhánh còn lại = ba đích) và sửa summary, application, quiz[1] theo đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Thử từ khoá trên yêu cầu thật đã che thông tin cá nhân",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng khuyên thử trên yêu cầu thật đã che, trong khi aiLab của bài chấm 'Dùng yêu cầu bịa' là đúng, quiz[4] và bài 13 của chặng (chay-thu-voi-du-lieu-gia-truoc-khi-bat) dạy dùng dữ liệu giả. Việc kiểm từ khoá trên yêu cầu thật đã che không được dạy trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài phân biệt: kiểm độ phủ từ khoá trên yêu cầu thật đã che, còn chạy thử luồng trước khi bật thì dùng dữ liệu giả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[2].detail",
+      "quote": "Nếu không phải Đơn hàng mà có từ khoá thanh toán thì báo người phụ trách tiền.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế khớp theo thứ tự (nhánh đầu khớp thì thắng) được quiz[1] và practicePrompt hỏi ('kiểm thứ tự nhánh') nhưng chỉ ngầm hiện trong chữ 'Nếu không phải Đơn hàng'; thân bài không giải thích vì sao thứ tự nhánh quyết định kết quả khi một yêu cầu chứa từ khoá hai nhóm.",
+      "nguon": null,
+      "de_xuat": "Làm giàu detail hoặc thêm một đoạn: yêu cầu chứa cả 'đơn' và 'hoàn tiền' sẽ vào nhóm xét trước, nên đặt nhóm hẹp hơn lên trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bad1.text",
+      "quote": "Ngày đầu, yêu cầu hoá đơn công ty không vào nhóm nào và nằm im, khách gọi lại vào ngày thứ ba.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiết kế trên giấy đã có nhánh còn lại gửi người trực, nên yêu cầu không khớp sẽ tới người trực chứ không 'nằm im'; hệ quả của việc bỏ qua chạy thử không khớp với thiết kế đang dựng.",
+      "nguon": null,
+      "de_xuat": "Viết hệ quả khớp với thiết kế, ví dụ nhánh còn lại bị dựng thiếu người nhận nên yêu cầu nằm im.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Đọc thư, dán nhãn, báo đúng người - và có bảng năm ca thử trong tay.",
+      "loai": "su-pham",
+      "vi_sao": "Bảng năm ca thử được hứa ở subtitle nhưng thân bài không có bảng nào; năm ca chỉ xuất hiện trong câu trả lời mô phỏng của aiLab. Bài là mini dự án nhưng chỉ có một heading và list nhắc tên bốn bài trước; không có khối nào cho người học tự lập bảng ca thử.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối comparison bằng bảng (conceptTable hoặc paragraph) năm ca thử với nhóm mong đợi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Điều kiện từng nhóm và bảng lương của nhân viên phụ trách",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa (bảng lương, danh sách mọi khách cũ, nút xoá yêu cầu) bị loại ngay; câu chỉ hỏi định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay bằng thiếu sót thật: thiếu nhánh còn lại; thiếu bước báo người nhận; thiếu ghi nhật ký.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Ba nhóm, một nhánh còn lại, năm ca thử, một bản nhật ký.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại summary.keyIdea và keyTakeaways[0] thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing nói điều thiết kế trên giấy cho phép làm mà dựng thẳng không cho.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại: 8/40=20%, 14/40=35%, 8/100=8% khớp; 18/40=45% nhưng phương án ghi 44%."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chay-thu-voi-du-lieu-gia-truoc-khi-bat",
+      "noi_dung": "Bài 13 dạy chạy thử bằng dữ liệu bịa, không dùng khách thật; quiz[3] của bài này lấy 'thử trên yêu cầu thật đã che' làm đáp án đúng mà không phân biệt hai mục đích."
+    }
+  ],
+  "diem_manh": "Gom đúng bốn bài trước (điều kiện, nhánh còn lại, ca thử, nhật ký) thành một thiết kế có nhánh còn lại và vòng đọc lại hằng tuần.",
+  "giong_van": "Câu ngắn và rõ, nhưng bài mỏng cho một mini dự án: một heading, nhiều ý lặp giữa summary, keyTakeaways và closing, và số nhóm không nhất quán."
+}

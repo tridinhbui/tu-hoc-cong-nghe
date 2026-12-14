@@ -1,0 +1,116 @@
+{
+  "slug": "con-nguoi-trong-vong-lap",
+  "id": 1853,
+  "unit": "L080-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[12].nodes.chuyen_o.text",
+      "quote": "Việc ít rủi ro chuyển sang ô AI làm, người duyệt chỉ giữ những việc đáng đọc nên còn đọc thật.",
+      "loai": "dap-an",
+      "vi_sao": "Kết thúc 'good' của scenario thưởng cho việc chuyển 'nháp trả lời phí giao' (trả lời khách, email đã gửi không thu hồi được - chính bài xếp 'Trả lời khách về thời gian giao hàng' là thấp + không sửa được = ô 2) sang ô AI làm chỉ vì người duyệt hiếm khi sửa. quiz[4] lại khoá đáp án đòi CẢ HAI điều kiện ('và việc đó sửa lại được'), và explanation của nó gọi chuyển ô thiếu điều kiện thứ hai là sai. Người học đi theo nhánh 'good' học đúng điều quiz chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi việc trong node co_ten thành một việc sửa lại được (vd. gắn nhãn hoặc tóm tắt nội bộ đang ở ô 2), hoặc giữ việc trả lời khách nhưng để nhánh đúng là 'giữ ở ô 2, giảm tải bằng rà mẫu' và nói rõ vì sao không chuyển được.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[2]",
+      "quote": "Mỗi tháng đọc lại: ô 2 có việc nào người duyệt gần như không phải sửa không? Ô 1 có lỗi nào lọt ra ngoài không? Đó là lúc chuyển ô, theo cả hai chiều.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài (list này và flow sections[11].steps[4]) chỉ nêu một điều kiện chuyển ô là tỷ lệ sửa thấp; điều kiện 'việc đó sửa lại được' mà quiz[4] dùng làm điểm phân biệt đáp án chỉ xuất hiện trong explanation của quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm vào câu này: chỉ chuyển xuống ô 1 khi việc đó sửa lại được; việc không đảo ngược thì tỷ lệ đúng cao chỉ cho phép giảm cách duyệt (rà mẫu), không bỏ duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai câu hỏi cho mỗi việc",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn ('Hai câu hỏi cho mỗi việc', 'Ai chịu trách nhiệm', 'Nhật ký để kiểm tra lại'); đọc riêng các heading không ra mạch lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, vd. 'Mức thiệt hại và khả năng sửa lại quyết định ai duyệt', 'Lời chatbot nói là lời của công ty'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].steps[1].detail",
+      "quote": "Một email nằm nhầm thư mục khác xa một cam kết hoàn tiền sai với khách.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chép nguyên văn từ list sections[2].items[0]; hai câu hỏi (thiệt hại, sửa được) lặp ở diagram, list, flow, exercise.task, scenario, keyTakeaways, summary.formula và quiz[0] - flow không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Cho flow một việc mới đi qua từng bước (vd. 'thông báo tăng giá'), thay vì lặp lại câu ví dụ của list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Tên công cụ và phiên bản mô hình đang dùng",
+      "loai": "quiz",
+      "vi_sao": "Ghi phiên bản mô hình là thông tin có ích khi điều tra sự cố; explanation không nói vì sao phương án này không đủ, nên người hiểu bài có thể thấy nó đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation: tên công cụ/phiên bản có ích nhưng không trả lời được 'ai duyệt, sửa gì' - câu hỏi đầu tiên khi khách khiếu nại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].starter",
+      "quote": "Đăng bài sai lên trang của công ty",
+      "loai": "bien-tap",
+      "vi_sao": "Tên việc là 'đăng bài sai' - không ai giao cho AI việc đăng bài sai; việc là 'đăng bài lên trang công ty', còn 'sai' là hậu quả có thể xảy ra.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Đăng bài lên trang của công ty' ở cả starter, solution và expectedOutput.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "\"Duyệt cho có\" là gì, và vì sao nguy hiểm?",
+      "loai": "quiz",
+      "vi_sao": "Ba trên năm câu quiz là nhớ lại định nghĩa/danh sách (quiz[0], quiz[2], quiz[3]); chỉ quiz[1] và quiz[4] hỏi áp dụng.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu thành tình huống: cho một việc cụ thể và hỏi xếp ô nào, hoặc cho một đoạn nhật ký và hỏi có nên chuyển ô.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy python3: xếp sai đúng hai việc như task nói (giao hàng -> ô 1, đăng bài -> ô 3); không khớp expectedOutput, đúng như yêu cầu starter phải trượt."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng bốn dòng expectedOutput. Bốn trường hợp phủ đủ bốn tổ hợp (thấp/cao x sửa được/không), nên không qua được bằng một điều kiện đơn."
+    },
+    {
+      "where": "sections[4] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Khối language text là khung bảng, không phải mã."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một quy tắc hai trục rõ ràng được dạy, đem vào bài tập Python chạy được phủ đủ bốn tổ hợp, và neo vào một vụ thật (Air Canada 2024) được kể đúng.",
+  "giong_van": "Câu ngắn, ví dụ văn phòng cụ thể, nhưng heading là nhãn và hai câu hỏi cốt lõi bị nhắc lại gần nguyên văn ở bảy tám chỗ."
+}

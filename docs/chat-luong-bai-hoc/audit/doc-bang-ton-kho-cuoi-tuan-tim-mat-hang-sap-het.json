@@ -1,0 +1,127 @@
+{
+  "slug": "doc-bang-ton-kho-cuoi-tuan-tim-mat-hang-sap-het",
+  "id": 2146,
+  "unit": "L096-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Số lượng tối thiểu cần giữ để không đứt hàng khi chờ hàng về",
+      "loai": "ky-thuat",
+      "vi_sao": "Quiz hỏi định nghĩa \"mức an toàn\" nhưng thân bài không định nghĩa nó ở đâu (chỉ có ở keyTakeaways và lời giải quiz). Định nghĩa được khoá là của điểm đặt hàng lại (nhu cầu trong thời gian chờ hàng + phần đệm), không phải của tồn kho an toàn (safety stock) - phần đệm cho biến động, nằm trên nhu cầu trong thời gian chờ. Người học gặp bảng thật có cột \"tồn kho an toàn\" theo nghĩa chuẩn rồi lọc tồn < cột đó sẽ chỉ bắt được hàng đã vào vùng khẩn cấp, bỏ sót hàng đã qua điểm đặt lại.",
+      "nguon": null,
+      "de_xuat": "Định nghĩa trong thân bài (paragraph sau heading) bằng tên đúng: gọi ngưỡng này là \"điểm đặt hàng lại\" = bán mỗi ngày × số ngày chờ hàng (+ phần đệm), và nói một câu rằng \"tồn kho an toàn\" trong nhiều bảng là phần đệm riêng, nhỏ hơn ngưỡng này.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "AI lọc chính xác theo những gì bảng ghi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mức về mô hình ngôn ngữ: lọc 300 dòng dán vào khung chat có thể bỏ sót dòng, đọc nhầm số hoặc thêm dòng không có. Bài dạy rằng lỗi duy nhất cần kiểm là bảng lệch thực tế (keyTakeaways cũng nói \"AI lọc theo đúng những gì bảng ghi\"), nên đếm vài ngăn ngoài kho không phát hiện được dòng AI lọc sót ở giữa bảng. Người học sẽ tin phần lọc là chính xác và chỉ kiểm sai phía.",
+      "nguon": null,
+      "de_xuat": "Nói rõ có hai nguồn sai: bảng lệch thực tế và AI đọc/lọc sai. Với việc lọc theo một ngưỡng có sẵn trong cột, gợi ý dùng bộ lọc hoặc công thức của bảng tính (kết quả xác định), hoặc yêu cầu AI trả số dòng gốc rồi đối chiếu tổng số dòng thoả điều kiện bằng COUNTIF.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Kéo thanh trượt số tồn và mức an toàn (tính bằng ngày chờ hàng).",
+      "loai": "bien-tap",
+      "vi_sao": "Thanh trượt thứ hai có nhãn \"Số ngày chờ hàng về\" (thời gian chờ), nhưng chú thích gọi nó là \"mức an toàn\" - lẫn thêm một lần nữa giữa thời gian chờ, ngưỡng đặt lại và tồn kho an toàn. Chú thích còn nói \"đường xanh\" trong khi màu do bộ vẽ quyết định.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Kéo thanh trượt số tồn và số ngày chờ hàng về. Khi đường số ngày còn đủ bán nằm dưới đường số ngày chờ, mặt hàng sẽ hết trước khi hàng về.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "8 ngày",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là số trần 6 ký tự, ba phương án nhiễu đều dài ~40 ký tự vì mang phép tính. Phương án ngắn nhất duy nhất là đáp án ở câu này (AGENTS.md luật 6): đoán được mà không cần chia.",
+      "nguon": null,
+      "de_xuat": "Cho đáp án đúng mang phép tính tương tự: \"8 ngày (= 240 ÷ 30)\", hoặc rút gọn chú thích của các nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Số ngày đủ bán = tồn ÷ bán mỗi ngày; nếu nhỏ hơn số ngày chờ hàng → đặt ngay.",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc bỏ qua hàng đã đặt nhưng chưa về và độ dao động của số bán; bài không nói giới hạn này ở đâu. Áp đúng quy tắc mỗi thứ Sáu cho một mặt hàng đã có đơn đang về sẽ đặt trùng. Bài sau (du-tru-dat-hang-tu-lich-su-ban-don-gian) có nhắc \"số đã đặt nhưng chưa về\", bài này thì không.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph: tính trên tồn + hàng đang về, và số bán trung bình chỉ đúng khi bán đều; mặt hàng bán thất thường cần phần đệm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một phép chia là đủ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần kiểm chứng (callout + list bốn bước) - nội dung chính của bài - không có heading nào dẫn, và feynman (trực giác) nằm trong mục gập. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước callout, ví dụ \"AI đọc đúng bảng chưa chắc bảng đúng với kho\", và một paragraph nối list với scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "AI lọc nhanh; bạn đếm thử để biết bảng có khớp với kho.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý (AI lọc nhanh, đếm thử để nối bảng với thực tế) xuất hiện ở whyItMatters, explanation câu mở đầu, callout, keyTakeaways[2]-[3], summary.commonMistake và closing mà không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn, ví dụ về việc dòng lệch là tín hiệu về quy trình nhập liệu chứ không chỉ một con số sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Số lượng đã bán trong tuần trước cộng thêm phần dư cho đẹp số",
+      "loai": "quiz",
+      "vi_sao": "\"cho đẹp số\" biến một nhầm lẫn có thật (lấy số bán tuần trước làm ngưỡng) thành phương án đùa, loại được ngay.",
+      "nguon": null,
+      "de_xuat": "Viết thành \"Số lượng đã bán trong tuần trước, dùng làm ngưỡng tối thiểu cho tuần này\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 240/30=8, 240-30=210, 240*30=7200, 240+30=270 - khớp mọi chú thích."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "90/15=6 < 7; 105, 1.350, 75 khớp chú thích phép tính."
+    },
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "stock / x tại x=5..60, stock=60..600 cho 1-120, không NaN/Infinity; lead là hằng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép chia số ngày đủ bán được dạy bằng ví dụ hai mặt hàng cùng tồn 240 mà khác hẳn độ nguy, và scenario đặt người học vào áp lực giờ gửi thật.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ tủ lạnh dễ hiểu; nhưng chỉ một heading nên đọc như một chuỗi khối hơn là một mạch lập luận."
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "mot-ngay-lam-viec-voi-git",
+  "id": 1308,
+  "unit": "L059-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Các commit đã nằm trong lịch sử của main nên không mất gì cả",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng với merge commit. Với squash hoặc rebase merge (tuỳ chọn phổ biến trên GitHub/GitLab), commit của nhánh không nằm trong lịch sử main; lệnh 'git branch -d sua-loi-dang-nhap' ở sections[8] khi nhánh xa đã bị xoá và prune báo 'The branch ... is not fully merged' (exit 1) - đã chạy trong kho tạm.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: nội dung đã vào main; nếu đội gộp kiểu squash thì git branch -d có thể từ chối và khi đó dùng -D là an toàn vì nội dung đã nằm trong main.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "nó vứt mọi thay đổi chưa commit và không có đường lấy lại",
+      "loai": "ky-thuat",
+      "vi_sao": "git reset --hard không đụng tới tệp chưa theo dõi (đã chạy: untracked.txt còn nguyên), và nội dung đã git add còn blob treo lấy lại được bằng git fsck --lost-found (đã chạy). practicePrompt.options[0] và practicePrompt.explanation ('Thứ chưa từng commit thì không có bản ghi nào') lặp cùng khái quát.",
+      "nguon": null,
+      "de_xuat": "Viết: reset --hard vứt mọi sửa đổi trên tệp đã theo dõi chưa commit; phần chưa từng git add thì không cứu được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].concepts[1].def",
+      "quote": "Cất tạm phần chưa commit, trả vùng làm việc về sạch.",
+      "loai": "ky-thuat",
+      "vi_sao": "git stash mặc định bỏ qua tệp chưa theo dõi (cần -u); đã chạy: sau stash, tệp mới vẫn nằm trong vùng làm việc. Scenario (nhánh b) dựa đúng vào việc stash làm sạch vùng làm việc, nên tệp mới của tính năng sẽ theo sang nhánh sửa lỗi.",
+      "nguon": null,
+      "de_xuat": "Thêm: 'tệp mới tạo chưa git add thì cần git stash -u'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ba tình huống rối và cách thoát",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng ngay dưới có bốn tình huống (amend, stash, merge --abort, reflog), trong khi heading, lead và whyItMatters đều nói 'ba tình huống rối'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bốn' ở cả ba chỗ, hoặc tách reflog sang mục quy tắc an toàn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].caption",
+      "quote": "Một vòng làm việc trọn vẹn",
+      "loai": "ma",
+      "vi_sao": "Caption chỉ đặt tên đoạn mã, không nói vì sao (vd. vì sao pull --rebase, vì sao add -p) và không có đầu ra nào (chuẩn mục 4.2, 4.3).",
+      "nguon": null,
+      "de_xuat": "Thêm đầu ra rút gọn của git pull --rebase và git branch -d; caption nói vì sao dùng -d chứ không -D.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Một ngày làm việc là một vòng lặp cố định",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng chuỗi cập nhật - tách nhánh - commit - đẩy - pull request - gộp - xoá nhánh xuất hiện ở diagram, realWorldExample, sections[2] list, sections[8] code, sections[10] flow, summary và application; 'Kéo main về mới nhất mất vài giây' lặp ở explanation, sections[3] và quiz[0].explanation.",
+      "nguon": null,
+      "de_xuat": "Giữ một bản đầy đủ (flow có detail), các trường còn lại nói góc khác, vd. realWorldExample kể một sự cố thật vì bỏ bước đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bạn thấy kho rối và không chắc mình đang ở đâu. Lệnh nào nên gõ đầu tiên?",
+      "loai": "quiz",
+      "vi_sao": "Bài có hai khối lệnh nhưng không câu quiz nào đọc chuỗi lệnh hay dự đoán kết quả; câu git status kiểm một quy tắc chỉ có ở keyTakeaways/application chứ không có trong thân bài (git status được dạy ở bài 2 và bài 5 của chặng).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đọc mã, vd. cho chuỗi lệnh có git switch -c trước git pull và hỏi bước nào sai thứ tự; đưa quy tắc 'rối thì git status' vào thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Trong ba lệnh sau, lệnh nào có thể làm mất việc mà không lấy lại được?",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi nói ba lệnh nhưng có bốn phương án.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Trong bốn lệnh sau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8].code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy phần git trong kho tạm với remote bare cục bộ: switch main && pull --rebase, switch -c, commit, push -u, branch -d chạy đúng khi gộp bằng merge hoặc khi origin/<nhánh> còn; sau squash merge và prune thì branch -d báo not fully merged. git add -p tương tác, gh pr create cần mạng: chỉ đọc."
+    },
+    {
+      "where": "sections[4] conceptTable",
+      "ket_qua": "lech",
+      "ghi_chu": "Kiểm git stash và git reset --hard: cả hai để nguyên tệp chưa theo dõi; blob đã git add còn lấy lại được qua git fsck --lost-found."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy tắc 'đã commit thì gần như luôn lấy lại được, chưa commit thì không' được dùng làm trục nối amend, reflog, reset --hard và scenario báo lỗi gấp thành một lập luận thống nhất.",
+  "giong_van": "Câu rõ, ngắn, giữ nguyên tên lệnh và thuật ngữ; heading 'Vòng lặp một ngày', 'Quy tắc an toàn duy nhất cần nhớ' là nhãn hơn là mạch lập luận và chuỗi vòng lặp bị kể lại tới bảy lần."
+}

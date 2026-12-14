@@ -1,0 +1,119 @@
+{
+  "slug": "ghi-bien-ban-hang-hu-hong-khi-nhan-hang",
+  "id": 2154,
+  "unit": "L097-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].items",
+      "quote": "Tên người chứng kiến.",
+      "loai": "ky-thuat",
+      "vi_sao": "Năm dòng bắt buộc không có chữ ký xác nhận của tài xế/bên giao trên biên bản, và feynman gợi ý người chứng kiến là nhân viên của chính bạn. Trong thực tế giao nhận, bằng chứng mạnh nhất là ghi chú bảo lưu có chữ ký bên giao (hoặc ghi 'tài xế từ chối ký'); nhân chứng là nhân viên nội bộ có giá trị yếu hơn nhiều khi nhà cung cấp phản bác.",
+      "nguon": null,
+      "de_xuat": "Thêm dòng 'Chữ ký xác nhận của tài xế/bên giao; nếu từ chối ký thì ghi rõ' và nói vì sao nó mạnh hơn nhân chứng nội bộ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Năm dòng bắt buộc trong mẫu",
+      "loai": "bien-tap",
+      "vi_sao": "Heading nói năm dòng, list gộp nhiều trường vào một dòng, aiLab tốt lại liệt kê chín trường và mẫu kết quả có bảy dòng: ba con số cho cùng một mẫu.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một mẫu (ví dụ bảy dòng như response) và dùng nó ở heading, list và aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Nhận 10 thùng, mỗi thùng 24 ly; mở ra thấy 7 ly vỡ. Số ly còn nguyên là bao nhiêu?",
+      "loai": "quiz",
+      "vi_sao": "Phép trừ đúng (240 − 7 = 233, các nhiễu 17/240/170 tính đúng) nhưng không kiểm kỹ năng của bài là ghi biên bản; một trong năm câu bị dành cho số học tiểu học.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu chọn dòng mô tả đúng điều đã thấy, ví dụ phân biệt 'thùng 3 móp, 7 ly vỡ' với 'hàng vỡ do bốc xếp'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ký sạch rồi mới khai hư sau khiến nhà cung cấp có thể nói hàng hư sau khi nhận",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading dạng nhãn; cơ chế vì sao ký sạch làm mất quyền khiếu nại và vì sao chỉ ghi sự việc chỉ được nêu ở câu mở đầu và explanation, không được giải thích trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề 'Ký sạch là xác nhận hàng tốt' kèm một đoạn giải thích chữ ký trên phiếu giao nghĩa là gì với bên giao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "\"Thùng số 3 và 4 móp, chưa kiểm bên trong, có ảnh kèm theo\"",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài nhất rõ rệt ở practicePrompt (59 so với ≤45 ký tự) và quiz[1] (53 so với ≤45).",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng chính sai lầm của nó, ví dụ thêm lý do vào '\"Hàng có vấn đề, chi tiết sẽ báo sau\"'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].segments[0].text",
+      "quote": "Lúc 9 giờ 10, kho nhận 10 thùng ly thuỷ tinh.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài tập yêu cầu đánh dấu chỗ AI tự thêm, nhưng ghi chú gốc chỉ nói '10 thùng ly'; 'thuỷ tinh' cũng là chi tiết thêm mà không được đánh là lỗi. Bộ chấm cho phép một lần đánh nhầm nên không chặn qua bài, nhưng mâu thuẫn với chính điều bài dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi ghi chú gốc thành '10 thùng ly thuỷ tinh' hoặc bỏ chữ 'thuỷ tinh' trong đoạn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Không phải mọi biên bản đều bắt buộc hai chữ ký; xem hợp đồng hoặc hỏi chuyên gia.",
+      "loai": "ky-thuat",
+      "vi_sao": "Biên bản giao nhận thông thường có chữ ký của cả bên giao và bên nhận; câu này dễ khiến người học nghĩ không cần chữ ký bên giao. Đã rào bằng 'xem hợp đồng'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: người chứng kiến không thay chữ ký bên giao; chữ ký bên giao luôn nên xin.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Biên bản = ảnh + số lượng hư + giờ + người chứng kiến + ghi chú khi ký",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng chuỗi 'ảnh, số lượng, giờ, người chứng kiến' lặp ở explanation, diagram, keyIdea, formula, keyTakeaways[0], closing và quiz[0] mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để closing nói hệ quả (biên bản không quyết bồi thường nhưng quyết bạn còn quyền đòi hay không) thay vì liệt kê lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã. Tính lại bằng python3: 10*24-7=233, 24-7=17, 10*24=240, 10*24-7*10=170; khớp các con số ghi trong phương án và explanation."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Không phải mọi biên bản đều bắt buộc hai chữ ký; xem hợp đồng hoặc hỏi chuyên gia. — biên bản hàng hư hỏng khi nhận hàng có cần chữ ký bên giao/tài xế để có giá trị khiếu nại theo thông lệ và luật thương mại VN không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Hai aiLab bổ sung nhau: một lắp prompt chặn AI tự thêm mức bồi thường, một soát biên bản có chi tiết bịa, đúng rủi ro khi dùng AI cho việc này.",
+  "giong_van": "Câu ngắn, rõ, tình huống quen thuộc; thân bài mỏng và chuỗi dữ kiện của biên bản lặp ở gần như mọi trường."
+}

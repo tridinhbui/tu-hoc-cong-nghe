@@ -1,0 +1,143 @@
+{
+  "slug": "mini-du-an-bang-gia-phong-mot-mua",
+  "id": 2114,
+  "unit": "L093-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "1,17 triệu (700.000 ÷ 6, chia thay vì nhân)",
+      "loai": "dap-an",
+      "vi_sao": "700.000 ÷ 6 = 116.667 đồng ≈ 0,117 triệu, không phải 1,17 triệu. Phép tính ghi trong phương án nhiễu không ra con số ghi bên cạnh (lệch 10 lần).",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Khoảng 117.000 (700.000 ÷ 6, chia thay vì nhân)\".",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "chia ra 1,17 triệu là dùng sai phép tính",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải lặp lại con số sai 1,17 triệu; người học tự bấm máy sẽ thấy 116.667.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"chia ra khoảng 117.000 là dùng sai phép tính\".",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "10,8 triệu và 6,3 triệu, nhưng đổi chỗ hai loại ngày cho nhau",
+      "loai": "quiz",
+      "vi_sao": "Phương án ghi đúng hai con số theo đúng thứ tự của đáp án rồi nói \"đổi chỗ\", nên đọc theo nghĩa đen nó trùng nội dung với đáp án đúng; người hiểu bài có thể bảo vệ nó.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ thứ tự đã đổi: \"6,3 triệu và 10,8 triệu (gán nhầm doanh thu cuối tuần cho ngày lễ)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "9 triệu và 7 triệu, chỉ đếm số phòng bán được mà không nhân giá",
+      "loai": "quiz",
+      "vi_sao": "Chỉ đếm phòng cho ra 9 và 7 phòng, không ra \"9 triệu và 7 triệu\"; chú thích phép tính không sinh ra con số trong phương án.",
+      "nguon": null,
+      "de_xuat": "Viết \"9 và 7 (chỉ đếm số phòng bán được, quên nhân với giá)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cuối tuần thường cộng thêm một phần trăm so với ngày thường.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Một phần trăm\" trong tiếng Việt đọc thành 1%, trong khi ý là \"cộng thêm một tỷ lệ phần trăm\" (biểu đồ mặc định 15%, tối đa 40%).",
+      "nguon": null,
+      "de_xuat": "Viết \"Cuối tuần thường cộng thêm một tỷ lệ phụ thu, ví dụ 10-20%, so với ngày thường\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "giả định: giống mùa trước",
+      "loai": "su-pham",
+      "vi_sao": "Khung \"đạt\" giữ số phòng dự kiến bán y như mùa trước trong khi giá mới do người học tự đặt. Bài 11 của chặng (dat-gia-phong-theo-mua-vu) dạy đúng điều ngược lại: giá đổi thì số phòng bán đổi theo, hai lực kéo ngược nhau. Mini-dự án tổng kết lại bỏ qua cơ chế đó, và thân bài không nhắc tới chi phí dù lead nói gom cả \"kiểm chi phí\".",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] một câu: đổi giá thì phải đổi cả số phòng dự kiến (lấy từ bảng thử giá của bài 11) và giá không được dưới chi phí một đêm phòng; thêm cột chi phí hoặc giá sàn vào khung bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một cách nghĩ đơn giản: nơi nào dự kiến đông thì giá cao hơn, dự kiến vắng thì giá thấp hơn để lấp phòng.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là toàn bộ phần cơ chế của bài: một paragraph ba câu, một heading. Không giải thích vì sao, khi nào không nên hạ giá, hay giới hạn của mô hình giá theo lấp đầy trong biểu đồ.",
+      "nguon": null,
+      "de_xuat": "Bổ sung một paragraph nối biểu đồ với doanh thu = số phòng × giá và nói rõ giới hạn của mô hình minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Chia số đêm bán mùa trước thành ngày thường, cuối tuần, lễ.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối closing — hai khối liệt kê cạnh nhau không có đoạn nối (chuẩn mục 2, luật 1); bốn bước này cũng lặp lại diagram và application.message.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn giữa list và closing, hoặc gộp bốn bước vào flow.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "và tôi không nêu điều luật nào; nếu cần biết quy định niêm yết, hỏi bộ phận pháp chế",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải bỗng xưng \"tôi\", lệch giọng với toàn bài và nghe như lời người viết lọt vào nội dung.",
+      "nguon": null,
+      "de_xuat": "Viết \"bài không nêu điều luật nào về số mức giá; quy định niêm yết giá thì hỏi người phụ trách pháp chế\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1].options",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: 700000/6 = 116666,67 (0,117 triệu), không phải 1,17 triệu; 6×700000 = 4.200.000 khớp; 10×700000 = 7 triệu khớp"
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "9×1.200.000 = 10.800.000; 7×900.000 = 6.300.000"
+    },
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính biểu thức ở các đầu thanh trượt (base 500/1500, k 0,2/1,2, w 0/40, x 30/100): luôn dương, hữu hạn; thấp nhất 380"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "dat-gia-phong-theo-mua-vu",
+      "noi_dung": "Bài kia dạy giá tăng thì số phòng bán có thể giảm và phải thử nhiều mức; khung bảng \"đạt\" ở bài này giữ số phòng dự kiến \"giống mùa trước\" cho mọi mức giá người học tự đặt."
+    }
+  ],
+  "diem_manh": "Bài giữ đúng ranh giới AI dựng khung, người nhập số và quyết giá, với aiLab có phản hồi cho thấy AI bịa số khi không được cho dữ liệu.",
+  "giong_van": "Câu ngắn và rõ, nhưng thân bài chỉ một heading và một paragraph, và có vài chỗ chữ trượt nghĩa (\"một phần trăm\", lời giải xưng \"tôi\")."
+}

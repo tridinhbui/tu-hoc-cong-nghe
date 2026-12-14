@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "du-an-nho-so-sanh-ba-cau-tra-loi",
+    "where": "openingOptions[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu đúng là mơ hồ: 'Thử cả hai công cụ với hai báo cáo khác nhau' đọc được thành 'mỗi công cụ một báo cáo' hoặc 'cả hai công cụ làm cả hai báo cáo'. Explanation chỉ bác nghĩa thứ nhất ('khác biệt có thể do báo cáo chứ không do công cụ'), nên người chọn theo nghĩa thứ hai không được trả lời. Nhưng lời buộc thổi phồng khi nói nghĩa thứ hai là 'thiết kế tốt hơn đáp án': phương án 3 không có bản chuẩn, không nói một yêu cầu chung, không chấm bằng bảng, trong khi đáp án 0 có đủ ba thứ đó và đúng với flow 'Dự án nhỏ trong 20 phút' (sections[4]). Câu hỏi hỏi 'cách bắt đầu hợp lý nhất', và gấp đôi số báo cáo không phải cách bắt đầu. Người hiểu bài vẫn chọn 0. Lỗi có thật nhưng nhỏ: cần một câu nữa trong explanation, hoặc viết lại phương án cho rõ một nghĩa.",
+    "bang_chung": "openingOptions[0]='Chọn một báo cáo tuần trước, viết một yêu cầu, thử hai công cụ và chấm bằng bảng'. Câu cuối explanation: 'Hai báo cáo khác nhau thì khác biệt có thể do báo cáo chứ không do công cụ'. Câu này chỉ đúng với nghĩa mỗi công cụ một báo cáo."
+  },
+  {
+    "slug": "cua-so-ngu-canh-la-mot-cai-ban",
+    "where": "sections[5].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng là bài khái quát hoá quá mức. Feynman ('Dán thêm thì phần đầu bị bỏ sót'), summary.keyIdea ('tờ dưới cùng rơi xuống'), diagram và lời khuyên 'kiểm phần đầu' đều dạy rằng phần đầu là phần mất. Trong khi đó, khi tài liệu vẫn nằm trong cửa sổ, phần giữa mới là phần bị dùng kém nhất. Chính kho bài đã nói như vậy ở ba bài: rag-vi-sao-va-luong-co-ban (trích Lost in the Middle, Liu và cộng sự, 2023), ai-lam-duoc-gi-va-khong-lam-duoc-gi ('phần giữa bị chú ý kém hơn') và tom-tat-tai-lieu-va-bien-ban-hop ('phần giữa dễ rơi nhất'). Bài này mâu thuẫn với các bài đó, trái tinh thần rule 5. Giảm từ High xuống Medium vì ba lẽ. Một là tình huống bài mô tả (dán sáu báo cáo trong một cuộc trò chuyện, có thể qua nhiều tin nhắn) đúng là trường hợp tin nhắn cũ nhất bị đẩy ra khi vượt cửa sổ. Hai là explanation có rào 'bị cắt hoặc bị chú ý ít hơn'. Ba là cách xử lý bài dạy (chia nhỏ, tóm tắt, đối chiếu bản gốc) vẫn đúng. Hệ quả thực tế: người học chỉ đi kiểm phần đầu và bỏ sót lỗi ở giữa.",
+    "bang_chung": "Quét lib/lessons-data: rag-vi-sao-va-luong-co-ban.json có câu 'mô hình dùng thông tin nằm giữa một ngữ cảnh dài kém hơn thông tin ở đầu hoặc cuối'. tom-tat-tai-lieu-va-bien-ban-hop.json có câu 'phần giữa tài liệu thường là phần dễ bị bỏ sót nhất'. ai-lam-duoc-gi-va-khong-lam-duoc-gi.json, keyTakeaways có câu 'phần giữa bị chú ý kém hơn'. Nguồn gốc: arXiv 2307.03172 (Liu et al., Lost in the Middle)."
+  },
+  {
+    "slug": "cua-so-ngu-canh-la-mot-cai-ban",
+    "where": "openingOptions[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc dựa trên tiền đề sai, rằng phần lớn công cụ chat năm 2026 có cửa sổ hàng trăm nghìn token. Trang giá chính thức của ChatGPT, công cụ chat phổ biến nhất, ghi cửa sổ của chế độ Instant là 27K ở gói Free và 54K ở gói Plus. Ước lượng sáu báo cáo tháng tiếng Việt, mỗi báo cáo khoảng 5 trang × 500 chữ, khoảng 1,5–2 token mỗi chữ (tiếng Việt tách token tốn hơn tiếng Anh): 6 × 2.500 × 1,7 ≈ 25.500 token. Con số này sát hoặc vượt mức 27K của gói Free, và báo cáo dài hơn thì vượt. Vì vậy tràn cửa sổ là nguyên nhân hoàn toàn có thể xảy ra. Đề hỏi 'nguyên nhân dễ xảy ra nhất' trong bốn phương án, và ba phương án kia là nhiễu không đứng được, như lời buộc tự thừa nhận. Việc phương án này nói 'phần đầu' thay vì 'phần giữa' là lỗi khái quát hoá đã tính ở mục sections[5].text, không phải lỗi riêng của câu mở đầu.",
+    "bang_chung": "https://chatgpt.com/pricing (fetch 2026-11-30): bảng so sánh ghi 'GPT Instant total context window' là 27K (Free), 54K (Plus), 128K (Pro). Phép ước lượng: 6 × 2.500 chữ × 1,7 token/chữ ≈ 25.500 token, xấp xỉ 27K."
+  }
+]

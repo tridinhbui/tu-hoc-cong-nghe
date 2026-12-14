@@ -1,0 +1,136 @@
+{
+  "slug": "dieu-kien-tien-quyet-truoc-khi-khoi-cong",
+  "id": 1731,
+  "unit": "L071-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Ba nguyên nhân kia đều làm dự án chậm và đều nằm trong tầm nhìn của đội",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu \"Nhân sự bị điều sang dự án ưu tiên hơn\" là quyết định của cấp quản lý, nằm ngoài tầm kiểm soát của đội và đúng là làm dự án đứng yên nhiều tháng; lời giải gộp nó vào nhóm \"nằm trong tầm nhìn của đội ... xử lý được\" là lập luận sai cho chính phương án đó, nên một người hiểu bài vẫn bảo vệ được nhiễu này. Câu hỏi lại dùng \"phổ biến nhất\" mà bài không có số liệu.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thứ tư thành một nguyên nhân thật sự nằm trong tay đội (vd. chọn công cụ sai), hoặc sửa lời giải để bác riêng phương án điều chuyển nhân sự; cân nhắc đổi \"phổ biến nhất\" thành \"hay bị bỏ sót nhất trong kế hoạch\".",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Dựng phần đó trên dữ liệu giả và nối vào sau",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dựa trên kỹ thuật dựng trên dữ liệu giả (mock/synthetic data) trong lúc chờ quyền, nhưng không khối nào trong sections, keyTakeaways, summary hay application nhắc tới ý này; flow chỉ nói \"Đội có thể viết mã tới đây\" ở môi trường thử. Khái niệm bị hỏi mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn (sau callout, trước exercise thì vi phạm ràng buộc — nên đặt vào detail của bước 4 trong flow hoặc vào paragraph ở sections[4]) nói: phần phụ thuộc quyền chưa có thì dựng trên dữ liệu giả có cùng schema, và vì sao làm vậy phát hiện vấn đề thiết kế sớm hơn chuyển sang phần khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Người quản lý dự án vì đây là phần việc phối hợp chứ không phải việc kỹ thuật",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải viết \"Ai làm thì ít quan trọng hơn việc có đúng một cái tên\". Người quản lý dự án (và cả \"Người phụ trách phần kỹ thuật liên quan trực tiếp tới điều kiện đó\") đều là đúng một người có tên, nên theo chính lời giải hai nhiễu này cũng thoả nguyên tắc; ranh giới giữa đáp án và nhiễu chỉ còn là cách diễn đạt.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành các sai lầm thật trái với nguyên tắc: \"Cả đội cùng theo dõi trên bảng chung\", \"Đội sở hữu hệ thống nguồn, vì họ duyệt\"; hoặc đổi câu hỏi sang \"Điều gì quan trọng nhất khi giao việc theo đuổi...\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[0].label",
+      "quote": "Quyền truy cập vào hệ thống nguồn",
+      "loai": "bien-tap",
+      "vi_sao": "Sơ đồ vẽ bốn điều kiện thành một chuỗi mũi tên nối tiếp (quyền → gật đầu → khoảng bảo trì → nghiệm thu), tức đúng mô hình \"hỏi lần lượt\" mà bài tập ở sections[6] dạy là sai (18 tuần thay vì 8). Hình minh hoạ ngược với cơ chế bài dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi diagram thành: gửi mọi yêu cầu ngày đầu → các yêu cầu chờ song song → điều kiện chậm nhất quyết định ngày khởi công → được chạy thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Một người có tên cụ thể, không phải cả đội",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất ở quiz[2] (56 so với 73/74/77 ký tự), quiz[3] (44 so với 70/74/76) và quiz[4] (42 so với 72/77/66): ba trên năm câu loại được bằng mẹo \"chọn phương án ngắn hẳn\" (AGENTS.md luật 2, 6).",
+      "nguon": null,
+      "de_xuat": "Rút ngắn một nhiễu ở mỗi câu xuống quanh độ dài đáp án (vd. \"Sau khi chốt kiến trúc\"), không kéo dài đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Hỏi mất bao lâu và ai duyệt, không chỉ hỏi có được không",
+      "loai": "su-pham",
+      "vi_sao": "Ý \"hỏi thời hạn và người duyệt thay vì hỏi có được không\" chỉ xuất hiện ở keyTakeaways, summary, application và practicePrompt; thân bài (sections) không dạy nó và lý do (\"câu có được không gần như luôn nhận được câu trả lời là được\") chỉ có trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Đưa lý do vào paragraph sections[4] hoặc detail bước đầu của flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "đang cẩn thận tiết kiệm ở chỗ khác",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý: cụm \"lớn hơn ... những khoản mà cùng dự án ấy đang cẩn thận tiết kiệm ở chỗ khác\" lặp gần nguyên văn ở quiz[1].explanation; \"không có hoá đơn nào\" lặp ở sections[4], flow bước 5, scenario node later và quiz[1].explanation; whyItMatters và lead gần như cùng một câu (\"bắt đầu bằng kiến trúc và ước lượng công ... hiếm khi\").",
+      "nguon": null,
+      "de_xuat": "Viết lại whyItMatters theo góc khác (hệ quả cho người lập kế hoạch) và để lời giải quiz thêm ý mới thay vì chép đoạn thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "Đoạn khởi đầu tính cả hai cách bằng tổng; sửa cách song song.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chỉ cần đổi sum thành max ở một dòng, và đề bài đã nói thẳng \"chỉ có điều kiện chậm nhất quyết định\"; không đòi hiểu thêm gì ngoài câu đề. Mô hình cũng ngầm giả định bốn điều kiện độc lập, trong khi flow sections[7] bước 4 cho thấy khung giờ đổi trên hệ thống thật đến sau quyền ở môi trường thử — giả định không được nói ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một phụ thuộc (vd. khung giờ chỉ xin được sau khi chủ sở hữu gật đầu) để người học phải tính đường găng, và nói rõ giả định độc lập trong task.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Việc không phải kỹ thuật thì vắng mặt trong kế hoạch kỹ thuật",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có hai heading; exercise, flow và scenario đứng nối nhau không heading nào dẫn, nên đọc riêng heading không ra dàn ý. Không có callout \"Sai lầm thường gặp\" trong thân bài (chỉ summary.commonMistake một dòng).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (vd. \"Mỗi câu hỏi lại của đội duyệt là một vòng chờ mới\") và một callout sai lầm thường gặp (chốt kiến trúc rồi mới xin quyền).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In \"Hỏi song song từ ngày đầu: 18 tuần\", \"Tiết kiệm: 0 tuần\" — trượt như thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng từng dòng expectedOutput (18 / 8 / 10 / pháp lý)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nguyên nhân phổ biến nhất khiến một dự án hạ tầng đứng yên nhiều tháng là gì? — khẳng định \"thiếu quyền truy cập hoặc cái gật đầu\" là phổ biến nhất cần số liệu khảo sát dự án",
+    "Dữ liệu cá nhân, dữ liệu qua biên giới. Thời hạn dài nhất và ít khả năng rút ngắn nhất. — khái quát cần nguồn"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập tuần tự-vs-song song và scenario hỏi quyền rộng-vs-hẹp biến một lời khuyên quản lý thành con số và hệ quả cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng người làm dự án thật; nhưng cùng vài ý (không có hoá đơn, ai đó đang lo) lặp lại ở quá nhiều trường."
+}

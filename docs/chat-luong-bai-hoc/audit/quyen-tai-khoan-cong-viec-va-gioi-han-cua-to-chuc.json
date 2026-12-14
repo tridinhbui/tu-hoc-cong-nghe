@@ -1,0 +1,89 @@
+{
+  "slug": "quyen-tai-khoan-cong-viec-va-gioi-han-cua-to-chuc",
+  "id": 2463,
+  "unit": "L128-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Thứ nhất, bạn được dựng luồng bằng tài khoản công việc của mình không.",
+      "loai": "su-pham",
+      "vi_sao": "Ba điều kiện chỉ được nêu, không giải thích cơ chế tổ chức chặn luồng thế nào (chính sách chặn kết nối/dịch vụ ngoài, quyền cấp cho ứng dụng cần quản trị duyệt, nơi lưu dữ liệu, giấy phép mở chức năng). Người học không nhận ra được khi nào mình đang chạm giới hạn đó, chỉ biết 'hỏi CNTT'.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn giải thích từng loại giới hạn biểu hiện ra sao khi dựng (bị chặn khi kết nối, nút bị mờ vì giấy phép, cảnh báo cần quản trị duyệt) và vì sao tổ chức đặt nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba điều cần biết trước khi dựng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, và heading là nhãn chứ không phải mệnh đề; sau nó là chuỗi flow → aiLab → comparison → callout → scenario → list → closing không có heading nào dẫn lập luận. Đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Tách thành 3–4 heading dạng mệnh đề, ví dụ 'Thử bằng tài khoản cá nhân là dữ liệu đã ra ngoài', 'Giấy phép quyết định chức năng, không phải bạn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[1]",
+      "quote": "Bước 2 - Hỏi CNTT: được dựng không, tài khoản nào, giấy phép dùng được gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước chép lại gần nguyên văn flow ở sections[4] và diagram; nó lại đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối, vi phạm luật hình dạng 1). Ý 'ba câu hỏi' còn lặp ở closing[0], keyTakeaways và summary.formula.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói điều flow chưa nói (ghi câu trả lời để dùng lại, ai giữ quyền sở hữu luồng khi bạn chuyển việc).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Mẫu biểu điền trống",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi chỉ là nhận diện dữ liệu nhạy cảm; ba nhiễu rõ ràng là thông tin công khai/rỗng nên bị loại ngay, và phương án này 19 ký tự cạnh 40–52 ký tự (lệch dải độ dài, luật 6). Không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu gần ranh giới: 'Danh sách email nội bộ của phòng', 'Báo cáo doanh số đã gửi cả công ty', để người học phải cân nhắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "tự mua giấy phép cá nhân đưa dữ liệu công ty ra ngoài",
+      "loai": "dap-an",
+      "vi_sao": "Lý do nêu ra chỉ đúng khi giấy phép cá nhân gắn với tài khoản cá nhân; lỗi chính của việc tự mua là đi vòng quanh quyết định của tổ chức về chức năng đó. Lời giải đưa lý do hẹp hơn lý do thật.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'tự mua giấy phép là đi vòng quanh quyết định của tổ chức, và nếu nó gắn với tài khoản cá nhân thì dữ liệu còn ra ngoài'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Hỏi ba câu trước khi dựng: được không, bằng tài khoản nào, dùng được chức năng gì.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại ý của paragraph sections[3], flow bước 2 và keyTakeaways[0–2], không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc nhìn mới, ví dụ hỏi trước rẻ hơn giải trình sau, hoặc câu trả lời của CNTT là tài sản dùng lại cho mọi luồng sau.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống cụ thể và aiLab soạn email hỏi CNTT gắn thẳng với việc người học sẽ làm, kèm bài học không để AI bịa điều luật.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài đọc như danh sách việc cần làm: một heading duy nhất và cùng một ý 'hỏi ba câu' lặp ở năm vị trí."
+}

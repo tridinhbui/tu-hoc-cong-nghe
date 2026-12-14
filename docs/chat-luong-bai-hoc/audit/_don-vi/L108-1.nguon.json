@@ -1,0 +1,25 @@
+{
+  "unit": "L108-1",
+  "claims": [
+    {
+      "slug": "tom-tat-van-ban-dai-va-do-lai-voi-ban-goc",
+      "where": "quiz[2].explanation",
+      "quote": "và nó không nhớ tài liệu cũ nếu bạn không đưa lại.",
+      "claim": "Trợ lý AI không nhớ tài liệu đã gửi trước đó nếu người dùng không đưa lại.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/8590148-memory-faq",
+          "trich": "Memory does not retain every detail from every conversation"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+          "trich": "Every thread starts with the project's files, repositories, instructions, and memory."
+        }
+      ],
+      "de_xuat": "Viết lại vế cuối cho đúng mức: \"...và nó không tự nhớ trọn nội dung mọi tài liệu bạn từng gửi - bộ nhớ chỉ giữ vài chi tiết; muốn nó dùng bản đầy đủ thì đưa lại, hoặc để tài liệu trong một dự án.\" Giữ nguyên đáp án đúng (index 3) và phương án nhiễu index 0, vì \"tự động nhớ hết nội dung của mọi tài liệu\" vẫn sai.",
+      "ghi_chu": "ChatGPT có Saved memories và Reference chat history; Claude Projects giữ tệp kiến thức cho mọi cuộc chat trong dự án. Nên câu tuyệt đối 'không nhớ tài liệu cũ' không còn đúng với công cụ người học dùng ở 2026-11. Tuy vậy bộ nhớ chỉ giữ chi tiết liên quan, không giữ trọn tài liệu, nên phương án nhiễu 'tự động nhớ hết mọi tài liệu' vẫn sai và đáp án được chấm không đổi. Chỉ có lời giải là nói quá. Hạn mức WebSearch đã hết trước khi tìm được gì; tôi kiểm bằng cách mở thẳng hai trang trợ giúp chính thức qua WebFetch."
+    }
+  ]
+}

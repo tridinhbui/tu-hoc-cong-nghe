@@ -1,0 +1,16 @@
+{
+  "unit": "L145-3",
+  "claims": [
+    {
+      "slug": "cong-thuc-chay-dung-nhung-ket-qua-sai-dong-cuoi-bi-bo-qua",
+      "where": "whyItMatters (câu cuối)",
+      "quote": "Vùng tham chiếu dừng ở dòng 200 trong khi có 240 dòng là lỗi phổ biến nhất của công thức do AI viết, vì AI chỉ thấy phần dữ liệu bạn dán cho nó.",
+      "claim": "Vùng tham chiếu dừng sớm là lỗi PHỔ BIẾN NHẤT của công thức bảng tính do AI viết.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bỏ so sánh bậc nhất không có số liệu: đổi 'là lỗi phổ biến nhất của công thức do AI viết' thành 'là một lỗi hay gặp ở công thức do AI viết'. Cơ chế giải thích (AI chỉ thấy phần dữ liệu được dán) vẫn giữ được vì nó là lập luận, không phải thống kê.",
+      "ghi_chu": "Không tra được nguồn: công cụ WebSearch báo đã hết hạn mức tìm kiếm của lượt này ngay ở truy vấn đầu, nên không có kết quả nào để dẫn URL; không dùng đường vòng. Theo hiểu biết sẵn có, không có nghiên cứu công khai nào xếp hạng tần suất các loại lỗi trong công thức Excel do LLM sinh ra; các nghiên cứu lỗi bảng tính kinh điển (ví dụ của Panko) nói về bảng tính do người viết, và không xếp lỗi vùng tham chiếu là phổ biến nhất cho AI. Phần còn lại của bài (ví dụ 200/240 được ghi rõ là minh hoạ trong realWorldExample) không có vấn đề. Không hạ thành 'sai' vì không có nguồn bác bỏ; đây là một khẳng định bậc nhất không có căn cứ, nên làm mềm."
+    }
+  ]
+}

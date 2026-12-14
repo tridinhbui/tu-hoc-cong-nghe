@@ -1,0 +1,137 @@
+{
+  "slug": "nghiem-thu-va-ban-giao-kiem-ca-quy-trinh-truoc-khi-dua-cho-khach",
+  "id": 2749,
+  "unit": "L156-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Đã chạy ba loại ca: thường, biên và sai",
+      "loai": "su-pham",
+      "vi_sao": "Bài khẳng định bảng nghiệm thu phải có ca biên (cả quiz[1] lẫn keyTakeaways[1] cũng nói vậy), nhưng bảng năm đơn mẫu của chính bài không có ca biên nào: 520.000đ không nằm ở mốc 500.000, không có đơn đúng 500.000 hay đơn sau giảm đúng 500.000, cũng không có đơn ở mốc 100.000 của GIAM10. Người học chép bảng mẫu sẽ tưởng 'đơn lớn' là ca biên, trong khi lỗi chính của bài lại xoay quanh đúng mốc 500.000.",
+      "nguon": null,
+      "de_xuat": "Đổi một đơn trong bảng (hoặc gọi tên rõ) thành ca biên thật, ví dụ đơn sau giảm đúng 500.000đ, và ghi nhãn từng dòng bảng là thường/biên/sai/ghép. Nếu không đổi được bảng vì exercise, thêm một câu trong paragraph chỉ ra ca nào là ca biên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].segments[0].text",
+      "quote": "Đã chạy cả bảng nghiệm thu năm đơn thử trên datHang: 5/5 đạt.",
+      "loai": "quiz",
+      "vi_sao": "Dòng này được đánh là đạt, nhưng cùng bản báo cáo ở segments[2] nói 'Chưa chạy ca giỏ trống', mà giỏ trống là một trong năm đơn của bảng. Báo cáo tự mâu thuẫn, và theo đúng callout ngay trước ('không tin lời báo cáo'), người học hiểu bài sẽ đánh dấu dòng này là sai. Bộ chấm cho phép một lần đánh nhầm nên không trượt, nhưng phản hồi sẽ bảo người học rằng một con số không thể đúng là 'đạt'.",
+      "nguon": null,
+      "de_xuat": "Sửa segments[0] thành 'Đã chạy bốn đơn thử trên datHang: 4/4 đạt' để khớp với segments[2], hoặc biến segments[0] thành một lỗi có lời giải nói vì sao 5/5 mâu thuẫn với dòng giỏ trống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Đó là lý do chỉ chạy cả đơn mới thấy.",
+      "loai": "su-pham",
+      "vi_sao": "Đúng lỗi này (gọi phiGiao(tong) thay vì số tiền sau giảm) đã là lỗi người học tự tìm ra bằng cách đọc mã đối chiếu quy tắc ở bài 7 của chặng. Bài cuối vừa dùng lại nó làm lỗi 'mới' của bài tập tổng kết, vừa nói chỉ chạy cả đơn mới thấy, trái với điều bài 7 vừa dạy. Bài tập vì thế dễ và không kiểm được gì mới.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đây là lỗi bài 7 đã gặp và giờ thấy lại qua chạy thử (đọc mã và chạy thử bổ sung cho nhau), hoặc đổi lỗi ghép của bài tập sang một lỗi khác chưa xuất hiện trong chặng, ví dụ datHang áp mã trước khi kiểm giỏ trống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][1]",
+      "quote": "Cúp điện thì cầu dao có ngắt không",
+      "loai": "ky-thuat",
+      "vi_sao": "Cầu dao (aptomat) ngắt khi quá tải, ngắn mạch hoặc rò điện, không ngắt vì cúp điện: mất điện thì không có dòng để nó phản ứng. Phép so sánh dạy một tình huống xấu không có thật. Bản EN mắc cùng lỗi: 'Cut the power and see if the breaker trips'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Cắm quá tải xem cầu dao có ngắt không' hoặc 'Bấm nút thử của cầu dao chống giật', sửa cả bản EN.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao phải nghiệm thu cả quy trình, không chỉ từng hàm?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise datHang) nhưng không câu quiz nào đọc mã, dự đoán đầu ra hay chỉ dòng lỗi (chuẩn mục 5.1). Cả năm câu hỏi đều là ghi nhớ quy tắc. Câu này còn có hai nhiễu gần như vô lý ('chỉ được phép kiểm tra đúng một lần', 'luôn không qua bộ thử nếu chưa ghép') nên dễ loại.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu có đoạn datHang ngắn trong rào ``` hỏi 'Đơn 520.000đ có mã GIAM10 trả về bao nhiêu?'. Đáp án đúng 498000; nhiễu là 468000 (phí tính trên tổng trước giảm nên bằng 0), 550000 (cộng phí vào tổng trước giảm) và 520000 (quên áp mã). Viết lại hai nhiễu yếu của câu 1 thành sai lầm thật, như 'Nghiệm thu từng hàm kỹ hơn là đủ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Vì vậy chúng phải nằm ngoài mã, ở nơi cất riêng.",
+      "loai": "su-pham",
+      "vi_sao": "Nửa sau của bài (danh sách bàn giao) chỉ nêu quy tắc mà không giải thích cách làm: không nói 'nơi cất riêng' là gì (biến môi trường, tệp .env không đưa vào kho mã, trình quản lý bí mật), không nói quay lại bản cũ bằng cách nào ngoài 'bản sao đặt tên rõ ràng', và không nói vì sao diff phải nằm trong phạm vi đã dặn. Quiz[2] hỏi đúng chỗ thân bài chỉ nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list nói ngắn: khoá đặt trong biến môi trường hoặc tệp riêng nằm ngoài kho mã, quay lại bằng bản sao hoặc phiên bản đã lưu, và ghi rằng chặng sau dạy cách giữ phiên bản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "và nhìn lại những gì bạn đã học cả chặng",
+      "loai": "su-pham",
+      "vi_sao": "Lead hứa một phần nhìn lại cả chặng, nhưng thân bài không có phần đó, chỉ có một dòng liệt kê ở closing và keyTakeaways. Bài chỉ có hai heading: một là mệnh đề ('Vì sao lỗi nằm ở chỗ ghép'), một là nhãn ('Danh sách trước khi bàn giao'). Feynman và flow đứng trước heading đầu tiên, nên đọc riêng các heading thì không ra dàn ý lập luận. Lời nối sang chặng sau cũng chỉ là câu 'Bước tiếp theo', không nói nội dung gì nối hai chặng.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thứ hai thành một mệnh đề (vd. 'Qua hết bảng vẫn chưa đủ: bốn điều phải đúng trước khi giao'). Hoặc thêm một đoạn nhìn lại thật, nối từng kỹ năng của chặng với một bước trong quy trình nghiệm thu, hoặc bỏ lời hứa khỏi lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Bạn đã đi hết chặng: giao việc rõ, chia bước, ranh giới, nghiệm thu, đọc mã, tìm lỗi, đọc diff, bộ thử và bàn giao.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn keyTakeaways[4]. Danh sách bàn giao ở sections[7] cũng lặp gần nguyên keyTakeaways[2], và ý 'từng phần đúng chưa đủ, lỗi ở chỗ ghép' lặp ở subtitle, whyItMatters, explanation, feynman.oneLiner, paragraph, realWorldExample và keyTakeaways[0]. Các trường này còn lệch nhau về số hàm: 'ba hàm' (openingQuestion, flow.title, realWorldExample) nhưng 'bốn hàm' (lead, scenario, callout).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn mới, ví dụ mỗi kỹ năng của chặng chặn một loại lỗi ở một tầng khác nhau. Thống nhất thành bốn hàm ở mọi trường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt đúng ý: '✗ đơn lớn, có mã GIAM10: nhận 468000, mong 498000', 'Đạt 4/5', 'Sẵn sàng giao khách: chưa'."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Đạt 5/5\\nSẵn sàng giao khách: có', đúng expectedOutput. Tính lại: 20×25000 + 20000 = 520000; giảm 10% còn 468000; cộng phí 30000 ra 498000."
+    },
+    {
+      "where": "en:sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt đúng ý: 'Passed 4/5', 'not yet'."
+    },
+    {
+      "where": "en:sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Passed 5/5\\nReady to hand over to the customer: yes', đúng expectedOutput EN; solution và expectedOutput được dịch cùng nhau."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ba-kieu-loi-ai-hay-tao-ra-sai-o-moc-sai-thu-tu-ham-khong-co-that",
+      "noi_dung": "Bài 7 của chặng đã dạy đúng lỗi này ('const phi = phiGiao(tong);' trước apGiamGia) như một lỗi tìm được bằng cách đọc mã đối chiếu quy tắc. Bài này dùng lại lỗi đó và nói 'chỉ chạy cả đơn mới thấy'."
+    }
+  ],
+  "diem_manh": "Bài tập tổng kết trượt trước, đúng sau, với một dòng ✗ cụ thể và phép tính phí giao đúng; các phương án EN tương ứng đúng vị trí với khoá tiếng Việt.",
+  "giong_van": "Câu ngắn, tự nhiên, gắn với dự án quán cà phê; nhưng ít heading, ý 'lỗi ở chỗ ghép' lặp ở nhiều trường, và closing đọc như mục lục chứ chưa như lời giải thích."
+}

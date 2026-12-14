@@ -1,0 +1,96 @@
+{
+  "slug": "tra-cuu-so-lieu-nhanh-tren-duong-va-rui-ro-tin-so-sai",
+  "id": 2396,
+  "unit": "L121-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Số cụ thể nghe có vẻ chính xác dù chưa biết nó lấy từ đâu",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài lập luận trên cụm 'con số tròn trĩa' (tiêu đề phụ, whyItMatters, diagram, câu hỏi quiz[0]) nhưng đáp án lại nói 'số cụ thể nghe có vẻ chính xác', còn aiLab (sections[3].segments[3]) dạy điều ngược lại: con số chính xác tới một chữ số thập phân (3,7%) mới là dấu hiệu bịa. Tròn trĩa và chính xác là hai tín hiệu ngược nhau; bài chưa nói cái nào đáng ngờ và vì sao, nên người học nhận hai thông điệp mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Chọn một khung: 'con số cụ thể, nói chắc' (dù tròn hay lẻ) đều tạo cảm giác đã đo; sửa chữ 'tròn trĩa' ở câu hỏi và tiêu đề phụ cho khớp, và thêm một câu trong thân bài nói cả số tròn lẫn số lẻ thập phân đều có thể là sinh ra chứ không tra ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vì sao số sai khó phát hiện trên điện thoại",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, và cơ chế cốt lõi - vì sao mô hình ngôn ngữ sinh ra một con số nghe hợp lý mà không tra bảng giá nào, và khi nào nó có tra cứu web kèm nguồn thật - chỉ được nêu một câu ở explanation câu mở đầu ('nó không nhất thiết lấy từ một bảng giá có thật'). Thân bài giải thích hoàn cảnh (màn hình nhỏ, vội) chứ không giải thích nguồn gốc của số sai, và không nói cách kiểm một nguồn AI đã trích dẫn.",
+      "nguon": null,
+      "de_xuat": "Thêm sau heading hiện có một heading-mệnh đề và hai paragraph: AI sinh chữ theo xác suất nên con số là thứ 'nghe giống' chứ không phải thứ tra ra; khi công cụ có tra web thì vẫn phải mở đúng trang nguồn, xem ngày và đơn vị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì màn hình điện thoại nhỏ khiến con số luôn hiển thị chính xác hơn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu vô nghĩa, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3-4); cùng kiểu với quiz[1].options[2] 'Dài hay ngắn, rõ hay không rõ, nhanh hay chậm so với thường lệ'. Hai câu này còn lại thực chất hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Vì AI có kèm lời giải thích hợp lý nên con số chắc đã được tính từ dữ liệu' hoặc 'Vì hỏi lại hai lần đều ra cùng số'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Ba câu hỏi nên đặt về một con số AI vừa nêu là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu nhớ thuộc lòng; cụm 'nguồn nào, ngày nào, đơn vị nào' đã lặp nguyên văn ở diagram, feynman, flow, list, keyTakeaways và summary. Quiz có một câu tính (quiz[3]) nhưng không câu chẩn đoán nào cho người học tự nhận ra một con số thiếu ngày hay thiếu đơn vị.",
+      "nguon": null,
+      "de_xuat": "Đổi thành tình huống: AI báo '50.000 đồng' cho hàng bán theo thùng 24 chiếc - câu nào trong ba câu hỏi bắt được lỗi này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 3 - Nhân độ lệch nhỏ với số lượng để thấy rủi ro thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại gần nguyên văn bốn bước của flow (sections[5]) và diagram, rồi đứng liền khối closing - hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2 luật 1); ý 'nguồn, ngày, đơn vị' xuất hiện tới bảy lần trong bài.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nêu hệ quả (vì sao bước 3 làm thay đổi quyết định), để closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Dùng số ở dạng khoảng rộng cho ít sai",
+      "loai": "quiz",
+      "vi_sao": "Đưa khoảng giá kèm lời 'sẽ xác nhận' là cách người làm báo giá thật vẫn dùng; người hiểu bài có thể bảo vệ một phần phương án này. Lời giải chỉ bác bằng 'vẫn là con số chưa có nguồn', không nói vì sao nó kém hơn hẹn xác nhận.",
+      "nguon": null,
+      "de_xuat": "Làm rõ nhiễu: 'Nêu khoảng rộng quanh số AI như giá chính thức' và trong explanation nói khoảng quanh một số không nguồn vẫn có thể lệch hẳn khỏi giá thật.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một nhân viên mua hàng hỏi AI",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn 'Tình huống minh hoạ' đã nằm ở trường company rồi lặp lại ở đầu description; ví dụ cũng chỉ kể lại đúng tình huống taxi của whyItMatters và scenario, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Bỏ tiền tố lặp; chọn một ví dụ khác loại số (thời hạn giao hàng, thuế suất) để mở rộng phạm vi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[3].options", "ket_qua": "khop", "ghi_chu": "Tính lại bằng node: 100×50=5000 nghìn=5 triệu, 58−50=8 nghìn, 100×58=5,8 triệu, 100×(58−50)=800 nghìn; mọi chú thích phép tính đúng."},
+    {"where": "sections[4] chart.series[0].expr", "ket_qua": "khop", "ghi_chu": "qty*price*x/100 hữu hạn trên toàn miền; mặc định 20% → 1000 nghìn, cực đại 20000 nghìn."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống taxi-báo giá cụ thể, câu tính quiz[3] có nhiễu mang phép tính đúng, aiLab spotError dạy nhận ra 'nguồn' bịa.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng bài gần như không có heading và một ý được nhắc lại nguyên văn ở bảy chỗ."
+}

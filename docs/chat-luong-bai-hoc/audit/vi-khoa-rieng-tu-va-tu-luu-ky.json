@@ -1,0 +1,113 @@
+{
+  "slug": "vi-khoa-rieng-tu-va-tu-luu-ky",
+  "id": 341,
+  "unit": "L031-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Mười hai chữ đó mã hoá chính khoá riêng tư dưới dạng từ ngữ",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo BIP39/BIP32, cụm từ khôi phục mã hoá entropy dùng để sinh hạt giống (seed), rồi từ đó dẫn xuất ra cây khoá; một cụm điều khiển MỌI khoá riêng tư và mọi địa chỉ của ví (trên nhiều chuỗi), không phải 'chính khoá riêng tư' viết bằng chữ. Hệ quả an toàn bài nêu (ai đọc được là có toàn quyền) vẫn đúng, nhưng mô hình sai khiến người học tưởng một cụm = một khoá = một địa chỉ, và không biết vì sao khôi phục lại hiện đủ mọi tài khoản. Khẳng định này đứng ở đáp án đúng của quiz[1], conceptTable, scenario và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết: 'cụm khôi phục là hạt giống sinh ra mọi khoá riêng tư của ví — nắm cụm này là nắm tất cả các khoá đó'; sửa phương án đúng quiz[1] và keyTakeaways[2] tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Tự giữ khoá và gửi ở sàn khác nhau ở điểm nào?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không nhắc tới sàn giao dịch hay lưu ký hộ lần nào; ý 'đổi loại rủi ro: mất khoá vs sàn sập' chỉ có ở keyTakeaways và chính lời giải quiz. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn (hoặc một dòng conceptTable/comparison) trong thân bài so sánh tự lưu ký với gửi sàn; vì không được chèn khối trước scenario (khối thực hành đầu), đặt nó sau scenario, ví dụ ngay sau flow, hoặc gộp vào đoạn sections[2].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "cùng tính chất mà Chặng 1 đã nói về hàm băm",
+      "loai": "su-pham",
+      "vi_sao": "Chặng 1 hiện là 'hệ điều hành và dòng lệnh'; không bài nào của Chặng 1 (263–268, 1351–1353) có chữ 'băm'. Hàm băm được dạy ở bài bang-bam-hoat-dong-the-nao (Chặng 6) và bài 1 của chính chặng này.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'cùng tính chất một chiều của hàm băm ở Bài 1 chặng này'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Đúng nguyên tắc của Chặng 1 về sao lưu: bản chưa từng phục hồi thử thì chưa phải bản sao lưu.",
+      "loai": "su-pham",
+      "vi_sao": "Các bài Chặng 1 hiện có không chứa 'sao lưu' hay 'khôi phục thử'; tham chiếu trỏ tới tiền đề không tồn tại ở chỗ được chỉ.",
+      "nguon": null,
+      "de_xuat": "Bỏ số chặng hoặc trỏ đúng bài dạy sao lưu nếu có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Đây đúng cách Chặng 8 nói về dự phòng: câu hỏi luôn là hỏng ở đâu, không phải có hỏng không.",
+      "loai": "su-pham",
+      "vi_sao": "Chặng 8 hiện là cơ sở dữ liệu (279–288); không bài nào có 'dự phòng' hay 'điểm hỏng'.",
+      "nguon": null,
+      "de_xuat": "Bỏ tham chiếu chặng, giữ lập luận 'điểm hỏng duy nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.mat-tien.text",
+      "quote": "Biết tên ví chỉ cần nhìn địa chỉ công khai",
+      "loai": "ky-thuat",
+      "vi_sao": "Một địa chỉ công khai thường không cho biết người dùng đang dùng ứng dụng ví nào; kẻ lừa đảo thường đoán ví phổ biến hoặc lấy từ dữ liệu rò rỉ. Câu này có thể dạy sai rằng địa chỉ lộ ra thông tin phần mềm ví.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Biết tên ví không chứng minh gì: ví phổ biến chỉ có vài cái, đoán là trúng'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Bỏ được bên trung gian thì bỏ luôn đường cứu hộ mà bên trung gian cung cấp - đó là đánh đổi, không phải lỗi.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại gần nguyên văn câu cuối của realWorldExample.description ('bỏ được bên trung gian, nhưng bỏ luôn cả đường cứu hộ mà bên trung gian cung cấp'); ý 'không ai đủ thông tin để cấp lại' cũng lặp ở whyItMatters, explanation, diagram, keyTakeaways, flow và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thành một góc nhìn mới (vd. hệ quả cho thiết kế đăng nhập: ví đa chữ ký / khôi phục xã hội là cách đưa lại đường cứu hộ mà không cần máy chủ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Câu trả lời là mật mã bất đối xứng.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: không giải thích vì sao không suy được khoá riêng tư từ khoá công khai, chữ ký gắn với nội dung giao dịch thế nào; thân bài chỉ có một heading nên không có mạch lập luận đọc được từ heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và một đoạn giải thích trực giác 'dễ đi xuôi, không đi ngược' và vì sao chữ ký đổi khi nội dung đổi một byte.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Biết tên ví chỉ cần nhìn địa chỉ công khai — địa chỉ có cho biết phần mềm ví đang dùng không"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario mười hai từ đi qua đúng ba tình huống mất khoá có thật (ảnh đồng bộ đám mây, email, tin nhắn giả hỗ trợ) rồi kết bằng khôi phục trên máy mới.",
+  "giong_van": "Rõ, tự nhiên, thuật ngữ có kèm tiếng Anh; nhưng một ý 'không ai cấp lại được' lặp ở gần như mọi trường và ba tham chiếu chặng đã lỗi thời."
+}

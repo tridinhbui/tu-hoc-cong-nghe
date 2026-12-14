@@ -1,0 +1,119 @@
+{
+  "slug": "cua-so-ngu-canh-la-mot-cai-ban",
+  "id": 2245,
+  "unit": "L106-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].text",
+      "quote": "Phần bị bỏ sót thường là đoạn đầu, đúng chỗ bạn hay đặt kết luận hoặc điều khoản quan trọng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới mô hình sai. Khi tài liệu vẫn nằm trong cửa sổ, nghiên cứu 'Lost in the Middle' (Liu và cộng sự, 2023) đo được thông tin ở GIỮA bị dùng kém nhất, đầu và cuối tốt hơn; khi một lần dán vượt cửa sổ, nhiều công cụ từ chối hoặc cắt phần cuối, hoặc dùng truy xuất (RAG) với tệp tải lên. Chỉ khi cuộc trò chuyện dài vượt cửa sổ thì tin nhắn cũ nhất mới bị đẩy ra. Bài dạy một quy luật 'mất phần đầu' cho mọi trường hợp (feynman 'Dán thêm thì phần đầu bị bỏ sót', diagram, summary.keyIdea), mâu thuẫn với hai bài khác trong kho.",
+      "nguon": "Liu và cộng sự (2023), Lost in the Middle: How Language Models Use Long Contexts — dẫn theo bài rag-vi-sao-va-luong-co-ban trong kho; chưa mở URL.",
+      "de_xuat": "Tách hai trường hợp: cuộc trò chuyện dài thì tin nhắn cũ bị đẩy ra; một tài liệu quá dài thì công cụ có thể cắt, từ chối hoặc chỉ dùng kém phần giữa. Bỏ câu 'thường là đoạn đầu' và cách kiểm 'hỏi chi tiết ở phần đầu' nên thành 'hỏi chi tiết ở đầu, giữa và cuối'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Lượng chữ dán vào vượt phần công cụ xem được cùng lúc, nên phần đầu bị bỏ sót",
+      "loai": "thoi-diem",
+      "vi_sao": "Sáu báo cáo tháng thường chỉ vài chục nghìn token, nằm gọn trong cửa sổ ngữ cảnh của phần lớn công cụ chat năm 2026 (từ hàng trăm nghìn token trở lên). 'Nguyên nhân dễ xảy ra nhất' cho câu trả lời chỉ nói về tháng cuối vì vậy nhiều khả năng là phần ngữ cảnh được dùng kém (hoặc tệp được xử lý bằng truy xuất), không phải tràn cửa sổ. Đáp án vẫn hơn ba nhiễu vô nghĩa nhưng dạy sai nguyên nhân.",
+      "nguon": null,
+      "de_xuat": "Đổi tình huống sang cuộc trò chuyện đã dài hàng chục lượt, hoặc nói rõ 'vượt hoặc gần chạm phần công cụ dùng tốt được', và nêu cả khả năng phần giữa bị dùng kém.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Lượng chữ tối đa nó xem được cùng lúc khi soạn một câu trả lời",
+      "loai": "ky-thuat",
+      "vi_sao": "Cửa sổ ngữ cảnh đo bằng token chứ không phải chữ, và tính cả phần câu trả lời công cụ đang viết; bài không nhắc tới token lần nào, nên người học không có cách hiểu vì sao tiếng Việt hay bảng biểu 'tốn chỗ' hơn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph định nghĩa: giới hạn tính bằng token (mẩu chữ, tiếng Việt thường tốn nhiều token hơn tiếng Anh), gồm cả câu trả lời.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Công cụ không thích các báo cáo cũ nên cố tình bỏ qua",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu câu mở đầu (không thích báo cáo cũ, font chữ, hỏi bằng tiếng Việt) đều vô lý, bị loại ngay; quiz[1].options[3] và quiz[4].options[3] cũng yếu tương tự. Câu mở đầu thành câu một phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'Công cụ chỉ đọc tin nhắn mới nhất, các tin trước không được gửi kèm', 'Câu hỏi so sánh quá mơ hồ nên công cụ chọn phần dễ nói nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Bước 1 - Chia tài liệu thành các phần vừa tầm, ví dụ mỗi báo cáo một phần.",
+      "loai": "bien-tap",
+      "vi_sao": "List các bước (sections[7]) đứng liền comparison (sections[8]) không có paragraph nối — vi phạm luật hình dạng 1; list bốn bước còn nên là flow có detail giải thích vì sao tóm tắt từng phần giữ được dữ kiện (và mất gì: tóm tắt cũng có thể bỏ sót).",
+      "nguon": null,
+      "de_xuat": "Chuyển list thành flow có detail, và thêm một câu về giới hạn của cách tóm tắt từng phần: chi tiết không vào bản tóm tắt thì cũng mất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khoảnh khắc thấy phần đầu bị quên",
+      "loai": "su-pham",
+      "vi_sao": "Hai heading của bài là nhãn; bài 10 phút không có đoạn nào giải thích vì sao có giới hạn (mô hình chỉ nhận một đầu vào cố định mỗi lần gọi, không 'đọc lại' tài liệu) — cơ chế chỉ dừng ở hình ảnh chiếc bàn.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph cơ chế: mỗi câu trả lời là một lần gọi với toàn bộ ngữ cảnh gửi lại; vượt giới hạn thì ứng dụng phải bỏ bớt, và đó là lý do mở cuộc mới giúp được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Phần vượt tầm bị bỏ sót nhưng câu trả lời vẫn trôi chảy, nên phải tự kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'vẫn trôi chảy nên khó nhận ra' lặp ở explanation, diagram[2], feynman.rows[2], comparison, quiz[2] và keyTakeaways; closing cũng chép lại formula của summary.",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở thân bài và quiz, viết lại keyTakeaways/closing thêm góc nhìn (vd. kiểm ở nhiều vị trí, không chỉ phần đầu).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính min(100, cap/x*100) ở hai đầu thanh trượt (cap 20/60/150, x 10/200): 100 → 10/30/75, không NaN/Infinity; caption có ghi 'Số liệu minh hoạ'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bạn dán sáu báo cáo tháng liền nhau vào một cuộc trò chuyện ... Nguyên nhân dễ xảy ra nhất là gì? — cửa sổ ngữ cảnh của các công cụ chat phổ biến ở 2026-11 là bao nhiêu token, và sáu báo cáo tháng có vượt không?",
+    "Phần bị bỏ sót thường là đoạn đầu, đúng chỗ bạn hay đặt kết luận hoặc điều khoản quan trọng. — các ứng dụng chat hiện nay xử lý tài liệu quá dài thế nào (cắt đầu, cắt cuối, từ chối, hay truy xuất)?",
+    "Nhờ nó nhớ tới hôm sau không hiệu quả nếu công cụ không có bộ nhớ giữa các cuộc. — tính năng bộ nhớ giữa các cuộc trò chuyện của các công cụ phổ biến ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "dan-qua-dai-tro-ly-lan-lon-yeu-cau",
+      "noi_dung": "Bài 2363 dạy 'lạc ở giữa': thông tin ở giữa văn bản dài được dùng kém hơn ở đầu hoặc cuối; bài này dạy phần đầu là phần bị bỏ sót."
+    },
+    {
+      "slug": "rag-vi-sao-va-luong-co-ban",
+      "noi_dung": "Bài 1870 dẫn Lost in the Middle (Liu và cộng sự, 2023): mô hình dùng thông tin ở giữa kém hơn ở đầu hoặc cuối — ngược với 'phần bị bỏ sót thường là đoạn đầu'."
+    }
+  ],
+  "diem_manh": "Chart có thanh trượt sức chứa minh hoạ đúng dạng tỷ lệ và có caption nói rõ số liệu minh hoạ; scenario dạy kiểm lại bằng bản gốc thay vì nhờ chính AI.",
+  "giong_van": "Ngắn, dễ đọc, hình ảnh chiếc bàn dễ nhớ; nhưng hình ảnh ấy được đẩy thành quy luật 'mất phần đầu' mà không nói giới hạn, heading là nhãn và ý 'vẫn trôi chảy' lặp nhiều trường."
+}

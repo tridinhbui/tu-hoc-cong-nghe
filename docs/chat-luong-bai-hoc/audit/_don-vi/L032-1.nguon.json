@@ -1,0 +1,414 @@
+{
+  "unit": "L032-1",
+  "claims": [
+    {
+      "slug": "vi-sao-ai-cung-co-the-bi-lua",
+      "where": "whyItMatters",
+      "quote": "Phần lớn tài khoản bị chiếm không phải vì ai đó bẻ được mã hóa, mà vì chính chủ tài khoản đọc mã xác thực, bấm duyệt một lần đăng nhập hay cài một thứ được nhờ cài",
+      "claim": "Đa số vụ chiếm tài khoản là do chính chủ đọc mã/bấm duyệt/cài đặt theo lời nhờ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+          "trich": "Phishing remained at 16% ... credential abuse ... is down to 13%"
+        },
+        {
+          "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+          "trich": "Human element was present in 62% of breaches"
+        },
+        {
+          "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+          "trich": "Exploitation of vulnerabilities is now the most common initial access vector"
+        }
+      ],
+      "de_xuat": "Làm mềm: \"Rất nhiều tài khoản bị chiếm không phải vì ai đó bẻ được mã hóa, mà vì...\" hoặc tách vế \"không phải vì bẻ mã hóa\" (đúng) khỏi vế \"phần lớn vì chính chủ đọc mã\" (không có số liệu).",
+      "ghi_chu": "Không có nguồn nào đo đúng nghĩa hẹp này. DBIR 2026 (vụ rò rỉ tổ chức, không phải tài khoản cá nhân): yếu tố con người 62% nhưng gộp cả lỗi nhân viên và dùng thông tin đăng nhập bị đánh cắp; phishing 16%, pretexting 6%, credential abuse 13% đường vào ban đầu; khai thác lỗ hổng phần mềm 31% và nay là đường vào phổ biến nhất. Vế \"không phải vì bẻ mã hóa\" thì đúng; vế \"phần lớn vì chính chủ đọc mã/bấm duyệt/cài\" không được hỗ trợ và tách không khỏi mật khẩu lộ/dùng lại."
+    },
+    {
+      "slug": "vi-sao-ai-cung-co-the-bi-lua",
+      "where": "subtitle",
+      "quote": "Kẻ tấn công hiếm khi phá được mật khẩu",
+      "claim": "Kẻ tấn công hiếm khi phá được mật khẩu.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+          "trich": "Phishing remained at 16% ... credential abuse ... is down to 13%"
+        }
+      ],
+      "de_xuat": "Nói rõ \"hiếm khi bẻ được mật khẩu dài\" hoặc thừa nhận mật khẩu dùng lại đã lộ vẫn là đường vào phổ biến.",
+      "ghi_chu": "Nếu \"phá\" = bẻ/dò thì hợp lý với mật khẩu dài; nhưng dùng mật khẩu bị đánh cắp/dùng lại (credential abuse) vẫn là đường vào ban đầu đáng kể (13% theo DBIR 2026, từng đứng đầu). Chính bài nguoi-quen-bi-chiem-tai-khoan (sections[6].steps[0]) liệt kê \"mật khẩu dùng lại đã lộ ở nơi khác\" là một đường vào."
+    },
+    {
+      "slug": "vi-sao-ai-cung-co-the-bi-lua",
+      "where": "explanation",
+      "quote": "Phá kỹ thuật thì tốn kém và chậm: mật khẩu dài dò không nổi, máy chủ lớn được vá liên tục, đường truyền đã được mã hóa.",
+      "claim": "Tấn công kỹ thuật tốn kém, chậm; máy chủ lớn được vá liên tục.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+          "trich": "Exploitation of vulnerabilities is now the most common initial access vector"
+        }
+      ],
+      "de_xuat": "Giới hạn phạm vi: \"với một tài khoản email cá nhân trên dịch vụ lớn, phá kỹ thuật thường tốn kém hơn thuyết phục người dùng\".",
+      "ghi_chu": "Với dịch vụ lớn (Google, Microsoft) thì hợp lý. Nhưng ở cấp tổ chức, DBIR 2026 cho thấy khai thác lỗ hổng là đường vào phổ biến nhất (31%), chỉ 26% lỗ hổng KEV được vá hết, trung vị 43 ngày - nên \"máy chủ được vá liên tục\" không đúng chung cho máy chủ email công ty, đúng là ví dụ trong openingQuestion."
+    },
+    {
+      "slug": "vi-sao-ai-cung-co-the-bi-lua",
+      "where": "explanation",
+      "quote": "đó là cơ chế sinh học, không phải khiếm khuyết cá nhân",
+      "claim": "Suy xét giảm khi sợ/gấp là cơ chế sinh học.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể giữ, hoặc viết \"phản ứng bình thường của con người\".",
+      "ghi_chu": "Khẳng định tâm lý học tổng quát; không tra được trong phiên này (hết lượt tìm kiếm)."
+    },
+    {
+      "slug": "vi-sao-ai-cung-co-the-bi-lua",
+      "where": "sections[9].segments[3].error",
+      "quote": "Ngân hàng thật không hỏi mã OTP qua liên kết.",
+      "claim": "Ngân hàng không yêu cầu nhập OTP qua liên kết trong tin nhắn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ; nếu muốn chắc có thể dẫn khuyến cáo của NHNN/ngân hàng.",
+      "ghi_chu": "Phù hợp khuyến cáo phổ biến của ngân hàng VN nhưng chưa mở được nguồn chính thức (hết ngân sách tìm kiếm)."
+    },
+    {
+      "slug": "vi-sao-ai-cung-co-the-bi-lua",
+      "where": "sections[6].text",
+      "quote": "IT thật không bao giờ cần mã của bạn.",
+      "claim": "Bộ phận IT hợp lệ không bao giờ cần mã xác thực của người dùng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+          "trich": "Verify the identity of the person calling you by hanging up the phone"
+        }
+      ],
+      "de_xuat": "Giữ.",
+      "ghi_chu": "Là khuyến cáo chuẩn; FBI PSA khuyên cúp máy và tự gọi lại số chính thức, nhất quán với quy tắc của bài. Không có nguồn nói nguyên văn \"IT không bao giờ cần mã\"."
+    },
+    {
+      "slug": "vi-sao-ai-cung-co-the-bi-lua",
+      "where": "realWorldExample.description",
+      "quote": "người đó nhận cuộc gọi tự xưng IT nói tài khoản công việc đang bị đăng nhập lạ, cần đọc mã vừa gửi về điện thoại để khóa lại",
+      "claim": "Kịch bản gọi điện giả IT (vishing/pretexting) là hình thái tấn công thực tế, đang tăng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+          "trich": "attackers increasingly using voice and other mobile-centric techniques"
+        }
+      ],
+      "de_xuat": "Giữ.",
+      "ghi_chu": "DBIR 2026: pretexting tăng lên 6% đường vào ban đầu, thường qua giọng nói; tỷ lệ \"click\" qua kênh di động (thoại, tin nhắn) cao hơn email 40%."
+    },
+    {
+      "slug": "email-va-tin-nhan-gia-mao",
+      "where": "whyItMatters",
+      "quote": "Phần lớn các vụ mất tài khoản bắt đầu bằng một email hay tin nhắn có đường liên kết.",
+      "claim": "Đa số vụ mất tài khoản bắt đầu từ email/tin nhắn có liên kết.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+          "trich": "Phishing remained at 16% ... credential abuse ... is down to 13%"
+        },
+        {
+          "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+          "trich": "Exploitation of vulnerabilities is now the most common initial access vector"
+        }
+      ],
+      "de_xuat": "Thay bằng \"Rất nhiều vụ mất tài khoản bắt đầu bằng...\" hoặc \"Email và tin nhắn có liên kết là một trong những cửa vào phổ biến nhất\".",
+      "ghi_chu": "Không tìm được số liệu cho \"phần lớn\" theo nghĩa tài khoản cá nhân. Nguồn gần nhất (DBIR 2026, vụ rò rỉ tổ chức) cho phishing 16% đường vào ban đầu, sau khai thác lỗ hổng 31%; tức dữ liệu chính thống gần nhất KHÔNG hỗ trợ \"phần lớn\". Câu \"cửa vào phổ biến nhất\" ở bài trước (vi-sao-ai-cung-co-the-bi-lua sections[10].lines[1]) cũng nên làm mềm tương tự."
+    },
+    {
+      "slug": "email-va-tin-nhan-gia-mao",
+      "where": "explanation",
+      "quote": "chỉ chủ tên miền mới gửi thư hay dựng trang từ nó được",
+      "claim": "Chỉ chủ tên miền mới gửi được thư mang địa chỉ tên miền đó.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc7489",
+          "trich": "a body of data that has been trivially forged throughout the history of email"
+        },
+        {
+          "url": "https://knowledge.workspace.google.com/admin/security/set-up-dmarc",
+          "trich": "none: Take no action on the message and deliver it"
+        }
+      ],
+      "de_xuat": "Tách hai vế: \"chỉ chủ tên miền mới dựng được trang trên tên miền đó\" (đúng). Với thư: \"địa chỉ người gửi có thể bị giả nếu tên miền không bật DMARC chặt; vì vậy cách chắc nhất vẫn là tự mở ứng dụng\".",
+      "ghi_chu": "Vế \"dựng trang\" đúng (cần kiểm soát DNS). Vế \"gửi thư\" sai theo nghĩa đen: RFC 7489 nói trường From \"trivially forged\"; DMARC chỉ chặn khi chủ miền đặt p=quarantine/reject và bên nhận tuân theo (RFC nói chính sách là yêu cầu, không bảo đảm); p=none thì thư giả vẫn được giao. Người học làm theo có thể tin một địa chỉ gửi đúng tên miền thật."
+    },
+    {
+      "slug": "email-va-tin-nhan-gia-mao",
+      "where": "quiz[1].explanation",
+      "quote": "Chỉ phần sau dấu @ của địa chỉ gửi mới cho biết thư đi ra từ đâu.",
+      "claim": "Phần sau @ của địa chỉ gửi cho biết chắc thư đi ra từ đâu.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc7489",
+          "trich": "a body of data that has been trivially forged throughout the history of email"
+        }
+      ],
+      "de_xuat": "Sửa: \"Phần sau dấu @ đáng tin hơn tên hiển thị, nhưng vẫn có thể bị giả; đừng dựa vào nó để bấm liên kết.\"",
+      "ghi_chu": "Cùng gốc với khẳng định ở explanation. Đáp án đúng của quiz[1] (\"Không chứng minh gì - tên hiển thị do người gửi tự điền\") vẫn đúng; chỉ câu giải thích nói quá."
+    },
+    {
+      "slug": "email-va-tin-nhan-gia-mao",
+      "where": "sections[1].rows[3][2]",
+      "quote": "Không - chỉ chủ tên miền dùng được",
+      "claim": "Tên miền thật không giả được.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc7489",
+          "trich": "a body of data that has been trivially forged throughout the history of email"
+        }
+      ],
+      "de_xuat": "Thêm \"trong thanh địa chỉ trang web\" hoặc \"(địa chỉ người gửi thì vẫn giả được nếu tên miền thiếu DMARC)\".",
+      "ghi_chu": "Đúng với URL trang web; không đúng tuyệt đối với địa chỉ người gửi email. Liên quan cả subtitle/oneLiner \"Mọi thứ trong thư đều sao chép được, trừ tên miền thật\"."
+    },
+    {
+      "slug": "email-va-tin-nhan-gia-mao",
+      "where": "quiz[2].options[1]",
+      "quote": "Nhấn giữ liên kết để hiện địa chỉ đầy đủ mà không mở trang",
+      "claim": "Trên điện thoại, nhấn giữ liên kết cho xem địa chỉ thật mà không mở trang.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.apple.com/guide/iphone/browse-the-web-iph1fbef4daa/ios",
+          "trich": "Touch and hold a link in Safari to see a preview of the link without opening the page."
+        }
+      ],
+      "de_xuat": "Giữ; có thể thêm gợi ý: trên iPhone, ở menu nhấn giữ chọn \"Ẩn xem trước liên kết\" để chỉ thấy địa chỉ.",
+      "ghi_chu": "Apple nói nguyên văn xem trước \"without opening the page\". Tuy vậy khung xem trước của Safari/Mail hiển thị nội dung trang, nên trong thực tế trang có thể được tải để dựng bản xem trước - điều này chưa xác minh được từ nguồn chính thức (hết ngân sách tìm kiếm). Lời giải thích của bài nói \"mở thử không vô hại: trang có thể đã kịp ghi nhận bạn bấm\" - nếu xem trước có tải trang thì rủi ro ấy áp dụng một phần cho xem trước."
+    },
+    {
+      "slug": "email-va-tin-nhan-gia-mao",
+      "where": "sections[4].steps[2].detail",
+      "quote": "Với đuôi quốc gia như .com.vn thì lấy ba khúc cuối thay vì hai.",
+      "claim": ".com.vn là hậu tố công cộng nên miền gốc là ba nhãn cuối.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://publicsuffix.org/list/public_suffix_list.dat",
+          "trich": "com.vn (dòng riêng trong khối vn)"
+        }
+      ],
+      "de_xuat": "Giữ.",
+      "ghi_chu": "Public Suffix List có dòng com.vn trong khối vn; phần exercise explanation cũng nhắc đúng tới public suffix list."
+    },
+    {
+      "slug": "email-va-tin-nhan-gia-mao",
+      "where": "quiz[0].explanation",
+      "quote": "Tên miền đọc từ phải sang trái, dừng ở dấu / đầu tiên sau https://.",
+      "claim": "Chủ của trang xác định bởi các nhãn cuối của host, trước dấu / đầu tiên.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://publicsuffix.org/list/public_suffix_list.dat",
+          "trich": "com.vn (dòng riêng trong khối vn)"
+        }
+      ],
+      "de_xuat": "Giữ; có thể nhắc thêm mẹo \"@\" trong URL (https://google.com@xac-minh.net) - phần trước @ cũng không phải tên miền.",
+      "ghi_chu": "Đúng theo cấu trúc phân cấp DNS. Trường hợp có userinfo \"@\" thì phần trước @ không phải host; quy tắc \"khúc cuối trước dấu /\" vẫn ra đúng xac-minh.net nhưng host bị dính phần trước @."
+    },
+    {
+      "slug": "email-va-tin-nhan-gia-mao",
+      "where": "explanation",
+      "quote": "còn lỗi chính tả đã biến mất từ khi công cụ viết tự động phổ biến",
+      "claim": "Thư lừa đảo nay hiếm còn lỗi chính tả vì AI viết hộ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+          "trich": "Threat actors are demonstrably using GenAI to help at different stages of attack"
+        }
+      ],
+      "de_xuat": "Đổi \"đã biến mất\" thành \"không còn là dấu hiệu đáng tin\".",
+      "ghi_chu": "Hướng đúng (DBIR 2026 ghi nhận kẻ tấn công dùng GenAI cả ở khâu initial access) nhưng \"biến mất\" là tuyệt đối hóa."
+    },
+    {
+      "slug": "email-va-tin-nhan-gia-mao",
+      "where": "quiz[4].options[2]",
+      "quote": "Vì thư lừa nay gửi từ máy chủ của dịch vụ thật",
+      "claim": "Phương án nhiễu: thư lừa gửi từ máy chủ của dịch vụ thật (bài coi là sai).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Cân nhắc thay phương án nhiễu này bằng một ngộ nhận khác, vì việc lạm dụng hạ tầng thật để gửi thư lừa có xảy ra.",
+      "ghi_chu": "Thực tế có các vụ lạm dụng dịch vụ hợp lệ để gửi thư lừa qua được kiểm tra tên miền (vd. tấn công DKIM replay qua thông báo của Google đầu 2025), nên phương án \"sai\" này không hoàn toàn sai như một khẳng định. Không còn lượt tìm kiếm để mở nguồn; cần tra lại trước khi sửa."
+    },
+    {
+      "slug": "email-va-tin-nhan-gia-mao",
+      "where": "practicePrompt.explanation",
+      "quote": "Tên người gửi của tin nhắn cũng giả được, nên một tin giả có thể nằm ngay dưới các tin thật của cùng tên đó",
+      "claim": "Tên người gửi SMS (brandname) giả được, tin giả có thể chen vào luồng tin thật.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ; nếu cần dẫn chứng có thể dùng cảnh báo của Bộ Công an/Cục An toàn thông tin về trạm BTS giả phát SMS mang brandname.",
+      "ghi_chu": "Hiện tượng đã được báo chí VN nêu nhiều (trạm BTS giả), nhưng không mở được nguồn chính thức trong phiên này."
+    },
+    {
+      "slug": "email-va-tin-nhan-gia-mao",
+      "where": "sections[7].concepts[2].def",
+      "quote": "Dịch vụ thật không có lý do dùng nó trong thư về tài khoản của bạn, nên gặp là không mở.",
+      "claim": "Dịch vụ thật không dùng liên kết rút gọn trong thư về tài khoản.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm: \"Dịch vụ thật hiếm khi dùng nó...\" - quy tắc \"không mở\" vẫn giữ.",
+      "ghi_chu": "Một số dịch vụ hợp lệ vẫn dùng liên kết rút gọn trong SMS; khẳng định tuyệt đối khó chứng minh."
+    },
+    {
+      "slug": "email-va-tin-nhan-gia-mao",
+      "where": "sections[8].nodes.addressbar.choices[0].label",
+      "quote": "Đóng tab, tự gõ account.microsoft.com để xem hoạt động đăng nhập",
+      "claim": "account.microsoft.com là nơi xem hoạt động đăng nhập của tài khoản Microsoft.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ.",
+      "ghi_chu": "Phù hợp hiểu biết chung về trang tài khoản Microsoft (mục Bảo mật > hoạt động đăng nhập), nhưng không mở được trang hỗ trợ chính thức trong phiên này."
+    },
+    {
+      "slug": "nguoi-quen-bi-chiem-tai-khoan",
+      "where": "sections[3].text",
+      "quote": "Công nghệ tạo giả hình ảnh và giọng nói cũng đã tới mức một cuộc gọi ngắn không còn đủ để phân biệt.",
+      "claim": "Deepfake hình và giọng đủ tốt để không phân biệt được trong cuộc gọi ngắn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+          "trich": "Criminals generate videos for real time video chats"
+        },
+        {
+          "url": "https://www.ic3.gov/PSA/2025/PSA250515",
+          "trich": "AI-generated content has advanced to the point that it is often difficult to identify"
+        },
+        {
+          "url": "https://www.ic3.gov/PSA/2025/PSA250515",
+          "trich": "AI-generated voice cloning, as they can sound nearly identical"
+        }
+      ],
+      "de_xuat": "Giữ; có thể ghi nguồn cảnh báo FBI (12/2024, 5/2025).",
+      "ghi_chu": "FBI IC3 PSA 03/12/2024: tội phạm tạo video cho cuộc gọi video thời gian thực, mạo danh lãnh đạo/cơ quan; PSA 15/05/2025: nội dung AI \"often difficult to identify\", giọng nhân bản \"nearly identical\". Lưu ý FBI vẫn khuyên soi lỗi nhỏ trong hình (độ trễ, khớp giọng) - bài nói \"không còn đủ\" là hơi mạnh nhưng nhất quán với \"often difficult\"."
+    },
+    {
+      "slug": "nguoi-quen-bi-chiem-tai-khoan",
+      "where": "quiz[1].explanation",
+      "quote": "hình ảnh, giọng nói trong một cuộc gọi ngắn đều có thể được tạo giả từ video cũ trên mạng",
+      "claim": "Hình ảnh và giọng nói có thể được tạo giả từ video cũ trên mạng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+          "trich": "Criminals generate videos for real time video chats"
+        }
+      ],
+      "de_xuat": "Giữ.",
+      "ghi_chu": "FBI PSA 12/2024 khuyên hạn chế ảnh/giọng công khai trên mạng chính vì kẻ gian dùng chúng để tạo danh tính giả bằng AI."
+    },
+    {
+      "slug": "nguoi-quen-bi-chiem-tai-khoan",
+      "where": "sections[10].rows[1][1]",
+      "quote": "Qua được, vì hình ảnh và giọng nói giả đã đủ thuyết phục",
+      "claim": "Gọi video thấy đúng mặt không đủ để xác minh.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+          "trich": "Criminals generate videos for real time video chats"
+        },
+        {
+          "url": "https://www.ic3.gov/PSA/2025/PSA250515",
+          "trich": "AI-generated content has advanced to the point that it is often difficult to identify"
+        }
+      ],
+      "de_xuat": "Giữ.",
+      "ghi_chu": "Cùng nguồn với sections[3].text."
+    },
+    {
+      "slug": "nguoi-quen-bi-chiem-tai-khoan",
+      "where": "sections[5].text",
+      "quote": "gọi vào số đã lưu trong danh bạ từ trước, hỏi trực tiếp, hoặc nhắn qua một ứng dụng khác",
+      "claim": "Xác minh qua kênh khác do mình chủ động mở (cúp máy, gọi lại số đã biết).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+          "trich": "Verify the identity of the person calling you by hanging up the phone"
+        }
+      ],
+      "de_xuat": "Giữ.",
+      "ghi_chu": "FBI PSA 12/2024: cúp máy, tự tra số chính thức và gọi trực tiếp - đúng quy tắc trung tâm của bài."
+    },
+    {
+      "slug": "nguoi-quen-bi-chiem-tai-khoan",
+      "where": "quiz[4].options[1]",
+      "quote": "Đặt một mật khẩu chung với đồng nghiệp để nhắn cho nhau khi cần xác minh",
+      "claim": "Phương án nhiễu: đặt mật khẩu chung để xác minh (bài coi là không phải quy tắc chung).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+          "trich": "Create a secret word or phrase with your family to verify their identity."
+        }
+      ],
+      "de_xuat": "Giữ phương án nhưng cân nhắc nhắc trong explanation rằng \"từ khóa bí mật trong gia đình\" là biện pháp FBI khuyến nghị, dùng khi GỌI chứ không nhắn trong kênh đáng ngờ.",
+      "ghi_chu": "FBI khuyến nghị chính thức \"secret word or phrase with your family\". Phương án nhiễu vẫn hợp lệ vì nó gắn với \"nhắn cho nhau\" (kênh có thể bị đọc) và explanation đã thừa nhận \"có ích\"; ghi lại để tránh mâu thuẫn quy tắc 5 nếu bài khác dạy từ khóa gia đình."
+    },
+    {
+      "slug": "nguoi-quen-bi-chiem-tai-khoan",
+      "where": "sections[10].rows[3][1]",
+      "quote": "Không qua được, vì họ không cầm điện thoại của người thật",
+      "claim": "Gọi vào số đã lưu thì kẻ chiếm tài khoản không qua được.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể thêm \"trong gần như mọi trường hợp\".",
+      "ghi_chu": "Đúng trong đại đa số trường hợp; ngoại lệ hiếm là chiếm SIM (SIM swap) của người thân. Không tra được nguồn trong phiên này."
+    },
+    {
+      "slug": "nguoi-quen-bi-chiem-tai-khoan",
+      "where": "sections[6].steps[0].detail",
+      "quote": "Qua một trang đăng nhập giả, một mã bị đọc, hay một mật khẩu dùng lại đã lộ ở nơi khác.",
+      "claim": "Các đường chiếm tài khoản đầu tiên: trang đăng nhập giả, mã bị đọc, mật khẩu dùng lại đã lộ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+          "trich": "Phishing remained at 16% ... credential abuse ... is down to 13%"
+        }
+      ],
+      "de_xuat": "Giữ.",
+      "ghi_chu": "DBIR 2026 liệt kê phishing và credential abuse là các đường vào ban đầu chính."
+    }
+  ]
+}

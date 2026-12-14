@@ -1,0 +1,108 @@
+{
+  "slug": "so-luong-bi-luu-thanh-chu-tim-o-tinh-tong-sai",
+  "id": 2623,
+  "unit": "L144-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 3},
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Dấu chấm ngăn hàng nghìn thuộc định dạng hiển thị",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dựng toàn bộ chẩn đoán quanh dấu cách thường ở cuối ô, nhưng khi gõ hoặc dán văn bản thuần, Excel/Sheets thường tự cắt dấu cách thường và vẫn nhận số; nguyên nhân hay gặp thật là dấu cách không ngắt (CHAR(160)) khi dán từ email/web, ô định dạng sẵn kiểu Text, và lệch dấu phân cách theo vùng (bảng đặt en-US thì chuỗi '1.250.000' là chữ chính vì các dấu chấm). Lời giải còn gạt dấu chấm đi như chỉ là định dạng hiển thị, nên người học ở bảng vùng en-US sẽ chẩn đoán sai, và cách sửa 'bỏ dấu cách' không gỡ được CHAR(160).",
+      "nguon": null,
+      "de_xuat": "Dạy ba nguyên nhân thật (dấu cách không ngắt, ô kiểu Text/nhập CSV, lệch dấu phân cách vùng) và nói rõ hàm bỏ dấu cách thường không gỡ CHAR(160); sửa lời giải quiz[2] để không khẳng định dấu chấm luôn chỉ là hiển thị.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cuối cùng là phép đếm: đếm số ô số rồi so với số dòng.",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài không nêu một hàm hay thao tác cụ thể nào (COUNT/COUNTA, ISNUMBER/ISTEXT, TRIM/VALUE/SUBSTITUTE, Text to Columns, dấu cảnh báo tam giác xanh 'Number stored as text' của Excel); người học được dặn 'đếm' và 'đổi sang số' mà không biết làm bằng gì, kể cả trong `application` yêu cầu làm ngay.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn hoặc khối code text nêu đúng hai công thức đếm (=COUNT(C2:C121) so với =COUNTA(C2:C121)) và một công thức đổi (=VALUE(TRIM(SUBSTITUTE(C2;CHAR(160);\"\")))), kèm đầu ra ví dụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "phép cộng bỏ qua ô đó mà không báo lỗi",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với hàm SUM trên một vùng, nhưng phép cộng bằng toán tử + (=C2+C3) ép chuỗi số thành số hoặc trả #VALUE!, nên không 'lặng lẽ bỏ qua'. Bài không phân biệt, đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Nói rõ 'hàm SUM bỏ qua ô chữ'; một câu thêm rằng phép + giữa từng ô hành xử khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Con số có dấu chấm ngăn hàng nghìn",
+      "loai": "quiz",
+      "vi_sao": "Ở bảng tính đặt vùng dùng dấu chấm thập phân (en-US), một ô hiện '1.250.000' gần như chắc chắn là chữ, nên phương án nhiễu này cũng là một dấu hiệu thật trong bối cảnh khá phổ biến ở Việt Nam; lời giải lại khẳng định dấu ngăn hàng nghìn 'không nói lên kiểu dữ liệu'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu không phụ thuộc vùng, hoặc thêm điều kiện 'bảng đặt định dạng Việt Nam' vào câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Lần theo dấu hiệu",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và là nhãn chứ không phải mệnh đề; phần thân thấy được (feynman nằm trong mục gập) chỉ gồm một đoạn ba câu và một flow, không có đoạn giải thích vì sao máy phân biệt giá trị số với chuỗi trông như số.",
+      "nguon": null,
+      "de_xuat": "Tách thành hai–ba heading mệnh đề (vd. 'Ô trông như số chưa chắc là số', 'Phép đếm lộ ra ô bị bỏ qua') và thêm đoạn cơ chế kiểu giá trị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Tổng thấp mà không báo lỗi: đếm ô số, so với số dòng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'tổng thấp mà không báo lỗi' lặp ở whyItMatters, lead, explanation, summary.keyIdea, keyTakeaways[0] và closing; closing chép lại keyIdea và formula thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing theo hướng hệ quả (vd. vì sao bảng tính chọn lặng lẽ bỏ qua thay vì báo lỗi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì dấu cách là một số âm nhỏ làm triệt tiêu tổng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); cùng loại với 'Vì phép cộng chỉ tính những ô có dưới bảy chữ số', 'AI chỉ cộng được tối đa 100 ô mỗi lần' và 'Máy tính bị lỗi do tệp mở quá lâu trong ngày' ở câu mở đầu — bị loại ngay, câu bốn phương án thành hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'Vì ô đó đang định dạng tiền tệ', 'Vì SUM chỉ cộng ô cùng định dạng hiển thị'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI tạo sinh không cộng như máy tính, nó dự đoán chữ nghe hợp lý",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiều trợ lý AI ở 2026 chạy mã để tính; lý do nêu ra không còn đúng cho mọi công cụ, dù kết luận 'đừng tin tổng AI đưa khi không kiểm được' vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi lý do sang điều luôn đúng: bạn không thấy AI đã đọc ô nào, bỏ ô nào, nên không kiểm được.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Ô \"1.250.000 \" có dấu cách cuối. Vì sao phép cộng bỏ qua ô này? — Excel và Google Sheets có tự cắt dấu cách thường ở đầu/cuối khi gõ hoặc dán văn bản thuần và nhận thành số không; chỉ dấu cách không ngắt (CHAR(160)) mới giữ ô ở dạng chữ?",
+    "Dấu chấm ngăn hàng nghìn thuộc định dạng hiển thị — ở bảng đặt vùng en-US, chuỗi '1.250.000' có bị lưu thành chữ không?",
+    "AI tạo sinh không cộng như máy tính, nó dự đoán chữ nghe hợp lý — còn đúng với các trợ lý chat chạy mã ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu chuyện chẩn đoán gọn và đúng hướng: đếm ô số so với số dòng là phép thử rẻ, và bài tách bạch đúng việc của bảng tính (cộng) với việc của AI (giải thích, chỉ cách).",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ ngăn kéo tiền dễ hình dung; nhưng thân bài quá mỏng, một heading dạng nhãn và cùng một câu chủ đề lặp ở sáu trường."
+}

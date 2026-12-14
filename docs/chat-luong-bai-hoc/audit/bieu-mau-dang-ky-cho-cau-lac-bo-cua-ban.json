@@ -1,0 +1,113 @@
+{
+  "slug": "bieu-mau-dang-ky-cho-cau-lac-bo-cua-ban",
+  "id": 2440,
+  "unit": "L126-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.s3.text",
+      "quote": "Bảng hiện đúng ba cột. Bạn thấy ô email có thể để trống.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bảng trả lời của Google Forms luôn có thêm cột Dấu thời gian (Timestamp) ở đầu, Microsoft Forms thêm cột ID, thời gian bắt đầu/hoàn thành, email, tên; biểu mẫu ba câu cho ra từ bốn cột trở lên. Bài dạy bước kiểm 'xem đúng số cột chưa' nhưng không báo trước cột hệ thống, nên người học gửi thử sẽ thấy lệch với điều bài hứa.",
+      "nguon": null,
+      "de_xuat": "Nói rõ ở sections[4].steps[3] và ở cảnh s3: bảng có thêm cột thời gian gửi (và có thể cột email do công cụ tự thu); kiểm là 'mỗi câu hỏi có đúng một cột của nó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Mỗi lần có người gửi, bảng thêm một dòng, các cột là các câu hỏi theo thứ tự.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi đơn giản hoá: các cột không chỉ là các câu hỏi; công cụ thêm cột thời gian gửi, và sửa/đổi thứ câu hỏi sau khi đã có trả lời không sắp lại cột cũ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: ngoài các cột câu hỏi, bảng có cột thời gian gửi do công cụ tự thêm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Biểu mẫu thu 40 người nhưng bảng có 43 dòng. Bước nào nên làm trước?",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dựa vào việc người điền gửi hai lần, nhưng thân bài không dạy chuyện bản ghi trùng; nó chỉ có trong bài 4 của chặng (lọc bản ghi trùng). Người học chỉ suy luận được từ lẽ thường.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài (vd. ở callout hoặc flow bước 5) rằng người điền có thể bấm gửi hai lần và dòng thử của chính bạn cũng nằm trong bảng; hoặc đổi câu hỏi sang điều bài đã dạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bắt đầu từ cái bảng bạn muốn có",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; mười khối còn lại không có heading nào dẫn lập luận (vì sao chọn kiểu trả lời, vì sao bắt buộc, vì sao gửi thử). Đọc heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison/callout, vd. 'Một câu gom nhiều ý là bắt bạn tách tay 40 dòng sau này', 'Bắt buộc chỉ những câu bạn sẽ dùng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Gửi thử một dòng giả và nhìn bảng trước khi gửi link cho mọi người.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'gửi thử một dòng giả' lặp gần nguyên văn ở diagram, sections[4].steps[4], sections[9].items[3], summary.formula, application, realWorldExample và cảnh s2; 'một câu hỏi một cột' cũng lặp ở whyItMatters, explanation, feynman.oneLiner, summary.keyIdea, keyTakeaways[0].",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở flow và một takeaway; ở các trường còn lại thêm góc nhìn mới (vd. gửi thử để thấy cột hệ thống, để thử câu bắt buộc).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết các cột bạn muốn có, kèm lý do dùng.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại năm bước của flow ở sections[4] và đứng liền khối closing (hai khối liệt kê liền nhau, không đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói hệ quả; closing thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Công cụ AI chỉ đọc được những dòng đã có email ở cột đầu",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm người học thật sự mắc (luật 3); tương tự practicePrompt.options[3] 'Bảng sẽ tự xoá chữ dài hơn một dòng' và quiz[3].options[1] 'trông chuyên nghiệp hơn nhiều'. Bị loại ngay, câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Bắt buộc thì công cụ tự kiểm email có đúng dạng' (nhầm bắt buộc với xác thực định dạng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Bạn sẽ dùng mỗi câu trả lời để làm gì sau khi thu",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất ở quiz[3] và quiz[4]; không câu nào đáp án dài nhất. Bộ nhỏ nhưng nghiêng về mẹo 'loại phương án dài'.",
+      "nguon": null,
+      "de_xuat": "Rút ngắn một nhiễu hoặc viết nhiễu ngắn hơn ở một trong hai câu (không cắt đáp án đúng).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Mỗi lần có người gửi, bảng thêm một dòng, các cột là các câu hỏi theo thứ tự. — kiểm bố cục cột của bảng trả lời Google Forms/Microsoft Forms ở 2026-11 (cột Dấu thời gian, cột email tự thu)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống nhóm 40 người liền mạch, aiLab cho thấy rõ yêu cầu có mục đích và giới hạn ra biểu mẫu gọn, có nhắc không thu dữ liệu nhạy cảm.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài gần như chỉ một heading và lặp cùng hai ý ở năm sáu trường."
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "nhan-ra-dong-ton-kho-do-ai-nhap-sai-don-vi",
+  "id": 2148,
+  "unit": "L096-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Mỗi cách đều làm số lệch cả chục lần chứ không phải vài phần trăm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với chính ví dụ của bài: \"thùng 24, tồn 30\" đọc thành 24 thùng là 576 so với 720 chai, lệch 20%; \"hộp 20, tồn 12\" đảo thành 20 hộp là 400 so với 240 cây, lệch 67%. Chỉ trường hợp bỏ quên đơn vị (30 chai thay vì 720) mới lệch hàng chục lần. Cùng khẳng định lặp ở whyItMatters và keyTakeaways[4]. Dạy người học chờ một sai lệch to bất thường khiến họ bỏ qua đúng loại lỗi khó thấy nhất mà bài đang dạy soi.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Có cách lệch hàng chục lần (quên quy đổi), có cách chỉ lệch 20% (lấy quy cách làm số lượng) - loại sau mới nguy hiểm vì con số trông vẫn hợp lý.\" Sửa tương ứng keyTakeaways[4] và whyItMatters.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "họ có thể đặt 20 hộp trong khi thật ra chỉ cần 5",
+      "loai": "dap-an",
+      "vi_sao": "Tình huống không nêu cần bao nhiêu cây, nên cả \"20 hộp\" lẫn \"chỉ cần 5\" không suy ra được từ dữ kiện. Hơn nữa bản AI (\"20 hộp\") khai tồn cao hơn thật (400 so với 240 cây), nên làm theo nó thì đặt thiếu chứ không đặt thừa.",
+      "nguon": null,
+      "de_xuat": "Thêm nhu cầu (ví dụ cần 340 cây) và tính hai bên: theo thật cần 5 hộp, theo bản AI tưởng chỉ cần 0 - để hướng sai lệch khớp với dữ kiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[5].text",
+      "quote": "Tổng cả bốn mặt hàng là 82 thùng.",
+      "loai": "bien-tap",
+      "vi_sao": "Số 82 không khớp với số nào trong bài: các số AI tự ghi cộng lại là 24 + 20 + 50 + 8 = 102, bảng gốc là 30 + 12 + 50 + 8 = 100. Lời giải chỉ nói lỗi lẫn đơn vị; người học kiểm phép cộng sẽ thấy thêm một lỗi số học không được giải thích và không biết đâu là ý bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Tổng cả bốn mặt hàng là 102 thùng.\" (cộng đúng các số AI đã ghi) để lỗi duy nhất là lẫn đơn vị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "AI ghi sai màu, đáng ra phải là bút bi đỏ chứ không phải xanh",
+      "loai": "quiz",
+      "vi_sao": "Đề bài ghi rõ cả bảng gốc lẫn bản AI đều là \"bút bi xanh\", nên phương án này bị loại ngay; tương tự openingOptions[2] \"AI ghi sai loại nước, đáng ra phải là nước suối 1 lít\" và practicePrompt.options[3]. Câu hỏi bốn phương án thành câu hai phương án (AGENTS.md luật 4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"AI đúng số hộp, chỉ ghi nhầm đơn vị của 12 thành cây\" hoặc \"Sai ở chỗ 20 phải là tổng số cây\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "720 chai",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là số trần ngắn nhất cạnh ba nhiễu dài có phép tính; quiz[3] (\"3 hộp\") cùng hình dạng. Ở mọi câu tính toán của bài, chọn phương án ngắn nhất là đúng (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Cho đáp án đúng mang phép tính: \"720 chai (= 30 × 24)\", \"3 hộp (= (300 − 240) ÷ 20)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Tổng số cũng vô ích khi hai bên cộng cùng loại số nhầm đơn vị.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: đối chiếu tổng sau khi quy về đơn vị nhỏ nhất bắt được ngay lỗi ở ví dụ chính (576 so với 720 chai). Callout sections[6] còn nói \"Cách duy nhất là hỏi từng con số\", trong khi quiz[2] khoá cách tốt nhất là yêu cầu AI tách cột đơn vị và quy đổi. Đáp án quiz[4] vẫn đúng vì câu hỏi \"hiệu quả nhất\", nhưng lý do loại phương án nhiễu sai.",
+      "nguon": null,
+      "de_xuat": "Viết: \"So tổng chỉ có ích khi cả hai bên đã quy về cùng đơn vị nhỏ nhất; cộng thẳng số thùng, hộp, cuộn thì tổng bằng nhau vẫn có thể sai.\" Bỏ \"duy nhất\" ở callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn cách đơn vị bị đọc nhầm",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và là nhãn liệt kê; paragraph dưới nó đánh số bốn kiểu lỗi mà không nói vì sao kiểu nào khó phát hiện hơn. Callout, list, scenario sau aiLab không có heading dẫn.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước callout, ví dụ \"Lỗi đơn vị không lộ ra ở tổng\", và một câu nối list với scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "Giấy A4, ream 500 tờ, tồn 50",
+      "loai": "bien-tap",
+      "vi_sao": "\"ream\" là từ tiếng Anh, trong tiếng Việt ngành văn phòng phẩm gọi là \"ram\" giấy; người học không quen sẽ không biết đó là đơn vị đóng gói. Ngoài ra scenario good nói \"Đơn khớp với số đếm thật\" dù trong tình huống không ai đếm.",
+      "nguon": null,
+      "de_xuat": "Dùng \"ram 500 tờ\"; bỏ \"khớp với số đếm thật\" ở nút good.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[0], quiz[3], openingQuestion.explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 30×24=720, 30+24=54, 30÷24=1,25; 12×20=240, (300−240)÷20=3, 300÷12=25, 300÷20=15, 300−12=288; 24×24=576 - khớp."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "1000−576=424, 1000−720=280, 280÷24≈11,67, 12×24=288 → 1.008, 11×24=264 thiếu 16 - khớp."
+    },
+    {
+      "where": "sections[5].segments[5]",
+      "ket_qua": "lech",
+      "ghi_chu": "Tổng các số AI ghi = 102, bảng gốc = 100; câu ghi 82."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài khoanh đúng một lỗi rất hay gặp (quy cách đọc thành số lượng) và có spotError với dữ liệu thật để người học tự soi.",
+  "giong_van": "Ví dụ lốc sữa dễ hình dung, câu ngắn và tự nhiên; vài câu khẳng định tuyệt đối (\"cả chục lần\", \"cách duy nhất\") đi quá dữ kiện của chính bài."
+}

@@ -1,0 +1,118 @@
+{
+ "slug": "tra-loi-danh-gia-xau-cho-cong-khai",
+ "id": 2086,
+ "unit": "L090-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[1].explanation",
+   "quote": "Nêu tên, món và giờ đến là công khai chuyện riêng của khách, và những người khác có thể đoán ra họ.",
+   "loai": "ky-thuat",
+   "vi_sao": "Tên người viết đánh giá vốn đã hiển thị công khai ngay trên đánh giá ở các nền tảng phổ biến, nên lập luận 'người khác có thể đoán ra họ' không đúng với tên; gọi tên khách trong bản trả lời là cách làm thường được khuyên. Đáp án gộp tên với món và giờ đến nên vẫn chọn được, nhưng bài dạy một quy tắc quá rộng (cả flow, list và keyTakeaways[2]) mà không nói vì sao.",
+   "nguon": null,
+   "de_xuat": "Tách: tên hiển thị đã công khai, còn món, giờ, chi tiết đơn, chuyện sức khoẻ mới là thông tin riêng khách chưa tự công bố; sửa lời giải và keyTakeaways[2] theo đó.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].explanation",
+   "quote": "Hai bản còn lại giải thích bằng chuyện nội bộ, chuyện giờ giấc: nghe như viện cớ và còn tiết lộ cả ca làm của nhân viên.",
+   "loai": "quiz",
+   "vi_sao": "Lời giải phê phán nhiễu vì 'tiết lộ ca làm của nhân viên' trong khi chính đáp án đúng nêu 'quán sẽ nhắc lại với ca hôm đó'; bài 8 (ban-tra-loi-danh-gia-nay-hong-o-dau) lại dạy xoá câu nhắc tới việc nhắc nhở nhân viên hôm đó vì nhân viên bị nêu công khai. Phương án nhiễu 'gần đóng cửa' cũng không tiết lộ ca làm nào.",
+   "nguon": null,
+   "de_xuat": "Đổi đáp án thành 'quán sẽ xem lại cách đón tiếp' (không nhắc ca/nhân viên), và viết lời giải riêng cho từng nhiễu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6]",
+   "quote": "Có: lời cảm ơn ngắn vì khách đã góp ý.",
+   "loai": "su-pham",
+   "vi_sao": "list (sections[6]) đứng liền comparison (sections[7]) không có paragraph nối, vi phạm luật hình dạng 1; heading 'Bốn điều bản nháp nên có và không nên có' là nhãn, và mục 'Không' gộp ba điều khác nhau vào một dòng.",
+   "nguon": null,
+   "de_xuat": "Chèn một paragraph giữa list và comparison nói vì sao bản 'nên tránh' hỏng từng câu; đổi heading thành một mệnh đề.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vấn đề: cơn giận viết nhanh hơn ý nghĩ",
+   "loai": "su-pham",
+   "vi_sao": "Bài chỉ có hai heading, không thành chuỗi lập luận; cơ chế (vì sao 'tuy nhiên' biến xin lỗi thành biện hộ, vì sao AI tự thêm lời hứa và con số) chỉ xuất hiện trong practicePrompt và lời giải quiz, không có trong thân bài.",
+   "nguon": null,
+   "de_xuat": "Thêm một heading + paragraph trong thân giải thích vì sao AI hay thêm lời hứa/con số để bản trả lời nghe chu đáo, và vì sao chữ 'nhưng/tuy nhiên' xoá lời xin lỗi.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[0]",
+   "quote": "Trả lời đánh giá xấu là trả lời cho người sắp đọc, không phải để thắng khách.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một ý lặp gần nguyên văn ở subtitle, whyItMatters, summary.keyIdea, keyTakeaways[0], closing.lines[0] và quiz[0]; closing không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing.lines[0] thành một góc nhìn mới (vd. người đọc đánh giá cách quán xử lý hơn là lỗi khách kể).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[11].lines[1]",
+   "quote": "Bài sau: soát một bản trả lời AI viết xem hỏng ở đâu.",
+   "loai": "su-pham",
+   "vi_sao": "Nối với bài sau chỉ bằng câu 'Bài sau…', không bằng nội dung.",
+   "nguon": null,
+   "de_xuat": "Nối bằng nội dung: nhắc rằng bản nháp AI hay giấu lời hứa trong một câu, việc bài sau tập bắt.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "explanation",
+   "quote": "Bản đầu nhận phần chắc chắn đúng là khách phải chờ",
+   "loai": "bien-tap",
+   "vi_sao": "Lời giải câu mở đầu gọi phương án theo vị trí ('Bản đầu'); openingOptions không bị đảo nên hiện vẫn đúng, nhưng dễ sai nếu thứ tự đổi.",
+   "nguon": null,
+   "de_xuat": "Gọi theo nội dung: 'Bản xin lỗi và mời nhắn riêng…'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].parts[0].options[0].text",
+   "quote": "Hôm đó quán đông khách, chờ đồ uống có thể lâu.",
+   "loai": "bien-tap",
+   "vi_sao": "Đánh giá nói 'chờ 40 phút' (không nói đồ uống) mà dữ kiện mẫu đổi thành 'chờ đồ uống có thể lâu' — lệch nhẹ với tình huống, và 'có thể' làm dữ kiện thành phỏng đoán thay vì điều đã xác nhận.",
+   "nguon": null,
+   "de_xuat": "Ghi dữ kiện xác nhận cụ thể: 'Hôm đó quán thiếu một người, khách chờ lâu hơn thường lệ.'",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "Nêu tên, món và giờ đến là công khai chuyện riêng của khách — kiểm tra: các nền tảng đánh giá (Google Maps, ShopeeFood…) có hiển thị tên người đánh giá công khai không, và hướng dẫn trả lời đánh giá của họ có khuyên gọi tên khách không."
+ ],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "ban-tra-loi-danh-gia-nay-hong-o-dau",
+   "noi_dung": "Bài này chấm đúng 'quán sẽ nhắc lại với ca hôm đó' trong bản trả lời công khai; bài 8 coi câu nêu việc nhắc nhở nhân viên hôm đó là câu nên xoá vì nhân viên bị nêu công khai."
+  }
+ ],
+ "diem_manh": "Tình huống thật của chủ quán nhỏ, aiLab lắp prompt và scenario gắn trực tiếp với việc người học sẽ làm, bản nên đăng/nên tránh cụ thể.",
+ "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng nói với chủ quán; nhưng ý chính lặp ở năm–sáu trường và thân bài chỉ có hai heading."
+}

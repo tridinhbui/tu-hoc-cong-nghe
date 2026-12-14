@@ -1,0 +1,123 @@
+{
+  "unit": "L029-1",
+  "claims": [
+    {
+      "slug": "dam-may-thuc-chat-la-gi",
+      "where": "whyItMatters",
+      "quote": "Rất nhiều dự án nhỏ trả gấp ba lần cần thiết vì mua thứ được thiết kế cho một bài toán họ không có.",
+      "claim": "Rất nhiều dự án nhỏ trả gấp ba lần cần thiết",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bỏ con số 'gấp ba' (không có nguồn), giữ ý định tính như ở explanation: 'trả nhiều hơn mức cần'.",
+      "ghi_chu": "Không tìm được nguồn cho hệ số 3x; hết hạn mức WebSearch trong lượt này nên chỉ mở được trang chính thức theo URL. explanation cùng bài đã nói không kèm số ('trả nhiều hơn mức cần')."
+    },
+    {
+      "slug": "dam-may-thuc-chat-la-gi",
+      "where": "realWorldExample.description (lặp lại ở sections[7].text)",
+      "quote": "Một số công ty có lưu lượng ổn định đã chuyển ngược từ đám mây về máy chủ thuê và cắt được phần lớn hoá đơn.",
+      "claim": "Có công ty chuyển ngược khỏi đám mây và cắt phần lớn hoá đơn",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://basecamp.com/cloud-exit", "trich": "Leaving the cloud will save us ~$10 million over five years."}
+      ],
+      "de_xuat": "Có thể nêu đích danh ví dụ công khai: 37signals (Basecamp, HEY) ước tính tiết kiệm ~10 triệu USD trong 5 năm, giảm chi phí hạ tầng khoảng một nửa đến hai phần ba.",
+      "ghi_chu": "Trang cloud-exit của Basecamp nói mức cắt chi phí hạ tầng từ một nửa đến hai phần ba, khớp với 'phần lớn'. Lưu ý 37signals chuyển về máy chủ tự mua đặt ở trung tâm dữ liệu (colocation), không hẳn là 'máy chủ thuê'."
+    },
+    {
+      "slug": "dam-may-thuc-chat-la-gi",
+      "where": "sections[6].left.text",
+      "quote": "Đám mây đắt hơn máy thuê, thường là đắt hơn nhiều.",
+      "claim": "Đám mây đắt hơn máy thuê, thường đắt hơn nhiều (kể cả khi so gói cam kết/đặt trước)",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://basecamp.com/cloud-exit", "trich": "Leaving the cloud will save us ~$10 million over five years."}
+      ],
+      "de_xuat": "Thêm điều kiện: 'với lưu lượng ổn định và giá theo giờ (on-demand)'; nhắc rằng gói cam kết/đặt trước thu hẹp khoảng cách.",
+      "ghi_chu": "Ví dụ 37signals ủng hộ cho trường hợp tải ổn định, nhưng không tìm được nguồn so sánh chung ở 2026-11 tính cả Savings Plans/Reserved Instances/Committed Use Discounts. Hết hạn mức WebSearch nên không tra thêm được."
+    },
+    {
+      "slug": "ba-tang-dich-vu-dam-may",
+      "where": "sections[0].text",
+      "quote": "Mọi nhà cung cấp đám mây đều bán ba tầng dịch vụ, dưới nhiều tên gọi khác nhau.",
+      "claim": "Mô hình chuẩn ba tầng IaaS/PaaS/SaaS (NIST SP 800-145) vẫn hiện hành",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://csrc.nist.gov/pubs/sp/800/145/final", "trich": "three service models ... SaaS, PaaS, IaaS (final, 09/28/11)"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "SP 800-145 bản final 9/2011, trang CSRC không có thông báo rút lại hay thay thế. 'Mọi nhà cung cấp' là cách nói khái quát; nhiều nhà cung cấp còn bán thêm hàm/FaaS, mà bài xếp vào tầng trên cùng."
+    },
+    {
+      "slug": "ba-tang-dich-vu-dam-may",
+      "where": "sections[2].concepts[2].def",
+      "quote": "Bạn chỉ viết logic, mọi thứ khác là của họ. Trả theo lượt gọi, nhưng nó RÀNG BUỘC cách viết mã chứ không chỉ là nơi chạy.",
+      "claim": "Dịch vụ hàm tính tiền theo lượt gọi",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://aws.amazon.com/lambda/pricing/", "trich": "$0.20 per one million requests ... $0.0000166667 per GB-s"}
+      ],
+      "de_xuat": "Ghi đủ hai thành phần: 'trả theo lượt gọi và thời gian chạy (GB-giây)'. Cũng áp dụng cho sections[9].nodes.img.choices[1].label.",
+      "ghi_chu": "Đúng nhưng chưa đủ: AWS Lambda tính theo cả số lượt gọi lẫn thời gian chạy nhân bộ nhớ (GB-giây), và có bậc miễn phí 1 triệu lượt + 400.000 GB-giây mỗi tháng. Chưa mở trang giá của GCP/Azure (hết hạn mức tìm kiếm)."
+    },
+    {
+      "slug": "hoa-don-dam-may-nhung-khoan-khong-thay-truoc",
+      "where": "sections[3].text",
+      "quote": "Có một biến thể ít người để ý: gọi dịch vụ giữa hai VÙNG khác nhau cũng được tính như dữ liệu đi ra.",
+      "claim": "Truyền dữ liệu giữa hai vùng bị tính phí như dữ liệu đi ra",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://azure.microsoft.com/en-us/pricing/details/bandwidth/", "trich": "Within North America: $0.02 per GB ... Next 10 TB $0.087 per GB"},
+        {"url": "https://aws.amazon.com/s3/pricing/", "trich": "Inter-region Data Transfer OUT from US-West (Oregon) to US-East ... $0.02 per GB"}
+      ],
+      "de_xuat": "Làm rõ: 'cũng bị tính phí truyền theo GB, thường rẻ hơn ra internet nhưng lặp lại đều đặn'.",
+      "ghi_chu": "Có tính phí theo GB nên ý chính đúng, nhưng đơn giá thấp hơn ra internet nhiều: Azure trong cùng châu lục $0,02/GB so với $0,087/GB ra internet; AWS ví dụ $0,02/GB giữa hai vùng ở Mỹ. Chưa mở được bảng giá GCP (trang trả về rỗng). Chữ 'như' có thể làm người học hiểu là cùng mức giá."
+    },
+    {
+      "slug": "hoa-don-dam-may-nhung-khoan-khong-thay-truoc",
+      "where": "sections[5].items[2]",
+      "quote": "Địa chỉ mạng tĩnh đã cấp mà không gắn vào máy nào - nhiều nhà cung cấp tính phí đúng cho trường hợp này.",
+      "claim": "Địa chỉ IP tĩnh không gắn vẫn bị tính phí; AWS tính phí mọi IPv4 công khai",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://aws.amazon.com/vpc/pricing/", "trich": "Hourly charge for Idle Public IPv4 Address $0.005"}
+      ],
+      "de_xuat": "Có thể bổ sung: ở AWS, IPv4 công khai bị tính phí kể cả khi đang dùng, không chỉ khi để không.",
+      "ghi_chu": "Trang giá VPC của AWS: IPv4 công khai để không (kể cả Elastic IP không gắn) có cùng mức $0,005/giờ như địa chỉ đang dùng. Chưa xác minh trực tiếp giá IP để không của GCP/Azure trong lượt này."
+    },
+    {
+      "slug": "hoa-don-dam-may-nhung-khoan-khong-thay-truoc",
+      "where": "realWorldExample.description (lặp lại ở sections[5].items[0], quiz[2].options[0])",
+      "quote": "Xoá một máy ảo thường không xoá ổ đĩa gắn với nó.",
+      "claim": "Xoá máy ảo thường không xoá ổ đĩa gắn kèm",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/preserving-volumes-on-termination.html", "trich": "Data volume | After launch | Console and CLI | Preserve"},
+        {"url": "https://learn.microsoft.com/en-us/azure/virtual-machines/delete", "trich": "By default, disks, NICs, and Public IPs associated with a VM are persisted"}
+      ],
+      "de_xuat": "Nói chính xác hơn: 'ổ dữ liệu gắn thêm thường không bị xoá theo máy; ổ gốc có bị xoá hay không tuỳ thiết lập lúc tạo'.",
+      "ghi_chu": "Đúng một phần. AWS: ổ gốc gắn lúc khởi tạo mặc định BỊ xoá; ổ dữ liệu gắn sau khởi tạo, hoặc gắn qua console, mặc định được giữ lại và vẫn tính tiền. Azure: tạo qua CLI/PowerShell mặc định tách (giữ) ổ OS; tạo qua portal thì ổ OS mặc định 'Delete with VM'. Chưa xác minh được mặc định của GCP (trang tài liệu không nêu)."
+    },
+    {
+      "slug": "hoa-don-dam-may-nhung-khoan-khong-thay-truoc",
+      "where": "sections[2].text (cùng ý ở explanation, openingOptions[0])",
+      "quote": "Đưa dữ liệu lên đám mây thường không mất phí; lấy ra thì tính theo mỗi gigabyte, không có trần.",
+      "claim": "Dữ liệu vào miễn phí, dữ liệu ra tính theo GB không có trần",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://azure.microsoft.com/en-us/pricing/details/bandwidth/", "trich": "Data Transfer In ... Free"},
+        {"url": "https://aws.amazon.com/s3/pricing/", "trich": "Data transferred out to the internet for the first 100GB per month"}
+      ],
+      "de_xuat": "Có thể thêm: thường có hạn mức miễn phí ~100 GB/tháng, sau đó tính theo bậc giảm dần.",
+      "ghi_chu": "AWS và Azure đều miễn phí dữ liệu vào, tính phí dữ liệu ra theo bậc sau 100 GB/tháng miễn phí; không có trần tổng. Chưa đọc được bảng giá GCP trực tiếp (trang trả về rỗng). Các chính sách miễn phí dữ liệu ra khi rời hẳn nhà cung cấp chưa xác minh trong lượt này."
+    }
+  ]
+}

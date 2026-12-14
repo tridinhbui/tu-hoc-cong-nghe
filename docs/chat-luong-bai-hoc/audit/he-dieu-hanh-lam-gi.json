@@ -1,0 +1,132 @@
+{
+  "slug": "he-dieu-hanh-lam-gi",
+  "id": 263,
+  "unit": "L022-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "nó không chiếm được nhiều lõi hơn, nhưng nó xin lát thời gian liên tục",
+      "loai": "ky-thuat",
+      "vi_sao": "Một chương trình đa luồng hoàn toàn chiếm được nhiều lõi cùng lúc; chính practicePrompt của bài dạy 180% = khoảng 1,8 lõi. Câu này mâu thuẫn với phần sau và với thực tế.",
+      "nguon": null,
+      "de_xuat": "Viết lại: chương trình tệ làm máy chậm vì nó giữ CPU (một hoặc nhiều lõi) liên tục, khiến bộ lập lịch còn ít lát hơn cho các tiến trình khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "vì mỗi lần bạn nhìn là một ảnh chụp của việc chia lát thời gian đang diễn ra hàng nghìn lần mỗi giây",
+      "loai": "ky-thuat",
+      "vi_sao": "Cột %CPU là mức dùng trung bình trong một khoảng lấy mẫu (thường 1-5 giây), không phải ảnh chụp tức thời của việc chia lát; nó nhảy vì tải thật thay đổi. Vế đầu \"không bao giờ cộng lại thành 100% chia đều\" cũng khó hiểu.",
+      "nguon": null,
+      "de_xuat": "Nói rõ %CPU là trung bình trong mỗi chu kỳ làm mới, và tổng các dòng bằng phần CPU đang bận chứ không chia đều.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Khi bạn bấm đúp vào một chương trình, việc đầu tiên hệ điều hành làm là gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy trình tự khởi chạy (tạo tiến trình, dựng bản đồ bộ nhớ, nạp mã, xếp vào hàng đợi); nó chỉ có trong explanation của chính câu này. Người học phải suy từ định nghĩa tiến trình.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn vào mục \"Tiến trình, luồng và ảo giác song song\" mô tả chương trình trên đĩa thành tiến trình như thế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Cho mỗi tiến trình thấy một không gian địa chỉ liên tục của riêng nó, dù RAM thật bị phân mảnh và dùng chung",
+      "loai": "su-pham",
+      "vi_sao": "Bộ nhớ ảo chỉ xuất hiện như một dòng định nghĩa trong conceptTable; ý \"liên tục dù RAM thật phân mảnh\" mà đáp án dựa vào không được dạy ở thân bài, cơ chế ánh xạ cũng không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm hai câu vào paragraph về chia bộ nhớ: mỗi tiến trình có bảng ánh xạ riêng, địa chỉ nó thấy liên tục, trang thật nằm rải rác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].code",
+      "quote": "$ free -h                  # bộ nhớ: phần \"available\" mới là phần còn dùng được",
+      "loai": "ma",
+      "vi_sao": "free và đầu ra này chỉ có trên Linux; bài hướng người học tới Activity Monitor/Task Manager, nên người dùng macOS/Windows gõ theo sẽ gặp command not found. Caption không nói khối chạy trên Linux. Đầu ra uname -a cũng bị rút gọn mà không báo.",
+      "nguon": null,
+      "de_xuat": "Caption ghi rõ \"trên Linux (hoặc máy chủ ở chặng sau)\" và nói đầu ra đã rút gọn; caption nên nói vì sao (ví dụ: available khác free vì cache trả lại được).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Từ vựng bạn sẽ gặp lại suốt khoá học",
+      "loai": "bien-tap",
+      "vi_sao": "comparison (sections[8]) và conceptTable (sections[9]) là hai khối liệt kê đứng liền nhau không có đoạn nối, vi phạm luật hình dạng 1; conceptTable lặp lại phần lớn hàng của feynman.",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph nối hoặc gộp bảng từ vựng với feynman.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "tại mỗi khoảnh khắc chỉ có tối đa 8 tiến trình thật sự đang được thực thi",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn vị lập lịch là luồng, và CPU có SMT/Hyper-Threading chạy 2 luồng phần cứng mỗi lõi; con số 8 là đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm \"(mỗi lõi một luồng, chưa tính siêu phân luồng)\" hoặc nói \"khoảng số lõi\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Tiến trình là chương trình đã cài, còn luồng là chương trình đang được tải xuống",
+      "loai": "quiz",
+      "vi_sao": "Vài phương án nhiễu gần như vô nghĩa (cùng loại: \"Nhân là phần được cài thêm sau\", \"mã nguồn tự thay đổi nội dung khi được sao chép\"), người học loại ngay mà không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ \"luồng là tiến trình con có vùng nhớ riêng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[13] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in A 5ms, B 2ms, C 4ms (còn 0) - lệch expectedOutput như mong muốn (starter trượt)."
+    },
+    {
+      "where": "sections[13] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra trùng khớp expectedOutput 5 dòng."
+    },
+    {
+      "where": "sections[16] machine",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy simulateScheduler trong lib/lesson-blocks/machine.js cho lát 1-10: chỉ lát 4 đạt (trung bình 7,75, tổng 28), khớp solutionQuantum 4."
+    },
+    {
+      "where": "sections[12] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "bash Linux, không chạy trên macOS; đọc kỹ: cột free -h hợp lệ, uname -a bị rút gọn."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập round-robin và máy bộ lập lịch có số liệu chạy đúng, cho người học tự thấy cơ chế chia lát và đánh đổi lát thời gian.",
+  "giong_van": "Câu rõ, thuật ngữ Anh giữ kèm, ví von chung cư dễ hiểu; heading còn hơi giống nhãn và có chỗ lặp ý \"máy tôi chạy được\" giữa nhiều trường."
+}

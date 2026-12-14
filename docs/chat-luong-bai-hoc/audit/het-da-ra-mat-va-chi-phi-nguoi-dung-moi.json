@@ -1,0 +1,130 @@
+{
+  "slug": "het-da-ra-mat-va-chi-phi-nguoi-dung-moi",
+  "id": 363,
+  "unit": "L033-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Vòng lặp tự nhiên trong sản phẩm nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm vòng lặp tự nhiên bị hỏi trong quiz nhưng thân bài (sections) không dạy: nó chỉ xuất hiện ở bước cuối của diagram và trong keyTakeaways, không có đoạn nào giải thích nó là gì hay khác chương trình giới thiệu có thưởng ra sao.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau conceptTable giải thích vòng lặp tự nhiên (việc dùng bình thường tạo lời mời) và vì sao nó khác referral có thưởng; hoặc thay câu hỏi bằng câu về mức nền.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Đây là hình dạng chung của mọi kênh tiếp cận và nó không phụ thuộc vào thị trường hay giá quảng cáo.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: giá quảng cáo và cạnh tranh có thật sự làm chi phí có thêm người dùng tăng; hai phương án nhiễu tương ứng vì thế đúng một phần mà lời giải không bác được, chỉ phủ nhận. Thân bài cũng chỉ nói chi phí \"tăng dần\" mà không giải thích cơ chế vòng người quan tâm nhất đến trước.",
+      "nguon": null,
+      "de_xuat": "Viết \"kể cả khi giá quảng cáo và cạnh tranh không đổi, chi phí vẫn tăng vì...\"; đưa cơ chế các vòng tiếp cận vào thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "nó cũng là chỉ số duy nhất trong bốn cái không bị đợt ra mắt làm cho đẹp lên",
+      "loai": "ky-thuat",
+      "vi_sao": "Thời lượng mỗi phiên không có lý do rõ ràng để bị đợt ra mắt làm đẹp lên (người quen tải thử thường dùng ngắn); khẳng định \"duy nhất trong bốn\" quá rộng, lời giải không nói vì sao thời lượng phiên kém tin cậy hơn.",
+      "nguon": null,
+      "de_xuat": "Nói vì sao thời lượng phiên không trả lời câu \"có quay lại không\", thay vì gom cả ba nhiễu vào cùng một lý do.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Vì kho ưu tiên hiển thị ứng dụng mới trong vài tuần đầu",
+      "loai": "quiz",
+      "vi_sao": "Hiệu ứng ưu tiên ứng dụng mới của kho (hay được gọi là honeymoon trong ASO) là một yếu tố thật được nhiều người làm ASO mô tả; lời giải không bác phương án này, nên người hiểu bài vẫn có thể bảo vệ nó là một phần nguyên nhân. Ý tương tự lặp ở quiz[4].options[2].",
+      "nguon": null,
+      "de_xuat": "Lời giải nói rõ: dù có ưu tiên ấy, nó cũng là nguồn một lần, nên cùng kết luận; hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "con số của tuần đầu thì nói về mạng lưới quan hệ của bạn, và hai thứ ấy không liên quan gì tới nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: một sản phẩm tốt cũng khiến đợt người quen chia sẻ rộng hơn, nên hai con số có liên quan; nói \"không liên quan gì\" là đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"và con số đầu nói rất ít về con số sau\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Một nguồn có đáy, và một mức nền",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; sau đó là conceptTable, callout, scenario, chart nối nhau không có đoạn lập luận, nên đọc riêng heading không ra dàn ý. Cơ chế (vì sao nguồn cạn, vì sao chi phí tăng, vì sao retention là tín hiệu) không được dẫn thành chuỗi.",
+      "nguon": null,
+      "de_xuat": "Thêm hai-ba heading mệnh đề (vd. \"Người đến trước rẻ, người đến sau đắt\", \"Chỉ tỷ lệ quay lại không bị đợt ra mắt tô đẹp\") kèm paragraph giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Con số của tuần ra mắt gần như luôn là con số đẹp nhất ứng dụng từng có, và nhiều kế hoạch được dựng trên nó.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng với lead (\"Tuần ra mắt gần như luôn là tuần đẹp nhất... rất nhiều kế hoạch được dựng lên trong đúng tuần đó\"); ý \"nguồn có đáy\" và \"chỉ số duy nhất không bị làm đẹp\" cũng lặp ở explanation, paragraph, conceptTable, scenario, keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn mới thay vì nhắc lại whyItMatters.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.action",
+      "quote": "Đợi tới tuần thứ tư, rồi đọc hai con số: mức tải nền mỗi ngày và tỷ lệ quay lại sau ba mươi ngày.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tỷ lệ quay lại sau ba mươi ngày của nhóm người dùng tuần đầu chỉ đọc được từ khoảng ngày 31-37, tức tuần thứ năm-sáu, không phải tuần thứ tư; lời khuyên đọc cả hai ở tuần thứ tư không làm được.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: mức nền đọc từ tuần thứ tư, tỷ lệ 30 ngày đọc khi nhóm tuần đầu đủ 30 ngày.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Một nghìn lượt tải và ba tháng sau",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói ba tháng nhưng mô tả dừng ở tuần thứ năm.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề cho khớp mốc thời gian trong mô tả.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đọc biểu thức nen + dau * 0.5 ^ (x - 1): tuần 1 = nen + dau, giảm một nửa mỗi tuần về nen; không có NaN ở hai đầu tham số."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Vì kho ưu tiên hiển thị ứng dụng mới trong vài tuần đầu — Google Play/App Store hiện (2026-11) có cơ chế tăng hiển thị cho ứng dụng mới không? Nếu có, phương án nhiễu này đúng một phần."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario và chart có tham số cho thấy đúng hình dạng đà ra mắt tắt dần về mức nền, gắn với quyết định chi tiêu thật.",
+  "giong_van": "Câu tiếng Việt tự nhiên, cụ thể, nhưng chỉ một heading nên bài đọc như một chuỗi khối hơn là một mạch lập luận."
+}

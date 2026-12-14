@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "so-su-kien-thuc-chien",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Critical",
+    "ly_do": "Toàn bài là bút toán kép kế toán đổi danh từ: 'Được cấp dung lượng ban đầu: Vào kết nối rảnh, Ra dung lượng tự có' = góp vốn (Nợ Tiền/Có Vốn chủ); 'Nhận trước 50 việc' = doanh thu chưa thực hiện; 'Giữ trước 120 cho sáu chu kỳ, mỗi chu kỳ chuyển 20 sang tiêu hao' = chi phí trả trước phân bổ; quiz[4] = bút toán kết chuyển. Không chuẩn log/observability nào có cấu trúc cặp Vào/Ra cân nhau theo năm nhóm tài khoản; mô hình log OpenTelemetry chỉ có Timestamp, Severity, Body, Attributes, TraceId... Câu 'đọc được bốn cặp vế đó là đọc được phần lớn nhật ký của một dịch vụ nhỏ' khẳng định sai về thực tế nghề; bài còn tự gọi đó là 'đo đạc hệ thống' và giao việc 'lấy một giờ nhật ký của dịch vụ bạn đang chạy rồi viết hai vế'. Kỹ thuật được dạy như có thật nhưng không tồn tại; cả lesson (quiz, practicePrompt, exercise, scenario) đều dựa trên nó.",
+    "bang_chung": "https://opentelemetry.io/docs/specs/otel/logs/data-model/ - LogRecord gồm Timestamp, SeverityText, Body, Attributes, TraceId, SpanId; không có trường vế/nhóm sổ. Bài liền trước (id 1049 tu-xay-hay-mua-san) và bài được dẫn (ghi-log-co-cau-truc) không có khái niệm hai vế."
+  },
+  {
+    "slug": "so-su-kien-thuc-chien",
+    "where": "sections[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đã đọc toàn văn lib/lessons-data/ghi-log-co-cau-truc.json: chỉ dạy log có cấu trúc, mã định danh yêu cầu, không ghi bí mật, vòng lặp nóng, mức độ log. Không có 'vế', 'nhóm sổ', 'đang giữ/nợ/tự có', hay quy tắc tăng giảm. Chuỗi 'vế Vào' chỉ có trong so-su-kien-thuc-chien.json; 'nợ phải trả' và 'tăng giảm' theo nghĩa nhóm sổ cũng không xuất hiện ở bài nào khác. Bài liền trước theo id (1049) là tu-xay-hay-mua-san, không phải bài ghi log. Vậy callout trỏ về một nền không tồn tại, và flow sections[12] lặp lại lời trỏ đó; quy tắc 'thứ đang giữ tăng ghi Vào, lượt phục vụ tăng ghi Ra' chỉ lộ ra rải rác trong explanation sau khi đã trả lời.",
+    "bang_chung": "grep -l 'vế Vào' lib/lessons-data/*.json -> chỉ so-su-kien-thuc-chien.json; grep -c 'Vào\\|Ra:' ghi-log-co-cau-truc.json -> 0; id: ghi-log-co-cau-truc=1721, so-su-kien-thuc-chien=1050 (bài 'trước' còn có id lớn hơn)."
+  },
+  {
+    "slug": "so-su-kien-thuc-chien",
+    "where": "quiz[4].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Sections không có đoạn nào nói về chốt chu kỳ/đưa bộ đếm về 0; chỉ keyTakeaways[3] và explanation nhắc. Về thực tế: counter trong Prometheus là tích luỹ đơn điệu, chỉ về 0 khi tiến trình khởi động lại, tốc độ được tính bằng rate()/increase() từ hiệu các lần đọc; không có thao tác 'đưa về 0 cuối chu kỳ rồi cộng chênh lệch vào dung lượng tự có'. Nhiễu A 'Giữ nguyên giá trị tích luỹ sang chu kỳ sau' là đúng hành vi của counter thật, nên người hiểu đo đạc bị chấm sai. Đáp án đúng là bút toán kết chuyển doanh thu/chi phí vào lợi nhuận giữ lại, không có nghĩa kỹ thuật.",
+    "bang_chung": "https://prometheus.io/docs/concepts/metric_types/ - counter 'can only increase or be reset to zero on restart'."
+  },
+  {
+    "slug": "so-su-kien-thuc-chien",
+    "where": "quiz[3].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "'Việc đang chờ trả kết quả' (opening, sections[5], flow) thuộc nhóm đang giữ, vế Vào tăng; 'Việc đã nhận, chưa trả kết quả' (quiz[3]) thuộc nhóm nợ, vế Ra tăng. Theo nghĩa tiếng Việt, cả hai đều là 'việc đã nhận mà kết quả chưa tới bên gọi'; sự khác biệt chỉ suy ra được nếu biết phải thu và doanh thu chưa thực hiện bên kế toán. Thân bài không hề nêu sổ 'việc đã nhận chưa trả' hay sự kiện nhận việc trước. Thêm nữa, vế Vào 'Chỗ trống trong hàng đợi 50' tăng khi NHẬN 50 việc là ngược trực giác (nhận việc vào hàng đợi làm chỗ trống giảm) - dấu vết của 'Nợ Tiền' bị đổi tên. Nhiễu options[3] 'Ra: Dung lượng tự có' cũng không bị loại bằng bất cứ điều gì thân bài dạy.",
+    "bang_chung": "Đối chiếu trong cùng tệp: openingOptions[1] 'Vào: Việc đang chờ trả kết quả 200' vs quiz[3].options[1] 'Ra: Việc đã nhận, chưa trả kết quả 50'; grep 'đã nhận' trong sections -> không có."
+  },
+  {
+    "slug": "ghi-log-co-cau-truc",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Cái giá của log có cấu trúc là gì?' không có từ hạn định, và lời giải tự viết 'Ba lựa chọn kia đều là chi phí thật' - tức thừa nhận câu có bốn đáp án đúng. Lỗi có thật. Tuy nhiên mức High hơi nặng: thân bài có callout 'Cái giá, nói thẳng' gọi đích danh 'khó đọc hơn khi xem trực tiếp' là cái giá, nên người đọc bài chọn đúng được; thiệt hại là người hiểu thực tế (JSON tốn dung lượng hơn, serialize tốn CPU) có thể bảo vệ nhiễu và bị chấm sai. Sửa bằng thêm 'lớn nhất về thói quen hằng ngày' vào câu hỏi hoặc viết lại nhiễu thành nhầm lẫn thật.",
+    "bang_chung": "quiz[1].explanation: 'Ba lựa chọn kia đều là chi phí thật nhưng chúng nhỏ và đo được.'; sections[3] callout label 'Cái giá, nói thẳng'."
+  },
+  {
+    "slug": "ghi-log-co-cau-truc",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Khối closing là một phần tử của sections và được hiển thị trong thân bài; nó dạy đúng lý do mà đáp án đúng nêu: 'mức lỗi dành cho thứ CẦN CÓ NGƯỜI xử lý... Khi mọi thứ hơi bất thường đều là lỗi thì con số lỗi mỗi phút không còn nói lên điều gì'. keyTakeaways[4] và summary.commonMistake lặp lại. Khái niệm có được dạy, chỉ là đặt muộn và ngắn - vấn đề trình bày mức Low, không phải 'hỏi mà không dạy'.",
+    "bang_chung": "sections[11] type 'closing', lines[0]: 'Và giữ MỨC ĐỘ log nhất quán: mức lỗi dành cho thứ CẦN CÓ NGƯỜI xử lý...'"
+  },
+  {
+    "slug": "duong-di-tu-su-kien-toi-dashboard",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi 'Vì sao truy vấn dựng biểu đồ cũng là một chỗ mất mát?' không giới hạn. Nhiễu D mô tả đúng cơ chế có thật: Grafana giới hạn Max data points (mặc định bằng số pixel chiều rộng panel) và nguồn dữ liệu gộp các điểm dư bằng average/max, làm phẳng gai ngắn - một mất mát đúng ở chặng truy vấn/hiển thị. Nhiễu A (giới hạn/timeout truy vấn) và B (truy vấn trên dữ liệu đã downsample) cũng có thật ở nhiều hệ. Đáp án được khoá (bộ lọc) khớp thân bài, nhưng người có kinh nghiệm với dashboard bảo vệ được D và bị chấm sai. Cần đổi câu hỏi thành 'chỗ mất mát khó thấy nhất do chính bạn viết ra' hoặc thay nhiễu D.",
+    "bang_chung": "https://grafana.com/docs/grafana/latest/panels-visualizations/query-transform-data/ - 'reduces the number of points returned by aggregating them together by average, max'."
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "slug": "du-an-nho-ban-nhap-giay-cua-trang",
+  "id": 2524,
+  "unit": "L134-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Sau khi có bản phác, bạn định nhờ AI dựng cả trang cùng lúc cho nhanh. Vì sao nên làm từng phần?",
+      "loai": "quiz",
+      "vi_sao": "Lý do dựng từng phần (lỗi bắt sớm, lỗi ở đầu lan xuống phần sau, dựng lại phá phần đúng) không được dạy ở thân bài; chỉ có một dòng ở keyTakeaways[3]. Đây là nội dung của bài 7 trong chặng ('Dựng từng phần một, xem kết quả rồi mới làm tiếp').",
+      "nguon": null,
+      "de_xuat": "Thay câu này bằng một câu về bản phác (vd. khung quá dài thì chia hai), hoặc thêm một paragraph ngắn trong thân bài giải thích vì sao bản phác giúp giao từng phần.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Vẽ bằng bút chì để tẩy được; đừng mất thời gian làm đẹp.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list (sections[5]) đứng liền khối comparison (sections[6]) không có paragraph nối — vi phạm luật hình dạng 1; list lại lặp các ý đã có trong flow ngay trên ('Khung thiếu thì ghi \"chưa có\"', 'Đừng tô vẽ').",
+      "nguon": null,
+      "de_xuat": "Bỏ các ý trùng flow khỏi list, và thêm một câu nối nói comparison cho thấy hệ quả của việc không có bản phác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vẽ gì, ghi gì",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài là nhãn, không phải mệnh đề; bài không có mạch lập luận đọc được qua heading.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, ví dụ 'Bản phác đáng giá vì chữ thật, không vì nét vẽ', và thêm một heading trước phần chụp ảnh và riêng tư.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "sửa một nét bút mất vài giây, sửa một trang đã dựng mất cả buổi",
+      "loai": "ky-thuat",
+      "vi_sao": "Phóng đại và mâu thuẫn với chính bài: lead nói nhờ AI chỉ 'tốn một phút của AI', và với AI sửa một trang đã dựng thường mất vài phút. Cái giá thật của việc thiếu bản phác là sửa nhiều vòng và mất mốc để so, không phải 'cả buổi'.",
+      "nguon": null,
+      "de_xuat": "Viết: 'sửa một nét bút mất vài giây, còn sửa trang đã dựng là thêm một vòng nhờ - kiểm, và mỗi vòng có thể đổi cả chỗ đang đúng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Bản phác giấy là đề bài có hình: khung, thứ tự và chữ thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'đề bài có hình: khung, thứ tự, chữ thật' lặp gần nguyên văn ở whyItMatters, summary.formula, keyTakeaways[0] và closing.lines[0]; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để closing nói hệ quả: chỗ trống thấy được trên giấy là chỗ AI sẽ bịa nếu không ghi 'chưa có'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì khung trống thì AI sẽ từ chối không dựng cho bạn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, không phải sai lầm người học thật sự mắc; cùng câu có 'Lorem ipsum làm AI dựng chậm hơn' cũng khó tin. Câu thành gần hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận thật, ví dụ 'Để AI biết cỡ chữ và phông chữ cần dùng cho từng khung'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Chị Hoa đã có ba câu, danh sách phần và bảng thông tin thật.",
+      "loai": "su-pham",
+      "vi_sao": "Bài 5 vẽ bản phác 'trước khi nhờ AI', nhưng bài 4 ngay trước đó đã cho người học xem một trang AI dựng xong; thứ tự hai bài trong chặng đảo nhau, và practicePrompt chuyển sang nhân vật anh Tuấn của bài 4 trong khi thân bài dùng chị Hoa.",
+      "nguon": null,
+      "de_xuat": "Ghi nhận cho người sắp xếp chặng; trong bài, giữ một nhân vật xuyên suốt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung bạn nhờ thợ mộc đóng một cái kệ.",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh trực giác nằm trong khối feynman, vốn bị gập vào 'Học sâu hơn' ở cuối, nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh thợ mộc vào paragraph sau heading.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] flow",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã; validateInteractiveBlock hợp lệ."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "validateInteractiveBlock hợp lệ: mọi nhánh tới ending."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Chụp lại là bạn có đề bài cho bài sau. — bài giả định công cụ AI người học dùng nhận và đọc được ảnh chữ viết tay; cần xác nhận các bản miễn phí phổ biến ở 2026-11 cho tải ảnh lên."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario lộ số điện thoại khách trong ảnh chụp dạy một rủi ro riêng tư cụ thể mà người mới hay bỏ qua.",
+  "giong_van": "Rõ, gần gũi, phép so sánh thợ mộc dễ hiểu; nhưng heading là nhãn, list lặp flow và ý 'đề bài có hình' lặp ở bốn trường."
+}

@@ -1,0 +1,113 @@
+{
+ "slug": "dinh-dang-ngay-so-tien-lech-giua-hai-noi",
+ "id": 2427,
+ "unit": "L124-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[3].options[2]",
+   "quote": "Số trần không dấu nghìn, một loại dấu thập phân, kèm cột ghi rõ đơn vị tiền",
+   "loai": "quiz",
+   "vi_sao": "Quy tắc ghi số tiền (số trần, một dấu thập phân, đơn vị ở cột riêng) không được dạy ở thân bài: paragraph và flow chỉ nói về ngày; số tiền chỉ có trong whyItMatters, một segment aiLab, bài tập (mục gập) và quy tắc đầy đủ chỉ nằm ở summary.formula và closing. quiz[2] cũng hỏi cơ chế dấu chấm/phẩy mà thân bài chỉ nêu qua một câu AI.",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph sections[3] (hoặc flow detail) thêm đoạn **Số tiền.** giải thích dấu chấm ngăn nghìn ↔ dấu thập phân và vì sao tách đơn vị ra cột riêng.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Ngày 25/06 đọc kiểu tháng/ngày sẽ thành \"tháng 25\", không tồn tại, nên hệ thống kêu lên.",
+   "loai": "ky-thuat",
+   "vi_sao": "Quá đơn giản hoá: nhiều công cụ không báo lỗi với ngày >12 – bảng tính theo vùng tháng/ngày giữ '25/06/2026' thành chuỗi chữ âm thầm, bộ đọc 'dễ dãi' tự đảo thứ tự. Hệ quả thật là cùng một cột lẫn ngày bị đảo (≤12) và chữ/ngày đúng (>12), cũng không ai báo. quiz[0].explanation lặp lại khẳng định 'hệ thống sẽ báo lỗi'.",
+   "nguon": null,
+   "de_xuat": "Viết 'thường bị lộ ra: báo lỗi, hoặc thành chữ không sắp xếp được' và thêm một câu về cột lẫn hai kiểu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].explanation",
+   "quote": "còn đọc theo thứ tự khác thì đổi nó thành ngày lạ mà vẫn hợp lệ",
+   "loai": "ma",
+   "vi_sao": "Mã khởi đầu thật ra in 'A | 05-06-2026 | ...' – một chuỗi không phải ngày yyyy-mm-dd hợp lệ, không phải 'ngày lạ mà vẫn hợp lệ'. Lời giải tả một lỗi khác lỗi người học vừa thấy.",
+   "nguon": null,
+   "de_xuat": "Nói đúng điều mã khởi đầu làm: chỉ thay dấu '/' bằng '-' nên 05/06/2026 thành 05-06-2026, đầu ra trông như ngày nhưng sai thứ tự chuẩn.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].caption",
+   "quote": "Số liệu minh hoạ, không phải đo thật. Kéo thanh trượt để xem số dòng có nguy cơ lệch thay đổi thế nào theo tổng số dòng nhập",
+   "loai": "su-pham",
+   "vi_sao": "Biểu đồ chỉ vẽ x × tỉ lệ – một đường thẳng hiển nhiên, không cho thấy cơ chế nào của bài (vì sao ngày 1–12 lệch im lặng). Hình minh hoạ chung chung, chiếm chỗ của khối giải thích số tiền.",
+   "nguon": null,
+   "de_xuat": "Giữ khối (không đổi chỉ số) nhưng đổi nội dung thành so sánh có nghĩa, ví dụ số dòng lệch im lặng vs số dòng bị lộ theo tỉ lệ ngày ≤12.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[0]",
+   "quote": "Cùng một chuỗi ký tự có thể mang hai nghĩa khi đi giữa hai nơi.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng summary.keyIdea ('Cùng một chuỗi ký tự có thể mang hai nghĩa'); closing[1] lặp keyTakeaways[0] và paragraph. Closing không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing để thêm một góc nhìn (định dạng là đơn vị ẩn – ý của feynman đang nằm trong mục gập).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].oneLiner",
+   "quote": "Định dạng là đơn vị ẩn của dữ liệu: không ghi rõ thì mỗi nơi tự chọn một loại thước.",
+   "loai": "su-pham",
+   "vi_sao": "Trực giác hay nhất của bài (cm/inch ↔ thứ tự ngày, dấu chấm/phẩy) nằm trong feynman, hiển thị trong mục gập; phần hiện ra chỉ có lead hai câu và một paragraph ba câu.",
+   "nguon": null,
+   "de_xuat": "Đưa câu 'đơn vị ẩn' vào lead hoặc paragraph.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Một trung tâm đào tạo (hypothetical)",
+   "loai": "bien-tap",
+   "vi_sao": "Chữ tiếng Anh chen giữa câu tiếng Việt; company đã ghi 'Tình huống minh hoạ'.",
+   "nguon": null,
+   "de_xuat": "Bỏ '(hypothetical)'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[9] exercise.starter",
+   "ket_qua": "lech",
+   "ghi_chu": "python3: ngày A ra '05-06-2026', tiền B ra 125000050.00 và 1500075.00, Tổng 129725125.00 – trượt đúng chỗ dạy."
+  },
+  {
+   "where": "sections[9] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "python3: khớp expectedOutput; tự tính lại tổng 2245000 + 2245001.25 = 4490001.25."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Ngày 25/06 đọc kiểu tháng/ngày sẽ thành \"tháng 25\", không tồn tại, nên hệ thống kêu lên. — Excel/Google Sheets/công cụ tự động hoá phổ biến xử lý ngày >12 sai vùng thế nào: báo lỗi, giữ thành chữ, hay tự đảo?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Cơ chế 'ngày 1–12 lệch im lặng, ngày >12 bị lộ' được giải thích rõ, và bài tập Python dùng strptime + Decimal thất bại-trước-thành-công đúng chỗ dấu chấm hai nghĩa.",
+ "giong_van": "Mở bằng tình huống thật, câu ngắn và rõ; nửa về số tiền thiếu văn xuôi, closing chép lại summary."
+}

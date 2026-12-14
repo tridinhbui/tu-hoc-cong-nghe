@@ -1,0 +1,41 @@
+{
+  "unit": "L012-2",
+  "claims": [
+    {
+      "slug": "du-phong-bao-nhieu-la-du",
+      "where": "explanation (câu cuối); liên quan realWorldExample.description",
+      "quote": "Có những sự cố mà nguyên nhân gốc chính là cơ chế chuyển đổi kích hoạt nhầm trong khi bản chính vẫn khoẻ.",
+      "claim": "Có sự cố thật mà nguyên nhân gốc là cơ chế chuyển đổi kích hoạt nhầm khi bản chính vẫn khoẻ",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://github.blog/2018-10-30-oct21-post-incident-analysis/",
+          "trich": "Connectivity between these locations was restored in 43 seconds."
+        },
+        {
+          "url": "https://github.blog/2018-10-30-oct21-post-incident-analysis/",
+          "trich": "resulted in degraded service for 24 hours and 11 minutes"
+        }
+      ],
+      "de_xuat": "Thay realWorldExample chung chung bằng sự cố GitHub 21/10/2018: một đợt mất kết nối mạng 43 giây khi bảo trì khiến Orchestrator chuyển cụm cơ sở dữ liệu chính từ bờ Đông sang bờ Tây; sau khi mạng hồi phục, ghi đã rơi vào cả hai nơi, không chuyển ngược an toàn được và dịch vụ suy giảm 24 giờ 11 phút. Khớp đúng mô tả hiện có (nghẽn mạng ngắn -> chuyển đổi -> gián đoạn dài hơn nhiều). company: 'GitHub (10/2018)'.",
+      "ghi_chu": "Đã mở bài phân tích sau sự cố chính thức trên github.blog. Lưu ý sắc thái: máy chủ chính bờ Đông không hỏng, chỉ bị cô lập 43 giây - nên 'bản chính vẫn khoẻ' đúng về máy chủ; nguyên nhân kéo dài là cuộc chuyển đổi và dữ liệu ghi xung đột sau đó. Ngân sách WebSearch của lượt đã hết nên không tìm thêm ví dụ thứ hai; URL được mở trực tiếp bằng WebFetch."
+    },
+    {
+      "slug": "thay-doi-la-nguyen-nhan-pho-bien-nhat",
+      "where": "title / explanation (bài không đưa số liệu)",
+      "quote": "Một hệ thống không tự nhiên hỏng - nếu nó chạy ổn suốt hai năm với cùng mã và cùng cấu hình thì cái vừa đổi là ứng viên số một.",
+      "claim": "Thay đổi là nguyên nhân phổ biến nhất của sự cố; sách SRE của Google ước lượng khoảng 70% sự cố do thay đổi hệ thống đang chạy",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://sre.google/sre-book/introduction/",
+          "trich": "roughly 70% of outages are due to changes in a live system"
+        }
+      ],
+      "de_xuat": "Thêm vào explanation một câu dẫn nguồn: 'Sách Site Reliability Engineering của Google (chương Introduction, mục Change Management) ước lượng khoảng 70% sự cố bắt nguồn từ thay đổi trên hệ thống đang chạy.' Ghi rõ đây là ước lượng nội bộ của Google, không phải thống kê toàn ngành.",
+      "ghi_chu": "Đã mở trang chính thức sre.google; câu nằm ở mục Change Management của chương Introduction. Con số là ước lượng ('roughly') từ kinh nghiệm SRE ở Google, nên khi dẫn cần giữ chữ 'khoảng' và nêu phạm vi."
+    }
+  ]
+}

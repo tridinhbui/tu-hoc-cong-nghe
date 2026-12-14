@@ -1,0 +1,121 @@
+{
+  "slug": "ai-lam-duoc-gi-va-khong-lam-duoc-gi",
+  "id": 1262,
+  "unit": "L057-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Vì ngữ cảnh của cuộc trò chuyện tích tụ dần nên câu trả lời bị ảnh hưởng theo",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu cũng đúng: câu hỏi không nói hỏi lại ở cuộc trò chuyện mới, và hỏi lại trong cùng cuộc thì câu trả lời trước đã nằm trong ngữ cảnh và thực sự làm đầu ra khác đi. Chính explanation và closing khuyên hỏi \"trong hai cuộc trò chuyện riêng biệt\" - tức ngầm thừa nhận ngữ cảnh tích tụ có ảnh hưởng.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi: \"Vì sao hỏi cùng một câu trong hai cuộc trò chuyện mới, riêng biệt, vẫn có thể cho hai câu trả lời khác nhau?\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Không tra cứu rồi trả lời. Không suy luận rồi diễn đạt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối về \"AI\" không còn đúng với công cụ năm 2026: trợ lý chat có tìm kiếm web, công cụ lập trình dạng agent chạy lệnh và đọc tệp, mô hình suy luận sinh chuỗi suy nghĩ trước khi trả lời. Bài dạy một mô hình đơn giản hoá (mô hình ngôn ngữ thuần) như thể là toàn bộ sản phẩm, không báo giới hạn; hệ quả là practicePrompt.explanation kết luận \"Hỏi thêm AI cũng vô ích\", sai với trợ lý có công cụ tra cứu.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đây là cơ chế của bản thân mô hình; thêm một câu: công cụ có tìm kiếm/chạy mã giảm được một số lỗi nhưng vẫn phải kiểm, vì bước sinh chữ cuối cùng vẫn là cơ chế này.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].label",
+      "quote": "Nó sinh ra chuỗi chữ có xác suất cao nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn nội tại: nếu luôn chọn phần có xác suất cao nhất thì đầu ra xác định, trong khi sections[9] và quiz[4] dạy rằng sinh chuỗi có yếu tố ngẫu nhiên. Cơ chế lấy mẫu (sampling/temperature) không được giải thích nên hai câu không nối được với nhau.",
+      "nguon": null,
+      "de_xuat": "Viết \"sinh phần tiếp theo theo xác suất, thường là phần có xác suất cao\" và thêm một câu về lấy mẫu để nối với đặc điểm \"hỏi lại ra khác\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Kiểm tra gói có thật trước khi cài không còn là chuyện cẩn thận thừa.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample chép gần nguyên văn sections[7] (cùng hai câu về đăng ký tên gói bị bịa rồi đặt mã độc); ví dụ thực tế không thêm gì, cũng không nêu một vụ cụ thể (tên gói, năm, ai phát hiện).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một vụ cụ thể có nguồn, hoặc viết lại thành một góc nhìn mới (vd. cách kiểm: tra registry, số lượt tải, ngày tạo).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Nó dự đoán chữ tiếp theo - và gần như mọi giới hạn đều suy ra được từ câu đó.",
+      "loai": "su-pham",
+      "vi_sao": "Lời hứa của bài không giữ được: mục \"Hai đặc điểm nữa\" (giảm chú ý ở giữa ngữ cảnh dài) chỉ được liệt kê, không suy ra từ cơ chế dự đoán chữ; hiện tượng này là đặc tính của cơ chế chú ý, bài không giải thích.",
+      "nguon": null,
+      "de_xuat": "Hoặc giải thích ngắn vì sao phần giữa bị chú ý kém, hoặc nói rõ đây là quan sát thực nghiệm chứ không suy ra từ câu cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Việc phải tuân theo các quy ước định dạng mã rất chặt chẽ của một dự án cụ thể",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này đúng một phần với chính bài và bài sau: quy ước riêng của dự án là \"cấu hình nội bộ\" không suy ra được từ khuôn mẫu chung, và giao-viec-cho-ai-mo-ta-bai-toan dạy rằng AI chọn mặc định phổ biến thay vì quy ước của dự án. explanation không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation vì sao quy ước đã được nêu trong yêu cầu thì làm theo tốt (có khuôn), hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Vì nó không truy cập được internet nên không kiểm tra được thư viện có tồn tại không",
+      "loai": "quiz",
+      "vi_sao": "explanation chỉ bác phương án \"lỗi thời\", không nói vì sao thiếu internet không phải nguyên nhân (công cụ có tìm kiếm vẫn bịa tên) và cũng không bác phương án \"dữ liệu chứa mã sai\".",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: trợ lý có tìm kiếm vẫn có lúc bịa tên, vì bước sinh tên không đi qua tra cứu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "Nếu chúng trùng nhau, mức tin cậy cao hơn hẳn - nhưng vẫn chưa phải bằng chứng.",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Cao hơn hẳn\" nói quá: mô hình có thể bịa nhất quán cùng một tên/khẳng định qua nhiều lần hỏi; trùng nhau chỉ loại được kiểu sai ngẫu nhiên.",
+      "nguon": null,
+      "de_xuat": "Viết \"cao hơn một chút; một lỗi bịa nhất quán vẫn trùng nhau\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Hiện tượng này đã được đo: thông tin ở đầu và cuối được sử dụng tốt hơn hẳn phần ở giữa. — phép đo gốc (Lost in the Middle, 2023) còn đúng với các mô hình ngữ cảnh dài năm 2026 tới mức \"tốt hơn hẳn\" không?",
+    "Hiện tượng đề xuất gói không tồn tại phổ biến tới mức có người đã lợi dụng nó: đăng ký đúng những cái tên hay bị bịa ra rồi đặt mã độc vào đó. — cần một vụ/nguồn cụ thể (slopsquatting) để dẫn.",
+    "Xử lý khối lượng lớn cũng là giới hạn thật nhưng nó là giới hạn kỹ thuật đang được nới rộng dần — còn đúng ở 2026-11?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài lấy một câu cơ chế làm trục và suy ra điểm mạnh/điểm yếu, kèm cảnh báo cụ thể có hệ quả thật (kiểm tra gói trước khi cài).",
+  "giong_van": "Rõ và gọn, nhưng khẳng định cơ chế nói tuyệt đối, và đoạn về gói bị bịa lặp nguyên văn ở realWorldExample."
+}

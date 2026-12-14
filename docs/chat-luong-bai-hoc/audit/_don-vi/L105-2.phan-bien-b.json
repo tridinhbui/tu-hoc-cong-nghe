@@ -1,0 +1,10 @@
+[
+ {
+  "slug": "freelancer-xep-lich-tuan-tu-viec-va-han-chot",
+  "where": "sections[10].nodes.s1.text",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Lỗi có thật: s1 nói hạn khách A là thứ Sáu TUẦN SAU, nên làm việc của A vào tuần sau vẫn nằm trong hạn, không phải lùi. Nhưng s2 viết 'Khách A hỏi vì sao lùi', lựa chọn good xin 'lùi tới thứ Ba tuần sau' (sớm hơn hạn gốc thứ Sáu tuần sau 3 ngày), và nhánh bad_promise 'Hứa vẫn giao thứ Sáu... Thứ Năm bạn xin lỗi vì chưa xong' chỉ hợp lý nếu hạn là thứ Sáu tuần này. Không có chi tiết nào trong cả bài (đọc 12 section) cho thấy A có mốc trung gian tuần này để cứu cách đọc. Hạ xuống Medium: đây là block scenario thực hành (hình thành), bài học cốt lõi - báo sớm, đưa ngày mới, không hứa ngày lịch không chứa - vẫn truyền đạt được; lỗi là dữ kiện tình huống mâu thuẫn chứ không dạy sai khái niệm, và sửa chỉ cần đổi 'thứ Sáu tuần sau' thành 'thứ Sáu tuần này'.",
+  "bang_chung": "lib/lessons-data/freelancer-xep-lich-tuan-tu-viec-va-han-chot.json sections[10]: s1 'Khách A hạn thứ Sáu tuần sau chưa gấp'; s2 good 'Tôi xin lùi tới thứ Ba tuần sau'; bad_promise 'Hứa vẫn giao thứ Sáu ... Thứ Năm bạn xin lỗi vì chưa xong'. Thứ Ba tuần sau < thứ Sáu tuần sau => 'lùi' thực ra là giao sớm hơn hạn."
+ }
+]

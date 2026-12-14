@@ -1,0 +1,61 @@
+{
+  "unit": "L140-2",
+  "claims": [
+    {
+      "slug": "o-khoa-https-nghia-la-gi-va-khong-nghia-la-gi",
+      "where": "openingQuestion (và toàn bài: sections[4].steps[3], sections[9].items[3], quiz[0].question, application.message)",
+      "quote": "Trang mở ra có ổ khoá trên thanh địa chỉ và giao diện giống hệt ngân hàng.",
+      "claim": "Trình duyệt hiển thị biểu tượng ổ khoá trên thanh địa chỉ khi trang dùng HTTPS; người học được dạy tìm/đọc ổ khoá đó.",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html",
+          "trich": "we will be replacing the lock icon in Chrome's address bar with a new \"tune\" icon"
+        },
+        {
+          "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html",
+          "trich": "The new icon is scheduled to launch in Chrome 117"
+        },
+        {
+          "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html",
+          "trich": "On iOS, the lock icon is not tappable, so we will be removing it entirely."
+        }
+      ],
+      "de_xuat": "Nói rõ đây là ký hiệu 'kết nối bảo mật' chứ không phải hình ổ khoá cố định: từ Chrome 117 (9/2023) Chrome desktop và Android thay ổ khoá bằng biểu tượng 'tune' trung tính (hai thanh trượt), Chrome iOS bỏ hẳn; ổ khoá chỉ còn trong bảng thông tin trang khi bấm vào. Một số trình duyệt khác vẫn có thể hiện ổ khoá. Dạy người học dựa vào việc trình duyệt KHÔNG cảnh báo 'Không an toàn' và địa chỉ bắt đầu bằng https://, rồi đọc tên miền. Bổ sung một câu: chính Chrome bỏ ổ khoá vì người dùng hiểu nhầm nó là 'trang đáng tin' - củng cố đúng thông điệp của bài.",
+      "ghi_chu": "Nguồn chính thống: blog chính thức của dự án Chromium (5/2023), đã tải và đọc toàn văn. Không xác minh được bằng nguồn trong phiên này việc Firefox/Safari/Edge ở 2026-11 còn hiện ổ khoá (hết hạn mức tìm kiếm của lượt) - phần 'các trình duyệt khác' để chua-xac-minh. Trên Chrome, bài học tìm ổ khoá sẽ không thấy ổ khoá ở bất kỳ trang HTTPS nào."
+    },
+    {
+      "slug": "o-khoa-https-nghia-la-gi-va-khong-nghia-la-gi",
+      "where": "keyTakeaways[4] (cùng ý: sections[9].items[3], quiz[4])",
+      "quote": "Trang không có ổ khoá thì đừng nhập thông tin nhạy cảm vào.",
+      "claim": "Việc vắng ổ khoá trên thanh địa chỉ là dấu hiệu trang không mã hoá (HTTP).",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html",
+          "trich": "On all platforms, we will continue to mark plaintext HTTP as insecure."
+        }
+      ],
+      "de_xuat": "Đổi tín hiệu thành 'trình duyệt ghi Không an toàn / Not secure, hoặc địa chỉ là http://' thay vì 'không có ổ khoá'. Trên Chrome mọi trang HTTPS cũng không còn ổ khoá, nên quy tắc hiện tại khiến người học coi mọi trang là không mã hoá (hoặc học được rằng quy tắc vô dụng).",
+      "ghi_chu": "Quy tắc an toàn vẫn đúng về bản chất (HTTP thì đừng nhập dữ liệu nhạy cảm); chỉ tín hiệu nhận biết đã lỗi thời trên Chrome từ bản 117. Quiz[4] ('trang nội bộ không có ổ khoá') cũng nên đổi sang 'trình duyệt báo Không an toàn'."
+    },
+    {
+      "slug": "o-khoa-https-nghia-la-gi-va-khong-nghia-la-gi",
+      "where": "explanation",
+      "quote": "Kẻ lừa đảo vẫn xin được khoá cho tên miền riêng của họ, nên một trang giả hoàn toàn có thể có ổ khoá.",
+      "claim": "Ổ khoá/HTTPS chỉ nói về kênh truyền, không nói trang đáng tin; trang lừa đảo cũng dùng HTTPS.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html",
+          "trich": "nearly all phishing sites use HTTPS, and therefore also display the lock icon"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Thông điệp cốt lõi của bài đúng và được chính Chrome nêu làm lý do bỏ ổ khoá."
+    }
+  ]
+}

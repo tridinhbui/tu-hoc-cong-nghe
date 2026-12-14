@@ -1,0 +1,49 @@
+{
+  "unit": "L092-3",
+  "claims": [
+    {
+      "slug": "bat-loi-trong-lich-trinh-ai-viet",
+      "where": "practicePrompt.options[0] (đáp án đúng, correct: 0)",
+      "quote": "Chưa xác minh gì, vì AI không có nguồn thật để đối chiếu",
+      "claim": "AI không có nguồn thật để đối chiếu khi tự kiểm lịch trình.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://openai.com/index/introducing-chatgpt-search/", "trich": "ChatGPT search (10/2024): trả lời kèm liên kết tới nguồn web liên quan"},
+        {"url": "https://www.seroundtable.com/chatgpt-search-38337.html", "trich": "trích nguồn bằng citation trong câu và nút Sources dưới câu trả lời"}
+      ],
+      "de_xuat": "Giữ ý chính (AI tự xác nhận không phải bằng chứng) nhưng bỏ vế tuyệt đối. Ví dụ: \"Chưa xác minh gì: AI chỉ khẳng định lại, không đưa nguồn nào để bạn tự mở ra đối chiếu\". Có thể thêm một câu trong phần dạy: trợ lý có tìm kiếm web có thể kèm liên kết, nhưng vẫn phải tự mở liên kết đó và kiểm trang chính thức của điểm đến.",
+      "ghi_chu": "Từ 10/2024 ChatGPT search (và các trợ lý khác có web/bản đồ) trích được nguồn kiểm được, nên 'AI không có nguồn thật' chỉ đúng với mô hình không bật công cụ. Lập luận trong explanation ('cùng dữ liệu đã sinh ra lịch') vẫn đúng với tình huống trong đề vì AI chỉ trả lời một câu khẳng định, không kèm nguồn. Không làm người học làm sai (họ vẫn đi kiểm), nhưng lý do nêu ra không còn đúng tổng quát."
+    },
+    {
+      "slug": "khach-nuoc-ngoai-nhan-tin-bang-ngon-ngu-la",
+      "where": "sections[5].parts[2].options[1].feedback (cũng sections[5].parts[2].options[1].text, sections[4].steps[3].detail, application.message)",
+      "quote": "AI không thấy bản gốc, nên bản dịch ngược cho thấy bản dịch nói gì thật.",
+      "claim": "Mở cuộc trò chuyện mới thì AI không thấy bản gốc.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8590148-memory-and-new-chat-controls-for-chatgpt", "trich": "lets ChatGPT use relevant information from past conversations to personalize future responses"},
+        {"url": "https://help.openai.com/en/articles/8590148-memory-and-new-chat-controls-for-chatgpt", "trich": "Temporary chats do not create or update memories, even with personalization on."},
+        {"url": "https://support.google.com/gemini/answer/16413516", "trich": "Gemini: cài đặt Personal context dùng thông tin từ các cuộc trò chuyện trước"},
+        {"url": "https://9to5google.com/2025/08/13/gemini-personal-context/", "trich": "toggle 'Your past chats with Gemini' bật mặc định, tắt được"}
+      ],
+      "de_xuat": "Điều kiện hoá bước dịch ngược: dùng chế độ trò chuyện tạm thời (Temporary Chat của ChatGPT/Gemini) hoặc tắt tham chiếu lịch sử chat, hoặc dịch ngược bằng một công cụ dịch khác. Feedback sửa thành: \"Ở cuộc trò chuyện tạm thời (không dùng bộ nhớ), AI không thấy bản gốc, nên bản dịch ngược cho thấy bản dịch nói gì thật.\"",
+      "ghi_chu": "Từ 4/2025 ChatGPT có 'Reference chat history'; từ 8/2025 Gemini có 'past chats' bật mặc định. Khi bật, cuộc trò chuyện mới có thể dùng thông tin từ cuộc trước, nên không còn bảo đảm AI không thấy ý gốc. Mức độ rò rỉ thực tế không chắc (hệ thống không giữ mọi chi tiết), nhưng chữ 'không thấy' là tuyệt đối. Temporary Chat ở cả hai sản phẩm được tài liệu chính thức nói rõ là không dùng memory."
+    },
+    {
+      "slug": "khach-nuoc-ngoai-nhan-tin-bang-ngon-ngu-la",
+      "where": "quiz[1].options[0] (đáp án đúng) và keyTakeaways[1]; explanation",
+      "quote": "Dịch ngược trong một cuộc trò chuyện mới để AI không thấy bản gốc.",
+      "claim": "Cuộc trò chuyện mới đủ để AI không thấy bản gốc.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8590148-memory-and-new-chat-controls-for-chatgpt", "trich": "lets ChatGPT use relevant information from past conversations to personalize future responses"},
+        {"url": "https://support.google.com/gemini/answer/16598469?hl=en-GB", "trich": "Gemini dùng memory of your past chats để cá nhân hoá"}
+      ],
+      "de_xuat": "keyTakeaways[1]: \"Dịch ngược ở cuộc trò chuyện tạm thời (hoặc đã tắt bộ nhớ) để AI không thấy bản gốc.\" quiz[1].question đổi 'cuộc trò chuyện mới' thành 'cuộc trò chuyện tạm thời / không dùng bộ nhớ'. explanation đã có vế 'không đảm bảo quên thông tin' - nên nói rõ vì sao: bộ nhớ giữa các cuộc.",
+      "ghi_chu": "Cùng gốc với khẳng định trên. Nội dung bài tự mâu thuẫn nhẹ: quiz[1].explanation viết 'Cuộc mới... không đảm bảo quên thông tin' trong khi quiz[1].options[0] và keyTakeaways[1] dựa vào việc cuộc mới làm AI không thấy bản gốc. Các vị trí khác cùng giả định: explanation ('trong một lượt hỏi riêng để AI không nhìn thấy bản gốc'), practicePrompt.options[0], realWorldExample.description, sections[8].nodes.s1.choices[1].label, sections[9].items[2], summary.formula."
+    }
+  ]
+}

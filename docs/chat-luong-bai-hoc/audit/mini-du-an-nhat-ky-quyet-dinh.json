@@ -1,0 +1,130 @@
+{
+  "slug": "mini-du-an-nhat-ky-quyet-dinh",
+  "id": 2074,
+  "unit": "L089-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "AI không lưu chuyện của nhóm bạn giữa các lần dùng",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định tuyệt đối không còn đúng: nhiều trợ lý AI phổ biến có tính năng bộ nhớ giữa các cuộc trò chuyện và không gian dự án lưu tài liệu (ChatGPT có Memory từ 2024). Lý do đúng để không dựa vào AI là nó không biết lý do thật của nhóm và không phải nguồn chung mọi người cùng mở được, chứ không phải nó không nhớ.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Kể cả khi công cụ có bộ nhớ, nó chỉ nhớ những gì bạn đã gõ vào, không phải nơi cả nhóm cùng mở ra đọc, và hỏi lại nó chỉ được câu trả lời nghe hợp lý.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "bạn X phản đối vì sắp nghỉ đẻ",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi kiểm việc bỏ chi tiết cá nhân và tên trước khi đưa vào AI, nhưng thân bài của bài này không dạy điều đó; nó chỉ có ở keyTakeaways[3] và application.secondary (bài 14 của chặng có dạy, ở callout). Riêng ý \"đổi tên vẫn lộ người\" thì không bài nào giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout sections[7] hoặc flow sections[5].steps[1].detail: bỏ tên và chuyện riêng, và vì sao chỉ đổi tên vẫn chưa đủ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Năm dòng là đủ.",
+      "loai": "bien-tap",
+      "vi_sao": "Số thành phần của một mục nhật ký đổi liên tục: paragraph nói năm dòng, list ngay dưới có bốn mục, flow sections[5].steps[0] nói \"bốn ý\", comparison nói \"đủ bốn thứ\"; heading lại gọi cả năm dòng là \"Một dòng nhật ký\".",
+      "nguon": null,
+      "de_xuat": "Chốt một khuôn duy nhất (năm dòng: quyết định, bối cảnh, phương án, lý do, ngày xem lại) và dùng đúng tên \"một mục nhật ký\" ở mọi khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[3].detail",
+      "quote": "Lưu vào một trang chung của nhóm và đặt nhắc ngày xem lại",
+      "loai": "su-pham",
+      "vi_sao": "Bài dừng ở khuôn mẫu, không giải thích cơ chế làm nhật ký sống được: ai giữ, đặt ở đâu để người mới tìm thấy, và khi quyết định đổi thì viết mục mới và đánh dấu mục cũ là đã thay thế chứ không sửa đè. Thiếu phần này, nhật ký dễ thành một trang không ai mở.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn về việc thay thế quyết định cũ và người giữ nhật ký.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Bối cảnh và các phương án đã cân: chỉ ghi những gì thật sự được bàn.",
+      "loai": "bien-tap",
+      "vi_sao": "List sections[4] nhắc lại đúng nội dung paragraph sections[3] ngay trên nó, và cùng nội dung ấy còn ở diagram, summary.formula, keyTakeaways[0], quiz[0]. Hai khối liền nhau nói một ý.",
+      "nguon": null,
+      "de_xuat": "Gộp paragraph và list thành một khối; dùng chỗ trống để giải thích vì sao lý do mất khỏi trí nhớ trước tiên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một dòng nhật ký gồm những gì",
+      "loai": "bien-tap",
+      "vi_sao": "Chỉ có một heading, và nó là nhãn chứ không phải mệnh đề; sau đó là chuỗi list → flow → comparison → callout không đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ \"Lý do là thứ quên đầu tiên\" và \"AI gọn lời được, nhưng không được viết hộ lý do\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[1]",
+      "quote": "Bài sau: chặng tiếp theo, truyền đạt thay đổi để cả nhóm đọc và hiểu.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài kế tiếp (id 2075) là \"Chặng 33, Bài 16\", vẫn trong cùng chặng, không phải chặng tiếp theo.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Bài sau: thông báo một thay đổi để cả nhóm đọc và hiểu.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.text",
+      "quote": "Sếp mới vừa nhắn hỏi về chuyện này.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lơ lửng, không dẫn tới lựa chọn nào. Đồng thời s2 nói \"chưa ghi ngày xem lại\" trong khi ghi thô ở aiLab sections[8] đã có \"xem lại tháng 12\".",
+      "nguon": null,
+      "de_xuat": "Bỏ câu về sếp mới, hoặc nối nó vào lựa chọn; giữ ghi thô thống nhất giữa aiLab và scenario.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].right.text",
+      "quote": "hai lý do trong đó nhóm chưa từng nói tới",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mẫu có ba lý do bịa (tối ưu hoá quy trình, giảm chi phí, nâng cao hiệu suất), và ghi thô không có lý do nào trong số đó, nên \"hai\" sai số đếm.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"cả ba lý do trong đó nhóm chưa từng nói tới\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không lưu chuyện của nhóm bạn giữa các lần dùng — kiểm lại tính năng bộ nhớ/dự án của các trợ lý AI phổ biến (ChatGPT, Claude, Gemini, Copilot) ở thời điểm 2026-11"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mạch ghi thô → AI gọn lời → đối chiếu được thực hành nhất quán qua aiLab, scenario và câu luyện tập, với ví dụ bịa lý do rất đúng thực tế.",
+  "giong_van": "Giọng thân thiện, câu ngắn, ví dụ gần gũi; nhưng cấu trúc lặp ý và chỉ có một heading nhãn khiến bài đọc như danh sách."
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "du-an-nho-bao-cao-tuan-tu-ba-nguon-so-lieu",
+  "id": 2634,
+  "unit": "L145-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "đưa cả ba về quy ước đó rồi mới ghép",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy \"đưa cả ba nguồn về cùng quy ước\" như thể luôn làm được, nhưng chỉ làm được khi nguồn có số liệu theo ngày. Nguồn đã xuất sẵn tổng theo tuần bắt đầu Chủ nhật thì không thể chia lại thành tuần bắt đầu thứ Hai; người học dễ chỉ đổi nhãn tuần mà tổng vẫn lệch một ngày. Thân bài (flow bước 1) cũng không nói cách làm.",
+      "nguon": null,
+      "de_xuat": "Trong sections[4].steps[0].detail thêm: lấy số liệu theo ngày từ từng nguồn rồi gom lại theo tuần đã chọn; nguồn chỉ có tổng tuần theo quy ước khác thì phải xin bản theo ngày, không đổi nhãn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "kiểm tổng các tuần với tổng của từng nguồn",
+      "loai": "su-pham",
+      "vi_sao": "Phép kiểm là một trong bốn bước của dự án nhưng chỉ được nêu một dòng: không nói kiểm cái gì cụ thể, lệch bao nhiêu thì đáng lo, lệch thì nguyên nhân thường là gì (tuần lệch, dòng trùng khi ghép, thiếu ngày). Cơ chế ghép (ghép theo khoá tuần bằng hàm tra cứu hay tổng có điều kiện) cũng không được dạy dù lead hứa \"dùng mọi thứ đã học: làm sạch, tra cứu, ghép\".",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph ở sections[3] hoặc detail của flow: ví dụ tổng số đơn 4 tuần trong bảng phải bằng tổng của nguồn bán hàng cùng khoảng ngày; lệch nghĩa là có ngày rơi ra ngoài hoặc bị đếm hai lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bảng tuần có hình dạng cố định",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; toàn bộ phần dạy nằm ở lead, một paragraph, một flow và một callout. Đọc lead + heading + closing không ra mạch lập luận, và feynman (khối dài thứ hai) nằm trong mục gập nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đổi heading sang mệnh đề và thêm heading thứ hai trước callout, ví dụ \"Con số nào không tìm thấy trong bảng là con số bịa\"; dùng cách làm giàu trong khối, không chèn khối trước aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Thống nhất tuần → ghép ba nguồn → kiểm tổng → ba dòng",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng chuỗi bốn bước xuất hiện ở diagram, flow, summary.formula, keyTakeaways và closing (\"Một khoá ghép, một bảng, một phép kiểm, ba dòng có con số\") mà không trường nào thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing hoặc summary.formula để thêm một ý mới, ví dụ vì sao phép kiểm phải đứng trước ba dòng nhận xét.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Ghép luôn theo số tuần trong năm",
+      "loai": "quiz",
+      "vi_sao": "Phương án 32 ký tự đứng cạnh ba phương án 62-69 ký tự, lệch xa dải ±20% (AGENTS.md luật 6); lời giải cũng không nói vì sao số tuần trong năm hỏng (hai hệ đánh số tuần ISO và Mỹ khác nhau).",
+      "nguon": null,
+      "de_xuat": "Viết dài phương án bằng chính sai lầm: \"Ghép luôn theo số tuần trong năm, vì hai nguồn đều có cột số tuần\" và thêm một câu vào explanation.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Nguồn của từng cột, quy ước tuần và ngày lấy số liệu",
+      "loai": "quiz",
+      "vi_sao": "\"Ngày lấy số liệu\" là một phần của đáp án nhưng thân bài không nhắc; thân bài chỉ nói ghi nguồn cho từng cột và quy ước tuần (flow bước 2, application).",
+      "nguon": null,
+      "de_xuat": "Thêm \"ngày lấy số\" vào callout hoặc flow bước 2, kèm lý do: nguồn có thể được cập nhật lùi sau ngày lấy.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một tuần chi phí quảng cáo ghi theo ngày, số đơn ghi theo tuần nên con số chi phí trên mỗi đơn lệch nhiều",
+      "loai": "bien-tap",
+      "vi_sao": "Câu không nói rõ cơ chế lệch: khác độ chi tiết (ngày và tuần) chỉ làm sai khi người làm chia chi phí một ngày cho số đơn cả tuần, hoặc khi tuần của hai nguồn không cùng ngày bắt đầu; người đọc không biết lỗi nằm ở đâu.",
+      "nguon": null,
+      "de_xuat": "Nêu đúng phép tính sai, ví dụ \"chi phí cộng từ thứ Hai, số đơn tính từ Chủ nhật, nên một ngày chi phí rơi vào tuần khác\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "Python: 6000/120=50, 120/6=20, 6000/12=500, 6×120=720; khớp đáp án và mọi phép tính trong phương án nhiễu."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "10000/200=50, 10000/80=125; khớp."
+    },
+    {
+      "where": "sections[7].nodes.s2.text",
+      "ket_qua": "khop",
+      "ghi_chu": "(55-50)/55=9,09%, khớp \"giảm khoảng 9%\"; bài không có khối code/exercise."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quiz và câu luyện tập toàn câu áp dụng có số đúng, mỗi phương án nhiễu mang đúng phép tính sai sinh ra nó.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc, nhưng bài mỏng và chuỗi bốn bước lặp lại ở năm trường."
+}

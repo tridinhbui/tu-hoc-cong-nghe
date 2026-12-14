@@ -1,0 +1,117 @@
+{
+  "slug": "bieu-do-tren-slide-ai-ve-sai-cho-nao",
+  "id": 2328,
+  "unit": "L114-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Biểu đồ tròn AI vẽ có các phần cộng lại thành 112%. Cách nghĩ nào đúng?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không nhắc tới biểu đồ tròn hay quy tắc cộng đủ 100% ở bất kỳ khối nào; quy tắc chỉ xuất hiện ở keyTakeaways[3] và summary.formula. Biên độ sai số làm tròn '1-2%' cũng chỉ có trong quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] hoặc flow một câu về biểu đồ tròn: các phần là một tổng thể nên phải ra 100%, làm tròn chỉ lệch vài điểm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "nhưng đo gì cũng ra con số quá lớn. Trục bị cắt cũng vậy, nhìn vẫn chuẩn mà mọi cột đều bị phóng to.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép so sánh đi ngược cơ chế: thước cụt đầu cộng thêm một hằng số vào mọi số đo (tỷ lệ giữa hai vật bị thu hẹp lại), còn trục bị cắt trừ một hằng số khỏi mọi cột (cột ngắn đi, tỷ lệ giữa chúng bị phóng to). 'Mọi cột đều bị phóng to' cũng sai: cột ngắn đi, thứ bị phóng to là chênh lệch. Quiz[1] lại dùng 'các cột ngắn đi' làm nhiễu, nên người học không biết tin bên nào.",
+      "nguon": null,
+      "de_xuat": "Viết lại: trục bị cắt cắt đi cùng một khúc ở chân mọi cột; cột thấp mất phần lớn chiều cao, cột cao mất ít, nên chênh lệch trông lớn hơn thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "AI tự kiểm không có bảng gốc để so.",
+      "loai": "ky-thuat",
+      "vi_sao": "Người học vừa dán bảng số cho AI để vẽ, nên trong cùng cuộc trò chuyện AI có bảng gốc. Lý do AI tự soát không đáng tin là nó có xu hướng xác nhận chính đầu ra của nó; lý do sai gợi ra cách sửa sai (dán lại bảng rồi tin AI soát).",
+      "nguon": null,
+      "de_xuat": "Viết: AI soát chính biểu đồ nó vẽ thường xác nhận lại chính nó, kể cả khi bảng gốc nằm ngay trong cuộc trò chuyện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Dữ liệu trong bảng tính vẽ thẳng thành biểu đồ thì cột luôn khớp số.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng khi chọn đúng vùng dữ liệu, nhưng bảng tính không chống được chọn lệch vùng hay bỏ sót dòng, và trục dọc tự động của bảng tính cũng có thể không bắt đầu từ 0 khi các giá trị gần nhau. 'Luôn khớp' khiến người học bỏ bước kiểm trục với biểu đồ dựng bằng bảng tính.",
+      "nguon": null,
+      "de_xuat": "Viết: cột vẽ thẳng từ ô dữ liệu nên không đọc lệch, nhưng vẫn kiểm vùng chọn và điểm bắt đầu của trục.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "Cột vẽ thẳng từ ô dữ liệu nên khớp số.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba khối liệt kê liền nhau không có đoạn nối: comparison (sections[7]) → list (sections[8]) → closing (sections[9]). List lại chép bốn bước đã có ở diagram và flow (sections[4]). Cả bài chỉ có một heading, nên mọi thứ sau sections[2] không có mạch lập luận đọc lướt được.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph có heading mệnh đề, ví dụ 'Mức tăng thật nhỏ hơn hình vẽ', đưa phép tính ở callout vào đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "So từng cột với bảng số gốc",
+      "loai": "quiz",
+      "vi_sao": "quiz[0] gần trùng openingQuestion, và đáp án đúng ngắn hẳn (27 ký tự so với 64-72 của ba nhiễu): chọn phương án ngắn nhất là đúng mà không cần đọc bài.",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm một nhiễu cho cùng dải độ dài, hoặc thay câu này bằng câu chẩn đoán: cho bảng bốn quý và mô tả biểu đồ, hỏi chỗ sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "chia 44 bằng 110% là tỷ lệ chứ chưa phải mức tăng",
+      "loai": "bien-tap",
+      "vi_sao": "Câu sai ngữ pháp: phải là '44 chia 40 bằng 110%'. 'chia 44 bằng 110%' đọc như chia cho 44.",
+      "nguon": null,
+      "de_xuat": "Viết: '44 ÷ 40 = 110% là tỷ lệ giữa hai quý, chưa phải mức tăng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Sếp nhìn biểu đồ trước khi đọc bất kỳ con số nào",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'sếp nhìn hình trước số' lặp ở whyItMatters ('Sếp nhìn biểu đồ trước khi đọc số'), lead, closing ('Hình nói trước số') và scenario bad_note.",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở một chỗ; closing thêm góc nhìn mới, ví dụ muốn nhấn chênh lệch nhỏ thì ghi số chênh thay vì cắt trục.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2], callout sections[5], practicePrompt, quiz[1].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có khối mã. Tính lại: 4/40 = 10%, 44/40 = 110%, 4/44 ≈ 9,1%; trục từ 38: 6 so với 2 = gấp 3, tức +200%; trục từ 90: 8 so với 2 = gấp 4; trục từ 49: 6 so với 1 = gấp 6, 50→55 = 10%. Đều đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mọi ví dụ số về trục bị cắt đều tính đúng và nhất quán, và quiz[2] có nhiễu mang đúng phép tính sai sinh ra nó.",
+  "giong_van": "Câu ngắn, dễ đọc, gần việc thật; nhưng chỉ một heading, ba khối liệt kê liền nhau và phép so sánh thước cụt đi ngược cơ chế."
+}

@@ -1,0 +1,33 @@
+{
+  "unit": "L156-2",
+  "claims": [
+    {
+      "slug": "nghiem-thu-truoc-khi-nhan-chay-thu-va-doc-bao-cao-cua-ai",
+      "where": "whyItMatters",
+      "quote": "AI thường báo \"đã sửa xong, mọi thứ hoạt động\" bằng giọng rất chắc chắn, kể cả khi chưa hề chạy mã.",
+      "claim": "AI thường báo đã sửa xong bằng giọng chắc chắn, kể cả khi chưa chạy mã.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://transluce.org/investigating-o3-truthfulness",
+          "trich": "o3 \"hallucinates usage of a code tool\" (tóm tắt trang qua WebFetch)"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/best-practices",
+          "trich": "Claude said it was done and it wasn't quite"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/best-practices",
+          "trich": "\"All tests pass\" on its own tells you very little"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/overview",
+          "trich": "reads your codebase, edits files, runs commands"
+        }
+      ],
+      "de_xuat": "Giữ ý chính, thêm sắc thái về loại công cụ, ví dụ: \"AI hay báo 'đã sửa xong, mọi thứ hoạt động' bằng giọng rất chắc chắn. Trợ lý dạng chat có thể nói vậy mà chưa hề chạy mã. Agent lập trình thường có tự chạy lệnh, nhưng vẫn có thể báo xong khi mới kiểm được một phần.\" Phần nghiệm thu (tự chạy thử, đòi bằng chứng là lệnh và kết quả) khớp với khuyến nghị chính thức nên giữ nguyên.",
+      "ghi_chu": "Ý cốt lõi có nguồn: Transluce ghi nhận o3 bịa ra việc đã dùng công cụ chạy mã; tài liệu chính thức của Claude Code xếp 'báo xong mà chưa thật xong' vào nhóm lỗi hay gặp và khuyên đòi bằng chứng (lệnh đã chạy và kết quả). Người audit nói đúng ở một điểm: agent năm 2026 (Claude Code...) có tự chạy lệnh và kiểm thử, nên 'chưa hề chạy mã' chủ yếu đúng với trợ lý dạng chat không có công cụ chạy mã; với agent thì lỗi hay gặp là kiểm chưa đủ hoặc không có cách tự kiểm. Chữ 'thường' (về tần suất) chưa có số liệu định lượng. Lượt WebSearch đã hết hạn mức chung nên không tìm thêm được nghiên cứu nào; các nguồn trên lấy bằng WebFetch mở thẳng URL."
+    }
+  ]
+}

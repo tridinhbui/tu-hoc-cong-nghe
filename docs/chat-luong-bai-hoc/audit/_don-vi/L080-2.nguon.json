@@ -1,0 +1,202 @@
+{
+  "unit": "L080-2",
+  "ghi_chu_chung": "Hạn mức WebSearch của lượt chạy đã hết ngay từ truy vấn đầu tiên (giới hạn chung 200 lượt cho mọi agent). Phần xác minh chỉ dựa trên các trang mở trực tiếp bằng WebFetch; mọi khẳng định không mở được nguồn chính thống đều để chua-xac-minh, kể cả những điểm nghi sai.",
+  "claims": [
+    {
+      "slug": "con-nguoi-trong-vong-lap",
+      "where": "realWorldExample.description",
+      "quote": "Hội đồng giải quyết tranh chấp ở British Columbia bác lập luận đó và buộc hãng bồi thường",
+      "claim": "Vụ Air Canada 2024: chatbot nói sai chính sách vé tang lễ, hãng lập luận chatbot tự chịu trách nhiệm, Civil Resolution Tribunal của BC bác lập luận và buộc bồi thường.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Moffatt_v._Air_Canada", "trich": "a separate legal entity that is responsible for its own actions"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm chi tiết: phán quyết 14/02/2024 (2024 BCCRT 149), bồi thường khoảng 812 CAD.",
+      "ghi_chu": "Nguồn phụ (Wikipedia); CanLII trả 403. Chatbot nói mua vé giá đầy đủ rồi xin hoàn một phần trong 90 ngày - khớp ý 'xin giảm giá sau khi đã bay'."
+    },
+    {
+      "slug": "con-nguoi-trong-vong-lap",
+      "where": "quiz[1].explanation",
+      "quote": "Vụ Air Canada năm 2024 trả lời đúng câu này",
+      "claim": "Vụ Air Canada diễn ra / được phán quyết năm 2024.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Moffatt_v._Air_Canada", "trich": "decided the case on February 14, 2024"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "con-nguoi-trong-vong-lap",
+      "where": "sections[6].text",
+      "quote": "Với khách hàng và với pháp luật, lời AI nói trên kênh của công ty là lời của công ty.",
+      "claim": "Về mặt pháp luật (nói chung, kể cả ở Việt Nam), công ty chịu trách nhiệm về lời chatbot nói trên kênh của mình.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Cân nhắc viết 'Như vụ Air Canada cho thấy, ...' để không khái quát một phán quyết của tòa trọng tài nhỏ ở Canada thành quy tắc pháp luật chung.",
+      "ghi_chu": "Một phán quyết cấp tribunal ở BC; chưa tra được căn cứ tương ứng trong luật Việt Nam (hết hạn mức tìm kiếm)."
+    },
+    {
+      "slug": "chinh-sach-dung-ai-mot-trang",
+      "where": "sections[2].items[2]",
+      "quote": "Ghi rõ khi dùng AI: nội dung gửi khách, đăng công khai, hoặc làm căn cứ ra quyết định.",
+      "claim": "Việc ghi rõ có dùng AI được trình bày như lựa chọn nội bộ; cần kiểm xem ở 2026-11 luật VN (Luật Công nghiệp công nghệ số 71/2025/QH15, Luật Trí tuệ nhân tạo nếu đã có hiệu lực) có bắt buộc gắn nhãn nội dung do AI tạo không.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ưu tiên tra lại ở vòng sau: nếu luật đã có nghĩa vụ gắn nhãn/dấu hiệu nhận dạng sản phẩm do AI tạo (đặc biệt nội dung đăng công khai), thêm một dòng dẫn điều luật và ghi rõ phần nào là nghĩa vụ pháp lý, phần nào là quy định nội bộ.",
+      "ghi_chu": "Không tìm được nguồn: WebSearch hết hạn mức, các URL vi.wikipedia đoán thử trả 404. Theo hiểu biết trước đây, Luật 71/2025/QH15 (hiệu lực 01/01/2026) có điều khoản yêu cầu sản phẩm công nghệ số do hệ thống AI tạo ra phải có dấu hiệu nhận dạng - CHƯA xác nhận được, không dùng làm căn cứ."
+    },
+    {
+      "slug": "chinh-sach-dung-ai-mot-trang",
+      "where": "sections[5].code (mục 4. GHI RÕ KHI DÙNG AI)",
+      "quote": "\"Có dùng AI hỗ trợ, đã được [tên] kiểm tra\".",
+      "claim": "Mẫu ghi chú nội bộ đủ cho việc ghi rõ dùng AI.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Cùng hướng với claim trên: nếu luật có quy định hình thức gắn nhãn (ví dụ với nội dung công khai), mẫu nên nhắc tuân theo quy định đó.",
+      "ghi_chu": "Phụ thuộc kết quả tra luật VN về gắn nhãn nội dung AI."
+    },
+    {
+      "slug": "chinh-sach-dung-ai-mot-trang",
+      "where": "quiz[1].options[3] (đáp án đúng) và quiz[1].explanation",
+      "quote": "Nội dung gửi khách, đăng công khai, hoặc làm căn cứ ra quyết định",
+      "claim": "Phạm vi ghi rõ dùng AI do công ty tự chọn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu luật bắt buộc gắn nhãn một số loại nội dung AI, explanation nên nói phần 'đăng công khai' có thể là nghĩa vụ pháp lý.",
+      "ghi_chu": "Như trên."
+    },
+    {
+      "slug": "chinh-sach-dung-ai-mot-trang",
+      "where": "quiz[4].explanation",
+      "quote": "tài khoản cá nhân và tài khoản doanh nghiệp khác nhau ở đúng điều quan trọng nhất",
+      "claim": "Gói cá nhân và gói doanh nghiệp của ChatGPT khác nhau về việc dùng dữ liệu (huấn luyện, lưu trữ).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Theo hiểu biết chung là đúng (gói Business/Enterprise mặc định không dùng dữ liệu để huấn luyện), nhưng chưa mở được trang chính sách của OpenAI trong lượt này."
+    },
+    {
+      "slug": "bao-mat-tai-khoan-lam-viec",
+      "where": "sections[2].text",
+      "quote": "như Bitwarden, 1Password, hoặc bản tích hợp trong Google, Microsoft giải quyết cả hai: mã hoá, chia sẻ theo nhóm, gỡ được từng người.",
+      "claim": "Cả bốn trình quản lý (gồm bản tích hợp của Google và Microsoft) đều hỗ trợ chia sẻ theo nhóm làm việc và gỡ từng người.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://bitwarden.com/help/about-collections/", "trich": "users or groups to access only the items they need"},
+        {"url": "https://support.google.com/accounts/answer/6197437?hl=en", "trich": "sign in to apps and sites on all your devices"}
+      ],
+      "de_xuat": "Nghi sai ở nửa sau: nên viết 'Bitwarden, 1Password (gói Teams/Business)' cho chia sẻ theo nhóm và gỡ từng người; bản tích hợp của Google/Microsoft chỉ nên giới thiệu là nơi cất mật khẩu cá nhân an toàn, không phải công cụ chia sẻ cho phòng.",
+      "ghi_chu": "Bitwarden xác nhận chia sẻ theo nhóm/collection. Trang Google Password Manager đã mở chỉ nói về lưu và đồng bộ cho chính tài khoản, không nhắc chia sẻ theo nhóm làm việc. Theo hiểu biết trước đây Google chỉ cho chia sẻ với 'nhóm gia đình', còn Microsoft (Edge/Authenticator) không có chia sẻ theo nhóm và đã ngừng autofill trên Authenticator năm 2025 - chưa mở được nguồn chính thức nên không hạ thành sai."
+    },
+    {
+      "slug": "bao-mat-tai-khoan-lam-viec",
+      "where": "quiz[0].explanation",
+      "quote": "Trình quản lý mật khẩu (Bitwarden, 1Password, hoặc bản tích hợp của Google, Microsoft) mã hoá, chia sẻ theo nhóm, và gỡ được từng người.",
+      "claim": "Như sections[2]: bản tích hợp Google/Microsoft có chia sẻ theo nhóm và gỡ từng người.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://bitwarden.com/help/about-collections/", "trich": "users or groups to access only the items they need"}
+      ],
+      "de_xuat": "Sửa đồng bộ với sections[2].",
+      "ghi_chu": "Cùng nghi vấn như sections[2].text."
+    },
+    {
+      "slug": "bao-mat-tai-khoan-lam-viec",
+      "where": "quiz[0].explanation",
+      "quote": "Nó không tự đổi mật khẩu định kỳ - và đổi định kỳ cũng không phải điều nên làm.",
+      "claim": "Không nên bắt đổi mật khẩu định kỳ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://pages.nist.gov/800-63-4/sp800-63b.html", "trich": "SHALL NOT require subscribers to change passwords periodically"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "NIST vẫn yêu cầu đổi khi có bằng chứng bị lộ - bài đã nói đổi khi có người nghỉ / mật khẩu nằm trong nhóm chat, nhất quán."
+    },
+    {
+      "slug": "bao-mat-tai-khoan-lam-viec",
+      "where": "sections[4].concepts[3].def và explanation",
+      "quote": "Yếu nhất trong nhóm: kẻ gian chiếm được số điện thoại là nhận được mã.",
+      "claim": "SMS là loại xác thực hai lớp yếu, có rủi ro chiếm SIM.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://pages.nist.gov/800-63-4/sp800-63b.html", "trich": "Use of the PSTN for out-of-band verification is restricted"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "NIST nêu rủi ro 'device swap, SIM change, number porting'."
+    },
+    {
+      "slug": "bao-mat-tai-khoan-lam-viec",
+      "where": "sections[4].concepts[0].def",
+      "quote": "Mạnh nhất: gắn với đúng trang thật, nên trang đăng nhập giả không lấy được gì.",
+      "claim": "Khoá bảo mật/passkey (WebAuthn/FIDO2) chống phishing nhờ gắn với tên miền thật.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://pages.nist.gov/800-63-4/sp800-63b.html", "trich": "provides phishing resistance through verifier name binding"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "bao-mat-tai-khoan-lam-viec",
+      "where": "quiz[2].question và sections[10].nodes.s1.text",
+      "quote": "'Cho phép xem, sửa và xoá mọi tệp trong Google Drive của bạn'",
+      "claim": "Có quyền OAuth toàn Drive, và có quyền hẹp chỉ cho từng tệp (để 'chỉ cấp quyền cho đúng tệp đó').",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developers.google.com/workspace/drive/api/guides/api-specific-auth", "trich": "View and manage all your Drive files"},
+        {"url": "https://developers.google.com/workspace/drive/api/guides/api-specific-auth", "trich": "modify existing files, that you open with an app"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Phạm vi drive.file là cơ chế cho phép cấp quyền theo từng tệp - đáp án đúng của quiz[2] có căn cứ."
+    },
+    {
+      "slug": "bao-mat-tai-khoan-lam-viec",
+      "where": "sections[10].nodes.s2.choices[1].label và sections[9].text",
+      "quote": "Chia sẻ theo email đối tác và đặt ngày hết hạn",
+      "claim": "Google Drive/OneDrive cho đặt ngày hết hạn truy cập khi chia sẻ theo email.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/drive/answer/2494822?hl=en", "trich": "This is available for work and school accounts."}
+      ],
+      "de_xuat": "Thêm chú thích ngắn: ở Google Drive, ngày hết hạn chỉ có với tài khoản công ty/trường học (Workspace), áp cho từng người được chia sẻ (không áp cho liên kết), tối đa một năm; với thư mục chỉ cho vai trò Người xem. Tài khoản Gmail cá nhân không có tuỳ chọn này.",
+      "ghi_chu": "Đúng trong bối cảnh tài khoản làm việc của bài. Phần OneDrive (gói nào có hết hạn liên kết) chưa xác minh - URL hỗ trợ Microsoft đoán thử trả 404."
+    },
+    {
+      "slug": "bao-mat-tai-khoan-lam-viec",
+      "where": "sections[8].items[1] và sections[11].steps[0].detail",
+      "quote": "được chuyển sang người kế nhiệm trước khi tài khoản bị xoá, kẻo cả thư mục biến mất theo.",
+      "claim": "Xoá tài khoản Workspace mà không chuyển quyền sở hữu thì tệp của người đó bị xoá theo.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Theo hiểu biết chung là đúng với Google Workspace (admin được đề nghị chuyển dữ liệu khi xoá người dùng); trang hỗ trợ admin đoán thử chuyển hướng sang trang khác, chưa đọc được."
+    },
+    {
+      "slug": "bao-mat-tai-khoan-lam-viec",
+      "where": "quiz[1].explanation",
+      "quote": "Kẻ gian gửi dồn dập để bạn bấm duyệt cho yên - một lần bấm là họ vào.",
+      "claim": "Tấn công MFA fatigue / push bombing.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Kỹ thuật được ghi nhận rộng rãi; không mở được nguồn chính thống trong lượt này do hết hạn mức tìm kiếm."
+    }
+  ]
+}

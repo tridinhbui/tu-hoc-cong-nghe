@@ -1,0 +1,116 @@
+{
+  "slug": "tu-nop-ho-so-toi-ngay-di-lam",
+  "id": 332,
+  "unit": "L030-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[0].text",
+      "quote": "Từ lúc bấm nộp hồ sơ tới ngày ngồi vào chỗ mới thường là bốn tới mười tuần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với chính diagram của bài và với luật: ba mốc đầu trong diagram cộng lại 2,5-8 tuần, còn thời gian báo trước tối thiểu theo Bộ luật Lao động 2019 Điều 35 là 45 ngày (hợp đồng không xác định thời hạn) hoặc 30 ngày (12-36 tháng). Người đang đi làm theo hợp đồng không xác định thời hạn mất tối thiểu khoảng 9 tuần, tối đa trên 14 tuần, nên khoảng 'bốn tới mười tuần' (lặp lại ở flow.steps[3].detail) làm người học hứa ngày đi làm quá sớm - đúng sai lầm bài muốn tránh.",
+      "nguon": "Bộ luật Lao động 2019 (45/2019/QH14), Điều 35 khoản 1",
+      "de_xuat": "Nêu riêng thời gian báo trước theo loại hợp đồng và sửa tổng thời gian cho khớp với diagram, hoặc nói rõ con số chỉ áp dụng cho người chưa đi làm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "có mức tối thiểu theo luật, khác nhau giữa hợp đồng xác định thời hạn và không xác định thời hạn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 'Loại hợp đồng lao động bạn đang ký' dựa trên quy định luật về thời gian báo trước theo loại hợp đồng, nhưng thân bài không hề nói tới luật hay loại hợp đồng (conceptTable chỉ ghi 'Theo đúng điều khoản hợp đồng'). Phụ đề hứa trả lời 'bàn giao ở công ty cũ là bao nhiêu ngày' mà bài không nêu con số nào.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài các mức báo trước tối thiểu theo loại hợp đồng (kèm nguồn) để vừa giữ lời phụ đề vừa dạy điều quiz hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Hạn trả lời ngắn trong một lời mời làm việc thường nhằm mục đích gì?",
+      "loai": "quiz",
+      "vi_sao": "Phụ đề hứa giải thích 'vì sao lời mời làm việc có hạn trả lời' nhưng thân bài không có đoạn nào về việc này; conceptTable chỉ có 'xin thêm ngày nếu cần'. Lý do chỉ xuất hiện ở lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài về hạn trả lời: vì sao có, khi nào là áp lực, cách xin lùi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Giúp bộ phận nhân sự sắp xếp lịch tiếp nhận người mới cho kịp với kế hoạch của quý",
+      "loai": "quiz",
+      "vi_sao": "Đây là một lý do có thật: bên tuyển cần biết sớm để còn mời ứng viên dự phòng trước khi người đó nhận nơi khác, và để lên kế hoạch tiếp nhận. Lời giải khẳng định hạn ngắn chỉ là 'công cụ thương lượng, không phải một ràng buộc hành chính' mà không bác lý do này, nên người hiểu bài bảo vệ được nhiễu.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một nhầm lẫn thật sai, hoặc sửa explanation: hạn có lý do vận hành thật, nhưng hạn quá ngắn thường là đòn ép và xin lùi là bình thường.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Nghỉ hết số phép còn lại để rút ngắn thời gian bàn giao",
+      "loai": "quiz",
+      "vi_sao": "Dùng phép năm còn lại trong thời gian báo trước (khi người sử dụng lao động đồng ý) là cách làm phổ biến và hợp lệ để đi làm sớm hơn; nhiễu này đúng một phần. Câu hỏi cũng không được thân bài dạy: bài không nói gì về thương lượng ngày đi làm với nơi mới.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào explanation vì sao chỉ dựa vào phép là chưa đủ (cần nơi cũ đồng ý, vẫn phải bàn giao), hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.abrupt.text",
+      "quote": "Bạn vi phạm điều khoản hợp đồng cũ, đồng nghiệp phải gánh phần việc dở và người quản lý cũ sẽ nhớ điều đó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nghỉ ngang không chỉ hại uy tín: theo Bộ luật Lao động 2019 (Điều 39-40) đó là đơn phương chấm dứt trái luật, mất trợ cấp thôi việc, phải bồi thường nửa tháng lương cùng tiền lương những ngày không báo trước, và có thể phải hoàn chi phí đào tạo. Bài bỏ hệ quả cụ thể nhất.",
+      "nguon": "Bộ luật Lao động 2019, Điều 39-40",
+      "de_xuat": "Thêm một câu nêu hệ quả pháp lý cụ thể (kèm nguồn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[0].detail",
+      "quote": "Đây là mốc duy nhất mà số lượng thật sự giúp được",
+      "loai": "bien-tap",
+      "vi_sao": "Flow lặp gần nguyên văn bốn hàng của conceptTable (sections[3]) và cả diagram; 'Khoảng cách giữa hai thứ đó có thể là hai tuần không lương' chép nguyên văn từ callout sang scenario.nodes.early; 'Sau khi ký thì hỏi đã muộn' và 'Rời tử tế là khoản đầu tư rẻ nhất...' cũng chép lặp. Bài chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Bỏ conceptTable hoặc flow; phần còn lại thêm thời lượng cụ thể và heading dạng mệnh đề cho từng mốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Nói rõ ràng buộc hiện có và đề xuất một ngày khả thi",
+      "loai": "quiz",
+      "vi_sao": "Ba trong năm câu quiz (quiz[0], quiz[1], quiz[3]) có đáp án đúng là phương án ngắn nhất duy nhất, và không câu nào có đáp án đúng dài nhất; loại phương án dài nhất rồi chọn ngắn nhất là đoán trúng hơn may rủi. Nhiều câu vượt dải ±20% (vd. 52 so với 87 ký tự).",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn nhất bằng sai lầm thật ở các câu này; không cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Thời gian báo trước ... có mức tối thiểu theo luật, khác nhau giữa hợp đồng xác định thời hạn và không xác định thời hạn — xác nhận Bộ luật Lao động 2019 Điều 35 (45/30/3 ngày làm việc) còn hiệu lực, chưa sửa đổi tới 2026-11.",
+    "Từ lúc bấm nộp hồ sơ tới ngày ngồi vào chỗ mới thường là bốn tới mười tuần — cần số liệu thị trường, và đối chiếu với thời gian báo trước theo luật.",
+    "Nộp hồ sơ, chờ phản hồi: 1-3 tuần / Các vòng phỏng vấn: 1-4 tuần — khoảng thời gian trong diagram cần nguồn.",
+    "lương đóng bảo hiểm chỉ ở mức tối thiểu — đối chiếu quy định tiền lương đóng BHXH theo Luật Bảo hiểm xã hội 2024 (hiệu lực 7/2025): khai thấp hơn lương hợp đồng có còn được phép không."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài chỉ đúng chỗ rủi ro thật (khúc giữa tin miệng và chữ ký) và scenario dẫn người học qua gross/net và lương đóng bảo hiểm - những thứ người chuyển việc lần đầu hay bỏ qua.",
+  "giong_van": "Câu ngắn, giọng như người đi trước dặn dò, tự nhiên; nhưng một heading duy nhất và conceptTable, flow, diagram nói lại cùng bốn mốc."
+}

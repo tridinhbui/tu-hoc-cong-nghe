@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "kho-tu-xa-push-pull-clone",
+    "where": "sections[5].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tự tái hiện trên git 2.39.5, HOME tạm và GIT_CONFIG_NOSYSTEM=1: hai bản clone cùng commit, push lần hai bị từ chối (fetch first), sau đó 'git pull' trơn thoát 128 với 'fatal: Need to specify how to reconcile divergent branches.' và không gộp gì; 'git pull --rebase' thì thành công và push qua được. Vậy cấu hình mặc định của git hiện đại không còn đúng 'git pull = git fetch + git merge' khi hai nhánh đã rẽ nhau, mà đây lại đúng là tình huống bài dạy. Thân bài không dạy lỗi này hay pull.rebase/--no-rebase (chỉ có dòng 'have diverged' của git status trong khối mã). Tôi hạ xuống Medium vì: (1) câu bị trích không sai về khái niệm, và 'hoà giải nếu cần' đủ rộng để bao cả việc chọn cách hoà giải; (2) khối code và khối flow ngay trong bài dùng đúng 'git pull --rebase', nên ai làm theo khối thực hành sẽ không gặp lỗi; (3) thông báo fatal tự in gợi ý --rebase/--no-rebase/--ff-only, nên người học không bị kẹt hẳn; (4) nhiều bộ cài (vd Git for Windows) đặt sẵn pull.rebase/pull.ff. Lỗi thật nằm ở công thức tuyệt đối trong summary.formula/keyTakeaways[2]/quiz[2].explanation và câu mở đầu khuyên 'git pull' trơn, cùng việc không nhắc tới lỗi fatal này.",
+    "bang_chung": "Chạy thật: git push -> '! [rejected] ... (fetch first)'; git pull -> 'hint: You have divergent branches and need to specify how to reconcile them.' ... 'fatal: Need to specify how to reconcile divergent branches.' exit=128, git log vẫn chỉ có commit cục bộ; git pull --rebase -> 'Successfully rebased and updated refs/heads/main.' exit=0; git push -> 'b135bc7..1a4217c  main -> main'."
+  }
+]

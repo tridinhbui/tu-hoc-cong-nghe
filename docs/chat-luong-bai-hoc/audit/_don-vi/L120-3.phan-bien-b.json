@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "ban-dich-nghe-tron-nhung-sai-nghia-mot-tu",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: bản dịch ghi \"sau\", dịch ngược trong phiên mới (không thấy gốc) phải ra \"after\"; chỗ lệch với \"before\" của bản gốc mới là tín hiệu. Câu \"thấy chữ 'trước' quay lại\" tả đúng trường hợp phép thử KHÔNG phát hiện gì, nên việc chị đi hỏi người biết ngôn ngữ trở nên vô căn cứ. Chính bài mô tả cơ chế đúng ở scenario s2 và quiz[3] (dịch ngược ra 'sau' trong khi gốc ghi 'trước'), nên ví dụ mâu thuẫn với phần còn lại của bài. Hạ xuống Medium vì flow, scenario, quiz[1] và quiz[3] đều dạy đúng và người học vẫn được chấm theo cơ chế đúng; lỗi nằm ở một đoạn minh hoạ, không ở câu có chấm điểm.",
+    "bang_chung": "sections[8].nodes.s2: \"Bản dịch ngược ra 'thanh toán sau khi nhận hàng' nhưng bản gốc ghi thanh toán trước\" ngược với realWorldExample: dịch ngược thấy chữ \"trước\" quay lại (tức là khớp gốc, không lệch)."
+  },
+  {
+    "slug": "ban-dich-nghe-tron-nhung-sai-nghia-mot-tu",
+    "where": "quiz[4].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cụm \"dù nội dung quan trọng\" làm phương án nhiễu bảo vệ được: callout sections[6] yêu cầu hỏi pháp chế với \"điều khoản bồi thường hay cam kết\", mà những điều khoản đó có thể ngắn và không có số. Lời giải khẳng định \"đoạn ngắn không số thì dịch ngược là đủ\" thì sai theo chính bài: điều khoản thanh toán trước/sau trong realWorldExample và lead đều ngắn, không có số, mà bài vẫn bảo hỏi người biết ngôn ngữ gốc hoặc pháp chế; danh sách sections[5] cũng gồm nhiều từ then chốt không phải con số (trước/sau, bao gồm/ngoại trừ). Phương án 3 (hợp đồng) vẫn là đáp án tốt nhất nên câu không bị khoá sai, vì vậy là Medium chứ không phải High; nhưng nhiễu một phần đúng và lời giải dạy một quy tắc sai.",
+    "bang_chung": "callout sections[6]: \"Với hợp đồng, điều khoản bồi thường hay cam kết, hãy hỏi bộ phận pháp chế\"; quiz[4].explanation: \"đoạn ngắn không số thì dịch ngược là đủ\"."
+  },
+  {
+    "slug": "ghi-chu-cong-viec-nhanh-tren-duong-va-gom-lai-cuoi-ngay",
+    "where": "application.message",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật nhưng bị thổi phồng một phần. Bài tập ngầm cho phép dùng công cụ công ty chưa duyệt miễn là bỏ tên, trong khi keyTakeaways[3] nói đừng đưa thông tin khách vào công cụ chưa duyệt, và quiz[3] chấm sai đúng phương án \"chỉ cần xoá tên\" (lời giải: \"xoá một phần chưa chắc an toàn\"). Bài tập cũng bỏ mất bước \"hỏi bộ phận IT hoặc pháp chế\" mà callout yêu cầu. Lý do không phải High: callout của chính bài cũng cho phép \"bỏ tên, dùng ký hiệu\" khi chưa chắc, nên bài tập là một phiên bản thiếu của callout chứ không đi ngược hẳn; và bài tập không nhắc tới số điện thoại, nên việc người học dán số điện thoại vào là suy diễn từ quiz[3], không phải điều câu này bảo làm.",
+    "bang_chung": "application.message: \"bỏ tên khách nếu công ty chưa duyệt công cụ\"; keyTakeaways[3]: \"Đừng đưa thông tin khách vào công cụ công ty chưa duyệt\"; callout: \"nếu chưa chắc, bỏ tên, dùng ký hiệu và hỏi bộ phận IT hoặc pháp chế\"."
+  }
+]

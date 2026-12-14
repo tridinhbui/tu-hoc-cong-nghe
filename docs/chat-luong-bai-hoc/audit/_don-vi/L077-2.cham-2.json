@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "tu-bang-toi-bieu-do-ke-chuyen",
+    "scores": {"T1": 4, "T2": 2, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+    "total": 73.75,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng (96/97/98 trục từ 95 ra đúng gấp 3 lần, chênh ~2%; biểu đồ trục cắt tính đúng, không NaN) và chart minh hoạ đúng cơ chế, nhưng phần dạy chủ yếu là luật nêu ra (bảng loại biểu đồ, danh sách dọn rác) chỉ có một đoạn văn, comparison và list đứng liền không đoạn nối, trục kép chỉ có trong lời giải quiz. Quiz có áp dụng nhưng đáp án đúng là phương án ngắn nhất ở 3/5 câu, và 18% trong ví dụ thực tế/comparison mâu thuẫn với 14% trong scenario."
+  }
+]

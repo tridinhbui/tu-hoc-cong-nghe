@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-ho-so-mot-su-co-tu-bao-den-khac-phuc",
+    "where": "quiz[3].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: phép tính ghi kèm (3 + 4 = 7) không sinh ra 34%. Sai lầm mà chú thích mô tả ('lấy nhầm tổng số lần đếm') sẽ cho 3/7 = 42,9%; con số 34 chỉ có được khi ghép chữ số '3' và '4', và chú thích không nói tới cách đó. Chính explanation gọi phương án này là 'tính không có ý nghĩa', nên nó là phương án lấp chỗ, vi phạm luật 3 (phương án số phải mang phép tính sinh ra nó). Dù vậy đáp án được key (75% = 3/4) đúng và explanation khớp với nó, nên không người học nào hiểu bài bị chấm sai. Thiệt hại là câu hỏi chỉ còn ba phương án thật vì có một phương án loại được ngay, chứ không phải lỗi Critical.",
+    "bang_chung": "python3 -I: 3+4=7; 3/7=42.9%; 4/7=57.1%; 3/4=75.0%; int('3'+'4')=34. Explanation viết: phương án “34% (= 3 +…” tính không có ý nghĩa."
+  }
+]

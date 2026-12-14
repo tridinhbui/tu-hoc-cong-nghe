@@ -1,0 +1,135 @@
+{
+  "slug": "gio-yen-tinh-khong-nhan-tin-ban-dem",
+  "id": 2496,
+  "unit": "L131-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Nếu giờ nằm trong khung được gửi và tin không phải loại nhạy cảm về thời gian, gửi ngay.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khối flow là khối duy nhất mô tả cơ chế, và nó không có nhánh ngoại lệ: bước 3 loại tin nhạy cảm về thời gian ra khỏi điều kiện 'gửi ngay', còn bước 4 hoãn mọi tin ngoài khung. Đọc đúng chữ thì mã xác thực lúc 22 giờ bị hoãn tới sáng, và mã xác thực lúc 10 giờ không thuộc nhánh nào - ngược với kịch bản (nút good) và quiz[3] của chính bài. Người học cài theo sơ đồ sẽ cài sai đúng chỗ bài muốn dạy.",
+      "nguon": null,
+      "de_xuat": "Đặt kiểm ngoại lệ lên trước: bước 2 'Tin khách đang chờ (mã xác thực)? Gửi ngay, bất kể giờ', bước 3 'Còn lại: trong khung thì gửi ngay', bước 4 'Ngoài khung thì hoãn'. Sửa trong chính khối flow, không thêm khối.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Hệ thống lấy giờ theo nơi khách ở, không phải giờ máy chủ hay giờ cửa hàng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói phải dùng giờ của khách nhưng không nói lấy múi giờ đó từ đâu (địa chỉ giao hàng, mã quốc gia của số điện thoại, thiết bị) và làm gì khi không biết - đây là chỗ cơ chế thật sự khó, chỉ được nêu chứ không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[5]: lấy múi giờ từ địa chỉ/số điện thoại; không biết thì dùng khung hẹp an toàn theo giờ cửa hàng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Xếp tin vào hàng chờ tới giờ mở khung, rồi gửi theo thứ tự.",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu hai sai lầm thường gặp của chính cơ chế hoãn: tin hoãn có thể đã cũ khi tới sáng (vd. 'shipper sắp tới trong 30 phút', đơn đã giao xong), và cả hàng chờ dồn ra đúng 8 giờ thành một đợt gửi dồn - đúng chủ đề bài sau về thư rác.",
+      "nguon": null,
+      "de_xuat": "Thêm callout 'Bẫy' trong thân bài: mỗi tin hoãn kiểm lại còn đúng không trước khi gửi, và rải hàng chờ ra vài chục phút.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: hệ thống gửi ngay khi có việc",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading, nên đọc riêng heading không ra dàn ý; sau đó là chuỗi flow → paragraph → comparison → list, trong đó comparison và list là hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1).",
+      "nguon": null,
+      "de_xuat": "Thêm 1-2 heading dạng mệnh đề (vd. 'Quy tắc phải đủ cụ thể để người khác áp dụng được', 'Ngoại lệ là có chủ đích') và một câu nối giữa comparison và list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Nội dung đúng chưa đủ: thời điểm cũng phải đúng.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên ý summary.keyIdea ('Đúng nội dung vẫn có thể sai thời điểm'); tương tự whyItMatters, sections[3] và keyTakeaways[0] cùng nói 'hệ thống không biết mấy giờ'. Closing không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, vd. ngoại lệ phải là danh sách ngắn được ghi ra, không phải quyết định từng lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Giúp nhân viên không phải trực máy tính ban đêm",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3): 'Giúp nhân viên không phải trực máy tính ban đêm', 'Giờ của điện thoại nhân viên bấm gửi tin' (quiz[2].options[3]), 'Bắt khách đọc hết mọi tin...'. Quiz toàn câu nhận diện, không có câu chẩn đoán khó (vd. tin hoãn đã cũ, khách đổi múi giờ).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu là sai lầm thật: 'Dùng giờ máy chủ vì máy chủ đặt ở Việt Nam', 'Gửi hết hàng chờ đúng 8 giờ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Giờ tại nơi khách đang ở",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 24 ký tự, ba nhiễu 39-40 ký tự: ngắn hẳn, lệch khỏi dải ±20% (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Làm đáp án đủ ý hơn hoặc rút nhiễu cho cùng dải độ dài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Tin nào thường vẫn được gửi ngoài giờ, nếu khách từng cho phép?",
+      "loai": "quiz",
+      "vi_sao": "Vế 'nếu khách từng cho phép' lẫn khái niệm đồng ý nhận tin (bài 19) vào ngoại lệ giờ yên tĩnh: mã xác thực được gửi ngay vì khách vừa yêu cầu, không phải vì 'từng cho phép'.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế điều kiện: 'Tin nào nên được gửi ngay cả ngoài khung giờ?'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Có hai từ mới: khung giờ (khoảng giờ được phép gửi) và hàng chờ (nơi tin nằm cho tới giờ gửi).",
+      "loai": "bien-tap",
+      "vi_sao": "Định nghĩa thuật ngữ đặt sau flow đã dùng cả hai từ; trực giác/định nghĩa nên đứng trước khối dùng nó.",
+      "nguon": null,
+      "de_xuat": "Chuyển câu này lên paragraph sections[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã. Kiểm đồ thị kịch bản bằng python3: mọi next trỏ tới nút có thật, không nút cụt, ba kết thúc (bad1, bad2, good)."
+    },
+    {
+      "where": "lib/ai-work-lessons/s54-d.ts",
+      "ket_qua": "khop",
+      "ghi_chu": "node scripts/check-lesson-batch.mjs trên tệp nguồn: OK (dài nhất 16%, ngắn nhất 24%); tự đo độ dài phương án từng câu bằng python3."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Một số quốc gia và nền tảng có quy định riêng về giờ gửi tin quảng cáo. — Ở Việt Nam, khung giờ được gửi tin nhắn quảng cáo theo quy định chống tin nhắn rác hiện hành (2026-11) là mấy giờ, và tin giao dịch như 'đơn đã đóng gói' có thuộc phạm vi không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mở bằng tình huống thật (tin 23 giờ), kịch bản có hai nút quyết định đúng chỗ khó (mã xác thực có hoãn không) và ví von người đưa thư khớp từng thành phần.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc; nhưng bài mỏng, chỉ một heading và các trường lặp lại cùng một câu 'nội dung đúng, thời điểm sai'."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "chay-thu-tren-ban-sao-truoc-khi-cham-vao-bang-that",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: câu 'bất cứ điều gì kịch bản làm ... không ảnh hưởng ai' là khẳng định không điều kiện, và chính bài bác nó. Callout 'Bản sao vẫn có thể gửi thư thật' cùng giải thích quiz câu 5 ('Bản sao vẫn có thể gửi thư thật nếu kịch bản có quyền gửi') đều nói bản sao có tác dụng ra ngoài. Với Apps Script, chỉ getActiveSpreadsheet() trỏ vào tệp đang chứa kịch bản. Nếu kịch bản gọi openById hay openByUrl với ID của bảng thật thì nó mở và ghi vào bảng thật, dù được dán vào bản sao. Bài trước trong cùng Chặng 52 (doc-kich-ban-ai-viet-truoc-khi-bam-chay) có nhắc trường hợp kịch bản 'mở tệp hoặc bảng khác', vậy mà bài này không hề cảnh báo việc đó, trong khi bước 'Dán kịch bản vào bản sao và chạy' được trình bày như đủ để cô lập. Hạ từ High xuống Medium vì ba lẽ. Lời khuyên cốt lõi (thử trên bản sao) vẫn đúng. Các kịch bản mẫu của chặng đều dùng getActiveSpreadsheet. Rủi ro thư thật đã có callout và quiz che. Chỗ còn hở là một câu nói quá cộng với việc thiếu cảnh báo về openById/openByUrl.",
+    "bang_chung": "https://developers.google.com/apps-script/reference/spreadsheet/spreadsheet-app : openById 'Opens the spreadsheet with the given ID.'; getActiveSpreadsheet 'Returns the currently active spreadsheet'. Trong bài: callout 'Nếu kịch bản có quyền gửi thư, nó gửi thật cả trong bản sao.' Trong doc-kich-ban-ai-viet-truoc-khi-bam-chay.json: 'Nếu nó mở tệp hoặc bảng khác thì ghi lại.'"
+  }
+]

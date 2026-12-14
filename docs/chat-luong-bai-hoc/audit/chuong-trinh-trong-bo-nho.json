@@ -1,0 +1,148 @@
+{
+  "slug": "chuong-trinh-trong-bo-nho",
+  "id": 13,
+  "unit": "L002-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chia tệp thì được nhưng là làm thủ công đúng việc mà đọc theo dòng tự làm.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là 'Cách xử lý đúng là gì?', không giới hạn 'tốt nhất', và lời giải tự nhận phương án nhiễu 'Chia tệp thành nhiều tệp nhỏ rồi chạy chương trình nhiều lần liên tiếp' cũng được - một người hiểu bài bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Cách nào giữ bộ nhớ dùng gần như không đổi bất kể tệp lớn cỡ nào?' hoặc thay nhiễu chia tệp bằng một sai lầm thật (vd. đọc cả tệp rồi xoá biến sau khi xử lý).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].concepts[3].def",
+      "quote": "Chạy định kỳ, không tức thì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với CPython - ngôn ngữ của bài tập: đếm tham chiếu thu hồi đối tượng ngay khi tham chiếu cuối biến mất (đã chạy: đối tượng tạo trong hàm được giải phóng ngay khi hàm return, kiểm bằng weakref); chỉ bộ dọn vòng tham chiếu mới chạy định kỳ. Đúng với JavaScript/Java.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: 'Ở JavaScript, Java: chạy định kỳ. CPython thì thu hồi ngay khi không còn tham chiếu, cộng một bộ dọn định kỳ cho vòng tham chiếu.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Dọn dẹp các biến cục bộ ngay khi hàm chứa chúng vừa kết thúc lượt chạy của mình",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần với CPython: đối tượng chỉ được biến cục bộ trỏ tới bị thu hồi ngay lúc hàm kết thúc nhờ đếm tham chiếu (đã chạy). Đáp án được khoá vẫn tốt hơn, nhưng người biết Python có lý do để chọn phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một nhầm lẫn rõ hơn, vd. 'Thu hồi mọi dữ liệu mà chương trình chưa đọc tới trong vài phút gần đây'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].right.text",
+      "quote": "đổi lại quản lý phức tạp hơn và truy cập chậm hơn chút ít",
+      "loai": "ky-thuat",
+      "vi_sao": "Đọc/ghi một ô nhớ trên vùng nhớ động không chậm hơn ngăn xếp về bản chất; cái đắt là cấp phát/thu hồi và độ phân tán gây trượt cache. Lặp lại ở quiz[1].explanation ('truy cập chậm hơn một chút').",
+      "nguon": null,
+      "de_xuat": "Viết 'cấp phát và thu hồi đắt hơn, dữ liệu rải rác nên kém thân thiện với cache' thay cho 'truy cập chậm hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].solution",
+      "quote": "if n == 0:",
+      "loai": "ma",
+      "vi_sao": "Lời giải đúng với dem_nguoc(3) nhưng dem_nguoc(-1) đệ quy mãi tới RecursionError (đã chạy) - đúng kiểu lỗi 'có điều kiện dừng nhưng không bao giờ chạm tới' mà sections[5] vừa dạy. Bài tập về điều kiện dừng lại mẫu hoá một điều kiện dừng mong manh; hint[0] còn bảo điều kiện phải đứng trước lệnh gọi, trong khi mã khởi đầu đã đặt đúng chỗ.",
+      "nguon": null,
+      "de_xuat": "Dùng 'if n <= 0:' trong solution và nhắc trong explanation vì sao; sửa hint[0] chỉ vào giá trị so sánh chứ không phải vị trí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Viết một hàm gọi chính nó không có điều kiện dừng, chạy nó, và đọc kỹ thông báo lỗi.",
+      "loai": "su-pham",
+      "vi_sao": "Bài bảo đọc thông báo lỗi nhưng không cho thấy nó: Python in 'RecursionError: maximum recursion depth exceeded' (đã chạy; giới hạn mặc định 1000 tầng), JavaScript in 'RangeError: Maximum call stack size exceeded' - không cái nào có chữ 'stack overflow' như bảng từ vựng. Python dừng bởi giới hạn độ sâu nó tự đặt, không phải vì ngăn xếp thật đầy.",
+      "nguon": null,
+      "de_xuat": "Thêm hai thông báo thật vào conceptTable dòng 'Tràn ngăn xếp' và một câu nói Python chặn ở 1000 tầng trước khi ngăn xếp thật đầy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].text",
+      "quote": "Tự chạy một chương trình trên CPU đồ chơi",
+      "loai": "su-pham",
+      "vi_sao": "Khối machine (nhân bằng vòng cộng, sửa ô nhớ đọc nhầm) không dạy gì về ngăn xếp, vùng nhớ động hay bộ dọn rác - chủ đề của bài; nó là bài về thanh ghi và vòng lặp, nằm cuối bài mà không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối ('chương trình cũng chỉ là dãy lệnh nằm trong vùng mã...') hoặc chuyển khối này sang bài về CPU; nếu giữ, không xoá vì vị trí khối thực hành là khoá dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].title",
+      "quote": "Ngăn xếp là chồng đĩa, vùng nhớ động là cái kho",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise, machine) nhưng không câu quiz nào đọc mã hay dự đoán đầu ra; năm câu quiz đều hỏi định nghĩa/nhận biết.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong rào ``` ```: hàm đệ quy có điều kiện 'n == 0' được gọi với số âm - in gì / dừng vì lỗi gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].title",
+      "quote": "Từ vựng trong thông báo lỗi",
+      "loai": "bien-tap",
+      "vi_sao": "conceptTable (sections[8]) đứng liền khối list (sections[9]) không có đoạn nối - vi phạm luật hình dạng 1; list ba ý lại chép keyTakeaways và scenario.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa hai khối nói ba cách phòng tương ứng với ba lỗi trong bảng, hoặc gộp list vào bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 3 2 1 0, không có Phóng! - trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 3 2 1 Phóng!, khớp expectedOutput; dem_nguoc(-1) với solution -> RecursionError."
+    },
+    {
+      "where": "sections[14] machine.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng runCpu của lib/lesson-blocks/machine.js: ô 2 = 36, goal false - trượt đúng."
+    },
+    {
+      "where": "sections[14] machine.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Ô 2 = 42, cpuGoalMet true."
+    },
+    {
+      "where": "sections[8].concepts[3].def",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử weakref trong CPython: đối tượng cục bộ được giải phóng ngay khi hàm return."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt rõ tràn ngăn xếp với hết bộ nhớ, và tình huống máy chủ rò rỉ dẫn người học đi đúng đường chẩn đoán theo hình dạng đường bộ nhớ.",
+  "giong_van": "Rõ và tự nhiên, ẩn dụ chồng đĩa/kho hợp; whyItMatters và lead cùng câu 'dòng chữ đỏ vô nghĩa', lời giải quiz chép thân bài."
+}

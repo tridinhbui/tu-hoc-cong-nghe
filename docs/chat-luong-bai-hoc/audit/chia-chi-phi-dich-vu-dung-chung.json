@@ -1,0 +1,182 @@
+{
+  "slug": "chia-chi-phi-dich-vu-dung-chung",
+  "id": 1011,
+  "unit": "L039-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 48.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "2.500 đô (= lấy chênh lệch giữa mức chia đều và mức dùng của đội nhỏ nhất)",
+      "loai": "dap-an",
+      "vi_sao": "Mức chia đều 2.500, đội nhỏ nhất dùng 5% = 500; chênh lệch là 2.000, không phải 2.500. 2.500 thật ra chỉ là phần chia đều.",
+      "nguon": null,
+      "de_xuat": "Đổi thành '2.000 đô (= …)' hoặc giữ 2.500 và sửa chú thích thành '(= lấy luôn phần chia đều mỗi đội)'. Sửa cả bản EN.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "1.500 đô (= lấy chênh lệch giữa hai đội ở giữa thay vì của đội lớn nhất)",
+      "loai": "dap-an",
+      "vi_sao": "Hai đội ở giữa dùng 2.000 và 1.500; chênh lệch là 500, không phải 1.500. 1.500 là phần dùng của đội 15%.",
+      "nguon": null,
+      "de_xuat": "Đổi thành '500 đô (= chênh lệch giữa hai đội ở giữa)' hoặc sửa chú thích cho khớp 1.500. Sửa cả bản EN.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:practicePrompt.options[2]",
+      "quote": "$2,500 (= the gap between the even share and the smallest team's usage)",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN chép nguyên hai lỗi số học của practicePrompt.options[2] và [3] ($2,500 và $1,500 không khớp phép tính ghi kèm).",
+      "nguon": null,
+      "de_xuat": "Sửa đồng thời bản EN theo cách sửa bản Việt.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Lý do đầu là lý do có mặt ở mọi nơi",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; trong dữ liệu đã dựng đáp án ở chỉ số 2, nên 'lý do đầu' trỏ vào nhiễu 'phải phản hồi yêu cầu của nhiều đội khác nhau'.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Lý do thành công trông như không có gì xảy ra thì có mặt ở mọi nơi…'. Sửa cả bản EN ('The first is true everywhere').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lý do kia đều có thật ở nhiều nơi.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba nhiễu đều là lý do có thật, trong khi câu hỏi 'Vì sao … dễ mất người giỏi?' không giới hạn ('chung nhất', 'gốc rễ'); người hiểu bài bảo vệ được các nhiễu.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Lý do nào có mặt ở mọi đội nền tảng, vì nằm trong bản chất công việc?', hoặc thay nhiễu bằng nhận định sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Cách đầu chỉ cần thêm một dòng vào một bảng đã có",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; đáp án ở chỉ số 3, 'cách đầu' giờ trỏ vào nhiễu 'Ghi tên đội nền tảng vào phần đóng góp…'.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Báo cáo phần việc gánh hộ chỉ cần thêm một dòng…'. Sửa cả bản EN.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì các công cụ giám sát chi phí thường chỉ hiện tổng chứ không tách theo nguồn phát sinh",
+      "loai": "quiz",
+      "vi_sao": "Đây gần như chính là nguyên nhân gốc của đáp án (chi phí không được tách về đội tạo ra nó), và lời giải thừa nhận 'Ba lý do kia đều góp phần'; câu hỏi 'Vì sao không ai phát hiện?' không giới hạn nên nhiễu này cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhiễu sai thật, hoặc hỏi 'Nguyên nhân gốc mà đổi cách chia sẽ sửa được là gì?'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Rằng dùng thêm không tốn thêm gì",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tay: chia đều cho bốn đội thì đội dùng thêm vẫn trả một phần tư chi phí phát sinh; tín hiệu bị pha loãng còn 1/N chứ không bằng không. Bài case-tinh-phi-ha-tang-noi-bo nói chính xác hơn: 'phần hại chia đều cho tất cả'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Rằng phần mình dùng thêm phần lớn do đội khác trả', và sửa tương tự ở sections[2].items[0], scenario nút equal.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì cách này khiến các đội có động cơ giữ quy mô nhỏ thay vì tuyển thêm người khi cần",
+      "loai": "quiz",
+      "vi_sao": "Đây là một động cơ lệch có thật của chia theo đầu người, nên người hiểu bài có thể coi nó là lý do cách này không đáng tin; nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Vì đội lớn luôn dùng ít hơn đội nhỏ'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[2]",
+      "quote": "Chia theo lượng đo: tốn công dựng phép đo, và là cách duy nhất nối con số với hành vi",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không nói đo cái gì, phần năng lực dự phòng/cố định chia thế nào, và giới hạn của chia theo lượng (đội né phí bằng cách dựng bản riêng - điều kịch bản chỉ gắn cho chia theo đầu người).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau list về cách chọn đơn vị đo và giới hạn của chia theo lượng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.label",
+      "quote": "Chi phí hiện với người tạo ra nó",
+      "loai": "bien-tap",
+      "vi_sao": "Khối comparison về hiển thị chi phí đứng sau heading và callout về ghi công, nên mạch nhảy ngược lại phần chi phí đã xong.",
+      "nguon": null,
+      "de_xuat": "Chuyển comparison lên ngay sau paragraph sections[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[2].options[3]",
+      "quote": "Because that log line sat in a part of the code",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN cắt cụt phương án thành câu không trọn nghĩa (bản Việt: '…ít được đọc lại sau khi đã phát hành'), biến nó thành nhiễu loại được ngay.",
+      "nguon": null,
+      "de_xuat": "Dịch đủ: 'Because that log line sat in code rarely re-read after release'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Chia đều cho bốn",
+      "loai": "quiz",
+      "vi_sao": "16 ký tự bên cạnh các phương án 50–90 ký tự, vi phạm luật 6; nhiễu không mang sai lầm sinh ra nó.",
+      "nguon": null,
+      "de_xuat": "Viết đủ: 'Chia đều cho bốn, vì đội nào cũng được dùng như nhau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại bằng python: được trả hộ 6.000 − 2.500 = 3.500 (đúng); chia đều − đội nhỏ nhất = 2.000; chênh hai đội giữa = 500."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "120 triệu chia ba = 40 triệu, khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "case-tinh-phi-ha-tang-noi-bo",
+      "noi_dung": "Bài kia nói khi hoá đơn chung 'phần hại chia đều cho tất cả' (tín hiệu bị pha loãng); bài này nói chia đều dạy rằng 'dùng thêm không tốn thêm gì' - không trái hẳn nhưng tuyệt đối hoá hơn."
+    }
+  ],
+  "diem_manh": "Kịch bản chia hoá đơn và phép so công tơ phòng trọ cho thấy rõ mỗi cách chia dạy các đội một hành vi khác nhau.",
+  "giong_van": "Tiếng Việt tự nhiên, heading là mệnh đề, nhưng cơ chế mỏng và lời giải quiz gọi phương án theo vị trí."
+}

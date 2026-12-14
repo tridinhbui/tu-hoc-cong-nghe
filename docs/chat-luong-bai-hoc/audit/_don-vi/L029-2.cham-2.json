@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "tiet-kiem-ha-tang-cach-nao-that-su-hieu-qua",
+    "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 3, "T5": 2, "T6": 2},
+    "total": 58.75,
+    "critical": false,
+    "ly_do_chinh": "Luận điểm thứ tự đúng và bài tập chạy khớp (starter trượt, solution khớp expectedOutput), nhưng có nhiều khẳng định tuyệt đối hoá không báo trước (máy thu hồi 'không dùng được cho phần phục vụ người dùng', 'vài phút' báo trước, bộ nhớ đệm cắt 'hai khoản lớn nhất', cam kết 'ba năm') và hai nhiễu cũng đúng (quiz[1] 'đổi sang loại máy tối ưu cho đúng loại công việc' là một dạng rightsizing; quiz[3] 'mở thêm máy mất vài phút nên phải giữ dư' là lý do thật). Cơ chế chỉ được nêu, cùng một câu lặp ở năm trường, bài tập sửa một ký tự đã được gợi ý sẵn, không có câu đọc mã, và thuật ngữ Anh (spot, reserved/savings plan, autoscaling, rightsizing, cache) bị thay hẳn bằng cụm tự dịch."
+  }
+]

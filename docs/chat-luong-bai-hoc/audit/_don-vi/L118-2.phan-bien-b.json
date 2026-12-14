@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tai-lieu-nen-la-gi-va-khong-nen-dua-gi",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần sự thật của lời buộc đúng: sections không hề chứa 'nhiều người cần/hay phải tra'; bộ lọc trong thân bài (sections[3], sections[9].steps[1], application.message) là hiệu lực / đã duyệt / cả phòng đọc được có sao không, còn diagram[1], explanation, keyTakeaways[0], summary.formula dùng bộ khác (hiệu lực / đã duyệt / nhiều người cần tra, quyền riêng tư tách ra thành bước loại hoặc dấu trừ). Bài đúng là có hai cách phát biểu bộ lọc lệch nhau, và quiz[0] gọi một bộ ba tiêu chí là 'tiêu chí đầu tiên' trong khi quiz[4] lại nói câu quyền xem là câu 'đầu tiên' - thêm một chỗ lệch. Nhưng lời buộc 'quiz hỏi bộ không được dạy' bị thổi phồng: cụm này được dạy ở diagram, keyTakeaways[0], summary.formula, explanation mở đầu - đều là nội dung người học thấy. Đáp án khoá không sai về thực chất, và ba phương án nhiễu (dung lượng nhỏ, thư mục nhiều người mở, trình bày đẹp) đều sai rõ, nên người chỉ học thân bài vẫn chọn đúng; không có ai bị chấm sai. Lỗi là không nhất quán nội bộ, mức Low chứ không High.",
+    "bang_chung": "python3 kiểm chuỗi: 'nhiều người' in json(sections) -> False; 'nhiều người cần tra' có trong explanation/diagram/keyTakeaways/summary -> True; application -> False (application dùng ba dấu: hiệu lực, đã duyệt, thông tin riêng). quiz[4] khoá 'Nếu đồng nghiệp đọc được cả file này thì có sao không?' là câu hỏi 'đầu tiên'."
+  }
+]

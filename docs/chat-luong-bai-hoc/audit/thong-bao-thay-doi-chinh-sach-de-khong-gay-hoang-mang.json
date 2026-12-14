@@ -1,0 +1,129 @@
+{
+  "slug": "thong-bao-thay-doi-chinh-sach-de-khong-gay-hoang-mang",
+  "id": 2016,
+  "unit": "L083-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Tổng số ngày phép cả năm và quyền nghỉ ốm giữ nguyên như quy định hiện hành",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng chứa đúng câu về nghỉ ốm mà kịch bản của chính bài (sections[9].nodes.s2 → bad_promise) dạy là lời hứa AI tự thêm, phải xoá hoặc hỏi nhân sự xác nhận. Người học đã làm kịch bản có lý do để nghi ngờ đáp án được khoá.",
+      "nguon": null,
+      "de_xuat": "Đổi khoản giữ nguyên trong đáp án thành một khoản đã có trong dữ kiện (vd. 'Tổng 12 ngày phép cả năm và cách trả lương ngày nghỉ phép giữ nguyên'), hoặc thêm vào câu hỏi rằng nghỉ ốm đã được nhân sự xác nhận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "rồi mới nói phép năm tính lại theo quý",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu mở đầu nói phép tính lại theo quý, trong khi toàn bài (realWorldExample, aiLab, scenario, practicePrompt) là cộng dần theo tháng. Thêm nữa sections[5].left ghi 'áp dụng từ đầu quý sau' còn bản viết lại ở right ghi 'Từ 1/1' - bản viết lại tự đổi ngày hiệu lực, đúng lỗi bài cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một dữ kiện: 'phép năm cộng dần theo tháng' và cùng một ngày hiệu lực ở cả dự thảo lẫn bản viết lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Mở bằng điều gì đổi và từ ngày nào; ngay sau đó là điều vẫn giữ.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như trùng nguyên văn openingOptions[0] ('Mở bằng điều gì đổi và từ ngày nào, ngay sau đó là điều vẫn giữ nguyên'), và closing[0] lại nói cùng ý lần thứ ba; summary.keyIdea nhắc lại 'dòng thứ tám' của whyItMatters.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và một trong hai câu để thêm góc nhìn mới (vd. vì sao người đọc tự điền chỗ trống bằng điều tệ nhất).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Họ lướt tìm một thứ: mình được hay mất. Không tìm thấy thì họ tự điền.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chính (người đọc lướt tìm 'được hay mất', khoảng trống bị lấp bằng suy diễn tệ nhất, tin đồn đi nhanh hơn bản chính thức) chỉ được nêu trong một đoạn bốn câu; phần còn lại là quy trình và ví dụ. Khối feynman nằm trong mục gập nên phần lớn người học không thấy phép so sánh.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối giải thích vì sao từ trừu tượng ('tối ưu hoá', 'điều chỉnh') bị đọc thành cắt giảm và khi nào nên đặt lý do lên trước (vd. thay đổi có lợi rõ ràng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI không cộng trừ đáng tin",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối; lý do thật cần kiểm là AI có thể tính theo một giả định sai về quy định (ví dụ 5 ngày ở kịch bản), không chỉ là cộng trừ sai.",
+      "nguon": null,
+      "de_xuat": "Viết 'AI có thể tính sai hoặc tính theo giả định khác quy định, nên mọi con số phải tự đối chiếu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Sẽ không có thay đổi nào khác cho tới khi có thông báo tiếp theo từ công ty, không nêu khoản nào",
+      "loai": "quiz",
+      "vi_sao": "Đuôi 'không nêu khoản nào' là lời bình của tác giả chèn vào phương án để kéo dài, làm phương án dài nhất (96 ký tự so với 68-75) và lộ nó là nhiễu.",
+      "nguon": null,
+      "de_xuat": "Bỏ đuôi đó và cân độ dài bằng nội dung thật của lời hứa.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Mở bằng điều gì đổi và từ ngày nào, ngay sau đó là điều vẫn giữ nguyên",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất ở cả câu mở đầu, practicePrompt và quiz[0] (43 ký tự so với 52-75); ba câu liền có cùng mẹo 'chọn phương án ngắn nhất'.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu ngắn nhất hoặc viết đáp án đủ ý hơn ở ít nhất một trong ba câu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Ngày mai, hãy nhớ xem đồng nghiệp đó hiểu đúng chưa.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tiếng Việt không tự nhiên và không rõ việc cần làm (đồng nghiệp đã đọc dòng đầu ngay hôm nay).",
+      "nguon": null,
+      "de_xuat": "Viết 'Ghi lại đồng nghiệp hiểu là được hay mất; nếu sai, sửa dòng đầu trước'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9].nodes.bad_example.text",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: cộng 1 ngày/tháng thì hết tháng 4 là 4 ngày, đúng như kịch bản nói 5 là sai."
+    },
+    {
+      "where": "sections[8].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Hết tháng 3 có 3 ngày: đúng với cộng 1 ngày/tháng; tổng 12 tháng = 12 ngày."
+    },
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise nào để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Công ty đổi cách tính phép: từ cộng một lần đầu năm sang tích luỹ theo tháng, tổng số ngày cả năm không đổi. — Với người đã làm đủ 12 tháng, cộng dần theo tháng có phù hợp Bộ luật Lao động 2019 Điều 113 (12 ngày phép năm, NSDLĐ quy định lịch nghỉ sau khi tham khảo ý kiến NLĐ) không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ trước/sau và kịch bản có con số kiểm được (4 chứ không phải 5 ngày) gắn chặt với việc người học sẽ làm.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp, ít thuật ngữ; chỉ có hai heading và một heading là nhãn ('Lắp một prompt viết thông báo')."
+}

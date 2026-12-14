@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "khong-dua-chung-tu-that-vao-cong-cu-ai-ben-ngoai",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi đã đọc hết 13 khối trong sections. Không khối nào dạy phải làm gì SAU KHI đã lỡ dán: báo ai, vì sao câu lệnh 'hãy quên' và việc xoá cuộc trò chuyện là không đủ. Lead, feynman, paragraph, flow, aiLab, comparison, callout, list và closing đều chỉ nói về bước phòng ngừa trước khi dán. Ý 'báo sớm' chỉ có ở keyTakeaways[4] và nút kết thúc bad_paste của scenario ('phải báo cáo và giải trình'). Scenario là khối thực hành thứ hai; aiLab đứng trước nó, và theo logic hasMainPractice trong LessonPageClient.tsx thì scenario rơi vào mục 'Học sâu hơn', vốn gập sẵn. Thẻ Feynman cũng chỉ in 3 keyTakeaways đầu (slice(0,3)), nên không có ý số 5. Vì vậy lời buộc là đúng. Tôi hạ mức xuống Medium vì người học vẫn suy ra được đáp án từ phần đã dạy: comparison nói 'Khó thu hồi khi đã gửi', closing nói 'không thu hồi được', aiLab bác câu 'dữ liệu được xoá ngay', và callout dặn hỏi pháp chế hoặc IT. Thêm nữa, phương án 'Im lặng, chưa thấy hậu quả' gần như bị loại ngay khi đọc. Câu này không đánh dấu sai người đã hiểu bài; nó chỉ kiểm một ý mà thân bài chưa dạy trực tiếp.",
+    "bang_chung": "lib/lessons-data/khong-dua-chung-tu-that-vao-cong-cu-ai-ben-ngoai.json: không khối nào trong sections nhắc 'báo' hay 'người phụ trách bảo mật'. keyTakeaways[4] = 'Lỡ dán thì báo sớm; đừng trông vào câu lệnh hãy quên'. scenario.bad_paste: 'phải báo cáo và giải trình'. components/LessonPageClient.tsx:384, mục 'Học sâu hơn': 'mọi khối phụ của bài, gập sẵn'. Dòng 446 chỉ lấy keyTakeaways.slice(0, 3)."
+  },
+  {
+    "slug": "ke-hoach-cai-tien-mot-quy-trinh-mua-hang-nho",
+    "where": "quiz[4].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi về PHẠM VI thử trong hai tuần, không hỏi thiết kế thí nghiệm nào cho suy luận nhân quả tốt nhất. Thân bài nói rõ phạm vi cần nhỏ: 'thử trên một nhóm nhỏ', comparison viết 'Nhiều người phải đổi thói quen cùng lúc', list ghi 'Thử một thay đổi trên một nhóm nhỏ'. Chia ngẫu nhiên một nửa số đề nghị của cả công ty thì đưa thay đổi chưa kiểm vào 50% luồng việc. Mọi người duyệt và mọi người đề nghị đều phải làm song song hai cách, nên rủi ro khi hỏng là lớn, trái với nguyên tắc 'bắt đầu nhỏ rồi mở rộng dần'. Đây là chuẩn PDSA/Model for Improvement, nên lý do 'nhiều người phải đổi cách làm khi chưa biết có tốt không' là lý do đúng về chất, không chỉ là lý do vận hành. Ngẫu nhiên hoá đúng là cho đối chứng sạch hơn, nhưng thiết kế ấy vẫn ngẫu nhiên được trong một phạm vi nhỏ; phương án nhiễu này trộn 'ngẫu nhiên' với 'nửa toàn công ty', và cái sai nằm ở vế phạm vi. Một điểm yếu nhỏ có thật: explanation gọi phần giữ cách cũ là 'mốc đối chứng' mà không nói nhóm tự chọn có thể khác phần còn lại. Đó chỉ là chỗ diễn đạt lỏng, không đủ để phương án nhiễu thành đáp án đúng được.",
+    "bang_chung": "https://www.ihi.org/how-improve-model-improvement-testing-changes: IHI khuyên bắt đầu thử ở quy mô nhỏ nhất có thể (giảm số người, địa điểm, thời gian). https://safercare.vic.gov.au/sites/default/files/2024-10/20.%20PDSA%20Ramping.pdf: 'PDSA ramping', tăng quy mô và độ phức tạp dần dần. Trong bài: sections[6].right.text 'Nhiều người phải đổi thói quen cùng lúc'; keyTakeaways[3] 'Thử trong hai tuần trên một nhóm nhỏ, phần còn lại giữ cách cũ'."
+  }
+]

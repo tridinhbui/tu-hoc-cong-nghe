@@ -1,0 +1,102 @@
+{
+  "slug": "soat-ke-hoach-ai-viet-tim-buoc-thieu",
+  "id": 2043,
+  "unit": "L086-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].segments[1].text",
+      "quote": "Gửi thư mời tới toàn bộ khách trong danh sách.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ trung tâm gửi thư mời vào thứ ba rồi mới in thiệp vào thứ tư; nếu \"thiệp\" là thiệp mời thì đây chính là lỗi thứ tự mà kỹ thuật đọc ngược phải bắt, nhưng bài chỉ đánh dấu khâu duyệt và ngân sách. Chữ \"khách\" vừa là khách hàng duyệt thiệp vừa là khách mời, nên người học bấm vào đoạn này trong spotError sẽ bị coi là sai mà không hiểu vì sao.",
+      "nguon": null,
+      "de_xuat": "Nói rõ \"thiệp\" là gì (thiệp mời in hay thẻ tên tại sự kiện) và đổi thứ tự cho khớp, hoặc dùng \"khách hàng\" và \"khách mời\" tách bạch.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "AI không biết công việc nào cần có khách duyệt trong thực tế",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nói \"AI biết khâu duyệt là gì nhưng không biết dự án của bạn cần nó, vì bạn chưa nói\" — gần như chính là ý của phương án nhiễu; người hiểu bài có thể bảo vệ nó như một lý do bước bị thiếu. Câu hỏi phân biệt \"vì sao thiếu\" với \"vì sao bị che\" quá mỏng.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm rõ hơn (vd. \"AI cố ý rút gọn để kế hoạch dễ đọc hơn\") hoặc hỏi thẳng \"vì sao bạn không nhận ra bước thiếu khi đọc\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Bước này dài bao nhiêu chữ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, bị loại ngay khi đọc (AGENTS.md luật 4); cùng kiểu với quiz[2].options[2] \"Không bao giờ, vì AI luôn soát sai\" và quiz[2].options[3]. Câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật khi đọc ngược, vd. \"Bước này có ai được giao chưa\" (đúng việc nhưng hỏi sai câu) hoặc \"Bước nào làm sau bước này\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Đọc xong xuôi rồi, đọc ngược từ kết quả cuối.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại gần nguyên văn flow \"Bốn bước đọc ngược\" ở sections[4] và summary.formula, rồi đứng sát closing (hai khối liệt kê liền nhau, chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói giới hạn của kỹ thuật (đọc ngược bắt được điều kiện thiếu, không bắt được rủi ro hay việc song song bị quên).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao chỗ thiếu nằm im",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần lý giải nằm gọn trong một paragraph, còn trực giác (feynman) bị gập vào \"Học sâu hơn\". Bài không nói khi nào đọc ngược không đủ (bước thiếu không phải điều kiện tiên quyết, rủi ro, việc song song).",
+      "nguon": null,
+      "de_xuat": "Thêm heading thứ hai dạng mệnh đề, vd. \"Đọc ngược bắt điều kiện, không bắt rủi ro\", với một paragraph nêu giới hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thuật ngữ mới là điều kiện đầu vào: thứ phải có sẵn thì bước mới làm được.",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ dịch không kèm từ gốc (precondition / dependency) mà người học sẽ gặp trong công cụ quản lý dự án.",
+      "nguon": null,
+      "de_xuat": "Ghi \"điều kiện đầu vào (precondition, hay phụ thuộc - dependency)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Kế hoạch trôi chảy không có nghĩa là kế hoạch đủ.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng keyTakeaways[0] \"Văn trôi chảy không chứng minh kế hoạch đủ bước.\" và summary.keyIdea; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một ý mới, vd. về việc hỏi người ngoài đội có biết mình nằm trong kế hoạch không.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "AI tự đọc lại thường khen bản của mình. — khẳng định về xu hướng tự đánh giá của mô hình ngôn ngữ; cần nguồn hoặc nói mềm hơn"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một ví dụ duy nhất (buổi gặp khách, khâu duyệt thiệp) chạy xuyên suốt từ câu mở đầu, flow, aiLab tới scenario, và câu hỏi trung tâm \"điều gì phải có trước bước này\" được dạy rõ.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng ít heading và nhiều câu lặp giữa closing, keyTakeaways, summary và list cuối bài."
+}

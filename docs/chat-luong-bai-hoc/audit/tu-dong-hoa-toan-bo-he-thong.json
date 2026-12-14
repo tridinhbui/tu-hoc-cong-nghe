@@ -1,0 +1,159 @@
+{
+  "slug": "tu-dong-hoa-toan-bo-he-thong",
+  "id": 401,
+  "unit": "L037-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Chạy kiểm tra lúc commit, không phải lúc mở pull request",
+      "loai": "ky-thuat",
+      "vi_sao": "Lời khuyên loại bỏ kiểm tra ở pull request là quá đơn giản hoá dẫn tới làm sai: hook phía máy người viết không được chép theo khi clone, không áp cho cả đội và bỏ qua được bằng --no-verify; vì vậy thực hành chuẩn là chạy kiểm tra nhanh lúc commit VÀ chạy đủ bộ trên CI ở pull request. Các bài CI trong kho dạy đúng điều ngược lại.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Chạy kiểm tra nhanh ngay lúc commit, và chạy lại đủ bộ ở pull request trên máy sạch\", kèm một câu vì sao cần cả hai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Vì nó giúp bạn tránh được phần lớn lỗi phát sinh khi làm thủ công",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu này cũng đúng: chính lập luận của explanation (bước làm tay bị bỏ vào hôm vội) là một trường hợp của lỗi phát sinh khi làm thủ công. Explanation không nói vì sao phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm thật (ví dụ \"Vì máy chạy nhanh hơn người nên tiết kiệm thời gian\"), hoặc explanation phân biệt rõ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì lỗi chưa kịp trở thành một phần của thứ bạn coi là đã làm xong",
+      "loai": "quiz",
+      "vi_sao": "Lý do này không được dạy trong thân bài: list ở sections[4] chỉ nêu \"Chạy kiểm tra lúc commit\" mà không giải thích vì sao; ý \"trước khi lỗi thành thứ bạn coi là đã xong\" chỉ có ở keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giải thích vào paragraph sections[2] hoặc vào flow.steps[0].detail.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "ý chí là nguồn lực cạn kiệt được",
+      "loai": "nguon",
+      "vi_sao": "Bài khẳng định như sự thật (lặp lại ở closing: \"Kỷ luật là nguồn lực cạn kiệt được\") một mô hình tâm lý học (ego depletion) mà các thử nghiệm lặp lại nhiều phòng thí nghiệm đã không tái tạo được. Lập luận của bài không cần mô hình này: chỉ cần nói việc làm tay bị bỏ vào hôm vội.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành quan sát hành vi (\"hôm vội là hôm quy tắc bị bỏ\") thay vì một khẳng định khoa học.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[0].detail",
+      "quote": "Bạn lưu thay đổi. Từ lúc này không còn gì cần nhớ làm tay, kiểm tra chạy ngay lúc commit chứ không đợi pull request.",
+      "loai": "ky-thuat",
+      "vi_sao": "Flow tên \"Một lần commit đi qua quy trình tự chạy\" dẫn một commit qua tới \"Triển khai\", gộp hook cục bộ với pipeline CI/CD. Chính application nói đúng hơn (\"dựng và triển khai khi nhánh chính đổi\"), và bài viet-pipeline-dau-tien dạy deploy chỉ chạy trên main.",
+      "nguon": null,
+      "de_xuat": "Tách flow thành hai tầng: hook lúc commit (định dạng, kiểm thử nhanh) và pipeline khi gộp vào nhánh chính (dựng, triển khai).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "còn người thứ hai thì không có gì để bỏ",
+      "loai": "ky-thuat",
+      "vi_sao": "Hook của git bỏ qua được bằng git commit --no-verify / git push --no-verify, và lúc nửa đêm vá gấp chính là lúc người ta làm vậy. Ví dụ hứa một bảo đảm mà hook không có; đây cũng là lý do cần kiểm tra lại trên CI.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: hook có thể bị bỏ qua, nên bước chặn thật nằm ở CI và luật bảo vệ nhánh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Đặt hook chạy tự động trước khi đẩy, và để nó chặn",
+      "loai": "su-pham",
+      "vi_sao": "Bài xoay quanh việc đặt hook nhưng không chỉ cho người học hook nằm ở đâu, tên gì (pre-commit hay pre-push) hay một dòng cấu hình nào; explanation, realWorldExample, practicePrompt nói \"trước khi đẩy\" còn keyTakeaways và list nói \"lúc commit\" mà không phân biệt hai loại.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code bash ngắn tạo .git/hooks/pre-push gọi bộ kiểm thử, caption nói khác biệt giữa pre-commit và pre-push.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "chất lượng giờ là phần cố định còn phạm vi là phần điều chỉnh",
+      "loai": "bien-tap",
+      "vi_sao": "Câu \"chất lượng là phần cố định, phạm vi là phần điều chỉnh\" lặp ở paragraph, flow.steps[3].detail, scenario ket_tot và quiz[0].explanation mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ở paragraph, viết lại các chỗ sau thành hệ quả cụ thể (ví dụ cắt tính năng thay vì bỏ kiểm thử).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Thứ tự đúng của một quy trình tự động là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise python nhưng không câu quiz nào đọc mã, dự đoán đầu ra hay tìm lỗi; năm câu đều là câu khái niệm.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu đọc mã: đoạn vòng lặp không có break in ra mấy dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "thực hiện hai trăm lần trong mười năm tới",
+      "loai": "bien-tap",
+      "vi_sao": "Subtitle nói hai trăm lần trong mười năm, explanation nói \"Với một dự án mười năm, đó là hàng nghìn lần\" - hai con số lệch nhau một bậc.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng như mong đợi: starter chạy hết bốn bước và in \"Dừng ở: None\", không khớp expectedOutput."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng ba dòng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "ý chí là nguồn lực cạn kiệt được — mô hình cạn kiệt ý chí (ego depletion) có còn được coi là đứng vững sau các thử nghiệm lặp lại nhiều phòng thí nghiệm không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tich-hop-lien-tuc",
+      "noi_dung": "Bài kia dạy workflow chạy trên mọi pull request TRƯỚC khi gộp; bài này nói \"Chạy kiểm tra lúc commit, không phải lúc mở pull request\"."
+    },
+    {
+      "slug": "viet-pipeline-dau-tien",
+      "noi_dung": "Bài kia dạy chạy CI trên pull request để chặn và deploy chỉ trên main; flow bài này dẫn một commit thẳng tới triển khai."
+    },
+    {
+      "slug": "ci-la-gi-va-vi-sao-can-no",
+      "noi_dung": "Bài kia dạy mọi pull request phải qua cùng bộ kiểm tra trên máy sạch."
+    }
+  ],
+  "diem_manh": "Paragraph về \"phần dư là chỗ trống còn lại, và việc gấp lấp đầy nó\" giải thích được vì sao dọn dẹp cuối kỳ thất bại, và exercise dừng-ở-bước-hỏng-đầu-tiên gắn đúng với ý \"mỗi lần đỏ chỉ ra một chuyện\".",
+  "giong_van": "Giọng như người giải thích cho đồng nghiệp, câu gọn, nhưng một câu khẩu hiệu lặp ở bốn chỗ và bài nói về hook mà không cho thấy một hook thật."
+}

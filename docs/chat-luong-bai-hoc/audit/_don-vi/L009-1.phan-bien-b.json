@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "chi-so-hieu-nang-phan-anh-trai-nghiem",
+    "where": "openingOptions[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi hỏi 'nguyên nhân nào khả dĩ' (không phải 'chủ yếu' hay 'giải thích khoảng cách giữa hai đầu đo'). Trung bình che nhóm đuôi chậm đúng là một nguyên nhân khả dĩ khiến người dùng thấy chậm dù số máy chủ đẹp; bài do-luong-va-phan-vi trong chính repo dạy điều này ('trung bình giấu đúng phần đó'), và explanation của câu tự nhận 'Đo trung bình cũng là một vấn đề thật'. Explanation chỉ bác bằng phạm vi bài học, không bác bằng nội dung. Lỗi có thật nhưng hạ xuống Medium: đây là câu mở đầu hình thành (OpeningQuestionBlock, không ghi quiz_score), và phương án 0 rõ ràng là đáp án tốt nhất theo bài.",
+    "bang_chung": "lib/lessons-data/do-luong-va-phan-vi.json summary.keyIdea: 'Trải nghiệm tệ nhất mới là thứ quyết định danh tiếng, và trung bình giấu đúng phần đó.'; explanation của câu: 'Đo trung bình cũng là một vấn đề thật'; components/LessonPageClient.tsx dòng 294-300 render openingOptions qua OpeningQuestionBlock, tách khỏi quiz chấm điểm."
+  },
+  {
+    "slug": "ho-so-hieu-nang",
+    "where": "sections[2].right.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "'Gần như luôn là chờ đợi' là khái quát hoá quá mức. Trong hồ sơ hiệu năng (cProfile xếp theo cumtime), hàm cấp trên gọi ít lần luôn có tỷ trọng tích luỹ lớn mà không chờ gì, và một lời gọi tính toán nặng (sắp xếp mảng lớn) cũng ít lần mà đắt. Bài không phân biệt tottime/cumtime nên người học áp quy tắc này sẽ đi tìm I/O ở chỗ không có. Chính explanation mở đầu viết dè dặt hơn ('khả năng cao nhất'), mâu thuẫn với 'gần như luôn'; exercise mã hoá luôn quy tắc 'còn lại thì giảm chờ đợi'. Hạ từ High xuống Medium: chờ I/O đúng là nguyên nhân phổ biến trong ứng dụng web, lỗi là ở mức độ tuyệt đối của khẳng định và thiếu khái niệm tự thân/tích luỹ, không phải sai bản chất.",
+    "bang_chung": "Đã chạy python3 cProfile: main ncalls=1 cumtime 0.239 (100%); xu_ly ncalls=3 cumtime 0.239; sap_xep ncalls=3 cumtime 0.164 (~69%), list.sort ncalls=3 tottime 0.088 - thuần tính toán, không I/O. https://docs.python.org/3/library/profile.html phân biệt tottime và cumtime."
+  },
+  {
+    "slug": "ho-so-hieu-nang",
+    "where": "quiz[0].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi hồ sơ 'gợi ý điều gì' - tức chẩn đoán. Hồ sơ chỉ cho tỷ trọng và số lần gọi, không cho biết đối số có lặp lại hay không, nên nó không gợi ý bộ nhớ đệm; nhảy thẳng tới một biện pháp cụ thể khi chưa biết vì sao hàm bị gọi nhiều là đúng loại sai lầm bài muốn chặn (explanation: 'Câu hỏi đáng hỏi là vì sao nó được gọi nhiều tới vậy - thường là một vòng lặp lồng'). Bộ nhớ đệm cũng không giảm số lần gọi (lời gọi vẫn xảy ra, chỉ phần thân được bỏ qua) và vô dụng nếu đối số không lặp. Phương án 3 là nguyên văn bài dạy; phương án 0 là một nhiễu hợp lệ theo quy tắc 3 (lời giải vội), không phải đáp án đúng thứ hai.",
+    "bang_chung": "sections[2].left.text: 'Câu hỏi đúng là vì sao nó được gọi nhiều tới vậy - thường là một vòng lặp lồng.' - lặp lại nguyên ý của phương án đúng; hồ sơ (ncalls, tottime) không chứa thông tin về đối số."
+  },
+  {
+    "slug": "ho-so-hieu-nang",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo chính định nghĩa của bài (summary.keyIdea: 'danh sách hàm kèm tỷ trọng và số lần gọi'; thân bài chỉ nói về thời gian), hồ sơ hiệu năng là hồ sơ thời gian và không thay được việc đo bộ nhớ trong suốt quá trình chạy - nên phương án 0 cũng là một câu trả lời đúng cho 'không thay được phép đo nào'. Nếu hiểu 'hồ sơ hiệu năng' theo nghĩa rộng ngành (có cả memory profiling) thì phương án 0 sai, nhưng bài không hề dạy nghĩa rộng đó, nên người hiểu bài bảo vệ được phương án 0. Câu hỏi mơ hồ trong quiz có chấm điểm. Medium chứ không High: phương án 2 là keyTakeaway nguyên văn nên người học kỹ vẫn chọn đúng, nhưng người chọn 0 bị chấm sai với lập luận hợp lệ.",
+    "bang_chung": "https://docs.python.org/3/library/profile.html: cProfile báo 'how often and for how long various parts of the program executed' - không đo bộ nhớ; Python cần tracemalloc riêng (https://docs.python.org/3/library/tracemalloc.html). keyTakeaways[3] của bài chỉ nêu 'không thay được đo trải nghiệm tổng thể'."
+  }
+]

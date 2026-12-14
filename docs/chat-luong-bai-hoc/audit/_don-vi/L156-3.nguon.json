@@ -1,0 +1,21 @@
+{
+  "unit": "L156-3",
+  "claims": [
+    {
+      "slug": "ba-kieu-loi-ai-hay-tao-ra-sai-o-moc-sai-thu-tu-ham-khong-co-that",
+      "where": "quiz[3].explanation (câu 'Vì sao AI vẫn nói chắc chắn khi gọi một hàm không có thật?')",
+      "quote": "Nó không có ý lừa, thường cũng không tự chạy mã trên máy bạn",
+      "claim": "AI (trợ lý lập trình) thường không tự chạy mã trên máy người dùng.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://code.claude.com/docs/en/overview",
+          "trich": "reads your codebase, edits files, runs commands"
+        }
+      ],
+      "de_xuat": "Tách hai loại công cụ: 'Trợ lý dạng chat thường không chạy mã trên máy bạn; công cụ dạng agent thì có thể chạy lệnh và kiểm thử, nhưng chạy được không có nghĩa là đã đối chiếu đúng quy tắc của bạn.'",
+      "ghi_chu": "Đúng với trợ lý dạng chat, nhưng tới 2026-11 thì công cụ lập trình dạng agent (như Claude Code) chạy lệnh và kiểm thử ngay trên máy người dùng là chuyện bình thường. Tài liệu chính thức có ví dụ 'write tests ..., run them, and fix any failures'. Vì vậy câu khái quát 'thường không tự chạy mã' đã lỗi thời. Đây là chi tiết trong phần giải thích, không làm hỏng đáp án, nhưng nó gieo cho người học một hiểu lầm về an toàn: rằng agent sẽ không chạy lệnh trên máy họ. Chỉ mở được một nguồn chính thức (tài liệu Claude Code) vì lượt tìm kiếm của phiên đã hết, nên chưa đối chiếu với tài liệu của các công cụ agent khác."
+    }
+  ]
+}

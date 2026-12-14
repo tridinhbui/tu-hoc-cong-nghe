@@ -1,0 +1,119 @@
+{
+  "slug": "lich-va-cuoc-hen-tro-ly-goi-y-gio-hop",
+  "id": 2275,
+  "unit": "L109-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Lịch riêng tư thường hiện là 'bận' hoặc không hiện gì, nên kết quả 'rảnh' có thể sai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lập luận tự mâu thuẫn: nếu sự kiện riêng tư hiện là 'bận' thì trợ lý không thể báo 'rảnh'. Với lịch công ty thông dụng, sự kiện đánh dấu riêng tư thường vẫn chặn giờ (ẩn chi tiết, hiện 'bận'); rủi ro thật là việc riêng nằm ở lịch cá nhân không chia sẻ, hoặc được đặt 'hiện là rảnh'. Callout sections[7] cũng nói \"Lịch riêng tư ... thường không hiện với trợ lý\".",
+      "nguon": null,
+      "de_xuat": "Viết: \"Lịch riêng tư thường chỉ ẩn chi tiết và vẫn hiện 'bận'; giờ 'rảnh' có thể sai khi anh Long ghi việc riêng ở lịch cá nhân không chia sẻ.\" Sửa callout tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Giữ nguyên 9 giờ có thể rơi vào nửa đêm với người kia",
+      "loai": "quiz",
+      "vi_sao": "Lý do bác nhiễu này cũng áp vào đáp án: ghi cả hai múi giờ vào lời mời không làm 9 giờ thôi rơi vào nửa đêm. Việc đúng là quy đổi để kiểm khung giờ có hợp với người ở múi giờ khác không, rồi mới ghi; đáp án hiện tại chỉ dạy cách trình bày. Bài cũng không nói rằng ứng dụng lịch thường tự hiển thị giờ sự kiện theo múi giờ người nhận, còn giờ gõ trong nội dung lời mời thì không - nên nhiễu \"Cho rằng ứng dụng lịch tự quy đổi đúng\" chưa được giải thích vì sao sai.",
+      "nguon": null,
+      "de_xuat": "Đáp án: \"Quy đổi sang giờ của hai người, kiểm có trong giờ làm việc không, rồi ghi cả hai múi giờ\"; thêm một câu trong thân bài phân biệt giờ của sự kiện (ứng dụng tự quy đổi) và giờ gõ trong chữ (không quy đổi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Viết ba dòng: mục đích, người bắt buộc, thời lượng.",
+      "loai": "su-pham",
+      "vi_sao": "List cuối bài chép lại năm bước của flow sections[4] thành bốn bước, rồi đứng sát closing - hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1); cùng ý còn lặp ở diagram, summary.formula, summary.action và keyTakeaways[0].",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một đoạn nói điều flow chưa nói (vd. khi nào nên dùng phiếu chọn giờ thay vì một lời mời).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].parts[1].options[1].text",
+      "quote": "Thời lượng 60 phút, cần ít nhất 15 phút buffer với lịch trước đó.",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi requires đạt; người chọn đúng người dự và thời lượng 60 phút nhưng chọn \"tự gửi luôn\" sẽ nhận phản hồi \"Trợ lý tự chọn 30 phút vì chưa được nói thời lượng\" - trái với điều họ vừa chọn.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi cho tổ hợp who+len, hoặc viết lại phản hồi responses[1] không nhắc thời lượng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Khoảng cách giữa 'giờ trống' và 'giờ hợp'",
+      "loai": "su-pham",
+      "vi_sao": "Heading tốt nhưng là heading duy nhất, theo sau chỉ một đoạn ba câu; cơ chế trợ lý tìm giờ (đọc free/busy theo quyền chia sẻ, không biết vai trò, không biết giờ làm việc ở chi nhánh) chỉ được nêu, không giải thích từng bước.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading và đoạn về múi giờ/giờ làm việc và một đoạn về quyền xem lịch (free/busy so với chi tiết).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Gửi cả ba khung giờ cho tất cả để mọi người tự bỏ phiếu",
+      "loai": "quiz",
+      "vi_sao": "Cho mọi người chọn giữa vài khung giờ là cách xếp họp phổ biến và hợp lý; lời giải bảo nó \"làm mọi người rối\" mà không lý giải, trong khi chính flow khuyên xin hai đến ba khung giờ. Nhiễu này không sai vì nó tệ, mà vì nó không trả lời câu \"tự làm bước nào\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu sai thật, vd. \"Kiểm xem lời mời đã có đủ tên phòng và tiêu đề chưa\", hoặc nói rõ vì sao bỏ phiếu không thay được việc kiểm người bắt buộc.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Trợ lý biết rõ hơn bạn cần bao lâu nên nên giữ theo nó",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp chữ \"nên nên\"; đồng thời là nhiễu vô lý. Tương tự quiz[0] \"Tên phòng họp và màu sắc lời mời cho đẹp mắt\" và quiz[4] \"Vì lời mời chưa đọc thì ứng dụng lịch không cho phép bấm gửi\".",
+      "nguon": null,
+      "de_xuat": "Sửa chữ và thay bằng sai lầm thật (vd. rút còn 30 phút rồi hẹn họp tiếp).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[1]",
+      "quote": "Bài sau: dựng biểu mẫu và mẫu văn bản dùng lại nhiều lần.",
+      "loai": "su-pham",
+      "vi_sao": "Nối bài sau chỉ bằng câu báo trước, không bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Nối bằng ý: lời mời họp lặp lại hằng tuần chính là loại văn bản nên dựng thành mẫu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] aiLab.responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Ba khung giờ có độ lệch nhất quán 7 giờ (14:00/07:00, 15:00/08:00, 10:00/03:00); khung 03:00 được đánh dấu không khuyến khích."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Lịch riêng tư, lịch người ngoài công ty và ghi chú 'đang nghỉ' thường không hiện với trợ lý. — Với Google Calendar/Outlook hiện nay, sự kiện riêng tư có vẫn hiện 'bận' trong free/busy mà trợ lý AI của ứng dụng đọc được không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh \"giờ trống khác giờ hợp\" và người bạn đặt bàn hộ nói trúng giới hạn của trợ lý; aiLab cho kết quả có hai múi giờ cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, thuật ngữ giữ gọn; nhưng thân bài mỏng và cùng dàn bước bị nhắc lại ở flow, list, diagram và summary."
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "cau-hoi-lua-chon-de-bang-khong-lan-lon",
+  "id": 2441,
+  "unit": "L126-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].segments[1].text",
+      "quote": "Cả ba cách viết 'Hà Nội', 'HN', 'ha noi' nhiều khả năng cùng chỉ Hà Nội, cộng lại là 10 người.",
+      "loai": "dap-an",
+      "vi_sao": "Đoạn này không được đánh dấu lỗi, nhưng chính khối đó (segments[3].error) nói \"'HN' chưa rõ chỉ nơi nào; chỉ người điền mới biết\", và scenario bad_guess phạt đúng việc 'Đoán là Hà Nội vì đó là nghĩa phổ biến nhất'. Người học áp đúng luật của bài và bấm đoạn này sẽ bị chấm sai: một nhiễu cũng đúng trong spotError.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi đoạn thành 'Hà Nội và ha noi là 7 người; 3 dòng HN cần hỏi lại', hoặc đánh dấu đoạn hiện tại là lỗi với lý do gộp HN khi chưa hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[2].error",
+      "quote": "4 là con số AI tự nghĩ ra để khớp với 12 dòng",
+      "loai": "ky-thuat",
+      "vi_sao": "Bản tóm tắt nói 10 người Hà Nội và 4 người Đà Nẵng: 10 + 4 = 14, không khớp 12. Lời giải thích nói sai lý do của lỗi; chính phép cộng này là cách bắt lỗi mà bài sau dạy.",
+      "nguon": null,
+      "de_xuat": "Sửa thành '4 là con số AI tự nghĩ ra; 10 + 4 = 14, không bằng 12 dòng của bảng. Phải so với bảng thật.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nó không biết nghĩa, nó chỉ so từng ký tự.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: COUNTIF, bảng tổng hợp của Excel và các hàm tra cứu phổ biến không phân biệt hoa thường, nên 'Ha Noi' và 'ha noi' được tính chung. Cái tách nhóm thật là dấu, viết tắt và khoảng trắng thừa. quiz[0].explanation lặp lại cùng khẳng định ('chỉ giống nhau nếu giống từng ký tự').",
+      "nguon": null,
+      "de_xuat": "Nói rõ: bảng không hiểu nghĩa, nên khác dấu, viết tắt hay thừa dấu cách là giá trị khác; hoa thường thì tuỳ hàm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Bạn nhìn số người chọn 'Khác' để biết danh sách còn thiếu mục nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với mục 'Khác' có ô gõ thêm (kiểu 'Other' của Google Forms), bảng ghi chữ người điền gõ vào cùng cột chứ không ghi 'Khác', nên cột lại có giá trị tự do và không đếm thẳng được số người chọn 'Khác'. Bài không báo trước điều này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: chữ gõ trong mục 'Khác' đi thẳng vào cột, nên lọc các giá trị không thuộc danh sách để đếm và gom lại.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_overwrite.text",
+      "quote": "lỡ đổi nhầm hai dòng 'HN' của người ở Hải Phòng thành 'Hà Nội'",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ mơ hồ được dựng gượng: Hải Phòng viết tắt là HP, người ở Hải Phòng gần như không ghi 'HN'. Cùng giả định ở bad_guess, quiz[4] và aiLab, nên bài học 'HN có thể hai nghĩa' dựa trên một trường hợp không thật.",
+      "nguon": null,
+      "de_xuat": "Dùng viết tắt mơ hồ có thật, vd. 'DN' (Đà Nẵng hay Đồng Nai), 'HCM' viết cho cả TP và tên khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao bảng không hiểu 'HN' là Hà Nội",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; các phần đổi câu hỏi, mục 'Khác', dọn dữ liệu cũ bằng cột mới không có heading dẫn; khối list ở sections[9] chép lại flow và đứng liền closing.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần mục 'Khác' và phần dọn dữ liệu cũ; bỏ list hoặc thay bằng đoạn nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Một mục 'Chọn đại' để ai cũng có sẵn đáp án mà không phải nghĩ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (luật 3), bị loại ngay; tương tự quiz[1].options[3] 'email chỉ có vài dạng phổ biến để chọn' và quiz[0].options[3] 'Bảng báo lỗi khi gặp chữ viết tắt'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Cho chọn nhiều mục để ai cũng tìm được nơi gần đúng' (nhầm hộp kiểm với chọn một).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Để ô gõ tự do rồi mới tính chuyện nhờ AI dọn, trong khi chặn từ đầu thì rẻ hơn nhiều.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'chặn từ đầu bằng danh sách' lặp ở whyItMatters, lead, sections[3], feynman.oneLiner, summary.keyIdea, keyTakeaways[1] và closing mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Dùng commonMistake cho sai lầm khác, vd. quên mục 'Khác' hoặc dùng danh sách cho câu cần chữ thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Bạn nhìn số người chọn 'Khác' để biết danh sách còn thiếu mục nào. — kiểm cách Google Forms/Microsoft Forms ghi câu trả lời 'Khác/Other' có ô gõ vào bảng ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tra-cuu-tra-ve-loi-hoac-ket-qua-sai-vi-ma-hang-la-khac",
+      "noi_dung": "Bài kia dạy các hàm tra cứu phổ biến thường không phân biệt hoa thường; bài này nói bảng 'chỉ so từng ký tự'."
+    },
+    {
+      "slug": "doc-bang-tra-loi-va-dem-nhanh-theo-nhom",
+      "noi_dung": "Bài này coi gộp 'HN' vào Hà Nội khi chưa hỏi là sai; bài tập của bài 3 tự đổi 'HN' và 'DN' bằng bảng viết tắt mà không nhắc điều đó."
+    }
+  ],
+  "diem_manh": "Ví dụ 'fb/Facebook/Face' và bài soát tóm tắt AI gắn chặt với việc người học sẽ gặp, có quy tắc dọn bằng cột mới giữ cột gốc.",
+  "giong_van": "Ngắn, tự nhiên, dễ đọc; nhưng dàn bài theo khuôn mẫu một heading và lặp cùng một ý ở nhiều trường."
+}

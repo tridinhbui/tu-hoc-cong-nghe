@@ -1,0 +1,181 @@
+{
+  "slug": "bo-cuc-bo-nho-va-chi-phi-truy-cap",
+  "id": 1472,
+  "unit": "L063-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].text",
+      "quote": "mỗi khối đọc về chứa mười tám trường vô ích",
+      "loai": "ky-thuat",
+      "vi_sao": "Với chính số liệu của bài tập trong bài (khối 64 byte, trường 8 byte) một khối chỉ chứa 8 trường, không thể chứa 18 trường vô ích; đọc 2 trong 20 trường dùng 16/64 byte = 25%, và lời giải bài tập in đúng 'hữu ích 25.0%'. Thân bài, practicePrompt.explanation ('từ một phần mười lên gần như trọn vẹn'), scenario nút 'giu' ('chỉ dùng khoảng một phần mười') và application.secondary đều tính tỷ lệ hữu ích theo số trường của cả đối tượng thay vì theo khối, nên mâu thuẫn với bài tập ngay trong bài và dạy sai đại lượng cần đo.",
+      "nguon": null,
+      "de_xuat": "Viết lại theo khối: tỷ lệ hữu ích = byte vòng lặp dùng trong một khối / 64; nêu rằng với đối tượng 160 byte mỗi đối tượng kéo về một khối và chỉ 16/64 byte được dùng. Sửa đồng bộ practicePrompt.explanation, scenario.nodes.giu.text và application.secondary.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "ba lựa chọn kia đều đúng và đều nhỏ hơn hiệu ứng này nhiều lần",
+      "loai": "dap-an",
+      "vi_sao": "Câu mở đầu hỏi 'Vì sao duyệt một mảng nhanh hơn nhiều' mà không giới hạn 'chủ yếu/quan trọng nhất', nên lời giải tự nhận ba nhiễu đều đúng biến chúng thành nhiễu cũng đúng. Riêng openingOptions[2] (đi theo con trỏ) chạm đúng một nguyên nhân lớn: mỗi lượt đọc nút phụ thuộc địa chỉ từ lượt trước nên không nạp song song hay nạp trước được - không phải 'nhỏ hơn nhiều lần'.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn 'chủ yếu' vào câu hỏi và viết lại các nhiễu thành sai lầm thật (vd. 'vì mảng được hệ điều hành ghim trong RAM'), hoặc bỏ câu tự nhận ba nhiễu đều đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều là yếu tố thật và đều nhỏ.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao chênh lệch giữa trúng và trượt bộ nhớ đệm lại lớn tới vậy?' không giới hạn, nên ba nhiễu được lời giải xác nhận là yếu tố thật đều là đáp án đúng; người hiểu bài bảo vệ được 'băng thông bộ nhớ chính thấp hơn nhiều'.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'yếu tố nào lớn nhất' hoặc thay nhiễu bằng nhận định sai thật (vd. 'vì bộ nhớ đệm dùng mạch nhanh hơn nên tính toán ở đó nhanh hơn').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "cũng là một yếu tố thật và bộ xử lý hiện đại dự đoán được cả bước nhảy đều",
+      "loai": "quiz",
+      "vi_sao": "Lời giải vừa nói nhiễu 'bộ xử lý không dự đoán được' là yếu tố thật vừa nói bộ xử lý dự đoán được bước nhảy đều - tự mâu thuẫn. Ngoài ra quiz[3].options[2] (tăng số trang bộ nhớ phải chạm) là nguyên nhân thật khi bước nhảy từ cỡ một trang trở lên (trượt TLB), nên câu có hơn một đáp án bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải: bộ nạp trước nhận ra bước nhảy đều nên đó không phải nguyên nhân; thay nhiễu về trang bằng một sai lầm không đúng ở bước nhảy lớn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].series[0].expr",
+      "quote": "100*min(used,x)/x",
+      "loai": "ky-thuat",
+      "vi_sao": "Biểu đồ đặt nhãn 'Tỷ lệ hữu ích của khối đọc (%)' nhưng công thức là tỷ lệ trường của cả đối tượng; với 20 trường và 2 trường dùng nó vẽ 10%, trong khi bài tập ngay trước tính 25% cho cùng tình huống. Hình minh hoạ không cho thấy đúng cơ chế khối.",
+      "nguon": null,
+      "de_xuat": "Vẽ theo khối: min(100, 100*used*8/64) khi đối tượng lớn hơn một khối, hoặc đổi nhãn trục thành 'tỷ lệ trường được dùng' và nói rõ đó không phải tỷ lệ trên khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "chỉ nghĩ tới bố cục khi đường nóng duyệt lượng dữ liệu LỚN HƠN NHIỀU so với bộ nhớ đệm",
+      "loai": "su-pham",
+      "vi_sao": "quiz[4] hỏi 'Khi nào nên nghĩ tới bố cục bộ nhớ?' nhưng ý này chỉ có trong closing, thân bài không giải thích vì sao dữ liệu vừa bộ nhớ đệm thì bố cục không quan trọng.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài (trước closing) giải thích giới hạn này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].text",
+      "quote": "Hoán đổi hai ô nhớ: vì sao cần chỗ nháp",
+      "loai": "su-pham",
+      "vi_sao": "Khối machine dạy hoán đổi giá trị qua thanh ghi, không liên quan tới khối bộ nhớ đệm, bố cục hay tỷ lệ hữu ích - chen giữa mạch bài và closing.",
+      "nguon": null,
+      "de_xuat": "Thay bằng khối thực hành cùng vị trí về bố cục (vd. đếm khối kéo về khi duyệt theo bước nhảy), giữ nguyên số khối trước nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Mỗi lượt đọc mang về một khối vài chục byte.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không giải thích tầng bộ nhớ đệm, nạp trước (prefetch), vì sao đi theo con trỏ tạo chuỗi phụ thuộc không chồng được; bài rất ngắn (một callout, một comparison, hai paragraph).",
+      "nguon": null,
+      "de_xuat": "Thêm hai paragraph nối nhau: khối 64 byte và bộ nạp trước; chuỗi phụ thuộc của danh sách liên kết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Chênh lệch giữa một truy cập trúng bộ nhớ đệm và một truy cập phải ra bộ nhớ chính là hàng trăm lần",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ phổ biến bị dịch mà không kèm gốc: 'bộ nhớ đệm' (cache), 'khối' (cache line), 'đường nóng' (hot path), 'gom theo trường' (struct of arrays). Người học không tra được tài liệu. whyItMatters cũng chép nguyên văn lead.",
+      "nguon": null,
+      "de_xuat": "Kèm thuật ngữ gốc ở lần đầu; viết lại whyItMatters để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì nó chỉ đơn thuần hiệu quả từng khi dữ liệu được sắp xếp ngay trước theo một thứ tự nhất định",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tiếng Việt lủng củng do độn chữ cho đủ độ dài ('chỉ đơn thuần hiệu quả từng khi'); tương tự quiz[3].options[2] 'khiến cho tăng lên số lượng trang'.",
+      "nguon": null,
+      "de_xuat": "Viết lại tự nhiên, độ dài lấy từ nội dung sai lầm chứ không từ chữ độn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ tư không giúp gì",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Sắp xếp lại mảng không giúp gì'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao truy cập theo bước nhảy lớn lại chậm?",
+      "loai": "quiz",
+      "vi_sao": "Bài có bài tập Python nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đọc mã: cho đoạn tính số khối và hỏi in ra gì.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Mảng theo trường: 2000 khối, hữu ích 12.5%' - trượt đúng như yêu cầu."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput (1000 khối 25.0%, 250 khối 100.0%)."
+    },
+    {
+      "where": "sections[12] machine.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy bằng runCpu của lib/lesson-blocks/machine.js: bộ nhớ [3,3], cpuGoalMet false - trượt đúng."
+    },
+    {
+      "where": "sections[12] machine.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Bộ nhớ [9,3], cpuGoalMet true."
+    },
+    {
+      "where": "sections[9] chart",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức hữu hạn ở cả hai đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập đếm khối có starter trượt rõ và lời giải phụ thuộc vào việc hiểu các phần tử cùng trường nằm liền nhau.",
+  "giong_van": "Câu ngắn, rõ, nhưng heading là nhãn, thuật ngữ cache bị dịch không kèm gốc và lead lặp nguyên văn whyItMatters."
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "case-ba-dieu-nan-khi-hoc-lap-trinh",
+  "id": 1030,
+  "unit": "L041-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Không biết học tới đâu là đủ: không có đích vì đích thật là làm được việc, không phải học hết.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa \"Ba điều\", nhưng chỉ điều thứ nhất có cơ chế (mất vòng phản hồi, thiếu kỹ năng chia nhỏ). Điều thứ hai và thứ ba chỉ có một dòng trong list và một hàng feynman (nằm trong mục gập); không có đoạn giải thích vì sao chúng xảy ra hay làm gì cụ thể.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list giải thích cơ chế của điều 2 (thiên lệch chỉ thấy kết quả) và điều 3 (không có tiêu chí hoàn thành), mỗi điều kèm một việc nhỏ đo được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Học thêm khái niệm mới khi đang tắc thường làm mọi thứ tệ hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mạnh hơn thân bài: sections[3] chỉ nói học thêm cho cảm giác tiến bộ nhưng \"vẫn y như cũ\", quiz[3] nói \"không giúp\". \"Tệ hơn\" là khẳng định không được dạy hay chứng minh.",
+      "nguon": null,
+      "de_xuat": "Viết \"thường không giúp, vì nó lấp một khoảng trống không tồn tại\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Họ bỏ ở tháng thứ ba, khi đã hiểu khá nhiều mà vẫn chưa tự làm ra được thứ gì",
+      "loai": "nguon",
+      "vi_sao": "Con số cụ thể \"tháng thứ ba\" nêu như sự thật mà không có nguồn; câu mở đầu và quiz cũng chấm điểm nhận định \"giai đoạn giữa nản nhất\" như một sự kiện.",
+      "nguon": null,
+      "de_xuat": "Nói là quan sát phổ biến (\"nhiều người bỏ ở khoảng giữa, thường sau vài tháng\"), hoặc dẫn nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Hầu như ai cũng đi qua giai đoạn đọc hiểu mọi dòng mã người khác viết nhưng không tự viết được từ trang trắng.",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ cụ thể (company là \"Khoảng giữa của mọi người học\"), chỉ nhắc lại luận điểm thân bài; T3 dựa hoàn toàn vào aiLab.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ca cụ thể: một người học với yêu cầu cụ thể (vd. công cụ đổi tên ảnh) và các bước họ chia ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Khoảng giữa không phải dấu hiệu bạn chọn sai nghề; nó là một chặng ai cũng đi qua.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần nguyên văn feynman.oneLiner (\"Khoảng giữa không phải dấu hiệu chọn sai nghề; nó là một chặng ai cũng đi qua\"); ý \"viết các bước ra giấy trước khi gõ\" lặp ở comparison, feynman, practicePrompt, quiz[4], application.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn mới, vd. dấu hiệu nào cho biết bạn đã qua khoảng giữa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ba điều làm người học nản, và nguyên nhân thật của chúng",
+      "loai": "bien-tap",
+      "vi_sao": "Chỉ hai heading; heading thứ hai đứng trước một list rồi aiLab, không có đoạn nối list với aiLab. Mạch từ chẩn đoán sang luyện tập nhảy bậc.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giữa list và aiLab nói vì sao bài thực hành tập trung vào điều thứ nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Người bỏ học lập trình hiếm khi bỏ ở tuần đầu.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không có trường whyItMatters, trong khi chuẩn hình dạng yêu cầu luôn có.",
+      "nguon": null,
+      "de_xuat": "Thêm whyItMatters một câu, không trùng lead.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] aiLab",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã chạy được; kiểm mỗi part có đúng một good, responses có nhánh mặc định."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "\"Họ bỏ ở tháng thứ ba\" - có số liệu nào về thời điểm người học lập trình bỏ cuộc không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt chẩn đoán sai (thiếu kiến thức) với chẩn đoán đúng (thiếu kỹ năng chia nhỏ) rõ ràng, và aiLab rèn đúng kỹ năng đó bằng một yêu cầu cụ thể có kết quả mong đợi từng bước.",
+  "giong_van": "Giọng ấm, câu ngắn tự nhiên, nói như người hướng dẫn; nhưng hai trong ba \"điều\" chỉ được nêu, không được giải thích."
+}

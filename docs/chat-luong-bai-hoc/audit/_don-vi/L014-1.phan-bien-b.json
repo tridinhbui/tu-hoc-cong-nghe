@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "bat-bien-khi-lap-lai-dieu-kien-bat-buoc",
+    "where": "sections[8].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Ghi 'đã gửi' trước rồi mới gửi là thứ tự 'nhiều nhất một lần': chết giữa lúc ghi và lúc gửi thì bản ghi nói đã gửi, lần giao lại bỏ qua, thư không bao giờ đi - một lỗi im lặng. Bài không nêu cái giá đó, lại gọi là 'cách duy nhất'. Hai bài kế tiếp trong cùng chặng nói ngược lại: khoa-chong-trung coi chính khe hở này là lỗi, còn mau-hop-thu-di chọn gửi trước rồi mới đánh dấu và nói rõ 'tin bị mất thì không ai phát hiện được'. Vi phạm quy tắc 5 (mâu thuẫn với bài bên cạnh). quiz[3].explanation lặp lại câu này nguyên văn.",
+    "bang_chung": "khoa-chong-trung sections[12].lines[0]: 'ghi khoá rồi chết thì thao tác không bao giờ được làm'. mau-hop-thu-di sections[10].steps[4].detail: 'Gửi xong mới đánh dấu ... chấp nhận gửi trùng ... còn tin bị mất thì không ai phát hiện được'. mau-hop-thu-di sections[8].right.text: 'tin nhắn MẤT thì không có cách nào phát hiện'."
+  },
+  {
+    "slug": "bat-bien-khi-lap-lai-dieu-kien-bat-buoc",
+    "where": "sections[11].nodes.recordfirst.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Thứ tự ghi trước rồi mới gửi chỉ bảo đảm KHÔNG QUÁ một email, không phải ĐÚNG một. Nút sendfirst lấy kịch bản 'chết ngay sau khi gửi' để chấm bad, nhưng nút recordfirst không xét kịch bản đối xứng là 'chết ngay sau khi ghi' (kết quả là không có email nào). Lời hứa 'mỗi khách chỉ nhận một email' vì vậy sai. Cũng cùng gốc với mục 1. Việc chấm sendfirst là bad, trong khi bài mau-hop-thu-di khuyên đúng hướng đó, làm người học rời đi với mô hình ngược với bài sau.",
+    "bang_chung": "Lập luận theo kịch bản: ghi 'đã gửi' OK -> tiến trình chết -> giao lại -> thấy bản ghi -> bỏ qua gửi => 0 email. mau-hop-thu-di sections[8].left/right chấp nhận gửi trùng để tránh mất tin."
+  },
+  {
+    "slug": "khoa-chong-trung",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "'Sinh ngẫu nhiên' không tự nó sinh khoá mới ở mỗi lần thử lại. Chỉ khi sinh LẠI ở mỗi lần thử thì mới ra khoá mới. Một khoá ngẫu nhiên sinh một lần ở bên gọi rồi dùng lại chính là cách mà Stripe và bản nháp IETF khuyên. Câu này gộp hai chuyện là sinh LÚC NÀO và sinh BẰNG GÌ. Hai ví dụ còn lại (bên nhận sinh, dấu thời gian lúc nhận) thì đúng là ra khoá mới ở mỗi lần thử, nên chỉ vế 'ngẫu nhiên' là sai.",
+    "bang_chung": "https://docs.stripe.com/api/idempotent_requests: 'we suggest using V4 UUIDs, or another random string with enough entropy'; https://datatracker.ietf.org/doc/draft-ietf-httpapi-idempotency-key-header/: 'RECOMMENDED that a UUID ... or a similar random identifier be used'"
+  },
+  {
+    "slug": "khoa-chong-trung",
+    "where": "quiz[3].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Khoá nên được sinh từ đâu?' không nói gì về việc sinh lại ở mỗi lần thử. Sinh từ bộ sinh ngẫu nhiên (UUID) là cách mà nguồn chính khuyên, nên người học làm theo Stripe hay IETF sẽ bị chấm sai. Còn explanation thì khẳng định sai rằng sinh ngẫu nhiên cho ra khoá khác ở mỗi lần thử. Hạ xuống Medium vì đáp án được chấm (sinh từ ý định) cũng là thực hành hợp lệ, và vế lý do trong phương án nhiễu ('để không bao giờ trùng') không nêu được điều cốt lõi là giữ nguyên khoá qua các lần thử. Câu này vẫn là câu có điểm và mơ hồ, nên cần sửa phương án nhiễu thành 'sinh khoá ngẫu nhiên mới ở mỗi lần gửi'.",
+    "bang_chung": "https://docs.stripe.com/api/idempotent_requests: 'we suggest using V4 UUIDs, or another random string'"
+  },
+  {
+    "slug": "khoa-chong-trung",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải tự nhận ba phương án nhiễu 'đều là vấn đề thật', trong khi câu hỏi 'Vấn đề gì?' không giới hạn ở 'quan trọng nhất'. Xét riêng thì phương án 1 đúng: khoá chỉ là dấu thời gian thì hai yêu cầu khác nhau trong cùng một mili giây sẽ trùng khoá. Phương án 3 cũng đúng: kho khoá tăng vì không khoá nào lặp. Chỉ là Medium vì practicePrompt là câu hình thành, không có điểm, và đáp án được chấm rõ ràng là vấn đề lớn nhất. Sửa câu hỏi thành 'Vấn đề nghiêm trọng nhất là gì?' hoặc viết lại các phương án nhiễu cho thật sự sai.",
+    "bang_chung": "Nguyên văn explanation: 'Ba lựa chọn kia đều là vấn đề thật nhưng nhỏ hơn nhiều.'"
+  },
+  {
+    "slug": "khoa-chong-trung",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Nội dung có dạy trước khi tới quiz. sections[12] (closing, nằm trong thân bài và đứng trước quiz) mở đầu bằng 'Và ghi khoá cùng với thực hiện thao tác trong CÙNG một giao dịch' rồi giải thích cả hai chiều của khe hở. Chữ 'Và' chính là chi tiết thứ hai mà heading sections[7] hứa. keyTakeaways[4] và nút replay của scenario cũng nhắc lại. Phần còn đúng của lời buộc nhỏ hơn nhiều: chi tiết thứ hai nằm cách xa heading của nó, và bài không nói rằng khi thao tác là lời gọi ra hệ thống ngoài thì không đặt chung giao dịch được. Đó là thiếu sót cấu trúc mức Low. Câu quiz trả lời được từ thân bài, và đáp án được chấm khớp nguyên văn với closing.",
+    "bang_chung": "khoa-chong-trung sections[12].lines[0]: 'ghi khoá rồi chết thì thao tác không bao giờ được làm, làm rồi chết trước khi ghi khoá thì nó được làm hai lần'"
+  },
+  {
+    "slug": "mau-hop-thu-di",
+    "where": "sections[9].starter",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đã chạy. Chỉ cần đưa hang_doi.append(ma) lên trên khối 'if chet_sau_khi_ghi: raise Chet()', không động tới hop_thu_di, là in đúng expectedOutput. Vì điểm chết được đặt cố định trong mã, nên chỉ việc đổi thứ tự đã qua bài. Vi phạm quy tắc 2 về bài tập trong AGENTS.md ('Make the output depend on the work'). Không phải Critical vì lỗi này không chấm sai người làm đúng và không làm lệch điểm quiz. Lỗi ở đây là có thể qua bài mà không học được mẫu.",
+    "bang_chung": "python3 -I cheat.py (starter đã đổi thứ tự) in: 'đơn trong cơ sở dữ liệu: 3 / tin trong hàng đợi: 3 / đơn không có tin: 0'; diff với expectedOutput rỗng -> CHEAT_PASSES. Starter gốc in 'tin trong hàng đợi: 2 / đơn không có tin: 1'."
+  },
+  {
+    "slug": "mau-hop-thu-di",
+    "where": "quiz[4].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Explanation của câu này chỉ đưa ra hai tiêu chí: giữ được khả năng điều tra, và không để bảng hộp thư đi phình ra làm tiến trình quét chậm. Chuyển dòng đã gửi sang một bảng lưu trữ riêng thoả cả hai tiêu chí, nên phương án nhiễu này cũng là một câu trả lời đúng cho câu hỏi 'Nên xử lý thế nào'. Phương án 3 (xoá ngay) thì vẫn sai trong bối cảnh bài, vì bài dùng tiến trình quét chứ không dùng CDC, nên phần lời buộc về CDC không áp vào đây. Đây là câu có điểm, nhưng đáp án được chấm vẫn là cách mà thân bài dạy (sections[5].items[3]), nên để ở Medium.",
+    "bang_chung": "quiz[4].explanation: 'Xoá ngay thì mất khả năng điều tra ...; giữ vĩnh viễn thì bảng phình ra và tiến trình quét chậm dần.' Phương án chuyển sang bảng lưu trữ tránh được cả hai."
+  },
+  {
+    "slug": "khoa-chong-trung",
+    "where": "keyTakeaways[2]; liên quan: sections[3].text, sections[9].hints[0], sections[10].steps[0].detail, quiz[3] (phương án 'bộ sinh số ngẫu nhiên' bị chấm sai, và explanation của câu đó)",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "'không sinh ngẫu nhiên' mâu thuẫn với nguồn chính. Cả Stripe lẫn bản nháp IETF -09 đều khuyên dùng UUID hoặc chuỗi ngẫu nhiên, sinh một lần rồi dùng lại qua các lần thử. Điều đúng là khoá giữ nguyên cho một ý định, chứ không phải khoá không được ngẫu nhiên. sections[10].steps[0].detail tự mâu thuẫn ('sinh ở bên gọi và lưu lại' mà vẫn bảo ngẫu nhiên thì mỗi lần ra khoá khác). Phần phụ về mã phản hồi là đúng nhưng chỉ là thiếu sót nhỏ: IETF dùng 422 khi dùng lại khoá với payload khác và 409 khi yêu cầu gốc còn đang chạy, nên câu 'trả kết quả cũ, đừng báo lỗi' chỉ đúng khi yêu cầu đã xong và cùng tham số. Nút 'conflict' của scenario chấm bad cho '409 vì khoá đã tồn tại' với một yêu cầu đã xong, và điều đó khớp với bản nháp, không sai. Riêng phần ngẫu nhiên đáng mức High.",
+    "bang_chung": "https://docs.stripe.com/api/idempotent_requests: 'we suggest using V4 UUIDs, or another random string with enough entropy'; https://datatracker.ietf.org/doc/draft-ietf-httpapi-idempotency-key-header/ (rev -09, updated 2026-11-21): 'RECOMMENDED that a UUID ... or a similar random identifier be used'; same draft: 422 for different payload, 409 for in-flight."
+  }
+]

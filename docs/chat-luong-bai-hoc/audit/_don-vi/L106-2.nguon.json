@@ -1,0 +1,48 @@
+{
+  "unit": "L106-2",
+  "claims": [
+    {
+      "slug": "cua-so-ngu-canh-la-mot-cai-ban",
+      "where": "openingQuestion + openingOptions[0] (correctOption 0) + explanation",
+      "quote": "Bạn dán sáu báo cáo tháng liền nhau vào một cuộc trò chuyện rồi hỏi: tháng 1 khác tháng 6 ở đâu?",
+      "claim": "Sáu báo cáo tháng dán một lượt dễ vượt cửa sổ ngữ cảnh của công cụ chat, nên phần đầu bị bỏ sót.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://chatgpt.com/pricing", "trich": "Free 27K; Go/Plus 54K (Instant), 256K (Reasoning); Pro 128K / 400K"},
+        {"url": "https://support.google.com/gemini/answer/16275805", "trich": "Without an AI plan: 32k tokens ... AI Pro & AI Ultra: 1 million tokens"},
+        {"url": "https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans", "trich": "In chat, most current models have 1M or 500K tokens"}
+      ],
+      "de_xuat": "Giữ đáp án. Có thể thêm một câu vào explanation: sức chứa hiện dao động rất rộng, từ vài chục nghìn token (gói miễn phí, chế độ trả lời nhanh) tới cả triệu token (gói trả phí cao), nên cùng sáu báo cáo có thể vượt ở công cụ này mà vừa ở công cụ khác.",
+      "ghi_chu": "Tại 2026-11, cửa sổ ngữ cảnh trong app chat: ChatGPT Free 27K, Plus 54K (Instant)/256K (Reasoning), Pro 128K/400K; Gemini app 32K (không gói) tới 1M; Claude chat 500K-1M. Sáu báo cáo tháng vài chục trang có thể tới hàng chục nghìn token, nên vượt được ở gói miễn phí/chế độ nhanh nhưng thường vừa ở gói cao. Bài đã rào đúng ('dễ xảy ra nhất', caption biểu đồ 'Giới hạn thật thay đổi theo công cụ và theo thời gian'), nên không sai. Lưu ý: Claude khi vượt sẽ tự tóm tắt tin nhắn cũ thay vì cắt im lặng. Ngân sách WebSearch của lượt đã hết, các nguồn trên mở trực tiếp bằng WebFetch."
+    },
+    {
+      "slug": "cua-so-ngu-canh-la-mot-cai-ban",
+      "where": "sections[5].text (đoạn sau biểu đồ); liên quan explanation ('phần đầu bị cắt hoặc bị chú ý ít hơn')",
+      "quote": "Phần bị bỏ sót thường là đoạn đầu, đúng chỗ bạn hay đặt kết luận hoặc điều khoản quan trọng.",
+      "claim": "Khi tài liệu quá dài, phần bị bỏ sót thường là đoạn đầu.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2307.03172", "trich": "often highest when relevant information occurs at the beginning or end"},
+        {"url": "https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans", "trich": "summarizes earlier messages to make room for new content"}
+      ],
+      "de_xuat": "Viết lại: 'Khi cuộc trò chuyện vượt sức chứa, công cụ thường cắt hoặc tóm tắt phần cũ nhất, tức phần bạn dán đầu tiên; còn khi tài liệu vừa tầm nhưng rất dài, chi tiết nằm ở giữa là chỗ dễ bị bỏ qua nhất. Vì vậy hãy kiểm cả phần đầu lẫn phần giữa.' Trong explanation, bỏ vế 'phần đầu ... bị chú ý ít hơn' (nghiên cứu cho thấy phần đầu được dùng tốt, phần giữa mới kém).",
+      "ghi_chu": "Đúng một phần: khi tràn lịch sử hội thoại, phần cũ nhất (đầu) bị tóm tắt/cắt (Claude ghi rõ là tự tóm tắt tin nhắn cũ). Nhưng nói chung 'thường là đoạn đầu' trái với kết quả 'Lost in the Middle': trong tầm xem, mô hình dùng thông tin ở đầu và cuối tốt nhất, kém nhất ở giữa. Cách xử lý của ChatGPT/Gemini với một tệp/đoạn dán quá dài (từ chối, cắt, hay truy xuất) chưa xác minh được: trang File Uploads FAQ của OpenAI chỉ nêu giới hạn 2 triệu token mỗi tệp, không nói cơ chế. Không phải Critical vì lời khuyên hành động (chia nhỏ, kiểm chi tiết) vẫn đúng; chỉ mô hình tư duy về vị trí bị sót là lệch."
+    },
+    {
+      "slug": "cua-so-ngu-canh-la-mot-cai-ban",
+      "where": "quiz[4].explanation (cùng ý ở practicePrompt.explanation)",
+      "quote": "Nhờ nó nhớ tới hôm sau không hiệu quả nếu công cụ không có bộ nhớ giữa các cuộc.",
+      "claim": "Nhờ AI nhớ tài liệu tới hôm sau không hiệu quả nếu công cụ không có bộ nhớ giữa các cuộc trò chuyện.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "turning it on lets ChatGPT use relevant information from past conversations"},
+        {"url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context", "trich": "Memory is on by default for Free, Pro, Max, and Ultra plans"}
+      ],
+      "de_xuat": "Câu có điều kiện nên vẫn đúng, nhưng ở 2026-11 ChatGPT và Claude đều có bộ nhớ giữa các cuộc (tuỳ gói, vùng, cài đặt), nên lý do 'không có bộ nhớ' ít còn là lý do chính. Cân nhắc viết theo hướng của practicePrompt.explanation: 'phụ thuộc vào tính năng bộ nhớ mà bạn chưa kiểm tra, và bộ nhớ nếu có cũng không phải là nơi giữ đủ nội dung cả tập báo cáo'. Vế sau cần xác minh thêm trước khi đưa vào.",
+      "ghi_chu": "ChatGPT: Memory gồm saved memories và reference chat history; khả dụng 'can vary by plan, region, platform, and workspace settings'. Claude: memory bật mặc định cho Free/Pro/Max/Ultra, chat search cho gói trả phí; Team/Enterprise do quản trị quyết. Gemini app chưa xác minh (không mở được nguồn do hết ngân sách tìm kiếm). practicePrompt.explanation ('phụ thuộc vào tính năng bộ nhớ mà bạn chưa kiểm tra') chính xác hơn quiz[4]."
+    }
+  ]
+}

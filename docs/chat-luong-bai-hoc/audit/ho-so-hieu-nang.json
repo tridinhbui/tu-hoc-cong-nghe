@@ -1,0 +1,140 @@
+{
+  "slug": "ho-so-hieu-nang",
+  "id": 143,
+  "unit": "L009-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].right.text",
+      "quote": "Gần như luôn là chờ đợi: truy vấn, lời gọi mạng, đọc ghi tệp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới chẩn đoán sai: bài không phân biệt thời gian tự thân và thời gian tích luỹ (tottime/cumtime). Một hàm cấp trên gọi ít lần luôn chiếm tỷ trọng tích luỹ lớn mà không chờ gì — đã chạy cProfile: xu_ly gọi 3 lần, cumtime ~100%, tottime 0,004/0,020 s, không có I/O. Một lời gọi tính toán nặng (sắp xếp lớn, thuật toán bậc hai) cũng ít lần mà đắt. Diagram và exercise lặp lại quy tắc này.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn dạy self vs cumulative time và kiểm \"thời gian tự thân có lớn không\" trước khi kết luận chờ; đổi \"Gần như luôn\" thành \"Thường\", nêu khả năng tính toán nặng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Nên thêm bộ nhớ đệm cho kết quả trả về của hàm",
+      "loai": "quiz",
+      "vi_sao": "Memoization/bộ nhớ đệm là cách chuẩn để giảm số lần một hàm rẻ thực sự chạy khi nó được gọi lặp với cùng đối số — tức chính là một cách \"giảm số lần gọi\". Người hiểu bài bảo vệ được phương án này; explanation không bác nó. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Nên tối ưu từng dòng bên trong hàm vì nó chiếm tỷ trọng lớn nhất\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Đo mức sử dụng bộ nhớ trong suốt quá trình chạy",
+      "loai": "quiz",
+      "vi_sao": "Hồ sơ hiệu năng theo định nghĩa của bài chia THỜI GIAN theo từng hàm; nó cũng không thay được việc đo bộ nhớ (cần memory profiler riêng). Phương án nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành thứ hồ sơ thời gian thật sự thay được, ví dụ \"Đo hàm nào chiếm nhiều thời gian nhất trong thao tác\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Vì dữ liệu mẫu thường không có đủ các trường hợp biên hiếm gặp",
+      "loai": "quiz",
+      "vi_sao": "Phân bố lệch (khách có hàng chục nghìn đơn, khoá nóng) là nguyên nhân hiệu năng thật mà dữ liệu mẫu bỏ sót, và keyTakeaways tự nói \"hình dạng dữ liệu quyết định chỗ chậm\" — phương án này đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi thành nhiễu rõ sai, hoặc thêm vào explanation vì sao kích thước quan trọng hơn trường hợp biên ở đây.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Hồ sơ hiệu năng: thời gian đi đâu bên trong một thao tác",
+      "loai": "bien-tap",
+      "vi_sao": "\"Hồ sơ hiệu năng\" đứng một mình suốt bài, không lần nào kèm từ gốc profiler/profile; không nêu công cụ nào (cProfile, py-spy, tab Performance, flame graph) và không nói profiler lấy mẫu không cho số lần gọi chính xác — trong khi cả bài dựa vào cột số lần gọi.",
+      "nguon": null,
+      "de_xuat": "Ghi \"hồ sơ hiệu năng (profile, công cụ: profiler)\" ở lần đầu; thêm một khối code cho thấy đầu ra cProfile thật với ncalls/tottime/cumtime.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "Bài nói phải đo xem thời gian đi đâu thay vì đoán.",
+      "loai": "su-pham",
+      "vi_sao": "EXPLAIN QUERY PLAN cho biết kế hoạch chạy, không đo thời gian; giới thiệu nó như việc \"đo xem thời gian đi đâu\" làm lẫn hai khái niệm.",
+      "nguon": null,
+      "de_xuat": "Viết rõ: kế hoạch truy vấn giải thích VÌ SAO một truy vấn mà profile chỉ ra là chậm, không thay cho việc đo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao thời gian chờ khó nhìn thấy trong một số phép đo?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise đọc bảng hồ sơ nhưng không câu quiz nào bắt đọc một bảng hồ sơ hay dự đoán chẩn đoán từ số liệu; năm câu đều hỏi lại keyTakeaways (T5, chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm câu cho một bảng ba dòng ncalls/tổng ms trong rào mã và hỏi dòng nào nên giảm số lần gọi, dòng nào nên giảm chờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Truy vấn quét toàn bảng chạy trong một mili giây trên trăm dòng.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ở practicePrompt.explanation; \"chính xác về một tình huống không tồn tại\" lặp ở quiz[2].explanation; \"bảng theo dõi tài nguyên xanh\" lặp ở paragraph, quiz[1] và feynman; diagram chép lại comparison.",
+      "nguon": null,
+      "de_xuat": "Giữ ví dụ số ở callout, ở practicePrompt.explanation thêm góc khác (ví dụ chỉ số O(n) và cách tạo dữ liệu cỡ thật).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Trong phần lớn hồ sơ hiệu năng đầu tiên của một hệ thống",
+      "loai": "nguon",
+      "vi_sao": "Ví dụ thực tế là một khái quát không nguồn, không phải một hệ thống thật (T3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ca có thật hoặc ví dụ minh hoạ cụ thể có số liệu, ghi rõ là minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng như ý đồ: in tổng thời gian (480.000, 1900.000, 360.000) và luôn 'giam cho doi', không khớp expectedOutput."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -I: in đúng ba dòng expectedOutput (0.004 / 47.500 / 0.004). Phải sửa cả phép chia lẫn điều kiện, không qua bằng sửa vặt."
+    },
+    {
+      "where": "sections[8] sim",
+      "ket_qua": "khop",
+      "ghi_chu": "sqlite3 3.43: EXPLAIN QUERY PLAN cho 'SCAN orders' rồi sau CREATE INDEX cho 'SEARCH orders USING INDEX idx_orders_customer (customer_id=?)', khớp mission create-index-search trong lib/tools/sql/missions.ts."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Chi phí phụ thuộc quy mô là loại chỗ chậm phổ biến nhất — khẳng định thực nghiệm không nguồn, cần nguồn hoặc viết thành nhận định kinh nghiệm."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cặp \"số lần gọi × chi phí mỗi lần\" và phân biệt thời gian trôi qua với thời gian CPU được giải thích có cơ chế, có exercise và feynman bám đúng.",
+  "giong_van": "Câu ngắn, tự nhiên, feynman bếp nhà hàng dễ hiểu; nhưng thuật ngữ tự dịch \"hồ sơ hiệu năng\" không kèm từ gốc và nhiều câu lặp giữa các trường."
+}

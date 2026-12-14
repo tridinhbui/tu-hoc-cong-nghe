@@ -1,0 +1,125 @@
+{
+  "slug": "pull-request-va-code-review",
+  "id": 1307,
+  "unit": "L059-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].code",
+      "quote": "git commit -am \"Thêm trang liên hệ\"",
+      "loai": "ma",
+      "vi_sao": "commit -a chỉ đưa vào các tệp đã được theo dõi; một trang liên hệ mới là tệp chưa theo dõi nên lệnh dừng với 'nothing added to commit but untracked files present' (exit 1) - đã chạy trong kho tạm. Đoạn mã còn bỏ hẳn bước sửa giữa switch -c và commit.",
+      "nguon": null,
+      "de_xuat": "Thêm dòng '# ... tạo lien-he.html ...' rồi 'git add lien-he.html' và 'git commit -m', hoặc nói rõ trong caption rằng -a bỏ qua tệp mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Git thuần chỉ có merge.",
+      "loai": "ky-thuat",
+      "vi_sao": "Git có lệnh git request-pull ('Generates a summary of pending changes'), chính là nguồn gốc của tên gọi pull request theo quy trình gửi thư; nói Git 'chỉ có merge' quá đơn giản hoá và lặp lại ở quiz[0].explanation và keyTakeaways[0].",
+      "nguon": null,
+      "de_xuat": "Viết: Git có git request-pull để soạn thư đề nghị kéo, nhưng phần bàn luận theo dòng, phê duyệt và kiểm tra tự động là của GitHub/GitLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].caption",
+      "quote": "Từ nhánh tới pull request",
+      "loai": "ma",
+      "vi_sao": "Chuẩn mục 4: caption chỉ tả lại mã và không có đầu ra nào (push -u, gh pr create in ra URL pull request), người học không thấy mỗi lệnh trả về gì.",
+      "nguon": null,
+      "de_xuat": "Thêm đầu ra rút gọn của git push -u và gh pr create (dòng URL), caption nói vì sao đọc gh pr diff/checkout trước khi duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Pull request thực chất là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã bash nhưng không câu quiz nào đọc lệnh, dự đoán kết quả hay tìm lỗi (chuẩn mục 5.1); câu đầu là câu định nghĩa thuần.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu đọc đoạn lệnh, vd. 'gh pr checkout 42 dùng để làm gì trước khi bấm duyệt?' hoặc câu tìm lỗi commit -am với tệp mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Danh sách tệp và số dòng đã hiện sẵn ngay trên giao diện, viết lại là thừa.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu xuất hiện gần nguyên văn ở sections[7], quiz[1].explanation và keyTakeaways[1]; tương tự phân công 'máy lo phần có quy tắc máy móc' lặp ở sections[9], quiz[4].explanation và keyTakeaways[4]; '2000 dòng... chuyển từ hiểu sang lướt' lặp ở explanation, sections[4], quiz[2].explanation (chuẩn 2.3).",
+      "nguon": null,
+      "de_xuat": "Viết lại câu ở vị trí sau để thêm góc nhìn, vd. lời giải quiz nói ví dụ một mô tả tốt thay vì chép câu thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Pull request là tính năng do GitHub, GitLab và các dịch vụ tương tự dựng lên",
+      "loai": "ky-thuat",
+      "vi_sao": "GitLab gọi tính năng này là merge request; người học dùng GitLab sẽ không tìm thấy nút 'pull request'.",
+      "nguon": null,
+      "de_xuat": "Thêm '(GitLab gọi là merge request)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Viết phần mô tả",
+      "loai": "su-pham",
+      "vi_sao": "Hai heading 'Viết phần mô tả' và 'Nhận và cho góp ý' là nhãn, không phải mệnh đề (chuẩn 2.2); khối code từ nhánh tới pull request lại đặt sau phần góp ý nên mạch thao tác bị đảo.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. 'Mô tả nói ý định, vì giao diện đã nói phần còn lại'; đưa khối lệnh lên trước phần góp ý.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Quy trình chuẩn ở phần lớn nhóm",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là mô tả chung, không gắn với một dự án hay tình huống cụ thể nào, nên không thêm gì so với thân bài.",
+      "nguon": null,
+      "de_xuat": "Dùng một ví dụ cụ thể, vd. quy tắc bảo vệ nhánh yêu cầu một phê duyệt và kiểm tra xanh của một kho mã nguồn mở có tên.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11].code",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy phần git trong kho tạm với remote bare cục bộ: git switch -c, git push -u chạy đúng; git commit -am thất bại (exit 1) khi trang liên hệ là tệp mới chưa theo dõi."
+    },
+    {
+      "where": "sections[11].code gh",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "gh pr create --title/--body, gh pr diff 42, gh pr checkout 42 là cú pháp đúng của GitHub CLI; không chạy vì cần mạng và đăng nhập."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đây là hiệu ứng đã được quan sát nhiều lần trong thực tế: pull request càng lớn thì càng dễ được duyệt qua loa — cần dẫn nghiên cứu cụ thể (vd. khảo sát review mã của SmartBear/Cisco) để không là khẳng định không nguồn.",
+    "vượt quá vài trăm dòng thì họ không giữ nổi bức tranh tổng thể — ngưỡng vài trăm dòng lấy từ đâu?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Nghịch lý 'thay đổi càng lớn càng ít được soi' được giải thích bằng giới hạn trí nhớ làm việc và kéo xuyên qua câu mở đầu, scenario và biểu đồ có ghi rõ là minh hoạ.",
+  "giong_van": "Câu ngắn, giữ nguyên pull request, merge, resolve; giọng như đồng nghiệp giải thích, nhưng nhiều câu bị chép lại gần nguyên văn giữa thân bài, lời giải quiz và keyTakeaways."
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "mini-project-goi-onboarding-nguoi-moi",
+  "id": 2014,
+  "unit": "L083-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "22 ngày (= 30 − 7 − 1, trừ thêm một ngày)",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi 'Có bao nhiêu ngày giữa mốc đầu và mốc cuối?' mơ hồ: khoảng cách là 23 ngày, nhưng số ngày nằm giữa (ngày 8 tới ngày 29) đúng là 22 — đã đếm lại bằng python. Nhiễu này cũng đúng theo một cách đọc phổ biến, trong khi lời giải gọi nó là 'tính sai cách đếm khoảng'. Câu cũng không kiểm kỹ năng của bài.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Mốc cuối cách mốc đầu bao nhiêu ngày?', hoặc tốt hơn thay bằng câu soát gói: cho một lịch 30 ngày có mốc ngày 14 thiếu người phụ trách, hỏi cần sửa gì trước khi gửi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[1].text",
+      "quote": "(Đúng khuôn, nhưng AI tự điền tên chị Thu, anh Long, chị Vy mà bạn chưa hề đưa.)",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi này chỉ cần 'input' tốt, nên cũng hiện khi người học đã chọn 'ghi chờ xác nhận' ở 'gap' (chỉ sai 'format') — mâu thuẫn với lựa chọn của họ. Hơn nữa phương án 'input' tốt nói rõ đã đưa 'người phụ trách từng việc', nên câu 'tên ... mà bạn chưa hề đưa' không khớp với dữ kiện đã đưa.",
+      "nguon": null,
+      "de_xuat": "Tách phản hồi theo từng phần sai: requires ['input','gap'] → bảng đúng nhưng kèm mô tả dài dòng; requires ['input'] → AI điền tên cho các việc người dùng chưa gán người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Ngày 7, 14, 30: gặp người quản lý xem người mới ổn chưa và vướng ở đâu.",
+      "loai": "su-pham",
+      "vi_sao": "Bài hứa 'lịch 30 ngày' nhưng không cho thấy giữa các mốc có gì, mỗi mốc hỏi gì hay dựa vào tiêu chí nào; danh sách việc theo người phụ trách và checklist soát cũng chỉ được nêu tên, không có mẫu. Mini project không có sản phẩm mẫu hoàn chỉnh để người học làm theo.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối ví dụ (bảng ngắn) cho danh sách 8 việc–người–hạn và ba câu hỏi cho từng mốc 7/14/30, đặt sau flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Danh sách việc onboarding cần ghi tên người phụ trách vì lý do nào?",
+      "loai": "quiz",
+      "vi_sao": "Lặp gần nguyên câu quiz[2] của bài trước (soan-thu-chao-mung-va-lich-tuan-dau: 'Vì sao lịch tuần đầu nên có tên người phụ trách từng buổi?'), cùng đáp án và cùng kiểu nhiễu; nhiễu 'Vì AI cần tên người mới xếp được danh sách việc' bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng của mini project, ví dụ việc 'cấp tài khoản' ghi người phụ trách là 'phòng IT' chung chung thì rủi ro gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Gói onboarding tốt gồm những phần nào?",
+      "loai": "quiz",
+      "vi_sao": "Câu định nghĩa hỏi lại đúng cách chia ba phần do chính bài đặt ra; nhiễu 'Chỉ một thư chào mừng dài, mọi việc còn lại để người mới tự hỏi' và 'Bảng đánh giá năng lực...' không phải sai lầm thật. Cùng quiz[1], [3] làm bộ quiz nghiêng về nhớ lại.",
+      "nguon": null,
+      "de_xuat": "Giữ tối đa một câu định nghĩa; chuyển sang câu chẩn đoán (đưa một gói thiếu mốc kiểm tra hoặc thư còn tên người cũ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Bước 1 - Dựng thư chào mừng có chỗ trống, danh sách việc theo người, lịch 30 ngày có ba mốc.",
+      "loai": "bien-tap",
+      "vi_sao": "List lặp lại flow ở sections[4] và đứng liền closing (hai khối liệt kê không có đoạn nối); cả bài chỉ một heading, khung khối giống hệt bài trước.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nêu phần flow chưa nói (ai giữ gói, bao lâu soát lại); thêm heading mệnh đề trước comparison và trước scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Mỗi lần dùng, soát lại người phụ trách, giờ cố định và đường link.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'soát người phụ trách, giờ/ngày, link' xuất hiện ở feynman, flow, comparison, quiz[4], practicePrompt, summary và keyTakeaways (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ ý này ở flow và một trường tổng kết; các trường khác thêm góc nhìn mới (vì sao link và người phụ trách là phần hết hạn nhanh nhất).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Bài sau: bắt đầu phần đánh giá, số liệu và giữ người.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài liền sau (id 2015, Bài 16) là trả lời câu hỏi thường gặp về phép năm, giờ làm — không phải đánh giá, số liệu.",
+      "nguon": null,
+      "de_xuat": "Viết 'Bài sau: trả lời câu hỏi thường gặp của nhân viên từ đúng quy định công ty'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có khối mã; tính lại bằng python: 30−7=23, 30−7−1=22, 30−14=16 khớp chú thích; số ngày nằm giữa ngày 7 và 30 (không tính hai đầu) cũng là 22."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario chỉ ra đúng sai lầm tinh tế là sửa bản của người mới mà quên sửa gói mẫu, và comparison cho thấy cụ thể dấu vết người cũ ('gặp chị Vy ở phòng 305').",
+  "giong_van": "Dễ đọc và tự nhiên nhưng mỏng cho một mini project: một heading, khung khối sao chép bài trước, và một ý soát lại được nhắc ở bảy trường."
+}

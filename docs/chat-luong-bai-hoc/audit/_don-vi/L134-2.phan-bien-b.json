@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-ban-nhap-giay-cua-trang",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc toàn bộ bài (whyItMatters, explanation, 10 sections, diagram, realWorldExample, summary, application, practicePrompt): không chỗ nào giải thích VÌ SAO dựng từng phần (lỗi bắt sớm, lỗi đầu lan xuống, dựng lại phá phần đúng). Chỉ keyTakeaways[3] nêu chỉ dẫn 'dựng từng phần, không cả trang một lần' mà không có lý do; sec 8/sec 9/realWorldExample chỉ nhắc 'dựng phần đầu trang ở bài sau'. Chủ đề này đúng là nội dung của Bài 7 cùng chặng (slug dung-tung-phan-mot-khong-dung-ca-trang). Lời buộc có thật. Hạ xuống Medium: whyItMatters có nêu nguyên lý gần ('sửa một nét bút mất vài giây, sửa một trang đã dựng mất cả buổi' - sửa sớm thì rẻ), và ba phương án nhiễu đều là khẳng định tuyệt đối dễ loại ('AI không thể...', 'luôn rẻ hơn', 'chỉ dùng được cho phần đầu'), nên người học khó bị chấm sai oan; vấn đề là câu hỏi kiểm tra lý do chưa dạy (và dễ đoán) chứ không phải đáp án sai.",
+    "bang_chung": "lib/lessons-data/du-an-nho-ban-nhap-giay-cua-trang.json: sections[0..9] không chứa lý do dựng từng phần; keyTakeaways[3] = 'Dùng bản phác để nhờ AI dựng từng phần, không cả trang một lần.'; lib/lessons-data/dung-tung-phan-mot-khong-dung-ca-trang.json title = 'Chặng 56, Bài 7: Dựng từng phần một, xem kết quả rồi mới làm tiếp' (id 2526, bài này id 2524)."
+  }
+]

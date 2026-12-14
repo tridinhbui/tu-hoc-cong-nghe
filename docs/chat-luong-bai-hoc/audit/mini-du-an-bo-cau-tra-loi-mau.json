@@ -1,0 +1,127 @@
+{
+  "slug": "mini-du-an-bo-cau-tra-loi-mau",
+  "id": 2089,
+  "unit": "L090-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Xin lỗi, nhận sai sót đã rõ và hẹn kiểm lại hoá đơn với khách",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi khẳng định nhân viên đã tính sai, còn lời giải lại viết như thể chưa biết ('Nếu khách nói tính sai tiền… kiểm lại hoá đơn thật'). Khi sai sót đã rõ, nhiễu 'Hứa hoàn ngay số tiền chênh lệch' trở thành gần đúng: hoàn phần thu thừa là sửa sai chứ không phải 'đền bù' mà bài cấm; điểm sai duy nhất của nhiễu chỉ nằm ở cụm 'chưa cần xem lại hoá đơn'.",
+      "nguon": null,
+      "de_xuat": "Sửa thân câu hỏi thành 'Khách nhắn rằng quán tính sai tiền' để khớp lời giải, và để lời giải nói rõ vì sao hoàn tiền phải chờ đối chiếu hoá đơn (để biết đúng số chênh).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Mỗi mẫu giống hệt nhau về giọng để khách nào cũng nhận cùng một câu",
+      "loai": "quiz",
+      "vi_sao": "Nửa đầu của nhiễu ('giống hệt nhau về giọng') chính là mục tiêu bài đặt ra ở whyItMatters ('cả quán nói cùng một giọng'); chỉ nửa sau 'cùng một câu' là sai. Người hiểu bài dễ khựng lại vì phương án trộn một điều đúng với một điều sai.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thuần sai, ví dụ 'Mỗi mẫu viết kín từng chữ để nhân viên gửi nguyên văn cho mọi khách'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Một mẫu, một tình huống: đừng gộp nhiều chuyện vào một câu.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối comparison (sections[6]) mà không có paragraph nối, vi phạm luật hình dạng 1; cả thân bài chỉ có một paragraph, phần còn lại là chuỗi flow → list → comparison → callout.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa list và comparison nói mẫu nên tránh vi phạm đúng ba quy tắc nào trong list (hứa giảm 30%, biện hộ 'đông khách', không có chỗ trống).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: mỗi người một giọng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, nên đọc riêng các heading không ra dàn ý lập luận; các phần 'quy trình', 'mẫu tốt và mẫu xấu', 'khi nào không dùng mẫu' không có heading mệnh đề nào dẫn.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow ('Mẫu chỉ an toàn khi người có quyền quyết đã duyệt') và trước callout ('Có những phản hồi mẫu không được phép trả lời').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Hình dung một khung ảnh có chỗ trống ở giữa",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác 'khung ảnh' là phần giải thích duy nhất về vì sao mẫu có chỗ trống, nhưng nằm trong khối feynman nên bị đưa vào mục gập 'Học sâu hơn' ở cuối; phần lớn người học không thấy nó. Thân bài hiện chỉ nêu quy tắc (không hứa đền bù, có chỗ trống) mà ít giải thích cơ chế vì sao mẫu viết kín hay mẫu hứa trước gây hại.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh khung ảnh vào paragraph ở sections[3], và giải thích một hệ quả cụ thể: mẫu ghi sẵn ưu đãi biến một lời hứa thành cam kết lặp lại với mọi khách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Bộ mẫu là khung viết sẵn có chỗ trống, để nhân viên điền chi tiết thật rồi gửi.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện gần nguyên văn ở summary.keyIdea, feynman.oneLiner ('Bộ mẫu là khung có chỗ trống'), closing.lines[0] ('Mẫu có chỗ trống, chủ quán duyệt, nhân viên điền chi tiết thật') và keyTakeaways[1]; whyItMatters, sections[3] và realWorldExample cũng lặp cùng ý 'mỗi ca một giọng'.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ: tệp mẫu là tài liệu sống, sửa mỗi khi một mẫu phải chỉnh tay nhiều lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].parts[0].options[1].text",
+      "quote": "Viết mẫu cho mọi phản hồi của khách.",
+      "loai": "su-pham",
+      "vi_sao": "Mỗi phần của aiLab chỉ có hai lựa chọn, và lựa chọn sai lộ rõ (ngắn hẳn, chung chung hoặc tự nói 'Thêm ưu đãi'), nên bài thực hành qua được mà không cần cân nhắc; scenario cũng có lựa chọn đúng dễ đoán ('Cho ca tối dùng luôn để kịp giờ').",
+      "nguon": null,
+      "de_xuat": "Thêm một lựa chọn sai gần đúng ở mỗi phần, ví dụ chỗ trống [tên khách] nhưng thiếu [thời gian chờ], hoặc giới hạn 'không hứa đền bù' nhưng cho phép 'quán sẽ khắc phục ngay trong hôm nay'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "nhân viên phải báo chủ quán chứ không dùng mẫu thay",
+      "loai": "su-pham",
+      "vi_sao": "Bài trước (2088, khach-noi-bi-dau-bung-sau-bua-an) khuyên 'Soạn sẵn một mẫu tin nhắn trả lời cho tình huống này và đưa chủ quán duyệt' cho phản hồi sức khoẻ, còn bài này nói phản hồi sức khoẻ thì không dùng mẫu. Hai ý dung hoà được (mẫu riêng cho sức khoẻ chỉ để lắng nghe và báo cáo) nhưng bài không nói ra.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: không dùng năm mẫu thông thường cho chuyện sức khoẻ; nếu quán có mẫu riêng đã duyệt (như ở bài 9) thì mẫu đó chỉ để hỏi thêm và báo chủ quán.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "là phần mềm mỏng mà mẫu nào cũng nên có",
+      "loai": "bien-tap",
+      "vi_sao": "'Phần mềm mỏng' đọc thành 'software' trong tiếng Việt; ý tác giả có lẽ là 'phần mềm mỏng/nhẹ nhàng' của câu trả lời, nhưng cụm này tối nghĩa.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'là phần lịch sự cơ bản mà mẫu nào cũng nên có'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "khach-noi-bi-dau-bung-sau-bua-an",
+      "noi_dung": "Bài 2088 khuyên soạn sẵn một mẫu trả lời cho phản hồi sức khoẻ và đưa chủ quán duyệt; bài này (callout sections[7] và scenario) nói phản hồi sức khoẻ thì không dùng mẫu mà báo chủ quán."
+    }
+  ],
+  "diem_manh": "Gắn chặt với việc thật của chủ quán: comparison mẫu tốt/mẫu nên tránh cụ thể, aiLab cho thấy hệ quả của từng thiếu sót trong prompt, và scenario dạy ranh giới khi nào không được dùng mẫu.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng nói chuyện với chủ quán; nhưng thân bài chỉ một heading và nghiêng về liệt kê quy tắc, cùng một câu 'mẫu có chỗ trống' lặp ở bốn trường."
+}

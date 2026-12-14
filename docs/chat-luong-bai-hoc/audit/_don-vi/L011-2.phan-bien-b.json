@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "bon-chi-so-vang",
+    "where": "quiz[3].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài có dạy, và dạy cả lý do: sections[10] (closing) là một phần của bài mà người học đọc, câu đó nói rõ 'vì chúng mô tả quan hệ giữa yêu cầu vào và khả năng đáp ứng' rồi lấy ví dụ hàng đợi công việc, dịch vụ web và tác vụ theo lô. Thân bài cũng chuẩn bị sẵn cho ý này: bảng khái niệm định nghĩa lưu lượng là 'bao nhiêu yêu cầu đang tới', mức bão hoà là 'dư địa trước khi phần chật nhất cạn', và lấy chiều dài hàng đợi làm ví dụ. Hai định nghĩa đó chính là cặp 'yêu cầu vào / khả năng đáp ứng', không gắn với công nghệ nào. Lời buộc 'không giải thích vì sao' là sai. Cùng lắm chỉ chê được rằng ý tổng quát hoá dồn vào một câu ở phần kết, đó là chuyện văn phong chứ không làm người hiểu bài bị chấm sai. Các phương án nhiễu đều sai đúng nghĩa: bốn tín hiệu vàng là khuyến nghị trong sách SRE của Google chứ không phải chuẩn của ngành, và công cụ theo dõi không thu thập sẵn cả bốn.",
+    "bang_chung": "sections[10].lines[0]: 'vì chúng mô tả quan hệ giữa yêu cầu vào và khả năng đáp ứng - thứ mà một hàng đợi công việc, một dịch vụ web hay một tác vụ theo lô đều có'. Nguồn: https://sre.google/sre-book/monitoring-distributed-systems/ có câu 'If you can only measure four metrics of your user-facing system, focus on these four.' Đây là khuyến nghị, không phải chuẩn."
+  },
+  {
+    "slug": "canh-bao-cai-gi-va-khong-canh-bao-cai-gi",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải tự nhận options[3] 'cũng đúng và là lợi ích phụ thật'. Thân câu hỏi lại chỉ hỏi 'Vì sao...', không có chữ 'lý do chính' để phân biệt. options[1] (rút ngắn thời gian xử lý) cũng là lý do có tài liệu chính thống đỡ: sách SRE của Google ghi rằng soạn sẵn playbook giúp MTTR tốt lên khoảng 3 lần. Như vậy ít nhất hai phương án nhiễu là câu trả lời đúng cho câu hỏi như đang viết. Chưa tới High: phương án được chọn chép gần như nguyên văn câu trong sections[7], nên ai đã đọc bài vẫn dễ nhận ra đáp án. Dù vậy câu hỏi mơ hồ có thật, và chính lời giải thừa nhận điều đó.",
+    "bang_chung": "quiz[1].explanation: 'Lựa chọn “Vì việc viết hướng…” cũng đúng và là lợi ích phụ thật'. Nguồn: https://sre.google/sre-book/introduction/ có câu 'produces roughly a 3x improvement in MTTR as compared to the strategy of \"winging it.\"'"
+  },
+  {
+    "slug": "canh-bao-cai-gi-va-khong-canh-bao-cai-gi",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Điều gì xảy ra khi...' là câu hỏi mở, không đòi hậu quả nghiêm trọng nhất hay hậu quả đối với hệ thống. Lời giải viết thẳng 'Mất ngủ cũng là hậu quả thật và nghiêm trọng', tức options[0] đúng theo chính lời bài. options[2] (tốn thời gian xử lý cảnh báo vô ích) cũng là hậu quả hiển nhiên của nhiều cảnh báo không cần hành động. Chỉ options[1] (hệ thống thông báo quá tải) là sai thật. Đáp án được chọn khớp với điều sections[3] dạy, nên người đã đọc bài vẫn chọn được. Tuy vậy, theo đúng chữ của câu hỏi thì có hai đến ba đáp án đúng.",
+    "bang_chung": "quiz[2].explanation: 'Mất ngủ cũng là hậu quả thật và nghiêm trọng, nhưng nó ảnh hưởng tới người...'. Câu hỏi không có chữ 'chính' hay 'nguy hiểm nhất'."
+  },
+  {
+    "slug": "canh-bao-cai-gi-va-khong-canh-bao-cai-gi",
+    "where": "quiz[3].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "options[2] khác với cách sửa mà bài dạy. Bài nói phải XOÁ cảnh báo hoặc đổi nó thành 'việc có lịch' hay 'mục công việc', tức là thôi không còn là cảnh báo nữa. options[2] thì vẫn giữ nó là một cảnh báo, chỉ hạ mức ưu tiên để nó không đánh thức ai ban đêm, nên nó vẫn kêu mà vẫn không ai làm gì. Đây đúng là kiểu sai mà bài bác ở chỗ nâng ngưỡng: 'chỉ giảm tần suất chứ không giải quyết việc chúng không dẫn tới hành động - chúng vẫn chiếm chỗ'. Lý do đi kèm trong phương án ('để nó không đánh thức người trực ban đêm') chỉ xử lý phần làm phiền, không xử lý chuyện cảnh báo không dẫn tới hành động mà câu hỏi nêu ra. Bài canh-bao-va-truc-he-thong viết 'hạ xuống thành việc trong hàng đợi', nghĩa là biến cảnh báo thành việc, khớp với options[0] chứ không khớp với 'mức ưu tiên thấp hơn'. Thiếu sót thật duy nhất là lời giải không bác riêng phương án này, nên chỉ đáng mức Low.",
+    "bang_chung": "sections[10].steps[4]: 'xoá hoặc đổi thành việc có lịch. Đừng nâng ngưỡng, vì nó vẫn chiếm chỗ'. sections[2]: 'Nếu không thì đó không phải cảnh báo - nó là một mục công việc'. Bài canh-bao-va-truc-he-thong.application: 'hạ xuống thành việc trong hàng đợi'."
+  },
+  {
+    "slug": "trong-luc-co-su-co-vai-tro",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi 'Vì sao khôi phục trước khi hiểu nguyên nhân?' theo nghĩa tự nhiên là hỏi vì sao NÊN làm theo thứ tự đó. Lời giải tự nhận ba phương án nhiễu 'đều đúng' theo đúng nghĩa ấy, rồi chấm đúng một phương án trả lời câu khác (vì sao LÀM ĐƯỢC). Đó là sự phân biệt mà thân câu hỏi không hề nêu. options[1] còn khớp với lý do chính thống: sách SRE của Google viết 'Stopping the bleeding should be your first priority' vì người dùng không thể chờ trong lúc đội tìm nguyên nhân gốc. Kịch bản trong chính bài (sections[9]) cũng dạy đúng ý này: đọc nhật ký mất 40 phút trong khi quay lại bản trước chỉ mất 4 phút. Người hiểu bài và hiểu thực tiễn có lý do để chọn options[1] rồi bị chấm sai.",
+    "bang_chung": "quiz[0].explanation: 'Ba lựa chọn kia đều đúng nhưng chúng giải thích vì sao nên làm vậy, không giải thích vì sao làm được.' Nguồn: https://sre.google/sre-book/effective-troubleshooting/ có câu 'Stopping the bleeding should be your first priority'."
+  },
+  {
+    "slug": "trong-luc-co-su-co-vai-tro",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải viết 'Ba lý do kia đều là lợi ích thật của việc có người phát ngôn', trong khi câu hỏi không có chữ 'lớn nhất' hay 'chính'. Chính bài đã thừa nhận câu hỏi có nhiều đáp án đúng. options[1] và options[2] (diễn đạt thông tin cho người ngoài hiểu, kiểm soát thông tin để tránh hoang mang) đúng là chức năng thật của vai phát ngôn. Chưa tới High: đáp án được chọn là lý do mà sections[5] nêu nguyên văn và cũng là lý do tự nhiên nhất, nên người đã đọc bài vẫn chọn được. Lỗi nằm ở chỗ câu hỏi không giới hạn, cộng với lời giải tự xác nhận các phương án nhiễu là đúng.",
+    "bang_chung": "quiz[2].explanation: 'Ba lý do kia đều là lợi ích thật của việc có người phát ngôn, nhưng lợi ích lớn nhất là...'. Câu hỏi: 'Vì sao cần một người riêng nói chuyện với bên ngoài?' (không có chữ 'lớn nhất')."
+  }
+]

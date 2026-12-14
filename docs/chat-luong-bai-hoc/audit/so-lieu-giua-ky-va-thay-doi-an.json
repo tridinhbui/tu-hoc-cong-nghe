@@ -1,0 +1,150 @@
+{
+  "slug": "so-lieu-giua-ky-va-thay-doi-an",
+  "id": 1012,
+  "unit": "L039-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 48.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Tăng gấp đôi",
+      "loai": "dap-an",
+      "vi_sao": "Đề không cho tổng số người dùng nên tỷ lệ tăng không xác định: với N người cũ, tổng mới = (N + 60.000)/N lần tổng cũ, chỉ gấp đôi khi N = 60.000. Chính explanation nói nếu 30.000 người là toàn bộ tập thì 'gấp ba', còn tập lớn hơn thì 'mức tăng nhỏ hơn' - không chỗ nào bảo vệ 'gấp đôi'. Người tính đúng theo lời giải sẽ chọn phương án 'Tăng gấp ba', vốn bị gắn nhãn là sai lầm.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành một khẳng định đúng với mọi N, ví dụ 'Tăng thêm 60.000 người-lượt-truy-vấn so với nền cũ (= +90.000 − 30.000)', hoặc cho thêm dữ kiện tổng số người dùng để ra đúng một bội số; viết lại explanation cho khớp.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Nếu 30.000 người ấy là toàn bộ tập người dùng thì tổng đi từ 30.000 lên 90.000, tức gấp ba",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải tự tính ra 'gấp ba' trong khi khoá là 'Tăng gấp đôi', và phương án 'Tăng gấp ba' được chú là sai lầm '(= lấy thẳng bội số của nhóm mới làm bội số của tổng)'. Lời giải mâu thuẫn trực tiếp với khoá.",
+      "nguon": null,
+      "de_xuat": "Viết lại cùng lúc với đáp án ở trên; bỏ chú thích sai lầm khỏi phương án 'Tăng gấp ba' hoặc thay phương án đó bằng một sai lầm thật.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba mối lo kia đều chính đáng nhưng đều thuộc về sản phẩm.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao đáng lo?' không giới hạn ở mối lo kỹ thuật, và lời giải tự nhận ba phương án nhiễu đều chính đáng - đúng dạng 'nhiễu cũng đúng' mà brief xếp High.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi: 'Vì sao đáng lo về mặt dung lượng/hạ tầng?', hoặc thay ba nhiễu bằng những lý giải sai thật (vd. 'Không đáng lo vì tổng tải không đổi').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì mức tăng diễn ra dần dần nên mỗi ngày đều nằm trong khoảng dao động cho phép",
+      "loai": "quiz",
+      "vi_sao": "Đây gần như là cách nói khác của đáp án 'không ngưỡng nào bị vượt', và khớp với thân bài 'chúng không tạo ra bất kỳ biến động nào để cảnh báo tự động bắt được'. Phương án [1] ('cảnh báo ... chỉ được đặt trên giá trị trung bình') cũng gần đúng lý do thật mà lời giải nêu: 'một đại lượng không được theo dõi'. Người hiểu bài bảo vệ được ít nhất một nhiễu.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành lý do gốc: 'Vì không có cảnh báo nào đặt trên phân vị 99 - đại lượng đang trôi không được theo dõi', và thay hai nhiễu gần đúng bằng sai lầm rõ ràng (vd. 'Vì phân vị 99 luôn tự ổn định lại sau vài tuần').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì mẫu nhỏ hơn nên dao động ngẫu nhiên chiếm phần lớn hơn",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ khẳng định 'một con số đo trong một tuần dao động mạnh hơn nhiều' mà không nói vì sao; cơ chế cỡ mẫu (phương sai giảm theo số quan sát) chỉ xuất hiện ở quiz. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào đoạn sections[2] một câu cơ chế: tuần có ít quan sát hơn quý nên sai số của trung bình lớn hơn (giảm theo căn số mẫu), kèm một ví dụ số.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "lượng yêu cầu tổng không đổi vì người dùng cũ giảm đúng bằng người dùng mới tăng. Hai nhóm ấy dùng hệ thống rất khác nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "Nếu hai nhóm dùng hệ thống khác nhau (lượng truy vấn mỗi người khác nhau) thì đổi số người bằng nhau sẽ KHÔNG giữ tổng yêu cầu phẳng - chính practicePrompt chứng minh điều đó. Ví dụ trộn lẫn 'số người dùng phẳng' với 'tổng yêu cầu phẳng'; quiz[3] lặp lại cùng chỗ mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Viết rõ: lượng yêu cầu do nhóm cũ tạo ra giảm đúng bằng lượng do nhóm mới tăng, nhưng hai nhóm khác nhau ở loại truy vấn, kích thước dữ liệu, tỷ lệ trúng cache.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "chúng không tạo ra bất kỳ biến động nào để cảnh báo tự động bắt được",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: một ngưỡng tĩnh trên phân vị 99 hay trên chi phí sẽ kêu khi đuôi dày hoặc chi phí tăng. Lý do thật là không ai đặt cảnh báo trên các đại lượng đó, như chính lời giải quiz[2] nói ('không được theo dõi').",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'chúng không tạo biến động trên chỉ số đang được cảnh báo, nên không cảnh báo nào hiện có bắt được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Chi phí để giữ được chỉ số chính ở mức đó",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất ở quiz[1], [2], [3], [4] (4/5 câu), và ở openingOptions (39 so với 76-82 ký tự) lẫn practicePrompt (12 so với 65-68). Chọn phương án ngắn nhất đạt 4/5 quiz mà không cần hiểu bài - mẹo độ dài chiều ngược (AGENTS.md luật 2, 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu ngắn nhất hoặc rút gọn nhiễu dài ở vài câu để đáp án không luôn ngắn nhất; viết lại openingOptions[0] và practicePrompt cho cùng dải độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Số sự cố đã xảy ra, để đối chiếu với những thời điểm chỉ số biến động mạnh",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Chỉ số nào nên đặt cạnh chỉ số chính?' không nêu mục đích; đặt mốc phát hành và sự cố cạnh biểu đồ là thực hành phổ biến, nên [1] và [3] bảo vệ được. Đáp án chỉ đúng khi mục đích là bắt thay đổi ở nền.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện vào câu hỏi: 'để thấy được thay đổi ở nền'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Đặt cạnh chỉ số chính một chỉ số về chi phí để giữ được nó",
+      "loai": "bien-tap",
+      "vi_sao": "Ba bước 'cách tìm' xuất hiện ở list sections[8], lặp lại ở flow sections[11], ở aiLab, ở application.message và keyTakeaways; list sections[8] đứng liền comparison sections[9] không có đoạn nối (luật hình dạng 1). Heading 'Cách tìm chúng' là nhãn chứ không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Gộp list sections[8] vào flow (flow đã có detail), thêm một paragraph nối trước comparison, đổi heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này về hai thứ liên quan nhau: đọc số liệu giữa kỳ cho đúng, và biết loại thay đổi nào không bao giờ đi qua chỉ số chính của bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Phần 'số liệu giữa kỳ' trong tiêu đề chỉ có một đoạn văn và không nối với phần thay đổi ẩn; lead nói 'liên quan nhau' mà không nói liên quan thế nào. Không có khối chart dù bài có số thật (trung vị 180 ms, p99 900 ms → 6 s).",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn nối (nhiễu tuần che xu hướng chậm; lùi ra theo quý là bước đầu của rà soát) và một chart trung vị so với p99 theo thời gian, ghi rõ số minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "practicePrompt",
+      "ket_qua": "lech",
+      "ghi_chu": "Bài không có khối mã. Tính lại bằng tay: tổng mới/tổng cũ = (N + 60.000)/N; chỉ bằng 2 khi N = 60.000, bằng 3 khi N = 30.000 - khoá 'Tăng gấp đôi' không được bảo vệ."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "realWorldExample trung vị 180 ms phẳng trong khi p99 lên 6 giây là một ca cụ thể, đúng cơ chế, và aiLab spotError bám sát ba loại thay đổi ẩn.",
+  "giong_van": "Câu ngắn, tự nhiên, ít thuật ngữ tự chế; nhưng 'phân vị chín mươi chín' viết bằng chữ nghe gượng và heading cuối là nhãn."
+}

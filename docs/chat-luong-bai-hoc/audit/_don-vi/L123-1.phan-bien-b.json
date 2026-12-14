@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tinh-chi-phi-that-cua-mot-cong-cu-dung-cho-ca-phong",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng là lỗi thiếu sót, không phải sai. Phần lõi của bài đúng: nhân với số người thật sự dùng chứ không nhân với cả phòng, cộng giờ đào tạo, và lấy số giờ tiết kiệm từ thí điểm. Tuy vậy, bài mang tên 'chi phí thật' mà đưa công thức 'giá × số người thật sự dùng' ra như không có điều kiện, ở sections[3], keyTakeaways[0] và summary.formula. Cả bài không có chữ nào nhắc tới giá theo năm khác giá theo tháng, số ghế tối thiểu, thuế hay ngoại tệ. Bước 1 chỉ dặn 'lấy giá mỗi người từ báo giá chính thức, ghi ngày'. Hai điều kiện đầu là có thật và phổ biến ngay trên trang giá chính thức. Con số 'theo người mỗi tháng' được quảng cáo thường là giá khi trả theo năm, còn trả theo tháng thì đắt hơn khoảng 20%. Gói nhóm cũng có số ghế tối thiểu. Lời buộc bị thổi phồng ở hai chỗ. Thứ nhất, so với 'bad_one': lỗi trong scenario đó là báo giá của MỘT người, làm hoá đơn 'gấp nhiều lần', còn chỗ thiếu ở đây chỉ làm hụt khoảng 10–25%. Thứ hai, ví dụ trong bài dùng 2–3 người, không chạm ngưỡng tối thiểu 2 ghế của ChatGPT Business. Vì vậy hạ từ High xuống Medium. Cách sửa hợp lý: thêm vào Bước 1 một câu nhắc ghi rõ kỳ thanh toán (năm hay tháng), số ghế tối thiểu và thuế, không cần viết lại bài.",
+    "bang_chung": "https://slack.com/pricing: Pro '$8.75 per user / month, when paying monthly' so với '$7.25 USD per user / month, when paying annually', tính ra 8,75/7,25 = 1,207, tức đắt hơn ~21%. https://chatgpt.com/pricing: 'Business plans are available starting at 2 users'. Lấy từ hai trang trên qua WebFetch. Lượt WebSearch đã hết hạn mức nên không tra thêm được nguồn về thuế và phí ngoại tệ; hai điểm đó chưa có nguồn kiểm chứng ở đây."
+  }
+]

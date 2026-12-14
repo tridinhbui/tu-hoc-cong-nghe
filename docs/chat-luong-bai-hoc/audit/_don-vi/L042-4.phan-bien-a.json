@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "danh-gia-ba-tru-cot-cua-mot-dich-vu",
+    "where": "quiz[1].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc 'người học suy luận từ thân bài khó chọn được' không đứng: thân bài nhiều lần nói phần người dùng chờ nằm ngoài máy chủ. sections[10] (flow, bước 'Đo ở nơi người dùng đứng') viết 'Tính thời gian từ lúc khách bấm gửi tới lúc email vào hộp thư, không chỉ thời gian máy chủ xử lý'. sections[11] nút e: đo trong trung tâm dữ liệu 'bỏ qua mọi thứ người dùng thật gặp'. Nút d: phép đo phía người dùng 'gồm cả mạng đứt'. Ba phương án nhiễu (đồng hồ không đồng bộ, công cụ máy chủ lấy mẫu, cân bằng tải chuyển hướng) không có chỗ dựa nào trong bài. Vì vậy chỉ có options[3] khớp với lập luận của bài, nên chọn được. Phần đúng của lời buộc: chữ 'phần lớn' là định lượng mà thân bài không chứng minh. Option bỏ mất chữ rào 'thường' mà explanation có ('cộng lại chúng thường lớn hơn phần máy chủ'). Với trang web, khẳng định này khớp quy tắc hiệu năng front-end quen thuộc (Souders: 80-90% thời gian phản hồi phía người dùng nằm ở front-end). Với API có truy vấn nặng thì có thể không đúng. Đó là lỗi câu chữ nhỏ, sửa được bằng cách thêm 'thường', không phải lỗi High.",
+    "bang_chung": "sections[10].steps[1].detail: 'không chỉ thời gian máy chủ xử lý'; sections[11].nodes.e: 'bỏ qua mọi thứ người dùng thật gặp'; quiz[1].explanation: 'cộng lại chúng thường lớn hơn phần máy chủ' (option bỏ 'thường'). Không có mã để chạy: thư mục verify-run/L042-4-a không tồn tại."
+  }
+]

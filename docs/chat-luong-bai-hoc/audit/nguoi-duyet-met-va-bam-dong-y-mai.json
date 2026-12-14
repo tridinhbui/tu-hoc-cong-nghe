@@ -1,0 +1,106 @@
+{
+  "slug": "nguoi-duyet-met-va-bam-dong-y-mai",
+  "id": 2507,
+  "unit": "L132-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Cố ý đưa vào vài phiếu có lỗi đã biết để làm gì?",
+      "loai": "su-pham",
+      "vi_sao": "Phiếu thử có lỗi đã biết chỉ được nhắc lướt trong flow (sections[6].steps[3].detail) và realWorldExample; thân bài không giải thích vì sao nó đo được việc đọc thật, tần suất cài, hay vì sao không dùng để phạt — những điều quiz hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph hoặc callout trong thân bài về phiếu thử lỗi: cơ chế đo, tỷ lệ bắt được nói gì, vì sao không dùng để khiển trách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "Phiếu nào ghi là đồng ý thì coi như đã đọc.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này mâu thuẫn với chính yêu cầu ngay sau (đánh dấu dòng có khả năng không đọc thật); có lẽ muốn nói 'hệ thống coi như đã đọc'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Hệ thống coi mọi phiếu ghi đồng ý là đã đọc. Hãy đánh dấu những dòng cho thấy điều đó có thể không đúng.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Đồng ý cực nhanh là triệu chứng; thiết kế quá tải là nguyên nhân.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng feynman.oneLiner ('Đồng ý nhanh là triệu chứng của thiết kế quá tải') và keyTakeaways[0], summary.keyIdea; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Closing nói điều mới, vd. nhật ký thời gian chỉ còn giá trị khi người duyệt không sợ bị phạt vì nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đọc nhật ký như đọc điện tâm đồ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; chart, flow, list dấu hiệu, callout không khiển trách đều nằm dưới nó, và list dấu hiệu (sections[7]) đứng sau flow mà không có câu dẫn nói nó là gì.",
+      "nguon": null,
+      "de_xuat": "Thêm heading cho phần 'chữa bằng thiết kế chứ không bằng nhắc nhở' và một câu dẫn trước list dấu hiệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "nếu phẳng ở mức vài giây, họ chưa từng đọc",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối; phiếu rất ngắn hoặc loại phiếu đơn giản cũng có thể cho đường phẳng thấp. Bài ở chỗ khác nói đúng hơn ('có thể', 'gợi ý').",
+      "nguon": null,
+      "de_xuat": "Viết 'nhiều khả năng họ không đọc' và nhắc so với độ dài phiếu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].segments[5].text",
+      "quote": "Tổng kết ngày: 40 phiếu, 38 đồng ý, 1 sửa, 1 từ chối.",
+      "loai": "bien-tap",
+      "vi_sao": "Phiếu 1 ghi 'Sửa ngày giao - Đồng ý', nên không rõ nó được đếm là 'sửa' hay 'đồng ý'; con số 38+1+1 chỉ khớp nếu sửa không tính là đồng ý.",
+      "nguon": null,
+      "de_xuat": "Ghi 'Phiếu 1 ... Sửa ngày giao rồi đồng ý' và tổng kết '39 đồng ý (1 có sửa), 1 từ chối'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Người duyệt càng duyệt nhiều càng kiểm kỹ hơn, nên đọc nhanh hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu tự mâu thuẫn (kiểm kỹ hơn mà nhanh hơn), bị loại ngay khi đọc, gần với nhiễu vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một cách giải thích người ta hay đưa ra thật, vd. 'Phiếu cuối ngày được AI soạn tốt hơn nhờ prompt đã chỉnh trong ngày'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính max(base - drop * x, 2) ở bốn góc thanh trượt (base 20/120, drop 0/3), x 1..40: không NaN/Infinity, sàn 2 giây đúng; mặc định ra 88 → 10 giây. validateInteractiveBlock không báo lỗi khối nào."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Biểu đồ kéo thanh trượt và bài tìm lỗi trên nhật ký giả định cho người học thực sự đọc dấu vết, khớp đúng kỹ năng bài dạy.",
+  "giong_van": "Giọng gần gũi, ví dụ bảo vệ quẹt thẻ tự nhiên; câu kết luận vài chỗ tuyệt đối hoá và ý 'triệu chứng của thiết kế quá tải' lặp ở nhiều trường."
+}

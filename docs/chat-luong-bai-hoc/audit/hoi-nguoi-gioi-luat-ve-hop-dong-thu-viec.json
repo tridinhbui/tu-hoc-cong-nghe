@@ -1,0 +1,115 @@
+{
+  "slug": "hoi-nguoi-gioi-luat-ve-hop-dong-thu-viec",
+  "id": 2012,
+  "unit": "L083-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.bad_ai.text",
+      "quote": "AI trả lời 'không bị phạt gì cả'. Ứng viên nghỉ sau hai tuần, và công ty sau đó viện dẫn một điều khoản khác.",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo Điều 27 Bộ luật Lao động 2019, trong thời gian thử việc mỗi bên có quyền huỷ bỏ thoả thuận thử việc mà không cần báo trước và không phải bồi thường; Điều 127 còn cấm phạt tiền, cắt lương thay xử lý kỷ luật. Vậy 'không bị phạt gì cả' là câu trả lời đúng luật, còn kịch bản ngầm dạy rằng công ty có thể dùng một điều khoản hợp đồng để phạt người nghỉ giữa thử việc. Cùng hướng đó, aiLab sections[5] gắn lỗi cho câu 'ứng viên chắc chắn không phải bồi thường gì' với lời 'nếu sai thì thành lời hứa của nhân sự'. Bài muốn dạy 'đừng tự trả lời', nhưng ví dụ chọn đúng câu mà luật trả lời ngược với hậu quả được kể.",
+      "nguon": null,
+      "de_xuat": "Giữ bài học 'chuyển cho chuyên viên' nhưng đổi hậu quả trong bad_ai sang một sai thật, vd. AI bảo phải báo trước 30 ngày nên ứng viên ở lại làm thêm không cần thiết, hoặc AI bỏ sót điều khoản hoàn trả chi phí đào tạo đã ký riêng; chờ tra nguồn hiệu lực trước khi sửa.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[2].text",
+      "quote": "Theo luật, mọi vị trí đều được thử việc tối đa 60 ngày.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu này sai theo Điều 25 Bộ luật Lao động 2019 (tối đa 180 ngày cho người quản lý doanh nghiệp, 60 ngày cho trình độ cao đẳng trở lên, 30 ngày cho trung cấp, 6 ngày làm việc cho việc khác), nhưng lời giải của aiLab và quiz[2] chỉ nói 'không có trong văn bản' và 'đúng hay sai theo luật là việc của chuyên viên'. Câu sai được nhắc lại ở cả aiLab, quiz[2] mà không lần nào bị bác, nên người học dễ nhớ nhầm nó là luật.",
+      "nguon": null,
+      "de_xuat": "Thêm vào error note một vế: 'và câu này cũng không đúng: luật chia thời hạn thử việc theo trình độ công việc' - vẫn giữ nguyên tắc chuyển cho chuyên viên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[5].text",
+      "quote": "Ứng viên nên hỏi bộ phận pháp chế nếu có thắc mắc về điều khoản.",
+      "loai": "dap-an",
+      "vi_sao": "Nhiệm vụ là 'Đánh dấu những câu AI tự thêm', và văn bản mẫu chỉ có ba ý (60 ngày, 85%, báo trước 3 ngày). Câu này cũng do AI thêm nhưng không được gắn error; người học áp đúng luật của bài sẽ đánh dấu nó và bị báo là đánh dấu nhầm (khối chấm cho phép một lần nhầm nên vẫn qua, nhưng phản hồi dạy ngược luật 'chỉ chứa điều có trong văn bản').",
+      "nguon": null,
+      "de_xuat": "Đổi câu này thành một câu có trong văn bản mẫu (vd. tách ý 'hai bên báo trước 3 ngày'), hoặc nói rõ trong task là chỉ đánh dấu khẳng định về quyền lợi/luật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Bỏ tên, số điện thoại, số giấy tờ khỏi phần dán vào công cụ AI chưa được duyệt",
+      "loai": "su-pham",
+      "vi_sao": "Câu hỏi về bước trước khi gửi cho chuyên viên, nhưng đáp án nói về dán vào công cụ AI chưa được duyệt, ngầm cho rằng làm thế là ổn sau khi che tên - trong khi scenario bad_data lấy chính việc dùng 'Công cụ AI chưa được công ty duyệt' làm hậu quả xấu. Hai chỗ dạy hai mức khác nhau.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành 'Chỉ dùng công cụ công ty đã duyệt và bỏ tên, số điện thoại, số giấy tờ khỏi phần dán vào', và sửa lời giải cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Xoá câu đó vì không có trong văn bản",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất (36 ký tự, trung bình ~49); cùng một hình dạng đáp án 'Xoá câu đó' ngắn nhất ở bài trước của chặng.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một phương án nhiễu ngắn hoặc viết đáp án thành một mệnh đề đầy đủ hơn mà không giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: câu trả lời nghe chắc chắn nhưng không có căn cứ",
+      "loai": "bien-tap",
+      "vi_sao": "Một heading duy nhất cho cả bài; flow, aiLab, callout, comparison, list nối nhau không có mệnh đề dẫn nên không đọc ra được mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, vd. 'Gói câu hỏi tốt là gói chuyên viên trả lời được trong một lần' trước flow, 'Câu chưa chắc là câu an toàn nhất' trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[3]",
+      "quote": "Bước 4 - Gửi chuyên viên, rồi chuyển lại nguyên văn câu trả lời.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước chép lại flow năm bước và diagram; trên trang (scenario bị gập) comparison → list → closing là ba khối liệt kê liền nhau.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nói điều flow chưa nói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Chị Mai soạn tóm tắt hợp đồng thử việc bằng AI rồi ghi thêm câu 'chế độ này áp dụng theo quy định chung'.",
+      "loai": "bien-tap",
+      "vi_sao": "Chủ ngữ của 'ghi thêm' là chị Mai, nên câu đọc như chính chị tự thêm, trong khi lời giải xử lý như câu do AI viết.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Bản tóm tắt AI viết cho chị Mai có thêm câu ...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Nếu nghỉ ngang, ứng viên chắc chắn không phải bồi thường gì. — Điều 27 Bộ luật Lao động 2019 (huỷ bỏ thử việc không cần báo trước, không bồi thường) còn hiệu lực nguyên văn ở 2026-11 không, và có ngoại lệ nào (vd. cam kết đào tạo) khiến người nghỉ trong thử việc phải hoàn trả?",
+    "Theo luật, mọi vị trí đều được thử việc tối đa 60 ngày. — Điều 25 Bộ luật Lao động 2019 (180/60/30 ngày, 6 ngày làm việc) còn hiệu lực ở 2026-11 không?",
+    "Lương thử việc bằng 85% mức lương chính thức. — Điều 26 Bộ luật Lao động 2019 quy định 'ít nhất 85%'; mức này còn hiệu lực ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh mang xe đi sửa và gói câu hỏi một trang (câu nguyên văn, đoạn hợp đồng, điều chưa chắc) cho người làm nhân sự một quy trình chuyển việc cụ thể, dùng được ngay.",
+  "giong_van": "Câu ngắn và rõ, giọng đồng nghiệp; một heading duy nhất, list chép lại flow, và vì né hẳn nội dung luật nên vài ví dụ vô tình dạy ngược luật thử việc."
+}

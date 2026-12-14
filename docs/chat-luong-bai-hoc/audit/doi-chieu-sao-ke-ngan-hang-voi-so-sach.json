@@ -1,0 +1,108 @@
+{
+  "slug": "doi-chieu-sao-ke-ngan-hang-voi-so-sach",
+  "id": 1826,
+  "unit": "L077-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 1, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 53.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Một khoản thu chưa ghi 10 triệu và một khoản chi ghi thừa 10 triệu triệt tiêu nhau, nên tổng bằng mà sổ vẫn sai hai chỗ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai sai sót này cùng chiều, không ngược chiều: thu chưa ghi làm số dư sổ thấp hơn thực tế 10 triệu, chi ghi thừa cũng làm số dư sổ thấp hơn 10 triệu. Cộng lại sổ thấp hơn sao kê 20 triệu, nên tổng KHÔNG bằng. Lời giải dạy sai đúng cái cơ chế (chiều của từng khoản lệch) mà bài đối chiếu cần người học nắm, và mâu thuẫn với chính ví dụ của bài, nơi thu chưa ghi 34 triệu và chi nhập trùng 47,5 triệu CỘNG vào thành 86 triệu.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ thành hai sai sót thật sự ngược chiều, ví dụ: 'Một khoản thu 10 triệu chưa ghi sổ và một khoản phí ngân hàng 10 triệu cũng chưa ghi sổ triệt tiêu nhau' hoặc 'thu chưa ghi 10 triệu và một khoản thu bị ghi trùng 10 triệu'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao không nên chỉ so hai số tổng cuối tháng rồi kết luận khớp hay không khớp?",
+      "loai": "quiz",
+      "vi_sao": "Ý 'hai sai sót ngược chiều bù nhau khiến tổng vẫn bằng' là đáp án của câu nhưng không xuất hiện ở đâu trong thân bài; thân bài chỉ nói không nên chỉnh tổng cho khớp, không nói vì sao tổng khớp vẫn chưa đủ. Người học phải suy ra, và lời giải (chỗ duy nhất dạy ý này) lại đưa ví dụ sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sau chart (sections[5]) hoặc vào paragraph 'Ba loại chênh lệch': tổng bằng nhau chưa chứng minh sổ đúng, vì hai khoản lệch ngược chiều có thể triệt tiêu, kèm một ví dụ đúng chiều.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Số dư sao kê ± khoản lệch thời điểm = số dư sổ ± khoản chưa ghi hoặc ghi sai.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không dạy chiều của từng loại khoản: séc chưa thanh toán thì trừ khỏi số dư sao kê, tiền đã gửi mà ngân hàng chưa ghi thì cộng vào, thu chưa ghi sổ thì cộng vào sổ, phí ngân hàng chưa ghi thì trừ khỏi sổ. Dấu '±' để trống đúng phần cơ chế, và chính lỗ hổng này giải thích vì sao lời giải quiz[4] đặt nhầm chiều.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph 'Ba loại chênh lệch' một câu nói mỗi loại làm bên nào cao hơn, hoặc biến công thức thành bảng đối chiếu nhỏ có cột cộng/trừ cho ví dụ 86 triệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Xoá dòng nhập trùng sau khi kiểm chứng từ chỉ có một lần chi",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án đúng nói 'xoá', trong khi scenario (sections[11]) coi 'Đảo dòng nhập trùng theo quy định công ty, ghi chú lý do' là kết thúc tốt và 'xoá dòng cho nhanh, không ghi chú lý do' là kết thúc xấu; chart cũng ghi 'Sau khi xoá khoản chi nhập trùng'. Với sổ đã ghi, cách sửa thông thường là bút toán đảo/điều chỉnh có ghi chú chứ không xoá dấu vết. Bài tự nói hai điều khác nhau.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Đảo dòng nhập trùng sau khi kiểm chứng từ chỉ có một lần chi' và nhãn cột chart thành 'Sau khi đảo khoản chi nhập trùng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chênh lệch giữa sao kê và sổ thường thuộc ba loại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phân loại bỏ qua lỗi phía ngân hàng (ngân hàng ghi sai, ghi nhầm tài khoản), một nhóm có thật mà quiz[1] dùng làm phương án nhiễu. Không sai vì có chữ 'thường', nhưng người học không biết phải làm gì khi chứng từ cho thấy sao kê mới là bên sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: hiếm hơn, chính ngân hàng ghi sai; khi đó không sửa sổ mà đề nghị ngân hàng điều chỉnh và ghi khoản đó trong bảng đối chiếu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba loại chênh lệch",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có hai heading, đều là nhãn ('Ba loại chênh lệch', 'Trước khi chốt bảng đối chiếu'); đọc riêng heading không ra mạch lập luận. Phần lớn nội dung đi qua chart, flow, aiLab, scenario không có heading dẫn.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, ví dụ 'Mỗi phần chênh thuộc một trong ba loại, và chỉ hai loại được sửa sổ'; thêm heading trước flow kiểu 'Ghép trước, giải thích phần lẻ sau'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Kế toán không chỉnh tổng. Chị dò từng khoản và thấy ba nguyên nhân",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'dò từng khoản, không chỉnh tổng' lặp ở whyItMatters, lead, feynman.oneLiner, keyTakeaways[0], summary.commonMistake và closing[0]; realWorldExample lại kể y nguyên ví dụ 86 = 34 + 4,5 + 47,5 đã có trong chart và scenario, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một ca khác (ví dụ có khoản lệch thời điểm và phí ngân hàng) và viết lại closing[0] để thêm góc nhìn thay vì chép keyIdea.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Đúng cách xử lý là gì?",
+      "loai": "bien-tap",
+      "vi_sao": "Trật tự từ chưa tự nhiên; nên là 'Cách xử lý đúng là gì?'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Cách xử lý đúng là gì?'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[4] chart.data", "ket_qua": "khop", "ghi_chu": "Tính lại bằng python3: 86 - 34 = 52, 52 - 4,5 = 47,5, 47,5 - 47,5 = 0; 34 + 4,5 + 47,5 = 86 khớp realWorldExample."},
+    {"where": "sections[7] aiLab.responses[1]", "ket_qua": "khop", "ghi_chu": "34 + 4,5 = 38,5 triệu khớp 'ghi thu 38,5 triệu'."},
+    {"where": "quiz[4].explanation", "ket_qua": "lech", "ghi_chu": "Mô phỏng: thu chưa ghi 10 (sao kê - sổ = +10) cộng chi ghi thừa 10 (sao kê - sổ = +10) cho chênh 20, không triệt tiêu."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ 86 triệu chạy xuyên chart, aiLab và scenario với số khớp nhau, và aiLab dạy đúng ranh giới AI chỉ gợi ý dòng nghi vấn.",
+  "giong_van": "Câu ngắn, tự nhiên, có nhân vật và tình huống công việc thật; heading là nhãn và ý chính bị nhắc lại ở năm sáu trường."
+}

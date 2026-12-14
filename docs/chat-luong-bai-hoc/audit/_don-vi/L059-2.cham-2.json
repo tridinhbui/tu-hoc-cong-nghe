@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "merge-va-xu-ly-xung-dot",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+    "total": 72.5,
+    "critical": false,
+    "ly_do_chinh": "Đúng và đã kiểm (bài tập: starter trượt, solution khớp; xung đột thật tái hiện được, commit kèm dấu đánh dấu vẫn chạy trót lọt như practicePrompt nói), nhưng khẳng định 'chỉ dừng khi cả hai cùng sửa đúng một dòng' bỏ qua xung đột ở dòng kề nhau, cơ chế gộp ba chiều với tổ tiên chung chỉ có trong bài tập, không có trong phần văn xuôi. Quiz không có câu đọc mã/dự đoán dù bài có mã, và ý 'quên xoá dấu' lặp ở năm trường."
+  }
+]

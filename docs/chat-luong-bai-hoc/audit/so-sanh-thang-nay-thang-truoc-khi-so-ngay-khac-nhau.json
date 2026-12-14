@@ -1,0 +1,116 @@
+{
+  "slug": "so-sanh-thang-nay-thang-truoc-khi-so-ngay-khac-nhau",
+  "id": 2665,
+  "unit": "L148-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "nhất là khi gần Tết dương lịch hay nghỉ lễ",
+      "loai": "ky-thuat",
+      "vi_sao": "Tết dương lịch là 1/1, ngày nghỉ rơi vào tháng 1 nên làm tháng 1 ít ngày hơn, không phải tháng 2. Thứ thường làm tháng 2 ít ngày làm việc ở Việt Nam là Tết Nguyên Đán (âm lịch). Câu giải thích chính cho con số 18 ngày của cả bài nêu sai nguyên nhân.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"nhất là khi Tết Nguyên Đán rơi vào tháng 2\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Câu nào mô tả đúng số liệu trên trong báo cáo gửi sếp?",
+      "loai": "quiz",
+      "vi_sao": "\"Số liệu trên\" dựa vào quiz[1]; câu quiz còn xuất hiện riêng lẻ ở /kiem-tra, ôn câu sai, thi vượt chặng, nơi không có câu trước đó, và người học không biết 14% và 5% từ đâu ra.",
+      "nguon": null,
+      "de_xuat": "Nêu lại số trong câu hỏi: \"Tháng 1 bán 880 triệu trong 22 ngày, tháng 2 bán 756 triệu trong 18 ngày. Câu nào mô tả đúng...\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Đường dưới là tháng chuẩn 22 ngày để đối chiếu.",
+      "loai": "bien-tap",
+      "vi_sao": "Đường 22 × daily là đường ngang, nằm TRÊN đường tổng khi số ngày dưới 22 (16–21) và chỉ nằm dưới khi trên 22; gọi nó là \"đường dưới\" mô tả sai biểu đồ. Ngoài ra biểu đồ chỉ vẽ một hàm tuyến tính hiển nhiên, không cho thấy chỗ khó (nhịp bán không tỷ lệ với số ngày).",
+      "nguon": null,
+      "de_xuat": "\"Đường ngang là tháng chuẩn 22 ngày: tháng ngắn hơn nằm dưới nó dù nhịp bán y hệt.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Bước 1: Đếm số ngày làm việc thật của từng tháng.",
+      "loai": "su-pham",
+      "vi_sao": "List năm bước lặp lại diagram và gần như thay cho phần giải thích; bài chỉ có một heading và một paragraph. Giới hạn của phép chia (giả định doanh số tỷ lệ với số ngày, ngày cuối tuần bán khác ngày thường, cửa hàng bán lẻ mở cả Chủ nhật) không được nêu ngoài câu khuyến mãi.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một flow có detail, và thêm paragraph về khi nào chia theo ngày làm việc không đủ (cơ cấu thứ trong tuần, kênh online bán cả ngày nghỉ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Tổng của hai kỳ dài khác nhau chưa phải là so sánh công bằng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng keyTakeaways[0] \"Tổng của hai kỳ có độ dài khác nhau thì chưa so công bằng được.\" và feynman.oneLiner; cùng một bộ số 880/22, 756/18, 40/42 lặp ở explanation, realWorldExample, quiz[1], quiz[4], aiLab và scenario.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn mới; đổi số ở realWorldExample hoặc scenario để người học tính lại chứ không nhận ra đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Mỗi tháng có bao nhiêu ngày làm việc",
+      "loai": "quiz",
+      "vi_sao": "Đáp án câu mở đầu là phương án ngắn nhất duy nhất (36 ký tự so với 37–44); quiz[1] đáp án cũng ngắn nhất (62 so với 84–89) — đúng chiều lệch 'ngắn nhất' mà openingOptions đang đỏ.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu ngắn nhất thay vì cắt đáp án; ở quiz[1] thêm phép tính vào đáp án là không cần, rút nhiễu về dải ±20%.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Không trừ gì cả, cứ lấy số ngày trong lịch của tháng là đúng nhất cho mọi đội",
+      "loai": "quiz",
+      "vi_sao": "Vế \"là đúng nhất cho mọi đội\" là dấu hiệu khẳng định tuyệt đối giúp loại ngay; tương tự quiz[0].options[3] \"luôn bán hàng tốt hơn tháng ngắn trong mọi ngành\".",
+      "nguon": null,
+      "de_xuat": "Bỏ trạng từ tuyệt đối, để nhiễu đứng bằng lập luận sai của nó (\"lấy số ngày lịch vì khách vẫn đặt online ngày nghỉ\").",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính expr bằng python3 ở hai đầu thanh trượt và trục x (16–26, daily 10–60): 160–1560 và 220–1320, không NaN/âm."
+    },
+    {
+      "where": "quiz, practicePrompt, aiLab, scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có khối mã; tính lại: 880/22=40, 756/18=42, 124/880=14,1%, 42/40=+5%, 880/18=48,9, 756/22=34,4, (880+756)/2=818, 960/24=40, 960/18=53,3, 960−756=204 — đều khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "mini-viet-lai-ba-dong-so-trong-bao-cao-thang",
+      "noi_dung": "Bài trước có kịch bản 465 triệu/20 ngày so với 500 triệu/23 ngày và gọi mức mỗi ngày là 'gần như không đổi', trong khi đúng phép chia bài này dạy cho ra tăng khoảng 7%."
+    }
+  ],
+  "diem_manh": "Phép tính được kiểm chéo bằng nhiều nhiễu là sai lầm thật (chia chéo số ngày, lấy trung bình hai tổng, chỉ so tổng) và callout 'đừng chọn ngày cho đẹp' dạy đúng cái bẫy thực tế.",
+  "giong_van": "Giọng gần gũi, câu ngắn; mạch dạy mỏng với một heading và một list bước, cùng một bộ số lặp lại ở gần như mọi khối."
+}

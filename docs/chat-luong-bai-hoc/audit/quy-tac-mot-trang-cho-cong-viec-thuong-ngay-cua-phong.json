@@ -1,0 +1,116 @@
+{
+  "slug": "quy-tac-mot-trang-cho-cong-viec-thuong-ngay-cua-phong",
+  "id": 2683,
+  "unit": "L150-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].items[1]",
+      "quote": "Bước 2 - Xếp mỗi việc vào một trong ba nhóm theo dữ liệu chạm tới và hậu quả nếu sai.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước chép lại gần nguyên năm bước của flow ở sections[4] (lấy khảo sát, xếp nhóm, ghi tên người duyệt, nhờ người đọc thử), và đứng liền ngay trước closing - hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói điều flow chưa nói (vd. khi nào sửa lại quy tắc); nếu giữ, đặt một đoạn nối trước closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba nhóm và lý do chia",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài 11 khối chỉ có một heading; flow, aiLab, comparison, callout, scenario nối nhau không có heading nào dẫn lập luận, nên đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề, vd. 'Ví dụ thật thắng nguyên tắc vì không ai hiểu sai được', 'Ô cần hỏi phải có tên người'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "chuyển phần giải thích dài ra phụ lục",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dựa vào ý 'chuyển giải thích dài ra phụ lục', nhưng thân bài (sections) không nhắc tới phụ lục lần nào; ý này chỉ có ở keyTakeaways[4].",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về phụ lục vào paragraph sections[3] hoặc vào detail của flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Giữ cả 40 dòng nhưng thu nhỏ chữ để vừa một trang, rồi in hai mặt cho mọi người trong phòng cùng đọc",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu 100 ký tự cạnh đáp án 74 và phương án 48 (luật 6 ±20%), lại là lựa chọn không ai làm thật; tương tự quiz[2].options[3] 'giao diện tiếng nước ngoài' và quiz[1].options[3] 'tránh hoàn toàn trách nhiệm' - nhiễu không phải sai lầm người học thật mắc (luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Gộp ba nhóm thành hai để ngắn hơn' hoặc 'Chỉ giữ nguyên tắc, bỏ ví dụ vì ví dụ chiếm chỗ'; cắt đuôi 'rồi in hai mặt...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Quy tắc một trang chia ba nhóm kèm ví dụ thật là cách rẻ nhất để cả phòng cùng hiểu một thứ.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'một trang, ba nhóm, ví dụ thật' lặp ở summary.keyIdea, closing[0], keyTakeaways[0], diagram và explanation; 'mười trang không ai đọc' lặp ở whyItMatters, explanation và comparison - các trường không thêm góc nhìn mới (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing[0] để thêm góc nhìn (vd. quy tắc là văn bản sống, thêm ví dụ khi có câu hỏi mới).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "thuộc nhóm 'cần hỏi' hoặc 'không bao giờ' tuỳ quyết định của công ty",
+      "loai": "ky-thuat",
+      "vi_sao": "Lời giải nói hợp đồng chưa ký/bảng lương có thể là 'cần hỏi' tuỳ công ty, trong khi flow sections[4].steps[1].detail khẳng định dứt khoát 'Dữ liệu khách, lương, hợp đồng chưa ký: không bao giờ.' - hai chỗ trong cùng bài nói khác nhau.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: flow cũng nói 'thường là không bao giờ, trừ khi công ty có công cụ đã duyệt cho loại dữ liệu đó'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].label",
+      "quote": "Lấy bảng ba cột từ khảo sát",
+      "loai": "bien-tap",
+      "vi_sao": "Bước đầu dựa vào 'bảng ba cột từ khảo sát' của bài trước mà không nói ba cột là gì, trong khi application lại dùng 'ba cột' để chỉ ba nhóm Được làm/Cần hỏi/Không bao giờ - hai nghĩa 'ba cột' dễ lẫn.",
+      "nguon": null,
+      "de_xuat": "Nói rõ ba cột của khảo sát (việc, loại dữ liệu, ...) hoặc đổi chữ ở application.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu đầu liệt kê những thứ cụ thể",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng (correct = 0), nhưng dễ vỡ khi ai đó đổi thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Câu liệt kê danh sách khách, bảng lương...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cham-diem-mot-viec-dung-ai-theo-du-lieu-va-hau-qua",
+      "noi_dung": "Bài này xếp danh sách khách, bảng lương, hợp đồng chưa ký vào 'không bao giờ' (dữ liệu không được rời công ty; practicePrompt đúng là 'Không dán danh sách khách...'), còn bài chấm điểm cho dữ liệu điểm 3 (tên khách kèm số tiền, hợp đồng) đi qua công cụ công ty đã duyệt và scenario coi dán danh sách khách kèm số nợ vào công cụ đã duyệt là đường đúng."
+    }
+  ],
+  "diem_manh": "Hình dạng ba nhóm kèm ví dụ thật được dạy nhất quán qua flow, aiLab và scenario, với lý do vì sao cần ba nhóm chứ không phải hai.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng đồng nghiệp; nhưng chỉ một heading, list chép lại flow và ý chính lặp ở nhiều trường."
+}

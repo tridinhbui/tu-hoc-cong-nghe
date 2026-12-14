@@ -1,0 +1,145 @@
+{
+  "slug": "kiem-thu-chung-minh-ma-lam-dung",
+  "id": 19,
+  "unit": "L002-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Bài kiểm chạy lại toàn bộ chương trình sau mỗi lần có ai sửa mã nguồn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: theo nghĩa chuẩn (bảng thuật ngữ ISTQB), kiểm thử hồi quy là chạy lại kiểm thử sau thay đổi để phát hiện lỗi mới ở phần không đổi - đúng điều phương án này nói. Bài khác trong kho còn khoá chính nghĩa rộng đó: kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh lấy \"Chạy lại toàn bộ phép thử cũ của file\" làm đáp án đúng và gọi đó là kiểm hồi quy. Người học đã đọc bài kia sẽ bị chấm sai ở đây.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Viết bài kiểm tái hiện một lỗi vừa sửa nhằm mục đích gì?\" hoặc đổi nhiễu thành một nhầm lẫn thật khác (vd. kiểm hiệu năng so với bản trước); trong conceptTable nói rõ bài kiểm hồi quy là bài kiểm chốt lỗi cũ, còn chạy lại cả bộ sau mỗi thay đổi là kiểm thử hồi quy theo nghĩa rộng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].text",
+      "quote": "Con số đó nói mọi dòng đã được chạy qua ít nhất một lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Đồng nhất \"độ phủ\" với độ phủ dòng mà không báo trước. Công cụ phổ biến (coverage.py --branch, Istanbul/nyc) đo cả độ phủ nhánh, và 100% nhánh nói nhiều hơn 100% dòng; quiz[4] dựa trên giả định độ phủ = dòng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đây là độ phủ dòng; độ phủ nhánh chặt hơn (mỗi if đã đi cả hai phía) nhưng vẫn không chứng minh mọi giá trị đều đúng - ví dụ hàm chia vẫn qua.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Mọi dòng mã đều được chạy qua ít nhất một lần, không có nghĩa là mọi trường hợp đều đúng",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài hơn hẳn ba nhiễu (khoảng 90 so với 60-70 ký tự) vì mang cả lời giải trong phương án - vi phạm luật 1 và 6 của AGENTS.md, đoán được bằng mẹo chọn dài nhất.",
+      "nguon": null,
+      "de_xuat": "Rút đáp án còn \"Mọi dòng mã đều được chạy qua ít nhất một lần\" và chuyển vế \"không có nghĩa là...\" sang explanation; hoặc kéo dài một nhiễu bằng sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Một bài kiểm thử đơn vị kiểm tra cái gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã kiểm thử nhưng không câu quiz nào đọc mã; quiz[0] và quiz[3] là câu định nghĩa. Thiếu dạng \"ca kiểm nào sẽ FAIL với hàm này\", \"bài kiểm này có chập chờn không\".",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng một câu có mã trong rào ```: một hàm với điều kiện > và bốn ca kiểm, hỏi ca nào FAIL; nhiễu là các lỗi đọc ngưỡng thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "bạn viết được bài kiểm đầu tiên trong năm phút",
+      "loai": "su-pham",
+      "vi_sao": "Bài kiểm thử nhưng không hề cho thấy assert, hàm test_ hay pytest/unittest; bài tập dùng vòng lặp in PASS/FAIL tự chế. application lại yêu cầu \"viết ba bài kiểm thử\" - người học không có cú pháp để làm.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code ngắn trước bài tập: assert trung_binh([2, 4]) == 3 và cùng bài kiểm viết dạng def test_... chạy bằng pytest, caption nêu đầu ra khi đỏ. Nếu chỉ chèn được sau bài tập thì chèn ở đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].title",
+      "quote": "Ba tầng kiểm thử",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói ba tầng nhưng bảng có bốn dòng, và dòng thứ tư (hồi quy) không phải một tầng mà là mục đích của bài kiểm - trộn hai trục phân loại khiến người học tưởng hồi quy là tầng thứ tư cạnh đơn vị/tích hợp/đầu cuối.",
+      "nguon": null,
+      "de_xuat": "Bỏ dòng hồi quy khỏi bảng (đã có ở flow và quiz) hoặc đổi tiêu đề và thêm một câu nói hồi quy là mục đích, có thể ở tầng nào cũng được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.them-bien.text",
+      "quote": "điểm đúng bằng 5 bị xếp vào nhóm chưa đạt",
+      "loai": "bien-tap",
+      "vi_sao": "Kịch bản nói về hàm tinh_trung_binh(diem), nhưng nút kết thúc lại phát hiện lỗi xếp loại ngưỡng 5 - việc của hàm xep_loai trong bài tập. Hàm tính trung bình không xếp ai vào nhóm nào.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một lỗi biên của chính hàm trung bình (vd. danh sách một phần tử, hoặc làm tròn), hoặc nói rõ công cụ gọi cả hai hàm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "và đó chính là nơi lỗi sống, đúng như bài về câu điều kiện đã chỉ ra",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải câu mở đầu chép gần nguyên văn sections[5]; quiz[4].explanation chép nguyên câu hàm chia của sections[10]; whyItMatters, summary.keyIdea và closing cùng một câu \"giữ cho việc sửa đổi vẫn an toàn\".",
+      "nguon": null,
+      "de_xuat": "Viết lại explanation câu mở đầu và closing để thêm góc nhìn mới thay vì nhắc lại thân bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].starter",
+      "quote": "cac_ca = [(4, \"Chua dat\"), (5, \"Dat\"), (10, \"Dat\"), (0, \"Chua dat\")]",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chấm theo đầu ra nên sửa ca kiểm (5, \"Dat\") thành (5, \"Chua dat\") cũng in bốn PASS - tức qua bài bằng đúng thói xấu \"sửa bài kiểm cho xanh\" thay vì sửa mã. Đã thử: đổi ca kiểm cho ra đúng expectedOutput.",
+      "nguon": null,
+      "de_xuat": "Đặt ca kiểm ngoài vùng người học sửa (nhắc rõ trong task là không đổi cac_ca) và để explanation của bài tập nói vì sao sửa ca kiểm cho xanh là sai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: diem 5: FAIL, ba ca còn lại PASS - trượt như mong đợi."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput, bốn PASS."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Đổi (5, \"Dat\") thành (5, \"Chua dat\") cũng in đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bài kiểm chạy lại toàn bộ chương trình sau mỗi lần có ai sửa mã nguồn — đối chiếu định nghĩa regression testing trong bảng thuật ngữ ISTQB để xác nhận đây là nghĩa chuẩn (nhiễu cũng đúng)."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh",
+      "noi_dung": "Bài kia khoá \"Chạy lại toàn bộ phép thử cũ của file\" là đúng và gọi đó là kiểm hồi quy; bài này dùng gần đúng nghĩa ấy làm phương án nhiễu cho câu \"Bài kiểm thử hồi quy là gì?\"."
+    }
+  ],
+  "diem_manh": "Phân biệt sắc \"xanh chứng minh hẹp, đỏ nói rõ\" và minh hoạ bằng hàm chia phủ 100% mà chưa thử mẫu số không.",
+  "giong_van": "Câu ngắn, giọng nói chuyện, giữ thuật ngữ Anh trong bảng; heading dạng câu hỏi nối được mạch, có chỗ lặp nguyên câu giữa các trường."
+}

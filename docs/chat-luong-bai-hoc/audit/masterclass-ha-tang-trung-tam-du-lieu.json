@@ -1,0 +1,146 @@
+{
+ "slug": "masterclass-ha-tang-trung-tam-du-lieu",
+ "id": 801,
+ "unit": "L038-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 57.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[4].explanation",
+   "quote": "Ba lựa chọn kia đều là điều kiện cần và không đủ.",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi 'Khi nào tự vận hành hạ tầng thật sự rẻ hơn thuê?' không giới hạn (không có 'quan trọng nhất'), mà lời giải tự nhận ba phương án nhiễu là điều kiện cần - tức người học chọn 'khối lượng đủ lớn' cũng bảo vệ được. Thực tế quy mô là yếu tố quyết định thật (chi phí cố định của đội vận hành chỉ được khấu hao khi đủ lớn), nên phương án nhiễu cũng đúng.",
+   "nguon": null,
+   "de_xuat": "Giới hạn câu hỏi ('Điều kiện nào quyết định nhất...') và viết lại lời giải nói vì sao từng nhiễu không đủ, thay vì gọi chúng là điều kiện cần.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4]",
+   "quote": "Khi nào tự vận hành hạ tầng thật sự rẻ hơn thuê?",
+   "loai": "quiz",
+   "vi_sao": "Ý 'hình dạng tải' (tải ổn định, mua theo đỉnh, trả tiền cho thời gian không dùng) - đáp án của câu này - chỉ xuất hiện ở closing; thân bài (các heading, list, comparison, exercise, chart, scenario) không dạy nó. Khái niệm bị hỏi mà không dạy.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph sau comparison giải thích cơ chế mua theo đỉnh: hạ tầng tự có tính tiền theo công suất đỉnh, thuê tính theo mức dùng, nên tỷ lệ dùng trung bình/đỉnh quyết định.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].nodes.tinh_watt.choices[0].label",
+   "quote": "Cộng bốn khoản: thuê chỗ, điện, làm mát, khấu hao máy",
+   "loai": "su-pham",
+   "vi_sao": "Đây là lựa chọn dẫn tới kết cục 'good', nhưng bốn khoản này bỏ đúng hai khoản mà bài nhấn mạnh là hay bị bỏ nhất (công vận hành, dự phòng thay thế; sections[5], summary.formula). Người học đi đúng đường lại được thưởng cho mô hình chi phí mà bài vừa bảo là sai.",
+   "nguon": null,
+   "de_xuat": "Đổi nhãn thành bốn khoản của bài (thiết bị, điện gồm làm mát, công vận hành, dự phòng thay thế) và thống nhất 'thuê chỗ' vào công thức.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "summary.formula",
+   "quote": "Chi phí thật = thiết bị + điện + công vận hành + dự phòng thay thế.",
+   "loai": "ky-thuat",
+   "vi_sao": "Công thức bỏ tiền thuê chỗ/tủ, trong khi chính bài lấy tiền thuê vị trí trống làm ví dụ chính (explanation, sections[2], realWorldExample) và scenario tính 'thuê chỗ'. Bốn 'ngân sách' (chỗ lắp, điện, làm mát, băng thông) và bốn 'khoản chi phí' là hai bộ bốn khác nhau mà bài không nói rõ.",
+   "nguon": null,
+   "de_xuat": "Thêm tiền thuê chỗ (colocation) vào công thức hoặc nói rõ nó nằm trong khoản nào; tách rõ 'ngân sách vật lý' với 'khoản chi phí'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "chi phí thật cho mỗi máy chủ cao gần gấp đôi con số mà bảng tính đưa ra",
+   "loai": "ky-thuat",
+   "vi_sao": "Tủ chỉ lắp được nửa số vị trí thì chỉ phần tiền thuê chỗ trên mỗi máy tăng gấp đôi; giá thiết bị, điện, vận hành trên mỗi máy không đổi. Nói 'chi phí thật cho mỗi máy chủ cao gần gấp đôi' là phóng đại.",
+   "nguon": null,
+   "de_xuat": "Viết 'phần tiền thuê chỗ tính trên mỗi máy chủ cao gần gấp đôi'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[1]",
+   "quote": "bất kể tổng khối lượng lớn tới đâu",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định quy mô không quan trọng là quá tay và mâu thuẫn với chính quiz[4].explanation (gọi quy mô là điều kiện cần). Ở quy mô nhỏ, chi phí cố định của người vận hành thường làm tự vận hành đắt hơn dù tải ổn định.",
+   "nguon": null,
+   "de_xuat": "Nói hình dạng tải là điều kiện quyết định khi đã đủ quy mô, không phải 'bất kể'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].expectedOutput",
+   "quote": "Máy A: lắp 17 máy, năng lực 1700",
+   "loai": "ma",
+   "vi_sao": "Đã chạy: starter trượt, solution khớp. Nhưng với số liệu này cả hai máy đều bị giới hạn bởi điện (17 và 11 < 42), nên viết so_may = dien_w // watt (bỏ min) vẫn qua - đúng ý 'lấy cái hết trước' mà bài tập muốn dạy lại không được kiểm.",
+   "nguon": null,
+   "de_xuat": "Thêm một loại máy ăn ít điện (vd. 150 W) để nhánh giới hạn vị trí cũng xuất hiện trong đầu ra.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].nodes.dau.text",
+   "quote": "dòng A mạnh gấp rưỡi nhưng ngốn điện gấp đôi, dòng B yếu hơn nhưng tiết kiệm",
+   "loai": "su-pham",
+   "vi_sao": "Trong exercise ngay trước đó, máy A là máy tiết kiệm (450 W) và B là máy ngốn điện (700 W); sang scenario thì đảo nhãn. Người học vừa thấy 'Chọn máy A' lại gặp 'dòng B thắng'.",
+   "nguon": null,
+   "de_xuat": "Dùng cùng một quy ước tên ở exercise và scenario.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[0].text",
+   "quote": "Đội quen với hạ tầng thuê theo nhu cầu thường tính chi phí theo số máy",
+   "loai": "bien-tap",
+   "vi_sao": "lead trùng nguyên văn whyItMatters; explanation của câu mở đầu gần trùng callout sections[2]; quiz[1].explanation chép lại sections[5].items[3]. Sáu trường lặp cùng câu.",
+   "nguon": null,
+   "de_xuat": "Viết lại lead để thêm góc nhìn (vd. một con số tủ cụ thể) thay vì chép whyItMatters.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].nodes.chon_re.text",
+   "quote": "Hoá đơn điện và làm mát bốn khoản chi phí thật nhanh chóng vượt chênh lệch giá mua.",
+   "loai": "bien-tap",
+   "vi_sao": "Câu gãy ngữ pháp ('làm mát bốn khoản chi phí thật'); quiz[1].options[1] cũng có 'trung tâm phần dữ liệu'.",
+   "nguon": null,
+   "de_xuat": "Sửa thành 'Hoá đơn điện và làm mát nhanh chóng vượt chênh lệch giá mua.' và 'trung tâm dữ liệu'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[7] exercise.starter",
+   "ket_qua": "khop",
+   "ghi_chu": "Chạy python3: in 42 máy cho cả hai, chọn B - trượt expectedOutput như mong đợi."
+  },
+  {
+   "where": "sections[7] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "Đầu ra khớp đúng expectedOutput (17/1700, 11/1650, Chọn máy A). Bỏ min vẫn qua."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Rất nhiều trung tâm dữ liệu cũ chỉ lắp được một nửa số vị trí trong mỗi tủ vì công suất điện cấp cho tủ đã hết. — mức độ phổ biến cần số liệu (vd. khảo sát mật độ công suất tủ) để còn đúng ở 2026-11."
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Exercise và chart cùng cho thấy đúng cơ chế 'cái hết trước' bằng min(vị trí, điện/watt), có số liệu chạy được.",
+ "giong_van": "Câu ngắn, rõ, nhưng chỉ hai heading kiểu nhãn và nhiều câu chép lại giữa lead, explanation, callout, quiz; vài câu gãy ngữ pháp."
+}

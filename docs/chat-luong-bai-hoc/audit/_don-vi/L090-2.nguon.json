@@ -1,0 +1,34 @@
+{
+  "unit": "L090-2",
+  "claims": [
+    {
+      "slug": "doi-ten-mon-dich-sang-tieng-anh",
+      "where": "sections[3].text (liên quan: practicePrompt.options[0], practicePrompt.explanation)",
+      "quote": "«cà phê trứng» không phải cà phê pha trứng sống",
+      "claim": "Cà phê trứng không phải cà phê pha trứng sống; lớp kem là lòng đỏ đánh bông.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://tarasmulticulturaltable.com/ca-phe-trung-vietnamese-egg-coffee/", "trich": "The egg yolks are not cooked."},
+        {"url": "https://kvalifood.com/posts/vietnamese-egg-coffee/", "trich": "cooked slightly by the steam from the hot coffee but remains essentially raw"},
+        {"url": "https://guide.michelin.com/my/en/article/dining-in/how-to-make-vietnam-egg-coffee-the-michelin-way", "trich": "whipped with sugar and gently warmed"}
+      ],
+      "de_xuat": "Sửa câu thành: «cà phê trứng» không phải trứng đập vào cà phê, mà là lớp kem lòng đỏ đánh bông với sữa đặc (thường là lòng đỏ sống, chỉ ấm lên nhờ cốc nước nóng/cà phê) phủ lên trên. Giải thích practicePrompt nên bỏ hàm ý nỗi lo trứng sống là hiểu nhầm; mô tả trên menu nên trung thực (whipped egg yolk cream) để khách tự quyết.",
+      "ghi_chu": "Cách làm phổ biến: lòng đỏ đánh bông với sữa đặc/đường, không nấu chín; cốc thường đặt trong bát nước nóng giữ ấm nên lòng đỏ chỉ ấm, về cơ bản vẫn sống. Bản gốc ở Metropole theo Michelin có làm ấm nhẹ, nhưng không phải nấu chín. Phần đúng của bài: nó không phải trứng pha lẫn vào cà phê, mà là lớp kem phủ trên. Phần sai: câu ngầm bảo khách khỏi lo trứng sống, trong khi thường đúng là lòng đỏ sống - thông tin an toàn thực phẩm (phụ nữ mang thai, người miễn dịch yếu)."
+    },
+    {
+      "slug": "mini-du-an-menu-mot-trang",
+      "where": "quiz[1] (options[0] là phương án sai; đáp án correct=1); liên quan keyTakeaways[2]",
+      "quote": "Liệt kê đầy đủ mọi chất gây dị ứng của từng món cho khách yên tâm",
+      "claim": "Bài coi việc liệt kê đầy đủ chất gây dị ứng là lựa chọn sai, và khuyên chỉ ghi dòng nhắc khách hỏi nhân viên; ngầm định quán ở Việt Nam không bắt buộc công bố chất gây dị ứng trên thực đơn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://faolex.fao.org/docs/pdf/vie243134V.pdf", "trich": "Toàn văn NĐ 46/2026/NĐ-CP: không có cụm «dị ứng» hay «thực đơn»"},
+        {"url": "https://english.luatvietnam.vn/decree-no-111-2021-nd-cp-dated-december-09-2021-of-the-government-amending-and-supplementing-a-number-of-articles-of-the-governments-decree-no-43-213912-Doc1.html", "trich": "Unpackaged fresh food and processed food, sold directly to consumers"}
+      ],
+      "de_xuat": "Không cần sửa nội dung. Có thể thêm một câu: ở EU/UK quán ăn bắt buộc cung cấp thông tin 14 nhóm chất gây dị ứng; nếu phục vụ khách quốc tế hoặc chuỗi có chuẩn riêng thì làm theo chuẩn đó - nhưng vẫn chỉ ghi điều bếp đã xác nhận.",
+      "ghi_chu": "Đã tải toàn văn NĐ 46/2026/NĐ-CP (thay NĐ 15/2018, hiệu lực 16/04/2026 theo nguồn thứ cấp) và tìm trong văn bản: không có quy định nào về chất gây dị ứng hay thực đơn của cơ sở dịch vụ ăn uống. NĐ 43/2017 sửa bởi NĐ 111/2021 về nhãn hàng hóa loại trừ thực phẩm không bao gói bán trực tiếp cho người tiêu dùng, và văn bản không nhắc 'allergen'. Chưa tra Thông tư của Bộ Y tế/QCVN về ghi nhãn; kết luận dựa trên việc không tìm thấy nghĩa vụ trong hai văn bản chính. Bài không khẳng định gì về luật, nên lời khuyên «nhắc khách hỏi nhân viên, không cam kết» không trái luật VN. Lưu ý trạng thái hiệu lực NĐ 46/2026 từng bị tạm ngưng rồi có hiệu lực lại - nên kiểm lại nếu bài sau này dẫn văn bản."
+    }
+  ]
+}

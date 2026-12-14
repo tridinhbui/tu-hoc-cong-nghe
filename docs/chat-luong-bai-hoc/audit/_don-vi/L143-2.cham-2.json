@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "du-an-nho-bo-25-cau-hoi-kho-de-thu-bot-truoc-khi-dung",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+    "total": 67.5,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng và gắn việc thật (aiLab, scenario, application), nhưng không có paragraph nào giải thích vì sao bot gục ở câu hai ý/hỏi vòng hay vì sao sửa câu dặn làm hỏng câu khác, và chỉ một heading. quiz[0].explanation gọi đáp án theo vị trí ('Câu đầu có hai câu hỏi khác nhau') trong khi đáp án đã bị đảo sang index 2 (High); quiz[1] có nhiễu gần vô lý (đếm chữ, dịch sang tiếng Anh) và đáp án là phương án ngắn nhất duy nhất."
+  }
+]

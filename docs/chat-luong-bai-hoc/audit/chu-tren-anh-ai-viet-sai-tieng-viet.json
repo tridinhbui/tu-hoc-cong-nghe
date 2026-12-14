@@ -1,0 +1,119 @@
+{
+ "slug": "chu-tren-anh-ai-viet-sai-tieng-viet",
+ "id": 2332,
+ "unit": "L115-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 57.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[1].explanation",
+   "quote": "Gõ chữ trong công cụ thiết kế thì từng ký tự đúng như bạn gõ.",
+   "loai": "ky-thuat",
+   "vi_sao": "Cách sửa chính của bài được dạy như chắc chắn đúng, nhưng gõ đúng chưa đủ: nhiều phông chữ (nhất là phông trang trí) không có đủ glyph tiếng Việt, nên dấu bị rơi sang phông dự phòng, lệch vị trí hoặc chồng sai ở ơ/ư/ẫ/ặ. Người học làm đúng quy trình của bài vẫn ra poster sai dấu. Bài không có một chữ nào về chọn phông hỗ trợ tiếng Việt.",
+   "nguon": null,
+   "de_xuat": "Thêm vào flow bước 'Gõ chữ trong công cụ thiết kế': chọn phông có hỗ trợ tiếng Việt và thử gõ 'ẫ ặ ữ ợ' trước khi chốt; sửa lời giải thành 'từng ký tự là ký tự bạn gõ - miễn là phông có đủ dấu tiếng Việt'.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[0]",
+   "quote": "AI vẽ chữ như hình, không gõ từng ký tự, nên dấu và nét dễ sai",
+   "loai": "thoi-diem",
+   "vi_sao": "Bài trình bày lỗi chữ như đặc tính cố định của AI tạo ảnh. Từ 2025 nhiều mô hình (GPT-image, Ideogram, Imagen, Gemini image) hiển thị chữ chính xác hơn hẳn, kể cả một phần tiếng Việt; dấu vẫn có thể sai nên lời khuyên 'đọc từng dấu' vẫn đúng, nhưng 'hay sai' có thể đã lỗi thời với mô hình hiện hành.",
+   "nguon": null,
+   "de_xuat": "Viết: 'Chữ trong ảnh được vẽ ra chứ không gõ ra; mô hình mới sai ít hơn nhưng dấu tiếng Việt vẫn là chỗ dễ sai nhất, nên luôn đọc lại.'",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "AI có thể tạo ra một chữ trông như tiếng Việt nhưng không có nghĩa, và bạn chỉ phát hiện khi đọc chậm.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế 'AI vẽ chữ như hình' chỉ được nêu, không giải thích vì sao riêng dấu tiếng Việt hay sai (dấu là nét nhỏ, ít điểm ảnh; dữ liệu có chữ Việt ít; mô hình nhận câu dưới dạng token chứ không theo từng ký tự). Phép so sánh hay nhất (người vẽ giỏi nhưng không biết chữ) nằm trong feynman, ở mục gập mà phần lớn người học không mở.",
+   "nguon": null,
+   "de_xuat": "Thêm một đoạn cơ chế ngay sau đoạn này, đưa ý 'người vẽ giỏi mà không biết chữ' ra thân bài.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Một poster, một dấu lạ",
+   "loai": "bien-tap",
+   "vi_sao": "Một heading duy nhất, là nhãn tình huống; đọc riêng heading không ra lập luận.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề, vd. 'Chữ trong ảnh AI được vẽ, không được gõ', 'Tách việc: AI làm nền, người gõ chữ'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[3]",
+   "quote": "Chữ chỉ sai khi bạn dùng máy tính cũ hoặc màn hình nhỏ",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu không phải sai lầm thật; cùng câu có 'AI chưa được học bất kỳ chữ nào của tiếng Việt' và 'cố tình bỏ bớt'. Câu duy nhất hỏi cơ chế trở thành câu chọn được mà không cần hiểu.",
+   "nguon": null,
+   "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Do prompt gõ không dấu nên AI vẽ thiếu dấu' hoặc 'Do ảnh nén JPG làm mất nét dấu'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[0]",
+   "quote": "AI vẽ hình, bạn gõ chữ, và mắt bạn đọc từng dấu.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng câu xuất hiện ở feynman.oneLiner, summary.keyIdea, summary.formula, keyTakeaways[0–2], diagram và closing; closing không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Cho closing một góc nhìn khác, vd. tách việc theo thế mạnh: thứ cần đẹp giao AI, thứ cần đúng tuyệt đối giữ ở tay người.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "explanation",
+   "quote": "Người xem nước ngoài tiếng Việt cũng thấy lỗi dấu.",
+   "loai": "bien-tap",
+   "vi_sao": "Câu sai ngữ pháp, không rõ nghĩa (có lẽ định bác phương án 'người xem không để ý kỹ dấu').",
+   "nguon": null,
+   "de_xuat": "Viết: 'Còn người xem đọc tiếng Việt nhận ra lỗi dấu ngay, kể cả khi chỉ lướt qua.'",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].nodes.bad_send.text",
+   "quote": "Họ không nói gì nhưng bạn thấy nhiều người bình luận về lỗi chữ",
+   "loai": "bien-tap",
+   "vi_sao": "Poster gửi riêng cho đối tác, nhưng hệ quả lại là 'nhiều người bình luận' - không rõ bình luận ở đâu, tình huống tự mâu thuẫn.",
+   "nguon": null,
+   "de_xuat": "Viết: 'Đối tác chuyển tiếp poster trong nội bộ của họ, và lỗi chữ được nhắc lại trong buổi họp.'",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "toan-bai",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code/exercise, không có mã trong question; không có gì để chạy."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "AI vẽ chữ như hình, không gõ từng ký tự, nên dấu và nét dễ sai — Ở 2026-11, các mô hình tạo ảnh phổ biến còn hay sai dấu tiếng Việt không, và mô hình nào hiển thị chữ tiếng Việt đúng ổn định?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Quy trình tách việc (AI làm nền không chữ, người gõ chữ, đọc từng dấu) cụ thể, và aiLab cho thấy rõ hệ quả của từng phần prompt.",
+ "giong_van": "Câu ngắn, giọng gần gũi, phép so sánh người vẽ giỏi mà không biết chữ rất trúng; có một câu sai ngữ pháp trong explanation và cả bài chỉ một heading nhãn."
+}

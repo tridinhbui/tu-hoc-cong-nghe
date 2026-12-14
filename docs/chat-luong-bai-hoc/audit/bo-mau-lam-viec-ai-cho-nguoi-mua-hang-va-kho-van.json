@@ -1,0 +1,110 @@
+{
+  "slug": "bo-mau-lam-viec-ai-cho-nguoi-mua-hang-va-kho-van",
+  "id": 2159,
+  "unit": "L097-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ép dùng vì đã mất công là thiên kiến chi phí đã bỏ.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi về mẫu ba tháng không ai dùng (hỏi người dùng, sửa hoặc bỏ mẫu) và khái niệm thiên kiến chi phí đã bỏ không được dạy trong thân bài. Thân bài chỉ có vòng 'thử với đồng nghiệp, sửa chỗ họ vướng'; ý 'bỏ đồ hỏng' chỉ nằm trong feynman, khối bị gập vào 'Học sâu hơn'. Người học đoán được đáp án nhưng đó là suy luận chung chứ không phải điều bài đã dạy.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3] (hoặc thay list sections[9]) bằng một đoạn về vòng đời mẫu: mẫu không ai dùng là tín hiệu, hỏi lý do, sửa hoặc gỡ khỏi bộ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items",
+      "quote": "Bước 1 - Chọn ba việc lặp lại bạn làm nhiều nhất trong chặng này.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list năm bước lặp gần nguyên văn flow sections[4] (năm bước cùng thứ tự), diagram, keyTakeaways và application.message. Cùng một quy trình xuất hiện năm lần, trong khi phần vì sao (vì sao chỗ trống + ví dụ bịa an toàn hơn che tay, ai quyết quy tắc dữ liệu, làm sao biết mẫu đã cũ) không có ở đâu.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list sections[9] thành paragraph nói cơ chế: vì sao danh sách kiểm phải đi cùng mẫu, cách quyết định một dòng dữ liệu được dán hay phải che, khi nào cập nhật ngày.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 5 - Cho một đồng nghiệp thử rồi sửa chỗ họ vướng.",
+      "loai": "su-pham",
+      "vi_sao": "Hai khối liệt kê liền nhau (list sections[9] rồi closing sections[10]) không có đoạn nối, vi phạm luật hình dạng 1 của chuẩn mục 2.",
+      "nguon": null,
+      "de_xuat": "Đổi list thành paragraph (xem đề xuất trên) là xử lý luôn chuỗi liệt kê.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bộ mẫu là nơi bạn đặt cách làm đó để người khác dùng, sửa và giữ cho mới.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một paragraph và một heading. Cơ chế được nêu chứ không giải thích: không nói vì sao chỗ trống {…} tốt hơn thư thật đã che, quy tắc dữ liệu được quyết dựa trên gì, hay khi nào một mẫu được coi là cũ. Mức T2 = 2 theo rubric ('cơ chế chỉ nêu').",
+      "nguon": null,
+      "de_xuat": "Viết paragraph sections[3] thành 3–4 đoạn mở bằng cụm in đậm: vấn đề, mẫu có chỗ trống, quy tắc dữ liệu, vòng đời mẫu (ngày cập nhật, người phụ trách, gỡ mẫu chết).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Mẫu yêu cầu có chỗ trống, danh sách kiểm kết quả và quy tắc dữ liệu, kèm ai phụ trách",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 85 ký tự, ba phương án nhiễu 46–53 ký tự: vừa là phương án dài nhất duy nhất vừa ngoài dải ±20% (AGENTS.md luật 6). Cùng hình dạng ở openingOptions[0] (87 so với 51–65), practicePrompt.options[0] (92 so với 54–63) và quiz[3].options[2]. Câu hỏi này còn chỉ hỏi định nghĩa và các nhiễu yếu ('Càng nhiều mẫu càng tốt').",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu bằng một sai lầm thật (ví dụ 'Mẫu yêu cầu có chỗ trống và ví dụ đầu ra, còn quy tắc dữ liệu để mỗi người tự nhớ'), không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Cách xưng hô, vì AI không biết vai vế trong công ty",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: AI thật sự không biết vai vế, và chính lời giải thừa nhận 'bạn chỉ cần dặn rõ vai vế trong mẫu'. Câu hỏi 'phần nào không nên giao cho AI tự quyết' không có chữ 'quan trọng nhất', nên người hiểu bài vẫn bảo vệ được phương án này. Đáp án đúng vẫn rõ ràng hơn nên chưa tới mức High.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'phần nào AI không được tự quyết dù đã dặn kỹ' hoặc đổi nhiễu sang một sai lầm không bảo vệ được.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Công cụ AI không đọc ghi chú của bạn để nhớ.",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định tuyệt đối, trong khi nhiều trợ lý hiện có tính năng ghi nhớ giữa các cuộc và không gian dự án lưu tài liệu/hướng dẫn; bài bo-nho-cua-cong-cu-nho-gi-ve-ban dạy rằng 'một số công cụ lưu vài điều về bạn'. Câu mở đầu của chính bài này viết thận trọng hơn ('AI không chắc nhớ giữa các lần dùng').",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Kể cả công cụ có bộ nhớ cũng không dùng ngày cập nhật để biết mẫu còn đúng; đó là thông tin cho người đọc.'",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[2].text",
+      "quote": "đặt 200 thùng giấy A4 giá 45.000 đồng mỗi ram",
+      "loai": "bien-tap",
+      "vi_sao": "Đơn vị lệch trong cùng câu: đặt theo thùng nhưng giá theo ram. Đây là câu trả lời 'xấu' minh hoạ, nhưng lỗi không phải là điều khối muốn dạy (khối dạy lộ dữ liệu thật và điều khoản tự thêm), nên dễ gây rối.",
+      "nguon": null,
+      "de_xuat": "Thống nhất đơn vị: '200 thùng giấy A4 giá 450.000 đồng mỗi thùng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise và không có mã trong question. Đã đọc aiLab (mỗi part đúng một lựa chọn good, response đầy đủ yêu cầu cả ba part) và scenario (mọi nhánh tới ending, không vòng lặp). Đo độ dài phương án bằng python3."}
+  ],
+  "cau_can_tra_nguon": [
+    "Công cụ AI không đọc ghi chú của bạn để nhớ. — các trợ lý phổ biến ở 2026-11 có tính năng ghi nhớ/dự án lưu tài liệu không; câu tuyệt đối này còn đúng tới mức nào?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "bo-nho-cua-cong-cu-nho-gi-ve-ban", "noi_dung": "Bài kia dạy 'một số công cụ lưu vài điều về bạn để dùng lần sau'; quiz[1].explanation ở đây nói tuyệt đối 'Công cụ AI không đọc ghi chú của bạn để nhớ'. Mâu thuẫn nhẹ, câu mở đầu của bài này thì khớp."}
+  ],
+  "diem_manh": "Ví dụ gắn chặt việc thật của người mua hàng: aiLab biến một thư đặt hàng thật thành mẫu có chỗ trống và cho thấy ba kết quả khác nhau, scenario nói rõ hậu quả của ví dụ thật lộ giá nhà cung cấp.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn, nhưng bài gần như chỉ có một heading và một đoạn văn, cùng quy trình năm bước lặp ở flow, list, diagram, keyTakeaways và application nên đọc giống mục lục hơn lời giải thích."
+}

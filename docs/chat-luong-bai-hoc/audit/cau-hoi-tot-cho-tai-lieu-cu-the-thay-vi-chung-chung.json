@@ -1,0 +1,111 @@
+{
+  "slug": "cau-hoi-tot-cho-tai-lieu-cu-the-thay-vi-chung-chung",
+  "id": 2282,
+  "unit": "L110-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Ba câu về thời hạn, mức phạt và điều kiện chấm dứt",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nêu giới hạn của câu hỏi hẹp: nó chỉ tìm được điều bạn đã biết để hỏi. Chuẩn bị ký hợp đồng chỉ bằng ba câu này bỏ sót điều khoản bất ngờ (tự gia hạn, giới hạn trách nhiệm, bồi thường) — đúng loại rủi ro tóm tắt định hướng có thể làm lộ ra. Thiếu \"khi nào câu hỏi rộng có ích\" khiến bài nghiêng thành \"đừng bao giờ tóm tắt\".",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph một đoạn: hỏi một câu định hướng (\"hợp đồng có điều khoản nào bất thường về chi phí hay trách nhiệm không, chỉ rõ điều khoản\") rồi mới hỏi hẹp; với hợp đồng thật, ba câu hẹp không thay cho rà soát của pháp chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Có nhiều câu hỏi nhỏ dồn vào chung một câu dài",
+      "loai": "su-pham",
+      "vi_sao": "Câu này bị coi là sai, nhưng phương án \"good\" của aiLab (sections[7].parts[1].options[0]) là \"Trả lời ba câu: thời hạn thanh toán, mức phạt khi giao trễ, điều kiện chấm dứt.\" — ba câu trong một yêu cầu — và đáp án practicePrompt \"Chỉ số nào giảm so với quý trước và theo báo cáo vì sao\" gộp hai câu hỏi, trong khi kịch bản tách chúng thành hai. Bài không phân biệt danh sách câu hỏi đánh số trong một tin nhắn với một câu ghép dài.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong list hoặc paragraph: liệt kê nhiều câu hẹp, đánh số, trong một tin nhắn là được; cái hại là câu ghép không tách ý. Sửa lời giải quiz[2] theo đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ba câu hỏi hẹp thường đáng giá hơn một bản tóm tắt dài.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài lặp nhiều lần rằng tóm tắt \"chọn theo mức phổ biến\" (explanation, quiz[0].explanation, feynman, aiLab) mà không giải thích vì sao câu hỏi hẹp cho kết quả tốt hơn — câu hỏi có từ khoá cụ thể giúp tìm đúng đoạn, và câu trả lời ngắn gắn một điều khoản thì kiểm được.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối cơ chế với bài 1 (bước chọn đoạn): câu hỏi càng có con số, hạn, tên điều khoản thì càng dễ tìm đúng đoạn và càng dễ kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Mười câu hỏi giống hệt nhau chỉ khác vài từ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật mắc (AGENTS.md luật 3); cùng kiểu quiz[4].options[1] \"Chỉ đọc câu trả lời đầu tiên vì thường đúng nhất\" và quiz[3].options[2] \"Câu hỏi về lịch sử của công ty đối tác trên mạng\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Một câu: hợp đồng này có điều khoản nào bất lợi cho tôi không\" (rộng và cần nhận định).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "câu hỏi cụ thể chọn thay bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Câu nói ngược ý bài: chính bạn chọn qua câu hỏi cụ thể; còn \"chọn thay bạn\" là điều summary.keyIdea dùng để chê câu chung chung (\"để nó tự chọn thay bạn\").",
+      "nguon": null,
+      "de_xuat": "Viết: \"câu hỏi cụ thể để bạn tự chọn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "Bạn đọc lại hai đoạn gốc, khớp với câu trả lời",
+      "loai": "bien-tap",
+      "vi_sao": "Lựa chọn dẫn tới nút này là \"Mở đúng trang được trích cho từng câu\" (ba câu), và câu cuối nút nói \"ba điều đã kiểm\"; \"hai đoạn\" lệch số.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"ba đoạn gốc\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6]",
+      "quote": "Bắt đầu bằng việc bạn sẽ làm, không phải bằng công cụ.",
+      "loai": "bien-tap",
+      "vi_sao": "Chuỗi flow → comparison → list liền nhau không đoạn nối; list nhắc lại các bước của flow. Một heading duy nhất, cơ chế nằm trong một paragraph bốn câu.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph mang cơ chế hoặc giới hạn của câu hỏi hẹp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "\"Tóm tắt\" làm công cụ tự quyết định điều gì quan trọng, và nó chọn theo cách chung nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở whyItMatters, explanation, quiz[0].explanation, keyTakeaways[0], summary.keyIdea và feynman.oneLiner; các trường sau không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở whyItMatters; viết lại summary.keyIdea và closing theo góc khác (ví dụ: câu hỏi hẹp là cách biến việc kiểm thành khả thi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab cho thấy rõ ba phản hồi khác nhau theo cách hỏi, kể cả phản hồi tự thêm \"0,5% mỗi ngày\" không kiểm được.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng cùng một ý \"tóm tắt để công cụ tự chọn\" lặp ở sáu trường và heading chỉ có một."
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "kho-tu-xa-push-pull-clone",
+  "id": 1306,
+  "unit": "L059-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].text",
+      "quote": "Cách xử lý là pull về, hoà giải nếu cần, rồi push lại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã chạy trên git 2.39.5 cấu hình trống: khi push bị từ chối vì cả hai bên đều có commit mới (đúng tình huống bài dạy), git pull không gộp mà dừng với 'fatal: Need to specify how to reconcile divergent branches.' Bài dạy như công thức 'git pull = git fetch + git merge' (summary.formula, keyTakeaways[2], quiz[2].explanation) và câu mở đầu chọn 'bằng git pull', nên người học làm theo sẽ gặp lỗi fatal chưa được dạy. Khối mã thì dùng git pull --rebase, mâu thuẫn ngầm với lời.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: từ Git 2.33 trở đi, khi hai bên đã rẽ nhau mà chưa cấu hình pull.rebase, git pull đòi chọn cách; dùng git pull --rebase (như khối mã) hoặc --no-rebase, hoặc đặt git config pull.rebase một lần.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].code",
+      "quote": "! [rejected]  main -> main (fetch first)   # xảy ra khi bạn quên bước trên",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: sau khi đã git fetch mà quên pull --rebase, push bị từ chối với lý do '(non-fast-forward)'; '(fetch first)' chỉ xuất hiện khi máy chưa fetch. Dòng này lại đứng ngay sau git push của bước đã rebase, nên đọc tuần tự như thể push sau rebase vẫn bị từ chối. git remote -v cũng thiếu dòng (push).",
+      "nguon": null,
+      "de_xuat": "Đưa lần push bị từ chối lên đầu bản ghi (trước fetch, với '(fetch first)'), rồi kết bằng push thành công; thêm dòng origin ... (push).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Không có cơ chế nào trong Git hay ở các dịch vụ lưu trữ tự xoá commit đã đẩy lên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Git gc có xoá commit không còn được tham chiếu sau thời hạn - chính điều phương án nhiễu options[3] mô tả là có thật. Phương án vẫn sai vì commit trên nhánh chung còn được trỏ tới, nhưng lời giải phủ nhận tuyệt đối thay vì nói vì sao nó không áp dụng ở đây.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Git chỉ dọn commit không còn nhánh nào trỏ tới; commit trên nhánh chung chỉ rơi vào trạng thái đó khi có người ghi đè bằng --force'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một kho công khai có lịch sử commit đều đặn nói được nhiều điều mà hồ sơ xin việc không nói được",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý 'kho công khai là bằng chứng nghề nghiệp' lặp ở whyItMatters, sections[9].items[2], closing và realWorldExample; ví dụ thật không gắn với cơ chế push/pull mà bài dạy. whyItMatters và lead cũng cùng câu 'máy hỏng là mất hết'.",
+      "nguon": null,
+      "de_xuat": "Đổi realWorldExample sang một sự cố thật về force push hoặc push bị từ chối trong nhóm, giữ ý hồ sơ ở một chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "origin trong Git là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bốn câu hỏi định nghĩa/so sánh lệnh; bài có khối bash và exercise ahead/behind nhưng không câu nào đọc đầu ra (vd. từ dòng 'have 1 and 2 different commits each' suy ra nên làm gì).",
+      "nguon": null,
+      "de_xuat": "Thay câu 'origin là gì' bằng câu đọc đầu ra git status/git push rejected.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[0].def",
+      "quote": "đặt sẵn tên origin",
+      "loai": "su-pham",
+      "vi_sao": "origin chỉ được nhắc lướt trong thân bài; định nghĩa 'tên gợi nhớ, đổi được, có thể có nhiều remote' và origin/main (nhánh theo dõi từ xa) chỉ có trong quiz[0].explanation và flow. Câu quiz[0] hỏi khái niệm mà thân bài dạy rất mỏng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong sections[2] về origin và origin/main, gắn với git remote -v trong khối mã.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].steps[2].detail",
+      "quote": "Đây là lúc nhận ra đây là việc thường ngày.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chung chung, lặp 'đây là', không thêm thông tin vào bước đọc độ lệch.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hệ quả: '1 và 2 nghĩa là đã rẽ nhánh - không fast-forward được, phải gộp hoặc rebase'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra trùng expectedOutput."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Starter báo d vs f '0 ahead, 1 behind' và g vs f 'đã đồng bộ' - trượt đúng như mô tả; phải dùng hiệu tập hợp mới qua."
+    },
+    {
+      "where": "sections[10] code",
+      "ket_qua": "lech",
+      "ghi_chu": "Tái hiện bằng kho bare cục bộ: thông báo diverged khớp; push sau fetch bị từ chối với (non-fast-forward), không phải (fetch first); git pull không cờ khi đã rẽ nhánh thoát 128 với fatal: Need to specify how to reconcile divergent branches."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bật bảo vệ nhánh cho main trên dịch vụ lưu trữ, để không ai push --force vào được. — Trên GitHub hiện nay (branch protection / rulesets) chặn force push có phải mặc định khi bật quy tắc không, và GitLab có tương tự không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập tính ahead/behind bằng hiệu tập hợp tổ tiên giải thích đúng cơ chế đằng sau dòng 'diverged' của git status, và --force-with-lease được dạy kèm lý do.",
+  "giong_van": "Rõ, câu ngắn, giữ lệnh Git nguyên gốc; ý 'kho công khai là bằng chứng nghề nghiệp' lặp ở bốn trường."
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "go-loi-co-phuong-phap",
+    "where": "quiz[4].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thân stem 'Nên làm gì sau khi đã sửa xong một lỗi?' không có tiêu chí phân định (không có 'quan trọng nhất' hay 'để lỗi không quay lại'), và chính explanation thừa nhận ghi tài liệu 'cũng nên làm'. Người làm đúng options[0] bị chấm sai rồi được bảo đó là việc nên làm. Tuy vậy thân bài (sections[9], keyTakeaways[4]) dạy rõ bước viết bài kiểm thử, nên người đã học bài gần như chắc chọn đúng; options[1] có vế 'chuyển sang việc tiếp theo ngay' nên sai rõ hơn. Lỗi có thật ở stem nhưng mức hại thấp hơn High.",
+    "bang_chung": "quiz[4].explanation: 'Xoá dòng in và ghi tài liệu cũng nên làm, nhưng chúng không chặn được lỗi tái diễn.' Stem không có điều kiện giới hạn; options[0] không có từ 'chỉ' hay 'thay cho kiểm thử'."
+  },
+  {
+    "slug": "module-va-thu-vien",
+    "where": "sections[4].caption",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Riêng caption này thì đúng: quy trình requirements.txt rồi pip install -r là cách làm phổ biến. Lỗi nằm ở chỗ caption đặt pip ngang hàng npm, trong khi flow sections[11] bước 3 ('Công cụ ghi tệp khoá') và application.secondary ngầm hiểu lệnh cài sẽ sinh tệp khoá. pip install không ghi tệp khoá nào. Ví dụ mã của bài lại là Python, nên người học Python làm theo application.secondary sẽ không tìm thấy tệp nào. Đây là một khái quát hoá gây hiểu lầm chứ không làm sai phần cốt lõi (tệp khai báo/tệp khoá/Git vẫn đúng với npm, uv, poetry), nên mức Medium.",
+    "bang_chung": "Đã chạy: tạo venv, cd vào thư mục trống proj, chạy 'pip install six' (pip 25.2). Cài thành công (site-packages có six-1.17.0.dist-info), 'ls -la proj' trước và sau đều trống, không có tệp khoá nào được tạo."
+  },
+  {
+    "slug": "doc-tai-lieu-va-thong-bao-loi",
+    "where": "sections[2].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Khẳng định 'Ở phần lớn ngôn ngữ ... dòng cuối mới là loại lỗi và mô tả' sai: Node, Ruby (cùng Java, C#, Go theo định dạng chuẩn của chúng) in loại lỗi và thông điệp ở đầu, khung sâu nhất ngay dưới. Thứ tự 'most recent call last' với loại lỗi ở dòng cuối là đặc trưng của Python. Cùng khẳng định này lặp lại ở explanation và keyTakeaways[0], và đáp án được chấm của câu mở đầu dựa vào nó. Hạ xuống High chứ không giữ Critical vì mọi ví dụ của bài (KeyError, aiLab sorted) đều là Python, và với Python lời khuyên này đúng. Phần sai là câu khái quát cho 'phần lớn ngôn ngữ'.",
+    "bang_chung": "Node v24.7.0: dòng 1 là 'a.js:1' kèm dấu mũ, rồi 'TypeError: Cannot read properties of undefined', rồi các dòng 'at inner', 'at outer'; dòng cuối là 'at Module.executeUserEntryPoint (node:internal/...)'. Ruby 2.6: dòng 1 là \"a.rb:1:in `fetch': key not found: :email (KeyError)\", sau đó là các dòng 'from ...'. Python 3.13: 'Traceback (most recent call last)' và dòng cuối là 'json.decoder.JSONDecodeError: ...'."
+  },
+  {
+    "slug": "doc-tai-lieu-va-thong-bao-loi",
+    "where": "openingOptions[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi 'Bạn gặp một thông báo lỗi dài mười dòng. Nên đọc dòng nào trước?' không giới hạn ngôn ngữ. Với Node và Ruby, dòng đầu tiên đúng là chỗ sâu nhất nơi lỗi xảy ra (Node in file:dòng của câu lệnh hỏng kèm dấu mũ, Ruby in khung sâu nhất kèm loại lỗi), nên phương án nhiễu này đúng cả về lựa chọn lẫn lý do. Người lập trình JavaScript (ngôn ngữ thứ hai của chặng) chọn đúng thì lại bị chấm sai. Lỗi này cùng gốc với sections[2].text.",
+    "bang_chung": "Node v24.7.0, dòng 1: '.../a.js:1', dòng 2 là mã nguồn kèm dấu ^ đặt dưới o.email.toUpperCase. Ruby 2.6, dòng 1: \"a.rb:1:in `fetch': key not found: :email (KeyError)\"."
+  },
+  {
+    "slug": "doc-tai-lieu-va-thong-bao-loi",
+    "where": "keyTakeaways[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thân bài có nói chiều đọc: sections[2] ghi 'họ đọc từ dưới lên', explanation ghi 'lần ngược lên dấu vết', flow sections[11] có tên 'Đọc một thông báo lỗi từ dưới lên'. Theo chiều đó thì 'dòng đầu tiên thuộc dự án' là cau_hinh.py, tức là đúng. Vì vậy lời buộc 'không nói chiều đọc' bị thổi phồng khi xét cả bài. Dù vậy, keyTakeaways[1] đứng riêng, ngay sau 'Đọc dòng cuối', đặt 'cuối' cạnh 'đầu tiên' nên dễ hiểu là quét từ trên xuống. Callout sections[3] ('Quét tìm dòng đầu tiên') và quiz[0].explanation cũng không nêu chiều. Với Python, quét từ trên xuống gặp main.py trước, không phải chỗ gọi sai thư viện. Mơ hồ có thật nhưng ngữ cảnh gỡ được một phần, nên Medium.",
+    "bang_chung": "Python 3.13, main.py -> cau_hinh.py -> json.loads: các khung theo thứ tự từ trên xuống là main.py line 2, cau_hinh.py line 3, json/__init__.py, json/decoder.py x2, rồi đến JSONDecodeError. Khung đầu tiên thuộc dự án khi quét từ trên xuống là main.py; khi quét từ dưới lên là cau_hinh.py."
+  }
+]

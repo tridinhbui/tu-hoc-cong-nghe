@@ -1,0 +1,72 @@
+{
+  "unit": "L035-2",
+  "claims": [
+    {
+      "slug": "nhip-lam-viec-ben",
+      "where": "sections[2].text (cũng ở diagram[1].label, keyTakeaways[1], quiz[1])",
+      "quote": "Số giờ tập trung sâu thật sự mà một người duy trì được là vài giờ mỗi ngày, và con số đó khá ổn định dù bạn ngồi bao lâu.",
+      "claim": "Tập trung sâu chỉ duy trì được vài giờ/ngày và con số này ổn định bất kể ngồi bao lâu.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu giữ, dẫn nguồn cụ thể (ví dụ nghiên cứu luyện tập có chủ đích của Ericsson và cộng sự 1993, khoảng 4 giờ/ngày ở người luyện tập trình độ cao) và làm mềm phần 'khá ổn định dù bạn ngồi bao lâu' thành nhận định thực hành chứ không phải kết quả đo.",
+      "ghi_chu": "Hết lượt tìm kiếm web của phiên trước khi tra được nguồn cho khẳng định này. Theo hiểu biết chung, con số 'khoảng 4 giờ/ngày' đến từ nghiên cứu luyện tập có chủ đích (nhạc công), không phải đo trên lập trình viên, và chưa thấy nghiên cứu nào đo 'tính ổn định bất kể số giờ ngồi'. Không hạ thành sai."
+    },
+    {
+      "slug": "nhip-lam-viec-ben",
+      "where": "explanation (ý tương tự ở sections[3].text)",
+      "quote": "Đây là lý do các đo lường trong ngành cho thấy làm thêm giờ kéo dài không tăng được tổng sản lượng",
+      "claim": "Đo lường trong ngành cho thấy làm thêm giờ kéo dài không tăng tổng sản lượng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://docs.iza.org/dp8129.pdf",
+          "trich": "Output at 70 hours differs little from output at 56 hours"
+        }
+      ],
+      "de_xuat": "Ghi rõ nguồn và ngành. Bằng chứng vững nhất đã mở được (Pencavel 2014) đo công nhân sản xuất đạn dược thời Thế chiến I, không phải ngành phần mềm, nên không thể dùng nó để dựng thế đối lập 'chân tay thì thẳng, tư duy thì không'. Có thể viết: 'Ngay cả với lao động sản xuất, nghiên cứu cho thấy quá khoảng 50 giờ/tuần sản lượng tăng chậm dần, và 70 giờ không hơn 56 giờ bao nhiêu'.",
+      "ghi_chu": "Pencavel (IZA DP 8129, đã mở): dưới 49 giờ/tuần sản lượng tỷ lệ với giờ làm, trên 49 giờ tăng chậm dần, cực đại khoảng 63 giờ. Kết quả này ủng hộ ý 'làm thêm kéo dài không tăng sản lượng', nhưng đo ở lao động chân tay. Không tìm được (do hết lượt tìm kiếm) một đo lường riêng cho ngành phần mềm, nên 'trong ngành' (nghề này) vẫn chưa xác minh."
+    },
+    {
+      "slug": "nhip-lam-viec-ben",
+      "where": "sections[3].text (cũng ở explanation: 'thêm giờ thì thêm sản lượng theo tỷ lệ khá thẳng')",
+      "quote": "Trong công việc chân tay, thêm giờ thì thêm sản lượng khá thẳng.",
+      "claim": "Với lao động chân tay, sản lượng tăng gần tuyến tính theo giờ làm thêm.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://docs.iza.org/dp8129.pdf",
+          "trich": "The relationship is nonlinear: below an hours threshold, output is proportional to hours"
+        },
+        {
+          "url": "https://docs.iza.org/dp8129.pdf",
+          "trich": "a maximum of output occurs at about 63 hours"
+        }
+      ],
+      "de_xuat": "Sửa thành: 'Ngay cả công việc chân tay cũng chỉ thêm giờ thì thêm sản lượng tới một ngưỡng (khoảng 49-50 giờ/tuần); quá ngưỡng đó sản lượng tăng chậm dần rồi đứng lại. Công việc tư duy còn chạm ngưỡng sớm hơn và để lại lỗi phải sửa.' Sửa đồng bộ câu tương ứng trong explanation.",
+      "ghi_chu": "Mâu thuẫn trực tiếp với Pencavel: 'khá thẳng' chỉ đúng dưới khoảng 49 giờ/tuần; đúng vùng làm thêm giờ kéo dài (chủ đề của bài) thì quan hệ là phi tuyến, giờ biên âm sau khoảng 63 giờ, và làm Chủ nhật bị Ủy ban Sức khỏe Công nhân Đạn dược (HMWC) phê phán. Người học không bị hại trực tiếp nhưng tiếp nhận một tương phản sai, nên Medium."
+    },
+    {
+      "slug": "nhip-lam-viec-ben",
+      "where": "sections[5].right.text (ý tương tự ở realWorldExample.description)",
+      "quote": "Việc lấy lại trạng thái tập trung sâu mất lâu hơn nhiều lần so với bản thân lần ngắt.",
+      "claim": "Thời gian lấy lại tập trung sâu sau một lần bị ngắt dài gấp nhiều lần chính lần ngắt.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://ics.uci.edu/~gmark/CHI2005.pdf",
+          "trich": "it took an average length of time of 25 min. 26 sec"
+        },
+        {
+          "url": "https://ics.uci.edu/~gmark/chi08-mark.pdf",
+          "trich": "people completed interrupted tasks in less time with no difference in quality"
+        }
+      ],
+      "de_xuat": "Giữ ý định tính nhưng đừng trình bày như kết quả đo. Nếu muốn dẫn số liệu, dẫn đúng nghiên cứu gốc: Mark, Gonzalez & Harris (CHI 2005) quan sát 24 nhân viên tri thức; việc bị ngắt mà được quay lại trong ngày thì trung bình sau khoảng 25 phút, xen giữa trung bình 2,26 việc khác. Con số này là thời gian đến lúc quay lại, không phải thời gian lấy lại tập trung sâu.",
+      "ghi_chu": "Con số phổ biến '23 phút' bắt nguồn từ Mark 2005 (25 phút 26 giây; 22 phút 37 giây với ngắt từ bên ngoài) và đo khoảng thời gian trước khi quay lại việc, có xen các việc khác, chứ không đo 'phục hồi trạng thái tập trung'. Nghiên cứu không so với độ dài bản thân lần ngắt, nên vế 'lâu hơn nhiều lần so với lần ngắt' chưa có số đo trực tiếp. Mark, Gudith & Klocke (CHI 2008) còn thấy việc bị ngắt được làm xong nhanh hơn nhưng căng thẳng hơn. Hết lượt tìm kiếm trước khi tra được Iqbal & Horvitz (CHI 2007)."
+    }
+  ]
+}

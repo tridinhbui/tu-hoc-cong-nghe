@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "dat-ten-tieu-de-noi-luon-ket-luan-thay-vi-ten-bang",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Trong lib/lessons-data, quiz[0] có correct: 3 = 'Số đơn giảm 3 tuần liền, nhiều nhất ở Đà Nẵng'; options[0] là 'Biểu đồ số đơn hàng của toàn bộ công ty chúng ta', một tên bảng. Lời giải mở bằng 'Câu đầu nói thẳng điều cần thấy' rồi 'Ba câu còn lại đều là tên gọi' - rõ ràng tham chiếu vị trí, viết theo thứ tự soạn (đáp án đúng đứng đầu) trước khi balanceLessonQuizzes xáo. Người học thấy lời giải khen phương án 0, đúng là một tên bảng. Đây là câu có chấm điểm, lời giải mâu thuẫn trực tiếp với đáp án.",
+    "bang_chung": "node đọc lib/lessons-data/dat-ten-tieu-de-noi-luon-ket-luan-thay-vi-ten-bang.json: correct=3, options[0]='Biểu đồ số đơn hàng của toàn bộ công ty chúng ta', explanation bắt đầu 'Câu đầu nói thẳng điều cần thấy và nơi tập trung.'"
+  },
+  {
+    "slug": "du-an-nho-mot-bieu-do-tu-bang-cua-ban-kem-mot-cau-ket-luan",
+    "where": "sections[8].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phản hồi requires [data, question, ask] là phần thưởng khi lắp đủ ba phần tốt. Tiêu đề AI đề xuất 'Phòng ban nào dùng ít phép nhất cần được nhắc sắp xếp nghỉ' chỉ là câu hỏi/chủ đề, không nêu phòng nào, không có số - trái với bước 4 của chính bài (sections[4]: 'Đặt tiêu đề là một câu kết luận, đúng với số liệu') và với sections[9] dùng tiêu đề kết luận đúng mẫu 'Phòng Kế toán dùng ít phép nhất'. AI đã được đưa 6 số nên có thể nêu tên phòng; câu 'Hãy đối chiếu tiêu đề với 6 số của bạn' không chỉ ra tiêu đề chưa phải kết luận. Lỗi có thật nhưng nằm ở khối thực hành không chấm điểm, nên hạ xuống Medium.",
+    "bang_chung": "sections[4].items[3]='Đặt tiêu đề là một câu kết luận, đúng với số liệu.'; sections[9].nodes.s1 dùng tiêu đề 'Phòng Kế toán dùng ít phép nhất'; responses[0] tiêu đề không có tên phòng hay số."
+  },
+  {
+    "slug": "truc-tung-khong-bat-dau-tu-0-cot-cao-gap-ba-lan-that",
+    "where": "summary.formula",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài định nghĩa 'chênh thật giữa hai cột' là cột lớn hơn cột nhỏ bao nhiêu phần trăm; (lớn − nhỏ) ÷ nhỏ đúng cho phép so đó, và câu '110 lớn hơn 100 là 10%' vẫn đúng dù thứ tự thời gian là giảm. Mọi ví dụ, quiz, practicePrompt và realWorldExample trong bài đều là mức tăng (100→110, 50→55), nơi công thức trùng với % thay đổi trên mốc. Kỹ năng bài dạy là phát hiện trục bị cắt phóng đại (10% so với 200%), và khác biệt 10% so với 9,1% không đổi kết luận đó. Lời buộc 'báo sai mọi đợt giảm' thổi phồng. Điểm nhỏ còn lại: bài không nói công thức này không phải % giảm, và chart dùng (b − a)/a (mốc là cột đầu) nên với b < a ra −9,1% khác công thức tóm tắt; đáng thêm một chú thích, không phải lỗi High.",
+    "bang_chung": "node: (110−100)/100*100 = 10; (100−110)/110*100 = -9.0909; chart expr (b - a)/a*100 với a=110,b=100 = -9.09. Bài: realWorldExample 'doanh thu tăng khoảng 10%', quiz[0] 'tính từ 100 lên 110'."
+  }
+]

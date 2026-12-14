@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tong-ket-he-thong-nhan-tin-mot-trang",
+    "where": "sections[5].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Bài 17 cùng chặng (gio-yen-tinh-khong-nhan-tin-ban-dem) định nghĩa giờ yên tĩnh là lúc tin KHÔNG được gửi; khung GỬI là 8-21 giờ, ngoài khung thì xếp hàng tới 8 giờ sáng. Câu 'Tin gửi khách chỉ đi trong giờ yên tĩnh đã đặt' nói ngược hẳn: tin chỉ đi đúng lúc lẽ ra phải im. Đây là thân bài dạy, mâu thuẫn trực tiếp với bài trước của chính chặng. Riêng phần lời buộc về diagram[2] 'Chạy theo khung giờ yên tĩnh' thì không sai: 'chạy theo' nghĩa là tuân thủ quy tắc, không nói tin đi trong khung yên tĩnh, nên chỉ hơi mơ hồ, không phải lỗi.",
+    "bang_chung": "lib/lessons-data/gio-yen-tinh-khong-nhan-tin-ban-dem.json: title 'Giờ yên tĩnh: khi nào tin nhắn không được gửi đi'; 'Cửa hàng đặt khung giờ gửi từ 8 đến 21 giờ và tin ngoài khung được xếp hàng tới 8 giờ sáng'; 'Tin quảng cáo và nhắc việc chỉ gửi từ 8 đến 21 giờ theo giờ của khách'. Đối chiếu tong-ket-he-thong-nhan-tin-mot-trang.json sections[5].steps[3].detail: 'Tin gửi khách chỉ đi trong giờ yên tĩnh đã đặt.'"
+  },
+  {
+    "slug": "tong-ket-he-thong-nhan-tin-mot-trang",
+    "where": "sections[8].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đáp án mẫu 'đạt' của aiLab (đủ ba lựa chọn good) ghi 'Giờ yên tĩnh: 8-21 giờ', tức gắn khung GỬI 8-21 của bài 17 vào nhãn 'giờ yên tĩnh'. Đọc đúng nghĩa đen thì đó là im từ 8 tới 21 giờ, ngược với chính sections[6] của bài ('Xác nhận đơn: tự gửi trong 8-21 giờ') và với bài 17. Bài tự mâu thuẫn trong đúng mục dạy viết trang bàn giao rõ ràng. Lỗi có thật nhưng nhẹ hơn mục 1: đây là ghi chú rút gọn trong một phản hồi mô phỏng, người đã học bài 17 có thể đoán ra ý 'quy tắc giờ yên tĩnh: gửi 8-21'; nên Medium thay vì High.",
+    "bang_chung": "sections[8].responses[0] requires ['input','shape','gap'] (bản đạt): '4. Giờ yên tĩnh: 8-21 giờ; mã xác thực là ngoại lệ.' sections[6].left.text: 'Xác nhận đơn: tự gửi trong 8-21 giờ.' Bài 17: 'Cửa hàng bạn có quy tắc: khung gửi 8-21 giờ.'"
+  }
+]

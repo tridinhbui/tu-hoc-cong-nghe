@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "giu-bao-lau-la-lau-lich-luu-tru-cho-tep-mot-phong",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Cách viết theo vị trí là có thật: 'Bốn cột đầu' chỉ bộ cột của phương án đầu, còn các câu sau gọi các phương án khác theo nội dung. Nhưng hiện chưa có người học nào bị hại. balanceLessonQuizzes chạy tất định, slot = (id + chỉ số câu) % 4 = (2714 + 2) % 4 = 0, nên đáp án vẫn ở A trong bản dựng. Các đường xáo khác (StageMilestoneExamModal, LessonRecallWidget, kiem-tra) chỉ xáo thứ tự câu chứ không xáo phương án. Bài cũng chưa có bản dịch. Rủi ro chỉ thành thật khi có người chèn hoặc xoá câu trước quiz[2], hoặc khi câu này đi qua một đường có xáo phương án (shuffleQuiz). Nên đây là chỗ dễ vỡ về văn phong, chưa phải lỗi High.",
+    "bang_chung": "lib/lessons-data/giu-bao-lau-la-lau-lich-luu-tru-cho-tep-mot-phong.json: id 2714, các giá trị correct = [2,3,0,1,2], quiz[2].correct=0, options[0]='Loại tệp, mục đích giữ, người phụ trách, mốc xem lại'; lib/lesson-quiz-balance.js targetSlot = (lessonId + questionIndex) % slotCount"
+  },
+  {
+    "slug": "xoa-that-su-ban-sao-trong-thu-muc-email-va-thung-rac",
+    "where": "sections[5].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cả bài không chỗ nào nói rằng email xoá đi sẽ vào thùng rác của chính hộp thư. Mọi chỗ nhắc 'thùng rác' đều là thùng rác của máy hoặc 'thùng rác chung' do IT giữ. Bước 2 bảo xoá ở email đã gửi rồi dọn thùng rác của máy, nên người làm đúng flow này vẫn để bản đính kèm nằm trong Thùng rác của Gmail tới 30 ngày. Phần về ổ chung bị buộc quá tay: bài đã giao 'thùng rác chung của hệ thống' cho IT, ở danh sách, ở bước 4 và trong diagram. Gmail tự xoá vĩnh viễn sau 30 ngày, nên mức đúng là Medium chứ không phải High.",
+    "bang_chung": "https://support.google.com/mail/answer/7401 - 'After 30 days: The message is permanently deleted.'; trong bài, sections[4].items[2] ghi 'Nơi chỉ IT xử lý: thùng rác chung của hệ thống'; không trường nào có cụm 'thùng rác của hộp thư', 'Deleted Items' hay 'Thùng rác trong email'"
+  }
+]

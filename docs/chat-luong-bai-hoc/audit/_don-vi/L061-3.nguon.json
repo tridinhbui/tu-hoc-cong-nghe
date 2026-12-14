@@ -1,0 +1,170 @@
+{
+  "unit": "L061-3",
+  "claims": [
+    {
+      "slug": "chuyen-du-lieu-ra-nuoc-ngoai",
+      "where": "explanation",
+      "quote": "Gọi một API của nhà cung cấp nước ngoài và gửi kèm địa chỉ email của người dùng đã là chuyển dữ liệu cá nhân ra ngoài lãnh thổ, kể cả khi bên đó không lưu lại lâu.",
+      "claim": "Gửi dữ liệu cá nhân qua API tới nhà cung cấp nước ngoài là chuyển dữ liệu cá nhân xuyên biên giới theo Luật 91/2025/QH15.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra Điều 20 Luật 91/2025/QH15 và nghị định hướng dẫn; nếu đúng, nêu tên văn bản và nêu các trường hợp miễn lập hồ sơ.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại. Theo hiểu biết (chưa xác minh): Luật 91 coi việc dùng nền tảng/hệ thống ở nước ngoài để xử lý dữ liệu thu thập tại Việt Nam là chuyển xuyên biên giới, nên nhận định có khả năng đúng; nhưng luật có các trường hợp miễn lập hồ sơ đánh giá tác động (vd. lưu dữ liệu người lao động trên dịch vụ đám mây, chủ thể tự chuyển dữ liệu của mình, cơ quan nhà nước) mà bài không nhắc."
+    },
+    {
+      "slug": "chuyen-du-lieu-ra-nuoc-ngoai",
+      "where": "subtitle",
+      "quote": "Dùng một dịch vụ đám mây nước ngoài đã là chuyển dữ liệu ra ngoài",
+      "claim": "Dùng dịch vụ đám mây nước ngoài luôn là chuyển dữ liệu ra ngoài (và kéo theo nghĩa vụ hồ sơ).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bổ sung một câu về các trường hợp miễn hồ sơ (nếu xác minh được), đặc biệt lưu dữ liệu người lao động trên đám mây.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại. Nghi có ngoại lệ về lưu trữ dữ liệu người lao động trên điện toán đám mây trong Luật 91 - cần tra."
+    },
+    {
+      "slug": "chuyen-du-lieu-ra-nuoc-ngoai",
+      "where": "explanation",
+      "quote": "Vì vậy phần khó của hồ sơ chuyển dữ liệu ra nước ngoài thường không phải viết hồ sơ",
+      "claim": "Tên gọi, thành phần, cơ quan tiếp nhận, thời hạn nộp hồ sơ chuyển dữ liệu ra nước ngoài hiện hành (2026-11).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bài không nêu tên chính thức, cơ quan nhận, thời hạn nộp; nên thêm sau khi tra: tên 'hồ sơ đánh giá tác động chuyển dữ liệu cá nhân xuyên biên giới', cơ quan chuyên trách bảo vệ dữ liệu cá nhân (Bộ Công an), thời hạn.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại. Nghị định 13/2023 quy định 60 ngày, gửi A05 Bộ Công an; Luật 91 và nghị định hướng dẫn (nghi là Nghị định 356/2025/NĐ-CP) có thể giữ hoặc đổi mốc này - chưa xác minh. Luật 91 cũng có thể miễn/hoãn nghĩa vụ này cho doanh nghiệp nhỏ, siêu nhỏ, khởi nghiệp trong thời gian chuyển tiếp - nếu đúng thì câu 'gần như đội nào' cần sắc thái."
+    },
+    {
+      "slug": "chuyen-du-lieu-ra-nuoc-ngoai",
+      "where": "whyItMatters",
+      "quote": "Gần như đội nào cũng đang chuyển dữ liệu ra nước ngoài mà không gọi nó bằng tên đó",
+      "claim": "Ngầm định mọi đội đều có nghĩa vụ hồ sơ chuyển dữ liệu ra nước ngoài.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Kiểm tra quy định chuyển tiếp của Luật 91 về doanh nghiệp nhỏ/siêu nhỏ/khởi nghiệp và hộ kinh doanh.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại. Theo hiểu biết chưa xác minh, Luật 91 cho doanh nghiệp nhỏ, khởi nghiệp được lựa chọn không lập hồ sơ đánh giá tác động trong một số năm đầu (trừ khi xử lý dữ liệu nhạy cảm, số lượng lớn hoặc cung cấp dịch vụ xử lý dữ liệu)."
+    },
+    {
+      "slug": "chuyen-du-lieu-ra-nuoc-ngoai",
+      "where": "quiz[2].explanation",
+      "quote": "Thứ ràng buộc được là hợp đồng có điều khoản cụ thể - và phần lớn nhà cung cấp lớn đều có sẵn phụ lục dạng này để ký.",
+      "claim": "Phụ lục DPA chuẩn của nhà cung cấp quốc tế đáp ứng yêu cầu văn bản ràng buộc của luật Việt Nam.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết rõ hơn: DPA là điểm khởi đầu; cần đối chiếu nội dung với yêu cầu của hồ sơ chuyển dữ liệu ra nước ngoài theo luật Việt Nam (DPA/SCC quốc tế thường viện dẫn GDPR, không viện dẫn luật Việt Nam).",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại. Nghị định 13/2023 yêu cầu trong hồ sơ có văn bản ràng buộc trách nhiệm giữa bên chuyển và bên nhận; việc một DPA soạn theo GDPR có đủ hay không chưa có nguồn khẳng định."
+    },
+    {
+      "slug": "chuyen-du-lieu-ra-nuoc-ngoai",
+      "where": "quiz[3].options[2]",
+      "quote": "Vì bạn là bên kiểm soát, nên vẫn chịu trách nhiệm về dữ liệu đã giao",
+      "claim": "Bên kiểm soát vẫn chịu trách nhiệm khi giao dữ liệu cho bên xử lý (thuê ngoài).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể bổ sung rằng bên xử lý cũng có nghĩa vụ riêng theo hợp đồng và theo luật, để không ngụ ý chỉ bên kiểm soát chịu trách nhiệm.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại. Nguyên tắc chung phù hợp với phân vai bên kiểm soát/bên xử lý trong Nghị định 13/2023 và Luật 91; chưa tra được điều khoản cụ thể."
+    },
+    {
+      "slug": "chuyen-du-lieu-ra-nuoc-ngoai",
+      "where": "sections[4].text",
+      "quote": "sự cố ở phía nhà cung cấp vẫn là sự cố của bạn trước người dùng và trước cơ quan quản lý",
+      "claim": "Sự cố tại bên xử lý vẫn kéo theo nghĩa vụ của bên kiểm soát với chủ thể dữ liệu và cơ quan quản lý.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên nếu tra được điều khoản nghĩa vụ thông báo của bên kiểm soát khi bên xử lý gặp sự cố.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại."
+    },
+    {
+      "slug": "chuyen-du-lieu-ra-nuoc-ngoai",
+      "where": "quiz[0].options[2]",
+      "quote": "Chứng minh nước nhận có luật bảo vệ dữ liệu tương đương Việt Nam",
+      "claim": "Distractor: luật Việt Nam không yêu cầu nước nhận có mức bảo vệ tương đương (không có cơ chế 'adequacy').",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa nếu xác minh được rằng luật Việt Nam không có cơ chế công nhận mức bảo vệ tương đương.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại."
+    },
+    {
+      "slug": "kiem-tra-xu-phat-va-ho-so-du-lieu",
+      "where": "sections[4].text",
+      "quote": "Thời hạn thông báo sự cố tính từ khi phát hiện",
+      "claim": "Thời hạn 72 giờ thông báo vi phạm tính từ khi phát hiện, gửi cơ quan chuyên trách bảo vệ dữ liệu cá nhân (Bộ Công an).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nêu rõ con số (72 giờ), mốc tính và cơ quan nhận theo Luật 91/2025/QH15 sau khi tra; nếu luật vẫn dùng mốc 'xảy ra vi phạm' thì sửa câu này và quiz[0].explanation, sections[6].steps[0].detail.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại. Nghị định 13/2023 Điều 23 viết 72 giờ 'sau khi xảy ra hành vi vi phạm'; theo hiểu biết chưa xác minh, Luật 91 chuyển mốc sang 'kể từ khi phát hiện'. Nếu sai, đây là Critical vì lập luận của cả bài dựa vào mốc này."
+    },
+    {
+      "slug": "kiem-tra-xu-phat-va-ho-so-du-lieu",
+      "where": "sections[6].steps[2].detail",
+      "quote": "Trong số người bị ảnh hưởng, ai đã đồng ý điều gì và theo phiên bản văn bản nào. Câu trả lời quyết định bạn phải thông báo cho những ai.",
+      "claim": "Trạng thái đồng ý quyết định phải thông báo sự cố cho chủ thể dữ liệu nào.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nghi sai về mặt khái niệm: nghĩa vụ thông báo cho chủ thể gắn với việc dữ liệu của họ bị ảnh hưởng/có nguy cơ gây hại, không gắn với việc họ đã đồng ý gì. Đề xuất viết lại: nhật ký đồng ý cho biết việc xử lý bị lộ có cơ sở pháp lý không (một vi phạm riêng), còn danh sách cần thông báo lấy từ phạm vi khoanh vùng ở bước 2.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại. Không tìm được văn bản nào ràng buộc thông báo vào trạng thái đồng ý; người xác minh đánh giá khả năng sai cao nhưng theo quy tắc không hạ thành 'sai' khi chưa có nguồn."
+    },
+    {
+      "slug": "kiem-tra-xu-phat-va-ho-so-du-lieu",
+      "where": "title",
+      "quote": "Chuẩn mực & Dữ liệu, Bài 8: Kiểm tra, xử phạt và hồ sơ phải có",
+      "claim": "Tiêu đề hứa nội dung về xử phạt; bài không nêu mức xử phạt nào.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bổ sung mức xử phạt hiện hành sau khi tra (Luật 91: nghi tới 5% doanh thu năm trước với vi phạm chuyển dữ liệu xuyên biên giới, tới 10 lần khoản thu với mua bán dữ liệu, tối đa 3 tỷ đồng với vi phạm khác; cá nhân bằng một nửa) - hoặc bỏ 'xử phạt' khỏi tiêu đề.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại. Các mức trên là hiểu biết chưa xác minh, không được đưa vào bài trước khi tra văn bản gốc."
+    },
+    {
+      "slug": "kiem-tra-xu-phat-va-ho-so-du-lieu",
+      "where": "application.message",
+      "quote": "Bản đồ dữ liệu; hồ sơ đánh giá tác động; danh sách bên nhận ở nước ngoài; quy trình xử lý sự cố kèm người chịu trách nhiệm.",
+      "claim": "Bộ bốn hồ sơ tối thiểu khớp danh mục hồ sơ bắt buộc theo luật.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đổi 'danh sách bên nhận ở nước ngoài' thành 'hồ sơ đánh giá tác động chuyển dữ liệu cá nhân ra nước ngoài (kèm danh sách bên nhận)', và tách rõ hai hồ sơ đánh giá tác động (xử lý dữ liệu / chuyển ra nước ngoài) mà luật yêu cầu; bản đồ dữ liệu và quy trình sự cố là thực hành tốt chứ không phải tên hồ sơ trong luật. Áp cho cả quiz[2].options[2] và keyTakeaways[2].",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại. Theo Nghị định 13/2023 (và nghi là Luật 91), hai hồ sơ có tên trong văn bản là hồ sơ đánh giá tác động xử lý dữ liệu cá nhân và hồ sơ đánh giá tác động chuyển dữ liệu cá nhân ra nước ngoài."
+    },
+    {
+      "slug": "kiem-tra-xu-phat-va-ho-so-du-lieu",
+      "where": "quiz[0].options[2]",
+      "quote": "Mã hoá toàn bộ dữ liệu để sự cố không còn phải thông báo nữa",
+      "claim": "Distractor: mã hoá không miễn nghĩa vụ thông báo sự cố.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nếu xác minh được luật Việt Nam không có ngoại lệ thông báo cho dữ liệu đã mã hoá.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại."
+    },
+    {
+      "slug": "kiem-tra-xu-phat-va-ho-so-du-lieu",
+      "where": "sections[3].concepts[0].def",
+      "quote": "Ai đã xem dữ liệu cá nhân nào và lúc nào. Cần nhất khi điều tra nghi vấn lộ dữ liệu từ bên trong.",
+      "claim": "Nhật ký truy cập/xử lý là bằng chứng cần có; luật có nghĩa vụ ghi nhật ký hệ thống quá trình xử lý.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể dẫn nghĩa vụ ghi và lưu nhật ký hệ thống quá trình xử lý dữ liệu cá nhân sau khi tra điều khoản.",
+      "ghi_chu": "Không tra được nguồn: ngân sách WebSearch của lượt đã cạn (200/200), WebFetch thuvienphapluat trả 403. Chỉ ghi định hướng từ hiểu biết sẵn có, chưa có URL nào được mở thành công; cần tra lại. Nghị định 13/2023 có yêu cầu bên kiểm soát ghi lại và lưu trữ nhật ký hệ thống quá trình xử lý; chưa đối chiếu Luật 91."
+    },
+    {
+      "slug": "kiem-tra-xu-phat-va-ho-so-du-lieu",
+      "where": "sections[5].expectedOutput",
+      "quote": "Thiếu: 4, 7, 8\nChạy nhưng xoá 0: 3, 6",
+      "claim": "Lời giải bài tập in đúng expectedOutput.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Đã chạy solution bằng python3 cục bộ: đầu ra khớp chính xác expectedOutput."
+    }
+  ]
+}

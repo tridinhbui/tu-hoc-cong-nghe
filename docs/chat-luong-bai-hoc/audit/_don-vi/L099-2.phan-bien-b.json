@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-ho-so-mot-su-co-tu-bao-den-khac-phuc",
+    "where": "quiz[3].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án nhiễu ghi '34% (= 3 + 4 = 7, ...)': phép tính kèm theo ra 7, không ra 34%; không phép tính hợp lý nào từ 3 và 4 cho 34% (3/7 = 42,9%, 4/7 = 57,1%), chỉ có ghép chữ số '3' và '4'. Lời giải của chính câu này viết phương án đó 'tính không có ý nghĩa', tức tác giả thừa nhận nó không phải sai lầm người học thật sự mắc (vi phạm luật 3 AGENTS.md). Tuy vậy đáp án được khoá (index 1, '75% (= 3 / 4)') đúng và lời giải khớp, nên không người học nào bị chấm sai; thiệt hại là một phương án bị loại ngay, câu bốn lựa chọn thành ba. Vì thế mức Critical là thổi phồng, nên là Medium.",
+    "bang_chung": "python3: 3+4=7; 3/7*100=42.857; 4/7*100=57.142; 3/4*100=75.0. lessons-data JSON: correct=1; explanation chứa 'phương án “34% (= 3 +…” tính không có ý nghĩa'."
+  }
+]

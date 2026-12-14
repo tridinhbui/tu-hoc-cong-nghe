@@ -1,0 +1,117 @@
+{
+ "slug": "truoc-khi-ve-viet-cau-hoi-ma-sep-can-tra-loi",
+ "id": 2640,
+ "unit": "L146-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[2].text",
+   "quote": "Bảng số có hàng chục câu trả lời",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ có một heading; mạch lập luận (vì sao câu hỏi trước → câu hỏi tốt trông thế nào → chọn số) không đọc được từ heading, còn khối feynman mang trực giác chính nằm trong mục gập 'Học sâu hơn' nên phần lớn người học không thấy.",
+   "nguon": null,
+   "de_xuat": "Thêm 2–3 heading dạng mệnh đề (vd. 'Câu hỏi tốt có ba phần: ai, so gì, khoảng nào'; 'Số không trả lời câu hỏi thì để ở bảng') và đưa phép so sánh tờ chỉ đường vào một paragraph trong thân bài.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Một bảng doanh thu theo chi nhánh, tháng và nhóm hàng có thể trả lời hàng chục câu hỏi khác nhau.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế chỉ được nêu (mỗi câu hỏi cần nhóm số khác nhau) chứ không giải thích qua một ví dụ cụ thể cùng bảng ra hai biểu đồ khác nhau; bài cũng không nói giới hạn — khi nào được vẽ để khám phá trước khi có câu hỏi (phân tích thăm dò), và làm gì khi người xem không trả lời được câu hỏi.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph cho thấy cùng một bảng ra hai câu hỏi, hai bộ cột, hai biểu đồ; và một callout 'Khi nào được vẽ trước' cho phân tích thăm dò của riêng mình.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4]",
+   "quote": "Ai sẽ xem, và họ sẽ làm gì sau khi xem",
+   "loai": "bien-tap",
+   "vi_sao": "Khối list đứng liền khối comparison không có paragraph nối — hai khối liệt kê liền nhau, vi phạm luật hình dạng 1.",
+   "nguon": null,
+   "de_xuat": "Chèn một paragraph giữa list và comparison nói danh sách bốn bước đổi kết quả thế nào.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "summary.formula",
+   "quote": "Ai cần quyết định gì → câu hỏi một dòng → vài số trả lời nó → biểu đồ.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một chuỗi 'người xem quyết định gì → câu hỏi → chọn số → vẽ' lặp ở diagram, summary.formula, flow, closing[0], keyTakeaways[3] và summary.keyIdea gần như cùng câu; các trường sau không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing và keyTakeaways để thêm góc nhìn mới (vd. dấu hiệu biểu đồ chưa có câu hỏi: người xem hỏi 'vậy thì sao?').",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[2]",
+   "quote": "Phần mềm vẽ biểu đồ đẹp nhất mà bạn đang có",
+   "loai": "quiz",
+   "vi_sao": "Nhiều phương án nhiễu là lựa chọn hình thức hiển nhiên sai (phần mềm đẹp nhất, nhiều màu cho khỏi chán, biểu đồ trông hiện đại nhất) — gần mức nhiễu vô nghĩa, người không học vẫn loại được; quiz không có câu chẩn đoán khó (vd. câu hỏi nghe cụ thể nhưng thiếu khoảng thời gian).",
+   "nguon": null,
+   "de_xuat": "Thay bằng nhiễu là sai lầm thật: câu hỏi có đối tượng nhưng thiếu khung thời gian, câu hỏi gộp hai ý, chọn cột theo cái dễ lấy thay vì cái trả lời câu hỏi.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[2]",
+   "quote": "Dùng thật nhiều màu để mắt họ không thấy chán khi xem",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu gần như vô nghĩa, loại ngay khi đọc; cùng với quiz[4].options[1] khiến câu hỏi thành chọn một trong hai.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật như 'Ghép hai câu hỏi vào một biểu đồ hai trục để tiết kiệm chỗ'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].nodes.good.text",
+   "quote": "Sếp nhìn biểu đồ 8 cột, thấy ngay hai nhóm hàng giảm được tô khác màu",
+   "loai": "ky-thuat",
+   "vi_sao": "Lựa chọn dẫn tới nút này là 'nhóm hàng, doanh thu hai tháng'; 8 nhóm × 2 tháng thì là 16 cột (hoặc 8 cột mức thay đổi) — bài không nói rõ, dễ làm người đọc thắc mắc.",
+   "nguon": null,
+   "de_xuat": "Ghi rõ '8 cặp cột, tháng trước và tháng này' hoặc '8 cột mức thay đổi so với tháng trước'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[3]",
+   "quote": "Chỉ giữ cột nào trả lời câu hỏi",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng ngắn hơn hẳn ba phương án kia (31 so với 45–46 ký tự), lệch dải ±20% của luật 6; quiz[4] cũng có đáp án ngắn nhất.",
+   "nguon": null,
+   "de_xuat": "Kéo dài phương án nhiễu ngắn nhất hoặc rút gọn nhiễu dài, không cắt đáp án.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "toàn bài",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; không có gì để chạy."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Ví dụ trà sữa, aiLab lắp prompt và scenario cùng bám một thói quen cụ thể, có thể làm ngay trong việc văn phòng.",
+ "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ một heading và cùng một câu chốt lặp ở năm sáu trường nên đọc như danh mục thói quen hơn là một lập luận."
+}

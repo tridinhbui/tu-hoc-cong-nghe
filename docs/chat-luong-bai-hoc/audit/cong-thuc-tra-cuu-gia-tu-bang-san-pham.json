@@ -1,0 +1,116 @@
+{
+  "slug": "cong-thuc-tra-cuu-gia-tu-bang-san-pham",
+  "id": 2446,
+  "unit": "L126-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].text",
+      "quote": "nếu chữ thông báo che mất việc công thức thật sự trả về 0, bạn sẽ không thấy lỗi nữa",
+      "loai": "ky-thuat",
+      "vi_sao": "Lý do cảnh báo bị nói sai: bọc bằng IFERROR/IFNA không che một kết quả 0 (0 không phải lỗi). Nguy cơ thật là IFERROR biến MỌI lỗi (#REF! do sai số cột, vùng sai...) thành chữ Không có mã, nên lỗi công thức trông như mã gõ nhầm. Callout cũng không nêu tên hàm nào để bọc.",
+      "nguon": null,
+      "de_xuat": "Viết lại: nêu IFNA (chỉ bắt #N/A) thay vì IFERROR, và giải thích IFERROR che cả lỗi do công thức viết sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bad_copy.text",
+      "quote": "Mã cuối bảng nằm ngoài vùng công thức nên hiện lỗi.",
+      "loai": "su-pham",
+      "vi_sao": "Lý do phải thử mã đầu/mã cuối (vùng tìm bị cắt thiếu) chỉ xuất hiện như một khẳng định trong kịch bản và lời giải quiz; thân bài không giải thích vì sao vùng bị thiếu (vùng cố định A2:C29 khi bảng thêm dòng, hoặc tham chiếu tương đối trượt khi sao chép xuống vì thiếu dấu $). Trong aiLab công thức lại dùng SanPham!A:C cả cột, nơi lỗi này không xảy ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài (sau flow) giải thích hai cách vùng tìm bị cắt và cách khoá vùng bằng $A$2:$C$31 hoặc dùng cả cột.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao tra cứu giá từ bảng sản phẩm tốt hơn gõ tay giá vào từng dòng đơn hàng?",
+      "loai": "quiz",
+      "vi_sao": "Gần trùng câu mở đầu (\"Điều gì làm cách này đáng tin hơn gõ tay giá?\") và cùng ý với quiz[1]; ba câu hỏi cùng một ý 'mỗi giá một nơi', trong khi số cột (3), FALSE và giới hạn cột đầu của VLOOKUP không được hỏi.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một câu đọc công thức, ví dụ =VLOOKUP(A2, SanPham!A:C, 2, FALSE) trả về cột nào, hoặc vì sao công thức không tìm được khi cột Mã nằm sau cột Giá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Mỗi giá chỉ lưu một nơi nên không bị lệch giữa các dòng và khi đổi giá chỉ sửa một chỗ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 85 ký tự, là phương án dài nhất duy nhất trong khi ba nhiễu 47-55 ký tự; vượt dải ±20% (luật 6) và là mẹo chọn-dài-nhất.",
+      "nguon": null,
+      "de_xuat": "Rút gọn nhiễu khác dài ra bằng sai lầm thật, hoặc tách lời giải thích khỏi đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Thử tay: tra giá khớp chính xác bằng Map",
+      "loai": "su-pham",
+      "vi_sao": "Bài gắn nhãn Dễ cho người bán hàng nhỏ dùng bảng tính, nhưng bài tập duy nhất yêu cầu viết JavaScript với Map.has/get; bước nhảy từ VLOOKUP sang mã JS không được nối bằng một câu nào ngoài heading. Bài tập lại nằm trong mục gập vì khối thực hành đầu là aiLab.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối: Map.has tương ứng với 'tìm thấy mã hay không' của VLOOKUP, và get tương ứng với lấy cột giá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "chỉ đáng tin khi bạn thử nó với cả mã đúng lẫn mã sai",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'thử mã đầu, mã cuối, mã không có thật' lặp ở whyItMatters, subtitle, diagram, realWorldExample, list bước 3, scenario, practicePrompt, quiz[4], summary.keyIdea, summary.commonMistake, keyTakeaways và closing gần như cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Giữ ở thân bài và một quiz; ở các trường khác thêm góc nhìn mới (ví dụ chi phí của một giá sai nhân 50 đơn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một nơi giữ giá, nhiều nơi dùng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có hai heading; heading thứ hai là nhãn bài tập. Đọc riêng heading không ra dàn ý lập luận (cơ chế tra, vì sao lỗi #N/A tốt, khi nào vùng bị thiếu).",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước flow/aiLab/callout, ví dụ 'Lỗi #N/A là tín hiệu, không phải sự cố'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: chạy được, in SP09: 0 x 5 = 0 và Thieu gia: 0 dong, lệch expectedOutput như mong muốn (trượt)."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng từng ký tự expectedOutput. Không qua được bằng if(!gia) vì SP04 giá 0."
+    },
+    {
+      "where": "sections[5].segments[0].text",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "=VLOOKUP(A2, SanPham!A:C, 3, FALSE) đúng cú pháp Excel/Google Sheets; các đoạn đánh dấu sai/đúng trong aiLab đều chính xác."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập phân biệt 'không có mã' với 'giá 0 thật' (SP04) buộc người học hiểu đúng điểm mạnh của khớp chính xác, và aiLab bắt đúng hai hiểu lầm phổ biến về VLOOKUP.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ VLOOKUP/XLOOKUP/#N/A nguyên gốc; nhưng ý 'thử ba mã' lặp quá nhiều trường và chỉ có hai heading nên đọc như danh sách quy tắc hơn là lập luận."
+}

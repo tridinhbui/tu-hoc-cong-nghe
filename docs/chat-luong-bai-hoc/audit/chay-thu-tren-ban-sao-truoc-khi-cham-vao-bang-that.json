@@ -1,0 +1,128 @@
+{
+  "slug": "chay-thu-tren-ban-sao-truoc-khi-cham-vao-bang-that",
+  "id": 2453,
+  "unit": "L127-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "bất cứ điều gì kịch bản làm cũng diễn ra đúng như khi chạy thật mà không ảnh hưởng ai",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định không điều kiện: bản sao chỉ cô lập khi kịch bản ghi vào chính tệp chứa nó (getActiveSpreadsheet). Kịch bản do AI viết hay mở bảng bằng ID/URL (SpreadsheetApp.openById/openByUrl); dán vào bản sao thì nó vẫn ghi thẳng vào bảng thật. Chính bài cũng tự mâu thuẫn ở callout thư thật. Người học làm đúng quy trình của bài vẫn có thể sửa bảng thật mà tưởng đang thử.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (trước scenario không được, nên đặt vào paragraph/callout hiện có) một câu: kiểm trong mã không có ID/đường dẫn của bảng thật; mọi tham chiếu tới tệp khác, thư, lịch đều vẫn là thật trong bản sao. Sửa câu explanation bỏ 'không ảnh hưởng ai'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "200 dòng dữ liệu thì phải có 200 ngày",
+      "loai": "quiz",
+      "vi_sao": "Mâu thuẫn với chính scenario và realWorldExample của bài: kịch bản đúng phải bỏ qua dòng có ô thời gian trống, nên 200 dòng dữ liệu không nhất thiết có 200 ngày. Phép đếm đúng là số ô đã ghi bằng số dòng đủ điều kiện.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'số ô đã ghi phải bằng số dòng đủ điều kiện, ví dụ 197 dòng có giờ trên 200 dòng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Không cần gì nữa vì bản sao đã đúng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu rỗng (luật 4) và ngắn bằng nửa ba phương án kia (35 ký tự so với 63-70), bị loại ngay khi đọc, biến câu bốn lựa chọn thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Chạy ngay trên bảng thật vì bản sao đã có cùng cột từ lúc tạo, không thể khác'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Tắt mạng là cách không ổn định",
+      "loai": "ky-thuat",
+      "vi_sao": "Apps Script chạy trên máy chủ Google: tắt mạng máy mình không chặn được thư đã đẩy đi, và khi mất mạng thì cũng không bấm chạy được. Lời giải chưa nói vì sao phương án sai là sai.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: kịch bản chạy trên máy chủ Google, không qua mạng của máy bạn, nên tắt mạng không ngăn được việc gửi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Đặt hai bảng cạnh nhau, đối chiếu từng cột, đếm số dòng dữ liệu so với số ô đã ghi.",
+      "loai": "su-pham",
+      "vi_sao": "Bước so sánh là trọng tâm của bài nhưng chỉ được nêu; với 200 dòng, đối chiếu bằng mắt không khả thi và bài không chỉ công cụ (COUNTA/COUNTBLANK, cột công thức so ô bản sao với ô gốc, lọc ô khác nhau).",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ cụ thể cách đếm và so: =COUNTA(G2:G) so với số dòng đủ điều kiện, hoặc cột phụ =A2<>'Gốc'!A2.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Bước 1 - Sao chép bảng, đặt tên có chữ 'THỬ'.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list nhắc lại gần nguyên văn flow sections[4] và diagram, rồi đứng sát khối closing - hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nêu điều flow chưa nói (khi nào được coi là 'khớp').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Bản sao là sân tập: kịch bản sai ở đó không tốn gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý xuất hiện gần nguyên câu ở whyItMatters ('một sân tập mà sai cũng không tốn gì') và closing ('Sai trên bản sao thì không tốn gì'), không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing hoặc keyIdea để thêm giới hạn: bản sao chỉ an toàn với những gì nằm trong chính tệp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Bản sao phải giống thật, kể cả phần xấu",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần so sánh, thư thật và bước cuối không có heading nào, nên đọc heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần so sánh ('Đếm, đừng nhìn') và phần tác động ra ngoài tệp ('Bản sao không cô lập thư và tệp khác').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bad_skip.text",
+      "quote": "không có bản lưu để quay lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Google Sheets luôn có lịch sử phiên bản, nên 'không có bản lưu' là quá tay; điểm đúng là khôi phục phiên bản cũ mất luôn các sửa đổi hợp lệ của người khác sau thời điểm đó. Bài sao-luu-bang-moi-tuan-va-cach-khoi-phuc-ban-cu có nói lịch sử phiên bản.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'khôi phục bằng lịch sử phiên bản thì mất cả những sửa đổi đúng của đồng nghiệp sau đó'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code hay exercise; không có mã để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh may thử trên vải lót và scenario ô trống bám đúng lỗi thật người học sẽ gặp.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng cùng một câu 'sai không tốn gì' lặp ba lần và dàn ý chỉ có một heading."
+}

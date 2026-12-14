@@ -1,0 +1,128 @@
+{
+  "slug": "tong-ket-dam-may-va-ha-tang",
+  "id": 327,
+  "unit": "L029-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4]",
+      "quote": "Nguyên tắc nào áp dụng được cho cả dịch vụ chưa ra đời?",
+      "loai": "quiz",
+      "vi_sao": "Nguyên tắc được khoá ('Hỏi mình đang trả thêm cho tính chất nào...') chỉ được phát biểu tổng quát ở closing và lời giải câu mở đầu; thân bài dạy bốn câu hỏi, và chỉ callout sections[3] nhắc một trường hợp riêng (tính co giãn). Bài không giải thích nguyên tắc này liên hệ thế nào với bốn câu hỏi, nên 'nguyên tắc lâu bền nhất' và 'bốn câu hỏi' đứng như hai khung khác nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài nói bốn câu hỏi là bốn cách hỏi 'mình đang trả thêm cho tính chất nào' (co giãn, khỏi vận hành, độ tin cậy, dễ rời đi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì số người quyết định tốc độ xử lý sự cố nên ảnh hưởng tới cam kết dịch vụ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: số người vận hành thật sự ảnh hưởng tới thời gian phản ứng sự cố và vì thế tới câu hỏi 3 của chính bài (thời gian hồi phục). Người hiểu bài có thể bảo vệ nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật rõ ràng hơn, ví dụ 'Vì nhà cung cấp tính phí theo số tài khoản người dùng'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Cấu hình máy nào phù hợp nhất với khối lượng công việc mà ứng dụng phải xử lý",
+      "loai": "quiz",
+      "vi_sao": "Hình dạng nhu cầu (đỉnh, nền, độ biến động) cũng là đầu vào để chọn cấu hình máy; nhiễu này chỉ sai theo cách bài định khung, không sai về kỹ thuật.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một hệ quả mà hình dạng nhu cầu không quyết định, ví dụ chọn ngôn ngữ lập trình hay chính sách phân quyền.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Ba con số tối thiểu nên theo dõi cho hạ tầng đám mây là gì?",
+      "loai": "quiz",
+      "vi_sao": "Cả năm câu quiz hỏi lại cách bài tự đóng khung ('câu hỏi X giúp quyết định gì', 'ba con số là gì') chứ không đưa tình huống để áp dụng bốn câu hỏi; người nhớ chữ trong bài trả lời được mà không cần biết áp dụng (rubric T5 mức 2, chuẩn 5.2).",
+      "nguon": null,
+      "de_xuat": "Đổi ít nhất hai câu thành tình huống: mô tả một hệ thống (lưu lượng, số người, RTO) và hỏi quyết định nào sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn câu hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Ba heading của bài ('Bốn câu hỏi', 'Thứ dễ quên nhất', 'Ba con số theo dõi') là nhãn chứ không phải mệnh đề; đọc riêng chúng không ra mạch lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, ví dụ 'Hình dạng nhu cầu quyết định khung, ba câu sau tinh chỉnh trong khung đó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "Mỗi mặc định là một quyết định thật với hệ quả thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp ở realWorldExample, comparison, quiz[2] (cả phương án lẫn lời giải), keyTakeaways[1], aiLab segments[2].error và summary.commonMistake; ba con số theo dõi lặp ở sections[7], flow, keyTakeaways, quiz[3], aiLab. Bài chủ yếu nhắc lại cùng vài câu thay vì giải thích vì sao.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một ví dụ cụ thể về một mặc định gây hậu quả (ví dụ sao lưu giữ 1 ngày, một khu khả dụng) thay vì chép lại khẳng định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[3]",
+      "quote": "Rời đi thì mất bao lâu? Nó cho biết bạn đang chấp nhận mức ràng buộc nào.",
+      "loai": "su-pham",
+      "vi_sao": "Câu hỏi thứ tư chỉ được nêu, không có cơ chế (thứ gì làm rời đi tốn: dữ liệu, dịch vụ riêng, phí chuyển dữ liệu ra) và không có giới hạn; ba câu hỏi đầu cũng chỉ là khẳng định một dòng. Là bài tổng kết, nhưng không có ví dụ chạy bốn câu hỏi qua một hệ thống cụ thể trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại paragraph sections[8] (hiện chỉ nói 'cả hai nhóm đều cần') thành một ví dụ chạy cả bốn câu hỏi qua một dịch vụ cụ thể; thay nội dung một khối có sẵn nên không đổi vị trí aiLab và sim.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Câu hỏi đúng không phải cái này có tự dựng được không mà là chúng ta chịu nổi bao nhiêu hệ thống cùng lúc.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như chép nguyên lời giải quiz[1] của bài trước (chon-dich-vu-quan-ly-san-hay-tu-dung); bài tổng kết lặp lại thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Dùng lời giải để nói vì sao các nhiễu sai (gói hỗ trợ, quyền truy cập là chuyện khác).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[2]",
+      "quote": "Câu này quyết định bạn cần mấy khu khả dụng, mấy vùng.",
+      "loai": "bien-tap",
+      "vi_sao": "'khu khả dụng', 'vùng', 'cảnh báo ngân sách' không kèm thuật ngữ gốc (availability zone, region, budget alert) - những từ người học sẽ thấy trên bảng điều khiển của nhà cung cấp.",
+      "nguon": null,
+      "de_xuat": "Kèm thuật ngữ gốc ở lần xuất hiện đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] sim.mission",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã chạy được. Đối chiếu mission autoscale-spike trong lib/tools/cloud/missions.ts: min ≥ 2, max ≥ 4, scaleOutCpu ≤ 70, có traffic-spike và scaled-out - khớp mô tả task."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab soát bản tư vấn do AI viết là khối thực hành hiển thị đầu tiên và buộc người học áp dụng đúng các câu hỏi của bài vào một tình huống hai kỹ sư.",
+  "giong_van": "Câu ngắn, rõ, nhưng heading là nhãn và vài khẳng định then chốt bị nhắc lại ở năm sáu trường, nên bài đọc như danh sách ôn tập hơn là một lập luận."
+}

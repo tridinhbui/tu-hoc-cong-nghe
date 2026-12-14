@@ -1,0 +1,32 @@
+{
+  "unit": "L023-3",
+  "claims": [
+    {
+      "slug": "gioi-han-tan-suat-va-thu-lai",
+      "where": "sections[15].lines[0] (closing); cung y o quiz[3].explanation",
+      "quote": "Với dữ liệu như tỷ giá hay danh mục, mức cắt thường trên chín mươi phần trăm.",
+      "claim": "Bo nho dem cat tren 90% so luot goi API voi du lieu ty gia/danh muc",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Doi thanh cach noi co dieu kien, vd: 'du lieu it doi nhu ty gia hay danh muc thuong cho ty le trung bo nho dem rat cao - co the tren chin muoi phan tram neu nhieu nguoi hoi cung mot thu trong thoi gian luu' hoac ghi ro la con so minh hoa.",
+      "ghi_chu": "Khong tim thay nguon do chinh thong cho con so 90%; ty le trung cache phu thuoc TTL, so khoa khac nhau va mau truy cap, nen day la uoc luong minh hoa chu khong phai so do. Luot tim kiem web da het han muc trong luot nay nen khong tra them duoc; khong ha thanh sai. Huong dung (cache giam manh luot goi voi du lieu it doi) la hop ly."
+    },
+    {
+      "slug": "webhook-khi-dich-vu-goi-nguoc-lai",
+      "where": "sections[11].steps[3].detail; cung y o sections[5].items[0], quiz[1].explanation, keyTakeaways[1], practicePrompt (muoi giay)",
+      "quote": "Nhà cung cấp chỉ chờ vài giây rồi coi là thất bại và gửi lại.",
+      "claim": "Nha cung cap webhook chi cho vai giay roi coi la that bai va gui lai; xu ly 10 giay la qua han",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://shopify.dev/docs/apps/build/webhooks/subscribe/https", "trich": "a one-second connection timeout and a five-second timeout for the entire request"},
+        {"url": "https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks", "trich": "respond with a 2XX response within 10 seconds"},
+        {"url": "https://docs.github.com/en/webhooks/using-webhooks/handling-failed-webhook-deliveries", "trich": "GitHub does not automatically redeliver failed deliveries."},
+        {"url": "https://docs.stripe.com/webhooks", "trich": "quickly return a successful status code (2xx) before any complex logic"}
+      ],
+      "de_xuat": "Giu nguyen y chinh. Co the them mot ve: 'nhieu nha cung cap (Shopify, Stripe) tu gui lai; mot so nhu GitHub thi khong tu gui lai ma chi danh dau that bai' de khong khai quat qua muc.",
+      "ghi_chu": "Thoi gian cho thuc te: Shopify 5 giay (ca request) + 1 giay ket noi, tu thu lai 8 lan trong 4 gio; GitHub 10 giay; Stripe khong neu so giay nhung yeu cau tra 2xx truoc logic phuc tap va tu thu lai toi 3 ngay. 'Vai giay' khop. Xu ly 10 giay vuot han Shopify ro rang, con voi GitHub la dung bang nguong (sat bien). Ve 'gui lai': dung voi Shopify/Stripe, nhung GitHub khong tu gui lai - chi tiet phu, khong lam nguoi hoc lam sai (bai van day tra ve ngay + chong trung)."
+    }
+  ]
+}

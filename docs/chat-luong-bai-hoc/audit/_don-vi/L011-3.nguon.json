@@ -1,0 +1,33 @@
+{
+  "unit": "L011-3",
+  "claims": [
+    {
+      "slug": "tu-khoi-phuc-va-suy-giam-nhe-nhang",
+      "where": "sections[3].text (callout 'Kiểm tra sức khoẻ phải kiểm THẬT'); cùng ý ở quiz[2].options[3] (đáp án đúng) và quiz[2].explanation",
+      "quote": "Nó phải chạm vào các phụ thuộc quan trọng thì mới có nghĩa.",
+      "claim": "Health check mà bộ cân bằng tải dùng để điều phối lưu lượng phải kiểm tra sâu cả các phụ thuộc quan trọng (vd. cơ sở dữ liệu) thì mới có nghĩa.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://builder.aws.com/content/3Ev53O39izHCtWLzp4XU6t8PC1O/implementing-health-checks",
+          "trich": "when all servers fail health checks at the same time, the load balancer fails open"
+        },
+        {
+          "url": "https://builder.aws.com/content/3Ev53O39izHCtWLzp4XU6t8PC1O/implementing-health-checks",
+          "trich": "they can also have false positives when there are problems with the dependency itself"
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "trich": "the readiness probe additionally checks that each required back-end service is available"
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "trich": "Incorrect implementation of liveness probes can lead to cascading failures."
+        }
+      ],
+      "de_xuat": "Giữ ý 'không chỉ trả về chữ ổn' nhưng bỏ tính tuyệt đối. Ví dụ: 'Nó phải kiểm tra được chính bản đó có phục vụ nổi không (tiến trình, đĩa, kết nối của riêng nó). Kiểm tra sâu cả phụ thuộc dùng chung thì cẩn thận: khi cơ sở dữ liệu chung sập, mọi bản cùng báo hỏng một lúc và rút hết chúng ra chẳng cứu được gì. Kiểm tra phụ thuộc hợp với readiness hơn liveness, và không bao giờ đặt vào liveness.' Sửa quiz[2].options[3] tương ứng, vd. 'Phải kiểm tra được bản đó thật sự phục vụ nổi, chứ không chỉ trả về một chữ ổn', và cân lại độ dài theo quy tắc trong AGENTS.md.",
+      "ghi_chu": "Lời khuyên tuyệt đối này ngược với hướng dẫn hiện hành. AWS Builders' Library (nay chuyển sang builder.aws.com) nói kiểm tra sâu phụ thuộc gây lỗi tương quan khi phụ thuộc chung sập, có thể biến phụ thuộc mềm thành cứng và gây lỗi dây chuyền. Vì vậy health check nhanh của bộ cân bằng tải thường chỉ kiểm tra cục bộ, còn kiểm tra phụ thuộc để cho giám sát bên ngoài. Kubernetes cho readiness kiểm tra backend bắt buộc, nhưng cảnh báo liveness làm sai sẽ gây lỗi dây chuyền. Chính ví dụ trong bài (cơ sở dữ liệu sập) là trường hợp kiểm tra sâu làm mọi bản cùng hỏng: rút chúng khỏi bộ cân bằng tải không giúp được gì. Không phải sai hoàn toàn, vì kiểm tra nông 'chữ ổn' cũng là phản mẫu như AWS nói. Hạn mức tìm kiếm web của lượt này đã hết nên không tìm được gì; hai trang nguồn là mở trực tiếp bằng WebFetch từ URL chính thức đã biết. Trang AWS cũ chuyển hướng 301 sang builder.aws.com. Đoạn trích lấy qua bản tóm tắt của WebFetch, nên cần đối chiếu nguyên văn trước khi trích dẫn công khai."
+    }
+  ]
+}

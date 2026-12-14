@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "doc-nhat-ky-loi-cua-san-pham-dang-chay",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong lib/lessons-data, quiz[1] có correct=1 và options[0] là dòng 'Thông tin: người dùng đăng nhập thành công lúc 9:02', nên 'Chỉ dòng đầu' trỏ vào một dòng bình thường. Nguồn tác giả (lib/ai-work-lessons/s59-d.ts:406) giữ nguyên câu theo vị trí, trong khi balanceLessonQuizzes đã đảo thứ tự. Lỗi có thật, nhưng giảm nhẹ vì vế sau 'khách đang bị chặn thật sự' khớp đúng nội dung options[1] và lời giải gọi tên ba dòng còn lại theo nội dung; người học vẫn suy ra được đáp án, chỉ bị chữ 'dòng đầu' gây rối. Vì vậy Medium, không phải High.",
+    "bang_chung": "lessons-data quiz[1]: correct=1; options[0]='Thông tin: người dùng đăng nhập thành công lúc 9:02'; options[1]='Lỗi: không ghi được dữ liệu, khách không đặt được lịch'; explanation bắt đầu 'Chỉ dòng đầu nói việc khách đang bị chặn thật sự'. grep: s59-d.ts:406 chứa cùng câu."
+  },
+  {
+    "slug": "cap-nhat-san-pham-dang-chay-ma-khong-lam-nguoi-dung-gian-doan",
+    "where": "whyItMatters",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "whyItMatters nói kế hoạch ba bước biến việc cập nhật thành 'việc làm được trong chiều thứ Sáu yên ổn', nhưng chính bài dạy ngược lại ở năm chỗ: keyTakeaways[1] 'tránh chiều thứ Sáu', openingOptions[2] (phương án sai: 5 giờ chiều thứ Sáu), explanation mở bài, quiz[1] (phương án sai 16 giờ 45 chiều thứ Sáu, lời giải nói chuyên gia tránh), practicePrompt (phương án sai 17 giờ thứ Sáu). Câu có thể được hiểu như thành ngữ 'việc bình thường', nhưng đọc theo nghĩa đen thì là lời khuyên trái với nội dung bài, đặt ngay đầu bài. Mâu thuẫn có thật, nhưng chỉ ở câu dẫn; không câu hỏi chấm điểm nào bị sai khoá, nên Medium thay vì High.",
+    "bang_chung": "whyItMatters: '...thành việc làm được trong chiều thứ Sáu yên ổn'; keyTakeaways[1]: 'Chọn giờ thấp điểm, tránh chiều thứ Sáu.'; quiz[1].explanation: 'chuyên gia thường tránh ra mắt vào thời điểm đó'."
+  },
+  {
+    "slug": "chi-phi-nam-thang-cua-mot-san-pham-nho-doc-hoa-don-the-nao",
+    "where": "sections[9].steps[3].label",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Không câu nào trong bài nói ngân sách hay cảnh báo tự chặn chi tiêu. Bước flow bị nêu ra được giải thích trong detail của chính nó là 'Chọn mức ngân sách tháng và cảnh báo ở khoảng 80%', tức là đặt một con số ngưỡng và một cảnh báo. Mọi cơ chế kiểm soát bài dạy đều là cảnh báo cộng con người duyệt: realWorldExample 'nhờ người quản lý duyệt khi vượt', scenario good 'cảnh báo ở 80% gửi tới người quản lý', callout hỏi kế toán 'ai được phép duyệt'. quiz[4] loại thẳng phương án 'hệ thống sẽ tự dừng khi vượt'. Lời buộc nói người học dễ tin sim đã chặn hoá đơn, nhưng giao diện sim (lib/i18n/dictionaries/sections/tool-cloud.ts) gọi tính năng này là 'Cảnh báo ngân sách', nút 'Lưu cảnh báo', nhãn 'Báo khi chạm (% ngân sách)'. Đề sim trong bài cũng ghi 'phải đặt cảnh báo, để lần sau bạn biết trước'. Chỗ có thể cải thiện là chữ 'hạn mức' và cụm 'chạm trần' trong bảng feynman, vì nghe như một mức chặn, và thân bài nên nói rõ là cảnh báo không chặn. Đó là chỗ mơ hồ về từ ngữ, không phải lỗi dạy sai, nên không tới mức High.",
+    "bang_chung": "sections[9].steps[3].detail: 'Chọn mức ngân sách tháng và cảnh báo ở khoảng 80%.'; quiz[4].explanation: 'Nhiều dịch vụ không tự dừng khi vượt mức'; tool-cloud.ts:418 budgetTitle 'Cảnh báo ngân sách', :421 'Báo khi chạm (% ngân sách)', :423 'Lưu cảnh báo'."
+  }
+]

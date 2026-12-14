@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "cham-diem-nha-cung-cap-bang-tieu-chi-cua-ban",
+    "where": "sections[4].steps[0].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc cả bài và không thấy chỗ nào bác được lời buộc. Bước 1 của flow nêu hai số đo càng thấp càng tốt (tỷ lệ đơn lỗi, thời gian phản hồi trung bình). Bước 2 sang thẳng trọng số. Không có bước nào, cũng không có câu nào ở feynman, list, keyTakeaways, summary.formula hay quiz, dạy quy số đo về thang 0-100 và cho cùng chiều. Chữ 'thang' xuất hiện trong bài chỉ để nói thang 10/100 là cách trình bày, hoặc để nói trọng số vượt 100%. Chuỗi quiz[1] -> quiz[2] còn làm mẫu cho việc dùng thẳng số đo: tỷ lệ đúng hẹn 90% thành 90 điểm. quiz[2] và aiLab lại đưa sẵn '70 điểm lỗi hàng' mà không nói con số này được quy từ tỷ lệ lỗi nào. Vì vậy, khi bài bảo 'tự tính lại một nhà bằng máy tính' (flow bước 5, list, application), người học không có quy tắc nào để tính. Làm theo mẫu đó với số đo thô thì nhà lỗi nhiều hơn và phản hồi chậm hơn được điểm cao hơn. Hạ xuống Medium vì: các phép tính bài đưa ra đều đúng (82; 74,5; 68), công thức tổng có trọng số đúng, đây là lỗi bỏ sót chứ không phải khẳng định sai, và AI dựng bảng thường tự chuẩn hoá. Phần hỏng là phần người học tự dựng và tự kiểm bảng.",
+    "bang_chung": "Chạy python với số đo thô, theo mẫu quiz[1]->quiz[2]: A (đúng hẹn 90, lỗi 2%, phản hồi 4 giờ) = 0,5×90+0,3×2+0,2×4 = 46,4. B (đúng hẹn 90, lỗi 15%, phản hồi 24 giờ) = 0,5×90+0,3×15+0,2×24 = 54,3. Nhà kém hơn lại được điểm cao hơn. grep 'thang|quy đổi|càng thấp' trong lib/lessons-data/cham-diem-nha-cung-cap-bang-tieu-chi-cua-ban.json chỉ ra các câu về thang 10/100 và trọng số vượt 100%, không có câu nào về chuẩn hoá hay đảo chiều."
+  }
+]

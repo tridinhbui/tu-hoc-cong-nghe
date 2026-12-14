@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "ban-tra-loi-danh-gia-nay-hong-o-dau",
+    "where": "openingOptions[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã thử bác bỏ: tiêu chí 'bịa' của bài là 'không nằm trong dữ kiện BẠN đưa cho AI', không phải 'khách chưa nói', nên về lý thuyết chủ quán có thể đã tự đưa chi tiết món cay; đó là ý của lời giải. Nhưng đề không cho biết khách viết gì hay bạn đã đưa AI những gì, còn phương án [2] thì nêu như dữ kiện rằng khách chưa nói món nào. Lấy tiền đề đó theo mặt chữ và áp đúng bước 'Đối chiếu dữ kiện' cùng keyTakeaways[1] của bài, 'món cay' là một chi tiết đáng ngờ, nên bị coi là bịa cho tới khi xác nhận. Vậy phương án nhiễu này cũng mô tả một lỗi thật thuộc nhóm thứ ba trong ba câu hỏi soát của bài (đổ lỗi / hứa / chi tiết bịa). Người học áp đúng bài sẽ thấy hai phương án đều bảo vệ được. Câu bác bỏ trong explanation ('đề bài có thể do bạn đã đưa chi tiết đó') sai ngữ pháp và tự thừa nhận lỗi chỉ là 'chưa chắc', chứ không phải không có. Phương án [0] vẫn là lỗi rõ nhất, nên đáp án đúng không bị đảo. Hạ từ High xuống Medium vì đây là câu hỏi mở đầu (phần mồi, không phải quiz chấm điểm), và cách sửa hợp lý là sửa tiền đề của phương án nhiễu hoặc thêm vào đề những dữ kiện đã đưa cho AI.",
+    "bang_chung": "Đề: chỉ trích một câu nháp, không nêu nội dung đánh giá. Phương án [2]: 'khách chưa nói món nào cả trước đó'. Bài, flow bước 3: 'Chi tiết nào không nằm trong dữ kiện bạn đã đưa thì coi là bịa'. keyTakeaways[1]: 'Chi tiết cụ thể mà bạn không đưa cho AI là chi tiết bịa.' explanation: 'Chuyện món cay chưa chắc là điểm lỗi vì đề bài có thể do bạn đã đưa chi tiết đó.' Thư mục verify-run/L090-3-a không tồn tại, nên không có mã để chạy."
+  }
+]

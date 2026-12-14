@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tu-tich-luy-sang-truyen-lai",
+    "where": "quiz[4]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án 'Chỉ gắn lỏng lẻo; chỗ đứng phụ thuộc vào việc bạn đã gặp những gì' là phương án đúng nhất và nhất quán với cả chặng. Câu closing 'Không có mốc năm nào đánh dấu các giai đoạn này' nói không có mốc năm xác định ranh giới - tức là năm không quyết định giai đoạn, khớp với 'gắn lỏng lẻo', không khẳng định năm hoàn toàn vô quan. Phương án nhiễu D sai ở vế tuyệt đối 'không thể so sánh theo bất kỳ mốc nào': chính chặng dùng mốc năm làm chỉ báo thô ('Những năm đầu', 'Sau mười năm') và chính bài này đưa ra một mốc so sánh (phép thử nghỉ một tuần), nên D mâu thuẫn với bài chứ không được closing ủng hộ. Việc ba bài trước dùng mốc năm là bằng chứng cho đáp án 'lỏng lẻo' (có tương quan, không quyết định), không phải chống lại nó. Ý 'số năm là chỉ báo thô' cũng được dạy ở Bài 1 của chặng ('Hai năm kinh nghiệm và một năm lặp lại hai lần'), và đây là bài tổng kết chặng nên lấy ý từ các bài trước là hợp lệ. Phần đúng của lời buộc: các sections của riêng bài này chỉ chạm ý đó ở closing, và chữ 'Không' mở đầu closing trùng chữ mở đầu D, gây mơ hồ nhẹ cho người đọc lướt - mức Low, không phải High.",
+    "bang_chung": "lib/lessons-data/tu-tich-luy-sang-truyen-lai.json sections[6] closing: 'Không có mốc năm nào đánh dấu các giai đoạn này; chỉ có việc nhận ra thứ đang giới hạn mình đã đổi.'; quiz[4].explanation: 'Số năm là một chỉ báo thô. Người ba năm ... có thể đã ở giai đoạn giữa, còn người tám năm ... thì chưa'; nghe-nhung-nam-dau.json: 'Hai năm kinh nghiệm và một năm lặp lại hai lần'; nghe-giai-doan-giua.json chart caption: 'không gắn với số năm cụ thể'; nghe-giai-doan-sau.json: 'Sau mười năm, thứ giới hạn bạn hiếm khi còn là kỹ năng'; quiz[4].options[3]: '... không thể so sánh theo bất kỳ mốc nào' (vế tuyệt đối, mâu thuẫn với phép thử một tuần ở application)."
+  }
+]

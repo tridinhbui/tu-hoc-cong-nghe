@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "hoach-dinh-dung-luong-la-gi",
+    "where": "sections[7].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài tập và bảng Feynman lấy 100% làm hạn và ngoại suy tuyến tính. Không chỗ nào trong bài (sections, explanation, keyTakeaways, summary, application) nhắc tới dư địa an toàn hay việc độ trễ tăng phi tuyến khi gần bão hoà, và cũng không nói đây là mô hình đơn giản hoá. Nhãn 'số minh hoạ' chỉ nói về số liệu, không nói về phương pháp. Lỗi bỏ sót này có thật. Hạ xuống Medium vì đây là bài nhập môn, ý dạy chính (tìm tài nguyên chật nhất, ra một ngày cụ thể) vẫn đúng, và hướng sai lệch là đặt hạn quá muộn chứ không phải dạy sai khái niệm.",
+    "bang_chung": "Đã chạy solution, đầu ra khớp expectedOutput: 'kết nối cơ sở dữ liệu: còn 20 ngày', 'bộ nhớ: còn 95 ngày'. Nếu lấy trần dùng được là 80%: kết nối CSDL (80-90)/0.5 = -20 ngày, tức đã vượt ngưỡng từ bây giờ; bộ nhớ (80-62)/0.4 = 45 ngày thay vì 95. grep 'dư địa|headroom|80%|70%|phi tuyến|tuyến tính|đơn giản' trong tệp JSON của bài: 0 kết quả."
+  },
+  {
+    "slug": "hoach-dinh-dung-luong-la-gi",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi không có từ giới hạn nào như 'chính', 'quan trọng nhất' hay 'không thay thế được', mà lời giải lại nói thẳng rằng ba phương án kia 'đều đúng'. Vậy là bài tự thừa nhận có bốn đáp án đúng cho đúng câu hỏi đã hỏi, và người chọn A hoặc C bị chấm sai rồi được đọc một lời giải nói mình đúng. Hạ xuống Medium vì phần thân bài và keyTakeaways đều nhấn chữ 'chỉ họ biết', và phương án D cũng có chữ 'chỉ', nên người đã đọc bài vẫn nhận ra được đáp án định chấm. Cách sửa: thêm 'lý do không thay thế được' vào câu hỏi, hoặc viết lại các phương án nhiễu thành những nhận định sai.",
+    "bang_chung": "question: 'Vì sao đội sở hữu dịch vụ nên làm việc này?'; explanation: 'Ba lựa chọn kia đều đúng và đều là lý do phụ.'"
+  },
+  {
+    "slug": "hoach-dinh-dung-luong-la-gi",
+    "where": "quiz[4].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Là 'một phần của kết quả' không có nghĩa là trả lời đúng câu hỏi 'kết quả nên trông thế nào'. Bài bác bỏ các phương án nhiễu ở nhiều chỗ: closing viết 'Kết quả cuối cùng phải là một NGÀY CỤ THỂ, không phải một báo cáo'; keyTakeaways viết 'báo cáo và biểu đồ không tự tạo ra hành động'; trong scenario, lựa chọn 'báo cáo đẹp' dẫn tới kết cục bad. Như vậy báo cáo và biểu đồ đã bị chính bài loại trừ một cách rõ ràng. Khác với quiz[2], lời giải ở đây không nói các phương án kia đúng. Chỉ có cách diễn đạt 'đều là những phần của kết quả' hơi dễ bị hiểu nhầm, có thể sửa câu chữ, mức Low.",
+    "bang_chung": "closing[1]: 'Kết quả cuối cùng phải là một NGÀY CỤ THỂ, không phải một báo cáo.'; keyTakeaways[4]: 'báo cáo và biểu đồ không tự tạo ra hành động'."
+  }
+]

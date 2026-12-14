@@ -1,0 +1,116 @@
+{
+  "slug": "case-no-ky-thuat-tich-luy",
+  "id": 1026,
+  "unit": "L041-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Việc dọn cần bối cảnh mà chỉ có khi đang làm tính năng liên quan",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này cũng bảo vệ được: chính thân bài khuyên \"Chạm vào đâu thì dọn chỗ đó, trong cùng lần thay đổi\", và lý do chuẩn của cách làm ấy là bối cảnh đang nóng khi làm tính năng liên quan. Câu hỏi \"vì sao chờ lúc rảnh không hiệu quả\" không giới hạn \"lý do chính\", và explanation không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm thật (vd. \"Vì dọn lúc rảnh không được tính vào năng suất của đội\") hoặc đổi câu hỏi thành \"lý do chính\" và cho explanation nói vì sao bối cảnh là lý do phụ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao chờ lúc rảnh để dọn không hiệu quả?",
+      "loai": "su-pham",
+      "vi_sao": "Ý \"lúc rảnh không bao giờ tới\" chỉ xuất hiện ở keyTakeaways (\"Chờ lúc rảnh để dọn nghĩa là không bao giờ dọn\"); thân bài chỉ có heading \"Ba cách trả không cần xin thời gian riêng\" mà không giải thích vì sao chờ thời gian riêng thất bại. Khái niệm bị hỏi mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sau heading sections[4] (trước list, không chèn khối mới) nói vì sao khoảng rảnh không xuất hiện: luôn có việc ưu tiên hơn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một đoạn mã tệ nằm im hai năm không lấy của bạn thứ gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: mã nằm im vẫn có thể mang rủi ro không cần chạm vào mới phát sinh (lỗ hổng bảo mật, thư viện hết hỗ trợ, chỉ một người hiểu). Bài bác bỏ luôn phương án \"nơi rủi ro tích tụ\" ở câu mở đầu mà không tách lãi-theo-lần-chạm khỏi rủi ro-theo-thời-gian.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: mô hình lãi theo lần chạm không tính rủi ro bảo mật hay phụ thuộc hết hạn; khoản nợ loại ấy xếp theo rủi ro, không theo lần chạm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].caption",
+      "quote": "đường tăng là tổng giờ khoản nợ lấy của đội nếu để nguyên, đường ngang là công dọn một lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình hoà vốn ngầm cho rằng dọn xong thì mỗi lần chạm tốn 0 phút: toàn bộ thời gian chạm bị tính là \"lãi\", trong khi lãi thật chỉ là phần thời gian *thêm* do mã tệ. Bài tập (sections[6]) cũng định nghĩa lãi = số lần chạm × số phút mỗi lần. Không có câu nào nói đây là giả định.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn tham số thành \"Phút mất THÊM mỗi lần chạm vì mã tệ\" ở cả chart lẫn exercise.task, hoặc thêm vào caption rằng mô hình coi phần mất thêm là toàn bộ thời gian chạm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Khi nào một khoản nợ kỹ thuật là đắt?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã (exercise Python) nhưng không có câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1). Cả năm câu đều là câu khái niệm \"vì sao/khi nào\".",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu đọc mã: cho đoạn sorted(..., key=lambda k: k[1]) và hỏi dòng in đầu tiên là gì; phương án nhiễu là kết quả của khoá k[2] hoặc k[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].starter",
+      "quote": "key=lambda k: k[1]",
+      "loai": "ma",
+      "vi_sao": "Bài tập qua được bằng một sửa một chỗ được gợi ý gần nguyên văn ở hints[0] (\"Thứ cần xếp theo là lãi, tức số lần chạm nhân số phút\"). Có thất bại-trước-thành-công và đầu ra phụ thuộc dữ liệu, nhưng độ khó thấp.",
+      "nguon": null,
+      "de_xuat": "Bỏ gợi ý công thức khỏi hint đầu, hoặc thêm yêu cầu thứ hai (vd. bỏ khoản có lãi 0 khỏi danh sách) để bài cần hiểu chứ không chỉ đổi chỉ số.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Tiêu chí là nó chặn việc gì, không phải nó xấu tới đâu.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý xuất hiện gần nguyên văn ở explanation (\"Tiêu chí không phải mã xấu tới đâu mà là nó đang chặn việc gì\"), keyTakeaways[2] và closing[1]; \"nợ chỉ đắt khi đang thu lãi\" lặp ở explanation, keyTakeaways[0], sections[2] và nút \"ghi\" của scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyTakeaways để thêm góc nhìn mới (vd. hoà vốn phụ thuộc công dọn, như chart cho thấy) thay vì chép lại câu mở đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in \"1. module thanh toán: 30 phút/tháng / 2. script migrate cũ: 0 phút/tháng\" - trượt đúng như mong muốn."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: lớp xác thực 400, bộ định tuyến 300."
+    },
+    {
+      "where": "sections[7] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính tay ở giá trị mặc định: 12×25/60 = 5 giờ/tháng, công dọn 40 giờ → hoà vốn tháng 8; cham=0 cho đường nằm ngang, không NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài có một cơ chế rõ và đo được (lãi = số lần chạm × chi phí mỗi lần) xuyên suốt từ câu mở đầu, bài tập Python tới chart hoà vốn và scenario.",
+  "giong_van": "Câu ngắn, giọng tự nhiên như người giải thích cho đồng nghiệp, heading là mệnh đề, nhưng ý chính lặp gần nguyên văn ở nhiều trường."
+}

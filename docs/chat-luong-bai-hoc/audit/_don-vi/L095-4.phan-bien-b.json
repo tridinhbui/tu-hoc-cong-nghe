@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "bo-quy-tac-ca-nhan-khi-dung-ai-trong-moi-gioi",
+    "where": "sections[3].items[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: realWorldExample kể người môi giới phát hiện mình đã dán số điện thoại khách, rồi viết mục 'Không đưa vào: tên, số giấy tờ, địa chỉ' - không có số điện thoại, tự mâu thuẫn ngay trong bài. Danh sách mẫu ở sections[3] cũng thiếu số điện thoại, email, số tài khoản, chi tiết đời sống mà bài 16 cùng chặng (id 2135) liệt kê rõ. Tuy vậy đây là mẫu minh hoạ của trang quy tắc 'sống' (quiz[3] và nút good của scenario đều dạy bổ sung dần), người học đã qua bài 16, và aiLab response vẫn có 'địa chỉ chi tiết'; nên hạ từ High xuống Medium.",
+    "bang_chung": "lib/lessons-data/bo-quy-tac-ca-nhan-khi-dung-ai-trong-moi-gioi.json realWorldExample: 'từng dán ghi chú có số điện thoại khách' ... 'Không đưa vào: tên, số giấy tờ, địa chỉ'. lib/lessons-data/nhan-ra-thong-tin-khong-nen-dan-vao-ai.json sections list: 'Thông tin liên hệ và tài khoản: số điện thoại, email, số tài khoản.'"
+  },
+  {
+    "slug": "bo-quy-tac-ca-nhan-khi-dung-ai-trong-moi-gioi",
+    "where": "quiz[4].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "keyTakeaways không phải phần ẩn: LessonPageClient.tsx render toàn bộ keyTakeaways thành khối 'Key Takeaways' trên trang bài (và 3 ý đầu trong thẻ Feynman), takeaway thứ 3 ghi đúng 'Bắt đầu từ danh sách không bao giờ đưa vào AI.' Lý do 'khó rút lại' cũng được dạy gián tiếp trong scenario: nhánh bad1 'hồ sơ khách đã rời khỏi máy bạn', đối lập với bad3 chỉ cần 'đính chính'. Ngoài ra ba phương án nhiễu (AI đề xuất quy tắc - bị aiLab và comparison bác; danh sách công cụ; mẫu tin nhắn - không thuộc bốn phần) đều loại được từ thân bài. Thân bài có thể nói rõ thứ tự hơn, nhưng người học có căn cứ để chọn.",
+    "bang_chung": "components/LessonPageClient.tsx dòng 542-548: lesson.keyTakeaways.map(...) dưới tiêu đề keyTakeawaysTitle; keyTakeaways[2] = 'Bắt đầu từ danh sách không bao giờ đưa vào AI.'; scenario.nodes.bad1.text 'hồ sơ khách đã rời khỏi máy bạn'"
+  }
+]

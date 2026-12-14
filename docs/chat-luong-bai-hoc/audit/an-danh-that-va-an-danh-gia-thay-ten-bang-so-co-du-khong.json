@@ -1,0 +1,99 @@
+{
+  "slug": "an-danh-that-va-an-danh-gia-thay-ten-bang-so-co-du-khong",
+  "id": 2710,
+  "unit": "L153-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Ẩn danh giả (còn gọi là giả danh)",
+      "loai": "bien-tap",
+      "vi_sao": "\"Giả danh\" trong tiếng Việt nghĩa là mạo danh người khác; thuật ngữ gốc (pseudonymisation / anonymisation) không xuất hiện ở đâu trong bài, trong khi bài khác của kho gọi cùng khái niệm là \"bút danh hoá (pseudonymisation)\" và \"che có gắn lại (pseudonymization)\".",
+      "nguon": null,
+      "de_xuat": "Giữ thuật ngữ Anh: \"ẩn danh giả (pseudonymisation)\" và \"ẩn danh thật (anonymisation)\", bỏ \"giả danh\"; thống nhất với du-lieu-ca-nhan-va-toi-thieu-hoa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Cột nào trong bảng mã hoá NV còn dễ làm lộ người nhất",
+      "loai": "bien-tap",
+      "vi_sao": "quiz[0] dạy rằng thay tên bằng mã \"không phải mã hoá\", nhưng quiz[1] và quiz[3] lại gọi chính bảng đó là \"bảng mã hoá\" - người học bị dạy hai điều ngược nhau về cùng một thuật ngữ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"bảng đã thay tên bằng mã NV\" ở quiz[1] và quiz[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Cách chắc chắn hơn là chỉ gửi số tổng hợp, không gửi từng dòng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Số tổng hợp theo phòng vẫn lộ người khi một ô chỉ có một hai người - đúng điều bài 13 cùng chặng dạy; ở đây (và quiz[2]) lời khuyên đứng không kèm điều kiện, trong khi chính bài này nhắc tới \"phòng nhỏ\" chỉ có một trưởng phòng.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: \"số tổng hợp, với mỗi ô đủ người\" và một câu nối sang bài nhóm nhỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Một cột ghi chú trống ở cuối bảng",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu \"cột ghi chú trống\" và \"Số thứ tự dòng trong bảng tính\" không phải sai lầm người học thật sự mắc (AGENTS.md luật 3/4); câu thành chọn một trong hai. Tương tự quiz[4] \"Người dùng nên bị cấm tìm kiếm tên riêng\" và quiz[3] \"Là dữ liệu công khai, vì ai cũng có thể tự đặt mã cho mình\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật: \"Phòng ban, vì phòng nào cũng có nhiều người\" hay \"Mã NV, vì đánh số theo thứ tự vào làm\" (thứ tự vào làm thật sự có thể lộ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items",
+      "quote": "Nhãn trực tiếp: họ tên, email, số điện thoại, số tài khoản.",
+      "loai": "su-pham",
+      "vi_sao": "Danh sách ba loại cột đứng ngay sau flow đã nêu đúng những cột ấy ở bước 2-3, không có đoạn nối; bài chỉ có một heading nên thân bài đọc như chuỗi khối liệt kê, không có mạch lập luận vì sao ghép hai ba cột lại thu hẹp xuống một người.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề (vd. \"Mỗi cột thường, ghép lại thành dấu vân tay\") và một đoạn giải thích cơ chế thu hẹp bằng một ví dụ đếm cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Ẩn danh thật là không thể đoán ra người, không phải chỉ là không còn chữ tên.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"thay tên bằng mã chưa phải ẩn danh\" lặp gần nguyên ở explanation, quiz[0], keyTakeaways[0], summary, feynman.oneLiner và closing mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để closing/summary thêm góc mới (vd. ai là người \"đối chiếu\" nguy hiểm nhất: người trong công ty).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].segments[4].text",
+      "quote": "Cột mã bưu chính nơi ở: 700000",
+      "loai": "thoi-diem",
+      "vi_sao": "Mã bưu chính quốc gia Việt Nam hiện dùng 5 chữ số (TP.HCM 70000-74000); 700000 là dạng 6 chữ số cũ, và là mã cả thành phố nên khó có chuyện chỉ một nhân viên ở mã đó.",
+      "nguon": null,
+      "de_xuat": "Dùng mã 5 chữ số của một phường/xã nhỏ, hoặc đổi thành \"xã/phường nơi ở\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Cột mã bưu chính nơi ở: 700000 — mã bưu chính Việt Nam hiện là 5 hay 6 chữ số?",
+    "Vẫn là dữ liệu cá nhân: người giữ bảng đối chiếu nối lại được — Luật Bảo vệ dữ liệu cá nhân của Việt Nam hiện hành có quy định rõ dữ liệu đã thay mã (pseudonymised) vẫn là dữ liệu cá nhân không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "du-lieu-ca-nhan-va-toi-thieu-hoa", "noi_dung": "Bài kia gọi khái niệm là \"bút danh hoá (pseudonymisation)\", bài này gọi \"ẩn danh giả (còn gọi là giả danh)\" - không mâu thuẫn đáp án nhưng thuật ngữ không thống nhất."},
+    {"slug": "nhom-nho-bao-cao-thong-ke-khi-mot-o-chi-co-hai-nguoi", "noi_dung": "Bài này khuyên gửi lương trung bình theo phòng như cách ẩn danh tốt nhất mà không nêu điều kiện cỡ ô; bài kia chỉ ra chính ô trung bình phòng 1-2 người làm lộ lương."}
+  ],
+  "diem_manh": "Ví dụ feynman bức ảnh che tên và khối aiLab tìm lỗi trong bảng 40 người cho thấy rất cụ thể vì sao che nhãn không che người.",
+  "giong_van": "Câu ngắn, tự nhiên, gần người đi làm, nhưng chỉ một heading và thuật ngữ \"giả danh\" tự chế làm bài đọc như ghi chú hơn là một lập luận."
+}

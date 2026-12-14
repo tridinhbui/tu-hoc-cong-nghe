@@ -1,0 +1,121 @@
+{
+  "slug": "nghe-tay-trai-chon-cai-cong-don",
+  "id": 305,
+  "unit": "L027-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Khi bạn đã đạt được mục tiêu tiết kiệm ngắn hạn ban đầu đặt ra",
+      "loai": "dap-an",
+      "vi_sao": "Chính application.secondary của bài nói việc đổi giờ lấy tiền \"có chỗ đứng chính đáng khi bạn cần tiền gấp trong một giai đoạn ngắn\" và vấn đề chỉ xuất hiện khi giai đoạn kéo dài. Theo đó, dừng một việc phụ đổi giờ lấy tiền khi đã đạt mục tiêu tiết kiệm ngắn hạn là một lý do đúng; người hiểu bài bảo vệ được phương án nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ \"Khi tháng đầu tiên chưa có khách nào giới thiệu thêm\", hoặc sửa câu hỏi thành \"Với một việc phụ cộng dồn, khi nào nên dừng?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Từ kỹ năng bạn đã có sẵn ở việc chính, để rút ngắn thời gian tới khách đầu tiên",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (lead, paragraph, conceptTable, callout, scenario, feynman) không dạy \"bắt đầu từ kỹ năng sẵn có\" hay \"khách đầu tiên là chặng khó nhất\"; ý này chỉ có ở keyTakeaways[2] và explanation của chính câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[2] thêm một đoạn \"**Bắt đầu từ đâu.** …\" giải thích vì sao kỹ năng sẵn có rút ngắn chặng tìm khách đầu tiên.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Cộng dồn hiện ra ở đường cong",
+      "loai": "su-pham",
+      "vi_sao": "Tín hiệu đo được của \"cộng dồn\" (cùng việc tốn ít giờ hơn, hoặc cùng giờ bán giá cao hơn) là ý đắt nhất của bài nhưng chỉ xuất hiện ở quiz và keyTakeaways; thân bài chỉ nói \"giờ bạn bỏ ra tuần này không làm tuần sau dễ hơn\" mà không nêu cách đo. Cơ chế được nêu, không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Đưa phép đo hai chỉ số (giờ trên mỗi việc, giá trên mỗi việc theo thời gian) vào paragraph hoặc thay feynman.rows bằng một hàng \"Năm thứ ba so với năm thứ nhất\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "trong phần lớn trường hợp thì chỉ cần thông báo là đủ",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định khái quát về hợp đồng lao động không có căn cứ. Bộ luật Lao động 2019 Điều 19 cho phép giao kết nhiều hợp đồng với nhiều người sử dụng lao động; ràng buộc thật thường nằm ở thoả thuận bảo mật/không cạnh tranh, không phải \"thông báo\". Bài không nêu quyền có sẵn này.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Luật cho phép làm cho nhiều nơi, nhưng hợp đồng có thể có điều khoản bảo mật hoặc xung đột lợi ích - đọc trước và làm theo đúng điều khoản.\"",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].oneLiner",
+      "quote": "thiếu cả ba thì bạn chỉ đang đổi giờ lấy tiền",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn subtitle của conceptTable (\"Nếu không có thứ nào trong ba, bạn đang đổi giờ lấy tiền\"); \"đổi giờ lấy tiền\" xuất hiện ở whyItMatters, conceptTable, feynman, scenario, quiz[2], application mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Dùng oneLiner để thêm ý mới (ví dụ chi phí cơ hội với việc chính) thay vì chép subtitle.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai loại việc phụ trông giống hệt nhau trên bảng lương",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài một heading, khoảng ba đoạn văn xuôi; năm câu quiz hỏi tiêu chí chọn, rủi ro, dấu hiệu, điểm xuất phát, điểm dừng nhưng thân bài chỉ dạy phần phân loại. Khối hình duy nhất (feynman) nằm trong mục gập \"Học sâu hơn\" nên phần lớn người học không thấy trực giác \"mảnh đất\".",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 callout hoặc mở rộng paragraph thành nhiều đoạn có cụm in đậm: phân loại → dấu hiệu cộng dồn → bắt đầu từ đâu → khi nào dừng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một người khác chạy xe công nghệ buổi tối, thu nhập tương đương",
+      "loai": "ky-thuat",
+      "vi_sao": "Mười giờ mỗi tuần khoảng 43 giờ/tháng; \"tương đương\" sáu triệu nghĩa là khoảng 140 nghìn đồng/giờ chạy xe, cao hơn nhiều mức thu ròng thường gặp sau chiết khấu nền tảng và xăng xe. Ví dụ làm hai lựa chọn trông ngang tiền hơn thực tế.",
+      "nguon": null,
+      "de_xuat": "Ghi \"thu nhập thấp hơn một chút\" hoặc đổi ví dụ đối chứng sang việc cùng mức trả.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Nó buộc bạn phải đăng ký hộ kinh doanh và nộp thuế theo hình thức khoán",
+      "loai": "thoi-diem",
+      "vi_sao": "Phương án nhiễu nhắc \"thuế khoán\" cho hộ kinh doanh; theo hiểu biết của tôi chế độ này bị bãi bỏ từ 2026. Là nhiễu nên không dạy sai, nhưng sẽ lỗi thời.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một ngộ nhận không phụ thuộc chế độ thuế hiện hành.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "(không có khối code/exercise)",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã; đã đi hết mọi nhánh scenario: mọi nút có ending hoặc choices, không ngõ cụt, không vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "trong phần lớn trường hợp thì chỉ cần thông báo là đủ - căn cứ nào (Bộ luật Lao động 2019 Điều 19, thoả thuận bảo mật Điều 21)?",
+    "nộp thuế theo hình thức khoán - thuế khoán hộ kinh doanh còn áp dụng ở 2026-11 không?",
+    "chạy xe công nghệ buổi tối, thu nhập tương đương (khoảng sáu triệu cho mười giờ/tuần) - mức thu ròng thực tế?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu phân loại \"sau khi xong còn đọng lại gì\" rõ và dùng được ngay, với ví dụ đối chứng cụ thể và scenario có nhánh hợp đồng lao động.",
+  "giong_van": "Giọng tự nhiên, câu ngắn; nhưng bài mỏng, một heading, và nhiều ý quiz chỉ nằm ở keyTakeaways."
+}

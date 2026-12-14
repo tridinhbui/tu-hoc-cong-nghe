@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "logo-va-bieu-tuong-nen-tu-lam-hay-thue",
+    "where": "quiz[4].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng là cả 11 block trong sections (lead, feynman, paragraph, flow, comparison, callout, aiLab, scenario, closing) không nhắc tới bản nền trong suốt hay bản một màu; 'trong suốt' chỉ có ở keyTakeaways[4] và trong chính quiz[4]. Tuy vậy lời buộc hơi nặng: whyItMatters ('đặt lên nền nào cũng đọc được') và diagram ('Kiểm đọc được ở nhiều nền') có nêu yêu cầu nhiều nền, và cả ba distractor đều loại được bằng nguyên tắc bài dạy (một bản nền trắng/một bản duy nhất trái với 'nhiều nền'; kích thước cố định nhỏ trái với đoạn raster vỡ khi phóng). keyTakeaways có hiển thị trong bài nhưng nằm sau cổng FreeRecallCard, còn quiz nằm ở sidebar, nên không chắc người học đã thấy trước khi làm. Lỗ hổng độ phủ có thật, nhưng đoán được bằng loại trừ, nên Medium chứ không phải High.",
+    "bang_chung": "grep trên lib/lessons-data/logo-va-bieu-tuong-nen-tu-lam-hay-thue.json: 'trong suốt' xuất hiện 3 lần, đều ở quiz[4] (options và explanation) và keyTakeaways[4]; không lần nào trong sections. components/LessonPageClient.tsx dòng 506-555: keyTakeaways render bên trong <FreeRecallCard>; quiz đi qua LessonPageLayout quiz={sidebarQuiz} (dòng 268)."
+  },
+  {
+    "slug": "chu-tren-anh-ai-viet-sai-tieng-viet",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'từng ký tự đúng như bạn gõ' đúng theo nghĩa mã ký tự, nhưng không đúng với những gì hiện lên màn hình: phông không có glyph tiếng Việt thì dấu bị đẩy sang phông dự phòng hoặc hiện thành ô trống. Tôi đã kiểm cmap của các phông hệ thống macOS, và Impact cùng Herculanum không có ơ/ư/ẫ/ặ. Bài không có chữ nào về chọn phông hỗ trợ tiếng Việt (grep 'phông', 'font', 'Unicode' đều trả về rỗng). Lời buộc phóng đại ở chỗ nói 'làm đúng quy trình vẫn ra poster sai dấu': flow, summary.formula và scenario đều có bước 'Đọc từng dấu', nên lỗi phông sẽ bị phát hiện bằng mắt. Chỗ thiếu thật là người học không biết cách sửa (đổi sang phông có hỗ trợ tiếng Việt), và lời giải nói như thể gõ là đủ chắc. Medium, không phải High.",
+    "bang_chung": "Script cmap.py tự viết (đọc bảng cmap định dạng 4/12), chạy trong scratchpad/verify-run/L115-1-a/: Impact.ttf {ơ:False, ư:False, ẫ:False, ặ:False, đ:True}; Herculanum.ttf {ơ:False, ư:False, ẫ:False, ặ:False}; Arial.ttf đủ cả năm. grep -o 'phông|font|Unicode' trên file bài: 0 kết quả."
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "slug": "giao-dashboard-cho-dong-nghiep-ghi-nguon-ngay-cap-nhat-va-gioi-han",
+  "id": 2658,
+  "unit": "L147-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Tên nguồn và cách tính, để hai bên tìm ra chỗ lệch",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dựa vào 'cách tính' (định nghĩa chỉ số) nhưng thân bài không dạy ghi cách tính: ghi chú của bài chỉ gồm nguồn, ngày cập nhật, giới hạn, đầu mối. whyItMatters nêu vấn đề 'hai người hiểu khác nhau về cùng một ô chỉ số' rồi bài không giải quyết.",
+      "nguon": null,
+      "de_xuat": "Thêm 'cách tính/định nghĩa chỉ số' vào flow sections[4] (vd. 'Doanh thu = đã trừ hoàn trả, chưa VAT') hoặc đổi đáp án quiz cho khớp nội dung đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Số điện thoại của bạn để họ gọi khi cần hỏi",
+      "loai": "quiz",
+      "vi_sao": "Chính bài dạy 'Ghi đầu mối: Tên người và kênh liên hệ khi số có vẻ lệch' (sections[4].steps[3]) và keyTakeaways[3] 'Ghi người để hỏi khi số có vẻ lệch' - đúng tình huống câu hỏi; người học theo bài có thể bảo vệ phương án này. Chữ 'giúp nhất' chỉ giảm nhẹ.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật không trùng lời khuyên của bài, vd. 'Ảnh chụp màn hình dashboard tại thời điểm gửi'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một ghi chú ba dòng đi kèm (nguồn, ngày cập nhật, giới hạn)",
+      "loai": "bien-tap",
+      "vi_sao": "Bài gọi là 'ghi chú ba dòng' ở whyItMatters, lead, keyTakeaways[0], comparison, closing, aiLab.task, nhưng flow, summary.formula, diagram và aiLab (phần 'Đúng bốn dòng ngắn') lại có bốn mục kèm đầu mối - người học không rõ ghi chú có mấy phần.",
+      "nguon": null,
+      "de_xuat": "Thống nhất 'bốn dòng' (thêm đầu mối) hoặc nói rõ đầu mối là dòng tuỳ chọn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Dashboard lẽ ra phải có nhiều biểu đồ màu hơn",
+      "loai": "quiz",
+      "vi_sao": "Cùng với 'làm tròn đến hàng chục' và 'gửi cho cả công ty', đây là nhiễu không ai hiểu bài chọn; câu luyện tập còn lại một lựa chọn thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Lỗi ở người dùng: đáng lẽ phải tự kiểm số trước khi chốt thưởng' hoặc 'Thiếu ngày cập nhật nên số bị cũ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Để biểu đồ tự đổi màu khi số liệu thay đổi nhiều",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa (cùng với 'Để hệ thống tự khoá bảng'); quiz[0], [1], [2] đều hỏi nhắc lại định nghĩa ba dòng, chỉ quiz[4] là áp dụng.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[1] thành tình huống: dashboard tự làm mới mỗi giờ nhưng nguồn chỉ cập nhật thứ Hai - ghi ngày nào?",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba câu hỏi người nhận sẽ có",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và một paragraph cơ chế ngắn; không phân biệt ngày làm mới dashboard với ngày nguồn được chốt (công cụ tự refresh vẫn có thể đọc một tệp cũ), không nói cách chọn giới hạn đáng ghi. Feynman (hộp sữa) nằm ở mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm heading + paragraph: 'Ngày làm mới trang không phải ngày dữ liệu' và 'Giới hạn đáng ghi là việc người nhận dễ dùng sai nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "realWorldExample, aiLab và scenario dùng chung một tình huống dashboard tồn kho 'chưa gồm hàng đang về', cho thấy cụ thể dòng giới hạn ngăn một lần đặt hàng trùng.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ nhãn hộp sữa dễ nhớ; cụm 'ba dòng' lặp gần như ở mọi trường và mâu thuẫn với bốn mục thực tế."
+}

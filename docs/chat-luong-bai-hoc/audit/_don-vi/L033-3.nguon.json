@@ -1,0 +1,263 @@
+{
+ "unit": "L033-3",
+ "claims": [
+  {
+   "slug": "doanh-thu-that-cua-mot-ung-dung",
+   "where": "openingOptions[0] (correctOption 0); keyTakeaways[0]",
+   "quote": "Một tỷ lệ nhỏ, thường chỉ vài phần trăm hoặc thấp hơn",
+   "claim": "Tỷ lệ chuyển đổi miễn phí sang trả phí ở phần lớn ứng dụng chỉ vài phần trăm hoặc thấp hơn",
+   "ket_luan": "dung",
+   "muc_do": "Low",
+   "nguon": [
+    {
+     "url": "https://www.revenuecat.com/state-of-subscription-apps/",
+     "trich": "State of Subscription Apps 2026: download-to-paid D35 median 2.0%; freemium 2.1%"
+    }
+   ],
+   "de_xuat": "Giữ nguyên.",
+   "ghi_chu": "RevenueCat 2026 (dữ liệu 2025): trung vị tải-sang-trả-phí trong 35 ngày 2,0%, freemium 2,1%, khu vực IN/SEA 0,7-1,4%; chỉ hard paywall lên ~10,7%. 'Vài phần trăm hoặc thấp hơn' khớp. Nội dung trích là tóm tắt của trang đã mở, không phải nguyên văn."
+  },
+  {
+   "slug": "doanh-thu-that-cua-mot-ung-dung",
+   "where": "explanation; sections[3].concepts[1].def",
+   "quote": "Hạ giá thường không cứu được điều này vì rào cản lớn nhất không phải mức giá mà là quyết định trả tiền lần đầu.",
+   "claim": "Giảm giá thường không làm tăng đáng kể tỷ lệ chuyển đổi",
+   "ket_luan": "dung",
+   "muc_do": "Low",
+   "nguon": [
+    {
+     "url": "https://www.revenuecat.com/state-of-subscription-apps/",
+     "trich": "D35 conversion by price: high 2.8%, mid 2.0%, low 1.4% median"
+    }
+   ],
+   "de_xuat": "Giữ nguyên; có thể ghi rằng đây là quan sát chung chứ không phải quy luật.",
+   "ghi_chu": "RevenueCat 2026 cho thấy ứng dụng giá thấp có tỷ lệ chuyển đổi trung vị THẤP hơn ứng dụng giá cao (1,4% so với 2,8%) - ủng hộ ý 'hạ giá không cứu được'. Đây là tương quan giữa các ứng dụng, không chứng minh vế nguyên nhân 'rào cản là quyết định trả lần đầu'; vế đó chưa tìm được nguồn trực tiếp."
+  },
+  {
+   "slug": "doanh-thu-that-cua-mot-ung-dung",
+   "where": "quiz[1].explanation",
+   "quote": "Doanh thu quảng cáo tính trên lượt hiển thị và mức trả cho mỗi lượt thường rất nhỏ",
+   "claim": "Doanh thu quảng cáo trong ứng dụng tính theo lượt hiển thị, mức trả mỗi lượt rất nhỏ, chỉ có nghĩa ở quy mô lớn",
+   "ket_luan": "chua-xac-minh",
+   "muc_do": "Low",
+   "nguon": [],
+   "de_xuat": "Nếu muốn cụ thể hoá thì thêm một con số eCPM có nguồn và ghi rõ là minh hoạ; còn để định tính thì giữ.",
+   "ghi_chu": "Không tìm được nguồn chính thống công bố eCPM điển hình 2026 (AdMob không công bố); hết lượt tìm kiếm web trong lượt này. Khẳng định là định tính và đúng về cơ chế (trả theo nghìn lượt hiển thị), nên rủi ro thấp. Lưu ý: nhiều mạng quảng cáo cũng trả theo lượt bấm/lượt cài, không chỉ lượt hiển thị."
+  },
+  {
+   "slug": "doanh-thu-that-cua-mot-ung-dung",
+   "where": "quiz[1].options[1] (distractor, correct=2)",
+   "quote": "Không phải chịu phí nền tảng vì doanh thu đến từ mạng quảng cáo chứ không qua kho ứng dụng",
+   "claim": "Phương án nhiễu này được chấm là sai",
+   "ket_luan": "sai",
+   "muc_do": "Medium",
+   "nguon": [
+    {
+     "url": "https://developer.apple.com/app-store/small-business-program/",
+     "trich": "reduces the commission to 15% on paid apps and Apple In-App Purchases"
+    },
+    {
+     "url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en",
+     "trich": "15% for the first $1M (USD) revenue earned by the developer each year"
+    }
+   ],
+   "de_xuat": "Viết lại phương án nhiễu thành một hiểu lầm thật sự sai (ví dụ 'Ổn định hơn vì giá mỗi lượt hiển thị cố định theo hợp đồng'), hoặc đổi câu hỏi để không đặt một khác biệt có thật vào vị trí sai.",
+   "ghi_chu": "Hoa hồng của Apple/Google áp cho ứng dụng trả phí và mua hàng trong ứng dụng; doanh thu quảng cáo từ mạng quảng cáo không qua kho nên đúng là không chịu phí nền tảng của kho (mạng quảng cáo giữ phần của họ, nhưng đó không phải phí nền tảng). Phương án nhiễu này vì vậy là một khác biệt có thật giữa quảng cáo và thuê bao, khiến câu có hai đáp án đúng; người học hiểu đúng bị chấm sai. Phương án D 'không phải xử lý thanh toán' cũng có phần đúng."
+  },
+  {
+   "slug": "doanh-thu-that-cua-mot-ung-dung",
+   "where": "quiz[2].explanation",
+   "quote": "số tháng ấy chính là nghịch đảo của tỷ lệ hủy",
+   "claim": "Thời gian ở lại trung bình bằng 1 / tỷ lệ hủy hàng tháng",
+   "ket_luan": "dung",
+   "muc_do": "Low",
+   "nguon": [],
+   "de_xuat": "Có thể thêm 'khi tỷ lệ hủy giữ khoảng không đổi'.",
+   "ghi_chu": "Đúng về toán học với tỷ lệ hủy hằng (kỳ vọng phân phối hình học = 1/p). Không cần nguồn ngoài."
+  },
+  {
+   "slug": "doanh-thu-that-cua-mot-ung-dung",
+   "where": "sections[5].task; sections[6].caption; application.message",
+   "quote": "bạn nhận lại 70% sau phí và thuế",
+   "claim": "Sau phí nền tảng và thuế, nhà phát triển nhận khoảng 70% (số minh hoạ)",
+   "ket_luan": "dung",
+   "muc_do": "Low",
+   "nguon": [
+    {
+     "url": "https://developer.apple.com/app-store/small-business-program/",
+     "trich": "reduces the commission to 15% on paid apps and Apple In-App Purchases"
+    },
+    {
+     "url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en",
+     "trich": "15% for auto-renewing subscriptions, regardless of annual revenue"
+    }
+   ],
+   "de_xuat": "Giữ, vì đã ghi là minh hoạ; có thể thêm một câu: phí kho cho nhà phát triển nhỏ thường 15%, phần còn lại là thuế.",
+   "ghi_chu": "Apple Small Business Program 15% (chuẩn 30% khi vượt 1 triệu USD; thuê bao sau năm đầu 10% trong một số trường hợp); Google Play ở 'các thị trường còn lại' (gồm VN) 15% cho triệu USD đầu và 15% cho thuê bao. Lưu ý: Google đã đổi biểu phí ở Úc, EEA, Nhật, Anh, Mỹ (20-25% + 5% phí thanh toán, thuê bao 10% + 5%). 70% còn lại sau phí 15% và thuế là hợp lý như số minh hoạ; phần thuế VN không tra được trong lượt này."
+  },
+  {
+   "slug": "danh-sach-truoc-khi-bam-phat-hanh",
+   "where": "sections[5] (callout).text",
+   "quote": "Cả hai kho đều cho phép đưa bản mới tới một phần nhỏ người dùng rồi tăng dần.",
+   "claim": "App Store và Google Play đều cho phát hành bản mới tới một phần nhỏ người dùng rồi tăng dần",
+   "ket_luan": "sai",
+   "muc_do": "Medium",
+   "nguon": [
+    {
+     "url": "https://developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases/",
+     "trich": "random sample of users with automatic updates turned on; Day 1 1%... Day 7 100%"
+    },
+    {
+     "url": "https://support.google.com/googleplay/android-developer/answer/6346149?hl=en",
+     "trich": "Staged rollouts can only be used for app updates"
+    }
+   ],
+   "de_xuat": "Viết rõ: chỉ áp cho bản CẬP NHẬT, không cho lần phát hành đầu. Google Play: chọn tỷ lệ, áp cho cả người cũ và người cài mới, dừng được. App Store: lịch cố định 7 ngày (1%,2%,5%,10%,20%,50%,100%), chỉ với người bật tự cập nhật; ai cũng có thể tải tay và người cài mới nhận bản mới ngay; tạm dừng tổng cộng tối đa 30 ngày.",
+   "ghi_chu": "Đúng một nửa. Trên App Store, phased release chỉ giới hạn việc TỰ ĐỘNG cập nhật; người tải tay và người cài mới vẫn nhận bản mới, nên nó không giới hạn số người gặp lỗi ở luồng người dùng mới. Và cả hai kho đều không có cơ chế này cho lần phát hành đầu tiên - trong khi bài đặt nó vào bối cảnh 'trước khi bấm phát hành'. Trích dẫn là tóm tắt trang đã mở."
+  },
+  {
+   "slug": "danh-sach-truoc-khi-bam-phat-hanh",
+   "where": "quiz[0].explanation",
+   "quote": "Cả hai kho đều cho phép phát hành theo tỷ lệ phần trăm người dùng và tăng dần.",
+   "claim": "Cả hai kho cho chọn tỷ lệ phần trăm người dùng",
+   "ket_luan": "sai",
+   "muc_do": "Medium",
+   "nguon": [
+    {
+     "url": "https://developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases/",
+     "trich": "Custom percentages: not supported; fixed 7-day schedule or release immediately"
+    },
+    {
+     "url": "https://support.google.com/googleplay/android-developer/answer/6346149?hl=en",
+     "trich": "You choose the percentage... doesn't increase automatically"
+    }
+   ],
+   "de_xuat": "Đổi thành: 'Google Play cho bạn chọn tỷ lệ và tăng dần; App Store có lịch cố định bảy ngày cho người bật tự cập nhật. Cả hai đều dừng được.'",
+   "ghi_chu": "App Store không cho chọn tỷ lệ phần trăm: lịch cố định 1%→100% trong 7 ngày, chỉ chọn phát hành theo giai đoạn hoặc ngay lập tức, có thể tạm dừng tối đa 30 ngày. Google Play mới là kho cho chọn tỷ lệ và không tự tăng. Ví dụ 'dừng ở mức năm phần trăm' chỉ khớp Google Play (Apple ở ngày 3)."
+  },
+  {
+   "slug": "danh-sach-truoc-khi-bam-phat-hanh",
+   "where": "sections[7] (scenario).nodes.phat_dan.text; nodes.may_dev.choices[1]",
+   "quote": "Chỉ năm phần trăm người dùng mới gặp lỗi đăng ký. Bạn dừng đợt phát hành",
+   "claim": "Ở lần phát hành đầu, phát hành theo tỷ lệ giới hạn lỗi đăng ký ở 5% người dùng mới",
+   "ket_luan": "sai",
+   "muc_do": "High",
+   "nguon": [
+    {
+     "url": "https://support.google.com/googleplay/android-developer/answer/6346149?hl=en",
+     "trich": "Staged rollouts can only be used for app updates"
+    },
+    {
+     "url": "https://developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases/",
+     "trich": "users can manually download a phased-release update at any time"
+    }
+   ],
+   "de_xuat": "Đổi bối cảnh kịch bản thành một bản CẬP NHẬT, hoặc thay nhánh 'phát hành dần' ở lần đầu bằng thử kín (closed/internal testing, TestFlight) với nhóm nhỏ trước khi mở công khai.",
+   "ghi_chu": "Kịch bản là lần phát hành đầu ('Còn một ngày là phát hành', lỗi ở luồng đăng ký người dùng mới). Google Play không cho staged rollout ở lần đăng đầu; App Store phased release chỉ dành cho bản cập nhật và không chặn người cài mới. Người học làm theo sẽ không tìm thấy lựa chọn này khi phát hành lần đầu, và trên iOS cách này không giới hạn được người mới gặp lỗi - nhánh 'good' của kịch bản dựa trên một cơ chế không tồn tại trong tình huống đó."
+  },
+  {
+   "slug": "danh-sach-truoc-khi-bam-phat-hanh",
+   "where": "whyItMatters",
+   "quote": "một lỗi nghiêm trọng cần vài ngày để thay bằng bản mới",
+   "claim": "Thay một bản lỗi bằng bản sửa thường mất vài ngày",
+   "ket_luan": "dung",
+   "muc_do": "Low",
+   "nguon": [
+    {
+     "url": "https://developer.apple.com/distribute/app-review/",
+     "trich": "at least 50% of submissions in less than 24 hours, 90% in less than 48 hours"
+    },
+    {
+     "url": "https://developer.apple.com/help/app-review/after-submitting-for-review/request-expedited-review",
+     "trich": "Critical bug fixes"
+    },
+    {
+     "url": "https://support.google.com/googleplay/android-developer/answer/9859751?hl=en",
+     "trich": "review times of up to seven days or longer in exceptional cases"
+    }
+   ],
+   "de_xuat": "Có thể bổ sung: App Store có yêu cầu duyệt khẩn (expedited review) cho lỗi nghiêm trọng, không được bảo đảm.",
+   "ghi_chu": "Apple: ít nhất 50% bài nộp được duyệt dưới 24 giờ, 90% dưới 48 giờ; có duyệt khẩn cho lỗi nghiêm trọng 'as allowed by availability and demand'. Google: cập nhật thường xử lý sớm nhất có thể nhưng một số tài khoản/ứng dụng có thể tới bảy ngày hoặc hơn; không có kênh duyệt khẩn công khai. Cộng thời gian người dùng cập nhật, 'vài ngày' là hợp lý. Trích là tóm tắt trang đã mở."
+  },
+  {
+   "slug": "danh-sach-truoc-khi-bam-phat-hanh",
+   "where": "quiz[2].explanation",
+   "quote": "Quay lại bản cũ không phải lúc nào cũng làm được, vì người đã cập nhật thì đã cập nhật rồi.",
+   "claim": "Không thể kéo người dùng đã cập nhật về bản cũ",
+   "ket_luan": "dung",
+   "muc_do": "Low",
+   "nguon": [
+    {
+     "url": "https://support.google.com/googleplay/android-developer/answer/6346149?hl=en",
+     "trich": "users who already have it stay on it"
+    }
+   ],
+   "de_xuat": "Giữ nguyên.",
+   "ghi_chu": "Google Play: dừng đợt phát hành thì người đã nhận bản đó vẫn giữ nó. App Store không có cơ chế lùi phiên bản cho người dùng đã cập nhật (chỉ tạm dừng phased release). Khớp."
+  },
+  {
+   "slug": "danh-sach-truoc-khi-bam-phat-hanh",
+   "where": "quiz[1].options[1] (distractor, correct=0)",
+   "quote": "Vị trí của ứng dụng trong kết quả tìm kiếm của kho ứng dụng",
+   "claim": "Mô tả và ảnh chụp màn hình không quyết định vị trí tìm kiếm",
+   "ket_luan": "chua-xac-minh",
+   "muc_do": "Low",
+   "nguon": [
+    {
+     "url": "https://support.google.com/googleplay/android-developer/answer/4448378?hl=en",
+     "trich": "The text in your store listing helps users discover your app."
+    },
+    {
+     "url": "https://support.google.com/googleplay/android-developer/answer/4448378?hl=en",
+     "trich": "Apps are ranked based on a combination of ratings, reviews, downloads"
+    }
+   ],
+   "de_xuat": "Cân nhắc viết lại phương án nhiễu để không chạm vào vùng tranh cãi, ví dụ chỉ nói 'ảnh chụp màn hình quyết định thứ hạng tìm kiếm'.",
+   "ghi_chu": "Google Play nói chữ trong trang hồ sơ giúp người dùng tìm thấy ứng dụng, nhưng không nói rõ mô tả đầy đủ có phải tín hiệu xếp hạng hay không; thứ hạng dựa trên đánh giá, lượt tải và các yếu tố khác. Với Google Play, mô tả nhiều khả năng có ảnh hưởng tới tìm kiếm, nên phương án nhiễu này có thể đúng một phần. Đáp án đúng (tỷ lệ bấm cài) vẫn là vai trò chính. Hết lượt tìm kiếm nên không tra thêm được về Apple."
+  },
+  {
+   "slug": "danh-sach-truoc-khi-bam-phat-hanh",
+   "where": "sections[3].concepts[0].def; diagram[0]",
+   "quote": "Riêng tư, giải thích quyền, tài khoản thử, đường xoá tài khoản.",
+   "claim": "Hồ sơ phát hành cần chính sách riêng tư, giải thích quyền, tài khoản thử cho người duyệt và đường xoá tài khoản",
+   "ket_luan": "dung",
+   "muc_do": "Low",
+   "nguon": [
+    {
+     "url": "https://developer.apple.com/support/offering-account-deletion-in-your-app/",
+     "trich": "apps that support account creation must also let people start deleting their account"
+    },
+    {
+     "url": "https://support.google.com/googleplay/android-developer/answer/13327111?hl=en",
+     "trich": "provide users with an in-app path to delete their app accounts"
+    },
+    {
+     "url": "https://developer.apple.com/help/app-review/after-submitting-for-review/request-expedited-review",
+     "trich": "provide a demo account or demo mode"
+    }
+   ],
+   "de_xuat": "Giữ nguyên; có thể ghi rằng Google Play còn yêu cầu một liên kết web để xoá tài khoản.",
+   "ghi_chu": "Apple Guideline 5.1.1(v) và chính sách User Data của Google Play đều bắt buộc xoá tài khoản (Google thêm liên kết web). Apple yêu cầu tài khoản demo cho tính năng cần đăng nhập. Áp cho ứng dụng có tạo tài khoản."
+  },
+  {
+   "slug": "danh-sach-truoc-khi-bam-phat-hanh",
+   "where": "sections[3].concepts[1].def; summary",
+   "quote": "Một người dùng mang về bao nhiêu sau phí và thuế",
+   "claim": "Phí nền tảng của kho được trừ vào doanh thu",
+   "ket_luan": "dung",
+   "muc_do": "Low",
+   "nguon": [
+    {
+     "url": "https://developer.apple.com/app-store/small-business-program/",
+     "trich": "15% on paid apps and Apple In-App Purchases"
+    },
+    {
+     "url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en",
+     "trich": "15% for the first $1M (USD) revenue"
+    }
+   ],
+   "de_xuat": "Giữ nguyên.",
+   "ghi_chu": "Khớp với bài 7 của chặng; xem ghi chú về biểu phí Google mới ở các thị trường Úc/EEA/Nhật/Anh/Mỹ."
+  }
+ ]
+}

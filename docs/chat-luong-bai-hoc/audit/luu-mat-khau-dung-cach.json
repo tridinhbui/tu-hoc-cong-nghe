@@ -1,0 +1,143 @@
+{
+  "slug": "luu-mat-khau-dung-cach",
+  "id": 124,
+  "unit": "L006-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].expectedOutput",
+      "quote": "An đăng nhập đúng: True",
+      "loai": "ma",
+      "vi_sao": "Đầu ra kỳ vọng không có ca sai mật khẩu, nên một lời giải băm CHỈ muối (hashlib.sha256(muoi.encode())) in đúng cả ba dòng và qua bài, trong khi hàm xac_nhan chấp nhận mọi mật khẩu. Đã chạy: lời giải sai đó in khớp expectedOutput và xac_nhan(\"sai\", muoi_an, luu_an) trả True. Bài tập về băm mật khẩu chấp nhận một hàm xác thực không kiểm mật khẩu.",
+      "de_xuat": "Thêm một dòng in vào cả starter lẫn solution, vd. print(\"Sai mật khẩu bị từ chối:\", not xac_nhan(\"hoa-sen-2025\", muoi_an, luu_an)), và cập nhật expectedOutput, để đầu ra phụ thuộc vào việc trộn CẢ muối lẫn mật khẩu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Dùng thư viện chuyên cho mật khẩu, đừng tự ghép hàm băm và muối.",
+      "loai": "su-pham",
+      "vi_sao": "Bài khuyên dùng 'hàm băm chuyên cho mật khẩu' và 'thư viện chuyên' nhưng không nêu tên một thuật toán nào (Argon2id, scrypt, bcrypt, PBKDF2). Người học đọc xong vẫn không biết chọn gì; bài tong-ket-dua-san-pham-ra-ngoai sau đó còn chấm đúng bốn tên này như điều kiện chặn phát hành.",
+      "de_xuat": "Thêm một paragraph hoặc code ngắn nêu Argon2id/scrypt/bcrypt/PBKDF2 và một ví dụ chạy được bằng thư viện chuẩn (hashlib.scrypt hoặc hashlib.pbkdf2_hmac) kèm đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[3].label",
+      "quote": "Rò rỉ thành phiền toái thay vì thảm hoạ",
+      "loai": "ky-thuat",
+      "vi_sao": "Băm chậm có muối chỉ làm đắt việc dò hàng loạt; mật khẩu yếu nằm trong danh sách phổ biến vẫn bị dò ra nhanh dù băm chậm. Bài không nói giới hạn này ở đâu, nên hứa quá mức ('phiền toái'); scenario bam-cham diễn đạt đúng hơn ('thiệt hại đã giảm đáng kể').",
+      "de_xuat": "Thêm một câu giới hạn trong thân bài: băm chậm không cứu được mật khẩu nằm trong top vài nghìn mật khẩu phổ biến; cần kèm chặn mật khẩu đã lộ và xác thực nhiều lớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Đặt tham số chi phí theo phần cứng hiện tại và xem lại định kỳ.",
+      "loai": "su-pham",
+      "vi_sao": "'Tham số chi phí' xuất hiện lần đầu và duy nhất ở đây, không giải thích nó là số vòng lặp/lượng bộ nhớ, vì sao phải tăng theo phần cứng, hay vì sao hàm cần bộ nhớ (memory-hard) chống thẻ đồ hoạ tốt hơn. Cơ chế 'chậm có chủ đích' chỉ được nêu, chưa được giải thích từng bước.",
+      "de_xuat": "Viết một paragraph nối: chậm đạt được bằng lặp hàng nghìn vòng hoặc ép dùng nhiều bộ nhớ; tham số lưu cùng giá trị băm nên nâng được dần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao hàm băm cho mật khẩu phải chậm có chủ đích?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise Python) nhưng cả năm câu quiz đều là câu hỏi nhớ lại ý thân bài; không câu nào đọc mã, dự đoán đầu ra hay tìm lỗi (chuẩn mục 5.1).",
+      "de_xuat": "Thêm một câu đọc mã: cho hàm bam dùng sha256(mat_khau) và hỏi hai người cùng mật khẩu có giá trị băm thế nào / dòng nào cần sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Làm cho giá trị băm khó đoán hơn với cùng một mật khẩu",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này mô tả mơ hồ đúng một phần tác dụng của muối (cùng mật khẩu không còn cho giá trị băm tính trước được); explanation không nói vì sao nó sai (muối lưu công khai cạnh giá trị băm nên không làm gì 'khó đoán').",
+      "de_xuat": "Viết lại nhiễu thành một sai lầm rõ, vd. 'Giữ bí mật mật khẩu kể cả khi kẻ tấn công lấy được cả muối', và thêm vào explanation rằng muối không phải bí mật.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai tính chất bắt buộc",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, là một nhãn; chuỗi comparison → callout → list → exercise không có đoạn nối và không tạo dàn ý lập luận (giả định bị lấy → vì sao băm nhanh hỏng → muối → quy trình quên mật khẩu).",
+      "de_xuat": "Tách thành 3–4 heading dạng mệnh đề, thêm paragraph nối giữa comparison và list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "hàng triệu tài khoản bị chiếm ở khắp nơi",
+      "loai": "bien-tap",
+      "vi_sao": "closing lặp gần nguyên văn whyItMatters ('hàng triệu tài khoản bị chiếm ở khắp nơi khác'); ý 'không ngăn được rò rỉ' cũng lặp ở summary.keyIdea, quiz[3].explanation và closing.",
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới, vd. nối sang việc mật khẩu bị dùng lại ở dịch vụ khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bam-cham.text",
+      "quote": "kẻ dò mật khẩu thì chậm đi hàng triệu lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số trong bài không nhất quán: comparison nói một lần kiểm tra tốn 'vài phần trăm giây', scenario nói 'khoảng một phần mười giây'; chart dùng băm nhanh 0,001 ms so với 10–100 ms, tức chênh 10^4–10^5 lần chứ không phải 'hàng triệu'.",
+      "de_xuat": "Thống nhất một con số (vd. khoảng 0,1 giây) và ghi chênh lệch theo đúng giả định của chart, hoặc nói rõ băm nhanh trên GPU còn nhanh hơn 0,001 ms nhiều.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng như thiết kế: in True/True/True, không khớp expectedOutput."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng ba dòng của expectedOutput."
+    },
+    {
+      "where": "sections[5] exercise.expectedOutput",
+      "ket_qua": "khop",
+      "ghi_chu": "Lời giải sai chỉ băm muối (bỏ mật khẩu) cũng in khớp expectedOutput; thêm ca sai mật khẩu thì nó trả True."
+    },
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại: 1e9 lần × x ms / n máy = 11,574·x/n ngày; 1e9 × 0,001 ms = 0,011574 ngày. Hai biểu thức đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đặt đúng mô hình mối đe doạ (giả định cơ sở dữ liệu sẽ bị lấy) và chart cho thấy trực quan vì sao chậm có chủ đích làm kẻ dò mất hàng năm.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng giữ 'muối', 'bảng tra sẵn', 'hàm băm' mà không kèm salt, rainbow table, hash một lần nào."
+}

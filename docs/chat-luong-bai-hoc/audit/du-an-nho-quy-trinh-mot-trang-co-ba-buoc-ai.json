@@ -1,0 +1,117 @@
+{
+  "slug": "du-an-nho-quy-trinh-mot-trang-co-ba-buoc-ai",
+  "id": 2504,
+  "unit": "L132-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Đủ để thấy lợi ích mà vẫn kiểm soát được",
+      "loai": "quiz",
+      "vi_sao": "Lý do 'đủ để thấy lợi ích mà vẫn kiểm soát được' không có ở bất kỳ khối nào trong thân bài; thân bài chỉ ra lệnh 'chọn đúng ba bước' mà không nói vì sao là ba. Câu mở đầu cùng nội dung lại khoá một lý do khác ('buộc phải chọn bước đáng nhất và nêu lý do'). Người học chỉ trả lời được nhờ loại trừ ba nhiễu vô lý.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một đoạn giải thích vì sao giới hạn ba (ép so sánh, đủ nhỏ để chạy thử và kiểm, đủ lớn để đo được phút tiết kiệm), rồi viết lại quiz[0] thành câu áp dụng thay vì lặp câu mở đầu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì công cụ AI chỉ cho phép dùng ba lần mỗi quy trình",
+      "loai": "quiz",
+      "vi_sao": "quiz[0] lặp lại câu mở đầu với cùng ba phương án nhiễu, và cả ba đều không phải sai lầm người học thật sự mắc (luật 3/4): không ai nghĩ công cụ giới hạn ba lần hay công ty quy định số ba.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành nhầm lẫn thật: 'để tiết kiệm nhiều phút nhất có thể', 'để AI không bị quá tải ngữ cảnh', 'chọn ba bước đầu tiên của quy trình cho dễ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "40% (= 4 ÷ 10, đếm thêm bước duyệt vào phần của AI)",
+      "loai": "quiz",
+      "vi_sao": "Chú thích không sinh ra con số: đếm thêm bước duyệt vào phần AI thì AI có 4, người còn 6 bước = 60%, không phải 40%. 40% là phần của AI sau khi đã đếm sai - tức hai lỗi chồng nhau. Cả câu lại là phép chia 7/10 không dính tới kỹ năng của bài (summary.formula 'Số bước người làm = tổng số bước − số bước giao AI' cũng vậy).",
+      "nguon": null,
+      "de_xuat": "Thay câu tính phần trăm bằng câu áp dụng dùng số phút: tổng phút tiết kiệm được khi giao ba bước tốn phút nhất, với nhiễu là chọn ba bước đầu tiên hoặc tính cả bước duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Đối chiếu (30 phút) | AI | Có khuôn, sai thì dễ thấy",
+      "loai": "ky-thuat",
+      "vi_sao": "Bản trả lời 'tốt' giao bước đối chiếu cho AI với lý do 'sai thì dễ thấy', trong khi người chỉ 'kiểm các dòng lệch' mà AI báo ra: một chênh lệch AI bỏ sót sẽ không bao giờ hiện ra. Đối chiếu chính là bước kiểm soát; bài đang dạy làm ngược với tiêu chí 'sai thì dễ phát hiện' của chính nó.",
+      "nguon": null,
+      "de_xuat": "Đổi bước AI thứ hai thành bước có khuôn thật (lưu trữ hoặc soạn báo cáo), hoặc nói rõ người kiểm đối chiếu ngẫu nhiên cả các dòng AI cho là khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "(Bảng bám đúng số phút bạn đưa, bạn cắt chỉnh được ngay.)",
+      "loai": "bien-tap",
+      "vi_sao": "Prompt đưa 8 bước và yêu cầu bảng 'bước, ai làm, lý do, ai kiểm', nhưng câu trả lời mẫu chỉ có 5 dòng (thiếu nhận hoá đơn, lưu trữ, báo cáo) và dòng Ghi sổ mất số phút, rồi tự khen 'bám đúng số phút bạn đưa'. Người học nhìn mẫu này sẽ không nhận ra AI đã bỏ bước.",
+      "nguon": null,
+      "de_xuat": "Thêm ba dòng còn thiếu với 'Người', ghi '(20 phút)' cho Ghi sổ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[1]",
+      "quote": "Bước 2 - Chọn đúng ba bước giao AI: lặp lại nhiều, tốn phút, có khuôn, sai thì dễ phát hiện.",
+      "loai": "su-pham",
+      "vi_sao": "list bốn bước rồi flow năm bước kể lại đúng cùng quy trình ngay sau nó; hai khối còn lệch nhau về tiêu chí (list có bốn tiêu chí, flow nói 'ba tiêu chí: lặp lại, tốn phút, có khuôn'). Bài chỉ có một heading dạng nhãn ('Bốn bước làm dự án'), nên phần dạy là một danh sách nói hai lần.",
+      "nguon": null,
+      "de_xuat": "Giữ flow, bỏ list hoặc thay bằng đoạn giải thích vì sao từng tiêu chí quan trọng (đặc biệt 'sai thì dễ phát hiện'); thống nhất số tiêu chí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn bước làm dự án",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không dạy cách đọc kết quả chạy thử năm mẫu (bao nhiêu thư phải sửa thì dừng, so phút trước/sau thế nào), dù quiz[4], scenario và application đều xoay quanh bước thử này. Cơ chế quyết định sau khi thử chỉ được nêu tên.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn: ghi gì cho mỗi mẫu, ngưỡng nào thì giữ bước cho AI, ngưỡng nào thì trả về người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][1]",
+      "quote": "Ông chủ nêm nếm vì quyết định vị",
+      "loai": "bien-tap",
+      "vi_sao": "Intro nói 'bếp trưởng' dán tờ giấy, hàng này lại là 'Ông chủ' - nhân vật đổi giữa chừng trong một phép so sánh.",
+      "nguon": null,
+      "de_xuat": "Dùng một nhân vật: 'Bếp trưởng nêm nếm vì quyết định vị'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có khối mã. Tính lại bằng python3: 7/10 = 0.7, 4/10 = 0.4, 7/100 = 0.07 - các con số khớp, nhưng chú thích của phương án 40% không sinh ra con số đó (xem finding)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab cho thấy rõ khác biệt giữa prompt có số phút thật, giới hạn ba bước và dòng 'cần hỏi tôi' với prompt chung chung sinh ra con số 70% bịa.",
+  "giong_van": "Giọng thân thiện, câu ngắn; nhưng thân bài là một danh sách kể hai lần dưới một heading nhãn, và câu đố trùng câu mở đầu."
+}

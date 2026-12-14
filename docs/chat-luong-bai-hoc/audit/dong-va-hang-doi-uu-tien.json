@@ -1,0 +1,143 @@
+{
+  "slug": "dong-va-hang-doi-uu-tien",
+  "id": 247,
+  "unit": "L019-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[12].nodes.start.text",
+      "quote": "2 triệu bài viết với điểm số thay đổi liên tục",
+      "loai": "ky-thuat",
+      "vi_sao": "Đống cỡ mười chỉ đúng với luồng chỉ thêm. Khi điểm của bài đã có thay đổi (một bài trong top 10 tụt điểm, hoặc một bài ngoài top tăng điểm), đống cỡ k không biết bài hạng 11 là ai và không tìm thấy bài cũ để cập nhật, nên nhánh \"heap\" được chấm good lại cho ra top 10 sai. Người học áp mẫu này cho bảng xếp hạng có điểm biến động sẽ làm sai.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"với điểm số thay đổi liên tục\" (chỉ có bài mới đến), hoặc nói rõ trong nhánh heap rằng đống cỡ k chỉ đúng khi dữ liệu chỉ thêm vào; điểm thay đổi thì cần cấu trúc giữ toàn bộ (cây cân bằng, sorted set).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "một đống trả lời câu đó với chi phí logarit",
+      "loai": "ky-thuat",
+      "vi_sao": "Ví dụ \"bộ lập lịch của hệ điều hành\" được trình bày như cài đặt thật, nhưng bộ lập lịch phổ biến nhất (Linux CFS, rồi EEVDF) dùng cây đỏ-đen, bộ lập lịch O(1) cũ dùng mảng ưu tiên kèm bitmap; đống không phải cài đặt điển hình ở đây.",
+      "nguon": null,
+      "de_xuat": "Nói \"một hàng đợi ưu tiên - cài bằng đống hoặc cây cân bằng - trả lời câu đó\", hoặc đổi ví dụ sang bộ hẹn giờ/hàng đợi sự kiện (vd. heapq trong asyncio, bộ hẹn giờ của Go).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].starter",
+      "quote": "function kLonNhat(ds, k) {",
+      "loai": "quiz",
+      "vi_sao": "Bài tập chấm theo đầu ra nên qua được bằng cách bỏ đống và viết kLonNhat thành ds.slice().sort((x, y) => y - x).slice(0, k) - đúng cách \"sắp xếp rồi cắt\" mà bài dạy là không nên, và không đụng tới kỹ năng đẩy xuống.",
+      "nguon": null,
+      "de_xuat": "Đếm số lần so sánh/đổi chỗ trong layRa và in ra, hoặc in d.a (mảng đống thô, chưa sắp) sau một chuỗi thêm/lấy để đầu ra phụ thuộc vào việc đẩy xuống đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].title",
+      "quote": "Thêm rồi lấy gốc trong một đống nhỏ nhất",
+      "loai": "su-pham",
+      "vi_sao": "Khối flow đi từng bước nổi lên/chìm xuống - đúng ví dụ mẫu cho layRa - lại đứng SAU bài tập yêu cầu viết chính phép chìm xuống; người học làm bài tập trước khi thấy cơ chế được minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Đặt phần giải thích chìm xuống từng bước trước khối exercise; vì vị trí khối thực hành là khoá dữ liệu, cách sửa này cần thêm khối trước thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[9].caption",
+      "quote": "Đống nhỏ nhất trong một mảng: con của i ở 2i+1 và 2i+2",
+      "loai": "ma",
+      "vi_sao": "Khối code in ra \"1 3 2 5 9 8 - nhỏ nhất luôn ở d[0]: 1\" nhưng caption không nêu đầu ra, và không chỉ ra điểm đáng học: mảng đống KHÔNG được sắp xếp (3 đứng trước 2).",
+      "nguon": null,
+      "de_xuat": "Thêm đầu ra vào caption và câu \"mảng không sắp xếp: 3 đứng trước 2, chỉ d[0] được bảo đảm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "\"question\": \"Tính chất của đống là gì?\"",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã và bài tập nhưng không câu quiz nào đọc mã hay dự đoán trạng thái đống (vd. mảng sau khi thêm 2 vào [3,5,8,9]); năm câu đều hỏi khái niệm.",
+      "nguon": null,
+      "de_xuat": "Thay một câu khái niệm bằng câu \"Sau khi thêm 2 vào đống [3, 5, 8, 9], mảng là gì?\" với nhiễu là các lỗi thật (quên nổi tiếp lên gốc, đổi với con lớn hơn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đống chỉ ràng buộc một điều",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ gốc không xuất hiện ở đâu: heap, priority queue, sift up/sift down, heapify đều chỉ có bản dịch \"đống\", \"hàng đợi ưu tiên\", \"nổi lên\", \"chìm xuống\". Người học không tra được tài liệu hay thư viện (heapq, PriorityQueue). Tiêu đề có \"hàng đợi ưu tiên\" nhưng thân bài không phân biệt hàng đợi ưu tiên (giao diện) với đống (cài đặt).",
+      "nguon": null,
+      "de_xuat": "Lần đầu mỗi thuật ngữ kèm gốc Anh: \"đống (heap)\", \"hàng đợi ưu tiên (priority queue)\"; thêm một câu: hàng đợi ưu tiên là cái bạn cần, đống là cách cài phổ biến nhất (heapq trong Python).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[1]",
+      "quote": "Bài sau là cấu trúc cuối của phần này",
+      "loai": "bien-tap",
+      "vi_sao": "Bài sau (248, đồ thị) không phải cấu trúc cuối: bài 249 dạy tập hợp; câu nối đã cũ so với thứ tự bài hiện tại.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu nối theo nội dung bài đồ thị, bỏ \"cấu trúc cuối\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "bạn trả tiền để biết thứ tự của cả một triệu phần tử trong khi chỉ cần mười",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp gần nguyên văn ở explanation câu mở đầu; quiz[3].explanation chép lại paragraph sections[8], quiz[1].explanation chép sections[4]. Lặp ý giữa các trường.",
+      "nguon": null,
+      "de_xuat": "Viết lại các explanation quiz để thêm góc nhìn (vì sao nhiễu sai) thay vì chép thân bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] code",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in \"1 3 2 5 9 8 - nhỏ nhất luôn ở d[0]: 1\"; caption không ghi đầu ra."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In \"9 8 7\\n10 7\" đúng expectedOutput."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In \"9 8 7\\n10 5\": dòng 1 trùng hợp đúng, dòng 2 sai - starter trượt như mong muốn."
+    },
+    {
+      "where": "sections[11] flow",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tự lần lại từng bước thêm 2 và lấy gốc trên [3,5,8,9]: mọi mảng trung gian đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế được giải thích đúng chỗ: vì sao ràng buộc yếu làm đống rẻ, vì sao cây gần đầy cho phép cài bằng mảng, vì sao dựng đống là tuyến tính, và khối flow lần từng phép đổi chỗ.",
+  "giong_van": "Câu ngắn, giọng tự nhiên, heading có tính lập luận; trừ việc thuật ngữ Anh (heap, priority queue, sift down) vắng hoàn toàn."
+}

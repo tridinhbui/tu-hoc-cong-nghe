@@ -1,0 +1,143 @@
+{
+  "slug": "doc-dong-tai-nguyen-he-thong-lon",
+  "id": 1007,
+  "unit": "L039-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Câu đầu chỉ cần một truy vấn",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí trong quiz; balanceLessonQuizzes đảo thứ tự nên 'câu đầu' giờ là 'Có bao nhiêu bản sao của cùng một tập dữ liệu...' (index 0), không phải đáp án đúng ở index 2.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Hỏi bảng lớn nhất giữ dữ liệu từ ngày nào chỉ cần một truy vấn'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Dịch vụ bên ngoài, vì mức tăng của nó phụ thuộc vào hợp đồng chứ không vào lượng việc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng theo chính thân bài: sections[4] dạy 'Dịch vụ bên ngoài: tăng theo hợp đồng và theo số lượng công cụ đội đã thêm vào' - tức không đi theo lượng việc, nên cũng không giảm khi lượng việc giảm. Lời giải 'Ba nhóm kia đều giảm khi lượng việc giảm' vì thế mâu thuẫn với sections[4]; người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Sửa sections[4]/sections[5] để nói rõ khác biệt của lưu trữ là tích luỹ (không phải chỉ 'không theo lượng việc'), và đổi lý do trong phương án nhiễu thành một sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Cắt giảm số máy chủ đang chạy",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu 'Cắt giảm số máy chủ đang chạy' và 'Chuyển sang loại máy có cấu hình thấp hơn...' đều là hình thức tối ưu phần xử lý - đúng cái sai mà câu hỏi hỏi. Chính scenario của bài (nút 'tinh-toan': giảm cấu hình; 'Cắt thêm máy để đủ chỉ tiêu' → kết sai) coi hai việc đó là kế hoạch sai. Câu hỏi còn phụ thuộc realWorldExample ('Đội đã định') mà đề không nhắc lại.",
+      "nguon": null,
+      "de_xuat": "Đổi hai nhiễu sang hướng không thuộc phần tính toán (vd. xoá nhật ký cũ quá tay, chuyển hết sang kho lạnh), hoặc hỏi 'nhóm nào cần xem trước'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Ba nhóm đầu giảm khi lượng việc giảm; lưu trữ thì không",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo thứ tự list ở sections[4], 'ba nhóm đầu' gồm cả Lưu trữ (mục thứ hai), nên câu tự mâu thuẫn; và Dịch vụ bên ngoài theo hợp đồng cũng không giảm khi lượng việc giảm.",
+      "nguon": null,
+      "de_xuat": "Viết 'Ba nhóm kia' và thêm ngoại lệ hợp đồng cố định của dịch vụ bên ngoài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Phần truyền dữ liệu bằng không trước khi tách, nên nó không bao giờ được tính",
+      "loai": "ky-thuat",
+      "vi_sao": "Đứng riêng, câu này nói nhóm truyền dữ liệu bằng không ở hệ thống nguyên khối - sai: vẫn có truyền ra Internet, sao chép giữa vùng/AZ. Chỉ phần gọi nội bộ giữa các phần mới bằng không (lời giải quiz[4] nói đúng điều kiện 'trong cùng một tiến trình'). Chính bài tập cũng cho truyền dữ liệu 10 triệu ở mốc đầu.",
+      "nguon": null,
+      "de_xuat": "Viết 'Truyền dữ liệu giữa các phần bằng không khi chúng còn chung một tiến trình...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Từ 400 xuống 300 đô",
+      "loai": "quiz",
+      "vi_sao": "Phương án số không kèm phép tính sinh ra nó (luật 3) và không rõ sai lầm nào cho ra 300.",
+      "nguon": null,
+      "de_xuat": "Ghi phép tính, ví dụ '(= 120.000 ÷ 400, chia nhầm cho mức cũ)' hoặc thay bằng sai lầm thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Chưa kết luận được vì cơ cấu người dùng có thể đã thay đổi trong khoảng thời gian đó",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận phương án này 'đúng về mặt thận trọng'; câu hỏi 'Đọc thế nào?' không giới hạn, nên nhiễu gần như bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Con số đầu tiên cần tính là gì?' hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "số người dùng hoạt động tăng từ 100 nghìn lên 250 nghìn",
+      "loai": "su-pham",
+      "vi_sao": "Bài dùng ba bộ số rời nhau cho cùng câu chuyện 'tăng gấp ba': realWorldExample 40→120 nghìn đô (tính toán gấp rưỡi, lưu trữ gấp chín), câu mở đầu và practicePrompt người dùng gấp đôi, bài tập/chart/scenario người dùng gấp 2,5 và triệu đồng. Người học không nối được bài tập với ví dụ thật.",
+      "nguon": null,
+      "de_xuat": "Dùng một bộ số xuyên suốt, hoặc nói rõ bài tập là hệ thống khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[1]",
+      "quote": "Lưu trữ tính trên thứ đã tích lại, nên nó không bao giờ tự giảm.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn keyTakeaways[1]; closing[0] lặp keyTakeaways[0] và summary.keyIdea; câu 'mất hết người dùng vẫn trả nguyên' lặp ở sections[5] và quiz[1].",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới (vd. vì sao chính sách xoá là việc rẻ nhất).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -I: in đúng 5 dòng expectedOutput."
+    },
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 2.8x/5.5x/5.0x/2.3x - trượt đúng như thiết kế; phải chia cho 2,5 mới qua."
+    },
+    {
+      "where": "sections[9] chart.data",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại từ số bài tập: 1→1.12, 0.2→0.44, 0.1→0.2, 0.3→0.28 khớp."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "40.000/100=400, 120.000/200=600, 120.000/100=1.200 đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phương pháp hai bước có bài tập Python thất-bại-trước-thành-công gắn đúng kỹ năng chia cho đơn vị việc, số liệu chart và scenario tính lại khớp.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp tự nhiên, nhưng chỉ hai heading và nhiều câu chốt lặp nguyên văn giữa closing, keyTakeaways và summary."
+}

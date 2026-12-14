@@ -1,0 +1,129 @@
+{
+  "slug": "dua-ban-phac-cho-ai-de-dung-phan-dau",
+  "id": 2525,
+  "unit": "L134-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.s2.choices[1].label",
+      "quote": "Nhờ: bỏ dòng giờ mở cửa, đổi nền sang xanh rêu, giữ nguyên các chữ khác",
+      "loai": "bien-tap",
+      "vi_sao": "Lối 'good' bảo đổi NỀN sang xanh rêu, trong khi yêu cầu chuẩn của chính bài (aiLab part color, quiz[3] đáp án) là 'Màu chủ đạo xanh rêu, nền sáng, chữ tối để dễ đọc', và phản hồi aiLab đặt xanh rêu ở nút. Người học làm theo lối đúng sẽ ra nền tối trái hướng dẫn độ tương phản.",
+      "nguon": null,
+      "de_xuat": "Sửa s2.text và lối good thành 'nút màu tím thay vì xanh rêu' và 'đổi nút sang xanh rêu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Mở trang, đọc từng dòng chữ và so với tờ phác",
+      "loai": "quiz",
+      "vi_sao": "Lộ đáp án theo độ dài: quiz[4] đáp án 63 ký tự so với 45/44/48, quiz[2] 68 so với 55/54/56, quiz[0] 66 so với 56/59/51 — 3/5 câu đáp án là phương án dài nhất duy nhất, và ở quiz[4] lệch quá ±20%. Chọn phương án dài nhất qua được nửa bài.",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu bằng chính sai lầm của nó (vd. 'Hỏi AI \"bạn chắc chắn mọi chữ đều đúng chứ\" rồi tin câu trả lời' đã dài; kéo dài 'Chỉ nhìn tổng thể...' và 'Gửi ngay cho người quen...'), không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[2].detail",
+      "quote": "AI trả về một trang chỉ có phần đầu. Bạn mở trang lên xem trong trình duyệt.",
+      "loai": "su-pham",
+      "vi_sao": "Không nói AI trả về dạng gì (mã HTML trong khung chat hay bản xem trước trong công cụ) và làm thế nào để thành một trang mở được; bài 4 trước đó cũng không dạy bước này, nên người học không biết đi từ câu trả lời của AI tới trang trong trình duyệt.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: nếu AI trả mã, chép vào tệp index.html rồi mở bằng trình duyệt; nếu công cụ có khung xem trước thì xem ở đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Giao đúng một phần, kèm chữ thật, một màu và điều không được thêm.",
+      "loai": "bien-tap",
+      "vi_sao": "Công thức 'một phần + chữ thật + một màu + điều cấm' lặp gần nguyên văn ở subtitle, summary.formula, keyTakeaways[1], feynman.oneLiner và closing.lines[0].",
+      "nguon": null,
+      "de_xuat": "Để closing thêm góc nhìn: mỗi điều cấm là một chỗ AI sẽ tự lấp nếu bạn để trống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "AI trả phần đầu trang đúng chữ nhưng nút đổi thành \"Đặt bàn ngay\" thay vì \"Xem thực đơn\".",
+      "loai": "bien-tap",
+      "vi_sao": "Tự mâu thuẫn: 'đúng chữ' nhưng chữ trên nút đã sai.",
+      "nguon": null,
+      "de_xuat": "Viết 'đúng tiêu đề và dòng mô tả nhưng nút đổi thành...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Đối chiếu từng dòng với tờ phác là cách duy nhất biết AI có thêm chữ lạ hay không.",
+      "loai": "ky-thuat",
+      "vi_sao": "'Cách duy nhất' là tuyệt đối hoá; đối chiếu là cách chắc nhất, không phải duy nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi 'cách duy nhất' thành 'cách chắc chắn nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Chỉ phần đầu: tiêu đề, một dòng mô tả và nút Đặt bàn, kèm chữ thật",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dùng nút 'Đặt bàn', còn practicePrompt và scenario coi 'Đặt bàn ngay' là chữ AI tự đổi sai thay cho 'Xem thực đơn'; cùng một bài, cùng một chữ vừa đúng vừa sai, dễ gây nhiễu.",
+      "nguon": null,
+      "de_xuat": "Dùng 'nút Xem thực đơn' cho khớp ví dụ Gác Nhỏ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung bạn thuê thợ làm bảng hiệu cho quán.",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh trực giác nằm trong khối feynman bị gập vào 'Học sâu hơn', và khối scenario (thực hành thứ hai) cũng vậy; phần lớn người học chỉ thấy list, flow và aiLab.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh bảng hiệu vào paragraph sau heading.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] flow",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã; validateInteractiveBlock hợp lệ."
+    },
+    {
+      "where": "sections[6] aiLab",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "validateInteractiveBlock hợp lệ: mỗi part đúng một phương án good; ba responses theo requires."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "validateInteractiveBlock hợp lệ."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI trả về một trang chỉ có phần đầu. Bạn mở trang lên xem trong trình duyệt. — phụ thuộc tính năng của công cụ (khung xem trước kiểu canvas/artifact hay chỉ trả mã); cần xác nhận cách các công cụ phổ biến trả trang ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab lắp yêu cầu bốn phần với ba phản hồi cho thấy đúng thứ AI bịa ra khi thiếu màu và điều cấm (giờ mở cửa, số điện thoại, giảm giá).",
+  "giong_van": "Giọng như người hướng dẫn trực tiếp, câu ngắn, giữ 'hero' kèm giải thích; công thức bốn phần lặp ở năm trường."
+}

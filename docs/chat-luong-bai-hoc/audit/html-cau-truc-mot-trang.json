@@ -1,0 +1,131 @@
+{
+  "slug": "html-cau-truc-mot-trang",
+  "id": 202,
+  "unit": "L015-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 50.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Mã lệnh cần chạy trước khi trình duyệt bắt đầu vẽ bất cứ thứ gì ra màn hình",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này đúng một phần: phần đầu (head) thường chứa <script>, và một <script> thường (không defer/async) trong head chặn việc phân tích và chạy xong trước khi thân trang được vẽ. Người hiểu HTML có thể bảo vệ câu này; lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật không đúng trong bối cảnh nào, vd. \"Các khối dùng chung cho mọi trang như logo, thanh điều hướng và chân trang\", hoặc giữ ý script nhưng lời giải nói rõ head có thể chứa script và câu hỏi đang hỏi vai trò chính.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Thẻ tự đóng khác thẻ thường ở điểm nào?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ gắn nhãn \"Thẻ tự đóng.\" cho img trong conceptTable mà không giải thích nó là gì; khái niệm thẻ mở/thẻ đóng cũng chưa từng được dạy hay cho thấy bằng mã. Quiz hỏi đúng điểm khác biệt mà chỉ lời giải mới dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (thay cho một khối liệt kê, không chèn trước sim) một ví dụ mã cho thấy <p>…</p> bao nội dung còn <img> và <br> đứng một mình.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Phần đầu: tiêu đề hiện trên thẻ trình duyệt, khai báo bảng mã, liên kết tới CSS.",
+      "loai": "su-pham",
+      "vi_sao": "Bài về cấu trúc một trang HTML không có một dòng HTML nào: không thấy <!DOCTYPE html>, <html lang>, <head>, <meta charset=\"utf-8\">, <title>, <body>, thuộc tính alt. Trong khi đó application.message bảo người học tạo index.html với đúng những thứ ấy - họ không có cú pháp để viết. Đây là lỗ hổng lớn nhất của T3.",
+      "nguon": null,
+      "de_xuat": "Thay list sections[3] bằng một khối code html khung trang tối thiểu có chú thích từng dòng (giữ số khối trước sim), caption nói vì sao meta charset và lang cần có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "máy đọc màn hình sẽ đọc lên đúng như vậy",
+      "loai": "ky-thuat",
+      "vi_sao": "Các trình đọc màn hình phổ biến (NVDA, JAWS, VoiceOver) mặc định không đổi giọng hay thông báo khi gặp <em>/<strong>; việc này phải bật trong cài đặt. Câu khẳng định như một hành vi chắc chắn.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"về ý nghĩa, nó nói giọng đọc cần nhấn vào đây - sai nghĩa với tên sách dù phần lớn trình đọc màn hình mặc định không đọc khác đi.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Hai tiêu đề cấp một nghĩa là trang có hai chủ đề chính ngang nhau, và người duyệt bằng máy đọc màn hình mất khả năng định hướng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chuẩn HTML không cấm nhiều h1; \"một h1 mỗi trang\" là khuyến nghị về khả năng tiếp cận, không phải luật. Bài (conceptTable: \"Mỗi trang chỉ một tiêu đề cấp một.\") trình bày như quy tắc tuyệt đối và phóng đại hậu quả mà không báo đó là quy ước.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đây là khuyến nghị: \"trình duyệt và chuẩn đều cho phép, nhưng một h1 giữ dàn ý rõ nhất cho người dùng máy đọc màn hình\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Người khiếm thị duyệt web bằng cách nhảy giữa các tiêu đề để nắm cấu trúc trang, giống như bạn lướt mắt qua các đề mục.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample chép gần nguyên văn paragraph sections[8]; explanation của câu mở đầu chép lại paragraph sections[6] (\"Thẻ tiêu đề nói với trình duyệt, máy đọc màn hình và công cụ tìm kiếm...\"), và keyTakeaways[0] lặp lại câu \"LÀ gì ... TRÔNG thế nào\" lần thứ ba.",
+      "nguon": null,
+      "de_xuat": "Viết lại realWorldExample bằng một trường hợp khác (vd. danh sách tiêu đề mà rotor VoiceOver hiện ra cho một trang báo) để thêm góc nhìn thay vì chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Thuộc tính mô tả ảnh dùng để làm gì?",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không bao giờ gọi tên thật của thứ nó dạy: \"thuộc tính mô tả ảnh\" (alt), \"phần đầu\"/\"phần thân\" (head/body), \"khai báo loại tài liệu\" (DOCTYPE), \"hộp chung chung\" (div). Người học trả lời đúng quiz nhưng vẫn không biết phải gõ gì trong tệp.",
+      "nguon": null,
+      "de_xuat": "Lần đầu nhắc mỗi thứ thì ghi kèm tên thẻ/thuộc tính trong backtick, và dùng tên đó trong câu hỏi quiz.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Cố viết thẻ đóng cho chúng thì trình duyệt bỏ qua",
+      "loai": "ky-thuat",
+      "vi_sao": "Chạy parse5 (bộ phân tích theo chuẩn WHATWG): \"</img>\" bị bỏ qua, nhưng \"</br>\" được hiểu thành một <br> nữa, tức là thêm một lần xuống dòng. Câu áp cho cả nhóm (option nêu cả thẻ xuống dòng) nên không chính xác.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Thẻ đóng thừa như </img> bị bỏ qua (riêng </br> còn bị hiểu thành một <br> nữa)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Thiếu nó thì tiếng Việt có dấu hiện thành một dãy ký tự lạ trên nhiều trình duyệt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khi máy chủ gửi header Content-Type có charset=utf-8 (hầu hết hosting hiện nay) hoặc tệp có BOM thì thiếu meta charset vẫn hiện đúng; lỗi chủ yếu gặp khi mở tệp cục bộ hoặc máy chủ không khai báo. Quiz[0].explanation nói tuyệt đối hơn: \"thiếu nó thì tiếng Việt có dấu hiện thành ký tự lạ\".",
+      "nguon": null,
+      "de_xuat": "Giữ lời khuyên luôn khai báo, nhưng nói điều kiện: \"khi mở tệp trên máy hoặc máy chủ không khai báo bảng mã\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3].explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "parse5: \"<p>a</br>b</p>\" => \"<p>a<br>b</p>\" (không bị bỏ qua); \"<p>a<img src=x.png></img>b</p>\" => \"</img>\" bị bỏ qua. Bài không có khối code/exercise nào để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Thiếu nó thì tiếng Việt có dấu hiện thành một dãy ký tự lạ trên nhiều trình duyệt. — Chrome/Firefox/Safari bản 2026 có còn hiện sai tệp UTF-8 không khai báo charset (nhất là tệp mở bằng file://) không, hay đã tự nhận UTF-8?",
+    "máy đọc màn hình sẽ đọc lên đúng như vậy — NVDA/JAWS/VoiceOver hiện tại có mặc định đọc nhấn hoặc thông báo thẻ em không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý trung tâm \"chọn thẻ theo nội dung LÀ gì, không theo nó TRÔNG ra sao\" được giải thích bằng hệ quả thật cho người dùng máy đọc màn hình, và câu luyện tập tên sách áp dụng đúng ý đó.",
+  "giong_van": "Câu văn rõ và tự nhiên, nhưng một bài HTML không có dòng HTML nào, mọi thẻ và thuộc tính bị gọi bằng cách diễn tả tiếng Việt thay cho tên thật, và ba trường lặp lại cùng câu về người khiếm thị."
+}

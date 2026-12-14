@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "lien-ket-anh-va-bieu-mau",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo chuẩn HTML và MDN, target=\"_blank\" trên <a>/<area>/<form> ngầm mang hành vi rel=\"noopener\", nên trang đích không nhận window.opener. Câu 'vì mặc định trang đích có một đường tác động ngược lại tab gốc' mô tả hành vi mặc định đã cũ, nên lời buộc đúng. Mức độ hạ xuống Medium: đáp án đúng ('dấu hiệu báo trước, và thuộc tính an toàn cho trang đích') vẫn chấp nhận được vì ghi rel=\"noopener\" tường minh vẫn là khuyến nghị cho trình duyệt cũ và WebView. Câu hỏi được chấm đúng; chỉ có lý do trong lời giải là sai sự thật.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/noopener - \"Setting target=\\\"_blank\\\" ... implicitly provides the same rel behavior as setting rel=\\\"noopener\\\"\". Số phiên bản trình duyệt (Safari 12.1, Firefox 79, Chrome 88) nằm ở bảng tương thích, tôi chưa tự xem được."
+  },
+  {
+    "slug": "mo-hinh-hop-le-vien-dem",
+    "where": "subtitle",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đã đọc cả bài lib/lessons-data/mo-hinh-hop-le-vien-dem.json. Subtitle, explanation, realWorldExample, callout 'Một dòng sửa hết', quiz[2], keyTakeaways[1], summary.action, application.secondary và nút 'boxsizing' của scenario đều nhắc tới 'một dòng' hoặc 'cách tính bao gồm cả viền'. Không chỗ nào viết dòng mã đó hay gọi tên thuộc tính box-sizing / giá trị border-box. Bài tập JS chỉ tính tổng chiều rộng. Vì vậy application.secondary ('thêm dòng đặt cách tính bao gồm cả viền') là việc người học không làm được, và họ cũng không tra cứu được vì không có tên thuộc tính.",
+    "bang_chung": "grep -c 'box-sizing\\|border-box' lib/lessons-data/mo-hinh-hop-le-vien-dem.json -> 0"
+  },
+  {
+    "slug": "mo-hinh-hop-le-vien-dem",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Khối closing là một phần của thân bài và hiện ở mạch chính chứ không bị gập. planLessonBlocks (lib/lesson-block-budget.ts) chỉ dời feynman, khối thực hành phụ và khối hình phụ vào 'Học sâu hơn'. Scenario bị dời vì exercise mới là khối thực hành chính, còn closing thì không. Câu trong closing nói đúng lý lẽ của đáp án: 'tránh đặt chiều cao cố định cho hộp chứa chữ. Nội dung thật luôn dài hơn nội dung mẫu, và người dùng có quyền tăng cỡ chữ.' Vậy người học đọc hết mạch chính đều gặp ý được chấm điểm. 'Chiều cao tối thiểu' chỉ có trong lời giải và keyTakeaways, nhưng câu hỏi không chấm ý đó. Còn một điểm yếu nhỏ: ý này chỉ được dạy bằng đúng một câu ở cuối bài, nên để Low.",
+    "bang_chung": "lib/lesson-block-budget.ts: extra = feynman || (PRACTICE && i !== mainPractice) || (VISUAL && i !== mainVisual); closing không thuộc nhóm nào nên vào main. components/LessonSections.tsx case \"closing\" dựng block.lines."
+  }
+]

@@ -1,0 +1,144 @@
+{
+  "slug": "so-lieu-thi-truong-noi-gi-va-giau-gi",
+  "id": 1455,
+  "unit": "L062-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.tich.text",
+      "quote": "Tích cho thấy B xứng đáng làm trước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Kịch bản chỉ cho B: 7% người dùng, 40% doanh thu và A: 60% người dùng, không cho doanh thu của A. A có thể chiếm tới 60% doanh thu nên kết luận B đứng trước không suy ra được; nút 'ti' bị chấm bad dù có thể đúng. Chính bài tập của bài cho thấy nền tảng đông nhất vẫn có thể đứng đầu theo tích (A 39,6%).",
+      "nguon": null,
+      "de_xuat": "Cho thêm doanh thu của A (vd. A 60% người dùng nhưng 30% doanh thu) để phép so tích ra đúng kết luận.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Không có nguồn nào tốt khi chưa có người dùng, nên chọn nguồn nào ít quan trọng hơn việc ghi rõ giả định.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận nguồn nào cũng được, tức các nhiễu (sản phẩm tương tự, khảo sát nhỏ nhóm mục tiêu) cũng đúng; khảo sát nhóm mục tiêu còn khớp lập luận của chính bài hơn số toàn quốc.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi sang điều phân biệt được (vd. 'điều gì bắt buộc đi kèm mốc ban đầu') hoặc viết lại nhiễu thành sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba việc kia đều làm sau và đều dựa vào giả định rằng con số đo đúng thứ bạn cần.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nhận ba nhiễu là việc nên làm, trong khi câu hỏi 'nên được đọc kèm gì' không giới hạn 'trước tiên' - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm 'trước tiên' vào câu hỏi, hoặc viết lại nhiễu thành sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Phương pháp thu thập và tập mẫu mà báo cáo đó dựa vào",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có câu nào về phương pháp thu thập, tập mẫu hay sai lệch chọn mẫu của báo cáo; khái niệm chỉ xuất hiện trong lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài về cách đọc phương pháp và tập mẫu (ví dụ khảo sát qua ứng dụng bỏ sót nhóm ít dùng ứng dụng).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì có tài khoản mà không hoạt động",
+      "loai": "quiz",
+      "vi_sao": "Tài khoản không hoạt động được đếm vào tỷ lệ người dùng mà đóng góp 0 doanh thu, nên đây cũng là một nguyên nhân thật khiến hai tỷ lệ lệch; lời giải ('dạng lệch lớn nhất') ngầm thừa nhận còn nguyên nhân khác.",
+      "nguon": null,
+      "de_xuat": "Thêm 'chủ yếu' vào câu hỏi hoặc thay nhiễu bằng một nhầm lẫn thật về chiều quan hệ.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chi phí phát triển là vế thứ hai của phép so và nó chỉ có nghĩa khi đã biết vế thứ nhất.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận chi phí phát triển cũng cần cho quyết định, trong khi câu hỏi 'Cần thêm gì?' không giới hạn - nhiễu options[2] cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Cần thêm gì trước tiên?' hoặc thay nhiễu chi phí bằng một sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].example.calculation",
+      "quote": "So sánh phải làm trên tích, không trên riêng tỷ lệ người dùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Ví dụ của khối formula không có phép tính nào, và result 'Quyết định đảo ngược so với khi chỉ nhìn thị phần' không phải lúc nào cũng xảy ra - bài tập ngay sau cho thấy nền tảng đông nhất vẫn đứng đầu.",
+      "nguon": null,
+      "de_xuat": "Đưa số cụ thể vào calculation (vd. 7 × 100 so với 80 × 10) và nói khi nào thứ hạng đảo, khi nào không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Phản xạ đầu tiên thường là nghi ngờ số của mình, và đôi khi đúng.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận nhiễu 'cách thu thập có vấn đề' đôi khi đúng mà không nói cách phân biệt hai trường hợp; thân bài cũng không dạy cách đọc độ lệch.",
+      "nguon": null,
+      "de_xuat": "Thêm tiêu chí phân biệt (lệch có khớp với nhóm mục tiêu không) vào thân bài và lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Tổng dân số và tập của bạn",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading dạng nhãn; formula, callout, bài tập, feynman, kịch bản nối nhau không có heading dẫn mạch.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho phần tích tỷ lệ × giá trị và phần giả định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Sáu tháng sau, số liệu của chính họ cho thấy hệ điều hành đó chiếm khoảng bốn mươi phần trăm doanh thu",
+      "loai": "bien-tap",
+      "vi_sao": "Cặp 7%/40% lặp ở realWorldExample, formula và scenario; realWorldExample không ghi là số minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ số minh hoạ và dùng một cặp số khác ở một trong các khối.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: xếp A, B, C với 80.0/13.0/7.0% - trượt như thiết kế."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: 39.6/34.7/25.7 đúng expectedOutput (800/2020, 700/2020, 520/2020)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý tích tỷ lệ × giá trị mỗi người được kéo qua bài tập có đầu ra và ẩn dụ quán ăn khá trúng.",
+  "giong_van": "Câu gọn, tiếng Việt tự nhiên, nhưng nhiều lời giải quiz tự thừa nhận nhiễu cũng đúng."
+}

@@ -1,0 +1,137 @@
+{
+ "slug": "join-ghep-du-lieu-nhieu-bang",
+ "id": 284,
+ "unit": "L024-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 3,
+  "T3": 3,
+  "T4": 3,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 68.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "keyTakeaways[1]",
+   "quote": "Điều kiện trên bảng phải phải nằm trong phần ON, đặt vào WHERE là mất tác dụng ghép trái.",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định tuyệt đối dẫn tới sửa sai mẫu đúng: anti-join 'LEFT JOIN don ... WHERE don.id IS NULL' (tìm khách chưa có đơn) đặt điều kiện bảng phải ở WHERE và là đúng; đã chạy: WHERE cho [('Chi',)], còn chuyển vào ON cho cả ba khách - sai. Cùng lỗi ở application.secondary ('Điều kiện trên bảng phải nằm trong WHERE là một ghép trái đã bị vô hiệu hoá') và sections[6] callout.",
+   "nguon": null,
+   "de_xuat": "Giới hạn: 'điều kiện LỌC hàng bên phải (so sánh với giá trị) thuộc về ON; điều kiện IS NULL ở WHERE là mẫu anti-join hợp lệ'.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[3]",
+   "quote": "Vì không có chỉ mục trên cột ghép thì mỗi hàng bên này phải quét cả bảng bên kia",
+   "loai": "ky-thuat",
+   "vi_sao": "Quá đơn giản hoá được dạy như sự thật: chỉ đúng với nested loop ngây thơ. Đã chạy SQLite 3.50 với hai bảng không chỉ mục: kế hoạch là 'BLOOM FILTER ON b' + 'SEARCH b USING AUTOMATIC COVERING INDEX' - không quét lặp. PostgreSQL/MySQL 8.0.18+/SQL Server dùng hash join. Cùng khẳng định ở sections[8].left.text; explanation còn nói chi phí 'rơi từ bậc hai'.",
+   "nguon": null,
+   "de_xuat": "Viết: 'không có chỉ mục thì cơ sở dữ liệu phải hoặc quét lặp bảng kia, hoặc tự dựng cấu trúc tạm (bảng băm, chỉ mục tạm) cho mỗi lần chạy - chỉ mục sẵn có tránh được cả hai'.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[14].task",
+   "quote": "đặt điều kiện trên nhóm bằng HAVING",
+   "loai": "su-pham",
+   "vi_sao": "Sim yêu cầu HAVING và COUNT(DISTINCT ...), những thứ bài này chưa dạy (bài sau 'gộp nhóm' mới dạy).",
+   "nguon": null,
+   "de_xuat": "Bỏ HAVING khỏi yêu cầu hoặc thêm một câu giải thích trong task; hoặc dời sim này sang bài 285.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].caption",
+   "quote": "INNER bỏ khách không có đơn, LEFT giữ lại",
+   "loai": "ma",
+   "vi_sao": "Caption không nêu đầu ra ([('An',),('Bình',),('Dũng',)] và [('An', 3), ('Bình', 2), ('Chi', 0), ('Dũng', 1)]) và không nói số đơn đếm cả đơn 'huy' - đúng cái bẫy bài sắp dạy.",
+   "nguon": null,
+   "de_xuat": "Ghi đầu ra vào caption và nói COUNT(don.id) ở đây đếm cả đơn huỷ, dẫn sang bài tập.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "whyItMatters",
+   "quote": "Bài trước tách dữ liệu ra nhiều bảng",
+   "loai": "bien-tap",
+   "vi_sao": "Bài trước (283) là chỉ mục; bài tách dữ liệu ra nhiều bảng là 281 như lead nói.",
+   "nguon": null,
+   "de_xuat": "Đổi thành 'Bài 281 tách…' hoặc 'Hai bài trước…'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].concepts[2].en",
+   "quote": "FULL OUTER",
+   "loai": "bien-tap",
+   "vi_sao": "Thuật ngữ gốc là FULL OUTER JOIN; ba dòng còn lại đều ghi đủ JOIN.",
+   "nguon": null,
+   "de_xuat": "Ghi 'FULL OUTER JOIN'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Bốn kiểu",
+   "loai": "su-pham",
+   "vi_sao": "Heading nhãn; cùng với 'Hai chuyện về hiệu năng' không thành mạch lập luận. RIGHT JOIN xuất hiện ở openingOptions nhưng không được nói tới trong bảng bốn kiểu.",
+   "nguon": null,
+   "de_xuat": "Đổi heading thành mệnh đề ('Kiểu ghép quyết định hàng nào bị mất') và thêm một câu RIGHT JOIN là LEFT JOIN đảo chiều.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[13].steps[0].detail",
+   "quote": "Bảng đơn có hai đơn của An (một xong, một huỷ) và một đơn huỷ của Bình.",
+   "loai": "su-pham",
+   "vi_sao": "Flow dùng dữ liệu khác dữ liệu của code và exercise ngay trên (ở đó Bình có đơn 50 'xong', An có ba đơn), nên người học đối chiếu sẽ thấy lệch.",
+   "nguon": null,
+   "de_xuat": "Dùng cùng bộ dữ liệu, hoặc nói rõ flow là ví dụ thu gọn.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[9] code",
+   "ket_qua": "khop",
+   "ghi_chu": "In [('An',), ('Bình',), ('Dũng',)] và [('An', 3), ('Bình', 2), ('Chi', 0), ('Dũng', 1)] - INNER mất Chi, LEFT giữ."
+  },
+  {
+   "where": "sections[10] exercise.starter",
+   "ket_qua": "lech",
+   "ghi_chu": "In An 200, Bình 50, Dũng 200 - thiếu Chi và Em, trượt như mong muốn."
+  },
+  {
+   "where": "sections[10] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "Khớp expectedOutput năm dòng; sửa thiếu (LEFT JOIN giữ WHERE, hay ON không COALESCE, hay WHERE ... OR IS NULL) đều không qua vì Em có đơn huỷ."
+  },
+  {
+   "where": "keyTakeaways[1] probe anti-join",
+   "ket_qua": "khop",
+   "ghi_chu": "WHERE don.id IS NULL -> [('Chi',)]; cùng điều kiện trong ON -> cả ba khách."
+  },
+  {
+   "where": "quiz[3] probe join không chỉ mục",
+   "ket_qua": "khop",
+   "ghi_chu": "SQLite dựng AUTOMATIC COVERING INDEX + BLOOM FILTER thay vì quét lặp."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Cơ chế WHERE biến ghép trái thành ghép trong được giải thích từng bước trong flow, và bài tập chặn mọi cách sửa nửa vời.",
+ "giong_van": "Giọng tự nhiên, ví dụ cụ thể; vài heading còn là nhãn và có khẳng định tuyệt đối ('phải nằm trong phần ON')."
+}

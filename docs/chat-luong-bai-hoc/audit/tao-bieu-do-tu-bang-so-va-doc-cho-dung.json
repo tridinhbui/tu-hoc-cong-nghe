@@ -1,0 +1,132 @@
+{
+  "slug": "tao-bieu-do-tu-bang-so-va-doc-cho-dung",
+  "id": 2268,
+  "unit": "L108-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].intro",
+      "quote": "Nếu bạn chụp ảnh và cắt bỏ phần từ đất tới đầu gối, người thứ hai nhìn như cao gấp rưỡi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai số học ngay trong phép so sánh dạy trực giác: cắt khoảng 0,5 m thì còn 1,20 m và 1,24 m, tỉ lệ ≈ 1,03, không phải gấp rưỡi. Muốn gấp rưỡi phải cắt tới 1,62 m. Phép so sánh vì thế dạy sai cơ chế: mức phóng đại phụ thuộc vào việc mốc cắt sát giá trị tới đâu, không phải cứ cắt là chênh lệch trông lớn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"cắt bỏ tới ngang cằm người thấp hơn\" (hoặc 1,62 m) và thêm một câu: cắt càng sát giá trị thì phóng đại càng mạnh.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "trục dọc có thể bắt đầu ở khoảng 98 thay vì 0",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi nói cột tháng 3 trông gấp đôi tháng 1. Trục bắt đầu ở 98 cho phần nhìn thấy 2 và 6, tức gấp ba; gấp đôi ứng với trục bắt đầu ở 96 (104 - b = 2(100 - b)). Đã tính lại.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"khoảng 96\", hoặc đổi câu hỏi thành \"trông cao gấp ba\" cho khớp với 98 ở practicePrompt và aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Trục bắt đầu ở mức thấp nhất của số liệu, chưa phải 0.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nếu trục bắt đầu đúng ở giá trị thấp nhất thì cột đó cao bằng 0, không thể có \"cột tháng 3 trông cao gấp ba tháng 1\" như s1 nói.",
+      "nguon": null,
+      "de_xuat": "Viết \"Trục bắt đầu ngay dưới mức thấp nhất của số liệu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Từ bảng số tới biểu đồ đáng tin",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy đọc biểu đồ nhưng không có khối chart nào cho thấy cùng ba số 100/102/104 vẽ với trục từ 0 và trục từ 98. Hình duy nhất ngoài feynman (nằm trong mục gập) là flow quy trình chung; người học không thấy hiệu ứng bài nói tới.",
+      "nguon": null,
+      "de_xuat": "Thêm chart bar hai chuỗi (hoặc hai chart) cùng dữ liệu, caption ghi rõ số minh hoạ và chỗ trục bắt đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này dạy ba câu hỏi để kiểm biểu đồ trước khi đưa lên.",
+      "loai": "su-pham",
+      "vi_sao": "whyItMatters và lead hứa \"ba câu hỏi\" nhưng thân bài không nêu ba câu nào: flow có năm bước, list bốn bước, summary.action ba thứ (trục, đơn vị, tiêu đề) khác với diagram (trục, thang đo, đơn vị, tiêu đề).",
+      "nguon": null,
+      "de_xuat": "Nêu đúng ba câu hỏi một lần trong thân bài và dùng lại đúng chúng ở summary/list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Nhờ trợ lý vẽ, nêu rõ cột dữ liệu và đơn vị.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; list lặp flow sections[4] và summary.formula, lại đứng liền closing. Scenario lặp gần nguyên realWorldExample (chi phí ba tháng, trông gấp ba).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề (vì sao mắt so chiều cao; khi nào trục cắt chấp nhận được; tiêu đề nói quá), bỏ list cuối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Người xem so chiều cao cột, không đọc con số.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở explanation, quiz[0].explanation, feynman.oneLiner và keyTakeaways mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ câu ở một chỗ, các chỗ khác nói hệ quả (vd. vì vậy số ghi trên cột chỉ cứu được người chịu đọc).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "trục cắt, thang đo không đều, phần trăm không cộng thành 100",
+      "loai": "su-pham",
+      "vi_sao": "\"Thang đo không đều\" được nêu (và flow hỏi \"Bước chia có đều không?\") nhưng không giải thích hay cho ví dụ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu ví dụ (vạch 0-10-50-100) hoặc bỏ khỏi danh sách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[1].intro",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: (1,74-0,5)/(1,70-0,5) = 1,033; cần cắt tới 1,62 m mới ra 1,5 lần."
+    },
+    {
+      "where": "explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "Trục ở 98: (104-98)/(100-98) = 3; gấp đôi cần trục ở 96."
+    },
+    {
+      "where": "quiz[0].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "Trục 95: 9/5 = 1,8 \"gần gấp đôi\"; quiz[3] 45+30+20+15 = 110; practicePrompt 104-100 = 4, 104-98 = 6."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bieu-do-cat-cut-truc-so-khong-bat-dau-tu-0",
+      "noi_dung": "Bài đó chấp nhận biểu đồ cột bắt đầu khác 0 \"Khi cột chỉ là mốc để so, không dùng chiều cao để so sánh độ lớn\"; bài này (sections[7].text) nói \"Với biểu đồ cột, luôn bắt đầu từ 0\". Mức độ nhẹ, nhưng nên thống nhất cách nói ngoại lệ."
+    }
+  ],
+  "diem_manh": "quiz[0] và practicePrompt bắt người học tính phần nhìn thấy của cột (9 và 5, 104 - 98) - đúng cơ chế gây hiểu nhầm, không chỉ hỏi định nghĩa.",
+  "giong_van": "Câu ngắn, giọng nói chuyện, ví dụ 100/102/104 xuyên suốt; nhưng chỉ một heading và một câu lặp ở bốn trường."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "cham-diem-mot-viec-dung-ai-theo-du-lieu-va-hau-qua",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 3, "T6": 3},
+    "total": 75,
+    "critical": false,
+    "ly_do_chinh": "Khung hai trục đúng, khoá đáp án đều khớp lời giải, ví dụ và scenario cụ thể (48 vs 38 triệu); nhưng bảng mẫu trong aiLab chấm 'Thông báo nghỉ lễ' hậu quả 2 trong khi thân bài xếp thông báo toàn công ty là điểm 3, và quy tắc max gộp hai biện pháp kiểm (công cụ đã duyệt theo trục dữ liệu, người duyệt theo trục hậu quả) nên mâu thuẫn nhẹ với callout. Chỉ hai heading, quiz có câu định nghĩa và vài nhiễu yếu ('Chứng minh với sếp...', 'Xếp hạng nhân viên...'), quiz hỏi 'ô cao ở cả hai trục' của một bảng mà bài không vẽ."
+  }
+]

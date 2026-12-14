@@ -1,0 +1,37 @@
+{
+  "unit": "L082-2",
+  "claims": [
+    {
+      "slug": "ai-loc-cv-va-thien-lech-ban-khong-thay",
+      "where": "realWorldExample.description (câu 1); liên quan sections[1].intro",
+      "quote": "Amazon từng thử một công cụ chấm hồ sơ tự động, học từ hồ sơ những người được nhận trong nhiều năm",
+      "claim": "Mô hình của Amazon học từ hồ sơ của người được nhận (hired) trong nhiều năm",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.aclu.org/news/womens-rights/why-amazons-automated-hiring-tool-discriminated-against",
+          "trich": "was fed data about those engineers' resumes"
+        }
+      ],
+      "de_xuat": "Mở bài Reuters gốc (Jeffrey Dastin, 10/10/2018) để kiểm. Nếu Reuters nói 'resumes submitted to the company over a 10-year period' thì sửa thành 'học từ hồ sơ đã nộp vào công ty trong mười năm, phần lớn của nam giới'.",
+      "ghi_chu": "Không mở được Reuters, Guardian, BBC (WebFetch bị chặn) và hết ngân sách WebSearch của lượt. Nguồn phụ ACLU mơ hồ ('hồ sơ của các kỹ sư'), không đủ phân xử. Theo trí nhớ người xác minh (CHƯA kiểm bằng nguồn mở được), Reuters viết mô hình học từ hồ sơ ĐÃ NỘP trong 10 năm, không phải hồ sơ được nhận; nếu đúng thì câu trong bài sai chi tiết phụ (High). Phép so sánh ở sections[1].intro ('hồ sơ của những người công ty đã nhận trong mười năm qua') là hình ảnh minh hoạ, không gán cho Amazon, nên không phải lỗi."
+    },
+    {
+      "slug": "ai-loc-cv-va-thien-lech-ban-khong-thay",
+      "where": "realWorldExample.description (câu 3)",
+      "quote": "Theo tường thuật, công ty đã bỏ công cụ đó.",
+      "claim": "Amazon đã bỏ công cụ; câu hỏi phụ: Reuters/Amazon có nói công cụ từng được dùng để đánh giá ứng viên thật không",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.aclu.org/news/womens-rights/why-amazons-automated-hiring-tool-discriminated-against",
+          "trich": "Amazon stopped using the software program"
+        }
+      ],
+      "de_xuat": "Câu hiện tại an toàn (chỉ nói 'thử' và 'bỏ'). Nếu kiểm Reuters xác nhận, có thể thêm: 'Amazon nói công cụ chưa bao giờ được nhà tuyển dụng dùng để đánh giá ứng viên', để người học không hiểu là đã có người bị loại vì nó.",
+      "ghi_chu": "Ý 'đã bỏ công cụ' khớp nguồn phụ ACLU. Ý về việc từng dùng thật: không mở được Reuters. Theo trí nhớ (CHƯA kiểm), Reuters dẫn Amazon nói công cụ 'never used by Amazon recruiters to evaluate candidates', đồng thời nguồn tin nói nhà tuyển dụng có xem gợi ý của nó nhưng không dựa hoàn toàn. Bài không khẳng định công cụ được dùng thật, nên không có mâu thuẫn hiện thấy."
+    }
+  ]
+}

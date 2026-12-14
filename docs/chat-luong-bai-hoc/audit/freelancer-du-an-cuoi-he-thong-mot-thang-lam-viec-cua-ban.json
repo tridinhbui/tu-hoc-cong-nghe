@@ -1,0 +1,133 @@
+{
+  "slug": "freelancer-du-an-cuoi-he-thong-mot-thang-lam-viec-cua-ban",
+  "id": 2239,
+  "unit": "L105-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Bảng thu chi cuối tháng cho thấy thu 30 triệu",
+      "loai": "dap-an",
+      "vi_sao": "Đề không nói 30 triệu là doanh thu ghi nhận gồm cả 6 triệu nợ chưa thu; chính explanation phải giả định \"Nếu 30 triệu là tổng doanh thu gồm cả 6 triệu chưa thu\". Đọc \"thu 30 triệu\" theo nghĩa tự nhiên là đã thu 30 triệu thì phương án \"26 triệu (= 30 − 4, tính cả nợ)\" mới đúng, nên người hiểu bài có thể bảo vệ được một phương án nhiễu.",
+      "nguon": null,
+      "de_xuat": "Viết rõ trong đề: \"tổng giá trị hoá đơn đã gửi 30 triệu, trong đó 6 triệu khách chưa trả; chi phí cố định 4 triệu\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Nếu 30 triệu là tổng doanh thu gồm cả 6 triệu chưa thu",
+      "loai": "quiz",
+      "vi_sao": "Phân biệt doanh thu ghi trên hoá đơn với tiền đã thực nhận là điều câu hỏi kiểm, nhưng thân bài chỉ có \"bảng thu chi và danh sách câu hỏi cho kế toán\" và \"Ghi khoản thu và chi vào bảng, đối chiếu sao kê\"; không chỗ nào dạy rằng khoản nợ chưa thu nằm trong số thu và phải trừ ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[4].steps[3].detail hoặc sections[5].items[3]: tách cột đã thu và chưa thu, chỉ tiền đã thu mới dùng để chi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "dùng mẫu báo lùi hạn có phương án",
+      "loai": "bien-tap",
+      "vi_sao": "Bài nói bộ làm việc gồm năm phần (sections[5], summary.formula, application), nhưng flow lại dùng một mẫu báo lùi hạn không có trong năm phần đó; lead cũng nhắc \"báo lùi hạn, giữ bí mật\". Người học không biết mẫu này lưu ở đâu.",
+      "nguon": null,
+      "de_xuat": "Hoặc đưa mẫu báo lùi hạn vào phần 1 (mẫu tin), hoặc nói rõ bộ có sáu phần ở mọi chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Một bộ làm việc gọn, mỗi phần có chỗ lưu và bước kiểm của bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên câu với summary.keyIdea (\"mỗi phần có chỗ lưu và bước kiểm của bạn\"), keyTakeaways[1] và feynman.oneLiner; cùng một ý lặp ở bốn vị trí mà closing không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Viết closing nói hệ quả: một bộ được thử với việc thật và chỉnh hằng tháng thì mỗi tháng nhận việc nhanh hơn tháng trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: mỗi lần lại làm từ đầu",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần thân là một đoạn ba câu, một flow và một list liệt kê lại năm phần. Vì sao một bộ mẫu làm giảm lỗi (bước kiểm gắn vào mẫu, không phải nhớ) chỉ được nêu, không được giải thích; đọc riêng các heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm hai heading dạng mệnh đề, ví dụ \"Bước kiểm phải nằm ngay trong mẫu, không nằm trong trí nhớ\" và \"Xem lại cuối tháng là cách bộ tự sửa\", mỗi cái kèm một đoạn cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Giữ nguyên số tiền vì khách nào cũng như nhau",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu hình nộm: không người học nào tin khách nào cũng như nhau, nên bị loại ngay. Tương tự quiz[4].options[2] \"Không đổi gì vì bộ đã hoàn chỉnh ngay từ đầu\" và quiz[2].options[2] \"Cam kết rằng AI luôn đúng\"; nhiều câu còn lại thực chất hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Giữ nguyên phạm vi và số lần sửa, chỉ đổi tên và giá\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "hỏi lại ba điều trước khi nêu số",
+      "loai": "su-pham",
+      "vi_sao": "\"Ba điều\" không được nêu ở đâu trong bài (scenario s2 cũng dùng \"mẫu tin hỏi lại ba điều\"); người học quên bài trước không biết đó là gì, trong khi đây là bài tổng hợp lẽ ra phải gom đủ.",
+      "nguon": null,
+      "de_xuat": "Nêu thẳng ba điều (phạm vi, hạn, ngân sách hoặc theo bài trước) trong mục này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[4]",
+      "quote": "hỏi, ẩn, ghi rõ",
+      "loai": "bien-tap",
+      "vi_sao": "Ba quy tắc ở đây không khớp ba điều aiLab ngay sau dặn (\"hỏi khách trước, ẩn thông tin nhạy cảm, luôn kiểm lại kết quả\"): \"ghi rõ\" khác \"kiểm lại\".",
+      "nguon": null,
+      "de_xuat": "Thống nhất thành \"hỏi, ẩn, kiểm lại\" hoặc nói rõ \"ghi rõ\" là gì.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].segments[4].error",
+      "quote": "AI tự khẳng định điều bạn không dặn và không ai kiểm chứng được.",
+      "loai": "su-pham",
+      "vi_sao": "Hai đoạn sai trong aiLab đều là khẳng định tuyệt đối dễ nhận ra (\"chắc chắn đã công khai\", \"đảm bảo tuyệt đối\"); bài soát lỗi không đòi hiểu gì hơn việc cảnh giác với chữ \"tuyệt đối\".",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sai tinh hơn, ví dụ \"Ẩn tên khách nhưng giữ số liệu doanh thu vì không định danh được\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise. Tính lại bốn phép tính trong phương án: 30−6=24, 30−4=26, 30−6−4=20, 30−4−6−4=16 đều khớp số ghi bên cạnh."
+    },
+    {
+      "where": "sections[8]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Duyệt scenario: s1→bad_over, s1→s2→good, s2→bad_squeeze; không ngõ cụt, không vòng; 40−38=2 giờ khớp s2."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow một tháng (nhận khách, xếp lịch, báo khách, ghi thu chi, xem lại) và application tạo năm tệp có ghi 'dùng khi nào, kiểm gì' biến bài tổng hợp thành việc làm được ngay.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài mỏng như mục lục với một heading duy nhất và cùng một ý 'mỗi phần có chỗ lưu và bước kiểm' lặp ở bốn trường."
+}

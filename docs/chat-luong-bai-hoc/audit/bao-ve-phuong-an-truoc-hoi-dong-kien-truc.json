@@ -1,0 +1,128 @@
+{
+  "slug": "bao-ve-phuong-an-truoc-hoi-dong-kien-truc",
+  "id": 1482,
+  "unit": "L064-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều là hậu quả trực tiếp và đều giới hạn trong câu hỏi đó.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu (mâu thuẫn với phần trước, thiếu chi tiết nên không thuyết phục, bị đào sâu) đều là hậu quả thật; câu hỏi \"Vì sao ứng khẩu một câu trả lời lại nguy hiểm?\" không giới hạn, nên người chọn chúng có lý mà vẫn bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"hậu quả nặng nhất / lan rộng nhất\", hoặc viết lại nhiễu thành nhận định sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Hỏi lại để làm rõ câu hỏi và có thêm thời gian suy nghĩ về nó",
+      "loai": "dap-an",
+      "vi_sao": "Chính flow sections[9].steps[0] dạy bước đầu tiên là \"Nhắc lại câu hỏi bằng lời của mình để biết mình đang trả lời đúng điều họ lo\" - tức là làm rõ câu hỏi. Phương án nhiễu này là việc bài khuyên làm, còn explanation của câu mở đầu không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu cho rõ là né tránh (vd. \"Hỏi lại liên tục để kéo dài thời gian cho tới khi nghĩ ra\"), và trong explanation nói làm rõ câu hỏi là bước trước chứ không thay cho việc thừa nhận.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Khi hội đồng nghiêng về một phương án bạn cho là kém hơn, nên làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Ý \"nêu điều kiện cho thấy lựa chọn đó sai rồi chấp nhận quyết định\" chỉ xuất hiện ở closing; thân bài không dạy cách xử lý khi thua biểu quyết.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph/heading trong thân bài trước closing về bất đồng sau quyết định (disagree and commit, biến bất đồng thành phép kiểm có thời hạn).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "cũng tạo ra một việc và nó là việc của người khác",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận phương án nhiễu \"Ghi lại câu hỏi vào biên bản…\" cũng biến câu chưa biết thành một việc, rồi bác bằng lý do mơ hồ (\"việc của người khác\") không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Nói rõ ghi biên bản chỉ hoãn câu hỏi, không nêu phép kiểm nào; hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một buổi bảo vệ hỏng không phải vì phương án sai mà vì người trình bày phản ứng sai với một câu hỏi mà họ chưa chuẩn bị.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead là cùng một câu nguyên văn, summary.keyIdea diễn lại đúng câu đó; realWorldExample chép lại comparison \"Hai loại phản đối\".",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thành tình huống mở bài; cho realWorldExample một ca cụ thể (một buổi design review có câu hỏi rủi ro).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Hai loại phản đối",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật mà là định nghĩa lặp lại; bài không có ví dụ một câu phản đối rủi ro và một câu phản đối phương án được trả lời đúng/sai ngoài aiLab.",
+      "nguon": null,
+      "de_xuat": "Đưa một đoạn hội thoại mẫu ngắn vào thân bài hoặc realWorldExample.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cách thay thế có hai vế, và vế thứ hai mới là phần quan trọng",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu (thừa nhận + nói sẽ kiểm gì giữ được niềm tin), không giải thích vì sao người nghe tin hơn, khi nào cách này không đủ (vd. câu hỏi về điều lẽ ra phải biết), hay giới hạn của nó.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn: nói \"chưa nghĩ tới\" quá nhiều lần cũng làm mất niềm tin, nên mới cần chuẩn bị ba câu hỏi khó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].segments[1].text",
+      "quote": "Hội đồng hỏi tiếp: \"Em chắc chắn hệ thống tự phục hồi hoàn toàn",
+      "loai": "bien-tap",
+      "vi_sao": "Câu dẫn \"Hội đồng hỏi tiếp:\" đứng trước lời của người trình bày, đọc như thể hội đồng nói câu đó.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Trả lời câu hỏi tiếp theo:\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Bạn bị hỏi một câu mà bạn chưa nghĩ tới. Phản ứng đúng là gì?",
+      "loai": "bien-tap",
+      "vi_sao": "explanation gọi \"Lựa chọn thứ hai\" theo vị trí (câu mở đầu không bị đảo nên hiện vẫn đúng); practicePrompt.explanation cũng dùng \"Hai lựa chọn giữa\".",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "(không có khối mã)",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có code, exercise hay mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt phản đối về phương án và phản đối về rủi ro là một ý thực dụng, được flow năm bước và aiLab soát câu trả lời áp dụng đúng.",
+  "giong_van": "Tự nhiên và gọn, nhưng nhiều câu khẳng định tuyệt đối không kèm giới hạn và lạm dụng chữ IN HOA để nhấn."
+}

@@ -1,0 +1,135 @@
+{
+  "slug": "chat-luong-van-hanh-tru-cot-it-duoc-nhac",
+  "id": 1330,
+  "unit": "L043-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Thiếu tài liệu và kiểm thử thì không gây ra sự cố nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với tài liệu nhưng sai với kiểm thử: thiếu kiểm thử tự động làm lỗi hồi quy lọt lên môi trường thật, tức là tăng xác suất sự cố (tỷ lệ thay đổi gây lỗi). Luận điểm chính 'không tạo ra vấn đề, chỉ nhân lên' lặp ở keyTakeaways[0], closing, summary.keyIdea, và mâu thuẫn với chính scenario nút 'tat' và 'boqua' nơi tắt kiểm thử làm lỗi lọt lên.",
+      "nguon": null,
+      "de_xuat": "Giới hạn luận điểm: tài liệu và quyền truy cập nhân thời gian sự cố; kiểm thử vừa giảm xác suất vừa rút ngắn thời gian khoanh vùng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Câu đầu đo đúng thứ cần biết bằng một phép thử thật",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí ('Câu đầu') trong khi đáp án đúng đang ở index 1 sau balanceLessonQuizzes - người học đọc lời giải sẽ trỏ vào 'Đội đã viết bao nhiêu bài kiểm thử', một nhiễu. Bản EN cũng viết 'The first measures'.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Câu người mới tự triển khai được không đo đúng...'; sửa cả en:quiz[3].explanation.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Một hệ số nhân cho thời gian sự cố",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất ở 6/7 câu (quiz[0], quiz[1], quiz[3], quiz[4], practicePrompt, câu mở đầu): chọn phương án ngắn nhất gần như luôn đúng mà không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Kéo dài các nhiễu ngắn hoặc viết lại một nhiễu dài hơn đáp án ở mỗi câu theo AGENTS.md luật 2 và 6, không cắt đáp án.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Một xác suất cho biết dịch vụ có khả năng hỏng cao hay thấp trong tháng tới",
+      "loai": "quiz",
+      "vi_sao": "Vì trụ cột này gồm 'kiểm thử có chạy tự động ở mỗi thay đổi', nó có ảnh hưởng thật tới xác suất hỏng; nhiễu này đúng một phần trong bối cảnh chính bài định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Sau khi sửa luận điểm chính, viết lại câu hỏi như 'tài liệu và quyền truy cập nên được đọc như...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Trong ba trụ cột, hai cái đầu có bảng theo dõi riêng",
+      "loai": "su-pham",
+      "vi_sao": "Bài dựa vào khung 'ba trụ cột' của bài trước mà không nhắc lại hai trụ cột kia là gì; người vào thẳng bài này (track bonus, không bắt buộc thứ tự) không có tiền đề.",
+      "nguon": null,
+      "de_xuat": "Nêu tên hai trụ cột kia ngay trong lead (hiệu quả tài nguyên, trải nghiệm người dùng - đã có ở whyItMatters nhưng lead không nối).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[3]",
+      "quote": "Thời gian trung bình để khôi phục, đo từ lúc bắt đầu hỏng chứ không từ lúc phát hiện",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài trình bày một quy ước như định nghĩa duy nhất; thực tế nhiều nơi đo MTTR từ lúc phát hiện và tách riêng thời gian phát hiện (MTTD). quiz[4] và practicePrompt khoá vào quy ước này mà thân bài không nêu MTTD, và câu 'thường là phần dài nhất và cũng là phần dễ rút ngắn nhất' là khái quát không có căn cứ.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đây là quy ước bài chọn, nêu MTTD/MTTR là hai đoạn, và giải thích vì sao gộp lại giúp thấy chi phí thật.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Vì sao trụ cột khó thấy nhất lại là trụ cột báo trước sự cố sớm nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Phụ đề nói trụ cột này 'báo trước sự cố', trái với luận điểm của chính bài rằng nó không dự báo xác suất hỏng mà chỉ nhân thời gian hỏng.",
+      "nguon": null,
+      "de_xuat": "Đổi phụ đề, ví dụ 'Vì sao trụ cột khó thấy nhất lại quyết định sự cố kéo dài bao lâu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Trụ cột này không tạo ra vấn đề, nó quyết định vấn đề kéo dài bao lâu.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý xuất hiện ở explanation, callout, flow bước cuối, closing, keyTakeaways[0] và summary.keyIdea gần như cùng câu; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để closing nói hệ quả hành động (ví dụ: phải đo nó bằng phép thử người mới), bỏ câu lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Chất lượng vận hành gồm những gì",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading; heading đầu là nhãn, nửa sau bài (callout, comparison, scenario, flow) không có heading nào nối mạch.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước callout, ví dụ 'Nó không gây sự cố, nó nhân thời gian sự cố'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính tay: 2h00-3h20 = 80 phút; 2h50-3h20 = 30; 2h40-3h20 = 40; 2h40-2h50 = 10 - mọi chú thích khớp."
+    },
+    {
+      "where": "sections[7].nodes.tailieu.text",
+      "ket_qua": "khop",
+      "ghi_chu": "Mười phút sửa thành hai tiếng = 12 lần, khớp 'mười hai lần'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Thời gian trung bình để khôi phục, đo từ lúc bắt đầu hỏng chứ không từ lúc phát hiện — MTTR theo DORA/SRE đo từ mốc nào; có phải quy ước chuẩn duy nhất không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Hình ảnh 'hệ số nhân cho thời gian sự cố' được dựng cụ thể bằng flow cùng một sự cố hai kết cục và một scenario có nhánh xử lý bộ kiểm thử chậm rất thực tế.",
+  "giong_van": "Giọng tự nhiên, câu gọn, nhưng một luận điểm được nhắc gần nguyên văn ở sáu trường và bài chỉ có hai heading nên đọc heading không ra dàn ý."
+}

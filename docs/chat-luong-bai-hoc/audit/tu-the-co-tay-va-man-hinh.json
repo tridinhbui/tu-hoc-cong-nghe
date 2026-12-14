@@ -1,0 +1,132 @@
+{
+ "slug": "tu-the-co-tay-va-man-hinh",
+ "id": 382,
+ "unit": "L035-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 57.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[4].options[0]",
+   "quote": "Vì phần lớn vấn đề đến từ vị trí màn hình và bàn phím chứ không đến từ ghế ngồi",
+   "loai": "quiz",
+   "vi_sao": "Chính bài khẳng định màn hình thấp là vấn đề phổ biến nhất (realWorldExample.company, sections[9].text, application.secondary), nên người học bám bài sẽ bảo vệ được phương án này là lý do ghế tốt không đủ. Nhiễu cũng đúng.",
+   "nguon": null,
+   "de_xuat": "Thay bằng một hiểu lầm thật về ghế (vd. 'vì ghế công thái học chỉ hợp với người cao trên 1m70').",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[1]",
+   "quote": "Vì ghế cần được điều chỉnh đúng theo số đo cơ thể mới phát huy được tác dụng",
+   "loai": "quiz",
+   "vi_sao": "Đúng về mặt công thái học: mua ghế mà không chỉnh chiều cao/tựa lưng thì không giúp được; đây là một lý do hợp lệ để 'mua ghế tốt không đủ'. Nhiễu thứ hai cũng đúng trong cùng câu.",
+   "nguon": null,
+   "de_xuat": "Đổi câu hỏi thành 'Bài này chỉ ra cái bẫy tâm lý nào khi mua ghế tốt?' hoặc thay nhiễu.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[12].lines[0]",
+   "quote": "mỗi hai mươi phút, nhìn ra xa khoảng sáu mét trong hai mươi giây",
+   "loai": "su-pham",
+   "vi_sao": "Quy tắc 20-20-20 bị hỏi ở quiz[2] nhưng thân bài chỉ nhắc nó ở closing (và diagram); không có đoạn nào giải thích mỏi điều tiết. Khái niệm bị hỏi mà thân bài không dạy. (Con số đúng: 20 feet = 6,096 m.)",
+   "nguon": null,
+   "de_xuat": "Đưa quy tắc vào thân bài cùng cơ chế cơ thể mi co khi nhìn gần, tách với chuyện chớp mắt/khô mắt.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Nên tê hay đau là tín hiệu ĐẦU TIÊN bạn nhận được, không phải khởi đầu của vấn đề.",
+   "loai": "ky-thuat",
+   "vi_sao": "Mâu thuẫn chữ với diagram[3] 'Đau ở đây là dấu hiệu muộn, không phải dấu hiệu đầu' - một chỗ nói đau là tín hiệu đầu tiên, chỗ kia nói không phải dấu hiệu đầu. Ngoài ra 'không đau lúc đang hình thành' quá đơn giản hoá: chấn thương do lặp lại thường bắt đầu bằng khó chịu, mỏi, tê nhẹ thoáng qua - chính là giai đoạn sớm còn hồi phục được.",
+   "nguon": null,
+   "de_xuat": "Thống nhất cách nói: 'giai đoạn đầu chỉ là mỏi, tê nhẹ thoáng qua, dễ bỏ qua; đau kéo dài là dấu hiệu muộn'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "tổng chi phí thường ít hơn một bữa ăn ngoài",
+   "loai": "ky-thuat",
+   "vi_sao": "Mâu thuẫn trong bài: whyItMatters nói chi phí phòng 'tính bằng vài trăm nghìn', còn ở đây giá kê cộng bàn phím rời 'ít hơn một bữa ăn ngoài'. Ở Việt Nam một giá kê và bàn phím rời thường vài trăm nghìn trở lên, đắt hơn một bữa ăn ngoài thông thường. Câu lặp ở sections[9].text và quiz[1].explanation.",
+   "nguon": null,
+   "de_xuat": "Dùng một con số nhất quán ('khoảng vài trăm nghìn đồng').",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt",
+   "quote": "Bạn bắt đầu thấy tê nhẹ ở ngón tay sau vài giờ gõ phím. Nên hiểu thế nào?",
+   "loai": "su-pham",
+   "vi_sao": "Bài sức khoẻ không có chỗ nào nói khi nào cần đi khám: tê ngón tay kéo dài, tê về đêm, yếu cầm nắm là dấu hiệu có thể của hội chứng ống cổ tay cần bác sĩ, không chỉ đổi cách làm việc.",
+   "nguon": null,
+   "de_xuat": "Thêm vào explanation hoặc thân bài một câu: tê kéo dài, tê về đêm hoặc yếu tay thì đi khám.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[2]",
+   "quote": "Thấp hơn tầm mắt khoảng ba mươi độ, vì mắt nhìn xuống tự nhiên hơn nhìn ngang",
+   "loai": "quiz",
+   "vi_sao": "Vế lý do là đúng (đường nhìn tự nhiên hơi chếch xuống) và một số hướng dẫn cho phép tâm màn hình thấp hơn tầm mắt 15-30 độ; nhiễu đúng một phần. quiz[1].explanation không giải thích vì sao cạnh trên ngang tầm mắt mà chỉ lặp realWorldExample.",
+   "nguon": null,
+   "de_xuat": "Giữ đáp án, nhưng explanation nói rõ: cạnh trên ngang tầm mắt thì tâm màn hình thấp khoảng 15-20 độ - đúng góc nhìn tự nhiên; thấp hơn nhiều thì cổ lại cúi.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[1]",
+   "quote": "Vì lập trình viên thường làm việc liên tục nhiều giờ mà không có thời gian nghỉ",
+   "loai": "quiz",
+   "vi_sao": "Làm lặp lại liên tục không nghỉ là nguyên nhân gây chấn thương do lặp lại, và bài tự dạy 'không giữ nguyên hàng giờ'; người học có thể bảo vệ phương án này cho câu 'vì sao phổ biến'.",
+   "nguon": null,
+   "de_xuat": "Đổi câu hỏi thành 'vì sao người ta thường không phòng cho tới khi muộn?' để khớp đáp án.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].text",
+   "quote": "Vì sao không ai làm",
+   "loai": "su-pham",
+   "vi_sao": "Heading là nhãn ('Vì sao không ai làm', 'Nguyên tắc quan trọng nhất', 'Ba thứ chỉnh một lần'); bài không giải thích cơ chế chấn thương (tải tĩnh, chèn ép thần kinh giữa, vi tổn thương gân) mà chỉ nêu khuyến nghị.",
+   "nguon": null,
+   "de_xuat": "Thêm một đoạn cơ chế ngắn và viết heading thành mệnh đề.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[12].lines[0]",
+   "ket_qua": "khop",
+   "ghi_chu": "Tính 20 feet = 20 × 0,3048 = 6,096 m, khớp 'khoảng sáu mét'."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Chi phí phòng tính bằng vài trăm nghìn; chi phí chữa tính bằng tháng nghỉ việc. — giá giá kê và bàn phím rời ở VN 2026-11, và thời gian nghỉ điển hình khi bị chấn thương do lặp lại?",
+  "tựa lên khi đang gõ tạo áp lực đúng vào chỗ dây thần kinh đi qua cổ tay — hướng dẫn OSHA/NIOSH hiện hành về miếng kê cổ tay nói gì?",
+  "Thấp hơn tầm mắt khoảng ba mươi độ — hướng dẫn góc nhìn màn hình hiện hành (ANSI/HFES 100, OSHA) là bao nhiêu độ?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Nguyên tắc 'tư thế tốt nhất là tư thế tiếp theo' và chi tiết miếng kê cổ tay để nghỉ chứ không để tựa là hai điểm sửa được hiểu lầm phổ biến, có aiLab cho người học bắt lỗi.",
+ "giong_van": "Ngắn gọn, dễ đọc, nhưng cùng câu về máy xách tay và bữa ăn ngoài lặp ba lần và heading là nhãn."
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "viet-cau-tra-loi-mau-giong-giong-cua-chu-shop",
+  "id": 2602,
+  "unit": "L142-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "'hay và dễ thương' không đo được",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bác bỏ một phương án 'hay và dễ thương' không có trong bốn phương án; thay vào đó options[0] 'Tự sửa từng chữ sau khi AI viết xong' và options[1] 'Nhờ AI viết rồi tự sửa từng chữ cho giống mình, không đưa ví dụ nào' là cùng một ý. Câu thực chất còn ba phương án, hai nhiễu trùng tự loại nhau, và người học đọc lời giải về một lựa chọn họ chưa thấy.",
+      "nguon": null,
+      "de_xuat": "Thay options[0] bằng nhiễu mà lời giải đang nói tới, vd. 'Dặn AI viết thật hay và dễ thương cho giống shop', giữ options[1].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Chữ 'chúng tôi' vì bạn hay xưng 'em'",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Phần nào bạn phải sửa?' không giới hạn; theo chính bài (scenario nhánh 'meh' kết cục xấu vì giữ 'quý khách', quiz[4] bảo nhờ viết lại theo cách xưng hô) thì 'chúng tôi' cũng phải sửa. Nhiễu cũng đúng; lời giải gọi xưng hô là 'chỉ là phong cách' mâu thuẫn với phần còn lại của bài.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Chỗ nào phải sửa trước tiên vì có thể làm khách bực?' hoặc 'Lỗi nào nguy hiểm nhất?'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Những tin bạn đã trả lời và khách khen hoặc mua hàng. Đây là mẫu của 'giọng đúng'.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy dán 3 tin nhắn thật làm mẫu nhưng không nói hai sai lầm đi kèm: AI chép luôn nội dung của ví dụ (giá, thời gian giao cũ) sang câu mới - trong khi bài 2600 vừa cảnh báo tin cũ có thể chứa giá hết hạn - và tin thật chứa tên, số điện thoại khách cần xoá trước khi dán như bài 2600 dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào detail hoặc callout: 'xoá tên, số của khách trong 3 tin mẫu; dặn AI chỉ bắt chước giọng, lấy giá và thời gian từ thông tin bạn đưa, không từ ví dụ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].parts[2].options[0].text",
+      "quote": "Dưới 30 chữ, không hứa giữ hàng, không tự thêm ưu đãi.",
+      "loai": "bien-tap",
+      "vi_sao": "aiLab chọn giới hạn 30 chữ trong khi flow (sections[4].steps[2]) và quiz[2] dùng 40 chữ; không sai nhưng người học thấy hai con số cho cùng một quy tắc mà không có lý do.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số, hoặc nói rõ tin trả lời ngoài giờ ngắn hơn câu mẫu thường.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một câu trả lời tốt cho khách có bốn phần: lời chào đúng giọng, thông tin chính xác, bước tiếp theo khách làm được, và một giới hạn thật thà",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading ('Một câu trả lời mẫu có những gì') cho toàn bộ thân bài; bốn phần của câu trả lời được nêu rồi không được dùng lại ở flow hay aiLab, và cơ chế 'AI bắt chước ví dụ rất tốt' chỉ được khẳng định, không giải thích vì sao ví dụ truyền giọng tốt hơn tính từ ngoài một câu ở explanation.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần 'ví dụ thay cho tính từ' và phần 'đọc lại lời hứa', và đối chiếu câu trả lời mẫu trong aiLab với bốn phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Cách nào giúp AI viết đúng giọng bạn nhất?",
+      "loai": "bien-tap",
+      "vi_sao": "Quiz[0] hỏi lại gần nguyên câu mở đầu ('Điều gì làm câu trả lời đúng giọng bạn nhất?') với cùng đáp án '3 tin nhắn thật'; closing, summary.keyIdea và keyTakeaways[0] cũng nói lại cùng một ý ví dụ hơn tính từ.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng câu áp dụng khác, vd. chọn 3 tin nào làm mẫu khi có tin trả lời cụt và tin trả lời đầy đủ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s1.choices[1].label",
+      "quote": "Sửa thành '2-3 ngày' và xóa chữ 'toàn quốc' nếu chưa chắc",
+      "loai": "bien-tap",
+      "vi_sao": "'xóa' ở đây, 'xoá' ở các bài cùng chặng; chính tả không thống nhất.",
+      "nguon": null,
+      "de_xuat": "Dùng 'xoá' cho thống nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Nhờ viết lại theo ví dụ của bạn và dặn cách xưng hô rõ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án duy nhất ngắn nhất (54 ký tự so với 61-72); hai nhiễu dùng 'không bao giờ', 'trong mọi tình huống' dễ bị loại.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhẹ đáp án hoặc rút một nhiễu dài cho cùng dải; bỏ các từ tuyệt đối trong nhiễu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] aiLab.responses[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "Đếm tay 26 chữ, dưới giới hạn 30 chữ của phương án good; validateInteractiveBlock trả về rỗng cho flow, aiLab, scenario."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chep-20-cau-khach-hay-hoi-tu-tin-nhan-cu",
+      "noi_dung": "Bài 2600 dạy xoá tên, số điện thoại trước khi dán tin nhắn vào AI và cảnh báo tin cũ có giá hết hạn; bài này dạy dán 3 tin nhắn thật mà không nhắc cả hai."
+    }
+  ],
+  "diem_manh": "Đặt đúng trọng tâm rủi ro: con số và lời hứa AI tự thêm vào, minh hoạ bằng ba bản trả lời của aiLab cho thấy rõ khác biệt.",
+  "giong_van": "Tự nhiên, gần giọng chủ shop thật, nhưng chỉ một heading và một số ý lặp giữa câu mở đầu, quiz[0] và closing."
+}

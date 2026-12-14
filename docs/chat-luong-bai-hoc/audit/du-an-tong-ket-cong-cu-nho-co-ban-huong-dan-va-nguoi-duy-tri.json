@@ -1,0 +1,104 @@
+{
+  "slug": "du-an-tong-ket-cong-cu-nho-co-ban-huong-dan-va-nguoi-duy-tri",
+  "id": 2559,
+  "unit": "L137-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI không nhìn thấy công cụ của bạn; nó viết những gì nghe hợp lý.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối, cùng câu cuối \"nó cũng không thể tự khám phá một công cụ trong tệp của bạn\", sai với trợ lý gắn trong bảng tính/tài liệu (Copilot trong Excel, Gemini trong Sheets) vốn đọc được nội dung tệp đang mở. Đáp án vẫn đúng, nhưng lý do dạy kèm là quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: AI chỉ biết những gì bạn đưa cho nó; kể cả khi đọc được tệp, nó vẫn đoán thêm nút và luồng nghe hợp lý, nên danh sách nút thật là thứ để đối chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ba thứ nhỏ ngăn được điều đó.",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài chỉ có một heading và một paragraph; cơ chế (vì sao tri thức nằm trong đầu một người làm công cụ chết, vì sao hỏi \"có hiểu không\" không kiểm được bàn giao) chỉ được nêu rồi chuyển sang flow và list. Không có khi nào một trang là không đủ, không có callout \"Sai lầm thường gặp\" trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề và paragraph giải thích từng thành phần trả lời câu hỏi gì của người ở lại, cùng một callout sai lầm thường gặp (ghi tên người duy trì mà chưa hỏi họ, trang hướng dẫn viết bằng từ của người làm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Không cần ai cả, vì công cụ nhỏ tự chạy tốt được lâu",
+      "loai": "quiz",
+      "vi_sao": "Nhiều nhiễu gần như vô nghĩa, bị loại ngay khi đọc: cùng loại với practicePrompt.options[2] \"Tặng mật khẩu tài khoản của bạn cho cả phòng dùng chung\", openingOptions[3] và quiz[2].options[3] \"Gửi email thông báo bàn giao và coi như đã hoàn tất\". Năm câu quiz đều là câu nhớ lại ý bài, không có câu chẩn đoán một trang hướng dẫn cụ thể.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu là sai lầm thật (ghi tên người duy trì mà chưa hỏi; chọn người thay là người dùng thử) và thêm một câu đưa một trang hướng dẫn mẫu, hỏi chỗ nào thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Công cụ xong khi người khác dùng được mà không cần bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu đứng nguyên văn ở keyTakeaways[0] và closing, gần trùng subtitle; summary.formula lại lặp flow. Chuẩn mục 2 luật 3: vị trí sau phải thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thành một góc nhìn mới, ví dụ nối bàn giao với trang dự phòng của bài trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bàn giao gồm ba thứ: công cụ chạy được, hướng dẫn một trang và một cái tên người sửa khi hỏng.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Ba thứ\" ở đây khác \"Bàn giao trong ba bước\" của flow (hướng dẫn, người duy trì, một lần người mới thử), còn summary.formula có bốn thành phần. Người học gặp ba danh sách \"ba\" không khớp nhau.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một bộ thành phần ở cả whyItMatters, flow và summary.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "Bạn ghi anh Bình là người duy trì, chị Lan là người thay",
+      "loai": "bien-tap",
+      "vi_sao": "aiLab ngay trước ghi \"Người duy trì: chị Lan\", scenario lại cho chị Lan là người thay; realWorldExample dùng anh Bình là người sửa. Tên nhân vật đổi vai giữa các khối.",
+      "nguon": null,
+      "de_xuat": "Giữ một vai cho mỗi tên giữa aiLab và scenario.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vừa một mặt giấy, cho người chưa từng thấy công cụ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án là phương án ngắn duy nhất (50 ký tự so với 61–63), và hai nhiễu đầu cùng một sai lầm \"dài quá\" nên câu thành ba lựa chọn thực chất.",
+      "nguon": null,
+      "de_xuat": "Kéo một nhiễu ngắn lại hoặc thay một nhiễu \"dài\" bằng sai lầm khác (viết cho người làm công cụ, dùng thuật ngữ kỹ thuật).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Nháp của AI đọc rất trôi nhưng chưa ai chạy thử.",
+      "loai": "bien-tap",
+      "vi_sao": "Lời dặn trùng gần nguyên ý với flow bước 3 và quiz[2]; callout có thể là chỗ đặt sai lầm thường gặp nhưng chỉ nhắc lại quy trình.",
+      "nguon": null,
+      "de_xuat": "Dùng callout để nêu cách AI bịa (thêm nút \"Xuất báo cáo\") và cách đối chiếu từng nút với công cụ thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mạch thực hành gắn chặt: aiLab cho thấy AI bịa nút \"Xuất báo cáo\" khi thiếu danh sách nút thật, và scenario cho người thử kẹt đúng ở nút đó.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ đời thường hợp; nhưng thân bài quá mỏng (một heading) nên đọc như một danh sách việc hơn là một lập luận."
+}

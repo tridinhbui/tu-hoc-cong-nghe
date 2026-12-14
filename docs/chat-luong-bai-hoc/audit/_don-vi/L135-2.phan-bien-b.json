@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-trang-dep-hon-tren-ca-hai-man-hinh",
+    "where": "quiz[4].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần lõi của lời buộc là đúng: tiền đề 'đạt hết ngay lần đầu là hiếm' không có ở đâu trong sections, keyTakeaways hay summary; chỉ quiz[4] nhắc tới nó. Nhưng mức High bị thổi phồng. (1) Thân bài có dạy nguyên tắc nằm dưới câu trả lời: kiểm trên điện thoại thật, mở như khách mở, bấm thử từng mục, không tin lời AI. Explanation cũng nêu ví dụ 'chưa thử trên điện thoại thật'. (2) Các phương án nhiễu bị loại được bằng chính nội dung đã dạy: A trái với takeaway 'không bằng lời AI', B nói quá ('hoàn hảo'), D bỏ hẳn danh sách. Nên người học nắm bài vẫn chọn đúng, không ai bị chấm sai. (3) Câu 'có thể đúng' trong explanation không mâu thuẫn với 'hiếm': hiếm không có nghĩa là không thể. Đây là một lệch nhỏ giữa quiz và phần dạy (một tiền đề kinh nghiệm chưa được dạy), chứ không phải câu hỏi sai đáp án.",
+    "bang_chung": "grep 'lần đầu|hiếm|nghi ngờ|thử chưa kỹ' trong lib/lessons-data/du-an-nho-trang-dep-hon-tren-ca-hai-man-hinh.json chỉ khớp ở quiz[4] (câu hỏi, options[2], explanation), không khớp ở sections. Sections có flow 'Mở trên điện thoại thật... Đừng dùng máy tính vì nó che mất nhiều lỗi'. keyTakeaways[4] là 'Kiểm bằng điện thoại thật và bằng mắt của bạn, không bằng lời AI.'"
+  }
+]

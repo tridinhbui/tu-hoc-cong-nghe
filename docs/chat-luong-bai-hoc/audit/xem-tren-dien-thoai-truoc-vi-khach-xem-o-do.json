@@ -1,0 +1,111 @@
+{
+  "slug": "xem-tren-dien-thoai-truoc-vi-khach-xem-o-do",
+  "id": 2531,
+  "unit": "L135-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.s2.choices[1].label",
+      "quote": "Gõ: Chữ giờ mở cửa quá nhỏ, hãy tăng cỡ; ảnh đầu trang tràn khung, hãy cho vừa chiều rộng",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn \"đúng\" gộp hai chỗ sửa vào một yêu cầu, trái với chính flow của bài (\"Đưa từng câu cho AI, sửa từng chỗ\"), list sections[10] (\"Nhờ AI sửa từng chỗ\") và bài trước (\"Mỗi lần chỉ một thay đổi\"). Nhánh bad_desktop còn tả hậu quả \"AI chỉ sửa một nửa\" - đúng rủi ro của việc gộp.",
+      "nguon": null,
+      "de_xuat": "Tách thành hai lượt: nút đúng là gửi câu về ảnh trước, xem lại trên điện thoại, rồi mới gửi câu về cỡ chữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Dùng điện thoại thật nếu có; khung xem thử trên máy tính chỉ là bước đầu",
+      "loai": "su-pham",
+      "vi_sao": "\"Khung xem thử trên máy tính\" (chế độ thiết bị của trình duyệt, hoặc thu hẹp cửa sổ) không được dạy ở đâu trong thân bài; điều cần mang về xuất hiện lần đầu ở phần tóm tắt.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong sections[3] hoặc callout: thu hẹp cửa sổ / chế độ thiết bị giúp xem nhanh bố cục hẹp, nhưng không thay được ngón tay thật và ánh nắng thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Màn hình điện thoại hẹp, nên các phần nằm cạnh nhau trên máy tính bị xếp chồng lên nhau hoặc bị ép lại.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích vì sao chữ nhỏ xuất hiện: trang thiếu khai báo viewport thì điện thoại hiển thị như màn hình rộng rồi thu nhỏ cả trang - nguyên nhân phổ biến nhất của chữ bé phải phóng to hai ngón. Người học không có từ khoá để nói cho AI, trong khi bài responsive-mot-trang-cho-moi-man-hinh đã dạy đúng điều này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: nếu cả trang trông như bản máy tính thu nhỏ, nhờ AI kiểm thẻ meta viewport; còn nếu chỉ một phần lỗi thì mô tả đúng phần đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Màn hình hẹp xếp trang khác đi và làm lộ lỗi mà máy tính không cho thấy",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu cùng mở bằng \"Vì...\", riêng đáp án đúng không - lệch dạng ngữ pháp là một mẹo nhận ra; đáp án còn dài nhất. Hai nhiễu (\"điện thoại mạnh hơn máy tính\", \"không bao giờ dùng máy tính\") gần như vô nghĩa, không phải sai lầm thật.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án cùng dạng \"Vì ...\" và thay nhiễu bằng nhầm lẫn thật, ví dụ \"Vì trang web tự co lại vừa mọi màn hình nên chỉ cần kiểm chữ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10]",
+      "quote": "Bước 1 - Mở link trên điện thoại thật như khách sẽ mở.",
+      "loai": "bien-tap",
+      "vi_sao": "Quy trình bốn bước lặp ở diagram, flow sections[4], list sections[10], keyTakeaways và summary.formula; list đứng sát closing, hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nói vì sao phải mở lại sau khi sửa (một lần sửa có thể làm lệch chỗ khác).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao điện thoại phải đi trước",
+      "loai": "su-pham",
+      "vi_sao": "Hai heading, heading sau là nhãn \"Tập làm: ...\"; trực giác đi thử cửa hàng nằm trong feynman bị gập. Bài không có con số cụ thể nào cho người học tự kiểm (cỡ chữ thân bài, kích thước vùng bấm).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho ba lỗi hay gặp và một mốc đo được (vùng bấm cỡ đầu ngón tay, khoảng 1 cm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "phóng to trình duyệt máy tính làm ngược lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Mơ hồ: nếu \"phóng to\" là phóng to cửa sổ thì đúng là làm trang rộng hơn; nhưng nếu là zoom (Ctrl +) thì chiều rộng tính theo CSS giảm, trang thường chuyển sang bố cục hẹp - gần với điện thoại chứ không ngược lại.",
+      "nguon": null,
+      "de_xuat": "Viết rõ \"Mở rộng cửa sổ trình duyệt hết cỡ\" ở openingOptions[2] và lời giải.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "lib/lessons-data/xem-tren-dien-thoai-truoc-vi-khach-xem-o-do.json",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; đã kiểm JSON hợp lệ và đo độ dài phương án."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "sua-mot-cho-khong-lam-hong-cho-khac",
+      "noi_dung": "Bài kia dạy \"Mỗi lần chỉ một thay đổi\"; scenario bài này chấm \"đúng\" một yêu cầu gộp hai chỗ sửa."
+    }
+  ],
+  "diem_manh": "Ba lỗi cụ thể (chữ nhỏ, nút sát, ảnh tràn) được biến thành câu mô tả mẫu để gửi AI, và quiz hỏi đúng việc viết câu mô tả đó.",
+  "giong_van": "Giọng gần gũi, câu ngắn rõ chủ ngữ; nhưng thiếu cơ chế và lặp quy trình qua nhiều trường nên đọc như hướng dẫn thao tác."
+}

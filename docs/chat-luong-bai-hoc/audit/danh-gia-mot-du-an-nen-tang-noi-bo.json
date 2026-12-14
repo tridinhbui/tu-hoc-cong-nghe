@@ -1,0 +1,141 @@
+{
+  "slug": "danh-gia-mot-du-an-nen-tang-noi-bo",
+  "id": 1038,
+  "unit": "L042-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì càng xa thì càng ít chắc chắn rằng nó còn đúng",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất ở cả 5/5 câu quiz (49/72/78/70; 18 so với 58–69; 51 so với 68–73; 53 so với 72–82; 50 so với 55–72) và ở practicePrompt (9 so với 60–66). Chọn phương án ngắn nhất được 100% mà không cần hiểu bài — thổi phồng avg_quiz_score.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu ngắn hơn hoặc đáp án đủ ý hơn để vị trí độ dài rải đều (AGENTS.md luật 2, 6).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Yêu cầu một đội khác ước lượng lại toàn bộ dự án từ đầu",
+      "loai": "quiz",
+      "vi_sao": "Ước lượng độc lập bởi người không có lợi ích là cách chữa thiên lệch được bảo vệ được, thậm chí tốt hơn nhân đôi thô; lời giải không nói vì sao nó sai và khẳng định 'Nhân đôi ... bắt được phần lớn trường hợp' không có căn cứ.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật (vd. 'Giữ ước lượng nhưng cộng 10% dự phòng'), hoặc giải thích vì sao ước lượng lại từ đầu không khả thi ở đây.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].variables[2].description",
+      "quote": "Quý thứ tám thường chỉ còn đóng góp một nửa.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tên 'vì sao phải chiết khấu' nhưng không có công thức PV nào (S/(1+r)^t) và không một phép tính có chiết khấu; con số 'một nửa ở quý tám' (≈8,3%/quý, ≈41%/năm) được đưa như mặc định mà không giải thích. Cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm công thức PV và một ví dụ tính với 6 tháng công/1 tháng mỗi quý ở hai mức chiết khấu để thấy hiệu số mỏng thành âm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Chiết khấu ở đây là về xác suất giả định còn đúng, không phải về tiền",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: chiết khấu còn phản ánh chi phí cơ hội — công sức tiết kiệm sớm dùng được cho việc khác ngay; bỏ yếu tố thời gian khiến người học nghĩ chân trời chắc chắn thì không cần chiết khấu.",
+      "nguon": null,
+      "de_xuat": "Nói chiết khấu gộp hai thứ: rủi ro giả định sai và giá trị của công sức có sớm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[3]",
+      "quote": "Chân trời: không tính quá tám quý, vì xa hơn thế thì mọi giả định đều vô nghĩa",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc kinh nghiệm được dạy như luật tuyệt đối ('luôn nhân đôi', 'mọi giả định đều vô nghĩa'), không nêu điều kiện; hạ tầng ổn định nhiều năm là phản ví dụ.",
+      "nguon": null,
+      "de_xuat": "Viết thành mặc định có điều kiện: 'thường dừng ở tám quý trừ khi ...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Chưa chiết khấu thì hiệu số là bao nhiêu?",
+      "loai": "su-pham",
+      "vi_sao": "Mọi câu tính trong bài (mở đầu, quiz[1], practicePrompt) đều bỏ qua chiết khấu — kỹ năng chính của bài không được luyện lần nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu hỏi/bài tập tính PV có chiết khấu và so với số chưa chiết khấu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].steps[2].detail",
+      "quote": "nếu không bạn so chi phí một lần với lợi ích vĩnh viễn",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu xuất hiện ở callout, aiLab, flow, keyTakeaways[2], summary.commonMistake; flow cuối bài lặp lại gần nguyên list sections[3] và callout, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại flow thành một ví dụ có số chạy qua năm bước thay vì nhắc lại quy tắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "thường tốn khoảng một phần năm công sức dựng nó mỗi năm",
+      "loai": "nguon",
+      "vi_sao": "Con số 20%/năm được nêu như chuẩn, không nguồn, không nói là ước lượng.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ đây là quy tắc ngón tay cái, hoặc dẫn nguồn.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[0].explanation",
+      "quote": "The discounting here is not about inflation but about probability.",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Việt nói 'không phải về tiền', bản EN nói 'not about inflation' — hai khẳng định khác nhau.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ hai bản.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "8−6=2; nhiễu 14 (8+6), 8, −6 đúng phép tính ghi kèm."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "2−0,5=1,5 tháng/quý; 10/1,5≈6,7 quý 'gần bảy quý'; 10/2=5 quý."
+    },
+    {
+      "where": "realWorldExample",
+      "ket_qua": "khop",
+      "ghi_chu": "4 nhóm × 2 tuần ≈ 2 tháng/quý, 8 tháng công → hoàn vốn 4 quý."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "thường tốn khoảng một phần năm công sức dựng nó mỗi năm — có nguồn nào cho chi phí duy trì nền tảng nội bộ ~20%/năm?",
+    "Quý thứ tám thường chỉ còn đóng góp một nửa. — mức chiết khấu ~41%/năm này dựa trên đâu?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab soát lỗi bám đúng ba cách bẻ cong phép tính mà bài dạy, và câu quiz tính hiệu số có nhiễu mang đúng phép tính sai.",
+  "giong_van": "Tiếng Việt tự nhiên, câu gọn; nhưng cùng vài câu khẩu hiệu ('so chi phí một lần với lợi ích vĩnh viễn', 'nhân đôi') lặp ở năm sáu chỗ."
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "khi-nao-khong-nen-dung-chuoi-khoi",
+  "id": 346,
+  "unit": "L031-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 60,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].concepts[0].def",
+      "quote": "Một nhật ký chỉ ghi thêm cộng chữ ký số trên cơ sở dữ liệu thường đã cho tính chất này, mà không cần đồng thuận.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chữ ký số do chính bên vận hành giữ khoá không chống được việc bên vận hành viết lại lịch sử rồi ký lại. Tính chất chống sửa trước chính bên vận hành chỉ có khi nhật ký được nối băm (hash chain/Merkle) VÀ đối tác giữ lại các điểm mốc đã ký (biên nhận, mã băm đầu chuỗi) hoặc mốc được công bố ra ngoài. Bài dạy giải pháp thay thế này ở bốn chỗ (conceptTable, scenario re-hon, feynman, application) mà không nêu điều kiện đó, nên người học có thể dựng đúng thứ bài gợi ý mà đối tác vẫn không kiểm chứng được gì trước công ty.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: nhật ký nối băm, đối tác lưu lại mã băm đầu chuỗi đã ký sau mỗi lần đọc (hoặc mốc được công bố), nên công ty viết lại lịch sử là lộ ngay. Sửa cùng ý ở scenario node re-hon và hàng đầu feynman.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba câu kia đều là câu hỏi triển khai, và chỉ đáng hỏi sau khi câu đầu đã có lời đáp.",
+      "loai": "quiz",
+      "vi_sao": "Các phương án quiz bị balanceLessonQuizzes đảo; đáp án đúng hiện ở vị trí thứ ba (correct: 2), còn phương án ở vị trí đầu là \"Đội mình đã có ai viết được hợp đồng thông minh thành thạo chưa\". Vì các phương án ở đây đều là câu hỏi, \"câu đầu\" đọc thành phương án đầu tiên, tức một nhiễu.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"chỉ đáng hỏi sau khi đã biết có bên nào mọi bên cùng tin hay không\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Thấp hơn nhiều bậc, vì mỗi giao dịch phải qua một vòng đồng thuận",
+      "loai": "thoi-diem",
+      "vi_sao": "Đúng với Bitcoin và Ethereum lớp 1 (khoảng chục giao dịch mỗi giây), nhưng câu hỏi và explanation mở đầu khái quát cho mọi chuỗi công khai. Có chuỗi công khai và lớp 2 công bố thông lượng hàng nghìn; \"nhiều bậc\" khi đó không còn đúng. Bài không nói giới hạn của khái quát này.",
+      "nguon": null,
+      "de_xuat": "Nêu chuỗi cụ thể (\"như Bitcoin hay Ethereum lớp 1\") hoặc nói rõ đây là chi phí của đồng thuận phân tán dù con số tuyệt đối khác nhau theo chuỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Chậm là do đồng thuận, không phải do phần cứng chưa đủ mạnh.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không nói vì sao đồng thuận làm chậm (mọi nút phải nhận, chạy lại và thống nhất thứ tự từng khối qua mạng, nên thông lượng bị giới hạn bởi nút chậm nhất và độ trễ mạng chứ không bởi một máy). Ba cái giá được khẳng định trong một đoạn, rồi chuyển ngay sang bảng.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối giải thích từng bước một giao dịch đi qua đồng thuận, rồi mới tới bảng ba bài toán bị gán nhầm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba cái giá không giảm theo thời gian",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; phần bảng, callout chuỗi riêng tư và tình huống không có heading dẫn, nên đọc riêng các heading không ra được dàn ý lập luận (chuẩn mục 2, luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước conceptTable (vd. \"Ba nhu cầu hay bị gán cho chuỗi khối đều có lời giải rẻ hơn\") và trước callout (\"Chuỗi riêng tư tự xoá đi lý do tồn tại của nó\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.chuoi-rieng.text",
+      "quote": "đúng thứ mà đồng thuận sinh ra để không cần",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn callout sections[4] (\"đúng thứ mà đồng thuận sinh ra để không cần\", \"bạn đã trả toàn bộ cái giá mà không mua được gì\"), rồi lặp tiếp ở quiz[2].explanation và keyTakeaways[3]. Tương tự \"Nhật ký chỉ ghi thêm cộng chữ ký số\" xuất hiện bốn lần và \"nhanh hơn hàng trăm lần\" ba lần.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở callout; trong tình huống và lời giải quiz viết lại để thêm góc nhìn (vd. hệ quả vận hành cụ thể) thay vì chép câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram",
+      "quote": "Không → cần sổ chung không ai sửa?",
+      "loai": "su-pham",
+      "vi_sao": "Sơ đồ là cây quyết định hai nhánh nhưng được vẽ thành chuỗi tuyến tính có mũi tên, nên nhánh \"Có → dùng cơ sở dữ liệu thường\" trông như dẫn sang bước \"Không → ...\".",
+      "nguon": null,
+      "de_xuat": "Dùng nhãn tuần tự không mâu thuẫn mũi tên, hoặc diễn đạt thành các bước lọc: \"Có bên ai cũng tin? Có thì dừng\" → \"Cần sổ chung không ai sửa? Không thì dừng\" → \"Mới cân nhắc chuỗi khối\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Đúng bài học của Chặng 3: đừng nhầm dự phòng với năng lực xử lý.",
+      "loai": "su-pham",
+      "vi_sao": "Lời giải tựa vào một bài học ở Chặng 3 mà bài này không nhắc lại nội dung; người học không nhớ Chặng 3 không có gì để nối. Không xác minh được bài cụ thể nói đúng câu đó.",
+      "nguon": null,
+      "de_xuat": "Nói luôn ý trong một mệnh đề: mười bản sao cùng làm một việc cho mười lần chắc chắn, không cho mười lần tốc độ.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "thông lượng của nó tính bằng chục giao dịch mỗi giây, trong khi một máy chủ đơn xử lý hàng nghìn — đúng với Bitcoin/Ethereum lớp 1; cần tra con số hiện hành của các chuỗi công khai và lớp 2 năm 2026 trước khi khái quát cho \"chuỗi khối công khai\"",
+    "Mọi hệ quản trị hiện đại đều làm được, nhanh hơn hàng trăm lần — con số \"hàng trăm lần\" là ước lượng, cần nguồn hoặc ghi rõ là minh hoạ"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu hỏi lọc \"có bên nào ai cũng tin không\" được dạy nhất quán và tình huống giám đốc chuỗi cửa hàng cho người học tự tới đúng giải pháp rẻ hơn thay vì chỉ nghe kết luận.",
+  "giong_van": "Câu ngắn, giọng thẳng như đồng nghiệp nói chuyện, nhưng cùng vài câu then chốt bị chép lại ở bốn năm trường khiến bài nghe lặp."
+}

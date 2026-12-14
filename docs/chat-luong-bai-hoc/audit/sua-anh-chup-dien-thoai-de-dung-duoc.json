@@ -1,0 +1,120 @@
+{
+  "slug": "sua-anh-chup-dien-thoai-de-dung-duoc",
+  "id": 2321,
+  "unit": "L114-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].segments[4].text",
+      "quote": "Đã thay nền sàn kho bằng nền trắng.",
+      "loai": "dap-an",
+      "vi_sao": "Đề aiLab nói 'Bạn nhờ AI làm sáng ảnh hộp trà' — chỉ một việc. Thay nền là thay đổi không được yêu cầu, đúng loại lỗi mà chính bài dạy phải bắt (segment 'bông sen' bị đánh lỗi với lý do 'Bạn không yêu cầu thêm vật'). Người học áp đúng tiêu chí của bài sẽ đánh dấu câu này và bị chấm sai. Câu 'Đã xoay ảnh thẳng lại khoảng vài độ.' cũng không được yêu cầu.",
+      "nguon": null,
+      "de_xuat": "Sửa đề thành 'Bạn nhờ AI làm sáng, chỉnh thẳng và thay nền trắng cho ảnh hộp trà...', hoặc đánh dấu cả hai câu này là lỗi 'làm việc không được giao'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Nền ảnh đổi từ sàn kho sang nền trắng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'dấu hiệu AI đã vẽ thêm vào ảnh sản phẩm' không nói người dùng đã yêu cầu những gì; thay nền trắng chính là AI vẽ nội dung mới vào ảnh. Chỉ lời giải mới bổ sung 'là những việc bạn yêu cầu', nên phương án nhiễu này cũng bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Đưa bối cảnh vào câu hỏi: 'Bạn đã yêu cầu làm sáng, cắt khung và đổi nền trắng. Dấu hiệu nào cho thấy AI đã tự vẽ thêm điều bạn không yêu cầu?'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Công cụ sửa ảnh bằng AI không chỉ làm sáng, nó còn vẽ lại phần nó đoán.",
+      "loai": "ky-thuat",
+      "vi_sao": "Gộp hai loại công cụ khác hẳn nhau: chỉnh sáng/màu/xoay bằng thuật toán (tự động hoặc thanh trượt) không vẽ lại nội dung, còn sửa ảnh bằng mô hình sinh ảnh (gõ yêu cầu, xoá vật, mở rộng nền) có thể vẽ lại cả sản phẩm. Bài không nói loại nào an toàn cho việc nào, nên bỏ qua lời khuyên thực tế nhất: chỉ cần làm sáng thì dùng chỉnh sáng thường, khỏi rủi ro đổi chữ và màu.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn phân biệt 'chỉnh' và 'vẽ lại', kèm quy tắc: việc chỉ đụng ánh sáng, góc, khung thì dùng công cụ chỉnh thường; chỉ dùng sửa bằng mô hình sinh ảnh cho nền, và luôn soi sản phẩm sau đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Đặt ảnh sau cạnh ảnh gốc và so từng chi tiết",
+      "loai": "ky-thuat",
+      "vi_sao": "Ảnh gốc chụp dưới đèn vàng hay trong kho tối đã sai màu sẵn, nên so với ảnh gốc không kiểm được màu; flow sections[4].steps[3] và scenario đều so với hàng thật. Đáp án 'đáng tin nhất' bỏ mất phần quan trọng nhất cho màu sắc.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành 'Đặt ảnh sau cạnh ảnh gốc và hàng thật, so từng chi tiết' và giữ độ dài trong dải ±20%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Công cụ không báo cáo trung thực những thay đổi nó tự thêm.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với tiền đề aiLab sections[8], nơi AI liệt kê đầy đủ cả việc đổi màu, bịa chữ và thêm bông sen. Công cụ sửa ảnh thật thường không có bản ghi như vậy; luyện người học đọc báo cáo của AI đi ngược bài học chính là so ảnh.",
+      "nguon": null,
+      "de_xuat": "Đổi aiLab thành soát một bảng ghi những gì người học quan sát được khi đặt hai ảnh cạnh nhau, hoặc nói rõ đây là lời AI tự kể và có thể thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "\"type\": \"flow\"",
+      "loai": "bien-tap",
+      "vi_sao": "flow → list → comparison liền nhau không có paragraph nối; cả bài một heading duy nhất. list sections[5] lặp gần nguyên các bước của flow.",
+      "nguon": null,
+      "de_xuat": "Tách thành 2–3 heading lập luận (vd. 'AI không chỉ chỉnh, nó đoán' → 'Mỗi lượt một việc để biết lượt nào làm hỏng' → 'Ba thứ khách so đầu tiên'), bỏ list trùng hoặc thay bằng paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Một việc mỗi lượt, giữ ràng buộc, so với bản gốc.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại summary.formula ('Một việc mỗi lượt + ràng buộc giữ màu, logo, chữ + so với ảnh gốc.') và keyTakeaways; whyItMatters và lead kể cùng tình huống ảnh tối. Lặp ý giữa các trường.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới, vd. vì sao một ảnh sản phẩm là một lời hứa với khách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Số lượt sửa, vì sửa quá ba lượt ảnh sẽ bị hỏng",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số ba là nhiễu bịa, nhưng ý 'sửa nhiều lượt bằng mô hình sinh ảnh thì ảnh trôi dần' có phần đúng: mỗi lượt vẽ lại có thể làm mất thêm chi tiết. Bài lại khuyên 'mỗi lượt một việc' mà không nhắc rủi ro này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: luôn sửa từ bản đã lưu tốt nhất hoặc từ ảnh gốc, đừng chồng nhiều lượt vẽ lại lên nhau.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi. Đã kiểm JSON hợp lệ (python3 -m json.tool) và duyệt đồ thị scenario: mọi nút tới được, không có nút cụt thiếu ending."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Màu, logo và chữ trên bao bì là ba thứ dễ bị AI đổi nhất — đúng với công cụ sửa bằng mô hình sinh ảnh hiện hành (2026-11)?",
+    "Công cụ không báo cáo trung thực những thay đổi nó tự thêm — các trình sửa ảnh trò chuyện hiện nay có mô tả thay đổi đã làm không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đặt đúng rủi ro thật của sửa ảnh sản phẩm (đổi màu, bịa chữ) vào hai tình huống bán hàng cụ thể, và dạy thói quen giao việc kèm ràng buộc.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên; mạch chỉ có một heading, nhiều khối liệt kê liền nhau và các trường tóm tắt lặp lại cùng một công thức."
+}

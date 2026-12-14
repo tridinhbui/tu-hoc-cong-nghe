@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "chon-cau-truc-va-thuat-toan-theo-bai-toan",
+    "where": "quiz[1].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đề chỉ đặt hai yêu cầu: tra theo khoá và duyệt theo thứ tự khoá, không nhắc chèn/xoá. Với đúng hai yêu cầu đó mảng đã sắp xếp đáp ứng đủ: tìm nhị phân O(log n) (bằng cây cân bằng) và duyệt có thứ tự O(n), lại tốn ít bộ nhớ và có tính cục bộ tốt hơn. Lời giải tự thừa nhận 'Mảng đã sắp xếp là lựa chọn tốt nếu dữ liệu ít thay đổi' rồi loại nó bằng điều kiện 'chèn thường xuyên' mà đề không có. Vậy phương án nhiễu không mang một sai lầm nào, vi phạm quy tắc 3. Hạ xuống Medium vì bảng khái niệm của bài ghi thẳng 'Tra theo khoá + duyệt có thứ tự -> Cây tìm kiếm cân bằng', nên người học thuộc bài vẫn chọn được đáp án đã định; lỗi nằm ở đề thiếu điều kiện chứ không ở đáp án được chấm. Sửa: thêm 'dữ liệu được chèn liên tục' vào đề.",
+    "bang_chung": "https://en.wikipedia.org/wiki/Sorted_array - 'found using a binary search, in O(log n)'; cùng trang: chèn/xoá mảng đã sắp xếp O(n), cây tự cân bằng O(log n). Lời giải của chính câu hỏi: 'Mảng đã sắp xếp là lựa chọn tốt nếu dữ liệu ít thay đổi'."
+  },
+  {
+    "slug": "chon-cau-truc-va-thuat-toan-theo-bai-toan",
+    "where": "quiz[4].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là JavaScript không có sẵn đống/hàng đợi ưu tiên, nhưng phương án này trả lời một câu hỏi khác: vì sao cần biết CÁCH CÀI một cấu trúc, chứ không phải vì sao cần biết nó TỒN TẠI. Tiền đề của đề là 'dù bạn chỉ dùng hai'. Cài lại một cấu trúc là đang dùng nó, nên phương án mâu thuẫn với tiền đề; trong thực tế người ta cũng thường lấy một thư viện có sẵn thay vì tự cài. Lý do của bài ('bạn không chọn được thứ mình không biết là có tồn tại') có trong cả phần dạy lẫn lời giải, và là phương án duy nhất khớp tiền đề. Đây là một lý do phụ nghe hợp lý, không phải đáp án đúng thứ hai. Có thể chỉnh nhẹ cho rõ, nhưng người hiểu bài không bị chấm sai.",
+    "bang_chung": "Bài: 'Vì bạn không chọn được thứ mình không biết là có tồn tại.' Bài tập JavaScript của bài giải bằng Map + mảng làm hàng đợi, không cần cài đống."
+  }
+]

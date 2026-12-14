@@ -1,0 +1,100 @@
+{
+  "slug": "giao-luong-cho-dong-nghiep-ban-ghi-mot-trang",
+  "id": 2478,
+  "unit": "L129-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "mục đích, lịch chạy, dữ liệu vào ra, ai bị ảnh hưởng, cách tắt, người liên hệ",
+      "loai": "su-pham",
+      "vi_sao": "Bài không thống nhất cái gì đứng đầu bản ghi: paragraph xếp 'cách tắt' thứ năm, câu mở đầu và quiz[0] nói 'làm gì, khi nào, ai' là trước hết, còn quiz[1] keyed 'Dòng đầu bản ghi' cho cách tắt. Chỉ comparison.left gộp hai ý (\"Dòng đầu nói luồng làm gì và cách tắt\"). Người học đọc paragraph sẽ chọn sai quiz[1].",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong paragraph: dòng đầu là một câu mục đích kèm cách tắt khẩn cấp (vì đó là thứ người hoảng cần trước), các mục còn lại theo sau; xếp lại thứ tự liệt kê cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Luồng này làm gì, khi nào chạy, và ai bị ảnh hưởng nếu nó ngừng",
+      "loai": "quiz",
+      "vi_sao": "Gần trùng nguyên văn đáp án câu mở đầu (\"Luồng làm gì, khi nào chạy, và ai bị ảnh hưởng nếu nó ngừng\"), cùng nhiễu người tạo/ngày tạo và số lần chạy; câu quiz không kiểm thêm gì.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0] thành câu đọc một bản ghi mẫu và hỏi mục nào còn thiếu (ví dụ có mục đích, lịch chạy nhưng không có cách tắt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba câu đầu giúp người tiếp quản hiểu ngay",
+      "loai": "bien-tap",
+      "vi_sao": "\"Ba câu đầu\" ý chỉ ba câu hỏi trong đáp án, nhưng đọc dễ thành 'ba phương án đầu' — mà sau khi balanceLessonQuizzes đảo thứ tự, ba phương án đầu gồm hai nhiễu. Không hẳn là gọi phương án theo vị trí, nhưng gây hiểu sai cùng kiểu.",
+      "nguon": null,
+      "de_xuat": "Viết \"Ba điều làm gì, khi nào, ai bị ảnh hưởng giúp người tiếp quản...\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một trang, sáu mục",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn và là heading duy nhất của bài; sáu mục chỉ được liệt kê, không mục nào được giải thích vì sao cần (ví dụ vì sao 'ai bị ảnh hưởng' quyết định mức gấp, vì sao cách tắt phải là các bước đánh số). Cơ chế bị nêu chứ không giải thích (T2 mức 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề và một paragraph ngắn cho hai mục quan trọng nhất: cách tắt (người đọc lúc đang hoảng) và người liên hệ/kết nối (thứ hỏng thật sự sau vài tháng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thêm vào một mục ngắn: ba lỗi hay gặp và cách xử lý.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài gọi là 'sáu mục' (heading, closing, summary.formula) nhưng paragraph và application yêu cầu bảy mục; con số không nhất quán.",
+      "nguon": null,
+      "de_xuat": "Hoặc gọi là bảy mục, hoặc nói rõ 'sáu mục bắt buộc và một mục nên có'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].parts[2].options[0].feedback",
+      "quote": "Đưa thông tin nhạy cảm vào ô chat là gửi nó ra ngoài công ty",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá khái quát: công cụ AI doanh nghiệp được công ty duyệt có thể không gửi dữ liệu ra ngoài theo nghĩa đó. Kết luận (không dán mật khẩu) vẫn đúng; callout sections[6] đã nói đúng hơn ('Nếu công ty chưa duyệt công cụ AI đang dùng, hỏi CNTT').",
+      "nguon": null,
+      "de_xuat": "Viết \"…là gửi nó tới một dịch vụ bên ngoài nếu công cụ chưa được công ty duyệt, và mật khẩu thì không bao giờ cần cho việc rà soát\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Luồng dùng những biểu tượng màu gì trên màn hình",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (AGENTS.md luật 3), cùng loại với \"Trong đầu người dựng, vì chỉ người đó cần tắt\" (quiz[1]); câu hỏi bớt một phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: chụp màn hình từng bước thay cho bản ghi, ghi danh sách bước theo sơ đồ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab dạy đúng mẹo nhờ AI đóng vai người mới và chỉ hỏi, không tự trả lời, kèm phản hồi cho thấy AI bịa giờ chạy khi được nhờ 'sửa cho hoàn chỉnh'.",
+  "giong_van": "Câu ngắn, ẩn dụ tờ hướng dẫn căn nhà dễ hiểu, nhưng bài chủ yếu liệt kê sáu mục với một heading nhãn."
+}

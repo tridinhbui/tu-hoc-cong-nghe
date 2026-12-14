@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "tai-tep-len-va-noi-dung-khong-tin-cay",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về hình dạng lỗi: câu hỏi 'Vì sao nên phục vụ tệp tải lên từ một tên miền riêng?' không giới hạn ở lý do bảo mật, mà chính lời giải lại thừa nhận giảm tải và bộ nhớ đệm là lợi ích có thật. Người chọn options[1] hoặc options[2] bị chấm sai rồi đọc một lời giải xác nhận điều họ vừa chọn. Phương án đúng (cookie phiên) đúng về mặt kỹ thuật, và cũng khớp ý của OWASP là tách nơi phục vụ tệp vì lý do an ninh, nên key không sai. Hạ xuống Medium: đây là practicePrompt có tính hình thành, không nuôi avg_quiz_score, và bối cảnh bài là bảo mật nên đa số người học vẫn đọc ra ý định. Cách sửa rẻ: thêm 'về mặt bảo mật' vào câu hỏi, hoặc bỏ câu thừa nhận trong lời giải bằng cách viết nhiễu thành ngộ nhận thật.",
+    "bang_chung": "lessons-data/tai-tep-len-va-noi-dung-khong-tin-cay.json practicePrompt.explanation: 'Giảm tải và bộ nhớ đệm là lợi ích phụ có thật'. OWASP https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html: 'Store the files on a different server.'"
+  },
+  {
+    "slug": "phu-thuoc-co-lo-hong",
+    "where": "quiz[4].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng là chỉ quét ở mỗi thay đổi thì bỏ sót lỗ hổng mới công bố cho một gói mà repo không chạm tới. Công cụ chuẩn có báo động theo advisory, không cần commit: Dependabot báo khi có lỗ hổng mới được thêm vào cơ sở dữ liệu advisory. Chính bài cũng dạy 'đồng hồ bắt đầu chạy khi công bố', và scenario mở đầu bằng 'kênh thông báo bảo mật báo...' chứ không phải bằng một lần CI chạy. Vì vậy câu 'tốt nhất' gắn với 'mỗi thay đổi' mâu thuẫn với trọng tâm của chính bài. Lời giải chỉ biện hộ bằng tiêu chí 'tự động, không phụ thuộc trí nhớ', mà nhiễu 'quét các gói đang chạy trên máy chủ thật' cũng đạt tiêu chí đó, nên nhiễu này không mang một ngộ nhận rõ ràng (vi phạm rule 3). Tôi không lên High: CI vẫn là câu trả lời phổ biến và bảo vệ được nhất trong bốn phương án, vì nó chặn trước khi phát hành, còn quét production là phát hiện sau khi đã phát hành. Nên lỗi nằm ở chỗ câu hỏi dạy một hình mẫu thiếu, chứ không phải key sai hẳn.",
+    "bang_chung": "https://docs.github.com/en/code-security/dependabot/dependabot-alerts/about-dependabot-alerts: 'A new vulnerability is added to the GitHub Advisory Database'. Bài, sections[5].start: 'kênh thông báo bảo mật báo rằng một thư viện xử lý ảnh... có lỗ hổng'"
+  },
+  {
+    "slug": "chong-lam-dung",
+    "where": "quiz[3].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi vì sao phải GIỚI HẠN CHẶT tính năng gửi thư. Phương án đúng nêu nguyên nhân gốc, và nó trùng gần nguyên văn với sections[2]: 'tính năng gửi thư hoặc mời bạn bè thành công cụ gửi thư rác'. options[3] ('người nhận có thể báo cáo nội dung thư là vi phạm') đúng là một mắt xích trong nút 'ngap', nhưng nó là hệ quả của việc bị lạm dụng chứ không phải lý do để giới hạn tốc độ: một thư hợp lệ đơn lẻ cũng có thể bị báo cáo, và giới hạn tốc độ không chặn được việc đó. options[2] gắn việc khoá tài khoản với 'nếu gửi nhiều', tức là khối lượng. Thực tế nhà cung cấp dịch vụ thư phạt theo tỷ lệ khiếu nại hoặc thư bị trả về, không theo khối lượng, nên đây là một ngộ nhận hợp lệ để làm nhiễu. Người hiểu bài chọn được nguyên nhân gốc mà không phải cãi. Nhược điểm nhỏ: lời giải nói về uy tín tên miền, nghe gần nhiễu hơn là gần phương án đúng. Nên Low, không phải High.",
+    "bang_chung": "lessons-data/chong-lam-dung.json sections[2].items[1]: 'tính năng gửi thư hoặc mời bạn bè thành công cụ gửi thư rác'"
+  },
+  {
+    "slug": "chong-lam-dung",
+    "where": "quiz[4].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài nêu đích danh một câu hỏi lúc thiết kế, và đó là phương án được key: sections[4] viết 'bằng một câu hỏi lúc thiết kế: nếu thứ này bị gọi mười nghìn lần thì chuyện gì xảy ra'. Câu 'có gọi dịch vụ ngoài không' chỉ là bộ lọc phạm vi. Trong application nó dùng để chọn tính năng nào cần hỏi, rồi câu được hỏi vẫn là câu mười nghìn lần. Bản thân việc gọi ra ngoài không phải nguy cơ, vì gọi ít thì không có lạm dụng. Nó cũng bỏ sót dạng thứ nhất mà sections[2] liệt kê (dò tài khoản), vốn không cần gọi dịch vụ ngoài. Nhiễu này có phần thật nên đáng ghi nhận, nhưng không ngang hàng với phương án đúng.",
+    "bang_chung": "lessons-data/chong-lam-dung.json sections[4]: 'bằng một câu hỏi lúc thiết kế: nếu thứ này bị gọi mười nghìn lần'; sections[2].items[0]: 'Dò thông tin: chức năng đăng ký hoặc quên mật khẩu'"
+  }
+]

@@ -1,0 +1,105 @@
+{
+ "slug": "ba-cach-chuyen-thong-tin-cong-ty-ra-ngoai-qua-cong-cu-ai",
+ "id": 2681,
+ "unit": "L150-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 57.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[9].nodes.good.text",
+   "quote": "không có tên khách hay giá nào rời khỏi công ty",
+   "loai": "ky-thuat",
+   "vi_sao": "Nhánh tốt chỉ thay tên khách bằng \"Bên B\" rồi dán bốn điều khoản; s2 nói bản tóm tắt có số tiền phạt và bad_check nói AI ghi lệch một chữ số so với hợp đồng - tức số tiền đã nằm trong phần dán. Kết thúc khẳng định không có giá nào rời công ty là sai ngay trong chính scenario, và dạy người học rằng che tên là đủ để không có gì nhạy cảm đi ra.",
+   "nguon": null,
+   "de_xuat": "Sửa kết thúc thành \"chỉ bốn điều khoản đã thay tên rời công ty, không phải cả 20 trang\" hoặc thêm bước thay số tiền bằng ký hiệu trong nhánh s1.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].question",
+   "quote": "Tôi dùng tài khoản cá nhân thay vì tài khoản công ty thì có sao không?",
+   "loai": "quiz",
+   "vi_sao": "Khái niệm tài khoản cá nhân và tài khoản công ty (công ty đặt cài đặt và điều khoản riêng) không có trong thân bài - chỉ xuất hiện ở keyTakeaways[4] và lời giải quiz. Câu hỏi chấm một ý bài chưa dạy.",
+   "nguon": null,
+   "de_xuat": "Thêm một đoạn trong thân bài (gần callout sections[8]) nói đổi tài khoản không đổi đường đi nhưng làm mất phần cài đặt/điều khoản của công ty.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Chỉ phần chữ đó đi ra, nên bạn kiểm soát được bằng cách chọn đoạn nào và che tên hay số nào trước khi dán.",
+   "loai": "ky-thuat",
+   "vi_sao": "Quá đơn giản hoá không báo trước: chép một vùng Excel có hàng/cột bị ẩn thủ công thì phần ẩn vẫn được chép (phải chọn \"chỉ ô hiển thị\"); chính kiểu \"cột ẩn\" mà bài dùng để phân biệt đường tải lên lại đi theo được đường dán.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: dán từ bảng tính có thể mang theo hàng/cột ẩn, nên dán vào tệp trắng xem trước khi gửi.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].items[3]",
+   "quote": "Bước 4 - Cấp quyền kết nối hẹp và thu lại khi không còn dùng.",
+   "loai": "su-pham",
+   "vi_sao": "Đường kết nối là đường khó thấy nhất nhưng bài không nói \"quyền hẹp\" trông thế nào (chỉ một thư mục thay vì cả ổ đĩa, chỉ đọc) hay thu lại ở đâu (trang ứng dụng đã cấp quyền của tài khoản). Cơ chế được nêu, không được giải thích.",
+   "nguon": null,
+   "de_xuat": "Thêm một đoạn cho đường kết nối: màn hình xin quyền liệt kê phạm vi, và nơi xem/thu hồi ứng dụng đã cấp quyền.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[1]",
+   "quote": "Đính kèm cả tệp Excel vào ô chat để AI đọc",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất ở quiz[0] (42 ký tự so với 47-56), quiz[2], openingOptions và practicePrompt - 4/7 câu; loại phương án ngắn nhất là mẹo ăn điểm.",
+   "nguon": null,
+   "de_xuat": "Kéo dài một phương án nhiễu bằng sai lầm thật của nó ở mỗi câu, không cắt đáp án.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[0]",
+   "quote": "Danh sách tất cả công cụ AI trên thị trường xếp theo thứ tự chữ cái",
+   "loai": "quiz",
+   "vi_sao": "Phương án nhiễu kiểu này (danh sách theo chữ cái, bảng giá gói, đổi tên tệp cho khó đoán) không phải sai lầm người học thật sự mắc, nên quiz[4] và quiz[2] gần như chỉ còn hai lựa chọn.",
+   "nguon": null,
+   "de_xuat": "Thay bằng nhầm lẫn thật, vd. sơ đồ chỉ vẽ đường dán và tải lên, bỏ đường kết nối.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Đường một: dán",
+   "loai": "su-pham",
+   "vi_sao": "Heading là nhãn (\"Đường một: dán\", \"Đường hai và ba: tải lên, kết nối\"), không thành mạch lập luận; feynman (trực giác duy nhất) nằm trong mục gập; list sections[10] và closing liền nhau không có đoạn nối.",
+   "nguon": null,
+   "de_xuat": "Viết heading thành mệnh đề (vd. \"Dán: bạn thấy rõ thứ đi ra, nên dễ chủ quan\") và đưa phép so sánh điện thoại/phong bì/chìa khoá vào paragraph.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "cam-tat-ca-hay-cho-tat-ca-vi-sao-ca-hai-deu-that-bai",
+   "noi_dung": "Bài này coi dán điều khoản hợp đồng (đã thay tên khách) là cách làm đúng; bài kia xếp \"hợp đồng chưa ký\" vào nhóm \"không bao giờ\" mà không nói che tên có đổi được nhóm hay không."
+  }
+ ],
+ "diem_manh": "Phép so sánh đọc qua điện thoại / gửi phong bì / đưa chìa khoá làm ba đường dễ nhớ, và ví dụ tệp Excel 40 cột cho thấy cụ thể thứ đi theo khi tải cả tệp.",
+ "giong_van": "Rõ, câu ngắn, ví dụ đời thường; heading là nhãn và thân bài mỏng nên đọc như ghi chú hơn là lời giải thích."
+}

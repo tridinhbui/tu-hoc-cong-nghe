@@ -1,0 +1,117 @@
+{
+  "slug": "du-an-nho-so-sanh-ba-cau-tra-loi",
+  "id": 2244,
+  "unit": "L106-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[3]",
+      "quote": "Thử cả hai công cụ với hai báo cáo khác nhau để có nhiều dữ liệu hơn",
+      "loai": "quiz",
+      "vi_sao": "Câu đọc được theo hai nghĩa; nghĩa tự nhiên 'cho cả hai công cụ làm cả hai báo cáo' là thiết kế tốt hơn đáp án (cùng đề, nhiều mẫu hơn), nên một người hiểu bài bảo vệ được nó. Lời giải chỉ bác nghĩa 'mỗi công cụ một báo cáo'.",
+      "nguon": null,
+      "de_xuat": "Viết rõ nghĩa sai: 'Cho công cụ A làm báo cáo tuần này, công cụ B làm báo cáo tuần trước, để có nhiều dữ liệu hơn'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "cần giám đốc vận hành thúc bộ phận IT",
+      "loai": "su-pham",
+      "vi_sao": "Bản trả lời 'mẫu' của aiLab tự thêm chi tiết không có trong dữ kiện ('bộ phận IT', một đề nghị chốt ngày) trong khi ràng buộc vừa chọn là 'Không thêm nguyên nhân, ngày hay con số nào ngoài dữ kiện', rồi tự nhận 'không thêm chi tiết lạ'. Bài dạy bắt chi tiết bịa mà ví dụ tốt lại chứa chi tiết bịa.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'thúc bộ phận IT', giữ 'cần chốt ngày cấp tài khoản' như một đề nghị suy ra trực tiếp từ dữ kiện, hoặc đưa 'bộ phận IT' vào dữ kiện của task.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "công cụ thứ nhất tự thêm 'thưởng tháng 13'",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu chuyện chị Lan nhưng realWorldExample nói công cụ thứ nhất thêm thưởng và kết luận 'dùng công cụ B', còn scenario (sections[10].nodes.s2, good) nói bản B thêm thưởng và kết luận 'dùng công cụ A'. Người đọc cả hai thấy câu chuyện tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một phiên bản: công cụ nào thêm thưởng thì bị loại ở cả hai chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "so sánh ba câu trả lời",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói ba câu trả lời, phụ đề nói 'thử món ăn mới ba lần', nhưng toàn bài (lead, flow, feynman 'ăn thử ở hai quán', aiLab, scenario, closing của bài trước) đều là hai công cụ, hai bản.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề và phụ đề về 'hai công cụ', hoặc nói rõ câu trả lời thứ ba là bản tay tuần trước dùng làm chuẩn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Bạn không thử một lần rồi kết luận",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh nói không kết luận sau một lần thử, nhưng quy trình chính của bài là đúng một lần chạy mỗi công cụ rồi viết kết luận dùng cả tháng; bài không nói gì về việc cùng yêu cầu có thể ra bản khác nhau giữa hai lần chạy, nên khác biệt một lần có thể là ngẫu nhiên.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau flow: chạy lại mỗi công cụ một lần nữa (hoặc trên hai tuần liên tiếp) trước khi chốt, vì một lần chạy là một mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Chọn việc cho dự án",
+      "loai": "su-pham",
+      "vi_sao": "Hai heading của bài ('Chọn việc cho dự án', 'Dòng kết luận tốt trông như thế nào') là nhãn, không phải mệnh đề; đọc riêng heading không ra lập luận vì sao so sánh phải cùng đề, cùng thang. Cơ chế 'giữ mọi thứ khác như nhau thì khác biệt mới là của công cụ' chỉ nằm trong explanation câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề, vd. 'Đổi đúng một thứ thì khác biệt mới thuộc về công cụ', và đưa cơ chế đó vào thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Việc: báo cáo tiến độ, email nhắc việc, biên bản họp hay thông báo?",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list (sections[7]) đứng ngay sau comparison (sections[6]) mà không có paragraph nối — vi phạm luật hình dạng 1; list còn lặp lại nội dung đã có trong comparison và flow.steps[4].",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph giữa hai khối nói vì sao mỗi thành phần của dòng kết luận cần có (vd. ngày thử để biết khi nào xem lại), hoặc gộp list vào comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Không thiếu gì: một lần thử là đủ để kết luận mãi mãi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa ('mãi mãi'), cùng kiểu với quiz[4].options[2] 'Không bao giờ, vì kết luận đã đúng thì luôn đúng': bị loại ngay, không phải sai lầm thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Thử lại cùng yêu cầu thêm một lần trên công cụ A để chắc kết quả' (đúng một phần nhưng không giải quyết việc kết luận không dùng lại được).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "(không có)",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab lắp yêu cầu với dữ kiện thật (3/5 hạng mục, trễ 2 ngày) cho thấy rõ yêu cầu thiếu dẫn tới chi tiết bịa như '80%', '20/11'.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn; nhưng heading là nhãn, comparison và list đứng liền nhau, và ý 'một dòng kết luận' lặp ở hầu hết các trường."
+}

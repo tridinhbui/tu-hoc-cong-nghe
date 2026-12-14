@@ -1,0 +1,111 @@
+{
+  "slug": "tra-loi-khach-hoi-gia-luc-nua-dem",
+  "id": 2123,
+  "unit": "L094-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Không đưa con số nào rồi tự điền giá vào sau cũng được vì nó chỉ viết mẫu",
+      "loai": "quiz",
+      "vi_sao": "Lời giải của chính câu này thừa nhận phương án nhiễu là chấp nhận được (\"Không có con số nào cũng được, nhưng mẫu sẽ kém cụ thể hơn khi thử soát\"). Không đưa con số nào cho AI cũng thoả đúng nguyên tắc bài dạy (không đưa cho AI thứ không được nói ra), nên người hiểu bài bảo vệ được phương án này: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật, ví dụ đưa giá rao kèm 'mức chủ nhà mong muốn' đã làm tròn, hoặc sửa lời giải và câu hỏi thành 'cách nào vừa an toàn vừa cho mẫu cụ thể nhất'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Xin khách trả mức trước tạo cảm giác ép và không giúp họ có quyết định.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bác phương án theo lý do sai. Hỏi mức khách muốn đề xuất để chuyển cho chủ nhà chính là việc đúng mà practicePrompt khen (\"Em sẽ chuyển đề nghị của anh tới chủ nhà\"). Cái sai thật của phương án là vế \"để ép giá cho anh\": môi giới bên bán hứa đứng về phía người mua, tức xung đột lợi ích. Người học đọc lời giải sẽ rút ra rằng hỏi đề nghị của khách là sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải: sai ở chỗ hứa ép giá cho người mua trong khi bạn đại diện chủ nhà; còn hỏi đề nghị của khách để chuyển chủ nhà là hợp lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Mẫu soạn sẵn là cách làm cả hai điều: nhanh và không lỡ.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading và một paragraph. Lý do cốt lõi được hỏi trong quiz[1] và aiLab - vì sao dặn AI 'đừng nói ra' vẫn không an toàn (dữ liệu đã nằm trong công cụ, bản nháp có thể dùng tới nó) - không được giải thích trong thân bài, chỉ xuất hiện trong feedback của aiLab và lời giải quiz. Ranh giới giữa thông tin công khai và thông tin của chủ nhà cũng chỉ được nêu, không giải thích vì sao môi giới bên bán có nghĩa vụ giữ nó.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn sau heading giải thích cơ chế: AI dùng mọi thứ trong ngữ cảnh khi viết, lời dặn không phải là khoá; và vì sao mức chốt là thông tin của chủ nhà. Thêm heading thứ hai dạng mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Ghi lại khách hỏi gì, đã trả lời gì để báo chủ nhà",
+      "loai": "quiz",
+      "vi_sao": "Bước ghi lại cuộc trò chuyện để báo chủ nhà không được dạy trong thân bài; nó chỉ có ở diagram, keyTakeaways và nút kết 'good' của scenario - khối nằm trong mục gập 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph thân bài về việc ghi lại và báo chủ nhà, kèm lý do (chủ nhà cần biết đề nghị bớt giá; tránh trả lời lệch lần hai).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Đừng trông vào AI 'nhớ' cuộc trò chuyện giữa các phiên.",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiều trợ lý AI phổ biến đã có tính năng bộ nhớ giữa các phiên; lời khuyên vẫn hợp lý (bản ghi là để báo chủ nhà, và không nên đưa hội thoại khách vào AI), nhưng lý do nêu ra dựa trên một giả định về tính năng có thể đã không còn đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi lý do sang điều không phụ thuộc tính năng: bản ghi cần nằm ở chỗ chủ nhà và bạn cùng xem được, và hội thoại có thông tin khách không nên giao cho công cụ nhớ.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Giá rao thì nói, mức chốt thì không, thương lượng thì hẹn hỏi chủ nhà.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý được lặp gần nguyên câu ở summary.keyIdea (\"giá rao thì nói, mức chốt thì không\"), keyTakeaways[0], keyTakeaways[1], feynman.oneLiner và explanation câu mở đầu; closing không thêm góc nhìn mới. closing[1] cũng chép keyTakeaways[2].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thành hệ quả mới, ví dụ vì sao an toàn nằm ở thứ bạn đưa vào AI chứ không ở lời dặn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì khách nào cũng sẽ nổi giận nếu phải chờ quá năm phút",
+      "loai": "quiz",
+      "vi_sao": "Một số nhiễu là phát biểu tuyệt đối dễ loại ('khách nào cũng', 'luôn là khách có tiền'), cùng với quiz[4].options[1] 'Xoá tin nhắn cho gọn hộp thư' - không phải sai lầm người học thật sự mắc, làm câu hỏi thành chọn một trong hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có lý, ví dụ 'Vì trả lời ngay cho thấy bạn sẵn sàng bớt giá' hoặc 'Vì nền tảng ưu tiên hiển thị tin của người trả lời nhanh'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bad_promise.text",
+      "quote": "Khách xem nhà rồi đòi bớt 200 triệu 'như anh nói'.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu bạn gõ là 'còn bớt được anh, tới xem đi' - không nêu con số nào, nên 'như anh nói' với 200 triệu không khớp; hệ quả nên là khách đòi bớt vì đã được hứa, không phải một con số chưa từng được nói.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Khách xem nhà rồi đòi bớt 200 triệu vì \"anh nói còn bớt được\"'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[4] chart.series[0].expr", "ket_qua": "khop", "ghi_chu": "Không có mã python/js. Tính biểu thức n * (1 - rate / 100) ^ x tại hai đầu thanh trượt (x=0, x=24; n 5–40; rate 1–10): 5,0 / 40,0 / 3,93 / 3,19 / 7,51 với giá trị mặc định - không NaN, không âm."}
+  ],
+  "cau_can_tra_nguon": [
+    "Đừng trông vào AI 'nhớ' cuộc trò chuyện giữa các phiên. — các trợ lý AI phổ biến ở 2026-11 có bộ nhớ giữa các phiên không, và có bật mặc định không?",
+    "người hỏi giá ban đêm thường đang hỏi nhiều nơi cùng lúc — có khảo sát hành vi người mua nhà ở Việt Nam nào ủng hộ không, hay chỉ là kinh nghiệm?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "mini-tin-dang-va-loat-tin-nhan-tra-loi", "noi_dung": "Bài này chốt ba mẫu là 'hỏi giá, xin bớt, hỏi giá cuối' (summary.action, application); bài 5 cùng chặng nói ghép bốn bài đầu nhưng ba mẫu lại là 'hỏi giá, xin bớt, xin xem nhà'."}
+  ],
+  "diem_manh": "Ranh giới 'giá rao công khai, mức chốt thuộc chủ nhà' được cụ thể hoá thành mẫu câu dùng ngay, và aiLab cho thấy rõ hệ quả của việc đưa mức chốt cho AI.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng nói chuyện với môi giới; nhưng thân bài quá mỏng (một heading, một đoạn) và ý chính lặp ở năm trường."
+}

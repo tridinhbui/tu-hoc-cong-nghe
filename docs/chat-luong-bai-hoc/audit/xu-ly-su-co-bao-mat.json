@@ -1,0 +1,132 @@
+{
+  "slug": "xu-ly-su-co-bao-mat",
+  "id": 138,
+  "unit": "L007-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Vì khoá mới có thể bị lộ theo cùng đường như khoá cũ",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu cũng đúng: khi kẻ tấn công còn chỗ đứng trong hệ thống (keylogger, tiến trình đọc biến môi trường, quyền quản trị kho bí mật), khoá mới bị lấy lại ngay theo đúng đường cũ. Đây là một lý do chuẩn trong xử lý sự cố để không xoay khoá trước khi xác định phạm vi, và lời giải không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật nhưng sai (ví dụ 'Vì đổi khoá sẽ xoá nhật ký đăng nhập cũ'), hoặc giữ nó và sửa lời giải công nhận nó là hệ quả của cùng một lý do: chưa biết họ còn ở đâu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Vì nó rút ngắn thời gian cần thiết để khôi phục hệ thống",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu cũng đúng: playbook chuẩn bị trước rút ngắn thời gian phát hiện và khôi phục, đó là lý do phổ biến nhất được nêu cho việc có kế hoạch ứng phó. Câu hỏi 'Vì sao nên chuẩn bị...' không giới hạn 'lý do chính', và lời giải không phân biệt.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật (ví dụ 'Vì có danh sách thì không cần người quyết định lúc sự cố'), hoặc sửa câu hỏi thành 'lý do chính trong bài' và lời giải nói vì sao rút ngắn khôi phục là hệ quả chứ không phải lý do.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Giữ lại trạng thái hiện tại làm bằng chứng trước khi thay đổi bất cứ thứ gì",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: hướng dẫn ứng phó sự cố (NIST SP 800-61) cân bằng giữ bằng chứng với ngăn thiệt hại đang diễn ra. Khi dữ liệu đang bị mã hoá hay chuyển ra ngoài, cô lập máy khỏi mạng (vẫn giữ bộ nhớ) thường đi trước hoặc song song với thu bằng chứng. Bài dạy 'trước khi thay đổi bất cứ thứ gì' và xếp cắt truy cập sau cả bước xác định phạm vi, nên người học có thể để kẻ tấn công tiếp tục lấy dữ liệu trong lúc chụp trạng thái. Bài cũng không phân biệt cô lập mạng với khởi động lại.",
+      "nguon": null,
+      "de_xuat": "Làm giàu explanation và flow.steps[0].detail: nêu ngoại lệ khi thiệt hại đang diễn ra, và phân biệt cô lập mạng (giữ bằng chứng) với tắt hay khởi động lại máy (mất bằng chứng); thứ tự thu theo độ dễ mất (bộ nhớ trước đĩa).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Khởi động lại, xoá tệp lạ, đổi khoá - ba phản xạ tự nhiên và cả ba đều làm mất thông tin.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đổi khoá không xoá bằng chứng nào; cái giá của nó là đánh động kẻ tấn công và mất khả năng quan sát (đúng như practicePrompt nói). Gộp ba phản xạ vào 'làm mất thông tin' là không chính xác.",
+      "nguon": null,
+      "de_xuat": "Viết: 'khởi động lại và xoá tệp lạ làm mất bằng chứng; đổi khoá vội thì đánh động kẻ tấn công'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[2].def",
+      "quote": "Nhiều quy định đặt thời hạn thông báo tính bằng giờ, nên đồng hồ bắt đầu chạy từ lúc phát hiện.",
+      "loai": "nguon",
+      "vi_sao": "Không nêu quy định nào (GDPR Điều 33: 72 giờ cho cơ quan giám sát; Việt Nam: Nghị định 13/2023 rồi Luật 91/2025 cũng 72 giờ), và không nói thời hạn tính bằng giờ là cho cơ quan quản lý, còn thông báo cho chủ thể dữ liệu thường là 'không chậm trễ không cần thiết'. Scenario node 'tot' gộp hai việc thành 'khách nhận thông báo... đúng hạn'.",
+      "nguon": null,
+      "de_xuat": "Nêu một quy định cụ thể và phân biệt báo cơ quan quản lý với báo người dùng; trỏ tới bài nghi-dinh-13-du-lieu-ca-nhan-la-gi.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Giữ bằng chứng: ảnh chụp trạng thái máy, sao lưu nhật ký ra nơi kẻ tấn công không chạm được.",
+      "loai": "bien-tap",
+      "vi_sao": "list sections[4] lặp gần nguyên văn bốn bước của flow sections[7] và của diagram; trong khi bài không có một paragraph nào giải thích cơ chế (vì sao bộ nhớ mất khi khởi động lại, vì sao cắt đồng thời). Cũng là chuỗi liệt kê: conceptTable → heading → list mà không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list sections[4] thành paragraph mang phần cơ chế (mỗi đoạn mở bằng cụm in đậm), để flow giữ vai trò tóm tắt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba khác biệt",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn ('Ba khác biệt', 'Thứ tự làm việc'), đọc riêng không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, ví dụ 'Có người phản ứng lại bạn, nên phản xạ vận hành thành sai lầm' và 'Bằng chứng trước, cắt đồng thời, báo theo đồng hồ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "ảnh chụp trạng thái máy",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ tự chế không kèm từ gốc: không rõ là memory dump, disk image hay snapshot máy ảo, ba thứ giữ những bằng chứng khác nhau. Bài cũng không nhắc chuỗi lưu giữ bằng chứng (chain of custody).",
+      "nguon": null,
+      "de_xuat": "Ghi 'chụp bộ nhớ (memory dump) và ảnh đĩa (disk image/snapshot)' và giải thích cái nào mất khi khởi động lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Ba điểm khác biệt của sự cố bảo mật so với sự cố vận hành là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu định nghĩa thuần nhắc lại conceptTable; ý 'ba điểm' cũng lặp ở whyItMatters, lead, summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống chẩn đoán (ví dụ đưa ba hành động của một kỹ sư trực và hỏi hành động nào vi phạm điểm khác biệt nào).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nhiều quy định đặt thời hạn thông báo tính bằng giờ, nên đồng hồ bắt đầu chạy từ lúc phát hiện. — quy định nào (GDPR Điều 33, Luật 91/2025/QH15), thời hạn áp dụng cho cơ quan quản lý hay cho người dùng, và mốc tính từ 'phát hiện' hay 'biết được'?",
+    "Nghĩa vụ thông báo thường có thời hạn tính bằng giờ, không phải bằng tuần. — còn đúng ở 2026-11 với khung Việt Nam hiện hành không?",
+    "quy định không đòi bạn chắc chắn mới báo — đúng với quy định nào, và ngưỡng 'có khả năng gây rủi ro' được định nghĩa ra sao?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario ba tầng (giữ bằng chứng → cắt đồng thời → báo đúng hạn) với hậu quả cụ thể cho từng lựa chọn sai là phần dạy tốt nhất của bài.",
+  "giong_van": "Rõ và ngắn gọn nhưng toàn bài không có paragraph nào, nên cơ chế chỉ được nêu qua bảng, list và flow lặp nhau."
+}

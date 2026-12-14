@@ -1,0 +1,117 @@
+{
+ "slug": "chon-cot-duong-hay-tron-theo-cau-hoi-khong-theo-so-thich",
+ "id": 2641,
+ "unit": "L146-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 3,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 71.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[6].steps[0].detail",
+   "quote": "Nếu câu hỏi nói tăng, giảm, xu hướng, qua các tháng thì dùng đường",
+   "loai": "ky-thuat",
+   "vi_sao": "Quy tắc 'có thời gian → đường' bị nêu tuyệt đối: cột theo thời gian cũng là lựa chọn chuẩn khi ít mốc hoặc khi so tổng từng kỳ rời rạc (doanh thu từng quý); keyTakeaways[0] còn nói cột là 'ở cùng một thời điểm'. Bài không báo trước đây là giản lược.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu giới hạn: ít mốc hoặc cần so độ lớn từng kỳ thì cột theo thời gian vẫn hợp; đường mạnh khi nhiều điểm và cần thấy hướng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "mắt người so góc và diện tích kém hơn so chiều cao, nên chỉ hợp khi ít lát",
+   "loai": "su-pham",
+   "vi_sao": "Đây là cơ chế duy nhất của bài (cảm nhận độ dài tốt hơn góc/diện tích) nhưng chỉ có một câu; không có ví dụ cho thấy hai lát 22% và 25% khó phân biệt còn hai cột thì không. Cột cũng không nhắc điều kiện trục bắt đầu từ 0.",
+   "nguon": null,
+   "de_xuat": "Mở rộng thành một paragraph có ví dụ số, hoặc một chart minh hoạ cùng dữ liệu vẽ tròn và cột.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4]",
+   "quote": "Nhóm nào nhiều hơn nhóm nào? Dùng cột, xếp từ lớn đến nhỏ nếu không có thứ tự tự nhiên.",
+   "loai": "bien-tap",
+   "vi_sao": "Khối list đứng liền comparison mà không có paragraph nối (luật hình dạng 1); bài cũng chỉ có một heading.",
+   "nguon": null,
+   "de_xuat": "Thêm heading dạng mệnh đề cho từng phần (vd. 'Mắt so chiều cao giỏi hơn so góc') và một paragraph nối list với comparison.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[0]",
+   "quote": "Cột: so sánh các nhóm với nhau ở cùng một thời điểm.",
+   "loai": "bien-tap",
+   "vi_sao": "Bộ ba 'cột so nhóm, đường theo thời gian, tròn tỷ trọng' lặp gần nguyên văn ở whyItMatters, diagram, summary.keyIdea, summary.formula, list, flow, closing[0] và keyTakeaways — sáu trường không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Giữ bộ ba ở summary; viết lại closing/keyTakeaways theo hướng hệ quả (vd. 'nếu người xem phải hỏi lại thứ tự, loại biểu đồ đã sai').",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "diagram[0].label",
+   "quote": "So sánh các nhóm với nhau",
+   "loai": "bien-tap",
+   "vi_sao": "Sơ đồ có mũi tên nối ba loại như một quy trình tuần tự trong khi chúng là ba nhánh song song; nút đầu lại thiếu ': cột' như hai nút sau.",
+   "nguon": null,
+   "de_xuat": "Đổi nhãn thành 'So nhóm: cột' và bỏ mũi tên, hoặc vẽ thành cây quyết định theo câu hỏi.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "openingOptions[3]",
+   "quote": "Biểu đồ nào cũng như nhau, chỉ khác màu sắc thôi",
+   "loai": "quiz",
+   "vi_sao": "Phương án nhiễu vô nghĩa (AGENTS.md luật 4), người không học cũng loại được.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật như 'Biểu đồ cột nhóm theo quý để thấy quý nào cao nhất'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].intro",
+   "quote": "Cần đong nước thì dùng cốc chia vạch",
+   "loai": "bien-tap",
+   "vi_sao": "Phần dẫn của feynman nói cốc chia vạch nhưng bảng ánh xạ dùng 'Đánh dấu mực nước mỗi giờ' — hai hình ảnh không khớp nhau.",
+   "nguon": null,
+   "de_xuat": "Sửa intro thành 'Theo dõi nước rút thì đánh dấu mực nước mỗi giờ'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[0]",
+   "quote": "Cột ngang xếp từ lớn đến nhỏ",
+   "loai": "quiz",
+   "vi_sao": "Đáp án ngắn hơn hẳn ba phương án kia (28 so với 47–54 ký tự), lệch dải luật 6; quiz[0] và practicePrompt cũng có đáp án ngắn nhất.",
+   "nguon": null,
+   "de_xuat": "Kéo dài đáp án bằng chính tuyên bố (vd. 'Cột ngang, xếp từ loại lớn nhất xuống nhỏ nhất') hoặc rút ngắn nhiễu dài nhất.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "toàn bài",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; không có gì để chạy."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Scenario ba câu hỏi trong một buổi họp buộc người học đổi loại biểu đồ theo từng câu, và có nêu lý do tri giác (chiều cao dễ so hơn góc).",
+ "giong_van": "Câu ngắn, rõ, giữ ví dụ văn phòng; nhưng bộ ba quy tắc lặp quá nhiều lần và chỉ một heading nên giọng nghiêng về bảng tra cứu."
+}

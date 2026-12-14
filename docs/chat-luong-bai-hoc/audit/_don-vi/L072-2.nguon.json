@@ -1,0 +1,36 @@
+{
+  "unit": "L072-2",
+  "claims": [
+    {
+      "slug": "lop-bao-ve-lam-doi-hanh-vi",
+      "where": "lib/lessons-data/lop-bao-ve-lam-doi-hanh-vi.json > explanation",
+      "quote": "Một phần lợi ích của lớp bảo vệ vì thế bị tiêu ngay vào việc chấp nhận rủi ro cao hơn ở chỗ khác, nên lợi ích ròng luôn nhỏ hơn con số tính trên giấy.",
+      "claim": "Risk compensation luôn làm lợi ích ròng của một lớp bảo vệ nhỏ hơn con số tính trên giấy.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Risk_compensation",
+          "trich": "usually small in comparison to the fundamental benefits of safety interventions"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Risk_compensation",
+          "trich": "No evidence of risk compensation among helmet wearers was found."
+        }
+      ],
+      "de_xuat": "Đổi 'luôn nhỏ hơn' thành 'thường nhỏ hơn' hoặc 'có thể nhỏ hơn'; nêu rằng mức bù dao động từ không đáng kể tới một phần, nên phải đo lợi ích sau khi hành vi đã điều chỉnh thay vì giả định.",
+      "ghi_chu": "Bằng chứng thực nghiệm về risk compensation/hiệu ứng Peltzman lẫn lộn: có nghiên cứu thấy bù một phần (ABS), nhưng nhiều nghiên cứu (dây an toàn bắt buộc ở Mỹ, mũ bảo hiểm trượt tuyết, mũ xe đạp ở Tây Ban Nha) không thấy bù. Chữ 'luôn' quá mức; vế 'một phần lợi ích bị tiêu' cũng nên đổi thành 'có thể bị tiêu'. Nguồn là bài tổng hợp Wikipedia (thứ cấp), đủ để bác chữ 'luôn' nhưng không phải tài liệu chính thống. Hạn mức WebSearch của lượt đã hết nên không tìm thêm được meta-analysis gốc."
+    },
+    {
+      "slug": "chi-phi-that-cua-viec-chuan-bi",
+      "where": "lib/lessons-data/chi-phi-that-cua-viec-chuan-bi.json > quiz[3].explanation",
+      "quote": "Vế xác suất hoạt động đúng hầu như không bao giờ xuất hiện trong đề xuất nào, và nó thường là vế nhỏ nhất.",
+      "claim": "Xác suất biện pháp dự phòng hoạt động đúng hầu như không bao giờ được đưa vào các đề xuất đầu tư dự phòng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm thành khẳng định mang tính kinh nghiệm: 'Vế xác suất hoạt động đúng thường bị bỏ quên trong đề xuất'; hoặc bỏ 'hầu như không bao giờ ... nào'. Nếu muốn giữ, cần dẫn khảo sát (ví dụ tỷ lệ kế hoạch DR/backup chưa từng được kiểm thử).",
+      "ghi_chu": "Đây là khẳng định thực nghiệm tuyệt đối ('hầu như không bao giờ ... nào') không kèm nguồn. Không xác minh được: hạn mức WebSearch của lượt đã hết trước khi tra. Ý sư phạm (phải nhân với xác suất chạy đúng) vẫn đúng; chỉ mức độ phổ biến là chưa có căn cứ. Vế 'thường là vế nhỏ nhất' cũng chưa có nguồn."
+    }
+  ]
+}

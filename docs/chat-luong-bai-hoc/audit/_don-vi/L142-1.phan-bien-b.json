@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "nhom-cau-hoi-khach-de-biet-bot-tra-loi-duoc-gi",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Có mâu thuẫn thật: lời giải ghi thẳng 'Đổi trả và khiếu nại cần người', trong khi khối comparison của chính bài xếp 'chính sách đổi trả đã viết sẵn' vào cột 'Hợp với bot', và practicePrompt của bài 2600 bảo viết câu trả lời chuẩn cho đổi trả trước. Nhưng mức High là thổi phồng. Đề gộp 'đổi trả, khiếu nại' thành một nhóm 5 câu, và nhiễu 80% ghi rõ 'tính cả đổi trả và khiếu nại'. Đưa khiếu nại cho bot thì sai theo mọi phần của bài, nên không phương án nào khớp với cách đọc kia. Người học tách được câu hỏi chính sách ra sẽ ra một con số giữa 55% và 80%, mà con số đó không có trong đề. Callout 'Khi phân vân giữa bot và người, chọn người' cũng đỡ cho đáp án 55%. Đáp án khoá vẫn là phương án bảo vệ được nhất; chỗ lỗi nằm ở lời giải nói quá tay.",
+    "bang_chung": "comparison.left.text: 'chính sách đổi trả đã viết sẵn' (Hợp với bot); quiz[3].explanation: 'Đổi trả và khiếu nại cần người'; options[1]: '80% (= 16 ÷ 20, tính cả đổi trả và khiếu nại)'; chep-20-cau-khach-hay-hoi-tu-tin-nhan-cu.json practicePrompt key: 'Viết câu trả lời chuẩn cho giá, ship và đổi trả trước'; callout: 'Khi phân vân giữa bot và người, chọn người'"
+  },
+  {
+    "slug": "viet-cau-tra-loi-mau-giong-giong-cua-chu-shop",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật. Lời giải bác bỏ 'hay và dễ thương', nhưng chuỗi này không có trong bốn phương án (đã đọc nguyên văn). options[0] 'Tự sửa từng chữ sau khi AI viết xong' và options[1] 'Nhờ AI viết rồi tự sửa từng chữ cho giống mình, không đưa ví dụ nào' là cùng một chiến lược, vì cả hai đều sửa tay sau khi AI viết mà không có ví dụ. Hai nhiễu trùng nhau thì không thể chỉ một cái đúng, nên câu thực chất còn ba phương án. Tuy vậy đáp án khoá (đưa 3 tin nhắn thật) đúng rõ ràng và khớp với cả bài, người hiểu bài không bị chấm sai. Vì vậy hạ xuống Medium, không phải High.",
+    "bang_chung": "quiz[0].options = ['Tự sửa từng chữ sau khi AI viết xong', 'Nhờ AI viết rồi tự sửa từng chữ cho giống mình, không đưa ví dụ nào', 'Đưa 3 tin nhắn thật bạn từng trả lời khách', 'Chọn một mẫu câu trả lời có sẵn của cửa hàng lớn trên mạng']; explanation có 'hay và dễ thương' không đo được — không option nào chứa chuỗi này"
+  },
+  {
+    "slug": "viet-cau-tra-loi-mau-giong-giong-cua-chu-shop",
+    "where": "practicePrompt.options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Có thật một phần. Theo chính bài, 'chúng tôi' cũng phải sửa: nhánh 'meh' của scenario (giữ 'quý khách') dẫn tới ending 'bad', quiz[4] bảo nhờ viết lại và dặn cách xưng hô, flow ghi 'AI sẽ đoán sai nếu không dặn'. Vì thế việc lời giải gọi xưng hô là 'chỉ là phong cách' mâu thuẫn với phần còn lại của bài, và đề 'Phần nào bạn phải sửa?' thiếu chữ 'trước tiên' nên nhiễu này cũng đúng. Nhưng mức High là quá: đây là practicePrompt, loại hình thành, không chấm vào điểm. Câu cũng nhấn vào cam kết 24 giờ, và quiz[3] của bài đã dạy rằng con số và lời hứa phải kiểm trước tiên, nên đáp án khoá rõ ràng là câu được nhắm tới.",
+    "bang_chung": "scenario.meh: 'khách quen thấy lạ... Bạn mất cái giọng đã làm khách nhớ shop' ending 'bad'; practicePrompt.explanation: 'Xưng hô và độ dài sửa được nhưng chỉ là phong cách'; quiz[3].explanation chỉ xếp 'Độ dài, biểu tượng và độ sang trọng' là phong cách"
+  }
+]

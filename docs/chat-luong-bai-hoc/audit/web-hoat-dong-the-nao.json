@@ -1,0 +1,111 @@
+{
+  "slug": "web-hoat-dong-the-nao",
+  "id": 201,
+  "unit": "L015-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 65.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].nodes.mang.text",
+      "quote": "Tải lại bỏ qua đệm vẫn chưa đổi. Tab Mạng cho thấy style.css có mã trạng thái 404",
+      "loai": "ky-thuat",
+      "vi_sao": "Nếu style.css trả 404 sau khi tải lại bỏ qua đệm thì trang không còn tệp CSS nào áp dụng, nên giao diện phải đổi (mất hết kiểu), không thể \"vẫn chưa đổi\". Đồng thời nhánh dau-sai giải thích nguyên nhân là \"Trình duyệt vẫn dùng bản CSS cũ lưu trong bộ nhớ đệm\", còn nhánh tốt lộ ra nguyên nhân là sai đường dẫn: hai nhánh của cùng kịch bản đưa ra hai nguyên nhân không khớp nhau.",
+      "nguon": null,
+      "de_xuat": "Chọn một nguyên nhân duy nhất cho kịch bản (vd. đường dẫn đúng nhưng tệp bị đệm: tab Mạng hiện \"(memory cache)\"/304; hoặc sai đường dẫn: trang mất toàn bộ kiểu) và viết lại nút dau-sai, mang cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn bước",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi chỉ được liệt kê trong một list bốn dòng: DNS, yêu cầu/phản hồi HTTP, mã trạng thái, bộ nhớ đệm đều được nêu tên mà không giải thích từng bước (không có ví dụ một dòng yêu cầu GET, dòng trạng thái, header Cache-Control; không nói vì sao trình duyệt giữ bản cũ và khi nào hỏi lại máy chủ). Đây là mức \"cơ chế chỉ nêu\" của rubric.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và thêm hai paragraph nối nhau (hoặc một flow có detail) đi qua một yêu cầu thật: GET /index.html → 200 + HTML → trình duyệt gặp <link> → GET /style.css; kèm một khối code text cho dòng yêu cầu/phản hồi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hãy tưởng tượng mở một trang web giống như đi ăn nhà hàng.",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh trực giác duy nhất của bài nằm trong khối feynman, mà khối này hiển thị trong mục gập \"Học sâu hơn\" ở cuối; phần lớn người học đi thẳng từ lead vào một list liệt kê, tức là gặp thuật ngữ trước trực giác.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu trực giác (gọi món, món ra từng đĩa) vào paragraph ngay sau heading đầu tiên trong thân bài, giữ feynman làm phần mở rộng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].label",
+      "quote": "Bộ nhớ đệm, kẻ thù lúc học",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ Anh phổ biến bị thay bằng cách gọi tiếng Việt đứng một mình: \"bộ nhớ đệm\" không kèm cache, \"cây tài liệu\" không bao giờ nêu DOM, \"công cụ dành cho nhà phát triển\" không kèm DevTools. Người học tra lỗi trên mạng hoặc đọc tài liệu sẽ không gặp các từ này. Chuẩn mục 6 coi \"bộ đệm\" đứng một mình là không đạt.",
+      "nguon": null,
+      "de_xuat": "Lần đầu xuất hiện ghi kèm từ gốc: bộ nhớ đệm (cache), cây tài liệu (DOM), công cụ nhà phát triển (DevTools, F12).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Nên mở thẻ nào trong công cụ dành cho nhà phát triển trước?",
+      "loai": "bien-tap",
+      "vi_sao": "Chữ \"thẻ\" vừa chỉ tab của DevTools vừa chỉ thẻ HTML ngay trong cùng câu luyện tập (lời giải viết \"thẻ ảnh chưa được đọc tới\"); realWorldExample viết \"thẻ mạng\" còn scenario viết \"tab Mạng\". Trong chặng học HTML, sự nhập nhằng này gây hiểu lầm.",
+      "nguon": null,
+      "de_xuat": "Dùng thống nhất \"tab\" (tab Network/Mạng, tab Elements) cho DevTools, dành \"thẻ\" cho thẻ HTML.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "404 nghĩa là máy chủ vẫn sống và vẫn trả lời - chỉ đường dẫn là không có gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này trùng nguyên văn câu mở đầu của paragraph sections[7], và ý cũng lặp lại lần thứ ba ở quiz[1].explanation. Chuẩn mục 2 luật 3: các trường được nhắc ý nhưng không được là cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaway thêm góc nhìn chẩn đoán, vd. \"Phân biệt 404 (sai đường dẫn) với không có phản hồi (mạng/DNS) quyết định bạn đi tìm ở đâu.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Mã trạng thái 404 nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Ba trong năm câu quiz hỏi định nghĩa (404 là gì, nhóm 5 là gì, cây tài liệu dùng để làm gì) và câu 1 hỏi nhớ thứ tự tải; chỉ câu HTTPS hỏi vì sao. Không câu nào bắt người học chẩn đoán một tình huống (vd. cho một danh sách yêu cầu trong tab Mạng và hỏi lỗi ở đâu).",
+      "nguon": null,
+      "de_xuat": "Đổi một hai câu định nghĩa thành câu chẩn đoán: \"Tab Mạng cho thấy index.html 200, style.css 404, logo.png 200. Vì sao trang hiện chữ trơn không kiểu?\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.che.text",
+      "quote": "nên trình duyệt đọc nó như CSS hỏng",
+      "loai": "ky-thuat",
+      "vi_sao": "Ở chế độ chuẩn, trình duyệt hiện đại từ chối áp dụng một stylesheet có Content-Type text/html (kiểm tra MIME nghiêm ngặt); trang lỗi trả 200 bị bỏ qua chứ không được \"đọc như CSS hỏng\". Kết luận (lỗi bị giấu) vẫn đúng, cơ chế thì không.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: \"trình duyệt nhận một trang HTML thay cho CSS và bỏ qua nó, nên trang vẫn không có kiểu - chỉ là giờ tab Mạng không còn báo đỏ.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản sửa CSS mà trang không đổi dạy đúng phản xạ mở tab Mạng trước khi đoán, và câu 404 nhấn được điểm khó: máy chủ vẫn sống.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng thân bài phần lớn là list và conceptTable, heading là nhãn (\"Bốn bước\"), và thuật ngữ cache/DOM/DevTools bị thay bằng cách gọi tiếng Việt đứng một mình."
+}

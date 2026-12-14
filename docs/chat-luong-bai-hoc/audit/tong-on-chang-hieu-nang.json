@@ -1,0 +1,131 @@
+{
+  "slug": "tong-on-chang-hieu-nang",
+  "id": 160,
+  "unit": "L010-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 3},
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Chặng sau chuyển sang một chủ đề khác trong cùng nghề: cách hệ thống được xây để nhiều người cùng làm việc trên đó.",
+      "loai": "su-pham",
+      "vi_sao": "Chặng sau (Chặng 8, bài 161–180 trong lib/track-stages.ts) là \"Độ tin cậy và quản trị sự cố\", và bài 161 do-tin-cay-do-bang-gi mở bằng câu hỏi đo độ tin cậy. Câu nối chặng hứa một chủ đề không tồn tại ở chặng kế tiếp, nên người học đọc bài sau thấy lệch hẳn.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu nối theo nội dung: hiệu năng hỏi hệ thống nhanh tới đâu; chặng sau hỏi nó đáng tin tới đâu và đo điều đó bằng SLI/SLO - cùng tư duy đo từ phía người dùng, phân vị chứ không trung bình.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3]",
+      "quote": "Điều gì phân biệt một hệ thống chịu tải tốt với một hệ thống sụp đổ?",
+      "loai": "quiz",
+      "vi_sao": "Đáp án \"giới hạn cho hàng đợi và thời gian chờ ở mọi ranh giới\" là nội dung bài 154 ap-luc-nguoc, nhưng thân bài tổng ôn này không nhắc tới áp lực ngược, hàng đợi có giới hạn hay thời gian chờ ở bất kỳ khối nào (bốn bước, bốn ý xuyên suốt, flow, keyTakeaways). Bài tổng ôn bỏ trọn nửa sau của chặng (\"Thông lượng, quá tải và điểm dừng\") rồi lại hỏi đúng phần ấy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào conceptTable (hoặc một paragraph sau nó) một ý xuyên suốt về quá tải: hàng đợi không giới hạn biến quá tải thành độ trễ vô hạn, nên từ chối sớm và đặt thời gian chờ ở mọi ranh giới. Vị trí này đứng trước aiLab nên chỉ sửa trong khối có sẵn, không thêm khối mới.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].concepts[0].def",
+      "quote": "Chờ khoá, chờ mạng, chờ thu gom rác - máy trông nhàn rỗi trong khi người dùng đang chờ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với chờ khoá và chờ mạng, nhưng sai với thu gom rác: trong lúc dọn, bộ xử lý bận chạy bộ thu gom (luồng ứng dụng dừng, luồng GC chạy), nên máy không trông nhàn rỗi. Bài 146 bo-nho-va-thu-gom-rac chính nó dùng \"Mức sử dụng bộ xử lý giảm xuống trong lúc bị chậm\" làm phương án nhiễu cho câu nhận diện thu gom rác.",
+      "nguon": null,
+      "de_xuat": "Tách GC khỏi câu \"máy trông nhàn rỗi\": \"Chờ khoá, chờ mạng - máy nhàn rỗi trong khi người dùng chờ; thu gom rác thì ngược lại, máy bận nhưng không phải việc của người dùng.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Mức cải thiện có thể đạt được ở phần đó",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu đúng một phần: bài 144 tran-cua-viec-toi-uu dạy rằng tỷ trọng và mức cải thiện \"Nhân với nhau mới ra lợi ích thật\". Người hiểu bài có thể bảo vệ rằng lợi ích kỳ vọng (tỷ trọng × mức cải thiện) mới là tiêu chí. Lời giải có đỡ bằng câu \"chỉ có ý nghĩa khi so giữa những phần đã có tỷ trọng đủ lớn\", nên chưa tới mức khoá sai.",
+      "nguon": null,
+      "de_xuat": "Hỏi rõ thứ tự: \"Tiêu chí nào nên xét đầu tiên khi chọn chỗ sửa?\", hoặc đổi nhiễu thành một sai lầm thuần, ví dụ \"Phần có mã trông phức tạp nhất khi đọc\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Những gì lặp lại nhiều lần trong chặng",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có một paragraph nào: lead → heading \"Bốn bước\" → list → heading → conceptTable → callout → aiLab → flow → closing. Hai heading là nhãn, không phải mệnh đề; không có đoạn nào giải thích vì sao bốn ý xuyên suốt dẫn tới bốn bước (ví dụ trần tỷ trọng giải thích vì sao bước Tìm phải đi trước bước Sửa). Cơ chế chỉ được nêu, đúng mức 2 của T2/T4.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (\"Bốn bước, và bước nào cũng có lý do từ một bài trong chặng\"; \"Bốn ý giải thích vì sao thứ tự này không đảo được\") và thêm paragraph nối list với conceptTable, nối từng ý với bước nó biện minh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Bốn bước này dùng được cho một truy vấn, một dịch vụ, một trang web hay cả một hệ thống.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như chép nguyên lead (\"dùng được cho một truy vấn, một dịch vụ, một trang web hay cả một hệ thống\"), và không phải ví dụ thật: company là \"Cùng một quy trình cho mọi tầng\". Bốn bước còn lặp ba lần (diagram, list ở sections[2], flow ở sections[7]); keyTakeaways[0] lặp gần nguyên list[0] \"đo từ phía người dùng chứ không ở ranh giới hệ thống\".",
+      "nguon": null,
+      "de_xuat": "Dùng realWorldExample cho một ca cụ thể (ví dụ ca trang đơn hàng của aiLab đi trọn vòng với số trước/sau), và để list hoặc flow, không cả hai, mang bốn bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Bài cuối nói đo lại sau mỗi lần sửa.",
+      "loai": "su-pham",
+      "vi_sao": "Bài cuối trước tổng ôn là 159 chi-phi-ha-tang-nhu-mot-chi-so (tiền là chỉ số hiệu năng), bài kế là 158 khi-nao-nen-dung-toi-uu. Ý \"đo lại sau mỗi lần tối ưu\" là trọng tâm của bài 144 (callout \"Nút thắt di chuyển\"), không phải bài cuối chặng. Câu khép vòng đẹp nhưng không khớp giáo trình.",
+      "nguon": null,
+      "de_xuat": "Viết \"Bài đầu nói đo trước, đoán sau. Bài về trần tối ưu nói đo lại sau mỗi lần sửa, vì nút thắt di chuyển.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[3]",
+      "quote": "Dừng: khi đạt mục tiêu đã viết ra từ trước. Rồi quay lại bước một nếu vẫn chưa đủ.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai câu tự mâu thuẫn: đã đạt mục tiêu thì là đủ. Vòng quay lại thuộc về sau bước đo lại khi chưa chạm mục tiêu, như flow ở sections[7] viết đúng (\"quay lại bước Tìm\"). List nói quay lại bước một, flow nói quay lại bước Tìm.",
+      "nguon": null,
+      "de_xuat": "\"Đo lại: chưa chạm mục tiêu thì quay về bước Tìm; chạm rồi thì dừng.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].concepts[2].def",
+      "quote": "Một thao tác rẻ đặt trong vòng lặp đắt hơn một thao tác đắt chạy một lần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phát biểu tuyệt đối trong khi nó phụ thuộc số vòng và tỷ lệ chi phí: một phép đọc bộ nhớ lặp mười lần không đắt hơn một lời gọi mạng. Ý đúng là \"có thể đắt hơn\", điều kiện là số vòng × chi phí mỗi vòng.",
+      "nguon": null,
+      "de_xuat": "\"Chi phí thật là chi phí mỗi lần nhân số lần: một lời gọi rẻ chạy 120 lần có thể đắt hơn một lời gọi đắt chạy một lần.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Xem lại những thay đổi đã triển khai trong thời gian gần đây",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nói ba việc kia \"đều giả định rằng bạn đã biết chậm ở đâu\", nhưng xem thay đổi gần đây không giả định điều đó - nó là bước đầu chuẩn khi điều tra một hồi quy, và bài 177 thay-doi-la-nguyen-nhan-pho-bien-nhat dạy đúng ý ấy. Câu hỏi có giới hạn \"bước đầu tiên\" nên đáp án vẫn bảo vệ được, nhưng lý do loại nhiễu này cần riêng.",
+      "nguon": null,
+      "de_xuat": "Lời giải nói riêng vì sao xem thay đổi gần đây đứng sau: không biết thao tác nào chậm thì không biết thay đổi nào liên quan.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[6].segments[2].error", "ket_qua": "khop", "ghi_chu": "Bài không có khối mã. Tính lại phép Amdahl trong aiLab bằng python3: 0,7/10 + 0,3 = 0,37 → nhanh 2,70 lần, khớp \"khoảng 2,7 lần\"."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "bo-nho-va-thu-gom-rac", "noi_dung": "Bài 146 coi \"Mức sử dụng bộ xử lý giảm xuống trong lúc bị chậm\" là dấu hiệu sai của thu gom rác; bài này xếp thu gom rác vào nhóm \"máy trông nhàn rỗi\"."},
+    {"slug": "do-tin-cay-do-bang-gi", "noi_dung": "Bài 161 mở Chặng 8 về độ tin cậy, trái với câu closing nói chặng sau về cách nhiều người cùng làm việc trên hệ thống."}
+  ],
+  "diem_manh": "aiLab bắt lỗi Amdahl có phép tính đúng (70% giảm mười lần → nhanh 2,7 lần) và flow đi trọn một vòng có mục tiêu viết trước, đúng cơ chế bài dạy.",
+  "giong_van": "Câu ngắn, rõ, tiếng Việt tự nhiên, nhưng thân bài không có đoạn văn nào nên đọc lead + heading + closing nghe như mục lục; câu nối chặng sai chủ đề."
+}

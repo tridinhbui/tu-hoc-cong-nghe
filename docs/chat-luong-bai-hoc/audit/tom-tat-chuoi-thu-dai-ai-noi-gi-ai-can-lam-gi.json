@@ -1,0 +1,89 @@
+{
+  "slug": "tom-tat-chuoi-thu-dai-ai-noi-gi-ai-can-lam-gi",
+  "id": 2263,
+  "unit": "L108-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Chuỗi thư có ý đổi qua nhiều thư; ý cuối cùng mới là ý thật.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc 'ý cuối cùng thắng' bị nói tuyệt đối: thư mới nhất nhắc tới một việc có thể chỉ là một đề xuất mới, một câu hỏi lại hoặc một nhánh trả lời song song chưa ai đồng ý. Chính bài dạy phân biệt câu hỏi và cam kết, nhưng quy tắc chốt lại không kèm điều kiện đó, nên người học có thể lấy một đề xuất ở thư cuối làm quyết định.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'ý được chốt (có người đồng ý) muộn nhất mới là ý thật', và nêu trường hợp thư cuối chỉ là đề xuất hoặc chuỗi bị tách nhánh trả lời.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Trợ lý nén cả chuỗi thành vài dòng và đôi khi chọn nhầm ý cũ hoặc coi một câu hỏi như một cam kết.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích vì sao trợ lý chọn nhầm ý cũ (ví dụ: mỗi thư trả lời trích lại toàn bộ thư trước nên đề xuất cũ xuất hiện nhiều lần hơn quyết định mới; thư đầu thường dài và chi tiết hơn thư chốt). Thiếu bước 'vì sao' khiến bài ở mức trực giác.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích nguồn gốc lỗi: phần trích dẫn lặp lại, thư chốt ngắn kiểu 'ok, Hoa làm nhé', và nhánh trả lời song song.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Việc đã nhận: người đó đã nói \"được\" hoặc đã làm.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list (sections[5]) và comparison (sections[6]) là hai khối liệt kê đứng liền nhau không có đoạn nối, và list đứng ngay sau flow; cả bài chỉ có một heading nên đọc heading không ra dàn ý lập luận (chuẩn mục 2 luật 1–2). List bốn loại việc cũng không được nối với flow hay aiLab.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho từng phần (vì sao tóm tắt sai, cách lập bảng, cách dò) và một paragraph nối list bốn loại việc với bước 'Tách hỏi và nhận' của flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Ý cuối cùng trong chuỗi thư mới là ý thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu lặp ở closing, keyTakeaways[0], feynman.oneLiner và summary.keyIdea; closing không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn, ví dụ chi phí của một dòng gán sai khi bảng đã đến cả nhóm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì mọi chuỗi thư đều chứa thông tin sai do người viết cố ý",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu không phải sai lầm người học thật sự mắc mà gần như vô lý, bị loại ngay: quiz[4].options[0] 'Bỏ cột hạn để nhóm khỏi tranh cãi về ngày tháng', practicePrompt.options[3] 'Việc do cấp trên giao vì cấp trên không bao giờ đổi ý', quiz[3].options[0] 'Một lỗi chính tả trong tên người'. Câu hỏi bốn phương án thành ba hoặc hai (AGENTS.md luật 3–4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Vì trợ lý chỉ đọc được thư mới nhất', 'Dò các dòng không có hạn trước vì chúng dễ bị bỏ sót', 'Thư có nhiều người trả lời đồng ý nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Đưa đủ chuỗi thư, kể cả phần trả lời ở dưới cùng, để trợ lý không bỏ mất thư quyết định cuối.",
+      "loai": "bien-tap",
+      "vi_sao": "Mơ hồ về vị trí: với thư trả lời kiểu trích dẫn (top-posting) thư mới nhất nằm trên cùng, phần dưới cùng là lịch sử cũ; trong chế độ xem hội thoại thì ngược lại. Người học có thể hiểu sai đâu là thư quyết định cuối.",
+      "nguon": null,
+      "de_xuat": "Viết 'kể cả những thư trả lời mới nhất' thay vì nói theo vị trí trên/dưới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống một bảng việc ai-việc-hạn-thư nào được giữ xuyên suốt từ câu mở đầu, aiLab tới scenario, và lỗi 'câu hỏi bị đọc thành cam kết' là một sai lầm thật được dạy cụ thể.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng nói chuyện với đồng nghiệp; nhưng chỉ một heading và cùng một câu chốt lặp bốn lần khiến phần dạy nghe như danh sách hơn là lập luận."
+}

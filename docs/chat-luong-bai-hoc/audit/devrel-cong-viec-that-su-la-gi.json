@@ -1,0 +1,140 @@
+{
+  "slug": "devrel-cong-viec-that-su-la-gi",
+  "id": 1711,
+  "unit": "L070-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 2},
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều mô tả hình thức và đều đúng ở bề mặt.",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu hỏi 'Điều gì phân biệt quan hệ nhà phát triển với tiếp thị sản phẩm?' không giới hạn 'cốt lõi/quan trọng nhất', và lời giải tự nhận ba nhiễu đều đúng. 'Nhắm tới đối tượng kỹ sư' thật sự là một điểm phân biệt, nên người hiểu bài chọn nó vẫn bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'Điểm phân biệt cốt lõi, về nghĩa vụ, là gì?' hoặc viết lại ba nhiễu thành những phân biệt sai thật (vd. 'DevRel không được nói về giá', 'DevRel chỉ làm việc sau khi bán').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều là yếu tố làm nó tệ thêm.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao giấu giới hạn của sản phẩm lại đắt hơn với đối tượng kỹ sư?' không giới hạn 'cơ chế gốc', còn lời giải thừa nhận ba nhiễu (kỹ sư hoài nghi hơn, tin sai lan nhanh trong cộng đồng kỹ thuật...) đều là lý do đúng. Đây là nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm 'cơ chế gốc' vào câu hỏi, hoặc thay các nhiễu bằng nhận định sai thật (vd. 'Vì kỹ sư không đọc tài liệu nên không bao giờ phát hiện').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Hai lựa chọn giữa là biểu hiện cụ thể của cùng một chuyện.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí ('hai lựa chọn giữa'), trong khi balanceLessonQuizzes đảo thứ tự phương án quiz lúc dựng. Lời giải còn tự nhận hai nhiễu ('tập trung vào các kênh có lượng người xem lớn', 'giảm thời gian hỗ trợ kỹ thuật') là hệ quả thật của việc bị đo bằng chỉ số tiếp thị, tức nhiễu cũng đúng với câu hỏi 'Điều gì xảy ra'.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung, và thay hai nhiễu đó bằng hệ quả sai (vd. 'Đội được tăng ngân sách vì số liệu đẹp nên làm tốt hơn').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao nghĩa vụ công bố thay đổi lại thuộc về đội này?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không có một câu nào về công bố thay đổi hay về việc im lặng bị đọc là che giấu; khái niệm này chỉ xuất hiện trong chính câu quiz và lời giải. Người học bị hỏi điều chưa được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau phần 'Nghĩa vụ riêng' nói vì sao kênh DevRel là nơi người ngoài chờ thông báo thay đổi (nối sang bài 2), hoặc bỏ câu này.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Một đội quan hệ nhà phát triển bị đo bằng chỉ số tiếp thị sẽ làm việc của tiếp thị, và mất đúng thứ khiến nó tồn tại: lòng tin của kỹ sư bên ngoài.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters, và câu này còn lặp lại ở quiz[4].options, summary.commonMistake, keyTakeaways[4]. Hai vị trí đầu trang đọc liền nhau là cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để nêu câu hỏi bài trả lời (ba nhóm người, nghĩa vụ nói giới hạn, cách đo) thay vì lặp whyItMatters.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba nhóm người",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading, đều là nhãn ('Ba nhóm người', 'Nghĩa vụ riêng của vai trò này'), không thành mạch lập luận. Thân bài không có paragraph nào giải thích cơ chế: list → callout → comparison → exercise. Phần đo lường (chủ đề của bài tập và closing) không có heading hay đoạn dạy riêng.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. 'Nhóm dễ đo nhất được đầu tư nhiều nhất, nhóm quyết định nhiều nhất thì không') và thêm một heading + paragraph 'Đo bằng thứ kỹ sư làm được' trước phần đo; đoạn mới đặt trước exercise là thêm khối trước khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Ba chỉ số hoạt động kia đều tăng được bằng cách làm nhiều hơn mà không đổi kết quả gì",
+      "loai": "bien-tap",
+      "vi_sao": "'Ba chỉ số hoạt động kia' trỏ tới thứ thân bài chưa từng giới thiệu (nó chỉ có trong phương án quiz[2]); câu như chép từ quiz[2].explanation. Closing gánh phần dạy về đo lường thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Dạy chỉ số đầu ra so với chỉ số hoạt động trong thân bài; closing thêm một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Nhóm ít được đầu tư nhất lại là nhóm quyết định nhiều nhất: người đang gặp sự cố lúc hai giờ sáng.",
+      "loai": "su-pham",
+      "vi_sao": "'Ví dụ thực tế' không phải một trường hợp thật (company là 'Nhóm đang gặp sự cố') và lặp gần nguyên văn callout sections[3] lẫn quiz[1].explanation.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ thật về trang lỗi/trang giới hạn của một nền tảng API, hoặc ít nhất một tình huống cụ thể không lặp callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.text",
+      "quote": "Không cần nói ra giới hạn của sản phẩm. Người nghe hiếm khi kiểm được ngay.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: tiếp thị vẫn bị ràng buộc bởi luật quảng cáo về thông tin gây hiểu lầm do bỏ sót. Đặt thành đối lập tuyệt đối với DevRel dễ khiến người học nghĩ tiếp thị được phép giấu giới hạn.",
+      "nguon": null,
+      "de_xuat": "Viết thành 'Thường chọn nêu điểm mạnh; giới hạn chỉ cần không bị nói sai'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.outcome.choices[0].label",
+      "quote": "Hiện chưa hỗ trợ, đây là cách tạm thời và kế hoạch dự kiến",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn 'tốt' của scenario kèm 'kế hoạch dự kiến', trong khi practicePrompt.explanation gọi việc nói tính năng đang được cân nhắc cho tương lai là 'một lời hứa ngầm mà bạn không kiểm soát được'. Hai chỗ trong cùng bài dạy ngược nhau về việc có nên nhắc kế hoạch.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'và kế hoạch dự kiến' khỏi lựa chọn tốt, hoặc nói rõ trong practicePrompt khi nào được nêu kế hoạch (đã có mốc công khai).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ ba là cách phổ biến nhất",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí. practicePrompt không bị đảo nên hiện vẫn trỏ đúng ('đang được cân nhắc cho các phiên bản trong tương lai'), nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Hứa rằng tính năng đang được cân nhắc là cách phổ biến nhất...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[6] exercise.starter", "ket_qua": "lech", "ghi_chu": "In 'Tới được kết quả đầu tiên: 8' và 'Thời gian trung vị (phút): 33.125' - trượt như mong muốn."},
+    {"where": "sections[6] exercise.solution", "ket_qua": "khop", "ghi_chu": "In đúng expectedOutput (8 / 5 / 20). Không qua được bằng sửa vặt: chỉ lọc None thì trung bình là 53, phải tính trung vị."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python tính trung vị chỉ trên người tới được kết quả gắn đúng luận điểm 'đo bằng thứ kỹ sư làm được' và không qua được bằng một sửa vặt.",
+  "giong_van": "Câu ngắn, rõ, nhưng bài mỏng: hai heading là nhãn, không có đoạn giải thích cơ chế, và cùng vài câu lặp lại ở lead, whyItMatters, realWorldExample, quiz và closing."
+}

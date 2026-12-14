@@ -1,0 +1,145 @@
+{
+  "slug": "cong-thuc-chay-dung-nhung-ket-qua-sai-dong-cuoi-bi-bo-qua",
+  "id": 2637,
+  "unit": "L145-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tổng thiếu doanh thu của 40 dòng cuối",
+      "loai": "ky-thuat",
+      "vi_sao": "Với 240 dòng dữ liệu (tiêu đề ở dòng 1, dữ liệu dòng 2–241) và vùng D2:D200, số dòng bị bỏ sót là 41 (201–241), đã đếm lại. Chính quiz[2] và practicePrompt khoá 41 và gọi đáp án 40 là lỗi 'quên dòng tiêu đề'; scenario cũng nói '41 dòng bị thiếu'. Thân bài dạy đúng con số mà quiz chấm là sai lầm, nên người học đọc kỹ thân bài sẽ trả lời 40 và bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Thống nhất mọi chỗ thành 41 dòng (hoặc đổi bối cảnh: dán 200 dòng dữ liệu → vùng D2:D201, thiếu 40) và giữ một con số duy nhất trong whyItMatters, lead, feynman, sections[3], realWorldExample, quiz, scenario.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "nếu 40 bao còn nằm ngoài xe thì nó không báo gì",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng mâu thuẫn 40/41: phép so sánh đặt 40 bao bị bỏ sót, trong khi ví dụ của bài thiếu 41 dòng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 41 bao hoặc bỏ con số cụ thể khỏi phép so sánh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bạn dán 200 dòng để tiết kiệm chỗ, nó viết vùng vừa khít 200 dòng. Nó không biết bảng của bạn còn 40 dòng nữa",
+      "loai": "ky-thuat",
+      "vi_sao": "D2:D200 phủ 199 dòng dữ liệu, không phải 'vừa khít 200 dòng'; nếu đã dán 200 dòng dữ liệu (dòng 2–201) thì AI viết D2:D201. Câu này lặp lại đúng lỗi lệch một mà bài muốn dạy người học tránh.",
+      "nguon": null,
+      "de_xuat": "Viết rõ: 'bạn dán 200 dòng đầu, kể cả dòng tiêu đề, nên vùng dừng ở D200 và 41 dòng còn lại nằm ngoài'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "là lỗi phổ biến nhất của công thức do AI viết",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định thống kê ('phổ biến nhất') không có nguồn và không thể kiểm.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'phổ biến nhất' hoặc nói 'là một lỗi hay gặp'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[2]",
+      "quote": "Dòng chèn mới ở cuối bảng không được vùng cũ tính vào.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế then chốt bị bỏ qua: chèn dòng ở GIỮA vùng thì bảng tính tự nới vùng, còn thêm dòng SAU dòng cuối của vùng thì không. Thiếu giải thích này người học không biết vì sao tháng nào vùng cũng thiếu. Bốn mục trong list chỉ được nêu một dòng, không có paragraph nói hệ quả hay cách phát hiện từng loại.",
+      "nguon": null,
+      "de_xuat": "Thêm sau list một paragraph giải thích chèn giữa và thêm cuối khác nhau, và nêu Table/vùng có tên (structured reference) tự nới theo dữ liệu như lựa chọn bên cạnh D:D.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Nhấn xuống cuối bảng, ghi lại số dòng cuối cùng có dữ liệu và trừ dòng tiêu đề.",
+      "loai": "su-pham",
+      "vi_sao": "Bước đếm dòng, phép kiểm trung tâm của bài, không chỉ ra công cụ cụ thể (Ctrl+↓, COUNTA, thanh trạng thái 'Count'); explanation câu mở đầu nhắc 'hàm đếm ô không trống' nhưng thân bài không dạy. Bước 1 đếm số dòng, bước 3 lại so 'dòng kết thúc' với 'dòng cuối' — trộn số đếm với số thứ tự dòng, đúng chỗ sinh lỗi lệch một.",
+      "nguon": null,
+      "de_xuat": "Nêu cụ thể =COUNTA(D:D)-1 hoặc Ctrl+↓, và so cùng một loại số (số thứ tự dòng cuối với dòng kết thúc của vùng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Đổi công thức sang SUM cho bảng ngắn, còn bảng dài dùng hàm khác",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải một sai lầm người học thật sự mắc (luật 3); bị loại ngay. Tương tự quiz[0].options[2] 'chỉ báo lỗi khi bảng có hơn 200 dòng' và quiz[3].options[3] 'Đếm lại số chữ số trong tổng'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Dùng SUBTOTAL thay SUM để tự bỏ qua dòng ẩn' hoặc 'Kéo dài vùng tới dòng cuối của tháng này'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Vùng tham chiếu đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính của bài (cái cân ở cổng kho) nằm trong khối feynman, vốn bị gập vào 'Học sâu hơn' ở cuối trang; thân bài hiển thị chỉ có hai heading dạng nhãn ('Vì sao AI hay viết vùng thiếu', 'Bốn chỗ vùng hay thiếu').",
+      "nguon": null,
+      "de_xuat": "Đưa phép so sánh cái cân thành một câu trong paragraph sau heading đầu; viết heading thành mệnh đề, ví dụ 'Công thức cộng đúng những gì nó được chỉ, không hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Công thức đúng cú pháp vẫn có thể bỏ sót dòng; đếm dòng và đối chiếu tổng là phép kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea và keyTakeaways[0]; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing nói điều mới, ví dụ vì sao mọi phép kiểm phải nằm ngoài chính công thức.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "Đếm bằng python: dữ liệu dòng 2–241, vùng 2–200 phủ 199 dòng, thiếu 41 (201–241); nhiễu 40 = 240-200, 39 = 240-201 đúng số ghi bên cạnh."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "1.250 - 1.040 = 210 triệu, khớp lead và scenario."
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "=SUM(D:D) bỏ qua tiêu đề chữ ở D1; gây tham chiếu vòng nếu ô tổng nằm trong cột D — explanation có nêu điều kiện này. Không có engine bảng tính trên máy để chạy."
+    },
+    {
+      "where": "sections[7].segments[2].text",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "SUM bỏ qua ô trống và ô chữ trong vùng: đúng với Excel và Google Sheets."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Vùng tham chiếu dừng ở dòng 200 trong khi có 240 dòng là lỗi phổ biến nhất của công thức do AI viết — có số liệu nào cho 'phổ biến nhất' không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chọn đúng một lỗi im lặng có thật, có tình huống, aiLab soi lời giải thích bịa của AI và scenario phân biệt vá triệu chứng (D2:D241) với sửa gốc (cả cột).",
+  "giong_van": "Câu ngắn, tự nhiên, đúng giọng đồng nghiệp; nhưng thân bài mỏng, heading là nhãn, và con số 40/41 lệch nhau giữa thân bài và quiz."
+}

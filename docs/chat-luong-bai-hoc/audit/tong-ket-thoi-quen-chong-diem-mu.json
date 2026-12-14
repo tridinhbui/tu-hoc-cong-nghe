@@ -1,0 +1,100 @@
+{
+  "slug": "tong-ket-thoi-quen-chong-diem-mu",
+  "id": 1240,
+  "unit": "L054-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "việc biết tên chúng không tạo ra một lớp phòng vệ nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối, lặp ở sections[2], quiz[0] và keyTakeaways[0]. Nghiên cứu về debiasing (vd. Morewedge và cộng sự 2015) cho thấy huấn luyện nhận diện thiên kiến có giảm được một phần một số thiên kiến; điều đúng là hiểu biết bảo vệ YẾU và không đáng tin, nên cần cơ chế. Ý chính của bài vẫn đứng, chỉ chữ \"không... nào\" là quá đà.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"chỉ tạo ra một lớp phòng vệ mỏng, và nó hỏng đúng lúc bạn bận hay mệt\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "bài này biến bốn bài trước thành cơ chế",
+      "loai": "bien-tap",
+      "vi_sao": "Chặng có năm bài trước bài này (1235-1239). Bài khung lại thành \"bốn thiên kiến\" (bài 2 chứa hai thiên kiến), bỏ qua bài đọc code người khác và bài kiểm thử, trong khi aiLab và comparison lại dùng nội dung của hai bài đó (rà soát chéo, kiểm thử phần tính tiền).",
+      "nguon": null,
+      "de_xuat": "Viết \"biến các bài trước thành cơ chế\", và nói một câu về vai trò của rà soát và kiểm thử trong bộ thói quen.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Hai điểm chung đáng để ý",
+      "loai": "su-pham",
+      "vi_sao": "conceptTable (sections[5]) và comparison (sections[7]) chỉ cách nhau một heading, không có paragraph nối; heading \"Bốn cơ chế\" cũng đi thẳng vào bảng. Mỗi cơ chế chỉ có một dòng định nghĩa, không giải thích từng bước vì sao nó chặn được thiên kiến tương ứng - phần lớn thân bài là liệt kê.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph sau conceptTable chỉ ra vì sao cả bốn cùng thoả tiêu chí ở sections[3]; đổi heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Phi công có hàng nghìn giờ bay vẫn đọc danh sách kiểm trước mỗi chuyến",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ phi công xuất hiện bốn lần gần nguyên văn: realWorldExample, sections[8], quiz[3].explanation và sections[10].intro. Callout sections[2] cũng chép lại explanation câu mở đầu và quiz[0].explanation.",
+      "nguon": null,
+      "de_xuat": "Giữ ví dụ phi công ở một chỗ; ở các chỗ khác thêm góc nhìn mới (vd. danh sách kiểm phẫu thuật của WHO và con số giảm biến chứng, nếu kiểm được nguồn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Chọn bốn cái cùng lúc thì hai tuần nữa bạn làm được không cái nào.",
+      "loai": "bien-tap",
+      "vi_sao": "closing (sections[11]) dòng đầu trùng nguyên văn application.message, dòng sau trùng application.secondary và summary.action cùng ý - closing không thêm góc nhìn nào (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để nối sang chặng sau bằng nội dung, hoặc nêu cách biết sau hai tuần cơ chế đã bám chưa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì ký ức tự sửa lại cho khớp kết quả, nên không viết thì bạn không bao giờ học được",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng mang khẳng định tuyệt đối \"không bao giờ học được\"; người ta vẫn học từ phản hồi bên ngoài (hạn bị trễ, người khác nhắc). Chữ tuyệt đối làm đáp án kém chính xác hơn mức cần.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"...nên không viết thì bạn khó học được từ chính sai lệch của mình\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Bốn cơ chế",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn; cùng với \"Điều khó chịu về cả bốn\" và \"Hai điểm chung đáng để ý\", đọc riêng các heading chưa ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. \"Mỗi thiên kiến có một cơ chế không cần bạn nhớ tới nó\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tiêu chí \"cơ chế nào bắt đầu bằng câu khi bạn nhận thấy thì không phải cơ chế\" là một công cụ đánh giá thật, và aiLab tìm lỗi trong bản kế hoạch bắt người học áp dụng đúng tiêu chí đó.",
+  "giong_van": "Giọng thẳng, câu ngắn, có ví dụ đời thường hợp lý; nhưng thân bài phần lớn là bảng và so sánh, và nhiều câu lặp giữa các trường."
+}

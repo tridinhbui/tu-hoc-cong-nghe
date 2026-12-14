@@ -1,0 +1,122 @@
+{
+  "slug": "du-lieu-nhay-cam-khong-dua-cho-ai",
+  "id": 2513,
+  "unit": "L133-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Dữ liệu không đi theo vì ai quyết định đưa. Nó đi theo vì nằm sẵn trong bảng và bảng được đưa cả vào.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một đoạn giải thích, và nó nói dữ liệu đi theo thế nào chứ không nói dữ liệu đã gửi đi rồi thì ra sao: công cụ có lưu không, lưu bao lâu, có dùng để huấn luyện không, ai xem được nhật ký, bản doanh nghiệp khác bản cá nhân ở đâu. whyItMatters khẳng định \"rẻ hơn nhiều so với thu hồi dữ liệu đã gửi đi\" mà không giải thích vì sao không thu hồi được. Cơ chế rủi ro chỉ được nêu ra, không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau đoạn này, nói ngắn gọn dữ liệu đã gửi đi có thể được lưu, ghi nhật ký hoặc dùng lại ra sao tuỳ theo cài đặt và gói dịch vụ, và vì sao người dùng không tự thu hồi được. Đây cũng là chỗ dạy khái niệm \"công cụ đã được duyệt\" mà scenario dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[2]",
+      "quote": "Bước 3 - Soát cột văn bản tự do xem khách có gõ tên hay số vào không.",
+      "loai": "su-pham",
+      "vi_sao": "Bài lấy chính cột ghi chú làm \"cột cần giữ\" (câu mở đầu, aiLab đánh dấu cột ghi chú là không lỗi). Nhưng cột văn bản tự do là nơi dữ liệu định danh hay lọt vào nhất. Điều này chỉ được giải thích ở node bad_assume của scenario, mà scenario nằm trong mục gập \"Học sâu hơn\"; phần người học thấy chỉ có một dòng trong list, không giải thích. Người học dễ rút ra \"chỉ đưa cột ghi chú là đủ an toàn\".",
+      "nguon": null,
+      "de_xuat": "Thêm một callout \"Bẫy\" trong thân bài, ngay sau aiLab: ghi chú do khách tự gõ có thể chứa tên, số điện thoại, số tài khoản, nên cần soát hoặc lọc cả nội dung cột được giữ, không chỉ bỏ cột.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "trừ cột khỏi tổng ô hoặc đếm sai cột còn lại cho 597 hoặc 400",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi chỉ kiểm phép nhân 200 × 3, không kiểm kỹ năng của bài. Phương án nhiễu 597 (= 600 − 3) không phải một sai lầm có thật: muốn ra 600 thì đã nhân đúng rồi. Lời giải gọi đó là \"trừ cột khỏi tổng ô\", nhưng tổng ô ban đầu là 1.200 và 1.200 − 3 = 1.197 (tính lại bằng python3), nên phần mô tả phép tính không khớp con số.",
+      "nguon": null,
+      "de_xuat": "Thay câu này bằng một câu áp dụng, ví dụ cho một bảng có sáu cột cụ thể và hỏi cột nào giữ, cột nào thay bằng mã, cột nào bỏ. Nếu giữ câu tính, viết nhiễu theo một nhầm lẫn thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Đủ nếu bạn viết hoa câu đó",
+      "loai": "quiz",
+      "vi_sao": "Đây là nhiễu gần vô nghĩa (26 ký tự, cạnh phương án 81 ký tự trong cùng câu), bị loại ngay và lệch dải độ dài của luật 6. quiz[0].options[2] \"AI không đọc được ngày tháng\" cũng không phải nhầm lẫn mà người học thật hay gặp. quiz[0], quiz[3] và quiz[4] có tỷ lệ ngắn nhất/trung bình từ 0,55 đến 0,59.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật, ví dụ \"Đủ nếu công cụ có nút tắt lịch sử trò chuyện\" hoặc \"Đủ nếu dùng tài khoản cá nhân thay vì tài khoản công ty\", và kéo bốn phương án về dải ±20%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Khi quy trình chạy mỗi ngày, bạn không còn nhìn từng dòng dữ liệu đi qua.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này gần như trùng nguyên văn câu đầu của whyItMatters (\"Khi quy trình chạy hằng ngày, bạn không còn nhìn từng dòng dữ liệu đi qua.\"). Tương tự, closing.lines[0] gần như chép lại summary.keyIdea. Chuẩn mục 2 luật 3 yêu cầu mỗi ý chỉ xuất hiện một lần.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng tình huống cụ thể, và viết lại closing[0] để thêm một góc nhìn mới thay vì nhắc lại keyIdea.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Bước 1 - Viết một câu: AI làm gì với bảng này.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước lặp lại flow ở sections[5] và diagram, rồi đứng sát khối closing: hai khối liệt kê liền nhau mà không có đoạn nối (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay nó bằng một paragraph nói điều flow chưa nói, chẳng hạn khi nào phải rà lại, như khi bảng có thêm cột.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao cột thừa đi theo vào AI",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, nên đọc riêng các heading thì không ra dàn ý lập luận nào. Phần còn lại là chuỗi aiLab → flow → callout → list mà không có heading dẫn.",
+      "nguon": null,
+      "de_xuat": "Thêm các heading dạng mệnh đề, ví dụ \"Thay tên bằng mã: AI không thấy, bạn vẫn ghép được\" và \"Câu dặn trong prompt không phải chính sách dữ liệu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Không, cách công cụ xử lý dữ liệu do quy định của nó và của công ty",
+      "loai": "bien-tap",
+      "vi_sao": "Câu thiếu động từ: \"do quy định ... [quyết định]\".",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Không, cách công cụ xử lý dữ liệu do chính sách của nó và quy định công ty quyết định\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[4].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 200×6=1200, 200×3=600, 600−3=597, 200×2=400. Các số ghi cạnh phương án đều đúng; riêng mô tả \"trừ cột khỏi tổng ô\" trong lời giải lại cho 1197."
+    },
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise, và không câu hỏi nào chứa mã."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh với việc che số thẻ trước khi nhờ bạn xem hợp đồng dễ hiểu, và aiLab rà từng cột cụ thể cho người học một thao tác dùng ngay được.",
+  "giong_van": "Câu ngắn, tự nhiên, có chủ ngữ rõ, nhưng thân bài mỏng: một heading, một đoạn, rồi tới chuỗi khối hướng dẫn lặp ý nhau."
+}

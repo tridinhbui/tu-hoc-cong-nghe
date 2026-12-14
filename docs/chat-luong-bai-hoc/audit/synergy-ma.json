@@ -1,0 +1,119 @@
+{
+  "slug": "synergy-ma",
+  "id": 1052,
+  "unit": "L042-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 1, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 2},
+  "total": 48.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "summary.keyIdea",
+      "quote": "Chi phí di trú trả ngay và ước đúng; lợi ích trải dài và ước quá lạc quan",
+      "loai": "ky-thuat",
+      "vi_sao": "Ý chính của bài (lặp lại ở closing[0] và ở explanation câu mở đầu: 'gần như luôn ước đúng') mâu thuẫn với chính bài: sections[4].items[1] dạy 'Nhân đôi thời gian di trú so với ước lượng đầu tiên, và nhân đôi luôn chi phí', realWorldExample kể việc gộp 'mất mười tám tháng thay vì sáu', tình huống dạy gấp đôi 3 tháng thành 6. Chi phí và thời gian di trú bị ước thấp là hiện tượng phổ biến; dạy rằng nó được ước đúng là sai ở đúng luận điểm trung tâm.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành 'Chi phí di trú trả ngay và thường bị ước thấp; lợi ích trải dài và bị ước quá cao - hai sai số cùng chiều làm thương vụ trông đẹp hơn thật', sửa đồng bộ closing[0] và explanation.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Chi phí trả cho nhà cung cấp trong giai đoạn chạy song song cả hai hệ thống",
+      "loai": "dap-an",
+      "vi_sao": "Biểu đồ sections[9] đặt 'Nuôi hai hệ thống thêm' cạnh 'Duy trì lớp tương thích' và caption gọi chúng là 'hai khoản chi ngược chiều'. Theo chính bài, chi phí chạy song song là một chi phí ngược chiều, nên nhiễu này cũng đúng. Lời giải còn nói nhóm này 'là hệ quả lâu dài chứ không phải một khoản chi', mâu thuẫn với caption.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một khoản không phải do việc gộp sinh ra (ví dụ chi phí vận hành vốn có của hệ thống được giữ lại), và thống nhất thuật ngữ giữa caption biểu đồ và sections[5]–[6].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì người ước lượng biết rõ phần trùng lặp nhưng không biết phần ngoại lệ của bên kia",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi về lợi ích bị ước cao, nhưng đáp án và lời giải ('quyết định việc gộp mất sáu tháng hay mười tám tháng') nói về thời gian/chi phí di trú bị ước thấp. Lý do thân bài đưa ra cho lợi ích bị ước cao là phần 'làm được việc mới' phụ thuộc điều kiện không ai kiểm soát (sections[2]) - không có trong bốn phương án. Đáp án không khớp câu hỏi và không khớp phần dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Vì một nửa con số thường là lợi ích do làm được việc mới, vốn phụ thuộc nhiều điều kiện không ai kiểm soát', hoặc đổi câu hỏi thành 'Vì sao việc gộp thường kéo dài hơn kế hoạch?'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Mức lợi ích ổn định sau khi gộp xong nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm 'mức lợi ích ổn định' không xuất hiện trong thân bài; thân bài chỉ nói lợi ích tính từ ngày tắt hệ thống cũ và lớp tương thích 'luôn sống lâu hơn kế hoạch', chưa bao giờ nói con số ổn định cần cả hai điều kiện. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout sections[7] định nghĩa mức ổn định (hệ thống cũ đã tắt và lớp tương thích đã gỡ), hoặc đổi câu hỏi sang điều bài đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Bằng tổng lợi ích của nhiều năm, chưa quy về hiện tại và chưa trừ phần không đạt",
+      "loai": "su-pham",
+      "vi_sao": "'Quy về hiện tại' (chiết khấu) chỉ xuất hiện ở câu mở đầu và summary.commonMistake; thân bài không giải thích vì sao và cách quy một dòng lợi ích nhiều năm về hiện tại, nên quiz hỏi một cơ chế bài chỉ nêu tên.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[2] bằng một câu kèm số: 400 triệu mỗi năm trong ba năm không bằng 1,2 tỷ trả hôm nay.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "interactiveType",
+      "quote": "multiples",
+      "loai": "su-pham",
+      "vi_sao": "interactiveType này dựng widget InteractiveMultiples 'Từ hệ số so sánh ra số máy mỗi vùng' (ước lượng dung lượng theo dịch vụ tham chiếu) ở mục Thử nghiệm tương tác - không liên quan gì tới việc ước lượng lợi ích khi gộp hai dịch vụ. Đây là dấu vết của bài tài chính cũ (bội số M&A).",
+      "nguon": null,
+      "de_xuat": "Bỏ interactiveType khỏi bài này hoặc đổi sang một widget đúng chủ đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Nhân đôi thời gian di trú so với ước lượng đầu tiên, và nhân đôi luôn chi phí",
+      "loai": "su-pham",
+      "vi_sao": "Phần cơ chế của bài là hai list nối nhau chỉ qua heading (sections[4] và [6]); năm nhát cắt và bốn chi phí ngược chiều được nêu mà không giải thích vì sao (vì sao gấp đôi, vì sao hệ thống gộp phức tạp hơn cả hai). Toàn bài chỉ có một paragraph.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list sections[6] thành paragraph giải thích cơ chế phạm vi hỏng và hai tập ngoại lệ; thêm một câu lý do cho hệ số nhân đôi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Chi phí di trú trả ngay và ước đúng; lợi ích trải dài và ước quá lạc quan.",
+      "loai": "bien-tap",
+      "vi_sao": "closing[0] chép nguyên summary.keyIdea; keyTakeaways[0]–[2] chép gần nguyên các mục của list sections[4]. Cùng một câu xuất hiện ở nhiều vị trí mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm hệ quả (vì sao ngày tắt hệ thống cũ là điều kiện để bắt đầu), không lặp keyIdea.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Gộp hai dịch vụ tốn thêm 30% công sức so với để nguyên.",
+      "loai": "bien-tap",
+      "vi_sao": "Tiền đề con số 30% không được dùng ở phương án hay lời giải và khó hiểu (30% của cái gì, trong bao lâu); bài cũng thiếu whyItMatters và dùng 'thương vụ' (từ của M&A) cho việc gộp dịch vụ, tiếng Việt kỹ thuật không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "Bỏ con số hoặc nêu rõ là chi phí di trú; thay 'thương vụ gộp' bằng 'việc gộp'; thêm whyItMatters.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[9] chart.data", "ket_qua": "khop", "ghi_chu": "Tính lại: trên slide 40 + 40 = 80; sau khi cắt 34 + 0 − 6 − 8 = 20, khớp dòng Tổng. Bài không có mã."}
+  ],
+  "cau_can_tra_nguon": [
+    "Phần lớn thương vụ gộp không đạt con số đã hứa, và lý do gần như luôn giống nhau. — có số liệu nào cho việc gộp dịch vụ phần mềm (không phải M&A doanh nghiệp) không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống nhiều nhánh dạy đúng thao tác thật (chỉ tính phần bớt trùng lặp, tính lợi ích từ ngày tắt hệ thống cũ, ghi người phụ trách và ngày tắt) và biểu đồ cột cho thấy con số slide co lại thế nào.",
+  "giong_van": "Câu rõ và tự nhiên nhưng thân bài chủ yếu là hai list, ý chính lặp nguyên văn giữa summary và closing, và còn dấu vết từ ngữ M&A ('thương vụ', slug synergy-ma)."
+}

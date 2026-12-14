@@ -1,0 +1,108 @@
+{
+  "slug": "hoi-them-de-bat-ai-neu-cho-chua-chac",
+  "id": 2308,
+  "unit": "L112-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].steps[2].detail",
+      "quote": "Tìm các câu nói chắc ở bản thường mà bản tách xếp vào 'suy đoán'. Đó là chỗ AI vốn đoán.",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai câu trả lời là hai lần sinh độc lập; nhãn 'suy đoán/có nguồn' ở lần thứ hai cũng là chữ mô hình sinh ra, không phải bản ghi về việc lần thứ nhất lấy ý từ đâu. Mô hình không tự quan sát được nguồn gốc của từng câu, và độ tự tin nó nói ra không được hiệu chỉnh tốt. Bài dạy phép so hai bản như một cách 'lôi ra' chỗ AI vốn đoán (flow bước 3, quiz[3] khoá đúng câu này, keyTakeaways[4]) — người học dễ hiểu rằng câu nào bản tách không xếp vào 'suy đoán' thì đáng tin hơn.",
+      "nguon": null,
+      "de_xuat": "Viết lại: nhãn là gợi ý nên kiểm chỗ nào trước, không phải bằng chứng; câu không bị dán nhãn 'suy đoán' vẫn chưa được kiểm. Sửa quiz[3] đáp án đúng và flow bước 3 cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Yêu cầu tách ba nhóm khiến AI phải đánh dấu chỗ nào đã có dấu vết nguồn và chỗ nào là tự nối.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định yêu cầu này 'khiến AI phải' đánh dấu đúng — trong khi AI không có công cụ tìm web thì 'có nguồn' là trí nhớ (có thể là nguồn bịa) và 'không tìm thấy' không phản ánh lượt tìm nào. Bài không phân biệt AI có tìm web với AI không có, đúng là cơ chế quyết định nhãn có ý nghĩa hay không.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] một đoạn: khi AI có tìm web, 'có nguồn' trỏ tới trang nó đã đọc; khi không, nguồn có thể bịa, nên nhãn chỉ là chỗ bắt đầu kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "bỏ hẳn các dòng suy đoán khỏi báo cáo",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế trình bày việc bỏ hẳn mọi dòng suy đoán như cách làm mẫu, trong khi quiz[2] và flow bước 5 dạy rằng suy đoán nên được kiểm hoặc ghi rõ là suy đoán, và 'Xoá hẳn thì mất cả những gợi ý cần kiểm'.",
+      "nguon": null,
+      "de_xuat": "Sửa ví dụ: cô ghi các dòng suy đoán là 'chưa kiểm' hoặc kiểm một dòng đáng giá nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Thêm một dòng vào câu hỏi để AI tách điều có nguồn khỏi điều đoán.",
+      "loai": "bien-tap",
+      "vi_sao": "summary.keyIdea trùng từng ký tự với subtitle; whyItMatters, keyTakeaways[0], comparison.left và feynman.rows[0] cùng nói 'giọng đều'.",
+      "nguon": null,
+      "de_xuat": "Viết keyIdea thêm góc nhìn: nhãn là bản đồ để kiểm, không phải bằng chứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một dòng thêm vào câu hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Một heading-nhãn duy nhất và một paragraph hai câu; không giải thích vì sao AI viết đều giọng (văn trôi chảy không phản ánh độ chắc) hay vì sao ép 'trả lời chắc chắn' đẩy AI bịa — hai ý quiz[0] và practicePrompt dựa vào. Trực giác 'nhân viên báo cáo miệng' nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Mở rộng paragraph sections[3] thành vài đoạn có cụm in đậm: vì sao đều giọng, vì sao ép chắc chắn sinh bịa, nhãn đáng tin tới đâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].parts[1].options[0].text",
+      "quote": "Hãy trả lời chắc chắn, đừng nói là không biết.",
+      "loai": "quiz",
+      "vi_sao": "Ở cả ba phần của aiLab, phương án sai là câu ngắn mang lỗi lộ rõ còn phương án đúng là câu dài cụ thể, nên chọn câu dài nhất là qua.",
+      "nguon": null,
+      "de_xuat": "Viết phương án sai cùng độ dài, mang lỗi tinh hơn (ví dụ yêu cầu tách nhưng không yêu cầu tên nguồn).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Mở báo cáo và tìm xem ý đó có nằm trong đó không",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất (48 ký tự so với 66–68), ngoài dải ±20% (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài một chút bằng nội dung thật, ví dụ 'Mở báo cáo đó và tìm đúng đoạn có ý AI vừa dẫn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Yêu cầu AI 'tách rõ điều có nguồn, điều suy đoán và điều không tìm thấy' làm nó đánh dấu đúng ranh giới — có nghiên cứu nào cho thấy nhãn độ chắc chắn tự nêu của LLM khớp với độ đúng thật, và khớp tới mức nào?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kỹ thuật cụ thể dùng được ngay, có scenario dạy cả hai bẫy (suy đoán thành sự thật, nhãn 'có nguồn' gán sai) và quiz hỏi tình huống chứ không hỏi định nghĩa.",
+  "giong_van": "Giọng gần gũi, câu ngắn; thân bài hiển thị quá mỏng và lặp ý 'giọng đều' ở nhiều trường."
+}

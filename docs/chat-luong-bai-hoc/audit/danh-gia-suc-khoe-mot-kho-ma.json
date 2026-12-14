@@ -1,0 +1,124 @@
+{
+  "slug": "danh-gia-suc-khoe-mot-kho-ma",
+  "id": 1105,
+  "unit": "L045-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì con số độ phủ có thể được cấu hình để loại trừ những phần khó kiểm thử",
+      "loai": "quiz",
+      "vi_sao": "Điều này đúng (coverage cho phép omit/exclude, pragma no cover) và là một lý do thật để không tin con số; options[2] 'đọc kiểm thử giúp bạn hiểu nhanh hành vi mong đợi' cũng đúng. Câu hỏi 'Vì sao nên...' không giới hạn, nên có ít nhất hai nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay hai nhiễu bằng sai lầm thật (vd. 'vì độ phủ cao luôn đi kèm kiểm thử chất lượng thấp') hoặc hỏi 'lý do chính bài nêu'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "Nhiều người cùng sửa một tệp - chuyện bình thường ở phần lõi của mọi dự án.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: các nghiên cứu về quyền sở hữu mã thường thấy tệp có nhiều người đóng góp nhỏ lẻ đi kèm nhiều lỗi hơn, và chính bài này coi 'phần nào bị sửa liên tục' là tín hiệu. Khẳng định 'không đáng lo' không kèm điều kiện.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: nhiều người sửa ở lõi là bình thường, nhưng kết hợp với sửa liên tục và quay lại gấp thì là điểm nóng cần đọc.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].title",
+      "quote": "Bốn việc theo thứ tự, và mỗi việc cho biết điều gì",
+      "loai": "bien-tap",
+      "vi_sao": "Flow lặp lại gần nguyên văn bốn mục của list sections[4] (nửa giờ/hai ngày/hỏi ba người, lịch sử ba tháng, năm bài kiểm thử); paragraph sections[8] cũng trùng quiz[3].explanation và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Giữ một trong hai (list hoặc flow), dùng chỗ còn lại để dạy cách đọc từng thứ (lệnh, dấu hiệu cụ thể).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Chạy dự án lần đầu và bấm giờ.",
+      "loai": "su-pham",
+      "vi_sao": "List sections[4] và comparison sections[5] là hai khối liệt kê liền nhau không có đoạn nối (luật hình dạng 1); heading 'Bốn thứ, theo thứ tự' là nhãn.",
+      "nguon": null,
+      "de_xuat": "Chèn paragraph giữa list và comparison nói cách đọc lịch sử dẫn tới dấu hiệu đáng lo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[0].label",
+      "quote": "1. Lịch sử kho: hành vi thật của đội",
+      "loai": "su-pham",
+      "vi_sao": "Diagram đánh số lịch sử là 1, chạy lần đầu là 3, trong khi list và flow 'theo thứ tự' đặt chạy lần đầu trước; hai thứ tự mâu thuẫn nhau.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một thứ tự và nói vì sao chọn thứ tự đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Đọc lịch sử ba tháng gần nhất: bản thay đổi lớn hay nhỏ, có bản quay lại gấp lúc tối và cuối tuần không, phần nào bị sửa liên tục.",
+      "loai": "su-pham",
+      "vi_sao": "Không chỉ cách đọc: không có lệnh git nào (git log --since, tìm commit revert, đếm tệp hay đổi) nên người học không biết làm việc này trong một buổi bằng gì.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code bash ngắn với hai-ba lệnh git log và chú thích đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.text",
+      "quote": "Nhiều bản quay lại gấp vào buổi tối và cuối tuần.",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ tự dịch không kèm gốc: 'bản quay lại' (revert), 'quy trình tự động' (CI pipeline), 'độ phủ' (coverage), 'bản thay đổi' lẫn với 'commit'.",
+      "nguon": null,
+      "de_xuat": "Giữ revert, CI, coverage ít nhất ở lần xuất hiện đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Số lượng bản thay đổi giảm dần đều theo thời gian, cho thấy dự án đang dần bị bỏ bê",
+      "loai": "quiz",
+      "vi_sao": "Tín hiệu này không được thân bài nhắc tới và lời giải không bác nó; người học không có cơ sở để loại.",
+      "nguon": null,
+      "de_xuat": "Bác nó trong explanation (giảm dần có thể chỉ là sản phẩm ổn định) hoặc thay bằng nhiễu bài đã dạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì nó cho biết dự án có được ghi tài liệu hướng dẫn đầy đủ hay không",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần, và chính scenario của bài (biến môi trường không có trong tài liệu) minh hoạ điều đó; lời giải không nói vì sao nó chưa đủ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào explanation: tài liệu chỉ là một nguyên nhân của ma sát.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Nhiều người cùng sửa một tệp - chuyện bình thường ở phần lõi của mọi dự án. — nghiên cứu ownership (nhiều người đóng góp nhỏ ↔ lỗi) có mâu thuẫn không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario một buổi chiều có số liệu cụ thể (40 phút, bốn bản revert ở module thanh toán, độ phủ 91%) và kết thúc tốt dựa trên ba bằng chứng.",
+  "giong_van": "Rõ và tự nhiên, nhưng cùng bốn ý lặp ở list, flow, diagram, keyTakeaways và realWorldExample; thuật ngữ Anh bị dịch hết."
+}

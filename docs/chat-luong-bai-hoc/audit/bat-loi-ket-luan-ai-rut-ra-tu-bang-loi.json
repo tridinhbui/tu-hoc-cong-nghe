@@ -1,0 +1,108 @@
+{
+  "slug": "bat-loi-ket-luan-ai-rut-ra-tu-bang-loi",
+  "id": 2167,
+  "unit": "L098-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 3, "T6": 3},
+  "total": 75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "C là 1%, bằng một phần ba của A (= 4 ÷ 400, sai một bậc)",
+      "loai": "quiz",
+      "vi_sao": "4 ÷ 400 = 1% đúng, nhưng 1% chỉ 'bằng một phần ba của A' nếu A cũng bị tính lệch một bậc (6 ÷ 200 = 3%); phương án không ghi phép tính đó, nên đặt cạnh A = 0,3% thì vế sau tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Ghi đủ phép tính của sai lầm: 'C là 1% (= 4 ÷ 400, sai một bậc), cao gấp ba A' hoặc kèm '(A = 6 ÷ 200 = 3%)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Máy B: 0,5% (= 12 ÷ 2.400, lấy nhầm mẫu số)",
+      "loai": "quiz",
+      "vi_sao": "Mẫu số 2.400 không đến từ đâu trong bảng (chính explanation thừa nhận 'không xuất hiện ở đâu trong bảng'), nên đây không phải sai lầm người học thật sự mắc (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Dùng mẫu số nhầm có thật, ví dụ '0,6% (= 12 ÷ 2.000, chia cho sản lượng của máy A)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "C thấp hơn A vì có 4 lỗi, ít hơn 6 lỗi (so số đếm)",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'So tỷ lệ lỗi của C với A thế nào?' và vế kết luận 'C thấp hơn A' là đúng; chỉ lý do sai. Explanation tự nhận 'tình cờ đúng chiều'. Nhiễu đúng một phần làm câu hỏi phụ thuộc vào việc đọc lý do.",
+      "nguon": null,
+      "de_xuat": "Đổi số để so số đếm dẫn tới kết luận sai chiều, hoặc hỏi 'cách so nào đúng' thay vì 'so thế nào'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Bước 2 - Tính tỷ lệ lỗi cho từng máy trong bảng tính.",
+      "loai": "su-pham",
+      "vi_sao": "List bốn bước lặp lại gần nguyên flow sections[5] (năm bước) và đứng liền closing — hai khối liệt kê liền nhau không đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list bằng callout 'Sai lầm thường gặp' hoặc paragraph về khi nào số đếm vẫn so được (mọi máy cùng sản lượng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: AI đọc bảng nhanh nhưng hay chọn số đếm lớn nhất",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; phần quy trình (flow), giới hạn mẫu nhỏ (callout) và quyết định (scenario) không có heading mệnh đề dẫn dắt.",
+      "nguon": null,
+      "de_xuat": "Mở paragraph/callout bằng cụm in đậm nêu luận điểm, ví dụ '**Mẫu nhỏ thì tỷ lệ nhảy.**'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Máy B chạy gấp ba số giờ của máy A",
+      "loai": "ky-thuat",
+      "vi_sao": "Ví dụ nói theo số giờ chạy nhưng người soát 'chia lỗi cho số sản phẩm'; bài không nói rằng mọi máy phải chia cho cùng một loại mẫu số (sản phẩm hoặc giờ, không trộn).",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow sections[5].steps[0].detail: chọn một mẫu số và dùng cho mọi máy.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "AI không đếm được số lớn hơn mười nên hay đếm sai trong bảng dài",
+      "loai": "quiz",
+      "vi_sao": "Gần với nhiễu vô nghĩa: không người học nào tin AI không đếm được quá mười, nên bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật, ví dụ 'Số đếm không tính tới việc lỗi nặng hay nhẹ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Hai máy bằng nhau vì cùng thuộc một chuyền",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, không ứng với sai lầm có thật khi so tỷ lệ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng '0,25% cả hai (= 18 ÷ 8.000, gộp chung hai máy)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "openingOptions, quiz[0], quiz[4], practicePrompt, sections[4].segments", "ket_qua": "khop", "ghi_chu": "Tính lại bằng python3: 6/2.000 = 0,3%, 12/6.000 = 0,2%, 4/4.000 = 0,1%, 12/2.400 = 0,5%, 4/400 = 1%, 20/10.000 = 0,2%, 9/3.000 = 0,3%, tổng 22. Đúng; riêng vế 'một phần ba của A' ở quiz[4].options[1] không khớp với A = 0,3%."}
+  ],
+  "cau_can_tra_nguon": [
+    "AI thường nêu tên máy có số lỗi đếm được lớn nhất — khẳng định về hành vi AI chưa có nguồn; nên nói là 'có thể' trừ khi có phép thử."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Có giới hạn thật của phương pháp (mẫu nhỏ thì một lỗi làm tỷ lệ xê dịch) và aiLab spotError tách đúng hai loại lỗi: so số đếm và bịa nguyên nhân.",
+  "giong_van": "Rõ, câu ngắn, ví dụ đội bóng dễ hiểu; một bộ số ABC chạy xuyên bài là hợp lý, chỉ thiếu heading và có list lặp flow."
+}

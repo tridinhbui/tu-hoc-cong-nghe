@@ -1,0 +1,111 @@
+{
+  "slug": "viet-bao-cao-su-co-khong-quy-loi-cho-ai",
+  "id": 2173,
+  "unit": "L099-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.bad_keep.text",
+      "quote": "nhật ký ca cho thấy cảnh báo tới lúc 14:35 chứ không phải 14:05",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng một khối scenario, nút s2 nói \"Nhật ký cho thấy cảnh báo hiện lúc 14:05, ca chiều bắt đầu xử lý lúc 14:35\", và practicePrompt cũng ghi cảnh báo lúc 14:05. Nhánh sai lại dựa trên nhật ký nói ngược lại, nên dữ kiện của tình huống tự mâu thuẫn ngay trong bài dạy về việc ghi đúng mốc giờ.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhánh bad_keep cho khớp nhật ký: ví dụ chị Lan phản đối vì nhật ký cho thấy chị nhận việc lúc 14:35 do đang xử lý cảnh báo khác, chứ không phải chậm vô cớ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đó là lý do trung tính không phải chuyện lịch sự mà là chuyện chất lượng dữ liệu.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là đoạn cơ chế duy nhất của bài và chỉ nêu một hệ quả. Bài không giải thích vì sao \"quên\" hay \"chậm\" không phải nguyên nhân (đó là triệu chứng của hệ thống: hướng dẫn thiếu, hai cảnh báo cùng lúc), không gọi tên khái niệm blameless postmortem, và không nói giới hạn của nó (trung tính không có nghĩa là bỏ qua vi phạm cố ý).",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này thành 2-3 đoạn mở bằng cụm in đậm: vì sao lỗi người là điểm bắt đầu chứ không phải kết luận; thuật ngữ blameless postmortem; trung tính khác với miễn trách nhiệm khi có vi phạm cố ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Nên có: giờ, sự kiện, việc đã làm, kết quả, việc tiếp theo và người phụ trách từng việc.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy báo cáo chỉ gồm diễn biến theo giờ. Mẫu báo cáo sự cố phổ biến (ví dụ mẫu postmortem kiểu SRE) mở bằng một đoạn tóm tắt và tác động (dừng bao lâu, ảnh hưởng gì) trước dòng thời gian; người đọc không có mặt như sếp cần đoạn đó trước tiên. Bỏ phần này là quá đơn giản hoá cấu trúc.",
+      "nguon": null,
+      "de_xuat": "Thêm vào list (làm giàu trong khối) một ý: mở báo cáo bằng hai câu tóm tắt và tác động, rồi mới tới diễn biến theo giờ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Nhờ AI xếp các sự kiện theo thời gian, mỗi dòng một sự việc, ghi \"chưa rõ\" nếu thiếu mốc.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói về việc nhờ AI dựng bản nháp nhưng không cho thấy câu yêu cầu gửi AI, cũng không có một bản báo cáo hoàn chỉnh mẫu nào; người học chỉ thấy các câu rời được viết lại.",
+      "nguon": null,
+      "de_xuat": "Làm giàu detail của bước này bằng một câu prompt mẫu, và thêm vào realWorldExample hoặc closing một bản báo cáo ngắn 5-6 dòng hoàn chỉnh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao ngôn ngữ trung tính quan trọng",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; trực giác nằm trong khối feynman, vốn bị gập vào mục \"Học sâu hơn\" nên phần lớn người học không thấy. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 heading này thành mệnh đề (vd. \"Báo cáo chỉ tên người dạy mọi người giấu bớt sự thật\") và đưa trực giác tường thuật trận bóng vào lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Báo cáo tốt kể việc theo giờ, bằng ngôn ngữ trung tính, và có người có mặt kiểm lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"kể việc theo trình tự, trung tính\" xuất hiện ở whyItMatters, summary.keyIdea, feynman.oneLiner, keyTakeaways[0..2] và closing; closing chép gần nguyên keyTakeaways thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing[0] để thêm một góc mới, vd. báo cáo trung tính là thứ khiến lần sau người ta dám báo sớm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "95 phút (= 15:20 − 13:45, lấy nhầm mốc bắt đầu)",
+      "loai": "quiz",
+      "vi_sao": "Mốc 13:45 không xuất hiện ở đâu trong câu hỏi hay bài, nên đây không phải sai lầm người học thật sự mắc. Phương án đúng \"75 phút (= 15:20 − 14:05)\" lại ngắn nhất rõ rệt (25 ký tự so với 45-53).",
+      "nguon": null,
+      "de_xuat": "Đổi thành một nhầm lẫn có thật, vd. \"115 phút (= 15:20 − 14:05 đọc 1:15 thành 1,15 giờ = 115)\" hoặc đọc giờ:phút như số thập phân; kéo dài phương án đúng bằng diễn giải 1 giờ 15 phút.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[4].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã; tính lại bằng python3: 15:20−14:05 = 75, và 85, 65, 95 đều đúng với phép tính ghi kèm."
+    },
+    {
+      "where": "sections[7].nodes.s2.text",
+      "ket_qua": "khop",
+      "ghi_chu": "14:05→14:35 = 30 phút, 14:05→15:20 = 75 phút, khớp câu mở scenario."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống có mốc giờ cụ thể và nhánh \"điền lý do hợp lý nhất\" dạy đúng thói quen ghi \"chưa rõ\" thay vì đoán.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ gần đời sống xưởng; nhưng ý chính bị nhắc lại ở năm trường và chỉ có một heading."
+}

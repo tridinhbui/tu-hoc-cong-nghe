@@ -1,0 +1,174 @@
+{
+  "slug": "kiem-tra-gia-dinh-ai-ngam-dat",
+  "id": 1272,
+  "unit": "L058-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "hai cái đầu xuất hiện với tần suất cao hơn hẳn",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải gọi phương án theo vị trí trong khi thứ tự phương án quiz bị balanceLessonQuizzes đảo; hơn nữa đáp án gộp \"bộ nhớ\" và \"đồng thời\" (mục 1 và 3 của list thân bài), không phải \"hai cái đầu\" theo nghĩa nào.",
+      "nguon": null,
+      "de_xuat": "Gọi tên: \"dữ liệu nhỏ và không có gọi đồng thời xuất hiện thường hơn hẳn\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì các giả định đó có trong dữ liệu huấn luyện nên nó lặp lại chúng theo thói quen",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections[6].right: \"Loại mã đó chiếm phần lớn dữ liệu huấn luyện, nên nó cũng chiếm phần lớn thứ mô hình sinh ra\") và quiz[4].explanation dạy đúng điều này. Nhiễu cũng đúng; explanation câu này cũng nói \"mặc định phổ biến nhất trong dữ liệu\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ \"Vì nó được lập trình sẵn một danh sách giả định mặc định\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì nêu ràng buộc trước giúp bạn không phải sửa lại nhiều lần sau đó",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vì sao nên...\" không giới hạn; đây là một lý do đúng (hệ quả trực tiếp của đáp án). options[0] \"được ghi nhớ và áp dụng cho những yêu cầu tiếp theo\" cũng đúng trong cùng một cuộc trò chuyện. explanation không bác cả hai.",
+      "nguon": null,
+      "de_xuat": "Viết lại hai nhiễu thành hiểu nhầm thật (ví dụ \"Vì mô hình bỏ qua ràng buộc nêu ở lượt sau\"), hoặc hỏi \"cơ chế nào\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "mỗi ràng buộc bạn nêu ra ngay từ đầu là một giả định nó không phải tự điền",
+      "loai": "su-pham",
+      "vi_sao": "quiz[3] hỏi về nêu ràng buộc từ đầu, nhưng ý này chỉ có ở closing. Heading sections[7] \"Hai cách xử lý\" hứa hai cách mà thân bài chỉ đưa một (hỏi thẳng); cách thứ hai nằm ở closing.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph thứ hai dưới heading sections[7] dạy cách nêu ràng buộc, kèm một ví dụ câu yêu cầu (chèn trước exercise sections[9] thì đổi chỉ số khối thực hành).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Giả định nào phổ biến nhất trong mã do AI sinh?",
+      "loai": "nguon",
+      "vi_sao": "Xếp hạng tần suất không có nguồn trong bài; \"thư viện ngoài luôn phản hồi thành công\" (không timeout/retry) cũng rất hay gặp. Câu hỏi chấm điểm dựa trên một khẳng định thực nghiệm chưa kiểm chứng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi sang dạng chẩn đoán (cho một đoạn mã, hỏi giả định nào bị phá) thay vì xếp hạng tần suất.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "cái đầu là cái hỏng nặng nhất và im lặng nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Cạn bộ nhớ làm tiến trình sập - ồn chứ không im lặng; sai bảng mã hay đọc lúc tệp đang bị ghi mới là kiểu hỏng âm thầm. Ngoài ra gọi phương án theo vị trí (\"cái đầu\"; practicePrompt không bị đảo nên chỉ là Low).",
+      "nguon": null,
+      "de_xuat": "Viết \"hỏng nặng nhất và khó thấy lúc phát triển\" và gọi tên giả định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].hints[1]",
+      "quote": "Cắt theo ký tự thì không bao giờ cắt đôi một chữ có dấu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với chuỗi dựng sẵn (NFC). Với chuỗi tách dấu (NFD, hay gặp từ macOS), cắt điểm mã cuối có thể chỉ bỏ dấu: đã chạy cat(NFD(\"Nguyễn\"), 7) ra \"Nguyê\".",
+      "nguon": null,
+      "de_xuat": "Thêm \"với chuỗi đã chuẩn hoá NFC\" hoặc một callout về unicodedata.normalize.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Nó rẻ tới mức nên thành phản xạ, và nó thường liệt kê ra được cả những thứ bạn không nghĩ tới khi tự đọc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Danh sách giả định mô hình tự kể là suy diễn sau, không bảo đảm đầy đủ hay trung thực; gọi là \"hiệu quả nhất\" mà không nói phải đối chiếu danh sách với hệ thống thật là quá đơn giản hoá.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài: coi danh sách đó là giả thuyết, kiểm từng mục bằng dữ liệu biên.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Bốn giả định phổ biến nhất",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample không phải ví dụ thật mà chép lại list sections[5]; bốn giả định lặp ở list, comparison, feynman, keyTakeaways và realWorldExample.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sự cố cụ thể (ví dụ tên có dấu vượt độ dài cột).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao AI đặt ra giả định ngầm?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra (ví dụ len(\"Nguyễn\") so với len(\"Nguyễn\".encode())).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu dự đoán đầu ra trong rào ```.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].segments[5].text",
+      "quote": "Tệp được mở với mã hoá mặc định của hệ điều hành, coi mỗi ký tự là một byte.",
+      "loai": "ky-thuat",
+      "vi_sao": "open() chế độ văn bản giải mã theo bảng mã mặc định chứ không \"coi mỗi ký tự là một byte\"; hai ý bị trộn. Mặc định UTF-8 cũng đang đổi theo phiên bản Python.",
+      "nguon": null,
+      "de_xuat": "Tách: \"mở không chỉ định encoding, dựa vào mặc định của máy\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "ngay cả lời giải trình bày từng bước cũng che được",
+      "loai": "bien-tap",
+      "vi_sao": "\"che được\" tối nghĩa (ý là: không làm lộ ra được).",
+      "nguon": null,
+      "de_xuat": "\"mà ngay cả lời giải trình bày từng bước cũng không làm lộ ra\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt đúng như thiết kế: in 'Nguyễn Văn A 15' và 'Đặng Thị Hồn 19', vượt 12 byte."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng từng ký tự expectedOutput."
+    },
+    {
+      "where": "sections[9].hints[1]",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử thêm với chuỗi NFD: cat(NFD('Nguyễn'), 7) -> 'Nguyê', tức cắt mất dấu ngã."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Giả định nào phổ biến nhất trong mã do AI sinh? — có nghiên cứu nào xếp hạng tần suất các giả định ngầm trong mã AI sinh không?",
+    "Tệp được mở với mã hoá mặc định của hệ điều hành — Python 3.15 (PEP 686, UTF-8 mặc định) đã phát hành ở 2026-11 chưa, ví dụ còn đúng trên Windows không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise cắt tên theo byte là lỗi giả định ngầm thật, trượt trước rồi mới qua, gắn đúng tiếng Việt.",
+  "giong_van": "Văn tự nhiên, câu ngắn; bốn giả định bị nhắc lại quá nhiều trường và heading còn dạng nhãn."
+}

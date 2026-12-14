@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "cap-nhat-phan-mem-vi-sao-thong-bao-do-dang-phien",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đọc hết 8 khối sections (lead, feynman, heading, paragraph, aiLab, callout, flow, scenario, closing): không khối nào nói máy công ty có lịch cập nhật do IT quản lý hay vì sao phải chờ IT; IT chỉ xuất hiện ở vai trò 'báo IT khi lỡ bấm / khi có lỗi'. Lời buộc đúng về mặt dữ kiện. Nhưng mức High là thổi phồng: keyTakeaways[3] 'Máy công ty: làm theo lịch của IT.' và application.message ('Nếu là máy công ty, hỏi IT khi nào họ cập nhật') đều được LessonPageClient.tsx dựng ngay trên trang bài (thẻ áp dụng và Ghi nhớ nhanh, sau FreeRecallCard), nên đáp án được nêu trong bài, chỉ thiếu phần giảng lý do; ba phương án nhiễu (tự cập nhật vì 'biết rõ hơn IT', tắt tự cập nhật, chuyển việc sang máy cá nhân) đều bị loại bằng chính tinh thần bài (không tắt cập nhật) và thường thức. Đây là takeaway mồ côi trong thân bài, không phải câu hỏi về khái niệm hoàn toàn vắng mặt.",
+    "bang_chung": "lib/lessons-data/cap-nhat-phan-mem-vi-sao-thong-bao-do-dang-phien.json: sections không có cụm 'máy công ty'/'lịch'; chỉ keyTakeaways[3], application.message, quiz[4].explanation có. components/LessonPageClient.tsx dòng 526-552 dựng application và keyTakeaways trên trang bài."
+  }
+]

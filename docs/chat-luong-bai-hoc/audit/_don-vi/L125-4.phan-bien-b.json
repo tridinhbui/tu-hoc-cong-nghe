@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "capstone-luong-tu-dong-dau-tien-cua-ban",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng một phần: 'người duyệt' và 'ngưỡng dừng' thật sự vắng khỏi mọi khối của thân bài (lead, feynman, flow, callout, comparison, scenario, list, closing), và quy trình bốn bước của chính bài kết thúc bằng 'viết hướng dẫn, hẹn ngày xem nhật ký rồi bật' chứ không có bước kiểm người nhận/người duyệt/ngưỡng trước khi bật. Nhưng lời buộc phóng đại ở ba điểm: (1) 'người nhận' CÓ xuất hiện trong callout ('một người nhận là chính bạn... mới thêm người nhận') và scenario ('gửi cho chính bạn'); (2) đây là bài tổng kết Chặng 51, lead nói rõ 'Bạn đã biết ... giới hạn, quyền truy cập', và hai khái niệm còn lại được dạy kỹ ở bài 17 cùng chặng (luong-gui-nham-nguoi-va-cach-chan-truoc: flow 'Duyệt trước khi gửi ra ngoài', list 'Thêm bước duyệt và ngưỡng số người nhận tối đa'), nên một câu tổng kết kiểm kiến thức của chặng là hợp lệ về thiết kế; (3) ba phương án nhiễu ('bảo đảm mọi thứ tuyệt đối', nhân đôi nhịp chạy, xoá dữ liệu giả) đều bị chính thân bài/explanation bác được, nên người chỉ học bài này vẫn loại trừ tới đáp án đúng. Lỗi có thật nhưng là lệch nhẹ giữa câu hỏi và phần dạy của bài, không phải High.",
+    "bang_chung": "Quét toàn bộ lib/lessons-data/capstone-luong-tu-dong-dau-tien-cua-ban.json phần sections: không có chuỗi 'duyệt' hay 'ngưỡng'; callout có 'một người nhận là chính bạn'; lead có 'giới hạn, quyền truy cập'. lib/lessons-data/luong-gui-nham-nguoi-va-cach-chan-truoc.json (id 2436, Chặng 51 Bài 17) có 'Bước 3 - Thêm bước duyệt và ngưỡng số người nhận tối đa.'"
+  }
+]

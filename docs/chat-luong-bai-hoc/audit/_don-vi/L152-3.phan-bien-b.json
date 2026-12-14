@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "dong-y-la-gi-trong-doi-thuong-va-dong-y-cho-viec-nao",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: trong lib/lessons-data, đáp án 'nhắc lịch học' nằm ở options[2] (correct: 2), còn options[0] là nhiễu 'chấp nhận các điều khoản'. Trình quiz bài học không xáo phương án (chỉ BossBattleModal và vài widget khác xáo), nên 'câu đầu' người học thấy là nhiễu. Hạ xuống Medium vì khoá chấm vẫn đúng và lời giải kèm ngoặc (nhắc lịch, tin nhắn, số điện thoại) nên người đọc kỹ vẫn nhận ra đáp án; nó gây rối chứ không chấm sai.",
+    "bang_chung": "python3 đọc lib/lessons-data/dong-y-la-gi-trong-doi-thuong-va-dong-y-cho-viec-nao.json: quiz[0] correct=2; options[0]='Bằng việc đăng ký, tôi chấp nhận các điều khoản của trung tâm'; options[2]='Tôi đồng ý nhận tin nhắn nhắc lịch học qua số điện thoại này'; explanation mở đầu 'Chỉ câu đầu nói đúng việc (nhắc lịch)'."
+  },
+  {
+    "slug": "mini-viet-cau-thong-bao-ngan-cho-nguoi-cho-du-lieu",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: correct=2 ('Để gửi đường dẫn buổi chia sẻ và nhắc giờ...'), còn options[0] là 'Để cải thiện trải nghiệm...', đúng là một trong ba cụm mà chính lời giải gọi là mơ hồ. Lời giải nói 'Dòng đầu nêu đúng' nên tự mâu thuẫn với thứ tự người học thấy. Hạ xuống Medium vì khoá chấm đúng và lời giải nêu tên cả ba nhiễu, nên có thể suy ra đáp án.",
+    "bang_chung": "python3 đọc lib/lessons-data/mini-viet-cau-thong-bao-ngan-cho-nguoi-cho-du-lieu.json: quiz[2] correct=2; options[0]='Để cải thiện trải nghiệm của khách hàng trong thời gian tới'; explanation: 'Dòng đầu nêu đúng hai việc cụ thể. Ba dòng kia đều mơ hồ: ... \"cải thiện trải nghiệm\"...'."
+  },
+  {
+    "slug": "mini-viet-cau-thong-bao-ngan-cho-nguoi-cho-du-lieu",
+    "where": "sections[6].text",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo những gì tôi biết, Nghị định 13/2023/NĐ-CP (Điều 13) buộc phải thông báo trước khi xử lý, với danh mục nội dung gồm mục đích, loại dữ liệu, cách thức xử lý, tổ chức/cá nhân khác liên quan, hậu quả có thể xảy ra, và thời gian bắt đầu/kết thúc. Luật Bảo vệ dữ liệu cá nhân 2025 cũng có yêu cầu tương tự. Nếu đúng, câu 'một số trường hợp' nói nhẹ đi, và khung bốn dòng chỉ phủ được mục đích, loại dữ liệu và thời hạn. Tuy vậy callout có bảo đưa bản cuối cho pháp chế duyệt, bài không gắn với một nước cụ thể, và callout của bài anh em cũng nói quy định khác nhau theo nước. Tôi không mở được văn bản chính thống nào trong phiên này: hết lượt WebSearch, thuvienphapluat trả 403. Vì vậy không xác nhận được. Nếu kiểm lại thấy đúng thì mức Medium hợp lý hơn High, vì bài vẫn bảo đưa pháp chế duyệt.",
+    "bang_chung": "Không có URL kiểm được: WebSearch báo hết lượt; WebFetch thuvienphapluat.vn (Nghị định 13/2023) trả HTTP 403. Chỉ dựa vào hiểu biết, chưa đối chiếu nguyên văn."
+  }
+]

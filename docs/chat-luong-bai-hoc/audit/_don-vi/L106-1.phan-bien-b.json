@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "thu-mot-viec-tren-hai-cong-cu",
+    "where": "sections[7].left.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Kết quả khác nhau vì công cụ khác nhau' quy toàn bộ khác biệt cho công cụ, trong khi bài 3 của cùng chặng (cung-cau-hoi-khac-ket-qua-vi-sao) dạy rằng cùng công cụ, cùng câu hỏi vẫn cho kết quả khác do chọn chữ có phần ngẫu nhiên, kể cả bịa thêm con số ở một lần mà các lần khác không có. Với một lần chạy mỗi bên, phép thử chỉ kiểm soát đầu vào chứ không loại được nhiễu lấy mẫu, nên khẳng định là quá mức. Hạ xuống Medium: lời buộc đúng nhưng các bài sau trong chặng có rào lại (bài 17: 'cần đo lặp lại vài lần trên việc thật'; bài 19: ghi rõ 'đã thử nhiều lần hay mới một lần'), và kết luận thực dụng 'bản nào ít phải sửa' vẫn có ích. Bài 1 tự nó thì không cảnh báo gì, và kịch bản anh Sơn chốt 'công cụ A ít bịa hơn' chỉ từ một lần chạy.",
+    "bang_chung": "lessons-data/cung-cau-hoi-khac-ket-qua-vi-sao.json sections[3]: 'hai lần chạy có thể rẽ sang hai lối viết khác nhau'; sections[6].right: 'có thêm một tên hay điều khoản lần này mà lần trước không có'. thu-mot-viec-tren-hai-cong-cu.json sections[10].good: 'với email nhắc nợ, công cụ A ít bịa hơn' (dựa trên một lần chạy). chi-phi-that-cua-mot-cong-cu-ai.json quiz: 'cần đo lặp lại vài lần trên việc thật'."
+  },
+  {
+    "slug": "cham-diem-cau-tra-loi-bang-bang-tieu-chi",
+    "where": "practicePrompt.question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo bảng của chính bài, mỗi mục 0 hoặc 1 (sections[4]) và mục 'Đủ ý' hỏi 'những điều bạn cần nói có mặt hết chưa' (sections[3]). Bản thiếu ý chốt cuối thì mục Đủ ý phải là 0, nên tối đa chỉ 3/4. Tiền đề 'A 4 điểm nhưng thiếu ý chốt' vì vậy không thể xảy ra, và lời giải thích của đáp án dựa đúng vào 'điểm cao hơn'. Người áp đúng bảng sẽ ra A ≤ 3, tức ngang hoặc thấp hơn B. Lỗi tiền đề này có thật (sections[9] s2 cũng lặp lại '4/4 nhưng thiếu ý chốt'). Nhưng tôi không đồng ý rằng phương án B 'có căn cứ': nó gói lập luận 'điểm số chỉ là con số tham khảo', tức bỏ luôn bảng, nên vẫn là phương án nhiễu sai, và A vẫn là lựa chọn hợp lý nhất trong bốn phương án. Hạ xuống Medium: tiền đề mâu thuẫn và dạy ngầm rằng thiếu ý vẫn được đủ điểm, nhưng đáp án không bị khoá nhầm, và practicePrompt chỉ dùng để tự kiểm, không vào điểm.",
+    "bang_chung": "Phép tính: Đúng dữ kiện 1 + Đủ ý 0 (thiếu ý chốt) + Đúng giọng ≤1 + Ít phải sửa ≤1 = tối đa 3 < 4. sections[3]: 'Đủ ý: những điều bạn cần nói có mặt hết'; sections[4]: 'Mỗi mục chấm 0 hoặc 1 điểm'; practicePrompt.explanation: 'Bảng cho điểm cao hơn cho A'."
+  },
+  {
+    "slug": "cham-diem-cau-tra-loi-bang-bang-tieu-chi",
+    "where": "sections[5].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Quy tắc 'Bản điểm cao hơn thắng. Nếu ngang điểm, chọn bản bạn sửa nhanh hơn' cộng bốn mục ngang nhau, nên không còn chỗ cho ưu tiên 'đúng dữ kiện' mà sections[4] tuyên bố ('một bản sai số không thể được coi là đáng chọn'). Chính dữ liệu aiLab của bài cho phản ví dụ: A = 1+1+1+0 = 3, B = 0+1+1+1 = 3. Hai bản ngang điểm, B có 'ít phải sửa 1', nên làm đúng flow thì chọn B, tức bản sai hạn 30/11. Mâu thuẫn nội bộ có thật. Hạ xuống Medium: aiLab không chọn hộ mà nêu 'Khác biệt chính: bản B sai ngày', còn quiz[1], keyTakeaways và kịch bản đều dạy ưu tiên đúng số, nên người học ít khả năng chọn bản sai. quiz[3] không bị khoá nhầm: ba phương án còn lại (ghép hai bản, tung đồng xu, thêm tiêu chí sau khi chấm) đều sai rõ, nên 'xem thời gian sửa' vẫn là đáp án tốt nhất trong các phương án được đưa ra, chỉ là thiếu điều kiện đúng dữ kiện.",
+    "bang_chung": "aiLab responses[0]: 'Bản A: đúng dữ kiện 1 ... ít phải sửa 0' và 'Bản B: đúng dữ kiện 0 (ghi hạn 30/11...) ... ít phải sửa 1'. Tổng A = 3, B = 3, nên tiêu chí phá hoà chọn B. sections[4]: 'một bản sai số không thể được coi là đáng chọn'."
+  }
+]

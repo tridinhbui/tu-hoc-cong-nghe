@@ -1,0 +1,36 @@
+{
+  "unit": "L119-3",
+  "claims": [
+    {
+      "slug": "chinh-sach-moi-ra-tro-ly-van-tra-loi-cu",
+      "where": "quiz[3].options[0] (đáp án đúng, correct: 0); cùng ý ở keyTakeaways[3], realWorldExample.description, sections[7].nodes.s3.text",
+      "quote": "Bản dặn yêu cầu trợ lý nêu ngày cập nhật của tài liệu trong mỗi câu trả lời",
+      "claim": "Trợ lý có thể nêu ngày cập nhật của tài liệu nền nếu bản dặn yêu cầu - ngầm giả định nền tảng đưa ngày cập nhật file vào ngữ cảnh mô hình.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8554407-gpts-faq", "trich": "Uploaded files the GPT can use as reference when answering questions"},
+        {"url": "https://support.claude.com/en/articles/9517075-what-are-projects", "trich": "upload relevant documents, text, code, or other files to a project's knowledge base"},
+        {"url": "https://support.google.com/notebooklm/answer/16215270", "trich": "Sources imported from Google Drive are auto-updated and will sync every few minutes."}
+      ],
+      "de_xuat": "Không phụ thuộc vào siêu dữ liệu file: dạy người học ghi ngày cập nhật ngay trong nội dung tài liệu (vd. dòng đầu 'Cập nhật: 12/10/2026') và dặn trợ lý trích đúng dòng đó. Có thể sửa quiz[3].options[0] / keyTakeaways[3] thành 'Ghi ngày cập nhật ở đầu tài liệu và dặn trợ lý nêu ngày đó trong mỗi câu trả lời'.",
+      "ghi_chu": "Không tìm thấy trang chính thức nào (GPTs FAQ, Projects ChatGPT, Claude Projects, NotebookLM/Gemini Notebook) nói ngày tải lên/sửa file được đưa cho mô hình; các trang chỉ mô tả file như nội dung tham chiếu. Vì vậy không kết luận sai, nhưng cách làm chỉ chắc chắn đúng khi ngày nằm trong chữ của tài liệu. Ngân sách WebSearch của lượt đã hết, chỉ mở trực tiếp được các trang trợ giúp chính thức bằng WebFetch. Ghi thêm: trang Gems của Google nói từ 11/2026 Gems trên tài khoản cá nhân chuyển thành skills."
+    },
+    {
+      "slug": "nhac-viec-luc-nao-nen-tach-mot-tro-ly-thanh-hai",
+      "where": "quiz[2].explanation (cùng ý ở quiz[2].options[0], summary.formula, sections[4].steps[2].detail)",
+      "quote": "Mỗi trợ lý chỉ thấy bản dặn của riêng nó, nên quy tắc chung phải có trong cả hai.",
+      "claim": "Không có cơ chế nào để một bộ chỉ dẫn chung tự áp vào nhiều trợ lý; quy tắc chung phải chép vào bản dặn của từng trợ lý.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8554407-gpts-faq", "trich": "GPTs do not use saved memory, custom instructions, or previous conversations."},
+        {"url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt", "trich": "Project instructions apply only within that project and override your global custom instructions."},
+        {"url": "https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features", "trich": "Any instructions you add here will be applied to all of your conversations with Claude."},
+        {"url": "https://support.claude.com/en/articles/9517075-what-are-projects", "trich": "define project instructions for each project"}
+      ],
+      "de_xuat": "Giữ nguyên. Nếu muốn chính xác hơn, có thể thêm một câu: chỉ dẫn cấp tài khoản (vd. Instructions for Claude, custom instructions ChatGPT) chỉ áp cho cuộc trò chuyện của chính người đặt, không đi theo trợ lý khi chia sẻ cho người khác, nên vẫn phải chép quy tắc chung vào bản dặn của từng trợ lý.",
+      "ghi_chu": "Với trợ lý chia sẻ cho người khác dùng (GPTs), OpenAI nói rõ GPT không dùng custom instructions; trong ChatGPT Projects, chỉ dẫn dự án ghi đè chỉ dẫn chung. Ngoại lệ một phần: Claude có chỉ dẫn cấp tài khoản áp cho mọi cuộc trò chuyện của người dùng đó, nhưng là cấp người dùng, không phải chỉ dẫn chung gắn với trợ lý. Không tìm thấy trang chính thức mô tả chỉ dẫn cấp tổ chức/workspace áp vào nhiều trợ lý (trang Claude Projects chỉ có chia sẻ dự án trong tổ chức). Chưa kiểm được Gemini Gems/Copilot vì hết ngân sách WebSearch."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "kiem-chung-tim-cau-khang-dinh-qua-muc-trong-bai",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lỗi có thật: lời giải mở đầu bằng 'Câu đầu', tức gọi đáp án theo vị trí. Trong lessons-data và nguồn s40-c.ts đáp án ở chỉ số 0 nên trên trang bài học vẫn khớp. Nhưng app/api/stage-exam/route.ts lấy nguyên quiz bài học, xáo lại thứ tự phương án rồi trả kèm explanation, và StageSkipExamPanel hiện explanation đó; LessonRecallWidget/StageMilestoneExamModal cũng tái dùng explanation. Khi đó 'câu đầu' có thể trỏ vào phương án nhiễu. Tuy vậy mức High là thổi phồng: ngay sau chữ 'Câu đầu' lời giải nêu dấu hiệu nội dung 'chứa \"luôn\" và \"nhất\"', và chỉ đúng một phương án chứa hai chữ đó, nên người học vẫn nhận ra đáp án đúng; không chấm sai ai, chỉ gây khựng một chút. Sửa bằng cách thay 'Câu đầu' bằng trích dẫn nội dung (vd 'Câu \"luôn được ưa chuộng nhất\"').",
+    "bang_chung": "app/api/stage-exam/route.ts dòng ~183-191: 'const order = shuffle(q.options.map((_, i) => i)); ... options: order.map((i) => q.options[i]), explanation: q.explanation'; components/StageSkipExamPanel.tsx:903 render '{q.explanation}'. lessons-data quiz[0].correct = 0; chỉ options[0] chứa cả 'luôn' và 'nhất' (options 1-3 không chứa)."
+  }
+]

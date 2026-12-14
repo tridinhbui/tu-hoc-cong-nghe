@@ -1,0 +1,89 @@
+{
+  "slug": "bieu-mau-thu-thap-thong-tin-khach-can-nhung-truong-nao",
+  "id": 2545,
+  "unit": "L136-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Bắt buộc",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là một từ trong khi ba nhiễu dài 50-60 ký tự kèm lý do - phương án ngắn nhất duy nhất, đoán được không cần hiểu bài (AGENTS.md luật 6). Câu hỏi còn nói 'ba loại' mà đưa bốn phương án.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án ngang độ dài, ví dụ 'Bắt buộc, vì thiếu hạn giao thì không xếp được thứ tự làm', và sửa 'ba loại' cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.good.text",
+      "quote": "Biểu mẫu còn 11 ô, hai người thử điền xong trong 2 phút.",
+      "loai": "su-pham",
+      "vi_sao": "Kết thúc 'good' giữ 11 ô trong khi chính bài dặn 'Viết danh sách tối đa 6 ô' (application) và aiLab chọn 'tối đa 6 ô' là tốt; người học nhận tín hiệu ngược nhau về quy mô biểu mẫu tốt.",
+      "nguon": null,
+      "de_xuat": "Cho nhánh tốt cắt về 6-7 ô dựa trên 10 yêu cầu cũ, hoặc nói rõ vì sao phòng này cần 11 ô.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Ô hỏi ngày sinh người gửi, để sau này có thể chúc mừng",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu (ngày sinh để chúc mừng, sở thích cá nhân, mọi thông tin trong tương lai xa) là nhiễu dễ loại, câu thành hỏi định nghĩa; nhiễu thật hơn sẽ là ô có vẻ cần nhưng không dùng (email khi đã trả lời trong nhóm chat, tên khi đã đăng nhập).",
+      "nguon": null,
+      "de_xuat": "Thay một hai nhiễu bằng ô 'hợp lý nhưng thừa' mà bài đã dạy trong comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Bớt ô là cách duy nhất giảm công sức thật.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tuyệt đối hoá: ngoài bớt ô còn có điền sẵn dữ liệu đã biết, dùng ô chọn thay ô gõ - chính comparison của bài nói bỏ ô hỏi lại điều hệ thống đã biết. Câu hỏi đã dùng 'trước', nên lời giải không cần 'duy nhất'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bớt ô là cách giảm công sức thật nhiều nhất, nên làm trước'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Biểu mẫu (form) là tờ giấy có các ô trống, ai cũng điền cùng một thứ tự.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài nêu quy tắc chọn ô nhưng ít giải thích cơ chế vì sao nhiều ô làm người điền bỏ dở hay điền bừa, và vì sao ô tách riêng lọc được còn ô ghi chú thì không - ý đó chỉ có trong lời giải quiz[1] và practicePrompt. Không có callout 'Sai lầm thường gặp' trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn giải thích 'ô có cấu trúc thì lọc/xếp được' và một callout sai lầm thường gặp (thêm ô phòng khi cần).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Câu hay hỏi lại = ô cần có. Ô chưa ai dùng = bỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'chỉ hỏi điều bạn sẽ dùng' lặp nguyên văn ở subtitle, keyTakeaways[0] và closing.lines[0]; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc nhìn mới, ví dụ mỗi ô thừa là dữ liệu cá nhân bạn phải giữ an toàn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy tắc chọn ô xuất phát từ dữ liệu thật (10 yêu cầu cũ, câu phải hỏi lại) và aiLab cho thấy rõ khác biệt giữa prompt có bối cảnh và prompt chung chung.",
+  "giong_van": "Tiếng Việt tự nhiên, ví dụ phiếu gọi món dễ hình dung, heading có mạch nhưng thân bài còn mỏng phần giải thích vì sao."
+}

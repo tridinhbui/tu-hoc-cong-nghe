@@ -1,0 +1,111 @@
+{
+  "slug": "nho-ai-doc-lai-danh-sach-thu-can-giu-kin",
+  "id": 2591,
+  "unit": "L141-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].text",
+      "quote": "không dán vào công cụ AI chưa được công ty duyệt",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu ngầm cho phép dán khoá, mật khẩu thật vào công cụ AI đã được duyệt, trong khi toàn bài (và quiz[4].explanation: 'Cuộc trò chuyện với AI không phải nơi cất bí mật') dạy không đưa giá trị thật cho AI. Hai thông điệp lệch nhau đúng ở điểm chính của bài.",
+      "nguon": null,
+      "de_xuat": "Tách hai ý: khoá và mật khẩu thì không dán vào bất kỳ khung chat AI nào; dữ liệu khách, hợp đồng thì chỉ dùng công cụ đã được duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].responses[1].text",
+      "quote": "Công cụ của bạn rất an toàn, chỉ cần tránh để lộ mật khẩu nhé.",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi requires tốt (components/lesson-blocks/AiLabBlock.tsx:82). Chọn đầu vào tốt + đầu ra tốt ('Liệt kê các loại thứ cần giữ kín, mỗi loại một dòng...') + giới hạn sai vẫn rơi vào phản hồi này — một lời trấn an không có danh sách, không khớp với yêu cầu người học vừa lắp.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi cho tổ hợp input+output (danh sách dài lẫn mục không liên quan) đặt trước phản hồi chỉ requires input.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đó là cách mà bạn được đầy đủ danh sách mà không đưa gì ra ngoài.",
+      "loai": "ky-thuat",
+      "vi_sao": "'Đầy đủ' mâu thuẫn với chính bài: quiz[1] và nhánh bad_trust dạy danh sách của AI sót những thứ bạn không mô tả (nhật ký lỗi). Đoạn cơ chế duy nhất của bài lại hứa điều bài phủ nhận sau đó.",
+      "nguon": null,
+      "de_xuat": "Viết 'được một danh sách gợi ý đủ tốt để đối chiếu, mà không đưa gì ra ngoài'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Nó chỉ biết những loại bí mật nổi tiếng mà ai cũng nhắc tới",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này gần với điều bài tự nói ở explanation câu mở đầu ('nó đoán chung chung và bỏ sót thứ riêng của bạn'), nhưng quiz[1].explanation chỉ bác hai nhiễu kia (quyền riêng tư, tiếng Việt), không nói vì sao câu này sai — người hiểu bài có thể bảo vệ nó.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation: AI biết rất nhiều loại bí mật; nó sót vì không thấy sản phẩm, không phải vì kiến thức hẹp. Hoặc thay nhiễu bằng một hiểu lầm thật (vd. 'AI đã quét tệp nhưng bỏ sót dòng ngắn').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Đi từng mục: sản phẩm có thứ này không, nó nằm ở đâu, ai đang giữ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không dạy cách tìm 'nó nằm ở đâu': các chỗ bí mật hay lọt (tệp cấu hình, lịch sử git, mã chạy phía trình duyệt, nhật ký, ảnh chụp màn hình) và việc có công cụ quét bí mật chạy trên máy kiểm được giá trị thật mà không gửi đi đâu. Bước khó nhất của quy trình chỉ được nêu tên.",
+      "nguon": null,
+      "de_xuat": "Làm giàu detail này bằng 3–4 chỗ cần lục và một câu về công cụ quét bí mật cục bộ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Mô tả bằng chữ, không dán giá trị thật",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; phần cơ chế là một paragraph ba câu, còn lại là aiLab, flow, callout, scenario. Đọc heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi callout sections[5] hoặc thêm heading mệnh đề trước flow nói vì sao bước đối chiếu là của người, không của AI.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].lines[0]",
+      "quote": "AI đọc tờ quy định giúp bạn, còn việc lục vali là của bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng nguyên văn feynman.oneLiner; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết closing góc khác, ví dụ hệ quả: thứ AI sót luôn là thứ bạn quên kể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.bad_name.text",
+      "quote": "Đặt tên khó đoán không khiến khoá biết mất.",
+      "loai": "bien-tap",
+      "vi_sao": "Lỗi chính tả: 'biết mất' phải là 'biến mất'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'biến mất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý chính 'mô tả loại, không dán giá trị' được thực hành đúng chỗ qua aiLab ba phần và scenario có nhánh sai là hậu quả thật (nhật ký lỗi bị sót).",
+  "giong_van": "Giọng thân thiện, câu ngắn, ẩn dụ soát hành lý khớp cơ chế, có một lỗi chính tả và câu chốt bị lặp."
+}

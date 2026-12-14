@@ -1,0 +1,113 @@
+{
+  "slug": "dam-phan-tang-luong-o-cong-ty-hien-tai",
+  "id": 303,
+  "unit": "L027-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì mọi nhân viên đều chịu chung mức trượt giá nên không ai có lợi thế riêng",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu này chính là lập luận bài tự dùng ở nút \"chi-phi\" của scenario: quản lý đáp \"Ai cũng chịu giá cả như nhau, anh không có lý do gì để ưu tiên riêng em.\" Người học đã chơi scenario sẽ bảo vệ được câu này như một lý do đúng vì sao viện dẫn chi phí sinh hoạt không hiệu quả; nó không phải một sai lầm.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận thật mà bài bác bỏ được, ví dụ \"Vì công ty chỉ được tăng lương theo chỉ số giá tiêu dùng do Nhà nước công bố\", hoặc sửa nút scenario để lời quản lý nói về giá trị công việc chứ không về \"ai cũng chịu như nhau\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "là lập luận duy nhất dùng được ở cấp phê duyệt",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối mâu thuẫn với chính callout của bài về lời mời từ nơi khác (\"Nó có tác dụng, và nó tiêu tốn thứ khó xây lại\") và với giới hạn thật: rủi ro mất người, điều chỉnh theo thị trường cũng là căn cứ phê duyệt phổ biến. Bài không nói rõ giới hạn của mô hình đơn giản hoá.",
+      "nguon": null,
+      "de_xuat": "Viết \"là lập luận mạnh nhất bạn có mà không phải đánh đổi niềm tin\" thay cho \"duy nhất\"; tương tự với câu \"Thứ duy nhất người quản lý mang đi thuyết phục được cấp trên\" ở explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba lý do ai cũng dùng và đều yếu",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading. Ba ý còn lại mà quiz hỏi - đổi sang ngôn ngữ phạm vi, thời điểm trước kỳ chốt ngân sách, ghi kết quả suốt năm - chỉ nằm trong conceptTable và flow, không có heading mệnh đề hay paragraph nào giải thích vì sao ngân sách được chốt trước kỳ công bố. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1: biến callout hoặc một phần flow thành paragraph mở bằng cụm in đậm (\"**Thời điểm.** …\", \"**Bằng chứng.** …\") giải thích chu kỳ ngân sách: ai đề xuất, khi nào duyệt, vì sao buổi đánh giá chỉ đọc lại con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Thâm niên đo thời gian, chi phí sinh hoạt đo nhu cầu - cả hai đều không đo giá trị công việc",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu \"thâm niên đo thời gian ... chi phí sinh hoạt đo nhu cầu\" xuất hiện ở explanation, sections[2], quiz[0].options[3], quiz[1].options[0] và keyTakeaways[0]; ý \"con số cụ thể biến mất đầu tiên khỏi trí nhớ\" lặp ở flow.steps[0], quiz[4].explanation và keyTakeaways[3]; ý \"tới lúc công bố thì đã duyệt xong\" lặp ở flow.steps[2], quiz[2].explanation, keyTakeaways[2]. Vi phạm luật hình dạng 3 (mỗi ý một lần).",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways và closing để thêm góc nhìn mới (ví dụ cách người quản lý dùng tài liệu của bạn khi bạn vắng mặt) thay vì chép lại thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao thâm niên là lý do yếu khi đề nghị tăng lương?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python (tính phần trăm giảm trên mức trước) nhưng không câu quiz nào đọc mã hay hỏi phép tính phần trăm - đúng sai lầm mà exercise dạy (chia cho mức sau ra 150%). Chuẩn mục 5 luật 1.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa (quiz[0] trùng ý câu mở đầu) bằng câu dự đoán: \"Từ 25 xuống 10 lỗi, câu nào đúng?\" với nhiễu 150% (= 15 ÷ 10, chia cho mức sau) và 60%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Nhiều nơi giữ người bằng mức lương cao hơn rồi bắt đầu tìm người thay thế.",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định thực nghiệm về hành vi doanh nghiệp, không nguồn, nêu như sự thật phổ biến.",
+      "nguon": null,
+      "de_xuat": "Giảm mức khẳng định (\"Có nơi ...\") hoặc dẫn nguồn khảo sát.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[0].en",
+      "quote": "Effort framing",
+      "loai": "bien-tap",
+      "vi_sao": "Ba nhãn tiếng Anh \"Effort framing\", \"Scope framing\", \"Outcome evidence\" không phải thuật ngữ phổ biến người học sẽ gặp; cột en tạo cảm giác đây là khái niệm chuẩn.",
+      "nguon": null,
+      "de_xuat": "Bỏ cột en hoặc dùng thuật ngữ có thật (ví dụ \"scope of role\", \"impact\").",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy bằng python3: in 67%, 150%, 33% - trượt như mô tả task, đúng ý đồ."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng từng ký tự expectedOutput (40%, 60%, 25%). Sửa duy nhất là /truoc thay /sau - đúng kỹ năng bài muốn."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nhiều nơi giữ người bằng mức lương cao hơn rồi bắt đầu tìm người thay thế. - có khảo sát nào ủng hộ mức \"nhiều nơi\" không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phần bác ba lý do yếu có lập luận vì sao (người quản lý cần lý do mang lên cấp trên) và exercise nối đúng với việc biến kết quả thành con số kiểm chứng được.",
+  "giong_van": "Câu ngắn, giọng người trong nghề nói với đồng nghiệp; nhưng cùng vài câu khẩu hiệu lặp lại ở năm sáu trường."
+}

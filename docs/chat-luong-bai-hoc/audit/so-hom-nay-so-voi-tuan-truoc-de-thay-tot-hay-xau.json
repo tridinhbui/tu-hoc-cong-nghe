@@ -1,0 +1,107 @@
+{
+  "slug": "so-hom-nay-so-voi-tuan-truoc-de-thay-tot-hay-xau",
+  "id": 2652,
+  "unit": "L147-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.bad_nocheck.text",
+      "quote": "Ngưỡng 8% hoá ra quá sát với một thứ Sáu mưa, cả tuần đầu ô đỏ liên tục.",
+      "loai": "su-pham",
+      "vi_sao": "Cùng ngưỡng 8% ở nhánh good, áp lên tám tuần cũ, chỉ cho 'hai ngày cũ bị đỏ, và đúng là hai ngày có chuyện' - tức ngưỡng ổn. Nhánh bad lại nói chính ngưỡng đó 'quá sát' và đỏ liên tục cả tuần; thêm nữa một thứ Sáu mưa là ngày có chuyện thật nên đỏ là báo đúng, không phải báo động giả. Hậu quả của việc bỏ bước kiểm vì thế không thuyết phục và mâu thuẫn với nhánh kia.",
+      "nguon": null,
+      "de_xuat": "Cho nhánh good thấy ngưỡng 8% đỏ quá nhiều và phải nới lên (ví dụ 12%) sau khi kiểm; nhánh bad thì đưa ngưỡng chưa kiểm và đỏ liên tục ở những ngày bình thường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Hạ ngưỡng đỏ thật thấp để thứ Hai không bị tô đỏ nữa",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dùng 'ngưỡng thấp' theo hai chiều ngược nhau: quiz[3] và quiz[4] coi ngưỡng là % giảm, ngưỡng thấp thì nhạy hơn và đỏ nhiều hơn ('ngưỡng thấp quá khiến báo động giả chiếm hết bảng'); practicePrompt và scenario bad_lower ('Ngưỡng thấp làm ô đỏ ít hơn') lại coi hạ ngưỡng là đỏ ít đi. Người học áp chiều này sang chiều kia sẽ chỉnh ngưỡng sai hướng.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một cách nói: 'nới ngưỡng (đỏ khi giảm quá 15% thay vì 8%)' và 'siết ngưỡng'; sửa practicePrompt.options[1] và sections[8] theo đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Với số theo ngày, so cùng thứ của tuần trước, không so với hôm qua.",
+      "loai": "su-pham",
+      "vi_sao": "Phát biểu thành luật chung mà không nêu giới hạn: một thứ Hai tuần trước đơn lẻ có thể chính là ngày bất thường (lễ, mưa, mất điện), khi đó mốc cũng sai; số không có nhịp theo thứ thì so hôm qua vẫn hợp lý. Chỉ explanation câu mở đầu nhắc qua 'trung bình nhiều tuần', thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một câu giới hạn: mốc đơn lẻ có thể là ngày lạ, dùng trung bình 4 thứ Hai gần nhất khi số dao động mạnh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bảng ghi 'doanh thu hôm nay 18 triệu' và sếp hỏi 'vậy là tốt hay xấu?'.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters (cả ba câu), trái chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm một góc nhìn (ví dụ người xem phải tự nhớ số tuần trước) thay vì lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: con số một mình không nói gì",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; ba ý chính (chọn mốc công bằng, tính % thay đổi, đặt và kiểm ngưỡng) không có heading dẫn, và list sections[9] lặp lại diagram rồi đứng liền closing (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng ý ('Mốc công bằng là cùng thứ, không phải hôm qua', 'Ngưỡng chỉ đúng khi đã thử trên tuần cũ'); bỏ list hoặc thay bằng paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].params[0].label",
+      "quote": "Doanh thu thứ Hai tuần trước",
+      "loai": "ky-thuat",
+      "vi_sao": "Đường 'Tuần trước' là base + x * 0.8 với x = 1 là thứ Hai, nên giá trị thứ Hai là base + 0,8 (16,8 khi base = 16), không phải đúng giá trị thanh trượt như nhãn nói.",
+      "nguon": null,
+      "de_xuat": "Đổi biểu thức thành base + (x - 1) * 0.8, hoặc đổi nhãn thành 'Mức nền tuần trước'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Thiếu mốc để so, nên không biết là hơn hay kém",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu mở bằng 'Vì...', riêng đáp án không - dấu hiệu hình thức cho người đoán; câu này cũng gần trùng openingQuestion.",
+      "nguon": null,
+      "de_xuat": "Thêm 'Vì' vào đáp án; đổi quiz[0] sang hỏi mốc nào phù hợp cho số theo tháng để không trùng câu mở đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].title",
+      "quote": "Dashboard đơn giản hơn bạn nghĩ",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề feynman giống hệt ở năm bài trong kho (gồm hai bài liền trước), không nói gì về mốc và ngưỡng mà khối này dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Con số giống cân nặng: chỉ có nghĩa khi so với tuần trước'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[2].options", "ket_qua": "khop", "ghi_chu": "python3: (18-20)/20 = -0.1; -2/18 = -0.111; (20-18)/20 = 0.1 - mọi phép tính ghi trong phương án đúng với số ghi cạnh."},
+    {"where": "sections[5] chart.series", "ket_qua": "khop", "ghi_chu": "Tính hai biểu thức ở bốn góc thanh trượt (base 10/30, change -30/30) và x 1..7: không NaN/Infinity; Chủ nhật cao nhất, khớp 'Chủ nhật đông nhất'. Thứ Hai = base + 0,8, lệch nhãn thanh trượt."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu tính % thay đổi có nhiễu mang đúng phép tính sai (chia cho số mới, nhầm triệu với %, sai chiều), và bài dạy được ý kiểm ngưỡng trên dữ liệu cũ để tránh báo động giả.",
+  "giong_van": "Rõ, câu ngắn, ví dụ cân nặng dễ nhớ; nhưng lead chép whyItMatters, chỉ một heading, và chữ 'ngưỡng thấp' dùng theo hai nghĩa ngược nhau."
+}

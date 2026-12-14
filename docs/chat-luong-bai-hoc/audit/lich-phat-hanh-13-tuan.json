@@ -1,0 +1,161 @@
+{
+  "slug": "lich-phat-hanh-13-tuan",
+  "id": 1513,
+  "unit": "L067-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì không còn chỗ cho những cơ hội mới xuất hiện trong quý đó",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này gần như diễn đạt lại đáp án (việc mới phát sinh không có chỗ); nhiễu options[1] 'Vì đội sẽ làm việc quá tải nên chất lượng công việc giảm xuống' cũng đúng và chính nút 'nhet' của scenario mô tả cả đội làm thêm giờ. Người hiểu bài bảo vệ được cả hai; explanation không nói vì sao chúng sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì lịch kín cho thấy ước lượng đã quá dư thừa' và nói trong explanation vì sao từng nhiễu sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì phần đã cam kết cần được ưu tiên hơn khi có xung đột nguồn lực",
+      "loai": "quiz",
+      "vi_sao": "Scenario của chính bài cho kết thúc tốt đúng khi dời việc dự kiến để giữ việc đã cam kết, tức ưu tiên cam kết khi xung đột là lý do bài dạy. Explanation còn thừa nhận options[2] 'mô tả đúng sự khác biệt'. Câu hỏi 'Vì sao phải phân biệt...' không giới hạn, nên có ít nhất hai nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi vào người đọc bên ngoài ('Vì sao phải đánh dấu rõ trên lịch dùng chung?') hoặc thay hai nhiễu bằng hiểu lầm sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lựa chọn kia đều là hậu quả cụ thể.",
+      "loai": "quiz",
+      "vi_sao": "Explanation tự nhận ba nhiễu đều đúng trong khi câu hỏi 'Điều gì xảy ra khi lịch không được cập nhật vài tuần?' không giới hạn ('quan trọng nhất', 'bản chất'). Người chọn 'Những xung đột về nguồn lực bị phát hiện muộn hơn' trả lời đúng mà bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Về bản chất, lịch không được cập nhật vài tuần thì trở thành gì?' hoặc viết ba nhiễu thành hậu quả sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Giá trị chính của công cụ này nằm ở đâu?",
+      "loai": "su-pham",
+      "vi_sao": "Ý 'giá trị nằm ở buổi cập nhật hằng tuần, nơi xung đột lộ ra sớm' mà quiz[3] hỏi, và ý 'không cập nhật thì chỉ còn một bảng tính' mà quiz[4] hỏi, chỉ có ở closing (và nhãn diagram); thân bài không có đoạn nào dạy buổi cập nhật.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading và paragraph về buổi cập nhật hằng tuần vào thân bài, trước scenario hoặc gộp vào đoạn 'Phần trống là một quyết định'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[7].nodes.hoi.text",
+      "quote": "Các dòng ở tuần 11 và 12 được đánh dấu dự kiến, các dòng trước đó đã cam kết với bên ngoài.",
+      "loai": "ky-thuat",
+      "vi_sao": "Việc khẩn chen vào ở tuần 6 cần ba tuần công ngay; dời việc dự kiến ở tuần 11-12 chỉ giải phóng năng lực ở tuần 11-12. Muốn làm việc khẩn từ tuần 6 thì các dòng đã cam kết ở tuần 7-10 phải lùi, tức chính kết cục 'tốt' cũng đẩy cam kết đi. Logic lịch trong scenario không khép.",
+      "nguon": null,
+      "de_xuat": "Nói rõ việc khẩn có thể bắt đầu từ tuần 11, hoặc đặt các dòng dự kiến ở tuần 7-8.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Lịch phát hành 13 tuần",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa lịch phát hành và con số 13 tuần, nhưng thân bài không nói vì sao là 13 tuần (bằng một quý), không nói gì về phát hành; nội dung là lịch công việc cuốn chiếu nói chung.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vì sao 13 tuần, và hoặc đổi tiêu đề thành 'lịch cuốn chiếu 13 tuần', hoặc gắn ví dụ vào các mốc phát hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Kế hoạch quý được lập một lần rồi treo trên tường, còn công việc thì đổi mỗi tuần",
+      "loai": "bien-tap",
+      "vi_sao": "Lead trùng nguyên văn whyItMatters; summary.keyIdea trùng nguyên văn subtitle; closing lặp gần nguyên văn quiz[3].explanation; keyTakeaways chép lại callout và paragraph.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead nêu câu hỏi của bài, và cho closing thêm một góc nhìn mới thay vì lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Cuốn chiếu là gì",
+      "loai": "bien-tap",
+      "vi_sao": "Heading dạng nhãn ('Cuốn chiếu là gì', 'Hai thứ phải ghi rõ'); thân dạy chỉ gồm một callout, một comparison và một paragraph, phần cơ chế từng bước nằm ở flow đặt sau scenario.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề và đặt phần giải thích từng bước trước khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Phần còn trống mới là phần đáng nhìn",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ cụ thể: không có đội, con số hay sự việc, chỉ chép lại ý của paragraph sections[6].",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống có số: đội giữ 20% dự phòng, việc phát sinh tuần 4 dùng hết bao nhiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].steps[4].detail",
+      "quote": "Chỉ những dòng cam kết đổi mới cần báo",
+      "loai": "ky-thuat",
+      "vi_sao": "Trái với lựa chọn tốt của scenario 'dời hai tuần việc dự kiến ra và báo người phụ thuộc' - ở đó việc dự kiến đổi cũng phải báo.",
+      "nguon": null,
+      "de_xuat": "Viết 'báo người phụ thuộc mọi dòng họ đang dựa vào, kể cả dòng dự kiến'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn cuối là cách tạo ra khoảng trống trên giấy",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ lệch nếu ai sửa thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Rút ngắn ước lượng là cách...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "NĂNG LỰC DỰ PHÒNG",
+      "loai": "bien-tap",
+      "vi_sao": "Nhấn mạnh bằng chữ in hoa (SỬA LẠI, ĐÃ CAM KẾT, BUỔI CẬP NHẬT) thay vì **in đậm** mà trang hỗ trợ; đọc như hét.",
+      "nguon": null,
+      "de_xuat": "Đổi sang **in đậm**.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã; đã đi hết các nhánh, mọi nhánh tới ending, số 1 + 2 = 3 tuần công khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt cam kết và dự kiến cùng phần trống có chủ ý được đưa vào một scenario có nhiều nhánh sát thực tế.",
+  "giong_van": "Câu ngắn và dễ đọc nhưng thân bài rất mỏng, lặp nguyên văn giữa các trường và nhấn mạnh bằng chữ in hoa."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-mot-sop-va-mot-mau-ban-giao-ca",
+    "where": "realWorldExample.description (và practicePrompt.explanation: 'ví dụ kim chạm mép ổ thoi')",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc lib/lessons-data/mini-mot-sop-va-mot-mau-ban-giao-ca.json: realWorldExample ghi 'Cô hỏi thợ, ghi \"kim chạm đúng mép ổ thoi khi kéo bánh xe tay\" và bản cuối dùng được', và explanation của practicePrompt dùng lại 'ví dụ kim chạm mép ổ thoi' làm mẫu dấu hiệu đúng. Trên máy may 1 kim mũi thắt (loại Juki DDL), mũi ổ (hook point) phải đi sát phần lõm của kim ngay trên lỗ kim với một khe hở nhỏ chứ không chạm; mũi ổ chạm kim gây mòn/xước mũi ổ, gãy kim, bỏ mũi. Nên dấu hiệu bài nêu là sai kỹ thuật, và bài trình bày nó như phiên bản đã sửa 'dùng được'. Không có câu nào trong bài nói đây là đơn giản hoá. Tuy vậy tôi hạ từ High xuống Medium: đây là chi tiết minh hoạ trong bài dạy viết SOP, nguyên tắc được dạy (thay 'vừa' bằng dấu hiệu quan sát được) vẫn đúng, và không câu quiz nào chấm điểm trên chi tiết cơ khí này. Nó vẫn đáng sửa vì người học trong xưởng có thể chép nguyên dấu hiệu sai này vào SOP thật. Lời sửa audit đề xuất ('kim vừa nhích lên khỏi điểm thấp nhất, mũi ổ đi qua giữa kim, ngay trên lỗ kim, sát nhưng không chạm') khớp với cách canh ổ thông thường. Chú ý thêm: bài gọi bước này là 'chỉnh độ sâu kim' (độ cao trụ kim), dấu hiệu đúng là vị trí mép trên lỗ kim so với mũi ổ, không phải là có tiếp xúc.",
+    "bang_chung": "Trích bài: 'kim chạm đúng mép ổ thoi khi kéo bánh xe tay'; practicePrompt.explanation: 'ví dụ kim chạm mép ổ thoi'. Tôi không kiểm lại được số trang hay trị số khe hở trong sổ tay Juki mà audit dẫn (0-0,06 mm; 0,04-0,1 mm): lượt này đã hết hạn mức WebSearch, nên không có URL nào được trích. Kết luận 'mũi ổ đi sát mà không chạm kim' dựa trên nguyên lý canh ổ máy may mũi thắt phổ biến. Thư mục verify-run/L098-2-a không tồn tại, không có mã nào để chạy."
+  }
+]

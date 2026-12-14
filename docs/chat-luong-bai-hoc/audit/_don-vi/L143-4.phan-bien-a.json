@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-cuoi-bot-hoi-dap-cho-shop-cua-ban-kem-so-tay-van-hanh",
+    "where": "quiz[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Đúng là mạch chính (lead, paragraph, flow, callout, comparison, aiLab) không dạy bước nhờ người chưa biết bot thử sổ tay. lib/lesson-block-budget.ts đưa feynman và scenario (khối thực hành thứ hai, vì aiLab ở index 7 là khối chính) vào mục gập 'Học sâu hơn'. LessonPageClient.tsx cũng đặt keyTakeaways, summary và application vào chính mục gập đó, sau FreeRecallCard. Người audit bỏ sót hai chỗ. Một: application.message cũng nêu bước này ('nhờ một người chưa biết bot đọc và nói họ sẽ làm gì vào thứ Hai'). Hai: scenario s2 có cảnh minh hoạ đúng lý do: Linh đọc thử, hỏi một tình huống mà sổ tay chưa ghi, nghĩa là người đọc thử lộ ra chỗ thiếu. Lý do 'người viết bỏ qua điều hiển nhiên' không được nói thành lời ở đâu ngoài explanation. Vậy bài có dạy, nhưng chỉ trong phần gập. Đáp án đúng còn đoán được bằng lẽ thường, vì phương án 'dịch sang tiếng Anh' rất yếu. Câu hỏi không đánh sai người đã hiểu bài, nên Medium hợp hơn High.",
+    "bang_chung": "planLessonBlocks: mainPractice = khối PRACTICE đầu tiên = sections[7] aiLab; sections[8] scenario và sections[1] feynman bị đưa vào deep. LessonPageClient.tsx dòng 384-560: summary, application và keyTakeaways đều nằm trong khối deepMounted. Tìm từ khoá 'làm thử', 'đọc thử', 'chưa biết bot' trong JSON chỉ khớp ở keyTakeaways[4], summary.action, application.message/secondary và nhãn scenario; 'hiển nhiên' và 'đã biết sẵn' chỉ có trong quiz[3].explanation. Quiz có 5 câu, midpointIndex = 2, nên quiz[3] nằm ở quiz bên lề và có chấm điểm."
+  }
+]

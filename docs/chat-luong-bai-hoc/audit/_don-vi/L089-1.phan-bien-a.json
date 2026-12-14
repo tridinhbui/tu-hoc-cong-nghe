@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "dat-muc-tieu-nhom-tu-viec-dang-lam",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong lib/lessons-data (thứ tự hiển thị sau balance), correct = 1 là 'Giảm tỷ lệ đơn trả lại từ 12% xuống 8%'; options[0] là 'Cải thiện chất lượng phục vụ khách hàng...' - đúng loại mục tiêu mơ hồ. Lời giải gọi theo vị trí 'mục tiêu đầu' nên chỉ nhầm sang phương án sai. Không có cơ chế xáo lại ở trang bài học (chỉ BossBattleModal xáo). Lỗi có thật nhưng không đổi điểm: key vẫn đúng, và mô tả 'có số nền, số đích' vẫn giúp nhận ra phương án đúng, nên hạ xuống Medium.",
+    "bang_chung": "quiz[3].correct = 1; options[1] = 'Giảm tỷ lệ đơn trả lại từ 12% xuống 8% (số minh hoạ)'; options[0] = 'Cải thiện chất lượng phục vụ khách hàng trong suốt quý này'; explanation mở đầu 'Chỉ mục tiêu đầu có số nền, số đích và hạn'. Ngoài ra phương án đúng không ghi hạn, chỉ câu hỏi có 'cuối quý'."
+  },
+  {
+    "slug": "so-sanh-hai-huong-truoc-khi-quyet",
+    "where": "sections[9].nodes.s2.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "s1 trích AI: '5 giờ mỗi tuần cho cả nhóm'; s2 đặt cạnh '40 phút mỗi người mỗi tuần' rồi kết luận 'Số thật nhỏ hơn 5 giờ nhiều' mà không quy về cùng đơn vị. aiLab sections[8] cùng bài nói nhóm 6 người: 6 × 40 = 240 phút = 4 giờ thời gian ĐANG TỐN, tức chỉ nhỏ hơn 5 giờ 20%, không phải 'nhiều'. Phản bác một phần: phần tiết kiệm được không thể vượt tổng thời gian đang tốn (≤ 4 giờ < 5 giờ), và bảng chung vẫn cần cập nhật nên phần tiết kiệm thật có lẽ còn thấp hơn nhiều. Vì vậy kết luận định hướng và nhánh 'good' ('ghi số giờ tiết kiệm là chưa rõ') vẫn đứng vững. Lỗi nằm ở câu chữ cẩu thả về đơn vị trong một bài dạy soát số, chứ không phải quyết định sai, nên hạ từ High xuống Low.",
+    "bang_chung": "40 phút × 6 người = 240 phút = 4 giờ; (5 − 4)/5 = 20%. sections[8].task: 'Nhóm 6 người đang theo dõi việc bằng email'. s1: 'tiết kiệm khoảng 5 giờ mỗi tuần cho cả nhóm'. Kịch bản không tự nêu số người."
+  },
+  {
+    "slug": "bat-loi-trong-bang-so-sanh-cua-ai",
+    "where": "sections[8].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "components/lesson-blocks/AiLabBlock.tsx dòng 192-193: ok = caught === errorIdx.length && falseFlags <= 1. Người dùng chỉ đưa '4 người, 120 cuộc gọi, chưa có báo giá'. Hai đoạn segments[2] ('Tự làm giúp nhóm hiểu khách hơn...') và segments[4] ('Thuê ngoài cần thời gian hướng dẫn...') đúng là do AI tự thêm, chỉ không có error. Ai làm đúng nguyên văn lệnh sẽ gắn 5 đoạn, falseFlags = 2 > 1, và bị chấm 'Chưa đạt' ở khối thực hành đầu tiên của bài (index 8, đứng trước scenario 9). Giảm nhẹ: gợi ý spotHint nói 'Bấm vào đoạn bạn nghi là bịa hoặc sai', hẹp hơn lệnh; có nút Thử lại; và thân bài chỉ tập trung vào con số. Nên đây là lệnh mơ hồ, mâu thuẫn với tiêu chí chấm, chứ không chặn hẳn, nên Medium.",
+    "bang_chung": "AiLabBlock.tsx:193 'const ok = caught === errorIdx.length && falseFlags <= 1;'. Gắn {1,2,3,4,5}: caught = 3/3, falseFlags = |{2,4}| = 2, nên ok = false. lesson-block-practice.ts:23 spotHint 'Bấm vào đoạn bạn nghi là bịa hoặc sai'."
+  }
+]

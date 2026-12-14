@@ -1,0 +1,117 @@
+{
+  "slug": "bien-ban-hop-thanh-viec-co-ten-nguoi",
+  "id": 2492,
+  "unit": "L131-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].segments[4].text",
+      "quote": "Các việc còn lại sẽ được bàn ở buổi họp sau.",
+      "loai": "dap-an",
+      "vi_sao": "Ghi chú gốc trong task không có câu nào về \"các việc còn lại\" hay \"buổi họp sau\", nên đây là dòng AI tự thêm, đúng loại lỗi bài dạy (\"Thêm việc\") và đúng quy tắc của flow sections[6].steps[2] (\"Dòng nào không tìm được câu tương ứng là dòng AI thêm\"). Nhưng segment không có trường error, nên SpotErrorLab hiện \"Đoạn này đúng\" khi người học bấm vào. Người áp dụng đúng quy tắc của bài bị báo là sai.",
+      "nguon": null,
+      "de_xuat": "Thêm trường error cho segment này (\"Ghi chú không nói gì về buổi họp sau: AI tự thêm một kết luận\") hoặc thay text bằng một dòng có trong ghi chú; giữ nguyên số segment và vị trí khối.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "'Đầy đủ nhất' lại khuyến khích nó thêm chi tiết.",
+      "loai": "su-pham",
+      "vi_sao": "Vì sao AI bịa hạn và người (mô hình lấp mọi ô của bảng được yêu cầu, càng dặn \"đầy đủ\" càng lấp) chỉ được giải thích trong lời giải quiz; thân bài liệt kê ba lỗi ở sections[3] nhưng không nói cơ chế sinh ra chúng.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[4].text bằng một đoạn in đậm \"**Vì sao AI lấp ô trống.**\" giải thích bảng ba cột tạo áp lực điền đủ, và vì sao cho phép \"chưa rõ\" giảm chứ không loại bỏ lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba lỗi AI hay gặp khi tách việc",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; sau nó là list → paragraph định nghĩa thuật ngữ → aiLab → flow → scenario không có heading nào, nên phần quy trình đối chiếu và lý do không có điểm tựa đọc lướt. Trực giác nằm trong feynman bị đưa vào mục gập.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[4] với các cụm in đậm mở đoạn thay cho heading còn thiếu; đổi heading thành mệnh đề, ví dụ \"AI không ghi sai chữ, nó điền thêm chỗ ghi chú bỏ trống\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "AI dịch sai từ 'bàn lại' sang nghĩa 'quyết định'",
+      "loai": "quiz",
+      "vi_sao": "AI quả có đổi nghĩa \"bàn lại\" thành \"chịu trách nhiệm\", nên người học có thể bảo vệ rằng đây cũng là một lỗi đổi nghĩa; nhiễu đúng một phần dù chữ \"dịch\" và \"quyết định\" không khớp hẳn.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm rõ ràng hơn, ví dụ \"AI bỏ sót một việc có trong ghi chú gốc\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "AI tách việc; bạn đối chiếu từng dòng với ghi chú gốc.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng chuỗi \"ghi chú → AI tách → đối chiếu từng dòng → ô chưa chắc để trống\" xuất hiện ở diagram, flow, summary.formula và closing; keyTakeaways lặp list sections[3].",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn mới, ví dụ ô \"chưa rõ\" là danh sách việc cần chốt cho buổi họp sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Thuật ngữ cần biết: việc cần làm (action item, một dòng có người và hạn) và đối chiếu",
+      "loai": "bien-tap",
+      "vi_sao": "Paragraph duy nhất mở bằng định nghĩa thuật ngữ theo khuôn chung với các bài cùng chặng, đặt ngay sau list mà không nói list và aiLab liên hệ thế nào.",
+      "nguon": null,
+      "de_xuat": "Mở paragraph bằng hệ quả của ba lỗi (người thật không biết mình có việc), rồi mới tới cách dặn AI.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Bỏ việc khỏi danh sách làm việc thật biến mất",
+      "loai": "bien-tap",
+      "vi_sao": "Câu thiếu từ nối nên đọc như \"danh sách làm việc\"; ý định là \"bỏ việc khỏi danh sách thì việc thật biến mất\".",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Bỏ việc khỏi danh sách thì việc thật biến mất\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Việc cụ thể, người chịu trách nhiệm và hạn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án là phương án ngắn duy nhất ở quiz[0], quiz[4] và câu mở đầu (3/7 câu); trong một bài, mẫu \"chọn phương án ngắn nhất\" thắng gần một nửa số câu.",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm nhiễu ngắn nhất ở các câu đáp án đứng thứ hai về độ ngắn, không cắt đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].segments",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đối chiếu từng segment với ghi chú trong task và đọc logic chấm trong components/lesson-blocks/AiLabBlock.tsx (falseFlags <= 1, nhãn spotFalse \"Đoạn này đúng\")."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError dùng ghi chú gốc cụ thể với hai lỗi đúng kiểu bài dạy (dồn việc chung cho một người, bịa việc và hạn), và practicePrompt kiểm đúng lỗi đảo người gửi/người nhận.",
+  "giong_van": "Tiếng Việt tự nhiên, ví dụ tờ giấy dán tủ lạnh dễ hình dung; nhưng đoạn định nghĩa thuật ngữ khuôn mẫu và nhiều trường lặp cùng một câu \"đối chiếu từng dòng\"."
+}

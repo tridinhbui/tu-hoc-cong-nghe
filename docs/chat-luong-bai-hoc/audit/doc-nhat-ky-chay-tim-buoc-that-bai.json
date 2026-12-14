@@ -1,0 +1,113 @@
+{
+  "slug": "doc-nhat-ky-chay-tim-buoc-that-bai",
+  "id": 2433,
+  "unit": "L125-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Mặc định luồng dừng ở bước đầu tiên lỗi, nên bước sau chưa chạy.",
+      "loai": "quiz",
+      "vi_sao": "Quiz hỏi bước 5 và 6 đã chạy chưa, nhưng thân bài chỉ nói luồng 'dừng lặng lẽ' và feynman (nằm trong mục gập) nói 'dừng ở chặng nào'; quy tắc 'bước sau bước lỗi không chạy' cùng hệ quả 'chạy lại cả luồng thì chạy lại bước đã xong' chỉ xuất hiện ở keyTakeaways và lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Đưa vào sections[3] một đoạn nêu luồng dừng ở bước lỗi đầu tiên, các bước trước đã chạy (có thể đã gửi thư), các bước sau chưa chạy - và vì sao điều đó quyết định cách chạy lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: lỗi không tự kêu",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; toàn bộ cơ chế đọc nhật ký nằm trong flow và một đoạn paragraph hai câu. Đọc riêng heading không ra dàn ý lập luận, và cơ chế (cấu trúc một dòng nhật ký, quan hệ bước - dòng dữ liệu - lý do) chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối feynman hoặc callout thành paragraph nhiều đoạn có cụm in đậm mở đầu (bước, lý do, dòng dữ liệu, chạy lại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Luồng không biết đau: nó dừng lặng lẽ, và nếu không ai xem nhật ký, khách là người phát hiện.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với chính lead của bài, nơi người học nhận ba email thông báo 'luồng chạy lỗi'; các công cụ tự động hoá phổ biến mặc định gửi thông báo khi luồng lỗi. Vấn đề thật là thông báo bị bỏ qua hoặc không nói lý do, không phải 'không kêu'.",
+      "nguon": null,
+      "de_xuat": "Viết lại: thông báo lỗi chỉ nói 'có lỗi', còn nhật ký mới nói bước nào và vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Số tiền công ty trả cho công cụ tự động hoá tháng này",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu 'tên người dựng luồng' và 'số tiền trả cho công cụ' không phải sai lầm người học thật sự mắc; câu hỏi chỉ hỏi định nghĩa và bị loại trừ ngay. Tương tự quiz[4].options[3] 'Ảnh chụp màn hình có cả mật khẩu đăng nhập công cụ'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: nhật ký ghi lại dữ liệu đầu ra của mọi bước; nhật ký chỉ ghi lần lỗi, không ghi lần thành công.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Xoá và dựng lại bỏ phí ba bước còn tốt.",
+      "loai": "bien-tap",
+      "vi_sao": "Luồng lỗi ở bước 3, nên số bước đã chạy tốt biết được là hai (bước 1 và 2); con số 'ba' không có cơ sở trong đề.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'bỏ phí các bước còn tốt'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Nhật ký trả lời ba câu: bước nào, dòng nào, vì sao.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea 'Nhật ký chạy nói cho bạn bước nào, dòng nào và vì sao'; whyItMatters và sections[3] cũng lặp ý 'hỏng lặng lẽ, khách phát hiện'.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm một góc nhìn mới, ví dụ ghi lại ba câu trả lời thành thói quen báo cáo.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Tình huống minh hoạ",
+      "loai": "su-pham",
+      "vi_sao": "Không có công cụ thật nào được nêu (lịch sử lần chạy của các công cụ tự động hoá phổ biến), nên người học không biết tìm nhật ký ở đâu trong phần mềm mình dùng.",
+      "nguon": null,
+      "de_xuat": "Nêu tên màn hình lịch sử lần chạy của một hai công cụ phổ biến kèm lưu ý giao diện có thể đổi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad2.text",
+      "quote": "hai luồng đã gửi trùng email cho vài khách ở các bước trước",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai luồng lỗi ở chính bước gửi email; bài không cho biết bước trước có gửi email, và việc chạy lại có chạy lại bước đã xong hay không tuỳ công cụ (nhiều công cụ cho chạy lại từ bước lỗi). Hệ quả được khẳng định mà không có điều kiện.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: 'nếu công cụ chạy lại từ đầu và bước 1 đã gửi thư xác nhận'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Mặc định luồng dừng ở bước đầu tiên lỗi, nên bước sau chưa chạy. — đúng với mọi công cụ phổ biến ở 2026-11 không, hay có công cụ mặc định chạy tiếp/xử lý lỗi?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so sánh với trang theo dõi bưu kiện và khối aiLab soát lời giải thích của AI gắn đúng việc người học sẽ làm.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng bài mỏng: một heading, cơ chế chỉ nêu, nhiều ý lặp giữa whyItMatters, paragraph, summary và closing."
+}

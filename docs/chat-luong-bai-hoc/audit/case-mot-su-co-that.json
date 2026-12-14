@@ -1,0 +1,144 @@
+{
+  "slug": "case-mot-su-co-that",
+  "id": 179,
+  "unit": "L012-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 50.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "năm phần trăm yêu cầu mất tám giây. Trung bình vẫn hai trăm mili giây",
+      "loai": "ky-thuat",
+      "vi_sao": "Bất khả về số học: 5% yêu cầu mất 8.000 ms thì riêng phần đó đã góp 0,05 × 8.000 = 400 ms vào trung bình, nên trung bình tối thiểu là 400 ms, không thể là 200 ms. Biểu đồ của chính bài (sections[11], b=100, d=8000) tại x=5 ra 495 ms - đã chạy biểu thức. Đây là con số trung tâm của cả ca sự cố.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"một phần trăm yêu cầu mất tám giây\" với phần thân khoảng 120 ms (trung bình ≈ 199 ms), hoặc giữ 5% nhưng nói trung bình nhích từ 200 lên khoảng 500 ms mà không vượt ngưỡng cảnh báo. Sửa đồng bộ scenario và caption biểu đồ.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.phan-vi.text",
+      "quote": "Trung bình vẫn 200 ms, đúng như tuần qua, vì phần đuôi quá nhỏ để kéo nó lên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi trong scenario, kèm lời giải thích sai: phần đuôi 5% × 8 giây đủ kéo trung bình lên ít nhất gấp đôi. Người học được dạy rằng 5% chờ 8 giây \"quá nhỏ\" để hiện lên trung bình - trái với biểu đồ ngay bên dưới. Phụ: phân vị 95 nằm đúng ranh giới khi đúng 5% chậm; phân vị 99 mới cho thấy rõ.",
+      "nguon": null,
+      "de_xuat": "Dùng cùng con số đã sửa ở sections[3]; nói trung bình \"nhích lên nhưng vẫn dưới ngưỡng\" thay vì \"vẫn như tuần qua\", và dùng phân vị 99.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "nó gần như luôn có cùng nguyên nhân: đo từ phía máy chủ và đo bằng trung bình",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá: bảng xanh mà người dùng kêu còn do CDN/DNS, mạng của một vùng, mã phía trình duyệt, hay một nhóm người dùng bị tách riêng trong số liệu gộp. Nói \"gần như luôn\" làm người học bỏ qua những nguyên nhân đó.",
+      "nguon": null,
+      "de_xuat": "Viết \"thường gặp nhất\" và kể thêm một hai nguyên nhân khác mà đo từ phía người dùng sẽ làm lộ ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "cơ chế tự khôi phục cũng kích hoạt dựa trên phép đo",
+      "loai": "su-pham",
+      "vi_sao": "Câu chuyện nhân quả không nhất quán: quiz[2] và sections[8].items[2] nói cơ chế tự khôi phục không chạy vì chưa từng được kích hoạt thử, còn quiz[4], sections[9].right.text, practicePrompt nói nó dựa trên phép đo sai - tức trung bình không bao giờ vượt ngưỡng nên nó không có lý do để chạy, có thử hay không cũng vậy. Người học không biết vì sao nó hỏng.",
+      "nguon": null,
+      "de_xuat": "Chọn một nguyên nhân cho cơ chế này và nói rõ trong thân bài, hoặc tách: nó dựa trên phép đo sai VÀ lần kích hoạt thử sẽ lộ ra điều đó.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "là bước hợp lý ngay sau đó",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận \"Xem dấu vết của...\" là bước hợp lý; bài 178 vừa dạy thứ tự số liệu → dấu vết → nhật ký mà không có bước hỏi thay đổi, nên người vừa học bài trước dễ chọn dấu vết và có lý. Câu hỏi \"Bước tiếp theo?\" chỉ phân định được nhờ một tiêu chí (rẻ hơn) mà câu hỏi không nêu.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Bước nào rẻ nhất để thu hẹp phạm vi ngay lúc này?\" hoặc nói trong thân bài vì sao hỏi thay đổi đứng trước dấu vết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Cùng một sự cố, nhìn qua tám bài trước.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba con số lệch nhau: subtitle nói tám bài trước, lead và whyItMatters nói chín, closing nói bài cuối \"gom mười một bài trước\". Phần 171-180 có tám bài trước bài này; cả chặng có 18.",
+      "nguon": null,
+      "de_xuat": "Thống nhất theo phần \"Đo lường sự cố và các mô hình trực\" (tám bài trước) hoặc bỏ con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Một sự cố thật, từ đầu tới cuối",
+      "loai": "nguon",
+      "vi_sao": "Tiêu đề nói \"sự cố thật\" nhưng ca là ca dựng (realWorldExample tự gọi là \"Một sự cố điển hình\") và ba lớp đều trừu tượng: không nói cảnh báo nào, ngưỡng gì, cơ chế tự khôi phục là gì. Thiếu chi tiết cụ thể làm ca khó áp vào việc thật.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề thành \"Một sự cố, từ đầu tới cuối\" hoặc dựa trên một biên bản công khai có thật; cụ thể hoá ba lớp (cảnh báo độ trễ p99 bị tắt, cơ chế ngắt mạch tự động chưa từng ngắt...).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia mỗi cái đều là một lớp thật",
+      "loai": "quiz",
+      "vi_sao": "Phương án \"Thay đổi đã gây ra sự cố\" không phải một trong ba lớp bài liệt kê (phép đo, cảnh báo, tự khôi phục) mà là sự kiện kích hoạt; và thiếu thời gian chờ/cầu dao cho lượt gọi nhà cung cấp - thứ scenario sửa - cũng là một lớp thủng không được kể. Lời giải và danh sách ba lớp không khớp với chính câu chuyện.",
+      "nguon": null,
+      "de_xuat": "Kể bốn lớp (thêm lượt gọi ngoài không có thời gian chờ) hoặc sửa lời giải cho đúng vai trò của phương án thay đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Bạn có thời gian sửa đúng một trong ba lớp. Chọn lớp nào?",
+      "loai": "quiz",
+      "vi_sao": "Câu luyện tập hỏi lại đúng câu quiz[4] với cùng đáp án và cùng lý do; câu \"làm cho hai thứ hoạt động chính xác hơn trên một con số sai\" còn lặp ở closing[0].",
+      "nguon": null,
+      "de_xuat": "Dùng practicePrompt cho một kỹ năng khác của ca, ví dụ chọn ngưỡng cảnh báo theo phân vị sau khi bật lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].left.label",
+      "quote": "Biên bản thường viết",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[8]) và comparison (sections[9]) đứng liền nhau không có đoạn nối - vi phạm luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa hai khối nói vì sao ba lớp này đòi một biên bản khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] chart.series[0].expr",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính b*(1-x/100)+d*x/100 với b=100, d=8000: x=1 → 179 ms, x=5 → 495 ms. Mâu thuẫn với \"5% mất tám giây, trung bình vẫn 200 ms\" ở sections[3] và scenario."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "do-tin-cay-do-bang-gi",
+      "noi_dung": "Cùng lỗi số học gốc: bài đó viết \"trung bình hai trăm mili giây tương thích với việc năm phần trăm chờ mười giây\" (tối thiểu 500 ms). Sửa hai bài cùng lúc."
+    }
+  ],
+  "diem_manh": "Biểu đồ kéo được phần trăm đuôi cho thấy đúng cơ chế trung bình giấu phần đuôi, và scenario đi đúng thứ tự nghi phép đo → hỏi thay đổi → dấu vết → nhật ký.",
+  "giong_van": "Câu ngắn và tự nhiên, kể theo trình tự điều tra, nhưng con số trung tâm sai và các trường lặp nhau nhiều."
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "tom-tat-dang-am-thanh-nghe-de-lam-gi-va-nghe-khong-du",
+  "id": 2293,
+  "unit": "L111-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.bad_relay.text",
+      "quote": "Kế toán tính sai mốc và thanh toán trễ, nhà cung cấp tính phí chậm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng một nhầm lẫn (tính từ ngày ký thay vì ngày nhận hàng) cho ra hạn sớm hơn, không trễ hơn; nhánh bad_drop của chính kịch bản này nói đúng điều đó ('sớm hơn thực tế, nên chuyển tiền trước khi hàng về'). Hai kết thúc xấu mâu thuẫn nhau về hệ quả của cùng một lỗi.",
+      "nguon": null,
+      "de_xuat": "Viết lại bad_relay theo hệ quả thật của việc mất mốc tính (vd. kế toán tính từ ngày hoá đơn hoặc chuyển tiền trước khi hàng về), hoặc đổi nhánh bad_drop để hai kết thúc khác nhau rõ ràng; sửa luôn 'chưa phải kể từ ngày ký' thành 'không phải'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].segments[2].error",
+      "quote": "Nguồn không ghi mức trần 10%; bản nghe thêm một giới hạn không có trong tài liệu.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập soát lỗi kiểm khả năng nhận ra bản nghe THÊM điều nguồn không có (mức trần, quyền huỷ), nhưng thân bài chỉ dạy bản nghe 'rút gọn', 'lệch số, bỏ điều kiện'; cơ chế mô hình sinh ra chi tiết bịa không được giải thích ở đâu trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3] hoặc callout sections[6]: bản nghe do mô hình ngôn ngữ viết lại, nên ngoài rút gọn nó còn có thể thêm điều kiện nghe hợp lý mà nguồn không có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bản nghe hợp với ba việc: làm quen một chủ đề mới, ôn lại tài liệu đã đọc, và tìm ra câu hỏi cần hỏi.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao chưa đủ (lời nói tuyến tính, khó dừng kiểm số; mô hình diễn đạt lại; giọng trò chuyện tạo độ tin) chỉ được nêu một câu ở whyItMatters và callout, không giải thích từng bước; phần 'vì sao chưa đủ' của tiêu đề không có heading hay đoạn riêng.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho nửa thứ hai (vd. 'Bản nghe là bản viết lại, không phải bản đọc') và một đoạn giải thích các con đường làm lệch nghĩa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nghe để làm gì",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading và là nhãn chứ không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề và thêm heading cho phần giới hạn và phần quy trình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Nghe để biết cần tìm gì; đọc nguồn để biết đúng là gì.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép nguyên văn feynman.oneLiner (sections[1].oneLiner); ngoài ra ý 'diễn đạt lại nên lệch con số' lặp gần nguyên ở whyItMatters, explanation, summary.keyIdea, keyTakeaways[1] và feynman.rows[1].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới (vd. cái giá của một con số sai so với 5 phút mở nguồn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Gửi bản nghe mà không nói nó được tạo bằng công cụ",
+      "loai": "quiz",
+      "vi_sao": "Hai trong ba nhiễu của câu này ('nói nó đã được kiểm chứng đầy đủ', 'không nói nó được tạo bằng công cụ') là hành vi không trung thực mà người học loại ngay, không phải sai lầm thật (AGENTS.md luật 3); câu thực chất còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Gửi kèm nguồn nhưng không nói chỗ nào bạn đã kiểm' hoặc 'Gửi bản chép lời thay cho bản nghe'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "(với gói giá cao là 4 điểm phần trăm)",
+      "loai": "bien-tap",
+      "vi_sao": "Gói giá cao (12%) chênh 2 điểm phần trăm so với 'khoảng mười'; 4 điểm là khoảng cách giữa gói thấp và gói cao. Chú thích trong ngoặc dễ đọc sai.",
+      "nguon": null,
+      "de_xuat": "Viết 'chênh nhau tới 4 điểm phần trăm giữa gói thấp nhất và cao nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Đoạn nghe có vẻ quan trọng lại là phần dễ rút gọn sai nhất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định khái quát không có căn cứ và thân bài không dạy; lý do đúng để loại phương án là nghe chọn lọc vẫn không kiểm được nguồn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: 'Nghe kỹ hơn vẫn là nghe cùng một bản diễn đạt lại; điều cần là ghi lại để kiểm trong nguồn.'",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Nhiều trợ lý đọc tài liệu có thể biến nguồn của bạn thành một bản nghe giống như hai người trò chuyện. — còn đúng ở 2026-11 với các công cụ phổ biến (vd. NotebookLM Audio Overview) không"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu, quiz[3] và bài soát lỗi aiLab dùng tình huống cụ thể có con số, buộc người học so bản nghe với nguồn thay vì chỉ nhắc khẩu hiệu.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài chỉ có một heading dạng nhãn và cùng một ý 'diễn đạt lại nên lệch' lặp ở năm sáu trường."
+}

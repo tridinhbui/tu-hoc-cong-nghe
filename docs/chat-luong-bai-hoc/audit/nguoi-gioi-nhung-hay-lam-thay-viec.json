@@ -1,0 +1,95 @@
+{
+  "slug": "nguoi-gioi-nhung-hay-lam-thay-viec",
+  "id": 2068,
+  "unit": "L088-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Lý do phổ biến nhất là sợ sai và nghĩ tự làm nhanh hơn dạy.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy rằng nguyên nhân chỉ biết được khi hỏi (explanation câu mở đầu liệt kê \"sợ chất lượng tụt, không tin ai, hay bạn khác không dám hỏi\"), nhưng quiz[0] lại khoá một nguyên nhân chung cho mọi người giỏi; khẳng định \"phổ biến nhất\" không được thân bài dạy hay dẫn nguồn, và nhiễu \"nghĩ đồng nghiệp lười\" gần với \"không tin ai\" mà chính bài coi là nguyên nhân có thể.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Vì sao nên hỏi Lan trước khi đề xuất?\" hoặc gắn câu hỏi vào lời Lan đã nói trong bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Số lỗi của hai bạn kia so với các quý trước đây",
+      "loai": "quiz",
+      "vi_sao": "Số lỗi của hai bạn kia là một thước đo chất lượng hợp lệ - đúng điều đáp án bảo theo dõi; lời giải gạt nó là \"số phụ\" mà không nói vì sao (lý do thật là trước đây Lan sửa hộ nên số quý trước không so được). Nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Sửa nhiễu cho rõ cái sai, hoặc thêm vào lời giải: \"số quý trước đã được Lan sửa hộ nên không phản ánh chất lượng thật của hai bạn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cả hai bỏ qua điều gốc: Lan làm thay vì chưa có cách nào khác để tin bài của người kia.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế duy nhất của bài nằm trong một paragraph ba câu; không giải thích vì sao danh sách điểm kiểm thay được việc làm lại (chuyển tiêu chuẩn từ trong đầu ra ngoài), cái giá ngắn hạn của việc chuyển vai, hay khi nào cách này không đủ (người kia thiếu kỹ năng thật, thời hạn gấp).",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph: thêm đoạn về chi phí ngắn hạn và giới hạn, và một sai lầm thường gặp (danh sách quá dài, Lan duyệt mà vẫn sửa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Hỏi vì sao, nghe hết, cùng viết danh sách điểm kiểm, Lan duyệt thay vì làm lại, và hai tuần sau rà lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Comparison lặp nguyên bốn bước của flow ngay trên, và cùng chuỗi đó lặp ở diagram, summary.formula, keyTakeaways và closing; list sections[5] và comparison đứng liền nhau không có đoạn nối (luật hình dạng 1).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 comparison bằng paragraph về điều xảy ra trong tuần đầu chuyển vai (chậm hơn, sót điểm) và vì sao vẫn đáng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "AI không đo được số giờ ấy từ bảng việc, và lấy dữ liệu về một người để phân tích là việc cần chính bạn hỏi.",
+      "loai": "bien-tap",
+      "vi_sao": "Vế sau khó hiểu: không rõ \"việc cần chính bạn hỏi\" là hỏi Lan, hỏi quyền dữ liệu hay hỏi chính sách công ty.",
+      "nguon": null,
+      "de_xuat": "\"Con số giờ cũng không cho biết vì sao Lan làm thay, và đưa dữ liệu làm việc của một người vào AI để phân tích cần có sự đồng ý.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Anh cần em dừng làm thay người khác ngay từ hôm nay, không bàn thêm vì đã nói nhiều lần rồi",
+      "loai": "quiz",
+      "vi_sao": "Phương án 95 ký tự bên cạnh nhiễu 59 ký tự, ngoài dải ±20% (AGENTS.md luật 6); tương tự quiz[2].options[3] và quiz[3].options[3]. Chi tiết \"đã nói nhiều lần rồi\" còn mâu thuẫn tình huống (đây là lần đầu nói chuyện).",
+      "nguon": null,
+      "de_xuat": "Rút còn \"Anh cần em dừng làm thay người khác ngay từ hôm nay\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Bạn giỏi nhất nhóm nhưng cứ ôm việc và làm thay người khác",
+      "loai": "bien-tap",
+      "vi_sao": "\"Bạn\" đọc như chỉ người học, trong khi bài viết từ góc trưởng nhóm nói chuyện với Lan; closing bài trước cũng dùng cùng cách gọi mơ hồ.",
+      "nguon": null,
+      "de_xuat": "\"Khi người giỏi nhất nhóm cứ ôm việc và làm thay người khác\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Lý do phổ biến nhất là sợ sai và nghĩ tự làm nhanh hơn dạy. — có khảo sát nào về nguyên nhân người giỏi không giao việc/làm thay không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario hai bước có lựa chọn tinh tế (\"em cứ duyệt bảng cuối\" vs \"danh sách chỉ để tham khảo\") và aiLab trả về một danh sách điểm kiểm cụ thể, dùng được.",
+  "giong_van": "Tự nhiên, ẩn dụ người mẹ nấu thay con rất trúng, nhưng phần dạy mỏng và bốn bước bị nhắc lại ở gần như mọi trường."
+}

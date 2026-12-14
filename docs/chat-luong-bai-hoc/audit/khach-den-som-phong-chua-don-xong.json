@@ -1,0 +1,111 @@
+{
+  "slug": "khach-den-som-phong-chua-don-xong",
+  "id": 2102,
+  "unit": "L092-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Bảo chờ ngoài sảnh không cho khách biết bao lâu và cho họ làm gì trong lúc chờ.",
+      "loai": "dap-an",
+      "vi_sao": "Lý do bác bỏ phương án \"chờ ở ngoài sảnh\" (không cho biết bao lâu) cũng áp dụng cho chính đáp án đúng \"báo ngay khi xong\", vốn không nêu giờ; điểm khác thật là việc giúp ngay (giữ hành lý).",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: nhiễu này không có việc giúp nào và đẩy khách ra ngoài; còn giờ dự kiến chỉ nói sau khi hỏi buồng phòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "Khách đến sớm cần ba thứ: được chào đón, được cho việc giúp ngay, và một mốc giờ thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng công thức chào + tình hình + việc giúp + giờ lặp ở oneLiner, diagram, summary.keyIdea, summary.formula, keyTakeaways[0] và sections[8].lines[0].",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc nhìn mới (vì sao 30 giây đầu quyết định đánh giá) thay vì chép công thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khoảnh khắc: 30 giây đầu ở quầy",
+      "loai": "su-pham",
+      "vi_sao": "Một heading nhãn duy nhất; vai trò của AI (chủ đề chặng) chỉ có ở callout sections[7] và quiz, thân bài gần như chỉ là kịch bản lễ tân, cơ chế vì sao AI đề xuất ưu đãi chưa được phép không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề; làm giàu callout sections[7] bằng lý do AI hay đề xuất ưu đãi miễn phí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Ưu đãi có chi phí thì hỏi người duyệt trước.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nhắc lựa chọn phổ biến ngoài thực tế là nhận phòng sớm có phụ phí hoặc theo chính sách sẵn có, nên người học chỉ thấy hai cực: miễn phí chưa duyệt hoặc chờ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: nếu cơ sở có chính sách nhận sớm (có phí hoặc tuỳ phòng trống) thì nêu đúng chính sách đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.bad_free.text",
+      "quote": "Nhân viên bếp từ chối tính cho khách",
+      "loai": "bien-tap",
+      "vi_sao": "\"từ chối tính cho khách\" đọc được thành từ chối tính tiền khách, ngược với ý định (từ chối phục vụ miễn phí).",
+      "nguon": null,
+      "de_xuat": "Viết: \"Nhân viên bếp không phục vụ miễn phí khi chưa có lệnh\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Kiểm xem cơ sở có cho phép và ai duyệt",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất (38 ký tự so với 52–58): loại phương án ngắn nhất hoặc chọn nó là mẹo.",
+      "nguon": null,
+      "de_xuat": "Kéo dài đáp án tới cùng dải hoặc rút một nhiễu dài nhất xuống gần 40 ký tự.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Không có rủi ro vì khách thường không nhớ chính xác từng con số",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu mở bằng \"Không có rủi ro\" bị loại ngay khi đọc câu hỏi \"Rủi ro là gì?\", gần với nhiễu vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Buồng phòng sẽ phải bỏ dở phòng khác để kịp giờ bạn nói\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][1]",
+      "quote": "\"Khoảng mười phút\", đã hỏi bếp",
+      "loai": "bien-tap",
+      "vi_sao": "Bàn trống phụ thuộc vào khách đang ngồi và người dọn bàn chứ không phải bếp; phép so sánh lệch nhẹ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"đã hỏi người dọn bàn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản gia đình có em bé lúc 10 giờ nhất quán xuyên suốt (12 giờ 30, giữ hành lý, xin duyệt ăn nhẹ) và scenario dạy đúng điểm: hỏi buồng phòng trước khi nói giờ.",
+  "giong_van": "Văn ngắn, ấm, tự nhiên; công thức chính lặp nhiều lần và thân bài thiếu heading mệnh đề."
+}

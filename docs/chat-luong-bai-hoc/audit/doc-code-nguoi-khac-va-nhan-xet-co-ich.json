@@ -1,0 +1,119 @@
+{
+  "slug": "doc-code-nguoi-khac-va-nhan-xet-co-ich",
+  "id": 1237,
+  "unit": "L054-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].left.text",
+      "quote": "đây là hiệu ứng đã được đo, không phải cảm giác",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định số liệu ('đã được đo', 'bốn trăm dòng' vs 'năm mươi dòng') không nêu nguồn ở bất kỳ đâu trong bài, kể cả realWorldExample. Nghiên cứu hay được dẫn (SmartBear/Cisco 2006) đo mật độ lỗi tìm được, không phải 'số nhận xét trên mỗi dòng' - quiz[2] hỏi đúng đại lượng chưa có nguồn này.",
+      "nguon": null,
+      "de_xuat": "Dẫn nguồn và dùng đúng đại lượng đo (lỗi tìm được trên mỗi dòng/giờ), kèm ngưỡng khuyến nghị của nguồn đó.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Đọc code người khác và nhận xét sao cho có ích",
+      "loai": "su-pham",
+      "vi_sao": "Nửa đầu tiêu đề không được dạy: bài không nói đọc thay đổi của người khác thế nào (bắt đầu từ mô tả và kiểm thử, chạy thử, lần theo luồng dữ liệu), chỉ có một dòng ở flow steps[0]. Bài về rà soát mã cũng không có một dòng mã nào - tình huống giỏ hàng rỗng không cho thấy hàm.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list sections[2] hoặc comparison sections[6] bằng paragraph về cách đọc một diff, và cho tình huống một đoạn mã ngắn (vd. reduce không giá trị khởi đầu) để người học tự thấy lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Một chi tiết nhỏ đáng thêm vào thói quen: nói ra cả những chỗ làm tốt.",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn về khen chỗ làm tốt là việc của người rà soát nhưng nằm dưới heading 'Ở phía nhận'; heading 'Ba thành phần...' rồi 'Kích thước quyết định chất lượng' rồi 'Ở phía nhận' là nhãn, và sections[4] 'Còn vế đầu' quay ngược lại sau callout về vế ba - mạch nhảy.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, đưa đoạn khen lên trước heading 'Ở phía nhận' (đổi chỗ hai khối không phải khối thực hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Khác biệt giữa hàm này chưa xử lý trường hợp rỗng và bạn quên xử lý trường hợp rỗng nghe rất nhỏ",
+      "loai": "bien-tap",
+      "vi_sao": "Hai câu ví dụ đối lập không được đặt trong ngoặc kép nên câu đọc như một mệnh đề rối; cùng lỗi ở quiz[0].explanation, quiz[4].explanation ('Một câu như cách tách hàm này làm phần kiểm thử dễ hơn hẳn dạy cho...') và 'hai chữ tuỳ chọn'.",
+      "nguon": null,
+      "de_xuat": "Đặt các câu ví dụ trong ngoặc kép: \"hàm này chưa xử lý trường hợp rỗng\" và \"bạn quên xử lý trường hợp rỗng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Người rà soát mở một bản bốn trăm dòng ra, lướt qua và viết trông ổn.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp nguyên văn ở realWorldExample, quiz[2].explanation và sections[6]; 'lý do thực dụng nhất để chia nhỏ công việc, mạnh hơn mọi lập luận về lịch sử kho mã' ở sections[6] và quiz[2]; 'Rà soát là một cuộc trao đổi...' ở sections[8] và quiz[3]; 'Hai mươi nhận xét không phân loại' ở explanation, callout, quiz[1], summary, flow. Năm lời giải quiz gần như chép thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải quiz để nói vì sao từng nhiễu sai, và cho realWorldExample một ca cụ thể thay vì lặp comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì nếu chỉ nêu vấn đề thì tác giả sẽ mất dần động lực và làm việc kém hiệu quả hơn hẳn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng tự nói 'không chỉ là chuyện động viên tinh thần', tức thừa nhận động lực là một lý do thật; nhiễu này vì thế đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật (vd. 'để tác giả dễ chấp nhận các nhận xét chặn hơn') hoặc thêm 'chủ yếu' vào câu hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Nhờ một người thứ ba vào rà soát để có ý kiến quyết định giữa hai bên",
+      "loai": "quiz",
+      "vi_sao": "Leo thang tới người thứ ba là bước được khuyến nghị khi hai bên không thống nhất được sau trao đổi; câu hỏi 'nên làm gì' không nói 'trước tiên', nên nhiễu đúng trong một bối cảnh.",
+      "nguon": null,
+      "de_xuat": "Thêm 'trước tiên' vào câu hỏi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Bản thay đổi lớn ảnh hưởng tới chất lượng rà soát thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Năm câu quiz đều hỏi 'vì sao/thế nào' nhắc lại luận điểm thân bài, không câu nào bắt người học viết lại hay chọn giữa các nhận xét cụ thể trên một đoạn mã; bài không có exercise.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng: cho một đoạn mã và ba nhận xét, chọn nhận xét đủ vấn đề + hậu quả + phân loại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10].nodes.bad-ep.text",
+      "ket_qua": "khop",
+      "ghi_chu": "Kiểm bằng node: !![] === true và [].reduce((a,b)=>a+b) ném 'Reduce of empty array with no initial value' - khẳng định 'giỏ rỗng trong JavaScript vẫn là một mảng có thật' đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Có một hiệu ứng đã được đo trong nghề: bản thay đổi càng lớn thì số nhận xét trên mỗi dòng càng ít. — nguồn nào (SmartBear/Cisco 2006 đo mật độ lỗi tìm được, không phải nhận xét)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Công thức vấn đề + hậu quả + phân loại được gắn với một tình huống giỏ hàng rỗng cụ thể, có nhánh cho cả phía nhận phản hồi.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp, nhưng ví dụ lời nói không có ngoặc kép làm câu khó đọc, heading là nhãn và cùng một câu xuất hiện ở bốn-năm trường."
+}

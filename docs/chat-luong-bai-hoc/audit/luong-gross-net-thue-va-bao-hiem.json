@@ -1,0 +1,142 @@
+{
+  "slug": "luong-gross-net-thue-va-bao-hiem",
+  "id": 333,
+  "unit": "L030-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "tức gần một tháng lương mỗi năm",
+      "loai": "ky-thuat",
+      "vi_sao": "Tính lại: 30 triệu gross (10,5% bảo hiểm, không người phụ thuộc) ra net khoảng 25,2 triệu theo biểu 7 bậc/giảm trừ 11 triệu, hoặc khoảng 26,2 triệu theo giảm trừ 15,5 triệu và biểu 5 bậc. Chênh 3,8-4,8 triệu/tháng, tức 45-57 triệu/năm, gần 1,5-2 tháng lương 30 triệu, không phải 'gần một tháng'. Câu tự mâu thuẫn với chính con số 'bốn tới năm triệu' đứng trước nó.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'tức khoảng một tháng rưỡi tới hai tháng lương mỗi năm', hoặc ghi rõ phép tính và năm áp dụng biểu thuế.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Đây là một lựa chọn hợp lệ, nhưng phải biết là mình đang chọn.",
+      "loai": "thoi-diem",
+      "vi_sao": "Luật BHXH quy định tiền lương đóng BHXH bắt buộc gồm mức lương, phụ cấp lương và các khoản bổ sung khác; hạ lương đóng xuống mức tối thiểu rồi đẩy phần còn lại sang phụ cấp thường là đóng không đủ, không phải một lựa chọn hợp lệ của người lao động. Bài trình bày nó như một đánh đổi hợp pháp (quiz[2].explanation cũng nói 'đánh đổi có thật, không phải một mẹo'), có thể khiến người học chấp nhận một vi phạm của bên tuyển.",
+      "nguon": null,
+      "de_xuat": "Nói rõ chỉ một số khoản phụ cấp/phúc lợi được loại khỏi căn cứ đóng theo luật; việc khai lương đóng thấp hơn lương thật là rủi ro pháp lý của doanh nghiệp và thiệt hại của người lao động, nên hỏi thẳng và ghi vào hợp đồng.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].solution",
+      "quote": "months_b = 13",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài tập coi tháng thứ 13 là thêm nguyên 28 triệu net, trong khi quiz[3] của chính bài dạy rằng thưởng dồn vào một kỳ chịu bậc thuế cao hơn nên net của tháng đó thấp hơn. Bài tập bỏ qua đúng cơ chế bài vừa dạy; chênh 4 triệu/năm là đủ nhỏ để thuế trên tháng 13 thu hẹp đáng kể.",
+      "nguon": null,
+      "de_xuat": "Cho net của tháng thứ 13 là một biến riêng thấp hơn 28 (ghi rõ minh hoạ), hoặc nói trong task rằng đây là phép tính bỏ qua thuế trên thưởng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "Chỉ cần sửa một con số ở dòng months_b, phần còn lại của mã đã đúng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chỉ là đổi 12 thành 13, comment trong starter và hai gợi ý đều chỉ thẳng vào chỗ sửa; không luyện phép tính gross xuống net mà bài dạy.",
+      "nguon": null,
+      "de_xuat": "Cho bài tập tính net từ gross với tỷ lệ bảo hiểm, giảm trừ và biểu thuế minh hoạ, starter sai ở thứ tự trừ (thuế trước bảo hiểm) hoặc trừ giảm trừ vào số thuế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Giảm phần thu nhập chịu thuế, nên net tăng lên",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo thuật ngữ thuế TNCN, giảm trừ gia cảnh trừ vào thu nhập chịu thuế để ra thu nhập tính thuế; nó không làm giảm thu nhập chịu thuế. Chính diagram và flow của bài dùng đúng 'thu nhập tính thuế'. Ngoài ra net chỉ tăng nếu người đó đang có thu nhập tính thuế dương.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Giảm phần thu nhập tính thuế, nên net tăng lên' và thêm một câu phân biệt hai thuật ngữ trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Lớp thứ hai là thuế thu nhập cá nhân, tính lũy tiến trên phần còn lại sau khi trừ giảm trừ gia cảnh.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không cho tỷ lệ 8% + 1,5% + 1%, mức giảm trừ, hay một bậc thuế nào, và không có một phép tính gross xuống net nào làm mẫu. Application bảo người học 'tra bậc thuế và mức giảm trừ' mà bài không dạy ở đâu tra hay đọc thế nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ tính từng bước cho một mức lương (ghi năm áp dụng biểu thuế) để thấy vì sao tỷ lệ hao hụt tăng theo lương.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì mỗi công ty áp dụng một cách tính bảo hiểm riêng tùy theo chính sách nội bộ của họ",
+      "loai": "quiz",
+      "vi_sao": "Chính callout và flow của bài dạy rằng mỗi nơi chọn lương đóng bảo hiểm khác nhau, nên người học có thể bảo vệ phương án này như một lý do làm gross-net khác nhau giữa các lời mời.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành nhầm lẫn rõ ràng hơn, ví dụ 'mỗi công ty tự đặt tỷ lệ đóng bảo hiểm', hoặc nói trong explanation vì sao căn cứ đóng khác nhau không phải lý do chính.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Từ gross xuống net đi qua hai lớp",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; flow ở sections[6] lặp lại tiêu đề và nội dung paragraph sections[2]. 'Quy về cùng gốc' lặp ở whyItMatters, realWorldExample, quiz[4], summary, closing và scenario.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho phần bảo hiểm, phần thuế lũy tiến và phần so sánh lời mời; viết lại closing để thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.chon-gross.text",
+      "quote": "con số 32 triệu về tay thấp hơn 28 triệu của X nhiều tháng cuối năm",
+      "loai": "bien-tap",
+      "vi_sao": "Câu lủng củng, không rõ nghĩa; đồng thời so net Y với net X chưa tính bảo hiểm X đóng thấp.",
+      "nguon": null,
+      "de_xuat": "Viết lại: '32 triệu gross về tay chỉ khoảng 27 triệu, thấp hơn 28 triệu của X'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Lời mời B: 336 triệu/năm' và 'Chọn: A', trượt như mong muốn."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput (360/364/Chọn: B)."
+    },
+    {
+      "where": "realWorldExample.description",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại bằng Python: 30 triệu gross ra net 25,22 (biểu cũ) hoặc 26,22 (giảm trừ 15,5 triệu, biểu 5 bậc); chênh 3,8-4,8 triệu/tháng, không phải gần một tháng lương/năm."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đây là một lựa chọn hợp lệ, nhưng phải biết là mình đang chọn. — Luật BHXH 2024 và văn bản hướng dẫn có cho phép tách lương thành phần đóng bảo hiểm tối thiểu cộng phụ cấp không đóng không?",
+    "nơi thứ hai cao hơn khoảng bốn tới năm triệu mỗi tháng — với mức giảm trừ gia cảnh và biểu thuế lương áp dụng năm 2026, chênh lệch là bao nhiêu?",
+    "Cộng vào thu nhập chịu thuế của kỳ nhận nên có thể đẩy lên bậc cao hơn — cách khấu trừ thuế tháng nhận thưởng có còn như vậy theo Luật Thuế TNCN mới không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bắt đúng điểm người học hay bỏ qua: hai lớp khấu trừ, căn cứ đóng bảo hiểm và cái giá dài hạn của net cao.",
+  "giong_van": "Câu tự nhiên, gần gũi, nhưng chỉ một heading và nhiều câu 'quy về cùng gốc' lặp giữa các trường nên đọc như một ghi chú dài hơn là một lập luận."
+}

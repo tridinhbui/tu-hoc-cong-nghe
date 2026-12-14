@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "thu-hai-cong-cu-cung-mot-viec-va-so-ket-qua-cach-nhau",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi số học có thật: B = 2+2+1+2 = 7, bỏ tiêu chí ngắn gọn (2 điểm) còn 5 chứ không phải 6. Con số 6 chỉ ra khi bỏ tiêu chí giọng phù hợp (1 điểm), nên nhãn lý do gắn sai tiêu chí. Nhưng đáp án được đánh dấu (index 0: A 5, B 7) đúng, người hiểu bài không bị chấm sai; đây là phương án nhiễu mang phép tính không sinh ra con số (vi phạm quy tắc 3), không phải lỗi khoá đáp án. Critical là thổi phồng.",
+    "bang_chung": "python3: A=[2,0,2,1], B=[2,2,1,2] -> sum(A)=5, sum(B)=7, B bỏ ngắn gọn (idx3)=5, B bỏ giọng phù hợp (idx2)=6"
+  },
+  {
+    "slug": "thu-hai-cong-cu-cung-mot-viec-va-so-ket-qua-cach-nhau",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải viết 'Đáp án B được 6 bỏ sót 2 điểm của tiêu chí ngắn gọn' ngay sau dòng 'B: 2 + 2 + 1 + 2 = 7'; 7 - 2 = 5, nên lời giải tự mâu thuẫn trong cùng đoạn. Cùng gốc lỗi với options[3] (sửa một chỗ: đổi thành 'bỏ sót 1 điểm giọng phù hợp' hoặc đổi số thành 5). Phần tính đáp án đúng vẫn đúng, nên mức Medium, không Critical.",
+    "bang_chung": "Lời giải: 'B: 2 + 2 + 1 + 2 = 7' rồi 'B được 6 bỏ sót 2 điểm' -> 7-2=5≠6 (python3 xác nhận)"
+  },
+  {
+    "slug": "dung-du-lieu-that-hay-du-lieu-gia-khi-thu",
+    "where": "openingQuestion",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn nội bộ có thật và chứng minh được từ chính văn bản: kịch bản sections[4] mở bằng 'Công cụ chưa được công ty duyệt', đi đường bản giả và tới ending 'good' với câu 'quyết định dùng công cụ làm bản nháp' mà không có bước hỏi IT; trong khi flow bước 5 'Thử với công cụ được phép dùng', callout 'Bản giả không thay cho chính sách công ty' và quiz[3] (đáp án: vẫn phải hỏi IT dù bản giả cẩn thận) nói ngược lại. Ý về 'kiểu câu điều khoản' cũng đúng: danh sách che chỉ gồm tên, số tiền, ngày, địa chỉ, mã số, không nêu điều khoản thương mại riêng. Tuy vậy chính câu mở đầu thì đáp án 0 vẫn là phương án tốt nhất trong bốn (không có phương án 'hỏi IT trước'), và callout/quiz cùng bài đã sửa lại thông điệp, nên High là hơi nặng; chỗ cần sửa chủ yếu là nút 'good' của kịch bản và thêm bước hỏi IT vào câu mở đầu/lời giải.",
+    "bang_chung": "sections[4].nodes.good: 'quyết định dùng công cụ làm bản nháp'; sections[5].steps[4]: 'Thử với công cụ được phép dùng'; sections[7] callout: 'vẫn hỏi IT hoặc bộ phận bảo mật'"
+  },
+  {
+    "slug": "thu-chi-tiet-bang-cau-hoi-co-dap-an-biet-truoc",
+    "where": "sections[5].parts[1].options[1].text",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu thêm 'Nếu tài liệu không nói, hãy trả lời là tài liệu không nêu' không gợi đáp án: nó là điều kiện, không cho biết tài liệu có hay không có thông tin; flow bước 2 cấm gợi ý đáp án, không cấm cho phép công cụ nói 'không tìm thấy'. Cho phép mô hình thừa nhận không biết là kỹ thuật chính thống chống bịa, nên đánh 'good' và feedback của phương án kia ('Không cho phép nói không có nên công cụ dễ đoán ra một con số') khớp với tài liệu nhà cung cấp. Bài là 'lắp câu hỏi' theo cách sẽ dùng thật, nên đo dưới lời nhắc thật là hợp lý. Có một căng thẳng nhỏ với chữ 'dám nói' trong callout (đo hành vi mặc định), đáng làm rõ câu chữ nhưng không làm phương án nhiễu thành đúng.",
+    "bang_chung": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations - 'Explicitly give Claude permission to admit uncertainty.'"
+  }
+]

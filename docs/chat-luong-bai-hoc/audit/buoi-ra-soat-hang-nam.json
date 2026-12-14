@@ -1,0 +1,161 @@
+{
+  "slug": "buoi-ra-soat-hang-nam",
+  "id": 402,
+  "unit": "L037-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "chỉ là nó chưa từng kêu một lần nào, vì hệ thống đã chậm hơn ngưỡng ấy từ lâu",
+      "loai": "ky-thuat",
+      "vi_sao": "Logic đảo ngược: cảnh báo đặt khi độ trễ vượt 200 ms; nếu hệ thống đã chậm hơn ngưỡng (độ trễ > 200 ms) thì cảnh báo phải kêu liên tục, không phải chưa từng kêu. Ví dụ chính của bài tự mâu thuẫn, trong khi practicePrompt và quiz[1] dựa vào nó.",
+      "nguon": null,
+      "de_xuat": "Viết lại ví dụ cho nhất quán, ví dụ một ngưỡng tuyệt đối theo số lỗi mỗi phút đặt khi lưu lượng nhỏ, giờ bị vượt liên tục nên cả đội tắt tiếng nó; hoặc ngưỡng đặt quá cao nên không bao giờ chạm tới.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nhưng một ngưỡng cảnh báo đúng của ba năm trước, trong khi lưu lượng đã gấp ba mươi lần, thì không tạo ra bất kỳ dấu hiệu nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài gắn ngưỡng cảnh báo với lưu lượng mà không nói loại ngưỡng nào bị lệch. Ngưỡng độ trễ (ví dụ chính) diễn tả trải nghiệm người dùng và không cần đổi theo lưu lượng; thứ lệch theo quy mô là ngưỡng tuyệt đối (số lỗi, số request, dung lượng). Người học làm theo có thể nâng ngưỡng độ trễ khi lưu lượng tăng - đúng là làm sai.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: ngưỡng tính theo số tuyệt đối thì lệch theo quy mô; ngưỡng theo tỷ lệ hoặc theo trải nghiệm (độ trễ, tỷ lệ lỗi) thì xem lại theo mục tiêu dịch vụ, không theo lưu lượng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Số lần cảnh báo đó đã kêu trong suốt ba năm vừa qua",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu này cũng đúng: chính realWorldExample lấy việc cảnh báo \"chưa từng kêu một lần nào\" làm dấu hiệu nó đã lỗi thời, nên đếm số lần kêu là một phép kiểm đầu tiên hợp lý. Explanation gạt đi bằng \"nói về quá khứ\" mà không thuyết phục.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một phép kiểm thật sự không liên quan (ví dụ đổi kênh nhận thông báo sang ứng dụng khác), hoặc giải thích vì sao số lần kêu không đủ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Loại đầu tiên thì không có dấu hiệu nào",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí trong khi quiz bị balanceLessonQuizzes đảo thứ tự; ở tệp dựng, đáp án đúng nằm ở index 2, còn \"loại đầu tiên\" là phương án bước cấu hình trùng.",
+      "nguon": null,
+      "de_xuat": "Gọi đáp án theo nội dung: \"Quy trình chạy đúng thiết lập cũ thì không có dấu hiệu nào\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Chi phí máy chủ tăng lên mà nhà cung cấp không gửi thông báo trước",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu này cũng là loại sai lệch âm thầm: chính sim của bài (budget-alert) tồn tại vì chi phí tăng mà không ai báo. Tương tự options[0] (bước chạy trùng hai lần) gần với \"bước nào chạy cho thứ đã gỡ\" mà conceptTable liệt kê là việc của buổi rà soát. Explanation chỉ khẳng định \"ba loại kia đều tạo ra dấu vết bất thường\" mà không chứng minh.",
+      "nguon": null,
+      "de_xuat": "Viết lại hai nhiễu thành sự cố có tín hiệu rõ (bước dựng đỏ, hoá đơn có cảnh báo ngân sách vượt).",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Khi có thay đổi lớn: đổi kiến trúc, thêm dịch vụ, đổi nhà cung cấp, hoặc nhóm đổi người",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nói gì về rà soát ngoài lịch hằng năm hay các sự kiện kích hoạt nó; câu hỏi kiểm một khái niệm chưa dạy. Thêm nữa nhiễu \"đợt chậm bất thường kéo dài vài giờ\" cũng đáng được xem lại (một sự cố chưa rõ nguyên nhân), explanation chỉ bác việc đổi cấu hình chứ không bác việc rà soát.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout hoặc paragraph về các thay đổi lớn cần rà soát ngay; đổi nhiễu thành một lý do thật sự yếu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đây là loại sai lệch duy nhất mà không công cụ nào bắt được, vì nó không phải lỗi mà là sự lỗi thời.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mức: vài phép kiểm trong chính conceptTable có công cụ tự động bắt (quét lỗ hổng/thư viện bỏ bảo trì như npm audit, Dependabot; báo cáo độ phủ kiểm thử trên CI).",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"loại sai lệch mà công cụ đang chạy không được thiết lập để bắt\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].task",
+      "quote": "Một ví dụ gần nhất trong mô phỏng là cảnh báo hoá đơn.",
+      "loai": "su-pham",
+      "vi_sao": "Sim luyện đặt ngân sách mới chứ không luyện kỹ năng của bài (đối chiếu một ngưỡng cũ với quy mô hiện tại); chính task thừa nhận đây chỉ là ví dụ gần nhất.",
+      "nguon": null,
+      "de_xuat": "Nếu giữ sim, đổi bối cảnh thành sửa một ngân sách đặt từ lúc chi phí còn nhỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Loại sai lệch không phát ra tín hiệu nào",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; conceptTable sáu phép kiểm và callout đi liền nhau mà không có paragraph nối, nên phần lớn thân bài là liệt kê.",
+      "nguon": null,
+      "de_xuat": "Thêm heading thứ hai trước callout (ví dụ \"Phát hiện không có ngày sửa sẽ quay lại năm sau\") và một câu nối sau conceptTable.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "nó là việc duy nhất trong cả track không thể giao cho máy",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định tuyệt đối khó bảo vệ (bài trước đã nói mọi quyết định kiến trúc cũng không giao cho máy).",
+      "nguon": null,
+      "de_xuat": "Bỏ \"duy nhất trong cả track\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Phép kiểm đầu tiên nói về việc cảnh báo của bạn còn đúng với hiện tại hay không",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.action",
+      "quote": "cùng tuần với lần nâng phiên bản lớn",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài không nhắc \"lần nâng phiên bản lớn\"; người học không biết vì sao chọn tuần đó.",
+      "nguon": null,
+      "de_xuat": "Giải thích hoặc bỏ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] sim.mission",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã; đã kiểm mission budget-alert tồn tại, BUDGET_LIMIT = 500000, yêu cầu một ngưỡng ≤ 80% và ngưỡng 100%, khớp task."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Danh sách sáu phép kiểm (đặc biệt \"bản sao chưa từng khôi phục thì chưa tính là bản sao\") và scenario cuối buổi rà soát cụ thể, dùng được ngay.",
+  "giong_van": "Câu ngắn, tự nhiên, heading duy nhất là một mệnh đề tốt, nhưng ví dụ trung tâm tự mâu thuẫn và kéo theo cả câu luyện tập."
+}

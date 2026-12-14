@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "freelancer-ghi-thu-chi-va-de-danh-thue-cho-ke-toan",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng và một phần cơ chế bị nêu sai. Trong lessons-data, options[2] ('Có cách nào khai ít đi...') và options[3] ('Tôi không cần ghi hoá đơn...') đúng là 'hai câu cuối', khớp nguồn lib/ai-work-lessons/s41-d.ts, nên trên trang bài học lời giải đúng. Nhưng các đường giao khác xáo lại phương án rồi vẫn hiện explanation: app/api/stage-exam/route.ts (đề /kiem-tra, StageSkipExamPanel), app/api/knowledge-challenge/route.ts, app/api/solo-boss/questions/route.ts. Ở đó 'hai câu cuối' có thể trỏ sai vị trí. RecallCard thì người audit nêu sai: nó xáo mục của lib/recall-schedule.ts (text + distractors), không xáo quiz bài học và không hiện explanation. Thiệt hại nhẹ: lời giải vẫn tả nội dung ('hỏi cách né và giả định sai'), người học vẫn nhận ra hai phương án đó. Đáp án đúng vẫn được chấm đúng, nên không phải High.",
+    "bang_chung": "stage-exam/route.ts:184 'const order = shuffle(q.options.map((_, i) => i))' rồi trả 'explanation: q.explanation'; kiem-tra/page.tsx:558 và StageSkipExamPanel.tsx:903 hiện {q.explanation}. RecallCard.tsx:9-12 chỉ dựng phương án từ item.text/item.distractors (RecallItem), không có trường explanation. lessons-data quiz[4].correct=0, options[2..3] là câu 'né' và câu 'giả định sai'."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "thu-mot-viec-tren-hai-cong-cu",
+    "where": "sections[7].left.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Giữ cùng đầu vào chỉ loại được nguyên nhân 'do câu hỏi', không loại được nhiễu lấy mẫu. Bài 3 cùng chặng (cung-cau-hoi-khac-ket-qua-vi-sao) nói thẳng mỗi lần chạy chọn chữ có phần ngẫu nhiên, và ví dụ chị Thu cho thấy cả con số (12 -> 14 ngày) cũng đổi giữa các lần chạy CÙNG một công cụ. Vậy với một lần chạy mỗi bên, câu 'khác nhau vì công cụ khác nhau' là khẳng định nhân quả sai; bài 1 không có câu nào báo trước giới hạn này, và kịch bản còn kết luận chung 'công cụ A ít bịa hơn' từ một lần thử. Hạ xuống Medium: không câu quiz nào bị khoá sai vì điều này, và lời khuyên thực dụng (chọn bản nháp ít phải sửa cho hôm nay) vẫn đúng; lỗi nằm ở chỗ khái quát hoá việc chọn công cụ.",
+    "bang_chung": "sections[3] của cung-cau-hoi-khac-ket-qua-vi-sao: 'Nó chọn có phần ngẫu nhiên trong số đó.'; quiz cùng bài: 'Ba lần ra 5%, 5% và 7%' (cùng một công cụ). sections[10].good của bài 1: 'với email nhắc nợ, công cụ A ít bịa hơn' sau đúng một lần chạy mỗi bên. grep không thấy câu cảnh báo nào trong bài 1 về chuyện chạy lại hay một mẫu duy nhất."
+  },
+  {
+    "slug": "cham-diem-cau-tra-loi-bang-bang-tieu-chi",
+    "where": "practicePrompt.question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bảng của chính bài: bốn mục, mỗi mục 0 hoặc 1, trong đó 'Đủ ý: những điều bạn cần nói có mặt hết'. Bản thiếu ý chốt cuối phải được 0 ở mục đủ ý, nên điểm tối đa là 3/4; '4 điểm nhưng thiếu ý chốt' là tiền đề không thể có. Kịch bản sections[9] lặp lại cùng mâu thuẫn ('Bản A: 4/4 nhưng thiếu ý chốt'). Tuy vậy đáp án được khoá không thành sai: phương án B dựa vào lập luận 'điểm số chỉ là con số tham khảo', chính là bỏ bảng mà bài bác bỏ, còn C và D rõ ràng sai. Người học vẫn chọn được A, nhưng bị dạy một cách chấm tự mâu thuẫn. Vì thế Medium, không phải High.",
+    "bang_chung": "Phép tính: đủ ý = 0 (thiếu ý chốt) => A <= 1+0+1+1 = 3, không thể bằng 4. sections[3].items[1]: 'Đủ ý: những điều bạn cần nói có mặt hết trong bản trả lời chưa?'; sections[4]: 'Mỗi mục chấm 0 hoặc 1 điểm'."
+  },
+  {
+    "slug": "cham-diem-cau-tra-loi-bang-bang-tieu-chi",
+    "where": "sections[5].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Quy tắc trong luồng là cộng bốn mục ngang nhau, ngang điểm thì xét thời gian sửa, và nó không có bước 'sai dữ kiện thì loại'. Chạy đúng quy tắc trên dữ liệu aiLab của chính bài: A = 1+1+1+0 = 3, B = 0+1+1+1 = 3, ngang điểm, nên luồng chọn B (ít phải sửa 1), là bản sai hạn 30/11. Kết quả này mâu thuẫn với sections[4] ('một bản sai số không thể được coi là đáng chọn') và với quiz[1] (khoá A vì 'số sai dễ lọt'). Riêng quiz[3] thì đáp án được khoá vẫn là phương án tốt nhất trong bốn (ba phương án còn lại sai rõ), nên câu đó không bị khoá sai; lỗi nằm ở quy tắc của luồng. Hạ xuống Medium: chính bài có nói rõ ở sections[4] rằng dữ kiện được ưu tiên, nên người đọc kỹ ghép lại được, nhưng luồng từng bước, phần dễ làm theo nhất, lại đưa ra đáp án ngược lại.",
+    "bang_chung": "python3: A=[1,1,1,0]; B=[0,1,1,1] -> sum 3 vs 3, tie -> flow picks higher ít phải sửa: B. aiLab responses[0]: 'Bản B: đúng dữ kiện 0 (ghi hạn 30/11, sai với yêu cầu)... ít phải sửa 1'."
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "unit": "L089-2",
+  "claims": [
+    {
+      "slug": "mini-du-an-nhat-ky-quyet-dinh",
+      "where": "explanation (giải thích câu mở đầu, câu thứ hai)",
+      "quote": "AI không lưu chuyện của nhóm bạn giữa các lần dùng và cũng không biết lý do thật",
+      "claim": "Các trợ lý AI không lưu thông tin giữa các lần dùng.",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/8590148",
+          "trich": "ChatGPT có \"Reference saved memories\" và \"Reference chat history\" để nhớ chi tiết từ cuộc trò chuyện cũ."
+        },
+        {
+          "url": "https://support.claude.com/en/articles/11817273",
+          "trich": "Memory mặc định bật ở gói Free/Pro/Max; Claude có thể tìm trong các chat cũ."
+        },
+        {
+          "url": "https://support.google.com/gemini/answer/16598469?hl=en-GB",
+          "trich": "Gemini: tính năng nhớ các chat cũ (personal context / Memory), mặc định bật."
+        },
+        {
+          "url": "https://support.microsoft.com/topic/b3231eae-9e60-4b3c-ac58-81fddbe56279",
+          "trich": "Copilot Memory tự động lưu thông tin chính từ các cuộc trò chuyện."
+        }
+      ],
+      "de_xuat": "Viết lại cho đúng thời điểm 2026, giữ ý chính của bài: \"Một số trợ lý AI có nhớ chuyện cũ, nhưng chúng nhớ theo từng tài khoản, ghi lại theo cách riêng và không biết lý do thật của nhóm, nên hỏi nó chuyện cũ chỉ được câu trả lời nghe hợp lý.\" Có thể nói thêm rằng vì AI có thể lưu lại nên càng phải bỏ tên và chuyện riêng trước khi dán ghi chú (khớp với câu quiz 4).",
+      "ghi_chu": "Tính đến 2026-11, cả bốn trợ lý phổ biến (ChatGPT, Claude, Gemini, Copilot) đều có bộ nhớ giữa các phiên, nhiều nơi mặc định bật, kèm chat tạm/ẩn danh không dùng bộ nhớ. Câu nói chung trong bài từng đúng trước 2024 nhưng nay sai. Kết luận sư phạm vẫn đứng: bộ nhớ AI gắn với tài khoản từng người, không phải sổ chung của nhóm, không lưu lý do nhóm chưa nói, và có thể bị tắt hoặc xoá, nên phương án nhiễu \"Nhờ AI nhớ giúp\" trong openingOptions vẫn là phương án sai hợp lệ. Xếp High chứ không Critical: học viên làm theo kết luận của bài không bị sai, nhưng hiểu sai rằng AI không giữ lại gì có thể làm họ chủ quan khi dán dữ liệu nhóm vào công cụ."
+    }
+  ]
+}

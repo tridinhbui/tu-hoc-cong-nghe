@@ -1,0 +1,107 @@
+{
+  "slug": "mang-cong-ty-va-mang-khach-vi-sao-co-hai-ten",
+  "id": 2727,
+  "unit": "L154-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].rows[1][2]",
+      "quote": "Mạng nội bộ có mật khẩu riêng",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài (cả tiêu đề 'vì sao có hai tên') ngụ ý ranh giới là tên mạng và mật khẩu riêng; thực tế việc tách là do IT cấu hình (mạng con/VLAN, tường lửa chặn mạng khách đi vào nội bộ, cách ly thiết bị khách với nhau). Hai tên mạng phát từ cùng bộ phát mà không cấu hình tách thì vẫn có thể thông nhau. Bài không nói giới hạn này, nên người học có thể tin cứ mạng tên 'Guest' là an toàn.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau paragraph ở sections[3]: tên và mật khẩu chỉ là cửa vào; thứ giữ khách ở ngoài là quy tắc IT đặt giữa hai mạng, và nhiều mạng khách còn chặn các máy khách nhìn thấy nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Hai mạng tách nhau giữ rủi ro của khách ở bên ngoài.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu (thiết bị lạ có thể nhiễm phần mềm độc hại → lây), không giải thích phần mềm đó 'nhìn thấy' máy in, thư mục chung bằng cách nào (quét mạng, chia sẻ tệp mở) và vì sao mạng khác thì không thấy. Thân bài chỉ có một heading, phần còn lại là flow → aiLab → comparison → scenario xếp liền nhau.",
+      "nguon": null,
+      "de_xuat": "Giải thích một bước: cùng mạng thì máy có thể dò ra máy khác và thư mục chia sẻ; khác mạng thì bộ phát không chuyển gói tin sang. Thêm heading trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Tạo điểm phát Wi-Fi từ điện thoại công ty của bạn cho khách dùng",
+      "loai": "quiz",
+      "vi_sao": "Phương án này thực ra đạt đúng mục tiêu an ninh của bài (khách không vào mạng nội bộ); lời giải chỉ bác bằng 'có thể vi phạm quy định và tiêu hao dữ liệu'. Câu hỏi 'Nên làm gì?' không giới hạn 'tốt nhất', nên một người hiểu bài có thể bảo vệ phương án này. Bài wifi-quan-ca-phe-lam-viec-duoc-gi-khong-nen-lam-gi còn dạy điểm phát điện thoại 'thường tốt hơn' mạng công cộng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Việc nên làm trước tiên là gì?' hoặc thay nhiễu bằng 'Đọc mật khẩu mạng nội bộ vì khách chỉ ngồi một tiếng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Giúp công ty theo dõi từng trang web khách xem để bán thông tin",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, bị loại ngay; cùng kiểu ở quiz[2].options[0] 'phải trả thêm phí cho nhà mạng' và quiz[2].options[2] 'luôn làm hỏng bộ phát và phải thay mới' (AGENTS.md luật 4). Quiz chủ yếu hỏi thái độ ứng xử, không có câu nào thử cơ chế tách mạng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'Mạng khách để chia băng thông cho khách không làm chậm nhân viên' (đúng một phần, cần bàn), 'Mạng khách an toàn vì có mật khẩu khác'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Và AI trò chuyện thường không gửi tin thay anh, nếu có thì anh vẫn phải duyệt nội dung.",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiều trợ lý AI năm 2026 đã nối với email/chat và gửi được tin thay người dùng; câu 'thường không' có thể đã lỗi thời. Phần 'vẫn phải duyệt' thì vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế 'thường không gửi tin thay anh', giữ lý do: dù AI gửi được, mật khẩu vẫn đi qua công cụ ngoài và nội dung cần người duyệt.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bad_internal.text",
+      "quote": "IT phải đổi mật khẩu và khởi động lại mọi thiết bị",
+      "loai": "ky-thuat",
+      "vi_sao": "Đổi mật khẩu Wi-Fi buộc mọi thiết bị nhập lại mật khẩu, không cần khởi động lại; comparison ở sections[6] nói đúng hơn ('cấu hình lại mọi thiết bị').",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'nhập lại mật khẩu mới trên mọi thiết bị của công ty'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Khách vào phòng khách, không vào khu làm việc: mạng khách là phòng khách của công ty.",
+      "loai": "su-pham",
+      "vi_sao": "Closing dựa vào ẩn dụ phòng khách vốn chỉ có trong khối feynman (bị gập vào 'Học sâu hơn'); câu 'giữ máy anh chị tách khỏi máy in và tệp' lặp gần nguyên văn ở flow, quiz[4], aiLab, scenario và explanation mở đầu.",
+      "nguon": null,
+      "de_xuat": "Đưa ẩn dụ phòng khách lên paragraph thân bài; viết closing thêm góc nhìn (vd. từ chối mạng nội bộ là bảo vệ cả khách).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Và AI trò chuyện thường không gửi tin thay anh — các trợ lý AI phổ biến ở 2026-11 có gửi email/tin nhắn thay người dùng qua kết nối không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "wifi-quan-ca-phe-lam-viec-duoc-gi-khong-nen-lam-gi",
+      "noi_dung": "Bài kia (quiz[4]) dạy điểm phát Wi-Fi từ điện thoại 'thường tốt hơn'; bài này (quiz[1]) dùng điểm phát cho khách làm phương án sai. Không trái nhau hẳn vì khác bối cảnh, nhưng lý do bác bỏ ở đây yếu."
+    }
+  ],
+  "diem_manh": "Tình huống thật và aiLab dạy cụ thể cách dùng chỗ trống {mat_khau} khi nhờ AI soạn tin, gắn đúng với việc người học sẽ làm.",
+  "giong_van": "Giọng thân thiện, câu ngắn, có câu mẫu nói với khách dùng được ngay; nhưng ý 'tách khỏi máy in và tệp' lặp quá nhiều lần và thân bài thiếu heading."
+}

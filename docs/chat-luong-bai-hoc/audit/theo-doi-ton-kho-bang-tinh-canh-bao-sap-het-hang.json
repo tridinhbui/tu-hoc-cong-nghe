@@ -1,0 +1,127 @@
+{
+  "slug": "theo-doi-ton-kho-bang-tinh-canh-bao-sap-het-hang",
+  "id": 1838,
+  "unit": "L078-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Ngưỡng 105 (= 5 × (7 + 15), nhân cả dự phòng)",
+      "loai": "dap-an",
+      "vi_sao": "5 × (7 + 15) = 5 × 22 = 110, không phải 105; phép tính ghi trong phương án nhiễu sai (đã tính lại).",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Ngưỡng 110 (= 5 × (7 + 15), nhân cả dự phòng)'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.count.text",
+      "quote": "bảng lệch 6 vì hàng khách trả về chưa được cộng lại vào tồn",
+      "loai": "ky-thuat",
+      "vi_sao": "Bảng ghi 28, kệ có 22: bảng đang ghi NHIỀU hơn thật. Hàng khách trả về chưa được cộng vào tồn thì bảng phải ghi ÍT hơn kệ, không phải nhiều hơn - nguyên nhân bị đảo chiều. Hệ quả nặng hơn: nhánh tốt (sections[6].nodes.fix) dạy 'thêm bước cộng tồn khi nhận hàng trả', việc này làm bảng lệch lên thêm, ngược với điều cần sửa.",
+      "nguon": null,
+      "de_xuat": "Đổi nguyên nhân thành điều làm bảng ghi thừa (hàng hỏng/mất chưa trừ, đơn bán tay chưa ghi) và cách sửa tương ứng ('thêm bước trừ tồn khi hàng hỏng hoặc bán ngoài hệ thống').",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "42 cái",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu đều tự ghi tên lỗi của mình ('cộng thay vì nhân', 'quên cộng phần dự phòng', 'nhân cả dự phòng như số ngày') còn đáp án là phương án duy nhất không có chú thích và ngắn nhất hẳn; người học chọn đúng mà không cần tính.",
+      "nguon": null,
+      "de_xuat": "Ghi phép tính cho cả đáp án ('42 cái (= 8 × 4 + 10)') và bỏ phần tự gọi tên lỗi ở nhiễu, chỉ giữ phép tính sinh ra con số.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Bán mỗi ngày cộng số ngày chờ hàng về, cộng dự phòng (cộng thay vì nhân)",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu tự tuyên bố mình sai; cùng kiểu ở openingOptions[2] '(bỏ qua 5 ngày chờ giao)', openingOptions[3] '(nhầm số ngày với số cái)' và practicePrompt.options[1] 'cộng thay vì nhân' - loại được phương án mà không hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Giữ phép tính sinh con số, bỏ nhãn tên lỗi trong ngoặc; tên lỗi thuộc về explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bạn không cần biết công thức chi tiết của từng công cụ",
+      "loai": "su-pham",
+      "vi_sao": "Bài về bảng tính nhưng không có một công thức nào (cột ngưỡng, cột trạng thái IF tồn <= ngưỡng); người học được mô tả cột mà không thấy cách viết nó, nên application 'Tính ngưỡng... trong bảng tính' thiếu cầu nối.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code language text với hai công thức, ví dụ ngưỡng = C2*D2+E2 và trạng thái = IF(B2<=F2;\"ĐẶT HÀNG\";\"\"), caption nêu đầu ra cho dòng ví dụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[2].detail",
+      "quote": "về bình thường khi hàng mới về",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ so tồn trên kệ với ngưỡng: sau khi đã đặt, trạng thái vẫn đỏ suốt thời gian chờ nên người xem bảng dễ đặt lần hai. Cách chuẩn là so 'tồn + hàng đã đặt chưa về' với ngưỡng; bài không nêu giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm cột 'đã đặt, chưa về' và so tổng với ngưỡng, hoặc ít nhất ghi chú trạng thái 'đã đặt'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.late.text",
+      "quote": "tồn đã cạn từ ngày thứ ba. Bạn hết hàng hai ngày",
+      "loai": "ky-thuat",
+      "vi_sao": "Đặt khi còn 10 cái, bán 6 cái/ngày: 10 ÷ 6 ≈ 1,7 ngày là cạn, hàng về sau 5 ngày nên hết khoảng 3,3 ngày, không phải hai.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'hết hàng hơn ba ngày' hoặc đổi số đặt lúc còn để khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.start.text",
+      "quote": "tồn 28 cái, ngưỡng 30",
+      "loai": "ky-thuat",
+      "vi_sao": "Với 6 cái/ngày và 5 ngày chờ, ngưỡng 30 nghĩa là dự phòng bằng 0 - đúng mức mà lời giải câu mở đầu nói là 'hàng về vừa lúc kho cạn'; kịch bản không khớp công thức của chính bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành ngưỡng 40 (= 6 × 5 + 10) và tồn 38.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính hai biểu thức ở mọi biên thanh trượt với x = 0 và 30 bằng Python: không NaN/Infinity; mặc định ngưỡng 40, tồn cắt ngưỡng ở ngày ~13,3."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "lech",
+      "ghi_chu": "5×7+15=50, 5+7+15=27, 5×7=35 khớp; 5×(7+15)=110 chứ không phải 105."
+    },
+    {
+      "where": "quiz[1].options",
+      "ket_qua": "khop",
+      "ghi_chu": "8×4+10=42, 8+4+10=22, 8×4=32, 8×(4+10)=112 đều khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Công thức ngưỡng đặt lại được dẫn từ trực giác (bán tiếp trong lúc chờ) và chart có thanh trượt cho thấy đúng ngày cần đặt.",
+  "giong_van": "Câu ngắn, ví dụ bình gas trúng; heading ít nhưng mạch từ công thức tới quy trình tới cảnh báo vẫn liền."
+}

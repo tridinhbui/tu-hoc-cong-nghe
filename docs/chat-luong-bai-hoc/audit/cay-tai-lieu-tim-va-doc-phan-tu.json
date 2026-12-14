@@ -1,0 +1,172 @@
+{
+  "slug": "cay-tai-lieu-tim-va-doc-phan-tu",
+  "id": 231,
+  "unit": "L018-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Người dùng nhập một thẻ mã lệnh vào và nó sẽ chạy thật trên trang của bạn",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo chuẩn HTML, thẻ <script> chèn qua innerHTML KHÔNG được thực thi (đã chạy thử bằng jsdom: window.ran vẫn false). Vector thật là thuộc tính sự kiện như <img src=x onerror=...>. Người học thử dán <script>alert(1)</script>, thấy không chạy, rồi kết luận innerHTML an toàn - đúng hướng sai mà bài muốn chặn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Người dùng nhập HTML có thuộc tính sự kiện (vd. <img onerror=...>) và mã trong đó chạy thật trên trang', và nói rõ <script> chèn qua innerHTML không chạy nhưng không vì thế mà an toàn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "nếu họ nhập một thẻ mã lệnh vào thì nó sẽ chạy thật",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng sai cơ chế như practicePrompt: <script> gán qua innerHTML không thực thi; XSS qua innerHTML đi bằng thuộc tính sự kiện (onerror, onload...). Bài 233 cùng chặng lại ghi đúng '<img onerror=...> sẽ chạy', nên hai bài tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Viết lại theo vector onerror/onload, giữ kết luận 'mặc định dùng thuộc tính chữ thuần'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì phần tử đã bị một đoạn mã khác xoá đi ngay trước lúc bạn tìm tới nó",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi 'Vì sao mã tìm phần tử đôi khi trả về rỗng?' không giới hạn ở 'phổ biến nhất', và phần tử đã bị xoá khỏi cây thì querySelector trả về null thật - nhiễu này cũng đúng. Người hiểu bài bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm 'thường gặp nhất' vào câu hỏi và để lời giải nói vì sao xoá là hiếm hơn, hoặc thay nhiễu bằng một sai lầm thật (vd. 'Vì querySelector chỉ tìm theo id, không theo tên thẻ').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "hoặc dùng thuộc tính hoãn",
+      "loai": "ky-thuat",
+      "vi_sao": "defer chỉ có tác dụng với thẻ script có src; <script defer> viết mã trực tiếp bên trong bị bỏ qua và vẫn chạy sớm. Bài (và chú thích mã '<script defer>') không nêu điều kiện này, nên người học có thể gắn defer vào script nội tuyến rồi vẫn nhận null. Tên 'defer' cũng không xuất hiện trong phần chữ.",
+      "nguon": null,
+      "de_xuat": "Viết 'dùng thuộc tính defer trên thẻ script nạp tệp ngoài (src)', nêu rằng script nội tuyến bỏ qua defer.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Hàm tìm phần tử nhận bộ chọn CSS",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài không gọi tên querySelector/querySelectorAll, textContent/innerHTML, classList, defer, hay DOM; thay bằng cụm tự dịch ('hàm tìm phần tử', 'thuộc tính đọc nội dung dạng chữ', 'thuộc tính hoãn'). Người học không tra được tài liệu, và quiz hỏi bằng các cụm diễn giải dài nên câu hỏi khó đọc.",
+      "nguon": null,
+      "de_xuat": "Giữ tên API tiếng Anh trong chữ (querySelector, textContent, innerHTML, classList.add/remove/toggle, defer) và gọi tên 'DOM' cạnh 'cây tài liệu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].task",
+      "quote": "script.js bắt sự kiện click của nút rồi tạo phần tử li mới thêm vào danh sách",
+      "loai": "su-pham",
+      "vi_sao": "Bài thực hành dùng sự kiện click (chủ đề của bài sau, closing tự nói 'Bài sau ... qua sự kiện') và tạo/thêm phần tử (createElement/append) - cả hai chưa được dạy ở đây; bài chỉ dạy tìm, đọc, đổi chữ, đổi lớp, remove.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiệm vụ sim sang việc chỉ dùng kiến thức bài này (tìm phần tử, đổi textContent, bật tắt lớp), hoặc thêm một đoạn ngắn dạy createElement/append trong thân bài trước heading 'Đọc và sửa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Đây là nguyên nhân phổ biến nhất của lỗi không tìm thấy phần tử.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này và câu trước nó lặp nguyên văn trong quiz[1].explanation; ý 'thuộc tính hiểu HTML mở đường cho chèn mã' lặp ở comparison, quiz[2].explanation, practicePrompt.explanation và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải quiz[1] để thêm góc nhìn (vd. vì sao parser dừng ở thẻ script, hoặc DOMContentLoaded).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Nội dung dạng chữ thuần",
+      "loai": "su-pham",
+      "vi_sao": "Heading 'Đọc và sửa' (nhãn, không phải mệnh đề) theo sau là comparison rồi list liền nhau không có đoạn nối; list về classList không liên quan tới comparison textContent/innerHTML. 'Tìm phần tử' cũng là nhãn.",
+      "nguon": null,
+      "de_xuat": "Tách thành hai heading-mệnh đề (vd. 'Ghi chữ hay ghi HTML: một lựa chọn bảo mật' / 'Đổi trạng thái bằng lớp, để CSS lo phần nhìn') và thêm đoạn nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Tìm, đọc và sửa phần tử (chạy trong bảng điều khiển của trình duyệt)",
+      "loai": "ma",
+      "vi_sao": "Hai lệnh console.log không có đầu ra ghi kèm; caption tả lại mã thay vì nói vì sao (vd. vì sao ?. ở dòng cuối). Đã chạy dưới jsdom: in 'Cũ' (nội dung h1) và '2', không lỗi.",
+      "nguon": null,
+      "de_xuat": "Ghi đầu ra cạnh console.log ('// → nội dung h1', '// → số nút') và để caption nói lý do của textContent và ?.remove().",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Hàm tìm một phần tử khác hàm tìm nhiều phần tử ở điểm nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code và exercise nhưng không câu quiz nào đọc mã/dự đoán đầu ra/tìm lỗi; cả năm câu hỏi định nghĩa hoặc nguyên tắc.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đọc mã trong rào ```, vd. querySelector('#khong-co').remove() khi phần tử không tồn tại thì chuyện gì xảy ra (TypeError so với ?.remove()).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].right.text",
+      "quote": "lỗ hổng bảo mật web phổ biến nhất",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định XSS là lỗ hổng web 'phổ biến nhất' cần nguồn; trong OWASP Top 10 bản 2021, XSS gộp vào Injection (hạng 3) và Broken Access Control đứng đầu.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'một trong những lỗ hổng web phổ biến nhất' (như practicePrompt.explanation đã viết).",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Thước\\n0' - trượt đúng như thiết kế (chỉ xét con trực tiếp)."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Bút,Vở,Thước\\n1', khớp expectedOutput; cần đệ quy thật, không qua được bằng sửa vặt."
+    },
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy dưới jsdom với DOM giả: in 'Cũ' và '2', h1 đổi thành 'Giỏ hàng', nút nhận lớp 'nho', ?.remove() không lỗi."
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử gán '<script>window.ran=true</script>' qua innerHTML dưới jsdom: script không chạy (ran=false), trái với khẳng định của bài."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "lỗ hổng bảo mật web phổ biến nhất — XSS có còn được xếp là phổ biến nhất trong bảng xếp hạng hiện hành (OWASP Top 10 bản mới nhất) không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bieu-mau-va-du-lieu-nguoi-dung",
+      "noi_dung": "Bài 233 ghi đúng vector XSS là '<img onerror=...> sẽ chạy' khi gán innerHTML, còn bài này nói thẻ mã lệnh (<script>) nhập vào 'sẽ chạy thật'."
+    }
+  ],
+  "diem_manh": "Phân biệt cây trong bộ nhớ với tệp HTML gốc được dẫn bằng câu mở đầu, flow và ứng dụng 'xem mã nguồn vs thẻ phần tử', và bài tập đệ quy duyệt cây bám đúng cơ chế.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng né tên API tiếng Anh bằng cụm tự dịch dài ('thuộc tính đọc nội dung dạng chữ'), làm phần chữ và quiz khó đối chiếu với mã."
+}

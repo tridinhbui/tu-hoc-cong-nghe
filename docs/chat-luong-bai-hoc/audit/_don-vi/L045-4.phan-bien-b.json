@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "case-mot-lan-di-tru-that",
+    "where": "quiz[1].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi không hỏi 'vì sao số module là thước đo dở' mà hỏi 'vì sao phải là lưu lượng thật CHỨ KHÔNG PHẢI số module'. Lý do 'module không phản ánh độ phức tạp khác nhau' không giải thích được lựa chọn lưu lượng, vì phần trăm lưu lượng cũng không cân theo độ phức tạp: chính bài nói mười phần trăm cuối (khách đặc biệt, trường hợp lạ) là phần khó nhất nhưng chỉ chiếm mười phần trăm lưu lượng. Lý do đó, nếu đúng, kết án cả lưu lượng, nên không phải đáp án của câu này. Đáp án khoá (tự khai báo / quan sát được từ hệ thống) chép gần nguyên văn đoạn thân bài, và lời giải ('80% module xong tương thích với 0% người dùng chạm vào') là chính ví dụ mà thân bài dùng trong CÙNG một câu để minh hoạ ý tự khai báo, nên lời giải không lệch sang 'ý thứ ba'. Còn một chút mơ hồ vì lời giải không bác thẳng phương án nhiễu, nên chỉ đáng ở mức Low.",
+    "bang_chung": "sections[3] (paragraph): 'Con số đo phải là thứ QUAN SÁT ĐƯỢC... Số module đã viết lại là thứ đội tự khai báo, và tám mươi phần trăm module xong hoàn toàn tương thích với không phần trăm người dùng đã sang.' Đáp án khoá options[3] khớp ý này. sections[9]: 'Vấn đề của mười phần trăm cuối là phân công chứ không phải độ khó'; scenario chang3: 'mười phần trăm cuối gồm khách đặc biệt và trường hợp lạ', tức phần nặng nhất chỉ chiếm 10% lưu lượng, nên lưu lượng cũng không cân theo độ phức tạp."
+  },
+  {
+    "slug": "case-mot-lan-di-tru-that",
+    "where": "quiz[4]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Block 'closing' nằm trong mảng sections, tức là một phần của thân bài mà người học đọc, chứ không phải metadata bên lề. Block này dạy đúng ý của câu hỏi và có kèm lý do: kể quyết định chứ đừng kể kết quả, vì kết quả không dùng lại được khi hệ thống của người đọc khác; còn những quyết định nhàm chán lại thường là quan trọng nhất. Lời giải của quiz diễn lại gần nguyên văn block closing. Ý này còn được nhắc ở subtitle, realWorldExample (có cả ví dụ hai cách kể), summary.commonMistake/action và application. Việc ý này không có heading riêng không có nghĩa là bài không dạy nó. Nhiều nhất chỉ có thể chê nhẹ là nó được dạy ngắn, ở cuối bài.",
+    "bang_chung": "sections[12].type = 'closing', lines[0]: 'kể những QUYẾT ĐỊNH đã làm nó khác đi, đừng kể kết quả. Kết quả không dùng lại được vì hệ thống của người đọc khác hệ thống của bạn.' Lời giải quiz[4]: 'Kết quả thì không dùng lại được vì hệ thống của người đọc khác hệ thống của bạn.'"
+  }
+]

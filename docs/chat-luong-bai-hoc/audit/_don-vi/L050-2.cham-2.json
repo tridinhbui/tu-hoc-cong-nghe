@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "do-nhay-tham-so-nao-chi-phoi-do-tre",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng, exercise chạy khớp expectedOutput và starter trượt, chart minh hoạ đúng ngưỡng; nhưng thân bài mỏng (cơ chế độ nhạy cục bộ và tương tác chỉ được nêu), ý lặp khắp các trường, và quiz[1]/quiz[3] có lời giải tự nhận phương án nhiễu cũng đúng (High), quiz[2] và practicePrompt hỏi ý chỉ dạy ở closing."
+  }
+]

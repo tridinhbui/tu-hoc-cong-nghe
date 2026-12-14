@@ -1,0 +1,118 @@
+{
+ "slug": "chup-danh-thiep-va-bien-nhan-thanh-danh-sach",
+ "id": 2381,
+ "unit": "L120-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[0].options[2]",
+   "quote": "Bỏ trống ô và viết chú thích",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi \"AI thường làm gì?\" khoá phương án \"Có thể điền một dãy số nghe hợp lý...\" (chữ \"Có thể\" không trả lời chữ \"thường\"), trong khi để trống/ghi chú không đọc được cũng là hành vi thật của mô hình đọc ảnh — chính bài cùng chặng chup-bang-trang-sau-hop-thanh-viec-can-lam (quiz[4]) dựng tình huống \"AI ghi chú 'không đọc rõ'\". Lời giải chỉ bác \"luôn tự báo\" và \"tự gọi vào số\", không bác phương án này. Người hiểu bài bảo vệ được nhiễu này.",
+   "nguon": null,
+   "de_xuat": "Đổi câu hỏi thành \"Rủi ro lớn nhất khi ảnh bị chói ở góc có số điện thoại là gì?\" và thay nhiễu bằng một sai lầm thật (vd. \"AI sẽ để trống nên chỉ cần tìm ô trống là đủ\").",
+   "muc_do": "High",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "AI ghi số điện thoại thiếu một chữ số nhưng vẫn để thành dãy mười số trông hợp lệ",
+   "loai": "ky-thuat",
+   "vi_sao": "Tự mâu thuẫn: thiếu một chữ số thì không còn là dãy mười số. Ý định có lẽ là AI đọc sót một chữ số rồi tự điền một chữ số khác cho đủ mười, nhưng câu không nói vậy.",
+   "nguon": null,
+   "de_xuat": "\"AI đọc sót một chữ số và tự điền một chữ số khác, nên dãy vẫn đủ mười số trông hợp lệ.\"",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "explanation",
+   "quote": "Nhờ AI tự kiểm thì nó kiểm bằng chính cái đọc đã sai.",
+   "loai": "ky-thuat",
+   "vi_sao": "Quá đơn giản hoá: yêu cầu AI đọc lại ảnh là một lượt suy luận mới và có thể bắt được lỗi; lý do đúng là lượt kiểm ấy không độc lập và vẫn có thể đoán ở cùng chỗ mờ, nên không thay được việc so với ảnh gốc.",
+   "nguon": null,
+   "de_xuat": "\"Nhờ AI tự kiểm vẫn là AI đoán ở đúng chỗ ảnh mờ đó, nên không thay được việc bạn nhìn ảnh gốc.\"",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].text",
+   "quote": "Nếu biên nhận chứa thông tin cá nhân của người khác, đừng đưa vào công cụ chưa được công ty cho phép.",
+   "loai": "su-pham",
+   "vi_sao": "Bài chỉ cảnh báo dữ liệu cá nhân với biên nhận, trong khi danh thiếp chính là thông tin cá nhân của người khác (tên, số điện thoại, email) và cả bài khuyến khích tải chúng lên AI mà không hỏi công cụ có được duyệt không. Bài 2380 cùng chặng xử lý dữ liệu khách chặt hơn.",
+   "nguon": null,
+   "de_xuat": "Chuyển câu cảnh báo sang cả danh thiếp: dùng công cụ công ty đã duyệt, hoặc tính năng quét danh thiếp trong ứng dụng danh bạ của công ty.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[1]",
+   "quote": "Vì AI luôn cộng thêm một chữ số để an toàn hơn",
+   "loai": "quiz",
+   "vi_sao": "Cả ba nhiễu ở quiz[3] (\"luôn cộng thêm một chữ số\", \"biên nhận tiếng Việt luôn ghi số theo cách khác hẳn\", \"máy chụp hình tự đổi số\") đều là nhiễu vô nghĩa, và đáp án là phương án dài nhất (69 ký tự so với 46–54). practicePrompt cũng có \"Làm tròn tổng xuống 2.400.000 cho dễ nhớ\", \"Bỏ biên nhận nhỏ nhất để bảng gọn hơn\".",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật: nhầm dấu chấm ngăn nghìn với dấu thập phân, đọc nhầm 'Tổng' với 'Tiền mặt khách đưa', cộng cả dòng VAT hai lần.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vì sao lỗi ở danh thiếp khó thấy",
+   "loai": "su-pham",
+   "vi_sao": "Chỉ một heading cho 12 khối; trực giác \"bạn thực tập viết đại\" nằm trong feynman bị gập; vì sao AI lấp chỗ mờ bằng giá trị hợp lý chỉ được nói ở quiz[0].explanation (\"AI được tạo ra để trả lời trôi chảy\"). list sections[10] lặp flow và keyTakeaways rồi đứng liền closing không có đoạn nối.",
+   "nguon": null,
+   "de_xuat": "Thêm heading-mệnh đề cho flow và aiLab; đưa cơ chế lấp chỗ trống vào paragraph thân bài; bỏ list hoặc thay bằng paragraph nối sang closing.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "scenario.nodes.good.text",
+   "quote": "Bạn chụp lại, số đúng 0987 654 312, không phải 321.",
+   "loai": "bien-tap",
+   "vi_sao": "Ảnh gốc của anh Quý bị chói tới mức không đọc được số (aiLab), nhưng số AI \"bịa\" lại chỉ đảo hai chữ số cuối của số thật — không khớp với câu chuyện AI điền đại. Hai nhánh xấu cũng nói khác nhau về cùng số đó: \"gọi ra một người lạ\" và \"Số đó không tồn tại\".",
+   "nguon": null,
+   "de_xuat": "Cho số AI điền khác hẳn số thật, và thống nhất hệ quả ở hai nhánh xấu.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "trông bình đẳng như nhau",
+   "loai": "bien-tap",
+   "vi_sao": "Cách nói không tự nhiên; \"bình đẳng\" không dùng cho hai dãy số trông giống nhau.",
+   "nguon": null,
+   "de_xuat": "\"trông hợp lệ y như nhau\".",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "khi không đọc ra, AI có xu hướng viết một giá trị nghe hợp lý thay vì nói là không đọc được — với các mô hình đọc ảnh phổ biến ở 2026-11, mặc định có còn đoán thay vì đánh dấu không đọc được không?"
+ ],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "chup-bang-trang-sau-hop-thanh-viec-can-lam",
+   "noi_dung": "Bài kia (quiz[4]) dựng tình huống AI tự ghi chú 'không đọc rõ' cho dòng mờ, trong khi quiz[0] bài này coi \"Bỏ trống ô và viết chú thích\" là phương án sai cho câu \"AI thường làm gì\"."
+  }
+ ],
+ "diem_manh": "Khối aiLab spotError với danh thiếp cụ thể buộc người học tự bắt ba loại thêm thắt (chức danh, số, email đoán từ tên công ty), đúng kỹ năng bài dạy.",
+ "giong_van": "Rõ, câu ngắn, ví dụ gần đời sống; cấu trúc gần như không có heading và list cuối chép lại flow, vài chữ dùng chưa tự nhiên."
+}

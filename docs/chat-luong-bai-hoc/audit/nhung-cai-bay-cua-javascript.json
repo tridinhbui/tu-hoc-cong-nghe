@@ -1,0 +1,137 @@
+{
+  "slug": "nhung-cai-bay-cua-javascript",
+  "id": 227,
+  "unit": "L017-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 65.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].task",
+      "quote": "rồi tổng điểm làm tròn tới 1 chữ số thập phân. Mã hiện sắp xếp như chuỗi và in tổng với đuôi thập phân dài.",
+      "loai": "ma",
+      "vi_sao": "Đã chạy starter: dòng tổng in đúng \"Tổng: 135.2\", không có đuôi thập phân dài nào. Nửa bài tập về số thực (và gợi ý 2 \"cộng dồn ra đuôi lạ\") mô tả một lỗi không xảy ra với dữ liệu này; thêm toFixed(1) là việc không có tác dụng, người học chỉ cần sửa sort là qua.",
+      "nguon": null,
+      "de_xuat": "Đổi dữ liệu để tổng thật sự ra đuôi dài (ví dụ thêm 0.1 và 0.2 ở đầu mảng để 0.1 + 0.2 cộng trước, rồi chạy lại để chắc starter in đuôi lạ), hoặc bỏ nửa yêu cầu làm tròn khỏi task và hints.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Còn câu điều kiện thì bắt cả năm giá trị bị coi là sai",
+      "loai": "ky-thuat",
+      "vi_sao": "JavaScript có ít nhất sáu giá trị falsy thường kể (false, 0, \"\", null, undefined, NaN), theo MDN là thêm -0 và 0n. \"Năm\" lấy từ bài 222 vốn không kể chính false; người học đếm đủ năm rồi tin là hết.",
+      "nguon": null,
+      "de_xuat": "Viết \"mọi giá trị bị coi là sai (falsy) - false, 0, chuỗi rỗng, null, undefined, NaN\" hoặc bỏ con số; sửa cùng lúc ở bài 222.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "thấy bài 9 lượt đứng sau bài 100 lượt",
+      "loai": "su-pham",
+      "vi_sao": "Trong danh sách xếp theo lượt xem (giảm dần) thì bài 9 lượt đứng sau bài 100 lượt là ĐÚNG; ví dụ mô tả triệu chứng không phải lỗi. Câu sau \"chỉ lộ ra khi có bài vượt mốc một trăm\" cũng lệch với callout và flow (lỗi lộ ra từ mốc 10).",
+      "nguon": null,
+      "de_xuat": "Viết \"thấy bài 9 lượt đứng trên bài 100 lượt\" và \"chỉ lộ ra khi có bài vượt mốc mười\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "mọi đối tượng đều cho ra cùng một chuỗi",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đối tượng thường mới ra \"[object Object]\"; mảng là đối tượng nhưng [1] thành khoá \"1\" (đã chạy). Câu tuyệt đối hoá; tên cấu trúc thay thế (Map) cũng không được nêu nên người học không tra được.",
+      "nguon": null,
+      "de_xuat": "Viết \"mọi đối tượng thường đều thành chuỗi \"[object Object]\"\" và nêu tên Map.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Toán tử kiểm tra kiểu trả về gì khi áp lên giá trị rỗng?",
+      "loai": "bien-tap",
+      "vi_sao": "typeof, null, undefined, Symbol bị dịch thành \"toán tử kiểm tra kiểu\", \"giá trị rỗng\", \"chưa định nghĩa\", \"ký hiệu\" ở quiz, practicePrompt và keyTakeaways. \"Giá trị rỗng\" dễ đọc thành chuỗi rỗng; practicePrompt.options[1] \"so kết quả với chuỗi rỗng\" vì thế đọc thành so với \"\" thay vì \"null\". Chuẩn mục 6 yêu cầu giữ thuật ngữ Anh phổ biến.",
+      "nguon": null,
+      "de_xuat": "Giữ typeof, null, undefined, Symbol, Map trong câu chữ (in mã), dịch kèm nếu cần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao 0.1 cộng 0.2 không cho ra đúng 0.3?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code và exercise nhưng không câu quiz nào đọc mã/dự đoán đầu ra, dù chủ đề (sort(), typeof null, \"5\" + 1) là dạng dự đoán đầu ra tự nhiên nhất. Năm câu đều hỏi \"vì sao/là gì\" ở mức nhận diện.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu thành \"Đoạn mã này in ra gì?\" với [10, 9, 1, 100].sort() hoặc \"5\" - 2 và \"5\" + 2, mã trong rào ```.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].caption",
+      "quote": "Bốn cái bẫy trong sáu dòng",
+      "loai": "bien-tap",
+      "vi_sao": "Đoạn mã cho thấy năm hành vi (sort, số thực, typeof null, parseInt vs Number, NaN), và parseInt/NaN không được dạy ở đâu trong bài; caption tả lại mã chứ không nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Sửa caption cho khớp và nói vì sao (vd. \"Không dòng nào báo lỗi - mọi kết quả sai đều im lặng\"), hoặc thêm NaN vào conceptTable.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Mỗi cái bẫy ở đây đều đã làm ai đó mất vài giờ - biết trước thì mất một phút.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn whyItMatters (\"Mỗi cái bẫy trong bài này đều đã làm ai đó mất vài giờ\"); lead lặp tiếp \"chỉ là bạn phải biết trước\"; keyTakeaways chép lại conceptTable. Ý chính không có cơ chế chung (ép kiểu ngầm định, tương thích ngược) mà chỉ là \"biết trước\".",
+      "nguon": null,
+      "de_xuat": "Cho keyIdea một góc nhìn mới, ví dụ mọi bẫy đều là ép kiểu ngầm định hoặc so sánh tham chiếu và đều im lặng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra [1,10,100,9] / [1,9,10,100] / false 0.30 / object true / 8 NaN / false true khớp chú thích."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng \"Top 3: 100, 10, 9.5\\nTổng: 135.2\"."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt đúng ở Top 3 (9.5, 8.1, 7.3) nhưng dòng tổng đã in 135.2, không có đuôi dài như task nói."
+    },
+    {
+      "where": "openingQuestion",
+      "ket_qua": "khop",
+      "ghi_chu": "[10, 9, 100].sort() → [10, 100, 9], khớp correctOption 0."
+    },
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "o[{a:1}] cho khoá \"[object Object]\", o[[1]] cho khoá \"1\"."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Có lý do vì sao bẫy tồn tại (tương thích ngược), flow giải thích từng bước sort theo chuỗi, và scenario tái hiện lỗi trước khi sửa.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng việc dịch typeof/null/undefined thành \"toán tử kiểm tra kiểu\"/\"giá trị rỗng\"/\"chưa định nghĩa\" làm câu hỏi khó đọc hơn mã gốc."
+}

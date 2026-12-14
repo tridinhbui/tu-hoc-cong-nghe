@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "chia-se-tro-ly-cho-nhom-ai-duoc-sua-ai-chi-dung",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Quy trình một chủ - một sổ - một bộ thử đúng và nhất quán, khoá đáp án đều đúng, nhưng cơ chế vì sao nhiều người sửa làm hỏng chỉ được nêu trong một đoạn duy nhất, không bàn giới hạn (người chủ vắng, nút cổ chai) và không chỉ cách đặt quyền xem/sửa trong công cụ thật dù tiêu đề hứa điều đó. Chỉ một heading, nửa sau là chuỗi comparison - callout - scenario - list lặp lại flow; ý 'chỉ một chữ cũng đảo nghĩa' bị quiz hỏi nhưng chỉ có ở keyTakeaways."
+  }
+]

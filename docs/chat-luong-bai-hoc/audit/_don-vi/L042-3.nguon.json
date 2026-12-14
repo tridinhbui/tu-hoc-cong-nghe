@@ -1,0 +1,38 @@
+{
+  "unit": "L042-3",
+  "claims": [
+    {
+      "slug": "he-thong-dang-co-gi",
+      "where": "realWorldExample.description",
+      "quote": "Trong đợt cao điểm thật, việc thêm máy dừng ở con số ba mươi và không đi tiếp.",
+      "claim": "Một sự cố thật: tự mở rộng dừng ở 30 máy vì hạn mức mặc định của tài khoản.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ghi rõ là tình huống minh hoạ (vd 'Hình dung một hệ thống...'), hoặc dẫn một postmortem công khai cụ thể. Cơ chế hạn mức mặc định theo tài khoản là có thật ở các nhà cung cấp đám mây, nhưng con số 30 và sự kiện không gắn với nguồn nào.",
+      "ghi_chu": "Không tra được web: ngân sách WebSearch của lượt đã hết ngay ở truy vấn đầu, nên không có URL. Văn bản không nêu tên công ty, thời điểm hay nhà cung cấp - dạng một giai thoại minh hoạ không thể kiểm chứng; không có dấu hiệu sai về cơ chế."
+    },
+    {
+      "slug": "chon-cach-uoc-luong",
+      "where": "realWorldExample.description",
+      "quote": "Một đội trình bảng ước lượng chi phí hạ tầng cho tính năng mới, ra 12.847 đô mỗi tháng.",
+      "claim": "Một đội thật đã trình bảng ước lượng 12.847 đô/tháng, đầu vào đoán 30 yêu cầu/người/ngày, thực tế là 4.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ghi là ví dụ minh hoạ (vd 'Giả sử một đội...'); con số 12.847 được dùng có chủ đích để minh hoạ độ chính xác giả, nên không cần nguồn nếu đã đánh dấu là minh hoạ.",
+      "ghi_chu": "Không tra được web (hết ngân sách WebSearch). Không có tên tổ chức hay thời điểm; con số còn xuất hiện ở sections[8], sections[10], sections[12].steps[5], quiz[4] như ví dụ xuyên bài - rõ là số dựng để dạy, không phải dữ kiện."
+    },
+    {
+      "slug": "chi-so-phi-chuc-nang-la-gi",
+      "where": "realWorldExample.description",
+      "quote": "Sau khi phát hành, tỷ lệ người dùng bỏ giữa chừng ở màn hình ấy tăng gấp ba.",
+      "claim": "Một tính năng tìm kiếm thật, qua mọi kiểm thử, khiến tỷ lệ bỏ giữa chừng tăng gấp ba vì mất ~6 giây trên đường truyền thật.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ghi là tình huống minh hoạ. Lưu ý mâu thuẫn nội bộ: realWorldExample nói 'trung bình sáu giây', còn sections[10].nodes.s.text nói 'Độ trễ trung bình đo được là 1 giây' cho cùng kịch bản 'tăng gấp ba' - nên thống nhất hoặc tách rõ hai tình huống.",
+      "ghi_chu": "Không tra được web (hết ngân sách WebSearch). Không có tên sản phẩm/công ty/thời điểm; dạng giai thoại minh hoạ. Hai con số độ trễ (6 giây vs 1 giây) trong cùng bài có thể là cố ý (đo trên máy dev vs đường truyền thật) nhưng đọc dễ nhầm."
+    }
+  ]
+}

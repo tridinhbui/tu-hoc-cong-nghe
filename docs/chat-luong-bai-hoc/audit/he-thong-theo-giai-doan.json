@@ -1,0 +1,133 @@
+{
+  "slug": "he-thong-theo-giai-doan",
+  "id": 1285,
+  "unit": "L053-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Phương án bốn gần đúng và thiếu vế quan trọng.",
+      "loai": "dap-an",
+      "vi_sao": "Trong lib/lessons.ts \"phương án bốn\" là \"Không đáng lo, phần lớn mã sẽ bị bỏ\"; sau balanceLessonQuizzes phương án thứ tư hiển thị lại chính là đáp án được khoá (correct: 3, \"Là công cụ hợp lệ...\"). Người học chọn đúng được bảo rằng đáp án của mình \"gần đúng và thiếu vế quan trọng\": lời giải mâu thuẫn đáp án.",
+      "nguon": null,
+      "de_xuat": "Bỏ tham chiếu vị trí, gọi theo nội dung: \"Ý 'phần lớn mã sẽ bị bỏ' gần đúng nhưng thiếu vế quan trọng...\".",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Quy mô hệ thống của người viết có tương đương với hệ thống của bạn không",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu cũng đúng: chính lời giải lấy ví dụ \"người vận hành quy mô rất lớn ... đội ba người\" - tức là so quy mô - để bảo vệ đáp án; giai đoạn \"Đang lớn\" của bài cũng định nghĩa theo khả năng mở rộng. Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một câu hỏi thật sự lạc trọng tâm (vd. độ nổi tiếng của tác giả), hoặc đổi ví dụ trong lời giải sang ví dụ về hậu quả sự cố chứ không về quy mô.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Chấp nhận nếu có kế hoạch trả cụ thể",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu đúng một phần: chấp nhận nợ kèm kế hoạch trả là lời khuyên chuẩn và không mâu thuẫn với đáp án; lời giải không nói vì sao nó sai ở giai đoạn đầu (lập kế hoạch trả cho mã có thể bị bỏ là lãng phí).",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành sai lầm rõ hơn, hoặc thêm vào lời giải vì sao kế hoạch trả cụ thể là quá sớm khi phần lớn mã sẽ bị bỏ.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Vì quy mô và độ phức tạp của hai hệ thống khác nhau nên cách áp dụng phải khác",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi \"Vì sao...\" không giới hạn (không có \"chủ yếu\"/\"gốc rễ\") trong khi lời giải tự nhận \"Ba yếu tố kia đều tạo ra khác biệt\": ba nhiễu cũng đúng. Câu mở đầu không bị đảo nên đây là câu hỏi người học gặp đầu tiên.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi (\"biến quyết định là gì\") hoặc viết nhiễu thành nguyên nhân sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cùng một việc - viết bộ kiểm thử đầy đủ, tách dịch vụ, dựng hạ tầng nhiều vùng - có ba giá trị rất khác nhau ở ba giai đoạn.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu cho hai cực; giai đoạn \"Đang lớn\" chỉ có một dòng trong conceptTable (\"Chỗ nghẽn đổi vị trí vài tháng một lần\") và một ô feynman, không có trong scenario hay quiz. \"Ngưỡng chuyển\" chỉ mô tả bước sang đầu tư độ bền, không nói bước từ chưa có người dùng sang đang lớn.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn giải thích giai đoạn giữa: vì sao chỗ nghẽn di chuyển và đầu tư chọn lọc trông thế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Thứ khan hiếm nhất quyết định thứ tự ưu tiên",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; conceptTable, paragraph, comparison, list, callout đứng dưới cùng một heading, và comparison→list là hai khối liệt kê liền nhau không có đoạn nối. Đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Chia thân bài thành 3-4 heading mệnh đề (vd. \"Giai đoạn đầu: thứ tốt cũng là chi phí\", \"Phần lõi là ngoại lệ\"), thêm đoạn nối giữa comparison và list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Phần lớn lời khuyên kỹ thuật được viết mà không nói nó dành cho giai đoạn nào.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn whyItMatters (\"Phần lớn lời khuyên kỹ thuật được viết ra mà không nói nó dành cho giai đoạn nào\"); câu cuối của explanation lặp tiếp ý \"gán theo giai đoạn của người viết\". Khối list sections[5] cũng gần trùng keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (vd. một ví dụ lời khuyên cụ thể), bỏ list hoặc đổi nó thành nội dung mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Rút ngắn thời gian tới khi biết mình có làm đúng thứ cần không",
+      "loai": "quiz",
+      "vi_sao": "Đáp án là phương án dài nhất rõ rệt ở quiz[0] (62 so với 33-38 ký tự), quiz[2] và quiz[3]; ba trên năm câu chọn được bằng mẹo dài nhất, vi phạm luật 6 (±20%).",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu bằng sai lầm thật thay vì cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba việc kia đều đúng và đều giả định rằng thứ bạn đang xây là thứ cần xây.",
+      "loai": "su-pham",
+      "vi_sao": "Gọi \"Giữ chất lượng mã tốt ngay từ đầu\" và \"Xây nền vững\" là \"đều đúng\" trong khi callout của bài bảo phải cẩn thận với lõi; người học không rõ ranh giới giữa \"cẩn thận với lõi\" và \"xây nền vững\".",
+      "nguon": null,
+      "de_xuat": "Nói rõ: cẩn thận với mô hình dữ liệu và định danh, nhưng không đầu tư độ bền cho phần còn lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[0].en",
+      "quote": "Pre-fit",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ tự rút gọn; cách gọi phổ biến là pre-product-market-fit (pre-PMF), và \"chưa có người dùng\" không đồng nghĩa với chưa đạt PMF.",
+      "nguon": null,
+      "de_xuat": "Dùng \"pre-PMF\" hoặc \"pre-launch\" cho khớp nhãn tiếng Việt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario hai chặng cho thấy cùng một quyết định đổi giá trị theo giai đoạn, kèm ngoại lệ phần lõi sống sót được đưa vào cả callout lẫn nhánh xấu.",
+  "giong_van": "Câu ngắn, có lập luận và ví dụ bảo hiểm dễ hiểu, nhưng bài chỉ một heading nên đọc như một khối liệt kê, và vài cụm như \"tốc độ ngừng là tiêu chí hàng đầu\" tối nghĩa."
+}

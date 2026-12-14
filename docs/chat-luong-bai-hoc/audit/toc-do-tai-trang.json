@@ -1,0 +1,141 @@
+{
+  "slug": "toc-do-tai-trang",
+  "id": 217,
+  "unit": "L016-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "subtitle",
+      "quote": "Ảnh và phông chữ chiếm phần lớn dung lượng, và phần lớn thời gian chờ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài bỏ qua hoàn toàn JavaScript, nhóm tài nguyên thường nặng thứ hai sau ảnh và nặng hơn phông chữ nhiều lần, lại còn tốn thời gian phân tích, thực thi và có thể chặn hiển thị. Chính dữ liệu bài tập có script.js 240 KB đứng thứ hai mà bài không nói một lời. Người học làm theo summary.keyIdea sẽ bỏ sót thủ phạm phổ biến thứ hai.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn về JS (dung lượng và thời gian chạy, defer/async) hoặc sửa subtitle/keyIdea thành 'ảnh thường đứng đầu' và nói rõ phạm vi bài chỉ là ảnh và phông.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Ảnh thường chiếm quá nửa dung lượng trang, nên đó là chỗ đáng sửa đầu tiên.",
+      "loai": "nguon",
+      "vi_sao": "Con số 'quá nửa' không có nguồn; số liệu trang trung vị của HTTP Archive mà tôi biết đặt ảnh ở khoảng 40-50% tổng byte, tức là lớn nhất nhưng chưa chắc quá nửa. Cùng khẳng định lặp ở quiz[0].explanation.",
+      "nguon": null,
+      "de_xuat": "Tra HTTP Archive hiện hành; nếu không quá nửa thì viết 'thường là phần lớn nhất'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "HTML có thuộc tính bật tính năng này, chỉ cần thêm một từ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không bao giờ gọi tên loading=\"lazy\", font-display: swap, WebP/AVIF hay <picture>/srcset; ở cả thân bài lẫn lời giải chỉ có 'có thuộc tính', 'định dạng hiện đại', 'khai báo nhiều định dạng'. Người học đọc xong không có từ nào để tra hay gõ - đúng lúc bài nói 'chỉ cần thêm một từ'.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code html/css 3-4 dòng: img loading=\"lazy\" width height, picture với source type=\"image/avif\", @font-face { font-display: swap }.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "interactiveType",
+      "quote": "tail-risk",
+      "loai": "su-pham",
+      "vi_sao": "Trường này làm trang dựng widget InteractiveTailRisk (độ trễ p99 dưới phân phối chuẩn và Student-t) ở khối 'Thử nghiệm tương tác' trong thân bài. Bài về dung lượng ảnh và phông không dạy phân vị hay đuôi phân phối, nên widget là một tiền đề lạ đứng giữa bài.",
+      "nguon": null,
+      "de_xuat": "Bỏ interactiveType hoặc đổi sang widget phù hợp (ví dụ 'budget' chia dung lượng nếu có).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].hints[1]",
+      "quote": "Muốn giá trị lớn đứng trước thì hàm so sánh trừ ngược lại: b.kb - a.kb.",
+      "loai": "quiz",
+      "vi_sao": "Bài tập là một sửa một ký tự (đảo a-b thành b-a) và gợi ý thứ hai đưa nguyên lời giải. Kỹ năng luyện là sắp xếp mảng JS, không phải tốc độ tải; bài có mã nhưng không câu quiz nào đọc mã hay dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Cho bài tập tính thời gian tải ở một tốc độ mạng (nối với chart) hoặc lọc tệp vượt ngân sách dung lượng; thêm một câu quiz đọc đoạn img/font-display.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "mặc định nhiều trình duyệt giấu chữ đi tối đa vài giây để chờ phông",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không giải thích vì sao phông chặn hiển thị chữ còn ảnh thì không chặn, cũng không nói đường hiển thị (HTML, CSS chặn vẽ, ảnh về sau). T2 dừng ở mức 'đo rồi sửa chỗ nặng'.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối: trình duyệt cần gì trước khi vẽ được khung đầu, và tài nguyên nào chặn bước đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].left.text",
+      "quote": "nếu phông tải hỏng thì có thể trống rất lâu",
+      "loai": "ky-thuat",
+      "vi_sao": "Với font-display mặc định (auto/block) Chrome và Firefox chỉ giấu chữ khoảng 3 giây rồi vẽ bằng phông dự phòng; 'trống rất lâu' chỉ đúng với Safari đời cũ. Lời giải quiz[2] cũng gọi swap là 'gần như luôn là lựa chọn đúng' trong khi optional thường tốt hơn cho phông trang trí.",
+      "nguon": null,
+      "de_xuat": "Viết 'có thể trống tới khoảng ba giây' và nhắc optional một câu.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Tốc độ là tính năng mà mọi người dùng đều cảm nhận nhưng không ai khen.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters gần trùng lead; explanation chép lại sections[2]; quiz[4].explanation chép callout sections[3]; practicePrompt.explanation chép list sections[5]. Một ý xuất hiện ba-bốn lần.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn (ví dụ whyItMatters nói chi phí: người dùng rời đi), không chép câu thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].task",
+      "quote": "width và height để trình duyệt chừa sẵn chỗ khi ảnh về",
+      "loai": "su-pham",
+      "vi_sao": "Nhiệm vụ sim đòi width/height để tránh trang giật, một ý (layout shift) thân bài không dạy. Khối nằm trong mục gập nên ít người thấy, nhưng ai làm thì gặp tiền đề chưa học.",
+      "nguon": null,
+      "de_xuat": "Thêm một gạch đầu dòng vào list ảnh: khai width/height để trang không nhảy khi ảnh về.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng mong muốn: in logo.png, style.css, phong.woff2 (ba tệp nhẹ nhất) và 'chiếm 0%' - trượt expectedOutput."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng 5 dòng expectedOutput; 3072/3418 = 89,88% làm tròn 90%."
+    },
+    {
+      "where": "sections[11] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 3*8/x và anh*8/x ở x=1 và x=20 với anh 0,3-3: hữu hạn (24 s tới 0,12 s); MB nhân 8 ra Mb chia Mbps là đúng đơn vị."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Ảnh thường chiếm quá nửa dung lượng trang - tỷ lệ byte ảnh trên trang trung vị theo HTTP Archive 2025-2026 là bao nhiêu?",
+    "Mặc định nhiều trình duyệt giấu chữ tối đa vài giây để chờ phông tuỳ chỉnh - block period mặc định hiện hành của Chrome, Firefox, Safari?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mạch đo trước rồi sửa chỗ nặng nhất rõ, có chart thời gian tải theo dung lượng và tốc độ mạng đúng đơn vị.",
+  "giong_van": "Câu ngắn, dễ đọc nhưng tránh gọi tên mọi thuộc tính kỹ thuật và lặp cùng một câu ở nhiều trường."
+}

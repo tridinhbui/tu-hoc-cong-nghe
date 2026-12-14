@@ -1,0 +1,94 @@
+{
+  "slug": "ai-sua-loi-nay-lai-hong-cho-khac", "id": 2572, "unit": "L139-1", "doc_toan_van": true,
+  "scores": {"T1":3,"T2":2,"T3":3,"T4":2,"T5":3,"T6":3}, "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Ngoài chỗ tôi nhờ, bạn đã đổi những gì?",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dựa vào việc hỏi AI tự liệt kê thay đổi (keyTakeaways[0], summary.action, closing, scenario s2 dẫn tới kết thúc tốt) mà không nói danh sách đó cũng chỉ là lời tự khai: mô hình sinh lại cả file không có bản so sánh, nên có thể bỏ sót thay đổi - đúng kiểu thay đổi âm thầm trong realWorldExample. quiz[4].explanation của chính bài nói lời AI 'cũng chỉ là chữ', tự mâu thuẫn. Cách chắc chắn - tự so bản mới với bản cũ - chỉ xuất hiện ở một detail của flow.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3] hoặc callout sections[9]: danh sách AI đưa là điểm bắt đầu, còn bằng chứng là tự so hai bản (lịch sử phiên bản, so sánh tài liệu) ở những chỗ rủi ro.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Bỏ cả bốn thay đổi và viết lại yêu cầu chỉ gồm điều đầu tiên",
+      "loai": "quiz",
+      "vi_sao": "Bỏ bản sửa lan man rồi yêu cầu lại với phạm vi hẹp là cách làm hợp lý, khớp với callout sections[9] ('hoàn tác thay đổi đó. Có thể nhờ lại sau') và với aiLab bài trước ('Chỉ sửa công thức ở cột Thực lĩnh, giữ nguyên các cột khác'). Câu hỏi 'Bạn nên làm gì?' không giới hạn, nên người hiểu bài bảo vệ được nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật, ví dụ 'Nhận cả bốn rồi chỉ kiểm lại ô bạn đã nhờ sửa', hoặc thêm vào câu hỏi điều kiện 'không có thời gian hỏi lại AI'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].segments[4].error",
+      "quote": "AI không chạy file của bạn và không thể biết điều đó.",
+      "loai": "thoi-diem",
+      "vi_sao": "Đúng khi chỉ dán nội dung vào khung chat, nhưng các trợ lý AI gắn trong bảng tính và công cụ chạy mã có thể mở và tính lại file. Ý cần dạy là 'lời khẳng định không phải bằng chứng kiểm', không phải 'AI không chạy được'. quiz[4].explanation lặp lại cùng khẳng định.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Đây là lời khẳng định, không kèm phép thử nào bạn xem lại được.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].explanation",
+      "quote": "Chạy lại toàn bộ ca cũ sau mỗi bản sửa là cách duy nhất để thấy điều đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Không phải duy nhất: đọc so bản sửa (dòng 'if tong < 200: return 0' thay cho 'return 30') thấy ngay - và đọc thay đổi chính là kỹ năng thân bài dạy. 'Duy nhất' mâu thuẫn với flow 'Liệt kê thay đổi'.",
+      "nguon": null,
+      "de_xuat": "'Chạy lại toàn bộ ca cũ là cách chắc nhất để thấy điều đó, vì bản sửa trông hợp lý khi chỉ nhìn ca mới.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].title",
+      "quote": "Phát hiện hồi quy",
+      "loai": "bien-tap",
+      "vi_sao": "'Hồi quy' (regression) xuất hiện lần đầu ở tiêu đề bài tập, thân bài không dạy; với người học văn phòng 'hồi quy' dễ hiểu thành hồi quy thống kê.",
+      "nguon": null,
+      "de_xuat": "'Phát hiện lỗi hồi quy (regression): sửa chỗ này, hỏng chỗ cũ' và nêu thuật ngữ một lần trong paragraph sections[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ba chỗ hay có rủi ro",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao AI 'tiện tay' đổi thêm chỉ có một câu ở sections[3]; heading là nhãn và list ba ý không có đoạn nối giải thích vì sao ba loại thay đổi này là loại phá chỗ khác (đều là thứ có nơi khác tham chiếu tới).",
+      "nguon": null,
+      "de_xuat": "Heading dạng mệnh đề ('Thay đổi nguy hiểm là thay đổi có nơi khác đang trỏ vào') và một câu nối sau list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Hỏi AI: ngoài chỗ tôi nhờ, bạn đã đổi gì?",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở keyTakeaways[0], summary.action, application.message, closing và quiz[1]; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Dùng closing để nói điều bài tập dạy: bản sửa đúng ca mới vẫn có thể làm hỏng ca cũ, nên bộ ca thử cũ là thứ đáng giữ nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where":"sections[11] exercise.starter","ket_qua":"khop","ghi_chu":"Chạy được; bản của bạn FAIL ở đơn 50 và 150 nên trượt như mong đợi."},
+    {"where":"sections[11] exercise.solution","ket_qua":"khop","ghi_chu":"In đúng từng ký tự expectedOutput; năm ca đều PASS."}
+  ],
+  "cau_can_tra_nguon": [
+    "AI không chạy file của bạn và không thể biết điều đó. — các trợ lý AI gắn trong bảng tính (Copilot trong Excel, Gemini trong Sheets) ở 2026-11 có mở và tính lại file được không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập hồi quy phí giao hàng có starter trượt đúng hai ca cũ và lời giải nói rõ giới hạn ('Năm ca vẫn chỉ là mẫu').",
+  "giong_van": "Ví dụ thợ ống nước và thư mời họp gần đời, câu ngắn, nhưng một câu khẩu hiệu lặp ở năm trường và heading là nhãn."
+}

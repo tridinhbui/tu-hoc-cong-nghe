@@ -1,0 +1,115 @@
+{
+  "slug": "du-an-nho-so-do-mang-nha-hoac-van-phong-cua-ban",
+  "id": 2729,
+  "unit": "L154-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].nodes.good.text",
+      "quote": "Bạn đề nghị tách mạng khách cho camera và điện thoại khách",
+      "loai": "ky-thuat",
+      "vi_sao": "Kết thúc 'tốt' đưa camera an ninh của chính tiệm vào chung mạng với điện thoại khách. Như vậy camera vẫn ở chung mạng với thiết bị không tin cậy (chỉ đổi người chung), và mạng khách thường bật cách ly máy khách nên ứng dụng xem camera hoặc đầu ghi trong mạng nội bộ có thể không còn thấy camera. Bài gọi camera là 'thiết bị lạ' (keyTakeaways[1]) trong khi nó là thiết bị IoT của chủ, cần mạng riêng chứ không phải mạng khách.",
+      "nguon": null,
+      "de_xuat": "Tách ba nhóm: thiết bị xử lý tiền ở mạng nội bộ, điện thoại khách ở mạng khách, camera và thiết bị IoT ở một mạng riêng nếu bộ phát hỗ trợ; nói rõ đây là việc nhờ người lắp đặt cấu hình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Tên thiết bị, dây hay sóng và mạng nào là ba thông tin đủ cho nhận xét về nghẽn và rủi ro.",
+      "loai": "su-pham",
+      "vi_sao": "Ba cột này không đủ để nhận xét về nghẽn: chính quiz[1] và phản hồi aiLab dựa vào việc thiết bị nào 'xem video suốt ngày', tức mức dùng, là thông tin bảng mẫu không có. Bài vừa bảo ba cột là đủ vừa chấm nghẽn bằng một cột thứ tư.",
+      "nguon": null,
+      "de_xuat": "Thêm cột 'dùng để làm gì / dùng nặng lúc nào' vào bảng mẫu ở flow, quiz[0] và application, hoặc bỏ chữ 'đủ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chỉ cần đi một vòng và ghi từng thiết bị nối mạng: nó là gì, nối bằng dây hay sóng, thuộc mạng nội bộ hay mạng khách.",
+      "loai": "su-pham",
+      "vi_sao": "Bài là 'dự án nhỏ: vẽ sơ đồ mạng' nhưng không có một bảng mẫu hay sơ đồ ví dụ nào: người học không thấy một dòng liệt kê trông ra sao, cũng không thấy modem → bộ phát → thiết bị được vẽ thế nào. Cơ chế vì sao nhiều thiết bị chung một bộ phát thì nghẽn chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một bảng mẫu 6–8 dòng (thiết bị | dây/Wi-Fi | mạng | dùng nặng khi nào) cho tiệm minh hoạ, và một flow modem → bộ phát → nhóm thiết bị; nối lại một câu cơ chế từ bài 7 (chia sức chứa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Video không dùng mạng nên ba thiết bị đó không ảnh hưởng gì",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3–4); tương tự quiz[2].options[0] 'Hiển nhiên phải cấm khách dùng điện thoại trong tiệm', quiz[4].options[2] 'Xóa sơ đồ đi...' và quiz[4].options[3] 'Gửi sơ đồ kèm mật khẩu cho một người bạn giữ giúp'. Loại ngay khi đọc nên nhiều câu thành hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'Nghẽn do gói cước, đổi gói lớn hơn là xong' hoặc 'Nghẽn do số thiết bị, ngắt bớt điện thoại là đủ dù ba máy xem video vẫn chạy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "Năm phút liệt kê, mười lăm phút rà",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, nên không có mạch lập luận đọc được từ heading; sau heading là chuỗi flow → aiLab → comparison → scenario → callout → closing không có đoạn nối. Khối feynman (phép so sánh ống nước, phần trực giác tốt nhất) nằm trong mục gập 'Học sâu hơn' nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Thêm 2–3 heading dạng mệnh đề (vd. 'AI chỉ biết những gì bạn kể', 'Chỗ nghẽn và chỗ lộ nhìn thấy trên bảng'), đưa ý ống nước vào một paragraph thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Liệt kê thiết bị + cách nối + mạng nào + nhờ AI rà + tự kiểm = danh sách việc cần làm.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một chuỗi bước xuất hiện ở diagram, sections[4] flow, summary.formula, closing và application; whyItMatters, lead, keyIdea, closing đều lặp 'chỗ nghẽn và chỗ rủi ro' mà không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ chuỗi bước ở flow; viết lại closing và keyIdea thành một góc nhìn mới, vd. sơ đồ có giá trị nhất lúc chưa có sự cố.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Sau năm bài về mạng, đây là dự án gom lại",
+      "loai": "bien-tap",
+      "vi_sao": "Trong Chặng 66 các bài về mạng là bài 6–9 (Wi-Fi chậm, chung đường mạng, mạng khách, quán cà phê): bốn bài, không phải năm.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Sau bốn bài về mạng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Theo bài trước, thiết bị lạ nên ở mạng khách",
+      "loai": "bien-tap",
+      "vi_sao": "Bài liền trước (bài 9) là làm việc ở quán cà phê; mạng khách được dạy ở bài 8. Lời giải trỏ sai bài.",
+      "nguon": null,
+      "de_xuat": "Viết 'Như bài về mạng khách đã nói'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Bản liệt kê mất mười lăm phút",
+      "loai": "bien-tap",
+      "vi_sao": "Heading thân bài nói 'Năm phút liệt kê, mười lăm phút rà'; ví dụ lại nói liệt kê mất mười lăm phút. Hai con số thời gian không khớp nhau.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số, hoặc nói 'cả liệt kê lẫn rà mất hai mươi phút'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài dạy đúng thói quen quan trọng nhất khi nhờ AI rà mạng: chỉ đưa dữ liệu thật đã bỏ mật khẩu, buộc AI ghi [cần bổ sung] thay vì đoán, và tự gạch điều AI tự thêm, với aiLab và scenario minh hoạ đúng cái bẫy đó.",
+  "giong_van": "Câu ngắn, tự nhiên, phép so sánh ống nước dễ hiểu, nhưng bài chỉ có một heading nên đọc như một chuỗi khối hơn là một lập luận, và cùng một chuỗi bước lặp ở năm trường."
+}

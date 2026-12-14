@@ -1,0 +1,130 @@
+{
+  "slug": "doc-bao-cao-luong-nganh-it",
+  "id": 334,
+  "unit": "L030-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Khoảng giữa phân vị 25 và phân vị 75 cho biết điều gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không định nghĩa phân vị 25/75 ở đâu; 'phân vị' chỉ được nhắc tên trong diagram, callout và scenario. Người học chỉ gặp định nghĩa sau khi đã trả lời.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph hoặc conceptTable: phân vị 25 là mức mà một phần tư số người nhận thấp hơn, và khoảng P25-P75 chứa nửa giữa của mẫu; minh hoạ trên chính mười mức lương của bài tập.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Người có lương tốt sẵn lòng trả lời hơn, nên mẫu lệch lên trên",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài khẳng định chiều lệch của khảo sát tự nguyện luôn là lên trên ('có mặt ở gần như mọi khảo sát lương', keyTakeaways 'lệch lên trên'), nhưng chiều của thiên lệch tự chọn không cố định: khảo sát lương IT trực tuyến thường nghiêng về người trẻ, cấp thấp, tức phương án nhiễu 'Mẫu nghiêng về người mới đi làm' có thể đúng với báo cáo thật.",
+      "nguon": null,
+      "de_xuat": "Dạy rằng khảo sát tự nguyện có thiên lệch tự chọn và chiều lệch phụ thuộc ai được tiếp cận; đọc phân bố kinh nghiệm của mẫu để biết. Viết lại nhiễu cho khỏi đúng một phần.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Phân bố lương lệch phải nên trung bình luôn cao hơn mức đa số nhận",
+      "loai": "ky-thuat",
+      "vi_sao": "'luôn' quá tay: lệch phải là điển hình, nhưng không phải định luật; conceptTable cũng viết 'Phân bố lương luôn lệch phải'. Với một phân khúc hẹp, phân bố có thể gần đối xứng.",
+      "nguon": null,
+      "de_xuat": "Đổi 'luôn' thành 'thường', và nói dấu hiệu nhận biết: trung bình cao hơn hẳn trung vị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Cộng thêm mức tăng lương trung bình để quy về năm nay",
+      "loai": "quiz",
+      "vi_sao": "Quy dữ liệu khảo sát cũ về hiện tại bằng tỷ lệ tăng lương dự kiến (aging) là thực hành chuẩn trong phân tích thù lao, nên người hiểu nghề có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Explanation nên nói vì sao với người đi xin việc cách này không đủ (tỷ lệ tăng theo nhóm khác nhau, chiều có thể ngược), hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "bị loại ở vòng thương lượng ở ba nơi liên tiếp",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ là một giai thoại ẩn danh, không gắn với báo cáo thật nào; bài không nêu tên hay cấu trúc của một báo cáo lương IT Việt Nam cụ thể để người học tập đọc phần phương pháp.",
+      "nguon": null,
+      "de_xuat": "Dùng một báo cáo thật (nêu tên, năm, cỡ mẫu, cách chia nhóm) và chỉ ra chỗ đọc phần mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Đọc mẫu trước, đọc con số sau",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; ý 'đọc mẫu trước' lặp ở heading, paragraph, summary.keyIdea, diagram và application; thân bài chỉ một paragraph.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần trung vị/phân vị, phần chức danh không chuẩn và phần độ trễ số liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Nguồn nào bổ sung tốt nhất cho một báo cáo lương?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: cho danh sách lương ngắn trong rào mã, hỏi mã in trung vị bao nhiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đây là phần luôn nằm ở cuối báo cáo và luôn bị bỏ qua",
+      "loai": "bien-tap",
+      "vi_sao": "Phần phương pháp không phải lúc nào cũng ở cuối; hai chữ 'luôn' là khẳng định không kiểm được.",
+      "nguon": null,
+      "de_xuat": "Viết 'thường nằm ở cuối hoặc trong một mục nhỏ, và hay bị bỏ qua'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Trung vị: 30.1', trượt như mong muốn."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: 30.1 / 19.0 / 8."
+    },
+    {
+      "where": "sections[6] chart.data",
+      "ket_qua": "khop",
+      "ghi_chu": "Đếm lại mười mức lương theo khoảng: 5/3/0/1/1 khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Người có lương tốt sẵn lòng trả lời hơn, nên mẫu lệch lên trên — có nghiên cứu nào về chiều thiên lệch tự chọn trong khảo sát lương IT Việt Nam không, hay mẫu thực tế nghiêng về người trẻ?",
+    "Mỗi năm có vài báo cáo lương ngành IT tại Việt Nam — các báo cáo nào còn phát hành ở 2026 và có công bố trung vị/phân vị không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập và biểu đồ dùng cùng một mẫu mười người, cho thấy tận mắt hai giá trị lớn kéo trung bình khỏi chỗ tám người đứng.",
+  "giong_van": "Giọng rõ, câu ngắn và tự nhiên, nhưng thân bài mỏng với một heading và vài khẳng định 'luôn' quá tay."
+}

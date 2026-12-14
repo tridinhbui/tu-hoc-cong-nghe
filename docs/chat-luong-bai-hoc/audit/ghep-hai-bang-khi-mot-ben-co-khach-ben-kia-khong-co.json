@@ -1,0 +1,127 @@
+{
+  "slug": "ghep-hai-bang-khi-mot-ben-co-khach-ben-kia-khong-co",
+  "id": 2627,
+  "unit": "L144-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Nếu lệch, còn chỗ ghép nhân đôi hoặc khoá lệch.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong phép ghép giữ bên trái, mỗi dòng đơn xuất hiện ít nhất một lần, nên 'có cặp + thiếu = tổng dòng đơn' chỉ vỡ khi danh bạ có mã trùng (nhân đôi). Khoá lệch (dấu cách, O/0 của bài 7) không làm lệch phép đếm: nó chỉ chuyển dòng từ 'có cặp' sang 'thiếu'. Đã kiểm bằng sqlite. Hệ quả: bài dùng phép kiểm 300 = 280 + 20 (scenario s2, good, application.secondary) như bằng chứng đúng, trong khi 20 dòng 'thiếu' vẫn có thể chứa khách đã có trong danh bạ với mã bẩn - và họ được gửi cho sếp là 'chưa có trong danh bạ'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Nếu tổng lớn hơn số dòng đơn, danh bạ có mã trùng'; thêm một câu: phép đếm không bắt được khoá lệch, nên lấy vài dòng 'thiếu' và tìm tay trong danh bạ trước khi báo.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Trong mô phỏng SQL, lệnh 'LEFT JOIN ... WHERE o.id IS NULL' lọc ra những dòng nào?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có chữ LEFT JOIN, JOIN hay NULL nào (đã đếm: 0 lần trong sections); khái niệm chỉ xuất hiện trong gợi ý của nhiệm vụ sim 'left-join-null'. Người học đọc bài mà chưa mở gợi ý sim không biết NULL là 'ô trống' của bài, hay o là bảng nào.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một câu gọi tên: phép ghép giữ bên trái là LEFT JOIN (SQL) hay Left Outer (Power Query), ô trống là NULL - hoặc đổi câu hỏi sang khái niệm thân bài đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[2].label",
+      "quote": "Dòng không tìm được cặp có ô trống ở các cột bên phải",
+      "loai": "ky-thuat",
+      "vi_sao": "'Ô trống' đúng với SQL (NULL) và Power Query (null), nhưng chặng này đang dạy tra bằng công thức (bài 6-7), nơi dòng không có cặp hiện #N/A chứ không trống. Người học dùng VLOOKUP/XLOOKUP để 'ghép', lọc ô trống sẽ không thấy dòng nào và có thể kết luận không ai thiếu. Bài không nói cách ghép này làm bằng công cụ nào.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: với công thức tra cứu, dòng thiếu hiện #N/A (lọc #N/A, hoặc đặt giá trị khi không tìm thấy của XLOOKUP); với Power Query/SQL thì là ô trống/NULL.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Ghép giữ bên trái, từng bước",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ tự đặt ('ghép giữ bên trái', 'chỉ giữ dòng có ở cả hai bảng') không kèm tên gốc LEFT JOIN / INNER JOIN / Left Outer, trong khi application.message dặn người học 'Nhờ AI chỉ cách ghép giữ trọn bảng A' và quiz[4] hỏi bằng tên SQL. Chuẩn mục 6: thuật ngữ Anh phổ biến giữ nguyên.",
+      "nguon": null,
+      "de_xuat": "Lần đầu xuất hiện, ghi 'ghép giữ bên trái (left join)' và 'ghép phần chung (inner join)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Có bao nhiêu dòng là khách chưa có trong danh bạ?",
+      "loai": "su-pham",
+      "vi_sao": "Câu hỏi của sếp là 'khách nào', nhưng bài đếm dòng đơn: một khách mua ba lần là ba dòng. Scenario good gửi 'danh sách 20 dòng' rồi 'hỏi từng khách' mà không có bước lọc trùng mã khách, nên 20 dòng bị đọc như 20 khách.",
+      "nguon": null,
+      "de_xuat": "Thêm bước 'lọc trùng theo mã khách' sau khi lọc dòng thiếu, và một câu nói rõ số dòng thiếu khác số khách thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Nhờ AI chỉ cách ghép giữ trọn bảng A rồi lọc dòng trống",
+      "loai": "su-pham",
+      "vi_sao": "Bài không cho một thao tác cụ thể nào trong bảng tính (Power Query Merge kiểu Left Outer, hay cột XLOOKUP kèm giá trị khi không tìm thấy); phần thực hành duy nhất có cú pháp là sim SQL. Người học được dặn nhờ AI nhưng không có gì để kiểm công thức AI đưa ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối ngắn cho một công cụ cụ thể, kèm kết quả mẫu (một dòng có cặp, một dòng thiếu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Bạn thấy họ với tên ghi 'không xác định' do phần mềm tự gắn nhãn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (luật 3); cùng loại với quiz[1].options[2] 'Nó được gán cho khách đứng đầu danh bạ cho đủ dòng' và quiz[2].options[3] '0 dòng, vì ghép bảng luôn cho ra đủ cặp cho mọi dòng'. Bị loại ngay khi đọc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Họ vẫn có mặt nhưng ô danh bạ ghi #N/A' hoặc nhầm hướng bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "sạch dấu cách và cùng kiểu (bài 7)",
+      "loai": "bien-tap",
+      "vi_sao": "Bài 7 dạy dấu cách và ký tự giống nhau; 'cùng kiểu' (số với chữ, ngày thật với chữ) là nội dung bài 2 và bài 4 của chặng.",
+      "nguon": null,
+      "de_xuat": "Ghi '(bài 7; kiểu dữ liệu xem bài 2 và 4)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[4].question",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng sqlite3 (Python): customers LEFT JOIN orders ... WHERE o.id IS NULL trả đúng khách không có đơn; đảo chiều trả đúng đơn có mã khách không có trong bảng khách. Đáp án quiz[4] đúng."
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "ket_qua": "lech",
+      "ghi_chu": "sqlite: orders LEFT JOIN customers luôn giữ đủ số dòng đơn khi customers không trùng id; khoá lệch chỉ đổi dòng có cặp thành thiếu, tổng không đổi - phép đếm không phát hiện khoá lệch như bước này nói."
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "300 − 280 = 20."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài dạy rõ điều cốt lõi là câu hỏi quyết định bảng nào phải giữ trọn, có câu hỏi đảo chiều ở practicePrompt và một phép đếm kiểm số dòng.",
+  "giong_van": "Giọng gần gũi, câu ngắn, mở bằng câu hỏi của sếp; điểm yếu là thuật ngữ tự đặt không kèm tên chuẩn."
+}

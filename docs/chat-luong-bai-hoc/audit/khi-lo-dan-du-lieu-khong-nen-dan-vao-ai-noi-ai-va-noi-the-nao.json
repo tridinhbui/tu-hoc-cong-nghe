@@ -1,0 +1,129 @@
+{
+  "slug": "khi-lo-dan-du-lieu-khong-nen-dan-vao-ai-noi-ai-va-noi-the-nao",
+  "id": 2697,
+  "unit": "L151-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Dữ liệu đã tới máy chủ của nhà cung cấp; xoá trên màn hình chỉ làm bạn mất bằng chứng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối. Với nhiều công cụ AI, xoá cuộc trò chuyện có kích hoạt xoá phía máy chủ sau một thời hạn lưu giữ; điều đúng là xoá không đảm bảo và không chứng minh được dữ liệu đã bị gỡ (có thể đã vào nhật ký, sao lưu, hoặc dữ liệu huấn luyện tuỳ cài đặt). Bài 1856 nói chính xác hơn: \"không chứng minh được dữ liệu đã bị thu hồi\". Đáp án đúng của quiz[4] và lời giải câu mở đầu dựa trên phiên bản tuyệt đối này.",
+      "nguon": null,
+      "de_xuat": "Viết \"Xoá trên màn hình không chứng minh được bản đã gửi tới nhà cung cấp đã bị gỡ, và làm mất bằng chứng\"; sửa tương tự quiz[4].options[1] và explanation câu mở đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s1.choices[1].label",
+      "quote": "Dừng lại, chụp màn hình cuộc trò chuyện, rồi soạn tin báo trưởng phòng",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn \"tốt\" của kịch bản và quiz[3] coi chụp màn hình là việc nên làm, trong khi callout sections[7] dạy \"Tin báo nói loại dữ liệu, không chép lại dữ liệu\". Ảnh chụp cuộc trò chuyện là thêm một bản sao của chính dữ liệu nhạy cảm, và bài không nói giữ nó ở đâu, không gửi kèm tin báo.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: chụp để làm bằng chứng nhưng giữ trên máy công ty, không gửi kèm tin nhắn, đưa khi bộ phận xử lý yêu cầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Người phụ trách quyết định: liên hệ nhà cung cấp, báo bộ phận công nghệ thông tin, hay báo người liên quan.",
+      "loai": "su-pham",
+      "vi_sao": "Bài thiếu việc thu hẹp thiệt hại mà người học làm được ngay cùng IT: nếu thứ đã dán có mật khẩu, khoá truy cập hay liên kết chia sẻ thì đổi/thu hồi chúng làm bản đã lộ vô giá trị. Tin báo bốn mảnh cũng thiếu \"tài khoản nào\" (cá nhân hay công ty), thứ quyết định công ty có yêu cầu xoá được không. Bài 1856 cùng chủ đề có cả hai.",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow một câu về dữ liệu đổi được (mật khẩu, khoá) và thêm \"tài khoản nào\" vào mảnh \"công cụ nào\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nhưng công ty có những việc chỉ làm được khi biết sớm: liên hệ nhà cung cấp, đánh giá mức nhạy cảm, báo những người bị ảnh hưởng.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế \"vì sao sớm thì nhiều đường lùi\" chỉ được liệt kê, không giải thích: bài không nói dữ liệu dán vào công cụ chưa duyệt đi đâu (lưu giữ, có thể dùng huấn luyện, có thể được người xem xét), cũng không nói vì sao thời gian quan trọng. Cả bài chỉ một heading, nên T2/T4 dừng ở mức nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: dữ liệu nằm ở nhà cung cấp theo chính sách lưu giữ của họ; yêu cầu xoá, tắt huấn luyện, đổi khoá đều có hiệu lực tốt hơn khi làm sớm; tổ chức có thể có thời hạn thông báo theo luật bảo vệ dữ liệu cá nhân (cần tra trước khi ghi con số). Thêm heading-mệnh đề cho từng phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Xoá trong máy bạn không xoá được bản đã gửi tới nhà cung cấp",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu đều mở đầu \"Vì ...\", riêng đáp án đúng không có \"Vì\" — một dấu hiệu hình thức cho người đoán mò.",
+      "nguon": null,
+      "de_xuat": "Thêm \"Vì\" vào đáp án đúng, hoặc bỏ \"Vì\" ở cả bốn phương án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì người phụ trách chỉ đọc được tối đa hai câu mỗi tin báo",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm thật (AGENTS.md luật 3): \"chỉ đọc được tối đa hai câu\", quiz[4] \"công cụ AI sẽ tự gửi thông báo lỗi tới người phụ trách\", \"xoá cuộc trò chuyện là hành vi bị cấm trong mọi công ty\" bị loại ngay khi đọc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Vì nêu tên người gây lỗi làm tin báo dài hơn mức cần\" hoặc \"Vì xoá ngay thì nhà cung cấp cũng xoá theo\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bạn đang vội, dán cả một bảng vào ô chat của công cụ AI, rồi chợt nhận ra trong bảng có cột không được đưa ra ngoài.",
+      "loai": "bien-tap",
+      "vi_sao": "lead lặp gần nguyên câu của whyItMatters; khối list sections[9] chép lại flow sections[4] và đứng liền closing (hai khối liệt kê liền nhau); \"báo sớm, báo đủ\" lặp ở feynman.oneLiner, summary.keyIdea, closing.",
+      "nguon": null,
+      "de_xuat": "Cho lead nói điều bài sẽ chứng minh; thay list bằng paragraph nêu bước hay bị bỏ qua; viết closing thêm một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao tin báo nên không đổ lỗi, kể cả lỗi của chính mình hay của người khác?",
+      "loai": "bien-tap",
+      "vi_sao": "\"nên không đổ lỗi\" là trật tự từ không tự nhiên (\"không nên đổ lỗi\"); tiêu đề \"Lỡ dán dữ liệu không nên vào ô chat\" cũng thiếu động từ nên đọc như \"dữ liệu không nên vào\".",
+      "nguon": null,
+      "de_xuat": "\"Vì sao tin báo không nên đổ lỗi...\"; tiêu đề \"Lỡ dán vào ô chat dữ liệu không nên dán\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã. aiLab prompt: ba phần facts/tone/limit, mỗi phần đúng một lựa chọn good; ba responses phủ đủ các tổ hợp."
+    },
+    {
+      "where": "sections[8]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Kịch bản: s1→bad_delete|s2, s2→good|s3, s3→ok_late|bad_dismiss; không ngõ cụt, không vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Xoá trong máy bạn không xoá được bản đã gửi tới nhà cung cấp — cần tra chính sách xoá/lưu giữ hiện hành (2026-11) của các công cụ AI phổ biến: xoá cuộc trò chuyện có kéo theo xoá phía máy chủ sau một thời hạn không, và ngoại lệ nào (nghĩa vụ pháp lý, dữ liệu đã dùng huấn luyện)."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "lo-dan-nham-du-lieu-vao-ai-nam-buoc",
+      "noi_dung": "Bài 1856 dạy gần trùng chủ đề (dán nhầm dữ liệu vào AI, tin báo bốn dữ kiện) nhưng thận trọng hơn (\"không chứng minh được dữ liệu đã bị thu hồi\", \"chưa biết ứng dụng lưu hay không\") so với khẳng định tuyệt đối \"Dữ liệu đã tới máy chủ của nhà cung cấp\" ở đây, và có thêm bước thu hẹp thiệt hại cùng mảnh \"tài khoản nào\" mà bài này thiếu."
+    }
+  ],
+  "diem_manh": "aiLab soạn tin báo dạy đúng kỹ năng then chốt — đưa dữ kiện, đặt giọng trung tính, cấm AI tự thêm — và phản hồi bịa \"500 khách\" cho thấy rõ cái giá của prompt thiếu giới hạn.",
+  "giong_van": "Tiếng Việt gọn, giọng trấn an mà không xuề xoà; vài chỗ trật tự từ gượng (\"nên không đổ lỗi\"), một heading duy nhất và cùng bộ bốn mảnh lặp ở nhiều trường làm bài nghe như mẫu biểu hơn là giải thích."
+}

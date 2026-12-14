@@ -1,0 +1,138 @@
+{
+  "slug": "ghi-nhan-tien-do-theo-phan-viec-hoan-thanh",
+  "id": 1751,
+  "unit": "L005-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn phần đó không làm sớm được vì chúng cần những thứ khác đã tồn tại trước - nên chúng dồn về cuối bất kể đội chọn thứ tự nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối sai và mâu thuẫn với cách sửa của chính bài: chia theo phần giao được độc lập (scenario nút \"chia\": \"gồm cả di trú dữ liệu của họ\") hay walking skeleton/tích hợp liên tục tồn tại chính để làm tích hợp, di trú, vận hành SỚM. Phần khó dồn về cuối là hệ quả của cách chia việc, không phải tính chất bất biến. Người học tin câu này sẽ coi tích hợp cuối là tất yếu. Cùng câu được khoá làm đáp án quiz[0] và lặp ở keyTakeaways[0].",
+      "nguon": null,
+      "de_xuat": "Viết: \"Khi dự án chia theo tầng kỹ thuật, bốn phần này chỉ làm được khi mọi thứ khác đã có, nên chúng dồn về cuối. Chia theo phần giao được thì mỗi phần mang theo tích hợp và di trú của riêng nó.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Con số tiến độ đứng yên trong nhiều tuần liền không thay đổi",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu này đúng theo chính bài: subtitle viết \"Một dự án báo 90% xong trong sáu tháng liền là một dự án đang đo sai thứ\" và scenario mở bằng \"báo cáo tuần nào cũng ghi 90%\". Lời giải gọi nó \"trung thực hơn\" - mâu thuẫn với subtitle. Nhiễu \"Các đội báo tiến độ khác nhau cho cùng một hạng mục\" cũng là dấu hiệu cách đo có vấn đề.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Dấu hiệu nào xuất hiện SỚM nhất...\" hoặc thay hai nhiễu bằng dấu hiệu không liên quan tới cách đo (vd. chậm do thiếu người).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Con số tiến độ tăng đều mỗi tuần trong khi chưa có gì chạy được",
+      "loai": "su-pham",
+      "vi_sao": "Dấu hiệu này - đáp án của câu - chỉ được dạy ở closing; thân bài không nói tới.",
+      "nguon": null,
+      "de_xuat": "Đưa ý \"đo công bỏ ra thay vì kết quả\" vào paragraph ở sections[6] hoặc một callout trong thân bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Lựa chọn “Vì đội thường làm…” cũng đúng",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận nhiễu đúng, trong khi câu hỏi \"Vì sao phần khó luôn nằm ở cuối dự án?\" không giới hạn; nhiễu \"các quyết định khó thường bị hoãn\" cũng là nguyên nhân thật. Đáp án khoá lại dựa trên khẳng định \"bất kể thứ tự\" đã nêu ở trên.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Vì sao chia theo tầng kỹ thuật dồn phần khó về cuối?\" và viết nhiễu là sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì các phần nhỏ dễ ước lượng chính xác hơn so với một phần lớn",
+      "loai": "quiz",
+      "vi_sao": "Phần nhỏ ước lượng chính xác hơn cũng giải quyết một phần vấn đề đo tiến độ; lời giải chỉ gọi đó là \"lợi ích phụ\". Câu hỏi có giới hạn (\"vấn đề đo tiến độ\") nên không chắc là nhiễu đúng, nhưng phân biệt rất mỏng.",
+      "nguon": null,
+      "de_xuat": "Lời giải nên nói vì sao ước lượng chính xác hơn vẫn là ước lượng, còn phép đếm thì không.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].starter",
+      "quote": "const theoMa = phan.filter((p) => p.maXong).length;",
+      "loai": "ma",
+      "vi_sao": "Thuật ngữ lệch: bài gọi \"mã xong\" là \"mốc bàn giao\" (tiêu đề, nhãn đầu ra \"Theo mốc bàn giao (mã xong)\"), trong khi \"bàn giao\" thường là giao cho người dùng - gần với \"chạy thật\" hơn. Ngoài ra bài tập chỉ cần đổi maXong thành chayThat ở hai chỗ, starter có chú thích \"// đang đếm sai trạng thái\" và đề nói \"dòng thứ hai\" trong khi dòng cần sửa không phải dòng thứ hai của mã.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành \"Theo mã đã viết xong\"; bỏ chú thích lộ đáp án; gọi dòng cần sửa bằng tên biến theoThat.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Cách đo tiến độ quyết định lúc nào vấn đề lộ ra, và cách đo phổ biến nhất giấu vấn đề cho tới đúng lúc không còn thời gian xử lý.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead trùng nguyên văn; summary.keyIdea lặp vế đầu; realWorldExample \"Định nghĩa chữ xong\" không phải ví dụ thật và trùng heading sections[3].",
+      "nguon": null,
+      "de_xuat": "Viết lại lead và thay realWorldExample bằng một trường hợp cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Lúc đó tiến độ tự đo được bằng một PHÉP ĐẾM",
+      "loai": "bien-tap",
+      "vi_sao": "\"Lúc đó\" trỏ tới một ý không nằm ngay trước closing (khối trước là scenario), nên câu treo. Ý \"phép đếm\" lẽ ra thuộc thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết đủ chủ ngữ: \"Khi mỗi phần giao được độc lập, tiến độ thành một phép đếm...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.doi.text",
+      "quote": "Bốn phần đều cần thứ khác tồn tại trước",
+      "loai": "bien-tap",
+      "vi_sao": "Ở nút mở, đội nói \"chỉ còn tích hợp và di trú dữ liệu\" (hai phần), nút này lại nói \"Bốn phần\" mà chưa liệt kê.",
+      "nguon": null,
+      "de_xuat": "Viết \"Hai phần đó, cùng trường hợp lạ và vận hành, đều cần...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in 80% / 80% / \"Chưa giao được: Di trú dữ liệu\" - khác expectedOutput, starter trượt."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: trùng từng ký tự với expectedOutput (80%, 40%, Thanh toán, Báo cáo, Di trú dữ liệu). Sửa riêng dòng cuối vẫn trượt ở dòng 40%, nên cần sửa cả hai chỗ."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chia-nho-va-giao-tung-phan",
+      "noi_dung": "Bài đó viết \"Chia theo tầng kỹ thuật dồn mọi phản hồi và mọi rủi ro tích hợp về cuối\" - tức rủi ro tích hợp dồn về cuối là do cách chia; bài này nói chúng dồn về cuối \"bất kể đội chọn thứ tự nào\"."
+    }
+  ],
+  "diem_manh": "Flow năm bước cho thấy đúng rủi ro nào lộ ra ở bước nào, và bài tập in hai con số 80% và 40% cho cùng một dự án - người học thấy khoảng chênh thay vì phải tin.",
+  "giong_van": "Câu gọn, giọng như người giải thích cho đồng nghiệp, nhưng lạm dụng chữ IN HOA để nhấn và thân bài mỏng, các ý chính bị dồn ra closing."
+}

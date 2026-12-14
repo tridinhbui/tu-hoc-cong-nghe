@@ -1,0 +1,122 @@
+{
+  "slug": "du-an-nho-ke-hoach-xu-ly-loi-mot-trang",
+  "id": 2514,
+  "unit": "L133-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Mỗi tình huống có bốn cột: dấu hiệu nhận ra, người làm, việc làm, hạn xử lý.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là bài dự án mà sản phẩm là một trang kế hoạch, nhưng không chỗ nào trong bài cho xem một trang mẫu hay dù chỉ một dòng đã điền đủ bốn cột. realWorldExample chỉ kể tên năm tình huống. Người học phải tạo ra một thứ mình chưa từng thấy, và \"hạn xử lý\" cụ thể trông ra sao (trong 1 giờ? trước 10 giờ sáng?) không được minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code language \"text\" hoặc conceptTable có hai đến ba dòng mẫu đã điền (ví dụ: \"Bản tin rỗng | Phương, thay: Lâm | gửi bản tin hôm qua kèm ghi chú, báo nhóm | trước 9:00\"), đặt trước scenario hoặc thay cho comparison để không đổi vị trí khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chúng khớp với bốn bài trước: kết quả rỗng hoặc lạ, thông báo, thử lại hoặc chuyển người, dữ liệu nhạy cảm.",
+      "loai": "bien-tap",
+      "vi_sao": "Không rõ \"chúng\" chỉ cái gì. Câu đứng ngay sau bốn cột (dấu hiệu, người làm, việc làm, hạn), nên đọc như bốn cột khớp với bốn bài, nhưng hai danh sách không tương ứng: \"hạn xử lý\" không khớp \"dữ liệu nhạy cảm\". Thứ thật sự khớp với bốn bài trước là các tình huống hỏng.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Năm tình huống thường lấy từ bốn bài trước: kết quả rỗng hoặc lạ, quy trình dừng mà không ai được báo, lỗi nên thử lại hay chuyển người, dữ liệu nhạy cảm bị đưa nhầm.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Ai cũng được, miễn là ghi tên người xử lý",
+      "loai": "quiz",
+      "vi_sao": "Phương án này có ghi tên một người, nên nó đúng một phần, và chỉ thiếu người thay thế. Lời giải bác nó bằng lý lẽ \"'ai cũng được' thường thành không ai\", lý lẽ đúng với \"cả nhóm\" chứ không đúng với một phương án đã ghi tên. Người hiểu bài khó phân biệt phương án này với đáp án.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm rõ, ví dụ \"Ghi chức danh 'người trực ca' thay cho tên, để ai trực hôm đó thì làm\", và giữ lời giải khớp với phương án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Kế hoạch có 5 tình huống. Diễn tập mất 3 phút mỗi tình huống. Cả buổi diễn tập mất bao nhiêu phút?",
+      "loai": "quiz",
+      "vi_sao": "Câu chỉ kiểm phép nhân 5 × 3, không chạm tới kỹ năng viết hay diễn tập kế hoạch. Thêm vào đó, quiz[0].options[0] \"Tên người thiết kế quy trình\" và quiz[1].options[2] \"Vì diễn tập làm AI học được cách xử lý\" là nhiễu yếu, bị loại ngay. Dải độ dài vượt xa ±20%: quiz[0] từ 28 tới 82 ký tự, quiz[3] từ 29 tới 81.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một câu chẩn đoán, ví dụ đưa một dòng kế hoạch thiếu hạn hoặc thiếu người thay thế và hỏi người trực sẽ vấp ở đâu. Viết lại các nhiễu yếu thành nhầm lẫn thật và kéo độ dài về cùng dải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chọn năm tình huống có khả năng cao nhất hoặc hậu quả nặng nhất.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không được giải thích: vì sao là năm, so khả năng với hậu quả thế nào khi hai tiêu chí kéo về hai phía, vì sao cần cột \"hạn\", và vì sao một trang thì hơn mười trang (lý do này chỉ có trong lời giải của quiz). Thân bài chỉ có một heading và một đoạn.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích cách chọn tình huống (khả năng × hậu quả) và vai trò của cột \"hạn\" (hạn quyết định lúc nào chuyển lên cấp trên). Đổi heading thành mệnh đề, ví dụ \"Năm tình huống là đủ, nếu chọn theo khả năng và hậu quả\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bốn bài trước dạy từng mảnh: bước dự phòng, thông báo, thử lại hay chuyển người, dữ liệu nhạy cảm.",
+      "loai": "bien-tap",
+      "vi_sao": "lead (sections[0]) lặp lại gần nguyên câu này. list (sections[9]) lặp bốn bước của flow (sections[5]), rồi đứng sát closing: hai khối liệt kê liền nhau mà không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead bằng tình huống \"sắp nghỉ phép\", và bỏ list hoặc thay bằng một paragraph về lúc nào phải xem lại kế hoạch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Ở tình huống ba, anh Khoa hỏi: 'Nhãn lạ thì chuyển cho ai, chị Mai hay chị Lan?'.",
+      "loai": "bien-tap",
+      "vi_sao": "flow sections[5].steps[1].detail xếp thứ tự \"kết quả rỗng, nhãn lạ, quy trình dừng...\", tức nhãn lạ là tình huống hai và quy trình dừng là tình huống ba. Scenario lại gọi nhãn lạ là tình huống ba, và node good gọi \"quy trình dừng\" là \"tình huống hai\".",
+      "nguon": null,
+      "de_xuat": "Thống nhất số thứ tự tình huống giữa flow và scenario.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][1]",
+      "quote": "Đi cầu thang bộ",
+      "loai": "bien-tap",
+      "vi_sao": "Phép so sánh lấy \"tờ hướng dẫn thoát hiểm dán trong thang máy\", nhưng người đang ở trong thang máy gặp sự cố được hướng dẫn bấm chuông và chờ cứu hộ. \"Đi cầu thang bộ\" là biển đặt ngoài cửa thang máy, dùng khi có cháy. Hình ảnh hơi lệch, dù không ảnh hưởng nội dung chính.",
+      "nguon": null,
+      "de_xuat": "Đổi sang \"sơ đồ thoát hiểm dán sau cửa phòng khách sạn\", hoặc giữ thang máy và đổi việc làm thành \"Bấm chuông, chờ cứu hộ, không cạy cửa\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[4].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 5×3=15, 5+3=8, 5×4=20; con số và chú thích cạnh từng phương án khớp nhau."
+    },
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise, và không câu hỏi nào chứa mã."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario diễn tập với anh Khoa cho thấy đúng cơ chế: câu hỏi của người đọc lộ ra chỗ mơ hồ của kế hoạch, và mỗi nhánh sai có hậu quả cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng heading là nhãn (\"Năm tình huống và bốn cột\") và các trường lặp lại cùng bốn mảnh nhiều lần."
+}

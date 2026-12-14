@@ -1,0 +1,35 @@
+{
+  "unit": "L100-2",
+  "claims": [
+    {
+      "slug": "phong-kham-du-an-nho-bo-tin-mau-tuan",
+      "where": "quiz[3].explanation",
+      "quote": "Nó không dành cho khách, AI không nhớ giữa các lần dùng, và mục đích không phải để in cho đẹp.",
+      "claim": "AI không nhớ giữa các lần dùng",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://openai.com/index/memory-and-new-controls-for-chatgpt/", "trich": "You can turn off referencing \"saved memories\" or \"chat history\" at any time"},
+        {"url": "https://www.ghacks.net/2025/06/04/chatgpt-enables-memory-feature-for-free-users/", "trich": "ChatGPT enables memory feature for free users (06/2025)"}
+      ],
+      "de_xuat": "Bỏ vế khẳng định tuyệt đối. Ví dụ: 'Nó không dành cho khách, không phải để AI tự theo dõi mẫu nào đã dùng (dù có công cụ ghi nhớ, đó vẫn không phải sổ kiểm duyệt của quầy), và cũng không để in cho đẹp.' Nếu muốn nhắc riêng tư: lưu ý nhiều trợ lý AI có thể ghi nhớ giữa các phiên, nên không dán thông tin bệnh nhân.",
+      "ghi_chu": "ChatGPT có bộ nhớ cho cả tài khoản miễn phí từ 09/2024, tham chiếu lịch sử trò chuyện từ 04/2025 (Plus/Pro) và 06/2025 (Free, bản nhẹ); mặc định bật ngoài EEA. Câu này đã sai ngay từ trước 2026-11, chứ không phải mới hết hạn. Câu nằm trong explanation để bác một distractor, nên học viên không làm sai thao tác, nhưng ở bối cảnh phòng khám nó có thể khiến người học tin rằng dán dữ liệu vào AI sẽ không bị lưu lại. Distractor quiz[3].options[2] ('Để AI nhớ những mẫu nào đã dùng...') vẫn sai đúng như ý bài, vì nhãn là để người trong quầy đọc."
+    },
+    {
+      "slug": "phong-kham-to-roi-huong-dan-chuan-bi-truoc-kham",
+      "where": "whyItMatters (cũng lặp ở openingQuestion và sections[3].text)",
+      "quote": "Người bệnh hay quên thẻ hoặc giấy chuyển tuyến, đến quầy mới biết thiếu và phải quay về.",
+      "claim": "Người bệnh hay quên thẻ hoặc giấy chuyển tuyến (thẻ BHYT, giấy chuyển tuyến là giấy tờ khám hiện hành)",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://voh.com.vn/chinh-tri-xa-hoi/the-bhyt-dien-tu-thay-the-hoan-toan-the-giay-tu-16-597489.html", "trich": "Thẻ BHYT điện tử thay thế hoàn toàn thẻ giấy từ 1/6"},
+        {"url": "https://plo.vn/ky-nguyen-so/huong-dan-chi-tiet-cach-kham-bhyt-bang-the-can-cuoc-ung-dung-vneid-va-vssid-tu-thang-6-2025-post853195.html", "trich": "cách khám BHYT bằng thẻ căn cước, ứng dụng VNeID và VssID"},
+        {"url": "https://luatvietnam.vn/bao-hiem/3-diem-moi-ve-chuyen-tuyen-bhyt-tu-ngay-01-7-2025-563-100345-article.html", "trich": "3 điểm mới về chuyển tuyến BHYT từ ngày 01/7/2025"},
+        {"url": "https://thuvienphapluat.vn/lao-dong-tien-luong/mau-phieu-chuyen-co-so-kham-benh-chua-benh-moi-nhat-2025-la-mau-nao-46683.html", "trich": "Mẫu phiếu chuyển cơ sở khám bệnh chữa bệnh mới nhất 2025"}
+      ],
+      "de_xuat": "Không bắt buộc sửa. Có thể viết cụ thể hơn để khỏi lệch thời điểm: 'quên thẻ căn cước (hoặc thẻ BHYT trên VNeID) hay giấy chuyển viện'. Giữ nguyên nguyên tắc của bài: danh sách giấy tờ lấy từ quy định của phòng khám.",
+      "ghi_chu": "Từ 01/6/2025 dừng cấp thẻ BHYT giấy mới (trừ 3 trường hợp, CV 168/BHXH-QLT); người bệnh xuất trình căn cước gắn chip, VNeID hoặc VssID. 'Thẻ' vẫn đúng vì căn cước là thẻ, và thẻ BHYT điện tử vẫn gọi là thẻ BHYT. Luật BHYT sửa đổi 51/2024/QH15 (hiệu lực 01/7/2025) đổi tên Điều 27 thành chuyển người bệnh giữa cơ sở KCB BHYT; mẫu chính thức theo TT 01/2025/TT-BYT là 'phiếu chuyển cơ sở khám bệnh, chữa bệnh', nhưng 'giấy chuyển tuyến' vẫn là cách gọi phổ biến (báo chí 2025 dùng), và giấy này vẫn cần khi lên cấp chuyên sâu ngoài các trường hợp được miễn. Bài này nói rõ người học không cần biết luật, chỉ hỏi quản lý, nên không có rủi ro làm sai thủ tục. Chủ yếu dựa vào báo chí và trang tư vấn pháp luật; chưa mở văn bản gốc trên vbpl.vn."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "capstone-luong-tu-dong-dau-tien-cua-ban",
+  "id": 2439,
+  "unit": "L125-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Kiểm lại danh sách người nhận, người duyệt và ngưỡng dừng",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dựa vào ba khái niệm (danh sách người nhận, người duyệt, ngưỡng dừng) mà thân bài này không nhắc tới ở bất kỳ khối nào: flow, list và comparison chỉ có chọn - vẽ - thử - viết hướng dẫn rồi bật. Chúng được dạy ở bài 17 của chặng (luong-gui-nham-nguoi-va-cach-chan-truoc), nên người học đi thẳng tới bài tổng kết, hoặc ôn bài này qua /kiem-tra, gặp câu hỏi về điều bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào bước 4 của list (sections[7], sau khối scenario nên không đụng ràng buộc vị trí) hoặc vào detail bước 4 của flow một câu: trước khi bật, kiểm người nhận lấy từ đâu, ai duyệt và ngưỡng dừng - như bài 17.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.s2.text",
+      "quote": "Dòng thiếu email làm luồng dừng với thông báo lỗi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ở s1 người học đã đặt điều kiện 'có email' trước bước gửi. Với điều kiện đó, dòng thiếu email không tới được bước gửi nên không sinh lỗi - nó chỉ lặng lẽ dừng ở bước lọc. Kịch bản (và bad_live, bad_skip) mô tả hệ quả của một luồng KHÔNG có điều kiện, mâu thuẫn với chính thiết kế ba mảnh vừa nêu; đồng thời che mất điểm dạy đúng hơn: điều kiện không có nhánh 'còn lại' làm dòng thiếu biến mất mà không ai biết.",
+      "nguon": null,
+      "de_xuat": "Sửa s2/bad_live: 'Dòng thiếu email không qua điều kiện và lặng lẽ dừng - không ai được báo'. Lựa chọn tốt ở s2 (thêm nhánh báo cho bạn) giữ nguyên, giờ khớp với vấn đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.bad_skip.text",
+      "quote": "khách không nhận được lời cảm ơn và nghĩ rằng biểu mẫu không gửi được",
+      "loai": "su-pham",
+      "vi_sao": "Khách bỏ trống email thì không thể nhận thư cảm ơn qua email dù có hay không có nhánh sửa ở s3 - nhánh tốt chỉ báo cho bạn. Hệ quả xấu nêu ra không phải do bỏ qua bước sửa, nên bài học nhân quả của nhánh này lệch.",
+      "nguon": null,
+      "de_xuat": "Đổi hệ quả thành điều nhánh tốt thực sự tránh được, vd. 'không ai biết có khách liên hệ mà thiếu email, nên không ai gọi lại cho họ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Luồng đầu tiên nên chỉ có ba mảnh và một người nhận là chính bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với ví dụ xuyên suốt của chính bài: luồng cảm ơn khách điền biểu mẫu, mà scenario, realWorldExample và quiz[4] đều kết thúc bằng việc bật cho khách thật. Người nhận của luồng đó theo định nghĩa là khách, không phải chính bạn. Con số 'ba tuần' cũng không có lập luận.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Lúc chạy thử, người nhận là chính bạn; khi bật, bắt đầu với một luồng ba mảnh và xem nhật ký vài tuần đầu trước khi thêm nhánh và việc mới.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Nhật ký cho thấy từng lần chạy, kể cả những lần lặng lẽ sai.",
+      "loai": "quiz",
+      "vi_sao": "Nhật ký ghi bước thành công hay thất bại; một lần chạy 'thành công' nhưng ra nội dung sai (như thư chào 'NGUYỄN VĂN AN thân mến' trong chính bài) không hiện là thất bại. Đáp án 'không có lần thất bại nào chưa được giải thích' vì vậy có đúng điểm yếu mà lời giải gán cho phương án 'màu xanh' (chỉ biết luồng chạy, không biết kết quả đúng). Bài 5 của chặng (mini-du-an-tu-dong-cam-on-khach-moi) dạy phép kiểm tốt hơn: số biểu mẫu bằng số thư.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành điều kiện đo được kèm đối chiếu kết quả, vd. 'Nhật ký không có thất bại chưa giải thích và số đầu vào khớp số thư đã gửi'; sửa lời giải để không nói nhật ký tự lộ lần sai lặng lẽ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items",
+      "quote": "Bước 1 - Chọn một việc lặp nhỏ, rõ và ít rủi ro.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng bốn bước xuất hiện ở diagram, flow (sections[3]), list (sections[7]), summary.formula, keyTakeaways và application - list gần như chép lại flow. list đứng liền closing (hai khối liệt kê không đoạn nối) và cả thân bài không có một paragraph nào: không có chỗ nào giải thích vì sao các bước liên hệ, chỉ có liệt kê lại.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph nói điều bài tổng kết thêm được: bước nào dễ bị bỏ nhất và vì sao, cách các bài giới hạn/quyền truy cập/gửi nhầm lắp vào bốn bước. Giữ số khối trước scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bạn đã biết kích hoạt, hành động, dữ liệu, điều kiện, lần chạy thử, nhật ký, giới hạn, quyền truy cập và ghi chú.",
+      "loai": "su-pham",
+      "vi_sao": "Lead hứa ghép cả giới hạn số lần chạy và quyền truy cập (bài 16, 18), nhưng quy trình bốn bước không có chỗ nào cho chúng - không kiểm nhịp chạy/chi phí, không nhắc không đưa mật khẩu vào công cụ. Bài tổng kết bỏ đúng những mảnh an toàn của chặng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào detail bước 2 hoặc bước 4 của flow: nhịp kích hoạt và giới hạn lượt chạy, kết nối bằng quyền của công cụ chứ không dán mật khẩu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn việc, theo thứ tự",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài chỉ có một heading, và nó là nhãn chứ không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận. Khối feynman ở sections[1] bị gập vào 'Học sâu hơn' nên phần lớn người học không thấy trực giác 'lời dặn người thay thế'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, vd. 'Vẽ trên giấy rẻ hơn sửa khi khách đã nhận thư' trước comparison, 'Ca thiếu và ca lạ mới là phép thử' trước scenario; đưa câu trực giác của feynman.intro vào lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Chọn việc, vẽ kích hoạt - điều kiện - hành động, thử bằng dữ liệu giả, rồi mới bật",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 82 ký tự so với 60-66 của nhiễu, nằm ngoài dải ±20% (AGENTS.md luật 6); practicePrompt cũng vậy (70 so với 51-56). Nhiễu 'Dựng cả năm việc cùng lúc để công cụ tự chọn' và quiz[4] 'Bật luôn vì bước thử đã bảo đảm mọi thứ tuyệt đối', 'Nhân đôi nhịp chạy để thấy kết quả nhanh hơn' gần như bị loại ngay, không phải sai lầm người học hay mắc.",
+      "nguon": null,
+      "de_xuat": "Rút gọn đáp án mở đầu ('Chọn, vẽ ba mảnh, thử bằng dữ liệu giả, rồi bật') hoặc kéo dài một nhiễu bằng sai lầm thật; thay nhiễu 'tuyệt đối'/'nhân đôi nhịp' bằng sai lầm thật như 'Bật cho toàn bộ danh sách khách cũ để kiểm trên số đông'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Bài sau: mở sang chặng tiếp theo của giáo trình.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu nối chung chung, không nói chặng sau (biểu mẫu và bảng) dùng lại gì từ luồng vừa dựng; rubric T4 yêu cầu nối bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Nối bằng nội dung: chặng sau dạy biểu mẫu và bảng - chính là nguồn kích hoạt và dữ liệu của luồng bạn vừa dựng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản scenario có nhánh rẽ cụ thể (thiếu email, tên viết hoa, quên viết hướng dẫn) và câu mở đầu, quiz đều hỏi áp dụng chứ không hỏi định nghĩa.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc; nhưng thân bài không có paragraph nào nên đọc như danh sách việc cần làm lặp lại ở sáu chỗ hơn là lời giải thích."
+}

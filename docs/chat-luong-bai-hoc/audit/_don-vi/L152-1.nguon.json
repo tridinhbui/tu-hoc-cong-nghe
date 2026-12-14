@@ -1,0 +1,21 @@
+{
+  "unit": "L152-1",
+  "claims": [
+    {
+      "slug": "bang-tinh-danh-sach-khach-chua-nhung-gi-ban-khong-nghi-toi",
+      "where": "whyItMatters (câu đầu)",
+      "quote": "Phần lớn rò rỉ dữ liệu cá nhân ở văn phòng không đến từ hacker mà từ một tệp Excel gửi nhầm chỗ, hoặc dán nguyên bảng vào một công cụ lạ.",
+      "claim": "Phần lớn rò rỉ dữ liệu cá nhân ở văn phòng là do lỗi con người (gửi nhầm tệp, dán bảng vào công cụ lạ) chứ không do hacker.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://ico.org.uk/action-weve-taken/data-security-incident-trends/",
+          "trich": "The way we categorise incidents as cyber or non-cyber ... is currently under review"
+        }
+      ],
+      "de_xuat": "Bỏ lượng từ 'Phần lớn' hoặc làm mềm thành 'Rất nhiều vụ rò rỉ...' / 'Một phần đáng kể...'; nếu muốn giữ con số thì dẫn một nguồn có năm và phạm vi (ví dụ bảng xu hướng sự cố của ICO Anh, hoặc Verizon DBIR) và nói rõ phạm vi đó, không khái quát thành 'văn phòng' nói chung. Vế 'dán nguyên bảng vào một công cụ lạ' chưa có thống kê nào gắn với vế 'phần lớn'.",
+      "ghi_chu": "Hết lượt WebSearch của lượt chạy (giới hạn chung 200), nên không tìm được thêm nguồn. Đã mở trang ICO Data security incident trends (dữ liệu Q1/2019 tới Q3/2026): phần chia theo loại sự cố nằm trong dashboard tương tác, không đọc được dạng văn bản, và ICO ghi rằng cách chia cyber/non-cyber đang được xem lại. Theo hiểu biết chung (chưa kiểm lại trong phiên này): các báo cáo ICO trước đây ghi 'gửi email nhầm người nhận' là loại sự cố non-cyber hay gặp nhất, còn Verizon DBIR nhiều năm ghi yếu tố con người có mặt trong khoảng 60% vụ vi phạm. Nhưng 'yếu tố con người' gồm cả phishing hay bị lừa lấy thông tin đăng nhập, tức là vẫn có hacker. Vì vậy chưa có nguồn nào đỡ được nguyên văn 'phần lớn ... không đến từ hacker'. Không hạ xuống 'sai'."
+    }
+  ]
+}

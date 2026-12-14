@@ -1,0 +1,137 @@
+{
+ "slug": "phan-tich-bien-dong-doanh-thu-chi-phi-voi-ai",
+ "id": 1823,
+ "unit": "L077-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 3,
+  "T3": 3,
+  "T4": 3,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 72.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[4].question",
+   "quote": "Chi phí giá vốn thực tế cao hơn kế hoạch 8%. Vì sao chưa thể kết luận là xấu?",
+   "loai": "quiz",
+   "vi_sao": "Đáp án dựa vào ý giá vốn biến đổi theo lượng bán (so với kế hoạch điều chỉnh theo lượng), nhưng thân bài không dạy ý này ở đâu: đoạn duy nhất về giá vốn chỉ nói dấu của dòng chi phí đọc ngược với doanh thu. Khái niệm chỉ xuất hiện trong explanation sau khi trả lời.",
+   "nguon": null,
+   "de_xuat": "Thêm vào thân bài (sau đoạn 'Chú ý dấu khi đọc') một đoạn ngắn: chi phí biến đổi phải so với kế hoạch đã điều chỉnh theo lượng thực tế, dùng chính số giá vốn 120→130 và lượng +10% của ví dụ.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[12].segments[2].error",
+   "quote": "Giá vốn tăng 10 là chi nhiều hơn kế hoạch, tức bất lợi với lợi nhuận.",
+   "loai": "su-pham",
+   "vi_sao": "Cùng bảng: lượng +10% (1.100 vs 1.000 đơn) còn giá vốn chỉ +8,3% (120→130), tức giá vốn mỗi đơn giảm - đúng trường hợp quiz[4] nói là 'mỗi đơn còn rẻ hơn - tốt'. Lời giải aiLab gọi gọn là bất lợi mà không nói đó là chênh lệch so với kế hoạch tĩnh, nên hai chỗ trong bài nghe như mâu thuẫn nhau.",
+   "nguon": null,
+   "de_xuat": "Giữ câu bị đánh dấu sai (lý do 'chi phí tăng chứng tỏ bán nhiều' là sai), nhưng sửa lời giải: so với kế hoạch tĩnh là bất lợi; muốn kết luận phải điều chỉnh theo lượng - lượng tăng 10% thì giá vốn kế hoạch là 132, nên 130 thực ra thuận lợi.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].code",
+   "quote": "Phần giá   = (giá thực tế − giá kế hoạch) × SL thực tế",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài trình bày một quy ước tách (lượng theo giá kế hoạch, giá theo lượng thực tế) như cách duy nhất, không nói vì sao chọn cặp này cũng như không báo có quy ước khác (giá theo lượng kế hoạch + phần hỗn hợp). Cơ chế 'vì sao cộng ra đúng tổng' chỉ được nêu, không giải thích.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: chọn một phần theo kế hoạch, phần kia theo thực tế thì phần chéo (ΔSL × Δgiá) rơi vào phần giá; nhiều nơi tách riêng phần này - hỏi quy ước của công ty trước khi so.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].question",
+   "quote": "Dòng nào nên được viết nhận xét trước trong báo cáo biến động?",
+   "loai": "quiz",
+   "vi_sao": "Ngưỡng kép tiền + phần trăm chỉ xuất hiện trong thân bài dưới dạng một dòng trong prompt mẫu ('lệch trên 5% VÀ trên 10 triệu'), không có đoạn nào giải thích vì sao phải cả hai.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu giải thích ngưỡng kép trong đoạn trước prompt mẫu (dòng nhỏ lệch % lớn vs dòng lớn lệch % nhỏ).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[1]",
+   "quote": "Vì chi phí tăng thì lúc nào cũng là dấu hiệu công ty đang lớn mạnh lên",
+   "loai": "quiz",
+   "vi_sao": "Hai trong ba nhiễu của quiz[4] ('không bao giờ được tính', 'lúc nào cũng là dấu hiệu...') và hai nhiễu của quiz[2] ('AI tính toán chính xác hơn người làm', 'vượt kế hoạch thì chắc chắn là giá tăng') là khẳng định tuyệt đối, bị loại ngay - gần với nhiễu vô nghĩa (AGENTS.md luật 3-4).",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì giá vốn tăng 8% thấp hơn doanh thu tăng 4,5% nên vẫn ổn' (so sai cặp).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].question",
+   "quote": "Tỷ lệ chênh lệch so với kế hoạch là bao nhiêu?",
+   "loai": "quiz",
+   "vi_sao": "Bài có exercise Python nhưng quiz không có câu đọc mã/dự đoán đầu ra (chuẩn mục 5.1), dù lỗi trừ ngược và chia nhầm mẫu số rất hợp để hỏi 'đoạn mã in ra gì'.",
+   "nguon": null,
+   "de_xuat": "Đổi một câu thành câu đọc mã: đưa vòng lặp của starter trong rào ``` và hỏi dòng Marketing in ra gì (+6 (+25.0%)).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "summary.keyIdea",
+   "quote": "Tính chênh lệch và tách giá - lượng bằng công thức trước, rồi mới để AI viết lời.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng câu cuối của whyItMatters ('khung tính đúng trước, rồi mới để AI viết lời'), heading 'Để AI viết nháp, không để AI tính' và closing 'Công thức tính, AI viết, người kiểm'.",
+   "nguon": null,
+   "de_xuat": "Viết lại keyIdea hoặc closing để thêm góc nhìn (ví dụ: phép kiểm hai phần cộng ra tổng là cách bắt AI tính sai).",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].items",
+   "quote": "Thực tế so với kế hoạch: chúng ta có làm được như đã cam kết không?",
+   "loai": "bien-tap",
+   "vi_sao": "Khối list đứng ngay sau heading và nối thẳng sang heading kế tiếp mà không có đoạn nào nói ba phép so sánh dùng khi nào; heading 'Tách giá và lượng - một ví dụ nhỏ' là nhãn.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph sau list nói báo cáo nên mở bằng phép so sánh nào và vì sao.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[6] exercise.starter",
+   "ket_qua": "lech",
+   "ghi_chu": "In Doanh thu: -9 (-4.3%) ... Marketing: +6 (+25.0%) - trượt như mong muốn."
+  },
+  {
+   "where": "sections[6] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "Khớp expectedOutput."
+  },
+  {
+   "where": "sections[4] code",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Khối text tính tay; tính lại +20 − 11 = +9 đúng."
+  },
+  {
+   "where": "sections[11] chart",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Tính tay biểu thức: sl=1100, x=190 cho +20, −11, +9 khớp ví dụ; không NaN trong miền."
+  },
+  {
+   "where": "practicePrompt",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Tính lại: +4,5 − 4 = +0,5; nhiễu +5 = 10.000 × 500 đúng."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Ví dụ giá - lượng có phép kiểm cộng-ra-tổng xuyên suốt câu mở đầu, exercise, chart và aiLab trên cùng một bộ số.",
+ "giong_van": "Câu ngắn, giọng người làm FP&A thật; heading còn lẫn nhãn và vài ý bị nhắc lại giữa whyItMatters, keyIdea và closing."
+}

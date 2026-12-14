@@ -1,0 +1,129 @@
+{
+  "slug": "du-an-nho-bang-doi-chieu-hoa-don-va-tien-ve",
+  "id": 2629,
+  "unit": "L144-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 60,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Bằng 0 là khớp; khác 0 là lệch; trống là chưa thấy tiền.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong bảng tính, ô trống tham gia phép trừ được tính là 0, nên với hoá đơn chưa có tiền về (cột tiền về trống, như bước 2 nói) thì C − D ra đúng số tiền hoá đơn chứ không trống; nếu hàm tra trả #N/A thì cột chênh lệch ra lỗi, nếu trả chuỗi rỗng thì ra #VALUE!. Theo đúng quy tắc phân nhóm này, mọi hoá đơn chưa thu bị xếp vào nhóm 'lệch số tiền' (khác 0), và nhóm 'chưa thấy tiền' luôn rỗng. Câu trả lời mẫu của aiLab (sections[6].responses[0]: 'cột E = C − D (bằng 0 là khớp, khác 0 là lệch, trống là chưa thấy tiền)') dạy lại đúng lỗi này.",
+      "nguon": null,
+      "de_xuat": "Phân nhóm theo cột tiền về trước: tiền về trống → chưa thấy; có tiền về mới tính chênh lệch, ví dụ =IF(D2=\"\";\"chưa thấy\";IF(C2-D2=0;\"khớp\";\"lệch\")), và nói rõ vì sao không dựa vào ô chênh lệch trống.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Mỗi hoá đơn tìm khoản tiền có cùng số hoá đơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cách làm bài dạy (aiLab responses[0]: 'tra số tiền về theo số hoá đơn') là một phép tra, và phép tra dừng ở dòng khớp đầu tiên — chính bài 9 của chặng ('Nó chỉ dừng ở dòng khớp đầu tiên') dạy điều này. Hệ quả: hoá đơn khách trả hai lần (đúng tình huống của practicePrompt) hiện là 'khớp' và lần trả thứ hai biến mất; hoá đơn khách trả làm hai đợt (kịch bản bad_mark nhắc 'khách mới trả một phần') hiện là 'lệch' dù đã trả đủ. Phép tra cũng không bao giờ nhân đôi dòng, nên phép kiểm tổng ở bước 5 không bắt được các trường hợp này. Người học làm đúng theo bài sẽ ra bảng sai mà không thấy.",
+      "nguon": null,
+      "de_xuat": "Cộng mọi khoản cùng số hoá đơn (SUMIF/SUMIFS) thay vì tra một khoản, và thêm cột đếm số khoản (COUNTIF) để lộ hoá đơn trả trùng hoặc trả nhiều đợt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Lệch nghĩa là còn dòng bị ghép nhân đôi hoặc khoá lệch.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khi giữ trọn bảng hoá đơn, một khoá lệch (số hoá đơn tách sai) không làm thay đổi số dòng: hoá đơn đó chỉ rơi vào nhóm 'chưa thấy tiền'. Tổng ba nhóm vẫn bằng tổng hoá đơn, nên phép kiểm tổng không bắt được khoá lệch — nó chỉ bắt được dòng nhân đôi khi ghép kiểu nối bảng. Bài 8 (ghep-hai-bang-khi-mot-ben-co-khach-ben-kia-khong-co) có cùng câu này. Người học tin phép kiểm sẽ đi đòi tiền khách đã trả.",
+      "nguon": null,
+      "de_xuat": "Nói phép kiểm tổng chỉ bắt dòng nhân đôi; khoá lệch thì kiểm bằng cách đếm dòng sao kê không được hoá đơn nào nhận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Tách hoặc nhờ AI đề xuất cách tách, rồi kiểm mười dòng khó nhất.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không bao giờ nhìn lại phía sao kê: khoản tiền về mà khách ghi thiếu hoặc sai số hoá đơn không được hoá đơn nào nhận, và hoá đơn tương ứng bị xếp 'chưa thấy tiền'. Đối chiếu thực tế luôn rà danh sách khoản tiền chưa gán trước khi chốt 'chưa thu'; quiz[0].explanation còn nói giữ trọn sao kê 'cho ra khoản tiền chưa biết trả cho hoá đơn nào' — đó chính là danh sách cần rà, nhưng bài trình bày nó như hướng ghép sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một bước: lọc dòng sao kê không khớp hoá đơn nào và rà chúng trước khi báo nhóm 'chưa thấy tiền'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s2.text",
+      "quote": "khoản lệch do phí chuyển tiền được xử lý theo quy tắc của công ty",
+      "loai": "su-pham",
+      "vi_sao": "Bài nhắc nhiều lần 'ghi quy tắc vào đầu tệp' nhưng không lần nào cho thấy một quy tắc cụ thể trông thế nào (ngưỡng, cách hạch toán phí ngân hàng, ai duyệt). Kế toán trưởng 'ghi quy tắc vào một dòng' mà dòng đó không được viết ra, nên phần thực hành dừng ở mức khẩu hiệu.",
+      "nguon": null,
+      "de_xuat": "Viết ra một quy tắc mẫu có dấu là tự dựng, ví dụ chênh lệch do phí chuyển tiền dưới một mức X thì ghi vào chi phí ngân hàng, còn lại liên hệ khách; người duyệt và ngày.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Đối chiếu là ghép giữ trọn hoá đơn rồi phân ba nhóm; dòng lệch đi theo quy tắc đã duyệt.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên câu với closing.lines[0] ('Ghép giữ trọn hoá đơn, chia ba nhóm, kiểm tổng; dòng lệch đi theo quy tắc đã được duyệt.'), keyTakeaways[0], keyTakeaways[2] và diagram[3]; cùng một ý xuất hiện năm lần mà không vị trí nào thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm góc nhìn mới, ví dụ vì sao giữ trọn hoá đơn là điều kiện để phép kiểm tổng có nghĩa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Dựng bảng trong năm bước",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, và nó là nhãn chứ không phải mệnh đề; thân bài nhìn thấy được chỉ gồm một paragraph, một flow, một callout trước khối thực hành. Feynman và scenario nằm trong mục gập, nên phần lớn người học không thấy ví dụ 120 hoá đơn đi trọn ba nhóm.",
+      "nguon": null,
+      "de_xuat": "Tách thành vài heading mệnh đề (vì sao giữ trọn hoá đơn; vì sao chênh lệch phải tính sau khi biết có tiền về; phép kiểm tổng bắt được gì và không bắt được gì).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Giữ dòng lệch, ghi riêng số chênh 15.000 và hỏi người phụ trách có coi là đã thu không",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 86 ký tự, các phương án nhiễu 45–56: là phương án dài nhất duy nhất và ngoài dải ±20% (luật 6), đoán được bằng độ dài.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng chính lập luận sai của nó, ví dụ nhiễu 'đã thu' kèm lý do phí ngân hàng thường nhỏ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Mật khẩu ngân hàng, để nó tải sao kê giúp bạn",
+      "loai": "quiz",
+      "vi_sao": "Gần như nhiễu vô nghĩa: người học nào cũng loại ngay, nên câu hỏi còn ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ dán toàn bộ sao kê nhưng chỉ xoá cột số tài khoản, quên tên khách trong nội dung chuyển khoản.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Bạn vừa xong phần tra cứu và ghép bảng; phần tiếp theo là bảng tổng hợp.",
+      "loai": "bien-tap",
+      "vi_sao": "Nối sang phần sau chỉ bằng câu 'phần tiếp theo là', không nói bảng tổng hợp dùng gì từ bảng đối chiếu này.",
+      "nguon": null,
+      "de_xuat": "Nói nội dung nối, ví dụ ba nhóm này là đầu vào để tổng hợp phải thu theo khách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[6].responses[0].text", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise. Câu trả lời mẫu mô tả công thức cột E = C − D bằng lời; đọc theo quy tắc bảng tính (ô trống trong phép trừ tính là 0) thì hoá đơn chưa có tiền về ra chênh lệch bằng số tiền hoá đơn, không trống."},
+    {"where": "quiz[4]", "ket_qua": "khop", "ghi_chu": "Tính lại bằng python3: 120 − 96 − 9 = 15; 120 − 96 = 24; 120 + 96 + 9 = 225; 96 + 15 + 9 = 120 (khớp scenario good); 5.000.000 − 4.985.000 = 15.000 = 0,3%."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống thật của kế toán thu tiền, số liệu nhất quán giữa câu mở đầu, quiz và scenario, và ranh giới 'không tự quyết dòng lệch' được dạy rõ qua callout, aiLab và scenario.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng như đồng nghiệp hướng dẫn; nhưng thân bài mỏng, một heading nhãn, và cùng một câu kết luận lặp ở năm trường."
+}

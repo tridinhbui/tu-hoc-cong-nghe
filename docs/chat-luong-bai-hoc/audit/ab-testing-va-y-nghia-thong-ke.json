@@ -1,0 +1,163 @@
+{
+  "slug": "ab-testing-va-y-nghia-thong-ke",
+  "id": 1503,
+  "unit": "L066-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "nếu bạn kiểm tra hai chục lần thì gần như chắc chắn có lúc chênh lệch trông có ý nghĩa",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô phỏng 20.000 lần dưới giả thuyết không (hai phương án như nhau), kiểm z ở ngưỡng 5% sau mỗi đợt dữ liệu bằng nhau: 20 lần nhìn cho tỷ lệ báo nhầm ≈ 25%, không phải 'gần như chắc chắn'. Câu này còn mâu thuẫn với chính bài (keyTakeaways[2], conceptTable: 'trên 30%'). Bản EN mang cùng câu.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'nếu bạn kiểm tra hai chục lần thì khoảng một phần tư số thử nghiệm vô hiệu sẽ có lúc trông có ý nghĩa - gấp năm lần mức 5% bạn tưởng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "bạn gần như chắc chắn sẽ bắt được một dao động ngẫu nhiên và tưởng đó là hiệu ứng thật",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng đoạn này hai câu sau nói peeking đẩy tỷ lệ sai 'từ mức 5% dự kiến lên trên 30%' - tức là phần lớn trường hợp KHÔNG bắt nhầm. 'Gần như chắc chắn' chỉ đúng khi nhìn gần như vô hạn lần; với số lần nhìn thực tế (mô phỏng: 14 lần ≈ 23%, 100 lần ≈ 37%) thì sai. Hai câu liền nhau tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bạn có xác suất cao hơn nhiều so với 5% để bắt được một dao động ngẫu nhiên'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Giá trị p bằng 0,03 có nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không định nghĩa giá trị p ở đâu cả: list, conceptTable và callout chỉ dùng thuật ngữ 'ý nghĩa thống kê'/'p-value'; định nghĩa chỉ xuất hiện ở quiz[2].explanation và keyTakeaways[3]. Lead dựa vào 'Chặng Định lượng' để làm tiền đề, nhưng grep trong lib/lessons-data không tìm thấy chặng hay bài nào về backtest - tiền đề đó không còn trong kho. Bài có định nghĩa là co-mau-va-y-nghia-thong-ke (id 86), không được nhắc tới.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph định nghĩa p-value (kèm 'hoặc lớn hơn') trong thân bài sau list, và sửa lead trỏ tới nội dung có thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Chặng Định lượng đã dựng nền về kiểm định giả thuyết và bẫy p-hacking trong backtest.",
+      "loai": "su-pham",
+      "vi_sao": "Lead viện dẫn một chặng không còn tồn tại: không bài nào trong lib/lessons-data nhắc 'backtest' hay 'Chặng Định lượng' ngoài chính bài này. Người học được bảo là đã có nền tảng mà họ chưa từng học.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead không dựa vào chặng cũ, hoặc trỏ tới co-mau-va-y-nghia-thong-ke.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Cách phòng duy nhất là tính cỡ mẫu cần thiết trước khi bắt đầu, rồi chạy đủ và chỉ kết luận một lần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Không phải cách duy nhất: kiểm định tuần tự (group sequential với alpha spending, always-valid p-value, mSPRT) cho phép nhìn giữa chừng và dừng sớm mà vẫn giữ tỷ lệ sai 5%, và nhiều nền tảng thử nghiệm dùng chúng. Bài dạy cỡ mẫu cố định như cách hợp lệ duy nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Cách phòng đơn giản nhất là ...; nếu cần nhìn giữa chừng thì dùng phương pháp kiểm định tuần tự được thiết kế cho việc đó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "mọi phương pháp khác đều chỉ cho thấy tương quan",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: thí nghiệm tự nhiên, difference-in-differences, regression discontinuity, biến công cụ đều nhắm tới ước lượng nhân quả từ dữ liệu quan sát (dưới giả định riêng). Bài sau về tương quan - nhân quả dễ bị câu này làm sai tiền đề.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'các phương pháp khác cần thêm giả định mạnh mới nói được về nhân quả'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[0].def",
+      "quote": "Biến ngưỡng sai 5% thành trên 30% mà không ai nhận ra.",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số 'trên 30%' được nêu như hệ quả chắc chắn, nhưng nó phụ thuộc số lần nhìn: mô phỏng cho 14 lần nhìn (mỗi ngày trong thử nghiệm 14 ngày của chính bài) ≈ 23%, cần khoảng 50 lần nhìn mới vượt 30%. Bản opening dùng 'có thể', bản này bỏ điều kiện.",
+      "nguon": null,
+      "de_xuat": "Ghi điều kiện: 'nhìn mỗi ngày trong hai tuần đã đẩy 5% lên khoảng 20–25%; nhìn liên tục còn cao hơn nữa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì thử nghiệm phải chạy đủ một chu kỳ tuần",
+      "loai": "quiz",
+      "vi_sao": "Chạy đủ chu kỳ tuần là thực hành đúng và là một lý do thật khiến dừng sau ba ngày cho kết quả lệch (hiệu ứng ngày trong tuần, hiệu ứng mới lạ). Một người hiểu bài có thể bảo vệ phương án này cho câu 'vì sao dừng sớm khi thấy đẹp là tự lừa mình'; thân bài không nói vì sao nó không phải đáp án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận rõ ràng hơn, hoặc nói trong explanation vì sao chu kỳ tuần không giải thích được việc tỷ lệ sai tăng theo số lần nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn bước của một thử nghiệm đáng tin",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và không có paragraph nào: list (sections[2]) đứng liền conceptTable (sections[3]) không có đoạn nối. Cơ chế vì sao nhìn nhiều lần làm tăng tỷ lệ sai, và cỡ mẫu được tính từ đâu (mức cải thiện tối thiểu, power), chỉ được nêu chứ không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề và một paragraph giải thích bằng số vì sao mỗi lần nhìn là một lần thử thêm, đặt giữa list và conceptTable.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Nếu hai phương án thực sự như nhau, xác suất thấy chênh lệch lớn thế này là 3%",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu 'hoặc lớn hơn': p-value là xác suất thấy chênh lệch ít nhất lớn như vậy. Bài co-mau-va-y-nghia-thong-ke viết đúng 'lớn cỡ này hoặc hơn'.",
+      "nguon": null,
+      "de_xuat": "Thêm 'hoặc lớn hơn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:sections[3].concepts[0].vi",
+      "quote": "Nhìn giữa chừng",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN giữ nguyên trường vi bằng tiếng Việt cho cả ba khái niệm trong conceptTable; nếu trang hiển thị trường này thì người đọc EN thấy tiếng Việt.",
+      "nguon": null,
+      "de_xuat": "Bỏ trường vi khỏi patch EN hoặc dịch nó.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "Mô phỏng Python 20.000 lần dưới H0, kiểm z hai phía ngưỡng 5% sau mỗi đợt: 1 lần 4,9%; 14 lần 22,7%; 20 lần 25,0%; 50 lần 31,9%; 100 lần 37,1%. 'Gần như chắc chắn' với 20 lần là sai; 'trên 30%' cần ~50 lần nhìn."
+    },
+    {
+      "where": "sections[6].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "100*(1-(1-0,05)^20) = 64,2% - công thức đúng cho phép thử độc lập; caption nói đúng giới hạn khi áp cho peeking."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "nó có thể đẩy tỷ lệ kết luận sai từ mức 5% dự kiến lên trên 30% - cần nguồn (vd. Armitage, McPherson & Rowe 1969) và số lần nhìn tương ứng",
+    "Sau bốn ngày, tỷ lệ hoàn tất đăng ký của phiên bản mới cao hơn 18% ... Đến ngày thứ mười bốn, chênh lệch còn 3% - ví dụ không ghi nguồn và không nói là minh hoạ"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "co-mau-va-y-nghia-thong-ke",
+      "noi_dung": "Bài 86 định nghĩa p-value là xác suất thấy 'khác biệt lớn cỡ này hoặc hơn'; bài này (quiz[2]) bỏ 'hoặc hơn'. Không trái nghĩa, nhưng lệch độ chính xác giữa hai bài cùng chủ đề."
+    }
+  ],
+  "diem_manh": "Scenario mười bốn ngày dẫn người học qua đúng ba cái bẫy (dừng sớm, đổi chỉ số, cắt lát) với hệ quả cụ thể, và chart có tham số ngưỡng kèm caption nói rõ giới hạn của chính nó.",
+  "giong_van": "Câu gọn, giọng tự tin, giữ thuật ngữ Anh (peeking, p-value) đúng chỗ; nhưng vài khẳng định tuyệt đối ('duy nhất', 'mọi phương pháp khác', 'gần như chắc chắn') làm sai lệch nội dung."
+}

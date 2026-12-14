@@ -1,0 +1,122 @@
+{
+  "slug": "case-ty-le-trung-cache",
+  "id": 1009,
+  "unit": "L039-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao đặt thời gian sống của đệm quá dài lại rủi ro?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không hề dạy thời gian sống (TTL) hay đánh đổi dữ liệu cũ - tải; chỉ nhắc 'hết hạn' trong hai mục list. Đánh đổi nghiệp vụ mà đáp án và lời giải dựa vào chỉ xuất hiện ở chính lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài (sau list các cách đệm hỏng) giải thích TTL: dài thì trúng cao, tải thấp nhưng dữ liệu cũ lâu hơn; ngắn thì ngược lại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "hoặc rải ngẫu nhiên thời điểm hết hạn quanh mốc đã đặt",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi nói về MỘT khoá nóng hết hạn. Rải ngẫu nhiên thời điểm hết hạn (jitter) chống nhiều khoá cùng hết hạn một lúc; với một khoá nóng duy nhất nó chỉ dời thời điểm sụp chứ không ngăn được. Cách chống cho một khoá nóng là gộp request (một request đi lấy, số còn lại chờ) hoặc làm mới sớm trước khi hết hạn.",
+      "nguon": null,
+      "de_xuat": "Đổi vế sau thành 'hoặc làm mới khoá trước khi nó hết hạn'; giữ jitter cho trường hợp nhiều khoá cùng hết hạn như list ở thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Cache stampede xảy ra khi nào?",
+      "loai": "su-pham",
+      "vi_sao": "Thuật ngữ 'cache stampede' không xuất hiện ở thân bài; hiện tượng chỉ được nêu một dòng trong list, và cách chống 'một request đi lấy còn số còn lại chờ' chỉ có trong lời giải.",
+      "nguon": null,
+      "de_xuat": "Gắn tên 'cache stampede' vào mục list tương ứng ở sections[6] và nói một câu về cách chống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Vẽ tỷ lệ trượt, không vẽ tỷ lệ trúng.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai khối list liền nhau (sections[6] các cách hỏng, sections[7] cách phòng) không có đoạn nối hay heading; người đọc không được bảo list thứ hai là biện pháp cho list thứ nhất.",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph nối (hoặc heading mệnh đề) giữa hai list, nói mỗi biện pháp chặn cách hỏng nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.mem.text",
+      "quote": "tỷ lệ trúng vẫn nằm ở 88% và cơ sở dữ liệu vẫn quá tải vào giờ cao điểm hôm sau",
+      "loai": "ky-thuat",
+      "vi_sao": "Nút 'keys' nói nguyên nhân là thêm tiền tố phiên bản vào khoá. Tiền tố cố định thì khoá mới sẽ được nạp lại và tỷ lệ trúng hồi dần; giữ ở 88% sang hôm sau chỉ xảy ra nếu khoá sinh ra không ổn định, hoặc khoá cũ chiếm chỗ - mà khi đó tăng bộ nhớ lại giúp được. Cơ chế trong kịch bản tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Cho nguyên nhân là một phần khoá chứa giá trị thay đổi mỗi request (như realWorldExample: 'một phần khoá không còn khớp'), để 88% kéo dài là hợp lý.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Không xác định được nếu chưa biết tổng số request",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không bao giờ nêu giả định 'lưu lượng không đổi' khi nói tải tỷ lệ thuận với tỷ lệ trượt, nên phương án này bảo vệ được một phần: nếu lưu lượng đổi cùng lúc thì tỷ số tải không chỉ do tỷ lệ trượt. Bài cũng không nói giới hạn khác (mỗi lần trượt tốn khác nhau tuỳ khoá).",
+      "nguon": null,
+      "de_xuat": "Thêm 'với cùng lưu lượng' vào câu hỏi và nêu giả định này một lần ở khối formula.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Từ 95% xuống 90% nghĩa là tải xuống nguồn tăng gấp đôi.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một phép so 95% - 90% - gấp đôi lặp ở explanation, sections[2], keyTakeaways[1], summary.commonMistake và quiz[1]; các trường sau không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways[1] và summary.commonMistake theo góc khác, ví dụ vùng 99% đắt nhất hoặc cảnh báo theo đường nền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "nhưng nó là một nửa so với một nửa",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm từ khó hiểu, không nói rõ cái gì là một nửa của cái gì.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'nhưng phần trượt đã nhân đôi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "rps*(1 - x/100) tính tay ở x=90..99, không NaN/Infinity; khớp caption."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 3%->12% gấp 4, 3%->15% gấp 5, 1%->3% gấp 3, 5%->10% gấp 2 - đều đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đảo trực giác trúng/trượt bằng con số cụ thể, có kịch bản sự cố và biểu đồ thanh trượt gắn đúng cơ chế.",
+  "giong_van": "Câu ngắn, tự nhiên; ít heading và dùng 'bộ nhớ đệm' mà gần như không kèm từ gốc 'cache'."
+}

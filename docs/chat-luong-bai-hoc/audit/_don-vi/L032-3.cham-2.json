@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "quy-tac-an-toan-cho-ca-nha",
+    "scores": {"T1": 3, "T2": 3, "T3": 4, "T4": 2, "T5": 3, "T6": 3},
+    "total": 76.25,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng, thực tế (buổi cuối tuần, hai tình huống sát Việt Nam), quiz khoá đúng và nhiễu là sai lầm thật; nhưng quiz[1].explanation khái quát quá ('gần như mọi kịch bản... kết thúc ở xin mã hoặc bấm Duyệt' trong khi kịch bản chuyển tiền của chính bài không qua mã), nhánh dadLater thiếu bước bố nhập mã. Phần thân thấy được chỉ có một heading, không paragraph nào, list liền conceptTable, và kịch bản 2 nhắc 'ba điều kiện' chỉ được dạy ở feynman gập phía sau; summary.keyIdea trùng nguyên văn feynman.oneLiner."
+  }
+]

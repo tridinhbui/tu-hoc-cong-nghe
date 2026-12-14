@@ -1,0 +1,119 @@
+{
+  "slug": "ai-cho-cham-soc-khach-hang-phan-loai-va-tra-loi-nhap",
+  "id": 1841,
+  "unit": "L079-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "Năm 2024, công ty thanh toán Klarna công bố trợ lý AI của họ xử lý khoảng hai phần ba số cuộc chat chăm sóc khách hàng ngay trong tháng đầu.",
+      "loai": "thoi-diem",
+      "vi_sao": "Con số đúng với thông cáo 2/2024, nhưng theo hiểu biết của tôi năm 2025 Klarna công khai tuyển lại nhân viên vì chất lượng phục vụ giảm; trình bày như hình mẫu mà không nhắc diễn biến này là lỗi thời ở 2026-11. Trợ lý Klarna còn tự xử lý cả hoàn tiền (bài giao-thuc-goi-cong-cu-tool-calling ghi vậy), khác mô hình \"người duyệt\" bài này dạy.",
+      "nguon": null,
+      "de_xuat": "Tra nguồn diễn biến 2025 rồi thêm một câu: chỉ số khối lượng chưa đủ, cần đo cả chất lượng/tỷ lệ phải sửa — đúng luận điểm của bài.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].caption",
+      "quote": "Câu lệnh phân loại yêu cầu AI trả về đúng dạng này, để đưa thẳng vào bảng tính",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói tới \"câu lệnh phân loại\" nhưng không cho xem câu lệnh ấy trong thân bài (chỉ rải rác thành các phần trong aiLab ở mục gập); trường \"mau_goi_y\": \"TT-03\" cũng không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code text chứa câu lệnh phân loại hoàn chỉnh (danh sách chủ đề, quy tắc khẩn, yêu cầu JSON, mã mẫu), rồi giữ JSON làm đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].hints[1]",
+      "quote": "Cụm cần tìm: 'lần thứ hai' và 'đăng lên mạng'.",
+      "loai": "su-pham",
+      "vi_sao": "Gợi ý thứ hai cho nguyên văn đáp án, và đề bài đã nêu hai dấu hiệu; bài tập thành chép hai câu if. Bài cũng không nói khớp từ khoá giòn thế nào (\"lần 2\", \"hỏi lại\" lọt) — đúng lý do người ta dùng mô hình để phân loại.",
+      "nguon": null,
+      "de_xuat": "Thêm một yêu cầu mẫu như \"Mình hỏi lại lần 2 rồi\" buộc người học nghĩ về biến thể, và explanation nói vì sao quy tắc từ khoá chỉ là lưới an toàn bên cạnh AI.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Công nghệ giải nó thế nào",
+      "loai": "bien-tap",
+      "vi_sao": "Chuỗi heading \"Vấn đề…\", \"Công nghệ giải nó thế nào\", \"Công cụ\", \"Dựng thế nào\" là nhãn khuôn mẫu; thân bài phần lớn là list, ít paragraph nối.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, vd. \"Danh sách đóng làm cho phân loại đếm được\", \"Hai kiểu xếp nhầm không ngang giá\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Tỷ lệ sửa cao dồn vào một chủ đề thường là dấu hiệu AI thiếu nguyên liệu",
+      "loai": "quiz",
+      "vi_sao": "Phép chẩn đoán theo từng chủ đề chỉ có ở keyTakeaways và lời giải quiz; thân bài chỉ định nghĩa edit rate và nói nó \"bắt được\" lỗi bịa chính sách.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[12]: tách edit rate theo chủ đề để biết chỗ nào kho mẫu thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].text",
+      "quote": "Người duyệt và tỷ lệ phải sửa là hai thứ bắt được lỗi này.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tỷ lệ phải sửa chỉ bắt được lỗi khi người duyệt thật sự sửa; nếu người duyệt bấm gửi mà không đọc (tự động hoá thiên vị) thì chỉ số thấp lại trông như tốt. Bài không nêu giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm: \"edit rate thấp bất thường cũng là cảnh báo — kiểm mẫu ngẫu nhiên các bản không bị sửa\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Tắt kênh chat, chỉ nhận email để giảm bớt số yêu cầu",
+      "loai": "quiz",
+      "vi_sao": "Phương án gần với nhiễu vô nghĩa và lời giải câu mở đầu không nhắc tới nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Thuê thêm một nhân viên trả lời theo thứ tự đến như cũ\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[13] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 1 thường / 2 khẩn / 3 thường / 4 thường / 5 thường — trượt như mong đợi."
+    },
+    {
+      "where": "sections[13] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng expectedOutput."
+    },
+    {
+      "where": "sections[5] code",
+      "ket_qua": "khop",
+      "ghi_chu": "JSON hợp lệ (json.loads), nhãn json đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Năm 2024, công ty thanh toán Klarna công bố trợ lý AI của họ xử lý khoảng hai phần ba số cuộc chat chăm sóc khách hàng ngay trong tháng đầu. — Kiểm diễn biến 2025 (Klarna tuyển lại nhân viên CSKH?) để bài không dùng ví dụ đã đổi chiều.",
+    "Nếu công ty đã dùng một phần mềm hỗ trợ khách hàng (helpdesk) như Zendesk, Freshdesk hay Intercom, hãy xem tính năng AI có sẵn trong đó trước. — Xác nhận cả ba vẫn có tính năng AI phân loại/nháp ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lập luận \"hai kiểu xếp nhầm không ngang giá\" được giải thích rõ và đi xuyên suốt callout, quiz, aiLab; flow theo một ca cụ thể cho thấy đúng cơ chế.",
+  "giong_van": "Rõ, câu ngắn, thuật ngữ ticket/macro/edit rate giữ nguyên kèm tiếng Việt; heading khuôn nhãn và nhiều list làm bài đọc như mục lục."
+}

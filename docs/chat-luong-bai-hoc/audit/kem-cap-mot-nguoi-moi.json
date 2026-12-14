@@ -1,0 +1,138 @@
+{
+  "slug": "kem-cap-mot-nguoi-moi",
+  "id": 373,
+  "unit": "L034-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Giao việc nhỏ và rõ trước, rồi tăng dần độ khó",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không giới hạn (\"Cách kèm nào giúp người mới tiến nhanh hơn?\") và đây là thực hành kèm cặp chuẩn; chính bài dạy \"chọn việc vừa sức\" (sections[2].text, explanation, scenario nút bao_quan_ly: \"chọn cho người mới những việc vừa sức\"). Lời giải không hề bác bỏ phương án này, nên người hiểu bài bảo vệ được nó - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật, ví dụ \"Làm mẫu toàn bộ phần khó rồi giao lại phần dễ cho họ làm theo\", hoặc giới hạn câu hỏi và nói trong explanation vì sao giao việc nhỏ chưa đủ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba câu kia đều đáng hỏi và không câu nào ngăn được vấn đề phổ biến nhất.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều đáng hỏi, trong khi câu hỏi \"Nên trao đổi gì với quản lý trước khi nhận kèm một người mới?\" không có giới hạn \"quan trọng nhất/trước tiên\" - theo brief mục 7 đây là nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành \"Điều gì quan trọng nhất cần thống nhất với quản lý...\" hoặc thay ba nhiễu bằng những điều không nên đem ra trao đổi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Bạn có thêm một người có thể chia sẻ khối lượng công việc trong đội của mình",
+      "loai": "quiz",
+      "vi_sao": "Sơ đồ của chính bài nêu khoản trả lại là \"Đổi lại: một người nữa làm được việc bạn đang giữ\" (diagram[3]); trong khi đáp án \"phát hiện những chỗ mình làm theo thói quen\" chỉ xuất hiện ở một dòng list (sections[3].items[3]) và application.secondary, không được thân bài giải thích là một khoản trả lại. Lời giải còn đổi tiêu chí từ \"rõ nhất\" sang \"đến ngay từ tuần đầu\". Người học đọc kỹ sơ đồ sẽ chọn phương án 0 và bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Dạy khoản trả lại cho người kèm trong thân bài (một paragraph ngắn), và sửa câu hỏi thành \"điều gì đến sớm nhất\" cho khớp lời giải, hoặc đổi diagram[3].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Để họ làm phần khó và mình ngồi cạnh, thay vì làm mẫu rồi giao phần dễ",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm được hỏi chỉ có trong một dòng list (sections[3].items[2]); lý do (\"ra quyết định lúc chưa đủ dữ kiện\", \"đắt ở lần đầu, rẻ từ lần thứ ba\") chỉ nằm trong explanation của quiz, thân bài không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list giải thích vì sao ngồi cạnh khi họ làm phần khó lại nhanh hơn về lâu dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Chi phí nằm ở chỗ bị cắt vụn",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài chỉ có một heading; tiêu đề hứa \"năm đầu và những khoản định kỳ\" nhưng thân bài không có đoạn nào về giai đoạn sau ba tháng hay khoản định kỳ - phần đó chỉ có ở diagram và quiz[3]. Mạch: paragraph rồi list bốn hành động, không có bước lập luận ở giữa.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho phần \"sau năm đầu chi phí chuyển dạng\" và cho phần \"để họ làm phần khó\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Kèm một người mới thường được hỏi dưới dạng bạn có sẵn lòng không.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn whyItMatters (\"Người nhận kèm thường được hỏi có sẵn lòng không, hiếm khi được hỏi tuần này bạn đang giữ những gì.\"). keyTakeaways cũng chép lại callout và explanation (\"hình dạng bình thường\", \"trả bằng thời gian cá nhân\").",
+      "nguon": null,
+      "de_xuat": "Viết lại lead hoặc whyItMatters để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.han_che_hoi.choices[0]",
+      "quote": "Đặt khung giờ cố định mỗi ngày để người mới gom câu hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Đường dau → han_che_hoi → khung_gio kết thúc \"good\" mà người học không bao giờ nói với quản lý hay điều chỉnh khối lượng chính - mâu thuẫn với thông điệp trung tâm của bài và với practicePrompt (nhận nhưng chỉ giới hạn khung giờ là nhiễu).",
+      "nguon": null,
+      "de_xuat": "Cho nhánh này dẫn tới một nút trung gian (khung giờ giúp nhưng việc chính vẫn trễ) trước khi tới bao_quan_ly.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "phutMat = ngay * cauHoiMoiNgay * (phutTraLoi + phutLayLaiMach)",
+      "loai": "su-pham",
+      "vi_sao": "Gợi ý thứ hai là nguyên dòng lời giải, và bài tập chỉ là thêm một số hạng vào phép nhân; người học qua được mà không cần hiểu gì về chi phí cắt ngang.",
+      "nguon": null,
+      "de_xuat": "Bỏ gợi ý chép lời giải; cân nhắc yêu cầu thêm một biến (ví dụ khung giờ gom câu hỏi làm giảm số lần lấy lại mạch) để đầu ra phụ thuộc vào hiểu cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[0].label",
+      "quote": "Tháng 1-3: bạn chậm hẳn, người mới chưa đóng góp được",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối không có điều kiện; nhiều đội cho người mới đóng góp thay đổi nhỏ ngay tuần đầu. Không sai về hướng nhưng quá đơn giản hoá.",
+      "nguon": null,
+      "de_xuat": "Viết \"người mới đóng góp còn ít\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in \"Mất mỗi tuần: 5 giờ\" / \"Còn lại cho việc chính: 35 giờ\" - khác expectedOutput, trượt đúng như yêu cầu."
+    },
+    {
+      "where": "sections[5].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng \"Mất mỗi tuần: 12.5 giờ\\nCòn lại cho việc chính: 27.5 giờ\" (5×6×25=750 phút)."
+    },
+    {
+      "where": "sections[6].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính max(nen, dau - giam*(x-1)) ở mọi đầu mút tham số, x=1 và 16: luôn hữu hạn, không âm."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Gọi đúng tên chi phí ẩn của việc kèm (cắt vụn, không ai điều chỉnh khối lượng chính) và cho người học tự tính nó bằng một bài tập có đầu ra.",
+  "giong_van": "Câu tự nhiên, giọng đồng nghiệp nói thật; nhưng chỉ một heading và lead lặp whyItMatters."
+}

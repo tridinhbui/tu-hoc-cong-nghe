@@ -1,0 +1,125 @@
+{
+  "slug": "kiem-dap-an-de-thi-ai-tao-ra",
+  "id": 2026,
+  "unit": "L084-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Một câu có phương án 'Tất cả các đáp án trên'. Điều nào đúng nhất?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections, diagram, flow, callout) không hề nói tới phương án 'Tất cả các đáp án trên' hay vì sao nó cho học sinh đoán được; khái niệm chỉ xuất hiện trong chính câu quiz và lời giải.",
+      "nguon": null,
+      "de_xuat": "Thêm vào đoạn 'Ba kiểu lỗi hay gặp' một câu về phương án 'tất cả/không phương án nào' và cơ chế đoán được, hoặc thay câu quiz bằng câu hỏi về một kiểu lỗi đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Chấp nhận cả hai đáp án và giải thích cho học sinh sau khi kiểm tra xong, để các em không thấy thiệt",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không nói đề đã phát hay chưa. Nếu lỗi được phát hiện sau khi đã kiểm tra (chính bối cảnh phương án này nêu), chấp nhận cả hai đáp án là cách xử lý chuẩn và công bằng - nên nhiễu này cũng đúng. Lời giải còn bác nó bằng lý do không khớp: 'những em chọn nhầm đã mất điểm' trong khi phương án nói chấp nhận cả hai, tức không em nào mất điểm. Ngoài ra lời giải coi 'Xoá câu đó khỏi đề' là kém, trong khi diagram của chính bài viết 'Sửa hoặc bỏ câu lệch, rồi mới in'.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ bối cảnh trong câu hỏi ('Bạn phát hiện khi tự làm đề, trước khi in'), viết lại phương án 0 thành một sai lầm thật trước khi in, và sửa lời giải cho khớp từng phương án; thống nhất với diagram về việc bỏ câu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thứ ba, phương án nhiễu vô lý, làm câu bốn lựa chọn chỉ còn hai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Một phương án nhiễu vô lý làm câu bốn lựa chọn còn ba, không phải hai; chính aiLab ('câu chỉ còn ba lựa chọn') và lời giải quiz[2] ('câu bốn lựa chọn chỉ còn ba') nói ba. Bài tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'chỉ còn ba' hoặc 'mỗi phương án vô lý bớt đi một lựa chọn thật'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Tự làm đề và so với bảng đáp án, vì AI không tự phát hiện được lỗi của mình",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: mô hình đôi khi có tự bắt được lỗi khi được yêu cầu kiểm lại, chỉ là không đáng tin và hay xác nhận cái nó vừa viết. Câu mở đầu đã viết có giới hạn ('thường xác nhận'), câu luyện tập thì không. Cơ chế 'dự đoán chữ nghe hợp lý chứ không thật sự làm bài' cũng chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'vì AI tự kiểm thường xác nhận lại chính nó và không đáng tin', và thêm vào thân bài một câu giải thích vì sao người làm thử độc lập bắt được lỗi còn người đọc đáp án thì bị dẫn đường.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Che bảng đáp án, tự làm cả đề.",
+      "loai": "su-pham",
+      "vi_sao": "Khối list bốn bước lặp lại gần nguyên văn flow năm bước ở sections[5] và diagram, rồi đứng liền khối closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph thêm góc nhìn mới (vd. mất bao lâu, câu nào ưu tiên làm thử khi thiếu thời gian).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba kiểu lỗi hay gặp",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn chứ không phải mệnh đề; cơ chế 'vì sao làm thử bắt được lỗi mà đọc lướt không' chỉ nằm rải trong lời giải quiz, không có trong thân bài. Thân bài chỉ một đoạn văn.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề và một đoạn giải thích hiệu ứng bị đáp án dẫn đường (đọc đáp án trước thì câu mơ hồ trông rõ ràng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì bảng đáp án của AI luôn sai",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý kiểu 'luôn', bị loại ngay; cùng câu có 'Vì nhìn đáp án trước sẽ làm bạn quên mất câu hỏi đã đọc' cũng không phải sai lầm thật - một bài dạy chính luật 'nhiễu là lỗi thật' lại dùng nhiễu vô lý.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì đọc bảng đáp án trước tốn thời gian hơn làm thử'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Tự làm đề trước khi phát mất mười phút và tránh được cảnh đó.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'tự làm đề trước khi in/phát' lặp ở whyItMatters, lead, keyTakeaways[1], summary.action, closing và application mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một chỗ; các trường sau thêm điều mới (vd. khi nào nên nhờ đồng nghiệp làm thử).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].segments[1].text",
+      "quote": "A. Khí ô-xi",
+      "loai": "bien-tap",
+      "vi_sao": "Chương trình KHTN 7 mới dùng tên 'oxygen', 'carbon dioxide', 'nitrogen'; cách viết 'ô-xi', 'các-bô-níc', 'ni-tơ' là phiên âm cũ, giáo viên lớp 7 có thể thấy lệch sách.",
+      "nguon": null,
+      "de_xuat": "Dùng 'oxygen', 'carbon dioxide (CO2)', 'nitrogen' như sách giáo khoa hiện hành.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "vì AI không tự phát hiện được lỗi của mình — mô hình 2026 tự kiểm lại đề (nhất là mô hình có suy luận) bắt lỗi được tới mức nào?",
+    "Khí ô-xi / Khí các-bô-níc — sách KHTN 7 hiện hành dùng tên 'oxygen', 'carbon dioxide' hay phiên âm?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab soát lỗi trên một câu quang hợp có đủ ba kiểu lỗi bài nêu, và scenario dạy đúng bước kiểm tài liệu gốc thay vì đổi theo trí nhớ.",
+  "giong_van": "Câu ngắn, giọng nói với giáo viên tự nhiên, nhưng thân bài mỏng (một heading nhãn, một đoạn) và ý 'tự làm đề trước' lặp ở sáu trường."
+}

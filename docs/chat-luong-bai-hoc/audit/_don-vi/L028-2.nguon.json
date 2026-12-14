@@ -1,0 +1,357 @@
+{
+  "unit": "L028-2",
+  "claims": [
+    {
+      "slug": "tls-chung-chi-va-lop-bao-ve-phia-truoc",
+      "where": "sections[5].code (dòng issuer)",
+      "quote": "issuer=C = US, O = Let's Encrypt, CN = R11",
+      "claim": "Một chứng chỉ Let's Encrypt cấp ngày 2026-08-30 có trung gian R11.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://letsencrypt.org/certificates/",
+          "trich": "Retired: R10-R14, E5-E9 — no longer being used to issue Subscriber certificates"
+        },
+        {
+          "url": "https://letsencrypt.org/certificates/",
+          "trich": "RSA certificates are issued from YR1 or YR2; ECDSA from YE1 or YE2"
+        },
+        {
+          "url": "https://letsencrypt.org/2025/11/24/gen-y-hierarchy/",
+          "trich": "After the tlsClientAuth deprecation is complete... new intermediates for all issuance"
+        },
+        {
+          "url": "https://letsencrypt.org/2025/05/14/ending-tls-client-authentication/",
+          "trich": "February 11, 2026: classic profile no longer contains Client Authentication EKU"
+        }
+      ],
+      "de_xuat": "Đổi dòng mẫu thành 'issuer=C = US, O = Let's Encrypt, CN = YR1' (hoặc YE1 nếu khoá ECDSA). Bước flow sections[7].steps[3] không cần đổi.",
+      "ghi_chu": "R11 đúng cho chứng chỉ cấp 2024–đầu 2026; tới 2026-11 trang chính thức liệt kê R10–R14 là 'Retired', hệ Gen Y (YR1/YR2/YE1/YE2, chuỗi mặc định qua ISRG Root X1) đang cấp. Không tìm được ngày chuyển chính xác cho profile classic, nhưng chứng chỉ mẫu ghi notBefore 2026-08-30 thì gần như chắc không còn từ R11. Người học không làm sai thao tác, chỉ thấy output khác."
+    },
+    {
+      "slug": "tls-chung-chi-va-lop-bao-ve-phia-truoc",
+      "where": "sections[5].code (notBefore/notAfter)",
+      "quote": "notBefore=Aug 30 00:00:00 2026 GMT\nnotAfter=Nov 28 23:59:59 2026 GMT",
+      "claim": "Chứng chỉ Let's Encrypt mặc định có hạn khoảng 90 ngày ở 2026-11.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://letsencrypt.org/2025/12/02/from-90-to-45/",
+          "trich": "Let's Encrypt currently issues 90-day certificates"
+        },
+        {
+          "url": "https://letsencrypt.org/2025/12/02/from-90-to-45/",
+          "trich": "February 10, 2027: classic profile moves to 64-day certificates"
+        },
+        {
+          "url": "https://letsencrypt.org/2025/12/02/from-90-to-45/",
+          "trich": "February 16, 2028: classic profile reaches 45-day certificates"
+        },
+        {
+          "url": "https://letsencrypt.org/2025/12/02/from-90-to-45/",
+          "trich": "May 13, 2026: opt-in tlsserver profile starts issuing 45-day certificates"
+        }
+      ],
+      "de_xuat": "Giữ 90 ngày nhưng thêm một câu: từ 2027-02-10 mặc định còn 64 ngày, 2028-02-16 còn 45 ngày (theo lộ trình SC-081) - càng thêm lý do phải tự động gia hạn. Có thể chỉnh notAfter thành 'Nov 27 23:59:59' để đúng 90 ngày.",
+      "ghi_chu": "Vẫn đúng tới 2026-11 cho profile classic; profile tlsserver (opt-in) đã cấp 45 ngày từ 2026-05-13. Bài sẽ hết hạn từ 2027-02-10. Số học nhỏ: Aug 30 00:00 + 90 ngày = Nov 28 00:00, nên notAfter Nov 28 23:59:59 là ~91 ngày. Không tra được trực tiếp văn bản ballot SC-081 (hết lượt tìm kiếm), mốc lấy từ blog chính thức của Let's Encrypt."
+    },
+    {
+      "slug": "tls-chung-chi-va-lop-bao-ve-phia-truoc",
+      "where": "explanation",
+      "quote": "và sẽ có ổ khoá xanh y hệt ngân hàng",
+      "claim": "Trình duyệt hiển thị ổ khoá xanh cho trang HTTPS.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://blog.mozilla.org/security/2019/10/15/improved-security-and-privacy-indicators-in-firefox-70/",
+          "trich": "The formerly green lock icon will now become gray"
+        },
+        {
+          "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html",
+          "trich": "we will be replacing the lock icon in Chrome's address bar with a new 'tune' icon"
+        },
+        {
+          "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html",
+          "trich": "The new icon is scheduled to launch in Chrome 117"
+        }
+      ],
+      "de_xuat": "Viết lại: 'và trình duyệt hiển thị y hệt ngân hàng - không có cảnh báo nào' (hoặc 'biểu tượng ổ khoá/điều chỉnh y hệt'). Bỏ chữ 'xanh'.",
+      "ghi_chu": "Ổ khoá xanh đã bỏ từ khoảng 2018–2019 (Firefox 70 đổi sang xám; Chrome trung tính hoá). Chrome từ bản 117 (09/2023) không còn ổ khoá mà là biểu tượng 'tune'; Firefox/Safari vẫn có ổ khoá xám. Ý chính của câu (trang lừa đảo trông y hệt) vẫn đúng."
+    },
+    {
+      "slug": "tls-chung-chi-va-lop-bao-ve-phia-truoc",
+      "where": "whyItMatters / openingQuestion / summary.keyIdea",
+      "quote": "Ổ khoá trên thanh địa chỉ là thứ ai cũng thấy và ít người đọc đúng.",
+      "claim": "Ổ khoá luôn hiện trên thanh địa chỉ của trình duyệt phổ biến.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html",
+          "trich": "replacing the lock icon in Chrome's address bar with a new 'tune' icon"
+        },
+        {
+          "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html",
+          "trich": "scheduled to launch in Chrome 117, which releases in early September 2023"
+        }
+      ],
+      "de_xuat": "Thêm một câu: 'Chrome từ 2023 thay ổ khoá bằng biểu tượng điều chỉnh (hai thanh trượt); Firefox, Safari vẫn dùng ổ khoá xám - ý nghĩa như nhau.' Có thể giữ khung 'ổ khoá' làm ẩn dụ.",
+      "ghi_chu": "Trình duyệt phổ biến nhất (Chrome) không còn hiện ổ khoá ở trạng thái an toàn; người học dùng Chrome sẽ không thấy ổ khoá để 'mở chi tiết chứng chỉ' (summary.action) - cần chỉ bấm biểu tượng tune. Áp cho cả scenario gia-han-tu-dong 'trang hiện ổ khoá bình thường'."
+    },
+    {
+      "slug": "tls-chung-chi-va-lop-bao-ve-phia-truoc",
+      "where": "quiz[0].explanation",
+      "quote": "Có loại xác minh cả pháp nhân, nhưng trình duyệt hiện nay gần như không hiển thị khác biệt đó nữa.",
+      "claim": "Chứng chỉ EV/OV tồn tại nhưng trình duyệt không hiển thị khác biệt trên thanh địa chỉ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/ev-to-page-info.md",
+          "trich": "Starting in Version 77, Chrome will move this UI to Page Info"
+        },
+        {
+          "url": "https://blog.mozilla.org/security/2019/10/15/improved-security-and-privacy-indicators-in-firefox-70/",
+          "trich": "we will relocate the EV indicator to the 'Site Information' panel"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Đúng từ 2019 (Chrome 77, Firefox 70) và vẫn đúng ở 2026-11: thông tin pháp nhân chỉ còn trong bảng thông tin trang, không trên thanh địa chỉ. Chữ 'gần như' là chính xác."
+    },
+    {
+      "slug": "tls-chung-chi-va-lop-bao-ve-phia-truoc",
+      "where": "quiz[0].explanation",
+      "quote": "cách xác thực là bạn chứng minh mình đặt được một tệp hoặc một bản ghi DNS",
+      "claim": "Chứng chỉ DV xác thực bằng tệp trên web hoặc bản ghi DNS.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://letsencrypt.org/docs/challenge-types/",
+          "trich": "your ACME client puts a file on your web server at /.well-known/acme-challenge/"
+        },
+        {
+          "url": "https://letsencrypt.org/docs/challenge-types/",
+          "trich": "putting a specific value in a TXT record under that domain name"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Còn TLS-ALPN-01 (RFC 8737) và DNS-PERSIST-01 (LE công bố 2026-02), nhưng hai cách nêu là phổ biến nhất - đủ đúng."
+    },
+    {
+      "slug": "tls-chung-chi-va-lop-bao-ve-phia-truoc",
+      "where": "sections[4].text",
+      "quote": "Chứng chỉ miễn phí cấp trong vài phút cho bất kỳ ai chứng minh được mình kiểm soát tên miền",
+      "claim": "Chứng chỉ DV miễn phí, cấp tự động nhanh.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://letsencrypt.org/docs/challenge-types/",
+          "trich": "HTTP-01 challenge This is the most common challenge type today"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Let's Encrypt cấp miễn phí qua ACME tự động; 'vài phút' là hợp lý."
+    },
+    {
+      "slug": "tls-chung-chi-va-lop-bao-ve-phia-truoc",
+      "where": "sections[5].code",
+      "quote": "$ sudo certbot renew --dry-run     # thử gia hạn tự động trước khi cần thật",
+      "claim": "certbot renew --dry-run là lệnh thử gia hạn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://eff-certbot.readthedocs.io/en/stable/using.html",
+          "trich": "test its validity with the certbot renew --dry-run command"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "tls-chung-chi-va-lop-bao-ve-phia-truoc",
+      "where": "quiz[1].explanation / application.message",
+      "quote": "Tự động gia hạn cộng một cảnh báo trước vài tuần là cách xử lý tiêu chuẩn",
+      "claim": "Cần tự dựng cảnh báo hết hạn chứng chỉ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://letsencrypt.org/blog/",
+          "trich": "Jun 26, 2025: Expiration Notification Service Has Ended"
+        }
+      ],
+      "de_xuat": "Có thể thêm một câu: Let's Encrypt đã ngừng gửi email nhắc hết hạn từ 2025-06-04, nên cảnh báo phải do bạn tự dựng.",
+      "ghi_chu": "Lời khuyên càng đúng vì LE không còn email nhắc. Lưu ý ngưỡng 'báo khi còn dưới 14 ngày' (scenario) vẫn hợp với chứng chỉ 64/45 ngày, nhưng nên nói gia hạn ở khoảng 2/3 vòng đời / dùng ARI (RFC 9773)."
+    },
+    {
+      "slug": "tls-chung-chi-va-lop-bao-ve-phia-truoc",
+      "where": "sections[8].nodes.ha-http.text",
+      "quote": "Trình duyệt còn gắn nhãn \"không bảo mật\" lên toàn trang.",
+      "claim": "Trang HTTP bị trình duyệt gắn nhãn không bảo mật.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://blog.google/security/https-by-defau/",
+          "trich": "we will change the default settings of Chrome to enable 'Always Use Secure Connections'"
+        }
+      ],
+      "de_xuat": "Có thể thêm: từ Chrome 154 (10/2026) trình duyệt còn chặn bằng trang cảnh báo trước khi mở trang HTTP công khai.",
+      "ghi_chu": "Đúng; tới 2026-11 Chrome 154 bật HTTPS mặc định nên hậu quả còn nặng hơn mô tả."
+    },
+    {
+      "slug": "tls-chung-chi-va-lop-bao-ve-phia-truoc",
+      "where": "sections[7].steps[4]",
+      "quote": "Khi cả ba kiểm đều qua, hai bên thoả thuận khoá chung.",
+      "claim": "Trong bắt tay TLS, thoả thuận khoá diễn ra sau khi kiểm chứng chỉ.",
+      "ket_luan": "sai",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc8446.txt",
+          "trich": "Key Exchange: Establish shared keying material... Everything after this phase is encrypted."
+        }
+      ],
+      "de_xuat": "Viết: 'Hai bên đã thoả thuận khoá ngay từ đầu bắt tay; chỉ khi cả ba kiểm qua thì trình duyệt mới gửi dữ liệu thật trên đường truyền đã mã hoá.'",
+      "ghi_chu": "Với TLS 1.3, trao đổi khoá xảy ra trước, chứng chỉ được gửi đã mã hoá rồi mới kiểm. Đây là đơn giản hoá sư phạm; không làm người học thao tác sai."
+    },
+    {
+      "slug": "bac-thang-tien-gui",
+      "where": "sections[5].code",
+      "quote": "$ sudo ufw default deny incoming ... $ sudo ufw allow 80,443/tcp ... $ sudo ufw status numbered",
+      "claim": "Cú pháp ufw default/allow/status numbered.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://manpages.ubuntu.com/manpages/noble/en/man8/ufw.8.html",
+          "trich": "ufw [--dry-run] default allow|deny|reject [incoming|outgoing|routed]"
+        },
+        {
+          "url": "https://manpages.ubuntu.com/manpages/noble/en/man8/ufw.8.html",
+          "trich": "ufw [--dry-run] status [verbose|numbered]"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Lệnh 'ufw allow from 10.0.0.0/24 to any port 5432' đúng dạng đầy đủ. Manpage chỉ minh hoạ nhiều cổng ở dạng 'proto tcp ... port 80,443', dạng ngắn '80,443/tcp' được dùng rộng rãi nhưng không thấy ví dụ trực tiếp trong manpage."
+    },
+    {
+      "slug": "bac-thang-tien-gui",
+      "where": "sections[6].task / hints[0]",
+      "quote": "Gói tin theo luật ĐẦU TIÊN khớp; không luật nào khớp thì chặn.",
+      "claim": "Tường lửa (ufw/iptables) áp luật khớp đầu tiên.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://manpages.ubuntu.com/manpages/noble/en/man8/ufw.8.html",
+          "trich": "The rules are listed in the order they are evaluated... the first match wins"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "bac-thang-tien-gui",
+      "where": "quiz[2] / keyTakeaways[2]",
+      "quote": "Tường lửa vứt gói tin im lặng nên biểu hiện là treo, không phải báo lỗi",
+      "claim": "Luật deny vứt im lặng (treo), reject mới gửi phản hồi.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://manpages.ubuntu.com/manpages/noble/en/man8/ufw.8.html",
+          "trich": "default allow|deny|reject ... See RULE SYNTAX for more on deny and reject"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Đúng với deny/DROP; với ufw reject thì bên gọi nhận lỗi ngay - bài không khẳng định ngược lại."
+    },
+    {
+      "slug": "bac-thang-tien-gui",
+      "where": "sections[3].concepts[0].def / quiz[3]",
+      "quote": "Lọc trước khi tới máy. Bị chặn ở đây thì máy chủ không thấy gì cả",
+      "claim": "Security group đám mây lọc trước khi tới máy, chồng lên tường lửa trên máy.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html",
+          "trich": "The only traffic that reaches the instance is the traffic allowed by the security group rules"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html",
+          "trich": "it controls the inbound and outbound traffic for the instance"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Phương án sai 'chỉ lọc được lưu lượng đi ra' đúng là sai (SG lọc cả hai chiều). Ghi chú ngoài phạm vi nguồn: slug 'bac-thang-tien-gui' (bậc thang tiền gửi) không khớp nội dung bài (tường lửa) - không phải lỗi nội dung nhưng đáng ghi nhận."
+    },
+    {
+      "slug": "dns-tu-ten-mien-toi-dia-chi-ip",
+      "where": "explanation / sections[2].text",
+      "quote": "Việc tra đó đi qua nhiều tầng bộ nhớ đệm: trình duyệt, hệ điều hành, máy chủ phân giải của nhà mạng, rồi mới tới máy chủ tên có thẩm quyền.",
+      "claim": "Phân giải DNS qua nhiều tầng đệm theo TTL.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Kiến thức chuẩn (RFC 1034/1035); không mở RFC 1035 trong phiên này. Nhiều người dùng dùng máy phân giải công cộng thay vì của nhà mạng - không làm sai ý."
+    },
+    {
+      "slug": "dns-tu-ten-mien-toi-dia-chi-ip",
+      "where": "quiz[1].explanation",
+      "quote": "có vài chỗ không dùng CNAME được - điển hình là tên miền gốc",
+      "claim": "Không đặt CNAME ở tên miền gốc (apex).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc1912.txt",
+          "trich": "A CNAME record is not allowed to coexist with any other data."
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Apex luôn có SOA/NS nên không thể có CNAME. Một số nhà cung cấp có ALIAS/CNAME flattening - tính năng riêng, không trái với bài."
+    },
+    {
+      "slug": "dns-tu-ten-mien-toi-dia-chi-ip",
+      "where": "sections[5].code",
+      "quote": "$ dig vi-du.vn +noall +answer\nvi-du.vn.   287   IN   A   203.0.113.10   # 287: số giây còn lại trước khi bản đệm hết hạn",
+      "claim": "dig +short/+trace/+noall +answer; TTL trả về từ máy phân giải là số giây còn lại.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Đúng khi hỏi máy phân giải đệ quy (TTL đếm ngược); hỏi thẳng máy chủ có thẩm quyền thì thấy TTL gốc. Kiểm tại máy: vi-du.vn hiện không có bản ghi A/NS (chưa được uỷ quyền), nên ví dụ chạy thật sẽ không ra output như mẫu; IP 203.0.113.x/198.51.100.x là dải tài liệu."
+    },
+    {
+      "slug": "dns-tu-ten-mien-toi-dia-chi-ip",
+      "where": "sections[5].code / sections[7].steps[1]",
+      "quote": "$ cat /etc/resolv.conf                      # máy này hỏi ai",
+      "claim": "/etc/resolv.conf cho biết máy hỏi máy phân giải nào.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể thêm chú thích: trên Ubuntu dùng systemd-resolved, tệp này thường chỉ ghi 127.0.0.53 (bộ đệm cục bộ); xem máy phân giải thật bằng 'resolvectl status'.",
+      "ghi_chu": "Chưa mở nguồn chính thức trong phiên này (hết lượt tìm kiếm); kiến thức chuẩn."
+    },
+    {
+      "slug": "dns-tu-ten-mien-toi-dia-chi-ip",
+      "where": "sections[10].explanation",
+      "quote": "một số nơi không tuân thủ TTL",
+      "claim": "Một số bộ đệm không tuân thủ TTL.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Thông lệ vận hành đã biết; không có nguồn mở trong phiên."
+    }
+  ]
+}

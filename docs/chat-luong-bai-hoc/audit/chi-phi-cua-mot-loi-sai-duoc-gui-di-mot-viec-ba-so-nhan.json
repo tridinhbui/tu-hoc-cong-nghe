@@ -1,0 +1,122 @@
+{
+  "slug": "chi-phi-cua-mot-loi-sai-duoc-gui-di-mot-viec-ba-so-nhan",
+  "id": 2688,
+  "unit": "L150-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].steps[1].detail",
+      "quote": "khoảng mấy cái có lỗi mà bạn không bắt được",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn logic: lỗi bạn không bắt được thì bạn không đếm được. Tỷ lệ lỗi lọt chỉ ước lượng được qua lỗi bị phát hiện về sau (khách phản hồi, người khác chỉ ra) hoặc bằng cách kiểm kỹ lại một mẫu kết quả cũ.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Lấy 20 kết quả đã gửi, kiểm kỹ lại với nguồn: có mấy cái mang lỗi mà lúc gửi bạn không thấy.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "Bạn có thể chỉ duyệt các thư có ngày giờ, vì lỗi nằm ở đó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bối cảnh là thư nhắc lịch hẹn, nên mọi thư đều có ngày giờ - gợi ý 'chỉ duyệt các thư có ngày giờ' thực chất là duyệt toàn bộ, đúng phương án câu trước vừa kết luận là không đáng. Đây lại là câu trả lời mẫu 'tốt'. Ngoài ra phép so đặt công duyệt 7,2 triệu cạnh toàn bộ thiệt hại 1,8 triệu, trong khi thứ nên so là phần thiệt hại tránh được.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'chỉ đối chiếu dòng ngày giờ của mỗi thư với lịch, mất vài giây một thư' và so công kiểm với phần thiệt hại tránh được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "(sai chỉ cần sửa lại, không mất gì)",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài tự định nghĩa thiệt hại gồm cả 'tốn bao nhiêu tiền hoặc giờ để sửa, xin lỗi, làm lại' (flow bước 3), nên 'sửa lại' không phải 'không mất gì'. Tình huống bad2 cũng cho thấy email nội bộ sai vẫn có thiệt hại lặp lại.",
+      "nguon": null,
+      "de_xuat": "Đổi thành '(lỗi bị chính bạn thấy và sửa trước khi ai dùng tới)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "con số giảm xuống còn một phần nhỏ, rẻ hơn công duyệt",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu mơ hồ và không chứng minh được điều nó muốn nói: phần thiệt hại còn lại rẻ hơn công duyệt không cho biết có đáng duyệt không. Với chính đơn giá duyệt 60 nghìn/thư bài dùng ở aiLab, duyệt 200 thư tốn 12 triệu để tránh khoảng 3,6 triệu thiệt hại.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ công duyệt và phần tránh được, ví dụ 'duyệt có chọn lọc tốn 1 triệu để tránh khoảng 3,6 triệu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Đổi tên công cụ AI sang một công cụ khác tên mới hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa; cùng câu còn 'Giảm thiệt hại mỗi lỗi bằng cách bớt nói chuyện với khách' - cũng không phải sai lầm thật, trong khi bài có sẵn một cách thật để làm nhiễu (giảm thiệt hại mỗi lỗi bằng gửi nháp/chia nhỏ việc).",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'Gửi bản nháp ghi rõ dự thảo để giảm thiệt hại mỗi lỗi' hoặc 'Chuyển sang công cụ AI mạnh hơn, không thêm bước kiểm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Số lần × tỷ lệ lỗi lọt × thiệt hại mỗi lỗi: ba số nhân cho biết việc nào đáng kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "Công thức xuất hiện gần nguyên văn ở closing, summary.formula, summary.keyIdea, keyTakeaways[0], oneLiner feynman và diagram - closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho closing nói giới hạn: tích là trung bình, nên với việc hiếm mà một lỗi đủ làm mất hợp đồng, hãy xem cả thiệt hại một lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Nếu hai việc có tích gần nhau, ưu tiên việc có thiệt hại một lỗi lớn hơn, vì nó khó rút lại.",
+      "loai": "su-pham",
+      "vi_sao": "Giới hạn quan trọng nhất của mô hình kỳ vọng (một lỗi hiếm mà lớn có thể vượt mọi tích trung bình) chỉ được nêu một câu cuối callout, không giải thích vì sao.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: tích là con số trung bình nhiều tháng; một lỗi 50 triệu xảy ra một lần vẫn có thể vượt sức chịu của nhóm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "3,9 triệu đồng (= 4 triệu − 0,1, nhầm đơn vị của 10%)",
+      "loai": "quiz",
+      "vi_sao": "Phép tính đúng (4 − 0,1 = 3,9) nhưng không phải nhầm lẫn người học thật mắc; nhầm thật hơn là trừ 10% của tỷ lệ (5% − 10%) hoặc lấy 4 triệu × 0,9.",
+      "nguon": null,
+      "de_xuat": "Thay bằng '2 triệu đồng (= 4 triệu ÷ 2, nghĩ người duyệt chặn một nửa)' hoặc '0,36 triệu đồng (= 4 triệu × 90% × 10%, nhân cả hai tỷ lệ)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính expr bằng python: x=5, uses=200, damage=400 → 4 triệu, có duyệt → 0,4; x=0 → 0; cực đại 1000 - không NaN/Infinity."
+    },
+    {
+      "where": "quiz[0..4], practicePrompt, sections[8].responses, sections[10].nodes.s1",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại mọi phép trong phương án: 4/40/80/410; 3,6/0,4/3,9; 1 và 20 triệu; 10/100/52,1/1; 6 thư, 1,8 triệu, 7,2 triệu, 28,8 triệu; 0,2 và 9 triệu - tất cả đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mọi phương án nhiễu số đều mang phép tính sinh ra nó và đúng số học; biểu đồ có thanh trượt cho thấy trực tiếp tích ba số và tác dụng của người duyệt.",
+  "giong_van": "Rõ, câu ngắn, có ví dụ tiền cụ thể; công thức lặp ở năm trường và một số câu (aiLab, realWorldExample) lập luận lỏng."
+}

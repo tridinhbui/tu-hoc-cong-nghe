@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "ai-tao-sinh-lam-duoc-gi-o-van-phong",
+    "scores": {"T1": 3, "T2": 3, "T3": 4, "T4": 3, "T5": 3, "T6": 3},
+    "total": 80,
+    "critical": false,
+    "ly_do_chinh": "Đúng và có cơ chế (dự đoán token -> vì sao trôi và vì sao bịa, flow có detail), ví dụ văn phòng cụ thể với aiLab/scenario tốt; nhưng khẳng định 'AI không cộng như máy tính' không báo trước rằng ChatGPT có công cụ phân tích dữ liệu chạy mã, quiz[0].explanation nói 'xác suất cao nhất' (bỏ qua lấy mẫu), chỉ ba heading rồi chuỗi khối thực hành không mạch, và câu 'Dán vào ô chat là gửi dữ liệu ra...' lặp gần nguyên văn ở callout, quiz[4] và keyTakeaways."
+  }
+]

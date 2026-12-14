@@ -1,0 +1,196 @@
+{
+ "slug": "slo-cam-ket-do-tin-cay",
+ "id": 1017,
+ "unit": "L040-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 1,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 2
+ },
+ "total": 48.75,
+ "critical": true,
+ "findings": [
+  {
+   "where": "practicePrompt.options[1]",
+   "quote": "Khoảng 5,4 giờ (= toàn bộ ngân sách, quên trừ phần đã hỏng)",
+   "loai": "dap-an",
+   "vi_sao": "Toàn bộ ngân sách của 99,5% trong 30 ngày là 0,5% × 720 giờ = 3,6 giờ (chính lời giải nói vậy), không phải 5,4 giờ. Phép tính ghi trong ngoặc không ra con số bên cạnh.",
+   "nguon": null,
+   "de_xuat": "Đổi thành \"Khoảng 3,6 giờ (= toàn bộ ngân sách, quên trừ phần đã hỏng)\".",
+   "muc_do": "Critical",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[2]",
+   "quote": "Đã âm khoảng 1,5 giờ (= nhầm ngân sách của 99,9%)",
+   "loai": "dap-an",
+   "vi_sao": "Ngân sách 99,9% là 0,1% × 720 = 0,72 giờ; 0,72 − 2 = −1,28 giờ, làm tròn là âm khoảng 1,3 giờ, không phải 1,5.",
+   "nguon": null,
+   "de_xuat": "Đổi thành \"Đã âm khoảng 1,3 giờ (= nhầm ngân sách của 99,9%)\".",
+   "muc_do": "Critical",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[3]",
+   "quote": "Khoảng 28 giờ (= nhầm 0,5% thành 5%)",
+   "loai": "dap-an",
+   "vi_sao": "5% × 720 giờ = 36 giờ; trừ 2 giờ đã hỏng còn 34 giờ. Con số 28 không ra từ phép nhầm được ghi.",
+   "nguon": null,
+   "de_xuat": "Đổi thành \"Khoảng 34 giờ (= nhầm 0,5% thành 5%)\".",
+   "muc_do": "Critical",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].text",
+   "quote": "nó biến mọi sự cố bình thường thành một vi phạm hợp đồng",
+   "loai": "ky-thuat",
+   "vi_sao": "SLO là mục tiêu nội bộ; hợp đồng có tiền phạt là SLA. Trượt SLO không phải vi phạm hợp đồng. Bài lặp sự nhập nhằng này ở scenario node \"cam-ket-moi\" (\"Mọi sự cố bình thường thành một vi phạm hợp đồng\") và ở việc coi SLO là con số \"công bố\" trên trang trạng thái, trái với bài sli-slo-va-sla dạy rõ ba khái niệm khác nhau và SLO phải chặt hơn SLA.",
+   "nguon": null,
+   "de_xuat": "Thay \"vi phạm hợp đồng\" bằng \"trượt mục tiêu\" (hoặc nói rõ khi SLA bằng SLO), và nói SLO là mục tiêu nội bộ, phần công bố cho khách là SLA.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[1]",
+   "quote": "Hệ thống đã đạt đúng mức tin cậy mà cam kết yêu cầu nên không cần đổi",
+   "loai": "quiz",
+   "vi_sao": "Theo thực hành SRE (Google SRE book, chương Embracing Risk), ngân sách lỗi sinh ra để được tiêu cho tốc độ phát hành; tiêu đúng hết ngân sách mỗi kỳ mà vẫn không vượt nghĩa là hệ thống đạt đúng SLO. Người hiểu bài bảo vệ được phương án nhiễu này. Bài sinh ra mâu thuẫn vì coi \"còn dư\" là lành mạnh (sections[5].left) - trái với ngan-sach-loi nói ngân sách không tiêu hết là dấu hiệu mục tiêu đặt quá thấp.",
+   "nguon": null,
+   "de_xuat": "Đổi câu hỏi sang \"tiêu VƯỢT ngân sách 5 kỳ liền\" và sửa sections[5].left cho khớp ngan-sach-loi.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[1]",
+   "quote": "chỉ là phần hỏng dồn vào ít lần nên nhìn không rõ",
+   "loai": "ky-thuat",
+   "vi_sao": "Trên cùng một kỳ, uptime và ngân sách lỗi đã tiêu là hai cách viết của cùng một số phút hỏng (uptime = 1 − phút hỏng / phút kỳ), nên số lần sự cố không làm uptime \"nhìn không rõ\". Lời giải (\"Uptime tháng là một con số trung bình, còn ngân sách lỗi là một con số tích luỹ\") dạy một lý do sai cho việc hai con số lệch nhau; lý do thật là con số uptime trông cao về tuyệt đối nhưng vẫn dưới SLO.",
+   "nguon": null,
+   "de_xuat": "Viết lại đáp án và lời giải: ngân sách âm nghĩa là uptime đã dưới SLO, dù con số như 99,9% nghe cao; ví dụ SLO 99,95% với 40 phút hỏng.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4]",
+   "quote": "Một đợt gia cố hạ tầng một lần khác một cam kết SLO ở điểm nào?",
+   "loai": "quiz",
+   "vi_sao": "Thân bài không dạy gì về \"đợt gia cố hạ tầng một lần\"; ý này chỉ có ở keyTakeaways[3]. Câu hỏi và lời giải (\"khoản chi một lần và một nghĩa vụ định kỳ\") là dấu vết của bài tài chính gốc, ghép sang SLO không tự nhiên; phương án \"Đợt gia cố tiêu ngân sách lỗi, còn cam kết thì tạo thêm ngân sách lỗi\" không phải sai lầm người học thật mắc.",
+   "nguon": null,
+   "de_xuat": "Thay bằng câu áp dụng về nhịp tiêu (ví dụ tiêu 50% khi qua 20% kỳ thì làm gì), là thứ thân bài có dạy.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[0].text",
+   "quote": "nhưng một SLO ổn định trên giấy không có nghĩa là nó đang được đỡ bằng dung lượng thật",
+   "loai": "bien-tap",
+   "vi_sao": "\"Dung lượng\" trong vận hành nghĩa là capacity (máy, tài nguyên), trong khi bài dùng nó cho phần dư ngân sách lỗi - cùng với subtitle \"chất lượng dung lượng dự phòng\", \"Đây là toàn bộ số tiền bạn có trong kỳ\", \"đi vay\", emoji 💰 là dấu vết bài tài chính. Nó còn mâu thuẫn với câu mở đầu, nơi \"Số lượng máy chủ\" là đáp án sai.",
+   "nguon": null,
+   "de_xuat": "Thay \"dung lượng\" bằng \"phần dư ngân sách lỗi\" (headroom), sửa subtitle, bỏ ẩn dụ tiền.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].variables[1].name",
+   "quote": "Tỷ lệ tiêu = Thời gian hỏng đã dùng / Ngân sách lỗi",
+   "loai": "bien-tap",
+   "vi_sao": "Ký hiệu \"Burn\" cho phần ngân sách đã tiêu dễ nhầm với burn rate trong SRE, vốn là nhịp tiêu (bài gọi là \"Rate\"). Người học đọc tài liệu SRE sẽ gặp burn rate 2 = tiêu gấp đôi mức đều, không phải 200% ngân sách.",
+   "nguon": null,
+   "de_xuat": "Đổi ký hiệu thành \"Consumed\" và ghi \"burn rate\" cạnh \"Nhịp tiêu\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1]",
+   "quote": "Ngân sách lỗi quyết định tính bền vững của một cam kết",
+   "loai": "su-pham",
+   "vi_sao": "Bài không định nghĩa SLO hay SLI ở bất kỳ đâu, vào thẳng ngân sách lỗi; tiền đề chưa dạy trong bài.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu trong lead: SLO là mục tiêu tỷ lệ thành công đo bằng SLI trong một cửa sổ thời gian.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].title",
+   "quote": "Mỗi số chín thêm vào làm ngân sách lỗi co lại mười lần",
+   "loai": "su-pham",
+   "vi_sao": "Trục x chạy 99,0 → 99,9 theo bước 0,1 nên biểu đồ cho thấy một đường giảm tuyến tính, không cho thấy \"mỗi số chín co mười lần\" (chỉ có một số chín được thêm trong khoảng này).",
+   "nguon": null,
+   "de_xuat": "Dùng các điểm 99, 99,9, 99,99 hoặc đổi tiêu đề cho khớp trục.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].task",
+   "quote": "Sửa dòng tính ngân sách trong mã khởi đầu",
+   "loai": "su-pham",
+   "vi_sao": "Đề bài nói thẳng dòng cần sửa và công thức đúng ((100 − SLO)%), nên bài tập chỉ còn là đổi một token; gần như trùng bài tập của ngan-sach-loi (cũng tính ngược 99,9 thay 0,1).",
+   "nguon": null,
+   "de_xuat": "Để người học tự tìm lỗi qua đầu ra (43.156 phút là vô lý) hoặc yêu cầu thêm phần tính ngày dự kiến cạn ngân sách.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[3]",
+   "quote": "Khoảng 70%",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng là phương án trần duy nhất ngắn hẳn ba phương án kia (luật 6); practicePrompt.options[0] \"Khoảng 1,6 giờ\" cùng hình dạng.",
+   "nguon": null,
+   "de_xuat": "Thêm phép tính vào đáp án, ví dụ \"Khoảng 70% (= 30 ÷ 43,2)\".",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[9] exercise.starter",
+   "ket_qua": "lech",
+   "ghi_chu": "Chạy được, in ngân sách 43156.8 phút, nhịp 0.0 - trượt như mong đợi."
+  },
+  {
+   "where": "sections[9] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "In đúng expectedOutput: 43.2 phút, 69%, 13.2 phút, nhịp 2.1."
+  },
+  {
+   "where": "practicePrompt.options",
+   "ket_qua": "lech",
+   "ghi_chu": "Tính lại: 3,6 giờ ngân sách, còn 1,6 (đúng); các phương án nhiễu phải là 3,6 / −1,28 / 34 thay vì 5,4 / −1,5 / 28."
+  },
+  {
+   "where": "quiz[2].options",
+   "ket_qua": "khop",
+   "ghi_chu": "30/43,2 = 69,4%; 30/430 = 7,0%; 30/43200 = 0,069% - đều khớp."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "sli-slo-va-sla",
+   "noi_dung": "Bài kia dạy SLO là mục tiêu nội bộ, SLA mới là hợp đồng có tiền phạt; bài này gọi trượt SLO là \"vi phạm hợp đồng\"."
+  },
+  {
+   "slug": "ngan-sach-loi",
+   "noi_dung": "Bài kia nói ngân sách không tiêu hết là lãng phí, mục tiêu đặt quá thấp; bài này coi ngân sách còn dư là dấu hiệu cam kết lành mạnh và tiêu sạch mỗi kỳ là \"đỡ bằng may mắn\"."
+  }
+ ],
+ "diem_manh": "Công thức ngân sách lỗi, tỷ lệ tiêu và nhịp tiêu được nối thành một chuỗi tính có bài tập chạy được và biểu đồ kéo tham số.",
+ "giong_van": "Đọc trôi nhưng còn nhiều dấu vết ẩn dụ tài chính (dung lượng dự phòng, số tiền, đi vay) làm thuật ngữ SRE mờ đi."
+}

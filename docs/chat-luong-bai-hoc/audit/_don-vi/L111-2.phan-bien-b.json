@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tai-lieu-nao-khong-bao-gio-nen-tai-len",
+    "where": "sections[1].rows[2][2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật khi đọc cả bài: khung ba ngăn (feynman rows[2], flow steps[2].detail, keyTakeaways[2], realWorldExample 'không đụng tới 3 tệp cuối' gồm hợp đồng) xếp hợp đồng khách hàng vào ngăn 'tuyệt đối không', còn aiLab (chính sách mẫu 'tài liệu hợp đồng cần hỏi pháp chế', segment 'Hợp đồng khách hàng cần hỏi bộ phận pháp chế trước khi dùng' không bị đánh dấu lỗi), scenario s2 ('dữ liệu cá nhân và hợp đồng thì cần hỏi'), bad_contract ('lẽ ra phải hỏi trước'), good ('gửi câu hỏi về hợp đồng cho pháp chế') và quiz[3] xử lý nó như ngăn 'hỏi trước'. Thử bác bỏ: có thể nói aiLab/scenario là chính sách cụ thể của một công ty ghi đè khung mặc định, nhưng bài không hề nói khung là mặc định có thể bị ghi đè, và scenario s2 còn tự mâu thuẫn với bad_all ('chính sách vẫn cấm dữ liệu cá nhân'). Tuy vậy mức High là thổi phồng: không chỗ nào dạy tải thẳng hợp đồng lên, và quiz[3] không chấm sai người học - người theo ngăn 'tuyệt đối không' vẫn chọn đúng 'Không, hỏi pháp chế...' vì đó là phương án 'Không' duy nhất (phương án 'Không cần hỏi' thực chất là tải). Thiệt hại là mơ hồ khái niệm về ranh giới hai ngăn, không phải điểm số sai hay hành vi nguy hiểm.",
+    "bang_chung": "lib/lessons-data/tai-lieu-nao-khong-bao-gio-nen-tai-len.json: sections[1].rows[2] = ['Tuyệt đối không', ..., 'Bảng lương, hồ sơ cá nhân, hợp đồng khách hàng']; sections[4].steps[2].detail '...dữ liệu cá nhân, tài chính, hợp đồng thì không tải'; keyTakeaways[2] '...hợp đồng khách hàng không đi vào công cụ chưa được duyệt'; sections[5].task 'tài liệu hợp đồng cần hỏi pháp chế'; sections[8].nodes.s2.text 'dữ liệu cá nhân và hợp đồng thì cần hỏi'; sections[8].nodes.bad_all.text 'chính sách vẫn cấm dữ liệu cá nhân'; quiz[3].options[2] (correct) 'Không, hỏi pháp chế hoặc công nghệ thông tin trước'."
+  }
+]

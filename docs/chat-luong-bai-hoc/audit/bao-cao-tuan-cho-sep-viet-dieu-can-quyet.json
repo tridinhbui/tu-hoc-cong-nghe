@@ -1,0 +1,122 @@
+{
+  "slug": "bao-cao-tuan-cho-sep-viet-dieu-can-quyet",
+  "id": 2057,
+  "unit": "L087-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 2
+  },
+  "total": 46.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[6].segments[3].text",
+      "quote": "Ba việc bị chặn đều do chờ phản hồi từ bên ngoài.",
+      "loai": "dap-an",
+      "vi_sao": "Khoá đáp án của khối thực hành chính sai. Ghi chú thật trong task chỉ có 'bị chặn 3' và 'khách chưa trả lời về gia hạn' — không nói nguyên nhân của ba việc bị chặn, nên câu 'đều do chờ phản hồi từ bên ngoài' là khẳng định AI tự thêm, đúng loại bài đang dạy phải gạch. Đoạn này không có trường error, nên người học bấm nó sẽ thấy nhãn 'Đoạn này đúng' (spotFalse). Cùng cảnh với segments[5] 'Tuần tới nhóm tập trung vào hạng mục B và C.' — ghi chú cũng không có. SpotErrorLab chỉ cho falseFlags <= 1, nên người học gạch cả hai câu không căn cứ (đúng như closing yêu cầu) bị chấm trượt.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm error cho segments[3] (và segments[5]), hoặc bổ sung vào task các dữ kiện làm hai câu đó có căn cứ (vd. 'ba việc bị chặn đều chờ bên ngoài; tuần tới làm B và C').",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Câu đầu có bốn thứ sếp cần: xin gì, hạn nào, không làm thì sao.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí. Trong nguồn phương án đúng đứng đầu; sau balanceLessonQuizzes nó ở index 2, nên trên trang 'Câu đầu' trỏ sang 'Nhóm đang thiếu người; mong anh quan tâm...' — đúng phương án sai. Cùng lời giải còn dùng 'câu cuối là kể lể'. Ngoài ra nói 'bốn thứ' nhưng chỉ kể ba.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Câu xin duyệt 1 người thời vụ có ba thứ sếp cần: xin gì, hạn nào, không làm thì sao'; thay 'câu cuối' bằng 'câu kể nhóm khá bận'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_late.text",
+      "quote": "Sếp đọc báo cáo sáng thứ Hai và duyệt ngay, nhưng người thời vụ cần một ngày để vào việc, nên đợt hàng ngày 15 vẫn dịch sang chiều thứ Năm.",
+      "loai": "su-pham",
+      "vi_sao": "Kịch bản tự mâu thuẫn với tiền đề của chính nó: hạn được nêu là 'duyệt trước thứ Tư', và duyệt sáng thứ Hai là trước thứ Tư; người thời vụ cần một ngày thì vào việc thứ Ba, vẫn sớm hơn hạn. Nhánh 'xấu' vì thế không suy ra được từ dữ kiện, người học không rút được bài học về thời điểm gửi.",
+      "nguon": null,
+      "de_xuat": "Đổi tiền đề (vd. người thời vụ cần hai ngày làm thủ tục, hoặc hạn là 'trong thứ Hai') để nhánh xấu theo được từ dữ kiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Số việc theo trạng thái qua các tuần",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ chỉ vẽ hai đường tuyến tính 'Đã xong' = rate·x và 'Còn lại' = total − rate·x, trong khi bài dạy số việc theo ba trạng thái (xong, đang làm, bị chặn) và xu hướng 'bị chặn tăng hay giảm'. Nó không cho thấy điều bài dạy; kéo thanh trượt chỉ đổi độ dốc của một đường thẳng.",
+      "nguon": null,
+      "de_xuat": "Đổi series thành đúng chỉ số bài dạy (vd. số việc bị chặn theo tuần với thanh trượt tốc độ gỡ chặn), hoặc thay bằng flow nếu không có đại lượng thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Trong một email riêng gửi vào cuối ngày thứ Sáu cho đỡ làm phiền",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải nói 'Gửi riêng vào thứ Sáu là quá muộn cho hạn thứ Tư', nhưng scenario của chính bài coi gửi chiều thứ Sáu là lựa chọn đúng cho cùng hạn thứ Tư. Lý do thứ hai (tách khỏi báo cáo) vẫn đứng được, lý do thứ nhất thì không.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế 'quá muộn cho hạn thứ Tư', giữ lý do tách khỏi bức tranh chung, hoặc đổi phương án thành 'thứ Sáu tuần sau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Luôn để một con số cố định theo trạng thái ở mỗi báo cáo, lấy từ bảng công việc",
+      "loai": "bien-tap",
+      "vi_sao": "'Một con số cố định' đọc như một giá trị không đổi; ý đúng (như lời giải viết) là 'một bộ số cố định' — cùng các chỉ số mỗi tuần.",
+      "nguon": null,
+      "de_xuat": "Viết 'Luôn có cùng một bộ số theo trạng thái ở mỗi báo cáo, lấy từ bảng công việc'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Sếp cần biết ba thứ: có chuyện gì cần tôi quyết, tình hình có đáng lo không, và tuần sau có gì thay đổi.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài khẳng định 'sếp đọc hai dòng đầu' rồi suy ra thứ tự, nhưng không giải thích vì sao người đọc bận dừng sớm hay vì sao xu hướng có ích hơn danh sách (lý do ấy chỉ nằm trong lời giải quiz[3]). Thân bài có một heading, intuition nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph bằng đoạn in đậm về chi phí đọc của sếp và vì sao một bộ số so với tuần trước cho thấy xu hướng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[0]",
+      "quote": "Bước 1 - Từ bảng công việc, đếm việc xong, đang làm, bị chặn.",
+      "loai": "bien-tap",
+      "vi_sao": "List cuối nhắc lại quy trình đã có ở diagram, scenario và application; ý 'số lấy từ bảng, câu AI thêm thì xoá' lặp ở callout, keyTakeaways[3–4], closing[0] và application.secondary.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph về sai lầm thường gặp (in đậm dòng giữa, gửi hai thư) mà thân bài chưa nói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính min(total, rate*x) và max(0, total-rate*x) bằng python ở bốn góc thanh trượt (rate 2/8, total 20/60), x=1..8: không NaN/âm, đường 'Còn lại' chạm 0 khi rate=8."
+    },
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có khối code/exercise; JSON hợp lệ qua python3 -m json.tool."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý chính (đặt điều cần quyết lên dòng đầu, kèm hạn và hậu quả) cụ thể, và realWorldExample cho một dòng mở đầu mẫu dùng được ngay.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp, ví dụ tờ giấy trên tủ lạnh dễ nhớ; nhưng mạch bài là chuỗi khối liệt kê với một heading duy nhất."
+}

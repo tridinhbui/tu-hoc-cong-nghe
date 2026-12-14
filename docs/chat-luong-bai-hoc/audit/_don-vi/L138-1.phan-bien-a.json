@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "loi-cua-ban-hay-loi-cua-he-thong-khac",
+    "where": "sections[9].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng một phần. Có thật: bài lấy đúng câu hỏi 'ai sửa' làm trục, và openingQuestion (403), explanation, comparison.right, keyTakeaways[2] cùng quiz câu 3 đều xếp 'không có quyền' vào phía hệ thống, việc của người học là nhờ người quản lý cấp quyền. Thế mà explanation của exercise lại xếp thẳng 'thiếu quyền' và 429 vào nhóm 4xx = 'loi cua ban', còn expectedOutput bắt người học in '429 | Too Many Requests | loi cua ban' thì mới được chấm đạt. Hàm lời giải chính là cách chỉ đọc chữ số đầu mà bài ma-trang-thai-phan-hoi gọi là sai (ở đó 403 thì 'xin quyền', 408/429 thì 'chờ rồi thử lại'), nên hai bài vênh nhau (vi phạm quy tắc 5). Chỗ bị thổi phồng: 403 không có trong dữ liệu của exercise, nên lời buộc 'gồm cả 403' chỉ đúng qua phần explanation, không qua đầu ra được chấm. Nhãn 4xx = lỗi phía client cũng đúng với quy ước HTTP (RFC 9110 'Client Error'), phần task có chú thích '(yêu cầu gửi đi có vấn đề)', và explanation có ghi đây là 'quy ước chứ không phải luật tuyệt đối'. Nhưng lời cảnh báo đó chỉ nói về trường hợp 404 do cấu hình sai, không nói gì tới 403/429. Chấm điểm vẫn đúng và nhất quán (lời giải khớp expectedOutput, bản khởi đầu thì trượt), nên đây là chuyện người học mang về một khái niệm lệch, không phải câu bị gắn đáp án sai. Vì vậy chọn Medium chứ không phải High.",
+    "bang_chung": "Đã chạy node sol.js: đầu ra khớp expectedOutput (chỉ khác dấu xuống dòng cuối), trong đó có dòng '429 | Too Many Requests | loi cua ban'. Bản khởi đầu cho '500 ... loi cua ban' và '0 | Timeout | loi cua ben kia', tức trượt đúng như thiết kế. explanation của exercise: '4xx ... (sai dữ liệu, thiếu quyền, gửi quá nhiều lần như 429)'. explanation của bài: 'Người cần hành động là người có quyền cấp truy cập'. Exercise trong ma-trang-thai-phan-hoi: 'Đọc theo chữ số đầu chưa đủ ... 403 ... trả về \"xin quyền\"'. Nguồn chuẩn: RFC 9110 §15.5, https://www.rfc-editor.org/rfc/rfc9110#section-15.5 ('Client Error 4xx')."
+  }
+]

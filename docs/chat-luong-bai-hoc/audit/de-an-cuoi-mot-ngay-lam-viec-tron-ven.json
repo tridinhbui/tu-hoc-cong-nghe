@@ -1,0 +1,107 @@
+{
+  "slug": "de-an-cuoi-mot-ngay-lam-viec-tron-ven",
+  "id": 2119,
+  "unit": "L093-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Bản dịch thì dịch ngược để kiểm nghĩa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài 8 của chặng (khach-nuoc-ngoai-nhan-tin-bang-ngon-ngu-la) dạy điều kiện then chốt: dịch ngược trong một cuộc trò chuyện mới, vì AI còn thấy bản gốc sẽ dịch ngược theo ý gốc và che mất lỗi. Bài capstone (cả flow lẫn quiz[2]) bỏ điều kiện này, nên người học làm theo bài này có thể dịch ngược ngay trong cùng cuộc và tin vào một phép kiểm không kiểm gì.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Bản dịch thì dịch ngược trong một cuộc trò chuyện mới để kiểm nghĩa, nhất là giờ, ngày, số.\" và thêm vế đó vào quiz[2].explanation.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "AI kiểm chính nó vẫn dùng cùng kiến thức nên không phát hiện được lỗi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá rộng: tự rà soát có thể bắt được một số lỗi logic (hai điểm trùng giờ, tổng thời gian vượt ngày). Điều nó không làm được là xác minh sự kiện nó không có dữ liệu, như giờ mở cửa hôm đó - đó mới là lý do câu hỏi cần nguồn chính thức.",
+      "nguon": null,
+      "de_xuat": "Viết: \"AI kiểm chính nó không có thêm dữ liệu nào về giờ mở cửa thật, nên không phát hiện được lỗi sự kiện.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Mỗi lúc có một mẫu bạn đã dựng và một thứ phải kiểm: giờ, thời gian di chuyển, giá, lời hứa.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ liệt kê việc phải kiểm, không giải thích cơ chế vì sao AI bịa ra giờ, giá nghe hợp lý khi không được đưa dữ liệu, hay vì sao lời hứa là chỗ nguy hiểm nhất. Lời giải thích duy nhất nằm trong feedback của aiLab. T2 dừng ở mức nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading: AI viết câu trả lời trôi chảy nhất có thể; khi thiếu số thật nó điền số hay gặp nhất, nên lỗi trông hợp lý và lọt qua người đọc vội - đó là lý do chỗ kiểm là số và lời hứa, không phải câu chữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn chặng trong một ngày",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading, và là một nhãn chứ không phải mệnh đề, nên đọc riêng heading không ra dàn ý. Heading còn nói 'bốn chặng' trong khi flow ngay dưới có năm bước (thêm 'Cuối ngày: ghi và cập nhật'); chữ 'chặng' lại trùng với 'Chặng 35' của lộ trình.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. \"Mỗi lúc trong ngày có một mẫu và một con số phải kiểm\", và thêm heading trước khối so sánh/callout (vd. \"Quyết định về tiền không nằm trong mẫu\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Gom các mẫu đã dựng ở chặng này vào một trang.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép gần nguyên application.message ('Gom các mẫu bạn đã dựng ở chặng này vào một trang... Ghi bên cạnh mỗi mẫu một dòng: điền số thật lấy từ đâu và câu nào phải hỏi chủ'), và đứng liền khối closing mà không có đoạn nối - vi phạm luật hình dạng 1 (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph nói vì sao mỗi mẫu cần ghi nguồn số và chỗ phải hỏi chủ (để đồng nghiệp ca sau dùng được), hoặc giữ list và cho application.message góc khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Bộ mẫu làm nhanh, kiểm chứng làm đúng, quyết định là của bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea ('Bộ mẫu giúp nhanh, kiểm chứng giúp đúng, và mọi quyết định về tiền, quyền vẫn của người.') và feynman.oneLiner; realWorldExample cũng kể lại đúng chuỗi của flow. Closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm một góc nhìn, vd. bộ mẫu chỉ tốt bằng lần cập nhật cuối, nên ghi chép cuối ngày mới là phần làm nó tốt lên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Dùng mẫu nhưng để AI đoán giờ và giá",
+      "loai": "quiz",
+      "vi_sao": "Phương án 36 ký tự bên cạnh 70 ký tự, ngoài dải ±20% (AGENTS.md luật 6). Rộng hơn: cả năm câu quiz, câu mở đầu và practicePrompt đều có đáp án đúng theo cùng một khẩu hiệu 'mẫu/AI nháp + bạn kiểm/hỏi chủ', còn nhiễu là cực đoan (gửi thẳng, xoá hết, giảm ngay), nên chọn được bằng khẩu hiệu mà không cần hiểu từng tình huống; aiLab và scenario đều là lựa chọn nhị phân có một phương án hiển nhiên sai.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu gần đúng hơn, vd. 'Dùng mẫu, điền giờ và giá theo tin nhắn đã gửi khách hôm qua cho nhanh' (sai lầm thật: số cũ); thêm vào scenario một lựa chọn thứ ba trông hợp lý nhưng sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Chào anh Nam, phòng đôi giá như bảng em gửi",
+      "loai": "su-pham",
+      "vi_sao": "Đây là phản hồi 'đạt' khi người học đã dán bảng giá, nhưng nó không nêu giá mà đẩy khách về một bảng chưa từng được gửi cho khách - mẫu đầu ra lý tưởng lại là câu trả lời né con số mà bài bảo phải điền.",
+      "nguon": null,
+      "de_xuat": "Ghi con số lấy từ bảng đã dán, vd. 'phòng đôi giá [số trong bảng] một đêm ạ', để thấy AI chỉ viết chữ quanh số thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[8] scenario", "ket_qua": "khop", "ghi_chu": "Không có khối code/exercise. Đã kiểm đồ thị scenario bằng python: mọi nút tới được từ s1, không vòng lặp, bốn ending (3 bad, 1 good)."},
+    {"where": "quiz, openingOptions, practicePrompt", "ket_qua": "chi-doc", "ghi_chu": "Đếm độ dài phương án: quiz[0] 36/70/40/66 lệch dải ±20%; các câu khác trong dải. Mọi correct trỏ đúng phương án mà explanation bảo vệ; không lời giải nào gọi phương án theo vị trí."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Gắn chặt với công việc thật ở quầy homestay: aiLab cho thấy rõ dữ liệu thiếu sinh ra giờ, giá bịa, và scenario đi trọn một ngày nhất quán với các bài trước của chặng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ một heading dạng nhãn và cùng một khẩu hiệu lặp ở closing, summary, feynman nên đọc giống bản tóm tắt hơn một mạch lập luận."
+}

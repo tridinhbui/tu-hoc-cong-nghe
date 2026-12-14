@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "dong-tai-nguyen-san-pham-tang-nhanh",
+    "where": "sections[5].items[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Tôi thử bảo vệ câu này bằng cách hiểu 'chi phí trên mỗi yêu cầu' là đơn giá tài nguyên thực sự tiêu, nhưng bài không định nghĩa như vậy ở đâu cả: thân bài, keyTakeaways[1] và quiz[0] đều trình bày nó như một phép đổi mẫu số. Tổng chi phí chia cho số yêu cầu vẫn mang nguyên chi phí dung lượng rảnh trong tử số. Nếu số yêu cầu mỗi người dùng không đổi thì hai chỉ số tăng đúng cùng một tỷ lệ. Việc đổi mẫu số chỉ loại được biến động về lượng dùng của mỗi người, không loại được phần dựng sẵn. Lỗi này có thật và là bước đầu của 'Phép tách'. Tôi xếp High chứ không phải Critical, vì phần chấm điểm sai nằm ở quiz[0], mục được tính riêng.",
+    "bang_chung": "Kiểm lại phép tính: chi phí 100->300, người dùng 1->2,5, 10 yêu cầu/người. Chi phí/người 100->120 (+20%). Số yêu cầu 10->25, chi phí/yêu cầu 10->12 (+20%). Hai chỉ số tăng như nhau, phần rảnh 100 vẫn nằm trong tử số. Chỉ khi bỏ phần rảnh khỏi tử số thì mới ra (300-100)/25 = 8. Không tra được nguồn ngoài vì công cụ tìm kiếm đã hết hạn mức trong lượt này."
+  },
+  {
+    "slug": "dong-tai-nguyen-san-pham-tang-nhanh",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Critical",
+    "ly_do": "Lời giải viết 'tính trên mỗi yêu cầu thật thì nó biến mất khỏi tử số', nhưng đổi mẫu số không làm thay đổi tử số. Đáp án được chấm (options[3], 'loại được phần dung lượng dựng sẵn') vì vậy sai về toán. Phương án options[2] (lượng yêu cầu mỗi người dùng thay đổi nên chỉ số theo người dùng bị nhiễu) mới là lý do đúng để chuẩn hoá theo yêu cầu, và options[0] cũng bảo vệ được. Người hiểu phép chia sẽ chọn một trong hai phương án này và bị chấm sai. Điểm câu này đi vào quiz_score, nên mức Critical là hợp lý.",
+    "bang_chung": "Lấy chi phí C, phần rảnh I, số yêu cầu R. Chi phí mỗi yêu cầu là C/R = (I + phần đã dùng)/R, nên I vẫn còn trong tử số với mọi R. Với số trên: 300/25 = 12, có tính 100 rảnh. Nếu bỏ phần rảnh: 200/25 = 8."
+  },
+  {
+    "slug": "dong-tai-nguyen-san-pham-tang-nhanh",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong lib/lessons.ts, đáp án đúng ('Vì mỗi lần thêm một lời gọi đều hợp lý khi xét riêng') nằm ở options[0] với correct: 0, nên 'Lý do đầu' trong bản viết gốc chỉ đúng đáp án. Sau balanceLessonQuizzes, lib/lessons-data đặt đáp án ở options[2], còn options[0] là phương án nhiễu về chia nhỏ hệ thống. Người học giờ đọc 'Lý do đầu' sẽ hiểu là phương án nhiễu. Lỗi có thật. Tôi hạ xuống Medium vì câu không chấm sai ai, và vế sau ('mỗi lời gọi thêm vào đều phục vụ một tính năng thật') vẫn giúp người học nhận ra đáp án.",
+    "bang_chung": "lib/lessons.ts dòng 60560-60568: options[0] = 'Vì mỗi lần thêm một lời gọi đều hợp lý khi xét riêng', correct: 0. lib/lessons-data/dong-tai-nguyen-san-pham-tang-nhanh.json quiz[3]: options[0] = 'Vì việc chia nhỏ hệ thống...', correct: 2."
+  },
+  {
+    "slug": "dong-tai-nguyen-san-pham-tang-nhanh",
+    "where": "quiz[1].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Phần dung lượng đang nằm rảnh cho biết điều gì?' được hỏi chung, không giới hạn vào phần mua trước cho tăng trưởng. Trong vận hành thật, một phần dung lượng rảnh luôn là headroom cho giờ cao điểm và dự phòng. Chính bài cũng thừa nhận điều này: nhánh 'freeze' của scenario mô tả việc cắt phần rảnh khiến 'đợt tăng lưu lượng kế tiếp chạm trần'. Như vậy options[2] đúng ít nhất một phần, còn lời giải chỉ bác options[1] ('cắt ngay'). Tôi không xếp High, vì trong bối cảnh case 'dựng sẵn cho tăng trưởng' người đọc kỹ vẫn suy ra được đáp án mà bài muốn.",
+    "bang_chung": "Bài, sections[7].nodes.freeze: 'đợt tăng lưu lượng kế tiếp chạm trần'. Đó là vai trò headroom chịu tải đỉnh, đúng nội dung của options[2]. quiz[1].explanation chỉ nhắc 'Phương án nói cần cắt ngay'. Không có URL vì công cụ tìm kiếm đã hết hạn mức."
+  },
+  {
+    "slug": "dong-tai-nguyen-san-pham-tang-nhanh",
+    "where": "sections[5].items[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Tách phần dung lượng đang nằm rảnh: đó chính là phần dựng sẵn' đồng nhất toàn bộ phần rảnh với phần dựng sẵn. Bài lại định nghĩa phần dựng sẵn là phần 'tự hết khi lượng dùng bắt kịp' (sections[2], keyTakeaways[0]). Headroom cho tải đỉnh và dự phòng thì không tự hết: nó lớn theo tải. Phép đo trực tiếp vì vậy đếm thừa phần dựng sẵn. Đây là quá đơn giản hoá có thật và mâu thuẫn với nhánh 'freeze' của chính bài. Mức Medium vì đây là thân bài, không trực tiếp chấm điểm, nhưng nó dẫn tới đáp án chấm điểm ở quiz[1].",
+    "bang_chung": "sections[2].left.text: 'Tự hết khi lượng dùng bắt kịp', đối chiếu với sections[7].nodes.freeze, nơi cắt phần rảnh làm hệ thống chạm trần lúc tải đỉnh. Phần rảnh vì vậy chứa một thành phần headroom không tự hết."
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "unit": "L095-3",
+  "claims": [
+    {
+      "slug": "cau-noi-hua-qua-trong-tin-nhan-ban-khach",
+      "where": "sections[5].segments[4].error",
+      "quote": "Không ai hứa được điều đó; đây là lời khẳng định về kết quả tương lai mà người môi giới không được đưa ra.",
+      "claim": "Người môi giới không được đưa ra lời khẳng định về kết quả tương lai (\"bạn sẽ không bao giờ lỗ\").",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://luatvietnam.vn/dat-dai/luat-kinh-doanh-bat-dong-san-cua-quoc-hoi-so-29-2023-qh15-284798-d1.html", "trich": "Giả mạo tài liệu, cố ý làm sai lệch thông tin về bất động sản (Điều 8 khoản 2)"},
+        {"url": "https://luatvietnam.vn/dat-dai/luat-kinh-doanh-bat-dong-san-cua-quoc-hoi-so-29-2023-qh15-284798-d1.html", "trich": "Gian lận, lừa dối, lừa đảo trong kinh doanh bất động sản (Điều 8 khoản 4)"},
+        {"url": "https://thuviennhadat.vn/hoi-dap/doanh-nghiep-kinh-doanh-dich-vu-moi-gioi-bat-dong-san-phai-thuc-hien-nhung-nghia-vu-phap-ly-bat-buoc-687087.html", "trich": "Cung cấp đầy đủ, trung thực hồ sơ, thông tin về bất động sản do mình môi giới"}
+      ],
+      "de_xuat": "Giữ nguyên được. Nếu muốn chính xác hơn về pháp lý: 'đây là lời khẳng định về kết quả tương lai không có cơ sở; người môi giới không nên đưa ra, và nếu khiến khách hiểu sai có thể bị coi là thông tin sai lệch/lừa dối'.",
+      "ghi_chu": "Luật KDBĐS 2023 (29/2023/QH15) KHÔNG có điều khoản riêng cấm môi giới cam kết lợi nhuận/giá tăng. Câu trong bài đúng ở mức chuẩn nghề và phù hợp nghĩa vụ trung thực (Điều 65 k1 điểm a) cùng các hành vi cấm chung (Điều 8 k2, k4). Bài không viện dẫn điều luật nào nên không sai; chỉ đừng nâng thành 'luật cấm cụ thể'."
+    },
+    {
+      "slug": "tra-loi-khach-hoi-phap-ly-khi-ban-khong-phai-luat-su",
+      "where": "sections[3].text",
+      "quote": "Phần hai: điều bạn chưa biết (tình trạng pháp lý).",
+      "claim": "Luật KDBĐS 2023 (hiệu lực 01/8/2024) quy định môi giới phải cung cấp hồ sơ, thông tin về BĐS mình môi giới và chịu trách nhiệm về thông tin đó.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://thuviennhadat.vn/hoi-dap/doanh-nghiep-kinh-doanh-dich-vu-moi-gioi-bat-dong-san-phai-thuc-hien-nhung-nghia-vu-phap-ly-bat-buoc-687087.html", "trich": "và chịu trách nhiệm về hồ sơ, thông tin do mình cung cấp (Điều 65 k1 điểm a)"},
+        {"url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/moi-gioi-bat-dong-san-la-gi-theo-quy-dinh-cua-luat-kinh-doanh-bat-dong-san-138054256.html", "trich": "Luật này có hiệu lực từ ngày 01/8/2024"}
+      ],
+      "de_xuat": "Không cần sửa. Nếu bài muốn nêu căn cứ: Điều 65 khoản 1 điểm a Luật Kinh doanh bất động sản 29/2023/QH15; theo các trang tư vấn, cá nhân hành nghề môi giới cũng chịu nghĩa vụ tại điểm a, c, d khoản 1.",
+      "ghi_chu": "Điều 65 khoản 1 điểm a (doanh nghiệp môi giới); nghĩa vụ áp cho cá nhân hành nghề dẫn qua khoản 2 theo nguồn thứ cấp, chưa đọc được nguyên văn khoản 2 từ văn bản gốc. Hiệu lực 01/8/2024 (sớm hơn 01/01/2025 do Luật 43/2024/QH15). Có dự thảo Luật KDBĐS sửa đổi nhưng chưa xác nhận đã thông qua tại thời điểm tra; nguồn là trang tư vấn pháp luật, chưa mở được bản gốc trên vbpl."
+    },
+    {
+      "slug": "tra-loi-khach-hoi-phap-ly-khi-ban-khong-phai-luat-su",
+      "where": "realWorldExample.description",
+      "quote": "Anh sẽ hỏi bộ phận pháp chế của công ty và báo em trước thứ Sáu",
+      "claim": "Thông tin tranh chấp/thế chấp của một căn nhà ở VN tra cứu chính thức tại Văn phòng đăng ký đất đai và/hoặc UBND cấp xã.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://luatvietnam.vn/dat-dai-nha-o/cach-kiem-tra-dat-co-tranh-chap-567-34395-article.html", "trich": "Cách kiểm tra đất có tranh chấp: Thủ tục, chi phí thế nào?"},
+        {"url": "https://thuvienphapluat.vn/phap-luat-nha-dat/hien-nay-thuc-hien-dang-ky-the-chap-quyen-su-dung-dat-tai-co-quan-nao-5297.html", "trich": "Hiện nay thực hiện đăng ký thế chấp quyền sử dụng đất tại cơ quan nào?"},
+        {"url": "https://thuvienphapluat.vn/phap-luat-nha-dat/tu-nam-2026-dat-dang-the-chap-co-con-ghi-thong-tin-tren-so-do-khong-13782.html", "trich": "Từ năm 2026, đất đang thế chấp có còn ghi thông tin trên sổ đỏ không?"}
+      ],
+      "de_xuat": "Bài không nêu nơi tra cứu nên không sai. Nếu muốn bổ sung: thế chấp và dữ liệu thửa đất hỏi Văn phòng đăng ký đất đai (hoặc chi nhánh) qua phiếu yêu cầu cung cấp thông tin; tranh chấp hỏi UBND cấp xã nơi có đất (nơi hòa giải tranh chấp bắt buộc), kết hợp kiểm tra hồ sơ gốc.",
+      "ghi_chu": "Theo tổng hợp từ nguồn thứ cấp (Luật Đất đai 2024, Nghị định 101/2024/NĐ-CP): Văn phòng đăng ký đất đai cung cấp thông tin, dữ liệu đất đai và là nơi đăng ký thế chấp; nơi chưa có CSDL thì VPĐKĐĐ hoặc UBND cấp xã cung cấp; tranh chấp phải hòa giải tại UBND cấp xã trước khi khởi kiện. Không có một sổ đăng ký 'tranh chấp' duy nhất; người ngoài không mặc nhiên xem được hồ sơ đầy đủ của thửa đất người khác. Từ 01/7/2025 chính quyền hai cấp đã bỏ cấp huyện, nên tránh nhắc 'cấp huyện'. Chưa mở văn bản gốc."
+    }
+  ]
+}

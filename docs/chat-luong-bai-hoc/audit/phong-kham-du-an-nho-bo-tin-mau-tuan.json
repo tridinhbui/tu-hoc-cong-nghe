@@ -1,0 +1,88 @@
+{
+  "slug": "phong-kham-du-an-nho-bo-tin-mau-tuan",
+  "id": 2184,
+  "unit": "L100-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Ghi dưới mỗi mẫu: bản nháp chờ duyệt, người duyệt và ngày duyệt. Duyệt xong mới cho cả quầy dùng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhãn trạng thái tự mâu thuẫn: mẫu đã được duyệt và đang dùng cho cả quầy vẫn mang chữ \"bản nháp chờ duyệt\" cạnh tên người duyệt và ngày duyệt. quiz[3].explanation lại nói nhãn giúp biết \"mẫu nào đã qua kiểm\" — nhưng chữ trên nhãn nói điều ngược lại. Người học làm đúng theo bài sẽ có một tệp mà mọi mẫu đều trông như chưa duyệt.",
+      "nguon": null,
+      "de_xuat": "Tách hai trạng thái: \"bản nháp chờ duyệt\" khi gửi quản lý, rồi đổi thành \"đã duyệt: <tên>, <ngày>\" khi đưa vào dùng; sửa đồng bộ ở flow, keyTakeaways[3], quiz[3], application.message và scenario s2.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI không nhớ giữa các lần dùng",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định tuyệt đối không còn đúng với nhiều trợ lý AI phổ biến đã có tính năng ghi nhớ giữa các cuộc trò chuyện. Nhiễu vẫn sai (nhãn không dành cho AI), nhưng lý do đưa ra để bác nó là một khái quát sai.",
+      "nguon": null,
+      "de_xuat": "Bác nhiễu bằng lý do đúng: nhãn là để người trong quầy đọc, không phải để AI đọc; bỏ câu về trí nhớ của AI.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Đổi thành \"do việc đột xuất\" cho nghe chung chung hơn một chút",
+      "loai": "quiz",
+      "vi_sao": "Bài 4 cùng chặng (phong-kham-tin-nhan-xin-loi-khi-tre-lich) dạy đưa \"lý do chung\" vào tin xin lỗi và dùng \"lịch hôm nay bị dồn\" làm mẫu tốt; ở đây một lý do chung lại bị coi là bịa mà lời giải không phân biệt lý do chung đã biết (lịch dồn) với lý do chung đặt sẵn vào mẫu. Người học làm theo bài trước có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Trong explanation nói rõ: trong một mẫu dùng cả tuần, lý do nào viết sẵn cũng là đoán trước; nếu cần lý do thì chỉ dùng điều luôn đúng như \"lịch hôm nay bị dồn\", hoặc để trống cho lễ tân điền khi đã biết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Sáu mẫu cho một tuần ở quầy",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài và là một nhãn chứ không phải mệnh đề; thân bài không có paragraph nào, chỉ list → flow → callout, nên cơ chế (mẫu dùng lại nhân lỗi lên hàng trăm lần; chữ nào được tính là thông tin sức khỏe) chỉ được nêu trong callout và feynman (feynman nằm trong mục gập).",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề (\"Một lỗi trong mẫu là một lỗi trong mọi tin\") và một paragraph giải thích ranh giới: tên bệnh, tái khám, kết quả xét nghiệm, cả lời chúc \"mau khỏe\" đều cho người khác đoán ra tình trạng sức khỏe.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Giá trị của bộ mẫu nằm ở bước cuối: kiểm lại từng mẫu để không có mẫu nào chứa thông tin sức khỏe.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"mẫu dùng nhiều lần nên phải đọc kỹ từng mẫu\" lặp ở whyItMatters, explanation, quiz[0].explanation, feynman.oneLiner, callout, summary.keyIdea và closing[0] mà không trường nào thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một hai chỗ; cho closing nói hệ quả khác (ví dụ: mẫu cũng là chỗ cả quầy học cách viết, nên mẫu sạch kéo cả giọng quầy theo).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "Nhắc lịch hẹn: giờ, địa chỉ, cách đổi lịch.",
+      "loai": "su-pham",
+      "vi_sao": "Danh sách sáu mẫu chỉ là tên tình huống; ba mẫu (xin đổi lịch, xác nhận đã đổi, nghỉ lễ) chưa được dạy ở bốn bài trước và bài không cho thấy một mẫu hoàn chỉnh đã sạch nào ngoài các câu trong aiLab, nên người học không có mẫu chuẩn để đối chiếu.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code language text (hoặc comparison) cho thấy một mẫu sạch đầy đủ có chỗ trống {Tên}, {Giờ} cạnh bản AI soạn có lỗi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code, exercise hay mã trong câu hỏi; không có gì để chạy. Đã đối chiếu aiLab spotError với scenario s2: hai mẫu lộ sức khỏe (mẫu 2, 5) và một mẫu hứa chưa xác nhận (mẫu 4) khớp nhau."}
+  ],
+  "cau_can_tra_nguon": [
+    "AI không nhớ giữa các lần dùng — nhiều trợ lý AI (ví dụ tính năng ghi nhớ của ChatGPT) có nhớ giữa các phiên; cần kiểm câu này còn đúng ở 2026-11 với công cụ người học dùng không"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "phong-kham-tin-nhan-xin-loi-khi-tre-lich", "noi_dung": "Bài 4 khoá đáp án \"Mốc giờ bác sĩ hoặc quản lý đã xác nhận, và lý do chung\" và dùng \"lịch hôm nay bị dồn\" làm lời xin lỗi tốt; quiz[1] bài này coi \"do việc đột xuất\" (cũng là lý do chung) là sai mà không phân biệt hai trường hợp."}
+  ],
+  "diem_manh": "Khối spotError soát sáu mẫu cụ thể là bài tập đúng việc người học sẽ làm, có cả lỗi tinh (kết quả xét nghiệm, tái khám) và khớp với scenario duyệt cuối tuần.",
+  "giong_van": "Câu ngắn, rõ, hợp với lễ tân; nhưng bài không có đoạn văn nào, toàn khối liệt kê và một ý \"đọc kỹ vì dùng nhiều lần\" lặp lại ở bảy trường."
+}

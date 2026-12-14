@@ -1,0 +1,111 @@
+{
+  "slug": "dat-canh-bao-khi-luong-hong-va-nguoi-thay-the",
+  "id": 2477,
+  "unit": "L129-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Nếu không có ai phản hồi trong mốc đã đặt, cảnh báo đi tiếp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chuyển cảnh báo sang người dự phòng khi người chính không xác nhận được trình bày như một bước tự động, nhưng công cụ luồng văn phòng thường không có cơ chế 'xác nhận đã nhận' và leo thang; việc đó cần công cụ trực sự cố hoặc một thoả thuận thủ công. Bài không nói cách làm hay giới hạn này, nên người học dễ tin hệ thống sẽ tự chuyển.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: hầu hết công cụ chỉ gửi được một thông báo; mốc chuyển sang dự phòng thường là thoả thuận giữa người với người (gắn tên cả hai trong tin cảnh báo, dự phòng xem nếu sau X giờ chưa ai trả lời), trừ khi tổ chức có công cụ trực sự cố.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Luồng quá phức tạp nên không thể báo lỗi được",
+      "loai": "quiz",
+      "vi_sao": "quiz[0] gần trùng câu mở đầu: cùng câu hỏi nguyên nhân gốc, dùng lại nguyên văn hai phương án nhiễu (độ phức tạp, báo lỗi đầu tuần, người nhận tự phát hiện). Câu quiz không kiểm thêm điều gì.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0] sang chẩn đoán khác: cảnh báo vào nhóm chat 30 người nhưng ba ngày không ai xử lý — thiếu gì (người có tên chịu trách nhiệm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Cảnh báo phải đến một người cụ thể, không phải một hộp thư ai cũng nghĩ có người xem.",
+      "loai": "su-pham",
+      "vi_sao": "Bài khuyên gửi cảnh báo vào nhóm chat (quiz[2], comparison), chính là nơi dễ xảy ra 'ai cũng nghĩ người khác sẽ lo' mà quiz[1] lời giải nêu. Thân bài không giải thích cách hoá giải (gắn tên người chính và dự phòng trong tin); chỉ aiLab ẩn trong mục gập có dòng 'ai xử lý trước'.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] một câu: nhóm chat cho tầm nhìn, nhưng tin cảnh báo phải gọi đích danh người chính và người dự phòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Đặt mốc theo độ gấp của việc, ví dụ vài giờ hoặc nửa ngày",
+      "loai": "quiz",
+      "vi_sao": "Ý 'mốc chuyển theo độ gấp' chỉ có ở keyTakeaways và summary.formula; thân bài chỉ nói 'mốc đã đặt' và diagram ghi cứng 'hai giờ'. Khái niệm được hỏi nhưng không được dạy trong sections.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào flow steps[2].detail: mốc dài hay ngắn tuỳ hậu quả của mỗi giờ trễ (nhắc thanh toán cuối tháng khác báo giá khách đang chờ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Luôn mười lăm ngày để không làm phiền người dự phòng lúc họ đang bận",
+      "loai": "quiz",
+      "vi_sao": "Một số nhiễu là phương án không ai chọn thật (AGENTS.md luật 3): cùng loại có \"Lời xin lỗi người nhận vì đã làm phiền họ\" (quiz[4]), \"Hệ thống chỉ báo lỗi được vào đầu mỗi tuần\" (câu mở đầu, quiz[0]).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: mốc một ngày cho việc khách đang chờ, gửi cảnh báo cho cả người chính lẫn dự phòng cùng lúc mà không phân ai xử lý, dán toàn bộ thông điệp thay vì đường dẫn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba câu hỏi khi đặt cảnh báo",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; flow, comparison, callout, scenario, aiLab nối nhau không có heading dẫn, nên heading không tạo thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ \"Cảnh báo chỉ có ích ở nơi có người nhìn\", \"Người dự phòng cần quyền, không chỉ cần tên\", \"Thử gây lỗi để biết chuông có reo\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Luồng hỏng im lặng là luồng hỏng đắt nhất: cảnh báo biến lỗi ba ngày thành lỗi nửa ngày.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn subtitle (\"Luồng hỏng im lặng là luồng hỏng đắt nhất\") và whyItMatters (\"biến lỗi thành chuyện nửa ngày\"); realWorldExample (anh Nam nghỉ phép, hỏng ngày thứ hai, ba ngày sau khách hỏi) cũng gần trùng nút bad_none của scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea theo góc khác (cảnh báo là chuỗi: phát hiện → người nghe → người thay), và đổi realWorldExample sang một ca khác scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "giống thông báo ở bài trước",
+      "loai": "bien-tap",
+      "vi_sao": "Bài trước (doc-lich-su-chay-luong-va-tim-loi-thuong-gap) dạy đọc lịch sử chạy, không dạy nội dung thông báo cảnh báo; tham chiếu treo. Ngoài ra bài trước coi thông điệp lỗi là manh mối chính, còn đáp án ở đây không đưa một dòng thông điệp ngắn vào cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Bỏ cụm \"giống thông báo ở bài trước\"; cân nhắc thêm 'một dòng thông điệp lỗi' vào nội dung cảnh báo.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario nghỉ phép có nhánh chia sẻ mật khẩu với hậu quả cụ thể dạy đúng ý người dự phòng phải có quyền thật.",
+  "giong_van": "Câu rõ, ẩn dụ chuông báo cháy hợp, nhưng ý lặp giữa subtitle, whyItMatters, summary và closing, và chỉ một heading."
+}

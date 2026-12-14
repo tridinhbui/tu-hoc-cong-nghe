@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "cong-cu-nha-phat-trien",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tài liệu chính thức của Chrome DevTools nói khai báo bị bỏ dấu tích được hiển thị gạch ngang, nên phương án nhiễu là một nghĩa đúng thật của gạch ngang. Thân bài (list ở sections[3]) và lời giải chỉ nêu 'bị ghi đè hoặc giá trị không hợp lệ', không loại trường hợp này. Đáp án được khoá vẫn là câu tổng quát hơn nên người học vẫn chọn được nó; mức Medium thay vì High.",
+    "bang_chung": "https://developer.chrome.com/docs/devtools/css/reference - 'When you clear a declaration, DevTools crosses it out'"
+  },
+  {
+    "slug": "kha-nang-truy-cap-co-ban",
+    "where": "quiz[3].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi hỏi chung 'vai trò và nhãn bổ sung'. Gắn nhãn hoặc trạng thái lên thẻ ngữ nghĩa thật là cách dùng chuẩn: aria-label cho button chỉ có biểu tượng, aria-expanded cho button. Chính practicePrompt của bài khoá 'nhãn chỉ dành cho máy đọc màn hình' cho một nút. Vì vậy phương án nhiễu cũng đúng, còn đáp án khoá 'chỉ khi không có thẻ phù hợp' sai với nửa 'nhãn'. Người hiểu ARIA bị chấm sai.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-label - 'can be used with regular, semantic HTML elements'; ví dụ <button aria-label=\"Close\"><svg ...></button>"
+  },
+  {
+    "slug": "kha-nang-truy-cap-co-ban",
+    "where": "quiz[2].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc toàn bộ sections, explanation và keyTakeaways: không chỗ nào dạy liên kết nhảy tới nội dung chính. Cụm này chỉ có trong câu hỏi quiz và application.secondary. Lỗi có thật. Hạ xuống Medium vì đáp án đúng ('bỏ qua menu lặp lại') vẫn suy ra được từ chính cái tên.",
+    "bang_chung": "grep -o 'nhảy[^\"]{0,40}' trên tệp JSON: chỉ khớp quiz[2].question, application.secondary và các cụm 'nhảy loạn xạ', 'nhảy tới đâu', 'nhảy qua các vùng'. Không cụm nào nói về skip link."
+  },
+  {
+    "slug": "responsive-mot-trang-cho-moi-man-hinh",
+    "where": "sections[12].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "sections[4] và explanation dạy hẹp trước: quy tắc mặc định phục vụ màn hẹp, ngưỡng chỉ thêm phần cho màn rộng (tức min-width). Exercise sections[9] cũng làm theo cách đó. Nhưng task của sim lại bảo viết '@media (max-width: 600px)' để ghi đè cho màn hẹp, đúng kiểu rộng trước. Bộ kiểm hasResponsiveRule chấp nhận cả hai, nên chỉ câu chữ task sai. CSS max-width vẫn hợp lệ, nên đây là mâu thuẫn sư phạm chứ không phải lỗi sự thật: Medium.",
+    "bang_chung": "lib/tools/editor/missions.ts:97 dùng /\\b(max|min)-width\\s*:\\s*\\d+(\\.\\d+)?(px|em|rem)/i, nên cả min-width cũng qua"
+  },
+  {
+    "slug": "responsive-mot-trang-cho-moi-man-hinh",
+    "where": "quiz[4].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án nhiễu dùng lời tuyệt đối 'không tiết kiệm được dung lượng dữ liệu nào', và lời này không đúng mọi lúc: phần tử loading=lazy không được hiển thị thì không bao giờ vào gần khung nhìn nên không tải. Nó cũng chỉ bác một động cơ ẩn (để tiết kiệm dữ liệu), không phải lý do chính mà câu hỏi và thân bài nêu (người dùng di động vẫn cần thông tin đó). Đáp án khoá rõ ràng tốt nhất. Có thể thêm một câu bác nhiễu này vào lời giải, nhưng nó không phải đáp án đúng thứ hai.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Lazy_loading - phần tử lazy không hiển thị 'never comes near the viewport and its audio never loads' (ví dụ là audio). Không tra thêm được nguồn riêng về img vì hết lượt tìm kiếm web."
+  }
+]

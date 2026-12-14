@@ -1,0 +1,100 @@
+{
+  "slug": "bam-mo-nguon-dau-tien-truoc-khi-tin",
+  "id": 2302,
+  "unit": "L112-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.s1.choices[1].label",
+      "quote": "Chọn ba ý quan trọng nhất, mở nguồn và ghi khớp, lệch hay không thấy",
+      "loai": "su-pham",
+      "vi_sao": "Scenario cho sáu ý và 10 phút, nhưng chính bài tính kiểm một ý mất khoảng 40 giây và sáu ý mất 4 phút (quiz[3]); lựa chọn \"tốt\" chỉ kiểm ba ý và gửi sếp ba ý còn lại chưa kiểm, mâu thuẫn với phép tính \"rất rẻ\" mà bài vừa dạy.",
+      "nguon": null,
+      "de_xuat": "Rút thời gian xuống (ví dụ 3 phút) để việc chọn theo rủi ro có lý do, hoặc cho lựa chọn tốt kiểm cả sáu ý theo thứ tự rủi ro.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Ba thao tác, khoảng 30-40 giây mỗi ý, là hàng rào rẻ nhất trước khi tin.",
+      "loai": "bien-tap",
+      "vi_sao": "Thời gian mỗi ý lệch giữa các trường: tiêu đề \"30 giây\", paragraph và closing \"nửa phút\", realWorldExample và quiz[3] \"40 giây\", summary \"30-40 giây\". Người học không biết con số nào là chuẩn.",
+      "nguon": null,
+      "de_xuat": "Chọn một con số minh hoạ (ví dụ 30-40 giây) và dùng thống nhất, nói rõ là minh hoạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[2]",
+      "quote": "Bước 3 - Ghi khớp, lệch hoặc không tìm thấy, kèm câu gốc.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba thao tác được nhắc ở whyItMatters, paragraph, diagram, keyTakeaways, summary.formula, list và closing gần như cùng câu; list đứng sát closing, hai khối liệt kê liền nhau.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc đổi thành paragraph nói khi nào ghi \"lệch\" thay vì \"không tìm thấy\"; viết lại closing để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba thao tác cho mỗi ý",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading; vì sao bản tóm tắt lệch (đổi mức chắc chắn \"dự kiến\" thành \"đã chốt\", bỏ phạm vi \"một số hạng mục\") là cơ chế đáng dạy nhưng chỉ xuất hiện trong quiz, practicePrompt và realWorldExample, không có trong thân bài. Ba loại kết quả cũng không được phân biệt bằng ví dụ trước khi bị hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm heading \"Lệch thường nằm ở mức chắc chắn và phạm vi\" với một paragraph và ví dụ cho từng loại khớp/lệch/không tìm thấy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Ý có liên kết dài nhất vì nó có nhiều thông tin chi tiết",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật; người học loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng \"Ý có con số cụ thể nhất, vì số là thứ AI hay bịa\" - nghe hợp lý nhưng bỏ qua tiêu chí hậu quả.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "| Ý | Câu trích | Khớp? |",
+      "loai": "bien-tap",
+      "vi_sao": "Đề aiLab nói bản tóm tắt có năm ý, nhưng câu trả lời mẫu khi chọn đủ ba phần tốt chỉ có ba dòng; trông như AI bỏ sót hai ý mà không ai đánh dấu.",
+      "nguon": null,
+      "de_xuat": "Thêm hai dòng hoặc sửa đề thành ba ý.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 6 x 40 s = 240 s = 4 phút; 6 x 20 s = 2 phút; 6 x 40 x 10 s = 40 phút; 6 x 40 phút = 4 giờ. Mọi chú thích phép tính khớp."
+    },
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "x*(open+find)/60 ở hai đầu mọi thanh trượt cho 0,25 tới 36 phút, không NaN/Infinity; mặc định 10+30 giây ra 40 giây mỗi ý."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ba loại kết quả khớp/lệch/không tìm thấy được kiểm bằng các ca tinh tế (dự kiến và đã chốt, tới 10% ở một số hạng mục) và quiz số có chú thích phép tính đúng.",
+  "giong_van": "Câu ngắn, thực dụng, phép so sánh kiểm hoá đơn hợp; nhưng khuôn khối giống hệt hai bài trước và ý \"ba thao tác\" bị nhắc lại tới bảy lần."
+}

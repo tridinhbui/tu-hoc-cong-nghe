@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-nho-danh-gia-suc-khoe-may-tinh-ca-nhan",
+    "where": "quiz[4].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép tính ghi trong chú thích không ra con số của phương án: 461 − 512 + 100 = 49, không phải 51. Con số 51 khớp với 512 − 461 = 51 GB (lấy số GB trống đọc thành phần trăm), nên chú thích không mô tả đúng sai lầm sinh ra nó, trái quy tắc 3. Đáp án được key (index 0, khoảng 10%) vẫn đúng và lời giải không chỉ vào phương án này, nên người hiểu bài không bị chấm sai. Vì vậy mức Critical bị thổi phồng: đây là lỗi chất lượng phương án nhiễu, không phải câu bị key sai.",
+    "bang_chung": "python3: 461-512+100 = 49; 512-461 = 51; (512-461)/512 = 0.0996 (đáp án 10% đúng)"
+  },
+  {
+    "slug": "du-an-nho-danh-gia-suc-khoe-may-tinh-ca-nhan",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "512 ÷ 461 − 1 = 0,1106, tức khoảng 11%, không phải 1%. Chú thích phép tính mâu thuẫn với chính con số của phương án, và lời giải quiz[4] lặp lại ý '1% do chia ngược', nên lỗi nằm ở cả hai chỗ. Người học tự bấm máy sẽ thấy công thức cho ra 11%, gần với đáp án đúng 10%, dễ gây bối rối. Đáp án key vẫn đúng nên không phải Critical; mức Medium (sai số học trong phương án nhiễu và lời giải).",
+    "bang_chung": "python3: 512/461-1 = 0.11063; explanation: \"51% sai vì trộn cộng trừ; 1% do chia ngược\""
+  }
+]

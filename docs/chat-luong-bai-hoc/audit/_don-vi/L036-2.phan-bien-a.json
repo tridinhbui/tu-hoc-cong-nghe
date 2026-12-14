@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tu-tich-luy-sang-truyen-lai",
+    "where": "quiz[4]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án 'Chỉ gắn lỏng lẻo; chỗ đứng phụ thuộc vào việc bạn đã gặp những gì' khớp với cả chặng 20, không mâu thuẫn với closing. Câu closing nói không có MỐC năm nào đánh dấu giai đoạn (không có ngưỡng), chứ không nói số năm không liên quan gì; điều đó tương thích với 'lỏng lẻo'. Phương án nhiễu index 3 khác ở hai điểm mà closing không ủng hộ: lý do 'mỗi người có tốc độ riêng' (bài nói về việc đã gặp gì và vòng phản hồi, không về tốc độ bẩm sinh) và khẳng định tuyệt đối 'không thể so sánh theo bất kỳ mốc nào'. Lời buộc dẫn việc ba bài trước dùng mốc năm ('Sau mười năm', 'hai năm đầu') làm bằng chứng gây nhầm, nhưng chính việc đó ủng hộ đáp án: chặng dùng số năm làm điểm tựa thô, đồng thời bài 1 dạy 'hai năm kinh nghiệm... một năm lặp lại hai lần' và bài 2 ghi rõ 'không gắn với số năm cụ thể' - tức là gắn lỏng. Người học theo cả chặng sẽ chọn đúng. Phần dư thật: trong thân bài của chính bài 4, ý này chỉ có ở closing và realWorldExample, và câu closing viết hơi tuyệt đối; đáng tinh chỉnh câu chữ nhưng không phải lỗi High.",
+    "bang_chung": "lib/lessons-data/tu-tich-luy-sang-truyen-lai.json: quiz[4].correct=1; closing.lines[0] 'Không có mốc năm nào đánh dấu các giai đoạn này; chỉ có việc nhận ra thứ đang giới hạn mình đã đổi'; explanation 'Số năm là một chỉ báo thô. Người ba năm ... có thể đã ở giai đoạn giữa, còn người tám năm ... thì chưa'; practicePrompt coi 'Đếm số năm và so với thang cấp bậc' là phương án sai. lib/lessons-data/nghe-nhung-nam-dau.json: 'gọi đó là hai năm kinh nghiệm, trong khi thực chất là một năm lặp lại hai lần'. lib/lessons-data/nghe-giai-doan-giua.json: 'không gắn với số năm cụ thể'. lib/lessons-data/nghe-giai-doan-sau.json: 'Hai người cùng mười hai năm kinh nghiệm' rồi đi hai hướng khác nhau. Không có mã hay con số nào cần chạy; thư mục verify-run/L036-2-a không tồn tại."
+  }
+]

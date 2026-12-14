@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "so-luong-bi-luu-thanh-chu-tim-o-tinh-tong-sai",
+    "where": "quiz[2].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi cho sẵn tiền đề: ô ĐANG chứa '1.250.000 ' có dấu cách cuối. Với tiền đề đó, ô là chuỗi chữ và SUM bỏ qua nó; khoá và lời giải đúng. Việc Excel/Sheets tự cắt dấu cách khi GÕ tay không bác được tiền đề, vì ô đã chứa dấu cách thì nó đến từ dán/nhập, đúng như bài nói (dán từ email, phần mềm khác). Bài không chỉ nói dấu cách: opening explanation nêu 'dấu phẩy sai', aiLab nêu 'dấu cách hoặc ký tự lạ' và bước 'tìm ô còn sót', nên CHAR(160) không bị loại trừ. Câu 'dấu chấm thuộc định dạng hiển thị' đúng trong vùng vi-VN mà khoá học nhắm tới; ở vùng en-US nó không đúng, nhưng phương án nhiễu bị gạt vẫn sai vì có chữ 'luôn bị bỏ qua hết' (số thật có dấu ngăn hàng nghìn không bị bỏ qua). Đây là chỗ thiếu sắc thái về vùng, không phải lỗi High. Không tra được tài liệu Microsoft vì hết lượt tìm kiếm, nên không trích nguồn ngoài.",
+    "bang_chung": "Nội dung bài: quiz[2].question nêu 'Ô \"1.250.000 \" có dấu cách cuối'; aiLab prompt response: 'có dấu cách hoặc ký tự lạ... xem ký tự nào còn sót'; opening explanation: 'có dấu cách thừa, dấu phẩy sai'. Phương án nhiễu quiz[2].options[0] có 'luôn bị bỏ qua hết'. Không tra được nguồn web (hết lượt WebSearch)."
+  },
+  {
+    "slug": "du-an-nho-don-mot-tep-khach-hang-thanh-bang-dung-duoc",
+    "where": "quiz[2].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Thân bài dùng tên + số điện thoại làm khoá TÌM trùng, nhưng không dạy xoá tự động. Trong scenario, nhánh tốt đi qua bước 'Xem các dòng này, phân loại trùng thật và khác người rồi quyết', tức là người học đã xem tay rồi mới xoá 40 dòng. Thân bài không nói gì về trường hợp các cột khác (địa chỉ) mâu thuẫn. Quiz thêm đúng biến đó: hai dòng khớp khoá nhưng khác địa chỉ. Xoá một dòng ở đây làm mất một địa chỉ mà chưa biết địa chỉ nào đúng, nên 'xem lại thủ công' vẫn là phương án tốt nhất và khớp tinh thần 'mỗi dòng bị bỏ phải có lý do'. Có một chỗ hơi lệch: aiLab response và list sections[4] chỉ đưa 'cùng tên khác số' ra xem tay. Nhưng chỗ đó chưa thành mâu thuẫn làm đổi khoá. Đáng thêm một câu về xung đột cột khác vào thân bài, mức Low.",
+    "bang_chung": "scenario s1 choice: 'Xem các dòng này, phân loại trùng thật và khác người rồi quyết' → s2 → good; keyTakeaways: 'Mỗi dòng bị bỏ phải có lý do ghi lại.'; thân bài không có từ 'địa chỉ' ngoài lead/aiLab mô tả chung."
+  },
+  {
+    "slug": "du-an-nho-don-mot-tep-khach-hang-thanh-bang-dung-duoc",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Tính lại thì lượt 2 giảm 60%, đúng là hơn một nửa. Lượt 3 giảm đúng 50%, không phải 'hơn một nửa'. Số lỗi ban đầu trước lượt 1 không được cho (500 là số dòng của bảng, không phải số dòng lỗi), nên mức giảm của lượt 1 không tính được. Vậy câu 'Mỗi lượt giảm hơn một nửa' sai về số. Lỗi không đổi khoá: phương án đúng 'còn một nhóm lỗi khó' vẫn đúng. Phương án nhiễu options[2] sai vì 'đã xong hẳn' chứ không vì con số. Đây là một chỗ thiếu chính xác nhỏ trong một bài dạy đếm, nên Low hoặc tối đa Medium, không phải High. Sửa thành 'giảm ít nhất một nửa' hoặc 'giảm 60% rồi 50%'.",
+    "bang_chung": "(300−120)/300 = 0,60; (120−60)/120 = 0,50 (không > 0,5); lượt 1: số lỗi ban đầu không có trong đề."
+  }
+]

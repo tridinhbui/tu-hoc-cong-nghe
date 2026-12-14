@@ -1,0 +1,122 @@
+{
+  "slug": "dat-ten-tep-tu-dong-de-ba-thang-sau-van-tim-ra",
+  "id": 2470,
+  "unit": "L129-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Chỉ tên đầu tiên có đủ ngày, đối tác, loại và số bản",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí. Trong thứ tự đã dựng, đáp án đúng (2025-10-14_MinhPhat_BaoGia_v2) nằm ở vị trí cuối, còn \"tên đầu tiên\" người học thấy là BaoGia_final_moi_nhat_sua_lan_3 - lời giải chỉ sang đúng phương án sai.",
+      "nguon": null,
+      "de_xuat": "Gọi tên đáp án bằng nội dung: \"Chỉ 2025-10-14_MinhPhat_BaoGia_v2 có đủ ngày, đối tác, loại và số bản...\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ngày đặt đầu tiên theo dạng năm-tháng-ngày để danh sách tự xếp theo thời gian.",
+      "loai": "ky-thuat",
+      "vi_sao": "Xếp theo tên chỉ trùng xếp theo thời gian khi tháng và ngày luôn đủ hai chữ số. Đã chạy: sorted() đặt 2025-2-03 sau 2025-10-14. Bài không nêu điều kiện này ở đâu (thân bài, quiz[0], keyTakeaways), trong khi luồng tự động ghép ngày rất dễ sinh dạng không đệm số 0.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: \"luôn đủ hai chữ số: 2025-02-03, không phải 2025-2-3\" và nêu đây là dạng ISO 8601.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Excel không mở được tệp có tên bắt đầu bằng chữ cái",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (AGENTS luật 3); cùng câu có \"Dạng ngày-tháng-năm bị cấm trong mọi hệ điều hành\" - hai phương án bị loại ngay khi đọc, câu hỏi thành hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Để tên ngắn hơn khi đặt ngày dạng 14-10-2025\" hoặc \"Vì hệ điều hành đọc ngày ở đầu tên làm ngày tạo tệp\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Chữ số ở đầu, vì chữ số làm máy nhận nhầm là mật khẩu",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, cùng \"Chữ in hoa, vì chữ in hoa luôn làm tệp bị khoá lại\" - không ai thật sự tin vậy, nên câu chỉ còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn có thật: dấu chấm giữa tên (bị hiểu nhầm là đuôi tệp), chữ có dấu tiếng Việt trên hệ thống cũ, tên quá dài vượt giới hạn đường dẫn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Từ nội dung hoặc thông tin có sẵn của chính tệp đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án nói dữ kiện lấy từ \"chính tệp\", nhưng flow ở thân bài nói luồng đọc ngày từ thư và tên đối tác từ người gửi - tức từ thư đi kèm, không phải từ tệp. Lời giải phải chữa thêm \"hoặc từ thư đi kèm\".",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành \"Từ chính tệp hoặc thư đi kèm nó\" cho khớp sections[5].steps[1].detail.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn phần của một tên tệp tốt",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, dạng nhãn; thân bài là paragraph rồi list nói lại đúng bốn phần vừa nêu, không có đoạn giải thích cơ chế (vì sao xếp chữ = xếp thời gian, vì sao cần danh sách loại cố định).",
+      "nguon": null,
+      "de_xuat": "Tách thành 2-3 heading dạng mệnh đề, vd. \"Ngày đứng đầu thì xếp tên cũng là xếp thời gian\", \"Tên trùng là lúc tệp bị mất\"; cắt list trùng với paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "Tên tệp là nhãn gáy hồ sơ: cùng một khuôn thì người lẫn luồng tự động đều tìm ra.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu ẩn dụ lặp ở subtitle, oneLiner và summary.keyIdea; keyTakeaways chép gần nguyên list ở sections[4].",
+      "nguon": null,
+      "de_xuat": "Giữ ẩn dụ ở một chỗ; viết lại keyIdea/keyTakeaways để thêm góc nhìn (vd. chi phí của một tên kể chuyện).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Cả 5 tệp ra đúng khuôn, trừ một tệp không có ngày",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tự mâu thuẫn (\"cả 5 ... trừ một\").",
+      "nguon": null,
+      "de_xuat": "\"Bốn trong năm tệp ra đúng khuôn; tệp còn lại không có ngày...\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[3].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có khối mã. Chạy sorted() kiểm khẳng định xếp tên = xếp thời gian: đúng khi đệm 0, sai với 2025-2-03."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Mọi choice.next trỏ tới nút có thật."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống mở đầu (ba tệp \"final\") và scenario chạy thử năm tệp trước khi bật cho 400 tệp gắn sát việc thật của người học.",
+  "giong_van": "Câu ngắn, tự nhiên, ít thuật ngữ; nhưng mỏng về cơ chế và ý \"khi nào, với ai, là gì\" lặp ở năm trường."
+}

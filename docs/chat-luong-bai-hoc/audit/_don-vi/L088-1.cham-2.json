@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "nhan-viec-gap-luc-dang-ban",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 68.75,
+    "critical": false,
+    "ly_do_chinh": "Bài không có mã nên không có gì để chạy; nội dung đúng và scenario tốt, nhưng quiz[1].explanation gọi đáp án theo vị trí ('Câu đầu cho sếp thấy cái giá') trong khi correct = 3 sau khi đảo (High). Ba bước giống nhau lặp lại ở diagram, list và flow, ý 'lựa chọn thay vì chữ vâng' lặp qua lead/keyTakeaways/closing; bài có chỗ vênh nhau giữa 'hai phút' và 'báo anh trong 15 phút', và không nói khi nào nên nhận ngay."
+  }
+]

@@ -1,0 +1,78 @@
+{
+ "slug": "doc-cham-diem-danh-gia-khach",
+ "id": 2085,
+ "unit": "L090-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 3,
+  "T3": 3,
+  "T4": 3,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 75.0,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[1].options[2]",
+   "quote": "Đọc năm đánh giá gốc trong nhóm đó",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng 34 ký tự bên cạnh ba nhiễu 57-65 ký tự (ngoài dải ±20% của luật 6); đáp án đúng là phương án ngắn nhất duy nhất ở 3/5 câu quiz (q1, q2, q3) và cả câu mở đầu — loại phương án ngắn nhất là một mẹo đoán.",
+   "nguon": null,
+   "de_xuat": "Viết đáp án q1 đủ ý (ví dụ 'Mở năm đánh giá gốc trong nhóm đó và đọc xem chúng có thật nói về chờ lâu') hoặc rút ngắn một nhiễu; ở q2, q3 kéo dài phương án nhiễu ngắn nhất.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].items[2]",
+   "quote": "Đếm số đánh giá mỗi nhóm bằng bảng tính nếu cần con số chính xác.",
+   "loai": "bien-tap",
+   "vi_sao": "list (sections[7]) → comparison (sections[8]) → callout liền nhau không có đoạn nối; heading 'Cách giao việc cho AI' là nhãn chứ không phải mệnh đề.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu nối giữa list và comparison (vì sao đếm và quyết định thuộc phần bạn), đổi heading thành mệnh đề như 'Dặn AI trích nguyên văn để bạn kiểm được'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "explanation",
+   "quote": "Đọc thử vài đánh giá gốc trong mỗi ngăn là cách duy nhất cho bạn thấy AI có hiểu đúng hay không.",
+   "loai": "ky-thuat",
+   "vi_sao": "Đọc 3-5 đánh giá mỗi nhóm chỉ bắt được lỗi xếp nhầm khá phổ biến; bài không nói giới hạn của mẫu nhỏ (nhóm 12 đánh giá đọc 5 vẫn có thể sót) và gọi đây là 'cách duy nhất'.",
+   "nguon": null,
+   "de_xuat": "Nói rõ: đọc vài đánh giá mỗi nhóm bắt được lỗi xếp nhầm phổ biến, không chứng minh nhóm đúng hoàn toàn; nhóm sắp dẫn tới quyết định lớn thì đọc hết.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "whyItMatters",
+   "quote": "Không ai đọc hết nên quán thường chỉ nhớ hai đánh giá gay gắt nhất.",
+   "loai": "bien-tap",
+   "vi_sao": "Ý 'chỉ nhớ đánh giá ồn nhất' lặp ở whyItMatters, sections[3] ('dễ nhớ lời chê gay gắt nhất'), và ý 'AI xếp, bạn kiểm phiếu gốc' lặp ở summary.keyIdea, closing.lines[0], feynman.oneLiner, keyTakeaways[0].",
+   "nguon": null,
+   "de_xuat": "Để closing thêm góc nhìn mới, ví dụ ngăn đông nhất chỉ đáng tin sau khi đã sửa cách xếp.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[11].nodes.s2.choices[0].label",
+   "quote": "Báo ngay cho bếp trưởng thêm người pha chế",
+   "loai": "bien-tap",
+   "vi_sao": "Pha chế ở quán cà phê thường không thuộc bếp trưởng; nên là 'chủ quán' hoặc 'quản lý ca'.",
+   "nguon": null,
+   "de_xuat": "Đổi thành 'Báo ngay cho chủ quán thêm người pha chế'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Quiz và scenario đánh đúng các sai lầm thật khi dùng AI tổng hợp: tin con số phần trăm AI tự báo, coi chạy lại cho cùng kết quả là kiểm, và gộp 'quên món' vào 'chờ lâu'.",
+ "giong_van": "Ẩn dụ chồng phiếu góp ý xuyên suốt và tự nhiên, câu ngắn; vài heading là nhãn và ý 'AI xếp, bạn kiểm' lặp nhiều trường."
+}

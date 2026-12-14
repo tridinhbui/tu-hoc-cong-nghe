@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "doc-kich-ban-ai-viet-truoc-khi-bam-chay",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lõi lời buộc đúng: trong Google Sheets, onEdit chạy một lần cho mỗi lần sửa được xác nhận chứ không theo từng phím gõ, và ô do kịch bản ghi không kích trigger. Nên câu 'một thao tác gõ có thể kích nhiều lần chạy' sai nếu đọc theo nghĩa đen. Nhưng mức High bị thổi phồng. (1) Bài không gắn với nền tảng nào: cả bài không nhắc Apps Script hay onEdit. (2) Câu ngay trước đó, 'Sự kiện thay đổi bắn ra với mỗi lần sửa', đúng với cơ chế. 'Một thao tác gõ' có thể hiểu là gõ một loạt ô, ví dụ điền cả một dòng thì N ô thành N lần chạy; đó chính là rủi ro thật. (3) Đáp án được đánh dấu vẫn là phương án đúng duy nhất trong bốn, và không người học nào bị chấm sai. Đây là lỗi diễn đạt cơ chế trong lời giải, nên sửa câu chữ, chứ không phải lỗi đáp án.",
+    "bang_chung": "https://developers.google.com/apps-script/guides/triggers : 'runs automatically when a user changes the value of any cell'; 'Script executions and API requests don't cause triggers to run.'"
+  },
+  {
+    "slug": "cap-quyen-cho-kich-ban-va-nhung-quyen-nen-tu-choi",
+    "where": "quiz[2].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Một phần đúng. Muốn thử kịch bản trên bản sao thì phải uỷ quyền trước, vì kịch bản cần uỷ quyền mới truy cập được dữ liệu. Cũng có mâu thuẫn thứ tự với flow của chính bài ('Cấp rồi thử trên bản sao'), với diagram và với nút 'good' của scenario ('bạn cấp và thử trên bản sao'). Vẫn có cách đọc chấp nhận được: cấp quyền cho bản dùng thật sau khi đã thử trên bản sao (kịch bản gắn với bản sao là một project riêng, uỷ quyền riêng). Phần còn lại của lời buộc thì sai: nhiễu 'Ngay lần đầu, để kịch bản chạy thử và biết nó cần quyền gì' KHÔNG gần đúng. Câu hỏi là 'khi nào nên CẤP quyền', và phương án đó là cấp ngay trước khi đối chiếu, đúng hành vi mà scenario của bài đánh dấu 'bad_ok'. Xem hộp thoại rồi huỷ không phải là cấp. Đáp án được đánh dấu vẫn là phương án tốt nhất, nên không ai bị chấm sai. Nên sửa câu chữ, ví dụ 'khớp với việc cần làm, rồi cấp và thử trên bản sao trước khi dùng thật'. Không phải lỗi High.",
+    "bang_chung": "https://developers.google.com/apps-script/guides/services/authorization : 'If a script needs authorization, an authorization dialog appears when it is run.'; 'After the script is authorized, it can access the requested data'"
+  }
+]

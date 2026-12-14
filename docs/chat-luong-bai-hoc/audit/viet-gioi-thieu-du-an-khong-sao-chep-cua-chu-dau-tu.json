@@ -1,0 +1,97 @@
+{
+  "slug": "viet-gioi-thieu-du-an-khong-sao-chep-cua-chu-dau-tu",
+  "id": 2128,
+  "unit": "L094-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "AI không tự truy cập trang web của chủ đầu tư giúp bạn",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với các trợ lý AI có tìm kiếm/duyệt web, vốn phổ biến. Khi đó nhiễu 'Thông tin AI lấy từ trang web của chủ đầu tư' có thể đúng, và đáp án 'Chi tiết bịa' không còn chắc - người học dùng AI có duyệt web bị dạy một khẳng định sai về công cụ của mình. Điều đúng cần dạy là: chi tiết không có trong nguồn bạn đưa thì chưa kiểm, phải xoá hoặc tự kiểm.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành 'Chi tiết không có trong nguồn bạn đưa, phải xoá hoặc tự kiểm trước khi gửi' và bỏ câu 'AI không tự truy cập trang web'; nếu muốn giữ, viết 'kể cả khi AI tra web, bạn không biết nó lấy từ đâu'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Dán cả tài liệu sẽ bị chủ đầu tư biết ngay",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô căn cứ, không ai hiểu bài chọn; cùng câu có 'Từng phần ngắn thì AI chắc chắn không bao giờ sai' cũng là nhiễu tuyệt đối dễ loại. Câu thực chất chỉ còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì dán cả 40 trang thì AI chỉ tóm phần đầu và bỏ phần pháp lý' hoặc một lo ngại thật về bảo mật tài liệu nội bộ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Chi tiết đúng vì dự án nào cũng có tiện ích tương tự",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu; cùng câu, đáp án đúng ngắn và rõ. Ba trong năm câu quiz có ít nhất một nhiễu gần vô nghĩa nên T5 thấp.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'Chi tiết AI suy từ phân khúc cao cấp của dự án, giữ lại nhưng ghi là dự kiến'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Câu loại hai nghe hay nhưng không có ai chịu trách nhiệm cho nó.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế bài dạy (vì sao AI thêm chi tiết, vì sao chia nhỏ tài liệu giúp đối chiếu) chỉ được nêu một câu ở quiz/flow; tiêu chí phân loại 'ở đâu, bao nhiêu, khi nào' tốt nhưng không bàn ca khó: câu có số mà vẫn là hứa ('lợi nhuận 8%/năm'), tiến độ dự kiến cũng là lời hứa về tương lai.",
+      "nguon": null,
+      "de_xuat": "Thay list sections[4] (nhắc lại paragraph) bằng paragraph về ca giáp ranh và vì sao AI điền chi tiết để câu văn đầy đặn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[3]",
+      "quote": "Lời quảng bá thì không viết dưới tên bạn; nếu khách quan tâm thì hỏi chủ đầu tư bằng văn bản.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'gạch câu hứa / hỏi chủ đầu tư bằng văn bản / chi tiết không có là bịa' lặp gần nguyên văn ở whyItMatters, explanation, list, flow, callout, keyTakeaways, summary, closing và realWorldExample; chỉ một heading nên list → aiLab → flow → callout là chuỗi liệt kê.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyTakeaways để thêm góc nhìn (trách nhiệm pháp lý của người chuyển lời hứa), không chép keyIdea.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "Không dán thông tin cá nhân của khách hay hợp đồng thật vào AI.",
+      "loai": "su-pham",
+      "vi_sao": "Bài bảo dán tài liệu chủ đầu tư vào AI mà không nói tới việc tài liệu nội bộ/chưa công bố có thể không được phép đưa lên công cụ bên ngoài; cảnh báo chỉ có ở dòng phụ, chỉ về dữ liệu khách.",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow sections[6].steps[0].detail: chỉ dán phần tài liệu đã công bố công khai.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].responses",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã. Đã kiểm aiLab: mỗi part có đúng một option good; response đủ ba phần không chứa câu hứa, response thiếu thì chứa câu hứa/chi tiết bịa, khớp mục đích."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không tự truy cập trang web của chủ đầu tư giúp bạn — Cần tra: các trợ lý AI phổ biến ở 2026-11 có bật tìm kiếm web mặc định không; khẳng định này sai với công cụ có duyệt web."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tiêu chí phân loại câu 'ở đâu, bao nhiêu, khi nào' và khối aiLab cho thấy rõ ba cách nhờ AI dẫn tới ba bản khác nhau, gắn chặt với việc thật của người môi giới.",
+  "giong_van": "Tự nhiên, câu ngắn, đúng giọng nghề; nhưng cùng một lời khuyên 'gạch câu hứa' nhắc ở gần như mọi trường và quiz có nhiều nhiễu dễ loại."
+}

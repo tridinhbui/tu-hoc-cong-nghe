@@ -1,0 +1,159 @@
+{
+  "slug": "tong-ket-cau-truc-du-lieu-va-thuat-toan",
+  "id": 262,
+  "unit": "L021-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].task",
+      "quote": "Mã hiện chỉ sắp xếp theo số phụ thuộc - đúng với ví dụ nhỏ, sai với chuỗi phụ thuộc dài",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: starter in \"core db ui api app\" cho ví dụ nhỏ, còn expectedOutput là \"core db api ui app\" - nên câu \"đúng với ví dụ nhỏ\" là sai. Tệ hơn, \"core db ui api app\" vẫn là một thứ tự cài hợp lệ, và luật \"hoà thì theo tên\" không nói rõ là phải luôn lấy gói sẵn sàng có tên nhỏ nhất. Một cài đặt Kahn đúng theo gợi ý 2 (hàng đợi FIFO, khởi đầu sắp theo tên) in \"core db ui api app\" và \"d w x y c z b a\" - trượt cả hai dòng đầu dù đã làm đúng kỹ năng sắp xếp tô-pô.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ luật hoà trong task (\"mỗi bước, trong các gói đã sẵn sàng, cài gói có tên nhỏ nhất\"), sửa gợi ý 2 thành \"tập sẵn sàng, luôn lấy tên nhỏ nhất\" thay vì \"hàng đợi\", và bỏ câu \"đúng với ví dụ nhỏ\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì độ phức tạp không tính được thời gian mà chương trình chờ mạng hoặc ổ đĩa",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này cũng đúng: phân tích độ phức tạp đếm số bước tính, không đo thời gian chờ mạng hay ổ đĩa, và đó là một lý do có thật khiến phải đo. Người hiểu bài bảo vệ được câu này, còn explanation không nói vì sao nó sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ \"Vì độ phức tạp chỉ đúng khi n lớn hơn một triệu phần tử\", hoặc nói rõ trong explanation vì sao I/O không phải đáp án mong đợi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Đổi từ bậc hai sang tuyến tính thì ở một nghìn phần tử nhanh gấp nghìn lần, ở một triệu thì gấp triệu lần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tỷ số n²/n = n chỉ đúng khi hai bản có cùng hằng số; chính biểu đồ sections[12] của bài dùng 20n, cho ra gấp 50 lần ở n = 1000, và bài 251 dạy rằng tuyến tính hằng số lớn có thể chậm hơn bậc hai. Câu này lặp lại nguyên ở quiz[1].explanation mà không có điều kiện.",
+      "nguon": null,
+      "de_xuat": "Viết \"nhanh hơn cỡ n lần nếu hằng số tương đương - với hằng số 20 như biểu đồ dưới thì vẫn gấp 50 lần ở một nghìn phần tử, và khoảng cách tiếp tục mở ra\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].lines[1]",
+      "quote": "Chặng sau xây trên nền này: dữ liệu rời khỏi bộ nhớ và đi vào cơ sở dữ liệu",
+      "loai": "su-pham",
+      "vi_sao": "Theo lib/track-stages.ts, chặng ngay sau Chặng 6 là Chặng 7 \"API đơn giản như gọi món\"; cơ sở dữ liệu là Chặng 8. Câu nối sang chặng sau giới thiệu sai nội dung người học sắp gặp.",
+      "nguon": null,
+      "de_xuat": "Nối sang API ở Chặng 7 (JSON là cây/bảng băm lồng nhau) hoặc nói \"hai chặng nữa\" cho cơ sở dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Cấu trúc nào bạn sẽ gặp lại nhiều nhất ở các chặng sau?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections[9]) liệt kê ngang hàng bốn cấu trúc - cây, bảng băm, hàng đợi, đồ thị - và realWorldExample còn nêu hàng đợi; khẳng định \"nhiều nhất\" chỉ có trong explanation. Câu hỏi đo việc nhớ cấu trúc khoá học, không đo hiểu.",
+      "nguon": null,
+      "de_xuat": "Hỏi theo kiểu áp dụng: \"Bộ nhớ đệm cần tra theo khoá và bỏ mục cũ khi đầy - nó dựng trên cấu trúc nào của chặng này?\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Tra bảng độ phức tạp mỗi khi chọn một cấu trúc dữ liệu cho bài toán mới",
+      "loai": "quiz",
+      "vi_sao": "Chính bài khuyến khích tra lại (\"Tất cả tra lại được trong ba mươi giây khi cần\", sections[10]) và coi việc cố nhớ bảng là sai lầm; vì vậy tra bảng khi chọn cấu trúc là hành vi bài ủng hộ, khó gọi là sai. Nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi thành sai lầm thật, ví dụ \"Chọn cấu trúc có độ phức tạp tốt nhất trên giấy mà không hỏi thao tác nào chạy nhiều\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Chỉ mục cơ sở dữ liệu là cây cân bằng của bài 246, chỉ ở quy mô đĩa thay vì bộ nhớ.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối comparison (sections[10]) mà không có paragraph nối - vi phạm luật hình dạng 1; hai khối nói hai chuyện khác nhau (nối chặng sau / thứ quên và thứ giữ).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list nói vì sao các cấu trúc này quay lại dưới tên khác, rồi mới sang so sánh thứ quên/thứ giữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.pr.text",
+      "quote": "Một đồng nghiệp gửi yêu cầu gộp mã",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ Anh phổ biến bị dịch tự chế, không kèm từ gốc: \"yêu cầu gộp mã\" (pull request), \"bộ nhớ đệm\" (cache), \"chỉ mục\" (index), \"đống\" (heap) - chuẩn mục 6 yêu cầu giữ nguyên hoặc kèm từ gốc.",
+      "nguon": null,
+      "de_xuat": "Dùng \"pull request\", \"cache\", \"index\", \"heap\" hoặc kèm từ gốc trong ngoặc ở lần đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Chi tiết của từng thuật toán sẽ mờ đi, và điều đó bình thường. Ba ý tưởng dưới đây thì không",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng câu với lead (\"Phần lớn chi tiết sẽ mờ đi theo thời gian, và điều đó hoàn toàn bình thường. Ba ý tưởng dưới đây thì không.\"); quiz[0..2].explanation chép gần nguyên các đoạn thân bài; \"ba mươi giây\" và \"năm giây\" lặp ở explanation, practicePrompt, comparison, quiz[4], closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại whyItMatters theo góc khác (hệ quả khi thiếu phản xạ), và để explanation của quiz nói vì sao nhiễu sai thay vì chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].caption",
+      "quote": "Dưới n = 20 bản đổi bậc còn chậm hơn",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng khi so với vòng lặp gốc n², nhưng so với bản tối ưu vặt n²/2 thì 20n chỉ thắng từ n = 40; câu không nói đang so với đường nào.",
+      "nguon": null,
+      "de_xuat": "\"Dưới n = 20 bản đổi bậc chậm hơn bản gốc, dưới n = 40 chậm hơn cả bản tối ưu vặt\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong đợi: in \"core db ui api app\" / \"d w x y a b c z\" / \"c a b\"; nhưng dòng 1 cũng là thứ tự hợp lệ, trái với câu task \"đúng với ví dụ nhỏ\"."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng expectedOutput ba dòng."
+    },
+    {
+      "where": "sections[11] exercise.hints[1]",
+      "ket_qua": "lech",
+      "ghi_chu": "Cài đặt Kahn với hàng đợi FIFO theo đúng gợi ý in \"core db ui api app\" và \"d w x y c z b a\" - thứ tự hợp lệ nhưng bị chấm trượt."
+    },
+    {
+      "where": "sections[12] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính tay: x*x = 20*x tại x = 20, x*x/2 = 20*x tại x = 40; không NaN ở hai đầu 0 và 100."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "do-phuc-tap-va-ky-hieu-o-lon",
+      "noi_dung": "Bài 251 dạy \"Một thuật toán tuyến tính với hằng số lớn có thể chậm hơn một thuật toán bậc hai với hằng số nhỏ\", còn bài này khẳng định không điều kiện rằng đổi bậc hai sang tuyến tính nhanh gấp nghìn lần ở một nghìn phần tử."
+    }
+  ],
+  "diem_manh": "Biểu đồ n² - n²/2 - 20n và tình huống review bản tối ưu thủ thuật bit cho thấy đúng ý \"bậc trước, đo trước, dừng khi đủ\" bằng con số và quyết định cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, heading Một/Hai/Ba thành mạch, nhưng nhiều thuật ngữ Anh bị dịch tự chế và cùng vài câu (ba mươi giây, năm giây, chi tiết sẽ mờ đi) lặp ở nhiều trường."
+}

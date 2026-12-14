@@ -1,0 +1,46 @@
+{
+  "unit": "L125-2",
+  "claims": [
+    {
+      "slug": "doc-nhat-ky-chay-tim-buoc-that-bai",
+      "where": "quiz[1].explanation",
+      "quote": "Mặc định luồng dừng ở bước đầu tiên lỗi, nên bước sau chưa chạy.",
+      "claim": "Mặc định luồng dừng ở bước đầu tiên lỗi, bước sau chưa chạy.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.n8n.io/workflows/components/nodes/", "trich": "Stop Workflow: Halts the entire workflow when an error occurs"},
+        {"url": "https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling", "trich": "Use Run after settings to specify what should happen if an action fails"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm một câu: hầu hết công cụ cho phép đổi hành vi này (n8n 'Continue', Power Automate 'Run after', Make/Zapier error handler) nếu người dựng đã bật.",
+      "ghi_chu": "Hành vi mặc định dừng-khi-lỗi đúng với Zapier, Make, n8n, Power Automate; nhưng mỗi công cụ đều có tuỳ chọn chạy tiếp/nhánh xử lý lỗi. Bài đã dùng 'Mặc định' và 'Thường là chưa' nên không sai. Trang n8n đã mở không nói rõ tuỳ chọn nào là mặc định; phần 'mặc định' dựa trên hiểu biết chung, không trích được nguyên văn. Hết hạn mức WebSearch giữa chừng nên chỉ dựa vào các trang đã mở bằng WebFetch."
+    },
+    {
+      "slug": "gioi-han-so-lan-chay-va-chi-phi-an",
+      "where": "sections[1].intro (khối feynman; cũng lặp ở sections[1].oneLiner và rows[0])",
+      "quote": "Luồng tự động cũng vậy: mỗi lần kiểm là một chuyến ra hộp thư, và công cụ đếm từng chuyến.",
+      "claim": "Công cụ tự động hoá tính mỗi lần kiểm của bộ kích hoạt (kể cả kiểm trống) vào hạn mức.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://help.zapier.com/hc/en-us/articles/8496196837261-How-is-task-usage-measured-in-Zapier", "trich": "check for new trigger events at a regular interval, but these polls never use tasks"},
+        {"url": "https://help.make.com/operations", "trich": "Watch New Rows ... 1 operation (one per check)"}
+      ],
+      "de_xuat": "Sửa thành: 'Tuỳ công cụ: có nơi (như Make) tính mỗi lần kiểm là một lượt dù không có dữ liệu mới; có nơi (như Zapier) lần kiểm trống không tốn lượt, chỉ hành động chạy mới bị đếm, nhưng gói thấp bị giới hạn nhịp kiểm.' Sửa tương ứng oneLiner 'Mỗi lần kiểm là một lượt bị đếm'.",
+      "ghi_chu": "Đúng với Make (thao tác trigger tính mỗi lần kiểm), sai với Zapier - công cụ phổ biến nhất - nơi lần kiểm polling không bao giờ tốn task. Khái quát hoá thành 'công cụ đếm từng chuyến' khiến người học dùng Zapier hiểu sai cách tính hạn mức. n8n và Power Automate chưa tra được do hết hạn mức tìm kiếm."
+    },
+    {
+      "slug": "gioi-han-so-lan-chay-va-chi-phi-an",
+      "where": "quiz[2].options[3] (phương án nhiễu; correct = 1)",
+      "quote": "Mỗi phút, vì đó là nhịp nhỏ nhất mà mọi công cụ cho phép",
+      "claim": "Mỗi phút là nhịp kiểm nhỏ nhất mà mọi công cụ cho phép.",
+      "ket_luan": "sai",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://zapier.com/pricing", "trich": "Polling time: Free 15 min, Professional 2 min, Team 1 min, Enterprise 1 min"}
+      ],
+      "de_xuat": "Không cần sửa phương án (nó được đánh dấu sai, đúng vai nhiễu). Nên kiểm lại lời giải 'Mỗi 30 giây và mỗi phút tốn lượt vô ích': trên Zapier gói Free nhịp tối thiểu là 15 phút, gói Professional 2 phút, nên 30 giây/1 phút có thể không chọn được, và lần kiểm trống không tốn lượt.",
+      "ghi_chu": "Là phương án nhiễu nên người học không bị dẫn sai. Thực tế nhịp tối thiểu phụ thuộc gói: Zapier Free 15 phút, Professional 2 phút, Team/Enterprise 1 phút (trang giá đã mở). Make gói Free thường 15 phút, gói trả phí 1 phút; n8n tự host có thể đặt theo giây - hai ý này chưa mở được nguồn chính thức do hết hạn mức tìm kiếm. Trích dẫn Zapier ở trên là tóm tắt bảng giá, không phải câu nguyên văn."
+    }
+  ]
+}

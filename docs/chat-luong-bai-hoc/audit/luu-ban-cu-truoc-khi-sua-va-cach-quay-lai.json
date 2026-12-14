@@ -1,0 +1,116 @@
+{
+  "slug": "luu-ban-cu-truoc-khi-sua-va-cach-quay-lai", "id": 2571, "unit": "L139-1", "doc_toan_van": true,
+  "scores": {"T1":2,"T2":2,"T3":3,"T4":2,"T5":2,"T6":3}, "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[0]",
+      "quote": "Chép file thành bản có ghi ngày rồi mới sửa trên bản chép",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá của câu mở đầu bảo sửa trên bản chép, trong khi chính explanation của nó coi bản có ngày là điểm quay về ('mở lại bản cũ'), và diagram[1] ('Nhờ AI sửa trên bản đang dùng'), flow sections[6].steps[1], practicePrompt.options[0] và application đều dạy điều ngược lại: giữ bản chép nguyên vẹn, sửa trên bản đang dùng. Làm theo câu mở đầu thì bản tên 'truoc-khi-sua' lại là bản đã sửa - đúng kiểu nhầm bản mà quiz[3] cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Sửa phương án đúng thành 'Chép file thành bản có ghi ngày rồi mới sửa trên bản đang dùng' cho khớp với phần còn lại của bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Công cụ không tự ghép file, và AI chỉ đọc thứ bạn dán vào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với các công cụ AI được cấp quyền đọc thư mục hoặc ổ đĩa (agent trong trình soạn mã, trợ lý gắn với kho tài liệu trên mây): chúng đọc được nhiều file cùng lúc. Vì vậy nhiễu 'AI sẽ tự đọc cả hai file và trả lời lẫn thông tin hai bản' là một rủi ro có thật, một người hiểu bài có thể bảo vệ nó - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu đó bằng một hiểu nhầm thật sự sai, và bỏ vế 'AI chỉ đọc thứ bạn dán vào' khỏi explanation (hoặc viết 'khi bạn chỉ dán nội dung vào khung chat').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Nếu bản sửa làm hỏng thêm, không còn gì để quay về.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: bảng tính và văn bản trên mây (và file đồng bộ có lịch sử phiên bản) vẫn giữ các phiên bản trước sau khi lưu đè. Bài chỉ nhắc lịch sử phiên bản ở nửa câu trong callout, nên người học dùng công cụ trên mây được dạy một rủi ro không đúng với họ và không được chỉ đường lui sẵn có.",
+      "nguon": null,
+      "de_xuat": "Viết 'có thể không còn gì để quay về, hoặc phải lục lịch sử phiên bản để tìm' và dạy một câu về cách mở lịch sử phiên bản như đường lui thứ hai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[3].detail",
+      "quote": "Hỏng thì mở bản chép và đặt lại làm bản đang dùng.",
+      "loai": "su-pham",
+      "vi_sao": "Với file dùng chung (chính ví dụ của realWorldExample), thay bản đang dùng bằng bản chép làm mất các chỉnh sửa của đồng nghiệp từ lúc chép và có thể làm hỏng đường dẫn chia sẻ tới file gốc. realWorldExample thì làm khác ('chép lại dữ liệu'), nhưng bài không nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Nêu trong callout 'Với file dùng chung': chép phần dữ liệu từ bản cũ về file đang dùng thay vì thay cả file.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "Hoàn thành cách thứ ba để nó thật sự là một bản sao đầy đủ, có cả các danh sách lồng bên trong.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập về copy/deepcopy đối tượng Python rời mạch một bài dạy người dùng văn phòng chép file bảng tính; với file thật không có 'bản sao nông'. Lời giải chỉ là đổi một từ copy.copy thành copy.deepcopy, và hints[1] đưa luôn đáp án ('Dùng copy.deepcopy(b)').",
+      "nguon": null,
+      "de_xuat": "Giữ khối (vị trí là khoá dữ liệu) nhưng đổi nội dung sang tình huống file: ví dụ hàm 'lưu bản cũ' chỉ ghi tên mới cho cùng đối tượng, và người học phải tạo bản tách hẳn rồi chứng minh bằng đầu ra; bỏ gợi ý đưa thẳng đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì lịch sử phiên bản luôn bị xoá ngay khi bạn đóng file lại",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của câu này đều là khẳng định tuyệt đối ('luôn bị xoá', 'không bao giờ ghi lại', 'chỉ dành cho người quản trị'), cùng mở bằng 'Vì' trong khi đáp án không, nên bị loại theo hình thức. Explanation còn viết 'đều không đúng ở mọi công cụ', câu ngụ ý chúng đúng ở vài công cụ.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu là hiểu nhầm thật: 'Vì lịch sử phiên bản chỉ giữ bản cuối của mỗi ngày' hay 'Vì khôi phục từ lịch sử sẽ xoá các thay đổi của người khác'; sửa explanation thành 'không đúng với phần lớn công cụ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "bao-cao-thang-9-2026-09-30-truoc-khi-sua",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dài gấp đôi các nhiễu và là tên duy nhất có ngày; câu hỏi chỉ kiểm nhận diện, không kiểm áp dụng (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Cho một nhiễu cũng có ngày nhưng sai trạng thái hoặc sai định dạng ngày (ví dụ 'bao-cao-thang-9-30-9' dễ nhầm năm/tháng), để câu hỏi kiểm vì sao chứ không kiểm hình dạng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ba thói quen nhỏ",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn, thân bài chỉ một paragraph hai câu và một list ba ý; không có phần giải thích cơ chế (vì sao bản sao phải có trước, vì sao tên có ngày giúp chọn đúng bản), nên bài mỏng so với 15 phút.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề ('Bản lưu chỉ có ích khi bạn tìm lại được đúng nó') và thêm paragraph nối sau list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Phần lớn các lần sửa hỏng không hỏng vì AI kém, mà vì người dùng không còn bản cũ.",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định thống kê không có căn cứ, và lập luận lẫn lộn: không có bản cũ không làm bản sửa hỏng, nó chỉ làm việc sửa lại tốn kém.",
+      "nguon": null,
+      "de_xuat": "'Bản sửa tệ là chuyện thường; thứ biến nó thành cả buổi chiều là không còn bản cũ.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where":"sections[11] exercise.starter","ket_qua":"khop","ghi_chu":"Chạy được; dòng copy.deepcopy in 'quay lai duoc: False' nên trượt như mong đợi."},
+    {"where":"sections[11] exercise.solution","ket_qua":"khop","ghi_chu":"In đúng từng ký tự expectedOutput; giải thích copy.copy chỉ sao lớp ngoài khớp với đầu ra (tên giữ, số tiền bị nhân đôi)."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug":"cong-thuc-lan-lon-kieu-so-va-chu-trong-o","noi_dung":"closing bài kia dạy 'sửa trên bản sao, rồi đối chiếu', khớp với openingOptions[0] nhưng ngược với flow, diagram và practicePrompt của bài này (sửa trên bản đang dùng, giữ bản chép làm điểm quay về)."}
+  ],
+  "diem_manh": "aiLab cho thấy một yêu cầu AI hẹp phạm vi kèm danh sách ô đổi cũ/mới, một thói quen cụ thể người học dùng được ngay.",
+  "giong_van": "Câu ngắn, ví dụ gần người dùng văn phòng, nhưng heading là nhãn và closing chép lại keyTakeaways."
+}

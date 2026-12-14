@@ -1,0 +1,113 @@
+{
+  "slug": "nha-thuoc-viet-loi-dan-tu-thong-tin-tren-hop",
+  "id": 2190,
+  "unit": "L101-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "nó đổi câu chữ chứ không có chỗ để thêm liều hay chỉ định",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định sai về hành vi của mô hình ngôn ngữ: được giao đoạn nguồn, AI vẫn có thể thêm liều, chỉ định, lưu ý. Chính bài chứng minh điều ngược lại ở realWorldExample (AI thêm 'uống sau bữa ăn sáng'), aiLab sections[5] (AI thêm 'hai viên mỗi lần'), quiz[1] và practicePrompt. Người học đọc lời giải câu mở đầu trước tiên và nhận một niềm tin sai mà phần sau phải gỡ.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Đưa nguồn vào thu hẹp việc của AI về câu chữ nên nó ít chỗ để bịa hơn - nhưng nó vẫn có thể tự thêm, nên bước soát từng câu là bắt buộc.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[1].text",
+      "quote": "Uống kèm một ly nước đầy.",
+      "loai": "dap-an",
+      "vi_sao": "Tờ gốc ghi 'uống với nhiều nước'; 'một ly nước đầy' đổi một lượng không định lượng thành một lượng cụ thể (một ly) - đúng loại 'thêm con số' mà callout sections[6] và quiz[3] của bài cấm. Đoạn này không được đánh dấu lỗi, nên người học áp dụng đúng quy tắc của bài và đánh dấu nó sẽ bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Uống với nhiều nước.' (giữ nguyên gốc) hoặc đánh dấu đoạn này là lỗi với giải thích 'tờ gốc không nói một ly'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì AI khi được giao một đoạn chữ cụ thể sẽ bám vào đoạn đó",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng khẳng định tuyệt đối ('sẽ bám') trong khi thân bài cho thấy AI vẫn tự thêm khi có nguồn; đồng thời là phương án dài nhất duy nhất của câu.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Vì có đoạn nguồn thì AI ít chỗ tự thêm hơn và bạn có cái để soát lại'; viết một nhiễu dài hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Đọc nguyên văn vẫn là đưa ra chỉ định thay người có chuyên môn.",
+      "loai": "quiz",
+      "vi_sao": "Mâu thuẫn với chính quy trình của bài: cả bài dạy chép lại đoạn 'cách dùng' (có liều) để dặn khách sau khi dược sĩ duyệt. Lý do đúng là câu hỏi gắn với bệnh cụ thể của khách nên liều chung trên tờ chưa chắc áp dụng; câu hỏi lại hỏi 'Bạn dùng tờ hướng dẫn thế nào?' trong khi đáp án không dùng tờ hướng dẫn.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Khách hỏi theo bệnh và tình trạng riêng, còn tờ chỉ ghi liều chung, nên đọc nguyên văn vẫn có thể sai với người này.' và sửa câu hỏi thành 'Bạn xử lý thế nào?'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Vì vậy ta đảo ngược cách làm: bạn đưa nguồn, AI chỉ đổi cách nói.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: thân bài không giải thích vì sao viết lại vẫn sinh thêm nội dung (mô hình tạo câu theo xác suất, câu 'thường đi kèm' thuốc dễ được thêm vào), nên không có cơ sở để người học biết cần soát loại chi tiết nào.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này thêm một đoạn: viết lại cũng là sinh chữ, nên những câu hay đi kèm (giờ uống, đối tượng, công dụng) dễ lọt vào; đó là ba loại cần soát trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Lấy chữ trên tờ hướng dẫn chính hãng, không lấy từ trí nhớ.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại flow sections[4], diagram và keyTakeaways, rồi đứng liền closing (hai khối liệt kê liền nhau không đoạn nối). Bài chỉ có một heading, nên đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph nói ba loại chi tiết AI hay tự thêm (liều, giờ uống, đối tượng) và vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Dược sĩ xác nhận rồi mới đưa khách.",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng nguyên văn với sections[8].items[3] ('Bước 4 - Dược sĩ xác nhận rồi mới đưa khách.') và gần trùng summary, diagram, closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại để thêm góc nhìn, ví dụ ghi ngày và tên hộp vào bản đã duyệt để biết khi nào phải duyệt lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Bài sau: nhận biết câu hỏi nào phải chuyển cho người có chuyên môn.",
+      "loai": "su-pham",
+      "vi_sao": "Nối bài sau chỉ bằng câu 'bài sau', không bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Nối bằng nội dung: câu hỏi 'tôi nên dùng bao nhiêu' ở quiz[2] chính là loại câu bài sau dạy nhận diện.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Câu hỏi 'tôi nên dùng bao nhiêu' là của dược sĩ, không phải của AI hay của bạn. — tra Luật Dược 2016 và quy định GPP hiện hành về ai tại quầy/nhà thuốc được tư vấn liều cho khách"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError và tình huống quầy thuốc cụ thể, sát việc người học sẽ làm, với quy trình dược sĩ duyệt rõ ràng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng bài theo khuôn mẫu chung, chỉ một heading và nhiều câu lặp giữa list, keyTakeaways, summary và closing."
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "viet-lai-mo-ta-mon-tren-menu",
+  "id": 2080,
+  "unit": "L090-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].responses[1].text",
+      "quote": "Không chứa gluten.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phản hồi này chỉ yêu cầu phần \"data\" đúng, nên người chọn đúng dữ kiện và đúng mục dị ứng nhưng sai mục giới hạn vẫn nhận được câu «Không chứa gluten» - đúng điều chính lựa chọn dị ứng của họ đã chặn. Phản hồi mâu thuẫn với lựa chọn người học vừa làm.",
+      "nguon": null,
+      "de_xuat": "Thêm một phản hồi cho tổ hợp data+allergy (không có lời cam kết gluten, nhưng có tính từ tô điểm), hoặc bỏ câu gluten khỏi phản hồi chỉ-data và để lỗi nằm ở tính từ/«gia truyền».",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Các dòng còn lại mô tả hương vị và khẩu phần, bạn kiểm bằng mắt khi bếp ra món.",
+      "loai": "ky-thuat",
+      "vi_sao": "Một trong các dòng còn lại là «Nước chấm chua ngọt pha theo công thức nhà làm» - đó là khẳng định về nguồn gốc (nhà làm hay mua sẵn), không phải hương vị, và không kiểm được bằng mắt; chính bài xếp loại khẳng định này vào nhóm \"nên nghi ngờ\".",
+      "nguon": null,
+      "de_xuat": "Viết lại: các dòng còn lại cũng cần bếp xác nhận nhưng sai thì chỉ gây phật lòng, còn dòng «không chứa» sai thì gây hại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.label",
+      "quote": "Mô tả bám dữ kiện",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list (ba cụm từ nên nghi ngờ) đứng liền khối comparison mà không có paragraph nối - vi phạm luật hình dạng 1 (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph ngắn giữa list và comparison nói vì sao ba nhóm cụm này cùng một gốc: AI điền chỗ trống bằng chữ quen của văn quảng cáo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: dòng mô tả trống hoặc hứa quá",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có hai heading, đều là nhãn (\"Vấn đề: ...\", \"Ba cụm từ nên nghi ngờ\"); đọc riêng heading không ra mạch lập luận. Cơ chế vì sao AI thêm lời hứa (điền chỗ trống bằng chữ quen của văn quảng cáo) chỉ được nêu trong một câu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. \"AI điền chỗ trống bằng chữ quen của văn quảng cáo\") và thêm một đoạn giải thích cơ chế: không có dữ kiện thì mô hình chọn cụm hay đi cùng tên món.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "AI viết mô tả, bếp xác nhận sự thật, menu chỉ hứa điều bếp làm được.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện gần như nguyên dạng ở closing («Bếp đưa sự thật, AI viết chữ, bếp đọc lại trước khi in.»), feynman.oneLiner và keyTakeaways cuối; «hỏi nhân viên» lặp ở ít nhất sáu trường. Vi phạm luật \"mỗi ý xuất hiện một lần\".",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. chi phí của một dòng sai so với một dòng trống) thay vì chép keyIdea.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì AI chỉ viết được tối đa 15 chữ trong một lần nhận yêu cầu từ bạn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; cùng loại với «Không phải lỗi, vì thịt bò nào cũng có thể gọi là nhập khẩu» (quiz[3]) và «AI dịch sai vì bạn viết bằng tiếng Việt không dấu» - bị loại ngay, làm câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. «Vì mô tả ngắn thì AI không thể thêm chi tiết sai» (tin rằng giới hạn độ dài thay được bước đối chiếu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì càng ngắn thì AI càng khỏi phải kiểm tra lại dữ kiện",
+      "loai": "bien-tap",
+      "vi_sao": "Chủ thể sai: việc kiểm dữ kiện là của người/bếp, không phải của AI; câu đọc như lỗi biên tập hơn là một nhầm lẫn được thiết kế.",
+      "nguon": null,
+      "de_xuat": "Đổi thành «Vì càng ngắn thì bạn càng khỏi phải đối chiếu lại với bếp».",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].responses[0].text",
+      "quote": "(Mọi chữ đều có trong công thức, còn lời nhắc dị ứng nằm ở đúng chỗ.)",
+      "loai": "su-pham",
+      "vi_sao": "Bản \"tốt\" bỏ mất cơm tấm và nước mắm - hai thành phần trong công thức - mà lời bình chỉ khen \"mọi chữ đều có trong công thức\"; bài không nói cắt bớt nguyên liệu để vừa 15 chữ cũng là một lựa chọn cần bếp đồng ý (dạng lỗi \"thiếu\" mà bài sau dạy).",
+      "nguon": null,
+      "de_xuat": "Thêm vào lời bình: bản này lược cơm và nước mắm để vừa 15 chữ - chấp nhận được vì tên món đã có \"cơm tấm\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ món ăn cụ thể (phở, bún chả, cơm tấm, gỏi cuốn) và hai aiLab lắp prompt bám đúng việc người học sẽ làm, với ranh giới an toàn dị ứng được nói rõ.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, có cảnh mở đầu sống động; nhưng heading là nhãn và ý \"bếp xác nhận, ghi hỏi nhân viên\" lặp ở quá nhiều trường."
+}

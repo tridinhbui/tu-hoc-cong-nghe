@@ -1,0 +1,122 @@
+{
+  "slug": "phong-kham-bang-gia-dich-vu-de-doc",
+  "id": 2187,
+  "unit": "L100-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].series[0].expr",
+      "quote": "calls * (6 - x) / 5",
+      "loai": "bien-tap",
+      "vi_sao": "Biểu đồ vẽ một quan hệ tuyến tính tự đặt giữa 'mức rõ' 1-5 (thang không đo được) và số cuộc gọi. Caption có ghi minh hoạ, nhưng nó không cho thấy cơ chế bài dạy (soát từng dòng, từng đơn vị) và đường thẳng chỉ là hệ quả của công thức tác giả viết (AGENTS.md mục Interactive luật 4: chart dành cho đại lượng thật).",
+      "nguon": null,
+      "de_xuat": "Thay bằng flow 'dán nguyên văn → dặn không đổi → so từng dòng → duyệt' có detail, hoặc chart từ số liệu thật nếu có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: bảng dày chữ khiến người bệnh gọi hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; nửa sau (aiLab, list, callout, comparison, scenario) không có heading nào. Cơ chế vì sao AI đổi số, gộp dòng, tự thêm ưu đãi chỉ được nêu ở explanation câu mở đầu, không giải thích trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần soát (ví dụ 'Ba kiểu lệch AI hay gây ra: đổi số, tự thêm dòng, gộp dịch vụ') và một paragraph giải thích vì sao các lỗi này không làm bảng trông sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì bảng luôn rẻ hơn giá thực tế nên khỏi hỏi nữa",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này và 'Vì bảng dài hơn nên người bệnh chán đọc và ngại gọi' không phải sai lầm thật (AGENTS.md luật 3); thêm nữa ba nhiễu đều mở bằng 'Vì' còn đáp án đúng thì không, nên nhìn hình thức là đoán được.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thật (ví dụ 'Vì bảng có thêm số điện thoại nên người bệnh nhắn thay vì gọi') và cho đáp án cùng dạng câu với nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "AI viết '250 triệu' vì hiểu sai đơn vị",
+      "loai": "quiz",
+      "vi_sao": "Lệch đơn vị được hỏi riêng một câu nhưng thân bài chỉ nhắc lướt 'kèm đơn vị' trong list và 'đơn vị đúng' trong comparison; aiLab spotError không có lỗi đơn vị nào, ví dụ duy nhất nằm trong quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một segment lỗi đơn vị vào aiLab spotError (ví dụ '250 nghìn' thành '250 triệu' hoặc '2.500.000') để người học tập bắt trước khi bị hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Bảng gọn chỉ có ích khi từng con số vẫn đúng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea 'Bảng gọn chỉ hữu ích khi mọi con số vẫn đúng bản gốc.'; list ở sections[6] cũng lặp gần nguyên keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn mới, ví dụ: bảng càng đẹp thì lỗi càng khó thấy, nên đẹp không phải bằng chứng đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Lệch đơn vị: con số đúng nhưng đơn vị sai, làm giá sai gấp nghìn lần",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 68 ký tự, ba nhiễu 45-47: dài nhất duy nhất, ngoài dải ±20% (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng chính lập luận sai của nó, không cắt đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_small.text",
+      "quote": "giá niêm yết ở cổng khác",
+      "loai": "bien-tap",
+      "vi_sao": "'Cổng khác' không rõ nghĩa (cổng vào khác của phòng khám? cổng thông tin trực tuyến?), làm hậu quả của nhánh sai khó hình dung.",
+      "nguon": null,
+      "de_xuat": "Viết rõ: 'giá niêm yết trên trang web của phòng khám là 180.000'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Trả lại thành hai dòng riêng đúng như bản gốc",
+      "loai": "quiz",
+      "vi_sao": "openingOptions và practicePrompt đều đặt đáp án ở vị trí 0 (không bị đảo khi dựng), và đáp án practicePrompt là phương án ngắn nhất duy nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi vị trí đáp án ở một trong hai trường và kéo dài nhiễu ngắn nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính calls*(6-x)/5 với calls 5/30/60, x 1..5: ra 5..1, 30..6, 60..12; không NaN, x=1 bằng đúng giá trị tham số như caption nói. Bài không có khối code/exercise."
+    },
+    {
+      "where": "practicePrompt.question",
+      "ket_qua": "khop",
+      "ghi_chu": "120.000 + 180.000 = 300.000; gói 480.000 trong aiLab khác 320.000 + 180.000 = 500.000, khớp lời giải 'tự đặt giá'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError dùng một bảng gốc cụ thể với ba kiểu lỗi thật (đổi số, tự thêm ưu đãi, tự gộp gói) nên người học tập đúng thao tác soát từng dòng.",
+  "giong_van": "Câu ngắn, rõ, giọng gần với quầy lễ tân, nhưng phần lớn bài là khối hướng dẫn liệt kê nối nhau dưới một heading duy nhất."
+}

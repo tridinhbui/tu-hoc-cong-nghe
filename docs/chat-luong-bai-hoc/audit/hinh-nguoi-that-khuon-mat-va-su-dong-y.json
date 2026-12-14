@@ -1,0 +1,129 @@
+{
+  "slug": "hinh-nguoi-that-khuon-mat-va-su-dong-y",
+  "id": 2336,
+  "unit": "L115-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "summary.keyIdea",
+      "quote": "dùng phải có phép và không bao giờ tạo giả",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài đặt luật tuyệt đối 'không bao giờ tạo' hình/giọng/lời người thật (cả comparison.right 'Không làm, dù có ghi chú AI', closing[1], keyTakeaways[2]) mà không có ngoại lệ đồng ý. Bài 2355 giong-noi-cua-nguoi-that-khong-tao-khong-nhai khoá đáp án 'Khi chính người đó đồng ý cụ thể, biết thông báo sẽ dùng ở đâu' cho câu 'Khi nào mới tạo giọng của một người thật', và bài kế tiếp ghi-chu-ai-da-dung-trong-anh-va-video quiz[4] khoá 'Xin phép đồng nghiệp đó và ghi rõ là giọng tổng hợp'. Ba bài liền chặng dạy hai luật khác nhau (AGENTS.md luật 5).",
+      "nguon": null,
+      "de_xuat": "Sửa thành: không tạo hình/giọng/lời người thật khi chưa có chính họ đồng ý cho đúng việc đó; có đồng ý thì vẫn ghi rõ là tạo bằng AI. Đồng bộ comparison.right, closing[1], keyTakeaways[2].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].task",
+      "quote": "chưa quyết định gỡ khi nào",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy lời xin phép phải nói rõ 'bao lâu sẽ gỡ' (list, flow, application), nhưng aiLab dựng tình huống chưa có thời hạn và các câu 'đúng' của tin nhắn mẫu không có thời hạn nào — người học được cho thấy một tin xin phép thiếu đúng điều bài vừa bắt buộc mà không ai nói ra.",
+      "nguon": null,
+      "de_xuat": "Cho bối cảnh có thời hạn (vd. 'gỡ sau đợt tuyển dụng') hoặc thêm vào lời giải của segment 30 ngày rằng tin vẫn phải nói thời hạn sau khi bạn quyết định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Nói rõ ba điều: ảnh dùng vào việc gì, đăng ở đâu, bao lâu sẽ gỡ.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'hỏi từng người, nói rõ nơi dùng và thời hạn' lặp gần nguyên văn ở openingOptions[0], explanation, quiz[0], keyTakeaways[0], summary.formula, list, flow, closing[0] và feynman — tám vị trí cùng một câu, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở list và flow; viết lại closing/keyTakeaways để thêm góc nhìn (vì sao hỏi riêng chứ không hỏi nhóm, vì sao phải có thời hạn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai việc khác nhau: xin phép và không làm",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; list và comparison đứng liền nhau không có đoạn nối (luật hình dạng 1). Phần 'vì sao' chỉ là một câu nêu ('khuôn mặt là của họ'), không có giới hạn (ảnh đám đông, sự kiện công cộng, ảnh đã in phát hành) hay căn cứ.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho từng bước lập luận (vì sao phải hỏi riêng, khi người ta rút lại) và một paragraph nối list với comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Hỏi từng người được chụp, nói rõ ảnh dùng ở đâu, bao lâu, và lưu lại câu đồng ý",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài nhất (79 ký tự) cạnh nhiễu 40 ký tự 'Xin trưởng phòng là đủ, thay mặt cả nhóm'; quiz[1] cũng vậy (77 vs 45). Ngược lại quiz[2] đáp án là ngắn nhất duy nhất (44 vs 64–67). Lệch dải ±20% (luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn bằng chính lập luận sai của nó (vd. 'Xin trưởng phòng là đủ vì trưởng phòng chịu trách nhiệm ấn phẩm của cả nhóm').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Tự chỉnh cho đẹp, vì ảnh đẹp hơn thì ai cũng vui",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, bị loại ngay; cùng câu có 'Chỉnh thoải mái vì ... công ty toàn quyền' là sai lầm thật, còn câu này và 'không báo ai' chỉ là cùng một ý viết hai lần.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Chỉ chỉnh nhẹ da và ánh sáng thì không cần hỏi vì vẫn là ảnh thật của họ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].steps[0].detail",
+      "quote": "Người chỉ thấy lưng hay rất nhỏ vẫn nên được cân nhắc.",
+      "loai": "su-pham",
+      "vi_sao": "Hơi lệch với quiz[4] khoá 'Dùng ảnh toàn cảnh; ai rõ mặt nổi bật thì hỏi lại': flow nói người rất nhỏ vẫn cần cân nhắc, quiz nói ảnh toàn cảnh rủi ro thấp và chỉ hỏi người rõ mặt. Thân bài không dạy tiêu chí 'rõ mặt' mà quiz hỏi.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài phân biệt người nhận ra được với người không nhận ra được, khớp với quiz[4].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Hình dung bạn mượn chiếc xe máy của đồng nghiệp đi việc.",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh trực giác tốt nhất của bài nằm trong khối feynman — bị đưa vào mục gập 'Học sâu hơn' cuối trang, phần lớn người học không thấy; phần hiển thị không có trực giác tương đương.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh mượn xe vào lead hoặc paragraph đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; đã đọc kỹ các khối aiLab/scenario (scenario: mọi nhánh đều tới ending, không vòng lặp)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Họ có quyền đổi ý. — căn cứ pháp lý hiện hành ở Việt Nam (Luật Bảo vệ dữ liệu cá nhân 2025 / Nghị định 13/2023 về rút lại sự đồng ý) và phạm vi áp dụng với ấn phẩm đã in, phát hành.",
+    "Đăng hết, vì đã ở nơi công cộng thì ai chụp cũng được — Bộ luật Dân sự 2015 Điều 32 khoản 2 có ngoại lệ cho hình ảnh từ hoạt động công cộng; cần tra xem dùng cho áp phích tuyển dụng (mục đích thương mại) có nằm ngoài ngoại lệ đó không để lời giải không bị phản bác."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "giong-noi-cua-nguoi-that-khong-tao-khong-nhai",
+      "noi_dung": "Bài 2355 cho phép tạo giọng người thật khi chính họ đồng ý cụ thể; bài này nói 'không bao giờ tạo giả', 'Không làm, dù có ghi chú AI'."
+    },
+    {
+      "slug": "ghi-chu-ai-da-dung-trong-anh-va-video",
+      "noi_dung": "quiz[4] bài 2337 khoá 'Xin phép đồng nghiệp đó và ghi rõ là giọng tổng hợp' — tức tạo giọng giống người thật là được khi có phép; bài này cấm tuyệt đối."
+    }
+  ],
+  "diem_manh": "Tình huống áp phích tuyển dụng xuyên suốt, aiLab bắt AI bịa thời hạn và bịa pháp luật, scenario có nhánh 'cắt người chưa trả lời' rất thực tế.",
+  "giong_van": "Câu ngắn, tự nhiên, nói như đồng nghiệp; nhưng chỉ một heading và cùng một câu 'hỏi từng người, nói rõ nơi dùng và thời hạn' lặp ở tám chỗ."
+}

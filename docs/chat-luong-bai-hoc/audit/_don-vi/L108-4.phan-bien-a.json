@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-bang-theo-doi-chi-phi-thang",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu trước liệt kê ba lỗi (nhập trùng, bỏ sót, xếp sai nhóm) rồi nói 'Cách bắt mọi lỗi kiểu này ... tự cộng tay và so với ô tổng'. So tổng bất biến khi một khoản đổi nhóm, nên không thể bắt lỗi xếp sai nhóm; quiz[2].explanation của chính bài nói 'dù tổng vẫn đúng'. Ngoài ra một khoản trùng và một khoản sót cùng số tiền cũng bù trừ nhau. Tuy vậy bài không hoàn toàn bỏ ngỏ: sections[4] bước 3 tách riêng việc 'xem các khoản được phân nhóm đúng chưa', và quiz[2] dạy sửa nhóm, nên rủi ro người học bỏ hẳn việc soát cột nhóm được giảm một phần; sections[6] 'Hai tổng khớp thì yên tâm' lại củng cố hiểu nhầm. Lỗi có thật nhưng hạ xuống Medium vì bài có chỗ khác sửa lại.",
+    "bang_chung": "Ví dụ: Grab 50.000 chuyển từ 'Đi lại' sang 'Ăn uống': tổng trước = tổng sau (sum không phụ thuộc nhóm). Trùng +200.000 và sót -200.000 cùng lúc: chênh = 0, hai tổng vẫn khớp. Trích sections[3]: 'một khoản bị xếp sai nhóm' ... 'Cách bắt mọi lỗi kiểu này gần như miễn phí'. Trích quiz[2].explanation: 'Phân nhóm sai làm báo cáo theo nhóm sai dù tổng vẫn đúng'. Giảm nhẹ: sections[4].steps[2].detail: 'xem các khoản được phân nhóm đúng chưa'."
+  }
+]

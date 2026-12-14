@@ -1,0 +1,29 @@
+{
+  "unit": "L103-4",
+  "claims": [
+    {
+      "slug": "truyen-thong-du-an-cuoi-chien-dich-noi-bo-tron-mot-thang",
+      "where": "quiz[1].explanation",
+      "quote": "AI không nhớ giữa các cuộc trò chuyện.",
+      "claim": "Các trợ lý AI không nhớ thông tin giữa các cuộc trò chuyện.",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+          "trich": "Memory is on by default for Free, Pro, Max, and Ultra plans"
+        },
+        {
+          "url": "https://openai.com/index/memory-and-new-controls-for-ChatGPT/",
+          "trich": "ChatGPT Free users outside the above regions will have memory enabled by default"
+        },
+        {
+          "url": "https://9to5google.com/2025/08/13/gemini-personal-context/",
+          "trich": "\"Your past chats with Gemini\" toggle is enabled by default"
+        }
+      ],
+      "de_xuat": "Thay bằng: \"Đừng dựa vào bộ nhớ của AI để giữ dữ kiện cứng giữa các cuộc trò chuyện: tính năng nhớ có thể bật hoặc tắt và không bảo đảm nhớ đúng.\" Phương án nhiễu quiz[1].options[1] vẫn sai vì lý do khác (bảng soát không làm AI nhớ), nên giữ nguyên được.",
+      "ghi_chu": "Từng đúng trước 2024-2025. Đến 2026-11: Claude bật bộ nhớ mặc định cho Free/Pro/Max/Ultra (trang hỗ trợ chính thức, đã mở); ChatGPT bật memory/reference chat history mặc định cho người dùng Free ngoài EEA/UK/CH từ 06/2025 (bài OpenAI xuất hiện trong kết quả tìm kiếm, chưa mở trực tiếp); Gemini bật 'past chats' mặc định theo báo chí 08/2025 (trang hỗ trợ Google không nêu mặc định). Khẳng định tuyệt đối trong lời giải nay sai; chỉ là chi tiết phụ của câu hỏi về bảng soát."
+    }
+  ]
+}

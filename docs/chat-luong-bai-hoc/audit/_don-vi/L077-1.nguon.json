@@ -1,0 +1,25 @@
+{
+  "unit": "L077-1",
+  "claims": [
+    {
+      "slug": "hoi-dung-cau-voi-bang-tong-hop",
+      "where": "sections[6].text",
+      "quote": "Copilot trong Excel và Gemini trong Google Sheets dựng được bảng tổng hợp từ một câu lệnh.",
+      "claim": "Copilot trong Excel và Gemini trong Google Sheets tạo được PivotTable/bảng tổng hợp từ một câu lệnh, và tên gọi hai tính năng còn đúng ở 2026-11.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.microsoft.com/en-us/office/get-started-with-copilot-in-excel-d7110502-0334-4b4f-a175-a73abdfc118a",
+          "trich": "Create and edit charts, PivotTables, and shapes"
+        },
+        {
+          "url": "https://support.google.com/docs/answer/14218565",
+          "trich": "You can create a pivot table to summarize data in a new sheet"
+        }
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm một vế ngắn: cả hai cần gói trả phí phù hợp (giấy phép Copilot trong Microsoft 365; gói Google Workspace hoặc Google AI đủ điều kiện).",
+      "ghi_chu": "Đã mở trực tiếp hai trang hỗ trợ chính thức bằng WebFetch (hết hạn mức WebSearch nên không tìm thêm). Trang Microsoft 'Get started with Copilot in Excel' liệt kê tạo/sửa PivotTable; trang Google 'Collaborate with Gemini in Google Sheets' có mục 'Create a new pivot table' với ví dụ câu lệnh. Trang Google ghi cần 'an eligible Google Workspace or Google AI plan'; trang Microsoft nói Copilot có thể không xuất hiện nếu gói Microsoft 365 không bao gồm."
+    }
+  ]
+}

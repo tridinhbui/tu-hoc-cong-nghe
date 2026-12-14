@@ -1,0 +1,34 @@
+{
+  "unit": "L110-4",
+  "claims": [
+    {
+      "slug": "du-an-nho-kiem-tra-mot-cau-tra-loi-den-tan-goc",
+      "where": "explanation; quiz[0].explanation",
+      "quote": "Trợ lý thường sai ở câu nó nói rất chắc, nên độ chắc trong câu chữ không đáng làm tiêu chí.",
+      "claim": "Lỗi của trợ lý tập trung ở câu nó diễn đạt chắc chắn / giọng chắc không phải tín hiệu tin được về độ đúng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2306.13063", "trich": "LLMs, when verbalizing their confidence, tend to be overconfident"},
+        {"url": "https://arxiv.org/abs/2207.05221", "trich": "larger models are well-calibrated on diverse multiple choice and true/false questions"}
+      ],
+      "de_xuat": "Giữ kết luận (không dùng độ chắc trong câu chữ làm tiêu chí chọn câu kiểm), nhưng đổi cách nói để không ngụ ý câu chắc thì sai nhiều hơn: 'Trợ lý nói rất chắc cả ở những câu sai, nên độ chắc trong câu chữ không đáng làm tiêu chí.'",
+      "ghi_chu": "Nghiên cứu ủng hộ vế 'giọng chắc không đáng tin' (độ tự tin bằng lời bị thổi phồng, khả năng dự đoán lỗi yếu), không ủng hộ vế 'lỗi tập trung ở câu nói chắc' - độ tự tin vẫn tương quan dương yếu với độ đúng, nhất là ở mô hình lớn. Câu tiếng Việt có thể đọc theo nghĩa đúng ('sai ngay cả ở chỗ nói rất chắc'), nên xếp dung kèm đề xuất sửa lời. Ngân sách WebSearch của lượt đã hết; nguồn lấy bằng cách mở trực tiếp trang arXiv đã biết."
+    },
+    {
+      "slug": "du-an-nho-kiem-tra-mot-cau-tra-loi-den-tan-goc",
+      "where": "sections[7].text; sections[5].parts[0].options[0].feedback; sections[5].responses[1].text",
+      "quote": "Bảo trợ lý 'kiểm lại câu trả lời của bạn' thường nhận về 'đều đúng'.",
+      "claim": "Yêu cầu trợ lý tự kiểm câu trả lời của nó thường chỉ nhận về xác nhận 'đều đúng'.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2310.01798", "trich": "LLMs struggle to self-correct their responses without external feedback"},
+        {"url": "https://arxiv.org/abs/2309.11495", "trich": "CoVe decreases hallucinations across a variety of tasks"},
+        {"url": "https://arxiv.org/abs/2207.05221", "trich": "encouraging performance, calibration, and scaling for P(True)"}
+      ],
+      "de_xuat": "Đổi thành câu có nguồn đỡ: 'Bảo trợ lý kiểm lại câu trả lời của chính nó không đáng tin: nó có thể xác nhận cả câu sai, hoặc sửa câu đúng thành sai. Nó giúp được việc chép đoạn gốc và dựng bảng, còn kết luận đúng sai là của bạn.'",
+      "ghi_chu": "Vế cốt lõi (tự kiểm không có phản hồi bên ngoài không thay được đối chiếu nguồn) có nguồn đỡ: Huang và cs. thấy tự sửa nội tại không cải thiện, đôi khi làm kém đi. Nhưng hành vi cụ thể 'thường trả về đều đúng' không được đo trực tiếp trong nguồn tìm được, và tài liệu cho thấy tự kiểm có cấu trúc (CoVe, P(True)) bắt được một phần lỗi - nên không thể nói tự kiểm luôn xác nhận lại mọi câu. Không có nguồn bác bỏ nên không hạ thành sai. Ngân sách WebSearch của lượt đã hết; nguồn lấy bằng cách mở trực tiếp trang arXiv đã biết."
+    }
+  ]
+}

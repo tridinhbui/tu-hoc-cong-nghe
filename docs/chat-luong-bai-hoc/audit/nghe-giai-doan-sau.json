@@ -1,0 +1,122 @@
+{
+  "slug": "nghe-giai-doan-sau",
+  "id": 392,
+  "unit": "L036-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lý do kia đều đúng nhưng chúng là lợi ích phụ.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vì sao nên viết lại những gì mình biết ở giai đoạn này?\" không giới hạn \"lý do chính/quan trọng nhất\", trong khi lời giải tự nhận ba nhiễu đều đúng - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành \"Lý do chính...\" hoặc thay ba nhiễu bằng những lý do sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao nên viết lại những gì mình biết ở giai đoạn này?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không dạy rủi ro hiểu biết tập trung trong đầu một người; ý này chỉ có ở application.secondary và explanation của câu quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài về rủi ro tập trung và việc ghi lại lý do quyết định kiến trúc, hoặc đổi câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Không lựa chọn nào sai, nhưng chọn theo quán tính thì sau ba năm bạn ở đúng chỗ cũ",
+      "loai": "quiz",
+      "vi_sao": "Bài nói bốn hướng đều không sai, nhưng quiz[2] chấm sai \"Ở lại vì hệ thống cũ vẫn cần người bảo trì rất lâu\" và \"Chuyển sang quản lý\" - đều là lựa chọn hợp lệ nếu chọn có ý thức; explanation của quiz[2] không nói vì sao chúng sai.",
+      "nguon": null,
+      "de_xuat": "Để explanation quiz[2] nói rõ cái sai là bỏ qua phần nguyên lý chuyển được, không phải bản thân việc ở lại hay chuyển hướng; hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Trình bày phương án thay thế đầy đủ để đội có cơ sở so sánh trước khi đưa ra quyết định",
+      "loai": "quiz",
+      "vi_sao": "Đưa phương án thay thế và nêu tiền lệ (options[2]) là cách phản đối tốt được thừa nhận; explanation chỉ bác \"nói là không nên\", không nói vì sao hai nhiễu này kém hơn một dự đoán kiểm chứng được.",
+      "nguon": null,
+      "de_xuat": "Explanation nêu vì sao thiếu dự đoán cụ thể thì phương án thay thế/tiền lệ không kiểm chứng được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Năng lượng và thời gian, vì trách nhiệm ngoài công việc ở giai đoạn này thường nhiều hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu chồng lấn với đáp án đúng (đều xoay quanh thời gian có hạn); explanation chính nói \"bạn chỉ có một quỹ thời gian\", nên người học khó phân biệt.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một nút thắt khác hẳn, ví dụ thiếu bằng cấp hay thiếu chứng chỉ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "Đi sâu thêm vào mảng đã mạnh, để trở thành chỗ dựa cuối cùng ở mảng đó",
+      "loai": "su-pham",
+      "vi_sao": "Bốn hướng đi xuất hiện như list ngay sau đoạn về quán tính mà không có câu dẫn hay heading; khi nào chọn hướng nào, đánh đổi của từng hướng không được giải thích - cơ chế chỉ được nêu. Bài chỉ có một heading; callout về uy tín là chủ đề riêng không có heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading \"Bốn chỗ đặt thời gian, mỗi chỗ một cái giá\" với đoạn nói đánh đổi; thêm heading riêng cho phần uy tín.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Đến giai đoạn này bạn đã có đủ nền để học bất cứ thứ gì cần trong vài tuần",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức không điều kiện; nhiều mảng (ví dụ ML, bảo mật, hệ thống phân tán sâu) không học được trong vài tuần kể cả với mười năm nền.",
+      "nguon": null,
+      "de_xuat": "Viết có điều kiện: \"học được phần lớn thứ cần cho việc trong vài tuần\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì phần lớn hiểu biết đang nằm trong đầu một người, và đó là rủi ro cho cả đội",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài nhất ở quiz[0], quiz[2], quiz[3] và practicePrompt (practicePrompt 67 so với ba nhiễu 51) - 4/6 câu chấm có mẹo chọn dài nhất.",
+      "nguon": null,
+      "de_xuat": "Viết dài một nhiễu ở mỗi câu bằng chính sai lầm của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[1].text",
+      "quote": "nhưng thư chỉ tới một người nên phần lớn đội không thấy lý do",
+      "loai": "bien-tap",
+      "vi_sao": "Phản hồi này hiện khi phần người nhận sai, nhưng một trong hai lựa chọn sai là \"Chỉ nói miệng trong cuộc họp, không viết gì\" - không phải thư tới một người; lựa chọn đó cũng mâu thuẫn với đề bài \"nhờ AI soạn thư gửi cả đội\".",
+      "nguon": null,
+      "de_xuat": "Viết phản hồi chung cho cả hai lựa chọn sai, hoặc thay lựa chọn nói miệng bằng một người nhận khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế quán tính (\"mỗi lần nhận đều hợp lý, và không lần nào là quyết định\") và ý biến uy tín thành dự đoán kiểm chứng được được giải thích rõ, có aiLab thực hành đúng ý đó.",
+  "giong_van": "Câu gọn, tự nhiên, có hình ảnh tốt, nhưng ý \"không thiếu năng lực mà thiếu chỗ đặt thời gian\" lặp ở subtitle, whyItMatters, lead, explanation, keyIdea và closing."
+}

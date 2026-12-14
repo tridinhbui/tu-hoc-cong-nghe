@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "kiem-tra-loi-giao-viec-mo-ho",
+    "where": "sections[6].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Vế đầu 'trích được là có thật' là mệnh đề tuyệt đối và bị chính aiLab của bài bác: Chỗ 6 nhắc đúng tên 'Hà' có trong tin nhắn rồi suy diễn bịa, Chỗ 3 nhắc 'anh Nam' (có trong tin) rồi bịa việc đồng ý và mốc 5 giờ. Trích được chỉ định vị chỗ, không xác nhận khẳng định đi kèm. Vế sau có chữ 'thường là' nên nhẹ hơn, nhưng vẫn lệch với hàng feynman 'Không ghi ai duyệt, hỏi ai khi vướng' (chỗ thiếu không có chữ nào để trích trực tiếp). Hạ từ High xuống Medium: phần lớn chỗ thiếu trong bài vẫn neo vào một chữ có thật (Chỗ 2 trích 'báo cáo tồn kho', Chỗ 4 trích 'gửi anh Nam xem', practicePrompt neo vào 'gửi'), và quiz câu 3, câu 5, callout, scenario đều dạy đúng cách phân biệt; lỗi nằm ở một câu heuristic trong flow chứ không ở phần chấm điểm.",
+    "bang_chung": "lib/lessons-data/kiem-tra-loi-giao-viec-mo-ho.json: sections[7].segments[5] = 'Chỗ 6: vì người nhận tên Hà nên báo cáo này chắc chắn thuộc bộ phận kho vận.' có error; tin nhắn gốc chứa 'Hà ơi'. sections[1].rows[2][2] = 'Không ghi ai duyệt, hỏi ai khi vướng'. sections[8].text: 'Những thứ nó khẳng định thêm ngoài tin nhắn đều phải kiểm tra'."
+  },
+  {
+    "slug": "nhan-viec-gap-luc-dang-ban",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Trong tệp đã dựng, quiz[1].correct = 3 ('Nếu làm việc này thì em lùi việc A sang thứ Hai, anh chọn giúp em'), còn options[0] là 'Em sẽ cố hết sức, nếu chậm thì mong anh thông cảm giúp em'. Lời giải mở bằng 'Câu đầu cho sếp thấy cái giá...' rồi câu cuối chê đúng phương án đứng đầu ('Hứa cố hết sức rồi xin thông cảm là chuyển rủi ro'). Nguồn lib/ai-work-lessons/s33-a.ts viết đáp án đúng ở vị trí 0, và balanceLessonQuizzes đã hoán vị 0 với 3, nên tham chiếu theo vị trí trong lời giải bị lệch. Người chọn đúng đọc thấy 'câu đầu' được khen trong khi câu đầu trên màn hình là câu bị chê.",
+    "bang_chung": "lessons-data JSON: quiz[1].correct=3; options[0]='Em sẽ cố hết sức, nếu chậm thì mong anh thông cảm giúp em'. s33-a.ts (dòng ~648): options[0]='Nếu làm việc này thì em lùi việc A sang thứ Hai...', options[3]='Em sẽ cố hết sức...'."
+  }
+]

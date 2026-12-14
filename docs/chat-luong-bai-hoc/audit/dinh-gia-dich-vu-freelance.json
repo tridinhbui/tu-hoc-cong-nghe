@@ -1,0 +1,135 @@
+{
+  "slug": "dinh-gia-dich-vu-freelance",
+  "id": 306,
+  "unit": "L027-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Báo giá theo gói công việc thay vì theo giờ có lợi thế gì?",
+      "loai": "quiz",
+      "vi_sao": "Định giá theo gói không xuất hiện ở bất kỳ khối nào trong sections; ý duy nhất là một dòng keyTakeaways. Người học bị hỏi một khái niệm thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Viết thêm vào paragraph hoặc callout hiện có (không chèn khối trước exercise) một ý về giá theo gói tách thu nhập khỏi số giờ, kèm ví dụ số; hoặc thay câu quiz bằng câu về nội dung đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].variables[0].description",
+      "quote": "Lấy mức bạn cần để giữ nguyên mức sống, chưa trừ thuế",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng biến được gọi là \"Khoản về tay mỗi tháng\" (về tay = sau thuế) nhưng mô tả lại là \"chưa trừ thuế\"; cả bài không tính thuế của người làm tự do, nên con số 280 nghìn thực ra chưa đủ để \"về tay 24 triệu\". Mô hình đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Chọn một nghĩa: hoặc nói rõ đây là thu nhập trước thuế và người làm tự do còn phải trích thuế từ doanh thu, hoặc cộng thuế vào tử số; sửa đồng bộ formula, quiz[3] và application.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bỏ qua cả ba nghĩa là ra giá bằng đúng lương cũ trong khi phải gánh thêm ba khoản mới.",
+      "loai": "su-pham",
+      "vi_sao": "Danh sách \"ba khoản\" bỏ sót ngày nghỉ phép, lễ tết có lương và lương tháng 13 — những khoản người làm công được trả mà nằm ngoài 160 giờ làm, nên không được tỷ lệ giờ bán được bù. Mô hình chưa nói giới hạn của nó, và chưa nói giá theo chi phí chỉ là sàn, còn phải so với giá thị trường.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về nghỉ có lương/tháng 13 (hoặc giảm số giờ làm trong năm) và một câu nói giá tính ra là mức sàn, cần so với giá thị trường của dịch vụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Thuế thu nhập cá nhân, vì người làm công được công ty nộp thay hoàn toàn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này đúng một phần: người làm công được công ty khấu trừ và nộp thay, còn người làm tự do nhận tiền từ cá nhân hoặc khách nước ngoài phải tự kê khai — đúng là một việc phải \"tự lo\". Lời giải \"chỉ khác cách thu\" thừa nhận điều đó, và thân bài không nói gì về thuế để người học phân biệt.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một nhầm lẫn rõ sai (vd. coi thuế là chi phí mới tăng thêm), hoặc hỏi rõ \"khoản chi phí nào\" thay vì \"khoản nào\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Muốn giữ mức sống tương đương lương 24 triệu, giờ bán được 60% và chi phí 3 triệu mỗi tháng thì nên ra giá quanh mức nào?",
+      "loai": "quiz",
+      "vi_sao": "Câu này dùng đúng bộ số của ví dụ trong formula (24, 3, 160, 96 giờ, 280 nghìn) và của bài tập, nên kiểm trí nhớ đáp số chứ không kiểm khả năng áp dụng.",
+      "nguon": null,
+      "de_xuat": "Đổi bộ số (vd. 30 triệu, 50%, chi phí 5 triệu) để người học phải tự tính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Ra giá đúng không phải là đòi nhiều, nó là bù lại đúng những gì công ty từng gánh thay bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn câu cuối của explanation câu mở đầu (\"đó là bù lại đúng những gì công ty từng gánh\"); closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một ý mới, vd. về việc thay 60% bằng số liệu thật của chính mình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba khoản mà phép chia đơn giản bỏ sót",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; formula, callout, exercise, chart, scenario đứng nối nhau không có heading nào dẫn lập luận (từ công thức sang chuyện giảm giá, sang giá theo gói).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề sau exercise (trước chart và trước scenario), vd. \"Nhượng bộ ở phạm vi, không ở đơn giá\"; không chèn khối trước exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Bận gấp rưỡi, thu về ít hơn",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói \"gấp rưỡi\" nhưng mô tả không cho con số giờ nào chứng minh; ví dụ là một nhân vật minh hoạ không ghi là minh hoạ.",
+      "nguon": null,
+      "de_xuat": "Ghi số giờ làm thực tế hoặc bỏ \"gấp rưỡi\"; ghi rõ số liệu minh hoạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 150/188/125 nghìn, khác expectedOutput -> trượt đúng như thiết kế; cần sửa cả tử số lẫn mẫu số."
+    },
+    {
+      "where": "sections[5].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 281/425/183 nghìn, khớp expectedOutput từng ký tự."
+    },
+    {
+      "where": "sections[6].series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính tay biểu thức ở x=30 và x=100 với min/max tham số: hữu hạn, không chia 0."
+    },
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "khop",
+      "ghi_chu": "27/96=281,25; 27/160=168,75; 24/96=250; 24/160=150 - khớp con số ghi trong từng phương án."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Thường quanh 60% tổng thời gian làm việc trong tháng — tỷ lệ giờ bán được 60% là quy tắc kinh nghiệm hay có số liệu khảo sát? Cần nguồn hoặc ghi là ước lượng.",
+    "phần bảo hiểm công ty từng đóng, nay bạn tự lo toàn bộ — người làm tự do ở Việt Nam 2026 tham gia BHXH tự nguyện/BHYT hộ gia đình với mức đóng bao nhiêu, và chi phí 3 triệu/tháng có đủ bù phần công ty đóng không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Công thức có biến giải thích, ví dụ số khớp từ câu mở đầu tới bài tập, và bài tập thất-bại-trước-thành-công đúng vào sai lầm bài nêu.",
+  "giong_van": "Câu ngắn, giọng nói chuyện tự nhiên; nhưng chỉ một heading nên thân bài đọc như chuỗi khối hơn là mạch lập luận."
+}

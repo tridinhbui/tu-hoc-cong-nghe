@@ -1,0 +1,100 @@
+{
+ "slug": "khi-cong-cu-doi-cach-hoat-dong-luong-hong",
+ "id": 2438,
+ "unit": "L125-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[3].text",
+   "quote": "Một thứ trong đó đổi cách hoạt động là luồng có thể hỏng.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế 'vì sao luồng hỏng' chỉ được nêu, không giải thích: bài không kể loại thay đổi nào hay làm hỏng luồng (kết nối hết hạn đăng nhập, bước/trường bị đổi tên, tính năng bị ngừng, giới hạn lượt chạy) và chúng hiện trong nhật ký ra sao, nên người học không biết đối chiếu ghi chú với thông báo thay đổi thế nào.",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph này thành 2–3 đoạn có cụm in đậm, mỗi đoạn một loại thay đổi và dấu hiệu của nó trong nhật ký.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].nodes.good.text",
+   "quote": "Nhật ký cho thấy bước đọc bảng bị đổi tên cột.",
+   "loai": "bien-tap",
+   "vi_sao": "Tình huống nói luồng hỏng 'sau khi công cụ có cập nhật', nhưng lời giải lại là cột bị đổi tên - đó là thay đổi của dữ liệu/bảng chứ không phải của công cụ, và câu cũng mơ hồ (bước bị đổi tên hay cột bị đổi tên).",
+   "nguon": null,
+   "de_xuat": "Viết lại: 'Nhật ký cho thấy bước đọc bảng của công cụ đổi cách gọi tên cột sau bản cập nhật, nên không tìm thấy cột Hạn.'",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].nodes.bad_rebuild.text",
+   "quote": "khách hàng nhận lời nhắc hạn đã qua",
+   "loai": "bien-tap",
+   "vi_sao": "aiLab và realWorldExample mô tả luồng gửi email cho người phụ trách hợp đồng (nội bộ), còn nhánh này lại nói khách hàng nhận email - mâu thuẫn trong cùng bài.",
+   "nguon": null,
+   "de_xuat": "Đổi thành 'người phụ trách nhận lời nhắc cho các hợp đồng đã hết hạn'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].question",
+   "quote": "Ghi chú có nên chứa mật khẩu hay khoá truy cập của luồng không?",
+   "loai": "quiz",
+   "vi_sao": "Thân bài này không nhắc tới mật khẩu; câu dựa vào bài trước (khong-de-mat-khau-the-to-truoc-cong-cu). Nhiễu 'viết ngược từng chữ' là phương án không ai chọn.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu vào callout sections[6] hoặc list sections[8] (mục quyền: ghi quyền gì, ai cấp, không ghi mật khẩu), và thay nhiễu bằng 'Có, nhưng để trong mục riêng chỉ chủ luồng mở được'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[3]",
+   "quote": "Lời hứa rằng luồng sẽ không bao giờ hỏng trong năm nay",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu vô nghĩa (AGENTS.md luật 4); cùng câu còn 'Tên các công cụ khác cùng loại để so sánh giá cả' cũng không phải sai lầm thật. Quiz[1] có 'công cụ tự động gia hạn luồng mỗi lần bạn đổi ngày đó' cùng dạng. Câu hỏi thực chất còn hai phương án.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Ảnh chụp từng màn hình cấu hình luồng theo thứ tự' hoặc 'Danh sách người đã từng sửa luồng'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].items[0]",
+   "quote": "Bước 1 - Viết một trang: luồng làm gì, cho ai, kích hoạt khi nào.",
+   "loai": "bien-tap",
+   "vi_sao": "list cuối, keyTakeaways, summary.formula, diagram, feynman.rows và application.message cùng liệt kê đúng một bộ mục (làm gì, kích hoạt, dữ liệu, khi lỗi, ngày kiểm) - sáu lần cùng một danh sách.",
+   "nguon": null,
+   "de_xuat": "Đổi list sections[8] thành một trang ghi chú mẫu điền sẵn cho luồng nhắc hợp đồng (Thay 1 đổi 1), để người học thấy kết quả thay vì đọc lại danh mục.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vì sao luồng hỏng dù bạn không đụng vào",
+   "loai": "su-pham",
+   "vi_sao": "Heading duy nhất của bài; flow, aiLab, callout, scenario, list nối nhau không heading, nên đọc riêng heading không ra mạch lập luận.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề sau khối thực hành cuối hoặc dùng cụm in đậm trong paragraph để tách các luận điểm.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "aiLab lắp prompt có phần 'chỗ chưa biết ghi [cần bổ sung]' dạy đúng cách chặn AI bịa, và flow từ thông báo thay đổi tới cập nhật ghi chú là quy trình làm được ngay.",
+ "giong_van": "Rõ, câu ngắn tự nhiên, ví von công thức nấu ăn hợp, nhưng văn xuôi giải thích chỉ có một đoạn ba câu."
+}

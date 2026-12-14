@@ -1,0 +1,166 @@
+{
+  "slug": "tham-dinh-truoc-khi-nhan-mot-he-thong",
+  "id": 1108,
+  "unit": "L045-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 50.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì câu trả lời chưa bao giờ nghĩa là sao lưu chưa được chứng minh là dùng được",
+      "loai": "quiz",
+      "vi_sao": "Thiếu ngoặc kép quanh 'chưa bao giờ', câu đọc theo nghĩa đen là 'câu trả lời không bao giờ có nghĩa là sao lưu chưa được chứng minh' - ngược với ý định. Đây là phương án đúng, nên người đọc kỹ dễ loại nó.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Vì nếu câu trả lời là \"chưa bao giờ\" thì sao lưu chưa được chứng minh là dùng được'. Sửa tương tự ở sections[2].concepts[1].def và keyTakeaways[1].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Câu trả lời không có nghĩa là người trả lời hoặc chưa đủ sâu, hoặc đang giấu",
+      "loai": "dap-an",
+      "vi_sao": "Thiếu ngoặc kép quanh 'không có', câu đọc theo nghĩa đen là 'câu trả lời không có nghĩa là người trả lời chưa đủ sâu hoặc đang giấu' - mâu thuẫn với chính đáp án được khoá. Ngữ cảnh phía sau giúp đoán được ý, nhưng lời giải là chỗ người học vừa sai đọc để hiểu.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Câu trả lời \"không có phần nào\" nghĩa là người trả lời hoặc chưa đủ sâu, hoặc đang giấu'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Có một phần lớn ở lõi hệ thống mà mọi tính năng đều phải đi qua nó",
+      "loai": "quiz",
+      "vi_sao": "Một vùng không ai dám đụng nằm ở lõi mà mọi tính năng đi qua là rủi ro rất lớn và có thể được coi là đáng lo nhất; lời giải chỉ nói 'không có' đáng lo hơn một câu trả lời thẳng thắn, không giải thích vì sao đáng lo hơn trường hợp này. Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi sang 'Câu trả lời nào đáng ngờ nhất về độ tin cậy của người trả lời?' hoặc thay nhiễu bằng một câu trả lời thẳng có rủi ro nhỏ.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì sự cố gần nhất cho biết những phần nào của hệ thống đang yếu nhất hiện tại",
+      "loai": "quiz",
+      "vi_sao": "Đây là một lợi ích thật của việc hỏi sự cố thật so với hỏi quy trình (tài liệu quy trình không cho biết phần nào yếu); câu hỏi 'Vì sao nên hỏi...' không giới hạn và lời giải không bác phương án này. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một lý do sai thật (vd. 'vì sự cố gần nhất thường là sự cố nghiêm trọng nhất'), hoặc thêm vào explanation vì sao nó chưa phải lý do chính.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Ghi ra thành danh sách kèm ước lượng chi phí, và đưa nó vào cuộc thương lượng",
+      "loai": "su-pham",
+      "vi_sao": "Việc làm gì với rủi ro đã tìm được (ước lượng chi phí, đưa vào thương lượng) chỉ có ở closing; thân bài không dạy. Bối cảnh scenario là bàn giao nội bộ ('đội cũ đã chuyển đi'), bài không nói thương lượng với ai và về gì.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading + paragraph trong thân bài: rủi ro thành dòng có tên, có giá, đưa vào thương lượng phạm vi/thời hạn/nhân lực với bên giao.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[0].def",
+      "quote": "Đây là rủi ro duy nhất trong danh sách không đọc được từ đâu cả",
+      "loai": "ky-thuat",
+      "vi_sao": "Lead nói cả bài là 'những thứ chỉ hiện ra khi bạn hỏi đúng câu', và vùng cấm cũng chỉ hỏi mới ra; nên 'duy nhất trong danh sách' mâu thuẫn với chính bài (callout so với công nghệ, lỗi, chất lượng - một danh sách khác).",
+      "nguon": null,
+      "de_xuat": "Nói rõ là so với các rủi ro đọc được từ kho mã ở bài 5, không phải so với ba câu còn lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.nguoi.choices[0].label",
+      "quote": "Ghi thành rủi ro có tên và xếp một buổi chuyển giao tri thức",
+      "loai": "su-pham",
+      "vi_sao": "Ngay trước đó trưởng đội cũ nói anh A đã nghỉ năm ngoái; lựa chọn 'tốt' là xếp buổi chuyển giao tri thức với người không còn ở đó. Nút scenario dẫn tới nhánh tốt bằng một hành động không làm được.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Ghi thành rủi ro có tên và dành thời gian đọc, viết tài liệu cho phần đó trước khi nhận', hoặc cho anh A sắp nghỉ chứ chưa nghỉ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "chưa bao giờ nghĩa là chưa được chứng minh",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng lỗi thiếu ngoặc kép như quiz[1]: đọc như 'không bao giờ có nghĩa là'.",
+      "nguon": null,
+      "de_xuat": "Viết: 'câu trả lời \"chưa bao giờ\" nghĩa là sao lưu chưa được chứng minh'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì nó giúp ước lượng thời gian cần thiết để khôi phục khi có sự cố xảy ra",
+      "loai": "quiz",
+      "vi_sao": "Một lần khôi phục thử gần đây đúng là cho biết thời gian khôi phục (RTO thực tế); nhiễu đúng một phần, lời giải không bác.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào explanation hoặc đổi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Đọc câu trả lời",
+      "loai": "su-pham",
+      "vi_sao": "Heading 'Bốn câu hỏi', 'Đọc câu trả lời' là nhãn; câu 2 (sao lưu) chỉ có một dòng trong conceptTable, câu 4 một paragraph; bài là danh sách bốn câu hỏi, cơ chế vì sao mỗi câu bắt được rủi ro chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Mỗi câu hỏi một heading dạng mệnh đề và một đoạn giải thích cách đọc câu trả lời tốt/xấu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Phần không ai dám đụng",
+      "loai": "su-pham",
+      "vi_sao": "Không phải ví dụ thật, chỉ nhắc lại nội dung conceptTable ('Hỏi thẳng thường nhận được câu trả lời ngay').",
+      "nguon": null,
+      "de_xuat": "Thay bằng một trường hợp bàn giao/thẩm định có thật hoặc một tình huống cụ thể có số liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.taiLieu.text",
+      "quote": "Nhưng nó không cho biết ai đang giữ phần xử lý thanh toán trong đầu.",
+      "loai": "bien-tap",
+      "vi_sao": "Nhánh khác của cùng scenario nói phần chỉ một người hiểu là phần xử lý đơn hàng; hai nhánh mô tả hai thực tế khác nhau.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một phần.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[0].en",
+      "quote": "bus factor",
+      "loai": "bien-tap",
+      "vi_sao": "'bus factor' là một con số (bao nhiêu người vắng thì dự án đứng), không phải 'người duy nhất'.",
+      "nguon": null,
+      "de_xuat": "Ghi 'bus factor = 1' hoặc 'single point of knowledge'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý tưởng hỏi những thứ chỉ con người biết bổ sung hợp lý cho bài 5, và scenario sao lưu (khôi phục thử lộ lỗi cấu hình) là ví dụ cụ thể, có hậu quả.",
+  "giong_van": "Câu ngắn và dễ đọc, nhưng nhiều câu thiếu ngoặc kép khiến 'chưa bao giờ', 'không có' đọc thành phủ định ngược nghĩa."
+}

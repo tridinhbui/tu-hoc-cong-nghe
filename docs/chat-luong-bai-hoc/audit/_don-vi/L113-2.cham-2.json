@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "ban-do-nguon-ai-chinh-thuc-bao-chi-blog",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Mọi khoá đáp án đúng (đã soát quiz, câu mở đầu, practicePrompt; 12,5 = (10+15)/2 khớp), nhưng thứ bậc nguồn chỉ được nêu chứ không giải thích kỹ, giới hạn của nó chỉ xuất hiện trong lời giải quiz, và khối comparison xếp 'báo cáo ngành có dẫn nguồn' vào nhóm nguồn để trích, mâu thuẫn với nguyên tắc 'trích thì về văn bản gốc'. Cả bài chỉ có một heading, câu mở đầu gần trùng quiz[0], ý 'chuyển pháp chế' và ý 'lượt thích không đo độ đúng' lặp ở 6–9 trường, còn quiz[1] có hai phương án nhiễu vô lý (tiếng nước ngoài, tên tác giả thật)."
+  }
+]

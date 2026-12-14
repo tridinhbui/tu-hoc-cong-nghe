@@ -1,0 +1,116 @@
+{
+  "slug": "ra-soat-kien-truc",
+  "id": 115,
+  "unit": "L004-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[1]",
+      "quote": "Mọi quyết định kỹ thuật có ảnh hưởng tới kiến trúc của cả hệ thống",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: một quyết định ảnh hưởng tới kiến trúc của cả hệ thống theo định nghĩa là ảnh hưởng rộng và khó đảo ngược - đúng tiêu chí bài dạy. Lời giải bác \"đưa mọi quyết định qua rà soát\", nhưng phương án đã giới hạn ở quyết định ảnh hưởng toàn hệ thống, nên người hiểu bài bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Đổi thành sai lầm thật như \"Mọi quyết định làm thay đổi nhiều dòng mã hoặc nhiều tệp\", khớp với nhánh \"theo-mat\" của kịch bản.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Các đội chuyển sang xin ý kiến bằng kênh không chính thức",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu có thể cũng đúng: bài nói cơ chế quá nặng thì \"người ta sẽ tìm cách đi vòng\" và các đội \"tìm cách đưa việc lớn qua mà không nhắc tới nó\"; chuyển sang kênh không chính thức là một dạng đi vòng thường gặp. Lời giải không nói vì sao phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một hệ quả bài bác được rõ, ví dụ \"Hội đồng phát hiện được nhiều quyết định lớn hơn vì mọi thứ đều phải trình\".",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].solution",
+      "quote": "if ngay >= NGUONG]",
+      "loai": "ma",
+      "vi_sao": "Exercise qua được bằng một sửa vặt không liên quan tới kỹ năng: giữ nguyên starter và đổi NGUONG = 90 thành NGUONG = 89 cũng in đúng expectedOutput (đã chạy). Bài tập thực chất là sửa toán tử biên > / >=, không đụng tới việc phân loại quyết định theo chi phí sửa sai hay phạm vi ảnh hưởng mà bài dạy.",
+      "nguon": null,
+      "de_xuat": "Cho dữ liệu hai chiều (ngày sửa sai, số đội bị ảnh hưởng) và yêu cầu điều kiện \"khó đảo ngược HOẶC ảnh hưởng ≥ 2 đội\"; starter dùng AND hoặc chỉ một chiều, để đầu ra phụ thuộc vào việc hiểu tiêu chí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Tự nguyện tìm tới là thước đo tương tự nền tảng nội bộ ở bài trước.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài trước (id 114) là ghi-lai-quyet-dinh-kien-truc, không nói về nền tảng nội bộ; bài nền tảng nội bộ là doi-nen-tang-noi-bo (id 107). Tham chiếu sai làm người học đi tìm một nội dung không có.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"ở bài về nền tảng nội bộ\" hoặc nêu trực tiếp ý: dịch vụ nội bộ tốt là thứ người ta tự chọn dùng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Bảo đảm mọi đội tuân thủ chuẩn chung của tổ chức",
+      "loai": "quiz",
+      "vi_sao": "Đúng một phần: chính flow của bài (sections[6].steps[2]) kể người đội khác chỉ ra \"một chuẩn chung đã có\" như một góc nhìn giá trị, và bài chuan-chung-va-tu-chu dạy chọn chỗ để thống nhất. Lời giải chỉ nói \"phê duyệt chỉ là quyền lực\", không phân biệt nêu chuẩn với cưỡng chế chuẩn.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành \"Bắt mọi đội làm theo chuẩn chung trước khi được triển khai\" để sai lầm là cưỡng chế, không phải chuẩn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Không phải quyết định nào cũng đáng để năm người bỏ một giờ.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài dạy cơ chế bằng một đoạn ví dụ và một comparison; vì sao cơ chế nặng bị lách (người ta tối ưu theo luật họ gặp), cái giá của rà soát tư vấn (ý kiến bị bỏ qua, ai chịu trách nhiệm điều phối) và khi nào một quyết định vẫn cần ràng buộc (bảo mật, pháp lý) đều chỉ được nêu hoặc vắng. Chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và đoạn nối giải thích vòng phản hồi \"nặng → chia nhỏ → mất tầm nhìn\", và giới hạn của mô hình tư vấn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Hội đồng kiến trúc thành hàng đợi",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là một mô hình chung, không có tổ chức hay nguồn nào; cùng một ý \"chia nhỏ đề xuất để lọt dưới ngưỡng\" lặp ở comparison, flow, quiz[1], keyTakeaways[3].",
+      "nguon": null,
+      "de_xuat": "Dùng một ví dụ có nguồn (chẳng hạn mô hình advice process cho kiến trúc) hoặc ghi rõ là tình huống minh hoạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter chạy được và trượt như dự định: in 'Cần nghe thêm: 2', bỏ sót 'đổi nhà cung cấp email' (90 ngày)."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng từng ký tự expectedOutput."
+    },
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Thử sửa vặt NGUONG = 89 trên starter: cũng in đúng expectedOutput, nên bài tập qua được mà không cần sửa điều kiện."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản ba đề xuất trong một tuần buộc người học áp dụng đúng tiêu chí chi phí sửa sai, rồi ở tầng hai phân biệt góp ý với bỏ phiếu bắt buộc.",
+  "giong_van": "Câu gọn, hình ảnh \"cửa sổ / cửa ải\" dễ nhớ và được dùng nhất quán; thân bài mỏng và ít heading."
+}

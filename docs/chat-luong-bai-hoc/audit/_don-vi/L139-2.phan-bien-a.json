@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh",
+    "where": "sections[10].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã tự chạy lại và lời buộc đúng. ExerciseBlock chấm bằng gradeOutput(stdout, expectedOutput), tức chỉ so đầu ra. Dòng in ra chỉ có tên ca và chữ PASS/FAIL, không có giá trị ra hay giá trị mong đợi. Vì vậy nếu người học ghi mong đợi = 0 (đúng bằng đầu ra của hàm lỗi) và giữ nguyên '>', bài vẫn qua. Thực ra ca thứ năm mang dữ liệu gì cũng được miễn mong đợi khớp đầu ra của hàm. Bài này trái quy tắc 2 của AGENTS.md cho bài tập: đầu ra phải phụ thuộc vào việc người học làm. Tuy vậy tôi hạ mức xuống Medium. Đề bài ghi rõ mong đợi là 600, nên muốn đi đường tắt này người học phải cố ý làm trái đề. Nó cùng loại với mọi kiểu gian lận bài chấm đầu ra, kể cả in thẳng expectedOutput, chứ không phải sai lầm người học dễ mắc phải. Gợi ý 1 cũng dặn chạy trước để thấy ca mới FAIL. Lỗ hổng có thật và sửa rẻ: in thêm cả giá trị ra và giá trị mong đợi, hoặc in tổng các ca. Nhưng nó không làm sai nội dung dạy.",
+    "bang_chung": "Chạy python3 -I trong scratchpad verify-run/L139-2-a. (a) gamed.py là starter giữ nguyên '>' và thêm (\"dung nguong\", [300, 100, 300], 300, 0): in ra 'dung nguong: PASS' / '5 / 5 dat', khớp expectedOutput từng ký tự (chỉ khác ký tự xuống dòng cuối). (b) honest_nofix.py thêm ca với mong đợi 600 mà không sửa hàm: in 'dung nguong: FAIL (ra 0, mong 600)' và '4 / 5 dat'. (c) Chạy solution khớp expectedOutput. Tính tay: hàm dùng '>' với [300,100,300] và ngưỡng 300 cho 0, còn hàm dùng '>=' cho 600."
+  },
+  {
+    "slug": "kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài không hề nói SUM báo lỗi khi gặp ô trống. Bài chỉ nói 'công thức tổng' hoặc 'ô tồn' hiện lỗi khi một dòng mới chưa có số liệu. Trong bảng tính thật chuyện này thường xảy ra: công thức theo dòng như tra cứu, phép chia hay chuỗi rỗng \"\" ra #N/A, #DIV/0! hoặc #VALUE!, và SUM truyền giá trị lỗi lên ô tổng. Tình huống trong scenario khớp với cơ chế đó: dòng chi nhánh mới hiện lỗi rồi cả cột tổng hiện lỗi theo. realWorldExample cũng vậy: mã hàng mới chưa phát sinh làm ô tồn lỗi, rồi báo cáo toàn kho lỗi theo. Vì thế tiền đề không sai. Bài kia cũng không mâu thuẫn: câu 'ô trống trong vùng được bỏ qua khi cộng' nói về ô trống nằm thẳng trong vùng SUM, còn bài này nói về giá trị lỗi do công thức tầng dưới sinh ra. Chuyện người học bị dạy 'chờ hiện lỗi' cũng không đứng vững. Bài dạy ghi trước kết quả mong đợi rồi so với kết quả thật (flow bước 1-3, application, aiLab). aiLab còn nêu rõ với hạn trống thì mong đợi là 'báo thiếu ngày, không phải lỗi', nghĩa là bắt được cả kết quả sai lặng lẽ. Chỉ còn một điểm nhỏ: mọi ví dụ về ca rỗng đều hiện ra thành lỗi nhìn thấy được, chưa có ví dụ nào cho kết quả sai lặng lẽ. Đó là chỗ có thể bổ sung, không phải lỗi sai sự thật.",
+    "bang_chung": "Trích bài: scenario bad_send 'Dòng của một chi nhánh mới chưa có số liệu hiện lỗi và cả cột tổng hiện lỗi'. aiLab response 'Hạn trống: mong đợi báo thiếu ngày, không phải lỗi'. flow 'ghi trước kết quả mong đợi' rồi 'Ca nào lệch thì đó là chỗ còn lỗi'. Bài cong-thuc-chay-dung...: câu về ô trống nằm trong aiLab spotError và không bị đánh dấu error, nhưng chỉ nói ô trống nằm thẳng trong vùng SUM. Hành vi Excel đã biết: SUM bỏ qua ô trống nhưng trả về lỗi nếu vùng chứa giá trị lỗi. Không dẫn URL."
+  }
+]

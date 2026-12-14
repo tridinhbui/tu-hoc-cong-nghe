@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "do-ty-le-cau-tra-loi-dung-tren-bo-thu",
+    "where": "sections[5].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: cả bài (và cả 20 bài Chặng 48) không nhắc câu trả lời có thể đổi giữa hai lần chạy cùng một bản dặn, trong khi quy tắc 'tăng thì giữ, giảm thì quay về' được áp dụng cho chênh lệch 1 câu (7->6 ở realWorldExample, 8->7 ở scenario). Nhưng mức High là thổi phồng: chính bước này bảo xem câu nào đổi từ đúng sang sai, và scenario gắn chênh lệch với nguyên nhân cụ thể (ba câu thường gặp đổi sang sai), nên việc soi từng câu phần nào chặn được quyết định thuần may rủi; hệ quả xấu nhất là giữ/bỏ nhầm một lần sửa nhỏ, có thể đảo lại ở vòng sau. Thiếu một câu dặn chạy lại câu bị đổi trước khi kết luận.",
+    "bang_chung": "Grep cả bài và 20 bài Chặng 48 tìm 'ngẫu nhiên', 'dao động', 'mỗi lần chạy': không bài nào nói về tính ngẫu nhiên giữa các lần chạy (các chỗ 'ngẫu nhiên' khớp được đều theo nghĩa khác). Giả sử mỗi câu đúng với xác suất 0,8 độc lập qua các lần chạy: độ lệch chuẩn của số câu đúng trên 10 = sqrt(10*0,8*0,2) = 1,26 câu, nên chênh 1 câu nằm trong nhiễu. Không lấy được trích dẫn từ tài liệu chính thống vì đã hết lượt WebSearch của lượt chạy này, và trang API Messages tải về quá dài nên không tới được đoạn nói về temperature."
+  },
+  {
+    "slug": "do-ty-le-cau-tra-loi-dung-tren-bo-thu",
+    "where": "quiz[1].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài không dạy: không khối nào ngoài quiz có ký hiệu '%' hay cụm 'phần trăm'; mọi chỗ đều đếm 'số câu đúng trên mười', và cách phân biệt điểm phần trăm với mức tăng tương đối (chính là phương án nhiễu 40) không có trong bài. Nhưng mức High là thổi phồng: đổi 5/10 ra 50% là số học phổ thông mà tựa bài ('tỷ lệ') đã ngụ ý, mỗi phương án nhiễu có ghi kèm phép tính sinh ra nó, và explanation dạy lại ngay sau khi làm. Câu này đo kiến thức số học có sẵn chứ không đo nội dung bài, nên làm điểm quiz lệch một chút chứ không chấm sai người đã hiểu bài.",
+    "bang_chung": "Bỏ mảng quiz ra rồi đếm phần còn lại của bài: '%' = 0, 'phần trăm' = 0. Cả 4 lần '%' và 9 lần 'phần trăm' đều nằm trong quiz[1]."
+  }
+]

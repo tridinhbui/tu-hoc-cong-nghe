@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "ai-viet-cong-thuc-dai-doc-tung-manh-truoc-khi-tin",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Bước UPPER được giải thích là cần 'để khớp cách bảng Bang ghi mã'. Tra cứu chuỗi trong Excel/Sheets không phân biệt hoa thường: VLOOKUP với FALSE tìm 'ab-07' vẫn ra 'AB-07', nên lý do UPPER ở đây là sai. Lỗi có thật: bài dạy sai vai trò của một hàm, mà đọc đúng vai trò từng hàm lại chính là điều bài muốn dạy. Tôi hạ xuống High vì phép tra từng bước vẫn cho đúng kết quả và không có câu chấm điểm nào bị khoá sai đáp án vì điểm này.",
+    "bang_chung": "Microsoft, hàm MATCH (https://support.microsoft.com/en-us/office/match-function-e8dffd45-c762-47d6-bf89-533f4a37673a): \"MATCH does not distinguish between uppercase and lowercase letters\". Excel so sánh chuỗi không phân biệt hoa thường (=\"a\"=\"A\" cho TRUE); muốn tra có phân biệt phải dùng EXACT. Trang VLOOKUP của Microsoft/Google không nói gì về hoa thường. Không tìm thêm được nguồn vì đã hết lượt WebSearch."
+  },
+  {
+    "slug": "ai-viet-cong-thuc-dai-doc-tung-manh-truoc-khi-tin",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Tình huống nói mã khác chữ hoa bị tra ra 'Không thấy' 'vì công thức không xử lý chữ hoa'. Tra khớp chính xác trong bảng tính không phân biệt hoa thường, nên khác hoa thường không làm VLOOKUP lỗi; câu nói lỗi 'lộ ra ở mảnh thứ hai' (UPPER) cũng dựa trên cùng giả định sai. Toàn bộ ví dụ minh hoạ một lỗi không xảy ra. Mức High chứ không Critical: phần này không chấm điểm, và bài học chung (đọc từng mảnh trước khi kéo) vẫn đúng.",
+    "bang_chung": "Cùng nguồn Microsoft về MATCH ở trên: \"does not distinguish between uppercase and lowercase letters\". VLOOKUP dùng chung cách so khớp không phân biệt hoa thường, nên 'ab-07' khớp 'AB-07'."
+  },
+  {
+    "slug": "ai-viet-cong-thuc-dai-doc-tung-manh-truoc-khi-tin",
+    "where": "practicePrompt.question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tiền đề mâu thuẫn với lời giải, đúng như lời buộc. Đề đưa công thức đầy đủ đã có UPPER(TRIM(A2)) và nói nó trả 'Không thấy' cho ' ab-07 ' trong khi bảng có AB-07. Nhưng TRIM biến ' ab-07 ' thành 'ab-07', và chuỗi này khớp AB-07 vì tra không phân biệt hoa thường, nên chính công thức đó không thể ra 'Không thấy'. Lời giải 'UPPER đưa về chữ hoa nên khớp bảng' lặp lại sai về vai trò UPPER. Tôi hạ xuống Medium: phương án khoá UPPER(TRIM(A2)) vẫn là lựa chọn duy nhất có lý (TRIM là phần làm khớp), nên người học hiểu bài không bị chấm sai; cái hại là đề rối và củng cố hiểu sai về UPPER.",
+    "bang_chung": "Tính tay: TRIM(' ab-07 ') = 'ab-07'; UPPER('ab-07') = 'AB-07'; tra 'AB-07' (hoặc cả 'ab-07', vì không phân biệt hoa thường) trong Bang!A:C mà có AB-07 thì tìm thấy, IFERROR không kích hoạt, không thể ra 'Không thấy'. Nguồn về hoa thường: Microsoft MATCH, như trên."
+  }
+]

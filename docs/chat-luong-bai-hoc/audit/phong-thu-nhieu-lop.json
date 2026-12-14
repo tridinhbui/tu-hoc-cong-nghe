@@ -1,0 +1,131 @@
+{
+  "slug": "phong-thu-nhieu-lop",
+  "id": 136,
+  "unit": "L007-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[6].steps[4].detail",
+      "quote": "Tài khoản cơ sở dữ liệu của dịch vụ chỉ được đọc bảng của chính nó. Yêu cầu vượt hồ sơ nên bị từ chối ở nơi mọi đường đều đi qua.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai: yêu cầu ở bước 1 là đọc một hồ sơ KHÔNG thuộc người gọi (IDOR) - hồ sơ đó nằm ngay trong bảng của chính dịch vụ. Quyền cấp theo bảng cho tài khoản CSDL của dịch vụ không biết người dùng cuối là ai, nên không thể từ chối truy cập chéo hồ sơ; chỉ kiểm tra chủ sở hữu (hoặc row-level security gắn danh tính người dùng) mới chặn được. Sơ đồ dạy rằng quyền tối thiểu ở CSDL thay được kiểm tra quyền theo đối tượng.",
+      "nguon": null,
+      "de_xuat": "Đổi lớp cuối thành row-level security theo danh tính người dùng (và nói rõ điều kiện), hoặc đổi kịch bản thành yêu cầu đọc một bảng khác mà dịch vụ không được cấp.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Lớp gần dữ liệu nhất là lớp đáng tin cậy nhất vì mọi đường đều đi qua.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới làm sai: lớp CSDL được mọi đường đi qua nhưng thường không thấy ngữ nghĩa uỷ quyền của ứng dụng (người dùng cuối, chủ sở hữu), và có những đường không qua nó (bản sao lưu, tài khoản DBA). Quiz[2] hỏi lại khẳng định này như một sự thật và lời giải gọi đó là 'cách duy nhất phủ hết'.",
+      "nguon": null,
+      "de_xuat": "Viết 'lớp gần dữ liệu phủ được mọi đường gọi, nhưng chỉ chặn được những gì nó biết - quyền theo đối tượng vẫn cần ở máy chủ'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Khi chúng nằm trong cùng một dịch vụ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng theo chính bài: realWorldExample nói hai kiểm tra 'cùng nằm trong một tệp mã' thì 'chỉ là một lớp được đếm hai lần'. Hai kiểm tra trong cùng một dịch vụ thường cùng hỏng (cùng lần triển khai, cùng cấu hình). Mâu thuẫn nội bộ với practicePrompt.explanation 'không ở vị trí trong sơ đồ'.",
+      "nguon": null,
+      "de_xuat": "Sửa realWorldExample bỏ vế 'cùng nằm trong một tệp mã', hoặc đổi nhiễu thành 'Khi chúng kiểm tra bằng hai ngôn ngữ lập trình khác nhau'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Bạn đã mã hoá dữ liệu đúng cách ở giao diện. Vì sao vẫn cần kiểm tra ở máy chủ?",
+      "loai": "ky-thuat",
+      "vi_sao": "'Mã hoá' ở đây là output encoding (escaping, bài 129) nhưng đọc như mã hoá mật mã; và 'kiểm tra ở máy chủ' không phải phần tương ứng của encoding ở giao diện. Câu hỏi mập mờ về chính lớp nào đang được nói tới.",
+      "nguon": null,
+      "de_xuat": "Viết 'Bạn đã kiểm quyền ở giao diện. Vì sao máy chủ vẫn phải kiểm?' - khớp với flow sections[6].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.double.text",
+      "quote": "Độ an toàn bạn tin mình có thật sự chỉ bằng một nửa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo chính lập luận của bài, hai lớp độc lập cho xác suất hỏng p×p, còn hai lớp phụ thuộc là p - chênh lệch không phải 'một nửa'. Bài cũng không có một phép tính nào minh hoạ việc 'cộng dồn' (vd. 10% × 10% = 1%).",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'chỉ còn một lớp', và thêm một câu số minh hoạ p² vào sections[2].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Chính sách nguồn nội dung, giới hạn quyền, giới hạn tốc độ",
+      "loai": "bien-tap",
+      "vi_sao": "'Chính sách nguồn nội dung' là dịch tự chế của Content Security Policy (CSP), không kèm từ gốc; lặp lại ở scenario.",
+      "nguon": null,
+      "de_xuat": "Viết 'Content Security Policy (CSP)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Độc lập mới cộng dồn",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; list, callout, exercise, flow, scenario nối nhau không có mạch heading. Ý 'hai kiểm tra cùng đọc một biến cấu hình' lặp ở sections[2], realWorldExample, summary.commonMistake, practicePrompt, quiz[1], flow và scenario.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho 'lớp cuối đặt ở đâu' và 'lưới an toàn không thay sửa gốc'; viết lại các trường lặp để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Mười lăm bài trước mỗi bài đóng một đường vào.",
+      "loai": "bien-tap",
+      "vi_sao": "Không đúng: trong 15 bài trước có nhật ký truy vết, quyền tối thiểu, mã hoá dữ liệu, quản lý khoá - không phải 'đóng một đường vào'. Lead gần trùng lead bài quyen-toi-thieu ngay trước.",
+      "nguon": null,
+      "de_xuat": "Nối với bài trước bằng nội dung: quyền tối thiểu là một lớp; bài này hỏi khi nào hai lớp thật sự là hai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 2 cho cả hai nguồn - trượt như mong đợi."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput 2 dòng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "dinh-danh-khoa-tu-tang-va-ma-ngau-nhien",
+      "noi_dung": "Bài 31 dạy chỉ một dòng so chủ đơn với người xem mới chặn được IDOR; flow bài này nói quyền đọc theo bảng của tài khoản CSDL chặn được yêu cầu vượt hồ sơ."
+    },
+    {
+      "slug": "xac-thuc-va-uy-quyen",
+      "noi_dung": "Bài 48 dạy kiểm chủ sở hữu bản ghi ở mọi đường gọi (BOLA/IDOR); bài này giao việc đó cho quyền cấp theo bảng ở CSDL."
+    }
+  ],
+  "diem_manh": "Ý trung tâm 'độc lập đo bằng nguyên nhân hỏng' được dạy có điều kiện, và bài tập đếm lớp còn lại theo nguồn cấu hình phụ thuộc đúng vào ý đó.",
+  "giong_van": "Câu ngắn, ví dụ cấu hình chung cờ cụ thể, nhưng một câu chủ đề lặp ở bảy vị trí và CSP bị dịch thành thuật ngữ tự chế."
+}

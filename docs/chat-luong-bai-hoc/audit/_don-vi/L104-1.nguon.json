@@ -1,0 +1,21 @@
+{
+  "unit": "L104-1",
+  "claims": [
+    {
+      "slug": "freelancer-tra-loi-khach-hoi-gia-lan-dau",
+      "where": "quiz[2].explanation",
+      "quote": "Nó không tra giá thị trường thật, không biết hồ sơ ai, và chỉ thấy những gì bạn đã dán.",
+      "claim": "Trợ lý AI không tra giá thị trường thật, không biết hồ sơ ai, chỉ thấy những gì người dùng đã dán.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/9237897-chatgpt-search", "trich": "ChatGPT can search the web to answer questions with current information"},
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "saved memories ... and chat history, insights ChatGPT gathers from past chats"},
+        {"url": "https://support.claude.com/en/articles/11817273-use-claudes-chat-search-and-memory-to-build-on-previous-context", "trich": "Claude can search past conversations to find relevant information across sessions"},
+        {"url": "https://support.claude.com/en/articles/10684626", "trich": "Web search expands Claude's knowledge with real-time data"}
+      ],
+      "de_xuat": "Bỏ tính tuyệt đối, giữ ý chính: 'Trong cuộc trò chuyện này nó không tra giá nào và không biết giá của bạn; khi thiếu dữ kiện nó điền một con số nghe hợp lý. Kể cả khi bật tìm kiếm web hay bộ nhớ, mức giá phổ biến trên mạng cũng không phải giá của bạn, nên giá phải do bạn nêu và bạn quyết.'",
+      "ghi_chu": "Ở 2026-11, ChatGPT (web search có ở cả gói Free, tự quyết khi nào tìm, có trích nguồn; memory gồm saved memories và tham chiếu lịch sử chat) và Claude (web search/web fetch thời gian thực; memory và tìm trong chat cũ) đều có thể tra thông tin giá trên mạng và nhớ dữ kiện người dùng từ các phiên trước. Nên 'không tra giá thị trường thật' và 'chỉ thấy những gì bạn đã dán' là tuyệt đối hoá sai với trợ lý có bật các tính năng này. 'Không biết hồ sơ ai' chỉ đúng một phần: AI không có hồ sơ riêng của freelancer khác, nhưng có thể tìm thấy hồ sơ/bảng giá công khai khi tìm web, và có thể nhớ thông tin chính người dùng đã kể. Đáp án đúng của câu hỏi (AI tự nghĩ ra vì bạn chưa đưa số) vẫn đúng trong tình huống được mô tả (bản nháp không có trích nguồn, bạn chưa đưa số), nên không cần đổi khoá; chỉ cần sửa lời giải. Hai phương án nhiễu 'tra bảng giá thật trên mạng' và 'đã học hồ sơ freelancer cùng thành phố' vẫn là nhiễu hợp lệ trong tình huống này. Các câu 'AI không biết giá của bạn' ở sections[7] và practicePrompt.explanation đúng về ý (giá phổ biến không phải giá của bạn), nhưng nếu người dùng đã kể giá trong phiên trước và bật memory thì AI có thể biết — cân nhắc thêm 'nếu bạn chưa nói'."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "unit": "L117-4",
+  "claims": [
+    {
+      "slug": "bai-tong-ket-quy-trinh-am-thanh-cho-mot-phong",
+      "where": "sections[4].steps[0].detail (flow 'Quy trình âm thanh của một phòng', bước 'Xin phép'); liên quan sections[5].segments[1].text, practicePrompt.options[0], sections[7].text",
+      "quote": "Báo người tham gia trước khi ghi. Họp có khách hoặc thông tin nhạy cảm thì hỏi pháp chế về yêu cầu cụ thể.",
+      "claim": "Trước khi ghi âm họp chỉ cần báo (thông báo) người tham gia; yêu cầu cụ thể hỏi pháp chế. Câu hỏi: theo luật BVDLCN VN hiện hành (2026-11), cần sự đồng ý rõ ràng hay chỉ cần thông báo?",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Sau khi có nguồn chính thống: nếu luật yêu cầu sự đồng ý (như Nghị định 13/2023 và Luật BVDLCN 2025 theo hiểu biết chung), đổi 'Báo người tham gia' thành 'Báo và xin sự đồng ý của người tham gia trước khi ghi (im lặng không phải là đồng ý)'. Nhãn bước đã là 'Xin phép' và practicePrompt đã nói 'thông báo và xin phép', nên chỉ cần đồng bộ câu detail và segments[1].",
+      "ghi_chu": "Hạn mức WebSearch của lượt đã hết ngay từ truy vấn đầu; WebFetch thuvienphapluat.vn trả 403. Không có nguồn nào được mở, nên không ghi URL. Theo hiểu biết sẵn có (chưa kiểm lại bằng nguồn): Nghị định 13/2023/NĐ-CP Điều 11 yêu cầu sự đồng ý tự nguyện, rõ ràng, im lặng không được coi là đồng ý; Luật BVDLCN số 91/2025/QH15 (hiệu lực 01/01/2026) giữ nguyên tắc dựa trên sự đồng ý, có ngoại lệ hẹp. Nếu đúng vậy, 'báo' đơn thuần là chưa đủ — nhưng bài đã dặn hỏi pháp chế và nhãn bước là 'Xin phép', nên mức thiệt hại nếu sai dự kiến High chứ không Critical. Cần một lượt tra lại."
+    }
+  ]
+}

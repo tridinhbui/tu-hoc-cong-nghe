@@ -1,0 +1,125 @@
+{
+  "slug": "thong-bao-nhay-cam-hien-tren-man-hinh-khoa",
+  "id": 2390,
+  "unit": "L121-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].question",
+      "quote": "Bạn đặt máy ở chế độ ‘không làm phiền’ trong buổi họp. Điều gì đúng?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có câu nào dạy chế độ Không làm phiền làm gì với màn hình khoá; khái niệm chỉ xuất hiện trong lời phản hồi của một đoạn sai trong aiLab (sections[5].segments[5].error), người học chỉ thấy sau khi nộp. Kịch bản dùng 'chế độ im lặng', là thứ khác. Câu quiz vì vậy hỏi một khái niệm bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3] hoặc vào comparison: Không làm phiền tắt chuông/rung/sáng màn hình nhưng không tự ẩn nội dung; muốn ẩn chữ thì phải cài cách hiển thị. Hoặc thay câu quiz bằng câu về chính cơ chế bài dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[5].options[3]",
+      "quote": "Giữ thông báo, nhưng ẩn nội dung và chỉ cho vài người gấp có chuông",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dựa vào việc cho một số người liên lạc vượt qua chế độ im lặng/Không làm phiền (danh sách ưu tiên), nhưng thân bài không nói máy có tính năng này hay cách nó hoạt động.",
+      "nguon": null,
+      "de_xuat": "Nêu trong thân bài (comparison hoặc list) rằng chế độ tập trung/Không làm phiền cho phép chọn vài người vẫn đổ chuông, hoặc bỏ vế này khỏi đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Với chế độ ẩn nội dung, chỉ tới bước này bạn mới thấy tên khách và con số.",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu giới hạn quan trọng: trên máy mở khoá bằng khuôn mặt, kiểu 'chỉ hiện khi mở khoá' bung đủ nội dung ngay khi chủ máy liếc vào màn hình, kể cả lúc người bên cạnh cũng đang nhìn. Kịch bản bad2 chạm tới hệ quả này nhưng thân bài không giải thích cơ chế, nên người học tưởng 'ẩn khi khoá' là đủ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào detail hoặc callout: mở khoá bằng khuôn mặt/vân tay là mở khoá thật, nội dung hiện ngay lúc đó; ở nơi đông người thì đọc tin khi không ai nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Máy có một thiết lập cho từng ứng dụng",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ nói tới thiết lập của hệ điều hành. Nhiều ứng dụng nhắn tin và email có thêm tuỳ chọn xem trước nội dung riêng trong ứng dụng; tắt ở hệ điều hành mà ứng dụng vẫn đẩy chữ vào tiêu đề thông báo, hoặc ngược lại, là lỗi thật người học sẽ gặp khi làm bước 'gửi thử'.",
+      "nguon": null,
+      "de_xuat": "Bổ sung một câu: nếu thử lại vẫn thấy chữ, kiểm cả mục thông báo bên trong chính ứng dụng đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Mật khẩu bảo vệ bên trong máy, không che chữ đã hiện trên màn hình.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'khoá/mật khẩu bảo vệ bên trong, không che chữ ngoài' lặp ở explanation, feynman.oneLiner, sections[3], aiLab segment 4, quiz[2], practicePrompt, summary.commonMistake, keyTakeaways[2] và closing[0]. Bài gần như chỉ có một ý, nhắc lại tám lần thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở thân bài và một trường tóm tắt; các trường sau thay bằng góc mới (khuôn mặt mở khoá, thiết bị phụ, cài đặt trong ứng dụng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Mở phần thông báo trong máy, chọn 3 ứng dụng hay nhận tin công việc.",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; sau flow là chuỗi aiLab → comparison → callout → scenario → list → closing không có paragraph nối, và list đứng sát closing (hai khối liệt kê liền nhau, vi phạm luật hình dạng 1). Đọc riêng heading không ra được dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm 1–2 heading dạng mệnh đề (vd. 'Ẩn nội dung đổi cái gì, không đổi cái gì', 'Thiết bị thứ hai cũng là một màn hình khoá') và một paragraph nối giữa list và closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Khoá màn hình không ngăn dòng chữ thông báo hiện ra cho người ngồi cạnh đọc",
+      "loai": "quiz",
+      "vi_sao": "Mẹo độ dài: đáp án đúng là phương án dài nhất ở câu mở đầu, practicePrompt, quiz[1], quiz[2], quiz[5] (5/8 câu); practicePrompt 75 ký tự so với 59–62 của nhiễu, ra khỏi dải ±20%. Thêm vào đó correctOption và practicePrompt.correct đều ở vị trí 0 (hai trường này không bị đảo).",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm một nhiễu bằng chính sai lầm của nó ở vài câu; không cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Thông báo quá dài nên ứng dụng sẽ bị máy đánh dấu là nguy hiểm",
+      "loai": "quiz",
+      "vi_sao": "Vài nhiễu không phải sai lầm người học thật sự mắc (thông báo dài bị đánh dấu nguy hiểm; 'đồng hồ chỉ hiện giờ và số bước chân'; 'tin rằng người xung quanh không để ý'), nên bị loại ngay và câu hỏi dễ hơn mức cần.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Chỉ cần bật Không làm phiền là tên công ty không hiện ra'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "điện thoại úp ngửa trên bàn",
+      "loai": "bien-tap",
+      "vi_sao": "'úp ngửa' tự mâu thuẫn; ý tác giả là 'ngửa' (màn hình lên trên), như practicePrompt viết 'đặt điện thoại ngửa'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'điện thoại để ngửa trên bàn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Không làm phiền chủ yếu tắt âm thanh và rung; chữ trên màn hình vẫn phụ thuộc cách bạn cài hiển thị. — Ở iOS (Focus) và Android (DND) bản 2026, thông báo bị chặn có còn hiện trên màn hình khoá theo mặc định không, hay bị giữ lại trong trung tâm thông báo?",
+    "Máy có một thiết lập cho từng ứng dụng: hiện đủ chữ, chỉ hiện tên ứng dụng, hoặc không hiện gì khi máy đang khoá. — Tên và các mức tuỳ chọn hiển thị trên màn hình khoá của iOS/Android hiện hành có đúng ba mức này không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống họp với khách và bài thực hành gửi thử một tin có tên và số tiền rất gần việc thật, và bài cẩn thận không bịa đường dẫn cài đặt cho từng hãng máy.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng cả bài xoay quanh một ý nhắc lại nhiều lần, chỉ một heading nên đọc như danh sách khối hơn là một lập luận."
+}

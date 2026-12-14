@@ -1,0 +1,145 @@
+{
+  "slug": "cong-va-dich-vu-dang-lang-nghe",
+  "id": 312,
+  "unit": "L028-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 4,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 73.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Cổng 22, 80 và 443 thường tương ứng với gì?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có chữ 'SSH' hay 'HTTP' nào (chỉ có tên tiến trình sshd và nginx); cổng 80 chỉ xuất hiện như một số trong danh sách congKhai của bài tập. Ánh xạ 80=HTTP, 443=HTTPS không được dạy ở đâu, explanation câu mở đầu chỉ nói 'web ở cổng 443'.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[2] một câu nêu các cổng quy ước 22 SSH, 80 HTTP, 443 HTTPS, 5432 PostgreSQL, 6379 Redis.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "nghe ở 0.0.0.0 là ra cả Internet",
+      "loai": "ky-thuat",
+      "vi_sao": "0.0.0.0 nghĩa là mọi giao diện của máy; có ra Internet hay không còn tuỳ máy có IP công khai, NAT, tường lửa, nhóm bảo mật - đúng thứ bài sau dạy. Phát biểu tuyệt đối (cũng ở chú thích code 'lộ ra Internet') dẫn tới kết luận sai rằng tường lửa không liên quan.",
+      "nguon": null,
+      "de_xuat": "Viết 'nghe ở 0.0.0.0 là mọi giao diện - ra Internet nếu không có lớp nào chặn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[1].def",
+      "quote": "Gói tin tới được máy nhưng không có ai nghe ở cổng đó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tường lửa đặt REJECT cũng trả về 'connection refused' (gói RST/ICMP) dù có dịch vụ đang nghe; keyTakeaways[3] phát biểu tuyệt đối 'Bị từ chối là tới nơi mà không ai nghe'. Cơ chế vì sao từ chối thì nhanh (máy đích trả RST) cũng không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm 'máy đáp lại bằng gói RST'; ghi chú tường lửa REJECT cũng cho kết quả này, DROP thì treo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].code",
+      "quote": "State  Local Address:Port  Process",
+      "loai": "ma",
+      "vi_sao": "Đầu ra 'ss -tlnp' thật có Recv-Q, Send-Q, Peer Address:Port và cột Process dạng users:((\"sshd\",pid=…,fd=3)); bản lược không được báo trong caption.",
+      "nguon": null,
+      "de_xuat": "Ghi 'đã lược cột' trong caption hoặc dán đúng một dòng thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Địa chỉ đưa tới máy, cổng đưa tới chương trình",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; conceptTable, callout, code, exercise, flow, scenario chạy liền nhau không có mệnh đề dẫn, nên dàn ý không đọc ra được lập luận (127.0.0.1 với 0.0.0.0 chỉ được dạy qua chú thích code).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước callout (vd. 'Địa chỉ lắng nghe quyết định ai gọi vào được') và trước flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Lắng nghe trên 127.0.0.1 khác với lắng nghe trên 0.0.0.0 thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã bash và bài tập phân tích đầu ra ss nhưng không câu quiz nào đọc dòng ss hay dự đoán kết quả curl.",
+      "nguon": null,
+      "de_xuat": "Thêm câu 'Dòng nào trong đầu ra ss này lộ ra ngoài?' với các dòng có [::1] và [::].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Cổng là một số mười sáu bit, nên có 65.535 cổng",
+      "loai": "ky-thuat",
+      "vi_sao": "16 bit cho 65.536 giá trị (0-65535); con số 65.535 chỉ đúng khi trừ cổng 0 dành riêng, nên phép suy 'nên có' lệch một.",
+      "nguon": null,
+      "de_xuat": "'số 16 bit, từ 0 tới 65.535; cổng 0 dành riêng nên dùng được 65.535'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Đây là dòng cấu hình một chữ số quyết định",
+      "loai": "bien-tap",
+      "vi_sao": "127.0.0.1 và 0.0.0.0 không khác nhau một chữ số; cụm này khó hiểu.",
+      "nguon": null,
+      "de_xuat": "'Đây là một dòng cấu hình quyết định…'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[2].def",
+      "quote": "nhóm bảo mật mạng đang lặng lẽ vứt gói tin đi",
+      "loai": "bien-tap",
+      "vi_sao": "'nhóm bảo mật mạng' là dịch tự chế của security group, đứng một mình không kèm thuật ngữ gốc.",
+      "nguon": null,
+      "de_xuat": "Viết 'security group (nhóm bảo mật của nhà cung cấp cloud)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chỉ in dòng redis, bỏ sót java [::]:9200 - trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node, in đúng 2 dòng expectedOutput."
+    },
+    {
+      "where": "sections[5] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "ss -tlnp cần sudo và máy Linux; đầu ra trong bài là bản lược cột."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mọi nhánh tới được ending, không vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Hai tuần sau, một bộ quét tự động từ Internet tìm thấy cổng đó, kết nối vào mà không cần mật khẩu - Redis bản hiện hành (protected-mode, bind mặc định 127.0.0.1 -::1) có còn cho kết nối ngoài không mật khẩu khi chỉ đổi bind sang 0.0.0.0 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập tách cổng IPv6 bằng dấu hai chấm cuối và scenario Redis nghe 0.0.0.0 là tình huống vận hành thật, có nhánh sai hợp lý.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng của người vận hành; thiếu heading và vài phát biểu tuyệt đối về 0.0.0.0 và 'bị từ chối'."
+}

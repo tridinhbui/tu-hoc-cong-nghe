@@ -1,0 +1,124 @@
+{
+  "slug": "da-kenh-mot-tin-ba-kenh-khong-sao-chep",
+  "id": 2215,
+  "unit": "L103-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "AI không nhớ giữa các cuộc trò chuyện.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối, sai với nhiều công cụ hiện hành có tính năng ghi nhớ giữa các cuộc trò chuyện (ChatGPT Memory/tham chiếu lịch sử, ghi nhớ của Claude và Gemini); bài 2247 của chính kho dạy điều ngược lại. Người học tin câu này có thể dán thông tin nhạy cảm với giả định AI sẽ quên. Không làm sai đáp án (nhiễu vẫn sai vì lý do khác) nên không phải Critical.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu này hoặc viết \"nhiều công cụ có thể ghi nhớ, nhưng đó không phải rủi ro chính ở đây: rủi ro là khách đến nhầm ngày\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết bản dữ kiện năm dòng và nhờ người phụ trách xác nhận.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list cuối lặp lại đúng năm bước của flow (sections[4]) thành bốn bước, và đứng sát ngay trước closing - hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list cuối, hoặc thay bằng một paragraph nói một góc nhìn mới (vd. khi tin đổi, sửa nguồn trước rồi mới sửa kênh, như kịch bản cho thấy).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Người mở email thường đang ở chế độ xử lý việc nên cần biết phải làm gì tiếp. Người lướt mạng xã hội chỉ dừng vài giây.",
+      "loai": "su-pham",
+      "vi_sao": "Câu hỏi hỏi *vì sao* mỗi kênh viết khác nhau, nhưng lý do (người đọc email đang xử lý việc, người lướt mạng xã hội dừng vài giây) chỉ xuất hiện trong lời giải; thân bài chỉ nêu *cái gì* mỗi kênh cần (\"Web: đủ ý, có đề mục. Mạng xã hội: ngắn...\").",
+      "nguon": null,
+      "de_xuat": "Đưa lý do về nhịp đọc và mục đích của từng kênh vào paragraph sections[3] hoặc detail của bước \"Nêu yêu cầu riêng từng kênh\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: ba bài, ba chỗ để nói lệch",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading; cơ chế lệch (viết từ trí nhớ, cắt ngắn bỏ chi tiết, sửa vội) nêu trong một đoạn ba câu rồi chuyển ngay sang luồng thao tác. Không nói khi nào cách một-nguồn không đủ (vd. tin cần khác nhau theo đối tượng, nội dung chỉ một kênh có).",
+      "nguon": null,
+      "de_xuat": "Thêm heading và đoạn giải thích giới hạn; tách mạch \"vì sao lệch\" → \"một nguồn\" → \"soát cạnh nhau\" thành các heading mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "đó là việc lặp lại mỗi tuần của người làm truyền thông nội bộ",
+      "loai": "bien-tap",
+      "vi_sao": "lead đóng khung truyền thông nội bộ, nhưng whyItMatters nói \"email gửi khách\", scenario nói khách đến cửa hàng, còn aiLab là dịch vụ nhân sự cho nhân viên: người đọc không rõ bài nói về kênh nội bộ hay kênh ra bên ngoài.",
+      "nguon": null,
+      "de_xuat": "Chọn một bối cảnh xuyên suốt hoặc nói rõ cách làm áp dụng cho cả hai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Bạn cần kiểm tra hồ sơ trước khi nộp?",
+      "loai": "bien-tap",
+      "vi_sao": "Kết quả \"tốt\" của aiLab tự thêm một tình huống dùng (\"trước khi nộp\") không có trong dữ kiện đã cho, đúng loại chi tiết bài dặn cấm thêm.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu mẫu chỉ dùng dữ kiện đã cho.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Không có rủi ro gì đáng kể, vì khách sẽ tự hiểu ngày nào đúng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, bị loại ngay; cùng \"Vì kênh nào cũng có luật riêng bắt buộc phải viết đúng độ dài đó\" (quiz[4]) làm quiz dễ loại trừ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Email bị đánh dấu thư rác vì nội dung khác bài web\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "súp cho bữa trưa và nước chấm cho món khác",
+      "loai": "bien-tap",
+      "vi_sao": "Ẩn dụ nồi nước dùng múc thành nước chấm hơi gượng; ý \"cùng một gốc, nhiều cách trình bày\" vẫn đến được người đọc.",
+      "nguon": null,
+      "de_xuat": "Chọn ẩn dụ gần hơn, ví dụ một bản giá gốc in ra tờ rơi, bảng hiệu và thực đơn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong question; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không nhớ giữa các cuộc trò chuyện. — ở 2026-11, ChatGPT/Claude/Gemini có ghi nhớ giữa các cuộc trò chuyện (memory, tham chiếu lịch sử chat) theo mặc định hay tuỳ gói?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bo-nho-cua-cong-cu-nho-gi-ve-ban",
+      "noi_dung": "Bài 2247 dạy \"một số công cụ lưu vài điều về bạn để dùng lần sau\" (ghi nhớ giữa các cuộc); quiz[2].explanation ở đây khẳng định tuyệt đối AI không nhớ giữa các cuộc trò chuyện."
+    }
+  ],
+  "diem_manh": "Nguyên tắc một nguồn dữ kiện cho nhiều kênh được dạy qua cả aiLab lắp prompt và kịch bản đổi ngày ra mắt, trong đó lỗi \"chỉ còn 3 ngày\" sót lại là chi tiết rất thật.",
+  "giong_van": "Câu ngắn, rõ, thuật ngữ thông dụng; nhưng chỉ một heading, list cuối chép lại flow, và bối cảnh nhảy giữa nội bộ và khách hàng."
+}

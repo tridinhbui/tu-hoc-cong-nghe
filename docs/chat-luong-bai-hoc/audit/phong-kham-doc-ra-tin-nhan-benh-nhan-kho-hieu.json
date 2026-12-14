@@ -1,0 +1,109 @@
+{
+  "slug": "phong-kham-doc-ra-tin-nhan-benh-nhan-kho-hieu",
+  "id": 2182,
+  "unit": "L100-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "AI liệt kê các việc: đổi lịch, hỏi giá, xin giấy, câu hỏi khác. Bạn dặn nó không thêm chẩn đoán hay lời khuyên.",
+      "loai": "su-pham",
+      "vi_sao": "Quy trình chính của bài là dán nguyên tin nhắn của người bệnh — có thuốc đang dùng, triệu chứng — vào AI, mà không có bước che tên hay chi tiết nhận dạng; lời nhắc ẩn danh chỉ nằm ở application.secondary. Điều này dạy đúng việc mà bài 1 cùng chặng (không dán dữ liệu sức khỏe vào AI) và bài 16 \"Không dán hồ sơ người bệnh vào AI\" cấm, nên người học làm theo flow sẽ đưa dữ liệu sức khỏe ra ngoài.",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow (sửa detail bước 2, không thêm khối) một câu: trước khi dán, xoá tên, số điện thoại và mọi chi tiết nhận dạng; nếu quy định phòng khám không cho dán tin của người bệnh vào AI thì tự tách tay.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Báo ngay cho điều dưỡng hoặc bác sĩ trực, đừng nhờ AI soạn tin",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy nhận dấu hiệu khẩn cấp (flow bước 1, quiz[4]) nhưng không nói điều quầy phải nói lại với người bệnh khi tình huống có thể nguy cấp qua tin nhắn: gọi 115 hoặc tới cơ sở cấp cứu gần nhất. Chỉ báo người trực nội bộ trong khi người bệnh ở xa có thể làm chậm cấp cứu.",
+      "nguon": null,
+      "de_xuat": "Bổ sung vào callout hoặc flow bước 1: dấu hiệu nguy cấp thì vừa báo người trực, vừa nhắn người bệnh gọi 115/đến cấp cứu theo quy trình của phòng khám.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "việc quầy làm được (đổi lịch, hỏi giá, xin giấy tờ), việc cần hỏi quản lý (chính sách chưa rõ) và việc chuyên môn (thuốc, triệu chứng, kết quả)",
+      "loai": "bien-tap",
+      "vi_sao": "Paragraph chia ba loại, nhưng subtitle, feynman, diagram, scenario và quiz chỉ dùng hai loại (hành chính / chuyên môn); loại \"hỏi quản lý\" không được dùng ở đâu nữa ngoài bảng mẫu của aiLab.",
+      "nguon": null,
+      "de_xuat": "Hoặc dùng nhất quán ba loại trong flow và một câu quiz, hoặc gộp về hai loại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Ba việc, ba người xử lý",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; vì sao AI hay chèn phỏng đoán vào bản tóm (quiz[2], practicePrompt, scenario s2) không được giải thích ở thân bài, chỉ được ra lệnh xoá. Feynman bị gập vào \"Học sâu hơn\".",
+      "nguon": null,
+      "de_xuat": "Thêm heading và một paragraph giải thích vì sao mô hình tóm tắt hay \"diễn giải thêm\" và vì sao một phỏng đoán trong bản tóm bị đọc như dữ kiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Có người nhắn ba đoạn lộn xộn trong một tin: vừa xin đổi lịch, vừa hỏi giá, vừa kể chuyện sức khỏe.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters, lead, realWorldExample, scenario s1, aiLab.task và practicePrompt cùng dựng đúng một tin ba đoạn (dời lịch, hỏi giá, hỏi thuốc); closing lặp summary.keyIdea gần nguyên câu.",
+      "nguon": null,
+      "de_xuat": "Giữ tin ba đoạn ở một chỗ, đổi ví dụ ở realWorldExample hoặc practicePrompt sang tin khác (vd. xin giấy tờ + kết quả xét nghiệm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Xử lý (a) và (b); xoá (c) và chuyển nguyên văn tin gốc cho người chuyên môn",
+      "loai": "dap-an",
+      "vi_sao": "Đề không nói tin gốc có câu hỏi chuyên môn; (c) là phỏng đoán AI tự thêm. Nếu tin gốc không có câu y khoa thì không rõ vì sao phải chuyển cho người chuyên môn — đáp án chỉ đúng khi ngầm hiểu tin có kể triệu chứng.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong đề rằng tin gốc có kể triệu chứng, hoặc đổi đáp án thành \"xoá (c), và nếu tin gốc có kể triệu chứng thì chuyển nguyên văn phần đó\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bạn có 30 giây để biết việc nào cần làm ngay.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không cân nhắc khi nào tự đọc nhanh hơn nhờ AI: một tin ba đoạn đọc trong 30 giây, còn dán vào AI rồi đối chiếu tốn hơn và có rủi ro dữ liệu. Thiếu giới hạn \"khi nào không cần AI\".",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: tin ngắn thì tự tách; AI có ích khi tin rất dài hoặc nhiều tin cùng lúc, sau khi đã che thông tin nhận dạng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phong-kham-khong-dan-ho-so-benh-nhan-vao-ai",
+      "noi_dung": "Bài 16 cùng chặng dạy không dán ghi chú có thông tin người bệnh vào AI; bài này cho dán nguyên tin nhắn có thuốc và triệu chứng mà không có bước ẩn danh trong thân bài."
+    },
+    {
+      "slug": "phong-kham-nhac-lich-hen-de-thuong",
+      "noi_dung": "Bài 1 cùng chặng dạy không đưa lý do khám/dữ liệu sức khỏe cho AI; bài này đưa nguyên tin có nội dung sức khỏe."
+    }
+  ],
+  "diem_manh": "Ranh giới hành chính/chuyên môn được luyện nhất quán qua quiz, scenario và aiLab, đặc biệt câu về phỏng đoán của AI bị đọc như dữ kiện.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng một heading duy nhất và cùng một tin nhắn ba đoạn lặp ở sáu chỗ làm bài đọc như chỉ dẫn hơn là giải thích."
+}

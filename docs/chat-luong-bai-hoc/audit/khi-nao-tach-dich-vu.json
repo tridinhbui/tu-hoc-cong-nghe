@@ -1,0 +1,122 @@
+{
+  "slug": "khi-nao-tach-dich-vu",
+  "id": 119,
+  "unit": "L004-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Chi phí hạ tầng tăng lên do phải chạy thêm rất nhiều tiến trình",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi \"gồm những gì\" không giới hạn \"lớn nhất\", và chính explanation thừa nhận \"Chi phí hạ tầng thì có thật\". Nhiễu cũng đúng; \"tuyển thêm người để vận hành\" cũng là chi phí vận hành có thật.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Chi phí nào lớn nhất và hay bị bỏ qua nhất\", hoặc thay nhiễu bằng một thứ không phải chi phí của việc tách.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Làm cả hai cùng lúc để tránh giai đoạn chuyển tiếp",
+      "loai": "dap-an",
+      "vi_sao": "Bài liền trước to-chuc-phan-chieu-kien-truc keyed \"Giao phần đó cho một đội riêng\" là việc nên làm CÙNG LÚC khi tách thành dịch vụ độc lập. Ở đây làm cả hai cùng lúc là nhiễu - người học bài trước sẽ chọn nó (AGENTS.md luật 5).",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một thứ tự rõ sai, hoặc sửa cho hai bài nói cùng một điều: có đội riêng là điều kiện để tách, có thể diễn ra đồng thời với việc cắt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "cũng là lợi ích duy nhất không đạt được bằng ranh giới nội bộ",
+      "loai": "ky-thuat",
+      "vi_sao": "Chính sections[4] nêu ba ngoại lệ không đạt được trong cùng tiến trình: cô lập tài nguyên, thu hẹp phạm vi PCI DSS, runtime khác. Tuân thủ và runtime không nằm trong đáp án, nên \"duy nhất\" sai so với chính bài.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"duy nhất\" hoặc nói \"lợi ích chính\" và nhắc tới các ngoại lệ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Phần đó cần được viết bằng một ngôn ngữ khác",
+      "loai": "dap-an",
+      "vi_sao": "Bài tự nêu \"một phần bắt buộc chạy trên runtime khác\" là lý do tách chính đáng; nhiễu này gần như trùng ngoại lệ đó. \"chính đáng nhất\" có giới hạn, nhưng ranh giới giữa \"cần\" và \"bắt buộc\" quá mảnh.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Đội muốn thử một ngôn ngữ mới cho phần đó\" - khớp với câu \"mong muốn thử công nghệ mới\" bài đã bác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì mọi tính năng vẫn phải sửa nhiều nơi và triển khai theo thứ tự",
+      "loai": "quiz",
+      "vi_sao": "Đáp án nêu triệu chứng của một đường cắt tồi, còn explanation nêu lý do khác (cùng chủ thì cùng nhịp). Cùng một đội vẫn có thể có dịch vụ cắt đúng chỗ không phải sửa nhiều nơi.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành \"Vì hai phần vẫn đi cùng một nhịp phát hành, nên độc lập không mua được gì\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Ranh giới rõ trong cùng một tiến trình rẻ hơn nhiều và thường là đủ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài liền trước dạy ranh giới trong nội bộ một đội bị bào mòn khi có việc gấp; bài này khuyên đúng loại ranh giới đó mà không nói làm sao giữ nó (kiểm tra phụ thuộc giữa mô-đun trong CI, tách dữ liệu theo mô-đun).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối với bài trước: ranh giới trong tiến trình giữ được khi có công cụ chặn vi phạm, vì đó là thứ thay cho chi phí giao tiếp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].segments[4].text",
+      "quote": "Rủi ro cần chấp nhận: màn hình báo cáo có thể chậm hơn đơn hàng vài giây vì dữ liệu chỉ nhất quán cuối cùng.",
+      "loai": "quiz",
+      "vi_sao": "Câu không bị đánh dấu sai, nhưng đoạn ngay trước nói báo cáo vẫn đọc chung cơ sở dữ liệu với đơn hàng - khi đó không có độ trễ nhất quán cuối cùng. Người học nhận ra mâu thuẫn và bấm vào câu này sẽ bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Sửa câu thành một rủi ro khớp với bối cảnh, hoặc đánh dấu nó là lập luận sai kèm lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Câu hỏi lọc",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; đọc riêng hai heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Không có đội thứ hai thì tách không mua được gì\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 720*(1-(a/100)^x): a=99.9 cho 0.72 giờ/tháng với 1 dịch vụ và 7.17 giờ với 10; a=99 tới 68.84; hữu hạn ở hai đầu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "to-chuc-phan-chieu-kien-truc",
+      "noi_dung": "practicePrompt bài kia keyed giao phần cần tách cho đội riêng CÙNG LÚC với việc tách; quiz[4] bài này coi \"Làm cả hai cùng lúc\" là sai. Bài kia cũng nói ranh giới trong một đội bị bào mòn, trong khi bài này nói ranh giới trong tiến trình \"thường là đủ\"."
+    }
+  ],
+  "diem_manh": "Khung \"mua gì, trả bằng gì\" cùng câu hỏi lọc và ba ngoại lệ cụ thể (CPU/GPU, phạm vi PCI DSS, mô hình Python cạnh dịch vụ Go) cho người học một quy tắc quyết định dùng được ngay; biểu đồ giờ ngừng theo độ dài chuỗi gọi đúng và có giả định ghi rõ.",
+  "giong_van": "Câu ngắn, thuật ngữ tự nhiên, nối với bài trước bằng nội dung; chỉ hai heading và một heading là nhãn."
+}

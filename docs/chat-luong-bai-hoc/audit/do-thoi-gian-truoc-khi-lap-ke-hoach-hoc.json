@@ -1,0 +1,140 @@
+{
+  "slug": "do-thoi-gian-truoc-khi-lap-ke-hoach-hoc",
+  "id": 1351,
+  "unit": "L022-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Thời gian buổi tối sau khi đã hoàn thành xong toàn bộ công việc trong ngày hôm đó",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng theo chính bài: explanation câu mở đầu nêu 'bốn mươi phút sau bữa tối khi đầu đã hết pin' là khoảng bị tính nhầm, và realWorldExample kể 'các buổi tối thì hoặc bị việc gấp hoặc đã hết sức tập trung'. Người hiểu bài bảo vệ được phương án này; 'Thời gian di chuyển, vì nghe được' cũng vậy. Lời giải không bác bỏ phương án nào.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một khoảng thật sự dùng được (vd. khoảng dài liền mạch vào lúc còn tỉnh bị tính thiếu), hoặc đổi câu hỏi thành 'khoảng nào bị tính nhầm nhiều nhất VÌ trông như liền mạch', và lời giải nói vì sao buổi tối mệt là một dạng khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.b.text",
+      "quote": "chỉ khoảng 7 giờ là dùng được: tối thứ hai đến thứ năm có khoảng 60 phút liền mạch",
+      "loai": "ky-thuat",
+      "vi_sao": "Số không cộng ra: bốn tối × 60 phút = 4 giờ, còn cuối tuần 'bị việc gấp lấy mất', vậy 7 giờ đến từ đâu? Nếu 3 giờ còn lại là các khoảng vụn thì lựa chọn đúng 'Lập kế hoạch 7 giờ' mâu thuẫn chính luận điểm của bài rằng khoảng vụn không phải giờ dùng được.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'chỉ khoảng 4 giờ là dùng được' và nhãn lựa chọn d thành 'Lập kế hoạch 4 giờ', hoặc nêu rõ nguồn của 3 giờ còn lại là khoảng dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Bài sau: có con số thật rồi thì làm sao để kế hoạch không phụ thuộc vào ý chí mỗi tối.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là Bài 1 của Chặng 1; bài sau thật là 'Chặng 1, Bài 2: Hệ điều hành làm gì' (he-dieu-hanh-lam-gi). Bài nói về ý chí là Bài 8 (tu-dong-hoa-thoi-quen-hoc), cách sáu bài kỹ thuật.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu chuyển tiếp cho đúng thứ tự chặng, ví dụ nói rõ chủ đề ý chí sẽ quay lại ở cuối chặng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[3][2]",
+      "quote": "Ghi lại một tuần xem giờ của mình đi đâu",
+      "loai": "bien-tap",
+      "vi_sao": "Mâu thuẫn với phần còn lại của bài (whyItMatters, quiz[0], application, scenario) đều nói đo hai tuần, và quiz[0] giải thích vì sao một tuần dễ rơi trúng tuần bất thường.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Ghi lại hai tuần xem giờ của mình đi đâu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Vì việc đo giúp bạn nhận ra những hoạt động đang lãng phí thời gian và cần loại bỏ bớt đi",
+      "loai": "quiz",
+      "vi_sao": "Đây cũng là một lý do có thật để đo thời gian trước khi lập kế hoạch, và explanation không nói vì sao nó không phải lý do chính. Câu hỏi không giới hạn ('Vì sao nên đo').",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn 'lý do quan trọng nhất' và một câu trong explanation nói vì sao cắt hoạt động là bước sau, hoặc viết lại nhiễu thành một nhầm lẫn thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Nên đo thời gian trong bao lâu trước khi kết luận?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python (lỗi p >= 0 đếm cả ngày không học) nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra; cả năm câu là câu chọn hành vi.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu đọc mã: đưa list nhật ký và điều kiện p >= 0, hỏi trung bình in ra bao nhiêu (22 hay 39) và vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Trượt kế hoạch rồi kết luận mình thiếu kỷ luật, thay vì kiểm lại phép tính ban đầu",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'kết luận mình thiếu kỷ luật thay vì nhận ra kế hoạch sai' xuất hiện ở explanation, sections[3], quiz[4].explanation, practicePrompt.explanation, summary.commonMistake và scenario nút a - sáu lần cùng một câu chữ.",
+      "nguon": null,
+      "de_xuat": "Giữ ở thân bài và một trường; các trường sau thêm góc nhìn khác (vd. cách đọc lại nhật ký khi trượt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Giờ rảnh và giờ dùng được là hai thứ khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần nhìn thấy được là lead, một paragraph, conceptTable, callout. Cơ chế vì sao bốn khoảng 15 phút ít hơn một giờ (mất thời gian lấy lại ngữ cảnh) chỉ có trong quiz[1].explanation, không ở thân bài; feynman nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading và paragraph giải thích chi phí vào mạch, và một heading cho cách đọc nhật ký sau hai tuần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Số ngày học được: 7' và trung bình 22 phút - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "155 phút, 4 ngày, 39 phút (155/4 = 38,75 làm tròn 39), khớp expectedOutput."
+    },
+    {
+      "where": "en:sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Days studied: 7, Average 22 - trượt."
+    },
+    {
+      "where": "en:sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput bản EN; solution và expectedOutput được dịch thành cặp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "con số ra được thường gấp vài lần thứ thực sự dùng được — có nghiên cứu nào đo tỷ lệ giờ rảnh ước lượng so với giờ dùng được không, hay đây là con số minh hoạ cần ghi rõ?",
+    "Phần lớn kế hoạch học thất bại không phải vì sai nội dung mà vì được lập trên một quỹ thời gian tưởng tượng. — khẳng định thực nghiệm chưa có nguồn (gần với planning fallacy nhưng không phải cùng một phát biểu)."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "he-dieu-hanh-lam-gi",
+      "noi_dung": "Bài 1351 hứa 'Bài sau' nói về ý chí, nhưng bài sau theo thứ tự chặng là he-dieu-hanh-lam-gi (Chặng 1, Bài 2)."
+    }
+  ],
+  "diem_manh": "Bài tập Python gắn đúng sai lầm thật của bài (đếm cả ngày 0 làm trung bình tụt từ 39 xuống 22) và scenario có hai nhánh sai đều là cách làm phổ biến.",
+  "giong_van": "Câu ngắn, giọng nói chuyện tự nhiên, nhưng cùng một mệnh đề 'thiếu kỷ luật hay kế hoạch sai' lặp ở quá nhiều trường."
+}

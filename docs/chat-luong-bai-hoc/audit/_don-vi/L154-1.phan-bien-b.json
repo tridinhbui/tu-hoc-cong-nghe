@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "tep-nam-o-dau-may-hay-nhom-luu-tru-chung",
+    "where": "diagram[2].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: diagram[1] hỏi 'thư mục đồng bộ hoặc thư mục chung?' rồi diagram[2] khẳng định đồng bộ xong thì 'kho chung có bản mới nhất', và flow steps[2] ghi 'Đồng bộ lên kho chung'. Thư mục đồng bộ cá nhân (OneDrive cá nhân) chỉ đẩy lên kho của riêng bạn, đồng nghiệp không thấy cho tới khi bạn chia sẻ. Thân bài (paragraph) định nghĩa đúng hơn ('bản sao được giữ trên kho trực tuyến', không nói là chung), nhưng diagram và flow gộp hai khái niệm. Hạ xuống Medium vì bài có lớp giảm nhẹ: diagram[3], flow steps[3] và mục list đều nhắc 'đồng nghiệp có quyền mới thấy'; quiz[1] nói 'chưa thấy bản mới' (tức tệp đã ở chỗ chung từ trước) và scenario chép vào 'thư mục chung của phòng' rồi mới đồng bộ, nên hai chỗ đó không sai. Chỉ diagram[2] và nhãn flow steps[2] cần sửa, ví dụ 'Đồng bộ xong: bản trên kho trực tuyến là bản mới nhất' kèm một câu rằng thư mục đồng bộ cá nhân vẫn riêng tư cho tới khi chia sẻ.",
+    "bang_chung": "https://support.microsoft.com/en-us/office/share-onedrive-files-and-folders-9fcc2f7d-de0c-4cec-93b0-a82024800c07 : \"OneDrive files are private until you share them.\""
+  },
+  {
+    "slug": "tep-nam-o-dau-may-hay-nhom-luu-tru-chung",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu tuyệt đối 'không tự đọc ... thư mục công ty' sai với Microsoft 365 Copilot. Copilot lấy tài liệu của tổ chức qua Microsoft Graph, nhưng chỉ những tài liệu người hỏi có quyền xem. Chính kho có bài phan-quyen-trong-rag-va-da-nguoi-thue mô tả Copilot như vậy, nên hai bài mâu thuẫn nhau (rule 5). Tôi không đồng ý rằng nhiễu options[1] 'đúng một phần': 'biết vị trí MỌI tệp của công ty vì ĐÃ ĐỌC các thư mục chung' vẫn sai với Copilot, vì Copilot giới hạn theo quyền và truy xuất lúc hỏi chứ không đọc trước toàn bộ. Vì vậy đáp án được chọn vẫn là phương án tốt nhất trong bốn phương án, không có học viên nào bị chấm sai. Lỗi nằm ở lời giải dạy một khẳng định quá rộng, nên mức Medium chứ không phải High.",
+    "bang_chung": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy : \"Microsoft Copilot accesses content and context through Microsoft Graph.\"; lib/lessons-data/phan-quyen-trong-rag-va-da-nguoi-thue.json realWorldExample: Copilot đưa vào câu trả lời dữ liệu tổ chức mà người hỏi có quyền xem."
+  },
+  {
+    "slug": "tep-nam-o-dau-may-hay-nhom-luu-tru-chung",
+    "where": "quiz[4].explanation (cùng phương án đúng quiz[4].options[2])",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nguồn được dẫn có thật và khớp nội dung: trang Microsoft Learn cập nhật 2026-11-04 viết đúng câu được trích. Trang này cũng nói Copilot chỉ đưa ra dữ liệu mà người dùng có ít nhất quyền xem, và có thể đọc dữ liệu ngoài qua Graph connector hoặc agent. Vì vậy câu tuyệt đối trong lời giải sai khi trợ lý có kết nối. Riêng options[2] 'AI không nhìn thấy máy bạn' (ổ cục bộ) vẫn đúng với Copilot và các chatbot web. Chỉ vế 'nên bạn phải đưa đường dẫn' là không bắt buộc khi trợ lý tự tìm được tệp trên OneDrive hoặc SharePoint. Sửa có điều kiện như đề xuất là hợp lý, và chỉ cần chỉnh nhẹ options[2]. Mục này trùng gần hết với mục 2, nên giữ mức Medium.",
+    "bang_chung": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy : \"only surfaces organizational data to which individual users have at least view permissions\""
+  }
+]

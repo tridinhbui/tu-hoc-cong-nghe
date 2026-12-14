@@ -1,0 +1,107 @@
+{
+  "slug": "du-an-nho-bang-theo-doi-chi-phi-thang",
+  "id": 2269,
+  "unit": "L108-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Cách bắt mọi lỗi kiểu này gần như miễn phí: tự cộng tay và so với ô tổng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu ngay trước liệt kê ba lỗi: nhập trùng, bỏ sót và 'một khoản bị xếp sai nhóm'. So tổng không bắt được lỗi xếp sai nhóm, vì tổng không đổi khi một khoản chuyển nhóm. Chính quiz[2].explanation của bài viết: 'Phân nhóm sai làm báo cáo theo nhóm sai dù tổng vẫn đúng'. Người học tin câu này sẽ thôi soát cột nhóm mỗi khi hai tổng khớp.",
+      "nguon": null,
+      "de_xuat": "Viết lại: so tổng bắt được khoản trùng và khoản sót; khoản xếp sai nhóm thì tổng không đổi, nên phải đọc lại cột nhóm hoặc so tổng từng nhóm. Nối câu này với bước 'Đọc lại từng dòng' trong flow.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "nên nếu hai tổng khớp thì các khoản đã được nhập đủ và cộng đúng",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai tổng khớp là điều kiện cần, không phải điều kiện đủ. Hai lỗi bù trừ nhau vẫn cho tổng khớp, ví dụ bỏ sót một khoản 150.000 và nhập trùng một khoản 150.000 khác, hoặc gõ một số thừa 50.000 và một số thiếu 50.000. Sai nhóm cũng không làm tổng lệch. Bài không nói giới hạn này ở đâu cả.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'nếu hai tổng khớp thì gần như chắc không có khoản trùng hay sót', rồi thêm một câu vào thân bài: tổng khớp chưa chứng minh được nhóm đúng và chưa loại được hai lỗi bù trừ nhau, nên vẫn đếm số dòng như flow bước 3 yêu cầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "một con số tròn nên khả năng cao là một khoản bị nhập trùng hoặc thừa",
+      "loai": "su-pham",
+      "vi_sao": "Lập luận dựa vào 'con số tròn' là mẹo không có cơ sở, và keyTakeaways[2] biến nó thành quy tắc: 'Lệch một con số tròn thường là dòng trùng hoặc nhập thừa.' Lập luận đúng là: bảng LỚN hơn tổng tay thì bảng có khoản thừa, còn nhỏ hơn thì bảng sót khoản; sau đó tìm khoản có đúng số tiền bằng phần lệch. Mẹo kinh điển 'lệch chia hết cho 9 thì nghi đảo chữ số' cũng không được nhắc. Bài cũng không nói rằng chính phép cộng tay có thể sai, nên khi lệch cần cộng lại một lần trước.",
+      "nguon": null,
+      "de_xuat": "Thay bằng: 'Bảng lớn hơn 200.000 nên bảng có thứ thừa: tìm khoản 200.000 xuất hiện hai lần hoặc khoản không có trong ghi chú.' Sửa keyTakeaways[2] theo chiều lệch thay cho 'con số tròn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Dự án nhỏ này ghép bốn kỹ năng: hỏi rõ, kiểm công thức, làm sạch cột và đọc số cho đúng.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ thực hành hai trong bốn kỹ năng là hỏi rõ và cộng tay. Không bước nào bảo đọc công thức ô tổng, tức là kiểm vùng SUM như bài 7 của chặng dạy. Không bước nào làm sạch cột, dù số kiểu '1.200.000' dán vào bảng tính dễ bị hiểu thành văn bản rồi bị SUM bỏ qua. Cũng không có biểu đồ. Bài còn thiếu sai lầm thường gặp nhất khi dùng lại mẫu: ô tổng cố định một vùng như SUM(D2:D26), nên tháng sau có 30 khoản thì năm dòng cuối không được cộng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào flow (khối không phải thực hành, đứng sau aiLab là được) một bước 'Mở công thức ô tổng: vùng có phủ hết các dòng không, có ô số nào bị lưu thành chữ không', kèm một callout 'Bẫy khi dùng lại mẫu' về vùng SUM cố định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[2]",
+      "quote": "Bước 3 - Tự cộng tay và so với ô tổng.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước chép lại flow ở sections[4], và cả hai trùng với diagram lẫn summary.formula, nên cùng một quy trình xuất hiện bốn lần. List lại đứng sát closing, thành hai khối liệt kê liền nhau mà không có đoạn nối, vi phạm luật hình dạng 1. Ý 'trợ lý dựng, bạn cộng tay' cũng lặp ở feynman.oneLiner, closing[0], keyTakeaways[1] và summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph thêm góc nhìn mới, ví dụ tổng khớp vẫn không bắt được những gì. Viết lại closing[0] sao cho không chép oneLiner.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Máy tính của bạn tính sai vì bảng tính không thể sai",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu của quiz[1] đều là câu loại được ngay mà không cần học. Hai câu kia là 'Ô tổng luôn cộng nhiều hơn và bạn nên cộng thêm 200.000' và 'Sai lệch nhỏ như vậy không cần tìm nguyên nhân'. Không câu nào là sai lầm người học thực sự mắc (AGENTS.md luật 3), nên câu hỏi chỉ còn một lựa chọn thật. Cũng vậy với quiz[4].options[3] 'Chép sang tệp khác cùng tên rồi đưa vào như bình thường' và quiz[0].options[0] 'Chỉ cần nói 'làm bảng chi tiêu cho đẹp''.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có thật, ví dụ 'Một khoản bị bỏ sót 200.000' (sai chiều: sót làm bảng nhỏ hơn) hoặc 'Một khoản bị gõ đảo chữ số' (lệch đảo số chia hết cho 9, còn 200.000 thì không).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Tổng tay là 2.500.000 (1.200.000 + 850.000 + 450.000), lệch 50.000 nên cần tìm nguyên nhân",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài gấp đôi các phương án còn lại và là phương án duy nhất có phép tính, nên người học đoán được theo độ dài (AGENTS.md luật 3 và 6). Phương án 'Tổng tay là 2.650.000' lại không kèm phép tính sai đã sinh ra nó.",
+      "nguon": null,
+      "de_xuat": "Rút đáp án còn 'Tổng tay là 2.500.000, ô tổng dư 50.000' và cho các nhiễu mang phép tính của chúng, ví dụ '2.650.000 (= 1.200.000 + 850.000 + 450.000 + 150.000, cộng nhầm)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: bảng dựng nhanh dễ chứa lỗi không ai thấy",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, nên chỉ đọc heading thì không ra dàn ý lập luận (chuẩn mục 2, luật 2). Các khối flow, aiLab, comparison, callout, scenario, list đứng liền nhau dưới một heading. Feynman thì nằm ở mục gập nên phần lớn người học không thấy phép so sánh với sổ thu chi.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho từng chặng lập luận, ví dụ 'Tổng tự cộng độc lập với công thức nên bắt được dòng trùng' và 'Tổng khớp chưa nói gì về nhóm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[1].explanation", "ket_qua": "khop", "ghi_chu": "Bài không có khối mã. Đã tính lại bằng python3: 8.650.000 - 8.450.000 = 200.000."},
+    {"where": "practicePrompt.explanation", "ket_qua": "khop", "ghi_chu": "1.200.000 + 850.000 + 450.000 = 2.500.000; 2.550.000 - 2.500.000 = 50.000; 2.650.000 - 2.550.000 = 100.000, khớp phương án nhiễu."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống dùng chính số liệu của người học, và aiLab dạy cụ thể cách cấm trợ lý bịa khoản rồi đòi số dòng cùng tổng để đối chiếu.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, không thuật ngữ dịch tự chế, nhưng một heading duy nhất cùng quy trình lặp bốn lần làm bài nghe như hướng dẫn thao tác hơn là lập luận."
+}

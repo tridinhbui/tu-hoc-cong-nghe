@@ -1,0 +1,106 @@
+{
+  "slug": "mini-lam-sach-mot-bang-mau-truoc-khi-gui-doi-tac",
+  "id": 2713,
+  "unit": "L153-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Với từng cột, bạn chọn một trong ba: giữ nguyên, gộp (đổi thành nhóm hoặc khoảng như nhóm tuổi, quận), hoặc xoá.",
+      "loai": "su-pham",
+      "vi_sao": "Bài làm sạch bảng nhưng không nói tới sai lầm thực tế phổ biến nhất khi gửi bảng tính: ẩn cột/ẩn trang tính, bộ lọc, bình luận, lịch sử phiên bản hay chia sẻ link cả tệp vẫn để lộ cột đã 'bỏ'. Người học làm đúng quy trình giữ/gộp/xoá vẫn có thể gửi đi dữ liệu thừa.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout 'Sai lầm thường gặp' sau paragraph: ẩn cột không phải xoá; tạo bản mới chỉ chứa cột giữ (chép giá trị), kiểm trang tính ẩn và bình luận trước khi gửi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "gộp (đổi thành nhóm hoặc khoảng như nhóm tuổi, quận)",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn 'gộp' được nêu nhưng không có ví dụ nào trong chính tình huống giao hàng, không câu quiz nào hỏi khi nào gộp thay vì xoá; cơ chế vì sao gửi ít hơn giảm rủi ro (dữ liệu ra ngoài thì mất kiểm soát, ghép lại nhận ra người) chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn nói vì sao dữ liệu ra ngoài khó thu hồi, và một ví dụ gộp thật (vd. đối tác khảo sát chỉ cần quận chứ không cần địa chỉ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba ô cho mỗi cột",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading, và heading là nhãn chứ không phải mệnh đề; phần còn lại là chuỗi khối (flow, aiLab, scenario, callout) không có đoạn nối, nên đọc heading không ra mạch lập luận. feynman ở vị trí 1 và scenario nằm trong mục gập, phần người học thấy rất mỏng.",
+      "nguon": null,
+      "de_xuat": "Tách thành 2–3 heading dạng mệnh đề (vd. 'Bắt đầu từ việc của đối tác, không từ cột mình có' → 'Mỗi cột một quyết định và một lý do' → 'Khi đối tác xin thêm').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Để bảng gửi đi dài hơn và trông đầy đủ, chuyên nghiệp hơn trong mắt đối tác",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần vô nghĩa (không ai ghi lý do để bảng dài hơn), cùng với 'Để AI tự quyết định giữ cột nào ở lần làm sau' khiến câu hỏi còn hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Để gửi kèm bảng lý do cho đối tác cùng bản đã làm sạch'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Toàn bộ cột, vì bảng đã có sẵn không cần sửa",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu của câu luyện tập ('Toàn bộ cột…', 'Chỉ hàng hoá và khung giờ giao, bỏ cả tên và địa chỉ') bị loại ngay; câu chỉ còn là chọn giữa hai bộ cột.",
+      "nguon": null,
+      "de_xuat": "Thay bằng bộ cột gần đúng, vd. thêm email 'để gửi thông báo giao' hoặc bỏ số điện thoại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Gửi đủ để làm việc, không hơn, và ghi lý do từng cột.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép gần nguyên summary.keyIdea 'Gửi đủ để đối tác làm việc, không hơn.' và keyTakeaways[1]; không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm ý mới, vd. bảng lý do là mẫu dùng lại cho đối tác sau.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Ghi chú nội bộ | Xoá | Nhận xét nội bộ về khách",
+      "loai": "bien-tap",
+      "vi_sao": "Phản hồi 'tốt' của AI chỉ liệt kê 6 cột, bỏ sót hai cột phải giữ (hàng hoá, khung giờ giao) trong khi đề nói bảng 12 cột; người học có thể nghĩ hai cột đó không cần.",
+      "nguon": null,
+      "de_xuat": "Bổ sung dòng 'Hàng hoá | Giữ' và 'Khung giờ giao | Giữ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; đã đọc aiLab và scenario: mỗi part có đúng một good, scenario không có ngõ cụt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống giao hàng cụ thể và nhất quán xuyên suốt, scenario đối tác xin thêm email dạy đúng thói quen hỏi lại mục đích.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng bài mỏng: một heading nhãn và chuỗi khối thực hành không có đoạn nối."
+}

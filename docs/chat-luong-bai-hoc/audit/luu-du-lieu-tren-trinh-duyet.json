@@ -1,0 +1,143 @@
+{
+  "slug": "luu-du-lieu-tren-trinh-duyet",
+  "id": 235,
+  "unit": "L018-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "đọc một khoá chưa từng ghi sẽ trả về rỗng, và phân tích giá trị rỗng thì ném lỗi",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai: getItem trả về null, và JSON.parse(null) trả về null chứ không ném lỗi (đã chạy node: JSON.parse(null) -> null). Lỗi thật xảy ra ở bước sau khi truy cập thuộc tính của null. Chỉ chuỗi rỗng '' mới làm JSON.parse ném lỗi. Lời giải bài tập cũng dựa vào Array.isArray chứ không phải catch cho trường hợp 'chua-co'. Khẳng định lặp ở quiz[1].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết: 'đọc khoá chưa ghi trả về null; JSON.parse(null) ra null, nên dòng đọc thuộc tính ngay sau đó mới đổ vỡ - hãy kiểm tra null, và bọc parse trong try cho dữ liệu cũ bị hỏng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì hai thẻ cùng mở một trang sẽ ghi đè dữ liệu của nhau một cách khó lường",
+      "loai": "quiz",
+      "vi_sao": "Đây là hành vi thật của localStorage: dùng chung giữa mọi thẻ cùng origin, ghi sau thắng. Nên đó là một lý do đúng để không tin vào giá trị đọc lại. Tương tự options[2]: trình duyệt có xoá dữ liệu khi thiếu dung lượng, và Safari xoá bộ nhớ do script ghi sau 7 ngày không tương tác. Câu hỏi 'Vì sao không nên tin dữ liệu' không giới hạn vào an ninh, và lời giải không bác bỏ hai nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Hỏi hẹp lại: 'Vì sao máy chủ không được dựa vào vai trò người dùng đọc từ bộ nhớ trình duyệt?', và thay hai nhiễu bằng sai lầm thật không có phần đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Vòng đời là khác biệt duy nhất đáng kể",
+      "loai": "ky-thuat",
+      "vi_sao": "Bỏ sót khác biệt lớn thứ hai: sessionStorage riêng cho từng thẻ (hai thẻ cùng trang có hai bản riêng), còn localStorage dùng chung giữa các thẻ cùng origin. Cũng nói 'tách riêng theo tên miền' trong khi phạm vi là origin (giao thức + tên miền + cổng).",
+      "nguon": null,
+      "de_xuat": "Thêm phạm vi theo thẻ vào thân bài và lời giải; đổi 'tên miền' thành 'nguồn gốc (origin)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Trình duyệt cho bạn ba chỗ để cất dữ liệu",
+      "loai": "ky-thuat",
+      "vi_sao": "Còn IndexedDB (và Cache API) - nơi đúng cho dữ liệu lớn hoặc có cấu trúc, đọc ghi bất đồng bộ. Nói 'ba chỗ' mà không báo là đơn giản hoá.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'Ngoài ba chỗ này còn IndexedDB cho dữ liệu lớn; bài này tập trung vào ba chỗ hay dùng nhất.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Đó là lý do mã đăng nhập nên nằm trong cookie đánh dấu không cho JavaScript đọc",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng hướng nhưng thiếu điều kiện: cookie tự gửi kèm kéo theo rủi ro giả mạo yêu cầu (CSRF) cần SameSite, và HttpOnly không ngăn mã chèn vào GỬI yêu cầu nhân danh người dùng - chỉ ngăn đọc. quiz[3].explanation gọi đây là 'lớp bảo vệ quan trọng nhất' mà không nêu giới hạn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về SameSite và giới hạn của HttpOnly.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Mã hiện lưu thẳng đối tượng và cộng số lượng thành chuỗi.",
+      "loai": "bien-tap",
+      "vi_sao": "Mô tả không khớp starter: chạy starter in 'Số món: 31', 'Tổng số lượng: ?', 'Giỏ hỏng: 5' - không có phép cộng chuỗi nào, vì docGio trả về chuỗi và nhánh Array.isArray in '?'.",
+      "nguon": null,
+      "de_xuat": "Sửa mô tả: 'Mã hiện lưu thẳng mảng nên đọc lại được một chuỗi 31 ký tự, và dữ liệu hỏng bị coi là giỏ 5 món.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Bộ nhớ cục bộ đọc được bằng JavaScript, nên mọi mã chạy trên trang đều với tới",
+      "loai": "bien-tap",
+      "vi_sao": "sections[5].text gần như chép nguyên explanation câu mở đầu; sections[6] chép quiz[4].explanation; sections[3] chép quiz[1].explanation; feynman.oneLiner trùng ý closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại các lời giải quiz để nói vì sao nhiễu sai thay vì lặp thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Cả hai loại bộ nhớ đó chỉ lưu được kiểu dữ liệu gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã ép kiểu chuỗi rất hợp để hỏi 'đoạn mã này in ra gì' ('[object Object]') nhưng không câu quiz nào đọc mã.",
+      "nguon": null,
+      "de_xuat": "Thêm câu dự đoán đầu ra của localStorage.setItem('x', {a:1}); console.log(localStorage.getItem('x')).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Đây lại là nguyên tắc từ bài trước",
+      "loai": "bien-tap",
+      "vi_sao": "Bài trước (234, gọi dịch vụ) không dạy nguyên tắc này; nó nằm ở bài 233 (biểu mẫu). Lặp ở sections[6].",
+      "nguon": null,
+      "de_xuat": "Viết 'nguyên tắc ở bài biểu mẫu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In '[object Object]' rồi 'Bút', khớp chú thích."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt: in 'Số món: 31', 'Tổng số lượng: ?', 'Giỏ mới: 0', 'Giỏ hỏng: 5'."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput."
+    },
+    {
+      "where": "sections[3].text",
+      "ket_qua": "lech",
+      "ghi_chu": "node: JSON.parse(null) trả null, không ném lỗi; chỉ JSON.parse('') ném."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lý do mã đăng nhập không thuộc localStorage được giải thích bằng cơ chế (mọi mã trên trang đọc được) và bài tập buộc xử lý dữ liệu cũ bị hỏng.",
+  "giong_van": "Rõ và tự nhiên, giữ tên localStorage/sessionStorage/HttpOnly trong bảng, nhưng heading là nhãn ('Ba nơi lưu') và nhiều câu lặp nguyên văn giữa thân bài và lời giải."
+}

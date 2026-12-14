@@ -1,0 +1,60 @@
+{
+  "unit": "L130-1",
+  "claims": [
+    {
+      "slug": "quy-tac-hop-thu-tu-cau-noi-thuong",
+      "where": "quiz[5].explanation",
+      "quote": "Hai cách bắt các tập thư khác nhau, và cả hai đều dùng được cho mọi trường của thư.",
+      "claim": "Cả HOẶC và VÀ đều dùng được cho mọi trường của thư trong một quy tắc hộp thư",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/mail-flow-rules", "trich": "A message must match all the conditions in the rule."},
+        {"url": "https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/mail-flow-rules", "trich": "If you need to match one condition or another, use separate rules"},
+        {"url": "https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/new-inboxrule", "trich": "looks for the specified words or phrases in the Subject field or body"},
+        {"url": "https://support.google.com/mail/answer/7190", "trich": "Find emails that match one or more of your search criteria."}
+      ],
+      "de_xuat": "Sửa câu cuối thành: \"Hai cách bắt các tập thư khác nhau. Lưu ý: Gmail viết được HOẶC giữa tiêu đề và nội dung bằng toán tử trong ô 'Có các từ' (subject:hoá đơn OR thanh toán); Outlook nối các điều kiện bằng VÀ, muốn HOẶC giữa hai trường khác nhau thì tách thành hai quy tắc (hoặc dùng điều kiện 'tiêu đề hoặc nội dung chứa' khi cùng một từ).\"",
+      "ghi_chu": "Gmail: OR/{ } dùng được kết hợp subject: trong ô Has the words, nên đúng với Gmail. Outlook/Exchange: nhiều điều kiện là AND, OR chỉ giữa các giá trị trong cùng một điều kiện; có sẵn điều kiện SubjectOrBodyContainsWords nhưng không cho từ khác nhau ở mỗi trường. Nguồn AND/OR là trang mail flow rules (quy tắc vận chuyển), trang này nói rõ chúng 'similar to the Inbox rules' trong Outlook; không mở được trang hỗ trợ quy tắc hộp thư Outlook riêng (404). Hạn mức WebSearch đã hết trong lượt này nên chỉ dùng WebFetch trên trang chính thức đã biết."
+    },
+    {
+      "slug": "quy-tac-hop-thu-tu-cau-noi-thuong",
+      "where": "quiz[3].explanation",
+      "quote": "AI không nhớ quy tắc sang lần sau trừ khi bạn dán lại.",
+      "claim": "Trợ lý AI không nhớ thông tin giữa các cuộc trò chuyện",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "ChatGPT can remember relevant preferences and details from your chats"},
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "lets ChatGPT use relevant information from past conversations"},
+        {"url": "https://support.google.com/gemini/answer/15637730", "trich": "The memory of your past Gemini chats."}
+      ],
+      "de_xuat": "Thay bằng: \"Đừng trông vào việc AI tự nhớ quy tắc: kể cả khi trợ lý có bộ nhớ, nó chỉ nhớ có chọn lọc, nên hãy lưu bản quy tắc và dán lại khi cần sửa.\"",
+      "ghi_chu": "ChatGPT và Gemini đều có bộ nhớ giữa các cuộc trò chuyện (tuỳ gói, vùng, cài đặt). Không tìm được câu chính thức nói 'bật mặc định' — trang OpenAI chỉ nói tính năng thay đổi theo gói/vùng, và tắt mặc định với Enterprise Regulated Workspace. Câu khẳng định tuyệt đối 'không nhớ' không còn đúng; ý dạy chính (không dựa vào AI nhớ) vẫn đúng."
+    },
+    {
+      "slug": "quy-tac-hop-thu-tu-cau-noi-thuong",
+      "where": "sections[9].segments[3].error",
+      "quote": "AI không thể thử trên hộp thư của bạn, và bạn cũng chưa đưa thư nào cho nó.",
+      "claim": "AI không thể chạy thử quy tắc trên hộp thư thật của người học",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/mail/answer/14199860", "trich": "Find specific details, like flight times or package tracking"}
+      ],
+      "de_xuat": "Nên khoanh phạm vi: \"AI trong khung chat này không thử được trên hộp thư của bạn...\" vì trợ lý tích hợp (Gemini trong Gmail) có đọc và tìm được thư thật.",
+      "ghi_chu": "Đúng trong bối cảnh bài (AI chat riêng, người học chưa đưa thư). Trang Gemini in Gmail cho thấy nó tìm, gắn nhãn sẵn có, lưu trữ thư thật, nhưng không nói nó tạo hay chạy thử bộ lọc. Copilot trong Outlook chưa kiểm được (hết hạn mức tìm kiếm). Câu tuyệt đối 'không thể' có thể sai với trợ lý tích hợp; đề xuất khoanh phạm vi."
+    },
+    {
+      "slug": "nhan-mau-cho-email-de-nhin-la-biet",
+      "where": "quiz[1].explanation",
+      "quote": "Độ dài không phải vấn đề, hộp thư so khớp được tiếng Việt, và AI không từ chối.",
+      "claim": "Bộ lọc hộp thư so khớp được từ khoá tiếng Việt (vd. \"gấp\")",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ câu; nếu muốn chắc, thêm gợi ý người học thử cả \"gấp\" và \"gap\" vì thư quảng cáo đôi khi viết không dấu.",
+      "ghi_chu": "Không tìm được tài liệu chính thức của Gmail/Outlook nói bộ lọc có phân biệt dấu (gấp/gap) hay không; trang toán tử tìm kiếm Gmail (support.google.com/mail/answer/7190) không đề cập. Hạn mức WebSearch đã hết trong lượt này. Ý 'so khớp được chữ tiếng Việt' ở mức cơ bản là hợp lý nhưng không có nguồn để xác nhận; không hạ thành sai."
+    }
+  ]
+}

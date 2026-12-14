@@ -1,0 +1,116 @@
+{
+ "slug": "du-an-nho-bo-nho-va-cuoc-tro-chuyen-cua-tuan",
+ "id": 2249,
+ "unit": "L106-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 0,
+  "T6": 3
+ },
+ "total": 52.5,
+ "critical": true,
+ "findings": [
+  {
+   "where": "quiz[0].options[1]",
+   "quote": "Điều đã chốt, điều còn mở, việc tiếp theo và các con số chính",
+   "loai": "dap-an",
+   "vi_sao": "Câu hỏi 'Vì sao nên tóm tắt cuối ngày...' nhưng bốn phương án là nội dung của bản tóm tắt (thuộc câu quiz[1]); đáp án khoá không trả lời câu 'vì sao'. Lời giải nói về các phương án không tồn tại ('không bị tự xoá sau một ngày', 'không bị từ chối', 'Tốc độ gấp đôi là con số bịa'). Lỗi có ở nguồn lib/ai-work-lessons/s42-b.ts (~dòng 1018): mảng options của ba câu đầu bị dịch lệch một câu.",
+   "nguon": null,
+   "de_xuat": "Khôi phục bốn phương án gốc cho câu 'vì sao' (đáp án: bản tóm tắt cô đọng do bạn duyệt, mang được sang cuộc mới; nhiễu: cuộc tự xoá sau một ngày, cuộc dài bị từ chối, tóm tắt làm công cụ nhanh gấp đôi) và trả options hiện tại về quiz[1].",
+   "muc_do": "Critical",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[2]",
+   "quote": "Trong ghi chú hoặc tệp của bạn, ngoài công cụ",
+   "loai": "dap-an",
+   "vi_sao": "Câu hỏi 'Bản tóm tắt cuối ngày nên có những gì?' nhưng phương án là nơi lưu; đáp án khoá không trả lời câu hỏi, còn lời giải ('Đủ bốn mục đó... Chép lại toàn bộ câu hỏi... Chỉ có tiêu đề...') bảo vệ các phương án đang nằm ở quiz[0]. Người hiểu bài không có phương án đúng để chọn.",
+   "nguon": null,
+   "de_xuat": "Gán lại cho quiz[1] bốn phương án hiện ở quiz[0] (đáp án 'Điều đã chốt, điều còn mở, việc tiếp theo và các con số chính').",
+   "muc_do": "Critical",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[3]",
+   "quote": "Nêu rõ việc hôm nay cần làm, rồi hỏi lại một điều đã chốt để kiểm",
+   "loai": "dap-an",
+   "vi_sao": "Câu hỏi 'Bản tóm tắt nên lưu ở đâu...' nhưng bốn phương án là các bước buổi sáng, gần trùng nguyên văn với quiz[3]; đáp án khoá không phải một nơi lưu, lời giải ('Lưu ở chỗ của bạn... Lịch sử cuộc cũ... Trí nhớ cá nhân...') bảo vệ các phương án đang nằm ở quiz[1].",
+   "nguon": null,
+   "de_xuat": "Gán lại cho quiz[2] bốn phương án nơi lưu hiện ở quiz[1] (đáp án 'Trong ghi chú hoặc tệp của bạn, ngoài công cụ').",
+   "muc_do": "Critical",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].explanation",
+   "quote": "Ghi chi tiết các phương án đã bác dễ khiến công cụ đề xuất lại chúng.",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định không có căn cứ trong bài và ngược với thực hành ghi phương án đã loại kèm lý do để khỏi bị đề xuất lại; cùng luận điểm ở bài cuoc-tro-chuyen-dai-va-viec-bi-quen.",
+   "nguon": null,
+   "de_xuat": "Bỏ câu này, hoặc viết: ghi ngắn phương án đã loại và lý do, không chép lại cuộc tranh luận.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].left.label",
+   "quote": "Một cuộc trò chuyện cả tuần",
+   "loai": "su-pham",
+   "vi_sao": "list (sections[5]) và comparison (sections[6]) đứng liền nhau không có paragraph nối - vi phạm luật hình dạng 1.",
+   "nguon": null,
+   "de_xuat": "Thêm paragraph nối: các quy tắc trong list là thứ làm cột phải của comparison đứng được.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vòng lặp mỗi ngày",
+   "loai": "su-pham",
+   "vi_sao": "Heading duy nhất của bài là nhãn; đọc riêng heading không ra dàn ý. Bài là 'dự án nhỏ' nhưng không có khối thực hành tạo ra bản tóm tắt thật (chỉ scenario chọn nhánh).",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề ('Bản tóm tắt phải nằm ở chỗ bạn kiểm soát') và một mẫu bản tóm tắt cuối ngày cụ thể để người học chép dùng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "summary.formula",
+   "quote": "Làm việc → tóm tắt cuối ngày → bạn sửa → lưu → dán vào cuộc mới hôm sau → kiểm một điều.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng vòng lặp xuất hiện ở diagram, flow, keyTakeaways, summary.formula, application, realWorldExample và closing; bài gần như nhắc lại bài 7 với nhịp theo ngày, ít góc nhìn mới.",
+   "nguon": null,
+   "de_xuat": "Để các trường sau thêm góc nhìn: khi nào tóm tắt sớm hơn cuối ngày, bản tóm tắt dùng được với công cụ khác.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[3]",
+   "quote": "Không cần đánh giá, cứ tin là tốt",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu rỗng, bị loại ngay (AGENTS.md luật 4).",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, vd. 'Đếm số phút tiết kiệm được trong một ngày bận nhất'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "cuoc-tro-chuyen-dai-va-viec-bi-quen",
+   "noi_dung": "Cùng khẳng định ghi chi tiết phương án đã bác làm công cụ đề xuất lại chúng, trong khi lỗi mở đầu của bài đó chính là đề xuất lại phương án đã bác."
+  }
+ ],
+ "diem_manh": "Đoạn nối 'bản tóm tắt lưu ở nơi bạn kiểm soát... dùng được với công cụ khác' nối đúng bài 7 với bài 8.",
+ "giong_van": "Câu ngắn, tự nhiên; nhưng ba trên năm câu quiz bị lệch phương án nên phần đánh giá không dùng được."
+}

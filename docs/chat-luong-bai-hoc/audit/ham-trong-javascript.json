@@ -1,0 +1,116 @@
+{
+  "slug": "ham-trong-javascript",
+  "id": 223,
+  "unit": "L017-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Tham số mặc định trong JavaScript được tính lúc nào?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có một dòng nào về tham số mặc định (không code, không paragraph); chỉ keyTakeaways[4] nhắc. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng vào khối code: function them(x, ds = []) { ds.push(x); return ds } gọi hai lần in [1] và [2]... hoặc thay câu hỏi bằng câu đọc mã về closure/ngoặc.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Khi nó nằm bên trong một hàm khác, ngữ cảnh đó thường không phải thứ bạn mong đợi",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Ngữ cảnh\" ở đây là this nhưng bài không một lần viết this. Lý do được nêu (\"nằm bên trong hàm khác\") không phải cơ chế: this của hàm thường phụ thuộc cách gọi (gọi trần, truyền làm callback cho setTimeout/forEach thì this là undefined/global). Không có ví dụ mã cho thấy bất ngờ đó; và với addEventListener, hàm thường lại có this là phần tử, một trường hợp hàm mũi tên làm mất this.",
+      "nguon": null,
+      "de_xuat": "Gọi tên this, thêm 4 dòng code obj.method với setTimeout(function(){this…}) so với mũi tên và ghi đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Hàm mũi tên không có ngữ cảnh riêng, nên nó dùng ngữ cảnh của nơi nó được viết ra",
+      "loai": "bien-tap",
+      "vi_sao": "Đáp án và quiz[4] dùng \"ngữ cảnh\" thay cho this (thuật ngữ dịch tự chế); người học gặp this trong mã thật không nối được với bài.",
+      "nguon": null,
+      "de_xuat": "Viết \"không có this riêng (ngữ cảnh), nên dùng this của nơi nó được viết\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].caption",
+      "quote": "Hàm là giá trị: gán, truyền đi, trả về",
+      "loai": "bien-tap",
+      "vi_sao": "Caption tả lại mã; ba dòng in (Xin chào An, sẽ gọi: function, sẽ gọi: string) không ghi đầu ra. Bài có mã nhưng không câu quiz nào đọc mã/dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Ghi // → cạnh mỗi dòng in; thêm câu quiz \"đoạn này in gì\" về goiSau(chao(\"B\")) hoặc về bộ đếm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].text",
+      "quote": "Một hàm nhớ được các biến ở nơi nó được tạo ra, kể cả khi nơi đó đã chạy xong từ lâu.",
+      "loai": "su-pham",
+      "vi_sao": "Closure chỉ được định nghĩa, không giải thích cơ chế (mỗi lần gọi hàm ngoài tạo một phạm vi mới, hàm trong giữ tham chiếu tới phạm vi đó); heading \"Closure\" là nhãn. Bài tập bộ đếm minh hoạ tốt nhưng nằm sau, và lời giải của nó không được nối lại với đoạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cơ chế và đổi heading thành mệnh đề, vd. \"Mỗi lần gọi là một phạm vi mới - và hàm trong giữ lại nó\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Nó cũng là cách tạo ra dữ liệu riêng tư: biến trong hàm bao ngoài không ai với tới được, chỉ hàm bên trong đọc được nó.",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải quiz[2] và quiz[0] chép gần nguyên văn paragraph sections[11] và sections[9]; realWorldExample lặp list sections[3]. Lặp ý giữa các trường.",
+      "nguon": null,
+      "de_xuat": "Dùng lời giải để nói vì sao từng nhiễu sai (vd. khối ngoặc nhọn là phạm vi khối, không phải closure).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Mọi đoạn mã JavaScript thật",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế chung chung, không có phần mềm hay đoạn mã cụ thể nào.",
+      "nguon": null,
+      "de_xuat": "Dùng một ví dụ cụ thể: debounce ô tìm kiếm, hay handler của một nút trong React.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] code",
+      "ket_qua": "khop",
+      "ghi_chu": "node in Xin chào An / 18 / sẽ gọi: function / sẽ gọi: string; chú thích = 18 đúng."
+    },
+    {
+      "where": "sections[13] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 101 102 103 / 104 105 / 106; trượt đúng vì biến dùng chung."
+    },
+    {
+      "where": "sections[13] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp expectedOutput; lỗi chỉ sửa được bằng cách đưa biến vào trong hàm, đúng kỹ năng closure."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lỗi truyền hàm kèm ngoặc được dạy trọn vòng: comparison, code typeof, flow addEventListener từng bước và scenario chẩn đoán; bài tập bộ đếm bắt buộc hiểu closure.",
+  "giong_van": "Giọng như đồng nghiệp giải thích, câu ngắn, nhưng \"ngữ cảnh\" thay cho this và vài heading là nhãn (\"Closure\")."
+}

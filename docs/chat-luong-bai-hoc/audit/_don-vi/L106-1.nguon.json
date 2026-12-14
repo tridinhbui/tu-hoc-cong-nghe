@@ -1,0 +1,33 @@
+{
+  "unit": "L106-1",
+  "claims": [
+    {
+      "slug": "thu-mot-viec-tren-hai-cong-cu",
+      "where": "lib/lessons-data/thu-mot-viec-tren-hai-cong-cu.json: sections[4].steps[2].detail; sections[7].left.text",
+      "quote": "Cùng yêu cầu, cùng dữ kiện, cuộc trò chuyện mới ở mỗi bên. Kết quả khác nhau vì công cụ khác nhau, nên kết luận của bạn có nghĩa.",
+      "claim": "Mở cuộc trò chuyện mới là đủ để hai lần thử chỉ khác nhau ở công cụ.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8590148-memory-faq", "trich": "When Memory is enabled, ChatGPT can remember relevant preferences and details from your chats"},
+        {"url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq", "trich": "Personalized lets ChatGPT use your existing memories, custom instructions, and plugins"},
+        {"url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context", "trich": "Mention that a deadline moved, and your next conversation already knows."}
+      ],
+      "de_xuat": "Thêm vào bước 3: dùng chế độ tạm thời/ẩn danh (ChatGPT Temporary Chat chọn Unpersonalized; Claude incognito chat hoặc tắt Memory trong menu +), hoặc tạm tắt bộ nhớ và hướng dẫn cá nhân ở cả hai bên. Câu ở sections[7] nên nói 'cuộc trò chuyện mới, không bộ nhớ, ở mỗi bên'.",
+      "ghi_chu": "Ở 2026-11, ChatGPT và Claude đều mang bộ nhớ (và với ChatGPT cả custom instructions) sang cuộc trò chuyện mới khi bật; cả hai có chế độ tạm thời/ẩn danh để tắt. 'Cuộc trò chuyện mới' một mình không cô lập biến, nên kết luận 'khác vì công cụ khác' có thể bị nhiễu bởi bộ nhớ riêng của mỗi bên. Chỉ mở được trang của OpenAI và Anthropic; Gemini chưa kiểm (hết lượt tìm kiếm). Lỗi ở mức hướng dẫn phương pháp, không phải dữ kiện cứng."
+    },
+    {
+      "slug": "cung-cau-hoi-khac-ket-qua-vi-sao",
+      "where": "lib/lessons-data/cung-cau-hoi-khac-ket-qua-vi-sao.json: quiz[0].options[1] (phương án sai) và quiz[0].explanation",
+      "quote": "Công cụ đang tự cập nhật liên tục nên mỗi lần chạy là một phiên bản khác",
+      "claim": "Phương án nhiễu sai: mỗi lần chạy không phải một phiên bản mô hình khác; lời giải viết 'Không phải mỗi lần một phiên bản'.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/11909943-gpt-5-in-chatgpt", "trich": "If you reach a Thinking limit, ChatGPT may continue with another available model."}
+      ],
+      "de_xuat": "Giữ khoá. Có thể thêm một vế vào explanation: 'mô hình đằng sau có thể đổi theo thời gian hoặc khi hết hạn mức, nhưng không đổi sau mỗi lần chạy; trong cùng một mô hình câu chữ vẫn khác vì lấy mẫu theo xác suất'.",
+      "ghi_chu": "Trang trợ giúp ChatGPT (2026-11) không mô tả định tuyến mô hình theo từng tin nhắn: người dùng chọn mức suy nghĩ bằng thanh trượt; có chuyển mô hình tự động khi chạm hạn mức, một thiết lập Business tự thêm suy nghĩ khi chọn Instant, và mục 'Latest' trỏ sang mô hình mới theo đợt phát hành. Vậy 'khác phiên bản' là nguồn biến thiên thật nhưng thỉnh thoảng (theo đợt cập nhật/hạn mức), không phải 'mỗi lần chạy' và không do 'tự cập nhật liên tục'; phương án nhiễu vẫn sai đúng như bài nói. Câu 'Không phải mỗi lần một phiên bản' trong explanation hơi tuyệt đối nhưng không sai. Chưa kiểm các ứng dụng khác (Gemini, Copilot) vì hết lượt tìm kiếm."
+    }
+  ]
+}

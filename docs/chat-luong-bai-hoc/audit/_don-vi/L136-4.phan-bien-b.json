@@ -1,0 +1,10 @@
+[
+ {
+  "slug": "du-an-nho-bieu-mau-ket-noi-bang-theo-doi",
+  "where": "quiz[3].question",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Low",
+  "ly_do": "Phần sự thật của lời buộc đúng: 10 khối sections (lead, feynman, heading, paragraph, flow, list, comparison, aiLab, scenario, closing) không có chữ nào về yêu cầu trùng hay việc gộp; quy tắc này chỉ có ở keyTakeaways[4] và trong explanation của chính câu hỏi. Hai bài liền kề (2548, 2550) cũng không dạy chuyện này. Nhưng mức High là thổi phồng. keyTakeaways được hiển thị trên trang bài học (LessonPageClient.tsx, khối 'Ghi nhớ nhanh' trong FreeRecallCard), nên người học có đọc thấy quy tắc trước khi làm quiz. Đáp án cũng suy ra được từ tinh thần cả bài: không để máy tự quyết, không làm mất dữ liệu thật. Vế thứ hai của lời buộc không đứng vững. options[3] mô tả việc tự động gộp, thêm cả hai dòng rồi máy tự hợp nhất thành một, và đó là một cách khử trùng có thật chứ không tự mâu thuẫn. Nó khác đáp án đúng ở chỗ ai là người gộp, máy hay người phụ trách. Câu chữ có hơi vụng nhưng không loại được ngay. Lỗi có thật là một ý takeaway không được thân bài dạy, ảnh hưởng nhẹ.",
+  "bang_chung": "Python đếm trên json.dumps(sections): 'trùng'=0, 'gộp'=0, 'giống nhau'=0, 'chặn'=0. Ngoài sections chỉ có keyTakeaways[4] 'Yêu cầu giống nhau vẫn giữ hai dòng và để người phụ trách quyết định gộp.' và quiz[3].explanation. components/LessonPageClient.tsx dòng 542-556 hiển thị lesson.keyTakeaways trên trang. Bài 2548 và 2550 có 'gộp'=0."
+ }
+]

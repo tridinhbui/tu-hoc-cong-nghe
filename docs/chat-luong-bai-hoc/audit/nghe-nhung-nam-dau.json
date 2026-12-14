@@ -1,0 +1,111 @@
+{
+  "slug": "nghe-nhung-nam-dau",
+  "id": 390,
+  "unit": "L036-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì điều đó giúp bạn phát hiện lỗi trong mã của đồng nghiệp trước khi chúng lên môi trường thật",
+      "loai": "quiz",
+      "vi_sao": "Đọc thay đổi người khác đưa lên (review) bắt được lỗi trước khi lên production là lợi ích có thật và được thừa nhận rộng rãi; câu hỏi \"Vì sao nên đọc mã của người khác\" không giới hạn \"lý do chính\", và explanation không bác bỏ phương án này - người hiểu bài vẫn bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành \"Với người mới, lợi ích lớn nhất...\" và để explanation nói vì sao bắt lỗi là lợi ích phụ ở giai đoạn này, hoặc thay nhiễu bằng một hiểu lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Một nơi trả cao hơn nhưng không có review mã sẽ khiến bạn mất nhiều hơn phần chênh lệch ấy mỗi tháng",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định định lượng chắc chắn không có căn cứ và không nêu điều kiện (chênh lệch lương lớn, hoàn cảnh tài chính cá nhân); quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Viết thành nhận định có điều kiện (\"thường\", \"với chênh lệch nhỏ\") và nêu giới hạn: khi chênh lệch lương lớn hoặc cần tiền thì đánh đổi khác.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "sau năm năm, khoảng cách giữa hai người khởi đầu như nhau chủ yếu đến từ đó chứ không từ công ty họ đã vào hay chức danh họ đã có",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định nhân quả mạnh được trình bày như sự thật đã đo, không có nguồn hay điều kiện.",
+      "nguon": null,
+      "de_xuat": "Đổi sang \"phần lớn\" có điều kiện hoặc diễn đạt như một nhận định kinh nghiệm.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Vài năm đầu là giai đoạn người ta so sánh nhiều nhất và đo sai nhiều nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng ý với lead (\"lo lắng nhiều nhất... đo bằng đúng những thứ không nói lên điều đó\"); quy tắc \"hỏi sau nửa giờ kèm những gì đã thử\" lặp ở explanation, list, keyTakeaways, application, scenario và quiz[0]; \"một năm lặp lại hai lần\" lặp ở callout, quiz[2].explanation và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để nêu dàn ý bài; để mỗi trường thêm một góc nhìn thay vì chép lại quy tắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Thứ cộng dồn không nằm trên hồ sơ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; list, callout và scenario nối tiếp mà không có heading dẫn lập luận, nên chuyển từ thói quen sang chọn nơi làm (review mã) bị nhảy. Cơ chế cộng dồn chỉ được nêu trong một đoạn, không có giới hạn (khi nào chức danh/lương thật sự quan trọng).",
+      "nguon": null,
+      "de_xuat": "Thêm heading cho phần chọn nơi làm/vòng phản hồi và một đoạn giải thích vì sao vòng phản hồi quyết định tốc độ, kèm giới hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Nói rõ phần chưa chắc ngay từ đầu và đặt một mốc báo lại giữa chừng giữ được cả hai",
+      "loai": "su-pham",
+      "vi_sao": "Ý \"hẹn một mốc để báo lại tiến độ\" trong đáp án đúng chỉ được dạy ở explanation; thân bài (list) chỉ có \"nói rõ phần chưa chắc ngay từ đầu\".",
+      "nguon": null,
+      "de_xuat": "Bổ sung nửa câu về mốc báo lại vào list hoặc paragraph.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Sau khoảng nửa giờ, kèm theo những gì mình đã thử",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 49 ký tự, ba nhiễu 81-88 ký tự - là phương án ngắn duy nhất, lệch dải ±20% của luật 6 (tương tự quiz[3]: 46 so với 86).",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu ngắn nhất hoặc rút gọn nhiễu dài để bốn phương án cùng dải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "Thói quen tốt kéo theo việc tốt hơn, người giỏi hơn",
+      "loai": "bien-tap",
+      "vi_sao": "Phép so sánh với bộ kiểm thử khớp lỏng: \"kiểm thử cũ giữ an toàn cho thay đổi mới\" không tương ứng với \"kéo theo việc tốt hơn\"; bộ thói quen trong feynman (viết rõ, hỏi đúng, học đều) cũng khác bộ thói quen trong thân bài (đọc mã, viết kiểm thử, hỏi).",
+      "nguon": null,
+      "de_xuat": "Dùng cùng ba thói quen của thân bài và nối từng hàng với cơ chế cộng dồn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy tắc hành động cụ thể (hỏi sau nửa giờ kèm những gì đã thử, đọc thay đổi mười lăm phút mỗi ngày) được dựng thành scenario gắn với hai quyết định thật của người mới.",
+  "giong_van": "Câu tự nhiên, giọng trò chuyện với đồng nghiệp, nhưng nhiều khẳng định chắc chắn không điều kiện và ý chính lặp gần nguyên văn ở năm sáu trường."
+}

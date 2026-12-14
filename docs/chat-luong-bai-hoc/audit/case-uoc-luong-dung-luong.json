@@ -1,0 +1,138 @@
+{
+  "slug": "case-uoc-luong-dung-luong",
+  "id": 1002,
+  "unit": "L038-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 48.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[3].equation",
+      "quote": "Máy mỗi vùng = (Tải cao điểm × Hệ số − Dự phòng) ÷ Số vùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức trung tâm của bài sai cả dấu lẫn đơn vị: (1) dự phòng bị TRỪ khỏi tải dự kiến, nên giữ dự phòng càng nhiều thì số máy càng ÍT - ngược với mục đích; (2) không có bước chia cho năng lực một máy, nên vế phải ra request/phút chứ không ra số máy. Đây là công thức định giá theo bội số (EBITDA × bội số − nợ ròng) ÷ số cổ phiếu được đổi tên biến; widget InteractiveMultiples (200 × 8 − 300) ÷ 50 cho đúng con số \"26 máy\" mà bài dùng ở paragraph và practicePrompt. Bài tự mâu thuẫn: exercise ở sections[8] làm đúng (chia cho số vùng còn lại, 24 000/2/1 000 = 12 máy/vùng, tổng 36 > 24 khi không dự phòng), còn theo công thức thì (24 000 − dự phòng)/3 cho ít hơn 8. Cùng lỗi lặp ở summary.formula và diagram[2].",
+      "nguon": null,
+      "de_xuat": "Viết lại thành: Máy mỗi vùng = ⌈Tải cao điểm × Hệ số ÷ Năng lực một máy ÷ (Số vùng − 1)⌉ (dự phòng N+1 vùng), hoặc ÷ (1 − tỷ lệ dự phòng); sửa cùng lúc summary.formula, diagram, keyTakeaways[2], quiz[1] và số 26 trong paragraph/practicePrompt; widget InteractiveMultiples cần sửa công thức tương ứng.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao phải trừ phần dự phòng trước khi chia cho số vùng?",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi bắt người học bảo vệ chính phép trừ sai ở công thức; đáp án được khoá lại lập luận vì sao cần GIỮ dự phòng (tức là cần THÊM máy), nên câu hỏi và lời giải đẩy người học tin vào một bước tính làm thiếu máy.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành vì sao chia tải cho số vùng còn lại (N−1) chứ không cho tổng số vùng; giữ phương án đúng hiện tại làm lý do.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ước lượng so sánh là cách duy nhất cho ra con số khi chưa có gì để đo",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối sai: ước lượng từ dưới lên (số người dùng hoạt động × thao tác mỗi người × hệ số cao điểm, rồi chia cho năng lực một máy đo bằng benchmark một máy) là cách ước lượng dung lượng chuẩn khi chưa có hệ thống, và thường được dùng cùng ước lượng so sánh để đối chiếu.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"một cách cho ra con số khi chưa có gì để đo, và kiểm chéo được với ước lượng từ dưới lên\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "sai lệch ở đó được khuếch đại qua mọi bước sau",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhân rồi chia không khuếch đại sai lệch tương đối: với mô hình đúng (chia cho N−1 vùng và năng lực máy) kết quả tỷ lệ thuận với hệ số, 6 → 10 làm số máy tăng đúng ~67%. Chỉ với công thức trừ dự phòng sai thì sai lệch mới bị khuếch đại.",
+      "nguon": null,
+      "de_xuat": "Nói rằng kết quả tỷ lệ thuận với hệ số, nên lệch 6 → 10 là lệch 67% số máy - đủ lớn để phải công bố hệ số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.mon-hoc.text",
+      "quote": "Bạn ước dịch vụ mới nặng gấp 4 lần dịch vụ thanh toán mỗi request, và tải cao điểm bằng khoảng một nửa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nặng gấp 4 mỗi request và tải bằng một nửa cho hệ số tổng là 2, nhưng kết thúc tốt (nodes.cao-diem) ghi \"hệ số 4\" - người học đọc kỹ sẽ thấy con số trong đề xuất không khớp giả định.",
+      "nguon": null,
+      "de_xuat": "Ghi \"hệ số tổng 2 (= 4 × 0,5)\" ở nodes.cao-diem, hoặc bỏ vế tải bằng một nửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Ghi lại hệ số và lý do chọn nó ngay cạnh con số kết quả.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai khối list (sections[6] và sections[7]) đứng liền nhau không có paragraph nối và khối thứ hai không có heading - vi phạm luật hình dạng 1; cơ chế dự phòng N−1, điều exercise kiểm, không được giải thích bằng paragraph nào trước exercise.",
+      "nguon": null,
+      "de_xuat": "Thay list thứ hai bằng một paragraph giải thích vì sao mất một vùng thì chia cho số vùng còn lại, dẫn thẳng vào exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Hệ số so sánh lệch từ 6 lên 10 thì kết quả đổi thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1); năm câu đều hỏi khái niệm, không câu nào bắt tính số máy.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu dự đoán đầu ra của đoạn mã starter (8 máy/vùng) và hỏi vì sao nó thiếu khi mất một vùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Con số ước lượng chỉ đáng tin khi đi kèm giả định đã dùng để tính ra nó.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"nêu giả định/hệ số\" lặp ở explanation, paragraph sections[2], keyTakeaways[1], summary.keyIdea, summary.commonMistake, realWorldExample, practicePrompt và application mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một chỗ; để keyIdea nói về N−1 hoặc độ nhạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[1]",
+      "quote": "Kéo thanh trượt hệ số ở widget phía trên",
+      "loai": "bien-tap",
+      "vi_sao": "Widget được nhắc tới tính đúng công thức sai (tải × hệ số − dự phòng) ÷ 50 vùng, nên thứ người học kéo thử minh hoạ cho lỗi; closing cũng dựa vào một khối không nằm trong sections.",
+      "nguon": null,
+      "de_xuat": "Sửa widget theo công thức đúng hoặc thay câu này bằng một khối chart trong bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in 'Máy mỗi vùng: 8 / Tổng: 24' - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 'Máy mỗi vùng: 12\\nTổng: 36'; sửa duy nhất là chia cho so_vung - 1, đúng kỹ năng."
+    },
+    {
+      "where": "sections[3].equation",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại bằng tay và đối chiếu components/InteractiveMultiples.tsx: (200×8−300)÷50 = 26, nguồn của con số 26."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise kiểm đúng cái bẫy thật của ước lượng dung lượng (quên N−1 vùng) và scenario cho hậu quả cụ thể của việc dùng tải trung bình.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng người giải thích cho đồng nghiệp; nhưng ý \"nêu giả định\" lặp ở gần như mọi trường."
+}

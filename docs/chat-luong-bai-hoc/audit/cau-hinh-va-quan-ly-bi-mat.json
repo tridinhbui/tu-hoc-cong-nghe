@@ -1,0 +1,122 @@
+{
+  "slug": "cau-hinh-va-quan-ly-bi-mat",
+  "id": 292,
+  "unit": "L025-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Hai bản dựng có thể dùng hai phiên bản thư viện khác nhau nếu chúng không được ghim",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Rủi ro là gì?' không giới hạn ở rủi ro gốc, và chính lời giải thừa nhận đây là 'một cơ chế cụ thể gây ra vấn đề đó' - tức một rủi ro có thật. Người hiểu bài bảo vệ được phương án này, nên nó là nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'Vì sao đây là rủi ro về nguyên tắc chứ không chỉ về thư viện?' hoặc thay phương án bằng một sai lầm thật (vd. 'Không có rủi ro nếu hai lần dựng dùng cùng một commit').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ ba là một cơ chế cụ thể gây ra vấn đề đó",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí. practicePrompt không bị đảo nên hiện vẫn đúng chỉ số, nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Trích vài chữ đầu của phương án thay cho 'lựa chọn thứ ba'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì nền tảng triển khai cần biết ứng dụng đã khởi động thành công hay chưa để báo lại",
+      "loai": "quiz",
+      "vi_sao": "Dừng ngay lúc khởi động thật sự cho nền tảng (health check, rolling update) tín hiệu để giữ bản cũ và dừng triển khai - một lợi ích có thật của fail fast. Lời giải không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm rõ hơn hoặc thêm câu trong lời giải nói vì sao đây chỉ là lợi ích phụ.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Khi một bí mật bị lộ, việc đầu tiên phải làm là gì?",
+      "loai": "su-pham",
+      "vi_sao": "Thứ tự 'thu hồi trước, điều tra sau' - đúng điểm câu này chấm - chỉ được nói ở closing; flow chỉ nói thay giá trị mà không nói đó là việc đầu tiên.",
+      "nguon": null,
+      "de_xuat": "Đưa nguyên tắc thu hồi trước vào một paragraph/callout trong thân bài, kèm lý do bản sao đã có thể tồn tại (lịch sử Git, nhật ký).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Địa chỉ tên miền của môi trường thử nghiệm chẳng bí mật gì nhưng vẫn là cấu hình.",
+      "loai": "bien-tap",
+      "vi_sao": "Callout lặp gần nguyên văn explanation của câu mở đầu; closing chép lại lời giải quiz[4]; whyItMatters và summary.keyIdea cùng một câu về 'tin vào kết quả kiểm thử'. Sáu trường lặp ý thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại callout/closing để thêm một góc mới (vd. bí mật lọt vào lịch sử Git không xoá được bằng commit sau).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "còn khe hở nằm ở công cụ dựng, biến lúc dựng, thời điểm dựng",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế vì sao hai lần dựng ra hai sản phẩm khác nhau chỉ được liệt kê bằng ba danh từ, không giải thích (thư viện không ghim, biến lúc dựng nhúng vào gói, thời điểm kéo phụ thuộc). Câu còn cụt ngữ pháp.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích một ví dụ cụ thể, vd. biến môi trường lúc dựng bị nhúng cứng vào gói front-end.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "PORT là số (mặc định 8080)",
+      "loai": "ma",
+      "vi_sao": "Yêu cầu kiểm PORT là số nhưng không bộ đầu vào nào thử PORT sai mà có đủ biến bắt buộc ({ PORT: \"abc\" } dừng vì thiếu biến trước) - lời giải không kiểm Number.isInteger vẫn qua.",
+      "nguon": null,
+      "de_xuat": "Thêm một env có đủ biến bắt buộc và PORT: \"abc\" để nhánh kiểm số được chấm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ranh giới kiểm tra được",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài không có code block cho thấy cách đọc biến môi trường hay tệp .env mẫu; .env/.gitignore chỉ xuất hiện trong sim. Không có sai lầm thường gặp phổ biến nhất: commit bí mật vào Git rồi xoá ở commit sau.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code .env.example ngắn và callout 'Sai lầm thường gặp' về bí mật còn trong lịch sử Git (đặt trước exercise sẽ đẩy vị trí khối thực hành - cân nhắc thay một khối thay vì chèn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Starter in giá trị mặc định và bí mật nguyên văn, DEBUG:true với \"false\" - trượt như mong muốn."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng expectedOutput hai dòng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập đọc cấu hình bắt đúng hai bẫy thật (Boolean(\"false\") và bí mật có giá trị mặc định) và thất bại trước khi sửa.",
+  "giong_van": "Rõ, câu ngắn, nhưng nhiều ý lặp nguyên văn giữa callout, quiz explanation và closing; heading còn ở dạng nhãn ('Hai thói quen đáng có')."
+}

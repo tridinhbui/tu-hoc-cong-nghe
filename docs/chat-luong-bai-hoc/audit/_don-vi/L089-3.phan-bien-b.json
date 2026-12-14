@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "giu-ba-gio-tap-trung-moi-tuan",
+    "where": "explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi mở đầu đã khoá bối cảnh: 'Bạn chưa đưa danh sách cuộc họp'. Tức AI ở đây không có dữ liệu lịch; nếu là trợ lý gắn sẵn vào lịch (như Copilot trong Outlook) thì việc 'chưa đưa danh sách' không còn là điều kiện của câu hỏi. Ngay sau câu bị trích, explanation có câu tự giới hạn: 'công cụ chỉ làm được những gì bạn cho nó làm'. Câu này bao luôn trường hợp đã cấp quyền đọc lịch. Phương án nhiễu 4 ('trả về đúng lịch tuần nhưng đã sắp xếp lại giờ') cũng không thành đáp án đúng trong bối cảnh tích hợp. Một trợ lý được cấp quyền đọc lịch thường đề xuất hoặc đặt khối tập trung vào chỗ trống, chứ không tự dời các cuộc họp đã có người khác tham dự. Hơn nữa, câu hỏi hỏi điều 'rất dễ xảy ra' khi không có dữ kiện. Vì vậy đáp án được khoá không mơ hồ và lỗi chấm điểm không có thật. Phần còn lại của lời buộc là vế đầu 'Nó không tự thấy lịch của bạn' viết hơi tuyệt đối. Có thể thêm 'khi chưa được cấp quyền đọc lịch' cho chặt, nhưng đây là sắc thái diễn đạt, không phải dạy sai. Callout bảo mật cũng không mâu thuẫn: nó dặn chỉ dán dữ liệu cần thiết vào công cụ AI đã được duyệt.",
+    "bang_chung": "Đọc lib/lessons-data/giu-ba-gio-tap-trung-moi-tuan.json. openingQuestion: 'Bạn chưa đưa danh sách cuộc họp. Điều gì rất dễ xảy ra?'. explanation: 'công cụ chỉ làm được những gì bạn cho nó làm'. Phần comparison và aiLab trong thân bài đều dựng tình huống chat AI không có dữ liệu cho tới khi người dùng dán danh sách. Không đối chiếu được tài liệu Microsoft/Google vì hạn mức WebSearch của lượt này đã hết, nên không đưa URL."
+  }
+]

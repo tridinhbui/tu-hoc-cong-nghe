@@ -1,0 +1,23 @@
+[
+  {"slug":"javascript-chay-o-dau","where":"quiz[3].question","verdict":"xac-nhan","muc_do_dung":"Medium",
+   "ly_do":"Đã đọc toàn bộ sections, keyTakeaways, summary, application, diagram, realWorldExample, practicePrompt: không chỗ nào nói vị trí thẻ script, việc HTML được đọc từ trên xuống hay script chặn dựng trang. application.secondary chỉ bảo thêm tệp script.js mà không nói đặt ở đâu. Lỗi có thật, nhưng chỉ một câu trong năm, đáp án đúng đoán được bằng lẽ thường và lời giải dạy bù ngay sau khi trả lời, nên hạ xuống Medium.",
+   "bang_chung":"grep thủ công các trường của lib/lessons-data/javascript-chay-o-dau.json: chỉ quiz[3].explanation nhắc 'Trình duyệt đọc HTML từ trên xuống'; thân bài không có."},
+  {"slug":"javascript-chay-o-dau","where":"quiz[0].question","verdict":"bac-bo","muc_do_dung":"Low",
+   "ly_do":"keyTakeaways là nội dung bài hiển thị cho người học: components/LessonPageClient.tsx in keyTakeaways.slice(0,3) trong khối Feynman ở đầu bài, và keyTakeaways[2] ('Bộ máy dịch mã ngay trong lúc chạy...') nằm trong ba ý đó. Thêm conceptTable định nghĩa Bộ máy là 'Phần dịch và chạy JavaScript'. Đủ để trả lời 'trong lúc chạy, bởi bộ máy'. Dạy mỏng nhưng có dạy.",
+   "bang_chung":"LessonPageClient.tsx dòng ~446: (lesson.keyTakeaways ?? []).slice(0, 3).map(...) trong phần Feynman; keyTakeaways[2] thuộc slice này."},
+  {"slug":"javascript-chay-o-dau","where":"quiz[2].options[2]","verdict":"xac-nhan","muc_do_dung":"Medium",
+   "ly_do":"Với một luồng, hai hàm không thể thực thi đồng thời: phương án nhiễu là một hệ quả đúng của định nghĩa đơn luồng mà bài dạy ('chỉ một đoạn mã chạy tại một thời điểm'), không phải một hiểu nhầm. Người hiểu bài bảo vệ được nó. Đáp án khoá vẫn tốt hơn (nêu đúng định nghĩa và hệ quả đứng hình), nên câu không bị khoá sai, chỉ có một phương án nhiễu gần đúng: Medium chứ không High.",
+   "bang_chung":"sections[6].text: 'chỉ một đoạn mã chạy tại một thời điểm' - đồng nghĩa với 'không chạy nhiều hàm cùng một lúc'."},
+  {"slug":"bien-kieu-va-ep-kieu-ngam-dinh","where":"sections[8].items[2]","verdict":"xac-nhan","muc_do_dung":"High",
+   "ly_do":"Có tám giá trị falsy: false, 0, -0, 0n, \"\", null, undefined, NaN. Bài nói 'Năm giá trị' rồi câu kế 'Mọi thứ khác đều được coi là đúng', nên theo chữ thì false là truthy. Mâu thuẫn với chính gợi ý bài tập ('kể cả 0, chuỗi rỗng và false'). Lỗi thật trong phần dạy, nhưng không chấm sai người học nào (quiz[3] vẫn khoá phương án tốt nhất), nên High chứ không Critical.",
+   "bang_chung":"node: [false,0,-0,0n,\"\",null,undefined,NaN,[],{},\"0\",\"false\"].filter(v=>!v) -> false, 0, -0, 0n, \"\", null, undefined, NaN (8 giá trị). MDN Glossary Falsy: https://developer.mozilla.org/en-US/docs/Glossary/Falsy liệt kê cả false, -0, 0n."},
+  {"slug":"bien-kieu-va-ep-kieu-ngam-dinh","where":"keyTakeaways[3]","verdict":"xac-nhan","muc_do_dung":"High",
+   "ly_do":"Cùng lỗi: 'Năm giá trị bị coi là sai' bỏ false, -0, 0n. quiz[3] đáp án khoá cũng liệt kê thiếu, nhưng vẫn là phương án gần đúng nhất trong bốn (các phương án kia sai rõ), nên người hiểu đúng không bị chấm sai; lỗi là dạy một danh sách sai, High.",
+   "bang_chung":"Cùng đầu ra node ở trên: 8 giá trị falsy, không phải 5."},
+  {"slug":"bien-kieu-va-ep-kieu-ngam-dinh","where":"quiz[0].options[3]","verdict":"xac-nhan","muc_do_dung":"Medium",
+   "ly_do":"Bài không gọi tên từ khoá 'cho phép gán lại'; cả let lẫn var đều gán lại được. Với var, phương án 'hằng theo khối, từ khoá kia theo cả hàm' đúng theo thực thi, nên câu có hai phương án bảo vệ được. Với let thì phương án này sai, và người mới thường hiểu là let, nên Medium.",
+   "bang_chung":"node: function f(){ { var v=1; const c=2; } typeof v, typeof c } -> 'number', 'undefined'; { let l=1 } typeof l -> 'undefined'."},
+  {"slug":"ham-trong-javascript","where":"quiz[3].question","verdict":"bac-bo","muc_do_dung":"Low",
+   "ly_do":"Đúng là thân bài không có tham số mặc định, nhưng keyTakeaways[4] nói thẳng 'Tham số mặc định được tính lại mỗi lần gọi, nên không có bẫy tích luỹ dữ liệu', và khối Key Takeaways này được hiển thị trong bài (LessonPageClient.tsx, sau bước tự nhớ lại hoặc bấm bỏ qua). Câu đó đủ để chọn đáp án khoá, và nội dung của nó đúng. Đây là dạy mỏng (Low), không phải hỏi điều chưa dạy.",
+   "bang_chung":"node: function add(x, arr=[]){arr.push(x);return arr} add(1), add(2) -> [1] [2]; let n=0; g(a=++n) -> 1 2 5 3 (tính lại mỗi lần gọi)."}
+]

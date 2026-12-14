@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tong-on-chang-web",
+    "where": "quiz[4].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đây là bài tổng ôn cuối chặng (bài 220), câu lead nói rõ bài 'không nhắc lại mười chín bài' tức là giả định người học đã qua 201-219; quiz tổng ôn hỏi kiến thức của chặng là đúng chức năng, không phải lỗi. Cây tài liệu được dạy và chấm điểm trực tiếp ở bài 203 (the-ngu-nghia-va-cay-tai-lieu: có cả mục 'Cây tài liệu, và sự khoan dung của HTML' và quiz 'Cây tài liệu là gì?'). Nửa còn lại của đáp án ('công cụ nhà phát triển') có trong conceptTable của chính bài ('Lỗi bố cục, khác biệt trình duyệt, công cụ nhà phát triển. Bài 212 tới 214'). Explanation của câu còn chỉ lại bài 201 và 203. Lời buộc đúng về mặt dữ kiện (chuỗi 'cây tài liệu' chỉ có trong explanation của quiz[4], không có trong sections/keyTakeaways) nhưng suy ra High là thổi phồng; cùng lắm là gợi ý thêm một dòng nhắc trong bài.",
+    "bang_chung": "grep 'cây tài liệu' lib/lessons-data/tong-on-chang-web.json -> chỉ 1 khớp trong quiz[4].explanation ('đúng khái niệm ở bài 201'). lib/lessons-data/the-ngu-nghia-va-cay-tai-lieu.json (id 203) có heading 'Cây tài liệu, và sự khoan dung của HTML' và quiz 'Cây tài liệu là gì?'. sections[0] lead: 'Bài cuối không nhắc lại mười chín bài'."
+  },
+  {
+    "slug": "tong-on-chang-web",
+    "where": "quiz[2].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc tách keyTakeaways ra khỏi 'thân bài' một cách tuỳ tiện: keyTakeaways được render trên trang bài học (components/LessonPageClient.tsx dòng 446 hiện 3 ý đầu trong thẻ Feynman, dòng 542-548 hiện toàn bộ danh sách), nên người học đọc được trước khi làm quiz. keyTakeaways[2] nêu đúng tiêu chí 'Lưới cho hai chiều, flexbox cho một chiều', keyTakeaways[3] nêu đúng 'quan sát bằng thẻ phần tử, đừng phỏng đoán bằng cách đọc CSS' - khớp đáp án quiz[2] và quiz[3]. Thêm nữa, đây là quiz tổng ôn chặng, tiêu chí lưới/flexbox thuộc bài 205-211 và thẻ phần tử còn được dạy ở bài 203 ('mở thẻ phần tử trong công cụ nhà phát triển và xem cây thật'). Con số 'ba trên năm câu không dạy lại' sai: hai trong ba câu có căn cứ nguyên văn ngay trên trang.",
+    "bang_chung": "keyTakeaways[2]: 'Lưới cho hai chiều, flexbox cho một chiều; một trang thật thường dùng cả hai.' keyTakeaways[3]: 'Giao diện lệch thì quan sát bằng thẻ phần tử, đừng phỏng đoán bằng cách đọc CSS.' LessonPageClient.tsx:542 '{lesson.keyTakeaways && lesson.keyTakeaways.length > 0 && ('."
+  }
+]

@@ -1,0 +1,143 @@
+{
+  "slug": "on-tap-quy-mo-va-nhieu-doi",
+  "id": 120,
+  "unit": "L004-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].lines[1]",
+      "quote": "Đây là chặng cuối của phần kỹ năng nghề. Những gì còn lại của lộ trình là chiều sâu theo từng hướng bạn chọn đi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai về cấu trúc lộ trình: trong lib/track-stages.ts track professional tiếp tục ngay với Chặng 6 \"Bảo mật ứng dụng\" (bài 121 mo-hinh-moi-de-doa), rồi Chặng 7–15, cùng một track. Người học được bảo là đã hết phần kỹ năng nghề trong khi bài kế tiếp là một chặng kỹ năng nghề mới; closing cũng không nối được sang bài sau bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu nối sang Chặng 6: ranh giới và hợp đồng giữa các đội cũng là chỗ phải quyết định ai được tin tới đâu - câu hỏi mở đầu của bảo mật ứng dụng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Chặng này khép lại phần kỹ năng nghề trong kho bài. Nó là chặng duy nhất mà câu trả lời đúng phụ thuộc vào quy mô tổ chức",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi với closing: track professional còn Chặng 6–15 sau chặng này (có cả Chặng 10 \"Kỹ sư nền tảng & hệ thống lớn\", nơi câu trả lời cũng phụ thuộc quy mô), nên cả \"khép lại\" lẫn \"chặng duy nhất\" đều không đúng.",
+      "nguon": null,
+      "de_xuat": "Viết lại whyItMatters nói điều bài ôn tập này làm được: gom hai mươi bài về một lực và đưa ra bốn câu hỏi dùng được, không khẳng định vị trí trong lộ trình.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Hai bên giao tiếp qua một giao diện được định nghĩa rõ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng một phần: chính bài này (sections[4].items[1], sections[6]) coi hợp đồng/giao diện qua ranh giới là điều kiện cốt lõi, và ngăn cách dữ liệu nghĩa là bên kia chỉ đọc được qua giao diện. Một người hiểu bài bảo vệ được phương án này; lời giải không nói vì sao giao diện rõ mà vẫn dùng chung cơ sở dữ liệu thì chưa đủ.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành \"Hai bên nằm ở hai dịch vụ triển khai riêng\" (sai lầm thật: tách tiến trình nhưng chung bảng), hoặc thêm vào explanation một câu: giao diện rõ nhưng bên kia vẫn đọc thẳng bảng thì giao diện bị đi vòng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Hai dịch vụ đó nên được gộp lại thành một dịch vụ",
+      "loai": "quiz",
+      "vi_sao": "Khi nhu cầu triển khai đồng thời lặp lại, ranh giới đặt sai và gộp/vẽ lại ranh giới là phản ứng có thật (bài phoi-hop-trien-khai-nhieu-doi nói đếm số lần phối hợp là thước đo chất lượng ranh giới); lời giải không phân biệt trường hợp một lần với trường hợp lặp lại. Kèm theo keyTakeaways[3] dùng \"luôn\" là khẳng định quá tay.",
+      "nguon": null,
+      "de_xuat": "Thêm \"một lần\" vào câu hỏi và một câu trong explanation: nếu lặp lại ở mọi tính năng thì vấn đề là ranh giới, không phải từng thay đổi; bỏ \"luôn\" ở keyTakeaways[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ranh giới tồn tại để giảm số lần phải trả chi phí ấy. Hợp đồng và sự kiện tồn tại để những lần phải trả trở nên rẻ và an toàn.",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải câu mở đầu gần như chép lại sections[2] (cùng chuỗi ranh giới - hợp đồng và sự kiện - chuẩn chung - tổ chức); realWorldExample, sections[6] và kết của scenario lặp lại cùng bốn câu hỏi; whyItMatters và closing cùng nói \"khép lại phần kỹ năng nghề\". Vi phạm luật hình dạng 3.",
+      "nguon": null,
+      "de_xuat": "Để explanation nói vì sao ba phương án kia là hệ quả chứ không phải lực gốc; realWorldExample kể một đề xuất thật bị bốn câu hỏi bắt lỗi thay vì liệt kê lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bốn nhóm bài",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; bài chỉ có hai heading nên không thành dàn ý lập luận. Ngay sau đó list (sections[4]) và comparison (sections[5]) là hai khối liệt kê liền nhau không có đoạn nối (luật hình dạng 1).",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, ví dụ \"Bốn nhóm bài là bốn cách trả ít chi phí giao tiếp hơn\", và thêm một paragraph giữa list và comparison nói vì sao các lời khuyên ấy là chi phí thừa ở đội nhỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Chia thành các bước tương thích hai chiều thì khoảnh khắc ấy biến mất",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế tương thích hai chiều và cơ chế ranh giới trong một đội bị bào mòn (quiz[4].explanation) chỉ xuất hiện trong lời giải; thân bài ôn tập chỉ nêu \"tránh triển khai đồng thời\" và \"kéo kiến trúc về hình dạng tổ chức\" mà không giải thích vì sao. Bài ôn tập nêu kết luận nhưng không nhắc lại cơ chế, nên T2 chỉ ở mức nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[2] hoặc một paragraph sau list mỗi nhóm một câu cơ chế (vì sao dữ liệu chung phá ranh giới, vì sao tương thích hai chiều xoá nhu cầu khớp lịch, vì sao ranh giới nội bộ một đội bị bào mòn); khối này nằm trước exercise ở sections[7].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[7].solution",
+      "quote": "doi = sorted({chu_so_huu[dv] for dv in thay_doi})",
+      "loai": "quiz",
+      "vi_sao": "Bài tập chỉ kiểm kỹ năng loại trùng bằng set, không kiểm hiểu biết của chặng; starter trượt đúng (in doi-B hai lần, Số đội: 4) và solution khớp expectedOutput, nhưng bài khá dễ. Bài có mã mà không có câu quiz nào đọc mã hay dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một dịch vụ do hai đội cùng sở hữu hoặc một phụ thuộc dữ liệu chung để đáp số phụ thuộc vào việc hiểu ranh giới dữ liệu; thêm một câu quiz hỏi đoạn starter in ra gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì nó tăng theo bình phương số người trong khi năng lực chỉ tăng tuyến tính",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài duy nhất (75 ký tự so với 52-59), cũng như openingOptions[0] (77 so với 59-64): mẹo chọn phương án dài nhất trả lời được cả hai. Ngoài ra \"chi phí phối hợp tăng theo bình phương\" là số cặp có thể trao đổi, không phải chi phí đo được; chart caption nói rõ là mô hình đơn giản hoá nhưng keyTakeaways[0] thì không.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng chính sai lầm của nó, và ở keyTakeaways[0] nói \"số cặp có thể phải trao đổi tăng theo bình phương\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt đúng như thiết kế: in 'Đội cần phối hợp: doi-A, doi-B, doi-B, doi-C' và 'Số đội: 4'."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput 'Đội cần phối hợp: doi-A, doi-B, doi-C\\nSố đội: 3'. Sửa bằng list(dict.fromkeys(...)) cũng qua, vì thứ tự xuất hiện trùng thứ tự chữ cái."
+    },
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính hai biểu thức với x=8..48, k=3..8 bằng python3: không NaN/Infinity; tại x=8,k=8 hai đường bằng nhau 28; tại x=48,k=5 ra 137,28 so với 1128."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "mo-hinh-moi-de-doa",
+      "noi_dung": "Bài 121, mở đầu Chặng 6 \"Bảo mật ứng dụng\" cùng track professional, đứng ngay sau bài này - trái với khẳng định \"Đây là chặng cuối của phần kỹ năng nghề\"."
+    }
+  ],
+  "diem_manh": "Gom hai mươi bài về một lực duy nhất (chi phí giao tiếp giữa các đội) và biến nó thành bốn câu hỏi dùng được, có chart với mô hình nêu rõ là đơn giản hoá và scenario luyện đúng bốn câu đó.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng cùng một chuỗi ý lặp ở explanation, sections[2], callout, realWorldExample và scenario, và chỉ có hai heading nên đọc như tóm tắt hơn là lập luận."
+}

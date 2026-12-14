@@ -1,0 +1,140 @@
+{
+  "slug": "sli-slo-va-sla",
+  "id": 162,
+  "unit": "L011-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[1]",
+      "quote": "Mục tiêu nội bộ mang tính định hướng còn cam kết thì bắt buộc phải đạt được",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi 'khác biệt cốt lõi', và chính subtitle của bài nói khác biệt là 'một cái là mục tiêu, một cái là hợp đồng có tiền phạt' - tức gần với phương án nhiễu này. Đáp án khoá ('nên chặt hơn') là một khuyến nghị về cách đặt số, không phải khác biệt về bản chất. Người hiểu bài bảo vệ được nhiễu.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Mục tiêu nội bộ nên đặt thế nào so với cam kết với khách hàng?' hoặc viết lại nhiễu thành sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao không nên đặt mục tiêu là một trăm phần trăm?",
+      "loai": "quiz",
+      "vi_sao": "Ý 'không đặt 100%' và lý do 'người dùng không phân biệt được' chỉ xuất hiện ở closing; thân bài chỉ có một vế 'mỗi con số chín thêm vào đều tốn tiền'. Khái niệm bị hỏi mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Đưa lập luận về 100% vào paragraph 'Thứ hai: ai chọn mức nào' trong thân bài, giữ closing để thêm góc nhìn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options",
+      "quote": "Vì không có hệ thống nào có thể đạt được tới mức tuyệt đối trong thực tế vận hành hằng ngày",
+      "loai": "quiz",
+      "vi_sao": "Mệnh đề này đúng và là một trong các lý do sách SRE nêu khi nói 100% là mục tiêu sai; phương án 'nhà cung cấp hạ tầng bên dưới cũng không cam kết ở mức tuyệt đối' cũng đúng. Câu hỏi 'Vì sao' không giới hạn, nên có ít nhất hai đáp án bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Lý do kinh doanh quyết định ...' hoặc thay nhiễu bằng sai lầm thật (ví dụ '100% làm hệ thống chạy chậm hơn').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.do_mot_quy.choices[0].label",
+      "quote": "Hợp đồng 99,9%, mục tiêu nội bộ chặt hơn ở mức 99,95%",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng nút này vừa nói đo từ phía người dùng ra 99,93%. Nhánh 'good' đặt SLO 99,95% - cao hơn mức hệ thống đang đạt - nên đội trượt SLO ngay từ ngày đầu và theo bài ngân sách lỗi kế tiếp thì ngân sách luôn âm, đóng băng tính năng vĩnh viễn. Tình huống dạy người học đặt mục tiêu mà mình đã biết là không đạt.",
+      "nguon": null,
+      "de_xuat": "Đặt SLO giữa SLA và mức đo thật, ví dụ hợp đồng 99,8%, SLO 99,9% với số đo 99,93%; hoặc nói rõ SLO 99,95% đi kèm kế hoạch cải thiện.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[0]",
+      "quote": "Phép đo: con số bạn thật sự đo được",
+      "loai": "su-pham",
+      "vi_sao": "Lead hứa 'Ba từ viết tắt này' nhưng thân bài (list) không gắn SLI/SLO/SLA vào ba mục; ánh xạ chỉ có ở diagram và khối feynman (nằm trong phần gập). quiz[0] lại hỏi thẳng 'SLI là gì?'.",
+      "nguon": null,
+      "de_xuat": "Mở mỗi mục list bằng từ viết tắt: 'SLI (service level indicator) - phép đo: ...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Người dùng truy cập qua mạng di động không phân biệt được giữa ba con số chín và bốn con số chín",
+      "loai": "nguon",
+      "vi_sao": "Ví dụ kinh điển của sách SRE so một điện thoại tin cậy 99% với 99,99% và 99,999%; bài đổi sang 99,9% và 99,99% và khẳng định mạng di động gián đoạn nhiều hơn 0,1% mà không nêu nguồn.",
+      "nguon": null,
+      "de_xuat": "Hoặc dùng đúng ví dụ gốc kèm nguồn, hoặc nói 'ở mức chín cao, mạng của người dùng thường gây gián đoạn nhiều hơn phần chênh'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Ba từ này bị dùng lẫn lộn trong hầu hết cuộc họp, và hậu quả rất cụ thể",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead gần như cùng một câu; closing[0] chép quiz[4].explanation; comparison, explanation câu mở đầu, quiz[1].explanation, practicePrompt.explanation và nút bang_nhau lặp cùng ý 'khoảnh khắc trượt mục tiêu cũng là khoảnh khắc vi phạm hợp đồng'.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (ví dụ một cuộc họp cụ thể), rút bớt câu lặp ở các trường sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba thứ khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không cho thấy một SLI được tính thế nào (sự kiện tốt / sự kiện hợp lệ, cửa sổ thời gian), không có ví dụ định nghĩa SLI cụ thể, và heading dạng nhãn ('Ba thứ khác nhau', 'Hai quyết định hay bị làm sai').",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph tính một SLI mẫu (ví dụ 9.990 / 10.000 yêu cầu thành công trong 30 ngày = 99,9%) và đổi heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.ky_ngay.text",
+      "quote": "điều khoản trở nên vô nghĩa với cả hai, và công ty vẫn phải bồi hoàn",
+      "loai": "bien-tap",
+      "vi_sao": "Tự mâu thuẫn: nếu điều khoản vô nghĩa vì không đo được thì không có căn cứ để bồi hoàn.",
+      "nguon": null,
+      "de_xuat": "Viết 'tranh chấp kéo dài và công ty thường phải nhượng bộ vì không có số liệu của riêng mình'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].rows[2][1]",
+      "quote": "Cam kết với quán đối tác 90% đơn trong 30 phút, kèm bồi hoàn",
+      "loai": "bien-tap",
+      "vi_sao": "Cột ví dụ nói SLA ký với quán đối tác, cột hậu quả lại nói mất tiền hoặc uy tín 'với khách hàng'; không rõ ai là bên của hợp đồng.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một bên ký, ví dụ 'cam kết với khách doanh nghiệp đặt suất ăn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Người dùng truy cập qua mạng di động không phân biệt được giữa ba con số chín và bốn con số chín — số liệu độ tin cậy mạng di động và ví dụ gốc của sách SRE (99% / 99,99% / 99,999%)."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "do-tin-cay-do-bang-gi",
+      "noi_dung": "Bài này lấy 'tỷ lệ yêu cầu thành công' làm SLI, bài kia định nghĩa availability là 'tỷ lệ yêu cầu nhận được phản hồi'."
+    }
+  ],
+  "diem_manh": "Phân biệt ba khái niệm bằng hậu quả (vùng đệm trước tiền phạt) và khối feynman giao đồ ăn gắn đúng chủ sở hữu từng con số.",
+  "giong_van": "Câu rõ, tự nhiên nhưng mỏng; nhiều câu lặp nguyên văn giữa sáu trường và heading còn dạng nhãn."
+}

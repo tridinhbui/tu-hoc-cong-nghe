@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "dien-thoai-mat-hoac-hong-giua-chuyen-cong-tac-ban-con-gi",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi không cho biết sao lưu vào ngày nào, nên dữ kiện 'mất vào thứ Năm' không xác định được gì. Hỏi mức TỐI ĐA với lịch mỗi tuần một lần: trường hợp xấu nhất là máy mất ngay trước lần sao lưu kế tiếp, tức mất gần trọn 7 ngày. Ví dụ sao lưu mỗi thứ Năm lúc tối, máy mất chiều thứ Năm: mất từ tối thứ Năm tuần trước tới chiều thứ Năm này, xấp xỉ 7 ngày. Vì vậy '7 ngày' là câu trả lời bảo vệ được, còn '6 ngày' chỉ đúng với một giả định riêng mà câu không nêu. Điều kiện trong ngoặc của đáp án khoá ('nếu lần sao lưu trước rơi ngay sau lần cuối tuần trước') không đọc ra nghĩa rõ ràng. Lời giải chỉ nói 'gần một tuần', không suy ra con số 6, và câu 'Không phải cả tuần nếu đã sao lưu hôm trước' nói về trường hợp tốt nhất chứ không phải mức tối đa mà câu hỏi hỏi. Chú thích của phương án nhiễu '= coi như chưa từng sao lưu' cũng sai: chưa từng sao lưu thì mất toàn bộ ảnh, không chỉ 7 ngày. Người hiểu bài chọn 7 ngày sẽ bị chấm sai, rồi đọc một lời giải ('gần một tuần') hợp với chính lựa chọn của họ.",
+    "bang_chung": "Lấy lần sao lưu gần nhất là B, lúc mất máy là L, và L < B + 7 ngày. Số dữ liệu mất bằng L − B, nằm trong khoảng [0, 7) ngày, nên cận trên là 7 ngày (tiến sát 7, không có cận 6). Nguyên văn quiz[3] trong lib/lessons-data/dien-thoai-mat-hoac-hong-giua-chuyen-cong-tac-ban-con-gi.json: câu hỏi 'Bạn sao lưu ảnh hoá đơn mỗi tuần một lần, máy mất vào thứ Năm' không nêu ngày sao lưu; correct=1 là 'Tối đa 6 ngày (...)'; lời giải viết 'có thể mất tới gần một tuần dữ liệu mới'."
+  }
+]

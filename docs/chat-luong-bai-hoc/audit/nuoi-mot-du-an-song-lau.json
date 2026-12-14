@@ -1,0 +1,122 @@
+{
+  "slug": "nuoi-mot-du-an-song-lau",
+  "id": 375,
+  "unit": "L034-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Khối lượng bảo trì chia đều nên phần bạn giảm",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bảo việc chia khối lượng \"đến chậm\", nhưng scenario của chính bài kết thúc tốt bằng \"sau một tháng khối lượng của bạn giảm hẳn\" (sections[5].nodes.good.text). Người học theo đúng scenario sẽ bảo vệ được phương án này là tác dụng rõ nhất - nhiễu cũng đúng theo chính bài.",
+      "nguon": null,
+      "de_xuat": "Sửa nút good của scenario cho khớp (khối lượng giảm chậm, thứ có ngay là bạn nghỉ được), hoặc đổi nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba cách kia làm cùng khối lượng công việc rẻ hơn",
+      "loai": "quiz",
+      "vi_sao": "\"Tìm thêm người cùng chia khối lượng bảo trì\" không làm công việc rẻ hơn mà chia nó ra, và chính bài khuyên nhận người cùng bảo trì sớm (sections[3].items[1]) như cách bền để dự án không phụ thuộc một người. Lời giải gộp sai và không bác bỏ được nhiễu này cho câu \"bền nhất\".",
+      "nguon": null,
+      "de_xuat": "Viết lời giải riêng cho phương án tìm người (giảm phần của bạn nhưng phạm vi vẫn nguyên), hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Đây là bước duy nhất bạn làm được ngay hôm nay mà không cần ai đồng ý",
+      "loai": "quiz",
+      "vi_sao": "Tạm dừng nhận yêu cầu mới và tự động hoá cũng làm được ngay mà không cần ai đồng ý, nên lý do phân biệt này sai; scenario của bài lại cho bước đầu tiên tốt là đo giờ thật mỗi tuần (s1 → s2), không phải thông báo.",
+      "nguon": null,
+      "de_xuat": "Dùng lý do thật: thu hẹp cam kết giảm khối lượng vĩnh viễn, còn tạm dừng chỉ hoãn lại; và cho scenario/practicePrompt cùng một thứ tự bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Một dự án thành công là cam kết dài nhất bạn từng nhận mà chưa lần nào quyết định rõ ràng",
+      "loai": "bien-tap",
+      "vi_sao": "Gần nguyên văn whyItMatters (\"cam kết dài nhất họ từng nhận mà chưa lần nào được đưa ra quyết định một cách rõ ràng\"); câu \"mình còn muốn nuôi nó nữa không\" lặp ở explanation, callout, list, summary.action, quiz[4] và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea để thêm góc nhìn (ví dụ chi phí tăng theo số người phụ thuộc chứ không theo dòng mã).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "mỗi thứ phụ thuộc vào nó làm mọi thay đổi đắt thêm",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu trong một paragraph; thân bài có đúng một heading. Hiện tượng người dùng dựa vào hành vi không được coi là tính năng (Hyrum's Law) là lõi của quiz[0] nhưng không được gọi tên hay giải thích bằng ví dụ; không có phần nói khi nào thu hẹp phạm vi không giúp được.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề và một đoạn giải thích Hyrum's Law với một ví dụ cụ thể (thay đổi thứ tự trả về, thông báo lỗi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một thư viện nhỏ được dựng trong hai tuần, sau bốn năm có vài nghìn dự án dùng.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ ẩn danh, chung chung; bài về bảo trì mã nguồn mở có nhiều trường hợp thật để dẫn (người bảo trì kiệt sức, gói bị bỏ rơi).",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp thật đã được ghi nhận công khai, kèm nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Với một trăm người dùng, luôn có ai đó dựa vào thứ bạn không coi là tính năng",
+      "loai": "ky-thuat",
+      "vi_sao": "quiz[0].explanation nói \"gần như chắc chắn\"; keyTakeaways đổi thành \"luôn\" - khẳng định tuyệt đối không đúng.",
+      "nguon": null,
+      "de_xuat": "Giữ \"gần như chắc chắn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "và nó không liên quan gì tới chất lượng mã nguồn",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: mã có kiểm thử và ranh giới API rõ làm việc phát hiện thay đổi phá vỡ rẻ hơn; chất lượng mã không loại bỏ vấn đề nhưng có liên quan.",
+      "nguon": null,
+      "de_xuat": "Viết \"và mã sạch đến đâu cũng không loại bỏ được nó\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "max(1, 8 - x*a) ở a=1 và 3, x=0 và 5: 8→3 và 8→1, hữu hạn."
+    },
+    {
+      "where": "sections[6].series[1].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "2 + x*a*1.5 ở a=1 và 3, x=0 và 5: 2→9.5 và 2→24.5, hữu hạn."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đặt đúng câu hỏi ít ai hỏi (mình còn muốn nuôi nó không) và phân biệt rõ giảm khối lượng với làm khối lượng rẻ hơn.",
+  "giong_van": "Văn tự nhiên, có hình ảnh (hoá đơn không ai ký); nhưng thân bài mỏng và cùng một câu lặp ở nhiều trường."
+}

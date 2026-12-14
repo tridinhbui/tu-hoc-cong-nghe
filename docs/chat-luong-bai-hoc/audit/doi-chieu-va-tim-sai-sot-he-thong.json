@@ -1,0 +1,160 @@
+{
+  "slug": "doi-chieu-va-tim-sai-sot-he-thong",
+  "id": 1724,
+  "unit": "L044-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.tz.text",
+      "quote": "Bảng điều khiển cắt ngày theo giờ UTC còn hệ thống thanh toán cắt theo giờ Việt Nam, nên đơn sau 23 giờ rơi sang ngày khác.",
+      "loai": "ky-thuat",
+      "vi_sao": "Giờ Việt Nam là UTC+7, nên lệch mốc cắt ngày làm sai ngày của mọi đơn trong một cửa sổ 7 giờ (00:00–07:00 giờ Việt Nam, tức 17:00–24:00 UTC), không phải chỉ đơn \"sau 23 giờ\". Manh mối \"đều tạo ra sau 23 giờ\" ở nút group chỉ khớp với độ lệch 1 giờ; nhánh \"good\" dạy một suy luận chẩn đoán sai.",
+      "nguon": null,
+      "de_xuat": "Đổi manh mối thành \"đều tạo ra từ 0 tới 7 giờ sáng giờ Việt Nam\", hoặc đổi cặp múi giờ cho khớp cửa sổ 1 giờ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Hai nguồn số liệu độc lập lệch nhau là bằng chứng chắc chắn, kể cả khi chưa biết bên nào đúng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định \"chắc chắn có gì sai\" mâu thuẫn ngay với comparison của chính bài (nhiễu ngẫu nhiên \"thường là chuyện thời điểm chốt số liệu\") và với bài chốt kỳ kế tiếp: dữ liệu đến muộn làm hai nguồn đúng lệch nhau hợp lệ. Dạy như vậy dẫn tới báo động giả và điều tra mọi chênh lệch thời điểm. Cùng câu lặp ở sections[2].text, keyTakeaways[2], quiz[1].",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: lệch là bằng chứng khi hai đường đo cùng một tập trong cùng cửa sổ thời gian đã chốt; nêu dung sai cho dữ liệu đang tới.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "và nhóm đó có thể lớn lên bất cứ lúc nào",
+      "loai": "quiz",
+      "vi_sao": "Lời giải (và comparison ở sections[5]) khẳng định khoản lệch ổn định có thể lớn lên bất cứ lúc nào — tức chính là phương án nhiễu \"Vì khoản lệch nhỏ có thể lớn dần lên theo thời gian nếu không được xử lý\". Người học chọn phương án đó được bài bảo vệ. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu đó bằng một sai lầm thật, vd. \"Vì lệch ổn định cho thấy cả hai nguồn đều sai\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lựa chọn “Vì việc so sánh…” cũng đúng nhưng đó là lợi ích phụ.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận một phương án nhiễu \"cũng đúng\" trong câu hỏi không giới hạn; người học chọn nó bị chấm sai trong khi lời giải đồng ý với họ.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng sai lầm thật (vd. \"Vì bên có con số lớn hơn luôn là bên đúng\") hoặc bỏ câu \"cũng đúng\" sau khi sửa nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Lựa chọn “Hai con số buộc…” là điều kiện kỹ thuật cần thiết",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án nhiễu là \"điều kiện cần thiết\" cho một lượt đối chiếu có giá trị — tức nó cũng là câu trả lời cho \"Điều gì làm cho một lượt đối chiếu thật sự có giá trị?\". Nhiễu cũng đúng (và thật ra chỉ cần cùng cửa sổ thời gian, không cần cùng thời điểm tính).",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành sai lầm thật, hoặc sửa lời giải: cùng cửa sổ thời gian là cần, cùng thời điểm tính thì không.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Cả hai, vì mỗi cách bắt được một loại sai lệch khác nhau trong hệ thống",
+      "loai": "quiz",
+      "vi_sao": "Thực tế nhiều hệ thống chạy cả kiểm tra theo sự kiện (bắt sớm) lẫn đối chiếu theo lịch (bắt cái thiếu); bài không bác bỏ cách kết hợp, nên phương án này bảo vệ được. Phương án options[0] (\"Theo lịch nhưng với chính tần suất cao\") cũng là chạy theo lịch nên cũng nhất quán với lời giải.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Vì sao đối chiếu KHÔNG thể chỉ chạy theo sự kiện?\" hoặc thay hai nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Và chạy đối chiếu theo LỊCH, không theo sự kiện.",
+      "loai": "su-pham",
+      "vi_sao": "Lý do chạy theo lịch (không phát hiện được thứ bị thiếu bằng cơ chế do chính nó kích hoạt) — nội dung của quiz[3] — chỉ có ở closing, không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào một paragraph trong thân bài, trước exercise.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[9].nodes.group.text",
+      "quote": "Cả 32 bản ghi đều có đơn vị tiền tệ khác, và đều tạo ra sau 23 giờ.",
+      "loai": "su-pham",
+      "vi_sao": "Manh mối tiền tệ được nêu rồi bỏ lửng: không lựa chọn nào dùng tới, trong khi bài tập ngay trước dạy phân nhóm theo tiền tệ. Người học không biết manh mối nào là thật.",
+      "nguon": null,
+      "de_xuat": "Bỏ manh mối tiền tệ hoặc thêm nhánh giải thích vì sao nó là trùng hợp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "đó là lý do đối chiếu là lớp phòng vệ duy nhất với loại lỗi này",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: ràng buộc dữ liệu, kiểm tra schema, kiểm thử bất biến (invariant) cũng bắt được bản ghi thiếu trường hay đếm trùng. Câu mở đầu còn có nhiễu \"cảnh báo có ngưỡng nên bỏ qua sai lệch nhỏ dưới ngưỡng\" cũng đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi \"duy nhất\" thành \"thường là lớp duy nhất bắt được\" và nói lớp nào khác bổ trợ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Nếu cả hai con số đều lấy từ cùng một bảng qua cùng một truy vấn thì bạn không đối chiếu, bạn chỉ chạy một phép tính hai lần.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample chép gần nguyên văn sections[3] và quiz[0].explanation, và không phải ví dụ thật mà là một nguyên tắc; whyItMatters, lead, keyTakeaways[0] và câu mở đầu cùng một câu; subtitle trùng summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Thay realWorldExample bằng một ca đối chiếu cụ thể (vd. đối soát thanh toán với cổng thanh toán cuối ngày).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ hai là một phép đối chiếu tốt",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện còn đúng (options[1], options[3]), nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in 'Theo tiền tệ: {}' — trượt như thiết kế."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput 'Lệch: 3 bản ghi / Theo tiền tệ: {'USD': 3}'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chot-ky-so-lieu-va-du-lieu-den-muon",
+      "noi_dung": "Bài kia dạy dữ liệu đến muộn làm con số đổi hợp lệ, tức hai nguồn đúng có thể lệch nhau tạm thời; bài này nói lệch là bằng chứng chắc chắn có lỗi mà không nêu điều kiện cùng cửa sổ đã chốt."
+    }
+  ],
+  "diem_manh": "Phân biệt nhiễu ngẫu nhiên với lệch ổn định bằng biểu đồ, và bài tập phân nhóm theo tiền tệ dạy đúng thói quen \"phân nhóm trước khi sửa\".",
+  "giong_van": "Gọn, dễ đọc, nhưng cùng vài câu lặp ở năm sáu trường và heading còn ở dạng nhãn."
+}

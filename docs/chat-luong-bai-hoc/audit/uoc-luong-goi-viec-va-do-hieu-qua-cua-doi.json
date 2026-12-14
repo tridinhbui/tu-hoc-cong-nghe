@@ -1,0 +1,133 @@
+{
+  "slug": "uoc-luong-goi-viec-va-do-hieu-qua-cua-doi",
+  "id": 1753,
+  "unit": "L005-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia mô tả các nguồn sai số cụ thể.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vì sao ... phải có sai số hai chiều?\" không giới hạn, và lời giải thừa nhận ba nhiễu là nguồn sai số thật; \"Vì các yếu tố ngoài tầm kiểm soát ảnh hưởng tới tiến độ theo hai hướng\" là một câu trả lời đúng mà người hiểu bài bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng giải thích sai (vd. vì người ước lượng cố ý cân bằng giữa trễ và sớm), hoặc hỏi \"lý do gốc\" và nói rõ vì sao các nguồn cụ thể không phải lý do gốc.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì đội có thể ưu tiên các hạng mục dễ để hoàn thành được nhiều hơn",
+      "loai": "quiz",
+      "vi_sao": "Chọn việc dễ, và đánh dấu xong khi chưa xong (quiz[1].options[3]), đều là cách làm đẹp số hạng mục thật; lời giải chỉ phân biệt bằng \"cần một quyết định có thể bị phản đối\", điều câu hỏi không đặt ra. Câu hỏi không giới hạn nên có ít nhất hai nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Vì sao số hạng mục tăng được mà không ai làm gì sai?\" - khớp với điều bài dạy - hoặc thay hai nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Cách đọc một ước lượng cho đúng là gì?",
+      "loai": "su-pham",
+      "vi_sao": "Ý \"đọc ước lượng như một khoảng có mức tin cậy\" và phê phán \"nhân hệ số dự phòng\" chỉ có ở khối closing (sections[10]) và keyTakeaways; thân bài không dạy khoảng tin cậy là gì hay cách đọc nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau khối exercise giải thích ước lượng dạng khoảng (vd. 50%/90%) và vì sao nhân hệ số giấu độ bất định.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Vì sao đúng hạn 100% là dấu hiệu xấu",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài nói như quy luật (\"Đúng một trăm phần trăm nghĩa là hoặc có phần dư..., hoặc phạm vi ... bị cắt\") trong khi đó là suy đoán có xác suất cao; ngoài ra còn Parkinson's law (việc nở ra lấp đầy thời gian có sẵn) - đệm thừa bị tiêu hết nên không thấy về đích sớm. Câu mở đầu dùng \"nhiều khả năng\", thân bài thì tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Viết \"thường là dấu hiệu\" và nêu cơ chế Parkinson cùng với cắt phạm vi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Thời gian từ lúc nhận yêu cầu tới lúc người dùng thật sự dùng được",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài khẳng định đây là chỉ số khó làm đẹp nhất \"vì rút ngắn nó đòi hỏi cải thiện thật\", nhưng nó cũng làm đẹp được bằng đúng cách bài nêu cho số hạng mục: chia một yêu cầu thành nhiều yêu cầu nhỏ thì thời gian mỗi hạng mục giảm dù tính năng trọn vẹn tới tay người dùng không sớm hơn, hoặc dời mốc \"nhận yêu cầu\". Bài không nói giới hạn này, mâu thuẫn với chính câu mở whyItMatters \"Mọi chỉ số ... đều bị chính đội đó điều chỉnh được\".",
+      "nguon": null,
+      "de_xuat": "Nói \"khó làm đẹp hơn\" và nêu cách nó vẫn bị làm đẹp (chia nhỏ, dời mốc bắt đầu); dùng thuật ngữ lead time.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].task",
+      "quote": "Mã hiện tại lấy phần tử giữa của danh sách CHƯA sắp xếp làm trung vị, và đếm đuôi theo ngưỡng 50 nên bỏ sót hai hạng mục.",
+      "loai": "su-pham",
+      "vi_sao": "Đề nói thẳng cả hai lỗi và cách sửa; người học chỉ cần đổi 50 thành 30 và sắp xếp, không phải tự chẩn đoán vì sao trung vị sai.",
+      "nguon": null,
+      "de_xuat": "Để đề chỉ nói đầu ra đang sai, chuyển phần chẩn đoán vào hints.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia đều là hậu quả thật.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba nhiễu là hậu quả thật của cắt phạm vi; chúng chỉ sai vì không so với trễ hạn - người đọc phải tự suy ra chỗ phân biệt này.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong lời giải: ba hậu quả kia trễ hạn cũng có hoặc không giải thích được vì sao NGUY HIỂM HƠN.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Mọi chỉ số về hiệu quả của đội đều bị chính đội đó điều chỉnh được, và biết cơ chế đó là điều kiện để đọc chúng cho đúng.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters, summary.keyIdea gần trùng; realWorldExample lặp comparison sections[6]; practicePrompt.explanation lặp paragraph sections[7]. Bài cũng không gọi tên Goodhart's law và lead time, hai thuật ngữ người học sẽ gặp (bài bon-chi-so-cach-doi-lam-viec đã dùng \"lead time for changes\").",
+      "nguon": null,
+      "de_xuat": "Viết lại lead dẫn vào câu chuyện, gọi tên Goodhart's law và lead time, realWorldExample bằng ví dụ thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Rất tốt - đây là dấu hiệu của chính đúng một đội có quy trình và đồng thời kỷ luật cao",
+      "loai": "bien-tap",
+      "vi_sao": "Câu độn chữ, tiếng Việt không tự nhiên (\"chính đúng một đội\", \"và đồng thời\") - dấu vết kéo dài phương án cho vừa luật độ dài.",
+      "nguon": null,
+      "de_xuat": "\"Rất tốt - dấu hiệu của một đội có quy trình chặt và kỷ luật cao\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được và trượt: trung vị 4.0, đuôi 1."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp expectedOutput; tính lại: tổng 246/16 = 15.375 -> 15.4, trung vị (7+8)/2 = 7.5, ba giá trị > 30 (70, 48, 35)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập trung bình - trung vị - đuôi trên dữ liệu lệch nối thẳng vào luận điểm \"trung bình che phần đuôi\", có đầu ra kiểm được.",
+  "giong_van": "Câu gọn, có giọng người giải thích, nhưng khẳng định hay tuyệt đối hoá và nhiều câu lặp giữa lead, comparison, realWorldExample và closing."
+}

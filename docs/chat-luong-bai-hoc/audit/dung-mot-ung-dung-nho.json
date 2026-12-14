@@ -1,0 +1,127 @@
+{
+  "slug": "dung-mot-ung-dung-nho",
+  "id": 238,
+  "unit": "L018-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì việc đọc từ cây tài liệu chậm hơn nhiều so với đọc từ một biến trong mã lệnh",
+      "loai": "quiz",
+      "vi_sao": "Đây là sự thật: truy cập DOM (đi qua lớp binding, và đọc thuộc tính bố cục còn ép reflow) chậm hơn đọc biến JS nhiều bậc. Câu hỏi 'Vì sao không nên đọc dữ liệu ngược từ cây tài liệu ra?' không giới hạn 'lý do chính', và explanation không bác phương án này, nên người hiểu bài bảo vệ được nó - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'lý do chính' và để explanation nói vì sao tốc độ là phụ; hoặc thay nhiễu bằng một hiểu lầm sai thật, vd 'Vì textContent luôn trả về chuỗi rỗng với phần tử do mã tạo ra'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].steps[1].detail",
+      "quote": "Đặt xong = true cho đúng việc đó trong mảng trạng thái.",
+      "loai": "ky-thuat",
+      "vi_sao": "Flow mô tả đúng thao tác mà exercise ngay trước coi là lỗi: starter có `tt.viec[hd.i].xong = true` (sửa trạng thái cũ, và đặt true thay vì đảo), solution phải trả về trạng thái MỚI và đảo !v.xong. Lời và mã mâu thuẫn (chuẩn mục 4.9).",
+      "nguon": null,
+      "de_xuat": "Viết 'Tạo trạng thái mới trong đó việc đó được đảo xong, không sửa mảng cũ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].task",
+      "quote": "Hoàn thành hàm xuLy(tt, hanhDong) trả về trạng thái MỚI, không sửa trạng thái cũ",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chấm đúng kỹ năng bất biến (không sửa trạng thái cũ) nhưng thân bài không dạy vì sao phải tạo trạng thái mới - khối code dùng {...trangThai} mà caption chỉ ghi 'Giao diện là hàm của trạng thái'. Người học gặp yêu cầu mà không biết lý do (vd giữ được bản cũ để so, hoàn tác, phát hiện thay đổi bằng ===).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph sau list 'Vòng lặp ba bước' (trước code, trước exercise thì vi phạm ràng buộc vị trí — nên đặt vào paragraph sẵn có sections[6]) giải thích vì sao bước hai trả về đối tượng mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].text",
+      "quote": "nhưng thay vì vẽ lại tất cả, chúng so sánh và chỉ cập nhật phần thật sự đổi",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát 'mọi khung làm việc ... so sánh' chỉ đúng với nhóm DOM ảo (React, Vue); Svelte, Solid không so sánh cây mà theo dõi phụ thuộc và cập nhật thẳng nút liên quan. Kết luận 'cập nhật phần đổi' vẫn đúng, cơ chế 'so sánh' thì không chung.",
+      "nguon": null,
+      "de_xuat": "Viết 'chúng tìm ra phần thật sự đổi - bằng cách so cây mới với cây cũ hoặc theo dõi dữ liệu nào đổi - rồi chỉ cập nhật phần đó'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].caption",
+      "quote": "Giao diện là hàm của trạng thái",
+      "loai": "ma",
+      "vi_sao": "Khối runnable in hai dòng '[ ] Học JS' / '[ ] Tập thể dục' (đã chạy) nhưng caption không nêu đầu ra và chỉ lặp lại khẩu hiệu; trường loc trong trạng thái không được ve dùng tới.",
+      "nguon": null,
+      "de_xuat": "Caption nêu đầu ra và lý do: 'capNhat không bao giờ sửa trực tiếp chuỗi hiển thị - in ra [ ] Học JS / [ ] Tập thể dục vì ve dựng lại từ trạng thái mới'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].task",
+      "quote": "script.js lắng nghe click rồi tạo và gắn phần tử mới vào danh sách",
+      "loai": "su-pham",
+      "vi_sao": "Sim dạy đúng kiểu sửa DOM trực tiếp mà bài vừa bảo 'Không bao giờ sửa giao diện trực tiếp' (diagram, summary.formula). Không có câu nào nối hai cách hay nói vì sao ở đây được phép.",
+      "nguon": null,
+      "de_xuat": "Trong task của sim nói rõ: 'đây là cách tay; thử viết lại bằng mảng trạng thái + hàm vẽ' hoặc giải thích ngắn sự khác biệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[15].lines[0]",
+      "quote": "Chuyển sang khung làm việc khi phần khung tự viết bắt đầu chiếm nhiều thời gian hơn phần tính năng.",
+      "loai": "bien-dich",
+      "vi_sao": "Closing chép gần nguyên keyTakeaways[4] và quiz[4].explanation; sections[9] chép nguyên practicePrompt.explanation ('Phần tử cũ bị xoá và một phần tử mới trông giống hệt được tạo ra'); whyItMatters và lead nói cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới (vd điều người học sẽ nhận ra khi mở mã một khung làm việc).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vẽ lại toàn bộ danh sách mỗi lần trạng thái đổi có vấn đề gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code và exercise nhưng quiz không có câu đọc mã/dự đoán đầu ra/tìm lỗi (chuẩn mục 5.1), vd hỏi starter xuLy in gì ở dòng 'Ban đầu:'.",
+      "nguon": null,
+      "de_xuat": "Thêm câu đọc mã: đưa hàm xuLy dùng push và hỏi dòng 'Ban đầu:' in gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11].code",
+      "ket_qua": "khop",
+      "ghi_chu": "node in '[ ] Học JS' và '[ ] Tập thể dục'; không có đầu ra ghi trong caption để so."
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Starter trượt: dòng 5-6 sai (đặt true thay vì đảo, loc không xử lý) và 'Ban đầu:' in cả ba việc vì push sửa trạng thái gốc."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp expectedOutput 7 dòng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đi từ vấn đề cụ thể (dữ liệu ở ba nơi) tới lời giải và giới hạn của nó (mất tiêu điểm), rồi dùng giới hạn đó để giải thích vì sao khung làm việc tồn tại.",
+  "giong_van": "Tiếng Việt tự nhiên, mạch rõ, nhưng 'khung làm việc' và 'cây tài liệu' thay hẳn framework/DOM, và vài câu lặp nguyên văn giữa thân bài, practicePrompt và closing."
+}

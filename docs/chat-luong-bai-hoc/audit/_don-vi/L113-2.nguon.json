@@ -1,0 +1,32 @@
+{
+  "unit": "L113-2",
+  "claims": [
+    {
+      "slug": "ban-do-nguon-ai-chinh-thuc-bao-chi-blog",
+      "where": "sections[3].text",
+      "quote": "Bài blog giải thích rõ ràng thường được chia sẻ nhiều, nên hay nằm ở đầu kết quả tìm kiếm và dễ lọt vào câu trả lời của AI.",
+      "claim": "Blog giải thích dễ hiểu được chia sẻ nhiều nên thường xếp đầu kết quả tìm kiếm và hay được AI dùng làm nguồn trả lời.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://arxiv.org/abs/2311.09735",
+          "trich": "GEO can boost visibility by up to 40% (phần tóm tắt, không nêu riêng độ dễ đọc)"
+        }
+      ],
+      "de_xuat": "Câu này là nhận định chung, không phải kết quả đo được. Nên viết mềm hơn và bỏ phần quan hệ nhân quả, ví dụ: 'Bài blog viết dễ hiểu thường được nhiều người chia sẻ, nên dễ gặp khi tìm kiếm hoặc trong câu trả lời của AI'. Như vậy không còn khẳng định một cơ chế xếp hạng cụ thể.",
+      "ghi_chu": "Hạn mức tìm kiếm web của lượt này đã hết, nên không chạy được truy vấn nào. Chỉ mở được phần tóm tắt bài GEO (Aggarwal và cộng sự, arXiv 2311.09735). Bài này cho thấy cách trình bày nội dung làm thay đổi mức hiện diện trong câu trả lời của công cụ AI, nhưng phần tóm tắt không nói riêng gì về độ dễ đọc. Chưa tìm được nghiên cứu nào chứng minh chuỗi 'được chia sẻ nhiều, rồi xếp hạng cao, rồi lọt vào câu trả lời AI'. Ý này hợp lý ở mức trực giác và rủi ro thấp, vì người học không làm sai gì nếu tin theo."
+    },
+    {
+      "slug": "khi-cac-nguon-noi-nguoc-nhau",
+      "where": "whyItMatters",
+      "quote": "Phần lớn các cặp con số mâu thuẫn có lời giải thích rất đời thường, và bạn tìm được nó nếu biết hỏi ba câu.",
+      "claim": "Đa số các trường hợp hai nguồn đưa số liệu ngược nhau là do khác định nghĩa, phạm vi hoặc thời điểm, không phải do sai số hay bịa đặt.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Chưa có nguồn nào ước lượng tỷ lệ này, nên chữ 'Phần lớn' là khẳng định định lượng không có căn cứ. Nên đổi thành 'Rất nhiều cặp con số mâu thuẫn...' hoặc 'Thường thì...'. Phần còn lại của câu và bộ ba câu hỏi về định nghĩa, phạm vi, thời điểm vẫn giữ được.",
+      "ghi_chu": "Hạn mức tìm kiếm web đã hết nên không tra được. Theo hiểu biết chung, các cơ quan thống kê thường giải thích chênh lệch số liệu bằng khác biệt về định nghĩa, phạm vi và phương pháp. Nhưng tôi không biết nguồn nào đưa ra tỷ lệ giữa nhóm 'khác định nghĩa/phạm vi' và nhóm 'sai số'. Đây là nhận định sư phạm hợp lý, không phải số liệu đã kiểm chứng."
+    }
+  ]
+}

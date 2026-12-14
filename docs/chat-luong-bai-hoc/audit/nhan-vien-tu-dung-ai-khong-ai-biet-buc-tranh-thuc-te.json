@@ -1,0 +1,118 @@
+{
+ "slug": "nhan-vien-tu-dung-ai-khong-ai-biet-buc-tranh-thuc-te",
+ "id": 2680,
+ "unit": "L150-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[4].steps[0].detail",
+   "quote": "Đừng thu tên, đừng hỏi giờ hay máy.",
+   "loai": "ky-thuat",
+   "vi_sao": "Quy trình coi \"không hỏi\" là đủ để ẩn danh, nhưng công cụ biểu mẫu tự ghi dấu thời gian cho mọi câu trả lời (Google Forms luôn có cột Dấu thời gian) và có thể tự ghi tên/email người trong tổ chức theo cài đặt mặc định. Chính kết thúc xấu của scenario (sections[8].nodes.bad_raw) dựa vào \"giờ điền phiếu\" trong bản xuất thô - thứ mà bước này ngụ ý sẽ không tồn tại. Người làm theo dễ hứa ẩn danh rồi phá lời hứa vì cài đặt của công cụ.",
+   "nguon": null,
+   "de_xuat": "Thêm vào bước này: kiểm cài đặt biểu mẫu (tắt thu email/ghi tên), biết rằng dấu thời gian luôn được ghi, và chỉ chia sẻ bảng tổng hợp chứ không chia sẻ bản xuất thô.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[0]",
+   "quote": "Phiếu ẩn danh nên không ai biết; em sẽ đưa việc này vào quy tắc",
+   "loai": "su-pham",
+   "vi_sao": "Trong phòng mười hai người, nội dung câu trả lời tự lộ người viết: \"dán bảng lương\" thường chỉ một hai người làm. Bài không nói giới hạn này của khảo sát ẩn danh ở nhóm nhỏ, nên đáp án \"không ai biết\" tự tin hơn thực tế và người học không biết phải gộp/làm mờ câu trả lời khi báo cáo.",
+   "nguon": null,
+   "de_xuat": "Thêm một đoạn trong thân bài về nhận diện lại ở nhóm nhỏ (gộp nhóm việc, không báo cáo dòng chỉ một người làm) và sửa đáp án thành \"em đã hứa ẩn danh nên không truy người\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].steps[3].detail",
+   "quote": "Nhóm không chạm dữ liệu riêng tư (viết lại email chung chung)",
+   "loai": "su-pham",
+   "vi_sao": "Thân bài xếp viết lại email vào nhóm an toàn; ý \"email công việc thường có tên khách, giá dù người viết tự khai không có dữ liệu\" mà quiz[4] chấm chỉ xuất hiện trong lời giải quiz, không được dạy trong thân bài.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu vào bước \"Tô hai nhóm\" hoặc đoạn sections[3]: lời tự khai \"không có dữ liệu\" vẫn phải xếp theo nội dung thật của việc.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].nodes.good.text",
+   "quote": "Tuần sau phòng có một tờ hướng dẫn ngắn về việc che tên và số điện thoại trước khi nhờ AI.",
+   "loai": "su-pham",
+   "vi_sao": "Danh sách khách kèm số điện thoại đã được dán vào công cụ bên ngoài, nhưng kết thúc tốt chỉ có hướng dẫn cho lần sau. Callout ngay trước (sections[7]) nói nếu dữ liệu khách bị lộ thì báo người phụ trách bảo mật/pháp chế - scenario dạy ngược lại bằng cách bỏ qua bước đó.",
+   "nguon": null,
+   "de_xuat": "Thêm vào nhánh tốt một bước báo pháp chế/bảo mật về việc đã xảy ra (không cần tên người), khớp với callout.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Vì sao người ta dùng lén",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ có một heading; phần còn lại là chuỗi flow → aiLab → comparison → callout → scenario → list → closing không có mệnh đề dẫn. Khối feynman (trực giác duy nhất, sections[1]) nằm trong mục gập \"Học sâu hơn\" nên phần lớn người học vào thẳng thân bài không có trực giác.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề cho phần thiết kế phiếu và phần xử lý kết quả; đưa ý \"hộp góp ý không tên\" vào paragraph đầu thân bài.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].items[1]",
+   "quote": "Bước 2 - Hỏi ba câu: việc gì, bao lâu một lần, đã đưa loại thông tin nào vào.",
+   "loai": "bien-tap",
+   "vi_sao": "Ý \"ba câu → bảng ba cột\" lặp gần nguyên văn ở diagram, flow (sections[4]), list (sections[9]), summary.formula, keyTakeaways[2-3] và application; list và closing đứng liền nhau không có đoạn nối.",
+   "nguon": null,
+   "de_xuat": "Bỏ list sections[9] (flow đã nói đủ) hoặc thay bằng một paragraph nói cách đọc bảng; viết lại keyTakeaways để thêm góc nhìn.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[0]",
+   "quote": "Xoá các câu trả lời đó khỏi bảng để báo cáo trông gọn gàng hơn",
+   "loai": "quiz",
+   "vi_sao": "Nhiều phương án nhiễu là hành vi không người học nào chọn (xoá câu trả lời cho gọn, đọc to từng câu trong họp, truy người qua IT), nên quiz kiểm thái độ hiển nhiên hơn là phán đoán; T5 dừng ở 2.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, vd. \"báo cáo nguyên văn dòng đó cho sếp vì nó không ghi tên\" (nhận diện lại qua nội dung).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[1]",
+   "quote": "Bạn đã dán loại thông tin nào vào công cụ AI, nếu có",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất ở quiz[1] và ở openingOptions; quiz[3] ngắn nhất đồng hạng - nghiêng nhẹ về mẹo loại phương án ngắn.",
+   "nguon": null,
+   "de_xuat": "Kéo dài một phương án nhiễu ngắn bằng chính sai lầm của nó, không cắt đáp án.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "\"Biểu mẫu không yêu cầu tên\" (sections[1].rows[1]) - Google Forms và Microsoft Forms ở 2026-11 mặc định ghi những gì về người trả lời (dấu thời gian, email, tên người trong tổ chức khi giới hạn trong tổ chức)?"
+ ],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "cam-tat-ca-hay-cho-tat-ca-vi-sao-ca-hai-deu-that-bai",
+   "noi_dung": "Bài này cho việc dùng danh sách khách tiếp tục sau khi che tên và số điện thoại (scenario good); bài kia xếp \"dữ liệu khách\" vào nhóm \"không bao giờ\"."
+  }
+ ],
+ "diem_manh": "Gắn chặt vào một tình huống thật (phòng mười hai người, bảng lương bị dán) và scenario cho thấy hệ quả của việc phá lời hứa ẩn danh.",
+ "giong_van": "Câu ngắn, tự nhiên, giọng đồng nghiệp; thiếu heading nên đọc như chuỗi khối hơn là một lập luận."
+}

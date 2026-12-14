@@ -1,0 +1,99 @@
+{
+  "unit": "L076-3",
+  "claims": [
+    {
+      "slug": "tra-loi-email-hang-loat-giu-giong-cua-ban",
+      "where": "sections[4].steps[3].detail",
+      "quote": "Dùng chức năng ghép thư của bảng tính hoặc phần mềm email, hoặc tự điền.",
+      "claim": "Bảng tính (Excel/Google Sheets) có sẵn chức năng ghép thư; phần mềm email có ghép thư.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://support.microsoft.com/en-us/office/use-mail-merge-for-bulk-email-letters-labels-and-envelopes-f488ed5b-b849-4c11-9cff-932c49474705", "trich": "Excel spreadsheets and Outlook contact lists are the most common data sources."},
+        {"url": "https://support.google.com/mail/answer/12921167", "trich": "Contact information must be in the first tab of your spreadsheet"}
+      ],
+      "de_xuat": "Dùng chức năng trộn thư (Mail Merge) của Word lấy dữ liệu từ bảng Excel, hoặc mail merge của Gmail lấy dữ liệu từ Google Sheets (chỉ có ở một số gói Google Workspace trả phí), hoặc tự điền. Số đi từ bảng, không đi qua AI.",
+      "ghi_chu": "Ghép thư là tính năng của Word (gửi email thẳng từ Word), Excel chỉ là nguồn dữ liệu. Mail merge của Gmail chỉ có ở Workspace Individual, Business Standard/Plus, Enterprise Standard/Plus, Education Standard/Plus (trang hỗ trợ Google, mở 2026-11-30) - không có ở Gmail cá nhân miễn phí hay Business Starter. Google Sheets không có ghép thư tích hợp (chỉ qua Gmail hoặc tiện ích), nhưng không mở được trang chính thức khẳng định điều này. Người học tìm 'ghép thư' trong Excel sẽ không thấy."
+    },
+    {
+      "slug": "ghi-chu-thanh-de-xuat-mot-trang",
+      "where": "quiz[1].explanation",
+      "quote": "AI không tra thị trường khi chưa bật tìm kiếm, và nếu có tra thì bạn vẫn phải mở nguồn.",
+      "claim": "Trợ lý AI chỉ tìm web khi người dùng đã bật tìm kiếm.",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/9237897-chatgpt-search", "trich": "ChatGPT may search the web automatically when your question would benefit"},
+        {"url": "https://support.claude.com/en/articles/10684626-enabling-and-using-web-search", "trich": "Claude searches the web when it helps."}
+      ],
+      "de_xuat": "Ghi chú của bạn không có số này, nên coi như AI tự thêm. Nhiều trợ lý AI có thể tự tìm web mà không báo trước; nếu nó có dẫn nguồn thì bạn vẫn phải mở nguồn đó ra kiểm, và số không có nguồn thì xoá.",
+      "ghi_chu": "ChatGPT (cả gói Free) tự tìm web khi câu hỏi cần thông tin mới; giao diện Claude mới không còn công tắc và tự tìm khi hữu ích. Kết luận chính của câu (số không có trong ghi chú thì phải xoá hoặc kiểm nguồn) vẫn đúng; chỉ vế 'không tra khi chưa bật' đã lỗi thời. Gemini: trang hỗ trợ mở được không nói rõ có tự tìm Google hay không."
+    },
+    {
+      "slug": "tra-loi-email-hang-loat-giu-giong-cua-ban",
+      "where": "quiz[4].explanation",
+      "quote": "Việc công cụ có xoá dữ liệu hay không tuỳ chính sách từng bản; bạn hỏi IT chứ không đoán.",
+      "claim": "Chính sách lưu/xoá dữ liệu khác nhau giữa các công cụ và các gói.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Khẳng định chung, phù hợp hiểu biết phổ biến (gói cá nhân và gói doanh nghiệp/API có chính sách lưu khác nhau) nhưng không mở được nguồn chính thức do hết lượt tìm kiếm. Không có rủi ro làm người học làm sai."
+    },
+    {
+      "slug": "dich-va-viet-lai-tai-lieu-tieng-anh",
+      "where": "practicePrompt.explanation / practicePrompt.options[0]",
+      "quote": "So lại với gốc: bản dịch mất chữ 'không', nên phải sửa thành không áp dụng trước ngày 45",
+      "claim": "'Late fees will not apply before day 45' dịch thành 'phí trễ hạn áp dụng từ ngày 45' là mất phủ định, đổi ý.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [],
+      "de_xuat": "Đổi bản dịch trong câu hỏi thành một bản thực sự mất phủ định, ví dụ 'Thanh toán trong 30 ngày; phí trễ hạn áp dụng trước ngày 45', và sửa explanation tương ứng; hoặc giữ ví dụ nhưng nói đúng: bản dịch đổi giọng từ 'chưa áp dụng' sang 'chắc chắn áp dụng từ ngày 45' - gần nghĩa nhưng thêm một cam kết gốc không nói.",
+      "ghi_chu": "Không phải khẳng định cần nguồn ngoài mà là lỗi logic trong bài: 'không áp dụng trước ngày 45' và 'áp dụng từ ngày 45' đều cho phép trễ tới hết ngày 44 không phí, nên lời giải 'mất phần cho phép trễ tới hết ngày 44' không đúng và 'mất chữ không' không đảo ngược nghĩa như ví dụ 'Do not stack'. Khác biệt thật duy nhất: gốc không khẳng định phí chắc chắn áp dụng từ ngày 45. Người học nhận ra hai câu gần tương đương sẽ thấy lời giải mâu thuẫn."
+    },
+    {
+      "slug": "dich-va-viet-lai-tai-lieu-tieng-anh",
+      "where": "explanation",
+      "quote": "AI ít khi bỏ cả đoạn khi tài liệu có thể chia nhỏ để dịch.",
+      "claim": "AI hiếm khi bỏ sót nguyên đoạn khi dịch tài liệu đã chia nhỏ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Nhận định hành vi mô hình, không có nguồn chính thức; không tra được do hết lượt tìm kiếm. Bài vẫn khuyên chia nhỏ (sections[5].steps[0]) nên nhất quán."
+    },
+    {
+      "slug": "dich-va-viet-lai-tai-lieu-tieng-anh",
+      "where": "quiz[2].explanation",
+      "quote": "dịch lại trong cùng cuộc trò chuyện thường lặp lại đúng cách hiểu cũ.",
+      "claim": "Dịch lại trong cùng phiên thường lặp lại cách hiểu cũ; dịch ngược ở phiên mới giúp lộ chỗ lệch.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Lời khuyên thực hành hợp lý (ngữ cảnh hội thoại ảnh hưởng đầu ra), không có nguồn chính thức để đối chiếu; không phải loại dễ hết hạn."
+    },
+    {
+      "slug": "tra-loi-email-hang-loat-giu-giong-cua-ban",
+      "where": "sections[7].text",
+      "quote": "Điều gì liên quan tới phí phạt hay điều khoản, hỏi bộ phận pháp chế hoặc kế toán trưởng trước khi đưa vào mẫu.",
+      "claim": "Không nêu mức phí phạt/luật cụ thể; chỉ khuyên hỏi pháp chế.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Bài không nêu mức phạt, lãi chậm trả hay điều luật nào; con số 'phí phạt 2% mỗi tuần' ở sections[5].responses[1] được bài đánh dấu rõ là AI tự bịa. Không có khẳng định pháp lý cần tra."
+    },
+    {
+      "slug": "ghi-chu-thanh-de-xuat-mot-trang",
+      "where": "sections[5] / sections[7] (aiLab)",
+      "quote": "báo giá 4,2 triệu/ghế của nhà cung cấp A",
+      "claim": "Giá ghế, '20% năng suất', '3,8 triệu' là số liệu minh hoạ trong tình huống giả định.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Đều là số trong tình huống minh hoạ (realWorldExample ghi 'Tình huống minh hoạ'); các số 15%, 20%, 3,8 triệu được bài dùng chính làm ví dụ số bịa. Không phải khẳng định thị trường."
+    }
+  ]
+}

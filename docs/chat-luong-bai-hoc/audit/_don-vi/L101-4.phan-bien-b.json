@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "phong-kham-du-an-cuoi-bo-quy-trinh-hanh-chinh-co-ai-ho-tro",
+    "where": "practicePrompt.options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi đã thử bác bỏ bằng cách đọc 'ghi người duyệt' là chuẩn bị sẵn ô trống cho người duyệt. Cách đọc đó không đứng được: bài nói rõ là ghi cả ngày duyệt, và trình tự trong bài cho thấy ngày được ghi trước khi duyệt. Câu hỏi đặt bối cảnh 'sắp trình quản lý', và đáp án nói ghi người duyệt cùng ngày duyệt 'rồi mới trình'. Ở scenario, nhánh s2 xảy ra sau khi quản lý mới đồng ý xem; lựa chọn 'good' là ghi người duyệt, ngày duyệt và ngày xem lại; nút good sau đó mới viết 'Bộ được duyệt trong ba ngày'. Vậy ngày duyệt được ghi trước khi việc duyệt diễn ra. Flow bước 3 rồi bước 4 ('Họ sửa hoặc đồng ý') cũng theo thứ tự này. quiz[4] có đáp án đúng 'Ghi ngày duyệt lại rồi nhờ người có trách nhiệm xem', cùng thứ tự. Riêng application thì viết đúng là 'ngày duyệt dự kiến', nên bài tự mâu thuẫn. Tôi hạ mức từ High xuống Medium vì ba lý do. Thứ nhất, cả ba phương án nhiễu đều sai rõ, nên không người học nào hiểu bài bị chấm sai. Thứ hai, ghi trước tên người duyệt được chỉ định là việc thường làm khi quản lý tài liệu; chỉ riêng việc ghi trước ngày duyệt là sai. Thứ ba, đây là lỗi diễn đạt thứ tự, không làm hỏng ý chính 'AI không thay người duyệt'. Dù vậy lỗi lặp ở năm chỗ và dạy một thói quen ghi sai bằng chứng, nên đáng sửa: tách thành 'chuẩn bị dòng người duyệt' trước khi trình, rồi người duyệt tự ghi tên và ngày khi đồng ý.",
+    "bang_chung": "Trình tự trong lessons-data: s1 'chưa mảnh nào có người duyệt' -> s2 'Quản lý đồng ý xem và nhờ bạn chuẩn bị' -> chọn 'Ghi người duyệt, ngày duyệt và ngày xem lại lên từng mảnh' -> good 'Bộ được duyệt trong ba ngày'. Như vậy ngày duyệt được ghi trước thời điểm duyệt. Application tự viết 'ngày duyệt dự kiến'. quiz[4].options[3] 'Ghi ngày duyệt lại rồi nhờ người có trách nhiệm xem trước khi dùng tiếp'."
+  }
+]

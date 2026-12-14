@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "capstone-luong-tu-dong-dau-tien-cua-ban",
+    "where": "quiz[4].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đây là bài 20, bài tổng kết của Chặng 51, và nó tự giới thiệu là bài ghép lại kiến thức các bài trước: whyItMatters viết 'Sau mười chín bài bạn đã biết từng mảnh', khối lead liệt kê 'giới hạn, quyền truy cập' là những thứ đã học. Một bài tổng kết hỏi về kiến thức của bài 17 cùng chặng (id 2436, ngay trước bài này 3 bài) là đúng chức năng của nó, không phải lỗi. Lời buộc 'không nhắc tới ở bất kỳ khối nào' cũng sai một phần: khối callout có nói về người nhận ('một người nhận là chính bạn... mới thêm người nhận'), và lead có nói về 'giới hạn'. Phần đúng của lời buộc: 'người duyệt' và 'ngưỡng' không xuất hiện ở đâu trong thân bài. Nhưng câu hỏi vẫn làm được bằng chính kiến thức của bài này, vì ba phương án sai đều trái thẳng với thân bài: 'bước thử đã bảo đảm mọi thứ tuyệt đối' trái với ý xem nhật ký tuần đầu, 'nhân đôi nhịp chạy' và 'xoá dữ liệu giả' không có cơ sở nào trong bài. Đáp án đúng cũng không mâu thuẫn với bài nào khác. Nên mức High là thổi phồng. Phần còn lại có thật chỉ là một điểm lệch nhẹ (Low): công thức bốn bước của bài kết thúc ở 'rồi bật' mà không có bước kiểm người nhận, người duyệt và ngưỡng, nên có thể thêm một dòng nhắc lại bài 17 vào thân bài.",
+    "bang_chung": "Tìm trong JSON bài 2439, bỏ phần quiz: 'người nhận' có 2 lần (callout 'Nhỏ trước, rồi mới lớn'), 'giới hạn' 1 lần (lead), 'duyệt' 0 lần, 'ngưỡng' 0 lần. Bài 2436 luong-gui-nham-nguoi-va-cach-chan-truoc (Chặng 51, Bài 17): 'người nhận' 36 lần, 'duyệt' 27 lần, 'ngưỡng' 7 lần, có phương án 'Một ngưỡng số người nhận tối đa, vượt ngưỡng thì luồng dừng chờ duyệt'. Lead của bài 2439 viết 'Bài cuối ghép lại thành một luồng thật của bạn'."
+  }
+]

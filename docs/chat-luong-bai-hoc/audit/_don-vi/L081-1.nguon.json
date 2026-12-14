@@ -1,0 +1,63 @@
+{
+  "unit": "L081-1",
+  "claims": [
+    {
+      "slug": "mo-hinh-de-doa-cho-ung-dung-llm",
+      "where": "sections[4].text (cùng keyTakeaways[2], quiz[0])",
+      "quote": "Prompt injection đứng đầu; trong danh sách còn có rò rỉ thông tin nhạy cảm, xử lý đầu ra không an toàn và trao quyền hạn quá mức cho mô hình",
+      "claim": "Trong OWASP Top 10 for LLM Applications hiện hành, Prompt Injection đứng đầu; Sensitive Information Disclosure, Improper Output Handling và Excessive Agency cũng nằm trong danh sách.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://genai.owasp.org/top-10-for-llm-applications-2026/", "trich": "LLM01:2026 Prompt Injection"},
+        {"url": "https://genai.owasp.org/top-10-for-llm-applications-2026/", "trich": "LLM03:2026 Excessive Agency ... LLM10:2026 Improper Output Handling"},
+        {"url": "https://genai.owasp.org/llm-top-10/", "trich": "LLM01:2025, Prompt Injection"}
+      ],
+      "de_xuat": "Giữ nguyên. Bản 2026 vẫn để Prompt Injection ở LLM01, Sensitive Information Disclosure ở LLM02, Excessive Agency ở LLM03, còn Improper Output Handling xuống LLM10 - khớp lời dặn 'đừng học thuộc thứ tự' của bài. Nếu sau này có nêu phiên bản thì ghi '2026'.",
+      "ghi_chu": "Đã mở trang 2026 trên genai.owasp.org, tiêu đề '2026 Top 10 Critical Security Risks for LLM Applications'. Trang không ghi nhãn draft/RC/final, và nút tải xuống vẫn trỏ tới tài liệu 2025. Bản 2025 cũng xếp Prompt Injection đứng đầu."
+    },
+    {
+      "slug": "mo-hinh-de-doa-cho-ung-dung-llm",
+      "where": "quiz[0].options[1] + quiz[0].explanation",
+      "quote": "Các rủi ro còn lại có thật và cũng nằm trong danh sách",
+      "claim": "Các phương án nhiễu còn lại, gồm 'Từ chối dịch vụ bằng câu hỏi rất dài' (ứng với Model Denial of Service của bản 2023), vẫn nằm trong danh sách hiện hành.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://genai.owasp.org/top-10-for-llm-applications-2026/", "trich": "LLM06:2026 Unbounded Consumption"},
+        {"url": "https://genai.owasp.org/top-10-for-llm-applications-2026/", "trich": "LLM04:2026 Supply Chain"},
+        {"url": "https://genai.owasp.org/llm-top-10/", "trich": "LLM10:2025, Unbounded Consumption"}
+      ],
+      "de_xuat": "Về thực chất vẫn đúng: từ chối dịch vụ bằng đầu vào tốn tài nguyên nay thuộc Unbounded Consumption (LLM06:2026). Rò rỉ dữ liệu huấn luyện thuộc Sensitive Information Disclosure (LLM02), chuỗi cung ứng là LLM04. Có thể đổi phương án nhiễu thành 'Tiêu thụ tài nguyên không giới hạn (ví dụ câu hỏi rất dài làm nghẽn dịch vụ)' cho khớp tên hiện hành - kiểm quy tắc 6 về độ dài trước khi đổi.",
+      "ghi_chu": "Tên 'Model Denial of Service' không còn từ bản 2025, nhưng khái niệm vẫn nằm trong danh sách dưới tên Unbounded Consumption. Bài không dùng tên cũ, nên phát biểu không hết hạn."
+    },
+    {
+      "slug": "prompt-injection-gian-tiep-va-phong-thu-nhieu-lop",
+      "where": "sections[6] (conceptTable 'Bộ ba nguy hiểm').subtitle",
+      "quote": "Cách gọi phổ biến trong giới bảo mật cho tổ hợp làm rò dữ liệu",
+      "claim": "'Bộ ba nguy hiểm' (dữ liệu riêng + nội dung không tin cậy + kênh gửi ra ngoài) là cách gọi phổ biến, gốc là 'lethal trifecta' của Simon Willison, 2025.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "trich": "The lethal trifecta of capabilities is:"},
+        {"url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "trich": "Access to your private data ... ability to externally communicate"}
+      ],
+      "de_xuat": "Bổ sung tên gốc và nguồn vào subtitle, ví dụ: 'Simon Willison gọi là \"lethal trifecta\" (2025)'. Không nên viết 'do ông đặt ra': bài viết giới thiệu thuật ngữ nhưng không tự nói như vậy.",
+      "ghi_chu": "Bài đăng ngày 16/06/2025, ba thành phần khớp ba dòng của bảng. Trong bài, Willison không nói rõ mình đặt ra thuật ngữ này; ông chỉ nói mình đặt ra 'prompt injection'. Không đo được mức 'phổ biến trong giới bảo mật' vì đã hết hạn mức tìm kiếm web, nên ghi nguồn theo kiểu 'theo Simon Willison'."
+    },
+    {
+      "slug": "prompt-injection-gian-tiep-va-phong-thu-nhieu-lop",
+      "where": "explanation",
+      "quote": "mô hình được huấn luyện để ưu tiên chỉ thị hệ thống, nên nhiều câu lệnh giấu thô sơ sẽ bị bỏ qua",
+      "claim": "Các mô hình phổ biến ở 2026-11 vẫn được huấn luyện theo instruction hierarchy: chỉ thị system/developer được ưu tiên hơn nội dung người dùng và đầu ra công cụ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2404.13208", "trich": "Training LLMs to Prioritize Privileged Instructions"},
+        {"url": "https://model-spec.openai.com/2026-10-29.html", "trich": "MUST be treated as information rather than instructions to follow."}
+      ],
+      "de_xuat": "Giữ nguyên; bài đã nói đúng rằng đây là xác suất chứ không phải bảo đảm.",
+      "ghi_chu": "Hai nguồn xác nhận: bài báo Instruction Hierarchy của OpenAI (04/2024) và OpenAI Model Spec bản 2026-10-29, xếp root > system > developer > user và coi đầu ra công cụ không có thẩm quyền. Chưa kiểm được tài liệu của nhà cung cấp khác (Anthropic, Google) vì đã hết hạn mức tìm kiếm web."
+    }
+  ]
+}

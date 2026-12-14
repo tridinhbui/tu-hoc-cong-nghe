@@ -1,0 +1,171 @@
+{
+  "slug": "ngan-sach-tai-nguyen-va-nguong-can-thiep",
+  "id": 1216,
+  "unit": "L050-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì tốc độ tăng trưởng của từng tài nguyên trong hệ thống không giống nhau",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'vì sao ngưỡng không phải một con số cố định' và công thức của chính bài (summary.formula: 'Ngưỡng = trần − (đà tăng × thời gian chuẩn bị...)') cho thấy đà tăng khác nhau cũng làm ngưỡng khác nhau; lời giải còn tự nhận nó là 'một thành phần của phép tính này'. options[1] (mức an toàn khác nhau) và options[2] (trần thay đổi) cũng là biến trong cùng công thức. Người hiểu bài bảo vệ được ít nhất ba phương án.",
+      "nguon": null,
+      "de_xuat": "Hỏi một tình huống chỉ khác thời gian chuẩn bị (cùng trần, cùng đà tăng) để đáp án duy nhất là thời gian chuẩn bị; hoặc đổi các nhiễu thành sai lầm thật (vd. 'vì ngưỡng phải bằng 80% trần').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Nó được xem xét theo chu kỳ thay vì kích hoạt ngay khi bị vượt qua",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections[5].right) dạy ngưỡng can thiệp 'không cần đánh thức ai' mà 'phải xuất hiện trong buổi rà soát tuần' - tức đúng là được xem xét theo chu kỳ thay vì kích hoạt ngay. options[0] ('đặt ở mức thấp hơn nhiều so với ngưỡng cảnh báo sự cố') cũng thường đúng. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu là sai lầm thật, vd. 'Nó dùng cùng kênh nhắn tin với cảnh báo sự cố, chỉ khác màu'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Nó đã được đặt quá thấp nên rốt cuộc kích hoạt quá thường xuyên ở ngay trong ngày làm việc",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Điều gì làm một ngưỡng can thiệp trở nên vô dụng?' không giới hạn; lời giải tự nhận phương án này 'là một nguyên nhân dẫn tới tình trạng này'. options[0] (không tới đúng người) và options[2] (không cập nhật khi trần đổi) cũng làm ngưỡng vô dụng. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Dấu hiệu nào cho thấy ngưỡng đã thành vô dụng?' hoặc viết lại nhiễu thành điều không làm ngưỡng vô dụng nhưng người học hay tưởng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Kiểm tra xem có thành phần nào đang tiêu tốn tài nguyên bất thường không",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Nên làm gì khi một ngưỡng bị vượt?' không giới hạn ('trước tiên', 'kết cục'); lời giải tự nhận đây 'là việc nên làm'. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Buổi rà soát tuần phải kết thúc bằng gì?' để phân biệt điều tra với quyết định, hoặc thay nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[1]",
+      "quote": "Nên khi một ngưỡng bị vượt, phải có MỘT trong ba kết cục ngay trong tuần: mở rộng, giảm tải, hoặc dời ngưỡng với lý do được ghi lại.",
+      "loai": "su-pham",
+      "vi_sao": "quiz[4] và keyTakeaways[4] hỏi/khẳng định 'ba kết cục hợp lệ', nhưng thân bài không dạy nó; ý này chỉ xuất hiện ở closing và trong scenario (nằm trong mục gập 'Học sâu hơn' vì exercise là khối thực hành đầu). Khái niệm bị hỏi mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau sections[6] nói ba kết cục và vì sao dời ngưỡng có lý do cũng hợp lệ (đặt trước exercise sẽ dịch vị trí khối thực hành; có thể ghép vào paragraph sections[6] hiện có).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Và tình trạng đó tệ hơn cả việc không có ngưỡng",
+      "loai": "bien-tap",
+      "vi_sao": "Closing mở bằng 'Và tình trạng đó' nhưng không có câu trước nào để 'đó' trỏ tới; câu chép từ lời giải quiz[3]. Đọc riêng thì cụt.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thành câu tự đứng, thêm góc nhìn mới thay vì chép lời giải quiz.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Một hệ thống chạm trần lúc ba giờ sáng là một hệ thống không có ngưỡng can thiệp ở bảy mươi phần trăm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phụ đề ngụ ý 70% là ngưỡng đúng, trong khi bài dạy ngưỡng không phải con số cố định và scenario coi 'ngưỡng chung 70%' là cách sai.",
+      "nguon": null,
+      "de_xuat": "Bỏ con số: 'Một hệ thống chạm trần lúc ba giờ sáng là hệ thống đã không trừ thời gian chuẩn bị khỏi trần.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Khoảng cách giữa lúc bạn biết cần thêm tài nguyên và lúc tài nguyên đó sẵn sàng thường tính bằng tuần",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và sections[0] lead trùng nguyên văn; realWorldExample lặp lại comparison sections[5] và paragraph sections[6] ('màu vàng', 'tên người và một ngày'); callout sections[2] lặp lại explanation câu mở đầu. Vi phạm luật 'mỗi ý xuất hiện một lần'.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead nói bài trả lời gì; thay realWorldExample bằng một ví dụ thật (vd. hạn mức quota đám mây cần mở ticket, ổ đĩa đặt mua).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Ngưỡng không phải cảnh báo",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thực tế nào - không có hệ thống, con số, hay tổ chức; chỉ nhắc lại khái niệm. T3 thiếu ví dụ thật ngoài bài tập.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp cụ thể: quota vCPU của nhà cung cấp đám mây cần vài ngày duyệt, hoặc mua thêm ổ lưu trữ mất sáu tuần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "ngưỡng can thiệp là thứ duy nhất tạo ra khoảng đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: lead time không do ngưỡng tạo ra; ngưỡng chỉ giúp bắt đầu sớm. Dự báo dung lượng, mua trước theo kế hoạch cũng tạo ra khoảng đó. Ngoài ra 'thường tính bằng tuần' mâu thuẫn với chính bài nói hạ tầng thuê theo nhu cầu chỉ vài phút.",
+      "nguon": null,
+      "de_xuat": "'...và ngưỡng can thiệp là cách bảo đảm bạn bắt đầu khi khoảng đó còn đủ.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ ba đảo ngược phép tính",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí. practicePrompt không bị đảo nên hiện vẫn đúng (options[2]), nhưng dễ vỡ nếu ai sửa thứ tự.",
+      "nguon": null,
+      "de_xuat": "Trích nội dung: 'Đặt B cao hơn vì mở rộng tốn kém là đảo ngược phép tính'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao ngưỡng can thiệp không phải một con số cố định?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra hay tính ngưỡng từ số; cả năm câu là 'vì sao/điều gì' khái niệm.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng phép tính: trần 90%, tăng 0,5 điểm/ngày, chuẩn bị 20 ngày → ngưỡng 80%, nhiễu mang phép tính sai (vd. 90 × 0,5 × 20).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: in ngưỡng 80.0% cho cả ba và báo 'ổn' cả ba - trượt đúng như mong muốn."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in đúng expectedOutput (89.5 / 83.0 / 62.0, thiết bị đặt mua CẦN CAN THIỆP)."
+    },
+    {
+      "where": "sections[8] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "tran-tang*x ở biên (tran 80, tang 1, x 60) = 20; không NaN/âm."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý trung tâm 'ngưỡng là một phép trừ theo thời gian chuẩn bị' rõ, bài tập Python và chart thể hiện đúng cơ chế đó.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng bài mỏng (hai heading), lặp nguyên văn giữa whyItMatters/lead/realWorldExample và closing chép từ lời giải quiz."
+}

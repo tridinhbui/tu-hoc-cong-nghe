@@ -1,0 +1,117 @@
+{
+  "slug": "du-an-cuoi-mau-bao-cao-thang-cua-ban-kem-trang-huong-dan",
+  "id": 2639,
+  "unit": "L145-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.bad_skip.text",
+      "quote": "Ô kiểm báo Lệch nhưng hướng dẫn không nói Lệch thì xem gì, nên họ gửi luôn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn trong chính scenario: ở nút s2 người học đã viết trang hướng dẫn bốn mục (mục ba là 'Ô kiểm: Lệch thì xem gì'), nên nhánh bad_skip không thể thiếu đúng phần đó; lỗi duy nhất của nhánh này là thiếu bước xoá số cũ.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Ô kiểm báo Lệch; họ làm theo hướng dẫn, đếm dòng thấy gấp đôi nhưng mất nửa ngày mới hiểu phải xoá số cũ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Dự án cuối: mẫu báo cáo tháng của bạn kèm trang hướng dẫn",
+      "loai": "su-pham",
+      "vi_sao": "Bài mang tên dự án cuối và lead hứa 'gộp tất cả' (làm sạch cột, tra cứu, ghép bảng, tổng hợp, kiểm công thức), nhưng thân bài chỉ dạy trang hướng dẫn; không có danh sách nghiệm thu cho chính mẫu (vùng nhập/tính/kiểm, vùng không thiếu dòng, ô kiểm độc lập) nối với các bài trước bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối list 'Mẫu đạt khi…' (sau khối thực hành đầu để không lệch chỉ số) gom tiêu chí từ các bài của chặng, kèm paragraph nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.text",
+      "quote": "Người viết biết hết nên không ghi tên sheet, vùng ô hay thứ tự bước, và người đọc phải đoán.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao hướng dẫn tự viết luôn thiếu (người viết không còn thấy điều mình biết) chỉ được nêu trong một câu ở comparison và một câu ở quiz[4].explanation; thân bài chủ yếu liệt kê bốn mục.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích cơ chế này và vì sao chỉ người chưa dùng mới lộ được chỗ thiếu, trước flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Mục một, nguồn số: số lấy từ hệ thống hoặc từ ai, báo cáo nào, vào ngày nào.",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn mục được liệt kê lại gần nguyên văn ở whyItMatters, diagram, sections[3], feynman, keyTakeaways[0], summary.formula, application.message và openingOptions[0] — tám lần cùng một danh sách.",
+      "nguon": null,
+      "de_xuat": "Giữ danh sách đầy đủ ở một chỗ (paragraph hoặc diagram), các trường khác thêm góc nhìn mới (vì sao mỗi mục, mục nào hay bị thiếu nhất).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Bốn mục, một trang",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài hiển thị chỉ có một heading dạng nhãn; flow, comparison, aiLab, callout, scenario nối nhau không có heading dẫn lập luận. Trực giác tờ giấy trên máy pha cà phê nằm trong feynman bị gập ở cuối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ 'Bạn không thấy được chỗ thiếu trong hướng dẫn của chính mình', 'AI chỉ được sửa câu, không được điền tên'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Để trang hướng dẫn dài ra trông có vẻ đầy đủ",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm thật (luật 3), cùng loại với quiz[1].options[3] 'Để người dùng mẫu biết có thể bỏ qua ô kiểm' và quiz[3].options[0] 'AI luôn viết quá ngắn'; quiz[0] chỉ hỏi nhớ tên mục. Câu hỏi biến thành chọn giữa hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có thật, ví dụ 'Để người kế nhiệm tự sửa công thức khi gặp lại lỗi đó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Một lời chúc đồng nghiệp làm báo cáo thuận lợi",
+      "loai": "quiz",
+      "vi_sao": "Phương án vô nghĩa (luật 4 về tinh thần), loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'Ảnh chụp màn hình từng sheet để đồng nghiệp tự đối chiếu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Hai câu sau dựa vào việc người đọc đã biết, và câu phù hợp nhất không chỉ ra chỗ nào.",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí ('hai câu sau'); practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Câu \"như mọi tháng\" và câu \"cẩn thận\"…'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6].responses[0].text",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã chạy được; đối chiếu tên sheet Nhap/Tinh, ô Tinh!F1, vùng A–C từ dòng 2 nhất quán giữa comparison, aiLab, practicePrompt và scenario."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Biến bàn giao thành việc kiểm được: comparison có tên sheet/ô cụ thể, aiLab dạy cấm AI tự điền tên, và phép thử bằng người chưa từng dùng.",
+  "giong_van": "Giọng gần gũi, câu ngắn; nhưng bài lặp danh sách bốn mục ở tám chỗ và chưa xứng tên 'dự án cuối'."
+}

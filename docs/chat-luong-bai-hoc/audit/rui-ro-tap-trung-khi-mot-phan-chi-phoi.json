@@ -1,0 +1,122 @@
+{
+  "slug": "rui-ro-tap-trung-khi-mot-phan-chi-phoi",
+  "id": 1207,
+  "unit": "L047-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Nó cũng nghĩa là khi nó hỏng thì bảy mươi phần trăm năng lực hỏng theo.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tỷ trọng chi phí không phải tỷ trọng năng lực: một dịch vụ xử lý ảnh chiếm 70% hoá đơn mà hỏng không có nghĩa 70% năng lực hệ thống hỏng. Luận điểm trung tâm \"đòn bẩy và rủi ro là cùng một tính chất\" dựng trên suy diễn này, và nó mâu thuẫn với chính list sections[3] (\"Ba loại này độc lập với nhau và cần ba phép đo riêng\"). Lặp lại ở explanation và scenario bad-cho (\"năng lực bảy mươi phần trăm kia\").",
+      "nguon": null,
+      "de_xuat": "Tách rõ: tập trung chi phí là đòn bẩy tối ưu; tập trung sự cố/phụ thuộc là rủi ro hỏng; chúng trùng nhau chỉ khi cùng một thành phần vừa đắt vừa nằm trên đường găng. Dùng ví dụ nhà cung cấp duy nhất, nơi hai mặt thật sự là một.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].right.text",
+      "quote": "Nếu chúng vượt một nửa thì bạn đang tập trung, bất kể tổng có bao nhiêu thành phần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai ở số thành phần nhỏ: với 3 phần chia đều (33/33/33) hai dòng đầu chiếm 67%, với 2 phần luôn 100% - phép thử báo \"tập trung\" cho một phân bố đều hoàn toàn. \"bất kể\" khẳng định đúng điều không đúng; câu này lặp ở quiz[0].explanation và được kiểm bằng bài tập. Không nêu giới hạn của heuristic, không nhắc chỉ số chuẩn (HHI).",
+      "nguon": null,
+      "de_xuat": "Nói rõ phép đo hai-dòng-đầu chỉ có nghĩa khi có từ khoảng 5-6 thành phần trở lên, hoặc so với mức chia đều (2/n).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Không, vì tập trung cho lợi thế quy mô",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi \"Giảm tập trung có phải luôn là việc nên làm không?\" - phương án này cũng trả lời \"Không\" với một lý do đúng (lợi thế quy mô chính là một phần \"giá của phân tán\" mà đáp án nêu). Lời giải không nói vì sao nó sai. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một câu \"Có\" sai, hoặc \"Không, vì tập trung không bao giờ là rủi ro thật\" - để chỉ một phương án vừa đúng kết luận vừa đúng lý do.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "đúng như bài về kèm cặp đã nói",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy cặp làm (người thứ hai làm phần khó, người thạo ngồi cạnh) hay ý \"kinh nghiệm ra quyết định\" - nó chỉ có ở kem-cap-mot-nguoi-moi (id 373), bài thuộc track personal, không nằm trong lộ trình professional. Kịch bản của chính bài lại thưởng phương án \"Nhờ Hải ghi lại cách vận hành\", tức tài liệu. Ngoài ra câu hỏi \"rẻ nhất\" nhưng lời giải chỉ bàn hiệu quả, không bàn chi phí.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout sections[5] hoặc paragraph một đoạn về cặp làm và vì sao tài liệu không đủ; đổi \"rẻ nhất\" thành \"hiệu quả nhất\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Đây là cùng ngưỡng đã nói ở bài về sự kiện hiếm",
+      "loai": "quiz",
+      "vi_sao": "Tiêu chí \"thiệt hại vượt quá khả năng phục hồi\" không được dạy trong sections; chỉ có ở application.secondary. \"Bài về sự kiện hiếm\" (trung-binh-vo-dung-voi-su-kien-hiem, id 1742) nằm ở Chặng 32, sau Chặng 11 - người học chưa gặp.",
+      "nguon": null,
+      "de_xuat": "Dạy ngưỡng phục hồi trong thân bài (làm giàu sections[2] hoặc callout) trước khi hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Xếp các phần theo tỷ trọng và xem hai phần đầu chiếm bao nhiêu",
+      "loai": "quiz",
+      "vi_sao": "Độ dài lệch: đáp án dài nhất duy nhất ở quiz[0] (62 so với 31-42) và quiz[2] (63 so với 35-38); quiz[3] có nhiễu 39 ký tự cạnh 72. Đoán được bằng độ dài; vi phạm luật 6 AGENTS.md.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu ngắn dài hơn bằng chính sai lầm của chúng (ví dụ \"Tính độ lệch chuẩn của tỷ trọng, vì lệch lớn nghĩa là tập trung\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[3]",
+      "quote": "Ba loại này độc lập với nhau và cần ba phép đo riêng",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; list rồi comparison đứng liền nhau không có đoạn nối (luật hình dạng 1). feynman - chỗ có trực giác rõ nhất (quán ăn) - nằm trong mục gập \"Học sâu hơn\".",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list thành paragraph có cụm in đậm cho từng loại tập trung và cách đo, chuyển trực giác quán ăn vào đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].rows[0][1]",
+      "quote": "Bảy phần mười tiền nguyên liệu dồn vào một món",
+      "loai": "bien-tap",
+      "vi_sao": "feynman.intro nói bảy phần mười DOANH THU đến từ một món, hàng bảng lại nói bảy phần mười TIỀN NGUYÊN LIỆU - đổi đại lượng giữa chừng, đúng kiểu nhầm chi phí với đóng góp mà bài đang cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một đại lượng (chi phí nguyên liệu) ở cả intro và bảng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Xếp tăng dần nên in 11% / Phân tán, không in thành phần một người; trượt như mong đợi và hai TODO đều phải sửa."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Tổng 1000, hai dòng đầu 730 → 73%, Tập trung, in thanh toán (An) và báo cáo (Chi); khớp expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập đo cả tập trung chi phí lẫn tập trung hiểu biết bằng dữ liệu cụ thể, và kịch bản cho thấy cách \"tách cho đỡ tập trung\" hay \"thuê ngoài\" chỉ dời rủi ro chứ không giảm.",
+  "giong_van": "Tiếng Việt trôi chảy, câu ngắn, ví dụ đội mười người và quán ăn dễ hình dung, nhưng luận điểm chính được nói bằng khẳng định hơn là bằng cơ chế."
+}

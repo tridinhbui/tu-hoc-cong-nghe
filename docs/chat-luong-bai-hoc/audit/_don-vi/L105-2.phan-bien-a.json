@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "freelancer-xep-lich-tuan-tu-viec-va-han-chot",
+    "where": "sections[10].nodes.s1.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc toàn bộ scenario sections[10] trong lib/lessons-data: s1 đặt hạn khách A là 'thứ Sáu tuần sau', nhưng lựa chọn s1 gọi việc dời A sang tuần sau là 'lùi' cần báo trước; s2 'Khách A hỏi vì sao lùi'; phương án good xin 'lùi tới thứ Ba tuần sau' - sớm hơn hạn gốc 3 ngày; bad_promise 'Hứa vẫn giao thứ Sáu ... Thứ Năm bạn xin lỗi vì chưa xong' chỉ hợp lý khi hạn là thứ Sáu tuần này. Không có chỗ nào khác trong bài định nghĩa lại hạn của A, nên không có cách đọc nào cứu được. Lỗi có thật. Hạ xuống Medium: đây là khối luyện tập không chấm điểm vào avg_quiz_score, nguyên tắc dạy (báo sớm, đưa ngày mới cụ thể, không thức khuya) vẫn đúng, và lỗi chỉ cần sửa một chữ ('tuần sau' -> 'tuần này' ở s1). Tuy vậy nó làm người học để ý thấy mâu thuẫn và dạy mẫu tin nhắn xin lùi một hạn chưa hề bị trễ.",
+    "bang_chung": "s1: 'Khách A hạn thứ Sáu tuần sau chưa gấp'; good: 'Tôi xin lùi tới thứ Ba tuần sau'; thứ Ba tuần sau < thứ Sáu tuần sau, nên 'lùi' thực chất là giao sớm hơn hạn. bad_promise: 'Hứa vẫn giao thứ Sáu ... Thứ Năm bạn xin lỗi' - chỉ nhất quán nếu hạn là thứ Sáu tuần này."
+  }
+]

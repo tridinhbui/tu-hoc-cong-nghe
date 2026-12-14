@@ -1,0 +1,144 @@
+{
+  "slug": "javascript-chay-o-dau",
+  "id": 221,
+  "unit": "L017-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Đặt thẻ tải mã JavaScript ở cuối phần thân trang có lợi gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có một câu nào về thẻ script, vị trí đặt nó, việc HTML được đọc từ trên xuống hay việc script chặn dựng trang; lời giải còn nhắc \"các thuộc tính\" (defer/async) mà không gọi tên. Người học bị chấm trên kiến thức bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (trước khối exercise thì vi phạm ràng buộc vị trí, nên đặt sau khối paragraph về đơn luồng) một đoạn về thẻ script chặn phân tích HTML và defer; hoặc thay câu hỏi bằng một câu về nội dung đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "JavaScript được dịch sang lệnh máy vào lúc nào?",
+      "loai": "quiz",
+      "vi_sao": "Việc bộ máy dịch mã ngay lúc chạy kèm tối ưu cho đoạn chạy nhiều lần (JIT) chỉ có ở keyTakeaways; thân bài chỉ định nghĩa \"Bộ máy: Phần dịch và chạy JavaScript\" mà không nói dịch lúc nào. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn trong mục \"Một ngôn ngữ, nhiều môi trường\" về engine phân tích toàn tệp rồi thông dịch/biên dịch JIT lúc chạy, hoặc đổi câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì mã JavaScript không gọi được nhiều hàm cùng một lúc bên trong cùng một chương trình đang chạy",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này gần như là cách diễn đạt khác của đáp án đúng (\"chỉ một đoạn mã chạy tại một thời điểm\"): với một luồng, hai hàm không thể cùng thực thi đồng thời. Người hiểu bài có thể bảo vệ nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật, ví dụ \"Vì JavaScript không có cách nào chạy việc ở nền, kể cả Web Worker\".",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Trình duyệt sẽ hiện hộp thoại hỏi bạn có cho phép trang web đọc ổ đĩa hay không",
+      "loai": "quiz",
+      "vi_sao": "Trình duyệt hiện đại có đọc được tệp người dùng chọn (input type=file, File System Access API có hộp thoại chọn và hỏi quyền), nên câu \"không đọc ổ đĩa\" ở thân bài và phương án nhiễu này đều quá tuyệt đối; với đoạn mã kiểu máy chủ thì đáp án vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Nói rõ câu hỏi là mã dùng hàm đọc tệp của Node (fs), và thêm một câu ở comparison rằng trình duyệt chỉ đọc tệp người dùng tự chọn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].left.text",
+      "quote": "Không có: đọc ổ đĩa, mở cổng, đọc biến môi trường.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trình duyệt vẫn đọc được tệp người dùng chọn qua input file/File API; nói \"không có đọc ổ đĩa\" mà không kèm điều kiện là đơn giản hoá không báo trước. Tương tự \"Cùng nguồn gốc\" bị rút thành \"tên miền\" trong khi origin gồm cả giao thức và cổng.",
+      "nguon": null,
+      "de_xuat": "Viết \"không tự đọc ổ đĩa (chỉ đọc tệp người dùng chọn)\" và ở conceptTable nói origin = giao thức + tên miền + cổng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Cho hai danh sách: những thứ có trong trình duyệt, và những thứ có trên máy chủ (như Node.js).",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập cho sẵn phân loại trong dữ liệu; người học chỉ viết includes và if/else, không cần hiểu môi trường nào có gì. Bài cũng không có câu quiz đọc mã/dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Cho một đoạn mã thật (document.querySelector, fs.readFileSync) và yêu cầu dùng typeof để phát hiện môi trường, hoặc thêm một câu quiz \"đoạn này chạy ở đâu thì lỗi gì\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.where.text",
+      "quote": "Tiếp theo, một đoạn mã trên trang cần xử lý hai nghìn dòng dữ liệu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai nghìn dòng thường xử lý xong trong vài mili giây; nút \"bigloop\" nói vòng lặp làm trang đơ ba giây là phóng đại, dạy người học chia nhỏ việc không cần chia. Cũng không nhắc Web Worker.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"hai triệu dòng\" hoặc một phép tính nặng, và nhắc Web Worker như lối thứ hai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Một vòng lặp chạy ba giây làm trang đơ hoàn toàn trong ba giây - không cuộn được, không bấm được.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu về vòng lặp ba giây xuất hiện ở paragraph, quiz[2].explanation và scenario; câu \"đoạn này đang chạy ở đâu\" lặp ở callout, realWorldExample, keyTakeaways, quiz[4].explanation và summary; câu hộp thư thẻ bên cạnh lặp ở paragraph và quiz[1].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại các câu ở vị trí sau để thêm góc nhìn (vd. cơ chế event loop, CORS) thay vì chép.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].title",
+      "quote": "Website là một ngôi nhà - và JavaScript là hệ thống điện",
+      "loai": "su-pham",
+      "vi_sao": "Khối hình duy nhất là feynman so sánh HTML/CSS/JS với ngôi nhà, nằm trong mục gập và không minh hoạ cơ chế bài dạy (môi trường, engine, đơn luồng). Bài không có flow/chart; tiêu đề hứa \"chạy thế nào\" nhưng cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm flow: mã nguồn → engine → runtime API (DOM hay fs) → kết quả, hoặc flow về vòng lặp sự kiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].concepts[0].def",
+      "quote": "Mỗi trình duyệt có bộ máy riêng, cùng tuân theo một chuẩn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chrome, Edge, Opera, Brave dùng chung V8; nói mỗi trình duyệt có bộ máy riêng là không chính xác.",
+      "nguon": null,
+      "de_xuat": "Viết \"Có vài bộ máy chính (V8, SpiderMonkey, JavaScriptCore), cùng theo chuẩn ECMAScript\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In \"chưa biết\" cho cả năm tên; trượt như mong đợi."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra khớp expectedOutput từng ký tự."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý chính \"ngôn ngữ khác môi trường\" được đặt đúng chỗ và gắn với một câu hỏi chẩn đoán dùng được ngay khi gặp lỗi.",
+  "giong_van": "Câu ngắn, rõ, thuật ngữ engine/runtime có kèm tiếng Anh, nhưng cùng vài câu bị chép lại ở năm sáu vị trí và heading còn ít."
+}

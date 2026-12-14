@@ -1,0 +1,45 @@
+{
+  "unit": "L095-1",
+  "claims": [
+    {
+      "slug": "len-lich-xem-nha-cho-ba-khach-trong-mot-chieu",
+      "where": "explanation",
+      "quote": "số phút di chuyển là con số nó ước lượng chung chung chứ không thấy đường bạn sẽ đi lúc đó",
+      "claim": "Trợ lý AI dạng chat khi xếp lịch không thấy tình trạng đường/kẹt xe thực tế theo giờ khởi hành; số phút di chuyển chỉ là ước lượng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.google.com/gemini/answer/16622866",
+          "trich": "The following actions aren't supported ... Provide live traffic updates"
+        },
+        {
+          "url": "https://mapsplatform.google.com/resources/blog/introducing-new-routing-features-in-grounding-with-google-maps/",
+          "trich": "Tính giờ khởi hành theo giao thông thực chỉ có ở Maps Platform cho nhà phát triển"
+        }
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm một câu: nếu muốn thời gian sát thực tế, mở Google Maps và đặt giờ khởi hành cho từng chặng.",
+      "ghi_chu": "Trang trợ giúp chính thức của Gemini Apps nói kết nối Google Maps trong Gemini Apps không cung cấp cập nhật giao thông trực tiếp, và không nhắc giờ khởi hành. Gemini BÊN TRONG ứng dụng Google Maps (dẫn đường) có cảnh báo kẹt xe chủ động, nhưng đó là lúc đang dẫn đường, không phải lúc xếp lịch trong chat. Tính năng giờ khởi hành theo giao thông thực chỉ có ở công cụ grounding của Google Maps Platform cho nhà phát triển. Không tìm được tài liệu chính thức nói ChatGPT hoặc Copilot có công cụ bản đồ tính theo giờ khởi hành."
+    },
+    {
+      "slug": "ghi-chu-sau-buoi-xem-nha-thanh-viec-can-lam",
+      "where": "explanation",
+      "quote": "AI không tra nguồn công khai nếu bạn không bật tìm kiếm",
+      "claim": "Trợ lý AI chỉ tra nguồn công khai khi người dùng tự bật tìm kiếm.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+          "trich": "ChatGPT may search the web automatically when your question would benefit from current information."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access",
+          "trich": "Khi bật web search, Copilot có thể gọi Bing nếu thông tin web giúp trả lời tốt hơn"
+        }
+      ],
+      "de_xuat": "Sửa thành: \"... không phải lỗi bảng, và giá của một căn nhà cụ thể không có trong nguồn công khai nào để AI tra, kể cả khi nó tự tìm kiếm web.\" Lập luận chính vẫn giữ: cam kết giảm giá không có trong ghi chú cũng không có trên mạng.",
+      "ghi_chu": "Theo trợ giúp chính thức của OpenAI, ChatGPT tự tìm kiếm web khi thấy cần, người dùng không phải bật. Tính năng này có ở mọi gói, kể cả gói Free. Copilot cũng có thể tự gọi Bing khi tính năng web search đang bật. Không tìm được trang chính thức nói Gemini app tự tìm kiếm, nên phần Gemini chưa xác minh. Mức Medium vì đây là lý do phụ: kết luận chính của câu hỏi (AI tự bịa cam kết giảm giá) vẫn đúng."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+ "slug": "phan-quyen-ai-duoc-xem-ai-duoc-sua",
+ "id": 2552,
+ "unit": "L137-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 3,
+  "T3": 3,
+  "T4": 3,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 75.0,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[3].text",
+   "quote": "Mỗi ô chỉ điền có hoặc không.",
+   "loai": "ky-thuat",
+   "vi_sao": "Quá đơn giản hoá không báo trước: quyền thật thường phụ thuộc phạm vi - đơn của chính mình, cột nào, đơn đang ở trạng thái nào. Chính bài cần những điều đó: aiLab ghi 'tạo và sửa đơn của chính mình', câu trả lời mẫu tìm ra lỗ hổng 'Sửa được đơn đã duyệt', whyItMatters nói về 'cột họ không nên thấy' - một bảng có/không không biểu diễn được cái nào.",
+   "nguon": null,
+   "de_xuat": "Thêm vào paragraph: ô nào cần điều kiện thì ghi điều kiện thay cho có/không (ví dụ 'sửa: chỉ đơn của mình, chỉ khi chưa duyệt').",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].responses[0].text",
+   "quote": "Duyệt được đơn do chính mình nhập",
+   "loai": "su-pham",
+   "vi_sao": "Câu trả lời 'tốt' của AI nêu một lỗ hổng dựa trên tiền đề không có trong bối cảnh người học đưa (theo bối cảnh, Trưởng nhóm chỉ duyệt, không nhập đơn). Trong một bài dạy 'AI soát, người quyết định', câu trả lời mẫu lại có một điểm suy diễn ngoài dữ kiện mà không được chỉ ra.",
+   "nguon": null,
+   "de_xuat": "Sửa dòng đó thành điều suy ra được từ bối cảnh (ví dụ 'Chưa nói ai được xoá đơn'), hoặc thêm một câu trong phản hồi: 'nếu Trưởng nhóm cũng nhập đơn thì...'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[0]",
+   "quote": "Chỉ Trưởng phòng, hoặc không nhóm nào mà chỉ đánh dấu huỷ",
+   "loai": "su-pham",
+   "vi_sao": "Ý 'đánh dấu huỷ thay vì xoá hẳn' (để còn dấu vết) là phần đáng giá nhất của đáp án nhưng thân bài không dạy; thân bài cũng gọi nhóm là 'Trưởng nhóm' còn câu này gọi 'Trưởng phòng'.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu về đánh dấu huỷ vào callout sections[5] hoặc flow bước 'Cho phép hoặc từ chối'; thống nhất tên nhóm.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "openingOptions[1]",
+   "quote": "Màu nút duyệt là xanh hay cam",
+   "loai": "quiz",
+   "vi_sao": "Ba nhiễu của câu mở đầu đều là chuyện thẩm mỹ (màu nút, số cột, phông chữ), loại ngay khi nhìn - câu hỏi thành câu một lựa chọn, không thử được hiểu biết nào (luật 3-4 AGENTS.md).",
+   "nguon": null,
+   "de_xuat": "Thay bằng các ưu tiên sai mà người làm thật hay chọn: 'Cách đăng nhập cho từng người', 'Cột nào cần khoá công thức', 'Ai được xuất bảng ra tệp'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].parts[0].options[0].text",
+   "quote": "Kiểm tra giúp tôi bảng quyền.",
+   "loai": "quiz",
+   "vi_sao": "Trong cả ba phần của aiLab, phương án tốt dài gấp 3-4 lần phương án kém (29 ký tự so với 117 ở phần bối cảnh), nên chọn theo độ dài là qua.",
+   "nguon": null,
+   "de_xuat": "Viết các phương án kém dài ngang, mang lỗi thật (ví dụ bối cảnh đủ dài nhưng thiếu nhóm Kế toán).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Một nhân viên mới xoá nhầm cả cột giá chiết khấu lúc dọn bảng.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng sự cố xoá nhầm cột giá chiết khấu được kể ba lần: lead, realWorldExample và scenario s1; realWorldExample không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Dùng realWorldExample cho vế còn lại của bài: người thấy cột không nên thấy (lộ số tiền), để phủ cả quyền xem.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].lines[1]",
+   "quote": "Ẩn nút không phải là khoá quyền.",
+   "loai": "bien-tap",
+   "vi_sao": "Ý này lặp ở callout, quiz[2], keyTakeaways[2], summary.commonMistake và closing; list sections[8] và closing là hai khối liệt kê đứng liền không có đoạn nối, closing chép lại keyTakeaways.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing để thêm góc nhìn (ví dụ: quyền giữ ở nơi kiểm, không ở nơi hiển thị), nối list với closing bằng một câu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[0]",
+   "quote": "Rồi, nếu nút ẩn được đặt ở cuối trang",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu vô nghĩa (vị trí nút không liên quan gì tới việc khoá quyền), không phải sai lầm người học thật sự mắc (luật 3 AGENTS.md).",
+   "nguon": null,
+   "de_xuat": "Thay bằng 'Rồi, vì công cụ bắt đăng nhập trước khi vào bảng' - nhầm xác thực với phân quyền.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Flow tách rõ nút bấm, bước biết bạn là ai và bước đối chiếu bảng quyền, nên giải thích được vì sao ẩn nút không phải là khoá - một cơ chế thật, không chỉ một lời khuyên.",
+ "giong_van": "Câu ngắn, ẩn dụ tủ hồ sơ và chìa khoá dùng nhất quán; heading chỉ có một và là nhãn, ý 'ẩn nút không phải khoá' lặp năm lần."
+}

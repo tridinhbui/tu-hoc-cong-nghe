@@ -1,0 +1,106 @@
+{
+  "slug": "mini-du-an-checklist-mua-cao-diem",
+  "id": 2118,
+  "unit": "L093-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Họp nhanh 5 phút mỗi sáng để nhắc việc trong ngày",
+      "loai": "quiz",
+      "vi_sao": "Gần trùng nguyên văn quiz[0].options[0] ('Họp nhanh 5 phút mỗi sáng để nhắc mọi người việc trong ngày'); còn lời giải nói về 'Ghi điều chưa ổn' - một phương án không có trong câu. Câu còn ba lựa chọn thực và lời giải không khớp phương án hiển thị.",
+      "nguon": null,
+      "de_xuat": "Thay options[1] bằng 'Ghi lại điều gì chưa ổn trong kỳ lễ để lần sau sửa' (việc sau mùa) cho khớp lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Bỏ qua vì khách thật sẽ không đòi giảm giá trong mùa cao điểm",
+      "loai": "quiz",
+      "vi_sao": "Gần trùng quiz[3].options[0] ('Bỏ qua vì khách thật sẽ không đòi giảm giá'); lời giải nói 'AI tự viết chính sách là bịa quyền' - phương án nhờ AI viết chính sách không có trong câu.",
+      "nguon": null,
+      "de_xuat": "Thay options[2] bằng 'Nhờ AI viết luôn chính sách giảm giá rồi thêm vào câu mẫu' cho khớp lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "AI viết lại mà không có ghi chép thì chỉ trả về một checklist chung chung.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bác một phương án không có trong câu, và không nói gì về phương án hiển thị 'Chỉ ghi khiếu nại vì việc khác ổn rồi'.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi options[3] thành phương án nhờ AI viết lại checklist, hoặc sửa lời giải để bác 'chỉ ghi khiếu nại' (bỏ sót việc thừa và việc trễ không ai phàn nàn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "AI sẽ giận vì không được dùng để nhắc việc thay cho bạn cả hai tuần",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý (AI không có cảm xúc) - đúng loại 'blank space' AGENTS.md luật 4 cấm; bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận thật, vd. 'Bạn sẽ làm chậm hơn vì phải dừng lại nghĩ xem việc tiếp theo là gì'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Trước mùa là việc chuẩn bị mà lúc đông sẽ không còn thời gian làm",
+      "loai": "su-pham",
+      "vi_sao": "Đoạn cơ chế duy nhất chỉ phân loại ba giai đoạn; vì sao checklist có tên và hạn giảm sót việc (trách nhiệm phân tán - 'ai cũng nghĩ người khác làm') chỉ nằm trong lời giải quiz[1], và giới hạn của checklist (việc phát sinh ngoài danh sách) không được nói.",
+      "nguon": null,
+      "de_xuat": "Thay list sections[9] bằng paragraph giải thích cơ chế người phụ trách + hạn và giới hạn của checklist.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Chọn tuần đông khách sắp tới và liệt kê mười việc ở ba giai đoạn.",
+      "loai": "bien-tap",
+      "vi_sao": "list đứng liền closing (hai khối liệt kê liền nhau) và chép lại application.message.",
+      "nguon": null,
+      "de_xuat": "Thay bằng paragraph hoặc callout sai lầm thường gặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Checklist tốt: ngắn, có tên và hạn, đã được thử trước khi khách tới.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea ('Checklist tốt có người phụ trách, hạn và được thử trước khi mùa cao điểm bắt đầu'); ý 'mười việc thật tốt hơn bốn mươi việc chung chung' lặp ở flow, comparison, practicePrompt, scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab dạy cách dựng buổi đóng vai có luật và giới hạn ('cần hỏi chủ'), nối thẳng với checklist có người phụ trách và hạn - một mini-dự án làm được ngay.",
+  "giong_van": "Rõ, tự nhiên, ví dụ danh sách đi chợ Tết gần gũi; quiz có dấu hiệu một lượt chỉnh độ dài sinh ra phương án trùng và lời giải lệch phương án."
+}

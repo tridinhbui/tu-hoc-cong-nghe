@@ -1,0 +1,17 @@
+[
+ {"slug":"do-tre-duoi-vi-sao-trung-binh-noi-doi","where":"sections[6].left.text","verdict":"xac-nhan","muc_do_dung":"High",
+  "ly_do":"Chieu sai lech cua trung binh cac p99 khong co dinh; 'luon dep hon' sai. Thong diep chinh (phan vi khong cong duoc, phai gop tho) van dung, va bai tap cua bai cho dung truong hop trung binh thap hon, nen la khang dinh tuyet doi sai lap 6 cho chu khong pha hong ca bai -> High thay vi Critical.",
+  "bang_chung":"Chay ham p99 cua bai: a=[10]*100, b=[1000] -> (p99(a)+p99(b))/2 = 505.0, p99(a+b) = 10. Trung binh cac p99 XAU hon so gop."},
+ {"slug":"do-tre-duoi-vi-sao-trung-binh-noi-doi","where":"quiz[3].explanation","verdict":"xac-nhan","muc_do_dung":"Medium",
+  "ly_do":"Cung khang dinh sai 'luon dep hon'; dap an duoc khoa (phuong an 1) van dung, chi loi giai them mot ve sai. Trung lap voi muc tren.",
+  "bang_chung":"Phan vi du tren: 505 ms (trung binh cac p99) > 10 ms (p99 gop)."},
+ {"slug":"do-tre-duoi-vi-sao-trung-binh-noi-doi","where":"openingOptions[0]","verdict":"xac-nhan","muc_do_dung":"Medium",
+  "ly_do":"Suy luan 'lech nang nen trung binh nam o cho it luot goi nao roi vao' chi dung voi phan bo hai dinh; voi phan bo lech phai mot dinh thi khong. Bai co mo ta 'nhom nhanh/nhom cham' nen y hai dinh la ngam, nhung callout va explanation phat bieu chung cho 'phan bo lech phai'. Don gian hoa qua muc chu khong sai hoan toan, cau mo dau khong cham diem -> Medium.",
+  "bang_chung":"Log-chuan mu=3,sigma=1: mean=33.1 ms, CDF(mean)=0.691; mat do tai mean/tai trung vi = 0.0106/0.0199 = 0.54."},
+ {"slug":"do-tre-duoi-vi-sao-trung-binh-noi-doi","where":"explanation","verdict":"xac-nhan","muc_do_dung":"Medium",
+  "ly_do":"Loi giai tu thua nhan phuong an thu hai 'neu dung co che'; cau hoi 'Vi sao ... de gay hieu nham nhat?' khong co dieu kien loai no, va bai do-luong-va-phan-vi day dung co che do (trung binh bi mot mau 1000 keo len). Nhieu cung dung o cau mo dau (hinh thanh, khong cham diem) -> Medium; goi phuong an theo vi tri la loi phu.",
+  "bang_chung":"lessons-data/do-luong-va-phan-vi.json: '145 la trung binh, bi mot mau 1000 keo len hon 2,5 lan trung vi 55'. Ban than explanation: 'Lua chon thu hai neu dung co che'."},
+ {"slug":"do-tre-duoi-vi-sao-trung-binh-noi-doi","where":"sections[11].lines[0]","verdict":"bac-bo","muc_do_dung":"Low",
+  "ly_do":"Khoi closing (sections[11]) la mot phan cua than bai, hien cho nguoi hoc truoc quiz, va chinh vi tri bi buoc nay DAY ky thuat gui toi hai ban sao kem co che (doi tai nguyen lay duoi ngan, cham do nguyen nhan cuc bo); lines[1] day lap luan giam thoi gian cho bien cham thanh loi. Day mong (mot doan) nhung khong vang mat; ky thuat dung theo Dean & Barroso 'The Tail at Scale' (hedged requests).",
+  "bang_chung":"sections[11].lines[0]: 'gui yeu cau toi hai ban sao ... doi tai nguyen lay duoi ngan, va hieu qua vi luot cham thuong do nguyen nhan cuc bo'; lines[1]: 'cat luot cham thanh luot that bai'."}
+]

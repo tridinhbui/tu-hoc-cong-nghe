@@ -1,0 +1,156 @@
+{
+  "slug": "duong-cong-chu-j-cua-du-an-ha-tang",
+  "id": 1732,
+  "unit": "L071-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].equation",
+      "quote": "Số đội đã chuyển × Giá trị mỗi đội − Chi phí dựng − Chi phí nuôi × Số quý",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức gọi là \"Giá trị tích luỹ\" nhưng vế giá trị lấy số đội hiện tại × giá trị một quý, không cộng dồn theo thời gian, trong khi vế chi phí nuôi lại nhân số quý. Áp vào số liệu của chính bài tập (quý 8: 8 đội, 12/đội, dựng 120, nuôi 10) công thức cho 8×12 − 120 − 10×8 = −104, còn bài tập và chart cộng dồn ra +184. Bảng variables cũng thiếu hai biến Chi phí nuôi và Số quý.",
+      "nguon": null,
+      "de_xuat": "Viết thành tổng theo quý: Σ (số đội quý t × giá trị mỗi đội mỗi quý − chi phí nuôi) − chi phí dựng; thêm hai biến còn thiếu vào variables.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Toàn bộ phần đã tiêu, cộng với việc các đội tự làm lại theo cách riêng",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi là \"chi phí thật của quyết định\" cắt. Phần đã tiêu là chi phí chìm: nó đã mất dù cắt hay không, nên không phải chi phí của quyết định — tính nó vào là đúng lỗi sunk cost. Thành phần thật sự của chi phí quyết định là giá trị tương lai bỏ lỡ cộng công làm lại trừ phần ngân sách còn lại tiết kiệm được; phương án nhiễu \"Cơ hội cải thiện hiệu suất mà công ty đã bỏ lỡ\" vì vậy gần đáp án kinh tế hơn đáp án được khoá. Chính lời giải lại so đúng cách (\"lớn hơn phần còn lại của dự án đã bị cắt\"), mâu thuẫn với phương án được khoá.",
+      "nguon": null,
+      "de_xuat": "Khoá vào \"Giá trị về sau bị bỏ lỡ, cộng công các đội tự làm lại, lớn hơn phần ngân sách còn lại\" và để \"toàn bộ phần đã tiêu\" làm nhiễu (lỗi chi phí chìm), có lời giải nói rõ vì sao.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Giảm quy mô đội trong giai đoạn đầu để chi phí tích luỹ chậm hơn theo thời gian",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi \"Cách nào giảm được độ sâu của đáy\" không giới hạn; theo chart của chính bài, kéo thanh chi phí dựng/chi phí nuôi xuống thì đáy nông đi, và lời giải tự nhận ba cách kia \"tác động lên vế thứ nhất\" (chi phí) — tức là cũng giảm được độ sâu. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Cách nào làm đáy nông đi mà không kéo dài thời gian tới hoà vốn?\" hoặc \"hiệu quả nhất\", và nói trong lời giải vì sao cắt người làm dời ngày có đội đầu tiên.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì vấn đề đã xử lý hết ở lần đầu",
+      "loai": "dap-an",
+      "vi_sao": "Scenario của chính bài (sections[8].nodes.pilot) giải thích: \"Đội thử đầu tiên chịu phần khó và giúp sửa nhiều chỗ, nên đội thứ hai dùng thường rẻ hơn rất nhiều\" — đúng lý do của hai nhiễu \"đội sau học được từ đội trước\" / \"vấn đề đã xử lý ở lần đầu\". Đáp án được khoá (chi phí nằm ở việc dựng) lại nói về chi phí nền tảng chứ không về công chuyển đổi của đội thứ hai. Bài tự mâu thuẫn ở đúng câu này.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một lý do: sửa node pilot để nói chi phí cố định đã trả, hoặc đổi câu hỏi thành \"Vì sao mỗi đội thêm vào làm hạ tầng đáng đầu tư hơn?\" và viết nhiễu không trùng với lời của scenario.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì phần lớn công đã nằm ở việc dựng, không ở mỗi lần thêm người dùng",
+      "loai": "quiz",
+      "vi_sao": "Mẹo độ dài: đáp án 68 ký tự, ba nhiễu 32/32/37; ở openingOptions đáp án 66 ký tự, ba nhiễu 41/34/34. Chọn phương án dài gấp đôi là đúng.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu bằng chính sai lầm của nó (vd. \"Vì đội sau đọc lại được tài liệu và ghi chú lỗi mà đội đầu đã viết\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[2]",
+      "quote": "Từ đội thứ hai trở đi, mỗi đội thêm vào gần như không tốn thêm gì",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: mô tả biến \"Giá trị mỗi đội\" ngay trong bài nói phải trừ \"công mà chính đội đó bỏ ra để chuyển sang\", và bài kế tiếp (ba-nguon-luc-cua-mot-du-an-dai) dạy chi phí chuyển đổi rơi vào đội dùng. Chi phí nuôi thường cũng tăng theo số đội dùng.",
+      "nguon": null,
+      "de_xuat": "Viết \"mỗi đội thêm vào tốn ít hơn hẳn đội đầu - phần chính là công chuyển đổi của chính đội đó\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai vế lệch nhịp",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; list sections[2] và comparison sections[3] là hai khối liệt kê liền nhau không có paragraph nối (luật hình dạng 1). Đọc heading không ra dàn ý lập luận; exercise, chart, scenario không heading.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giữa list và comparison, và các heading mệnh đề trước formula (\"Cắt ở giữa là trả phần đắt mà bỏ phần rẻ\") và chart.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].right.text",
+      "quote": "Đang ở đáy đúng như dự báo từ đề xuất",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ dạy cách bảo vệ dự án ở đáy chữ J, không nói giới hạn: một dự án thất bại thật cũng trông y như vậy ở tháng thứ bảy. Thiếu tiêu chí phân biệt (vd. đáy sâu hơn dự báo, mốc đội đầu tiên trượt liên tục) khiến bài dễ bị đọc thành lý lẽ biện hộ cho mọi dự án lỗ.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout \"Khi đáy không phải đáy\" nêu dấu hiệu nên cắt thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].series[0].expr",
+      "quote": "-dung - nuoi*x + gt*moi*max(0, x-dau)*(max(0, x-dau)+1)/2",
+      "loai": "ky-thuat",
+      "vi_sao": "Với x = dau vế giá trị bằng 0, đội đầu tiên chỉ mang giá trị từ quý dau+1, trong khi nhãn tham số là \"Quý có đội đầu tiên\". Lệch một quý; chạy thử hai đầu mọi thanh trượt không ra NaN (min −1150, max 7760).",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành \"Quý đội đầu tiên bắt đầu dùng (giá trị từ quý sau)\" hoặc dùng max(0, x-dau+1).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba chỉ số kia đo phần đã làm",
+      "loai": "bien-tap",
+      "vi_sao": "\"Mức tiêu ngân sách so với dự trù\" không đo phần đã làm, và là chỉ số vẫn nên theo dõi; lời giải gộp nó sai nhóm.",
+      "nguon": null,
+      "de_xuat": "Bác riêng phương án ngân sách: nó tăng theo thời gian bất kể có tới gần người dùng hay không.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In \"Điểm thấp nhất: quý 1 (0)\", \"Hoà vốn: quý 1\" — trượt như thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng \"Điểm thấp nhất: quý 2 (-140)\" / \"Hoà vốn: quý 6\"; tính tay lũy kế -70,-140,-138,-112,-62,12."
+    },
+    {
+      "where": "sections[7] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Đánh giá bằng python ở mọi tổ hợp min/max tham số tại x=0 và x=12: hữu hạn; mặc định đáy -380 ở quý 4, hoà vốn giữa quý 9 và 10."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "chúng không giải thích được vì sao thời điểm bị cắt lại tập trung ở giữa chứ không rải đều — khẳng định thực nghiệm về phân bố thời điểm cắt dự án cần nguồn"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ba-nguon-luc-cua-mot-du-an-dai",
+      "noi_dung": "Bài này nói \"Từ đội thứ hai trở đi, mỗi đội thêm vào gần như không tốn thêm gì\", bài kia dạy chi phí chuyển đổi rơi vào từng đội dùng và là lý do họ không chịu chuyển."
+    }
+  ],
+  "diem_manh": "Bài tập và chart tham số hoá cho người học tự thấy đáy và điểm hoà vốn dịch chuyển, gắn trực tiếp với lập luận vì sao cắt ở giữa đắt.",
+  "giong_van": "Văn gọn, có hình ảnh (tháng thứ bảy) và giọng tự nhiên, nhưng bài chỉ có một heading nên đọc như một chuỗi khối hơn là một mạch lập luận."
+}

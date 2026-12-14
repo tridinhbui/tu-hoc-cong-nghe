@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "chu-quan-doi-mat-phi-giao-hang-tang",
+    "where": "quiz[0].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Công thức in ra là '− 25%' chứ không phải '− 25', nên chú thích 'trừ thẳng 25 đồng' không mô tả phép tính được viết. '− 25%' không ghi cơ sở; đọc theo nghĩa thông dụng (giảm 25% giá bán) thì nó tương đương đáp án đúng. Lời giải cũng nói 'trừ 25 đơn vị thay vì 25%', xác nhận ý định là con số trần 25, trái với chữ in. Lỗi có thật; hạ xuống Medium vì chú thích trong ngoặc tự gắn nhãn sai nên người học khó chọn nhầm, nhưng phương án vẫn mơ hồ và bảo vệ được.",
+    "bang_chung": "Giá bán − 25%·Giá bán − giá vốn − bao bì = Giá bán × (1 − 0,25) − giá vốn − bao bì (đúng bằng options[1]). Lời giải: 'Trừ 25 đơn vị thay vì 25% thì sai đơn vị' - chữ in lại là '25%'."
+  },
+  {
+    "slug": "chu-quan-doi-mat-phi-giao-hang-tang",
+    "where": "quiz[1].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nhãn 'nhầm phí là giá vốn' không sinh ra 12.000 bằng bất kỳ cách đọc hợp lý nào; 12.000 chỉ ra được bằng 60.000 × 0,25 − 3.000 như lời giải mô tả (lấy phần phí rồi trừ bao bì, bỏ giá vốn). Phương án và lời giải gọi tên hai sai lầm khác nhau, vi phạm luật 3. Đáp án được khoá (18.000) vẫn đúng nên không ai bị chấm sai; mức High là thổi phồng.",
+    "bang_chung": "Thay giá vốn bằng phí: 60.000 − 15.000 − 3.000 = 42.000. Trừ phí như giá vốn thêm lần nữa: 45.000 − 24.000 − 3.000 − 15.000 = 3.000. Cách của lời giải: 60.000 × 0,25 = 15.000; 15.000 − 3.000 = 12.000. Đáp án: 60.000 × 0,75 − 24.000 − 3.000 = 18.000."
+  },
+  {
+    "slug": "mini-du-an-lich-dang-bai-hai-tuan-cho-quan",
+    "where": "sections[8].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phản hồi 'tốt' (requires đủ facts, format, rules) có 'Sáng thứ Bảy quán mở từ 7 giờ' và 'ly cà phê chiều'. Cả hai đều không có trong dữ kiện đã đưa (đông sáng T7/CN, vắng T3/T4, bún chả 55.000 đồng từ thứ Sáu, chưa có ưu đãi), và đây là quán bún. Quy tắc đã chọn cấm 'con số hay lời khen tôi chưa đưa', nên con số 7 giờ là bịa đúng loại bài dạy phải chặn. Riêng 'quán yên tĩnh' suy được từ 'vắng' nên chấp nhận được. Trong thân bài, phần 5 chỉ gợi ý dạng bài ('giờ mở cửa', 'chỗ ngồi thoải mái'), không cho giờ cụ thể. Lỗi có thật; Medium vì aiLab mang tính hình thành, không chấm điểm, nhưng nó làm mẫu sai đúng kỹ năng trọng tâm.",
+    "bang_chung": "grep '7 giờ' và 'cà phê' trong lessons-data/mini-du-an-lich-dang-bai-hai-tuan-cho-quan.json: '7 giờ' chỉ có trong responses[0]; 'cà phê' chỉ có ở realWorldExample (một quán khác) và responses[0]. Quy tắc good: 'Không thêm ưu đãi, con số hay lời khen tôi chưa đưa'."
+  }
+]

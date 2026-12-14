@@ -1,0 +1,111 @@
+{
+  "slug": "bang-thong-va-so-nguoi-dung-chung-mot-duong-mang",
+  "id": 2726,
+  "unit": "L154-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Bạn chỉ cần nhớ hình ảnh ống nước: ống có sức chứa cố định và mọi người chia nhau.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế duy nhất của bài là 'chia đều một ống chung'; bài không giải thích vì sao phần chia không đều (người tải nặng chiếm nhiều hơn người chỉ đọc web), không nói tới nút thắt (đường vào Internet hay Wi-Fi), tải lên với tải xuống, hay vì sao họp video cần ưu tiên. Mức cơ chế chỉ được nêu, chưa giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau chart giải thích vì sao phần chia không đều, khái niệm nút thắt (chỗ hẹp nhất quyết định tốc độ) và vì sao họp video nhạy với nghẽn hơn tải tệp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Người ta gọi sức chứa của đường mạng là băng thông",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài gộp đường Internet vào văn phòng và Wi-Fi thành một 'ống' (diagram còn ghi 'Bộ phát Wi-Fi chia mạng cho từng người'); thực tế nghẽn có thể ở Wi-Fi (sóng yếu, nhiều thiết bị) chứ không ở đường vào, và cách chữa khác nhau. quiz[4] còn kết luận 'Hướng của bộ phát không tạo thêm sức chứa cho đường vào' mà không nói Wi-Fi tự nó cũng có thể là chỗ nghẽn.",
+      "nguon": null,
+      "de_xuat": "Nêu một câu giới hạn: mô hình ống chung là đường vào; nếu chậm cả lúc vắng người thì nghi Wi-Fi/sóng và nhờ IT xem.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hãy nghĩ tới một ống nước cấp cho cả tòa nhà.",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác ống nước nằm trong khối feynman, khối bị gập vào 'Học sâu hơn' ở cuối trang; paragraph ở thân bài lại viết 'Bạn chỉ cần nhớ hình ảnh ống nước' như thể người học đã đọc nó. Bài chỉ có một heading nên thân bài không thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu trực giác ống nước vào paragraph đầu sau heading; thêm heading thứ hai trước comparison (vd. 'Giờ vắng và giờ cao điểm: cùng ống, khác số người').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì màn hình sáng hơn về đêm nên trang web tải nhanh hơn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu vô lý, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3–4); cùng kiểu ở quiz[1].options[0] 'máy tính chạy nhanh hơn khi nhiệt độ', quiz[3].options[3] 'Máy tính của bạn tự động chậm lại khi tới giờ tan sở', quiz[4].options[1] 'Đổi tên mạng Wi-Fi'. Câu bốn phương án thực chất còn hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'vì buổi tối nhà mạng ít khách hơn' (một phần đúng cần bàn), 'vì máy đã khởi động lại sau giờ làm', 'vì Wi-Fi bắt sóng tốt hơn khi phòng vắng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Đường Internet 100 đơn vị tốc độ được chia đều cho 20 người đang tải cùng lúc. Mỗi người được bao nhiêu?",
+      "loai": "quiz",
+      "vi_sao": "Câu tính chỉ thử phép chia; ba nhiễu là nhân/cộng/trừ, không phải sai lầm về mạng (vd. quên rằng người không tải không chiếm phần, hay nhầm đơn vị Mbps/MB/s). Đã tính lại: 100÷20=5, 100×20=2000, 100+20=120, 100−20=80 đều khớp.",
+      "nguon": null,
+      "de_xuat": "Hỏi biến thể có nghĩa: 20 người trong phòng nhưng chỉ 4 người đang tải nặng thì mỗi người tải nặng được khoảng bao nhiêu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.bad_more.text",
+      "quote": "bạn còn phải nhớ thiết bị nào đang tiếng",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm 'đang tiếng' thiếu động từ, đọc không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'thiết bị nào đang phát tiếng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Một ống chung thì phần mỗi người là tổng chia cho số người tải cùng lúc.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'tổng chia số người' lặp ở summary.formula, keyTakeaways[1], closing và quiz[0]; closing không thêm góc nhìn mới. Câu nối bài sau chỉ là 'Bài sau: ...'.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing theo hướng hệ quả: phần của bạn không do máy bạn quyết mà do việc người khác đang làm, nên cách chữa là phối hợp lịch.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại total/x với total 50–500, x 1–40: không chia cho 0, không NaN; với mặc định 200 và need 6, phần mỗi người tụt dưới mức họp video từ khoảng 34 người."
+    },
+    {
+      "where": "quiz[0].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Python: 100/20=5, 100*20=2000, 100+20=120, 100-20=80 khớp chú thích từng phương án."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Biểu đồ thanh trượt cho thấy đúng cơ chế bài dạy (phần mỗi người cắt ngang mức cần cho họp video) và tình huống chiều thứ sáu gắn với việc người học thật sự gặp.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, gần gũi; nhưng ý 'ống chung chia nhau' lặp ở hầu hết các trường và thân bài chỉ có một heading nên đọc như ghi chú hơn là lập luận."
+}

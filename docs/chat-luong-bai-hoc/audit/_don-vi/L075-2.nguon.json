@@ -1,0 +1,152 @@
+{
+  "unit": "L075-2",
+  "ghi_chu_chung": "Ba bài thuộc chủ đề công cụ văn phòng/dữ liệu, không chứa luật, thuế, phí, lãi suất hay giá thật. Mọi con số tiền (chart, scenario) đều được gắn nhãn 'số minh hoạ'. Hạn mức tìm kiếm web của lượt chạy đã hết ngay từ truy vấn đầu, nên chỉ xác minh bằng cách mở trực tiếp các trang tài liệu chính thức đã biết địa chỉ (WebFetch).",
+  "claims": [
+    {
+      "slug": "bang-tinh-la-co-so-du-lieu-dau-tien",
+      "where": "explanation (câu mở đầu)",
+      "quote": "Hàm SUM bỏ qua chữ và cộng phần còn lại, không cảnh báo gì",
+      "claim": "Hàm SUM bỏ qua giá trị chữ trong vùng tham chiếu và không báo lỗi.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [{"url": "https://support.microsoft.com/en-us/office/sum-function-043e1c7d-7726-4e80-8f32-07b23e057f89", "trich": "SUM will ignore text values and give you the sum of just the numeric values."}],
+      "de_xuat": "",
+      "ghi_chu": "Tổng 1.500.000 (đúng là 4,3 triệu) giả định bảng đặt vùng Việt Nam, nơi '1.500.000' được đọc là số; ở vùng en-US chính ô đó cũng thành chữ và tổng ra 0. Không sai, nhưng phụ thuộc vùng."
+    },
+    {
+      "slug": "bang-tinh-la-co-so-du-lieu-dau-tien",
+      "where": "quiz[2].explanation",
+      "quote": "03/04 có thể được hiểu là 3 tháng 4 hoặc 4 tháng 3 tuỳ cài đặt vùng của máy",
+      "claim": "Cách đọc ngày dd/mm hay mm/dd phụ thuộc cài đặt vùng (locale) của bảng tính.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Hành vi chuẩn của Excel và Google Sheets (vùng của tệp quyết định thứ tự ngày tháng). Chưa mở trang nguồn riêng vì hết hạn mức tìm kiếm; kiến thức phổ biến, không thay đổi theo thời gian."
+    },
+    {
+      "slug": "bang-tinh-la-co-so-du-lieu-dau-tien",
+      "where": "sections[6] (paragraph) và sections[9] flow bước 1",
+      "quote": "kiểm tra dữ liệu (data validation) để cột Trạng thái chỉ nhận vài giá trị có sẵn",
+      "claim": "Data validation giới hạn ô vào một danh sách giá trị và chặn giá trị khác.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [{"url": "https://support.google.com/docs/answer/186103", "trich": "If you enter data in a cell that doesn't match an item on the list, it is rejected."}],
+      "de_xuat": "",
+      "ghi_chu": "Google Sheets còn có tuỳ chọn 'Show a warning' (cho nhập nhưng cảnh báo). Câu 'bị chặn ngay ở ô' ở flow chỉ đúng khi chọn chế độ từ chối - có thể thêm nửa câu nhắc chọn 'Reject input'."
+    },
+    {
+      "slug": "bang-tinh-la-co-so-du-lieu-dau-tien",
+      "where": "sections[6] (paragraph)",
+      "quote": "định dạng bảng (Table trong Excel) để công thức tự kéo theo dòng mới",
+      "claim": "Excel Table tự điền công thức (calculated column) cho dòng mới.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [{"url": "https://support.microsoft.com/en-us/office/use-calculated-columns-in-an-excel-table-873fbac6-7110-4300-8f6f-aafa2ea11ce8", "trich": "the formula is automatically filled into all cells of the column."}],
+      "de_xuat": "",
+      "ghi_chu": "Trang đã mở chỉ nói công thức điền cả cột; việc tự mở rộng cho dòng mới là hành vi đã biết của Excel Table nhưng trang này không nêu nguyên văn."
+    },
+    {
+      "slug": "bang-tinh-la-co-so-du-lieu-dau-tien",
+      "where": "sections[6] (paragraph)",
+      "quote": "Power Query trong Excel để làm sạch dữ liệu nhập từ nơi khác theo cùng một cách mỗi lần",
+      "claim": "Power Query nhập dữ liệu ngoài, ghi lại các bước biến đổi và chạy lại khi làm mới.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [{"url": "https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a", "trich": "Periodically, you can refresh the data to make it up to date."}],
+      "de_xuat": "",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "bang-tinh-la-co-so-du-lieu-dau-tien",
+      "where": "sections[8] exercise (solution/expectedOutput)",
+      "quote": "Tổng: 5500000",
+      "claim": "1.500.000 + 2.000.000 + 800.000 + 1.200.000 = 5.500.000.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Đã tính tay; khớp với explanation mở đầu (1,5 + 2 + 0,8 ≈ 4,3 triệu cho bộ ô khác)."
+    },
+    {
+      "slug": "mua-cau-hinh-hay-tu-dung-cong-cu",
+      "where": "quiz[2].explanation",
+      "quote": "Bảng tính chứa được nhiều hơn một nghìn dòng rất xa.",
+      "claim": "Giới hạn kích thước bảng tính lớn hơn nhiều so với 1.000 dòng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3", "trich": "1,048,576 rows by 16,384 columns."},
+        {"url": "https://support.google.com/drive/answer/37603", "trich": "Up to 20 million cells or 100MB for spreadsheets"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Bài không nêu con số cụ thể nên không có nguy cơ hết hạn. Nếu sau này thêm số, Google Sheets hiện là 20 triệu ô (không còn 10 triệu)."
+    },
+    {
+      "slug": "mua-cau-hinh-hay-tu-dung-cong-cu",
+      "where": "sections[2] conceptTable (Tự dựng)",
+      "quote": "Ghép bảng tính, Apps Script, n8n hay công cụ no-code thành một quy trình riêng.",
+      "claim": "n8n là công cụ tự động hoá quy trình dùng để ghép công cụ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [{"url": "https://docs.n8n.io/", "trich": "a fair-code licensed workflow automation tool"}],
+      "de_xuat": "",
+      "ghi_chu": "n8n là fair-code, có thể tự host; xếp vào 'tự dựng' là hợp lý."
+    },
+    {
+      "slug": "mua-cau-hinh-hay-tu-dung-cong-cu",
+      "where": "quiz[0].explanation",
+      "quote": "Phần mềm thuê bao không cần bạn mua máy chủ; và giá gia hạn có thể tăng chứ không chắc giảm.",
+      "claim": "SaaS chạy trên hạ tầng nhà cung cấp; giá gia hạn không chắc giảm.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Nhận định chung về mô hình SaaS, không gắn với sản phẩm hay bảng giá cụ thể."
+    },
+    {
+      "slug": "mua-cau-hinh-hay-tu-dung-cong-cu",
+      "where": "realWorldExample.description",
+      "quote": "một năm sau Google đổi một quyền truy cập và đoạn mã ngừng gửi email duyệt",
+      "claim": "Thay đổi quyền/phạm vi truy cập của Google có thể làm Apps Script ngừng chạy.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Đây là tình huống minh hoạ, không nêu thay đổi cụ thể nào. Chuyện này có thật về bản chất (thay đổi chính sách OAuth hay cài đặt admin làm script hỏng), nhưng chưa tra được nguồn vì hết hạn mức tìm kiếm. Không ảnh hưởng tới việc người học làm theo."
+    },
+    {
+      "slug": "mua-cau-hinh-hay-tu-dung-cong-cu",
+      "where": "sections[10] chart (caption, params)",
+      "quote": "Số minh hoạ để thấy hình dạng, không phải bảng giá thật",
+      "claim": "Các con số phí thuê bao và chi phí dựng là minh hoạ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Đã gắn nhãn minh hoạ đúng theo quy tắc của biểu đồ; không có giá sản phẩm thật nào cần tra."
+    },
+    {
+      "slug": "du-an-ban-do-cong-cu-va-luong-du-lieu",
+      "where": "closing.lines[1] và application.secondary",
+      "quote": "Ba mũi tên khoanh đỏ là việc của Chặng 27 - tự động hoá không cần code.",
+      "claim": "Chặng 27 của lộ trình là chặng về tự động hoá.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Đối chiếu trong repo: lib/track-stages.ts đặt tên Chặng 27 là 'Tự động hoá công việc đơn giản hơn bạn nghĩ'. Chữ 'không cần code' không có trong tên chặng nhưng khớp với nội dung."
+    },
+    {
+      "slug": "du-an-ban-do-cong-cu-va-luong-du-lieu",
+      "where": "sections[11] exercise (expectedOutput) và sections[12] flow bước 5",
+      "quote": "Tổng giờ chép tay mỗi tuần: 8",
+      "claim": "5 + 2 + 1 = 8 giờ/tuần cho ba mũi tên chép tay.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Khớp với Bảng 2 (5, 2, 1, 0). Các số khác (7 công cụ, 11 mũi tên, 5 giờ/tuần, 6 giờ) là ví dụ minh hoạ, không cần tra."
+    }
+  ]
+}

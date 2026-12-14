@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tra-loi-khach-hoi-phap-ly-khi-ban-khong-phai-luat-su",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về sự kiện: bản tác giả đặt đáp án ở vị trí 0 nên 'Câu đầu' là tham chiếu theo vị trí, và sau khi xáo vị trí thì options[0] là phương án sai 'Nhà nào cũng có chút vấn đề pháp lý'. Tuy vậy mức High là thổi phồng. Phần còn lại của lời giải gọi tên cả ba phương án nhiễu theo nội dung (trong đó có 'Nhà nào cũng có vấn đề' là câu gây hiểu nhầm), và câu đầu tả đúng nội dung phương án đúng (thừa nhận chưa biết + hứa hỏi nơi có thẩm quyền). Vì thế người học vẫn suy ra được đáp án. Cũng có thể đọc 'Câu đầu' là 'câu mở đầu' (câu hỏi dùng chữ 'Câu mở đầu nào'), nhưng mã nguồn cho thấy tác giả muốn nói vị trí. Đây là lỗi diễn đạt gây khó hiểu, sửa bằng cách gọi đáp án theo nội dung.",
+    "bang_chung": "lib/ai-work-lessons/s36-d.ts dòng 1055-1061: options[0]='Chỗ này anh chưa biết chắc...', correct: 0. lib/lessons-data/<slug>.json: options[0]='Nhà nào cũng có chút vấn đề pháp lý, không có gì phải lo', correct: 2; lời giải vẫn bắt đầu 'Câu đầu vừa thừa nhận điều chưa biết...'."
+  },
+  {
+    "slug": "tra-loi-khach-hoi-phap-ly-khi-ban-khong-phai-luat-su",
+    "where": "sections[3].text",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Tiền đề pháp lý của lời buộc có lẽ đúng: theo hiểu biết của tôi, Luật Kinh doanh bất động sản bắt môi giới cung cấp hồ sơ và thông tin về bất động sản mình môi giới, và chịu trách nhiệm về thông tin đó. Nhưng tôi không kiểm được nguồn chính thống vì lượt tìm web đã hết và thuvienphapluat trả 403. Kết luận của lời buộc thì không đứng được. (1) Câu bị trích nằm trong một ví dụ gắn với tình huống của bài ('ví dụ nhà ở khu nào...'); nó không khẳng định pháp lý luôn nằm ngoài hiểu biết của môi giới. Ngay bước đầu của flow (sections[4]) có ghi 'Có hồ sơ và có chuyên môn thì trả lời điều thuộc phạm vi'. (2) Bài không dạy bỏ qua hồ sơ. Nó dạy không khẳng định điều chưa kiểm, tức là đúng hướng với nghĩa vụ chịu trách nhiệm về thông tin mình đưa ra. Nhánh sai bad1 còn cho thấy hậu quả trách nhiệm khi nói bừa. (3) Câu hỏi 'có tranh chấp không' không trả lời được chỉ bằng việc đọc sổ, vì tranh chấp hay khiếu nại đang xử lý phải tra ở cơ quan đăng ký hoặc chính quyền. Vậy nên chuyển cho nơi có thẩm quyền là cách làm đúng, kể cả khi môi giới đã xem giấy tờ. Việc bài không nhắc môi giới nên xem giấy tờ trước khi dẫn khách là một chỗ còn thiếu có thể bổ sung, không phải một khẳng định sai. Mức High quá nặng.",
+    "bang_chung": "sections[4].steps[0].detail: 'Có hồ sơ và có chuyên môn thì trả lời điều thuộc phạm vi.'; sections[5].nodes.bad1: 'khách yêu cầu bạn chịu trách nhiệm vì lời nói hôm đó'. Không lấy được nguồn luật trực tuyến (WebSearch hết lượt, WebFetch thuvienphapluat.vn trả HTTP 403)."
+  }
+]

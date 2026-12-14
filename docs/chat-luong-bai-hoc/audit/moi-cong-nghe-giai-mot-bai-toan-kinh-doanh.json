@@ -1,0 +1,113 @@
+{
+  "slug": "moi-cong-nghe-giai-mot-bai-toan-kinh-doanh",
+  "id": 1800,
+  "unit": "L075-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].question",
+      "quote": "Trong ví dụ \"công ty như một văn phòng\", API tương ứng với gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi gọi tên đúng ví dụ chỉ có trong khối feynman (sections[1]), mà khối này nằm trong mục gập \"Học sâu hơn\" - phần lớn người học không mở; thân bài hiển thị không có ví dụ \"văn phòng\" nào, chỉ keyTakeaways[1] nêu ánh xạ một dòng.",
+      "nguon": null,
+      "de_xuat": "Hỏi theo tình huống thay vì theo tên ví dụ (vd. \"việc nào là vai của API\"), hoặc đưa ánh xạ bưu tá/tủ hồ sơ vào một paragraph thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bài toán nào, công nghệ nào",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, là nhãn chứ không phải mệnh đề; sau nó là conceptTable → paragraph → comparison → callout → list → scenario mà không có heading nào dẫn mạch, nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Tách thành 2-3 heading mệnh đề, vd. \"Mỗi công nghệ trả lời một câu hỏi\" → \"Bắt đầu từ việc tốn giờ, không từ công cụ\" → \"Thêm công cụ cũng là thêm rủi ro\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Bài 2: SaaS và đám mây - dữ liệu của bạn thật sự nằm ở đâu.",
+      "loai": "su-pham",
+      "vi_sao": "Khối list trong thân bài chỉ là mục lục các bài sau của chặng; nó chiếm chỗ một khối dạy và nối bài bằng câu \"bài sau nói về\" chứ không bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Thay bằng paragraph nối nội dung: mỗi loại bài toán vừa gọi tên sẽ được mở ở bài nào và vì sao theo thứ tự đó; hoặc bỏ, vì closing đã có chỗ cho việc này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.more_tools.text",
+      "quote": "Thêm một nơi chứa dữ liệu, thêm một tài khoản phải quản lý, thêm một chỗ có thể hỏng mà không ai để ý.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như chép nguyên callout sections[6] (\"thêm một nơi chứa dữ liệu công ty, thêm một tài khoản phải quản lý, và thêm một chỗ có thể hỏng mà không ai để ý\").",
+      "nguon": null,
+      "de_xuat": "Viết nhánh kịch bản bằng hệ quả cụ thể trong tình huống (vd. ai quên tắt tài khoản, dữ liệu lệch giữa ba nơi) thay vì lặp lại câu callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "\"Mỗi sáng mất 1 giờ chép đơn từ CRM sang Sheets.\"",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ví dụ chép đơn CRM → Sheets xuất hiện ở comparison, realWorldExample, scenario s0 và gần giống ở câu mở đầu; ví dụ thứ hai (200 email) chỉ có ở practicePrompt và một câu paragraph, nên bài thiếu ví dụ đa dạng cho các loại bài toán còn lại (dữ liệu, SaaS).",
+      "nguon": null,
+      "de_xuat": "Giữ CRM → Sheets ở một chỗ; đổi một vị trí sang ví dụ bài toán dữ liệu (tìm không ra hợp đồng mẫu) vốn đang chỉ có trong quiz[2].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Việc cần chính xác tuyệt đối và lặp lại y hệt thì đừng giao cho AI, vì nó có thể trả lời khác nhau mỗi lần.",
+      "loai": "su-pham",
+      "vi_sao": "Lý do cốt lõi phân biệt AI với tự động hoá theo luật (đầu ra không tất định) chỉ nằm trong lời giải quiz và một nhánh kịch bản; thân bài chỉ nêu \"việc có luật rõ: tự động hoá\" mà không giải thích vì sao, nên cơ chế chỉ được nêu chứ không được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[4] một câu vì sao: AI có thể cho kết quả khác nhau với cùng đầu vào, còn quy trình theo luật thì không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "SaaS chỉ dùng được trên điện thoại, không dùng được trên máy tính",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); bị loại ngay, làm câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật, vd. \"Bạn mua bản quyền một lần rồi tự cài lên máy chủ của công ty\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Tình huống: phòng bán hàng 8 người",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample đặt việc chép CRM → Sheets ở phòng bán hàng, còn scenario s0 đặt đúng việc đó ở \"phòng kế toán\" - cùng một ví dụ nhưng đổi chủ thể, gây lẫn.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một phòng, hoặc làm hai ví dụ khác nhau hẳn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Công cụ: n8n, Zapier, Make, Power Automate. / Công cụ: ChatGPT, Claude, Gemini, Copilot. — các tên sản phẩm còn đúng và còn là ví dụ tiêu biểu ở 2026-11?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung \"việc tốn giờ → loại bài toán → loại công nghệ\" rõ, và kịch bản nhiều bước dẫn người học tới cả việc giao người chịu trách nhiệm và cảnh báo lỗi.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ thuật ngữ SaaS/API/CRM; nhưng bài chỉ có một heading nhãn nên đọc như bảng tra hơn là lập luận, và vài câu lặp giữa callout với kịch bản."
+}

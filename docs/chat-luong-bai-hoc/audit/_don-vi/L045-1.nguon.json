@@ -1,0 +1,46 @@
+{
+  "unit": "L045-1",
+  "claims": [
+    {
+      "slug": "chat-luong-ma-do-bang-gi",
+      "where": "sections[8].text (cũng lặp ở keyTakeaways[2])",
+      "quote": "Chỉ dấu hữu ích nhất là GIAO của hai thứ: tần suất thay đổi và độ phức tạp.",
+      "claim": "Giao giữa tần suất thay đổi và độ phức tạp là chỉ dấu hữu ích NHẤT về chất lượng mã.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://pragprog.com/titles/atcrime2/your-code-as-a-crime-scene-second-edition/", "trich": "Intersect Complexity and Effort (tên mục trong chương về hotspot)"},
+        {"url": "https://codescene.io/docs/guides/technical/hotspots.html", "trich": "The Hotspot tab is our recommended starting point."},
+        {"url": "https://www.microsoft.com/en-us/research/publication/use-of-relative-code-churn-measures-to-predict-system-defect-density/", "trich": "relative code churn measures ... highly predictive of defect density"}
+      ],
+      "de_xuat": "Giữ ý chính (hotspot = giao của tần suất thay đổi và độ phức tạp, theo Adam Tornhill) nhưng hạ phép so sánh nhất: 'Một chỉ dấu rất hữu ích, và là điểm bắt đầu được khuyến nghị, là GIAO của...'. Sửa đồng bộ keyTakeaways[2].",
+      "ghi_chu": "Bản thân khái niệm có nguồn rõ (sách Tornhill, tài liệu CodeScene; nghiên cứu Microsoft về churn tương đối dự báo mật độ lỗi). Không nguồn nào đã mở nói đây là chỉ dấu 'hữu ích nhất' - CodeScene chỉ gọi là 'điểm bắt đầu được khuyến nghị'. Hạn mức WebSearch của lượt đã hết ngay từ đầu; chỉ xác minh bằng WebFetch tới các trang gốc."
+    },
+    {
+      "slug": "doi-chuan-hieu-nang-do-cho-dung",
+      "where": "sections[0].text (cũng là subtitle)",
+      "quote": "phần lớn con số hiệu năng người ta trích dẫn được đo trong điều kiện không tồn tại.",
+      "claim": "Phần lớn con số hiệu năng được trích dẫn được đo trong điều kiện không có thật ở môi trường chạy thực.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.brendangregg.com/activebenchmarking.html", "trich": "wrong or misleading almost every time"}
+      ],
+      "de_xuat": "Nói rõ là nhận định, không phải số đo: 'Theo kinh nghiệm của nhiều kỹ sư hiệu năng (ví dụ Brendan Gregg), rất nhiều con số được trích dẫn đo trong điều kiện khác xa môi trường thật.' Sửa đồng bộ subtitle.",
+      "ghi_chu": "Brendan Gregg ủng hộ về định tính: benchmark không kèm bằng chứng kỹ thuật thường sai hoặc gây hiểu lầm. Nhưng đó là kinh nghiệm cá nhân, không phải tỷ lệ đo được, nên 'phần lớn' chưa có nguồn định lượng. Hạn mức WebSearch đã hết; xác minh bằng WebFetch."
+    },
+    {
+      "slug": "no-ky-thuat-quyet-dinh-tra-cai-nao",
+      "where": "sections[8].text (lặp ý ở quiz[3].explanation)",
+      "quote": "Viết lại toàn bộ có tỷ lệ thất bại rất cao, và nó khoá đội lại trong nhiều tháng không ra được tính năng nào",
+      "claim": "Viết lại toàn bộ hệ thống có tỷ lệ thất bại (thực nghiệm) rất cao.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/", "trich": "the single worst strategic mistake that any software company can make"}
+      ],
+      "de_xuat": "Bỏ chữ 'tỷ lệ' (gợi ý có số liệu thống kê): 'Viết lại toàn bộ là canh bạc rủi ro cao - Joel Spolsky gọi đó là sai lầm chiến lược tệ nhất, với ví dụ Netscape - và nó khoá đội lại...'. Sửa đồng bộ quiz[3].explanation (chỉ khi được phép sửa explanation).",
+      "ghi_chu": "Bài kinh điển của Spolsky phản đối viết lại từ đầu, nhưng chỉ dựa trên giai thoại (Netscape, Borland, Pyramid của Microsoft), không có tỷ lệ thất bại thực nghiệm. Chưa tìm được nghiên cứu định lượng riêng về tỷ lệ thất bại của dự án viết lại. Hạn mức WebSearch đã hết; xác minh bằng WebFetch."
+    }
+  ]
+}

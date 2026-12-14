@@ -1,0 +1,168 @@
+{
+  "slug": "dinh-muc-tai-nguyen-va-gia-cua-mot-cam-ket",
+  "id": 1741,
+  "unit": "L072-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[10].nodes.avg.text",
+      "quote": "dùng ít thì thiệt còn dùng nhiều thì không đền đủ",
+      "loai": "ky-thuat",
+      "vi_sao": "Tính lại với chính số liệu kịch bản (dao động 40-100, trung bình 70, chiết khấu lớn như câu mở đầu 40%, giả định phân phối đều): cam kết 70 tốn trung bình 49,5/tháng, cam kết ở sàn 40 tốn 54 - mức trung bình RẺ hơn mức sàn (chỉ cần chiết khấu > 25%). Kịch bản chấm 'avg' là kết cục xấu và 'floor' là kết cục tốt bằng một lý do chi phí sai. Cơ chế đúng: thêm một đơn vị cam kết có lợi khi nó được dùng trong hơn (1 - chiết khấu) phần thời gian, nên mức tối ưu là một phân vị của mức dùng, không phải mức sàn.",
+      "nguon": null,
+      "de_xuat": "Hoặc nói rõ mức sàn là lựa chọn AN TOÀN (không bao giờ trả cho chỗ trống) chứ không phải lựa chọn RẺ nhất, và sửa lý do của nút avg cho đúng (rủi ro là bị khoá khi nhu cầu đổi loại, không phải 'không đền đủ'); hoặc dạy quy tắc phân vị: cam kết tới mức được dùng trong ít nhất (1 - chiết khấu) thời gian.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].solution",
+      "quote": "for c in [60, 90, 120]:",
+      "loai": "ma",
+      "vi_sao": "Bài tập in 'Rẻ nhất: 60' và gợi ý gọi 60 là mức SÀN, củng cố kết luận sàn là rẻ nhất. Chạy cùng công thức cho mọi mức: cam kết 70 tốn 2280 và 80 tốn 2320, đều rẻ hơn 60 (2340). Kết luận chỉ đúng vì tập ứng viên bỏ qua các mức giữa sàn và trung bình.",
+      "nguon": null,
+      "de_xuat": "Thêm 70 và 80 vào danh sách ứng viên và để bài tập dạy đúng điều số liệu cho thấy (mức tối ưu nằm trên sàn một chút, mức cao đắt nhanh), hoặc đổi số liệu để sàn thật sự là tối ưu và nói rõ điều kiện.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì bạn trả cho phần chưa dùng trong những giai đoạn thấp mà không được bù lại",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá khẳng định phần trả thừa 'không được bù lại', và lời giải nói 'dùng nhiều hơn thì không được gì thêm'. Thực ra khi mức dùng vượt mức cam kết, mọi đơn vị cam kết đều được hưởng chiết khấu - đó chính là phần bù. Bài tập của chính bài cho thấy cam kết 70-80 rẻ hơn cam kết ở sàn 60.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành rủi ro thật của mức trung bình (trả cho chỗ trống ở các giai đoạn thấp, và lợi ích chỉ đến nếu các giai đoạn cao đủ thường xuyên), bỏ 'không được bù lại'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Bốn cách đều giảm rủi ro và ba cách sau đều nằm trong cách đầu ở dạng cụ thể hơn.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận cả bốn phương án đều đúng trong khi câu hỏi 'Cách nào giảm rủi ro' không giới hạn - nhiễu cũng đúng. 'Cam kết ở mức thấp hơn nhu cầu dự kiến' còn chính là lời khuyên trung tâm của bài. Lời giải gọi phương án theo vị trí ('ba cách sau', 'cách đầu') trong khi thứ tự quiz bị đảo lúc dựng. Khẳng định 'nằm trong cách đầu' cũng sai: đàm phán quyền chuyển đổi loại tài nguyên không phải là chia nhỏ theo thời gian.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'cách nào giữ được lựa chọn ở mọi thời điểm' hoặc viết lại ba nhiễu thành sai lầm thật; bỏ tham chiếu vị trí.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Cách giảm rủi ro tốt nhất là chia thành nhiều cam kết ngắn hơn xen kẽ nhau",
+      "loai": "su-pham",
+      "vi_sao": "Chia cam kết thành nhiều cam kết ngắn xen kẽ chỉ xuất hiện ở closing, nhưng là đáp án của quiz[3]. Thân bài không dạy cách làm hay vì sao nó giữ được lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Đưa ý chia nhỏ cam kết theo thời gian vào một paragraph có sẵn (vd. sections[7]) kèm ví dụ ba cam kết một năm lệch nhau bốn tháng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "làm cam kết cũ thành vô dụng, dù tổng khối lượng công việc vẫn tăng",
+      "loai": "ky-thuat",
+      "vi_sao": "Rủi ro đổi loại là có thật với cam kết gắn loại máy cụ thể, nhưng có những kiểu cam kết linh hoạt hơn, ví dụ Compute Savings Plans của AWS áp được cho EC2, Fargate và Lambda. Bài không nhắc tới chúng, và chỉ ngầm nhắc ở một nhiễu của quiz[3], nên người học dễ nghĩ mọi cam kết đều mất trắng khi kiến trúc đổi.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: mức độ bị khoá phụ thuộc vào phạm vi cam kết (loại máy cụ thể so với cam kết theo chi tiêu áp cho nhiều dịch vụ), nên phạm vi là một biến cần chọn khi ký.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Khoản chiết khấu cho cam kết dài hạn lớn tới mức khó từ chối, và cái giá của nó chỉ hiện ra khi nhu cầu đi khác dự báo.",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters; comparison, paragraph và quiz[1].explanation lặp cùng câu 'rủi ro do chính đội tạo ra - và ba năm là khoảng thời gian mà phần lớn kiến trúc đều đổi một lần'.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để nêu trực giác và câu hỏi bài sẽ trả lời; giữ mỗi ý ở một trường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Cấu trúc giá bất đối xứng",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài mỏng: lead một câu, một callout, một comparison và hai paragraph một câu; cơ chế giá chỉ được nêu chứ không đi qua một phép tính. Heading là nhãn, đọc riêng chưa thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout/paragraph bằng một phép tính nhỏ (như số liệu bài tập) và đổi heading thành mệnh đề, vd. 'Chiết khấu chỉ áp cho phần đã cam kết'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "ba năm là khoảng thời gian mà phần lớn kiến trúc đều đổi một lần",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định định lượng về tần suất đổi kiến trúc không có nguồn và được dạy như sự thật.",
+      "nguon": null,
+      "de_xuat": "Viết như nhận định kinh nghiệm ('thường đủ dài để...') hoặc dẫn nguồn.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "tất cả cáci thiện nhỏ",
+      "loai": "bien-tap",
+      "vi_sao": "Lỗi chính tả: 'cáci thiện' thay vì 'cải thiện'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'mọi cải thiện nhỏ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ tư nghe cân bằng và nó vẫn là một vụ cá cược",
+      "loai": "dap-an",
+      "vi_sao": "Gọi phương án theo vị trí (practicePrompt không bị đảo nên mức Low). Ngoài ra lập luận 'phần đó bạn trả cho chỗ trống' bỏ qua rằng cam kết 80 có thể rẻ hơn 60 (bài tập của bài: 2320 so với 2340).",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung ('Mức 80') và nói rõ 60 là lựa chọn an toàn chứ không chắc là rẻ nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Starter in 1980/2280/2880 - trượt đúng như thiết kế (tính phần vượt theo giá cam kết)."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput. Chạy thêm mọi mức 0-120: mức 70 (2280) và 80 (2320) rẻ hơn 60 (2340)."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức x và cam*(1-giam/100)+max(0,x-cam) hữu hạn ở mọi đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Compute Savings Plans của AWS (và cam kết theo chi tiêu tương tự ở GCP/Azure) có còn áp được cho nhiều loại tài nguyên như EC2, Fargate, Lambda ở 2026-11 không - tức rủi ro 'đổi loại làm cam kết vô dụng' phụ thuộc phạm vi cam kết?",
+    "ba năm là khoảng thời gian mà phần lớn kiến trúc đều đổi một lần — có số liệu nào không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "trung-binh-vo-dung-voi-su-kien-hiem",
+      "noi_dung": "Bài 2 cùng chặng dạy rằng kỳ vọng là câu trả lời đúng cho câu chi phí dài hạn khi tổ chức chịu được nhiều lần; bài này lại kết luận cam kết theo mức trung bình là thua lỗ về chi phí, trái với phép tính kỳ vọng."
+    }
+  ],
+  "diem_manh": "Bài tập Python tính đúng cấu trúc giá cam kết và biểu đồ cho thấy rõ vùng 'trả cho chỗ trống' khi mức dùng dưới mức cam kết.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài quá mỏng và lead chép nguyên whyItMatters."
+}

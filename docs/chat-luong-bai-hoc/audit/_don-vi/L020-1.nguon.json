@@ -1,0 +1,34 @@
+{
+  "unit": "L020-1",
+  "claims": [
+    {
+      "slug": "tim-kiem-tuyen-tinh-va-nhi-phan",
+      "where": "whyItMatters",
+      "quote": "Tìm kiếm nhị phân là thuật toán được cài sai nhiều nhất trong số các thuật toán cơ bản, và lỗi của nó luôn nằm ở điều kiện biên.",
+      "claim": "Binary search là thuật toán cơ bản bị cài sai nhiều nhất (so sánh với các thuật toán cơ bản khác).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Binary_search", "trich": "the details can be surprisingly tricky (Knuth)"},
+        {"url": "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/", "trich": "Of course it was broken, as were most of our implementations."}
+      ],
+      "de_xuat": "Bỏ phép so sánh 'nhiều nhất'; viết: 'Tìm kiếm nhị phân nổi tiếng là dễ cài sai dù ý tưởng đơn giản, và lỗi thường nằm ở điều kiện biên.' ('luôn' cũng nên thành 'thường': lỗi tràn số khi tính điểm giữa không phải lỗi biên).",
+      "ghi_chu": "Nguồn (Knuth, Bentley, Bloch) xác nhận binary search khó cài đúng, nhưng không thấy nguồn nào xếp hạng nó là 'sai nhiều nhất' so với các thuật toán cơ bản khác. Ngân sách WebSearch của lượt đã hết sau khi nạp công cụ; chỉ mở được hai trang trên bằng WebFetch, nên không loại trừ được việc có nguồn so sánh."
+    },
+    {
+      "slug": "tim-kiem-tuyen-tinh-va-nhi-phan",
+      "where": "realWorldExample.description",
+      "quote": "các nghiên cứu về mã thật cho thấy phần lớn bản tự cài có lỗi biên: vòng lặp không dừng, bỏ sót phần tử đầu hoặc cuối, hoặc tràn số",
+      "claim": "Có các nghiên cứu trên mã thật cho thấy phần lớn bản binary search tự cài có lỗi biên.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Binary_search", "trich": "ninety percent failed to provide a correct solution after several hours"},
+        {"url": "https://en.wikipedia.org/wiki/Binary_search", "trich": "accurate code for it is only found in five out of twenty textbooks"},
+        {"url": "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/", "trich": "broke someone's program, after lying in wait for nine years or so"}
+      ],
+      "de_xuat": "Viết lại theo đúng bằng chứng: 'Jon Bentley giao bài này cho các lập trình viên chuyên nghiệp và khoảng 90% không viết được bản đúng sau vài giờ; một khảo sát năm 1988 chỉ thấy mã đúng ở 5/20 giáo trình; và bản trong thư viện Java mang lỗi tràn số khi tính điểm giữa suốt khoảng chín năm trước khi bị phát hiện năm 2006.'",
+      "ghi_chu": "Người audit nghi đúng: chỗ dựa nổi tiếng nhất là thí nghiệm của Bentley, trong đó lập trình viên viết binary search trong lớp học hoặc bài tập (Programming Pearls), không phải một nghiên cứu khảo sát mã thật trong sản phẩm. Hai bằng chứng còn lại là giáo trình (5/20 đúng, 1988) và một lỗi đơn lẻ trong JDK (Bloch, 2006). Không bằng chứng nào là 'các nghiên cứu về mã thật' đo tỷ lệ lỗi biên. Ba loại lỗi kể ra (không dừng, sót phần tử đầu/cuối, tràn số điểm giữa) thì có thật. Không tìm thêm được vì đã hết ngân sách WebSearch."
+    }
+  ]
+}

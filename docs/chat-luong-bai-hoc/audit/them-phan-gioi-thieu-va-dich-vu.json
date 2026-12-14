@@ -1,0 +1,113 @@
+{
+  "slug": "them-phan-gioi-thieu-va-dich-vu",
+  "id": 2527,
+  "unit": "L134-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Bạn so từng chỗ với bản gốc thay vì đọc dò cả đoạn",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án khoá dạy tin danh sách chỗ sửa do chính AI tự báo thay cho việc đọc lại cả đoạn. Danh sách đó có thể sót: chính bản mẫu \"tốt\" của aiLab bỏ sót phần lớn chỗ thêm dấu, và flow sections[5] lại dặn đọc cả hai bản. Bài 2526 cũng dạy hỏi lại AI không phải kiểm chứng. Người học làm theo câu này sẽ bỏ lọt chỗ AI đổi mà không khai.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành \"Có danh sách để soát trước, rồi vẫn đọc so cả đoạn vì AI có thể không khai hết\" và sửa explanation tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "tách thành hai câu",
+      "loai": "ky-thuat",
+      "vi_sao": "Đoạn gốc đã có hai câu (\"...tu nam 2015. Chi Huong...\"), nên \"tách thành hai câu\" là chỗ sửa không có thật; danh sách chỉ nêu thêm dấu cho \"tiệm may Hương\", \"áo dài\" trong khi bản sửa thêm dấu cho gần như mọi từ. Bản mẫu được chấm đúng lại vi phạm chính chuẩn \"liệt kê từng chỗ đã đổi\" bài đang dạy.",
+      "nguon": null,
+      "de_xuat": "Sửa danh sách thành: thêm dấu tiếng Việt cho toàn đoạn, viết hoa \"Tiệm\", thêm dấu chấm cuối, xuống dòng giữa hai câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "AI không tự đi kiểm tra tiệm của bạn trên mạng.",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiều trợ lý AI năm 2026 có tìm kiếm web và có thể tự tra cứu; khẳng định tuyệt đối này có thể sai tuỳ công cụ. Nhiễu vẫn sai vì \"chắc đúng\", nên chỉ cần sửa lời giải.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Kể cả công cụ có tìm web, nó không kiểm được tiệm của bạn mở năm nào; câu này là chữ tự thêm.\"",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Thêm phần giới thiệu và dịch vụ bằng chữ của chính bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề hứa phần dịch vụ nhưng thân bài, aiLab, scenario và quiz chỉ bàn đoạn giới thiệu; không có hướng dẫn nào cho phần dịch vụ (tên dịch vụ, giá không đưa).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn áp cùng công thức cho phần dịch vụ, hoặc đổi tiêu đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Chữ AI tự thêm vào, nên bỏ đi",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 29 ký tự so với 44–48 ở ba nhiễu, ngoài dải ±20%; đáp án đúng là phương án ngắn nhất duy nhất ở 3/5 câu quiz (quiz[0], quiz[2], quiz[4]), nên loại theo độ dài cũng đoán được.",
+      "nguon": null,
+      "de_xuat": "Kéo dài đáp án tới đúng lời khẳng định hoặc rút một nhiễu dài; viết lại một nhiễu ngắn hơn ở quiz[0] và quiz[4].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì tóm tắt ý bị công cụ AI từ chối xử lý theo quy định",
+      "loai": "quiz",
+      "vi_sao": "Cùng với \"AI chỉ hiểu được những đoạn văn dài hơn ba trăm chữ\" và \"giúp trang tải nhanh hơn\", ba nhiễu của câu này không phải sai lầm người học mắc, nên câu thành hỏi suông.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ \"Vì đoạn gốc giúp AI viết hay hơn theo giọng của bạn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Dán nguyên đoạn của bạn, đừng tóm lại bằng lời.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn ý đứng ngay trước flow năm bước nói cùng công thức; feynman, closing, keyTakeaways, summary.formula và diagram lặp lại lần nữa. Bài chỉ có một heading (\"Chữ của bạn là nguồn sự thật\"), nên phần hiển thị là chuỗi khối nhắc lại nhau.",
+      "nguon": null,
+      "de_xuat": "Giữ flow, bỏ list; thêm heading dạng mệnh đề cho \"dấu hiệu AI đã đổi ý\" và viết lại closing để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Nhờ AI chọn cách diễn đạt nào nó thấy hợp nhất cho tiệm của bạn nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp chữ \"nhất\".",
+      "nguon": null,
+      "de_xuat": "Bỏ chữ \"nhất\" thứ nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "AI không tự đi kiểm tra tiệm của bạn trên mạng. — các trợ lý AI phổ biến ở 2026-11 có tự tìm kiếm web khi được nhờ sửa chính tả không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab ba mức phản hồi cho thấy rõ mỗi phần bị bỏ khỏi yêu cầu sinh ra loại chữ bịa nào (\"tận tâm\", \"hàng nghìn khách\").",
+  "giong_van": "Tự nhiên và gần người học, nhưng cùng một công thức bốn phần được nhắc ở bảy vị trí."
+}

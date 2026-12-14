@@ -1,0 +1,163 @@
+{
+  "slug": "phan-quyen-chi-tiet",
+  "id": 125,
+  "unit": "L006-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Rà soát toàn bộ mã nguồn để tìm ra những chỗ thiếu câu lệnh kiểm tra",
+      "loai": "quiz",
+      "vi_sao": "Rà soát mã tìm chỗ truy vấn bản ghi mà không so chủ sở hữu là một cách chuẩn và hiệu quả để tìm lỗi thiếu kiểm quyền theo bản ghi (code review được khuyến nghị cho lớp lỗi này). Câu hỏi 'Cách kiểm thử loại lỗ hổng này là gì?' không giới hạn, và explanation chỉ bác công cụ quét tự động, không bác rà soát mã. Nhiễu cũng đúng.",
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật, vd. 'Đổi mã đơn sang chuỗi ngẫu nhiên khó đoán rồi kiểm lại', hoặc đổi câu hỏi thành 'phép thử rẻ nhất từ bên ngoài'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao kiểm quyền nên đặt gần tầng dữ liệu?",
+      "loai": "su-pham",
+      "vi_sao": "Không khối nào trong sections nói về vị trí đặt kiểm quyền (tầng dữ liệu, tác vụ nền, điểm gọi đối tác); ý này chỉ có ở keyTakeaways[1] và practicePrompt.explanation. Quiz hỏi một khái niệm thân bài không dạy.",
+      "de_xuat": "Thêm một paragraph trong thân bài (sau flow) giải thích dữ liệu được đọc qua nhiều đường và vì sao quy tắc phải nằm ở chỗ mọi đường cùng đi qua.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "là nơi loại lỗ hổng bị báo cáo nhiều nhất sinh ra",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định thứ hạng không kèm nguồn. OWASP Top 10 2021 xếp Broken Access Control thứ nhất, nhưng quiz[0].explanation nói cụ thể 'bị báo cáo nhiều nhất trong các chương trình tìm lỗi bảo mật' — theo số báo cáo bug bounty thì XSS thường đứng đầu, nên câu này có thể sai ở dạng đang viết.",
+      "de_xuat": "Nêu nguồn cụ thể (vd. 'OWASP Top 10 2021 xếp lỗi kiểm soát truy cập ở vị trí số một') thay cho 'bị báo cáo nhiều nhất'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Nên đặt việc kiểm quyền theo bản ghi ở tầng nào?",
+      "loai": "quiz",
+      "vi_sao": "practicePrompt và quiz[3] hỏi cùng một ý với cùng đáp án và gần cùng lời giải; người học trả lời cùng một câu hai lần.",
+      "de_xuat": "Đổi practicePrompt sang một tình huống chẩn đoán, vd. một endpoint danh sách trả về đơn của mọi khách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].starter",
+      "quote": "print(nguoi, ma, duoc_xem(nguoi, \"khach\", ma))",
+      "loai": "ma",
+      "vi_sao": "Mọi lời gọi đều truyền vai 'khach', nên xoá hẳn kiểm vai trò (return don_hang.get(ma) == nguoi) vẫn in khớp expectedOutput — đã chạy. Đề bài yêu cầu 'cả hai câu hỏi cùng đúng' nhưng đầu ra chỉ kiểm vế quan hệ.",
+      "de_xuat": "Thêm một ca có vai khác (vd. (\"an\", 101) với vai \"khach_vang_lai\") phải ra False.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Đặt kiểm tra ở tầng gần dữ liệu là cách duy nhất bảo đảm mọi đường ấy đều đi qua cùng một quy tắc.",
+      "loai": "ky-thuat",
+      "vi_sao": "'Cách duy nhất' là quá mức: một dịch vụ/lớp chính sách phân quyền tập trung mà mọi đường gọi phải qua cũng đạt điều này; và bài không nói giới hạn — endpoint trả danh sách phải lọc theo quyền chứ không kiểm từng bản ghi sau khi đã tải.",
+      "de_xuat": "Viết 'cách chắc nhất' và thêm một câu về endpoint danh sách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "nên hệ thống chỉ kiểm vai trò sẽ để mọi người cùng vai trò thấy dữ liệu của nhau",
+      "loai": "su-pham",
+      "vi_sao": "Bài 'đi sâu vào vế thứ hai' nhưng không gọi tên lỗi (IDOR/BOLA) mà bài xac-thuc-va-uy-quyen đã dạy, không nói đổi mã sang chuỗi ngẫu nhiên không sửa được lỗi, cũng không bàn 403 hay 404 — các giới hạn và sai lầm thường gặp của chính chủ đề.",
+      "de_xuat": "Thêm callout 'Sai lầm thường gặp: giấu mã thay vì kiểm quyền' và nối tên IDOR/BOLA với bài trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Vai trò không đủ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài có một heading; mặc định từ chối, vị trí đặt kiểm tra và cách kiểm thử không có heading hay đoạn riêng nên không đọc ra được dàn ý.",
+      "de_xuat": "Thêm heading mệnh đề cho 'mặc định từ chối' và 'kiểm ở chỗ mọi đường cùng đi qua'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Cách kiểm thử loại lỗ hổng này là gì?",
+      "loai": "su-pham",
+      "vi_sao": "Phép thử hai tài khoản chỉ có ở application.message, keyTakeaways[3] và lời giải quiz; thân bài không có khối nào dạy cách kiểm thử.",
+      "de_xuat": "Đưa phép thử hai tài khoản vào thân bài, vd. thành bước cuối của flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[3].label",
+      "quote": "Và không có lỗi nào được ghi lại",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'mọi yêu cầu hợp lệ nên không có lỗi nào được ghi' lặp ở diagram, explanation câu mở đầu, quiz[1], flow bước 3 và keyTakeaways[3].",
+      "de_xuat": "Giữ ở một chỗ trong thân bài; các trường khác thêm góc nhìn khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "None không bằng tên ai cả, nên mặc định bị từ chối.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng khi nguoi khác None. Nếu phiên không xác định được người (nguoi = None) thì don_hang.get(999) == None là True — đã chạy duoc_xem(None, 'khach', 999) ra True. Mặc định từ chối dựa vào phép so None là một mẫu dễ hở.",
+      "de_xuat": "Ghi rõ điều kiện, hoặc đổi lời giải thành kiểm 'ma in don_hang and don_hang[ma] == nguoi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "nguon": null,
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng như thiết kế: in True cho cả bốn ca."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng bốn dòng expectedOutput."
+    },
+    {
+      "where": "sections[5] exercise.expectedOutput",
+      "ket_qua": "khop",
+      "ghi_chu": "Lời giải bỏ kiểm vai trò cũng khớp; duoc_xem(None,'khach',999) trả True."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "là nơi loại lỗ hổng bị báo cáo nhiều nhất sinh ra — xếp hạng theo nguồn nào (OWASP Top 10, số báo cáo bug bounty)?",
+    "Bỏ vế thứ hai là để lọt loại lỗ hổng bị báo cáo nhiều nhất trong các chương trình tìm lỗi bảo mật. — theo số báo cáo HackerOne/Bugcrowd mới nhất, lỗi kiểm soát truy cập có đứng đầu không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow đi từng bước một yêu cầu GET /don-hang/102 qua hai câu hỏi, và bài tập Python cho thấy đúng lỗi thiếu kiểm chủ bản ghi.",
+  "giong_van": "Rõ và tự nhiên, nhưng ít heading và cùng một câu 'không có lỗi nào được ghi' trở lại ở năm trường."
+}

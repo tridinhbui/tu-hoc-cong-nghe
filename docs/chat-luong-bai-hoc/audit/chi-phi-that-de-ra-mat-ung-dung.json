@@ -1,0 +1,121 @@
+{
+  "slug": "chi-phi-that-de-ra-mat-ung-dung",
+  "id": 362,
+  "unit": "L033-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[1]",
+      "quote": "Phí duy trì tài khoản nhà phát triển trên hai kho hằng năm",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu cũng đúng một phần và lời giải tự thừa nhận: câu hỏi chỉ hỏi khoản nào 'tiếp tục phát sinh mãi sau khi ra mắt', và explanation viết 'Phí tài khoản nhà phát triển thì có thật và cũng lặp lại'. Phí Apple Developer Program là hằng năm (99 USD) nên đúng là phát sinh mãi; ngược lại phí Google Play là một lần (25 USD) nên 'trên hai kho hằng năm' và 'cũng lặp lại' sai với Google.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'khoản nào khó lập kế hoạch nhất sau ra mắt' hoặc thay nhiễu; sửa explanation: Apple thu hằng năm, Google Play thu một lần.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nhóm thứ nhất - tài khoản nhà phát triển, thiết bị thử, thiết kế - dễ liệt kê và dễ ước lượng",
+      "loai": "ky-thuat",
+      "vi_sao": "Xếp tài khoản nhà phát triển vào khoản một lần mâu thuẫn với explanation của câu mở đầu ('cũng lặp lại') và sai với Apple (phí hằng năm). aiLab segment[0] 'Khoản một lần gồm tài khoản nhà phát triển, thiết bị thử và thiết kế giao diện.' được coi là câu đúng, nên người học biết phí Apple là hằng năm và bấm vào nó sẽ bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: Google Play thu một lần, Apple thu hằng năm - một khoản đều đặn nhỏ và biết trước; sửa segment[0] của aiLab cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[3].vi",
+      "quote": "Thiết bị thử",
+      "loai": "bien-tap",
+      "vi_sao": "conceptTable có tiêu đề 'Bốn khoản đều đặn hay bị bỏ sót' xếp thiết bị thử vào khoản đều đặn, trong khi paragraph ngay trên, diagram[0] và aiLab segment[0] xếp nó vào khoản một lần; callout lại nói ứng dụng miễn phí 'vẫn có đủ cả bốn khoản đều đặn ở trên'.",
+      "nguon": null,
+      "de_xuat": "Đưa thiết bị thử ra khỏi bảng khoản đều đặn (hoặc giải thích vì sao nó lặp lại, vd. thay máy theo đời hệ điều hành) và thay bằng khoản đều đặn thật như phí Apple hằng năm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba việc kia đều đáng làm nhưng chúng nằm trong khoảng ba tháng đó",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Nên ước lượng thêm gì?' không giới hạn, và lời giải tự nhận ba phương án kia 'đều đáng làm'; lý do phân biệt 'nằm trong khoảng ba tháng' không đúng với ngân sách quảng bá, vốn phát sinh sau ngày ra mắt.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Khoản nào kế hoạch ba tháng chắc chắn bỏ sót?' hoặc thay nhiễu quảng bá.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Chi phí giảm đáng kể vì không phải xử lý thanh toán, đối soát và các yêu cầu hoàn tiền",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: ứng dụng miễn phí thật sự bỏ được việc đối soát, hoàn tiền và phí nền tảng, nên đáp án 'Mọi khoản vẫn còn nguyên' là nói quá. Chỉ 'giảm đáng kể' làm nhiễu sai.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Các khoản đều đặn vẫn còn nguyên...' và để explanation nói phần thanh toán là nhỏ so với cập nhật, hỗ trợ, hạ tầng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[0].def",
+      "quote": "Mỗi năm một đợt, tính bằng ngày công, không sinh ra tính năng nào để đem đi cho thấy.",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu cơ chế khiến khoản này là bắt buộc chứ không chỉ 'nên làm': Google Play đòi ứng dụng nhắm targetSdk gần mới nhất theo hạn hằng năm, Apple đòi dựng bằng SDK/Xcode mới để nộp bản cập nhật. Không làm thì không nộp được bản sửa lỗi - đây là lý do cụ thể nhất cho luận điểm của bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nêu hai yêu cầu này (tra mốc hiện hành) như cơ chế khiến chi phí cập nhật là không tránh được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Khoản một lần và khoản đều đặn",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ một heading; thân bài là một paragraph, một conceptTable, một callout. Cơ chế (vì sao hỗ trợ tăng theo người dùng, hạ tầng tăng ra sao) chỉ nêu và đẩy sang 'chặng về hạ tầng'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho từng khoản đều đặn, mỗi khoản có một ví dụ số minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Kế hoạch được lập lúc chi phí hỗ trợ bằng không, nên nó vắng mặt trong bảng tính",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'bằng không cho tới ngày ra mắt rồi đều đặn' lặp ở conceptTable, quiz[0] (cả đáp án lẫn explanation), aiLab error và keyTakeaways; 'không sinh ra tính năng nào để đem đi cho thấy' lặp ở explanation, conceptTable, quiz[3], keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính bằng lib/lesson-blocks/expr.js ở giá trị mặc định: 15 không đổi và 15→87 qua 24 tháng; không NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Phí tài khoản nhà phát triển: Apple Developer Program 99 USD/năm, Google Play 25 USD một lần — còn đúng ở 2026-11?",
+    "Ở Việt Nam phần lớn người dùng dùng máy Android tầm trung trở xuống — số liệu thị phần hiện hành?",
+    "Yêu cầu targetSdk hằng năm của Google Play và yêu cầu SDK/Xcode tối thiểu của Apple ở 2026."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách rõ khoản một lần và khoản đều đặn, và aiLab soát bảng chi phí do AI soạn là một bài thực hành sát việc thật.",
+  "giong_van": "Văn gọn, có hình ảnh ('miễn phí bỏ đi vế thu'), nhưng cùng vài câu được lặp ở năm sáu trường."
+}

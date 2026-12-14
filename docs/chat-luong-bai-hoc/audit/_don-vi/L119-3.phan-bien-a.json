@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "chinh-sach-moi-ra-tro-ly-van-tra-loi-cu",
+    "where": "quiz[3].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án khoá vẫn là phương án đúng nhất trong bốn; ba phương án còn lại là lỗi thật (cảnh báo chung bị lờn, cấm trả lời, đoán theo cảm giác). Lời buộc nói bài 'không hề dặn ghi ngày vào trong nội dung tài liệu' là đọc thiếu: bảng feynman ghép cột 'Bảng giá ở cửa quán' = 'Thay bảng, ghi ngày dán' (ngày ghi ngay trên tấm bảng khách đọc) với cột trợ lý = 'Thay tài liệu, ghi ngày cập nhật', tức ngày nằm trên chính nguồn trợ lý đọc; scenario s3 ngay sau bước thay file cho trợ lý 'nêu ngày cập nhật tài liệu'. Rủi ro mô hình bịa ngày khi tài liệu không chứa ngày là có thật về kỹ thuật, nhưng đó là chỗ bài nên nói rõ hơn (một câu 'ghi ngày ở đầu file'), không phải khoá sai hay nội dung sai. Không ai làm đúng bài bị chấm sai.",
+    "bang_chung": "sections[1].rows[3] = [\"Cách sửa\", \"Thay bảng, ghi ngày dán\", \"Thay tài liệu, ghi ngày cập nhật\"]; sections[7].nodes.s3.text: 'Trợ lý trả lời 14 ngày và nêu ngày cập nhật tài liệu'."
+  },
+  {
+    "slug": "nhac-viec-luc-nao-nen-tach-mot-tro-ly-thanh-hai",
+    "where": "sections[6].segments[1].error",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "SpotErrorLab (components/lesson-blocks/AiLabBlock.tsx dòng 190-193) đúng là đòi bắt đủ mọi dòng có error, cho phép tối đa 1 đánh dấu thừa. Nhưng sự bất đối xứng giữa segments[1] và segments[2] có lý do: segments[2] (báo cáo mở đầu bằng số liệu) không trái với dòng nào, còn segments[1] (thư khách thân mật, nhiều lời cảm ơn) trái trực tiếp với segments[4] (thư khách cũng khô như báo cáo). Nhiệm vụ yêu cầu 'Đánh dấu những dòng xung đột'; một cặp mâu thuẫn thì cả hai dòng đều là dòng xung đột, và thân bài sections[3] lấy chính 'xưng em với khách' làm ví dụ cho dấu hiệu hai 'hai dòng kéo về hai phía'. Lời buộc cho rằng người hiểu bài sẽ để trống segments[1] là một cách đọc, không phải cách đọc duy nhất được bài dạy. Chỗ chưa gọn duy nhất là câu error viết 'dòng báo cáo khô ở dưới' trong khi dòng đó thực chất là quy tắc cho thư khách; lỗi diễn đạt, không làm khoá sai.",
+    "bang_chung": "AiLabBlock.tsx:193 `const ok = caught === errorIdx.length && falseFlags <= 1;` segments[4]: 'thư khách cũng theo cách này' trái với segments[1]: 'Khi trả lời khách... giọng thân mật'. sections[3]: 'hai dòng... kéo về hai phía, ví dụ \"xưng em với khách\"'."
+  },
+  {
+    "slug": "nhac-viec-luc-nao-nen-tach-mot-tro-ly-thanh-hai",
+    "where": "practicePrompt.options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Mâu thuẫn chữ nghĩa là có thật: explanation của practicePrompt mở đầu 'Giọng lẫn là dấu hiệu tách', còn sections[3] viết 'Có một dấu hiệu chưa chắc phải tách, nhưng có cả ba thì nên', và scenario dạy bước đầu là chia dòng dặn để chẩn đoán trước khi tách. Tuy vậy mức High bị thổi phồng. Tình huống luyện tập không chỉ có một dấu hiệu: nó nêu rõ hai nhóm người đọc khác nhau (khách và quản lý), đúng tiêu chí mà quiz[0], keyTakeaways[0] và khối comparison coi là cốt lõi. Bốn phương án không có phương án 'chẩn đoán trước'; ba phương án còn lại là vá bằng câu cấm (đúng commonMistake của bài), bỏ hẳn việc, hoặc chờ thụ động vài tuần, không phải điều bài dạy. Người áp dụng đúng bài vẫn chọn được phương án khoá; khó có ai 'bị chấm sai' vì quy tắc ba dấu hiệu. Cách sửa hợp lý: sửa câu hedge ở sections[3] hoặc thêm vào câu hỏi một dấu hiệu nữa, không cần đổi khoá.",
+    "bang_chung": "practicePrompt.explanation: 'Giọng lẫn là dấu hiệu tách.' sections[3]: 'Có một dấu hiệu chưa chắc phải tách, nhưng có cả ba thì nên.' practicePrompt.question nêu 'trả lời thắc mắc của khách vừa tóm tắt họp nội bộ cho quản lý'."
+  }
+]

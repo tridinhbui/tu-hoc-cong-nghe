@@ -1,0 +1,104 @@
+{
+  "slug": "bai-tong-ket-bao-cao-nghien-cuu-co-trich-dan-day-du",
+  "id": 2319,
+  "unit": "L113-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "title",
+      "quote": "báo cáo nghiên cứu ngắn có trích dẫn đầy đủ",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa 'trích dẫn đầy đủ' nhưng thân bài không dạy một trích dẫn đầy đủ gồm những gì (tên tác giả/tổ chức, tiêu đề, ngày xuất bản, đường dẫn, ngày mở, câu chứa con số); chỉ có 'Nguồn đã mở, kèm ngày' trong bảng feynman. Bài cũng không có mẫu báo cáo hoàn chỉnh nào để người học thấy sản phẩm cuối.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text: thêm một đoạn in đậm nêu các thành phần của một dòng trích dẫn và một ví dụ dòng trích dẫn cho tình huống thuê ngoài đóng gói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "Mức chắc chắn: chắc, khá chắc, chưa chắc",
+      "loai": "su-pham",
+      "vi_sao": "Mức chắc chắn là khái niệm trung tâm của bài và quiz[0] hỏi trực tiếp về nó, nhưng bài không nói tiêu chí nào đưa một kết luận vào 'chắc' hay 'khá chắc' (ví dụ số nguồn độc lập, nguồn gốc con số, có mâu thuẫn chưa giải). Ba nhãn chỉ được nêu, và lại nằm trong khối feynman bị gập vào 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Trong sections[3].text, thêm một đoạn nêu tiêu chí cho từng mức, gắn với ví dụ chi phí 'khá chắc' và chất lượng 'chưa chắc' đã có ở realWorldExample.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khung hai trang",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, và đó là một nhãn chứ không phải một mệnh đề. lead chỉ có một câu, còn trực giác (phép so sánh với phiếu xét nghiệm) nằm trong feynman bị gập. Phần người học thực sự thấy chỉ có 137 từ văn xuôi và 1 paragraph. Là bài tổng kết, bài cũng không nối lại nội dung bài 19 (điều không nên dán vào ô tìm kiếm) vào báo cáo.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, ví dụ 'Trang một cho sếp quyết, trang hai cho đồng nghiệp kiểm'; viết sections[3].text thành vài đoạn có cụm in đậm nêu luận điểm; thay 1 đổi 1 khối comparison bằng paragraph giải thích vì sao ghi mức chắc chắn giữ được niềm tin khi một con số sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Người đó đọc không bị chi phối bởi điều bạn đã biết, nên thấy ra chỗ thiếu hoặc khó hiểu, và có thể thử mở vài nguồn ngẫu nhiên",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 127 ký tự so với 56–63 ký tự của ba phương án nhiễu: vừa là phương án dài nhất, vừa vi phạm dải ±20% (AGENTS.md luật 1 và 6). Người học chọn phương án dài nhất là trúng mà không cần hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Rút đáp án còn phần khẳng định (ví dụ 'Người đó thấy được chỗ thiếu mà bạn đã quen mắt'), đưa phần 'mở vài nguồn ngẫu nhiên' sang explanation; hoặc viết dài phương án nhiễu bằng chính sai lầm của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "báo cáo hai trang sếp đọc được trong năm phút và đồng nghiệp kiểm lại được trong mười lăm phút",
+      "loai": "bien-tap",
+      "vi_sao": "lead lặp gần nguyên câu của whyItMatters ('báo cáo hai trang mà sếp đọc được trong năm phút và đồng nghiệp kiểm lại được trong mười lăm phút'). Hai trường đứng gần nhau trên trang nên người học đọc cùng một câu hai lần.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead theo chuẩn mục 3.1: một đoạn trực giác (ví dụ phiếu xét nghiệm) và câu hỏi bài sẽ trả lời, không chép whyItMatters.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Nguồn chưa kiểm không làm nền cho kết luận.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép nguyên keyTakeaways[3] ('Nguồn chưa kiểm không làm nền cho kết luận.') và gần nguyên keyTakeaways[4] ('Nhờ một người chưa tham gia đọc trước khi gửi.'); closing không thêm góc nhìn nào, chỉ là bản tóm tắt thứ hai.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thành một câu thêm góc nhìn (ví dụ: báo cáo được tin không vì nó đúng hết, mà vì người đọc biết chỗ nào có thể sai) và một câu nối sang chặng sau bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Nộp bản nháp AI trôi chảy, giọng chắc chắn, và coi như đã nghiên cứu xong.",
+      "loai": "su-pham",
+      "vi_sao": "Sai lầm thường gặp chỉ có ở summary.commonMistake; thân bài không có callout 'Sai lầm thường gặp' (chuẩn mục 2 yêu cầu cho bài quy trình). Callout duy nhất trong thân bài nói về giới hạn chuyên môn.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout sections[7] hoặc thêm callout sau khối thực hành cuối (trước closing) nêu sai lầm thường gặp: làm tròn con số chưa kiểm thành 'khoảng', coi tên blog là nguồn, rải 'có thể' khắp nơi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Sổ tay ở bài trước là bản dài để đồng nghiệp kiểm lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Sổ tay nghiên cứu là bài 18 của chặng (ghi-so-tay-nghien-cuu-de-nguoi-khac-lam-lai); bài ngay trước bài này (bài 19) là dieu-khong-nen-dan-vao-o-tim-kiem. 'Bài trước' trỏ sai bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Sổ tay ở bài 18' hoặc 'Sổ tay nghiên cứu đã học'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một tình huống xuyên suốt (thuê ngoài khâu đóng gói) nối realWorldExample, aiLab tìm lỗi và scenario, và mọi đáp án quiz đều khớp lời giải.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài mỏng và đọc như danh mục kiểm tra hơn là lời giải thích cho đồng nghiệp; ý chính lặp ở lead, keyTakeaways và closing."
+}

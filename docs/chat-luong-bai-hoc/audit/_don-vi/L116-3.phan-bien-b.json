@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tach-viec-can-lam-tu-bai-noi-lan-man",
+    "where": "keyTakeaways[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc cho rằng bài không dặn đối chiếu câu gốc với bản chép, nhưng thân bài có dặn. diagram[3] ghi 'Bạn kiểm từng việc với đoạn gốc rồi gửi'. Flow sections[4].steps[3] tên là 'Bạn dò câu gốc' và ghi 'Mở từng câu gốc, xem người và hạn có khớp'. List sections[10] Bước 4 ghi 'Dò câu gốc rồi gửi phần đã chắc'. Câu 'Dòng nào không có câu gốc rõ thì nghi là AI thêm' chỉ là điều kiện đủ để nghi, không ngầm nói rằng dòng có câu gốc thì đáng tin; ngay trong flow, bước dò vẫn áp cho mọi dòng. Ví dụ thực tế và kịch bản (s2: 'Câu gốc của cả hai dòng đều không có hạn') cũng dùng cột câu gốc làm chỗ để đối chiếu, không phải làm bằng chứng. Chữ 'thấy ngay' trong keyTakeaway hơi nói quá vì mô hình có thể bịa luôn câu gốc, và bài không nói thẳng ra rủi ro đó. Nhưng đây chỉ là một câu tóm tắt rút gọn của một quy trình mà thân bài đã dạy đủ, nên không đáng mức High.",
+    "bang_chung": "lib/lessons-data/tach-viec-can-lam-tu-bai-noi-lan-man.json: diagram[3].label = 'Bạn kiểm từng việc với đoạn gốc rồi gửi'; sections[4].steps[3].detail = 'Mở từng câu gốc, xem người và hạn có khớp...'; sections[10].items[3] = 'Bước 4 - Dò câu gốc rồi gửi phần đã chắc.'"
+  },
+  {
+    "slug": "hop-co-noi-dung-nhay-cam-khong-dua-ai-nghe",
+    "where": "quiz[2].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi mâu thuẫn nội bộ là có thật. Câu hỏi đặt bối cảnh 'Công ty chưa có quy định về AI', nên chưa có công cụ nào được duyệt, vậy mà đáp án được khoá lại cho phép 'trong lúc chờ chỉ dùng dữ liệu đã che', tức là đưa dữ liệu đã che vào công cụ trước khi được phép. Điều này trái với diagram[3] ('Chỉ khi được phép mới đưa phần còn lại cho AI'), với flow sections[4].steps[4] ('Phần còn lại mới đưa cho công cụ được duyệt'), và với quiz[1], câu đặt điều kiện 'nếu công cụ đã được duyệt'. Nó còn trái với chính explanation của câu này ('Chưa có quy định không có nghĩa được phép'), vì explanation đó không hề biện minh cho vế 'trong lúc chờ'. Kịch bản bad_mask cũng nói che tên bằng chữ cái vẫn đoán ra được người. Tôi hạ xuống Medium thay vì High vì phương án được khoá vẫn rõ ràng là tốt nhất trong bốn phương án (ba phương án nhiễu đều sai hẳn), nên người hiểu bài không bị chấm sai. Thiệt hại nằm ở chỗ vế phụ dạy một quy tắc lỏng hơn thân bài. Cách sửa: thay vế đó bằng một vế kiểu 'trong lúc chờ không đưa bản chép cho công cụ nào'.",
+    "bang_chung": "lib/lessons-data/hop-co-noi-dung-nhay-cam-khong-dua-ai-nghe.json: quiz[2].question = 'Công ty chưa có quy định về AI...'; diagram[3].label = 'Chỉ khi được phép mới đưa phần còn lại cho AI'; sections[4].steps[4].detail = 'Phần còn lại mới đưa cho công cụ được duyệt.'; quiz[1].options[1] '...nếu công cụ đã được duyệt'"
+  }
+]

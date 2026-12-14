@@ -1,0 +1,59 @@
+{
+  "unit": "L144-1",
+  "claims": [
+    {
+      "slug": "tach-mot-cot-dia-chi-thanh-nhieu-cot-va-kiem-lai",
+      "where": "whyItMatters (cung khung: title 'Tách cột địa chỉ thành phường, quận, thành phố', sections[0].text, sections[7])",
+      "quote": "Muốn đếm khách theo quận hay chia tuyến giao hàng, bạn cần địa chỉ tách thành cột.",
+      "claim": "Địa chỉ ở VN hiện có cấp quận để tách cột và đếm khách theo quận.",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://vi.wikipedia.org/wiki/Đơn_vị_hành_chính_cấp_huyện_(Việt_Nam)", "trich": "Cấp hành chính này bị bãi bỏ vào ngày 1 tháng 7 năm 2025"},
+        {"url": "https://vi.wikipedia.org/wiki/Quận_1", "trich": "Quận 1 chính thức bị giải thể (1/7/2025, Nghị quyết 1685/NQ-UBTVQH15)"}
+      ],
+      "de_xuat": "Đổi khung bài sang địa chỉ hai cấp: phường/xã + tỉnh/thành phố, kèm cột 'quận cũ' cho dữ liệu nhập trước 1/7/2025. Ví dụ đếm khách: 'theo phường' hoặc 'theo khu vực giao hàng'. Có thể biến chính việc lẫn địa chỉ cũ (có quận) và mới (không quận) thành một loại 'dòng khó' cần kiểm.",
+      "ghi_chu": "Từ 1/7/2025 chính quyền địa phương hai cấp, cấp huyện (quận/huyện) bãi bỏ. Không mở được văn bản Luật Tổ chức chính quyền địa phương 2025 (số hiệu 72/2025/QH15 theo hiểu biết, CHƯA đối chiếu nguồn) vì hết hạn mức tìm kiếm; ngày bãi bỏ cấp huyện và việc giải thể Q.1, Q.5 đã xác nhận qua trang Wikipedia dẫn Nghị quyết 1685/NQ-UBTVQH15. Kỹ năng tách cột/kiểm 10 dòng khó vẫn đúng; chỉ cấu trúc cột phường-quận-thành phố là lỗi thời với địa chỉ mới."
+    },
+    {
+      "slug": "tach-mot-cot-dia-chi-thanh-nhieu-cot-va-kiem-lai",
+      "where": "sections[6].task (và sections[4].items[0], sections[6].segments[0].text)",
+      "quote": "\"12 Lê Lợi, P. Bến Nghé, Q.1, TP.HCM\"",
+      "claim": "P. Bến Nghé, Q.1 là địa chỉ hành chính hiện hành.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://vi.wikipedia.org/wiki/Sài_Gòn_(phường)", "trich": "thành lập phường Sài Gòn trên cơ sở sáp nhập toàn bộ ... phường Bến Nghé"},
+        {"url": "https://vi.wikipedia.org/wiki/Quận_1", "trich": "nay gồm các phường Bến Thành, Cầu Ông Lãnh, Sài Gòn và Tân Định"}
+      ],
+      "de_xuat": "Ghi rõ đây là địa chỉ cũ (trước 1/7/2025) còn sót trong dữ liệu nhập tay, và đặt cạnh dạng mới '12 Lê Lợi, P. Sài Gòn, TP.HCM'; hoặc thay hẳn ví dụ bằng dạng mới.",
+      "ghi_chu": "Phường Sài Gòn = toàn bộ P. Bến Nghé + một phần P. Đa Kao và P. Nguyễn Thái Bình (NQ 1685/NQ-UBTVQH15, hiệu lực 1/7/2025). Địa chỉ cũ vẫn thực tế trong dữ liệu nhập tay nên ví dụ không sai về mặt dữ liệu, chỉ cần nói rõ là địa chỉ cũ."
+    },
+    {
+      "slug": "tach-mot-cot-dia-chi-thanh-nhieu-cot-va-kiem-lai",
+      "where": "sections[6].task (và sections[6].segments[2].text, segments[3].error 'quận 5 có ở nhiều nơi')",
+      "quote": "\"7 Trần Hưng Đạo, P.5, Q.5\" (không có thành phố)",
+      "claim": "P.5, Q.5 là đơn vị hành chính hiện hành; tên quận cần để suy thành phố.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://vi.wikipedia.org/wiki/Quận_5", "trich": "giải thể quận 5; phường 5, 7, 9 sáp nhập thành phường An Đông"}
+      ],
+      "de_xuat": "Nói rõ là địa chỉ cũ; dạng mới tương ứng của Phường 5 (Q.5 cũ) là phường An Đông, TP.HCM. Lập luận 'phường đánh số có ở nhiều nơi nên đừng tự suy thành phố' vẫn đáng giữ, nhưng nên chuyển sang tên phường mới trùng tên ở nhiều tỉnh.",
+      "ghi_chu": "Theo trang Quận 5: P.1,2,4 -> Chợ Quán; P.5,7,9 -> An Đông; P.11-14 -> Chợ Lớn. Chưa xác minh riêng số nhà 7 Trần Hưng Đạo thuộc phường mới nào (một con đường có thể bị chia giữa nhiều phường); câu 'P.5 -> An Đông' chỉ áp cho đơn vị Phường 5 cũ."
+    },
+    {
+      "slug": "tach-mot-cot-dia-chi-thanh-nhieu-cot-va-kiem-lai",
+      "where": "practicePrompt.question / practicePrompt.explanation",
+      "quote": "Địa chỉ \"Số 5 ngõ 10 Trần Duy Hưng, Cầu Giấy\" được tách theo dấu phẩy. Cột \"Quận\" ra gì?",
+      "claim": "Cầu Giấy là một quận (Hà Nội).",
+      "ket_luan": "het-han",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://vi.wikipedia.org/wiki/Cầu_Giấy_(phường)", "trich": "Phường Cầu Giấy ... theo Nghị quyết 1656/NQ-UBTVQH15"}
+      ],
+      "de_xuat": "Ghi chú rằng nay 'Cầu Giấy' là tên một phường (kế thừa tên quận cũ) - càng minh hoạ điểm bài dạy: cùng một chữ có thể là phường hoặc quận cũ, quy tắc vị trí không phân biệt được. Đổi cột hỏi thành 'Phường' hoặc giải thích hai cách hiểu.",
+      "ghi_chu": "Quận Cầu Giấy không còn; phường Cầu Giấy mới gồm một phần Dịch Vọng, Dịch Vọng Hậu, Quan Hoa, Yên Hòa, Mỹ Đình 1, Mỹ Đình 2. Trang nguồn ghi ngày 16/6/2025 (ngày ban hành nghị quyết); hiệu lực theo các nguồn khác là 1/7/2025. Đáp án của practicePrompt (cột thứ hai có thể là cột phường) vẫn đúng về logic tách cột."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "them-phan-gioi-thieu-va-dich-vu",
+    "where": "quiz[3].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: cụm 'thay vì đọc dò cả đoạn' dạy rằng danh sách AI tự báo thay được việc đọc lại, mâu thuẫn với chính bài: flow sections[5] bước 4 'Đọc bản gốc và bản mới', feynman 'So bản gốc và bản mới', closing 'so lại với bản gốc', và scenario s1->s2 chỉ phát hiện được 'sửa chữa trang phục' sau khi 'đọc lại đoạn một lần'. Bản mẫu 'good' của aiLab cũng cho thấy danh sách tự báo không đủ. Bài 2526 (quiz[2]) dạy 'Hỏi lại AI không phải kiểm chứng'. Tuy vậy mức High là quá: trong bốn phương án, phương án được khoá vẫn là phương án tốt nhất (ba phương án kia sai rõ), và explanation đã nói nhẹ hơn ('điểm bắt đầu kiểm'). Cách sửa: viết lại option theo kiểu 'có sẵn từng chỗ để đối chiếu, rồi vẫn đọc lại cả đoạn', không đổi đáp án.",
+    "bang_chung": "Gốc aiLab 'tiem may Huong nhan may ao dai va sua quan ao tu nam 2015. Chi Huong lam moi mon deu' -> bản good thêm dấu cho 16 từ (tiệm, Hương, nhận, áo, dài, và, sửa, quần, áo, từ, năm, Chị, làm, mọi, món, đều). Danh sách 'Các chỗ đã sửa' chỉ nêu 'tiệm may Hương', 'áo dài', tức 4/16 từ; 12 từ không được liệt kê. Scenario s2: thay đổi không khai chỉ lộ ra ở lựa chọn 'rồi đọc lại đoạn một lần'."
+  },
+  {
+    "slug": "them-phan-gioi-thieu-va-dich-vu",
+    "where": "quiz[2].explanation (câu cuối)",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Nói tuyệt đối 'AI không tự đi kiểm tra ... trên mạng' là sai về mặt sự thật: ChatGPT và Claude, khi bật tìm kiếm, có thể tự tra web. Nhưng đây chỉ là lý do phụ để loại một distractor. Đáp án khoá (index 1) đúng, và việc loại 'đã kiểm tra trên mạng nên chắc đúng' vẫn đúng, vì kết quả tra web không phải là kiểm với sự thật của tiệm. Người học không bị chấm sai. Vì vậy mức High bị thổi phồng; Low là hợp lý. Đề xuất sửa chỉ lý do, như người audit nêu.",
+    "bang_chung": "help.openai.com/en/articles/9237897: \"ChatGPT may search the web automatically when your question would benefit\"; claude.com/blog/web-search: \"When applicable, Claude will search the web to inform its response.\" (đã tự fetch cả hai)"
+  }
+]

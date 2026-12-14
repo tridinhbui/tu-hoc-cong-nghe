@@ -1,0 +1,122 @@
+{
+  "slug": "noi-chuyen-chuyen-giao-khach-khong-phai-ke-lai-tu-dau",
+  "id": 2612,
+  "unit": "L143-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].responses[2].text",
+      "quote": "(Bot không có khung và tự thêm kết luận 'hỏng mạch', 'đòi bồi thường' mà khách chưa từng nói.)",
+      "loai": "ky-thuat",
+      "vi_sao": "AiLabBlock.tsx chọn phản hồi đầu tiên mà mọi phần trong requires đều good, còn lại rơi vào phản hồi cuối. Người học chọn đúng 'facts' và 'length' nhưng sai 'format' sẽ thấy lời nhận xét 'tự thêm kết luận' dù họ đã chọn đúng câu cấm thêm kết luận; chọn đúng 'format' + 'length' mà sai 'facts' thì thấy 'không có khung' dù đã chọn khung. Phản hồi mô phỏng mâu thuẫn với chính lựa chọn của người học.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi riêng cho requires ['facts','length'] và ['format','length'], hoặc viết phản hồi cuối trung tính với 'hoặc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].responses[1].text",
+      "quote": "và đã thử nhiều cách khác trước đó.",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi cho tổ hợp đúng khung + đúng nguồn dữ kiện nhưng thiếu giới hạn độ dài lại chứa nội dung bịa/mơ hồ ('các lần trước trong tuần cũng không rõ kết quả', 'đã thử nhiều cách khác') - đó là lỗi của phần nguồn dữ kiện, không phải của độ dài. Người học rút ra nhân quả sai: không giới hạn độ dài thì bot bịa.",
+      "nguon": null,
+      "de_xuat": "Cho phản hồi này dài nhưng chỉ chứa dữ kiện thật của đoạn chat (thời điểm từng tin, lời khách nguyên văn), để thấy cái giá là đọc lâu chứ không phải sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.text",
+      "quote": "Bạn đọc tiếp và thấy bản tóm tắt thiếu việc khách đã báo hôm qua qua kênh khác.",
+      "loai": "su-pham",
+      "vi_sao": "Chi tiết này mở ra một giới hạn thật của tóm tắt (thiếu thông tin từ kênh khác) nhưng không lựa chọn nào xử lý nó và thân bài không nói gì về việc bổ sung; người học không biết phải làm gì với nó.",
+      "nguon": null,
+      "de_xuat": "Hoặc bỏ câu này, hoặc thêm lựa chọn 'nhắc khách: em thấy hôm qua chị đã báo qua kênh X' và một câu trong thân bài về việc gộp lịch sử nhiều kênh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Tên món, vấn đề của khách và điều khách đã thử",
+      "loai": "quiz",
+      "vi_sao": "Đáp án là phương án ngắn duy nhất (46 so với 64–65 ký tự); quiz[1] (48 so với 52–64) và practicePrompt (58 so với 60–61) cũng vậy - loại phương án ngắn nhất là đoán trúng ba câu.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn bằng sai lầm thật hoặc viết đáp án đủ mệnh đề cùng dải; không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì bot bắt buộc phải kể lại mọi việc khách đã từng làm trong đời",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, không phải sai lầm người học mắc; tương tự quiz[3].options[0] 'Bản dài chỉ có lỗi khi khách đọc được tin nhắn đó trên điện thoại' và quiz[3].options[2] về giới hạn 140 ký tự.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu lầm thật, ví dụ 'Để nhân viên biết khách rành kỹ thuật hay không mà chọn cách giải thích'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba dòng tóm tắt",
+      "loai": "bien-tap",
+      "vi_sao": "Hai heading của bài ('Ba dòng tóm tắt', 'Thử: bạn là người nhận chuyển giao') đều là nhãn, không phải mệnh đề; đọc riêng heading không ra mạch lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Ví dụ 'Ba dòng đủ để người nhận khỏi hỏi lại' và 'Giữ chữ của khách, bỏ kết luận của bot'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "em thấy chị mua nồi 5 lít, đèn báo nhấp nháy, chị đã thử cắm ổ khác. Em kiểm tra giúp chị ngay ạ",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở đầu này lặp gần nguyên văn ở sections[9].nodes.s1.choices[1].label, nên scenario lộ đáp án; công thức 'món, vấn đề, điều đã thử' lặp ở diagram, keyTakeaways[1], summary.formula và closing[0].",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample hoặc scenario dùng một sản phẩm/tình huống khác để người học tự áp khung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "tên món, vấn đề và điều khách đã thử",
+      "loai": "bien-tap",
+      "vi_sao": "'Món' dùng cho cả nồi chiên, máy lọc nước; tự nhiên hơn là 'sản phẩm' hoặc 'món hàng'.",
+      "nguon": null,
+      "de_xuat": "Dùng 'sản phẩm/đơn hàng' ở các chỗ không phải đồ ăn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] aiLab.responses",
+      "ket_qua": "lech",
+      "ghi_chu": "Không có mã chạy được. Đối chiếu logic AiLabBlock.tsx dòng 82: tổ hợp facts+length (format sai) và format+length (facts sai) rơi vào responses[2], nhận xét không khớp lựa chọn."
+    },
+    {
+      "where": "sections[9] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đồ thị s1→bad_ask/s2, s2→good/bad_repeat: không ngõ cụt, không vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Giải thích được vì sao từng dòng tóm tắt có mặt (điều đã thử loại trừ nguyên nhân, chữ của khách giữ manh mối) và câu quiz 'đèn nhấp nháy thành máy hỏng' là câu chẩn đoán tốt.",
+  "giong_van": "Câu ngắn, ví dụ nhất quán; heading chỉ là nhãn và cùng một ví dụ nồi chiên lặp ở hầu như mọi trường."
+}

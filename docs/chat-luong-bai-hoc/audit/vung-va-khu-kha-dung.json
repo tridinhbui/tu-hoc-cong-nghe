@@ -1,0 +1,158 @@
+{
+  "slug": "vung-va-khu-kha-dung",
+  "id": 324,
+  "unit": "L029-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì việc thử giúp đo được chính xác thời gian mà quá trình chuyển đổi cần hoàn tất",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: lời giải tự nhận đây là \"lợi ích phụ\", trong khi câu hỏi \"Vì sao cần thử…\" không giới hạn ở lý do chính.",
+      "nguon": null,
+      "de_xuat": "Thêm \"chủ yếu\" vào câu hỏi, hoặc thay nhiễu bằng sai lầm thật (ví dụ \"Vì cấu hình chuyển đổi chỉ có hiệu lực sau lần chạy thử đầu tiên\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[15].lines[0]",
+      "quote": "Và thử kích hoạt chuyển đổi dự phòng, đừng chỉ cấu hình nó.",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm bị hỏi ở quiz[4] (thử chuyển đổi dự phòng) chỉ xuất hiện ở closing, keyTakeaways và application, không có trong thân bài. Heading sections[8] \"Hai việc cụ thể\" hứa hai việc nhưng chỉ dạy một (chọn vùng); việc thứ hai bị đẩy xuống closing.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[9] một đoạn về thử chuyển đổi dự phòng (vì sao cấu hình đúng vẫn hỏng lúc chạy thật), không cần thêm khối.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Nhà cung cấp có thể đặt hai máy trên cùng một máy chủ vật lý nên không tách biệt được",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: hai máy ảo cùng một khu có thể nằm trên cùng máy chủ vật lý — nhà cung cấp có hẳn tính năng nhóm đặt máy kiểu trải rộng (spread placement group) để tránh chuyện này. Đây là rủi ro thật, chỉ hẹp hơn đáp án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ \"Hai máy cùng khu không gọi được nhau qua mạng nội bộ\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "sự cố ở mức khu vực hay ở mức toàn nhà cung cấp thì cần nhiều vùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Sự cố ở mức toàn nhà cung cấp (ví dụ lỗi tầng điều khiển toàn cầu) đánh vào mọi vùng cùng lúc; nhiều vùng không chống được, phải là nhiều nhà cung cấp hoặc phương án ngoài đám mây.",
+      "nguon": null,
+      "de_xuat": "\"sự cố ở mức khu vực thì cần nhiều vùng; sự cố toàn nhà cung cấp thì nhiều vùng cũng không đủ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nhờ vậy bạn chạy được cơ sở dữ liệu đồng bộ giữa hai khu mà không phải trả giá bằng tốc độ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: sao chép đồng bộ giữa hai khu vẫn cộng thêm khoảng một tới vài mili giây vào mỗi lần ghi, và dữ liệu đi giữa các khu thường bị tính phí. Scenario node region lặp lại \"mà không chậm đi\".",
+      "nguon": null,
+      "de_xuat": "\"…mà chỉ trả thêm khoảng một mili giây cho mỗi lần ghi\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Khu khả dụng là một trung tâm dữ liệu riêng biệt nằm bên trong một vùng địa lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giản hoá không báo trước: một khu khả dụng thường gồm một hoặc nhiều trung tâm dữ liệu có điện và mạng dự phòng riêng; đồng nhất khu với một toà nhà sẽ lệch khi người học đọc tài liệu nhà cung cấp.",
+      "nguon": null,
+      "de_xuat": "\"một hoặc vài trung tâm dữ liệu có điện và mạng độc lập\" ở comparison sections[2] và quiz[0].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].right.label",
+      "quote": "Khu khả dụng",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không lần nào nêu thuật ngữ gốc region và availability zone (AZ), trong khi đó là chữ người học thấy ở mọi bảng chọn mà lead nhắc tới.",
+      "nguon": null,
+      "de_xuat": "\"Vùng (region)\", \"Khu khả dụng (availability zone, AZ)\" ở lần xuất hiện đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai mức",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn chứ không phải mệnh đề (chuẩn mục 2 luật 2); cùng với \"Hai việc cụ thể\", đọc riêng các heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ \"Vùng chống thiên tai, khu chống mất điện một toà nhà\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Chọn vùng theo vị trí NGƯỜI DÙNG",
+      "loai": "ky-thuat",
+      "vi_sao": "Bỏ sót tiêu chí thường đứng trước độ trễ: yêu cầu pháp lý về nơi lưu dữ liệu. Người học có thể chọn vùng gần nhưng vi phạm quy định lưu trữ dữ liệu của khách hàng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: nếu có quy định nơi lưu dữ liệu thì nó là ràng buộc trước, độ trễ là tiêu chí tối ưu trong phạm vi đó.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "đồng bộ cơ sở dữ liệu qua hàng nghìn kilomet buộc bạn chọn giữa chờ đợi và chấp nhận dữ liệu lệch nhau tạm thời",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn ở quiz[2].explanation và scenario node multi; \"nhiều khu trong một vùng là điểm cân bằng\" lặp ở sections[6], feynman.oneLiner và sim.task.",
+      "nguon": null,
+      "de_xuat": "Giữ một lần ở thân bài; ở các vị trí sau thêm góc nhìn mới (ví dụ con số độ trễ ghi đồng bộ qua hai vùng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].task",
+      "quote": "Mã khởi đầu nhân độ sẵn sàng thay vì nhân xác suất hỏng.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài cho sẵn cả ba công thức và nói thẳng lỗi của mã khởi đầu, nên bài tập là chép công thức vào mã; phần hiểu (vì sao cùng khu bị chặn trên bởi khu) nằm ở explanation chứ không ở việc học viên phải làm.",
+      "nguon": null,
+      "de_xuat": "Chỉ cho công thức n bản sao, để người học tự dựng công thức hai tình huống khu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[14] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy python3: 98.0100% cho 2 bản sao - trượt như mong đợi."
+    },
+    {
+      "where": "sections[14] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: khớp expectedOutput; đã tính lại 0,01099 và ≈0,000121 trong explanation, đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Gần nhau nên độ trễ chỉ khoảng một mili giây — độ trễ khứ hồi giữa các khu khả dụng hiện được nhà cung cấp công bố là bao nhiêu?",
+    "các vùng mới thường thiếu một số dịch vụ — còn đúng ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập độ sẵn sàng cho thấy bằng số vì sao hai bản cùng khu bị chặn trên bởi chính khu đó, một cơ chế hiếm khi được dạy rõ.",
+  "giong_van": "Tiếng Việt tự nhiên, ví dụ kho hàng dễ hiểu, nhưng heading dạng nhãn và thiếu thuật ngữ gốc region/AZ."
+}

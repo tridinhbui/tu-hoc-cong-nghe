@@ -1,0 +1,128 @@
+{
+  "slug": "tu-sang-loc-toi-uu-tien-sua-dich-vu",
+  "id": 1231,
+  "unit": "L043-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Điểm nhân với mức độ quan trọng của dịch vụ",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức trung tâm của bài được phát biểu là 'điểm nhân mức độ quan trọng' ở đáp án quiz[4], comparison (sections[8].right.text 'Sắp theo điểm nhân mức độ quan trọng'), closing, keyTakeaways và lựa chọn đúng của scenario. Với thang 'càng thấp càng tệ', nhân thẳng điểm với mức quan trọng xếp NGƯỢC: hai dịch vụ cùng quan trọng 5, điểm 20 và 60 cho 100 và 300, dịch vụ khoẻ hơn lên đầu. Chỉ chart caption và lời giải practicePrompt dùng đúng đại lượng 'thiếu hụt = 100 trừ điểm'. Người học làm theo câu khẩu hiệu sẽ lập danh sách sai.",
+      "nguon": null,
+      "de_xuat": "Thống nhất mọi chỗ thành 'thiếu hụt điểm (100 − điểm) nhân mức độ quan trọng', và dạy định nghĩa thiếu hụt trong thân bài trước chart.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì nó làm chậm từng thay đổi nhỏ",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections[6]) viết 'nó chậm và gần như không nhìn thấy được, nên nó khó sống sót qua những quý mà đội bị ép tiến độ' - tức chính bài nêu 'chậm' là một nửa lý do. Một người đọc kỹ bảo vệ được nhiễu này; lời giải chỉ nói vế 'không nhìn thấy'.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một nguyên nhân bài không nêu, hoặc sửa câu thân bài để 'chậm' rõ là chậm cải thiện chứ không phải lý do bị cắt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba điểm kia đều đúng và đều là nhược điểm thật",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận cả ba nhiễu là nhược điểm thật của cách đặt ngưỡng, nhưng thân bài không dạy cả ba nhược điểm đó, cũng không dạy tiêu chí 'xử lý được bằng điều chỉnh quy trình' để xếp hạng 'lớn nhất'. Câu hỏi thành câu đoán ý tác giả.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng nhận định sai thật (vd. 'nó bỏ sót dịch vụ dưới ngưỡng'), hoặc dạy phép phân biệt nhược điểm 'nằm trong định nghĩa' ở sections[2].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Điểm nhân với mức độ quan trọng của dịch vụ",
+      "loai": "quiz",
+      "vi_sao": "Mẹo độ dài: đáp án đúng là phương án ngắn nhất duy nhất ở quiz[0] (38 ký tự so với 71-79), quiz[2], quiz[4], practicePrompt và câu mở đầu; không câu nào đáp án dài nhất. Loại trừ theo độ dài cho điểm cao mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn nhất hoặc viết thêm mệnh đề cho đáp án đúng ở vài câu để phân bố về gần may rủi, giữ dải ±20%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "mỗi thay đổi thường ngày đều phải không làm ba trụ cột xấu đi",
+      "loai": "su-pham",
+      "vi_sao": "'Ba trụ cột' xuất hiện ở thân bài, scenario và quiz nhưng bài không nhắc lại đó là gì; định nghĩa nằm ở bài trước (danh-gia-ba-tru-cot-cua-mot-dich-vu). Người vào thẳng bài này gặp tiền đề chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một mệnh đề nhắc ba trụ cột ngay ở lead hoặc câu đầu sections[6].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[1]",
+      "quote": "Điểm số là triệu chứng; điểm nhân mức độ quan trọng mới là hậu quả.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn keyTakeaways[1] 'Điểm là triệu chứng; điểm nhân mức độ quan trọng mới là hậu quả'; closing[0] lặp ý whyItMatters ('công sức bỏ đi'), lead lặp keyTakeaways[0]. Sáu trường lặp lại thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới (vd. giới hạn của việc chấm mức quan trọng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Sự cố là tích của khả năng hỏng và hậu quả khi hỏng",
+      "loai": "ky-thuat",
+      "vi_sao": "Tích của xác suất và hậu quả là RỦI RO (kỳ vọng thiệt hại), không phải 'sự cố'. Dùng sai thuật ngữ ở đúng chỗ bài giải thích cơ chế.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Rủi ro (risk) là tích của khả năng hỏng và hậu quả khi hỏng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.action",
+      "quote": "Gán mức độ quan trọng từ 1 tới 5 cho từng dịch vụ đội bạn đang giữ.",
+      "loai": "bien-tap",
+      "vi_sao": "Chart caption chấm mức quan trọng 'từ 1 đến 10', practicePrompt dùng 1 và 5, summary.action nói 1 tới 5. Thang không nhất quán trong cùng bài.",
+      "nguon": null,
+      "de_xuat": "Chọn một thang và dùng xuyên suốt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[2].options[3]",
+      "quote": "Six months is long enough for services",
+      "loai": "ban-dich",
+      "vi_sao": "Phương án EN bị cắt cụt thành câu vô nghĩa (bản Việt: 'Sáu tháng là quá dài nên các dịch vụ đã xanh kịp xuống cấp trở lại'); en:quiz[0].options[0] 'It takes no account of the cost' và en:quiz[2].options[0] cũng bị rút gọn mất nửa ý. Nhiễu cụt bị loại ngay, câu thành ít phương án hơn. en:openingOptions[0] còn bỏ chữ 'thấp' khiến công thức càng sai nghĩa. Khoá đáp án EN đúng ở cả 5 câu.",
+      "nguon": null,
+      "de_xuat": "Dịch đủ ý từng phương án theo bản Việt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có mã. Tính lại chart: thiếu hụt 60/50/20/30 nhân quan trọng 1/2/8/10 = 60/100/160/300, khớp caption; practicePrompt 80×1=80, 40×5=200 đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chart và practicePrompt cho thấy bằng số cụ thể vì sao danh sách theo điểm và theo hậu quả cho hai thứ tự khác nhau.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng giải thích cho đồng nghiệp; heading 'Cách một/hai/ba' là nhãn song song hơn là mạch lập luận và nhiều câu chốt lặp giữa các trường."
+}

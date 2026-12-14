@@ -1,0 +1,136 @@
+{
+  "slug": "quyen-rieng-tu-va-nghia-vu",
+  "id": 139,
+  "unit": "L007-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "chúng chỉ có nghĩa sau khi đã trả lời câu đầu tiên",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án bằng vị trí: sau khi dựng, đáp án đúng ('Dữ liệu này có nên tồn tại...') nằm ở chỉ số 3, còn phương án đầu tiên người học thấy là 'Dữ liệu này được lưu ở khu vực địa lý nào'. Người học đọc 'câu đầu tiên' sẽ hiểu sai.",
+      "nguon": null,
+      "de_xuat": "Viết 'sau khi đã trả lời câu hỏi có nên giữ dữ liệu hay không'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao thời hạn lưu trữ lại là một biện pháp quan trọng?",
+      "loai": "quiz",
+      "vi_sao": "Lý do được hỏi ('dữ liệu hết mục đích chỉ còn lại phần rủi ro') không được dạy trong thân bài hiển thị: comparison chỉ nêu 'giữ bao lâu', còn ý huỷ hồ sơ đã hết mục đích chỉ có trong feynman (nằm trong mục gập) và trong chính lời giải.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout sections[5] hoặc comparison.right.text bằng một câu: hết mục đích thì trường đó không còn lợi ích mà vẫn nằm trong phạm vi mọi vụ rò rỉ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Quyền của người dùng gồm xem, sửa và xoá - và phải thực hiện được, không chỉ ghi trong chính sách.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá thành danh sách đóng: GDPR và Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 còn có quyền được biết, đồng ý và rút lại đồng ý, hạn chế xử lý, phản đối, (GDPR) chuyển dữ liệu. Bài đặt tên 'nghĩa vụ' nhưng không nêu quy định nào; bài 39 cùng lộ trình thì nêu Luật 91/2025.",
+      "nguon": null,
+      "de_xuat": "Viết 'trong đó ba quyền kỹ sư phải xây được là xem, sửa, xoá' và dẫn tới Luật 91/2025 (hoặc bài du-lieu-ca-nhan-va-toi-thieu-hoa).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba câu còn lại đều là câu hỏi bảo mật",
+      "loai": "ky-thuat",
+      "vi_sao": "'Dữ liệu này được lưu ở khu vực địa lý nào' không chỉ là câu hỏi bảo mật: chuyển dữ liệu cá nhân ra nước ngoài là nội dung của luật dữ liệu cá nhân (GDPR Chương V, Luật 91/2025). Đáp án khoá vẫn đúng, nhưng lời giải phân loại sai.",
+      "nguon": null,
+      "de_xuat": "Viết 'Ba câu còn lại hỏi về cách giữ, không hỏi có nên giữ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.logs.text",
+      "quote": "Nhật ký truy vết là bằng chứng bảo mật và bạn vừa phá nó",
+      "loai": "su-pham",
+      "vi_sao": "Kết cục xấu dạy rằng nhật ký phải được giữ nguyên, mâu thuẫn với chính luận điểm của bài (mỗi trường dữ liệu cá nhân cần mục đích và thời hạn). Nhật ký chứa mã người dùng là dữ liệu cá nhân, được giữ vì mục đích bảo mật nhưng với thời hạn riêng; điều sai là xoá tay để lấp chỗ thiếu, không phải việc nhật ký chịu thời hạn.",
+      "nguon": null,
+      "de_xuat": "Sửa câu: nhật ký được giữ có mục đích và có thời hạn riêng nên ghi trong chính sách; xoá tay từng dòng phá tính toàn vẹn của nó mà vẫn bỏ sót bản sao lưu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Cách xử lý thực tế là gắn thời hạn cho chính bản sao lưu và nói rõ điều đó trong chính sách.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu sai lầm thường gặp quan trọng nhất của cách làm này: khôi phục từ một bản sao lưu chưa hết hạn sẽ làm người dùng đã xoá 'sống lại'. Cần một danh sách đã xoá được áp lại sau mỗi lần khôi phục, và bản sao lưu phải được để ngoài mọi việc dùng thường ngày cho tới khi hết hạn.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout sections[5] bằng một câu về việc áp lại danh sách xoá khi khôi phục.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "In từng kho theo mẫu: ban_sao_luu: het han sau 35 ngay, hoặc co_so_du_lieu_chinh: xoa ngay.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chỉ là một if/else theo None với mẫu in đã cho sẵn; không đòi hiểu gì về quyền xoá ngoài đề bài. Đề cũng cho sẵn hai mẫu đầu ra, nên lỗi của starter lộ ngay khi đọc đề.",
+      "nguon": null,
+      "de_xuat": "Cho starter một lỗi gắn với kỹ năng: ví dụ tính ngày dữ liệu biến mất hẳn = max thời hạn các kho, hoặc báo 'hoàn tất' trong khi còn kho chưa hết hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].oneLiner",
+      "quote": "Bảo vệ tốt một thứ không nên giữ vẫn là một vấn đề; câu hỏi riêng tư đứng trước câu hỏi bảo mật.",
+      "loai": "bien-tap",
+      "vi_sao": "closing.lines[0] chép gần nguyên văn câu này; cùng ý còn ở whyItMatters, explanation, summary.keyIdea, realWorldExample và quiz[3].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới (ví dụ chi phí của một trường dữ liệu theo thời gian).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai câu hỏi khác nhau",
+      "loai": "bien-tap",
+      "vi_sao": "Bài nhảy từ 'bảo mật khác riêng tư' sang 'quyền của người dùng' mà không có phần giải thích mục đích và thời hạn lưu cho từng trường, dù quiz[1] và quiz[4] hỏi đúng hai điều đó; không có paragraph nào, chuỗi comparison → heading → list không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list sections[4] thành paragraph: mục đích và thời hạn cho từng trường, rồi ba quyền như hệ quả.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 'ban_sao_luu: xoa ngay' ở dòng cuối, trượt expectedOutput như mong đợi."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng ba dòng của expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Quyền của người dùng gồm xem, sửa và xoá — danh sách quyền của chủ thể dữ liệu theo Luật 91/2025/QH15 (hiệu lực 01/01/2026) gồm những quyền nào?",
+    "Cách xử lý thực tế là gắn thời hạn cho chính bản sao lưu và nói rõ điều đó trong chính sách. — Luật 91/2025 và văn bản hướng dẫn có chấp nhận việc dữ liệu còn trong bản sao lưu tới khi hết hạn sau một yêu cầu xoá không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ ngày sinh so với 'đủ mười tám tuổi' và scenario lần theo bản sao lưu, kho báo cáo, đối tác cho thấy cụ thể vì sao xoá ở bảng chính chưa phải là xoá.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng không có paragraph nào và câu 'bảo vệ tốt thứ không nên giữ' lặp ở sáu bảy trường."
+}

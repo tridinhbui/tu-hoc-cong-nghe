@@ -1,0 +1,117 @@
+{
+  "slug": "mini-du-an-kich-ban-them-ngay-gio-vao-dong-moi",
+  "id": 2454,
+  "unit": "L127-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Bỏ qua múi giờ có thể lệch giờ so với nơi bạn làm việc.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải loại phương án nhiễu vì bỏ qua múi giờ, nhưng đáp án được khoá cũng không nhắc múi giờ. Thân bài không dạy múi giờ của kịch bản (Session.getScriptTimeZone) khác múi giờ của bảng.",
+      "nguon": null,
+      "de_xuat": "Thêm múi giờ vào đáp án ('theo giờ Việt Nam') hoặc bỏ lý do múi giờ khỏi lời giải; dạy một câu về múi giờ trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Kịch bản chạy với mỗi lần sửa ô",
+      "loai": "ky-thuat",
+      "vi_sao": "onEdit chỉ chạy khi người dùng sửa tay; thay đổi do biểu mẫu, kịch bản khác hay API ghi vào không kích hoạt nó. Khi dán hoặc kéo điền nhiều ô một lúc, sự kiện mang cả vùng và e.value không có giá trị, nên điều kiện 'giá trị mới là Đã xong' bỏ sót cả loạt dòng. Đây là trường hợp nên có trong danh sách thử.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout 'Bẫy': dán nhiều dòng cùng lúc và trạng thái đổi bởi biểu mẫu/kịch bản khác; thêm 'dán ba dòng Đã xong cùng lúc' vào bước thử ở flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "Từ yêu cầu tới kịch bản đã thử",
+      "loai": "su-pham",
+      "vi_sao": "Mini dự án về một kịch bản mà người học không bao giờ thấy kịch bản: không có khối code nào cho thấy ba điều kiện nằm ở đâu trong mã, nên bước 'Đọc bằng năm câu hỏi' không có gì để đọc.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code ngắn (8-10 dòng onEdit) có chú thích từng điều kiện, đặt sau scenario để không đổi vị trí khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "là ngày bạn thật sự cần",
+      "loai": "su-pham",
+      "vi_sao": "Không nói giới hạn của điều kiện ô trống: việc bị mở lại thật (phát hiện lỗi) rồi xong lần nữa sẽ giữ ngày xong cũ, sai. Bài chỉ coi đổi đi đổi lại là đổi nhầm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: nếu nhóm có mở lại việc thật, hoặc xoá ô E khi trạng thái rời 'Đã xong', hoặc ghi thêm cột 'Lần xong cuối'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Viết yêu cầu với ba điều kiện và dạng ngày giờ.",
+      "loai": "bien-tap",
+      "vi_sao": "List nhắc lại flow sections[4] và diagram, rồi đứng sát khối closing - hai khối liệt kê liền nhau không đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph về cách đọc kết quả thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Viết yêu cầu có điều kiện",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài, là một nhãn chứ không phải mệnh đề; phần thử đường quay lại không có heading.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề ('Kịch bản nghe mọi lần sửa, nên điều kiện phải tự lọc') và thêm heading cho phần thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "lead",
+      "quote": "Mini dự án này gom mọi điều đã học vào một kịch bản nhỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý với whyItMatters ('ví dụ nhỏ nhất gom đủ bài học của chặng').",
+      "nguon": null,
+      "de_xuat": "Giữ một chỗ, chỗ kia thêm góc nhìn khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Ghi lại ngày mỗi lần bảng được mở",
+      "loai": "quiz",
+      "vi_sao": "33 ký tự cạnh hai phương án 62-64 ký tự, lệch dải độ dài luật 6.",
+      "nguon": null,
+      "de_xuat": "Kéo dài bằng chính sai lầm: 'Ghi lại ngày mỗi lần bảng được mở để ngày luôn là ngày mới nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code hay exercise; aiLab chỉ là văn bản mô phỏng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ba điều kiện được giải thích bằng hậu quả khi thiếu từng cái, và phép so sánh máy chấm công khớp đúng điều kiện ô trống.",
+  "giong_van": "Rõ và tự nhiên, nhưng dàn ý một heading dạng nhãn và list cuối chép lại flow."
+}

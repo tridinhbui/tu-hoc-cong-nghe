@@ -1,0 +1,161 @@
+{
+  "slug": "ten-mien-va-he-thong-ten-mien",
+  "id": 291,
+  "unit": "L025-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia lần lượt mô tả bản ghi bí danh, bản ghi thư điện tử và bản ghi văn bản",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo thứ tự ('lần lượt'), nhưng thứ tự phương án đã bị đảo lúc dựng: options[0] là bản ghi văn bản, options[1] là bí danh, options[2] là thư - không khớp thứ tự lời giải nói.",
+      "nguon": null,
+      "de_xuat": "Viết lời giải không phụ thuộc vị trí: 'Các phương án còn lại mô tả bản ghi TXT, CNAME và MX ...' gắn với nội dung từng câu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Nó chỉ dùng được cho tên miền phụ chứ không dùng được cho tên miền chính",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu cũng đúng: CNAME không được đặt ở tên miền gốc (apex) vì không được cùng tồn tại với bản ghi SOA/NS (RFC 1034, RFC 1912); các nhà cung cấp phải dùng ALIAS/ANAME/CNAME flattening để vòng qua. Bài dns-tu-ten-mien-toi-dia-chi-ip còn nói thẳng 'có vài chỗ không dùng CNAME được - điển hình là tên miền gốc'. Thân bài không nêu giới hạn này, nên người học làm theo lời khuyên 'trỏ tới tên miền của nền tảng' cho tên miền gốc sẽ bị nhà cung cấp từ chối.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng sai lầm thật (ví dụ 'Nó nhanh hơn vì không cần tra thêm vòng nào'); thêm vào sections[3] một câu: tên miền gốc không đặt CNAME được, nên dùng A hoặc ALIAS mà nhà cung cấp hỗ trợ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Đó là số phút thay đổi của bạn sẽ mất để có hiệu lực.",
+      "loai": "ky-thuat",
+      "vi_sao": "TTL tính bằng GIÂY (chính khối code sections[10] ghi 'TTL còn lại (giây)' và bài tập dùng ttl: 300 theo giây). Người học đọc 3600 thành 3600 phút sẽ tưởng phải chờ 60 giờ. Ngoài ra TTL là thời gian tối đa một bản ghi cũ còn được dùng, không phải thời gian chắc chắn phải chờ.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Đó là số giây tối đa một bản ghi cũ còn được nơi khác dùng sau khi bạn đổi.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Bật khoá chuyển nhượng, để không ai chuyển tên miền đi nếu chiếm được tài khoản của bạn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khoá chuyển nhượng (clientTransferProhibited) thường do chính chủ tài khoản tắt được trong bảng điều khiển nhà đăng ký; kẻ chiếm được tài khoản có thể tắt khoá và lấy mã chuyển nhượng. Nó chặn chuyển nhượng trái phép từ bên ngoài, không chặn người đã vào được tài khoản. Bảo vệ thật trước chiếm tài khoản là xác thực hai yếu tố và registry lock - bài không nhắc. Đáp án quiz[3] ('nếu chiếm được tài khoản của bạn') dạy đúng ngộ nhận này.",
+      "nguon": null,
+      "de_xuat": "Sửa: 'Bật khoá chuyển nhượng để không ai chuyển tên miền đi mà không qua tài khoản của bạn, và bật xác thực hai yếu tố cho chính tài khoản đó'; sửa đáp án quiz[3] tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].steps[4].detail",
+      "quote": "Chỉ khi tra trực tiếp vẫn ra địa chỉ cũ thì mới là cấu hình sai.",
+      "loai": "ky-thuat",
+      "vi_sao": "dig mặc định và dig @1.1.1.1 hỏi một máy chủ phân giải đệ quy, vốn có bộ đệm riêng và có thể vẫn trả bản cũ tới hết TTL - đó không phải cấu hình sai. Chỉ hỏi máy chủ tên miền có thẩm quyền (dig @ns1.<nhà cung cấp> hoặc dig +trace) mới kết luận được. Bài không dạy khái niệm máy chủ có thẩm quyền, nên quy tắc này dẫn tới chẩn đoán sai và 'đổi tiếp' - đúng điều bài cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Hỏi thẳng máy chủ tên miền có thẩm quyền (dig @ns... hoặc dig +trace); nếu nó vẫn ra địa chỉ cũ thì mới là cấu hình sai'; thêm dòng dig +trace vào khối code.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Từ một cái tên tới một địa chỉ, và vì sao thay đổi không có hiệu lực ngay.",
+      "loai": "su-pham",
+      "vi_sao": "Phụ đề hứa con đường từ tên tới địa chỉ, nhưng thân bài không giải thích chuỗi phân giải (máy chủ phân giải, gốc, TLD, máy chủ có thẩm quyền) - chỉ nêu 'chuỗi máy chủ tên miền' trong diagram. Cơ chế duy nhất được giải thích từng bước là lưu tạm.",
+      "nguon": null,
+      "de_xuat": "Thêm một flow hoặc paragraph ngắn về chuỗi phân giải trước sections[4], và gọi tên máy chủ có thẩm quyền để dùng lại ở flow gỡ lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[1]",
+      "quote": "Bản ghi bí danh: trỏ tên miền tới một TÊN MIỀN khác",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài dùng 'bản ghi bí danh', 'bản ghi thư', 'thời hạn sống' mà không kèm CNAME, MX, TTL; khối code, bài tập và sim lại dùng CNAME/TTL/MX. Người học phải tự ghép hai bộ tên, và giao diện nhà cung cấp chỉ hiện tên tiếng Anh.",
+      "nguon": null,
+      "de_xuat": "Viết 'Bản ghi CNAME (bí danh)', 'MX', 'TXT', 'thời hạn sống (TTL)' ngay lần đầu xuất hiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Bản ghi được lưu tạm ở rất nhiều nơi: trình duyệt, hệ điều hành, máy chủ tên miền của nhà mạng.",
+      "loai": "bien-tap",
+      "vi_sao": "Callout chép gần nguyên văn explanation của câu mở đầu; closing[0] chép nguyên quiz[3].explanation; sections[3] chép quiz[2].explanation; comparison chép quiz[4].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới, và cho các lời giải quiz dạy thêm thay vì lặp thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao nên dùng công cụ tra cứu tên miền khi gỡ lỗi thay vì mở trình duyệt?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối dig và bài tập JavaScript về bộ đệm TTL nhưng không câu quiz nào đọc đầu ra dig hay dự đoán đầu ra của phanGiai.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: cho đầu ra 'vi-du.vn. 120 IN A 203.0.113.10' sau khi đổi, hỏi tối đa bao lâu nữa máy phân giải này mới hỏi lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Phần lớn sự cố tên miền không phải lỗi cấu hình mà là hiểu sai về thời gian",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định tỷ lệ không có nguồn, lặp lại ở summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Viết mềm hơn: 'Rất nhiều lần hoảng vì tên miền là do chưa hiểu thời gian lưu tạm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "bash dig cần mạng nên không chạy; cú pháp +short, +noall +answer, @1.1.1.1 và kiểu bản ghi sau tên đều hợp lệ."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: in 'vi-du.vn' rồi '(đệm)' mãi - không khớp expectedOutput, starter trượt đúng; chỉ sửa một trong hai lỗi (CNAME hoặc hết hạn) vẫn trượt."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: khớp expectedOutput. Lời giải không lưu đệm chính bản ghi CNAME (ttl 3600), chỉ lưu bản ghi A - đơn giản hoá chấp nhận được vì kết quả cuối giống."
+    },
+    {
+      "where": "sections[13] sim.mission",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission dns-lookup có trong lib/tools/mission-ids.json."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bật khoá chuyển nhượng, để không ai chuyển tên miền đi nếu chiếm được tài khoản của bạn. — các nhà đăng ký phổ biến (và nhà đăng ký .vn) có cho chủ tài khoản tự tắt khoá chuyển nhượng ngay không, hay có trễ/xác nhận thêm?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "dns-tu-ten-mien-toi-dia-chi-ip",
+      "noi_dung": "Bài đó nói CNAME không dùng được ở tên miền gốc; bài này coi 'chỉ dùng được cho tên miền phụ' là phương án sai ở quiz[2] mà không nêu giới hạn đó."
+    }
+  ],
+  "diem_manh": "Bài tập phân giải qua CNAME có bộ đệm TTL cho người học tự thấy địa chỉ cũ còn sống tới hết hạn, và flow gỡ lỗi nối đúng cơ chế lưu tạm với hành động.",
+  "giong_van": "Rõ và bình tĩnh, nhưng tránh hẳn thuật ngữ gốc CNAME/TTL trong thân bài và lặp nguyên câu giữa callout, quiz và closing."
+}

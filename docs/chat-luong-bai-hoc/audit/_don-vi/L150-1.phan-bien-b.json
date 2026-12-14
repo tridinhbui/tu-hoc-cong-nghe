@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "nhan-vien-tu-dung-ai-khong-ai-biet-buc-tranh-thuc-te",
+    "where": "sections[4].steps[0].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chính bài tự cho thấy giờ điền tồn tại dù không ai hỏi: bad_raw và phương án 2 của practicePrompt đều dựa vào 'giờ điền phiếu'. Vậy câu 'đừng hỏi giờ hay máy' không xoá được dữ liệu thời gian, và cả flow không có bước nào bảo kiểm cài đặt biểu mẫu hay bỏ cột giờ trước khi chia sẻ. Hạ xuống Medium vì bài có bù lại một phần: scenario s1 và practicePrompt dạy chỉ đưa bảng tổng hợp, không đưa bản thô kèm giờ, còn callout dặn không đoán người điền. Vế 'công cụ biểu mẫu tự ghi tên/email theo mặc định' chưa kiểm được bằng nguồn chính thống vì đã hết lượt tìm web, nên phán quyết chỉ dựa trên mâu thuẫn bên trong bài.",
+    "bang_chung": "sections[4].steps[0].detail: 'Đừng thu tên, đừng hỏi giờ hay máy.' | sections[8].nodes.bad_raw: 'Sếp nhìn giờ điền và đoán ra ngay người dán danh khách.' | practicePrompt.options[1]: 'lọc theo giờ điền phiếu'. Không bước nào trong sections[4].steps nhắc tới cài đặt biểu mẫu hay bỏ cột thời gian. Chưa tìm được nguồn web (hết lượt tìm)."
+  },
+  {
+    "slug": "ba-cach-chuyen-thong-tin-cong-ty-ra-ngoai-qua-cong-cu-ai",
+    "where": "sections[9].nodes.good.text",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài tách 'giá' và 'điều khoản phạt' thành hai thứ khác nhau: s1 liệt kê 'tên khách, giá và điều khoản phạt', và bad_upload cũng nhắc lại đủ ba thứ. Nhánh tốt chỉ chọn 'các điều khoản cần tóm tắt' (bốn điều khoản), nên giá có thể không nằm trong phần dán. Vì vậy câu 'không có tên khách hay giá nào rời khỏi công ty' không sai về chữ. Còn một chỗ yếu thật: số tiền phạt, cũng là con số trong hợp đồng, đã đi ra mà kết thúc không nói tới. Nhưng đó là thiếu sắc thái, không phải khẳng định sai, nên chỉ ở mức Low.",
+    "bang_chung": "s1: 'trong đó có tên khách, giá và điều khoản phạt' (ba thứ riêng) | bad_upload: 'cả tên khách, giá và điều khoản phạt đã rời khỏi công ty' | nhánh tốt của s1: 'Chọn các điều khoản cần tóm tắt, thay tên khách bằng Bên B' | s2: 'có một số tiền phạt'"
+  },
+  {
+    "slug": "ba-cach-chuyen-thong-tin-cong-ty-ra-ngoai-qua-cong-cu-ai",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là cụm 'tài khoản cá nhân/công ty' không có trong sections (grep trả về rỗng). Nhưng vế chính của đáp án đúng, 'thông tin công ty vẫn đi ra ngoài', được dạy thẳng: nội dung đã rời máy dù đi đường nào, sau đó phụ thuộc điều khoản của bên cung cấp. Vế 'công ty mất khả năng quản' cũng suy ra được từ flow step 0, nơi tài liệu 'chịu sự quản lý của công ty', và từ callout về chính sách công ty. Hai phương án nhiễu có cơ sở trong bài để loại: flow step 4 nói xoá cuộc trò chuyện không rút lại được nội dung, và không có gì dạy rằng tài khoản cá nhân an toàn hơn. Câu hỏi đòi áp nguyên tắc đã học vào một tình huống mới, đó là chuyển giao hợp lệ chứ không phải chấm một ý chưa dạy. Riêng chi tiết 'cài đặt và điều khoản riêng' trong lời giải thì đúng là chưa dạy, nên giữ Low.",
+    "bang_chung": "Grep trong sections: 'tài khoản' rỗng, 'cá nhân' rỗng. flow step 3: 'phụ thuộc điều khoản của bên cung cấp, không còn do bạn quyết định' | step 4: 'không rút lại được chỉ bằng việc xoá cuộc trò chuyện' | explanation: 'nội dung đã rời khỏi máy bạn'"
+  },
+  {
+    "slug": "cam-tat-ca-hay-cho-tat-ca-vi-sao-ca-hai-deu-that-bai",
+    "where": "sections[6].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Ranh giới giữa các nhóm chồng lên nhau ngay trong chữ. 'Hỏi trước' được định nghĩa là 'có chạm' dữ liệu riêng, mà dữ liệu khách chính là dữ liệu riêng, vậy mà cùng dòng đó lại xếp 'dữ liệu khách' vào 'không bao giờ'. Scenario s3 → good lại đưa 'việc có tên khách' vào 'hỏi trước' (sau khi che tên). Có thể hiểu cho khớp theo kiểu 'dữ liệu khách thô thì không bao giờ, bản đã che tên thì hỏi trước', nhưng bài không nói ra ý đó ở đâu cả, kể cả trong flow, keyTakeaways hay summary. Người làm theo flow khi soạn quy tắc sẽ không biết một việc có tên khách thuộc nhóm nào. Hạ xuống Medium vì quiz không chấm vào ranh giới này, và scenario cho một gợi ý (che tên) để hoà giải hai chỗ.",
+    "bang_chung": "sections[6].steps[2].detail: 'hỏi trước (có chạm), không bao giờ (dữ liệu khách, lương, hợp đồng chưa ký)' | sections[9].nodes.s3: 'Còn việc có tên khách thì sao?' → good choice: 'Đề xuất nhóm hỏi trước: người đó gửi phần đã che tên cho trưởng phòng duyệt'"
+  }
+]

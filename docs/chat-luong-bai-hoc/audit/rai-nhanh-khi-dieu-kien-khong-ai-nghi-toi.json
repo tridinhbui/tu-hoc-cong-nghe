@@ -1,0 +1,130 @@
+{
+  "slug": "rai-nhanh-khi-dieu-kien-khong-ai-nghi-toi",
+  "id": 2431,
+  "unit": "L125-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Phần lớn công cụ dừng ở nhánh khớp đầu tiên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai công cụ chính mà bài trước (callout ở neu-thi-dieu-kien-don-gian-cho-viec-hang-ngay) nêu tên là Zapier và Make đều KHÔNG dừng ở nhánh khớp đầu: Paths by Zapier chạy mọi path có điều kiện thoả, Router của Make đưa bundle qua mọi route có filter thoả (route dự phòng mới là loại 'chỉ khi không route nào khớp'). Vì vậy nhiễu \"Vào cả hai nhánh cùng lúc vì nó chứa từ khoá của cả hai\" là hành vi thật ở các công cụ đó, tức nhiễu cũng đúng; cùng khẳng định lặp ở keyTakeaways[4]. Khái niệm 'khớp đầu tiên thì thắng' cũng không được dạy ở thân bài, chỉ được đặt làm giả thiết trong task của exercise.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Luồng được cấu hình dừng ở nhánh khớp đầu tiên...' hoặc dạy trong thân bài rằng công cụ chia hai kiểu (dừng ở nhánh đầu như Switch của n8n; chạy mọi nhánh khớp như Zapier Paths, Make Router) và thứ tự/điều kiện phải loại trừ nhau; sửa keyTakeaways[4] theo.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Thứ tự nhánh quan trọng vì luồng thường dừng ở nhánh khớp đầu tiên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng khẳng định khái quát như quiz[3]; với Zapier Paths và Make Router, yêu cầu chứa hai từ khoá sẽ đi vào cả hai nhánh, nên người học áp quy tắc này sẽ dự đoán sai và gửi trùng việc cho hai nhóm.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Biết công cụ của bạn dừng ở nhánh khớp đầu hay chạy mọi nhánh khớp, rồi viết điều kiện cho phù hợp.'",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Những con số hay thống kê AI đưa ra về tỷ lệ yêu cầu",
+      "loai": "quiz",
+      "vi_sao": "Ý 'AI bịa tỷ lệ 95%' chỉ được dạy trong aiLab spotError (sections[4]), khối này bị dời vào mục gập 'Học sâu hơn' vì bài có exercise làm khối thực hành chính; mạch chính không nhắc tới việc kiểm số liệu của AI.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về con số AI bịa vào paragraph sections[3] hoặc list sections[6].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "Mã khởi đầu không có nhánh còn lại và phân biệt chữ hoa chữ thường.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập đòi sửa cả lỗi phân biệt hoa thường (toLowerCase), một tiền đề thân bài không hề nói tới; đồng thời quy tắc 'khớp đầu tiên thì thắng' chỉ xuất hiện ở task. Kỹ năng chính của bài (nhánh mặc định) bị trộn với một kỹ năng chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về từ khoá viết hoa/viết thường vào list sections[6] (ca không khớp vì khác chữ hoa) để bài tập kiểm điều đã dạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Nhánh 'còn lại' (mặc định) có tác dụng gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã JavaScript nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (ví dụ: yêu cầu 'Hoàn tiền và giao hàng...' đi nhánh nào khi mã chưa toLowerCase).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đọc mã trong rào ``` hỏi đầu ra của dòng 5 với mã khởi đầu (Giao hàng, vì 'Hoàn' viết hoa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Lời chào mở đầu trước phần đề xuất của AI",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (không ai nghĩ lời chào là phần cần kiểm chứng nhất), bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Tên các nhóm AI đề xuất, vì có thể trùng nhóm đã có'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Những yêu cầu không ai nghĩ tới sẽ rơi vào khoảng trống và biến mất mà không ai hay.",
+      "loai": "bien-tap",
+      "vi_sao": "Hình ảnh 'rơi vào khoảng trống' lặp ở whyItMatters, lead, explanation câu mở đầu; 'người thật' lặp ở summary.formula, keyTakeaways[2] và closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (nhánh còn lại là nguồn phát hiện nhóm mới) thay vì nhắc 'người thật'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10]",
+      "quote": "Định tuyến có nhánh còn lại",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề lập luận như hai heading trước.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'Mặc định đặt trước vòng lặp: cách mã bảo đảm không yêu cầu nào mất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy bằng node: dòng 2, 4, 6 ra null, dòng 5 ra Giao hàng, đếm 0 - starter trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: in đúng từng ký tự expectedOutput, đếm 'Chuyển người xem tay: 2'."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Phần lớn công cụ dừng ở nhánh khớp đầu tiên. — tra tài liệu Zapier Paths, Make Router, n8n Switch, Power Automate Switch/Condition về việc chạy một hay mọi nhánh khớp ở 2026-11.",
+    "Không có nhánh còn lại thì luồng không biết làm gì, và nhiều công cụ đơn giản kết thúc lượt chạy ở đó. — kiểm hành vi khi không nhánh nào khớp (Zapier dừng, Make bỏ bundle, có fallback route) còn đúng."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "neu-thi-dieu-kien-don-gian-cho-viec-hang-ngay",
+      "noi_dung": "Bài kia nêu tên Zapier, Make, n8n, Power Automate là các công cụ rẽ nhánh; bài này khẳng định 'phần lớn công cụ dừng ở nhánh khớp đầu tiên', trái với hành vi của Zapier Paths và Make Router."
+    }
+  ],
+  "diem_manh": "Exercise kiểm đúng kỹ năng: starter chạy nhưng làm rơi yêu cầu (null), lời giải phải đặt mặc định trước vòng lặp, và có ca chuỗi rỗng lẫn ca hai từ khoá.",
+  "giong_van": "Tự nhiên, ẩn dụ lễ tân phòng khám dễ hiểu; heading cuối là nhãn và vài hình ảnh lặp giữa các trường."
+}

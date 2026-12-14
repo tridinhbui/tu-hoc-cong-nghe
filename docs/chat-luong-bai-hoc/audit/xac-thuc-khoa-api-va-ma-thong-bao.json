@@ -1,0 +1,129 @@
+{
+  "slug": "xac-thuc-khoa-api-va-ma-thong-bao",
+  "id": 274,
+  "unit": "L023-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 65.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].concepts[2].def",
+      "quote": "Người dùng cho phép trực tiếp trên trang của dịch vụ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế OAuth chỉ được nêu, không được giải thích: bài gọi nó là 'uỷ quyền nhiều bước' nhưng không bước nào được kể (chuyển hướng tới dịch vụ, người dùng đồng ý phạm vi, nhận mã, đổi mã lấy access token + refresh token). Người học không biết token trong bài tập đến từ đâu và vì sao ứng dụng không thấy mật khẩu.",
+      "nguon": null,
+      "de_xuat": "Thêm một flow 4-5 bước có detail cho luồng authorization code, đặt sau bài tập hoặc thay khối comparison sections[8].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[1].def",
+      "quote": "Định danh một PHIÊN, có hạn dùng ngắn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá và làm ba cơ chế trông song song: OAuth là giao thức để CẤP token, không phải cơ chế thứ ba ngang hàng; còn token không nhất thiết ngắn hạn (personal access token, refresh token sống dài). Bản thân bài sau đó nói mã làm mới 'có tuổi thọ dài nhất', mâu thuẫn với định nghĩa 'có hạn dùng ngắn'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: OAuth là cách lấy được token thay mặt người dùng; access token thường ngắn hạn, refresh token dài hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[2].vi",
+      "quote": "Uỷ quyền nhiều bước",
+      "loai": "bien-tap",
+      "vi_sao": "Tên tự chế cho OAuth dùng xuyên bài (opening, quiz, keyTakeaways, summary); 'OAuth' chỉ xuất hiện ở cột en của bảng. 'Mã thông báo' (token), 'mã làm mới' (refresh token), 'phạm vi quyền' (scope) cũng không kèm từ gốc - người học sẽ không tra được tài liệu thật.",
+      "nguon": null,
+      "de_xuat": "Dùng 'OAuth', 'token', 'refresh token', 'scope' như chuẩn mục 6.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].mission",
+      "quote": "apiKeyHeader",
+      "loai": "su-pham",
+      "vi_sao": "Khối sim lặp đúng nhiệm vụ apiKeyHeader (cùng khoá pk_demo_5f3a9c, cùng GET /v1/partner/inventory) đã có ở bài 272 ngay trước; người học làm lại y hệt và không luyện gì về token, scope hay OAuth là chủ đề của bài này.",
+      "nguon": null,
+      "de_xuat": "Đổi sang một mission về Bearer token / 401 vs 403 nếu có trong lib/tools, hoặc ghi tồn đọng cần mission mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "người dùng thấy màn hình xin quyền đáng sợ hơn nên tỷ lệ đồng ý giảm",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý (xin rộng → tỷ lệ đồng ý giảm + thiệt hại lớn hơn) lặp ở realWorldExample, callout sections[6], quiz[3].explanation, practicePrompt, keyTakeaways[3]; realWorldExample không có ví dụ thật nào (vd. phạm vi chỉ-đọc của một API lịch).",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một ví dụ phạm vi cụ thể của một dịch vụ thật; bớt lặp ở các trường còn lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].right.text",
+      "quote": "Kiểm tra theo địa chỉ mạng cũng không đủ vì địa chỉ giả mạo được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lý do chưa chính xác: giả mạo IP nguồn cho một kết nối TCP hoàn chỉnh là khó; điểm yếu thật là địa chỉ không định danh dịch vụ (máy dùng chung, IP được cấp lại, kẻ đã vào một máy trong dải cũng có IP hợp lệ). quiz[4].explanation có nêu ý sau, thân bài thì không.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'địa chỉ chỉ nói gói tin đến từ đâu, không nói được bên gọi là dịch vụ nào'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "\"401\" khi thiếu hoặc hết hạn, \"403\" khi hợp lệ mà thiếu quyền",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập dựa vào phân biệt 401/403 và các trường sub/exp/scope nhưng thân bài không dạy; chỉ có ở đề và gợi ý. Quiz cũng không có câu đọc mã/dự đoán đầu ra dù bài có bài tập mã (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu quiz dạng 'choPhep trả gì cho mã exp = bayGio?' và một câu về 401 vs 403 trong paragraph sections[4].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].rows[0][2]",
+      "quote": "Mở được tới khi bạn thu hồi và cấp khoá mới — Không có, nó định danh ứng dụng",
+      "loai": "bien-tap",
+      "vi_sao": "Một ô gộp hai cột ('Bị lộ thì sao / Người dùng kiểm soát') bằng dấu gạch dài, khó đọc; nên là bốn cột.",
+      "nguon": null,
+      "de_xuat": "Tách thành hai cột riêng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "node: bốn ca có mã đều in OK - trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: năm dòng khớp expectedOutput; exp <= bayGio đúng quy ước JWT (không nhận từ thời điểm exp trở đi), 403 cho thiếu scope đúng RFC 6750."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Vì hầu hết dịch vụ đều chặn kỹ thuật việc đăng nhập tự động từ ứng dụng bên thứ ba — ở 2026-11 điều này có đúng với 'hầu hết' dịch vụ (2FA, chặn ứng dụng kém an toàn) không; nếu đúng thì nhiễu quiz[2] thành đúng một phần."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "goi-api-dau-tien-tu-dong-lenh-toi-ma",
+      "noi_dung": "Không mâu thuẫn nội dung, nhưng hai bài dùng cùng một khối sim apiKeyHeader với cùng nhiệm vụ."
+    }
+  ],
+  "diem_manh": "Câu hỏi phân biệt 'ai đang gọi, ai đã cho phép' cùng bài tập 401/403/hết hạn biến một chủ đề trừu tượng thành quyết định kiểm được bằng đầu ra.",
+  "giong_van": "Câu rõ, có phép so sánh toà nhà dễ nhớ, nhưng OAuth/token/scope bị đặt tên Việt tự chế và ý về phạm vi quyền lặp ở năm trường."
+}

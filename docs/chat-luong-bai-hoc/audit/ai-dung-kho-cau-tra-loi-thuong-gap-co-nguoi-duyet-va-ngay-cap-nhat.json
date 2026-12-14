@@ -1,0 +1,111 @@
+{
+  "slug": "ai-dung-kho-cau-tra-loi-thuong-gap-co-nguoi-duyet-va-ngay-cap-nhat",
+  "id": 1848,
+  "unit": "L079-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].parts[2].options[1].text",
+      "quote": "Câu hỏi | Đáp án ngắn dưới 40 chữ | Điều kiện | Cần hỏi (nếu có)",
+      "loai": "su-pham",
+      "vi_sao": "Bài đưa ra ba khuôn mục khác nhau: khuôn 'đúng' trong aiLab (Câu hỏi/Đáp án/Điều kiện/Cần hỏi), bảng mẫu sections[7] (Câu hỏi/Đáp án/Nguồn/Người duyệt/Ngày duyệt/Ngày kiểm lại) xuất hiện sau bài thực hành, và keyTakeaways[2] (không có Nguồn). Người học không biết khuôn nào là chuẩn, và trường 'Nguồn' mà summary.keyIdea coi là điều kiện đáng tin không có trong khuôn đầu và takeaway.",
+      "nguon": null,
+      "de_xuat": "Dùng một khuôn duy nhất ở cả ba chỗ (gồm Nguồn, Điều kiện, Cần hỏi, Người duyệt, Ngày duyệt, Ngày kiểm lại); làm giàu caption sections[7] nói rõ vì sao từng trường tồn tại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Chỉ sửa theo tiêu đề sẽ sót các mục nhắc tới chính sách trong đáp án",
+      "loai": "quiz",
+      "vi_sao": "Việc quét cả phần đáp án (chính sách xuất hiện trong nhiều mục: hoàn tiền, phí vận chuyển) khi chính sách đổi không được dạy trong thân bài; chỉ có trong diagram và scenario (mục gập 'Học sâu hơn').",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout sections[9] hoặc paragraph sections[3] bằng một đoạn 'Khi chính sách đổi': tìm theo nội dung đáp án chứ không theo tiêu đề, sửa, ghi ngày, báo đội.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Bảng mẫu một mục trong kho",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading dạng nhãn ('Bắt đầu từ câu hỏi thật', 'Bảng mẫu một mục trong kho') và một paragraph văn xuôi; đọc riêng heading không ra mạch lập luận, và bảng mẫu đến sau bài thực hành đã yêu cầu dùng khuôn.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, ví dụ 'Mỗi mục cần ai chịu trách nhiệm và khi nào phải nghi ngờ nó'; làm giàu caption code để nối với aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].label",
+      "quote": "Kho cũ nguy hiểm hơn không có kho",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'kho cũ/sai tệ hơn không có kho' lặp ở whyItMatters, lead ('một kho sai mà cả đội tin') và callout; chỉ callout giải thích cơ chế (không có kho thì mỗi người tự kiểm).",
+      "nguon": null,
+      "de_xuat": "Giữ cơ chế ở callout, viết lại whyItMatters hoặc lead theo góc khác (chi phí của ba đáp án khác nhau).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].caption",
+      "quote": "Giờ tiết kiệm ròng đã trừ thời gian người duyệt và cập nhật kho mỗi tháng",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức x * (questions * minutes / 60 - upkeep) không tính thời gian dựng kho ban đầu, nên đường cộng dồn dương ngay từ tháng 1 (mặc định 3,5 giờ/tháng, 42 giờ ở tháng 12); biểu đồ có nhãn minh hoạ nhưng bỏ qua chi phí lớn nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm tham số giờ dựng kho ban đầu và trừ một lần: x * (questions * minutes / 60 - upkeep) - setup; nêu trong caption.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Tên người duyệt và ngày duyệt hoặc ngày kiểm lại",
+      "loai": "quiz",
+      "vi_sao": "Chữ 'hoặc' cho phép chỉ ghi ngày duyệt, trong khi quiz[4] và keyTakeaways[2] dạy phải có ngày kiểm lại ngoài ngày viết/duyệt.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Tên người duyệt, ngày duyệt và ngày kiểm lại' (giữ độ dài phương án trong dải).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].responses[1].text",
+      "quote": "Đúng số ngày, nhưng AI tự thêm câu về phí vận chuyển mà chính sách không nói.",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có requires thoả mãn: người học chọn đúng 'Nguồn' và 'Khuôn mục' nhưng sai 'Khi thiếu thông tin' nhận một đoạn văn tự do, không theo khuôn bảng họ đã chọn.",
+      "nguon": null,
+      "de_xuat": "Viết phản hồi này theo khuôn bảng (Câu hỏi/Đáp án/Điều kiện) với dòng phí vận chuyển bịa, hoặc thêm phản hồi requires [source, format].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính bằng python3: mặc định (300, 1,5, 4) ra 42 giờ ở tháng 12; biên (50, 0, 20) ra -240, (1000, 5, 0) ra 1000; không NaN/Infinity."
+    },
+    {
+      "where": "sections[7] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mẫu mục FAQ dạng text, không phải mã chạy được."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập lắp câu lệnh dạy đúng điểm then chốt - giới hạn nguồn và ghi 'cần hỏi' thay vì để AI điền - với phản hồi cho thấy AI bịa phí vận chuyển.",
+  "giong_van": "Câu ngắn, ví dụ thực tế; ít văn xuôi giải thích, heading dạng nhãn, và ba khuôn mục không thống nhất."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-tuan-nay-chuyen-nao-dang-yeu-nhat",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Thật: flow dạy 'dừng máy tính theo tuần' mà không nói phải chia theo số ngày có số liệu khi một chuyền thiếu ngày. Chính bài cũng so tổng của hai khoảng khác nhau: bad_over nói chuyền 3 dừng 'gần 4 lần chuyền 2' (95÷25 = 3,8, tức 5 ngày so với 7 ngày), trong khi tính theo ngày là khoảng 5,3 lần. Như vậy bài mắc đúng cái thiên lệch do ngày thiếu mà nó cảnh báo ở nút bad_zero. Bị thổi phồng ở chỗ: (1) với số liệu minh hoạ này, chuẩn hoá chỉ làm chuyền 3 trông tệ hơn về dừng máy, nên mọi kết luận của bài vẫn đúng và không đảo được; (2) tỷ lệ lỗi đã là tỷ lệ nên không bị ảnh hưởng; (3) cụm 'theo ca' trong chính câu đó đã là một cách chuẩn hoá, còn quiz 2 dạy 'tính trên 5 ngày có số liệu' và bad_zero nhắc tới 'trung bình', nên ý chuẩn hoá có xuất hiện, chỉ không được nói rõ cho số đếm; (4) bài không hề kết luận chuyền 3 yếu về sản lượng, nên kịch bản người học so 9.000 với 14.000 là suy đoán. Đây là thiếu sót về phương pháp và có một phép so sánh nội bộ không chính xác, không phải đáp án sai.",
+    "bang_chung": "Python: 95/5=19,0; 25/7≈3,57; 40/7≈5,71; 95/25=3,8 so với (95/5)/(25/7)≈5,32; 9000/5=1800; 12000/7≈1714; 14000/7=2000. Đoạn bad_over trong bài: 'chuyền 3 dừng máy gần 4 lần chuyền 2'. Quiz 2 có đáp án đúng: 'Tính trên 5 ngày có số liệu và ghi rõ hai ngày còn thiếu'."
+  }
+]

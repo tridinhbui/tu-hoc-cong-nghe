@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "nhom-cau-hoi-khach-de-biet-bot-tra-loi-duoc-gi",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật: lời giải viết 'Đổi trả và khiếu nại cần người' trong khi khối comparison (sections[5]) của chính bài xếp 'chính sách đổi trả đã viết sẵn' vào cột 'Hợp với bot', bài 2600 (practicePrompt) và bài 2602 (flow: '5 câu cho giá, ship, đổi trả...') đều coi câu hỏi đổi trả là câu trả lời mẫu cho bot. Tuy vậy lời buộc thổi phồng hậu quả chấm điểm: không có phương án nào ứng với cách tính 'một phần đổi trả cho bot' (11 + x với 0<x<5); phương án duy nhất khác là 80% = 16/20 gộp cả khiếu nại, mà khiếu nại thì bài xếp rõ vào ngăn người (feynman: 'Khiếu nại, hoàn tiền'). Nên 55% vẫn là phương án đúng nhất trong bốn; người hiểu bài không bị chấm sai, chỉ thấy lời giải phát biểu quá rộng. Hạ xuống Medium.",
+    "bang_chung": "sections[5].left.text: '... cách đặt hàng, chính sách đổi trả đã viết sẵn.'; quiz[3].explanation: 'Đổi trả và khiếu nại cần người'; bài 2600 practicePrompt keyed 'Viết câu trả lời chuẩn cho giá, ship và đổi trả trước'; bài 2602 sections flow: 'Ví dụ: 5 câu cho giá, ship, đổi trả, giờ mở cửa, hết hàng'. Tính: 11/20=55%; 16/20=80% (gộp cả khiếu nại); không phương án nào nằm giữa."
+  },
+  {
+    "slug": "viet-cau-tra-loi-mau-giong-giong-cua-chu-shop",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng như lời buộc: lời giải bác bỏ 'hay và dễ thương' nhưng không phương án nào trong bốn chứa cụm này (dấu vết của một phương án cũ bị thay). options[0] 'Tự sửa từng chữ sau khi AI viết xong' và options[1] 'Nhờ AI viết rồi tự sửa từng chữ cho giống mình, không đưa ví dụ nào' cùng một sai lầm, lời giải cũng chỉ bác chúng bằng một vế ('Sửa từng chữ sau khi AI viết chung chung tốn thời gian'). Khoá options[2] vẫn đúng nên không ai bị chấm sai; lỗi là chất lượng nhiễu (quy tắc 3) và lời giải lệch phương án, nên Medium chứ chưa tới High.",
+    "bang_chung": "grep 'hay và dễ thương' trong quiz[0].options: 0 kết quả; chỉ xuất hiện trong quiz[0].explanation. options[0] và options[1] đều là 'AI viết rồi tự sửa từng chữ', [1] chỉ thêm 'không đưa ví dụ nào'."
+  },
+  {
+    "slug": "viet-cau-tra-loi-mau-giong-giong-cua-chu-shop",
+    "where": "practicePrompt.options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Phần nào bạn phải sửa?' không hỏi 'trước tiên' hay 'quan trọng nhất'. Chính bài dạy rằng giọng/xưng hô sai cũng phải sửa: scenario nút s2 chọn 'Để nguyên vì lịch sự là đủ' dẫn tới 'meh' có ending 'bad'; quiz[4] khoá 'Nhờ viết lại theo ví dụ của bạn và dặn cách xưng hô rõ' và lời giải nói 'Giữ nguyên làm khách thấy xa lạ'; flow 'Dặn cách xưng hô'. Vậy options[1] cũng là một câu trả lời bảo vệ được, và lời giải gọi xưng hô 'chỉ là phong cách' mâu thuẫn với kết cục 'bad' của scenario. Đáp án khoá (24 giờ) vẫn là ưu tiên đúng, và đây là practicePrompt (loại hình thành, không vào avg_quiz_score), nên hạ xuống Medium.",
+    "bang_chung": "sections[7].nodes.meh: 'Nội dung đúng nhưng khách quen thấy lạ...' ending 'bad'; quiz[4].correct=2 'Nhờ viết lại theo ví dụ của bạn và dặn cách xưng hô rõ'; practicePrompt.explanation: 'Xưng hô và độ dài sửa được nhưng chỉ là phong cách'."
+  }
+]

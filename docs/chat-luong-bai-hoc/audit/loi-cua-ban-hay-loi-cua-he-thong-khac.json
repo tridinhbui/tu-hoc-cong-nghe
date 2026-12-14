@@ -1,0 +1,116 @@
+{
+  "slug": "loi-cua-ban-hay-loi-cua-he-thong-khac",
+  "id": 2561,
+  "unit": "L138-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].task",
+      "quote": "mã từ 400 tới 499 là “loi cua ban”",
+      "loai": "su-pham",
+      "vi_sao": "Exercise dán nhãn mọi 4xx là 'loi cua ban', tức gồm cả 403 Forbidden và 429 Too Many Requests. Nhưng chính bài (openingQuestion, comparison.right, keyTakeaways[2]) dạy 'không có quyền' nằm ở phía hệ thống và người quản lý phải cấp quyền, không phải lỗi của bạn để tự sửa; còn 429 thì cách xử lý là chờ, không phải sửa dữ liệu. Người học làm xong exercise mang về đúng cách phân loại mà phần thân bài bảo là sai, và lệch với ma-trang-thai-phan-hoi, bài dạy rằng đọc chữ số đầu là chưa đủ (403 thì xin quyền, 408/429 thì chờ).",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn nhóm thành thứ khớp với thân bài ('yeu cau can doi' / 'phia dich vu' / 'mang/timeout') và thêm một nhánh riêng cho 401/403 = 'xin quyen', để bài tập dạy đúng ranh giới của bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].explanation",
+      "quote": "Hết thời gian chờ không có mã nào, vì chẳng có phản hồi để đọc",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng khi bên gọi tự hết thời gian chờ. HTTP có 408 Request Timeout và 504 Gateway Timeout (RFC 9110), là những phản hồi thật mà người dùng vẫn thấy trên màn hình; bài ma-trang-thai-phan-hoi dạy cả hai. Thêm nữa, 'mã 0' là quy ước của trình duyệt (XHR/fetch báo status 0 khi không có phản hồi), không phải quy ước HTTP như task viết.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Khi chính công cụ của bạn chờ quá lâu thì không có phản hồi nào, nên không có mã; còn 504 nghĩa là một máy chủ trung gian chờ dịch vụ phía sau quá lâu.' Ghi rõ mã 0 là cách trình duyệt báo 'không có phản hồi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Ba nhóm lỗi: dữ liệu bạn nhập, quyền hoặc công cụ, dịch vụ bên ngoài.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề và whyItMatters chia nhóm là 'bạn nhập / công cụ / dịch vụ ngoài', còn keyTakeaways và feynman gộp 'quyền hoặc công cụ', và summary dùng 'dữ liệu / quyền / dịch vụ'. Nhóm 'công cụ có lỗi' (bug của phần mềm) không có dấu hiệu nhận ra nào trong thân bài, dù nó nằm ngay trong tiêu đề. Thiếu quyền không phải là công cụ hỏng, nên gộp hai thứ này dạy sai một ranh giới.",
+      "nguon": null,
+      "de_xuat": "Chọn một bộ ba nhóm thống nhất cho mọi trường; nếu giữ 'công cụ' thì thêm dấu hiệu (lỗi chung với mọi dữ liệu, 'internal error'/500, đồng nghiệp cùng dữ liệu cũng bị).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].right.label",
+      "quote": "Nằm ở phía hệ thống",
+      "loai": "bien-tap",
+      "vi_sao": "Khối comparison theo sau ngay bởi khối list (sections[4]) mà không có paragraph nào nối; list lặp lại dấu hiệu của comparison. Toàn thân bài không có khối paragraph nào giải thích cơ chế (vì sao lỗi dữ liệu nhắc được số dòng, vì sao hết thời gian chờ thì nên thử lại); cơ chế chỉ có trong lời giải quiz và explanation của exercise.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph giải thích cơ chế từng nhóm, hoặc chèn paragraph nối giữa hai khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Do chưa cài AI trên máy bạn nên công cụ không chạy được như máy họ",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm người học thật sự mắc, bị loại ngay khi đọc (AGENTS.md luật 3/4); tương tự 'Công cụ đã bị khoá vĩnh viễn và phải mua bản mới' ở quiz[1] và 'một số điện thoại hỗ trợ duy nhất' ở quiz[4].",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Do dịch vụ ngoài chậm với riêng máy bạn' hoặc 'Do công cụ vừa cập nhật'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Nhắc dòng hoặc trường: dữ liệu. 'Không có quyền': người cấp quyền. 'Hết thời gian chờ': chờ và thử lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng nội dung xuất hiện ở list sections[4], keyTakeaways[1-3], diagram và flow; các trường lặp nhau thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Cho summary/closing nói một điều mới, ví dụ giới hạn của dấu hiệu: một dịch vụ cấu hình sai vẫn có thể trả lỗi trông như lỗi dữ liệu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Nếu người khác làm được thì công cụ và dịch vụ ngoài đang chạy",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: dịch vụ có thể chỉ hỏng với một máy chủ/vùng, một bản phát hành dần, hoặc chỉ với loại dữ liệu của bạn. Câu hỏi đã hỏi 'đáng nghi nhất' nên đáp án vẫn đúng, chỉ lời giải nói quá.",
+      "nguon": null,
+      "de_xuat": "Viết 'thì nhiều khả năng công cụ và dịch vụ ngoài đang chạy'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "node: 500 thành 'loi cua ban', 0 thành 'loi cua ben kia' - trượt như mong đợi; cần sửa hai chỗ (ranh giới và nhánh thứ ba)."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra khớp đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ma-trang-thai-phan-hoi",
+      "noi_dung": "Bài kia dạy 403 = xin quyền, 408 và 429 dù nhóm 4 vẫn là 'chờ rồi thử lại', và có 504 Gateway Timeout; exercise bài này xếp mọi 4xx (gồm 403, 429) là 'loi cua ban' và nói hết thời gian chờ không có mã nào."
+    }
+  ],
+  "diem_manh": "Câu hỏi và scenario đều là chẩn đoán từ dấu hiệu thật (403, hết thời gian chờ, cả phòng cùng bị), và mẹo hỏi một đồng nghiệp là phép thử phân biệt rẻ mà đúng.",
+  "giong_van": "Câu ngắn, giọng gần gũi; nhưng thân bài chỉ có khối liệt kê và tình huống, không một đoạn văn giải thích, và cách gọi tên ba nhóm thay đổi giữa các trường."
+}

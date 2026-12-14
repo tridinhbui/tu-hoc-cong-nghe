@@ -1,0 +1,143 @@
+{
+ "slug": "select-loc-sap-xep-va-gioi-han",
+ "id": 282,
+ "unit": "L024-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 3,
+  "T3": 3,
+  "T4": 3,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 72.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[4].options[3]",
+   "quote": "Không, trừ khi bạn tạo thêm một chỉ mục đặc biệt dành riêng cho tìm kiếm chuỗi",
+   "loai": "quiz",
+   "vi_sao": "Phương án nhiễu này cũng đúng ở chính SQLite mà bài dùng: đã chạy thử, với chỉ mục thường CREATE INDEX i ON t(name), LIKE 'n001%' cho kế hoạch 'SCAN t'; chỉ khi tạo chỉ mục COLLATE NOCASE hoặc bật PRAGMA case_sensitive_like thì mới thành SEARCH. PostgreSQL với collation khác C cũng cần chỉ mục text_pattern_ops. Đáp án khoá ('Có, miễn là dấu đại diện đặt ở cuối') vì vậy chỉ đúng ở một số hệ (MySQL), và người hiểu sâu bảo vệ được phương án nhiễu.",
+   "nguon": null,
+   "de_xuat": "Đổi câu hỏi hoặc phương án: hoặc giới hạn bối cảnh ('với chỉ mục B-tree so sánh theo byte'), hoặc viết lại phương án nhiễu thành một sai lầm thật không đúng ở hệ nào, và thêm vào thân bài một câu rằng LIKE tiền tố dùng được chỉ mục chỉ khi collation của chỉ mục khớp phép so khớp.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0]",
+   "quote": "Vì sao nên tránh SELECT lấy toàn bộ các cột?",
+   "loai": "quiz",
+   "vi_sao": "Thân bài (sections) không có câu nào về SELECT * hay việc liệt kê cột; ý này chỉ xuất hiện ở quiz và keyTakeaways[2]. Người học bị hỏi một khái niệm bài không dạy.",
+   "nguon": null,
+   "de_xuat": "Thêm vào một paragraph có sẵn (ví dụ sau list 'Bốn phần cơ bản') hai câu về SELECT * : chuyển cột thừa và vỡ khi bảng thêm cột; làm giàu trong khối, không chèn trước khối thực hành.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[11].text",
+   "quote": "nên điều kiện dạng BẮT ĐẦU BẰNG dùng được chỉ mục, còn dạng CHỨA thì không",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định tuyệt đối không có điều kiện: trong SQLite mặc định LIKE tiền tố không dùng chỉ mục thường (đã chạy, kế hoạch là SCAN), PostgreSQL non-C collation cũng không. Đoạn này còn đứng lạc dưới heading 'Bẫy thứ ba: phân trang xa dần'.",
+   "nguon": null,
+   "de_xuat": "Nêu điều kiện collation/case-sensitivity, và chuyển ý này về đúng mạch (hoặc sang bài 283 về chỉ mục).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].right.text",
+   "quote": "Nhớ giá trị cuối của trang trước rồi lọc từ đó.",
+   "loai": "ky-thuat",
+   "vi_sao": "Phân trang keyset chỉ đúng khi cột sắp xếp là duy nhất hoặc có cột phá hoà (ví dụ id); lọc tiếp từ một giá trị bị trùng sẽ bỏ sót hoặc lặp hàng. Bài không nói, trong khi chính bài tập lại dùng phá hoà id ASC.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: nhớ cặp (giá trị, id) cuối và lọc theo cặp đó, vì cột sắp xếp thường có giá trị trùng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "explanation",
+   "quote": "Nên hàng có NULL bị loại kể cả khi bạn viết điều kiện phủ định.",
+   "loai": "bien-tap",
+   "vi_sao": "Câu mở đầu lặp gần nguyên văn sections[4]; whyItMatters và lead cùng mở bằng 'SELECT là câu lệnh bạn sẽ viết nhiều nhất trong đời'; realWorldExample chép lại comparison về OFFSET; practicePrompt.explanation chép sections[6]-[7].",
+   "nguon": null,
+   "de_xuat": "Viết lại các trường sau để mỗi trường thêm một góc nhìn (ví dụ explanation chỉ ra ba trạng thái TRUE/FALSE/UNKNOWN; realWorldExample nêu một sự cố cụ thể).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[12].caption",
+   "quote": "NULL không bằng, cũng không khác",
+   "loai": "ma",
+   "vi_sao": "Mã in 2, 1, 1 nhưng caption không nêu đầu ra; khối mã cho bẫy thứ nhất lại đứng sau bẫy thứ ba và đoạn LIKE nên mất liên hệ với phần giải thích.",
+   "nguon": null,
+   "de_xuat": "Ghi đầu ra vào caption (2 ở Hà Nội, 1 ở '!=' - chỉ Bình, 1 là NULL), nói rõ 2 + 1 ≠ 4 hàng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].text",
+   "quote": "Bốn phần cơ bản",
+   "loai": "su-pham",
+   "vi_sao": "Heading là nhãn, kèm list liệt kê bốn mệnh đề mà diagram và flow cũng liệt kê lại.",
+   "nguon": null,
+   "de_xuat": "Đổi heading thành mệnh đề (ví dụ 'Viết theo thứ tự SELECT, chạy theo thứ tự FROM-WHERE-ORDER BY-LIMIT').",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.explanation",
+   "quote": "Lựa chọn thứ tư là niềm tin phổ biến nhất",
+   "loai": "bien-tap",
+   "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn khớp (index 3), nhưng dễ sai nếu sửa thứ tự.",
+   "nguon": null,
+   "de_xuat": "Gọi bằng nội dung: 'Niềm tin rằng hệ thống trả theo thứ tự thêm vào là phổ biến nhất'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].text",
+   "quote": "thứ tự lưu trên đĩa đổi sau mỗi lần cập nhật hay dọn dẹp",
+   "loai": "ky-thuat",
+   "vi_sao": "Nói quá: thứ tự trả về không được bảo đảm vì phụ thuộc kế hoạch thực thi, không phải vì đĩa đổi 'sau mỗi lần' cập nhật.",
+   "nguon": null,
+   "de_xuat": "Viết 'có thể đổi khi dữ liệu được cập nhật, dọn dẹp hoặc kế hoạch thực thi đổi'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[12] code",
+   "ket_qua": "khop",
+   "ghi_chu": "python3 -I, sqlite 3.50.4: in 2 / 1 - Chi (NULL)... / 1, đúng như lời bài."
+  },
+  {
+   "where": "sections[13] exercise.starter",
+   "ket_qua": "lech",
+   "ghi_chu": "In [(3, 300), (4, 50), (9, 300)] - trượt như mong muốn."
+  },
+  {
+   "where": "sections[13] exercise.solution",
+   "ket_qua": "khop",
+   "ghi_chu": "In đúng [(8, 300), (9, 300), (7, 90)]; sửa thiếu một trong ba lỗi (IS NULL, trạng thái, ORDER BY) đều không ra kết quả này."
+  },
+  {
+   "where": "quiz[4] probe LIKE tiền tố",
+   "ket_qua": "khop",
+   "ghi_chu": "Probe riêng: chỉ mục thường -> SCAN; COLLATE NOCASE hoặc case_sensitive_like -> SEARCH."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Ba bẫy im lặng (NULL, LIMIT thiếu ORDER BY, OFFSET) được giải thích bằng cơ chế, và bài tập buộc sửa đủ cả ba lỗi mới qua.",
+ "giong_van": "Câu ngắn, tự nhiên, nhưng nhiều ý bị chép lại giữa explanation, whyItMatters, realWorldExample và thân bài."
+}

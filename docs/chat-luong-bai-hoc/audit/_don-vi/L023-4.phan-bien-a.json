@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tong-ket-ghep-dich-vu-ngoai",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: thân câu hỏi 'Điều gì quyết định việc này dễ hay khó?' không có bộ lọc 'thứ bạn kiểm soát' hay 'quan trọng nhất', mà lời giải lại tự nhận 'Ba yếu tố kia đều thật' - tức ba phương án nhiễu không phải lỗi người học hay mắc (trái luật 3 AGENTS.md) mà là yếu tố quyết định đúng. Phương án D (dữ liệu lưu ở bên họ và thời gian xuất) và B (số điểm truy cập phải ánh xạ lại, kể cả khi đã có lớp trung gian) đều bảo vệ được. Tiêu chí phân biệt của lời giải ('không đổi được theo hành động hôm nay') không có trong thân câu, và tự mâu thuẫn một phần: khi thông báo ngừng đã tới thì lớp trung gian cũng cố định như lượng dữ liệu, còn số điểm truy cập dùng cũng là thứ bạn đã chọn lúc viết mã. Chính phần 'Làm ngay hôm nay' của bài hỏi 'mất bao lâu để đổi sang bên khác', thừa nhận thời gian phụ thuộc nhiều yếu tố. Hạ từ High xuống Medium: practicePrompt không ghi điểm (LessonPageClient.tsx chú thích LessonQuestionCard không đụng avg_quiz_score), đáp án được khoá trùng đúng thông điệp chính của bài nên người học bài vẫn chọn được, thiệt hại là người hiểu sâu chọn D bị chấm sai trong câu hình thành.",
+    "bang_chung": "lib/lessons-data/tong-ket-ghep-dich-vu-ngoai.json practicePrompt: question 'Điều gì quyết định việc này dễ hay khó?', correct 0, explanation mở đầu 'Ba yếu tố kia đều thật nhưng...'; options[3] 'Lượng dữ liệu bạn đang lưu trên hệ thống của họ và thời gian cần để xuất hết ra'. components/LessonPageClient.tsx dòng ~233: 'Nó KHÔNG ghi điểm đi đâu cả - LessonQuestionCard không đụng tới avg_quiz_score'."
+  }
+]

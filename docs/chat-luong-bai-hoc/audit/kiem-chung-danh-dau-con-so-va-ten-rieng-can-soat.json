@@ -1,0 +1,106 @@
+{
+  "slug": "kiem-chung-danh-dau-con-so-va-ten-rieng-can-soat",
+  "id": 2210,
+  "unit": "L103-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7]",
+      "quote": "Yêu cầu bảng: mục cần soát, câu chứa nó, loại mục.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list (sections[7]) đứng liền khối comparison (sections[8]) mà không có paragraph nối; hai khối liệt kê liền nhau vi phạm luật hình dạng 1 của chuẩn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối giữa list và comparison, hoặc gộp ý 'dặn rõ không sửa' vào comparison và bỏ list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "AI gom giúp mọi chỗ có thể sai vào một danh sách; bạn là người đối chiếu với nguồn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu ý (AI gom danh sách, bạn đối chiếu nguồn) lặp ở whyItMatters, feynman.oneLiner, summary.keyIdea và keyTakeaways mà không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea theo góc khác, ví dụ vì sao danh sách tách con số khỏi câu văn làm mắt thấy lại lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Người đọc hiểu \"gần gấp đôi\" là khoảng 1,8 tới 2 lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Khoảng 1,8 tới 2 lần được nêu như sự thật về cách người đọc hiểu, nhưng không có cơ sở; trong một bài dạy không đưa con số chưa kiểm, đây là chính kiểu câu bài khuyên soát.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Người đọc sẽ nhớ \"gần gấp đôi\" như một con số cụ thể' và bỏ khoảng 1,8 tới 2.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Tên anh Hùng, chức danh, con số 120% và mốc quý ba, mỗi thứ một mục",
+      "loai": "quiz",
+      "vi_sao": "Đáp án bỏ sót tên đơn vị \"Phòng Kinh doanh\", trong khi flow sections[4] dạy 'tên đơn vị' là một loại mục cần soát; câu không có chức danh tường minh, chỉ có vai trò 'phụ trách'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Tên anh Hùng, tên phòng Kinh doanh, vai trò phụ trách, con số 120% và mốc quý ba, mỗi thứ một mục' và sửa explanation tương ứng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì danh sách dài trông nghiêm túc hơn khi gửi cho sếp xem",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu không phải sai lầm thật mà là lý do vô lý, loại ngay khi đọc (cũng ở quiz[3].options[3] 'Vì tên riêng dài nên chiếm nhiều chỗ', quiz[4].options[3] 'Cỡ chữ và màu làm nổi bật con số ấy'), làm câu bốn phương án thành hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì AI hay bỏ sót số khi chỉ được yêu cầu liệt kê số trơn' hoặc 'Ghi mức độ tự tin của bạn với con số'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Hãy nghĩ tới người thủ quỹ đếm tiền cuối ngày.",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính của bài nằm trong khối feynman, bị dời vào mục gập 'Học sâu hơn' ở cuối; phần thân hiển thị đi thẳng từ lead vào heading cơ chế nên phần lớn người học không thấy phép so sánh.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu trực giác (người thủ quỹ trải từng xấp ra đếm) vào paragraph sections[3] hoặc lead.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.s2.text",
+      "quote": "cả chi phí đào tạo giảm 3%",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chữ lủng củng: 'cả chi phí đào tạo' đọc như liên từ 'cả' thay vì 'tổng chi phí đào tạo'.",
+      "nguon": null,
+      "de_xuat": "Viết 'còn tổng chi phí đào tạo chỉ giảm 3%'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong question; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab spotError cho thấy đúng hai kiểu lỗi AI hay mắc khi liệt kê (làm tròn kèm tự thêm nguồn, bịa một con số không có trong đoạn), khớp chặt với mạch bài.",
+  "giong_van": "Câu ngắn, ví dụ văn phòng cụ thể và tự nhiên; heading là mệnh đề nhưng chỉ có hai, và ý chính bị lặp ở bốn trường."
+}

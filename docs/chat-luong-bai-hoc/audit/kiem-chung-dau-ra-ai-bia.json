@@ -1,0 +1,113 @@
+{
+  "slug": "kiem-chung-dau-ra-ai-bia",
+  "id": 1814,
+  "unit": "L076-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Hỏi lại thường cho câu trả lời giống hệt, vì cùng một xác suất sinh ra cùng một câu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai về cơ chế: mô hình lấy mẫu có yếu tố ngẫu nhiên, nên cùng một phân phối xác suất không sinh ra cùng một câu; hỏi lại trong cuộc trò chuyện riêng thường cho câu khác. Câu trả lời giống khi hỏi lại trong cùng cuộc chat là vì mô hình thấy câu trả lời cũ trong ngữ cảnh. Bài 1262 dạy đúng điều ngược lại (hai lần hỏi khác nhau là dấu hiệu không chắc chắn). Đáp án khoá vẫn đúng, nhưng người học nhận một mô hình sai và có thể bỏ qua một tín hiệu có ích.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Hỏi lại có thể ra câu giống - nhất là trong cùng cuộc chat, vì AI đọc lại câu trả lời cũ - và hai câu giống nhau vẫn chưa phải nguồn. Câu trả lời khác nhau là dấu hiệu nên nghi; câu giống nhau không phải bằng chứng.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].steps[1].detail",
+      "quote": "Số liệu thì tính lại bằng Excel.",
+      "loai": "ky-thuat",
+      "vi_sao": "Một số liệu thống kê trích từ khảo sát (loại bài đang dạy) không tính lại được bằng Excel; chỉ số liệu suy ra từ phép tính mới tính lại được. Câu này lệch với quiz[2], nơi bài nói số thống kê chỉ xác nhận được ở báo cáo gốc.",
+      "nguon": null,
+      "de_xuat": "'Số tự tính (tổng, tỷ lệ) thì tính lại bằng Excel; số thống kê trích dẫn thì tìm báo cáo gốc.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Nó giảm bịa nhưng không loại bỏ, nên vẫn phải kiểm",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu đều mở bằng 'Vì...', riêng đáp án đúng thì không - lộ đáp án qua hình thức câu. Hai nhiễu ('chuyển sang trả lời tiếng Anh', 'từ chối trả lời mọi câu hỏi') cũng không phải sai lầm thật.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Vì nó giảm bịa nhưng không loại bỏ...' và thay hai nhiễu bằng nhầm lẫn thật, vd. 'Vì AI sẽ ghi [CHƯA CÓ NGUỒN] cho mọi câu nên bản nháp vô dụng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "AI trả lời chậm vì máy chủ đang có quá nhiều người",
+      "loai": "quiz",
+      "vi_sao": "Câu định nghĩa có hai nhiễu không phải nhầm lẫn thật (trả lời chậm, trả lời sai ngôn ngữ) nên bị loại ngay; câu thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu gần nghĩa: 'AI nói sai vì dữ liệu nó học đã cũ' (khác bịa), 'AI trích nguồn thật nhưng hiểu sai' v.v.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Câu bịa không có dấu hiệu gì: nó được viết cùng giọng tự tin với câu đúng, nên đọc kỹ đến đâu cũng không nhận ra.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không giải thích vì sao AI bịa (sinh chữ nghe hợp lý chứ không tra cứu), và vì sao chi tiết cụ thể là chỗ dễ bịa nhất - ý này chỉ xuất hiện trong quiz[1].explanation. Cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading đầu: mô hình chọn chữ hợp lý tiếp theo, không có bước tra; với văn xuôi 'hợp lý' gần 'đúng', với số và tên văn bản thì không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Hỏi lại chính AI \"có thật không\" và coi câu xác nhận của nó là kiểm chứng.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'hỏi lại AI không phải kiểm chứng' lặp ở explanation, sections[8], flow steps[2], scenario tin_ai, quiz[2].explanation, keyTakeaways[2] và summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Giữ ở thân bài và scenario, viết lại các vị trí khác thành góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Biết AI bịa trông ra sao là kỹ năng rẻ nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Mâu thuẫn nhẹ với chính luận điểm của bài (subtitle: 'Câu bịa không có dấu hiệu gì đặc biệt'): kỹ năng là biết chỗ nào cần kiểm, không phải nhận ra câu bịa trông thế nào.",
+      "nguon": null,
+      "de_xuat": "'Biết chỗ AI hay bịa và cách kiểm nó là kỹ năng rẻ nhất...'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7].code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đoạn quy tắc văn bản (language text), không có mã chạy được."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Hỏi AI (chế độ chat thường, không tìm web) một câu về ngành của bạn — ở 2026-11 nhiều công cụ tự bật tìm web; người học có tắt được chế độ này không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ai-lam-duoc-gi-va-khong-lam-duoc-gi",
+      "noi_dung": "Bài 1262 dạy sinh chuỗi có yếu tố ngẫu nhiên nên hỏi lại cùng một câu cho câu trả lời khác, và đó là cách kiểm tra rẻ; bài này nói hỏi lại thường cho câu giống hệt vì cùng một xác suất sinh ra cùng một câu."
+    }
+  ],
+  "diem_manh": "Scenario thư pháp chế ba căn cứ đi qua đúng các bẫy thật (hỏi lại AI, sửa số hiệu cho gần) và vụ Mata kiện Avianca được dùng chính xác làm ví dụ.",
+  "giong_van": "Câu ngắn, rõ, giọng thực dụng; ý 'hỏi lại AI không phải kiểm' lặp quá nhiều lần."
+}

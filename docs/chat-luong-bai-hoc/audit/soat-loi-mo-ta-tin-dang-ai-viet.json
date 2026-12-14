@@ -1,0 +1,100 @@
+{
+ "slug": "soat-loi-mo-ta-tin-dang-ai-viet",
+ "id": 2122,
+ "unit": "L094-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[4].segments[2].text",
+   "quote": "Nhà hướng Tây Nam, buổi chiều ánh sáng tràn vào phòng khách.",
+   "loai": "quiz",
+   "vi_sao": "Ghi chú trong task chỉ có 'hướng Tây Nam'; ý 'buổi chiều ánh sáng tràn vào phòng khách' không có trong ghi chú (ghi chú không nói phòng khách quay hướng nào). Theo đúng luật bài dạy ('câu nào không tìm được căn cứ... phải bỏ', flow bước 3 'chỉ tìm được gần giống thì đánh dấu'), người học bấm câu này sẽ bị SpotErrorLab gắn nhãn bấm nhầm (spotFalse), tức là khoá đáp án phạt người áp dụng đúng bài.",
+   "nguon": null,
+   "de_xuat": "Hoặc đánh dấu segment này là lỗi (suy diễn từ hướng), hoặc sửa thành 'Nhà hướng Tây Nam.' để nó thật sự có căn cứ.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].question",
+   "quote": "Trong bốn đoạn dưới đây của bản nháp, bạn thường bắt đầu soát từ đâu?",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi nhắc 'bốn đoạn dưới đây' nhưng không có đoạn bản nháp nào; bốn phương án là loại câu, không phải đoạn.",
+   "nguon": null,
+   "de_xuat": "Sửa thành 'Soát một bản nháp dài, bạn nên bắt đầu từ loại câu nào?'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].text",
+   "quote": "AI đọc lại câu do chính nó viết thì hay thấy hợp lý, vì nó không có căn nhà trước mắt.",
+   "loai": "ky-thuat",
+   "vi_sao": "Lý do nêu không đứng: người soát cũng không có căn nhà trước mắt, họ có ghi chú, mà AI cũng có ghi chú đó. Cơ chế thật là hỏi 'có đúng không' mà không đưa nguồn đối chiếu thì mô hình thiên về xác nhận câu đã có; giao AI đối chiếu với ghi chú là bước phụ có ích nhưng không thay người duyệt.",
+   "nguon": null,
+   "de_xuat": "Viết lại: 'Hỏi AI \"câu này đúng không\" mà không kèm nguồn thì nó thường xác nhận điều vừa viết; nó chỉ có thông tin giống bạn đưa, không có căn nhà, và không chịu trách nhiệm thay bạn.'",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Ba dạng lỗi hay gặp",
+   "loai": "su-pham",
+   "vi_sao": "Heading duy nhất của bài, và là nhãn chứ không phải mệnh đề; các khối aiLab, callout, flow, comparison sau đó không có heading.",
+   "nguon": null,
+   "de_xuat": "Đổi thành mệnh đề (vd. 'AI sai theo ba kiểu, và kiểu nguy nhất là phóng đại một chi tiết thật') và thêm heading trước flow.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].items[0]",
+   "quote": "Thêm chi tiết mới: view sông, hồ bơi, gần trường - không có trong ghi chú.",
+   "loai": "su-pham",
+   "vi_sao": "Bài phân loại ba dạng lỗi nhưng không giải thích vì sao câu bịa lại 'trơn tru nhất' (cơ chế sinh văn bản theo khả năng nghe hợp lý); khẳng định này chỉ được nêu lặp lại.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph sau list nói cơ chế và vì sao phóng đại khó thấy hơn bịa mới.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].lines[0]",
+   "quote": "Câu bịa thường là câu trơn tru nhất.",
+   "loai": "bien-tap",
+   "vi_sao": "Ý 'câu bịa trơn tru nên dễ lọt' lặp ở whyItMatters, keyTakeaways[0], quiz[0].explanation, comparison.right và sections[9].lines[0].",
+   "nguon": null,
+   "de_xuat": "Để closing thêm góc nhìn mới, vd. thứ tự ưu tiên soát hoặc chi phí một lần xin lỗi khách.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].segments[4].text",
+   "quote": "Gần một trường tiểu học, thuận tiện cho gia đình có con nhỏ.",
+   "loai": "quiz",
+   "vi_sao": "Vế sau là suy diễn ngoài ghi chú, cùng kiểu 'rộng rãi cho cả nhà đông người' mà list sections[3] xếp là phóng đại; segment không đánh dấu lỗi nên tiêu chí phân định mơ hồ.",
+   "nguon": null,
+   "de_xuat": "Nói rõ trong task rằng suy luận hiển nhiên từ dữ kiện được chấp nhận, hoặc cắt vế suy diễn.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Khối spotError là bài thực hành đúng kỹ năng của bài: bản nháp có đủ ba dạng lỗi (thêm mới, phóng đại 9 km thành 'sát', hứa giá) đối chiếu với ghi chú cụ thể.",
+ "giong_van": "Câu ngắn, rõ, ví dụ cụ thể, nhưng chỉ một heading dạng nhãn và ý 'câu bịa trơn tru' lặp ở năm trường."
+}

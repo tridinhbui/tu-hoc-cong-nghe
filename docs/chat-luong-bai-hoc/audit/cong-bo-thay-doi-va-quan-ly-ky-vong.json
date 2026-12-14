@@ -1,0 +1,160 @@
+{
+  "slug": "cong-bo-thay-doi-va-quan-ly-ky-vong",
+  "id": 1259,
+  "unit": "L048-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 1,
+    "T6": 2
+  },
+  "total": 47.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì người dùng sẽ lập kế hoạch dựa trên mốc đó nên bị ảnh hưởng khi lùi",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: câu hỏi 'Vì sao không nên hứa…' không giới hạn ('chính', 'quan trọng nhất'), và lời giải tự thừa nhận phương án này 'mô tả thiệt hại trực tiếp'. Người hiểu bài bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Hoặc thêm 'lý do lớn nhất' vào câu hỏi, hoặc thay phương án này bằng một sai lầm thật (ví dụ 'Vì đội sẽ phải làm thêm giờ để kịp mốc đã hứa').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao không nên hứa một mốc mà đội chưa chắc giữ được?",
+      "loai": "quiz",
+      "vi_sao": "Ý này chỉ có ở sections[10].lines[0] (closing), diagram[3] và keyTakeaways; thân bài không dạy, và vế so sánh trong đáp án ('nhiều hơn mức mà việc có mốc sớm mang lại') không được lập luận ở đâu.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài (sau sections[5]) giải thích vì sao lùi mốc làm mất niềm tin cho mọi thông báo sau.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao nên có kênh thông báo riêng cho thay đổi kỹ thuật?",
+      "loai": "quiz",
+      "vi_sao": "Kênh thông báo riêng và việc trộn với tiếp thị không xuất hiện ở bất kỳ khối nào trong sections hay closing; chỉ có ở keyTakeaways[4].",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài về kênh (changelog, danh sách thư kỹ thuật) và vì sao trộn tiếp thị làm người ta học cách bỏ qua.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba việc kia đều cần làm và đều là việc nội bộ.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'việc nào còn lại?' không giới hạn, mà lời giải tự nhận ba phương án kia đều cần làm — nhiễu cũng đúng. Thêm nữa 'Thu thập phản hồi của người dùng' không phải việc nội bộ, nên lý do loại nó cũng sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'việc nào hướng tới người dùng hay bị bỏ nhất?' hoặc thay ba nhiễu bằng việc thật sự không nên làm lúc đó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Sau khi thay đổi đã triển khai xong, việc nào còn lại?",
+      "loai": "quiz",
+      "vi_sao": "Bước xác nhận hoàn tất chỉ có ở sections[10].lines[1] (closing); flow sections[9] dừng ở 'Ngày tắt' mà không có bước xác nhận.",
+      "nguon": null,
+      "de_xuat": "Thêm bước 'Xác nhận đã xong' vào flow sections[9] (khối không thực hành, sau aiLab nên không xê dịch vị trí khối thực hành).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lựa chọn kia đều tính từ phía bạn",
+      "loai": "quiz",
+      "vi_sao": "Phương án quiz[2].options[0] nói 'mức độ nghiêm trọng … đối với hệ thống của người dùng', tức là tính từ phía người nhận; lời giải gán sai cho nó, và mức ảnh hưởng tới người dùng chính là thứ quyết định họ cần bao lâu để sửa, nên phương án đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Viết lại options[0] thành tiêu chí thật sự từ phía mình (ví dụ 'mức nghiêm trọng mà đội bạn đánh giá trên bản ghi thay đổi') hoặc sửa lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "Ba thứ này đều dễ lấy và đều không phải con số cần dùng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc 'tính theo bên chậm nhất' được dạy tuyệt đối, không nêu giới hạn: bên cung cấp không thể để một đối tác chậm nhất kéo dài vô hạn, chính sách/thông lệ ngừng hỗ trợ thường là mức sàn, và khi tới hạn còn người chưa chuyển thì phải đo lưu lượng còn lại và liên hệ — điều bài phien-ban-api dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: thông lệ là mức sàn, bên chậm nhất kéo dài mức đó, và quá hạn thì đo lưu lượng còn lại rồi liên hệ từng bên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Phần lớn phản ứng tiêu cực với một thay đổi kỹ thuật không phải về bản thân thay đổi mà về việc người dùng bị bất ngờ.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và sections[0] là cùng một câu (chỉ khác viết hoa), summary.keyIdea lặp lần ba; explanation gần trùng sections[2]; realWorldExample.description chép lại sections[4]–[5].",
+      "nguon": null,
+      "de_xuat": "Viết lại lead và realWorldExample để thêm góc nhìn (một tình huống thật, hệ quả đo được) thay vì chép câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Ba câu bắt buộc",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế không có tổ chức hay tình huống thật nào, chỉ tóm lại khung ba câu đã dạy; bài không có ví dụ thông báo thay đổi thật nào ngoài bản nháp mô phỏng trong aiLab.",
+      "nguon": null,
+      "de_xuat": "Dùng một thông báo ngừng hỗ trợ thật (ví dụ một API công khai có header Deprecation/Sunset) để chỉ ra ba câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Tìm xem bên nào còn dùng và chu kỳ phát hành của họ dài bao nhiêu",
+      "loai": "su-pham",
+      "vi_sao": "Đáp án luyện tập là bước 'tìm xem bên nào còn dùng', nhưng thân bài không dạy cách tìm (đo lưu lượng theo khoá API/đối tác, nhật ký gọi); lời giải còn nói 'Ba việc kia đều đúng' trong khi practicePrompt.options[1] ('theo chu kỳ của bạn') là đúng cái bài bảo sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài về đo người còn gọi; sửa lời giải thành 'Hai việc kia là bước hai, còn đặt hạn theo chu kỳ của bạn là sai'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "Bạn sắp ngừng hỗ trợ một điểm cuối của giao diện lập trình (v1).",
+      "loai": "bien-tap",
+      "vi_sao": "'giao diện lập trình' và 'điểm cuối' là dịch tự chế cho API và endpoint, hai thuật ngữ phổ biến mà chuẩn mục 6 yêu cầu giữ nguyên; 'phá vỡ tương thích' cũng không kèm breaking change.",
+      "nguon": null,
+      "de_xuat": "Dùng API, endpoint, breaking change (có thể kèm giải nghĩa tiếng Việt lần đầu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[0].label",
+      "quote": "Khác biệt nằm ở AI KIỂM SOÁT ĐƯỢC THỜI ĐIỂM",
+      "loai": "bien-tap",
+      "vi_sao": "Viết hoa toàn bộ để nhấn mạnh, nên 'AI' (ai) đọc thành 'AI' (trí tuệ nhân tạo) trong một ứng dụng học AI; lặp ở keyTakeaways[0]. Bài cũng dùng chữ hoa thay **in đậm** ở sections[0], sections[4].",
+      "nguon": null,
+      "de_xuat": "Dùng **in đậm** và chữ thường: 'Khác biệt nằm ở **ai kiểm soát được thời điểm**'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phien-ban-api",
+      "noi_dung": "Bài kia dạy thông báo trước là cần nhưng chưa đủ (header Deprecation/Sunset, brownout, đo lưu lượng còn lại và liên hệ trước khi tắt); bài này coi thời hạn theo bên chậm nhất là đủ và không nhắc đo lưu lượng hay báo bằng máy — không mâu thuẫn trực tiếp nhưng thiếu điều kiện bài kia đặt ra."
+    }
+  ],
+  "diem_manh": "Khung ba câu (cái gì đổi, khi nào, phải làm gì) và ý 'ai kiểm soát được thời điểm' rõ, được aiLab và flow dòng thời gian thực hành đúng chỗ.",
+  "giong_van": "Câu ngắn và dễ đọc, nhưng thân bài mỏng, lặp nguyên câu giữa whyItMatters, lead và keyIdea, dịch tự chế API/endpoint và nhấn mạnh bằng chữ hoa."
+}

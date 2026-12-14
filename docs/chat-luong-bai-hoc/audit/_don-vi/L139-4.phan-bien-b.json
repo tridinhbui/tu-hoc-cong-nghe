@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-tong-ket-so-tay-xu-ly-loi-cua-rieng-ban",
+    "where": "sections[9].nodes.s2.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật và kiểm được trong repo: nút s2 viết 'Bạn chưa hiểu hết' cách đổi cài đặt AI đưa, và nhánh được chấm good là cứ chạy thử cách đó trên công cụ tạo phiếu giao hàng đang dùng. Bài 18 cùng chặng (id 2577) liệt kê dấu hiệu 5 'Không hiểu mình sắp làm gì: AI đưa cách làm mà bạn không giải thích được' và keyTakeaway 'Không chạy thứ bạn không giải thích được trên hệ thống thật'. Chính flow sections[5] của bài này cũng nói gọi người khi 'chạm năm dấu hiệu'. Tình huống không có phương án nào là hỏi AI giải thích hay dừng lại, nên nó dạy ngược bài 18. Tôi hạ xuống Medium vì ba lẽ: có sao lưu trước nên tác hại được chặn, 'chưa hiểu hết' nhẹ hơn 'không giải thích được', và tình huống là bài luyện hình thành chứ không phải quiz có chấm điểm. Sửa được bằng cách đổi một câu trong s2.",
+    "bang_chung": "lessons-data/du-an-tong-ket-so-tay-xu-ly-loi-cua-rieng-ban.json sections[9].nodes.s2.text: 'Bạn chưa hiểu hết nhưng bước 4...'; choices[0] next='good'. lessons-data/khi-nao-nen-dung-thu-nua-va-khi-nao-goi-nguoi.json sections[3].items[4]: 'Dấu hiệu 5 - Không hiểu mình sắp làm gì'; keyTakeaways[2]: 'Không chạy thứ bạn không giải thích được trên hệ thống thật.'"
+  },
+  {
+    "slug": "du-an-tong-ket-so-tay-xu-ly-loi-cua-rieng-ban",
+    "where": "sections[3].items[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng như lời buộc: không bước nào trong năm bước (sections[3]) bảo bạn chép bản cũ trước khi thử. Bước 3 là đổi một thứ, bước 4 chỉ là khôi phục 'ở chỗ đã ghi sẵn', và flow sections[5] cùng summary.formula cũng vậy. Bài 12 (id 2571) lại đặt 'Chép có ngày' làm bước đầu tiên, trước khi sửa. Tình huống s2 viết 'bước 4 trong sổ tay nói phải có bản cũ trước khi thử', tức gán cho bước 4 một yêu cầu mà danh sách không có. Nút good còn ghi 'Sao lưu cấu hình theo sổ tay' cho một thao tác mà sổ tay không hề nêu. Có thể bào chữa một phần: dòng Feynman 'Bạn biết bản sao cũ để ở đâu', quiz câu 2 và realWorldExample 'giữ bản cũ' đều ngầm coi như đã có bản sao. Vì thế đây là chỗ thiếu một bước kèm một câu tham chiếu sai trong cùng bài, chưa đến mức High. Sửa bằng cách thêm 'chép bản cũ trước' vào bước 3, hoặc viết lại câu trong s2.",
+    "bang_chung": "sections[3].items[2]: 'Bước 3 - Thử: đổi đúng một thứ mỗi lần, ghi kết quả vào nhật ký.'; items[3]: 'Bước 4 - Quay lại: nếu thử không tiến triển, khôi phục bản cũ ở chỗ đã ghi sẵn.'; sections[9].nodes.s2.text: 'bước 4 trong sổ tay nói phải có bản cũ trước khi thử'. luu-ban-cu-truoc-khi-sua-va-cach-quay-lai.json summary.formula: 'Chép có ngày → sửa → kiểm → ...'"
+  }
+]

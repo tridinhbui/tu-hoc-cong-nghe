@@ -1,0 +1,122 @@
+{
+  "slug": "sao-luu-chua-khoi-phuc-thu-thi-chua-phai-sao-luu-cua-ban",
+  "id": 2594,
+  "unit": "L141-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Tệp sao lưu và dữ liệu đang chạy đang nằm trong cùng một ổ đĩa của cùng một máy. Rủi ro gì?",
+      "loai": "quiz",
+      "vi_sao": "Việc để bản sao lưu ở nơi khác với dữ liệu chính chỉ xuất hiện ở một dòng bảng feynman (nằm trong mục gập \"Học sâu hơn\"), summary.formula và keyTakeaways; thân bài hiển thị (paragraph, flow, callout) không dạy điều này lần nào.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] hoặc một bước flow một câu: bản lưu phải sống sót khi chỗ chứa dữ liệu chính hỏng, nên để ở máy/dịch vụ/tài khoản khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Con số thứ hai là thời gian bạn có thể chờ để khôi phục. Từ hai con số đó, bạn biết cần sao lưu thường xuyên cỡ nào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thời gian chờ khôi phục (RTO) không quyết định tần suất sao lưu; tần suất do mức mất chấp nhận được (RPO) quyết định, còn RTO quyết định cách và tốc độ khôi phục. Con số thứ hai cũng không được dùng lại ở đâu trong bài, và tên chuẩn RPO/RTO không được nêu.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Con số thứ nhất (RPO) quyết định bao lâu sao lưu một lần; con số thứ hai (RTO) quyết định bạn cần khôi phục nhanh cỡ nào - và chỉ khôi phục thử mới đo được nó.\" Nối với bước flow \"Ghi lại bạn mất bao lâu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Sao lưu mỗi đêm, sáng hôm sau dữ liệu mất hết lúc 16 giờ. Tệ nhất có thể mất bao nhiêu?",
+      "loai": "quiz",
+      "vi_sao": "\"Sáng hôm sau\" mâu thuẫn với \"16 giờ\"; và đáp án \"khoảng 16 tiếng\" ngầm giả định bản sao lưu chạy đúng 0 giờ - nếu \"mỗi đêm\" là 22 giờ thì mất khoảng 18 tiếng. Phép tính đáp án phụ thuộc một giả định câu hỏi không nêu.",
+      "nguon": null,
+      "de_xuat": "Nêu giờ sao lưu: \"Sao lưu lúc 0 giờ mỗi đêm, hôm sau dữ liệu mất hết lúc 16 giờ.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Sao lưu ít nhất mỗi ngày một lần",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 32 ký tự cạnh ba nhiễu 56-58 ký tự: ngắn nhất rõ rệt, lệch dải ±20% (AGENTS.md luật 6), người đoán loại được bằng độ dài.",
+      "nguon": null,
+      "de_xuat": "Giữ đáp án, viết ngắn các nhiễu hoặc thêm vào đáp án đúng điều kiện cụ thể có trong bài (\"ít nhất mỗi ngày một lần, để mất tối đa khoảng 20 đơn\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[5].text",
+      "quote": "Việc cần làm: bổ sung cột còn thiếu vào phạm vi sao lưu rồi khôi phục thử lại.",
+      "loai": "su-pham",
+      "vi_sao": "Nhiệm vụ yêu cầu \"Đánh dấu những đoạn AI tự thêm\", và ghi chú gốc không có việc cần làm nào; đoạn này cũng là AI tự thêm nhưng không bị coi là lỗi, nên người học làm đúng chữ nhiệm vụ sẽ bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiệm vụ thành \"Đánh dấu những đoạn khẳng định điều ghi chú không nói hoặc nói ngược lại\", hoặc đưa việc cần làm vào ghi chú gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai con số quyết định sao lưu của bạn",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; aiLab, flow kiểm khôi phục, callout và scenario đứng không có heading, và flow (cách khôi phục thử - nội dung chính của bài) đến sau khối soát báo cáo AI.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (vd. \"Khôi phục thử là phép đo duy nhất\") và trước callout; đổi nội dung để quy trình đi trước phần soát AI mà không chèn khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][1]",
+      "quote": "Dù dự phòng buộc cùng dù chính",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong nhảy dù, dù chính và dù dự phòng nằm chung một bộ túi là thiết kế chuẩn chứ không phải sai lầm, nên dòng ví von này dạy ngược cơ chế; người nhảy cũng không tự \"bung thử trên mặt đất\" mà dù được kiểm và gấp lại định kỳ bởi người gấp dù.",
+      "nguon": null,
+      "de_xuat": "Bỏ dòng \"Cất cùng chỗ\" khỏi ví von dù, hoặc đổi sang ví von khác cho ý nơi lưu riêng (chìa khoá dự phòng cất trong chính ngôi nhà).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "mỗi tháng thì cả trăm đơn",
+      "loai": "bien-tap",
+      "vi_sao": "30 × 20 = 600 đơn; \"cả trăm\" làm nhỏ đi con số mà chính câu hỏi cho tính được.",
+      "nguon": null,
+      "de_xuat": "Viết \"mỗi tháng tới khoảng 600 đơn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính moi * x ở hai đầu thanh trượt (moi 1..200, x 1..14): 1 tới 2800, không NaN/Infinity; khớp ý \"mất tối đa = bản ghi mỗi ngày × số ngày giữa hai lần\"."
+    },
+    {
+      "where": "quiz[3].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "7 × 20 = 140 đúng; 30 × 20 = 600 (lời giải ghi \"cả trăm\")."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế \"báo thành công chỉ nói việc đã chạy, không nói nội dung đủ\" được dạy nhất quán qua câu mở đầu, ví dụ thiếu cột, kịch bản thử lại và khối mô phỏng khôi phục.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn; ví von dù dự phòng sinh động nhưng một dòng đi ngược thực tế, và bài thiếu heading nối mạch."
+}

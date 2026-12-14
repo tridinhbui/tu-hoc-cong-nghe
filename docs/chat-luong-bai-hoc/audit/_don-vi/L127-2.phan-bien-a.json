@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "chay-thu-tren-ban-sao-truoc-khi-cham-vao-bang-that",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'bất cứ điều gì kịch bản làm cũng diễn ra đúng như khi chạy thật mà không ảnh hưởng ai' là khẳng định tuyệt đối và sai ngay trong chính bài: callout 'Bản sao vẫn có thể gửi thư thật' và keyTakeaway thứ 4 nói kịch bản gửi thư thật cả trong bản sao, tức là có ảnh hưởng tới người nhận. Về kỹ thuật, bản sao chỉ cô lập phần kịch bản ghi vào chính tệp chứa nó (getActiveSpreadsheet). Kịch bản mở bảng theo ID/URL (SpreadsheetApp.openById/openByUrl), sửa tệp Drive, lịch hay gọi API ngoài thì vẫn tác động lên đối tượng thật. Bài 'doc-kich-ban-ai-viet-truoc-khi-bam-chay' cùng chặng có dặn 'Nếu nó mở tệp hoặc bảng khác thì ghi lại', nhưng bài này không nối điều đó với việc thử trên bản sao. Flow của bài chỉ tạo bản lưu bảng thật ở bước 5, sau khi đã chạy thử, nên một kịch bản dùng openById sẽ sửa bảng thật mà không có bản lưu. Tôi hạ xuống Medium vì: rủi ro thư đã được bài cảnh báo rõ ở hai chỗ; ví dụ xuyên suốt (kịch bản ghi ngày dán vào bản sao) thường gắn với tệp qua getActiveSpreadsheet; và bài trước đã dặn để ý kịch bản có mở bảng khác hay không. Lỗi có thật nhưng hẹp hơn mức High mà người audit đưa ra.",
+    "bang_chung": "Đối chiếu trong lib/lessons-data/chay-thu-tren-ban-sao-truoc-khi-cham-vao-bang-that.json: explanation viết 'không ảnh hưởng ai', còn callout viết 'Nếu kịch bản có quyền gửi thư, nó gửi thật cả trong bản sao'. Flow: bước 3 'Chạy kịch bản trên bản sao', bước 5 'Chỉ khi khớp mới tạo bản lưu của bảng thật'. Bài doc-kich-ban-ai-viet-truoc-khi-bam-chay.json: 'Nếu nó mở tệp hoặc bảng khác thì ghi lại.' Hành vi của Apps Script: SpreadsheetApp.openById(id) mở bảng theo ID bất kể kịch bản nằm trong tệp nào, nên khi kịch bản được sao kèm bản sao thì nó vẫn trỏ về bảng gốc. Không chạy mã: thư mục verify-run/L127-2-a không tồn tại, và Apps Script không chạy được trên máy này."
+  }
+]

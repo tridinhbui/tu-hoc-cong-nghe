@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "bang-excel-la-dieu-kien-de-luong-doc-duoc-dong",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi đặt dòng trống 'ở giữa bảng', trong một bài mà chính thân bài dạy rằng định dạng thành bảng là thứ cho luồng biết 'đâu là hết' (feynman oneLiner, flow bước 'Định dạng thành bảng ... ghi nhận ranh giới'). Khi đã là Excel table thì ranh giới là vùng của bảng, không phải dòng trống: hành động List rows present in a table của connector Excel Online (Business) trả mọi dòng của bảng, nên dòng trống ra như một bản ghi giá trị rỗng và các dòng sau vẫn được xử lý. Như vậy đáp án được khoá ('chỉ đọc phần phía trên dòng trống và bỏ phần sau') mô tả sai cơ chế trong đúng bối cảnh của bài. Chỗ dòng trống thật sự cắt dữ liệu là lúc tạo bảng hoặc đọc theo vùng liền kề (Ctrl+T tự đoán vùng, CurrentRegion), tức nửa dưới nằm ngoài bảng ngay từ đầu, chứ luồng không 'dừng đọc'. Chữ rào 'nhiều cách đọc' trong lời giải không cứu được, vì bài chỉ dạy một cách đọc, là đọc dòng của bảng. Hậu quả: người học hiểu đúng hành vi thật không có phương án nào để chọn. Phần buộc rằng phương án nhiễu 'Luồng đọc hết...' đúng một nửa thì bị thổi phồng: vế 'tự điền dữ liệu vào dòng trống' sai, nên phương án đó vẫn là phương án sai. Lỗi chính vẫn có thật.",
+    "bang_chung": "Lesson JSON: quiz[1].correct=2 = 'Luồng chỉ đọc phần phía trên dòng trống và bỏ phần sau'; list section: 'Có dòng trống ở giữa, luồng dừng đọc ở đó.'; feynman oneLiner: 'Định dạng thành bảng cho luồng biết đâu là tiêu đề, đâu là dòng, và đâu là hết.' Tài liệu connector https://learn.microsoft.com/en-us/connectors/excelonlinebusiness/ có câu về List rows: 'The action retrieves all rows regardless of any pre-existing filters' (trong mục Known issues). Trang này không nói luồng dừng ở dòng trống. Hạn mức WebSearch đã hết nên không tra thêm được nguồn riêng về dòng trống."
+  },
+  {
+    "slug": "mini-du-an-bao-cao-tuan-excel-gui-email-tu-dong",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc cả bài: các khối trong sections (lead, feynman, heading, paragraph, list, flow, aiLab, callout, scenario, closing) không nhắc tới tệp bị khoá, thử lại hay báo lỗi khi luồng hỏng. Ý 'thử lại, rồi báo người' chỉ có ở keyTakeaways[4]. Grep s53-a, s53-b và s53-c (các bài trước trong chặng) không thấy bài nào dạy thử lại hay khoá tệp: s53-a chỉ có 'thử lại bằng ba tệp giả' trong một scenario thử luồng, và khoá tệp chỉ được nhắc lướt làm phương án nhiễu ở bài bang-excel. Phần xử lý lỗi và cảnh báo nằm ở s53-d. Lời buộc đúng. Tuy vậy mức High là thổi phồng: ba phương án nhiễu (im lặng bỏ qua, gửi số cũ, ép đóng tệp người khác) đều loại được bằng lẽ thường, nên câu hỏi vẫn đo được phán đoán, chỉ là kiểm thứ chưa dạy chứ không chấm sai người hiểu bài.",
+    "bang_chung": "python dump sections của mini-du-an-bao-cao-tuan-excel-gui-email-tu-dong.json: không có 'thử lại', 'khoá', 'đang mở'. keyTakeaways[4]='Có kế hoạch khi luồng lỗi: thử lại, rồi báo người.' grep 'thử lại|khoá tệp|đang mở' trên lib/ai-work-lessons/s53-a.ts, s53-b.ts, s53-c.ts: kết quả ngoài bài này chỉ có s53-a.ts:1302 (scenario) và s53-c.ts:1012 (phương án nhiễu ở bài bang-excel). s53-d có các slug doc-lich-su-chay-luong-va-tim-loi-thuong-gap và dat-canh-bao-khi-luong-hong-va-nguoi-thay-the."
+  }
+]

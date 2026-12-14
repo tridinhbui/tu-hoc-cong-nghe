@@ -1,0 +1,95 @@
+{
+  "slug": "ty-le-va-so-tuyet-doi-khi-bao-cao-tang-gap-doi",
+  "id": 2662,
+  "unit": "L148-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Doanh số từ 100 lên 150 rồi giảm về 100. Giảm bao nhiêu phần trăm ở bước sau?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ dạy công thức cho 'phần trăm tăng'; tính bất đối xứng tăng 50% rồi giảm 33% và quy tắc 'giảm tính trên số vừa đạt' chỉ xuất hiện ở keyTakeaways và lời giải, không có trong sections.",
+      "nguon": null,
+      "de_xuat": "Thêm vào đoạn sections[3] một câu: công thức dùng cho cả giảm, mẫu số luôn là kỳ trước, nên tăng 50% rồi giảm 33% là về chỗ cũ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Phần trăm tăng = (số kỳ này trừ số kỳ trước) chia cho số kỳ trước.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chính của tiêu đề 'tỷ lệ' — chia cho quy mô (khiếu nại trên số đơn) — chỉ được nêu ở ví dụ 0,4%, không giải thích vì sao: nếu số đơn cũng gấp đôi thì tỷ lệ khiếu nại không đổi. Cũng không nói số nhỏ dao động ngẫu nhiên nên 2→4 khó kết luận.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn so sánh: khiếu nại 2→4 khi đơn 500→1.000 (tỷ lệ đứng yên) và khi đơn giữ 1.000 (tỷ lệ gấp đôi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một phép tính, không hơn",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading, và nó là nhãn chứ không dẫn lập luận; flow, aiLab, scenario, callout đứng liền không có heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow/aiLab, vd. 'Số gốc và quy mô quyết định câu có đáng báo động không'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Phần trăm cho tốc độ, số gốc cho tầm vóc.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở subtitle, summary.keyIdea, feynman.oneLiner, quiz[2].explanation và closing.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn, vd. về quy mô: cùng mức tăng tuyệt đối có thể lớn hay nhỏ tuỳ tổng số đơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Vì sao con số 100% được in đậm hơn các dòng khác",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải câu hỏi thật một người đọc báo cáo sẽ coi là hữu ích nhất; gần dạng vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Mức tăng 100% này có vượt ngưỡng cảnh báo của bộ phận không'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "50% (= 2 ÷ 4, chia cho số kỳ này thay vì kỳ trước)",
+      "loai": "bien-tap",
+      "vi_sao": "Số 2 ở đây vừa là mức tăng vừa là kỳ trước nên phép tính ghi kèm mơ hồ; nên ghi (4 − 2) ÷ 4.",
+      "nguon": null,
+      "de_xuat": "Ghi '50% (= (4 − 2) ÷ 4, chia cho số kỳ này thay vì kỳ trước)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[0], quiz[3], practicePrompt, realWorldExample",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python: (4−2)/2 = 100%, 2/4 = 50%, 50/150 ≈ 33%, (8−5)/5 = 60%, 3/8 = 37,5%, 8/400 = 2%, 4/1000 = 0,4%."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab spotError gắn đúng việc thật: soát bản tóm tắt AI bịa nguyên nhân và mốc so sánh không có trong bảng gốc.",
+  "giong_van": "Câu ngắn, rõ, tình huống văn phòng quen; nhưng một câu khẩu hiệu lặp ở năm trường và thân bài mỏng."
+}

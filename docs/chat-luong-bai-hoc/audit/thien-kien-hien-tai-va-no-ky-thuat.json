@@ -1,0 +1,122 @@
+{
+  "slug": "thien-kien-hien-tai-va-no-ky-thuat",
+  "id": 1239,
+  "unit": "L054-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Đặt một ngưỡng cảnh báo tự động khi các chỉ số chất lượng code vượt quá mức cho phép",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Cách nào biến nợ kỹ thuật thành thứ nhìn thấy được?\" không giới hạn; công cụ phân tích tĩnh có quality gate (vd. SonarQube tính hẳn \"technical debt\" theo thời gian sửa) làm nợ hiện ra đúng nghĩa đen, và \"Báo cáo định kỳ cho quản lý\" (options[0]) cũng làm nợ nhìn thấy được. Người hiểu bài bảo vệ được cả hai; explanation chỉ bác phương án chú thích trong code. Điều bài thật sự dạy là nợ được XẾP LỊCH, không phải nhìn thấy.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Cách nào khiến một khoản nợ kỹ thuật thật sự được xếp lịch trả?\" và viết explanation nói vì sao cảnh báo tự động và báo cáo vẫn không đưa nợ vào danh sách công việc.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "đúng như bài đầu chặng mô tả",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài đầu chặng (diem-mu-khi-doc-code-cua-chinh-minh) không hề mô tả chú thích thành \"lớp nền mà mắt lướt qua\"; ngược lại, khối feynman của nó liệt kê \"Chú thích và README giải thích lý do\" như một công cụ nên dùng. Ý \"chú thích trong code bị lướt qua\" lại chỉ xuất hiện ở closing (sections[13]), trong khi quiz[3].explanation và practicePrompt.explanation dựa vào nó để bác phương án.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế tham chiếu sai; đưa lập luận về chú thích TODO (không có người nhận, không vào danh sách công việc) vào thân bài, cạnh mục \"Ghi nợ thành mục công việc\" ở sections[7].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "một giờ tốn hôm nay luôn nặng hơn năm giờ tiết kiệm được trong sáu tháng tới",
+      "loai": "ky-thuat",
+      "vi_sao": "Tỷ lệ 1:5 và chữ \"luôn\" là khẳng định tuyệt đối không có nguồn. Bài cũng không bao giờ giải thích thiên kiến hiện tại là gì trong thân bài (chỉ có ở tiêu đề): không phân biệt chiết khấu hợp lý với thiên kiến hiện tại (ưu tiên đột ngột cho cái ngay bây giờ, khiến kế hoạch hôm qua bị đảo hôm nay). Cơ chế cốt lõi của bài chỉ được nêu, không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thay \"luôn\" bằng \"thường\"; thêm một paragraph định nghĩa thiên kiến hiện tại qua hiện tượng đảo ưu tiên (hôm qua hứa dọn vào hôm nay, tới hôm nay lại hoãn sang mai) - đó mới là chỗ nó khác với tính toán hợp lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì quyết tâm chỉ duy trì được trong thời gian ngắn rồi sẽ giảm dần theo thời gian",
+      "loai": "quiz",
+      "vi_sao": "Thân bài viết \"Bạn có thể quyết tâm và làm được một hôm\", gần như nói đúng phương án này; khác biệt với đáp án (cấu trúc chi phí không đổi) là tinh tế, và explanation không nói vì sao \"ý chí cạn dần\" không phải lời giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation một câu: kể cả khi ý chí không cạn, việc gấp ngày mai vẫn thắng vì cấu trúc chi phí giữ nguyên - nên vấn đề không ở sức bền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì cập nhật thường xuyên giúp cả đội quen với quy trình nên những lần sau làm nhanh hơn",
+      "loai": "quiz",
+      "vi_sao": "Đây là một lý do có thật và được nêu nhiều trong thực hành continuous delivery (\"việc gì đau thì làm thường hơn\"), nên nhiễu đúng một phần; explanation không phân biệt nó với đáp án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật hơn, vd. \"Vì bản mới luôn tương thích ngược nên cập nhật sớm không có rủi ro\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nó thắng ngay cả khi bạn tự quyết định lịch của mình và không ai gây áp lực",
+      "loai": "bien-tap",
+      "vi_sao": "Callout lặp gần nguyên văn explanation câu mở đầu; các câu \"Quyết tâm là cố thắng cấu trúc đó bằng sức, và bạn phải thắng lại mỗi ngày\", \"khoản có ghi thì trả được\" và \"không vá riêng được nữa\" đều lặp lại trong quiz explanation và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết lại explanation câu mở đầu và các quiz explanation để thêm góc nhìn mới thay vì chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Quy tắc hướng đạo sinh",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample là một quy tắc chung, không phải ví dụ thật; nội dung lặp sections[7].items[0], và tên tác giả quen thuộc (Robert C. Martin) không được nêu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một trường hợp cụ thể có con số, hoặc ghi rõ nguồn của quy tắc.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Ba bài trước đưa ra những việc nên làm: đổi góc nhìn khi soát, nghĩ đủ ba cách, viết kiểm thử cho chỗ rủi ro.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Ba bài trước\" là bài 2-4 của chặng, nhưng \"đổi góc nhìn khi soát\" thuộc bài 1 (diem-mu-khi-doc-code-cua-chinh-minh), còn bài 3 (đọc code người khác) không được nhắc. Heading sections[1] \"Cấu trúc chi phí\" cũng là nhãn, không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Viết \"Các bài trước trong chặng đưa ra...\" và đổi heading thành mệnh đề, vd. \"Chi phí trả ngay, lợi ích nhận sau\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại gio*(1+lai/100)^x ở bốn góc thanh trượt (1..8 giờ, 5..40%, x 0..12): từ 1 tới 453,6, không NaN/Infinity."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "diem-mu-khi-doc-code-cua-chinh-minh",
+      "noi_dung": "closing[0] nói bài đầu chặng mô tả chú thích trong code thành lớp nền bị lướt qua; bài kia không nói vậy và còn khuyên dùng \"Chú thích và README giải thích lý do\"."
+    }
+  ],
+  "diem_manh": "Lập luận \"quyết tâm cố thắng cấu trúc, cơ chế đổi cấu trúc\" rõ và được scenario hai tầng (hàm thuế copy ba nơi, thư viện chậm tám bản) minh hoạ cụ thể.",
+  "giong_van": "Giọng gọn, tự nhiên, có nhịp; nhưng các câu then chốt lặp lại nguyên văn ở nhiều trường."
+}

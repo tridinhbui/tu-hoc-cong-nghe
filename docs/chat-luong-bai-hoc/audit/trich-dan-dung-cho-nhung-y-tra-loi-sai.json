@@ -1,0 +1,120 @@
+{
+  "slug": "trich-dan-dung-cho-nhung-y-tra-loi-sai",
+  "id": 2286,
+  "unit": "L110-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].task",
+      "quote": "Giả sử bạn đã đọc đoạn gốc của từng số",
+      "loai": "su-pham",
+      "vi_sao": "Khối thực hành đầu tiên (khối duy nhất người học thấy) yêu cầu so tóm tắt với đoạn gốc nhưng không hiện đoạn gốc nào; người học chỉ đoán theo cảm giác câu nào 'nghe lạ', tức là luyện đúng thói quen bài muốn bỏ. Đoạn gốc chỉ lộ ra trong trường error sau khi nộp.",
+      "nguon": null,
+      "de_xuat": "Đưa nguyên văn năm đoạn gốc [1]-[5] vào task để người học thật sự đối chiếu ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Ghi vào ghi chú kiểu lỗi, rồi hỏi lại và yêu cầu trợ lý chép nguyên văn đoạn gốc",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy việc yêu cầu trợ lý chép nguyên văn (chỉ có ở keyTakeaways), trong khi chính bài nói 'Hỏi lại thường nhận cùng một câu' và người học đã có đoạn gốc qua trích dẫn; đoạn 'nguyên văn' do trợ lý chép lại cũng có thể bị chép sai, nên đây là bước kiểm yếu hơn tự mở nguồn.",
+      "nguon": null,
+      "de_xuat": "Dạy trong thân bài vì sao và khi nào xin nguyên văn (kèm cảnh báo phải so với nguồn), hoặc đổi đáp án thành 'ghi kiểu lỗi và lần sau soi đúng loại chữ đó trong đoạn gốc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Ý gần nhau nhưng thiếu điều kiện: phải đọc cả quy định để biết trường hợp nào được",
+      "loai": "quiz",
+      "vi_sao": "Tình huống là trợ lý suy ra mệnh đề đảo ('không hoàn sau 7 ngày' thành 'được hoàn trong 7 ngày') - lời giải tự gọi là 'Trợ lý suy ra thêm'. Gắn nhãn 'thiếu điều kiện' dạy người học gọi sai tên kiểu lỗi mà keyTakeaways gọi là 'thêm điều kiện không có'.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Trợ lý suy ra thêm điều đoạn gốc không nói: phải đọc cả quy định để biết trong 7 ngày có được hoàn không'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Trợ lý tóm tắt nên phải cắt bớt. Cái bị cắt thường là những chữ nhỏ nhất",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: vì sao chính chữ phủ định/điều kiện hay mất (đoạn được trích cắt rời khỏi câu kế bên, tóm tắt giữ từ mang nội dung và bỏ từ chức năng, câu trả lời được sinh theo câu hỏi người dùng đặt). Chỉ có một đoạn văn cho cả phần 'how it works'.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối giải thích từng bước vì sao lệch ý xảy ra và khi nào hay xảy ra nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khi chỗ đúng mà ý sai",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; phần trực giác nằm trong khối feynman vốn bị gập vào 'Học sâu hơn', nên mạch hiển thị là lead → một heading → chuỗi khối. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề (vd. 'Chữ bị mất là chữ nhỏ nhất', 'Viết lại ý trước khi đọc câu trả lời') và đưa trực giác vào paragraph hiển thị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[2]",
+      "quote": "Bước 3 - Viết lại ý bằng lời mình rồi mới so với câu trả lời.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list cuối chép lại gần nguyên bốn bước của flow sections[4] và của diagram, rồi đứng sát closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nối nói khi nào được bỏ bớt bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này dạy bạn kiểm ý, không chỉ kiểm chỗ.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên câu cuối của whyItMatters ('Bài này dạy bạn đọc lại đoạn gốc để kiểm ý, không chỉ kiểm chỗ.').",
+      "nguon": null,
+      "de_xuat": "Viết lại một trong hai câu để thêm góc nhìn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì số trích dẫn luôn dẫn tới trang đầu của tài liệu chứ không đúng chỗ",
+      "loai": "quiz",
+      "vi_sao": "Mâu thuẫn ngay với tiền đề câu hỏi (đã thấy đúng đoạn), nên bị loại ngay; cùng option[1] 'cố tình... đánh lừa' làm câu còn hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì con số có thể được lấy từ một đoạn khác trong cùng trang'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong question; đã đọc kỹ mọi phương án và lời giải."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Trợ lý gần như luôn đáp là chắc chắn. — hành vi của các trợ lý AI hiện hành khi được hỏi 'có chắc không' còn đúng ở 2026-11?",
+    "Hỏi lại thường nhận cùng một câu. — khẳng định khái quát về hành vi trợ lý, cần dữ kiện."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ cụ thể và đúng loại lỗi thật (bỏ 'quá', 'trừ', 'không'), scenario công tác phí có hậu quả rõ.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng nói với đồng nghiệp; nhưng khung bài lặp khuôn (một heading, flow rồi list chép lại flow)."
+}

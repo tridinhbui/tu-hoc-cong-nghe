@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "luong-phe-duyet-don-xin-nghi-mot-cap",
+    "where": "sections[8].nodes.s1.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phép tính đúng: nộp 16:00 thứ Sáu, hạn hai ngày làm việc thì hết hạn 16:00 thứ Ba, tức sau ngày nghỉ thứ Hai. Vậy cách bài khuyên không cứu được ca mở đầu ở lead và openingQuestion. Nhưng mức High bị thổi phồng. Bản thân lựa chọn này đúng trong ngữ cảnh của nó (đơn của anh Hùng, quản lý thường trả lời trong 1-2 ngày làm việc, không có ngày nghỉ sát). Bài cũng có che một phần lỗ hổng: list ghi 'đơn gấp có thể có mốc ngắn hơn', và quiz[4] nêu 'loại đơn gấp hay không'. Chỗ thiếu là bài không nói rõ đơn nghỉ sát ngày thì phải đặt hạn trước ngày bắt đầu nghỉ. Đó là lỗ hổng mạch lạc giữa lead và lời khuyên, không phải một khẳng định sai, và nó nằm ở lead/opening chứ không ở nhãn lựa chọn này.",
+    "bang_chung": "Thứ Sáu 16:00 + 2 ngày làm việc (bỏ thứ Bảy, Chủ nhật) = thứ Ba 16:00 > thứ Hai. Bài trích: sections[4].items[2] 'đơn gấp có thể có mốc ngắn hơn'; quiz[4].options[1] 'loại đơn gấp hay không'."
+  },
+  {
+    "slug": "luong-phe-duyet-don-xin-nghi-mot-cap",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đã đọc cả bài. Tin báo ngay khi nộp không có trong thân bài: list chỉ ghi 'luồng ghi lại ngày giờ nộp'; feynman chỉ có 'Tin báo kết quả gửi cho cả hai bên'; diagram chỉ có 'Báo kết quả cho người nộp đơn'. Scenario s2 và comparison chỉ báo người nộp khi đơn đã quá hạn, không báo lúc vừa nộp. Khái niệm này chỉ xuất hiện ở keyTakeaways[3] ('tin xác nhận'). Lời buộc vì thế có thật. Mức High lại quá nặng: phương án đúng suy ra được từ những gì bài đã dạy (gửi đúng một người duyệt, mốc thời hạn chờ bắt đầu đếm khi gửi). Các phương án nhiễu cũng không trở thành đúng. Lỗi chỉ là phần dạy thiếu một bước, không chấm sai người học.",
+    "bang_chung": "sections[4].items[0]: 'luồng ghi lại ngày giờ nộp' (không có tin báo); sections[1].rows[1]: 'Bộ đếm thời gian chạy ngay sau khi gửi'; keyTakeaways[3]: 'nhận tin xác nhận và tin kết quả'."
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "slug": "dua-trang-len-mang",
+  "id": 219,
+  "unit": "L016-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].nodes.404.choices[0].label",
+      "quote": "Đặt tên tệp và đường dẫn chữ thường giống hệt nhau rồi đẩy lên",
+      "loai": "ky-thuat",
+      "vi_sao": "Đây là nhánh 'đúng' nhưng trên macOS/Windows (core.ignorecase=true) đổi tên chỉ khác hoa thường thì Git không thấy thay đổi: đã thử trong thư mục tạm, đổi Anh-Bia.JPG thành anh-bia.jpg, git status trống, git ls-files vẫn là Anh-Bia.JPG. Người học làm đúng theo bài, đẩy lên, và ảnh vẫn 404 - đúng cái bẫy bài đang dạy, ngay trên máy được bài nói là thủ phạm.",
+      "nguon": null,
+      "de_xuat": "Thêm vào node 404 (hoặc đoạn sections[9]) một câu: đổi tên bằng git mv Anh-Bia.JPG anh-bia.jpg, hoặc sửa src trong HTML cho khớp tên tệp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.máy-mình.text",
+      "quote": "Máy bạn có thể đang giữ bản cũ trong bộ nhớ đệm, nên ảnh hiện không chứng minh được gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong tình huống này bản cũ là bản hỏng, nên bộ nhớ đệm làm bạn thấy ảnh MẤT chứ không làm ảnh hiện giả. Lý do thật để thử máy khác ở đây là bạn có thể đang mở tệp cục bộ (không phân biệt hoa thường) thay vì địa chỉ thật. Logic bộ nhớ đệm bị ngược; node 'tốt' lặp lại nó.",
+      "nguon": null,
+      "de_xuat": "Viết lại: máy bạn có thể đang mở tệp cục bộ hoặc giữ bản cũ, nên kết quả trên máy mình không đại diện cho người xem.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba lựa chọn kia đều kết thúc bằng việc khoá nằm trong tệp gửi xuống trình duyệt",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với phương án .gitignore: tệp bị bỏ qua không có trong kho, nên dịch vụ dựng từ Git không bao giờ nhận được khoá - lời gọi hỏng chứ khoá không lộ (trừ khi dựng trên máy rồi tải lên). Lời giải đúng hướng nhưng lý do cho phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Tách lý do: .gitignore chỉ giấu khỏi kho, còn muốn trang dùng được khoá thì khoá vẫn phải tới trình duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì các dịch vụ lưu trữ sẽ từ chối triển khai khi phát hiện có khoá trong mã nguồn",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiễu này đúng một phần: GitHub bật push protection mặc định cho kho công khai và chặn đẩy khi phát hiện khoá thuộc loại được hỗ trợ; Netlify có quét bí mật làm hỏng bản dựng. Không phải lý do gốc, nhưng không thuần sai.",
+      "nguon": null,
+      "de_xuat": "Thêm chữ 'luôn' hoặc đổi sang hiểu lầm thật (ví dụ 'vì khoá bị nén mất khi triển khai').",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Đẩy mã lên một kho công khai bằng Git - đúng những lệnh ở chặng 2.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy triển khai mà không có một lệnh, một tên dịch vụ (GitHub Pages, Netlify, Cloudflare Pages) hay một bản ghi DNS nào; application bảo 'có địa chỉ thật trong vài phút' nhưng người học không biết nhấp vào đâu. Bẫy đường dẫn con của GitHub Pages dạng project (/ten-kho/) - hệ quả trực tiếp của 'đường dẫn tính từ gốc' - cũng không được nhắc.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code bash 3 dòng (git add, commit, push) và một đoạn nêu ví dụ dịch vụ cùng bản ghi CNAME, có ghi thời điểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Trang tĩnh gửi cùng những tệp có sẵn cho mọi người; trang động dựng nội dung theo từng yêu cầu",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án dài nhất ở quiz[0], quiz[1], quiz[3] (3/5), cùng câu mở đầu và practicePrompt (đồng hạng). Chọn dài nhất ăn được phần lớn bài.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu ở mỗi câu bằng lập luận sai của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Một liên kết tới trang đang chạy thật có sức nặng hơn hẳn một dòng khai trình độ.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép ý và cụm từ của realWorldExample; callout sections[3] gần trùng quiz[2].explanation; whyItMatters gần trùng lead; sections[9] lặp quiz[4].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (ví dụ: mỗi lần đẩy giờ là một lần phát hành, nên kiểm tra là thói quen chứ không phải bước cuối).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "đúng như bài về mục tiêu học ở chặng lập trình đã nói",
+      "loai": "bien-tap",
+      "vi_sao": "Tham chiếu mơ hồ: bài mục tiêu học (muc-tieu-hoc-va-cach-do-tien-bo) nằm ở Chặng 1, còn opening explanation gọi bài đường dẫn là 'chặng lập trình'. Người học không biết bài nào.",
+      "nguon": null,
+      "de_xuat": "Gọi đúng tên chặng và tên bài.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] scenario nodes.404",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử trong thư mục tạm trên macOS: git init, commit Anh-Bia.JPG, mv thành anh-bia.jpg; core.ignorecase=true, git status trống, git ls-files vẫn Anh-Bia.JPG - nhánh sửa của tình huống không đẩy được thay đổi nào."
+    },
+    {
+      "where": "sections[10] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Duyệt tay đồ thị: mọi nhánh tới ending, một ending good, không vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Vì các dịch vụ lưu trữ sẽ từ chối triển khai khi phát hiện có khoá trong mã nguồn - GitHub push protection mặc định cho kho công khai và quét bí mật của Netlify ở 2026-11 chặn tới mức nào?",
+    "Nối kho đó với một dịch vụ lưu trữ trang tĩnh, phần lớn có gói miễn phí đủ dùng - các gói miễn phí GitHub Pages, Netlify, Cloudflare Pages còn ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "So sánh máy bạn với máy chủ và tình huống ảnh 404 nối đúng bài đường dẫn trước, có lý do vì sao trang tĩnh không giữ được bí mật.",
+  "giong_van": "Tự nhiên, câu gọn, heading thành mạch, nhưng cả bài không gọi tên một lệnh hay dịch vụ nào nên đọc như lời khuyên chung."
+}

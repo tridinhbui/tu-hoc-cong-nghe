@@ -1,0 +1,178 @@
+{
+  "slug": "cong-cu-giam-thiet-hai-khi-phu-thuoc-ngoai-hong",
+  "id": 1223,
+  "unit": "L050-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 2
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lựa chọn kia đều là vấn đề thật của việc thử lại.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao thử lại có thể làm mọi thứ tệ hơn?' không giới hạn ('chủ yếu', 'nguy hiểm nhất'), mà lời giải tự nhận ba nhiễu đều đúng (tăng thời gian chờ, chiếm thêm luồng, bản ghi trùng). Nhiễu cũng đúng theo chính lời giải.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Cơ chế nào biến thử lại thành vòng phản hồi dương?' hoặc thay ba nhiễu bằng điều sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Một cảnh báo về thử lại: thêm nó mà không có ngắt mạch tạo ra vòng phản hồi dương.",
+      "loai": "su-pham",
+      "vi_sao": "Thử lại và vòng phản hồi dương được hỏi ở quiz[4] và là summary.commonMistake, nhưng thân bài không dạy; chỉ có ở closing và ở nhánh bad-thu-lai của scenario (khối thực hành thứ hai, nằm trong mục gập). Khái niệm bị hỏi mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm mục 'Thử lại không có ngắt mạch là vòng phản hồi dương' với paragraph giải thích, hoặc gộp vào list sections[4] (nằm trước exercise nhưng là sửa khối có sẵn, không thêm khối).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Việc hệ thống không biết dịch vụ bên ngoài đã hồi phục hay chưa",
+      "loai": "quiz",
+      "vi_sao": "Ngắt mạch đúng là giải quyết việc này - trạng thái nửa mở (half-open) cho vài lời gọi thử để dò dịch vụ đã hồi phục chưa; thân bài tự viết 'rồi thử lại dần'. Timeout không làm được việc đó. Nhiễu cũng đúng; bài loi-tung-phan-va-ngat-mach dạy chính cơ chế này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Việc dịch vụ bên ngoài trả về dữ liệu sai định dạng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì việc triển khai đường lui cần thời gian nên cũng không làm được lúc có sự cố",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao đường lui phải được quyết định trước?' không giới hạn; viết và triển khai mã đường lui lúc đang sự cố đúng là không kịp, và options[0] (phải kiểm thử trước) cũng là lý do thật. Lời giải không bác bỏ hai nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Ai nên quyết định đường lui cho dịch vụ kiểm tra gian lận?' hoặc thay nhiễu bằng sai lầm thật ('vì đường lui luôn là từ chối giao dịch').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Nền tảng nhất - không có nó thì ba cái kia không kịp hoạt động.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với vách ngăn: vách ngăn (bulkhead) giới hạn số luồng cho mỗi phụ thuộc nên vẫn bảo vệ phần không liên quan ngay cả khi lời gọi treo vô hạn - phần của phụ thuộc đó đầy, lời gọi mới bị từ chối và đường lui chạy được. Ngắt mạch kiểu Resilience4j cũng mở được theo tỷ lệ lời gọi chậm mà không cần timeout. Khẳng định lặp ở keyTakeaways[1], quiz[0].explanation, practicePrompt; bài loi-tung-phan-va-ngat-mach dạy 'Nó treo thì chỉ 20 luồng ấy đứng, 180 luồng còn lại vẫn phục vụ phần khác'. Khuyến nghị (làm timeout trước) vẫn đúng, lý do thì sai.",
+      "nguon": null,
+      "de_xuat": "'Nền tảng nhất - không có nó thì một lời gọi chậm giữ luồng vô hạn, ngắt mạch đếm lỗi không bao giờ thấy lỗi, và mỗi phần vách ngăn sẽ đầy rồi nằm im.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba cơ chế kia đều có giá trị lớn hơn khi đứng một mình",
+      "loai": "dap-an",
+      "vi_sao": "Câu nói ngược lập luận của đáp án: nếu ba cơ chế kia có giá trị lớn hơn khi đứng một mình thì đó là lý do chọn chúng, không chọn timeout. Có lẽ ý là 'chỉ phát huy khi đứng cùng timeout'. Câu sau 'ngắt mạch không có gì để ngắt' cũng mơ hồ.",
+      "nguon": null,
+      "de_xuat": "'Ba cơ chế kia đều giả định luồng còn rảnh để chạy; khi mọi luồng đang chờ một phụ thuộc chậm, ngắt mạch không nhận được lỗi nào để đếm.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bốn cơ chế",
+      "loai": "su-pham",
+      "vi_sao": "Bốn cơ chế chỉ được nêu trong một list, mỗi cái một câu; không giải thích ngắt mạch đóng/mở/nửa mở, vách ngăn chia luồng ra sao, timeout đặt bao nhiêu. Heading là nhãn. Cơ chế chỉ nêu, không giải thích từng bước (T2 mức 2).",
+      "nguon": null,
+      "de_xuat": "Tách thành bốn heading mệnh đề, mỗi cái một paragraph cơ chế; hoặc dùng flow có detail.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "NGẮT MẠCH: dừng gọi khi tỷ lệ lỗi vượt ngưỡng",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ Anh phổ biến không xuất hiện: timeout, circuit breaker, bulkhead, fallback, retry. 'Vách ngăn' và 'đường lui' đứng một mình khiến người học không tra được tài liệu thư viện.",
+      "nguon": null,
+      "de_xuat": "Ghi gốc ở lần đầu: 'ngắt mạch (circuit breaker)', 'vách ngăn (bulkhead)', 'đường lui (fallback)', 'thời gian chờ tối đa (timeout)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một dịch vụ bên ngoài chậm đi có thể làm sập hệ thống của bạn nhanh hơn cả khi nó tắt hẳn",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters trùng nguyên văn lead; callout sections[2] trùng gần nguyên văn explanation câu mở đầu; realWorldExample lặp paragraph sections[6]; diagram lặp list sections[4].",
+      "nguon": null,
+      "de_xuat": "Viết lại lead nói bài trả lời gì; realWorldExample dùng một sự cố thật hoặc một ví dụ có số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Đường lui là quyết định nghiệp vụ",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật, chỉ chép lại paragraph sections[6].",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp cụ thể có hệ thống, con số, hậu quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Thời gian chờ tối đa bảo vệ khỏi kiểu hỏng nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise JavaScript về ngắt mạch nhưng không câu quiz nào đọc mã/dự đoán đầu ra (vd. lượt nào bị bỏ qua).",
+      "nguon": null,
+      "de_xuat": "Thêm câu: với ketQua cho sẵn và ngưỡng 3 lỗi, lượt thứ mấy in 'bỏ qua'?",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Vì các chỉ số theo dõibáo dịch vụ hoạt động bình thường nên không ai biết",
+      "loai": "bien-tap",
+      "vi_sao": "Lỗi chính tả: thiếu dấu cách 'theo dõibáo'.",
+      "nguon": null,
+      "de_xuat": "'Vì các chỉ số theo dõi báo dịch vụ hoạt động bình thường...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "node: lượt 5-7 đều 'gọi thành công', không bao giờ mở mạch - trượt đúng ý."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng expectedOutput (lượt 5, 6 bỏ qua, lượt 7 gọi thành công)."
+    },
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại ở biên tham số: rps*x tối đa 1000, rps*min(x,han) tối đa 1000, không NaN; caption đúng với mặc định (40×5 = 200 = pool, 40×3 = 120)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Phần lớn thư viện có giá trị mặc định rất cao hoặc không có mặc định. — mặc định timeout của thư viện HTTP thay đổi theo phiên bản (requests không có, Go http.Client không có, undici/fetch của Node có headersTimeout); cần tra lại ở 2026-11 nếu muốn nêu ví dụ."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "loi-tung-phan-va-ngat-mach",
+      "noi_dung": "Bài kia dạy vách ngăn giữ thiệt hại khi lời gọi treo ('Nó treo thì chỉ 20 luồng ấy đứng, 180 luồng còn lại vẫn phục vụ phần khác') và ngắt mạch có trạng thái nửa mở dò hồi phục; bài này nói không có timeout thì ba cơ chế kia không kịp hoạt động và dùng 'không biết dịch vụ đã hồi phục hay chưa' làm nhiễu cho ngắt mạch."
+    }
+  ],
+  "diem_manh": "Chart với ba tham số cho thấy đúng vì sao timeout chặn số luồng bị giữ, và scenario đường lui gian lận gắn với quyết định nghiệp vụ thật.",
+  "giong_van": "Câu ngắn, dễ đọc nhưng dùng chữ in hoa để nhấn thay cho giải thích, thuật ngữ Anh bị bỏ hẳn, có lỗi chính tả 'theo dõibáo'."
+}

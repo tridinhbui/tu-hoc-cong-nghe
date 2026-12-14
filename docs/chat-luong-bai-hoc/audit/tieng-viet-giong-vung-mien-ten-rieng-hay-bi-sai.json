@@ -1,0 +1,119 @@
+{
+  "slug": "tieng-viet-giong-vung-mien-ten-rieng-hay-bi-sai",
+  "id": 2343,
+  "unit": "L116-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].nodes.bad_blind.text",
+      "quote": "Câu 'phát minh mới' bị biến thành tên khách",
+      "loai": "ky-thuat",
+      "vi_sao": "Tìm chuỗi 'minh phát' không khớp với 'phát minh mới' (thứ tự hai tiếng ngược nhau), nên lệnh tìm và thay mô tả ở s2 không thể biến câu này thành tên khách. Ví dụ minh hoạ cho bài học 'xem ngữ cảnh trước khi thay' lại mô tả một lỗi không thể xảy ra.",
+      "nguon": null,
+      "de_xuat": "Đổi sang một trùng chuỗi thật, ví dụ 'anh Minh phát biểu' (chứa đúng chuỗi 'minh phát' nếu tìm không phân biệt hoa thường) bị thay thành 'anh Minh Phát biểu'; sửa cả s2.text cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Sau khi có bảng, cách dùng nào giúp sửa nhanh nhất nhiều bản chép?",
+      "loai": "quiz",
+      "vi_sao": "Tiêu chí của câu hỏi là 'nhanh nhất', trong khi 'Thay tự động mọi từ trong bảng' và 'Đưa cả bảng cho AI' đều nhanh hơn đáp án; đáp án chỉ đúng khi ngầm thêm tiêu chí 'mà không sinh lỗi mới'. Người đọc theo đúng chữ của câu hỏi có lý do chọn nhiễu.",
+      "nguon": null,
+      "de_xuat": "Đổi thân câu thành 'cách dùng nào vừa nhanh vừa không sinh lỗi mới' hoặc 'cách dùng nào an toàn khi sửa hàng loạt'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[2].label",
+      "quote": "Dán bảng vào yêu cầu hoặc dùng để tìm và thay",
+      "loai": "su-pham",
+      "vi_sao": "Sơ đồ đưa ra cách 'dán bảng vào yêu cầu' nhưng thân bài không dạy cách đó (dán vào đâu, yêu cầu gì), còn quiz[3] lại coi 'Đưa cả bảng cho AI' là sai. Bài cũng không nhắc tính năng từ vựng tuỳ chỉnh/gợi ý từ của công cụ chép lời - cách sửa lỗi tận gốc mà câu mở đầu hỏi ('cách xử lý lâu dài').",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] hai câu: dùng bảng ở đâu (ô từ vựng tuỳ chỉnh nếu công cụ có, hoặc dán vào yêu cầu tóm tắt kèm lệnh 'chỉ sửa theo bảng, đánh dấu chỗ sửa để tôi kiểm'), và vì sao vẫn phải tự kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Giọng vùng miền cộng tiếng ồn làm khó thêm, nên bạn cần biết mình phải nghe lại những chỗ nào.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề bài hứa 'Giọng vùng miền' nhưng thân bài chỉ có đúng câu này; không nêu kiểu lỗi cụ thể (lẫn l/n, s/x, tr/ch, hỏi/ngã, v/d/gi theo vùng) hay cách nhận ra chỗ cần nghe lại, trong khi quiz[2] và keyTakeaways[3] hỏi/chốt về giọng vùng miền. Cơ chế 'chọn từ nghe hợp lý nhất' cũng chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3] thành 2-3 đoạn: vì sao từ hiếm bị thay bằng từ quen (mô hình ưu tiên chuỗi từ hay gặp), các cặp âm hay lẫn theo vùng kèm một ví dụ, và dấu hiệu nhận ra chỗ cần nghe lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "ví dụ mã 'PA-204' đọc là 'pê a hai không bốn'",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở đầu nói lỗi là AI ghi mã thành chữ 'pê a hai lẻ bốn'; ghi chú cách đọc lại đưa 'pê a hai không bốn', làm người học hiểu lỗi nằm ở chữ 'lẻ' trong khi lỗi thật là chép chữ thay cho mã. 'hai lẻ bốn' cũng là cách đọc phổ biến của 204.",
+      "nguon": null,
+      "de_xuat": "Ghi chú nêu cả hai cách đọc hay gặp ('hai lẻ bốn', 'hai không bốn') đều phải viết thành PA-204; sửa tương tự ở aiLab responses[0].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Dán vào mọi công cụ AI miễn phí để được gợi ý chính xác hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiều nhiễu gần như vô nghĩa, bị loại ngay: quiz[2] 'Loại người đó khỏi các buổi họp có ghi âm', quiz[3] 'Chỉ sửa ở bản chép đầu tiên, các bản sau giống nhau nên tự đúng theo', quiz[4] hai nhiễu 'mọi công cụ AI miễn phí' và 'Dán công khai lên nhóm chat chung'. Câu bốn phương án thành câu hai phương án (AGENTS.md luật 3-4); độ dài cũng lệch mạnh (quiz[2]: 41 so với 88 ký tự).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Lưu trong tệp chung của phòng nhưng chia quyền xem cho mọi người có đường link' hay 'Đưa vào công cụ AI được duyệt nhưng giữ tên khách thật để AI học đúng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một danh sách ngắn các từ hay sai giúp sửa nhanh và đều tay cho mọi bản chép sau.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'ghi lỗi lặp lại thành bảng để sửa nhanh và đều' xuất hiện ở whyItMatters, lead, feynman.oneLiner, summary.keyIdea, closing[0] và keyTakeaways[1]; các trường sau không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và summary.keyIdea để thêm một góc nhìn (ví dụ bảng là tài sản của phòng, giảm phụ thuộc người nhớ; hoặc giới hạn: bảng không thay được nghe lại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một phòng chăm sóc khách hàng",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn 'Tình huống minh hoạ' lặp ở cả company và đầu description.",
+      "nguon": null,
+      "de_xuat": "Bỏ cụm lặp ở đầu description.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; đã đọc toàn bộ aiLab/scenario/flow, không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI thông thường không tự nhớ bản chép cũ của bạn trừ khi bạn đưa lại. — các công cụ chép lời phổ biến ở 2026-11 có tính năng từ vựng tuỳ chỉnh/ghi nhớ từ riêng không; nếu có, bài nên dạy dùng bảng ở đó"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Có tình huống cụ thể, xuyên suốt (Minh Phát, PA-204) và aiLab cho thấy rõ khác biệt khi thiếu bản đúng hoặc thiếu giới hạn.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc; nhưng chỉ một heading và ý chính lặp ở nhiều trường nên đọc lead + heading + closing nghe như tóm tắt hơn là lập luận."
+}

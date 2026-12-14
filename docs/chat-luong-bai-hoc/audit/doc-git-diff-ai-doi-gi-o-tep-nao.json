@@ -1,0 +1,147 @@
+{
+  "slug": "doc-git-diff-ai-doi-gi-o-tep-nao",
+  "id": 2747,
+  "unit": "L156-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Diff do máy tạo ra từ hai phiên bản thật nên không sót chỗ nào, kể cả chỗ AI quên nhắc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lệnh git diff mặc định chỉ so cây làm việc với vùng staging cho tệp đã được theo dõi: tệp mới AI vừa tạo (untracked) không xuất hiện, thay đổi đã git add cũng không (cần --staged), thay đổi AI đã tự commit cũng không. Đã chạy thử: tạo moi.js mới thì git diff im lặng, chỉ git status thấy '?? moi.js'. Người học tin 'không sót chỗ nào' sẽ bỏ lọt đúng loại thay đổi ngoài phạm vi bài muốn bắt.",
+      "nguon": null,
+      "de_xuat": "Nói rõ giới hạn: xem git status trước (thấy cả tệp mới, tệp xoá), rồi git diff (và git diff --staged); hoặc so với một commit mốc trước khi giao việc.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].steps[0].detail",
+      "quote": "Đọc các dòng '+++ b/...' trước: đó là danh sách tệp có thay đổi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tệp bị xoá hiện là '--- a/gia.js' và '+++ /dev/null' (đã chạy thử), nên danh sách dòng '+++ b/' bỏ sót đúng tệp bị xoá - thay đổi ngoài phạm vi nguy hiểm nhất. Bài tập phanTich cũng dạy cách này (d.slice(6) trên '+++ /dev/null' cho ra 'ev/null').",
+      "nguon": null,
+      "de_xuat": "Dạy đọc dòng 'diff --git a/... b/...' (luôn có cho mọi tệp) hoặc dùng git diff --stat / --name-status để lấy danh sách tệp; nêu một câu về '+++ /dev/null' và 'deleted file mode'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài trước bạn đặt ranh giới và xin AI liệt kê thay đổi.",
+      "loai": "su-pham",
+      "vi_sao": "Bài trước (Chặng 67 bài 7) là ba kiểu lỗi AI hay tạo ra; bài về ranh giới là bài 3 (noi-ro-dieu-khong-duoc-doi-khi-giao-viec-cho-ai). whyItMatters nói đúng 'Ở bài về ranh giới', còn lead, callout sections[7] 'Nối với bài trước' và quiz[3].explanation 'bài trước dặn' gọi sai bài.",
+      "nguon": null,
+      "de_xuat": "Đổi 'Bài trước' thành 'Ở bài 3 của chặng' (hoặc 'bài về ranh giới') ở cả ba chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "Nếu chưa có công cụ xem diff, hãy nhờ AI cho xem hai phiên bản cạnh nhau theo từng tệp.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dựng toàn bộ lập luận trên 'diff do máy tạo, không phải lời AI kể', nhưng không nói người học tự lấy diff bằng cách nào (lệnh git diff, git status, hay tab Source Control của trình soạn mã), rồi lại khuyên nhờ AI cho xem hai phiên bản - tức là quay về lời AI tự kể.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[5] một câu nêu cách tự lấy diff (git status rồi git diff, hoặc mục Source Control trong VS Code); bỏ lời khuyên nhờ AI dựng lại diff.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].caption",
+      "quote": "dòng - bị xoá, dòng + được thêm.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ chính là một dòng bị SỬA (onclick = null thành onclick = guiDon) nhưng bài không nói một dòng sửa hiện thành cặp - rồi +; người học đếm '15 dòng xoá' sẽ không phân biệt được xoá thật với sửa. Bài cũng không nhắc dòng ngữ cảnh (mở đầu bằng dấu cách) và các dòng 'diff --git', 'index' mà diff thật luôn có.",
+      "nguon": null,
+      "de_xuat": "Làm giàu caption: một dòng sửa = một dòng - và một dòng + liền nhau; dòng không dấu là ngữ cảnh; hai dòng diff --git / index là tiêu đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Git diff đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Bảng ký hiệu (+, -, +++ b/, @@) - phần dạy cốt lõi - nằm trong feynman bị gập vào 'Học sâu hơn'; thân bài hiển thị chỉ có một heading và một paragraph ba câu.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối comparison (lặp ý với scenario) thành paragraph giải thích từng ký hiệu trên chính đoạn code sections[2].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Có bao nhiêu từ, bao nhiêu dòng và bao nhiêu ký tự",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi chỉ kiểm việc nhớ lại công thức ba câu hỏi của bài, và ba nhiễu (ai viết/lúc nào, đếm từ, mã đẹp) không phải sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu áp dụng: đưa một diff hai tệp trong rào ``` và hỏi tệp nào ngoài phạm vi / dòng xoá nào đáng dừng lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].code",
+      "quote": "@@ -10,1 +10,2 @@",
+      "loai": "ky-thuat",
+      "vi_sao": "Git bỏ ',1' khi đoạn có đúng một dòng: diff thật in '@@ -10 +10,2 @@' (đã chạy thử với tệp một dòng ra '@@ -1 +1 @@'). Không sai về ý, nhưng người học so với diff thật sẽ thấy khác.",
+      "nguon": null,
+      "de_xuat": "Viết '@@ -10 +10,2 @@' (và '@@ -3 +3,2 @@' trong bài tập), hoặc caption ghi rằng git bỏ ',1'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[2] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Khối diff (language text): đọc kỹ; số dòng trong tiêu đề @@ khớp 1 dòng xoá, 2 dòng thêm. Đối chiếu bằng một repo git tạm: diff thật có thêm diff --git/index và bỏ ',1'."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in 'Thêm 6 dòng, xoá 4 dòng', danh sách tệp rỗng - starter trượt như mô tả trong hint."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: khớp expectedOutput (Thêm 4, xoá 2; gia-tien.js ngoài phạm vi)."
+    },
+    {
+      "where": "en:sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: trượt (Added 6 lines, removed 4 lines)."
+    },
+    {
+      "where": "en:sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: khớp expectedOutput EN."
+    },
+    {
+      "where": "quiz[4].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "Repo git tạm: xoá gia.js cho '+++ /dev/null'; tệp mới moi.js không có trong git diff, chỉ git status thấy - xác nhận hai finding High."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "noi-ro-dieu-khong-duoc-doi-khi-giao-viec-cho-ai",
+      "noi_dung": "Bài về ranh giới là bài 3 của Chặng 67, nhưng lead/callout/quiz[3].explanation của bài này gọi nó là 'bài trước' (bài trước thật là ba-kieu-loi-ai-hay-tao-ra-sai-o-moc-sai-thu-tu-ham-khong-co-that)."
+    }
+  ],
+  "diem_manh": "Bài tập phanTich thất bại trước rồi mới đúng và buộc người học phân biệt dòng tiêu đề +++/--- với dòng thay đổi thật - đúng chỗ người mới hay nhầm.",
+  "giong_van": "Rõ, câu ngắn, giữ nguyên 'git diff' và ký hiệu gốc; nhưng phần dạy hiển thị rất mỏng (một heading, một đoạn ba câu) và khẳng định 'không sót chỗ nào' quá tay."
+}

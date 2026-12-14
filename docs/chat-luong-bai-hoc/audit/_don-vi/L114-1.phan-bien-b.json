@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "sua-anh-chup-dien-thoai-de-dung-duoc",
+    "where": "sections[8].segments[4].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về bản chất nhưng thổi phồng. Tiêu chí ghi trong task là 'thay đổi sản phẩm hoặc không đúng thật', nên theo chữ thì thay nền và xoay ảnh không phải lỗi. Nhưng lời giải của segment bông sen lại mở đầu bằng 'Bạn không yêu cầu thêm vật', tức là dùng 'không được yêu cầu' làm tiêu chí. Đề cũng chỉ giao một việc (làm sáng), còn bài dạy 'Mỗi lượt một việc', nên người học áp dụng đúng tinh thần bài hoàn toàn có lý do để đánh dấu cả thay nền lẫn xoay ảnh. Về chấm điểm: AiLabBlock cho qua khi falseFlags <= 1. Đánh dấu chỉ một trong hai câu vẫn qua, kèm nhãn 'đánh dấu nhầm'. Đánh dấu cả hai thì bị chấm trượt. Như vậy có hại thật, nhưng chỉ một phần, không phải lúc nào cũng 'bị chấm sai'.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx:192-193: falseFlags = flagged segments without error; ok = caught === errorIdx.length && falseFlags <= 1. Task: 'Bạn nhờ AI làm sáng ảnh hộp trà'; segment bông sen error: 'Bạn không yêu cầu thêm vật.'; sections[5]: 'Mỗi lượt một việc, lưu một bản.'"
+  },
+  {
+    "slug": "sua-anh-chup-dien-thoai-de-dung-duoc",
+    "where": "quiz[2].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi 'dấu hiệu' cho thấy AI đã vẽ thêm. Đổi nền trắng là một thao tác thấy ngay, là việc bài liệt kê như một yêu cầu bình thường ('Nền rối: nhờ xoá nền hoặc thay nền trơn'). Nó không phải dấu hiệu phải soi mới thấy, và tô nền trơn khó gọi là 'vẽ thêm' vào sản phẩm. Phương án 'chữ nhỏ trên bao bì trở thành nét lạ' thì khớp trực tiếp với điều bài dạy ở sections[3] và [7]: AI đoán nét chữ mờ, chữ là thứ dễ bị đổi nhất. Theo kiểu câu hỏi chọn đáp án tốt nhất, khoá đúng và không mơ hồ. Đề có thể ghi rõ ngữ cảnh 'đã yêu cầu đổi nền', nhưng đó là việc trau chuốt, không phải lỗi High.",
+    "bang_chung": "sections[5].items[2]: 'Nền rối: nhờ xoá nền hoặc thay nền trơn, giữ nguyên hình sản phẩm.'; sections[3]: 'chữ mờ được đoán là nét gì'"
+  },
+  {
+    "slug": "nhan-ra-anh-do-ai-tao-dau-hieu-co-ban",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Về hình học, khẳng định này sai với nguồn sáng điểm: bóng toả ra từ chân nguồn sáng, nên hai vật ở hai phía của bóng đèn có bóng ngược chiều nhau. Kể cả với mặt trời, bóng song song trong không gian nhưng trên ảnh lại hội tụ về điểm tụ phối cảnh, nên trên ảnh không 'cùng hướng'. Tình huống của chính bài (sections[8], kho, 'một cây cột có bóng hướng ngược lại với các vật khác') lại đúng là trường hợp bình thường dưới đèn trần. Khoá quiz không đổi, vì [2] vẫn là phương án tốt nhất, và bài nhiều lần nhắc rằng một dấu hiệu đơn lẻ chưa đủ để kết luận. Vì vậy hại nằm ở khái niệm (người học dễ nghi oan ảnh thật), không ở chấm điểm. Medium chứ không phải High. Cùng lỗi ở quiz[4].options[2], sections[4].steps[2].detail và sections[6].left.text ('bóng đổ nhiều hướng'). Không tra được nguồn web vì đã hết lượt tìm kiếm, nên bằng chứng là phép tính hình học.",
+    "bang_chung": "Phép tính: đèn điểm tại (0,0,h). Vật tại (1,0) đổ bóng theo hướng (x−0)/|x| = +x; vật tại (−1,0) đổ bóng theo hướng −x. Hai bóng ngược chiều nhau dù chỉ có một nguồn sáng. Với nguồn song song (mặt trời), phép chiếu phối cảnh biến các đường song song thành các đường hội tụ về một điểm tụ."
+  },
+  {
+    "slug": "nhan-ra-anh-do-ai-tao-dau-hieu-co-ban",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lý do bác bỏ đã lỗi thời. Từ 20/11/2025, ứng dụng Gemini cho phép tải ảnh lên và hỏi ảnh có do Google AI tạo hoặc sửa không. Việc này dựa vào thuỷ vân SynthID, không cần công cụ lưu lại ảnh. Nghĩa là 'hỏi chính công cụ tạo ảnh' có làm được, ít nhất với ảnh của Google. Khoá vẫn đúng: với ảnh của khách thì không biết ảnh từ công cụ nào, và không có thuỷ vân cũng không chứng minh được ảnh thật, nên xin ảnh gốc và đối chiếu nguồn vẫn là cách tốt nhất. Lỗi nằm ở câu lý do sai sự thật, không ở khoá, nên Medium chứ không phải High. Việc bài không dạy thuỷ vân hay Content Credentials là đúng: thân bài chỉ nói 'ảnh gốc thường kèm giờ chụp và thông tin thiết bị', không nhắc SynthID hay C2PA.",
+    "bang_chung": "https://blog.google/technology/ai/ai-image-verification-gemini-app/ (20/11/2025): upload image to Gemini, ask \"Was this created with Google AI?\"; checks SynthID watermark."
+  }
+]

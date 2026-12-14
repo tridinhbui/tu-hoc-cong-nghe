@@ -1,0 +1,41 @@
+{
+  "unit": "L077-2",
+  "claims": [
+    {
+      "slug": "tu-bang-toi-bieu-do-ke-chuyen",
+      "where": "sections[7].text (cũng xuất hiện ở quiz[4].question, quiz[4].explanation, keyTakeaways[4])",
+      "quote": "Looker Studio hợp cho báo cáo định kỳ: nối vào sheet một lần, mọi người mở link là thấy số mới.",
+      "claim": "Tên sản phẩm là Looker Studio",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://docs.cloud.google.com/looker/docs/studio/release-notes",
+          "trich": "We've rebranded Looker Studio as Data Studio. (mục ngày 16/4/2026)"
+        },
+        {
+          "url": "https://docs.cloud.google.com/looker/docs/studio/manage-data-freshness",
+          "trich": "Data Studio fetches data from the underlying dataset."
+        }
+      ],
+      "de_xuat": "Đổi thành \"Data Studio (tên cũ: Looker Studio)\" ở lần nhắc đầu trong sections[7], và dùng \"Data Studio\" ở quiz[4] và keyTakeaways[4]; nhớ cập nhật bản dịch en nếu có.",
+      "ghi_chu": "Google đổi tên Looker Studio thành Data Studio từ 16/4/2026 theo release notes chính thức; tài liệu hiện hành chỉ còn gọi Data Studio. Sản phẩm và chức năng vẫn vậy, nên người học tìm theo tên cũ vẫn tới được, nhưng tên trong bài đã lỗi thời."
+    },
+    {
+      "slug": "tu-bang-toi-bieu-do-ke-chuyen",
+      "where": "quiz[4].explanation (và sections[7].text)",
+      "quote": "Looker Studio nối thẳng vào Google Sheets và các nguồn khác, nên mỗi lần dữ liệu cập nhật thì mọi người mở đường link đều thấy số mới",
+      "claim": "Báo cáo nối Google Sheets tự làm mới dữ liệu, người mở link thấy số mới",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://docs.cloud.google.com/looker/docs/studio/manage-data-freshness",
+          "trich": "Google Sheets: Every 15 minutes (mặc định); có thể đổi sang 1, 4, 12 giờ"
+        }
+      ],
+      "de_xuat": "Không bắt buộc sửa; có thể thêm \"(mặc định làm mới khoảng 15 phút một lần)\" để người học không chờ số hiện tức thì.",
+      "ghi_chu": "Hành vi vẫn đúng ở 2026-11: nguồn Google Sheets có tùy chọn độ mới dữ liệu, mặc định 15 phút, chỉnh được. Không phải tức thì, nhưng với báo cáo tuần/tháng thì câu trong bài đúng ý. Lưu ý: hết lượt WebSearch của phiên nên nguồn lấy bằng cách mở trực tiếp trang tài liệu chính thức."
+    }
+  ]
+}

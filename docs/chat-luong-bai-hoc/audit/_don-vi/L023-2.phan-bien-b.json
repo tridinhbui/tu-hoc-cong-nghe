@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "goi-api-dau-tien-tu-dong-lenh-toi-ma",
+    "where": "quiz[0].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đây là câu chọn một phương án đúng nhất, và đáp án được khoá (biến môi trường hoặc kho bí mật) vẫn hơn hẳn. Phương án 1 chỉ nói 'tệp cấu hình riêng nằm cùng thư mục với mã nguồn' mà không nhắc tới .gitignore. Đó đúng là cái bẫy explanation và sections[5] mô tả: tệp dễ bị đẩy lên kho cùng mã. Ngay cả .env + .gitignore cũng chỉ là cách nạp giá trị vào biến môi trường, tức thuộc về phương án 0. Bài 292 không dạy 'tệp cấu hình trong thư mục là cách đúng'. Nó dạy tách bí mật ra khỏi mã, và sim env-secret chỉ dùng .env + .gitignore như một bài thực hành. Có một chỗ hơi căng thật: sections[5].right nói gọn 'tệp cấu hình cùng thư mục' là sai, trong khi sim của bài 292 đặt .env trong du-an. Nên ghi chú một câu, chẳng hạn 'trừ khi .gitignore bỏ qua và chỉ dùng ở máy bạn'. Nhưng đáp án không sai và người hiểu bài vẫn chọn được phương án 0, nên đây không phải lỗi High.",
+    "bang_chung": "lessons-data/goi-api-dau-tien-tu-dong-lenh-toi-ma.json: quiz[0].correct=0, explanation 'Tệp cấu hình cùng thư mục là cái bẫy phổ biến vì rất dễ bị đưa lên kho'. lessons-data/cau-hinh-va-quan-ly-bi-mat.json: sections[12] sim 'tạo tệp .env ... cho .gitignore bỏ qua nó'. Không câu nào trong bài 292 nói tệp cấu hình cùng thư mục là nơi đúng để lưu khoá."
+  },
+  {
+    "slug": "tham-so-bo-loc-va-phan-trang-api",
+    "where": "quiz[0].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án được khoá (phương án 1) là gần như nguyên văn sections[2].left, và explanation nói rõ băng thông là 'vế quyết định'. Phương án 2 (tốn CPU) không phải điều bài dạy: sections[2].right liệt kê băng thông, bộ nhớ và chuyện chậm dần theo dữ liệu bên kia, không có CPU. Lọc mười nghìn bản ghi trong bộ nhớ tốn CPU không đáng kể so với chi phí chuyển chúng qua mạng, và máy chủ cũng tốn CPU khi lọc. Vì vậy CPU không phải lý do khiến lọc ở máy chủ 'tốt hơn'. Câu 'tốt hơn ... vì' hỏi lý do, và lý do bài dạy là phương án 1. Phương án 3 khẳng định 'nhiều API tính phí theo số bản ghi trả về'. Phần lớn API tính theo số lượt gọi, nên đây là nhận định khái quát hoá quá đà, đúng kiểu một nhiễu hợp lý chứ không phải đáp án đúng ngang hàng.",
+    "bang_chung": "lessons-data/tham-so-bo-loc-va-phan-trang-api.json sections[2].right: 'Tốn băng thông, tốn bộ nhớ, và chậm dần theo dữ liệu của BÊN KIA'. Không có chữ CPU hay bộ vi xử lý. explanation: 'Vế băng thông là vế quyết định'."
+  },
+  {
+    "slug": "goi-api-dau-tien-tu-dong-lenh-toi-ma",
+    "where": "sections[11].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Vế 'thiếu signal là chờ vô hạn' sai trên Node. fetch của Node chạy trên undici, mà undici mặc định headersTimeout và bodyTimeout là 300e3 ms (5 phút). Trình duyệt cũng có giới hạn chờ mạng riêng, tuy không được chuẩn hoá. Vế 'fetch không có tuỳ chọn timeout nào khác' đúng với fetch chuẩn WHATWG: RequestInit không có trường timeout, signal là cơ chế chuẩn. Trên Node vẫn chỉnh được qua dispatcher không chuẩn. Kết luận thực hành của bài vẫn đúng: phải tự đặt AbortSignal.timeout, vì 5 phút là quá lâu cho một lượt gọi API. Chỉ có cách diễn đạt 'vô hạn' là phóng đại. Lỗi có thật nhưng nhỏ, không làm sai bài tập hay chấm điểm, nên Low chứ không phải High. Nên sửa thành 'thiếu signal thì có thể treo rất lâu (Node mặc định tới 5 phút)'. Bài cũng tự nói đúng hơn ở sections[8]: 'chờ gần như vô hạn'.",
+    "bang_chung": "https://github.com/nodejs/undici/blob/main/docs/docs/api/Client.md - headersTimeout: 'Default: 300e3'; bodyTimeout: 'Default: 300e3' (300000 ms = 5 phút)."
+  }
+]

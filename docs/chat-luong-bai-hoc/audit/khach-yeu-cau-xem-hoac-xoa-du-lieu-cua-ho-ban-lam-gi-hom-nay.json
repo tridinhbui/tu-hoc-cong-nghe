@@ -1,0 +1,102 @@
+{
+  "slug": "khach-yeu-cau-xem-hoac-xoa-du-lieu-cua-ho-ban-lam-gi-hom-nay",
+  "id": 2717,
+  "unit": "L153-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Nhận: ghi ngày giờ, kênh (fanpage, email, điện thoại) và nguyên văn yêu cầu.",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu sai lầm thường gặp lớn nhất của yêu cầu truy cập dữ liệu: không xác minh người nhắn có đúng là chủ dữ liệu. Yêu cầu qua fanpage dễ bị mạo danh; trả lời 'cho xem dữ liệu' cho người chưa xác minh là làm lộ dữ liệu của chính khách. Bài không nhắc việc này ở đâu, kể cả trong flow bước 'Trả lời chính thức'.",
+      "nguon": null,
+      "de_xuat": "Thêm một ý trong list hoặc callout: không gửi bất kỳ dữ liệu nào qua kênh nhận tin; người phụ trách xác minh danh tính trước khi cung cấp hay xoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Khi có thời hạn trả lời, mốc nhận là điểm bắt đầu tính",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài trình bày thời hạn như điều có thể có hoặc không. Ở Việt Nam có khung pháp lý về dữ liệu cá nhân (Nghị định 13/2023, và Luật Bảo vệ dữ liệu cá nhân 2025) đặt thời hạn xử lý yêu cầu của chủ thể; độ lớn của thời hạn (tính bằng ngày, không phải tuần) chính là lý do phải ghi giờ và chuyển ngay. Bài cố ý không trích luật — hợp lý — nhưng không cho người học biết đồng hồ có thật và ngắn.",
+      "nguon": null,
+      "de_xuat": "Thay 'Khi có thời hạn' bằng 'Luật đặt thời hạn trả lời ngắn, tính từ lúc nhận — con số cụ thể pháp chế xác nhận'; tra văn bản hiện hành trước khi viết.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Trả lời tạm + chuyển đúng người + ghi thời điểm = yêu cầu không bị rơi.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng chuỗi nhận–trả lời tạm–chuyển–ghi xuất hiện ở diagram, feynman.rows, list sections[4], flow sections[5], keyTakeaways[0], summary.keyIdea, summary.formula và closing[0]; summary.keyIdea và closing[0] gần như cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Giữ chuỗi ở flow; cho closing và keyIdea một góc nhìn khác (vd. vì sao lời hứa sai còn tệ hơn trả lời chậm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Xác nhận: một câu trả lời tạm, không hứa kết quả hay thời hạn.",
+      "loai": "su-pham",
+      "vi_sao": "List bốn bước đứng ngay trước flow năm bước nói lại đúng các bước đó; bài chỉ có một heading, nên phần sau paragraph là hai khối liệt kê cùng nội dung chứ không phải bước tiếp của lập luận. Trực giác lễ tân nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc chuyển nó thành câu mẫu trả lời tạm; thêm heading mệnh đề trước flow ('Câu trả lời chính thức cần người thấy hết các nơi lưu').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Gửi yêu cầu cho người phụ trách kèm thời điểm nhận và ghi vào sổ theo dõi",
+      "loai": "quiz",
+      "vi_sao": "Mẹo độ dài: đáp án đúng 73 ký tự cạnh nhiễu 47–55; openingOptions[0] 77 cạnh 59–67; quiz[2].options[3] 60 cạnh ba nhiễu 50–51. Ở ba câu, phương án dài nhất là đúng.",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu bằng sai lầm thật (vd. 'Tự xoá số trong bảng bán hàng và hộp thư mình truy cập được rồi báo người phụ trách').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Cảm nhận của bạn về thái độ của khách khi nhắn tin",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; bị loại ngay nên câu hỏi còn ba phương án (luật 3–4).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Ảnh chụp tin nhắn và số điện thoại khách để người phụ trách gọi lại' (tạo thêm bản dữ liệu).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.good.text",
+      "quote": "Ba ngày sau chị Hà nhận câu trả lời chính thức",
+      "loai": "bien-tap",
+      "vi_sao": "Cạnh aiLab dạy rằng '3 ngày làm việc' là con số AI bịa, kết thúc 'tốt' của scenario lại lấy đúng ba ngày làm mốc mà không nói là minh hoạ; người học dễ coi ba ngày là chuẩn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Trong thời hạn pháp chế đã xác nhận, chị Hà nhận...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Khi có thời hạn trả lời, mốc nhận là điểm bắt đầu tính — tra: thời hạn luật định hiện hành (2026-11) cho yêu cầu truy cập/xoá dữ liệu cá nhân theo Luật Bảo vệ dữ liệu cá nhân 2025 và văn bản hướng dẫn (Nghị định 13/2023 từng đặt 72 giờ cho một số quyền), để bài nêu được độ lớn của thời hạn."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Paragraph giải thích đúng vì sao người trực không được hứa xoá (dữ liệu nằm ở nhiều nơi, có hồ sơ phải giữ) và scenario cho thấy hậu quả cụ thể của lời hứa sai.",
+  "giong_van": "Giọng gần gũi, câu ngắn, ví dụ fanpage sát việc thật; nhưng chuỗi bốn bước lặp tới tám lần qua các trường làm bài nặng tính nhắc lại."
+}

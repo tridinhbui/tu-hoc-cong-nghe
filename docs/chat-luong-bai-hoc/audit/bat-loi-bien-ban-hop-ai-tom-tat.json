@@ -1,0 +1,124 @@
+{
+  "slug": "bat-loi-bien-ban-hop-ai-tom-tat",
+  "id": 2047,
+  "unit": "L086-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].segments[0].text",
+      "quote": "Cuộc họp bàn ba việc: báo giá, demo, hợp đồng, và họp lại vào thứ Hai.",
+      "loai": "dap-an",
+      "vi_sao": "Ghi chú gốc của bài tập có bốn mục nội dung (báo giá, demo, ngân sách, hợp đồng) cộng họp lại thứ Hai. Dòng này nói 'ba việc' và bỏ mất ngân sách, nhưng không được đánh dấu là lỗi - người học nào bắt được chỗ sai này lại bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Hoặc sửa dòng thành 'Cuộc họp bàn bốn việc: báo giá, demo, ngân sách, hợp đồng...', hoặc gắn error: 'AI bỏ mất mục ngân sách và đếm sai số việc'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Vì thế lỗi hay gặp là gắn người và hạn cho việc chưa ai nhận.",
+      "loai": "nguon",
+      "vi_sao": "Câu hỏi khẳng định đây là lỗi AI 'hay mắc nhất' khi tóm tắt họp mà không dẫn nguồn; bỏ sót nội dung là loại lỗi tóm tắt cũng rất phổ biến. Xếp hạng 'nhất' là khẳng định thực nghiệm chưa kiểm.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Loại lỗi nào nguy hiểm vì khó thấy...' hoặc dẫn nguồn đo lỗi tóm tắt họp.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Chỉ gửi khi mọi tên, số, hạn đều có nguồn.",
+      "loai": "su-pham",
+      "vi_sao": "Quy trình chỉ đối chiếu một chiều (từ biên bản về ghi chú). Chiều ngược - mục có trong ghi chú mà biên bản bỏ mất - không được dạy, nên người học làm đúng bốn bước vẫn gửi đi biên bản thiếu việc (chính dòng segments[0] là ví dụ).",
+      "nguon": null,
+      "de_xuat": "Thêm một bước hoặc một câu: đi ngược từ ghi chú, mỗi dòng ghi chú phải xuất hiện trong biên bản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Xoá con số và chuyển thành việc: Nam xem ngân sách, hạn chưa rõ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng biến 'Nam xem?' (có dấu hỏi) thành việc đã giao cho Nam, trái với chính keyTakeaways[3] 'Dấu hỏi trong ghi chú là chưa chốt, không phải việc đã giao'. Vẫn là phương án tốt nhất trong bốn, nhưng dạy ngược luật của bài.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành 'Xoá con số, ghi: ngân sách - Nam xem? (chưa chốt), hạn chưa rõ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Dịch nhầm sang tiếng Anh dù ghi chú viết tiếng Việt",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu ('sai chính tả ở gần như mọi câu', 'dịch nhầm sang tiếng Anh') không phải sai lầm người học thật sự tin, bị loại ngay; lời giải tự thừa nhận chúng hiếm và dễ thấy.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Bỏ sót một mục có trong ghi chú' hoặc 'Đổi giọng văn quá trang trọng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: lỗi nằm trong chỗ nghe hợp lý",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; flow, comparison, aiLab, callout, scenario xếp liền không có mạch heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước comparison ('Bốn chỗ AI hay điền') và trước callout ('Đọc ngược để thoát mạch chuyện').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "AI không cố ý nói dối; nó làm cho bản tóm tắt trọn vẹn.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu; không giải thích vì sao văn trôi làm người đọc bỏ sót, cũng không giải thích vì sao AI điền.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn về cơ chế sinh văn bản hợp lý và về việc người đọc tin văn trôi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "chị Lan gửi báo giá thứ Sáu",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ thực tế gắn chị Lan với báo giá, còn comparison và aiLab gắn chị Lan với hợp đồng và 'A' với báo giá; cùng tên nhân vật đổi vai giữa các khối gây rối.",
+      "nguon": null,
+      "de_xuat": "Dùng tên khác trong realWorldExample hoặc thống nhất vai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Dòng thứ hai bịa người và hạn",
+      "loai": "bien-tap",
+      "vi_sao": "practicePrompt gọi phương án theo vị trí; hiện vẫn khớp vì practicePrompt không bị đảo.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung ('dòng ghi A, thứ Sáu').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Vì thế lỗi hay gặp là gắn người và hạn cho việc chưa ai nhận. — quiz[2] khẳng định đây là lỗi AI 'hay mắc nhất' khi tóm tắt họp: có nghiên cứu/đo đạc nào xếp hạng loại lỗi này so với bỏ sót nội dung không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so 'chấm bài cạnh đề gốc' và quy trình gạch chân tên, số, hạn rồi tìm nguồn là một thao tác cụ thể người học làm được ngay, có aiLab spotError để luyện.",
+  "giong_van": "Câu gọn, tự nhiên, ví dụ có thật trong công sở; mạch bị phẳng vì chỉ một heading, và nhân vật đổi vai giữa các khối."
+}

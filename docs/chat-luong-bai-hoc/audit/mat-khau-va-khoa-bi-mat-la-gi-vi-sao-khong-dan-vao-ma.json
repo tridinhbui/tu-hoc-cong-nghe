@@ -1,0 +1,112 @@
+{
+  "slug": "mat-khau-va-khoa-bi-mat-la-gi-vi-sao-khong-dan-vao-ma",
+  "id": 2589,
+  "unit": "L140-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].explanation",
+      "quote": "Mã khởi đầu chỉ so tên nên báo cả dòng đọc từ môi trường và dòng chú thích.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài tập chấm dòng 7 ('# API_KEY = \"sk-live-FAKE-1111-DEMO\"') là báo thừa và đáp án mẫu bỏ qua nó, trong khi chính lời giải vừa nói 'khoá trong đó vẫn nằm trong lịch sử'. Một khoá thật bị comment lại vẫn là khoá lộ; công cụ quét bí mật thật (gitleaks, secret scanning) báo nó. Người học rút ra quy tắc sai: dòng chú thích thì an toàn, bỏ qua được. Mâu thuẫn với bi-mat-va-khoa-truy-cap dạy quét toàn bộ lịch sử.",
+      "nguon": null,
+      "de_xuat": "Đổi luật bài tập: dòng chú thích có chuỗi khoá vẫn bị báo (bỏ '#' rồi xét như dòng thường), cập nhật expectedOutput thành 4 dòng; hoặc thay dòng 7 bằng một chú thích không chứa giá trị (vd. '# API_KEY doc tu moi truong') để việc bỏ qua chú thích là đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "Dòng đọc từ môi trường như os.environ[...] hay os.getenv(...) không bị báo.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nói 'nơi kín', 'chỗ cất giữ', 'phần bên trong'; không chỗ nào dạy biến môi trường, tệp cấu hình hay kho mã/lịch sử commit. Bài tập và lời giải ('đã nộp lên kho chung', 'vẫn nằm trong lịch sử') dựa trên ba khái niệm đó, trong một bài mức 'Dễ' cho người không làm kỹ thuật.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3] hoặc flow sections[4].steps[1].detail nói 'nơi kín' thường là biến môi trường hay kho bí mật của nơi đặt trang, mã đọc khoá bằng tên chứ không chứa giá trị (sửa trong khối có sẵn, không thêm khối trước thực hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: trang công khai nghĩa là cho mọi người xem",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có hai heading; dưới heading đầu là tám khối liền (paragraph, flow, aiLab, comparison, callout, scenario, list) gồm cả phân loại khoá, chia sẻ khoá và xử lý khi lộ. Đọc riêng heading không ra dàn ý lập luận, và heading thứ hai nhảy thẳng sang quét tệp cấu hình bằng Python.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước comparison (vd. 'Không phải khoá nào cũng bí mật, nhưng chưa chắc thì coi là bí mật') và trước scenario (vd. 'Khoá đã lộ thì xoá dòng chưa đóng được cửa').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Nhận ra khoá: chuỗi dài lạ, thường gắn với tên dịch vụ hoặc chữ 'key', 'secret', 'token'.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước lặp lại flow sections[4], keyTakeaways và summary; chuỗi 'thu hồi, tạo khoá mới' xuất hiện ở diagram, explanation, flow, aiLab, list, quiz[2], practicePrompt, keyTakeaways, scenario, exercise. Đứng liền sau scenario và comparison→callout, nó là khối liệt kê thứ ba không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph thêm góc nhìn mới (vd. vì sao thu hồi phải đi trước gỡ khỏi trang), hoặc gộp ý 'nhận ra khoá' vào comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Khoá bí mật là mật khẩu của dịch vụ, chỉ được để ở nơi kín của sản phẩm.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng keyTakeaways[0] 'Khoá bí mật là mật khẩu của dịch vụ: ai có nó dùng được như bạn.' và closing.lines[0]; ẩn dụ 'chìa khoá dán lên cửa' lặp ở subtitle, feynman.intro, feynman.oneLiner, summary.formula.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea hoặc closing để thêm góc nhìn, vd. 'Thứ gửi về trình duyệt thì không giấu được; chỉ có thể không gửi nó đi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Không có cơ chế tự hết hạn nhanh như vậy",
+      "loai": "thoi-diem",
+      "vi_sao": "Nói tuyệt đối quá: một số nhà cung cấp (qua chương trình secret scanning của GitHub) tự vô hiệu hoá khoá khi phát hiện nó công khai. Phương án nhiễu vẫn sai vì không thể trông vào điều đó với một trang web, nhưng câu lời giải cần điều kiện.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Không thể trông vào việc dịch vụ tự phát hiện và vô hiệu khoá trong trang của bạn'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Ghi khoá lên bảng trắng trong phòng họp của nhóm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần vô nghĩa, bị loại ngay; tương tự quiz[2].options[2] 'Đổi tên trang để người lạ không tìm thấy nữa' và practicePrompt.options[2] 'Nhắn khách hàng xin lỗi về việc trang bị chậm đi vài phút'. Bài có mã (exercise Python) nhưng không câu quiz nào đọc mã hay dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Gửi khoá qua tin nhắn riêng rồi thu hồi sau khi đồng nghiệp đã chép' hoặc 'Dùng chung một khoá cho cả nhóm cho đỡ phải cấp nhiều'; thêm một câu hỏi có mã: dòng cấu hình nào lộ khoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Chặng 59, Bài 10: Khoá bí mật là gì và vì sao không được dán vào chỗ công khai",
+      "loai": "bien-tap",
+      "vi_sao": "Slug nói 'mat-khau-va-khoa-bi-mat' nhưng bài không dạy gì riêng về mật khẩu (chỉ dùng như ẩn dụ); tên bài và nội dung khớp nhau, slug thì không. Không đổi slug được vì là khoá dữ liệu, chỉ ghi nhận.",
+      "nguon": null,
+      "de_xuat": "Giữ slug; không cần sửa.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[11] exercise.starter", "ket_qua": "khop", "ghi_chu": "Chạy python3: in 7 dòng (3,4,5,6,7,9,10), tong: 7 dong, khác expectedOutput nên trượt đúng như thiết kế."},
+    {"where": "sections[11] exercise.solution", "ket_qua": "khop", "ghi_chu": "Chạy python3: in đúng 'dong 3: API_KEY / dong 6: SECRET_KEY / dong 10: MAIL_PASSWORD / tong: 3 dong', khớp expectedOutput từng ký tự."}
+  ],
+  "cau_can_tra_nguon": [
+    "quiz[1].explanation: \"Không có cơ chế tự hết hạn nhanh như vậy\" — những nhà cung cấp nào (OpenAI, Stripe, AWS…) hiện tự vô hiệu hoá khoá khi phát hiện công khai, và có áp dụng cho trang web hay chỉ cho kho GitHub công khai?",
+    "sections[4].steps[0].detail: \"Khoá xuất hiện, thường chỉ hiện đầy đủ một lần.\" — còn đúng với các dịch vụ phổ biến ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "bi-mat-va-khoa-truy-cap", "noi_dung": "Bài kia dạy quét bí mật (gitleaks, secret scanning) trên toàn bộ lịch sử vì khoá đã xoá vẫn còn đó; bài tập ở đây coi khoá trong dòng chú thích là báo thừa và không báo nó."}
+  ],
+  "diem_manh": "Ẩn dụ chìa khoá nhà đi thẳng vào cơ chế (trang công khai gửi mọi thứ về máy người xem), và scenario ba bước dạy đúng thứ tự thu hồi trước, gỡ sau, rồi kiểm lịch sử sử dụng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, hợp người không làm kỹ thuật; nhưng chỉ hai heading nên đọc như một chuỗi khối hơn là một mạch lập luận, và ý 'thu hồi, tạo khoá mới' lặp gần mười lần."
+}

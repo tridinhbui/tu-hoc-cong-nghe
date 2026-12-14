@@ -1,0 +1,128 @@
+{
+  "slug": "luc-nao-bot-phai-chuyen-cho-nguoi-that",
+  "id": 2611,
+  "unit": "L143-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].steps[0].detail",
+      "quote": "Bot quét câu khách vừa gửi, tìm cụm từ trong danh sách dấu hiệu bạn đã viết.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài mô tả bot như máy so từ khoá ('Bot so được từng cụm' ở sections[6].right.text). Danh sách từ khoá bỏ sót cách nói khác ('trả lại tiền cho tôi', 'ăn xong bị tào tháo') và bắt nhầm câu vô hại ('bánh để qua đêm có hỏng không?'). Bot ngôn ngữ thực ra hiểu theo nghĩa, nên danh sách cụ thể là ví dụ để neo phán đoán chứ không phải bảng so chữ; bài không nói giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: dấu hiệu cụ thể giúp bot ổn định, nhưng hãy viết kèm ví dụ cách nói khác và thử bằng câu diễn đạt khác, cả câu có từ khoá mà không cần chuyển.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Cách đúng là nhận lỗi ngắn, báo chủ shop sẽ liên hệ ngay và chuyển toàn bộ cuộc trò chuyện.",
+      "loai": "su-pham",
+      "vi_sao": "Với khiếu nại liên quan sức khoẻ trẻ em, để bot 'nhận lỗi' trước khi chủ shop xác minh mâu thuẫn với chính nguyên tắc của bài là bot không hứa, không tự quyết thay chủ shop; nhận lỗi bằng văn bản có thể ràng buộc shop.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'xin lỗi vì sự việc khách gặp phải, không nhận hay chối lỗi', rồi báo chủ shop liên hệ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Khi chuyển, bot chỉ nói ai sẽ tiếp và khi nào, không hứa giải pháp.",
+      "loai": "su-pham",
+      "vi_sao": "Nhóm 'An toàn' (con đau bụng, dị ứng mặt sưng) được dạy chỉ như một lý do chuyển người. Bài không nói rằng ở tình huống sức khoẻ, câu chuyển giao nên kèm lời khuyên đi khám/gọi cấp cứu nếu nặng; quy tắc 'chỉ nói ai và khi nào' áp nguyên vào tình huống này có thể để khách chờ shop trong khi cần chăm sóc y tế.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout hoặc list: với dấu hiệu sức khoẻ, câu chuyển kèm một dòng khuyên khách đi khám nếu triệu chứng nặng, không chẩn đoán gì thêm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì bot chỉ được phép nói những câu có độ dài dưới hai dòng chat",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô căn cứ, không phải sai lầm người học mắc; tương tự quiz[2].options[0] 'Khách gõ nhầm bàn phím nên bot hỏi lại từng chữ' và quiz[1].options[3]. Người học loại ngay, câu thành hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu lầm thật, ví dụ 'Vì chính sách đổi trả đã có sẵn nên bot cứ áp đúng chính sách là được' (sai vì cần xác minh lỗi và hàng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "Tiền: hoàn tiền, đền bù, giảm giá ngoài bảng, đơn lớn bất thường.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ bốn 'tiền, cảm xúc, an toàn, ngoài tài liệu' lặp gần nguyên ở whyItMatters, diagram[1], list, keyTakeaways[0], summary.formula và closing[0]; thân bài chủ yếu là liệt kê, ít đoạn giải thích vì sao từng nhóm cần người (ngoài một câu về quyền hoàn tiền).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list giải thích cơ chế chung (bot không có quyền quyết, không xác minh được, câu mẫu làm khách giận hơn); cho closing một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Khi khách nhắc hoàn tiền, đổi trả sau 7 ngày, sức khoẻ hoặc dọa kiện thì dừng và chuyển",
+      "loai": "quiz",
+      "vi_sao": "Mốc 'đổi trả sau 7 ngày' không được dạy ở đâu trong bài; viết 'dọa' trong khi phần còn lại của bài viết 'doạ'. Đáp án đúng đồng thời là phương án dài duy nhất (87 so với 72–74).",
+      "nguon": null,
+      "de_xuat": "Bỏ mốc 7 ngày hoặc dạy nó trong list; thống nhất 'doạ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "còn lời đáp về pháp lý thì hỏi bộ phận pháp chế hoặc chuyên gia",
+      "loai": "bien-tap",
+      "vi_sao": "Người học là chủ shop nhỏ; 'bộ phận pháp chế' không tồn tại ở bối cảnh đó.",
+      "nguon": null,
+      "de_xuat": "Viết 'chủ shop tự trả lời, nếu cần thì hỏi luật sư hoặc hội bảo vệ người tiêu dùng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một bot trả lời mệt mỏi là vô hại",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm 'trả lời mệt mỏi' không rõ nghĩa (nhàm chán? dài dòng?) trong câu mở trên cùng của bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại, ví dụ 'Một bot trả lời hơi máy móc thì chỉ gây khó chịu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Lần sau, khách khác nhắn một câu tương tự.",
+      "loai": "su-pham",
+      "vi_sao": "Scenario nhảy sang khách khác, bỏ lửng khách đang giận ở s1 - chính người cần được gọi lại nhất.",
+      "nguon": null,
+      "de_xuat": "Cho s2 bắt đầu bằng việc bạn tự nhắn/gọi khách hiện tại, rồi mới tới lần sau.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã. Đồ thị s1→s_bot/s2, s2→good/bad_keep: không có ngõ cụt hay vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ cụ thể (bánh hỏng khiến trẻ đau bụng, mỹ phẩm gây dị ứng) và so sánh dấu hiệu mơ hồ với dấu hiệu viết bằng chữ cụ thể rất dễ áp dụng.",
+  "giong_van": "Câu ngắn, tự nhiên; phần lớn thân bài là liệt kê và bộ bốn nhóm bị nhắc lại ở hầu hết các trường, ít câu giải thích vì sao."
+}

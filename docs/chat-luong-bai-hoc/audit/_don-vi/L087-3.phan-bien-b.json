@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "hop-voi-ben-ngoai-khong-cung-mot-ngon-ngu",
+    "where": "quiz[1].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Trên trang hiện tại 'câu cuối' trỏ đúng phương án 'Sao anh không nói đơn giản hơn...'. Ở nguồn s32-d.ts phương án này cũng đứng cuối (index 3). balanceLessonQuizzes là phép hoán đổi một lần, tất định, gieo theo id bài và chỉ số câu (0<->1 ở đây), nên index 3 không đổi. Hai phương án nhiễu kia lời giải gọi theo nội dung. Gọi theo vị trí là thói quen dễ vỡ nhưng hiện không gây lỗi gì cho người học; không phải mức High.",
+    "bang_chung": "lessons-data options[3] = 'Sao anh không nói đơn giản hơn cho mọi người dễ hiểu?'; s32-d.ts dòng 347 cũng là phần tử thứ 4; lib/lesson-quiz-balance.js: 'a single swap per question, seeded by lesson id and question index, so it is deterministic'"
+  },
+  {
+    "slug": "bao-cao-tuan-cho-sep-viet-dieu-can-quyet",
+    "where": "sections[6].segments[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Ghi chú trong task chỉ có 'bị chặn 3', không nêu nguyên nhân, nên 'đều do chờ phản hồi từ bên ngoài' là câu không có căn cứ. Task yêu cầu bấm câu 'mà ghi chú không hỗ trợ', nhưng câu này không có trường error. segments[5] 'Tuần tới nhóm tập trung vào hạng mục B và C' cũng không có căn cứ và cũng không có error. Ở SpotErrorLab, segment không có error mà được bấm sẽ hiện nhãn spotFalse 'Đoạn này đúng', và bài chỉ đạt khi falseFlags <= 1. Người học bấm đủ 2 lỗi đã khoá cộng thêm cả hai câu này (đúng như keyTakeaways yêu cầu 'Câu AI thêm mà bạn không có bằng chứng phải xoá') sẽ có falseFlags = 2 và bị chấm 'Chưa đạt'. Tôi hạ một bậc xuống High vì đây là khối thực hành hình thành chứ không phải quiz có điểm, và ai bấm chỉ một trong hai câu vẫn đạt.",
+    "bang_chung": "AiLabBlock.tsx:193 `const ok = caught === errorIdx.length && falseFlags <= 1;`; lesson-block-practice.ts:29 spotFalse: 'Đoạn này đúng'; task: 'xong 9 việc, đang làm 6, bị chặn 3; ... khách chưa trả lời về gia hạn'"
+  },
+  {
+    "slug": "bao-cao-tuan-cho-sep-viet-dieu-can-quyet",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Ở nguồn s32-d.ts phương án đúng đứng ở index 0. Trong lessons-data correct = 2 sau khi hoán đổi 0<->2, nên options[0] trên trang là 'Nhóm đang thiếu người; mong anh quan tâm...', tức một phương án sai. Lời giải mở đầu bằng 'Câu đầu có bốn thứ sếp cần', vậy nó khen đúng phương án mà chính câu thứ ba của nó gọi là 'lời than'. Các phương án khác đều được gọi theo nội dung trích dẫn, riêng 'câu đầu' và 'câu cuối' gọi theo vị trí. 'Câu cuối' hiện vẫn trùng ('Tuần này nhóm khá bận...'). Ngoài ra lời giải nói 'bốn thứ' nhưng chỉ kể ba: xin gì, hạn nào, không làm thì sao.",
+    "bang_chung": "lessons-data quiz[1].options[0] = 'Nhóm đang thiếu người; mong anh quan tâm và hỗ trợ giúp nhóm', correct = 2; s32-d.ts dòng 588 phương án đúng đứng đầu; đếm 'xin gì, hạn nào, không làm thì sao' = 3 mục"
+  },
+  {
+    "slug": "bao-tin-xau-som-va-co-phuong-an",
+    "where": "quiz[5].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi đã đọc toàn bộ sections, keyTakeaways, summary, explanation, practicePrompt, realWorldExample và application. Không chỗ nào nói về một cá nhân cụ thể, về nêu tên hay về chuyện để việc đánh giá con người cho quản lý. Thân bài chỉ dạy chung chung: 'chỉ những điều có bằng chứng' và 'nêu tác động'. Từ đó loại được 'bỏ qua' và 'đổ cho quy trình' (vì cả hai bóp méo sự thật), nhưng không loại được 'nêu tên và mô tả lỗi thật cụ thể'. Phương án này còn khớp với tinh thần 'nói thật, có bằng chứng' của bài. Điều phân biệt nó với đáp án là chuẩn mực 'không đánh giá người', và người học chỉ gặp chuẩn mực này ở lời giải. Lỗi có thật, nhưng đây là câu vận dụng gần với nội dung đã dạy, nên tôi để Medium thay vì High.",
+    "bang_chung": "grep các khối sections/keyTakeaways/summary: không có cụm 'người cụ thể', 'nêu tên', 'đánh giá'; flow chỉ có 'Ghi điều đã biết... Nêu tác động... Ai bị ảnh hưởng'"
+  }
+]

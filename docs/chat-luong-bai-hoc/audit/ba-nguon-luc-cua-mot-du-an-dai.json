@@ -1,0 +1,142 @@
+{
+  "slug": "ba-nguon-luc-cua-mot-du-an-dai",
+  "id": 1733,
+  "unit": "L071-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 2
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba cách kia đều làm việc chuyển đổi dễ hơn và vẫn để chi phí ở phía đội dùng",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi là \"Cách nào giảm được chi phí chuyển đổi cho đội dùng?\" — không giới hạn. Tài liệu chi tiết, chạy song song, đào tạo trực tiếp đều làm chuyển đổi dễ hơn, tức là giảm chi phí của đội dùng; lời giải tự nhận điều đó. Ba nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Cách nào chuyển hẳn chi phí chuyển đổi sang phía đội hạ tầng?\" hoặc \"hiệu quả nhất cho một hai đội đầu\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Các đội xin lùi chuyển đổi sang quý sau",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi \"Dấu hiệu nào cho thấy vốn chú ý đang cạn?\" không có chữ \"sớm nhất\"; lời giải chỉ bác ba nhiễu bằng \"xuất hiện muộn hơn và đều có thể do nguyên nhân khác\", tức vẫn là dấu hiệu. Thời gian từ mời tới thử dài ra và xin lùi sang quý sau là dấu hiệu thật — nhiễu cũng đúng. (keyTakeaways nói \"dấu hiệu sớm nhất\" nhưng câu hỏi thì không.)",
+      "nguon": null,
+      "de_xuat": "Thêm \"sớm nhất\" vào câu hỏi, hoặc viết nhiễu thành dấu hiệu sai thật (vd. \"Các đội hỏi nhiều câu kỹ thuật hơn\" vốn là dấu hiệu quan tâm).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Công đào tạo lại cả đội về cách mới",
+      "loai": "dap-an",
+      "vi_sao": "\"Đội dùng phải bỏ ra gì khi chuyển sang?\" — công đào tạo lại chính là thời gian của đội, và rủi ro gián đoạn cũng là thứ đội dùng gánh. Lời giải không bác hai nhiễu này, nên người hiểu bài bảo vệ được chúng; đáp án chỉ khác ở vế \"không nhận được gì trong lúc chuyển\".",
+      "nguon": null,
+      "de_xuat": "Hỏi thẳng vào sự lệch: \"Vì sao đội dùng thường chần chừ dù hệ thống mới tốt hơn?\" và viết nhiễu là các lý do sai (vd. \"vì họ không hiểu kỹ thuật\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì thời gian mượn thường bị cắt giảm giữa chừng khi đội gốc có việc gấp phát sinh",
+      "loai": "dap-an",
+      "vi_sao": "\"Vì sao mượn người thường đắt hơn con số giờ được ghi?\" có nhiều nguyên nhân thật: giờ mượn bị đội gốc rút lại giữa chừng và chi phí phối hợp giữa hai đội (phương án 4) đều làm giờ thực nhận ít hơn giờ ghi. Lời giải chỉ nêu lý do của đáp án, không bác hai nhiễu.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thành sai lầm thật (vd. \"Vì người mượn được trả lương cao hơn\") hoặc đổi câu hỏi sang \"Vì sao hai người nửa thời gian kém một người toàn thời gian?\".",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Càng sớm càng tốt để nhận được phản hồi và điều chỉnh hướng phát triển kịp thời",
+      "loai": "quiz",
+      "vi_sao": "Bài trước (duong-cong-chu-j-cua-du-an-ha-tang) khoá đáp án \"Đưa một đội thật lên dùng sớm, dù chỉ với phần nhỏ\" và đặt tên application \"Một đội thật, càng sớm càng tốt\"; ở đây \"Càng sớm càng tốt\" là nhiễu. Chính scenario của bài này cũng cho lối đúng là cùng một đội chuyển ngay trên \"bản đầu ... còn nhiều chỗ chưa ổn\". Người học cả chặng có lý do chọn nhiễu này (AGENTS.md luật 5).",
+      "nguon": null,
+      "de_xuat": "Nối hai bài bằng nội dung: đáp án \"Khi có một phần nhỏ giải quyết được vấn đề thật của một đội\" và nhiễu \"Mời mọi đội thử từng bản dựng được để lấy phản hồi\".",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].title",
+      "quote": "Ba nguồn lực và đặc điểm của từng nguồn",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng mang tên \"Ba nguồn lực\" nhưng có bốn dòng; tiêu đề bài gọi nguồn thứ ba là \"thời gian của người dùng\", còn openingQuestion, diagram, feynman và closing gọi nguồn thứ ba là sự chú ý. Khung cốt lõi của bài không thống nhất số nguồn.",
+      "nguon": null,
+      "de_xuat": "Chốt ba nguồn (đội, người mượn, sự chú ý/thời gian của đội dùng) và gộp hai dòng cuối, hoặc đổi tiêu đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[1].def",
+      "quote": "cho ra ít hơn nhiều so với con số ghi trên giấy",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao người mượn cho ra ít hơn (chia sự tập trung, công vào việc lại mỗi lần) và hệ quả \"hai người nửa thời gian kém một người toàn thời gian\" chỉ có trong quiz[0].explanation và keyTakeaways; thân bài chỉ khẳng định. Heading \"Ba nguồn, ba cách cạn\" hứa ba cơ chế nhưng chỉ nguồn chú ý được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau conceptTable giải thích chi phí chuyển ngữ cảnh (context switching) của người mượn, kèm con số minh hoạ có ghi là minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Ngân sách cạn thì có người báo; vốn chú ý cạn thì chỉ có sự im lặng.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép nguyên văn nửa đầu feynman.oneLiner; \"chi phí chuyển đổi rơi vào họ; lợi ích đến sau và một phần thuộc về công ty\" lặp ở conceptTable, quiz[2].explanation và keyTakeaways; \"đội đã chuyển xong nói được mất bao lâu và được gì\" lặp ở callout, practicePrompt và scenario.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm một góc nhìn mới (vd. vì sao làm hộ đội đầu là cách nạp lại vốn chú ý).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Lời mời thử nhận được ít phản hồi hơn hẳn so với những lần trước",
+      "loai": "quiz",
+      "vi_sao": "Mẹo độ dài: đáp án 64 ký tự, ba nhiễu đều 39; ở quiz[2] đáp án 65, ba nhiễu 35–37. Hai câu đúng là phương án dài gần gấp đôi.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu bằng chính lập luận sai của nó, không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba nguồn, ba cách cạn",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading; callout, scenario và feynman không heading dẫn; feynman nằm trong mục gập. Không có khối thực hành tính toán hay callout sai lầm thường gặp trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước callout (\"Đắt nhất mà đáng nhất: làm hộ đội đầu tiên\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Với việc cần hiểu ngữ cảnh sâu, con số thật có thể chỉ bằng một phần ba. — tỷ lệ hiệu suất người làm bán thời gian cần nguồn",
+    "Mượn hai người nửa thời gian gần như luôn kém hơn một người toàn thời gian — khái quát \"gần như luôn\" cần nguồn",
+    "Nguồn lực nào của một dự án hạ tầng hay cạn trước nhất? — khẳng định sự chú ý cạn trước ngân sách cần bằng chứng"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "duong-cong-chu-j-cua-du-an-ha-tang",
+      "noi_dung": "Bài kia khuyên đưa một đội thật lên dùng \"càng sớm càng tốt\", bài này đặt \"Càng sớm càng tốt\" làm nhiễu ở quiz[1]; bài kia cũng nói đội thứ hai trở đi \"gần như không tốn thêm gì\" trong khi bài này dạy chi phí chuyển đổi rơi vào từng đội dùng."
+    }
+  ],
+  "diem_manh": "Ý \"vốn chú ý\" là một khung mới và hữu ích, được scenario nhiều nhánh và ví dụ bản thử thứ tư minh hoạ rất cụ thể.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, ẩn dụ tài khoản chú ý xuyên suốt; nhưng khung ba-hay-bốn nguồn lệch nhau và vài câu chốt lặp nguyên văn."
+}

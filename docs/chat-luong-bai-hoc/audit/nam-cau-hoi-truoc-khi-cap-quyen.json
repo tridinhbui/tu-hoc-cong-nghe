@@ -1,0 +1,139 @@
+{
+  "slug": "nam-cau-hoi-truoc-khi-cap-quyen",
+  "id": 1222,
+  "unit": "L051-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Lựa chọn “Vì người yêu cầu có…” cũng xảy ra",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận nhiễu \"xin dư để tránh phải xin lại\" cũng là lý do thật, và chính câu sau của lời giải (\"không ai từng nói với họ rằng có lựa chọn hẹp hơn\") lại ủng hộ nhiễu \"quyền hẹp… ít ai biết\". Câu hỏi \"Vì sao…\" không giới hạn nên có ít nhất hai nhiễu người hiểu bài bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn (\"lý do phổ biến nhất mà bài nêu\") hoặc thay hai nhiễu bằng sai lầm thật (vd. \"Vì quyền hẹp an toàn hơn nên hệ thống tự gợi ý\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì sau vài tháng không ai nhớ quyền đó được cấp cho việc gì và còn cần không",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi là vì sao phải xác định AI rà soát ngay lúc cấp, nhưng đáp án và lời giải nói về việc mất ngữ cảnh (lý do để GHI việc cụ thể), không phải lý do cần chỉ định người. Lý do thân bài nêu (flow bước 4: \"Quyền không có người rà soát gần như không bao giờ bị thu hồi\") không có trong bốn phương án; nhiễu \"người cấp quyền có thể đã chuyển sang bộ phận khác\" còn gần với lý do chỉ định người hơn đáp án.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành lý do thân bài dạy (\"Vì quyền không có người rà soát cụ thể gần như không bao giờ bị thu hồi\") và viết lại lời giải cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Ghi lại ba thứ cùng mỗi lượt cấp: việc cụ thể, thời hạn, và người rà soát.",
+      "loai": "su-pham",
+      "vi_sao": "quiz[4] hỏi điều gì nên ghi cùng mỗi lượt cấp, và ý \"ghi ba thứ\" cùng nhận định về thời điểm cấp/người phê duyệt chỉ được dạy ở closing (và keyTakeaways), không ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Đưa ý ghi ngữ cảnh vào thân bài, ví dụ một khối code text mẫu phiếu cấp quyền ba dòng đặt trước closing (sau scenario là được vì không chèn trước khối thực hành).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Thời điểm cấp và người phê duyệt thường đã được ghi tự động và chúng không giúp gì cho việc rà soát.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: người phê duyệt và thời điểm cấp là dữ liệu cốt lõi cho kiểm toán và rà soát (biết ai chịu trách nhiệm, quyền đã sống bao lâu); chúng không đủ, nhưng không phải \"không giúp gì\". quiz[4].explanation lặp lại khẳng định này.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"cần nhưng không đủ: chúng không cho người rà soát biết quyền còn cần hay không\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Năm câu hỏi",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn; thân bài là list năm câu hỏi rồi callout, cơ chế vì sao từng câu đổi kết quả chỉ được giải thích ở flow đặt sau scenario. Câu 2–4 trong thân bài không có đoạn giải thích riêng.",
+      "nguon": null,
+      "de_xuat": "Heading thành mệnh đề và thêm paragraph sau list giải thích vì sao thứ tự câu hỏi quan trọng (câu 1 làm các câu sau đổi nghĩa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Hỏi việc cụ thể thì gần như luôn tìm ra một quyền hẹp hơn nhiều đủ để làm đúng việc đó.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chép nguyên văn từ callout sections[3]; lead chép nguyên whyItMatters; summary.keyIdea chép subtitle; closing.lines[1] chép quiz[3].explanation. Lặp ý ở sáu trường.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một ví dụ cụ thể khác (vd. quyền đọc bảng khách hàng thu về một view hai cột) và viết lại lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì các tiêu chuẩn bảo mật khuyến nghị áp dụng nguyên tắc quyền tối thiểu",
+      "loai": "su-pham",
+      "vi_sao": "Nguyên tắc quyền tối thiểu (least privilege) và cấp quyền có hạn (just-in-time) là khung chuẩn của cả bài nhưng thân bài không gọi tên; thuật ngữ chỉ xuất hiện trong một phương án nhiễu. \"khung nhìn\" (view) và \"xác thực hai yếu tố/hai lớp\" dùng không thống nhất, không kèm từ gốc.",
+      "nguon": null,
+      "de_xuat": "Gọi tên least privilege và just-in-time access trong thân bài; viết \"view\" và \"xác thực hai lớp (2FA)\" thống nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Thời hạn tự hết là cơ chế duy nhất không cần ai nhớ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: rà soát định kỳ tự động, thu hồi khi đổi vai trò/nghỉ việc qua hệ thống nhân sự cũng không cần ai nhớ. Lời giải cũng không nói vì sao nhiễu \"nhu cầu… chỉ kéo dài trong thời gian ngắn\" sai, trong khi đó cũng là lý do có thật.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"là cơ chế đơn giản nhất không cần ai nhớ\" và thêm một câu vì sao nhiễu về thời gian ngắn không phải lý do gốc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì tất cả các đợt rà soát định kỳ thường xuyên hoàn toàn không đủ thời gian xem hết mọi quyền",
+      "loai": "bien-tap",
+      "vi_sao": "Câu vỡ vì chèn từ đệm để cân độ dài (\"tất cả… thường xuyên hoàn toàn\"); tương tự quiz[0].options[0] \"thường vốn không hề được ghi ở ngay trong tài liệu\", quiz[4].options[0] \"mà một tài khoản đó\".",
+      "nguon": null,
+      "de_xuat": "Viết lại thành câu tự nhiên, kéo dài bằng sai lầm thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Câu đầu buộc người yêu cầu nói ra việc cụ thể",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí ở câu mở đầu (không bị đảo nên hiện còn đúng).",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: \"Câu hỏi về việc cụ thể…\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise; chỉ scenario và flow."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow năm bước áp vào một yêu cầu cụ thể (đếm khách theo tỉnh → view hai cột → hết hạn một tuần) cho thấy cơ chế rõ hơn mọi đoạn khác trong bài.",
+  "giong_van": "Giọng như người giải thích cho đồng nghiệp, câu ngắn; nhưng lặp nguyên văn giữa lead/whyItMatters/callout/realWorldExample/closing và vài phương án vỡ câu."
+}

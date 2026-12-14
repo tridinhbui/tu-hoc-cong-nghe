@@ -1,0 +1,38 @@
+{
+  "unit": "L153-3",
+  "claims": [
+    {
+      "slug": "khach-yeu-cau-xem-hoac-xoa-du-lieu-cua-ho-ban-lam-gi-hom-nay",
+      "where": "quiz[3].explanation",
+      "quote": "Khi có thời hạn trả lời, mốc nhận là điểm bắt đầu tính; thiếu nó bạn không nói được công ty đã chậm hay chưa.",
+      "claim": "Thời hạn luật định hiện hành (2026-11) cho yêu cầu truy cập/xoá dữ liệu cá nhân theo Luật BVDLCN 2025 và văn bản hướng dẫn, để bài nêu độ lớn thời hạn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên. Câu trong bài chỉ nói mốc nhận là điểm bắt đầu tính, không nêu con số, và sections[6] đã giao thời hạn cho pháp chế. Chỉ thêm độ lớn thời hạn khi có trích dẫn từ văn bản chính thức (Luật 91/2025/QH15, nghị định hướng dẫn).",
+      "ghi_chu": "Không xác minh được: hết lượt WebSearch của lượt này ngay ở truy vấn đầu tiên; thuvienphapluat.vn trả về 403, vbpl.vn chỉ tải trang chủ. Từ trí nhớ, chưa kiểm chứng: Nghị định 13/2023 đặt 72 giờ cho một số quyền (truy cập, xoá); Luật 91/2025/QH15 có hiệu lực 01/01/2026 cùng nghị định hướng dẫn có thể đã thay các mốc này. Không đưa con số nào vào bài khi chưa có nguồn."
+    },
+    {
+      "slug": "giam-sat-nhan-vien-khi-nao-thanh-xam-pham-cau-hoi-can-hoi",
+      "where": "explanation",
+      "quote": "nhiều công ty hợp pháp giám sát thiết bị công ty theo chính sách đã công bố",
+      "claim": "Ở Việt Nam 2026-11, giám sát thiết bị công ty cần người lao động đồng ý theo Luật BVDLCN 2025 hay chỉ cần thông báo trong chính sách/nội quy.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Cân nhắc bỏ chữ 'hợp pháp' hoặc viết 'theo chính sách đã công bố và quy định pháp luật', cho đến khi pháp chế xác nhận căn cứ (đồng ý hay ngoại lệ thực hiện hợp đồng lao động/nội quy).",
+      "ghi_chu": "Không có nguồn: hết lượt tìm kiếm, các trang văn bản pháp luật không mở được. Luật 91/2025/QH15 có điều riêng về dữ liệu người lao động và ngoại lệ không cần đồng ý; ranh giới giữa thông báo và đồng ý ở đây phải tra văn bản gốc. Câu trong bài nói 'nhiều công ty', là quan sát thực tế chứ không phải khẳng định pháp lý."
+    },
+    {
+      "slug": "giam-sat-nhan-vien-khi-nao-thanh-xam-pham-cau-hoi-can-hoi",
+      "where": "keyTakeaways[0]",
+      "quote": "Giám sát có thể chính đáng khi có mục đích rõ, mức vừa đủ và nhân viên được biết trước.",
+      "claim": "'Được biết trước' có đủ làm căn cứ pháp lý ở Việt Nam không, hay cần sự đồng ý.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Câu dùng 'chính đáng' và 'có thể', là nguyên tắc chung chứ không phải điều kiện pháp lý đủ; explanation đã giao quyết định cho lãnh đạo, nhân sự, pháp chế. Có thể thêm một vế 'và có căn cứ pháp lý do pháp chế xác nhận' cho rõ là biết trước chưa chắc đủ.",
+      "ghi_chu": "Không xác minh được vì hết lượt WebSearch và không truy cập được vbpl.vn/thuvienphapluat.vn. Câu hỏi đồng ý hay thông báo vẫn còn mở; người kiểm sau cần tra Luật 91/2025/QH15 (các điều về đồng ý, ngoại lệ, dữ liệu người lao động) và nghị định hướng dẫn."
+    }
+  ]
+}

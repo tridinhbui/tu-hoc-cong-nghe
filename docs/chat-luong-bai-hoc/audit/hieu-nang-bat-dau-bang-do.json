@@ -1,0 +1,113 @@
+{
+  "slug": "hieu-nang-bat-dau-bang-do",
+  "id": 141,
+  "unit": "L009-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].text",
+      "quote": "Vì sao đọc mã không đủ",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; comparison, callout, scenario, flow và closing đứng liền dưới nó nên đọc riêng các heading không ra dàn ý lập luận (chuẩn mục 2, luật 2).",
+      "nguon": null,
+      "de_xuat": "Tách thành 3–4 heading mệnh đề, ví dụ \"Mã nguồn không hiển thị chi phí\" → \"Cải thiện bị chặn bởi tỷ trọng\" → \"Một vòng đo, sửa, đo lại\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[0].detail",
+      "quote": "Một kịch bản lặp lại được: cùng yêu cầu, dữ liệu cỡ thật, chạy nhiều lần để thấy độ dao động.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dặn \"dựng phép đo\" nhưng không chỉ một kỹ thuật hay công cụ đo cụ thể nào (ghi mốc thời gian quanh từng bước, profiler, tracing, tab Performance của trình duyệt), không có một ví dụ số liệu đo thật; người học không biết bắt đầu từ đâu (T3).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn hoặc khối code nhỏ ghi thời gian từng bước (time.perf_counter / console.time) kèm đầu ra dạng bảng phần trăm, và nêu tên các loại công cụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "danh sách ấy gần như luôn có một mục chiếm phần lớn mà không ai đoán ra",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức không báo giới hạn: hồ sơ phẳng (thời gian rải đều nhiều mục nhỏ) là tình huống có thật, và khi đó chiến lược \"sửa mục đứng đầu\" không còn đủ.",
+      "nguon": null,
+      "de_xuat": "Viết \"thường có\" và thêm một câu: khi không mục nào nổi trội, vấn đề nằm ở kiến trúc hoặc khối lượng việc chứ không ở một điểm nóng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì giả thuyết cần được ban lãnh đạo phê duyệt trước",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học thật sự mắc (luật 3); cùng câu còn \"Vì các công cụ đo chỉ hoạt động khi chưa có thay đổi nào\" cũng loại được ngay, nên câu hỏi gần như còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, ví dụ \"Vì giả thuyết thường đúng nhưng tốn thời gian kiểm chứng hơn đo\" hoặc \"Vì giả thuyết chỉ sai với hệ thống lớn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Kết quả của một lần đo hiệu năng nên là gì?",
+      "loai": "quiz",
+      "vi_sao": "Năm câu quiz đều hỏi lại nguyên văn keyTakeaways (vì sao, là gì); không câu nào bắt áp dụng, ví dụ tính trần cải thiện khi một phần chiếm 20% được tăng tốc gấp 10 (T5).",
+      "nguon": null,
+      "de_xuat": "Đổi một câu thành bài toán: bước A chiếm 20% tổng 5 giây, nhanh gấp 10 thì tổng còn bao nhiêu (= 4,1 giây), với nhiễu mang phép tính sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Một thay đổi trông chắc chắn nhanh hơn vẫn có thể không đổi gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp gần nguyên văn ở flow steps[3].detail; closing[0] lặp flow steps[1].detail (\"Trực giác dùng để chọn chỗ đo, không dùng để chọn chỗ sửa\"); \"hai tuần … bốn phần trăm\" lặp giữa comparison và realWorldExample (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ mỗi ý một chỗ; ở vị trí sau viết câu thêm góc nhìn (ví dụ callout nói về nhiễu đo và cần chạy nhiều lần).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Vì hàm đó được gọi ít lần hơn so với các hàm còn lại",
+      "loai": "quiz",
+      "vi_sao": "Được gọi ít lần là một trong những lý do khiến hàm chiếm tỷ trọng nhỏ, nên người hiểu bài có thể bảo vệ phương án này; lời giải không nói vì sao nó sai (tỷ trọng mới là thứ quyết định, không phải số lần gọi).",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation một câu: số lần gọi ít không có nghĩa tỷ trọng nhỏ — một hàm gọi một lần vẫn có thể chiếm 90%.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[4].detail",
+      "quote": "Mục thứ hai giờ là mục lớn nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Không nhất thiết: nếu bản sửa chỉ giảm một phần, mục cũ vẫn có thể đứng đầu.",
+      "nguon": null,
+      "de_xuat": "Viết \"thường là mục khác đứng đầu\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Ngay cả người viết đoạn mã cũng đoán sai chỗ chậm với tỷ lệ rất cao — có nghiên cứu/khảo sát nào đo tỷ lệ này không, hay nên viết thành nhận định kinh nghiệm?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản scenario mô tả đúng vòng đo-sửa-đo lại và mỗi nhánh sai có hệ quả cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng mỏng: một heading, không công cụ đo cụ thể, nhiều câu lặp giữa callout, flow, closing."
+}

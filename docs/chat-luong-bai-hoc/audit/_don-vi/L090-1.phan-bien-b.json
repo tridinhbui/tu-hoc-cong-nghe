@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "soat-menu-tim-mon-ghi-khong-khop",
+    "where": "quiz[4].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép tính sai là có thật: 3/20 = 15% đúng bằng, không 'ít hơn 15%'. Nhưng đây là phương án NHIỄU, vốn đã sai về khái niệm (17 dòng chưa soát không thể 'chắc đúng'); lỗi số học không chấm sai người hiểu bài, chỉ cho thêm một lối loại trừ bằng số học thay vì bằng hiểu khái niệm (vi phạm quy tắc 3). Thổi phồng khi xếp Critical; sửa bằng cách đổi thành 'ít hơn 20%' hoặc '15% số món' để nhiễu chỉ sai ở khái niệm.",
+    "bang_chung": "python3: 3/20 = 0.15; 0.15 < 0.15 -> False"
+  },
+  {
+    "slug": "soat-menu-tim-mon-ghi-khong-khop",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đề không nêu rằng mới soát một phần; đáp án khóa ('17 dòng còn lại chưa được kiểm') và explanation ('17 dòng chưa soát') đưa thêm tiền đề không có trong câu hỏi. Đọc tự nhiên 'tìm ra 3 dòng sai trong 20 món' có thể hiểu là đã soát cả 20. Tuy vậy rủi ro chấm sai thấp: ba phương án còn lại đều sai rõ (số học sai, bỏ hết menu, 'đại diện mọi lỗi'), nên người hiểu bài vẫn chọn được đáp án khóa bằng loại trừ. Lỗi diễn đạt đề có thật, không đến mức High; sửa bằng 'Soát được 3 món đầu đã thấy 3 dòng sai...' hoặc 'Đọc lướt thấy 3 dòng sai...'.",
+    "bang_chung": "question: 'Bạn tìm ra 3 dòng sai trong 20 món.'; explanation: '17 dòng chưa soát là 17 chưa biết'"
+  }
+]

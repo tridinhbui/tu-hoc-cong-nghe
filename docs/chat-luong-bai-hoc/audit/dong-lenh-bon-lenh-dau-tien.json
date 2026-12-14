@@ -1,0 +1,119 @@
+{
+  "slug": "dong-lenh-bon-lenh-dau-tien",
+  "id": 265,
+  "unit": "L022-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].text",
+      "quote": "bốn lệnh trong bài này hoạt động ở cả ba - Windows nhận cả tên lệnh kiểu Unix lẫn tên riêng của nó",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong PowerShell, ls là bí danh của Get-ChildItem và không nhận tuỳ chọn gộp -la (báo lỗi không tìm thấy tham số 'la'); trong Windows PowerShell 5.1, cd không tham số không về thư mục nhà. Bài dạy đúng ls -la và cd trống, và application.message bảo gõ ls -la, nên người học Windows làm theo sẽ gặp lỗi ngay buổi đầu.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: trên PowerShell pwd, ls, cd, cat là bí danh và chạy được ở dạng đơn giản; ls -la tương ứng ls -Force, về nhà dùng cd ~. Hoặc khuyên dùng Git Bash/WSL.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Muốn đi sâu xuống mọi cấp thì cần lệnh khác, ví dụ tree hoặc find.",
+      "loai": "ky-thuat",
+      "vi_sao": "ls -R liệt kê đệ quy mọi thư mục con, không cần lệnh khác.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Muốn đi sâu xuống mọi cấp thì cần tuỳ chọn -R, hoặc lệnh tree/find\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Một dòng lệnh là văn bản, nên nó sao chép được, dán được, lưu vào tệp được và chạy lại được y hệt sau một năm.",
+      "loai": "bien-tap",
+      "vi_sao": "sections[3] lặp gần nguyên văn câu này cùng ví dụ \"bấm vào menu Cài đặt ... thẻ thứ ba\"; ý \"pwd là lệnh đầu tiên khi lỗi thiếu tệp\" cũng lặp ở conceptTable, quiz[0], keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết lại sections[3] để thêm góc nhìn mới (ghép lệnh bằng && và |, lưu thành script).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].mission",
+      "quote": "ls-project",
+      "loai": "su-pham",
+      "vi_sao": "Khối thực hành duy nhất dùng đúng nhiệm vụ ls-project mà bài trước (cau-truc-thu-muc-va-duong-dan, sections[13]) đã dùng; bài không có bài tập nào luyện cd .., cat hay đọc cột ls -la.",
+      "nguon": null,
+      "de_xuat": "Đổi sang nhiệm vụ khác có cd .. và cat, hoặc thêm yêu cầu đọc một cột của ls -la trong task.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "ls -la duan: lệnh là ls, tuỳ chọn là -la, tham số là thư mục duan.",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[9]) và comparison (sections[10]) là hai khối liệt kê đứng liền không có đoạn nối; comparison Tab/mũi tên lên không phải so sánh hai lựa chọn. Thân bài là chuỗi bảng và danh sách, cơ chế (shell tách dòng thành từ, tìm tên lệnh theo PATH ở bài trước) không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph nối: shell tách dòng theo dấu cách thành tên lệnh, tuỳ chọn, tham số, rồi tìm tên lệnh trong PATH.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Ghi chú, tức là phần hệ điều hành sẽ bỏ qua",
+      "loai": "quiz",
+      "vi_sao": "Cả năm câu quiz chỉ hỏi nhớ chức năng một lệnh/phím (pwd là gì, ls -la, Tab, tham số); có khối bash nhưng không có câu đọc lệnh hay dự đoán đầu ra; vài nhiễu gần như vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng dự đoán: đang ở /home/an/du-an/web, gõ cd ../.. rồi pwd in ra gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].code",
+      "quote": "web  tai-lieu",
+      "loai": "ma",
+      "vi_sao": "ls mặc định sắp theo tên nên in \"tai-lieu  web\" (đã chạy kiểm); đầu ra ls -la cũng thiếu dòng total và mục .. mà không báo là rút gọn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"tai-lieu  web\", thêm dòng total và .., hoặc ghi caption \"đầu ra rút gọn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "nếu Tab không điền được gì thì tệp đó không có ở chỗ bạn tưởng",
+      "loai": "ky-thuat",
+      "vi_sao": "Tab cũng không điền khi có nhiều tên cùng tiền tố (phải bấm Tab hai lần để xem danh sách), nên \"không điền\" chưa chắc là tệp không có.",
+      "nguon": null,
+      "de_xuat": "Thêm: \"hoặc có nhiều tên trùng phần đầu - bấm Tab lần nữa để xem\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] code",
+      "ket_qua": "lech",
+      "ghi_chu": "Dựng du-an/{web,tai-lieu} trong thư mục tạm: ls in tai-lieu trước web; ls -la có dòng total và mục .. mà khối mã bỏ."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "cd không tham số trong PowerShell 7 (pwsh) có về thư mục nhà không - Windows PowerShell 5.1 thì không"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Giải thích vì sao tài liệu đưa lệnh chứ không đưa nút bấm thuyết phục, và câu luyện tập chẩn đoán no such file bằng pwd gắn đúng với bài trước.",
+  "giong_van": "Giọng thân thiện, ví von gọi món dễ nhớ; phần thân chủ yếu là bảng và danh sách, có câu lặp nguyên văn giữa câu mở đầu và đoạn đầu."
+}

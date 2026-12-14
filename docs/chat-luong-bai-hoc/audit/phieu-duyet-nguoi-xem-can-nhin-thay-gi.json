@@ -1,0 +1,106 @@
+{
+  "slug": "phieu-duyet-nguoi-xem-can-nhin-thay-gi",
+  "id": 2506,
+  "unit": "L132-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Họ sẽ nhờ AI tóm tắt phiếu rồi duyệt phần tóm tắt thay phiếu",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là phiếu dài 'có thể gây vấn đề gì'; chính lời giải thừa nhận duyệt bản tóm tắt của AI 'làm mất mục đích kiểm bản gốc', tức đây cũng là một vấn đề có thể xảy ra do phiếu dài. Người hiểu bài bảo vệ được phương án này: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'vấn đề thường gặp nhất' hoặc thay nhiễu bằng một hệ quả thật sự sai (vd. 'phiếu dài làm người duyệt từ chối nhiều hơn vì thấy nhiều lỗi hơn').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Chỉ có bản nháp. Người duyệt không thấy yêu cầu gốc",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list (sections[5]) và comparison (sections[6]) là hai khối liệt kê đứng liền nhau không có đoạn nối, vi phạm luật hình dạng 1; cả hai đều chỉ nhắc lại cấu trúc ba phần đã có trong flow ngay trước.",
+      "nguon": null,
+      "de_xuat": "Bỏ một trong hai, hoặc thêm một paragraph nói vì sao phiếu thiếu dẫn tới đóng dấu (cơ chế) giữa chúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Đầu vào gốc: nguyên văn yêu cầu hoặc dữ liệu, không phải bản AI tóm lại.",
+      "loai": "su-pham",
+      "vi_sao": "Ý 'phiếu = đầu vào gốc + bản AI soạn + điểm cần kiểm' xuất hiện ở explanation, diagram, realWorldExample, feynman, paragraph, flow, list, comparison, closing, keyTakeaways và summary.formula — cùng một ý lặp hơn mười lần, trong khi giới hạn của mô hình (khi nào ba điểm là không đủ, đầu vào gốc quá dài thì sao) không được nói.",
+      "nguon": null,
+      "de_xuat": "Giữ ý một lần ở thân bài, dùng các trường sau để thêm góc nhìn: đầu vào gốc dài nhiều trang thì trích đoạn liên quan thế nào, chọn ba điểm dựa trên lỗi đã lọt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Điều gì làm duyệt thành đóng dấu",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần sau (flow, list, comparison, callout về cắt bớt trường) không có heading nào dẫn lập luận, nên đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần 'mỗi trường thêm làm người duyệt xem kỹ ít đi' và phần 'chọn ba điểm theo lỗi đã từng lọt'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].title",
+      "quote": "Phiếu bị đẩy về vì không đủ thông tin",
+      "loai": "bien-tap",
+      "vi_sao": "Tình huống thực ra nói về phiếu có quá nhiều ô (9 ô, 2 phút mỗi phiếu), không phải thiếu thông tin; tiêu đề nói ngược với nội dung.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề thành 'Phiếu 9 ô mất 2 phút mỗi lần duyệt'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Điểm tự tin của AI không đáng tin.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối, không nêu lý do (mô hình tự chấm thường không hiệu chuẩn với độ đúng ở việc cụ thể); thân bài không dạy điều này.",
+      "nguon": null,
+      "de_xuat": "Viết 'Điểm tự tin do AI tự chấm không cho biết nó đúng ở chỗ nào, nên không thay được việc đối chiếu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Phiếu tốt = đầu vào gốc + bản AI soạn + ba điểm cần kiểm.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép gần nguyên summary.formula và keyTakeaways[0], không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm ý mới, vd. 'Mỗi ô thêm vào phiếu lấy bớt sự chú ý của những ô còn lại.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] aiLab, sections[9] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã; chạy validateInteractiveBlock trên mọi khối: không lỗi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phiếu kiểm hàng là phép so sánh sát, và nhịp 5-10-10-5 giây của flow biến con số 30 giây thành quy trình cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, thuật ngữ giữ đúng; nhưng chỉ một heading và cấu trúc ba phần lặp lại quá nhiều lần nên bài nghe như nhắc lại hơn là lập luận."
+}

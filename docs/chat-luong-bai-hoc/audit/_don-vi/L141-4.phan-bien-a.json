@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-tong-ket-mot-lan-ra-mat-tron-ven-co-ke-hoach-lui",
+    "where": "sections[7].nodes.bad_noplan.text",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài không hề nói quay lại bản cũ sửa được dữ liệu đã lưu sai. Nhánh good chỉ nói người trực quay lại bản cũ trong vài phút rồi 'nhóm sửa buổi tối'. Explanation của quiz[2] cũng chỉ hứa kế hoạch lùi 'trả sản phẩm về trạng thái chạy được', tức là chặn lỗi lan rộng, và điều đó đúng. Bài cũng dạy riêng chuyện sao lưu và thử khôi phục (quiz[0], flow bước 2, bảng kiểm mục 4). Tình huống thay đổi cấu trúc dữ liệu thì bài không nhắc tới, và với một công cụ nội bộ nhỏ ở trình độ Trung bình đó là chuyện ngoài phạm vi. Vì vậy đây là một chỗ có thể viết thêm cho đủ ý, không phải một lỗi sai, và gắn mức High là quá tay. Nếu muốn sửa, chỉ cần thêm một câu: quay lại bản cũ không sửa những bản ghi đã lưu sai, nên phải kiểm và khôi phục từ bản sao lưu.",
+    "bang_chung": "lib/lessons-data/du-an-tong-ket-mot-lan-ra-mat-tron-ven-co-ke-hoach-lui.json: good.text = '...quay lại bản cũ trong vài phút và nhóm sửa buổi tối'; quiz[2].explanation = '...không trả sản phẩm về trạng thái chạy được'. Không chỗ nào khẳng định rollback khôi phục dữ liệu."
+  },
+  {
+    "slug": "du-an-tong-ket-mot-lan-ra-mat-tron-ven-co-ke-hoach-lui",
+    "where": "sections[3].items[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chrome là trình duyệt phổ biến nhất ở văn phòng, và từ Chrome 117 ổ khoá đã bị thay bằng biểu tượng 'tune'. Người học kiểm theo câu 'trình duyệt hiện ổ khoá' trên Chrome sẽ không thấy ổ khoá, nên tiêu chí này không kiểm được, thậm chí còn làm họ tưởng HTTPS đang hỏng. Vế 'không cảnh báo' thì vẫn đúng. Tôi không tự xác minh được Safari và Firefox. Giảm xuống Medium vì ý chính của mục (HTTPS chạy và không có cảnh báo) vẫn đúng; chỉ có cách kiểm là lỗi thời. Nên viết lại: địa chỉ bắt đầu bằng https:// và không có cảnh báo 'Not secure'.",
+    "bang_chung": "WebFetch https://blog.chromium.org/feeds/posts/default?alt=rss&q=lock%20icon: 'beginning in Chrome 117, Chrome replaced the lock icon' với 'security-neutral \"tune\" icon'. Tiêu đề bài 'An Update on the Lock Icon', 2/5/2023."
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "on-tap-xu-ly-bat-dong-bo",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thân câu hỏi 'Quyết định nào nên đưa ra TRƯỚC khi cần dùng tới nó?' không nêu tiêu chí phân biệt thật sự (quyết định CHỈ làm được trước, vì lúc sự cố thì đã muộn). Đọc đúng chữ, cả bốn phương án đều thoả: cảnh báo theo tuổi tin cũ nhất chỉ có ích nếu đã đặt trước khi tồn đọng xảy ra - chính bài case-mot-hang-doi-bi-ton-dong kể cái giá của cảnh báo đặt sai từ trước là kêu muộn hai giờ, và phương án [3] là đúng cách đặt mà bài đó khuyên. Tiêu chí 'đổi được bất cứ lúc nào' chỉ xuất hiện trong explanation và callout, không có trong thân câu. Tuy vậy không phải mis-key: callout 'Quyết định phải làm sớm' của chính bài này liệt kê nguyên văn ba phương án nhiễu là 'đổi được bất cứ lúc nào' và đặt tách lớp làm việc phải làm sớm, nên người vừa đọc bài vẫn chọn được [0]. Lỗi là thân câu mơ hồ khiến người hiểu kỹ thuật bảo vệ được [3] (và [1]); hạ từ High xuống Medium vì bài có ngữ cảnh gỡ được, và đáp án khoá vẫn là đáp án tốt nhất.",
+    "bang_chung": "lib/lessons-data/on-tap-xu-ly-bat-dong-bo.json: quiz[4].question = 'Quyết định nào nên đưa ra TRƯỚC khi cần dùng tới nó?', correct=0; explanation 'Ba quyết định kia đều điều chỉnh được bất cứ lúc nào bằng một thay đổi cấu hình'. Callout trong sections: 'Số lần thử lại, thời gian giữ bản ghi, mức ngưỡng cảnh báo - tất cả đều đổi được bất cứ lúc nào'. lib/lessons-data/case-mot-hang-doi-bi-ton-dong.json realWorldExample: 'Cảnh báo tới trễ hai giờ' ... 'chỉ kêu khi tồn đọng đã lớn - tức là hai giờ sau khi xu hướng đã đổi'; quiz đáp án đúng: 'Cảnh báo theo tuổi tin nhắn cũ nhất và theo tốc độ tăng'. Không có mã để chạy cho mục này (thư mục verify-run/L014-4-a không tồn tại)."
+  }
+]

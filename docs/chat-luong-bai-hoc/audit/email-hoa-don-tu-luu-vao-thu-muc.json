@@ -1,0 +1,126 @@
+{
+  "slug": "email-hoa-don-tu-luu-vao-thu-muc",
+  "id": 2420,
+  "unit": "L124-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Khi có email mới từ địa chỉ nhà cung cấp quen và kèm tệp PDF",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi 'kích hoạt (điều xảy ra trước)', nhưng đáp án gộp cả kích hoạt lẫn điều kiện lọc. Chính flow của bài (sections[4]) tách 'Email về hộp thư' (sự kiện) khỏi 'Kiểm điều kiện' (người gửi, tệp đính kèm), và bài 3 cùng chặng dạy 'Kích hoạt chỉ nói điều gì xảy ra, còn đúng hay sai thì cần điều kiện kiểm'. Theo định nghĩa đó, nhiễu 'Khi có bất kỳ email nào vừa về hộp thư của tôi' mới đúng là kích hoạt; người hiểu bài 3 bảo vệ được nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Câu nào là kích hoạt kèm điều kiện đủ hẹp cho việc lưu hoá đơn?' hoặc dạy rõ trong thân bài rằng nhiều công cụ cho gắn bộ lọc ngay vào kích hoạt, và thống nhất thuật ngữ với bài kich-hoat-la-cai-gi-xay-ra-truoc.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Không thiếu gì: có điều kiện, hành động, nơi lưu và quy ước tên",
+      "loai": "quiz",
+      "vi_sao": "Câu luyện tập khẳng định quy tắc 'tên theo năm-tháng-A' không thiếu gì, trong khi phản hồi tốt nhất của aiLab ngay trong bài (sections[8].responses[0]) hỏi lại đúng chỗ thiếu ấy: 'nếu một nhà cung cấp gửi hai hoá đơn trong một tháng, bạn muốn tệp thứ hai đặt tên thế nào?'. Bài tự mâu thuẫn về độ đầy đủ của quy ước tên.",
+      "nguon": null,
+      "de_xuat": "Giữ đáp án nhưng sửa explanation nói rõ 'đủ bốn phần; còn trường hợp hai hoá đơn một tháng thì cần thêm số thứ tự', hoặc đổi đáp án đúng thành phương án nêu chỗ trùng tên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Tệp gom về đủ nhưng lẫn tên lộn xộn, tìm lại vẫn mất công",
+      "loai": "ky-thuat",
+      "vi_sao": "Khi không đặt quy ước tên, tệp giữ tên gốc; nhiều nhà cung cấp gửi tệp cùng tên mỗi tháng (vd. HoaDon.pdf), nên tuỳ công cụ tệp mới có thể ghi đè tệp cũ hoặc bước lưu báo lỗi trùng tên. 'Gom về đủ' không chắc đúng; đây đúng là rủi ro mà quy ước tên sinh ra để chặn nhưng bài không nói.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Tệp lưu theo tên gốc: tên lộn xộn, và tệp trùng tên có thể ghi đè nhau' và thêm một câu về trùng tên trong flow bước 'Đặt tên tệp'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung bạn dặn người gác cổng",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính của bài (người gác cổng) nằm trong khối feynman, bị đưa vào mục gập 'Học sâu hơn'; phần thân người học thấy đi thẳng từ lead sang thuật ngữ trigger/action mà không có hình ảnh trực giác. Khối scenario cũng là khối thực hành thứ hai nên bị gập.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh người gác cổng vào paragraph sections[3] trước khi gọi tên trigger/action.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Đặt quy tắc quá rộng ('mọi email có chữ hoá đơn') rồi ngạc nhiên vì thư rác cũng bị lưu.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'quy tắc chữ hoá đơn quá rộng' lặp ở comparison, aiLab (giới hạn và phản hồi 2), scenario nhánh wide, quiz[1], keyTakeaways[2], closing[1] và summary - bảy lần, không lần nào thêm góc nhìn mới (vd. quy tắc quá hẹp làm sót hoá đơn khi nhà cung cấp đổi địa chỉ chỉ xuất hiện trong scenario).",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở comparison; ở closing/keyTakeaways chuyển sang mặt kia: quy tắc hẹp thì phải đếm để bắt hoá đơn bị sót.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Nhờ AI chỉnh câu quy tắc của bạn",
+      "loai": "su-pham",
+      "vi_sao": "Heading 'Nhờ AI chỉnh câu quy tắc của bạn' là nhãn hoạt động, không là mệnh đề; bài chỉ có hai heading nên đọc riêng heading không ra dàn ý lập luận. Không có callout 'Sai lầm thường gặp' trong thân bài dù bài dạy một quy trình (callout chỉ là 'Nhớ').",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. 'Chỗ mơ hồ trong câu quy tắc là chỗ AI nên hỏi lại'), thêm một heading cho phần kiểm bằng đếm, và đổi callout thành bẫy cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Trong ba việc dưới đây, việc nào nên tự động hoá đầu tiên?",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi nói 'ba việc' nhưng có bốn phương án, mỗi phương án là một việc. Ngoài ra chỉ đáp án đúng có con số tần suất ('15 lần mỗi tháng'), là dấu hiệu nhận ra đáp án mà không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Trong bốn việc dưới đây' và thêm tần suất vào các nhiễu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Các tệp bị xoá để khỏi tốn dung lượng",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu 'tệp bị xoá' và 'Luồng tự dừng vì không biết đặt tên tệp' không phải sai lầm người học thật sự mắc, bị loại ngay; câu thành chọn một trong hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Tệp trùng tên ghi đè nhau nên chỉ còn tệp cuối' (nếu không chọn làm đáp án) hoặc 'Công cụ lấy tiêu đề thư làm tên tệp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; không có gì để chạy. Đã đọc kỹ aiLab và scenario: mọi nhánh scenario đi tới ending, không vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "kich-hoat-la-cai-gi-xay-ra-truoc",
+      "noi_dung": "Bài kia dạy kích hoạt chỉ là điều xảy ra, còn đúng/sai (đơn thử, người gửi) là điều kiện; bài này ở quiz[0] và practicePrompt gọi 'email từ nhà cung cấp quen kèm PDF' là kích hoạt/sự kiện."
+    },
+    {
+      "slug": "ke-viec-lap-lai-tuan-truoc-cua-ban",
+      "noi_dung": "Bài này cho việc lưu hoá đơn 15 lần mỗi tháng (realWorldExample, quiz[4]); bài kia dùng cùng việc với 15 lần mỗi tuần (scenario, quiz[2], realWorldExample)."
+    }
+  ],
+  "diem_manh": "Câu quy tắc 'khi... thì... vào...' được dựng từ một việc thật quen thuộc, có so sánh quy tắc rộng/hẹp và thói quen kiểm bằng đếm.",
+  "giong_van": "Câu ngắn, tự nhiên, thuật ngữ trigger/action giữ nguyên kèm tiếng Việt; nhưng ít heading, heading thứ hai là nhãn, và ý 'quy tắc quá rộng' lặp ở gần như mọi trường."
+}

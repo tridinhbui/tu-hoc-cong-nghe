@@ -1,0 +1,118 @@
+{
+  "slug": "nguon-goc-hay-nguon-tong-hop-phan-biet",
+  "id": 2305,
+  "unit": "L112-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Hữu ích để hiểu nhưng không phải bằng chứng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá tay: bài báo tự điều tra hay một tổng quan nghiên cứu vẫn là bằng chứng, và chính callout sections[10] nói 'Nhiều bài báo tốt dẫn lại số liệu đúng'. Người học có thể gạt bỏ mọi nguồn thứ cấp.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Hữu ích để hiểu; khi dùng làm bằng chứng thì lần về nguồn gốc nó dẫn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "trang C không chỉ ra nguồn cụ thể, nên cả ba cùng quay về khảo sát X",
+      "loai": "dap-an",
+      "vi_sao": "Suy luận không đúng: trang C không ghi nguồn thì chưa biết gốc của nó, không thể kết luận nó quay về khảo sát X. Câu này còn trái với flow sections[9] ('Nếu không có gì, ghi lại: trang này chưa cho biết gốc'). Đáp án đúng vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'trang B chép A, trang C chưa cho biết gốc, nên đầu mối duy nhất kiểm được là khảo sát X'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Đây là hai nguồn, nhưng chỉ tin được khi tổng hai mức tăng cộng lại khớp",
+      "loai": "quiz",
+      "vi_sao": "Cộng hai mức tăng không phải sai lầm người học thật sự mắc; nhiễu 'khảo sát nội bộ ... bao giờ cũng bị thổi phồng' dựa vào từ tuyệt đối. Câu còn hai lựa chọn thực chất.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Hai nguồn, vì hai tờ báo khác nhau đã đăng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Hai thuật ngữ cần nhớ",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn, và ngay sau nó list sections[5] đứng liền comparison sections[6] mà không có đoạn nối (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và thêm một đoạn nối giữa định nghĩa và dấu hiệu nhận biết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].title",
+      "quote": "Lần ngược một con số về nguồn gốc",
+      "loai": "su-pham",
+      "vi_sao": "Quy trình lần ngược là phần 'cơ chế' chính của bài nhưng đứng sau cả aiLab và scenario, nên người học làm thực hành trước khi được dạy cách làm.",
+      "nguon": null,
+      "de_xuat": "Đưa flow lên ngay sau comparison, trước khối thực hành đầu tiên (không cần thêm khối mới, chỉ đổi thứ tự khối không phải thực hành thì cần kiểm lại chỉ số khối thực hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Xoá hẳn mọi nhắc tới con số, vì con số chưa kiểm chứng thì không bao giờ dùng được",
+      "loai": "su-pham",
+      "vi_sao": "Bài 4 của chặng (ai-bia-ra-nguon-dan-nhan-biet-truoc) dạy 'Không kiểm được thì không dẫn'; người học bài đó có lý do để chọn phương án này. Từ 'không bao giờ' cứu được khoá, nhưng hai bài dạy hai quy tắc khác nhau.",
+      "nguon": null,
+      "de_xuat": "Thống nhất quy tắc giữa hai bài: không đưa làm nguồn, nhưng có thể nêu kèm lưu ý chưa kiểm chứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Đếm nguồn độc lập, không đếm số trang.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu closing trùng nguyên văn keyTakeaways[2]; summary.keyIdea cũng trùng nguyên văn câu đầu của explanation câu mở đầu ('Số trang lặp lại một con số không phải là số bằng chứng.').",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ về chi phí khi một con số đứng trên một chân.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].label",
+      "quote": "Lưu ý",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn callout chung chung, không nói callout dạy gì.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Không phải nghi ngờ mọi nguồn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Công cụ tìm kiếm có AI càng dễ gộp các bản này thành một câu tổng hợp nghe rất chắc chắn. — hành vi của công cụ tìm kiếm có AI ở 2026-11 có còn như vậy không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ai-bia-ra-nguon-dan-nhan-biet-truoc",
+      "noi_dung": "Bài 4: 'Không kiểm được thì không dẫn'; bài này quiz[4] chấm sai việc xoá con số chưa kiểm chứng."
+    }
+  ],
+  "diem_manh": "Phép so sánh tin đồn căng tin rất trúng cơ chế, và flow lần ngược có tiêu chí dừng rõ ràng, kể cả tín hiệu đi vòng về trang cũ.",
+  "giong_van": "Văn tự nhiên, câu ngắn, có tình huống văn phòng cụ thể; vài chỗ lặp nguyên văn giữa các trường và một nhãn chung chung."
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "nhan-ra-thong-tin-khong-nen-dan-vao-ai",
+  "id": 2135,
+  "unit": "L095-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.bad1.text",
+      "quote": "Vài ngày sau khách hỏi vì sao thông tin của mình xuất hiện trong lời nhắn của một người lạ nhắc tới đúng căn nhà",
+      "loai": "ky-thuat",
+      "vi_sao": "Kịch bản dạy một cơ chế rò rỉ không thực tế: dán ảnh vào một trợ lý AI không làm thông tin xuất hiện ở người lạ trong vài ngày. Rủi ro thật là nhà cung cấp lưu giữ, có thể dùng để huấn luyện hoặc cho người duyệt xem, tài khoản bị lộ, và vi phạm quy định bảo vệ dữ liệu cá nhân. Người học tin cơ chế sai sẽ đánh giá sai khi nào an toàn.",
+      "nguon": null,
+      "de_xuat": "Đổi hậu quả thành chuyện thật: khách hỏi ảnh căn cước của mình đã gửi cho ai, bạn không trả lời được nơi nó được lưu và ai đọc được; hoặc công ty phát hiện vi phạm quy định.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Thông tin nào nên coi là không dán",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói dữ liệu 'đi khỏi máy bạn, không lấy lại được' nhưng không giải thích đi đâu và vì sao đó là rủi ro (lưu trữ phía nhà cung cấp, chính sách huấn luyện, người duyệt), cũng không nhắc khung pháp lý về dữ liệu cá nhân; 'vì sao' chỉ được nêu. Cả bài chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và paragraph 'Dán vào là gửi cho một bên thứ ba' giải thích dữ liệu được lưu ở đâu, ai có thể đọc; thêm heading cho phần đối chiếu chỗ AI bịa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items",
+      "quote": "Bước 4 - Đối chiếu từng chi tiết AI nêu với giấy gốc; chỗ nào không có thì bỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước cuối chép lại gần nguyên flow ở sections[5] và keyTakeaways; list đứng sát closing là hai khối liệt kê liền nhau.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph thêm góc nhìn (ví dụ khi nào nên dừng hẳn và không hỏi AI).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hãy nghĩ tới tiệm photo: bạn đưa bản photo cho người lạ thì che phần họ không cần thấy.",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh lẫn lộn: ở tiệm photo người ta cần thấy chính trang giấy để chụp, nên 'che số, họ tên, địa chỉ trên bản photo' không phải việc ai làm ở tiệm; cột 'Photo giấy tờ đưa cho tiệm' trong bảng không khớp với intro 'đưa bản photo cho người lạ'.",
+      "nguon": null,
+      "de_xuat": "Đổi sang hình ảnh quen hơn: gọi tổng đài hỏi luật sư, bạn kể tình huống mà không đọc số căn cước của khách.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items",
+      "quote": "Chi tiết đời sống: ai ở cùng, lý do bán, tình trạng vay nợ.",
+      "loai": "su-pham",
+      "vi_sao": "Paragraph ngay trước đó đã liệt kê gần đủ các nhóm này; list lặp lại thay vì thêm ý, và paragraph→list→flow là chuỗi liệt kê dài trước khi có lập luận.",
+      "nguon": null,
+      "de_xuat": "Gộp list vào paragraph hoặc dùng list để phân biệt 'dễ nhận ra' và 'dễ quên' cùng ví dụ kết hợp nhiều chi tiết thành nhận diện.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy tắc 'nếu một người đọc xong tìm ra được đúng khách thì chưa che' và aiLab tìm chỗ AI bịa sau khi che dạy đúng hai rủi ro tách biệt: lộ dữ liệu và lấp chỗ trống.",
+  "giong_van": "Câu tự nhiên, ví dụ gần nghề môi giới; quiz có nhiễu là sai lầm thật, nhưng thân bài thiếu heading và lặp quy trình hai lần."
+}

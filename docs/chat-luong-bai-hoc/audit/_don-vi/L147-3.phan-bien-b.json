@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "ai-viet-nhan-xet-duoi-bieu-do-doi-chieu-tung-con-so",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Ý 'từ phóng đại là một kiểu sai' có dạy, nói thẳng: keyTakeaways[3] ghi 'Từ phóng đại (\"vọt\", \"sụp\") cũng là một kiểu sai.' keyTakeaways không phải dữ liệu ẩn. components/LessonPageClient.tsx hiện toàn bộ mảng này trong khối 'Key Takeaways' của trang bài học (dòng 542-552), và flow sections[4].steps[1] bảo người học gạch chân 'mỗi từ chỉ xu hướng' như một khẳng định cần dò. Câu hỏi cũng tự nói 'đúng số', nên chỉ cần đọc kỹ câu hỏi là loại được ba phương án nhiễu. Chỗ đúng duy nhất trong lời buộc là một lệch nhỏ về cách sắp xếp: heading sections[2] nói 'Ba kiểu lỗi' mà không có từ phóng đại. Đó là vấn đề bố cục mức Low, không phải nội dung không được dạy mức High.",
+    "bang_chung": "grep 'phóng đại|vọt' trong lessons-data/ai-viet-nhan-xet-...json: có ở keyTakeaways[3], quiz[4] và lời giải thích. LessonPageClient.tsx:542-552 render lesson.keyTakeaways.map(...) cho mọi phần tử. Flow detail: \"Mỗi con số, mỗi từ chỉ xu hướng và mỗi chữ 'vì' đều là một khẳng định cần dò.\""
+  },
+  {
+    "slug": "giao-dashboard-cho-dong-nghiep-ghi-nguon-ngay-cap-nhat-va-gioi-han",
+    "where": "quiz[3].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng là thân bài không dạy ghi 'cách tính'. Cụm từ này chỉ có trong chính phương án và lời giải thích của quiz[3]. Ghi chú mà bài dạy gồm nguồn, ngày cập nhật, giới hạn và đầu mối (diagram, flow, summary.formula). whyItMatters nêu vấn đề 'hai người hiểu khác nhau về cùng một ô chỉ số' nhưng không mục nào giải quyết nó. Lại có chỗ làm câu hỏi yếu thêm: bài dạy rằng khi 'số có vẻ lệch' thì ghi chú cần ghi đầu mối (diagram[3], flow 'Ghi đầu mối: tên người và kênh liên hệ khi số có vẻ lệch'). Vậy theo chính bài, phương án nhiễu 'Số điện thoại của bạn để họ gọi' khớp với tình huống này. Hạ xuống Medium, không để High: đáp án được chọn đúng trong thực tế (so nguồn và định nghĩa chỉ số là bước đầu tiên khi đối chiếu số liệu). Nửa 'tên nguồn' của nó cũng có dạy, nên người hiểu bài vẫn chọn được, chỉ là bài không dạy đủ cơ sở cho phần 'cách tính'.",
+    "bang_chung": "grep 'cách tính' trong lessons-data/giao-dashboard-...json chỉ ra 2 chỗ: quiz[3].options[1] và quiz[3].explanation. grep 'định nghĩa': 0 kết quả. diagram[3]: 'Đầu mối: hỏi ai khi số có vẻ lệch'."
+  }
+]

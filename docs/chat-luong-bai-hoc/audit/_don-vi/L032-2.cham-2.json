@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "ung-dung-gia-va-tep-dinh-kem-doc-hai",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 3, "T6": 3},
+    "total": 75,
+    "critical": false,
+    "ly_do_chinh": "Đúng và có cơ chế (người gác cổng của kho, Trợ năng thấy mọi ứng dụng, macro chạy với quyền người dùng), nhưng phần macro bỏ qua việc Office chặn macro từ tệp tải về internet từ 2022 và ngầm cho rằng chỉ .docm/.xlsm chứa macro (.doc/.xls cũng có), 'diệt virus không nhận ra ứng dụng mới' nói quá. Chỉ hai heading, câu 'cài cái này để tiếp tục' lặp ở bốn trường; quiz có hai câu đáp án đúng ngắn hẳn nhất (quiz[1] 44 ký tự so với 56–62)."
+  },
+  {
+    "slug": "trang-dang-nhap-gia-va-ma-otp",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+    "total": 72.5,
+    "critical": false,
+    "ly_do_chinh": "Cơ chế trang giả đứng giữa (AiTM) và phiên đăng nhập được giải thích từng bước, exercise endswith khớp nhãn tên miền chạy đúng (starter trượt, solution khớp); nhưng bài có mã mà quiz không có câu đọc mã, quiz[4] về ổ khoá https không được dạy trong thân bài, và quiz[0]/quiz[4]/practicePrompt có đáp án đúng ngắn nhất. Vài chỗ quá tay: 'nạn nhân đều đã bật xác thực hai lớp', push có số khớp 'khó lừa hơn' trong bảng 'trước một trang giả' dù số khớp không chặn AiTM; câu 'OTP không biết được gõ vào đâu' lặp ở bốn trường."
+  }
+]

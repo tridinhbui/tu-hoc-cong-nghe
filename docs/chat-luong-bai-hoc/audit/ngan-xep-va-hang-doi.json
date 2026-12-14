@@ -1,0 +1,127 @@
+{
+  "slug": "ngan-xep-va-hang-doi",
+  "id": 244,
+  "unit": "L019-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].code",
+      "quote": "console.log(hangDoi.shift(), hangDoi.shift()); // a b",
+      "loai": "ma",
+      "vi_sao": "Ví dụ hàng đợi dùng Array.shift - chính cách cài 'mảng thường, lấy đầu phải dịch mọi phần tử' mà comparison ngay trên và summary.commonMistake gọi là sai lầm; caption không báo đây là bản minh hoạ chậm, vi phạm chuẩn mục 4.9 (nhất quán giữa lời và mã).",
+      "nguon": null,
+      "de_xuat": "Caption nói rõ shift() dịch phần tử nên O(n), hoặc thêm vài dòng hàng đợi dùng chỉ số đầu (head) để đối chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Trình duyệt thực ra có hai hàng đợi với thứ tự ưu tiên khác nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo đặc tả HTML, vòng lặp sự kiện có một hoặc nhiều task queue cộng với microtask queue; 'hai hàng đợi' là đơn giản hoá nêu như sự thật, và thứ tự giữa các task queue do trình duyệt chọn.",
+      "nguon": null,
+      "de_xuat": "Viết 'ít nhất hai loại hàng đợi (task và microtask)' và giữ ý: bên trong mỗi hàng vẫn vào trước ra trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].right.text",
+      "quote": "Giữ hai chỉ số đầu và cuối, và cho chúng quay vòng khi chạm cuối mảng.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế hàng đợi vòng chỉ được nêu một câu: không có phép chia lấy dư, không nói cách phân biệt đầy/rỗng, không nêu độ phức tạp O(1) so với O(n) bằng ký hiệu (chuẩn mục 4.5 cho bài cấu trúc dữ liệu).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau comparison đi từng bước một hàng đợi vòng 4 ô (đầu = (đầu+1) % n) và nêu chi phí thời gian/bộ nhớ của từng thao tác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Ngăn xếp lời gọi hàm: mỗi lượt gọi đẩy một khung lên, hàm xong thì gỡ ra.",
+      "loai": "su-pham",
+      "vi_sao": "Mục 'Ngăn xếp' chỉ có một list bốn ví dụ, không đoạn nào giải thích vì sao các bài toán đó cần đúng thứ tự vào sau ra trước, cũng không đi từng bước thuật toán kiểm ngoặc trước khi tới bài tập.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph sau list nói điểm chung (việc mở gần nhất phải xong trước) và đi tay chuỗi \"([)]\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "chúng ẩn dưới rất nhiều thứ bạn đã gặp",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead gần như cùng một câu (cùng liệt kê tràn ngăn xếp, nút quay lại, vòng lặp sự kiện, xử lý nền); ý 'Chính sự hạn chế ... làm hữu ích' còn lặp ở diagram, callout, quiz[0].explanation, keyTakeaways và feynman.oneLiner.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (vd. hợp đồng thao tác) thay vì chép whyItMatters.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Ngăn xếp cho phép những thao tác nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code và exercise nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra (chuẩn mục 5.1); câu đầu và câu 4 là câu định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu 'Đoạn mã push a,b,c rồi pop/shift in ra gì?' trong rào ```.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao đảo ngược quy tắc lồng nhau lại là bài toán ngăn xếp?",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm 'đảo ngược quy tắc lồng nhau' không có nghĩa rõ và thân bài không dùng; ý thật là 'kiểm tra ngoặc lồng nhau'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Vì sao kiểm tra dấu ngoặc lồng nhau là bài toán ngăn xếp?'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.swapped.text",
+      "quote": "nên khách bấm một lần mà mất sạch những gì mình vừa viết",
+      "loai": "su-pham",
+      "vi_sao": "Hoàn tác thao tác cũ nhất không xoá những gì vừa viết; nó gỡ thay đổi đầu tiên trong khi các thay đổi mới vẫn còn - hậu quả mô tả không khớp cơ chế.",
+      "nguon": null,
+      "de_xuat": "Viết 'bấm Quay lại thì mất thay đổi đầu tiên chứ không phải thay đổi vừa làm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10].code",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in 'c b' và 'a b', khớp chú thích trong mã."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: starter in true cho \"([)]\" và \"}{\", trượt 2/6 dòng; sửa vặt (dem<0 thì false) vẫn trượt \"([)]\", nên phải dùng ngăn xếp."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra khớp expectedOutput từng dòng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung 'định nghĩa bằng thao tác, không bằng cách cài' rõ, bài tập kiểm ngoặc trượt-trước-qua-sau và scenario gắn với tính năng thật.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ quen thuộc; nhưng heading phần lớn là nhãn và ý 'hạn chế là ưu điểm' bị nhắc lại ở năm chỗ."
+}

@@ -1,0 +1,33 @@
+{
+  "unit": "L132-1",
+  "claims": [
+    {
+      "slug": "ai-tom-tat-thay-nguoi-doc-dai",
+      "where": "quiz[2].explanation (cùng tiền đề: quiz[2].options[0] - đáp án được chấm đúng; keyTakeaways[1]; sections[1].rows[2][2]; sections[5].items[1])",
+      "quote": "Khi chuỗi dài, tin ở đầu dễ bị bỏ sót, mà điều kiện khách nêu lúc đầu thường quan trọng nhất.",
+      "claim": "Khi tóm tắt chuỗi dài, mô hình dễ bỏ sót thông tin ở ĐẦU chuỗi.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://arxiv.org/abs/2307.03172v3",
+          "trich": "performance is often highest when relevant information occurs at the beginning or end"
+        },
+        {
+          "url": "https://aclanthology.org/2024.tacl-1.9.pdf",
+          "trich": "Lost in the Middle (Liu và cộng sự, TACL 2024): hiệu năng giảm ở giữa ngữ cảnh"
+        },
+        {
+          "url": "https://aclanthology.org/2025.naacl-long.442",
+          "trich": "LLMs faithfully summarize the beginning and end of documents but neglect middle content"
+        },
+        {
+          "url": "https://preview.aclanthology.org/author-page-yu-wang-polytechnic/2025.findings-emnlp.846.pdf",
+          "trich": "Rahimi và cộng sự (Findings EMNLP 2025): LLM dùng nội dung mọi vị trí tốt hơn giả định"
+        }
+      ],
+      "de_xuat": "Sửa thành: \"Khi chuỗi dài, tin nằm ở giữa dễ bị bỏ sót nhất; một điều kiện khách nêu từ sớm rồi bị nhiều tin sau che lấp cũng có thể rơi mất, mà điều kiện ấy thường quan trọng nhất.\" Sửa đồng bộ quiz[2].options[0] (vd. \"Bỏ sót điều kiện đã thỏa thuận nằm lẫn giữa chuỗi\"), keyTakeaways[1] (\"bỏ sót điều ở giữa chuỗi\"), sections[1].rows[2][2] (\"Bỏ sót tin giữa chuỗi\"). sections[5].items[1] (nhờ AI liệt kê điều kiện khách nêu) vẫn là lời khuyên tốt, có thể giữ nhưng bỏ ngụ ý 'đầu chuỗi là chỗ yếu'. Giữ nguyên vị trí đáp án (correct), chỉ sửa chữ.",
+      "ghi_chu": "Bằng chứng chính (Liu 2023/TACL 2024 với QA nhiều tài liệu và truy xuất key-value; Wan 2025 NAACL riêng cho tóm tắt dài) đều cho đường cong chữ U: đầu và cuối được dùng tốt nhất, GIỮA bị bỏ sót. Tóm tắt còn có 'lead bias' thiên về phần đầu. Có phản biện (Rahimi 2025) cho rằng hiệu ứng giữa bị phóng đại, nhưng không nghiên cứu nào nói phần ĐẦU là chỗ dễ sót nhất. Mức High vì đáp án được chấm đúng của quiz[2] dựa trên tiền đề này; lời khuyên thực hành (kiểm điều kiện khách nêu) không gây hại nên không xếp Critical. Ngoại lệ thực tế duy nhất là công cụ cắt bớt đầu chuỗi khi vượt cửa sổ ngữ cảnh - nếu bài muốn nói điều đó thì phải nêu rõ là do cắt bớt, không phải do mô hình."
+    }
+  ]
+}

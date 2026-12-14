@@ -1,0 +1,122 @@
+{
+  "slug": "freelancer-tom-tat-brief-roi-rac-thanh-mot-trang",
+  "id": 2221,
+  "unit": "L104-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[8].segments[1].text",
+      "quote": "Khổ giấy: A3, in ngang.",
+      "loai": "dap-an",
+      "vi_sao": "Đề bài nói khách chỉ nhắn 'khổ A3'; 'in ngang' là chi tiết AI tự thêm, đúng loại lỗi bài dạy phải bắt ('Dòng nào không tìm được là AI tự thêm'), nhưng đoạn này không có trường error nên người học gắn cờ nó bị chấm là gắn nhầm. Tương tự segments[4] 'Khách sẽ gửi logo của nhà xuất bản' - khách chỉ nói 'sẽ gửi logo'. AiLabBlock chỉ cho phép tối đa 1 cờ nhầm, nên người học bắt đủ cả hai chỗ tự thêm này thì bị đánh trượt.",
+      "nguon": null,
+      "de_xuat": "Thêm error cho segments[1] (hoặc bỏ 'in ngang') và bỏ 'của nhà xuất bản' khỏi segments[4] (hoặc đánh dấu error).",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "vì khách thường ngầm hiểu điều đó khi nhắn",
+      "loai": "quiz",
+      "vi_sao": "Mệnh đề nối vào phương án không có nghĩa trong câu hỏi về phát hiện AI bỏ sót ý - chỉ để kéo dài phương án, đọc là thấy vô lý.",
+      "nguon": null,
+      "de_xuat": "Bỏ mệnh đề, kéo dài bằng sai lầm thật: 'Đọc riêng trang tóm tắt, thấy trôi chảy và đủ các mục cố định là coi như đủ ý'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "vì AI ít khi bỏ sót ý",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là khách thêm yêu cầu, không liên quan AI bỏ sót; mệnh đề độn làm phương án lạc đề và trái chính bài (bài nói AI hay điền/bỏ sót).",
+      "nguon": null,
+      "de_xuat": "Thay bằng lý do người học thật dùng: '...vì việc thêm nhỏ, không đáng gửi lại cả trang'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Chi tiết AI suy ra từ giọng nói của khách nên có thể giữ lại",
+      "loai": "quiz",
+      "vi_sao": "Brief qua tin nhắn chữ, không có 'giọng nói'; phương án nhiễu bị loại ngay vì không khớp bối cảnh.",
+      "nguon": null,
+      "de_xuat": "Thay bằng: 'Chi tiết AI ước từ mức giá phổ biến của việc này nên có thể giữ làm tham khảo'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[0]",
+      "quote": "Việc cần làm và số sản phẩm.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền sau comparison, không có câu dẫn nói đây là các mục của trang xác nhận - vi phạm luật hình dạng 1 và người đọc phải đoán list liệt kê gì.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph nối: 'Một trang xác nhận đủ dùng có năm mục:'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Khi bạn thuê thợ sửa nhà, thợ ghi ra giấy",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính (tờ giấy của thợ sửa nhà) chỉ nằm trong khối feynman bị gập vào 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Đưa phép so sánh vào paragraph sau heading đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.c.text",
+      "quote": "Không có trang nào ghi, hai bên cãi nhau",
+      "loai": "bien-tap",
+      "vi_sao": "Nút kết c dùng chung cho cả nhánh b ('Im lặng, tự gánh việc thêm') - ở nhánh đó trang đã được cập nhật và khách đã xác nhận, nên 'không có trang nào ghi' sai với chính đường đi.",
+      "nguon": null,
+      "de_xuat": "Tách thành hai kết xấu riêng, hoặc viết c sao cho đúng cả hai nhánh (vấn đề là giá chưa được nói rõ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "hạn thứ Sáu 10/10",
+      "loai": "bien-tap",
+      "vi_sao": "10/10/2026 là thứ Bảy (10/10/2025 mới là thứ Sáu); bài viết cho 2026 nên ngày và thứ không khớp, dễ làm người học tưởng đó là chỗ AI sai.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'thứ Sáu 9/10' hoặc bỏ thứ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "AI hay điền chỗ trống bằng điều nghe hợp lý.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu callout gần trùng nguyên văn quiz[2].explanation ('AI hay điền chỗ trống bằng chữ nghe hợp lý'); keyTakeaways và summary cũng lặp cùng ý.",
+      "nguon": null,
+      "de_xuat": "Viết lại một trong hai vị trí để thêm góc nhìn (vd. vì sao mô hình điền chỗ trống).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài dạy đúng thói quen đối chiếu từng dòng với tin gốc và xử lý mâu thuẫn bằng cách hỏi khách, kèm bước xoá thông tin cá nhân trước khi dán vào AI.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên; hai heading cuối là nhãn ('Thử ngay...', 'Cách giao việc cho AI') chứ không thành mạch lập luận."
+}

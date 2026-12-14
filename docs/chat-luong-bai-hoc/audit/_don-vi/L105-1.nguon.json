@@ -1,0 +1,46 @@
+{
+  "unit": "L105-1",
+  "claims": [
+    {
+      "slug": "freelancer-hoi-khach-cu-xin-loi-gioi-thieu",
+      "where": "sections[7].text",
+      "quote": "Đánh giá có thưởng có thể vi phạm quy định của nền tảng đăng tải",
+      "claim": "Đánh giá đổi lấy giảm giá/quà có thể vi phạm quy định của nền tảng nơi đăng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/contributionpolicy/answer/7400114", "trich": "Reviews or ratings that have been paid for, directly or in kind."},
+        {"url": "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers", "trich": "express or implied requirement that the reviews have to express a particular sentiment"},
+        {"url": "https://transparency.meta.com/policies/community-standards/spam/", "trich": "Offering to provide anything of monetary value in exchange for engagement"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể nêu một ví dụ cụ thể: Google Maps cấm hẳn đánh giá được trả tiền hoặc đổi bằng ưu đãi và gỡ các đánh giá đó.",
+      "ghi_chu": "Google (chính sách nội dung đóng góp trên Maps) cấm rõ việc đưa tiền, giảm giá hay hàng/dịch vụ miễn phí để đổi lấy đánh giá; nội dung như vậy bị gỡ. Ở Mỹ, quy tắc của FTC (16 CFR 465, có hiệu lực từ 21/10/2024) cấm khuyến khích đi kèm điều kiện đánh giá phải tích cực. Đó đúng là trường hợp 'giảm giá nếu khách viết đánh giá tốt' trong bài. Trang chính sách Spam của Meta cấm trao giá trị tiền bạc để đổi lấy tương tác; trang đó không nhắc tới đánh giá. Chưa mở được điều khoản của Upwork và Fiverr (bị chặn HTTP 403), chưa kiểm Behance. Hết hạn mức tìm kiếm nên các trang được mở trực tiếp. Chữ 'có thể' trong bài là cách nói thận trọng và khớp với các nguồn đã kiểm."
+    },
+    {
+      "slug": "freelancer-hoi-khach-cu-xin-loi-gioi-thieu",
+      "where": "quiz[2].explanation",
+      "quote": "trong một số nơi còn bị cấm theo quy định của nền tảng",
+      "claim": "Đổi giảm giá lấy đánh giá tốt bị một số nền tảng cấm.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/contributionpolicy/answer/7400114", "trich": "Reviews or ratings that have been paid for, directly or in kind."}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Cùng căn cứ với sections[7]. Ít nhất Google Maps cấm rõ, nên chữ 'một số nơi' là đúng."
+    },
+    {
+      "slug": "freelancer-hoi-khach-cu-xin-loi-gioi-thieu",
+      "where": "sections[5].parts[2].options[0].feedback",
+      "quote": "Đổi ưu đãi lấy lời khen làm đánh giá mất giá trị, và một số nền tảng cấm việc này.",
+      "claim": "Một số nền tảng cấm đổi ưu đãi lấy lời khen.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/contributionpolicy/answer/7400114", "trich": "Reviews or ratings that have been paid for, directly or in kind."}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Cùng căn cứ với sections[7]."
+    }
+  ]
+}

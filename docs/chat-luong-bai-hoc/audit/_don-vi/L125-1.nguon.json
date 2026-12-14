@@ -1,0 +1,54 @@
+{
+  "unit": "L125-1",
+  "claims": [
+    {
+      "slug": "neu-thi-dieu-kien-don-gian-cho-viec-hang-ngay",
+      "where": "sections[8].text",
+      "quote": "Zapier, Make, n8n hay Power Automate đều có bước rẽ nhánh theo điều kiện.",
+      "claim": "Bốn công cụ đều có bước rẽ nhánh theo điều kiện.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.zapier.com/hc/en-us/articles/8496288555917-Add-branching-logic-to-Zaps-with-Paths", "trich": "Paths: Professional, Team, Enterprise; Free plan marked as not included"},
+        {"url": "https://help.make.com/router", "trich": "Each route processes the data differently according to the condition you set."},
+        {"url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.switch/", "trich": "Switch node routes items to outputs by rules"},
+        {"url": "https://learn.microsoft.com/en-us/power-automate/add-condition", "trich": "Use a condition to specify that a cloud flow performs ... tasks"}
+      ],
+      "de_xuat": "Giữ câu; có thể thêm một vế: ở Zapier, bước Paths cần gói trả phí (Professional trở lên), gói Free không có.",
+      "ghi_chu": "Câu trong bài không nói về gói miễn phí nên vẫn đúng. Trang trợ giúp Zapier ghi Paths chỉ có ở Professional/Team/Enterprise, không có ở Free. Gói Free của Make: trang giá không nói rõ router có hay không (chỉ ghi router không tính credit); chưa xác minh được từ nguồn chính thức. Đã hết quota WebSearch nên chỉ mở trực tiếp các trang tài liệu chính thức."
+    },
+    {
+      "slug": "rai-nhanh-khi-dieu-kien-khong-ai-nghi-toi",
+      "where": "quiz[3].explanation (cùng ý ở keyTakeaways[4])",
+      "quote": "Phần lớn công cụ dừng ở nhánh khớp đầu tiên.",
+      "claim": "Phần lớn công cụ tự động hoá chỉ chạy nhánh khớp đầu tiên.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://help.zapier.com/hc/en-us/articles/8496288555917-Add-branching-logic-to-Zaps-with-Paths", "trich": "branches run as long as their rules are satisfied (left to right)"},
+        {"url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.switch/", "trich": "send the data to the first output matching the conditions (turned off)"},
+        {"url": "https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-control-flow-switch-statement", "trich": "When the switch action runs, only one case should match the result."},
+        {"url": "https://help.make.com/router", "trich": "Routes are processed sequentially, not in parallel"}
+      ],
+      "de_xuat": "Sửa thành: 'Tuỳ công cụ: có công cụ chỉ chạy nhánh khớp đầu tiên (n8n Switch mặc định), có công cụ chạy mọi nhánh khớp (Zapier Paths). Vì vậy hãy viết điều kiện không chồng lấn, hoặc quyết định rõ thứ tự ưu tiên.' Sửa keyTakeaways[4] tương tự ('luồng có thể dừng ở nhánh khớp đầu tiên, hoặc chạy mọi nhánh khớp, tuỳ công cụ').",
+      "ghi_chu": "Zapier Paths chạy MỌI nhánh có điều kiện thoả, lần lượt từ trái sang phải - đúng phương án 'Vào cả hai nhánh cùng lúc' mà quiz coi là sai. n8n Switch mặc định gửi tới đầu ra khớp đầu tiên, có tuỳ chọn gửi tới mọi đầu ra khớp. Power Automate Switch chỉ so bằng và các case phải duy nhất nên không có chuyện nhiều case khớp. Make Router: tài liệu đã mở chỉ nói route xử lý tuần tự, không nói rõ bundle đi một hay mọi route khớp (theo hiểu biết chung là mọi route có filter thoả, nhưng chưa xác minh được từ trang đã mở). Câu hỏi quiz[3] có tiền đề 'luồng xét nhánh theo thứ tự' nên đáp án đã chấm vẫn bảo vệ được trong khung câu hỏi, nhưng câu khái quát trong explanation và keyTakeaways[4] dạy sai hành vi của Zapier: người học dựng Paths với điều kiện chồng lấn sẽ bị chạy hai nhánh. Bài tập exercise trong bài (first match thắng) là mô hình tự viết nên không bị ảnh hưởng."
+    },
+    {
+      "slug": "rai-nhanh-khi-dieu-kien-khong-ai-nghi-toi",
+      "where": "quiz[1].explanation",
+      "quote": "Không có nhánh còn lại thì luồng không biết làm gì, và nhiều công cụ đơn giản kết thúc lượt chạy ở đó.",
+      "claim": "Khi không nhánh nào khớp và không có nhánh mặc định, mục đó không được xử lý tiếp (dừng/bỏ qua).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.switch/", "trich": "Fallback Output None: Ignore the item. This is the default behavior."},
+        {"url": "https://help.zapier.com/hc/en-us/articles/8496288555917-Add-branching-logic-to-Zaps-with-Paths", "trich": "A fallback branch will run if no other path branch's rules are met."},
+        {"url": "https://help.make.com/filtering", "trich": "If not, their processing will be terminated."},
+        {"url": "https://help.make.com/router", "trich": "processes data that doesn't fit the condition of all other routes"},
+        {"url": "https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-control-flow-switch-statement", "trich": "If no cases match ... the actions in the default section are run."}
+      ],
+      "de_xuat": "Giữ. Có thể bổ sung rằng Zapier Paths, Make Router, n8n Switch đều có tuỳ chọn nhánh fallback để bật, còn Power Automate Switch luôn có case Default.",
+      "ghi_chu": "n8n mặc định bỏ qua item không khớp; Make: bundle không qua filter bị dừng xử lý, có fallback route để hứng; Zapier có fallback branch, tài liệu ngụ ý không có fallback thì không nhánh nào chạy (không ghi nguyên văn). Power Automate/Logic Apps Switch luôn có Default (rỗng thì không làm gì). Chữ 'có thể dừng lại' ở đáp án và 'nhiều công cụ' ở lời giải là cách nói đủ thận trọng."
+    }
+  ]
+}

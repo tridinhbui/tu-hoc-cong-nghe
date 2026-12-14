@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "giu-ba-gio-tap-trung-moi-tuan",
+    "where": "explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu bị buộc không phải khẳng định không điều kiện. Nó viết 'không TỰ thấy lịch của bạn' rồi nối ngay bằng điều kiện 'công cụ chỉ làm được những gì bạn cho nó làm'. Vế đó đúng cả với trợ lý gắn lịch như Copilot trong Outlook hay Gemini trong Calendar: chúng chỉ đọc được lịch khi người dùng hoặc tổ chức đã cấp quyền. Tình huống mở đầu cũng tự giới hạn bối cảnh: 'bạn nhờ AI: Xếp cho tôi thời gian tập trung. Bạn chưa đưa danh sách cuộc họp'. Đó là một phiên chat không có dữ kiện, và toàn bài (comparison, aiLab, commonMistake) xoay quanh chuyện dán danh sách vào chat. Callout bảo mật ('chỉ dán ... vào công cụ AI công ty đã duyệt') cũng giả định cách dán, không giả định công cụ có kết nối, nên không mâu thuẫn. Phương án 4 ('trả về đúng lịch tuần của bạn nhưng đã sắp xếp lại giờ') vẫn là nhiễu hợp lệ trong bối cảnh đề bài nêu, và phương án được chọn vẫn rõ ràng là đáp án tốt nhất. Còn lại một chút chưa chính xác: câu 'không thể huỷ cuộc họp nào' nói gọn quá với công cụ dạng agent đã được cấp quyền ghi. Có thể thêm 'nếu bạn chưa kết nối lịch', nhưng đây là chuyện tinh chỉnh câu chữ, không phải lỗi mức High.",
+    "bang_chung": "Trích chính bài trong lib/lessons-data/giu-ba-gio-tap-trung-moi-tuan.json. openingQuestion: 'Bạn chưa đưa danh sách cuộc họp. Điều gì rất dễ xảy ra?'. explanation: 'Nó không tự thấy lịch của bạn ...; công cụ chỉ làm được những gì bạn cho nó làm.'. callout: 'Chỉ dán tên cuộc họp, độ dài và mục đích chung vào công cụ AI công ty đã duyệt'. Lần phản biện này không tra nguồn web nào (không có URL)."
+  }
+]

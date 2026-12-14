@@ -1,0 +1,25 @@
+{
+  "unit": "L138-2",
+  "claims": [
+    {
+      "slug": "dan-thong-bao-loi-cho-ai-can-kem-nhung-gi",
+      "where": "quiz[2].explanation (câu \"Ngoài đoạn lỗi, bổ sung nào giúp AI nhất?\"; distractor quiz[2].options[2])",
+      "quote": "Lời hứa thưởng không đổi chất lượng trả lời.",
+      "claim": "Hứa thưởng/khen trong prompt không làm thay đổi chất lượng trả lời của mô hình hiện hành.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://arxiv.org/abs/2508.00614",
+          "trich": "Threatening or tipping a model generally has no significant effect on benchmark performance."
+        },
+        {
+          "url": "https://arxiv.org/abs/2508.00614",
+          "trich": "Prompt variations can significantly affect performance on a per-question level."
+        }
+      ],
+      "de_xuat": "Giữ nguyên. Nếu muốn chính xác hơn: \"Lời hứa thưởng nhìn chung không làm câu trả lời tốt hơn.\"",
+      "ghi_chu": "Wharton Prompting Science Report 3 (Meincke, Mollick, Mollick, Shapiro; arXiv 2508.00614, nộp 01/08/2025) đo trên GPQA và MMLU-Pro: hứa thưởng hay đe doạ nhìn chung không có hiệu ứng đáng kể lên điểm; ở từng câu riêng lẻ kết quả có dao động nhưng không đoán trước được là tốt lên hay xấu đi. Câu trong bài hơi tuyệt đối (\"không đổi\") nhưng đúng về thực chất và đúng với vai trò distractor. Bsharat et al. 2023 (arXiv 2312.16171, LLaMA-1/2, GPT-3.5/4) thường được dẫn là ủng hộ việc hứa tip; trang tóm tắt đã mở không nhắc tới tip nên không dùng làm nguồn. Hết hạn mức WebSearch trong lượt này; chỉ mở trực tiếp hai trang arXiv."
+    }
+  ]
+}

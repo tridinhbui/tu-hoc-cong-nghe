@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "do-thoi-gian-truoc-khi-lap-ke-hoach-hoc",
+    "where": "quiz[1].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi 'Khoảng thời gian nào hay bị tính nhầm là dùng được?' không có 'nhất'. Chính bài liệt kê buổi tối sau khi xong việc là khoảng bị tính nhầm, và ví dụ thực tế trung tâm của bài (kế hoạch 10 giờ dựng trên các buổi tối, đo ra 3 giờ) lấy đúng buổi tối làm minh hoạ. Người học bám sát bài sẽ chọn phương án này và bị chấm sai; lời giải chỉ nói về khoảng cắt vụn, không bác bỏ buổi tối. Phương án 'Thời gian di chuyển' yếu hơn vì bài không bàn tới, nhưng phương án buổi tối thì đủ để câu này có hai đáp án đúng. Đây là quiz có chấm điểm.",
+    "bang_chung": "lessons-data/do-thoi-gian-truoc-khi-lap-ke-hoach-hoc.json: explanation 'bốn mươi phút sau bữa tối khi đầu đã hết pin'; realWorldExample 'tính ra buổi tối nào cũng rảnh hai tiếng... các buổi tối thì hoặc bị việc gấp hoặc đã hết sức tập trung'; quiz[1].explanation chỉ nói 'Mười lăm phút giữa hai cuộc họp...'"
+  },
+  {
+    "slug": "tu-dong-hoa-thoi-quen-hoc",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Cách nào giảm được số quyết định...' hỏi về khả năng chứ không hỏi cách nào tốt nhất, mà lời giải lại nói hai nhiễu 'đều giúp'. Vậy theo chính bài, ba phương án đều đúng về mặt chữ. Lộ trình ghi rõ nội dung từng buổi bỏ đúng câu hỏi 'học gì'. Tôi hạ xuống Medium vì đáp án được key rõ ràng là phương án hay nhất và lời giải nêu được lý do (bỏ thêm bước 'để sẵn thứ cần mở'). Người học giỏi vẫn chọn đúng nếu đọc câu hỏi là 'tốt nhất'. Lỗi nằm ở câu hỏi thiếu chữ 'nhất', không phải ở kiến thức.",
+    "bang_chung": "quiz[0].question 'Cách nào giảm được số quyết định trong một buổi học?'; explanation 'Lộ trình cả tháng và khoá học có cấu trúc đều giúp, nhưng chúng bỏ sót phần khó nhất'; options[1] 'nội dung cụ thể của từng buổi'"
+  },
+  {
+    "slug": "tu-dong-hoa-thoi-quen-hoc",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lỗi có thật trong cách viết: câu mở đầu không có 'chủ yếu', còn lời giải lại xác nhận cả ba nhiễu 'đều có thật'. Nhưng mức High bị thổi phồng, vì ba lẽ. (1) Câu mở đầu chỉ mang tính hình thành: OpeningQuestionBlock nhận correct và explanation để hiện phản hồi ngay trong bài, không chảy vào quiz_score. (2) Tiền đề 'kế hoạch học TỐT' đã loại bớt nhiễu 'mục tiêu quá tham vọng'. (3) Lời giải tự xếp thứ tự rõ ràng ('lý do thứ hai') và đưa ra phản ví dụ (người ta dừng khi mục tiêu vẫn vừa sức, nội dung vẫn dễ). Nên đây là khung câu hỏi best-answer bị diễn đạt thiếu, không phải đáp án sai.",
+    "bang_chung": "components/LessonPageClient.tsx dòng 294-300: <OpeningQuestionBlock question options correct={lesson.correctOption} explanation /> (không có lệnh ghi điểm); openingQuestion 'Vì sao một kế hoạch học tốt vẫn hay dừng'; explanation 'Ba việc kia đều có thật... nhưng chúng là lý do thứ hai'"
+  },
+  {
+    "slug": "chong-quen-giu-lai-thu-da-hoc",
+    "where": "openingOptions[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi nói rõ 'xem lại một nội dung VỪA học'. Phương án 1 mô tả đúng cơ chế mà chính bài dạy ở hai chỗ: ngay sau khi học thì nội dung còn nguyên, nên cảm giác hiểu không phản ánh việc nhớ lâu. Theo khung storage strength / retrieval strength của Bjork, đây cũng là một lời giải thích chuẩn về ảo giác đã nắm được, vì retrieval strength tạm thời cao làm thổi phồng judgment of learning. Phương án 1 và đáp án được key không loại trừ nhau, và lời giải không bác bỏ phương án 1. Tôi hạ xuống Medium vì câu mở đầu không chấm vào điểm.",
+    "bang_chung": "practicePrompt.explanation 'được tạo ra bởi việc nội dung vẫn còn nguyên trước mắt'; sections[3] 'Ôn dồn ngay sau khi học thì mọi thứ còn nguyên... cảm giác tốt cùng một trí nhớ ngắn'; OpeningQuestionBlock không ghi điểm (LessonPageClient.tsx 294-300)"
+  },
+  {
+    "slug": "chong-quen-giu-lai-thu-da-hoc",
+    "where": "quiz[1].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Vì sao ôn giãn cách hiệu quả hơn ôn dồn?' là câu hỏi về cơ chế khoa học. Văn liệu về hiệu ứng giãn cách có nhiều thuyết cùng tồn tại: deficient processing, encoding variability, study-phase retrieval (khớp với đáp án được key) và consolidation / reconsolidation (khớp với phương án 3, rằng khoảng nghỉ cho não thời gian củng cố). Phương án 3 vì vậy không phải một ngộ nhận như phương án 0 ('nhiều lần tiếp xúc hơn', bị bác vì hiệu ứng vẫn có khi số lần tiếp xúc bằng nhau). Phương án 3 là một giải thích được giới nghiên cứu bảo vệ, và lời giải không bác bỏ nó. Bài cũng không dạy vì sao thuyết củng cố sai. Tôi hạ xuống Medium vì lời diễn đạt 'sắp xếp lại thông tin' khá chung chung, và người học bám bài sẽ chọn đúng phương án được key. Lưu ý: tôi không tra được web vì lượt WebSearch đã hết, nên các nguồn dưới đây là trích dẫn từ văn liệu đã biết, không kèm URL.",
+    "bang_chung": "Smith & Scarf (2017), Frontiers in Psychology, 'Spacing Repetitions Over Long Timescales: A Review and a Reconsolidation Explanation'; Wickelgren (1972) consolidation account; Cepeda et al. (2006) Psychological Bulletin, tổng quan các thuyết giãn cách. Không kèm URL vì không xác minh được trực tuyến. quiz[1].explanation chỉ nói 'phải quên đi một phần thì lần lấy lại mới có giá trị'"
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "slug": "bien-ban-su-co-khong-do-loi",
+  "id": 167,
+  "unit": "L011-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Lựa chọn “Vì viết nhiều biên…” cũng đúng và là lợi ích phụ thật",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận một phương án nhiễu cũng đúng, trong khi câu hỏi \"Vì sao nên viết biên bản cho cả sự cố nhỏ?\" không giới hạn ở \"lý do chính\". Người hiểu bài chọn phương án đó vẫn bị chấm sai. Phương án \"Vì các sự cố nhỏ cộng lại cũng gây thiệt hại đáng kể\" cũng bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành \"lý do chính\" hoặc thay hai nhiễu bằng sai lầm thật (vd. \"sự cố nhỏ đã tự hết nên không còn gì để học\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì các cơ chế hoạt động tốt có thể được nhân rộng sang những phần khác",
+      "loai": "quiz",
+      "vi_sao": "Nhân rộng cái đã hoạt động là lý do chuẩn của mục \"what went well\" trong mẫu postmortem; lời giải không bác bỏ nó. Với câu hỏi \"Vì sao nên viết cả những gì đã diễn ra tốt?\" không giới hạn, đây là nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận thật, vd. \"Vì phần tốt giúp giảm nhẹ trách nhiệm của người gây sự cố\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Vì lỗi thường do nhiều nguyên nhân kết hợp nên khó quy cho một cá nhân nào",
+      "loai": "quiz",
+      "vi_sao": "Đây là lập luận cốt lõi của tư duy hệ thống (chính bài dạy ở mục \"Nguyên nhân không phải một cái\") và là một lý do thật để không đổ lỗi; explanation không bác bỏ nó. Nhiễu cũng đúng ở câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"lý do nào vẫn đứng vững cả khi có người thật sự làm sai\", hoặc thay nhiễu này.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Sự cố lớn hầu như luôn cần nhiều thứ hỏng cùng lúc: một thay đổi chưa được kiểm đủ, một cảnh báo bị tắt từ tháng trước, và một quy trình khôi phục không ai thử.",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật mà chép gần nguyên văn sections[5]; bài không có một biên bản/sự cố thật nào (vd. văn hoá postmortem không đổ lỗi đã được các công ty công bố).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một biên bản công khai có thật, nêu điều đội học được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Biên bản sự cố là nguồn học tập đắt nhất mà đội có - mỗi bản được trả bằng một lần hệ thống hỏng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở whyItMatters, lead và summary.keyIdea; opening explanation chép lại callout sections[2]. Lặp ý giữa các trường.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead và keyIdea để thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Câu này chuyển trọng tâm từ người sang cơ chế, và nó cho ra những việc làm được.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không giải thích bước nào khiến đổ lỗi làm thông tin biến mất, không nói thiên kiến nhìn lại (hindsight) ngoài một câu trong flow, không có mẫu khung biên bản (dòng thời gian, tác động, phát hiện, nguyên nhân góp phần, việc cần làm).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn giải thích chuỗi đổ lỗi → giấu chi tiết → sửa sai chỗ, và một khung biên bản mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Cả hai đều bị bỏ vì cùng một lý do: chúng không cấp bách.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Cả hai\" trỏ về list ở sections[10] nhưng đứng sau aiLab và flow, nên người đọc không biết \"cả hai\" là gì.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ: \"Ghi điều đã tốt và viết biên bản cho sự cố nhỏ đều bị bỏ vì...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].right.text",
+      "quote": "cùng cơ chế với thiên kiến hiện tại: việc không có chủ luôn thua việc gấp",
+      "loai": "su-pham",
+      "vi_sao": "Thuật ngữ \"thiên kiến hiện tại\" được dùng như đã biết, không giải thích trong bài (được dạy ở bài khác của chặng).",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu giải thích hoặc thuật ngữ gốc (present bias).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise; aiLab spotError và flow đọc kỹ, không có lỗi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab tìm lỗi trong bản nháp biên bản bám sát từng nguyên tắc của bài và cho phản hồi đúng chỗ.",
+  "giong_van": "Câu ngắn, giọng thực dụng, nhưng dùng CHỮ HOA để nhấn thay vì in đậm và bốn trường đầu lặp cùng một câu."
+}

@@ -1,0 +1,109 @@
+{
+ "slug": "freelancer-tin-nhac-thanh-toan-khong-lam-mat-long",
+ "id": 2228,
+ "unit": "L104-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 60.0,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[3].text",
+   "quote": "Thật ra số tiền chỉ tăng khi hợp đồng có ghi phí trễ hạn.",
+   "loai": "ky-thuat",
+   "vi_sao": "Theo Bộ luật Dân sự 2015 Điều 357, bên chậm trả tiền phải trả lãi trên số tiền chậm trả tương ứng thời gian chậm trả; không có thoả thuận thì lãi suất theo khoản 2 Điều 468 (Luật Thương mại 2005 Điều 306 cũng cho quyền đòi tiền lãi chậm thanh toán). Bài khẳng định tuyệt đối rằng nợ không tăng nếu hợp đồng không ghi, và heading sections[2] 'Tiền chưa thu không tự tăng theo ngày' lặp lại - quá đơn giản hoá khiến người học tin mình không có quyền gì với khoản trễ.",
+   "nguon": null,
+   "de_xuat": "Phân biệt phí phạt (chỉ có khi thoả thuận) với lãi chậm trả theo luật; giữ lời khuyên không tự ghi con số phí vào tin nhắn mà hỏi kế toán/luật sư.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].explanation",
+   "quote": "số nợ vẫn là 8 triệu vì phí chỉ tính khi hợp đồng có ghi",
+   "loai": "dap-an",
+   "vi_sao": "Lời giải dựa trên cùng khẳng định trên; theo Điều 357 BLDS 2015 lãi chậm trả phát sinh theo ngày kể cả khi hợp đồng không ghi, nên nhiễu options[1] '8 triệu cộng phí trễ hạn 14 ngày, do tiền tự tăng theo ngày' đúng một phần và lời giải 'Cộng phí tự động là giả định chưa có căn cứ' sai về luật.",
+   "nguon": null,
+   "de_xuat": "Hỏi 'số tiền ghi trên hóa đơn' và 'số ngày trễ' thay vì 'còn nợ bao nhiêu', và sửa lời giải để phân biệt phí phạt với lãi chậm trả.",
+   "muc_do": "High",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[0]",
+   "quote": "Số tiền, số hóa đơn và ngày lấy từ hóa đơn thật, không để AI viết.",
+   "loai": "bien-tap",
+   "vi_sao": "Ý 'con số khớp hóa đơn' lặp ở subtitle, whyItMatters, lead, explanation, quiz[0], summary.formula, keyTakeaways[0], closing[0]; ý 'không nhắc phí khi hợp đồng chưa ghi' lặp ở explanation, paragraph, callout, quiz[1], keyTakeaways[2], scenario.",
+   "nguon": null,
+   "de_xuat": "Giữ ở thân bài, viết lại closing/keyTakeaways để thêm góc nhìn (ví dụ khi nào chuyển từ tin rõ sang nghiêm túc).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Tiền chưa thu không tự tăng theo ngày",
+   "loai": "su-pham",
+   "vi_sao": "Heading duy nhất của bài đặt vào một điểm phụ (và không chính xác về luật), trong khi trọng tâm - ba mức tin nhắc khác nhau thế nào, vì sao nhắc sớm giữ quan hệ - chỉ có ở feynman bị gập và flow; không có ví dụ nguyên văn ba tin nhắc.",
+   "nguon": null,
+   "de_xuat": "Thay heading bằng mệnh đề về ba mức tin, và làm giàu paragraph bằng một ví dụ ba tin cụ thể.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].nodes.s2.text",
+   "quote": "Bạn soát tin nhắn AI viết: số tiền đúng, nhưng ngày trễ AI ghi là 9 ngày.",
+   "loai": "su-pham",
+   "vi_sao": "Flow ở sections[5] dặn 'Bắt buộc dùng chỗ trống, không tự điền số' và bước 3 'Bạn điền số, tự tính', nhưng kịch bản cho AI tự điền và tính ngày trễ; quy trình bài dạy và tình huống luyện tập không khớp.",
+   "nguon": null,
+   "de_xuat": "Cho tình huống là AI đã bỏ qua chỉ dẫn chỗ trống và tự điền, để người học thấy vì sao phải soát.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].text",
+   "quote": "hỏi kế toán trưởng hoặc luật sư trước khi viết vào tin nhắn",
+   "loai": "bien-tap",
+   "vi_sao": "Người làm tự do không có kế toán trưởng; các chỗ khác trong bài nói 'kế toán'.",
+   "nguon": null,
+   "de_xuat": "Đổi thành 'kế toán hoặc luật sư'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[1]",
+   "quote": "Số lần dùng từ xin lỗi trong tin nhắn",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu này và 'Độ dài, tin sau dài gấp đôi tin trước' khó là sai lầm thật; câu dễ chọn theo loại trừ.",
+   "nguon": null,
+   "de_xuat": "Dùng nhiễu thật như 'Mức độ gay gắt của lời lẽ, tin cuối có nhắc hậu quả pháp lý'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[4] chart.series",
+   "ket_qua": "khop",
+   "ghi_chu": "Tính biểu thức amount và amount*(1+fee/100*x/7) ở hai đầu thanh trượt (amount 5-50, fee 0-3, x 0-30): không NaN/Infinity; fee=0 thì hai đường trùng như caption nói."
+  }
+ ],
+ "cau_can_tra_nguon": [
+  "Thật ra số tiền chỉ tăng khi hợp đồng có ghi phí trễ hạn. — Đối chiếu Điều 357 và khoản 2 Điều 468 BLDS 2015 (lãi chậm trả khi không có thoả thuận) và Điều 306 Luật Thương mại 2005; còn hiệu lực ở 2026-11 không?",
+  "Phí phạt chỉ có hiệu lực khi hai bên đã thoả thuận — đối chiếu Điều 418 BLDS 2015 (phạt vi phạm do các bên thoả thuận)."
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Có phép tính ngày trễ thật trong quiz và practicePrompt (24 − 10 = 14, 19 − 5 = 14, số hóa đơn bị đảo), luyện đúng kỹ năng soát con số AI viết.",
+ "giong_van": "Giọng nhẹ, ví dụ mượn thang gần gũi, câu ngắn; ý chủ đạo lặp ở gần như mọi trường và heading duy nhất đặt sai trọng tâm."
+}

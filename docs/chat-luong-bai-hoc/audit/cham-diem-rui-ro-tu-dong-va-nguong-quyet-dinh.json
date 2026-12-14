@@ -1,0 +1,140 @@
+{
+  "slug": "cham-diem-rui-ro-tu-dong-va-nguong-quyet-dinh",
+  "id": 1256,
+  "unit": "L051-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lựa chọn kia đều là hạn chế thật và đều mang tính kỹ thuật.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao mô hình học từ dữ liệu quá khứ có thể lặp lại thiên lệch?' không giới hạn, và 'nhóm ít xuất hiện sẽ được dự báo kém hơn' là một cơ chế thiên lệch thật (representation bias). Lời giải tự nhận nhiễu là thật - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng hiểu lầm thật (vd. 'Vì bỏ biến nhạy cảm như giới tính là đủ để loại thiên lệch'), hoặc đổi câu hỏi thành 'cơ chế khiến thiên lệch của người thành quy tắc'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "là một phần của yêu cầu này ở phạm vi hẹp hơn",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao cần giải thích được từng quyết định?' không giới hạn, và lời giải thừa nhận nhiễu 'chứng minh mô hình không dùng biến bị cấm' cũng là một lý do đúng - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một hiểu lầm thật, vd. 'Vì mô hình giải thích được luôn chính xác hơn'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao mô hình học từ dữ liệu quá khứ có thể lặp lại thiên lệch?",
+      "loai": "quiz",
+      "vi_sao": "Cơ chế thiên lệch từ quyết định cũ chỉ xuất hiện ở closing (và diagram), không có trong thân bài - quiz chấm một khái niệm thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Đưa đoạn thiên lệch vào thân bài thành paragraph có heading riêng; closing chỉ nhắc lại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Thời gian mô hình cần để chấm điểm cho một trường hợp đầu vào",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Chỉ số nào cần theo dõi sau khi mô hình chạy thật?' không giới hạn; độ trễ chấm điểm và số quyết định mỗi khoảng thời gian đều là chỉ số vận hành thật cần theo dõi. Lời giải chỉ bác bỏ nhiễu 'độ chính xác trên tập kiểm chứng ban đầu'.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'chỉ số nào cho biết ngưỡng cũ đã không còn cắt đúng chỗ?'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Ép chúng về một trong hai phía nghĩa là để một con số ngẫu nhiên quyết định - trong khi chuyển chúng sang người xem lại là việc rẻ, vì nhóm đó thường nhỏ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai chỗ quá đơn giản hoá: (1) quanh ngưỡng mô hình không 'tung đồng xu' - với ngưỡng chọn theo chi phí lệch 1:10, tỷ lệ xấu quanh ngưỡng gần 1/11 chứ không 50%; (2) 'nhóm đó thường nhỏ' bị chính exercise bác: vùng ±10 quanh ngưỡng 40 chứa 6/19 mẫu (~32%). Bài không nói độ rộng vùng giữa là một lựa chọn chi phí.",
+      "nguon": null,
+      "de_xuat": "Nói rõ vùng giữa là chỗ mô hình phân biệt kém, độ rộng của nó do ngân sách người xem quyết định; sửa caption/hint của exercise để thừa nhận 6/19 là lớn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].hints[0]",
+      "quote": "Chỉ cần đổi một dòng: chi_phi_bo_lot = 10.",
+      "loai": "quiz",
+      "vi_sao": "Đề đã ghi sẵn 'để lọt một mẫu xấu tốn 10 đơn vị' và phần đếm vùng giữa đã viết xong trong starter; hint đầu tiên cho luôn lời giải. Bài tập qua được bằng chép một con số, không đòi hiểu đánh đổi.",
+      "nguon": null,
+      "de_xuat": "Cho người học tự viết vòng tìm ngưỡng hoặc hàm đếm vùng giữa; bỏ hint chép đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Ngưỡng cắt viết thành SQL: CASE WHEN",
+      "loai": "su-pham",
+      "vi_sao": "Phần SQL và sim xếp nhóm theo giá sản phẩm rời mạch rủi ro; thân bài không dùng thuật ngữ phổ biến false positive/false negative (chỉ 'chặn nhầm/cho qua nhầm'), không có đường đánh đổi (ROC/chi phí theo ngưỡng) dù bài nói về đánh đổi. Heading 'Vùng giữa' là nhãn. 'GROUP BY ... bí danh của nó' không chạy trên SQL Server.",
+      "nguon": null,
+      "de_xuat": "Dùng CASE WHEN trên điểm rủi ro (chặn/xem/cho qua); thêm chart chi phí theo ngưỡng từ dữ liệu exercise; ghi kèm 'false positive/negative'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "lead",
+      "quote": "Một mô hình chấm điểm đưa ra hàng nghìn quyết định mỗi ngày mà không ai xem từng cái",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters; subtitle gần trùng summary.keyIdea; câu 'Dịch ngưỡng lên thì bớt cho qua nhầm và tăng chặn nhầm' lặp ở explanation, diagram, callout, flow.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thành một ví dụ cụ thể; các trường sau thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "vẫnxác",
+      "loai": "bien-tap",
+      "vi_sao": "Lỗi gõ trong phương án chấm điểm ('vẫn chính xác'); tương tự 'độxác' ở quiz[3].options[1]. quiz[3].options[2] bị chèn từ đệm ('đã được thường xuyên ổn định hơn hẳn').",
+      "nguon": null,
+      "de_xuat": "Sửa chính tả và viết lại phương án đệm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Ngưỡng tốt nhất: 60 / Chặn nhầm 1, bỏ lọt 2, tổng chi phí 3 / 7/19' - trượt đúng như hint 2 mô tả."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Ngưỡng 40, chặn nhầm 7, bỏ lọt 0, chi phí 7, vùng giữa 6/19 - khớp expectedOutput; đã tính tay các ngưỡng 30/50/60."
+    },
+    {
+      "where": "sections[11] CASE WHEN + GROUP BY bí danh",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng sqlite3 trong bộ nhớ: GROUP BY bí danh và thứ tự điều kiện cho đúng nhóm; nhiệm vụ sim khớp truy vấn đáp án trong lib/tools/sql/missions.ts."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Vì người bị từ chối có quyền biết lý do — quyền này có theo luật ở phạm vi nào (ECOA/FCRA Mỹ, GDPR điều 22, Việt Nam)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise cho thấy bằng số rằng ngưỡng tối ưu nhảy từ 60 xuống 40 khi chi phí bỏ lọt đổi từ 1 lên 10, và flow theo một hồ sơ điểm 47 gắn ngưỡng, vùng giữa và ghi lý do thành một chuỗi.",
+  "giong_van": "Câu ngắn, có lập luận về giá trị, nhưng lặp nguyên câu giữa các trường, có lỗi gõ trong phương án quiz và phần SQL cuối rời mạch."
+}

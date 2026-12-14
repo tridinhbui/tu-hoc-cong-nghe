@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "doi-chieu-sao-ke-ngan-hang-voi-so-sach",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Thu chưa ghi sổ 10 triệu làm số dư sổ thấp hơn sao kê 10 triệu; chi ghi thừa 10 triệu cũng làm số dư sổ thấp hơn 10 triệu. Hai lỗi cùng chiều nên cộng dồn thành 20 triệu, không triệt tiêu. Chính bài cộng 34 (thu chưa ghi) + 4,5 (lãi chưa ghi) + 47,5 (chi nhập trùng) = 86 triệu cùng chiều 'sổ thấp hơn sao kê'. Lỗi có thật nhưng nằm ở ví dụ trong lời giải, đáp án được khoá (phương án 'hai sai sót ngược chiều có thể bù nhau') vẫn đúng, người hiểu bài không bị chấm sai; vì vậy hạ từ Critical xuống High: nó dạy sai đúng cơ chế chiều lệch là trọng tâm của bài.",
+    "bang_chung": "Sổ − sao kê: thu chưa ghi → −10; chi ghi thừa → −10; tổng −20 ≠ 0. Đối chiếu realWorldExample: 34 + 4,5 + 47,5 = 86 (cả ba cùng làm sổ thấp hơn). Ví dụ đúng phải là cặp ngược chiều, ví dụ thu chưa ghi 10 triệu và một khoản thu ghi thừa 10 triệu (hoặc chi chưa ghi 10 triệu)."
+  },
+  {
+    "slug": "doi-chieu-sao-ke-ngan-hang-voi-so-sach",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc toàn bộ bài (lead, feynman, paragraph, chart, flow, aiLab, callout, list, scenario, closing, keyTakeaways, summary, realWorldExample, practicePrompt): cụm 'bù nhau', 'ngược chiều', 'triệt tiêu' chỉ xuất hiện trong chính quiz[4]; thân bài chỉ nói đừng ép hai tổng bằng nhau, không nói vì sao tổng bằng vẫn chưa đủ. Tuy vậy ba phương án nhiễu khá dễ loại bằng suy luận nên câu vẫn trả lời được; mức Medium thay vì High.",
+    "bang_chung": "Tìm chuỗi 'bù|ngược chiều|triệt tiêu' trong lessons-data/doi-chieu-sao-ke-ngan-hang-voi-so-sach.json: ngoài quiz[4] chỉ có 'bù lại' ở câu quiz khác về ghi thêm khoản thu để bù dòng trùng, không phải ý sai sót bù nhau."
+  },
+  {
+    "slug": "lap-ngan-sach-phong-ban-voi-gia-dinh-ro-rang",
+    "where": "sections[8].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo cú pháp tham chiếu sheet của Excel và Google Sheets, tên sheet có dấu cách hoặc ký tự không phải chữ/số phải nằm trong nháy đơn: ='Giả định'!$B$2. 'Giả định' có dấu cách, nên công thức như câu trả lời mẫu sẽ báo lỗi khi gõ tay. Lỗi có thật trong câu trả lời được bài coi là kết quả tốt. Không phải câu chấm điểm, và bước kiểm tính tay của bài sẽ lộ ra lỗi ngay, nên Medium chứ không phải Critical. Không chạy được Excel trên máy này, và hết lượt WebSearch nên không lấy được URL, chỉ dựa vào quy tắc cú pháp đã được ghi trong tài liệu.",
+    "bang_chung": "Câu trả lời mẫu: '=Giả định!$B$2 * Giả định!$B$3 * (1 + Giả định!$B$4)', không có nháy đơn quanh tên sheet có dấu cách. Dạng đúng: ='Giả định'!$B$2*'Giả định'!$B$3*(1+'Giả định'!$B$4). Excel: tên sheet có khoảng trắng phải đặt trong dấu nháy đơn (quy tắc trong tài liệu, không lấy được URL vì đã hết lượt tìm kiếm)."
+  },
+  {
+    "slug": "lap-ngan-sach-phong-ban-voi-gia-dinh-ro-rang",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải nói nhân 9/7 sai 'vì chỉ phần lương phụ thuộc mức tăng', ngầm hiểu là với phần lương thì nhân 9/7 đúng. Thực ra lương tỷ lệ với (1 + mức tăng), nên hệ số đúng là 1,09/1,07, không phải 9/7. Bảng trong bài chỉ có lương, nên lý do 'phần khác của bảng' gần như không áp dụng. Đáp án khoá vẫn đúng; lỗi nằm ở lý do được đưa ra, và nó để lại một quy tắc sai về tỷ lệ mức tăng. Medium vì không có câu nào viết thẳng 9/7 là đúng cho phần lương.",
+    "bang_chung": "1.540,8 × 9/7 = 1.981,03 triệu; đúng: 8 × 15 × 1,09 × 12 = 1.569,6 triệu (python: 1540.8*9/7 = 1981.03, 8*15*1.09*12 = 1569.6). Hệ số đúng 1,09/1,07 ≈ 1,0187, không phải 9/7 ≈ 1,2857."
+  }
+]

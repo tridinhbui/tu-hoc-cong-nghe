@@ -1,0 +1,117 @@
+{
+  "slug": "css-chon-phan-tu-va-dat-kieu",
+  "id": 205,
+  "unit": "L015-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 65.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Chỉ thuộc tính về chữ mới kế thừa xuống con; lề, viền và nền thì không.",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Chỉ\" là sai: visibility, cursor, list-style, border-collapse, quotes… cũng kế thừa. Thân bài viết \"nói chung là\" nhưng takeaway biến thành quy tắc tuyệt đối; flow bước 4 cũng không nói thuộc tính không kế thừa nhận giá trị khởi tạo.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Phần lớn thuộc tính kế thừa là thuộc tính về chữ; lề, viền, nền thì không - thuộc tính không kế thừa lấy giá trị khởi tạo\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "Nó bỏ qua mọi luật",
+      "loai": "ky-thuat",
+      "vi_sao": "!important không bỏ qua mọi luật: giữa các khai báo !important trình duyệt vẫn so độ cụ thể và thứ tự, và nguồn (origin), @layer cũng chen vào trước độ cụ thể. Bài trình bày \"độ cụ thể trước, thứ tự sau\" như toàn bộ cascade mà không nói đây là mô hình rút gọn.",
+      "nguon": null,
+      "de_xuat": "Nói đúng: !important đưa khai báo lên một tầng ưu tiên cao hơn; trong tầng đó lại so độ cụ thể. Ghi một câu giới hạn: còn nguồn và @layer, bài sau/khác nói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Ghép nhiều bộ chọn lại thì cộng dồn - hai lớp cụ thể hơn một lớp.",
+      "loai": "su-pham",
+      "vi_sao": "Bài CSS không có khối code nào và không dạy cách tính độ cụ thể (bộ ba id-lớp-thẻ); \"cộng dồn\" khiến người học dễ tưởng mười lớp thắng một mã định danh, trong khi một id luôn thắng mọi số lượng lớp. Không có câu quiz nào đọc một đoạn CSS và hỏi màu nào thắng.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code css hai-ba quy tắc trùng nhau với caption nêu (0,1,0) vs (1,0,0) và màu cuối cùng; thêm một câu quiz đọc mã.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao nên tránh dấu chấm than ép ưu tiên?",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không một lần viết !important, specificity, class, id, inline style: dùng \"dấu chấm than\", \"độ cụ thể\", \"lớp\", \"mã định danh\", \"kiểu viết thẳng\". Người học không tra cứu hay nhận ra được từ khoá khi gặp trong DevTools hoặc tài liệu.",
+      "nguon": null,
+      "de_xuat": "Giữ tên gốc: !important, specificity (độ cụ thể), class, id, inline style.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "thêm thuộc tính background-color vào quy tắc có bộ chọn body",
+      "loai": "quiz",
+      "vi_sao": "Khối thực hành duy nhất (mission css-background) chỉ yêu cầu thêm một khai báo vào quy tắc body; không liên quan tới độ cụ thể, kế thừa hay !important - ba thứ bài dạy. Làm được mà không hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Đổi sang thực hành có hai quy tắc tranh nhau (thẻ vs lớp vs id) và yêu cầu sửa bằng cách hạ độ cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Tệp CSS chưa được liên kết vào trang nên trình duyệt không đọc tới nó",
+      "loai": "dap-an",
+      "vi_sao": "Với người mới, quên liên kết tệp CSS (hoặc sai đường dẫn, bộ nhớ đệm) là nguyên nhân rất thường gặp khi \"quy tắc không ăn\"; câu hỏi \"có khả năng nhất\" không cho dữ kiện nào loại trừ nó, nên người hiểu bài có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Thêm dữ kiện vào câu hỏi: \"các quy tắc khác trong cùng tệp vẫn có tác dụng\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "quy tắc thua hiện với một đường gạch ngang. Đó là cách đọc nhanh nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép gần nguyên văn application.secondary, và flow bước 5 nói lại cùng ý; explanation câu mở đầu, quiz[2].explanation và comparison lặp cùng đoạn về dấu chấm than.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. vì sao giữ độ cụ thể thấp và đều là chiến lược cho cả đội).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba lựa chọn kia đều là leo thang",
+      "loai": "dap-an",
+      "vi_sao": "Câu tự mâu thuẫn: ngay sau đó lời giải nói phương án chuyển xuống cuối tệp \"không có tác dụng gì\", tức không phải leo thang. Ngoài ra, sau khi hạ quy tắc kia về lớp, hai bên bằng nhau và thứ tự quyết định - nên quy tắc của bạn vẫn phải đứng sau.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Thêm dấu chấm than hay thêm id là leo thang; chuyển xuống cuối tệp vô ích khi độ cụ thể còn chênh. Sau khi hạ về lớp, quy tắc viết sau sẽ thắng.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đọc điều kiện mission css-background: chỉ kiểm style.css có background cho body và đã chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow \"trình duyệt chọn quy tắc nào\" cho thấy đúng thứ tự gom-so độ cụ thể-so thứ tự-kế thừa, và lời khuyên hạ độ cụ thể thay vì leo thang được giải thích bằng hệ quả cho người sửa sau.",
+  "giong_van": "Giọng tự nhiên, heading \"Vì sao quy tắc của bạn không ăn\" dẫn lập luận tốt, nhưng một bài CSS không có dòng CSS nào và mọi từ khoá (!important, specificity, id, class) bị thay bằng từ tự dịch."
+}

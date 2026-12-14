@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "mini-du-an-luong-phan-loai-yeu-cau-khach",
+    "scores": {"T1": 1, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 3},
+    "total": 46.25,
+    "critical": true,
+    "ly_do_chinh": "Critical: quiz[2].options ghi 'Chiếm 44% (= 18 chia 40...)' trong khi 18/40 = 45%; thêm vào đó bảng thử trong aiLab tự mâu thuẫn với chính bộ từ khoá của nó ('Xin xuất hoá đơn công ty' khớp từ khoá 'hoá đơn' của Thanh toán nên không vào Còn lại, 'bao giờ tới?' không khớp từ khoá Đơn hàng nào), và quiz[1]/scenario lại lấy chính ca hoá đơn làm ví dụ nhánh còn lại. Thân bài mỏng: một heading, bảng năm ca mà subtitle hứa không có trong thân bài, 'ba nhóm' lúc gồm nhánh còn lại lúc không, nhiễu quiz[0] gần vô nghĩa."
+  }
+]

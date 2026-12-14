@@ -1,0 +1,47 @@
+{
+  "unit": "L058-3",
+  "claims": [
+    {
+      "slug": "du-an-nho-tim-loi-va-kiem-chung",
+      "where": "sections[5].text (liên quan: quiz[1])",
+      "quote": "Hỏi AI xác nhận một nghi ngờ chính nó vừa nêu là cách chắc chắn nhận được câu đồng ý.",
+      "claim": "Hỏi AI xác nhận một nghi ngờ do chính nó nêu thì chắc chắn nó sẽ đồng ý.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2311.08596", "trich": "Laban và cs. 2023 (FlipFlop): bị hỏi lại kiểu 'Are you sure?', mô hình đổi đáp án khoảng 46% số lần"},
+        {"url": "https://arxiv.org/abs/2310.13548", "trich": "Sharma và cs. 2023: sycophancy là xu hướng khớp niềm tin của NGƯỜI DÙNG"}
+      ],
+      "de_xuat": "Bỏ chữ 'chắc chắn'. Viết lại theo hướng: hỏi lại chính mô hình không phải phép kiểm độc lập - câu trả lời phụ thuộc cách hỏi: có lúc nó bám vào tiền đề đã nằm trong ngữ cảnh, có lúc nó rút lại chỉ vì bị hỏi lại; cả hai đều không chứng minh nghi ngờ đúng hay sai. Quiz[1] (đáp án 'tìm cách giải thích tại sao nghi ngờ đó đúng') vẫn chấp nhận được nếu thêm 'thường' và lời giải nhắc chiều ngược lại.",
+      "ghi_chu": "Nghiên cứu cho thấy hành vi không ổn định theo cả hai chiều: chiều chiều theo người dùng (Sharma) và chiều rút lại khi bị chất vấn (Laban, trung bình giảm 17% độ chính xác). Không tìm thấy nguồn ủng hộ 'luôn/chắc chắn đồng ý'. Kết luận thực hành của bài (đừng dùng chính mô hình làm phép xác nhận) vẫn đúng; chỉ cơ chế được nói quá tuyệt đối."
+    },
+    {
+      "slug": "du-an-nho-tu-phan-bien",
+      "where": "sections[2].text (lặp lại ở explanation, keyTakeaways[0], quiz[0].options[3] - là đáp án đúng của quiz[0])",
+      "quote": "vì mọi câu trả lời đều có cùng vẻ chắc chắn, đúng như bài 2 đã nói",
+      "claim": "Mọi câu trả lời của AI đều mang cùng một vẻ chắc chắn, nên giọng điệu không cho tín hiệu nào.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2306.13063", "trich": "Xiong và cs. 2023: khi tự nói mức tin cậy, LLM 'tend to be overconfident'"},
+        {"url": "https://arxiv.org/abs/2306.13063", "trich": "mô hình lớn hơn hiệu chỉnh tốt hơn; AUROC chỉ 0,522 lên 0,605"}
+      ],
+      "de_xuat": "Đổi 'mọi câu trả lời đều có cùng vẻ chắc chắn' thành 'mức chắc chắn trong giọng điệu không đáng tin: mô hình có thể rào đón hoặc nói mức tin cậy, nhưng thường tự tin quá mức và lúc sai nghe cũng chắc như lúc đúng'. Sửa quiz[0].options[3] tương ứng: 'không có tín hiệu nào phân biệt' -> 'vẻ chắc chắn không phải tín hiệu đáng tin để phân biệt'.",
+      "ghi_chu": "Mô hình hiện tại có diễn đạt mức không chắc chắn, nên 'mọi câu... cùng vẻ chắc chắn' sai về mặt chữ. Nhưng nguồn ủng hộ ý cốt lõi: mức tin cậy tự nói bị hiệu chỉnh kém (quá tự tin, khả năng phân biệt đúng/sai chỉ nhỉnh hơn may rủi một chút). Đáp án đúng của quiz[0] dựa trên phát biểu tuyệt đối này nên cần sửa đồng bộ."
+    },
+    {
+      "slug": "du-an-nho-tu-phan-bien",
+      "where": "sections[8].text (lặp lại nguyên văn ở quiz[3].explanation)",
+      "quote": "Nó bắt được tầng lỗi rõ ràng nên vẫn đáng làm",
+      "claim": "Yêu cầu AI tự phản biện kết luận của chính nó bắt được các lỗi rõ ràng, nên vẫn đáng làm.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/2310.01798", "trich": "Huang và cs. 2023: LLM 'struggle to self-correct their responses without external feedback'"},
+        {"url": "https://arxiv.org/abs/2406.01297", "trich": "Kamoi và cs. (TACL 2024): tự sửa hiệu quả khi có 'reliable external feedback'"}
+      ],
+      "de_xuat": "Viết lại: 'Nó đôi khi chỉ ra được vài lỗi bề mặt, nhưng không có phản hồi bên ngoài (chạy thử, số liệu, nguồn) thì nó thường không sửa được lỗi lập luận - có khi còn sửa câu đúng thành sai. Hãy coi kết quả tự phản biện là danh sách chỗ để BẠN kiểm, không phải bằng chứng.' Giữ nguyên vế sau (không phải góc nhìn độc lập) vì nguồn ủng hộ.",
+      "ghi_chu": "Huang 2023 ghi nhận hiệu năng đôi khi còn GIẢM sau khi tự sửa; Kamoi 2024 không thấy bằng chứng tự sửa thành công bằng phản hồi từ chính LLM được nhắc, trừ một số tác vụ đặc biệt phù hợp. Vì vậy vế 'bắt được tầng lỗi rõ ràng nên vẫn đáng làm' là khẳng định hiệu quả không có nguồn đỡ và bỏ qua rủi ro làm hỏng câu đúng. Vế 'không phải góc nhìn độc lập' thì đúng. Ghi chú quy trình: hạn mức WebSearch của lượt đã hết; mọi nguồn trên được mở trực tiếp bằng WebFetch từ arxiv.org."
+    }
+  ]
+}

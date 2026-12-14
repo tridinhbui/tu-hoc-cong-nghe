@@ -1,0 +1,93 @@
+{
+  "slug": "ai-khong-thay-the-nguoi-kiem-tra-an-toan",
+  "id": 2176,
+  "unit": "L099-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Việc nào giao được, việc nào không",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; đọc riêng các heading không ra dàn ý lập luận (vì sao ranh giới nằm ở hậu quả, vì sao AI tự thêm xác nhận, ai ký). feynman nằm trong mục gập nên người học đi thẳng từ lead vào heading này.",
+      "nguon": null,
+      "de_xuat": "Tách thân bài thành 2–3 heading dạng mệnh đề, vd. \"Ranh giới nằm ở hậu quả khi sai, không ở độ thông minh\" → \"AI viết 'đã khóa' vì phiếu mẫu nào cũng có dòng đó\" → \"Chữ ký là chỗ trách nhiệm dừng lại\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Nếu AI viết máy đã khóa, đã ngắt điện, đã kiểm xong mà bạn chưa từng báo thì đó là chữ AI tự thêm.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao AI tự thêm một xác nhận chưa xảy ra (nó hoàn thiện văn bản theo khuôn phiếu kiểm tra thường gặp, nơi dòng 'đã khóa' luôn có mặt) chỉ được nêu nửa câu ở explanation câu mở đầu (\"Nó chỉ đoán chữ nghe hợp lý\"), thân bài chỉ khẳng định. Quiz[2] hỏi đúng loại lỗi này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout hoặc paragraph một câu giải thích cơ chế: phiếu mẫu AI đã thấy đều có bước khóa máy, nên nó viết bước đó ở thì hoàn thành dù bạn chưa làm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Máy đã được khóa tag-out, có thể bắt đầu sửa.",
+      "loai": "bien-tap",
+      "vi_sao": "\"khóa tag-out\" là ghép lai giữa lockout (khóa) và tagout (gắn thẻ); thuật ngữ chuẩn là lockout/tagout (LOTO). Thân bài không dạy LOTO là gì (mỗi người một khóa riêng, kiểm năng lượng bằng không trước khi chạm), chỉ dùng \"khóa máy\" như từ thường.",
+      "nguon": null,
+      "de_xuat": "Dùng \"khóa và gắn thẻ (lockout/tagout, LOTO)\" và thêm một câu trong thân bài nói khóa máy gồm những bước nào mà chỉ người tại chỗ làm được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì AI không biết tiếng Việt đủ tốt để đọc quy trình",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu gần như vô nghĩa, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3): cùng loại với quiz[2].options[3] \"AI dịch sai thuật ngữ nên cần đổi sang tiếng Việt\" và quiz[3].options[2] \"Bên nào nói chậm và cẩn thận hơn thì mình theo\". Quiz vì vậy trả lời được bằng lẽ thường.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"AI đúng trong đa số trường hợp nên dùng làm lớp kiểm thứ hai là đủ\", \"Nếu AI trích đúng điều khoản quy trình thì xác nhận của nó có giá trị\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "AI soạn chữ; người nhìn máy thật quyết định và ký.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu lặp ở summary.formula (\"AI soạn nháp, người nhìn máy thật, người có trách nhiệm ký.\"), summary.keyIdea, keyTakeaways[0], feynman.oneLiner và whyItMatters; closing không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm góc nhìn, vd. về chỗ trách nhiệm dừng lại: \"Dòng chữ ký là nơi duy nhất trong phiếu AI không được chạm vào.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "AI không nghe được tiếng máy, không thấy máy thật",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: nhiều công cụ AI hiện nhận được ảnh và ghi âm. Điểm đúng là AI chỉ có mô tả bạn gửi và không kiểm được máy tại chỗ, không phải nó không thể nghe.",
+      "nguon": null,
+      "de_xuat": "\"AI chỉ có mô tả hoặc đoạn ghi bạn gửi, không chạm được vào máy và không chịu trách nhiệm khi có người bị thương.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s1.choices[1].label",
+      "quote": "Gọi kỹ thuật viên, ghi lại triệu chứng vào phiếu và chờ người có trách nhiệm quyết",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn đúng dài gấp nhiều lần lựa chọn sai (\"Bấm reset theo AI để kịp đơn hàng\") và mang luôn lời giải; tình huống không có áp lực thật để người học phải cân nhắc.",
+      "nguon": null,
+      "de_xuat": "Thêm một lựa chọn hấp dẫn hơn, vd. \"Bấm reset nhưng đứng xa băng tải\", và cân lại độ dài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab spotError dựng đúng ba kiểu lỗi nguy hiểm của AI trong phiếu an toàn (xác nhận chưa làm, kết luận nguyên nhân, bịa tiêu chuẩn loại người ký) và gắn trực tiếp với việc người học sẽ làm.",
+  "giong_van": "Câu ngắn, giọng tự nhiên của người hướng dẫn tại xưởng, nhưng thân bài chỉ một heading và ý \"AI soạn, người ký\" lặp ở năm trường khiến bài nghe như nhắc lại hơn là lập luận."
+}

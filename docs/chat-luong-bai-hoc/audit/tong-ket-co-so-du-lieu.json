@@ -1,0 +1,154 @@
+{
+  "slug": "tong-ket-co-so-du-lieu",
+  "id": 288,
+  "unit": "L024-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "Chặng triển khai sắp tới sẽ thêm một lớp nữa: sao lưu, khôi phục và bản sao đọc",
+      "loai": "su-pham",
+      "vi_sao": "Đã grep toàn bộ chặng sau (bài 289-298): 'bản sao đọc' không xuất hiện ở bài nào; sao lưu/khôi phục thì có. Bài hứa một nội dung chặng sau không dạy; câu này còn lặp ở closing[1].",
+      "nguon": null,
+      "de_xuat": "Bỏ 'bản sao đọc' hoặc thay bằng thứ chặng sau thật sự dạy (sao lưu, quay lại phiên bản, quản lý bí mật).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "hàng đợi công việc là hàng đợi ở bài 244",
+      "loai": "su-pham",
+      "vi_sao": "Không bài nào trong chặng cơ sở dữ liệu (279-287) nói tới hàng đợi công việc (grep 'hàng đợi' = 0), và bộ nhớ đệm chỉ được nhắc như phương án nhiễu; liên hệ này không có nội dung đứng sau trong chặng, lại nằm dưới tiêu đề 'Chỗ chặng này nối vào chặng sau'.",
+      "nguon": null,
+      "de_xuat": "Chỉ giữ liên hệ có thật (chỉ mục = cây cân bằng ở bài 246) hoặc nói rõ đó là chỗ người học sẽ gặp sau, kèm một câu cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Mỗi nút của cây được thiết kế vừa đúng một khối đọc từ đĩa nên cây rất thấp, và tìm trong triệu dòng vẫn là chuyện khoảng hai mươi bước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu gộp hai đại lượng khác nhau: cây 'rất thấp' nghĩa là chỉ khoảng 3-4 lần đọc nút với hệ số phân nhánh hàng trăm; 'hai mươi bước' là log2(1.000.000) ≈ 20 phép so sánh, đúng bằng chiều cao của cây nhị phân. Đọc liền, người học hiểu cây trên đĩa cao 20 tầng - đúng cái B-tree sinh ra để tránh.",
+      "nguon": null,
+      "de_xuat": "Tách rõ: 'khoảng ba-bốn lần đọc đĩa (khoảng hai mươi phép so sánh tổng cộng)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Cây cân bằng, dưới dạng chỉ mục - chỉ khác là nó nằm trên đĩa thay vì trong bộ nhớ",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ mục B-tree khác cây cân bằng nhị phân ở bài 246 ở chính hệ số phân nhánh (nhiều khoá mỗi nút) - điều mà lời giải ngay dưới lại nêu; 'chỉ khác là nằm trên đĩa' là đơn giản hoá không báo trước, lặp lại ở keyTakeaways[3]. Đáp án vẫn là phương án đúng nhất trong bốn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'chỉ khác là mỗi nút chứa nhiều khoá để vừa một khối đĩa'; giữ độ dài trong dải ±20%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Nguyên nhân phổ biến nhất là N cộng một, và với nó thì cả ba đều gần như không giúp gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá rộng: bộ nhớ đệm ở lớp ứng dụng chính là một cách giảm số lượt hỏi trong N cộng một, và thiếu chỉ mục cho truy vấn con làm N truy vấn cùng chậm. Bản chính xác nằm ở sections[12].steps[1].detail: chúng không đổi được SỐ LƯỢNG truy vấn.",
+      "nguon": null,
+      "de_xuat": "Viết như flow: 'với nó thì cả ba đều không đổi được số lượng truy vấn, chỉ làm mỗi truy vấn rẻ hơn một chút'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[3]",
+      "quote": "Gộp nhóm sau khi ghép nhiều bảng làm mọi tổng bị đội lên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tổng chỉ bị đội khi phép ghép nhân hàng (quan hệ một-nhiều, hoặc cộng cột của bảng cha sau khi ghép với bảng con). Bài 285 viết đúng mức hơn: 'hay cho tổng bị đội lên'. 'mọi tổng' khiến người học nghi cả những phép ghép nhiều-một vô hại.",
+      "nguon": null,
+      "de_xuat": "'... làm tổng bị đội lên khi một hàng bị nhân ra theo số bản ghi con.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "khoa_hoc(id, ten UNIQUE NOT NULL), hoc_vien(id, email UNIQUE NOT NULL)",
+      "loai": "quiz",
+      "vi_sao": "Đã chạy: bỏ UNIQUE NOT NULL khỏi ten và email trong solution vẫn in đúng expectedOutput. Một nửa yêu cầu của đề không được đầu ra kiểm, nên người học có thể bỏ qua mà vẫn qua.",
+      "nguon": null,
+      "de_xuat": "Thêm vào dữ liệu một học viên trùng email (vd. 'a@x') để dòng 'chặn' thứ tư phụ thuộc vào UNIQUE.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].left.label",
+      "quote": "Lỗi ở các chặng trước",
+      "loai": "bien-tap",
+      "vi_sao": "comparison (sections[9]) đứng liền list (sections[10]) mà không có paragraph nối - vi phạm luật hình dạng 1. Lead hứa 'Ba thứ dưới đây' rồi heading thứ tư thêm một điều nữa; flow 'đo trước khi sửa' (sections[12]) lại tách khỏi heading 'Ba: đo trước khi tối ưu' bởi phần lỗi im lặng và bài tập.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối giữa comparison và list; chuyển nội dung flow lên cạnh heading Ba hoặc thêm một câu dẫn trước flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Truy vấn chạy, trả về một con số trông hợp lý, và con số đó thiếu vài phần trăm.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn ở sections[9].right.text; tương tự quiz[1].explanation chép sections[4], quiz[0].explanation chép sections[2], 'cú pháp tra ba mươi giây là ra' ở lead và practicePrompt, câu sao lưu/khôi phục/bản sao đọc ở realWorldExample và closing. Lời giải quiz không thêm góc nhìn nào ngoài thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải để nói vì sao từng nhiễu sai (vd. vì sao 'kết quả thay đổi theo thời gian' không phải lý do).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "nguyên nhân phổ biến nhất là N cộng một, thứ mà cả hai cách đó gần như không giúp gì",
+      "loai": "su-pham",
+      "vi_sao": "Mục 'Ba' chỉ nêu tên N cộng một, không nói cơ chế (một truy vấn danh sách rồi một truy vấn cho mỗi phần tử); với bài tổng kết, cả ba 'thói quen' đều được khẳng định trong một đoạn ngắn chứ không được giải thích từng bước.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cơ chế cho N cộng một và một câu vì sao chỉ mục không chữa được nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng python3 3.13: in ('Git',0,None),('Python',2,70.0),('SQL',5,77.0), không dòng 'chặn' nào - trượt expectedOutput như mong đợi."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra trùng từng ký tự với expectedOutput (3 dòng chặn, AVG SQL = (80+95)/2 = 87.5)."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Biến thể bỏ UNIQUE NOT NULL khỏi ten/email vẫn qua - yêu cầu đó không được kiểm."
+    },
+    {
+      "where": "sections[13] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission 'undelivered-products' có trong lib/tools/sql/missions.ts và mission-ids.json; lời giải tham chiếu khớp mô tả nhiệm vụ."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập tổng hợp thất-bại-trước-thành-công thật: lược đồ lỏng làm số đăng ký SQL ra 5 thay vì 2, và chỉ ràng buộc đúng mới sửa được số liệu.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng người giải thích cho đồng nghiệp; nhưng lời giải quiz chép lại thân bài và 'N cộng một', 'ghép trong' đứng một mình không kèm N+1 / INNER JOIN."
+}

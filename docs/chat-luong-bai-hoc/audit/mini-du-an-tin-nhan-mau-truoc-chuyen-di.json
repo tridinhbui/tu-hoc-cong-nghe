@@ -1,0 +1,119 @@
+{
+  "slug": "mini-du-an-tin-nhan-mau-truoc-chuyen-di",
+  "id": 2104,
+  "unit": "L092-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Chỉ đổi tên, ngày, loại phòng cho từng khách; phần còn lại là mẫu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tin 1 theo chính sections[4].steps[0] phải nêu \"tiền đã cọc hoặc còn phải trả\" và ngày đi - đều khác theo từng khách. Dặn \"chỉ đổi tên, ngày, loại phòng\" (lặp ở sections[4].steps[3].detail và quiz[3] đáp án) dễ dẫn tới gửi số tiền của khách trước cho khách sau - đúng loại sai tốn kém nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm \"số tiền cọc/còn phải trả, số người\" vào danh sách trường phải thay ở keyTakeaways[3], flow steps[3] và đáp án quiz[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].title",
+      "quote": "Tin dặn trước hứa phòng sẵn sàng",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề tình huống nói tin dặn trước (tin 2), nhưng s1 viết \"Bạn nhờ AI soạn tin chào sáng ngày đến\" (tin 3) - lẫn hai tin mà chính bài vừa phân biệt.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề thành \"Tin chào ngày đến hứa phòng sẵn sàng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bad_stale.text",
+      "quote": "Vài khách đến 13 giờ 30 chờ thêm nửa tiếng dù phòng đã sẵn sàng",
+      "loai": "su-pham",
+      "vi_sao": "Hệ quả không suy ra từ mẫu cũ: mẫu ghi 14 giờ thì khách sẽ đến 14 giờ, còn khách đến 13 giờ 30 thì quầy đang theo giờ mới sẽ cho vào. Đổi giờ sớm hơn là thay đổi có lợi nên ví dụ hậu quả của mẫu lỗi thời yếu và mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi tình huống sang thay đổi bất lợi (vd. giờ nhận phòng lùi từ 14 giờ sang 15 giờ, hoặc số liên lạc đổi) để mẫu cũ thật sự làm khách chờ hoặc gọi nhầm số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "Bạn cần một tin dặn trước ngày đến cho khách của nhà nghỉ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài gọi là mini-dự án ghép ba tin, nhưng phần thực hành chỉ soạn tin 2; tin 1 (xác nhận, có số tiền) và tin 3 không được luyện, và không có bước ghép cả chuỗi thành sản phẩm.",
+      "nguon": null,
+      "de_xuat": "Làm giàu aiLab hoặc application thành nhiệm vụ ra đủ ba mẫu có ô [TÊN KHÁCH], [NGÀY ĐẾN], [SỐ TIỀN CỌC].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khoảnh khắc: khách vừa đặt xong",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất và một paragraph; trực giác \"ba ga\" nằm trong feynman bị gập. Lý do chia ba tin (khách cần thông tin khác nhau ở mỗi thời điểm) chỉ được nói đầy đủ ở explanation của câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3] thành hai đoạn có cụm in đậm: điều khách lo ở mỗi thời điểm và vì sao tin gộp bị đọc lướt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "đã giữ chỗ chưa, đi đường nào, mấy giờ vào được",
+      "loai": "bien-tap",
+      "vi_sao": "Lead gần như chép whyItMatters (\"đã giữ chỗ chưa, đường tới đó thế nào, mấy giờ được vào\"); closing[0] lặp keyTakeaways[0] và diagram.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để nêu câu hỏi bài trả lời, và closing thêm góc nhìn (mẫu là lời hứa lặp lại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Kiểm với buồng phòng, rồi sửa nếu chưa chắc",
+      "loai": "quiz",
+      "vi_sao": "Câu đáp án lủng củng: đã kiểm với buồng phòng thì không còn \"chưa chắc\"; ý đúng là sửa câu theo tình trạng thật. Phương án này cũng ngắn hẳn ba phương án kia.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Hỏi buồng phòng, rồi sửa câu cho khớp tình trạng phòng thật\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Hứa nâng hạng là cam kết chưa ai duyệt và gắn với đánh giá, việc khách sạn thường không được làm.",
+      "loai": "quiz",
+      "vi_sao": "Quy định về đánh giá có đổi thưởng không được dạy ở thân bài; câu \"thường không được làm\" không nói ai cấm.",
+      "nguon": null,
+      "de_xuat": "Nói rõ \"các nền tảng đặt phòng và đánh giá cấm đổi quyền lợi lấy đánh giá tốt\" sau khi tra nguồn.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toan-bai",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; đã đo độ dài phương án mọi câu bằng python."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Hứa nâng hạng là cam kết chưa ai duyệt và gắn với đánh giá, việc khách sạn thường không được làm. — chính sách 2026 của Booking.com/Google/Tripadvisor về đánh giá có đổi thưởng"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân rã rõ ba tin theo ba thời điểm và aiLab dạy được cả hai thói quen: đưa dữ kiện thật và cấm AI thêm lời hứa.",
+  "giong_van": "Giọng gần gũi, câu ngắn và rõ; thân bài mỏng, tình huống có chỗ lẫn tin 2 với tin 3 và một hệ quả không hợp lý."
+}

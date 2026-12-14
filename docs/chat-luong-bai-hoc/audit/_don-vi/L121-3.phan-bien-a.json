@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "dien-thoai-mat-hoac-hong-giua-chuyen-cong-tac-ban-con-gi",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đề không nói lịch sao lưu rơi vào ngày nào, và thân bài cũng không nói (chỉ có 'Hàng tuần anh vẫn sao lưu'). Vì vậy 'tối đa' phải lấy trường hợp xấu nhất trên mọi lịch: sao lưu hằng tuần thì mất gần trọn 7 ngày (lần sao lưu gần nhất là 7 ngày trước, lần kế tiếp chưa kịp chạy). Ở tình huống đó, '7 ngày' là câu trả lời đúng hơn đáp án được khoá. Đáp án khoá 'Tối đa 6 ngày' không suy ra được từ cách đọc nào. Theo đúng điều kiện trong ngoặc của chính nó ('ngay sau lần cuối tuần trước', tức sáng thứ Hai) thì chỉ mất khoảng 3-4 ngày. Nếu lịch là cuối tuần (Chủ nhật) thì mất khoảng 4 ngày, còn nếu là thứ Sáu thì khoảng 6,1 ngày. Lời giải chỉ nói 'gần một tuần' và 'không phải cả tuần nếu đã sao lưu hôm trước', tức là dựa vào một lần sao lưu 'hôm trước' mà đề không hề cho. Chú thích của phương án 7 ngày, '= coi như chưa từng sao lưu', cũng sai về logic: chưa từng sao lưu thì mất toàn bộ dữ liệu, không phải 7 ngày. Người học hiểu bài sẽ chọn 7 ngày, bị chấm sai, rồi được đưa một lời giải 'gần một tuần' đúng với câu mình vừa chọn.",
+    "bang_chung": "Mô phỏng ở scratchpad/verify-run/L121-3-a/gap.py: sao lưu hằng tuần lúc 20h vào ngày b, mất máy vào giờ h bất kỳ của thứ Năm, tính lượng dữ liệu mất nhiều nhất theo từng b. Kết quả: T2=3,12; T3=2,12; T4=1,12; T5=6,96; T6=6,12; T7=5,12; CN=4,12 ngày. Lấy max trên mọi lịch thì ≈ 6,96 ngày, tức gần 7, không phải 6. Với điều kiện trong ngoặc của đáp án khoá (sao lưu ngay sau cuối tuần, tức thứ Hai) thì được ≈ 3,1 ngày. Thân bài: 'Hàng tuần anh vẫn sao lưu ảnh hoá đơn', không nêu ngày sao lưu."
+  }
+]

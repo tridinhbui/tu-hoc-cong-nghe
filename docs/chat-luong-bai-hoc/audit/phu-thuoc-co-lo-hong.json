@@ -1,0 +1,108 @@
+{
+  "slug": "phu-thuoc-co-lo-hong",
+  "id": 132,
+  "unit": "L007-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Trong cổng tích hợp liên tục, chạy tự động ở mỗi thay đổi",
+      "loai": "ky-thuat",
+      "vi_sao": "Quét chỉ ở mỗi thay đổi bỏ sót đúng kịch bản bài dạy: lỗ hổng được công bố hôm nay cho một gói mà repo không có commit nào chạm tới thì CI không chạy lại và không báo. Thực hành chuẩn là CI cộng giám sát liên tục/định kỳ (cảnh báo advisory, quét image đang chạy). Vì vậy nhiễu 'Trên máy chủ thật, quét các gói đang chạy' là một biện pháp hợp lệ, và câu hỏi 'tốt nhất' dạy một hình mẫu dẫn tới bỏ sót.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Trong CI ở mỗi thay đổi, và theo lịch hoặc theo cảnh báo khi có công bố mới'; viết lại nhiễu kia thành sai lầm thật (vd. 'chỉ khi chuẩn bị phát hành bản lớn').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Vì sao quét lỗ hổng phải phủ cả phụ thuộc gián tiếp?",
+      "loai": "su-pham",
+      "vi_sao": "Phụ thuộc gián tiếp không được dạy trong sections; chỉ có ở realWorldExample và keyTakeaways. Tương tự quiz[4] hỏi vị trí đặt công cụ quét mà thân bài không nói câu nào về công cụ quét.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau comparison: cây phụ thuộc, lockfile, và nơi chạy công cụ quét.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Chạy công cụ quét lỗ hổng trên cây phụ thuộc của dự án.",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài không nêu tên một công cụ, một lockfile, một mã CVE hay một sự cố thật; người học không biết lệnh nào để chạy (npm audit, pip-audit, Dependabot/Renovate...). Ứng dụng dừng ở mức khẩu hiệu.",
+      "nguon": null,
+      "de_xuat": "Nêu một hai lệnh cụ thể kèm đầu ra mẫu, và một sự cố thật (vd. Log4Shell) để minh hoạ cửa sổ thời gian.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Đồng hồ bắt đầu chạy khi công bố",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; sau đó là comparison, callout, scenario, chart nối nhau không có đoạn dạy. Dàn ý không đọc ra được từ heading và cơ chế 'vì sao lạc hậu thì vá chậm' chỉ được khẳng định trong comparison.",
+      "nguon": null,
+      "de_xuat": "Thêm hai heading-mệnh đề (vd. 'Lỗ hổng thường ở gói bạn không chọn', 'Khoảng cách phiên bản quyết định tốc độ vá') với paragraph giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nghịch lý là cửa sổ nguy hiểm nhất mở ra đúng lúc bản vá xuất hiện.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: công bố và bản vá không phải lúc nào cũng cùng lúc (có lỗ hổng công bố trước khi có bản vá, có zero-day bị khai thác trước công bố). Câu mở đầu cũng loại 'Tăng dần theo thời gian...' dù rủi ro thật tiếp tục tăng khi công cụ khai thác lan rộng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nêu điều kiện: 'thường gặp nhất là công bố kèm bản vá; nếu chưa có bản vá thì...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "kết luận ấy phải đến từ việc đọc mô tả và kiểm tra mã của mình, không từ hy vọng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài bảo phải kiểm chứng nhưng không dạy cách: khoảng phiên bản bị ảnh hưởng, hàm/tính năng bị ảnh hưởng trong advisory, có gọi tới đường mã đó không. Cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm các bước kiểm chứng cụ thể, có thể ở dạng flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao rủi ro tăng vọt ngay khi lỗ hổng được công bố?",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên câu mở đầu (cùng đáp án); quiz[2] lặp practicePrompt; closing[0] lặp title/summary.keyIdea ('Lỗ hổng của thư viện là lỗ hổng của bạn'). Năm câu quiz đều hỏi lại lời khẳng định, không câu nào áp dụng.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] và quiz[2] bằng câu chẩn đoán (vd. cho một advisory và hai dự án, hỏi dự án nào bị ảnh hưởng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức 0.5+k*x và s hữu hạn ở mọi đầu thanh trượt; không có mã chạy được."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "các máy quét được cập nhật trong vòng vài giờ tới vài ngày — cần nguồn số liệu thời gian từ công bố tới bị quét/khai thác (vd. báo cáo time-to-exploit)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản thông báo lỗ hổng có nhánh sai thật (vá vội làm hỏng dịch vụ, hoãn vá) và gắn đúng với lập luận 'cập nhật đều thì vá nhanh'.",
+  "giong_van": "Giọng gọn và tự nhiên, nhưng thân bài quá mỏng, nhiều lời khẳng định không có giải thích đi kèm."
+}

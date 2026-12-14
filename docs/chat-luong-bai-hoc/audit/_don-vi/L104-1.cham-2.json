@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "freelancer-loc-cau-hoi-lam-ro-yeu-cau",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Không có khẳng định sai, ví dụ công việc cụ thể (menu, poster, bìa sách, mẫu prompt), nhưng hai tiêu chí lọc chỉ được nêu và lặp lại ở gần mọi trường, không giải thích vì sao là năm câu; trực giác bác sĩ nằm trong feynman bị gập, comparison đứng sát list không đoạn nối. practicePrompt coi câu về 'cảm xúc' là quá trừu tượng trong khi khối comparison xếp 'cảm xúc muốn tạo' vào nhóm Nên giữ, và nhiễu về ngân sách ở quiz[3] gần với một câu hỏi freelancer thường được khuyên hỏi."
+  }
+]

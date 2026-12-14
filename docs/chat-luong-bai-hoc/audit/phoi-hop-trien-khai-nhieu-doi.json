@@ -1,0 +1,127 @@
+{
+  "slug": "phoi-hop-trien-khai-nhieu-doi",
+  "id": 112,
+  "unit": "L004-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Hai dịch vụ đang có quá nhiều điểm giao tiếp với nhau",
+      "loai": "quiz",
+      "vi_sao": "Chính bài dạy rằng phối hợp lặp lại là vấn đề ranh giới (sections[4] 'vấn đề nằm ở ranh giới chứ không ở lịch'; quiz[4] đáp án 'tương thích hoặc ranh giới'; keyTakeaways[3] 'chất lượng ranh giới'), nên người hiểu bài bảo vệ được phương án ghép chặt quá nhiều điểm giao tiếp là điều nhu cầu triển khai đồng thời cho thấy.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật không trùng bài, ví dụ 'Hai đội cần một cửa sổ triển khai chung cố định'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Phải triển khai đồng thời luôn là dấu hiệu của thay đổi phá vỡ tương thích chưa chia nhỏ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối 'luôn' mâu thuẫn với chính khối flow sections[6] ('Phần nào làm được thì ra khỏi cuộc phối hợp. ... Phần còn lại triển khai theo kịch bản'), tức thừa nhận có phần không chia được; bài không nói khi nào chia nhỏ là không khả thi hoặc quá đắt.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'gần như luôn' và thêm một câu trong paragraph về trường hợp chia nhỏ không đáng (đổi một lần, rủi ro thấp).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].starter",
+      "quote": "chap_nhan = {\"cu\": {\"v1\"}, \"moi\": {\"v1\", \"v2\"}}",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: sửa chap_nhan[\"cu\"] thành {\"v1\", \"v2\"} cũng in đúng expectedOutput, tức là 'sửa' bản cũ của B vốn đã chạy trên production - đúng sai lầm khái niệm bài muốn tránh - vẫn qua bài tập.",
+      "nguon": null,
+      "de_xuat": "Kiểm thêm trong mã rằng chap_nhan['cu'] không đổi (in ra tập chấp nhận của bản cũ) hoặc ghi rõ trong task: bản cũ đã triển khai, không sửa được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nếu bản mới của A vẫn hiểu được dạng cũ, và bản cũ của A vẫn xử lý được dạng mới",
+      "loai": "bien-tap",
+      "vi_sao": "Câu đặt cả hai vế vào A, trong khi exercise và scenario mô hình hoá A phát - B nhận; người học dễ lẫn ai cần tương thích chiều nào. Thuật ngữ backward/forward compatibility và mẫu expand-contract (parallel change) không được nêu tên ở đâu.",
+      "nguon": null,
+      "de_xuat": "Viết theo bên phát/bên nhận và thêm thuật ngữ gốc: 'bên nhận mới đọc được dạng cũ (backward compatible), bên nhận cũ chịu được dạng mới (forward compatible)'; gọi tên expand-contract.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[1].detail",
+      "quote": "Lui một bên trước tạo đúng trạng thái không tương thích mà bạn đang cố tránh, nên đường lui phải đồng thời.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý xuất hiện gần nguyên văn ở callout sections[3], flow này, practicePrompt.explanation và scenario node trien-khai-cung; list sections[4] cũng lặp lại hai bước của flow (viết kịch bản lui, đếm số lần mỗi quý).",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở callout, viết lại các chỗ sau để thêm góc nhìn (ví dụ dữ liệu đã ghi ở dạng mới khi lui).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Ba bước để tránh triển khai đồng thời là gì?",
+      "loai": "quiz",
+      "vi_sao": "Quiz nghiêng về nhớ lại: quiz[0] hỏi lại gần nguyên câu mở đầu, quiz[1] hỏi thuộc ba bước, quiz[3] hỏi tên thước đo; bài có exercise Python nhưng không có câu đọc mã/dự đoán đầu ra nào (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng câu dự đoán: với phat_ra/chap_nhan cho trước, bao nhiêu trạng thái chạy được và cặp nào hỏng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "nên có bốn trạng thái trung gian khi triển khai",
+      "loai": "bien-tap",
+      "vi_sao": "Trong bốn tổ hợp có hai là đầu mút (cũ-cũ, mới-mới), chỉ hai là trạng thái trung gian.",
+      "nguon": null,
+      "de_xuat": "Viết 'bốn tổ hợp phiên bản có thể gặp khi triển khai'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Số người tham gia đông nên dễ có thao tác nhầm",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao triển khai phối hợp rủi ro hơn?' không giới hạn, và nhiều người thao tác cùng lúc giữa đêm cũng là một nguồn rủi ro thật; nhiễu này đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Thêm 'chủ yếu' vào câu hỏi hoặc thay nhiễu bằng một hiểu lầm rõ hơn.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In 'Trạng thái chạy được: 3/4 / Thứ tự triển khai quan trọng' - trượt như mong muốn."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput 4/4."
+    },
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Biến thể sửa chap_nhan['cu'] thay vì phat_ra['moi'] cũng in đúng expectedOutput - bài tập qua được bằng một sửa sai khái niệm."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise mô hình hoá ma trận bốn tổ hợp phiên bản nên người học thấy tận mắt vì sao tương thích hai chiều làm thứ tự triển khai hết quan trọng, và scenario dẫn tới cả bước gỡ nhánh cũ sau khi kiểm nhật ký.",
+  "giong_van": "Rõ, câu ngắn, có heading mệnh đề tốt, nhưng chỉ một heading và ý đường lui lặp ở bốn chỗ."
+}

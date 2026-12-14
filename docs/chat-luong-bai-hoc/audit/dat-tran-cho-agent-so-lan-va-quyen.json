@@ -1,0 +1,127 @@
+{
+  "slug": "dat-tran-cho-agent-so-lan-va-quyen",
+  "id": 2518,
+  "unit": "L133-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba việc đầu có hậu quả ra ngoài và khó đảo ngược",
+      "loai": "quiz",
+      "vi_sao": "Lời giải quiz gọi theo vị trí ('Ba việc đầu'); thứ tự phương án do balanceLessonQuizzes đặt lúc dựng, nên cụm này chỉ tình cờ đúng khi đáp án đứng đầu và dễ đọc nhầm thành 'ba phương án đầu'.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Gửi thư, trả tiền và xoá dữ liệu có hậu quả ra ngoài…'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "Mỗi việc tối đa 5 bước; mỗi ngày tối đa 100 bước (20 việc x 5).",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập thực hành duy nhất dựng trần bằng một trang quy tắc viết cho trợ lý ('Không tự thử lại, không tự nâng trần'), tức dựa vào chính mô hình tự đếm bước và tự kiềm chế — đúng điều paragraph sections[3] bảo tránh ('không nằm trong sự cẩn thận của công cụ') và trái với ví von cầu dao, vốn ngắt từ bên ngoài thiết bị. Scenario còn cho lựa chọn 'Trợ lý tự nâng trần lên 50 bước', ngầm nói trần là lời dặn agent có thể vượt. Người học dễ kết luận viết 'tối đa 5 bước' vào prompt là đã có cầu dao.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout sections[7] hoặc paragraph sections[3]: trần phải do hệ thống chạy agent đếm và ngắt (cài đặt số lượt tối đa, ngân sách); trang quy tắc là bản đặc tả để IT cấu hình, không phải lệnh cho trợ lý. Đổi nhánh 'tự nâng trần' thành 'trần chỉ viết trong prompt nên trợ lý không dừng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad2.text",
+      "quote": "gửi 30 email sai cho nhà cung cấp trước khi ai nhìn thấy",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài đã đặt gửi thư là hành động phải qua người duyệt (realWorldExample, list sections[6], aiLab); gỡ trần số bước không gỡ bước duyệt, nên agent không thể gửi 30 email mà không ai thấy. Hệ quả này trộn hai loại trần mà bài đang dạy là tách biệt.",
+      "nguon": null,
+      "de_xuat": "Đổi hệ quả thành thứ trần số bước thật sự chặn: lần sau một lỗi khác chạy cả đêm, đầy hàng chờ, tốn chi phí gọi mô hình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[1]",
+      "quote": "Trần số việc mỗi ngày: giới hạn thiệt hại nếu có lỗi lặp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Danh sách 'Ba loại trần' nói trần số việc mỗi ngày, nhưng chart, practicePrompt, aiLab và summary.formula lại dùng trần số bước mỗi ngày. Bài không giải thích vì sao cần trần bước/ngày khi đã có trần bước/việc và việc/ngày (tích của hai trần kia đã chặn tổng), và summary.formula 'Trần ngày tối đa = số việc mỗi ngày × số bước tối đa mỗi việc' mô tả một trần không bao giờ chạm.",
+      "nguon": null,
+      "de_xuat": "Chọn một khái niệm và giải thích: trần bước/ngày có ích khi số việc không bị chặn, và nên đặt thấp hơn tích để bắt lỗi lặp sớm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Khi đường tối đa vượt đường trần, agent sẽ bị dừng trước khi làm hết việc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đường 'tối đa' giả định mọi việc dùng hết bước; việc thường xong sớm hơn, nên chỉ là 'có thể' bị dừng.",
+      "nguon": null,
+      "de_xuat": "Sửa 'sẽ' thành 'có thể', và nói đường tối đa là trường hợp xấu nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "thử, lỗi, thử lại, tốn thời gian và tiền",
+      "loai": "su-pham",
+      "vi_sao": "Bài nêu chi phí tiền nhưng không dạy trần chi phí/ngân sách (loại trần phổ biến ở công cụ agent), cũng không nói một 'bước' là gì (một lần gọi công cụ? một lượt mô hình?) để người học đặt được con số.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] định nghĩa 'bước' và nhắc trần chi phí như loại thứ tư.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Giúp agent nhớ nhiều thông tin hơn trong một việc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học hay mắc; tương tự 'Việc tự bị xoá để không ai phải xử lý' ở quiz[4] và 'Thiếu nhiều, vì mỗi việc cần ít nhất 100 bước' ở practicePrompt. Quiz[1] là phép nhân một bước.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Đảm bảo agent làm xong mọi việc trong ngày' hay 'Thay cho bước người duyệt hành động ra ngoài'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Người làm sai một lần thì tự dừng vì thấy ngượng.",
+      "loai": "bien-tap",
+      "vi_sao": "Khái quát hoá quá mức và lệch trọng tâm; lý do thật là người nhận ra lặp vô ích, agent thì không có tín hiệu đó nếu không ai đếm.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Người thử ba lần không được thì đổi cách hoặc hỏi; agent không có tín hiệu đó trừ khi có ai đếm hộ.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1].options",
+      "ket_qua": "khop",
+      "ghi_chu": "6×25=150; 25−6=19; 6+25=31 khớp phép tính ghi kèm."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "5×20=100; 5+20=25."
+    },
+    {
+      "where": "sections[4].series",
+      "ket_qua": "khop",
+      "ghi_chu": "x*steps và min(x*steps, cap) ở hai đầu thanh trượt (steps 1–10, cap 10–100, x 1–20) không NaN/Infinity."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví von cầu dao gọn và đúng tinh thần, và scenario chạm trần giữa đêm cho thấy rõ trần chỉ có ích khi có người nhận thông báo.",
+  "giong_van": "Câu ngắn, dễ đọc với người không viết code; heading thứ hai là nhãn ('Ba loại trần và một danh sách') và mạch giữa list, callout, aiLab rời nhau."
+}

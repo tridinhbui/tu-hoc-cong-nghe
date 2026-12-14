@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "go-he-thong-cu",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn chữ nghĩa có thật trong cùng một bài: practicePrompt.explanation nói ngày tắt là 'bước cuối chứ không phải bước đầu' (đối lập trực tiếp với nhiễu 'Đặt một ngày tắt'), trong khi keyTakeaways[2], sections[4].items[0] và đáp án keyed của quiz[4] đều dạy đặt ngày tắt ngay từ đầu kế hoạch. Có thể dung hoà (practice nói về giai đoạn cuối khi còn 3%, quiz[4] nói về lúc lập kế hoạch), nhưng bài không nói ra sự phân biệt ấy, và bản thân tình huống 3% chưa có ngày tắt đã ngầm trái với lời khuyên của bài. Hạ xuống Medium: phần thực hành là hình thành, và ở quiz[4] ba phương án còn lại (giao đội khác, chờ tự giảm, ngừng hỗ trợ để ép) đều kém rõ ràng, nên khả năng người học bị chấm sai vì câu này thấp; lời buộc 'sẽ loại đúng đáp án quiz[4]' là thổi phồng.",
+    "bang_chung": "practicePrompt.explanation: 'ngày tắt là bước cuối chứ không phải bước đầu'; keyTakeaways[2]: 'Đặt ngày tắt ngay từ đầu'; sections[4]: 'kèm một ngày cụ thể'; quiz[4] correct=1 'Đặt ngày tắt và coi việc gỡ là một phần của kế hoạch từ đầu'; scenario sections[7] keyed 'Tìm ra ai đang gọi nó rồi đặt một ngày gỡ' (đồng hướng với practice, không với quiz[4])."
+  },
+  {
+    "slug": "khi-nao-tach-dich-vu",
+    "where": "quiz[1].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Chi phí của việc tách dịch vụ gồm những gì?' không có từ giới hạn (chính/lớn nhất/cốt lõi), và explanation của chính câu ấy thừa nhận nhiễu là đúng: 'Chi phí hạ tầng thì có thật nhưng nhỏ nhất trong danh sách'. Vậy options[1] là một khẳng định đúng cho câu hỏi như đang viết; options[2], [3] cũng là chi phí có thật. So sánh: bài go-he-thong-cu quiz[1] cùng kiểu đã viết 'Chi phí lớn nhất', còn ở đây thì thiếu. Chữ 'rất nhiều tiến trình' chỉ là phóng đại nhẹ, không biến mệnh đề thành sai. Không lên High vì đáp án keyed vẫn là phương án tốt nhất hiển nhiên (khớp nguyên văn cột 'Trả bằng' ở sections[2]), nên người hiểu bài vẫn chọn đúng; lỗi nằm ở chỗ câu hỏi có nhiều đáp án đúng về mặt chữ, sửa bằng cách thêm 'chủ yếu/đặc trưng' vào câu hỏi.",
+    "bang_chung": "quiz[1].question: 'Chi phí của việc tách dịch vụ gồm những gì?'; quiz[1].explanation: 'Chi phí hạ tầng thì có thật nhưng nhỏ nhất trong danh sách'; đối chiếu go-he-thong-cu quiz[1]: 'Chi phí lớn nhất của việc giữ hệ thống cũ song song là gì?'."
+  },
+  {
+    "slug": "khi-nao-tach-dich-vu",
+    "where": "quiz[4].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án đúng của bài trước (to-chuc-phan-chieu-kien-truc practicePrompt) là 'Giao phần đó cho một đội riêng chịu trách nhiệm trọn vẹn' - tức là phải có đội sở hữu. Đáp án keyed của quiz[4] ở đây ('Dựng ranh giới nội bộ trước, tách khi có đội riêng sở hữu') chứa đúng điều đó, nên không mâu thuẫn với đáp án bài trước. Bài trước còn nói rõ thứ tự là đội trước mã: feynman oneLiner 'hãy chia đội theo hình dạng ấy trước khi chia mã' và scenario keyed 'Chia mười hai người thành ba đội' trước, không phải đồng thời với tách mã. Nhiễu 'Làm cả hai cùng lúc để tránh giai đoạn chuyển tiếp' sai ở chỗ bỏ qua bước ranh giới nội bộ rẻ và sửa được - đúng sai lầm bài này dạy (sections[5]). Chỉ còn một ma sát chữ: bài trước hỏi 'Việc gì nên làm cùng lúc?', trùng từ 'cùng lúc' với nhiễu này; nếu cần sửa thì sửa câu hỏi practice của bài trước (nó cũng tự lệch với feynman 'trước khi chia mã' của chính nó), không phải nhiễu ở đây.",
+    "bang_chung": "to-chuc-phan-chieu-kien-truc.practicePrompt correct=0 'Giao phần đó cho một đội riêng chịu trách nhiệm trọn vẹn'; feynman.oneLiner: 'chia đội theo hình dạng ấy trước khi chia mã'; khi-nao-tach-dich-vu quiz[4] correct=3 'Dựng ranh giới nội bộ trước, tách khi có đội riêng sở hữu'; sections[5]: 'tìm đường cắt đúng ở nơi rẻ trước'."
+  }
+]

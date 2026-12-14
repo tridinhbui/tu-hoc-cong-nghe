@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "trong-luc-co-su-co-vai-tro",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng chuẩn chỉ huy sự cố và scenario 02:40 cụ thể, có nhánh rẽ tốt, nhưng phần dạy chỉ khoảng 170 từ: các cơ chế (vì sao người điều phối mất bức tranh, vì sao bị ngắt tốn kém) chỉ được nêu chứ không giải thích, còn heading là nhãn. Quiz chỉ có câu hỏi 'vì sao' để nhớ lại, và quiz[0] cùng quiz[2] tự thừa nhận 'Ba lựa chọn kia đều đúng' / 'đều là lợi ích thật' trong khi câu hỏi không giới hạn, tức nhiễu cũng đúng (High)."
+  }
+]

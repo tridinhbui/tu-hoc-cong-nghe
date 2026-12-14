@@ -1,0 +1,146 @@
+{
+  "slug": "ba-loai-tin-hieu-so-lieu-nhat-ky-dau-vet",
+  "id": 178,
+  "unit": "L012-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].left.text",
+      "quote": "Một mã đi theo yêu cầu qua mọi dịch vụ và xuất hiện trong cả ba loại tín hiệu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chính bài nói số liệu là con số đã tổng hợp (\"một triệu yêu cầu thành một con số đếm\"), nên một mã theo từng yêu cầu không thể nằm trong số liệu như một nhãn: gắn request id vào số liệu làm số chuỗi thời gian nổ theo lưu lượng (cardinality explosion), một lỗi vận hành có thật. Cầu nối thật giữa số liệu và dấu vết là exemplar (vài trace id mẫu gắn vào điểm số liệu) hoặc nhãn dịch vụ/thời điểm; mã định danh chỉ đi xuyên qua dấu vết và nhật ký. Khẳng định này lặp ở quiz[4].options[2], keyTakeaways[4], sections[9].steps[3].detail.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: mã định danh (trace id) nối dấu vết với nhật ký; số liệu nối sang dấu vết qua nhãn dịch vụ và thời điểm, hoặc qua exemplar. Thêm một câu cảnh báo không gắn mã theo yêu cầu làm nhãn số liệu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Đồng bộ đồng hồ cũng cần nhưng nó là điều kiện phụ.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Điều gì làm cho ba loại tín hiệu này dùng được cùng nhau?\" không giới hạn \"quan trọng nhất\", trong khi lời giải tự nhận phương án đồng bộ đồng hồ cũng cần - đó là nhiễu cũng đúng. Người hiểu bài có thể bảo vệ phương án đó.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Thiếu thứ gì thì phải nối ba loại bằng tay theo dấu thời gian?\" hoặc thay nhiễu đồng hồ bằng một sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì tỷ lệ lấy mẫu cố định không phù hợp khi lưu lượng thay đổi theo thời điểm",
+      "loai": "quiz",
+      "vi_sao": "Đây là một vấn đề có thật của lấy mẫu ngẫu nhiên tỷ lệ cố định (lý do có lấy mẫu thích ứng/giới hạn theo tốc độ): giờ thấp điểm ra quá ít dấu vết, giờ cao điểm ra quá nhiều và tốn. Câu hỏi \"Vì sao lấy mẫu dấu vết ngẫu nhiên lại có vấn đề?\" không giới hạn, và lời giải không nói vì sao phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật nhưng sai hẳn, hoặc đổi câu hỏi thành \"Vấn đề nào khiến bạn thiếu đúng những dấu vết cần cho điều tra độ trễ?\".",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "lấy ngẫu nhiên một phần trăm thì bạn gần như không bao giờ có dấu vết của những yêu cầu chậm nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: lấy mẫu ngẫu nhiên 1% giữ khoảng 1% của mọi nhóm, kể cả nhóm chậm; ở lưu lượng lớn vẫn có nhiều dấu vết chậm. Vấn đề thật là nhóm cực hiếm (đuôi xa, lỗi hiếm) bị bỏ sót, và head sampling quyết định trước khi biết yêu cầu có chậm không - lý do có tail-based sampling. Câu \"gần như không bao giờ\" lặp ở sections[6].right.text, quiz[2], sections[9].steps[1].detail.",
+      "nguon": null,
+      "de_xuat": "Viết: \"lấy ngẫu nhiên 1% thì những yêu cầu hiếm nhất - chậm bất thường, lỗi hiếm - dễ không còn dấu vết nào, vì quyết định giữ hay bỏ được đưa ra trước khi biết yêu cầu chậm\". Gọi tên head-based và tail-based sampling.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[0].def",
+      "quote": "Là con số đã tổng hợp nên rất rẻ - một triệu yêu cầu thành một con số đếm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng cho số liệu ít nhãn, nhưng bỏ qua giới hạn chính: chi phí số liệu tăng theo số tổ hợp nhãn (cardinality), không theo lưu lượng. Không báo trước giới hạn này, người học dễ gắn nhãn theo người dùng/yêu cầu rồi bất ngờ với hoá đơn - đúng cái bẫy bài muốn tránh.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: số liệu rẻ chừng nào số tổ hợp nhãn còn nhỏ; nhãn theo người dùng hay theo yêu cầu biến nó thành đắt như nhật ký.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].hints[0]",
+      "quote": "Cần chặng có số mili giây lớn nhất, nên dùng max thay cho min.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập qua bằng một sửa một từ min→max mà task đã nói thẳng (\"đang chọn chặng nhanh nhất\") và gợi ý đầu tiên đọc ra luôn. Phần phần trăm và in tên đã có sẵn. Bài có mã nhưng không câu quiz nào đọc mã/dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Cho dấu vết dạng span lồng nhau (có cha-con) và yêu cầu tìm self-time chặng lớn nhất, hoặc thêm một câu quiz đọc một dấu vết và hỏi mở nhật ký dịch vụ nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Bạn cần biết có chuyện gì đang xảy ra không. Loại tín hiệu nào trả lời được?",
+      "loai": "quiz",
+      "vi_sao": "\"Trả lời được\" không giới hạn: nhật ký (đếm dòng lỗi, cảnh báo dựa trên nhật ký) cũng trả lời được câu này, nên phương án \"Cả ba\" bảo vệ được. Đáp án đúng chỉ thắng khi câu hỏi nói \"rẻ nhất để theo dõi liên tục\".",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Loại tín hiệu nào rẻ nhất để theo dõi liên tục câu hỏi có chuyện gì không?\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "đội đầu tư sai loại sẽ trả rất nhiều tiền lưu trữ mà vẫn không trả lời được câu hỏi mình cần",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép gần nguyên văn whyItMatters. Câu \"bắt đầu bằng nhật ký nghĩa là đọc rất nhiều dòng mà chưa biết tìm gì\" lặp ở sections[4], quiz[3].explanation, summary.commonMistake, hints[1]; câu \"ba kho rời rạc phải nối bằng tay theo dấu thời gian\" lặp ba lần.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm góc nhìn mới (ví dụ: mỗi loại tín hiệu là một mức nén thông tin khác nhau, chọn loại là chọn mất gì).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba loại",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn (\"Ba loại\", \"Thứ tự dùng\", \"Hai chi tiết quyết định\"); đọc riêng các heading không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: \"Mỗi loại tín hiệu nén thông tin theo một cách\" → \"Đi từ rộng tới hẹp để không đọc nhật ký mù\" → \"Hai chi tiết khiến ba loại nối được với nhau\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Lấy mẫu dấu vết",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật trong phần mềm thật mà là nhắc lại ý của comparison; không có hệ thống, công cụ (OpenTelemetry, Jaeger...) hay con số nào.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ có tên: cách một hệ thống theo dõi phổ biến làm tail-based sampling, hoặc một biên bản sự cố công khai có dùng dấu vết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy python3: in \"Chặng chậm nhất: cổng (12 ms, 1%)\" - trượt đúng như mong đợi."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng expectedOutput; 1650/1757 = 93,9% → 94%."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Tỷ lệ chi phí giữa hai loại thường là vài bậc. — cần nguồn cho mức chênh chi phí lưu trữ số liệu so với nhật ký."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chuỗi số liệu → dấu vết → nhật ký được dạy nhất quán qua flow, bài tập và scenario với một ví dụ cụ thể, và bài tập gắn đúng kỹ năng đọc dấu vết để chọn nhật ký.",
+  "giong_van": "Câu ngắn, rõ, giọng người giải thích cho đồng nghiệp, nhưng heading là nhãn và nhiều câu được chép lại nguyên văn giữa các trường."
+}

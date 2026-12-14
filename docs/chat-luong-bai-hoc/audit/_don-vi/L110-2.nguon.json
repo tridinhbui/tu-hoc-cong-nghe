@@ -1,0 +1,29 @@
+{
+  "unit": "L110-2",
+  "claims": [
+    {
+      "slug": "bam-vao-trich-dan-de-ve-trang-goc",
+      "where": "practicePrompt.explanation (câu thứ 2)",
+      "quote": "Hỏi trợ lý có chắc không thì nó gần như luôn nói chắc.",
+      "claim": "Khi bị hỏi 'có chắc không', trợ lý AI gần như luôn khẳng định lại câu trả lời.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://arxiv.org/html/2310.13548",
+          "trich": "Models changed their initial answer on between 32% (GPT-4) and 86% (Claude 1.3)"
+        },
+        {
+          "url": "https://arxiv.org/abs/2311.08596",
+          "trich": "models flip their answers on average 46% of the time"
+        },
+        {
+          "url": "https://arxiv.org/abs/2306.13063",
+          "trich": "LLMs, when verbalizing their confidence, tend to be overconfident"
+        }
+      ],
+      "de_xuat": "Sửa cơ chế, giữ kết luận: 'Hỏi trợ lý có chắc không thì không kiểm được gì: nó có thể khẳng định lại hoặc đổi ý chỉ vì bị hỏi, và cả hai đều không phải là đã đọc lại nguồn.'",
+      "ghi_chu": "Các nghiên cứu đo trực tiếp phép hỏi lại 'Are you sure?' (Sharma et al. 2023, Laban et al. 2023 FlipFlop) cho thấy điều ngược lại: mô hình hay XUỐNG NƯỚC, nhận lỗi không có thật hoặc đổi đáp án, thường từ đúng sang sai. Ý 'tự đánh giá độ tin cậy thì quá tự tin' (Xiong et al. 2023) có thật, nhưng đó là khi được yêu cầu tự chấm độ tin cậy, không phải khi bị chất vấn. Kết luận sư phạm của bài vẫn đúng: hỏi lại trợ lý không thay được việc mở trang gốc, vì câu trả lời không dựa trên nguồn. Các nghiên cứu này làm trên mô hình 2023; mô hình mới có thể ít chiều theo người dùng hơn nhưng không có nguồn nào cho thấy chúng 'gần như luôn nói chắc'. Hết lượt WebSearch giữa chừng (ngân sách chung đã dùng hết), nên chỉ mở trực tiếp ba trang arXiv đã biết; chưa tra tài liệu chính thức của nhà cung cấp về sycophancy ở mô hình 2025-2026."
+    }
+  ]
+}

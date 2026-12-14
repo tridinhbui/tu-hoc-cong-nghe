@@ -1,0 +1,60 @@
+{
+  "unit": "L072-1",
+  "claims": [
+    {
+      "slug": "dinh-muc-tai-nguyen-va-gia-cua-mot-cam-ket",
+      "where": "realWorldExample.description (cùng ý ở sections[4].right.text, diagram[2].label, quiz[1] keyed option index 2)",
+      "quote": "một quyết định kiến trúc chuyển tải từ máy chủ thường sang dịch vụ chạy theo sự kiện làm cam kết cũ thành vô dụng",
+      "claim": "Chuyển từ máy chủ thường sang dịch vụ chạy theo sự kiện làm cam kết ba năm cũ thành vô dụng.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://aws.amazon.com/savingsplans/faq/", "trich": "Compute Savings Plans apply to usage across Amazon EC2, AWS Lambda, and AWS Fargate."},
+        {"url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/savings-plan-compute-overview", "trich": "automatically apply across eligible services and regions, making them ideal for changing or dynamic workloads"},
+        {"url": "https://docs.cloud.google.com/docs/cuds", "trich": "a single flexible commitment to cover your eligible spend (Compute Engine, GKE, Cloud Run)"}
+      ],
+      "de_xuat": "Thu hẹp phát biểu theo phạm vi cam kết: rủi ro 'đổi loại' chỉ làm cam kết vô dụng khi cam kết gắn với một loại tài nguyên cụ thể (Reserved Instance, EC2 Instance Savings Plan, CUD theo tài nguyên). Cam kết theo chi tiêu linh hoạt (AWS Compute Savings Plans, Azure savings plan for compute, GCP flexible CUD) vẫn áp khi chuyển giữa máy ảo, container và serverless trong danh mục đủ điều kiện - đổi lại mức giảm thấp hơn. Có thể dùng ví dụ chuyển từ tính toán sang dịch vụ ngoài danh mục (ví dụ CSDL được quản lý, hoặc dịch vụ của nhà cung cấp khác) để giữ ý chính.",
+      "ghi_chu": "Ở 2026-11 cả ba nhà cung cấp lớn đều bán cam kết theo chi tiêu áp ngang nhiều dịch vụ tính toán; Azure ghi rõ phù hợp cho 'changing or dynamic workloads'. Lambda nằm trong Compute Savings Plans nên ví dụ EC2 -> Lambda của bài không đúng với loại cam kết phổ biến nhất của AWS. Câu quiz[3] option 'Đàm phán điều khoản cho phép chuyển đổi giữa các loại tài nguyên' cũng ngầm coi đây là điều phải đàm phán, trong khi nó là sản phẩm có sẵn."
+    },
+    {
+      "slug": "dinh-muc-tai-nguyen-va-gia-cua-mot-cam-ket",
+      "where": "sections[5].text (lặp lại ở quiz[1].explanation)",
+      "quote": "ba năm là khoảng thời gian mà phần lớn kiến trúc đều đổi một lần",
+      "claim": "Phần lớn kiến trúc phần mềm thay đổi một lần trong vòng ba năm.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không có số liệu đi kèm; nên làm mềm thành nhận định ('ba năm đủ dài để một quyết định kiến trúc lớn có thể xảy ra') hoặc gắn nhãn kinh nghiệm, không trình bày như sự thật thống kê.",
+      "ghi_chu": "Không tìm được nguồn chính thống nào đo tần suất thay đổi kiến trúc; ngân sách tìm kiếm của lượt đã cạn nên không tra thêm được khảo sát ngành. Không hạ thành sai."
+    },
+    {
+      "slug": "chuyen-rui-ro-sang-ben-khac",
+      "where": "quiz[4] (question, correct=3, explanation)",
+      "quote": "Ba nhóm kia khó chứng minh hoặc khó định giá hơn nhiều, nên chúng thường bị giới hạn nặng trong điều khoản",
+      "claim": "Bảo hiểm trách nhiệm mạng phù hợp nhất với chi phí xử lý sự cố; trách nhiệm với bên thứ ba, doanh thu mất do gián đoạn và chi phí khôi phục dữ liệu thường bị giới hạn nặng.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity/cyber-insurance", "trich": "Recovery and replacement of lost or stolen data"},
+        {"url": "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity/cyber-insurance", "trich": "Lost income due to business interruption"},
+        {"url": "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity/cyber-insurance", "trich": "Third-party cyber coverage generally protects you from liability if a third party brings claims"}
+      ],
+      "de_xuat": "Câu hỏi đang mơ hồ/khoá sai: cả bốn phương án đều là hạng mục chuẩn của bảo hiểm mạng (FTC liệt kê khôi phục dữ liệu, thu nhập mất do gián đoạn, trách nhiệm với bên thứ ba bên cạnh tư vấn pháp lý và thông báo). Riêng phương án 0 (người dùng yêu cầu bồi thường) chính là phần 'trách nhiệm' trong tên gọi. Viết lại câu hỏi để hỏi điều thật sự không chuyển được (uy tín, lòng tin khách hàng, hiểu biết về hệ thống), hoặc đổi thành 'nhóm nào thường dễ được chi trả nhất', và bỏ khẳng định ba nhóm kia 'thường bị giới hạn nặng' nếu không có nguồn.",
+      "ghi_chu": "Giới hạn phụ (sublimit) và thời gian chờ cho gián đoạn kinh doanh có tồn tại trên thực tế, nhưng không tra được nguồn chính thống trong lượt này để khẳng định 'thường bị giới hạn nặng'. Người học hiểu đúng rằng bảo hiểm trách nhiệm mạng chi trả khiếu nại của bên thứ ba sẽ bị chấm sai."
+    },
+    {
+      "slug": "chuyen-rui-ro-sang-ben-khac",
+      "where": "quiz[1].explanation (cùng ý ở sections[4].text, application.secondary)",
+      "quote": "Gần như mọi hợp đồng dịch vụ đều giới hạn trách nhiệm ở mức phí đã thu",
+      "claim": "Hợp đồng dịch vụ (đám mây) giới hạn trách nhiệm ở mức phí đã thu; tín dụng SLA là chế tài chính và nhỏ so với thiệt hại thật.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://aws.amazon.com/agreement/", "trich": "WILL NOT EXCEED THE AMOUNTS PAID BY YOU TO AWS ... FOR THE SERVICES THAT GAVE RISE"},
+        {"url": "https://aws.amazon.com/compute/sla/", "trich": "this SLA sets forth your sole and exclusive remedies"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm số minh hoạ: SLA EC2 trả tín dụng 10% / 30% / 100% phí tháng của dịch vụ bị ảnh hưởng theo mức uptime, và trần trách nhiệm trong AWS Customer Agreement là số tiền đã trả cho dịch vụ đó trong 12 tháng trước sự cố.",
+      "ghi_chu": "Đã mở AWS Customer Agreement mục 9.2 (trần = số tiền đã trả cho dịch vụ gây ra trách nhiệm, tính trong 12 tháng) và Amazon Compute SLA (tín dụng 10%/30%/100%, là chế tài duy nhất). 'trong kỳ' ở sections[4] khớp với tín dụng SLA tính theo tháng; trần hợp đồng AWS tính theo 12 tháng - vẫn đúng tinh thần. Không tra được trang GCP/Azure do hết ngân sách tìm kiếm."
+    }
+  ]
+}

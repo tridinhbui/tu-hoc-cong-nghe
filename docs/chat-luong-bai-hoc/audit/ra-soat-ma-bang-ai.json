@@ -1,0 +1,140 @@
+{
+  "slug": "ra-soat-ma-bang-ai",
+  "id": 1267,
+  "unit": "L057-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lựa chọn “Vì nó đã học…” cũng đúng",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận một phương án nhiễu cũng đúng, trong khi câu hỏi 'Vì sao AI rà soát chính mã bạn vừa viết lại hiệu quả?' không giới hạn về 'lỗi mà chính bạn không thấy'; người hiểu bài bảo vệ được phương án đó.",
+      "nguon": null,
+      "de_xuat": "Thay phương án 'Vì nó đã học từ rất nhiều mã nguồn...' bằng một sai lầm thật, ví dụ 'Vì nó chạy thử mã trên mọi đầu vào nên thấy được lỗi bạn bỏ sót', hoặc thu hẹp câu hỏi về lỗi mà chính người viết đọc nhiều lần không thấy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Kiểm tra bằng cách tự dựng trường hợp nó mô tả, thay vì bỏ qua hoặc sửa ngay",
+      "loai": "su-pham",
+      "vi_sao": "Cách xử lý cảnh báo mà bạn cho là không phải (tự dựng trường hợp, tránh sửa mù) chỉ được dạy ở closing (sections[11]) và trong lời giải practicePrompt; thân bài không có khối nào dạy, nhưng quiz[4] và practicePrompt đều hỏi.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào thân bài bằng cách thêm một mục vào list sections[7] (không thêm khối mới, không dời vị trí exercise), và để closing thêm góc nhìn khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "nên nó đọc đúng thứ nằm trên màn hình",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: mô hình cũng bị dẫn dắt bởi tên hàm, tên biến và chú thích (đọc 'ý định' từ chúng), nên nó không đọc 'đúng thứ trên màn hình' một cách trung lập. Bài 1268 ngay sau còn dạy rằng AI 'đoán hành vi đúng từ tên hàm' - hai bài cùng chặng nói ngược nhau.",
+      "nguon": null,
+      "de_xuat": "Nói rõ giới hạn: AI không có ý định lúc viết của bạn, nhưng vẫn bị tên và chú thích dẫn dắt; tên hàm đặt sai thì nó cũng đọc theo tên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].rows[2][2]",
+      "quote": "Bỏ sót vì chỉ thấy đoạn bạn dán vào",
+      "loai": "thoi-diem",
+      "vi_sao": "Giả định quy trình dán đoạn mã vào chat; công cụ rà soát pull request bằng AI hiện có thể đọc ngữ cảnh rộng hơn trong kho mã, nên lý do 'chỉ thấy đoạn bạn dán vào' có thể không còn đúng ở 2026-11 với mọi công cụ.",
+      "nguon": null,
+      "de_xuat": "Đổi lý do sang điều vẫn đúng: giả định giữa hai phần thường không được viết ra trong mã, nên kể cả đọc cả kho mô hình cũng không biết phần nào giả định gì; hoặc ghi rõ 'khi bạn chỉ dán một đoạn'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì kết quả rà soát của nó không nhất quán giữa các lần chạy trên cùng đoạn mã",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu đúng một phần: đầu ra của mô hình không tất định thật, và đó là một lý do thật để không dùng nó làm cổng duyệt cuối; người hiểu bài có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Vì AI hay báo lỗi giả nhiều hơn người, nên cần người lọc lại mọi cảnh báo'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "hàm dùng dấu lớn hơn nên bỏ sót đúng những bạn được 5 điểm",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài nói thẳng chỗ sai và cách sửa; bài tập qua được bằng đổi một ký tự '>' thành '>=' mà không luyện kỹ năng của bài (đặt câu hỏi rà soát, kiểm chứng cảnh báo).",
+      "nguon": null,
+      "de_xuat": "Để người học tự dựng trường hợp kiểm chứng cảnh báo của AI (ví dụ AI báo hai lỗi, một thật một giả, in kết quả cho từng trường hợp) thay vì chép sẵn bản sửa vào đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Câu hỏi rà soát nào cho kết quả hữu ích hơn?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã (exercise Python) nhưng không có câu quiz nào đọc mã, dự đoán đầu ra hay tìm lỗi - chuẩn mục 5.1.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đưa đoạn mã ngắn trong rào ``` và hỏi cảnh báo nào của AI là thật (ví dụ điều kiện biên ở hàm dat).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "vài tháng sau không ai biết dòng kiểm tra đó để làm gì và cũng không ai dám xoá",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp gần nguyên văn ở closing (sections[11].lines[1]); practicePrompt cũng hỏi lại đúng câu quiz[4]. Ý 'không có ý định nào để lấp' lặp ở realWorldExample, callout, quiz[1], keyTakeaways và feynman.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới; đổi practicePrompt sang một tình huống khác (ví dụ cảnh báo đúng một nửa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Hai nhóm lỗi",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề ('Hai nhóm lỗi', 'Hỏi thế nào'); đọc riêng các heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'AI mạnh ở lỗi có khuôn mẫu, yếu ở lỗi cần bối cảnh' và 'Câu hỏi buộc nó nêu điều kiện hỏng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In '2 bạn đạt' / '[3, 5, 5]' - khác expectedOutput như mong muốn (starter trượt)."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In '4 bạn đạt' / '[3]' đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bỏ sót vì chỉ thấy đoạn bạn dán vào - công cụ rà soát PR bằng AI ở 2026-11 có đọc ngữ cảnh toàn kho không, và có còn bỏ sót lỗi tương tác giữa các phần vì lý do này không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "sinh-kiem-thu-bang-ai",
+      "noi_dung": "Bài này nói AI 'đọc đúng thứ nằm trên màn hình' vì không có ý định; bài 1268 nói AI 'đoán hành vi đúng từ tên hàm' - tức nó cũng đọc ý định từ tên."
+    }
+  ],
+  "diem_manh": "Phân chia rõ nhóm lỗi AI bắt tốt và bỏ sót, có lý do bối cảnh và chi phí sửa, cùng một aiLab lắp prompt sát việc thật.",
+  "giong_van": "Câu ngắn, tự nhiên, thuật ngữ quen; nhưng heading dạng nhãn và nhiều câu lặp gần nguyên văn giữa các trường."
+}

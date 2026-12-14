@@ -1,0 +1,44 @@
+{
+  "unit": "L009-1",
+  "claims": [
+    {
+      "slug": "hieu-nang-bat-dau-bang-do",
+      "where": "quiz[0].explanation",
+      "quote": "Ngay cả người viết đoạn mã cũng đoán sai chỗ chậm với tỷ lệ rất cao, vì chi phí thật phụ thuộc dữ liệu, hình dạng tải và những lớp bên dưới mà mã không thể hiện.",
+      "claim": "Người viết mã đoán sai chỗ chậm với tỷ lệ rất cao",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.lysator.liu.se/c/pikestyle.html", "trich": "You can't tell where a program is going to spend its time."}
+      ],
+      "de_xuat": "Bỏ cụm 'với tỷ lệ rất cao' (không có phép đo định lượng nào được tìm thấy); viết thành nhận định kinh nghiệm, ví dụ: 'Ngay cả người viết đoạn mã cũng thường đoán sai chỗ chậm, vì...' — đúng tinh thần quy tắc 1 của Rob Pike.",
+      "ghi_chu": "Ý định tính được ủng hộ bởi Rob Pike, Notes on Programming in C (quy tắc 1: chỗ nghẽn xuất hiện ở nơi bất ngờ; quy tắc 2: đo). Không tìm được nghiên cứu/khảo sát đo TỶ LỆ đoán sai. Ngân sách WebSearch của lượt đã hết nên không tra thêm được; chỉ mở được trang đã biết bằng WebFetch."
+    },
+    {
+      "slug": "chi-so-hieu-nang-phan-anh-trai-nghiem",
+      "where": "explanation",
+      "quote": "Với một trang bình thường, phần máy chủ thường chỉ chiếm một phần nhỏ.",
+      "claim": "Thời gian xử lý ở máy chủ thường chỉ là một phần nhỏ trong thời gian người dùng chờ",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://web.dev/blog/common-misconceptions-lcp", "trich": "Bảng CrUX: TTFB p75 trung vị 600 ms (Good) đến 2.270 ms (Poor)"},
+        {"url": "https://web.dev/articles/ttfb", "trich": "TTFB gồm redirect, DNS, kết nối/TLS và request tới byte đầu"},
+        {"url": "https://www.stevesouders.com/blog/2012/02/10/the-performance-golden-rule/", "trich": "80-90% of the end-user response time is spent on the frontend"}
+      ],
+      "de_xuat": "Làm mềm thành câu không định lượng, khớp với sections[2]: 'Với nhiều trang, phần xử lý ở máy chủ không phải đoạn lớn nhất' — hoặc bỏ hẳn câu này, vì phần còn lại của đoạn đã đủ lập luận.",
+      "ghi_chu": "Không có số liệu hiện hành tách riêng thời gian xử lý máy chủ. Dữ liệu CrUX trên web.dev (trang có LCP là ảnh) cho TTFB khoảng 45-53% tổng các phần của LCP (tự tính từ bảng, không phải số bài viết nêu) — nhưng TTFB gồm cả DNS, kết nối, TLS, redirect, nên không thể suy ra phần máy chủ là 'nhỏ' hay 'lớn'. Con số 80-90% thời gian ở frontend của Souders là từ 2007/2012, đã cũ. Ý khái quát (máy chủ chỉ là một đoạn) đúng; chữ 'phần nhỏ' chưa có nguồn hiện hành. Ngân sách WebSearch hết nên không tra được Web Almanac 2025."
+    },
+    {
+      "slug": "ho-so-hieu-nang",
+      "where": "practicePrompt.explanation; quiz[2].explanation; sections[5].text",
+      "quote": "Chi phí phụ thuộc quy mô là loại chỗ chậm phổ biến nhất và cũng là loại bị dữ liệu nhỏ giấu đi kỹ nhất.",
+      "claim": "Chi phí phụ thuộc quy mô dữ liệu là loại chỗ chậm phổ biến nhất",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết thành nhận định kinh nghiệm, bỏ so sánh nhất: 'Chi phí phụ thuộc quy mô là loại chỗ chậm rất hay gặp, và cũng là loại bị dữ liệu nhỏ giấu đi kỹ nhất.' Sửa đồng bộ cả ba vị trí (practicePrompt.explanation, quiz[2].explanation, sections[5].text 'đúng loại chỗ chậm phổ biến nhất').",
+      "ghi_chu": "Không tìm được nguồn xếp hạng loại chỗ chậm theo tần suất. Có nghiên cứu thực nghiệm về lỗi hiệu năng (Jin và cộng sự, PLDI 2012) ghi nhận nhiều lỗi chỉ lộ ra với đầu vào quy mô lớn, nhưng không mở được bản toàn văn để xác nhận con số hay xếp hạng, nên không dẫn. Ngân sách WebSearch hết trong lượt này."
+    }
+  ]
+}

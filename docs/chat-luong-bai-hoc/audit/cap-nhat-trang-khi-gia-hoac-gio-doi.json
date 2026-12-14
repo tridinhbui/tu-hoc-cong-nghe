@@ -1,0 +1,134 @@
+{
+  "slug": "cap-nhat-trang-khi-gia-hoac-gio-doi",
+  "id": 2538,
+  "unit": "L135-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 60,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "50.000 đồng (45.000 + 10.000, đã cộng nhầm 10% thành mười nghìn)",
+      "loai": "dap-an",
+      "vi_sao": "45.000 + 10.000 = 55.000, không phải 50.000. Phép tính trong phương án nhiễu không ra con số ghi bên cạnh.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"55.000 đồng (45.000 + 10.000, cộng nhầm 10% thành mười nghìn)\" và đổi phương án [3] cho khỏi trùng số.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "55.000 đồng (45.000 × 1,1 × 1,1, tăng hai lần)",
+      "loai": "dap-an",
+      "vi_sao": "45.000 × 1,1 × 1,1 = 54.450, làm tròn xuống bội số 1.000 là 54.000, không phải 55.000. Có vẻ số của hai nhiễu [1] và [3] bị gán lẫn.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"54.000 đồng (45.000 × 1,1 × 1,1 = 54.450, tăng hai lần)\".",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "AI không nhớ giữa các cuộc trò chuyện",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định tuyệt đối đã không còn đúng với các trợ lý phổ biến: ChatGPT và Claude đều có tính năng bộ nhớ giữa các cuộc trò chuyện. Bài bo-nho-cua-cong-cu-nho-gi-ve-ban trong cùng kho dạy đúng điều ngược lại (công cụ nhắc lại chuyện bạn kể vài tuần trước). Nhiễu vẫn sai, nhưng lý do đưa ra là sai.",
+      "nguon": null,
+      "de_xuat": "Viết \"Kể cả công cụ có bộ nhớ cũng không tự sửa trang thay bạn, và ghi chú nội bộ là để người đọc\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Một nơi giữ giá và giờ, mọi chỗ cùng đọc",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập dạy một nguồn dữ liệu, mọi chỗ cùng đọc qua {{gia}} (\"đổi một giá trị thì mọi chỗ cùng đổi\"), trong khi thân bài và quiz[0] dạy trang không tự đồng bộ và phải mở từng chỗ đọc lại; không đoạn nào nối hai cách nghĩ này, và quiz[0] lấy \"các chỗ còn lại để tự đồng bộ\" làm nhiễu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph thân bài: trang viết tay phải sửa từng chỗ; trang dựng từ một bảng dữ liệu thì sửa một nơi - bài tập cho thấy cách thứ hai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].title",
+      "quote": "Quy trình cập nhật ba dòng",
+      "loai": "bien-tap",
+      "vi_sao": "Flow đặt tên \"ba dòng\" nhưng có bốn bước; summary.action cũng nói \"quy trình ba dòng\" còn application nói \"bốn bước sửa và kiểm\". List sections[5] lại có bước \"nhờ người thứ hai đọc lại\" mà flow không có, còn flow có \"ghi ngày sửa\" làm bước riêng.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một quy trình bốn bước ở mọi trường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Toàn bộ trang cùng lời nhờ AI tự tìm chỗ nào cần đổi",
+      "loai": "quiz",
+      "vi_sao": "Explanation nói nhờ AI tự tìm chỗ cần đổi \"dễ khiến nó sửa thừa hoặc bỏ sót\", nhưng aiLab của chính bài xếp \"liệt kê... chỗ nào khác có nhắc giờ hay giá\" là lựa chọn tốt, tức là AI phải thấy toàn trang. Ranh giới thật là thiếu dữ kiện mới, không phải đưa cả trang.",
+      "nguon": null,
+      "de_xuat": "Sửa explanation: sai vì không có giá và giờ mới, không phải vì đưa toàn trang.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Sửa ở đâu, sửa thế nào",
+      "loai": "su-pham",
+      "vi_sao": "Heading dạng nhãn; bài chỉ có hai heading cho mười khối, chuỗi list → flow → aiLab → scenario không có heading dẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, ví dụ \"Sửa bảng thật trước, trang đọc theo bảng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Giá 45.000 đồng tăng 10%, rồi tiệm làm tròn xuống bội số 1.000 đồng. Giá mới trên trang là bao nhiêu?",
+      "loai": "su-pham",
+      "vi_sao": "Câu đo phép tính phần trăm, không đo kỹ năng cập nhật trang; thân bài không dạy phép tính này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu chẩn đoán: trang hiện hai giá khác nhau cho cùng một món, bước nào trong quy trình đã bị bỏ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: còn {{gia}}, {{sdt}}, {{gioDong}} và con lai gia cu: 1 - trượt như mong đợi."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: trùng từng ký tự expectedOutput. Thử sửa riêng từng lỗi: chỉ sửa dòng ghi cứng thì còn {{ }}; chỉ dùng replaceAll thì còn 45.000 - cần cả hai, phụ thuộc vào hiểu."
+    },
+    {
+      "where": "quiz[2]",
+      "ket_qua": "lech",
+      "ghi_chu": "45.000 × 1,1 = 49.500 → 49.000 đúng; 45.000 + 10.000 = 55.000 (phương án ghi 50.000); 45.000 × 1,21 = 54.450 (phương án ghi 55.000)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không nhớ giữa các cuộc trò chuyện - các trợ lý phổ biến (ChatGPT, Claude) ở 2026-11 có bộ nhớ giữa các cuộc trò chuyện ở mức nào, bật mặc định không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bo-nho-cua-cong-cu-nho-gi-ve-ban",
+      "noi_dung": "Bài kia dạy công cụ AI có thể nhớ chuyện bạn kể từ vài tuần trước; quiz[4].explanation ở đây nói AI không nhớ giữa các cuộc trò chuyện."
+    }
+  ],
+  "diem_manh": "Bài tập mẫu {{gia}} có hai lỗi độc lập, phải sửa cả hai mới qua, và lời giải nói rõ phép đếm 45.000 không bắt được 45k.",
+  "giong_van": "Câu ngắn, ví dụ quán xá gần gũi, nhưng cùng một quy trình được kể lại ở diagram, list, flow, keyTakeaways và summary với số bước không khớp nhau."
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "du-an-quy-trinh-di-dong-ca-tuan-va-bo-quy-tac-ca-nhan",
+  "id": 2399,
+  "unit": "L121-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].nodes.s2.text",
+      "quote": "Bạn chọn nói nháp thư ngắn trên xe và soát ghi chú cuối ngày. Hết tuần bạn thấy soát ghi chú giúp nhiều, còn nháp thư dài phải sửa lại nhiều.",
+      "loai": "su-pham",
+      "vi_sao": "Tình huống tự mâu thuẫn: người học đã chọn nháp thư NGẮN, rồi kết quả lại nói về nháp thư DÀI, và lựa chọn đúng ở bước sau là 'đổi nháp thư dài thành nháp thư ngắn' - tức đổi sang đúng cái đã chọn. Khối thực hành duy nhất người học thấy mà mạch nhân quả không khớp.",
+      "nguon": null,
+      "de_xuat": "Sửa s2 thành 'Bạn chọn nói nháp mọi thư trên xe...' (hoặc 'nháp thư'), để kết quả 'thư dài phải sửa lại nhiều' và lựa chọn 'chỉ nháp thư ngắn' có nghĩa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items",
+      "quote": "Quy tắc 1 - Con số gửi khách phải có nguồn gốc kiểm được.",
+      "loai": "su-pham",
+      "vi_sao": "Bài trộn hai thứ khác nhau mà không nối: thói quen (mẹo gắn thời điểm, chạy thử một tuần, giữ/bỏ) và quy tắc (năm quy tắc an toàn/độ chính xác). Danh sách năm quy tắc xuất hiện ngay sau flow mà không có câu dẫn nói đây là bộ mẫu, cũng không giải thích tuần chạy thử sinh ra quy tắc nào - quy tắc 1, 2, 4, 5 không đến từ việc thử mẹo. 'comparison' sau đó lại đặt 'Danh sách mẹo dài' đối với 'Năm quy tắc', so hai loại khác nhau.",
+      "nguon": null,
+      "de_xuat": "Mở rộng paragraph sections[3] (đứng trước list, không cần thêm khối trước scenario): quy tắc đến từ đâu (rủi ro đã gặp ở các bài an toàn, dịch, tra số liệu), vì sao viết ra thì kiểm được; nói rõ list là bộ mẫu để người học sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Có mốc rõ ràng nên bạn không phải quyết định lại mỗi lần và dễ nhớ hơn",
+      "loai": "quiz",
+      "vi_sao": "Lý do 'không phải quyết định lại mỗi lần' (giảm gánh nặng quyết định, mốc kích hoạt thói quen) không được dạy trong thân bài; thân bài chỉ khẳng định 'Không để mẹo nào lơ lửng' và feynman nói chọn giờ cố định 'thì thành thói quen'. Cơ chế chỉ nêu ở explanation câu mở đầu và ở lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm 1-2 câu vào paragraph sau heading giải thích vì sao mốc cố định giữ được thói quen (ngữ cảnh làm tín hiệu, bỏ bước quyết định lúc mệt) và giới hạn của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Bạn làm 5 ngày, mỗi ngày tiết kiệm 20 phút nhờ quy trình di động. Một tuần tiết kiệm bao nhiêu?",
+      "loai": "quiz",
+      "vi_sao": "Phép tính 5 × 20 = 100 đúng và các nhiễu tính đúng con số ghi kèm, nhưng câu chỉ đo phép nhân tiểu học, không đo điều bài dạy; nhiễu 'chia/cộng/trừ thay vì nhân' không phải sai lầm thật của người học bài này (luật 3). Thân bài cũng không hề dạy đo thời gian tiết kiệm để quyết định giữ hay bỏ mẹo.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu chẩn đoán từ nhật ký một tuần (vd. mẹo tiết kiệm 10 phút nhưng tốn 15 phút sửa - giữ hay bỏ?), và dạy tiêu chí 'thời gian tiết kiệm trừ thời gian sửa' trong flow bước 3-4.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Chung chung cho rộng, như 'luôn dùng AI thật thông minh'",
+      "loai": "quiz",
+      "vi_sao": "Nhiều nhiễu là người rơm, loại được không cần học bài: câu này, 'Cố gắng dùng tiếp vì ai đã học thì nên giữ hết' (quiz[2]), 'Vì công ty yêu cầu nhân viên lập lịch cho từng công cụ' (quiz[0]), 'Luôn dùng AI cho mọi việc để chứng tỏ mình theo kịp công nghệ' (quiz[4]). Cả năm câu đều là câu 'cái nào hợp lý' với đáp án hiển nhiên.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là quy tắc nghe hợp lý nhưng không kiểm được ('Cẩn thận với số liệu AI đưa ra'), hoặc quy tắc kiểm được nhưng sai chỗ (giữ mẹo theo cảm giác thay vì theo nhật ký).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Ngắn, cụ thể, kiểm được. Gắn với thói quen đã thử một tuần.",
+      "loai": "bien-tap",
+      "vi_sao": "Cấu trúc thân bài chỉ có một heading ('Ghép thành một tuần'), nên đọc heading không ra dàn ý; comparison (sections[8]) đứng liền closing (sections[9]) - hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2 luật 1); feynman ở sections[1] bị gập vào 'Học sâu hơn' nên phép so sánh tập thể dục phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đổi heading sections[2] thành mệnh đề và thêm heading/paragraph nối SAU scenario (trước callout hoặc giữa comparison và closing), để không dịch vị trí khối thực hành; đưa ý tập thể dục vào paragraph sections[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Mẹo hay mấy cũng chỉ thành thật khi có thời điểm và có quy tắc.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên summary.keyIdea ('Mẹo thành thói quen khi có thời điểm cố định và vài quy tắc của riêng bạn') và keyTakeaways[0]; realWorldExample cũng kể lại gần đúng câu chuyện của scenario. 'chỉ thành thật' đọc như 'trở nên trung thực', thiếu chữ 'thói quen'.",
+      "nguon": null,
+      "de_xuat": "Closing thêm góc nhìn mới (vd. tuần sau thêm một mẹo, soát lại quy tắc mỗi tháng); sửa 'thành thật' thành 'thành thói quen thật'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một chuyên viên kinh doanh thử một tuần",
+      "loai": "bien-tap",
+      "vi_sao": "company đã là 'Tình huống minh hoạ' nên description lặp nhãn lần hai trên giao diện.",
+      "nguon": null,
+      "de_xuat": "Bỏ tiền tố 'Tình huống minh hoạ:' khỏi description.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã python/javascript/SQL/bash trong bài. Đồ thị scenario đã đọc: s1 -> bad_all|s2, s2 -> bad_keep|good, mọi nút tới được, có kết thúc good và bad, không vòng lặp."
+    },
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 20/5=4, 5+20=25, 5*20=100 (1 giờ 40 phút), 20-5=15; khớp con số ghi trong phương án, correct=2 trỏ đúng 100 phút."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nếu không ghép lại thành thói quen và vài quy tắc, bạn sẽ quên gần hết sau hai tuần. — con số 'hai tuần' không có nguồn, cần nguồn hoặc nói mềm lại"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tổng kết chặng có một quy trình cụ thể (gắn mẹo vào thời điểm, chạy thử một tuần, giữ/sửa/bỏ) và bộ năm quy tắc mẫu ngắn, kiểm được, nối đúng với các bài an toàn và giọng nói trước đó.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên và thân thiện, nhưng mỏng cơ chế, chỉ một heading và lặp cùng một ý 'thời điểm cố định + quy tắc' ở năm trường."
+}

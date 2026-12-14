@@ -1,0 +1,16 @@
+{
+  "unit": "L039-3",
+  "claims": [
+    {
+      "slug": "ty-le-no-ky-thuat",
+      "where": "lib/lessons-data/ty-le-no-ky-thuat.json: sections[4].variables[1].description (biến C - Năng lực dọn)",
+      "quote": "Con số hứa trong kế hoạch gần như luôn cao hơn con số thật, thường là hai tới ba lần.",
+      "claim": "Năng lực dọn nợ kỹ thuật hứa trong kế hoạch thường cao gấp 2-3 lần năng lực thực tế hoàn thành trong quý.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bỏ hệ số định lượng hoặc ghi rõ đây là kinh nghiệm, ví dụ: 'Con số hứa trong kế hoạch thường cao hơn con số thật, có khi gấp đôi - nên luôn lấy số thật của quý trước.' Nếu muốn giữ con số, cần trích một khảo sát cụ thể về tỷ lệ năng lực dọn nợ kỹ thuật hứa so với thực hiện.",
+      "ghi_chu": "Không tra được nguồn: hạn mức WebSearch của lượt này đã hết (giới hạn dùng chung giữa các agent), nên không có URL nào để ghi. Theo hiểu biết chung, nghiên cứu về 'planning fallacy' (Kahneman & Tversky; Buehler, Griffin & Ross 1994) cho thấy người ta thường ước lượng thời gian/khối lượng lạc quan quá mức, nên chiều của khẳng định là hợp lý. Nhưng chưa thấy nghiên cứu nào đưa ra hệ số 2-3 lần riêng cho năng lực dọn nợ kỹ thuật; nhiều khả năng đây là kinh nghiệm thực hành chứ không phải số liệu khảo sát. Không hạ thành sai. Câu nằm trong phần mô tả biến của công thức, không phải đáp án quiz, nên người học làm theo (dùng số thật của quý trước) vẫn đúng hướng."
+    }
+  ]
+}

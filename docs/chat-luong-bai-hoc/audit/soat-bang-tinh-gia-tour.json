@@ -1,0 +1,105 @@
+{
+  "slug": "soat-bang-tinh-gia-tour",
+  "id": 2111,
+  "unit": "L093-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "10,5 triệu (tính thêm 190.000 × 10, nhân đôi vé và tip)",
+      "loai": "dap-an",
+      "vi_sao": "Con số 10,5 = 8,6 + 1,9 triệu là đúng, nhưng 190.000 mỗi khách là vé 120.000 + tip 30.000 + xe đón 40.000/khách - tức cộng trùng cả ba khoản bị thiếu. 'Nhân đôi vé và tip' chỉ thêm 150.000 × 10 = 1,5 triệu, ra 10,1 triệu. Chú thích phép tính không khớp con số.",
+      "nguon": null,
+      "de_xuat": "Đổi chú thích thành '(8,6 triệu + 1,9 triệu, cộng trùng ba khoản bị thiếu)' cho khớp lời giải 'cộng trùng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "400.000 đồng",
+      "loai": "quiz",
+      "vi_sao": "Phương án đúng là số trần 12 ký tự, ba nhiễu đều 40-50 ký tự có ngoặc chú thích: đáp án là phương án ngắn duy nhất, đoán được bằng loại trừ độ dài (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu thành số trần, hoặc cho đáp án một vế ngắn ('400.000 đồng, sau khi trừ giá vốn đủ khoản').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[3].error",
+      "quote": "Giá vốn đúng là 8.600.000 đồng.",
+      "loai": "su-pham",
+      "vi_sao": "Khối aiLab (khối thực hành đầu, người học thấy) đã in sẵn đáp số 8.600.000 và lãi 400.000; quiz[1] và quiz[2] hỏi lại đúng hai con số đó với cùng dữ liệu. Cùng ví dụ còn lặp ở openingQuestion, realWorldExample và scenario, nên quiz đo trí nhớ con số hơn là kỹ năng tính.",
+      "nguon": null,
+      "de_xuat": "Đổi dữ liệu quiz[1]-[2] sang một tour khác (vd. 14 khách, khoản khác bị thiếu) để người học phải tính lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Chưa, vì bảng giá tour chỉ có giá trị khi in ra giấy",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa; tương tự quiz[3].options[3] 'Vì khách đi đông thì ăn ít hơn và không cần tiền tip' và quiz[3].options[0] 'Vì AI tự động tính lại giá vốn thấp hơn khi số khách tăng'. Không phải sai lầm người học thật sự mắc (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Vì khoản theo đầu khách cũng được chia cho nhiều người hơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Hai loại chi phí cần tách riêng",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; chart → aiLab → comparison → callout → scenario → list → closing đi liền không mệnh đề dẫn mạch, và list đứng liền closing (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề như 'Lỗi nằm ở dòng không có, không ở phép cộng' trước aiLab và một paragraph nối trước list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "8,6 triệu (4,6 triệu cố định + 400.000 × 10 khách)",
+      "loai": "quiz",
+      "vi_sao": "Phương án đúng mang phép tính - thuộc về explanation (AGENTS.md luật 1).",
+      "nguon": null,
+      "de_xuat": "Rút còn '8,6 triệu đồng' và để phép tính trong explanation.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "fixed/x + var - miss không âm, không NaN trên toàn miền tham số (x 4-30, var ≥ 200 ≥ miss)."
+    },
+    {
+      "where": "sections[5] aiLab.segments",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 4,6 + 4,0 = 8,6 triệu; bảng thiếu 6,7; thiếu 1,9; lãi 0,4 triệu."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "5,84 / 5,14 / 4,16 triệu khớp chú thích."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách chi phí cố định với chi phí theo đầu khách và cho người học soi một bảng AI có lỗi thật, mọi con số đều cộng lại đúng.",
+  "giong_van": "Rõ, câu ngắn và tự nhiên; cấu trúc mỏng với một heading duy nhất, và cùng một bộ số lặp lại ở gần như mọi trường."
+}

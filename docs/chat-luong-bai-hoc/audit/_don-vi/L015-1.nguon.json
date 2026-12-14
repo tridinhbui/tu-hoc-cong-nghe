@@ -1,0 +1,48 @@
+{
+  "unit": "L015-1",
+  "claims": [
+    {
+      "slug": "html-cau-truc-mot-trang",
+      "where": "sections[4].text",
+      "quote": "Thiếu nó thì tiếng Việt có dấu hiện thành một dãy ký tự lạ trên nhiều trình duyệt.",
+      "claim": "Thiếu khai báo meta charset thì tiếng Việt có dấu bị hiện sai trên nhiều trình duyệt.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://hsivonen.fi/chardetng/", "trich": "Firefox only honors this detection result for file: URLs"},
+        {"url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta", "trich": "must be located entirely within the first 1024 bytes of the document"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm: trang tải qua mạng mà máy chủ không gửi charset thì Chrome/Firefox không đoán ra UTF-8 và rơi về windows-1252; Firefox chỉ tự nhận UTF-8 khi mở tệp bằng file://.",
+      "ghi_chu": "Theo bài của tác giả chardetng (Firefox): với URL không phải file:, UTF-8 không bao giờ là kết quả đoán ở Firefox và Chrome; Safari lấy mã dự phòng theo ngôn ngữ giao diện. Nên khẳng định vẫn đúng năm 2026, trừ trường hợp Firefox mở tệp cục bộ hoặc máy chủ gửi header Content-Type có charset. Không tìm được thêm tài liệu chính thức của Chrome vì đã hết lượt tìm kiếm."
+    },
+    {
+      "slug": "html-cau-truc-mot-trang",
+      "where": "practicePrompt.explanation",
+      "quote": "Thẻ nhấn mạnh mang nghĩa khác hẳn - nó nói giọng đọc cần nhấn vào đây, và máy đọc màn hình sẽ đọc lên đúng như vậy.",
+      "claim": "Máy đọc màn hình đọc nhấn giọng phần nằm trong thẻ em.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://vispero.com/resources/screen-readers-support-for-text-level-html-semantics/", "trich": "None of the Screen Readers tested convey strong or em semantics to users."},
+        {"url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/em", "trich": "represents stress emphasis of its contents"}
+      ],
+      "de_xuat": "Sửa vế cuối thành: \"... nó nói giọng đọc cần nhấn vào đây. Đó là nghĩa theo chuẩn; các máy đọc màn hình phổ biến hiện mặc định chưa đọc khác đi, nhưng người dùng có thể bật báo định dạng.\"",
+      "ghi_chu": "Bài kiểm thử của TPGi/Vispero (26/01/2023) cho thấy JAWS, NVDA, Narrator, VoiceOver đều không báo em/strong theo mặc định; NVDA từng bật rồi bỏ vì người dùng phản đối. Hướng dẫn NVDA 2026.3.1 có mục Emphasis trong Định dạng tài liệu nhưng tôi không đọc được giá trị mặc định ở phần đã mở. Ý chính của bài (chọn thẻ theo nghĩa) vẫn đúng, chỉ vế về máy đọc màn hình là sai."
+    },
+    {
+      "slug": "the-ngu-nghia-va-cay-tai-lieu",
+      "where": "realWorldExample.description",
+      "quote": "Nút chuyển sang chế độ đọc mà nhiều trình duyệt có - lược bỏ quảng cáo, chỉ giữ bài viết - hoạt động được nhờ trang dùng thẻ ngữ nghĩa để đánh dấu đâu là nội dung chính. Trang toàn hộp chung chung thì nút đó hoặc không hiện, hoặc lấy nhầm phần nội dung.",
+      "claim": "Chế độ đọc của trình duyệt dựa vào thẻ ngữ nghĩa để tìm nội dung chính; trang toàn div thì nút không hiện hoặc lấy nhầm.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://raw.githubusercontent.com/mozilla/readability/main/Readability-readerable.js", "trich": "doc.querySelectorAll(\"p, pre, article\")"},
+        {"url": "https://github.com/mozilla/readability", "trich": "likely to produce both false positives and false negatives"},
+        {"url": "https://support.google.com/chrome/answer/14218344", "trich": "This feature is not available to all websites."}
+      ],
+      "de_xuat": "Viết lại: \"Chế độ đọc đoán phần bài viết chủ yếu bằng heuristic: độ dài các đoạn văn, mật độ liên kết, tên class/id như content hay sidebar. Thẻ ngữ nghĩa như article và p giúp nó đoán đúng hơn; trang toàn hộp chung chung, ít đoạn văn thì dễ bị đoán sai hoặc nút không hiện.\"",
+      "ghi_chu": "Readability.js (lõi Reader View của Firefox) xét p/pre/article và cả div có br, lọc theo regex class/id (ad, sidebar, comment... và article, content, main), cộng điểm theo độ dài chữ - không dựa vào main/article để đánh dấu nội dung chính. Trang dùng div có class 'content' và nhiều thẻ p vẫn đọc tốt. Vế 'không hiện' có phần đúng với Firefox khi trang không có p/article. Chrome không công bố heuristic; trang hỗ trợ chỉ nói tính năng không chạy trên mọi trang. Về Safari Reader thì không tra được (hết lượt tìm kiếm). Cơ chế nêu trong bài là phóng đại, nên ghi sai ở mức chi tiết phụ."
+    }
+  ]
+}

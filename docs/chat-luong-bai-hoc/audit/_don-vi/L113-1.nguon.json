@@ -1,0 +1,25 @@
+{
+  "unit": "L113-1",
+  "claims": [
+    {
+      "slug": "kiem-ban-nghien-cuu-dai-tim-cho-yeu",
+      "where": "sections[7].text",
+      "quote": "Lỗi hay gặp nhất của báo cáo AI không phải nguồn bịa hoàn toàn, mà là nguồn thật bị gán cho một câu nó không nói.",
+      "claim": "Gán sai nguồn thật là lỗi phổ biến nhất của báo cáo AI, hơn cả nguồn bịa hoàn toàn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://arxiv.org/abs/2304.09848",
+          "trich": "only 74.5% of citations support their associated sentence"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10484980/",
+          "trich": "55% of the GPT-3.5 citations but just 18% of the GPT-4 citations are fabricated"
+        }
+      ],
+      "de_xuat": "Bỏ so sánh bậc nhất. Viết: 'Với công cụ có tìm web, một lỗi rất hay gặp không phải nguồn bịa mà là nguồn thật bị gán cho câu nó không nói. Vì vậy...'. Có thể thêm: công cụ không tìm web thì nguồn bịa vẫn phổ biến.",
+      "ghi_chu": "Không tìm được nghiên cứu nào xếp hạng trực tiếp 'gán sai' là lỗi phổ biến NHẤT so với nguồn bịa. Với công cụ có truy xuất (Liu và cs. 2023, generative search engines), khoảng 1/4 trích dẫn không đỡ câu đi kèm và chỉ 51,5% câu được trích dẫn đỡ đầy đủ - nên gán sai đúng là lỗi lớn ở loại công cụ này, phù hợp với ngữ cảnh bài (báo cáo deep research). Với công cụ không truy xuất web, điều này KHÔNG đúng chung: Walters & Wilder 2023 thấy GPT-3.5 bịa 55% trích dẫn (vượt xa lỗi ở trích dẫn thật, 43% của phần còn lại), GPT-4 bịa 18% và 24% trích dẫn thật có lỗi thực chất (~20% tổng) - ngang nhau. Lưu ý: hạn mức WebSearch của lượt đã hết sau 0 truy vấn thành công; hai nguồn trên được mở trực tiếp bằng WebFetch, nên phạm vi tra cứu hẹp."
+    }
+  ]
+}

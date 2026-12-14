@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-nho-bo-25-cau-hoi-kho-de-thu-bot-truoc-khi-dung",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về sự kiện: trong lib/lessons-data, options[0] là 'Hoa hồng đỏ có giá thế nào theo bảng giá hiện tại của tiệm mình?' (một ý), đáp án hai ý nằm ở index 2 (correct: 2), còn lời giải mở bằng 'Câu đầu có hai câu hỏi khác nhau'. Nguồn s60-c.ts viết phương án hai ý ở vị trí đầu; bản sinh ra đã đảo thứ tự. Không thấy component bài học (LessonPageLayout/LessonPageClient) xáo lại phương án lúc chạy, nên người học thấy đúng thứ tự trong JSON. Tuy vậy, khoá đáp án vẫn đúng và lời giải sau đó tả rõ nội dung đáp án (khác biệt hai loại hoa + giao chiều nay), nên người học vẫn nhận ra được đáp án nào là đúng. Đây là lời giải chỉ sai vị trí, gây rối, chứ không chấm sai người học. Vì vậy hạ từ High xuống Medium.",
+    "bang_chung": "lessons-data quiz[0]: options[0]='Hoa hồng đỏ có giá thế nào theo bảng giá...', correct=2 -> 'Hoa hồng đỏ khác trắng thế nào, và giao trong chiều nay được không?'; s60-c.ts dòng 1066 đặt phương án này ở đầu; grep shuffle trong LessonPageLayout.tsx/LessonPageClient.tsx: không có kết quả."
+  },
+  {
+    "slug": "du-an-nho-bo-25-cau-hoi-kho-de-thu-bot-truoc-khi-dung",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc theo nghĩa đen, câu 'Ba câu không phải quá ít theo nghĩa thống kê' là sai: với 3/3 đúng, cận dưới tin cậy 95% một phía của tỷ lệ đúng chỉ khoảng 0,37. Câu này cũng ngược bài kế tiếp (2615, cham-diem-bot-bang-bang-dung-sai-thieu-nguy-hiem), nơi '25 câu là mẫu nhỏ' và 'Tỷ lệ đúng trên 25 câu là mẫu nhỏ'. Nếu 25 câu là nhỏ thì 3 câu càng nhỏ, nên vi phạm quy tắc 5 về nhất quán giữa các bài. Có thể tác giả định nói 'lý do không nằm ở chuyện quá ít', nhưng câu chữ đang khẳng định điều ngược lại. Phương án nhiễu sai là vì vế quá đà 'không thể dùng để đánh giá gì cả'. Khoá đáp án (index 0) vẫn đúng, nên đây là lỗi trong lời giải chứ không chấm sai người học: Medium thay vì High.",
+    "bang_chung": "python3 ci.py: '3 / 3 lower95 = 0.368', '25 / 25 lower95 = 0.887' (cận dưới = 0.05^(1/n)); bài 2615 explanation: '25 câu là mẫu nhỏ: nó cho bạn thấy bot hay hỏng ở đâu'."
+  }
+]

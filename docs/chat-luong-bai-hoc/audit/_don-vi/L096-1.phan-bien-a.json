@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "bat-loi-bang-so-sanh-bao-gia-do-ai-lap",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Về câu chữ thì lời buộc đúng: trong sections của bài 2142 (lead, feynman, paragraph, flow, aiLab, callout, scenario, closing) không có câu nào nói cơ chế 'AI sinh chữ theo xác suất, không tính như bảng tính'. Feynman chỉ ghi 'AI chép rất nhanh', còn explanation cấp bài chỉ nói 'nó có thể xác nhận luôn điều nó vừa viết sai'. Nhưng gọi đây là lỗi High (hỏi điều chưa dạy) là sai: cơ chế này được dạy tường minh ở bài 1810 'Chặng 25, Bài 1: AI tạo sinh làm được gì với việc văn phòng', cùng track personal và đứng trước Chặng 37. Câu quiz vì vậy là câu ôn lại kiến thức tiên quyết đã học, không phải câu kiểm tra điều người học chưa từng gặp. Thêm nữa, ba phương án sai (AI cố tình làm sai; bảng kẻ ô đẹp luôn ít lỗi; báo giá gốc sai từ đầu) đều mâu thuẫn trực tiếp với thân bài hiện tại (aiLab và scenario cho thấy lỗi nằm ở chỗ AI chép và tính, không phải ở báo giá gốc hay ở định dạng). Còn lại một thiếu sót nhỏ: bài có thể thêm một câu nhắc lại cơ chế này ở phần paragraph. Mức đúng là Low.",
+    "bang_chung": "grep trong lib/lessons-data/bat-loi-bang-so-sanh-bao-gia-do-ai-lap.json: chuỗi 'sinh chữ' chỉ có ở quiz[3].options[1] và quiz[3].explanation, không có trong sections. lib/lessons-data/ai-tao-sinh-lam-duoc-gi-o-van-phong.json (id 1810, resolvedTrack personal, 'Chặng 25, Bài 1') có trong thân bài: 'AI tạo sinh không cộng như máy tính - nó dự đoán chữ tiếp theo nghe hợp lý nhất' và 'Số liệu để bảng tính tính; AI viết phần chữ quanh con số.' Thư mục verify-run/L096-1-a không tồn tại nên không có mã nào để chạy; câu này cũng không có phép tính nào cần kiểm."
+  }
+]

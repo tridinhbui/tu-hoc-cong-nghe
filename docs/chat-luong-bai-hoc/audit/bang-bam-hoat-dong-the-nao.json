@@ -1,0 +1,115 @@
+{
+  "slug": "bang-bam-hoat-dong-the-nao",
+  "id": 245,
+  "unit": "L019-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 4,
+    "T2": 4,
+    "T3": 4,
+    "T4": 4,
+    "T5": 3,
+    "T6": 4
+  },
+  "total": 97.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "whyItMatters",
+      "quote": "vì sao nó mất thứ tự",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài khẳng định từ điển ở chặng lập trình (realWorldExample kể từ điển Python, đối tượng JS) 'mất thứ tự', nhưng dict Python bảo đảm thứ tự chèn từ 3.7 và Map JS lặp theo thứ tự chèn; quiz[2].explanation gọi việc giữ thứ tự là 'biến thể' của vài ngôn ngữ trong khi đó là mặc định của chính hai cấu trúc người học dùng. Bảng băm thuần thì đúng là không giữ thứ tự.",
+      "nguon": null,
+      "de_xuat": "Phân biệt: bảng băm thuần không giữ thứ tự; dict Python/Map JS thêm một mảng phụ để giữ thứ tự chèn, nhưng vẫn không sắp theo khoá - nên không trả lời được truy vấn khoảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Sinh ra một con số khác nhau ở mỗi lần chạy để tăng tính bảo mật",
+      "loai": "quiz",
+      "vi_sao": "Chính bài dạy trộn giá trị ngẫu nhiên riêng cho mỗi tiến trình (quiz[4], scenario 'khác nhau mỗi lần khởi động'), nên hash chuỗi trong Python thật sự khác nhau giữa các lần chạy chương trình để bảo mật; đọc 'lần chạy' là lần chạy chương trình thì nhiễu này đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'ở mỗi lần gọi với cùng một khoá'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "và đặt lại một khoá thì bị nhân đôi",
+      "loai": "ma",
+      "vi_sao": "Starter ghi đè cả ô nên đặt lại 'ab' không nhân đôi (đã chạy: ô chứa [[\"ab\",10]]); nhân đôi là lỗi của cách sửa ngây thơ chỉ push. Đề bài mô tả một lỗi mà mã khởi đầu không có.",
+      "nguon": null,
+      "de_xuat": "Viết 'và nếu chỉ đổi sang push thì đặt lại một khoá sẽ bị nhân đôi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Băm: tính vị trí từ khoá, không đi tìm",
+      "loai": "ma",
+      "vi_sao": "Mã in bốn dòng (an -> ô 5, binh -> ô 1, chi -> ô 4, dung -> ô 2) nhưng không chú thích đầu ra (chuẩn mục 4.2), và bốn khoá không va chạm nên ví dụ không cho thấy điều callout ngay trên nói là tất yếu.",
+      "nguon": null,
+      "de_xuat": "Ghi đầu ra trong caption và thêm một khoá rơi trùng ô để thấy va chạm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Vài ngôn ngữ có biến thể giữ thêm thứ tự chèn bằng một danh sách liên kết song song",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với LinkedHashMap của Java, nhưng dict Python giữ thứ tự bằng mảng mục đặc (compact dict), không phải danh sách liên kết.",
+      "nguon": null,
+      "de_xuat": "Viết 'bằng một danh sách hoặc mảng phụ ghi thứ tự chèn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Không có bước tìm nào cả, nên kích thước bảng không ảnh hưởng gì",
+      "loai": "ky-thuat",
+      "vi_sao": "Tuyệt đối hoá: ngay dưới bài nói phải so lại khoá và dò khi va chạm; chi phí là O(1) trung bình với hệ số tải giữ dưới ngưỡng, không phải 'không ảnh hưởng gì'.",
+      "nguon": null,
+      "de_xuat": "Thêm 'miễn là hệ số tải được giữ thấp' hoặc 'trung bình'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10].code",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in an -> ô 5, binh -> ô 1, chi -> ô 4, dung -> ô 2; không có đầu ra ghi sẵn để so, mã chạy đúng ý."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: in '10 undefined undefined', mất khoá 'ba'. Sửa vặt chỉ push thì in '1 2 undefined', vẫn trượt."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: khớp expectedOutput."
+    },
+    {
+      "where": "sections[12] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: a=0.5 cho 1.25 và 1.5; a=0.9 cho 1.45 và 5.5, đúng công thức Knuth cho tra thành công; không NaN trong [0.1, 0.9]."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chon-cau-truc-cho-bai-toan-that",
+      "noi_dung": "Bài kia dạy 'Map giữ thứ tự chèn' và dùng nó cài LRU; bài này nói từ điển/bản đồ là bảng băm và 'mất thứ tự'."
+    }
+  ],
+  "diem_manh": "Đi từ 'tính chứ không tìm' tới va chạm, hệ số tải (có chart công thức đúng), bất biến của khoá và tấn công va chạm thành một mạch, mọi nhược điểm đều suy ra từ một ý.",
+  "giong_van": "Giọng giải thích cho đồng nghiệp, trực giác trước thuật ngữ sau, câu ngắn; closing thêm góc nhìn thay vì chép keyIdea."
+}

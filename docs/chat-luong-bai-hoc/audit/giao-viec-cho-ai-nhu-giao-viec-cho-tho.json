@@ -1,0 +1,148 @@
+{
+  "slug": "giao-viec-cho-ai-nhu-giao-viec-cho-tho",
+  "id": 2740,
+  "unit": "L156-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].starter",
+      "quote": "if (ds.some((k) => [\"đẹp\", \"hiện đại\", \"chuyên nghiệp\"].some((t) => k.includes(t)))) {",
+      "loai": "ma",
+      "vi_sao": "Đề bài nói bản giao việc không được dùng tính từ chung chung, nhưng bộ kiểm chỉ quét ketQua. Đã chạy: mucDich = \"Trang thật đẹp, hiện đại và chuyên nghiệp\", nguoiDung = \"điện thoại\", ketQua = [\"giờ mở cửa\", \"nút gọi\"] in ra dòng đạt - tức là qua được bằng ba từ khoá trần và một mục đích toàn tính từ, đúng điều bài dạy là sai.",
+      "nguon": null,
+      "de_xuat": "Quét tính từ trên cả mucDich và nguoiDung; yêu cầu mỗi mục ketQua dài hơn từ khoá (vd. ≥ 3 từ ngoài từ khoá) để không qua được bằng chép từ khoá trần.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[0].explanation",
+      "quote": "The first distractor uses vague praise and the second uses jargon, and neither says what the page is for. The last one,",
+      "loai": "ban-dich",
+      "vi_sao": "Lời giải bản EN gọi phương án theo vị trí (first/second/last). Hiện khớp thứ tự trong tệp, nhưng thứ tự phương án do balanceLessonQuizzes quyết định và có đường hiển thị trộn phương án (RecallCard), nên tham chiếu vị trí dễ trỏ sai; bản Việt không dùng vị trí.",
+      "nguon": null,
+      "de_xuat": "Dịch sát bản Việt: gọi phương án bằng nội dung (\"the requests built on praise words or jargon\"), không bằng vị trí.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Dùng lời thường rõ ý; thuật ngữ không làm yêu cầu tốt hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối. Thuật ngữ đúng chỗ (\"một cột\", \"responsive\", \"nút gọi dạng tel:\") thường làm yêu cầu chính xác hơn; điều bài muốn nói là thuật ngữ không thay được mục đích và người dùng.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: \"Thuật ngữ không bù được mục đích và người dùng; nói bằng lời thường là đủ.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Thiếu những điều đó, nó điền chỗ trống bằng giá trị phổ biến nhất",
+      "loai": "su-pham",
+      "vi_sao": "Đây là cơ chế duy nhất của bài và chỉ được nêu, không giải thích vì sao mô hình chọn kiểu phổ biến (nó sinh phần tiếp theo có xác suất cao nhất với ngữ cảnh đã cho), cũng không nói giới hạn: thêm dữ kiện thu hẹp khả năng chứ không bảo đảm đúng ý.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading giải thích cơ chế từng bước và giới hạn của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung bạn thuê một người thợ giỏi nhưng chưa từng vào nhà bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh người thợ - trực giác chính của bài và của tiêu đề - nằm trong khối feynman, bị gập vào \"Học sâu hơn\". Thân bài hiển thị chỉ có một heading (\"Ba câu hỏi trước khi gửi\"), nên dàn ý không thành chuỗi lập luận.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh người thợ vào lead hoặc paragraph đầu; thêm heading dạng mệnh đề, ví dụ \"AI lấp chỗ trống bằng kiểu phổ biến nhất\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Mỗi bài thêm một bước và có một bài tập chạy được; tiến độ được lưu khi bài tập đạt.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập dự án (sections[10]) không phải khối thực hành đầu tiên (aiLab ở sections[8] mới là), nên nó nằm trong mục gập \"Học sâu hơn\"; callout hứa tiến độ dự án mà phần lớn người học không thấy bài tập.",
+      "nguon": null,
+      "de_xuat": "Trong callout chỉ rõ bài tập nằm ở mục \"Học sâu hơn\", hoặc đổi vai trò hai khối khi được phép (không chèn khối trước khối thực hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Ba câu hỏi trước khi gửi: để làm gì, ai dùng, xong thì trông ra sao.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như trùng keyTakeaways[1] \"Ba điều nên nói: để làm gì, ai dùng, xong thì trông ra sao.\" và summary.formula; tình huống quán cà phê cũng lặp ở realWorldExample, comparison, aiLab và exercise.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ nối sang chuyện yêu cầu rõ vẫn có thể quá lớn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Mô hình chỉ làm việc khi yêu cầu có đủ ba câu trở lên",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, không ai hiểu bài lại chọn; cùng câu có \"Mục đích càng dài thì mô hình càng chạy nhanh và ít tốn tiền hơn\". Quiz không có câu đọc mã dù bài có khối exercise.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Để AI chọn đúng công nghệ cho trang\"; thêm một câu hỏi đọc bộ kiểm của bài tập (dòng nào sẽ báo lỗi với một bản giao việc cho sẵn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Bản làm ra dùng được ngay sau hai lần chỉnh.",
+      "loai": "bien-tap",
+      "vi_sao": "\"ngay\" và \"sau hai lần chỉnh\" mâu thuẫn nhau trong cùng câu.",
+      "nguon": null,
+      "de_xuat": "\"Bản làm ra dùng được sau hai lần chỉnh nhỏ.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: in \"Chưa đạt:\" và bốn lỗi - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử lách: điền ba từ khoá trần và mục đích chứa \"đẹp, hiện đại, chuyên nghiệp\" vẫn in dòng đạt."
+    },
+    {
+      "where": "en:sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt với bốn lỗi."
+    },
+    {
+      "where": "en:sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput tiếng Anh."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một tình huống quán cà phê đi xuyên suốt từ câu mở đầu, aiLab tới bài tập, và aiLab cho thấy rõ mỗi phần của yêu cầu đổi câu trả lời ra sao.",
+  "giong_van": "Câu ngắn, lời thường, dễ đọc với người mới; nhưng mạch dựa vào một heading duy nhất và ý \"ba điều\" lặp ở gần như mọi trường."
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "vi-sao-can-xu-ly-bat-dong-bo",
+    "where": "sections[11].caption",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tính lại hai chuỗi: với p<1 và x>k thì p^x < p^k, nên chuỗi 'Tất cả trên đường chính' luôn nằm dưới hoặc trùng chuỗi 'Chỉ phụ thuộc bắt buộc'. Chú thích gọi nó là 'đường trên', tức là đảo ngược. Hạ từ High xuống Medium vì tiêu đề biểu đồ ('Mỗi phụ thuộc trên đường chính kéo trần độ tin cậy xuống') đúng, và ChartBlock vẽ chú giải theo tên chuỗi (name={s.label}) cùng bảng số liệu có nhãn cột, nên người đọc kỹ vẫn thấy đúng. Dù vậy chú thích sai đúng ở điểm mấu chốt của biểu đồ.",
+    "bang_chung": "python: p=0.999,k=2 -> x=3: 99.700 vs 99.800; x=10: 99.004 vs 99.800 (chuỗi 'Tất cả' thấp hơn ở mọi x>2, bằng nhau ở x<=2). components/lesson-blocks/ChartBlock.tsx dòng 124: <Line ... name={s.label}>."
+  },
+  {
+    "slug": "vi-sao-can-xu-ly-bat-dong-bo",
+    "where": "quiz[3].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi 'Vì sao cần cho người dùng biết trạng thái' không hỏi lý do gốc hay lý do chính. keyTakeaways[3] của chính bài nêu lý do là gửi lại: 'Phải cho người dùng thấy trạng thái, nếu không họ gửi lại và tạo bản ghi trùng'. sections[9] cũng dạy 'phản ứng tự nhiên là gửi lại, tạo ra bản ghi trùng'. Lời giải còn tự nhận phương án này là hệ quả trực tiếp. Người học nhớ đúng phần tóm tắt sẽ chọn phương án [2] và bị chấm sai. Phản biện có thể là phương án viết 'không thấy phản hồi' chứ không phải 'không thấy trạng thái', nhưng khác biệt đó quá mảnh để cứu câu hỏi.",
+    "bang_chung": "keyTakeaways[3]: 'nếu không họ gửi lại và tạo bản ghi trùng'; explanation: 'là hệ quả trực tiếp của lựa chọn'."
+  },
+  {
+    "slug": "vi-sao-can-xu-ly-bat-dong-bo",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đáp án được khoá đúng là điều thân bài nêu (sections[7]: 'Đó là lý do đừng chuyển mọi thứ sang chạy nền'), nên câu hỏi có đáp án nghiêng rõ. Nhưng câu lời giải dùng để loại ba nhiễu ('ràng buộc kỹ thuật giải quyết được') cũng áp dụng được cho chính đáp án: hỏng âm thầm giải được bằng hiển thị trạng thái và báo lỗi, đúng như nhánh 'good' trong kịch bản của bài. Nhiễu 'thứ tự không được đảm bảo' là một cái giá có thật của chạy nền, và bài 185 (thu-tu-tin-nhan) dành riêng cho nó. Phần lập luận của người audit về nút 'all' (trừ tồn kho) lại không làm phương án nào thành đúng: nó chỉ cho thấy lý do lớn nhất (người dùng cần kết quả) không có trong bốn phương án. Lỗi có thật nhưng nhẹ hơn High vì có một đáp án mà bài dạy thẳng.",
+    "bang_chung": "sections[7]: 'nên nó có thể hỏng âm thầm hàng tuần. Đó là lý do đừng chuyển mọi thứ'; thu-tu-tin-nhan sections[2]: 'Thứ tự và song song xung khắc'."
+  },
+  {
+    "slug": "vi-sao-can-xu-ly-bat-dong-bo",
+    "where": "quiz[2].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi dùng so sánh nhất 'lớn nhất', nên ba nhiễu là chi phí thật không biến chúng thành đáp án đúng. Thân bài (sections[6]: 'khó theo dõi và khó gỡ lỗi hơn hẳn... bài toán mà cả chặng này phải giải') và keyTakeaways[2] ('Cái giá lớn nhất: hệ thống khó theo dõi và khó gỡ lỗi hơn hẳn') đều chỉ đúng đáp án được khoá. Về nhiễu 'kết quả trả về chậm hơn': thân bài nói người dùng nhận phản hồi ngay, còn kết quả của việc nền thì đúng là tới muộn hơn khi qua hàng đợi, nên hai câu không mâu thuẫn hẳn. Chỉ còn chỗ lời giải gọi chung cả ba là 'chi phí thật' hơi lỏng: Low.",
+    "bang_chung": "keyTakeaways[2]: 'Cái giá lớn nhất: hệ thống khó theo dõi và khó gỡ lỗi hơn hẳn.'"
+  },
+  {
+    "slug": "hang-doi-so-voi-xuat-ban-dang-ky",
+    "where": "quiz[0].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án nói việc 'CẦN được làm đúng một lần', tức là một yêu cầu về ngữ nghĩa của việc, không phải lời hứa rằng hàng đợi giao tin đúng một lần. Cách hiểu này khớp với bài 184: công thức tóm tắt của bài đó là 'Ít nhất một lần + bên nhận chống trùng = đúng một lần trên thực tế', nghĩa là 'đúng một lần' là mục tiêu cần đạt. Nó cũng khớp với thân bài 183 ('giao cho một người xử lý, và chỉ một'). Mâu thuẫn chỉ xuất hiện nếu đọc phương án như một bảo đảm giao nhận. Thuật ngữ trùng với mức 'exactly once' ở bài 184 có thể làm người học vừa học bài 184 khựng lại, nên ghi nhận ở mức Low.",
+    "bang_chung": "bao-dam-giao-nhan-ba-muc summary.formula: 'Ít nhất một lần + bên nhận chống trùng = đúng một lần trên thực tế.'"
+  },
+  {
+    "slug": "hang-doi-so-voi-xuat-ban-dang-ky",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi không có chữ 'lớn nhất' hay 'trực tiếp'. Nhiễu 'Khó gỡ lỗi vì không biết một sự kiện đã đi qua những dịch vụ nào' là hệ quả có thật của việc không biết ai đang nghe, và lời giải thừa nhận nó là vấn đề thật. Bài 181 cùng chặng còn dạy rằng tách rời làm hệ thống 'khó theo dõi và khó gỡ lỗi hơn hẳn'. Lý do không để High: sections[5] và keyTakeaways[3] diễn đạt câu hỏi gần như nguyên văn và nối thẳng nó với đáp án được khoá ('không biết ai sẽ hỏng khi bạn đổi cấu trúc sự kiện'), nên người đọc kỹ thân bài có tín hiệu rõ.",
+    "bang_chung": "keyTakeaways[3]: 'Cái giá: không ai biết ai đang nghe, nên đổi sự kiện trở nên rủi ro.'; explanation: 'cũng là vấn đề thật'."
+  },
+  {
+    "slug": "hang-doi-so-voi-xuat-ban-dang-ky",
+    "where": "quiz[3].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi sự kiện 'NÊN' chứa gì. Bài 188 (su-kien-chua-du-lieu-hay-tham-chieu) của cùng chặng dạy rõ: mặc định là chứa dữ liệu, chỉ gửi tham chiếu khi dữ liệu quá lớn. Bài đó còn bác chính lý do mà nhiễu đưa ra ('để tự truy vấn dữ liệu mới nhất'): người nghe đọc ra trạng thái đã đổi, và hệ thống tách rời thành phụ thuộc hai chiều. Vậy nhiễu là một ngộ nhận mà chặng chủ động dạy để tránh, không phải đáp án đúng thứ hai. Mẫu event notification có tồn tại, nhưng nó không phải câu trả lời cho 'nên', nhất là với lý do đi kèm. Chỉ cụm 'cũng dùng được' trong lời giải là hơi mềm so với bài 188: Low.",
+    "bang_chung": "su-kien-chua-du-lieu-hay-tham-chieu sections[6]: 'chính vì bản ghi hay đổi mà bạn CẦN dữ liệu của thời điểm sự kiện xảy ra'."
+  }
+]

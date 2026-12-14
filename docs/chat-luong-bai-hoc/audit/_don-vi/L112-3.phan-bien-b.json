@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "hoi-them-de-bat-ai-neu-cho-chua-chac",
+    "where": "sections[7].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Đó là chỗ AI vốn đoán' khẳng định nhãn ở lần sinh thứ hai cho biết lần sinh thứ nhất lấy ý từ đâu. Hai câu trả lời được sinh độc lập, nên điều đó không đúng: nhãn 'suy đoán' cũng là chữ mô hình viết ra, và độ tự tin mô hình tự nói ra thường cao hơn thực tế. Cùng cách nói này còn ở quiz[3] (đáp án khoá: 'lôi ra những chỗ AI vốn nói rất chắc mà không có nguồn') và keyTakeaways[4], nên lỗi lặp lại ở ba chỗ. Tôi hạ từ High xuống Medium vì những việc bài bảo làm vẫn an toàn: coi mục suy đoán là chưa kiểm, mở nguồn cho mục 'có nguồn'. Bài cũng tự cảnh báo nhiều lần: 'Nhãn có nguồn không phải là kiểm chứng' (bước 4), quiz[2] nói 'nhầm giữa nhãn và bằng chứng', quiz[4] và đoạn 'không làm AI trở nên không thể sai'. Cách suy ngược kiểu 'câu không bị xếp vào suy đoán thì đáng tin hơn' bị chặn một phần, vì bài vẫn bắt kiểm nhóm có nguồn. Nhưng bài không nói rằng câu không bị dán nhãn suy đoán vẫn có thể là đoán. Nên sửa thành dạng gợi ý: 'chỗ nên kiểm trước', không phải 'chỗ AI vốn đoán'.",
+    "bang_chung": "Bài: flow bước 3 'Đó là chỗ AI vốn đoán'; quiz[3] khoá phương án 'lôi ra những chỗ AI vốn nói rất chắc mà không có nguồn'. https://arxiv.org/abs/2306.13063 (Xiong và cộng sự): độ tự tin LLM tự nói ra 'tend to be overconfident'. https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations: các kỹ thuật này 'don't eliminate them entirely'. Cùng tài liệu: so nhiều lần chạy chỉ 'could indicate hallucinations', là tín hiệu chứ không phải bản ghi nguồn gốc."
+  }
+]

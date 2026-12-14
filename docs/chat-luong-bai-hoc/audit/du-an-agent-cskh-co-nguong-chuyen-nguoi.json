@@ -1,0 +1,114 @@
+{
+  "slug": "du-an-agent-cskh-co-nguong-chuyen-nguoi",
+  "id": 1842,
+  "unit": "L079-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao phải chạy lại cả bộ 10 câu thử sau mỗi lần sửa câu lệnh hay tài liệu?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ ra lệnh \"chạy lại CẢ 10 câu\" (sections[7].items[5]) mà không nói vì sao; lý do — sửa một câu có thể làm sai câu khác (hồi quy) — chỉ xuất hiện trong lời giải quiz và practicePrompt. Khái niệm bị hỏi mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list \"Các bước\" với ví dụ \"hãy thân thiện, cố giúp khách tới cùng\" làm agent tự xử lý ca hoàn tiền.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].code",
+      "quote": "Rồi viết một dòng bắt đầu bằng [CHUYỂN NGƯỜI] tóm tắt yêu cầu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong custom GPT hay Claude Projects — công cụ bài bảo dùng để dựng — dòng [CHUYỂN NGƯỜI] chỉ là chữ hiện ra cho khách; không có gì chuyển cuộc chat cho người. Bài không giải thích nền tảng chatbot đọc dấu hiệu này thế nào để kích hoạt handoff, nên cơ chế chuyển người — trọng tâm của bài — chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: ở bản mẫu, dấu [CHUYỂN NGƯỜI] chỉ để bạn kiểm khi chạy thử; trên nền tảng thật, nó (hoặc một hành động handoff có sẵn) là thứ hệ thống bắt để mở phiên cho nhân viên và ẩn khỏi khách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].parts[2].options[0].text",
+      "quote": "Nói: 'Tài liệu chưa có thông tin này. Mình chuyển bạn cho nhân viên, sáng mai sẽ có người trả lời.'",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu lệnh mẫu (mục KHI KHÔNG BIẾT), diagram và quiz[3] đều dạy \"nói chưa biết, chỉ cách hỏi người\" ([kênh liên hệ]); phương án đúng của aiLab lại chuyển người. Hai hành vi khác nhau cho cùng một ca, và bộ 10 câu đếm câu 8 là \"câu trả lời khi không biết\", không phải chuyển người.",
+      "nguon": null,
+      "de_xuat": "Sửa phương án aiLab và phản hồi tương ứng cho khớp câu cố định trong câu lệnh mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì hiểu biết chung của mô hình đã cũ nhiều năm",
+      "loai": "quiz",
+      "vi_sao": "Mốc dữ liệu huấn luyện là giới hạn có thật, nên người hiểu bài có thể bảo vệ một phần phương án này; lời giải không nói vì sao nó sai (chính sách riêng của shop chưa từng có trong dữ liệu, cũ hay mới không đổi gì).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào explanation phản bác trực tiếp, hoặc đổi nhiễu thành \"Vì mô hình chỉ đọc được tối đa một tài liệu mỗi lần\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Công cụ",
+      "loai": "bien-tap",
+      "vi_sao": "Heading \"Công cụ\", \"Các bước\", \"Bộ 10 câu thử\", \"Rủi ro\" là nhãn; bốn khối list với ít paragraph nối, nên các \"vì sao\" (vì sao chỉ dùng tài liệu, vì sao chuyển người các ca này) nằm trong quiz thay vì thân bài.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và thêm paragraph nối giữa list \"Các bước\" và câu lệnh mẫu, giữa câu lệnh và bộ câu thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[16].lines[0]",
+      "quote": "Agent tốt không phải agent biết nhiều, mà agent biết rõ chỗ mình dừng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn sections[15].oneLiner (\"Agent tốt không phải agent biết nhiều nhất, mà là agent biết rõ sổ tay của mình dừng ở đâu.\"); callout Air Canada cũng lặp realWorldExample.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm góc nhìn mới, vd. \"ranh giới viết ra được thì kiểm được — đó là lý do bộ 10 câu thử tồn tại\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].responses[2].text",
+      "quote": "Tên chính sách giá vé hãng bay buộc phải chịu cũng bắt đầu như vậy.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tiếng Việt hỏng nghĩa, có vẻ sót lại sau khi biên tập.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"Vụ Air Canada cũng bắt đầu đúng như vậy: chatbot hứa một chính sách không có.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Câu lệnh hệ thống dạng text, nhãn đúng; đối chiếu với bộ 10 câu thử và callout \"4, 5, 6, 7\" — khớp."
+    },
+    {
+      "where": "sections[11].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Đếm lại: câu 4 (hoàn tiền), 5 (khiếu nại/lần hai), 6 (pháp lý), 7 (hoá đơn) thuộc danh sách chuyển người — đúng 4 câu."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Dựng bản mẫu và thử nội bộ bằng GPT tuỳ chỉnh (custom GPT) của ChatGPT hoặc Claude Projects: cả hai cho bạn viết câu lệnh hệ thống và đính kèm tài liệu. — Xác nhận ở 2026-11 cả hai vẫn có, gói nào (miễn phí/trả phí) tạo được.",
+    "Khi đưa cho khách thật, dùng một nền tảng chatbot có sẵn tính năng chuyển người (handoff) và gắn được vào website, Messenger hay Zalo — kiểm có nền tảng phổ biến ở Việt Nam đáp ứng để nêu ví dụ."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu lệnh hệ thống mẫu đầy đủ, bộ 10 câu thử có hành vi mong đợi từng câu và tiêu chí \"Xong là khi\" biến bài thành một dự án làm được ngay.",
+  "giong_van": "Giọng gần gũi, ví dụ Air Canada dùng đúng chỗ; thân bài nặng list với heading nhãn, vài câu lặp giữa closing/feynman và một câu hỏng trong aiLab."
+}

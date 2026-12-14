@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "kich-ban-chay-cham-hoac-het-han-muc-cua-ngay",
+    "where": "sections[9].nodes.bad_noteskip.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lựa chọn 'tốt' ở s2 vẫn dựa vào số thứ tự dòng: chính nút s2 ghi 'Ô Dòng đã xử lý ghi dòng 400', và realWorldExample cũng 'ghi số dòng cuối vào ô đó'. Nếu chèn 15 dòng ở đầu bảng thì điểm ghi 'dòng 400' cũng lệch y hệt điểm cố định 401 của lựa chọn xấu, nên kết cục xấu đổ lỗi cho nguyên nhân mà lựa chọn đúng cũng không chặn được. Thông điệp này mâu thuẫn với quiz[3] (số thứ tự lệch khi chèn dòng, nên ghi mã định danh) và với flow bước 4 / diagram ('ghi mã của dòng cuối'). Hậu quả thật của việc bỏ ghi điểm dừng là không biết lô sau bắt đầu ở đâu. Lời buộc đúng. Hạ xuống Medium vì đây là nhánh kịch bản dùng để luyện tập, không chấm điểm, và bài vẫn dạy đúng chuyện dùng mã định danh ở quiz[3] và flow.",
+    "bang_chung": "Phép tính: chèn 15 dòng ở đầu thì 15 dòng cũ 386-400 dịch xuống 401-415. Bắt đầu từ 401 (cố định) hay từ 400+1 (đọc ô 'dòng 400') đều làm lại đúng 15 dòng đó và bỏ sót 15 dòng mới chèn. Hai lựa chọn cho cùng kết quả. s2.text: 'Ô Dòng đã xử lý ghi dòng 400'. quiz[3].explanation: 'ghi mã định danh của dòng (mã đơn, mã khách) an toàn hơn số dòng'."
+  },
+  {
+    "slug": "sao-luu-bang-moi-tuan-va-cach-khoi-phuc-ban-cu",
+    "where": "sections[5].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cách chép nguyên cột từ bản sao theo vị trí chỉ đúng khi các dòng cũ không bị chèn ở giữa, sắp xếp lại hay xoá sau ngày sao lưu. Bài không nhắc điều kiện này và cũng không dạy ghép theo mã định danh, dù bài liền trước (kich-ban-chay-cham..., quiz[3]) vừa dạy rằng số thứ tự lệch khi chèn dòng. Phần phản bác: bài có biết tới rủi ro lệch hàng. Feedback của aiLab nói 'ba dòng đối chiếu bắt được lỗi chép lệch hàng', quiz[4] nói 'Chép xong vẫn có thể lệch hàng', và trong scenario s1 nếu 40 dòng mới được nối vào cuối bảng thì chép theo vị trí vẫn đúng (s2: '40 dòng mới chưa có hạn chót'). Dù vậy, đối chiếu 3 dòng không đảm bảo bắt được lệch bắt đầu từ giữa bảng. Lỗ hổng có thật nhưng bài đã nói tới một phần, nên Medium chứ không phải High.",
+    "bang_chung": "Phép tính: bảng 300 dòng (như realWorldExample), một dòng chèn ở dòng 150, kiểm 3 dòng ngẫu nhiên. Xác suất cả 3 dòng kiểm đều nằm trên chỗ lệch là (150/300)^3 = 12,5%, tức khoảng 1/8 số lần bỏ sót. Chèn ở dòng 240 thì (0,8)^3 = 51%. Bài trích: aiLab restore feedback 'ba dòng đối chiếu bắt được lỗi chép lệch hàng'; quiz[4] 'Chép xong vẫn có thể lệch hàng'."
+  },
+  {
+    "slug": "kich-ban-chay-cham-hoac-het-han-muc-cua-ngay",
+    "where": "sections[6].segments[4].error",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo trang quotas chính thức, Script runtime là 6 phút mỗi lần chạy, giống nhau cho cả tài khoản cá nhân lẫn Workspace. Thứ khác nhau theo loại tài khoản là Triggers total runtime (90 phút/ngày so với 6 giờ/ngày). Vậy vế 'hạn mức tuỳ loại tài khoản' trong lời giải thích là sai đối với đúng giới hạn đang bàn, và con số 6 phút AI nêu thật ra khớp tài liệu. Chỗ sai thật của câu AI là 'chắc chắn... nên lô 400 dòng luôn kịp', vì thời gian một lô phụ thuộc công việc. Đánh dấu câu này là lỗi vẫn đúng, và lời khuyên 'đọc tài liệu chính thức và tự đo thời gian một lô' vẫn hợp lý, nên Medium chứ không phải High. Lý do cần sửa lại cho khớp nguồn.",
+    "bang_chung": "https://developers.google.com/apps-script/guides/services/quotas: 'Script runtime | 6 min / execution | 6 min / execution'; 'Triggers total runtime | 90 min / day | 6 hr / day'."
+  }
+]

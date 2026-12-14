@@ -1,0 +1,122 @@
+{
+  "slug": "nam-cau-hoi-khi-nhan-bao-cao-tu-nguoi-khac",
+  "id": 2678,
+  "unit": "L149-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[8].segments[2].text",
+      "quote": "Kết quả tháng 8 là 88%, khảo sát tháng 8 cũng có 25 khách.",
+      "loai": "dap-an",
+      "vi_sao": "Đề bài liệt kê tin nhắn thật chỉ có \"so với tháng 8 (88%)\"; không có số khách tháng 8. Vế \"khảo sát tháng 8 cũng có 25 khách\" là câu AI tự thêm nhưng đoạn này không có trường error, nên người học đánh dấu đúng bị chấm là đánh dấu nhầm (spotFalse) và được dạy rằng một số gốc bịa là đúng - trong chính bài dạy hỏi số gốc. Đây là khối thực hành đầu tiên nên hiển thị ngay.",
+      "nguon": null,
+      "de_xuat": "Thêm error cho đoạn này (\"Tin nhắn không nói tháng 8 khảo sát bao nhiêu khách; số gốc 25 là AI tự thêm\") hoặc bỏ vế sau dấu phẩy.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "khảo sát gửi cho 25 khách vừa được giải quyết xong khiếu nại, 23 người trả lời",
+      "loai": "ky-thuat",
+      "vi_sao": "Nếu 23 người trả lời thì tỷ lệ hài lòng chỉ có thể là 21/23 = 91,3%, 22/23 = 95,7% hoặc 100%, không thể là 92% (đã tính). 92% = 23/25, tức con số lẫn số người trả lời với số người hài lòng. Các khối khác (comparison, aiLab) lại nói 23 trên 25 người trả lời là hài lòng. Lỗi nằm đúng ở khái niệm số gốc bài đang dạy.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"25 khách trả lời, 23 người hài lòng\", hoặc nêu cả số gửi đi để dạy thêm tỷ lệ trả lời: \"gửi 40 khách, 25 trả lời, 23 hài lòng\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Hỏi khảo sát dùng phông chữ nào và màu nào để khách dễ đọc",
+      "loai": "quiz",
+      "vi_sao": "Phần lớn phương án nhiễu của bài là chuyện không ai nhầm: phông chữ, số ngôn ngữ dịch, biểu đồ tròn hay cột (quiz[0]), gửi email xin lỗi, màu xanh lá (openingOptions), lời cảm ơn (practicePrompt). Chúng bị loại ngay, nên câu hỏi kiểm việc nhận ra chủ đề chứ không kiểm việc chọn đúng câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật giữa năm câu: hỏi kỳ so sánh khi vấn đề là số gốc, hỏi tỷ lệ trả lời khi vấn đề là nhóm bị loại, hỏi độ chính xác của công cụ khảo sát thay vì ai được gửi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "trung bình thì hỏi nhóm bị loại",
+      "loai": "su-pham",
+      "vi_sao": "Quy tắc ghép loại số với câu hỏi được nêu mà không giải thích cơ chế: vì sao một con số trung bình nhạy với việc loại nhóm (bỏ vài đơn rất chậm kéo trung bình xuống mạnh) thì bài không nói. Cả bài là danh sách năm câu cộng ví dụ, cơ chế lỗi của từng câu chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau list giải thích mỗi câu bắt loại lỗi nào bằng một con số cụ thể, ví dụ bỏ 3 đơn 120 phút khỏi 20 đơn làm trung bình giảm bao nhiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Năm câu, theo thứ tự",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất, dạng nhãn; flow, comparison, callout, aiLab, scenario nối nhau không có mệnh đề dẫn, đọc heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ \"Mỗi loại con số có một câu hỏi dễ lộ lỗi nhất\" trước paragraph và \"Câu trả lời phải nằm cạnh con số\" trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][1]",
+      "quote": "Tai nạn bị giấu trong giấy tờ",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ đời thường không khớp khái niệm: tai nạn bị giấu là thông tin bị che, còn \"nhóm bị loại\" là một phần tổng thể không được tính; tương tự \"So với xe cùng đời\" là so với nhóm khác chứ không phải so với kỳ khác. Năm câu cũng chỉ còn bốn hàng.",
+      "nguon": null,
+      "de_xuat": "Chọn ví dụ khớp hơn, ví dụ \"chỉ cho xem những lần bảo dưỡng ở hãng\" cho nhóm bị loại, \"so với lúc mua năm ngoái\" cho kỳ so sánh, và tách hàng \"ai đo\" với \"đo thế nào\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Nhóm bị loại thường là nhóm làm con số xấu đi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát không đủ điều kiện: loại nhóm có thể làm số đẹp hoặc xấu tuỳ ai bị loại; quiz[2].explanation của bài nói đúng hơn (\"người viết có khi không cố ý\").",
+      "nguon": null,
+      "de_xuat": "Viết \"Nhóm bị loại thường làm con số đẹp hơn thực tế - hỏi ai không được tính.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Năm câu hỏi, hai phút: số gốc, kỳ, nhóm bị loại, ai đo, đo thế nào.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại keyTakeaways[0], summary.formula và subtitle; cùng danh sách năm mục xuất hiện ở bốn trường.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn, ví dụ: câu hỏi tốt nhất là câu mà con số trước mặt dễ sai nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "realWorldExample.description",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: 23/25 = 0,92; với 23 người trả lời các tỷ lệ khả dĩ là 0,913 / 0,957 / 1,0 - không có 92%."
+    },
+    {
+      "where": "sections[8] aiLab.segments",
+      "ket_qua": "lech",
+      "ghi_chu": "Đối chiếu với task và AiLabBlock.tsx: segments[2] chứa dữ kiện không có trong tin nhắn thật nhưng thiếu error; người đánh dấu nó bị hiện spotFalse (vẫn qua vì cho phép 1 đánh dấu nhầm)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Năm câu hỏi được gắn vào một tình huống mười phút trước họp và kết thúc bằng hành động cụ thể (ghi câu trả lời thành chú thích cạnh con số).",
+  "giong_van": "Giọng thân thiện, có callout về cách hỏi để hiểu chứ không bắt lỗi; nhưng bài là danh sách kèm ví dụ, nhiều nhiễu quiz là chuyện không ai nhầm."
+}

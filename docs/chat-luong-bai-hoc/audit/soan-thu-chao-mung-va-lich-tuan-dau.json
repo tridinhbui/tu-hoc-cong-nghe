@@ -1,0 +1,117 @@
+{
+  "slug": "soan-thu-chao-mung-va-lich-tuan-dau",
+  "id": 2013,
+  "unit": "L083-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Nhưng nó không nhìn thấy lịch thật của trưởng phòng",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định không kèm điều kiện: trợ lý AI tích hợp lịch (trợ lý trong bộ ứng dụng văn phòng có quyền đọc lịch/free-busy) thấy được giờ bận. Bài không nói đang giả định một công cụ chat không kết nối lịch, nên lý lẽ của quiz[1] ('nó cũng không có lịch để so') chỉ đúng trong giả định đó.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ giả định: 'AI chat bạn dán dữ kiện vào không thấy lịch của người khác'; nếu công cụ có quyền đọc lịch thì vẫn phải đối chiếu vì AI có thể xếp sai, và người được hẹn phải được báo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Không dán dữ liệu cá nhân của người mới vào công cụ AI chưa được công ty duyệt.",
+      "loai": "su-pham",
+      "vi_sao": "Ý về dữ liệu cá nhân chỉ xuất hiện ở keyTakeaways; thân bài không dạy (aiLab dùng chỗ trống {ten} với lý do 'mẫu dùng lại được', không phải bảo vệ dữ liệu).",
+      "nguon": null,
+      "de_xuat": "Thêm một callout 'Bẫy' trong thân bài (sau paragraph, trước flow) nói vì sao không dán họ tên, số điện thoại, CCCD của người mới vào công cụ chưa duyệt, hoặc bỏ ý này khỏi keyTakeaways.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[2].text",
+      "quote": "(Nhiều lời chào, không có giờ, không có nơi đến. Người mới vẫn không biết sáng thứ Hai làm gì.)",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi 'requires' tốt, còn lại rơi vào phần tử cuối. Người chọn đúng 'goal' và 'limit' nhưng chọn dữ liệu thật ở 'blank' nhận phản hồi nói thư 'không có giờ, không có nơi đến' — mâu thuẫn với lựa chọn của chính họ (thư dưới 120 chữ có giờ, nơi đến).",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi requires ['goal','limit'] cho trường hợp dữ liệu thật dính vào mẫu, và để phản hồi cuối chỉ mô tả lỗi của 'goal'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Thư chào mừng cho người mới cần có điều gì đầu tiên?",
+      "loai": "quiz",
+      "vi_sao": "Gần trùng nguyên văn câu mở đầu (cùng đáp án 'giờ đến, nơi đến, người đón, việc buổi sáng'); người học trả lời cùng một câu hai lần.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng: đưa một thư nháp cụ thể và hỏi thư thiếu thông tin nào khiến người mới phải nhắn hỏi lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Tuần đầu có 5 ngày, mỗi ngày 4 buổi, và bạn muốn chừa 1 buổi mỗi ngày để người mới tự làm quen. Có bao nhiêu buổi được xếp cho người phụ trách?",
+      "loai": "quiz",
+      "vi_sao": "Phép nhân 5 × 3 không kiểm kỹ năng của bài (dựng và đối chiếu lịch); phép tính đúng (15/20/16/10 đã tính lại) nhưng câu chỉ làm đầy số câu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu chẩn đoán: cho một lịch 5 ngày có một buổi trùng giờ họp cố định và một buổi 'chờ xác nhận', hỏi buổi nào phải xử lý trước khi gửi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Để lịch trông dài hơn và chuyên nghiệp hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); cùng với 'Vì AI không viết được lịch nếu thiếu tên riêng của người' bị loại ngay, câu còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật, ví dụ 'Chỉ cần tên phòng ban, vì người mới sẽ tự hỏi ai đang rảnh'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Bước 1 - Gom dữ kiện thật: giờ, người, nơi, các buổi cố định.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại gần nguyên năm bước của flow ở sections[4] và đứng liền khối closing — hai khối liệt kê cạnh nhau không có đoạn nối (chuẩn mục 2 luật 1). Bài chỉ có một heading nên dàn ý không đọc ra được lập luận.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nói điều flow chưa nói (vì sao gửi cuối tuần trước, gửi kèm số liên hệ); thêm heading mệnh đề trước comparison, ví dụ 'Đối chiếu một lần đỡ giải thích cả tuần'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Yêu cầu dùng {ten}, {gio}, {nguoi_phu_trach}",
+      "loai": "bien-tap",
+      "vi_sao": "Tên chỗ trống trong flow khác với aiLab ngay sau ({ten}, {gio_den}, {nguoi_don}, {tang}).",
+      "nguon": null,
+      "de_xuat": "Thống nhất một bộ tên chỗ trống giữa flow và aiLab.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có khối mã; tính lại bằng python: 5×(4−1)=15, 5×4=20, 5×4−4=16, 5×4÷2=10, khớp chú thích từng phương án."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống cụ thể và nhất quán (chiều thứ Sáu, buổi làm quen trùng giờ họp) xuyên suốt câu mở đầu, scenario và realWorldExample, và aiLab cho thấy rõ hậu quả của prompt thiếu giới hạn.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng cả bài chỉ một heading và nhiều ý (đối chiếu với lịch thật) lặp ở gần mọi trường."
+}

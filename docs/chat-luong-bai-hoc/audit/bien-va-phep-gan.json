@@ -1,0 +1,167 @@
+{
+  "slug": "bien-va-phep-gan",
+  "id": 2,
+  "unit": "L001-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].text",
+      "quote": "Có một ngoại lệ quan trọng sẽ gặp ở bài về danh sách: với dữ liệu phức hợp, thứ được chép sang là chỗ trỏ tới dữ liệu chứ không phải bản thân dữ liệu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dựng mô hình nhãn dán (sections[2], feynman sections[12].rows[1]: \"Thêm tên b trỏ vào cùng giá trị\") nhưng đồng thời nói b = a \"chép giá trị\" (explanation, diagram[1], sections[5].right.text, keyTakeaways[1]) và gọi tham chiếu là \"ngoại lệ\" của dữ liệu phức hợp. Trong Python - ngôn ngữ của mọi khối mã trong bài - phép gán luôn gắn thêm tên vào cùng đối tượng, với số cũng vậy; khác biệt với danh sách đến từ việc danh sách sửa được tại chỗ, không phải từ một luật gán khác. Hai mô hình trái nhau trong cùng bài, và bài 26 nói thẳng điều ngược lại.",
+      "nguon": null,
+      "de_xuat": "Bỏ chữ \"chép\" ở các trường kể trên, nói \"b gắn vào cùng giá trị mà a đang gắn\"; viết lại sections[7].text: điều khác ở danh sách là nó sửa được tại chỗ, nên hai nhãn cùng thấy thay đổi - còn gán lại a thì vẫn không đụng b.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Hằng số khác biến thường ở chỗ nào?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ nhắc hằng số một lần trong sections[9].items[2] (\"Mặc định dùng hằng số\") mà không nói hằng số là gì, khai báo thế nào, hay điều gì xảy ra khi gán lại. Khái niệm được hỏi mà không được dạy.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[10].text hoặc thay sections[9] bằng paragraph: hằng số là tên không được gán lại; JavaScript có const và báo lỗi, Python chỉ có quy ước viết HOA.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "Thử gán lại một hằng số và đọc thông báo lỗi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mọi khối mã của bài là Python, và Python không có hằng số: PI = 3 rồi PI = 4 chạy bình thường, không có thông báo lỗi nào (đã chạy). quiz[2].explanation cũng khẳng định \"trình dịch giúp bạn giữ lời bằng cách báo lỗi nếu có ai gán lại\" không kèm điều kiện ngôn ngữ. Người học làm theo bằng Python sẽ không thấy lỗi nào và kết luận sai.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ ngôn ngữ: \"Trong JavaScript, thử const x = 1; x = 2; và đọc lỗi Assignment to constant variable. Python không chặn, chỉ có quy ước tên viết HOA.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].text",
+      "quote": "một biến khai báo bên trong một khối mã thường chỉ có nghĩa trong khối đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với let/const của JavaScript, C, Java; sai với Python, nơi if/for không tạo phạm vi mới: gán x = 1 trong if True: rồi print(x) bên ngoài in 1 (đã chạy). Bài dùng Python cho mọi mã nhưng không báo giới hạn này; quiz[3].explanation và keyTakeaways[4] lặp lại khẳng định.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: \"Trong Python, phạm vi là hàm chứ không phải khối if/for; bài về hàm sẽ quay lại.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].starter",
+      "quote": "sang = \"Minh\"\nchieu = \"Hà\"",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập qua được bằng cách gõ đổi hai chuỗi ở dòng 1-2 (sang = \"Hà\", chieu = \"Minh\") mà không viết phép đổi chỗ nào - đã chạy, in đúng expectedOutput. Đầu ra không phụ thuộc vào việc hiểu phép gán (AGENTS.md mục Code blocks luật 2).",
+      "nguon": null,
+      "de_xuat": "Để giá trị đến từ chỗ người học không sửa (ví dụ hai biến được gán từ một danh sách ca trực, hoặc kiểm hai cặp giá trị liên tiếp).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Phạm vi của một biến nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã nhưng không câu quiz nào đọc mã hay dự đoán đầu ra; quiz[0], quiz[2], quiz[3] là câu định nghĩa. Câu dò giá trị hay nhất (diem = diem * 2) nằm ở practicePrompt chứ không trong quiz có chấm điểm.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu có rào ``` kiểu a = 5; b = a; a = a + 1; print(a, b).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].lines[0]",
+      "quote": "Biến là cái tên gắn vào giá trị, và phép gán đổi chỗ gắn đó ngay tại dòng bạn viết.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như trùng nguyên văn summary.keyIdea (\"Biến là một cái tên gắn vào một giá trị, và phép gán đổi chỗ gắn đó tại một thời điểm.\"); realWorldExample cũng chép lại ý sections[5].left (bảng tính, liên kết sống); whyItMatters và lead mở bằng cùng câu \"thứ đầu tiên ... bị hiểu sai lâu nhất\".",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (ví dụ: mọi lỗi \"chỗ này đổi kéo chỗ kia đổi\" về sau đều quy về câu hỏi hai tên có cùng gắn vào một giá trị sửa được không).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].title",
+      "quote": "Danh sách giá bị đổi khi bạn không đụng tới",
+      "loai": "bien-tap",
+      "vi_sao": "Tình huống không có danh sách nào và không có giá trị nào tự đổi - đáp án đúng chính là gia_giam đứng yên. Tiêu đề hứa đúng hiện tượng ngược lại.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Giá giảm không theo giá gốc\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Đặt tên, và biết khi nào không cần đổi",
+      "loai": "bien-tap",
+      "vi_sao": "Vế \"biết khi nào không cần đổi\" ám chỉ hằng số nhưng khối dưới không giải thích; heading đọc riêng không ra luận điểm.",
+      "nguon": null,
+      "de_xuat": "\"Tên phục vụ người đọc; hằng số báo trước điều không đổi\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In 9 rồi 5, khớp chú thích."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In sang = Minh / chieu = Hà, trượt expectedOutput như mong đợi."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput. Thử thêm: gõ đổi hai chuỗi ở dòng 1-2 cũng qua."
+    },
+    {
+      "where": "sections[13] scenario nodes.d",
+      "ket_qua": "khop",
+      "ghi_chu": "150 * 0.9 = 135.0 trong Python, khớp \"135\"."
+    },
+    {
+      "where": "application.secondary",
+      "ket_qua": "lech",
+      "ghi_chu": "PI = 3; PI = 4; print(PI) in 4, không lỗi trong Python 3.13; JS const báo Assignment to constant variable."
+    },
+    {
+      "where": "sections[10].text",
+      "ket_qua": "lech",
+      "ghi_chu": "if True: x = 1 rồi print(x) ngoài khối in 1 trong Python."
+    },
+    {
+      "where": "en:sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "morning = Ha / evening = Minh = expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bien-tham-chieu-va-ban-sao",
+      "noi_dung": "Bài 26 viết \"Trong Python, x = 5 rồi y = x cũng chỉ thêm một tấm biển\" và giải thích số trông như được chép chỉ vì chúng không sửa được; bài 2 nói b = a \"chép giá trị\" và tham chiếu là \"ngoại lệ\" của dữ liệu phức hợp."
+    },
+    {
+      "slug": "danh-sach-cau-truc-du-lieu-dau-tien",
+      "noi_dung": "Bài 8 lặp lại mô hình của bài 2 (\"phép gán chép giá trị ... Với danh sách thì khác\"), nên cũng mâu thuẫn với bài 26; sửa bài 2 cần sửa cùng câu này."
+    }
+  ],
+  "diem_manh": "Hình ảnh nhãn dán thay cho cái hộp và cách đọc phép gán từ phải sang trái được dựng rõ, có mã chạy được và tình huống bảng tính so với chương trình.",
+  "giong_van": "Câu tự nhiên, giọng giải thích cho đồng nghiệp; nhưng bài dùng lẫn hai mô hình \"chép giá trị\" và \"gắn nhãn\" làm phần cơ chế tự mâu thuẫn."
+}

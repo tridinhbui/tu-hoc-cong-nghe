@@ -1,0 +1,165 @@
+{
+  "slug": "du-phong-dung-chung-giua-cac-doi",
+  "id": 1232,
+  "unit": "L053-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lý do kia đều đúng và đều là lý do thực tế. Lý do đầu là lý do quyết định",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều đúng trong khi câu hỏi 'Vì sao thứ tự ưu tiên ... phải viết trước?' không giới hạn 'chủ yếu/quyết định', nên người hiểu bài chọn nhiễu cũng bảo vệ được. Thêm nữa 'Lý do đầu' gọi theo vị trí: sau khi đảo, phương án ở vị trí 0 là 'thay đổi thứ tự ... gây thêm lỗi mới', không phải đáp án (vị trí 3), nên lời giải trỏ sai phương án.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'lý do quyết định nhất'; viết lại nhiễu thành sai lầm thật (không tự nhận đúng); gọi đáp án bằng nội dung ('Lý do đội lên tiếng to nhất') thay cho 'Lý do đầu'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Điều kiện đầu là điều kiện để nó có ích",
+      "loai": "quiz",
+      "vi_sao": "Gọi đáp án theo vị trí; balanceLessonQuizzes đảo thứ tự nên 'đầu' không còn được bảo đảm trỏ đúng. Đồng thời lời giải công nhận phương án 'cùng một loại hạ tầng' là một điều kiện thật (khả thi), với câu hỏi 'Điều kiện để gom ... tiết kiệm được' thì người học có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Gọi đáp án bằng nội dung ('Đỉnh độc lập'); viết lại phương án 'cùng loại hạ tầng' thành một sai lầm rõ ràng hoặc thêm 'điều kiện quyết định'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba vấn đề kia đều có thật và đều là hệ quả.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Điều gì đã sai trong thiết kế?' không giới hạn 'gốc rễ', mà lời giải tự nhận ba phương án nhiễu đều có thật - 'Kho dự phòng chung được đặt quá nhỏ' là một sai sót thiết kế người hiểu bài bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Sai lầm gốc trong thiết kế là gì?' và viết nhiễu không tự nhận là đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Khoảng 300",
+      "loai": "dap-an",
+      "vi_sao": "Với 10 dịch vụ đạt đỉnh ngẫu nhiên độc lập, trung bình 3 cái cùng lúc (Binomial n=10, p=0,3), P(X>3) ≈ 35% (đã tính). Kho 300 thiếu khoảng một phần ba thời gian; đó chính là sai lầm 'định cỡ theo trung bình'. Phương án nhiễu '500 ... biên an toàn' (thiếu ~4,7% thời gian) lại là cách định cỡ đúng hơn, nên nhiễu này cũng đúng trong bối cảnh. Đơn giản hoá dẫn tới làm sai khi người học áp dụng vào kho thật.",
+      "nguon": null,
+      "de_xuat": "Đổi đề thành 'mỗi lúc nhiều nhất 3 dịch vụ chạm đỉnh', hoặc giữ đề và dạy định cỡ theo phân vị (ví dụ đủ cho 5 đỉnh để thiếu dưới 5% thời gian) và sửa phương án 500 thành sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Tính tương quan giữa các chỉ số hiệu năng",
+      "loai": "quiz",
+      "vi_sao": "Tính tương quan giữa chuỗi mức dùng của các dịch vụ là chính cách đo định lượng mức độc lập; người hiểu bài bảo vệ được phương án này, và lời giải không nói vì sao nó sai (chỉ bàn phương án 'xem lại lịch sử').",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thành sai lầm rõ ràng (ví dụ tương quan độ trễ trung bình theo ngày, che mất đỉnh theo phút) và giải thích vì sao nó sai.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "kho chung không đủ cho dù một dịch vụ",
+      "loai": "ky-thuat",
+      "vi_sao": "Kho chung chỉ giảm 40% so với tổng 12 đỉnh riêng, tức vẫn còn ~60% tổng, lớn hơn nhiều đỉnh của một dịch vụ; 'không đủ cho dù một dịch vụ' chỉ đúng nếu không có thứ tự ưu tiên và mọi dịch vụ tranh nhau - điều câu không nói.",
+      "nguon": null,
+      "de_xuat": "Viết 'kho chung không đủ cho cả mười hai, và vì không có thứ tự ưu tiên nên dịch vụ nào cũng thiếu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "nó có đúng một điều kiện",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài tự nói còn điều kiện khả thi (cùng loại hạ tầng, quiz[0]) và thứ tự ưu tiên khi cạn; 'đúng một điều kiện' quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Viết 'điều kiện để nó tiết kiệm được' và nêu ngắn các điều kiện còn lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[1]",
+      "quote": "Phụ thuộc chung: mọi dịch vụ cùng chậm lại khi một thứ chúng đều gọi chậm lại",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích vì sao chậm lại làm tăng mức dùng (yêu cầu tồn đọng, thử lại, giữ kết nối lâu hơn); bài chỉ có một đoạn giải thích cơ chế gom chung, không có flow hay bước nào cho phép tính đỉnh của tổng.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau list giải thích vì sao phụ thuộc chậm làm đỉnh trùng, và một đoạn nói 'đỉnh của tổng ≤ tổng các đỉnh' kèm ví dụ số trước bài tập.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Gom dự phòng rẻ hơn đúng bằng mức độ các đỉnh không trùng nhau.",
+      "loai": "bien-tap",
+      "vi_sao": "closing và keyTakeaways[0] là cùng một câu; câu mở đầu, realWorldExample và scenario cùng lặp lại chuyện một sự kiện làm mọi dịch vụ cùng chạm đỉnh.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (ví dụ: con số tiết kiệm là một giả định cần đo lại định kỳ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:application.secondary",
+      "quote": "The second one alone usually does more for the model than the other two together.",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Việt nói 'Việc thứ hai thường một mình nó đã đủ để mô hình gom chung đứng vững hơn hẳn', bản EN thêm so sánh 'hơn hai việc kia cộng lại' không có trong bản Việt. Bản EN cũng ghi duration '9 min' trong khi bản Việt là 13 phút.",
+      "nguon": null,
+      "de_xuat": "Dịch sát bản Việt; cập nhật duration.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[3].explanation",
+      "quote": "The other three are true and practical reasons. The first is decisive",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN mang theo đúng lỗi của bản Việt: tự nhận nhiễu đúng và gọi đáp án theo vị trí ('The first'), trong khi đáp án ở vị trí 3.",
+      "nguon": null,
+      "de_xuat": "Sửa đồng thời với bản Việt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in 'Tiết kiệm: 0%', trượt như mong đợi"
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng expectedOutput (90 / 60 / 33%); đỉnh tổng [30,60,50,40,30,30] = 60"
+    },
+    {
+      "where": "sections[11] chart",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức x*peak và peak*(1+(x-1)*overlap/100) hữu hạn ở mọi biên tham số"
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "lech",
+      "ghi_chu": "python: Binomial(10;0,3) cho P(X>3)=0,350, P(X>5)=0,047 - kho 300 thiếu ~35% thời gian"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập JS cho thấy rõ 'đỉnh của tổng nhỏ hơn tổng các đỉnh' bằng số và gợi ý thử đặt ba đỉnh trùng nhau để thấy tiết kiệm về 0%.",
+  "giong_van": "Câu ngắn, tự nhiên, có ví dụ nửa đêm và chín giờ sáng thứ Hai dễ nhớ, nhưng heading còn mang tính nhãn và cùng một ý lặp ở closing, keyTakeaways và realWorldExample."
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "gia-mao-yeu-cau",
+    "where": "quiz[2].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi thuật ngữ có thật: SameSite giới hạn theo site (tên miền đăng ký + scheme), không theo origin. Bài dùng đúng chữ 'nguồn gốc' cho cả chính sách cùng nguồn gốc (practicePrompt.explanation, quiz[1]) lẫn SameSite, nên người học gộp hai khái niệm; quiz[2].explanation còn viết 'bắt nguồn từ tên miền khác thì cookie không đi kèm', sai với miền con cùng site. Node 'samesite' của scenario có nhắc miền con nhưng không giải thích vì sao lớp cookie không chặn được. Hạ xuống Medium vì đáp án được key vẫn là phương án tốt nhất trong bốn, không ai hiểu bài bị chấm sai; lỗi nằm ở mô hình khái niệm, không ở việc chấm điểm.",
+    "bang_chung": "OWASP CSRF Cheat Sheet: 'SameSite is scoped to the registrable domain, not the origin.' https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html ; MDN Set-Cookie: Lax vẫn gửi cookie với điều hướng cấp cao nhất bằng phương thức an toàn từ site khác. https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+  },
+  {
+    "slug": "gia-mao-yeu-cau",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi xin một 'giả định sai tạo ra lỗ hổng'. Phương án 3 vừa là một niềm tin sai (trình duyệt không kiểm nguồn gốc trước khi gửi một biểu mẫu hay thẻ ảnh liên site; chính sách cùng nguồn gốc chỉ chặn đọc phản hồi, như chính bài nói), vừa đúng là niềm tin khiến lập trình viên bỏ qua việc kiểm ở máy chủ. Vậy nó bảo vệ được như một đáp án, và người đã hiểu bài có thể bị chấm sai. Lời giải chỉ nhắc lại đáp án được key (khớp summary.commonMistake) mà không nói vì sao phương án 3 không phải 'giả định tạo ra lỗ hổng'. Key được chọn vẫn là đáp án tốt nhất, nên đây là chuyện mơ hồ chứ không phải key sai: Medium chứ không phải High.",
+    "bang_chung": "Đọc trong bài: practicePrompt.explanation viết 'Chính sách cùng nguồn gốc ... chặn trang lạ đọc nội dung phản hồi', tức là chỉ chặn đọc chứ không chặn gửi, nên phương án 3 là một giả định sai; quiz[4].explanation không nhắc tới phương án 3."
+  },
+  {
+    "slug": "gia-mao-yeu-cau",
+    "where": "keyTakeaways[2] (cùng ý: quiz[2].question/options[0], sections[4].items[0])",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Hai điểm có nguồn xác nhận: (a) chỉ trình duyệt Chromium mới mặc định coi cookie thiếu thuộc tính là Lax, Firefox và Safari thì không; (b) OWASP xếp SameSite dưới 'Defense In Depth Techniques' và bảo dùng kèm token, trong khi bài gọi nó là 'lớp phòng thủ mặc định' rồi để mã chống giả mạo chỉ làm lớp thứ hai cho 'thao tác nhạy cảm nhất', tức là đảo thứ bậc của OWASP. Lời buộc một phần bị thổi phồng: bài không dựa vào hành vi mặc định của trình duyệt, vì application và sections[4] dặn tự đặt thuộc tính, và quiz[3].explanation có nói cookie 'phụ thuộc vào trình duyệt tuân thủ'. Vì vậy chữ 'mặc định' chủ yếu đọc là 'lớp chuẩn', và lỗi thật là xếp SameSite làm lớp chính cộng với nhầm site/origin. Medium.",
+    "bang_chung": "OWASP: 'Chromium-based browsers treat cookies without a SameSite attribute as Lax, but Firefox and Safari do not.'; 'useful as a defense-in-depth control but it does not replace a proper CSRF defense'. https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html ; MDN: 'Some browsers use Lax as the default value' kèm ngoại lệ POST trong hai phút. https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+  }
+]

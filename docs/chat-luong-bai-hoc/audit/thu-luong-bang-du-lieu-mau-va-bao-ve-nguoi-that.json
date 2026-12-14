@@ -1,0 +1,102 @@
+{
+  "slug": "thu-luong-bang-du-lieu-mau-va-bao-ve-nguoi-that",
+  "id": 2475,
+  "unit": "L129-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.bad_rush.text",
+      "quote": "Bạn bật mà quên bỏ nhãn [THỬ]. Cả 40 người nhận thư có chữ [THỬ]",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn dẫn tới đây là 'Bật luôn' NGAY SAU khi người nhận vẫn đang là chính bạn; nếu chưa đổi người nhận thì 40 người không thể nhận thư. Kết cục mâu thuẫn với chính trạng thái của kịch bản, và làm mờ đúng bài học 'đổi người nhận trước'.",
+      "nguon": null,
+      "de_xuat": "Sửa kết cục: thư vẫn chỉ đến bạn và sáng thứ Sáu không ai được nhắc; hoặc đổi lựa chọn thành 'Đổi người nhận về danh sách thật rồi bật luôn, không soát lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.text",
+      "quote": "Hôm qua bạn đã lỡ chạy thử và có hai đồng nghiệp nhắn hỏi \"thư này là thật à?\".",
+      "loai": "su-pham",
+      "vi_sao": "Chi tiết chen vào giữa nút (một lần thử hôm qua không được kể) và nhánh bad_label lại kể 'lần thử sau, bạn quên đổi người nhận' - mạch kịch bản nhảy thời gian và khó theo.",
+      "nguon": null,
+      "de_xuat": "Bỏ chi tiết hôm qua; đặt câu hỏi nhãn [THỬ] trong hiện tại: nếu quên đổi người nhận ở một chỗ gửi thứ hai thì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "thư đã gửi không gọi lại được",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối; trong cùng tổ chức Exchange Online/Outlook có tính năng thu hồi thư (Message Recall) cho người nhận nội bộ - không đáng tin nhưng có. Với 40 đồng nghiệp nội bộ, câu này quá đơn giản hoá.",
+      "nguon": null,
+      "de_xuat": "Viết 'thư đã gửi gần như không thu hồi được - người nhận thường đã đọc trước khi bạn kịp thu hồi'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].responses[0].text",
+      "quote": "Mỗi dòng kiểm một lỗi khác nhau; chỉ gửi tới địa chỉ của bạn khi thử.",
+      "loai": "su-pham",
+      "vi_sao": "Bảng mẫu có cột Email (gồm 'email-sai') nhưng lời dặn là thay người nhận bằng địa chỉ của bạn - khi đó cột Email không còn được luồng dùng và ca 'email sai định dạng' không kiểm gì. Bài không nói hai cách này (đè người nhận, hay dùng địa chỉ example.com trong dữ liệu) loại trừ nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: hoặc giữ cột Email và dùng địa chỉ thử của bạn (vd. ban+1@...) để kiểm cả nhánh địa chỉ, hoặc đè người nhận và chấp nhận ca email sai không được kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].responses[0].text",
+      "quote": "15/11",
+      "loai": "ky-thuat",
+      "vi_sao": "Luồng gửi 'trước hạn một ngày', nên dữ liệu mẫu có hạn cố định 15/11 sẽ không được chọn khi thử vào ngày khác - luồng chạy xong mà không gửi thư nào. Bài không nhắc bẫy ngày thử phải khớp điều kiện lọc.",
+      "nguon": null,
+      "de_xuat": "Ghi hạn nộp là 'ngày mai' (tính theo ngày chạy) trong dữ liệu mẫu, và thêm ý này vào mục chuẩn bị dữ liệu mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Thử bằng dữ liệu mẫu và người nhận là chính bạn là cách rẻ nhất để lỗi chỉ làm phiền đúng một người: bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'dữ liệu bịa + người nhận là bạn' lặp gần nguyên văn ở whyItMatters, lead, explanation, summary.keyIdea, feynman.oneLiner, keyTakeaways[0] và closing[0].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới (vd. giữ bộ dữ liệu mẫu để thử lại mỗi lần sửa luồng).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Nó không ảnh hưởng tới bộ lọc thư rác",
+      "loai": "ky-thuat",
+      "vi_sao": "Bộ lọc thư rác có đọc tiêu đề; một nhãn ngắn gần như không đổi kết quả, nhưng 'không ảnh hưởng' là khẳng định tuyệt đối không cần thiết.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'nó gần như không thay đổi việc thư có vào mục thư rác hay không'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "thư đã gửi không gọi lại được — Outlook/Exchange Online (cloud-based Message Recall) hiện thu hồi được thư nội bộ tới mức nào?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài nêu được cơ chế 'luồng nhân lỗi lên' và tách rõ nhãn [THỬ] là quy ước cho người chứ không cho luồng, kèm ca ô tên trống cụ thể và cách vá bằng giá trị mặc định.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, có hai heading dạng mệnh đề; ý chính bị nhắc lại ở quá nhiều trường."
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "dat-ten-tieu-de-noi-luon-ket-luan-thay-vi-ten-bang",
+  "id": 2643,
+  "unit": "L146-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Câu đầu nói thẳng điều cần thấy và nơi tập trung.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí. Trong tệp đã dựng, đáp án đúng nằm ở correct: 3 (\"Số đơn giảm 3 tuần liền, nhiều nhất ở Đà Nẵng\"), còn \"câu đầu\" là phương án nhiễu \"Biểu đồ số đơn hàng của toàn bộ công ty chúng ta\". Người học đọc lời giải sẽ thấy nó khen một tên bảng.",
+      "nguon": null,
+      "de_xuat": "Gọi đáp án bằng nội dung: \"Câu 'Số đơn giảm 3 tuần liền, nhiều nhất ở Đà Nẵng' nói thẳng điều cần thấy...\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Từ tên bảng sang câu kết luận",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading. Khối feynman (phép so tấm biển tiệm sách, trực giác chính của bài) đứng ở sections[1] nên nằm trong mục gập \"Học sâu hơn\"; phần người học thật sự thấy là list → comparison → flow → callout dưới một heading duy nhất, không thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading là mệnh đề (vd. \"Tên bảng là danh từ, kết luận có động từ\", \"Kết luận không được rộng hơn số liệu\", \"AI viết trôi nhưng hay thêm số\") và đưa trực giác tấm biển vào một paragraph trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[3]",
+      "quote": "Đọc lại: câu này có đúng với mọi số liệu trong biểu đồ không?",
+      "loai": "bien-tap",
+      "vi_sao": "list bốn bước ở sections[4] và flow bốn bước ở sections[6] là cùng một quy trình (nói điều nổi bật → thêm đối tượng/hướng → con số → đối chiếu), lặp gần nguyên ý; thêm nữa list và comparison đứng liền nhau không có đoạn nối (luật hình dạng 1).",
+      "nguon": null,
+      "de_xuat": "Giữ một trong hai (flow có detail), thay list bằng một paragraph nói vì sao tiêu đề dễ vượt phạm vi số liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi viết tiêu đề, hãy hỏi: nếu người xem chỉ nhớ một câu, tôi muốn đó là câu nào?",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói khi nào tiêu đề kết luận KHÔNG hợp: biểu đồ trên dashboard tự cập nhật (kết luận cố định sẽ sai ở kỳ sau), biểu đồ tham chiếu/khám phá dữ liệu khi chưa có kết luận. Thiếu phần giới hạn nên T2 dừng ở trực giác.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout \"Khi nào giữ tên bảng\": dashboard làm mới tự động, phụ lục số liệu; khi đó đưa kết luận vào phụ đề hoặc ghi chú theo kỳ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Nó khiến mọi người đồng ý với kết luận của bạn hơn",
+      "loai": "quiz",
+      "vi_sao": "Tiêu đề kết luận thật sự làm người xem nghiêng về cách đọc mà tiêu đề gợi ra (hiệu ứng đóng khung), nên phương án này đúng một phần. Lời giải bác bỏ bằng chữ \"không bảo đảm\", một khẳng định mà phương án không đưa ra.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một nhầm lẫn rõ hơn, vd. \"Nó cho phép bỏ phần chú thích và nhãn số trên biểu đồ\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Doanh thu tăng ổn định, không đáng bàn",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi đã cho biết số liệu là đà giảm; phương án nói tăng ổn định nên bị loại ngay khi đọc, câu bốn phương án còn thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một lỗi phạm vi thật, vd. \"Doanh thu giảm 2 tháng liền, xu hướng cả năm đi xuống\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Chỉ 2-3 chữ để gọn, ví dụ: Doanh thu Q3 theo từng chi nhánh",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ có 7 chữ, không phải 2-3 chữ, nên phương án tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ thành \"Doanh thu Q3\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Câu thứ hai và thứ tư chỉ là tên bảng, còn câu thứ ba",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí. practicePrompt không bị đảo nên hiện vẫn đúng, nhưng sẽ sai ngay khi ai đó sắp lại phương án.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"'theo tuyến' và 'Bảng so sánh' chỉ là tên bảng...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; không có phép tính cần kiểm."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab và scenario bám đúng một ca (doanh thu Q3, hai chi nhánh miền Trung) và dạy được ý \"kết luận không rộng hơn số liệu\" bằng hậu quả cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ quen thuộc; nhưng thân bài đọc như danh sách bước hơn là lập luận vì chỉ có một heading."
+}

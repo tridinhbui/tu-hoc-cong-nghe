@@ -1,0 +1,122 @@
+{
+  "slug": "bao-cao-ca-tu-ghi-chu-roi-thanh-ban-gon",
+  "id": 2163,
+  "unit": "L098-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "đây là tỷ lệ thiếu chứ không phải tỷ lệ đạt",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu tự tuyên bố mình sai, và ba nhiễu đều có chú thích lỗi trong khi đáp án đúng '85%' là phương án trần duy nhất, ngắn nhất hẳn. Người học chọn được 85% mà không cần chia 340 cho 400.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế tự phủ định ('chứ không phải tỷ lệ đạt'), chỉ giữ phép tính; cho đáp án đúng cũng mang phép tính '(= 340 / 400)' để bốn phương án cùng hình dạng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vấn đề: báo cáo hay nhưng số thì lệch",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; chart, flow, comparison, aiLab, callout, scenario, list đứng liền nhau không có mệnh đề dẫn, nên đọc riêng heading không ra dàn ý lập luận. Khối feynman đặt ở sections[1] lại bị gập vào 'Học sâu hơn', nên phần trực giác thư ký-viết-thư phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (vd. 'AI giỏi sắp chữ, kém giữ nguyên con số') và trước aiLab; đưa ý thư ký vào một paragraph thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "AI làm tròn để câu nghe gọn.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao AI làm tròn số và tự thêm nguyên nhân chỉ được nêu (cho câu 'gọn', cho báo cáo 'có đầu có đuôi'), không giải thích: mô hình sinh chữ theo khuôn báo cáo quen thuộc nên lấp chỗ trống bằng chi tiết điển hình. Thiếu cơ chế thì người học không đoán được lỗi ở chỗ khác ngoài hai ví dụ đã cho.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading: AI viết theo hình dạng của hàng nghìn báo cáo đã thấy, báo cáo 'đủ' thường có nguyên nhân và số chẵn, nên nó điền vào; vì vậy ràng buộc 'chưa rõ' phải nằm trong prompt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[2]",
+      "quote": "Bước 3 - Tự tính tỷ lệ đạt = thực tế chia kế hoạch.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại gần nguyên bốn bước của flow sections[5], của diagram và summary.formula; list lại đứng ngay trước closing (hai khối liệt kê liền nhau không đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc đổi thành một paragraph nói điều flow chưa nói (vd. lưu prompt và đếm số chỗ AI đã đổi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Số của bạn, chữ của AI, chỗ chưa biết ghi chưa rõ.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở summary.keyIdea, keyTakeaways[0], feynman.oneLiner và closing; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết closing thành hệ quả: một báo cáo có 'chưa rõ' là báo cáo quản đốc hành động được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "khoảng cách giữa hai đường là số còn thiếu khi hết ca",
+      "loai": "bien-tap",
+      "vi_sao": "Biểu đồ hai đường thẳng tỷ lệ chỉ minh hoạ phép nhân, không cho thấy cơ chế bài dạy (AI đổi số/thêm nguyên nhân); giá trị mặc định 42 × 8 = 336, lệch với 340/400 dùng xuyên suốt bài.",
+      "nguon": null,
+      "de_xuat": "Đổi sang flow/so sánh bản ghi chú và bản AI, hoặc đặt mặc định sao cho khớp 340 (thanh trượt bước 5 không đạt 42,5 nên cần đổi số ví dụ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Chia ngược 400 / 340 cho 117,6% là tỷ lệ vượt, sai chiều.",
+      "loai": "ky-thuat",
+      "vi_sao": "400/340 là tỷ lệ kế hoạch trên thực tế, không phải 'tỷ lệ vượt' — ca này không vượt gì cả; gọi tên sai cho phép tính nhiễu.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Chia ngược 400 / 340 ra 117,6%, một số lớn hơn 100% dù ca thiếu hàng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Kiểm xem câu đó có hay không rồi giữ nếu văn phong tốt",
+      "loai": "bien-tap",
+      "vi_sao": "'có hay không' đọc được hai nghĩa (câu có tồn tại không / câu có hay không); câu explanation mở đầu cũng lủng củng 'nên là AI tự thêm'.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Đọc lại xem câu đó có hay không, giữ nếu văn phong tốt'; sửa 'nên là' thành 'nên đó là chi tiết'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 340/400=0,85; 400/340=1,1765 (117,6%); (400-340)/400=0,15; 400-340=60 — mọi con số trong phương án khớp."
+    },
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính x*plan, x*actual ở biên thanh trượt (20/80, 10/80): không NaN/Infinity. Mặc định ra 336 lúc hết ca, không phải 340."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một ví dụ xuyên suốt (400/340, máy 1 dừng 25 phút, dây curoa bịa) nối câu mở đầu, aiLab, scenario và quiz thành một mạch, và aiLab cho thấy rõ đầu ra khác nhau theo từng ràng buộc.",
+  "giong_van": "Câu ngắn, giọng gần với người làm ca, nhưng một heading duy nhất và các câu chốt lặp gần nguyên văn ở bốn trường khiến bài nghe giống khuôn hơn là lập luận."
+}

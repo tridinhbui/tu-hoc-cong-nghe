@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "sao-luu-chua-khoi-phuc-thu-thi-chua-phai-sao-luu-cua-ban",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc toàn bài: ý 'bản lưu phải ở nơi khác dữ liệu chính' chỉ có ở feynman.rows[2] ('Bản lưu ở cùng ổ với dữ liệu chính', không nói vì sao rủi ro), summary.formula ('nơi lưu riêng') và keyTakeaways[4]. Theo planLessonBlocks, feynman, flow, scenario, sim đều vào mục gập 'Học sâu hơn'; summary và keyTakeaways cũng nằm trong mục gập đó, sau FreeRecallCard. Mạch chính (lead, heading, paragraph, chart, aiLab, callout, closing, câu mở đầu, ví dụ thực tế) không nhắc chuyện tách nơi lưu lần nào. Người audit gọi flow là 'thân bài hiển thị', nhưng thật ra flow cũng nằm trong mục gập; chi tiết này chỉ làm lời buộc mạnh hơn. Hạ từ High xuống Medium: kiến thức đúng (đây là nguyên tắc sao lưu ngoài máy/3-2-1 tiêu chuẩn), lời giải thích của câu hỏi tự dạy lại ý này, và đoán bằng lẽ thường cũng ra được, vì các phương án nhiễu yếu ('Không có rủi ro nào...' gần như phương án vô lý, 'tự ghi đè lên nhau' khó tin). Như vậy câu hỏi không chấm sai người học, chỉ kiểm một ý mà mạch chính chưa dạy.",
+    "bang_chung": "lib/lessons-data/sao-luu-chua-khoi-phuc-thu-thi-chua-phai-sao-luu-cua-ban.json: sections types = lead, feynman, heading, paragraph, chart, aiLab, flow, callout, scenario, sim, closing; grep 'nơi khác|cùng ổ|nơi lưu riêng' chỉ khớp feynman.rows[2], summary.formula, keyTakeaways[4]. lib/lesson-block-budget.ts: feynman luôn vào deep; chỉ VISUAL đầu tiên (chart, idx 4) và PRACTICE đầu tiên (aiLab, idx 5) vào main, nên flow (idx 6), scenario, sim vào deep. components/LessonPageClient.tsx: LessonSummaryCard và keyTakeaways được dựng bên trong <section> 'Học sâu hơn' (deepMounted/deepOpen) và trong FreeRecallCard."
+  }
+]

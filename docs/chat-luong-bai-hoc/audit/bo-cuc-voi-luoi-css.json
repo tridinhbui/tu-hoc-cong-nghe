@@ -1,0 +1,127 @@
+{
+  "slug": "bo-cuc-voi-luoi-css",
+  "id": 208,
+  "unit": "L015-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "còn ba cột mỗi cột một phân số thì không bao giờ tràn",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai ở dạng tuyệt đối: 1fr là minmax(auto, 1fr), chặn dưới là min-content của nội dung. Một từ dài, URL, ảnh hay khối pre rộng hơn phần chia làm cột 1fr nở ra và lưới tràn - lỗi grid kinh điển phải sửa bằng minmax(0, 1fr). Khẳng định lặp lại ở quiz[0].explanation ('ba cột phân số thì không bao giờ') và dẫn người học tới đúng lỗi đó.",
+      "nguon": null,
+      "de_xuat": "Viết 'ba cột 1fr không tràn vì khoảng cách - nhưng nội dung không co được (từ dài, ảnh) vẫn đẩy cột nở ra; khi đó dùng minmax(0, 1fr)'. Sửa cả quiz[0].explanation.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Bạn muốn thư viện ảnh tự chia 4 cột trên máy tính, 2 trên máy tính bảng, 1 trên điện thoại.",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án khoá (một dòng auto-fill/minmax) không cho đúng yêu cầu 4/2/1: số cột là floor((W + g)/(m + g)), nên ở bề rộng trung gian ra 3 cột và màn rộng ra hơn 4. Ngay biểu đồ của bài với mặc định m=240, g=16 cho 3 cột ở 768px và 5 cột ở 1280px. Yêu cầu đúng 4/2/1 chính là việc của phương án nhiễu 'Ba khối quy tắc theo ngưỡng màn hình' - nhiễu cũng đúng, còn đáp án khoá thì không thoả đề.",
+      "nguon": null,
+      "de_xuat": "Đổi đề thành 'tự chia số cột theo chiều rộng, mỗi ảnh tối thiểu 240px' (không ép 4/2/1), hoặc giữ đề và đổi đáp án; sửa lời giải câu 'nó đúng ở mọi chiều rộng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Cho phép một vùng nằm ở hai chỗ khác nhau tuỳ theo kích thước màn hình",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu này cũng đúng: viết lại grid-template-areas trong một media query là cách chuẩn để chuyển một vùng sang chỗ khác ở màn hình nhỏ, và chính lời giải của câu viết 'Đổi bố cục ở màn hình nhỏ cũng chỉ là viết lại mấy dòng hình đó'. Người hiểu bài có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một hiểu lầm thật, ví dụ 'Đặt tên vùng tự tạo thẻ ngữ nghĩa tương ứng cho đầu trang, chân trang'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Bốn cột trên máy tính, hai trên máy tính bảng, một trên điện thoại - tất cả từ một dòng",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi với practicePrompt: auto-fill không chọn đúng 4/2/1 mà cho mọi số cột vừa chiều rộng (biểu đồ ngay dưới cho thấy 3 và 5 cột). Lời hứa 'không bỏ sót kích thước nào ở giữa' đúng, nhưng con số 4/2/1 thì không.",
+      "nguon": null,
+      "de_xuat": "Viết 'nhiều cột trên máy tính, ít hơn trên máy tính bảng, một trên điện thoại' hoặc nêu bề rộng cụ thể khớp với biểu đồ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Cách khai báo lưới tự chia cột theo chỗ trống có tác dụng gì?",
+      "loai": "su-pham",
+      "vi_sao": "Bài không có khối code CSS nào: fr, repeat(auto-fill, minmax(240px, 1fr)) và grid-template-areas chưa từng xuất hiện dưới dạng mã; 'đơn vị phân số', 'khai báo tự chia cột', 'đặt tên vùng' là tên tự chế (chỉ tiêu đề exercise có chữ 'fr'). Quiz hỏi về 'một dòng khai báo' mà người học chưa được thấy dòng đó, và realWorldExample nói 'đọc gần như một bản vẽ ASCII' mà không có bản vẽ nào.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[5] và sections[6] bằng cú pháp thật (hoặc thay comparison bằng khối code css có caption): repeat(auto-fill, minmax(240px, 1fr)) và một grid-template-areas ba dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Đơn vị phân số trong lưới CSS nghĩa là gì?",
+      "loai": "quiz",
+      "vi_sao": "Không có câu đọc mã/dự đoán kết quả dù bài có mã; câu 1 và 3 là câu định nghĩa. Một câu 'grid-template-columns: 1fr 2fr 1fr; gap: 20px trên 900px, cột giữa rộng bao nhiêu?' kiểm đúng điều bài tập dạy.",
+      "nguon": null,
+      "de_xuat": "Thay câu định nghĩa bằng câu tính độ rộng cột từ đoạn CSS trong rào ```, phương án nhiễu là 450px (quên gap) và 300px (chia đều).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Máy đọc màn hình thông báo số hàng số cột và đọc theo kiểu bảng dữ liệu, điều hoàn toàn vô nghĩa khi bảng chỉ đang giữ chỗ cho bố cục.",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải chép gần nguyên văn callout sections[9]; quiz[0].explanation chép sections[3]; quiz[3].explanation chép sections[8]. Lời giải không thêm gì sau khi người học đã đọc thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải để nói vì sao phương án nhiễu sai (ví dụ: bảng không vẽ chậm hơn đáng kể; vấn đề là ngữ nghĩa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Lưới là công cụ duy nhất mô tả được bố cục hai chiều một cách trực tiếp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối không cần thiết ('duy nhất'); display: table cũng mô tả lưới hai chiều. Ý đúng là lưới là công cụ hiện đại dành riêng cho việc đó.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'duy nhất' hoặc viết 'công cụ CSS được thiết kế riêng cho bố cục hai chiều'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in 225/450/225px, khác expectedOutput - starter trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in 215/430/215px, khớp expectedOutput; 900 - 2×20 = 860 chia 1:2:1 đúng."
+    },
+    {
+      "where": "sections[11] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính tay: max(1, floor((x+g)/(m+g))) đúng công thức lặp auto-fill; với m=240, g=16 ra 1 cột ở 320px, 3 ở 768px, 5 ở 1280px."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế cốt lõi (cột định nghĩa một lần nên mọi hàng tự thẳng) được giải thích bằng lý do, và bài tập fr buộc trừ gap trước khi chia.",
+  "giong_van": "Văn rõ, mạch nối từ bài flexbox tự nhiên, nhưng tên tính năng tự dịch và không có cú pháp làm bài thành mô tả hơn là dạy."
+}

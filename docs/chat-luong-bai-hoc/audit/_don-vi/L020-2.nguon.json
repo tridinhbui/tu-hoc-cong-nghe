@@ -1,0 +1,47 @@
+{
+  "unit": "L020-2",
+  "claims": [
+    {
+      "slug": "duyet-do-thi-rong-va-sau",
+      "where": "lib/lessons-data/duyet-do-thi-rong-va-sau.json .realWorldExample.description (câu 1)",
+      "quote": "Tính năng gợi ý bạn chung trên mạng xã hội là duyệt rộng trước hai lớp: lớp một là bạn của bạn, lớp hai là bạn của họ.",
+      "claim": "Gợi ý bạn bè trên mạng xã hội là BFS hai lớp.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.facebook.com/help/336320879782850", "trich": "Trang trợ giúp chỉ hiện tiêu đề mục, không đọc được nội dung mô tả cơ chế."}
+      ],
+      "de_xuat": "Ghi rõ là mô hình đơn giản hoá: 'Có thể hình dung bước tìm ứng viên của tính năng gợi ý bạn bè như duyệt rộng hai lớp quanh bạn: lớp một là bạn bè, lớp hai là bạn của bạn bè; hệ thống thật còn xếp hạng ứng viên bằng nhiều tín hiệu khác.'",
+      "ghi_chu": "Không tìm được nguồn chính thức mô tả hệ thống thật (hết hạn mức tìm kiếm; trang trợ giúp Facebook không trả nội dung). Ngoài ra cách đặt tên lớp lệch: theo BFS từ bạn, lớp một là bạn bè, lớp hai mới là bạn của bạn bè (bạn chung)."
+    },
+    {
+      "slug": "duyet-do-thi-rong-va-sau",
+      "where": "lib/lessons-data/duyet-do-thi-rong-va-sau.json .realWorldExample.description (câu 2)",
+      "quote": "lớp ba đã chạm tới gần như toàn bộ mạng lưới và không còn ý nghĩa gợi ý nào.",
+      "claim": "Ba bước trên đồ thị mạng xã hội đã phủ gần như toàn bộ mạng.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://arxiv.org/abs/1111.4570", "trich": "The average distance we observe is 4.74, corresponding to 3.74 intermediaries"},
+        {"url": "https://research.facebook.com/blog/2016/2/three-and-a-half-degrees-of-separation/", "trich": "trung bình 3,57 bậc tách biệt (khoảng cách trung bình ~4,57)"},
+        {"url": "https://arxiv.org/abs/1111.4503", "trich": "99.91% of individuals belonging to a single large connected component"}
+      ],
+      "de_xuat": "Sửa thành: 'lớp ba đã lên tới hàng trăm nghìn người, quá xa để còn là gợi ý có ý nghĩa' (ý thực dụng giữ nguyên, bỏ phần phóng đại). Nếu muốn có số: trên Facebook khoảng cách trung bình giữa hai người là khoảng 4,7 bước (2011) nên ba bước chưa phủ được phần lớn mạng.",
+      "ghi_chu": "Khoảng cách trung bình trên Facebook là 4,74 (2011) và ~4,57 (2016), nên khoảng cách 3 chưa chạm tới phần lớn các cặp người dùng; nói 'gần như toàn bộ' là phóng đại. Ý đúng là số đỉnh ở lớp ba tăng bùng nổ."
+    },
+    {
+      "slug": "quy-hoach-dong-va-ghi-nho-ket-qua",
+      "where": "lib/lessons-data/quy-hoach-dong-va-ghi-nho-ket-qua.json .realWorldExample.description (câu 1-2); cùng ý lặp ở .sections[10].text",
+      "quote": "Lệnh so sánh khác biệt giữa hai tệp mà bạn dùng trong Git chính là quy hoạch động: nó tìm dãy con chung dài nhất giữa hai danh sách dòng.",
+      "claim": "git diff là quy hoạch động tìm LCS bằng bảng kết quả.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://git-scm.com/docs/git-diff", "trich": "myers: The basic greedy diff algorithm. Currently, this is the default."},
+        {"url": "https://git-scm.com/docs/git-diff", "trich": "minimal: Spend extra time to make sure the smallest possible diff is produced."}
+      ],
+      "de_xuat": "Sửa thành: 'Bài toán đứng sau lệnh so sánh khác biệt trong Git là tìm dãy con chung dài nhất giữa hai danh sách dòng - bài kinh điển của quy hoạch động. Git mặc định dùng thuật toán Myers, một cách giải tham lam nhanh hơn bảng quy hoạch động đầy đủ cho cùng bài toán đó.' Đồng thời bỏ câu 'bảng kết quả biến nó từ bất khả thi thành tức thì' hoặc chuyển sang nói về bảng LCS nói chung; sửa tương ứng ở sections[10].text.",
+      "ghi_chu": "Tài liệu git-diff: mặc định là myers, 'basic greedy diff algorithm'; có thêm minimal/patience/histogram. Myers giải bài toán chuỗi sửa ngắn nhất (tương đương LCS) bằng tìm kiếm tham lam O(ND), không dựng bảng quy hoạch động; mặc định cũng không bảo đảm diff nhỏ nhất (đó là việc của --minimal). Hạn mức WebSearch đã hết; nguồn lấy bằng WebFetch trực tiếp trang chính thức."
+    }
+  ]
+}

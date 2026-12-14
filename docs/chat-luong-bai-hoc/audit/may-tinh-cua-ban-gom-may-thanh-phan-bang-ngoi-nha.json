@@ -1,0 +1,117 @@
+{
+  "slug": "may-tinh-cua-ban-gom-may-thanh-phan-bang-ngoi-nha",
+  "id": 2720,
+  "unit": "L154-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Bàn chật thì máy phải xếp đi xếp lại, nên giật.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là câu duy nhất giải thích vì sao RAM đầy làm máy chậm, và nó chỉ là ẩn dụ. Thân bài không nói cơ chế thật: khi RAM hết, hệ điều hành đẩy bớt dữ liệu đang mở xuống ổ lưu trữ (bộ nhớ ảo/swap) rồi đọc lại khi cần, và ổ chậm hơn RAM nhiều lần - đó mới là chỗ nối hai loại 'bộ nhớ' và là lý do máy giật. Bài cũng bỏ qua tải bộ xử lý (phần mềm họp mã hoá video tốn CPU) dù câu mở đầu đặt bối cảnh đúng vào một cuộc họp.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3].text thêm một đoạn '**Bàn chật thì sao.**' nói: RAM hết thì hệ điều hành tạm cất bớt thứ đang mở xuống ổ lưu trữ và lấy lại khi cần; ổ chậm hơn RAM nên mỗi lần đổi chỗ là một lần giật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Công cụ theo dõi hiệu năng của hệ điều hành cho thấy mặt bàn và tủ hồ sơ đang đầy bao nhiêu.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nhiều lần bảo người học mở 'công cụ theo dõi hiệu năng' (callout, quiz[3], scenario, application, summary.action) nhưng không lần nào nêu tên hay cách mở. Người học mức 'Dễ' không biết đó là Task Manager hay Activity Monitor, nên phần 'Làm ngay trong 20 phút' khó làm được.",
+      "nguon": null,
+      "de_xuat": "Nêu tên và cách mở: Windows - Task Manager (Ctrl+Shift+Esc), thẻ Performance/Memory; macOS - Activity Monitor, thẻ Memory. Ghi luôn chỉ số cần nhìn (phần trăm RAM đang dùng, dung lượng ổ còn trống).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Hỏi có bản quyền hệ điều hành không, vì 512 là mã bản quyền",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu vô lý, loại ngay khi đọc (AGENTS.md luật 3-4). Cùng kiểu ở quiz[4].options[2] (512 là độ phân giải), quiz[1].options[3] (màn hình chưa đủ độ phân giải để hiện tên tệp), quiz[2].options[3] (tệp tự khôi phục từ mạng). Nhiều câu thực chất còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: '512 MB RAM vì máy văn phòng cần ít bộ nhớ', '512 GB là dung lượng còn trống chứ không phải tổng ổ', 'tệp đã lưu nằm trên RAM nên mất khi tắt máy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Mua ngay thêm RAM, vì mọi trường hợp máy chậm đều do thiếu RAM",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu đều mang từ tuyệt đối ('mọi trường hợp', 'chắc chắn không còn cứu được') hoặc biện pháp cực đoan, trong khi đáp án đúng là phương án dài nhất (82 ký tự so với 60-62). Người không học vẫn chọn đúng nhờ loại trừ.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là bước hợp lý-nhưng-sai-thứ-tự: 'Khởi động lại rồi xem còn chậm không', 'Xoá bớt tệp trên ổ để máy nhẹ hơn' - và rút ngắn đáp án đúng về cỡ các phương án khác bằng cách viết dài nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Máy tính của bạn như một căn nhà: bàn làm việc, tủ hồ sơ và kho",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề hứa ẩn dụ 'căn nhà' với ba phần 'bàn làm việc, tủ hồ sơ và kho', nhưng thân bài dùng ẩn dụ văn phòng và ba phần là mặt bàn, tủ hồ sơ, người làm việc (bộ xử lý). 'Kho' không xuất hiện ở đâu; bộ xử lý thì không có trong tiêu đề.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề khớp thân bài, ví dụ 'Máy tính như một văn phòng: mặt bàn, tủ hồ sơ và người làm việc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung một văn phòng nhỏ: có một mặt bàn để trải giấy tờ đang làm, một tủ hồ sơ cất giấy tờ lâu dài, và một người ngồi làm việc.",
+      "loai": "su-pham",
+      "vi_sao": "Ẩn dụ nền của cả bài chỉ được giới thiệu trong khối feynman - khối nằm trong mục gập 'Học sâu hơn'. Phần thân hiển thị (sections[3]) dùng ngay 'tủ hồ sơ', 'mặt bàn' như đã quen, nên người không mở mục gập phải tự đoán ẩn dụ từ nhãn flow.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối comparison sections[5] (lặp ý feynman) thành paragraph đặt ẩn dụ văn phòng và cơ chế; hoặc thêm câu giới thiệu ẩn dụ vào lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Tủ hồ sơ để cất, mặt bàn để làm: đoán đúng chỗ kẹt là đã giải quyết nửa vấn đề.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn feynman.oneLiner ('Tủ hồ sơ để cất, mặt bàn để làm, người xử lý để tính...') và summary.keyIdea; ý 'mua thêm bộ nhớ mà không biết loại nào' lặp ở whyItMatters, lead, callout, summary.commonMistake và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới, ví dụ: triệu chứng gắn với thời điểm (mở nhiều việc) chỉ RAM, triệu chứng gắn với thao tác lưu chỉ ổ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao tắt máy rồi bật lại, tệp đã lưu vẫn còn nhưng các cửa sổ đang mở thì mất?",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giản hoá không báo trước: macOS mặc định mở lại cửa sổ sau khi khởi động lại, trình duyệt khôi phục tab, Office có tự khôi phục. Thứ mất là trạng thái trong RAM; phần mềm mở lại cửa sổ bằng cách đọc từ ổ. Người học có thể thấy cửa sổ quay lại và nghĩ bài sai.",
+      "nguon": null,
+      "de_xuat": "Thêm vế 'trừ khi phần mềm tự ghi lại danh sách cửa sổ xuống ổ để mở lại' vào explanation.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và câu hỏi không chứa mã; đã đọc kỹ aiLab (3 phần, mỗi phần đúng một lựa chọn good) và scenario (mọi nhánh tới ending, không vòng)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chẩn đoán theo triệu chứng (chậm khi mở nhiều việc → RAM, không lưu được → ổ) gắn chặt với tình huống họp thật, và aiLab dạy cách hỏi AI không dẫn tới kết luận 'mua'.",
+  "giong_van": "Câu ngắn, tự nhiên, ẩn dụ văn phòng nhất quán; nhưng heading ít, cơ chế chỉ ở mức ẩn dụ và cùng một lời khuyên lặp ở năm trường."
+}

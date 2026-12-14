@@ -1,0 +1,111 @@
+{
+  "slug": "viet-lai-mo-ta-cong-viec-cho-de-hieu",
+  "id": 2000,
+  "unit": "L082-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].right.text",
+      "quote": "Theo dõi đơn giao chậm mỗi ngày, gọi đơn vị vận chuyển hỏi nguyên nhân, báo trưởng phòng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bản 'viết lại' mẫu dịch OTIF (On Time In Full: giao đúng hạn VÀ đủ số lượng) thành chỉ 'theo dõi đơn giao chậm', đánh rơi nửa 'đủ hàng' - đúng kiểu dịch sai nghĩa từ chuyên môn mà bài cảnh báo, lại được trình bày làm mẫu đúng; câu 'Từ viết tắt còn lại được giải thích một lần' cũng không cho thấy 3PL/OTIF được giải thích thế nào.",
+      "nguon": null,
+      "de_xuat": "Sửa bản mẫu thành 'theo dõi đơn giao chậm hoặc giao thiếu' và hiện một dòng giải thích mẫu, ví dụ 'OTIF (tỷ lệ đơn giao đúng hạn và đủ hàng)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "AI chấm điểm bản do chính nó viết không có bản gốc trong đầu để so.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lý do nêu ra không đúng với quy trình chính bài dạy: bạn dán bản gốc và lời trưởng phòng vào cùng cuộc trò chuyện, nên AI có bản gốc để so. Lý do thật là AI không biết việc thật của phòng và có xu hướng chấm dễ bản do chính nó viết.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'AI chỉ có chữ bạn đưa, không biết việc thật của phòng, và thường chấm dễ chính bản nó viết - điểm 9/10 không nói bản mới có đúng việc hay không.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bản viết lại xong. Bước cuối trước khi đăng là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu này hỏi lại đúng câu mở đầu (bước quan trọng nhất trước khi đăng = trưởng phòng xác nhận), với phương án nhiễu gần như chép nguyên 'Đăng ngay vì AI đã viết dễ hiểu hơn bản gốc rất nhiều lần'; một trong năm câu quiz chỉ kiểm tra trí nhớ câu vừa trả lời.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng khác chưa hỏi, ví dụ đưa một đoạn mô tả đã viết lại và hỏi dòng nào đã làm mất điều kiện bắt buộc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Việc hằng ngày trước, điều kiện bắt buộc tiếp theo, phúc lợi để cuối tin",
+      "loai": "quiz",
+      "vi_sao": "Thứ tự ba phần này không được dạy trong thân bài (đoạn văn chỉ nói 'kéo phần việc thật lên trước'; thứ tự điều kiện - phúc lợi chỉ lộ ra trong phản hồi aiLab). Phương án nhiễu 'Phúc lợi trước tiên vì đó là điều ứng viên quan tâm nhất' có tiền đề không sai, nên lời giải cần lập luận chứ không khẳng định.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3] nêu thứ tự và vì sao (người đọc phải biết việc rồi mới tự lọc điều kiện); lời giải thừa nhận lương là mối quan tâm lớn nhưng nằm cuối vẫn đọc được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao bản gốc khó đọc",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; flow, aiLab, comparison, callout, scenario, list nối nhau không có heading nào, nên đọc riêng các heading không ra dàn ý lập luận (chuẩn mục 2, luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow và trước callout, ví dụ 'Hỏi việc trước, nhờ AI dịch sau' và 'AI lấp chỗ trống bằng lời hứa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Hỏi người giao việc về một ngày làm việc của vị trí.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại gần nguyên năm bước của flow ở sections[4], cùng ý với keyTakeaways và summary.formula; và list đứng sát closing - hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói điều flow chưa nói (ví dụ ghi lại từ AI dịch sai để lần sau đưa thêm ví dụ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Điều kiện bắt buộc: biết dùng bảng tính; làm được ca chiều.",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi 'đúng' của aiLab đưa ra các điều kiện (bảng tính, ca chiều) mà đề bài không hề cho, nên người học không thấy được AI lấy chúng từ nguồn nào - ngược với chính thông điệp 'chỉ dùng hai nguồn này'.",
+      "nguon": null,
+      "de_xuat": "Nêu trong task vài dòng của bản gốc và lời trưởng phòng có chứa hai điều kiện này.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Thêm càng nhiều từ chuyên môn để ứng viên thấy đây là việc xịn, chuyên nghiệp",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu đi ngược thẳng mục tiêu câu hỏi (viết cho người ngoài ngành hiểu), bị loại ngay khi đọc - gần với nhiễu vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Nhờ AI tự kiểm xem bản mới có giữ đủ điều kiện so với bản gốc không'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đi đúng việc thật của người làm nhân sự: hỏi việc hằng ngày, giữ điều kiện bắt buộc, xoá lời hứa AI tự thêm, có aiLab lắp yêu cầu với phản hồi cho từng thiếu sót.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví von giới thiệu nhà thuê dễ hiểu; nhưng thân bài là chuỗi khối gần như không có heading, và cùng một quy trình xuất hiện ở flow, list, keyTakeaways và summary."
+}

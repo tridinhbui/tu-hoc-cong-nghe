@@ -1,0 +1,171 @@
+{
+  "slug": "danh-sach-san-sang-ngay-dau-sau-khi-tach-khoi",
+  "id": 1260,
+  "unit": "L046-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 2
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì các vấn đề tích tụ dần nên đến lúc đó mới đủ lớn để nhận ra",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: chính bài dạy điều này - flow ngày 45→70→90 cho thấy sai lệch tích tụ im lặng tới khi đủ lớn để có người hỏi, và quiz[3].explanation viết 'Những giả định lệch nhau tích tụ im lặng'. Người hiểu bài bảo vệ được phương án này. Lời giải còn mô tả sai nó: 'Ba lựa chọn kia đều là vấn đề về nguồn lực và con người' - phương án này không nói gì về nguồn lực hay con người.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật, vd. 'Vì công cụ triển khai sau khi tách phức tạp hơn nên lỗi ngày cắt chỉ lộ ra sau vài tuần', và sửa câu đầu của explanation cho khớp ba nhiễu mới.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lựa chọn kia đều cần và đều không chặn được điều đó.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Điều gì phải có trong danh sách sẵn sàng ngày đầu?' không giới hạn kiểu 'điều kiện để vận hành được'; lời giải tự nhận ba nhiễu (kế hoạch gỡ mã cũ, tài liệu ranh giới, danh sách bên liên quan) 'đều cần' - tức là cũng có thể có trong danh sách. Nhiễu cũng đúng theo chính lời giải.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi: 'Thiếu thứ nào thì sự cố đầu tiên buộc phải nhờ tới bên cũ?' và viết nhiễu là thứ không chặn điều đó; bỏ cụm 'đều cần'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao cần một mốc rà soát ở ngày ba mươi và ngày chín mươi?",
+      "loai": "su-pham",
+      "vi_sao": "Mốc rà soát ngày 30/90 và lý do của nó ('không có sự cố không có nghĩa là đúng') không có ở heading, paragraph hay callout nào của thân bài; nó chỉ xuất hiện ở closing[1], diagram và keyTakeaways. Thân bài cũng không nói vì sao là 30 và 90 chứ không phải mốc khác. Hai câu được chấm (quiz[3] và practicePrompt) dựa vào khái niệm này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (sau flow, trước closing) một paragraph giải thích cơ chế: sai lệch không gây lỗi nên không kích hoạt cảnh báo; buổi rà soát có lịch là phép kiểm chủ động; ngày 30 bắt được lệch sau vài bản phát hành đầu, ngày 90 sau một chu kỳ báo cáo quý.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Vì có thể quay lui ngay nếu phát hiện vấn đề trong ngày cắt",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: explanation của câu mở đầu nêu 'có kế hoạch quay lui đã chuẩn bị sẵn' làm một trong ba lý do ngày cắt dễ, và comparison ở sections[2] ghi 'có đường quay lui'. openingOptions[2] ('phần lớn công việc kỹ thuật đã hoàn thành trước khi tới ngày cắt') cũng là một lý do thật. Đáp án khoá chỉ khác ở vế 'phần khó là ba tháng sau đó'.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là nhận định sai về ngày cắt, vd. 'Vì ngày cắt thường không có thay đổi dữ liệu nào nên không thể hỏng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Biến chúng thành HỢP ĐỒNG có phép kiểm tự động thì phép kiểm chạy ở mỗi bản thay đổi và báo ngay khi một giả định bị phá.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không nói phép kiểm chạy ở đâu (CI của bên phát hay bên nhận), lấy dữ liệu thật từ đâu, ai giữ hợp đồng (contract test do bên tiêu thụ viết, bên cung cấp xác minh). Nó cũng hứa quá: giả định thời gian mà callout nêu ('luôn hoàn tất trong một giây') không bắt được bằng phép kiểm định dạng như bài tập. Bài tập lại là kiểm dữ liệu trên bốn bản ghi viết cứng, không phải phép kiểm chạy theo mỗi thay đổi như đoạn này mô tả.",
+      "nguon": null,
+      "de_xuat": "Thêm hai câu: hợp đồng là tệp chung (schema/ví dụ), phép kiểm chạy trong pipeline của bên phát trên dữ liệu nó thật sự sinh ra; nói rõ giả định thời gian cần theo dõi (timeout, cảnh báo độ trễ) chứ không phải kiểm định dạng. Giữ thuật ngữ 'contract test'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].hints[0]",
+      "quote": "Dạng ngày YYYY-MM-DD có thể mô tả bằng re.fullmatch(r\"\\d{4}-\\d{2}-\\d{2}\", chuoi).",
+      "loai": "su-pham",
+      "vi_sao": "Hai gợi ý đầu chép nguyên hai dòng lời giải. Dữ liệu chỉ có bốn bản ghi nên phép kiểm yếu cũng qua: đã chạy `ok_ngay = \"-\" in r[\"ngay\"]` hoặc `re.match` (không neo cuối) cùng `type(...) is int` - đều in đúng '3 bản ghi vi phạm: A2, A3, A4'. Bài tập không phân biệt người hiểu 'kiểm đúng dạng' với người kiểm đại khái.",
+      "nguon": null,
+      "de_xuat": "Thêm bản ghi như {'ngay': '2026-3-5'} và {'ngay': '2026-03-05T10:00'} và một tien là True (type is int loại được, isinstance thì không) để chỉ phép kiểm đúng mới ra kết quả; gợi ý nói hướng chứ không đưa dòng mã.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Kế hoạch tách khối thường kết thúc ở ngày cắt, trong khi phần lớn vấn đề chỉ xuất hiện khi hai bên bắt đầu tiến hoá độc lập.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp nguyên văn: whyItMatters trùng từng chữ với sections[0] (lead); subtitle trùng summary.keyIdea; closing[0] gần trùng quiz[2].explanation; realWorldExample.description gần trùng callout sections[4]; sections[5] lặp lại trong quiz[4].explanation và application.secondary. Sáu vị trí hiển thị phần lớn là cùng vài câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng trực giác (một sự cố cụ thể), closing thêm góc nhìn mới thay vì chép lời giải quiz.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Giả định ngầm lệch nhau",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không có ví dụ nào: không công ty, không hệ thống, không sự kiện - chỉ lặp lại định nghĩa giả định ngầm của callout.",
+      "nguon": null,
+      "de_xuat": "Dùng trường này cho một trường hợp cụ thể (vd. hai dịch vụ lệch đơn vị tiền tệ hoặc múi giờ) hoặc chuyển câu chuyện ở flow vào đây.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Danh sách ngày đầu",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn; list bốn mục theo sau không có đoạn nào giải thích vì sao từng mục hỏng sau tách (vd. đường quay lui mục dần vì dữ liệu hai bên đã khác lược đồ), rồi nhảy thẳng sang bài tập về hợp đồng - chủ đề của mục trước. Flow (cơ chế lệch, phần dạy tốt nhất) đứng sau bài tập thay vì trước nó; comparison ở sections[2] đứng ngay sau heading, không có đoạn trực giác.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề ('Bốn thứ mà thiếu một là sự cố đầu tiên phải gọi bên cũ'); đưa lý do vào chính từng mục list (thay khối, không chèn khối trước bài tập).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Vì sao ngày cắt là ngày dễ",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ phổ biến bị Việt hoá mà không kèm từ gốc trong toàn bài: 'ngày cắt' (cutover), 'tách khối' (tách monolith), 'đường quay lui' (rollback), 'người trực' (on-call), 'bảng theo dõi' (dashboard), 'phép kiểm hợp đồng' (contract test). Người học sẽ không tìm được tài liệu ngoài với các từ này. Nhấn mạnh bằng CHỮ HOA ('VẬN HÀNH ĐƯỢC', 'HỢP ĐỒNG', 'CÓ VẺ ỔN') thay vì in đậm.",
+      "nguon": null,
+      "de_xuat": "Kèm từ gốc ở lần xuất hiện đầu: 'ngày cắt (cutover)', 'đường quay lui (rollback)', 'người trực (on-call)'; đổi chữ hoa sang **in đậm**.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Bốn thứ này là điều kiện để bên mới vận hành ĐƯỢC từ ngày đầu",
+      "loai": "bien-tap",
+      "vi_sao": "closing mở bằng 'Bốn thứ này' trong khi danh sách bốn thứ nằm ở sections[7], cách ba khối (bài tập, flow, scenario); đọc riêng closing thì không biết 'này' trỏ vào đâu.",
+      "nguon": null,
+      "de_xuat": "Nêu lại tên: 'Quyền truy cập, bảng theo dõi, người trực, đường quay lui là điều kiện...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].steps[2].label",
+      "quote": "Ngày 45: bên B nhận dữ liệu",
+      "loai": "ky-thuat",
+      "vi_sao": "Bên A đổi định dạng ở ngày 20, nhưng bên B đến ngày 45 mới 'nhận dữ liệu' mà không giải thích vì sao trễ 25 ngày (lô hằng tháng? chạy định kỳ?). Với hai hệ thống trao đổi đơn hàng liên tục như bài tập mô tả, bản ghi sai bắt đầu bị bỏ từ ngày 20.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Ngày 20-45: bản ghi bị bỏ qua lặng lẽ' hoặc nói rõ bên B nhập theo lô cuối tháng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in '0 bản ghi vi phạm: ' - trượt như yêu cầu."
+    },
+    {
+      "where": "sections[8].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng '3 bản ghi vi phạm: A2, A3, A4' = expectedOutput."
+    },
+    {
+      "where": "sections[8].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Thử biến thể yếu: '-' in ngay, re.match không neo, isinstance int, và mã gán cứng - cả bốn đều in đúng expectedOutput; dữ liệu kiểm không phân biệt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow sáu bước kể một giả định định dạng ngày lệch đi trong chín mươi ngày rất cụ thể, và bài tập Python thất bại-trước-thành-công gắn đúng ý biến giả định thành phép kiểm.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng lặp cùng vài câu ở sáu trường, nhấn mạnh bằng chữ hoa và Việt hoá các thuật ngữ cutover/rollback/on-call mà không kèm từ gốc."
+}

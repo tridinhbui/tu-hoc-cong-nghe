@@ -1,0 +1,21 @@
+{
+  "unit": "L135-1",
+  "claims": [
+    {
+      "slug": "sua-mot-cho-khong-lam-hong-cho-khac",
+      "where": "quiz[3].explanation (kèm quiz[3].options[3] làm phương án sai)",
+      "quote": "và AI không tự giữ bản của bạn trừ khi bạn tự lưu.",
+      "claim": "Các công cụ AI không tự giữ phiên bản cũ của trang; chỉ có bản bạn tự lưu mới là đường lui.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://docs.lovable.dev/features/projects/history", "trich": "Every change Lovable makes to your project creates a version automatically."},
+        {"url": "https://docs.lovable.dev/features/projects/history", "trich": "You can still open and preview it, but it can no longer be restored."},
+        {"url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them", "trich": "its own artifacts (phiên bản chat mới có artifact riêng, không mất bản trước)"},
+        {"url": "https://code.claude.com/docs/en/artifacts", "trich": "Mỗi lần publish tạo một version (theo kết quả tìm kiếm, chưa mở trang)"}
+      ],
+      "de_xuat": "Viết lại câu cuối giải thích quiz[3] thành dạng đúng mà vẫn giữ bài học: 'một số công cụ có lịch sử phiên bản, nhưng không phải công cụ nào cũng có, có thể giới hạn hoặc thay đổi, nên bản tự lưu mới là đường lui chắc chắn'. Phương án sai quiz[3].options[3] ('vì nó luôn lưu lại mọi phiên bản') vẫn sai đúng chỗ - giữ được, vì chữ 'luôn... mọi' là cái sai.",
+      "ghi_chu": "Câu tuyệt đối bị phản bác bởi tài liệu chính thức: Lovable tự tạo phiên bản cho mỗi thay đổi; Claude artifacts có phiên bản (Claude Code docs: mỗi lần publish tạo version). ChatGPT canvas từng có mũi tên phiên bản/khôi phục theo trợ giúp OpenAI, nhưng trang trợ giúp đó trả 404 khi mở và nhiều bài cộng đồng báo canvas đã bị gỡ/thay bằng Writing Blocks không có lịch sử phiên bản - chưa có xác nhận chính thức. Lịch sử phiên bản cũng có giới hạn (Lovable: bản rất cũ không khôi phục được; chỉ khôi phục code, không khôi phục dữ liệu). Kết luận: lời khuyên 'tự lưu bản sao' vẫn đúng và nên giữ; chỉ có lý do 'AI không tự giữ bản' là sai khi nói chung. Người học làm theo không bị hại, nên Medium."
+    }
+  ]
+}

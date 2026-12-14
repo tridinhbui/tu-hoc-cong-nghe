@@ -1,0 +1,117 @@
+{
+  "slug": "phu-thuoc-cheo-giua-cac-doi",
+  "id": 103,
+  "unit": "L003-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2]",
+      "quote": "Vì sao nhân bản chức năng để né phụ thuộc lại nguy hiểm?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không có câu nào về nhân bản chức năng hay \"hai nguồn sự thật\"; ý này chỉ có ở explanation của câu mở đầu, keyTakeaways và practicePrompt. Quiz hỏi một khái niệm thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào conceptTable hoặc một paragraph sau nó phương án thứ tư \"tự viết bản sao\" và vì sao hai bản lệch nhau.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].series[0].expr",
+      "quote": "x*nguoi",
+      "loai": "ky-thuat",
+      "vi_sao": "Chart gọi đường \"Trên lịch\" = số tuần chờ × số người là \"Công sức mất (tuần-người)\", tức coi cả thời gian chờ là công sức mất - trong khi paragraph ngay trên nói người bị chặn chuyển sang việc khác. Công sức mất thật chỉ là phần nạp lại bối cảnh (2*nap/5*nguoi); thời gian chờ là trễ giao, không phải công bỏ đi. Mô hình trộn hai loại chi phí.",
+      "nguon": null,
+      "de_xuat": "Tách hai đại lượng: trễ giao (tuần lịch) và công mất do chuyển việc (tuần-người), hoặc đổi nhãn trục thành \"Chi phí tính theo tuần-người, gồm cả trễ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[1].def",
+      "quote": "Giữ được chất lượng mà không giữ lại tốc độ.",
+      "loai": "bien-tap",
+      "vi_sao": "\"Không giữ lại tốc độ\" đọc được là \"không giữ được tốc độ\" - nghĩa ngược với keyTakeaways[1] (\"giữ được cả tốc độ lẫn quyền kiểm soát\").",
+      "nguon": null,
+      "de_xuat": "Viết \"Giữ được chất lượng mà không kìm tốc độ của đội cần thay đổi.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "Chi phí thật của việc bị chặn",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; phần ba cách xử lý (trọng tâm của bài) và lời khuyên \"đừng chờ trong im lặng\" không có heading. Cơ chế vì sao đóng góp có rà soát chạy được (\"tách quyền viết khỏi quyền phê duyệt\") chỉ nằm trong quiz[1].explanation.",
+      "nguon": null,
+      "de_xuat": "Thêm heading \"Tách quyền viết khỏi quyền duyệt\" và đưa câu cơ chế từ quiz[1].explanation vào thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "là cách phổ biến nhất để gỡ nút thắt ấy",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là mô tả chung chung không tên tổ chức; \"phổ biến nhất\" là khẳng định không nguồn. Bài không có ví dụ cụ thể nào ngoài scenario.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp InnerSource có thật hoặc bỏ \"phổ biến nhất\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Đội kia thường không biết việc của họ đang chặn ai.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu gần nguyên văn lặp ở callout, quiz[4].explanation (\"Đội kia thường không biết việc của họ đang chặn ai và tốn bao nhiêu\") và scenario.",
+      "nguon": null,
+      "de_xuat": "Để quiz[4].explanation thêm góc nhìn mới (vì sao nói rõ tác động rẻ hơn leo thang).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].subtitle",
+      "quote": "Xếp theo mức độ mở rộng được",
+      "loai": "bien-tap",
+      "vi_sao": "Thứ tự bảng không khớp tiêu chí đã nêu: \"Vẽ lại ranh giới\" được tả là \"Đắt nhất\", không phải \"mở rộng được\" nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi subtitle thành \"Xếp từ rẻ tới đắt\" hoặc sắp lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì mã nhân bản luôn có chất lượng thấp hơn bản gốc",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu của câu này (\"luôn có chất lượng thấp hơn\", \"đội sở hữu sẽ phản đối\") là nhiễu yếu, ít người hiểu sai theo hướng đó; câu thành gần hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Vì bản sao chỉ chạy được khi đội gốc cũng triển khai cùng lúc\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*nguoi và (x+2*nap/5)*nguoi với x 1..8, nguoi 1..8, nap 0..5: hữu hạn ở mọi đầu; nap/5 quy ngày ra tuần làm việc."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario đi đúng thứ tự thật (nói rõ tác động trước, rồi tự viết có rà soát, và không vẽ lại ranh giới chỉ vì một lần) và chart cho chỉnh chi phí nạp lại bối cảnh.",
+  "giong_van": "Rõ và tự nhiên nhưng mỏng: một heading, cơ chế của phương án chính nằm ở quiz, và một câu trong bảng đọc được theo nghĩa ngược."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "du-an-nho-tuan-lam-viec-co-nhip",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Không có khẳng định sai và số trong aiLab khớp (nhắc ngày 23/29, khung không đè họp), nhưng có vài chỗ không nhất quán: scenario chọn 'chỉ sửa một chỗ trước: dời khung làm sâu' rồi lại sửa giờ nhắc, lời giải practicePrompt nhắc 'số AI bịa' mà phương án không có, lead hứa ghép bốn mảnh nhưng chỉ dùng ba. Thân bài chỉ có một heading nhãn, các quy tắc (90 phút, hai khung email 30-45 phút) chỉ được nêu chứ không giải thích vì sao, và nhiễu quiz yếu ('khoe với sếp', 'màu nền', 'bực mình')."
+  }
+]

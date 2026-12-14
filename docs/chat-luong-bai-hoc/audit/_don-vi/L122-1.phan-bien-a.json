@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "chon-hai-nguon-tin-ve-ai-va-bo-phan-con-lai",
+    "where": "quiz[2].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật giữa lời giải và callout sections[8]: callout dặn khi lỡ một tuần thì 'lướt bản mới nhất, bỏ phần cũ' vì bản tuần trước 'thường đã bị bản tuần này thay thế'; nhiễu options[2] nói đúng điều đó (bỏ bản tuần này vì tuần sau có bản mới hơn), còn lời giải bác nó bằng lý do 'có thể mất đúng số duy nhất cần' - phủ định trực tiếp lý do của callout. Đáp án đúng (dời sang sáng thứ hai) không có trong thân bài. Tuy vậy hạ xuống Medium: câu hỏi đặt tình huống chưa lỡ hẳn (có thể dời lịch), đáp án được key vẫn hợp lý và cũng nhắc lại 'không cộng dồn' của callout, nên đây là câu có hai đáp án bênh vực được cộng lời giải trái thân bài, không phải key sai hoàn toàn.",
+    "bang_chung": "sections[8].text: 'Lướt bản mới nhất, bỏ phần cũ: ... bản tuần trước thường đã bị bản tuần này thay thế.' quiz[2].explanation: 'Xoá hết thì bạn có thể mất đúng số duy nhất cần.' quiz[2].correct = 3 ('Dời giờ đọc sang sáng thứ hai...'); không khối sections nào nói tới dời giờ đọc."
+  },
+  {
+    "slug": "chon-hai-nguon-tin-ve-ai-va-bo-phan-con-lai",
+    "where": "quiz[4].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là tiêu chí thay nguồn chỉ có ở keyTakeaways[4]; quét toàn bộ sections, realWorldExample, application, explanation, summary không có đoạn nào về khi nào thay một nguồn đang giữ. Nhưng mức thấp: keyTakeaways là nội dung dạy hiển thị cho người học, và ba nhiễu (tiêu đề hấp dẫn, đồng nghiệp giới thiệu, đúng một tháng bất kể) đều suy ra được là sai từ tinh thần thân bài (đừng đăng ký thêm vì hấp dẫn), nên câu vẫn trả lời được; lỗi là khoảng trống trong thân bài, không làm chấm sai người học.",
+    "bang_chung": "python: json.dumps(sections).count('ba tuần') = 0, count('dùng được') = 0, count('Thay') = 0; keyTakeaways[4] = 'Thay nguồn khi ba tuần liền không dùng được điều gì.'"
+  }
+]

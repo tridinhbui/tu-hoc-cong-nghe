@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "xoa-that-su-ban-sao-trong-thu-muc-email-va-thung-rac",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Đúng về ý chính và có scenario/aiLab gắn việc thật. Nhưng cơ chế chỉ được nêu ra: không nói dọn thùng rác vẫn chưa xoá hẳn trên ổ đĩa, không nhắc version history, thùng rác của ổ đám mây hay thư mục Deleted Items của email. Bài chỉ có một heading, list/flow/diagram/formula lặp cùng một quy trình bốn bước. Quiz dễ: quiz[2] chỉ là phép trừ 4−2, còn lời giải quiz[1] nói thùng rác 'ít khi quên', mâu thuẫn với summary.commonMistake của chính bài."
+  }
+]

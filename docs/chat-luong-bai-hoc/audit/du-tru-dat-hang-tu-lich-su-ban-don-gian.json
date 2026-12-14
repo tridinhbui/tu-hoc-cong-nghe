@@ -1,0 +1,127 @@
+{
+  "slug": "du-tru-dat-hang-tu-lich-su-ban-don-gian",
+  "id": 2147,
+  "unit": "L096-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Hệ số dự phòng là chỗ duy nhất cần phán đoán",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không nêu giới hạn của dự phòng theo phần trăm trung bình: nó bỏ qua độ dao động của số bán, nên một mặt hàng bán đều và một mặt hàng bán thất thường có cùng trung bình nhận cùng lượng đệm. Câu \"chỗ duy nhất cần phán đoán\" cũng sai với chính bài: chọn số tuần cần đủ và quyết định tuần nào là bất thường đều là phán đoán (list ngay sau nói vậy).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: dự phòng % hợp với hàng bán đều; hàng bán dao động mạnh thì nhìn tuần cao nhất gần đây hoặc độ lệch giữa các tuần để chọn hệ số. Bỏ \"duy nhất\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Lượng đặt = trung bình × số tuần cần × (1 + dự phòng) − số đang tồn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức ở keyTakeaways, summary.formula và diagram chỉ trừ số đang tồn, trong khi sections[5].items[3] bảo \"Trừ số đang tồn và số đã đặt nhưng chưa về.\" Người học dùng công thức được nhắc nhiều nhất sẽ đặt trùng phần hàng đang trên đường về.",
+      "nguon": null,
+      "de_xuat": "Đưa \"− số đã đặt chưa về\" vào công thức ở keyTakeaways và summary.formula, hoặc nói rõ công thức giả định không có đơn đang về.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s1.choices[1].label",
+      "quote": "Đặt theo trung bình cộng dự phòng khoảng 30%, rồi ghi giả định",
+      "loai": "su-pham",
+      "vi_sao": "Scenario đã cho biết dịp lễ bán tăng khoảng một phần ba - đó là dự báo nhu cầu đã điều chỉnh mùa vụ, không phải phần dự phòng cho bất định. Lấy 30% làm \"dự phòng\" cho mức tăng đã biết 33% thì đặt 180 trong khi nhu cầu kỳ vọng 2 tuần là ~267 − 80 ≈ 187: thấp hơn kỳ vọng và không còn đệm nào, mà vẫn được chấm là đường tốt.",
+      "nguon": null,
+      "de_xuat": "Tách hai bước: nâng trung bình theo mức tăng dịp lễ (100 × 4/3), rồi mới cộng dự phòng; hoặc đổi dữ kiện thành mức tăng 15-20% để 30% thực sự là có đệm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "160 hộp",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là số trần 7 ký tự cạnh ba nhiễu ~45 ký tự có phép tính; cùng hình dạng lặp ở quiz[0] (\"100 hộp\") và practicePrompt (\"190 cái\"). Trong bài, chọn phương án ngắn nhất luôn đúng ở mọi câu tính toán (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Cho đáp án đúng mang phép tính: \"160 hộp (= 100 × 2 × 1,2 − 80)\", tương tự ở quiz[0] và practicePrompt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "AI nói \"tuần sau bán chính xác 1.237 cái\". Bạn nên xử lý con số đó thế nào?",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như chép lại openingQuestion (cùng con số 1.237, cùng tình huống, cùng đáp án \"coi là ước lượng, cộng dự phòng\"). Người học làm câu mở đầu rồi gặp lại nguyên câu trong quiz chấm điểm, nên câu này đo trí nhớ chứ không đo hiểu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng mới, ví dụ chọn hệ số dự phòng cho hai mặt hàng có cùng trung bình nhưng độ dao động khác nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Chọn số tuần muốn đủ hàng bằng thời gian chờ hàng về cộng một chút.",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Cộng một chút\" mơ hồ: số tuần cần đủ là thời gian chờ hàng cộng khoảng thời gian tới lần đặt kế tiếp (đặt mỗi tuần thì cộng 1 tuần). Thiếu phần này, người đặt hai tuần một lần mà chỉ phủ thời gian chờ sẽ đứt hàng giữa hai lần đặt.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Số tuần cần đủ = thời gian chờ hàng về + khoảng cách tới lần đặt sau.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba bước và một quyết định của bạn",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; chart, list, callout, scenario, aiLab nối tiếp không có heading nào dẫn, việc tách tuần khuyến mại (quiz[2] hỏi) chỉ được nêu một mệnh đề trong paragraph và một dòng list, không giải thích vì sao trung bình bị kéo lên bao nhiêu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading \"Một tuần khuyến mại kéo trung bình lên bao nhiêu\" với ví dụ 11 tuần × 100 + 1 tuần 400 → trung bình 125, đặt thừa 25%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba đáp án còn lại lần lượt bỏ bước dự phòng, bỏ bước trừ tồn, hoặc cộng 20 hộp thay vì tăng 20%.",
+      "loai": "quiz",
+      "vi_sao": "\"lần lượt\" gọi phương án theo thứ tự. Hiện thứ tự trong lessons-data trùng thứ tự viết nên vẫn đúng, nhưng nơi nào xáo phương án (BossBattleModal) thì câu này chỉ sai chỗ.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"lần lượt\", gọi theo nội dung: \"120 là quên dự phòng, 240 là quên trừ tồn, 140 là cộng 20 thay vì nhân 1,2.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[0], quiz[1], practicePrompt, realWorldExample",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 1200/12=100; 100×2×1,2−80=160; 120, 240, 140; 50×4×1,1−30=190; 170, 220, 180 - khớp mọi chú thích."
+    },
+    {
+      "where": "sections[7].nodes.s2.text",
+      "ket_qua": "khop",
+      "ghi_chu": "100 × 2 × 1,3 − 80 = 180."
+    },
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "max(0, avg*weeks*(1+x/100)-stock) tại x=0 và 50 với giá trị mặc định cho 120 và 220; không NaN ở biên thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mọi câu tính toán có nhiễu mang đúng phép tính sai sinh ra nó, và aiLab cho thấy rõ prompt có công thức thì AI trả từng bước kiểm được.",
+  "giong_van": "Giọng nói chuyện, ví dụ bao gạo gần gũi, câu ngắn rõ; thân bài mỏng, một heading, nên phần lý do đứng sau công thức ít được giải thích."
+}

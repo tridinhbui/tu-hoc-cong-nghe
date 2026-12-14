@@ -1,0 +1,172 @@
+{
+  "slug": "phan-tich-cohort-va-cai-bay-trung-binh",
+  "id": 1502,
+  "unit": "L066-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[10].nodes.s.text",
+      "quote": "Năm nay giới thiệu lên 55% với 20 người, quảng cáo lên 25% với 180 người, và tỷ lệ chung còn 27%.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tính lại: (20×55% + 180×25%) / 200 = (11 + 45) / 200 = 56/200 = 28%, không phải 27%. Đây là phép tính trung tâm của tình huống dạy nghịch lý Simpson; người học tự tính sẽ ra số khác bài. Bản EN (en:sections[10].nodes.s.text) mang cùng lỗi ('fell to 27%').",
+      "nguon": null,
+      "de_xuat": "Sửa thành 28% ở cả bản Việt và bản EN (hoặc đổi số người cho ra đúng 27%).",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Theo kênh thu hút khách, để biết kênh nào mang về khách gắn bó lâu hơn các kênh còn lại",
+      "loai": "quiz",
+      "vi_sao": "Mâu thuẫn trong chính quiz: quiz[0] dạy cohort là nhóm 'cùng bắt đầu tại một thời điểm' và dùng 'cùng một kênh bán hàng nhất định' (quiz[0].options[3]) làm phương án SAI; quiz[3] lại khoá 'chia cohort theo kênh thu hút' là đáp án đúng. Người học trả lời theo định nghĩa ở quiz[0] sẽ thấy quiz[3] trái ngược. Bản EN còn nói thẳng ở en:quiz[0].explanation rằng chia theo kênh là 'segments', không phải cohort.",
+      "nguon": null,
+      "de_xuat": "Thống nhất định nghĩa: hoặc quiz[3] hỏi 'cohort theo tháng gia nhập, tách thêm theo kênh' (kênh là chiều phân tầng, mốc thời gian vẫn chung), hoặc bỏ 'kênh bán hàng' khỏi quiz[0].options[3] và dạy rõ trong thân bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[0].explanation",
+      "quote": "slicing by transaction size, region or channel gives you segments - useful, but a segment has no shared clock",
+      "loai": "ban-dich",
+      "vi_sao": "Lời giải EN của quiz[0] khẳng định chia theo kênh không phải cohort, trong khi en:quiz[3] khoá 'By acquisition channel' là cách chia cohort đúng. Bản EN tự mâu thuẫn rõ hơn bản Việt, và câu này không có trong bản Việt.",
+      "nguon": null,
+      "de_xuat": "Sửa cùng lúc với quiz[3] bản Việt; viết lại câu thành 'channel is a second dimension layered on top of the joining-month clock'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Chất lượng nhóm mới đang giảm nhưng bị che bởi nhóm cũ, và vấn đề sẽ lộ ra khi tăng trưởng chậm lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài trộn hai cơ chế che giấu khác nhau mà không phân biệt: (1) nhóm cũ tốt lên bù cho nhóm mới (explanation, quiz[4]); (2) tăng trưởng nhanh làm tỷ trọng người dùng 'trẻ', vốn có tỷ lệ hoạt động cao, áp đảo (realWorldExample: 'vì số lượng người mới tăng nhanh nên tỷ lệ tổng thể vẫn đẹp'). Đáp án quiz[2] ghép vế của cơ chế (1) với hệ quả của cơ chế (2); 'lộ ra khi tăng trưởng chậm lại' không theo từ việc nhóm cũ che.",
+      "nguon": null,
+      "de_xuat": "Tách hai cơ chế trong thân bài bằng một paragraph, và cho đáp án quiz[2] nhất quán với một cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "Dữ liệu giữ chân khách hàng của hai năm theo hai kênh.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tên là phân tích cohort và application yêu cầu dựng bảng cohort (dòng tháng gia nhập, cột tuổi), nhưng ví dụ có số duy nhất, bài tập, chart và scenario đều là hiệu ứng cơ cấu theo KÊNH giữa hai năm, không có bảng cohort nào. Kỹ năng đọc bảng cohort theo cột chỉ được mô tả, chưa bao giờ được làm.",
+      "nguon": null,
+      "de_xuat": "Thêm một bảng cohort nhỏ có số (3–4 tháng gia nhập × 3 tháng tuổi) và đổi một câu quiz thành câu đọc bảng đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.label",
+      "quote": "Đọc bảng cohort theo hàng",
+      "loai": "bien-tap",
+      "vi_sao": "comparison sections[7] lặp lại gần nguyên ý hai dòng đầu của conceptTable sections[2] (đọc theo dòng / đọc theo cột). Callout Nghịch lý Simpson ở sections[3] cũng được nói lại ở callout sections[6] và practicePrompt. conceptTable → callout liền nhau rồi mới tới heading ví dụ, nên khái niệm được nêu trước khi có ví dụ.",
+      "nguon": null,
+      "de_xuat": "Gộp comparison vào conceptTable; chuyển callout sections[3] ra sau paragraph ví dụ và bỏ phần trùng với sections[6].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao chỉ số giữ chân trung bình đứng yên vẫn có thể che giấu một vấn đề nghiêm trọng?",
+      "loai": "quiz",
+      "vi_sao": "Câu này hỏi lại đúng tình huống của câu mở đầu (tỷ lệ 40% đứng yên) và của quiz[2], với cùng đáp án 'nhóm cũ bù cho nhóm mới'. Ba trên sáu câu hỏi đo cùng một ý.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu đọc bảng cohort hoặc câu tính trung bình có trọng số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "print(f\"Chung: {chung(nguoi1, ti1):.1f}% -> {chung(nguoi1, ti2):.1f}%\")",
+      "loai": "quiz",
+      "vi_sao": "Bài tập sửa được bằng đúng một ký tự (nguoi1 → nguoi2), và task đã nói thẳng lỗi 'vẫn dùng số người của năm 1'. Không có câu quiz đọc mã/dự đoán đầu ra dù bài có mã.",
+      "nguon": null,
+      "de_xuat": "Để người học tự viết hàm trung bình có trọng số, hoặc thêm một cặp dữ liệu thứ hai để đầu ra phụ thuộc vào việc hiểu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.a.text",
+      "quote": "Bạn dừng một kênh giới thiệu đang tốt để chữa một vấn đề không có.",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn dẫn tới nút này là 'sản phẩm giữ chân kém đi'; kết luận đó không dẫn tới việc dừng kênh giới thiệu (kênh có tỷ lệ cao nhất). Hệ quả không khớp với lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Bạn cho đội sản phẩm làm lại luồng giữ chân trong khi sản phẩm không xấu đi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[0].en",
+      "quote": "Trong một nhóm",
+      "loai": "bien-tap",
+      "vi_sao": "Trường en của conceptTable dùng để ghi thuật ngữ gốc tiếng Anh nhưng ở cả ba khái niệm lại chứa tiếng Việt ('Trong một nhóm', 'Giữa các nhóm', 'Cùng thời điểm lịch').",
+      "nguon": null,
+      "de_xuat": "Ghi thuật ngữ Anh: 'Retention curve', 'Cohort comparison', 'Calendar effect'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "là cách duy nhất thấy được điều đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mức: chia theo cohort không phải cách duy nhất (có thể thấy bằng tách theo tuổi tài khoản, kênh, phân rã cơ cấu). Chính bài cũng dùng chia theo kênh.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'là cách đơn giản nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: dòng cuối 'Chung: 35.0% -> 40.0%' khác expectedOutput - starter trượt đúng."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng expectedOutput (35.0% -> 30.0%)."
+    },
+    {
+      "where": "en:sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Bản EN: starter trượt (40.0%), solution khớp expectedOutput EN."
+    },
+    {
+      "where": "sections[5].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại (50×55% + 250×25%)/300 = 30%; năm 1 (50%+20%)/2 = 35% - khớp."
+    },
+    {
+      "where": "sections[10].nodes.s.text",
+      "ket_qua": "lech",
+      "ghi_chu": "(20×0,55 + 180×0,25)/200 = 0,28 → 28%, bài ghi 27%."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "kênh rẻ nhất thường mang về nhóm khách rời bỏ sớm nhất - khái quát này cần một nguồn hoặc nên ghi là kinh nghiệm thường gặp, không phải quy luật"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ nghịch lý Simpson được tính từng bước với số cụ thể, có bài tập chạy được và biểu đồ cột cho thấy đúng cơ chế 'mọi nhóm tốt lên, tổng xấu đi'.",
+  "giong_van": "Văn rõ và tự nhiên, câu vừa phải; nhưng ý 'hai lực ngược chiều triệt tiêu' lặp ở nhiều trường và cách đọc bảng cohort được nói hai lần."
+}

@@ -1,0 +1,100 @@
+{
+ "slug": "freelancer-hop-dong-cho-luat-su-xem-danh-sach-can-hoi",
+ "id": 2227,
+ "unit": "L104-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[3].options[2]",
+   "quote": "Che tên, số tiền, địa chỉ và thông tin nhạy cảm nếu không cần cho việc hỏi",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài coi che tên/số tiền là đủ để dán hợp đồng vào công cụ AI, trong khi chính lời giải nhắc 'có thể có điều khoản giữ bí mật': điều khoản bảo mật thường cấm chia sẻ nội dung với bên thứ ba bất kể đã che tên, và bài không nhắc tới chế độ lưu/huấn luyện dữ liệu của công cụ.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: đọc điều khoản bảo mật trước; nếu hợp đồng cấm chia sẻ thì chỉ dán đoạn đã viết lại ý, hoặc dùng công cụ không lưu dữ liệu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[1]",
+   "quote": "Màu chữ, cỡ chữ, cách đánh số các điều khoản và việc bản hợp đồng có in hai mặt hay không",
+   "loai": "quiz",
+   "vi_sao": "Cả ba nhiễu (trình bày, tên công ty, lời chào) là phương án loại ngay, không phải sai lầm thật (AGENTS.md luật 3); câu thành câu nhận diện từ khoá.",
+   "nguon": null,
+   "de_xuat": "Dùng nhiễu thật, ví dụ 'Quyền sử dụng, mức giá, màu sắc thương hiệu' hoặc nhóm hay bị nhầm là quan trọng như 'thời hạn hợp đồng có hiệu lực, luật áp dụng'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[1]",
+   "quote": "Vì AI không đọc được hợp đồng có nhiều hơn hai trang",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu này và 'Vì hợp đồng nào cũng nên ký nếu khách đã chịu đưa giá' không phải lý do người học thật sự tin; chỉ còn một nhiễu nghe có lý.",
+   "nguon": null,
+   "de_xuat": "Thay bằng niềm tin sai thật, ví dụ 'Vì AI không hiểu tiếng Việt pháp lý nên đọc sai từng câu'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].items[0]",
+   "quote": "Quyền sử dụng sản phẩm: sau khi giao, ai được dùng, dùng vào đâu, trong bao lâu.",
+   "loai": "su-pham",
+   "vi_sao": "Phần dạy chính là một list ba ý và một paragraph hai câu dưới heading nhãn 'Ba nhóm mục hay gặp'; không giải thích vì sao AI bịa trích đoạn (sinh văn bản trôi chảy chứ không tra lại bản gốc) hay vì sao ba nhóm này là nơi freelancer hay mất tiền; trực giác đi khám bệnh nằm trong feynman bị gập.",
+   "nguon": null,
+   "de_xuat": "Đổi heading thành mệnh đề và làm giàu paragraph sections[4] bằng cơ chế bịa trích dẫn và ví dụ mất quyền sử dụng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "summary.keyIdea",
+   "quote": "AI làm danh sách câu hỏi, người có chuyên môn đưa câu trả lời.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một ý xuất hiện ở subtitle, feynman.oneLiner, keyTakeaways[0], summary.keyIdea và closing[0]; ba nhóm quyền sử dụng/thanh toán/chấm dứt lặp ở realWorldExample, list, quiz[1], keyTakeaways[2], application.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing hoặc keyIdea để thêm góc nhìn, ví dụ chi phí giờ luật sư giảm khi câu hỏi đã có trích đoạn.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].text",
+   "quote": "hỏi bộ phận pháp chế hoặc luật sư, đừng tự đoán",
+   "loai": "su-pham",
+   "vi_sao": "Freelancer không có bộ phận pháp chế, và bài không nói khi nào đáng chi tiền luật sư hay có lựa chọn nào khác (hiệp hội nghề, dịch vụ tư vấn theo giờ).",
+   "nguon": null,
+   "de_xuat": "Nêu ngưỡng: hợp đồng lớn, có điều khoản phạt hay chuyển quyền sở hữu thì đáng hỏi.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[3]",
+   "quote": "Là cơ sở đủ để ký nếu chị chưa vội có luật sư",
+   "loai": "bien-tap",
+   "vi_sao": "Câu tiếng Việt không tự nhiên, khó hiểu ý.",
+   "nguon": null,
+   "de_xuat": "Viết lại: 'Là đủ để ký nếu chị chưa kịp hỏi luật sư'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Khối spotError dựng trên một hợp đồng giả cụ thể, bắt người học tìm điều khoản bịa, viện dẫn luật không nguồn và kết luận tự đưa ra - đúng ba lỗi thật của AI khi đọc hợp đồng.",
+ "giong_van": "Rõ ràng, câu ngắn, giọng ân cần; mỏng ở phần giải thích và lặp một ý chủ đạo ở năm trường."
+}

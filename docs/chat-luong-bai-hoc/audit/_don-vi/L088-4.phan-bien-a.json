@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-du-an-so-tay-1-1-cho-ca-nhom",
+    "where": "quiz[2].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Không có mâu thuẫn với bài 6. (1) Hai câu hỏi khác tình huống: openingQuestion của bài 6 hỏi cách mở đầu buổi 1-1 ĐẦU TIÊN với Vy, lúc chưa có lời hứa nào để mở lại; quiz[2] bài 10 hỏi 'Đầu buổi 1-1 tuần sau', tức buổi tiếp theo khi đã có lời hứa. (2) Chính bài 6 dạy đúng điều bài 10 kiểm: bảng feynman ghi 'Ghi việc đã hứa và mở lại ở buổi sau', bước flow 'Chốt điều đã hứa' ghi 'Ghi ra để buổi sau mở lại ngay', và bảng so sánh ghi cuộc 1-1 có ích là khi việc đã hứa 'được ghi lại và mở lại ở buổi sau'. Vậy người học hiểu bài 6 sẽ chọn đáp án đúng của bài 10 chứ không chọn phương án nhiễu. (3) Phương án nhiễu không trùng với đáp án đúng của bài 6. Bài 6 chọn câu hỏi mở về điều vướng ('Có điều gì làm em thấy vướng...'), còn 'Hỏi họ tuần này có chuyện gì mới không' hỏi chung chung về chuyện mới và có dạng có/không: trả lời 'dạ không' là xong. Đó đúng là kiểu câu mà bài 6 (quiz[1], practicePrompt) dạy tránh. (4) 'Hỏi ai đã làm được gì' trong đáp án đúng nói về việc HAI BÊN đã hứa trong buổi 1-1, có cả việc của người quản lý (bài 10: 'Cả việc của bạn'; kịch bản mở đầu bằng lời hứa mà người quản lý chưa làm). Nó không phải kiểu 'rà từng việc như họp tiến độ' trên bảng việc mà bài 6 cảnh báo. Chỉ còn một điểm nhỏ: câu chữ 'hỏi ai đã làm được gì' nghe hơi giống kiểm tra tiến độ, nên nếu viết 'mở lại việc hai bên đã hứa' thì sẽ rõ hơn. Đó là chuyện cách viết, không phải lỗi luật 5, nên tối đa chỉ ở mức Low.",
+    "bang_chung": "Đọc lib/lessons-data/chuan-bi-cuoc-1-1-dau-tien.json: openingQuestion 'Thứ Ba tới bạn ngồi 1-1 lần đầu với Vy'; flow 'Ghi ra để buổi sau mở lại ngay'; feynman 'Ghi việc đã hứa và mở lại ở buổi sau'; quiz[1] coi các câu đáp được 'dạ có/dạ không' là câu đóng. Đọc lib/lessons-data/mini-du-an-so-tay-1-1-cho-ca-nhom.json: quiz[2] 'Đầu buổi 1-1 tuần sau'; danh sách 'Việc đã hứa: ... Cả việc của bạn.'"
+  }
+]

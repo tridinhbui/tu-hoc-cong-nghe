@@ -1,0 +1,111 @@
+{
+ "slug": "dung-du-lieu-that-hay-du-lieu-gia-khi-thu",
+ "id": 2407,
+ "unit": "L122-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "openingQuestion",
+   "quote": "Bạn muốn thử công cụ mới trên một hợp đồng khách hàng thật, nhưng công cụ chưa được công ty duyệt. Cách nào hợp lý nhất?",
+   "loai": "su-pham",
+   "vi_sao": "Câu mở đầu và kịch bản (sections[4].nodes.s1 'Công cụ chưa được công ty duyệt' → bản giả → kết thúc tốt) dạy rằng làm bản giả là đủ để dùng công cụ chưa duyệt, không qua bước hỏi IT; trong khi flow bước 5 'Thử với công cụ được phép dùng', callout và quiz[3] nói bản giả không thay chính sách. Thêm nữa, bản giả giữ nguyên 'kiểu câu điều khoản' nên điều khoản thương mại riêng (giá, phạt, độc quyền) vẫn đi ra công cụ chưa duyệt. Người học làm theo câu mở đầu sẽ vi phạm đúng điều callout cảnh báo.",
+   "nguon": null,
+   "de_xuat": "Thêm vào câu mở đầu và nút đầu kịch bản bước 'hỏi IT công cụ có được dùng không'; nói rõ điều khoản đặc thù cũng có thể là bí mật kinh doanh.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[3]",
+   "quote": "Tên bên ký, số tiền và ngày tháng cụ thể",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng bỏ sót địa chỉ, mã số thuế, số tài khoản - chính practicePrompt của bài chỉ ra giữ địa chỉ và mã số thuế là 'vẫn lộ khách'. Đáp án cũng là phương án ngắn nhất duy nhất (40 ký tự so với 60-63).",
+   "nguon": null,
+   "de_xuat": "Sửa thành 'Mọi thứ nhận dạng: tên, số tiền, ngày, địa chỉ, mã số' và cân lại độ dài.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "thay tên công ty thành 'Công ty A'",
+   "loai": "ky-thuat",
+   "vi_sao": "Mâu thuẫn với nguyên tắc chính của bài và flow bước 3 ('tên cùng kiểu'): 'Công ty A' không cùng dạng với tên thật, và là dấu hiệu rõ ràng của dữ liệu giả.",
+   "nguon": null,
+   "de_xuat": "Đổi sang tên giả cùng kiểu, vd. 'Công ty TNHH Thương mại Minh Phát'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].explanation",
+   "quote": "Công cụ không phân biệt bản giả với bản thật và không làm kỹ hơn vì biết điều đó.",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định tuyệt đối: mô hình ngôn ngữ nhận ra được chỗ giữ chỗ kiểu 'Công ty A' hay số tròn - chính ví dụ của bài. Lý do đúng để loại nhiễu là mục đích của phép thử, không phải công cụ 'không phân biệt được'.",
+   "nguon": null,
+   "de_xuat": "Viết: 'Mục tiêu không phải đánh lừa công cụ mà là để nó gặp đúng độ khó của việc thật'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[2]",
+   "quote": "Khi bạn thử vào buổi chiều thay vì buổi sáng như thường lệ",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu vô nghĩa (cùng câu có 'thư mục khác'); quiz[3].options[0] 'rồi quên luôn kết quả thử' cũng vậy. Loại ngay khi đọc nên câu chỉ còn hai phương án.",
+   "nguon": null,
+   "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Khi số giả khác số thật nhưng cùng độ lớn' hoặc 'Khi dùng cùng một giá trị giả cho mọi tên người'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].explanation",
+   "quote": "Kết quả thử thì nên giữ ba dòng ghi chú.",
+   "loai": "su-pham",
+   "vi_sao": "'ba dòng ghi chú' không được dạy ở đâu trong bài này; người học không biết ba dòng nào.",
+   "nguon": null,
+   "de_xuat": "Bỏ cụm 'ba dòng', hoặc nói rõ ghi gì (công cụ, tài liệu thử, kết quả).",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Che gì, giữ gì",
+   "loai": "su-pham",
+   "vi_sao": "Một heading duy nhất, là nhãn chứ không là mệnh đề; phần dạy chỉ có một paragraph ba câu. Cơ chế 'bản quá sạch làm kết quả đẹp hơn thực tế' và nhận dạng qua kết hợp nhiều chi tiết chỉ được nêu ở lời giải quiz, không giải thích trong thân bài.",
+   "nguon": null,
+   "de_xuat": "Thêm heading-mệnh đề và paragraph giải thích vì sao độ dài/độ rối của tài liệu quyết định độ khó với công cụ, và vì sao số tiền + ngày cùng nhau nhận ra được giao dịch.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].lines[0]",
+   "quote": "Che thông tin nhận dạng, giữ hình dạng thật, rồi mới thử.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng summary.keyIdea 'Che thông tin nhận dạng, giữ hình dạng tài liệu, rồi thử.' và feynman.oneLiner; closing không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing thành hệ quả mới, vd. bản giả tốt dùng lại được cho mọi công cụ sau.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Phép so diễn tập cứu hoả (khói giả, lối thoát thật) và kịch bản ba nhánh lỗi (dán thẳng, che nửa, cắt ngắn) cho thấy đúng hai mặt của bản giả: che đủ và giữ hình dạng.",
+ "giong_van": "Giọng rõ, câu ngắn, ví dụ gần việc văn phòng; thân bài quá mỏng và một số nhiễu quiz là vô nghĩa."
+}

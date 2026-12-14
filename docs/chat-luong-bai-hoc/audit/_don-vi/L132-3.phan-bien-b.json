@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "phieu-duyet-nguoi-xem-can-nhin-thay-gi",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi dùng 'có thể gây vấn đề gì' (một khả năng), và phương án 3 mô tả một hệ quả thực tế của phiếu dài (dồn việc đọc sang AI). Chính lời giải không bác bỏ rằng điều đó xảy ra, mà còn xác nhận nó có hại ('làm mất mục đích kiểm bản gốc'), nên đây không phải lỗi hiểu sai của người học (vi phạm quy tắc 3 về phương án nhiễu). Người hiểu bài bảo vệ được phương án này. Hạ từ High xuống Medium vì thân bài dạy rõ đúng hệ quả 'đọc lướt và bấm đồng ý', nên phương án được chấm đúng vẫn là đáp án tốt nhất và ít gây nhầm lẫn với người đọc kỹ bài.",
+    "bang_chung": "lib/lessons-data/phieu-duyet-nguoi-xem-can-nhin-thay-gi.json quiz[2]: lời giải viết 'duyệt bản tóm tắt của AI làm mất mục đích kiểm bản gốc', tức coi hành vi ở options[3] là có hại chứ không bác nó; thân bài: 'nên sẽ đọc lướt và bấm đồng ý' (ứng với options[0])."
+  },
+  {
+    "slug": "ghi-nhat-ky-de-sau-nay-tra-lai-duoc",
+    "where": "sections[6].steps[3].detail",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Trong lib/lessons-data câu này nằm ở sections[5] (flow 'Một lần tra cứu sau ba tháng'), không phải sections[6], nên chỉ số trong lời buộc lệch một. Bối cảnh của flow là câu hỏi 'ai đồng ý email có mức giảm giá ngày đó, và đó là bản nào', tức tra trách nhiệm chứ không phải tra nội dung đúng hay sai. 'Quy trình đúng' ở đây nghĩa là quy trình chạy đúng thiết kế: bản đã duyệt chính là bản đã gửi. Câu không nói nội dung đúng, cũng không nói người duyệt vô can khi bản khớp, và cột 'ai duyệt' ở bước trước đã chỉ ra người chịu trách nhiệm. Thân bài (sections[4]) còn dặn lưu bản AI soạn cạnh bản đã sửa để 'biết AI hay sai ở đâu', nên bài không bảo người học dừng điều tra bước duyệt. Có thể viết rõ hơn (bản khớp thì lỗi, nếu có, nằm ở nội dung đã duyệt), nhưng câu hiện tại không sai.",
+    "bang_chung": "lib/lessons-data/ghi-nhat-ky-de-sau-nay-tra-lai-duoc.json sections[5] flow, steps[0].detail: 'ai đồng ý email có mức giảm giá ngày đó, và đó là bản nào'; sections[4]: 'Hai bản cạnh nhau cho biết AI hay sai ở đâu'; sections[6] là comparison, không có steps."
+  }
+]

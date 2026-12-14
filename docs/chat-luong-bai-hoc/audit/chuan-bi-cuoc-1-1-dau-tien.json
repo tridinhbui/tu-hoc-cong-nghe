@@ -1,0 +1,122 @@
+{
+  "slug": "chuan-bi-cuoc-1-1-dau-tien",
+  "id": 2065,
+  "unit": "L088-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Em còn thiếu gì để làm xong việc trước thứ Sáu không?",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này có cùng dạng '…gì… không?' với chính đáp án đúng của câu mở đầu ('Có điều gì làm em thấy vướng trong tuần qua không?') và lựa chọn tốt của scenario ('Tuần qua có chuyện gì làm em mất nhiều sức nhất không?'); bài sau còn dạy 'Em thấy có gì cản không?' là câu hỏi mở. Người hiểu bài bảo vệ được nhiễu này là câu hỏi mở, còn lời giải lại nói nó đáp được bằng 'dạ không' – điều cũng đúng với đáp án mở đầu.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một câu đóng rõ ràng (vd. 'Em làm kịp trước thứ Sáu chứ?'), và sửa câu mở đầu/scenario về dạng không kết bằng 'không?' để định nghĩa nhất quán.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Câu hỏi mở bắt đầu bằng \"điều gì, thế nào\", không trả lời được bằng \"dạ\".",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc 'bắt đầu bằng' không đúng với tiếng Việt: từ để hỏi thường đứng giữa câu (chính đáp án 'Tuần qua điều gì…' bắt đầu bằng 'Tuần qua'), và câu mở đầu được bài chấm đúng ('Có điều gì … không?') vẫn trả lời được bằng 'dạ không'.",
+      "nguon": null,
+      "de_xuat": "Dạy theo tiêu chí câu trả lời: câu hỏi mở là câu buộc người nghe kể một chuyện, không đáp gọn bằng có/không; cảnh báo đuôi '… không?' biến câu mở thành câu đóng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].responses[0].text",
+      "quote": "4. Có điều gì anh làm khiến em khó làm việc không?",
+      "loai": "bien-tap",
+      "vi_sao": "Phản hồi mẫu 'tốt' của aiLab có câu có/không dù prompt đã chọn yêu cầu 'Không hỏi câu có/không', và bài không chỉ ra; người học học rằng mẫu đạt chuẩn chứa đúng loại câu bị cấm.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Anh làm điều gì khiến em khó làm việc hơn?' hoặc chú thích đây là câu cần bạn soát lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "Câu hỏi mở, người kia nói nhiều hơn bạn, một vướng mắc cụ thể được gỡ",
+      "loai": "su-pham",
+      "vi_sao": "list khung 30 phút (sections[6]) và comparison (sections[7]) đứng liền nhau không có paragraph nối (luật hình dạng 1).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích vì sao chốt việc đã hứa là phần làm buổi 1-1 khác buổi cà phê.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Hỏi ít, nghe nhiều, ghi lại điều đã hứa.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp oneLiner feynman 'bạn hỏi ít, nghe nhiều, và làm điều đã hứa' và summary.formula; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm một góc mới, vd. việc mở lại lời hứa ở buổi sau là thứ tạo niềm tin để người ta nói thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "vì họ chưa chắc bạn muốn nghe sự thật",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế (khoảng cách quyền lực khiến người mới chọn câu trả lời an toàn) chỉ được nêu trong một câu; không có phần nói khi nào khung 10-10-10 không hợp hay giới hạn của nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn về vì sao im lặng sau câu hỏi giúp người ít nói, và khi nào nên đổi khung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Ba bước chuẩn bị một cuộc 1-1",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề nói ba bước nhưng flow có bốn bước.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bốn bước' hoặc tách bước 'Ngồi 1-1' ra khỏi phần chuẩn bị.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].responses[0].text",
+      "quote": "3. Em thấy mình cần thêm gì để làm khách hàng khó?",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tiếng Việt sai nghĩa ('làm khách hàng khó'); ý là 'xử lý khách hàng khó'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'để xử lý khách khó'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có câu hỏi chứa mã; chỉ đọc."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phan-hoi-thang-ma-khong-gay",
+      "noi_dung": "Bài 7 dùng 'Em thấy có gì cản không?' như câu hỏi mở (quiz[4] gọi là 'Câu hỏi mở về điều cản trở'), trong khi quiz[1] bài này coi câu cùng dạng 'Em còn thiếu gì … không?' là câu đóng."
+    }
+  ],
+  "diem_manh": "Mạch rõ từ vì sao 'dạo này ổn không' thất bại tới khung 30 phút, scenario với Vy cho thấy hệ quả của từng cách hỏi.",
+  "giong_van": "Giọng thân mật, câu ngắn, ví dụ đời thường tốt; vài chỗ lặp ý và một câu sai nghĩa trong mẫu AI."
+}

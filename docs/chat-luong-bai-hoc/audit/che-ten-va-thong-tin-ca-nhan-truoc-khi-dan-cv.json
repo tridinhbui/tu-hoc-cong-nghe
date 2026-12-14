@@ -1,0 +1,116 @@
+{
+  "slug": "che-ten-va-thong-tin-ca-nhan-truoc-khi-dan-cv",
+  "id": 2006,
+  "unit": "L082-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].parts[0].options[1].feedback",
+      "quote": "AI có đủ để chấm, và không có gì trong đó nhận ra được người thật.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bản đã che vẫn là dữ liệu bút danh hoá (pseudonymised): còn bảng nối mã với tên, và chi tiết kinh nghiệm vẫn có thể định danh lại. Khẳng định tuyệt đối này mâu thuẫn chính lời bài ở quiz[3] (chi tiết ghép lại vẫn nhận ra người) và với bài du-lieu-ca-nhan-va-toi-thieu-hoa ('Bút danh hoá vẫn là dữ liệu cá nhân').",
+      "nguon": null,
+      "de_xuat": "Viết 'AI có đủ để chấm, và rủi ro nhận ra người thật đã giảm nhiều'; thêm một câu trong thân bài: che + gán mã là bút danh hoá, vẫn là dữ liệu cá nhân nên vẫn chỉ dùng công cụ được duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Chỉ xoá tên rồi coi như đã ẩn danh trong khi địa chỉ, công ty cụ thể vẫn còn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài ngầm coi 'che đủ trường' là ẩn danh, trong khi có bảng nối mã-tên thì về khái niệm đây là bút danh hoá; thuật ngữ pseudonymisation/anonymisation không được dạy nên người học có thể tưởng bản đã che dùng được ở mọi công cụ.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list sections[4] phân biệt bút danh hoá và ẩn danh, giữ thuật ngữ Anh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Năm tốt nghiệp thì suy ra được tuổi và không cần cho việc chấm, nên bỏ.",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ liệt kê 'ngày sinh' trong các trường cần bỏ; ý 'năm tốt nghiệp là trường gián tiếp suy ra tuổi' chỉ xuất hiện trong lời giải quiz, nên câu hỏi kiểm một quy tắc bài chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào list sections[4] một mục về trường gián tiếp (năm tốt nghiệp, năm sinh trong email) suy ra tuổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vì sao không dán nguyên bản",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading, và là nhãn; phần quy trình, mức độ chi tiết, công cụ được duyệt không có heading, nên đọc heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, vd. 'Xoá tên chưa đủ: chi tiết ghép lại vẫn chỉ ra một người' trước phần nói chung hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Nói chung hơn: 'trưởng nhóm phòng kế toán chi nhánh Bình Dương của Công ty ABC' thành 'trưởng nhóm kế toán ở một công ty sản xuất'.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế định danh lại bằng tổ hợp chi tiết (quasi-identifier) chỉ được nêu thành một dòng liệt kê, không giải thích vì sao mỗi chi tiết thu hẹp nhóm người, cũng không nói giới hạn: nói chung quá thì mất bằng chứng năng lực.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích từng chi tiết thu hẹp số người khớp, và cách cân giữa che và giữ năng lực.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Chấm CV cần kỹ năng, không cần số căn cước.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing lặp lại subtitle, keyTakeaways[0] và summary.keyIdea, không thêm góc nhìn và không nối với bài sau (soạn câu hỏi phỏng vấn).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm một hệ quả mới và nối nội dung với bài 8 của chặng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Thành tích có số liệu của ứng viên",
+      "loai": "quiz",
+      "vi_sao": "Phương án 34 ký tự đứng cạnh các phương án ~70 ký tự, lệch khỏi dải ±20% của luật 6.",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm phương án này bằng một nhầm lẫn thật, vd. thành tích kèm tên khách hàng cụ thể.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Tất cả, để AI chấm không thiên vị ai",
+      "loai": "quiz",
+      "vi_sao": "Gần như phương án vô nghĩa: bỏ tất cả thì không còn gì để chấm, bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Họ tên, số điện thoại và ngành học vì ngành học suy ra trường'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-lieu-ca-nhan-va-toi-thieu-hoa",
+      "noi_dung": "Bài kia dạy 'Bút danh hoá vẫn là dữ liệu cá nhân'; bài này nói bản CV đã che và gán mã thì 'không có gì trong đó nhận ra được người thật' và gọi việc che là ẩn danh."
+    }
+  ],
+  "diem_manh": "Quy trình che - gán mã - giữ bảng nối ngoài công cụ được dựng nhất quán xuyên suốt flow, aiLab và scenario, kể cả bẫy dán ngược bảng nối vào AI.",
+  "giong_van": "Câu ngắn, tự nhiên, sát việc nhân sự, nhưng chỉ một heading và closing chép lại ý đã có."
+}

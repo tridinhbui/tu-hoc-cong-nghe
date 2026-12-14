@@ -1,0 +1,119 @@
+{
+  "slug": "ghi-chu-sau-buoi-xem-nha-thanh-viec-can-lam",
+  "id": 2132,
+  "unit": "L095-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Tối nay: nhắn cảm ơn anh Hùng, ghi nhớ anh thích bếp.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là kết quả 'tốt' của aiLab, nhưng ghi chú gốc không có việc nhắn cảm ơn; 'có cách âm cửa sổ không' cũng là câu AI tự thêm. Bài dạy ở flow bước 3 'dòng nào không có thì xoá', nên chính đầu ra mẫu vi phạm quy tắc của bài.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'nhắn cảm ơn' khỏi đầu ra tốt, hoặc giữ và gắn nhãn rõ là gợi ý của AI để người học quyết, đúng tinh thần 'chỗ thiếu ghi thành câu hỏi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "AI không tra nguồn công khai nếu bạn không bật tìm kiếm, mà giá của một căn nhà cụ thể cũng không có ở đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Giá chào bán của từng căn thường được đăng công khai trên các trang tin đăng nhà đất, nên vế 'giá của một căn nhà cụ thể cũng không có ở đó' sai; điều không có công khai là việc chủ nhà đồng ý giảm. Vế 'nếu bạn không bật tìm kiếm' có thể đã cũ vì nhiều trợ lý tự quyết định tìm kiếm.",
+      "nguon": null,
+      "de_xuat": "Viết: 'một lời đồng ý giảm giá của chủ nhà không có ở nguồn công khai nào, kể cả khi công cụ có tìm kiếm'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "AI đổi thứ tự hai con số trong ghi chú",
+      "loai": "quiz",
+      "vi_sao": "Ghi chú chỉ có một con số, và cả hai câu đều là '6 tỷ'; ba nhiễu (đổi thứ tự hai con số, làm tròn 6 tỷ, sai đơn vị) đều bị chính đề bài bác bỏ, nên câu không kiểm được hiểu biết. Lời giải phải tự thừa nhận 'Nó không làm tròn, không sai đơn vị và không đảo số'.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng cách đọc sai có thật, vd. 'Không lỗi, vì 6 tỷ đúng là con số trong ghi chú' hoặc 'Lỗi chỉ là bỏ chữ khoảng, không ảnh hưởng gì khi gửi khách'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Dịch toàn bộ sang tiếng Anh cho chuẩn nghĩa hơn",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học mắc khi xử lý ghi chú tiếng Việt cho chính mình; nhiễu bị loại ngay, cùng với 'Viết lại các dòng cho hay hơn' làm câu gần thành hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có cấu trúc nhưng sai cách nhóm, vd. 'Gom theo thứ tự xuất hiện trong ghi chú, mỗi dòng một việc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Xoá dòng đó vì ghi chú không hề nói khách sẽ đặt cọc",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 52 ký tự và là phương án duy nhất có lý do; ba nhiễu 27–36 ký tự. Câu mở đầu cũng vậy theo chiều ngược: nhiễu 'Suy luận hợp lý...' 62 ký tự cạnh ba phương án ~40. Lệch dải ±20% (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo các phương án về cùng dải bằng cách thêm lý do sai vào nhiễu, không cắt đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao ghi chú vội mất giá rất nhanh",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading; flow → aiLab → callout → scenario → list → closing không có heading hay đoạn nối. Cơ chế 'AI hay bỏ chữ chắc, khoảng' được nêu trong callout nhưng không giải thích vì sao mô hình làm vậy hay cách nhận ra.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, vd. 'AI xoá chữ phỏng đoán vì nó viết cho trôi', với một ví dụ trước/sau đặt cạnh nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Ghi chú thật; AI chỉ sắp xếp, không thêm.",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng ý keyTakeaways[0], summary.keyIdea và feynman.oneLiner; list sections[8] lặp lại flow và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới, vd. danh sách việc sạch là thứ duy nhất được phép gửi ra ngoài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Ghi chú có chữ chắc, khoảng, hình như là dấu hiệu bạn chưa biết chắc.",
+      "loai": "bien-tap",
+      "vi_sao": "'chắc' một mình dễ đọc nhầm thành 'chắc chắn'; cần ngoặc kép để người đọc thấy đây là từ được trích.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Các chữ \"chắc\" (nghĩa là có lẽ), \"khoảng\", \"hình như\"...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4], sections[5], sections[7]",
+      "ket_qua": "khop",
+      "ghi_chu": "validateInteractiveBlock trả [] cho flow, aiLab và scenario; không có mã để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không tra nguồn công khai nếu bạn không bật tìm kiếm — ở 2026-11, các trợ lý phổ biến (ChatGPT, Gemini, Copilot) có tự tìm kiếm web mà người dùng không cần bật không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu 'chắc chủ nhà bán khoảng 6 tỷ' thành 'giá chủ nhà chốt 6 tỷ' chỉ đúng một kiểu lỗi thật và dễ bỏ sót: AI xoá dấu hiệu phỏng đoán.",
+  "giong_van": "Giọng gần gũi, câu ngắn, ví dụ thực tế; một heading và nhiều chỗ lặp ý làm bài đọc như chuỗi khối hơn là lập luận."
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "thu-nhap-tu-san-pham-phu",
+  "id": 307,
+  "unit": "L027-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì người mua thường không sẵn sàng trả cao cho sản phẩm không có hỗ trợ đi kèm",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu này nói đúng điều lời giải bảo vệ: \"Phần giá trị mà người mua trả cao nằm ở việc có người xử lý trường hợp của họ... Bỏ phần đó đi thì sản phẩm rẻ hơn\". Người hiểu bài chọn phương án này vẫn bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một nhầm lẫn thật khác với cơ chế đánh đổi, vd. \"Vì sản phẩm số dễ bị sao chép lậu nên doanh thu bị chia mất\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì cần so sánh được với mức thu nhập từ công việc chính để biết có nên tiếp tục không",
+      "loai": "dap-an",
+      "vi_sao": "Chính bài dạy làm việc này: application.secondary viết \"So con số thứ hai với mức bạn nhận cho cùng số giờ ở việc chính\", và lời giải của câu này cũng nói phép chia cho con số để so với công việc chính. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một lý do sai thật, vd. \"Vì nền tảng bán hàng chỉ thống kê theo giờ\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba cách kiểm kia đều dựa vào thông tin do bên mời cung cấp",
+      "loai": "dap-an",
+      "vi_sao": "Sai với phương án \"So sánh mức thu hứa hẹn với mức trung bình của các cơ hội tương tự trên thị trường\": phép so này dùng số liệu thị trường, không phải của bên mời, và là dấu hiệu cảnh báo lừa đảo mà cơ quan quản lý thường khuyên kiểm. Nhiễu cũng đúng và lời giải biện hộ sai cho nó.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu đó thành một cách kiểm thật sự chỉ dựa vào bên mời (vd. \"Đọc kỹ cam kết hoàn tiền trong hợp đồng của bên mời\"), hoặc sửa lời giải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Không có nguồn thu nào tự chạy mà thu cao; phần thu cao chính là phần ai đó phải làm",
+      "loai": "ky-thuat",
+      "vi_sao": "Một quy tắc kinh nghiệm hợp lý bị nói thành định luật tuyệt đối (\"Không có nguồn thu nào\"), lặp ở closing; bài không nêu giới hạn (sản phẩm số có chi phí biên gần 0 có thể bán rất nhiều bản, phân phối và thị trường ngách quyết định nhiều).",
+      "nguon": null,
+      "de_xuat": "Giữ ý đánh đổi nhưng nói là \"thường\", và thêm một câu về khi nào nó không đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Phép thử ba tháng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ một heading; conceptTable, paragraph, callout, aiLab, flow nối nhau mà không có heading dẫn lập luận. Phép tính \"thu về chia cho giờ\" — một trong hai hành động chính của summary — không có ví dụ số nào trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và một ví dụ số (vd. 3 triệu/tháng, 120 giờ dựng, 10 giờ/tháng duy trì -> bao nhiêu nghìn/giờ trong năm đầu) sau aiLab, trước hoặc sau flow; không chèn khối trước aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Câu hỏi ai đang làm phần việc đó cắt qua mọi cách trình bày",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"phần việc vẫn tồn tại, do người khác làm hoặc từ tiền người sau\" xuất hiện ở explanation câu mở đầu, callout, flow.steps[0], quiz[3].explanation và keyTakeaways; cụm \"cắt qua mọi\" lặp ba lần.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở callout, viết lại các vị trí còn lại để thêm góc nhìn (vd. dấu hiệu nhận ra mô hình đa cấp).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "khi bạn ấy bận ba tháng thì số người tài trợ giảm quá nửa",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thật là một nhân vật vô danh với con số không nguồn và không ghi là minh hoạ; nó chỉ nhắc lại ý trong explanation và conceptTable.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp có thật có nguồn, hoặc ghi rõ số liệu minh hoạ và thêm số tiền/giờ cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Mẫu, tài sản số hoặc bộ dữ liệu bán một lần, không hỗ trợ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài gần gấp đôi ba nhiễu (khoảng 57 ký tự so với 31-37) ở quiz[1], và tương tự ở quiz[2]; còn quiz[0] có nhiễu \"Vì cạnh tranh lớn nên giá bị đẩy xuống\" chỉ 39 ký tự cạnh các phương án 80+. Vi phạm luật 6 về dải độ dài.",
+      "nguon": null,
+      "de_xuat": "Kéo các phương án về cùng dải ±20% bằng cách viết dài nhiễu (thêm cơ chế sai), không cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[2].label",
+      "quote": "Dừng hẳn: tư vấn, hỗ trợ, dịch vụ có người dùng",
+      "loai": "su-pham",
+      "vi_sao": "Sơ đồ dạng mũi tên tuần tự nhưng nội dung là phân loại; \"tư vấn\" không phải sản phẩm phụ, và một dịch vụ có người dùng không \"dừng hẳn\" khi vắng ba tháng — nó vẫn chạy nhưng tích lỗi và mất người dùng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn cho khớp bốn nhóm của conceptTable.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Một khoá về công nghệ đang đổi nhanh mất giá trị trong một tới hai năm — cần số liệu về vòng đời doanh thu khoá học kỹ thuật, hay ghi là ước lượng."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép thử \"biến mất ba tháng\" là một công cụ phân loại gọn, dùng nhất quán qua câu mở đầu, bảng, aiLab và flow.",
+  "giong_van": "Giọng tỉnh táo, câu tự nhiên, nhưng cùng một câu \"phần việc vẫn ở đâu đó\" lặp ở năm vị trí."
+}

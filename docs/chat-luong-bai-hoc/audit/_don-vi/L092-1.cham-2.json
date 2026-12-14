@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "khach-den-som-phong-chua-don-xong",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Đúng, khoá đáp án khớp lời giải, scenario và comparison gắn việc thật ở quầy; nhưng cơ chế chỉ nêu (thiếu: giờ dự kiến trễ thì làm gì, early check-in có phí, gán phòng cùng hạng đang trống), chỉ một heading, feynman (ẩn dụ của subtitle) nằm trong mục gập, cùng một công thức lặp ở sáu trường; quiz[1] đáp án ngắn hẳn (lộ độ dài), quiz[2] có hai phương án nhiễu yếu, scenario hai lựa chọn hiển nhiên."
+  }
+]

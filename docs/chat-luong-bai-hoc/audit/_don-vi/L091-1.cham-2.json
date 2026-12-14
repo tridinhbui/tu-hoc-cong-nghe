@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "nhan-vien-xin-doi-ca-sat-gio",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Bài hứa một 'luật ưu tiên rõ' nhưng luật đưa ra (báo trước, tự tìm người thay, quầy đủ người) không quyết được ai trong hai người được nghỉ; kịch bản cho Hạnh nghỉ vì con ốm, trái với câu 'Không cần so hoàn cảnh ai đáng thương hơn'. Quiz[3] hỏi về quyền riêng tư khi dán tin vào AI, nhưng thân bài không dạy (chỉ có trong keyTakeaways). Cả bài chỉ có một heading, bốn bước bị lặp lại ở diagram, flow, list và keyTakeaways, và list đứng liền closing mà không có đoạn nối."
+  }
+]

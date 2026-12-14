@@ -1,0 +1,100 @@
+{
+  "slug": "thoi-quen-kiem-tra-truoc-khi-dua-cau-tra-loi-vao-bao-cao",
+  "id": 2298,
+  "unit": "L111-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.bad_recalc.text",
+      "quote": "Trợ lý ra lại đúng kết quả cũ, cùng sai số lẻ.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai nhánh của cùng một scenario nói ngược nhau về cùng một sự thật: nhánh tốt kết luận \"Tổng đúng\", nhánh xấu nói tổng ấy lệch 1,2 triệu. Người đi cả hai nhánh thấy thế giới của bài đổi theo lựa chọn; \"sai số lẻ\" cũng không khớp với khoản lệch 1,2 triệu.",
+      "nguon": null,
+      "de_xuat": "Cho tổng sai ở cả hai nhánh: nhánh tốt viết \"Cộng lại bằng bảng tính thì lệch 1,2 triệu so với trợ lý; bạn sửa tổng, rồi thấy 12% là của quý 2\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Mỗi lỗi ứng với một mục kiểm và bạn chỉ thấy khi mở tài liệu gốc ra.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không giải thích vì sao trợ lý hay sai số trang (văn bản trích từ PDF thường mất ranh giới trang nên mô hình đoán số trang) hay vì sao nó tính nhầm. Bài cũng không nói giới hạn của danh sách: ba mục chỉ kiểm được điều trợ lý đã viết, không bắt được điều nó bỏ sót (vd. câu \"chưa có số liệu cả năm\" của bản gốc bị lược mất).",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn sau paragraph: một câu cơ chế cho mỗi loại lỗi và một câu về lỗi bỏ sót - đọc lại phần kết luận/lưu ý của bản gốc để xem tóm tắt có lược điều kiện nào không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Sai số liệu: phải tính lại phép cộng của 12%",
+      "loai": "quiz",
+      "vi_sao": "\"Phép cộng của 12%\" không có nghĩa trong bối cảnh câu hỏi, và phương án \"Sai nguồn: tài liệu gốc chắc chắn không hề có con số này\" mâu thuẫn ngay với đề (đã đối chiếu thấy 12%). Hai nhiễu bị loại ngay nên câu chỉ còn hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"Sai số liệu: 12% là tăng so với cùng kỳ năm trước chứ không phải so với quý 1\" hoặc \"Sai nguồn: phải trích đúng số trang của câu chứa 12%\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Độ dài, giọng văn",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi thuần ghi nhớ tên ba mục, với các nhiễu về trình bày mà không ai nhầm là kiểm nội dung; phương án 17 ký tự cạnh phương án 44 ký tự ngoài dải độ dài (luật 6).",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu chẩn đoán: cho một đoạn trả lời và hỏi mục kiểm nào bắt được lỗi trong đó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao ba mục này",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất cho cả bài; trực giác \"nhận hàng ở cổng\" nằm trong feynman bị gập. Sau heading là chuỗi flow - aiLab - comparison - callout - scenario - list - closing không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng loại lỗi (vd. \"Số đúng vẫn sai khi gắn nhầm kỳ\") và kéo phép so sánh nhận hàng lên paragraph đầu bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Mở tài liệu gốc, kiểm nguồn và trang.",
+      "loai": "bien-tap",
+      "vi_sao": "List chép lại bốn bước của flow, diagram, keyTakeaways và summary.formula; đứng liền closing.",
+      "nguon": null,
+      "de_xuat": "Bỏ list, thay bằng callout \"Sai lầm thường gặp\" về lỗi bỏ sót hoặc đơn vị (triệu/tỷ, % và điểm phần trăm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "mất hai phút và chặn gần hết lỗi kiểu này",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định định lượng (\"hai phút\", \"gần hết lỗi\") không có căn cứ trong bài và lặp lại ở lead, comparison, closing.",
+      "nguon": null,
+      "de_xuat": "Nói cụ thể: danh sách bắt được ba loại lỗi nêu trong bài; không bắt được lỗi bỏ sót.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân loại lỗi nguồn - số liệu - ngữ cảnh rõ và được luyện bằng aiLab spotError cùng các câu quiz chẩn đoán (12% đúng nhưng sai kỳ, chi nhánh A khác cả công ty).",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ văn phòng gần gũi; nhưng khuôn khối cố định, một heading, và cùng danh sách ba mục lặp ở gần như mọi trường."
+}

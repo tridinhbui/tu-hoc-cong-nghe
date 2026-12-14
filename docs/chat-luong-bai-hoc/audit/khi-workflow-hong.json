@@ -1,0 +1,125 @@
+{
+  "slug": "khi-workflow-hong",
+  "id": 1833,
+  "unit": "L078-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Thông báo khi lỗi: gửi về hộp thư nhóm, không chỉ hộp thư của người dựng. n8n cho gắn một workflow xử lý lỗi; Apps Script gửi email khi trình kích hoạt thất bại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Email báo lỗi trình kích hoạt của Apps Script chỉ gửi tới người sở hữu trình kích hoạt (theo lịch tóm tắt hằng ngày/ngay lập tức), không cấu hình được sang hộp thư nhóm; câu đặt hai ý cạnh nhau khiến người học tưởng Apps Script làm được điều n8n làm.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: email lỗi của Apps Script chỉ tới chủ trình kích hoạt; muốn tới hộp thư nhóm thì bọc mã trong try/catch và gọi MailApp.sendEmail tới địa chỉ nhóm, hoặc tạo trình kích hoạt bằng tài khoản nhóm.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].steps[1].detail",
+      "quote": "Không có chốt này, nó tiếp tục và trông như đã chạy xong.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khi bước gửi email bị từ chối đăng nhập, n8n và Apps Script mặc định đã dừng lần chạy và đánh dấu lỗi trong nhật ký; cái thiếu trong câu chuyện 9 ngày là thông báo, không phải việc dừng. Câu này gán sai cơ chế của lỗi im lặng.",
+      "nguon": null,
+      "de_xuat": "Viết lại chốt 1: lỗi kết nối đã làm lần chạy đỏ trong nhật ký; điều chốt kiểm tra đầu vào chặn là trường hợp dữ liệu sai mà các bước vẫn chạy \"xanh\" (như bài tập TRUE/FALSE).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].title",
+      "quote": "Cùng một lần lỗi, có và không có chốt chặn",
+      "loai": "su-pham",
+      "vi_sao": "Năm chốt trong flow (kiểm tra đầu vào và kết nối, thông báo, nhật ký, người sở hữu, chống trùng) không trùng với \"Năm chốt chặn tối thiểu\" ở sections[5] (nhật ký, thông báo, chạy thử dữ liệu giả, kiểm tra đầu vào, người sở hữu): chạy thử biến mất, chống trùng xuất hiện. Người học không biết năm chốt nào mới là năm chốt.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một danh sách năm chốt và dùng đúng tên đó ở list, flow, diagram và summary.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.xem_nhat_ky.text",
+      "quote": "Nhật ký cho thấy 14 yêu cầu bị bỏ lỡ, trong đó 5 đã được gửi tay.",
+      "loai": "su-pham",
+      "vi_sao": "Nhật ký chạy của workflow không thể biết đơn nào nhân viên đã gửi tay ngoài workflow; chính sự thiếu thông tin này là lý do cần cột \"Đã gửi\". Kịch bản dạy một khả năng nhật ký không có.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: nhật ký cho thấy 14 yêu cầu bị bỏ lỡ; đối chiếu cột \"Đã gửi\" và hộp thư đã gửi thì thấy 5 đã được gửi tay.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.xem_nhat_ky.choices[0].label",
+      "quote": "Chạy workflow một lần với chỉ 9 yêu cầu chưa xử lý, người nhận thử là mình",
+      "loai": "su-pham",
+      "vi_sao": "Lựa chọn nói người nhận là chính mình, nhưng nút kế tiếp gui_bu viết \"9 khách nhận báo giá\" - hai bước (chạy thử về mình rồi gửi thật) bị gộp, mâu thuẫn trong cùng kịch bản.",
+      "nguon": null,
+      "de_xuat": "Tách thành \"chạy thử về hộp thư mình, kiểm tra, rồi gửi thật cho 9 khách\", hoặc bỏ cụm \"người nhận thử là mình\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Nhật ký chạy (execution log) của workflow giúp bạn điều gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise JavaScript (lỗi chuỗi \"FALSE\" luôn truthy) nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra; câu này và câu định nghĩa tương tự chỉ hỏi chức năng. Chuẩn mục 5.1 yêu cầu ≥ 1 câu đọc mã.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu: \"filter(d => !d.daThongBao) với daThongBao = \\\"FALSE\\\" trả về bao nhiêu đơn?\" kèm nhiễu là các lỗi truthy/falsy thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một workflow gửi báo giá tự động dừng suốt 9 ngày vì người dựng đổi mật khẩu email",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu chuyện 9 ngày xuất hiện ở realWorldExample, sections[2], flow sections[9] và scenario sections[10] - bốn lần, không thêm góc nhìn mới ở các lần sau.",
+      "nguon": null,
+      "de_xuat": "Giữ câu chuyện ở sections[2] và scenario; realWorldExample dùng một sự cố khác (ví dụ gửi trùng nhắc nợ hoặc đụng hạn mức gửi email).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bốn kiểu hỏng hay gặp",
+      "loai": "bien-tap",
+      "vi_sao": "Các heading (\"Vấn đề: 9 ngày không ai biết\", \"Bốn kiểu hỏng hay gặp\", \"Năm chốt chặn tối thiểu\") là nhãn; conceptTable và list đứng gần nhau chỉ cách bằng heading, không có đoạn nối giải thích kiểu hỏng nào cần chốt nào; nửa sau bài (exercise, callout, flow, scenario) không có heading.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. \"Workflow hỏng theo bốn đường, và đường nào cũng im lặng\") và thêm một paragraph nối bảng kiểu hỏng với danh sách chốt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in \"Cần gửi: 0\" - trượt như mong đợi (chuỗi \"FALSE\" truthy nên !d.daThongBao luôn false)."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput (2 đơn DH002, DH004). Cách sửa d.daThongBao !== \"TRUE\" cũng qua, vẫn đòi hiểu vấn đề."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Apps Script gửi email khi trình kích hoạt thất bại — email này có gửi được tới hộp thư nhóm không, hay chỉ tới chủ trình kích hoạt?",
+    "n8n lưu từng lần chạy kèm dữ liệu — mặc định 2026-11 của n8n có lưu dữ liệu mọi lần chạy thành công hay chỉ lần lỗi (tuỳ cấu hình EXECUTIONS_DATA_SAVE_*)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập chuỗi \"FALSE\" luôn truthy là một lỗi im lặng thật, nối thẳng vào chủ đề bài và thất bại-trước-thành-công đúng cách.",
+  "giong_van": "Câu ngắn, giọng tự nhiên, ví dụ văn phòng cụ thể; nhưng heading là nhãn và câu chuyện 9 ngày lặp bốn lần."
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "dashboard-day-hai-muoi-o-chi-so-tim-o-nao-khong-ai-dung",
+  "id": 2653,
+  "unit": "L147-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[0].text",
+      "quote": "Bạn được giao sửa một dashboard cũ có hai mươi ô, sếp bảo 'rối quá, gọn lại giúp'.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters (cả ba câu giống hệt), vi phạm luật hình dạng 3 'mỗi ý xuất hiện một lần'.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thành trực giác + câu hỏi bài trả lời (vd. vì sao hỏi 'có hữu ích không' luôn ra 'có'), giữ whyItMatters làm phần lý do.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi nhờ AI dọn, cẩn thận: nó viết lý do rất trôi cho cả ô vô ích",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài (câu hỏi có tiền giả định 'ô này hữu ích' khiến mô hình đi tìm lý do để đồng ý) chỉ được nêu, không giải thích; phần 'vì sao' nằm rải trong explanation của câu mở đầu và practicePrompt. Thân bài chỉ có một paragraph và một heading.",
+      "nguon": null,
+      "de_xuat": "Thay khối list sections[9] (lặp flow) bằng paragraph giải thích vì sao câu hỏi 'có hữu ích không' ép AI đồng ý, khi nào một ô không dẫn tới quyết định tuần này vẫn đáng giữ (ô cảnh báo bất thường, ô tra nguyên nhân), và giới hạn của phép ghép.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Có bao nhiêu người từng bấm vào ô này trong tuần qua",
+      "loai": "su-pham",
+      "vi_sao": "Bài tên 'tìm ô nào không ai dùng' nhưng không hề nhắc dữ liệu sử dụng thật (lượt mở/xem từng ô mà nhiều công cụ BI ghi lại, hoặc hỏi người xem) như một bằng chứng; lời giải còn gạt nó đi vì 'AI không biết được'. Người học có thể hiểu rằng ghép quyết định là cách duy nhất, trong khi dữ liệu dùng thật là kiểm chứng trực tiếp nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: nếu công cụ có số lượt xem thì đối chiếu với phép ghép quyết định; hai nguồn bổ sung nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Chép tên hai mươi ô và ba quyết định của người xem.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước lặp gần nguyên ý flow sections[5], và đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Thay list này bằng paragraph nêu sai lầm thường gặp hoặc giới hạn của phương pháp, hoặc bỏ phần lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Nó chỉ cần đổi màu xanh thì sẽ có ích với người xem",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, bị loại ngay; cùng kiểu với quiz[0].options[2] 'nên đổi màu gì cho hợp'. Câu hỏi còn ba phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. 'Nó hữu ích nếu đổi thành số khách đăng ký mới trong tuần' (thực ra là cách sửa đúng, không dùng) hoặc 'Nó nên chuyển thành biểu đồ đường để thấy xu hướng tăng' (vẫn tích luỹ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].segments[5].text",
+      "quote": "Ô 'Màu logo quán' giúp quyết định xếp ca vì nhân viên nhìn vào sẽ vui hơn.",
+      "loai": "quiz",
+      "vi_sao": "Đoạn lỗi lộ ngay vì 'màu logo' không phải chỉ số; bài spotError mạnh hơn khi lỗi gượng là loại khó thấy như đoạn [4].",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ghép gượng tinh hơn, vd. 'Ô Điểm đánh giá trung bình giúp quyết định đặt sữa tuần này'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].title",
+      "quote": "Dashboard đơn giản hơn bạn nghĩ",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề feynman giống hệt bài 2654 và theo khuôn chung; hơn nữa feynman nằm trong mục gập nên trực giác ngăn kéo bếp phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đặt tiêu đề mệnh đề riêng cho bài, vd. 'Dọn dashboard như dọn ngăn kéo: hỏi từng món dùng để làm gì'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống quán cà phê cụ thể và khối spotError cho người học tự bắt lý do ghép gượng của AI, gắn đúng với kỹ năng bài dạy.",
+  "giong_van": "Câu ngắn, tự nhiên, ẩn dụ ngăn kéo bếp dễ hiểu; nhưng thân bài mỏng (một heading, một paragraph) và lead trùng nguyên văn whyItMatters."
+}

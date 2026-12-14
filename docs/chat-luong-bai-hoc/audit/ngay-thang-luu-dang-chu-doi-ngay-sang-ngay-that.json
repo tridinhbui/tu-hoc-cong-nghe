@@ -1,0 +1,122 @@
+{
+  "slug": "ngay-thang-luu-dang-chu-doi-ngay-sang-ngay-that",
+  "id": 2621,
+  "unit": "L144-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Ngày lưu dạng chữ không lọc, không sắp, không tính được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá khái quát và mâu thuẫn với chính khối sim của bài: chữ dạng năm-tháng-ngày (2026-08-01) vẫn sắp và lọc theo khoảng đúng. Cái hỏng là chữ dạng ngày/tháng/năm, vì so chữ đi từ ký tự đầu.",
+      "nguon": null,
+      "de_xuat": "Nêu điều kiện: chữ dạng dd/mm/yyyy không sắp được; dạng yyyy-mm-dd sắp đúng nhưng vẫn không trừ ngày hay nhóm theo tháng được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Tìm một dòng có phần đầu lớn hơn 12. Nếu có thì phần đầu là ngày; nếu không có, hỏi người xuất dữ liệu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép thử chỉ kiểm một chiều. Nếu nguồn viết tháng trước, sẽ không có phần đầu > 12 nhưng có phần giữa > 12 (03/25/2026), và đó là bằng chứng ngay trong dữ liệu; bài lại bảo đi hỏi người khác.",
+      "nguon": null,
+      "de_xuat": "Thêm: nếu phần thứ hai có số > 12 thì tháng đứng trước; chỉ khi cả hai phần đều ≤ 12 ở mọi dòng mới cần hỏi nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "bạn ghép phần ngày, tháng, năm từ chữ để tạo ngày thật ở cột B",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không nói ngày thật là số sê-ri (chỉ có trong feynman, nằm ở mục gập), không nói vì sao máy đọc nhầm thứ tự (cài đặt vùng/locale của bảng tính quyết định DMY hay MDY), không có tên hàm nào (DATE, DATEVALUE, Text to Columns với DMY).",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giải thích locale quyết định cách đọc, và một ví dụ DATE(RIGHT(A2;4);MID(A2;4;2);LEFT(A2;2)) có đầu ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Hai dấu hiệu dễ thấy nhất: chữ lệch sang trái trong ô",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu sai lầm thường gặp nhất: khi nhập/dán, bảng tính tự đổi một phần cột (ô có ngày ≤ 12 thành ngày sai, ô có ngày > 12 ở lại dạng chữ), nên cột lẫn hai kiểu và dấu hiệu \"lệch trái\" chỉ hiện ở một phần. Kịch bản có chạm tới (\"báo lỗi\") nhưng nằm ở mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm callout \"Bẫy\" về cột lẫn ngày sai và chữ sau khi dán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nhận ra ngày đang là chữ",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading, dạng nhãn; flow, aiLab, scenario, sim nối nhau không có heading mệnh đề. Khối sim chuyển sang SQL, rời mạch bảng tính của bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading lập luận, vd. \"Vì sao 05/03 có hai nghĩa\" và \"Thử năm dòng trước khi đổi tám trăm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Đổi phông chữ của cột sang chữ đậm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, không phải sai lầm thật (luật 3–4); tương tự quiz[3].options[3] \"Không thiếu gì, ngày thật không cần có năm\" và quiz[4].options[2] \"Cộng tổng cả cột ngày\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Đổi định dạng ô sang Ngày rồi xem ô hiển thị kiểu ngày\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "không lọc theo tháng, không sắp xếp đúng thứ tự, không tính được số ngày giữa hai mốc",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ ba \"không lọc, không sắp, không tính\" lặp ở subtitle, whyItMatters, feynman, keyTakeaways[0] và closing mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ở một chỗ; closing nói hệ quả khác (vd. sai thứ tự thì số liệu sai mà không báo lỗi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bad_report.text",
+      "quote": "các ngày 03/05 thực ra là 5 tháng 3",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ký hiệu \"03/05\" được dùng cho hai nghĩa: ở đây là giá trị hiển thị sau khi đổi (thật ra 5/3), còn ở nút s2 \"03/05/2026\" là chữ gốc (thật ra 3/5). Người đọc dễ hiểu ngược.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ \"ô hiển thị 03/05 sau khi đổi thực ra là ngày 5 tháng 3\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] sim.mission date-range",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy trong sqlite3: '2026-08-01' BETWEEN '2026-08-01' AND '2026-08-31' = 1, khớp lời dặn không làm rơi đơn mùng 1 (tham chiếu trong lib/tools/sql/missions.ts)."
+    },
+    {
+      "where": "quiz[0].explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "sorted(['10/01','2/01']) trong Python cho ['10/01','2/01']: so chữ đặt 10/01 trước 2/01 như bài nói."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mẹo tìm ô có phần đầu lớn hơn 12 để xác định thứ tự, cùng kịch bản tháng 5 phình to, dạy đúng cái bẫy đổi ngược ngày tháng mà không báo lỗi.",
+  "giong_van": "Rõ, câu ngắn, tình huống gần việc văn phòng; thiếu heading dẫn mạch và bộ ba \"không lọc, không sắp, không tính\" lặp nhiều chỗ."
+}

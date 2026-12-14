@@ -1,0 +1,102 @@
+{
+  "slug": "phong-kham-tra-loi-hoi-gio-mo-cua",
+  "id": 2181,
+  "unit": "L100-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "AI không tự mở website của bạn nếu không được đưa vào.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai với nhiều trợ lý AI phổ biến năm 2026 (ChatGPT, Gemini, Copilot...) vốn tự tìm kiếm web khi câu hỏi cần thông tin thực tế. Người học tin rằng AI không bao giờ tự tra sẽ không đề phòng trường hợp AI lấy giờ cũ từ trang web, bản đồ hay trang của phòng khám khác cùng tên — nguồn sai thứ hai mà bài không nói tới. Cùng mô hình sai nằm ở explanation câu mở đầu (\"cũng không biết giờ của phòng khám bạn\") và keyTakeaways[0].",
+      "nguon": null,
+      "de_xuat": "Nói đúng: tuỳ công cụ, AI có thể tự tìm trên mạng, và thông tin tìm được có thể cũ hoặc của nơi khác; vì vậy vẫn chỉ tin ghi chú bạn đưa và đối chiếu từng con số.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Nó không từ chối, và cũng không biết giờ của phòng khám bạn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi mở đầu hỏi \"điều gì có thể xảy ra\", nhưng lời giải khẳng định tuyệt đối. Thực tế nhiều mô hình khi thiếu dữ kiện sẽ để chỗ trống kiểu [giờ mở cửa] hoặc hỏi lại, và có công cụ tự tra web; phương án \"AI từ chối\" và \"AI tự tra giờ thật\" vì vậy có lúc xảy ra thật.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Nó thường không từ chối, và nếu không có dữ kiện bạn đưa thì không có gì bảo đảm giờ nó điền là giờ của phòng khám bạn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bước đầu là viết ra thông tin thật thành vài dòng ngắn",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế khiến AI bịa (dự đoán chữ nghe hợp lý nhất, lấp chỗ thiếu bằng mẫu thường gặp) chỉ được giải thích trong explanation của câu mở đầu; thân bài chỉ đưa quy trình, không nói vì sao \"dặn chính xác\" không đủ (quiz[0]) hay vì sao AI thêm chỗ đậu xe.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trước flow giải thích vì sao thiếu dữ kiện thì AI vẫn viết đầy đủ và tự tin.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Đưa dữ kiện, rồi dặn giới hạn",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; flow, list, callout, aiLab, scenario nối nhau dưới cùng nhãn. Khối feynman chứa trực giác thực đơn bị gập vào \"Học sâu hơn\".",
+      "nguon": null,
+      "de_xuat": "Thêm heading cho các bước lập luận: vì sao AI tự điền → đối chiếu từng con số → câu chưa có thông tin thì hỏi quản lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Giờ mở cửa: ghi đủ từng khung giờ và ngày nghỉ.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list ngay sau flow lặp lại nội dung bước 1 của flow (giờ, cách đặt hẹn, cách đổi lịch) và câu \"cần hỏi quản lý\" đã có ở paragraph và flow bước 2; ba khối liền nhau nói cùng một việc.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc biến nó thành một ghi chú mẫu cụ thể (ba dòng thật) để aiLab bám vào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].label",
+      "quote": "Lưu ý: tên riêng và số điện thoại",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn nhắc \"tên riêng\" nhưng nội dung callout chỉ nói về số điện thoại.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành \"Số điện thoại AI viết ra phải là số thật\" hoặc bổ sung ý về tên riêng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_ai.text",
+      "quote": "AI viết \"Có, chúng tôi nhận đa số loại bảo hiểm\".",
+      "loai": "su-pham",
+      "vi_sao": "Cùng ý \"người bệnh đến một cánh cửa đóng\"/\"đến rồi mới biết\" lặp ở whyItMatters, aiLab, realWorldExample, quiz[3] và scenario; bài không có góc nào về hậu quả khác (vd. trả lời sai về bảo hiểm y tế làm người bệnh không mang thẻ).",
+      "nguon": null,
+      "de_xuat": "Giữ một ví dụ hậu quả mạnh nhất, thay các chỗ lặp bằng góc khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "AI không tự mở website của bạn nếu không được đưa vào — các trợ lý AI phổ biến ở 2026-11 (ChatGPT, Gemini, Copilot, Zalo AI) có tự tìm kiếm web theo mặc định không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab spotError với ghi chú thật và hai câu bịa (giờ Chủ nhật, chỗ đậu xe) luyện đúng kỹ năng đối chiếu từng dòng mà bài dạy.",
+  "giong_van": "Rõ, câu ngắn, tiếng Việt tự nhiên; nhưng chỉ một heading và nhiều khối lặp cùng một ý nên đọc như quy trình hơn là lập luận."
+}

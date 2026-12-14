@@ -1,0 +1,107 @@
+{
+  "slug": "mini-mot-sop-va-mot-mau-ban-giao-ca",
+  "id": 2164,
+  "unit": "L098-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "nhờ AI dựng SOP một trang và mẫu bàn giao bốn mục",
+      "loai": "su-pham",
+      "vi_sao": "Mini-dự án có hai sản phẩm nhưng 'mẫu bàn giao bốn mục' không bao giờ được cho thấy hay nói bốn mục là gì; chỉ SOP có mẫu (trong aiLab bị gập). Con số bốn cố định cũng va với quiz[4] (coi 'chỉ được có đúng bốn mục' là sai) và với bài 2 của chặng, nơi mục của mẫu suy ra từ những thứ từng bị sót.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code language text cho mẫu bàn giao mẫu (vd. việc dở, thay đổi đã làm, lô chờ kiểm, điều cần để ý) và bỏ chữ 'bốn' cứng, nói 'bắt đầu từ vài mục từng bị sót'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Mini-dự án này gồm những sản phẩm nào?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi nhớ lại phạm vi bài, không kiểm hiểu; ba nhiễu (báo cáo dài, bài thuyết trình, bảng đánh giá công nhân) không phải sai lầm thật mà người học mắc.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu áp dụng, vd. đưa một bản mẫu bàn giao và hỏi mục nào thừa/thiếu khi ca sau tiếp nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì AI chỉ làm đúng khi được giao hai tài liệu cùng một lúc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô căn cứ, loại ngay khi đọc; cùng với 'luôn phải dài đúng một trang' và 'quản đốc đã yêu cầu' biến câu thành chọn một. Đáp án đúng còn là phương án duy nhất không mở bằng 'Vì', và cụm 'Việc dở của SOP' khó hiểu.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật (vd. 'Vì SOP đã đủ để ca sau làm tiếp, mẫu bàn giao chỉ để báo cáo lên trên'); viết lại đáp án 'Vì ca sau cần biết việc còn dở và điều đã đổi, thứ SOP không chứa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[2]",
+      "quote": "Bước 3 - Làm đúng từng chữ tại máy, sửa bước thiếu và số bịa.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước lặp gần nguyên flow sections[4], diagram và summary.formula; list đứng liền closing.",
+      "nguon": null,
+      "de_xuat": "Bỏ list, hoặc thay bằng paragraph về cách đọc kết quả thử của ca kế (bao nhiêu câu hỏi lặp thì coi là xong).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vấn đề: chọn việc quá lớn thì không xong",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; aiLab là khối thực hành thứ hai nên bị gập vào 'Học sâu hơn', vì vậy mẫu SOP duy nhất của dự án phần lớn người học không thấy, và feynman ở sections[1] cũng bị gập.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước scenario và trước callout người thử; cân nhắc đưa mẫu SOP ra một khối code text trong thân bài (không chèn trước khối thực hành đầu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "kim chạm đúng mép ổ thoi khi kéo bánh xe tay",
+      "loai": "ky-thuat",
+      "vi_sao": "Dấu hiệu chỉnh kim được đưa làm mẫu 'ghi dấu hiệu nhìn thấy được' (lặp lại ở practicePrompt.explanation). Trên máy may một kim, mũi ổ thường được chỉnh đi sát qua phần lõm kim phía trên lỗ kim với khe hở rất nhỏ chứ không 'chạm'; câu có thể dạy một mô tả kỹ thuật sai.",
+      "nguon": null,
+      "de_xuat": "Nhờ người biết máy may công nghiệp xác nhận, hoặc đổi thành ví dụ trung tính ('mũi ổ đi qua ngay trên lỗ kim').",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Từ chối tất cả vì mẫu chỉ được có đúng bốn mục",
+      "loai": "quiz",
+      "vi_sao": "Bài tự đặt 'mẫu bàn giao bốn mục' ở flow, feynman và application, rồi quiz coi bám bốn mục là sai; người học làm đúng theo bài bị dạy ngược.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: thân bài nói số mục suy từ thứ từng sót, quiz giữ nguyên.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "kim chạm đúng mép ổ thoi khi kéo bánh xe tay — trên máy may công nghiệp một kim, dấu hiệu chỉnh độ cao kim/thời điểm ổ có phải là mũi ổ 'chạm' kim không, hay đi sát qua phần lõm phía trên lỗ kim?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ban-giao-ca-khong-sot-viec-bang-mot-trang",
+      "noi_dung": "Bài kia dựng mục của mẫu bàn giao từ những thứ từng bị sót ở các lần đổi ca, không cố định số mục; bài này nhiều lần nói 'mẫu bàn giao bốn mục' mà không nói bốn mục nào."
+    }
+  ],
+  "diem_manh": "Callout 'người thử phải là người chưa từng làm' giải thích đúng cơ chế người thạo tự lấp chỗ thiếu, và scenario cho hậu quả cụ thể của từng lựa chọn người thử.",
+  "giong_van": "Rõ, câu ngắn, ví dụ xưởng may sống động; nhưng phần lớn ý được nói ba bốn lần (diagram, flow, list, formula) và cả bài chỉ có một heading."
+}

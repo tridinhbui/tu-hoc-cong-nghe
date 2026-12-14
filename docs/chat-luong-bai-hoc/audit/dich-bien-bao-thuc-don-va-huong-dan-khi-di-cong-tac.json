@@ -1,0 +1,113 @@
+{
+  "slug": "dich-bien-bao-thuc-don-va-huong-dan-khi-di-cong-tac",
+  "id": 2386,
+  "unit": "L120-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.bad2.text",
+      "quote": "Túi của bạn hơi quá kích cỡ xách tay theo quy định hãng, và bạn phải trả phí tại cổng.",
+      "loai": "su-pham",
+      "vi_sao": "Ở nút s2 bản dịch đã rõ (\"Hành lý ký gửi tính thêm phí\") và bạn chỉ có túi xách tay - đúng tiêu chí \"khớp với điều bạn đã biết và không có chỗ mơ hồ\" mà câu mở đầu dạy là đủ để bấm. Kịch bản lại phạt lựa chọn đó bằng một hậu quả không liên quan tới dịch (kích cỡ túi theo quy định hãng bay), nên nó mâu thuẫn với chính quy tắc của bài và dạy \"luôn hỏi người kể cả khi đã rõ\". Bối cảnh cũng lẫn: máy bán vé đi \"ga trung tâm\" ở sân bay mà hậu quả lại là phí hành lý của hãng bay, \"trả phí tại cổng\".",
+      "nguon": null,
+      "de_xuat": "Đổi s2 thành một chỗ thật sự mơ hồ trên vé (ví dụ dòng điều kiện đổi vé dịch thành hai nghĩa), để nhánh \"bấm luôn\" sai vì bỏ qua chỗ mơ hồ chứ không vì một luật hãng bay ngoài màn hình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "AI trước hết đọc chữ trong ảnh, rồi mới dịch. Nếu bước đọc sai vì ảnh nghiêng hay nhoè thì bước dịch sai theo, và lỗi này không hiện ra trong bản dịch.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là toàn bộ phần \"cơ chế\" của bài và nó chỉ được nêu trong hai câu: không giải thích vì sao máy đoán thay vì báo không đọc được (mô hình luôn sinh ra chữ có xác suất cao nhất, kể cả khi đầu vào nhoè), cũng không nói khi nào lỗi đọc dễ xảy ra nhất (số 1/7, 0/8, chữ nhỏ, chữ viết tay). Mức T2 = 2: cơ chế nêu chứ chưa giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối giải thích vì sao bước đọc sai không lộ ra ở bước dịch, kèm một ví dụ con số bị đọc nhầm (vd. 18 thành 13) để người học biết soát chỗ nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Dịch biển báo, thực đơn và hướng dẫn khi đi công tác",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa dạy dịch thực đơn nhưng thân bài không có câu nào về thực đơn; nó chỉ xuất hiện ở realWorldExample. Rủi ro lớn nhất khi dịch thực đơn - thành phần gây dị ứng (đậu phộng, hải sản, gluten) bị dịch thiếu hoặc dịch chung chung - không được nhắc, trong khi callout có nhắc thuốc và pháp lý cùng mức \"sức khoẻ\".",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout hoặc flow một dòng: món ăn khi có dị ứng thuộc nhóm phải hỏi người phục vụ, vì bản dịch tên món thường bỏ thành phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Tình huống: mười phút trước giờ bay",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn tình huống; đoạn ngay dưới nó không kể tình huống mà nêu cơ chế. Khối feynman (trực giác duy nhất của bài) ở sections[1] bị dời vào mục gập 'Học sâu hơn', nên phần người học thấy đi thẳng từ lead sang heading, paragraph, flow mà không có lớp trực giác; đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề (vd. \"Máy đọc sai thì bản dịch sai theo, mà không báo\", \"Dòng nào phải soát: tiền, ngày, điều kiện huỷ\") và đưa một câu trực giác ngắn lên đoạn đầu thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Chụp rõ, nói rõ việc cần làm, soát dòng tiền, và hỏi người khi còn mơ hồ.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một chuỗi bốn bước xuất hiện ở diagram, flow, keyTakeaways, summary.formula và closing[0]; closing chép lại quy trình thay vì thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing[0] thành một góc nhìn mới, ví dụ: bản dịch giúp bạn hiểu, nhưng người chịu hậu quả khi bấm sai vẫn là bạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Dòng chào mừng ở đầu màn hình khi bạn tới gần máy",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của câu này (dòng chào mừng, tên công ty vận hành, chọn ngôn ngữ) bị loại ngay không cần học bài; tương tự quiz[4].options[0] \"Yêu cầu dịch sang đúng ba ngôn ngữ phổ biến nhất hiện nay\" và quiz[0].options[3] \"Chụp lúc đang đi để kịp dịch mà không mất thêm thời gian\". Không phải sai lầm người học thật sự mắc (AGENTS.md luật 3), nên quiz đo phán đoán thông thường hơn là bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật: \"dòng ghi số ga / số tuyến vì đã có trên bản đồ\", \"dòng loại vé (một chiều/khứ hồi) vì máy mặc định đúng\" - những dòng người học có lý do để bỏ qua.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "ở dòng nhỏ ghi \"phụ thu theo người\" bản dịch chỉ có hai chữ mơ hồ",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tự mâu thuẫn khi đọc: nếu dòng nhỏ đã \"ghi phụ thu theo người\" (nghĩa đã biết) thì không rõ \"hai chữ mơ hồ\" là gì, và kết luận \"đó là phí dịch vụ\" lại là nghĩa khác \"phụ thu theo người\".",
+      "nguon": null,
+      "de_xuat": "Viết: \"ở dòng nhỏ cuối menu, bản dịch chỉ ra hai chữ 'phụ thu'. Anh hỏi nhân viên và biết đó là phí dịch vụ 10% tính theo đầu người.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[0][2]",
+      "quote": "Đọc chữ trong ảnh, rồi mới dịch",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình hai bước đọc-rồi-dịch đúng với ứng dụng dịch ảnh kiểu OCR + máy dịch, nhưng các mô hình chat đa phương thức xử lý ảnh trực tiếp chứ không qua một bước OCR tách riêng. Hệ quả bài rút ra (ảnh nhoè thì bản dịch sai mà không báo) vẫn đúng, nhưng đây là đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu: \"dù công cụ làm hai bước hay một, ảnh nhoè vẫn làm nó đoán\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "\"Khi không đọc được, máy vẫn viết ra câu nghe hợp lý thay vì báo lỗi.\" (sections[5].text) — có đúng với các ứng dụng dịch ảnh phổ biến ở 2026-11 không, hay một số đánh dấu/bỏ trống vùng không nhận được chữ?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab lắp yêu cầu dịch cho thấy rõ khác biệt giữa \"dịch giúp\" và một yêu cầu nêu mục tiêu, có phản hồi minh hoạ cả trường hợp AI tự thêm ưu đãi không có trong ảnh.",
+  "giong_van": "Câu ngắn, tự nhiên, dễ đọc; nhưng mạch bài là một quy trình được nhắc lại ở năm vị trí, và heading duy nhất là nhãn tình huống."
+}

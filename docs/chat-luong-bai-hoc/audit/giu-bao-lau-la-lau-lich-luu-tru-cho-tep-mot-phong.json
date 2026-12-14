@@ -1,0 +1,117 @@
+{
+  "slug": "giu-bao-lau-la-lau-lich-luu-tru-cho-tep-mot-phong",
+  "id": 2714,
+  "unit": "L153-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Bốn cột đầu trả lời được các câu: giữ cái gì, vì sao, ai quyết, khi nào xem lại.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí ('Bốn cột đầu' = bộ cột của phương án đầu, đúng như tác giả viết với correct: 0 trong lib/ai-work-lessons/s65-c.ts). Hiện bản dựng tình cờ vẫn để đáp án ở chỉ số 0, nhưng balanceLessonQuizzes có thể đảo; khi đó lời giải trỏ sang bộ cột sai.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Bộ loại tệp – mục đích – người phụ trách – mốc xem lại trả lời được…'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[0].expr",
+      "quote": "x * perYear * (100 - deleted) / 100",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình biểu đồ sai cơ chế bài dạy: 'xoá theo lịch' chỉ làm giảm hệ số góc, đường vẫn tăng tuyến tính mãi (400 tệp/năm, xoá 90% vẫn lên 400 ở năm 10). Một lịch lưu trữ thật xoá tệp quá hạn nên tồn kho chững lại ở mức tệp/năm × số năm giữ (vd. giữ 2 năm → đứng ở 800). Biểu đồ không cho thấy điểm dừng, đúng điều bài muốn dạy ('Giữ phải có lý do và điểm dừng').",
+      "nguon": null,
+      "de_xuat": "Thêm tham số 'Số năm giữ' R và dùng expr dạng min(x, R) * perYear, so sánh với đường x * perYear khi không có lịch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một lịch lưu trữ không cần phức tạp: loại tệp, mục đích giữ, người phụ trách và mốc xem lại.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ nêu bốn cột mà không giải thích vì sao giữ thừa là rủi ro (mỗi tệp thêm là thêm chỗ rò rỉ, thêm việc khi người dùng hỏi dữ liệu của họ ở đâu) hay nguyên tắc 'lưu trữ có thời hạn' của quy định dữ liệu cá nhân; cơ chế chỉ được nêu ở subtitle và realWorldExample.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối: vì sao 'để đó cho chắc' tăng rủi ro theo thời gian, và vì sao thời hạn tối thiểu (pháp lý) khác với thời hạn tối đa (không còn mục đích).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Bài sau: dữ liệu của khách hàng, nhân viên và người bên ngoài.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài kế tiếp trong chặng (id 2715) là 'Xoá thật sự: bản sao trong thư mục, email và thùng rác', không phải bài về dữ liệu khách hàng, nhân viên và người bên ngoài; câu nối chỉ sai chỗ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bài sau: khi đã quyết định xoá, làm sao xoá hết mọi bản sao.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Không đổi, vì dung lượng tệp nhỏ không ảnh hưởng gì",
+      "loai": "quiz",
+      "vi_sao": "Câu tính 400 × 5 là phép nhân hiển nhiên, nhiễu 'Không đổi…' và '400 tệp, vì tệp cũ tự động hết hạn' bị loại ngay; câu không kiểm được hiểu biết về lịch lưu trữ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu áp dụng: có lịch giữ 2 năm thì sau 5 năm còn bao nhiêu tệp (800 = 400 × 2), nhiễu là 2.000 (quên xoá), 1.200 (giữ 3 năm)…",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Mục đích: để đó; người phụ trách: không ai; mốc xem lại: không có",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của câu luyện tập đều rỗng hoặc tự phủ định, đáp án đúng dài gấp đôi và là phương án duy nhất có nội dung; câu luyện tập không phân biệt được người hiểu và người đoán.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu gần đúng: có đủ cột nhưng mốc xem lại là 'khi ổ đầy', hoặc tự điền 'thời hạn pháp lý: 3 năm' không nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Dòng đầu có mục đích, người chịu trách nhiệm, mốc xem lại cụ thể",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí ('Dòng đầu'); practicePrompt không bị đảo nên hiện đúng, nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Dòng có trưởng nhóm tuyển dụng và mốc 6 tháng…'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Bước 1: liệt kê loại tệp có dữ liệu cá nhân của phòng (ứng viên, khách, hợp đồng, bảng lương, ảnh giấy tờ).",
+      "loai": "bien-tap",
+      "vi_sao": "List năm bước lặp lại diagram, paragraph ở sections[3], application.message và summary.formula; cùng một quy trình xuất hiện bốn lần mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ quy trình ở một chỗ (flow có detail giải thích vì sao từng bước), các trường khác thêm ý mới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python ở hai đầu mọi thanh trượt (perYear 50/1000, deleted 0/90, x 1/10): hữu hạn, không NaN; với perYear=400, deleted=0, x=5 ra 2.000 khớp quiz[4]. Mô hình tuyến tính là vấn đề sư phạm, ghi ở findings."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách đúng 'thời hạn pháp lý thì hỏi pháp chế' khỏi việc người học tự làm được, và aiLab dạy chặn AI bịa thời hạn.",
+  "giong_van": "Rõ và tự nhiên nhưng một heading nhãn, quy trình lặp ở nhiều trường, biểu đồ minh hoạ không cho thấy điểm dừng."
+}

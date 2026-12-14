@@ -1,0 +1,109 @@
+{
+  "slug": "du-an-dashboard-tu-lam-moi-tu-api",
+  "id": 1835,
+  "unit": "L078-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Trong kho thông tin xác thực của n8n, hoặc thuộc tính của script",
+      "loai": "ky-thuat",
+      "vi_sao": "Script Properties của một script gắn với bảng tính hiện ra (kèm giá trị) trong Project Settings cho mọi người có quyền sửa bảng tính, và có thể đi theo bản sao. Bài trình bày nó như kho bí mật ngang với credentials của n8n, trong khi chính lý do bài loại \"ô ẩn\" và \"trong mã\" (ai có quyền là xem được) cũng áp dụng cho nó với người có quyền sửa. Người học có thể chia sẻ quyền sửa sheet và tưởng khoá vẫn kín.",
+      "nguon": null,
+      "de_xuat": "Ghi giới hạn: Script Properties tách khoá khỏi mã và khỏi ô, nhưng mọi người có quyền sửa script vẫn xem được; muốn kín hơn thì đặt script ở dự án riêng hoặc dùng User Properties/Secret Manager.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].code",
+      "quote": ".appendRow([new Date(), data.base_code, data.rates.VND]);",
+      "loai": "ma",
+      "vi_sao": "Lead hứa \"dùng lại mọi chốt chặn của bài 4\", nhưng mã ghi thêm dòng không kiểm ngày đã có chưa: chạy lại (thủ công sau lỗi, hoặc trình kích hoạt trùng) ghi hai dòng cùng ngày. Đã chạy với mock: hai lần gọi → 2 dòng giống nhau. Dashboard sẽ vẽ trùng điểm, và tiêu chí \"5 ngày có đủ 5 dòng\" bị sai lệch.",
+      "nguon": null,
+      "de_xuat": "Thêm kiểm tra dòng cuối có cùng ngày thì bỏ qua (chốt chống gửi trùng của bài 4), và nói điều này trong caption.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[5]",
+      "quote": "Bước 6 - Bật thông báo khi lỗi về hộp thư nhóm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với Apps Script (mã mẫu của bài), email lỗi do Google gửi chỉ tới chủ trình kích hoạt, không đặt được sang hộp thư nhóm; chú thích trong mã \"lỗi => Google gửi email báo\" cũng không nói ai nhận và theo lịch nào (mặc định tóm tắt hằng ngày).",
+      "nguon": null,
+      "de_xuat": "Nói rõ người nhận và tần suất mặc định; muốn về hộp thư nhóm thì bắt lỗi và gửi MailApp tới địa chỉ nhóm.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].caption",
+      "quote": "Apps Script cho bước 4-5, gắn với trình kích hoạt theo giờ mỗi ngày. Khoá đọc từ Script Properties, không nằm trong mã.",
+      "loai": "ma",
+      "vi_sao": "Caption tả lại mã thay vì nói đầu ra hoặc vì sao; không cho thấy một dòng được ghi trông thế nào (vd. [ngày, \"USD\", 25350]) hay điều gì xảy ra khi throw. Chuẩn mục 4.2-4.3.",
+      "nguon": null,
+      "de_xuat": "Caption nêu đầu ra: \"mỗi lần chạy thêm đúng một dòng [ngày, USD, 25350]; thiếu rates.VND thì ném lỗi và sheet không đổi\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Nối một API vào bảng tính theo lịch là bước từ \"chép số mỗi sáng\" sang \"mở dashboard là thấy\".",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"chép số mỗi sáng\" lặp ở whyItMatters, sections[2], realWorldExample, feynman.intro, summary.keyIdea và closing - sáu lần, gần cùng câu.",
+      "nguon": null,
+      "de_xuat": "Giữ ở sections[2]; các trường sau thêm góc nhìn khác (vd. lịch sử 90 ngày, ngày thiếu hiện rõ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "API trả về gì",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn (\"API trả về gì\", \"Từng bước\", \"Xong là khi…\"); cơ chế vì sao Looker Studio có độ trễ cache chỉ có ở practicePrompt, không ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề và đưa một câu về độ tươi dữ liệu (data freshness) vào thân bài, vì tiêu chí \"xong\" đòi dashboard làm mới được.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] code",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -m json.tool: JSON hợp lệ; 21 Sep 2026 đúng là thứ Hai. Đường dẫn rates.VND = 25350 khớp quiz[1]."
+    },
+    {
+      "where": "sections[8] code",
+      "ket_qua": "khop",
+      "ghi_chu": "node --check qua; chạy với mock PropertiesService/UrlFetchApp/SpreadsheetApp: ghi [Date, \"USD\", 25350]; thiếu rates.VND và mã 429 đều ném lỗi, không ghi dòng; chạy hai lần ghi hai dòng trùng."
+    },
+    {
+      "where": "sections[11] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "mission firstGet có trong lib/tools/mission-ids.json."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Apps Script có thuộc tính của script (Script Properties) — người có quyền sửa bảng tính có xem được giá trị Script Properties trong Project Settings không, và chúng có đi theo bản sao bảng tính không?",
+    "lỗi => Google gửi email báo — email lỗi trình kích hoạt gửi tới ai và mặc định theo tần suất nào?",
+    "Looker Studio giữ dữ liệu lưu đệm (cache) một thời gian — độ tươi dữ liệu mặc định cho nguồn Google Sheets 2026-11 là bao lâu?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mạch API → JSON → đường dẫn trường → Apps Script → sheet dạng dài → Looker Studio rõ ràng, có câu quiz đọc đường dẫn JSON và mã mẫu kiểm lỗi trước khi ghi.",
+  "giong_van": "Câu gọn, thuật ngữ Anh giữ đúng chỗ (cache, Script Properties, HTTP Request); feynman cuốn sổ nhiệt độ dễ hiểu nhưng nằm trong mục gập."
+}

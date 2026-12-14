@@ -1,0 +1,138 @@
+{
+  "slug": "khi-nao-nen-dung-toi-uu",
+  "id": 158,
+  "unit": "L010-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Cải thiện nằm hoàn toàn dưới ngưỡng ấy không tạo ra giá trị nào",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá là khẳng định tuyệt đối, nhưng chính lời giải viết 'Ngoại lệ duy nhất là khi thao tác ấy được nhân lên nhiều lần', và đoạn sections[2] cũng nói thao tác lặp một nghìn lần thì 'rất đáng làm'. Cải thiện dưới ngưỡng cảm nhận còn có giá trị qua chi phí hạ tầng (bài kế tiếp dạy đúng điều đó). Vì vậy nhiễu 'vẫn có giá trị nhưng rất khó đo lường được' bảo vệ được - người hiểu bài bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Một cải thiện chỉ xảy ra đơn lẻ và nằm dưới ngưỡng thì người dùng không nhận ra, nên giá trị phải đến từ số lần lặp hoặc chi phí'; sửa keyTakeaways[2] cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Khi kỹ thuật tối ưu đó dễ áp dụng và không tốn quá nhiều thời gian",
+      "loai": "quiz",
+      "vi_sao": "Khung quyết định của chính bài là lợi ích so với chi phí (diagram: 'So với chi phí: độ phức tạp thêm vào và rủi ro'). Một cải thiện nhỏ mà gần như không tốn chi phí thì đáng làm theo đúng khung đó, nên nhiễu này cũng đúng với câu hỏi 'Khi nào một cải thiện nhỏ vẫn rất đáng làm?'.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm thật, ví dụ 'Khi nó làm phần trăm cải thiện trên bảng theo dõi tăng rõ' hoặc 'Khi nó nằm trong mã vừa viết nên sửa ngay cho tiện'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Dưới ngưỡng người dùng cảm nhận được thì cải thiện thêm không tạo giá trị.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: bỏ qua thao tác lặp (chính bài nêu), mã máy chủ ảnh hưởng chi phí/thông lượng, và tác động cộng dồn khi nhiều bước nối tiếp nhau trong một tương tác. Bài cũng không nêu ngưỡng cảm nhận là bao nhiêu (khoảng 100 ms) trong thân bài, chỉ xuất hiện trong một phương án nhiễu của câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Nêu con số ngưỡng (khoảng 100 ms cho phản hồi một cú bấm) và ba điều kiện khiến cải thiện dưới ngưỡng vẫn đáng: lặp nhiều lần, cộng dồn trong chuỗi, giảm chi phí máy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Với một cú bấm đơn lẻ, không người dùng nào phân biệt được.",
+      "loai": "ky-thuat",
+      "vi_sao": "'không người dùng nào' là tuyệt đối; nghiên cứu về độ trễ cho thấy với tương tác trực tiếp người dùng nhận ra chênh lệch dưới 100 ms. Với cú bấm thì 90 và 40 ms thường đều được cảm nhận là tức thì, nhưng cần nói là 'thường'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'thường được cảm nhận là tức thì như nhau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Phần trăm nói dối",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; sau đó conceptTable, callout, đoạn ngoại lệ, scenario, chart, closing nối nhau không có mệnh đề dẫn. Không dạy bước đo trước khi tối ưu (profiling), không nêu vì sao độ phức tạp tốn chi phí lâu dài - chỉ khẳng định 'trả dần trong nhiều năm'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading thứ hai và thứ ba thành mạch ('Chi phí thật nằm ở người đọc mã sau', 'Viết điểm dừng trước khi bắt đầu') và một đoạn giải thích cơ chế chi phí độ phức tạp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Chặng này đã dạy nhiều cách làm hệ thống nhanh hơn. Bài này về câu hỏi quan trọng không kém: khi nào thì nhanh hơn không còn đáng giá nữa.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters gần như trùng nguyên câu với lead ('Cả chặng này nói về cách làm nhanh hơn. Bài này về câu hỏi ngược lại...'); callout 'Viết điểm dừng ra trước' trùng gần nguyên văn quiz[3].explanation; 'trả dần trong nhiều năm bởi những người chưa tham gia quyết định' lặp ở conceptTable, practicePrompt, quiz[2], scenario.",
+      "nguon": null,
+      "de_xuat": "Viết whyItMatters theo góc hệ quả cho người học (ví dụ một tuần công tiêu vào 50 ms không ai thấy).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Vì nó làm mọi thay đổi và mọi lần sửa lỗi về sau tốn kém hơn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng của practicePrompt và của quiz[2] gần như cùng một câu; hai câu hỏi kiểm cùng một ý.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[2] sang một tình huống chẩn đoán (ví dụ chọn giữa hai bản tối ưu theo chi phí bảo trì).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].series[1].label",
+      "quote": "Mốc một giờ công (3.600 giây)",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ so thời gian máy/API tiết kiệm được với một 'giờ công', nhưng thời gian phản hồi API chỉ thành giờ công khi có người ngồi chờ; caption không nói điều kiện đó.",
+      "nguon": null,
+      "de_xuat": "Ghi trong caption: chỉ quy ra giờ công khi có người chờ kết quả; với tác vụ nền thì so với chi phí máy.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Nhanh hơn mười lăm phần trăm, không ai sửa nổi",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là kịch bản chung không có nguồn, và chính câu này lặp lại ở closing.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp có thật hoặc bỏ con số giả định.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] chart",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã; biểu thức chart save*x/1000 và 3600 không có NaN/Infinity trong miền x 0-100000, save 5-60."
+    },
+    {
+      "where": "sections[6].nodes.tinh_toan.text",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 50 ms × 40 lần = 2 giây; (90-40)/90 = 55,6% khớp 'giảm 55%'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chi-phi-ha-tang-nhu-mot-chi-so",
+      "noi_dung": "Bài 159 dạy rằng lãng phí hiệu năng trên hạ tầng thuê là khoản chi hằng tháng, tức cải thiện không ai cảm nhận vẫn có giá trị bằng tiền; bài này khoá 'không tạo ra giá trị nào' cho cải thiện dưới ngưỡng cảm nhận."
+    }
+  ],
+  "diem_manh": "Phép tính 'mili giây × số lần' và kịch bản API kế toán 90→40 ms cho người học một công cụ quyết định cụ thể thay vì khẩu hiệu.",
+  "giong_van": "Rõ và gọn, nhưng chỉ một heading, nhiều câu tuyệt đối ('không người dùng nào', 'không tạo ra giá trị nào') và cùng ý lặp ở whyItMatters/lead/callout/quiz."
+}

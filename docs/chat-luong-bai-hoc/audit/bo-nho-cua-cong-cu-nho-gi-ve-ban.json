@@ -1,0 +1,115 @@
+{
+ "slug": "bo-nho-cua-cong-cu-nho-gi-ve-ban",
+ "id": 2247,
+ "unit": "L106-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[3].text",
+   "quote": "Loại thứ hai là ghi nhớ giữa các cuộc: một số công cụ lưu vài điều về bạn để dùng lần sau.",
+   "loai": "ky-thuat",
+   "vi_sao": "Bài dạy bộ nhớ như một danh sách ghi nhớ xem/xoá được, và mọi câu quiz, scenario, application đều quy về 'xoá ở phần quản lý ghi nhớ và kiểm lại danh sách'. Với ít nhất một công cụ lớn (ChatGPT có cả 'saved memories' lẫn tham chiếu lịch sử trò chuyện), chi tiết có thể đến từ chính cuộc trò chuyện cũ chứ không nằm trong danh sách; xoá dòng ghi nhớ mà không xoá cuộc cũ hoặc tắt tham chiếu lịch sử thì chi tiết vẫn có thể quay lại. Người học làm đúng bài vẫn không gỡ được thông tin.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu: ghi nhớ có thể đến từ danh sách đã lưu hoặc từ các cuộc trò chuyện cũ; muốn gỡ hẳn thì xoá cả cuộc chứa chi tiết đó và xem tuỳ chọn tắt bộ nhớ/trò chuyện tạm thời. Tra tài liệu hiện hành trước khi viết.",
+   "muc_do": "High",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].explanation",
+   "quote": "Nhắn nó quên chỉ là một câu nói trong khung chat.",
+   "loai": "thoi-diem",
+   "vi_sao": "Ở một số công cụ, bảo công cụ quên trong khung chat thực sự kích hoạt xoá ghi nhớ đã lưu; câu này nói quá. Câu mở đầu lại viết thận trọng hơn ('chưa chắc xoá gì'), nên hai chỗ không cùng mức.",
+   "nguon": null,
+   "de_xuat": "Viết: 'Nhắn nó quên có thể có tác dụng ở một số công cụ, nhưng chỉ danh sách ghi nhớ cho bạn bằng chứng.'",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].left.label",
+   "quote": "Kể ít, nhớ ít",
+   "loai": "su-pham",
+   "vi_sao": "Khối list (sections[5]) và comparison (sections[6]) đứng liền nhau không có paragraph nối - vi phạm luật hình dạng 1; bài chỉ có một heading nên phần flow → list → comparison → callout đọc như chuỗi liệt kê.",
+   "nguon": null,
+   "de_xuat": "Thêm paragraph giữa list và comparison nói vì sao mức 'cân nhắc kỹ' phụ thuộc vào việc bạn có xem lại được không; thêm heading mệnh đề trước list.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].nodes.bad_all.text",
+   "quote": "An toàn hơn, nhưng lần sau bạn phải giới thiệu lại mình từ đầu",
+   "loai": "su-pham",
+   "vi_sao": "Xoá toàn bộ ghi nhớ là lựa chọn riêng tư hợp lệ và chính nhánh này thừa nhận 'an toàn hơn', nhưng bị gắn ending bad; dạy người học rằng chọn riêng tư tối đa là sai.",
+   "nguon": null,
+   "de_xuat": "Đổi nhánh này thành ending trung tính hoặc thay lựa chọn bằng sai lầm thật (vd. 'xoá dòng gia đình nhưng giữ dòng đang tìm việc mới').",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[2]",
+   "quote": "Bộ nhớ RAM của máy tính bạn đang dùng",
+   "loai": "quiz",
+   "vi_sao": "Câu định nghĩa với các nhiễu gần như vô lý ('danh sách câu hỏi không được phép hỏi', 'bản sao mọi cuộc trò chuyện của mọi người dùng'); đáp án đoán được không cần đọc bài.",
+   "nguon": null,
+   "de_xuat": "Đổi sang câu chẩn đoán: vd. phân biệt nhớ trong một cuộc (cửa sổ ngữ cảnh) với ghi nhớ giữa các cuộc, hoặc 'công cụ tự học lại mô hình từ những gì bạn kể' làm nhiễu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "subtitle",
+   "quote": "Như một cuốn sổ tay của người phục vụ quen: bạn có quyền xem và xoá dòng nào không muốn ghi.",
+   "loai": "bien-tap",
+   "vi_sao": "subtitle và summary.keyIdea gần trùng nguyên câu; oneLiner của feynman và closing nhắc lại cùng hình ảnh lần thứ ba, thứ tư.",
+   "nguon": null,
+   "de_xuat": "Viết lại keyIdea thêm góc nhìn mới, vd. 'Ghi nhớ là chữ được chèn sẵn vào cuộc trò chuyện sau - bạn kiểm được nó vì nó nằm ở chỗ xem được.'",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Hai loại nhớ hay bị lẫn",
+   "loai": "su-pham",
+   "vi_sao": "Bài không giải thích cơ chế: ghi nhớ không làm mô hình 'học' mà là ghi chú được đưa lại vào ngữ cảnh cuộc sau; không phân biệt ghi nhớ với việc dữ liệu được giữ/dùng huấn luyện (bài 18), cũng không nêu trò chuyện tạm thời hay tắt bộ nhớ như cách kiểm soát.",
+   "nguon": null,
+   "de_xuat": "Thêm 2-3 câu nối với bài 6: ghi nhớ là vài dòng được đặt sẵn lên 'chiếc bàn'; xoá ghi nhớ khác với dữ liệu nhà cung cấp lưu (bài 18).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "openingOptions[2]",
+   "quote": "Xoá tài khoản ngay, vì chắc chắn mọi công cụ đều nghe lén",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu cực đoan, kèm đáp án đúng dài gấp đôi các nhiễu - lộ đáp án qua độ dài.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật như 'Xoá cuộc trò chuyện hôm nay là đủ để nó quên'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "Loại thứ hai là ghi nhớ giữa các cuộc: một số công cụ lưu vài điều về bạn để dùng lần sau. — Ở 2026-11, ChatGPT/Claude/Gemini có dùng lại cả lịch sử trò chuyện (không hiện thành danh sách) không, và xoá dòng ghi nhớ có gỡ được chi tiết khỏi các cuộc cũ không?",
+  "Nhắn nó quên chỉ là một câu nói trong khung chat. — Các công cụ lớn có xoá ghi nhớ khi người dùng yêu cầu quên trong khung chat không?",
+  "Một số công cụ có tính năng bộ nhớ, lưu lại vài thông tin về bạn giữa các cuộc trò chuyện. — Ở 2026-11 đây là 'một số' hay đã là mặc định ở đa số công cụ phổ biến, và mặc định bật hay tắt?"
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Callout 'Cần kiểm tra' thẳng thắn nói giới hạn của bài, và bảng nên/cân nhắc/không nên kể cụ thể, dùng được ngay.",
+ "giong_van": "Câu ngắn, giọng gần gũi, không dịch tự chế; nhưng một heading cho cả bài và hình ảnh sổ tay lặp bốn lần."
+}

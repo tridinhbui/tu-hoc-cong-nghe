@@ -1,0 +1,111 @@
+{
+  "slug": "bien-ban-hop-tu-ban-ghi-chu-roi",
+  "id": 2046,
+  "unit": "L086-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Dòng thứ hai bịa 'cuối tuần này', dòng thứ ba đổi việc và đổi người, dòng thứ tư đổi 'lo hợp đồng' thành 'soạn hợp đồng mới'",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí. Trong tệp đã dựng, phương án đổi việc và đổi người ('xem lại hợp đồng | cả nhóm') nằm ở vị trí 1, 'cuối tuần này' ở vị trí 2, còn vị trí 3 là chính đáp án đúng - nên 'dòng thứ ba đổi việc và đổi người' giờ trỏ vào đáp án đúng, mâu thuẫn với câu mở đầu của lời giải.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án theo nội dung: \"Dòng ghi 'cuối tuần này' bịa hạn, dòng 'cả nhóm' đổi cả việc lẫn người, dòng 'soạn hợp đồng mới' đổi nghĩa việc.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Bổ sung ngân sách | chưa rõ | chưa rõ (chị Hoa hỏi, chưa có số)",
+      "loai": "su-pham",
+      "vi_sao": "Câu trả lời mẫu 'tốt' tự biến câu hỏi của chị Hoa thành một việc tên 'Bổ sung ngân sách' - đúng kiểu suy diễn mà bài dạy phải tránh; ghi chú chỉ nói chị Hoa hỏi và chưa có số.",
+      "nguon": null,
+      "de_xuat": "Ghi thành câu hỏi mở: 'Ngân sách: chị Hoa hỏi, chưa có số - chưa ai nhận trả lời'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "nó có xu hướng điền cho trọn vẹn",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao AI lấp chỗ trống chỉ được nêu, không giải thích (mô hình sinh văn bản nghe hợp lý nhất, chữ 'đầy đủ' trong yêu cầu đẩy nó tới việc điền). Đây là ý trung tâm của cả chặng nhưng chỉ có một câu.",
+      "nguon": null,
+      "de_xuat": "Thêm hai câu cơ chế: AI viết tiếp chữ có khả năng nhất trong ngữ cảnh, nên một ô 'Hạn' bỏ trống trong bảng gần như luôn được lấp; cho phép ghi 'chưa rõ' là đưa cho nó một lựa chọn có khả năng cao hơn bịa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: ghi chú chỉ bạn đọc được",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; flow, list, aiLab, callout, scenario nối nhau không có heading dẫn lập luận, nên đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước list ('Mỗi cột có một dấu hiệu nhận ra trong ghi chú') và trước callout ('Cụm từ AI hay tự thêm').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Chữ 'demo' là tiếng Anh nên AI chưa hiểu và phải hỏi lại người soạn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, không phải sai lầm người học thật sự mắc; cùng loại với 'cảm nghĩ của người ghi' ở quiz[0] và 'giọng trang trọng nhất' ở quiz[2]. Câu bốn phương án thành câu hai-ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Chỉ sai vì 17/10 không phải thứ Năm; nếu ngày đúng thì dòng này ổn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Cho AI khuôn bốn cột: quyết định, việc, người, hạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'khuôn bốn cột' lặp ở diagram[1], summary.formula, explanation, realWorldExample, feynman và aiLab mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại takeaway theo góc khác, vd. vì sao bốn cột: thiếu cột nào là thấy ngay chỗ trống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Biên bản là món đã nấu từ ghi chú: chỗ thiếu thì báo thiếu, đừng thêm nguyên liệu lạ.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối feynman (nằm trong mục gập) đứng trước heading đầu tiên và lặp gần nguyên ý của subtitle 'Ghi chú là nguyên liệu, biên bản là món đã nấu'.",
+      "nguon": null,
+      "de_xuat": "Bỏ trùng với subtitle hoặc dùng feynman để giải thích cơ chế điền chỗ trống.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chỉ bản đầu giữ đúng trạng thái",
+      "loai": "bien-tap",
+      "vi_sao": "practicePrompt gọi phương án theo vị trí ('bản đầu', 'bản thứ hai'...). practicePrompt không bị đảo nên hiện vẫn khớp, nhưng dễ vỡ khi sửa thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung ('bản ghi giá còn chờ, demo chưa chốt').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài bám sát một kỹ năng rất cụ thể - giữ dấu hỏi và ghi 'chưa rõ' - với aiLab có ba bản trả lời cho thấy rõ hậu quả của từng phần prompt bị thiếu.",
+  "giong_van": "Câu ngắn, ví dụ ghi chú tiếng Việt tự nhiên; nhưng chỉ một heading nên nghe như chuỗi khối hơn là một lập luận, và ý 'bốn cột' lặp ở quá nhiều trường."
+}

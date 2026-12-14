@@ -1,0 +1,106 @@
+{
+  "slug": "chon-nam-con-so-quan-trong-nhat-cho-trang-dau",
+  "id": 2651,
+  "unit": "L147-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].responses[0].text",
+      "quote": "Đề xuất giữ 5 số, còn lại xuống trang phụ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phản hồi mẫu chỉ ghép được bốn chỉ số ('Ngày từ lần mua cuối', 'Giá trị đơn gần nhất', 'Số đơn mỗi người tuần này', 'Doanh thu so với tuần trước') rồi đề xuất giữ 5; và 4 ghép + 3 + 16 không ghép = 23, thiếu 7 trong 30 chỉ số. Phản hồi 'đúng' của aiLab tự mâu thuẫn số học ngay ở khối dạy kỹ năng soát lý do.",
+      "nguon": null,
+      "de_xuat": "Cho phản hồi ghép đủ năm số và ghi rõ nhóm 'trùng ý đã gộp' (ví dụ sáu cột doanh thu gộp thành một) để tổng ra 30.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Nếu thật sự khác nghĩa, như doanh thu và tiền thực thu, thì giữ cả hai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi đặt 'Doanh thu', 'Tổng bán', 'Tiền về' như ba tên có thể trùng ý, và đáp án dùng tiêu chí 'cùng dẫn tới một quyết định thì gộp'; lời giải lại đổi sang tiêu chí 'khác nghĩa thì giữ'. Doanh thu (ghi nhận) và tiền về (tiền thực thu) luôn khác nghĩa, nên hai tiêu chí cho hai kết luận khác nhau và bài không nói tiêu chí nào thắng.",
+      "nguon": null,
+      "de_xuat": "Dùng ba tên thật sự đồng nghĩa trong câu hỏi, hoặc nói rõ trong thân bài: khác nghĩa nhưng phục vụ cùng một quyết định thì vẫn chỉ cần một ô trên trang đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bảng tính của bạn có ba mươi cột và ai cũng bảo 'số nào cũng quan trọng'.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters (cả ba câu), trái chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thành trực giác/câu hỏi mở bài, không lặp whyItMatters.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Câu hỏi tốt hơn là 'số này giúp chọn việc gì?'.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chưa bao giờ giải thích vì sao là năm (giới hạn liếc vài giây, chỗ hiển thị) hay khi nào ba quyết định cần nhiều hơn năm số; cũng không nói khi nào nên giữ số không ghép được (số cảnh báo/sức khoẻ dữ liệu). Cơ chế ghép-bỏ-gộp chỉ được nêu thành bước.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích con số năm là quy ước theo chỗ và thời gian liếc, và trường hợp giới hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Viết ba quyết định của người xem ở đầu trang giấy.",
+      "loai": "bien-tap",
+      "vi_sao": "list bốn bước lặp lại flow sections[5] và diagram, rồi đứng liền closing (hai khối liệt kê liền nhau); bài chỉ có một heading 'Vấn đề' nên heading không thành dàn ý.",
+      "nguon": null,
+      "de_xuat": "Bỏ list, thêm heading mệnh đề trước flow và trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Chưa nói quyết định nào, nên AI chỉ đoán số 'quan trọng chung'",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu đều mở bằng 'Vì...', riêng đáp án không - dấu hiệu hình thức. Nhiễu 'Vì AI luôn chọn sai và không bao giờ nên nhờ việc này' và 'nên viết bằng tiếng Anh' gần với nhiễu vô nghĩa, bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thêm 'Vì' vào đáp án; thay nhiễu bằng sai lầm thật như 'Vì AI cần dữ liệu từng dòng chứ không chỉ tên cột'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "AI trả về năm chỉ số, trong đó có một chỉ số chị không có trong file.",
+      "loai": "quiz",
+      "vi_sao": "practicePrompt kiểm đúng ý của quiz[3] (AI thêm chỉ số không có trong file) và openingQuestion trùng quiz[0]; đánh giá lặp ý thay vì phủ bước gộp số trùng ý hay việc trả lời sếp 'sao có ô này'.",
+      "nguon": null,
+      "de_xuat": "Đổi practicePrompt sang ca hai chỉ số cùng phục vụ một quyết định theo hai cách khác nhau.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một trưởng nhóm bán hàng nhỏ có bảng ba mươi cột.",
+      "loai": "bien-tap",
+      "vi_sao": "company đã là 'Tình huống minh hoạ' mà description lại mở bằng đúng cụm đó; ví dụ là tình huống bịa lặp lại scenario và aiLab, không có ví dụ phần mềm/bảng thật.",
+      "nguon": null,
+      "de_xuat": "Bỏ cụm lặp ở đầu description; cân nhắc dùng một ví dụ bảng có tên cột cụ thể.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[4].responses[0].text", "ket_qua": "lech", "ghi_chu": "Đếm lại: 4 chỉ số ghép + 3 nêu tên + 16 'chỉ số khác' = 23, không phải 30; đề xuất giữ 5 trong khi chỉ ghép 4."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab dạy đúng ba phần của một prompt an toàn (bối cảnh quyết định, cho phép 'không ghép được', cấm thêm chỉ số ngoài danh sách) và quiz[3] kiểm được nhận diện số AI bịa.",
+  "giong_van": "Câu ngắn và tự nhiên, ví dụ vali dễ hiểu; nhưng lead chép whyItMatters, tiêu đề feynman 'Dashboard đơn giản hơn bạn nghĩ' trùng các bài cùng chặng, và các bước được kể ba lần (diagram, flow, list)."
+}

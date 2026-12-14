@@ -1,0 +1,124 @@
+{
+  "slug": "tong-ket-ky-su-truong-van-hanh",
+  "id": 1210,
+  "unit": "L047-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Việc đầu đòi hỏi một người vừa hiểu cái giá kỹ thuật của việc cắt",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí ('Việc đầu'). Thứ tự phương án do balanceLessonQuizzes đảo lúc dựng; hiện khớp là ngẫu nhiên, và trong thân bài cùng việc ấy là 'việc thứ tư'.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: 'Giữ những khoản không ai đo khỏi bị cắt đòi hỏi…'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì cơ cấu tổ chức thường tách bộ phận hạ tầng khỏi bộ phận sản phẩm nên thông tin bị đứt",
+      "loai": "quiz",
+      "vi_sao": "Đây chính là cơ chế thân bài mô tả (đội hạ tầng không quyết lượng cầu, đội sản phẩm không thấy hoá đơn, tài chính không đọc được) - tức nhiễu cũng đúng. Đáp án được khoá 'ba nhóm liên quan đều đang làm đúng việc của mình' lại không phải nguyên nhân, mà là điều kiện loại trừ cách giải thích 'có người làm sai'.",
+      "nguon": null,
+      "de_xuat": "Khoá vào nguyên nhân: 'Vì câu hỏi nằm giữa phạm vi của ba nhóm, không nhóm nào sở hữu nó', và viết lại nhiễu kia thành sai lầm thật (vd. 'Vì đội hạ tầng cấp thừa so với yêu cầu').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Lập một nhóm liên bộ phận gặp nhau định kỳ để rà soát chi phí và độ tin cậy",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Cách lập vai trò này hiệu quả nhất là gì?' không giới hạn bối cảnh, trong khi nhóm liên bộ phận (kỹ thuật - tài chính - sản phẩm) là mô hình FinOps được khuyến nghị rộng rãi. Thân bài chỉ nói 'Ở phần lớn công ty' và đưa ý kiến như sự thật; người hiểu thực hành ngành bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi ('Theo bài, bước đầu ít tốn kém nhất là gì?') hoặc nói trong lời giải vì sao nhóm liên bộ phận không thay được một người ngồi trong cuộc họp ngân sách.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "họ được mời vào cuộc trao đổi về ngân sách. Lập một vị trí mới thì chậm và thường tạo ra một người báo cáo về chi phí thay vì một người quyết định về nó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn trong bài về thẩm quyền: callout nói vai trò này là 'người quyết định về chi phí', nhưng list ở sections[2] nói vai trò 'đặt đánh đổi… thành lựa chọn rõ ràng cho người quyết định', và scenario để 'người duyệt' chọn phương án. Người học không biết vai trò này quyết hay chỉ đề xuất - trong khi quiz[0] dùng chính 'có thẩm quyền quyết định về ngân sách' làm nhiễu.",
+      "nguon": null,
+      "de_xuat": "Chọn một: vai trò đưa ra lựa chọn có giá và chịu trách nhiệm về con số, người duyệt quyết; sửa callout cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Tám bài trước là các công cụ. Bài này nói về việc ai cầm chúng",
+      "loai": "su-pham",
+      "vi_sao": "Bài tổng kết chặng nhưng không nối với nội dung tám bài trước (chi phí theo đơn vị việc, thời gian chuyển đi, ba tầng cam kết…) bằng nội dung; chỉ có một câu nhắc. Không gọi tên khái niệm ngành (FinOps, showback/chargeback, chi phí theo đơn vị) mà người học sẽ gặp.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph hoặc flow ánh xạ bốn việc của vai trò vào công cụ của từng bài trước trong chặng; nêu thuật ngữ FinOps, showback/chargeback.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vai trò này khác kiến trúc sư hệ thống ở chỗ nào?",
+      "loai": "quiz",
+      "vi_sao": "Gần trùng nguyên văn openingQuestion và cùng đáp án, nên một trong năm câu chấm điểm chỉ hỏi lại câu mở đầu. 'Vai trò này' mất ngữ cảnh ở /kiem-tra.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng (vd. một tình huống cắt ngân sách, hỏi ai phải trả lời), nêu rõ 'vai trò kỹ sư trưởng vận hành'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[1]",
+      "quote": "Cắt đều mọi khoản là điều xảy ra khi không ai đọc được hoá đơn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng câu xuất hiện ở closing, keyTakeaways[3] và list sections[9].items[2]; realWorldExample lặp ý paragraph sections[5] và feynman. Chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm góc nhìn (vd. vai trò này được đo bằng việc cuộc họp ngân sách hỏi ai trước khi cắt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Công ty đang gặp khó khăn về tài chính",
+      "loai": "quiz",
+      "vi_sao": "Chỉ thị cắt chi phí đều cũng thường là dấu hiệu công ty đang gặp khó về tài chính; lời giải không nói vì sao phương án này sai trong bối cảnh câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Cắt ĐỀU (thay vì cắt có chọn) là dấu hiệu của điều gì?' và nói trong lời giải rằng khó khăn tài chính giải thích việc cắt, không giải thích việc cắt đều.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chia hoá đơn theo lượng đo được là việc làm được ngay",
+      "loai": "ky-thuat",
+      "vi_sao": "Chia hoá đơn theo lượng dùng cần gắn nhãn tài nguyên và phân bổ phần dùng chung trước, thường cũng mất nhiều tuần và cần các đội đồng ý - lý do lời giải dùng để loại ba phương án kia.",
+      "nguon": null,
+      "de_xuat": "Viết 'là bước không cần ai đổi hành vi trước, và chỉ cần nhãn tài nguyên'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Lập một nhóm liên bộ phận gặp nhau định kỳ để rà soát chi phí và độ tin cậy — mô hình FinOps hiện hành (FinOps Foundation, 2026) có coi nhóm liên bộ phận là cách lập vai trò này được khuyến nghị không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lập luận 'khoảng trống tồn tại vì ba nhóm đều làm đúng việc của mình' được dựng rõ bằng paragraph, feynman (toà nhà và hoá đơn điện) và scenario cắt 15% có nhánh tốt cụ thể.",
+  "giong_van": "Giọng như người giải thích cho đồng nghiệp, câu ngắn; nhưng nhiều ý là khẳng định không có cơ chế và cùng vài câu lặp ở closing, keyTakeaways, list."
+}

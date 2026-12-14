@@ -1,0 +1,106 @@
+{
+  "slug": "du-lieu-cua-ban-co-dung-de-huan-luyen-khong",
+  "id": 2257,
+  "unit": "L107-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "'Huấn luyện' là việc dùng thêm dữ liệu để cải thiện nó.",
+      "loai": "su-pham",
+      "vi_sao": "Bài hỏi 'dữ liệu có bị dùng để huấn luyện không' nhưng không giải thích vì sao điều đó là rủi ro (nội dung có thể được người của nhà cung cấp đọc khi rà soát, có thể bị mô hình ghi nhớ và lộ ra), cũng không tách ba chuyện khác nhau: huấn luyện, lưu trữ bao lâu, ai đọc được. Ba câu hỏi này chỉ có trong feynman (mục gập), thân bài chỉ nêu định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau định nghĩa: ba câu hỏi riêng (dùng để huấn luyện, lưu bao lâu, ai đọc được) và vì sao tắt huấn luyện không trả lời hai câu sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Tìm trang điều khoản và cài đặt về dữ liệu của chính công cụ đó rồi đọc",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án 'bước đầu tiên' mâu thuẫn với chính bài: diagram và flow của bài đặt bước đầu là nhìn lại thứ định dán ('Nếu có, dừng lại'), callout nói quy định công ty đi trước, và scenario bad_paste cho thấy câu hỏi quyết định là công cụ đã được duyệt chưa. Với một hợp đồng khách hàng, người học đọc điều khoản xong vẫn không có quyền dán.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Trong các cách sau, cách nào cho bạn thông tin đáng tin về việc công cụ xử lý dữ liệu?', hoặc đổi đáp án thành kiểm quy định công ty và điều khoản trước khi dán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Nhìn lại thứ định dán: có tên, số, giá, điều khoản nhạy cảm không.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một quy trình xuất hiện ba lần: diagram (4 bước), flow sections[4] (5 bước) và list này (4 bước), cộng summary.formula. List đứng ngay trước closing: hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list cuối; flow đã có detail cho từng bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Huấn luyện là gì, nói gọn",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading, là nhãn; flow, aiLab, callout, comparison nối nhau không có heading hay đoạn chuyển nên đọc như chuỗi khối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ 'Tắt huấn luyện chưa phải là xoá' và 'Thứ không dán thì không cần đọc điều khoản'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Không cần đọc lại vì điều khoản một khi đã đọc thì không bao giờ đổi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần vô lý; tương tự quiz[1].options[0] 'áp dụng cho mọi công cụ AI khác bạn đang dùng trong cùng máy'. Ngoài ra quiz[0], quiz[4] và practicePrompt cùng kiểm một ý (nguồn chính thức hơn lời đồn hay hỏi chính công cụ), nên năm câu quiz phủ ít khái niệm.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật ('Chỉ cần đọc lại khi đổi sang gói khác') và dùng một câu cho chuyện lưu trữ/ai đọc được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này dạy bạn dừng ba mươi giây để biết dữ liệu đó sẽ đi đâu.",
+      "loai": "bien-tap",
+      "vi_sao": "Quy trình bài dạy gồm đọc điều khoản, tìm cài đặt, ghi ngày và hỏi IT - không thể xong trong ba mươi giây; application chính bài ghi 20 phút.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'dừng vài phút' hoặc nói rõ ba mươi giây là bước nhìn lại thứ định dán.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một nhân viên pháp lý mới vào nghề dán nguyên hợp đồng",
+      "loai": "su-pham",
+      "vi_sao": "Không có ví dụ nào trong phần mềm thật (chỗ cài đặt dữ liệu nằm ở đâu, khác nhau giữa gói cá nhân và gói doanh nghiệp ra sao); mọi thứ là 'công cụ A'. Né tên sản phẩm giúp bài không lỗi thời nhưng người học không có hình mẫu để tìm.",
+      "nguon": null,
+      "de_xuat": "Thêm mô tả hình dạng chung không gắn phiên bản: mục 'Data controls'/'Privacy' trong Settings, trang 'Trust' hoặc 'Privacy policy' của nhà cung cấp, ghi rõ tên mục có thể khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] aiLab.segments",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có mã; đọc kỹ năm segment: hai segment có error đúng là câu sai, ba segment còn lại đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khẳng định được rào đúng mức (khác nhau giữa công cụ, gói, thời điểm; xoá cuộc trò chuyện chưa chắc xoá bản lưu) nên không lỗi thời, và aiLab bắt người học nhận ra hai câu khái quát hoá sai.",
+  "giong_van": "Rõ, câu ngắn, tình huống gần đời thực; nhưng một heading nhãn và ba lần lặp cùng quy trình làm bài thiên về liệt kê."
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "du-lieu-dung-chung-giua-cac-doi",
+  "id": 109,
+  "unit": "L003-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.bat-dau.text",
+      "quote": "vài đội còn ghi",
+      "loai": "ky-thuat",
+      "vi_sao": "Tình huống nói vài đội ghi thẳng vào bảng, nhưng lời giải chỉ dựng bản dành cho đọc và kết thúc tốt khi 'không còn ai đọc thẳng'. Bản dành cho đọc không gỡ được bên ghi: đổi tên cột sdt vẫn làm hỏng các đội đang ghi. Bài bỏ qua nửa khó hơn của dữ liệu dùng chung (ghi chung), và nút good dạy một quy trình thiếu bước.",
+      "nguon": null,
+      "de_xuat": "Thêm vào nút ban-sao hoặc flow một bước: bên ghi chuyển sang gọi API của chủ sở hữu trước khi đổi cột; hoặc bỏ chi tiết 'vài đội còn ghi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[1].vi",
+      "quote": "Bản sao dành cho đọc",
+      "loai": "ban-dich",
+      "vi_sao": "Cách dịch 'read model' thành 'bản sao dành cho đọc' trùng nghĩa với read replica (bản sao chỉ đọc của cơ sở dữ liệu, cùng lược đồ) - đúng thứ vẫn giữ nguyên ràng buộc mà bài cảnh báo. keyTakeaways và practicePrompt dùng cụm này không kèm điều kiện 'bên sở hữu xuất ra hình dạng ổn định', và quiz[2] đặt nó cạnh nhiễu 'Cho phép sao chép định kỳ toàn bộ bảng gốc' - hai phương án chỉ khác nhau ở chữ.",
+      "nguon": null,
+      "de_xuat": "Gọi là 'mô hình đọc (read model) do bên sở hữu xuất ra' và nói rõ một lần rằng read replica cùng lược đồ không phải là nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Khi hai đội triển khai theo hai lịch riêng biệt",
+      "loai": "quiz",
+      "vi_sao": "Chính sections[2] dùng khả năng triển khai độc lập làm phép thử của ranh giới thật ('không hộp nào tự triển khai độc lập được'). Người hiểu bài có thể bảo vệ phương án này; nó chỉ sai nếu hiểu 'theo lịch riêng' là tình cờ chứ không phải khả năng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một nhầm lẫn rõ hơn, ví dụ 'Khi mỗi đội có một hộp riêng trên sơ đồ kiến trúc' - đúng cái ảo giác bài phá.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].hints[1]",
+      "quote": "Thêm một điều kiện loại tên chuSoHuu trong filter.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập là một sửa một biểu thức trong filter, gợi ý thứ hai đưa thẳng lời giải, và kỹ năng (loại chủ sở hữu khỏi danh sách) không phải kỹ năng của bài (nhận ra hợp đồng ngầm). Bài có mã nhưng không câu quiz nào đọc mã hay dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Cho bài tập tìm cả các đội đọc cột qua tên khác hoặc đếm bên ghi; thêm một câu quiz dự đoán đầu ra của starter (3 đội, có cả don-hang).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ranh giới vô hình bị phá",
+      "loai": "bien-tap",
+      "vi_sao": "Toàn bài chỉ một heading; conceptTable, callout, bài tập, flow, tình huống đứng nối nhau dưới nó. Đọc riêng heading không ra mạch lập luận (vấn đề → ba cách chia sẻ → cách gỡ).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước conceptTable và trước flow, ví dụ 'Ba cách chia sẻ, xếp theo tự do còn lại cho chủ sở hữu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "lợi ích và chi phí rơi vào hai nhóm người khác nhau",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'người vay không phải người trả / ba năm sau' lặp ở callout, realWorldExample, nút bo-y và quiz[3].explanation; 'không hiện ra trong sơ đồ kiến trúc' và 'chia mã thành trăm phần' lặp gần nguyên văn giữa whyItMatters và quiz[1].explanation.",
+      "nguon": null,
+      "de_xuat": "Giữ mỗi câu ở một chỗ; ở quiz viết lời giải nói vì sao các nhiễu sai thay vì chép thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[0].detail",
+      "quote": "sẽ làm báo cáo của họ lỗi ngay khi gộp mã",
+      "loai": "ky-thuat",
+      "vi_sao": "Đổi tên cột làm hỏng bên đọc khi migration chạy trên cơ sở dữ liệu (lúc triển khai), không phải lúc gộp mã.",
+      "nguon": null,
+      "de_xuat": "Viết 'lỗi ngay khi migration chạy'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.chuyen-het.text",
+      "quote": "giờ có cả hai nguồn sự thật trong cùng lúc",
+      "loai": "bien-tap",
+      "vi_sao": "Bản dành cho đọc là dữ liệu dẫn xuất từ bảng gốc, nên không phải nguồn sự thật thứ hai trừ khi có bên ghi vào nó; 'trong cùng lúc' là lỗi diễn đạt.",
+      "nguon": null,
+      "de_xuat": "Viết 'giờ phải nuôi cả bảng gốc lẫn bản đọc, và hai đội đọc sai cột vẫn chưa ai phát hiện'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong đợi: in 3 đội gồm cả don-hang."
+    },
+    {
+      "where": "sections[5] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow năm bước gỡ cột dùng chung bằng hình dạng ổn định là quy trình di trú thật, có cả bước thu hồi quyền mà người ta hay quên.",
+  "giong_van": "Câu rõ, giọng tự nhiên, có hình ảnh 'ranh giới trên hình vẫn còn'; vài thuật ngữ dịch dễ nhầm và nhiều câu lặp giữa các trường."
+}

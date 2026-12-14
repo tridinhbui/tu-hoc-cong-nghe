@@ -1,0 +1,178 @@
+{
+  "slug": "bat-thuong-trong-du-lieu-hanh-vi",
+  "id": 1250,
+  "unit": "L055-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Chia nhỏ theo nhóm và xem chỉ số của từng nhóm có đổi cùng chiều không",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi 'Phép kiểm đầu tiên' khoá vào chia nhỏ theo nhóm, nhưng chính bài đặt kiểm cách đo lên trước: summary.formula 'Kiểm cách đo → chia nhỏ theo nhóm', sections[9].steps[1] 'Kiểm cách đo trước', quiz[0] 'kiểm cách đo trước khi tin vào một bất thường', và kết thúc tốt của scenario 'kiểm cách đo không đổi, rồi so từng nhóm với tổng'. Người học làm đúng theo flow sẽ chọn phương án 'Xem có thay đổi nào được triển khai trùng thời điểm' (gần nhất với kiểm cách đo) và bị chấm sai. Lời giải còn nói chia nhỏ 'phân biệt được hai lời giải phổ biến nhất' - sai: một thay đổi cách đo áp lên mọi nhóm làm các nhóm đổi cùng chiều, chia nhỏ không phát hiện được nó.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một thứ tự trong cả bài (cách đo trước, rồi chia nhỏ) và viết lại câu hỏi/đáp án quiz[2], keyTakeaways[3] và realWorldExample cho khớp; bỏ khẳng định chia nhỏ phân biệt được thay đổi cách đo.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Nếu mọi nhóm đổi cùng chiều với tổng thì bạn loại được lời giải thứ hai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai trong trường hợp thường gặp: nhóm A 2%→2,5%, nhóm B 10%→10,5% (cả hai tăng 0,5 điểm), tỷ trọng 80/20 đổi thành 20/80 thì tổng 3,6%→8,9% - tăng 5,3 điểm, phần lớn do thành phần đổi dù mọi nhóm cùng chiều với tổng. Theo quy tắc của bài, người học sẽ loại lời giải thành phần và quy toàn bộ cho hành vi - đúng sai lầm bài muốn tránh. sections[9].steps[2].detail lặp lại khẳng định này.",
+      "nguon": null,
+      "de_xuat": "Nói rằng cùng chiều chưa loại được thành phần đổi; cần so mức đổi của tổng với mức đổi trong nhóm (hoặc tính lại tổng với tỷ trọng cũ).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba lựa chọn kia đều là dạng lỗi và chúng ít phổ biến hơn.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao phải kiểm cách đo' không giới hạn ('phổ biến nhất'), mà lời giải tự nhận ba phương án kia (độ trễ đường dữ liệu, lỗi công cụ đo, chỉ số sai định nghĩa) đều là lý do thật để kiểm cách đo. Đó là nhiễu cũng đúng; phương án 'đúng định nghĩa đã thống nhất' gần như trùng nghĩa với đáp án.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn vào câu hỏi hoặc thay ba nhiễu bằng những lý do sai thật (vd. 'vì công cụ đo luôn đúng hơn trực giác').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia đều là chi phí một lần.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao ... lại nguy hiểm?' không giới hạn; lời giải thừa nhận ba phương án kia là chi phí thật. 'Các chỉ số liên quan cũng bị đọc sai theo cách giải thích đó' cũng không phải chi phí một lần mà cũng tích tụ. Nhiễu cũng đúng. Ngoài ra phương án 0 bị độn chữ ('ở ngay trong rất nhiều tuần') đọc không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'nguy hiểm lớn nhất / khác chi phí thông thường ở điểm nào' hoặc thay nhiễu; viết lại phương án 0 cho tự nhiên.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Trường hợp cực đoan có tên riêng:",
+      "loai": "bien-tap",
+      "vi_sao": "Câu báo 'có tên riêng' rồi không nói tên. Tên 'nghịch lý gộp nhóm' chỉ có ở diagram, keyTakeaways, realWorldExample và quiz; các bài khác trong kho gọi là 'nghịch lý Simpson (Simpson's paradox)'. Thuật ngữ tự chế, không kèm từ gốc, người học không tra được.",
+      "nguon": null,
+      "de_xuat": "Nêu 'nghịch lý Simpson (Simpson's paradox)' ngay ở đây và dùng nhất quán trong mọi trường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "chỉ vì tỷ trọng giữa các nhóm đã đổi",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không nói tổng là trung bình có trọng số nên dịch tỷ trọng sang nhóm có tỷ lệ cao kéo tổng lên. Đây là phần cơ chế duy nhất của bài và chỉ có một paragraph; người học chỉ thấy nó qua con số trong exercise.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này bằng phép tính trọng số ngắn (dùng chính số của exercise: 80/20 → 30/70).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một bất thường được giải thích sai sẽ thành cơ sở cho một loạt quyết định sản phẩm, và không ai quay lại kiểm giả định gốc.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và sections[0] (lead) trùng nguyên văn; quiz[3] đáp án và comparison lặp lại cùng ý; callout và application.secondary lặp câu 'vừa tìm ra nguyên nhân mà không cần điều tra gì thêm'.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thành trực giác + câu hỏi bài trả lời; mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "hoặc không đổi - thì bạn vừa tìm ra nguyên nhân mà không cần điều tra gì thêm",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với practicePrompt.explanation của chính bài ('phải tìm nhóm nào tăng tỷ trọng và vì sao'): biết là thành phần đổi mới chỉ thu hẹp nguyên nhân, chưa phải kết thúc điều tra.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bạn biết nguyên nhân nằm ở thành phần, còn phải tìm vì sao tỷ trọng đổi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[2]",
+      "quote": "HÀNH VI THẬT ĐỔI: thú vị nhất, và ít khả năng nhất.",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định về tần suất (hai lời giải đầu 'chiếm phần lớn các bất thường', lặp ở explanation và keyTakeaways) là kinh nghiệm nghề, không có nguồn và không được nói là kinh nghiệm.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đây là kinh nghiệm thực hành (gắn với định luật Twyman nếu muốn có nguồn) thay vì khẳng định thống kê.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Con số đó có vượt quá mức dao động thông thường của chỉ số này không",
+      "loai": "quiz",
+      "vi_sao": "Kiểm xem biến động có vượt mức nhiễu nền là bước đầu tiên hợp lý mà nhiều nhà phân tích sẽ bảo vệ; explanation không nói vì sao nó không phải bước đầu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong explanation về vì sao kiểm nhiễu chưa đủ, hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Phép kiểm đầu tiên với một bất thường nên là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra (CHUAN mục 5.1). Exercise chỉ cần đổi một biến (tong_luot → luot) và gợi ý 1 nói thẳng chỗ sửa.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu hỏi dự đoán đầu ra của vòng lặp theo nhóm; bớt độ lộ của gợi ý 1.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].steps[0].detail",
+      "quote": "Tỉ lệ chuyển đổi tăng gần ba điểm sau một tháng",
+      "loai": "bien-tap",
+      "vi_sao": "Exercise ngay trước in 'Chung đổi: +3.2 điểm' - hơn ba điểm chứ không phải gần ba.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'hơn ba điểm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: mobile 1.6%/0.5%, desktop 2.0%/6.3%, 'Nhóm giảm: mobile' - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in đúng expectedOutput từng ký tự."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Hai lời giải này chiếm phần lớn các bất thường và cả hai đều không phải thay đổi hành vi thật. — có nghiên cứu/khảo sát nào đo tỷ lệ này không, hay chỉ là kinh nghiệm nghề?",
+    "Hai phép kiểm, mỗi cái mất chưa tới một giờ, và chúng loại được phần lớn khả năng. — con số thời gian và 'phần lớn khả năng' dựa trên nguồn nào?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phan-tich-cohort-va-cai-bay-trung-binh",
+      "noi_dung": "Bài kia gọi hiện tượng là 'nghịch lý Simpson'; bài này gọi 'nghịch lý gộp nhóm' và không nêu tên gốc."
+    },
+    {
+      "slug": "trung-binh-cua-cac-trung-binh-dung-hay-sai-khi-gop-bao-cao",
+      "noi_dung": "Bài kia dùng 'nghịch lý Simpson (Simpson's paradox), còn gọi là hiệu ứng cơ cấu' - thuật ngữ khác với bài này."
+    }
+  ],
+  "diem_manh": "Exercise dùng số thật cho thấy tận mắt mọi nhóm giảm mà tổng tăng, và scenario đặt đúng áp lực giải thích trước cuộc họp.",
+  "giong_van": "Câu ngắn, rõ, nhưng dựa nhiều vào chữ IN HOA và list thay cho đoạn giải thích; lead chép nguyên whyItMatters."
+}

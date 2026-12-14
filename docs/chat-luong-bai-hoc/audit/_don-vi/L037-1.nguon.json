@@ -1,0 +1,41 @@
+{
+  "unit": "L037-1",
+  "claims": [
+    {
+      "slug": "tu-dong-hoa-toan-bo-he-thong",
+      "where": "whyItMatters",
+      "quote": "Mọi quy tắc chất lượng đều cần được thực hiện lặp đi lặp lại trong nhiều năm, và ý chí là nguồn lực cạn kiệt được.",
+      "claim": "Ý chí (willpower) là nguồn lực hữu hạn, dùng nhiều sẽ cạn (mô hình ego depletion).",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ego_depletion",
+          "trich": "failed to find any evidence for ego depletion (Hagger et al. 2016, 2,141 người)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ego_depletion",
+          "trich": "also failed to find an ego-depletion effect (Vohs et al. 2021, 36 lab, d = 0.06)"
+        }
+      ],
+      "de_xuat": "Bỏ khẳng định dạng định luật. Viết lại theo hướng không dựa vào mô hình cạn kiệt: 'Mọi quy tắc chất lượng đều cần được thực hiện lặp đi lặp lại trong nhiều năm, mà con người thì quên, vội và mệt - nhất là đúng những hôm quy tắc quan trọng nhất.' Lập luận tự động hóa của bài vẫn đứng vững mà không cần mô hình này.",
+      "ghi_chu": "Mô hình cạn kiệt ý chí (Baumeister) từng được chấp nhận rộng rãi, nhưng hai thử nghiệm lặp lại đa phòng thí nghiệm có đăng ký trước (Hagger et al. 2016, ~23 lab, N=2.141; Vohs et al. 2021, 36 lab, N=3.531, d=0,06) không tìm thấy hiệu ứng hoặc chỉ thấy hiệu ứng rất nhỏ. Wikipedia ghi rằng kết luận này chưa được mọi người đồng thuận (Baumeister/Vohs phản bác thiết kế), nên chọn het-han thay vì sai. Nguồn duy nhất mở được là Wikipedia (nguồn thứ cấp); DOI của Vohs 2021 trên journals.sagepub.com trả về 403, PubMed yêu cầu cookie; ngân sách WebSearch của lượt này đã hết nên không tìm thêm được nguồn gốc. Ảnh hưởng tới người học thấp: lời khuyên thực hành (tự động hóa bằng hook) vẫn đúng, chỉ cơ sở tâm lý học được nêu như chân lý là lỗi thời."
+    },
+    {
+      "slug": "tu-dong-hoa-toan-bo-he-thong",
+      "where": "sections[8].lines[0]",
+      "quote": "Kỷ luật là nguồn lực cạn kiệt được; một hook tự động thì không.",
+      "claim": "Kỷ luật/ý chí là nguồn lực cạn kiệt được (cùng mô hình ego depletion).",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ego_depletion",
+          "trich": "also failed to find an ego-depletion effect"
+        }
+      ],
+      "de_xuat": "Đổi thành: 'Kỷ luật lúc có lúc không; một hook tự động thì lần nào cũng chạy.' - giữ ý tương phản mà không khẳng định mô hình cạn kiệt.",
+      "ghi_chu": "Cùng cơ sở với whyItMatters. Câu trong explanation ('ý chí không phân bổ đều: hôm có việc gấp, hôm mệt mỏi...') không khẳng định mô hình cạn kiệt và vẫn ổn, không cần sửa."
+    }
+  ]
+}

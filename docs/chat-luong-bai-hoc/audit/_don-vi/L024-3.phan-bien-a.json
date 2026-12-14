@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "gop-nhom-va-ham-tong-hop",
+    "where": "sections[7].right.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu chữa (ghép trái từ bảng tháng) tự nó đúng, nhưng thiếu đúng hệ quả mà section 5 và 6 vừa dạy. Sau LEFT JOIN, tháng rỗng vẫn có một hàng mang NULL, nên COUNT(*) ra 1 và SUM ra NULL. Phải dùng COUNT(cột bảng phải) và COALESCE(SUM, 0). Bài không nối hai ý này với nhau, cả ở thân bài lẫn quiz[3].explanation. Hạ xuống Medium vì đây là lời dạy thiếu chứ không sai: bài không đưa ra câu SQL nào với COUNT(*), và section 5 có dạy COUNT(*) đếm hàng còn COUNT(cột) bỏ qua NULL.",
+    "bang_chung": "sqlite3: thang(1,2,3) LEFT JOIN don (tháng 2 không có đơn) GROUP BY -> [(1,2,2,150,150),(2,1,0,None,0),(3,1,1,70,70)], các cột là COUNT(*), COUNT(don.id), SUM, COALESCE(SUM,0). Tháng rỗng: COUNT(*)=1, SUM=None."
+  },
+  {
+    "slug": "giao-dich-co-so-du-lieu",
+    "where": "sections[12].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng ở phần chính: khoá theo cùng thứ tự BẢNG không ngăn được bế tắc mức hàng. Hai lượt chuyển tiền ngược chiều đều UPDATE cùng một bảng tk, khoá hai hàng theo thứ tự ngược nhau, và bế tắc ngay trong miền ví dụ của bài. Quy tắc đúng là lấy khoá trên các đối tượng (gồm cả hàng) theo một thứ tự nhất quán, ví dụ theo id tăng dần. Lời buộc nói quá ở một chỗ: đoạn về bế tắc không có ví dụ nào. Bài tập ở sections[13] chạy chuyen(1,2) rồi chuyen(2,1) lần lượt, nên không bế tắc. Câu này là cách giản lược phổ biến và đúng với khoá mức bảng. Mức Medium chứ không High vì câu chưa đủ, không sai hẳn, nhưng nó lặp ở ba chỗ (thân bài, quiz[3].explanation, keyTakeaways[4]).",
+    "bang_chung": "PostgreSQL docs 13.3.4 Deadlocks (https://www.postgresql.org/docs/current/explicit-locking.html): ví dụ bế tắc là hai giao dịch UPDATE accounts trên hai hàng 11111/22222 của cùng một bảng; trích: \"acquire locks on multiple objects in a consistent order\"."
+  },
+  {
+    "slug": "giao-dich-co-so-du-lieu",
+    "where": "sections[13].solution",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã chạy: lấy starter, thêm SELECT kiểm tài khoản đích trước khi trừ, không dùng BEGIN/COMMIT/ROLLBACK, và đầu ra trùng từng byte với expectedOutput. Lượt thứ ba hỏng CHECK ngay ở UPDATE đầu tiên nên không để lại gì dở dang; chỉ lượt thứ hai mới cần hoàn tác, và kiểm trước thì né được nó. Bài chấm theo đầu ra không phân biệt được 'dùng giao dịch' với 'kiểm trước rồi làm', đúng là kiểu bị lách mà quy tắc 2 của AGENTS.md cảnh báo. Hạ xuống Medium vì đề bài ghi rõ 'Bọc hai bước trong một giao dịch' và gợi ý chỉ thẳng BEGIN/ROLLBACK, nên phần lớn người học vẫn làm đúng. Lỗi nằm ở cổng chấm, không ở nội dung dạy.",
+    "bang_chung": "python3 c3.py (starter + `if db.execute('SELECT 1 FROM tk WHERE id=?',(den,)).fetchone() is None: raise ValueError(...)`) -> 'ok / hủy: không có tài khoản đích / hủy: CHECK constraint failed: so_du >= 0 / [(1, 300), (2, 300)]'; diff với expectedOutput: MATCH. Starter gốc ra [(1, 200), (2, 300)], tức là không qua."
+  },
+  {
+    "slug": "truy-van-cham-va-ke-hoach-thuc-thi",
+    "where": "practicePrompt.options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án D được viết có chủ ý: nó là đúng cái ngộ nhận mà section 4 bác bỏ. Section 4 nói chỉ mục hay đệm cho từng truy vấn con 'chỉ hạ hằng số, còn số lượng truy vấn vẫn tăng theo dữ liệu'. Đặt máy gần nhau cũng chỉ hạ độ trễ mỗi lượt, tức là hạ hằng số; trang vẫn chậm dần khi N tăng, như biểu đồ ở sections[10]. Câu hỏi 'Vấn đề ở đâu?' trong ngữ cảnh bài hỏi về nguyên nhân gốc, và phương án A ghi rõ 'tối ưu từng truy vấn không giải quyết được'. 'Chi phí đi lại' trong lời giải gồm cả chi phí mỗi lượt gọi phía ứng dụng và trình điều khiển, không riêng độ trễ mạng vật lý. Chỗ đáng sửa nhẹ là câu đó trong explanation dễ đọc thành 'do mạng'. Thêm một vế kiểu 'nhân với hai trăm lượt' thì bịt được lỗ này. Đây là practicePrompt, loại câu hình thành, không ghi điểm.",
+    "bang_chung": "Tính: 200 × 1 ms = 200 ms; còn khoảng 2,8 s chia cho 200 lượt ≈ 14 ms mỗi lượt. Giảm độ trễ mỗi lượt xuống 7 ms thì vẫn còn 200 × 8 ≈ 1,6 s và vẫn tăng tuyến tính theo N, trong khi một truy vấn JOIN chỉ tốn 1 lượt (section 4: 'chỉ hạ hằng số')."
+  }
+]

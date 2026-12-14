@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "doi-chieu-sao-ke-ngan-hang-voi-so-sach",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Thu ngân hàng đã nhận mà sổ chưa ghi làm số dư sổ thấp hơn sao kê; chi ghi thừa trong sổ cũng làm số dư sổ thấp hơn. Hai khoản cùng chiều nên cộng dồn thành 20 triệu, không triệt tiêu. Chính bài cộng thu chưa ghi (34 + 4,5) với chi nhập trùng (47,5) thành 86 triệu, nên lời giải mâu thuẫn với ví dụ của bài. Muốn có ví dụ bù nhau đúng thì phải là thu chưa ghi 10 triệu cùng một khoản chi chưa ghi 10 triệu, hoặc thu ghi thừa cộng chi ghi thừa. Đáp án được chấm vẫn đúng, chỉ có ví dụ trong lời giải là sai, nên tôi hạ từ Critical xuống High chứ không giữ Critical.",
+    "bang_chung": "Gọi B là số dư sao kê. Số dư sổ = B − 10 (thu chưa ghi) − 10 (chi ghi thừa) = B − 20, nên chênh lệch là 20 chứ không phải 0. Bài viết: 34 + 4,5 + 47,5 = 86 (section 4: chart; realWorldExample), tức thu chưa ghi và chi nhập trùng CỘNG vào nhau."
+  },
+  {
+    "slug": "doi-chieu-sao-ke-ngan-hang-voi-so-sach",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng là thân bài không nêu ý 'hai sai sót bù nhau nên tổng vẫn bằng'. Bài chỉ nói đừng ép hai tổng bằng nhau (feynman.oneLiner, closing) và phải giải thích từng khoản. Ý này chỉ xuất hiện trong lời giải, mà ví dụ ở đó lại sai (xem mục trên). Dù vậy, ba phương án nhiễu đều yếu nên người học vẫn chọn đúng được bằng cách loại trừ. Vì vậy mức đúng là Medium chứ không phải High; phần nặng nhất của lỗi đã được tính ở mục explanation.",
+    "bang_chung": "Tìm 'bù|ngược chiều|triệt tiêu|hai tổng' trong lesson JSON: chỉ thấy ở quiz[4] (options và explanation), quiz[2] ('ghi thêm khoản thu để bù', ý khác), feynman.oneLiner ('Đừng ép hai tổng bằng nhau') và closing. Không section nào nói về sai sót bù trừ."
+  },
+  {
+    "slug": "lap-ngan-sach-phong-ban-voi-gia-dinh-ro-rang",
+    "where": "sections[8].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo cú pháp của cả Excel lẫn Google Sheets, tham chiếu tới sheet có tên chứa dấu cách phải đặt tên đó trong nháy đơn ('Giả định'!$B$2). Gõ =Giả định!$B$2 thì bị báo lỗi công thức. Prompt mẫu ở sections[6] tự viết sheet 'Giả định' có nháy, nhưng câu trả lời mẫu (được trình bày là kết quả tốt) lại bỏ nháy. Lỗi có thật. Tuy nhiên bảng tính báo lỗi ngay chứ không cho ra số sai một cách âm thầm, và sửa chỉ là thêm hai dấu nháy. Vì vậy mức đúng là Medium, không phải Critical.",
+    "bang_chung": "Câu trả lời mẫu: '=Giả định!$B$2 * Giả định!$B$3 * (1 + Giả định!$B$4)'. Prompt mẫu ở sections[6]: \"Tôi có sheet 'Giả định'\". Quy tắc nháy đơn dựa trên hiểu biết về cú pháp Excel/Sheets; không kèm URL vì công cụ tìm kiếm đã hết lượt trong lần chạy này, và trên máy cũng không có LibreOffice để chạy thử."
+  },
+  {
+    "slug": "lap-ngan-sach-phong-ban-voi-gia-dinh-ro-rang",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải đổ lỗi cho việc 'phần khác của bảng' không phụ thuộc mức tăng. Như vậy là ngầm nói rằng với phần lương thì nhân 9/7 là đúng. Không phải: lương tỷ lệ với (1 + mức tăng), nên hệ số đúng là 1,09/1,07. Hơn nữa bảng trong bài chỉ có lương (chart và quiz[1] ghi 'chưa tính bảo hiểm, thuế'), nên lý do được đưa ra thậm chí không áp vào bảng của bài. Đáp án được chấm vẫn đúng, chỉ có lời giải dạy sai lý do, nên tôi chọn Medium thay vì High.",
+    "bang_chung": "1.540,8 × 9/7 = 1.981,03 triệu; đúng phải là 8 × 15 × 1,09 × 12 = 1.569,6 = 1.540,8 × 1,09/1,07. Nhân 9/7 lệch +411,4 triệu ngay trên phần lương."
+  }
+]

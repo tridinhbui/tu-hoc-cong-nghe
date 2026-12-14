@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "chot-an-toan-cho-agent",
+    "where": "quiz[4]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về vị trí: không đoạn văn nào ở mạch chính giải thích hạn mức hay cơ chế 'dưới ngưỡng tự làm, vượt ngưỡng chờ duyệt'. Ví dụ duy nhất ('Chi dưới 500 nghìn thì tự quyết') nằm trong khối feynman, mà planLessonBlocks luôn dời feynman vào mục gập 'Học sâu hơn'; summary cũng chỉ hiện trong mục đó. Nhưng người audit đã đọc sai một chỗ: lesson.diagram HIỆN ở mạch chính (bài không có chart/flow nên hasMainVisual=false), nên mạch chính có nhãn 'Giới hạn: số bước, số tiền, phạm vi' đặt ngay sau 'Không rút lại được → người duyệt trước khi chạy'. Phần giải thích mở đầu ('chốt phải nằm trước hành động') cũng đã loại được phương án báo cáo cuối tháng. Vì vậy quiz[4] vẫn trả lời được từ những nguyên tắc dạy ở mạch chính. Lỗ hổng có thật: hạn mức là một trong năm trụ của summary.formula mà chỉ có một nhãn ba chữ. Mức High là thổi phồng.",
+    "bang_chung": "lib/lesson-block-budget.ts: extra = b.type === 'feynman' || ... → deep. components/LessonPageClient.tsx dòng 332: {!blockPlan.hasMainVisual && diagramBlock}. sections chỉ có lead, feynman, heading, comparison, paragraph, callout, exercise, scenario, closing, không có chart/flow → diagram hiện ở mạch chính. Mạch chính không có câu nào chứa 'hạn mức'/'ngưỡng'."
+  },
+  {
+    "slug": "chot-an-toan-cho-agent",
+    "where": "quiz[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc rằng thân bài 'không dạy nhật ký ghi gì' là sai: diagram, vốn hiện ở mạch chính, ghi 'Nhật ký: ghi lại mọi lần gọi công cụ', tức là đúng vế 'biết agent đã làm gì' của đáp án. Mục đích dùng nhật ký để đánh giá hành vi của agent có ở callout mạch chính ('Khi nhật ký cho thấy nó đề xuất đúng đều đặn, mới mở dần quyền'). realWorldExample, cũng ở mạch chính, cho thấy nhật ký được thêm vào sau một sự cố. Quiz không hỏi chi tiết 'tên công cụ, tham số, thời điểm', nên việc chi tiết đó chỉ có trong lời giải không làm câu hỏi thành không công bằng. Lỗ hổng thật duy nhất, nhỏ: vế 'lần ra chỗ sai khi có sự cố' và việc bác bỏ 'mô hình tự học từ nhật ký' không được nói thành lời trước khi làm quiz.",
+    "bang_chung": "diagram[3].label = 'Nhật ký: ghi lại mọi lần gọi công cụ' (hiện ở mạch chính vì hasMainVisual=false). sections[5] callout: 'Khi nhật ký cho thấy nó đề xuất đúng đều đặn, mới mở dần quyền hành động.' realWorldExample: 'mọi thao tác đều ghi nhật ký'."
+  }
+]

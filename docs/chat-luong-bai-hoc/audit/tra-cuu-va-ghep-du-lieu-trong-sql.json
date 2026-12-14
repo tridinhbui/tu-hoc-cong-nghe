@@ -1,0 +1,138 @@
+{
+  "slug": "tra-cuu-va-ghep-du-lieu-trong-sql",
+  "id": 1432,
+  "unit": "L060-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 50.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].right.text",
+      "quote": "Những dòng đó bị loại bỏ hết. Bạn vừa biến một phép ghép ngoài thành phép ghép trong mà không ai nhận ra.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc ON/WHERE bị đơn giản hoá tới mức dẫn tới làm sai: nó chỉ đúng khi điều kiện lọc so sánh một cột của bảng bên phải với giá trị thường. Điều kiện IS NULL trong WHERE lại giữ ĐÚNG những dòng không khớp - đó chính là lời giải của khối sim ngay sau (left-join-null: WHERE o.id IS NULL). Ngược lại, điều kiện trên cột bảng bên trái đặt trong ON không lọc bớt dòng nào của bảng trái. Đã chạy sqlite: LEFT JOIN ... WHERE d.trang_thai='giao' trả 1 dòng; WHERE d.id IS NULL trả dòng khách không khớp; ON ... AND k.tinh='HN' vẫn trả cả khách HCM. quiz[2] khoá đúng theo cùng quy tắc chưa đủ điều kiện này.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: điều kiện trên cột của bảng bên phải đặt ở WHERE loại các dòng không khớp (vì so sánh với NULL không đúng), trừ điều kiện IS NULL dùng để tìm chính các dòng đó; điều kiện trên bảng bên trái thì đặt trong ON không lọc gì. Kèm một khối code SQL hai phiên bản có đầu ra.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lựa chọn kia đều là lý do hợp lý và đều không phải lý do chính.",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi 'Khi nào nên tách một truy vấn phức tạp thành nhiều bước?' không giới hạn 'chủ yếu/quan trọng nhất', trong khi lời giải tự nhận ba nhiễu (dùng lại ở nhiều chỗ, hiệu năng, quy ước độ dài) đều là lý do hợp lý. Người hiểu bài chọn một nhiễu vẫn bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Tiêu chí chính mà bài nêu...' hoặc thay ba nhiễu bằng lý do sai thật (vd. 'Khi truy vấn có hơn một phép ghép, vì hệ quản trị chỉ tối ưu được một phép ghép mỗi lần').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Khi nào nên tách một truy vấn phức tạp thành nhiều bước?",
+      "loai": "quiz",
+      "vi_sao": "Ý tách truy vấn theo khả năng kiểm chỉ xuất hiện ở closing; thân bài không có heading, paragraph hay ví dụ nào (CTE/bảng tạm) về việc tách bước.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph hoặc khối code minh hoạ tách truy vấn bằng WITH và đếm dòng sau từng bước.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Kiểu hỏng phổ biến nhất",
+      "loai": "su-pham",
+      "vi_sao": "Bài về phép ghép SQL không có một dòng SQL nào: không có khối code cho JOIN, ON so với WHERE hay IS NULL, không có đầu ra để người học thấy dòng bị nhân hay bị mất; quiz không có câu đọc truy vấn/dự đoán số dòng. Ba heading ('Kiểu hỏng phổ biến nhất', 'Điều kiện lọc đặt ở đâu', 'Giá trị rỗng') là nhãn, không thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code sql cho ví dụ đơn A ba dòng chi tiết (COUNT trước/sau, SUM sai), một cặp truy vấn ON/WHERE có đầu ra, và một câu quiz 'truy vấn này trả mấy dòng?'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "So sánh thông thường với giá trị rỗng không cho kết quả đúng cũng không cho sai.",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ tự dịch: 'giá trị rỗng' cho NULL, 'phép ghép trong/ngoài' cho INNER/LEFT JOIN, không lần nào kèm từ gốc. 'Rỗng' dễ bị hiểu là chuỗi rỗng '' - vốn so sánh bằng bình thường - nên người học khó nối với cú pháp IS NULL mà khối sim đòi. Phần này cũng chỉ nêu hệ quả, không có ví dụ (vd. WHERE trang_thai <> 'huy' bỏ mất dòng NULL) và không nói cách xử lý (IS NULL, COALESCE).",
+      "nguon": null,
+      "de_xuat": "Giữ NULL, INNER JOIN, LEFT JOIN kèm diễn giải Việt; thêm ví dụ điều kiện <> bỏ mất dòng NULL và cách viết đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Việc này mất mười giây và bắt được cả hai kiểu hỏng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đếm tổng số dòng trước/sau không bắt được khi nhân bản và mất dòng xảy ra cùng lúc trong một phép ghép (bù trừ nhau), hoặc khi so với bảng sai cấp chi tiết; khẳng định không nêu giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: đếm cả số khoá riêng biệt (COUNT(DISTINCT ma_don)) trước và sau, không chỉ tổng số dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một truy vấn ghép sai không báo lỗi - nó trả về một con số trông hợp lý, và con số đó đi thẳng vào báo cáo.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như cùng một câu ở whyItMatters, lead, quiz[0].options[0] và keyTakeaways[1]; subtitle trùng nguyên văn summary.keyIdea; realWorldExample ('Đếm trước và sau') chép lại paragraph sections[3] thay vì một tình huống thật.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng ví dụ đơn A; thay realWorldExample bằng một sự cố/tình huống cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Excel, Bài 2: Tra cứu và ghép dữ liệu - phép nối, truy vấn con và điều kiện lọc",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề gọi là bài Excel và hứa 'truy vấn con', nhưng nội dung là SQL và không nói gì về truy vấn con; interactiveType 'excel-lookup' là widget INDEX/MATCH của Excel, lệch với thân bài SQL.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề cho khớp nội dung SQL (bỏ 'truy vấn con' hoặc dạy nó) và xem lại widget đi kèm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Đặt trong phần lọc dễ đọc hơn nên được ưu tiên trong phần tương đối lớn trường hợp",
+      "loai": "bien-tap",
+      "vi_sao": "Các nhiễu của quiz[2] bị độn chữ tới mức không tự nhiên ('trong phần tương đối lớn trường hợp', 'chỉ vì lọc sớm hơn trong quá trình', 'nhưng ngược lại khác nhau').",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu bằng câu tự nhiên, giữ độ dài bằng nội dung sai lầm thay vì từ đệm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] sim left-join-null",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đối chiếu lời giải trong lib/tools/sql/missions.ts: LEFT JOIN ... WHERE o.id IS NULL, mâu thuẫn với khẳng định ở sections[5].right."
+    },
+    {
+      "where": "sections[5] comparison",
+      "ket_qua": "lech",
+      "ghi_chu": "Tự dựng bảng thử trong sqlite3: WHERE trên cột bảng phải loại dòng không khớp; WHERE ... IS NULL giữ chúng; điều kiện bảng trái trong ON không lọc dòng nào."
+    },
+    {
+      "where": "sections[9].steps[3].detail",
+      "ket_qua": "khop",
+      "ghi_chu": "sqlite3: một đơn 600 ghép với ba dòng chi tiết cho SUM = 1800, COUNT = 3, khớp '1,8 triệu'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối flow lần theo một đơn 600 nghìn thành ba dòng và 1,8 triệu cho thấy đúng cơ chế nhân bản khi ghép một-nhiều, và khối sim bắt người học viết LEFT JOIN thật.",
+  "giong_van": "Câu ngắn và có nhịp, nhưng bài SQL không có dòng SQL nào, thuật ngữ bị dịch tự chế ('giá trị rỗng', 'phép ghép ngoài') và cùng một câu mở bài lặp ở bốn trường."
+}

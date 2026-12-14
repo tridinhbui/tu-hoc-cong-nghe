@@ -1,0 +1,124 @@
+{
+  "slug": "thu-bao-tu-he-thong-gom-lai-mot-cho",
+  "id": 2483,
+  "unit": "L130-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Mỗi thông báo làm bạn nhìn sang hộp thư, đọc hai dòng, rồi mất mấy phút để quay lại việc cũ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài (chi phí chuyển ngữ cảnh, và vì sao phân loại sai hai chiều có giá khác nhau: gom nhầm thư khẩn đắt hơn nhiều so với để thư nhẹ nổi lên) chỉ được nêu trong hai đoạn một-hai câu; tiêu chí phân loại 'cần hành động sớm' không được giải thích bằng ví dụ biên.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3] và sections[5]: nêu chi phí bất đối xứng của hai kiểu phân loại sai, và một tiêu chí kiểm được (thông báo có hạn, số tiền, hoặc chờ chính bạn hành động thì nổi ngay).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3]",
+      "quote": "Bạn đặt quy tắc: thông báo từ phần mềm chứa chữ \"lỗi\" luôn nổi lên ngay.",
+      "loai": "quiz",
+      "vi_sao": "Hiện tượng từ khoá đơn lẻ bắt nhầm và cách sửa bằng người gửi không có trong thân bài này (chỉ có ở keyTakeaways 'Điều kiện bắt chữ lỗi cần thêm người gửi.'); nó được dạy ở bài 2-3 của chặng (quy-tac-hop-thu-tu-cau-noi-thuong, nhan-mau-cho-email-de-nhin-la-biet) nên là kiến thức nền, nhưng bài này không nhắc lại.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về bắt nhầm của từ khoá đơn lẻ vào callout sections[8] hoặc đoạn sections[5].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Thông báo yêu cầu phê duyệt của sếp, vì sếp sẽ nhắc lại nếu việc đó thực sự cần gấp hơn",
+      "loai": "quiz",
+      "vi_sao": "'Yêu cầu phê duyệt của sếp' mơ hồ: lời giải hiểu là phê duyệt đang chờ sếp ('Phê duyệt chờ sếp'), còn thân bài nói 'Yêu cầu phê duyệt đang chờ bạn: nổi ngay'. Nếu thư chỉ báo rằng yêu cầu của bạn đang chờ sếp duyệt thì nó đúng là loại chỉ để biết, nên phương án nhiễu này bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Viết rõ 'Sếp gửi yêu cầu bạn phê duyệt một khoản chi' và sửa explanation tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì AI luôn tóm tắt sai hết mọi thông báo nên không thể dùng được",
+      "loai": "quiz",
+      "vi_sao": "Hai phương án nhiễu của câu này ('luôn sai hết', 'hộp thư không cho đọc tóm tắt') là khẳng định tuyệt đối/vô lý, loại ngay khi đọc, nên câu thành gần hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì AI có thể đổi thứ tự thông báo, làm bạn đọc sai trình tự' hoặc 'Vì bản tóm tắt bỏ tên người gửi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].responses[0].text",
+      "quote": "4. Hạn rà soát quyền truy cập: 25/10 (thư 7)",
+      "loai": "su-pham",
+      "vi_sao": "Bản tóm tắt mẫu của phần 'chỉ để biết' lại chứa một hạn, trong khi bài dạy 'Thanh toán và hạn nộp: luôn nổi ngay'. Người học thấy ví dụ đạt chuẩn tự mâu thuẫn với quy tắc phân loại.",
+      "nguon": null,
+      "de_xuat": "Đổi dòng 4 thành thông tin không có hạn, hoặc thêm câu nhận xét rằng thư có hạn lọt vào cột gom là dấu hiệu phải chuyển nó sang cột nổi ngay.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Gom phần nhẹ, để phần nặng nổi lên.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép gần nguyên feynman.oneLiner 'Gom phần nhẹ, để phần nặng nổi lên ngay.'; summary.keyIdea và keyTakeaways[0] cũng cùng một câu 'hai loại: nổi ngay và gom cuối ngày'. Lặp ý giữa các trường (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn, ví dụ chi phí của một lần gom nhầm thanh toán so với mười lần bị gián đoạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items",
+      "quote": "Thanh toán và hạn nộp: luôn nổi ngay.",
+      "loai": "bien-tap",
+      "vi_sao": "list ngay sau flow nhắc lại đúng bước 'Phân loại' của flow (thanh toán, hạn, phê duyệt / chỉ để biết) mà không thêm gì; bài chỉ có hai heading nhãn ngắn và lời văn xuôi rất ít.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph giải thích tiêu chí phân loại kèm một ví dụ biên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Giống như bảo vệ toà nhà: người giao báo, tờ rơi để ở bàn đến cuối ngày mới đưa lên, còn chuyện báo cháy thì gọi ngay.",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác duy nhất của bài nằm trong feynman, khối bị gập vào 'Học sâu hơn' nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đưa câu so sánh bảo vệ toà nhà vào lead hoặc sections[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 10×2−5=15, 10×2=20, 10×2+5=25; các chú thích phép tính trong phương án đúng."
+    },
+    {
+      "where": "sections[9]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise; aiLab chỉ đọc."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "mất mấy phút để quay lại việc cũ — mức thời gian quay lại việc sau gián đoạn có nghiên cứu nào làm nền (vd. các đo của Gloria Mark) và có cần dẫn không"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình phân loại → gom → tóm tắt → đối chiếu thư gốc rõ ràng, aiLab và scenario cho thấy đúng hậu quả của tóm tắt làm mờ hạn và số tiền.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng văn xuôi quá mỏng: hai heading nhãn, mỗi đoạn một-hai câu, nghe giống dàn ý hơn là lời giải thích."
+}

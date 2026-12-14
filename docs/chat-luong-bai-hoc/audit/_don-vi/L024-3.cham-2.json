@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "gop-nhom-va-ham-tong-hop",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+    "total": 72.5,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng và exercise chạy khớp (starter báo lỗi misuse of aggregate, solution in đúng expectedOutput), cơ chế WHERE/HAVING, COUNT(*)/COUNT(cột), AVG bỏ NULL và fan-out được giải thích; nhưng thân bài không có khối mã SQL nào (gọi COUNT(*) là 'đếm theo dấu sao'), solution dùng COALESCE và GROUP BY 1 mà bài không dạy, quiz không có câu đọc mã/dự đoán đầu ra, heading 'Ba chỗ' nhưng liệt kê bốn, và application.secondary trùng nguyên văn closing[0]."
+  }
+]

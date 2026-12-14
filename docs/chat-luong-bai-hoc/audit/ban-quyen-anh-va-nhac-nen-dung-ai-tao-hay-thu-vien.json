@@ -1,0 +1,108 @@
+{
+  "slug": "ban-quyen-anh-va-nhac-nen-dung-ai-tao-hay-thu-vien",
+  "id": 2335,
+  "unit": "L115-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Ảnh do công cụ AI tạo: đọc điều khoản của chính công cụ đó về việc dùng cho công việc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tiêu đề hứa so sánh \"AI tạo hay thư viện\" nhưng toàn bộ phần AI là một dòng. Điều khoản của công cụ chỉ nói nhà cung cấp cho bạn làm gì; nó không bảo đảm ảnh không giống tác phẩm, nhân vật hay logo của người khác, và ở nhiều nơi (vd. Mỹ) ảnh thuần do AI tạo không được bảo hộ quyền tác giả nên công ty không độc quyền với nó. Đọc ToS là đủ là một đơn giản hoá có thể dẫn tới dùng sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: ToS trả lời được phép dùng không, không trả lời có xâm phạm người khác không; tránh prompt theo tên nghệ sĩ, nhân vật, thương hiệu; ảnh AI có thể không thuộc quyền riêng của công ty.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "và mỗi ảnh vẫn có chủ của nó.",
+      "loai": "su-pham",
+      "vi_sao": "Bài khẳng định mỗi ảnh có chủ nhưng không giải thích vì sao (quyền tác giả tự phát sinh khi tác phẩm được tạo ra, không cần đăng ký) và không dạy những khái niệm người học sẽ gặp ngay trên trang thư viện: giấy phép Creative Commons (BY, NC, CC0), \"royalty-free\" khác \"miễn phí\". Quiz[1] hỏi đúng các điều kiện này mà thân bài chỉ nêu tên.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph về cơ chế quyền tác giả tự động và một conceptTable ngắn: miễn phí / royalty-free / CC BY / CC BY-NC / CC0, có paragraph nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6]",
+      "quote": "Điều không phải là bằng chứng",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[5]) và comparison (sections[6]) là hai khối liệt kê đứng liền nhau không có đoạn nối (chuẩn mục 2 luật 1).",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph giữa hai khối nói vì sao ba nguồn cần ghi cùng một bộ thông tin.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[2]",
+      "quote": "Điều mơ hồ thì hỏi pháp chế, không để AI trả lời thay.",
+      "loai": "bien-tap",
+      "vi_sao": "closing gần như chép keyTakeaways[4] (\"Điều mơ hồ thì hỏi bộ phận pháp chế, không hỏi AI.\") và closing[0] chép keyTakeaways[0]; ý \"của ai, dùng vào việc gì\" xuất hiện ở subtitle, whyItMatters, explanation, feynman, summary, closing.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới, ví dụ bảng nguồn lập lúc chọn rẻ hơn nhiều so với lúc bị hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options",
+      "quote": "Số lượt tải của ảnh: nhiều lượt tải thì chắc chắn an toàn",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của câu này (không cần đọc thêm, số lượt tải, độ phân giải) là rơm; người học không cần hiểu giấy phép vẫn chọn đúng.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu thật: \"Chỉ cần ghi tên tác giả là dùng thương mại được\" hoặc \"Royalty-free nghĩa là không cần đọc điều kiện\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[1].text",
+      "quote": "(AI tự điền 'thư viện công ty' và 'dùng tự do' vì bạn không bảo để trống - những điều này chưa ai kiểm.)",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi này hiện cả khi người học đã chọn đúng phần \"task\" (bảo để trống) mà chỉ sai \"fmt\", nên nó trách người học điều họ đã làm đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm response requires [ctx, task] nói riêng về khuôn dạng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].parts[0].options[1].text",
+      "quote": "Tôi làm truyền thông nội bộ. Bài đăng công khai có 3 ảnh và 1 bài nhạc",
+      "loai": "bien-tap",
+      "vi_sao": "\"truyền thông nội bộ\" đi cùng \"bài đăng công khai\" tự mâu thuẫn trong chính phương án đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Tôi làm truyền thông ở công ty.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8].responses",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã. Đã đọc logic chọn phản hồi trong AiLabBlock.tsx để kiểm responses[1]."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Điều kiện dùng ảnh do công cụ tạo ra nằm trong điều khoản của chính công cụ đó — kiểm tình trạng bảo hộ quyền tác giả cho ảnh do AI tạo ở Việt Nam và Mỹ tại 2026-11 (Luật SHTT sửa đổi, hướng dẫn US Copyright Office) để bổ sung giới hạn."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Nhiễu trong quiz là những ngộ nhận có thật (cắt dưới 10 giây, xoá hình mờ, ghi 'sưu tầm từ internet', cắt góc ảnh) và bảng 4 cột dùng được ngay.",
+  "giong_van": "Giọng gần gũi, ví dụ mượn bàn họp dễ hiểu; nhưng cơ chế pháp lý chỉ được nêu, phần ảnh AI một dòng, và closing lặp keyTakeaways."
+}

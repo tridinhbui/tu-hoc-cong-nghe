@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-du-an-bang-tinh-cong-no-nho-tu-cap-nhat",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗ hổng có thật nhưng bị thổi phồng. Tra cứu được dạy ở bài trước cùng chặng (Bài 7, cong-thuc-tra-cuu-gia-tu-bang-san-pham), và chính bài này nhắc nó ở openingQuestion, keyTakeaways[0] và summary.formula ('tra cứu khách'), nên câu quiz vẫn trả lời được, ba phương án nhiễu đều sai rõ, khoá không sai. Tuy vậy thân bài đúng là không đặt tra cứu vào bảng công nợ: 'Bảng gồm ba khối' là dữ liệu / phần tính / tín hiệu, aiLab chỉ ra SUMIFS, bốn bước ở sections[6] và application đều không có bước tra cứu, diagram cũng không. Quiz explanation khẳng định bảng 'cần tra thông tin từ danh sách khách' mà bài không cho thấy tra cái gì, từ bảng nào. 'Tra cứu giá' ở câu mở đầu là tên kỹ năng ở Bài 7, không mâu thuẫn trực tiếp với 'tra cứu thông tin khách', nhưng việc áp nó vào bảng này bị bỏ ngỏ. Không ai bị chấm sai, nên là lỗ hổng mạch lạc nội dung (Medium), không phải High.",
+    "bang_chung": "Đọc lib/lessons-data/mini-du-an-bang-tinh-cong-no-nho-tu-cap-nhat.json: sections[3] liệt kê 'Khối thứ nhất là dữ liệu... thứ hai là phần tính... thứ ba là tín hiệu'; đếm 'tra cứu' trong toàn bài = 5 lần (openingQuestion, quiz[0] option + explanation, keyTakeaways, summary), 0 lần trong sections. 'LOOKUP' = 0 trong bài này, 5 trong Bài 7 (id 2446, 'Công thức tra cứu giá từ bảng sản phẩm sang bảng đơn hàng')."
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "luong-tu-dong-so-voi-macro-va-nhac-viec",
+    "where": "quiz[4].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là các khối sections không nêu riêng tiêu chí tần suất. Nhưng nguyên tắc mà câu hỏi chấm thì thân bài có dạy, chỉ ở dạng tổng quát. Flow bước 1 nói 'Đừng dựng thứ phức tạp hơn vấn đề', khối comparison nói 'Công cụ nhỏ nhất đủ dùng. Dễ bảo trì', closing nói 'chọn cái nhỏ nhất làm được việc'. Kịch bản s_over cho thấy hai ngày dựng luồng là uổng khi chỉ cần lời nhắc. Ý cụ thể 'việc hiếm làm chỉ cần lời nhắc kèm ghi chú' nằm ở keyTakeaways[2] và summary.commonMistake, và cả hai đều hiện cho người học trong trang bài. LessonPageClient.tsx in keyTakeaways.slice(0,3), tức có keyTakeaways[2], cùng commonMistake trong thẻ Feynman. Thẻ này nằm trong mục 'đào sâu', phải bấm mở mới thấy, nhưng vẫn là nội dung bài. Ngoài ra câu hỏi suy ra được từ thân bài. Phương án C mâu thuẫn với 'quên -> nhắc việc', phương án A và D trái với 'công cụ nhỏ nhất đủ dùng'. Đáp án được chấm không sai, người học hiểu bài không bị chấm trượt. Vậy đây không phải mức High. Cùng lắm là một gợi ý nhỏ: thêm một câu về tần suất vào flow hoặc paragraph.",
+    "bang_chung": "Trong lesson JSON: sections[4] flow step1.detail 'Đừng dựng thứ phức tạp hơn vấn đề'; comparison.left 'Công cụ nhỏ nhất đủ dùng. Dễ bảo trì'; closing 'chọn cái nhỏ nhất làm được việc'; keyTakeaways[2] 'Việc hiếm làm thường chỉ cần lời nhắc kèm ghi chú các bước.'; summary.commonMistake 'Dựng luồng cho một việc người ta chỉ làm vài lần mỗi năm.'. Trong components/LessonPageClient.tsx: dòng 446 keyTakeaways.slice(0, 3) và dòng 464-466 summary.commonMistake được render trong thẻ Feynman."
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "luong-gui-nham-nguoi-va-cach-chan-truoc",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã đọc toàn bộ 12 khối sections: không khối nào nói tới thư có nội dung nhạy cảm, khiếu nại của khách, hay việc luồng chỉ soạn bản nháp. Bước duyệt trong flow chỉ áp cho thư có người ngoài công ty hoặc vượt ngưỡng số người nhận, không phải theo nội dung thư. Ý 'không đi hàng loạt, chỉ soạn nháp' chỉ có ở keyTakeaways[4] (và explanation của chính câu này). Lỗi có thật, nhưng hạ xuống Medium: nguyên tắc 'duyệt phải đứng trước bước gửi' được dạy kỹ (flow bước 2, scenario s2, keyTakeaways[1]), và ba phương án nhiễu đều trái với nguyên tắc đó, nên người học hiểu bài vẫn suy ra được đáp án; khái niệm 'bản nháp' là phần mở rộng chưa dạy chứ không phải câu đánh đố hoàn toàn.",
+    "bang_chung": "Quét mọi chuỗi trong lesson tìm 'nháp', 'nhạy cảm', 'khiếu nại': chỉ khớp ở whyItMatters (nghĩa khác: 'bản nháp nội bộ tới tay khách'), quiz[3].explanation, quiz[4], keyTakeaways[4]; không khớp nào trong sections."
+  },
+  {
+    "slug": "khong-de-mat-khau-the-to-truoc-cong-cu",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc nói không khối nào trong sections dạy việc này, nhưng thân bài có cả hai ý. sections[4] (paragraph) giải thích luồng 'được nhiều người xem, sao chép và lưu lịch sử', mật khẩu dán vào sẽ 'đi theo luồng tới bất cứ nơi nào luồng đi', đây đúng là lý do xoá ô không đủ. sections[7] (scenario, nhánh bad_paste) cho thấy hậu quả và cách khắc phục: 'Chị phải đổi mật khẩu và trả lời câu hỏi của IT'. sections[8] nói thêm mật khẩu 'nằm lại trong luồng'. Thân bài không có một khối hướng dẫn trực tiếp tên là 'lỡ dán thì làm gì', nhưng cả ba ý mà đáp án và explanation cần (lộ là phải đổi, báo IT, có bản lưu) đều đã có. Hướng dẫn đổi mật khẩu ngay khi bị lộ cũng khớp với khuyến nghị chung của NIST SP 800-63B (buộc đổi khi có bằng chứng bị lộ).",
+    "bang_chung": "sections[4].text: 'luồng được nhiều người xem, sao chép và lưu lịch sử'; sections[7].nodes.bad_paste.text: 'Chị phải đổi mật khẩu và trả lời câu hỏi của IT'."
+  }
+]

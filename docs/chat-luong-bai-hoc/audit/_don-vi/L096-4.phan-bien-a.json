@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "cham-diem-nha-cung-cap-bang-tieu-chi-cua-ban",
+    "where": "sections[4].steps[0].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đã đọc toàn bộ bài (sections, quiz, practicePrompt, aiLab, realWorldExample): không chỗ nào dạy quy số đo về thang 0-100 hay đảo chiều cho tiêu chí 'càng thấp càng tốt'. Bước 1 chọn 'tỷ lệ đơn có hàng lỗi' và 'thời gian phản hồi email trung bình' (đơn vị giờ), bước 2 đặt trọng số, rồi feynman chỉ nói 'cộng điểm từng tiêu chí nhân trọng số'. quiz[2] và aiLab đưa thẳng '70' điểm lỗi hàng, '80' điểm phản hồi; aiLab còn bảo người học dán 'số đơn lỗi, phản hồi' (số thô) nhưng đầu ra lại là điểm 0-100 không có bước đổi. Bước 5 yêu cầu 'Tự tính lại một nhà bằng máy tính' nên người học cần đúng bước bị bỏ. Không tìm thấy câu nào kiểu 'quy đổi', 'càng thấp càng tốt', '100 - tỷ lệ lỗi'. Lời buộc đúng; mức High hợp lý vì đây là kỹ năng chính của bài và làm theo nguyên văn thì xếp hạng bị đảo.",
+    "bang_chung": "naive.py: X=(95% đúng hẹn, 2% lỗi, 4 giờ), Y=(95%, 10% lỗi, 24 giờ), trọng số 0,5/0,3/0,2. Nhân thẳng: X=48.9, Y=55.3 (nhà kém hơn được điểm cao hơn). Quy về 0-100 cùng chiều (100-lỗi, 100*(1-giờ/48)): X=95.23, Y=84.5. grep 'quy đổi|quy về|càng thấp|ngược chiều' trong lessons-data/<slug>.json: chỉ khớp 'thang 10/100' (opening) và 'vượt thang 100' (quiz/practicePrompt), không chỗ nào nói về chuẩn hoá."
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "slug": "mini-project-ke-hoach-mot-trang-cho-du-an-nho",
+  "id": 2044,
+  "unit": "L086-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "lập 6 thư mục (1 ngày); phân loại 100 tệp đầu (3 ngày); phân loại 200 tệp còn lại (5 ngày); rà lại (2 ngày)",
+      "loai": "ky-thuat",
+      "vi_sao": "Bản nháp \"tốt\" mà bài đưa làm mẫu ghi \"đã nhân hệ số 1,5\" nhưng các việc cộng lại 1 + 3 + 5 + 2 = 11 ngày, trong khi chính bài (quiz[2], scenario s2) nói 6 ngày × 1,5 = 9 ngày. Hai việc 3 ngày và 5 ngày cũng vi phạm luật \"việc dưới hai ngày\" mà flow bước 2 của bài này và bài chia-viec-lon-thanh-viec-nho-co-nguoi-nhan dạy. Người học nhận đúng đáp án mẫu làm sai cả hai kỹ năng bài đang ghép.",
+      "nguon": null,
+      "de_xuat": "Sửa bản mẫu thành các việc ≤ 2 ngày cộng đúng 9 ngày (vd. lập thư mục 1; phân loại 3 đợt 100 tệp, mỗi đợt 2; rà lại 2), mốc ngày 5 và ngày 9.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bad2.text",
+      "quote": "Việc thật mất chín ngày. Mốc ngày 10 trong kế hoạch trễ hai ngày",
+      "loai": "ky-thuat",
+      "vi_sao": "Nếu việc mất 9 ngày thì mốc ngày 10 không trễ; người học giữ 6 ngày thì mốc trong kế hoạch phải là ngày 6 và trễ 3 ngày. Số liệu trong nhánh hậu quả tự mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Viết \"Kế hoạch hẹn xong ngày 6, việc thật mất chín ngày: trễ ba ngày...\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Đọc ngược kế hoạch dọn kho, bước \"xoá tệp cũ\" đang thiếu điều kiện nào?",
+      "loai": "su-pham",
+      "vi_sao": "Kế hoạch dọn kho có ba phạm vi khác nhau trong cùng bài: aiLab chốt \"chưa xoá tệp nào\", scenario s3 nói \"xoá tệp cũ\" chưa nằm trong phạm vi, còn realWorldExample và câu quiz này coi xoá là một bước của kế hoạch. Người học vừa được dạy phạm vi chặn việc xoá lại bị hỏi điều kiện của bước xoá.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một phạm vi; nếu giữ \"chưa xoá\", đổi câu hỏi sang bước \"dời tệp sang thư mục mới\" (điều kiện: phòng khác biết đường dẫn mới).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Ghi tên là mốc tự động hoàn thành",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa không ai thật sự tin (AGENTS.md luật 4); cùng kiểu với quiz[3].options[2] \"Chọn một ngày đẹp trời để cả phòng cùng ngồi dọn\" và quiz[0].options[2]. Nhiều câu chỉ còn hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Để người đó tự làm toàn bộ phần việc của mốc cho nhanh\" hoặc \"Để cuối dự án biết khen thưởng ai\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn mảnh ghép",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài là một nhãn, không phải mệnh đề; thân bài chủ yếu nhắc lại bốn bài trước, phần mới (vì sao thứ tự này) chỉ nằm ở explanation câu mở đầu và một callout.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. \"Thứ tự quyết định: mỗi mảnh dựa trên mảnh trước\") và thêm một paragraph giải thích chuỗi phụ thuộc giữa bốn mảnh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Bước 2 - Việc dưới hai ngày, ước lượng nhân hệ số cũ.",
+      "loai": "bien-tap",
+      "vi_sao": "List cuối bài chép lại flow sections[4], diagram và summary.formula; đứng liền closing nên hai khối liệt kê sát nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list, hoặc thay bằng một mẫu trang kế hoạch hoàn chỉnh (khối code text) cho người học chép.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Chụp lại màn hình kho tài liệu trước khi bắt đầu dọn",
+      "loai": "quiz",
+      "vi_sao": "Trước một bước khó hoàn tác, sao lưu trạng thái là điều kiện hợp lý; lời giải chỉ gạt đi là \"chi tiết\" mà không nói vì sao ảnh chụp màn hình không thay được bản sao lưu hay sự đồng ý của phòng khác.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation một câu: ảnh chụp không khôi phục được tệp, và sao lưu cũng không thay được việc hỏi người còn dùng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "chia-viec-lon-thanh-viec-nho-co-nguoi-nhan",
+      "noi_dung": "Bài đó dạy tách việc dưới hai ngày; bản mẫu aiLab ở sections[5].responses[0] của bài này có việc 3 ngày và 5 ngày mà vẫn được trình bày là kết quả tốt."
+    }
+  ],
+  "diem_manh": "Bài ghép đúng bốn kỹ năng của chặng vào một việc thật (dọn kho 300 tệp), có câu tính hệ số với nhiễu mang phép tính và một mốc kiểm mẫu có ngày, số đếm được và tên người.",
+  "giong_van": "Câu ngắn và dễ đọc, nhưng bài lặp nhiều giữa diagram, flow, list và summary, và các con số trong ví dụ mẫu không khớp nhau."
+}

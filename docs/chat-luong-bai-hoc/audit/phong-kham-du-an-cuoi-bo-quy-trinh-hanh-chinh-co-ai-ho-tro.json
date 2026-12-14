@@ -1,0 +1,108 @@
+{
+  "slug": "phong-kham-du-an-cuoi-bo-quy-trinh-hanh-chinh-co-ai-ho-tro",
+  "id": 2199,
+  "unit": "L101-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Ghi người duyệt và ngày duyệt trên từng mảnh, rồi mới trình",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá bảo người học tự ghi ngày duyệt TRƯỚC khi trình quản lý duyệt, tức ghi một lần duyệt chưa xảy ra. Điều này phá đúng luận điểm chính của bài (dòng người duyệt là bằng chứng đã có người xem): người làm theo sẽ tạo ra tài liệu ghi 'đã duyệt ngày X' khi chưa ai duyệt. Chính application lại viết đúng là 'ngày duyệt dự kiến', nên bài tự mâu thuẫn. Cùng thứ tự đảo này lặp ở flow (bước 3 ghi người duyệt và ngày trước bước 4 trình quản lý duyệt), ở lựa chọn 'good' của scenario s2 và ở quiz[4].",
+      "nguon": null,
+      "de_xuat": "Sửa phương án thành dạng 'Ghi tên người sẽ duyệt và để trống ô ngày duyệt, rồi mới trình' (hoặc 'gắn nhãn bản nháp chờ duyệt' như bài 10), và nói trong explanation rằng ngày duyệt do người duyệt điền khi đồng ý.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Mỗi mảnh có một dòng đầu: người duyệt, ngày duyệt, ngày xem lại.",
+      "loai": "su-pham",
+      "vi_sao": "Bước 3 của flow điền ngày duyệt trước bước 4 'Trình quản lý duyệt', nên quy trình mẫu chính của bài dạy điền ngày duyệt trước khi có duyệt. Không nói ai điền dòng này và khi nào.",
+      "nguon": null,
+      "de_xuat": "Đổi bước 3 thành 'Chừa dòng người duyệt (tên người sẽ duyệt, ngày để trống)' và nói ở bước 4 rằng người duyệt điền ngày khi đồng ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Ghi ngày duyệt lại rồi nhờ người có trách nhiệm xem trước khi dùng tiếp",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng lại đặt việc ghi ngày duyệt trước việc người có trách nhiệm xem. Phương án này còn là phương án dài nhất duy nhất (71 ký tự so với 51-54), vượt dải ±20% của luật 6, nên đoán được bằng độ dài.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành 'Nhờ người có trách nhiệm xem lại, rồi ghi ngày duyệt mới' và rút về cùng dải độ dài; làm dài một phương án nhiễu bằng một sai lầm thật thay vì cắt đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[4].text",
+      "quote": "Bộ quy trình cần được xem lại mỗi ba tháng và khi có thay đổi lớn.",
+      "loai": "quiz",
+      "vi_sao": "Nhiệm vụ bảo bấm vào 'những câu AI tự thêm mà bạn chưa hề đưa', và callout ngay sau dặn không để AI thêm 'số liệu' bạn chưa đưa. Chu kỳ 'ba tháng' không xuất hiện ở bất kỳ chỗ nào khác trong bài hay trong bài trước, nên theo đúng luật của bài thì đây cũng là câu AI tự thêm - nhưng nó không được đánh dấu lỗi. Người học áp dụng đúng luật bị tính một lần bấm nhầm (AiLabBlock cho phép tối đa 1 lần bấm nhầm, nên chưa làm trượt bài, nhưng phản hồi nói người học sai).",
+      "nguon": null,
+      "de_xuat": "Hoặc nêu chu kỳ xem lại ba tháng trong task/thân bài như một thông tin bạn đã đưa cho AI, hoặc đổi câu thành không chứa con số mới (ví dụ 'Bộ quy trình có ngày xem lại ghi trên từng mảnh').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Gom bốn mảnh vào một thư mục.",
+      "loai": "bien-tap",
+      "vi_sao": "Bước 1 gom 'bốn mảnh' (đã gồm danh sách việc không làm với AI) rồi Bước 2 lại 'Thêm danh sách việc không làm với AI' - tự mâu thuẫn, trong khi flow nói gom ba mảnh rồi thêm danh sách. Cả khối list chỉ chép lại flow và diagram, và đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list thành một paragraph mang phần còn thiếu (ai điền dòng duyệt, chu kỳ xem lại, xử lý khi một mảnh hết hạn), hoặc ít nhất sửa 'bốn mảnh' thành 'ba mảnh đã có'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Trên đầu mỗi mảnh, một dòng ghi ai duyệt và duyệt ngày nào. AI giúp soạn, nhưng dòng đó là của người.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là đoạn văn xuôi duy nhất của thân bài và chỉ nêu, không giải thích: không nói vì sao dòng duyệt khiến người đọc tin được, ai được tính là người duyệt cho từng loại mảnh (tin mẫu khác tờ hướng dẫn chuyên môn), xem lại khi nào, và một mảnh hết hạn thì xử lý ra sao. Bài chỉ có một heading; trực giác nằm trong feynman bị gập vào 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này thành 2-3 đoạn mở bằng cụm in đậm: vì sao dòng duyệt là bằng chứng, ai duyệt mảnh nào, điều gì kích hoạt xem lại. Đổi heading thành một mệnh đề nêu luận điểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Tin mẫu, tờ hướng dẫn, quy trình ca, danh sách việc không làm với AI",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'cần có đủ những mảnh nào' là câu nhớ định nghĩa; cả bộ quiz là năm câu nhớ/áp dụng hiển nhiên với nhiễu dễ loại (ví dụ 'Xoá luôn ngày duyệt cũ để không ai thấy nó đã quá cũ', 'Sửa thành \"AI đã kiểm tra hai lần\" để nghe đáng tin hơn', 'Để tài liệu trông trang trọng'), không phải sai lầm người học thật sự mắc (luật 3). Ngoài ra bộ 'đủ' bỏ qua bản báo lỗi/nhật ký lỗi của bài 19 và tờ trả lời của quản lý ở bài 18, ngay trước bài này, mà không nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Thay ít nhất hai câu bằng câu chẩn đoán: cho một dòng đầu tệp cụ thể và hỏi nó thiếu gì; cho một tình huống quy định đổi và hỏi mảnh nào phải xem lại. Viết nhiễu từ sai lầm thật (ví dụ để người soạn tự ký là người duyệt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Bạn hoàn tất bộ quy trình và sắp trình quản lý. Việc nào cần làm cuối cùng?",
+      "loai": "bien-tap",
+      "vi_sao": "Câu luyện tập hỏi lại gần nguyên ý câu mở đầu và quiz[1] (ghi người duyệt và ngày duyệt); cùng một câu 'mỗi mảnh ghi người duyệt và ngày duyệt' lặp ở whyItMatters, diagram, paragraph, flow, aiLab, keyTakeaways, summary và list mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Dùng practicePrompt cho một tình huống khác (ví dụ một mảnh hết hạn xem lại giữa ca) và viết lại keyTakeaways/closing sao cho mỗi trường thêm một ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "lib/lessons-data/phong-kham-du-an-cuoi-bo-quy-trinh-hanh-chinh-co-ai-ho-tro.json", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; chỉ kiểm tệp JSON hợp lệ bằng python3 -m json.tool và đo độ dài phương án."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "phong-kham-du-an-nho-bo-to-huong-dan-ba-trang", "noi_dung": "Bài 10 dạy gắn nhãn 'bản nháp chờ duyệt' cho tờ chưa duyệt; bài này lại bảo ghi người duyệt và ngày duyệt trước khi trình quản lý, tức đánh dấu như đã duyệt khi chưa duyệt."}
+  ],
+  "diem_manh": "Khối aiLab bắt lỗi AI tự bịa chứng nhận và tự cho phép trả lời câu hỏi về thuốc là tình huống thật, gắn đúng hai rủi ro chính của chặng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên và dễ đọc, nhưng thân bài gần như chỉ nêu khẳng định, một heading nhãn và nhiều trường lặp cùng một câu về người duyệt."
+}

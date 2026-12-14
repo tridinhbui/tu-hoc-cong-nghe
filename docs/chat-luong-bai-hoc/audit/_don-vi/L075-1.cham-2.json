@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "moi-cong-nghe-giai-mot-bai-toan-kinh-doanh",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Đúng, khoá đáp án đều đúng và scenario gắn sát việc thật, nhưng sáu công nghệ chỉ được định nghĩa trong conceptTable (văn xuôi giải thích ~150 từ, một heading nhãn), cùng ý 'bắt đầu từ bài toán' lặp ở comparison/callout/scenario/summary/keyTakeaways. Quiz 1 hỏi đúng phép so sánh văn phòng chỉ có trong khối feynman, khối này bị gập vào phần Học sâu hơn."
+  }
+]

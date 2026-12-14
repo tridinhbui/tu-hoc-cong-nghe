@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "ban-chep-loi-tu-ai-doc-lai-va-danh-dau-nghi-ngo",
+    "where": "sections[6].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Vế chính đúng: task nói thẳng 'Bản ghi âm gốc không có câu nào về khuyến mãi hay hoàn tiền', và đoạn sai duy nhất (segments[3]) đúng là câu nói về khuyến mãi 10% và hoàn tiền. Người học không cần dùng kỹ năng nào của bài, chỉ cần dò chữ 'khuyến mãi'. Bài tập còn không mô phỏng được bước 'nghe lại' (không có âm thanh), nên gợi ý trong task là con đường duy nhất để biết, tức là đáp án nằm ngay trong đề. Vế thứ hai (phạt người làm đúng) chỉ đúng một phần: bước 2 của khối flow (sections[5]) bảo gạch chân 'mọi số, tên riêng, ngày giờ', nên ai bấm segments[0],[1],[2] cùng [3] có falseFlags=3 và bị chấm trượt. Tuy vậy spotHint bảo bấm đoạn 'nghi là bịa hoặc sai', còn gạch chân trong bài là bước trước khi nghe lại, chưa phải kết luận là sai. Bấm 1 đoạn rủi ro kèm [3] vẫn đạt. Vì vậy phần 'phạt người làm đúng' là có thật nhưng mơ hồ hơn lời buộc nói. Lỗi lộ đáp án là đủ cho mức High: lượt đạt khối thực hành được ghi vào recordExercisePass và làm bằng chứng kỹ năng, nên một lượt đạt không cần kỹ năng sẽ làm phồng các con số đó.",
+    "bang_chung": "Chạy lại logic SpotErrorLab (AiLabBlock.tsx: ok = caught === errorIdx.length && falseFlags <= 1) trên segments thật: chỉ [3] -> caught 1, falseFlags 0, ok true; [0,1,2,3] -> falseFlags 3, ok false; [1,2,3] -> falseFlags 2, ok false; [1,3] -> falseFlags 1, ok true. Task: 'Bản ghi âm gốc không có câu nào về khuyến mãi hay hoàn tiền.' segments[3]: 'Công ty cũng đồng ý khuyến mãi 10% cho đơn này và hoàn tiền nếu giao trễ.' sections[5] bước 2: 'Mọi số, tên riêng, ngày giờ, mã hàng...'"
+  }
+]

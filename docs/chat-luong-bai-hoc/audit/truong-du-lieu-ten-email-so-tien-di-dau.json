@@ -1,0 +1,113 @@
+{
+  "slug": "truong-du-lieu-ten-email-so-tien-di-dau",
+  "id": 2425,
+  "unit": "L124-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Nó dùng cùng nhãn, nên sửa nhãn một chỗ là sửa được cả hai bước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy hai mô hình dữ liệu mâu thuẫn nhau. Ở đây và ở aiLab segments[4], bước gửi thư lấy trường Email TỪ BIỂU MẪU, nên một cặp nối sai ở bước ghi dòng không ảnh hưởng tới thư. Nhưng scenario nút 'd' ('thư xác nhận vẫn gửi tới \"địa chỉ\" 350.000') và 'bad2', cùng practicePrompt.explanation ('các bước khác vẫn đọc theo tên cột cũ'), lại giả định bước gửi thư đọc từ CỘT của bảng. Thêm nữa, cặp nối được chọn riêng ở từng bước (callout của chính bài nói dữ liệu chảy theo cặp nối ở bước ghi dòng), nên 'sửa nhãn một chỗ là sửa được cả hai bước' là sai: sửa cặp nối ở bước ghi dòng không đổi bước gửi thư, còn đổi tên câu hỏi trên biểu mẫu thường làm đứt các cặp nối đã chọn chứ không tự sửa chúng.",
+      "nguon": null,
+      "de_xuat": "Chọn một mô hình và nói rõ: mỗi bước có cặp nối riêng; bước gửi thư nối trường Email từ biểu mẫu (hoặc từ dòng vừa ghi) - nếu từ dòng vừa ghi thì lỗi cột mới lan sang thư. Bỏ câu 'sửa nhãn một chỗ là sửa được cả hai bước'; viết lại nút 'd'/'bad2' cho khớp mô hình đã chọn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Giữ nguyên dữ liệu, chỉ đổi tiêu đề hai cột cho khớp với nội dung bên dưới, rồi báo mọi người",
+      "loai": "quiz",
+      "vi_sao": "Trong tình huống của câu (cột B tiêu đề 'Email' chứa tiền, cột C tiêu đề 'Số tiền' chứa email), đổi chỗ hai tiêu đề cho ra một bảng mà mọi ô nằm dưới đúng nhãn; bước nào đọc cột theo tên tiêu đề sẽ lấy đúng dữ liệu. Lời giải bác nó bằng 'các bước khác vẫn đọc theo tên cột cũ' - chỉ đúng nếu bước sau tham chiếu theo chữ cái cột, điều bài không nói. Một người hiểu bài có thể bảo vệ nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Đổi tình huống sao cho đổi tiêu đề rõ ràng không đủ (ví dụ hai tiêu đề trùng nhau ở bảng tổng hợp khác, hoặc chỉ một cột bị lệch), hoặc nói rõ bước sau đọc theo vị trí cột.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao nên đặt tên trường rõ như \"So_tien_thanh_toan\" thay vì \"Cau3\"?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy việc đặt tên trường; ý này chỉ có ở keyTakeaways[3] và application.secondary. Ngoài ra lời giải nói 'Khách thấy câu hỏi chứ không thấy tên trường bên trong', trong khi ở nhiều công cụ biểu mẫu phổ biến tên trường mà luồng nhận chính là nội dung câu hỏi khách nhìn thấy - bài không phân biệt hai trường hợp.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (sau flow) một đoạn: tên trường luồng nhận lấy từ đâu, và vì sao tên rõ giúp chọn đúng cặp nối; hoặc bỏ câu này.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Biểu mẫu có ba trường nhưng bước ghi dòng chỉ cần hai. Nên làm gì với trường thừa?",
+      "loai": "quiz",
+      "vi_sao": "Trường không được nối thì sao (vẫn nằm trong dữ liệu đơn, không làm lỗi luồng) không được dạy ở thân bài; người học phải suy ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào detail bước 'Bước ghi dòng nối trường': trường không nối vẫn đi theo đơn, không bắt buộc dùng hết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Khi chạy thử thấy lệch thì làm gì",
+      "loai": "su-pham",
+      "vi_sao": "Dưới heading này chỉ có khối scenario; vì scenario không phải khối thực hành đầu tiên (aiLab đứng trước) nên nó bị đưa vào mục gập 'Học sâu hơn'. Trên trang, heading đứng trơ ngay trên closing, không có nội dung.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn dưới heading (thứ tự khi lệch: đọc cặp nối, sửa một cặp, chạy đơn giả thứ hai), hoặc bỏ heading.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.b.text",
+      "quote": "Bạn thấy trường Tổng tiền đang nối vào cột Email.",
+      "loai": "bien-tap",
+      "vi_sao": "Trường được gọi là 'Số tiền' ở mọi nơi khác; scenario và aiLab segments[0] gọi là 'Tổng tiền' mà không ghi đó là lỗi - đúng loại nhầm nhãn mà bài đang dạy soát.",
+      "nguon": null,
+      "de_xuat": "Dùng thống nhất 'Số tiền'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một cửa hàng bánh nhỏ (hypothetical)",
+      "loai": "bien-tap",
+      "vi_sao": "Chữ tiếng Anh 'hypothetical' lọt vào văn bản tiếng Việt, trong khi company đã ghi 'Tình huống minh hoạ'.",
+      "nguon": null,
+      "de_xuat": "Bỏ '(hypothetical)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Mỗi mẩu dữ liệu có một nhãn; luồng chép theo nhãn, nên lỗi thường nằm ở chỗ nối nhãn với ô.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý 'mỗi mẩu dữ liệu có nhãn, luồng chép theo nhãn' lặp ở keyTakeaways[0], summary.keyIdea, closing.lines[0] và feynman.oneLiner. Bài cũng bỏ qua một sai lầm thường gặp thật ở bối cảnh Việt Nam: số tiền '350.000' có thể bị bảng tính đọc thành 350 hoặc thành chữ tuỳ cài đặt vùng.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn; thêm callout 'Bẫy: đúng cột nhưng sai kiểu' về dấu phân cách hàng nghìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Nó dùng cùng nhãn, nên sửa nhãn một chỗ là sửa được cả hai bước. — Trong các công cụ tự động hoá phổ biến (Zapier, Make, n8n), đổi tên câu hỏi biểu mẫu/tiêu đề cột có tự cập nhật các cặp nối ở mọi bước không, hay làm đứt cặp nối?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt rõ trường - cột - bước, và cách soát bằng đơn giả có giá trị dễ nhận ra ('Thử Một', 'thu1@example.com', '111') là mẹo thực hành cụ thể, dùng ngay được.",
+  "giong_van": "Câu ngắn, ẩn dụ người chép phiếu dễ hiểu, heading có mạch; trừ chữ 'hypothetical' lọt vào và tên trường Số tiền/Tổng tiền không thống nhất."
+}

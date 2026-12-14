@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "dong-lenh-bon-lenh-dau-tien",
+    "where": "sections[4].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Phần chính của lời buộc đúng. Trong PowerShell (bài bảo người dùng Windows mở PowerShell), ls là bí danh của Get-ChildItem. Cmdlet này không có tham số hay bí danh tham số nào bắt đầu bằng 'la', nên -la không khớp tham số nào và báo lỗi. Thế mà sections[6] dạy 'Thêm -la để thấy cả tệp ẩn', sections[9] lấy ls -la làm ví dụ, và application.message bảo người học 'Gõ ls -la và đọc từng cột'. Vậy câu 'bốn lệnh trong bài này hoạt động ở cả ba' là sai đúng ở thao tác bài giao cho người học làm ngay. Các lệnh trần (pwd, ls, cd .., cd ~, cat) thì đúng là chạy được trong PowerShell. Riêng ý phụ 'cd không tham số không về thư mục nhà trên 5.1' thì tôi không chứng minh được: tài liệu chính thức bản 5.1 ghi điều ngược lại. Máy này không có pwsh nên không chạy thử được. Tôi giữ mức High vì đây là bài đầu tiên về dòng lệnh, và nhiệm vụ 'Làm ngay hôm nay' sẽ báo lỗi đỏ với người học Windows. Phòng mô phỏng (sim terminal) trong app không bị ảnh hưởng.",
+    "bang_chung": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem?view=powershell-7.4 — mục Notes: 'Windows: ls' là bí danh của Get-ChildItem. Danh sách tham số gồm Attributes, Depth, Directory(ad), Exclude, File(af), Filter, FollowSymlink, Force, Hidden(ah,h), Include, LiteralPath(PSPath,LP), Name, Path, ReadOnly(ar), Recurse(s), System(as), cùng các tham số chung; không cái nào bắt đầu bằng 'La'. Về cd: trang set-location?view=powershell-5.1 viết 'If no path is provided, Set-Location defaults to the current user's home directory', trái với ý phụ của người audit. Không chạy được PowerShell: 'which pwsh powershell' trả 'not found'."
+  }
+]

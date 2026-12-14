@@ -1,0 +1,140 @@
+{
+  "slug": "phat-hanh-dan-thay-vi-bat-cho-tat-ca",
+  "id": 1521,
+  "unit": "L068-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "openingOptions[3]",
+      "quote": "Nó làm cho việc quay lui về phiên bản cũ diễn ra nhanh hơn khi có sự cố",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là 'giúp được gì mà kiểm thử kỹ không giúp được', và chính explanation thừa nhận 'Quay lui nhanh là lợi ích thật'. Một người hiểu bài bảo vệ được phương án này; phân biệt 'hệ quả' với 'mục đích' không có trong câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm thật (vd. 'Nó giảm số lỗi còn trong bản phát hành'), hoặc sửa câu hỏi thành 'Mục đích chính của phát hành dần là gì?'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Không tách được chỉ số của phiên bản mới khỏi chỉ số của phiên bản cũ",
+      "loai": "su-pham",
+      "vi_sao": "Điều kiện tách chỉ số của hai phiên bản - đáp án của quiz[4] - không được dạy trong thân bài; nó chỉ xuất hiện ở sections[11].lines[0] (closing), keyTakeaways và application.secondary.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào thân bài bằng cách gộp vào sections[7] (không thêm khối trước exercise), kèm phép tính: ở 1%, bản mới hỏng 100% chỉ nâng tỷ lệ lỗi chung thêm khoảng 1 điểm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.dung.text",
+      "quote": "chỉ khoảng hai nghìn người gặp lỗi",
+      "loai": "ky-thuat",
+      "vi_sao": "Ở mức 1% của 200.000 người là 2.000 người TIẾP XÚC bản mới; với tỉ lệ lỗi 3% thì theo chính định nghĩa của exercise (số người ở mức đó nhân tỉ lệ lỗi) là khoảng 60 người gặp lỗi, không phải hai nghìn. Node 'tiep' cũng tính 'gấp mười lần' theo cùng cách lẫn lộn.",
+      "nguon": null,
+      "de_xuat": "Viết 'chỉ khoảng hai nghìn người tiếp xúc bản mới, chừng 60 người gặp lỗi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Ngẫu nhiên hoặc theo nội bộ trước, không theo nhóm dùng ít nhất để cho an toàn",
+      "loai": "ky-thuat",
+      "vi_sao": "Explanation đòi 'Nhóm đầu phải đại diện cho lưu lượng thật', nhưng người dùng nội bộ chính là nhóm KHÔNG đại diện (thiết bị, dữ liệu, hành vi khác). Đáp án mâu thuẫn với lý lẽ của chính nó; ngoài ra vế 'không theo nhóm dùng ít nhất' lặp lại phương án nhiễu options[1], tự lộ đáp án.",
+      "nguon": null,
+      "de_xuat": "Tách hai vai: nội bộ là bước dogfood trước, còn nhóm % đầu tiên phải ngẫu nhiên; bỏ vế phủ định khỏi đáp án và nói rõ giới hạn của nhóm nội bộ trong sections[4].items[1].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Chuyển lưu lượng về mất vài giây.",
+      "loai": "ky-thuat",
+      "vi_sao": "Không nêu giới hạn: chuyển lưu lượng không hoàn tác được dữ liệu bản mới đã ghi hay migration lược đồ đã chạy. Người học có thể tin quay lui luôn tức thì và trọn vẹn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: quay lui bằng lưu lượng chỉ trọn vẹn khi bản mới tương thích ngược về dữ liệu (dẫn sang bài về gỡ bỏ/migration).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Ngưỡng đặt trước, không phải cảm giác",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample không có ví dụ thật nào - trường company là một khẩu hiệu, và description chép lại gần nguyên văn sections[6].right.text ('Câu trả lời luôn nghiêng về tiếp tục, vì đã đi được nửa đường rồi').",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ví dụ thực tế (một quy trình canary có ngưỡng tự động dừng) hoặc một tình huống minh hoạ ghi rõ là minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Phát hành dần không làm thay đổi an toàn hơn - nó làm cho thiệt hại khi thay đổi sai nhỏ đi.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters trùng nguyên văn sections[0].text (lead) và gần trùng keyTakeaways[0]; sections[2].text trùng explanation câu mở đầu; sections[7].text trùng quiz[3].explanation. Cùng một câu xuất hiện ở nhiều vị trí, trái chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (vd. một sự cố cụ thể), và viết lại các câu trùng ở vị trí sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Mức đầu nhỏ tới mức khó chịu, và tính bằng giờ chứ không bằng phút.",
+      "loai": "su-pham",
+      "vi_sao": "Bốn quyết định chỉ được NÊU trong một list; vì sao giữ bằng giờ (cần đủ lưu lượng để chỉ số có ý nghĩa) chỉ có trong quiz[1].explanation, còn cách chọn ngưỡng và thời gian giữ không được giải thích từng bước.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích quan hệ mức % - lượng lưu lượng - thời gian cần giữ để thấy được một tỉ lệ lỗi cho trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao ngưỡng dừng phải được viết ra trước khi bắt đầu phát hành?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu dự đoán đầu ra của vòng lặp dừng ở mức vượt ngưỡng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy được, in cả bốn mức 'tiếp tục' và 'Người gặp lỗi tối đa: 0' - trượt như mong muốn."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput từng dòng; 100000*3.6/100 làm tròn ra 3600."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "u (nghìn) * x (%) * a (%) / 10 đúng bằng số người; mặc định 200 nghìn, 4% ra 8000 người ở 100%."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Phần lớn sự cố sản xuất bắt nguồn từ một thay đổi vừa được đưa lên. — cần nguồn thống kê (vd. báo cáo SRE) để nói 'phần lớn'."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập dừng ở mức vượt ngưỡng và biểu đồ thiệt hại gắn chặt với ý chính: thiệt hại tỉ lệ với mức đã đạt khi dừng.",
+  "giong_van": "Câu ngắn, giọng tự nhiên, nhưng nhiều câu được chép nguyên văn giữa lead, whyItMatters, callout, comparison và realWorldExample."
+}

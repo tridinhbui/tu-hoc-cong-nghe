@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "bien-tap-viet-lai-cung-y-cho-tung-doi-tuong",
+    "where": "sections[5].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "responses[0] requires facts+audience+limit (bản 'đạt'). Task chỉ cho thứ Sáu 9 giờ, Hội trường A, lý do phòng cũ có việc; phần audience chỉ nói 'nhân viên xác nhận dự', không có hạn. Phần limit tốt dặn 'không thêm ... lý do mới; chỗ nào thiếu thông tin thì ghi [cần bổ sung]', feedback của nó còn nói 'chỗ thiếu được đánh dấu chứ không bịa'. Vậy bản mẫu lẽ ra phải ghi hạn xác nhận là [cần bổ sung]; '17 giờ thứ Tư' là hạn AI tự đặt, đúng lỗi mà bài kế tiếp (quiz[3], flow bước 3, segment[3] có error 'AI tự đặt hạn') dạy phải bắt. Người học được cho xem lỗi này như kết quả lý tưởng. Không chấm điểm nên không lên Critical.",
+    "bang_chung": "grep '17 giờ' trong bien-tap-viet-lai-cung-y-cho-tung-doi-tuong.json: chỉ xuất hiện ở responses[0].text; task/parts không có. bien-tap-du-an-nho-mau-email-noi-bo-mot-trang quiz[3] correct=3: 'không tự đặt hạn, chưa có thì ghi [cần bổ sung]'."
+  },
+  {
+    "slug": "bien-tap-du-an-nho-mau-email-noi-bo-mot-trang",
+    "where": "sections[5].segments[4].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Task liệt kê đúng ba thông tin đưa vào (nhắc nộp báo cáo tháng, hạn chưa quyết, người nhận là trưởng nhóm) và yêu cầu 'Đánh dấu những câu AI tự thêm'. Nơi nộp 'hộp thư chung của phòng' không có trong đó nên là chi tiết AI tự thêm (người nhận có thể gửi tới nơi sai). segments[4] không có trường error, nên AiLabBlock.tsx dòng 192/236-238 xếp lần đánh dấu nó vào falseFlags và hiện nhãn spotFalse = 'Đoạn này đúng' (lesson-block-practice.ts:29). Người học vẫn đạt nhờ ok = caught===errorIdx.length && falseFlags <= 1 (dòng 193), nên thiệt hại là phản hồi sai chứ không phải điểm sai; hạ xuống Medium.",
+    "bang_chung": "AiLabBlock.tsx:192 falseFlags = flags không có error; :193 ok = ... && falseFlags <= 1; :238 label c.spotFalse; lesson-block-practice.ts:29 spotFalse: \"Đoạn này đúng\". 'hộp thư' chỉ xuất hiện ở segments[4] trong json bài."
+  }
+]

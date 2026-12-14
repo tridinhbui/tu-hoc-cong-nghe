@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "ghi-so-tay-nghien-cuu-de-nguoi-khac-lam-lai",
+    "where": "quiz[4].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "The flow block teaches recording the access date ('ngày bạn truy cập'). The idea of saving a copy of the source is in keyTakeaways, which is lesson content shown to the learner, not something outside the lesson. The other three options are wrong for reasons the lesson gives: blaming the colleague, silently swapping the source (the lesson stresses keeping a trace of everything), and letting AI find a substitute (the aiLab block warns that AI invents sources). The question can be answered from the lesson. At most the body could mention snapshots once more, which is a minor gap, not High.",
+    "bang_chung": "lessons-data/ghi-so-tay-nghien-cuu-de-nguoi-khac-lam-lai.json: sections[4].steps[2].detail 'tên, ngày đăng, ngày bạn truy cập, đường dẫn'; keyTakeaways[4] 'Ghi ngày truy cập và nơi lưu bản chụp nguồn.'; aiLab feedback 'AI sẽ lấp chỗ trống bằng nguồn và lý do nghe hợp lý nhưng bạn chưa hề xem.'"
+  },
+  {
+    "slug": "dieu-khong-nen-dan-vao-o-tim-kiem",
+    "where": "openingOptions[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "The question asks 'Thứ nào KHÔNG nên có trong ô hỏi?'. Option 3 ends with 'cùng tên khách cho tiện', and the customer's name is exactly what the lesson says not to paste (paragraph 'Thứ nhất là tên và thông tin liên hệ của khách'; keyTakeaways 'Thay tên khách bằng khách A'). So the whole of option 3 also should not go in the box, and a learner who understood the lesson can defend picking it. The explanation makes it worse: it says 'giọng điệu đều không nhận ra được ai', which describes option 3 as harmless and contradicts the name inside it. The answer key is ambiguous and the explanation is wrong about the option. Fix: replace 'tên khách' in the distractor with something harmless, without trimming the correct answer.",
+    "bang_chung": "openingOptions[3] = 'Giọng điệu bạn muốn dùng và độ dài mong muốn của thư cùng tên khách cho tiện'; correctOption = 0; explanation: 'Mô tả chung, mức giảm giả định và giọng điệu đều không nhận ra được ai'; sections[3].text: 'Thứ nhất là tên và thông tin liên hệ của khách hoặc nhân viên.'"
+  },
+  {
+    "slug": "dieu-khong-nen-dan-vao-o-tim-kiem",
+    "where": "quiz[2].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "The body never mentions the chat-history setting by name, but the question tests applying principles the body does teach. (1) Pasting into the box means sending the data out: lead 'bạn đang gửi nó ra ngoài', keyTakeaways[0]. (2) Data that has left cannot be taken back: comparison 'Không lấy lại được'. (3) If unsure, ask IT or legal: paragraph, callout, closing. The body also says the policy of an approved tool depends on the kind of data, and the comparison mentions a tool changing its policy. Those points are enough to rule out 'biến mất ngay', 'đóng tab' and 'bản trả phí luôn riêng tư tuyệt đối', and to land on 'hỏi IT'. I could not check the retention policies of specific tools on the web (search budget used up), but the keyed answer is cautious and makes no specific factual claim, so the risk of it being wrong is low.",
+    "bang_chung": "lessons-data/dieu-khong-nen-dan-vao-o-tim-kiem.json: sections[0] 'Mỗi lần bạn dán thứ gì đó vào ô hỏi AI, bạn đang gửi nó ra ngoài'; comparison.right 'Không lấy lại được'; sections[3] 'Nếu không chắc, hỏi bộ phận IT hoặc pháp chế trước khi dán'; closing 'Không chắc thì hỏi IT hoặc pháp chế.'"
+  }
+]

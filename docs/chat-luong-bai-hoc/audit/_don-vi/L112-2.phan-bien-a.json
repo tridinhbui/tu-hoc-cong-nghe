@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-mot-cau-hoi-ba-nguon-da-kiem",
+    "where": "quiz[5].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đúng về mặt dữ kiện nhưng bị thổi phồng. Ba trong bốn thành phần của đáp án (câu hỏi, nguồn đã mở, khớp/lệch) được dạy rõ ở flow bước 3 ('Mỗi nguồn một dòng: khớp, lệch hay không thấy, kèm câu gốc'), ở diagram và list; comparison còn nói 'Bạn lưu lại được bằng chứng'. Phần chưa được dạy là ghi 'mất bao lâu' và ý 'dùng cho lần sau' (thân bài chỉ ước 'Tổng cộng chừng hai mươi phút', không bảo ghi lại thời gian). Tuy vậy câu vẫn trả lời được bằng chính nội dung bài: ba phương án sai (chỉ giữ câu trả lời AI; tên công cụ và giờ bắt đầu; không ghi gì) đều trái với những gì bài dạy, không có phương án nào khác chứa câu hỏi/nguồn/khớp-lệch. Không đánh dấu sai người đã hiểu bài, nên chỉ là khoảng hở nhỏ giữa quiz và thân bài, không phải High.",
+    "bang_chung": "Đã đọc lib/lessons-data/du-an-nho-mot-cau-hoi-ba-nguon-da-kiem.json: grep 'lần sau' chỉ khớp trong quiz[5].question và quiz[5].explanation; grep 'mất bao lâu' chỉ khớp quiz[5].options[1] và explanation; thân bài chỉ có 'Tổng cộng chừng hai mươi phút nếu câu hỏi đủ hẹp' (ước lượng, không phải mục ghi lại). Flow bước 3 detail: 'khớp, lệch hay không thấy, kèm câu gốc'; comparison.left: 'Bạn lưu lại được bằng chứng'. Thư mục verify-run/L112-2-a không tồn tại; không có mã để chạy."
+  }
+]

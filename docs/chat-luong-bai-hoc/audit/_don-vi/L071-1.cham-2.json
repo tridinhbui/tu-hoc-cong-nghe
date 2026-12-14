@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "dieu-kien-tien-quyet-truoc-khi-khoi-cong",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Đúng và mã chạy khớp (starter trượt, solution in đúng), nhưng thân bài chỉ một paragraph và hai heading; quiz hỏi 'dữ liệu giả' và 'hỏi mất bao lâu, ai duyệt' mà thân bài không dạy, quiz[4] có nhiễu cũng đúng (người phụ trách kỹ thuật cụ thể cũng là 'một cái tên'), bài tập chỉ đổi sum thành max và ngầm giả định các điều kiện độc lập. Ý lặp nhiều giữa paragraph, flow, quiz ('không có hoá đơn', 'cẩn thận tiết kiệm ở chỗ khác'), diagram vẽ chuỗi tuần tự trái với thông điệp xin song song."
+  }
+]

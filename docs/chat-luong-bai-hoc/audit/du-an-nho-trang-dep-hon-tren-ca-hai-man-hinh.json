@@ -1,0 +1,111 @@
+{
+  "slug": "du-an-nho-trang-dep-hon-tren-ca-hai-man-hinh",
+  "id": 2534,
+  "unit": "L135-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 1,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 53.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Kiểm lại cách bạn đã thử, vì đạt hết ngay lần đầu là hiếm",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy ý 'đạt hết ngay lần đầu là dấu hiệu nên nghi ngờ cách thử'; quiz chấm một nguyên tắc không có trong sections, và chính explanation thừa nhận 'Đạt hết ngay lần đầu có thể đúng'.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (callout sau flow) một đoạn về việc kiểm cách thử khi mọi mục đều đạt, kèm ví dụ thử trên máy tính thay vì điện thoại; hoặc thay câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "trang ổn trên cả điện thoại lẫn máy tính",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa kiểm cả hai màn hình nhưng sáu mục chỉ kiểm trên điện thoại, và flow còn dặn 'Đừng dùng máy tính vì nó che mất nhiều lỗi'; không có bước nào xem trang trên màn hình rộng.",
+      "nguon": null,
+      "de_xuat": "Thêm một lượt xem trên máy tính (chữ quá dài dòng, ảnh vỡ khi phóng to) hoặc đổi tiêu đề cho khớp nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "Chữ - đọc được trên điện thoại mà không phải phóng to, đoạn văn ngắn gọn.",
+      "loai": "su-pham",
+      "vi_sao": "Sáu mục chỉ được liệt kê, không có tiêu chí đo được (cỡ chữ ~16px, vùng bấm ~44-48px, tỷ lệ tương phản 4,5:1, thời gian tải mục tiêu) và không giải thích vì sao; bài gần như chỉ là danh sách.",
+      "nguon": null,
+      "de_xuat": "Thêm cho mỗi mục một phép thử và một ngưỡng cụ thể, kèm một câu vì sao ngưỡng đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[1]",
+      "quote": "Chặng tiếp theo: thay chữ mẫu bằng nội dung thật và đưa cho người khác xem.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài kế tiếp (thay-chu-mau-bang-noi-dung-that-cua-ban) là 'Chặng 56, Bài 16', cùng chặng, không phải chặng tiếp theo.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bài sau: ...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "lead",
+      "quote": "Bạn đã biết sửa từng chỗ, xem trên điện thoại, chọn màu và xử lý ảnh.",
+      "loai": "bien-tap",
+      "vi_sao": "Lead lặp gần nguyên câu đầu whyItMatters ('Bạn đã học sửa từng chỗ, xem trên điện thoại, chọn màu, xử lý ảnh'); keyTakeaways[0], diagram[0], quiz[0] cũng lặp danh sách sáu mục.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (vì sao một lần sửa làm lệch mục khác).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Đẹp, sáng tạo, độc đáo, hiện đại, nổi bật và thu hút khách",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi chỉ đòi nhớ danh sách sáu mục tuỳ ý của bài; phương án nhiễu này là chuỗi tính từ, gần như nhiễu vô nghĩa bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Đổi câu thành tình huống: một lỗi cụ thể thuộc mục nào và kiểm bằng cách nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "AI không nhìn thấy trang của bạn nên lời xác nhận của nó không phải kiểm tra",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: nhiều công cụ AI xem được ảnh chụp màn hình hoặc mở trang. Ý đúng là lời xác nhận của AI không thay được việc tự bấm thử trên điện thoại thật.",
+      "nguon": null,
+      "de_xuat": "Viết: 'AI chưa bấm thử trang trên điện thoại của khách, nên lời xác nhận của nó không phải kiểm tra'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Ảnh đầu trang nặng 9 MB, hãy hướng dẫn thu nhỏ và giữ nguyên các phần khác",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài hơn hẳn ba nhiễu (khoảng 75 so với 45-55 ký tự) và là phương án duy nhất có số đo; quiz[3] cũng vậy - mẹo chọn phương án dài nhất.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng một sai lầm thật (vd. nêu 9 MB nhưng yêu cầu 'tối ưu mọi ảnh và chữ').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Vòng 'sửa hẹp một mục rồi chạy lại cả danh sách' được minh hoạ cụ thể bằng tình huống ảnh thu nhỏ đẩy nút Gọi sát mép.",
+  "giong_van": "Giọng thân thiện, câu ngắn, nhưng bài gần như chỉ là danh sách và nhắc lại sáu mục ở nhiều trường."
+}

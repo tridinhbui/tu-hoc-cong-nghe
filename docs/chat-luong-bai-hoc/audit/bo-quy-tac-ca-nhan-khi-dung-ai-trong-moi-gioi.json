@@ -1,0 +1,138 @@
+{
+  "slug": "bo-quy-tac-ca-nhan-khi-dung-ai-trong-moi-gioi",
+  "id": 2139,
+  "unit": "L095-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Không đưa vào: tên khách, số giấy tờ, địa chỉ chi tiết, ảnh hồ sơ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Danh sách mẫu 'không đưa vào' bỏ sót số điện thoại, email, số tài khoản và chi tiết đời sống của khách - những thứ bài 16 của chặng (nhan-ra-thong-tin-khong-nen-dan-vao-ai) liệt kê rõ. Chính realWorldExample kể người môi giới phát hiện mình đã dán số điện thoại khách, rồi viết quy tắc 'Không đưa vào: tên, số giấy tờ, địa chỉ' - vẫn thiếu số điện thoại. Người học chép khung mẫu này sẽ tiếp tục dán số điện thoại vào AI.",
+      "nguon": null,
+      "de_xuat": "Viết lại dòng này theo tiêu chí của bài 16 ('nếu đọc xong tìm ra được đúng khách đó thì chưa được che') và thêm số điện thoại, email, số tài khoản, chi tiết gia đình; sửa câu quy tắc trong realWorldExample cho có số điện thoại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Sai lầm khó rút lại nhất là dữ liệu khách đã đi ra ngoài, nên 'không đưa vào' đi đầu.",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy thứ tự ưu tiên này: flow ở sections[4] và danh sách Bước 1–4 ở sections[10] đều bắt đầu từ việc ghi lại việc đã nhờ AI rồi chia bốn nhóm, không nói nhóm nào viết trước. Ý 'bắt đầu từ không đưa vào' và lý do 'khó rút lại' chỉ có ở keyTakeaways và trong chính lời giải - người học chỉ đọc thân bài không có căn cứ để chọn.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (ví dụ một paragraph sau list ở sections[3]) một đoạn nói vì sao nhóm 'không đưa vào' viết trước: lỗi ở ba nhóm kia sửa được trước khi gửi khách, còn dữ liệu đã dán thì không lấy lại được.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Chia thành ba nhóm: được làm, tự kiểm, không đưa vào",
+      "loai": "bien-tap",
+      "vi_sao": "Sơ đồ nói ba nhóm trong khi lead, list, flow, explanation, keyTakeaways và summary đều nói bốn phần (thêm 'hỏi người khác'). Mâu thuẫn ngay trong bài về chính khung bài dạy.",
+      "nguon": null,
+      "de_xuat": "Sửa thành bốn nhóm, thêm 'hỏi người có chuyên môn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][1]",
+      "quote": "Đúc kết từ kinh nghiệm thật",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh với danh sách kiểm của phi công không nói giới hạn của nó: checklist hàng không là bản chuẩn do hãng/nhà sản xuất ban hành, không do từng phi công tự viết - tức đúng loại 'bản quy tắc chuẩn lấy từ nơi khác' mà comparison ở sections[6] bảo là 'khó nhớ vì không phải bạn rút ra'. Hai khối kéo người học về hai hướng ngược nhau. Thêm nữa feynman bị gập trong 'Học sâu hơn' nên phần trực giác duy nhất của bài phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Nói rõ điểm giống (ngắn, đọc từng dòng, dùng lúc bận) và điểm khác (phi công dùng bản chuẩn, bạn tự viết vì công việc môi giới mỗi người một khác); đưa trực giác lên một paragraph trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Quy tắc trong đầu mất đi đúng lúc bạn bận nhất.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài - vì sao một trang viết sẵn giữ được hành vi khi bận mà trí nhớ thì không, và vì sao lời của chính mình dễ làm theo hơn - chỉ được nêu như khẳng định, lặp ở whyItMatters, explanation, comparison, quiz[2], không có đoạn nào giải thích. Bài cũng không nói giới hạn: trang quy tắc cũng bị lờ đi khi quen mắt, hoặc khi hai dòng xung đột.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích cơ chế (lúc vội người ta làm theo thói quen chứ không suy nghĩ lại; một dòng nhìn thấy ngay ở điểm hành động thay cho việc phải nhớ) và một câu về giới hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[0]",
+      "quote": "Bước 1 - Ghi lại việc bạn nhờ AI trong hai tuần.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một quy trình (ghi lại việc → chia nhóm → viết ngắn → dán nơi thấy → xem lại hằng tháng) xuất hiện ở diagram, flow sections[4], application, realWorldExample và lại ở list sections[10]; list này đứng sát closing nên thành hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc thay list sections[10] bằng một paragraph thêm góc nhìn mới (ví dụ dấu hiệu trang quy tắc đã hết tác dụng), giữ số khối trước các khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn phần của trang quy tắc",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn, không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận. Chuỗi khối là list → flow → aiLab → comparison → callout → scenario → list → closing, gần như toàn khối liệt kê/thực hành, ít paragraph nối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề (vd. 'Viết nhóm không đưa vào trước, vì đó là lỗi không rút lại được', 'Trang quy tắc phải sống cùng việc thật') kèm paragraph nối giữa các khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Tự gửi tin nhắn cho khách vào ban đêm khi bạn đã ngủ",
+      "loai": "quiz",
+      "vi_sao": "Quiz[0] và quiz[1] hỏi lại chính khung bốn nhóm của bài (gần như câu định nghĩa), và nhiều nhiễu bị loại ngay khi đọc: phương án này, 'Vì quy tắc dài thì mới đầy đủ và có tác dụng', 'Vì công ty yêu cầu mọi nhân viên phải tự viết quy tắc'. Không câu nào đưa một tình huống mơ hồ cần phân loại (ví dụ dán ghi chú đã che tên nhưng còn số căn).",
+      "nguon": null,
+      "de_xuat": "Thay một hai câu định nghĩa bằng câu chẩn đoán: cho một đoạn ghi chú thật và hỏi dòng nào vi phạm nhóm 'không đưa vào'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.good.text",
+      "quote": "Ghi thêm vào trang quy tắc một dòng: 'ghi chú thoại của khách cũng là dữ liệu cần che'.",
+      "loai": "su-pham",
+      "vi_sao": "Kết thúc tốt của scenario rút ra bài học về ghi chú thoại trong khi không bước nào của tình huống nhắc tới ghi chú thoại; quiz[3] cũng coi đó là chỗ thiếu mới phát hiện, dù bài 16 đã xếp 'thông tin gia đình trong ghi chú' vào nhóm không dán.",
+      "nguon": null,
+      "de_xuat": "Thêm một nút trong scenario có ghi chú thoại thật, hoặc đổi dòng rút ra cho khớp với điều vừa xảy ra.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Nó không để cho họ giỏi hơn mà để họ không quên điều quan trọng lúc bận.",
+      "loai": "bien-tap",
+      "vi_sao": "'không để cho họ giỏi hơn' đọc lủng củng, nghe như dịch máy.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Nó không làm họ giỏi hơn; nó giữ cho họ không quên điều quan trọng lúc bận.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nhan-ra-thong-tin-khong-nen-dan-vao-ai",
+      "noi_dung": "Bài 16 của chặng liệt kê số điện thoại, email, số tài khoản và chi tiết đời sống (kể cả thông tin gia đình trong ghi chú) là không bao giờ dán vào AI; bài này đưa danh sách 'không đưa vào' chỉ có tên, số giấy tờ, địa chỉ, ảnh hồ sơ, và quiz[3] coi ghi chú thoại là chỗ thiếu mới."
+    }
+  ],
+  "diem_manh": "aiLab dạy đúng một kỹ năng thật - bắt AI chỉ sắp xếp danh sách của mình và để trống [cần tôi bổ sung] thay vì tự thêm quy tắc hay bịa trích dẫn luật - và scenario gắn trang quy tắc vào ba khoảnh khắc cụ thể của một buổi sáng bận.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, xưng hô gần gũi; nhưng bài gần như toàn khối liệt kê với một heading nhãn, và cùng một quy trình năm bước được nói lại ở năm chỗ."
+}

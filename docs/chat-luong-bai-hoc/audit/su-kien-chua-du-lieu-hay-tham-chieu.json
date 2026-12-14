@@ -1,0 +1,133 @@
+{
+  "slug": "su-kien-chua-du-lieu-hay-tham-chieu",
+  "id": 188,
+  "unit": "L013-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].right.text",
+      "quote": "Đó là lý do kỹ thuật duy nhất thật sự.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới làm sai: kích thước (claim-check) không phải lý do duy nhất để gửi tham chiếu. Lý do khác được chấp nhận rộng rãi: dữ liệu nhạy cảm/PII không nên lan ra mọi người nghe và khó xoá khỏi log sự kiện (chính quiz[3] của bài thừa nhận 'lộ dữ liệu nhạy cảm' là chi phí thật); người nghe cần trạng thái MỚI NHẤT (làm mới cache, đồng bộ chỉ mục tìm kiếm) và sự kiện đến sai thứ tự — khi đó sự kiện 'thông báo' + đọc lại hiện trạng là mẫu đúng. Bài tự mâu thuẫn và dạy người học bác bỏ các thiết kế hợp lệ.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Mặc định chứa dữ liệu. Tham chiếu hợp lý khi dữ liệu quá lớn, khi dữ liệu nhạy cảm, hoặc khi người nghe thật sự cần trạng thái mới nhất chứ không cần sự thật của thời điểm' — và nêu tên hai mẫu (event notification, event-carried state transfer).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Khi có nhiều người nghe và mỗi người trong số họ cần một phần dữ liệu khác nhau",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng theo thực hành chuẩn: khi người nghe đa dạng nhu cầu, sự kiện mỏng + tham chiếu là lý do thường được nêu để tránh nhồi mọi trường vào hợp đồng (chính quiz[3] cảnh báo đưa quá nhiều trường). Đáp án chỉ đúng nhờ khẳng định 'kích thước là lý do duy nhất' ở trên, vốn quá đơn giản hoá. Tương tự options[0] (bản ghi hay đổi) đúng khi người nghe cần trạng thái mới nhất.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi vào bối cảnh 'người nghe cần sự thật của thời điểm', hoặc thay nhiễu bằng nhầm lẫn thật.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia đều là chi phí thật nhưng chúng đo được và trả được.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án kia đều đúng trong khi câu hỏi 'Rủi ro của việc đưa quá nhiều dữ liệu vào sự kiện là gì?' không có giới hạn ('lớn nhất', 'tinh vi nhất') — nhiễu cũng đúng theo brief.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Rủi ro khó phát hiện nhất...' hoặc thay ba nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao nên có phiên bản trong sự kiện?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm phiên bản sự kiện chỉ được dạy ở closing (một câu), không có trong thân bài — quiz hỏi điều thân bài chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân (sau mục 'Nhưng đừng đưa quá nhiều') về phiên bản lược đồ sự kiện và sự kiện cũ còn trong hàng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì người nghe không cần biết dịch vụ nào đã phát ra sự kiện đó",
+      "loai": "quiz",
+      "vi_sao": "Có thể bảo vệ được: chỉ gửi mã định danh thì người nghe PHẢI biết dịch vụ phát để gọi ngược, còn sự kiện chứa dữ liệu thì không — đây chính là một mặt của tính tách rời mà câu hỏi hỏi.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Vì sự kiện chứa dữ liệu không bao giờ phải đổi lược đồ'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Tuỳ vào kích thước dữ liệu, vì sự kiện quá lớn sẽ ảnh hưởng tới thông lượng hàng đợi",
+      "loai": "quiz",
+      "vi_sao": "Gần với chính lập trường của bài (tham chiếu chỉ khi dữ liệu quá lớn); người đọc dễ bảo vệ 'tuỳ kích thước'. Khác biệt chỉ nằm ở mệnh đề lý do.",
+      "nguon": null,
+      "de_xuat": "Đổi thành sai lầm rõ hơn, vd. 'Gửi cả hai: dữ liệu đầy đủ và mã, rồi để người nghe tự chọn nguồn nào tin'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Mỗi trường trong sự kiện là một phần của hợp đồng",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu giới hạn quan trọng của sự kiện chứa dữ liệu: sự kiện đến sai thứ tự hoặc giao lại sẽ mang ảnh chụp cũ đè lên mới (nối bài thu-tu-tin-nhan); và không nêu tên mẫu (claim-check, event-carried state transfer) để người học tra tiếp.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn về ảnh chụp cũ khi sự kiện đến sai thứ tự và cách phòng (phiên bản bản ghi), nêu tên mẫu tiếng Anh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "vì đổi nó nghĩa là sửa mọi người tiêu thụ cùng lúc",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp nguyên văn câu đầu của lead; và mâu thuẫn nhẹ với closing (có phiên bản thì không cần sửa mọi người tiêu thụ cùng lúc). realWorldExample cũng gần trùng nguyên văn callout sections[2].",
+      "nguon": null,
+      "de_xuat": "Viết lại whyItMatters/realWorldExample để thêm góc nhìn mới (vd. một hệ thống thật).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vấn đề tinh vi nhất của việc chỉ gửi mã định danh là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise JavaScript (bẫy sao chép tham chiếu đối tượng) nhưng không câu quiz nào đọc mã/dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: đưa `du_lieu: kho[id]` (không sao chép) trong rào ``` và hỏi 'sự kiện nói' in ra gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in '(không có)', người nghe theo 'huy', gọi ngược 1 — trượt đúng."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp expectedOutput; gán tham chiếu kho[id] không sao chép sẽ in 'huy' nên không qua — bài tập phụ thuộc vào hiểu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế 'đọc ra trạng thái đã đổi' được giải thích cụ thể và bài tập JS bắt đúng cái bẫy sao chép tham chiếu, khớp chính luận điểm 'sự kiện mang sự thật, không mang con trỏ'.",
+  "giong_van": "Giọng rõ, có lập luận phản biện ('nghe hợp lý và nó ngược'), nhưng khẳng định quá tuyệt đối và whyItMatters/lead, callout/realWorldExample trùng nguyên văn."
+}

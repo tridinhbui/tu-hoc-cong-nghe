@@ -1,0 +1,121 @@
+{
+  "slug": "dns-tu-ten-mien-toi-dia-chi-ip",
+  "id": 314,
+  "unit": "L028-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "tra được ra IP nghĩa là lớp tên ổn; gọi thẳng IP mà vào được nghĩa là dịch vụ vẫn sống và vấn đề nằm ở DNS",
+      "loai": "ky-thuat",
+      "vi_sao": "Lập luận tự mâu thuẫn: vế đầu kết luận lớp tên ổn, vế sau kết luận lỗi ở DNS với cùng một phép thử. Nếu tên tra ra IP X và gọi X vào được thì trang qua tên cũng phải vào được - phép thử như mô tả không tách được hai lớp. Phép tách đúng là so IP tra được với IP bạn biết là đúng (hoặc gọi thẳng IP đúng), và tra qua nhiều máy phân giải. Ngoài ra với HTTPS/máy chủ ảo/CDN, gọi thẳng IP thường thất bại vì thiếu Host/SNI dù dịch vụ vẫn sống, nên làm theo nguyên văn dẫn tới kết luận sai 'máy chủ sập'. Cùng lập luận lặp ở quiz[2].explanation và sections[4].text.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Tra tên ra IP: không ra gì hoặc ra IP cũ là lỗi ở lớp tên. Ra đúng IP thì gọi thẳng IP đó (curl --resolve để giữ tên miền): vào được là dịch vụ sống...'. Sửa tương ứng callout và quiz[2].explanation.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "A dùng cho tên miền chính còn CNAME chỉ dùng được cho tên miền phụ ở dưới",
+      "loai": "quiz",
+      "vi_sao": "Nửa sau của phương án nhiễu đúng: CNAME không đặt được ở tên miền gốc, và chính explanation của câu này nói 'có vài chỗ không dùng CNAME được - điển hình là tên miền gốc'. Người hiểu bài có thể bảo vệ một nửa phương án; chỉ nửa về A là sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận rõ sai, vd. 'CNAME trỏ tới IP dự phòng, A trỏ tới IP chính' kèm lý do.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Trong hai ngày sau đó vẫn có người vào máy chủ cũ. Không ai làm sai - bản ghi cũ có thời gian sống hai mươi bốn giờ",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo đúng cơ chế bài dạy, TTL 24 giờ thì bản đệm cũ hết hạn chậm nhất 24 giờ sau khi đổi; 'hai ngày' vượt quá TTL mà bài không giải thích (máy phân giải không tuân thủ TTL, kết nối giữ lâu…), nên ví dụ mâu thuẫn với cơ chế vừa học.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'suốt một ngày sau đó', hoặc nói rõ phần vượt TTL là do vài máy phân giải không tuân thủ TTL.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Hiểu bộ nhớ đệm và thời gian sống của bản ghi sẽ giải thích được vì sao đổi cấu hình xong mà nửa người dùng vẫn vào chỗ cũ.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'đổi rồi vẫn vào chỗ cũ, phải hạ TTL trước' lặp ở whyItMatters, explanation, realWorldExample, quiz[3], keyTakeaways[2-3], application, conceptTable, flow.steps[4] và machine.explanation - gần mười lần.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở flow và machine; viết lại application/keyTakeaways để thêm góc khác (vd. nâng TTL lại sau khi ổn định, TTL âm cho bản ghi không tồn tại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "Bộ đệm được điền ở giây 0 bằng câu trả lời cũ và chỉ hỏi lại khi đến hạn",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập không có `explanation`, và kết quả 'TTL 60 giây ... từ giây thứ 120' là hệ quả của các thời điểm tra [30,120,…] chứ không phải của TTL; người học dễ hiểu nhầm TTL 60 vẫn trễ 60 giây sau khi đổi. Starter cũng đã in đúng dòng TTL 60, nên chỉ dòng TTL 300 phân biệt đúng sai.",
+      "nguon": null,
+      "de_xuat": "Thêm explanation nói vì sao 120 (lượt tra đầu tiên sau khi hết hạn) và thêm một thời điểm tra 60 hoặc 90 để TTL 60 cho kết quả khác starter.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[1].detail",
+      "quote": "yêu cầu đi tới máy phân giải mà /etc/resolv.conf trỏ tới",
+      "loai": "ky-thuat",
+      "vi_sao": "Trên Ubuntu dùng systemd-resolved, resolv.conf trỏ tới stub 127.0.0.53 chứ không phải máy phân giải nhà mạng; macOS không dùng tệp này để phân giải. Người học chạy `cat /etc/resolv.conf` sẽ thấy khác bài.",
+      "nguon": null,
+      "de_xuat": "Thêm nửa câu: 'trên nhiều bản Linux mới đó là bộ đệm cục bộ 127.0.0.53, xem `resolvectl status` để biết máy phân giải thật'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "dig +trace vi-du.vn",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã và bài tập Python nhưng không câu quiz nào đọc đầu ra (vd. đọc cột 287 trong dòng dig) - chuẩn §5.1.",
+      "nguon": null,
+      "de_xuat": "Đổi một câu định nghĩa (quiz[0]) thành câu đọc dòng `dig +noall +answer` và hỏi bản đệm còn bao lâu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in 120 cho cả hai TTL, trượt dòng TTL 300 như mong đợi."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in đúng 'TTL 300 ... 300' và 'TTL 60 ... 120'."
+    },
+    {
+      "where": "sections[10] machine",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy simulateDns của lib/lesson-blocks/machine.js với mọi TTL 10-300: chỉ 110 và 120 đạt (stale ≤1, hỏi ≤3); solutionTtl 120 hợp lệ; TTL 300 hỏi 2 lần đúng như gợi ý."
+    },
+    {
+      "where": "sections[5] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Cần mạng, không chạy; cú pháp dig +short / +trace / +noall +answer đúng, đầu ra mẫu dùng IP tài liệu 203.0.113.10."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế đệm nhiều tầng và đánh đổi TTL được dạy bằng cả bài tập mô phỏng lẫn máy kéo TTL có hai ràng buộc, và mã bash có đầu ra kèm chú thích.",
+  "giong_van": "Rõ, tự nhiên, giữ TTL/CNAME/A record đúng; một ý 'hạ TTL trước khi chuyển' bị nhắc gần mười lần qua các trường."
+}

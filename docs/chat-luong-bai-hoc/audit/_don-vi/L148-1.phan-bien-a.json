@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "ty-le-va-so-tuyet-doi-khi-bao-cao-tang-gap-doi",
+    "where": "quiz[3].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng về câu chữ: sections không nhắc tới 'giảm' hay tính bất đối xứng 50%/33%. Nhưng câu hỏi vẫn giải được bằng đúng công thức thân bài dạy: đoạn 'Một phép tính, không hơn' nêu '(số kỳ này trừ số kỳ trước) chia cho số kỳ trước' và nhấn mạnh 'Chữ kỳ trước ở mẫu số là chỗ người ta hay nhầm; chia cho kỳ này thì ra 50%, sai'. Ở bước sau, kỳ trước là 150, kỳ này là 100, nên (100 − 150) ÷ 150 ≈ −33%. Phương án bẫy 50% chính là lỗi mẫu số mà thân bài cảnh báo đích danh. Câu hỏi kiểm tra việc áp dụng quy tắc đã dạy vào chiều giảm, không đòi kiến thức nằm ngoài bài. Còn lại một lỗ hổng nhỏ: thân bài chỉ gọi tên 'phần trăm tăng', không nói rõ cùng công thức đó dùng cho chiều giảm, và chưa minh hoạ tính bất đối xứng. Thêm một câu vào đoạn đó là đủ. Lỗ hổng này ở mức Low, không phải High.",
+    "bang_chung": "python3: pct(100,150)=50.0; pct(150,100)=-33.33; mẫu số sai (kỳ đầu 100): 50/100=50.0. Thân bài: 'chia cho kỳ này thì ra 50%, sai'. Quy tắc giảm chỉ thấy ở keyTakeaways[3] và explanation; grep 'giảm' chỉ trúng quiz[3], keyTakeaways, practicePrompt."
+  }
+]

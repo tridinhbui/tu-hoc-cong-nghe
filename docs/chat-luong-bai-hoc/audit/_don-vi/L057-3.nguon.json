@@ -1,0 +1,35 @@
+{
+  "unit": "L057-3",
+  "claims": [
+    {
+      "slug": "ra-soat-ma-bang-ai",
+      "where": "sections[9] (feynman 'Soát bài văn: người viết và người lạ'), rows[2][2]",
+      "quote": "Bỏ sót vì chỉ thấy đoạn bạn dán vào",
+      "claim": "AI rà soát mã bỏ sót lỗi tương tác giữa hai phần vì chỉ thấy đoạn mã người dùng dán vào.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://docs.github.com/en/copilot/concepts/agents/code-review", "trich": "This capability analyzes your entire repository to better understand the context of code changes."},
+        {"url": "https://code.claude.com/docs/en/code-review", "trich": "Several agents read each change alongside the surrounding code"},
+        {"url": "https://code.claude.com/docs/en/code-review", "trich": "may miss bugs, security vulnerabilities, or other issues"}
+      ],
+      "de_xuat": "Giới hạn khẳng định vào cách dán mã vào khung chat, và thêm ý về công cụ gắn với kho mã: 'Bỏ sót nếu bạn chỉ dán một đoạn; công cụ rà soát gắn vào kho đọc được mã xung quanh, nhưng vẫn có thể sót khi giả định nằm ngoài mã (tài liệu, dữ liệu thật, đầu người viết)'.",
+      "ghi_chu": "Đúng với cách dán đoạn mã vào chat. Không còn đúng như một đặc điểm chung của 'AI soát' ở 2026-11: Copilot code review (agentic, theo docs GitHub) phân tích toàn kho, có thể đọc repo liên quan và dùng MCP; Claude Code Review cho nhiều agent đọc diff cùng mã xung quanh. Docs vẫn ghi công cụ có thể bỏ sót lỗi, và Claude Code Review không build hay chạy mã, nên ý 'bổ sung chứ không thay người' vẫn đứng. Quiz[0] (explanation nói về cửa sổ ngữ cảnh và ràng buộc nằm trong đầu người khác) vẫn nhất quán. Hết lượt WebSearch (đã chạm giới hạn chung), các nguồn trên lấy bằng WebFetch trực tiếp từ trang docs chính thức."
+    },
+    {
+      "slug": "go-loi-cung-ai",
+      "where": "sections[2] (comparison), right.text; nhắc lại ở sections[9].nodes.danhsach.text",
+      "quote": "Nó không truy cập được hệ thống của bạn, không thấy dữ liệu thật, không biết thay đổi nào vừa triển khai.",
+      "claim": "AI dùng để gỡ lỗi không truy cập được hệ thống, dữ liệu thật hay lịch sử triển khai của người dùng.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://code.claude.com/docs/en/overview", "trich": "agentic coding tool that reads your codebase, edits files, runs commands"},
+        {"url": "https://code.claude.com/docs/en/overview", "trich": "Claude Code traces the issue through your codebase, identifies the root cause"},
+        {"url": "https://code.claude.com/docs/en/overview", "trich": "With MCP, Claude Code can read your design docs in Google Drive"}
+      ],
+      "de_xuat": "Nói rõ đây là AI dạng chat: 'AI dạng chat không truy cập được hệ thống của bạn...'. Thêm một câu: công cụ dạng agent chạy được lệnh, đọc log, chạy kiểm thử và xem git, nhưng chỉ thấy những gì bạn cấp quyền, nên việc chọn giả thuyết và kiểm chứng vẫn là của bạn.",
+      "ghi_chu": "Đúng với chatbot dán lỗi vào khung chat. Ở 2026-11, công cụ AI viết mã dạng agent (Claude Code, theo docs chính thức) đọc codebase, chạy lệnh, chạy và sửa kiểm thử, làm việc với git, nhận log qua pipe ('tail -200 app.log | claude -p'), và nối nguồn dữ liệu ngoài qua MCP. Nên với nhóm này, cả ba vế đều có thể sai, tùy quyền được cấp. Khẳng định 'công cụ này phổ biến tới đâu' chưa xác minh được bằng số liệu, vì hết lượt WebSearch. Kết luận chỉ dựa trên khả năng mà docs chính thức mô tả. Ý chính của bài (AI mở rộng giả thuyết, người kiểm chứng) vẫn đúng."
+    }
+  ]
+}

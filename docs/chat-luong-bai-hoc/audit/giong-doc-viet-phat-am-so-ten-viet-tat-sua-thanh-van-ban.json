@@ -1,0 +1,111 @@
+{
+  "slug": "giong-doc-viet-phat-am-so-ten-viet-tat-sua-thanh-van-ban",
+  "id": 2353,
+  "unit": "L117-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Giọng không đổi sau mỗi lần tạo",
+      "loai": "ky-thuat",
+      "vi_sao": "Với giọng đọc AI kiểu sinh (neural TTS như các công cụ tạo giọng phổ biến), mỗi lần tạo lại cùng một câu cho ngữ điệu, nhịp và chỗ nhấn khác nhau dù giữ nguyên giọng đã chọn; khẳng định tuyệt đối này sai về cơ chế và bỏ mất một lý do thật để nghe lại (lần tạo mới có thể vấp ở chỗ trước đó không vấp).",
+      "nguon": null,
+      "de_xuat": "Sửa thành: 'Bạn vẫn giữ giọng đã chọn, nhưng mỗi lần tạo lại ngữ điệu có thể khác - thêm một lý do để nghe lại cả bản'; viết lại phương án nhiễu thành một nhầm lẫn rõ sai (vd. công cụ tự đổi sang giọng khác).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "chữ như Q3 hay TP.HCM có thể bị đọc từng chữ cái",
+      "loai": "su-pham",
+      "vi_sao": "Bài coi việc đọc từng chữ cái là lỗi, nhưng nhiều chữ viết tắt (KPI, OKR, IT) chính là được nói theo chữ cái ở nơi làm việc; kịch bản còn xếp 'đọc KPI từng chữ cái' vào kết cục xấu. Cơ chế thật là bước chuẩn hoá văn bản của giọng đọc phải đoán một cách đọc, và cách nó đoán (chữ cái tiếng Anh, chữ cái tiếng Việt, hay đọc như một từ) có thể khác cách người nghe quen nói - bài không giải thích điều đó.",
+      "nguon": null,
+      "de_xuat": "Nói rõ tiêu chí: viết theo cách người nghe quen nói (vd. 'ca-pê-i' hay 'chỉ tiêu'), và giải thích ngắn bước chuẩn hoá văn bản (dấu chấm nghìn '1.500' có thể bị đọc theo quy ước tiếng Anh, '15/10' có thể bị đọc như phân số).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_skip.text",
+      "quote": "giọng đọc vẫn đọc 'KPI' từng chữ cái và sai tên chị Bích",
+      "loai": "su-pham",
+      "vi_sao": "Nút s1 của kịch bản không hề nhắc KPI hay chị Bích, nên kết cục xấu dựa trên dữ kiện người học chưa được thấy; ngoài ra đọc KPI theo chữ cái là cách nói phổ biến, không hẳn là lỗi.",
+      "nguon": null,
+      "de_xuat": "Đưa KPI và tên vào văn bản ở s1, và mô tả lỗi cụ thể hơn (vd. đọc 'KPI' theo chữ cái tiếng Anh lẫn tiếng Việt).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Viết thành từng nhóm chữ số đọc được, tách bằng dấu phẩy",
+      "loai": "quiz",
+      "vi_sao": "Đáp án mơ hồ: nếu hiểu là giữ chữ số '0912, 345, 678' thì giọng đọc tiếng Việt dễ đọc thành 'ba trăm bốn mươi lăm' chứ không phải từng chữ số (dấu phẩy còn là dấu thập phân); thân bài mới cho thấy cách đúng là viết thành chữ 'không chín một hai, ba bốn năm'.",
+      "nguon": null,
+      "de_xuat": "Viết rõ: 'Viết từng chữ số thành chữ, chia nhóm bằng dấu phẩy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "chín trăm mười hai triệu ba trăm bốn mươi lăm nghìn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu đọc 912.345.678 bị cụt mất 'sáu trăm bảy mươi tám', nên con số trong nhiễu không khớp số đề cho.",
+      "nguon": null,
+      "de_xuat": "Viết đủ: 'chín trăm mười hai triệu ba trăm bốn mươi lăm nghìn sáu trăm bảy mươi tám'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Viết tắt: đổi thành chữ đầy đủ khi đọc thành tiếng.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại nội dung flow ngay trước nó, rồi đứng liền khối comparison mà không có đoạn nối (hai khối liệt kê liền nhau); cả bài chỉ có một heading nên không có mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Gộp list vào flow hoặc thay bằng paragraph giải thích vì sao từng loại (viết tắt, số, ngày) gây vấp; thêm heading dạng mệnh đề trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung bạn đọc to một công thức nấu ăn cho người đang nấu ở bếp",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác duy nhất của bài nằm trong khối feynman, mà khối này hiển thị trong mục gập 'Học sâu hơn' ở cuối, nên phần lớn người học đi thẳng từ lead vào danh sách quy tắc.",
+      "nguon": null,
+      "de_xuat": "Đưa câu so sánh 'đọc công thức ở bếp' vào paragraph sau heading đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì luật quy định mọi văn bản đọc thành tiếng phải viết đủ mọi từ, kể cả từ viết tắt",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (luật 3); cùng với 'tăng âm lượng', 'bỏ số điện thoại' ở các câu khác, nhiều câu bị loại trừ còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Vì giọng đọc luôn đọc TP.HCM thành tên tỉnh khác'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ trước/sau cụ thể (Q3, 1.500.000đ, số điện thoại) và khối aiLab soát lỗi đổi nghĩa gắn đúng việc người học sẽ làm.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng bài gần như chỉ là quy tắc liệt kê dưới một heading, ý 'viết cho người nghe' lặp ở subtitle, oneLiner, keyTakeaways và closing."
+}

@@ -1,0 +1,33 @@
+{
+  "unit": "L053-1",
+  "claims": [
+    {
+      "slug": "xac-suat-va-thong-ke-cho-ke-hoach-sao-luu",
+      "where": "practicePrompt.explanation (câu thứ hai)",
+      "quote": "Quyền truy cập thì là nguyên nhân chung mà không cơ chế kỹ thuật nào của họ chặn được.",
+      "claim": "Không cơ chế kỹ thuật nào của nhà cung cấp đám mây chặn được việc một tài khoản bị chiếm xoá hết các bản sao trong cùng tài khoản.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html", "trich": "can't be overwritten or deleted by any user, including the root user"},
+        {"url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html", "trich": "If any user (including the root user) attempts to delete a backup"},
+        {"url": "https://learn.microsoft.com/en-us/azure/storage/blobs/immutable-storage-overview", "trich": "not even by users with account administrative privileges"}
+      ],
+      "de_xuat": "Viết lại: 'Quyền truy cập thì là nguyên nhân chung, và nó chỉ bị chặn nếu bạn đã bật khoá chống xoá ở chế độ tuân thủ (S3 Object Lock compliance, AWS Backup Vault Lock, Azure immutable policy đã khoá) - khi đó cả tài khoản gốc cũng không xoá sớm được; năm bản sao thường thì không có lớp đó.' Lưu ý thêm: xoá/đóng hẳn tài khoản vẫn mất dữ liệu, nên một bản ở tài khoản khác vẫn cần.",
+      "ghi_chu": "Câu gốc mâu thuẫn với chính summary của bài ('một không ghi đè được'). Ngoại lệ đã ghi trong tài liệu AWS: xoá tài khoản là cách duy nhất xoá sớm đối tượng compliance; đóng tài khoản có vault lock thì sau 90 ngày AWS xoá nội dung vault. Hết lượt WebSearch trong phiên nên các URL trên được mở trực tiếp bằng WebFetch."
+    },
+    {
+      "slug": "nguong-an-toan-toi-thieu-va-quy-dinh-luu-tru",
+      "where": "sections[5].text (paragraph sau khối comparison 'Hai chiều rủi ro')",
+      "quote": "nhiều quy định đặt CẢ hai thời hạn - giữ tối thiểu VÀ xoá tối đa.",
+      "claim": "Nhiều quy định cùng lúc đặt thời hạn giữ tối thiểu và thời hạn xoá tối đa.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673", "trich": "suprimidos en el plazo máximo de un mes desde su captación"}
+      ],
+      "de_xuat": "Phân biệt hai loại giới hạn trên: (1) thời hạn xoá tối đa bằng số - ví dụ Luật Hữu cơ 3/2018 của Tây Ban Nha (LOPDGDD) điều 22.3: hình ảnh camera giám sát phải xoá trong tối đa một tháng, trừ khi cần làm chứng cứ; (2) nguyên tắc giới hạn lưu trữ theo mục đích (GDPR điều 5(1)(e), luật bảo vệ dữ liệu cá nhân của VN) - chỉ giữ 'không lâu hơn mức cần', không có con số. Viết lại kiểu: 'Thời hạn giữ tối thiểu thường đi cùng một giới hạn trên - đôi khi là con số cụ thể (như một tháng cho video giám sát ở Tây Ban Nha), thường là nguyên tắc chỉ giữ tới khi hết mục đích. Hai thứ này hay nằm ở hai văn bản khác nhau áp vào cùng một dữ liệu.'",
+      "ghi_chu": "Đã xác minh có ít nhất một quy định hiện hành (BOE bản hợp nhất, cập nhật 27/12/2025) có thời hạn xoá tối đa bằng số. Nhưng chưa tìm được nguồn cho thấy 'nhiều' quy định đặt CẢ hai con số trong cùng một văn bản; ví dụ cổ điển (Chỉ thị 2006/24/EC, 6 tháng-2 năm) đã bị CJEU vô hiệu năm 2014, không còn hiện hành. Ý chung (có giới hạn trên, chỉ đọc vế tối thiểu là thiếu) là hợp lý. Hết lượt WebSearch nên không tra thêm được văn bản VN; không đưa URL GDPR vì trang EUR-Lex không tải được."
+    }
+  ]
+}

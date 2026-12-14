@@ -1,0 +1,18 @@
+[
+ {
+  "slug": "email-tu-choi-lich-su-khong-mat-quan-he",
+  "where": "quiz[2].explanation",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Lời giải viết theo thứ tự soạn gốc (đáp án đúng đứng đầu, câu cụt đứng thứ hai), nhưng balanceLessonQuizzes đã đổi chỗ: trong lessons-data, options[0] là câu cụt, options[1] là đáp án đúng. Quiz bài học không xáo lại lúc hiển thị, nên người chọn đúng (vị trí thứ hai) đọc thấy 'Câu thứ hai chỉ từ chối cụt'. Điểm chấm vẫn đúng, chỉ lời giải gọi sai vị trí, nên hạ xuống Medium.",
+  "bang_chung": "lessons-data: options[0]='Giảm 30% chúng tôi chưa làm được, mong Quý khách thông cảm', options[1]='...; mua từ 50 thùng thì giảm 10%', correct=1. Nguồn lib/ai-work-lessons/s54-b.ts: dòng 620 có đáp án đúng, dòng 621 có câu cụt (đúng đầu, cụt thứ hai). grep 'shuffle' trong LessonPageClient/LessonPageLayout: không thấy."
+ },
+ {
+  "slug": "email-tu-choi-lich-su-khong-mat-quan-he",
+  "where": "quiz[3].options[2]",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Low",
+  "ly_do": "Đúng là 'biên lợi nhuận' không có trong thân bài: chỉ xuất hiện 2 lần trong cả tệp, cả hai ở quiz[3]. Thân bài dạy lý do khác: giới hạn/chính sách thật do người dùng đưa vào, 'không để nó đoán', và đó là cam kết phải giữ. Nhưng đáp án vẫn đúng về nội dung (AI không thấy dữ liệu nội bộ), là phương án gần nhất với ý của thân bài, và ba distractor còn lại đều sai rõ, nên người học theo bài vẫn chọn đúng được. Đây là lệch giữa câu hỏi và phần dạy chứ không phải sai đáp án. Mức High bị thổi phồng.",
+  "bang_chung": "Đếm 'biên lợi nhuận' trong lessons-data/<slug>.json = 2, cả hai trong quiz[3] (options[2], explanation). sections flow bước 1: 'Đây là dữ kiện bạn đưa cho AI, không để nó đoán'; callout: 'Đó là cam kết bạn phải giữ'."
+ }
+]

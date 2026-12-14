@@ -1,0 +1,10 @@
+[
+ {
+  "slug": "lo-trinh-nghe-tu-chuyen-vien-den-truong-nhom",
+  "where": "quiz[2].question",
+  "verdict": "xac-nhan",
+  "muc_do_dung": "Medium",
+  "ly_do": "Đọc cả 7 khối sections (lead, conceptTable, callout, comparison, scenario, flow, closing): không khối nào nhắc tới hồ sơ nghề nghiệp, CV hay tuyển dụng. Ý 'hồ sơ thể hiện quan điểm' chỉ có ở application, keyTakeaways[2] và lời giải của chính câu hỏi. Trong LessonPageClient.tsx, application và keyTakeaways nằm trong mục 'Học sâu hơn' gập sẵn, sau FreeRecallCard, nên người học đi theo mạch chính sẽ không đọc chúng trước khi làm quiz. Phụ đề hứa 'cách xây hồ sơ nghề nghiệp' mà thân bài không dạy. Lời buộc vì thế đúng về sự việc. Tôi hạ mức từ High xuống Medium vì câu hỏi vẫn suy ra được từ thân bài: conceptTable và nút kết 'ok' của scenario dạy rằng 'quan điểm bảo vệ được' là giá trị ở bậc phán đoán, whyItMatters nói kỹ năng giúp qua vòng tuyển dụng khác kỹ năng giúp thăng tiến, còn ba phương án nhiễu nói về chuyện ngoài lề (thời gian của nhà tuyển dụng, quy ước trình bày, kiểm tra trong phỏng vấn). Đáp án không bị khoá sai và nội dung không sai sự thật. Lỗi thật là một khoảng trống về độ phủ giữa phụ đề, quiz và sections.",
+  "bang_chung": "sections[0..6]: không chuỗi nào chứa 'hồ sơ'. 'hồ sơ' xuất hiện ở subtitle, application.title/message, keyTakeaways[2], quiz[2]. components/LessonPageClient.tsx dòng 394-526: application và keyTakeaways được dựng bên trong khối deepLabels (gập sẵn) và FreeRecallCard. sections[1].concepts[1].def: 'đưa ra quan điểm bảo vệ được'."
+ }
+]

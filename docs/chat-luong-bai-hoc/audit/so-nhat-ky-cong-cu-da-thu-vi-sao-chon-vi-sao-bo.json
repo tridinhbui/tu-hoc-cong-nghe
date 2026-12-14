@@ -1,0 +1,122 @@
+{
+  "slug": "so-nhat-ky-cong-cu-da-thu-vi-sao-chon-vi-sao-bo",
+  "id": 2416,
+  "unit": "L123-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Không ghi tên người ra quyết định bỏ để hỏi lại khi cần thiết",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: chính sections[4].steps[2] dạy phải gắn 'tên người ghi để hỏi lại khi cần', nên dòng 'bỏ vì không hay' cũng hỏng ở chỗ này; lời giải phải tự thừa nhận 'tên người quyết định có ích'. Người hiểu bài có lý do để bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhiễu là sai lầm thật nhưng không được bài dạy là cần thiết, ví dụ 'Thiếu tên hãng và phiên bản công cụ, nên không biết đã thử bản nào'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Tên công cụ, việc đã thử, kết quả đo, quyết định, lý do và ngày",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng của câu 'cần có những gì' bỏ mất điều kiện xem lại - thứ bài gọi là một trong sáu ô và dành riêng quiz[3] để hỏi. Danh sách trường cũng lệch giữa các vị trí: paragraph và flow nói 'sáu ô' không có ngày; flow bước 3 thêm ngày và người ghi; summary.formula bảy mục; keyTakeaways[0] năm mục không có điều kiện xem lại.",
+      "nguon": null,
+      "de_xuat": "Chốt một danh sách duy nhất (ví dụ bảy ô: công cụ, việc, số đo, quyết định, lý do, ngày, điều kiện xem lại) và dùng đúng danh sách đó ở paragraph, flow, formula, keyTakeaways và đáp án quiz[0].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Tên công cụ, việc đã thử, kết quả đo, quyết định, lý do và ngày",
+      "loai": "quiz",
+      "vi_sao": "Mẹo độ dài: đáp án 63 ký tự, ba nhiễu 32-39 ký tự (150% so với trung bình); nhiễu lại là mảnh rời ('Ý kiến của người đầu tiên thử nó'), nên chọn phương án dài và đầy đủ nhất là đúng mà không cần hiểu bài (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu bằng một danh sách trường khác nhưng thiếu đúng thứ quan trọng, ví dụ 'Tên công cụ, giá, đường dẫn, ảnh chụp màn hình, người thử và ngày'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Tóm tắt biên bản: tiết kiệm ròng 2 phút, sai tên riêng 3 chỗ mỗi bản, bỏ, xem lại khi có bản nhận tên tốt hơn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án 109 ký tự, ba nhiễu 54-62 ký tự; đáp án còn chép nguyên văn sections[6].left.text. Câu luyện tập trả lời được chỉ bằng chọn dòng dài nhất.",
+      "nguon": null,
+      "de_xuat": "Viết các nhiễu cũng có số nhưng thiếu lý do hoặc điều kiện xem lại, cùng độ dài, ví dụ 'Tóm tắt biên bản: thử hai tuần trên 30 biên bản, mọi người phản hồi chưa ấn tượng, quyết định bỏ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì sổ chỉ hợp lệ khi có đủ bằng nhau hai loại",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm ai mắc (AGENTS.md luật 3-4); cùng câu có 'Vì công cụ bị bỏ luôn tốt hơn, nên cần giữ lại để so sánh về sau', và quiz[3].options[0] 'Giúp sổ dài ra để trông đầy đủ hơn' cũng bị loại ngay khi đọc, biến câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Để chứng minh với sếp là phòng đã thử nhiều công cụ' hoặc 'Vì công cụ bị bỏ có thể được hãng giảm giá về sau'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một dòng gồm những gì",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, dạng nhãn; đọc riêng heading không ra mạch lập luận. Thân bài liệt kê các ô cần ghi nhưng không giải thích cơ chế vì sao công cụ bị bỏ là thứ bị thử lại (lý do này chỉ có trong lời giải quiz[1]), cũng không có callout sai lầm thường gặp trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ 'Công cụ bị bỏ biến mất khỏi trí nhớ trước' và 'Lý do không có số thì không xem lại được', kèm một paragraph giải thích vòng: người thử rời đi → lý do mất → câu hỏi quay lại → thử lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Ghi cả công cụ bị bỏ, vì đó là nhóm dễ bị thử lại nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu trùng nguyên văn với keyTakeaways[1]; list sections[5] gần như là keyTakeaways viết lại, và closing[0] nhắc lần thứ ba. list đứng liền comparison sections[6] mà không có paragraph nối (chuẩn mục 2, luật 1).",
+      "nguon": null,
+      "de_xuat": "Đổi list thành paragraph giải thích vì sao từng quy tắc cần thiết, hoặc viết lại keyTakeaways cho thêm góc nhìn; chèn đoạn nối trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "và khi nào hoặc điều kiện nào thì xem lại",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài cho phép hẹn xem lại theo thời điểm ('khi nào'), trong khi lời giải quiz[3] bác nhiễu 'mỗi dịp đầu năm' bằng lý do 'Hẹn xem lại theo điều kiện, không theo lịch cố định' - điều thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: hoặc dạy trong thân bài vì sao điều kiện tốt hơn lịch, hoặc sửa lời giải quiz[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Dòng đầu nêu việc, số đo, quyết định và điều kiện xem lại",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ sai nếu ai đổi thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Dòng có số đo và điều kiện xem lại...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ dòng sổ cụ thể (tiết kiệm ròng 2 phút, sai tên riêng 3 chỗ) xuyên suốt, và aiLab dạy đúng việc chặn AI bịa ô trống bằng 'chưa có'.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng mạch bài là chuỗi khối liệt kê theo khuôn chung với chỉ một heading nhãn, nên nghe như checklist hơn là người giải thích cho đồng nghiệp."
+}

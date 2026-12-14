@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "goi-api-dau-tien-tu-dong-lenh-toi-ma",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đáp án được key (biến môi trường hoặc kho bí mật) vẫn là phương án tốt nhất, nên không phải key sai và người hiểu bài không bị chấm sai. Nhưng lời buộc đúng ở phần mâu thuẫn: phương án nhiễu viết chung chung 'tệp cấu hình riêng cùng thư mục', không nói tệp đó bị đưa vào kho. Thân bài sections[5].right gọi cách này là 'Sai, kể cả khi trông có vẻ ổn' một cách tuyệt đối, trong khi bài 292 cau-hinh-va-quan-ly-bi-mat (sections[12]) và bài 65 bi-mat-va-khoa-truy-cap đều có sim mẫu tạo .env trong thư mục dự án rồi cho .gitignore bỏ qua, coi đó là cách giữ khoá ngoài kho mã. Người học vừa làm sim đó có lý do để bảo vệ phương án 1, và câu này vi phạm quy tắc 5 (không mâu thuẫn bài khác). Không phải High vì phương án 0 vẫn rõ là tốt hơn; sửa bằng cách cho phương án nhiễu mang đúng lỗi (ví dụ tệp cấu hình được commit cùng mã) và làm mềm câu 'Sai' trong sections[5].right.",
+    "bang_chung": "lessons-data/cau-hinh-va-quan-ly-bi-mat.json sections[12].task: 'tạo tệp .env có dòng API_KEY=abc123 trong du-an, cho .gitignore bỏ qua nó'; bi-mat-va-khoa-truy-cap.json sim 'Giữ khoá API ngoài kho mã' cũng như vậy; goi-api-dau-tien-tu-dong-lenh-toi-ma.json sections[5].right label 'Sai, kể cả khi trông có vẻ ổn', text 'Trong tệp cấu hình cùng thư mục'."
+  },
+  {
+    "slug": "tham-so-bo-loc-va-phan-trang-api",
+    "where": "quiz[0].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi vì sao lọc phía máy chủ tốt hơn, và phương án 1 lặp gần nguyên văn lý do thân bài nêu (sections[2].left). Phương án 2 lấy CPU làm lý do, đó là ngộ nhận về thứ gây tốn kém: tôi đo thì phần lọc chỉ mất khoảng 0,05 ms trên 10.000 bản ghi, phần đáng kể là tải và parse 2,7 MB dữ liệu, tức đúng lý do băng thông. Thân bài cũng không nhắc CPU ('tốn băng thông, tốn bộ nhớ, chậm dần theo dữ liệu của bên kia'), nên bộ nhớ không phải CPU. Explanation ghi rõ 'Vế băng thông là vế quyết định', tức là đã chọn một lý do chính trong các ứng viên. Phương án 3 (tính phí theo số bản ghi) chỉ đúng với một số API dữ liệu, không phải cơ chế bài dạy, và chữ 'nhiều' làm nó yếu đi. Với câu chọn một đáp án thì đáp án tốt nhất là rõ ràng. Có thể ghi Low ở chỗ explanation không bác thẳng phương án 2 và 3.",
+    "bang_chung": "node filt.mjs (10.000 bản ghi, giữ 20): payload bytes 2696668; parse+filter ms 2.28; filter only ms 0.049. Explanation: 'Vế băng thông là vế quyết định'."
+  },
+  {
+    "slug": "goi-api-dau-tien-tu-dong-lenh-toi-ma",
+    "where": "sections[11].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi tự chạy được, không cần dựa vào tài liệu người audit dẫn. Dựng một máy chủ HTTP cục bộ nhận kết nối nhưng không bao giờ trả lời, rồi gọi fetch không có signal trên Node v24.7.0 (undici 7.14.0): lượt gọi bị từ chối sau 301,4 giây với UND_ERR_HEADERS_TIMEOUT. Vậy câu 'thiếu signal là chờ vô hạn' sai trong Node, nơi mặc định là khoảng 5 phút. Vế 'không có tuỳ chọn timeout nào khác' đúng với RequestInit chuẩn, nhưng Node còn cho chỉnh qua dispatcher không chuẩn. Tôi không xác minh được hành vi của trình duyệt. Lời khuyên cốt lõi (phải đặt AbortSignal.timeout) vẫn đúng, vì 5 phút quá dài, và lời giải chạy ra đúng expectedOutput. Nên lỗi là một khẳng định kỹ thuật tuyệt đối bị sai chứ không phải hướng dẫn sai, nên hạ từ High xuống Medium. Đề xuất: 'thiếu signal thì có thể treo rất lâu (Node mặc định khoảng 5 phút chờ phần đầu phản hồi)'.",
+    "bang_chung": "node hang.mjs (máy chủ không trả lời, fetch không signal) -> 'rejected after 301.4 s TypeError fetch failed UND_ERR_HEADERS_TIMEOUT Headers Timeout Error'; node -v v24.7.0, process.versions.undici 7.14.0."
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "phong-kham-dich-tam-to-huong-dan-cho-khach-nuoc-ngoai",
+    "where": "quiz[1].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Thân câu hỏi chỉ hỏi 'cách kiểm nào bắt được lỗi nghĩa', không có 'đáng tin nhất' hay 'chắc chắn'. Hai bài cùng mạch trong repo dạy rằng dịch ngược bắt được lỗi nghĩa mà người không biết ngoại ngữ thì không thấy (đổi 14 giờ thành 4 giờ), nên phương án 0 cũng thoả nguyên văn thân câu. Thêm nữa, lời giải của quiz[1] ('cùng một mô hình hiểu nhầm hai chiều giống nhau') và phần explanation của bài ('không phát hiện được chỗ hiểu sai từ đầu') nói quá so với bài 2109, bài gọi đúng ý đó là 'quá đà'. Như vậy là mâu thuẫn giữa các bài (luật 5 trong AGENTS.md). Tôi hạ xuống Medium thay vì High vì đáp án được chấm (người biết ngôn ngữ đọc trực tiếp) vẫn rõ ràng là cách tốt nhất. Người học đã học cả 2107 lẫn 2109 biết rằng dịch ngược chỉ là lớp kiểm đầu tiên. Cụm 'mà người không biết ngôn ngữ đích không thấy' cũng nghiêng về phương án 1, nên phần lớn người hiểu bài vẫn chọn đúng. Tuy vậy người chọn phương án 0 có lý lẽ bảo vệ được từ chính bài 2107. Muốn sửa thì thêm chữ 'chắc chắn' hoặc 'kể cả lỗi giọng và độ lễ phép' vào thân câu, và làm mềm lời giải cho khớp với 2109 (dịch ngược bắt được lỗi số và tên, nhưng không bắt được lỗi giọng).",
+    "bang_chung": "lib/lessons-data/khach-nuoc-ngoai-nhan-tin-bang-ngon-ngu-la.json (id 2107): 'Có một cách kiểm không cần biết ngoại ngữ: dịch ngược.' và 'Nếu bản dịch ngược khác ý bạn định nói (ví dụ đổi giờ 14 thành 4), bạn phát hiện được mà không cần biết ngoại ngữ.' | lib/lessons-data/mini-du-an-so-tay-cau-mau-da-ngon-ngu.json (id 2109): 'Nói dịch ngược không bắt lỗi nào là quá đà' và 'Họ bắt lỗi giọng và độ lễ phép mà dịch ngược không thấy.' | lib/lessons-data/phong-kham-dich-tam-to-huong-dan-cho-khach-nuoc-ngoai.json (id 2188): quiz[1] có correct=1, thân câu không có từ giới hạn nào; explanation của bài: 'Dịch ngược bằng chính AI ... không phát hiện được chỗ hiểu sai từ đầu'. Thân bài 2188 (sections) không nhắc tới dịch ngược lần nào."
+  }
+]

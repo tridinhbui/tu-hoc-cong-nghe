@@ -1,0 +1,114 @@
+{
+  "slug": "luu-tru-ghi-am-ai-giu-bao-lau-ai-duoc-nghe",
+  "id": 2356,
+  "unit": "L117-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Ghi rõ xoá gì: âm thanh, bản chép, tóm tắt và mọi bản sao",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài liệt kê bản sao ở máy cá nhân, email, nơi đồng bộ nhưng không nhắc hai chỗ dữ liệu thật sự còn sau khi xoá: kho lưu của chính dịch vụ AI ghi âm (bản ghi và bản chép nằm trên máy chủ nhà cung cấp) và thùng rác/lịch sử phiên bản của ổ chung. Người học làm đúng ba dòng vẫn tưởng đã xoá xong trong khi bản gốc còn ở phía nhà cung cấp.",
+      "nguon": null,
+      "de_xuat": "Thêm vào bước 'Dòng 3' một câu: xoá cả trong công cụ AI đã ghi (và kiểm chính sách giữ dữ liệu của nó) và dọn thùng rác/phiên bản cũ của thư mục.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Viết ba dòng quy tắc là cách rẻ nhất để chặn tình trạng này.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chẩn đoán đúng nguyên nhân là 'không ai nhớ dọn', nhưng lời giải vẫn dựa vào một người phụ trách xoá bằng tay khi hết hạn - đúng cơ chế đã thất bại. Không nhắc tới thiết lập tự xoá/nhãn thời hạn lưu (retention) có sẵn trong ổ chung và công cụ ghi âm, hay ít nhất một lịch nhắc cố định. Cơ chế 'vì sao quy tắc được thực thi' chỉ được nêu, không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau flow: quy tắc chỉ có tác dụng khi việc xoá chạy tự động (chính sách tự xoá của công cụ) hoặc có lịch cố định gắn tên người; nêu cách kiểm nó có chạy không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Bản chép lời nhạy cảm ngang file âm thanh.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ý đúng là bản chép không kém nhạy cảm. Nhưng 'ngang' là quá tay theo chiều ngược lại: file âm thanh còn mang giọng nói - thứ có thể dùng để nhận diện người nói và có thể bị xếp vào dữ liệu nhạy cảm hơn - nên hai thứ không hẳn ngang nhau. Chưa chắc cách phân loại theo luật Việt Nam hiện hành.",
+      "nguon": null,
+      "de_xuat": "Viết 'Bản chép lời không kém nhạy cảm so với file âm thanh' và để câu hỏi về phân loại giọng nói vào danh sách hỏi pháp chế.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[1]",
+      "quote": "Bước 2 - Viết ba dòng quy tắc, dùng số và tên vai trò cụ thể.",
+      "loai": "su-pham",
+      "vi_sao": "Danh sách bốn bước lặp lại flow ở sections[4] và diagram gần như từng ý; cùng một quy trình xuất hiện ba lần trong bài (diagram, flow, list) cộng keyTakeaways và summary.formula. Ý 'ba dòng: giữ bao lâu, ai được nghe, xoá thế nào' lặp ở whyItMatters, openingOptions, quiz[0], feynman.oneLiner, keyTakeaways[0], summary.formula, application, closing.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một đoạn nói điều flow chưa nói (vd. cách kiểm sau một tháng rằng quy tắc thật sự được làm theo), hoặc bỏ list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: dữ liệu sinh ra nhanh hơn người dọn",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài chỉ có một heading; phần còn lại là chuỗi khối flow → aiLab → comparison → callout → scenario → list không có heading hay đoạn nối, nên đọc riêng heading không ra dàn ý lập luận. Feynman đặt trước heading đầu nhưng nằm trong mục gập, nên phần nhìn thấy đi thẳng từ lead vào heading.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading mệnh đề, vd. 'Bản chép lời mang cùng nội dung nên cần cùng thời hạn', 'Xoá một bản là chưa xoá', 'Phần không tự quyết được thì hỏi ai'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Đối chiếu dòng 'ai được nghe' và xin phép người có thẩm quyền nếu không có trong danh sách",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài khoảng 90 ký tự trong khi ba nhiễu 60-65 ký tự, và là phương án duy nhất có hai mệnh đề; vi phạm luật 6 (cùng dải độ dài) và là mẹo 'chọn dài nhất'.",
+      "nguon": null,
+      "de_xuat": "Rút đáp án về một mệnh đề ('Đối chiếu dòng ai được nghe, ngoài danh sách thì xin phép') hoặc kéo dài một nhiễu bằng chính sai lầm của nó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Quy tắc lưu trữ ghi âm tối thiểu cần trả lời những câu hỏi nào?",
+      "loai": "quiz",
+      "vi_sao": "Câu nhắc lại khung ba dòng của chính bài - hỏi nhớ chứ không hỏi áp dụng; khung này đã được hỏi ở câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu chẩn đoán: đưa một bản quy tắc thiếu một dòng và hỏi rủi ro nào còn hở.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Chỉ cần đặt mật khẩu cho file âm thanh còn bản chép để mở",
+      "loai": "bien-tap",
+      "vi_sao": "'để mở' đọc không tự nhiên và dễ hiểu nhầm là 'để mở được'; ý muốn nói là bản chép để không khoá.",
+      "nguon": null,
+      "de_xuat": "Viết 'Chỉ cần đặt mật khẩu cho file âm thanh, bản chép lời thì để không khoá'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Bản chép lời nhạy cảm ngang file âm thanh. — tra NĐ 13/2023/NĐ-CP và Luật Bảo vệ dữ liệu cá nhân (hiệu lực từ 2026): ghi âm giọng nói có bị xếp vào dữ liệu sinh trắc học/dữ liệu nhạy cảm không, nếu có thì file âm thanh cần mức bảo vệ cao hơn bản chép.",
+    "Theo quy định hiện hành, biên bản họp phải lưu đúng 10 năm. — bài đánh dấu là lỗi vì AI không nêu nguồn (đúng); tra xem có quy định thời hạn lưu biên bản họp áp dụng cho doanh nghiệp không, để lời giải không vô tình bác bỏ một quy định có thật."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài nhất quán đặt ranh giới 'phần không tự quyết thì hỏi pháp chế' và khối aiLab bắt đúng ba lỗi điển hình của một bản quy tắc AI soạn (bịa quy định, coi bản chép là 'chỉ là chữ', hứa an toàn tuyệt đối).",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng một khung ba dòng được nhắc lại gần như nguyên câu ở hơn sáu vị trí và thân bài chỉ có một heading nên đọc như checklist hơn là lập luận."
+}

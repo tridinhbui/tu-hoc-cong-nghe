@@ -1,0 +1,81 @@
+{
+  "unit": "L025-3",
+  "claims": [
+    {
+      "slug": "luu-mat-khau-nguoi-dung-dung-cach",
+      "where": "sections[8].right.text (cùng ý ở quiz[4].explanation)",
+      "quote": "Độ dài tối thiểu, và chặn những mật khẩu đã từng xuất hiện trong các vụ lộ dữ liệu. Hướng dẫn hiện hành đã bỏ cả hai yêu cầu ở cột bên trái.",
+      "claim": "Hướng dẫn hiện hành bỏ yêu cầu trộn loại ký tự và bỏ yêu cầu đổi mật khẩu định kỳ; thay bằng độ dài tối thiểu + danh sách chặn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://pages.nist.gov/800-63-4/sp800-63b.html", "trich": "Verifiers and CSPs SHALL NOT impose other composition rules"},
+        {"url": "https://pages.nist.gov/800-63-4/sp800-63b.html", "trich": "SHALL NOT require subscribers to change passwords periodically"}
+      ],
+      "de_xuat": "Có thể nêu tên nguồn: NIST SP 800-63B-4 (2025) ghi cả hai ở mức SHALL NOT (cấm, không chỉ là khuyến nghị); vẫn bắt đổi khi có bằng chứng lộ. Độ dài tối thiểu 15 ký tự nếu mật khẩu là yếu tố duy nhất, 8 nếu dùng trong đa yếu tố; danh sách chặn gồm mật khẩu phổ biến/đã lộ.",
+      "ghi_chu": "Trang NIST cũng ghi ngoại lệ: SHALL force a change khi có bằng chứng authenticator bị lộ. Trang không hiện ngày phát hành trong phần đọc được; tiêu đề xác nhận bản này thay thế SP 800-63B cũ."
+    },
+    {
+      "slug": "luu-mat-khau-nguoi-dung-dung-cach",
+      "where": "sections[11].steps[1].detail (cùng ý ở sections[12].nodes.ham_cham.text)",
+      "quote": "Hàm băm mật khẩu cố ý tốn khoảng một phần mười giây mỗi lần.",
+      "claim": "Hàm băm mật khẩu cố ý chậm, cỡ 0,1 giây mỗi lần băm.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html", "trich": "As a general rule, calculating a hash should take less than one second."},
+        {"url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html", "trich": "PBKDF2-HMAC-SHA256: 600,000 iterations (recommended)"}
+      ],
+      "de_xuat": "Ý 'cố ý chậm' đúng. Con số 0,1 giây là ước lượng của bài, OWASP không nêu; nên viết 'cỡ vài chục tới vài trăm mili giây, dưới một giây' và có thể kèm tham số OWASP: Argon2id tối thiểu 19 MiB bộ nhớ, 2 vòng, song song 1; hoặc PBKDF2-HMAC-SHA256 600.000 vòng; bcrypt hệ cũ work factor >= 10.",
+      "ghi_chu": "OWASP chỉ đặt trần 'dưới một giây' và khuyên đo trên máy chủ của mình; không có mốc 100 ms. Không mâu thuẫn với bài, nhưng con số cụ thể không có nguồn."
+    },
+    {
+      "slug": "ba-lo-hong-pho-bien-nhat",
+      "where": "whyItMatters (cùng ý ở sections[0].text)",
+      "quote": "Ba lỗ hổng này chiếm phần lớn các vụ xâm nhập vào ứng dụng web, và cả ba đều có cách chặn đã biết từ lâu.",
+      "claim": "Tiêm nhiễm SQL, chèn kịch bản (XSS) và giả mạo yêu cầu liên trang (CSRF) chiếm phần lớn các vụ xâm nhập ứng dụng web.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://top10.owasp.org/2025", "trich": "A01 Broken Access Control ... A05 Injection"},
+        {"url": "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/", "trich": "CWE-352 Cross-Site Request Forgery (CSRF)"},
+        {"url": "https://www.verizon.com/business/resources/reports/dbir/", "trich": "of breaches now start with software vulnerabilities, beating stolen passwords"}
+      ],
+      "de_xuat": "Bỏ khẳng định định lượng 'chiếm phần lớn'. Viết lại kiểu: 'Ba lỗ hổng kinh điển, có cách chặn đã biết từ lâu. Trong OWASP Top 10:2025, tiêm nhiễm (gồm cả XSS) đứng thứ 5, còn CSRF nằm trong nhóm A01 Kiểm soát truy cập hỏng, nhóm đứng đầu.' Có thể cân nhắc đổi tiêu đề 'phổ biến nhất' thành 'kinh điển'.",
+      "ghi_chu": "OWASP Top 10:2025 xếp Injection thứ 5, sau Broken Access Control, Security Misconfiguration, Software Supply Chain Failures, Cryptographic Failures; CSRF không có hạng riêng mà là một CWE trong A01. DBIR 2026 (trang tổng quan) nói 31% vụ bắt đầu từ lỗ hổng phần mềm, ngoài ra là mật khẩu bị đánh cắp; không có số nào cho thấy ba lỗ hổng này là phần lớn. Hết lượt WebSearch của phiên nên không mở được báo cáo DBIR đầy đủ (mục Basic Web Application Attacks)."
+    },
+    {
+      "slug": "thu-thap-va-giu-du-lieu-nguoi-dung",
+      "where": "sections[8].text (cùng ý ở quiz[3].question và quiz[3].options[0])",
+      "quote": "Nghị định về bảo vệ dữ liệu cá nhân yêu cầu có cơ sở hợp pháp để xử lý dữ liệu, và cho người dùng quyền yêu cầu xoá dữ liệu của họ.",
+      "claim": "Văn bản chi phối bảo vệ dữ liệu cá nhân ở Việt Nam là một Nghị định; yêu cầu cơ sở hợp pháp và quyền yêu cầu xoá.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu đã xác nhận Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026 và thay Nghị định 13/2023/NĐ-CP, đổi 'Nghị định' thành 'Luật Bảo vệ dữ liệu cá nhân (có hiệu lực từ 2026)' ở sections[8].text và quiz[3].question; kiểm lại cách luật mới diễn đạt căn cứ xử lý (sự đồng ý và các trường hợp không cần đồng ý) và quyền xoá.",
+      "ghi_chu": "Hết lượt WebSearch; thử mở trực tiếp thuvienphapluat.vn (403), luatvietnam.vn (sai trang), Wikipedia vi/en (404). Không có nguồn đã mở nào xác nhận ngày hiệu lực hay tình trạng của NĐ 13/2023, nên không kết luận. Nếu Luật 91/2025 đã có hiệu lực như nhiệm vụ nêu thì gọi là 'Nghị định' là het-han (High, sai tên văn bản; phần nội dung cơ sở hợp pháp và quyền xoá có lẽ vẫn đúng). Cần một lượt tra lại trên vbpl.vn / chinhphu.vn."
+    },
+    {
+      "slug": "thu-thap-va-giu-du-lieu-nguoi-dung",
+      "where": "realWorldExample.description (cùng ý ở quiz[1].explanation)",
+      "quote": "Số thẻ và số căn cước lọt ra qua đường này nhiều hơn qua đường cơ sở dữ liệu.",
+      "claim": "Số thẻ và số căn cước lộ qua nhật ký nhiều hơn lộ qua cơ sở dữ liệu.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không có số liệu so sánh hai đường rò rỉ này. Bỏ phép so sánh định lượng, viết kiểu: 'Nhật ký là một đường lộ số thẻ và số căn cước hay bị bỏ quên, vì nhiều người xem được nó hơn và nó thường được gửi sang dịch vụ bên thứ ba.'",
+      "ghi_chu": "Hết lượt WebSearch nên không tra được nguồn thống kê; tôi cũng không biết nguồn chính thống nào đo tỉ lệ này. Ý chính (ghi dữ liệu nhạy cảm vào nhật ký là rủi ro, OWASP Logging Cheat Sheet khuyên không ghi) là đúng, nhưng 'nhiều hơn' là khẳng định không có căn cứ."
+    },
+    {
+      "slug": "thu-thap-va-giu-du-lieu-nguoi-dung",
+      "where": "sections[10].task (và GIU trong sections[10].solution)",
+      "quote": "\"thanh_toan\" giữ 10 năm (3650 ngày) vì nghĩa vụ kế toán",
+      "claim": "Chứng từ thanh toán phải lưu 10 năm theo nghĩa vụ kế toán.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu giữ thì ghi rõ là ví dụ chính sách, hoặc nêu căn cứ sau khi tra (Luật Kế toán 2015 Điều 41 và nghị định hướng dẫn về lưu trữ tài liệu kế toán). Ghi chú: 3650 ngày ngắn hơn 10 năm dương lịch 2-3 ngày vì năm nhuận; với bài tập là chấp nhận được, nhưng có thể nói 'khoảng 10 năm'.",
+      "ghi_chu": "Theo hiểu biết của tôi, chứng từ kế toán dùng trực tiếp để ghi sổ và lập báo cáo tài chính phải lưu tối thiểu 10 năm (Nghị định 174/2016/NĐ-CP, hướng dẫn Luật Kế toán 2015), nên con số có lẽ đúng. Không mở được văn bản nào trong phiên này (hết WebSearch, thuvienphapluat 403), nên không đánh dấu dung. Bản ghi nhật ký thanh toán của ứng dụng chưa chắc đã là 'chứng từ kế toán' theo luật."
+    }
+  ]
+}

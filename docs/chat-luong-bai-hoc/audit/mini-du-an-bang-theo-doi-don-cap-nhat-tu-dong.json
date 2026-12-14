@@ -1,0 +1,122 @@
+{
+  "slug": "mini-du-an-bang-theo-doi-don-cap-nhat-tu-dong",
+  "id": 2429,
+  "unit": "L124-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Luồng tìm trong bảng xem mã đơn này đã có chưa. Nếu có, nó dừng để không tạo dòng trùng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cả bài dạy chống trùng bằng Mã đơn cho tình huống khách bấm gửi biểu mẫu hai lần, nhưng không nói Mã đơn đến từ đâu. Với biểu mẫu thông thường, mỗi lần gửi là một bản ghi mới có mã/ID riêng (hoặc mã do luồng sinh mỗi lần chạy), nên hai lần bấm sinh hai Mã đơn khác nhau và bước kiểm tra không bao giờ bắt được trùng. Chống trùng bằng mã chỉ chạy khi mã có trước lúc gửi (hệ thống bán hàng cấp) hoặc là khoá tự nhiên. Người học làm đúng theo bài sẽ dựng một bước kiểm không có tác dụng.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nói rõ điều kiện: kiểm theo Mã đơn chỉ chặn được trùng khi mã có trước lúc gửi; nếu mã do biểu mẫu/luồng sinh thì kiểm theo một khoá khác (Email + Số tiền trong vài phút) hoặc chặn bấm hai lần ở biểu mẫu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Kiểm tra mã đơn trước khi ghi giải quyết tận gốc, vì luồng tự biết đơn đã có.",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng được biện hộ là \"giải quyết tận gốc\" trong khi nó phụ thuộc vào điều kiện mã đơn giống nhau ở hai lần gửi - điều câu hỏi không cho; với hai lần bấm gửi biểu mẫu, mã thường khác nhau. Lời giải khẳng định quá mức điều thân bài không chứng minh.",
+      "nguon": null,
+      "de_xuat": "Thêm vào câu hỏi điều kiện \"mã đơn do hệ thống bán hàng cấp\" hoặc sửa lời giải nói rõ giới hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Nếu có, nó dừng để không tạo dòng trùng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Kiểm-rồi-mới-ghi không nguyên tử: hai lần bấm cách nhau một hai giây có thể chạy hai lượt luồng song song, cả hai cùng tìm không thấy mã rồi cùng thêm dòng. Bài không nhắc giới hạn này nên người học tưởng bước kiểm là chắc chắn.",
+      "nguon": null,
+      "de_xuat": "Một câu nêu giới hạn: lượt chạy gần như cùng lúc vẫn có thể lọt, nên vẫn cần soát trùng định kỳ hoặc cho luồng chạy tuần tự.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Sáu cột là đủ cho đa số đơn: Mã đơn, Ngày đặt, Tên, Email, Số tiền, Trạng thái.",
+      "loai": "su-pham",
+      "vi_sao": "Sáu cột không có cột nào ghi khách đặt gì (sản phẩm, số lượng); với xưởng may trong ví dụ, người xử lý đơn vẫn phải mở biểu mẫu gốc - đúng điều quiz[1].explanation gọi là \"mất mục đích của bảng\". Bài tự mâu thuẫn ở chỗ nó khẳng định đây là nhóm cột đủ.",
+      "nguon": null,
+      "de_xuat": "Thêm cột Nội dung đơn (sản phẩm, số lượng) hoặc nói rõ sáu cột là khung tối thiểu cho việc lọc, còn chi tiết đơn tuỳ ngành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[5].question",
+      "quote": "Trước khi bật luồng cho khách thật, bạn nên làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có đoạn nào dạy chạy thử bằng đơn giả, và lời giải dùng khái niệm \"cặp nối\" chưa xuất hiện trong bài; ý này chỉ có ở keyTakeaways[4] và ở bài 6 của chặng (truong-du-lieu-ten-email-so-tien-di-dau). Đáp án đúng cũng không nhắc thử gửi trùng để kiểm chính bước chống trùng mà bài vừa dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn trong thân bài về cách chạy thử (hai đơn giả khác giá trị + một lần gửi trùng) và nối với bài 6.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Thử thiết kế bảng của bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Khối scenario ngay sau heading này là khối thực hành thứ hai nên bị đưa vào mục gập \"Học sâu hơn\"; trên trang, heading đứng trơ ngay trên closing. Hai heading của bài (\"Bắt đầu từ các cột\", \"Thử thiết kế bảng của bạn\") là nhãn, không tạo mạch lập luận; nội dung về thêm cột sau này (quiz[4]) cũng chỉ nằm trong scenario bị gập.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề (vd. \"Trạng thái do luồng ghi thì bộ lọc mới đáng tin\", \"Chống trùng phải có khoá giống nhau ở hai lần gửi\"), và đưa ý thêm cột về sau vào một paragraph trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Một dòng một đơn, mỗi thông tin một cột, và trạng thái ban đầu do luồng ghi.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu lặp ở summary.keyIdea, keyTakeaways[0]-[1], sections[3] và explanation; closing[1] chép keyTakeaways[2]. closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để nói hệ quả (vd. chi phí sửa cột sau khi đã có hàng trăm dòng) thay vì nhắc lại keyIdea.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Vì ô có chữ thì tải nhanh hơn ô trống",
+      "loai": "quiz",
+      "vi_sao": "Gần như phương án vô nghĩa: không người học nào tin điều này, nên câu hỏi còn ba phương án. Tương tự quiz[2].options[0] \"Cho luồng chạy chậm lại vài giây\" là cách chữa không ai nghĩ tới.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Để luồng tự đổi trạng thái sang Xong khi khách thanh toán\" hoặc \"Để công thức đếm đơn bỏ qua dòng trống\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một xưởng may nhỏ (hypothetical) nhận đơn qua biểu mẫu.",
+      "loai": "bien-tap",
+      "vi_sao": "Chữ tiếng Anh \"(hypothetical)\" lọt vào câu tiếng Việt, trong khi company đã ghi \"Tình huống minh hoạ\".",
+      "nguon": null,
+      "de_xuat": "Bỏ \"(hypothetical)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép ví sổ đặt bàn ở feynman và flow năm bước cho người không viết code thấy rõ hình dạng một dòng một đơn và vì sao trạng thái phải do luồng ghi sẵn.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng heading là nhãn, các trường tóm tắt lặp cùng một câu, và bài không nêu giới hạn nào của cách chống trùng nó dạy."
+}

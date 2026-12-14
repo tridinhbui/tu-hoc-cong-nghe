@@ -1,0 +1,128 @@
+{
+ "slug": "thu-hai-cong-cu-cung-mot-viec-va-so-ket-qua-cach-nhau",
+ "id": 2406,
+ "unit": "L122-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 57.5,
+ "critical": true,
+ "findings": [
+  {
+   "where": "quiz[2].options[3]",
+   "quote": "A được 5 điểm, B được 6 điểm, vì bỏ sót điểm ngắn gọn của B",
+   "loai": "dap-an",
+   "vi_sao": "Phép tính ghi trong phương án nhiễu không ra con số bên cạnh: B = 2 + 2 + 1 + 2 = 7, bỏ sót 2 điểm 'ngắn gọn' thì còn 2 + 2 + 1 = 5, không phải 6. Đã tính lại bằng python.",
+   "nguon": null,
+   "de_xuat": "Sửa nhiễu thành 'A được 5 điểm, B được 5 điểm, vì bỏ sót điểm ngắn gọn của B', hoặc đổi chú thích thành một sai lầm thật cho ra 6 (vd. nhầm 'giọng phù hợp' của B từ 1 thành 0).",
+   "muc_do": "Critical",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].explanation",
+   "quote": "Đáp án B được 6 bỏ sót 2 điểm của tiêu chí ngắn gọn.",
+   "loai": "dap-an",
+   "vi_sao": "Lời giải lặp lại phép tính sai: 7 − 2 = 5, không phải 6. Người học tự cộng lại sẽ thấy lời giải tự mâu thuẫn.",
+   "nguon": null,
+   "de_xuat": "Sửa cùng lúc với phương án: hoặc 'B được 5', hoặc đổi nguyên nhân cho khớp 6.",
+   "muc_do": "Critical",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[0].text",
+   "quote": "Bài này dạy chấm theo tiêu chí ghi sẵn.",
+   "loai": "su-pham",
+   "vi_sao": "Bài dạy chọn công cụ dựa trên MỘT email và MỘT lần chạy mỗi công cụ, không nói rằng cùng công cụ cùng yêu cầu chạy lại sẽ cho bản khác. So một mẫu với một mẫu dễ chọn nhầm công cụ vì may rủi của lần chạy đó - quiz[4] còn khẳng định giữ tài liệu và yêu cầu giống hệt là đủ để 'khác biệt mới đến từ công cụ'.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu trong paragraph sau heading: chạy mỗi công cụ hai-ba lần hoặc trên hai-ba email rồi mới kết luận; sửa explanation quiz[4] bớt tuyệt đối.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[0]",
+   "quote": "A được 5 điểm, B được 7 điểm",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất (28 ký tự so với 57-61), lệch xa dải ±20% của luật 6; loại được bằng độ dài. practicePrompt và quiz[4] cũng có đáp án ngắn nhất.",
+   "nguon": null,
+   "de_xuat": "Viết đáp án đúng đủ dạng như nhiễu, vd. 'A được 5 điểm, B được 7 điểm, cộng đủ cả bốn tiêu chí', và rút ngắn nhiễu dài.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[2]",
+   "quote": "A được 7 điểm, B được 7 điểm, vì cộng nhầm hai bản giống nhau",
+   "loai": "quiz",
+   "vi_sao": "Không phải sai lầm người học thật sự mắc (AGENTS.md luật 3): không có phép cộng nào của A ra 7; chú thích 'cộng nhầm hai bản giống nhau' không mô tả một bước tính.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm có số học, vd. 'A được 4 điểm (= 2 + 0 + 2, bỏ sót 1 điểm ngắn gọn)'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[1]",
+   "quote": "Thời điểm thử trong ngày và màu sắc giao diện bạn dùng",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu gần như vô nghĩa, loại ngay khi đọc; cùng câu có 'Cách bạn cảm thấy trước khi thử từng công cụ' cũng vậy. Câu bốn phương án thành hai phương án.",
+   "nguon": null,
+   "de_xuat": "Thay bằng nhầm lẫn thật khi so công cụ, vd. 'Giữ cùng độ dài câu trả lời bằng cách yêu cầu mỗi công cụ viết đúng 150 chữ' hoặc 'Dùng cùng một phiên trò chuyện cho cả hai lần thử'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].items[0]",
+   "quote": "Bước 1 - Viết bốn tiêu chí và điều cấm trước khi xem kết quả.",
+   "loai": "bien-tap",
+   "vi_sao": "Khối list cuối chép lại năm bước của flow ở sections[4] thành bốn bước, rồi đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối, chuẩn mục 2 luật 1).",
+   "nguon": null,
+   "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói điều flow chưa nói (vd. khi nào điểm 0 là loại thẳng).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Bốn tiêu chí cho một email trả lời khách",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ có một heading, một paragraph dạy; cơ chế 'vì sao ấn tượng kéo lệch tiêu chí' chỉ được nêu, không giải thích. Đọc riêng heading không ra dàn ý lập luận.",
+   "nguon": null,
+   "de_xuat": "Thêm heading-mệnh đề và paragraph giải thích vì sao đặt tiêu chí sau khi xem làm người chấm chọn tiêu chí theo bản mình thích.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[0]",
+   "quote": "Tiêu chí ghi trước, chấm từng mục, loại bản nào hứa điều chưa duyệt.",
+   "loai": "bien-tap",
+   "vi_sao": "closing, summary.keyIdea, whyItMatters, lead và keyTakeaways[0] cùng nhắc 'tiêu chí đặt trước, không theo cảm giác' gần như cùng câu; closing không thêm góc nhìn.",
+   "nguon": null,
+   "de_xuat": "Viết lại closing thành hệ quả mới, vd. bảng điểm lưu lại là thứ cho phép so công cụ thứ ba sau này.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "quiz[2]",
+   "ket_qua": "lech",
+   "ghi_chu": "Tính lại bằng python: A=5, B=7, A nhầm 0→1 = 6 (khớp), B bỏ sót 'ngắn gọn' = 5 (phương án ghi 6, lệch)."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Khối aiLab spotError với ba câu tự thêm (đã kiểm kho, hoàn 100% trong 24 giờ, khách VIP) cho thấy rất cụ thể loại lỗi mà tiêu chí 'không hứa thêm' sinh ra để bắt.",
+ "giong_van": "Câu ngắn, tự nhiên, dễ đọc cho người đi làm, nhưng thân bài mỏng và ý 'tiêu chí trước, không theo cảm giác' lặp ở gần như mọi trường."
+}

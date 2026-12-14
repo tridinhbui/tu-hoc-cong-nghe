@@ -1,0 +1,136 @@
+{
+  "slug": "hang-doi-thu-chet",
+  "id": 187,
+  "unit": "L013-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "nên cả hai đều được giao lại, mãi mãi",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: nhiều broker không giao lại vô hạn khi không có DLQ — SQS giữ tin tới hết thời gian lưu (mặc định 4 ngày) rồi xoá, RabbitMQ 4.x quorum queue có delivery-limit mặc định (20) rồi bỏ tin, Azure Service Bus có MaxDeliveryCount mặc định rồi tự chuyển sang DLQ. Như vậy openingOptions[1] ('bị xoá tự động sau khi vượt quá số lần thử lại mặc định') đúng với một số hệ thống, trong khi bài khẳng định 'mãi mãi'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: 'tuỳ broker — có nơi giao lại tới khi hết hạn lưu rồi xoá im lặng, có nơi có giới hạn mặc định rồi bỏ tin; không broker nào tự phân biệt lỗi tạm thời với vĩnh viễn'. Hậu quả 'mất im lặng' khi bị xoá tự động còn củng cố bài học.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Không ghi lại được nguyên nhân lỗi nên khó xác định vấn đề khi xem lại",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: câu hỏi 'Điều gì biến hàng đợi thư chết từ có ích thành vô ích?' không giới hạn 'phổ biến nhất', và chính quiz[4].explanation của bài nói thiếu nguyên nhân thì DLQ 'thành một đống dữ liệu không ai dám động vào' — tức là vô ích. Người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn 'phổ biến nhất' vào câu hỏi, hoặc đổi nhiễu thành một sai lầm thật không đúng (vd. 'Đặt hàng đợi thư chết ở cùng broker với hàng đợi chính').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì nguyên nhân lỗi quyết định tin nhắn có được thử lại lần nữa hay không",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: khi xử lý DLQ, chính nguyên nhân lỗi quyết định tin có được chạy lại (redrive) hay không — lỗi tạm thời thì chạy lại, dữ liệu sai thì sửa hoặc bỏ. practicePrompt của bài cũng dạy 'phân loại theo nguyên nhân... mỗi nhóm có cách xử lý riêng'.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành nhầm lẫn thật, vd. 'Vì broker đọc trường nguyên nhân để tự quyết định có giao lại tin hay không'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Cơ chế",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; phần 'cơ chế' chỉ là list ba ý, không giải thích bộ đếm số lần giao nằm ở đâu (broker hay người tiêu thụ), backoff giữa các lần thử, hay việc chạy lại (redrive) từ DLQ — trong khi bài nhiều lần nói 'không ai dám chạy lại vì không rõ đã xử lý một phần chưa' mà không nối tới tính bất biến khi lặp lại.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. 'Đếm, bỏ cuộc, và ghi lại vì sao'), thêm paragraph về nơi đếm, backoff, và vì sao chạy lại cần xử lý idempotent.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "chứ không xử lý được lỗi đó ra logic",
+      "loai": "bien-tap",
+      "vi_sao": "Câu vỡ ngữ pháp ('xử lý được lỗi đó ra logic') — đọc không hiểu ý định của nhiễu.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Vì nó chỉ phát hiện người tiêu thụ chết, không phát hiện lỗi logic khi xử lý'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao cơ chế xác nhận một mình không đủ?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đưa vòng lặp starter trong rào ``` và hỏi 'còn trong hàng' in ra gì / vì sao vòng dừng ở 10 lượt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Sáu tháng sau nó có bốn nghìn tin nhắn",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý: hình ảnh 'bốn nghìn tin sau sáu tháng' xuất hiện ở realWorldExample, comparison, flow, scenario và practicePrompt; 'một trong số ít trường hợp ngưỡng...' lặp ở quiz[3].explanation, application.secondary và closing; 'chuyển việc mất ... sang chỗ im lặng' lặp ở paragraph, quiz[2] và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Giữ hình ảnh ở một chỗ; realWorldExample nên là hệ thống thật (vd. SQS redrive policy, dead-letter exchange của RabbitMQ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Đây là một trong số ít trường hợp ngưỡng không nên là con số lớn hơn không.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu giới hạn: với hệ thống lưu lượng lớn, cảnh báo mỗi tin vào DLQ có thể thành nhiễu; bài không nêu khi nào nên dùng ngưỡng theo tỷ lệ/tốc độ. Câu chữ 'ngưỡng không nên là con số lớn hơn không' cũng dễ đọc ngược nghĩa với closing ('ngưỡng đúng là lớn hơn không').",
+      "nguon": null,
+      "de_xuat": "Nêu điều kiện: 'với luồng mà mỗi tin là một việc của người dùng'; thống nhất cách diễn đạt 'cảnh báo khi số tin > 0'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.scale.text",
+      "quote": "Mỗi người tiêu thụ mới cũng nhận tin hỏng và kẹt đúng chỗ đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Không chính xác: với hàng đợi giữ thứ tự (FIFO group/partition), người tiêu thụ mới không 'cũng nhận tin hỏng' mà không được nhận tin phía sau vì một nhóm thứ tự chỉ do một người xử lý tại một thời điểm.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Người tiêu thụ mới không giúp được: các tin phía sau trong cùng nhóm thứ tự vẫn phải chờ tin hỏng'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 'thư chết=' rỗng, tổng lượt giao=10, còn trong hàng=1 — trượt đúng như mong đợi."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp đúng expectedOutput; sửa vặt như đổi vong<10 thành vong<5 không qua (còn trong hàng=1, thư chết rỗng)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "nên cả hai đều được giao lại, mãi mãi — tra hành vi mặc định khi không có DLQ của SQS (retention), RabbitMQ 4.x quorum queue (delivery-limit mặc định), Azure Service Bus (MaxDeliveryCount), Pub/Sub",
+    "Nó bị xoá tự động sau khi vượt quá số lần thử lại mặc định của hệ thống — có đúng với broker phổ biến nào ở 2026-11 không (RabbitMQ quorum queue delivery-limit 20?)"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python trượt-trước-thành-công gọn và đúng trọng tâm (đếm lần giao, chuyển kèm nguyên nhân), cùng scenario thanh toán cho thấy rõ vì sao ngưỡng cảnh báo phải là tin đầu tiên.",
+  "giong_van": "Câu ngắn, giọng tự nhiên, nhưng heading 'Cơ chế' là nhãn và cùng vài hình ảnh (bốn nghìn tin, ngưỡng lớn hơn không) bị lặp ở năm sáu trường."
+}

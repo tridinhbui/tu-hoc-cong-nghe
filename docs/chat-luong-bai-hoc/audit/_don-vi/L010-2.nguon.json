@@ -1,0 +1,36 @@
+{
+  "unit": "L010-2",
+  "claims": [
+    {
+      "slug": "kiem-thu-tai",
+      "where": "quiz[0].question (+ correct option index 3); cung y tai openingQuestion explanation: \"Nguyên nhân phổ biến nhất là...\"",
+      "quote": "Sai lầm phổ biến nhất trong kiểm thử tải là gì?",
+      "claim": "Dung tap du lieu nho va lap lai vai yeu cau giong nhau la sai lam pho bien NHAT trong kiem thu tai",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bo so sanh nhat ve tan suat, vi du: \"Sai lam nao khien ket qua kiem thu tai lech nhieu nhat (vai lan chu khong phai vai chuc phan tram)?\" - khop voi explanation, von lap luan theo muc do lech chu khong theo tan suat. Tuong tu doi \"Nguyen nhan pho bien nhat\" trong explanation cua openingQuestion thanh \"Mot nguyen nhan rat thuong gap\".",
+      "ghi_chu": "Khong co khao sat chinh thong nao duoc tim thay; han muc WebSearch cua luot da het nen khong tra duoc them. Ban chat (cache am, du lieu nho lam ket qua lac quan) la thuc hanh duoc cong nhan rong rai, nhung chu \"nhat\" la khang dinh tan suat khong co nguon. Explanation cua quiz tu bien minh bang muc do lech (vai lan vs vai chuc phan tram) - do la tieu chi khac voi \"pho bien\"."
+    },
+    {
+      "slug": "hieu-nang-phia-trinh-duyet",
+      "where": "application.message",
+      "quote": "bật chế độ giả lập thiết bị chậm gấp bốn lần",
+      "claim": "DevTools co che do CPU throttling cham 4x",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developer.chrome.com/docs/devtools/performance",
+          "trich": "For CPU, select 4x slowdown."
+        },
+        {
+          "url": "https://developer.chrome.com/docs/devtools/settings/throttling",
+          "trich": "Calibrate CPU throttling presets to approximate ... low- and mid-tier mobile devices"
+        }
+      ],
+      "de_xuat": "Giu nguyen. Co the bo sung: DevTools nay con co preset da hieu chinh (low/mid-tier mobile) va muc 20x cho may yeu.",
+      "ghi_chu": "Tutorial chinh thuc cua Chrome DevTools van huong dan chon 4x slowdown (va nhac 20x cho thiet bi yeu). Trang reference hien nhac 2x va preset hieu chinh theo thiet bi; khong thay dau hieu 4x bi go bo. Luu y: \"giả lập thiết bị chậm\" chinh xac hon la giam toc CPU, khong phai gia lap toan bo thiet bi."
+    }
+  ]
+}

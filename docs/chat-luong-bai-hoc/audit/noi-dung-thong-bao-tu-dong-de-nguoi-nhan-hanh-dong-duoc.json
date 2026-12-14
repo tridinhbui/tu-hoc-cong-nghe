@@ -1,0 +1,111 @@
+{
+  "slug": "noi-dung-thong-bao-tu-dong-de-nguoi-nhan-hanh-dong-duoc",
+  "id": 2467,
+  "unit": "L128-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Dữ liệu nào KHÔNG nên đưa vào nội dung thông báo gửi qua kênh chung?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không có câu nào về dữ liệu nhạy cảm hay kênh chung; flow sections[4].steps[4] chỉ nói gửi đúng người. Ý này chỉ có ở keyTakeaways[3] và lời giải của chính câu hỏi, nên quiz hỏi một khái niệm bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào detail của sections[4].steps[4] (không cần khối mới): thông báo có thể hiện trên màn hình khoá hoặc trong kênh nhiều người xem, nên chỉ ghi ai/việc/hạn, còn số tiền lương, số tài khoản để trong đơn sau liên kết.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Để hệ thống đếm được số người bấm vào thông báo",
+      "loai": "quiz",
+      "vi_sao": "Đếm lượt bấm là một lợi ích có thật của liên kết (đo được thông báo nào được mở, rất hợp với bài sau về đo hiệu quả), và lời giải không bác bỏ nó; người hiểu bài có thể bảo vệ phương án này như một lý do phụ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. \"Để người nhận khỏi cần đọc nội dung thông báo, cứ bấm vào là đủ\", hoặc sửa lời giải nói rõ vì sao đếm lượt bấm không phải lý do chính.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Mẫu có chỗ trống cho từng thông tin. Một mẫu tốt chỉ dài 2 đến 3 dòng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói tới \"mẫu có chỗ trống\" nhưng không lần nào cho thấy một mẫu thật với trường động (vd. \"Duyệt {Loại đơn} của {Tên người nộp}, hạn {Hạn}\") và thông báo sinh ra từ nó; cũng không nói các bẫy thực tế: trường trống làm câu cụt, người nhận không có quyền mở liên kết, tiêu đề bị cắt trên điện thoại.",
+      "nguon": null,
+      "de_xuat": "Đưa một mẫu có trường động và một thông báo đã điền vào detail hoặc caption hiện có; nêu một câu về trường trống và quyền mở liên kết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Ai, việc gì, hạn nào, bấm đâu: bốn thông tin làm thông báo có thể hành động.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ bốn \"ai, việc gì, hạn nào, bấm đâu/liên kết\" lặp gần nguyên văn ở explanation, sections[3], keyTakeaways[0], summary.formula và closing; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn, vd. thông báo là lời nhờ, nên đo nó bằng việc người nhận làm được gì mà không phải mở thêm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn thông tin trong mỗi thông báo",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và heading là nhãn, không phải mệnh đề; khối feynman (ví dụ tờ ghi chú, phần dễ nhớ nhất) nằm ở sections[1] nên bị gập vào \"Học sâu hơn\".",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. \"Mỗi lần phải mở ra tìm là một lần người nhận hoãn\") và thêm heading cho phần soát nội dung do AI viết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì thông báo không có liên kết sẽ bị chặn tự động",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); tương tự quiz[0].options[2] \"Tên nhân viên tạo luồng và ngày luồng được dựng\" và quiz[0].options[0], nên câu bị loại trừ dễ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu là cách viết thông báo hay gặp, vd. \"Tên hệ thống gửi và mã đơn để người duyệt tự tra\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Viết lại nội dung thông báo là cách rẻ nhất để tăng tốc cả một luồng duyệt.",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định so sánh tuyệt đối (\"rẻ nhất\") và con số \"ba giây\" lặp ở whyItMatters, summary.keyIdea và aiLab không có căn cứ; nên nói mềm hơn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"một trong những cách rẻ nhất\" và ghi \"ba giây\" là ước lượng.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Viết thông báo như một lời báo tin thay vì lời nhờ hành động.",
+      "loai": "su-pham",
+      "vi_sao": "Sai lầm thường gặp chỉ có một dòng ở summary; thân bài không có callout \"Sai lầm thường gặp\" (vd. gửi cho cả nhóm thay vì đúng người, thông báo bị cắt trên điện thoại).",
+      "nguon": null,
+      "de_xuat": "Đổi label của callout sections[7] hoặc thêm một ý sai lầm vào paragraph sections[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Hai khối aiLab bổ trợ nhau tốt: một khối dạy lắp yêu cầu có dữ kiện, khuôn dạng và lời dặn không bịa, khối kia cho soát đúng những chi tiết AI hay bịa (tổng tiền, hạn chót, nhà cung cấp).",
+  "giong_van": "Rõ, câu ngắn, ví dụ Việt Nam tự nhiên; nhưng bộ bốn thông tin bị nhắc lại ở năm trường và chỉ có một heading dạng nhãn."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "du-an-nho-dua-mot-trang-tinh-len-mang-thu-nghiem",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Không có mã; khẳng định đúng nhưng cơ chế chỉ nêu (vì sao mạng công ty thấy khác người ngoài, 'chế độ trang web/công khai' là gì không giải thích, kịch bản bad_blame chưa bật công khai mà vẫn mở được trên máy công ty không được lý giải, và 'trình duyệt khác không cho thông tin mới' bỏ qua phiên đăng nhập). Thân bài chỉ một heading, ý 'ghi địa chỉ, nơi đặt, tài khoản, cách gỡ' lặp ở hầu hết các trường, vài nhiễu quiz yếu (nhà cung cấp cấm nhiều chữ, đã mua đúng gói) dù có sim và scenario thực hành tốt."
+  }
+]

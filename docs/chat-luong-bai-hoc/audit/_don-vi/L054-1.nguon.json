@@ -1,0 +1,61 @@
+{
+  "unit": "L054-1",
+  "ghi_chu_chung": "Hạn mức WebSearch của lượt đã cạn ngay lần gọi đầu; thử mở trực tiếp DOI của Forsyth & Burt 2008 và Kruger & Evans 2004 nhưng bị chuyển hướng đăng nhập / 403. Không có URL nào được mở thành công, nên mọi khẳng định để chua-xac-minh; ghi_chu ghi điều người xác minh biết sẵn để vòng sau tra lại có hướng.",
+  "claims": [
+    {
+      "slug": "qua-tu-tin-va-neo-vao-cach-lam-dau-tien",
+      "where": "sections[4].text; quiz[0].explanation",
+      "quote": "Chia nhỏ công việc nghe hợp lý nhưng nó thường làm ước lượng thiếu HƠN, vì mỗi phần nhỏ lại bỏ sót chi phí kết nối giữa chúng.",
+      "claim": "Chia nhỏ (unpacking/segmentation) thường làm ước lượng thời gian thiếu hơn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra lại Kruger & Evans 2004 (JESP, doi 10.1016/j.jesp.2003.11.001) và Forsyth & Burt 2008 (Memory & Cognition, doi 10.3758/MC.36.4.791). Nếu xác nhận như ghi_chu, viết lại: chia nhỏ thường làm con số ước lượng TĂNG lên và bớt lạc quan, nhưng vẫn có thể sót phần tích hợp/kết nối; dữ liệu quá khứ (reference class) vẫn là cách đáng tin nhất. Sửa cả quiz[0].explanation.",
+      "ghi_chu": "Không mở được nguồn. Theo hiểu biết sẵn có của người xác minh, cả hai nghiên cứu được nêu đều báo cáo chiều NGƯỢC lại: unpacking (Kruger & Evans 2004) và segmentation (Forsyth & Burt 2008) làm ước lượng dài hơn và giảm planning fallacy. Jørgensen (2004, top-down vs bottom-up) không thấy bottom-up kém hơn một cách nhất quán; nguy cơ 'quên hoạt động tích hợp' là lập luận có thật nhưng không phải kết quả đo chung. Nếu xác nhận, đây là khẳng định sai mức High (nằm trong phần dạy và lời giải quiz)."
+    },
+    {
+      "slug": "qua-tu-tin-va-neo-vao-cach-lam-dau-tien",
+      "where": "quiz[3].options[3] (đáp án đúng, correct=3); sections[9].items[0]",
+      "quote": "Càng biết ít thì càng khó nhận ra mình chưa biết gì, vì nhận ra cũng cần kiến thức",
+      "claim": "Giải thích siêu nhận thức (dual-burden) của hiệu ứng Dunning–Kruger.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ ý chính nhưng thêm một câu ở phần dạy rằng mức độ của hiệu ứng đang bị tranh luận (một phần có thể là hồi quy về trung bình / hiệu ứng tốt-hơn-trung-bình). Không cần đổi đáp án quiz vì đây là cách giải thích gốc của Kruger & Dunning 1999.",
+      "ghi_chu": "Không mở được nguồn. Theo hiểu biết sẵn có: đây là giải thích gốc của Kruger & Dunning (1999); từ khoảng 2016 nhiều bài (Nuhfer et al.; Gignac & Zajenkowski 2020) cho rằng phần lớn hình dạng đồ thị là tạo tác thống kê, trong khi các bài khác (vd. Jansen, Rafferty & Griffiths 2021) vẫn thấy người kém kém nhạy hơn với bằng chứng. Tình trạng đến 2026-11: còn tranh luận, không bị bác hoàn toàn."
+    },
+    {
+      "slug": "qua-tu-tin-va-neo-vao-cach-lam-dau-tien",
+      "where": "realWorldExample.description",
+      "quote": "Nghe như đùa, nhưng nó thường sát hơn con số ban đầu, và điều đó nói lên khoảng cách thật giữa hai bên.",
+      "claim": "Mẹo 'nhân đôi rồi đổi lên đơn vị tiếp theo' (hai ngày thành bốn tuần, hệ số ~10) thường sát thực tế hơn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm thành giai thoại: 'mẹo này là câu đùa trong nghề, không phải số đo - nhưng việc nó nghe có lý nói lên rằng ta thường ước lượng thiếu'. Bỏ khẳng định 'thường sát hơn'.",
+      "ghi_chu": "Không mở được nguồn. Đây là quy tắc dân gian; người xác minh không biết dữ liệu nào ủng hộ hệ số ~10. Các tổng quan ước lượng phần mềm (Jørgensen & Moløkken) thường nêu mức vượt trung bình cỡ 30-40%, xa hệ số 10 - nên 'thường sát hơn' nhiều khả năng không đúng cho đa số việc."
+    },
+    {
+      "slug": "qua-tu-tin-va-neo-vao-cach-lam-dau-tien",
+      "where": "whyItMatters; sections (Nghĩ đủ ba cách rồi mới viết)",
+      "quote": "Cả hai đều là thiên kiến có tên và có cách chữa đã được kiểm chứng.",
+      "claim": "Cả planning fallacy và anchoring đều có cách chữa đã được kiểm chứng; bài dùng 'nghĩ đủ ba cách' làm cách chống neo.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nói rõ cách nào được kiểm chứng: dự báo theo lớp tham chiếu (dữ liệu quá khứ) cho planning fallacy; 'consider the opposite' cho anchoring. Trình bày 'nghĩ ba cách' là cách áp dụng lấy cảm hứng từ đó, không phải phương pháp đã được đo.",
+      "ghi_chu": "Không mở được nguồn. Theo hiểu biết sẵn có: 'consider the opposite' (Mussweiler, Strack & Pfeiffer 2000) giảm neo một phần, không xoá hẳn; reference class forecasting có bằng chứng thực địa. Quy tắc cụ thể 'nghĩ đủ ba cách giải' không có nghiên cứu riêng mà người xác minh biết; 'đã được kiểm chứng' là nói quá nếu áp vào chính quy tắc này."
+    },
+    {
+      "slug": "doc-code-nguoi-khac-va-nhan-xet-co-ich",
+      "where": "realWorldExample.description; keyTakeaways[3]",
+      "quote": "Có một hiệu ứng đã được đo trong nghề: bản thay đổi càng lớn thì số nhận xét trên mỗi dòng càng ít.",
+      "claim": "Bản thay đổi càng lớn thì nhận xét trên mỗi dòng càng ít (hiệu ứng đã đo).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Đổi thước đo cho khớp nguồn: 'bản thay đổi càng lớn thì người rà soát tìm được càng ít lỗi trên mỗi dòng' (nghiên cứu SmartBear tại Cisco), hoặc dẫn nghiên cứu đo nhận xét hữu ích theo kích thước thay đổi nếu tra được.",
+      "ghi_chu": "Không mở được nguồn. Theo hiểu biết sẵn có: nghiên cứu SmartBear/Cisco (khoảng 2006) đo MẬT ĐỘ LỖI tìm được, giảm rõ khi một lần rà quá ~200-400 dòng hoặc rà nhanh hơn ~500 dòng/giờ - không đo số nhận xét. Bosu et al. (Microsoft, 2015) thấy tỷ lệ nhận xét hữu ích giảm khi thay đổi gồm nhiều tệp hơn. Ý chính (bản lớn bị rà hời hợt hơn) có cơ sở; chi tiết 'nhận xét trên mỗi dòng' chưa khớp nguồn nào đã xác nhận."
+    }
+  ]
+}

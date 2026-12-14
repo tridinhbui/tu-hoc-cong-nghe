@@ -1,0 +1,117 @@
+{
+  "slug": "capstone-thu-vien-tai-lieu-cho-mot-mang-viec-cua-ban",
+  "id": 2299,
+  "unit": "L111-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].lines[1]",
+      "quote": "Bạn đã xong chặng 44. Chặng sau mở rộng sang những việc lặp lại hằng tuần.",
+      "loai": "bien-tap",
+      "vi_sao": "Chặng 45 trong lib/track-stages.ts và lib/tracks.ts là \"AI tìm kiếm và nghiên cứu\" (bài 2300 \"Từ câu hỏi mơ hồ đến câu hỏi tìm được đáp án\"), không phải việc lặp lại hằng tuần; câu nối sang bài sau báo sai nội dung.",
+      "nguon": null,
+      "de_xuat": "Nối bằng nội dung thật của chặng 45: từ hỏi tài liệu của mình sang hỏi công cụ tìm kiếm có AI, nơi nguồn không do bạn chọn nên phải kiểm kỹ hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba phần và một việc định kỳ",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading, và nó là nhãn chứ không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận. Phần còn lại là chuỗi khối (flow, aiLab, comparison, callout, scenario, list) không có heading nối.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề, ví dụ \"Lọc trước, vì thư viện nhân bản cả lỗi lẫn dữ liệu nhạy cảm\", \"Câu hỏi mẫu là cách dạy người khác hỏi cho kiểm được\", \"Thư viện không ai rà là thư viện nói sai một cách tự tin\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thêm một việc định kỳ là rà lại, vì tài liệu cũ sinh ra câu trả lời sai mà vẫn trông chắc chắn.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: vì sao danh sách kiểm phải ngắn (quiz[3] hỏi điều này), vì sao để hai bản tài liệu làm trợ lý dùng bản cũ (quiz[4].explanation), rà lại bao lâu một lần và dấu hiệu nào cho biết cần rà. Đoạn này liệt kê ba phần bằng một câu mỗi phần.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích: trợ lý không biết tệp nào mới hơn nên hai bản mâu thuẫn cho câu trả lời trộn; danh sách kiểm dài thì bị bỏ qua nên ba dòng là để được dùng mỗi lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items",
+      "quote": "Bước 4 - Nhờ một người thử, sửa, chia sẻ đúng quyền, đặt lịch rà lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước chép lại gần nguyên bốn bước của flow ở sections[4] (và diagram), rồi đứng liền khối closing - hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói hệ quả của tình huống vừa chơi; nếu giữ thì đặt paragraph nối trước closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Cả chặng bạn đã học hỏi tài liệu, kiểm câu trả lời, giữ an toàn và chia sẻ.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng câu đầu của lead (\"Cả chặng này bạn học từng mảnh: hỏi tài liệu, kiểm câu trả lời, giữ an toàn, chia sẻ.\"); công thức \"tài liệu đã lọc + câu hỏi mẫu + danh sách kiểm\" lặp ở explanation, sections[3], summary.keyIdea, summary.formula, keyTakeaways[0] và closing[0] mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại whyItMatters theo hệ quả (người khác dùng sai thư viện thì bạn chịu trách nhiệm), và để closing thêm một góc nhìn mới thay vì nhắc lại ba phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Tệp không chứa dữ liệu nhạy cảm và công cụ được phép dùng với nó",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 64 ký tự, ba nhiễu 46-47 ký tự: đáp án là phương án duy nhất dài nhất và vượt dải ±20% (AGENTS.md luật 6), đoán được bằng độ dài.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu bằng chính sai lầm tạo ra nó, ví dụ \"Tệp có nhiều người mở nhất trong thư mục chung, vì được dùng nhiều tức là đáng tin\"; không cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Đúng mười mục cho tròn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu rơm, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); cùng kiểu với quiz[2].options[3] \"Vì công cụ chỉ cho phép thử nghiệm với một người dùng mỗi lần\" và quiz[1].options[2] \"kể cả thông tin cá nhân của người dùng\". Cả năm câu đều hỏi nhắc lại khuyến nghị, không câu nào hỏi chẩn đoán một thư viện cụ thể.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Liệt kê mọi lỗi trợ lý từng mắc để không sót lần nào\"; thêm một câu đưa một thư viện mẫu và hỏi chỗ nào hỏng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Hãy nghĩ tới hộp dụng cụ sửa xe đạp bạn cho người bạn mượn",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh trực giác tốt nhất của bài nằm trong khối feynman, mà khối này bị gập vào \"Học sâu hơn\" ở cuối trang; phần lớn người học vào thẳng paragraph liệt kê mà không có trực giác.",
+      "nguon": null,
+      "de_xuat": "Đưa ý hộp dụng cụ vào lead hoặc paragraph đầu sau heading để trực giác hiện ra trên trang chính.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[2].text",
+      "quote": "Theo luật lao động, bạn được nghỉ phép 12 ngày mỗi năm và phải báo trước 5 ngày...",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu trả lời mẫu \"xấu\" trộn một điều có thật (12 ngày phép năm cho điều kiện bình thường theo Bộ luật Lao động 2019) với một điều có vẻ không có trong luật (báo trước 5 ngày), nhưng ghi chú chỉ nói \"có thể không khớp quy định của công ty\" - người học có thể nhớ \"luật bắt báo trước 5 ngày\" như sự thật.",
+      "nguon": null,
+      "de_xuat": "Dùng ví dụ không gắn với điều luật cụ thể, hoặc ghi chú rõ là con số bịa.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Theo luật lao động, bạn được nghỉ phép 12 ngày mỗi năm và phải báo trước 5 ngày... — Bộ luật Lao động hiện hành (2026-11) có quy định số ngày báo trước khi nghỉ phép năm không, và 12 ngày còn đúng không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Gói ba phần nối đúng các bài trước của chặng (ba ngăn ở bài 16, che ở bài 17, quyền tối thiểu ở bài 18, danh sách kiểm nguồn-số liệu-ngữ cảnh ở bài 19) và aiLab cho thấy rõ câu hỏi mẫu tốt khác câu hỏi chung chung ở đâu.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài đọc như danh sách tổng kết hơn là lời giải thích cho đồng nghiệp: một heading nhãn, nhiều khối liệt kê lặp ý nhau."
+}

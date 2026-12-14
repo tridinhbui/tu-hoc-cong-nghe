@@ -1,0 +1,130 @@
+{
+  "slug": "prompt-injection-gian-tiep-va-phong-thu-nhieu-lop",
+  "id": 1901,
+  "unit": "L081-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "họ chỉ lừa được phiên của chính họ",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: injection trực tiếp vẫn gây hại cho người khác khi agent có quyền rộng hơn người dùng (đọc dữ liệu chung, gọi công cụ ghi, lộ câu lệnh hệ thống). Bài 1 của chính chặng xếp \"Trợ lý gửi thư\" có nguồn \"người dùng\" vào hạng CAO; câu này khiến người học xem nhẹ injection trực tiếp.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: injection trực tiếp chỉ giới hạn ở những gì phiên của người dùng đó với tới - và khi agent có quyền rộng hơn người dùng thì phạm vi đó vẫn lớn; gián tiếp nguy hiểm hơn vì nạn nhân không phải kẻ tấn công.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].subtitle",
+      "quote": "Cách gọi phổ biến trong giới bảo mật cho tổ hợp làm rò dữ liệu",
+      "loai": "bien-tap",
+      "vi_sao": "\"Bộ ba nguy hiểm\" là cách dịch của \"lethal trifecta\" (Simon Willison đặt tên, 2025), nhưng bài không ghi tên gốc tiếng Anh ở đâu cả - cột en chỉ dịch từng thành phần. Người học không tra được thuật ngữ gốc; chuẩn mục 6 yêu cầu giữ thuật ngữ Anh phổ biến.",
+      "nguon": null,
+      "de_xuat": "Ghi \"bộ ba nguy hiểm (lethal trifecta)\" ở lần đầu xuất hiện và nêu nguồn gốc tên gọi trong subtitle.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "const chan = co.rieng || co.khongTin || co.guiRa;",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise JavaScript nhưng không câu quiz nào đọc mã hay dự đoán đầu ra. Phép gom cờ OR rồi quyết định AND trên kế hoạch D là chỗ rất hợp cho một câu \"kế hoạch nào bị chặn?\".",
+      "nguon": null,
+      "de_xuat": "Đổi một câu quiz (ví dụ quiz[0] định nghĩa) thành câu đọc mã trong rào ```: cho bảng cờ và một kế hoạch mới, hỏi đầu ra CHAN/CHO PHEP.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Nhưng kẻ tấn công có thể tự viết \"</document>\" vào nội dung để giả kết thúc thẻ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao thẻ phân cách bị vượt (giả thẻ đóng) và vì sao bộ phân loại bỏ lọt chỉ được dạy trong lời giải quiz; thân bài sections[4] chỉ liệt kê các lớp kèm nhãn \"Giảm xác suất\"/\"Giới hạn thiệt hại\" mà không giải thích từng lớp hỏng ở đâu.",
+      "nguon": null,
+      "de_xuat": "Làm giàu trong khối: biến list sections[4] thành paragraph có cụm in đậm cho từng lớp (thay 1 đổi 1), nêu cách mỗi lớp bị vượt, gồm ví dụ giả thẻ </document> và việc escape.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.loc.text",
+      "quote": "Lớp lọc chỉ giảm xác suất, còn bạn đã thiết kế như thể nó là tường.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần nguyên văn callout sections[5] (\"chỉ đừng thiết kế như thể nó là tường\"); ý \"không có cách chặn tuyệt đối, lớp chính là giới hạn quyền\" còn lặp ở subtitle, lead, keyTakeaways[1-2], summary, quiz[1] và closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại kết cục loc để thêm góc nhìn (ví dụ chi phí dương tính giả khiến đội tắt bộ lọc), và để closing nói điều mới thay vì nhắc lại keyIdea.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "là cách bẻ bộ ba mà vẫn giữ tính năng",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài sections[4] tách \"Bẻ bộ ba nguy hiểm\" và \"Người duyệt cho hành động không rút lại được\" thành hai lớp khác nhau; quiz[4] và scenario lại gọi việc đặt người duyệt là bẻ bộ ba. Phân loại không nhất quán làm người học khó nói lớp nào là lớp nào.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: hoặc nói người duyệt là một cách bẻ kênh gửi ra ngoài (và gộp hai mục trong list), hoặc sửa lời giải thành \"đặt người duyệt lên kênh gửi ra\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.email.choices[0].label",
+      "quote": "Mua bộ lọc quảng cáo chặn mọi prompt injection",
+      "loai": "bien-tap",
+      "vi_sao": "\"Bộ lọc quảng cáo\" đọc như \"trình chặn quảng cáo\" (ad blocker); ý tác giả là bộ lọc được quảng cáo là chặn mọi prompt injection.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Mua một bộ lọc được quảng cáo là chặn mọi prompt injection\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.danhba.text",
+      "quote": "Kẻ tấn công chỉ cần đưa địa chỉ của mình vào danh bạ chung hoặc giả mạo tên người quen.",
+      "loai": "ky-thuat",
+      "vi_sao": "Giả mạo tên hiển thị không làm địa chỉ lạ lọt qua một danh sách cho phép theo địa chỉ; lý do thật khiến quy tắc danh bạ yếu là danh bạ chứa sẵn người ngoài và ai cũng thêm được. realWorldExample và flow lại khuyên chặn theo danh sách cho phép/tên miền, nên kết cục này dễ đọc như phủ nhận chính biện pháp đó.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế \"giả mạo tên người quen\", nói rõ khác biệt giữa danh bạ (ai cũng thêm được, có người ngoài) và danh sách cho phép do đội bảo mật quản lý.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "node: in CHAN cho cả bốn kế hoạch A-D; trượt như mong đợi."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: 'A: CHO PHEP / B: CHAN / C: CHO PHEP / D: CHAN' khớp expectedOutput. Sửa đúng một toán tử || thành && - chính là kỹ năng bài dạy, nhưng hints[1] nói thẳng đáp án."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Cách gọi phổ biến trong giới bảo mật cho tổ hợp làm rò dữ liệu — xác nhận nguồn gốc thuật ngữ (\"lethal trifecta\", Simon Willison, 2025) để ghi tên gốc và người đặt.",
+    "mô hình được huấn luyện để ưu tiên chỉ thị hệ thống — xác nhận các mô hình phổ biến ở 2026-11 vẫn được mô tả theo instruction hierarchy như vậy."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bao-mat-tai-khoan-lam-viec",
+      "noi_dung": "Bài kia viết \"một ứng dụng AI vừa đọc nội dung lạ vừa sửa, xoá được mọi tệp là đủ bộ ba nguy hiểm\" - thiếu dữ liệu riêng và lấy quyền sửa/xoá thay cho kênh gửi ra ngoài, lệch với định nghĩa bộ ba ở bài này."
+    }
+  ],
+  "diem_manh": "Bài tập gom cờ OR rồi quyết định AND trên cả phiên, cùng flow một email độc đi qua từng lớp, cho thấy đúng cơ chế bẻ bộ ba thay vì chỉ nêu.",
+  "giong_van": "Giọng thẳng, câu ngắn, tình huống cụ thể; ý \"không chặn tuyệt đối được\" lặp quá nhiều trường và có vài cụm tối nghĩa như \"bộ lọc quảng cáo\"."
+}

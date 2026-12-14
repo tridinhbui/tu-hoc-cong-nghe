@@ -1,0 +1,127 @@
+{
+  "slug": "lam-sach-cot-du-lieu-ten-ngay-so-dien-thoai",
+  "id": 2267,
+  "unit": "L108-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].parts[0].options[1].text",
+      "quote": "Đưa về dạng ngày/tháng/năm ở cột C, giữ nguyên cột B.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài hứa làm sạch để \"Sắp xếp và lọc theo tháng\" đúng, nhưng không phân biệt ô ngày thật với chuỗi chữ trông như ngày. Nếu trợ lý trả về chữ \"05/03/2025\", sắp xếp sẽ theo ký tự đầu là ngày: đã chạy sorted([\"05/03/2025\",\"12/01/2025\",\"01/12/2024\"]) ra 01/12/2024, 05/03/2025, 12/01/2025 - tháng 1/2025 đứng sau tháng 3/2025. Dạng ngày/tháng/năm cũng vẫn mơ hồ với người/công cụ theo quy ước tháng/ngày. Người học làm đúng mọi bước vẫn có thể lọc sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một bước kiểm: sau khi chuẩn hoá, sắp xếp thử cột hoặc đổi định dạng ô sang kiểu ngày xem giá trị có đổi theo không; hoặc yêu cầu dạng năm-tháng-ngày (2025-03-05) khi cần sắp xếp chắc chắn. Áp dụng cho quiz[1].options[0] và flow.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "và nếu nó chọn một kiểu cho tất cả, một nửa số dòng đổi nghĩa mà cột vẫn đẹp",
+      "loai": "ky-thuat",
+      "vi_sao": "\"Một nửa\" không có căn cứ: số dòng đổi nghĩa phụ thuộc vào tỷ lệ dòng nhập theo quy ước kia, có thể là vài dòng hoặc gần hết. Bài cũng bỏ qua cơ chế giúp phân định: dòng có số > 12 (13/05) cho biết người nhập đó dùng ngày-trước, nên mơ hồ thường chỉ còn ở các dòng cả hai số ≤ 12.",
+      "nguon": null,
+      "de_xuat": "Viết \"những dòng nhập theo quy ước kia đổi nghĩa\"; thêm một câu về cách dùng các dòng có số > 12 để đoán quy ước của từng nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Chuẩn hoá tên viết hoa và số điện thoại có thể cắt nhầm chữ số hoặc đổi tên riêng có dấu.",
+      "loai": "su-pham",
+      "vi_sao": "Tên bài và slug nêu tên, ngày, số điện thoại, nhưng tên và số điện thoại chỉ có đúng câu này. Bẫy phổ biến nhất của cột số điện thoại - bảng tính lưu thành số và mất số 0 đầu - không được nhắc; việc +84 tương đương 0 chỉ có trong quiz[4].explanation; chart lại có \"Cột tên\" 45 lỗi mà bài không dạy cách làm sạch tên.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn: số điện thoại phải lưu dạng chữ (giữ số 0), +84 901... = 0901...; tên: bỏ khoảng trắng thừa, viết hoa chữ đầu mà không bỏ dấu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì năm 2023 đã cũ nên trợ lý không còn nhận ra",
+      "loai": "quiz",
+      "vi_sao": "Phương án vô lý, không phải sai lầm thật (AGENTS.md luật 3-4); cùng câu còn \"luôn đổi mọi ngày về ngày 1\" cũng vô lý - câu hỏi thành chọn giữa hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận thật, vd. \"Vì dấu gạch chéo bị bảng tính hiểu là phép chia\" hoặc \"Vì trợ lý luôn theo kiểu tháng/ngày của Mỹ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: cột trông đồng đều chưa chắc đã đúng",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; chart, aiLab, callout, scenario, list nối tiếp không có mệnh đề dẫn. Đọc heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng bước lập luận: vì sao ngày mơ hồ, đếm trước-sau bắt được gì, tên/số điện thoại khác ngày ở đâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Sao chép cột gốc, làm việc trên bản sao.",
+      "loai": "bien-tap",
+      "vi_sao": "List lặp gần nguyên văn flow sections[4], diagram, summary.formula và keyTakeaways; lại đứng liền closing (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph về giới hạn của phép đếm (đủ dòng không có nghĩa đúng nghĩa).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].title",
+      "quote": "Số dòng lỗi trước và sau khi làm sạch (120 dòng)",
+      "loai": "su-pham",
+      "vi_sao": "Chart chỉ cho thấy \"lỗi giảm sau khi làm sạch\" - không minh hoạ cơ chế nào bài dạy (ngày mơ hồ, đếm khớp tổng). Hình minh hoạ chung chung.",
+      "nguon": null,
+      "de_xuat": "Thay bằng flow hoặc bảng nhỏ cho thấy 300 = đã chuẩn hoá + cần kiểm + ô trống, hoặc ví dụ một dòng 04/05 đi hai đường.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Đổi tên cột gốc thành 'cũ' và không bao giờ nhìn lại nữa",
+      "loai": "quiz",
+      "vi_sao": "Vế \"không bao giờ nhìn lại nữa\" tự làm phương án lộ sai; không ai bảo vệ cách này.",
+      "nguon": null,
+      "de_xuat": "Viết thành \"Giữ cột gốc nhưng ẩn đi và xoá sau khi trợ lý báo xong\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "291 + 6 + 3 = 300 đã tính lại."
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "ket_qua": "khop",
+      "ghi_chu": "111 + 6 + 3 = 120; practicePrompt 38 - 3 = 35; quiz[3] 300 - 296 = 4."
+    },
+    {
+      "where": "sections[6].parts[0].options[1].text",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có khối mã. Chạy python3 sorted() trên chuỗi dd/mm/yyyy để kiểm hệ quả sắp xếp chữ: thứ tự sai theo thời gian."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab prompt có ba phần đúng ba quyết định cần nói với trợ lý (dạng đích, dòng mơ hồ, báo số đếm) và phản hồi cho thấy hậu quả của từng thiếu sót.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn, ví dụ 04/05/2023 xuyên suốt; nhưng chỉ một heading và list cuối lặp lại flow."
+}

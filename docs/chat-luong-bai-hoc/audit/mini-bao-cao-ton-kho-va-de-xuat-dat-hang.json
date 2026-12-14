@@ -1,0 +1,144 @@
+{
+  "slug": "mini-bao-cao-ton-kho-va-de-xuat-dat-hang",
+  "id": 2150,
+  "unit": "L097-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "(Mọi số đều lấy từ bảng bạn đưa; bạn chỉ cần đối chiếu.)",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi 'tốt' của aiLab chứa 'Đặt đủ 14 ngày bán' và 'Đặt đủ 10 ngày bán' - hai mức phủ hàng không có trong dữ liệu đưa vào (mặt hàng, tồn, bán 30 ngày, số ngày còn bán, ngày giao) - rồi tự khẳng định mọi số lấy từ bảng. Phần prompt được chấm good ('Chỉ đề xuất mức đặt cho 5 dòng này') cũng giao cho AI quyết mức đặt, trái với summary.commonMistake 'Để AI tự chọn số lượng đặt' và với nguyên tắc của chính bài là số do công thức tính. Ngoài ra task nói 5 mặt hàng nhưng bảng trả về chỉ 3 dòng. Người học được dạy rằng đầu ra này là mẫu sạch.",
+      "nguon": null,
+      "de_xuat": "Cho bảng đã có cột lượng đặt tính bằng công thức (như Bài 8: trung bình × số ngày cần × (1 + dự phòng) − tồn) và để AI chỉ viết lời; phản hồi tốt chỉ chứa số có trong dữ liệu, đủ 5 dòng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thuật ngữ mới duy nhất ở đây là ngưỡng",
+      "loai": "su-pham",
+      "vi_sao": "Bài hứa 'đề xuất đặt bao nhiêu' nhưng thân bài không nói lượng đặt tính thế nào; không nhắc lại công thức lượng đặt của Bài 8 (du-tru-dat-hang-tu-lich-su-ban-don-gian) hay cách so số ngày còn bán với thời gian giao của Bài 7. Một mini-dự án tổng hợp mà không nối hai mảnh đã học.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph này một đoạn in đậm nối: số ngày còn bán so với số ngày chờ hàng → có gấp không; lượng đặt theo công thức Bài 8 → đặt bao nhiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Ngưỡng: chọn một mức, ghi rõ trên trang, ví dụ 7 ngày.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngưỡng 7 ngày được chọn tuỳ ý, không gắn với thời gian giao của nhà cung cấp, trong khi Bài 7 dạy 'nếu nhỏ hơn số ngày chờ hàng → đặt ngay'. practicePrompt lại chấm theo phép so 15 ngày với 5 ngày giao - một tiêu chí thân bài này không dạy.",
+      "nguon": null,
+      "de_xuat": "Nói ngưỡng nên ≥ thời gian giao cộng phần dự phòng, và dùng đúng tiêu chí đó trong practicePrompt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "hàng đang về",
+      "loai": "ky-thuat",
+      "vi_sao": "Bảng gốc có cột hàng đang về nhưng công thức số ngày còn bán bỏ qua nó; một mặt hàng sắp hết nhưng đã có lô đang về sẽ bị đề xuất đặt thêm. Bài cũng không nhắc trường hợp bán 30 ngày bằng 0 (chia cho 0) - lỗi thật khi thêm cột công thức.",
+      "nguon": null,
+      "de_xuat": "Một câu: hàng đang về trước ngày hết thì cộng vào tồn; dòng bán bằng 0 thì công thức báo lỗi, lọc riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bước 1: để bảng tính ra số ngày còn bán",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading và nó là 'Bước 1' mà không có Bước 2; các bước còn lại nằm trong flow và list. Trực giác (feynman) nằm trong mục gập 'Học sâu hơn'. Đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. 'Con số quyết định là số ngày còn bán, không phải số tồn') và đổi list sections[5] thành paragraph nối các bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Một trang: mặt hàng sắp hết, đề xuất, giả định.",
+      "loai": "bien-tap",
+      "vi_sao": "closing chép lại summary.keyIdea, keyTakeaways[1–2] và whyItMatters; không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết closing nêu một hệ quả, vd. giả định ghi rõ thì lần sau chỉ sửa giả định chứ không làm lại báo cáo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "vì AI dự đoán chữ chứ không cộng trừ chính xác",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: nhiều công cụ AI hiện chạy mã/bảng tính để tính. Lý do vững hơn là công thức trong bảng tính lại được và kiểm được từng dòng.",
+      "nguon": null,
+      "de_xuat": "Viết: 'AI có thể tính sai mà không báo, còn công thức trong bảng thì ai cũng tính lại được'.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Còn bốn lựa chọn cuối sai vì tồn 45 nhỏ hơn số bán 90",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chỉ có bốn lựa chọn; 'bốn lựa chọn cuối' là sai, ý muốn nói lựa chọn cuối cùng.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Lựa chọn cuối sai vì…'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_blind.text",
+      "quote": "vì một nửa số đó không có trong bảng của bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Khó hiểu: người học vừa dán cả bảng, nên 'không có trong bảng' (mặt hàng hay số lượng?) không rõ nghĩa.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: 'một nửa số lượng đó AI tự đặt ra, không có cơ sở trong bảng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã; tính lại bằng python3: 120/(300/30)=12, 300−120=180, 120/300=0,4 khớp phương án."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "45/(90/30)=15, 45/90=0,5 khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "vì AI dự đoán chữ chứ không cộng trừ chính xác — công cụ AI phổ biến ở 2026-11 có tự chạy mã/bảng tính khi tính toán không, để khẳng định này còn đúng nguyên văn?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "doc-bang-ton-kho-cuoi-tuan-tim-mat-hang-sap-het",
+      "noi_dung": "Bài 7 đặt tiêu chí hết hàng là so số ngày đủ bán với số ngày chờ hàng về; bài này dùng ngưỡng 7 ngày tuỳ chọn không gắn với thời gian giao."
+    },
+    {
+      "slug": "du-tru-dat-hang-tu-lich-su-ban-don-gian",
+      "noi_dung": "Bài 8 tính lượng đặt bằng công thức trong bảng; aiLab bài này để AI đề xuất mức đặt ('Đặt đủ 14 ngày bán')."
+    }
+  ],
+  "diem_manh": "Phép tính số ngày còn bán được dạy gọn, quiz có câu tính với nhiễu mang đúng phép tính sai, và tình huống chiều thứ Sáu gắn sát việc thật.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng nói với đồng nghiệp; nhưng heading duy nhất là nhãn 'Bước 1' và closing lặp keyIdea."
+}

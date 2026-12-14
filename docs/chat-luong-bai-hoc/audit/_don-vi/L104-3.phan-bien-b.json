@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "freelancer-tin-nhac-thanh-toan-khong-lam-mat-long",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'số tiền chỉ tăng khi hợp đồng có ghi phí trễ hạn' và 'khoản chưa thu vẫn đúng bằng số trên hóa đơn' sai về luật: Điều 357 BLDS 2015 buộc bên chậm trả tiền trả lãi tương ứng thời gian chậm trả, không cần hợp đồng ghi; không thoả thuận thì áp khoản 2 Điều 468 (50% của trần 20%/năm = 10%/năm). Luật Thương mại 2005 Điều 306 cho quyền đòi lãi chậm thanh toán. Bài chỉ đúng một phần: PHẠT/phí trễ hạn (phạt vi phạm, Điều 418 BLDS) mới cần thoả thuận. Heading sections[2] và biểu đồ sections[4] (đường 'không có phí' nằm ngang) lặp lại khẳng định sai. Hạ từ High xuống Medium vì: lãi luật định nhỏ (10%/năm), callout sections[6] đã bảo hỏi kế toán/luật sư trước khi nêu lãi suất, và lời khuyên thực hành (không tự bịa phí phạt trong tin nhắn) vẫn đúng. Sửa: phân biệt 'phí phạt chỉ có khi hợp đồng ghi' với 'lãi chậm trả theo luật vẫn phát sinh', thay vì nói số tiền không tăng.",
+    "bang_chung": "BLDS 2015 Điều 357 khoản 1 (văn bản luật, trích theo trí nhớ, không tải được vbpl.vn/thuvienphapluat.vn do 403/trang động; hết hạn mức WebSearch): 'bên có nghĩa vụ chậm trả tiền thì bên đó phải trả lãi đối với số tiền chậm trả'. Khoản 2: không thoả thuận thì theo khoản 2 Điều 468 (10%/năm). Ví dụ của bài: 8.000.000 x 10% x 14/365 = 30.685 đồng lãi luật định, nên nợ không 'đúng bằng' số trên hóa đơn."
+  },
+  {
+    "slug": "freelancer-tin-nhac-thanh-toan-khong-lam-mat-long",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải nói 'số nợ vẫn là 8 triệu vì phí chỉ tính khi hợp đồng có ghi' và 'Cộng phí tự động là giả định chưa có căn cứ', dựa trên cùng tiền đề sai: theo Điều 357 BLDS 2015, lãi chậm trả phát sinh theo ngày dù hợp đồng không ghi. Tuy vậy lời buộc phóng đại phần nhiễu: options[1] nói 'phí trễ hạn' và 'tiền tự tăng theo ngày'. Cái luật cho là LÃI, không phải phí trễ hạn, nên options[1] vẫn chưa đúng hẳn. Đáp án được chấm options[2] '8 triệu đồng và trễ 14 ngày' vẫn là phương án tốt nhất (14 ngày đúng, gốc 8 triệu đúng), nên người học không bị chấm sai. Lỗi nằm ở lý do trong lời giải dạy sai luật, không nằm ở khoá đáp án. Vì vậy Medium, không phải High.",
+    "bang_chung": "24 - 10 = 14 ngày (đúng). Lãi luật định theo Điều 357 + khoản 2 Điều 468 BLDS 2015: 8.000.000 x 0,10 x 14/365 = 30.685 đ, nên 'số nợ vẫn là 8 triệu' không chính xác về pháp lý. Phạt vi phạm (Điều 418 BLDS) mới cần thoả thuận, nên options[1] gọi là 'phí trễ hạn' vẫn sai nhãn."
+  }
+]

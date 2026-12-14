@@ -1,0 +1,107 @@
+{
+  "slug": "mot-buoi-sang-di-lai-nhung-viec-nen-lam-bang-giong-noi",
+  "id": 2397,
+  "unit": "L121-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 2},
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].series[0].expr",
+      "quote": "round(x/t)",
+      "loai": "ky-thuat",
+      "vi_sao": "Biểu đồ dùng round trong khi quiz[3] và summary.formula nói đây là số việc 'tối đa' làm được. Đã chạy: x=10, t=4 cho round(2,5)=3 việc = 12 phút > 10; x=30, t=4 cho 8 việc = 32 phút; x=90, t=7 cho 13 việc = 91 phút. Biểu đồ hiển thị số việc không vừa thời gian di chuyển.",
+      "nguon": null,
+      "de_xuat": "Đổi cả hai series sang floor(x/t) và floor(x/(2*t)).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "200 việc (= 40 × 5, nhân thay vì chia)",
+      "loai": "quiz",
+      "vi_sao": "Câu tính chỉ kiểm phép chia 40 ÷ 5, không kiểm kỹ năng của bài (chọn việc hợp giọng nói); ba nhiễu 200, 35, 45 việc trong 40 phút là vô lý tới mức loại ngay khi nhìn, nên câu thực chất không có nhiễu. keyTakeaways[3] cũng nâng phép chia này thành một ý chính.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu có ràng buộc thật: 40 phút, ba việc nói 5 phút và một việc đối chiếu số 10 phút - xếp được gì trên xe; nhiễu là đưa việc đối chiếu lên xe, quên thời gian đọc lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Loại việc nào hợp nhất với giọng nói khi đang di chuyển?",
+      "loai": "quiz",
+      "vi_sao": "Lặp gần nguyên văn câu mở đầu (openingQuestion) với cùng bốn phương án (thư/lịch, bảng tính, hợp đồng, thiết kế), và practicePrompt hỏi lại cùng phép phân loại; người học trả lời quiz[0] bằng trí nhớ chứ không bằng hiểu.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0] sang một việc ranh giới (ví dụ trả lời thư có một con số) để buộc áp dụng tiêu chí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Mọi bản nháp nói trên xe đều phải đọc lại trước khi gửi.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ nêu quy tắc. Lý do - nhận dạng giọng nói sai nhiều nhất ở tên riêng, con số và khi ồn - chỉ có trong feynman (nằm trong mục gập) và lời giải quiz[1], trong khi quiz[1] hỏi đúng ý này. Tiêu chí 'ngắn, nhiều lời, ít chi tiết thị giác' cũng không được giải thích vì sao (rung lắc, màn hình nhỏ, nghe không lướt lại được).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau đoạn hiện có giải thích ba nguồn sai của nhận dạng giọng nói và vì sao việc cần nhìn không chuyển được sang tai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Điện thoại sẽ nóng lên vì micro phải hoạt động liên tục trong suốt chuyến đi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (AGENTS.md luật 3); cùng câu có 'AI sẽ quên các câu nói trước đó khi xe dừng ở trạm kế tiếp' cũng vô căn cứ. Câu hỏi còn mơ hồ: 'đọc thông tin khách qua điện thoại bằng giọng nói' không rõ là đọc cho máy ghi hay đang gọi khách.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật như 'Máy nhận dạng sai số điện thoại khách' (rủi ro có thật nhưng nhỏ hơn lộ thông tin) để câu có cân nhắc.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10]",
+      "quote": "Bước 3 - Mọi bản nháp đều đọc lại trước khi gửi.",
+      "loai": "bien-tap",
+      "vi_sao": "List chép lại paragraph sections[3] và diagram, rồi đứng liền closing - hai khối liệt kê liền nhau không đoạn nối; cả bài chỉ có một heading nên đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc gộp vào paragraph; thêm heading-mệnh đề cho phần rủi ro nhận dạng và phần nơi công cộng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.good.text",
+      "quote": "Bạn đã tiết kiệm được hơn nửa giờ mà không ai bị lộ thông tin.",
+      "loai": "bien-tap",
+      "vi_sao": "Trong nhánh này người học chỉ nói nháp ba câu chào hỏi rồi vẫn phải làm phần số liệu tại bàn; con số 'hơn nửa giờ' không suy ra được từ tình huống.",
+      "nguon": null,
+      "de_xuat": "Nói đúng phần đã tiết kiệm: 'thư đã có khung, tới bàn chỉ còn thêm số'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Dashboard sẽ hỏi bạn việc nào chạy tốt.",
+      "loai": "bien-tap",
+      "vi_sao": "Hứa một hành vi của sản phẩm mà bài không kiểm được; nếu dashboard không hỏi thì là lời hứa sai với người học.",
+      "nguon": null,
+      "de_xuat": "Kiểm tính năng nhắc lại; nếu không có, đổi thành lời tự ghi chú.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[4] chart.series", "ket_qua": "lech", "ghi_chu": "Chạy node với t=2..10, x=10..90: round(x/t)*t vượt x ở 9 tổ hợp (vd x=10,t=4 → 3 việc = 12 phút); không NaN."},
+    {"where": "sections[5] aiLab.responses[0]", "ket_qua": "khop", "ghi_chu": "10+15+10 = 35 phút, khớp '(35 phút)' và dưới giới hạn 40."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tiêu chí phân loại việc rõ và nhất quán, scenario xe buýt ghép được cả rủi ro lộ thông tin lẫn nhận dạng sai tên.",
+  "giong_van": "Câu ngắn dễ đọc, nhưng thân bài mỏng (một heading, một paragraph) và một ý lặp ở diagram, paragraph, list, keyTakeaways, quiz và câu mở đầu."
+}

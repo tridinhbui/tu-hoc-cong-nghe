@@ -1,0 +1,181 @@
+{
+  "slug": "chong-ai-bia-thu-vien-va-ham",
+  "id": 1273,
+  "unit": "L058-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Trình dịch và lần chạy đầu là hai lớp lọc miễn phí, và chúng bắt hết hai mức đầu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với chính bài (whyItMatters, sections[5]-[6]): khi tên gói bịa đã bị đăng ký kèm mã độc, lệnh cài thành công, mã độc chạy ngay lúc cài, không trình dịch nào báo gì. Callout \"Chỉ mức 3 đáng lo\", conceptTable \"gây phiền chứ không gây hại\" và explanation câu mở đầu dạy người học bỏ qua đúng mức gây hại nặng nhất (chạy mã lạ trên máy).",
+      "nguon": null,
+      "de_xuat": "Tách mức 1 thành \"hàm không có\" (bị bắt) và \"gói không có\" (nguy hiểm ở bước cài); bỏ \"Chỉ mức 3 đáng lo\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[2].def",
+      "quote": "Không lớp kiểm tra tự động nào bắt được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Kiểm thử đơn vị khẳng định đầu ra mong đợi bắt được đúng loại thay đổi hành vi giữa phiên bản - đó là việc của kiểm thử hồi quy. Khẳng định tuyệt đối dẫn tới bỏ qua cách phòng tốt nhất.",
+      "nguon": null,
+      "de_xuat": "Viết: \"trình dịch và lần chạy không bắt được; chỉ kiểm thử khẳng định đúng hành vi mới bắt được\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Chạy thử với nhiều bộ dữ liệu để xem hành vi có đúng như mong đợi không",
+      "loai": "quiz",
+      "vi_sao": "Với mức hành vi khác, chạy thử có đối chiếu kết quả mong đợi là cách kiểm chứng đúng, thường tin cậy hơn đọc tài liệu. Câu hỏi \"Cách kiểm chứng nào đúng\" không giới hạn; explanation không bác phương án này. Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành \"Chạy thử xem có báo lỗi không\" (sai lầm thật), hoặc hỏi \"cách nào xác định hành vi được cam kết\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].steps[4].detail",
+      "quote": "tốt nhất trong môi trường ảo",
+      "loai": "ky-thuat",
+      "vi_sao": "Môi trường ảo Python (venv) chỉ cô lập phụ thuộc, không phải ranh giới bảo mật: mã cài đặt của gói chạy với đúng quyền người dùng, đọc được tệp, khoá SSH, biến môi trường. Gắn với heading \"Cài trong môi trường cô lập\" làm người học tin venv chặn được gói độc.",
+      "nguon": null,
+      "de_xuat": "Nói rõ venv không chặn mã độc; cô lập thật là container/máy ảo dùng một lần, và quan trọng hơn là đừng cài gói chưa xác minh.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "một cái làm hàm thật chạy khác kỳ vọng",
+      "loai": "su-pham",
+      "vi_sao": "Chỗ bịa thứ hai (auto_clean=True) là tham số không tồn tại - mức 2, gây TypeError (đã chạy với pandas 3.0.1: \"unexpected keyword argument 'auto_clean'\"), không phải \"hàm thật chạy khác kỳ vọng\" (mức 3). Tiêu đề \"Ba mức bịa\" nhưng chỉ có hai lỗi, và mức 3 - mức bài cho là quan trọng nhất - không có ví dụ nào.",
+      "nguon": null,
+      "de_xuat": "Sửa task cho khớp mức 2, và thêm một segment mức 3 thật (hàm có thật, mặc định đổi giữa phiên bản).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì mô hình có xu hướng tạo ra câu trả lời làm hài lòng người hỏi",
+      "loai": "quiz",
+      "vi_sao": "Xu hướng chiều người hỏi là hiện tượng đã được ghi nhận và là một lý do hợp lý để nghi câu trả lời quá vừa ý; options[1] (thư viện hiếm khi có hàm cho trường hợp quá cụ thể) cũng là lập luận tỉ lệ nền đúng. explanation không bác hai phương án này.",
+      "nguon": null,
+      "de_xuat": "Viết lại hai nhiễu thành sai lầm thật hoặc để explanation giải thích vì sao chúng không phải lý do chính.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "rồi đăng ký đúng những tên đó và đặt mã độc vào",
+      "loai": "nguon",
+      "vi_sao": "Trường hợp được ghi nhận rộng rãi mà tôi biết là một gói thử nghiệm vô hại đăng ký theo tên bịa để đo lượt tải; việc kẻ xấu đã đặt mã độc vào tên gói bịa được dạy như sự thật nhưng không có nguồn. Lặp lại ở sections[5] và keyTakeaways[2].",
+      "nguon": null,
+      "de_xuat": "Tra nguồn; nếu chỉ có thử nghiệm thì viết \"đã có người chứng minh làm được\", hoặc dẫn vụ cụ thể.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[0].def",
+      "quote": "Trình dịch bắt được ngay",
+      "loai": "ky-thuat",
+      "vi_sao": "Với Python/JavaScript - ngôn ngữ của chính aiLab - không có bước dịch bắt hàm không tồn tại; lỗi chỉ ra khi chạy đúng nhánh đó. Mức 2 \"Lần chạy đầu tiên bắt được\" cũng chỉ đúng khi nhánh được chạy và hàm không nhận **kwargs. diagram[0] và summary.formula lặp khẳng định này.",
+      "nguon": null,
+      "de_xuat": "Viết \"trình dịch (ngôn ngữ có kiểu) hoặc lần chạy đi qua dòng đó bắt được\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[2].def",
+      "quote": "chỉ là ở phiên bản bạn dùng nó làm việc hơi khác",
+      "loai": "su-pham",
+      "vi_sao": "Mức nguy hiểm nhất của bài không có một ví dụ cụ thể nào (hàm thật, đổi mặc định ở phiên bản nào), trong thân bài lẫn bài tập.",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ có thật kèm phiên bản, hoặc một khối code cho thấy cùng lời gọi ra hai kết quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].right.text",
+      "quote": "hai thứ trùng nhau thay vì tách rời",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối: dán tài liệu vào làm giảm mạnh nhưng không loại bỏ việc bịa; mô hình vẫn có thể trộn trí nhớ với tài liệu. quiz[4].explanation lặp \"hai thứ trùng nhau\".",
+      "nguon": null,
+      "de_xuat": "Viết \"gần nhau hơn nhiều\" và nhắc vẫn phải đối chiếu tên với tài liệu đã dán.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].left.text",
+      "quote": "càng vừa vặn thì càng nghe hợp lý",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu \"càng vừa vặn thì càng nghe hợp lý\" lặp ở comparison, aiLab, flow, quiz[3], practicePrompt, keyTakeaways[4], application.",
+      "nguon": null,
+      "de_xuat": "Giữ một lần có giải thích, các chỗ khác thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].concepts[0].en",
+      "quote": "mức 1",
+      "loai": "bien-tap",
+      "vi_sao": "Trường en của conceptTable dành cho thuật ngữ gốc tiếng Anh, ở đây là \"mức 1/2/3\".",
+      "nguon": null,
+      "de_xuat": "Dùng thuật ngữ thật, ví dụ \"hallucinated package\", \"invalid parameter\", \"version drift\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Hai dấu hiệu và một cách phòng",
+      "loai": "bien-tap",
+      "vi_sao": "Khối comparison bên dưới chỉ có một dấu hiệu và một cách phòng.",
+      "nguon": null,
+      "de_xuat": "Sửa heading cho khớp, ví dụ \"Dấu hiệu đáng kiểm và cách phòng tốt nhất\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9].segments[3].text",
+      "ket_qua": "khop",
+      "ghi_chu": "pandas 3.0.1: read_excel không có tham số auto_clean, gọi thì TypeError ngay - đúng là bịa, nhưng là mức 2 chứ không phải mức 3 như task nói."
+    },
+    {
+      "where": "sections[9].segments[2].text",
+      "ket_qua": "khop",
+      "ghi_chu": "inspect.signature(pandas.read_excel) có sheet_name."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Có người đã thống kê những tên gói mà mô hình hay đề xuất nhưng không tồn tại, rồi đăng ký đúng những tên đó và đặt mã độc vào. — đã có vụ gói bịa bị đăng ký kèm mã độc thật (không phải thử nghiệm) được ghi nhận chưa?",
+    "pip install excel-fast-reader-pro — tên này có còn chưa tồn tại trên PyPI không? Nếu ai đó đã đăng ký thì ví dụ trong bài thành nguy hiểm.",
+    "Vì mô hình có xu hướng tạo ra câu trả lời làm hài lòng người hỏi — xu hướng chiều người hỏi có được ghi nhận là nguyên nhân góp phần vào việc bịa hàm/tham số không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow mười giây trước khi cài là một quy trình kiểm gói thực dụng, có tiêu chí cụ thể để nghi ngờ.",
+  "giong_van": "Câu ngắn, dễ đọc; nhưng lập luận tự mâu thuẫn giữa 'chỉ mức 3 đáng lo' và phần lỗ hổng của mức 1."
+}

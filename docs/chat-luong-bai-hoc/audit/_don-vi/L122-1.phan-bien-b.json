@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "chon-hai-nguon-tin-ve-ai-va-bo-phan-con-lai",
+    "where": "quiz[2].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Callout sections[8] nói khi lỡ một tuần thì 'Lướt bản mới nhất, bỏ phần cũ', tức là ĐỌC bản tuần này và bỏ bản tuần trước. Phương án nhiễu thì làm ngược lại: xoá chính bản tuần này (bản mới nhất) và 'không đọc lại gì cả'. Vậy nhiễu này trái với callout chứ không phải là lời khuyên của nó. Đáp án đúng ('Dời giờ đọc sang sáng thứ hai, không cộng dồn bản tin thành hai lần') khớp với cả callout (không đọc bù gấp đôi) lẫn tinh thần giữ một giờ đọc mỗi tuần. Người học làm theo callout sẽ không chọn phương án 2. Chỉ có một chỗ hơi lệch nhẹ: câu giải thích 'Xoá hết thì bạn có thể mất đúng số duy nhất cần' nghe như ngược với 'bỏ phần cũ', nhưng trong câu hỏi thứ bị xoá là bản tuần này, nên câu đó vẫn đứng được.",
+    "bang_chung": "sections[8].text: 'Nếu bỏ lỡ một tuần, đừng đọc bù cả hai tuần. Lướt bản mới nhất, bỏ phần cũ'. quiz[2].options[2]: 'Xoá hết bản tin tuần này và không đọc lại gì cả'. Bản tuần này chính là 'bản mới nhất' mà callout bảo phải lướt."
+  },
+  {
+    "slug": "chon-hai-nguon-tin-ve-ai-va-bo-phan-con-lai",
+    "where": "quiz[4].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đúng về mặt sự kiện. Không khối nào trong sections nói tới chuyện thay một nguồn đang giữ hay ngưỡng 'ba tuần liền'. Tiêu chí này chỉ có ở keyTakeaways[4]. Tuy vậy lời buộc bị thổi phồng. Thứ nhất, keyTakeaways được hiển thị cho người học như một phần của bài. Thứ hai, đáp án suy ra được từ tiêu chí thứ ba ở sections[6] ('Nói về việc làm được'). Thứ ba, ba phương án nhiễu (tiêu đề hấp dẫn, đồng nghiệp giới thiệu, thay theo lịch) đều là những hành vi mà thân bài đã phê phán. Người hiểu bài vẫn chọn đúng được. Đây là một khoảng trống nhỏ về độ phủ của thân bài, không phải câu hỏi chấm sai.",
+    "bang_chung": "Đếm trong json.dumps(sections): 'ba tuần' = 0, 'dùng được' = 0, 'Thay' = 0. keyTakeaways[4] = 'Thay nguồn khi ba tuần liền không dùng được điều gì.' sections[6].items[2] = 'Nói về việc làm được, không chỉ nói về công cụ vừa ra mắt.'"
+  }
+]

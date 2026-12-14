@@ -1,0 +1,113 @@
+{
+  "slug": "ai-va-quyet-dinh-ve-con-nguoi",
+  "id": 1858,
+  "unit": "L080-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].oneLiner",
+      "quote": "AI không tạo ra thiên lệch mới; nó học thiên lệch cũ, làm rất nhất quán, nên khó thấy hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá tuyệt đối. Cơ chế bài dạy (học từ hồ sơ người từng được tuyển) đúng với mô hình huấn luyện trên dữ liệu tuyển dụng của chính công ty như ca Amazon, nhưng công cụ trong lead là công cụ có sẵn; mô hình ngôn ngữ dùng để xếp hạng mang thiên lệch từ dữ liệu huấn luyện chung (vd. theo tên) và có thể sinh thiên lệch mới qua biến đại diện hay thứ tự đưa vào.",
+      "nguon": null,
+      "de_xuat": "Viết: 'AI hiếm khi tự nghĩ ra thiên lệch; nó học từ dữ liệu - của công ty bạn hoặc của cả internet - và lặp lại rất nhất quán'. Nêu một câu trong flow rằng công cụ mua sẵn mang thiên lệch từ dữ liệu của nhà cung cấp.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Tóm tắt là việc chữ và kiểm được: người đọc đối chiếu với CV gốc.",
+      "loai": "su-pham",
+      "vi_sao": "Cách dùng bài khuyên (AI tóm tắt, người quyết) có giới hạn chính mà thân bài không dạy: bản tóm tắt có thể bỏ sót hoặc đóng khung bất lợi (scenario s2 cho thấy 'kinh nghiệm không liên tục'), và với 200 CV người ta không đối chiếu từng bản - flow sections[5].steps[3] tự nói người chỉ đọc 20 hồ sơ. Giới hạn này chỉ xuất hiện trong scenario bị gập.",
+      "nguon": null,
+      "de_xuat": "Thêm vào comparison hoặc flow một câu: tóm tắt cũng mang thiên lệch; đối chiếu bản gốc với mọi hồ sơ bị loại hoặc có dấu hiệu nhạy cảm như khoảng nghỉ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn việc, bốn mức",
+      "loai": "bien-tap",
+      "vi_sao": "Heading không khớp khối ngay sau: comparison có hai cột (AI làm được / không giao cho AI), mỗi cột bốn việc, không có 'bốn mức' nào. Heading không dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. 'AI đọc giúp được, nhưng không chọn người'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì AI không biết đọc tiếng Việt nên chấm ngẫu nhiên theo độ dài của CV",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần vô nghĩa, không phải sai lầm thật; cùng câu có options[3] 'Vì mọi công ty đều cài sẵn ý muốn loại một nhóm người vào công cụ đó' cũng bị loại ngay, nên câu hỏi còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận thật, vd. 'Vì người dùng gõ yêu cầu thiên lệch; bỏ tên và ảnh khỏi CV là hết lệch'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Đề nghị dùng tiêu chí đã thống nhất, AI chỉ tổng hợp dữ liệu; người xem xét và ghi lý do",
+      "loai": "quiz",
+      "vi_sao": "88 ký tự cạnh ba nhiễu 66–74 ký tự, ngoài dải ±20% (luật 6): đáp án đúng là phương án dài nhất rõ rệt.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng lý lẽ của sai lầm (vd. 'Cứ để AI xếp hạng... vì máy không quen ai nên không thiên vị ai').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Tóm tắt CV theo một khung chung để người đọc so sánh dễ hơn",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'tóm tắt CV theo khung chung' xuất hiện ở openingOptions[0], quiz[1], sections[3].left.text, scenario s1, keyTakeaways[1] và diagram[3]; câu mở đầu và quiz[1] gần như hỏi cùng một điều.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[1] sang một việc khác trong bảng 'AI làm được' (vd. soạn câu hỏi phỏng vấn theo tiêu chí) để kiểm thêm một ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s2.text",
+      "quote": "và bạn nhớ CV gốc nói rõ lý do là chăm con nhỏ",
+      "loai": "bien-tap",
+      "vi_sao": "Bạn đang đọc bản tóm tắt, chưa mở CV gốc, nên 'nhớ CV gốc' không hợp mạch; lựa chọn đúng ngay sau lại là 'Mở CV gốc'.",
+      "nguon": null,
+      "de_xuat": "Viết: 'và bạn tự hỏi CV gốc có nói lý do không'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Để nguyên nhưng gạch nhẹ chữ 'thiếu' để giọng văn ôn hoà hơn một chút",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu khó hiểu ('gạch nhẹ chữ') và không phải sai lầm người viết đánh giá thường mắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'Làm mềm thành \"cần thêm nhiệt huyết\" để nhận xét bớt nặng nề' - sai lầm thật: vẫn là nhãn không bằng chứng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Theo báo cáo của Reuters năm 2018, Amazon từng thử một công cụ AI chấm điểm hồ sơ ứng viên ... Công ty đã sửa nhưng không tin rằng vấn đề được giải quyết hoàn toàn, và bỏ công cụ này. — đối chiếu bài Reuters tháng 10/2018 về chi tiết đã sửa và bỏ công cụ."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow 'Từ quá khứ đến kết quả hôm nay' giải thích từng bước thiên lệch đi vào kết quả, kể cả bước người bấm theo điểm số, và aiLab bắt nhận xét bịa trong đánh giá nhân viên rất sát việc thật.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn, ví dụ Amazon có nguồn; nhưng không có đoạn văn nào và heading đầu là một nhãn không khớp nội dung."
+}

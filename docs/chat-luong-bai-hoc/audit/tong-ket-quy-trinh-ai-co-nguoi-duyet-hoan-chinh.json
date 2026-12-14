@@ -1,0 +1,95 @@
+{
+  "slug": "tong-ket-quy-trinh-ai-co-nguoi-duyet-hoan-chinh",
+  "id": 2519,
+  "unit": "L133-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.s1.text",
+      "quote": "thời gian giảm từ 14 xuống 9 phút, lỗi tăng từ 1 lên 2",
+      "loai": "su-pham",
+      "vi_sao": "Trên 10 yêu cầu mỗi bên, 1 lỗi so với 2 lỗi nằm trong nhiễu ngẫu nhiên; bài (cả quiz[4] và scenario) coi đó là tín hiệu 'lỗi tăng' để ra quyết định mà không nói giới hạn của mẫu nhỏ. Đây là quá đơn giản hoá không báo trước, nhẹ vì bài dành cho người đi làm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong callout hoặc flow.steps[3].detail: với 10 mẫu, chênh 1 lỗi chưa đủ kết luận; ghi loại lỗi cụ thể và đề nghị chạy tiếp để có thêm mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Ai làm gì: bước nào do AI, bước nào do người, AI không được làm việc gì.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có khối paragraph nào: phần dạy chính là một list bốn ý và một flow, không giải thích vì sao mỗi thành phần cần có (vì sao nhật ký giúp truy trách nhiệm, vì sao hai số đo phải đi cặp). Lý do chỉ xuất hiện rải rác trong explanation của quiz. Trực giác nằm trong feynman, vốn bị gập vào 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list thành paragraph có cụm in đậm mở đầu cho từng câu hỏi, mỗi đoạn nói câu đó chặn được sự cố nào (nối lại nội dung bài cổng duyệt, nhật ký, chi phí sửa lại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn câu một trang phải trả lời",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; dàn ý lập luận không đọc ra được từ heading, và bài tổng kết không nối nội dung với các bài trước của chặng ngoài việc liệt kê tên mảnh trong lead.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề flow hoặc thêm heading mệnh đề sau khối thực hành cuối (vd. 'Số xấu nêu cùng số tốt mới được tin') để tạo mạch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Số lần bạn đã mở công cụ AI trong tuần",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu là người rơm bị loại ngay khi đọc, không phải sai lầm thật (AGENTS.md luật 3): cùng câu có 'Điểm hài lòng bạn tự cho mình sau khi dùng'; quiz[0] có 'Lời hứa rằng AI sẽ không bao giờ sai'; quiz[1] có '23 phút (= 14 + 9…)'. Câu hỏi thành hai chọn một.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu người đi làm thật hay mắc: chỉ báo thời gian tạo bản nháp (quên phút sửa), báo số lỗi mà không có cột trước, so 10 yêu cầu dễ với 10 yêu cầu khó, lấy tỷ lệ % tiết kiệm từ một ngày tốt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Bước AI + người duyệt + nhật ký + xử lý lỗi + trần + hai số đo = một trang.",
+      "loai": "bien-tap",
+      "vi_sao": "Công thức sáu thành phần không khớp khuôn 'bốn câu' mà thân bài, closing và aiLab dùng: xử lý lỗi và trần không có chỗ riêng trong bốn câu, nên người học không rõ hai thứ đó nằm ở mục nào của trang.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong list/flow rằng trần nằm ở câu 'Ai làm gì' (việc AI không được làm) và xử lý lỗi nằm ở câu 'Ai duyệt' hoặc 'Ghi gì'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Một trang, bốn câu: ai làm gì, ai duyệt, ghi gì, đo gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu bốn ý lặp ở list, keyTakeaways[2], closing, explanation câu mở đầu và practicePrompt; whyItMatters và lead mở bằng gần cùng một câu liệt kê các mảnh. Closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm một góc nhìn (vd. trang này là thứ đồng nghiệp làm theo được khi bạn vắng mặt) và viết lại câu đầu của whyItMatters cho khác lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "(4) năm việc AI không được làm",
+      "loai": "bien-tap",
+      "vi_sao": "Con số 'năm' không xuất hiện ở đâu khác trong bài; thân bài chỉ nói 'AI không được làm việc gì' và ví dụ hai việc (gửi, sửa dữ liệu gốc).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'những việc AI không được làm' hoặc dạy con số đó trong thân bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[1].options", "ket_qua": "khop", "ghi_chu": "Bài không có khối mã; tính lại bằng python3: 14 − 9 = 5, 14 + 9 = 23, khớp số ghi trong phương án và lời giải."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống và aiLab bám sát việc thật (nêu cả số xấu, cấm AI thêm số không có trong ghi chú), và quiz[4] dạy đúng thói quen trung thực khi báo cáo.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ẩn dụ công thức nấu ăn hợp, nhưng thân bài mỏng, chỉ một heading và lặp câu bốn ý ở nhiều trường."
+}

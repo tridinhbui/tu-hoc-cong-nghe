@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "freelancer-viet-mo-ta-du-an-cho-portfolio",
+    "where": "sections[5].segments[2].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: task liệt kê ghi chú chỉ gồm 'chủ tiệm chọn bản chữ lớn hơn', còn mệnh đề 'vì dễ nhìn từ xa' là động cơ của khách không có trong ghi chú, nhưng đoạn không có trường error. Chính bài dạy ngược lại: explanation quiz viết 'Câu không có trong ghi chú là câu AI tự thêm, dù nghe hợp lý vẫn là khẳng định chưa được kiểm', và action bảo 'gạch mọi câu không có trong ghi chú'. Người học áp đúng luật mà đánh dấu đoạn này thì bị báo 'đoạn đúng bị đánh dấu nhầm'. Tuy vậy mức High bị thổi phồng: AiLabBlock cho qua khi falseFlags <= 1, nên người học bắt đủ 2 lỗi và đánh dấu thêm đoạn này vẫn PASS; thiệt hại là phản hồi sai (dạy rằng thêm lý do là chấp nhận được), không phải chặn tiến độ. Lời buộc cũng bỏ sót một điểm làm nó nặng thêm một chút: segments[1] có mệnh đề mục đích tương tự 'để chủ tiệm so sánh trực tiếp' không có trong ghi chú; người học nhất quán đánh dấu cả hai sẽ có 2 báo nhầm và bị FAIL. Vì vậy Medium.",
+    "bang_chung": "lib/lessons-data/freelancer-viet-mo-ta-du-an-cho-portfolio.json sections[5]: task 'Ghi chú của bạn chỉ có: ... chủ tiệm chọn bản chữ lớn hơn'; segments[2] không có 'error'. components/lesson-blocks/AiLabBlock.tsx:192-193: falseFlags = flags không có error; ok = caught === errorIdx.length && falseFlags <= 1. lib/i18n/dictionaries/sections/lesson-block-practice.ts:30 spotSummary '{falseFlags} đoạn đúng bị đánh dấu nhầm'."
+  }
+]

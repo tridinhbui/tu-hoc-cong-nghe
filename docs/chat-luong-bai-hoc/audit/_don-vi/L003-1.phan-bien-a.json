@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "phu-thuoc-cheo-giua-cac-doi",
+    "where": "quiz[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng về mặt chữ: mảng sections (lead, paragraph, conceptTable, callout, scenario, chart, closing) không có câu nào về nhân bản chức năng. Nhưng kết luận 'bài không dạy' sai: lesson.explanation (giải thích câu mở đầu) được LessonPageClient render ngay ở bước 1, TRƯỚC LessonSections, và nói thẳng 'Tự viết bản sao thì tạo ra hai nguồn sự thật, và chúng sẽ lệch nhau' - đúng nội dung đáp án quiz[2]. Ý này còn lặp lại ở keyTakeaways[2] (nằm trong slice(0,3) hiển thị ở thẻ Feynman/ghi nhớ) và practicePrompt (hỏi gần như cùng câu, đáp án cùng ý). Người học đi theo thứ tự trang đã gặp khái niệm ít nhất hai lần trước quiz. Điểm yếu thật nhưng nhỏ: thân bài không có đoạn riêng giải thích cơ chế lệch và scenario không có nhánh 'tự viết bản sao', nên phần dạy mỏng - mức Low (cải thiện), không phải High.",
+    "bang_chung": "lib/lessons-data/phu-thuoc-cheo-giua-cac-doi.json: explanation = '...Tự viết bản sao thì tạo ra hai nguồn sự thật, và chúng sẽ lệch nhau.'; keyTakeaways[2] = 'Nhân bản chức năng để né phụ thuộc tạo ra hai nguồn sự thật sẽ lệch nhau.'; practicePrompt.options[0] = 'Vì hai bản sẽ lệch nhau dần và không ai biết bản nào đúng'. components/LessonPageClient.tsx dòng 295-299: <OpeningQuestionBlock ... explanation={lesson.explanation}> render trước dòng 303-305 <LessonSections>; dòng 446 keyTakeaways.slice(0,3)."
+  }
+]

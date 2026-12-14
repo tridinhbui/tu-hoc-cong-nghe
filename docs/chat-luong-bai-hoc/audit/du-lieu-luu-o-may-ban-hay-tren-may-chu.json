@@ -1,0 +1,116 @@
+{
+ "slug": "du-lieu-luu-o-may-ban-hay-tren-may-chu",
+ "id": 2550,
+ "unit": "L137-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 3,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 67.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[0].explanation",
+   "quote": "việc xoá sau khi đóng tab chỉ xảy ra với một số chế độ như cửa sổ ẩn danh",
+   "loai": "ky-thuat",
+   "vi_sao": "Hai chỗ không chính xác: cửa sổ ẩn danh xoá kho khi đóng cửa sổ ẩn danh cuối cùng, không phải khi đóng một tab; còn một công cụ lưu bằng sessionStorage thì mất dữ liệu ngay khi đóng tab ở chế độ thường - đúng điều bài luu-du-lieu-tren-trinh-duyet dạy ('Mất khi đóng thẻ').",
+   "nguon": null,
+   "de_xuat": "Viết: 'mất dữ liệu khi đóng tab chỉ xảy ra nếu công cụ dùng bộ nhớ phiên (sessionStorage), hoặc khi bạn đóng hết cửa sổ ẩn danh'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].question",
+   "quote": "Công cụ lưu trong trình duyệt. Vì sao?",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi đã nêu sẵn đáp án trong tiền đề (lưu trong trình duyệt) và lặp gần nguyên câu mở đầu; người học chỉ cần nhận lại cụm 'trình duyệt' trong phương án, không phải suy luận.",
+   "nguon": null,
+   "de_xuat": "Đổi sang một ca chẩn đoán khác: ví dụ dữ liệu vẫn còn khi mở lại trên cùng máy nhưng mất khi mở bằng trình duyệt khác trên cùng máy - hỏi điều đó cho biết gì về nơi lưu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[3]",
+   "quote": "Một nơi lưu chung trên máy chủ",
+   "loai": "quiz",
+   "vi_sao": "Đáp án đúng là phương án ngắn duy nhất (30 ký tự, ba nhiễu 53-58 ký tự và đều kèm mệnh đề 'vì...'), vi phạm luật 6 của AGENTS.md: loại được ngay bằng độ dài.",
+   "nguon": null,
+   "de_xuat": "Thêm vào đáp án đúng một vế ngắn nêu điều kiện (ví dụ 'có đăng nhập để biết ai đang xem'), hoặc rút ngắn một nhiễu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Khi AI dựng cho bạn một công cụ nhỏ, nó thường chọn cách đơn giản nhất: lưu ngay trong trình duyệt của người đang dùng.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không nói vì sao kho thuộc riêng từng trình duyệt (gắn với trình duyệt và địa chỉ trang), không nói đồng bộ trình duyệt (đăng nhập Chrome trên máy khác) cũng không mang kho này theo, và không nói kho trình duyệt có thể bị trình duyệt tự xoá (thiếu dung lượng, hoặc Safari xoá dữ liệu do trang tự ghi khi lâu không mở). Đây là các giới hạn quyết định 'mất khi nào' - ý chính của bài.",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph này thêm một đoạn '**Vì sao chỉ máy này thấy.**' và một đoạn '**Khi nào nó tự mất.**' (làm giàu trong khối, không dịch chỉ số).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].rows[2][1]",
+   "quote": "Bản photo mang theo, cũ dần so với bản gốc",
+   "loai": "su-pham",
+   "vi_sao": "Trực giác chính của bài (sổ bỏ túi / tủ chung / bản photo) và nơi lưu thứ ba 'tệp xuất ra' chỉ có trong khối feynman, vốn nằm trong mục gập 'Học sâu hơn'. Thân bài hiển thị chỉ so hai cách lưu, nhưng scenario (good_end), list và quiz[3] đều dựa vào việc 'xuất tệp' như một lựa chọn.",
+   "nguon": null,
+   "de_xuat": "Đưa một câu về 'tệp xuất ra là bản chụp tại thời điểm xuất, cũ dần' vào paragraph sections[3] hoặc comparison sections[6].",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[10].lines[0]",
+   "quote": "Dữ liệu nằm ở đâu quyết định ai thấy nó và khi nào nó mất.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng nguyên văn summary.keyIdea ('Dữ liệu ở đâu quyết định ai thấy nó và nó mất khi nào.'); các dòng closing khác và khối list sections[9] cũng chép lại keyTakeaways/summary.action. List và closing là hai khối liệt kê đứng liền nhau không có đoạn nối (chuẩn mục 2, luật 1 và 3).",
+   "nguon": null,
+   "de_xuat": "Viết lại closing để thêm góc nhìn (ví dụ: nơi lưu là một quyết định thiết kế cần chốt trước khi hứa với nhóm), và nối list với closing bằng một câu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "nhập 40 khách rồi gửi đường dẫn cho trưởng phòng",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một câu chuyện (bảng công nợ 40 dòng, trưởng phòng mở thấy trống) được kể bốn lần: openingQuestion, lead, realWorldExample và scenario. realWorldExample không thêm tình huống hay góc nhìn nào mới.",
+   "nguon": null,
+   "de_xuat": "Dùng realWorldExample cho một ca khác - ví dụ công cụ dùng một mình bị mất dữ liệu sau khi dọn trình duyệt - để phủ vế 'mất khi nào'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].explanation",
+   "quote": "Không có máy chủ nào của nhà cung cấp AI giữ bản sao dữ liệu của bạn",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định tuyệt đối. Đúng với công cụ chỉ lưu trong trình duyệt (bối cảnh câu hỏi), nhưng một số nền tảng dựng công cụ bằng AI có lưu dữ liệu trên máy chủ của họ; người học có thể khái quát sai.",
+   "nguon": null,
+   "de_xuat": "Thêm điều kiện: 'Với công cụ chỉ lưu trong trình duyệt, không có bản sao nào ở nơi khác...'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "luu-du-lieu-tren-trinh-duyet",
+   "noi_dung": "Bài kia dạy sessionStorage 'Mất khi đóng thẻ'; quiz[0].explanation ở đây nói xoá khi đóng tab chỉ xảy ra với chế độ như cửa sổ ẩn danh."
+  }
+ ],
+ "diem_manh": "Phép thử 'mở trên một máy khác' là một cách kiểm chứng rẻ, cụ thể, người không biết code làm được ngay, và flow nói rõ đây là điều màn hình không cho thấy.",
+ "giong_van": "Câu ngắn, tiếng Việt tự nhiên, gần người đi làm; nhưng thân bài chỉ có một paragraph ba câu và câu chuyện bảng công nợ lặp lại ở bốn trường."
+}

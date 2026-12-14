@@ -1,0 +1,111 @@
+{
+  "slug": "chuan-chung-va-tu-chu",
+  "id": 106,
+  "unit": "L003-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Con đường mặc định dễ đi luôn hiệu quả hơn quy định bắt buộc.",
+      "loai": "ky-thuat",
+      "vi_sao": "'Luôn' quá tay: với chuẩn ở nền móng mà bài tự liệt kê (quản lý bí mật, xác thực, xử lý sự cố - rủi ro của cả tổ chức), đường dễ đi thường phải đi kèm quy định và kiểm tra bắt buộc; thân bài chỉ nói đường dễ đi thắng tài liệu mười trang.",
+      "nguon": null,
+      "de_xuat": "Viết 'Đường mặc định dễ đi thường thắng quy định; với chuẩn an toàn thì cần cả hai'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.khuon.text",
+      "quote": "Khuôn đã có nhật ký đúng chuẩn, nên đội Thanh toán chỉ mất vài giờ. Họ giữ được ngôn ngữ mình chọn",
+      "loai": "su-pham",
+      "vi_sao": "Nhánh tốt giả định khuôn dự án đã có sẵn cho ngôn ngữ khác ngôn ngữ chuẩn của công ty, trong khi khuôn thường chỉ được dựng cho ngôn ngữ chuẩn. Đây chính là cái giá ẩn của việc cho phép ngôn ngữ riêng (thư viện nhật ký, xác thực phải có bản cho ngôn ngữ đó), và bài bỏ qua nó; tương tự realWorldExample nói người chuyển đội 'chỉ cần học phần nghiệp vụ' dù ngôn ngữ khác thì họ phải học cả ngôn ngữ.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong nhánh tốt rằng ngôn ngữ riêng kéo theo việc đội tự giữ thư viện nhật ký chuẩn cho ngôn ngữ đó, và đó là cái giá họ nhận khi xin ngoại lệ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì luôn có trường hợp chuẩn không phù hợp, và ngoại lệ công khai tốt hơn lách ngầm",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 82 ký tự so với 48-58 của nhiễu và chép lại lời giải - vừa là mẹo độ dài (luật 1, 6 AGENTS.md), vừa trả lời hộ người học.",
+      "nguon": null,
+      "de_xuat": "Rút đáp án còn 'Vì ngoại lệ công khai tốt hơn lách ngầm' hoặc kéo dài một nhiễu bằng sai lầm thật của nó, không cắt phần khẳng định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Sự giảm bớt số lượng cuộc họp phối hợp diễn ra giữa các đội",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: chuẩn ở ranh giới (định dạng dữ liệu trao đổi, xác thực) chính là thứ giảm việc phải họp để thống nhất giữa các đội; lời giải chỉ bác 'chất lượng và tốc độ' mà không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một lợi ích bài phản bác rõ (vd. 'Mã của mọi đội trông giống nhau nên dễ rà soát chéo') hoặc thêm một câu lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Thống nhất ở chỗ các phần gặp nhau, để tự do ở chỗ chỉ ảnh hưởng bên trong - đó là toàn bộ nguyên tắc.",
+      "loai": "bien-tap",
+      "vi_sao": "Chép nguyên summary.keyIdea; câu 'mất cả sự nhất quán lẫn thông tin về chỗ chuẩn đang sai' lặp gần nguyên văn ở callout, scenario 'tuchoi' và flow bước 4; practicePrompt.explanation và quiz[2].explanation gần trùng.",
+      "nguon": null,
+      "de_xuat": "Closing thêm góc nhìn mới (vd. chuẩn nào cũng phải tự chứng minh lại khi ngoại lệ dồn về một chỗ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ranh giới thì thống nhất, bên trong thì tự do",
+      "loai": "su-pham",
+      "vi_sao": "Heading đi thẳng vào conceptTable không có đoạn trực giác; vì sao ranh giới cho 'lợi ích chung lớn, tự chủ mất ít' (chi phí của sự khác biệt ở ranh giới rơi vào đội khác và người trực sự cố) chỉ được nêu, không giải thích. Cả bài chỉ hai heading và một paragraph.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph sau heading đầu giải thích cơ chế ngoại ứng: khác biệt bên trong chỉ đội đó trả giá, khác biệt ở ranh giới thì mọi đội đọc nó trả giá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Một khuôn dự án dựng sẵn đã cấu hình đúng nhật ký, chỉ số, xác thực và triển khai",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ phổ biến không kèm từ gốc: 'khuôn dự án' (project template/scaffold), 'con đường dễ đi' (golden path / paved road) - người học không tra được khái niệm. realWorldExample 'Người chuyển đội' cũng không phải ví dụ thật.",
+      "nguon": null,
+      "de_xuat": "Thêm từ gốc golden path/paved road lần đầu xuất hiện và một ví dụ thật (Spotify golden path, Netflix paved road).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[2].label",
+      "quote": "Đo thời gian đầu tiên",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn tối nghĩa; ý là thời gian tới lần triển khai đầu tiên (time to first deploy).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Đo thời gian tới bản chạy đầu tiên'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung 'ranh giới thống nhất, bên trong tự do' rõ và scenario đội Thanh toán tách đúng hai yêu cầu, dẫn tới khuôn dựng sẵn thay vì ép.",
+  "giong_van": "Tự nhiên, câu ngắn; nhưng ý 'lách trong im lặng' lặp ở năm sáu chỗ và thiếu từ gốc tiếng Anh cho thuật ngữ chính."
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "case-mot-lan-di-tru-that",
+  "id": 1110,
+  "unit": "L045-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì số module không phản ánh được độ phức tạp rất khác nhau giữa từng phần của hệ thống",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này cũng đúng: đếm module coi mọi phần nặng như nhau, và đó là một lý do chuẩn để không đo tiến độ bằng số module. Người hiểu bài bảo vệ được nó. Lời giải không bác nó mà còn bảo vệ một ý thứ ba (module xong khác người dùng đã sang), ý này cũng không trùng khít với đáp án khoá 'Vì số module là thứ đội tự khai báo, còn lưu lượng là số đo từ hệ thống'.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật (vd. 'Vì lưu lượng tăng đều theo thời gian nên dễ vẽ thành biểu đồ tiến độ'), và cho lời giải nói thẳng vì sao đo bằng thứ tự khai báo là sai, nối với câu 80% module / 0% người dùng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Cách kể nào về một dự án đã xong thì hữu ích hơn?",
+      "loai": "su-pham",
+      "vi_sao": "Ý 'kể lại dự án bằng quyết định chứ không bằng kết quả' không được dạy trong thân bài: bốn heading chỉ đi qua các mốc di trú; ý này chỉ xuất hiện ở closing (và realWorldExample, subtitle). Quiz hỏi một khái niệm chỉ có ở closing.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading + paragraph sau phần 'Phần cuối' (trước scenario không được, nên đặt sau flow hoặc biến closing[0] thành đoạn thân bài) đặt hai cách kể cạnh nhau và nói vì sao kết quả không chuyển được sang hệ thống khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "chúng tôi mất hai tuần đầu chỉ để thống nhất xong nghĩa là gì",
+      "loai": "bien-tap",
+      "vi_sao": "Mâu thuẫn nội bộ về thời lượng: sections[2] nói 'Mất một buổi, và nó quyết định mọi thứ sau đó.', explanation câu mở đầu nói 'mất một buổi', flow nói 'Một buổi họp tạo ra hai thứ', nhưng realWorldExample và closing[1] nói 'hai tuần'. Người học không biết việc định nghĩa xong tốn một buổi hay hai tuần.",
+      "nguon": null,
+      "de_xuat": "Chốt một con số; nếu muốn cả hai thì nói rõ: một buổi để viết bản đầu, hai tuần để các bên thống nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.xong.text",
+      "quote": "Lưu lượng đạt 100% và hệ thống cũ được tắt",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhánh tốt vừa 'cắt bớt phạm vi đợt này' rồi lại đạt 100% lưu lượng và tắt hệ thống cũ. Bài không nói cắt phạm vi trong một cuộc di trú nghĩa là gì (bỏ hẳn chức năng, hay dời sang đợt sau); nếu là dời thì hệ thống cũ chưa tắt được. Cơ chế then chốt của lời khuyên 'cắt phạm vi' bị bỏ ngỏ.",
+      "nguon": null,
+      "de_xuat": "Nói rõ ở sections[7] hoặc sections[8]: trong di trú, cắt phạm vi là bỏ chức năng ít dùng khỏi hệ thống mới (người dùng của nó được báo trước) hoặc tách thành đợt có ngày riêng; và cho nhánh 'xong' nhắc phần đã cắt đi đâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.chang3.choices[1].label",
+      "quote": "Giao đích danh một người ngay bây giờ, kèm một ngày cụ thể",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy giao phần cuối 'NGAY TỪ ĐẦU' (sections[10], flow, keyTakeaways), nhưng kịch bản chỉ hỏi việc phân công sau tháng thứ tư và thưởng nhánh 'ngay bây giờ' là kết cục tốt. Người học luyện đúng điều bài bảo là đã muộn.",
+      "nguon": null,
+      "de_xuat": "Đưa quyết định phân công phần cuối vào nút tuan1 (cùng lúc định nghĩa xong), hoặc cho nhánh này một kết cục tốt-có-giá-phải-trả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì tới lúc chỉ còn nó thì đó là phần khó nhất và ít người muốn nhận nhất",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án khoá dựa một phần vào 'phần khó nhất', trong khi thân bài và keyTakeaways nói vấn đề của mười phần trăm cuối là 'phân công chứ không phải độ khó'. Người học thuộc câu đó có lý do để nghi đáp án. Nhiễu 'liên quan tới nhiều đội nên cần điều phối từ sớm' gần với biểu hiện thứ ba của bài 9 (phần nằm giữa các đội) và không bị lời giải bác.",
+      "nguon": null,
+      "de_xuat": "Viết lại đáp án: 'Vì tới lúc chỉ còn nó thì không ai muốn nhận, và việc không có chủ thì không xong'; cho lời giải nói vì sao nhiễu điều phối nhiều đội chưa trúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[1]",
+      "quote": "đồng thời cũng là những quyết định hay bị bỏ khỏi bài kể nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý gần nguyên câu giữa các trường: closing[1] gần trùng application.secondary; whyItMatters gần trùng lead; quiz[4] và practicePrompt hỏi cùng một câu với cùng đáp án; explanation câu mở đầu nhắc lại callout sections[2].",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một chỗ và viết lại các trường sau để thêm góc nhìn; đổi practicePrompt sang một tình huống áp dụng khác (vd. đọc tiến độ 20%).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Phần cuối",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn, và chuỗi heading chỉ là dòng thời gian (Tuần đầu / Tháng đầu / Giữa chặng / Phần cuối) chứ chưa thành lập luận. Subtitle hứa 'hai cách kể' nhưng thân bài không đặt hai cách kể cạnh nhau. Mỗi nguyên tắc được nêu một câu và dẫn 'đây là bài 6/bài 9' thay vì cho thấy vì sao nó đúng trong trường hợp này.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. 'Phần cuối hỏng vì không có chủ, không vì khó'); thêm một đoạn cho thấy hệ quả cụ thể của từng quyết định trong case.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì đội cần thời gian làm quen với công nghệ mới trước khi xử lý phần phức tạp",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này rất gần đáp án (đội chưa quen quy trình) và người hiểu bài có thể bảo vệ một phần; nhiễu 'ảnh hưởng nhỏ nhất nếu có sự cố' cũng là lợi ích thật của chuyển phần dễ trước. Lời giải chỉ bác nhiễu 'thắng lợi sớm'.",
+      "nguon": null,
+      "de_xuat": "Cho lời giải tách rõ 'quy trình chuyển' (định tuyến, quay lại) khỏi 'công nghệ mới', và nói vì sao giới hạn tác động là lợi ích phụ.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "vi-sao-nhieu-cuoc-thay-doi-lon-that-bai",
+      "noi_dung": "Bài 9 tự nói hai điều: keyTakeaways 'Mười phần trăm cuối khó vì không ai NHẬN, không phải vì nó phức tạp nhất' và closing 'phần khó nhất lại là phần ít người muốn nhận nhất'. Đáp án quiz[2] bài này đi theo câu closing, còn thân bài này đi theo keyTakeaways."
+    }
+  ],
+  "diem_manh": "Kịch bản scenario có con số cụ thể (kế hoạch 50%, thực tế 20%, 32%, 24%) cho từng phản ứng sai và nối đúng ba nguyên tắc của bài 6 và bài 9 vào một ca.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, không có mã; nhưng mỗi ý chỉ được nêu rồi dẫn số bài trước, 'lớp trung gian' không kèm thuật ngữ gốc (strangler fig, proxy), và lead + heading đọc như dòng thời gian hơn là một lập luận."
+}

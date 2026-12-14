@@ -1,0 +1,32 @@
+{
+  "unit": "L141-1",
+  "claims": [
+    {
+      "slug": "ro-ri-khoa-bi-mat-viec-phai-lam-trong-mot-gio-dau",
+      "where": "quiz[2].explanation",
+      "quote": "Sau khi thu hồi, khoá cũ không còn dùng được.",
+      "claim": "Sau khi thu hồi, bản thân khoá cũ không còn dùng để xác thực được.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.cloud.google.com/iam/docs/keys-create-delete", "trich": "Deleting a service account key permanently prevents you from using the key to authenticate"}
+      ],
+      "de_xuat": "Giữ câu, nhưng nói thêm rằng phiên hoặc token tạm đã cấp từ khoá cũ có thể vẫn chạy tới khi hết hạn (xem mục kế tiếp).",
+      "ghi_chu": "Đúng nếu chỉ nói về bản thân khoá. Không tìm được nguồn chính thức nào nêu con số độ trễ lan truyền khi thu hồi khoá; trang AWS chỉ nói thay đổi policy có thể mất vài phút mới có hiệu lực. Lượt này đã hết hạn mức WebSearch (lần gọi tìm kiếm nào cũng bị từ chối), nên đã mở thẳng trang tài liệu chính thức bằng WebFetch."
+    },
+    {
+      "slug": "ro-ri-khoa-bi-mat-viec-phai-lam-trong-mot-gio-dau",
+      "where": "quiz[2].explanation (câu đầu) + keyTakeaways[3] + sections[5].steps[3].detail",
+      "quote": "Khoảng có thể bị lạm dụng là thời gian từ khi lộ tới khi thu hồi",
+      "claim": "Khoảng có thể bị lạm dụng kết thúc đúng lúc thu hồi khoá, nên chỉ cần kiểm lịch sử trong khoảng lộ tới thu hồi.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://docs.cloud.google.com/iam/docs/keys-create-delete", "trich": "does not revoke short-lived credentials that were issued based on the key"},
+        {"url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp_control-access_disable-perms.html", "trich": "Temporary security credentials are valid until they expire."}
+      ],
+      "de_xuat": "Sửa thành: 'khoảng nguy hiểm kéo dài từ lúc lộ tới lúc thu hồi, cộng thêm thời gian sống của phiên hoặc token tạm đã cấp từ khoá cũ'. Thêm vào bước kiểm lịch sử: xem tiếp lịch sử cả sau lúc thu hồi, và nhờ người quản trị chặn hoặc thu hồi các phiên đã cấp (AWS: thu hồi phiên của role hoặc gắn policy chặn hết; GCP: vô hiệu hoá service account).",
+      "ghi_chu": "Ở AWS, credential tạm (STS) cấp từ access key có thể còn hiệu lực tới 36 giờ (mặc định 12 giờ). Ở GCP, xoá khoá không thu hồi các credential ngắn hạn đã cấp. Người học làm theo bài sẽ chỉ kiểm lịch sử tới lúc thu hồi và có thể bỏ sót lượt dùng xảy ra sau đó. Mức Medium vì bài vẫn bảo báo người phụ trách, nhưng chưa nói tới rủi ro này."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "unit": "L118-1",
+  "claims": [
+    {
+      "slug": "dan-mot-lan-dung-mai-cho-viec-lap-lai",
+      "where": "quiz[1].explanation",
+      "quote": "Nó không tự học thêm sau lưng bạn, vẫn có thể sai nên bạn vẫn phải đọc soát, và không mặc định đọc được mọi cuộc trò chuyện cũ của cả phòng.",
+      "claim": "Trợ lý riêng không tự học thêm sau lưng người dùng, vẫn có thể sai, và không mặc định đọc được mọi cuộc trò chuyện cũ của cả phòng/nhóm.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context",
+          "trich": "Owners can't view or edit a user's individual memories."
+        },
+        {
+          "url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context",
+          "trich": "Memory is on by default for Free, Pro, Max, and Ultra plans"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/8590148-memory-faq",
+          "trich": "Memory features and controls can vary by plan, region, platform, and workspace settings"
+        }
+      ],
+      "de_xuat": "Giữ khẳng định về 'cả phòng'. Nên sửa sections[7].text ('Nó chỉ nhớ phần dặn bạn viết sẵn') cho khớp 2026-11: với gói cá nhân, memory của Claude bật mặc định và nhớ từ các cuộc trò chuyện của CHÍNH bạn (mỗi project có memory riêng); với Team/Enterprise tuỳ chủ tổ chức (tổ chức tạo từ 31/10/2026 bật mặc định cho từng thành viên). Ví dụ: 'Nó nhớ chắc chắn phần dặn bạn viết sẵn; nếu bật memory thì có thể nhớ thêm vài điều từ chat của chính bạn, không phải chat của đồng nghiệp.'",
+      "ghi_chu": "Tài liệu Claude (đã mở): memory gắn với từng người dùng và từng project, tìm kiếm chỉ trên chat của chính bạn, chủ tổ chức không xem được memory cá nhân -> không đọc chat của cả phòng: đúng. Sắc thái: memory BẬT mặc định cho gói cá nhân, nên trợ lý có tự cập nhật ghi nhớ từ chat của chính người dùng - không phải 'học kiến thức mới', nhưng câu 'chỉ nhớ phần dặn bạn viết sẵn' ở sections[7] đã hơi lỗi thời. Trang FAQ memory của OpenAI (đã mở) không nêu mặc định cho custom GPT hay chia sẻ giữa thành viên workspace; chỉ nêu memory tuỳ gói/khu vực/cài đặt workspace và chế độ project-only. Hết hạn mức WebSearch nên không tra thêm Gemini Gems/Copilot."
+    }
+  ]
+}

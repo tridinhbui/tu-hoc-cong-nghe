@@ -1,0 +1,107 @@
+{
+  "slug": "tong-ket-ghep-dich-vu-ngoai",
+  "id": 278,
+  "unit": "L023-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba yếu tố kia đều thật nhưng chúng không đổi được nhiều theo hành động của bạn hôm nay.",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi 'Điều gì quyết định việc này dễ hay khó?' không giới hạn ở 'yếu tố bạn kiểm soát được' hay 'quan trọng nhất', trong khi lời giải tự nhận ba phương án nhiễu đều là yếu tố thật. Với hạn ba tháng, lượng dữ liệu phải xuất ra khỏi hệ thống của họ hay việc tìm được nhà cung cấp thay thế cùng mức giá thường quyết định độ khó không kém lớp trung gian; số điểm truy cập đang dùng cũng là thứ bạn đã quyết định. Người hiểu bài bảo vệ được ít nhất hai phương án nhiễu.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi ('Điều gì trong mã của bạn, quyết định từ hôm nay, ...') hoặc viết lại ba phương án nhiễu thành sai lầm thật (vd. 'Nhà cung cấp có cho thêm thời gian gia hạn không', 'Thư viện của họ có mã nguồn mở không') và bỏ câu 'Ba yếu tố kia đều thật'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Chi phí thuê bao hằng tháng và thời gian ban đầu bỏ ra để tích hợp dịch vụ đó",
+      "loai": "quiz",
+      "vi_sao": "Phí thuê bao và thời gian tích hợp là một phần thật của giá phụ thuộc - chính bài viết 'Chi phí tích hợp trả một lần' và summary.commonMistake coi thuê bao là chi phí có thật nhưng chưa đủ. Lời giải phân biệt bằng 'trả đều đặn' so với 'trả một lần', nhưng thuê bao hằng tháng cũng trả đều đặn, nên lập luận không loại được phương án này. Nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Khoản nào trong giá của một phụ thuộc người ta hay quên tính?' hoặc đổi nhiễu thành chỉ chi phí một lần.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Kỹ năng nào từ chặng này còn giá trị lâu nhất?",
+      "loai": "quiz",
+      "vi_sao": "Thói quen 'đọc tài liệu rồi kiểm chứng bằng một lượt gọi thử' chỉ xuất hiện trong closing và keyTakeaways của bài này; thân bài không dạy. Nó được dạy ở bài 271 cùng chặng (json-va-cach-doc-tai-lieu-api) nên với bài tổng kết là chấp nhận được, nhưng câu hỏi dựa vào một khẳng định giá trị ('lâu nhất') mà bài không lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài nối thói quen kiểm chứng với danh sách kiểm (vd. môi trường thử nghiệm ở sections[8]) rồi mới hỏi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khoản cuối là khoản người ta ít tính nhất dù nó có xác suất thật, đặc biệt với dịch vụ của công ty nhỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp nguyên văn ở quiz[0].explanation; 'khoản đầu tư nhỏ nhất ... hoàn vốn cao nhất' lặp ở realWorldExample, heading sections[4] và quiz[1].explanation; 'năm phút ... sống cùng sản phẩm nhiều năm' lặp ở whyItMatters và lead. Vi phạm luật 'mỗi ý xuất hiện một lần'.",
+      "nguon": null,
+      "de_xuat": "Viết lại các vị trí sau sao cho thêm góc nhìn (vd. quiz[0].explanation nói vì sao rủi ro ngừng dịch vụ khó định giá).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Lớp trung gian mỏng",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật mà chép lại sections[5] (hàng trăm chỗ → một chỗ). Không có sản phẩm, nhà cung cấp hay sự kiện cụ thể nào.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống cụ thể: đổi nhà cung cấp SMS/email sau khi tăng giá, có hoặc không có lớp bọc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Khoản đầu tư nhỏ nhất, hoàn vốn cao nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Lớp trung gian được trình bày như không có giới hạn. Bài không nói lớp bọc chỉ che được khác biệt hình dạng phản hồi, không che được khác biệt ngữ nghĩa (trạng thái gửi, webhook, dữ liệu lưu bên họ), và lớp bọc quá dày dễ thành mẫu số chung nhỏ nhất. Khẳng định so sánh 'nhỏ nhất ... cao nhất trong cả chặng' không được lập luận. T2: cơ chế chỉ nêu, thiếu 'giới hạn ở đâu'.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn về giới hạn của lớp bọc và dấu hiệu bọc quá mức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "thời gian chờ, cách thử lại, cầu dao ngắt mạch, ghi nhật ký và bộ nhớ đệm",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ Anh phổ biến bị dịch đứng một mình suốt bài: timeout, retry, circuit breaker, logging, cache ở đây; 'giới hạn tần suất' (rate limit), 'hạn ngạch' (quota), 'điểm truy cập' (endpoint), 'lớp trung gian' (wrapper/adapter) ở chỗ khác. Chuẩn mục 6 yêu cầu giữ thuật ngữ gốc; người học sẽ không tra được tài liệu của nhà cung cấp bằng các từ này - trái ngược với chính thông điệp 'đọc tài liệu' của bài.",
+      "nguon": null,
+      "de_xuat": "Giữ từ gốc ít nhất ở lần đầu: 'thời gian chờ (timeout)', 'cầu dao ngắt mạch (circuit breaker)', 'cache', 'rate limit', 'quota', 'endpoint'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Ba con số nên theo dõi cho mỗi tích hợp là gì?",
+      "loai": "quiz",
+      "vi_sao": "Quiz chủ yếu hỏi nhớ lại danh sách của bài (quiz[0], quiz[3], quiz[4]); bài có mã (exercise chuẩn hoá phản hồi hai nhà cung cấp) nhưng không câu nào đọc mã/dự đoán đầu ra, và exercise không có lời giải nói vì sao starter sai (starter in 'lỗi - undefined' cả bốn dòng vì đọc kq.ok trên phản hồi thô).",
+      "nguon": null,
+      "de_xuat": "Thay một câu nhớ lại bằng câu đọc mã: cho phản hồi thô của nhà cung cấp B và hỏi dòng in ra là gì khi gọi thẳng không qua chuẩn hoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[10].starter", "ket_qua": "lech", "ghi_chu": "Chạy bằng node (.mjs, top-level await): in 'lỗi - undefined' cả bốn dòng - trượt như yêu cầu."},
+    {"where": "sections[10].solution", "ket_qua": "khop", "ghi_chu": "Chạy bằng node (.mjs): đầu ra trùng từng ký tự với expectedOutput. Không qua được bằng sửa vặt ngoài việc viết lớp chuẩn hoá cho cả hai nhà cung cấp (trừ in cứng)."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise chuẩn hoá hai phản hồi khác hình dạng về một khuôn và scenario OTP (chặn, thử lại vô hạn, dự phòng qua thư) cho thấy đúng hệ quả của từng lựa chọn thiết kế.",
+  "giong_van": "Câu ngắn, tự nhiên, nối được với các bài trước trong chặng, nhưng thân bài nghiêng về liệt kê kết luận và dịch tự chế hầu hết thuật ngữ Anh phổ biến."
+}

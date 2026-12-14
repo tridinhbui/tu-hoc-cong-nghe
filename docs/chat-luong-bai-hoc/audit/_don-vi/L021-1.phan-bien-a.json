@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tong-ket-cau-truc-du-lieu-va-thuat-toan",
+    "where": "sections[11].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đã chạy cả hai. Với ví dụ nhỏ, starter in 'core db ui api app', còn expectedOutput là 'core db api ui app'. Bộ chấm so đầu ra từng ký tự, nên câu 'đúng với ví dụ nhỏ' là sai: starter trượt ngay dòng 1. Thứ tự starter in ra vẫn là một thứ tự tô-pô hợp lệ. Lời giải chỉ đạt vì nó sắp lại hàng đợi sau mỗi lần thêm (san.sort()), tức là dùng hàng đợi ưu tiên theo tên, chọn gói sẵn sàng có tên nhỏ nhất. Đề chỉ ghi 'hoà thì theo tên', còn gợi ý 2 ghi 'Hàng đợi'. Một cài đặt Kahn FIFO (khởi đầu đã sắp theo tên) làm đúng theo gợi ý vẫn trượt hai dòng đầu, dù nó phát hiện được vòng lặp. Lời buộc đúng hoàn toàn. Người học có thể đoán ra luật 'tên nhỏ nhất trước' từ expectedOutput, nhưng chính đề và gợi ý lại dẫn sang hướng khác.",
+    "bang_chung": "node starter.js -> 'core db ui api app' / 'd w x y a b c z' / 'c a b'; node solution.js -> 'core db api ui app' / 'd c b a w x y z' / 'Vòng lặp phụ thuộc'; Kahn FIFO (fifo.js, cùng lời giải nhưng bỏ san.sort() sau push) -> 'core db ui api app' / 'd w x y c z b a' / 'Vòng lặp phụ thuộc'. Các tệp nằm ở /private/tmp/claude-501/-Users-buidinhtri--claude-spares-spare-ljtzvn/40aa7131-faf5-4f63-a922-9549eb010b43/scratchpad/verify-run/L021-1-a/"
+  },
+  {
+    "slug": "tong-ket-cau-truc-du-lieu-va-thuat-toan",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phân tích độ phức tạp đếm số bước tính, không đo thời gian thật trên đồng hồ. Thời gian chờ I/O mạng hoặc ổ đĩa đúng là thứ chỉ phép đo mới thấy, nên đây là một lý do thật để đo, không phải một hiểu lầm (trái quy tắc 3). Thân bài (sections[6]) chỉ nói 'bỏ qua hằng số và cách truy cập bộ nhớ', còn explanation không bác phương án này. Ổ đĩa lại thuộc phân cấp bộ nhớ, nên phương án 3 gần như là một trường hợp riêng của chính đáp án đúng. Hạ xuống Medium vì đáp án 0 chép gần nguyên văn thân bài và vẫn là đáp án tốt nhất. Dù vậy, người học hiểu bài chọn phương án 3 vẫn bị chấm sai mà không được giải thích vì sao.",
+    "bang_chung": "sections[6]: 'Độ phức tạp bỏ qua hằng số và bỏ qua cách truy cập bộ nhớ, mà hai thứ đó rất thật'. explanation của quiz[2] chỉ nói về sắp xếp chèn/nhanh/trộn và 'phép đo cho con số ở đúng kích thước và đúng máy', không nhắc gì tới I/O."
+  }
+]

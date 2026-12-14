@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "bieu-mau-va-mau-van-ban-dung-lai-nhieu-lan",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'trợ lý không nhớ giữa các lần dùng' là khẳng định tuyệt đối, sai với các công cụ có tính năng ghi nhớ, và mâu thuẫn trực tiếp với bài bo-nho-cua-cong-cu-nho-gi-ve-ban (id 2247, Chặng 42), vốn dạy rằng một số công cụ lưu điều về bạn giữa các cuộc trò chuyện. Đây là vi phạm quy tắc 5 trong AGENTS.md (không mâu thuẫn bài khác). Lỗi có thật, nhưng mức High bị thổi phồng: phương án nhiễu vẫn sai vì lý do đúng (điền thử không làm trợ lý học mẫu), và chính bài này có callout 'Dữ liệu khách không phải để dán vào công cụ', yêu cầu dùng tên và số giả, cùng một câu quiz riêng về thông tin khách. Vì vậy suy luận 'dán dữ liệu khách là không bị lưu' bị bài chặn trực tiếp. Cách sửa: viết 'điền thử không dạy trợ lý nhớ mẫu', đừng phủ nhận bộ nhớ.",
+    "bang_chung": "lessons-data/bieu-mau-...json quiz[1]: distractor 'Vì điền thử làm trợ lý nhớ mẫu tốt hơn cho tất cả những lần sau'; explanation '...trợ lý không nhớ giữa các lần dùng...'. bo-nho-cua-cong-cu-nho-gi-ve-ban.json explanation: 'Một số công cụ có tính năng bộ nhớ, lưu lại vài thông tin về bạn giữa các cuộc trò chuyện'. Bài bieu-mau có callout: 'Khi dựng mẫu, dùng tên và số giả.'"
+  },
+  {
+    "slug": "tuan-lam-viec-giao-viec-nao-cho-tro-ly-va-viec-nao-khong",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã kiểm ở nguồn: trong lib/ai-work-lessons/s43-d.ts (dòng ~701-709) câu này được viết với đáp án đúng ở options[0] và correct: 0, nên 'Ba câu đầu' nghĩa là bộ ba câu hỏi ở phương án đầu tiên. Sau khi balanceLessonQuizzes đổi thứ tự, lessons-data đặt đáp án đúng ở options[1] (correct: 1), còn options[0] là 'Việc có ngắn không, có vui không...'. Vì thế lời giải đang chỉ theo vị trí vào một phương án sai. Các luồng xáo trộn phương án (stage-exam, recall...) cũng làm mọi cách gọi theo vị trí vô nghĩa. Mức đúng là Medium, không phải High: index được gán vẫn đúng (người học không bị chấm sai), và vế sau dấu hai chấm gọi đúng nội dung (tính lặp lại, khả năng kiểm, độ nhạy cảm), nên người đọc kỹ vẫn tự hiểu ra. Lỗi gây nhầm lẫn, không đánh lừa hẳn.",
+    "bang_chung": "s43-d.ts authored: options[0]='Việc có lặp lại không, tôi có kiểm được không...', correct: 0. lessons-data: options[0]='Việc có ngắn không, có vui không...', options[1]='Việc có lặp lại không...', correct: 1. Explanation mở đầu 'Ba câu đầu đo đúng điều quyết định: tính lặp lại...'"
+  }
+]

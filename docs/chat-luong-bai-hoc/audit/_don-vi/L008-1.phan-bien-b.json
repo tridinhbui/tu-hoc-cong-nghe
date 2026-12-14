@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "kiem-ke-tai-san-so-va-be-mat-tan-cong",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi không có từ giới hạn ('chủ yếu', 'quyết định'), và lời giải tự viết rằng phương án 'dữ liệu thử là bản sao dữ liệu thật' là 'một rủi ro thật đi kèm' - tức chính bài thừa nhận nhiễu đó đúng. Lỗi có thật. Nhưng mức High là thổi phồng: thân câu nhấn vào chữ 'bị quên', và chỉ phương án được khoá (không được vá, không nằm trong lượt rà soát) bám vào chuyện bị quên; rủi ro dữ liệu có mặt dù máy có bị quên hay không. Người hiểu bài vẫn chọn đúng được. Sửa: thêm 'chủ yếu' vào câu hỏi hoặc thay nhiễu đó bằng một quan niệm sai.",
+    "bang_chung": "quiz[2].explanation: 'Lựa chọn “Vì dữ liệu thử…” là một rủi ro thật đi kèm.' Câu hỏi: 'Vì sao một máy chủ thử nghiệm bị quên lại nguy hiểm?' - không có từ giới hạn."
+  },
+  {
+    "slug": "kiem-ke-tai-san-so-va-be-mat-tan-cong",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Hai lỗi đều có thật. (1) Câu hỏi 'Điều gì nên đi kèm mỗi mục' không giới hạn, mà mức độ quan trọng là trường chuẩn của kiểm kê tài sản (NIST CSF 2.0 ID.AM-05), nên chọn nó không sai. (2) Vế 'ba thông tin kia đều lấy tự động được' sai với mức độ quan trọng: đó là đánh giá theo nghiệp vụ, người phải gán, cũng như tên người phụ trách. Như vậy lý do lời giải đưa ra để tách tên người khỏi ba phương án kia ('tên người thì phải gán') áp được cho cả criticality. Chi phí hằng tháng và ngày tạo/cập nhật thì đúng là lấy tự động được.",
+    "bang_chung": "NIST CSWP 29 (CSF 2.0), https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf: 'ID.AM-05: Assets are prioritized based on classification, criticality, resources, and impact on the mission'"
+  },
+  {
+    "slug": "kiem-ke-tai-san-so-va-be-mat-tan-cong",
+    "where": "sections[11].lines[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lý do được hỏi ở quiz[4] (thời gian một khoá lộ còn dùng được) nằm ngay trong sections[11], là một khối của thân bài mà người học đọc trước quiz. Câu ấy gần như trùng nguyên văn với đáp án. Kịch bản (sections[10]) còn minh hoạ bằng khoá 400 ngày chưa đổi, và flow (sections[9]) có bước 'xoay khoá khi quá hạn'. Phần lời buộc đúng: ngưỡng 180 ngày trong bài tập không được giải thích, và lý do chỉ được nói một lần. Đó là chỗ mỏng, không phải lỗ hổng kiến thức.",
+    "bang_chung": "sections[11].lines[1]: 'Một khoá không bao giờ đổi thì thời gian nó bị lộ mà không ai biết là vô hạn.' Đáp án quiz[4]: 'Vì một khoá không bao giờ đổi thì thời gian nó bị lộ mà không ai biết là vô hạn'"
+  },
+  {
+    "slug": "kiem-ke-tai-san-so-va-be-mat-tan-cong",
+    "where": "whyItMatters",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "'Phần lớn lỗ hổng bị khai thác nằm ở thứ không có trong danh sách nào' là một khẳng định định lượng, được nêu như sự thật mà không có nguồn, và lặp lại ở whyItMatters, sections[0] (lead) và summary.keyIdea. Số liệu chính thống không ủng hộ nó: DBIR mô tả các điểm xâm nhập theo phương thức (lỗ hổng phần mềm 31%, thông tin đăng nhập bị đánh cắp), không theo chuyện tài sản có được kiểm kê hay không. Tôi không chứng minh được khẳng định là sai, chỉ chứng minh được rằng nó không có căn cứ. Mức đúng là Medium, vì luận điểm sư phạm (không bảo vệ được thứ không biết) vẫn đúng. Sửa bằng cách bỏ con số ngầm: 'nhiều lỗ hổng bị khai thác...'. Ghi chú: hạn mức WebSearch đã hết, nên chỉ dựa vào trang DBIR lấy được qua WebFetch.",
+    "bang_chung": "https://www.verizon.com/business/resources/reports/dbir/: '31% of breaches now start with software vulnerabilities, beating stolen passwords'. Bài không dẫn nguồn nào cho chữ 'phần lớn'."
+  }
+]

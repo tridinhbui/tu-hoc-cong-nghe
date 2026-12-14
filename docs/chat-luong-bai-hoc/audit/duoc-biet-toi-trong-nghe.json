@@ -1,0 +1,98 @@
+{
+  "slug": "duoc-biet-toi-trong-nghe",
+  "id": 372,
+  "unit": "L034-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 1, "T6": 3},
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Trả lời câu hỏi trên các diễn đàn kỹ thuật vì mỗi câu chỉ mất một khoảng thời gian ngắn",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nêu tiêu chí quyết định là \"tính chia nhỏ được và có ngày hẹn cứng hay không\". Theo đúng tiêu chí đó, trả lời diễn đàn chia nhỏ được hơn và cũng không có ngày hẹn cứng, nên người hiểu bài bảo vệ được phương án nhiễu này (đóng góp mã nguồn mở \"làm dần trong thời gian rảnh\" cũng vậy). Ngoài ra ý \"viết trước khi nói khi quỹ thời gian hẹp\" chỉ có ở application và keyTakeaways, không có trong sections.",
+      "nguon": null,
+      "de_xuat": "Dạy so sánh viết/nói/đóng góp trong thân bài, và thay nhiễu diễn đàn bằng một hình thức có ngày hẹn cứng (ví dụ nhận viết bài cho một số tạp chí có hạn nộp), để tiêu chí trong lời giải thật sự loại được nó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Hai dấu hiệu kia đến muộn hơn.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là \"Dấu hiệu nào cho thấy bạn đang nhận quá nhiều loại việc này?\", không giới hạn \"sớm nhất\". Lời giải tự nhận hai phương án nhiễu (chất lượng chuẩn bị giảm, mệt và mất hứng thú) cũng là dấu hiệu, chỉ đến muộn hơn - tức là chúng cũng đúng. Lời giải còn nói \"hai\" trong khi có ba nhiễu, nên người học không biết câu nào được tính. Thân bài không dạy gì về dấu hiệu quá tải.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Dấu hiệu nào thường xuất hiện SỚM NHẤT...\", dạy ý này trong thân bài, và viết lời giải nói rõ từng nhiễu (kể cả \"số lời mời nhiều hơn khả năng nhận\" không phải dấu hiệu quá tải).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao viết một bài kỹ thuật tử tế lại tốn nhiều hơn dự tính?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ giải thích chi phí của bài nói; cơ chế \"viết ra buộc bạn phát hiện những chỗ mình tưởng đã hiểu\" chỉ có trong explanation của chính câu này. Câu hỏi \"vì sao\" không giới hạn, và các nhiễu \"nghiên cứu thêm để đảm bảo chính xác\", \"chỉnh sửa theo góp ý của người đọc thử\" đều là nguyên nhân thật khiến bài viết kéo dài; lời giải không bác chúng.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn thân bài về chi phí của viết, đổi câu hỏi thành \"Nguyên nhân nào vừa là chi phí lớn nhất vừa là lợi ích lớn nhất của việc viết?\" và để lời giải nói vì sao các nhiễu là chi phí phụ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Đóng góp mã nguồn mở tốn thời gian nhiều nhất ở khâu nào?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có một câu nào về đóng góp mã nguồn mở ngoài lead; ý \"đắt ở nhịp chờ phản hồi\" chỉ có ở keyTakeaways và explanation. Nhiễu \"Dựng môi trường phát triển của dự án trên máy mình\" là khâu mà nhiều người đóng góp lần đầu thật sự mất nhiều thời gian nhất, nên người hiểu nghề có thể bảo vệ nó.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn thân bài về nhịp gửi-chờ-sửa của đóng góp mã nguồn mở, và nêu rõ trong lời giải vì sao dựng môi trường thường là chi phí một lần còn vòng phản hồi lặp lại.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Viết, nói và đóng góp đều trả lại nhiều, và đều lấy đi nhiều hơn con số người ta nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề phụ và lead hứa ba hình thức, nhưng sections chỉ có một heading và một paragraph về bài nói; viết và đóng góp mã nguồn mở không được dạy, trong khi ba trên năm câu quiz hỏi về chúng.",
+      "nguon": null,
+      "de_xuat": "Mỗi hình thức một heading mệnh đề với chi phí chính của nó (nói: dựng mạch; viết: lộ chỗ hổng hiểu biết; đóng góp: nhịp phản hồi), rồi một đoạn so sánh tính chia nhỏ được và ngày hẹn cứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Hỏi rõ về quy mô và đối tượng người nghe để đánh giá mức độ chuẩn bị cần thiết cho buổi nói",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Nên làm gì trước khi trả lời?\" không giới hạn, và chính aiLab của bài coi biết người nghe là phần không thể thiếu của việc dựng mạch. Đây là một bước hợp lý trước khi nhận lời; lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Điều gì cần đưa vào quyết định nhận lời mà người ta hay bỏ sót?\" hoặc thay nhiễu này.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Chiều của dòng chảy đảo lại khi người ta biết tới bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Lợi ích \"cơ hội tìm tới bạn\" chỉ được nêu một câu trong callout; quiz[2] chấm điểm trên ý này với lời giải dài hơn chính thân bài. Phần cơ chế chưa được giải thích.",
+      "nguon": null,
+      "de_xuat": "Mở rộng callout thành một đoạn ngắn nói vì sao người được cơ hội tìm tới chọn trong tập tốt hơn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[4] aiLab.responses[0]", "ket_qua": "khop", "ghi_chu": "8 + 15 + 7 = 30 phút, khớp thời lượng bài nói."}
+  ],
+  "cau_can_tra_nguon": [
+    "Một bài nói ba mươi phút tử tế thường ngốn vài chục giờ — có nguồn cho quy tắc giờ chuẩn bị trên mỗi phút nói không?",
+    "Bài viết vì thế thường mất gấp đôi dự tính — con số gấp đôi lấy từ đâu?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phần bài nói giải thích đúng một cơ chế (thuộc chi tiết khác với dựng mạch cho người chưa biết), và flow cùng aiLab cho người học làm đúng việc dựng mạch đó.",
+  "giong_van": "Giọng tự nhiên và cụ thể, nhưng thân bài chỉ phủ một trong ba hình thức mà tiêu đề hứa, nên phần lớn kiến thức bị chấm nằm ở quiz và keyTakeaways."
+}

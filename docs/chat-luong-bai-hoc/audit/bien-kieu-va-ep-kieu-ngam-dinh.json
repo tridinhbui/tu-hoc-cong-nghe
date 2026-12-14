@@ -1,0 +1,145 @@
+{
+  "slug": "bien-kieu-va-ep-kieu-ngam-dinh",
+  "id": 222,
+  "unit": "L017-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 57.5,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[8].items[2]",
+      "quote": "Năm giá trị bị coi là sai trong câu điều kiện: số 0, chuỗi rỗng, chưa định nghĩa, rỗng, và giá trị không phải số.",
+      "loai": "ky-thuat",
+      "vi_sao": "Danh sách falsy thiếu chính false (và -0, 0n); câu kế tiếp \"Mọi thứ khác đều được coi là đúng\" vì vậy khẳng định false là truthy. Đã chạy node: Boolean(false), Boolean(-0), Boolean(0n) đều false. Bài tập của chính bài còn dùng thongBao: false như một giá trị bị || thay mất.",
+      "nguon": null,
+      "de_xuat": "Viết \"Các giá trị bị coi là sai: false, 0 (cả -0 và 0n), chuỗi rỗng, null, undefined, NaN\"; sửa đồng bộ keyTakeaways[3] và quiz[3].options[1].",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Năm giá trị bị coi là sai: 0, chuỗi rỗng, chưa định nghĩa, rỗng, không phải số.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi: khẳng định đúng năm giá trị falsy, bỏ false; đáp án đúng quiz[3] cũng liệt kê thiếu false nên đáp án được khoá là một danh sách không đầy đủ.",
+      "nguon": null,
+      "de_xuat": "Sửa thành danh sách đủ, có false.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Hằng chỉ tồn tại trong khối lệnh chứa nó, còn từ khoá kia thì tồn tại cả hàm",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi nói \"từ khoá cho phép gán lại\" mà bài không bao giờ gọi tên let/var; với var, phương án này đúng (const theo khối, var theo hàm). Người biết var bảo vệ được phương án nhiễu.",
+      "nguon": null,
+      "de_xuat": "Gọi tên let và const trong câu hỏi, và thêm vào thân bài một câu về var để người học biết vì sao không dùng nó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Khai báo biến",
+      "loai": "bien-tap",
+      "vi_sao": "Bài về \"biến\" trong JavaScript không một lần viết let, const hay var; quiz và thân bài dùng \"hằng\", \"từ khoá cho phép gán lại\", \"chưa định nghĩa\", \"rỗng\", \"giá trị không phải số\", \"toán tử hợp nhất rỗng\" thay cho const/let/undefined/null/NaN/??. \"rỗng\" cho null lẫn với \"chuỗi rỗng\", \"mảng rỗng\" ngay trong cùng câu.",
+      "nguon": null,
+      "de_xuat": "Giữ tên gốc: const, let, undefined, null, NaN, toán tử ?? (nullish coalescing), kèm giải nghĩa tiếng Việt lần đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Gần như mọi nhóm và mọi công cụ kiểm tra mã đều bật quy tắc cấm hai dấu bằng.",
+      "loai": "thoi-diem",
+      "vi_sao": "Quy tắc eqeqeq của ESLint không nằm trong bộ eslint:recommended mặc định; chỉ một số bộ cấu hình (Airbnb, Standard) bật nó. \"mọi công cụ đều bật\" là nói quá.",
+      "nguon": null,
+      "de_xuat": "Viết \"Nhiều bộ quy tắc phổ biến bật luật eqeqeq của ESLint\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Đưa một chuỗi vào chỗ cần số, nó tự quy đổi.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tên \"Biến, kiểu và ép kiểu\" nhưng không liệt kê các kiểu nguyên thuỷ, không có typeof, và không có ví dụ ép kiểu nổi tiếng nhất với dấu + (\"5\" + 1 = \"51\" trong khi \"5\" - 1 = 4). Ép kiểu chỉ được minh hoạ qua ==.",
+      "nguon": null,
+      "de_xuat": "Thêm một code ngắn \"5\" + 1 / \"5\" - 1 / typeof null với đầu ra, kèm một câu vì sao + ưu tiên nối chuỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Hai dấu bằng, ba dấu bằng, và giá trị mặc định",
+      "loai": "bien-tap",
+      "vi_sao": "Caption tả lại mã chứ không nói vì sao; dòng console.log(gio) không ghi đầu ra ([ 'sách' ]). Bài có mã nhưng không câu quiz nào đọc mã/dự đoán đầu ra.",
+      "nguon": null,
+      "de_xuat": "Viết caption kiểu \"Cùng giá trị 0, || và ?? cho hai kết quả khác nhau - và không dòng nào báo lỗi\"; thêm một câu quiz dự đoán đầu ra của soLuong || 10.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Khai báo hằng chỉ khoá cái tên, không khoá dữ liệu: bạn không gán lại được cho nó một mảng khác, nhưng vẫn thêm phần tử vào mảng cũ thoải mái.",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải chép gần nguyên văn sections[6]; realWorldExample chép callout sections[3]; keyTakeaways lặp lại callout. Lặp ý giữa các trường.",
+      "nguon": null,
+      "de_xuat": "Dùng lời giải để chỉ ra vì sao các nhiễu sai (vd. const không làm đối tượng bất biến, Object.freeze mới làm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Đây chính là công cụ giải quyết cái bẫy ở câu trước.",
+      "loai": "bien-tap",
+      "vi_sao": "Tham chiếu \"câu trước\" theo vị trí; ở /kiem-tra hay ôn câu sai, câu này hiện một mình nên tham chiếu rỗng.",
+      "nguon": null,
+      "de_xuat": "Nêu thẳng cái bẫy: \"Đây là cách tránh việc || thay mất số 0\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "node in true/false/true/false/10/0/[ 'sách' ], khớp các chú thích có ghi."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 10 | (không có) | true cho dòng 1; trượt như mong đợi."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đầu ra khớp expectedOutput từng ký tự."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Gần như mọi nhóm và mọi công cụ kiểm tra mã đều bật quy tắc cấm hai dấu bằng. — eqeqeq có nằm trong cấu hình mặc định/khuyến nghị của ESLint, Biome… ở 2026-11 không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "nhung-cai-bay-cua-javascript",
+      "noi_dung": "Lời giải quiz của bài đó cũng nói \"cả năm giá trị bị coi là sai\", kế thừa cùng lỗi thiếu false; sửa bài này phải sửa đồng bộ bài kia."
+    }
+  ],
+  "diem_manh": "Cặp || và ?? được dạy trọn: code có đầu ra, bài tập ba cấu hình phụ thuộc đúng vào việc hiểu falsy, và scenario chẩn đoán đúng nguyên nhân.",
+  "giong_van": "Câu gọn, tự nhiên, nhưng dịch tự chế mọi từ khoá (hằng, rỗng, hợp nhất rỗng) làm người học không nối được chữ với mã."
+}

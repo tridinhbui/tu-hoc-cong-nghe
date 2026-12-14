@@ -1,0 +1,122 @@
+{
+  "slug": "doc-mot-bao-cao-nghien-cuu-ky-thuat",
+  "id": 1221,
+  "unit": "L049-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba câu kia đều đúng và đều về CHẤT LƯỢNG phép đo.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Khi báo cáo dẫn một kết quả đo, nên hỏi gì?\" không giới hạn (không có \"trước tiên\"/\"quan trọng nhất\"), mà lời giải tự nhận ba phương án nhiễu đều đúng - người hiểu bài bảo vệ được cả bốn.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn vào câu hỏi (\"nên hỏi gì TRƯỚC khi áp dụng con số vào hệ thống của mình?\") hoặc viết lại nhiễu thành sai lầm thật (vd. chỉ hỏi số lần lặp mà bỏ qua điều kiện đo).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba câu kia đều hợp lý và đều giả định rằng nếu phép đo đúng thì kết luận áp dụng được.",
+      "loai": "quiz",
+      "vi_sao": "Câu luyện tập \"Hỏi gì?\" không giới hạn; lời giải thừa nhận ba nhiễu \"đều hợp lý\", nên đây là câu nhiễu-cũng-đúng. Câu này còn gần như trùng quiz[3] (cùng ý phạm vi áp dụng).",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Hỏi gì trước tiên?\" và thay một nhiễu bằng một sai lầm thật; hoặc đổi practicePrompt sang một tình huống khác để không lặp quiz[3].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba câu kia kiểm tra thứ CÓ trong báo cáo.",
+      "loai": "dap-an",
+      "vi_sao": "Lợi ích của người viết và việc báo cáo có được rà soát hay không đều không phải thứ \"có trong báo cáo\"; lý do loại nhiễu sai. Phương án xung đột lợi ích lại là một câu hỏi mạnh mà người đọc báo cáo bảo vệ được cho câu \"mạnh nhất\".",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải để loại từng nhiễu bằng lý do đúng, hoặc thay phương án \"lợi ích\" bằng một nhiễu thật sự chỉ kiểm phần có trong báo cáo.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Đề nghị một phép thử nhỏ trước khi cam kết, thay vì tin hoặc bác",
+      "loai": "su-pham",
+      "vi_sao": "Ý \"đề nghị phép thử nhỏ\" chỉ xuất hiện trong closing (và keyTakeaways), thân bài không dạy - khái niệm bị hỏi trong quiz mà chỉ có ở closing.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph hoặc mở rộng list \"Hai chỗ hỏng hay gặp\" bằng một mục về việc làm gì khi không kiểm chứng được, kèm vì sao phép thử nhỏ tốt hơn tìm nguồn đối chiếu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Bằng chứng vắng mặt",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không có ví dụ thật nào: tên \"công ty\" là một khái niệm và mô tả chỉ chép lại ý của khối comparison.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một trường hợp thật hoặc một báo cáo minh hoạ cụ thể (vd. một benchmark cơ sở dữ liệu đo ở quy mô khác với hệ thống thật).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Quyết định kỹ thuật lớn thường dựa trên một báo cáo do người khác viết, và người viết luôn đã chọn xong kết luận trước khi chọn bằng chứng.",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters; khẳng định \"luôn đã chọn xong kết luận\" là khái quát quá mức không có nguồn.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (bài này cho bạn bốn câu hỏi theo thứ tự nào) và bỏ chữ \"luôn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Thứ cần tìm trước tiên",
+      "loai": "su-pham",
+      "vi_sao": "Ba heading là nhãn (\"Thứ cần tìm trước tiên\", \"Câu hỏi khó né nhất\", \"Hai chỗ hỏng hay gặp\"); thân bài chỉ có callout, comparison, list - cơ chế (vì sao thiếu điều kiện bác bỏ thì không phân biệt được, tương quan khác nhân quả thế nào) chỉ được nêu, không giải thích từng bước.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề và thêm ít nhất hai paragraph giải thích cơ chế, có một ví dụ báo cáo chạy xuyên bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "vàxác",
+      "loai": "bien-tap",
+      "vi_sao": "Lỗi chính tả: mất chữ \"chính\" (\"và chính xác\").",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"và chính xác\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Lựa chọn “Vì nó khiến người…” đúng và nó là hệ quả SAU khi quyết định.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận một nhiễu là đúng; câu hỏi có giới hạn \"quan trọng nhất\" nên chấp nhận được, nhưng nhiễu vẫn là một lý do thật chứ không phải sai lầm người học hay mắc.",
+      "nguon": null,
+      "de_xuat": "Cân nhắc thay nhiễu đó bằng một hiểu lầm thật về điều kiện bác bỏ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab tìm lỗi lập luận trên một đoạn kết luận cụ thể, với lời giải gắn đúng ba chỗ yếu bài dạy.",
+  "giong_van": "Câu ngắn, rõ, tiếng Việt tự nhiên, nhưng heading là nhãn và nhiều câu lặp lại giữa lead, whyItMatters, diagram, keyTakeaways."
+}

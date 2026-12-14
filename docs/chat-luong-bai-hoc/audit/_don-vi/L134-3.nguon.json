@@ -1,0 +1,25 @@
+{
+  "unit": "L134-3",
+  "claims": [
+    {
+      "slug": "them-phan-gioi-thieu-va-dich-vu",
+      "where": "quiz[2].explanation (câu cuối)",
+      "quote": "AI không tự đi kiểm tra tiệm của bạn trên mạng.",
+      "claim": "Trợ lý AI phổ biến không tự tìm kiếm web (nên chữ AI thêm vào không phải thông tin đã kiểm tra trên mạng).",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+          "trich": "ChatGPT may search the web automatically when your question would benefit from current information."
+        },
+        {
+          "url": "https://claude.com/blog/web-search",
+          "trich": "When applicable, Claude will search the web to inform its response."
+        }
+      ],
+      "de_xuat": "Thay câu cuối bằng một câu không tuyệt đối, ví dụ: \"Kể cả công cụ có tự tra mạng, cụm này không đến từ chữ của bạn và chưa ai kiểm nó đúng với tiệm.\" Đáp án được khoá (index 1, bỏ chữ AI tự thêm) và việc loại phương án \"đã kiểm tra trên mạng nên chắc đúng\" vẫn đúng; chỉ cần sửa lý do.",
+      "ghi_chu": "Ở 2026-11, ChatGPT và Claude (khi bật web search) tự quyết định có tra web hay không dựa trên yêu cầu; người dùng không cần bấm nút. Với yêu cầu chỉ sửa chính tả, chúng thường không tra, nhưng không có gì bảo đảm điều đó, nên câu khẳng định tuyệt đối là sai. Lỗi nằm ở một chi tiết phụ trong lời giải thích: đáp án được khoá và hành động người học làm (bỏ cụm tự thêm) không đổi. Gemini chưa được tra riêng trong lượt này."
+    }
+  ]
+}

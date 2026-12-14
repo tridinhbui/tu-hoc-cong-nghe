@@ -1,0 +1,45 @@
+{
+  "unit": "L009-2",
+  "claims": [
+    {
+      "slug": "chi-phi-that-cua-mot-thao-tac",
+      "where": "explanation; diagram[2].label; diagram[3].label; sections[2].concepts[2].def; sections[2].concepts[3].def",
+      "quote": "đọc ổ đĩa thể rắn tính bằng chục micro giây, còn một vòng gọi mạng trong cùng trung tâm dữ liệu tính bằng vài trăm micro giây",
+      "claim": "Đọc SSD cỡ vài chục µs; một vòng gọi mạng trong cùng trung tâm dữ liệu cỡ vài trăm µs.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://gist.github.com/jboner/2841832",
+          "trich": "Round trip within same datacenter 500,000 ns 500 us"
+        },
+        {
+          "url": "https://gist.github.com/jboner/2841832",
+          "trich": "Read 4K randomly from SSD* 150,000 ns 150 us"
+        }
+      ],
+      "de_xuat": "Giữ thứ tự (bộ nhớ < SSD < mạng) vì đó là điều bài dạy. Nếu muốn an toàn với phần cứng 2026, viết khoảng rộng: SSD NVMe 'vài chục tới khoảng một trăm micro giây', vòng gọi mạng trong trung tâm dữ liệu 'từ vài chục tới vài trăm micro giây tuỳ mạng và ngăn xếp phần mềm'.",
+      "ghi_chu": "Bảng 'Latency numbers' kinh điển (ghi rõ ~2012) cho SSD 150 µs và vòng trong DC 500 µs, nên con số mạng 'vài trăm µs' khớp nguồn đó. Chưa tìm được nguồn chính thống đo 2026 (hết hạn mức tìm kiếm của lượt chạy; trang CACM 'Attack of the Killer Microseconds' trả 403), nên không kết luận được giả thuyết của người audit rằng NVMe/mạng 25-100 Gbit đã kéo RTT xuống vài chục µs khiến bài lỗi thời. Không hạ thành sai."
+    },
+    {
+      "slug": "chi-phi-that-cua-mot-thao-tac",
+      "where": "explanation; summary.formula",
+      "quote": "Mỗi bậc chênh nhau khoảng một nghìn lần.",
+      "claim": "Bộ nhớ -> SSD -> mạng trong DC, mỗi bậc chênh khoảng 1000 lần.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://gist.github.com/jboner/2841832",
+          "trich": "Main memory reference 100 ns"
+        },
+        {
+          "url": "https://gist.github.com/jboner/2841832",
+          "trich": "Round trip within same datacenter 500,000 ns 500 us"
+        }
+      ],
+      "de_xuat": "Sửa thành: từ bộ nhớ lên đĩa thể rắn là khoảng một nghìn lần, còn từ đĩa thể rắn lên một vòng mạng trong cùng trung tâm dữ liệu chỉ thêm vài tới mười lần; bậc nhảy lớn tiếp theo là mạng xuyên lục địa (hàng trăm mili giây). Đồng thời sửa summary.formula cho khớp.",
+      "ghi_chu": "Mâu thuẫn ngay trong bài: 'vài chục µs' (SSD) so với 'vài trăm µs' (mạng) là ~10 lần, không phải 1000 lần. Theo bảng nguồn: 100 ns -> 150 µs (~1500 lần), 150 µs -> 500 µs (~3 lần). Liên quan: quiz[3].explanation nói 'mạng đắt hơn bộ nhớ một triệu lần' - với 100 ns và 500 µs chỉ ~5000 lần; một triệu lần chỉ đúng với vòng xuyên lục địa (~150 ms). Đây là phát hiện phụ ngoài khẳng định được giao, ghi để người sửa xem cùng."
+    }
+  ]
+}

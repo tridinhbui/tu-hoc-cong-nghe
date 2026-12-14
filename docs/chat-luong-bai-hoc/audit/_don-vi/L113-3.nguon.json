@@ -1,0 +1,25 @@
+{
+  "unit": "L113-3",
+  "claims": [
+    {
+      "slug": "dieu-khong-nen-dan-vao-o-tim-kiem",
+      "where": "realWorldExample.description",
+      "quote": "Năm 2023, nhân viên Samsung dán mã nguồn nội bộ và nội dung cuộc họp vào ChatGPT, sau đó công ty hạn chế dùng AI tạo sinh trên thiết bị công ty.",
+      "claim": "Năm 2023 nhân viên Samsung dán mã nguồn nội bộ và nội dung cuộc họp vào ChatGPT; sau đó Samsung hạn chế dùng AI tạo sinh trên thiết bị công ty.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.engadget.com/three-samsung-employees-reportedly-leaked-sensitive-data-to-chatgpt-190221114.html",
+          "trich": "check sensitive database source code for errors (Engadget, 7/4/2023, dẫn The Economist Korea)"
+        },
+        {
+          "url": "https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/",
+          "trich": "temporarily restricting the use of generative AI through company devices (TechCrunch, 2/5/2023)"
+        }
+      ],
+      "de_xuat": "Giữ nguyên nội dung; có thể gắn nguồn Engadget (4/2023) cho vụ rò rỉ và TechCrunch (5/2023) cho lệnh hạn chế. Chi tiết tuỳ chọn: lệnh áp dụng từ 1/5/2023, gồm cả thiết bị cá nhân dùng mạng nội bộ, và không chỉ ChatGPT mà cả Bing, Bard.",
+      "ghi_chu": "Hai trang đã mở trực tiếp bằng WebFetch. Engadget: ba lần rò rỉ (mã nguồn cơ sở dữ liệu, tối ưu mã, bản ghi cuộc họp để tạo biên bản). TechCrunch: hạn chế tạm thời từ 1/5/2023 trên thiết bị công ty. Lượt WebSearch đã hết hạn mức nên không tìm thêm nguồn khác (ví dụ Bloomberg)."
+    }
+  ]
+}

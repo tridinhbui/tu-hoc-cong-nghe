@@ -1,0 +1,190 @@
+{
+  "slug": "nhieu-dich-vu-nho-hay-mot-dich-vu-lon",
+  "id": 1032,
+  "unit": "L041-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "openingOptions[0]",
+      "quote": "Tăng, nếu năm phần vẫn hỏng cùng nhau",
+      "loai": "dap-an",
+      "vi_sao": "Điều kiện trong đáp án bị khoá bị đảo ngược. Nếu năm phần hỏng hoàn toàn cùng nhau thì xác suất có sự cố trong tháng bằng đúng xác suất của một phần (p); chính khi chúng hỏng ĐỘC LẬP thì xác suất có ít nhất một sự cố mới tăng lên 1-(1-p)^5 (1% → 4,9%, đã tính lại, đúng như practicePrompt). practicePrompt.explanation của chính bài viết 'chia nhỏ làm tăng xác suất có sự cố ở đâu đó' cho trường hợp độc lập, nên câu mở đầu dạy ngược với câu luyện tập. Bản EN (en:openingOptions[0] 'It goes up, if the five still fail together') mang cùng lỗi.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành dạng 'Tăng, vì giờ có năm chỗ có thể hỏng thay vì một, kể cả khi chúng độc lập' và viết lại explanation tách hai đại lượng: xác suất có sự cố ở đâu đó (tăng) và xác suất toàn hệ thống ngừng (chỉ giảm khi các phần độc lập và không gọi nối tiếp nhau). Sửa cả bản EN.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lý do kia đều đúng và đều là cách nó ẩn được.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều đúng, trong khi câu hỏi 'Vì sao không ai lường trước?' không giới hạn ở 'lý do gốc'. Người hiểu bài chọn 'Vì các bài kiểm thử đều chạy với dịch vụ danh tính hoạt động bình thường' bị chấm sai dù lời giải bảo phương án đó đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'Lý do GỐC khiến không ai lường trước là gì?' và viết lại ba nhiễu thành những giải thích thật sự sai (ví dụ nhầm nguyên nhân với triệu chứng), hoặc bỏ câu nhận 'đều đúng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Phải có cơ chế cho phép một phần tiếp tục chạy ở mức suy giảm khi phần khác ngừng",
+      "loai": "quiz",
+      "vi_sao": "Hỏng độc lập không đủ để giảm rủi ro: nếu mỗi yêu cầu phải đi qua các dịch vụ nối tiếp nhau thì các phần hỏng độc lập vẫn nhân độ sẵn sàng lại và hệ thống tệ đi (bài khi-nao-tach-dich-vu và loi-tung-phan-va-ngat-mach dạy đúng phép nhân này). Khả năng chạy tiếp khi phần khác ngừng là điều kiện cần thứ hai, và chính khối comparison của bài liệt kê nó ('mỗi phần chạy được khi phần khác ngừng') như một phần của 'Chia có ích'. Lời giải gọi nó là 'cách hiện thực hoá' là không đứng vững.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Các phần hỏng độc lập VÀ mỗi phần chạy tiếp được khi phần khác ngừng', hoặc thay nhiễu này bằng một sai lầm thật (ví dụ 'mỗi phần chạy ở một tiến trình riêng'). Thêm vào thân bài một đoạn phân biệt gọi nối tiếp với chạy song song.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Xác suất có ít nhất một cái hỏng trong tháng là bao nhiêu?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không hề có phép tính xác suất nào: không có 1-(1-p)^n, không phân biệt 'xác suất có sự cố ở đâu đó' với 'mức ảnh hưởng của mỗi sự cố'. Ý then chốt ấy chỉ xuất hiện trong practicePrompt.explanation, sau khi người học đã trả lời; câu mở đầu cũng dựa trên nó.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (sau heading đầu) một đoạn có con số: 5 phần × 1%/tháng độc lập → 4,9% có sự cố ở đâu đó, nhưng xác suất cả năm cùng ngừng chỉ còn 10^-10; còn nếu chung một phụ thuộc thì cả năm cùng ngừng với đúng xác suất của phụ thuộc đó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Chia nhỏ chỉ giảm rủi ro khi các phần hỏng độc lập với nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không định nghĩa 'rủi ro' là xác suất có sự cố, xác suất toàn hệ thống ngừng hay phạm vi ảnh hưởng, nên các câu chính (subtitle, keyIdea, closing) đúng theo nghĩa này và sai theo nghĩa kia - đây là gốc của lỗi ở câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Nói rõ ngay trong lead: rủi ro ở đây là xác suất phần lớn người dùng mất dịch vụ cùng lúc; chia nhỏ luôn làm tăng số sự cố nhỏ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].steps[0].detail",
+      "quote": "Mười hai dịch vụ đều gọi nó ở đầu mỗi request.",
+      "loai": "bien-tap",
+      "vi_sao": "Mâu thuẫn số liệu trong cùng một câu chuyện: realWorldExample và scenario nói mười một trong mười hai dịch vụ ngừng ('mà cả mười một đều gọi'), còn flow và scenario node a nói cả mười hai đều gọi dịch vụ danh tính và 'mười hai dịch vụ đỏ cùng lúc'.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số, hoặc giải thích vì sao dịch vụ thứ mười hai sống sót (ví dụ nó có bản lưu tạm) - chi tiết đó chính là bài học.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].hints[1]",
+      "quote": "Đặt NGUONG bằng 3, phần còn lại của mã đã đúng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập qua được bằng đổi một hằng số mà đề bài đã nói thẳng ('ÍT NHẤT 3'); toàn bộ phần đếm phụ thuộc chung - kỹ năng bài muốn luyện - đã viết sẵn trong starter. Đã chạy: starter in thiếu dòng 'vùng A', solution khớp expectedOutput.",
+      "nguon": null,
+      "de_xuat": "Để starter thiếu phần đếm (hoặc đếm sai, ví dụ đếm theo danh sách có lặp), để người học phải tự gom phụ thuộc chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Rủi ro giảm nhờ độc lập, không nhờ số lượng phần.",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng nguyên văn với keyTakeaways[0], và gần trùng diagram[3] 'Rủi ro giảm bằng độc lập, không bằng số lượng'; closing không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ nối với câu hỏi 'nếu thứ dùng chung ngừng thì bao nhiêu phần còn chạy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bốn nguồn phụ thuộc chung hay bị bỏ sót",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading; dưới heading thứ hai là cả callout về cái giá của việc chia, comparison, exercise, flow và scenario - nhiều ý không thuộc heading đó, nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước callout (ví dụ 'Cái giá đến ngay, lợi ích phải thiết kế') và trước flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Giảm năm lần",
+      "loai": "quiz",
+      "vi_sao": "13 ký tự cạnh hai phương án 84-88 ký tự, lệch xa dải ±20% (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Thêm phép tính sai sinh ra nó, ví dụ 'Giảm năm lần (= mỗi phần chỉ mang một phần năm rủi ro cũ)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].steps[2].detail",
+      "quote": "hai sự cố cùng lúc trở thành một sự cố kéo dài gấp đôi",
+      "loai": "bien-tap",
+      "vi_sao": "Trong flow này chỉ có một nguyên nhân gốc (dịch vụ xác thực chậm), nên câu 'hai sự cố cùng lúc' không khớp với câu chuyện đang kể.",
+      "nguon": null,
+      "de_xuat": "Viết lại: mười hai cảnh báo cùng lúc làm ba người trực mất thời gian phân loại trước khi thấy điểm chung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:duration",
+      "quote": "9 min",
+      "loai": "ban-dich",
+      "vi_sao": "Bản Việt ghi '13 phút', bản EN ghi '9 min'.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ thời lượng với bản Việt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: chỉ in xác thực 4/4 và đội trực 1 4/4, thiếu vùng A."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng expectedOutput ba dòng."
+    },
+    {
+      "where": "en:sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ, thiếu region A."
+    },
+    {
+      "where": "en:sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput bản EN."
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "1 - 0.99**5 = 0,04901 ≈ 4,9%; các phép tính trong nhiễu (5%, 1%, 0,2%) cũng đúng như ghi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "khi-nao-tach-dich-vu",
+      "noi_dung": "Bài kia tính độ khả dụng khi các dịch vụ hỏng độc lập nhưng gọi nối tiếp: chia nhỏ làm hệ thống tệ đi dù độc lập. Bài này coi độc lập là điều kiện đủ ('Các phần phải hỏng độc lập với nhau') và gạt khả năng chạy suy giảm sang vai 'cách hiện thực hoá'."
+    },
+    {
+      "slug": "loi-tung-phan-va-ngat-mach",
+      "noi_dung": "Bài kia dùng 0,9999 mũ 30 ≈ 99,7% để cho thấy phụ thuộc nối tiếp làm giảm độ sẵn sàng dù từng dịch vụ hỏng độc lập; mâu thuẫn với câu mở đầu và quiz[0] của bài này."
+    }
+  ],
+  "diem_manh": "Khái niệm phụ thuộc chung (kể cả đội trực) được minh hoạ bằng một câu chuyện sự cố cụ thể xuyên suốt flow, scenario và bài tập.",
+  "giong_van": "Câu ngắn, tự nhiên, ít thuật ngữ tự chế; nhưng thân bài mỏng, chỉ hai heading và lặp nguyên văn giữa closing với keyTakeaways."
+}

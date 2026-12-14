@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "dieu-phoi-xe-khi-hai-don-gap-cung-luc",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Đúng và phép tính quiz[2] khớp (105, 135, 75, 270), nhưng bài không có mã, không có prompt mẫu hay đầu ra AI mẫu; cơ chế chỉ dừng ở công thức lái + điểm dừng × thời gian và định nghĩa hạn cứng/mềm, còn kịch bản đưa giờ 11:20/12:40 mà không cho số để người học tự tính lại. Thân bài chỉ một heading, ý 'AI liệt kê, bạn quyết' lặp ở gần mọi trường, quiz phần lớn hỏi nguyên tắc với vài nhiễu gần như vô lý ('nhiều biểu tượng', 'không cần dữ liệu')."
+  }
+]

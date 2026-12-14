@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "nhan-mau-cho-email-de-nhin-la-biet",
+    "where": "practicePrompt.options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Cách đọc tự nhiên nhất của 'Xin chờ duyệt đơn' là câu mệnh lệnh lịch sự gửi tới người đọc: 'xin [bạn] chờ' việc duyệt đơn. Người phải chờ là bạn, nên 'Chờ người khác' đúng. Phương án A cũng đã tính đến chuyện 'bộ phận duyệt' ở bên nào. Lý do mà phương án nhiễu B đưa ra ('chữ duyệt thường đi với việc cần làm ngay') là lối suy đoán theo một chữ khoá, và chính bài này phản bác lối đó: nhánh s2 bỏ từ 'gấp' vì nó bắt nhầm, rồi chỉ giữ 'chờ xác nhận' khi thư đến từ ba nhà cung cấp chính. Bảng gợi ý trong aiLab cũng ghi 'chờ xác nhận' có thể bắt nhầm. Cả hai chỗ đều không dạy rằng 'chờ duyệt' từ khách thì gắn Gấp. Ở bài 1, 'Hoá đơn tháng 9 chờ xác nhận' là hoá đơn chờ chính bạn xác nhận: cụm từ khác, bộ nhóm khác (Cần làm, không phải Gấp), nên không mâu thuẫn. Vẫn còn một chút mơ hồ, vì đề không nói rõ ai duyệt, nên mức đúng là Low chứ không phải High.",
+    "bang_chung": "Chép từ lib/lessons-data/nhan-mau-cho-email-de-nhin-la-biet.json. Nhánh s2: 'Bạn thấy từ khoá \"gấp\" bắt cả thư quảng cáo... chỉ giữ thư từ ba nhà cung cấp chính có chữ \"chờ xác nhận\"'. Bảng aiLab: '\"chờ xác nhận\" | đơn cần trả lời | bản tin có cụm này'. Bài 1 (hop-thu-dau-tuan-loc-ra-viec-that.json): 'Hoá đơn chờ xác nhận là việc phải làm, nên đúng nhóm là Cần làm'."
+  },
+  {
+    "slug": "quy-tac-hop-thu-tu-cau-noi-thuong",
+    "where": "quiz[5].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu này đứng đó để bác phương án D ('HOẶC chỉ dùng cho người gửi'). Nó nói về logic: cả HOẶC lẫn VÀ đều áp dụng được cho mọi trường của thư, chứ không nói mọi ứng dụng thư đều cho nối HOẶC giữa hai trường khác nhau trong một quy tắc. Ngay cả ở Exchange/Outlook vẫn có HOẶC trên trường tiêu đề, nội dung và người gửi: một điều kiện có nhiều giá trị là HOẶC, và có điều kiện SubjectOrBodyContainsWords. Bài học không gắn với ứng dụng thư nào. Gmail làm được quy tắc HOẶC giữa hai trường khác nhau (người audit cũng thừa nhận), còn Outlook đạt cùng kết quả bằng hai quy tắc. Đáp án được chấm vẫn đúng và không người học hiểu bài nào bị chấm sai. Ghi thêm một câu về Outlook có thể làm bài tốt hơn, nhưng đó không phải lỗi mức High.",
+    "bang_chung": "https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/mail-flow-rules : 'Multiple conditions | AND'; 'One condition with multiple values | OR' (đây là quy tắc vận chuyển, trang ghi 'similar to the Inbox rules'). https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/new-inboxrule : 'looks for the specified words or phrases in the Subject field or body of messages'. Lượt này đã hết hạn mức WebSearch nên không tra thêm được trang nào của Outlook nói thẳng về Inbox rule."
+  }
+]

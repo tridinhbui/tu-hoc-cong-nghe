@@ -1,0 +1,57 @@
+{
+  "unit": "L145-1",
+  "claims": [
+    {
+      "slug": "bang-tong-hop-pivot-tra-loi-cau-doanh-thu-theo-thang-theo-nhom",
+      "where": "realWorldExample.description",
+      "quote": "Sau khi dựng bảng tổng hợp một lần, chị chỉ cần dán thêm dòng mới và bấm làm mới.",
+      "claim": "Sau khi dựng pivot một lần, dán thêm dòng mới rồi làm mới là pivot tự gồm các dòng đó.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576",
+          "trich": "rows added to a table are included automatically in the PivotTable when you refresh"
+        },
+        {
+          "url": "https://support.google.com/docs/answer/1272900",
+          "trich": "click Select data range"
+        }
+      ],
+      "de_xuat": "Nói rõ điều kiện: 'Vì chị để dữ liệu nguồn dạng Table (Excel) hoặc chọn cả cột (Google Sheets), chị chỉ cần dán thêm dòng mới và bấm làm mới.' Cách khác: thêm một câu rằng nếu nguồn là vùng cố định thì phải sửa vùng dữ liệu (Change Data Source / Select data range).",
+      "ghi_chu": "Trang Microsoft nói chỉ dòng thêm vào Table mới tự vào pivot khi làm mới; với vùng thường thì phải đổi nguồn hoặc dùng named range động. Trang Google không nói dòng thêm dưới vùng gốc có tự vào hay không, chỉ chỉ cách chỉnh vùng. Như vậy câu trong bài chỉ đúng có điều kiện. Chính bài học có chỗ khác viết 'vùng dữ liệu... đôi khi vẫn dừng ở dòng cũ', nên câu chuyện minh hoạ đang mâu thuẫn với bài."
+    },
+    {
+      "slug": "bang-tong-hop-pivot-tra-loi-cau-doanh-thu-theo-thang-theo-nhom",
+      "where": "quiz[4].explanation",
+      "quote": "Pivot chỉ cộng đúng những dòng nằm trong vùng bạn chọn và có đủ giá trị ở cột dùng để gom.",
+      "claim": "Dòng có ô trống ở cột hàng/cột của pivot bị loại khỏi phép cộng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.microsoft.com/en-us/office/design-the-layout-and-format-of-a-pivottable-a9600265-95bf-4900-868e-641133c05a80",
+          "trich": "To change the display of empty cells, select the For empty cells show"
+        }
+      ],
+      "de_xuat": "Nếu xác minh được (dự kiến là đúng): sửa thành 'Pivot chỉ cộng những dòng nằm trong vùng bạn chọn; dòng trống ở cột dùng để gom không biến mất mà dồn vào một mục (blank)/hàng không tên, dễ bị bỏ qua hoặc bị lọc mất'. Câu hỏi quiz về tổng thấp vẫn giữ được, vì nguyên nhân 'vùng chưa phủ hết' là đúng.",
+      "ghi_chu": "Hai trang chính thức đã mở (Microsoft: Create a PivotTable; Design the layout and format) không nói gì về cách hiện ô trống trong trường hàng/cột. Hạn mức WebSearch của lượt này đã hết nên không tìm thêm được. Theo hiểu biết chung chưa có nguồn đối chiếu: Excel gom các ô trống thành mục '(blank)', Google Sheets thành một hàng không nhãn, và cả hai vẫn tính vào Grand Total trừ khi bị lọc. Nếu đúng vậy thì vế 'có đủ giá trị ở cột dùng để gom' là sai (Medium). Cần xác minh trước khi sửa."
+    },
+    {
+      "slug": "pivot-dem-tren-du-lieu-thieu-o-trong-dem-thieu-dong",
+      "where": "explanation",
+      "quote": "Pivot chỉ đếm những dòng nằm trong vùng chọn và có giá trị ở cột dùng để gom. Vùng chọn dừng sớm, hoặc ô trống ở cột nhóm hay cột ngày, làm dòng đó biến mất khỏi bảng mà không báo gì.",
+      "claim": "Dòng có ô trống ở cột gom biến mất khỏi pivot và không được đếm vào tổng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576",
+          "trich": "have any blank rows or columns"
+        }
+      ],
+      "de_xuat": "Nếu xác minh được: đổi thành 'ô trống ở cột gom dồn các dòng đó vào một mục (blank)/hàng không tên, dễ bị lọc mất hoặc bị bỏ qua khi đọc; còn đếm theo cột có ô trống (COUNT/COUNTA của cột đó) thì bỏ qua ô trống'. Viết cho khớp với realWorldExample của chính bài, vốn đã nói 'xếp chúng vào một hàng trống hoặc bỏ đi tuỳ cách dựng'.",
+      "ghi_chu": "Trang Microsoft chỉ dặn dữ liệu nguồn không nên có dòng/cột trống, chứ không nói pivot hiện ô trống ở trường hàng ra sao. Không mở được nguồn chính thức nào về mục '(blank)'; hạn mức WebSearch của lượt đã hết. Theo hiểu biết chung chưa có nguồn: Excel PivotTable giữ các dòng đó thành mục '(blank)' và vẫn tính vào tổng, nên 'biến mất khỏi bảng' chỉ đúng khi mục (blank) bị lọc. Ngược lại, đếm theo một trường giá trị có ô trống thì đúng là bỏ qua ô trống. Trong cùng bài, explanation mâu thuẫn với realWorldExample."
+    }
+  ]
+}

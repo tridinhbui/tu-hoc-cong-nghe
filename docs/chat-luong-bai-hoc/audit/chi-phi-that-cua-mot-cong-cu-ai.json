@@ -1,0 +1,127 @@
+{
+  "slug": "chi-phi-that-cua-mot-cong-cu-ai",
+  "id": 2256,
+  "unit": "L107-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].params[0].label",
+      "quote": "Phút tự làm nhưng AI làm thay, mỗi việc",
+      "loai": "ky-thuat",
+      "vi_sao": "Biểu đồ chỉ có hai thanh trượt theo việc (tk, kl) và series ròng là x*(tk-kl)-cp, nên tk phải là phút tiết kiệm SAU khi trừ phút soạn với AI. Nhãn lại đọc như 'phút tự làm', và application bảo người học ghi ba con số rồi kéo thanh trượt: ai nhập 30 phút tự làm sẽ nhận ròng 10 x (30 - 10) = 200 thay vì 80 phút - đúng sai lầm mà quiz[0] gọi là '20 phút (= 30 - 10, chỉ trừ thời gian kiểm lại)'. Công cụ của chính bài dẫn người học tới con số thổi phồng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành 'Phút tiết kiệm trước khi kiểm lại (tự làm trừ phút soạn với AI), mỗi việc', hoặc tách thành hai tham số tự làm và soạn với AI và đổi expr tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "Tiền: phí công cụ, quy ra phút làm việc của bạn nếu cần so sánh.",
+      "loai": "su-pham",
+      "vi_sao": "Công thức trong summary và biểu đồ đều trừ 'chi phí quy ra phút', nhưng bài không bao giờ nói cách quy (phí tháng chia cho chi phí một phút công của bạn). Người học không có cách tính tham số cp của chính biểu đồ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu có ví dụ số: phí 500.000 đ/tháng, một giờ công 100.000 đ thì phí tương đương 5 giờ/tháng, khoảng 75 phút/tuần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Rủi ro: một lỗi lọt qua có thể tốn hơn cả giờ tiết kiệm được.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa 'tiền, thời gian và rủi ro' nhưng rủi ro chỉ được nêu, không có cách đưa vào phép tính (xác suất lỗi lọt x chi phí một lỗi, hoặc ít nhất là tăng thời gian kiểm theo hậu quả). quiz[3] và quiz[4] hỏi về rủi ro và thời gian kiểm theo hậu quả, mà thân bài chỉ có một dòng trong list này cùng keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau list giải thích vì sao việc có hậu quả lớn cần phút kiểm lớn hơn và cách ghi rủi ro vào đề xuất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Đo phút tự làm một việc lặp lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Quy trình bốn bước lặp gần nguyên văn ở diagram, list này, summary.action và application; list đứng ngay trước closing nên thành hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list cuối hoặc thay bằng một paragraph nói điều diagram chưa nói (đo lặp lại vì sao, lấy trung bình thế nào).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba khoản cần cộng vào",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading và là một nhãn; đọc riêng heading không ra dàn ý lập luận. Phần chart, aiLab, comparison, scenario nối nhau không có đoạn chuyển.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề, ví dụ 'Con số đẹp thiếu một khoản: phút kiểm lại' và 'Một lần đo chưa phải con số'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Vì sếp thích thấy con số lớn hơn khi cộng thêm nhiều mục chi phí",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (luật 3): không ai nghĩ cộng thêm chi phí để số lớn hơn; tương tự 'giờ làm thêm được trả lương' ở cùng câu và 'đồng nghiệp học được cách làm của bạn' ở quiz[3] bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Không cần, vì thời gian kiểm lại đã nằm trong phút làm với AI' hoặc 'Chỉ cần kiểm lần đầu, các lần sau AI đã quen việc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Anh nên chia cho 7 ngày thay vì tính theo tuần để số nhỏ đi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, bị loại ngay, làm câu luyện tập thành ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Thiếu chi phí công cụ, còn thời gian kiểm lại thì không đáng kể với email'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "8 phút (= 30 - 12 - 10)",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 23 ký tự giữa ba nhiễu 47-52 ký tự (luật 6): nhiễu mang chú thích sai lầm dài hơn hẳn nên đáp án ngắn nhất lộ ra.",
+      "nguon": null,
+      "de_xuat": "Rút chú thích nhiễu hoặc ghi đáp án '8 phút (= 30 - 12 - 10, trừ cả soạn lẫn kiểm)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Đánh giá ba expr ở mọi tổ hợp min/max/value của tk, kl, cp và x=0, x=20 bằng python: không lỗi, không chia; hòa vốn mặc định x = 30/(25-10) = 2."
+    },
+    {
+      "where": "quiz[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "30-12-10=8, 30-12=18, 30-10=20, 12+10=22 đúng như chú thích từng phương án."
+    },
+    {
+      "where": "sections[6] aiLab.responses[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "10x(30-12)=180, 10x10=100, ròng 80; khớp realWorldExample 10 x (30 - 22) = 80."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một ví dụ số xuyên suốt (30/12/10 phút, 10 lần/tuần) được dùng nhất quán ở realWorldExample, quiz, aiLab và scenario, với nhiễu số mang đúng phép tính sai.",
+  "giong_van": "Câu ngắn, tự nhiên, hướng vào việc thật của người học; nhưng chỉ một heading nhãn và quy trình bốn bước lặp ở nhiều trường làm bài nghe như danh sách hơn là lập luận."
+}

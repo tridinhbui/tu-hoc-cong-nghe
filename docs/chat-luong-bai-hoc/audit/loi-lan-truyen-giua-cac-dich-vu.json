@@ -1,0 +1,149 @@
+{
+  "slug": "loi-lan-truyen-giua-cac-dich-vu",
+  "id": 173,
+  "unit": "L012-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[0].text",
+      "quote": "Trong hệ thống một khối, một phần chậm thì phần đó chậm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai về đúng cơ chế bài dạy: trong một ứng dụng một khối, mọi endpoint dùng chung bể luồng xử lý và bể kết nối cơ sở dữ liệu, nên một truy vấn hay một lượt gọi ra ngoài chậm giữ luồng và làm cả ứng dụng ngừng phục vụ - đây là sự cố kinh điển của monolith. Câu mở bài dạy người học rằng monolith tự cách ly, điều ngược với thực tế.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"Trong hệ thống một khối, một phần chậm vẫn có thể giữ hết luồng chung; trong hệ thống nhiều dịch vụ, cơ chế ấy nhảy qua ranh giới dịch vụ và khó nhìn thấy hơn.\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao đợt gọi lại đồng loạt lại làm dịch vụ sập lần thứ hai?",
+      "loai": "quiz",
+      "vi_sao": "Đợt gọi lại đồng loạt, thử lại và lượng ngẫu nhiên (jitter) chỉ xuất hiện ở closing và realWorldExample; thân bài không dạy. Bài dạy thử lại (gioi-han-tan-suat-va-thu-lai, id 275) nằm ở lộ trình khác nên không chắc người học đã gặp.",
+      "nguon": null,
+      "de_xuat": "Chuyển nội dung closing thành paragraph trong thân bài (thay 1 đổi 1 khối comparison, khối này lặp ý list), hoặc đổi câu quiz sang ý đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[1]",
+      "quote": "Đó là lý do cụ thể nhất cho việc cơ chế thử lại phải có lượng ngẫu nhiên trong khoảng chờ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lượng ngẫu nhiên chỉ trải các lượt thử lại đang đồng bộ; nó không làm vơi lượng yêu cầu bị dồn, nên một mình nó không ngăn được lần sập thứ hai. Cách chặn chuẩn là giãn dần (exponential backoff), giới hạn số lần/ngân sách thử lại và cắt tải (load shedding) khi vừa hồi phục. Quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Nêu đủ: giãn dần + ngẫu nhiên + giới hạn thử lại, và dịch vụ vừa hồi phục nên nhận tải tăng dần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "còn cách ly tài nguyên làm được ngay trên hệ thống hiện tại",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là \"hiệu quả nhất\" nhưng lời giải chọn theo tiêu chí khác (làm được ngay) và tự nhận giảm phụ thuộc là \"hướng đúng về lâu dài\". Bài cũng tự mâu thuẫn về lớp quyết định: comparison nói cách ly tài nguyên \"Chặn đúng đường lan truyền\", còn gợi ý bài tập nói \"Thời gian chờ ngắn mới chặn đúng đường lan\".",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Cách nào chặn được lan truyền ngay trên hệ thống hiện tại?\" và thống nhất lời giữa comparison và hints[1]: thời gian chờ giới hạn thời gian giữ, cách ly giới hạn số lượng bị giữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì dịch vụ vừa khởi động lại chưa kịp nạp bộ nhớ đệm nên xử lý chậm hơn bình thường",
+      "loai": "quiz",
+      "vi_sao": "Bộ nhớ đệm nguội đúng lúc lượng yêu cầu dồn về là một nguyên nhân thật, thường đi cùng đợt gọi lại đồng loạt; phương án không sai trong bối cảnh câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một hiểu lầm thật, ví dụ \"Vì dịch vụ chưa sửa được lỗi gốc nên hỏng lại theo đúng cách cũ\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Cách ly tài nguyên: mỗi phụ thuộc có bể luồng riêng.",
+      "loai": "bien-tap",
+      "vi_sao": "Mọi thuật ngữ chuẩn đều chỉ có bản Việt tự đặt: cầu dao ngắt mạch (circuit breaker), cách ly tài nguyên (bulkhead), bể luồng (thread pool), thời gian chờ (timeout), đợt gọi lại đồng loạt (retry storm/thundering herd), lượng ngẫu nhiên (jitter). Người học không tra được tài liệu hay cấu hình thư viện bằng các từ này.",
+      "nguon": null,
+      "de_xuat": "Kèm từ gốc ở lần xuất hiện đầu của mỗi thuật ngữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Cầu dao ngắt mạch: ngừng gọi hẳn khi lỗi liên tiếp, để không giữ luồng cho một thứ đằng nào cũng hỏng.",
+      "loai": "su-pham",
+      "vi_sao": "Cầu dao chỉ được nêu một dòng: không có ba trạng thái đóng/mở/nửa mở, không nói khi nào nó thử gọi lại, nên người học không biết nó tự đóng lại thế nào. Cơ chế chỉ nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Làm giàu mục list hoặc thay comparison (lặp ý list) bằng paragraph giải thích vòng trạng thái của cầu dao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Cơ chế",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề (chuẩn mục 2 luật 2); cùng với \"Ba lớp chặn\", đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: \"Chờ cũng tiêu luồng, nên chậm ở dưới thành cạn ở trên\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Mỗi yêu cầu đang chờ chiếm một luồng hoặc một kết nối. Dịch vụ ở dưới chậm gấp mười lần nghĩa là các luồng ở trên bị giữ lâu gấp mười lần",
+      "loai": "bien-tap",
+      "vi_sao": "Callout chép gần nguyên văn lời giải câu mở đầu (explanation); closing chép lại realWorldExample; ý \"thời gian chờ để bảo vệ dịch vụ gọi\" lặp ở list, quiz[3].explanation, keyTakeaways và scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại explanation của câu mở đầu để nó thêm một góc (ví dụ con số: 50 yêu cầu/giây × 5 giây = 250 luồng) thay vì chép callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Vẽ chuỗi phụ thuộc giữa các dịch vụ của bạn và đánh dấu dịch vụ nằm sâu nhất. Đó là nơi bắt đầu điều tra khi nhiều thứ cùng báo đỏ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Dịch vụ sâu nhất trong đồ thị có thể đang khoẻ; quy tắc đúng là đi theo chuỗi phụ thuộc xuống dịch vụ sâu nhất đang chậm/lỗi (practicePrompt nói đúng hơn vì giới hạn trong ba dịch vụ báo đỏ). Quá đơn giản hoá có thể dẫn người trực vào chỗ không có vấn đề.",
+      "nguon": null,
+      "de_xuat": "\"…đánh dấu thứ tự phụ thuộc. Khi nhiều thứ cùng đỏ, bắt đầu ở dịch vụ sâu nhất trong số đang đỏ, và xác nhận bằng độ trễ của lượt gọi xuống nó.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt như mong đợi: B chậm 5.0s cho 250/100 luồng bận - cạn."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in đúng expectedOutput (5, 25, 25 luồng). Tăng so_luong lên 300 như gợi ý 2 không qua vì đầu ra in /100."
+    },
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "r*x, r*min(x,t), n hữu hạn ở cả hai đầu thanh trượt; mô hình số luồng bận = tốc độ × thời gian chờ đúng (định luật Little, không được nêu tên)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế cạn luồng được cho thấy bằng số: bài tập và biểu đồ có thanh trượt làm thấy trực tiếp thời gian chờ chặn số luồng bận còn tăng luồng chỉ dời điểm cạn.",
+  "giong_van": "Câu gọn và có lập luận, nhưng heading là nhãn, thuật ngữ chuẩn bị dịch tự chế không kèm từ gốc, và closing đưa khái niệm mới rồi đem ra hỏi."
+}

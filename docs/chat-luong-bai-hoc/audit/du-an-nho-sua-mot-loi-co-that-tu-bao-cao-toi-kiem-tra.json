@@ -1,0 +1,106 @@
+{
+  "slug": "du-an-nho-sua-mot-loi-co-that-tu-bao-cao-toi-kiem-tra",
+  "id": 2574,
+  "unit": "L139-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "một trang web có một từ gõ sai làm nút bấm không hiện thông báo",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô phỏng fix-bug (lib/tools/editor/engine.ts) không có nút bấm nào: lỗi là dòng consle.log(\"Page loaded:\", ...) chạy ngay khi tải trang, và \"thông báo\" chỉ là một dòng log trong console. Lời dẫn, realWorldExample và scenario (s2: \"báo chữ 'consle is not defined' khi bấm nút\") mô tả một lỗi khác với lỗi người học thực sự gặp trong sim, nên bước \"tái hiện bằng cách bấm nút\" không làm được.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời dẫn khớp với sim: \"trang báo lỗi consle is not defined trong console ngay khi tải, và dòng log không hiện\", hoặc dùng mission có nút (button-log).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Bài sau sẽ nói cách nhận ra lúc cần gọi người.",
+      "loai": "su-pham",
+      "vi_sao": "Bài kế tiếp (2575, Bài 16) là \"Lỗi chỉ thỉnh thoảng mới xuất hiện\"; nội dung gọi người nằm ở bài 2577 (Bài 18, khi-nao-nen-dung-thu-nua-va-khi-nao-goi-nguoi).",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Bài 18 của chặng sẽ nói...\" hoặc bỏ câu tham chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].task",
+      "quote": "Mở script.js, tìm từ gõ sai 'consle', sửa lại đúng rồi chạy index.html để kiểm tra.",
+      "loai": "quiz",
+      "vi_sao": "Khối thực hành duy nhất đưa sẵn đáp án (từ sai và chỗ sai) và chỉ luyện bước \"sửa một chỗ, chạy lại\". Bài tự xưng là dự án đi trọn sáu bước nhưng không bước nào khác (tái hiện, lưu bản có ngày, hỏi AI, ghi nhật ký) được luyện hay kiểm.",
+      "nguon": null,
+      "de_xuat": "Để người học tự tìm lỗi từ thông báo trong console, và thêm vào nhiệm vụ một bước lưu bản sao và ghi nhật ký ba dòng (hoặc kèm một khối cho nhập nhật ký ở cuối).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps",
+      "quote": "Dán lỗi, nhờ giải thích trước rồi mới xin cách sửa.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một paragraph; sáu bước được nêu dưới dạng flow với detail một câu, không giải thích vì sao thứ tự đó (vì sao lưu trước khi hỏi, vì sao kiểm lại phải là tái hiện đúng các bước cũ). Lý do nằm rải trong lời giải quiz chứ không trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau flow nói hệ quả khi bỏ từng bước (bỏ tái hiện thì không biết khi nào lỗi hết, bỏ lưu thì không quay lại được) - chính các lời giải quiz đang nói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].lines",
+      "quote": "Tái hiện, lưu, hỏi, thử từng chỗ, kiểm lại, ghi sổ.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng chuỗi sáu bước xuất hiện ở diagram, flow, keyTakeaways[0], summary.formula, application.message và closing[0]; closing không thêm góc nhìn nào. whyItMatters và lead cũng cùng ý \"bốn bài trước là bốn mảnh\".",
+      "nguon": null,
+      "de_xuat": "Để closing nói điều bài chưa nói, vd. bước nào hay bị bỏ nhất khi sốt ruột và cái giá của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khoảnh khắc: một lỗi nhỏ có thật",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài có đúng một heading, dạng nhãn; các khối sim, flow, callout, scenario đứng liền nhau không có đoạn nối, nên không có mạch lập luận đọc được từ heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho từng phần (vd. \"Tái hiện trước, vì nó là cách duy nhất biết lỗi đã hết\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Bước đầu tiên của một vòng sửa lỗi nên là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu này trùng ý câu mở đầu (thứ tự: tái hiện trước); năm câu quiz đều là nhớ quy trình, không câu nào cho một tình huống cần chẩn đoán (vd. đọc thông báo lỗi để biết sửa chỗ nào).",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng câu đọc thông báo \"consle is not defined\" và hỏi chỗ cần sửa hoặc thông tin nào cần đưa cho AI.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đọc lib/tools/editor/missions.ts (fix-bug) và engine.ts: script.js có consle.log lúc tải trang, mission đạt khi không còn consle và lần chạy index.html có log, không lỗi. Không có nút bấm."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario đi đúng vòng sửa lỗi và mỗi nhánh sai cho thấy một hậu quả cụ thể (sửa ba chỗ một lượt không biết chỗ nào có tác dụng).",
+  "giong_van": "Rõ và ngắn, nhưng mỏng: một heading, một paragraph, chuỗi sáu bước nhắc lại ở sáu chỗ."
+}

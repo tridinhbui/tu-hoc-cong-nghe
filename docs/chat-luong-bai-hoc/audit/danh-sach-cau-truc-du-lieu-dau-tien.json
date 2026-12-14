@@ -1,0 +1,142 @@
+{
+  "slug": "danh-sach-cau-truc-du-lieu-dau-tien",
+  "id": 8,
+  "unit": "L001-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Danh sách khác tập hợp ở điểm nào?",
+      "loai": "quiz",
+      "vi_sao": "Tập hợp (không giữ thứ tự, tự loại trùng, kiểm tra thuộc nhanh) không được dạy trong thân bài: chỉ xuất hiện ở closing[0] và keyTakeaways[4]. Người học bị hỏi một khái niệm chỉ đọc được qua lời giải sau khi trả lời.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn về set trong thân bài (sau khối chi phí thao tác: 'tìm khi chưa sắp xếp phải duyệt tuần tự — tập hợp là lối tắt nếu bạn chỉ hỏi có/không') hoặc thay câu quiz bằng câu về nội dung đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Ở bài về biến, bạn học rằng phép gán chép giá trị và hai biến không liên hệ với nhau. Với danh sách thì khác",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong Python phép gán không bao giờ chép dữ liệu: mọi tên đều trỏ tới đối tượng, kể cả số. Khác biệt thật là danh sách sửa được tại chỗ (mutable) còn số và chuỗi thì không, chứ không phải 'dữ liệu phức hợp' (tuple là phức hợp nhưng bất biến). Mô hình 'ngoại lệ' cho dự đoán hành vi đúng ở mức bài này, nhưng không nói rõ là mô hình đơn giản hoá, nên sẽ vỡ khi người học gặp tuple chứa list hoặc truyền danh sách vào hàm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nói giới hạn: 'Thật ra Python luôn gán bằng cách trỏ; với số và chuỗi bạn không thấy khác biệt vì chúng không sửa tại chỗ được. Danh sách sửa được, nên hai tên lộ ra là cùng một thứ.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Nhưng nếu phần tử bản thân là dữ liệu phức hợp thì cả hai vẫn trỏ tới cùng những phần tử đó.",
+      "loai": "su-pham",
+      "vi_sao": "Sao chép nông/sâu được hỏi ở quiz[1] và scenario nhưng chỉ được nêu bằng lời: không có đoạn mã nào cho thấy .copy() trên danh sách lồng vẫn dùng chung phần tử con, và bài không nói cách sao chép sâu trong Python (copy.deepcopy).",
+      "nguon": null,
+      "de_xuat": "Mở rộng khối mã sections[7] thêm ba dòng với danh sách lồng: a = [[1], [2]]; b = a.copy(); b[0].append(9); print(a)  # → [[1, 9], [2]], rồi nêu copy.deepcopy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Sao chép nông cho bạn một danh sách mới, nên thêm hay xoá phần tử không ảnh hưởng bản gốc.",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải chép gần nguyên văn sections[6].left.text; quiz[0].explanation chép lại sections[2] ('độ dời so với vị trí đầu'); whyItMatters và lead dùng cùng chuỗi 'danh sách người dùng, dòng trong tệp, kết quả trả về từ mạng'. Lặp ý giữa các trường.",
+      "nguon": null,
+      "de_xuat": "Cho lời giải thêm góc mới (vd. vì sao 'chạy nhanh hơn nhưng giống hệt' sai) và viết lại whyItMatters khác lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Thêm phần tử vào cuối danh sách so với chèn vào đầu, cái nào tốn kém hơn?",
+      "loai": "quiz",
+      "vi_sao": "Bài có ba khối mã Python và một exercise nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1). Câu mở đầu về b = a là câu dự đoán nhưng không có mã.",
+      "nguon": null,
+      "de_xuat": "Thêm câu có mã trong rào ```: gio = ['a']; x = gio; x.append('b'); y = gio.copy(); y.append('c'); print(gio) — nhiễu là ['a'], ['a','b','c'], ['a','c'].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].text",
+      "quote": "chọn sai thao tác là chênh nhau giữa một giây và mười phút",
+      "loai": "ky-thuat",
+      "vi_sao": "Đo bằng CPython: 100.000 lần insert(0) mất 1,4 giây, 300.000 lần mất 12,4 giây, còn append mất 0,003–0,011 giây. Ở 'hàng trăm nghìn phần tử' chênh lệch là phần trăm giây so với vài giây, không phải một giây so với mười phút.",
+      "nguon": null,
+      "de_xuat": "Dùng con số đo được: 'với 300.000 phần tử, chèn đầu mất khoảng 12 giây, thêm cuối chưa tới 0,02 giây'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].hints[0]",
+      "quote": "làm các phần tử sau dịch xuống",
+      "loai": "bien-tap",
+      "vi_sao": "Gợi ý ở đây và practicePrompt.explanation ('dịch lên') mô tả cùng một hiện tượng bằng hai chiều ngược nhau, cũng như bài vòng lặp trước. Người mới dễ hiểu là hai chuyện khác nhau.",
+      "nguon": null,
+      "de_xuat": "Thống nhất 'dịch về trước một chỉ số' ở cả hai bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:sections[12].steps[0].label",
+      "quote": "gio_hang = [\"bút\", \"vở\"]",
+      "loai": "ban-dich",
+      "vi_sao": "Khối flow ở bản EN giữ nguyên tên biến và chuỗi tiếng Việt (gio_hang, ban_sao, ban_that, \"thước\", \"tẩy\") ở mọi label, trong khi khối mã EN sections[7] ngay trước đã đổi thành cart/alias/real_copy; detail EN còn nói 'shows the ruler' cạnh label 'thước'. Người đọc EN thấy hai ví dụ không khớp nhau.",
+      "nguon": null,
+      "de_xuat": "Dịch label flow theo đúng tên trong mã EN: cart = [\"pen\", \"notebook\"], alias = cart, alias.append(\"ruler\"), real_copy = cart.copy(), real_copy.append(\"eraser\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[3] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In 7, 6, 6, 5; diem[5] đúng là IndexError."
+    },
+    {
+      "where": "sections[7] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In ['bút','vở','thước'] hai lần rồi ['bút','vở','thước','tẩy'], khớp flow sections[12]."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mô tả: ['DH01','DH02','DH03','HUY'], Còn lại: 4 — sót đúng một đơn, không lỗi."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput."
+    },
+    {
+      "where": "en:sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput EN; starter EN trượt (còn 'CANCEL')."
+    },
+    {
+      "where": "en:sections[7] code",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng ba danh sách tiếng Anh."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lý do chỉ số bắt đầu từ 0 và cơ chế 'hai tên một danh sách' được giải thích rồi minh hoạ bằng mã chạy được và flow từng bước đúng với mã.",
+  "giong_van": "Rõ, nối với bài trước bằng nội dung thật; nhưng whyItMatters/lead và các lời giải quiz chép lại thân bài."
+}

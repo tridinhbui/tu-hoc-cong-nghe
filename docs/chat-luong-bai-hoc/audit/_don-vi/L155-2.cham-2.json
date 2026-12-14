@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "sao-luu-quy-tac-ba-ban-hai-noi-mot-noi-xa",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Không có lỗi sai, khoá đáp án đúng ở cả 7 câu, nhưng bài mỏng: chỉ một heading, cơ chế (hỏng độc lập, đồng bộ lan cả thao tác xoá, khoảng cách sao lưu = mất tối đa) chỉ nêu một bước; list và flow lặp nhau, ý 'cách nhau bao lâu thì mất bấy nhiêu' lặp ở bốn trường. Có mâu thuẫn nhẹ: feynman và flow coi 'thư mục đồng bộ' là bản sao lưu ngay sau callout 'Đồng bộ không phải sao lưu'; ổ rời cắm thường trực cũng bị ransomware mã hoá mà bài không nói; 'kho chung trên mạng' thay cho cloud, không nêu công cụ thật nào."
+  }
+]

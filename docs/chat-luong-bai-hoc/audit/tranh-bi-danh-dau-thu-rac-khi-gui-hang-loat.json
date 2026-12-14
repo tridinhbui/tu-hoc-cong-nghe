@@ -1,0 +1,135 @@
+{
+  "slug": "tranh-bi-danh-dau-thu-rac-khi-gui-hang-loat",
+  "id": 2497,
+  "unit": "L131-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Kiểm nội dung và cách gửi trước là việc bạn tự làm được ngay.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài đặt dấu hiệu nội dung (viết hoa, dấu chấm than, nhiều link) làm trọng tâm và việc kiểm đầu tiên, còn xác thực người gửi chỉ là 'từ mới' rồi đẩy cho IT (sections[5]), và flow soát thư (sections[4]) không có bước nào về nó. Bộ lọc hiện nay dựa chủ yếu vào xác thực tên miền (SPF/DKIM/DMARC), uy tín người gửi và tỷ lệ bị báo thư rác; Gmail từ 2024 yêu cầu mọi người gửi có SPF hoặc DKIM, người gửi số lượng lớn cần cả DMARC và huỷ đăng ký một chạm. Người học sửa xong tiêu đề và link nhưng gửi từ tên miền chưa khai (hoặc BCC từ hộp thư cá nhân) vẫn vào thư rác. Bài 2587 của chính kho dạy xác thực là 'nguyên nhân thường gặp nhất'.",
+      "nguon": null,
+      "de_xuat": "Thêm bước 'Người gửi đã được xác thực chưa (hỏi IT/đọc hướng dẫn dịch vụ: SPF, DKIM, DMARC)' vào flow sections[4], giữ tên thuật ngữ gốc trong paragraph sections[5], và sửa explanation để nói nội dung là phần bạn tự sửa được, không phải yếu tố nặng nhất.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Bạn gửi bản tin cho 100 khách và chỉ 12 người mở. Nhiều thư có thể đã vào mục thư rác. Bạn kiểm điều gì đầu tiên?",
+      "loai": "ky-thuat",
+      "vi_sao": "Dùng tỷ lệ mở làm dấu hiệu thư vào thư rác mà không nói giới hạn: theo dõi lượt mở không tin cậy (Apple Mail Privacy Protection tải trước ảnh nên thổi phồng lượt mở, nhiều hộp thư chặn ảnh nên làm hụt), và 12% có thể là mức bình thường. Kịch bản bad1 lặp lại cùng giả định.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: tỷ lệ mở chỉ là gợi ý; muốn biết thư vào đâu thì gửi thử hoặc xem báo cáo của dịch vụ gửi thư.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "gửi dồn cùng lúc còn dễ bị nghi hơn",
+      "loai": "ky-thuat",
+      "vi_sao": "Với 100 thư, gửi trong một phút gần như không phải tín hiệu lọc; tốc độ/đột biến khối lượng chỉ đáng kể ở quy mô lớn hoặc IP/tên miền mới. Bảng feynman cũng liệt 'gửi hàng loạt' là dấu hiệu đáng ngờ trong khi cả bài là về gửi hàng loạt.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế này khỏi explanation hoặc nói rõ 'ở quy mô hàng nghìn thư, với tên miền mới'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Mở trang hướng dẫn của dịch vụ thư bạn dùng, kiểm các yêu cầu với người gửi.",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu quyết định thực tế nhất của người học: gửi 100 thư bằng BCC từ hộp thư cá nhân hay qua một dịch vụ gửi thư hàng loạt - thứ quyết định xác thực, huỷ đăng ký tự động và giới hạn gửi mỗi ngày. Cơ chế 'chấm điểm nghi ngờ' (diagram) chỉ được nêu, không giải thích vì sao từng dấu hiệu bị nghi.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph so sánh hai cách gửi và vì sao dịch vụ gửi thư lo phần xác thực/huỷ đăng ký.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: thư vào thư rác mà bạn không hay biết",
+      "loai": "bien-tap",
+      "vi_sao": "Chỉ một heading cho cả bài; phần thân là chuỗi flow → paragraph → comparison → aiLab không có heading dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, vd. 'Bộ lọc nhìn người gửi trước, nội dung sau' và 'Gửi thử trước khi gửi thật'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Gửi thử cho vài hộp thư của chính mình trước khi gửi số lượng lớn.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'gửi thử' xuất hiện ở flow, quiz[4], keyTakeaways, summary.commonMistake, summary.formula, application.secondary và kịch bản; ý 'đọc hướng dẫn chính thức' lặp ở whyItMatters, flow, paragraph, callout, quiz[2], keyTakeaways. Lặp mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ mỗi ý ở hai chỗ; dùng chỗ trống để dạy xác thực người gửi và tỷ lệ báo thư rác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Để danh sách khách hàng của bạn trông dài hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (luật 3), loại ngay khi đọc; tương tự quiz[3].options[1] 'Thêm đường dẫn nữa để khách có nhiều lựa chọn hơn' và quiz[4].options[2] 'Nhờ AI cam đoan...'. Quiz chủ yếu nhận diện, không có câu chẩn đoán nguyên nhân (vd. thư vào rác ở một loại hộp thư mà không ở loại khác).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật: 'Để tránh phải xác thực tên miền', 'Vì luật chỉ yêu cầu với tin SMS'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Gửi thử cho vài hộp thư của mình, xem nó vào đâu",
+      "loai": "ky-thuat",
+      "vi_sao": "Gửi thử vào hộp thư của chính mình có giới hạn không được nói: hộp thư đã có bạn trong danh bạ hoặc từng tương tác thường xếp thư vào hộp chính dù khách lạ nhận vào thư rác.",
+      "nguon": null,
+      "de_xuat": "Nói rõ dùng hộp thư mới, nhiều nhà cung cấp, chưa từng liên lạc với địa chỉ gửi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã. Kiểm đồ thị kịch bản bằng python3: mọi next trỏ tới nút có thật, không nút cụt, ba kết thúc (bad1, bad2, good)."
+    },
+    {
+      "where": "sections[7] aiLab",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có mã. Đọc ba đoạn có error trong aiLab spotError: đều là dấu hiệu bài đã dạy; ba đoạn không có error đều hợp lệ."
+    },
+    {
+      "where": "lib/ai-work-lessons/s54-d.ts",
+      "ket_qua": "khop",
+      "ghi_chu": "node scripts/check-lesson-batch.mjs trên tệp nguồn: OK (dài nhất 16%, ngắn nhất 24%); tự đo độ dài phương án từng câu bằng python3."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bộ lọc đánh giá thư qua nhiều dấu hiệu: tiêu đề giật gân, chữ viết hoa, quá nhiều đường dẫn, thiếu cách huỷ đăng ký, người gửi chưa được xác thực. — Ở 2026-11, yêu cầu người gửi của Gmail/Yahoo/Outlook (SPF, DKIM, DMARC, huỷ một chạm, ngưỡng tỷ lệ báo thư rác) là gì, và dấu hiệu nội dung còn nặng bao nhiêu so với xác thực và uy tín?",
+    "gửi dồn cùng lúc còn dễ bị nghi hơn — Với khoảng 100 thư, tốc độ gửi có ảnh hưởng tới việc lọc không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "email-cong-ty-va-ten-mien-ai-dang-gui-thu-thay-ban",
+      "noi_dung": "Bài 2587 dạy nguyên nhân thường gặp nhất khiến thư vào spam là tên miền chưa khai bên được phép gửi (SPF/DKIM/DMARC) và nói hình ảnh/đường dẫn không đủ làm thư vào spam; bài này bảo kiểm dấu hiệu nội dung đầu tiên và coi nhiều đường dẫn là dấu hiệu chính. Không mâu thuẫn trực tiếp về đáp án nhưng ngược nhau về thứ tự ưu tiên."
+    }
+  ],
+  "diem_manh": "Khối aiLab soát một bản thư cụ thể và kịch bản gửi thử ba hộp thư cho người học tự làm đúng việc họ sẽ làm.",
+  "giong_van": "Ngắn gọn, dễ hiểu cho người không chuyên; né thuật ngữ gốc (SPF, DKIM) nên thiếu từ khoá để người học tự tra, và chỉ một heading."
+}

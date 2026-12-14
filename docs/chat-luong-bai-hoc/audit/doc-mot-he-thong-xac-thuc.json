@@ -1,0 +1,152 @@
+{
+  "slug": "doc-mot-he-thong-xac-thuc",
+  "id": 1401,
+  "unit": "L052-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "nó buộc đăng nhập lại mỗi lần tải trang",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải bác phương án \"Biến trong bộ nhớ\" bằng một khẳng định sai: giữ thẻ truy cập trong bộ nhớ ứng dụng và dùng thẻ làm mới đặt trong cookie HttpOnly để lấy lại thẻ khi tải trang là mẫu được khuyến nghị rộng rãi cho ứng dụng chạy trên trình duyệt, không buộc đăng nhập lại. Phương án nhiễu vì vậy cũng bảo vệ được, và người hiểu sâu bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Sửa lý do nhiễu thành sai lầm thật (vd. \"vì mã kịch bản không đọc được biến trong bộ nhớ\" - sai, XSS vẫn dùng được), hoặc đổi câu hỏi sang \"chỗ lưu thẻ làm mới\" và bỏ khẳng định \"buộc đăng nhập lại\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lựa chọn kia đều đáng kiểm",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Điều gì cần kiểm khi rà soát\" không giới hạn (\"quan trọng nhất\", \"dễ bị bỏ sót nhất\"), trong khi lời giải tự nhận ba phương án kia đều cần kiểm - ba nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Điều gì hay bị bỏ sót nhất khi rà soát...\" hoặc thay ba nhiễu bằng thứ thật sự không nên kiểm/sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "máy chủ không có cách nào biết thẻ này đã bị vô hiệu",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: thẻ tự chứa thu hồi được bằng danh sách thu hồi (theo jti) hoặc so phiên bản thẻ/tài khoản trong bảng - đổi lại mất ưu thế không tra cứu. Bài xac-thuc-va-uy-quyen nói đúng điều này (\"trừ khi bạn dựng thêm danh sách thu hồi\"), bài này nói tuyệt đối \"không thu hồi được\".",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: \"thu hồi được nếu dựng thêm danh sách thu hồi, nhưng khi đó mỗi yêu cầu lại phải tra - chính thứ thẻ tự chứa muốn bỏ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "cookie có cờ chặn truy cập từ mã kịch bản là mặc định đúng",
+      "loai": "ky-thuat",
+      "vi_sao": "Chuyển thẻ sang cookie chặn được XSS đọc trộm nhưng mở ra CSRF (cookie tự gửi kèm mọi yêu cầu); bài không nhắc SameSite/CSRF, và cũng không nói XSS vẫn gửi yêu cầu nhân danh người dùng được. Người làm theo dễ dựng cookie HttpOnly thiếu SameSite.",
+      "nguon": null,
+      "de_xuat": "Thêm vế: \"kèm SameSite và chống CSRF, vì cookie tự gửi theo mọi yêu cầu\"; nói rõ HttpOnly chống trộm thẻ, không chống lạm dụng phiên khi đã có XSS.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "nên đừng đóng quyền vào thẻ",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối trái với thực tế phổ biến: thẻ truy cập OAuth mang scope/vai trò là chuẩn; điều đúng là quyền trong thẻ chỉ nên dùng khi thẻ sống ngắn và chấp nhận độ trễ thu hồi bằng thời gian sống đó.",
+      "nguon": null,
+      "de_xuat": "Viết thành \"quyền đóng trong thẻ chỉ cập nhật khi thẻ được cấp lại - nên thẻ mang quyền phải sống ngắn, hoặc quyền nhạy cảm phải tra ở máy chủ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].steps[0].detail",
+      "quote": "cookie có cờ chặn truy cập từ mã kịch bản",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ Anh phổ biến bị dịch tự chế và không kèm từ gốc trong toàn bài: HttpOnly (\"cờ chặn truy cập từ mã kịch bản\"), localStorage (\"bộ nhớ cục bộ\"), XSS (\"lỗ hổng chèn mã\"), refresh token (\"thẻ làm mới\"), JWT/self-contained token (\"thẻ tự chứa\"), API (\"giao diện lập trình\"). Người học không tra được tài liệu; khối sim lại dùng \"token Bearer\", 401/403 mà thân bài chưa giới thiệu.",
+      "nguon": null,
+      "de_xuat": "Giữ nguyên HttpOnly, localStorage, XSS, access token/refresh token, JWT, API (có thể kèm diễn giải lần đầu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Gần như mọi lỗ hổng xác thực nghiêm trọng đều không nằm ở thuật toán mà ở VÒNG ĐỜI của thứ được cấp sau khi đăng nhập thành công.",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters; callout ở sections[2] chép lại ví dụ \"mười giờ\" của quiz[2].explanation; closing chép lại quiz[4].explanation; application.message chép lại practicePrompt.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở trực giác (một người đăng nhập rồi bị khoá - chuyện gì xảy ra), để closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "THU HỒI THẾ NÀO: đây là câu ít được trả lời nhất.",
+      "loai": "su-pham",
+      "vi_sao": "Mục quan trọng nhất của bài chỉ được nêu, không giải thích: thẻ tự chứa là gì (dữ liệu + chữ ký), máy chủ kiểm chữ ký thế nào, vì sao vì thế mà không có điểm để nói không. Thân bài chỉ có một paragraph; cơ chế dồn vào flow.",
+      "nguon": null,
+      "de_xuat": "Thêm 1-2 paragraph giải thích cấu trúc thẻ ký (claims + exp + chữ ký) và so với mã phiên ngẫu nhiên tra bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].steps[2].detail",
+      "quote": "Trình duyệt tự gửi thẻ làm mới để xin thẻ truy cập mới",
+      "loai": "ky-thuat",
+      "vi_sao": "Trình duyệt chỉ tự đính kèm cookie; việc gọi endpoint làm mới khi nhận 401 là mã phía client (hoặc thư viện) phải viết.",
+      "nguon": null,
+      "de_xuat": "Viết \"Mã phía client gọi đường làm mới; cookie chứa thẻ làm mới được trình duyệt tự đính kèm\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Lựa chọn cuối mô tả phân quyền",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; ở câu mở đầu thứ tự không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa. Lời giải cũng không nói vì sao hai nhiễu còn lại (bản ghi CSDL, khoá mã hoá) sai.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung (\"Quyền truy cập theo vai trò là phân quyền...\") và thêm một câu cho hai nhiễu còn lại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] sim.mission",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã. Đã đọc lib/tools/api/engine.ts: GET /v1/admin/stats không token trả 401, POST /v1/login (mật khẩu demo123, có sẵn trong bộ mẫu) trả token Bearer, gọi lại trả 403 - khớp mô tả nhiệm vụ; authVsPermission có trong mission-ids.json."
+    },
+    {
+      "where": "sections[8] aiLab.segments",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Ba đoạn gắn error đều mâu thuẫn đúng với nội dung bài; bốn đoạn còn lại không chứa lỗi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "cookie có cờ chặn truy cập từ mã kịch bản là mặc định đúng — đối chiếu khuyến nghị hiện hành (OWASP, IETF OAuth 2.0 for Browser-Based Applications) về chỗ giữ access token so với refresh token và yêu cầu SameSite/CSRF.",
+    "Lựa chọn “Biến trong bộ nhớ…” an toàn trước chuyện đó nhưng nó buộc đăng nhập lại mỗi lần tải trang — tra mẫu in-memory access token + refresh cookie có được khuyến nghị không."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "xac-thuc-va-uy-quyen",
+      "noi_dung": "Bài kia nói token tự chứa thu hồi được nếu dựng danh sách thu hồi; bài này nói tuyệt đối \"không thu hồi được trước khi hết hạn\" và \"máy chủ không có cách nào biết\". Không trái đáp án, nhưng lệch độ chính xác."
+    }
+  ],
+  "diem_manh": "Câu hỏi luyện tập \"khoá lúc 10 giờ thì mất quyền lúc nào\" và flow cặp thẻ biến một đánh đổi trừu tượng thành con số người học phải tính cho hệ thống của mình.",
+  "giong_van": "Câu ngắn, có lập trường, nhưng thân bài quá mỏng, heading là nhãn, thuật ngữ Anh bị dịch tự chế toàn bài và nhiều câu lặp nguyên văn giữa lead, whyItMatters, closing và lời giải quiz."
+}

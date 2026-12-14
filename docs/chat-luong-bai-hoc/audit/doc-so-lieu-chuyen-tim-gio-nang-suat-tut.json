@@ -1,0 +1,118 @@
+{
+  "slug": "doc-so-lieu-chuyen-tim-gio-nang-suat-tut",
+  "id": 2165,
+  "unit": "L098-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "hỏi 'có chắc không' thì AI thường chỉ đáp lại tự tin",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình ngôn ngữ khi bị hỏi vặn 'có chắc không' thường dễ đổi ý hoặc xin lỗi theo người hỏi (xu nịnh) không kém gì giữ nguyên; lý do đúng là câu trả lời nào của AI cũng không phải bằng chứng, chứ không phải nó 'chỉ đáp lại tự tin'.",
+      "nguon": null,
+      "de_xuat": "Viết: 'hỏi có chắc không thì AI có thể giữ nguyên hoặc đổi ý, nhưng câu trả lời nào cũng không phải bằng chứng'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vấn đề: tổng cuối ca nói dối bằng con số đẹp",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading; chart, list, aiLab, comparison, callout, scenario nối nhau không có mệnh đề dẫn. Feynman (hoá đơn điện) ở sections[1] bị gập vào 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading trước comparison ('Bảng nói giờ nào, không nói vì sao') và trước scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Tổng quá lớn nên AI không cộng nổi và sẽ báo lỗi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa (cùng với 'Tổng cuối ca đã tự nói lên nguyên nhân'), và đáp án đúng 'Tổng che mất giờ nào tụt' là phương án ngắn nhất hẳn; câu mở đầu thì đáp án đúng dài nhất hẳn (78 ký tự so với 39–58).",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng sai lầm thật, vd. 'Vì AI tự chia tổng cho 8 giờ được trung bình nên vẫn thấy giờ tụt'; kéo độ dài bốn phương án về cùng dải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "AI đọc bảng số để chỉ chỗ lệch; bạn đọc nhật ký ca để tìm nguyên nhân.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý lặp ở keyTakeaways[0–1], feynman.oneLiner, comparison và closing; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết closing thành hệ quả: ghi 'đang đối chiếu' trước, nguyên nhân sau, là cách không đổ lỗi nhầm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_blame.text",
+      "quote": "việc đó mất 30 phút",
+      "loai": "ky-thuat",
+      "vi_sao": "Ở nhịp 120 sản phẩm/giờ, dừng 30 phút mất khoảng 60 sản phẩm, nhưng bảng chỉ thiếu 36 ở giờ 5 — một bài dạy đọc số lại để hai con số không khớp nhau.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'mất khoảng 18 phút' hoặc ghi rõ chuyền chạy chậm chứ không dừng hẳn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "cuối ca thiếu 36 sản phẩm, gần 4% kế hoạch cả ca",
+      "loai": "bien-tap",
+      "vi_sao": "Với chính bảng 8 giờ dùng trong bài, cả ca thiếu 45 (aiLab responses[0] tính đúng 45), không phải 36; đoạn này ngầm giả định các giờ khác đúng kế hoạch mà không nói.",
+      "nguon": null,
+      "de_xuat": "Viết 'nếu các giờ khác đúng kế hoạch thì cuối ca chỉ thiếu 36...' hoặc dùng 45/960 ≈ 4,7%.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Nó không nối được với camera hay hệ thống nào của bạn",
+      "loai": "thoi-diem",
+      "vi_sao": "Đúng trong bối cảnh dán bảng vào khung chat, nhưng nói tuyệt đối; nhiều công cụ AI 2026 có kết nối dữ liệu doanh nghiệp. Nên nói theo bối cảnh.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Trong cuộc trò chuyện này nó chỉ có bảng bạn dán, không có camera hay nhật ký ca'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: tổng 8 giờ = 915, thiếu 45 so với 960; bảy giờ còn lại trong 116–121; 36/120 = 30%."
+    },
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "36/84 = 42,9% (≈43%), 84/120 = 70%, 36/120 = 30%: các phép tính trong phương án đúng."
+    },
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính plan - dip*max(0,1-abs(x-at)) ở biên ba thanh trượt: không NaN; mặc định cho 84 đúng ở giờ 5."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "hỏi 'có chắc không' thì AI thường chỉ đáp lại tự tin — hành vi của mô hình khi bị hỏi vặn: giữ nguyên tự tin hay thường đổi ý theo người hỏi?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đoạn 4% cả ca so với 30% của một giờ, cùng biểu đồ có thanh trượt giờ tụt, cho thấy đúng cơ chế 'tổng che phân bố', và aiLab chỉ ra từng ràng buộc chặn loại bịa nào.",
+  "giong_van": "Tự nhiên, câu ngắn, ví dụ hoá đơn điện dễ hiểu; điểm yếu là một heading duy nhất và câu chốt lặp ở năm trường."
+}

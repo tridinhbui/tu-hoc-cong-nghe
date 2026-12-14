@@ -1,0 +1,100 @@
+{
+  "slug": "ke-viec-lap-lai-tuan-truoc-cua-ban",
+  "id": 2421,
+  "unit": "L124-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Dựng luồng mất 4 giờ (= 240 phút). Sau bao nhiêu tuần thì tiết kiệm bù được công dựng",
+      "loai": "quiz",
+      "vi_sao": "Phép tính hoàn vốn công dựng (công dựng ÷ phút tiết kiệm mỗi tuần) không được dạy ở thân bài: paragraph, chart, flow và callout chỉ dạy phút tiết kiệm = số lần × số phút, không khối nào nói tới thời gian dựng luồng. Ý này chỉ thoáng qua ở whyItMatters ('tốn giờ dựng hơn giờ tiết kiệm') mà không có cách tính.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] một câu và ví dụ: 'Đem công dựng chia cho phút tiết kiệm mỗi tuần để biết bao lâu thì hoà vốn', hoặc thêm bước vào flow sections[5].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Cô thấy lưu hoá đơn và nhắc lịch vừa nhiều lần vừa ít hại, nên bắt đầu ở đó",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ không theo đúng phương pháp bài dạy. Tính theo số lần × số phút: trả lời câu hỏi quen 20×2 = 40, gom báo cáo tuần 1×40 = 40, còn lưu hoá đơn 15×2 = 30 và nhắc lịch 10×3 = 30. Flow sections[5] bảo loại việc hại cao rồi 'chọn việc có số lần nhân số phút lớn nhất', vậy mà ví dụ chọn hai việc 30 phút và không nói vì sao loại hai việc 40 phút.",
+      "nguon": null,
+      "de_xuat": "Nói rõ lý do loại (vd. câu hỏi quen cần phán đoán, báo cáo tuần ghép từ nhiều nguồn) hoặc đổi số liệu cho lựa chọn khớp với phương pháp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Hai số đầu nhân với nhau cho biết phút tiết kiệm mỗi tuần nếu luồng làm thay hoàn toàn.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chọn việc chỉ được nêu, không giải thích giới hạn: không nói tới công dựng, công bảo trì khi luồng hỏng, hay việc 'mức hại' và 'cần phán đoán' là hai thước đo khác nhau (bài gọi là 'ba thước đo' nhưng flow và comparison dùng thêm 'cần phán đoán' như thước đo thứ tư).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối: vì sao lợi tính bằng tích, khi nào tích lớn vẫn không đáng (hại cao, cần phán đoán, công dựng lớn so với việc hiếm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba con số cho mỗi việc",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, theo sau là chuỗi paragraph → chart → flow → comparison → scenario không có đoạn nối; flow và comparison liền nhau. Đọc riêng heading không ra dàn ý lập luận. Không có callout 'Sai lầm thường gặp' trong thân bài (callout là 'Nhớ').",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần lọc theo mức hại và phần đo lại, và một paragraph ngắn giữa flow và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][1]",
+      "quote": "Giao việc sai cũng ít hại",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tối nghĩa: đọc thành 'giao nhầm việc cũng ít hại' trong khi ý là 'việc mà làm sai cũng ít hại'; ô bên cạnh 'Chọn việc sai thì sửa dễ' cũng đọc thành 'chọn nhầm việc thì sửa dễ'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Việc làm sai cũng ít hại' / 'Việc mà sai thì sửa dễ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Việc A mỗi tuần chỉ tiết kiệm khoảng 15 phút (60 phút chia cho gần 4 tuần)",
+      "loai": "bien-tap",
+      "vi_sao": "60 ÷ 4,33 ≈ 14 phút mỗi tuần; 'khoảng 15' chấp nhận được nhưng 'gần 4 tuần' nên là 'hơn 4 tuần'.",
+      "nguon": null,
+      "de_xuat": "Viết 'khoảng 14 phút (60 phút chia cho hơn 4 tuần)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Công cụ tự động hoá luôn từ chối mọi dữ liệu liên quan tới tiền lương",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của câu này ('luôn từ chối', 'không bao giờ có thể gửi bằng email', 'luồng sẽ không chạy nổi') là khẳng định tuyệt đối không ai thật sự tin, bị loại ngay; câu không kiểm được việc hiểu thước đo mức hại.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì mỗi lần chỉ 30 phút nên tiết kiệm quá ít' (đúng một phần nhưng không phải lý do chính).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[0].options", "ket_qua": "khop", "ghi_chu": "Tính lại 1×30=30, 20×2=40, 4×5=20, 10×1=10; khớp con số ghi trong phương án."},
+    {"where": "quiz[2].options", "ket_qua": "khop", "ghi_chu": "240÷30=8 (đáp án), 240÷2=120, 240÷15=16, 240÷60=4; khớp."},
+    {"where": "practicePrompt.options[0]", "ket_qua": "khop", "ghi_chu": "12×3=36 phút; việc A 60÷4,33≈13,9 phút/tuần."},
+    {"where": "sections[4] chart.series[0].expr", "ket_qua": "khop", "ghi_chu": "x*minutes*saved/100 ở hai đầu thanh trượt (x=1..20, minutes 1..60, saved 10..100) cho 0,1 tới 1200, không NaN/Infinity."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "email-hoa-don-tu-luu-vao-thu-muc", "noi_dung": "Bài kia cho việc lưu hoá đơn khoảng 15 email mỗi tháng; bài này dùng cùng việc với 15 lần mỗi tuần."}
+  ],
+  "diem_manh": "Thước đo số lần × số phút được cụ thể hoá bằng chart kéo được và các câu quiz có phép tính mang theo đúng sai lầm sinh ra con số nhiễu.",
+  "giong_van": "Câu ngắn, dễ hiểu, đúng mức bài Dễ; nhưng chỉ một heading, vài câu trong feynman tối nghĩa, và ví dụ thực tế không tuân theo chính phương pháp bài dạy."
+}

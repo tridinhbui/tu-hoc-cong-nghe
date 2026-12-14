@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-nho-danh-gia-suc-khoe-may-tinh-ca-nhan",
+    "where": "quiz[4].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chú thích số học của phương án sai không ra được con số nó ghi: 461 − 512 + 100 = 49, không phải 51. Con số 51 thực ra đến từ 512 − 461 = 51 GB bị đọc thành phần trăm, nên chú thích (vi phạm quy tắc 3 của repo) mô tả sai sai lầm. Tuy vậy khoá đáp án (correct: 0, 10%) đúng, người học hiểu bài vẫn được chấm đúng; lỗi nằm ở phương án nhiễu và explanation ('51% sai vì trộn cộng trừ'), nên Critical là thổi phồng.",
+    "bang_chung": "python3: 461-512+100 = 49; 512-461 = 51; (512-461)/512 = 0.0996 (đáp án đúng ~10%)"
+  },
+  {
+    "slug": "du-an-nho-danh-gia-suc-khoe-may-tinh-ca-nhan",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "512 ÷ 461 − 1 = 0,1106 ≈ 11%, không phải 1%; explanation lặp lại '1% do chia ngược'. Chú thích vì vậy tự mâu thuẫn với con số của nó. Đáng chú ý 11% (= (512 − 461) ÷ 461, chia cho phần đã dùng thay vì tổng) lại là một nhầm lẫn thật, nên sửa con số thành ~11% là cách đúng. Khoá đáp án không bị ảnh hưởng, nên mức Medium chứ không phải Critical.",
+    "bang_chung": "python3: 512/461-1 = 0.11063; (512-461)/461 = 0.11063; explanation: '1% do chia ngược'"
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "slug": "dashboard-va-bao-cao-tu-phuc-vu",
+  "id": 1495,
+  "unit": "L065-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì mỗi biểu đồ thêm vào sẽ làm tăng đáng kể thời gian tải trang của toàn bộ dashboard",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này đúng một phần: trong các công cụ BI mỗi biểu đồ thường là một truy vấn riêng, nên nhiều biểu đồ làm trang tải chậm hơn thật - một người hiểu nghề bảo vệ được nó. Bản EN của chính câu này còn thừa nhận 'Load time is real but marginal'. Bản Việt không nói gì về nó.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một nhầm lẫn rõ sai (ví dụ 'Vì người xem sẽ đọc đủ mọi biểu đồ nên mất thêm thời gian họp'), hoặc thêm vào lời giải Việt câu nói thời gian tải có thật nhưng là thứ yếu.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].title",
+      "quote": "Ba tầng của một dashboard dùng được",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[2]) đứng liền conceptTable (sections[3]) mà không có đoạn nối - vi phạm luật hình dạng 1. Chèn paragraph ở giữa sẽ nằm trước khối thực hành scenario sections[5].",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph nối: năm lý do chết đều quy về thiếu thứ bậc giữa câu hỏi 'có gì cần xử lý' và 'vì sao', và ba tầng là cách sửa trực tiếp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[2].items[0]",
+      "quote": "Nó trả lời câu hỏi để biết chứ không phải câu hỏi để làm gì tiếp theo",
+      "loai": "su-pham",
+      "vi_sao": "Lý do dashboard chết chỉ được liệt kê năm gạch đầu dòng; thân bài không có paragraph nào giải thích vì sao một chỉ số không gắn hành động thì bị bỏ (cơ chế: không có lý do quay lại → mất thói quen mở). Cơ chế chỉ xuất hiện ở lời giải câu mở đầu và trong câu chuyện flow.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng (hoặc viết lại thành) đoạn văn giải thích chuỗi nhân quả cho lý do thứ nhất, các lý do khác nối vào như hệ quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.action",
+      "quote": "nếu con số này đổi thì ai làm gì khác đi? Không trả lời được thì bỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "Phép thử 'con số đổi thì làm gì khác đi' lặp gần nguyên văn ở explanation, keyTakeaways[1], summary.action và quiz[4].options[3]; 'phần lớn tranh cãi là về định nghĩa' lặp giữa quiz[3].explanation và keyTakeaways[4].",
+      "nguon": null,
+      "de_xuat": "Viết lại summary.action thành một bước cụ thể khác (ví dụ ghi bên cạnh mỗi chỉ số tên người và hành động), để trường sau thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Người xem trả lời được rằng con số này đổi thì họ sẽ làm gì khác đi",
+      "loai": "quiz",
+      "vi_sao": "quiz[4] gần trùng câu mở đầu và quiz[0] (bắt đầu từ quyết định): ba câu cùng kiểm một ý, trong khi nhịp cập nhật và ba tầng (thứ bài dạy riêng) không có câu nào.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[4] bằng câu về nhịp cập nhật (chỉ số xem trong họp quý mà cập nhật thời gian thực thì sai ở đâu) hoặc câu chọn tầng cho một con số cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì định nghĩa được ghi rõ sẽ giúp dashboard tải nhanh hơn khi có nhiều người cùng xem",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học thật sự mắc (AGENTS.md luật 3): không ai nghĩ dòng chữ định nghĩa làm trang tải nhanh hơn; cùng kiểu nhiễu kỹ thuật vô căn ở quiz[1].options[2] về giới hạn số biểu đồ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Vì định nghĩa giúp người xem biết con số đã được làm tròn thế nào' (nhầm định nghĩa với định dạng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Đây là khác biệt bản chất giữa báo cáo và dashboard.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: chính bài liệt kê 'Không có bộ lọc' như một lý do dashboard chết, tức vẫn là dashboard; bộ lọc là một khác biệt quan trọng chứ không phải định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Đây là một trong những thứ khiến dashboard khác một báo cáo gửi định kỳ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].lines[0]",
+      "quote": "Thước đo duy nhất của một dashboard là có ai mở nó vào tuần thứ mười hai hay không.",
+      "loai": "bien-tap",
+      "vi_sao": "'Duy nhất' quá tay và lệch với chính bài: dashboard được mở nhưng định nghĩa mơ hồ vẫn dẫn tới hai quyết định trái nhau (nút mo_ho của scenario).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Thước đo thật của một dashboard là nó còn đổi được quyết định nào vào tuần thứ mười hai'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:sections[3].title",
+      "quote": "The three layers of a usable dashboard",
+      "loai": "ban-dich",
+      "vi_sao": "Bản EN gọi cùng một khái niệm là 'layers' ở conceptTable nhưng 'tiers' ở scenario và flow; lời giải EN cũng dài hơn và có câu bác nhiễu mà bản Việt không có. Khoá đáp án EN đúng ở cả năm câu.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một từ (layer) và đồng bộ lại lời giải hai bản.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã. Đã lần mọi nhánh: bat_dau → hai_muoi/nam_dep (bad), hoi → cuoi_thang (bad), ba_tang → dinh_nghia (good)/mo_ho (bad); không ngõ cụt, không vòng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Vì mỗi biểu đồ thêm vào sẽ làm tăng đáng kể thời gian tải trang của toàn bộ dashboard — tài liệu hiệu năng của các công cụ BI phổ biến (Power BI, Tableau, Looker) có khuyến nghị giảm số visual mỗi trang vì mỗi visual là một truy vấn không? Nếu có, nhiễu quiz[1].options[1] đúng một phần."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario và flow cùng kể một câu chuyện đội hỗ trợ cụ thể, cho thấy ba tầng, định nghĩa chỉ số và nhịp cập nhật vận hành ra sao trong một buổi sáng.",
+  "giong_van": "Câu tự nhiên, rõ chủ ngữ, không dịch máy; nhưng thân bài không có đoạn văn, một heading duy nhất, và phép thử chính bị nhắc lại tới bốn lần."
+}

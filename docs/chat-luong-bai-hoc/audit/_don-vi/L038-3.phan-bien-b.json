@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "case-uoc-luong-dung-luong",
+    "where": "sections[3].equation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Critical",
+    "ly_do": "Vế trái là số máy nhưng vế phải chỉ có tải (request/phút) nhân hệ số, trừ dự phòng rồi chia số vùng, không có bước chia cho năng lực một máy, nên kết quả ra request/phút mỗi vùng. Dự phòng bị trừ khỏi tải, nên giữ nhiều dự phòng hơn lại ra ít máy hơn. Widget components/InteractiveMultiples.tsx là widget bội số định giá được đổi nhãn: mặc định số vùng = 50, thanh trượt dự phòng cho phép giá trị âm (-200), giống nợ ròng âm. Bài tự mâu thuẫn với exercise sections[8], bài này chia cho năng lực một máy và cho số vùng còn lại. Cùng lỗi có ở summary.formula, diagram[2] và keyTakeaways[2].",
+    "bang_chung": "InteractiveMultiples.tsx: usable = totalCapacity - headroom; perRegion = usable / regions; mặc định 200, 8, 300, 50 → (200×8−300)/50 = 26.0, đúng số '26 máy' trong paragraph và practicePrompt. Exercise: ceil(3000×8/2/1000) = 12 máy/vùng, tổng 36. Theo công thức của bài: (24000−0)/3 = 8000 (đơn vị là request, không phải máy); nếu chia thêm cho 1000 thì dự phòng 0→8, 3000→7, 6000→6 máy. Dự phòng càng lớn thì máy càng ít."
+  },
+  {
+    "slug": "case-uoc-luong-dung-luong",
+    "where": "quiz[1].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi coi phép 'trừ dự phòng trước khi chia' là đúng và bắt người học giải thích nó. Đáp án được khoá lại là lý do để cần THÊM năng lực. Với chuỗi tính bắt đầu từ tải (sections[3]), trừ dự phòng làm số máy giảm, ngược với chính lời giải. Câu này chỉ hợp lý nếu chuỗi tính bắt đầu từ tổng năng lực (năng lực khả dụng = tổng − dự phòng), nhưng bài không trình bày theo cách đó ở đâu cả. Đây là hệ quả của mục 1, nên sửa cùng lúc.",
+    "bang_chung": "Lời giải quiz[1]: 'Dự phòng tồn tại để hệ thống chịu được lúc mất một phần năng lực'. Tức là cần dư năng lực, nhưng công thức sections[3] lại trừ dự phòng khỏi tải. Xem phép tính ở mục 1: dự phòng 0→8, 6000→6 máy."
+  },
+  {
+    "slug": "case-uoc-luong-dung-luong",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'cách duy nhất' là khẳng định tuyệt đối và sai: còn có cách ước lượng từ dưới lên, tức đo năng lực một máy bằng load test hay benchmark rồi lấy nhu cầu dự kiến chia cho năng lực đó. Ý chính của phần giải thích (nêu rõ hệ số, phương án mở đầu số 0 là tốt nhất) vẫn đứng, nên lỗi không làm sai đáp án được khoá, mà chỉ dạy một khẳng định quá đà. Hạ xuống Medium.",
+    "bang_chung": "https://sre.google/sre-book/software-engineering-in-sre/ : 'Some services are load tested, while others infer their scaling based upon past performance' (hai cách, không phải một)."
+  },
+  {
+    "slug": "case-chi-phi-moi-request",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Thân bài, dưới heading 'Ba khoản không đi theo lưu lượng' (sections[6].items[1]), xếp 'Truyền dữ liệu ra ngoài' vào khoản KHÔNG theo lưu lượng. practicePrompt (đáp án được khoá và lời giải) và flow bước 3 cũng nói vậy. Băng thông trả kết quả về người dùng cuối chính là truyền dữ liệu ra ngoài, nên theo đúng lời bài dạy thì phương án nhiễu này là một đáp án đúng thứ hai. Về kỹ thuật, egress tới người dùng gần như tỷ lệ với số request × kích thước phản hồi, nên chỗ sai thật có thể nằm ở thân bài. Dù sai ở đâu, bài vẫn tự mâu thuẫn, và người đọc kỹ sẽ bị chấm sai.",
+    "bang_chung": "sections[6].items[1]: 'Truyền dữ liệu ra ngoài: rất rẻ khi đi vào và đắt bất ngờ khi đi ra'. practicePrompt.options[0]: 'chi phí không tỷ lệ với lưu lượng, như truyền dữ liệu ra ngoài'."
+  },
+  {
+    "slug": "case-chi-phi-moi-request",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'có nghĩa gì' không giới hạn phạm vi, và chính lời giải thừa nhận ba phương án nhiễu 'đều có thể đúng'. Đơn giá tăng hay request nặng hơn đều làm chi phí mỗi request tăng khi lưu lượng đứng yên. Bài sau (case-chi-phi-va-kien-truc quiz[1]) còn nói mức tăng rải đều thì 'nguyên nhân thường là đơn giá'. Đáp án được khoá cũng chỉ là giả thuyết. Lời giải biện rằng ba phương án kia 'là giả thuyết cần kiểm', nhưng lập luận đó áp được cho cả đáp án được khoá, nên không tách được đáp án đúng. Hạ xuống Medium, vì đáp án được khoá vẫn là cách đọc gần với ý bài nhất.",
+    "bang_chung": "quiz[1].explanation: 'Ba khả năng kia đều có thể đúng'. case-chi-phi-va-kien-truc quiz[1].explanation: 'nguyên nhân thường là đơn giá chứ không phải mã'."
+  },
+  {
+    "slug": "case-chi-phi-va-kien-truc",
+    "where": "sections[3].left.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Một môi trường thử bị quên, không phục vụ request nào, thì tắt đi là sửa tận gốc: không có nhu cầu nào sinh lại chi phí đó. Bài trước (case-chi-phi-moi-request) xếp loại này vào 'Tài nguyên bật rồi quên tắt', và kết thúc tốt của scenario ở đó chính là tắt nó đi. Gộp 'tắt môi trường thử' vào nhóm chữa triệu chứng với lý do 'nhu cầu... vẫn còn nguyên' là mâu thuẫn với bài kia (luật 5). Hạ xuống Medium: ý chính (cắt hay hạ cấu hình máy đang phục vụ tải mà không sửa nhu cầu thì chi phí quay lại) vẫn đúng, và scenario nodes.dau gộp tắt môi trường thử với hạ cấu hình, nên kết thúc xấu vẫn bào chữa được một phần.",
+    "bang_chung": "case-chi-phi-moi-request sections[6].items[2]: 'môi trường thử nghiệm chạy suốt sáu tháng không phục vụ một request nào'. Nút 'nhan' ở đó (ending good): 'Bạn tắt môi trường...'."
+  },
+  {
+    "slug": "case-chi-phi-va-kien-truc",
+    "where": "quiz[2].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi là vì sao cắt tài nguyên không phải là cách SỬA. Mất dự phòng giải thích vì sao việc cắt có hại, chứ không giải thích vì sao nó không sửa được nguyên nhân. Mất dự phòng cũng chỉ xảy ra khi cắt quá phần dư, còn hệ thống cấp thừa thì cắt vẫn giữ được dự phòng. Đáp án được khoá (hạ trần chứ không hạ nhu cầu) là lý do duy nhất đúng trong mọi trường hợp, và khớp với practicePrompt cùng closing. Lời giải đã phân biệt rõ 'hậu quả có thật' với 'lý do gốc'. Cùng lắm chỉ nên viết phương án này thành điều kiện cho rõ hơn.",
+    "bang_chung": "closing: 'Cắt tài nguyên hạ được cái trần. Chỉ sửa nguyên nhân mới hạ được cái nhu cầu.' Lời giải quiz[2]: 'lý do gốc là nó không chạm tới nguyên nhân'."
+  },
+  {
+    "slug": "case-chi-phi-va-kien-truc",
+    "where": "quiz[3].explanation",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'ít gặp hơn hẳn' là khẳng định thực nghiệm không có nguồn, và tôi không tìm được nguồn chính thống nào xếp hạng nguyên nhân làm chi phí TĂNG theo thời gian (do hết lượt tìm kiếm web, không kiểm được các khảo sát lãng phí cloud mà người audit nêu). Lời buộc cũng không đưa URL. Hai điểm vẫn đáng ghi lại. Thứ nhất, câu hỏi không giới hạn trong 'chi phí mỗi request tăng dần' mà hỏi chung 'chi phí tăng'. Thứ hai, phương án nhiễu 'môi trường thử nghiệm tăng' chính là nguyên nhân thật trong kết thúc tốt của bài trước. Vì vậy phương án nhiễu bào chữa được ít nhất một phần. Tuy nhiên, trong bối cảnh bài (chỉ số tăng đều, gắn với bản phát hành), cấu hình chọn sai từ đầu khó giải thích được một xu hướng TĂNG, nên đáp án được khoá vẫn hợp với ngữ cảnh.",
+    "bang_chung": "Không có nguồn ngoài. Trong repo: case-chi-phi-moi-request scenario nút 'nhan' quy khoản tăng cho môi trường thử bị quên và nhật ký tích tụ, không phải cho mã."
+  },
+  {
+    "slug": "case-chi-phi-va-kien-truc",
+    "where": "sections[5].items[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đơn vị tính sai: phí nạp log ở các nhà cung cấp lớn tính theo GB, không theo số dòng. Datadog có thêm phí lập chỉ mục theo triệu sự kiện, nên 'theo số dòng' đúng một phần với khoản đó. Ý dạy chính (log chi tiết hơn thì tốn hơn) không đổi, nên mức đúng là Low chứ không phải High. Đề xuất sửa của người audit là hợp lý.",
+    "bang_chung": "https://aws.amazon.com/cloudwatch/pricing/ : '$0.50 per GB of ingested logs'. https://www.datadoghq.com/pricing/?product=log-management : 'Per ingested or scanned GB'; indexing 'Per million log events'."
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "slug": "sua-mot-cho-khong-lam-hong-cho-khac",
+  "id": 2530,
+  "unit": "L135-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI không tự giữ bản của bạn trừ khi bạn tự lưu",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: nhiều công cụ AI soạn trang/văn bản (canvas, artifact, trình dựng trang) có lịch sử phiên bản và cho quay lại bản trước. Phương án nhiễu sai vì chữ \"luôn\", nhưng lời giải lại khẳng định điều ngược lại tuyệt đối.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Có công cụ giữ lịch sử phiên bản, có công cụ không, và bạn không nên đặt đường lui vào chỗ mình không kiểm soát; tự lưu bản sao có ngày là chắc nhất.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi bạn nhờ AI sửa, nó thường trả về cả trang chứ không chỉ dòng bạn nói.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế duy nhất của bài (vì sao AI đổi chỗ không được nhắc) chỉ được nêu trong một đoạn ba câu: mô hình sinh lại toàn bộ chữ mỗi lần, nên mọi chi tiết đều được \"viết lại\" chứ không \"giữ nguyên\". Không giải thích vì sao dặn giữ nguyên giảm nhưng không loại bỏ rủi ro, và không dạy cách thu hẹp đầu ra (xin AI chỉ trả về đoạn đã đổi, hoặc tự dán đoạn đó vào).",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn nối: AI không sửa tại chỗ mà viết lại; vì vậy cách chắc hơn là xin nó chỉ trả về dòng mới rồi tự thay, hoặc xin liệt kê mọi chỗ đã đổi để đối chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Lưu bản sao đặt tên có ngày.",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn bước lưu-nói hẹp-xem lại-quay về lặp gần nguyên văn ở diagram, flow sections[4], list sections[9], keyTakeaways và summary.formula. List lại đứng sát closing: hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ list sections[9] hoặc thay bằng một paragraph nói hệ quả (vì sao bước 4 là quay về chứ không vá); để keyTakeaways thêm góc nhìn thay vì chép flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Nó dùng chữ in hoa trong yêu cầu của bạn như lệnh sửa toàn bộ",
+      "loai": "quiz",
+      "vi_sao": "Cùng với \"Nó cố làm khác đi để bạn thấy nhiều thay đổi\", đây không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); câu \"vì sao\" duy nhất của bài thành câu loại trừ dễ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"AI nhớ sai trang cũ vì nó lưu trang trên máy chủ\" hoặc \"Dặn giữ nguyên là đủ để AI không bao giờ đổi chỗ khác\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: sửa một chỗ, hỏng chỗ khác",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có hai heading, heading thứ hai là nhãn \"Tập làm: một buổi sửa thật\"; đọc riêng heading không ra mạch lập luận. Trực giác (thợ sơn) nằm trong khối feynman, bị gập vào \"Học sâu hơn\" nên phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề, ví dụ \"AI viết lại chứ không sửa tại chỗ\" → \"Nói hẹp, kiểm rộng\" → \"Hỏng thì quay về, đừng vá\"; đưa một câu của phép so sánh thợ sơn lên paragraph đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[0].text",
+      "quote": "Bánh nhà Hà - bánh ngọt làm mỗi sáng.",
+      "loai": "su-pham",
+      "vi_sao": "Đề bài chỉ nói bản gốc có \"tiêu đề Bánh nhà Hà\", nên người học không biết vế \"bánh ngọt làm mỗi sáng\" là của bản gốc hay AI tự thêm; đánh dấu đoạn này bị chấm sai mà không có căn cứ.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ trong task bản gốc có cả dòng giới thiệu \"bánh ngọt làm mỗi sáng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Nói rõ chỉ đổi dòng tiêu đề thành câu mới, giữ nguyên mọi phần còn lại",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng của câu mở đầu dài nhất (70 ký tự so với 46-56), lệch khỏi dải ±20%; cùng mẹo ở quiz[0].",
+      "nguon": null,
+      "de_xuat": "Kéo dài một phương án nhiễu bằng chính sai lầm của nó, không cắt đáp án.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "lib/lessons-data/sua-mot-cho-khong-lam-hong-cho-khac.json",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; đã kiểm JSON hợp lệ và đo độ dài phương án."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không tự giữ bản của bạn trừ khi bạn tự lưu — các công cụ AI phổ biến (canvas, artifact, trình dựng trang) ở 2026-11 có lịch sử phiên bản không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống cụ thể và nhất quán (giờ mở cửa 7→8, số điện thoại mất) chạy suốt từ whyItMatters, aiLab soát lỗi tới scenario, cho người học tập đúng thói quen kiểm cả trang.",
+  "giong_van": "Câu ngắn, tự nhiên, xưng bạn thân thiện; nhưng heading ít và mang tính nhãn, cùng một quy trình bốn bước lặp ở năm trường nên đọc như danh sách nhắc việc hơn là giải thích."
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "bien-ban-hop-tu-ban-ghi-chu-roi",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thứ tự trong lessons-data (sau balanceLessonQuizzes): 0='xem lại hợp đồng | cả nhóm', 1='cuối tuần này', 2=đáp án đúng (correct=2), 3='soạn hợp đồng mới'. Lời giải gọi theo vị trí: 'dòng thứ hai' khớp index 1, 'dòng thứ tư' khớp index 3, nhưng 'dòng thứ ba đổi việc và đổi người' trỏ vào index 2 = chính đáp án đúng; phương án đổi việc/đổi người thực ra là dòng thứ nhất. Trình quiz bài học không xáo lại phương án (không có shuffle trong luồng quiz bài học, chỉ BossBattleModal v.v.), nên người học thấy đúng thứ tự này. Lỗi có thật; hạ xuống Medium vì khoá đáp án đúng và câu đầu lời giải vẫn mô tả rõ dòng đúng, người học có thể tự nhận ra nhờ nội dung mô tả.",
+    "bang_chung": "python3 đọc lib/lessons-data/bien-ban-hop-tu-ban-ghi-chu-roi.json quiz[4]: options[0]='Việc: xem lại hợp đồng | Người: cả nhóm | Hạn: chưa rõ', options[2]='Việc: lo hợp đồng | Người: B | Hạn: chưa rõ', correct=2"
+  },
+  {
+    "slug": "bat-loi-bien-ban-hop-ai-tom-tat",
+    "where": "sections[6].segments[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Task của chính khối ghi ghi chú gốc gồm báo giá, demo, ngân sách, hợp đồng, họp lại thứ Hai; segment 0 nói 'ba việc: báo giá, demo, hợp đồng' - bỏ ngân sách và đếm sai, trong khi không có trường error. Người học đối chiếu kỹ (đúng điều bài dạy) sẽ bấm dòng này và bị tính false flag. Tuy nhiên SpotErrorLab cho phép falseFlags <= 1 nên chỉ riêng dòng này không làm trượt bài; cộng thêm segment 2 ('demo dự kiến tuần sau' trong khi ghi chú là 'demo tuần sau?') thì có thể trượt. Ngoài ra đây là lỗi bỏ sót/đếm sai chứ không hẳn 'tự thêm', nên mâu thuẫn nhẹ với lời dặn. Lỗi có thật nhưng hậu quả chấm điểm được đệm, nên Medium thay vì High.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx:193 'const ok = caught === errorIdx.length && falseFlags <= 1;'; task: 'báo giá - ai gửi?; demo tuần sau?; ngân sách chưa có; chị Lan xem thử hợp đồng; họp lại thứ Hai'"
+  },
+  {
+    "slug": "bat-loi-bien-ban-hop-ai-tom-tat",
+    "where": "quiz[2].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi so sánh giữa bốn phương án đã cho (sai chính tả tràn lan, bỏ hết việc, dịch nhầm sang tiếng Anh, gắn người và hạn cho việc chưa ai nhận); trong tập đó đáp án khoá rõ ràng là loại thường gặp nhất, và ba phương án còn lại đều hiếm/dễ thấy như lời giải nói. Bản thân lời giải (vị trí bị buộc) chỉ viết 'lỗi hay gặp', không khẳng định 'nhất'. Bỏ sót nội dung không nằm trong các phương án nên không làm khoá sai; cùng lắm chữ 'nhất' ở đề hơi tuyệt đối - một vấn đề diễn đạt nhỏ, không phải lỗi nội dung ở explanation.",
+    "bang_chung": "lessons-data quiz[2].explanation: 'Vì thế lỗi hay gặp là gắn người và hạn cho việc chưa ai nhận.' - không có chữ 'nhất'; các phương án còn lại: chính tả, bỏ hết việc, dịch nhầm tiếng Anh"
+  }
+]

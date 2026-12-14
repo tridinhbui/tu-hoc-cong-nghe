@@ -1,0 +1,117 @@
+{
+  "slug": "cong-cu-dung-mot-tuan-roi-bo-vi-sao-thoi-quen-khong-bam",
+  "id": 2413,
+  "unit": "L123-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Một: công cụ chưa gắn vào việc nào cố định, nên khi bận thì quay lại cách cũ.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài (vì sao gắn vào việc có sẵn thì thói quen bám: tín hiệu kích hoạt sẵn có, bớt một quyết định phải nhớ) chỉ được nêu thành ba gạch đánh số, không giải thích từng bước; phép so sánh tập gym giải thích nó lại nằm trong khối feynman bị gập ở cuối.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau đoạn này giải thích vì sao việc có sẵn đóng vai tín hiệu kích hoạt và vì sao nhắc nhở không thay được tín hiệu đó; nêu cả giới hạn (việc có sẵn bị huỷ thì thói quen mới cũng rơi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "40% (= 2 ÷ 5, nhầm mẫu số)",
+      "loai": "quiz",
+      "vi_sao": "Số 5 không có trong đề (8 người, 2 người còn dùng), nên phép chia này không phải sai lầm người học thật sự mắc; tương tự '4% (= 1 ÷ 25)' ở options[2]. Lời giải cũng tự nhận 'không có phép chia nào tương ứng với số liệu đề bài' - tức nhiễu không mang sai lầm thật (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu mang sai lầm thật từ chính số liệu, vd. '33% (= 2 ÷ 6, chia cho số người đã bỏ)' hoặc '2% (= 2 ÷ 8 đọc nhầm thành số tuyệt đối)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Trí nhớ con người chỉ giữ được thói quen trong bảy ngày",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu là khẳng định bịa không ai thật sự tin, cùng với 'Công cụ mới luôn kém hơn cách làm cũ' (options[0]) bị loại ngay; đồng thời đáp án đúng ở câu này là phương án dài nhất duy nhất (79 ký tự so với 36-55).",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật, vd. 'Vì tuần đầu mọi người chưa học hết tính năng, nên cần thêm buổi đào tạo' - dài ngang đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "và không ai ghét thay đổi nói chung",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối ngược với điều đã biết về thiên lệch giữ nguyên hiện trạng (status quo bias); ý đúng là 'ghét thay đổi' không phải lời giải thích đủ cho việc bỏ công cụ.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'và ngại thay đổi không giải thích được vì sao chính những người đó dùng hăng tuần đầu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6]",
+      "quote": "Chọn một việc lặp lại, không chọn cả công việc.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền sau comparison không có đoạn nối (chuẩn mục 2 luật 1), và bốn ý của nó chép lại gần nguyên bốn bước đầu của flow ở sections[4] ngay phía trên.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nói điều flow chưa nói (vì sao chọn một bước chứ không mọi bước).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Thói quen không bám vì công cụ chưa nằm trong việc có sẵn, không phải vì công cụ kém hay người lười.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'gắn vào việc có sẵn thì thói quen bám' lặp ở whyItMatters, explanation, keyTakeaways[1], sections[1].oneLiner, sections[5], closing[0] mà không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyIdea để thêm góc nhìn, vd. về cách đo hoặc giới hạn của cách làm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba nguyên nhân hay gặp",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và là nhãn chứ không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Tách thân bài thành 2-3 heading mệnh đề, vd. 'Khi bận, người ta làm theo luồng có sẵn' → 'Nhắc nhở thêm việc phải nhớ, gắn vào việc thì không'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Vì sao thói quen không bám đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh tập gym - trực giác chính của bài, được nhắc cả ở subtitle - nằm trong khối feynman bị gập vào 'Học sâu hơn', nên phần lớn người học đọc subtitle về gym mà không thấy phần giải thích.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh gym vào lead hoặc paragraph đầu thân bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 2/5=40%, 6/8=75%, 1/25=4%, 2/8=25%: các con số khớp phép tính ghi kèm; bài không có khối code/exercise."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống, scenario và aiLab soát lỗi bịa số gắn sát việc thật của người đi làm, và realWorldExample tự nhận là minh hoạ.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài là chuỗi đoạn liệt kê dưới một heading nhãn và cùng một ý lặp ở nhiều trường."
+}

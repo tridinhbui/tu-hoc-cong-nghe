@@ -1,0 +1,100 @@
+{
+ "slug": "freelancer-viet-bao-gia-ro-pham-vi-so-lan-sua",
+ "id": 2226,
+ "unit": "L104-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[3].text",
+   "quote": "Một báo giá làm được việc của nó cần ba thứ",
+   "loai": "su-pham",
+   "vi_sao": "Bài trình bày ba phần như đủ cho một báo giá, trong khi báo giá freelancer thường còn cần thời hạn giao, mốc thanh toán/đặt cọc và thời hạn hiệu lực của báo giá; aiLab còn dặn AI không thêm 'thời hạn nào', nên người học làm theo sẽ gửi báo giá thiếu hạn giao và điều kiện trả tiền.",
+   "nguon": null,
+   "de_xuat": "Nói rõ ba phần này là phần chống 'sửa thêm', và nhắc rằng hạn giao, mốc thanh toán do chính bạn điền (bài 9 về nhắc thanh toán dựa vào chính ngày đến hạn này).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Thiếu một phần, sẽ có lúc khách và bạn hiểu khác nhau.",
+   "loai": "su-pham",
+   "vi_sao": "Thân bài chỉ có một paragraph hai câu và một heading; cơ chế vì sao ranh giới viết trước giảm tranh cãi (một điểm tham chiếu chung đã được đồng ý, việc nói 'không' chuyển thành dẫn lại điều khoản) chỉ được nêu, không giải thích; trực giác thực đơn nằm trong feynman bị gập vào 'Học sâu hơn'.",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph: vì sao con số cụ thể biến lời từ chối thành lời dẫn lại, khi nào nên linh hoạt, và sai lầm 'sửa không giới hạn' ngay trong thân bài.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Ba phần không thể thiếu",
+   "loai": "su-pham",
+   "vi_sao": "Heading duy nhất của bài là nhãn, không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận.",
+   "nguon": null,
+   "de_xuat": "Đổi thành mệnh đề, ví dụ 'Ranh giới phải có con số thì mới dẫn lại được'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].question",
+   "quote": "Bạn nên làm gì với phần này của báo giá?",
+   "loai": "quiz",
+   "vi_sao": "Câu hỏi nói điều khoản phạt nằm 'trong mẫu hợp đồng họ gửi' rồi lại hỏi về 'phần này của báo giá'; phương án nhiễu 'báo giá chỉ là văn bản tham khảo' và lời giải 'Bỏ qua vì đó là báo giá là hiểu nhầm' trộn hai văn bản, khiến câu khó hiểu.",
+   "nguon": null,
+   "de_xuat": "Hỏi 'Bạn nên làm gì với điều khoản này?' và viết lại nhiễu cho khớp bối cảnh hợp đồng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[4]",
+   "quote": "Ranh giới ghi từ đầu giúp bạn từ chối việc thêm mà không cãi nhau.",
+   "loai": "bien-tap",
+   "vi_sao": "Gần trùng câu trong whyItMatters ('giúp bạn từ chối việc phát sinh mà không phải cãi nhau') và closing[0]; công thức ba phần cũng lặp ở explanation, sections[3], summary.formula, keyTakeaways[0], summary.action.",
+   "nguon": null,
+   "de_xuat": "Viết lại vị trí sau để thêm góc nhìn mới (ví dụ chi phí của việc làm không công).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[3]",
+   "quote": "Lời cảm ơn cuối thư và câu chúc khách một ngày tốt lành",
+   "loai": "quiz",
+   "vi_sao": "Ba nhiễu của câu này (chào hỏi, trình bày bảng, lời cảm ơn) không phải sai lầm người học thật sự mắc; câu thành chọn cái duy nhất có con số. Tương tự quiz[0].options[0] 'Để báo giá trông dài hơn'.",
+   "nguon": null,
+   "de_xuat": "Thay bằng nhiễu thật, ví dụ 'Danh sách việc trong giá, còn giá phát sinh để AI đề xuất theo thị trường'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].title",
+   "quote": "Khách xin thêm lần sửa thứ tư",
+   "loai": "bien-tap",
+   "vi_sao": "Tiêu đề nói lần thứ tư trong khi nút s1 ghi 'Đây đã là lần thứ ba.' và báo giá gồm 2 lần sửa.",
+   "nguon": null,
+   "de_xuat": "Sửa tiêu đề thành 'lần sửa thứ ba'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "aiLab cho thấy rõ hậu quả của từng phần prompt thiếu (AI tự thêm ưu đãi 10%, bảo hành 12 tháng) và kịch bản gộp chỗ sửa là cách xử lý thực tế.",
+ "giong_van": "Câu ngắn, tự nhiên, đúng giọng người đi làm; nhưng ý 'ba phần' và 'từ chối không cãi nhau' lặp ở gần như mọi trường."
+}

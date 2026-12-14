@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "hoi-mot-tai-lieu-thay-vi-doc-het-30-trang",
+    "where": "sections[9].nodes.bad1.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật và tự kiểm được trong chính khối scenario: s2 trích nguyên văn đoạn gốc 'từ 5 triệu đến dưới 20 triệu do trưởng phòng duyệt', khoản là 8 triệu, nên 'trưởng phòng' là đúng; bad2 còn phạt việc đổi sang 'giám đốc' ('đi sai cấp duyệt'). Vậy bad1 nói trang gốc ghi giám đốc duyệt là sai với chính tài liệu giả định. Khối aiLab cùng bài (sections có 'requires':['scope','ask','cite']) cũng chấm câu 'khoản chi trên 5 triệu cần trưởng phòng duyệt ... (mục 4.2, trang 12)' là câu trả lời tốt. Hạ từ High xuống Medium: đây là khối thực hành hình thành, không chấm điểm vào avg_quiz_score; bài học cốt lõi (mở trích dẫn trước khi chuyển) vẫn đúng, nhưng nhánh bad1 dạy một 'sự thật' sai về tài liệu và làm hỏng thông điệp rằng câu trả lời có trích dẫn hoá ra đúng khi kiểm.",
+    "bang_chung": "lib/lessons-data/hoi-mot-tai-lieu-thay-vi-doc-het-30-trang.json sections[9]: bad1 'trang gốc ghi khoản trên 5 triệu cần giám đốc duyệt'; s2 'từ 5 triệu đến dưới 20 triệu do trưởng phòng duyệt ... Khoản của bạn là 8 triệu'; bad2 'làm hồ sơ đi sai cấp duyệt' khi đổi thành giám đốc. Phép so: 5 ≤ 8 < 20 → trưởng phòng."
+  }
+]

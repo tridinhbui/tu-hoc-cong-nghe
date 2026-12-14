@@ -1,0 +1,106 @@
+{
+  "slug": "hang-doi-uu-tien-va-cach-ly",
+  "id": 196,
+  "unit": "L014-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Các tin nhắn ở những hệ thống hàng đợi khác nhau không còn giữ được thứ tự tương đối",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: tách việc sang nhiều hàng đợi thì mất thứ tự tương đối giữa chúng - đây là một cái giá thật và phổ biến của việc tách (ví dụ sự kiện 'tạo đơn' và 'huỷ đơn' rơi vào hai hàng). Câu hỏi 'Cái giá ... là gì?' không giới hạn, và lời giải không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Mỗi hàng đợi mới làm chậm mọi hàng đợi còn lại trên cùng máy chủ', hoặc hỏi 'cái giá bài này cảnh báo là gì'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].series[0].expr",
+      "quote": "min(1, max(0, x - n + 1)) * d / n",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã tính: với n = 10, d = 40 đường 'Mức ưu tiên' bằng 0 tới x = 9 rồi phẳng ở 4 phút (= d/n) bất kể bao nhiêu việc chậm. Biểu đồ vì thế cho thấy ưu tiên GIỚI HẠN thời gian chờ ở một phần nhỏ của một việc chậm, trong khi callout nói tin ưu tiên 'phải chờ họ xong' và scenario đặt thanh toán chờ 'bốn mươi phút' rồi coi ưu tiên là kết cục xấu. Không có đường hàng đợi chung không ưu tiên để so, nên hình không cho thấy cơ chế bài dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm đường 'Chung, không ưu tiên' (chờ tăng theo số việc xếp trước) và viết caption nói rõ: ưu tiên chỉ chờ người bận đầu tiên xong; nó vỡ khi mỗi việc chậm dài hoặc khi việc quan trọng cũng nhiều. Sửa callout cho khớp ('chờ một người trong số họ xong').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "người tiêu thụ vẫn bận với chúng khi hàng đợi không còn việc ưu tiên cao",
+      "loai": "quiz",
+      "vi_sao": "Lập luận trong lời giải lệch: người tiêu thụ bận với việc nhập khi không có việc ưu tiên cao là điều không hại gì; vấn đề là khi thanh toán tới thì mọi người tiêu thụ đã đang giữ việc nhập dài. Câu hiện tại khiến người học hiểu sai vì sao ưu tiên thấp không đủ.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Đặt ưu tiên thấp không đủ: khi thanh toán tới, cả mười người tiêu thụ có thể đang giữ việc nhập dài, và ưu tiên không giải phóng họ.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Mười, gom tất cả các loại công việc có thời gian xử lý tương tự nhau vào chung một chỗ",
+      "loai": "quiz",
+      "vi_sao": "Gần như bảo vệ được: cơ chế cả bài dạy là việc CHẬM chiếm hết người tiêu thụ của việc nhanh, nên gom theo thời gian xử lý là tiêu chí thực tế hay dùng; nhánh tốt của scenario cũng tách theo 'đặc tính khác nhau'. Lời giải chỉ bác bằng 'không phải tiêu chí quyết định thiệt hại', chưa đủ.",
+      "nguon": null,
+      "de_xuat": "Giữ con số 'Mười' sai rõ nhưng đổi lý do thành một sai lầm khác, hoặc nói rõ trong thân bài vì sao mức ảnh hưởng đứng trên thời gian xử lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Dùng chung một hàng đợi cho mọi việc là mặc định dễ nhất, và nó tạo ra một điểm hỏng chung mà không ai chọn một cách có ý thức.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý nguyên văn: whyItMatters và lead (sections[0]) là cùng một câu; realWorldExample.description gần như chép sections[5]; callout, quiz[0].explanation và scenario 'prio' lặp cùng câu 'mười người tiêu thụ... chờ họ xong'.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (ví dụ: một khách lớn là đủ để mọi khách khác chờ), và cho realWorldExample một ví dụ khác thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "giới hạn số tin nhắn mỗi khách hàng được xử lý cùng lúc",
+      "loai": "su-pham",
+      "vi_sao": "Cách chữa thứ hai (giới hạn đồng thời theo khách hàng) chỉ được nêu, không giải thích làm thế nào hay khi nào chọn nó thay vì hàng đợi riêng; bài không có ví dụ công cụ thật nào (cách hàng đợi phổ biến hỗ trợ ưu tiên, nhóm worker riêng), nên phần áp dụng dừng ở mức khái niệm.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn cơ chế: đếm việc đang chạy theo khách, quá ngưỡng thì trả việc về cuối hàng; nêu đánh đổi với hàng đợi riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Hàng đợi ưu tiên và cách ly",
+      "loai": "bien-tap",
+      "vi_sao": "Thiếu thuật ngữ gốc: không nêu bulkhead (mẫu cách ly), noisy neighbor (khách lớn chiếm chỗ), starvation (lời giải quiz[0] dùng 'đói tài nguyên'), consumer - người học không tra tiếp được.",
+      "nguon": null,
+      "de_xuat": "Kèm từ gốc ở lần đầu: 'cách ly (bulkhead)', 'người tiêu thụ (consumer)', 'hàng xóm ồn (noisy neighbor)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính expr ở n=2/10/20, d=5/40/60, x=0..20: không NaN/Infinity; đường ưu tiên là bậc thang 0 rồi phẳng d/n (4 phút ở mặc định)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế 'ưu tiên quyết định thứ tự lấy, không giải phóng người tiêu thụ đang bận' được nói rõ và scenario đi đúng hai bẫy (ưu tiên, tách hàng mà chung người).",
+  "giong_van": "Câu ngắn, giọng tự nhiên, heading có hướng lập luận; thiếu thuật ngữ gốc và lặp nguyên câu giữa whyItMatters, lead và realWorldExample."
+}

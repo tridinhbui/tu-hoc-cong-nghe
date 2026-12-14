@@ -1,0 +1,116 @@
+{
+ "slug": "du-an-bo-ba-thoi-quen-nhap-lieu-bang-giong-noi",
+ "id": 2384,
+ "unit": "L120-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 2
+ },
+ "total": 61.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[5].caption",
+   "quote": "Đường nào thấp hơn là cách nhanh hơn với số việc đó.",
+   "loai": "su-pham",
+   "vi_sao": "Hai đường là x*t và x*s, cùng đi qua gốc toạ độ: đường nào thấp hơn chỉ phụ thuộc t và s, không bao giờ đổi theo số việc (đã tính: hiệu luôn cùng dấu từ x=1 tới 10). Caption gợi ý ngược lại. Mô hình cũng bỏ mất chi phí cố định (mở ứng dụng, soát) mà chính feynman và realWorldExample dùng để giải thích vì sao ghi chú một dòng gõ nhanh hơn - hình không cho thấy cơ chế bài dạy.",
+   "nguon": null,
+   "de_xuat": "Thêm tham số chi phí cố định mỗi lần nói (c) và cho trục x là độ dài nội dung (số câu), với chuỗi 'x * t' và 'c + x * s', để thấy điểm cắt; caption nói rõ ngắn hơn điểm cắt thì gõ nhanh hơn.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].question",
+   "quote": "Nhật ký khách chỉ có một dòng, nói lại mất thêm bước mở ứng dụng. Nên làm gì?",
+   "loai": "su-pham",
+   "vi_sao": "Ý chi phí ẩn của ghi chú ngắn chỉ được giải thích trong feynman (gập ở 'Học sâu hơn') và realWorldExample; thân bài hiển thị chỉ có câu 'nội dung hơi dài' ở sections[3], không nói vì sao.",
+   "nguon": null,
+   "de_xuat": "Làm giàu paragraph sections[3]: thêm đoạn '**Chi phí cố định.**' nói mỗi lần nói tốn thời gian mở ứng dụng và soát dù nội dung dài hay ngắn.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[2]",
+   "quote": "Vì ba việc là số lượng tối đa AI xử lý",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu vô nghĩa, loại ngay; cùng câu có 'Vì điện thoại chỉ cho phép nhập giọng nói ba lần mỗi ngày trong một ứng dụng', và quiz[1].options[3] 'Không cần tính, chỉ cần cảm giác' cũng là nhiễu rỗng. Câu chỉ còn hai lựa chọn thật.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật: 'Vì chọn ít việc thì không cần bấm giờ', 'Vì ba việc khác nhau cho kết quả trung bình đúng hơn mười việc giống nhau'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].items[0]",
+   "quote": "Chọn ba việc lặp lại, không phải mọi việc.",
+   "loai": "bien-tap",
+   "vi_sao": "Trùng nguyên văn keyTakeaways[0]; ba ý còn lại của list cũng chép keyTakeaways. List đứng liền closing - hai khối liệt kê liền nhau không có đoạn nối.",
+   "nguon": null,
+   "de_xuat": "Thay 1 đổi 1 list thành paragraph 'Sai lầm thường gặp' về việc chỉ bấm giờ phần nói (hiện chỉ có ở summary.commonMistake).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Ba việc hợp với giọng nói",
+   "loai": "su-pham",
+   "vi_sao": "Bài chỉ có một heading; phần đo lường - lõi của mini dự án - không có heading hay đoạn giải thích riêng, công thức chỉ ở summary.formula.",
+   "nguon": null,
+   "de_xuat": "Đổi lead/paragraph để có đoạn in đậm '**Phép đo trung thực.**' nêu công thức phút gõ − (phút nói + phút soát) và vì sao phải bấm giờ từ lúc mở ứng dụng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].text",
+   "quote": "Cảm giác 'nói nhanh hơn' thường đúng ở những ngày đầu vì bạn thấy mới, rồi lệch dần.",
+   "loai": "bien-tap",
+   "vi_sao": "Lập luận ngược: cảm giác mới mẻ là thứ làm cảm giác LỆCH, không làm nó đúng.",
+   "nguon": null,
+   "de_xuat": "Viết: 'Những ngày đầu bạn thấy nói nhanh hơn vì nó mới; cảm giác ấy không phải số đo.'",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[0].text",
+   "quote": "Bài cuối của phần này",
+   "loai": "bien-tap",
+   "vi_sao": "Bài 6 của cùng chặng đi ngay sau; 'phần này' không được định nghĩa nên đọc như bài cuối chặng.",
+   "nguon": null,
+   "de_xuat": "Viết 'Bài cuối của phần nhập liệu bằng giọng nói'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "quiz[2].options",
+   "ket_qua": "khop",
+   "ghi_chu": "Tính lại: 8×(3−1,5)=12; 3−1,5=1,5; 8×3=24; 8×(3+1,5)=36 - mọi chú thích phép tính trong phương án đúng."
+  },
+  {
+   "where": "sections[5].series",
+   "ket_qua": "khop",
+   "ghi_chu": "Tính x*t và x*s trên toàn miền tham số: không NaN; hiệu x*(t−s) không đổi dấu theo x."
+  },
+  {
+   "where": "sections[8].nodes.good.text",
+   "ket_qua": "khop",
+   "ghi_chu": "12+20+10=42, khớp 'hơn 40 phút mỗi tuần'."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Mini dự án có phép đo trung thực (tính cả phút soát), một câu tính toán có nhiễu mang phép tính đúng và aiLab cho thấy rõ AI bịa 'kẹt kho', 'sốt ruột' khi thiếu ràng buộc.",
+ "giong_van": "Gọn và tự nhiên, ví dụ xe máy - đi bộ dễ nhớ; nhưng list chép keyTakeaways và phần cơ chế chính nằm trong feynman bị gập."
+}

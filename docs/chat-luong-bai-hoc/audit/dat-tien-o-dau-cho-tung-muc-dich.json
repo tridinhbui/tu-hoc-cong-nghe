@@ -1,0 +1,145 @@
+{
+  "slug": "dat-tien-o-dau-cho-tung-muc-dich",
+  "id": 318,
+  "unit": "L028-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Máy chủ đặt múi giờ khác gây ra vấn đề gì với cron?",
+      "loai": "su-pham",
+      "vi_sao": "Múi giờ của cron không được nhắc ở bất kỳ khối nào trong sections, opening, summary hay keyTakeaways; chỉ có trong lời giải của chính câu này.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng vào conceptTable \"Ba cái bẫy\" (thành bốn) hoặc một câu trong flow bước 1: cron dùng giờ máy chủ, máy đám mây thường để UTC, 02:00 UTC là 09:00 giờ Việt Nam.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Đây đúng cảnh báo của Chặng 1: bản sao lưu chưa từng phục hồi thử thì chưa phải bản sao lưu",
+      "loai": "su-pham",
+      "vi_sao": "Không bài nào ở Chặng 1 của lộ trình này nói về sao lưu; ý này là bài sao-luu-chua-khoi-phuc-thu-thi-chua-phai-sao-luu-cua-ban (Chặng 59, Bài 15), nằm rất xa phía sau.",
+      "nguon": null,
+      "de_xuat": "Bỏ tham chiếu Chặng 1, hoặc nói ý đó trực tiếp không dẫn chặng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.nuot-loi.text",
+      "quote": "Cron không còn gửi thư báo lỗi, nhưng script vẫn thất bại như cũ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cron gửi thư khi lệnh có đầu ra, không dựa vào mã thoát. Thêm \"|| true\" chỉ đổi mã thoát (và chặn set -e); thông báo \"pg_dump: command not found\" vẫn ra stderr và vẫn bị gửi thư. Hậu quả thật của || true là script chạy tiếp với bản sao lưu rỗng và không còn dừng.",
+      "nguon": null,
+      "de_xuat": "Viết lại: \"|| true làm script chạy tiếp như thể không có gì, tạo ra bản sao lưu rỗng - và set -e không còn dừng nó được.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].code",
+      "quote": "30 2 * * *   /home/an/sao-luu.sh /srv/app >> /var/log/sao-luu.log 2>&1",
+      "loai": "ma",
+      "vi_sao": "Crontab mở bằng \"$ crontab -e\" (tài khoản thường an), nhưng chuyển hướng vào /var/log; trên Debian/Ubuntu /var/log thuộc root:syslog nên an không tạo được tệp, shell của cron báo Permission denied và lệnh không chạy - đúng kiểu hỏng im lặng mà bài cảnh báo. Khối mã cũng trộn dòng $ với nội dung crontab, không có caption nói vì sao.",
+      "nguon": null,
+      "de_xuat": "Ghi nhật ký vào /home/an/log/sao-luu.log, hoặc ghi chú phải tạo sẵn tệp và cấp quyền; caption nói vì sao có 2>&1.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba cách kia đều đòi hỏi ai đó nhớ đi kiểm.",
+      "loai": "quiz",
+      "vi_sao": "Không đúng với phương án \"Đặt thêm một tác vụ thứ hai chạy sau để kiểm tra kết quả của tác vụ đầu\" - cách đó tự động. Lý do thật nó kém là nó chạy trên cùng cron/cùng máy, nên khi cron hay máy chết thì cả hai cùng im.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: nêu riêng vì sao tác vụ kiểm thứ hai thất bại cùng lúc với tác vụ chính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[1].def",
+      "quote": "Cần khoá tệp để bản thứ hai tự thoát.",
+      "loai": "su-pham",
+      "vi_sao": "Khoá tệp chỉ được nêu tên, không có lệnh hay cơ chế (flock -n, tệp khoá giữ bởi tiến trình), dù quiz[2] và application yêu cầu làm việc này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào khối code một dòng ví dụ: */5 * * * * flock -n /tmp/sao-luu.lock /home/an/sao-luu.sh, kèm chú thích -n nghĩa là thoát ngay nếu đã có bản chạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].solution",
+      "quote": "return khopTruong(phut, t.phut) && khopTruong(gio, t.gio) && khopTruong(ngay, t.ngay) && khopTruong(thang, t.thang) && khopTruong(thu, t.thu);",
+      "loai": "ky-thuat",
+      "vi_sao": "Cron chuẩn khớp ngày-tháng HOẶC thứ khi cả hai trường đều bị giới hạn (vd. \"0 9 1 * 1\" chạy mọi ngày 1 và mọi thứ Hai); bộ đọc trong bài dùng AND cho mọi trường mà không báo đây là đơn giản hoá. Không biểu thức nào trong bài tập chạm trường hợp đó nên đầu ra vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong task hoặc explanation: bản này đơn giản hoá, cron thật OR hai trường ngày khi cả hai khác *.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Chạy được là một chuyện, biết nó chạy là chuyện khác",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading; conceptTable, callout, code, exercise, flow, scenario nối nhau không có heading, và ba khối conceptTable–callout–code không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước khối code (\"Năm trường đọc từ trái sang phải\") và trước flow (\"Đảo chiều phép kiểm\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Biết trước hai cái bẫy của nó",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài trình bày \"Ba cái bẫy quen thuộc\" (conceptTable), whyItMatters nói hai.",
+      "nguon": null,
+      "de_xuat": "Thống nhất số bẫy.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng như mong đợi: 1-5, */15, 9,18 ra \"(không)\", trượt expectedOutput."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng expectedOutput bốn dòng."
+    },
+    {
+      "where": "sections[4].code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đọc kỹ: ba dòng lịch đúng cú pháp năm trường và đúng nghĩa ghi trong bài; vấn đề quyền ghi /var/log ghi ở findings."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "grep CRON /var/log/syslog | tail -3 — Debian 12 trở đi không cài rsyslog mặc định nên /var/log/syslog có thể không có; Ubuntu bản hiện hành và RHEL (/var/log/cron) thì sao? Có nên thêm journalctl -u cron?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "sao-luu-chua-khoi-phuc-thu-thi-chua-phai-sao-luu-cua-ban",
+      "noi_dung": "Bài gán ý \"bản sao lưu chưa từng phục hồi thử thì chưa phải bản sao lưu\" cho Chặng 1, nhưng ý đó ở bài này (Chặng 59, Bài 15)."
+    }
+  ],
+  "diem_manh": "Ý \"cảnh báo khi vắng tín hiệu, không phải khi có lỗi\" được dạy bằng callout, flow từng bước và kịch bản pg_dump - một cơ chế thật, giải thích được vì sao.",
+  "giong_van": "Giọng rõ và tự nhiên, câu ngắn; nhưng chỉ một heading cho cả thân bài và vài tham chiếu chặng sai."
+}

@@ -1,0 +1,32 @@
+{
+  "unit": "L010-3",
+  "claims": [
+    {
+      "slug": "kich-thuoc-goi-tai-ve",
+      "where": "sections[3].text (callout 'Bộ nhớ đệm không cứu được'); cùng ý ở practicePrompt.explanation, quiz[0].explanation, diagram[1].label, sections[8].steps[3].detail, sections[9].nodes.compress.text",
+      "quote": "Ngay cả khi bộ nhớ đệm hoạt động hoàn hảo, thiết bị vẫn phân tích và chạy lại toàn bộ lượng mã đó mỗi lần người dùng mở trang.",
+      "claim": "Bộ nhớ đệm hoàn hảo cũng không bỏ được việc phân tích (parse/compile) và chạy lại toàn bộ mã ở mỗi lần mở trang.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://v8.dev/blog/code-caching-for-devs", "trich": "V8 deserializes the metadata and can skip compilation."},
+        {"url": "https://v8.dev/blog/cost-of-javascript-2019", "trich": "if the first two visits happen within 72 hours"}
+      ],
+      "de_xuat": "Tách hai phần: phần chạy (execute) đúng là phải làm lại mỗi lần mở trang; phần phân tích/biên dịch thì ở lượt truy cập lặp lại trình duyệt có thể bỏ qua nhờ bộ nhớ đệm mã (code cache), nhưng chỉ cho các hàm đã được biên dịch và theo heuristic, không bảo đảm. Ví dụ: 'Ngay cả khi bộ nhớ đệm hoạt động hoàn hảo, thiết bị vẫn phải chạy lại lượng mã đó mỗi lần mở trang, và phần phân tích chỉ được bỏ qua một phần, không chắc chắn.' Sửa tương ứng diagram[1].label ('Giải nén và phân tích - phải làm lại mỗi lần') và các explanation lặp ý.",
+      "ghi_chu": "Theo V8 (Chrome): lượt 'hot run' deserializes bytecode và bỏ qua biên dịch; chỉ hàm đã biên dịch lúc chạy mới được lưu; cơ chế mang tính heuristic. Ý chính của bài (kích thước gói vẫn quan trọng với người quay lại vì thực thi vẫn tốn luồng chính) vẫn đứng được; chỗ sai là chữ 'phân tích ... toàn bộ ... mỗi lần'. Không tra được tài liệu riêng cho Firefox/Safari 2026 vì hết hạn mức tìm kiếm; hai trang V8 được mở trực tiếp."
+    },
+    {
+      "slug": "kich-thuoc-goi-tai-ve",
+      "where": "sections[2].text (paragraph sau heading 'Chi phí không nằm ở chỗ bạn nghĩ'); cùng ý ở quiz[1].explanation ('phần vốn đã nhỏ hơn')",
+      "quote": "Trên mạng hiện nay, phần truyền thường nhỏ hơn phần xử lý",
+      "claim": "Thời gian truyền gói JS thường nhỏ hơn thời gian xử lý (phân tích, biên dịch, chạy) trên thiết bị.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://v8.dev/blog/cost-of-javascript-2019", "trich": "the dominant costs of processing scripts are now download and CPU execution time"}
+      ],
+      "de_xuat": "Làm mềm khẳng định so sánh: 'Tải về và thời gian chạy trên CPU là hai chi phí chính; trên điện thoại tầm trung phần xử lý thường đáng kể, và khác với phần truyền nó không được bộ nhớ đệm che hết.' Tránh nói chung chung 'phần truyền thường nhỏ hơn' khi không có số liệu kèm theo.",
+      "ghi_chu": "Nguồn V8 2019 xếp tải về NGANG HÀNG với thời gian chạy là chi phí chủ đạo, và nói parse/compile đã nhanh hơn 2x, giảm ~40% việc trên luồng chính - tức không ủng hộ trực tiếp việc 'truyền nhỏ hơn xử lý'. Tuy vậy, so sánh phụ thuộc mạng và thiết bị; không tìm được số liệu thiết bị tầm trung hiện hành (2026) vì đã hết hạn mức WebSearch trong lượt này, nên không hạ thành sai. Nửa sau của câu ('phần xử lý thì phải làm lại từ đầu ở mọi lần tải trang') vướng cùng vấn đề code cache ở khẳng định trên."
+    }
+  ]
+}

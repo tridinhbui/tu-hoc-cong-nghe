@@ -1,0 +1,127 @@
+{
+  "slug": "do-thi-va-cach-bieu-dien",
+  "id": 248,
+  "unit": "L019-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "Công cụ cài đặt phải phát hiện chu trình trong đồ thị đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Phần lớn trình quản lý gói (npm, pip) cài được phụ thuộc vòng mà không báo lỗi; chu trình chỉ là lỗi cứng ở công cụ dựng/biên dịch theo thứ tự (Make, Bazel, phụ thuộc giữa các crate của Cargo, phụ thuộc giữa project Gradle). Khẳng định chung \"công cụ cài đặt phải phát hiện và báo lỗi\" là quá đơn giản hoá; cùng ý lặp ở sections[8].text.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ sang công cụ dựng (\"hệ thống dựng như Make hay Bazel phải xếp thứ tự dựng và từ chối chu trình\"), hoặc nói rõ trình cài gói xử lý vòng bằng cách nào đó nhưng thứ tự dựng thì không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "phải duyệt danh sách của một trong hai, chứ không tức thì như ma trận",
+      "loai": "ky-thuat",
+      "vi_sao": "Chính bài tập của bài dựng danh sách kề bằng Set và gọi ke[ai].has(bb) - kiểm tra có cạnh trong thời gian gần như hằng số. Khẳng định \"phải duyệt\" chỉ đúng khi danh sách kề là mảng; bài không báo trước giới hạn đó, nên lý do chọn ma trận \"kiểm tra nối nhau rất nhiều lần\" ở quiz[2] yếu hơn bài nói.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: danh sách kề có thể là mảng (phải duyệt) hoặc tập hợp/bảng băm (tra gần như tức thì, tốn thêm bộ nhớ) - đúng cái bài tập đang dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Nó chỉ tồn tại khi đồ thị không có chu trình",
+      "loai": "su-pham",
+      "vi_sao": "Phát hiện chu trình và sắp xếp tôpô chỉ được nêu tên và kết quả, không có một bước cơ chế nào (Kahn: bỏ dần đỉnh bậc vào 0; hoặc DFS ba màu). Quiz[3] và quiz[4] hỏi về hai bài toán này.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 câu cơ chế Kahn: đếm bậc vào, lấy đỉnh bậc 0, giảm bậc hàng xóm; còn đỉnh mà không lấy được thì có chu trình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Danh sách kề: mỗi đỉnh giữ danh sách hàng xóm",
+      "loai": "ma",
+      "vi_sao": "Mã in năm dòng \"A: B,C\" ... \"E: D\" nhưng caption không nêu đầu ra và chỉ tả lại mã; điểm đáng học (mỗi cạnh vô hướng xuất hiện hai lần, nên 5 cạnh thành 10 mục) không được nói.",
+      "nguon": null,
+      "de_xuat": "Caption: \"5 cạnh thành 10 mục vì vô hướng ghi cả hai chiều → A: B,C ... E: D\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "có khoảng một trăm triệu cạnh. Danh sách kề lưu đúng chừng đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Kết bạn là vô hướng: một triệu người × trăm bạn = 100 triệu mục trong danh sách kề nhưng chỉ 50 triệu cạnh, vì mỗi cạnh được ghi hai lần (đúng như khối code ngay sau làm). Câu mở đầu cũng gọi đó là \"số quan hệ thật\".",
+      "nguon": null,
+      "de_xuat": "Viết \"khoảng năm mươi triệu cạnh, tức một trăm triệu mục vì mỗi cạnh ghi ở cả hai đầu\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].lines[1]",
+      "quote": "Bài sau khép lại phần đầu chặng: chọn cấu trúc nào cho một bài toán thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài sau là 249 (tập hợp); bài chọn cấu trúc là 250. Câu nối đã cũ.",
+      "nguon": null,
+      "de_xuat": "Nối sang bài tập hợp bằng nội dung, ví dụ đếm bạn chung trong bài tập chính là phép giao hai tập.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "\"question\": \"Danh sách kề lưu gì?\"",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã và bài tập nhưng năm câu quiz đều là định nghĩa/khi nào; không câu nào đọc mã (vd. dự đoán danh sách kề in ra, hoặc chỉ ra vì sao starter thiếu Hà).",
+      "nguon": null,
+      "de_xuat": "Thay quiz[1] (định nghĩa, đã có ở comparison) bằng câu đọc đoạn dựng danh sách kề một chiều và hỏi gợi ý nào bị thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "mô hình của bạn nói sai về thực tế, và mọi truy vấn kiểu ai đang theo dõi tôi đều trả lời sai",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp nguyên văn trong practicePrompt.explanation; paragraph sắp xếp tôpô (sections[9]) lặp gần nguyên văn trong quiz[4].explanation; câu mở đầu, sections[6] và scenario đều lặp phép tính một nghìn tỷ ô.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn thay vì chép.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "node: A: B,C / B: A,D / C: A,D / D: B,C,E / E: D; caption không ghi đầu ra."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng ba dòng expectedOutput."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Thiếu \"Hà (1 bạn chung)\" - trượt đúng vì đồ thị một chiều; cách sửa duy nhất là thêm chiều ngược, đúng kỹ năng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lựa chọn danh sách kề/ma trận kề được biện minh bằng con số cụ thể và bài tập bạn chung buộc người học thấy hậu quả thật của việc quên chiều ngược.",
+  "giong_van": "Rõ, câu ngắn, ẩn dụ sơ đồ tàu điện ở feynman dễ hiểu; thuật ngữ gốc (adjacency list/matrix, topological sort) không được nêu."
+}

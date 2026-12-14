@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "dat-tran-cho-agent-so-lan-va-quyen",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. 'Ba việc đầu' ý là ba hành động nêu trong đáp án đúng, không phải ba phương án đầu. Nhưng chữ 'đầu' chỉ khớp với thứ tự đọc khi đáp án đứng ở vị trí 0. Bản gốc trong s55-d.ts đặt đáp án ở chỉ số 1, nơi cụm này không khớp thứ tự đọc. Chỉ sau khi balanceLessonQuizzes đổi chỗ sang chỉ số 0 nó mới tình cờ khớp. Dù vậy người học không bị chấm sai: câu ngay sau ghi đích danh 'Đọc, soạn nháp nội bộ và đếm', nên cách hiểu 'ba phương án A, B, C' tự mâu thuẫn và bị loại ngay. Đây là cách viết dễ gãy khi thứ tự đổi, chưa phải lỗi nội dung.",
+    "bang_chung": "lib/ai-work-lessons/s55-d.ts: options[1]='Gửi thư, trả tiền và xoá dữ liệu', correct: 1. lib/lessons-data/<slug>.json: options[0] là phương án đó, correct: 0 (balanceQuestion đổi chỗ, targetSlot=(id+2)%4). Explanation câu 2: 'Đọc, soạn nháp nội bộ và đếm chỉ tạo ra thông tin' gọi tên ba phương án còn lại."
+  },
+  {
+    "slug": "dat-tran-cho-agent-so-lan-va-quyen",
+    "where": "sections[8].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài tự mâu thuẫn, đối chiếu ngay trong văn bản là thấy. sections[3] nói giới hạn phải nằm trong quy trình chứ không dựa vào 'sự cẩn thận' của công cụ. Feynman sections[1] ví trần với cầu dao, thứ ngắt từ bên ngoài thiết bị. Thế nhưng bài thực hành duy nhất về con số (aiLab) lại tạo ra một 'QUY TẮC CHO TRỢ LÝ', tức lời dặn gửi chính mô hình, gồm 'Không tự thử lại, không tự nâng trần'. Scenario sections[9] cho lựa chọn 'Trợ lý tự nâng trần lên 50 bước'. aiLab có phương án 'Tự tăng trần lên gấp đôi', quiz[4] có 'Agent tự tăng trần'. Cả ba ngầm coi trần là thứ agent vượt được, trái với một cầu dao thật. Một trần đặt bằng runtime hoặc cấu hình thì agent không tự nâng được. Callout sections[7] có bảo đọc tài liệu công cụ và hỏi IT, nên bài không sai hoàn toàn. Nhưng nó không nói rõ trang quy tắc khác cấu hình cưỡng chế, nên người học dễ hiểu viết 'tối đa 5 bước' vào prompt là đã có cầu dao. Hạ xuống Medium vì phép tính 20 x 5 = 100 đúng và trang quy tắc vẫn có giá trị như một bản đặc tả.",
+    "bang_chung": "sections[3]: 'giới hạn phải nằm trong quy trình, không nằm trong sự cẩn thận của công cụ'. sections[8].responses[0]: 'QUY TẮC CHO TRỢ LÝ TỒN KHO ... Không tự thử lại, không tự nâng trần'. sections[9].nodes.s1.choices[1]: 'Trợ lý tự nâng trần lên 50 bước để thử tiếp'. Phép tính: 20 × 5 = 100, khớp."
+  }
+]

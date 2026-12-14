@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "phong-kham-thay-ten-that-bang-ma-truoc-khi-nho-ai",
+    "where": "sections[5].segments[4].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Các đoạn của bản nháp nêu 8 mã khác nhau: KH03, KH01, KH07 (đoạn 0), KH02, KH05 (đoạn 1), KH04 (đoạn 2), KH06 (đoạn 3), KH08 (đoạn 4). Mỗi mã có ít nhất một lịch, nên bảng có ít nhất 8 lịch; nếu một mã có hai lịch thì tổng chỉ tăng chứ không giảm. Câu 'có 7 lịch hẹn' vì vậy chắc chắn sai, nhưng đoạn này không có trường error. Trong AiLabBlock.tsx, đoạn không có error mà bị đánh dấu thì nhận nhãn spotFalse = 'Đoạn này đúng'. Tức là người học bắt đúng lỗi lại được báo rằng câu đó đúng. Tôi hạ xuống Medium: khối vẫn cho qua (falseFlags <= 1), và đề bài là bấm vào 'câu AI tự bịa thêm', còn đây là lỗi đếm chứ không phải thông tin bịa thêm.",
+    "bang_chung": "Đếm mã khác nhau trong segments[0..4] = {KH01..KH08} = 8, khác 7. AiLabBlock.tsx:192-193: falseFlags = flags có segments[i].error === undefined; ok = caught === errorIdx.length && falseFlags <= 1. lesson-block-practice.ts:29: spotFalse: 'Đoạn này đúng'."
+  },
+  {
+    "slug": "phong-kham-thay-ten-that-bang-ma-truoc-khi-nho-ai",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong ngữ cảnh, câu này nhằm bác phương án nhiễu B ('mã do AI đặt nên không đáng tin'), tức là muốn nói đó không phải lý do phải hỏi quy định. Nhưng câu viết theo nghĩa đen là ai đặt mã cũng không quan trọng. Điều đó trái với chính bài: flow sections[4].steps[2] ghi 'KH01, KH02 do bạn tự đặt', list sections[9] ghi 'Bước 2 - Thay tên bằng mã bạn tự đặt'. Muốn AI đặt mã thì phải đưa tên thật cho AI trước. Lỗi có thật, nhưng chỉ là một mệnh đề trong lời giải, đáp án được chấm vẫn đúng, nên tôi xếp Medium chứ không phải High.",
+    "bang_chung": "sections[4].steps[2].detail: 'KH01, KH02 do bạn tự đặt, không đặt theo chữ cái tên'; sections[9].items[1]: 'Thay tên bằng mã bạn tự đặt'."
+  },
+  {
+    "slug": "phong-kham-thay-ten-that-bang-ma-truoc-khi-nho-ai",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Ví dụ kể theo thứ tự: AI sắp xếp theo giờ và đánh dấu lịch trùng, sau đó mới 'trước khi gửi bảng đã sắp xếp, chị hỏi quản lý'. Như vậy bảng đã được đưa cho AI trước khi hỏi. Thứ tự này trái với flow bước 5 'Hỏi quản lý rồi mới dán'. Nó cũng trái với closing của bài ('Bài sau: ba câu hỏi ngắn gửi quản lý trước khi dùng AI') và bài 2197 ('Hỏi trước, dùng sau', 'Hỏi trước rồi mới dùng'). Nút kết thúc good của scenario cũng chỉ ghi lại câu hỏi cho quản lý sau khi AI đã sắp xếp xong. Đây là mâu thuẫn trong cách dạy, không phải sai sự thật. Ví dụ đã ghi rõ là tình huống minh hoạ, và bảng đưa cho AI đã được ẩn danh, nên tôi xếp Medium.",
+    "bang_chung": "realWorldExample: 'AI sắp xếp theo giờ... Trước khi gửi bảng đã sắp xếp, chị hỏi quản lý'; sections[4].steps[4].label: 'Hỏi quản lý rồi mới dán'; sections[10].lines[1]: 'gửi quản lý trước khi dùng AI'; bài 2197 keyTakeaways: 'Hỏi trước, dùng sau.'"
+  }
+]

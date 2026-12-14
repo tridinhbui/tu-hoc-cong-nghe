@@ -1,0 +1,113 @@
+{
+  "slug": "nhac-khach-chua-thanh-toan-hoac-bo-gio-hang",
+  "id": 1836,
+  "unit": "L078-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "Hệ thống thấy đơn đã trả nên tự bỏ qua tin nhắc",
+      "loai": "ky-thuat",
+      "vi_sao": "Nút trước (sections[8].nodes.morning.text) đặt tiền đề bảng đối soát chỉ cập nhật vào 10 giờ còn tin đi lúc 9 giờ; đọc lại một nguồn chưa cập nhật vẫn thấy 'chưa trả', nên lựa chọn 'đọc lại trạng thái' không thể phát hiện khoản đã chuyển. Kịch bản dạy rằng kiểm tra lại là đủ, trong khi vấn đề thật là độ tươi của nguồn dữ liệu - người học cài đúng như bài vẫn nhắn nhầm khách đã trả.",
+      "nguon": null,
+      "de_xuat": "Ở nhánh tốt, đổi cách gửi thành: chỉ gửi sau khi bảng đối soát đã cập nhật (sau 10 giờ) hoặc đọc từ nguồn cập nhật tức thời; nói rõ 'đọc lại trạng thái chỉ có ích khi nguồn đó đã mới', còn câu 'nếu đã chuyển rồi, hãy trả lời tin này' là lưới an toàn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "luôn kiểm tra trạng thái ngay trước khi gửi",
+      "loai": "su-pham",
+      "vi_sao": "Nguyên nhân sự cố được nêu là 'bảng đối soát chỉ cập nhật vào buổi sáng', nhưng cách sửa chỉ là kiểm tra trạng thái trước khi gửi - không giải quyết nguồn cũ; cùng khoảng hở với kịch bản.",
+      "nguon": null,
+      "de_xuat": "Thêm vế: dời giờ gửi ra sau giờ cập nhật đối soát, hoặc nối nguồn thanh toán cập nhật tức thời.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Tăng dần: nhẹ ngày đầu, ngày ba nói rõ đơn sẽ bị huỷ",
+      "loai": "quiz",
+      "vi_sao": "Phương án này cũng là hai lần nhắc cách nhau hơn một ngày, đúng với đáp án; lời giải tự thừa nhận nó dùng được 'khi đơn thật sự có hạn giữ hàng do chính shop công bố' - và chính aiLab của bài (sections[5]) là trường hợp đó ('shop giữ hàng tới hết thứ Hai'). Người hiểu bài bảo vệ được câu này: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm không có bối cảnh hợp lệ, ví dụ 'Ba lần trong ngày đầu, rồi dừng hẳn' hoặc lời doạ huỷ khi shop không có chính sách giữ hàng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Nhắc khách chưa thanh toán hoặc bỏ giỏ hàng",
+      "loai": "su-pham",
+      "vi_sao": "Nửa 'bỏ giỏ hàng' của tiêu đề không được dạy trong thân bài: không có đoạn nào nói shop biết khách bỏ giỏ bằng cách nào, khác gì đơn chưa trả, hay khi nào được nhắn; chỉ xuất hiện ở feynman (nằm trong mục gập) và quiz[2].",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau sections[3] so sánh đơn chưa trả với giỏ bỏ dở (dữ liệu có được, mức đồng ý của khách, giọng phù hợp).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Lúc nào: chờ đủ lâu để khách có cơ hội tự làm, nhưng không lâu tới mức họ quên.",
+      "loai": "bien-tap",
+      "vi_sao": "Cả ba quy tắc của bài (lúc nào, giọng nào, khi nào im) và lưu ý pháp lý dồn vào một đoạn dưới một heading; bài chỉ có hai heading nên dàn ý đọc từ heading không ra mạch lập luận, và 'vì sao' của từng quy tắc phải đọc ở lời giải câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Tách thành ba heading-mệnh đề, mỗi quy tắc một đoạn có lý do; ví dụ 'Tin đi trước khi dữ liệu kịp cập nhật là tin nhắc nhầm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Nhắc một đến hai lần, cách nhau ít nhất một ngày, trong giờ làm việc, rồi dừng.",
+      "loai": "su-pham",
+      "vi_sao": "Khoảng cách 'ít nhất một ngày' giữa hai lần nhắc - chính là điều quiz[1] chấm - không có trong thân bài; flow sections[4] chỉ nói đủ hai lần thì dừng.",
+      "nguon": null,
+      "de_xuat": "Thêm khoảng cách giữa hai lần nhắc và lý do vào sections[4].steps[4].detail hoặc paragraph quy tắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Chờ đủ lâu, nhìn lại một lần, hỏi thăm nhẹ, biết dừng - bốn việc của người bán khéo.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn feynman oneLiner ('chờ, nhìn lại, hỏi thăm, biết dừng'); closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một hệ quả, ví dụ trách nhiệm của shop với mọi tin máy gửi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Giảm giá cho mọi giỏ bỏ dạy khách thói quen bỏ giỏ để chờ mã giảm",
+      "loai": "su-pham",
+      "vi_sao": "Lý do loại nhiễu giảm giá không xuất hiện ở thân bài; người học chỉ gặp nó sau khi trả lời.",
+      "nguon": null,
+      "de_xuat": "Nhắc ý này một câu trong phần giọng tin nhắc.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Nếu bạn nhắn cho khách vì mục đích quảng cáo chứ không chỉ về đơn họ đã đặt, hãy hỏi người phụ trách pháp lý về việc khách đã đồng ý nhận tin chưa — tin nhắc bỏ giỏ hàng có bị coi là tin quảng cáo cần đồng ý trước theo quy định chống tin rác hiện hành ở Việt Nam (2026-11) không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống cụ thể (đơn 21 giờ, đơn #1042, 450.000đ) xuyên suốt và aiLab dạy đúng ba lỗi thật khi nhờ AI soạn tin nhắc.",
+  "giong_van": "Câu ngắn, tự nhiên, ví von người bán ở chợ dễ hiểu; nhưng chỉ hai heading và một đoạn dồn ba quy tắc nên đọc như danh mục quy tắc hơn là lập luận."
+}

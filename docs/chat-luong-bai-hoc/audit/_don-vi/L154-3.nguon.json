@@ -1,0 +1,29 @@
+{
+  "unit": "L154-3",
+  "claims": [
+    {
+      "slug": "mang-cong-ty-va-mang-khach-vi-sao-co-hai-ten",
+      "where": "lib/lessons-data/mang-cong-ty-va-mang-khach-vi-sao-co-hai-ten.json > practicePrompt.explanation (câu cuối)",
+      "quote": "Và AI trò chuyện thường không gửi tin thay anh, nếu có thì anh vẫn phải duyệt nội dung.",
+      "claim": "Trợ lý AI trò chuyện thường không gửi tin nhắn/email thay người dùng.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://support.google.com/gemini/answer/13695044?hl=en",
+          "trich": "Make calls and send messages with your default apps or WhatsApp on Android devices."
+        },
+        {
+          "url": "https://support.google.com/gemini/answer/15574928?hl=en",
+          "trich": "Send a WhatsApp message to [contact name]."
+        },
+        {
+          "url": "https://help.openai.com/en/articles/11752874-chatgpt-agent",
+          "trich": "perform actions on your behalf (e.g., sharing files, modifying account settings)"
+        }
+      ],
+      "de_xuat": "Đổi thành: \"Một số trợ lý AI đã gửi được tin nhắn thay anh qua ứng dụng được kết nối, nhưng anh vẫn phải tự duyệt nội dung trước khi gửi, và không bao giờ kèm mật khẩu.\"",
+      "ghi_chu": "Trang hỗ trợ chính thức của Google xác nhận Gemini gửi được tin nhắn qua Messages/WhatsApp (Connected Apps, Android); trợ lý kiểu agent của OpenAI được mô tả là làm thao tác thay người dùng và hỏi xác nhận với hành động tác động lớn. Gmail trong Gemini theo trang đó chỉ tóm tắt/đọc, không thấy nói gửi email. Vì vậy vế 'thường không gửi tin thay anh' đã lỗi thời ở 2026-11; vế 'nếu có thì vẫn phải duyệt' vẫn là lời khuyên đúng (các trang không cam kết luôn có bước duyệt trước khi gửi). Ý chính của câu hỏi (không dán mật khẩu thật vào AI) không bị ảnh hưởng, nên mức Medium. Hạn chế: hết hạn mức WebSearch của lượt này, chỉ xác minh bằng WebFetch trên trang chính thức; chưa kiểm được trang của Claude/Copilot."
+    }
+  ]
+}

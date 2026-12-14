@@ -1,0 +1,122 @@
+{
+  "slug": "bien-tap-sua-loi-chinh-ta-va-giu-y-nguoi-viet",
+  "id": 2201,
+  "unit": "L102-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Để bạn so từng chỗ với bản gốc thay vì đọc lại cả bài",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dẫn tới làm sai: danh sách chỗ đổi do chính AI tự liệt kê không bảo đảm đầy đủ — mô hình có thể đổi một chỗ mà không ghi vào danh sách. Bài dạy soát theo danh sách 'thay vì đọc lại cả bài', nên đúng chỗ AI 'lén đổi ý' (lời giải quiz[1]) là chỗ dễ lọt nhất. Bài trước (quiz[0] của bien-tap-cat-ban-tin-dai-thanh-ba-cau) còn dạy hỏi lại AI thì nó 'thường trả lời tự tin rằng không đổi gì'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ danh sách của AI chỉ là gợi ý; muốn chắc phải so bằng công cụ so sánh văn bản (Compare trong Word/Google Docs, diff) hoặc đọc lại toàn văn. Sửa đáp án quiz[1] và sections[4].steps[2].detail cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Bản có danh sách thì soát nhanh hơn đọc lại cả bài.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi ở thân bài: quy trình năm bước không có bước nào phát hiện thay đổi mà AI không liệt kê; flow, diagram, list và keyTakeaways đều chỉ dựa vào danh sách AI tự khai.",
+      "nguon": null,
+      "de_xuat": "Thêm vào bước 3/4: dùng chức năng so sánh hai bản để thấy mọi chỗ khác, rồi đối chiếu với danh sách AI khai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "AI viết lại nhiều câu theo giọng của nó và đổi cả một số ý",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu mở đầu khẳng định 'đổi cả một số ý' là điều dễ xảy ra nhất với lời 'Sửa giúp tôi', trong khi thân bài sections[3] chỉ nói 'đôi khi thêm cả ý'; với bản nháp ngắn đầy lỗi, nhiều mô hình hiện nay trả bản sửa nhẹ — phương án [1] không hiển nhiên sai.",
+      "nguon": null,
+      "de_xuat": "Hạ mức khẳng định cho khớp thân bài: 'AI thay nhiều từ và câu theo giọng của nó, có khi thêm cả ý'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "AI hiểu \"sửa\" rộng hơn bạn tưởng",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; mọi khối sau đó (flow, aiLab, comparison, callout, scenario, list) không có heading dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow và trước callout, vd. 'Dặn phạm vi và xin danh sách chỗ đổi', 'Có những chữ AI không được đụng tới'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 3 - Xin danh sách từng chỗ đổi và so với bản gốc.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại flow sections[4], diagram và keyTakeaways, rồi đứng sát closing: hai khối liệt kê liền nhau không đoạn nối, ý lặp lần thứ tư.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nêu giới hạn của danh sách AI tự khai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Để AI biết mình đã làm việc chăm chỉ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, loại ngay khi đọc; cùng 'tô nhiều màu nên trông có vẻ đã được biên tập kỹ' khiến câu chỉ còn hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Để có bằng chứng AI đã sửa hết mọi lỗi trong bài'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Việc đổi 14h thành 2 giờ chiều chỉ là cách viết",
+      "loai": "quiz",
+      "vi_sao": "Theo chính phạm vi bài dạy ('giữ nguyên ... cách dùng từ', sections[4].steps[1]), đổi '14h' thành '2 giờ chiều' cũng là vượt phạm vi sửa lỗi; lời giải coi nó vô hại.",
+      "nguon": null,
+      "de_xuat": "Thêm một vế: đổi cách viết giờ không sai sự thật nhưng vẫn là việc lời dặn đã cấm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s3.text",
+      "quote": "Bạn trả lại 13 chỗ hợp lý và một chỗ đã sửa về đúng.",
+      "loai": "bien-tap",
+      "vi_sao": "'Trả lại' mơ hồ: đọc như bỏ 13 chỗ sửa, trong khi ý là giữ 13 chỗ và gửi cho đồng nghiệp.",
+      "nguon": null,
+      "de_xuat": "Viết 'Bạn giữ 13 chỗ sửa hợp lý, đưa chỗ 3 ngày về đúng bản gốc'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong question; đã đọc kiểm cấu trúc aiLab và scenario (mọi nhánh đi tới ending, không vòng lặp)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bien-tap-cat-ban-tin-dai-thanh-ba-cau",
+      "noi_dung": "Bài kia dạy hỏi lại AI có đổi gì không là không đáng tin ('thường trả lời tự tin rằng không đổi gì'); bài này lại dựa vào danh sách chỗ đổi do AI tự khai để khỏi đọc lại cả bài."
+    }
+  ],
+  "diem_manh": "aiLab spotError dùng một bản nháp thật với đúng hai lỗi điển hình (đổi số ngày, tự thêm ưu đãi) và scenario có nhánh giữ giọng 'nhé' của người viết.",
+  "giong_van": "Rõ, câu ngắn, ví dụ đời thường; khung bài và câu chữ gần như trùng khuôn với bài trước nên cảm giác lặp."
+}

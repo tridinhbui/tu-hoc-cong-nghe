@@ -1,0 +1,33 @@
+{
+  "unit": "L111-3",
+  "claims": [
+    {
+      "slug": "che-thong-tin-nhay-cam-truoc-khi-dua-vao-cong-cu",
+      "where": "practicePrompt.options[2] + practicePrompt.explanation",
+      "quote": "Giả thuyết công cụ lưu sẵn tên và tự đổi ký hiệu thì không có căn cứ trong tình huống này",
+      "claim": "Bài coi 'Công cụ lưu sẵn tên khách của anh từ những lần dùng trước' là phương án sai/không có căn cứ cho câu 'Điều gì có thể đã xảy ra?'. Thực tế 2026-11: Claude bật bộ nhớ mặc định ở gói cá nhân; ChatGPT tham chiếu hội thoại cũ trừ khi người dùng đã tắt; Gemini có bộ nhớ các cuộc chat trước. Nên tên dán ở phiên trước hoàn toàn có thể xuất hiện lại.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context",
+          "trich": "Free, Pro, Max, Ultra: memory is \"on by default\" (web, Desktop, Mobile)"
+        },
+        {
+          "url": "https://openai.com/index/memory-and-new-controls-for-chatgpt/",
+          "trich": "If you've already opted out of memory, ChatGPT won't reference past conversations by default."
+        },
+        {
+          "url": "https://help.openai.com/en/articles/8590148-memory-faq",
+          "trich": "Reference chat history lets ChatGPT use relevant information from past conversations"
+        },
+        {
+          "url": "https://support.google.com/gemini/answer/15637730",
+          "trich": "The memory of your past Gemini chats"
+        }
+      ],
+      "de_xuat": "Câu hỏi đang hỏi 'có thể đã xảy ra' nên phương án [2] cũng đúng về mặt thực tế. Hoặc đổi phương án [2] sang một nhầm lẫn thật sự sai (vd. 'Trợ lý đọc được lớp chữ bên dưới ô che màu đen' - lưu ý đây lại là chuyện có thật với PDF che bằng hình vẽ, nên chọn kỹ), hoặc nêu rõ trong đề rằng anh Nam dùng phiên mới, đã tắt bộ nhớ và chưa từng dán tên này. Sửa explanation: bỏ câu 'không có căn cứ', thay bằng nhắc rằng bộ nhớ/lịch sử trò chuyện thường bật mặc định nên cũng cần tắt hoặc xoá, đó là một lý do nữa để che từ lần dán đầu tiên.",
+      "ghi_chu": "Hạn mức tìm kiếm web của lượt đã hết nên không tìm thêm được; chỉ mở trực tiếp được trang chính thức. Claude: bộ nhớ bật mặc định cho Free/Pro/Max/Ultra; Team/Enterprise tuỳ quản trị (tổ chức tạo từ 31/10/2026 bật mặc định). ChatGPT: trang chính thức không nói thẳng mặc định nhưng câu 'đã opt out thì không tham chiếu' ngụ ý bật trừ khi tắt. Gemini: trang mở được không nêu mặc định, chưa xác minh phần mặc định. Phần 'tự đổi ký hiệu BÊN A thành tên thật' (options[3]) thì vẫn không có căn cứ."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "slug": "chuyen-kho-ma-sang-chuan-moi",
+  "id": 1442,
+  "unit": "L061-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "và một dòng cấu hình khiến cả đội tự động dùng danh sách đó",
+      "loai": "ky-thuat",
+      "vi_sao": "git config blame.ignoreRevsFile là cấu hình cục bộ (.git/config hoặc ~/.gitconfig), không commit vào kho được, nên KHÔNG tự áp cho cả đội: mỗi người phải tự chạy lệnh (hoặc qua script cài đặt). Chỉ giao diện blame của GitHub tự đọc tệp .git-blame-ignore-revs. Dạy như trên dẫn đội tưởng đã xong trong khi máy mỗi người vẫn blame ra commit định dạng.",
+      "nguon": null,
+      "de_xuat": "Viết: 'tệp danh sách nằm trong kho; mỗi người chạy một lần git config blame.ignoreRevsFile .git-blame-ignore-revs (đưa vào script cài đặt), còn GitHub tự đọc tệp này'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Thêm một dòng cấu hình nữa thì cả đội dùng danh sách đó mặc định mà không ai phải nhớ gõ thêm tham số.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi trong lời giải quiz có chấm điểm: cấu hình blame.ignoreRevsFile không chia sẻ qua kho, mỗi bản clone phải tự đặt; 'cả đội dùng mặc định' là sai.",
+      "nguon": null,
+      "de_xuat": "Sửa như explanation câu mở đầu: nêu rõ mỗi người đặt cấu hình một lần, hoặc dùng script cài đặt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Nhánh đang mở là chi phí lớn nhất và là chi phí duy nhất không sửa được sau khi đã chạy",
+      "loai": "dap-an",
+      "vi_sao": "Mâu thuẫn với chính bài: câu mở đầu khoá 'Mất dấu vết truy nguồn' là rủi ro lớn nhất và nói xung đột nhánh 'ngắn hạn và xử lý được'; flow steps[3] và nút scenario 'xong' cho thấy nhánh đang mở được xử lý SAU lượt chạy (chủ nhánh chạy cùng công cụ rồi hợp nhất, 'xung đột nhỏ và xử lý được'). Lời giải này vừa biến nhiễu 'Xung đột với nhánh đang mở' ở câu mở đầu thành đúng, vừa phủ nhận cách làm của flow.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Báo trước để các nhánh gộp về hoặc chuẩn bị định dạng lại là bước rẻ nhất trước khi chạy' - bỏ 'lớn nhất' và 'duy nhất không sửa được'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba việc kia đều nên làm nhưng không cái nào giữ được chuẩn ở nguyên chỗ.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án kia đều nên làm, trong khi câu hỏi 'việc bắt buộc phải làm là gì?' không giới hạn vào 'giữ chuẩn'. Riêng 'Chạy lại toàn bộ bộ kiểm thử một lần nữa trên nhánh chính đã gộp' còn được chính flow steps[0] yêu cầu ('Chạy bộ kiểm thử trước và sau') - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi: 'Việc nào giữ cho chuẩn mới không trôi lại?', và thay nhiễu chạy kiểm thử bằng một sai lầm thật (vd. 'Thông báo trên kênh chung và dựa vào mọi người nhớ').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Vì vậy lượt hai bắt buộc phải có bộ kiểm thử chạy trước và sau, còn lượt một thì không.",
+      "loai": "bien-tap",
+      "vi_sao": "'Lượt một/lượt hai' không được định nghĩa ở đâu (trong conceptTable nâng phiên bản là loại thứ ba, và câu hỏi nêu nâng phiên bản trước); vế 'lượt một thì không' còn trái flow steps[0].detail yêu cầu chạy kiểm thử trước và sau cả với định dạng lại.",
+      "nguon": null,
+      "de_xuat": "Gọi tên: 'nâng phiên bản bắt buộc có kiểm thử bảo chứng; định dạng lại thì chạy kiểm thử chỉ để xác nhận không có gì đổi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Thứ ít người lường là truy nguồn",
+      "loai": "bien-tap",
+      "vi_sao": "'Truy nguồn' là dịch tự chế cho git blame, dùng ở câu mở đầu, paragraph và quiz mà không kèm từ gốc; từ 'blame' chỉ xuất hiện ở scenario và flow, người học khó nối hai từ là một lệnh.",
+      "nguon": null,
+      "de_xuat": "Lần đầu viết 'truy nguồn (git blame)' rồi dùng thống nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[2].detail",
+      "quote": "Đặt hash commit vào tệp .git-blame-ignore-revs và trỏ cấu hình blame.ignoreRevsFile vào đó.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy một quy trình git cụ thể mà không có khối code nào cho lệnh thật (git config blame.ignoreRevsFile ..., git blame --ignore-rev, định dạng tệp) hay đầu ra trước/sau.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 callout sections[4] bằng code bash có caption nêu đầu ra blame trước và sau, hoặc chèn sau khối thực hành cuối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[4].detail",
+      "quote": "Chuẩn dựa vào trí nhớ sẽ trôi sau vài tuần; cổng thì không.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý 'không có cổng thì chuẩn trôi trong vài tuần' ở callout, flow steps[4], quiz[3].explanation, keyTakeaways[3], application.secondary và nút scenario 'nho' - sáu lần cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Giữ ở callout, viết lại các chỗ còn lại để thêm góc nhìn (vd. cổng chạy ở pre-commit hay CI).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Thứ dễ mất nhất là thứ không ai nghĩ tới",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất; callout về cổng tự động đứng trước scenario và flow mô tả các bước, nên kết luận đến trước quy trình.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow hoặc làm giàu paragraph theo từng bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[2].detail",
+      "quote": "Truy nguồn trả lại commit thật của từng dòng.",
+      "loai": "ky-thuat",
+      "vi_sao": "git blame --ignore-rev gán dòng cho commit trước đó bằng heuristic; dòng bị lượt định dạng tách/gộp có thể bị gán sai hoặc đánh dấu không xác định được - 'commit thật của từng dòng' hơi quá.",
+      "nguon": null,
+      "de_xuat": "Thêm 'gần như mọi dòng; dòng bị tách/gộp đôi khi vẫn cần xem tay'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "hầu hết công cụ hiện nay cho phép khai báo danh sách commit cần bỏ qua khi truy nguồn - kiểm GitLab/Bitbucket ở 2026-11 có tự đọc .git-blame-ignore-revs trong giao diện blame như GitHub không"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario nhiều nhánh (gộp vào PR, chờ hết nhánh, revert định dạng dần) mô phỏng đúng các lựa chọn sai thật và flow có chi tiết lệnh cụ thể.",
+  "giong_van": "Văn mạch lạc, câu ngắn; dùng dịch tự chế 'truy nguồn' lẫn với 'blame' và có vài câu trong lời giải mâu thuẫn thân bài."
+}

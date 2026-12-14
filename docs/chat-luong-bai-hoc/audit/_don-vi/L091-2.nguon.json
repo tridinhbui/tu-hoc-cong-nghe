@@ -1,0 +1,29 @@
+{
+  "unit": "L091-2",
+  "claims": [
+    {
+      "slug": "viet-bai-dang-gioi-thieu-mon-moi",
+      "where": "application.message (câu cuối)",
+      "quote": "Ngày mai dashboard sẽ hỏi bạn đã chọn bản nào và xoá những gì.",
+      "claim": "Hôm sau dashboard sẽ hỏi lại người học đã chọn bản bài đăng nào và đã xoá những gì.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "components/YesterdayTaskCard.tsx (repo)",
+          "trich": "\"Hôm qua bạn thử chưa?\" - hỏi lại việc \"Làm ngay\" của bài vừa học xong"
+        },
+        {
+          "url": "lib/i18n/dictionaries/sections/revamp-dashboard.ts (repo)",
+          "trich": "tried: \"Mình thử rồi\", notYet: \"Chưa kịp\""
+        },
+        {
+          "url": "app/api/yesterday-task/route.ts (repo)",
+          "trich": "Cửa sổ 6-72 giờ ... Ngoài cửa sổ trả `null` và thẻ không hiện."
+        }
+      ],
+      "de_xuat": "Viết lại cho khớp với thẻ thật: \"Lần tới mở dashboard, bạn sẽ được hỏi đã thử việc này chưa - trước đó hãy tự ghi lại bản đã chọn và những câu đã xoá.\" Hoặc bỏ câu hứa hẹn này.",
+      "ghi_chu": "Có tính năng gần đúng: YesterdayTaskCard trên dashboard hiển thị lại nguyên văn application.message kèm câu hỏi chung \"Hôm qua bạn thử chưa?\" với đúng hai nút \"Mình thử rồi\"/\"Chưa kịp\". Nó KHÔNG hỏi đã chọn bản nào hay xoá những gì, không có ô nhập. Thẻ chỉ hiện khi đây là bài hoàn thành gần nhất, trong 6-72 giờ sau khi xong, và chưa trả lời trên cùng máy (localStorage) - nên 'ngày mai' không được bảo đảm. Đây là khẳng định về chính app, kiểm bằng mã nguồn trong repo, không cần nguồn web."
+    }
+  ]
+}

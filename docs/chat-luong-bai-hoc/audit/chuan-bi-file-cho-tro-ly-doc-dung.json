@@ -1,0 +1,113 @@
+{
+  "slug": "chuan-bi-file-cho-tro-ly-doc-dung",
+  "id": 2366,
+  "unit": "L118-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Mỗi chỗ làm ranh giới giữa các ý mờ đi.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu. Lý do thật - khi PDF được chuyển thành chữ thì cột/dòng của bảng có thể xáo trộn, và trợ lý lấy theo từng đoạn nên ngoại lệ ở xa bị bỏ sót - chỉ xuất hiện trong quiz[0].explanation và quiz[3].explanation, không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giải thích bảng PDF thành chữ ra sao và vì sao trợ lý đọc theo đoạn, trước list cách sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Hai ý liên quan đặt sát nhau, vì tách ra thì người đọc phải lật qua lại nhiều",
+      "loai": "quiz",
+      "vi_sao": "Bài dạy đặt ngoại lệ ngay dưới quy định mà nó áp dụng - tức hai ý liên quan đặt sát nhau trong một mục, cùng lý do 'tách ra phải lật qua lại'. Lời giải nói 'hai ý sát nhau chính là tình huống dễ nhầm' mà không phân biệt với trường hợp quy định + ngoại lệ, nên người hiểu bài có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong lời giải và thân bài: ngoại lệ là một phần của cùng một ý; còn hai quy định khác nhau thì tách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "In đậm giúp mắt người, còn trợ lý không 'thấy' in đậm như bạn thấy",
+      "loai": "ky-thuat",
+      "vi_sao": "Phụ thuộc công cụ: khi định dạng bị bỏ lúc trích chữ từ PDF thì đúng, nhưng với Markdown hay Word được giữ định dạng thì dấu in đậm vẫn tới mô hình. Nói tuyệt đối dễ khiến người học tin sai.",
+      "nguon": null,
+      "de_xuat": "Viết 'in đậm thường mất khi file được chuyển thành chữ, nên không thể dựa vào nó'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[5].question",
+      "quote": "Nên sửa file nguồn (Word, bảng tính) hay sửa bản PDF đã xuất ra?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài hiển thị chỉ có flow bước 4 'Sửa ở file nguồn' không kèm lý do; lý do (bản xuất lệch nguồn ở lần cập nhật sau) chỉ ở scenario (gập trong 'Học sâu hơn') và lời giải.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu lý do vào sections[9].steps[3].detail hoặc callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].steps[3].detail",
+      "quote": "Xuất lại bản PDF từ file Word hoặc bảng tính gốc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài xác định thủ phạm là bảng PDF bị trích chữ sai nhưng không nhắc phương án đơn giản nhất: nếu công cụ nhận Word hoặc văn bản thuần thì tải thẳng bản có cấu trúc thay vì PDF. Không sai, nhưng thiếu.",
+      "nguon": null,
+      "de_xuat": "Thêm: nếu công cụ nhận .docx/văn bản thuần, đưa thẳng bản đó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Một ý, kèm tiêu đề nói đúng ý đó",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 32 ký tự giữa ba nhiễu 75-77 ký tự - đúng mẹo 'loại phương án ngắn khác hẳn'. quiz[2] ('Lưu ý' 5 ký tự bên 62 ký tự) và quiz[5] (23 và 80 ký tự) cũng lệch xa dải ±20% (luật 6).",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn bằng sai lầm thật, rút nhiễu dài cho cùng dải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Bảng phức tạp: tách thành từng mục, hoặc viết mỗi dòng thành một câu đầy đủ.",
+      "loai": "bien-tap",
+      "vi_sao": "paragraph liệt kê bốn lỗi, list liệt kê bốn cách sửa, rồi comparison đứng liền list không đoạn nối - chuỗi liệt kê; bài chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Chèn paragraph nối giữa list và comparison; tách heading cho phần 'vì sao nhầm' và phần 'cách dọn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Chia thành ít nhất 6 mục",
+      "loai": "su-pham",
+      "vi_sao": "Ép số mục tối thiểu bất kể nội dung, trái với nguyên tắc 'mỗi mục một ý' (file ít ý sẽ bị chia vụn).",
+      "nguon": null,
+      "de_xuat": "Viết 'chia sao cho mỗi mục một ý'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Trợ lý đọc được bảng ở mức nhất định nhưng không chắc khi bảng phức tạp. — năng lực đọc bảng PDF của các trợ lý phổ biến (đọc PDF dạng hình ảnh) ở 2026-11 có còn khiến lỗi trộn cột phổ biến như bài mô tả không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lấy đúng một lỗi thật (trộn hai bảng sát nhau) làm trục, và phép kiểm 'hỏi lại câu từng sai' là tiêu chí kiểm tra cụ thể, đúng.",
+  "giong_van": "Câu ngắn, ẩn dụ ngăn kéo dễ hiểu; nhưng cơ chế nằm trong lời giải quiz thay vì thân bài, và thân bài là chuỗi liệt kê."
+}

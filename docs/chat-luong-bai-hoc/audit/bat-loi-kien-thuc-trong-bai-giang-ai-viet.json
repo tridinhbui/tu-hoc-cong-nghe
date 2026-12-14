@@ -1,0 +1,100 @@
+{
+ "slug": "bat-loi-kien-thuc-trong-bai-giang-ai-viet",
+ "id": 2022,
+ "unit": "L084-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 1,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 53.75,
+ "critical": true,
+ "findings": [
+  {
+   "where": "sections[4].segments[0].text",
+   "quote": "Hình tròn tâm O bán kính r gồm mọi điểm cách O một khoảng bằng r.",
+   "loai": "ky-thuat",
+   "vi_sao": "Đây là định nghĩa ĐƯỜNG tròn, không phải hình tròn: theo sách giáo khoa Việt Nam, hình tròn gồm các điểm nằm trên đường tròn và bên trong nó (khoảng cách tới O nhỏ hơn hoặc bằng r). Đoạn này không có trường error, nên người học bắt đúng lỗi sẽ được AiLabBlock báo \"Đoạn này đúng\" - bài dạy bắt lỗi kiến thức lại chấm sai người bắt được lỗi.",
+   "nguon": null,
+   "de_xuat": "Sửa thành \"Đường tròn tâm O bán kính r gồm mọi điểm cách O một khoảng bằng r\", hoặc giữ nguyên và thêm error giải thích nhầm đường tròn/hình tròn (khi đó cả ba lỗi đều phải bắt).",
+   "muc_do": "Critical",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].options[2]",
+   "quote": "Sai ở chỗ bán kính, đúng phải là 6 cm để ra 18π cm²",
+   "loai": "quiz",
+   "vi_sao": "Con số 6 cm không đến từ phép tính nào: với S = πr² thì r = 6 cho 36π, với 2πr² cho 72π. Nhiễu số không mang phép tính sinh ra nó (AGENTS.md luật 3), nên không phải sai lầm thật.",
+   "nguon": null,
+   "de_xuat": "Thay bằng nhầm thật, vd. \"Sai: phải dùng đường kính 6 cm, S = π × 6² = 36π cm²\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Từ đây có hai chữ cần nhớ: công thức và nguồn dẫn, là hai nơi lỗi hay ẩn.",
+   "loai": "bien-tap",
+   "vi_sao": "Paragraph nói hai nơi, callout ngay sau nói bốn loại, opening/quiz nói bốn loại. Người học gặp hai danh sách khác nhau cho cùng một ý.",
+   "nguon": null,
+   "de_xuat": "Thống nhất: nói bốn loại ở paragraph, hoặc giải thích vì sao số liệu và ví dụ tính cũng là \"công thức\" theo nghĩa rộng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2]",
+   "quote": "Sai mà vẫn nghe đúng",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ một heading; sau nó là aiLab, callout, flow, scenario, closing không có heading nối. Cơ chế (đoán chữ tiếp theo) gói trong ba câu, không nói giới hạn: khi nào AI ít sai hơn, và \"trang 87\" còn mơ hồ vì có nhiều bộ sách giáo khoa với số trang khác nhau.",
+   "nguon": null,
+   "de_xuat": "Thêm heading-mệnh đề trước flow (vd. \"Kiểm độc lập nghĩa là không hỏi lại chính nguồn đang kiểm\") và một câu về việc phải ghi rõ bộ sách khi đối chiếu.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Trong bản có dòng S = 2πr² kèm ví dụ bán kính 3 cm ra 18π cm².",
+   "loai": "su-pham",
+   "vi_sao": "Cùng một lỗi 2πr²/18π xuất hiện ở realWorldExample, aiLab, quiz[1] và scenario; cùng câu \"trang 87\" ở câu mở đầu, aiLab và quiz[2]. Người học gặp đúng một ví dụ năm lần, quiz kiểm lại trí nhớ về ví dụ chứ không phải khả năng bắt một lỗi mới.",
+   "nguon": null,
+   "de_xuat": "Cho quiz[1] một lỗi khác (vd. chu vi viết πr hoặc đổi đơn vị cm sang cm²) để kiểm kỹ năng chuyển giao.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[6].steps[4].detail",
+   "quote": "Một lỗi thường có bạn đồng hành: nếu tìm thấy một chỗ sai thì đọc kỹ cả bản lần nữa.",
+   "loai": "ky-thuat",
+   "vi_sao": "Khẳng định lỗi đi theo cụm được nêu như quy luật mà không có lý do; lời khuyên soát cả bản đúng, nhưng lý do đúng là một lỗi cho thấy bản này chưa được kiểm, không phải lỗi \"có bạn đồng hành\".",
+   "nguon": null,
+   "de_xuat": "Viết lại lý do: thấy một lỗi nghĩa là không chỗ nào khác trong bản đã được kiểm.",
+   "muc_do": "Low",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "quiz[1].explanation",
+   "ket_qua": "khop",
+   "ghi_chu": "2 × π × 3² = 18π; π × 3² = 9π, khớp lời giải."
+  },
+  {
+   "where": "sections[4].segments[5].text",
+   "ket_qua": "khop",
+   "ghi_chu": "C = 2π × 5 = 10π cm, đoạn không lỗi là đúng."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Lời giải quiz giải thích rõ vì sao hỏi lại AI không phải kiểm độc lập (\"hai lần cùng sai vẫn khớp nhau\"), một ý hiếm và đúng.",
+ "giong_van": "Câu ngắn, cụ thể, giọng đồng nghiệp; nhưng bài chỉ một heading và lặp cùng một ví dụ ở năm vị trí."
+}

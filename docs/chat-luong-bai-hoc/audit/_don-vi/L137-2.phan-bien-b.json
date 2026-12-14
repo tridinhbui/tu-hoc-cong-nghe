@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "xuat-nhap-du-lieu-ra-file-de-khong-bi-nhot",
+    "where": "quiz[2].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi chỉ đòi nhận diện nguyên nhân (triệu chứng chữ vỡ -> lỗi nào), không hỏi bảng mã là gì hay sửa thế nào. Thân bài cho đúng ánh xạ đó: aiLab spotError đặt triệu chứng 'chữ bị vỡ thành ký tự lạ' và phản hồi gọi thẳng 'Đây là lỗi bảng mã'; người học đã làm aiLab có căn cứ chọn đúng, không chỉ loại trừ. Phần đúng của lời buộc: khái niệm chỉ được gọi tên một lần, không giải thích (UTF-8, BOM, cách sửa), nên chiều sâu mỏng - đáng bổ sung nhưng không phải lỗi High.",
+    "bang_chung": "sections[5] (aiLab) segment 4 error: 'Sai: bạn thấy chữ bị vỡ thành ký tự lạ. Đây là lỗi bảng mã, chưa được xử lý.'; task: 'cột Họ tên có chữ bị vỡ thành ký tự lạ'. Bài cũng nhắc 'đúng dấu tiếng Việt' ở whyItMatters, diagram, feynman, list."
+  },
+  {
+    "slug": "du-an-nho-cong-cu-co-nho-lai-du-lieu-sau-khi-tat-may",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trạng thái JavaScript trong bộ nhớ trang bị xoá khi tải lại; thứ sống qua tải lại nhưng mất khi đóng tab là sessionStorage (bộ nhớ phiên). Bài gọi cơ chế là 'bộ nhớ tạm của trang', và ngay feynman của bài gọi dữ liệu lúc đang dùng là 'bộ nhớ của trang' - người đọc sẽ hiểu là bộ nhớ trong RAM của trang sống qua tải lại, trái với bài 235 ('biến toàn cục mất ngay khi tải lại trang', và bài 235 gọi đúng tên 'Bộ nhớ phiên (sessionStorage)'). Lời 'có thể' và kết luận thực hành (tải lại không thay được đóng hẳn) vẫn đúng, nên mức là Medium chứ không High: sai ở mô hình cơ chế, không sai ở hành động.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage : 'survives over page reloads and restores'; 'Closing the tab/window ends the session'. lessons-data/luu-du-lieu-tren-trinh-duyet.json: 'biến toàn cục mất ngay khi tải lại trang'."
+  },
+  {
+    "slug": "du-an-nho-cong-cu-co-nho-lai-du-lieu-sau-khi-tat-may",
+    "where": "realWorldExample.description",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Tải lại trang không đóng thẻ; trong lúc tải lại trang/thẻ vẫn 'còn mở'. 'Chỉ giữ dữ liệu khi trang còn mở' (còn trong thẻ, mất khi đóng) khớp đúng hành vi sessionStorage mà MDN mô tả: giữ khi thẻ còn mở, qua cả tải lại, mất khi đóng thẻ. Triệu chứng (tải lại còn, hôm sau trống) và lời mô tả không mâu thuẫn. Chỉ có độ mơ hồ nhẹ của chữ 'trang' (nếu hiểu là một lần nạp trang), và việc không gọi tên sessionStorage - thuộc về lời buộc mục practicePrompt.",
+    "bang_chung": "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage : 'lasts as long as the tab or the browser is open'. aiLab cùng bài: 'hiện dữ liệu chỉ có khi trang đang mở, tắt trình duyệt là mất' - nhất quán."
+  },
+  {
+    "slug": "nhoi-nguoi-dung-that-thu-mot-cong-cu-trong-mot-buoi",
+    "where": "quiz[3].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "keyTakeaways là nội dung hiển thị trên trang bài (LessonPageClient render khối keyTakeaways), nên con số 'ba đến năm người, mỗi người thử riêng' có được dạy. Lý do cũng có mặt trong thân bài dưới dạng tình huống: scenario bad_blame cho thấy 'người thứ hai, rồi người thứ ba cũng tưởng ô đó tự điền' (chỗ kẹt lặp lại), nhánh good 'thử lại với người thứ hai'; comparison ghi 'Người thử làm một mình' (thử riêng). Khẳng định cũng đúng theo nguồn chính thống (NN/g). Có thể nói body chưa nêu con số thành câu, nhưng không phải lỗi High.",
+    "bang_chung": "components/LessonPageClient.tsx:542 render lesson.keyTakeaways; keyTakeaways[3] 'Ba đến năm người, mỗi người thử riêng, là đủ cho công cụ nhỏ.'; https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/ : 'testing no more than 5 users'."
+  }
+]

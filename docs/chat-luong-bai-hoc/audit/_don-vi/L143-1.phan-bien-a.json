@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "dat-cau-bot-khong-biet-thi-noi-khong-biet",
+    "where": "explanation",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Low",
+    "ly_do": "Không chạy được mô hình nào để đo tần suất bot tự nhận 'không biết' trong bối cảnh shop có tài liệu trong ngữ cảnh, nên cả lời buộc ('việc đó khá phổ biến') lẫn câu của bài ('hiếm khi') đều chưa được chứng minh bằng số. Có nguồn chính thống ủng hộ xu hướng chung mà bài mô tả: huấn luyện và đánh giá thưởng cho việc đoán hơn là nhận không chắc. Bài cũng không tuyệt đối hoá như lời buộc nói: chữ dùng là 'hiếm khi', câu hỏi mở hỏi 'nhiều khả năng nhất', và thân bài (scenario) còn cho thấy bot đã được dặn vẫn bịa, tức là bài coi bịa là rủi ro chứ không phải định luật. Lời buộc đúng một phần: với trợ lý hiện nay, khi bảng giá nằm trong chỉ dẫn, câu 'shop chỉ có bánh kem và bánh mì' là kết quả hợp lý, và câu hỏi mở không nói rõ tài liệu có nằm trong ngữ cảnh hay không, nên openingOptions[1] có thể bào chữa được. Nhưng thư mục verify-run được giao không tồn tại và không có mã nào để chạy. Mức High là thổi phồng: lời khuyên cốt lõi của bài (viết câu dặn nguồn + hành động khi không thấy + lối ra) vẫn đúng dù tần suất có thế nào. Nếu cần sửa thì sửa nhẹ, ví dụ 'thường không tự nhận, nhất là khi câu hỏi na ná thứ có trong tài liệu'.",
+    "bang_chung": "Đã đọc lib/lessons-data/dat-cau-bot-khong-biet-thi-noi-khong-biet.json: explanation dùng 'hiếm khi'; openingQuestion hỏi 'Nhiều khả năng nhất'; scenario s1 cho thấy bot đã được dặn vẫn trả lời bịa 'phí ship khoảng 150.000đ'. Nguồn: https://arxiv.org/abs/2509.04664 (Why Language Models Hallucinate), trích: \"reward guessing over acknowledging uncertainty\". Thư mục scratchpad/verify-run/L143-1-a/ không tồn tại (ls: No such file or directory)."
+  }
+]

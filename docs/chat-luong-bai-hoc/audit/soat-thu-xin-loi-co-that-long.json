@@ -1,0 +1,106 @@
+{
+  "slug": "soat-thu-xin-loi-co-that-long",
+  "id": 2117,
+  "unit": "L093-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Em xin lỗi vì tình huống chưa như mong đợi, mong anh chị thông cảm cho bên em nhé, lần sau sẽ tốt hơn",
+      "loai": "quiz",
+      "vi_sao": "Gần trùng nguyên văn với quiz[0].options[0] ('Em xin lỗi vì tình huống chưa như mong đợi, mong anh chị thông cảm'), chỉ nối thêm đuôi; câu thực chất còn ba phương án và lời giải chỉ nói về 'câu về tình huống chưa như mong đợi' như một câu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một kiểu sai khác, vd. câu có chi tiết nhưng đổ lỗi ('Phòng 3 chậm vì ca trước nghỉ đột xuất, mong anh chị hiểu cho bên em').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Đổi sang sa thải một phần, vì như vậy nghe nhẹ hơn nhưng vẫn nghiêm",
+      "loai": "quiz",
+      "vi_sao": "'Sa thải một phần' không phải điều người học thật sự nghĩ tới; nhiễu bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận thật, vd. 'Đổi thành đã nhắc nhở nhân viên, vì như vậy vẫn cho thấy cơ sở có xử lý'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "AI viết thư xin lỗi khách phải chờ phòng ở quầy. Chạm vào những đoạn cần gạch hoặc sửa trước khi gửi.",
+      "loai": "su-pham",
+      "vi_sao": "Kỹ năng chính của bài là đối chiếu 'việc đã làm' với sự thật, nhưng bài tập không cho biết sự thật: segments[2] ('em đã mời anh chị trà') không bị đánh lỗi còn segments[3] (sa thải) thì có, và người học không có căn cứ nào để phân biệt việc thật với việc AI bịa.",
+      "nguon": null,
+      "de_xuat": "Thêm vào task một dòng 'Sự việc thật: ...' (phòng 3, chờ gần một tiếng, đã mời trà, chưa ai bị kỷ luật, chủ chưa duyệt hoàn tiền).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Để lấp chỗ trống, nó hoặc viết chung chung, hoặc bịa thêm việc đã làm.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là đoạn cơ chế duy nhất của bài; vì sao chi tiết cụ thể tạo cảm giác thật lòng, khi nào một thư xin lỗi chưa đủ (nên gọi điện, gặp trực tiếp), và xin lỗi bằng văn bản có thể bị hiểu là nhận trách nhiệm bồi thường đều không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thay list sections[9] bằng paragraph: tín hiệu tốn công (chi tiết chỉ người biết chuyện mới viết được), giới hạn của thư so với gọi điện, và việc hỏi chủ trước khi thừa nhận lỗi có hệ quả bồi thường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Lấy một thư xin lỗi bạn từng gửi hoặc nhờ AI viết một bản.",
+      "loai": "bien-tap",
+      "vi_sao": "list đứng liền closing (hai khối liệt kê liền nhau) và chép lại application.message.",
+      "nguon": null,
+      "de_xuat": "Thay bằng paragraph mang cơ chế hoặc một callout sai lầm thường gặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Thư xin lỗi thật lòng là thư đúng sự việc, đúng việc đã làm, đúng lời hứa.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ ba 'sự việc - việc đã làm - điều sẽ đổi' lặp ở subtitle, whyItMatters, feynman.oneLiner, comparison, summary.formula, keyTakeaways, application và closing mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để closing nói điều mới, vd. vì sao một lời hứa nhỏ giữ được có giá trị hơn lời hứa lớn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao thư trơn tru của AI lại dễ hỏng",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; mọi phần sau (flow, aiLab, comparison, callout, scenario) đứng không có heading nối thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi một khối lặp ý thành heading mệnh đề + paragraph, vd. 'Lời hứa lớn là lời hứa không ai giữ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ cụ thể (phòng 3, 12 giờ, mời trà, báo lịch dọn trước 10 giờ) và aiLab spotError cho người học tự gạch câu chung chung, câu bịa và lời hoàn tiền chưa duyệt.",
+  "giong_van": "Ngắn gọn, tự nhiên, ví dụ người bạn đến muộn dễ hiểu, nhưng cùng một bộ ba ý lặp ở gần như mọi trường."
+}

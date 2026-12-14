@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "loc-ban-ghi-trung-do-nguoi-dien-hai-lan",
+    "where": "sections[8].nodes.good.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong cùng tình huống, nút bad_over nói đặt 43 suất thì 'Ba suất thừa không ai ăn', nghĩa là số người thật là 40; tiêu đề là '43 dòng cho 40 suất ăn'; s1 nói 'ít nhất hai email lặp'; whyItMatters, realWorldExample, flow bước 5 (43 - 3 = 40) và phản hồi aiLab (3 email) đều ra 40. Kết thúc good lại khen 42 suất (43 trừ một cặp), tức vẫn đặt dư 2 suất, đúng kiểu sai mà bad_over vừa chê. Cách bênh duy nhất là s2 chỉ cho thấy một cặp cùng email, nhưng s1 đã nói 'ít nhất', và bad_over đã khoá con số thật là 40, nên lời bênh đó không đứng được. Lỗi có thật. Hạ xuống Medium vì đây là block tình huống luyện tập: không đổi đáp án quiz nào, và các nguyên tắc chính của bài (dùng email làm chìa khoá, giữ một dòng, ghi lý do) vẫn đúng. Cái sai là con số chốt, mâu thuẫn với chính bài.",
+    "bang_chung": "bad_over: 43 suất -> 'Ba suất thừa' => thật là 40; good: 42 = 43 - 1 => vẫn dư 42 - 40 = 2 suất. Flow sections[4].steps[4]: '43 - 3 = 40'."
+  },
+  {
+    "slug": "mini-du-an-bang-diem-danh-tu-bieu-mau",
+    "where": "sections[4].steps[0].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bước 1 bảo đặt cả hai câu là bắt buộc 'để không có dòng trống'. Bước 4 lại bảo 'Gửi năm dòng giả', trong đó có 'một dòng thiếu buổi'. Tình huống bad_live ('ba người điền thiếu buổi học'), nút good ('ba người thiếu buổi học được nhắc') và realWorldExample (thầy Bình gửi một dòng để trống buổi học) đều giả định gửi được biểu mẫu khi thiếu câu trả lời. Với câu hỏi bắt buộc trong biểu mẫu (Google Forms, Microsoft Forms), người điền không gửi được khi còn bỏ trống. Vậy nên người học làm đúng bước 1 sẽ không tạo được dòng thử 'thiếu buổi' qua biểu mẫu, trừ khi tự gõ thẳng vào bảng, mà bài không hề nói tới cách đó. Bài tự mâu thuẫn, và còn làm mờ vai trò của cột Trạng thái. Hạ xuống Medium: người học vẫn có cách lách (bỏ tạm 'bắt buộc' hoặc gõ dòng vào bảng), và quiz không keyed theo chi tiết này. Không tra được tài liệu chính thống về câu hỏi bắt buộc vì hết lượt tìm kiếm web, nên khẳng định 'không gửi được khi bỏ trống' dựa vào hành vi thông thường của tính năng required. Nhưng mâu thuẫn bên trong bài thì đứng độc lập với điều đó.",
+    "bang_chung": "steps[0].detail: 'Đặt cả hai là bắt buộc để không có dòng trống.' và steps[3].detail: 'một dòng thiếu buổi'; sections[7].nodes.bad_live: 'ba người điền thiếu buổi học'."
+  },
+  {
+    "slug": "cong-thuc-tinh-tong-theo-dieu-kien-cho-thu-chi",
+    "where": "sections[8].nodes.bad_trust.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "SUMIF so điều kiện trên 'range' và cộng ở 'sum_range'. Nếu vùng điều kiện lệch sang cột A (Ngày) hoặc C (Số tiền) thì không ô nào bằng 'Ăn uống', kết quả là 0. Nó không thể ra một tổng lớn hơn có lẫn Nhà ở. Muốn lẫn Nhà ở thì vùng phải lệch DÒNG (ví dụ B2:B200 đi với C1:C199): mô phỏng cho thấy cách đó cộng nhầm cả số tiền Nhà ở. Chính phản hồi aiLab sections[5].responses[2] của bài cũng nói vùng trỏ sai cột cho 'Kết quả bằng 0 hoặc vô nghĩa', nên bài tự mâu thuẫn. Nút s2 lặp lại chẩn đoán 'lệch một cột'. Bài học chính (cộng tay để kiểm công thức) vẫn đúng, chỉ có cơ chế lỗi bị gọi sai tên, nên mức Medium hợp hơn High.",
+    "bang_chung": "Mô phỏng Python: dung B->C 185000; lech cot A->C 0; lech cot C->C 0; lech dong B2 vs C1 3065000 (lẫn Nhà ở). https://support.google.com/docs/answer/3093583 : 'The range which is tested against criterion.'"
+  }
+]

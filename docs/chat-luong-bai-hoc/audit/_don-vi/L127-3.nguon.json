@@ -1,0 +1,86 @@
+{
+  "unit": "L127-3",
+  "claims": [
+    {
+      "slug": "dat-lich-chay-dinh-ky-va-nhat-ky-ket-qua",
+      "where": "explanation",
+      "quote": "Tin rằng lịch đã đặt là đủ thì bạn chỉ biết khi có người than phiền.",
+      "claim": "Không có nhật ký riêng thì chỉ biết kịch bản hỏng khi có người than phiền.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://developers.google.com/apps-script/guides/triggers/installable", "trich": "Apps Script sends an email ... link to deactivate or reconfigure the trigger (diễn giải ý)"},
+        {"url": "https://developers.google.com/apps-script/guides/triggers/installable", "trich": "view the execution logs by clicking Executions"}
+      ],
+      "de_xuat": "Nói đúng mức: khi lần chạy theo lịch lỗi, Google có gửi thư báo lỗi bộ kích hoạt (tần suất chỉnh được) và trang Executions ghi lần chạy thất bại; nhưng thư đó dễ bị bỏ sót và không báo trường hợp kịch bản chạy xong mà làm sai hoặc không làm gì, nên vẫn cần nhật ký của chính bạn.",
+      "ghi_chu": "Tài liệu chính thức xác nhận có thư báo lỗi và trang Executions ở 2026-11. Trang không nêu tần suất mặc định 'hằng ngày' - chi tiết này chưa xác minh được (hết hạn mức tìm kiếm). Câu trong bài là phóng đại; không sai về ý chính rằng nhật ký là chỗ duy nhất thấy cả lần thành công."
+    },
+    {
+      "slug": "dat-lich-chay-dinh-ky-va-nhat-ky-ket-qua",
+      "where": "realWorldExample.description",
+      "quote": "lịch chạy đã dừng vì kịch bản gặp lỗi quyền truy cập sau khi đổi thư mục",
+      "claim": "Lỗi quyền làm bộ kích hoạt theo giờ dừng hẳn.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developers.google.com/apps-script/guides/triggers/installable", "trich": "Failure notifications are an inherent part of an active trigger."}
+      ],
+      "de_xuat": "Đổi thành 'lần chạy sáng đó thất bại vì kịch bản gặp lỗi quyền truy cập sau khi đổi thư mục' - đúng dù bộ kích hoạt còn hoạt động hay không, và vẫn giải thích được vì sao nhật ký trống.",
+      "ghi_chu": "Trang chính thức không mô tả việc tự vô hiệu hoá bộ kích hoạt khi lỗi quyền; chỉ mô tả vô hiệu hoá thủ công và ngụ ý bộ kích hoạt vẫn hoạt động, gửi thư báo lỗi. Không tìm được nguồn khẳng định trực tiếp hành vi này (hết hạn mức tìm kiếm), nên không hạ thành sai."
+    },
+    {
+      "slug": "dat-lich-chay-dinh-ky-va-nhat-ky-ket-qua",
+      "where": "quiz[2].explanation",
+      "quote": "Lịch chạy theo giờ thường chạy trong một khoảng quanh giờ đã chọn chứ không chính xác từng phút, nên lệch vài chục phút chưa phải lỗi.",
+      "claim": "Bộ kích hoạt theo ngày chạy ở thời điểm ngẫu nhiên trong khung giờ đã chọn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developers.google.com/apps-script/guides/triggers/installable", "trich": "The time might be slightly randomized."},
+        {"url": "https://developers.google.com/apps-script/guides/triggers/installable", "trich": "Apps Script chooses a time between 9 AM and 10 AM"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Khung một giờ (ví dụ 9-10 giờ) khớp với tình huống 8 giờ 20 của câu hỏi."
+    },
+    {
+      "slug": "kich-ban-chay-cham-hoac-het-han-muc-cua-ngay",
+      "where": "sections[6].segments[4].error",
+      "quote": "Con số này AI nêu không có nguồn và có thể đã thay đổi; hạn mức tuỳ loại tài khoản.",
+      "claim": "Thời gian tối đa một lần chạy khác nhau theo loại tài khoản.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://developers.google.com/apps-script/guides/services/quotas", "trich": "Script runtime: 6 min / execution (cả tài khoản cá nhân và Workspace)"}
+      ],
+      "de_xuat": "Viết lại phần lỗi: 'Con số 6 phút hiện khớp trang hạn mức của Google, nhưng AI không dẫn nguồn và Google có thể đổi bất cứ lúc nào; còn \"lô 400 dòng luôn kịp\" thì không ai chắc được khi chưa đo. Đọc trang hạn mức chính thức và tự đo thời gian một lô.' Nếu muốn nhắc loại tài khoản thì nói đúng chỗ: tổng thời gian chạy theo bộ kích hoạt mỗi ngày mới khác (90 phút/ngày tài khoản cá nhân, 6 giờ/ngày Workspace).",
+      "ghi_chu": "Trang hạn mức ở 2026-11 ghi 6 phút/lần cho cả hai loại tài khoản. Câu AI mà bài đánh dấu là lỗi thực ra đúng ở vế 6 phút; vế sai thật là 'luôn kịp'. Lý do bài đưa ra (tuỳ loại tài khoản) là sai với thời gian một lần chạy."
+    },
+    {
+      "slug": "kich-ban-chay-cham-hoac-het-han-muc-cua-ngay",
+      "where": "practicePrompt.explanation",
+      "quote": "thời gian cho mỗi lần chạy là giới hạn của hệ thống, không phải cài đặt bạn nới ra được.",
+      "claim": "Người dùng không thể tự nới thời gian tối đa mỗi lần chạy.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developers.google.com/apps-script/guides/services/quotas", "trich": "Script runtime 6 min / execution; không nêu cách xin nới"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Trang hạn mức không nêu cài đặt hay cách xin tăng giới hạn này; chỉ nói hạn mức có thể bị Google thay đổi không báo trước."
+    },
+    {
+      "slug": "sao-luu-bang-moi-tuan-va-cach-khoi-phuc-ban-cu",
+      "where": "sections[4].text",
+      "quote": "vì bạn khó kiểm được nó giữ được bao lâu và nó không có tên ngày do chính bạn đặt.",
+      "claim": "Lịch sử phiên bản không rõ thời hạn giữ và không cho đặt tên phiên bản.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.google.com/docs/answer/190843?hl=en", "trich": "The revisions for your file may occasionally be merged."},
+        {"url": "https://support.google.com/docs/answer/190843?hl=en", "trich": "You can add up to 15 names versions per spreadsheet."}
+      ],
+      "de_xuat": "Giữ vế thời hạn (trang trợ giúp không nêu thời gian giữ và nói phiên bản có thể bị gộp), bỏ vế 'không có tên'. Ví dụ: 'vì bạn khó kiểm được nó giữ được bao lâu, các phiên bản cũ có thể bị gộp lại, và mỗi bảng chỉ đặt tên được tối đa 15 phiên bản.'",
+      "ghi_chu": "Vế 'khó kiểm giữ bao lâu' đúng: trang trợ giúp không nêu thời hạn và nói phiên bản có thể bị gộp. Vế 'không có tên do bạn đặt' sai: Google Sheets cho 'Name this version', tối đa 15 phiên bản có tên mỗi bảng, và đặt tên giúp phiên bản không bị gộp."
+    }
+  ]
+}

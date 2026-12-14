@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "go-he-thong-cu",
+    "where": "practicePrompt.explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'ngày tắt là bước cuối chứ không phải bước đầu' viết không có phạm vi, nên nó mâu thuẫn trên mặt chữ với keyTakeaways[2] ('Đặt ngày tắt ngay từ đầu'), với list sections[4] ('kèm một ngày cụ thể') và với đáp án đúng của quiz[4]. Ý định có thể chữa được: ở giai đoạn còn 3% thì 'số liệu trước, quyết định sau', và lựa chọn 'tốt' trong scenario là 'Tìm ra ai đang gọi nó rồi đặt một ngày gỡ'. Nhưng bài không phân biệt ngày tắt dự kiến đặt khi lập kế hoạch với ngày tắt chốt ở giai đoạn cuối, nên hai thông điệp va nhau. Mức High là thổi phồng. practicePrompt là câu tự luyện. Ở quiz[4], ba nhiễu còn lại đều yếu ('Chờ tới khi lưu lượng... tự giảm về không', 'Ngừng hỗ trợ... để buộc'), nên người học khó vì câu này mà bỏ đáp án đúng.",
+    "bang_chung": "practicePrompt.explanation: 'ngày tắt là bước cuối chứ không phải bước đầu'; keyTakeaways[2]: 'Đặt ngày tắt ngay từ đầu và coi phần cuối là một phần của kế hoạch'; quiz[4] keyed (correct=1): 'Đặt ngày tắt và coi việc gỡ là một phần của kế hoạch từ đầu'; quiz[4].explanation: 'Đưa nó vào từ đầu với một ngày cụ thể'."
+  },
+  {
+    "slug": "khi-nao-tach-dich-vu",
+    "where": "quiz[1].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Chi phí của việc tách dịch vụ gồm những gì?' không giới hạn ở chi phí cốt lõi hay lớn nhất. Explanation của chính câu này thừa nhận 'Chi phí hạ tầng thì có thật', nên options[1] là một phát biểu đúng mà lại bị chấm sai. Nguồn chính thống còn xếp độ phức tạp vận hành ('cần đội vận hành trưởng thành') vào ba chi phí chính, ngang với phân tán và nhất quán cuối cùng, nên options[3] ('tuyển thêm người để vận hành') cũng có cơ sở. Lỗi có thật. Tuy vậy, đáp án được key vẫn là đáp án tốt nhất, trùng với khung 'Trả bằng' trong thân bài, nên người hiểu bài vẫn chọn được. Vì vậy là Medium (câu hỏi đặt mơ hồ) chứ không phải High. Cách sửa: đổi câu hỏi thành 'chi phí cốt lõi/không tránh được', hoặc viết lại nhiễu thành một chi phí sai thật.",
+    "bang_chung": "quiz[1].explanation: 'Chi phí hạ tầng thì có thật nhưng nhỏ nhất trong danh sách'. https://martinfowler.com/articles/microservice-trade-offs.html - Operational Complexity: 'You need a mature operations team to manage lots of services'"
+  },
+  {
+    "slug": "khi-nao-tach-dich-vu",
+    "where": "quiz[4].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài liền trước (to-chuc-phan-chieu-kien-truc, practicePrompt) key 'Giao phần đó cho một đội riêng chịu trách nhiệm trọn vẹn' là việc làm cùng lúc với việc tách. Đáp án đúng ở đây là 'Dựng ranh giới nội bộ trước, tách khi có đội riêng sở hữu', vẫn gắn việc tách với đội sở hữu, nên không mâu thuẫn với bài trước (luật 5 không bị vi phạm). Nhiễu 'Làm cả hai cùng lúc để tránh giai đoạn chuyển tiếp' sai ở chỗ bỏ qua bước ranh giới nội bộ: lý do 'tránh giai đoạn chuyển tiếp' đi ngược callout 'tìm đường cắt đúng ở nơi rẻ trước'. Người học bài trước có lý do để chọn đáp án đúng, vì nó chứa cả ý 'có đội riêng sở hữu' lẫn bước ranh giới. Chỉ còn một khiếm khuyết nhỏ: cụm 'cả hai' không nói rõ hai việc nào (tách dịch vụ và tổ chức lại đội, theo options[1]). Nên ghi đích danh để nhiễu sắc hơn.",
+    "bang_chung": "to-chuc-phan-chieu-kien-truc.practicePrompt: question 'Việc gì nên làm cùng lúc?' keyed 'Giao phần đó cho một đội riêng chịu trách nhiệm trọn vẹn'; khi-nao-tach-dich-vu.quiz[4] keyed (correct=3): 'Dựng ranh giới nội bộ trước, tách khi có đội riêng sở hữu'; callout: 'hãy tìm đường cắt đúng ở nơi rẻ trước, rồi mới hiện thực hoá nó ở nơi đắt'."
+  }
+]

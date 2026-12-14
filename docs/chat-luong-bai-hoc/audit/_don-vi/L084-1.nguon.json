@@ -1,0 +1,16 @@
+{
+  "unit": "L084-1",
+  "claims": [
+    {
+      "slug": "vi-du-doi-thuong-cho-khai-niem-kho",
+      "where": "sections[3] (aiLab).task; cũng openingQuestion, realWorldExample.description, aiLab parts[who].options[1].text",
+      "quote": "Bạn dạy lớp 5 (10 tuổi). Các em đã biết phân số có cùng mẫu số, chưa biết quy đồng.",
+      "claim": "Học sinh lớp 5 (10 tuổi) chưa học quy đồng mẫu số; quy đồng là khái niệm mới ở lớp 5.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra Chương trình GDPT 2018 môn Toán (Thông tư 32/2018/TT-BGDĐT), mạch Phân số lớp 4 và lớp 5. Nếu quy đồng thuộc lớp 4 thì đổi bối cảnh thành 'lớp 4 (9-10 tuổi)', hoặc giữ lớp 5 nhưng bỏ vế 'chưa biết quy đồng' (ví dụ: 'các em đã học quy đồng ở lớp 4 nhưng hay quên vì sao phải làm'), cho khớp tiêu đề bài 'khái niệm học sinh hay quên'.",
+      "ghi_chu": "Không xác minh được bằng nguồn: hạn mức WebSearch của lượt này đã hết ngay ở truy vấn đầu tiên, nên không có URL nào. Theo hiểu biết sẵn có (chưa đối chiếu nguồn), Chương trình Toán GDPT 2018 đặt rút gọn, quy đồng mẫu số và so sánh phân số ở lớp 4. Theo cách đó, lớp 5 đã biết quy đồng và câu 'chưa biết quy đồng' có thể sai về chương trình. Cần một lượt tra lại văn bản Thông tư 32/2018 trên thuvienphapluat.vn hoặc moet.gov.vn trước khi kết luận 'sai'. Bản chất toán học trong bài (1/2+1/3=5/6, chia bánh 2 và 3 phần thành 6) đều đúng."
+    }
+  ]
+}

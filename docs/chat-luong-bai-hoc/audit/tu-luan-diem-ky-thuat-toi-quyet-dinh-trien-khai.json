@@ -1,0 +1,127 @@
+{
+  "slug": "tu-luan-diem-ky-thuat-toi-quyet-dinh-trien-khai",
+  "id": 1245,
+  "unit": "L049-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lựa chọn kia đều là lợi ích thật về mặt kỹ thuật và không chạm vào nỗi lo đó.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vì sao chia đề xuất thành bước nhỏ lại tăng khả năng được duyệt?\" không giới hạn; \"giảm rủi ro kỹ thuật\" và \"ước tính đáng tin hơn\" cũng là lý do thật làm tăng khả năng được duyệt, và lời giải thừa nhận chúng là lợi ích thật.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn (\"lý do chính khiến người duyệt dễ nói đồng ý\") hoặc thay nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Lựa chọn “Vì chi phí thấp…” đúng và nó là lý do chiến thuật.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vì sao nên đề xuất một thử nghiệm rẻ trước?\" không giới hạn mà lời giải nói thẳng một nhiễu là đúng - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"lý do mạnh nhất\" hoặc thay nhiễu \"chi phí thấp\" bằng một hiểu lầm thật về thử nghiệm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều cần và đều là những thứ một đề xuất tệ cũng có thể có đủ.",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu \"Điều gì làm một đề xuất kỹ thuật có sức thuyết phục?\" không giới hạn; lời giải nói ba nhiễu \"đều cần\" - số liệu chứng minh vấn đề có thật cũng làm đề xuất thuyết phục, và chính closing của bài coi thiếu nó là sai lầm phổ biến nhất.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Điều gì phân biệt một đề xuất kiểm chứng được với một đề xuất chỉ nghe hay?\" hoặc viết lại nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Dành phần lớn nội dung cho giải pháp và rất ít cho việc chứng minh vấn đề",
+      "loai": "su-pham",
+      "vi_sao": "Ý \"sai lầm phổ biến nhất là ít chứng minh vấn đề\" chỉ xuất hiện ở closing; thân bài không dạy, nhưng quiz[4] và practicePrompt đều hỏi nó.",
+      "nguon": null,
+      "de_xuat": "Chuyển ý này vào thân bài thành một heading-mệnh đề kèm paragraph, đặt trước khối scenario là không được (ràng buộc mục 3) nên đặt sau flow, trước closing.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Chi phí của việc không làm gì",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không có ví dụ thật nào; mô tả chép lại khối comparison.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một trường hợp cụ thể: hiện trạng tốn bao nhiêu giờ trực/tháng, đề xuất được duyệt khi nêu con số đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Phần lớn đề xuất kỹ thuật bị bác không phải vì sai mà vì người đọc không có cách nào kiểm chứng nó",
+      "loai": "bien-tap",
+      "vi_sao": "lead gần trùng nguyên văn whyItMatters; khẳng định \"phần lớn\" không có nguồn. Ba heading là nhãn (\"Phép so sánh bị làm lệch\", \"Hạ rào cản quyết định\"), cơ chế chỉ nêu trong callout/comparison/list.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thêm góc nhìn mới; thêm paragraph giải thích vì sao tổ chức mặc định giữ hiện trạng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "và đồng thời kết quả của họ",
+      "loai": "bien-tap",
+      "vi_sao": "Phương án nhiễu bị độn chữ (\"và đồng thời\", \"thường xuyên\", \"chính\") để kéo dài, làm câu tiếng Việt gượng; lặp ở openingOptions[1] và quiz[0].options[3].",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu dài hơn bằng nội dung sai lầm thật chứ không bằng từ đệm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "ước tínhxác",
+      "loai": "bien-tap",
+      "vi_sao": "Lỗi chính tả: mất chữ \"chính\" (\"ước tính chính xác\").",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"ước tính chính xác hơn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Hoãn không rõ lý do gần như luôn nghĩa là người đọc chưa thấy vấn đề đủ lớn để đáng đánh đổi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức không có cơ sở; hoãn còn có thể vì ưu tiên, ngân sách, thời điểm.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"gần như luôn\", nói \"thường\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "doc-mot-bao-cao-nghien-cuu-ky-thuat",
+      "noi_dung": "Không mâu thuẫn nhưng trùng ý gần như hoàn toàn: cả hai bài đều đặt \"điều kiện bác bỏ\" làm đáp án câu mở đầu và đều kết bằng \"phép thử nhỏ/thử nghiệm rẻ\"; hai bài nên phân vai (đọc vs viết) rõ hơn."
+    }
+  ],
+  "diem_manh": "Khối scenario dẫn từng bước viết lại một đề xuất thật (thay hàng đợi tự dựng), mỗi nhánh sai có hệ quả cụ thể, và flow có detail giải thích từng bước.",
+  "giong_van": "Câu ngắn, giọng đồng nghiệp, nhưng nhiều câu lặp giữa lead, whyItMatters, callout, quiz và closing; nhiễu bị độn từ nghe gượng."
+}

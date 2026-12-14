@@ -1,0 +1,47 @@
+{
+  "unit": "L139-2",
+  "claims": [
+    {
+      "slug": "kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh",
+      "where": "explanation",
+      "quote": "AI không chạy file của bạn nên không kiểm thay được",
+      "claim": "AI không chạy file của người học nên không thể kiểm thay.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt", "trich": "writes and runs Python code in a stateful Jupyter notebook environment"},
+        {"url": "https://support.microsoft.com/en-us/office/get-started-with-copilot-in-excel-d7110502-0334-4b4f-a175-a73abdfc118a", "trich": "perform calculations and apply formulas across multiple sheets"},
+        {"url": "https://support.google.com/docs/answer/14218565", "trich": "Generate data analysis and insights"}
+      ],
+      "de_xuat": "Bỏ lý do kỹ thuật tuyệt đối. Viết theo hướng: dù trợ lý AI trong Excel/Sheets hay chatbot có thể mở và tính trên file, nó không biết bộ ca thử và kết quả mong đợi của bạn, nên vẫn phải tự chạy lại bộ phép thử cũ và đối chiếu. Ví dụ: 'AI có thể tính trên file nhưng không biết ca nào bạn cần thử, nên không thay được việc bạn tự chạy lại và đối chiếu'.",
+      "ghi_chu": "Đúng với chatbot hỏi đáp thuần (dán công thức vào hỏi). Ở 2026-11 không còn đúng tuyệt đối: ChatGPT data analysis chạy Python trên file tải lên; Copilot in Excel phân tích dữ liệu, áp công thức và tự xem lại kết quả trong chế độ chỉnh sửa; Gemini in Sheets phân tích dữ liệu và sinh công thức. Ý sư phạm (phải tự chạy lại bộ ca thử, kiểm hồi quy) vẫn đúng; chỉ lý do nêu ra đã lỗi thời. Người học làm theo không bị hại (vẫn tự kiểm), nên Medium. Tra cứu bị giới hạn: hết ngân sách WebSearch, đã mở trực tiếp 3 trang chính thức bằng WebFetch."
+    },
+    {
+      "slug": "kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh",
+      "where": "sections[6].parts[0].options[0].feedback",
+      "quote": "AI không chạy file, nên câu trả lời chỉ là phỏng đoán về công thức.",
+      "claim": "AI không chạy file, nên câu trả lời về việc công thức đúng chưa chỉ là phỏng đoán.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt", "trich": "writes and runs Python code in a stateful Jupyter notebook environment"},
+        {"url": "https://support.microsoft.com/en-us/office/get-started-with-copilot-in-excel-d7110502-0334-4b4f-a175-a73abdfc118a", "trich": "Ask Copilot questions about your data"}
+      ],
+      "de_xuat": "Đổi lý do: 'Câu hỏi có/không không nói ca nào cần thử, nên dù AI tính được trên file, câu trả lời vẫn chỉ là nhận xét chung.' Giữ lựa chọn này là sai.",
+      "ghi_chu": "Cùng khẳng định với explanation. Trong ngữ cảnh aiLab là chat mô phỏng (dán công thức, không đính kèm file) thì vẫn đúng, nhưng câu viết như một sự thật chung về AI. Lựa chọn 'good' (xin danh sách ca thử để tự chạy) vẫn hợp lý."
+    },
+    {
+      "slug": "kiem-lai-sau-khi-sua-bo-cau-hoi-thu-nhanh",
+      "where": "quiz[2].explanation",
+      "quote": "AI không thể xác nhận thay bạn.",
+      "claim": "AI không thể xác nhận thay người học rằng file đã hoàn toàn đúng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt", "trich": "a file under the size limit may still be analyzed incompletely"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Hiểu là trách nhiệm xác nhận 'hoàn toàn đúng' thì vẫn đúng: tài liệu chính thức nêu file có thể bị phân tích không đầy đủ, Microsoft nhấn mạnh người dùng giữ quyền kiểm soát. Không phụ thuộc vào việc AI có chạy file hay không. Đoạn trích là lời diễn giải của công cụ đọc trang về câu trong bài trợ giúp."
+    }
+  ]
+}

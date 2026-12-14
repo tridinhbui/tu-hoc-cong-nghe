@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "luc-nao-khong-nen-rut-dien-thoai-ra-hoi-ai",
+    "where": "quiz[3].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đã cố bác bỏ và không được. Câu hỏi hỏi việc nên làm TRƯỚC khi hỏi AI; 'Hỏi IT xem công cụ nào được dùng' là một hành động hợp lệ trước đó, và còn là điều kiện để làm được đáp án khoá ('Không đưa vào công cụ chưa được công ty duyệt'): không hỏi thì không biết công cụ nào đã được duyệt. Bản thân bài dạy điều này ở sections[8] Bước 3, và bài 14 cùng Chặng 49 khoá đúng hành động này làm đáp án cho câu gần như cùng dạng. Explanation chỉ bác hai nhiễu 'xoá tên' và 'AI không lưu', không nói gì về phương án 1. Đây không phải lầm tưởng thật (vi phạm quy tắc 3) và mâu thuẫn với đáp án đúng của bài khác (quy tắc 5): người hiểu bài bị chấm sai. Không phải Critical vì đáp án khoá vẫn đúng và câu không sai sự thật, chỉ có hai đáp án bảo vệ được.",
+    "bang_chung": "lib/lessons-data/luc-nao-khong-nen-rut-dien-thoai-ra-hoi-ai.json: quiz[3].correct=2; options[1]='Hỏi IT xem công cụ nào được dùng'; explanation chỉ nhắc 'Chỉ bỏ tên mà giữ con số' và 'công cụ có lưu hay không', không nhắc hỏi IT. sections[8].items[2]='Bước 3 - Biết rõ công cụ nào công ty cho phép dùng với dữ liệu khách.' lib/lessons-data/dien-thoai-ca-nhan-va-tai-khoan-cong-ty-tach-nhu-the-nao.json (Chặng 49, Bài 14): quiz[2] 'Bạn nên làm gì trước khi dùng nó cho chứng từ?' correct=3 'Hỏi phòng công nghệ thông tin hoặc quản lý và ghi lại câu trả lời'; openingOptions[0] (correctOption=0) 'Hỏi công ty có cho dùng ứng dụng này không...'. Thư mục verify-run/L121-2-a/ không tồn tại nên không có mã để chạy; mục này không có phép tính."
+  }
+]

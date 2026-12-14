@@ -1,0 +1,138 @@
+{
+  "slug": "dung-luong-du-phong-bao-nhieu-la-du",
+  "id": 1206,
+  "unit": "L047-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].example.explanation",
+      "quote": "Cùng hệ thống, nếu rút thời gian mở rộng xuống hai phút thì mức đệm cần giữ nhỏ đi nhiều lần.",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo chính công thức và bài tập của bài, mở rộng 20 phút cần 1140, mở rộng 2 phút cần 870 - nhỏ đi khoảng 24%, không phải \"nhiều lần\" (đã chạy solution). Công thức buộc giữ cố định Đỉnh × 1,2 bất kể tốc độ mở rộng, nên thông điệp chính \"rút ngắn thời gian mở rộng rẻ hơn giữ đệm dày\" và \"hai con số dự phòng khác nhau nhiều lần\" (explanation) mâu thuẫn với mô hình bài dạy. Người học áp dụng sẽ không biết đệm là phần trên đỉnh hay toàn bộ dung lượng.",
+      "nguon": null,
+      "de_xuat": "Định nghĩa rõ \"đệm\" là phần dung lượng trên mức tải hiện tại, tách thành hai trường hợp: cấp tĩnh (giữ đỉnh) và cấp động (giữ tải hiện tại + tốc độ tăng × thời gian mở rộng); sửa câu \"nhỏ đi nhiều lần\" theo con số thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Đệm cần đủ cho khoảng thời gian thứ hai ở mức của con số thứ nhất.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu (và \"bạn cần đệm cho mười lăm phút\" ở explanation, \"Đệm phải đủ cho hai mươi phút ở mức đỉnh\" ở sections[3].example.calculation) coi dung lượng tính toán như một kho tiêu hao theo thời gian. Dung lượng đo bằng yêu cầu/giây không \"cạn\" sau N phút; thứ phụ thuộc thời gian là phần tải tăng thêm trong lúc chờ - đúng như bài tập mô hình hoá (doc_them * phut). Lời và mã nói hai mô hình khác nhau.",
+      "nguon": null,
+      "de_xuat": "Viết lại ba câu này theo mô hình của bài tập: \"đệm phải phủ phần tải có thể tăng thêm trong khoảng thời gian chờ dung lượng mới\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba tác hại kia đều có và đều gián tiếp.",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi \"Đệm thừa gây thiệt hại theo cách nào?\" không giới hạn (\"trực tiếp nhất\"), lời giải lại xác nhận ba nhiễu đều là tác hại có thật - nhiễu cũng đúng theo brief mục 7.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Thiệt hại trực tiếp nhất của đệm thừa là gì?\" hoặc thay nhiễu bằng tác hại không có thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Xu hướng tăng trưởng của tải và dự báo mức sử dụng trong các quý tới",
+      "loai": "dap-an",
+      "vi_sao": "Công thức của chính bài (sections[3].equation) có thành phần \"Tỷ lệ tăng dự kiến\", tức là dự báo tăng trưởng là đầu vào bắt buộc để tính đệm. Lời giải gọi nó là \"đầu vào cho những câu hỏi khác\" - mâu thuẫn với công thức; đáp án đúng (\"Đỉnh cao nhất đã quan sát, và thời gian để mở rộng thêm\") lại thiếu thành phần này.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"ba con số\" và gộp tỷ lệ tăng vào đáp án đúng, hoặc đổi nhiễu này thành một thứ thật sự không cần (ví dụ độ lệch chuẩn).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Tỷ lệ giữa đỉnh cao nhất trong kỳ và dung lượng đang giữ",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy chỉ số \"đỉnh/dung lượng\" như phép đo mức đệm; và theo mô hình của chính bài, tỷ lệ này chưa đủ để nói đệm hợp lý vì còn phụ thuộc thời gian mở rộng - điều quiz[0] vừa dạy.",
+      "nguon": null,
+      "de_xuat": "Dạy chỉ số này trong một paragraph (làm giàu sections[2]) và sửa đáp án thành \"khoảng cách giữa đỉnh và dung lượng, so với phần tải tăng thêm trong thời gian mở rộng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Phân tán tải sang các khung giờ khác để giảm mức đỉnh cần phục vụ",
+      "loai": "quiz",
+      "vi_sao": "Dời tải (load shifting) là kỹ thuật hợp lệ cho đỉnh theo lịch với tác vụ nền/batch; lời giải không nói vì sao nó sai trong bối cảnh câu hỏi. Đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ bối cảnh đỉnh do người dùng tạo ra (không dời được), hoặc thêm vào lời giải một câu vì sao phương án này không áp dụng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "một hướng có hoá đơn mỗi tháng, hướng kia có một sự cố mỗi năm",
+      "loai": "bien-tap",
+      "vi_sao": "lead lặp gần nguyên văn whyItMatters; câu \"không gây sự cố nào, nên không ai rà soát và nó lớn dần\" lặp ở comparison, quiz[2].explanation, scenario nhan_nam, keyTakeaways. Chỉ có một heading cho cả bài; formula/comparison/callout không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thành trực giác mới (vì sao tải lệch phải), thêm heading mệnh đề trước khối formula bằng cách thay 1 đổi 1 khối comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "đúng theo nghĩa của bài về sự kiện hiếm",
+      "loai": "su-pham",
+      "vi_sao": "\"Bài về sự kiện hiếm\" (trung-binh-vo-dung-voi-su-kien-hiem, id 1742) nằm ở Chặng 32 cùng track, tức sau Chặng 11 - bài viện dẫn một tiền đề người học chưa gặp.",
+      "nguon": null,
+      "de_xuat": "Bỏ viện dẫn hoặc tự giải thích ý \"chưa chạy thử thì là giả định\" ngay tại chỗ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].variables[0].description",
+      "quote": "không phải phân vị 95 nếu đỉnh nằm ngoài nó",
+      "loai": "bien-tap",
+      "vi_sao": "Giá trị cao nhất luôn ≥ phân vị 95, nên \"nếu đỉnh nằm ngoài nó\" luôn đúng và câu gây rối; bảng biến cũng thiếu định nghĩa \"Tỷ lệ tăng dự kiến\" và \"Phần đủ dùng\" có trong equation, trong khi liệt kê \"Thời gian mở rộng\" không có trong equation.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ variables với equation; viết \"Dùng giá trị lớn nhất, không dùng p95 vì p95 bỏ qua đúng những phút đông nhất\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 200/200/200, trượt như mong đợi."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 200 / 1140 / 870; 700*(1+0.2) ra 840.0 chính xác nên round không đổi kết quả."
+    },
+    {
+      "where": "sections[7] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức dinh*1.2+doc*x khớp công thức bài tập; không có NaN ở hai đầu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập, biểu đồ có tham số và kịch bản dùng cùng một bộ số (100/700/20%/15 mỗi phút), và callout về hạn mức tài khoản, số kết nối tối đa khi mở rộng gấp năm là cơ chế thật, hay bị bỏ sót.",
+  "giong_van": "Văn gọn, tự nhiên, có câu chốt tốt (\"hai cách mua cùng một thứ; chỉ có một cách phải trả tiền mỗi tháng\"), nhưng khái niệm \"đệm\" dao động giữa dung lượng và thời gian làm người đọc lẫn."
+}

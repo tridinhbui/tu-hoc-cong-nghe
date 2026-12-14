@@ -1,0 +1,209 @@
+{
+  "unit": "L032-2",
+  "claims": [
+    {
+      "slug": "ung-dung-gia-va-tep-dinh-kem-doc-hai",
+      "where": "sections[7].text (cũng liên quan quiz[2].question/explanation, sections[8].nodes.opened, keyTakeaways[3])",
+      "quote": "vì thế Word, Excel chặn nó theo mặc định. Tài liệu độc hại không thể tự tắt lớp chặn ấy, nên nó nhờ bạn: để trống nội dung, rồi ghi một dòng hướng dẫn bấm Enable Content.",
+      "claim": "Word/Excel chặn macro mặc định và người dùng có thể bấm Enable Content để bật macro trong tệp đính kèm.",
+      "ket_luan": "het-han",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://learn.microsoft.com/en-us/microsoft-365-apps/security/internet-macros-blocked", "trich": "This SECURITY RISK banner doesn't have the option to Enable content."},
+        {"url": "https://support.microsoft.com/en-us/topic/a-potentially-dangerous-macro-has-been-blocked-0952faa0-37e7-4316-b61d-5b5ed6024216", "trich": "Microsoft has blocked macros from running because the source of the file is untrusted."}
+      ],
+      "de_xuat": "Giữ ý 'chặn theo mặc định', nhưng nói rõ: trên Microsoft 365 cho Windows (từ 2022), tệp tải từ internet/đính kèm thư có Mark of the Web hiện băng đỏ SECURITY RISK, không có nút Enable Content; kẻ gian vì thế chuyển sang hướng dẫn chuột phải > Properties > Unblock, hoặc gửi tệp trong ZIP/ISO để mất dấu nguồn. Nút Enable Content vẫn còn với tệp không mang Mark of the Web, Office trên Mac, hoặc khi chính sách bị tắt. Thêm câu 'không bấm Unblock trong Properties theo lời ai hướng dẫn' vào keyTakeaways/scenario.",
+      "ghi_chu": "Phần 'chặn theo mặc định' đúng. Phần mô tả lời dụ (dòng chữ bảo bấm Enable Content) chỉ còn đúng với một phần trường hợp: thay đổi này chỉ áp dụng cho Office trên Windows, không áp dụng cho Mac/web/di động. Trang Learn cập nhật 2026-07."
+    },
+    {
+      "slug": "ung-dung-gia-va-tep-dinh-kem-doc-hai",
+      "where": "quiz[2].explanation",
+      "quote": "Word chặn macro theo mặc định chính vì macro là mã chạy được với quyền của bạn.",
+      "claim": "Word chặn macro theo mặc định.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://learn.microsoft.com/en-us/microsoft-365-apps/security/internet-macros-blocked", "trich": "The default is set to \"Disable all macros with notification\""}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Đúng cả trước lẫn sau thay đổi 2022 (trước: tắt kèm thông báo; sau: chặn hẳn với tệp từ internet trên Windows)."
+    },
+    {
+      "slug": "ung-dung-gia-va-tep-dinh-kem-doc-hai",
+      "where": "realWorldExample.description",
+      "quote": "Một kịch bản được cảnh báo nhiều lần ở Việt Nam: người gọi tự xưng cán bộ, hướng dẫn tải một ứng dụng mang tên và biểu tượng giống ứng dụng dịch vụ công, cài từ đường liên kết chứ không từ kho.",
+      "claim": "Cơ quan chức năng VN đã nhiều lần cảnh báo kịch bản giả cán bộ hướng dẫn cài ứng dụng dịch vụ công giả để chiếm quyền điều khiển máy.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Gắn một nguồn cảnh báo chính thức (Bộ Công an / Cục An toàn thông tin) vào ghi chú biên tập trước khi phát hành; nội dung kịch bản có thể giữ nguyên.",
+      "ghi_chu": "Hạn mức tìm kiếm web của lượt chạy đã hết trước khi tra được nguồn VN; không có URL chính thức nào được mở. Không hạ thành sai."
+    },
+    {
+      "slug": "ung-dung-gia-va-tep-dinh-kem-doc-hai",
+      "where": "sections[3].text",
+      "quote": "Kho ứng dụng chính thức không hoàn hảo, nhưng nó đứng giữa bạn và người viết phần mềm: rà mã, gỡ ứng dụng bị báo cáo, và thu hồi được ứng dụng đã cài.",
+      "claim": "Kho chính thức (Google Play) có thể vô hiệu hóa/gỡ ứng dụng độc đã cài.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/googleplay/answer/2812853", "trich": "It may deactivate or remove harmful apps from your device."}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Play Protect còn quét cả ứng dụng ngoài kho, nên 'đi vòng qua tất cả những thứ đó' hơi tuyệt đối nhưng chấp nhận được ở mức bài học."
+    },
+    {
+      "slug": "ung-dung-gia-va-tep-dinh-kem-doc-hai",
+      "where": "sections[7].text",
+      "quote": "Đuôi .docm, .xlsm cũng cho biết tệp có chứa macro trước khi bạn mở.",
+      "claim": "Đuôi .docm/.xlsm là định dạng có macro.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Cân nhắc thêm: định dạng cũ .doc/.xls cũng chứa được macro, nên không có chữ 'm' không có nghĩa là an toàn.",
+      "ghi_chu": "Kiến thức định dạng Office phổ biến; không mở trang nguồn riêng cho ý này."
+    },
+    {
+      "slug": "trang-dang-nhap-gia-va-ma-otp",
+      "where": "realWorldExample.description",
+      "quote": "Năm 2022, Microsoft công bố một chiến dịch giả mạo trang đăng nhập nhắm vào hơn 10.000 tổ chức.",
+      "claim": "Microsoft (blog 12/07/2022) công bố chiến dịch AiTM nhắm hơn 10.000 tổ chức.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/", "trich": "more than 10,000 organizations since September 2021"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Lưu ý con số là số tổ chức bị nhắm (attempted to target), không phải số tổ chức bị xâm nhập."
+    },
+    {
+      "slug": "trang-dang-nhap-gia-va-ma-otp",
+      "where": "realWorldExample.description",
+      "quote": "Nạn nhân đều đã bật xác thực hai lớp, và lớp đó vẫn bị vượt qua",
+      "claim": "Mọi nạn nhân trong chiến dịch đều đã bật MFA.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/", "trich": "skipped the authentication process even if the user had enabled multifactor authentication"}
+      ],
+      "de_xuat": "Viết lại: 'Kỹ thuật này vượt qua được cả xác thực hai lớp: trong nhiều trường hợp, phiên bị lấy đã mang dấu đã qua MFA.'",
+      "ghi_chu": "Bài gốc nói kỹ thuật bỏ qua MFA 'kể cả khi' người dùng đã bật, và 'In multiple cases, the cookies had an MFA claim' - không nói mọi nạn nhân đều đã bật."
+    },
+    {
+      "slug": "trang-dang-nhap-gia-va-ma-otp",
+      "where": "realWorldExample.description",
+      "quote": "Bộ công cụ để dựng loại trang này được chia sẻ công khai",
+      "claim": "Bộ công cụ AiTM là mã nguồn mở, công khai.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/", "trich": "these campaign iterations use the Evilginx2 phishing kit"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Blog cũng nêu Modlishka, Muraena và nói quy trình tự động hóa được bằng bộ công cụ mã nguồn mở."
+    },
+    {
+      "slug": "trang-dang-nhap-gia-va-ma-otp",
+      "where": "explanation; sections[4].steps[4].detail; sections[6].nodes.bad.text; practicePrompt.explanation",
+      "quote": "Thứ kẻ gian giữ được ở cuối là phiên đăng nhập, nên đổi mật khẩu sau đó cũng không tự đẩy họ ra.",
+      "claim": "Đổi mật khẩu không đăng xuất phiên mà kẻ gian đã chiếm.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.google.com/accounts/answer/41078", "trich": "If you change or reset your password, you'll be signed out everywhere except:"},
+        {"url": "https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens", "trich": "Password changed by user | Revoked | Revoked | Stays alive"}
+      ],
+      "de_xuat": "Đổi thành dạng có điều kiện: 'Đổi mật khẩu chưa chắc đẩy họ ra: tùy dịch vụ, phiên đã lấy có thể còn sống thêm một lúc hoặc không bị thu hồi. Vì vậy hãy chủ động đăng xuất mọi thiết bị từ trang thật.' Lời khuyên hành động giữ nguyên.",
+      "ghi_chu": "Câu tuyệt đối sai với hai dịch vụ lớn nhất: Google đăng xuất mọi nơi khi đổi mật khẩu (trừ thiết bị dùng để xác minh, một số ứng dụng bên thứ ba, thiết bị nhà thông minh); Microsoft Entra thu hồi cookie/token dựa trên mật khẩu khi người dùng đổi mật khẩu (token cấp cho confidential client và phiên không dựa trên mật khẩu thì còn sống; access token đã cấp vẫn dùng được tới khi hết hạn). Với dịch vụ nhỏ thì có thể đúng. Người học làm theo lời khuyên (đăng xuất mọi thiết bị) không bị hại, nên không xếp Critical."
+    },
+    {
+      "slug": "trang-dang-nhap-gia-va-ma-otp",
+      "where": "quiz[0].question; sections[6].nodes.typed.text",
+      "quote": "Vì sao trang giả vượt qua được mã OTP dù mã chỉ có hiệu lực 30 giây?",
+      "claim": "Mã OTP từ ứng dụng xác thực có chu kỳ 30 giây.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.rfc-editor.org/rfc/rfc6238", "trich": "We RECOMMEND a default time-step size of 30 seconds."}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Đúng cho TOTP; nhiều máy chủ chấp nhận thêm một bước lệch, và OTP qua SMS thường sống vài phút, nhưng câu hỏi và distractor đều xử lý đúng ý đó."
+    },
+    {
+      "slug": "trang-dang-nhap-gia-va-ma-otp",
+      "where": "quiz[4].explanation",
+      "quote": "Chứng chỉ https cấp miễn phí và tự động cho bất kỳ ai sở hữu một tên miền, kể cả tên miền nhái.",
+      "claim": "Chứng chỉ https được cấp miễn phí, tự động cho bất kỳ chủ tên miền nào.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://letsencrypt.org/about/", "trich": "Anyone who owns a domain name can use Let's Encrypt"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "trang-dang-nhap-gia-va-ma-otp",
+      "where": "explanation; quiz[2].explanation; sections[5].concepts[3].def",
+      "quote": "passkey và khóa bảo mật thì biết, vì chúng gắn với tên miền thật và từ chối trả lời một tên miền khác.",
+      "claim": "Passkey/khóa bảo mật gắn với tên miền (RP ID) nên không dùng được ở tên miền khác.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.w3.org/TR/webauthn-2/", "trich": "The RP ID of a public key credential determines its scope."}
+      ],
+      "de_xuat": "",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "bao-mat-tai-khoan-toi-thieu",
+      "where": "diagram[2]; quiz[3]; sections[4].concepts[2].def; sections[6].steps[3]; sections[8].nodes.sim.choices[0]; sections[8].nodes.tot.text; application.message",
+      "quote": "Ít người biết, và bịt được bằng một lần liên hệ nhà mạng.",
+      "claim": "Các nhà mạng VN (Viettel, VinaPhone, MobiFone) có dịch vụ đăng ký 'khóa đổi sim' / yêu cầu xác minh trực tiếp trước mọi lần làm lại sim.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Ưu tiên kiểm chứng trước khi phát hành. Nếu không tìm được trang dịch vụ chính thức của nhà mạng, viết lại thành hướng dẫn trung tính: 'Hỏi nhà mạng của bạn có tùy chọn nào hạn chế đổi sim hoặc yêu cầu xác minh thêm không, và cập nhật sinh trắc học/thông tin chính chủ cho số đó', đồng thời bỏ cụm 'một lần ghé nhà mạng... bịt được cửa'.",
+      "ghi_chu": "Hạn mức tìm kiếm web của lượt chạy đã hết trước khi tra được trang nhà mạng nào; không mở được nguồn. 'SIM lock/port-out PIN' là khái niệm phổ biến ở nhà mạng Mỹ; người duyệt không biết chắc có dịch vụ đăng ký tương đương ở VN. Rủi ro thực tế: người học tới nhà mạng hỏi một dịch vụ có thể không tồn tại. Ý này xuất hiện ở 7 chỗ trong bài, kể cả một câu quiz có chấm điểm (quiz[3])."
+    },
+    {
+      "slug": "bao-mat-tai-khoan-toi-thieu",
+      "where": "quiz[4].explanation",
+      "quote": "Quyền cấp cho ứng dụng bên thứ ba nằm ở tài khoản, không ở điện thoại, và với nhiều dịch vụ nó vẫn sống sau khi bạn đổi mật khẩu.",
+      "claim": "Quyền OAuth cấp cho ứng dụng bên thứ ba thường không bị thu hồi khi đổi mật khẩu.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developers.google.com/identity/protocols/oauth2", "trich": "The user changed passwords and the refresh token contains Gmail scopes."},
+        {"url": "https://support.google.com/accounts/answer/41078", "trich": "Some devices with third-party apps that you've given account access."},
+        {"url": "https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens", "trich": "Confidential client token ... Password changed by user ... Stays alive"}
+      ],
+      "de_xuat": "Có thể thêm lưu ý: với Google, ứng dụng có quyền đọc Gmail thì bị thu hồi khi đổi mật khẩu, các quyền khác thì không - nên vẫn phải thu hồi ở myaccount.google.com/linkedapps.",
+      "ghi_chu": "Google chỉ thu hồi refresh token có phạm vi Gmail khi đổi mật khẩu; Microsoft Entra giữ token của confidential client và token không dựa trên mật khẩu. Đúng ở mức 'với nhiều dịch vụ'. Ngoại lệ: ví dụ trong quiz là ứng dụng có quyền đọc thư, mà với Gmail thì đúng loại quyền đó sẽ bị thu hồi."
+    },
+    {
+      "slug": "bao-mat-tai-khoan-toi-thieu",
+      "where": "sections[7].nodes.halfDone.text",
+      "quote": "Với nhiều dịch vụ, phiên đăng nhập lạ vẫn còn hiệu lực sau khi đổi mật khẩu.",
+      "claim": "Nhiều dịch vụ không đăng xuất phiên lạ khi đổi mật khẩu.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/accounts/answer/41078", "trich": "you'll be signed out everywhere except:"}
+      ],
+      "de_xuat": "Nhất là khi kịch bản ghi 'email', nên viết 'Với một số dịch vụ...' hoặc 'Không phải dịch vụ nào cũng tự đăng xuất phiên lạ khi đổi mật khẩu', vì Gmail thì có.",
+      "ghi_chu": "Câu có rào 'nhiều dịch vụ' nên không sai hẳn, nhưng với Google và Microsoft Entra (mật khẩu do người dùng đổi) thì phiên dựa trên mật khẩu bị thu hồi. Không có số liệu cho 'nhiều'."
+    },
+    {
+      "slug": "bao-mat-tai-khoan-toi-thieu",
+      "where": "sections[11].expectedOutput, sections[11].explanation",
+      "quote": "12 ký tự trong bộ 62 ký tự là 62 mũ 12, khoảng 3,2 nghìn tỷ tỷ tổ hợp.",
+      "claim": "62^12 ≈ 3,2×10^21; ở 10 tỷ lần thử/giây hết khoảng 10.230 năm; 36^10 hết khoảng 4 ngày.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Đã tính lại bằng Python: 62**12 = 3226266762397899821056, //1e10 = 322626676239 giây = 10230 năm; 36**10 = 3656158440062976, = 365615 giây = 4 ngày. Tốc độ 10 tỷ/giây được bài tự ghi là giả định."
+    }
+  ]
+}

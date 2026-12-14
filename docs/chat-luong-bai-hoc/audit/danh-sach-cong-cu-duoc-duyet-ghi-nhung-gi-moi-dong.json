@@ -1,0 +1,120 @@
+{
+  "slug": "danh-sach-cong-cu-duoc-duyet-ghi-nhung-gi-moi-dong",
+  "id": 2689,
+  "unit": "L150-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].text",
+      "quote": "Đừng ghi nút bấm, giá tiền hay phiên bản vào danh sách",
+      "loai": "ky-thuat",
+      "vi_sao": "Với công cụ AI, điều khoản dữ liệu phụ thuộc vào gói và loại tài khoản (cá nhân miễn phí hay tài khoản công ty/doanh nghiệp), không chỉ vào tên công cụ. Bài dặn không ghi giá/phiên bản và không hề nhắc tới gói hay tài khoản, nên người học dễ duyệt 'công cụ X' cho dữ liệu nội bộ dựa trên điều khoản gói doanh nghiệp trong khi đồng nghiệp dùng tài khoản cá nhân. Chính bài 2 của chặng (ba-cach-chuyen-thong-tin-cong-ty-ra-ngoai-qua-cong-cu-ai) nói đổi sang tài khoản cá nhân là mất điều khoản riêng của công ty, và bài 11 (hoi-nha-cung-cap-gi-ve-du-lieu-ban-dua-vao) yêu cầu câu trả lời 'nói rõ áp dụng cho gói nào'.",
+      "nguon": null,
+      "de_xuat": "Giữ ý 'không ghi nút bấm', nhưng nói rõ phải ghi gói/loại tài khoản được duyệt (vd. 'tài khoản công ty, không dùng tài khoản cá nhân') trong cột dữ liệu hoặc ngay sau tên công cụ, kèm một câu vì sao: cùng tên công cụ, khác gói thì khác điều khoản lưu và huấn luyện.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].parts[2].options[1].text",
+      "quote": "Trình bày thành bảng, không quá 4 cột, không ghi giá tiền hay tên nút bấm.",
+      "loai": "su-pham",
+      "vi_sao": "Phương án 'good' ép bảng tối đa 4 cột đúng bằng bốn thông tin, nên không còn cột tên công cụ; phản hồi mẫu (sections[7].responses[0].text) đúng là bảng '| Dùng cho việc gì | Loại dữ liệu được vào | Người chịu trách nhiệm | Ngày xem lại |' không có cột tên công cụ. Người học làm theo khối thực hành duy nhất hiển thị sẽ ra một danh sách không cho biết mỗi dòng là công cụ nào - trái với sơ đồ của chính bài (nút đầu 'Tên công cụ').",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'cột tên công cụ cộng bốn cột' (hoặc 'không quá 5 cột') và thêm cột tên công cụ vào phản hồi mẫu; sửa phần task (sections[7].parts[1].options[0].text) cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thêm cột thì không ai điền, bớt cột thì mất điều cần biết.",
+      "loai": "su-pham",
+      "vi_sao": "Heading 'Bốn cột, không hơn' và câu này khẳng định tuyệt đối bốn cột là đủ, trong khi bài kế tiếp (hoi-nha-cung-cap-gi-ve-du-lieu-ban-dua-vao) cho người học ghi vào ô 'lưu giữ bao lâu' trong danh sách và chép câu điều khoản kèm ngày đọc. Hai bài liền nhau mô tả hai hình dạng danh sách khác nhau mà không nối.",
+      "nguon": null,
+      "de_xuat": "Nói bốn cột là phần tối thiểu bắt buộc; bài sau thêm cột trả lời của nhà cung cấp (lưu bao lâu, áp dụng cho gói nào) - nối bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Dựa vào bảng chấm mức ở các bài trước: công cụ này dùng cho việc mức nào, dữ liệu tối đa là loại nào.",
+      "loai": "su-pham",
+      "vi_sao": "Cột khó điền nhất là 'loại dữ liệu được vào', nhưng bài không nhắc lại thang mức (mức 1-3 của bài 6) hay cách đổi mức thành một câu điền vào cột; chỉ trỏ về 'các bài trước'. Cơ chế quyết định ranh giới dữ liệu chỉ được nêu, không giải thích, và cũng không nói người phụ trách xem điều khoản để tìm gì.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn: thang mức nào ứng với câu ghi gì ở cột dữ liệu (vd. mức 1 → 'chỉ thông tin công khai'), và hai điều cần đọc trong điều khoản (có lưu không, có dùng để huấn luyện không).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn cột, không hơn",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading, nên đọc riêng heading không ra dàn ý lập luận; flow, comparison, callout, aiLab, scenario nối nhau không có heading hay đoạn chuyển. Khối feynman (trực giác 'sổ chìa khoá') đứng trước heading nhưng nằm trong mục gập 'Học sâu hơn', nên phần lớn người học không thấy trực giác đó.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề (vd. 'Được duyệt là duyệt cho một loại dữ liệu', 'Danh sách mục nếu không ai giữ') và một đoạn trực giác trong thân bài thay cho việc dựa vào feynman.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Mỗi dòng: dùng cho việc gì, dữ liệu nào vào, ai phụ trách, khi nào xem lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một danh sách bốn thông tin lặp ở whyItMatters, lead, feynman.oneLiner, sections[3], summary.keyIdea, summary.formula, keyTakeaways[0] và closing[0]; closing[1] 'Công cụ được duyệt cho một loại việc, không phải cho mọi thứ.' gần trùng keyTakeaways[1]. Closing không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm hệ quả (vd. danh sách không có người giữ sẽ thành 'tờ giấy không ai theo' như trong tình huống) và nối với bài sau bằng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Để người đó tự viết mọi bản nháp cho cả phòng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (luật 3), tương tự quiz[2].options[1] 'tự trả tiền cho công cụ thay cho cả phòng' và quiz[3].options[2] 'Mỗi giờ, vì công cụ AI đổi từng phút một'; bị loại ngay, câu còn hai lựa chọn thật. Quiz[0] và quiz[4] chỉ hỏi lại định nghĩa bốn cột; chỉ quiz[1] là câu áp dụng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'ghi tên cả phòng/phòng IT là đủ', 'người phụ trách là người duyệt mọi lần dùng', 'xem lại chỉ khi nhà cung cấp gửi email báo đổi điều khoản'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Dịch tài liệu công khai; không nhận hợp đồng; anh Sơn phụ trách; xem lại quý sau",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 80 ký tự, ba nhiễu 47-53 ký tự, và là phương án duy nhất có dạng bốn vế ngăn bằng dấu chấm phẩy: chọn được mà không cần hiểu bài (luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết một nhiễu cũng có bốn vế nhưng sai một vế (vd. người phụ trách là 'phòng hành chính', hoặc dữ liệu 'mọi tài liệu nội bộ').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad2.text",
+      "quote": "Dòng ghi rõ chỉ thông tin công khai, nhưng không ai đọc dòng.",
+      "loai": "bien-tap",
+      "vi_sao": "Lựa chọn dẫn tới nút này là chính người học (người quyết) cho phép dán hợp đồng; hậu quả lại quy cho 'không ai đọc dòng', không khớp với quyết định vừa chọn.",
+      "nguon": null,
+      "de_xuat": "Viết lại: chính người giữ danh sách phá ranh giới, nên từ đó không ai tin cột dữ liệu nữa.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[7].responses[0].text", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise hay mã trong question. Đã kiểm tệp bài qua python3 -m json.tool (hợp lệ) và đo độ dài phương án; bảng mẫu trong phản hồi aiLab chỉ có 4 cột, không có cột tên công cụ."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "hoi-nha-cung-cap-gi-ve-du-lieu-ban-dua-vao", "noi_dung": "Bài 11 cho ghi vào ô 'lưu giữ bao lâu' trong danh sách và yêu cầu nêu rõ áp dụng cho gói nào; bài này nói 'Bốn cột, không hơn' và dặn không ghi giá tiền/phiên bản."},
+    {"slug": "ba-cach-chuyen-thong-tin-cong-ty-ra-ngoai-qua-cong-cu-ai", "noi_dung": "Bài 2 nói dùng tài khoản cá nhân thay tài khoản công ty là mất điều khoản riêng của công ty; bài này không ghi loại tài khoản/gói vào dòng duyệt."}
+  ],
+  "diem_manh": "Ranh giới 'được duyệt là duyệt cho một loại dữ liệu' được đưa vào tình huống cụ thể (hợp đồng, tắt lịch sử) và scenario hai nhánh cho thấy hậu quả khi phá ranh giới.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ có người có tên; nhưng mạch gần như một chuỗi khối liệt kê dưới một heading và cùng câu bốn thông tin lặp ở tám vị trí."
+}

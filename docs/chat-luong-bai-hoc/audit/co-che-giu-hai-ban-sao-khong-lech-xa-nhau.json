@@ -1,0 +1,160 @@
+{
+  "slug": "co-che-giu-hai-ban-sao-khong-lech-xa-nhau",
+  "id": 1288,
+  "unit": "L049-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lựa chọn “Vì các hệ thống…” là một phát biểu lý thuyết đúng và nó rộng hơn mức cần.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận phương án nhiễu là đúng, trong khi câu hỏi \"Vì sao mục tiêu nên là...\" không giới hạn; người chọn nó bị chấm sai rồi đọc lời giải nói họ đúng. (Bản thân phát biểu cũng không chính xác: nhất quán mạnh đạt được với đồng thuận/giao dịch, đổi bằng độ sẵn sàng.)",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật (vd. \"vì đồng bộ thường xuyên hơn sẽ đủ triệt tiêu lệch\") và sửa lời giải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lựa chọn kia đều là lý do thật.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vì sao cơ chế kéo lại phải bất biến khi lặp lại?\" không giới hạn \"thường gặp nhất\", nên ba nhiễu mà lời giải gọi là lý do thật đều là đáp án bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Thêm \"lý do thường gặp nhất\" vào câu hỏi, hoặc thay ba nhiễu bằng những hiểu lầm thật về idempotency.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Cơ chế theo dõi và cảnh báo khi mức lệch vượt ngưỡng cho phép",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections[5], heading \"Hai quyết định phải có trước\") nói hai việc phải quyết trước là nguồn chuẩn VÀ mức lệch chấp nhận được kèm phép đo theo lịch - chính là nhiễu này. Lời giải \"Ba thứ kia đều là thiết kế và đổi được\" mâu thuẫn với thân bài.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"quyết định nào nếu thiếu sẽ khiến người trực giải hai ca giống nhau theo hai hướng\", hoặc thay nhiễu bằng một thứ thật sự quyết sau được.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].steps[0].detail",
+      "quote": "Đây là phép đo duy nhất bắt được lệch do sửa tay",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép đo mô tả là đếm số đơn và cộng tổng tiền; sửa tay trạng thái đơn hay địa chỉ giao (đúng hai loại dữ liệu bước 4 nêu) không đổi số đếm hay tổng, nên phép đo này không bắt được. Dạy như vậy dẫn tới dựng một phép đối chiếu bỏ sót đúng loại lệch khó nhất. Bước 2 còn so con số đếm/tổng với một cam kết tính bằng thời gian (\"lệch không quá năm phút\").",
+      "nguon": null,
+      "de_xuat": "Nói rõ đếm/tổng chỉ bắt lệch về số lượng; muốn bắt sửa tay cần so theo bản ghi (băm từng dòng hoặc so theo id + trường), và đo độ trễ riêng bằng thời điểm cập nhật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lựa chọn kia đều là hệ quả của cùng một điều.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải ngầm nhận các nhiễu là phát biểu đúng (hệ quả), thay vì chỉ ra vì sao chúng sai; câu hỏi không giới hạn \"gốc rễ\".",
+      "nguon": null,
+      "de_xuat": "Giải thích từng nhiễu sai ở đâu, hoặc hỏi \"nguyên nhân gốc\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].starter",
+      "quote": "for ma, gia_tri in lan_1 + lan_2:",
+      "loai": "su-pham",
+      "vi_sao": "Đã chạy: chỉ đổi vòng lặp thành `for ma, gia_tri in lan_2:` và giữ nguyên append vẫn in đúng expectedOutput (3 bản ghi, [1, 2, 3]) - qua bài mà không dùng ghi theo id, tức không học kỹ năng bất biến khi lặp.",
+      "nguon": null,
+      "de_xuat": "Cho ba lượt chạy chồng nhau hoặc kiểm thêm một lượt chạy lại sau cùng (vd. gọi hàm dong_bo hai lần trên cùng ban_sao) để chỉ upsert theo id mới qua.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.nguon_chuan.text",
+      "quote": "Số điện thoại lấy từ CRM",
+      "loai": "su-pham",
+      "vi_sao": "Nhánh xoa_chep vừa nói bản thanh toán có số điện thoại mới hơn mà CRM chưa nhận, và chép từ CRM làm khách mất mã xác thực; nhánh \"tốt\" lại chọn CRM làm nguồn chuẩn cho số điện thoại mà không xử lý số mới đó.",
+      "nguon": null,
+      "de_xuat": "Cho nhánh tốt nói số điện thoại do hệ thống thanh toán (nơi khách xác thực) làm nguồn chuẩn, hoặc giải thích cách đẩy số mới về CRM trước khi kéo lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Gần như mọi hệ thống thật đều có cùng một dữ liệu ở hai chỗ, và mức lệch giữa chúng chỉ được phát hiện khi có người so.",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters; closing chép gần nguyên practicePrompt.explanation; application.secondary lặp comparison.left và quiz[3].explanation; realWorldExample lặp sections[6].",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[1].label",
+      "quote": "Không cơ chế nào loại được cả bốn",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối không kèm điều kiện hay cơ chế: ghi đồng bộ trong một giao dịch, một nguồn ghi duy nhất, hay khoá quyền sửa tay đều loại được một số nguồn. Bài không giải thích cơ chế đồng bộ nào (CDC, last-write-wins, hàng đợi) nên T2 chỉ dừng ở nêu.",
+      "nguon": null,
+      "de_xuat": "Nói rõ mỗi cơ chế loại được nguồn nào và đánh đổi gì, rồi mới kết luận không cơ chế rẻ nào loại cả bốn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Cơ chế kéo lại phải BẤT BIẾN khi lặp",
+      "loai": "bien-tap",
+      "vi_sao": "Không có thuật ngữ gốc nào (idempotent, source of truth, reconciliation) dù đây là từ phổ biến trong nghề; chữ in hoa dùng thay in đậm khắp bài.",
+      "nguon": null,
+      "de_xuat": "Thêm thuật ngữ gốc ở lần đầu: \"bất biến khi lặp (idempotent)\", \"nguồn chuẩn (source of truth)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Lựa chọn thứ tư đúng một phần",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; câu mở đầu không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa thứ tự.",
+      "nguon": null,
+      "de_xuat": "Trích đầu phương án thay vì số thứ tự.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 5 bản ghi, [1, 1, 2, 2, 3] - trượt như mong muốn."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput."
+    },
+    {
+      "where": "sections[7] exercise (lối tắt)",
+      "ket_qua": "khop",
+      "ghi_chu": "Chỉ lặp lan_2 với append vẫn khớp expectedOutput - bài tập qua được mà không ghi theo id."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách bốn nguồn lệch theo cơ chế và đòi quyết nguồn chuẩn theo từng loại dữ liệu là khung thực dụng, flow đơn hàng cụ thể.",
+  "giong_van": "Rõ nhưng mỏng: hai heading dạng nhãn, chữ in hoa dày đặc, nhiều trường chép lại nhau và thuật ngữ gốc tiếng Anh vắng mặt."
+}

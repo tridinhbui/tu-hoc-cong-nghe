@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "freelancer-ghi-thu-chi-va-de-danh-thue-cho-ke-toan",
+    "where": "quiz[4].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Hiện tại lời giải khớp đúng: trong lessons-data, index 2 là câu hỏi cách né ('khai ít đi mà không ai biết'), index 3 là giả định sai ('không cần ghi hoá đơn'), và index 0 là đáp án đúng. balanceLessonQuizzes là phép đổi chỗ tất định theo (id + chỉ số câu) % 4 = (2236+4)%4 = 0 = correct, nên không đổi chỗ; nó chỉ khác đi nếu có người chèn/xoá câu quiz phía trước hoặc đổi id - đó là rủi ro tiềm ẩn, không phải lỗi hiện hữu. Cơ chế thứ hai trong lời buộc sai: RecallCard không dùng quiz bài học mà dùng text/distractors riêng trong lib/recall-schedule.ts (không có slug này) và không hiển thị explanation. Nơi duy nhất xáo phương án (BossBattleModal qua shuffleQuiz) không render explanation; StageMilestoneExamModal và LessonRecallWidget chỉ xáo thứ tự câu hỏi, không xáo phương án. Tham chiếu theo vị trí là thói quen viết mong manh, đáng sửa nhẹ (gọi tên nội dung thay vì 'hai câu cuối'), nhưng không phải High.",
+    "bang_chung": "lessons-data quiz[4]: correct=0; options[2]='Có cách nào khai ít đi mà không ai biết không?', options[3]='Tôi không cần ghi hoá đơn đúng không, vì tôi làm tự do?'. Nguồn lib/ai-work-lessons/s41-d.ts dòng 370-377 cùng thứ tự (Q() đặt correct:0). targetSlot = (2236+4)%4 = 0 => không swap. grep shuffleQuiz/shuffleQuestion: chỉ components/BossBattleModal.tsx, file này không có 'explanation'. RecallCard.tsx dựng phương án từ item.text + item.distractors, không render explanation; grep slug trong lib/recall-schedule.ts = 0."
+  }
+]

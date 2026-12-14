@@ -1,0 +1,116 @@
+{
+  "slug": "phong-kham-hoi-quan-ly-truoc-khi-dung-ai-ve-quy-dinh",
+  "id": 2197,
+  "unit": "L101-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Câu hỏi đầu phải hỏi phòng khám cho phép công cụ nào.",
+      "loai": "quiz",
+      "vi_sao": "Các phương án của câu này chính là các câu hỏi, nên 'Câu hỏi đầu' đọc như phương án đầu tiên trên màn hình, mà sau khi đảo thì phương án đầu là 'Công cụ AI nào đang được nhiều người dùng nhất trên mạng?' (nhiễu). Tác giả muốn nói câu hỏi thứ nhất trong bộ ba của bài, nhưng người học dễ hiểu nhầm.",
+      "nguon": null,
+      "de_xuat": "Viết 'Câu hỏi về công cụ phải hỏi phòng khám cho phép công cụ nào.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Kể chuyện đã lỡ dùng là muộn, nên hỏi từ trước.",
+      "loai": "su-pham",
+      "vi_sao": "Nếu người học đã lỡ dùng AI thì nói ra với quản lý là việc đúng, và bài 2198 ngay sau dạy báo sớm, không giấu. Lời giải chỉ coi việc kể ra là 'muộn' nên có thể khiến người đã lỡ dùng chọn im lặng. Nhiễu không sai trong ngữ cảnh câu hỏi (thư tốt nhất vẫn là phương án 0), nhưng lý do đưa ra đi ngược bài sau.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Nếu đã lỡ dùng thì vẫn nên nói ra, nhưng thư vẫn cần hỏi đủ ba điểm; chỉ hỏi có sao không thì chưa có quy tắc cho lần sau.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bạn không cần biết luật để dùng AI cho đúng, chỉ cần biết hỏi ai và hỏi gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở whyItMatters và câu mở lead ('Bạn không cần biết luật để dùng AI cho đúng, nhưng cần biết hỏi ai.') gần như trùng nguyên văn; hai trường nằm cạnh nhau ở đầu trang.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm một góc nhìn, vd. hậu quả cụ thể của một lần dùng công cụ chưa duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Câu một: được dùng công cụ nào.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ ba câu hỏi (công cụ, dữ liệu, người duyệt) xuất hiện nguyên văn ở paragraph, flow.steps[1], list sections[9], diagram[1], keyTakeaways[0], summary.formula và application; list sections[9] chép lại flow và đứng liền closing (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Bỏ list sections[9] hoặc thay bằng một đoạn về sai lầm thường gặp; giữ bộ ba ở một nơi chính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bạn không cần trích điều luật, vì đó là việc của bộ phận pháp chế.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nêu ba câu hỏi nhưng không giải thích vì sao đúng là ba câu này: vì sao công cụ phải được duyệt (dữ liệu đưa vào đi đâu, điều khoản của nhà cung cấp), vì sao loại dữ liệu quyết định được phép hay không. Cơ chế chỉ được nêu, không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn: mỗi câu hỏi chặn một rủi ro gì (công cụ → dữ liệu lưu ở đâu; dữ liệu → thông tin người bệnh; người duyệt → ai chịu trách nhiệm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba câu hỏi ngắn, đúng người",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; phần thân nhìn thấy là một đoạn bốn câu rồi chuỗi flow, aiLab, comparison, callout, list, closing. Feynman và scenario nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thêm heading thứ hai dẫn lập luận, vd. 'Viết lại câu trả lời, vì lời nói không chia sẻ được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Ai là người duyệt việc dùng AI thường không do bạn tự đặt, mà là ai?",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi lủng củng, hai lần 'ai' và cấu trúc 'không do bạn tự đặt, mà là ai'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Ai thường là người duyệt việc dùng AI ở phòng khám?'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Có, nhưng chỉ khi bạn đã tra được điều luật trên ba trang mạng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật; cùng loại với quiz[4].options[2] 'Chụp ảnh nhóm chat làm bằng chứng rồi gửi cho AI để nó ghi nhớ'. Người học loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Có, dẫn Nghị định về dữ liệu cá nhân để quản lý biết bạn đã tìm hiểu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "phong-kham-nhat-ky-loi-sai-va-cach-bao-cao-noi-bo",
+      "noi_dung": "Bài 2198 dạy báo sớm, không giấu khi có lỗi; practicePrompt.explanation bài này coi việc kể lại đã lỡ dùng AI là 'muộn' mà không nói rằng vẫn nên kể."
+    }
+  ],
+  "diem_manh": "Đúng việc người lễ tân cần: ba câu hỏi cụ thể, gửi đúng người, ghi lại câu trả lời; aiLab cho thấy rõ AI tự thêm điều luật bịa khi được giao viết thư.",
+  "giong_van": "Câu ngắn, rõ, đúng giọng nói với đồng nghiệp, nhưng bộ ba câu hỏi lặp tới bảy lần và lead chép whyItMatters, nên bài đọc như một tờ quy trình lặp lại."
+}

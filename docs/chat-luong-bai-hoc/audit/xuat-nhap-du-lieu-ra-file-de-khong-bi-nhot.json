@@ -1,0 +1,127 @@
+{
+  "slug": "xuat-nhap-du-lieu-ra-file-de-khong-bi-nhot",
+  "id": 2553,
+  "unit": "L137-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Bảng mã ký tự của tệp không khớp với cách phần mềm mở nó",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi chẩn đoán chữ vỡ dựa trên khái niệm bảng mã, nhưng thân bài không dạy bảng mã là gì, vì sao chữ có dấu vỡ (UTF-8 so với bảng mã cũ, Excel mở CSV thiếu BOM) hay sửa thế nào; khái niệm chỉ xuất hiện một lần trong lời báo lỗi của aiLab ('Đây là lỗi bảng mã'). Người học trả lời đúng chỉ bằng loại trừ.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (sau đoạn ở sections[3] hoặc trong một heading mới) một đoạn ngắn giải thích bảng mã, ví dụ UTF-8 và trường hợp Excel mở CSV không có BOM, kèm cách kiểm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "cột Ngày toàn là dãy số lạ",
+      "loai": "su-pham",
+      "vi_sao": "Câu luyện tập và closing nhấn mạnh 'đúng ngày', nhưng bài không giải thích vì sao ngày biến thành dãy số (số sê-ri ngày của bảng tính, timestamp mili giây) hay cách xuất ngày ở dạng an toàn như ISO 8601.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu cơ chế: ngày thường được lưu dưới dạng số (timestamp hoặc số sê-ri), nên khi xuất cần đổi sang chuỗi ngày dạng 2026-03-15.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[1][2]",
+      "quote": "Lưu tệp ở máy hoặc nơi khác",
+      "loai": "su-pham",
+      "vi_sao": "Bảng feynman cho phép lưu tệp ngay trên máy, trong khi quiz[4] chấm sai phương án 'Ngay trong thư mục của công cụ trên cùng một máy' và list/keyTakeaways bảo cất ở nơi khác máy chạy công cụ. Hai chỗ trong cùng bài nói ngược nhau.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Lưu tệp ở nơi khác máy chạy công cụ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8]",
+      "quote": "Thử tay: tự viết CSV rồi đọc lại để kiểm",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế duy nhất bài thật sự dạy (quy tắc bao nháy kép của CSV, và chuyện một bản ghi có thể chiếm hai dòng văn bản) nằm trong exercise, mà exercise không phải khối thực hành đầu nên bị gập vào 'Học sâu hơn'; heading sections[8] ở lại thân bài thành heading mồ côi ngay trước closing. Thân bài vì thế chủ yếu là quy trình liệt kê.",
+      "nguon": null,
+      "de_xuat": "Đưa một đoạn paragraph ngắn về quy tắc CSV (ô chứa dấu phẩy/xuống dòng phải bao nháy) vào thân bài, sau heading sections[8], không chèn khối trước khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[1]",
+      "quote": "Mở tệp ở máy khác, đếm dòng và xem chữ có dấu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy 'đếm dòng' làm phép kiểm, nhưng chính exercise cho thấy một ô có xuống dòng làm một bản ghi chiếm hai dòng văn bản; đếm dòng trong trình soạn thảo khác với đếm bản ghi. Mô hình đơn giản hoá không được báo trước, và không nối với exercise.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đếm số bản ghi sau khi mở bằng phần mềm bảng tính hoặc trình đọc CSV, không đếm dòng văn bản thô; nối câu này với exercise.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Bạn nên xuất tệp dự phòng bao lâu một lần?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise Python) nhưng không câu quiz nào đọc mã hoặc dự đoán đầu ra, ví dụ chuỗi CSV của ô 'Lan, Nguyen'. Năm câu đều là câu quy trình.",
+      "nguon": null,
+      "de_xuat": "Thay một câu quy trình bằng câu 'Ô Lan, Nguyen được ghi thành gì trong CSV?' với các nhiễu là cách thoát sai thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Xuất thường xuyên theo lượng dữ liệu bạn sẵn lòng nhập lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý (tần suất theo lượng sẵn lòng nhập lại, cất nơi khác, đếm dòng và xem dấu) lặp gần nguyên văn ở list sections[7], keyTakeaways, closing, summary và quiz[3].explanation mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyTakeaways để mỗi trường thêm một góc mới, ví dụ phép thử thật của bản dự phòng là nhập lại vào công cụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Theo mức bạn chấp nhận mất: nhập nhiều mỗi ngày thì xuất mỗi ngày",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 66 ký tự trong khi ba nhiễu 39–47 ký tự; practicePrompt cũng có đáp án đúng dài hơn hẳn các nhiễu. Đây là mẹo độ dài, trái luật 6 của AGENTS.md.",
+      "nguon": null,
+      "de_xuat": "Làm dài các nhiễu bằng sai lầm có thật, ví dụ 'Mỗi quý một lần, vì công cụ nhỏ ít dữ liệu nên mất cũng không nhiều'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in 6 dòng đọc lại và Khop: False, trượt đúng như explanation mô tả."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: đầu ra trùng từng ký tự với expectedOutput (5 dòng, Khop: True)."
+    },
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x * rows * days, tuyến tính, không NaN ở hai đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Exercise CSV trượt-trước-qua-sau đúng nghĩa và dạy đúng quy tắc thoát ký tự, aiLab bắt người học đối chiếu báo cáo AI với điều mình thấy.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài gần như là quy trình liệt kê với chỉ hai heading và ý lặp ở nhiều trường."
+}

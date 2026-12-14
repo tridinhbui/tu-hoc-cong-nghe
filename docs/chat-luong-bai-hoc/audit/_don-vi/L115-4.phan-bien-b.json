@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "bai-tong-ket-bo-an-pham-cho-mot-su-kien-nho",
+    "where": "sections[7].segments[4].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đề bài aiLab (sections[7].task) liệt kê đủ những gì người dùng cung cấp: banner, năm slide, video 30 giây, ảnh nền thư viện thương mại phải ghi tên tác giả, nhạc nền chưa chọn. Không có chữ nào về ghi chú 'có dùng AI' hay vị trí đặt nó, nên câu này đúng là AI tự thêm, đúng loại lỗi mà bài tập bảo người học bấm. Đoạn này lại không có trường error. Theo AiLabBlock.tsx, nếu người học bấm nó thì bị đánh dấu spotFalse; nếu bấm thêm cả segments[1] thì falseFlags = 2 > 1 và trượt. Chính quiz của bài còn dạy rằng ghi chú AI phải 'dùng cùng một cách ghi ở cả banner, slide và video', nên 'đặt cạnh ảnh' là một chi tiết cụ thể không có nguồn. Tôi hạ từ Critical xuống High: đây là khối thực hành hình thành chứ không phải quiz có chấm điểm. Người chỉ bấm một trong hai câu không có error vẫn qua, nên thiệt hại chỉ rơi vào người soát kỹ nhất. Họ bị chấm trượt và không được giải thích.",
+    "bang_chung": "Đề bài: 'Bạn chỉ cung cấp: một banner, năm slide, một video 30 giây; ảnh nền ... phải ghi tên tác giả; nhạc nền chưa chọn xong.' Segment 4 không có khóa 'error'. Trong AiLabBlock.tsx dòng 192-193: falseFlags = flags không có error; ok = caught === errorIdx.length && falseFlags <= 1. Nếu bấm {2,3,5,1,4} thì caught = 3/3, falseFlags = 2, ok = false."
+  },
+  {
+    "slug": "bai-tong-ket-bo-an-pham-cho-mot-su-kien-nho",
+    "where": "sections[7].segments[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Người dùng chỉ nêu một yêu cầu ('phải ghi tên tác giả'). Câu này đổi yêu cầu thành một trạng thái đã làm ('có ghi') và tự thêm vị trí 'ở cuối ấn phẩm'. Cả hai đều không có trong đề, nên câu này là chi tiết bịa và lẽ ra phải có trường error. Lỗi này nhẹ hơn segments[4]: phần đầu của câu khớp đề, và 'có ghi tên tác giả' có thể được đọc rộng rãi là nhắc lại yêu cầu. Chỉ riêng 'ở cuối ấn phẩm' là chắc chắn bịa. Một mình câu này không làm ai trượt, vì ngưỡng cho phép một lần bấm nhầm. Nó chỉ làm người học trượt khi đi cùng segments[4].",
+    "bang_chung": "Đề: 'ảnh nền lấy từ thư viện cho dùng thương mại và phải ghi tên tác giả'. Segment 1: '... có ghi tên tác giả ở cuối ấn phẩm.' Không có khóa 'error'. Trong cả tệp bài học, cụm 'cuối ấn phẩm' chỉ xuất hiện ở đúng segment này."
+  }
+]

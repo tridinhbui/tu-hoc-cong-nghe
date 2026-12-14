@@ -1,0 +1,113 @@
+{
+ "slug": "cuoc-tro-chuyen-dai-va-viec-bi-quen",
+ "id": 2246,
+ "unit": "L106-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "quiz[3].explanation",
+   "quote": "Ghi đầy đủ phương án đã bác dễ khiến công cụ lại đề xuất chúng, nên chỉ ghi ngắn để tránh.",
+   "loai": "quiz",
+   "vi_sao": "Lời giải tự thừa nhận bản tóm tắt nên có phương án đã bác (ghi ngắn), trong khi đáp án khoá, flow (sections[5]), keyTakeaways và summary đều chỉ có 'điều đã chốt, điều còn mở, việc tiếp theo'. Lỗi mở đầu bài chính là công cụ đề xuất lại phương án đã bác, nên quy trình bài dạy không chặn được đúng lỗi đó; còn nhiễu 'Các phương án đã bị bác' lại đúng một phần. Thêm nữa, khẳng định ghi chi tiết phương án bị bác làm công cụ đề xuất lại chúng không có căn cứ trong bài.",
+   "nguon": null,
+   "de_xuat": "Đưa 'phương án đã loại và lý do loại (một dòng mỗi phương án)' vào nội dung bản tóm tắt ở flow, keyTakeaways và đáp án quiz[3]; viết lại nhiễu thành sai lầm thật (vd. 'chép nguyên các đoạn tranh luận về phương án đã bác') và bỏ câu khẳng định không căn cứ.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "explanation",
+   "quote": "Cuộc trò chuyện dài kéo theo nhiều chữ, và phần cũ có thể bị bỏ sót hoặc lu mờ",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế chỉ được nêu một câu: bài không gọi tên cửa sổ ngữ cảnh, không nối với bài 6 (cua-so-ngu-canh-la-mot-cai-ban) vừa dạy nó, không nói vì sao bản tóm tắt ngắn lại chữa được (ít chữ hơn, điều đã chốt nằm gần cuối, không lẫn bản cũ/bản sửa).",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph sau heading nối với 'chiếc bàn có hạn' của bài 6: toàn bộ cuộc trò chuyện là chữ đặt trên bàn; số cũ và số sửa cùng nằm trên bàn nên công cụ có thể nhặt nhầm; bản tóm tắt dọn bàn chỉ còn bản đúng.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].rows[0][1]",
+   "quote": "Người ghi càng mệt và lẫn",
+   "loai": "ky-thuat",
+   "vi_sao": "Phép so sánh và whyItMatters ('Sau nhiều giờ trò chuyện') gắn việc lẫn với thời gian và sự mệt mỏi, trong khi nguyên nhân là lượng chữ trong cuộc. Người học có thể nghĩ dán một tài liệu dài trong 5 phút thì an toàn, hoặc cuộc trò chuyện ngắn để qua đêm thì 'mệt'.",
+   "nguon": null,
+   "de_xuat": "Nói rõ giới hạn của phép so sánh: không phải thời gian mà là độ dài; một tài liệu dài dán vào có thể làm cuộc 'đầy' ngay.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "openingOptions[1]",
+   "quote": "AI đang cố ý thử lòng kiên nhẫn của bạn",
+   "loai": "quiz",
+   "vi_sao": "Ba nhiễu của câu mở đầu ('thử lòng kiên nhẫn', 'kế hoạch quá tốt nên muốn nhắc lại', 'máy tính chạy chậm nên chữ bị lặp') là nhiễu vô lý bị loại ngay, và đáp án đúng dài gấp đôi các nhiễu - câu hỏi đoán được không cần hiểu.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật: 'Công cụ đã học từ cuộc trò chuyện và giờ thích phương án cũ hơn', 'Bạn chưa nói rõ đủ nên chỉ cần nhắc lại một lần', 'Đây là lỗi của phiên bản, chuyển công cụ khác sẽ hết'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Dấu hiệu cuộc trò chuyện đã quá dài",
+   "loai": "su-pham",
+   "vi_sao": "Bài chỉ có một heading, dạng nhãn; đọc riêng heading không ra dàn ý lập luận (vì sao lẫn → khi nào dừng → chuyển thế nào → kiểm ra sao).",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề trước flow và trước aiLab, ví dụ 'Bản tóm tắt chỉ đáng tin khi bạn đã sửa nó'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "summary.formula",
+   "quote": "Nhận dấu hiệu → tóm tắt → bạn sửa → cuộc mới + tóm tắt → kiểm một điều đã chốt.",
+   "loai": "bien-tap",
+   "vi_sao": "Cùng một quy trình năm bước lặp ở diagram, flow sections[5], keyTakeaways, summary.formula, application và realWorldExample mà không thêm góc nhìn mới.",
+   "nguon": null,
+   "de_xuat": "Giữ quy trình ở flow; để các trường khác thêm góc nhìn (vì sao bản tóm tắt chữa được, ngưỡng nào thì dừng).",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[0]",
+   "quote": "Bạn vừa đổi từ dùng máy tính sang điện thoại",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; bị loại ngay.",
+   "nguon": null,
+   "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Cuộc trò chuyện đã mở từ hôm qua' (nhầm thời gian với độ dài).",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "Đến chiều công cụ nhắc lại ngân sách đã bị thay đổi từ trước.",
+   "loai": "bien-tap",
+   "vi_sao": "Câu mơ hồ: không rõ công cụ nhắc lại con số ngân sách cũ hay nhắc lại việc ngân sách đã đổi.",
+   "nguon": null,
+   "de_xuat": "Viết: 'Đến chiều công cụ dùng lại con số ngân sách cũ đã được sửa từ sáng.'",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "Cuộc mới thường không tự biết cuộc cũ. — Ở 2026-11, ChatGPT (tham chiếu lịch sử trò chuyện), Claude, Gemini có tính năng dùng lại nội dung các cuộc trước; cần tra để nêu điều kiện thay vì 'thường không'."
+ ],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "aiLab spotError soát bản tóm tắt có hai lỗi sát thực tế (số cũ, điều bịa thêm) - đúng kỹ năng bài dạy.",
+ "giong_van": "Câu ngắn, tự nhiên, ví dụ đời thường; nhưng bài mỏng heading và nhắc lại một quy trình ở năm trường."
+}

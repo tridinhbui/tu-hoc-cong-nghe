@@ -1,0 +1,32 @@
+{
+  "unit": "L101-2",
+  "claims": [
+    {
+      "slug": "nha-thuoc-nhac-han-dung-va-ke-hang-can-date",
+      "where": "quiz[3].explanation",
+      "quote": "AI trong cuộc trò chuyện này không tự nhắc bạn theo ngày, nó chỉ trả lời khi bạn hỏi.",
+      "claim": "Trợ lý AI không tự nhắc người dùng theo ngày; chỉ trả lời khi được hỏi.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt", "trich": "ChatGPT can run one-time or recurring tasks, monitor for changes"},
+        {"url": "https://techcrunch.com/2025/01/14/chatgpt-now-lets-you-schedule-reminders-and-recurring-tasks", "trich": "ChatGPT now lets you schedule reminders and recurring tasks (tiêu đề)"}
+      ],
+      "de_xuat": "Viết lại câu cuối thành: 'Một số trợ lý AI có thể hẹn giờ nhắc, nhưng lời nhắc chỉ dựa trên danh sách bạn đưa, nó không biết hàng thật trên kệ đã thay đổi; việc soát kệ vẫn là của bạn.' Giữ nguyên đáp án đúng (soát lô với hàng thực trên kệ).",
+      "ghi_chu": "Từ 01/2025 ChatGPT có Scheduled Tasks (nhắc một lần hoặc định kỳ, gửi thông báo push/email); theo trang trợ giúp OpenAI hiện có cả cho gói Free (giới hạn 3 tác vụ). Câu gốc có giới hạn 'trong cuộc trò chuyện này' nên với một khung chat thường không bật tác vụ thì vẫn đúng, nhưng người học sẽ hiểu thành 'AI không nhắc theo ngày được' - sai với sản phẩm phổ biến 2026-11. Không ảnh hưởng tới khoá đáp án. Không kịp tra Gemini (hết lượt tìm kiếm)."
+    },
+    {
+      "slug": "nha-thuoc-du-an-nho-quy-trinh-mot-trang-cho-ca-moi",
+      "where": "explanation (cũng ở quiz[0].options[2] - đáp án đúng)",
+      "quote": "Quy trình của quầy là những điều chị quản lý quyết định, nên nguồn phải là ghi chú của chị và người xác nhận cũng phải là chị.",
+      "claim": "Quy trình thao tác của quầy/nhà thuốc do chị quản lý quyết định và duyệt.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://vnras.com/thong-tu-02-2018-tt-byt-quy-dinh-ve-thuc-hanh-tot-co-ban-le-thuoc/", "trich": "Xây dựng và thực hiện theo các quy trình thao tác chuẩn dưới dạng văn bản"}
+      ],
+      "de_xuat": "Không cần sửa gấp. Có thể thêm một vế cho đúng bối cảnh nhà thuốc: 'chị quản lý (hoặc dược sĩ phụ trách chuyên môn) duyệt', vì các quy trình chuyên môn theo GPP gắn với trách nhiệm người phụ trách chuyên môn.",
+      "ghi_chu": "Phụ lục I-1a/I-1b Thông tư 02/2018/TT-BYT (mục II.4.e) giao cơ sở xây dựng SOP dạng văn bản cho mọi nhân viên áp dụng, nhưng phần đọc được không nêu đích danh ai ký duyệt (người phụ trách chuyên môn hay chủ cơ sở). Không mở được bản gốc trên vbpl/thuvienphapluat (403/DNS) và không kiểm tra được Phụ lục II checklist. Bài dùng 'chị quản lý' như người nắm quy trình của quầy trong một tình huống, không khẳng định quy định pháp lý; không mâu thuẫn với nguồn đã đọc."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "nhan-mau-cho-email-de-nhin-la-biet",
+    "where": "practicePrompt.options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Người audit đọc câu như 'đơn chờ duyệt' (bị động, có thể đang chờ bạn duyệt). Nhưng 'Xin chờ ...' là câu cầu khiến quen thuộc ('Xin chờ trong giây lát'): khách đang bảo bạn chờ, tức đơn đang được duyệt ở phía họ. Đọc như vậy thì việc không nằm ở bạn, và Chờ người khác là đúng. Phương án đúng cũng nói rõ 'việc nằm ở phía họ hoặc bộ phận duyệt'. Lý do của phương án Gấp là heuristic theo từ khoá ('chữ duyệt thường đi với việc cần làm ngay'), đúng kiểu lỗi mà bài cảnh báo (từ khoá ngắn bắt nhầm, nhãn Gấp phủ quá rộng). Hai dẫn chứng chéo của audit không áp được. Cụm 'chờ xác nhận' ở aiLab chỉ là một gợi ý từ khoá của AI cho bối cảnh mua hàng/nhà cung cấp, đi kèm cột 'Có thể bắt nhầm', không phải quy tắc của bài. Thư 'Hoá đơn tháng 9 chờ xác nhận' ở bài 1 là chờ chính bạn xác nhận (bị động, 'chờ xác nhận' chứ không phải 'xin chờ duyệt'), và được xếp vào nhóm Cần làm trong một bộ nhóm khác, không phải nhãn Gấp. Câu đề có ngắn gọn, nên mơ hồ nhẹ. Mục này là practicePrompt (bài tập, không chấm điểm), nên dù có mơ hồ thì cũng chỉ ở mức Low, không phải High.",
+    "bang_chung": "lib/lessons-data/nhan-mau-cho-email-de-nhin-la-biet.json practicePrompt: question 'Bạn có thư từ khách ghi \"Xin chờ duyệt đơn\"'; options[0] 'Chờ người khác, vì việc nằm ở phía họ hoặc bộ phận duyệt'; explanation 'Khi việc đang chờ người khác duyệt, nhãn đúng là Chờ người khác'. Trong aiLab, dòng '\"chờ xác nhận\" | đơn cần trả lời | bản tin có cụm này' nằm trong bảng gợi ý có cột bắt nhầm. lib/lessons-data/hop-thu-dau-tuan-loc-ra-viec-that.json: 'Hoá đơn tháng 9 chờ xác nhận' -> 'thấy cần xác nhận nên chuyển sang Cần làm' (nhóm Cần làm/Chỉ để biết, không phải nhãn Gấp)."
+  },
+  {
+    "slug": "quy-tac-hop-thu-tu-cau-noi-thuong",
+    "where": "quiz[5].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu 'cả hai đều dùng được cho mọi trường của thư' nói chung cho mọi hộp thư, nhưng không đúng với quy tắc của Outlook/Exchange. Ở đó, các điều kiện khác nhau luôn nối bằng VÀ. HOẶC chỉ áp giữa các giá trị trong cùng một điều kiện. Muốn 'điều kiện này hoặc điều kiện kia' thì phải tách thành hai quy tắc. Vì vậy chính ví dụ của đề ('tiêu đề có hoá đơn HOẶC nội dung có thanh toán') không làm được trong một quy tắc Outlook. SubjectOrBodyContainsWords chỉ dò cùng một bộ từ trên cả tiêu đề lẫn nội dung, nên không thay được. Gmail thì kết hợp OR với subject: được. Tuy vậy, lỗi bị thổi phồng khi xếp High. Đáp án được chấm (index 2: HOẶC mở rộng, VÀ thu hẹp) đúng về logic. Câu sai chỉ là vế phụ ở cuối explanation, dùng để bác phương án nhiễu 'HOẶC chỉ dùng cho người gửi'. Về mặt khái niệm logic thì vế đó vẫn đúng. Thiệt hại thật là người dùng Outlook tìm không ra cách làm trong một quy tắc. Đề xuất sửa: 'Về logic, HOẶC và VÀ áp được cho mọi trường; Gmail ghép được trong một bộ lọc, còn Outlook nối các điều kiện bằng VÀ nên cần hai quy tắc cho HOẶC giữa hai trường.'",
+    "bang_chung": "https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/mail-flow-rules có bảng: Multiple conditions = AND, 'If you need to match one condition or another, use separate rules'; One condition with multiple values = OR. Trang này cũng ghi 'Mail flow rules are similar to the Inbox rules that are available in Outlook'. https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/new-inboxrule: SubjectOrBodyContainsWords 'looks for the specified words or phrases in the Subject field or body'."
+  }
+]

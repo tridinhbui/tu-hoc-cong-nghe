@@ -1,0 +1,119 @@
+{
+  "slug": "nha-thuoc-du-an-nho-quy-trinh-mot-trang-cho-ca-moi",
+  "id": 2194,
+  "unit": "L101-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Bạn vừa hoàn thành phần nhà thuốc; chặng kế tiếp nói về riêng tư và quy trình.",
+      "loai": "bien-tap",
+      "vi_sao": "Đây là Bài 15 của Chặng 39 (20 bài); bài kế tiếp phong-kham-khong-dan-ho-so-benh-nhan-vao-ai là 'Chặng 39, Bài 16', cùng chặng. Lead ('dự án nhỏ cuối chặng') và whyItMatters ('Bài này gom cả chặng') cũng nói sai vị trí: bài chỉ khép nhóm Bài 11–15 về nhà thuốc, còn Bài 20 mới là dự án cuối chặng.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Bạn vừa xong phần nhà thuốc; phần tiếp theo của chặng nói về giữ riêng tư thông tin người bệnh.' và đổi 'cuối chặng'/'gom cả chặng' thành 'cuối phần nhà thuốc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].parts[0].options[1].feedback",
+      "quote": "Nguồn được khoá vào ghi chú của chị nên mọi bước đều truy ra được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu lệnh 'chỉ dùng ghi chú' giảm việc AI tự thêm nhưng không bảo đảm; mô hình vẫn có thể chèn bước hoặc giờ giấc không có trong ghi chú mà không đánh dấu. realWorldExample cũng ngầm hứa điều này ('bắt AI đánh dấu mọi chỗ ghi chú không nói tới'). Người học tin vào lời hứa sẽ chỉ hỏi chị ba chỗ đánh dấu và bỏ qua các bước còn lại.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Nguồn được giới hạn vào ghi chú, nên bạn có thể đối chiếu từng bước với ghi chú - bước nào không tìm thấy trong ghi chú thì coi như chỗ cần chị xác nhận, dù AI không đánh dấu.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Quy trình của quầy là những điều chị quản lý quyết định, nên nguồn phải là ghi chú của chị và người xác nhận cũng phải là chị.",
+      "loai": "nguon",
+      "vi_sao": "Với cơ sở bán lẻ thuốc ở Việt Nam, quy trình thao tác chuẩn theo GPP thường do người phụ trách chuyên môn (dược sĩ) duyệt; bài coi 'chị quản lý' là người có thẩm quyền duy nhất mà không nói rõ chị có phải người phụ trách chuyên môn không. Với phần 'chuyển câu hỏi chuyên môn' điều này quan trọng. Chưa xác minh quy định hiện hành.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: phần chuyên môn của trang (chuyển câu hỏi, kiểm hạn dùng) cần người phụ trách chuyên môn của quầy duyệt, nếu đó không phải chị quản lý.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Người biết quy trình duyệt từng bước, AI chỉ giúp ghi ngắn và đúng thứ tự.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép nguyên văn feynman oneLiner (sections[1].oneLiner) và gần trùng summary.keyIdea, keyTakeaways[1]. list sections[8] lặp lại bốn bước của flow sections[4] và đứng liền closing - hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing bằng một góc nhìn mới (ví dụ: trang quy trình đáng tin vì mỗi dòng truy được về một câu của chị); bỏ list sections[8] hoặc thay bằng paragraph nói cách giữ trang cập nhật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Trang một trang, bốn phần",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài có một heading duy nhất và là nhãn chứ không phải mệnh đề ('Trang một trang' còn lặp từ). Cơ chế cốt lõi - vì sao AI tự điền chỗ trống bằng chi tiết nghe hợp lý (nó sinh văn bản 'giống một quy trình' chứ không biết quầy bạn) - chỉ được nêu một dòng trong explanation và feedback, không được giải thích trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề dẫn lập luận (ví dụ 'AI viết trôi chảy cả chỗ ghi chú không nói tới') và thêm một paragraph giải thích vì sao, kèm ví dụ giờ kiểm hạn dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Lỗi hiển thị, chỉ cần tải lại trang là AI viết đúng theo ghi chú",
+      "loai": "quiz",
+      "vi_sao": "Bốn trong sáu câu (quiz[0], [1], [2], [4]) cùng kiểm một ý 'chị xác nhận, AI không tự thêm', và nhiều nhiễu gần vô lý ('Lỗi hiển thị... tải lại trang', 'Vì AI không biết viết quy trình', 'Giữ nguyên trang cũ vì nhân viên đã quen') nên bị loại ngay. Quiz kiểm thái độ hơn là kỹ năng soát một bản quy trình cụ thể.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu chẩn đoán: đưa một đoạn ghi chú và một bản AI dựng, hỏi bước nào không truy được về ghi chú. Thay các nhiễu gần vô lý bằng sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "1. Bật đèn và mở khoá tủ thuốc.",
+      "loai": "su-pham",
+      "vi_sao": "Bài là 'dự án nhỏ' nhưng người học không bao giờ thấy ghi chú gốc 10 dòng mà aiLab nhắc tới, nên không thể tự kiểm bản 'tốt' có bám ghi chú hay không - kỹ năng chính của bài. Bản tốt và bản kém chỉ khác nhau qua lời chú thích trong ngoặc.",
+      "nguon": null,
+      "de_xuat": "Đưa 10 dòng ghi chú mẫu vào task của aiLab (hoặc một paragraph trước đó không phải khối thực hành) để người học thấy từng bước của bản tốt đến từ dòng nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Việc nào liên quan tới quy định hay trách nhiệm pháp lý của quầy, hỏi chị hoặc bộ phận pháp chế.",
+      "loai": "bien-tap",
+      "vi_sao": "Một quầy thuốc nhỏ hầu như không có bộ phận pháp chế; câu chung chung lấy từ khuôn của chặng, không hợp bối cảnh bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'hỏi chị hoặc dược sĩ phụ trách chuyên môn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise. Đã đọc AiLabBlock.tsx: responses[1] (requires src) khớp với lựa chọn 'chỉ dùng ghi chú' nhưng không đánh dấu chỗ thiếu - nội dung phản hồi nhất quán."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Quy trình của quầy là những điều chị quản lý quyết định — Theo GPP hiện hành (Thông tư 02/2018/TT-BYT và sửa đổi), quy trình thao tác chuẩn của quầy/nhà thuốc do ai duyệt: người phụ trách chuyên môn hay chủ cơ sở?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mô hình 'AI dựng khung, đánh dấu [chị xác nhận], chị duyệt từng bước, ghi ngày cập nhật' rõ ràng và dùng được ngay ở quầy thật.",
+  "giong_van": "Giọng gần gũi, câu ngắn, ví dụ công thức nấu ăn của bà dễ nhớ; nhưng bài mỏng một heading và lặp cùng một câu ở nhiều trường."
+}

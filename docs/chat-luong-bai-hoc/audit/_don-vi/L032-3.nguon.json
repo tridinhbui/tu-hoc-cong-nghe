@@ -1,0 +1,133 @@
+{
+  "unit": "L032-3",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt đã cạn ngay từ truy vấn đầu (giới hạn 200 lượt chung). Chỉ xác minh được bằng WebFetch trên trang chính thức có URL đã biết (Google, Microsoft Learn, Facebook Help). Khẳng định về nhà mạng Việt Nam không tra được - để chua-xac-minh.",
+  "claims": [
+    {
+      "slug": "khi-tai-khoan-bi-chiem",
+      "where": "quiz[2].explanation",
+      "quote": "Một phiên đã đăng nhập và một ứng dụng đã được cấp quyền dùng thẻ truy cập riêng, không dùng lại mật khẩu - nên với nhiều dịch vụ, đổi mật khẩu không tự cắt chúng.",
+      "claim": "Phiên và token OAuth độc lập với mật khẩu; với nhiều dịch vụ, đổi mật khẩu không tự thu hồi chúng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/accounts/answer/41078?hl=en", "trich": "you'll be signed out everywhere except: ... Some devices with third-party apps"},
+        {"url": "https://developers.google.com/identity/protocols/oauth2", "trich": "The user changed passwords and the refresh token contains Gmail scopes."},
+        {"url": "https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens", "trich": "Password changed by user ... Confidential client token: Stays alive"}
+      ],
+      "de_xuat": "Giữ nguyên. Có thể thêm một câu: Google đăng xuất phần lớn phiên khi đổi mật khẩu nhưng vẫn giữ một số thiết bị/ứng dụng bên thứ ba, nên vẫn phải rà tận tay.",
+      "ghi_chu": "Google: đổi mật khẩu đăng xuất mọi nơi TRỪ thiết bị dùng để xác minh, một số thiết bị có ứng dụng bên thứ ba, thiết bị nhà thông minh; refresh token chỉ bị thu hồi nếu có phạm vi Gmail. Microsoft Entra: token của confidential client và token đăng nhập không dùng mật khẩu vẫn sống khi người dùng đổi mật khẩu. Facebook: đăng xuất phiên là thao tác riêng trong Mật khẩu và bảo mật. Chữ 'với nhiều dịch vụ' là đúng mức thận trọng."
+    },
+    {
+      "slug": "khi-tai-khoan-bi-chiem",
+      "where": "sections[4].steps[2].detail",
+      "quote": "Gỡ ứng dụng bên thứ ba, tiện ích, mật khẩu ứng dụng và thẻ truy cập mà bạn không nhận ra.",
+      "claim": "Cần gỡ tay mật khẩu ứng dụng sau khi đổi mật khẩu.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/accounts/answer/185833?hl=en", "trich": "we revoke your app passwords when you change your Google Account password"}
+      ],
+      "de_xuat": "Không cần sửa; với Google bước này đã tự xảy ra, với dịch vụ khác vẫn nên rà.",
+      "ghi_chu": "Với Google, mật khẩu ứng dụng tự bị thu hồi khi đổi mật khẩu - lời khuyên rà lại vẫn vô hại và đúng cho các dịch vụ khác."
+    },
+    {
+      "slug": "khi-tai-khoan-bi-chiem",
+      "where": "realWorldExample.description",
+      "quote": "kẻ chiếm đã tạo một quy tắc tự động chuyển tiếp mọi thư ... - và đổi mật khẩu không xóa quy tắc đó.",
+      "claim": "Đổi mật khẩu không xóa quy tắc chuyển tiếp/bộ lọc thư; phải tự gỡ.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/accounts/answer/6294825?hl=en", "trich": "remove any labels, filters, or forwarding rules you didn't set up"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Trang khôi phục tài khoản bị xâm nhập của Google liệt kê việc gỡ bộ lọc/chuyển tiếp là bước riêng, nhất quán với việc đổi mật khẩu không tự xóa chúng."
+    },
+    {
+      "slug": "khi-tai-khoan-bi-chiem",
+      "where": "sections[4].steps[3].detail",
+      "quote": "Rà quy tắc chuyển tiếp và bộ lọc thư, email và số điện thoại khôi phục. Đặt lại về của bạn, rồi bật xác thực hai lớp.",
+      "claim": "Sau khi bị chiếm cần rà email/số khôi phục và quy tắc thư.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/accounts/answer/6294825?hl=en", "trich": "Correct the setting immediately if you see unfamiliar changes"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": ""
+    },
+    {
+      "slug": "khi-tai-khoan-bi-chiem",
+      "where": "sections[4].steps[1].detail",
+      "quote": "Trong mục bảo mật, chọn đăng xuất khỏi mọi thiết bị khác.",
+      "claim": "Các nền tảng lớn có tùy chọn đăng xuất phiên/thiết bị khác trong mục bảo mật.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.facebook.com/help/211990645501187", "trich": "click Select all to end all sessions, then click Log out"},
+        {"url": "https://support.google.com/accounts/answer/6294825?hl=en", "trich": "check for and remove any unfamiliar devices signed in to your account"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Google dùng hình thức gỡ từng thiết bị hơn là một nút 'đăng xuất mọi nơi', nhưng chức năng tương đương."
+    },
+    {
+      "slug": "khi-tai-khoan-bi-chiem",
+      "where": "sections[4].steps[0].detail",
+      "quote": "Nếu đã bị khóa ngoài, dùng quy trình khôi phục chính thức của nhà cung cấp.",
+      "claim": "Nhà cung cấp có quy trình khôi phục chính thức cho tài khoản bị chiếm.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.facebook.com/help/1216349518398524", "trich": "visit www.facebook.com/hacked on a device you've used to log into Facebook"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Facebook khuyên dùng thiết bị đã từng đăng nhập - chi tiết này hơi ngược với lời khuyên 'thiết bị sạch/máy khác' của bài, nhưng không mâu thuẫn hẳn (máy từng đăng nhập vẫn có thể là máy sạch). Có thể cân nhắc thêm một chú thích."
+    },
+    {
+      "slug": "khi-tai-khoan-bi-chiem",
+      "where": "quiz[3].explanation; sections[7].text",
+      "quote": "Không ai ngoài nhà cung cấp dịch vụ khôi phục được tài khoản, và mọi lời đề nghị xin mật khẩu hay mã đều là vòng thứ hai.",
+      "claim": "Dịch vụ 'khôi phục tài khoản bị hack' bên ngoài là lừa đảo; chỉ nhà cung cấp khôi phục được.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa; nên bổ sung nguồn cảnh báo chính thức (Meta/FTC) khi có ngân sách tìm kiếm.",
+      "ghi_chu": "Không tra được do hết ngân sách WebSearch; hai trang Facebook Help mở được không nhắc tới lừa đảo khôi phục. Theo hiểu biết chung đây là cảnh báo phổ biến và hợp lý, không có dấu hiệu sai."
+    },
+    {
+      "slug": "quy-tac-an-toan-cho-ca-nha",
+      "where": "sections[4].concepts[0].def",
+      "quote": "Bật sẵn xác thực hai lớp và khóa đổi sim giúp họ.",
+      "claim": "Nhà mạng Việt Nam có dịch vụ khóa đổi/cấp lại sim theo yêu cầu thuê bao mà người dùng có thể tự bật.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tra lại trên trang chính thức Viettel/VinaPhone/MobiFone. Nếu không có tính năng tự bật rõ ràng, đổi câu thành hướng dẫn kiểm chứng được, ví dụ: 'hỏi nhà mạng cách chặn đổi sim từ xa, và dặn họ đổi sim chỉ làm trực tiếp tại cửa hàng'.",
+      "ghi_chu": "Không tra được (hết ngân sách WebSearch, không biết URL chính thức để mở). Câu hiện không nói bật ở đâu, bằng cách nào - người học làm theo có thể không tìm được tính năng này. Đây là khẳng định cần kiểm tra trước khi giữ."
+    },
+    {
+      "slug": "quy-tac-an-toan-cho-ca-nha",
+      "where": "quiz[3].explanation; sections[3].items[3]",
+      "quote": "Bật lớp thứ hai cho email của từng người là một việc nhỏ, nhưng nó bảo vệ gián tiếp mọi tài khoản khác gắn với email đó.",
+      "claim": "Email là nơi đặt lại mật khẩu các tài khoản khác nên ưu tiên xác thực hai lớp ở đó.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.google.com/accounts/answer/6294825?hl=en", "trich": "change passwords for any apps or sites that use the same password"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Nguyên lý bảo mật chung, nhất quán với bài khi-tai-khoan-bi-chiem."
+    },
+    {
+      "slug": "quy-tac-an-toan-cho-ca-nha",
+      "where": "quiz[1].explanation",
+      "quote": "còn tích xanh và số quen thì đều giả được.",
+      "claim": "Dấu tích xác minh và số hiển thị có thể bị giả mạo.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Giả số hiển thị (caller ID spoofing) và tài khoản giả có biểu tượng giống tích xanh là hiện tượng phổ biến; không tra nguồn do hết ngân sách tìm kiếm."
+    }
+  ]
+}

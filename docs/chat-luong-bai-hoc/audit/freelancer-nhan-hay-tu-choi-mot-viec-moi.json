@@ -1,0 +1,129 @@
+{
+  "slug": "freelancer-nhan-hay-tu-choi-mot-viec-moi",
+  "id": 2223,
+  "unit": "L104-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].text",
+      "quote": "Đừng để AI cộng chia giá theo giờ; hãy tự tính hoặc dùng bảng tính. AI chỉ nên hỏi và gợi ý lựa chọn.",
+      "loai": "su-pham",
+      "vi_sao": "Hai bài sau, Bài 6 (freelancer-tinh-gia-tu-gio-lam-that-cua-ban) dạy điều ngược lại ngay từ subtitle: 'để AI làm phép tính', 'AI là chiếc máy tính, và bạn là người kiểm'. Người học đi liền mạch Chặng 41 nhận hai chỉ dẫn trái nhau về cùng một việc (tính giá theo giờ).",
+      "nguon": null,
+      "de_xuat": "Thống nhất một quy tắc cho cả chặng: AI được tính nhưng phải viết phép tính từng bước và bạn tự kiểm (như Bài 6), sửa callout, flow step 2 và explanation câu mở đầu cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Bạn làm bằng bảng tính hoặc máy tính; đừng để AI cộng chia thay.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói phải tính 'giá theo giờ thực' rồi so với 'mức bạn muốn' (scenario nút a: 'thấp hơn mức bạn muốn'), nhưng không nói mức đó lấy từ đâu; cách định mức giá theo giờ chỉ được dạy ở Bài 6, sau bài này. Cột 'tiền' vì thế không có ngưỡng để so — đây là chỗ trống cơ chế của bảng ba cột: không có bước nào nói cách cân ba cột với nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph một đoạn: so giá theo giờ thực với một mức sàn bạn đã định (trỏ nội dung sang Bài 6), và cách cân cột quan hệ khi tiền dưới sàn (ngoại lệ có ghi lại, giới hạn số lần).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[3]",
+      "quote": "Việc khác bị đẩy lùi nếu nhận.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài và quiz[0] khẳng định đúng ba cột (thời gian, tiền, quan hệ) nhưng danh sách có mục thứ tư không thuộc cột nào; người học không biết ghi 'việc bị đẩy lùi' ở đâu (thực chất là chi phí cơ hội của cột thời gian).",
+      "nguon": null,
+      "de_xuat": "Ghép vào mục giờ thật: 'Giờ thật ... và việc nào bị đẩy lùi nếu nhận', hoặc nói rõ đây là chi phí cơ hội thuộc cột thời gian.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4]",
+      "quote": "Từ một việc gấp đến một quyết định",
+      "loai": "su-pham",
+      "vi_sao": "Ba khối liệt kê liền nhau không có đoạn nối: flow (sections[4]) → comparison (sections[5]) → list (sections[6]) đứng liền nhau rồi tới callout; list lặp lại nội dung step 1 của flow. Thân bài chỉ có một paragraph 3 câu; cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thay list (sections[6]) bằng paragraph giải thích cách điền từng cột và vì sao quan hệ phải tách khỏi tiền (giữ đúng loại thay 1 đổi 1 không dịch khối thực hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[1]",
+      "quote": "AI hỏi khó; bạn tự quyết.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý xuất hiện ở summary.keyIdea ('để AI hỏi khó, rồi tự quyết'), keyTakeaways[2] ('hỏi khó, không quyết thay'), feynman.oneLiner, explanation câu mở đầu ('AI hỏi, còn bạn đưa số thật và quyết') và closing — closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ: điều cần ghi lại khi nhận một ngoại lệ để lần sau không bị buộc vào giá cũ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Nhận và làm thật nhanh, sau đó nhờ AI nhắc khách trả lời phản hồi để khách quen thấy bạn phục vụ tốt",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu ghép hai ý không liên quan (nhờ AI nhắc khách phản hồi) nên không phải sai lầm người học thật sự mắc; lời giải gọi nó là 'nhận bừa là chuyện đã có kết quả ở đầu bài' trong khi lead không kể kết quả nào (kết quả chỉ có ở realWorldExample).",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm thật: 'Nhận ngay với giá cũ vì khách cũ thường sẽ bù lại ở việc sau', và sửa lời giải trỏ đúng ví dụ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Trong bảng ba cột nhận hay từ chối việc, ba cột là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi định nghĩa thuần nhớ; cùng với quiz[1] (vai phản biện) là hai câu nhớ trên năm. Phương án nhiễu quiz[1].options[2] 'Phản biện chỉ khen để bạn tự tin' gần như vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0] thành câu áp dụng: cho một tình huống với số liệu, hỏi mục nào được ghi sai cột.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Tính chính xác thu nhập cả tháng cần số liệu thật và công cụ bảng tính, không phải việc AI làm đáng tin.",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định chung về độ tin cậy số học của AI; với các trợ lý có công cụ chạy mã/bảng tính ở 2026 điều này không còn tuyệt đối. Lý do đúng để loại phương án là AI không có số liệu thật, không phải AI không tính được.",
+      "nguon": null,
+      "de_xuat": "Đổi lý do thành: AI không có số liệu thu nhập thật của bạn; nếu nhờ tính thì bắt nó ghi phép tính và tự kiểm lại.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có mã; tính lại bằng python3: 2.000.000/12 = 166.667 ≈ 167.000; /8 = 250.000; /4 = 500.000; /2 = 1.000.000 — khớp mọi phương án."
+    },
+    {
+      "where": "sections[10].nodes.a.text",
+      "ket_qua": "khop",
+      "ghi_chu": "Con số 167.000 đồng/giờ khớp với 2 triệu / 12 giờ ở aiLab và quiz[2]."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đừng để AI cộng chia giá theo giờ; hãy tự tính hoặc dùng bảng tính. — trợ lý AI phổ biến ở 2026-11 (có công cụ chạy mã) có còn nhầm phép chia đơn giản đủ để cấm hẳn không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "freelancer-tinh-gia-tu-gio-lam-that-cua-ban",
+      "noi_dung": "Bài này: 'đừng để AI cộng chia thay', 'AI chỉ nên hỏi'. Bài 6 cùng chặng: 'để AI làm phép tính', 'AI là chiếc máy tính, và bạn là người kiểm'."
+    }
+  ],
+  "diem_manh": "Tình huống mở đầu cụ thể và phép tính giờ thật (8+2+2 giờ, 167.000 đồng/giờ) xuyên suốt aiLab, quiz và scenario, cho thấy rõ cái bẫy quên giờ họp và giờ sửa.",
+  "giong_van": "Câu ngắn, tự nhiên, gần người đi làm; nhưng thân bài mỏng (một paragraph) và ý 'AI hỏi, bạn quyết' lặp ở năm trường."
+}

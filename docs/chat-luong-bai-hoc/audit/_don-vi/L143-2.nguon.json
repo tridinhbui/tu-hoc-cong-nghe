@@ -1,0 +1,37 @@
+{
+  "unit": "L143-2",
+  "claims": [
+    {
+      "slug": "bot-hua-hoan-tien-thay-chu-shop-tim-loi-trong-doan-chat",
+      "where": "whyItMatters (cùng ý ở explanation: 'khách coi đó là cam kết của shop và có thể chụp màn hình làm bằng chứng')",
+      "quote": "Một lời hứa hoàn tiền trong khung chat là bằng chứng khách giữ được.",
+      "claim": "Lời hứa hoàn tiền của chatbot trong khung chat là bằng chứng khách giữ được; câu hỏi phụ: theo Luật BVQLNTD 2023 shop có bị ràng buộc bởi cam kết của chatbot không, và Moffatt v. Air Canada (2024) có dùng làm ví dụ được không.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moffatt_v._Air_Canada",
+          "trich": "The tribunal held Air Canada liable for negligent misrepresentation."
+        }
+      ],
+      "de_xuat": "Giữ nguyên câu (bài chỉ nói 'bằng chứng', không khẳng định hiệu lực pháp lý; mục sections[4] đã chuyển chuyện pháp lý cho chuyên gia). Có thể thêm Moffatt v. Air Canada (BC Civil Resolution Tribunal, 14/02/2024, 2024 BCCRT 149) làm ví dụ nước ngoài, ghi rõ là án Canada, không phải tiền lệ ở Việt Nam. Đừng viết rằng Luật BVQLNTD 2023 buộc shop thực hiện mọi cam kết của chatbot khi chưa đối chiếu được văn bản gốc.",
+      "ghi_chu": "Phần Moffatt đã xác minh qua Wikipedia (nguồn phụ; trang CanLII/CRT trả 403): công ty bị buộc chịu trách nhiệm về thông tin chatbot đưa ra trên website của mình; lập luận 'chatbot là thực thể pháp lý riêng' bị bác; bồi thường khoảng 812 CAD. Dùng làm ví dụ minh hoạ thì được, nhưng đó là án tại một tribunal của tỉnh BC, không ràng buộc ở Việt Nam. Phần luật VN (Luật 19/2023/QH15 và tính ràng buộc của lời hứa do chatbot đưa ra) CHƯA xác minh: hết hạn mức WebSearch trong lượt này, các URL thuvienphapluat/chinhphu/luatvietnam đoán thử trả 403 hoặc ra văn bản khác. Cần tra lại trên vbpl.vn: Luật BVQLNTD 2023 (về nghĩa vụ cung cấp thông tin, giao dịch từ xa) và Luật Giao dịch điện tử 2023 / BLTTDS 2015 (giá trị chứng cứ của thông điệp dữ liệu). Bản thân câu 'là bằng chứng' khá thận trọng và hợp lý."
+    },
+    {
+      "slug": "du-an-nho-bo-25-cau-hoi-kho-de-thu-bot-truoc-khi-dung",
+      "where": "practicePrompt.explanation (bác phương án practicePrompt.options[2] 'Bot sẽ nhớ đáp án của ba câu đó...')",
+      "quote": "bot không nhớ đáp án giữa các lần thử",
+      "claim": "Bot không giữ thông tin giữa các lần thử.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/8590148-memory-faq",
+          "trich": "Memory does not retain every detail from every conversation."
+        }
+      ],
+      "de_xuat": "Khẳng định có điều kiện, ví dụ: 'mỗi lần thử mở cuộc trò chuyện mới (tắt bộ nhớ hoặc dùng chat tạm) thì bot không mang đáp án từ lần trước, nên lý do thật là sửa câu này có thể làm lệch câu khác'. Có thể thêm vào phần dạy một dòng: thử trong cuộc trò chuyện mới, tắt bộ nhớ/lịch sử, để lần thử không bị lần trước ảnh hưởng. Phương án options[2] vẫn sai và đáp án đúng vẫn đúng, chỉ phần giải thích là tuyệt đối hoá.",
+      "ghi_chu": "Theo Memory FAQ của OpenAI (đã mở trang): khi bật Memory, ChatGPT có thể mang ngữ cảnh sang các cuộc trò chuyện khác, qua 'saved memories' và 'reference chat history'. Chat tạm (Temporary chat) không tạo và không cập nhật bộ nhớ; tắt được ở Settings > Personalization > Memory. Trong cùng một cuộc hội thoại thì các lượt trước luôn nằm trong ngữ cảnh. Vậy câu tuyệt đối 'không nhớ' sai khi người học thử bot ngay trong ChatGPT có bật bộ nhớ, hoặc thử lại trong cùng một đoạn chat. Nó đúng với bot gọi qua API không lưu trạng thái, hoặc khi mỗi lần thử mở phiên mới. Chưa tra được tài liệu Gemini/Claude/bot builder vì hết hạn mức tìm kiếm. Mức Medium vì câu nằm trong phần giải thích, không làm đổi đáp án."
+    }
+  ]
+}

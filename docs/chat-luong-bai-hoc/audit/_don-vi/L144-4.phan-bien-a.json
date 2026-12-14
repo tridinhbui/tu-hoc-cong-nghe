@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-nho-bang-doi-chieu-hoa-don-va-tien-ve",
+    "where": "sections[4].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài đặt trong bảng tính: câu trả lời mẫu aiLab (sections[6].responses[0]) nói rõ 'ở HoaDon thêm cột D tra số tiền về', 'cột E = C − D'. Trong Excel/Sheets một công thức không thể trả về ô trống thật: ô trống thật (dán giá trị) bị coi là 0 nên E = C, khác 0, xếp vào 'lệch'; tra không thấy trả #N/A nên E = #N/A; nếu bọc để trả \"\" thì C − \"\" ra #VALUE!. Vì vậy quy tắc 'trống là chưa thấy tiền' không bao giờ xảy ra, và nhóm 'chưa thấy tiền' bị rỗng hoặc lẫn thành lỗi. Phép kiểm tổng ở bước 5 vẫn ra đúng tổng nên không bắt được. Chỗ bác bỏ được: quy tắc này đúng trong SQL hoặc Power Query (C − NULL = NULL), và bài 8 có dùng trình mô phỏng SQL, nhưng bài này dạy rõ bằng cột bảng tính. Hạ xuống Medium vì trong phần lớn trường hợp người học sẽ thấy ngay #N/A hoặc chênh lệch bằng đúng số tiền hoá đơn, chứ lỗi không hoàn toàn im lặng; còn sửa thì chỉ cần kiểm D trống trước khi trừ.",
+    "bang_chung": "Mô phỏng ở verify-run/L144-4-a/check.py: HD3 chưa trả, D trống được coi là 0, ra E=2000 rồi bị xếp 'lech'; nhóm khớp+lệch=4 vẫn bằng 4 hoá đơn. Với SQL left join thì h.c − s.a = None, nên quy tắc 'trống' chỉ đúng ở SQL."
+  },
+  {
+    "slug": "du-an-nho-bang-doi-chieu-hoa-don-va-tien-ve",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Bước 2 giả định mỗi hoá đơn chỉ có một 'khoản tiền', còn cách làm bài đưa ra là một phép tra ('tra số tiền về theo số hoá đơn'). Phép tra chính xác chỉ trả dòng khớp đầu tiên, đúng như bài 9 của chặng (tra-cuu-hai-dieu-kien...) viết: 'Nó chỉ dừng ở dòng khớp đầu tiên'. Hệ quả: hoá đơn trả hai lần hiện là khớp và lần trả thứ hai biến mất, trong khi practicePrompt của chính bài lại coi trường hợp này là thấy được trên bảng. Hoá đơn trả làm hai đợt thì hiện là lệch dù đã trả đủ. Phép tra không nhân đôi dòng, nên phép kiểm tổng ở bước 5 ('ghép nhân đôi') không bắt được. Bài 9 có bước 'Kiểm khoá ghép có trùng không', nhưng bài này bỏ mất bước đó ở sao kê. Chỗ giảm nhẹ: nếu ghép bằng left join kiểu SQL như bài 8 thì dòng bị nhân đôi và phép đếm ở bước 5 sẽ báo, nhưng bài này dạy rõ là phép tra theo cột. Cách đúng phải là cộng mọi khoản theo số hoá đơn và đếm số khoản (SUMIFS/COUNTIFS), không phải tra.",
+    "bang_chung": "check.py, phép tra lấy khớp đầu: HD1 trả hai lần 5000 cho ra E=0 'khop'; HD2 trả 1500+1500 trên 3000 cho ra E=1500 'lech'; tổng nhóm 4 bằng 4 hoá đơn nên không báo. Left join cho 6 dòng so với 4 hoá đơn, tức chỉ join mới bị phép đếm bắt."
+  }
+]

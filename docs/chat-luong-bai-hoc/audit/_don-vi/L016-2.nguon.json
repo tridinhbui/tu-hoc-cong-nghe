@@ -1,0 +1,118 @@
+{
+  "unit": "L016-2",
+  "claims": [
+    {
+      "slug": "cong-cu-nha-phat-trien",
+      "where": "sections[3].items[1] (cũng: keyTakeaways[1], sections[11].steps[3].detail)",
+      "quote": "Quy tắc bị gạch ngang nghĩa là đã bị ghi đè, hoặc giá trị không hợp lệ.",
+      "claim": "Gạch ngang trong bảng Styles = bị ghi đè hoặc không hợp lệ",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.chrome.com/docs/devtools/css/overrides", "trich": "crosses out properties that are overridden by other properties"},
+        {"url": "https://developer.chrome.com/docs/devtools/css/reference", "trich": "When you clear a declaration, DevTools crosses it out"},
+        {"url": "https://firefox-source-docs.mozilla.org/devtools-user/page_inspector/how_to/examine_and_edit_css/index.html", "trich": "the declaration is shown with a line through it"}
+      ],
+      "de_xuat": "Bổ sung vế thứ ba: 'hoặc bạn vừa tắt nó bằng ô tích' (Chrome gạch ngang cả khai báo bị bỏ tích).",
+      "ghi_chu": "Hai vế đúng theo tài liệu Chrome; Chrome còn gạch ngang khai báo bị tắt bằng ô tích, nên câu thiếu một trường hợp. Firefox: ghi đè có gạch ngang, không hợp lệ đánh dấu bằng biểu tượng cảnh báo; tài liệu Firefox không nói khai báo bị tắt có gạch ngang."
+    },
+    {
+      "slug": "cong-cu-nha-phat-trien",
+      "where": "sections[4].text",
+      "quote": "Chúng chỉ nằm trong bộ nhớ và biến mất khi bạn tải lại trang.",
+      "claim": "Thay đổi trong DevTools mất khi tải lại trang",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://firefox-source-docs.mozilla.org/devtools-user/page_inspector/how_to/examine_and_edit_css/index.html", "trich": "reloading the page will restore the original styling"},
+        {"url": "https://developer.chrome.com/docs/devtools/overrides", "trich": "keep the changes you make in DevTools across page loads"},
+        {"url": "https://developer.chrome.com/docs/devtools/workspaces", "trich": "Save changes you make in DevTools back to source files"}
+      ],
+      "de_xuat": "Giữ câu, thêm một vế: 'trừ khi bạn bật Local Overrides hoặc Workspaces của Chrome' để người học không ngạc nhiên khi thấy thay đổi còn lại.",
+      "ghi_chu": "Đúng với mặc định. Chrome Local Overrides giữ thay đổi qua các lần tải; Workspaces ghi thay đổi ở bảng Sources về tệp nguồn (không áp cho chỉnh ở bảng Elements)."
+    },
+    {
+      "slug": "cong-cu-nha-phat-trien",
+      "where": "quiz[4].explanation",
+      "quote": "Nó đổi kích thước khung nhìn và thường kèm giả lập cảm ứng cơ bản.",
+      "claim": "Thanh công cụ thiết bị đổi khung nhìn và giả lập cảm ứng",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.chrome.com/docs/devtools/device-mode", "trich": "Throttling the CPU / Throttling the network"},
+        {"url": "https://developer.chrome.com/docs/devtools/device-mode", "trich": "a first-order approximation of how your page looks and feels"}
+      ],
+      "de_xuat": "Có thể thêm: chế độ thiết bị của Chrome còn giả lập mạng chậm và CPU chậm (Mid-tier/Low-end mobile), nhưng chỉ tương đối so với máy bạn.",
+      "ghi_chu": "Đúng. Device mode của Chrome có giả lập sự kiện touch qua Device Type, và có cả throttling mạng/CPU; danh sách Throttle bị ẩn khi thanh công cụ hẹp."
+    },
+    {
+      "slug": "kha-nang-truy-cap-co-ban",
+      "where": "quiz[4].explanation",
+      "quote": "Công cụ tự động rất hữu ích nhưng chỉ bắt được khoảng một phần ba số vấn đề",
+      "claim": "Công cụ tự động chỉ bắt khoảng 1/3 số vấn đề truy cập",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://www.deque.com/automated-accessibility-coverage-report/", "trich": "57.38% ... of issues from first-time audit customers could be found from automated testing"},
+        {"url": "https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/", "trich": "the tools picked up the majority of the accessibility barriers we created – 71%"}
+      ],
+      "de_xuat": "Đổi thành: 'Công cụ tự động rất hữu ích nhưng chỉ bắt được một phần - tuỳ cách đếm, từ khoảng một phần ba tiêu chí WCAG tới hơn một nửa số lỗi thực tế - phần còn lại cần thử bằng bàn phím và trình đọc màn hình.'",
+      "ghi_chu": "Con số 20-30% hay được trích là số tiêu chí WCAG kiểm được tự động, không phải số vấn đề. Đếm theo vấn đề: Deque (~300.000 lỗi, axe-core) 57%; GDS 2017: một công cụ tốt nhất 41%, gộp mọi công cụ 71%, 29% không công cụ nào bắt được. 'Khoảng một phần ba số vấn đề' vì vậy thấp hơn các phép đo đếm theo vấn đề; ý chính của bài (vẫn phải thử tay) vẫn đúng."
+    },
+    {
+      "slug": "kha-nang-truy-cap-co-ban",
+      "where": "quiz[0].explanation",
+      "quote": "Một tỷ lệ đáng kể nam giới bị mù màu ở dạng nào đó.",
+      "claim": "Tỷ lệ đáng kể nam giới mù màu",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness", "trich": "About 1 in 12 men have color vision deficiency."}
+      ],
+      "de_xuat": "Có thể nêu số: 'khoảng 1 trên 12 nam giới (theo Viện Mắt Quốc gia Hoa Kỳ)'.",
+      "ghi_chu": "Đúng. Trang NEI cho 1/12 nam giới (~8%) nhưng không chia theo gốc Bắc Âu; nếu ghi '8% nam giới gốc Bắc Âu' thì cần nguồn khác, chưa xác minh được trong lượt này."
+    },
+    {
+      "slug": "responsive-mot-trang-cho-moi-man-hinh",
+      "where": "sections[0].text (cũng: realWorldExample.description)",
+      "quote": "Với phần lớn trang web phổ thông, hơn một nửa lượt truy cập đến từ điện thoại.",
+      "claim": "Hơn một nửa lượt truy cập web đến từ điện thoại",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/worldwide", "trich": "October 2026: Mobile 59.9%, Desktop 38.51%, Tablet 1.59%"}
+      ],
+      "de_xuat": "Giữ nguyên; nếu muốn có số thì 'khoảng sáu phần mười lượt xem trang toàn cầu (StatCounter, 10/2026)'.",
+      "ghi_chu": "StatCounter đo lượt xem trang toàn cầu, không phải từng trang; câu 'phần lớn trang web phổ thông' vẫn phù hợp. Similarweb chưa tra."
+    },
+    {
+      "slug": "responsive-mot-trang-cho-moi-man-hinh",
+      "where": "quiz[2].explanation",
+      "quote": "Các hướng dẫn thiết kế đưa ra mức tối thiểu khoảng bốn mươi tư tới bốn mươi tám pixel mỗi chiều.",
+      "claim": "Vùng chạm tối thiểu 44-48 px theo hướng dẫn thiết kế",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.android.com/guide/topics/ui/accessibility/apps", "trich": "touch target size, of at least 48dpx48dp"},
+        {"url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html", "trich": "at least 24 by 24 CSS pixels, except when:"},
+        {"url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html", "trich": "uses the larger 44 by 44 CSS pixel measure"}
+      ],
+      "de_xuat": "Thêm một câu: 'WCAG 2.2 (tiêu chí 2.5.8, mức AA) chỉ đòi tối thiểu 24×24 CSS px; 44×44 là mức AAA (2.5.5) và mức Apple khuyên dùng.'",
+      "ghi_chu": "Android/Material 48dp xác nhận trực tiếp; WCAG 2.5.5 (AAA) 44 CSS px xác nhận. Mức 44pt của Apple HIG không mở được nội dung trang (trang render bằng JS), dựa trên hiểu biết chung. Đơn vị gốc là pt/dp chứ không phải pixel vật lý, nhưng xấp xỉ CSS px nên câu chấp nhận được."
+    },
+    {
+      "slug": "responsive-mot-trang-cho-moi-man-hinh",
+      "where": "sections[2].text (cũng: quiz[0].explanation)",
+      "quote": "Không có nó, trình duyệt di động giả vờ màn hình rộng khoảng chín trăm tám mươi pixel rồi thu nhỏ toàn trang lại",
+      "claim": "Khung nhìn ảo mặc định của trình duyệt di động khoảng 980px",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/UsingtheViewport/UsingtheViewport.html", "trich": "The default width is 980 pixels."},
+        {"url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Viewport_meta_element", "trich": "pages might be rendered with a virtual viewport of 980px"}
+      ],
+      "de_xuat": "Giữ nguyên; chữ 'khoảng' đã đủ an toàn.",
+      "ghi_chu": "Tài liệu Safari là bản lưu trữ (archive) của Apple; MDN chỉ nêu 980px làm ví dụ. Giá trị của Chrome Android không tìm được tài liệu chính thức trong lượt này (hết ngân sách tìm kiếm), nhưng câu chỉ nói 'khoảng' nên không sai."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "slug": "tai-lieu-scan-anh-chup-va-pdf-xau-doc-duoc-den-dau",
+  "id": 2288,
+  "unit": "L110-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "PDF có chữ chọn được ít rủi ro hơn ảnh chụp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không phân biệt PDF sinh từ phần mềm với PDF scan đã được máy scan hoặc phần mềm OCR thêm lớp chữ (searchable PDF): chữ chọn được ở loại sau chính là kết quả OCR và mang đúng những lỗi 3/8, phẩy/chấm. diagram[0] còn dạy 'kiểm xem chữ có chọn được không' như phép thử độ tin, nên người học sẽ tin nhầm một bản scan có lớp chữ. Cùng ý ở sections[6].left và quiz[1].",
+      "nguon": null,
+      "de_xuat": "Nói rõ: chữ chọn được chỉ đáng tin khi file sinh từ phần mềm; file scan có lớp chữ thì vẫn nhìn lại ảnh ở con số.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Với bản scan, công cụ trước hết phải nhận ra từng chữ trong ảnh, rồi mới trả lời câu hỏi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình hai bước (OCR rồi trả lời) đúng với một số công cụ nhưng không phải mọi trợ lý: mô hình đa phương thức đọc thẳng ảnh không qua bước nhận chữ riêng. Bài dùng mô hình đơn giản hoá mà không báo giới hạn; hệ quả thực hành vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Viết 'dù công cụ chạy nhận dạng chữ hay đọc thẳng ảnh, nó vẫn phải đoán từng ký tự...' để đúng với cả hai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].parts[2].options[1].text",
+      "quote": "Mỗi mục kèm đoạn chữ gốc đọc được và độ chắc: chắc, hơi mờ, hoặc không rõ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy dùng độ chắc trợ lý tự báo để ưu tiên kiểm, và parts[1] hứa 'Chỗ nhoè hiện ra thành chỗ trống'; nhưng độ chắc tự báo không hiệu chuẩn - một chữ số đọc nhầm thường được báo 'chắc'. Thiếu cảnh báo này thì người học bỏ qua đúng con số cần kiểm.",
+      "nguon": null,
+      "de_xuat": "Thêm câu: nhãn 'chắc' không thay được việc nhìn lại ảnh ở con số và tên riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Chụp lại ảnh nhoè hơn nữa cho công cụ tự lọc nhiễu tốt hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, loại ngay; tương tự quiz[4].options[1] 'vì ảnh càng nhỏ thì càng gọn' và quiz[0].options[2] 'luôn viết bằng font khác'. Nhiều câu chỉ còn hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Hỏi lại trợ lý với câu hỏi khác để nó đọc dòng đó theo ngữ cảnh'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[3]",
+      "quote": "Bước 4 - Nhìn lại ảnh ở mọi con số, ngày và tên riêng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài một heading; list cuối chép lại flow sections[4] và đứng sát closing; feynman (trực giác) bị gập.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, bỏ list trùng hoặc thay bằng paragraph nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "trợ lý không cảnh báo chỗ nó không chắc",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối mâu thuẫn với quiz[3] ('Trợ lý nói tôi không đọc rõ dòng này') và aiLab dạy yêu cầu ghi 'không rõ'.",
+      "nguon": null,
+      "de_xuat": "Viết 'trợ lý thường không cảnh báo'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Gửi nhiều lần cùng một ảnh vẫn cho cùng một lỗi đọc.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tuyệt đối hoá; câu mở đầu nói đúng hơn ('có thể ra cùng một chữ số bị nhầm'). Đầu ra có lấy mẫu nên lần đọc có thể khác nhau - điểm đúng là không lần nào đáng tin hơn.",
+      "nguon": null,
+      "de_xuat": "Viết 'có thể lặp lại cùng lỗi, và lần nào khác thì bạn cũng không biết lần nào đúng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Bạn hỏi ba câu về bản scan. Câu nào rủi ro nhất cần kiểm lại ảnh?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi nói ba câu nhưng có bốn phương án.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Bạn hỏi bốn câu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "cô thấy số cuối bị loá và có thể là 6.430.000",
+      "loai": "bien-tap",
+      "vi_sao": "Giữa 6.480.000 và 6.430.000 chữ số khác nhau là chữ số thứ ba, không phải 'số cuối'.",
+      "nguon": null,
+      "de_xuat": "Viết 'chữ số 8 bị loá và có thể là 3'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8].nodes.bad2.text",
+      "ket_qua": "khop",
+      "ghi_chu": "280-230=50; chữ số thứ hai 8/3 khớp kịch bản."
+    },
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có khối code/exercise hay mã trong question."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Với bản scan, công cụ trước hết phải nhận ra từng chữ trong ảnh, rồi mới trả lời câu hỏi. — các trợ lý phổ biến ở 2026-11 xử lý PDF scan bằng lớp chữ OCR, bằng đọc ảnh trực tiếp, hay cả hai?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario dùng phần giá trị viết bằng chữ của hợp đồng để đối chiếu - một kỹ năng thật, gắn với tài liệu Việt Nam.",
+  "giong_van": "Câu ngắn, rõ, ví dụ đời thường; khung bài lặp khuôn cả chặng và vài lời giải tuyệt đối hoá."
+}

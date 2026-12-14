@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "freelancer-viet-mo-ta-du-an-cho-portfolio",
+    "where": "sections[5].segments[2].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: ghi chú trong task chỉ nói 'chủ tiệm chọn bản chữ lớn hơn', không ghi lý do. Mệnh đề 'vì dễ nhìn từ xa' là động cơ của khách do AI tự gán, đúng loại chi tiết bài dạy phải soát ('tìm dòng tương ứng trong ghi chú. Không tìm được thì đánh dấu'). Đoạn không có trường error, nên sau khi nộp UI gắn nhãn 'Đoạn này đúng' cho câu này, tức bài dạy ngược rằng gán lý do cho khách là chấp nhận được. Có thể cãi rằng lý do suy ra được từ dòng 'tiệm cần nhãn dễ đọc trên kệ', và hai đoạn 0, 1 cũng có diễn giải nhẹ (cho thấy tác giả coi diễn giải là được) - nhưng một quan hệ nhân quả về quyết định của người thứ ba không phải diễn giải, và đó là điều khách cũ có thể bác. Hạ từ High xuống Medium: chấm điểm cho phép tối đa 1 báo nhầm (falseFlags <= 1), nên người học bấm thêm câu này vẫn qua bài; chỉ trượt nếu cũng bấm đoạn 0 hoặc 1 theo cùng lý lẽ. Thiệt hại chính là thông điệp sai ('Đoạn này đúng') về đúng kỹ năng bài dạy, không phải chặn tiến độ.",
+    "bang_chung": "lib/lessons-data/freelancer-viet-mo-ta-du-an-cho-portfolio.json sections[5].task: 'Ghi chú của bạn chỉ có: ... chủ tiệm chọn bản chữ lớn hơn'; segments[2] không có 'error'. components/lesson-blocks/AiLabBlock.tsx dòng 192-193: falseFlags = flags có error===undefined; ok = caught===errorIdx.length && falseFlags <= 1. Nhãn hiển thị cho đoạn bấm nhầm: lib/i18n/dictionaries/sections/lesson-block-practice.ts:29 spotFalse: 'Đoạn này đúng'. sections[4] (flow) bước 3: 'Với mỗi câu trong bản nháp, tìm dòng tương ứng trong ghi chú. Không tìm được thì đánh dấu.'"
+  }
+]

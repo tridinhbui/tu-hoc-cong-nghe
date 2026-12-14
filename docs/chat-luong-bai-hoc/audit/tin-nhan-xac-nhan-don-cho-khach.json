@@ -1,0 +1,106 @@
+{
+ "slug": "tin-nhan-xac-nhan-don-cho-khach",
+ "id": 2495,
+ "unit": "L131-2",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 2,
+  "T2": 3,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 62.5,
+ "critical": false,
+ "findings": [
+  {
+   "where": "practicePrompt.options[2]",
+   "quote": "Chờ có đủ cả ba thông tin mới gửi bất kỳ tin nào cho khách",
+   "loai": "dap-an",
+   "vi_sao": "Phương án nhiễu này chính là điều tình huống của bài coi là đường đúng: sections[9].nodes.s2 chọn 'Giữ tin số 4, hỏi kho rồi mới gửi' và kết thúc good. Người hiểu bài bảo vệ được phương án này bằng chính bài; đồng thời đáp án đúng (gửi khi thiếu ngày giao) mâu thuẫn tiêu đề 'đủ ba thông tin'.",
+   "nguon": null,
+   "de_xuat": "Thống nhất một quy tắc: hoặc tình huống cũng gửi phần chắc chắn và báo ngày sau, hoặc đáp án luyện tập là giữ tin; và nói rõ trong thân bài khi nào gửi tin thiếu ngày giao.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[9].nodes.bad1.text",
+   "quote": "Đơn số 7 bị điền nhầm 350.000 đồng thay vì 530.000 đồng. Khách chuyển khoản theo tin nhắn và shop phải xin lỗi, hoàn và xuất lại đơn.",
+   "loai": "ky-thuat",
+   "vi_sao": "Khách chuyển 350.000 cho đơn 530.000 là trả thiếu 180.000; shop phải đòi thêm chứ không có gì để hoàn. Hệ quả kể trong tình huống không khớp con số.",
+   "nguon": null,
+   "de_xuat": "Đảo hai số (điền 530.000 thay vì 350.000, khách trả thừa nên shop phải hoàn), hoặc đổi hệ quả thành phải nhắn khách chuyển thêm.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[0]",
+   "quote": "Tin xác nhận đơn cần đúng ba thông tin: tên hàng, số tiền, ngày giao.",
+   "loai": "su-pham",
+   "vi_sao": "Quá đơn giản hoá không báo trước: với đơn qua tin nhắn, địa chỉ nhận và cách thanh toán (đã chuyển khoản hay thu hộ) là nguồn tranh chấp thường gặp; bài nói 'đúng ba' như đủ.",
+   "nguon": null,
+   "de_xuat": "Nói ba thông tin là tối thiểu cho mọi đơn, và thêm địa chỉ/cách thanh toán khi đơn giao tận nơi hoặc thu hộ.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7]",
+   "quote": "Bước 1 - Viết mẫu có ba chỗ trống: [tên hàng], [số tiền], [ngày giao].",
+   "loai": "bien-tap",
+   "vi_sao": "List bốn bước lặp lại flow sections[4] (lấy dữ kiện, đưa vào mẫu, đối chiếu, gửi), và đứng liền sau comparison mà không có đoạn nối: hai khối liệt kê liền nhau.",
+   "nguon": null,
+   "de_xuat": "Thay 1 đổi 1 list này thành paragraph về câu 'Có gì lệch chị báo shop nhé' và vì sao khách giúp bắt lỗi.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].options[0]",
+   "quote": "AI không viết được tiếng Việt có dấu cho tin nhắn ngắn",
+   "loai": "quiz",
+   "vi_sao": "Nhiễu vô lý, loại ngay; cùng câu có 'bắt buộc phải có chữ ký tay'. quiz[3] cũng có 'Chỉ đúng một chữ OK' và 'Hai trang chính sách'. Phần lớn câu chỉ còn hai phương án thật.",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, ví dụ 'AI hay viết giọng quá thân mật với khách mới' hoặc 'AI không giữ được định dạng số tiền'.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0]",
+   "quote": "Ba thông tin tối thiểu trong một tin xác nhận đơn là gì?",
+   "loai": "quiz",
+   "vi_sao": "Câu định nghĩa; nhiễu (logo, mã khuyến mãi, tên kho) loại dễ. Cùng ý đã hỏi ở openingQuestion.",
+   "nguon": null,
+   "de_xuat": "Chuyển sang câu chẩn đoán: đưa một tin cụ thể và hỏi tin thiếu gì.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].parts[1].options[1].text",
+   "quote": "Dùng mẫu: Chào [tên], shop xác nhận [hàng], [tiền], giao [ngày]. Dưới 40 chữ.",
+   "loai": "bien-tap",
+   "vi_sao": "Mẫu có bốn chỗ trống, gồm [tên], trong khi list sections[7] dặn đưa AI phiếu đơn đã xoá tên khách và bài gọi là mẫu ba chỗ trống.",
+   "nguon": null,
+   "de_xuat": "Bỏ [tên] hoặc nói rõ tên điền tay sau khi AI trả nháp.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "sections[9].nodes.bad1",
+   "ket_qua": "lech",
+   "ghi_chu": "530.000 - 350.000 = 180.000 khách trả thiếu; không có khoản hoàn."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Phép so sánh phiếu nhận đồ tiệm giặt và cặp tin tốt/tin dễ hiểu lầm cho thấy rất cụ thể một tin xác nhận đúng trông thế nào.",
+ "giong_van": "Tiếng Việt tự nhiên, ví dụ đời thật; bố cục dựa nhiều vào khối liệt kê và chỉ có một heading."
+}

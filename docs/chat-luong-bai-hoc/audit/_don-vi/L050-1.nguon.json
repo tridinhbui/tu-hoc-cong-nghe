@@ -1,0 +1,40 @@
+{
+  "unit": "L050-1",
+  "claims": [
+    {
+      "slug": "value-at-risk-var-stress-testing",
+      "where": "sections[2].items[0] (lặp lại ở sections[11].steps[0].detail)",
+      "quote": "Một phụ thuộc chậm lại nhưng không chết - hình dạng gây sập nhiều nhất và hiếm khi được thử",
+      "claim": "Phụ thuộc chậm lại nhưng không chết là hình dạng sự cố gây sập nhiều nhất và hiếm khi được thử.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết mềm lại, bỏ so sánh bậc nhất không có số liệu, ví dụ: 'Một phụ thuộc chậm lại nhưng không chết - hình dạng hay gây sập dây chuyền và hiếm khi được thử'. Sửa đồng thời ở sections[11].steps[0].detail ('vì đây là hình dạng gây sập nhiều nhất').",
+      "ghi_chu": "Hết ngân sách WebSearch của lượt (giới hạn 200 lượt chia chung) trước khi tra được khảo sát sự cố/postmortem. Hiểu biết chung: các tài liệu về gray failure và fail-slow mô tả kiểu hỏng này là phổ biến và khó phát hiện, nhưng chưa có nguồn đã mở xác nhận nó là kiểu 'nhiều nhất'. Không hạ thành sai; đề xuất viết mềm để khỏi phụ thuộc vào một thống kê chưa có nguồn."
+    },
+    {
+      "slug": "cong-cu-giam-thiet-hai-khi-phu-thuoc-ngoai-hong",
+      "where": "application.secondary (lặp lại ở sections[10].lines[1])",
+      "quote": "Phần lớn thư viện có giá trị mặc định rất cao hoặc không có mặc định.",
+      "claim": "Phần lớn thư viện HTTP có timeout mặc định rất cao hoặc không có timeout mặc định.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://requests.readthedocs.io/en/latest/user/advanced/",
+          "trich": "By default, requests do not time out unless a timeout value is set explicitly."
+        },
+        {
+          "url": "https://pkg.go.dev/net/http",
+          "trich": "A Timeout of zero means no timeout."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/nodejs/undici/main/docs/docs/api/Client.md",
+          "trich": "headersTimeout ... bodyTimeout ... Default: 300e3."
+        }
+      ],
+      "de_xuat": "Giữ nguyên. Nếu muốn nêu ví dụ cụ thể: requests (Python) không có timeout mặc định; Go http.Client mặc định Timeout = 0 nghĩa là không giới hạn; undici (nền của fetch trong Node) mặc định headersTimeout và bodyTimeout là 300 giây (5 phút). Nên ghi kèm 'tại thời điểm 2026-11' vì mặc định đổi theo phiên bản.",
+      "ghi_chu": "Đã mở trực tiếp ba trang tài liệu chính thức (2026-11-30). Ba ví dụ phổ biến đều khớp: hai cái không có mặc định, một cái có mặc định 5 phút, đủ gọi là 'rất cao' so với ngưỡng vài giây trong bài. Từ 'phần lớn' chỉ là khái quát định tính, nhưng các ví dụ đã kiểm đều ủng hộ."
+    }
+  ]
+}

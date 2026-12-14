@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-quy-trinh-di-cong-tac-mot-ngay-tren-dien-thoai",
+    "where": "practicePrompt.question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật ở câu hỏi: chính thân bài nói mọi bước đều có phần người phải kiểm, nên theo nghĩa đen thì không bước nào nên 'giao hoàn toàn cho AI'. Lời giải cũng tự đặt điều kiện 'nếu bạn đọc lại' cho ba bước nhiễu. Tuy vậy, phương án 0 vẫn là đáp án tốt nhất nhận ra được, vì đó là bước duy nhất AI không tham gia (bước 3 trong flow không nhắc tới AI). Các nhiễu lại chỉ nêu phần việc của AI ('Nháp', 'Gom', 'Gợi ý'), nên câu này mơ hồ chứ không bị gán sai đáp án. Đây là practicePrompt, mang tính hình thành và không chấm điểm, nên tôi hạ từ High xuống Medium. Sửa bằng cách đổi câu hỏi, ví dụ 'Bước nào AI không thể làm thay bạn?', không cần dời đáp án.",
+    "bang_chung": "Thân bài, khối paragraph: 'Mỗi bước có một việc điện thoại làm giúp bạn và một điều bạn phải kiểm.' Flow bước 1: 'Nhờ AI gợi ý thêm câu hỏi, rồi chọn'. Bước 4: '...đánh dấu chỗ mơ hồ'; list: 'gom nguyên văn, đối chiếu với ghi chú gốc'. Bước 5: 'Bạn đọc lại con số, tên, lời hứa rồi gửi'. quiz[3]: 'Bước nào bắt buộc trước khi gửi?' -> đọc lại. Scenario bad3 phạt 'Gửi luôn ba thư'. Explanation của practicePrompt: 'việc chữ mà AI làm tốt nếu bạn đọc lại'. Bước 3 ('Viết số lượng, ngày, giá ra cho khách xem và gật') là bước duy nhất không có AI."
+  }
+]

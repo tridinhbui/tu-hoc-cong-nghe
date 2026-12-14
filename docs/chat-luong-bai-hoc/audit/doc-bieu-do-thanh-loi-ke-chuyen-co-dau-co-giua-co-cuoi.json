@@ -1,0 +1,95 @@
+{
+  "slug": "doc-bieu-do-thanh-loi-ke-chuyen-co-dau-co-giua-co-cuoi",
+  "id": 2655,
+  "unit": "L147-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Một con số và một mốc so sánh. Ví dụ: số cuộc gọi tuần này cao hơn tuần trước.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy và quiz[1] chấm rằng câu đầu phải có 'một con số cụ thể kèm mốc so sánh', nhưng mọi câu mẫu của chính bài đều không có con số: ví dụ ở flow, realWorldExample ('số cuộc gọi tuần này cao hơn tuần trước') và phản hồi 'tốt' của aiLab ('Số cuộc gọi tuần này cao hơn tuần trước, và cao nhất trong sáu tuần.'). Người học bắt chước mẫu sẽ viết câu đầu thiếu đúng thứ bài yêu cầu.",
+      "nguon": null,
+      "de_xuat": "Thêm con số vào cả ba câu mẫu, vd. 'Tuần này có 640 cuộc gọi, tăng 25% so với 512 của tuần trước (số minh hoạ)'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Nguyên nhân chưa rõ, nhưng hai buổi chiều bị quá tải khiến khách phải chờ lâu.",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi được coi là đạt dù prompt giới hạn 'Chỉ dùng số trong bảng' và dữ liệu đưa vào chỉ là số cuộc gọi theo tuần: 'hai buổi chiều quá tải' và 'khách phải chờ lâu' không suy ra được từ bảng tuần. Mẫu tốt lại tự vi phạm giới hạn bài vừa dạy.",
+      "nguon": null,
+      "de_xuat": "Cho dữ liệu đầu vào gồm số cuộc gọi theo buổi và thời gian chờ, hoặc sửa câu 2 chỉ nói điều bảng tuần cho thấy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một con số chỉ có nghĩa khi đặt cạnh mốc so sánh như tuần trước hay chỉ tiêu",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài giải thích vì sao đọc từng cột tệ, nhưng không giải thích vì sao thứ tự đầu-giữa-kết hoạt động (người nghe chưa hiểu chuyện thì chưa có lý do đồng ý với đề nghị) - ý này chỉ có trong quiz[0].explanation - và không nói giới hạn: khi người nghe cần thấy dữ liệu trước, hoặc khi chưa có việc gì đáng đề nghị.",
+      "nguon": null,
+      "de_xuat": "Thay list sections[9] (lặp flow) bằng paragraph nêu cơ chế thứ tự và một trường hợp ba câu không hợp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Một con số cụ thể kèm mốc so sánh",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 33 ký tự, ngắn nhất duy nhất, ba nhiễu 47-53 ký tự: ngoài dải ±20% (luật 6), loại được bằng độ dài.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu ít hơn hoặc làm đáp án đầy đủ hơn trong dải (vd. 'Một con số cụ thể kèm mốc như tuần trước').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Nhìn biểu đồ và chọn đúng một điều nổi bật.",
+      "loai": "bien-tap",
+      "vi_sao": "list lặp lại flow sections[4] và diagram, đứng liền closing (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Thay bằng paragraph sai lầm thường gặp hoặc giới hạn của khuôn ba câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Tên biểu đồ, màu sắc đã dùng, rồi lời cảm ơn người nghe",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật, bị loại ngay; tương tự quiz[1].options[3] 'Tên phần mềm đã vẽ biểu đồ và ngày vẽ xong bảng'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Nguyên nhân trước, rồi con số, rồi việc cần làm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 120/100 = 1,2 (nhiễu 120%), (120-100)/100 = 20% (đáp án), 20/120 = 16,67% (nhiễu 16,7%) - mọi phép tính ghi trong phương án đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khuôn ba câu rõ ràng, câu quiz phần trăm có nhiễu mang đúng phép tính sai, và scenario cho thấy hậu quả cụ thể của việc đoán nguyên nhân.",
+  "giong_van": "Mở bằng tình huống họp cụ thể, câu ngắn tự nhiên; nhưng các câu mẫu không làm đúng điều bài dạy và list cuối lặp lại flow."
+}

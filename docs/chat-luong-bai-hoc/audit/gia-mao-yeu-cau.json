@@ -1,0 +1,122 @@
+{
+  "slug": "gia-mao-yeu-cau",
+  "id": 130,
+  "unit": "L006-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 2},
+  "total": 55,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Thuộc tính giới hạn cookie chỉ gửi khi yêu cầu cùng nguồn gốc",
+      "loai": "ky-thuat",
+      "vi_sao": "SameSite giới hạn theo SITE (tên miền đăng ký, eTLD+1), không theo nguồn gốc (scheme+host+port). Yêu cầu từ blog.example.com tới bank.example.com là khác nguồn gốc nhưng cùng site, nên cookie SameSite=Strict vẫn đi kèm; còn Lax vẫn gửi cookie khi điều hướng cấp cao nhất bằng GET từ site khác. Cả bài gọi nó là 'giới hạn cookie theo nguồn gốc' (sections[4], feynman, keyTakeaways[2], application), nên người học tin rằng SameSite chặn cả miền con của chính công ty - đúng cái kẽ hở mà node 'samesite' của scenario nhắc tới mà không giải thích.",
+      "nguon": null,
+      "de_xuat": "Gọi đúng tên SameSite và nói 'chỉ gửi khi yêu cầu xuất phát từ cùng site (cùng tên miền gốc, kể cả miền con)'; thêm một câu về Strict/Lax và vì sao miền con là ngoại lệ, dùng chính câu đó làm lý do cho node 'samesite' của scenario.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Trình duyệt vẫn luôn kiểm tra nguồn gốc trước khi gửi mọi yêu cầu",
+      "loai": "quiz",
+      "vi_sao": "Đây chính là một giả định sai phổ biến dẫn tới CSRF: lập trình viên tưởng chính sách cùng nguồn gốc chặn trang lạ GỬI yêu cầu, nên không kiểm nguồn gốc ở máy chủ. Người hiểu bài có thể bảo vệ phương án này là 'giả định sai tạo ra lỗ hổng'; lời giải không nói vì sao nó sai, chỉ nhắc lại đáp án.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một giả định không dẫn tới lỗ hổng, hoặc viết lại câu hỏi để chỉ một giả định là gốc ('giả định nào của MÁY CHỦ') và giải thích trong explanation rằng trình duyệt chỉ chặn đọc phản hồi, không chặn gửi.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Lớp phòng thủ mặc định hiện nay cho kiểu tấn công này là gì?",
+      "loai": "thoi-diem",
+      "vi_sao": "'Mặc định' mơ hồ: chỉ Chromium coi cookie không khai SameSite là Lax; Firefox và Safari không bật Lax-mặc-định (theo hiểu biết của tôi), và Chrome còn ngoại lệ Lax+POST trong hai phút đầu. Câu này lại lệch với application ('xem thuộc tính ... đã được đặt chưa') và với node 'post' của scenario (POST chéo site vẫn mang cookie) - chỉ đúng khi cookie không được trình duyệt đặt Lax mặc định.",
+      "nguon": null,
+      "de_xuat": "Viết 'lớp phòng thủ nên đặt đầu tiên' thay cho 'mặc định', và nói rõ phải tự khai SameSite vì không phải trình duyệt nào cũng mặc định Lax.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Thêm mã một lần cho những thao tác nhạy cảm nhất, như lớp thứ hai.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế của CSRF token không được giải thích ở đâu: vì sao trang lạ không biết được mã (chính sách cùng nguồn gốc chặn đọc trang chứa mã), vì sao mã phải nằm trong thân/tiêu đề yêu cầu chứ không trong cookie. Quiz[3] và nhánh tốt của scenario dựa vào lớp này mà người học chỉ thấy nó được nêu tên. 'Mã một lần theo phiên' còn tự mâu thuẫn (một lần hay theo phiên) và dễ nhầm với OTP - đúng nhiễu quiz[3].options[2].",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list giải thích từng bước token: máy chủ sinh mã gắn phiên, nhúng vào biểu mẫu, so khi nhận; trang lạ gửi được cookie nhưng không đọc được mã. Gọi tên 'CSRF token'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "title",
+      "quote": "Giả mạo yêu cầu: mượn phiên đăng nhập của nạn nhân",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài không một lần nêu CSRF (cross-site request forgery), SameSite, same-origin policy, CORS hay CSRF token; thay vào đó là cụm tự dịch 'thuộc tính giới hạn cookie theo nguồn gốc', 'chính sách chia sẻ tài nguyên', 'mã một lần theo phiên'. Người học không tra được tài liệu framework, trong khi bài tập lại dùng 'origin' tiếng Anh. Vi phạm chuẩn mục 6 (thuật ngữ Anh phổ biến giữ nguyên).",
+      "nguon": null,
+      "de_xuat": "Kèm thuật ngữ gốc ở lần đầu: 'giả mạo yêu cầu chéo trang (CSRF)', 'thuộc tính SameSite', 'chính sách cùng nguồn gốc (same-origin policy)', 'CORS', 'CSRF token'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.referer.text",
+      "quote": "nên người dùng thật bị từ chối thất thường, còn việc 'bỏ qua nếu trống' lại chính là kẽ hở",
+      "loai": "bien-tap",
+      "vi_sao": "Lựa chọn là 'bỏ qua nếu nó trống' (cho qua khi Referer trống), nên người dùng thật có Referer bị lược sẽ được cho qua chứ không bị từ chối. Câu kết quả trộn hai chế độ hỏng (chặn khi trống / cho qua khi trống) vào một nhánh, khó hiểu với người học.",
+      "nguon": null,
+      "de_xuat": "Tách rõ: nếu chặn khi trống thì người dùng thật bị từ chối; nếu cho qua khi trống thì kẻ tấn công đặt referrerpolicy=\"no-referrer\" là lọt. Nhánh này chọn cách thứ hai nên chỉ nói hệ quả thứ hai, hoặc nói cả hai như một thế kẹt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Không cần đọc phản hồi",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không có ví dụ thật nào, chỉ nhắc lại ý đọc/ghi đã có ở comparison, practicePrompt, keyTakeaways[1] và hàng 3 của feynman. Ý 'một dòng cấu hình, hiệu quả cao' cũng lặp ở list, feynman, quiz[2].explanation và application.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sự cố CSRF có thật đã kiểm nguồn (vd. CSRF đổi bộ lọc thư Gmail năm 2007) và viết lại các trường sau để thêm góc nhìn thay vì lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Phiên hợp lệ, nguồn gốc thì không",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading; comparison và list đứng liền nhau không có đoạn nối (luật hình dạng 1). Các bước cơ chế (cookie gắn theo tên miền, SOP chặn đọc nhưng không chặn gửi, Origin header, SameSite Strict/Lax) chỉ được nêu chứ không đi từng bước, nên dàn ý heading không thành chuỗi lập luận.",
+      "nguon": null,
+      "de_xuat": "Chia thân bài thành 3-4 heading mệnh đề (vd. 'Trình duyệt gửi được nhưng không đọc được', 'SameSite cắt cookie ở nguồn, trừ cùng site', 'Token chặn chỗ SameSite không chặn') và thêm paragraph nối giữa comparison và list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[6].rows[1][0]",
+      "quote": "Người lạ đưa bạn phiếu chuyển điểm đã điền sẵn và bạn bấm đồng ý",
+      "loai": "su-pham",
+      "vi_sao": "Trong CSRF nạn nhân không biết và không đồng ý gì cả; 'bạn bấm đồng ý' biến phép so sánh thành lừa đảo xã hội, lệch với chính cơ chế bài dạy và với intro của khối ('bất kể ai viết phiếu').",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Người lạ tự gửi tới quầy một phiếu chuyển điểm mang tên bạn, và thẻ của bạn tự được đưa kèm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[5].solution", "ket_qua": "khop", "ghi_chu": "python3 in đúng bốn dòng expectedOutput."},
+    {"where": "sections[5].starter", "ket_qua": "lech", "ghi_chu": "Starter trượt đúng như mong đợi: dòng 3 (POST từ trang lạ) in True thay vì False."},
+    {"where": "sections[5].starter", "ket_qua": "lech", "ghi_chu": "Thử sửa vặt 'phiên hợp lệ và origin tin cậy' cho mọi phương thức: dòng 1 (GET từ trang lạ) ra False, trượt - bài tập không qua được nếu bỏ qua quy tắc đọc/ghi."}
+  ],
+  "cau_can_tra_nguon": [
+    "Thuộc tính giới hạn cookie theo nguồn gốc là lớp phòng thủ mặc định hiện nay. — Ở 2026-11, trình duyệt nào mặc định coi cookie không khai SameSite là Lax (Chromium có; Firefox/Safari?), và ngoại lệ Lax+POST hai phút của Chrome còn không?",
+    "Một số trình duyệt, tiện ích và mạng công ty lược bỏ Referer — Tỷ lệ/hành vi hiện tại của Referrer-Policy mặc định (strict-origin-when-cross-origin) và việc lược Referer cần tra để nhánh scenario còn đúng."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python buộc tách quy tắc đọc/ghi (dòng GET từ trang lạ chặn được lời giải vặt) và scenario dẫn đúng từ GET sang POST sang SameSite rồi token.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng né hẳn thuật ngữ gốc (CSRF, SameSite, CORS) bằng cụm tự dịch và lặp cùng vài câu ở năm sáu trường."
+}

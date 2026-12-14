@@ -1,0 +1,115 @@
+{
+  "slug": "lo-trinh-cong-bo-va-moc-thoi-gian",
+  "id": 1713,
+  "unit": "L070-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 3},
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao nên đưa khoảng thay vì một ngày cụ thể?",
+      "loai": "quiz",
+      "vi_sao": "Subtitle hứa dạy 'cách đặt khoảng thay vì đặt điểm' nhưng thân bài (sections) không có một câu nào về khoảng; ý này chỉ có ở summary.action và keyTakeaways[2]. Quiz hỏi khái niệm chưa được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading + paragraph 'Đưa khoảng, và nói giả định nào quyết định đầu nào' với một ví dụ cụ thể (vd. 'quý 3, sớm nhất tháng 8 nếu bên thanh toán xong API trước tháng 6').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Người dùng đánh giá lại độ tin cậy của mọi mốc tương lai",
+      "loai": "dap-an",
+      "vi_sao": "Trong tình huống, đội hứa quý 3 và phát hành trong quý 3 (ngày cuối quý) nhưng cắt hai tính năng - tức giữ ngày, co phạm vi, đúng cách realWorldExample của chính bài khen là 'Mốc ngày trở thành lời hứa giữ được, còn phạm vi tính năng là thứ co giãn'. Khoá 'đánh giá lại độ tin cậy của mọi mốc' vì 'phát hành thiếu vào phút chót' mâu thuẫn với ví dụ đó; và với dữ kiện đã cho, nhiễu 'đối thủ vừa hạ giá' không bị loại được bằng gì trong bài.",
+      "nguon": null,
+      "de_xuat": "Sửa tình huống thành trễ mốc thật (phát hành giữa quý 4, không báo trước), hoặc nói rõ phạm vi đã được hứa cụ thể và việc cắt không được báo trước - và viết một câu trong thân bài phân biệt 'co phạm vi có báo trước' với 'cắt phút chót'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Nhiều dự án lớn như Ubuntu hay Kubernetes phát hành theo lịch cố định",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thật và đúng, nhưng thân bài không hề nói tới chiến lược giữ ngày-co phạm vi; ví dụ đứng rời mạch, và còn mâu thuẫn ngầm với practicePrompt.",
+      "nguon": null,
+      "de_xuat": "Đưa ý giữ ngày/co phạm vi vào thân bài như một cách thứ ba đặt mốc, rồi dùng Ubuntu/Kubernetes làm ví dụ ngay tại đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Vì sao đội sản phẩm công bố lộ trình, cái giá của việc trễ hẹn, và cách đặt khoảng thay vì đặt điểm",
+      "loai": "su-pham",
+      "vi_sao": "Hai trong ba lời hứa của subtitle (vì sao công bố lộ trình; cách đặt khoảng) không được dạy. Thân bài chỉ có hai heading ('Vì sao trễ một chút lại đắt', 'Khi biết sẽ trễ') và một paragraph cơ chế.",
+      "nguon": null,
+      "de_xuat": "Thêm mục về lợi ích của lộ trình công khai (người dùng lập kế hoạch được) và mục về khoảng; hoặc sửa subtitle cho khớp nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Lộ trình công khai là lời hứa duy nhất đội sản phẩm đưa ra mà cộng đồng chấm điểm ở mỗi lần phát hành.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng câu đầu whyItMatters; application.secondary gần trùng keyTakeaways[3]; summary.keyIdea gần trùng keyTakeaways[0].",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì quy trình Agile yêu cầu hai kịch bản",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc và ngắn hơn hẳn đáp án; tương tự quiz[0].options[0] 'Vì hợp đồng buộc phải bồi thường khi trễ', quiz[1].options[3] 'Đội phải công bố lại giữa chừng'. Độ dài các phương án lệch xa dải ±20% (luật 3 và 6 AGENTS.md).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật (vd. 'Vì khoảng cho đội quyền phát hành muộn mà không bị coi là trễ hẹn') và cân độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Nếu lần nào cũng ra sớm hơn mốc một chút, đó không phải năng lực ước lượng tốt mà là mốc được đặt xa có chủ ý.",
+      "loai": "ky-thuat",
+      "vi_sao": "Kết luận quá chắc: ra sớm đều đặn có thể do đội đặt khoảng và công bố đầu muộn của khoảng - đúng điều bài khuyên. Nên là một giả thuyết cần kiểm, không phải kết luận.",
+      "nguon": null,
+      "de_xuat": "'...thì nhiều khả năng mốc được đặt xa có chủ ý - kiểm bằng cách xem đội có công bố khoảng hay không.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Hai ngày trên một lộ trình ba tháng là chưa tới 3%",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi mở đầu không nói lộ trình ba tháng; giả định xuất hiện từ lời giải. Phép tính (2/~91 ≈ 2,2%) đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm 'công bố từ ba tháng trước' vào câu hỏi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:openingOptions[0]",
+      "quote": "Because slipping makes users trust every date the team promises from now on less",
+      "loai": "ban-dich",
+      "vi_sao": "Câu tiếng Anh vụng ('trust ... less' đặt cuối). Khoá EN khớp vị trí ở mọi câu; lời giải quiz EN thêm câu không có trong bản Việt.",
+      "nguon": null,
+      "de_xuat": "'Because a slip makes users trust every future date the team promises less'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab soi lỗi bản nháp thông báo lùi mốc kiểm đúng ba điều bài dạy (nguyên nhân mơ hồ, báo riêng khách lớn, lời hứa tuyệt đối) trên một văn bản thật người học sẽ phải viết.",
+  "giong_van": "Câu gọn, tự nhiên, phép so sánh hẹn giờ với bạn bè trong feynman dễ nhớ; nhưng bài mỏng và không dạy hai trong ba điều subtitle hứa."
+}

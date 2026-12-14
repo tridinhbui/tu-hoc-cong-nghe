@@ -1,0 +1,119 @@
+{
+  "slug": "nguyen-tac-chung-tren-mot-trang-thu-gon-dung-muc-dich",
+  "id": 2703,
+  "unit": "L152-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].responses[2].text",
+      "quote": "phạt tối đa 5% doanh thu năm trước",
+      "loai": "thoi-diem",
+      "vi_sao": "Phản hồi mẫu gắn nhãn mức phạt này là \"do AI tự bịa\", nhưng Luật Bảo vệ dữ liệu cá nhân của Việt Nam (hiệu lực 2026-01-01) theo hiểu biết của người audit có mức phạt tối đa 5% doanh thu năm trước liền kề cho vi phạm chuyển dữ liệu xuyên biên giới. Phần sai của câu AI là gán cho \"mọi tổ chức vi phạm\" và số điều; người học sau này đọc luật có thể nghĩ bài dạy sai.",
+      "nguon": null,
+      "de_xuat": "Đổi con số trong ví dụ bịa sang một mức không trùng quy định thật, hoặc sửa chú thích thành \"số điều bịa, mức phạt bị khái quát sai cho mọi vi phạm\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì máy tính cũ hơn sẽ chạy chậm hơn theo từng tháng",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu (dữ liệu tự hỏng, máy chạy chậm, người cho dữ liệu tự xoá) không phải sai lầm người học thật sự mắc; đáp án đúng còn dài nhất rõ rệt (77 ký tự so với 51-57). Câu trở thành chọn được mà không cần hiểu bài (AGENTS.md luật 3, 6).",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là lập luận sai thật: \"giữ lại không tốn gì vì ổ đĩa rẻ\", \"đã mã hoá thì giữ bao lâu cũng an toàn\", \"chỉ người trong công ty xem được nên không rủi ro\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Nén tệp dữ liệu cho nhẹ hơn trước khi gửi email",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi định nghĩa với nhiễu chơi chữ (\"thu gọn\" = nén tệp, gộp biểu mẫu) bị loại ngay khi đọc; đáp án đúng dài nhất (62 so với 44-47). Bài có hai câu định nghĩa/nhiễu yếu trên năm câu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng: cho một biểu mẫu cụ thể, hỏi trường nào thừa; nhiễu là trường có vẻ cần nhưng không phục vụ mục đích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Ba ý đủ để tự kiểm phần lớn tình huống hằng ngày",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề và phụ đề nói ba nguyên tắc, còn thân bài, summary và keyTakeaways dạy bốn (thêm \"nói rõ\"); diagram còn thêm \"có người chịu trách nhiệm\" mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thống nhất thành bốn ý ở tiêu đề/phụ đề; bỏ hoặc dạy ý \"có người chịu trách nhiệm\" trong thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung bạn mượn chìa khoá nhà hàng xóm để tưới cây",
+      "loai": "su-pham",
+      "vi_sao": "Khối feynman mang trực giác mở bài nhưng nằm trong mục gập \"Học sâu hơn\" ở cuối, nên phần lớn người học vào thẳng định nghĩa; thân bài chỉ có hai heading, \"Bốn nguyên tắc bằng lời thường\" là nhãn chứ không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh chìa khoá vào paragraph đầu; viết heading thành mệnh đề (vd. \"Mỗi trường phải trả lời được: để làm gì\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "thu ít, dùng đúng việc, giữ có hạn, nói rõ cho người ta",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một chuỗi bốn ý lặp gần nguyên văn ở whyItMatters, feynman.oneLiner, summary.keyIdea, closing[0], keyTakeaways và phản hồi aiLab; ví dụ bản tin thêm ngày sinh/địa chỉ cũng lặp ở openingQuestion, paragraph, flow và scenario.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm một góc nhìn mới (vd. vì sao bốn ý này giảm thiệt hại khi rò rỉ) thay vì chép lại khung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Thuật ngữ đầu tiên là mục đích",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở kiểu khuôn \"Thuật ngữ đầu tiên... Thuật ngữ thứ hai...\" nghe như mẫu điền sẵn, không như người giải thích cho đồng nghiệp; cơ chế vì sao thu ít giảm rủi ro chỉ được nêu ở comparison chứ không giải thích.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành đoạn nói hệ quả: dữ liệu không mục đích thì không ai rà soát, không ai xoá, và rò rỉ lộ đúng phần không ai cần.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Thu luôn nhưng không ghi vào đâu, để khách đỡ phải đọc lằng nhằng",
+      "loai": "bien-tap",
+      "vi_sao": "\"Không ghi vào đâu\" mơ hồ (không lưu? không thông báo?); lời giải hiểu là không thông báo mục đích. Đáp án đúng cũng là phương án ngắn nhất ở câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Viết rõ \"Thu luôn nhưng không ghi mục đích trên biểu mẫu...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn tệp",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise; đã parse JSON bằng python3 json, hợp lệ."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Theo Điều 14 của luật, mọi tổ chức vi phạm sẽ bị phạt tối đa 5% doanh thu năm trước — Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) có mức phạt tối đa 5% doanh thu năm trước cho vi phạm chuyển dữ liệu xuyên biên giới không? Nếu có, nhãn \"do AI tự bịa\" dễ gây hiểu nhầm."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống quen thuộc ở công sở (bản tin, số điện thoại giao hàng, tệp ứng viên cũ) và lối thoát rõ \"hỏi pháp chế\" cho phần luật cụ thể.",
+  "giong_van": "Câu ngắn, dễ hiểu nhưng khuôn mẫu (\"Thuật ngữ đầu tiên là...\"), ít heading và cùng một câu bốn ý lặp ở sáu trường."
+}

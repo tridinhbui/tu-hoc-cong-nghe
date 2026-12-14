@@ -1,0 +1,111 @@
+{
+  "slug": "mot-cot-ten-khach-viet-ba-kieu-lam-sach-cot-do",
+  "id": 2620,
+  "unit": "L144-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "Cùng một khách xuất hiện ba lần vì viết hoa khác nhau nên nhận ba tin.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài trình bày khác hoa/thường như thứ làm máy đếm thành nhiều khách, nhưng trong Excel phép so sánh =, COUNTIF và Remove Duplicates đều không phân biệt hoa thường; chỉ dấu cách thừa và thiếu dấu mới tách thật. Ba tin nhắn ở đây là do có ba dòng, không phải do máy so chữ hoa. Bài không nói điều này tuỳ công cụ (Python/pandas thì phân biệt).",
+      "nguon": null,
+      "de_xuat": "Nói rõ: khác hoa thường tách nhóm trong một số công cụ (pandas, nhiều CSDL), còn bảng tính thường bỏ qua; dấu cách thừa và thiếu dấu thì tách ở mọi nơi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Lọc ô nơi C khác B, đọc thử 20 ô.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong Excel/Google Sheets, so B2<>C2 bằng toán tử thường không phân biệt hoa thường, nên các ô chỉ được sửa chữ hoa (kiểu lỗi một của chính bài) sẽ không lọt vào bộ lọc \"ô đã đổi\"; mẫu kiểm bị lệch về các ô sửa dấu cách.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ dùng EXACT(B2;C2)=FALSE (hoặc phép so phân biệt hoa thường) để lọc ô đã đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "dùng công thức bỏ dấu cách thừa rồi viết hoa chữ cái đầu mỗi từ",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế làm sạch chỉ được nêu, không giải thích: không có tên hàm (TRIM, PROPER), không cho thấy một ô trước/sau, không nói vì sao PROPER làm hỏng tên như \"McDonald\". Người học không tự kiểm được lời AI.",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ trước/sau với TRIM và PROPER trong paragraph sau list, nói rõ giới hạn của từng hàm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba kiểu lỗi phổ biến của cột tên",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và đó là nhãn; flow, aiLab, callout, scenario nối nhau không có heading dẫn lập luận (vì sao đếm dòng, vì sao cột mới, vì sao mẫu ngẫu nhiên). Đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, ví dụ \"Dấu cách là ký tự thật\" và \"Số dòng là phép kiểm duy nhất không cần tin AI\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Làm sạch là sửa cách viết, không phải bớt dòng: đếm trước, đếm sau.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu \"đếm trước, đếm sau\" lặp ở lead, feynman.oneLiner, summary.keyIdea, summary.formula, closing và keyTakeaways[0] mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyIdea theo góc khác (vd. vì sao lệch số dòng là tín hiệu gộp/xoá ngầm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Làm cả cột bị khoá, không ai sửa được nữa trong tệp",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu vô lý, không phải sai lầm người học thật sự mắc (luật 3–4); tương tự quiz[2].options[3] \"Thêm 60 dòng trống ở cuối\" và quiz[4].options[3] \"Chỉ kiểm các ô dài nhất\". Câu hỏi thành chọn giữa hai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Hai ô gộp được nhờ bộ lọc vì chúng nhìn giống hệt nhau\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "nhưng họ như \"Đỗ\" hay tên như \"McDonald\" cần mắt người kiểm",
+      "loai": "ky-thuat",
+      "vi_sao": "Không nói vì sao họ \"Đỗ\" cần kiểm; PROPER xử lý đúng \"ĐỖ\" → \"Đỗ\" với chữ dựng sẵn. Ví dụ không giải thích được dễ làm người học tin sai rằng mọi họ có dấu đều hỏng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ví dụ có lý do rõ (tên kép \"Mai-Anh\", \"van der\", McDonald) và nói PROPER sai ở đâu.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Đây là lỗi làm bảng đếm trùng sai nhiều nhất.",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định so sánh không có căn cứ; callout gắn nhãn \"Nhắc nhớ\" lặp lại quiz[3] thay vì là một \"Sai lầm thường gặp\" trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành \"Bẫy\" và bỏ câu \"nhiều nhất\" hoặc nêu căn cứ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab và scenario cho người học tự trải nghiệm việc AI xoá/gộp dòng ngầm và cách bắt bằng phép đếm, gắn đúng việc thật.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài chỉ có một heading nhãn và ý \"đếm trước, đếm sau\" lặp ở gần như mọi trường."
+}

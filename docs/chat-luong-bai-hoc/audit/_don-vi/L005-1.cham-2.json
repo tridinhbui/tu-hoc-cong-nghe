@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "chi-phi-co-dinh-va-bien-doi-khi-tach-dich-vu",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 1, "T6": 3},
+    "total": 61.25,
+    "critical": false,
+    "ly_do_chinh": "Không có khẳng định sai và bài tập chạy khớp (starter trượt, solution in đúng), nhưng thân bài chỉ liệt kê bốn khoản cố định rồi nêu 'tăng tuyến tính'; chi phí biến đổi trong tiêu đề, điểm hoà vốn (quiz[1]) và chuẩn hoá khuôn mẫu (quiz[3], chỉ có ở closing) không được dạy. Nhiều phương án nhiễu cũng đúng, chính lời giải thừa nhận (quiz[3] giao đội chuyên trách, quiz[4] 'yếu tố góp phần rất thật', practicePrompt 'Ba câu kia đều đáng hỏi'), còn bài tập qua được chỉ bằng xoá '* dong / 20000' như gợi ý đã nói thẳng."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "unit": "L001-2",
+  "claims": [
+    {
+      "slug": "cau-dieu-kien-if-else",
+      "where": "sections[9].text (paragraph dưới heading 'Trường hợp biên là nơi lỗi sống')",
+      "quote": "Thứ bị bỏ quên là các giá trị nằm ở rìa, và chúng chiếm phần lớn lỗi thật trong sản phẩm.",
+      "claim": "Giá trị biên chiếm phần lớn lỗi thật trong sản phẩm.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm định lượng, ví dụ: 'Thứ bị bỏ quên là các giá trị nằm ở rìa, và đó là chỗ lỗi hay xuất hiện nhất.' Nguyên lý kiểm thử giá trị biên (ISTQB) chỉ nói lỗi có xu hướng tập trung ở biên, không đưa tỷ lệ 'phần lớn' của lỗi trong sản phẩm.",
+      "ghi_chu": "Không thực hiện được tìm kiếm web: ngân sách WebSearch của lượt này đã hết ngay ở truy vấn đầu tiên, nên không có URL nào được kiểm. Theo hiểu biết chung, tài liệu kiểm thử (ISTQB, sách của Myers) nêu biên là nơi lỗi hay tập trung, nhưng tôi không biết nguồn đáng tin nào cho tỷ lệ 'phần lớn lỗi thật trong sản phẩm'. Ý định tính là đúng, con số định lượng thì chưa có nguồn chứng minh."
+    }
+  ]
+}

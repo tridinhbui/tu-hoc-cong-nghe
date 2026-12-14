@@ -1,0 +1,117 @@
+{
+  "slug": "tra-cuu-hai-dieu-kien-cung-luc-vd-ma-hang-va-thang",
+  "id": 2628,
+  "unit": "L144-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Nối mã hàng, một dấu ngăn và tháng, ví dụ SP-0417|2025-03.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bước 1 cho phép lưu tháng là 'ngày thật đầu tháng', bước 2 bảo nối thẳng ra 'SP-0417|2025-03'. Trong Excel/Sheets, nối một ô ngày thật bằng & cho ra số seri (1/3/2025 → 45717), nên khoá thành 'SP-0417|45717'; ở bảng đơn, nơi aiLab nói chỉ có 'Ngày đơn' (ngày bất kỳ), mỗi ngày ra một số khác và mọi dòng báo #N/A. Bài không nhắc TEXT() hay chuyển ngày về tháng ở đâu trong thân bài; chỉ phản hồi giả lập của aiLab có '(định dạng năm-tháng)'.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: tháng là ngày thật thì dựng khoá bằng TEXT(ngày;\"yyyy-mm\"), ở cả hai bảng, kể cả bảng đơn chỉ có ngày đơn; cho kết quả mẫu của cả cách sai (45717) và cách đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Hai khoá nhìn giống nhau nhưng khác nhau nên tra ra lỗi",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai ô Tháng nhìn giống nhau, nhưng hai khoá ghép thì không: khoá từ ô ngày thật nối bằng & hiện số seri ('SP-0417|45717'), khác hẳn 'SP-0417|3/2025'. Kết luận 'tra ra lỗi' đúng, nhưng lý do trong phương án đúng mô tả sai điều người học sẽ thấy, và chính điều họ sẽ thấy (số seri) là manh mối chẩn đoán bị bỏ qua.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Hai ô tháng nhìn giống nhau nhưng khoá ghép khác nhau nên tra ra lỗi'; explanation nói ô ngày thật nối vào khoá thành số seri.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Đếm khoá trùng; nếu có, hỏi người giữ bảng giá.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không có một công thức nào: không có phép nối &, TEXT, COUNTIF để đếm trùng, hay XLOOKUP/VLOOKUP khớp chính xác trên cột khoá. Mọi thao tác được giao cho AI viết, nên người học không có mẫu để kiểm công thức AI trả về (chính điều bài dặn phải làm).",
+      "nguon": null,
+      "de_xuat": "Thêm một khối ba dòng: =A2&\"|\"&TEXT(B2;\"yyyy-mm\"), =COUNTIF(D:D;D2)>1, =XLOOKUP(C2;Giá!D:D;Giá!C:C), kèm kết quả cho dòng mẫu SP-0417.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Mỗi khoá ghép phải có đúng hai lần để dự phòng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô lý, không ai mắc (luật 3-4); cùng loại với quiz[2].options[0] 'Khoá ghép phải dài tối thiểu 20 ký tự', quiz[2].options[3] và quiz[0].options[3] 'Không cần điều kiện nào nếu bảng giá được sắp xếp gọn gàng'. Hai câu quiz thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'mỗi mã hàng chỉ xuất hiện một lần', 'khoá ở bảng đơn phải duy nhất', 'không cần dấu ngăn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Tra cứu thông thường dừng ở dòng khớp đầu tiên",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng khi khớp chính xác (VLOOKUP với FALSE, XLOOKUP mặc định). VLOOKUP bỏ trống tham số cuối là khớp gần đúng; trên bảng đã sắp, tìm nhị phân có thể trả dòng cuối của nhóm trùng mã, không phải dòng đầu. Thân bài không nhắc điều kiện khớp chính xác (chỉ có ở aiLab), nên 'giá của tháng nằm đầu bảng giá' không chắc đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm 'khi khớp chính xác' vào câu này và ở sections[3].",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Ba ô kiểm phải có đáp án bạn biết độc lập với công thức",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'kiểm ba ô bằng số bạn biết chắc' lặp ở whyItMatters, diagram[3], flow bước 5, callout, list, quiz[3], practicePrompt, keyTakeaways[4], summary, application, scenario và closing - khoảng mười hai lần. Trong khi đó cơ chế khó hơn (vì sao cần dấu ngăn, ngày thành số seri) chỉ được một câu hoặc không có.",
+      "nguon": null,
+      "de_xuat": "Giữ ý kiểm ba ô ở callout và scenario; dùng chỗ của list và một quiz cho cơ chế dựng khoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Dấu ngăn tránh hai cặp khác nhau cho cùng chuỗi.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không có ví dụ cho thấy hai cặp khác nhau ghép ra cùng chuỗi khi thiếu dấu ngăn (ví dụ 'SP-1' + '12' và 'SP-11' + '2'). Với tháng viết đủ 'yyyy-mm' thì va chạm này khó xảy ra, nên lý do càng cần ví dụ.",
+      "nguon": null,
+      "de_xuat": "Thêm một ví dụ va chạm cụ thể.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Lỗi không ồn ào",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn; đọc riêng heading không ra dàn ý (bước dựng khoá, kiểm trùng, kiểu tháng không có heading).",
+      "nguon": null,
+      "de_xuat": "Tách thành hai-ba heading mệnh đề, ví dụ 'Một mã nhiều giá thì công thức lấy dòng đầu' → 'Khoá phải đủ hai điều kiện và duy nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].steps[1].detail",
+      "ket_qua": "lech",
+      "ghi_chu": "Không có khối mã. Đã tính bằng Python số seri ngày kiểu Excel của 01/03/2025 = 45717 (gốc 1899-12-30), tức khoá nối thẳng từ ô ngày thật là 'SP-0417|45717', không phải 'SP-0417|2025-03'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài chỉ đúng loại lỗi âm thầm (công thức vẫn ra số nhưng lấy dòng đầu) và dạy thói quen ghi đáp án mong muốn trước khi chạy công thức.",
+  "giong_van": "Câu ngắn, ví dụ bảng giờ tàu dễ hiểu; thân bài mỏng, chỉ một heading nhãn và ý kiểm ba ô bị nhắc lại quá nhiều."
+}

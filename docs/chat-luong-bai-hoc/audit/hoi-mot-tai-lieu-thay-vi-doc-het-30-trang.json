@@ -1,0 +1,125 @@
+{
+  "slug": "hoi-mot-tai-lieu-thay-vi-doc-het-30-trang",
+  "id": 2280,
+  "unit": "L110-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].nodes.bad1.text",
+      "quote": "trang gốc ghi khoản trên 5 triệu cần giám đốc duyệt chứ không phải trưởng phòng",
+      "loai": "dap-an",
+      "vi_sao": "Kịch bản tự mâu thuẫn: nút s2 trích nguyên văn đoạn gốc \"Khoản chi từ 5 triệu đến dưới 20 triệu do trưởng phòng duyệt\" và khoản của bạn là 8 triệu, tức câu trả lời \"trưởng phòng\" của trợ lý là ĐÚNG; còn nhánh bad1 lại bảo cũng trang gốc ấy ghi giám đốc duyệt và hồ sơ bị trả. Cùng một tài liệu cho hai nội dung khác nhau tuỳ nhánh, và người học chọn bad1 được dạy một \"sự thật\" mà nhánh kia bác bỏ.",
+      "nguon": null,
+      "de_xuat": "Giữ một phiên bản của đoạn gốc cho cả kịch bản: hoặc đổi khoản chi thành 25 triệu (khi đó \"trưởng phòng\" sai thật, và bad2 phải viết lại vì đổi sang \"giám đốc\" lại đúng), hoặc viết lại bad1 để cái hại đến từ việc không kiểm (ví dụ thiếu báo giá kèm theo mà đoạn gốc yêu cầu), không phải từ một nội dung trang gốc khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad2.text",
+      "quote": "Bạn tự đổi mà không đọc hết đoạn, và làm hồ sơ đi sai cấp duyệt.",
+      "loai": "bien-tap",
+      "vi_sao": "Ở nút s2 người học đã đọc đúng đoạn gốc; lỗi của nhánh này là bỏ qua ngưỡng 20 triệu \"cho chắc ăn\", không phải \"không đọc hết đoạn\". Phản hồi không gọi đúng tên sai lầm.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Bạn đã đọc đoạn gốc nhưng bỏ qua ngưỡng 20 triệu; khoản 8 triệu thuộc cấp trưởng phòng, nên hồ sơ đi sai cấp duyệt.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi bạn tải tài liệu lên, công cụ chia nó thành nhiều đoạn nhỏ để tìm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nêu như mọi công cụ đều chia đoạn rồi truy xuất. Với tài liệu ngắn vừa cửa sổ ngữ cảnh, nhiều trợ lý đưa nguyên văn bản vào ngữ cảnh; chia đoạn và chọn đoạn là cách làm với tài liệu dài hoặc nhiều tệp. Mô hình đơn giản hoá không được báo trước, và đó cũng là lý do bài không nói được khi nào nó \"chọn nhầm đoạn\".",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: \"Với tài liệu dài hoặc nhiều tệp, công cụ thường chia...\" và một câu nói tài liệu ngắn có thể được đọc nguyên văn, nhưng chỗ sai vẫn có thể xảy ra ở bước hiểu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "trang gốc bị thiếu một dòng chú thích nhỏ ở cuối trang",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi nói ngược ý: không phải trang gốc thiếu chú thích, mà câu trả lời bỏ sót chú thích có ở cuối trang gốc. Đọc đúng chữ thì không có gì để làm.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Câu trả lời bỏ sót một dòng chú thích nhỏ ở cuối trang gốc. Điều gì hợp lý?\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Vì đọc cả 30 trang bị cấm khi dùng trợ lý đọc tài liệu",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm người học thật mắc (AGENTS.md luật 3), loại ngay khi đọc; cùng kiểu với quiz[3].options[0] \"Xoá chú thích khỏi tài liệu để lần sau khỏi nhầm\". quiz[3].options[1] và [2] lại gần trùng nhau (đều là bỏ qua chú thích), nên câu 4 thực chất còn hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Vì trợ lý đã đọc cả tài liệu nên trang được trích là chỗ duy nhất nói về việc này\" — đúng là điều bài cần dạy là chưa chắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì việc cần xác nhận chỉ là một câu hỏi cụ thể",
+      "loai": "su-pham",
+      "vi_sao": "Đọc trang được trích chỉ xác nhận câu trả lời khớp với đoạn ấy, không xác nhận tài liệu không có ngoại lệ ở trang khác (chính bước \"Công cụ chọn đoạn liên quan\" bài nói là \"chưa chắc đúng\"). Bài không nêu giới hạn này, nên lời giải \"đọc trang được trích và phần quanh nó là đủ\" dạy một sự yên tâm quá mức.",
+      "nguon": null,
+      "de_xuat": "Thêm vào lời giải hoặc paragraph một câu: khi việc quan trọng, hỏi thêm \"tài liệu có ngoại lệ hay điều kiện nào khác cho khoản này không\" trước khi kết luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Hỏi tài liệu của bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Chuỗi flow → comparison → list liền nhau không có đoạn nối (chuẩn mục 2 luật 1), cả bài chỉ một heading \"Từ 30 trang xuống một câu\" và cơ chế nằm trọn trong một paragraph ba câu; feynman mang trực giác lại nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph giải thích vì sao bước chọn đoạn có thể sai và vì sao phải đọc câu trước/sau; thêm heading mệnh đề trước comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Hỏi thẳng vào tài liệu của bạn, rồi mở trang gốc xác nhận.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại gần nguyên summary.keyIdea \"Hỏi thẳng vào tài liệu của mình, rồi dùng trích dẫn để đi tới trang gốc.\" và oneLiner của feynman; không thêm góc nhìn (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm một góc mới, ví dụ: trích dẫn chỉ rút ngắn đường tới trang gốc, việc phân xử vẫn là của bạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Hỏi lại chính trợ lý xem nó có chắc chắn về câu trả lời vừa rồi không",
+      "loai": "quiz",
+      "vi_sao": "Phương án dài 69 ký tự bên cạnh ba phương án 39–40 ký tự, ngoài dải ±20% (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Rút còn \"Hỏi lại trợ lý xem nó có chắc không\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "\"Khi bạn tải tài liệu lên, công cụ chia nó thành nhiều đoạn nhỏ để tìm.\" — ở 2026-11 các trợ lý đọc tài liệu phổ biến có còn chia đoạn với cả tài liệu ngắn, hay đưa nguyên văn vào ngữ cảnh khi vừa?",
+    "\"Câu trả lời dựa trên các đoạn đã chọn, kèm số nhỏ chỉ về nguồn.\" — các công cụ người học có thể dùng có đều trả trích dẫn bấm được về đoạn gốc không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống mở đầu, aiLab và kịch bản cùng bám một việc thật (ai duyệt khoản chi trên 5 triệu) và aiLab có phản hồi cho thấy rõ câu trả lời tự thêm \"24 giờ\".",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ một heading nhãn và cùng một ý \"mở trang gốc\" lặp ở gần mọi trường."
+}

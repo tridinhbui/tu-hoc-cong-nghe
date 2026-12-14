@@ -1,0 +1,171 @@
+{
+  "slug": "chi-phi-co-dinh-va-bien-doi-khi-tach-dich-vu",
+  "id": 1257,
+  "unit": "L005-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia là chi phí một lần hoặc chi phí biến đổi theo tải",
+      "loai": "dap-an",
+      "vi_sao": "Phương án \"Chi phí hạ tầng cho các máy chủ chạy dịch vụ mới tách ra\" có phần cố định thật: mỗi dịch vụ cần ít nhất một (thường hai, ba) bản chạy và các thành phần đi kèm bất kể tải. Chính thân bài (sections[5]) xếp máy chủ vào \"chi phí có hoá đơn\", không phải \"biến đổi theo tải\" - lời giải trộn hai trục (tiền/thời gian và cố định/biến đổi). Người hiểu bài bảo vệ được nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một khoản thật sự biến đổi (vd. phí truyền dữ liệu theo lưu lượng) hoặc viết lại câu hỏi thành \"khoản cố định nào không có hoá đơn\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Mức mà lợi ích từ việc tách vượt qua bốn khoản chi phí cố định lặp lại",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm điểm hoà vốn không được dạy trong thân bài; chỉ có ở diagram (với định nghĩa khác: \"dịch vụ phải đủ lớn để bù khoản cố định đó\"). Tiêu đề bài hứa \"cố định và biến đổi\" nhưng chi phí biến đổi cũng không được dạy ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph về điểm hoà vốn (lợi ích so với khoản cố định) và phân biệt cố định/biến đổi trong thân bài, trước exercise.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Giảm mức độ theo dõi và trực cho những dịch vụ ít quan trọng hơn",
+      "loai": "quiz",
+      "vi_sao": "Phân tầng dịch vụ (dịch vụ ít quan trọng có mức theo dõi, trực nhẹ hơn) là cách thật sự giảm chi phí cố định trên mỗi dịch vụ; lời giải không bác. Lời giải còn tự nhận nhiễu \"Gộp các dịch vụ…\" \"là giải pháp đúng khi đã quá đà\" trong khi câu hỏi \"Cách nào...\" không giới hạn.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Cách nào hạ chi phí cố định cho cả dịch vụ hiện có lẫn dịch vụ tương lai?\" hoặc thay hai nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Chuẩn hoá bốn khoản đó thành khuôn mẫu dùng chung cho mọi dịch vụ",
+      "loai": "su-pham",
+      "vi_sao": "Chuẩn hoá thành khuôn mẫu chung - đáp án của câu - chỉ được nêu ở closing và keyTakeaways; thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài giải thích chuẩn hoá hạ phần cố định thế nào (mẫu đường phát hành, bảng theo dõi dùng chung).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Lựa chọn “Vì người quyết định…” là một yếu tố góp phần rất thật.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận nhiễu là đúng, trong khi câu hỏi \"Vì sao chi phí này hay bị bỏ qua lúc quyết định?\" không hỏi \"lý do gốc\". Người hiểu bài chọn phương án này bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành \"Lý do gốc...\" hoặc thay nhiễu bằng một sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba câu kia đều đáng hỏi và đều nằm bên trong câu này.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nói ba phương án kia đều đáng hỏi trong khi câu hỏi \"Hỏi gì?\" không giới hạn (không có \"trước tiên\", \"quan trọng nhất\").",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Câu nào phải hỏi trước khi duyệt?\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[0]",
+      "quote": "Một KHO MÃ riêng, với cấu hình, phụ thuộc và lịch cập nhật của nó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tách dịch vụ không bắt buộc kho mã riêng: nhiều tổ chức giữ hàng trăm dịch vụ trong một monorepo. Bài trình bày \"kho mã riêng\" như chi phí cố định tất yếu mà không nêu giới hạn; cùng kiểu là \"người trực riêng\" ở openingOptions[0] trong khi quiz[0].explanation lại thừa nhận nhiều dịch vụ nhỏ chung một đội.",
+      "nguon": null,
+      "de_xuat": "Viết \"cấu hình build và phụ thuộc riêng (kể cả khi nằm trong một kho chung)\" và nói rõ ca trực có thể dùng chung nhưng người trực phải biết dịch vụ đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một dịch vụ hai trăm dòng mã cần đủ cả bốn khoản, và chúng gần bằng với một dịch vụ hai mươi nghìn dòng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo giới hạn: dịch vụ lớn có nhiều cảnh báo, sự cố trực và pipeline phức tạp hơn. Đúng là có phần cố định, nhưng bài nói như tổng bốn khoản gần bằng nhau. Câu này còn lặp ở explanation, realWorldExample, quiz[0], keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Nói rõ \"phần sàn của bốn khoản\" là như nhau, phần còn lại vẫn tăng theo kích thước; cắt các bản lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].solution",
+      "quote": "gio = sum(khoan_co_dinh.values())",
+      "loai": "ma",
+      "vi_sao": "Bài tập chỉ cần xoá \"* dong / 20000\", và hint[0] nói nguyên văn cách sửa; không đòi hiểu thêm gì ngoài đề bài đã nêu \"mỗi dịch vụ tốn đủ 15 giờ\".",
+      "nguon": null,
+      "de_xuat": "Cho đề đòi tính điểm hoà vốn, ví dụ in dịch vụ nào có lợi ích (giờ tiết kiệm) nhỏ hơn 15 giờ cố định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một dịch vụ hai trăm dòng mã vẫn cần một kho mã, một đường phát hành, một bảng theo dõi và một người biết cách sửa nó lúc nửa đêm.",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật, chép lại callout; whyItMatters và lead trùng nguyên văn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một trường hợp thật hoặc một tính toán cụ thể của một đội; viết lại lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì một dịch vụ hai trăm dòng vẫn cần đủ kho mã, phát hành, theo dõi và người trực",
+      "loai": "quiz",
+      "vi_sao": "Đáp án trả lời \"vì sao\" bằng chính hiện tượng (một ví dụ), không phải lý do; câu hỏi gần như vòng tròn.",
+      "nguon": null,
+      "de_xuat": "Hỏi một hệ quả hoặc một phép tính thay vì hỏi lại định nghĩa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Bốn khoản trong lựa chọn đầu thì lặp lại mãi mãi",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở đầu gọi phương án theo vị trí (\"lựa chọn đầu\"); openingOptions không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Bốn khoản kho mã, phát hành, theo dõi, trực...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in 15/0/0/1 giờ, Tổng 16 giờ/tháng - khác expectedOutput, starter trượt đúng như mong muốn."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: đầu ra trùng từng ký tự với expectedOutput (4 × 15 giờ, Tổng 60 giờ/tháng)."
+    },
+    {
+      "where": "sections[7] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*h và x*h/e với e tối thiểu 2: không có NaN/Infinity ở hai đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cặp so sánh \"chi phí có hoá đơn / chi phí bằng thời gian\" giải thích đúng vì sao khoản này lọt khỏi bảng tính, và chart có tham số số kỹ sư cho thấy đội nhỏ chịu nặng hơn.",
+  "giong_van": "Câu ngắn, rõ, nhưng heading là nhãn (\"Bốn khoản cố định\") và một ý \"hai trăm dòng vẫn cần đủ bốn khoản\" lặp tới năm lần qua các trường."
+}

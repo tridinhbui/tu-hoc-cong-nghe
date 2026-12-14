@@ -1,0 +1,111 @@
+{
+  "slug": "phan-lien-he-va-nut-goi-nhan-tin",
+  "id": 2528,
+  "unit": "L134-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].task",
+      "quote": "số hợp lệ là 10 chữ số bắt đầu bằng 0, hoặc +84 theo sau đúng 9 chữ số",
+      "loai": "ky-thuat",
+      "vi_sao": "Quy tắc chỉ đúng cho số di động; số cố định Việt Nam có 11 chữ số (mã vùng 02x, ví dụ 024 3825 1234) nên bị in \"khong hop le\". Tiệm sửa xe có thể dùng máy bàn, và explanation không báo giới hạn này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào explanation: quy tắc này dành cho số di động; số cố định 11 chữ số cần nhánh riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ngay cả khi bạn đưa số đúng, đôi khi nút vẫn dẫn sai vì một ký tự.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài — chữ hiển thị trên nút và địa chỉ liên kết (tel:, sms:) là hai chuỗi riêng, AI có thể sửa một mà quên một — không được dạy, nên \"nhìn đúng mà bấm sai\" chỉ được khẳng định chứ không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn và một khối code html ngắn cho thấy <a href=\"tel:+84...\">0912 345 678</a> với hai chỗ có thể lệch nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Đổi số điện thoại thành liên kết gọi và nhắn tin",
+      "loai": "su-pham",
+      "vi_sao": "tel: và sms: không được giới thiệu ở thân bài; heading này đứng hiển thị nhưng khối exercise ngay sau nó nằm trong mục gập \"Học sâu hơn\", nên phần lớn người học thấy một heading không có nội dung rồi tới closing.",
+      "nguon": null,
+      "de_xuat": "Đặt đoạn giải thích liên kết tel:/sms: dưới heading này (sau aiLab, không chèn trước khối thực hành nào).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì nhà cung cấp AI yêu cầu thử trên điện thoại mới nhận trang",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu bịa không ai tin; cùng loại với \"Trang web tự đổi số cho đúng giờ làm việc\" ở quiz[0]. Quiz cũng không có câu đọc mã nào dù bài có exercise chuẩn hoá số (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng nhầm lẫn thật và thêm một câu hỏi: \"(090) 0000 444\" qua hàm chuanHoa ra liên kết nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Trong hai tuần, khách thật không gọi được, còn một người lạ bị gọi nhầm nhiều lần.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample kể lại đúng câu chuyện của nhánh bad_skip trong scenario (tiệm sửa xe, số mẫu, hai tuần, người lạ bị gọi nhầm), không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Đổi realWorldExample sang lỗi bản đồ hoặc nút nhắn tin.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "địa chỉ 25 Nguyễn Trãi, Đà Nẵng",
+      "loai": "su-pham",
+      "vi_sao": "Quiz[2] dạy địa chỉ đầy đủ phải có số nhà, phường và thành phố, nhưng dữ liệu mẫu đưa cho AI lại thiếu phường — đúng lỗi bài cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Thêm tên phường vào địa chỉ mẫu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Thử thêm trên cùng điện thoại đó thêm vài lần nữa",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp chữ \"thêm\".",
+      "nguon": null,
+      "de_xuat": "Bỏ chữ \"thêm\" thứ nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra trùng từng dòng expectedOutput."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: starter giữ số 0 đầu, giữ ngoặc và gạch nối, nhận số thiếu/thừa chữ số; phải viết lại cả làm sạch lẫn kiểm hình dạng mới qua."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập chuẩn hoá số có lý do thật (+84 đúng cả khi dùng sim nước ngoài) và explanation nói rõ giới hạn: kiểm hình dạng không thay được việc bấm thử.",
+  "giong_van": "Rõ, câu ngắn, giọng thực tế; heading thứ hai đứng trơ trước một khối bị gập."
+}

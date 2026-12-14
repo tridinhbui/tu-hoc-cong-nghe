@@ -1,0 +1,122 @@
+{
+  "slug": "ghi-lai-quyet-dinh-kien-truc",
+  "id": 114,
+  "unit": "L004-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì nó có thể lại trở nên đúng khi hoàn cảnh thay đổi",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: chính bài dạy quyết định là \"lựa chọn có điều kiện\" và kịch bản kết thúc tốt ghi \"nếu khối lượng ghi giảm đáng kể thì thử lại\" - tức một quyết định cũ/phương án cũ có thể đúng trở lại khi bối cảnh đổi, và bản ghi giữ được lý do đó. Lời giải không bác phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ \"Vì nó chứng minh được người quyết định khi ấy đã làm đúng quy trình\", hoặc đổi câu hỏi thành \"lý do chính\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì bản ngắn được viết thật, còn bản dài thường không bao giờ hoàn thành",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài gần gấp đôi ba nhiễu (71 so với 38-48 ký tự) - mẹo \"chọn phương án dài nhất\" và vi phạm luật 6 (±20%). Nhiễu \"tài liệu dài chứa quá nhiều thông tin gây nhiễu\" cũng bảo vệ được một phần.",
+      "nguon": null,
+      "de_xuat": "Rút gọn đáp án thành \"Vì bản ngắn thật sự được viết ra\" hoặc kéo dài một nhiễu bằng sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một trang ghi lý do lần đầu tiên đã cắt được toàn bộ chuỗi ấy.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế không có tổ chức, người hay sự kiện thật nào (\"Mọi tổ chức lâu năm...\"), và kết luận được trình bày như đã xảy ra. Bài 79 cùng kho đã dùng nguồn thật (Nygard 2011) cho cùng chủ đề.",
+      "nguon": null,
+      "de_xuat": "Dùng một ví dụ có thật (bài viết ADR của Nygard, hoặc một ADR công khai trong một dự án mã nguồn mở) hoặc ghi rõ đây là tình huống minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].title",
+      "quote": "Bốn phần của một bản ghi",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy bản ghi quyết định kiến trúc nhưng không lần nào nêu thuật ngữ gốc (Architecture Decision Record, ADR), không có trạng thái (đã chấp nhận / bị thay thế) và không cho thấy một bản ghi mẫu - người học không tra cứu tiếp được và không thấy hình dạng thật của thứ mình phải viết.",
+      "nguon": null,
+      "de_xuat": "Nêu \"bản ghi quyết định kiến trúc (Architecture Decision Record, ADR)\" ở lần đầu và thêm một khối code language \"text\" là một ADR nửa trang mẫu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Ở chặng trước đã nói tài liệu nên giải thích vì sao chứ không mô tả cái gì.",
+      "loai": "su-pham",
+      "vi_sao": "Phần lớn nội dung (phương án đã loại là phần quý nhất, ghi điều kiện xem lại, bản ngắn nằm cạnh mã, quyết định đổi thì giữ bản cũ) đã được bài tai-lieu-va-ban-giao-hieu-biet dạy sâu hơn, kèm ADR mẫu. Bài này không thêm được góc \"quy mô nhiều đội\" mà lead hứa: không nói ai viết, ai rà soát, lưu ở đâu khi quyết định vượt một kho mã.",
+      "nguon": null,
+      "de_xuat": "Dành thân bài cho phần mới ở quy mô nhiều đội: ADR cho quyết định liên kho, đánh số và trạng thái bị thay thế, liên kết từ buổi rà soát kiến trúc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Thứ mã không nói được",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, cơ chế \"vì sao phương án bị loại biến mất\" chỉ được nêu trong một đoạn; phần còn lại là bảng định nghĩa, callout và hai khối thực hành/hình. Đọc riêng heading không ra được dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho từng bước: vì sao phương án bị loại biến mất, phần nào đáng ghi, vì sao ngưỡng thấp mới sống được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Thông tin nào người sau không thể suy ra từ mã nguồn?",
+      "loai": "quiz",
+      "vi_sao": "Câu này hỏi lại đúng ý của câu mở đầu (và của câu mở đầu bài 79), cùng đáp án \"phương án đã loại\". Cả năm câu quiz đều là nhắc lại một câu trong thân bài; không câu nào đưa một bản ghi cụ thể để người học chẩn đoán thiếu phần nào.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng: cho một bản ghi nửa trang thiếu điều kiện xem lại hoặc thiếu phương án đã loại, hỏi phần nào cần bổ sung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Ghi lại lý do là cách để quyết định hôm nay còn hiểu được với người của ba năm sau.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn summary.keyIdea của bài tai-lieu-va-ban-giao-hieu-biet (\"Viết lại lý do là cách duy nhất để quyết định hôm nay còn nghĩa với người đọc sáu tháng sau\"); trong bài, ý \"phương án đã loại vì mã chỉ cho thấy phương án được chọn\" lặp ở whyItMatters, explanation, diagram, keyTakeaways[0], quiz[0] và closing.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea/closing để thêm góc nhìn mới (ví dụ: chi phí của việc không ghi là vài tuần tranh luận lặp lại).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối mã, exercise hay mã trong câu hỏi; đã kiểm cấu trúc scenario (mọi nhánh đều có kết thúc)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tai-lieu-va-ban-giao-hieu-biet",
+      "noi_dung": "Không mâu thuẫn, nhưng trùng gần hết nội dung (ADR, phương án đã loại, điều kiện xem lại, giữ bản cũ) và keyIdea gần trùng nguyên văn; bài kia sâu hơn."
+    }
+  ],
+  "diem_manh": "Kịch bản người mới đề xuất lại cơ sở dữ liệu đã bị loại cụ thể, có hai tầng lựa chọn và mỗi nhánh xấu cho thấy đúng hậu quả của cách làm sai.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng cùng một ý được nói lại ở gần như mọi trường và bài có ít mạch lập luận ngoài ý đó."
+}

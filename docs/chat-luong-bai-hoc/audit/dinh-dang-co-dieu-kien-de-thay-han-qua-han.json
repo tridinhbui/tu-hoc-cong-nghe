@@ -1,0 +1,116 @@
+{
+  "slug": "dinh-dang-co-dieu-kien-de-thay-han-qua-han",
+  "id": 2448,
+  "unit": "L126-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Đỏ: =AND($D2<TODAY(), $E2<>\"Xong\"), tức hạn D đã qua và trạng thái E chưa Xong.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ô hạn trống được Excel và Google Sheets coi là 0 khi so sánh, nên $D2<TODAY() là TRUE; trạng thái trống cũng thoả $E2<>\"Xong\". Mọi dòng chưa điền hạn, và mọi dòng trống trong vùng áp quy tắc, sẽ tô đỏ. Quiz[4] có nói ô ngày trống 'cần xử lý riêng' nhưng thân bài đưa công thức này như bản hoàn chỉnh và không dạy cách xử lý.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện $D2<>\"\": =AND($D2<>\"\", $D2<TODAY(), $E2<>\"Xong\"), và thêm một ca thử 'dòng không có hạn' vào bước Thử các trường hợp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "còn điều kiện đúng bằng 10/9 là quy tắc của tô đỏ cho hạn trong ngày chứ không phải cảnh báo sớm",
+      "loai": "dap-an",
+      "vi_sao": "Sai so với chính bài: quy tắc đỏ là $D2<TODAY() (nhỏ hơn hẳn), nên hạn đúng hôm nay KHÔNG đỏ; theo công thức vàng ở sections[4] ($D2>=TODAY()) thì hạn hôm nay là VÀNG. Người học đọc lời giải sẽ tin việc tới hạn hôm nay tô đỏ.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: hạn đúng hôm nay không thuộc cửa sổ 'từ ngày mai' của câu này; với công thức trong bài nó tô vàng, còn đỏ chỉ dành cho hạn đã qua.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Quy tắc tô vàng là hạn từ ngày mai tới ba ngày sau.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thân bài định nghĩa vàng là 'hạn từ hôm nay tới hôm nay cộng ba ngày' và công thức dùng $D2>=TODAY(); câu quiz đổi định nghĩa thành từ ngày mai. Hai cửa sổ khác nhau (4 ngày và 3 ngày) cho cùng một quy tắc trong một bài.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một định nghĩa; nếu giữ công thức thân bài thì câu hỏi nên dùng >= hôm nay và thêm 10/9 vào danh sách ngày.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[3]",
+      "quote": "Dấu $ trước cột D giữ cho mỗi dòng xét ngày hạn của chính nó.",
+      "loai": "su-pham",
+      "vi_sao": "Thiếu cơ chế cốt lõi của định dạng có điều kiện bằng công thức: công thức được viết cho ô trên cùng bên trái của vùng áp và dịch tương đối cho từng ô; vì vậy số dòng (2) phải khớp dòng đầu của vùng, lỗi lệch một dòng (=$D1 cho vùng bắt đầu ở dòng 2) rất hay gặp. Bài cũng không nói đặt quy tắc ở đâu trong menu.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau list giải thích 'công thức viết cho dòng đầu của vùng, rồi trượt xuống', kèm ví dụ lệch một dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[4].detail",
+      "quote": "Khi đã đúng, đổi công thức về TODAY() để bảng tự chạy theo ngày thật.",
+      "loai": "su-pham",
+      "vi_sao": "Cách thử buộc sửa hai công thức hai lần (sang $H$1 rồi về TODAY()), đúng loại sửa tay dễ sót. Cách gọn hơn là để H1 chứa =TODAY() và giữ công thức trỏ $H$1; muốn thử thì gõ đè ngày vào H1.",
+      "nguon": null,
+      "de_xuat": "Đề xuất H1 = TODAY() làm mặc định, công thức luôn đọc $H$1.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Ngày hạn nhỏ hơn ngày hôm nay",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Quy tắc tô đỏ dựa trên điều kiện nào?' được khoá vào điều kiện một vế, trong khi điểm chính của bài (câu mở đầu, quiz[1], practicePrompt) là quy tắc chỉ xét ngày là quy tắc sai. Câu hỏi định nghĩa này dạy ngược trọng tâm.",
+      "nguon": null,
+      "de_xuat": "Hỏi về vế ngày cụ thể ('vế ngày của quy tắc đỏ là gì?') hoặc thay bằng câu đọc công thức AND.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai quy tắc, mỗi quy tắc hai điều kiện",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài có đúng một heading; list → flow → scenario → comparison → callout đứng liền không heading, và ý 'hai điều kiện + ngày giả' lặp ở whyItMatters, diagram, realWorldExample, comparison, keyTakeaways, summary, closing.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề (ví dụ 'Thử bằng ngày giả, không chờ ngày thật') và cho closing một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].items[0]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "=AND($D2<TODAY(), $E2<>\"Xong\") đúng cú pháp, nhưng ô D trống được coi là 0 nên dòng trống tô đỏ."
+    },
+    {
+      "where": "sections[4].items[1]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "=AND($D2>=TODAY(), $D2<=TODAY()+3, $E2<>\"Xong\") đúng cú pháp; bao gồm cả hôm nay (cửa sổ 4 ngày), khác định nghĩa trong quiz[3]."
+    },
+    {
+      "where": "quiz[3]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: từ 11/9 tới 13/9 gồm 11 và 13, không gồm 14; khoá correct=3 đúng với câu hỏi như đã viết."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý thử quy tắc bằng một ô ngày giả là một kỹ thuật kiểm thử thật, và cặp câu mở đầu/practicePrompt cho thấy rõ vì sao quy tắc thiếu điều kiện trạng thái làm màu đỏ mất ý nghĩa.",
+  "giong_van": "Ngắn, rõ, ví dụ đèn giao thông hợp; nhưng chỉ một heading và cùng một câu 'hai điều kiện, thử bằng ngày giả' xuất hiện ở hầu hết các trường."
+}

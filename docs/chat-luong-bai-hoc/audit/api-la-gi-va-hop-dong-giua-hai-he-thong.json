@@ -1,0 +1,127 @@
+{
+  "slug": "api-la-gi-va-hop-dong-giua-hai-he-thong",
+  "id": 269,
+  "unit": "L023-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "API nội bộ giữa hai đội trong cùng công ty có cần hợp đồng rõ ràng không?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy API nội bộ; lập luận mà lời giải dựa vào (trao đổi trực tiếp không chịu được quy mô, hợp đồng không phụ thuộc ai nhớ nói với ai) chỉ xuất hiện ở closing[0].",
+      "nguon": null,
+      "de_xuat": "Đưa ý API nội bộ giữa hai đội vào một paragraph trong thân bài (sau phần hợp đồng) và viết closing[0] thành một góc nhìn mới thay vì nơi duy nhất dạy ý này.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Vì sao nên đọc kỹ giới hạn của API trước khi bắt đầu viết mã?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã (exercise kiemHopDong) nhưng không câu quiz nào đọc mã, dự đoán đầu ra hay tìm lỗi; cả năm câu là định nghĩa hoặc vì sao.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu dự đoán đầu ra của kiemHopDong bản starter với một sản phẩm có gia là chuỗi (lọt qua vì chỉ kiểm 'in').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Thêm một trường mới vào dữ liệu trả về mà những bên đang dùng chưa cần tới nó",
+      "loai": "quiz",
+      "vi_sao": "Chính lời giải và sections[8] nói thêm trường cũng phá vỡ khi bên nhận kiểm tra nghiêm ngặt, nên nhiễu này đúng trong một bối cảnh bài vừa dạy; người hiểu bài có thể do dự.",
+      "nguon": null,
+      "de_xuat": "Giữ phương án đúng; đổi nhiễu thành một thay đổi chắc chắn an toàn mà người học hay tưởng là phá vỡ, hoặc bỏ câu ngoại lệ khỏi lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].text",
+      "quote": "Mục đầu quan trọng nhất. Một API cho một trăm lượt gọi mỗi phút",
+      "loai": "bien-tap",
+      "vi_sao": "Đoạn này lặp gần nguyên văn ở quiz[3].explanation; sections[8] lặp ở quiz[2].explanation; whyItMatters và lead liệt kê cùng một dãy dịch vụ (thanh toán, gửi thư, bản đồ); keyTakeaways chép lại thân bài.",
+      "nguon": null,
+      "de_xuat": "Viết lại lời giải quiz[3] và quiz[2] sao cho thêm một góc nhìn (ví dụ tính số lượt cần với N người dùng), không chép đoạn thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[1]",
+      "quote": "Cách xác thực: khoá đơn giản, mã thông báo có hạn, hay uỷ quyền nhiều bước.",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ phổ biến bị dịch tự chế không kèm từ gốc: token thành 'mã thông báo', OAuth thành 'uỷ quyền nhiều bước', cache thành 'bộ nhớ đệm', endpoint thành 'điểm truy cập' (chuẩn mục 6).",
+      "nguon": null,
+      "de_xuat": "Giữ token, OAuth, cache, endpoint, rate limit; có thể kèm một lần nghĩa tiếng Việt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Bài 269: API là gì và vì sao mọi thứ đều có API",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa giải thích vì sao mọi thứ đều có API nhưng thân bài chỉ nói về API của dịch vụ web (feynman: 'API là thực đơn của một dịch vụ'); không nhắc API của thư viện, hệ điều hành, nên quiz[0].options[0] (thư viện) dễ bị hiểu là 'thư viện không có API'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: thư viện, hệ điều hành cũng có API theo cùng nghĩa hợp đồng; bài này tập trung vào API gọi qua mạng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Bạn không cần biết bếp nấu thế nào - chỉ cần biết thực đơn có gì và gọi cho đúng.",
+      "loai": "su-pham",
+      "vi_sao": "Ẩn dụ thực đơn là hình minh hoạ chung chung, không cho thấy cơ chế hợp đồng/phiên bản/thay đổi phá vỡ mà bài dạy, và không nói giới hạn của ẩn dụ (thực đơn đổi thì không có phiên bản).",
+      "nguon": null,
+      "de_xuat": "Thay hoặc bổ sung bằng một flow minh hoạ một thay đổi phá vỡ đi qua v1/v2.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Đăng nhập bằng tài khoản mạng xã hội",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ không gắn với phần mềm/hệ thống cụ thể nào và chuyển sang chủ đề xác thực thay vì minh hoạ hợp đồng ổn định hay phiên bản.",
+      "nguon": null,
+      "de_xuat": "Dùng một ví dụ thật về ngừng hỗ trợ phiên bản API hoặc thay đổi phá vỡ có công bố.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đã chạy bằng node: in 'Vở: đúng hợp đồng', 'Thước: đúng hợp đồng' - trượt như mong muốn."
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Đã chạy bằng node: đầu ra khớp đúng expectedOutput bốn dòng."
+    },
+    {
+      "where": "sections[13] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission firstGet có trong lib/tools/mission-ids.json."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khung 'API là hợp đồng' được dẫn nhất quán từ phiên bản tới thay đổi phá vỡ, kèm ngoại lệ thêm trường với bên nhận kiểm nghiêm ngặt, và bài tập kiểm kiểu phụ thuộc đúng vào ý hợp đồng quy định cả kiểu.",
+  "giong_van": "Câu ngắn, giọng giải thích tự nhiên, heading thành mạch, nhưng thuật ngữ Anh phổ biến (token, cache, endpoint, OAuth) bị dịch tự chế và nhiều đoạn bị chép lại nguyên văn vào lời giải quiz."
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "cham-diem-phong-van-khong-bi-anh-huong-cam-tinh",
+  "id": 2008,
+  "unit": "L082-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Kết luận ngay sau buổi thì dễ bị ấn tượng đầu chi phối. Chờ đủ ba người thì trí nhớ đã phai.",
+      "loai": "quiz",
+      "vi_sao": "Flow sections[6].steps[2] dạy chấm từng tiêu chí 'Ngay sau buổi', còn đáp án đúng chỉ nói 'chấm điểm và kết luận sau' mà không nói sau cái gì; người học khó phân biệt 'ghi kết luận ngay sau buổi' (sai) với 'chấm ngay sau buổi' (đúng).",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành 'Ghi bằng chứng trong buổi, chấm từng tiêu chí ngay sau buổi, kết luận khi đủ người' và lời giải nói rõ ranh giới chấm/kết luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Người dễ mến để lại dấu ấn mạnh, và dấu ấn đó lan sang cả những tiêu chí họ chưa được kiểm.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là hiệu ứng hào quang (halo effect) nhưng bài không gọi tên, và đặt dưới tiêu đề 'ấn tượng đầu'; cơ chế chỉ có một đoạn, không nhắc các thiên lệch đi kèm mà chính lead mô tả (nhớ người gần nhất, 'hợp gu' ở practicePrompt).",
+      "nguon": null,
+      "de_xuat": "Gọi tên halo effect và thêm một đoạn về recency/similarity, giữ thuật ngữ Anh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Tổng điểm của A, B, C lần lượt là 13, 13 và 15.",
+      "loai": "su-pham",
+      "vi_sao": "Cộng đều bốn tiêu chí là ngầm cho chúng cùng trọng số; bài không nói khi nào cần trọng số theo vị trí, và không nói thang 1-5 cần mốc (dấu hiệu tốt/kém của bài trước) để hai người chấm cho cùng điểm. Số cộng đã kiểm: 13, 13, 15 đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: tiêu chí gắn với việc chính có thể nhân trọng số; mỗi mức điểm nên gắn với dấu hiệu viết trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vì sao ấn tượng đầu nguy hiểm",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ một heading; chart, flow, aiLab đứng liền không có heading nào dẫn, và không nối nội dung với bài trước (dấu hiệu tốt/kém viết sẵn) dù đây là bước tự nhiên tiếp theo.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước chart và trước flow, vd. 'Cộng điểm theo tiêu chí lật ngược người bạn nhớ nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Ghi bằng chứng trước, kết luận sau.",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng subtitle, summary.keyIdea, keyTakeaways[1]; dòng 3 closing chép subtitle. Closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing với một hệ quả mới, vd. phiếu chấm giúp bảo vệ quyết định trước sếp như scenario cho thấy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Vì chỉ có người nói duyên mới nhớ được câu hỏi của bạn",
+      "loai": "quiz",
+      "vi_sao": "Phương án gần như vô nghĩa, cùng 'Người nói chuyện duyên luôn làm việc giỏi hơn người khác' khiến câu chỉ còn một lựa chọn hợp lý.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Vì người nói duyên thường trả lời dài hơn nên có nhiều bằng chứng hơn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Nhờ AI nâng điểm giúp để trông khách quan hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, không phải sai lầm người chấm thường mắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'Giữ điểm nhưng ghi chú riêng là nên chọn B' - một lối vòng thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chỉ câu đầu là điều ứng viên đã làm",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí (practicePrompt không bị đảo nên hiện đúng).",
+      "nguon": null,
+      "de_xuat": "Viết 'Chỉ câu sửa lỗi bảng lương là...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.data",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại tổng bốn tiêu chí bằng python3: A=13, B=13, C=15, khớp sections[5] và quiz[3]."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Số liệu minh hoạ nhất quán giữa chart, đoạn diễn giải, aiLab spotError và scenario; aiLab bắt đúng lỗi AI tự thêm kỹ năng và kết luận trước bằng chứng.",
+  "giong_van": "Câu ngắn, ví dụ thợ sửa xe dễ hiểu, nhưng chỉ một heading và closing lặp subtitle."
+}

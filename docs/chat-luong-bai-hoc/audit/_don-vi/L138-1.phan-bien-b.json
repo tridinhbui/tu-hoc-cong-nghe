@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "loi-cua-ban-hay-loi-cua-he-thong-khac",
+    "where": "sections[9].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Về mặt sự thật HTTP thì exercise không sai: RFC 9110 định nghĩa 4xx là lỗi phía client, và RFC 6585 nói 429 nghĩa là người dùng đã gửi quá nhiều yêu cầu. Task cũng ghi rõ 'theo quy ước phổ biến của HTTP', còn explanation thừa nhận 4xx gồm cả thiếu quyền lẫn 429 và đây chỉ là quy ước. Dù vậy, lời buộc về mâu thuẫn bên trong bài là có thật và kiểm được trên chính văn bản. comparison.right xếp 'Không có quyền' vào 'Nằm ở phía hệ thống'. keyTakeaways[0] gộp quyền chung nhóm với công cụ chứ không với dữ liệu bạn nhập. openingQuestion về 403 bảo người quản lý là người phải cấp quyền. Thân bài cũng gắn cách xử lý 'chờ rồi thử lại' với nhóm hệ thống/dịch vụ. Trong khi đó exercise đặt 429 (cách xử lý là chờ) vào nhóm 'loi cua ban', và theo quy tắc của nó thì 403 cũng thành 'loi cua ban'. Tức exercise dùng ba nhóm khác với ba nhóm thân bài vừa dạy, ngay dưới cùng một cái nhãn 'lỗi của bạn'. Bài anh em ma-trang-thai-phan-hoi dạy đúng ngoại lệ này: 429 và 408 thì chờ, 403 thì xin quyền. Tôi hạ xuống Medium vì: 403 không có trong dữ liệu chạy, đáp án không bị key sai, exercise tự rào là quy ước, và nghĩa của 'loi cua ban' được giải thích trong ngoặc là 'yêu cầu gửi đi có vấn đề'. Nên đây là lệch khung khái niệm, không phải lỗi sự thật.",
+    "bang_chung": "comparison.right: 'Nằm ở phía hệ thống' gồm 'Không có quyền'; keyTakeaways[0]: 'dữ liệu bạn nhập, quyền hoặc công cụ, dịch vụ bên ngoài'; expectedOutput chứa '429 | Too Many Requests | loi cua ban'. https://www.rfc-editor.org/rfc/rfc9110 §15.5: 'indicates that the client seems to have erred'. https://www.rfc-editor.org/rfc/rfc6585 §4: 'the user has sent too many requests in a given amount of time'. ma-trang-thai-phan-hoi keyTakeaways: 'Nhóm 4: người gọi phải đổi yêu cầu - trừ 429 và 408'."
+  }
+]

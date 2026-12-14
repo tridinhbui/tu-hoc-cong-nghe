@@ -1,0 +1,125 @@
+{
+  "slug": "tra-loi-khach-hoi-phap-ly-khi-ban-khong-phai-luat-su",
+  "id": 2138,
+  "unit": "L095-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Câu đầu vừa thừa nhận điều chưa biết vừa hứa một hành động cụ thể.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí. Bản tác giả (lib/ai-work-lessons/s36-d.ts) để đáp án ở vị trí 0, nhưng sau balanceLessonQuizzes đáp án nằm ở options[2], còn options[0] là 'Nhà nào cũng có chút vấn đề pháp lý, không có gì phải lo' - người học đọc 'Câu đầu' sẽ hiểu lời giải đang khen phương án sai.",
+      "nguon": null,
+      "de_xuat": "Thay 'Câu đầu' bằng trích dẫn: \"'Anh chưa biết chắc, anh sẽ hỏi...' vừa thừa nhận...\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Phần hai: điều bạn chưa biết (tình trạng pháp lý).",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi tình trạng pháp lý là thứ mặc định nằm ngoài hiểu biết của môi giới, và scenario sections[5] cho môi giới dẫn khách xem nhà khi 'Bạn chưa từng nhìn hồ sơ pháp lý' mà không nhận xét gì. Theo hiểu biết của người chấm, luật kinh doanh bất động sản đặt cho môi giới nghĩa vụ cung cấp hồ sơ, thông tin về bất động sản mình môi giới và chịu trách nhiệm về thông tin đó; dạy 'chưa biết thì chuyển đi' mà không nói môi giới nên xem giấy tờ của căn nhà trước khi giới thiệu là đơn giản hoá có thể dẫn tới làm sai nghĩa vụ nghề.",
+      "nguon": null,
+      "de_xuat": "Tách 'giấy tờ của căn nhà' (môi giới phải có và đã xem trước khi dẫn khách) khỏi 'kết luận có tranh chấp hay không' (cần nơi có thẩm quyền); sửa nút s1 của scenario cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Anh sẽ hỏi bộ phận pháp chế của công ty và báo em trước thứ Sáu",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dùng 'nơi có thẩm quyền' xuyên suốt nhưng chỉ cụ thể hoá thành bộ phận pháp chế của công ty - không phải cơ quan có thẩm quyền về tranh chấp. Bài không nói thông tin tranh chấp, thế chấp nằm ở đâu (cơ quan đăng ký đất đai, chính quyền cấp xã nơi có nhà, công chứng), nên người học không biết câu hỏi thật sự đi tới đâu.",
+      "nguon": null,
+      "de_xuat": "Phân biệt 'người có chuyên môn' (pháp chế, luật sư) với 'nơi có thông tin chính thức', nêu một hai nơi tra cứu thường dùng, ghi rõ là cần kiểm theo địa phương.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[1].text",
+      "quote": "Chào anh/chị, em gửi hồ sơ khách gồm họ tên, số giấy tờ và địa chỉ đầy đủ ở đính kèm.",
+      "loai": "su-pham",
+      "vi_sao": "Mô phỏng đủ 8 tổ hợp: phản hồi này hiện cho mọi tổ hợp chọn đúng 'Vai' mà chưa đủ ba phần, kể cả khi người học đã chọn đúng 'Dữ kiện' (không kèm tên hay địa chỉ) - nên phản hồi tả lại đúng lỗi người học không mắc.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi riêng cho role+facts (tin gọn, không có tên, nhưng có câu suy đoán) và role+limit.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Tóm tắt lại bằng lời của bạn cho khách dễ hiểu, thêm cả kinh nghiệm của bạn vào",
+      "loai": "quiz",
+      "vi_sao": "Nửa đầu của nhiễu là việc đúng (diễn giải thuật ngữ cho khách hiểu), chỉ nửa sau sai; trong khi keyTakeaways[4] dạy 'Báo lại khách nguyên văn' và application lại bảo 'Nhờ AI chỉnh giọng cho dễ nghe'. Bài tự mâu thuẫn về việc được phép diễn đạt lại tới đâu.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một quy tắc: giữ nguyên kết luận và điều kiện, được giải thích thuật ngữ nhưng ghi rõ phần nào là lời của bạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Nói thật điều bạn biết, thẳng thắn điều bạn chưa biết, và giữ lời hẹn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu ba vế xuất hiện ở subtitle, summary.keyIdea, keyTakeaways[0], paragraph sections[3] và closing.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm góc nhìn mới, ví dụ vì sao 'chưa biết' kèm ngày hẹn giữ khách tốt hơn 'chắc không sao'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba phần của một câu trả lời trung thực",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; các khối flow, scenario, aiLab, comparison, callout nối tiếp nhau không có heading nào nói chúng dẫn lập luận đi đâu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần soạn tin hỏi người có chuyên môn và phần báo lại khách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Kết luận bịa: AI không có hồ sơ thật và không được cập nhật quy định của bạn",
+      "loai": "bien-tap",
+      "vi_sao": "'không được cập nhật quy định của bạn' tối nghĩa (quy định không thuộc về người học); nhiễu options[2] 'AI luôn thận trọng' là khẳng định tuyệt đối bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "'...AI không có hồ sơ của căn nhà và không chắc nắm quy định đang hiệu lực'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] aiLab",
+      "ket_qua": "lech",
+      "ghi_chu": "Mô phỏng 8 tổ hợp bằng python3: tổ hợp role+facts tốt nhận phản hồi nói đã gửi họ tên, số giấy tờ."
+    },
+    {
+      "where": "sections[5] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Mọi nhánh tới kết thúc, không vòng lặp, có kết thúc good."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Phần hai: điều bạn chưa biết (tình trạng pháp lý). — Luật Kinh doanh bất động sản 2023 (hiệu lực từ 01/8/2024) có quy định môi giới phải cung cấp hồ sơ, thông tin về bất động sản mình môi giới và chịu trách nhiệm về thông tin đó không, và điều số mấy?",
+    "Anh sẽ hỏi bộ phận pháp chế của công ty — thông tin tranh chấp/thế chấp của một căn nhà ở Việt Nam hiện tra cứu chính thức ở đâu (văn phòng đăng ký đất đai, UBND cấp xã)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Công thức ba phần (điều biết, điều chưa biết, hỏi ai và khi nào) cụ thể, có câu mẫu dùng được ngay, và scenario cài đúng bẫy AI tự chèn câu 'đã xác nhận không có tranh chấp'.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng ý chính lặp ở năm trường và chỉ một heading nên bài đọc như một khung mẫu điền sẵn."
+}

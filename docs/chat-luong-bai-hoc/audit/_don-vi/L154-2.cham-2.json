@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "wifi-cham-do-modem-do-nha-mang-hay-do-may-ban",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 68.75,
+    "critical": false,
+    "ly_do_chinh": "Logic khoanh vùng theo chuỗi khúc đúng và có scenario/aiLab gắn mạch, nhưng quiz[2] và flow quy 'mọi thiết bị kể cả có dây đều chậm' thẳng cho modem/nhà mạng mà bỏ qua bộ phát (dây vẫn đi qua nó) và thiết bị khác chiếm băng thông; flow tên 'Ba phép thử' có bốn bước, chỉ một heading, feynman nằm trong mục gập, nhiều phương án nhiễu cường điệu ('hỏng vĩnh viễn', 'tắt bộ phát suốt ngày cho khỏe', 'mua máy mới')."
+  }
+]

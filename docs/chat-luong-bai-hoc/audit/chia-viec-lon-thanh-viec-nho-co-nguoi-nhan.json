@@ -1,0 +1,111 @@
+{
+  "slug": "chia-viec-lon-thanh-viec-nho-co-nguoi-nhan",
+  "id": 2041,
+  "unit": "L086-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Vì vậy hãy nhờ AI tách tới mức mỗi việc dưới hai ngày.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngưỡng 'dưới hai ngày' được dạy như luật tuyệt đối, không nói giới hạn: việc chờ bên ngoài (chủ nhà, nhà cung cấp, khách duyệt) có thời gian chờ dài không chia nhỏ được, và chia quá vụn làm tăng chi phí theo dõi. Người học áp máy móc sẽ băm cả các khoảng chờ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: ngưỡng là công sức của một người, khoảng chờ bên ngoài ghi thành mốc riêng; đây là quy ước thực hành, không phải chuẩn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10]",
+      "quote": "Bước 1 - Viết đích đến của việc lớn bằng một câu.",
+      "loai": "bien-tap",
+      "vi_sao": "List chép lại bốn bước của flow sections[6], diagram và summary.formula; đứng liền closing nên hai khối liệt kê đi liền nhau mà không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thay bằng paragraph thêm góc nhìn mới (vd. cách nhận ra phụ thuộc ẩn, hoặc việc nào được làm song song).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Sai chính tả vì phải viết \"gửi thư mời\" thành một từ ghép",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa, không ai nhầm lỗi thứ tự với lỗi chính tả; cùng 'Sai độ dài vì việc gửi thư mời chắc chắn dài hơn hai ngày' khiến câu chỉ còn hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Thiếu người nhận: cần gắn tên trước khi xét thứ tự'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Có, nhưng chỉ khi bạn đã đưa cho nó bảng lương của cả đội",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu; 'Không cần, vì việc nào không có người nhận thì tự có người làm' cũng gần vô nghĩa. Câu hỏi dễ đoán.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu như 'Có, để AI chia đều số việc cho mỗi người rồi bạn duyệt nhanh' - một cách làm người mới thật sự chọn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một việc kéo dài một tuần có thể trượt ba ngày mà không ai biết.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ nêu trong một đoạn; bài không giải thích vì sao phụ thuộc làm trễ lan sang việc sau (đường găng) hay cách nhận ra việc làm song song được, dù quiz[2] có phương án 'làm song song'.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau flow: một việc trễ đẩy mọi việc chờ nó; việc không chờ nhau thì chạy song song để rút ngắn tổng thời gian.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].responses[1].text",
+      "quote": "không có người nhận và không ghi việc nào chờ việc nào",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi bị chê vì 'không có người nhận', nhưng phản hồi tốt nhất (responses[0]) cũng không có người nhận và bài dạy chính người nhận là việc của bạn, không phải của AI.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế 'không có người nhận' khỏi lời chê.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Dòng đầu có động từ cụ thể, một người nhận và một hạn",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ sai khi ai đó sắp lại.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: '\"Chị Hoa gửi bảng giá...\" có...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Đổi số thứ tự thành 9 và 12 nhưng giữ nguyên ngày xong",
+      "loai": "bien-tap",
+      "vi_sao": "Câu khó hiểu: không rõ đổi số nào thành số nào.",
+      "nguon": null,
+      "de_xuat": "Viết 'Đổi nhãn số của hai việc cho nhau nhưng giữ nguyên ngày xong'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ chuyển văn phòng có lỗi phụ thuộc cụ thể (đóng gói trước khi chốt ngày) và kịch bản cho thấy hậu quả thật của việc giao mà không kiểm thứ tự.",
+  "giong_van": "Rõ, câu ngắn, giọng tự nhiên; cấu trúc gần như trùng khuôn với bài trước và ý 'AI chia, bạn kiểm' lặp ở whyItMatters, feynman, callout, closing."
+}

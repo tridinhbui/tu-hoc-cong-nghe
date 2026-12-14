@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "so-luong-bi-luu-thanh-chu-tim-o-tinh-tong-sai",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Khoá (phương án 1) vẫn bảo vệ được trong khuôn câu hỏi, vì đề cho sẵn rằng ô là chuỗi có dấu cách; phương án nhiễu về dấu chấm cũng vẫn sai nhờ chữ 'luôn'. Nhưng câu trong lời giải 'Dấu chấm ngăn hàng nghìn thuộc định dạng hiển thị' chỉ đúng khi bảng đặt vùng vi-VN và ô là số thật. Ở đây đề nói ô là CHỮ, nên dấu chấm là ký tự thật, không phải định dạng. Ở vùng en-US (máy ở VN rất hay để mặc định này), dấu '.' là dấu thập phân, nên '1.250.000' vẫn là chữ dù đã bỏ dấu cách. Vì vậy người học sẽ chẩn đoán sai. Phần CHAR(160) cũng đúng: dán từ email hay web thường mang dấu cách không ngắt, và TRIM không xoá được ký tự này. Tôi hạ xuống Medium vì bài đã có lưới an toàn: aiLab và flow bắt đếm lại số ô số, 'lọc ô chưa thành số và xem ký tự nào còn sót', và feedback có câu 'vẫn có thể bỏ sót ô có ký tự lạ'. Nhờ đó cách sửa sai vẫn bị lộ khi đếm lại, chứ không trôi qua im lặng. Còn ý 'Excel tự cắt dấu cách thường khi gõ' thì tôi không chạy Excel được để kiểm, nên không dùng làm căn cứ.",
+    "bang_chung": "Đề quiz[2]: ô \"1.250.000 \" bị coi là chữ, nên dấu chấm trong đó là ký tự chuỗi, không phải định dạng số. Với vùng en-US, dấu phân cách thập phân là '.', vậy chuỗi có hai dấu chấm không đọc thành số được. Theo trang hỗ trợ Microsoft về hàm TRIM, hàm này chỉ cắt ký tự 32, còn nbsp (160) không bị cắt. Bài chỉ dạy 'Bỏ dấu cách thừa và đổi sang số' (sections[4] flow bước 4), không nhắc tới vùng hay CHAR(160). Lưới an toàn có ở sections[5]/[6]: 'lọc ô chưa thành số và xem ký tự nào còn sót'."
+  },
+  {
+    "slug": "du-an-nho-don-mot-tep-khach-hang-thanh-bang-dung-duoc",
+    "where": "quiz[2].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Thân bài không mâu thuẫn với quiz. Quiz thêm một dữ kiện mà thân bài không bàn tới: hai dòng KHÁC địa chỉ. Dù đúng là cùng một người, xoá bừa một dòng vẫn làm mất thông tin, vì phải có người chọn địa chỉ nào còn đúng, tức là một quyết định gộp. Vậy 'xoá một dòng vì cùng tên cùng số' vẫn sai, kể cả khi theo tiêu chí trùng của thân bài. Scenario sections[8] cũng không phải xoá tự động: nhánh tốt đi qua bước 'Xem các dòng này, phân loại trùng thật và khác người rồi quyết' trước, rồi mới xoá 40 dòng. Tức là xem tay xong mới xoá, khớp với khoá của quiz. List sections[4] chỉ nói tiêu chí để so trùng, không nói dòng nào trùng cả hai trường thì xoá ngay. Chỗ đáng sửa duy nhất là nhỏ: thân bài có thể nói rõ dòng trùng nhưng lệch trường khác thì cũng đưa ra xem tay.",
+    "bang_chung": "sections[4] list: 'Lượt 4 - trùng: so tên và số điện thoại; dòng cùng tên khác số để xem tay', chỉ nêu tiêu chí so. sections[8] s1 -> lựa chọn 'Xem các dòng này, phân loại...' -> s2 -> rồi mới 'Xoá 40 dòng trùng thật'. Đề quiz[2] có thêm 'khác địa chỉ', là trường lệch mà thân bài không đề cập."
+  },
+  {
+    "slug": "du-an-nho-don-mot-tep-khach-hang-thanh-bang-dung-duoc",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phép tính sai thật. Từ 300 xuống 120 là giảm 60%, nhưng từ 120 xuống 60 là giảm đúng 50%, không phải 'hơn một nửa'. Lượt đầu cũng không có số ban đầu để tính (tệp có 500 dòng, nhưng không biết bao nhiêu dòng lỗi). Tuy vậy lỗi không làm đổi khoá, và kết luận về xu hướng (lỗi giảm dần, nhóm khó còn lại) vẫn đúng. Phương án nhiễu options[2] lặp lại tiền đề sai, nhưng nó sai vì vế 'xong hẳn', nên vẫn là phương án nhiễu hợp lệ. Đây là sai số học trong lời giải, đáng sửa ('giảm ít nhất một nửa'), nhưng mức High là thổi phồng.",
+    "bang_chung": "python3: (300-120)/300 = 0.6; (120-60)/120 = 0.5, đúng một nửa chứ không phải hơn. Lời giải viết: 'Mỗi lượt giảm hơn một nửa'."
+  }
+]

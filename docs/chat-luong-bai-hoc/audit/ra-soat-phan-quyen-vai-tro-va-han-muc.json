@@ -1,0 +1,168 @@
+{
+  "slug": "ra-soat-phan-quyen-vai-tro-va-han-muc",
+  "id": 1402,
+  "unit": "L052-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia đều tốt và đều dựa vào việc có người nhớ quay lại.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Quyền tạm thời nên được cấp thế nào?\" không giới hạn, trong khi lời giải nhận ba phương án kia (phê duyệt hai người, ghi lý do, giới hạn phạm vi) đều tốt - người hiểu bài bảo vệ được cả ba, nhất là giới hạn phạm vi.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Điều gì khiến quyền tạm không trở thành quyền vĩnh viễn?\" hoặc thay ba nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lựa chọn kia đều đáng kiểm",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Điều gì nên kiểm khi rà soát\" không giới hạn, lời giải tự nhận ba nhiễu đều đáng kiểm - ba nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Điểm nào là lỗ hổng thật chứ không chỉ là chất lượng quản lý?\" hoặc viết nhiễu sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Điều gì nên kiểm khi rà soát một hệ thống phân quyền?",
+      "loai": "quiz",
+      "vi_sao": "Đáp án (phép kiểm quyền ở máy chủ hay chỉ ẩn nút) chỉ được dạy trong closing và keyTakeaways; thân bài không có heading, paragraph hay ví dụ nào về kiểm quyền phía máy chủ.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài (vd. ngay sau \"Hai quyết định thiết kế\") về kiểm quyền ở máy chủ, có ví dụ gọi thẳng API khi nút đã ẩn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì số lượng vai trò ít hơn nhiều so với số lượng quyền nên dễ quản lý hơn",
+      "loai": "quiz",
+      "vi_sao": "Đây chính là lý do kinh điển của RBAC (giảm số liên kết người-quyền cần quản trị), không phải một sai lầm; phương án [1] (vai trò dễ hiểu khi phê duyệt) cũng là lợi ích thật. Câu \"Vì sao nên tách\" không giới hạn nên có ít nhất một nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Vì gán quyền qua vai trò thì không cần rà soát định kỳ nữa\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều góp phần nhưng chúng là lý do phụ.",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu hỏi \"Vì sao...\" không giới hạn \"chủ yếu\", và lời giải tự nhận ba nhiễu đều góp phần - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm \"chủ yếu\" vào câu hỏi, hoặc viết nhiễu sai thật (vd. \"vì hệ thống tự cấp thêm quyền theo thâm niên\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.dulieu.text",
+      "quote": "hai mươi tám người trả lời không cần, mười ba người nói vẫn cần",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn số trong chính tình huống: hệ thống chỉ có \"ba mươi người\", nhưng 28 + 13 = 41 người trả lời. Ý muốn nói là 41 quyền (28 quyền bị nhận là không cần, 13 quyền vẫn cần), như nút \"hethan\" viết \"Hai mươi tám quyền\".",
+      "nguon": null,
+      "de_xuat": "Viết \"hai mươi tám quyền được trả lời là không cần, mười ba quyền vẫn được giữ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì người tấn công dùng được đúng những gì tài khoản đó dùng được, không hơn",
+      "loai": "ky-thuat",
+      "vi_sao": "\"không hơn\" sai khi quyền thừa gồm quyền quản trị quyền - leo thang đặc quyền là con đường kinh điển; nhiễu [3] \"tự cấp thêm quyền cho tài khoản khác\" vì thế đúng trong nhiều hệ thống thật.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"không hơn\", hoặc viết đáp án thành \"Vì người tấn công kế thừa mọi quyền của tài khoản, kể cả quyền không ai dùng\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì người quản lý thường không nắm được chi tiết công việc hằng ngày của nhân viên",
+      "loai": "quiz",
+      "vi_sao": "Thiếu ngữ cảnh của người duyệt là lý do được nêu phổ biến cho việc duyệt quyền thành đóng dấu chiếu lệ; lời giải gạt đi bằng \"không phải thiếu thông tin\" mà thân bài không lập luận vì sao.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành điều sai hẳn, hoặc thêm vào thân bài một câu vì sao có đủ thông tin người quản lý vẫn trả lời có.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Hai việc sau là cải thiện cho DÒNG CHẢY mới",
+      "loai": "dap-an",
+      "vi_sao": "Gọi phương án theo vị trí, và theo thứ tự hiện tại \"hai việc sau\" là bảng hỏi quản lý và quy trình phê duyệt - bảng hỏi không phải cải thiện cho dòng chảy mới (nó chính là cách rà soát bài đã bác). Lời giải không nói gì về phương án bảng hỏi.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Siết phê duyệt và thu hẹp định nghĩa vai trò chỉ chặn quyền mới; bảng hỏi thì luôn nhận câu có\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Quyền chỉ tăng lên nếu không ai chủ động lấy bớt đi, và không ai chủ động cả.",
+      "loai": "bien-tap",
+      "vi_sao": "subtitle trùng nguyên văn summary.keyIdea; lead chép whyItMatters; summary.action chép practicePrompt.options[0] và application.message; callout chép lại realWorldExample và quiz[0].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.thuhoi.text",
+      "quote": "chỉ dùng mỗi quý một lần nên chưa xuất hiện trong dữ liệu chín mươi ngày",
+      "loai": "su-pham",
+      "vi_sao": "Giới hạn quan trọng nhất của phương pháp (cửa sổ 90 ngày bỏ sót quyền dùng theo quý/năm) chỉ xuất hiện trong một nhánh xấu của tình huống, thân bài không nói; và một quý dài khoảng 90-92 ngày nên quyền dùng mỗi quý thường vẫn rơi vào cửa sổ - ví dụ \"theo năm\" sẽ chặt hơn.",
+      "nguon": null,
+      "de_xuat": "Thêm vào callout \"Đảo ngược gánh nặng chứng minh\" một câu về quyền theo chu kỳ dài; đổi ví dụ thành quyền quyết toán năm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[1]",
+      "quote": "Quyền tạm phải có THỜI HẠN TỰ HẾT.",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ phổ biến bị dịch không kèm gốc: RBAC/role (\"vai trò\"), least privilege (không được gọi tên), privilege creep (\"quyền tích tụ\"), just-in-time/time-bound access (\"thời hạn tự hết\"), API (\"giao diện lập trình\"). Người học không tra được tài liệu ngoài.",
+      "nguon": null,
+      "de_xuat": "Nêu tên gốc lần đầu: least privilege, privilege creep, RBAC, access review, time-bound access.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] sim.mission",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã. Đã đọc lib/tools/api/engine.ts: /v1/admin/stats trả 401 khi không token và 403 \"requires role admin; you are customer\" khi đã đăng nhập - khớp mô tả; authVsPermission có trong mission-ids.json."
+    },
+    {
+      "where": "sections[8] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Đã duyệt mọi nút: start \"dau\" tới được cả 6 nút, mọi nhánh kết thúc bằng ending, không vòng lặp; một ending good."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đây là lý do giới hạn quyền là lớp phòng vệ hiệu quả nhất mà cũng ít được đầu tư nhất — khẳng định so sánh không có nguồn; cần dẫn số liệu (vd. báo cáo sự cố) hoặc hạ thành nhận định."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống rà soát quý có các nhánh sai đều là sai lầm thật (hỏi quản lý, thêm quy định, thu hồi hết) và kết quả nêu rõ hệ quả của từng cách.",
+  "giong_van": "Lập luận bất đối xứng động cơ rõ và có giọng, nhưng thân bài ngắn, heading một nửa là nhãn, và cùng vài câu lặp lại nguyên văn ở subtitle, summary, application, practicePrompt và closing."
+}

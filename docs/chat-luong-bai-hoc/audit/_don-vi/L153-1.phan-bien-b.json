@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "lam-mo-du-lieu-truoc-khi-dua-vao-ai-cong-thuc-lam-tay",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong lessons-data hiện tại đáp án đúng của quiz[1] đúng là ở index 0, nên trên trang bài học 'câu đầu' khớp. Nhưng câu hỏi này còn đi vào Thi vượt chặng: app/api/stage-exam/route.ts xáo lại thứ tự phương án mỗi lượt và trả kèm nguyên explanation, nên ở đó 'câu đầu' trỏ vào phương án ngẫu nhiên, thường là một phương án nhiễu. Ngoài ra vị trí index 0 do balanceLessonQuizzes quyết định lúc dựng, nên tác giả không kiểm soát được nó. Lỗi có thật, nhưng người học vẫn nhận ra đáp án qua nội dung các câu sau, và trên trang chính thì hiện không sai, nên hạ xuống Medium.",
+    "bang_chung": "lessons-data quiz[1].correct = 0. stage-exam/route.ts dòng 183-191: 'Reshuffle the options too' - order = shuffle(...); options: order.map(...); explanation: q.explanation. LessonRecallWidget và BossBattleModal (shuffleQuiz) cũng xáo."
+  },
+  {
+    "slug": "lam-mo-du-lieu-truoc-khi-dua-vao-ai-cong-thuc-lam-tay",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi đã đọc cả bài. Các phần sections, aiLab, scenario, realWorldExample và application chỉ nói về email/hợp đồng. Không phần nào nhắc tới bảng nhiều dòng, dòng mẫu hay công thức. Ý này chỉ xuất hiện ở keyTakeaways[3] ('Cần biết cấu trúc thì chỉ đưa vài dòng mẫu'), và vế 'nhờ AI viết công thức' thì không có ở đâu. Lời buộc đúng. Mức độ thấp hơn High vì đây là câu vận dụng có thể suy ra từ nguyên tắc chung (chỉ đưa những gì AI cần), và các phương án nhiễu vẫn loại được bằng lẽ thường.",
+    "bang_chung": "Đếm trong json.dumps(sections): 'mẫu'=0, 'công thức'=0, 'bảng'=0, 'dòng'=0, '200'=0."
+  },
+  {
+    "slug": "nhom-nho-bao-cao-thong-ke-khi-mot-o-chi-co-hai-nguoi",
+    "where": "sections[4].series[0].expr",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi đã tính lại công thức: với known=1 (giá trị mặc định) và x=2, biểu đồ cho 50%. Trong khi đó paragraph, feynman, quiz[1], aiLab và keyTakeaways[0] đều dạy rằng ở ô 2 người, ai biết một người (chính mình) sẽ tính ra người kia chính xác. Nói chung khi x - known <= 1 thì phải ra 100%, còn công thức cho known/(known+1). Vậy hình dạng đường vẽ mâu thuẫn với chính cơ chế của bài, đúng ở trường hợp mặc định mà bài nhấn mạnh. Lỗi có thật. Tôi hạ xuống Medium vì đây là khối minh hoạ không chấm điểm, và caption đã ghi rõ công thức là giả định.",
+    "bang_chung": "node: known=1 -> x=1:100 x=2:50 x=3:33; known=2 -> x=3:67; known=3 -> x=4:75. Paragraph: 'Một ô có 2 người thì mỗi người tính được người kia.'"
+  }
+]

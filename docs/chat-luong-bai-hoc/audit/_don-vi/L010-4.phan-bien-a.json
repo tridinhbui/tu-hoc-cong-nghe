@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "tong-on-chang-hieu-nang",
+    "where": "sections[8].lines[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài có id 160, là bài cuối Chặng 7 'Hiệu năng: đo và tối ưu' (days 141-160) của track professional. Chặng kế tiếp trong lib/track-stages.ts là Chặng 8 'Độ tin cậy và quản trị sự cố' (days 161-180), hai phần 'SLO, ngân sách lỗi và dự phòng' và 'Đo lường sự cố và các mô hình trực'. Bài 161-165 là do-tin-cay-do-bang-gi, sli-slo-va-sla, ngan-sach-loi, bon-chi-so-vang, canh-bao-cai-gi... Không bài nào nói về 'cách hệ thống được xây để nhiều người cùng làm việc trên đó'. Câu nối chặng sai thật. Tôi hạ xuống Medium: đây là một câu chuyển tiếp ở phần closing, không làm sai đáp án hay điểm số nào, người học chỉ bị hứa nhầm chủ đề.",
+    "bang_chung": "lib/track-stages.ts dòng 1048-1050: label 'Chặng 8', name 'Độ tin cậy và quản trị sự cố', days [161, 180]. Bài 160 nằm ở Chặng 7, days [141, 160] (dòng 1038-1040). lib/lessons-data: id 161 = do-tin-cay-do-bang-gi 'Độ tin cậy đo bằng gì'."
+  },
+  {
+    "slug": "tong-on-chang-hieu-nang",
+    "where": "quiz[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần sự thật hẹp thì đúng: ngoài quiz, bài không có chữ nào về 'hàng đợi', 'thời gian chờ', 'giới hạn' hay 'chịu tải' (đếm trên mọi trường trừ quiz đều ra 0). Nhưng lời buộc nói bài 'bỏ trọn nửa sau của chặng' thì sai. Thân bài có nhắc gộp lô (bài 151), tranh chấp (bài 153) và bước dừng (bài 158), và cả ba đều thuộc phần 'Thông lượng, quá tải và điểm dừng' (days 151-160). Thứ hai, đây là bài tổng ôn của chặng, nên quiz được phép hỏi lại nội dung đã dạy trong chặng. Đáp án 'giới hạn cho hàng đợi và thời gian chờ ở mọi ranh giới' được dạy gần như nguyên văn ở bài 154 ap-luc-nguoc, và explanation của câu hỏi tự giải thích lý do. Người học xong chặng trả lời được, và câu này cũng không mâu thuẫn với bài nào. Cùng lắm đây là một khoảng trống nhỏ: phần tóm tắt không có áp lực ngược và kiểm thử tải. Không phải lỗi High.",
+    "bang_chung": "Đếm trên JSON bài học sau khi bỏ quiz: 'hàng đợi' 0, 'thời gian chờ' 0, 'giới hạn' 0; 'lô' 4, 'tranh chấp' 3, 'dừng' 9. ap-luc-nguoc.json, sections list: 'Hàng đợi có giới hạn: khi đầy thì từ chối ngay' / 'Thời gian chờ ở mọi ranh giới'."
+  }
+]

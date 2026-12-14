@@ -1,0 +1,136 @@
+{
+  "slug": "ai-loc-cv-va-thien-lech-ban-khong-thay",
+  "id": 2005,
+  "unit": "L082-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Số năm làm đúng vị trí đang tuyển dụng",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi là \"thông tin nào có thể vô tình thay cho tuổi\" — số năm kinh nghiệm cũng là đại lượng thay cho tuổi (20 năm kinh nghiệm thì gần như chắc trên 40 tuổi; ngưỡng/trần số năm kinh nghiệm là dạng phân biệt tuổi gián tiếp kinh điển). Lời giải lập luận \"gắn thẳng với việc\" là trả lời câu khác (có nên giữ không), không phải câu được hỏi; nhiễu này cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi phương án thành thứ thật sự không mang thông tin tuổi (ví dụ phần mềm đã dùng, đã có sẵn) hoặc đổi câu hỏi thành \"thông tin nào thay cho tuổi mà không gắn với việc\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Nó học từ hồ sơ trước kia, nên bắt chước thói quen chọn người cũ",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy nguồn gốc thiên lệch duy nhất là \"học từ hồ sơ những người đã được nhận\" (explanation câu mở đầu, feynman, quiz[0]); đúng với mô hình chấm được huấn luyện trên dữ liệu tuyển dụng của công ty (như ví dụ Amazon), nhưng người học thực hành với \"công cụ AI công ty cho phép\" theo prompt — một mô hình ngôn ngữ tổng quát chưa từng thấy hồ sơ của công ty, thiên lệch của nó đến từ văn bản huấn luyện chung. Người học có thể suy sai: \"công ty mình tuyển đa dạng nên AI không lệch\".",
+      "nguon": null,
+      "de_xuat": "Thêm một câu phân biệt hai loại: công cụ học từ hồ sơ nội bộ, và chatbot học từ văn bản chung trên mạng — cả hai đều mang thiên lệch, và phép thử đổi một thông tin dùng được cho cả hai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Đó là 'thông tin thay thế': AI không thấy chữ 'tuổi' nhưng vẫn phân biệt qua nó.",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm thông tin thay thế (proxy) được quiz hỏi nhưng thân bài không dạy: các khối chỉ dùng \"năm tốt nghiệp\" làm chi tiết để đổi; giải thích vì sao nó thay cho tuổi chỉ có ở keyTakeaways[3] và trong chính lời giải này.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn (hoặc một dòng trong comparison) giải thích thông tin thay thế: năm tốt nghiệp, khu vực sống, tên trường mang theo tuổi/xuất thân dù không ghi trực tiếp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "học từ hồ sơ những người được nhận trong nhiều năm. Vì số người được nhận phần lớn là nam",
+      "loai": "nguon",
+      "vi_sao": "Theo trí nhớ của tôi, bài Reuters (10/2018) viết mô hình học từ các hồ sơ đã NỘP vào Amazon trong 10 năm, phần lớn đến từ nam giới — không phải hồ sơ \"người được nhận\". Chi tiết lệch này củng cố đúng cách hiểu đơn giản hoá ở quiz[0].",
+      "nguon": null,
+      "de_xuat": "Tra lại bài Reuters và sửa thành \"học từ hồ sơ nộp vào trong mười năm, phần lớn từ nam giới\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Trưởng phòng, vì chỉ trưởng phòng ký duyệt kết quả cuối",
+      "loai": "quiz",
+      "vi_sao": "Trách nhiệm (đặc biệt pháp lý) thuộc về doanh nghiệp tuyển dụng và người ra quyết định cuối, nên nhiễu \"trưởng phòng ký duyệt\" bảo vệ được một phần; ý \"người làm tuyển dụng chịu trách nhiệm\" chỉ có ở closing và keyTakeaways, thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"ai không thể đẩy trách nhiệm cho máy\" hoặc viết đáp án \"người dùng công cụ để lọc, không phải nhà cung cấp hay máy\"; thêm một câu về trách nhiệm vào thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].segments[1].text",
+      "quote": "Nam chiếm 60% số CV, nên top 10 lẽ ra có khoảng 6 nam; 8 nam là cao hơn mức đó.",
+      "loai": "su-pham",
+      "vi_sao": "Câu được đánh là đúng nhưng bỏ lỡ chính điều bài cần dạy: nếu chọn ngẫu nhiên 10 trong 30 nam/20 nữ, xác suất có từ 8 nam trở lên ≈ 0,14 (tính bằng phân phối siêu bội) — tức 8/10 tự nó chưa phải dấu hiệu mạnh, và đó là lý do phải làm phép thử đổi một thông tin.",
+      "nguon": null,
+      "de_xuat": "Thêm vào comparison hoặc paragraph: \"8/10 xảy ra ngẫu nhiên khoảng 1 lần trong 7, nên tỷ lệ ở nhóm đầu chỉ là lý do để thử, không phải bằng chứng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[2].detail",
+      "quote": "Chạy cùng một CV hai lần với cùng prompt.",
+      "loai": "su-pham",
+      "vi_sao": "Phép thử thiếu các điều kiện làm nó sạch: hai bản phải chạy ở phiên riêng (cùng một cuộc trò chuyện thì mô hình thấy cả hai và có thể tự cân bằng), vị trí trong danh sách 50 hồ sơ cũng làm điểm đổi; hai lần chạy là quá ít để ước lượng nhiễu.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout \"Bẫy\" trong thân bài: chạy mỗi bản ở phiên mới, giữ nguyên vị trí, đo nhiễu bằng ba tới năm lần chạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "chỉ là lệch có ghi số thập phân",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ ngay trước đó là \"điểm 82\" — không có số thập phân; hình ảnh không khớp.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"chỉ là lệch có kèm con số\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].label",
+      "quote": "Nhớ",
+      "loai": "bien-tap",
+      "vi_sao": "Callout duy nhất có nhãn chung chung và nói về pháp lý, trong khi bài không có callout \"Sai lầm thường gặp\" cho quy trình thử.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành mệnh đề, và thêm callout sai lầm thường gặp cho phép thử.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] aiLab segments[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 30/50 = 60%, kỳ vọng 6/10 nam đúng; P(>=8 nam trong top 10 | chọn ngẫu nhiên) = 0,139 bằng python (comb)."
+    },
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise/chart hay mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Amazon thử công cụ chấm hồ sơ \"học từ hồ sơ những người được nhận trong nhiều năm\" — bài Reuters 10/2018 nói hồ sơ được nhận hay hồ sơ đã nộp trong 10 năm?",
+    "Theo tường thuật, công ty đã bỏ công cụ đó — Reuters/Amazon nói rõ công cụ có từng được dùng để đánh giá ứng viên thật không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép thử đổi một thông tin được dạy có quy trình thật: đo nhiễu trước, so từng cặp, lặp ở nhiều cặp, và aiLab bắt đúng các câu AI suy quá tay hoặc bịa nguyên nhân.",
+  "giong_van": "Câu ngắn, tình huống thứ Hai với 50 hồ sơ gần gũi; heading vẫn là nhãn (\"Vấn đề:…\") và callout \"Nhớ\" chung chung."
+}

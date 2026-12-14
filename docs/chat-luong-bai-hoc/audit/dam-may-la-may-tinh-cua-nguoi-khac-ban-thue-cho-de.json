@@ -1,0 +1,114 @@
+{
+  "slug": "dam-may-la-may-tinh-cua-nguoi-khac-ban-thue-cho-de",
+  "id": 2730,
+  "unit": "L155-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[1].rows[1][1]",
+      "quote": "Bạn cầm chìa, chủ kho không tự ý mở",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép ví von và keyTakeaways[3] (\"Quyền mở tệp do bạn và công ty đặt, không phải nhà cung cấp\") ngầm nói nhà cung cấp không đọc được tệp. Với kho trực tuyến thông thường, dữ liệu được mã hoá bằng khoá do nhà cung cấp giữ: hệ thống của họ quét tệp, và họ có thể truy cập theo yêu cầu pháp lý. Bài không nêu giới hạn này của mô hình đơn giản hoá, nên người học có thể đưa tài liệu rất nhạy cảm lên với niềm tin sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn trong thân bài: nhà cung cấp về kỹ thuật vẫn truy cập được dữ liệu (trừ khi dùng mã hoá đầu cuối), nên tài liệu nhạy cảm theo quy định của công ty.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài này cho bạn cách trả lời bằng một ví dụ ai cũng hiểu: gửi kho.",
+      "loai": "su-pham",
+      "vi_sao": "Lead hứa ví dụ gửi kho, nhưng ví dụ đó nằm trọn trong khối feynman, vốn bị gập vào \"Học sâu hơn\" ở cuối trang. Phần lớn người học đọc lead rồi gặp heading \"Đồ ở kho, nhưng chìa ở tay bạn\" mà chưa thấy phép ví von được giới thiệu.",
+      "nguon": null,
+      "de_xuat": "Đưa một đoạn paragraph ngắn nêu phép ví von gửi kho lên ngay sau lead, để feynman là phần đào sâu chứ không phải nơi duy nhất có trực giác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "vì bản chính ở kho chứ không ở từng máy",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: vì sao laptop hỏng mà tệp không mất (nhà cung cấp giữ nhiều bản trên nhiều ổ đĩa), và ứng dụng đồng bộ trên máy vẫn giữ bản sao cục bộ — chính điều làm phương án \"vẫn nằm trên laptop\" nghe hợp lý. Bài chỉ có một paragraph cơ chế, mức T2 = 2.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn giải thích đồng bộ và bản sao: kho giữ bản chính nhiều nơi, máy bạn giữ bản đồng bộ, xoá ở một nơi thì xoá theo ở mọi nơi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "thời gian khôi phục thường có hạn",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi và lời giải dựa vào ý thùng rác/khôi phục có thời hạn, nhưng thân bài chỉ nói \"Xoá nhầm thì báo sớm, đừng đợi\" (list) mà không dạy vì sao phải sớm. Lời giải dạy khái niệm thay cho thân bài.",
+      "nguon": null,
+      "de_xuat": "Trong thân bài, giải thích ngắn: tệp xoá vào thùng rác và chỉ khôi phục được trong một thời hạn, và việc xoá được đồng bộ ngay cho mọi người dùng chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Trong không khí, truyền bằng sóng và không nằm trong máy nào cả",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, loại ngay khi đọc; cùng kiểu với quiz[1].options[2] \"Phải mua lại tệp từ nhà cung cấp vì họ giữ bản quyền tệp\" và quiz[2].options[3] \"Đợi vài tuần xem thư mục có tự xuất hiện lại hay không\". Câu quiz[0] lại là câu định nghĩa trùng câu mở đầu. Vi phạm AGENTS.md luật 3–4 về tinh thần.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hiểu nhầm thật, ví dụ \"Chỉ nằm trên máy tôi; ứng dụng đồng bộ chỉ là bản sao lưu\" hoặc \"Xoá trên laptop thì bản trên kho vẫn còn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[3]",
+      "quote": "Xoá nhầm thì báo sớm, đừng đợi.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối closing, không có paragraph nối (luật hình dạng 1). Cả bài chỉ có một heading, nên đọc riêng heading không ra dàn ý lập luận; aiLab, callout, scenario, list nối nhau không lời dẫn.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước scenario và trước list (vd. \"Phần lớn sự cố là thao tác của người dùng\"), và một paragraph nối list với closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Đám mây là kho thuê có địa chỉ thật, không phải thứ vô hình.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea (\"Đám mây là căn kho thuê có địa chỉ thật\"), keyTakeaways[0] và oneLiner của feynman; closing không thêm góc nhìn mới (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing theo một góc mới, ví dụ hệ quả: nhà cung cấp lo máy, còn mọi sự cố thường gặp đều nằm ở phần bạn giữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bạn mở từ laptop, điện thoại hay máy ở quán đều thấy cùng một bản",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong chặng về an toàn tài khoản, bài nêu việc đăng nhập kho từ máy ở quán như điều bình thường, không cảnh báo về máy công cộng (phiên đăng nhập còn lại, phần mềm ghi phím).",
+      "nguon": null,
+      "de_xuat": "Bỏ \"máy ở quán\" hoặc thêm vế \"nhớ đăng xuất, tránh máy công cộng với tài khoản công việc\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Phần lớn sự cố mà người đi làm gặp với kho trực tuyến là chia sẻ nhầm hoặc xoá nhầm, hiếm khi là lỗi của nhà cung cấp. — cần số liệu nguồn cho khẳng định tỷ lệ này",
+    "Nó không tự giới hạn trong công ty, không tự hết hạn và không cấm chuyển tiếp trừ khi bạn đặt thêm. — một số kho (OneDrive/SharePoint, Google Workspace) cho quản trị viên đặt hạn mặc định hoặc giới hạn đường dẫn trong tổ chức; cần kiểm tra cách nói \"không tự hết hạn\" có còn đúng phổ biến không"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu hỏi tình huống bám sát việc người đi làm thật sự gặp (laptop hỏng, xoá nhầm, chia sẻ bằng đường dẫn) và scenario có nhánh hậu quả rõ ràng.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ một heading và cùng câu \"kho thuê có địa chỉ thật, chìa ở tay bạn\" lặp ở năm trường."
+}

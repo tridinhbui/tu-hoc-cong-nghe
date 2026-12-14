@@ -1,0 +1,33 @@
+{
+  "unit": "L143-1",
+  "claims": [
+    {
+      "slug": "dat-cau-bot-khong-biet-thi-noi-khong-biet",
+      "where": "lib/lessons-data/dat-cau-bot-khong-biet-thi-noi-khong-biet.json > explanation (câu thứ 2)",
+      "quote": "Nếu không được dặn, nó hiếm khi tự nhận là không biết; nó sẽ bịa một loại bánh hoặc một thành phần nghe thật.",
+      "claim": "Mô hình trợ lý phổ biến (11/2026), có tài liệu shop trong ngữ cảnh mà không có câu dặn riêng, hiếm khi tự nói 'không thấy thông tin' và thường bịa.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+          "trich": "Explicitly give Claude permission to admit uncertainty. This technique can drastically reduce false information."
+        },
+        {
+          "url": "https://openai.com/index/why-language-models-hallucinate/",
+          "trich": "reward guessing over acknowledging uncertainty"
+        },
+        {
+          "url": "https://openai.com/index/why-language-models-hallucinate/",
+          "trich": "SimpleQA: gpt-5-thinking-mini abstained 52%, o4-mini only 1% (diễn giải)"
+        },
+        {
+          "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+          "trich": "default circuit leads the model to say it has insufficient information (diễn giải)"
+        }
+      ],
+      "de_xuat": "Giữ lời khuyên cốt lõi (dặn rõ + câu thoát) vì tài liệu chính thức xác nhận nó giảm bịa mạnh. Làm mềm chữ 'hiếm khi': ví dụ 'Nếu không được dặn, nó có thể đoán một câu nghe thật thay vì nhận là không biết, nhất là khi câu hỏi gần với thứ có trong tài liệu.' Cân nhắc sửa luôn sections[4] ('Bot không có cảm giác thiếu thông tin như người'), vì nghiên cứu diễn giải của Anthropic mô tả một mạch mặc định 'không đủ thông tin để trả lời'.",
+      "ghi_chu": "Nguồn chính thức ủng hộ phần hướng dẫn (cho phép nói 'không biết' và giới hạn vào tài liệu giảm bịa đáng kể; huấn luyện/đánh giá thưởng việc đoán) nhưng không đo trực tiếp tần suất tự nhận 'không biết' trong kịch bản có tài liệu shop. Dữ liệu chính thức hiện có còn nghiêng về phía khẳng định bị nói quá đối với mô hình đời mới: trên SimpleQA (không có tài liệu, không dặn riêng) gpt-5-thinking-mini từ chối trả lời 52% số câu; Anthropic thấy mặc định nội tại của Claude là từ chối khi không nhận ra thực thể. Mô hình đời cũ/rẻ (o4-mini 1%) thì đúng là hay đoán. Vì không có nguồn đo đúng kịch bản 11/2026 nên không kết luận 'sai'. Lượt tìm kiếm web đã hết hạn mức trong lượt này; kết luận dựa trên 3 trang chính thức mở trực tiếp bằng WebFetch."
+    }
+  ]
+}

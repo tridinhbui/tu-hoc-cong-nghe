@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "bieu-mau-dang-ky-hoi-dung-nhung-thu-can-va-bo-thu-tien-tay",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Đúng và an toàn về nguyên tắc thu gọn dữ liệu, có scenario/aiLab sát việc thật, nhưng cơ chế chỉ nêu (vì sao dữ liệu thừa là rủi ro, mức thô nhất đủ dùng chỉ có trong một ý list), chỉ hai heading với list→comparison→callout liền nhau, và câu 'để làm việc gì, ngay bây giờ' lặp nguyên văn ở explanation, keyTakeaways, closing; quiz[0] gần trùng câu mở đầu, nhiều nhiễu yếu dễ loại, và aiLab coi ô điện thoại không bắt buộc là hợp lý trong khi summary.commonMistake chê 'để trường không bắt buộc mà vẫn thu'."
+  }
+]

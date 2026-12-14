@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "dataframe-bang-du-lieu-trong-code",
+    "where": "sections[4].solution",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn có thật. whyItMatters gọi vòng lặp duyệt từng dòng là lỗi điển hình của người chuyển từ Excel. summary.keyIdea dặn chỉ dùng vòng lặp khi không còn cách khác, summary.action bảo dừng lại trước khi viết vòng lặp, quiz[0] nói vòng lặp nên là lựa chọn cuối cùng. Thế mà khối thực hành duy nhất (sections[4]) dùng list dict với for/continue cho cả starter lẫn solution. Không có dòng nào thừa nhận đây là bản đơn giản hoá, không có DataFrame thật và không có phép toán theo cột nào trong toàn bài. Hạ từ High xuống Medium vì đáp án vẫn đúng (150/120), và mục tiêu bài tập là 'lọc trước, gom nhóm sau' cũng đúng với bài và với flow ở sections[5]. Không ai bị chấm sai, chỉ là bài luyện ngược thói quen mà bài dạy bỏ.",
+    "bang_chung": "Đã chạy solution bằng python3 -I: 'Hà Nội 150 / Đà Nẵng 120', khớp expectedOutput. Starter in 'Hà Nội 230 / Đà Nẵng 160' nên không tự qua. Solution chứa 'for d in don_hang:' + 'if d[\"trang_thai\"] != \"paid\": continue'. whyItMatters: 'viết vòng lặp duyệt từng dòng... chậm hàng chục lần'. summary.keyIdea: 'chỉ dùng vòng lặp khi thật sự không còn cách khác'."
+  },
+  {
+    "slug": "lam-sach-du-lieu-va-cai-gia-cua-du-lieu-ban",
+    "where": "quiz[1].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi bám đúng câu hỏi chẩn đoán mà thân bài gắn cho dạng 'Trùng' trong conceptTable sections[2]. Bảng ấy có phụ đề 'Mỗi dạng có một câu hỏi phải trả lời trước khi động tay vào', và câu hỏi cho dạng Trùng là trùng gốc hay do phép ghép. Phương án sao lưu là việc vệ sinh chung cho mọi thao tác xoá, không phải phép kiểm tra về các dòng trùng, và thân bài không dạy nó ở đâu cả. Theo chính quy trình bài dạy (quiz[3], aiLab sections[10]: ghi lại các bước, không sửa dữ liệu gốc), việc xoá diễn ra trong chuỗi xử lý chứ dữ liệu gốc không bị đụng, nên 'đã sao lưu chưa' không phải điều cần kiểm. Câu này là dạng một đáp án đúng nhất, và đáp án được chọn là đáp án riêng của bài. Bản EN nhắc 'sensible housekeeping' là để bác phương án này một cách có chủ đích: nó nói luôn rằng sao lưu không trả lời câu hỏi các dòng ấy có nên tồn tại hay không. Rủi ro còn lại rất nhỏ: một người học cẩn thận có thể bị phương án này hút. Mức Low.",
+    "bang_chung": "sections[2] concepts 'Trùng': 'trùng trong dữ liệu gốc, hay do phép ghép nhân bản ra?'. EN explanation: 'a backup is sensible housekeeping but it does not answer the question'. Lesson không có từ 'sao lưu'/'backup' ngoài quiz[1].options[3] (grep)."
+  }
+]

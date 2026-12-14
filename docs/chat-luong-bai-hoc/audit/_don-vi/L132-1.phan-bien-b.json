@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "ai-tom-tat-thay-nguoi-doc-dai",
+    "where": "quiz[4].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi là dạng chọn phương án tốt nhất: 'Điều gì cho thấy một câu có thể do AI bịa?'. Phương án được chấm (không tìm được câu tương ứng trong bản gốc) là bằng chứng trực tiếp và là quy tắc trung tâm của bài (summary.formula, keyTakeaways[3]). 'Có con số cụ thể' chỉ là cờ báo cần đối chiếu, không phải dấu hiệu bịa: aiLab của chính bài có câu 'Khách Minh Phát cần 500 thùng hàng' mang con số cụ thể mà vẫn đúng. Người hiểu bài phân biệt được 'cần kiểm' với 'cho thấy bịa'. Phương án này còn kèm 'đúng định dạng ngày', là đặc điểm hình thức chẳng nói gì về độ đúng. Lời buộc đòi lời giải phải thêm '(nhưng cần đối chiếu)', nhưng lời giải đã có đúng cụm đó: 'Con số cụ thể chưa chắc sai (nhưng cần đối chiếu)'. Còn một độ căng nhỏ về chữ với summary.commonMistake, nên ghi Low nếu muốn làm rõ hơn (ví dụ hỏi 'dấu hiệu RÕ NHẤT').",
+    "bang_chung": "lib/lessons-data/ai-tom-tat-thay-nguoi-doc-dai.json: quiz[4].explanation có 'Con số cụ thể chưa chắc sai (nhưng cần đối chiếu)'; sections[6].segments[0] 'Khách Minh Phát cần 500 thùng hàng.' không có trường error (câu đúng dù có con số)."
+  },
+  {
+    "slug": "ai-tom-tat-thay-nguoi-doc-dai",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Khi chuỗi dài, tin ở đầu dễ bị bỏ sót' là một khái quát về hành vi mô hình, bài không nêu cơ chế nào (như công cụ cắt bớt tin cũ). Nó trái với kết quả đo đã công bố: với ngữ cảnh dài, phần đầu và phần cuối được dùng tốt nhất, phần giữa kém nhất. Có điều đáp án của quiz[2] vẫn đúng, vì đề đã cho sẵn tình huống 'AI chỉ nhắc năm tin cuối', nên 25 tin đầu bị sót là do chính đề cho. Lỗi chỉ nằm ở câu khái quát trong lời giải, cùng các câu lặp lại nó (sections[1].rows[2][2] 'Bỏ sót đầu chuỗi'). Lỗi này không làm chấm sai người học, nên là Medium chứ không phải High.",
+    "bang_chung": "https://arxiv.org/abs/2307.03172 — 'performance is often highest when relevant information occurs at the beginning or end'; https://aclanthology.org/2025.naacl-long.442/ (Wan và cộng sự, NAACL 2025): kết quả tóm tắt văn bản dài có dạng chữ U, nội dung ở giữa hay bị bỏ hoặc thuật sai."
+  },
+  {
+    "slug": "ai-tom-tat-thay-nguoi-doc-dai",
+    "where": "quiz[2].explanation (cùng tiền đề: quiz[2].options[0] là đáp án được chấm đúng; keyTakeaways[1]; sections[1].rows[2][2]; sections[5].items[1])",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nguồn được dẫn là có thật và nói đúng như lời buộc: kết quả có dạng chữ U, phần giữa dễ sót nhất, không nguồn nào xếp phần đầu là chỗ dễ sót nhất. Vậy lỗi ở lời giải và feynman sections[1].rows[2][2] là có thật. Nhưng lý do xếp High thì sai: quiz[2].options[0] không dựa vào tiền đề đó. Đề nói rõ 'AI chỉ nhắc năm tin cuối', nên điều khách nêu ở đầu chuỗi bị sót là hệ quả trực tiếp của đề, ai làm cũng ra cùng đáp án. Không nên viết lại options[0] thành 'tin ở giữa'. Làm vậy sẽ trái với đề (tin ở đầu cũng không được nhắc) và trái với realWorldExample (điều kiện nằm ở tin thứ hai). keyTakeaways[1] 'AI có THỂ bỏ sót điều ở đầu chuỗi' và sections[5].items[1] (nhờ AI liệt kê điều kiện nêu từ đầu chuỗi) vẫn đứng được, vì công cụ cắt bớt tin cũ hoặc tin sau đè lên tin trước là những chuyện có xảy ra. Chỉ cần sửa câu khái quát trong lời giải và ô feynman: hoặc nêu cơ chế, hoặc nói tin ở giữa và tin sớm đều có thể bị sót.",
+    "bang_chung": "quiz[2].question: 'Chuỗi thư có 30 tin, AI chỉ nhắc năm tin cuối.' Như vậy tin 1–25 bị bỏ là do đề cho, không phải suy từ nghiên cứu. https://arxiv.org/abs/2307.03172 — 'significantly degrades when models must access relevant information in the middle'."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "dat-ten-tieu-de-noi-luon-ket-luan-thay-vi-ten-bang",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong lib/lessons-data, options[0] là 'Biểu đồ số đơn hàng của toàn bộ công ty chúng ta' (tên bảng), đáp án đúng ở correct: 3. Lời giải mở bằng 'Câu đầu nói thẳng điều cần thấy' nên chỉ sai phương án. Quiz bài học không xáo lại (grep 'shuffle' không ra component quiz bài học), còn các chỗ có xáo như recall/exam thì 'câu đầu' càng vô nghĩa. Khoá đáp án vẫn đúng và câu thứ hai ('Ba câu còn lại đều là tên gọi') giúp người học tự suy ra, nên đây là lời giải gây rối chứ không phải chấm sai: Medium, không phải High.",
+    "bang_chung": "options[0]='Biểu đồ số đơn hàng của toàn bộ công ty chúng ta'; correct=3 -> 'Số đơn giảm 3 tuần liền, nhiều nhất ở Đà Nẵng'; explanation bắt đầu 'Câu đầu nói thẳng điều cần thấy và nơi tập trung.'"
+  },
+  {
+    "slug": "du-an-nho-mot-bieu-do-tu-bang-cua-ban-kem-mot-cau-ket-luan",
+    "where": "sections[8].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phản hồi dành cho prompt lắp đủ ba phần tốt đề xuất tiêu đề 'Phòng ban nào dùng ít phép nhất cần được nhắc sắp xếp nghỉ': không nêu phòng nào, không có số, có dạng câu hỏi/mô tả. Bài 4 (dat-ten-tieu-de...) dạy kết luận cần 'một động từ hoặc một so sánh' và 'Thêm con số hoặc phạm vi khi có'; ngay trong bài này, scenario dùng tiêu đề mẫu đúng là 'Phòng Kế toán dùng ít phép nhất'. AI đã có 6 số nên lẽ ra nêu được tên phòng. Câu 'Hãy đối chiếu tiêu đề với 6 số của bạn' không chỉ ra rằng tiêu đề chưa phải kết luận. Lỗi có thật nhưng nằm trong phản hồi minh hoạ của bài lắp prompt (thứ được chấm là prompt chứ không phải tiêu đề), nên Medium.",
+    "bang_chung": "dat-ten-tieu-de...: 'Kết luận thường có một động từ hoặc một so sánh: giảm, tăng, cao nhất'; sections[9].nodes.s1 của bài này: 'tiêu đề: Phòng Kế toán dùng ít phép nhất'"
+  },
+  {
+    "slug": "truc-tung-khong-bat-dau-tu-0-cot-cao-gap-ba-lan-that",
+    "where": "summary.formula",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "(lớn − nhỏ) ÷ nhỏ chỉ đúng nghĩa 'số lớn hơn số nhỏ bao nhiêu %'. Khi chuỗi giảm, mức thay đổi phải tính trên mốc so sánh (kỳ trước). Chính chart của bài dùng expr '(b - a) / a * 100', tức lấy cột thứ nhất làm mốc, nên bài tự mâu thuẫn khi b < a. application còn bảo người học áp công thức cho 'hai cột đầu và cuối' của biểu đồ thật, mà những biểu đồ này có thể đi xuống. Lời buộc phóng đại ở hai điểm: mọi ví dụ trong bài đều là đi lên (100 -> 110), nơi công thức cho đúng; và với chênh nhỏ thì sai lệch nhỏ (10% so với 9,1%). Nhưng với đợt giảm lớn thì sai lớn, nên đây là lỗi thật, mức Medium.",
+    "bang_chung": "110->100: (100−110)/110 = −9,09% còn công thức bài cho (110−100)/100 = 10%; 200->100: đúng là −50%, công thức bài cho 100%. Chart của bài: expr '(b - a) / a * 100'."
+  }
+]

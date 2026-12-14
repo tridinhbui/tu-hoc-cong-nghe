@@ -1,0 +1,158 @@
+{
+  "unit": "L073-1",
+  "ghi_chu_chung": "Ba bài là kỹ năng marketing chung với AI, gần như không có mức thuế, hạn mức, giá hay điều khoản pháp luật cụ thể. Ngân sách WebSearch của lượt đã cạn ngay từ truy vấn đầu, nên chỉ xác minh được những gì mở trực tiếp được bằng WebFetch (tài liệu Anthropic, trợ giúp OpenAI, newsroom Meta). Không mở được thuvienphapluat.vn (403) và vbpl.vn (trang tải động); các khẳng định pháp lý để ở chua-xac-minh, không hạ thành sai.",
+  "claims": [
+    {
+      "slug": "marketing-voi-ai-bat-dau-tu-dau",
+      "where": "quiz[3].explanation",
+      "quote": "Đăng một con số bịa là quảng cáo sai sự thật",
+      "claim": "Đăng con số khách hàng tự bịa trong bài quảng cáo là quảng cáo sai sự thật (theo pháp luật VN về quảng cáo/bảo vệ người tiêu dùng).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên; câu viết ở mức nguyên tắc, không trích điều luật cụ thể nên không có nguy cơ hết hạn. Nếu muốn dẫn luật, xác minh Luật Quảng cáo 16/2012/QH13 (và bản sửa đổi 2025 nếu có) trên vbpl.vn trước khi nêu số điều.",
+      "ghi_chu": "Không mở được thuvienphapluat.vn (403) hay vbpl.vn; hết ngân sách tìm kiếm. Theo hiểu biết sẵn có, Điều 8 Luật Quảng cáo 2012 cấm quảng cáo không đúng hoặc gây nhầm lẫn về chất lượng, số lượng — nhưng chưa đối chiếu nguồn trong lượt này."
+    },
+    {
+      "slug": "marketing-voi-ai-bat-dau-tu-dau",
+      "where": "openingOptions[1] (distractor)",
+      "quote": "Mạng xã hội tự động chặn mọi bài đăng do AI viết ra nên không ai thấy",
+      "claim": "Phương án sai: mạng xã hội không tự động chặn mọi bài do AI tạo.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+          "trich": "keep this content on our platforms ... informational labels and context"
+        }
+      ],
+      "de_xuat": "Giữ nguyên; việc dùng câu này làm phương án sai là đúng.",
+      "ghi_chu": "Meta gắn nhãn nội dung AI và để nguyên, chỉ gỡ khi vi phạm quy định khác. Nguồn nói về nội dung AI tạo/biến đổi (chủ yếu là hình ảnh, video), không nói riêng về chữ; dù vậy vẫn đủ để coi 'chặn mọi bài' là sai."
+    },
+    {
+      "slug": "marketing-voi-ai-bat-dau-tu-dau",
+      "where": "quiz[0].explanation",
+      "quote": "Tốc độ viết nháp là thế mạnh thật của AI: mười phiên bản tiêu đề trong vài giây.",
+      "claim": "Mô hình AI tạo được khoảng mười tiêu đề nháp trong vài giây.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên; mười tiêu đề ngắn chỉ vài trăm token, nên con số hợp lý với tốc độ sinh văn bản phổ biến.",
+      "ghi_chu": "Tốc độ phụ thuộc vào công cụ và độ tải; không có nguồn chính thức đo đúng tình huống này."
+    },
+    {
+      "slug": "marketing-voi-ai-bat-dau-tu-dau",
+      "where": "sections[5] callout + quiz[3].explanation",
+      "quote": "AI hay tự điền những con số nghe hợp lý, dù nó không biết số thật của bạn.",
+      "claim": "Mô hình ngôn ngữ có thể bịa ra con số nghe hợp lý (ảo giác).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Đây là hiện tượng ảo giác (hallucination) được thừa nhận rộng rãi; hết ngân sách tìm kiếm nên chưa gắn được nguồn chính thức trong lượt này."
+    },
+    {
+      "slug": "chan-dung-khach-hang-cho-ai",
+      "where": "quiz[4].explanation",
+      "quote": "việc chia sẻ nó mà không có sự đồng ý có thể vi phạm quy định về dữ liệu cá nhân",
+      "claim": "Chia sẻ thông tin cá nhân của khách (tên, số điện thoại, địa chỉ) cho công cụ AI mà không có sự đồng ý có thể vi phạm quy định bảo vệ dữ liệu cá nhân của VN.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên cách viết chung 'có thể vi phạm quy định về dữ liệu cá nhân'. Không nên thêm số văn bản cụ thể nếu chưa đối chiếu được, vì khung pháp lý đang chuyển từ Nghị định 13/2023/NĐ-CP sang Luật Bảo vệ dữ liệu cá nhân 2025.",
+      "ghi_chu": "Theo hiểu biết sẵn có: Nghị định 13/2023/NĐ-CP lấy sự đồng ý làm căn cứ xử lý chính; Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 dự kiến có hiệu lực từ 01/01/2026. Chưa đối chiếu nguồn trong lượt này: thuvienphapluat.vn trả 403, và URL luatvietnam đoán thử dẫn sang văn bản khác. Câu trong bài không nêu số hiệu hay hiệu lực nên không có nguy cơ hết hạn."
+    },
+    {
+      "slug": "chan-dung-khach-hang-cho-ai",
+      "where": "sections[6] scenario.nodes.paste_pii.text",
+      "quote": "dữ liệu khách một khi đã dán đi thì không lấy lại được",
+      "claim": "Dữ liệu đã dán vào công cụ AI thì người dùng không kiểm soát và không thu hồi được.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+          "trich": "may use your content to train our models"
+        }
+      ],
+      "de_xuat": "Giữ nguyên; có thể thêm vế 'có thể được dùng để huấn luyện mô hình nếu không tắt trong cài đặt' để chính xác hơn.",
+      "ghi_chu": "Với ChatGPT bản Free/Plus/Pro, nội dung mặc định có thể được dùng để huấn luyện, trừ khi tắt 'Improve the model for everyone' trong Data controls. Người dùng xoá được đoạn chat, nên 'không lấy lại được' nói hơi tuyệt đối, nhưng đúng về ý chính: một khi đã gửi thì không kiểm soát được dữ liệu đó sẽ được dùng ra sao."
+    },
+    {
+      "slug": "chan-dung-khach-hang-cho-ai",
+      "where": "quiz[3].explanation",
+      "quote": "Với doanh nghiệp nhỏ, một hai nhóm khách thường mang lại phần lớn đơn hàng",
+      "claim": "Ở doanh nghiệp nhỏ, phần lớn đơn hàng thường đến từ một hai nhóm khách.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên; câu đã dùng chữ 'thường', là nhận định kinh nghiệm chứ không phải số liệu.",
+      "ghi_chu": "Đây là kinh nghiệm thực hành kiểu Pareto, không có số liệu thị trường cụ thể để kiểm."
+    },
+    {
+      "slug": "chan-dung-khach-hang-cho-ai",
+      "where": "realWorldExample.description",
+      "quote": "và tin nhắn hỏi mua tăng rõ rệt",
+      "claim": "Ví dụ minh hoạ về một shop handmade (không nêu tên, không có số liệu).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên; ví dụ không nêu tên doanh nghiệp thật và không có số cụ thể.",
+      "ghi_chu": "Đây là tình huống minh hoạ ẩn danh, không có gì để kiểm chứng."
+    },
+    {
+      "slug": "viet-noi-dung-cung-ai-dung-giong",
+      "where": "explanation",
+      "quote": "Bắt chước từ ví dụ là thứ mô hình ngôn ngữ làm rất tốt.",
+      "claim": "Đưa bài mẫu (few-shot) giúp mô hình bắt chước giọng văn, định dạng và cấu trúc tốt hơn so với chỉ mô tả bằng lời.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/multishot-prompting",
+          "trich": "Examples are one of the most reliable ways to steer Claude's output format, tone"
+        }
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "URL docs.anthropic.com chuyển hướng sang platform.claude.com, và trang đó hiển thị mục 'Use examples effectively' trong Prompting best practices."
+    },
+    {
+      "slug": "viet-noi-dung-cung-ai-dung-giong",
+      "where": "sections[3] list + diagram[1]",
+      "quote": "Hai ba bài mẫu đúng giọng của bạn.",
+      "claim": "Hai ba bài mẫu là số lượng phù hợp để AI bắt chước giọng văn.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/multishot-prompting",
+          "trich": "Include 3–5 examples for best results."
+        }
+      ],
+      "de_xuat": "Không bắt buộc sửa. Có thể đổi thành 'ba đến năm bài mẫu' cho khớp khuyến nghị của nhà cung cấp; 'hai ba' vẫn chấp nhận được với người mới.",
+      "ghi_chu": "Tài liệu Anthropic khuyến nghị 3–5 ví dụ để có kết quả tốt nhất; bài viết 2–3, thấp hơn một chút nhưng không mâu thuẫn."
+    },
+    {
+      "slug": "viet-noi-dung-cung-ai-dung-giong",
+      "where": "quiz[0].explanation",
+      "quote": "Độ dài câu lệnh tự nó không làm kết quả tốt hơn; thứ có ích là thông tin trong đó.",
+      "claim": "Câu lệnh dài hơn không tự làm kết quả tốt hơn; điều có ích là ngữ cảnh và thông tin trong đó.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Hợp với tinh thần hướng dẫn prompting chính thức (rõ ràng, có ngữ cảnh, có ví dụ), nhưng trang đã mở không có câu nào nói thẳng ý này."
+    },
+    {
+      "slug": "viet-noi-dung-cung-ai-dung-giong",
+      "where": "sections[6] aiLab parts[2].options[1]",
+      "quote": "hộp quà sinh nhật 3 nến, giá 199.000đ",
+      "claim": "Giá trong bài tập là số giả định do người bán tự đặt.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Đây là dữ liệu minh hoạ trong bài tập, không phải giá thị trường. Các giá 89.000đ ở bài 1 cũng vậy."
+    }
+  ]
+}

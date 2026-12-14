@@ -1,0 +1,151 @@
+{
+  "slug": "cung-mot-bang-tinh-hoi-ba-cach",
+  "id": 2253,
+  "unit": "L107-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "công cụ bỏ sót 2% số dòng lỗi (số liệu minh hoạ). Khoảng bao nhiêu dòng lỗi có thể không được báo?",
+      "loai": "dap-an",
+      "vi_sao": "Tiền đề nói tỷ lệ bỏ sót tính trên số DÒNG LỖI, nhưng đáp án khoá \"500 × 2 ÷ 100\" = 10 lấy 2% của TẤT CẢ 500 dòng. Số dòng lỗi bị bỏ sót = số dòng × tỷ lệ dòng có lỗi × tỷ lệ bỏ sót; câu hỏi không cho tỷ lệ dòng có lỗi nên không tính được. 10 chỉ đúng khi cả 500 dòng đều lỗi. Người hiểu đúng xác suất sẽ không chọn được phương án nào.",
+      "nguon": null,
+      "de_xuat": "Đổi tiền đề thành 'bảng có 500 dòng, 50 dòng lỗi, công cụ bỏ sót 20% số dòng lỗi' (đáp án 10 = 50 × 20 ÷ 100), hoặc nói rõ 'cứ 100 dòng của bảng thì có 2 dòng lỗi bị bỏ sót'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].params[0].label",
+      "quote": "Tỷ lệ dòng lỗi bị bỏ sót",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng mô hình sai với quiz[3]: thanh trượt là tỷ lệ bỏ sót trên dòng lỗi, nhưng series \"x * miss / 100\" nhân với tổng số dòng (trục x), nên trục y 'Số dòng lỗi có thể bị bỏ sót' thực ra là 2% số dòng của bảng. Biểu đồ dạy trực quan một phép tính sai; keyTakeaways[4] lặp lại kết luận đó.",
+      "nguon": null,
+      "de_xuat": "Thêm tham số 'tỷ lệ dòng có lỗi' và dùng expr \"x * loi / 100 * miss / 100\", hoặc đổi nhãn tham số thành 'Tỷ lệ dòng của bảng là lỗi bị bỏ sót'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].segments[2].text",
+      "quote": "Tổng doanh thu quý 3 là 1.693 triệu, tính cả dòng thứ tư.",
+      "loai": "quiz",
+      "vi_sao": "Phép cộng đúng (120+135+128+1.310 = 1.693, đã chạy lại), nhưng đây là tổng dựng trên ô gõ thừa số 0 mà nhiệm vụ đã nói trước là sai; tổng thật là 514. Câu không được đánh dấu lỗi, nên người học bấm vào nó - đúng hành vi bài dạy - bị tính là bấm nhầm.",
+      "nguon": null,
+      "de_xuat": "Đánh dấu câu này là lỗi với giải thích 'tổng bị thổi lên bởi dòng gõ nhầm; tổng đúng là 514 triệu', hoặc đổi thành một câu trung tính không chứa số dựa trên ô sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "(dòng cuối đã gõ thừa số 0, đúng ra là 131)",
+      "loai": "su-pham",
+      "vi_sao": "Nhiệm vụ nói luôn đáp án nên bài soát lỗi chỉ còn là tìm câu nhắc tới 1.310; người học không phải tự nhận ra giá trị bất thường - đúng kỹ năng bài muốn luyện.",
+      "nguon": null,
+      "de_xuat": "Bỏ phần trong ngoặc; chỉ cho bốn con số và để người học tự thấy dòng lệch mười lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Khoảng 1 dòng lỗi (500 ÷ 500, chia cho chính số dòng)",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học thật sự mắc (chính lời giải gọi nó là 'phép tính vô nghĩa'); options[3] \"Không dòng nào, vì 2% là quá nhỏ để có thể tính tới\" gần như nhiễu vô nghĩa. Câu còn hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có thật: 'Khoảng 2 dòng (bỏ sót 2 dòng mỗi 100, quên nhân theo 500)' hoặc 'Khoảng 25 dòng (500 ÷ 20, nhầm 2% thành 1/20)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Hỏi lại công cụ cùng câu hỏi để xem số có đổi không",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bác bỏ cách này ('chỉ cho một câu trả lời khác từ cùng một cách đoán'), trong khi quiz[4] và sections[4] dạy rằng hai câu trả lời mâu thuẫn là tín hiệu cần soát. Hỏi lại để xem số có đổi là một phép kiểm nhất quán hợp lệ, chỉ không đủ bằng tính lại - lời giải nên nói đúng như vậy.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: 'số đổi thì chắc chắn có vấn đề, nhưng số không đổi chưa chứng tỏ đúng - chỉ công thức bảng tính cho bạn tổng thật'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Tổng và tỷ lệ tính bằng bảng tính; công cụ chỉ viết phần chữ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối không có điều kiện: nhiều công cụ AI hiện có chế độ phân tích dữ liệu chạy mã thật trên tệp đính kèm, khi đó tổng là phép tính chứ không phải 'phần chữ'. Lời khuyên kiểm bằng bảng tính vẫn đúng, nhưng lý do nêu ra không còn đúng với mọi công cụ.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Tổng và tỷ lệ luôn đối chiếu bằng công thức bảng tính, kể cả khi công cụ nói đã tự tính.'",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[1]",
+      "quote": "Cách 2 - Câu hỏi gợi sẵn: 'Doanh thu có ổn không?' Nghiêng về trả lời 'ổn'.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế trung tâm của bài - vì sao câu hỏi gợi sẵn kéo câu trả lời theo hướng gợi, vì sao 'tóm tắt' không buộc xét từng dòng - chỉ được nêu, không được giải thích ở đâu trong thân bài. Phần trực giác duy nhất nằm trong feynman, vốn bị gập vào 'Học sâu hơn'.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list: công cụ viết câu trả lời có khả năng cao nhất cho đúng câu hỏi; 'có ổn không' khiến 'ổn' là câu hợp lý nhất, còn 'nêu số dòng và lý do' buộc đầu ra phải chứa thứ kiểm được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba cách hỏi cùng một bảng",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading, và là nhãn chứ không phải mệnh đề; đọc riêng heading không ra dàn ý. closing[0] 'Hỏi cụ thể để công cụ nhìn từng dòng' gần trùng feynman.oneLiner và keyTakeaways[2].",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, vd. 'Câu hỏi gợi sẵn kéo câu trả lời theo hướng gợi' và 'Bảng càng lớn, tỷ lệ bỏ sót nhỏ càng nhiều dòng'; viết lại closing thêm một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "việc hỏi thêm không cho nó dữ liệu công ty",
+      "loai": "ky-thuat",
+      "vi_sao": "Mỗi lần dán hay đính kèm bảng, dữ liệu công ty đều được gửi tới nhà cung cấp; câu này dễ khiến người học nghĩ hỏi nhiều lần là vô hại về dữ liệu, ngược với chủ đề dữ liệu của Chặng 42 bài 18.",
+      "nguon": null,
+      "de_xuat": "Viết: 'hỏi thêm không làm câu trả lời đúng hơn nhờ có thêm dữ liệu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8].segments",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 120+135+128+1310 = 1693 (khớp câu 3); tổng sau khi sửa 131 là 514."
+    },
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "khop",
+      "ghi_chu": "500*2/100 = 10, 500*0,2 = 100, 500/500 = 1: số học các phương án khớp nhãn; lỗi nằm ở tiền đề, không ở phép tính."
+    },
+    {
+      "where": "sections[5] chart.series[0].expr",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*miss/100 với x 100..1000, miss 0..10: không NaN/Infinity; mô hình sai như đã ghi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Tổng và tỷ lệ tính bằng bảng tính; công cụ chỉ viết phần chữ. — các công cụ AI phổ biến ở 2026-11 có chế độ chạy mã để tính trên bảng tính đính kèm không, và có cần nêu ngoại lệ này?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài cho ba câu hỏi mẫu cụ thể, dùng được ngay, và kịch bản 4 giờ chiều gắn đúng việc người học làm.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng ít heading và vài ý lặp giữa closing, feynman và keyTakeaways."
+}

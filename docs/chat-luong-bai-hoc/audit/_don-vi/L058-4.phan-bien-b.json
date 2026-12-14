@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tong-ket-quy-trinh-dung-ai-cho-nguoi-viet-ma",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải nói cả ba phương án nhiễu 'gắn với một thế hệ mô hình cụ thể'. Với openingOptions[3] (kinh nghiệm nhận biết dấu hiệu câu trả lời bị bịa), chính chặng này nói ngược lại. Bài 2 (id 1262, cùng chặng 'AI trong sản phẩm') dạy rằng bịa đặt là hệ quả của cơ chế sinh chuỗi có xác suất cao nhất, 'không phải lỗi sẽ được vá', các phiên bản mới chỉ giảm tần suất. Bài đó cũng dạy những dấu hiệu suy ra từ cơ chế và còn đúng qua các thế hệ: tên hàm nghe rất hợp lý, và hai cuộc trò chuyện riêng cho kết quả khác nhau. Còn sections[5] của bài này chỉ xếp 'mức độ hay bịa đặt' vào cột 'Có hạn sử dụng', không xếp cách nhận biết vào đó, và xếp 'câu về cơ chế' vào cột 'Không có hạn'. Vậy khẳng định của lời giải về phương án này là sai so với chính chặng học. Tuy vậy, lời buộc đẩy mức nghiêm trọng quá cao. Đáp án vẫn đúng vì câu hỏi hỏi thứ 'lâu nhất'. Phương án 0 nói về người học, không phụ thuộc công cụ, đúng tiêu chí của callout sections[3]. Phương án 3 vẫn là kiến thức về hành vi mô hình, và một phần dấu hiệu bề mặt có thể đổi theo thế hệ. Nghĩa là đáp án không bị đánh sai và người học không bị chấm sai. Lỗi chỉ là lời biện hộ khái quát quá đà, cần viết lại câu đầu của explanation, ví dụ nói rằng phương án 3 mô tả mô hình chứ không mô tả bạn. Nên là Medium, không phải High.",
+    "bang_chung": "lib/lessons-data/ai-lam-duoc-gi-va-khong-lam-duoc-gi.json: 'Bịa đặt không phải lỗi sẽ được vá'; 'Các phiên bản mới giảm được tần suất nhưng không xoá được cơ chế'; 'Hai câu trả lời khác hẳn nhau là dấu hiệu mô hình đang không chắc chắn'. lib/lessons-data/tong-ket-quy-trinh-dung-ai-cho-nguoi-viet-ma.json sections[5]: left 'mức độ hay bịa đặt' (Có hạn sử dụng); right 'một câu về cơ chế: nó sinh chuỗi có xác suất cao nhất' (Không có hạn). Cả hai bài cùng chặng: id 1262 'Bài 2' và id 1280 'Bài 20'."
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "to-chuc-ma-va-mo-dun",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Exercise đạt chuẩn (starter trượt 3/5 ca, solution khớp expectedOutput, cần sửa đủ ba lỗi), nhưng application.secondary bảo gọi hàm xử lý thẳng từ bảng điều khiển trong khi hàm trong mô-đun không phải biến toàn cục (High, mâu thuẫn chính điều bài dạy); bài không dạy cú pháp import/export, <script type=\"module\"> hay bẫy file://, và 'đè lên nhau, lặng lẽ' chỉ đúng với var/function. Heading là nhãn ('Mô-đun', 'Khi nào nên tách'), whyItMatters/lead/realWorldExample và callout/quiz[1].explanation/quiz[4].explanation lặp gần nguyên văn, 'cây tài liệu'/'công cụ dựng' thay DOM/bundler không kèm từ gốc, quiz không có câu đọc mã dù bài có mã."
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "slug": "bien-tap-cat-ban-tin-dai-thanh-ba-cau",
+  "id": 2200,
+  "unit": "L102-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Ghi tạm con số cũ vào vì chắc chắn nó vẫn còn đúng ở thời điểm này",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: chính bài dạy ở sections[4].steps[3].detail rằng chi tiết bị mất thì 'sửa hoặc hỏi người viết', và callout sections[7] bảo 'trả về đúng chữ gốc'. Đưa lại con số từ bản gốc là hành động bài khuyến khích; lời giải lại bảo đó là 'đưa thông tin có thể đã đổi', mâu thuẫn tiền đề bản gốc là chuẩn đối chiếu.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm không bảo vệ được, ví dụ 'Nhờ AI chèn lại một con số hợp lý cho đủ ba số', hoặc giới hạn câu hỏi: con số bị bỏ là điều kiện quan trọng mà bạn không biết có nên giữ không.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Nói với AI ai đọc và họ có bao lâu.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại nguyên bốn bước của flow sections[4] và keyTakeaways, rồi đứng sát khối closing: hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1) và ý xuất hiện lần thứ ba.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nói điều flow chưa nói (vd. khi nào bước đối chiếu không đủ và phải hỏi người viết).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vì sao cắt ngắn lại dễ làm sai",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; flow, aiLab, comparison, callout, scenario, list đều nằm dưới một tiêu đề nên đọc riêng các heading không ra dàn ý lập luận (chuẩn mục 2, luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước flow (vd. 'Dặn trước ba thứ thì soát sau mới nhanh') và trước callout ('Có câu không được cắt').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "một ngày có thể trượt sang ngày bên cạnh, hoặc một cái tên bị thay bằng cái tên nghe quen hơn",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: không giải thích vì sao mô hình diễn đạt lại lại trượt chi tiết (nó viết ra chữ nghe hợp lý chứ không chép), nên người học không biết loại chi tiết nào rủi ro nhất ngoài danh sách ngày/tên/số.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nói AI viết lại bằng cách sinh câu nghe hợp lý, không sao chép, nên chi tiết ít gặp (tên riêng, ngày lẻ) dễ bị thay bằng chi tiết quen hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "AI đã rút thông báo còn ba câu. Việc đầu tiên nên làm là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu, practicePrompt và quiz[0] cùng hỏi một ý (đối chiếu ngày/tên/số với bản gốc) với đáp án gần như cùng câu chữ; ba lượt đánh giá đo một kỹ năng.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0] sang một tình huống chẩn đoán khác, vd. bản rút đổi 'trước 17 giờ thứ Tư' thành 'trong tuần' — lỗi loại gì và sửa thế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì AI không đọc được các con số",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô lý (luật 3 AGENTS.md): không người học nào tin AI không đọc được số; cùng với 'ngày giờ là thông tin mật' câu này còn hai phương án thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Vì nếu không dặn, AI sẽ xoá hết mọi con số khỏi bản rút'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Việc người đọc phải làm, hạn chót, rồi lý do ngắn gọn",
+      "loai": "quiz",
+      "vi_sao": "Cả năm câu quiz đều có đáp án đúng ở vị trí độ dài giữa (không lần nào dài nhất hay ngắn nhất), cùng câu mở đầu và practicePrompt: 7/7 ở giữa, đúng mẫu MAX_MIDDLE_BIAS_Z bắt.",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm một nhiễu ở vài câu để đáp án là ngắn nhất, và để đáp án dài nhất ở khoảng một phần tư số câu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "dời từ thứ Năm 10/10 sang thứ Sáu 11/10",
+      "loai": "bien-tap",
+      "vi_sao": "Ngày 10/10/2026 là thứ Bảy (thứ Năm là năm 2024); người học năm 2026 kiểm lại sẽ thấy ví dụ mẫu tự sai ngày — đúng loại lỗi bài dạy phải bắt.",
+      "nguon": null,
+      "de_xuat": "Bỏ ngày tháng cụ thể hoặc dùng ngày khớp thứ của năm hiện hành.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong question; đã đọc kiểm cấu trúc aiLab và scenario (mọi nhánh đi tới ending, không vòng lặp)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình cắt-rồi-đối-chiếu cụ thể, aiLab có các bản trả về minh hoạ đúng lỗi AI hay mắc (mất hạn chót, bịa giờ).",
+  "giong_van": "Câu ngắn, tự nhiên, xưng hô gần gũi; nhưng bài lặp một thông điệp ở flow, list, keyTakeaways, oneLiner và closing gần như cùng chữ."
+}

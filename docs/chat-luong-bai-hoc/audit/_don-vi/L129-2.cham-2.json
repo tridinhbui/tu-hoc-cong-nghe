@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "mini-du-an-bao-cao-tuan-excel-gui-email-tu-dong",
+    "scores": {"T1": 3, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 3},
+    "total": 58.75,
+    "critical": false,
+    "ly_do_chinh": "Đúng và khoá đáp án nhất quán (6/312 ≈ 1,9% đúng, không có mã để chạy), nhưng là 'mini dự án' không dựng gì: không nêu công cụ, không chỉ cách lọc tuần theo ngày chạy, cơ chế chỉ được nêu; chỉ một heading dạng nhãn, ý 'gửi bạn trước'/'chỉ dùng số đã chọn' lặp ở gần mọi trường, và nhiều phương án nhiễu là rơm (đổi 18% thành 20%, gửi cả công ty, ép đóng tệp)."
+  }
+]

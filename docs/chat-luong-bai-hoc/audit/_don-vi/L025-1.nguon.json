@@ -1,0 +1,66 @@
+{
+  "unit": "L025-1",
+  "claims": [
+    {
+      "slug": "chon-noi-chay-ung-dung",
+      "where": "sections[5].right.text",
+      "quote": "Mỗi lượt gọi có trần thời gian, thường tính bằng phút.",
+      "claim": "Hàm không máy chủ có trần thời gian mỗi lượt gọi, thường tính bằng phút.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.aws.amazon.com/lambda/latest/dg/configuration-timeout.html", "trich": "adjust this in increments of 1 second up to a maximum value of 1,800 seconds (30 minutes)"},
+        {"url": "https://docs.cloud.google.com/run/docs/configuring/request-timeout", "trich": "set by default to 5 minutes (300 seconds) and can be extended up to 60 minutes"},
+        {"url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale", "trich": "Consumption plan: default 5, maximum 10 (minutes); 230 seconds for HTTP triggered functions"},
+        {"url": "https://vercel.com/docs/functions/configuring-functions/duration", "trich": "Hobby 300s (5 minutes) maximum; Pro 800s; extended 1800s (30 minutes) Beta"}
+      ],
+      "de_xuat": "Giữ nguyên. Lưu ý trần hiện hành của AWS Lambda là 30 phút (không còn là 15 phút) nếu sau này bài muốn nêu con số cụ thể.",
+      "ghi_chu": "Trần mặc định và tối đa đều đo bằng phút: Lambda 3 giây mặc định / 30 phút tối đa; Cloud Run 5/60 phút; Vercel 300 giây mặc định, Pro 800 giây; Azure Consumption (legacy) 5/10 phút, Flex/Premium không giới hạn cứng; HTTP trigger trên Azure 230 giây."
+    },
+    {
+      "slug": "chon-noi-chay-ung-dung",
+      "where": "practicePrompt (question + options[0], correct: 0)",
+      "quote": "Thường là không, vì phần lớn nền tảng có giới hạn thời gian chạy cho mỗi lượt gọi",
+      "claim": "Công việc nền 10 phút mỗi lần thường không hợp với nền tảng không máy chủ vì phần lớn nền tảng có giới hạn thời gian.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://docs.aws.amazon.com/lambda/latest/dg/configuration-timeout.html", "trich": "up to a maximum value of 1,800 seconds (30 minutes)"},
+        {"url": "https://docs.cloud.google.com/run/docs/configuring/request-timeout", "trich": "can be extended up to 60 minutes (3600 seconds)"},
+        {"url": "https://vercel.com/docs/functions/configuring-functions/duration", "trich": "Pro 300s default, 800s maximum; Hobby 300s maximum"},
+        {"url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale", "trich": "Flex Consumption plan: default 30, maximum Unbounded"}
+      ],
+      "de_xuat": "Đổi tình huống thành việc dài hơn hẳn trần (ví dụ 'hai tiếng mỗi lần'), hoặc đổi đáp án đúng thành 'Có thể, nhưng phải kiểm tra trần của nền tảng: nhiều nơi mặc định chỉ 5 phút và phải chỉnh lên'. Sửa explanation cho khớp: trần thường tính bằng phút, từ vài phút tới một giờ tuỳ nền tảng.",
+      "ghi_chu": "Với 10 phút: chạy được trên AWS Lambda (tối đa 30 phút), Cloud Run (60 phút), Vercel Pro (800 giây ~ 13 phút), Azure Flex/Premium. Không chạy được trên Vercel Hobby (300 giây), Azure Consumption cũ (mặc định 5, đúng sát trần 10), hay qua HTTP trigger Azure (230 giây). Vì vậy 'phần lớn nền tảng' không chạy được việc 10 phút là sai với các nền tảng lớn; điều đúng là phải chỉnh trần mặc định (thường 3 giây đến 5 phút). Đây là practicePrompt (loại hình thành), nên mức Medium."
+    },
+    {
+      "slug": "chon-noi-chay-ung-dung",
+      "where": "realWorldExample.description (cùng ý ở sections[11].nodes.ham.text, quiz[1].explanation)",
+      "quote": "lượt gọi đầu tiên sau một khoảng im lặng phải chờ hệ thống khởi động - có thể vài giây",
+      "claim": "Khởi động nguội sau khoảng im lặng có thể mất vài giây.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtime-environment.html", "trich": "The duration of a cold start varies from under 100 ms to over 1 second."},
+        {"url": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtime-environment.html", "trich": "The Init phase is limited to 10 seconds."},
+        {"url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale", "trich": "Apps can scale to zero when idle, meaning some requests might have more latencies at startup."}
+      ],
+      "de_xuat": "Giữ 'có thể vài giây' ở realWorldExample. Ở sections[11].nodes.ham.text nên đổi 'mất vài giây' thành 'có thể mất tới vài giây' vì mức điển hình theo AWS là dưới 100 ms tới hơn 1 giây.",
+      "ghi_chu": "Có rào 'có thể' nên đúng: AWS cho dải dưới 100 ms tới hơn 1 giây, trần Init 10 giây; runtime nặng (Java không SnapStart, gói lớn, ảnh container) vẫn có thể vài giây. Riêng sections[11] khẳng định chắc 'mất vài giây' và 'sau vài phút không ai gọi' là hơi mạnh so với mức điển hình, không sai về hướng."
+    },
+    {
+      "slug": "ten-mien-va-he-thong-ten-mien",
+      "where": "sections[9].text (cùng ý ở quiz[3] đáp án đúng options[2], keyTakeaways[3])",
+      "quote": "Bật khoá chuyển nhượng, để không ai chuyển tên miền đi nếu chiếm được tài khoản của bạn.",
+      "claim": "Khoá chuyển nhượng ngăn người chiếm được tài khoản đăng ký chuyển tên miền đi.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://www.icann.org/resources/pages/transfer-policy-2016-06-01-en", "trich": "remove the 'ClientTransferProhibited' within five (5) calendar days of the Registered Name Holder's initial request"},
+        {"url": "https://developers.cloudflare.com/registrar/account-options/transfer-out-from-cloudflare/", "trich": "Select Confirm and Unlock to confirm that you want to unlock your domain."}
+      ],
+      "de_xuat": "Viết lại: 'Bật khoá chuyển nhượng để tên miền không bị chuyển đi khi chưa có thao tác mở khoá từ tài khoản của bạn. Khoá này mở được ngay trong tài khoản, nên nó chỉ có tác dụng khi tài khoản được bảo vệ: bật xác thực hai lớp cho tài khoản đăng ký tên miền.' Sửa đáp án đúng quiz[3] tương ứng (ví dụ 'Để tên miền không bị chuyển sang nhà cung cấp khác khi bạn chưa chủ động mở khoá').",
+      "ghi_chu": "Khoá chuyển nhượng (clientTransferProhibited) do nhà đăng ký đặt và chủ tài khoản tự gỡ: chính sách ICANN buộc nhà đăng ký cho chủ thể gỡ được, hoặc gỡ trong 5 ngày; ở Cloudflare Registrar chỉ là bấm 'Confirm and Unlock' rồi lấy mã chuyển. Người chiếm được tài khoản do đó thường tự mở khoá được, nên khoá không chặn được kịch bản bài nêu. Thứ chặn kịch bản đó là xác thực hai lớp và registry lock (serverTransferProhibited, do nhà quản lý tên miền cấp cao đặt). Một số nhà đăng ký có thêm bước xác minh hoặc khoá 60 ngày sau khi đổi chủ thể, nhưng không phải chuẩn chung. Quy trình riêng của nhà đăng ký .vn/VNNIC: chua-xac-minh (hết lượt tìm kiếm, không mở được nguồn chính thức)."
+    }
+  ]
+}

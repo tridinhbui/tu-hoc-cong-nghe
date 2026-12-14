@@ -1,0 +1,120 @@
+{
+  "slug": "du-an-nho-bo-ba-anh-cho-mot-bai-dang",
+  "id": 2324,
+  "unit": "L114-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Công cụ tạo ảnh không nhớ ảnh trước nên mỗi lần tạo có thể ra một kiểu mới.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối và là cơ chế duy nhất bài đưa ra. Các công cụ tạo ảnh trong khung chat giữ ngữ cảnh trong một cuộc trò chuyện và nhận ảnh tham chiếu; nhiều công cụ có tính năng tham chiếu phong cách. Bài bỏ qua cách giữ nhất quán hiệu quả nhất là đính kèm ảnh đã ưng làm mẫu, và cũng không giải thích vì sao cùng một đoạn chuẩn vẫn ra ảnh khác nhau (ngẫu nhiên mỗi lượt), vì sao cần tạo ba bản.",
+      "nguon": null,
+      "de_xuat": "Viết \"thường không giữ phong cách giữa các lần tạo, nhất là khi mở cuộc trò chuyện mới\"; thêm một câu: nếu công cụ nhận ảnh tham chiếu, đính kèm ảnh đầu đã chọn khi tạo ảnh hai và ba.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Gộp những gì bạn học ở bốn bài trước vào một dự án nhỏ",
+      "loai": "su-pham",
+      "vi_sao": "Bốn bài trước (2320–2323) dạy mô tả trước khi tạo, sửa ảnh điện thoại, nhận ra ảnh AI, khi nào không dùng ảnh AI; không bài nào dạy đoạn chuẩn dùng chung, kỹ năng trung tâm của dự án. Bài ngay sau (mau-mau-phong-cach-de-anh-nhat-quan) mới dạy đúng kỹ năng ấy như điều mới, nên dự án đến trước bài dạy. lead còn nói \"Bài cuối của phần này\" trong khi chủ đề ảnh còn tiếp ở bài 6 và bài 11.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi thứ tự hai bài 5 và 6, hoặc sửa whyItMatters/lead cho đúng: dự án giới thiệu đoạn chuẩn, bài sau đào sâu (mã màu, điều cấm, dùng chung cả phòng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Để AI tự sửa chữ bằng cách gõ lại y nguyên mô tả",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng gồm \"tạo lại ảnh\", còn lời giải gọi \"gõ lại y nguyên là đánh cược\" — nhưng tạo lại với cùng mô tả chính là gõ lại y nguyên. Ranh giới giữa đáp án và nhiễu này chỉ nằm ở chữ \"tự sửa\", người hiểu bài khó tách.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành \"Bỏ tấm áp phích khỏi mô tả rồi tạo lại, hoặc thêm chữ bằng công cụ thiết kế\" để tách khỏi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì mô tả ghi lại giúp ảnh tự sáng hơn khi tạo lần sau",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa; quiz[2].options[0] \"Vì công cụ tạo ảnh bắt buộc có mô tả mới cho tải ảnh\" vừa vô nghĩa vừa sai ngữ pháp; quiz[4].options[1] \"Đăng luôn, vì nhìn giống không phải lỗi gì cả\" cũng bị loại ngay. Câu quiz[2] thực chất còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: \"để dán nguyên cả mô tả, kể cả chủ thể, cho thông báo sau\" (không tách phần chung/phần riêng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Không đặt chữ quan trọng vào ảnh AI; thêm chữ bằng công cụ thiết kế.",
+      "loai": "bien-tap",
+      "vi_sao": "flow [4] → list [5] → comparison [6] → callout [7] liền nhau không có paragraph nối; list [5] nhắc lại flow và callout [7] (\"Giữ chữ cho công cụ thiết kế\"). Cả bài một heading duy nhất.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list [5] thành paragraph giải thích vì sao đoạn chuẩn đặt đầu yêu cầu và vì sao vẫn phải tạo nhiều bản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Kích thước đều là chi tiết phụ, sửa sau bằng cắt khung.",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu coi kích thước là chi tiết phụ, nhưng quiz[1].explanation lại xếp khung vào phần \"nên giữ chung\" cùng phong cách và bảng màu; ảnh đầu bài và ảnh giữa bài thật ra thường cần tỷ lệ khác nhau.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"và khung\" khỏi quiz[1].explanation hoặc nói rõ tỷ lệ theo vị trí đặt ảnh.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Chọn trong ba bản bản hợp nhất với hai ảnh kia.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp \"bản bản\", đọc vấp.",
+      "nguon": null,
+      "de_xuat": "\"Trong ba bản, chọn bản hợp nhất với hai ảnh kia.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Đoạn thứ hai toàn tính từ, không cho AI kiểu vẽ rõ.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí (\"Đoạn thứ hai/thứ ba/thứ tư\"); practicePrompt không bị đảo nên vẫn đúng, nhưng dễ lệch nếu sau này đổi thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: \"Đoạn toàn tính từ…\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] scenario",
+      "ket_qua": "khop",
+      "ghi_chu": "Duyệt đồ thị bằng Python: mọi nút tới được, ba kết thúc. sections[8] aiLab spotError: ba đoạn có error, khớp nội dung task. Bài không có mã."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Công cụ tạo ảnh không nhớ ảnh trước nên mỗi lần tạo có thể ra một kiểu mới. — Ở 2026-11, công cụ tạo ảnh trong khung chat (ChatGPT, Gemini) có giữ phong cách trong cùng cuộc trò chuyện và nhận ảnh tham chiếu phong cách không?",
+    "Trong ảnh AI, chữ hay bị méo — còn đúng với các mô hình tạo ảnh phổ biến 2026-11 không, đặc biệt chữ tiếng Việt có dấu?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab soát lỗi bám đúng ba rủi ro thật của một bộ ảnh (lệch kiểu, chữ trong ảnh mất dấu, người giống đồng nghiệp) và scenario cho thấy cái giá của từng lối tắt.",
+  "giong_van": "Gọn và dễ đọc, ví dụ cụ thể; nhưng thân bài là chuỗi khối liệt kê với một heading và một đoạn cơ chế ba câu."
+}

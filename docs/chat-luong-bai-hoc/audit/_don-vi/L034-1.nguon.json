@@ -1,0 +1,79 @@
+{
+  "unit": "L034-1",
+  "claims": [
+    {
+      "slug": "du-an-lon-nao-cung-bao-truoc",
+      "where": "quiz[3].explanation (cùng ý ở sections[5].text)",
+      "quote": "người nhận nhiều việc phụ thường bị đánh giá kém đi ở đúng phần việc chính của mình",
+      "claim": "Người nhận nhiều việc phụ thường bị đánh giá kém đi ở phần việc chính.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior", "trich": "OCB participation correlates \"significantly and negatively\" with task performance (Bergeron et al., 2013)"}
+      ],
+      "de_xuat": "Giữ ý, có thể làm mềm thành 'dễ bị đánh giá kém đi' vì bằng chứng chính (Bergeron et al. 2013) là một nghiên cứu trong hệ thống đánh giá theo kết quả.",
+      "ghi_chu": "Hướng tác động có nguồn đỡ: Bergeron et al. 2013 thấy thời gian cho việc ngoài vai trò tương quan âm với hiệu suất việc chính và làm chậm thăng tiến/lương; Bolino et al. 2014 về 'citizenship fatigue'. Chỉ đọc qua trang Wikipedia (có ghi chú có thể chứa văn bản AI), chưa mở bài gốc. Đã hết ngân sách WebSearch của lượt nên không tra thêm."
+    },
+    {
+      "slug": "du-an-lon-nao-cung-bao-truoc",
+      "where": "quiz[1].options[3] (đáp án đúng, correct=3); keyTakeaways[1]",
+      "quote": "Loại kéo dài nhiều tháng với khối lượng nhỏ đều đặn mỗi tuần",
+      "claim": "Cam kết kéo dài với khối lượng nhỏ đều đặn bị ước lượng thấp nhất, hơn cả việc mới/lạ hay việc phụ thuộc người khác.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Planning_fallacy", "trich": "expected that they would get it done more quickly next time"}
+      ],
+      "de_xuat": "Vì là câu quiz có chấm điểm với ba phương án còn lại cũng là nguồn ước lượng thấp có thật, nên đổi câu hỏi thành dạng 'loại nào dễ bị bỏ sót khi cộng tổng' hoặc nêu rõ đây là nhận định của bài, tránh khẳng định 'thấp nhất' như một xếp hạng thực nghiệm.",
+      "ghi_chu": "Planning fallacy được ghi nhận rộng (Buehler 1994; cả việc lặp lại như khai thuế vẫn bị ước lượng thấp), nhưng không tìm được nghiên cứu so sánh trực tiếp việc nhỏ-đều-đặn với việc mới lạ hay việc phụ thuộc người khác. Trang Planning fallacy nói rõ không có so sánh này. Hết ngân sách WebSearch nên không tra sâu hơn."
+    },
+    {
+      "slug": "nhan-mot-du-an-phu",
+      "where": "explanation",
+      "quote": "phần lớn dự án phụ không chết vì dựng không xong mà vì không ai nuôi nổi năm thứ hai",
+      "claim": "Phần lớn dự án phụ chết vì không duy trì được ở năm thứ hai chứ không phải vì không dựng xong.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm thành 'nhiều dự án phụ...' hoặc bỏ lượng từ 'phần lớn', vì đây là nhận định kinh nghiệm chưa có dữ liệu định lượng đi kèm.",
+      "ghi_chu": "Không tìm được dữ liệu về nguyên nhân chết của dự án phụ/nội bộ theo năm. Hết ngân sách WebSearch của lượt nên không tra được nguồn (ví dụ nghiên cứu về dự án mã nguồn mở bị bỏ rơi)."
+    },
+    {
+      "slug": "nhan-mot-du-an-phu",
+      "where": "sections[2].text (cùng ý ở sections[4].parts[1].options[0].feedback, realWorldExample.description)",
+      "quote": "Cộng lại qua hai năm, chúng thường lớn hơn nhiều lần phần đã bỏ ra để dựng.",
+      "claim": "Chi phí duy trì cộng dồn thường lớn hơn nhiều lần chi phí dựng ban đầu.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Software_maintenance", "trich": "comprising 80 to 90 percent of the lifecycle cost"}
+      ],
+      "de_xuat": "Giữ. Nếu muốn dẫn số, có thể nói bảo trì thường chiếm phần lớn chi phí vòng đời phần mềm; lưu ý con số vòng đời tính trên cả đời dự án chứ không riêng hai năm.",
+      "ghi_chu": "Wikipedia dẫn Ulziit et al. (2015), Journal of Software: Evolution and Process 27(10). Bảo trì 80-90% vòng đời nghĩa là gấp 4-9 lần phần phát triển, khớp 'nhiều lần'. Mốc 'qua hai năm' là chi tiết của bài, nguồn không nói theo mốc thời gian."
+    },
+    {
+      "slug": "duoc-biet-toi-trong-nghe",
+      "where": "explanation (cùng ý ở practicePrompt.options[0])",
+      "quote": "Một bài nói ba mươi phút tử tế thường ngốn vài chục giờ",
+      "claim": "Chuẩn bị một bài nói 30 phút tốn vài chục giờ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ dạng ước lượng ('vài chục giờ') nhưng có thể thêm 'theo kinh nghiệm của nhiều người nói' để không đọc như số đo.",
+      "ghi_chu": "Có quy tắc kinh nghiệm phổ biến về giờ chuẩn bị trên mỗi phút nói (thường được gán cho Nancy Duarte), nhưng không mở được nguồn nào trong lượt này vì đã hết ngân sách WebSearch; không ghi URL để tránh bịa nguồn."
+    },
+    {
+      "slug": "duoc-biet-toi-trong-nghe",
+      "where": "quiz[0].explanation",
+      "quote": "Bài viết vì thế thường mất gấp đôi dự tính",
+      "claim": "Viết bài thường mất gấp đôi thời gian dự tính.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://en.wikipedia.org/wiki/Planning_fallacy", "trich": "about 30% of the students completing their thesis in the amount of time they predicted"}
+      ],
+      "de_xuat": "Đổi 'gấp đôi' thành 'lâu hơn nhiều so với dự tính', hoặc dẫn số cụ thể có nguồn: trong Buehler et al. 1994 luận văn mất trung bình 55,5 ngày so với dự tính 33,9 ngày (khoảng 1,6 lần).",
+      "ghi_chu": "Hướng (ước lượng thấp thời gian viết) có nguồn đỡ qua planning fallacy; riêng hệ số 'gấp đôi' không tìm thấy nguồn. Dữ liệu gần nhất là luận văn sinh viên ~1,6 lần. Hết ngân sách WebSearch nên không tra thêm."
+    }
+  ]
+}

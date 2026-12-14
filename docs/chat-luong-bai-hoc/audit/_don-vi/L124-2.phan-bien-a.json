@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "mini-du-an-tu-dong-cam-on-khach-moi",
+    "where": "sections[4].steps[3].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật. Bài tự mâu thuẫn: diagram[3], quiz[4] (đáp án được khoá), practicePrompt.options[0], summary.formula, feynman (hàng 'Kiểm tra cuối ngày', cột luồng) và keyTakeaways[3] ('số đầu vào bằng số đầu ra') đều so SỐ BIỂU MẪU với số email. Riêng flow bước 4 và aiLab responses[0] so SỐ DÒNG TRONG BẢNG với số email. Dòng trong bảng là kết quả trung gian chứ không phải đầu vào. Khi bước ghi bảng lỗi, các công cụ phổ biến thường dừng lượt chạy, nên cũng không có thư. Lúc đó số dòng vẫn bằng số thư mà khách vẫn bị bỏ sót. Phép kiểm này đúng là mù với lỗi ở bước 1. Tôi hạ xuống Medium vì bản đúng xuất hiện ở năm chỗ, kể cả đáp án quiz có chấm điểm. Bản sai chỉ là một dòng chi tiết trong flow cộng một câu trả lời mẫu trong aiLab, nên người học vẫn được dạy và chấm theo bản đúng.",
+    "bang_chung": "Lấy ví dụ 20 biểu mẫu, bước ghi bảng lỗi 3 lần thì 3 lượt đó dừng: còn 17 dòng và 17 thư. Phép kiểm trong flow ra 17 = 17 và báo 'đúng'. Phép kiểm trong quiz[4] ra 20 ≠ 17 và báo 'lệch'. Trích aiLab: 'số dòng mới trong bảng bằng số email cảm ơn đã gửi'."
+  },
+  {
+    "slug": "truong-du-lieu-ten-email-so-tien-di-dau",
+    "where": "sections[4].steps[4].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lỗi có thật. Bài dạy hai mô hình dữ liệu không khớp nhau. (a) Flow bước 5 và aiLab segments[4] cho bước gửi thư lấy trường Email/Họ tên TỪ BIỂU MẪU. Theo mô hình này, một cặp nối sai ở bước ghi dòng không ảnh hưởng tới thư. (b) Scenario nút 'd' ('thư xác nhận vẫn gửi tới \"địa chỉ\" 350.000') và 'bad2' ('bước gửi thư vẫn lấy trường Email từ cột cũ') lại chỉ đúng khi bước gửi thư đọc từ CỘT của bảng. Callout của chính bài nói dữ liệu chảy theo cặp nối ở bước ghi dòng, tức mỗi bước có cặp nối riêng. Vì vậy câu 'sửa nhãn một chỗ là sửa được cả hai bước' sai về logic, và cũng sai so với hành vi công cụ: n8n ghi rõ đổi tên cột sau khi dựng node thì node báo lỗi, phải tải lại tên cột và chỉnh tay. Người học áp câu này sẽ sửa một bước rồi tưởng bước kia đã đúng, nên tôi giữ mức High.",
+    "bang_chung": "Lần theo scenario: ở nút b, cặp nối sai là Tổng tiền → cột Email, nằm ở bước ghi dòng. Nếu bước gửi thư lấy trường Email từ biểu mẫu như flow bước 5 nói, thư vẫn tới lan@example.com, nên kết cục của nút d không thể xảy ra. https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/common-issues/ : 'column names have changed since you set up the node'"
+  },
+  {
+    "slug": "truong-du-lieu-ten-email-so-tien-di-dau",
+    "where": "practicePrompt.options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật nhưng bị thổi phồng. Đáp án được khoá (sửa cặp nối) vẫn là lựa chọn tốt nhất, nên câu không bị khoá sai. Chỗ sai nằm ở lời giải: 'các bước khác vẫn đọc theo tên cột cũ' là lập luận ngược. Sau khi đổi chỗ hai tiêu đề, bước nào đọc theo tên 'Email' sẽ gặp cột C, mà cột C đang chứa email, tức là đúng dữ liệu. Đổi tiêu đề chỉ hỏng khi bước sau tham chiếu theo chữ cái cột, hoặc khi công cụ giữ cặp nối theo tên cột (như n8n, khi đó node ghi dòng báo lỗi). Bài không nói trường hợp nào trong hai trường hợp đó. Theo mô hình của chính bài (flow bước 5), bước gửi thư đọc từ biểu mẫu nên không bị ảnh hưởng. Vì vậy một người hiểu bài có thể bảo vệ phương án này, và lời giải bác nó bằng một lý do sai.",
+    "bang_chung": "Trước khi sửa: A=Lan, B=350.000 (tiêu đề 'Email'), C=lan@example.com (tiêu đề 'Số tiền'). Đổi chỗ hai tiêu đề thì B='Số tiền'=350.000 và C='Email'=lan@example.com. Đọc theo tên 'Email' ra lan@example.com, đúng dữ liệu. Đọc theo chữ cái B ra 350.000, sai."
+  },
+  {
+    "slug": "truong-du-lieu-ten-email-so-tien-di-dau",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Hai ý của lời buộc đều đúng một phần nhưng nhẹ. (1) Thân bài (sections) đúng là không dạy việc đặt tên trường. Ý này chỉ có ở keyTakeaways[3] và application.secondary. keyTakeaways vẫn là nội dung người học đọc, nên đây là thiếu nền ở thân bài chứ không phải hỏi ngoài bài. (2) Câu 'Khách thấy câu hỏi chứ không thấy tên trường bên trong' khái quát quá mức. Ở công cụ mà tên trường chính là nội dung câu hỏi, khách có thấy tên đó. Chính bài cũng gộp hai thứ này: quiz[1] nói 'tên câu hỏi trên biểu mẫu', còn feynman gọi nhãn là 'Tên trường, như Số tiền'. Dù vậy đáp án khoá vẫn đúng, và phương án C vẫn sai: tên trường hiện cho khách không làm khách điền nhanh hơn. Không ai bị chấm sai, nên mức High là thổi phồng.",
+    "bang_chung": "Soát sections[0..11]: không đoạn nào nhắc 'đặt tên trường' hay 'Cau3'. Ý này chỉ xuất hiện ở keyTakeaways[3] ('Đặt tên trường rõ...') và application.secondary ('Email_lien_he' thay cho 'Cau2')."
+  },
+  {
+    "slug": "truong-du-lieu-ten-email-so-tien-di-dau",
+    "where": "sections[4].steps[4].detail (flow 'Một đơn đi từ biểu mẫu tới bảng', bước 'Bước sau dùng lại trường')",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Cùng câu với mục 2. Tôi tự kiểm lại nguồn n8n và xác nhận: đổi tên cột sau khi dựng node gây lỗi, và người dùng phải tải lại tên cột rồi chỉnh tham số bằng tay, nên thay đổi không tự lan sang các bước khác. Phần Zapier và Make tôi không kiểm lại và không dựa vào. Về logic, mỗi bước giữ cặp nối riêng, nên 'sửa nhãn một chỗ là sửa được cả hai bước' sai. Câu này cũng mâu thuẫn với practicePrompt.explanation của chính bài ('các bước khác vẫn đọc theo tên cột cũ'). Đây là cùng một lỗi với mục 2, nên khi gộp chỉ nên tính là một lỗi.",
+    "bang_chung": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/common-issues/ : 're-select Mapping Column Mode' để tải lại tên cột, rồi chỉnh node theo cột mới."
+  }
+]

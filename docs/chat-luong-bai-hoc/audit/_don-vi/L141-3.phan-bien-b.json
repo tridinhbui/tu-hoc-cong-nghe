@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "doc-nhat-ky-loi-cua-san-pham-dang-chay",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong lib/lessons-data, quiz[1].options[0] là dòng 'Thông tin: người dùng đăng nhập thành công lúc 9:02', còn correct=1 là dòng 'Lỗi: không ghi được dữ liệu, khách không đặt được lịch'. Lời giải mở bằng 'Chỉ dòng đầu nói việc khách đang bị chặn', tức chỉ theo vị trí vào một dòng thông tin bình thường. Lỗi có thật, do balanceLessonQuizzes đảo thứ tự còn lời giải vẫn gọi theo vị trí. Tôi hạ xuống Medium: đáp án được khoá vẫn đúng, và phần còn lại của câu ('khách đang bị chặn thật sự') mô tả đúng dòng lỗi, nên người đọc kỹ vẫn đoán được ý. Dù vậy chữ 'dòng đầu' chỉ sai đối tượng ngay sau khi người học trả lời.",
+    "bang_chung": "python3 json.load(...)['quiz'][1]: correct=1; options[0]=\"'Thông tin: người dùng đăng nhập thành công lúc 9:02'\"; explanation bắt đầu \"Chỉ dòng đầu nói việc khách đang bị chặn thật sự\""
+  },
+  {
+    "slug": "cap-nhat-san-pham-dang-chay-ma-khong-lam-nguoi-dung-gian-doan",
+    "where": "whyItMatters",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "whyItMatters kết bằng câu kế hoạch ba bước 'biến việc đáng sợ này thành việc làm được trong chiều thứ Sáu yên ổn'. Mọi chỗ khác trong bài lại dạy tránh chiều thứ Sáu: keyTakeaways ghi 'Chọn giờ thấp điểm, tránh chiều thứ Sáu.', các lời giải ghi 'Chiều thứ Sáu khiến lỗi nằm im cả cuối tuần mà không ai sửa', và các phương án 'thứ Sáu' đều là phương án nhiễu. Trong cùng một bài người học nhận hai lời khuyên ngược nhau là thật. Tôi hạ xuống Medium: chỗ sai chỉ nằm ở câu mở, còn quiz chấm điểm và phần dạy đều nhất quán theo hướng đúng.",
+    "bang_chung": "grep 'thứ Sáu' trên tệp json: whyItMatters '...trong chiều thứ Sáu yên ổn'; keyTakeaways 'Chọn giờ thấp điểm, tránh chiều thứ Sáu.'; lời giải 'chuyên gia thường tránh ra mắt vào thời điểm đó'"
+  },
+  {
+    "slug": "chi-phi-nam-thang-cua-mot-san-pham-nho-doc-hoa-don-the-nao",
+    "where": "sections[9].steps[3].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần lõi của lời buộc là đúng. Bài dùng 'hạn mức' cạnh 'cảnh báo' ở title, feynman, flow, sim title, và realWorldExample ('họ không đặt hạn mức; ... hoá đơn tăng vọt'). Thân bài không nói rõ rằng cảnh báo ngân sách không chặn chi tiêu, điều đó chỉ có trong quiz[4].explanation ('Nhiều dịch vụ không tự dừng khi vượt mức'). Tuy vậy, nỗi lo người học tin sim đã chặn hoá đơn là bị thổi phồng. Nhiệm vụ sim viết 'phải đặt cảnh báo, để lần sau bạn biết trước chứ không phải biết sau'. Giao diện sim (tool-cloud.ts governance) đặt tên mục là 'Cảnh báo ngân sách', nút là 'Lưu cảnh báo', thông điệp là 'Cảnh báo sớm cho bạn thời gian xoay xở'. Detail của bước flow ghi 'cảnh báo ở khoảng 80%'. Cách sửa trong realWorldExample là cảnh báo 80% cộng người quản lý duyệt, không phải trần cứng. Bài cũng không có câu nào khẳng định ngân sách chặn chi tiêu. Về sự thật thì cũng không tuyệt đối như lời buộc: GCP có cả budget chỉ cảnh báo (không chặn) và budget spend cap (tạm dừng dịch vụ). Vì thế quiz[4] viết 'nhiều dịch vụ không tự dừng' là chính xác. Đây là chỗ thuật ngữ thiếu chính xác, đáng thêm một câu vào thân bài, nhưng không phải lỗi High.",
+    "bang_chung": "https://docs.cloud.google.com/billing/docs/how-to/budgets: \"Setting an alerts-only budget doesn't automatically cap ... usage or spending\" (cùng trang nói spend cap budgets có thể tạm dừng dịch vụ); lib/i18n/dictionaries/sections/tool-cloud.ts:418-423 budgetTitle 'Cảnh báo ngân sách', budgetSave 'Lưu cảnh báo'"
+  }
+]

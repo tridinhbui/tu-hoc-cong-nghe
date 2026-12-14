@@ -1,0 +1,156 @@
+{
+  "slug": "loi-va-ngoai-le",
+  "id": 14,
+  "unit": "L002-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].starter",
+      "quote": "except:",
+      "loai": "ma",
+      "vi_sao": "Bài tập tên 'Bắt đúng loại lỗi thay vì nuốt lỗi' qua được mà không bắt đúng loại: giữ nguyên 'except:' trống và chỉ đổi 'pass' thành 'loi = loi + 1' cũng in đúng 'Tổng: 245' và 'Số ô lỗi: 2' (đã chạy). Đầu ra không phụ thuộc vào kỹ năng chính của bài.",
+      "nguon": null,
+      "de_xuat": "Cho đầu ra phụ thuộc vào loại lỗi: vd. thêm vào vòng lặp một lỗi khác loại mà bắt tất cả sẽ đếm nhầm (một ô None gây TypeError phải được đếm riêng, hoặc một biến gõ nhầm trong try mà except trống che đi làm tổng sai), để chỉ except ValueError mới ra đúng expectedOutput.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Một thông báo lỗi tốt nên chứa gì?",
+      "loai": "quiz",
+      "vi_sao": "Nội dung 'hỏng gì, dữ liệu nào, làm gì tiếp' chỉ xuất hiện ở closing (sections[14].lines[0]) và comparison nói sơ ném ngoại lệ kèm dữ liệu; thân bài không dạy thông báo cho người dùng khác thông báo cho nhật ký thế nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn trong phần 'Ném ở đâu, bắt ở đâu' phân biệt thông báo cho người dùng và cho nhật ký (dấu vết ngăn xếp), hoặc thay câu quiz.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Ngoại lệ khác giá trị trả về báo lỗi ở điểm nào?",
+      "loai": "quiz",
+      "vi_sao": "Kiểu báo lỗi bằng giá trị trả về (trả -1, None, mã lỗi) không được dạy ở đâu trong thân bài; nửa sau của đáp án và câu 'Nhiều ngôn ngữ hiện đại chọn cách buộc người gọi phải xử lý tường minh' trong lời giải là kiến thức mới.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[5]: cách cũ là trả về giá trị đặc biệt, người gọi quên kiểm là lỗi trôi qua; ngoại lệ thì tự lan lên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].steps[2].detail",
+      "quote": "tinh_tong chỉ lặp và cộng, không có chính sách cho ô sai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Flow mô tả một chương trình ba tầng (doc_so -> tinh_tong -> tầng xử lý đơn nhập) có khối finally đóng tệp, nhưng khối code ngay trên chỉ có hai tầng, không có tinh_tong, và finally chỉ in chứ không đóng tệp. Lời và mã không khớp (chuẩn mục 4.9).",
+      "nguon": null,
+      "de_xuat": "Hoặc viết code đúng ba tầng như flow, hoặc sửa flow cho khớp vòng for có try/except/finally đang có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Thứ hai, việc dọn dẹp phải chạy trên mọi đường đi",
+      "loai": "ma",
+      "vi_sao": "Khối code chạy được nhưng caption không nêu đầu ra (đã chạy: 'Đọc được: 120', 'Bỏ qua ô sai: invalid literal for int() with base 10: 'abc'', 'Bỏ qua ô sai: ô trống', mỗi ô kèm dòng 'xong ô'). Thông điệp ValueError tiếng Anh của int('abc') đáng được cho thấy vì nó khác hẳn thông điệp tự viết 'ô trống'.",
+      "nguon": null,
+      "de_xuat": "Ghi đầu ra bằng chú thích '# →' cạnh dòng in hoặc trong caption.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Khối lệnh chạy dù có lỗi hay không thường dùng để làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code và exercise nhưng không câu quiz nào đọc mã/dự đoán đầu ra; câu về finally lại né cả tên từ khoá dù code đã dạy finally.",
+      "nguon": null,
+      "de_xuat": "Thêm câu trong rào ``` ```: đoạn try/except ValueError/finally gặp ô 'abc' rồi một NameError - in những dòng nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Bọc mã trong khối bắt lỗi rồi bỏ trống phần xử lý.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý (nuốt lỗi tệ hơn để chương trình dừng, hậu quả lộ ra ở chỗ khác, con số vô lý) xuất hiện gần nguyên văn ở explanation câu mở đầu, callout này, summary.commonMistake và keyTakeaways[0]; whyItMatters và summary.keyIdea cùng câu 'phân biệt một chương trình chạy được với một chương trình dùng được'; quiz[1] và quiz[3].explanation chép paragraph sections[5] và sections[9].",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở callout, viết lại các trường sau để thêm góc nhìn (vd. summary nói cách phát hiện một except trống khi review mã).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba loại lỗi",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn ('Ba loại lỗi', 'Ném ở đâu, bắt ở đâu', 'Hai nguyên tắc còn lại'), và bài vào thẳng một list ngay sau heading đầu, không có đoạn trực giác trước.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, vd. 'Lỗi lường trước khác lỗi lập trình', 'Nơi phát hiện thường không phải nơi biết xử lý'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[2]",
+      "quote": "Khó nhất, và không công cụ nào chỉ ra.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nói quá: kiểm thử, assert, linter và trình kiểm kiểu bắt được nhiều lỗi logic; câu này còn làm yếu bài sau về gỡ lỗi có phương pháp.",
+      "nguon": null,
+      "de_xuat": "Viết 'Khó nhất, vì không có thông báo lỗi nào - chỉ kiểm thử mới bắt được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "phần chiếm phần lớn mã nguồn của một sản phẩm thật",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định định lượng không có nguồn; tỷ lệ mã xử lý lỗi thay đổi rất nhiều theo loại phần mềm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'phần chiếm nhiều mã hơn bạn nghĩ' hoặc dẫn nguồn.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in ba cặp dòng như mô tả; thử doc_s ở dòng 8: finally in 'xong ô '120'' rồi NameError nổi lên đúng như caption nói."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In Tổng: 245, Số ô lỗi: 0 - trượt."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Giữ 'except:' trống, chỉ đổi pass thành loi = loi + 1 -> cũng khớp expectedOutput: bài tập không kiểm kỹ năng bắt đúng loại."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bài này nói về phần chiếm phần lớn mã nguồn của một sản phẩm thật - phần xử lý những gì đi chệch. — có số liệu nào cho tỷ lệ mã xử lý lỗi không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối code cho thấy đúng cơ chế ném ở nơi phát hiện, bắt đúng loại, finally trên mọi đường, kèm thử nghiệm gõ nhầm tên để thấy NameError không bị nuốt.",
+  "giong_van": "Giọng rõ, có hình ảnh ('một con số vô lý'), nhưng cùng một ý lặp ở năm trường và heading là nhãn."
+}

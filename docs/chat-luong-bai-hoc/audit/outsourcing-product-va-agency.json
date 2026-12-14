@@ -1,0 +1,114 @@
+{
+  "slug": "outsourcing-product-va-agency",
+  "id": 335,
+  "unit": "L030-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Người mới ra trường nên ưu tiên tiêu chí nào khi chọn nơi đầu tiên?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không nói gì về người đi trước hay review mã như tiêu chí chọn nơi làm; ý này chỉ xuất hiện ở keyTakeaways[3] và explanation của chính câu hỏi. Người học trả lời bằng phỏng đoán chứ không bằng nội dung đã học.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph một câu nối vòng phản hồi với review mã: với người mới, review mã là vòng phản hồi ngắn nhất, nên nó quan trọng hơn loại hình.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.rank.text",
+      "quote": "Ba năm sau bạn có chiều sâu, nhưng lại lúng túng khi phải làm việc với một hệ thống ngoài vùng quen của mình.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với chính đề scenario: người học đã có hai năm outsourcing 'đụng nhiều miền nghiệp vụ và nhiều mã lạ', và nhánh tốt 'ok' nói 'Bạn mang theo diện đã có từ nơi cũ'. Cùng một công ty sản phẩm, nhánh 'rank' lại kết luận người học mất diện. Hậu quả được gán cho lựa chọn không theo từ tình huống.",
+      "nguon": null,
+      "de_xuat": "Viết lại hậu quả nhánh 'rank': chọn đúng nơi nhưng vì lý do sai, nên không hỏi về hệ thống và vào một nhóm chỉ làm tính năng mới, vẫn không có chiều sâu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ở outsourcing, dự án thường bàn giao rồi khép lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Một phần lớn outsourcing ở Việt Nam chạy theo mô hình ODC/đội riêng dài hạn, kỹ sư bảo trì cùng một hệ thống của khách nhiều năm. Bài không nhắc mô hình này, nên người học có thể loại một vị trí outsourcing có vòng phản hồi dài chỉ vì nhãn loại hình.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: thứ quyết định là mô hình dự án (bàn giao hay đội dài hạn), không phải nhãn công ty; hỏi điều đó khi phỏng vấn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Số năm, vì kinh nghiệm outsourcing bị quy đổi thấp",
+      "loai": "quiz",
+      "vi_sao": "Trên thị trường, một số công ty sản phẩm có quy đổi kinh nghiệm outsourcing thấp hơn khi xếp cấp, nên nhiễu này có thể đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Explanation nói vì sao đây không phải chỗ vướng chính, hoặc thay bằng một nhầm lẫn rõ hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Nơi có đội ngũ đông và cơ cấu rõ ràng để có nhiều đồng nghiệp giàu kinh nghiệm hơn",
+      "loai": "quiz",
+      "vi_sao": "Quiz[3] của chính bài xếp 'có người đi trước để học' là tiêu chí số một; nhiễu này gần với ý đó, và explanation chỉ bác phương án 'công nghệ mới'.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation vì sao đội đông không bảo đảm chiều sâu, hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "là lý do phổ biến khiến người ta nghỉ sau một năm dù không có gì sai với công ty",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định về tần suất không có nguồn; 'phần lớn việc làm IT ở Việt Nam nằm ở ba loại hình này' cũng bỏ qua khối IT nội bộ của ngân hàng, viễn thông, bán lẻ.",
+      "nguon": null,
+      "de_xuat": "Bỏ chữ 'phổ biến' hoặc dẫn nguồn; nhắc IT nội bộ như loại hình thứ tư.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Vòng phản hồi quyết định bạn học được gì",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài một heading; 'không loại nào hơn' lặp ở explanation, callout, feynman.oneLiner, summary; 'khác biệt không nằm ở công nghệ mà ở vòng phản hồi' lặp nguyên ở lead và scenario node 'money'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho agency và cho cách kiểm vòng phản hồi khi phỏng vấn; viết lại câu lặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một bạn làm outsourcing hai năm, đi qua bốn dự án ở bốn lĩnh vực",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ ẩn danh và dựng sẵn, không có một chi tiết thật nào về cách công ty sản phẩm hay outsourcing ở Việt Nam tổ chức công việc.",
+      "nguon": null,
+      "de_xuat": "Dùng một mô tả thật về quy trình (vd. hợp đồng bảo trì sau bàn giao, chu kỳ sprint của agency) để ví dụ có chất liệu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Phần lớn việc làm IT ở Việt Nam nằm ở ba loại hình này — có số liệu phân bố việc làm IT theo loại hình công ty không?",
+    "Chọn nhầm loại hình cho giai đoạn nghề nghiệp của mình là lý do phổ biến khiến người ta nghỉ sau một năm — có khảo sát nào về lý do nghỉ việc năm đầu không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy khác biệt giữa ba loại hình về một cơ chế duy nhất là vòng phản hồi giữa quyết định và hậu quả, và dùng nó nhất quán qua quiz và scenario.",
+  "giong_van": "Văn tự nhiên, lập luận gọn và ẩn dụ đầu bếp dễ nhớ, nhưng một heading và nhiều câu chốt lặp giữa các trường."
+}

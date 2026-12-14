@@ -1,0 +1,127 @@
+{
+  "slug": "do-phuc-tap-va-ky-hieu-o-lon",
+  "id": 251,
+  "unit": "L020-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[13].nodes.linear.text",
+      "quote": "Đêm đó báo cáo chạy gần ba giờ",
+      "loai": "ky-thuat",
+      "vi_sao": "Kịch bản lấy 3 phút ở 10.000 đơn và quy luật bậc hai (gấp 10 dữ liệu → gấp 100 thao tác), tức 300 phút = 5 giờ; nút quad tự tính đúng 'ba trăm phút', nhưng nút linear nói 'gần ba giờ', nút hardware nói 'ba tiếng rưỡi', và nút lookup nói bản tuyến tính chạy 'chừng ba mươi phút' - trong khi nếu bản bậc hai mất 3 phút ở 10.000 đơn thì bản tuyến tính chỉ còn vài giây. Các con số tự mâu thuẫn ngay trong khối dạy cách dự đoán bằng bậc.",
+      "nguon": null,
+      "de_xuat": "Thống nhất theo 300 phút ≈ 5 giờ ở mọi nút (nhãn lựa chọn, linear, hardware → khoảng hai tiếng rưỡi); nút lookup nói thời gian còn cỡ giây/vài chục giây vì vòng trong biến mất, không phải 30 phút.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].concepts[5].vi",
+      "quote": "Luỹ thừa",
+      "loai": "bien-tap",
+      "vi_sao": "O(2ⁿ) là độ phức tạp hàm mũ; trong tiếng Việt toán học 'luỹ thừa' (hàm luỹ thừa xᵃ) gợi tới bậc đa thức như n², nên nhãn này dễ làm người học lẫn hai nhóm khác hẳn nhau.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Hàm mũ' (exponential).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].concepts[3].def",
+      "quote": "Sắp xếp trộn, sắp xếp nhanh",
+      "loai": "ky-thuat",
+      "vi_sao": "Sắp xếp nhanh chỉ n log n ở trường hợp trung bình; trường hợp xấu nhất là n². Tương tự hàng O(1) ghi 'Tra bảng băm' không kèm 'trung bình' (bài 245 vừa dạy bảng băm suy biến thành tuyến tính). Bài dạy O lớn mà không phân biệt trung bình/xấu nhất là đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu phân biệt trường hợp xấu nhất và trung bình; ghi 'sắp xếp nhanh (trung bình)', 'tra bảng băm (trung bình)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "Đếm bước khi n gấp đôi: bậc lộ ra trong tỷ lệ",
+      "loai": "ma",
+      "vi_sao": "Mã in 'n=100 100 | 10000 | 6', 'n=200 200 | 40000 | 7', 'n=400 400 | 160000 | 8' (đã chạy) nhưng chú thích không nêu đầu ra hay tỷ lệ cần nhìn (×2, ×4, +1); người học phải tự suy.",
+      "nguon": null,
+      "de_xuat": "Ghi đầu ra vào caption và nói rõ: tuyến tính ×2, bậc hai ×4, logarit chỉ +1 mỗi lần n gấp đôi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].data[4].values",
+      "quote": "1000000",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ cột trục tuyến tính, cột lớn nhất 1.000.000 nên O(1), O(log n), O(n) (1, 10, 1.000) và cả O(n log n) (10.000 = 1%) gần như vô hình; khối hình chỉ cho thấy một cột.",
+      "nguon": null,
+      "de_xuat": "Đổi sang biểu đồ đường số thao tác theo n trên khoảng nhỏ, hoặc tách bậc hai ra, hoặc dùng log số thao tác và nói rõ trong caption.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Ký hiệu O lớn bỏ qua điều gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code và exercise nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1); hai trong năm câu là câu 'là gì' (quiz[0], quiz[3]). Câu xác định bậc của vòng lồng chỉ có ở practicePrompt.",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu đọc mã: đưa đoạn vòng lặp lồng/chia đôi trong rào ``` và hỏi số bước khi n gấp đôi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Đo trên máy mình cho một con số đúng với đúng máy đó, đúng ngày đó.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn với sections[2] ('Đo trên máy bạn cho một con số đúng với đúng máy đó, đúng ngày đó, đúng bộ dữ liệu đó'); realWorldExample cũng lặp ý của sections[8] về thư viện chuyển sang sắp xếp chèn.",
+      "nguon": null,
+      "de_xuat": "Viết lại whyItMatters bằng một góc khác (ví dụ cái giá của việc phát hiện quá muộn).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Thuật toán sắp xếp có độ phức tạp tốt nhất trên giấy không phải thuật toán mà thư viện chuẩn dùng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mơ hồ: thư viện chuẩn (Timsort, introsort, pdqsort) vẫn là O(n log n) - đúng mức tốt nhất trên giấy; điều đúng là chúng lai và chuyển sang sắp xếp chèn ở mảng con nhỏ.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Thư viện chuẩn không dùng nguyên một thuật toán n log n; nó lai và chuyển sang sắp xếp chèn khi mảng con nhỏ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: n=100 100|10000|6; n=200 200|40000|7; n=400 400|160000|8. Caption không ghi đầu ra."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng mong đợi: trượt (11991 true sau 1999000 bước; 6 true sau 2 bước)."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput; bản thêm vào Set trước khi kiểm tra sẽ cho '6: true sau 2 bước' nên gợi ý 2 thật sự cần thiết."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Set thay vòng lồng có đầu ra phụ thuộc đúng kỹ năng (cả số bước lẫn trường hợp tự ghép muc = 6) và câu mở đầu dạy đúng giới hạn quan trọng nhất của O lớn.",
+  "giong_van": "Câu ngắn, tự nhiên, ít thuật ngữ tự chế; heading 'Sáu bậc bạn sẽ gặp' và 'Giới hạn phải nhớ' còn là nhãn hơn là mệnh đề, và vài câu lặp nguyên văn giữa whyItMatters, thân bài, realWorldExample."
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "dinh-danh-va-xac-thuc-nguoi-dung-vn",
+  "id": 1452,
+  "unit": "L062-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Số điện thoại lúc đăng ký, căn cước và đối chiếu khuôn mặt trước lần rút đầu tiên",
+      "loai": "thoi-diem",
+      "vi_sao": "Sản phẩm cho nạp tiền vào ví nội bộ và rút ra ở Việt Nam nhiều khả năng rơi vào dịch vụ trung gian thanh toán/ví điện tử, nơi quy định của NHNN yêu cầu định danh khách hàng (eKYC) ngay khi mở ví và xác thực sinh trắc học cho một số giao dịch. Bài coi pháp luật là 'sàn' nhưng không nói sàn đó với ví nằm ở đâu, nên đáp án được khoá có thể dưới mức bắt buộc. Chưa tra được văn bản hiện hành.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation và sections[3] một câu: với ví điện tử có nạp/rút, quy định đặt sẵn mức định danh lúc mở ví; bài toán tối ưu là các bậc phía trên mức đó.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Ở mức tối thiểu mà quy định pháp luật yêu cầu đối với loại dịch vụ đó",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu dạy rằng quy định là 'sàn bắt buộc', còn đáp án được khoá là 'đủ để chặn tạo tài khoản hàng loạt, không hơn'. Với mạng xã hội/dịch vụ cộng đồng ở VN, quy định có thể yêu cầu xác thực số điện thoại; khi đó nhiễu này trùng hoặc cao hơn đáp án, và một người hiểu bài bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Mức sàn pháp luật, cộng đủ để chặn tạo tài khoản hàng loạt' hoặc đổi nhiễu thành một sai lầm khác.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Xác thực chặt không phải là an toàn hơn; nó chỉ là đắt hơn",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với chính chart ở sections[6] và list ở sections[2]: bậc cao hơn chặn được nhiều tài khoản giả hơn, tức là an toàn hơn. Điều bài muốn nói là 'không phải lúc nào cũng đáng', nhưng câu chốt nói ngược sự thật.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Xác thực chặt hơn thì an toàn hơn, nhưng cái giá trả bằng người dùng thật - nên nó chỉ đáng ở chỗ thiệt hại xứng với giá đó.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Số dùng một lần mua được, nên nó chặn tài khoản rác chứ không chứng minh danh tính",
+      "loai": "thoi-diem",
+      "vi_sao": "Bài về người dùng Việt Nam nhưng không nhắc rằng thuê bao di động ở VN phải đăng ký chính chủ và đối chiếu thông tin; 'số dùng một lần mua được' vẫn có thật (sim rác, số ảo nước ngoài) nhưng mức độ phụ thuộc quy định hiện hành. Không sai, nhưng thiếu bối cảnh VN mà tiêu đề hứa.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu bối cảnh VN vào sections[3]: số đăng ký chính chủ vẫn không chứng minh người đang dùng là chủ số.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Dữ liệu giấy tờ tuỳ thân sau khi xác thực xong nên xử lý thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không có khối nào nói về lưu hay xoá ảnh giấy tờ; ý này chỉ có ở keyTakeaways[3] và application.secondary, không có lý do hay nghĩa vụ lưu trữ nào được giải thích.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[3] hoặc sections[4] bằng một câu về giữ kết luận, bỏ ảnh gốc, và ngoại lệ nghĩa vụ lưu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Ở màn hình đăng ký, nó đứng giữa người dùng và thứ họ chưa biết có đáng không",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện gần nguyên văn ở sections[4], quiz[0].explanation, scenario node 'kyc'/'mat' và keyTakeaways[1] - năm lần cho một ý.",
+      "nguon": null,
+      "de_xuat": "Giữ câu ở callout; viết lại lời giải quiz[0] và keyTakeaways[1] để thêm góc nhìn (ví dụ số đo tỷ lệ hoàn tất).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items",
+      "quote": "Đối chiếu khuôn mặt: khớp người ngồi trước máy với ảnh trên giấy tờ",
+      "loai": "su-pham",
+      "vi_sao": "Bốn bậc chỉ được nêu thành list, không giải thích cơ chế từng bậc chặn gì và lọt gì (giấy tờ mượn được - vì sao khuôn mặt giải quyết; chống giả mạo ảnh chụp/liveness không được nhắc). Không có bối cảnh VN nào (căn cước gắn chip, ứng dụng định danh quốc gia) dù tiêu đề là 'người dùng VN'.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành paragraph nhiều đoạn có cụm in đậm cho từng bậc: chặn gì, lọt gì, tốn gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "cả hai con số đều tốt lên - số người dùng thật và số tài khoản bị chặn",
+      "loai": "bien-tap",
+      "vi_sao": "Nới yêu cầu ở bước đăng ký thì số tài khoản bị chặn ở đăng ký giảm chứ không 'tốt lên'; câu không nói rõ 'tốt lên' nghĩa là chặn nhiều hơn ở đâu, nên đọc như mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: tài khoản giả bị chặn đúng ở bước rút tiền, nơi chúng gây thiệt hại.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Sản phẩm của bạn cho người dùng nạp tiền vào ví nội bộ và rút ra - quy định NHNN hiện hành về định danh khi mở ví điện tử và xác thực sinh trắc học giao dịch?",
+    "Quy định pháp luật là sàn bắt buộc và nó chỉ nói mức tối thiểu cho vài loại dịch vụ - mạng xã hội/dịch vụ cộng đồng ở VN 2026-11 có bắt buộc xác thực số điện thoại tài khoản không?",
+    "Số dùng một lần mua được - tình trạng đăng ký thuê bao chính chủ ở VN 2026-11?",
+    "Giữ kết quả xác thực và bỏ ảnh gốc, trừ khi có nghĩa vụ phải lưu - nghĩa vụ lưu hồ sơ nhận biết khách hàng (phòng chống rửa tiền) và quy định bảo vệ dữ liệu cá nhân hiện hành?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý chính 'đặt bậc xác thực ngay trước hành động gây thiệt hại' được dẫn nhất quán qua callout, scenario nhiều nhánh và câu luyện tập.",
+  "giong_van": "Tự nhiên, câu gọn, có lập luận; nhưng một ý được lặp tới năm lần và thân bài thiếu chi tiết riêng của Việt Nam."
+}

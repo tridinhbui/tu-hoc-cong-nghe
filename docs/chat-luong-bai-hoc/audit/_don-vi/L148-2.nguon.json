@@ -1,0 +1,20 @@
+{
+  "unit": "L148-2",
+  "claims": [
+    {
+      "slug": "mini-viet-lai-ba-dong-so-trong-bao-cao-thang",
+      "where": "application.secondary",
+      "quote": "Mai dashboard sẽ hỏi bạn đã viết lại ba dòng chưa; ghi lại dòng nào khó nhất.",
+      "claim": "Hôm sau dashboard có hỏi lại việc 'Làm ngay' của bài này.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "repo:app/api/yesterday-task/route.ts", "trich": "Cửa sổ 6-72 giờ ... lesson.application.message"},
+        {"url": "repo:components/YesterdayTaskCard.tsx", "trich": "\"Hôm qua bạn thử chưa?\" - hỏi lại việc \"Làm ngay\""},
+        {"url": "repo:components/DashboardClient.tsx:1300", "trich": "<YesterdayTaskCard /> ở cột phải dashboard"}
+      ],
+      "de_xuat": "Giữ nguyên. Tuỳ chọn: đổi thành 'Lần tới mở dashboard (trong ba ngày), bạn sẽ được hỏi đã thử chưa; tự ghi lại dòng nào khó nhất.' để khớp đúng hành vi.",
+      "ghi_chu": "Khẳng định nội bộ sản phẩm, không có nguồn web áp dụng; xác minh bằng mã trong repo. Dashboard gắn YesterdayTaskCard; API /api/yesterday-task lấy bài hoàn thành GẦN NHẤT trong cửa sổ 6-72 giờ và hiện application.message (nội dung 'ba con số... viết lại một dòng') với nút 'Mình thử rồi'/'Chưa kịp'. Điều kiện: phải đăng nhập (401 nếu không), bài này phải là bài hoàn thành gần nhất (học thêm bài khác sau đó thì thẻ hỏi bài kia), và chỉ hỏi một lần mỗi máy (localStorage). Thẻ không có chỗ ghi 'dòng nào khó nhất' - vế sau là lời dặn người học tự ghi, không phải tính năng; đọc như vậy thì không sai. Câu tương tự xuất hiện trong 11 tệp lessons-data."
+    }
+  ]
+}

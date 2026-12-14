@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "da-kenh-tra-loi-binh-luan-xau-ma-khong-cai-nhau",
+    "where": "sections[7].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗ hổng là có thật nhưng lời buộc nói quá. Callout gộp cả 'đăng thông tin cá nhân của người khác' và 'lăng mạ' vào cùng một bước công khai: 'chỉ trả lời ngắn rằng đã ghi nhận'. Cả bài, gồm flow bước 4, quiz[3], list bước 4 và keyTakeaways, không hề nhắc tới bước khoanh vùng tức thì: ẩn hoặc báo cáo bình luận đang làm lộ số điện thoại, địa chỉ của nhân viên. Bài cũng bắt trả lời công khai ngay dưới chính bình luận ấy. Phần nói quá: bài không hề dạy giữ bình luận đó hiển thị. Ở quiz[3], đáp án đúng là 'Báo quản lý ngay... không nhắc lại các thông tin cá nhân đó', là chuyển lên người có quyền. Còn keyTakeaway 'Không xoá bình luận chê chỉ vì nó khó nghe' có điều kiện 'chỉ vì nó khó nghe', nên không cấm gỡ một bình luận làm lộ thông tin cá nhân. openingQuestion.explanation thì nói về một bình luận chê dịch vụ, không phải ca lộ thông tin. Vậy đây là thiếu một bước cho ca nặng nhất, không phải dạy sai thẳng. Mức Medium chứ không phải High, vì phần có chấm điểm (quiz[3]) đã chấm đúng.",
+    "bang_chung": "sections[7].text: 'đăng thông tin cá nhân của người khác, hoặc lăng mạ... Bạn chỉ trả lời ngắn rằng đã ghi nhận'. quiz[3].options[0] (correct 0): 'Báo quản lý ngay để xử lý, và không nhắc lại các thông tin cá nhân đó'. keyTakeaways[4]: 'Không xoá bình luận chê chỉ vì nó khó nghe.' Lục cả bài không có từ 'ẩn' hay 'báo cáo' áp cho bình luận. Không tra được nguồn chính sách nền tảng: hết lượt WebSearch, còn WebFetch trang chính sách quyền riêng tư của Meta chỉ trả về tiêu đề."
+  },
+  {
+    "slug": "da-kenh-do-hieu-qua-bai-viet-bang-so-nho",
+    "where": "sections[5].steps[4].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật. Bước 5 dạy đổi một thứ rồi so hai hoặc ba kỳ liên tiếp, tức là so trước và sau theo thời gian. 'Giữ nguyên thứ còn lại' thì không làm được qua các tuần, vì chủ đề và sự kiện mỗi kỳ một khác. Đó chính là những yếu tố gây nhiễu mà quiz[2].explanation của bài này liệt kê: 'khác giờ gửi, khác chủ đề hoặc khác nhóm nhận'. Dòng feynman cuối ('so hai kỳ') cũng dạy y như vậy. Bài 2672 cùng track personal dạy ngược lại. Ở bài đó, openingOptions[1] 'Gửi tiêu đề A tuần này, rồi tiêu đề B tuần sau và so hai tuần' là phương án sai, và summary.commonMistake gọi chính cách này là lỗi thường gặp. Vậy bài này vi phạm quy tắc 5 (không mâu thuẫn bài khác). Lặp lại qua nhiều kỳ có làm giảm nhiễu ngẫu nhiên, nhưng không khử được yếu tố gây nhiễu. Hạ xuống Medium: đây là phần dạy, không phải câu quiz có chấm điểm, và cách so trước-sau có lặp lại là cách yếu chứ không vô nghĩa.",
+    "bang_chung": "Bài 2218, step[4].detail: 'Đổi một thứ mỗi lần... giữ nguyên thứ còn lại, so hai hoặc ba kỳ liên tiếp'. Bài 2218, quiz[2].explanation: 'có thể khác giờ gửi, khác chủ đề hoặc khác nhóm nhận'. Bài 2672 (thu-hai-cach-viet-tieu-de-email-so-sanh-don-gian), summary.commonMistake: 'Gửi bản A tuần này và bản B tuần sau rồi so'. Bài 2672, openingQuestion.explanation: 'Gửi lần lượt hai tuần thì tuần nào có ngày lễ hay sự kiện cũng ảnh hưởng kết quả'."
+  },
+  {
+    "slug": "da-kenh-do-hieu-qua-bai-viet-bang-so-nho",
+    "where": "sections[9].nodes.s2.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Cùng một lỗi với step[4], nên đúng về bản chất. Nhưng câu chữ ở đây mơ hồ hơn: 'thử hai kiểu tiêu đề trong hai tuần' cũng có thể hiểu là chạy phép thử chia đôi kéo dài hai tuần. Kết thúc good của bài 2672 cũng có dạng 'Hai tuần sau bạn có hai kết quả'. Đọc trong ngữ cảnh của bài này, gồm step[4] 'so hai hoặc ba kỳ liên tiếp' và câu chỉ nhắc 'giữ nguyên giờ gửi' mà không nói chia danh sách, thì hiểu là so lần lượt là tự nhiên nhất, nên bài đang khen một thiết kế yếu. Hạ xuống Low: phương án còn lại ('nhờ AI cho biết tiêu đề nào tốt hơn') đúng là tệ hơn, nên người học không bị chấm ngược khi chọn; chỉ là nhãn good đang xác nhận một thiết kế mà bài 2672 coi là lỗi. Nên sửa cùng lúc với step[4], ví dụ thêm 'chia danh sách hai nửa ngẫu nhiên, gửi cùng lúc'.",
+    "bang_chung": "s2.choices[0].label: 'Đề xuất thử hai kiểu tiêu đề trong hai tuần, giữ nguyên giờ gửi, rồi so', dẫn tới next 'good'. Kết thúc good của bài 2672: 'Hai tuần sau bạn có hai kết quả', là phép chia đôi lặp lại, nên nhãn bên bài 2218 có thể đọc theo cả hai cách."
+  }
+]

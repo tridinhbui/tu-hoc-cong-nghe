@@ -1,0 +1,100 @@
+{
+  "slug": "nhan-ra-so-lieu-thieu-gia-thich-truoc-khi-noi-nguyen-nhan",
+  "id": 2656,
+  "unit": "L147-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Vì biểu đồ chỉ vẽ được một đường trong mỗi lần",
+      "loai": "quiz",
+      "vi_sao": "Cùng với \"Vì số liệu ít hơn 100 dòng thì không được dùng\", đây là nhiễu không ai hiểu bài lại chọn; câu hỏi tương quan/nhân quả còn thực chất hai phương án (luật 3, 4 AGENTS.md).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Vì cần ít nhất hai tuần liền cùng chiều mới tính là nhân quả\" hoặc \"Vì chỉ khi hệ số tương quan gần 1 mới chứng minh được nhân quả\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Sếp hỏi 'sao doanh thu tuần này giảm?'. Bạn mới có bảng số. Trả lời thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Gần như chép lại openingQuestion với bốn phương án cùng nội dung; người học đã thấy đáp án và lời giải ở câu mở đầu nên câu quiz này không đo gì.",
+      "nguon": null,
+      "de_xuat": "Đổi sang câu chẩn đoán: cho một đoạn báo cáo mẫu và hỏi câu nào trộn giả thuyết vào phần 'điều đã thấy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi hai sự việc xảy ra cùng lúc, còn có thể có một yếu tố thứ ba gây ra cả hai hoặc chỉ là trùng hợp.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi (tương quan không phải nhân quả, biến gây nhiễu) chỉ được nêu một câu, không có ví dụ từng bước; bài cũng không dạy cách dùng chính số liệu để loại giả thuyết (cắt theo mặt hàng/chi nhánh: nếu giảm dồn vào hai mặt hàng thì nghiêng về hết hàng).",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau đoạn này: ví dụ cụ thể yếu tố thứ ba, và cách cắt bảng theo chiều khác để thu hẹp giả thuyết trước khi đi hỏi người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Viết điều bảng cho thấy, không chứa chữ 'vì'.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại gần nguyên bốn bước của flow ở sections[4], và đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối - luật hình dạng 1).",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc thay list bằng một paragraph nói hệ quả (vì sao báo theo ba phần giữ được uy tín cho lần sau).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Số liệu cho thấy cái gì, không cho thấy cái gì",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; đọc riêng heading không ra dàn ý lập luận. Analogy thợ điện đặt ở khối feynman nên nằm trong mục gập, phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề (vd. 'Mọi câu bắt đầu bằng vì là giả thuyết', 'Dữ liệu thiếu thì ghi ra, đừng lấp'), đưa ý thợ điện vào paragraph đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.choices[1].label",
+      "quote": "Điền tạm số trung bình cho chi nhánh thiếu số và kết luận luôn",
+      "loai": "su-pham",
+      "vi_sao": "Nút s1 nói 'số đơn giảm ở cả ba chi nhánh' - không có chi nhánh nào thiếu số được nêu trước, nên lựa chọn này xuất hiện tiền đề chưa có trong tình huống.",
+      "nguon": null,
+      "de_xuat": "Thêm vào s1 hoặc s2 một câu 'chi nhánh C chưa gửi số thứ Tư'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Nói rõ điều số liệu cho thấy và điều chưa biết vừa trung thực, vừa cho sếp biết cần hỏi ai tiếp.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'nói điều đã thấy, điều chưa biết, cần hỏi ai' lặp ở whyItMatters, lead, explanation, callout, summary.formula, keyTakeaways[3] và closing mà ít khi thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại summary/closing để thêm góc nhìn, vd. về chi phí uy tín khi một lý do đoán bị phản bác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario chiều thứ Năm cho thấy rõ hậu quả cụ thể của việc đoán nguyên nhân và có nhánh tốt hợp lý (kiểm hai giả thuyết dễ nhất trước giờ họp).",
+  "giong_van": "Câu ngắn, tự nhiên, đúng giọng công sở; nhưng ý chính lặp ở quá nhiều trường và chỉ có một heading nên đọc như checklist hơn là lập luận."
+}

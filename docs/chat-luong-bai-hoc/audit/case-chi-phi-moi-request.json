@@ -1,0 +1,140 @@
+{
+  "slug": "case-chi-phi-moi-request",
+  "id": 1003,
+  "unit": "L038-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Băng thông bị tiêu thụ khi trả kết quả về cho người dùng cuối cùng",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi \"Khoản nào KHÔNG tỷ lệ với số request?\" coi băng thông trả về người dùng là khoản tỷ lệ (phương án sai), nhưng chính thân bài (sections[6].items[1], heading \"Ba khoản không đi theo lưu lượng\") và practicePrompt dạy \"truyền dữ liệu ra ngoài\" là khoản KHÔNG đi theo lưu lượng. Người học đọc kỹ thân bài có lý do chọn phương án này.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một quan điểm: phí egress tính theo GB nên đi theo lưu lượng × kích thước phản hồi; đổi distractor sang khoản rõ ràng tỷ lệ (số lần gọi API tính theo lượt) hoặc sửa thân bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba khả năng kia đều có thể đúng, nhưng chúng là giả thuyết cần kiểm chứ không phải kết luận đọc thẳng từ con số.",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu đều có thể đúng; \"Nhà cung cấp đã tăng giá\" và \"request nặng hơn\" là những nguyên nhân thật làm chi phí mỗi request tăng khi lưu lượng đứng yên, và đáp án khoá (\"rò rỉ\") cũng chỉ là một giả thuyết. Câu hỏi \"có nghĩa gì\" không giới hạn nên nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"kết luận nào đọc thẳng được từ con số\" với đáp án \"mỗi đơn vị phục vụ đang đắt lên, cần tìm nguyên nhân\", hoặc thay các nhiễu bằng diễn giải sai thật (vd. \"hệ thống đang mở rộng có lợi\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[1]",
+      "quote": "Truyền dữ liệu ra ngoài: rất rẻ khi đi vào và đắt bất ngờ khi đi ra khỏi nhà cung cấp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đặt egress dưới heading \"Ba khoản không đi theo lưu lượng\" là sai cơ chế: egress tính theo GB truyền ra, nên tăng cùng lưu lượng; nó chỉ tăng nhanh hơn số request khi kích thước phản hồi tăng. Câu trong item chỉ nói về giá, không giải thích vì sao khoản này lệch khỏi số request. Cùng lỗi ở practicePrompt.options[0].",
+      "nguon": null,
+      "de_xuat": "Viết rõ: egress đi theo số byte chứ không theo số request, nên một tính năng trả ảnh/tệp lớn hơn làm nó tăng nhanh hơn lưu lượng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Cái thứ nhất phục vụ gấp rưỡi lưu lượng - chi phí mỗi request giảm, hệ thống đang mở rộng có lợi.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao chi phí mỗi request giảm khi lớn lên (chi phí cố định chia cho nhiều request hơn) và vì sao tăng khi lưu lượng giảm (realWorldExample) không được giải thích; bài chỉ nêu phép chia và liệt kê ba khoản.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph tách chi phí cố định và chi phí biến đổi, nói phép chia phản ánh tỷ lệ giữa hai phần đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "interactiveType",
+      "quote": "chart",
+      "loai": "bien-tap",
+      "vi_sao": "interactiveType \"chart\" hiển thị InteractiveChart - biểu đồ tăng trưởng tuyến tính so với nhân bội theo lãi suất và số năm - không liên quan gì tới chi phí mỗi request.",
+      "nguon": null,
+      "de_xuat": "Bỏ interactiveType hoặc thay bằng khối chart chi phí cố định/biến đổi theo lưu lượng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Đo thêm theo đơn vị nghiệp vụ - mỗi đơn hàng, mỗi người dùng hoạt động - để nói chuyện được với người ngoài đội.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai khối list sections[6] và sections[7] liền nhau, không paragraph nối, khối thứ hai không heading - vi phạm luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Thêm heading và paragraph nối, hoặc gộp list thứ hai vào flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Một con số chi phí mỗi request đơn lẻ nói lên điều gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1), và không câu nào bắt tính chi phí mỗi request từ số liệu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: tổng 100 → 140, request 50 → 75, chi phí mỗi request đổi bao nhiêu phần trăm (−6,7%), nhiễu là +40% (tính trên tổng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Chia hoá đơn cho lưu lượng để tách phần chi tiêu do lớn lên khỏi phần do lãng phí.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"tách tăng trưởng khỏi lãng phí\" lặp gần nguyên câu ở openingOptions[0], keyTakeaways[0], summary.keyIdea, quiz[0], heading sections[1] và sections[9].steps[1].",
+      "nguon": null,
+      "de_xuat": "Để keyIdea thêm góc nhìn khác (vd. xu hướng quan trọng hơn một điểm đo).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Đó là lý do vòng đời lưu trữ vừa là biện pháp bảo mật vừa là khoản tiết kiệm.",
+      "loai": "su-pham",
+      "vi_sao": "Vòng đời lưu trữ và khía cạnh bảo mật không được dạy trong bài; \"Lưu trữ chỉ tăng chứ không giảm\" cũng là nói quá.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế bảo mật hoặc nêu vòng đời lưu trữ trong thân bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy được, in +40.0% và 'có chỗ đang bị đốt' cho cả A lẫn B - trượt như thiết kế."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: A 2.00 -> 1.87 (-6.7%), B 2.00 -> 2.80 (+40.0%). Cần sửa cả phép tính phần trăm lẫn kết luận."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Truyền dữ liệu ra ngoài: rất rẻ khi đi vào và đắt bất ngờ khi đi ra khỏi nhà cung cấp. — Ở 2026-11 các nhà cung cấp lớn còn miễn phí ingress và tính phí egress theo GB không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "case-chi-phi-va-kien-truc",
+      "noi_dung": "Bài này coi tài nguyên bật rồi quên tắt (môi trường thử chạy sáu tháng) là khoản lãng phí thật và tắt nó là cách sửa đúng (scenario nodes.nhan); bài kia xếp \"tắt môi trường thử\" vào phản ứng với triệu chứng, chi phí sẽ quay lại."
+    }
+  ],
+  "diem_manh": "Exercise dựng đúng tình huống hai dịch vụ cùng tăng 40% tổng chi phí nhưng trái ngược nhau, và các phép tính phần trăm trong bài đều khớp.",
+  "giong_van": "Rõ, câu ngắn và tự nhiên; khung bài lặp y hệt bài trước (formula, comparison, hai list liền nhau) và ý chính lặp ở nhiều trường."
+}

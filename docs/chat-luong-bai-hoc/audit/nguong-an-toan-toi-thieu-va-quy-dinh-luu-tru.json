@@ -1,0 +1,140 @@
+{
+  "slug": "nguong-an-toan-toi-thieu-va-quy-dinh-luu-tru",
+  "id": 1234,
+  "unit": "L053-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].text",
+      "quote": "nhiều quy định đặt CẢ hai thời hạn - giữ tối thiểu VÀ xoá tối đa",
+      "loai": "ky-thuat",
+      "vi_sao": "Đây là khẳng định trung tâm của bài (lặp ở quiz[2], keyTakeaways, summary, bài tập, scenario) nhưng không dẫn quy định nào. Phần lớn luật bảo vệ dữ liệu đặt nghĩa vụ xoá dưới dạng nguyên tắc 'không giữ lâu hơn mức cần cho mục đích' chứ không phải một thời hạn tối đa bằng số; dạy rằng nghĩa vụ xoá là 'một vế thời hạn tối đa' dễ khiến người học kết luận quy định không ghi số tối đa thì được giữ mãi.",
+      "nguon": null,
+      "de_xuat": "Nêu một hai quy định thật làm ví dụ và nói rõ vế xoá thường là nguyên tắc giới hạn lưu trữ theo mục đích; giữ ví dụ 5/7 năm là số minh hoạ.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Xin ý kiến bộ phận pháp lý trước khi quyết định giữ lâu hơn mức yêu cầu",
+      "loai": "quiz",
+      "vi_sao": "Khi chính bài dạy quy định có thể đặt thời hạn xoá tối đa và scenario để 'nhóm pháp chế' quyết giữ bảy năm, hỏi pháp lý trước khi giữ lâu hơn là việc đúng mà người hiểu bài bảo vệ được. Lời giải cũng tự nhận phương án 'Giữ lâu hơn hẳn…' là 'cách triển khai tốt', trong khi câu hỏi 'Nên làm gì' không giới hạn 'trước tiên'.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Bước nào giữ được quyết định qua lần rà soát sau?' và viết nhiễu thành sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Một công việc tự động xoá dữ liệu quá hạn, chạy theo lịch và có cảnh báo khi lỗi",
+      "loai": "quiz",
+      "vi_sao": "Ý 'chính sách chỉ có thật khi có cơ chế tự động thi hành, kèm cảnh báo khi lỗi' - phần lời giải gọi là 'phần quyết định' - không được dạy trong thân bài: chỉ có ở closing, realWorldExample (không nhắc cảnh báo) và scenario (khối thực hành thứ hai, nằm trong mục gập). Đáp án đúng cũng là phương án dài nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading và đoạn trong thân bài (trước closing, sau bài tập để không dời vị trí khối thực hành) dạy cơ chế thi hành và vì sao cần cảnh báo khi lỗi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].title",
+      "quote": "Quy định giữ nhật ký năm năm, và cả xoá sau bảy năm",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề scenario nói quy định xoá sau bảy năm, nhưng nội dung nút b nói quy định 'phải xoá dữ liệu cá nhân sau tối đa tám năm' và bảy năm là lựa chọn của đội.",
+      "nguon": null,
+      "de_xuat": "Đổi tiêu đề thành '... và cả xoá sau tối đa tám năm' hoặc thống nhất con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì nó được viết cho trường hợp trung bình của cả ngành, không cho hệ thống của bạn",
+      "loai": "ky-thuat",
+      "vi_sao": "Mức lưu giữ tối thiểu thường đặt theo nhu cầu của cơ quan quản lý (kiểm toán, thời hiệu khởi kiện, thuế), không phải 'trường hợp trung bình' của doanh nghiệp; lời giải còn nói quá ('không thể tối ưu cho tổ chức nào'). Nhiễu 'đặt mức thấp để mọi doanh nghiệp đều đáp ứng được' gần như trùng ý subtitle 'mức thấp nhất còn hợp pháp'.",
+      "nguon": null,
+      "de_xuat": "Viết lại lập luận: quy định đặt sàn cho mục đích của cơ quan quản lý, còn nhu cầu tra lại của hệ thống bạn là một câu hỏi riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba lựa chọn kia là chi phí và đều trả được bằng tiền.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải thừa nhận ba nhiễu là tác hại thật của việc giữ lâu (chi phí, công quản lý, truy vấn chậm), với câu hỏi 'Vì sao giữ ... lâu hơn mức cần cũng là một rủi ro?' người học chọn chi phí không hẳn sai; câu mở đầu còn gọi 'tăng chi phí' là 'đúng về chi phí'.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Rủi ro nào không trả được bằng tiền khi giữ lâu?' hoặc viết nhiễu thành sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Nhiều đội đặt chính sách lưu trữ bằng đúng mức quy định yêu cầu, và mức đó được thiết kế cho trường hợp trung bình chứ không cho hệ thống của họ.",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters; closing lặp gần nguyên văn quiz[3].explanation ('công việc dừng ba tháng mà không ai biết') và quiz[4].explanation ('người rà soát ba năm sau ... cắt nó về sàn'); keyTakeaways lặp lại cùng các câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng một tình huống, và closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Quy định là một sàn",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading và thân bài gồm một callout, một comparison, một paragraph: cơ chế chỉ được nêu. Không có ví dụ quy định thật (luật kế toán, luật dữ liệu cá nhân, chuẩn thanh toán thẻ) hay ví dụ cách cài đặt công việc xoá (TTL, lifecycle rule, job theo lịch), nên phần ứng dụng dừng ở mức khẩu hiệu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho từng bước lập luận và một ví dụ thật về chính sách lưu trữ có hai vế cùng cơ chế thi hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Lựa chọn thứ hai đúng về chi phí",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở đầu gọi phương án theo vị trí (không bị đảo nên hiện vẫn trỏ đúng).",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Phương án đúng năm năm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in '9 năm: có thể xoá', trượt như mong đợi"
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: in đúng expectedOutput; biên 7 năm vẫn 'có thể xoá' khớp gợi ý"
+    },
+    {
+      "where": "sections[7] chart",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Độ dốc tổng khi x<need là rate-10 < 0 vì rate ≤ 9, nên cực tiểu đúng ở x = need như caption nói; không NaN ở biên"
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "nhiều quy định đặt CẢ hai thời hạn - giữ tối thiểu VÀ xoá tối đa — cần dẫn ít nhất một quy định hiện hành (2026-11) có thời hạn xoá tối đa bằng số, và phân biệt với nguyên tắc giới hạn lưu trữ theo mục đích."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python và biểu đồ rủi ro hai chiều cho thấy đúng ý 'sàn không phải mức tối ưu' và vế xoá tối đa bị bỏ quên.",
+  "giong_van": "Câu ngắn, dễ đọc nhưng nhiều khẩu hiệu viết HOA, ít heading, và cùng vài câu lặp lại ở lead, closing, quiz và keyTakeaways."
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "mini-du-an-so-tay-1-1-cho-ca-nhom",
+  "id": 2069,
+  "unit": "L088-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Hỏi họ tuần này có chuyện gì mới không",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này gần như trùng đáp án đúng của bài 6 cùng chặng (chuan-bi-cuoc-1-1-dau-tien): ở đó cách mở đầu tốt nhất là câu hỏi mở về điều vướng trong tuần, 1-1 là 'buổi dành cho người đối diện', và khung 30 phút đặt việc chốt lời hứa ở 10 phút CUỐI. Bài này lại dạy mở đầu bằng 'hỏi ai đã làm được gì' - đúng kiểu rà tiến độ mà bài 6 cảnh báo biến buổi gặp thành báo cáo. Người học hiểu bài 6 bảo vệ được phương án nhiễu này, nên đây là nhiễu cũng đúng và mâu thuẫn bài khác (AGENTS.md luật 5).",
+      "nguon": null,
+      "de_xuat": "Hoà giải hai bài: hoặc đổi câu hỏi thành 'mở lại phần nào của ghi chú trước tiên' và để nhiễu là các mục không thuộc sổ (điểm, thái độ), hoặc dạy rõ trong thân bài rằng mở lời hứa của chính BẠN trong một phút đầu rồi nhường phần lớn buổi cho người kia, và viết lại nhiễu sao cho nó không trùng cách mở bài 6 khuyên.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Dán vào công cụ AI là gửi nó ra ngoài công ty mà họ không biết.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: nhiều công ty dùng công cụ AI doanh nghiệp được cấp phép, dữ liệu nằm trong phạm vi hợp đồng của công ty. Lý do đúng để không dán chuyện riêng là người kể không đồng ý cho nó rời khỏi cuộc nói chuyện, chứ không phải mọi công cụ AI đều đưa dữ liệu ra ngoài công ty. Bài cũng không nhắc kiểm tra chính sách AI của công ty.",
+      "nguon": null,
+      "de_xuat": "Viết thành: 'Dán vào công cụ AI là đưa nó tới một nơi người kể không đồng ý, và với công cụ cá nhân thì còn ra ngoài công ty.' Thêm một câu: kiểm tra công cụ nào công ty cho phép.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Mẫu ba mục",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và nó là nhãn, không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận. Khối feynman (phép so sánh với bác sĩ gia đình - phần trực giác duy nhất) bị đưa vào mục gập 'Học sâu hơn', nên phần thân hiển thị đi thẳng vào danh sách mẫu.",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading dạng mệnh đề (vd. 'Sổ để giữ lời, không để chấm điểm' -> 'Mở lời hứa trước, rồi nhường buổi cho họ' -> 'Chuyện riêng ở ngoài ô chat') và đưa một câu trực giác bác sĩ gia đình vào paragraph đầu thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Nếu người kia biết bạn ghi điểm họ vào đây, họ sẽ nói điều an toàn thay vì điều thật.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế (giữ lời -> tin -> kể thật; ghi điểm -> nói điều an toàn) chỉ được nêu, không được giải thích bước nào; bài không nói giới hạn hay khi nào mẫu không đủ: ghi chú lưu ở đâu, ai xem được, làm gì khi vướng mắc nằm ngoài quyền của bạn, xử lý thế nào khi danh sách lời hứa dài ra qua nhiều tuần.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph về nơi lưu và quyền xem sổ, và một trường hợp biên (lời hứa treo nhiều tuần, vướng mắc cần chuyển lên cấp trên).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Im lặng và hy vọng họ sẽ quên chuyện này trong buổi sau",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần vô nghĩa, loại ngay bằng lẽ thường; cùng câu có 'Xoá dòng đó khỏi ghi chú cho gọn', và quiz[4] có 'Dịch sang tiếng Anh cho AI xử lý tốt hơn'. Quiz[0] là câu nhớ lại mẫu. Câu hỏi phần lớn đoán được mà không cần học bài.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật của trưởng nhóm: 'Làm bù luôn trong tuần rồi mới báo khi đã xong', 'Gộp vào email chung cả nhóm thông báo chậm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Sức khoẻ, gia đình, lương, mâu thuẫn cá nhân: đó là điều họ nói vì tin bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý (ba mục; không dán sức khoẻ/gia đình/lương vào AI; mở việc đã hứa trước) lặp ở whyItMatters, lead, feynman, flow, comparison, callout, keyTakeaways, summary, application và closing gần như cùng câu chữ, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ một chỗ chính cho mỗi ý trong thân bài; viết lại closing và keyTakeaways để thêm hệ quả thay vì chép lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "có 5 bạn trong nhóm và mỗi tuần 1-1 với hai bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Lệch với phần còn lại của bài (aiLab: 'Tôi 1-1 mỗi tuần với từng bạn', 'buổi 1-1 tuần sau'); với nhịp hai bạn một tuần thì mỗi người cách 2-3 tuần mới gặp lại. 'luôn quên việc đã hứa cho bạn đầu tiên' cũng mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Thống nhất nhịp 1-1 mỗi tuần với từng bạn, và nói rõ quên việc hứa với ai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Bạn nói về nhóm làm buổi gặp thành của bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tiếng Việt cụt, đọc không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "'Bạn kể chuyện của nhóm thì buổi gặp thành buổi của bạn.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "toàn bài", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; đã đọc bảng markdown trong aiLab.responses, cú pháp đúng."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "chuan-bi-cuoc-1-1-dau-tien", "noi_dung": "Bài 6 dạy mở 1-1 bằng câu hỏi mở về điều vướng, 1-1 là buổi dành cho người đối diện, chốt việc đã hứa ở 10 phút cuối và cảnh báo rà việc xong chưa biến buổi thành báo cáo tiến độ; bài này dạy mở đầu bằng 'hỏi ai đã làm được gì' và coi 'Hỏi họ tuần này có chuyện gì mới không' là sai."}
+  ],
+  "diem_manh": "Tình huống Vy xuyên suốt từ lead, practicePrompt tới scenario, và flow bốn bước cho thấy đúng vòng ghi - mở lại - đánh dấu của sổ tay.",
+  "giong_van": "Câu ngắn, tự nhiên, xưng hô nhất quán; nhưng chỉ một heading dạng nhãn và cùng vài câu lặp ở gần mười trường khiến bài nghe như danh sách quy tắc hơn là lập luận."
+}

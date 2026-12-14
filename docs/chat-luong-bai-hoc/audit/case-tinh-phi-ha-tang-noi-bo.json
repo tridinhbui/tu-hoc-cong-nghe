@@ -1,0 +1,111 @@
+{
+  "slug": "case-tinh-phi-ha-tang-noi-bo",
+  "id": 1013,
+  "unit": "L039-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].task",
+      "quote": "Mã khởi đầu chia đều cho ba đội và làm phần chưa quy được biến mất.",
+      "loai": "ma",
+      "vi_sao": "Chạy starter: nó in đủ bốn dòng, kể cả 'Chưa quy được: 33 triệu', và 'Tổng: 133 triệu'. Phần chưa quy được không biến mất; lỗi thật là chia cho 3 nhưng lặp qua 4 dòng nên tổng vượt hoá đơn. Đề tả sai mã người học đang sửa.",
+      "nguon": null,
+      "de_xuat": "Sửa đề: 'Mã khởi đầu chia đều cho số đội có nhãn nhưng lặp qua cả bốn dòng, nên tổng thu vượt hoá đơn 33 triệu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Gắn nhãn tài nguyên theo đội là điều kiện cần trước mọi việc khác.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: tách tài khoản/dự án đám mây theo đội (một account hay project mỗi đội) cũng chia được hoá đơn mà không cần nhãn, và là cách phổ biến. quiz[1] khoá 'Không có nhãn thì không chia được hoá đơn về từng đội' dựa trên khẳng định này.",
+      "nguon": null,
+      "de_xuat": "Nêu hai đường quy chi phí: nhãn trên tài nguyên, hoặc tách tài khoản/dự án theo đội; nhãn cần cho phần tài nguyên dùng chung trong cùng tài khoản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Chỉ riêng việc công khai, chưa cần hạn mức nào, thường đã đủ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài khẳng định công khai (showback) hiệu quả mà không giải thích vì sao nó đổi hành vi, cũng không nói giới hạn: khi nào cần tính phí thật vào ngân sách đội (chargeback) hay hạn mức. Cơ chế chỉ được nêu, không được giải thích; thuật ngữ phổ biến showback/chargeback/FinOps không xuất hiện.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn: công khai đổi hành vi vì nó gắn chi phí với tên người quyết định; giới hạn là đội không có động lực khi con số không chạm ngân sách của họ - lúc đó mới cần chargeback. Giữ nguyên thuật ngữ Anh kèm giải thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[0]",
+      "quote": "Bắt đầu bằng gắn nhãn, kể cả khi chưa có kế hoạch chia phí.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai khối list sections[5] và sections[6] đứng liền nhau không có đoạn nối (luật hình dạng 1), và list thứ hai nằm dưới heading 'Ba quy tắc để bảng chi phí được tin' nên heading nói ba mà người đọc gặp sáu ý. Cả bài chỉ có hai heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho list thứ hai (vd. 'Triển khai nhỏ trước, đo bằng hành vi') và một paragraph nối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].rows[0][2]",
+      "quote": "Chặn được chi tiêu, nhưng chặn cả lúc cần thật, và người ta bắt đầu mượn ngăn của người khác",
+      "loai": "bien-tap",
+      "vi_sao": "So sánh hạn mức cứng với công khai xuất hiện ở comparison sections[3], feynman sections[8], quiz[2], keyTakeaways[2] và summary.commonMistake với gần cùng câu chữ; 'vấn đề cấu trúc' lặp ở subtitle, explanation, heading, quiz[0], keyTakeaways[0], closing.",
+      "nguon": null,
+      "de_xuat": "Giữ một chỗ dạy chính (comparison), để feynman thêm góc nhìn mới (vd. khi nào khoá ngăn là đúng) thay vì chép lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Người tạo tài nguyên thấy phần lợi nhưng không thấy phần chi phí",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất ở 4/5 câu quiz (quiz[0], [1], [3], [4]); dù chênh lệch nhỏ, chọn phương án ngắn nhất đạt 80%. Không có câu đọc mã dù bài có exercise Python.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu ngắn ở hai câu; thêm một câu hỏi đọc đoạn mã chia phí (vd. 'Tổng in ra bao nhiêu?' với starter).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Một công ty bật bảng chi phí theo đội",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là một công ty vô danh với kết quả chung chung ('nhiều môi trường thử nghiệm bị tắt'), không có con số; lặp lại đúng điều scenario và quiz[4] đã nói.",
+      "nguon": null,
+      "de_xuat": "Đưa một số cụ thể minh hoạ (tỷ lệ tài nguyên có nhãn, phần trăm chi phí giảm ở môi trường thử nghiệm) và ghi rõ là minh hoạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 33/33/33/33, Tổng 133 triệu - trượt đúng như mong muốn, nhưng khác mô tả trong task."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput 40/25/15/20, Tổng 100 triệu. Đổi so_doi thành 4 cho 25 mỗi dòng nên không qua bằng sửa vặt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đoạn 'lợi ích riêng, chi phí chung' giải thích đúng cơ chế động cơ, và exercise buộc giữ phần chưa quy được thành một dòng riêng - đúng điều bài dạy.",
+  "giong_van": "Câu gọn, có hình ảnh tủ lạnh chung dễ nhớ; nhưng ít heading, cùng một ý lặp ở nhiều trường, và thiếu thuật ngữ gốc showback/chargeback."
+}

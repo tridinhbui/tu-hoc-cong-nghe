@@ -1,0 +1,125 @@
+{
+  "slug": "giao-viec-cho-ai-mo-ta-bai-toan",
+  "id": 1263,
+  "unit": "L057-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Bắt đầu một cuộc trò chuyện mới với câu hỏi được viết lại kỹ càng hơn từ đầu",
+      "loai": "dap-an",
+      "vi_sao": "Phương án nhiễu cũng đúng: viết lại yêu cầu kỹ hơn sau khi đã thấy chỗ bị hiểu sai là cách sửa hợp lệ, nhiều khi tốt hơn (tránh câu trả lời sai đọng lại trong ngữ cảnh); bài cuoc-tro-chuyen-dai-va-viec-bi-quen còn dạy khi nào nên mở cuộc mới. explanation chỉ bác \"lặp lại yêu cầu bằng cách khác\", không bác viết lại kỹ hơn. Câu hỏi \"hiệu quả hơn\" cũng không nói hơn so với gì.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành đúng sai lầm explanation bác: \"Gửi lại đúng yêu cầu cũ, diễn đạt bằng từ khác cho rõ hơn\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Khi câu trả lời đầu tiên không đúng ý, cách sửa nào hiệu quả hơn?",
+      "loai": "quiz",
+      "vi_sao": "Ý \"nói rõ chỗ nào chưa đúng thay vì lặp lại yêu cầu\" chỉ xuất hiện trong closing (sections[11].lines[0]), không có trong thân bài; quiz hỏi một khái niệm thân bài không dạy (brief mục 4).",
+      "nguon": null,
+      "de_xuat": "Chuyển ý này vào thân bài, vd. thành mục thứ ba của sections[8] list hoặc một paragraph sau nó, và để closing thêm góc nhìn khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Nó không chọn ngẫu nhiên - nó chọn mức phổ biến nhất trong dữ liệu, và mức đó thiên về giải thích kỹ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Gán sai cơ chế: độ dài và kiểu giải thích mặc định của trợ lý chat chủ yếu đến từ giai đoạn tinh chỉnh theo chỉ dẫn và phản hồi người (người chấm và mô hình thưởng có thiên lệch ưa câu dài), không phải \"mức phổ biến nhất trong dữ liệu\" huấn luyện ban đầu - phần lớn văn bản trên mạng không có dạng giải thích kỹ từng bước.",
+      "nguon": null,
+      "de_xuat": "Viết \"mặc định do cách trợ lý được tinh chỉnh, và nó thiên về giải thích kỹ\" - không gắn với tần suất trong dữ liệu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Mô hình không ghi nhớ ví dụ của bạn giữa các cuộc trò chuyện",
+      "loai": "thoi-diem",
+      "vi_sao": "Đúng với trọng số mô hình, nhưng nhiều sản phẩm (ChatGPT, Claude) đã có tính năng bộ nhớ giữa các cuộc trò chuyện; câu tuyệt đối có thể khiến người học bất ngờ khi thông tin cũ xuất hiện lại.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: \"mô hình không học từ ví dụ của bạn; một số công cụ có tính năng bộ nhớ lưu lại ghi chú, nhưng đó là văn bản được dán lại vào ngữ cảnh\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Ví dụ cụ thể về đầu vào và đầu ra để mô hình hiểu đúng yêu cầu của bạn",
+      "loai": "quiz",
+      "vi_sao": "Khẳng định \"ràng buộc hay thiếu nhất\" là nhận định thực nghiệm không có nguồn; ví dụ đầu vào/đầu ra cũng rất thường bị thiếu, và explanation không nhắc tới phương án này. Ngoài ra ví dụ không thuộc bốn \"thành phần\" của bài nên phương án lệch khỏi khung câu hỏi.",
+      "nguon": null,
+      "de_xuat": "Bác phương án ví dụ trong explanation, hoặc thay bằng một thành phần trong bốn (nhiệm vụ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Bạn không nêu ràng buộc về định dạng, nên nó chọn mặc định phổ biến nhất",
+      "loai": "quiz",
+      "vi_sao": "Bài dùng \"Định dạng\" làm tên một thành phần riêng (dạng câu trả lời), rồi ở đây gọi định dạng ngày là \"ràng buộc về định dạng\"; người học dễ lẫn hai khái niệm. Phương án \"Yêu cầu của bạn quá ngắn nên mô hình phải suy đoán\" cũng gần đúng và explanation không bác.",
+      "nguon": null,
+      "de_xuat": "Viết \"Bạn không nêu ràng buộc định dạng ngày (vd. dd/mm/yyyy)\" và thêm một câu vì sao \"quá ngắn\" chưa phải nguyên nhân.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn thành phần",
+      "loai": "su-pham",
+      "vi_sao": "Heading \"Bốn thành phần\" và \"Hai kỹ thuật nhỏ mà hiệu quả\" là nhãn; chỉ \"Mô tả bài toán, không mô tả lời giải\" là mệnh đề. sections[6] dẫn \"cái neo ở bài về thiên kiến trong chặng rà soát code\" - tiền đề ở chặng khác mà người học có thể chưa qua, không nhắc lại là gì.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề (vd. \"Thiếu thành phần nào thì hỏng theo kiểu đó\"), và nói một câu neo là gì thay vì chỉ dẫn sang bài khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].responses[0].text",
+      "quote": "Đưa các mã vào một tập hợp (set), gặp mã đã có trong tập thì ghi vào danh sách trùng.",
+      "loai": "ma",
+      "vi_sao": "Đã chạy đúng cách mô tả: với [\"A1\",\"B2\",\"A1\"] ra [\"A1\"] như bài nói, nhưng với [\"A1\",\"A1\",\"A1\"] ra [\"A1\",\"A1\"] - một mã trùng ba lần bị ghi hai lần. Không sai với ví dụ, nhưng câu trả lời \"mẫu\" có lỗi biên.",
+      "nguon": null,
+      "de_xuat": "Ghi mã trùng vào một set thứ hai, hoặc mô tả bằng collections.Counter.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Cài đặt đúng mô tả set + danh sách trùng: [\"A1\",\"B2\",\"A1\"] → [\"A1\"] khớp bài; [\"A1\",\"A1\",\"A1\"] → [\"A1\",\"A1\"] (lỗi biên, ghi ở findings)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Thiếu thì mặc định là dài và giải thích kỹ. — hành vi mặc định của các trợ lý chat năm 2026 còn thiên về câu trả lời dài không?",
+    "Mô hình không ghi nhớ ví dụ của bạn giữa các cuộc trò chuyện — các công cụ hiện có tính năng bộ nhớ giữa cuộc trò chuyện tới đâu?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cuoc-tro-chuyen-dai-va-viec-bi-quen",
+      "noi_dung": "Bài kia dạy mở cuộc trò chuyện mới là cách sửa hợp lệ (kèm tóm tắt), trong khi quiz[2] ở đây coi \"bắt đầu cuộc trò chuyện mới với câu hỏi viết lại kỹ hơn\" là phương án sai."
+    }
+  ],
+  "diem_manh": "aiLab lắp câu lệnh cho bài toán tìm mã đơn trùng gắn chặt với bốn thành phần, mỗi lựa chọn sai có phản hồi nói đúng kiểu hỏng nó gây ra.",
+  "giong_van": "Tự nhiên, có lý do cho từng thành phần (\"thiếu thì hỏng theo cách nào\"), nhưng heading phần lớn là nhãn và ý về sửa câu trả lời sai chỉ nằm ở closing."
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "cau-hinh-va-quan-ly-bi-mat",
+    "where": "practicePrompt.options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Rủi ro là gì?' không có chữ 'gốc'/'chính'. Phương án 2 (thư viện không ghim dẫn tới hai bản dựng khác nhau) là một rủi ro có thật của việc dựng lại cho từng môi trường, và explanation tự thừa nhận nó là 'một cơ chế cụ thể gây ra vấn đề đó'. Người hiểu bài bảo vệ được phương án này. Hạ xuống Medium vì đây là practicePrompt (loại hình thành, không nuôi avg_quiz_score theo AGENTS.md) và explanation có giải thích vì sao phương án 0 bao quát hơn; cách sửa là thêm 'vấn đề gốc' vào câu hỏi hoặc thay phương án 2 bằng một hiểu lầm thật.",
+    "bang_chung": "practicePrompt.question: 'Cùng một mã nhưng bạn dựng lại riêng cho môi trường thử nghiệm và môi trường thật. Rủi ro là gì?'; explanation: 'Lựa chọn thứ ba là một cơ chế cụ thể gây ra vấn đề đó'. sections[5].right cũng gọi khe hở là 'công cụ dựng, biến lúc dựng, thời điểm dựng' - cùng loại với phiên bản thư viện."
+  },
+  {
+    "slug": "quy-trinh-phat-hanh-va-quay-lai",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trình tự thêm cột mới, ghi cả hai, chuyển đọc, xoá cột cũ là mẫu expand/contract để đổi tên/thay một cột. Muốn chỉ xoá một cột thì không có 'cột mới' nào: bỏ dùng nó trong mã rồi xoá ở lần sau. Chính practicePrompt của bài và bài di-tru-du-lieu-khi-trien-khai dạy đúng như vậy, còn flow sections[11] ghi rõ tiêu đề 'Đổi tên một cột'. Như vậy explanation, realWorldExample và sections[5]-[6] gắn nhầm bốn bước vào 'xoá một cột', nên bài tự mâu thuẫn. Hạ xuống Medium: đáp án được chấm (phương án 2) vẫn đúng và không đánh sai người học, lỗi chỉ nằm ở lời giải và phần dạy.",
+    "bang_chung": "practicePrompt (cùng bài) đáp án: 'bỏ dùng cột trong mã trước, xoá cột ở một lần sau đó'; sections[11].title: 'Đổi tên một cột mà lần phát hành nào cũng quay lại được'; di-tru-du-lieu-khi-trien-khai openingOptions[0]: 'Ngừng ghi, triển khai mã mới, chờ ổn định, rồi mới xoá cột ở lần sau'; còn practicePrompt của bài đó dùng bốn bước cho câu 'Bạn cần đổi tên một cột'."
+  },
+  {
+    "slug": "quy-trinh-phat-hanh-va-quay-lai",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là câu hỏi thiếu chữ 'chính' trong khi explanation nói phương án 0 'đúng về mặt xác suất', nên phương án này vừa bị chấm sai vừa được lời giải gọi là đúng. Nhưng lời buộc bị thổi phồng. Explanation đưa ra lập luận vì sao phương án 0 không làm phát hành an toàn hơn (với cùng lượng mã thì tổng số lỗi không đổi), và callout sections[3] dạy thẳng điều này: đội phát hành hằng ngày 'không phải vì họ ít lỗi hơn'. Người hiểu bài sẽ chọn phương án 1. Lỗi nằm ở cách viết (chữ 'đúng' trong lời giải, câu hỏi thiếu 'chủ yếu'), không phải hai đáp án cùng đúng ngang nhau.",
+    "bang_chung": "sections[3].text: 'Đội phát hành mỗi ngày không phải vì họ ít lỗi hơn - mà vì mỗi lần của họ nhỏ'; quiz[0].explanation: 'tổng số lỗi trong cùng lượng mã thì không đổi dù bạn chia thành mấy lần'."
+  },
+  {
+    "slug": "quy-trinh-phat-hanh-va-quay-lai",
+    "where": "quiz[4]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần thân bài có dạy việc theo dõi: khối closing (sections[17]) là một khối nội dung LessonSections.tsx hiển thị ('case \"closing\"'), và câu mở đầu 'Và ở lại theo dõi tỷ lệ lỗi cùng thời gian phản hồi ít nhất vài phút...' chính là thói quen thứ hai mà sections[9] đã báo trước. keyTakeaways[4] cũng nói lại ý này. Nên lời buộc 'thân bài không dạy' là sai. Chỉ còn một lỗi cấu trúc nhỏ: thói quen thứ hai bị tách cách sections[9] tám khối.",
+    "bang_chung": "sections[9]: 'Cuối cùng là hai thói quen nhỏ. Phát hành sớm trong ngày và sớm trong tuần...'; sections[17].lines[0]: 'Và ở lại theo dõi tỷ lệ lỗi cùng thời gian phản hồi ít nhất vài phút'; keyTakeaways[4]: 'Ở lại theo dõi vài phút sau khi phát hành'; components/LessonSections.tsx:211 case \"closing\"."
+  },
+  {
+    "slug": "https-va-chung-chi-so",
+    "where": "sections[7].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trình duyệt chỉ nhận header HSTS qua một kết nối HTTPS (header gửi qua HTTP bị bỏ qua). Vì vậy lượt gọi HTTP đầu tiên của người chưa từng vào trang, hoặc người có chính sách đã hết max-age, vẫn hở trước tấn công người ở giữa. RFC 6797 gọi đây là lỗ hổng bootstrap và chỉ ra cách giảm là danh sách preload. Bài nói HSTS 'đóng nốt khe hở' của 'chính lượt gọi đầu tiên' mà không nêu giới hạn này; quiz[2].explanation và keyTakeaways[3] lặp lại cùng khẳng định. Lỗi có thật nhưng là lỗi đơn giản hoá quá tay, không đánh sai đáp án nào, nên chọn Medium thay vì High.",
+    "bang_chung": "https://www.rfc-editor.org/rfc/rfc6797 - mục 14.6 'Bootstrap MITM Vulnerability'; mục 8.1: UA phải bỏ qua STS header nhận qua giao thức không an toàn. keyTakeaways[3]: 'Chuyển hướng sang bản mã hoá vẫn hở lượt gọi đầu - dùng phần đầu ghi nhớ để đóng lại.'"
+  }
+]

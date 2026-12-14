@@ -1,0 +1,137 @@
+{
+  "slug": "vi-sao-can-cau-truc-du-lieu",
+  "id": 241,
+  "unit": "L019-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[12].starter",
+      "quote": "return don.filter((d) => vip.some((v) => { buoc++; return v === d.khach; }));",
+      "loai": "ma",
+      "vi_sao": "Bài tập qua được mà không đổi cấu trúc: thay dòng này bằng `return don.filter((d) => { buoc++; return vip.includes(d.khach); });` vẫn in đúng 'Đơn VIP: 500 / Số bước: 2000' (đã chạy bằng node) trong khi vẫn quét tuyến tính danh sách VIP cho mỗi đơn. Bộ đếm buoc do người học tự đặt, nên chỉ cần dời buoc++ ra ngoài là khớp expectedOutput - đúng sai lầm mà bài muốn sửa (includes trông như một bước nhưng vẫn duyệt cả mảng).",
+      "nguon": null,
+      "de_xuat": "Đo thứ không giả được: bọc vip trong một đối tượng/Proxy đếm số lần đọc phần tử (hoặc đếm số lần gọi so sánh qua một hàm la(v, k) bắt buộc dùng), hoặc in thêm một dòng phụ thuộc vào cấu trúc như `vip instanceof Set`/kích thước tra cứu; ít nhất nói rõ trong task rằng includes/indexOf cũng là duyệt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Cấu trúc dữ liệu về bản chất là gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối code và exercise nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1); câu đầu là định nghĩa, ba câu tiếp chỉ hỏi lại lý do đã viết sẵn trong thân bài (vì sao không có cấu trúc tốt nhất, vì sao khó phát hiện, ba câu hỏi để chọn).",
+      "nguon": null,
+      "de_xuat": "Thay một câu định nghĩa bằng câu dự đoán: cho đoạn mã đếm bước của sections[11] với phần tử cần tìm ở đầu/giữa/không có và hỏi số bước in ra; hoặc hỏi dòng nào trong một hàm lọc làm nó thành n×m.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.midsort.text",
+      "quote": "mỗi khi có khách VIP mới phải chèn vào đúng vị trí và dịch hàng nghìn phần tử. Việc đăng ký VIP giờ thành điểm nghẽn mới vào ngày khuyến mãi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Dịch vài nghìn phần tử liền khối là thao tác memmove cỡ micro giây; mảng sắp xếp + chia đôi là lời giải hợp lệ cho tập VIP ít thay đổi. Gắn nó vào nhánh 'bad' với lý do 'điểm nghẽn' là phóng đại, và mâu thuẫn trực tiếp với danh-sach-lien-ket sections[7] ('Mảng thường thắng, kể cả khi phải dịch một triệu phần tử').",
+      "nguon": null,
+      "de_xuat": "Đổi lý do của nhánh xấu sang điều thật: mảng sắp xếp tra O(log n) vẫn chậm hơn tập hợp và phải giữ bất biến sắp xếp ở mọi chỗ ghi; hoặc chỉ ra điểm nghẽn ở quy mô cụ thể (hàng triệu VIP, chèn liên tục).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "trung bình phải xem qua nửa triệu phần tử cho mỗi lần hỏi",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi là kiểm tra mã 'đã tồn tại chưa'; với mã chưa có (trường hợp thường gặp khi tạo đơn mới) phải duyệt đủ một triệu, nửa triệu chỉ là trung bình khi mã có mặt. Đây cũng là chỗ bài có thể dạy trường hợp tệ nhất nhưng bỏ qua. sections[7] lặp lại 'nửa triệu bước cho mỗi lần hỏi'.",
+      "nguon": null,
+      "de_xuat": "Nói 'nửa triệu nếu mã có, đủ một triệu nếu chưa có - đúng trường hợp bạn đang kiểm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].caption",
+      "quote": "Cùng một câu hỏi, hai cấu trúc, hai cái giá",
+      "loai": "bien-tap",
+      "vi_sao": "Caption không nêu đầu ra (chạy ra 'Mảng: 100000 bước' / 'Set: tìm thấy sau 1 lần tính băm') và không nói vì sao chọn SP99999 (phần tử cuối = trường hợp tệ nhất). Dòng 'Set ... sau 1 lần tính băm' là chuỗi gõ cứng chứ không phải số đo, người học dễ tưởng mã đã đếm.",
+      "nguon": null,
+      "de_xuat": "Ghi đầu ra vào caption hoặc chú thích `// → Mảng: 100000 bước`, nói rằng phần tử cuối là ca tệ nhất và dòng Set là mô tả, không phải bộ đếm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "chương trình vẫn đúng, chỉ là nó chậm dần theo dữ liệu cho tới lúc không dùng được",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'đúng nhưng chậm dần' xuất hiện ở whyItMatters, sections[6], quiz[2], keyTakeaways[2] và realWorldExample; callout sections[4] gần trùng quiz[1].explanation, sections[10] gần trùng quiz[4].explanation (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở thân bài; viết lại whyItMatters/keyTakeaways/lời giải quiz sao cho mỗi chỗ thêm một góc nhìn (vd. chi phí bộ nhớ của Set, khi nào mảng vẫn thắng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Cấu trúc dữ liệu là một bảng giá",
+      "loai": "su-pham",
+      "vi_sao": "Bài nêu 'bảng giá' nhưng không giải thích vì sao mỗi giá như vậy (vì sao Set tra một bước, vì sao mảng đọc tức thì) và không nói cái giá bộ nhớ của Set; thiếu cả độ phức tạp thời gian/bộ nhớ mà chuẩn mục 4.5 yêu cầu cho bài cấu trúc dữ liệu. Cơ chế dừng ở mức nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn: 'tuyến tính = số bước tăng theo n, băm = không đổi trung bình', kèm một câu Set tốn thêm bộ nhớ và mất thứ tự; nêu rõ bài 242/245 sẽ giải thích vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Cấu trúc dữ liệu là cách bạn sắp đồ trong nhà",
+      "loai": "su-pham",
+      "vi_sao": "Khối hình duy nhất là feynman ví von sắp đồ, nằm trong mục gập 'Học sâu hơn'; nó giới thiệu ngăn xếp/hàng đợi mà thân bài không dùng và không cho thấy cơ chế bài dạy (chi phí theo thao tác tăng theo n). diagram cũng là chuỗi câu hỏi chung.",
+      "nguon": null,
+      "de_xuat": "Thêm một chart số bước theo n cho duyệt tuyến tính và tra Set (minh hoạ, ghi rõ trong caption) ở thân bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] code",
+      "ket_qua": "khop",
+      "ghi_chu": "node: 'Mảng: 100000 bước' / 'Set: tìm thấy sau 1 lần tính băm'; dòng Set là chuỗi cố định"
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "trượt như mong đợi: 'Đơn VIP: 500 / Số bước: 875250'"
+    },
+    {
+      "where": "sections[12] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "in đúng expectedOutput 'Đơn VIP: 500 / Số bước: 2000'"
+    },
+    {
+      "where": "sections[12] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "bản sửa vặt dùng vip.includes và dời buoc++ ra ngoài cũng in đúng expectedOutput mà không dùng Set"
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "danh-sach-lien-ket",
+      "noi_dung": "Bài 243 sections[7] nói mảng thường thắng kể cả khi phải dịch một triệu phần tử; bài 241 sections[13].nodes.midsort coi việc dịch hàng nghìn phần tử khi chèn vào mảng sắp xếp là điểm nghẽn mới."
+    }
+  ],
+  "diem_manh": "Đặt đúng câu hỏi trung tâm (chọn cấu trúc theo thao tác làm nhiều nhất) và gắn nó với một hiện tượng thật - đúng nhưng chậm dần - qua cả mã, bài tập và tình huống.",
+  "giong_van": "Câu ngắn, tự nhiên, nối với chặng lập trình bằng nội dung; nhưng cùng một ý lặp ở năm trường và 'bộ đệm', 'tập hợp' không kèm thuật ngữ gốc (cache, Set)."
+}

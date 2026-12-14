@@ -1,0 +1,119 @@
+{
+  "slug": "cat-tai-lieu-thanh-doan-ngan-de-bot-tim-dung-cho",
+  "id": 2607,
+  "unit": "L142-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].responses[0].text",
+      "quote": "Giao trong nội thành mất 2 ngày làm việc.",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi 'tốt' của aiLab, được ghi chú là 'số khớp bản gốc', lại đổi điều kiện: bản gốc (thấy ở responses[1]: 'nội thành 2 ngày, đi tỉnh 5 ngày, phí theo quãng đường') không có chữ 'làm việc', và câu 'xem bảng phí của shop' cũng được thêm vào. 'Ngày' thành 'ngày làm việc' là đổi cam kết với khách - đúng lỗi bài cấm trong prompt ('Giữ nguyên số và điều kiện') và đúng lỗi phản hồi xấu bị chê vì thêm 'cam kết giao nhanh'. Người học được dạy chấp nhận một đầu ra đã đổi điều kiện.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'làm việc' và 'xem bảng phí của shop' khỏi responses[0], hoặc ghi rõ bản gốc có chữ 'ngày làm việc' trong task.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Tách đoạn là việc bạn làm bằng tay hoặc nhờ AI.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài ngầm định người dùng quyết định ranh giới đoạn. Trong phần lớn công cụ không cần code (tải tệp lên trợ lý AI, chatbot shop), công cụ tự cắt tài liệu theo độ dài, thường có chồng lấn; người dùng chỉ ảnh hưởng gián tiếp qua tiêu đề, xuống dòng, hoặc tách thành tệp riêng. Bài không nói điều này nên người học có thể tưởng một mục có tiêu đề chắc chắn thành một đoạn được tìm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: công cụ thường tự cắt theo độ dài; viết mỗi ý thành mục ngắn có tiêu đề (hoặc tệp riêng) giúp lần cắt tự động rơi đúng chỗ, nhưng vẫn phải hỏi thử để biết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nếu đoạn được tìm ra vừa dài vừa chứa nhiều chuyện, câu trả lời sẽ loãng hoặc lấy nhầm vế.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không nói vì sao đoạn dài lại khó được tìm đúng (cả đoạn được so với câu hỏi như một khối, nhiều chủ đề làm nó không đủ gần chủ đề nào). Đây là mức 2 của T2. Bài rag-chia-nho-tai-lieu-chunking có sẵn cách giải thích 'đoạn to thì loãng'.",
+      "nguon": null,
+      "de_xuat": "Thêm hai câu giải thích bằng hình ảnh: mỗi đoạn được tóm thành một 'dấu vân tay' về nội dung; đoạn bàn bốn chuyện có dấu vân tay lưng chừng nên thua đoạn ngắn nói đúng một chuyện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s1.text",
+      "quote": "Bot vừa báo khách ở Đà Nẵng: giao trong 2 ngày.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đà Nẵng là thành phố trực thuộc trung ương, không phải 'tỉnh'; một nguyên nhân rất thật của câu trả lời '2 ngày' là bot không biết Đà Nẵng thuộc vế 'nội thành' hay 'đi tỉnh' (và với shop ở Đà Nẵng thì đó đúng là nội thành). Bài quy hết cho việc chia đoạn mà không nêu sự mơ hồ của từ 'tỉnh', nên tách đoạn vẫn có thể không sửa được lỗi.",
+      "nguon": null,
+      "de_xuat": "Trong tiêu đề đoạn ghi rõ phạm vi ('Giao ngoài TP.HCM, kể cả Đà Nẵng, Hà Nội: 5 ngày') hoặc đổi ví dụ sang một tỉnh, và thêm một câu rằng nhãn phải dùng đúng từ khách dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Ba đoạn riêng: hoàn tiền hàng lỗi, đổi size, phí ship đổi hàng",
+      "loai": "quiz",
+      "vi_sao": "Căng với callout 'Đừng cắt giữa câu điều kiện' của chính bài: 'phí ship đổi hàng do khách chịu' là điều kiện của việc đổi size; tách nó ra đoạn riêng thì câu 'đổi size có mất phí không' có thể chỉ lấy đoạn đổi size và trả lời thiếu. Lời giải gọi ba ý là 'thời hạn, nguyên nhân, người chịu phí', không khớp với ba ý trong câu.",
+      "nguon": null,
+      "de_xuat": "Hoặc cho đáp án đúng là hai đoạn (hoàn tiền hàng lỗi; đổi size kèm phí ship), hoặc giải thích vì sao phí đứng riêng mà không vi phạm callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Đoạn gọn dễ được tìm đúng cho câu hỏi",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 37 ký tự, là phương án ngắn nhất duy nhất và khác dạng câu (ba nhiễu đều mở bằng 'Vì'), trong khi nhiễu dài tới 83 ký tự - vi phạm luật 6. Nhiễu 'tính phí riêng' và 'chỉ đọc được 200 chữ đầu' cũng không phải sai lầm người học hay mắc.",
+      "nguon": null,
+      "de_xuat": "Viết đáp án cùng dạng 'Vì đoạn gọn nói một ý nên dễ được chọn đúng khi so với câu hỏi', và thay nhiễu bằng sai lầm thật như 'Vì đoạn ngắn thì bot đọc hết được, còn đoạn dài bot bỏ dở giữa chừng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "loại bỏ rủi ro này",
+      "loai": "bien-tap",
+      "vi_sao": "Nói quá: tách đoạn giảm rủi ro lấy nhầm vế chứ không loại bỏ - chính scenario của bài (bad_one) cho thấy đoạn tách rồi vẫn có thể bị lấy nhầm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'giảm hẳn rủi ro này'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Chia tài liệu theo câu khách hỏi là cách rẻ nhất để câu trả lời sát hơn",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'chia theo câu khách hỏi để bot lấy đúng đoạn' lặp gần nguyên văn ở whyItMatters, summary.keyIdea, feynman.oneLiner, keyTakeaways[1] và closing[0]; không trường nào thêm góc nhìn mới (giới hạn, khi nào không cần chia).",
+      "nguon": null,
+      "de_xuat": "Cho closing nói giới hạn: tài liệu ngắn mà công cụ đọc trọn thì việc chia ít tác dụng hơn việc ghi rõ điều kiện.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7].responses",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối mã hay phép tính; đã đối chiếu số liệu giữa aiLab responses[0] và responses[1] (2 ngày, 5 ngày khớp; 'ngày làm việc' và 'xem bảng phí' là phần thêm)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nhiều bot hỏi-đáp không đọc toàn bộ tài liệu mỗi lần mà chỉ lấy vài đoạn gần câu hỏi nhất. — cần kiểm với các công cụ không cần code phổ biến ở 2026-11 (trợ lý tải tệp, chatbot cho shop): bao nhiêu công cụ còn truy xuất đoạn, bao nhiêu đưa trọn tài liệu ngắn vào ngữ cảnh."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Callout 'Đừng cắt giữa câu điều kiện' và scenario thử thêm hai câu sau khi sửa dạy đúng hai sai lầm thật của việc chia đoạn, trong bối cảnh shop cụ thể.",
+  "giong_van": "Câu ngắn, rõ, thuật ngữ bình dân hợp người học không code, nhưng chỉ một heading và một paragraph nên cơ chế 'loãng' dừng ở mức khẳng định."
+}

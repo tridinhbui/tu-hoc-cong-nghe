@@ -1,0 +1,122 @@
+{
+ "slug": "nhoi-ba-loai-so-lieu-vao-mot-bieu-do-nho-lai-con-mot",
+ "id": 2642,
+ "unit": "L146-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 66.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[9].nodes.bad_more.text",
+   "quote": "hai loại số mới có thang khác hẳn nên đường doanh thu bị ép phẳng",
+   "loai": "ky-thuat",
+   "vi_sao": "Trên một trục chung, chuỗi có giá trị lớn nhất quyết định thang và chuỗi nhỏ bị ép phẳng; doanh thu thường lớn hơn chi phí quảng cáo (chính bài hai-truc-tung-khac-thang-do-de-tao-tuong-quan-gia dùng quảng cáo 0–50 triệu, doanh thu 480–580 triệu), nên đường bị ép thường là quảng cáo hoặc số khách chứ không phải doanh thu. Chỉ đúng nếu số khách lớn hơn doanh thu theo đơn vị đang vẽ — bài không nói.",
+   "nguon": null,
+   "de_xuat": "Sửa thành 'đường chi phí quảng cáo bị ép sát đáy, còn đường số khách đè lên thang' hoặc nói chung 'đường nhỏ hơn bị ép phẳng'.",
+   "muc_do": "Medium",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "title",
+   "quote": "Nhồi ba loại số vào một biểu đồ: bỏ bớt để người xem hiểu",
+   "loai": "su-pham",
+   "vi_sao": "Tiêu đề hứa chủ đề 'ba loại số' khác thang, nhưng thân bài gần như toàn nói 8 đường cùng một loại số; trường hợp khác thang chỉ có một dòng list và một bước flow, không có giải thích vì sao gộp khác thang gây hiểu sai — trong khi quiz[2] và practicePrompt hỏi đúng điểm này.",
+   "nguon": null,
+   "de_xuat": "Thêm một heading + paragraph cho trường hợp khác thang: đường nhỏ bị ép phẳng, hai trục cho phép kéo dãn tuỳ ý, vì sao small multiples cùng trục thời gian giải quyết được.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[3].text",
+   "quote": "Mắt người chỉ theo dõi được vài đường cùng lúc.",
+   "loai": "su-pham",
+   "vi_sao": "Cơ chế chỉ được nêu; lý do giữ đường xám làm nền (để thấy đường chính cao hay thấp so với nhóm) chỉ xuất hiện trong lời giải quiz[3], không có trong thân bài.",
+   "nguon": null,
+   "de_xuat": "Đưa lý do 'nền để so' vào paragraph thân bài, kèm khi nào nên xoá hẳn thay vì làm mờ.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4]",
+   "quote": "Hỏi: người xem cần chú ý đường nào? Đó là đường chính.",
+   "loai": "bien-tap",
+   "vi_sao": "Khối list liền comparison không có paragraph nối (luật hình dạng 1); cả bài chỉ một heading.",
+   "nguon": null,
+   "de_xuat": "Thêm heading mệnh đề cho từng cách gỡ (làm nổi, làm mờ, tách) và paragraph nối.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[0]",
+   "quote": "Thêm vào nhưng để màu thật nhạt để không ai để ý",
+   "loai": "quiz",
+   "vi_sao": "Chính bài dạy giữ các đường không chính ở màu xám nhạt làm nền; lời giải bảo 'Thêm rồi làm nhạt vẫn là nhiễu' mà không phân biệt đường nền có ích (để so) với đường mới không trả lời câu hỏi, nên người học có thể thấy mâu thuẫn.",
+   "nguon": null,
+   "de_xuat": "Trong explanation nói rõ: đường nền được giữ vì giúp so đường chính; 5 đường mới không giúp câu hỏi nên làm nhạt cũng không biện minh được.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[2].explanation",
+   "quote": "Trục thứ hai cần thận trọng (sẽ nói ở bài sau)",
+   "loai": "bien-tap",
+   "vi_sao": "'Bài sau' theo closing là bài viết tiêu đề; trục kép được dạy ở hai-truc-tung-khac-thang-do-de-tao-tuong-quan-gia, cách đó vài bài.",
+   "nguon": null,
+   "de_xuat": "Đổi thành 'sẽ nói ở một bài sau trong chặng này'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[1].intro",
+   "quote": "Hình dung bạn nhờ bạn tìm chiếc chìa khoá trong ngăn kéo.",
+   "loai": "bien-tap",
+   "vi_sao": "Câu lặp 'bạn nhờ bạn' gây khó hiểu ai tìm ai.",
+   "nguon": null,
+   "de_xuat": "Viết 'Hình dung bạn nhờ một người tìm chiếc chìa khoá trong ngăn kéo.'",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[1]",
+   "quote": "Giữ lại làm nền, màu xám nhạt",
+   "loai": "quiz",
+   "vi_sao": "Đáp án ngắn nhất (29 so với 51–59 ký tự), lệch dải luật 6; câu mở đầu và practicePrompt cũng có đáp án ngắn nhất.",
+   "nguon": null,
+   "de_xuat": "Kéo dài nhẹ đáp án bằng chính tuyên bố hoặc rút ngắn nhiễu dài nhất.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "toàn bài",
+   "ket_qua": "chi-doc",
+   "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; không có gì để chạy."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "hai-truc-tung-khac-thang-do-de-tao-tuong-quan-gia",
+   "noi_dung": "Bài kia minh hoạ chuỗi nhỏ (quảng cáo 0–50 triệu) bị lấn bởi chuỗi lớn (doanh thu 480–580 triệu); bài này nói đường doanh thu bị ép phẳng khi thêm quảng cáo và số khách — ngược chiều trừ khi số khách lớn hơn doanh thu."
+  }
+ ],
+ "diem_manh": "aiLab soát lỗi AI (bịa số khách 12%, tự gán nguyên nhân) gắn đúng việc thật: kiểm từng điều AI tự thêm vào biểu đồ.",
+ "giong_van": "Câu ngắn và hình ảnh cuộn len/chìa khoá dễ nhớ, nhưng tiêu đề hứa 'ba loại số' mà thân bài dạy chủ yếu 8 đường cùng loại, và chỉ có một heading."
+}

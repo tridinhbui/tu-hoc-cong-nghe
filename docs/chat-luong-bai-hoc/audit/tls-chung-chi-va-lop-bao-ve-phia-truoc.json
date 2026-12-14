@@ -1,0 +1,131 @@
+{
+  "slug": "tls-chung-chi-va-lop-bao-ve-phia-truoc",
+  "id": 315,
+  "unit": "L028-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Kẻ tấn công đoán được mật khẩu quản trị của máy chủ qua đường mạng",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: giới hạn tần suất là biện pháp chuẩn chống dò mật khẩu (brute force) - giới hạn số lần thử đăng nhập mỗi nguồn. Câu hỏi 'Giới hạn tần suất bảo vệ khỏi chuyện gì?' không giới hạn bối cảnh, nên người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận sai thật, vd. 'Kẻ tấn công nghe lén dữ liệu trên đường truyền giữa người dùng và máy chủ' (việc của TLS), hoặc hỏi 'bảo vệ chủ yếu khỏi…' và nói trong explanation rằng chống dò mật khẩu là một trường hợp riêng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Rằng doanh nghiệp đứng sau trang đã đăng ký kinh doanh hợp pháp",
+      "loai": "quiz",
+      "vi_sao": "Đúng với chứng chỉ OV/EV, và explanation tự nhận 'Có loại xác minh cả pháp nhân'. Câu hỏi hỏi chung 'Chứng chỉ TLS chứng minh điều gì?', nên phương án nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Thu hẹp câu hỏi: 'Chứng chỉ miễn phí phổ biến nhất chứng minh điều gì?'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[4].detail",
+      "quote": "Khi cả ba kiểm đều qua, hai bên thoả thuận khoá chung.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trình tự sai với TLS 1.3 (bản mặc định hiện nay): khoá được thoả thuận ngay ở ClientHello/ServerHello, chứng chỉ được gửi đã mã hoá sau đó. Quan trọng hơn, bài không nói cơ chế thật chứng minh 'đúng máy chủ': máy chủ ký bản ghi bắt tay bằng khoá riêng ứng với chứng chỉ. Thiếu điều đó, người học dễ nghĩ chỉ cần đưa ra chứng chỉ (vốn công khai, ai cũng chép được) là chứng minh danh tính.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[2].text thêm đoạn **Vì sao chép chứng chỉ không giả mạo được.** về khoá riêng và chữ ký; caption flow ghi rõ đây là trình tự kiểm, không phải thứ tự gói tin.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[1].def",
+      "quote": "Đây là chỗ dự phòng của Chặng 8 thành hiện thực.",
+      "loai": "su-pham",
+      "vi_sao": "Chặng 8 của lộ trình cá nhân là cơ sở dữ liệu (ngày 279-288); giới hạn tần suất và thử lại ở Chặng 7 (gioi-han-tan-suat-va-thu-lai). Tham chiếu tương tự sai ở quiz[3].explanation 'Đúng bài học của Chặng 8 về hàng đợi dài ra'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành đúng chặng hoặc bỏ số chặng, nói nội dung: 'như khi gọi dịch vụ ngoài ở Chặng 7'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3]",
+      "quote": "Ba việc của lớp đứng trước ứng dụng",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; từ đoạn về hai lời hứa của TLS nhảy thẳng sang bảng proxy ngược không có câu nối, rồi callout lại quay về ổ khoá. Proxy ngược là chủ đề của hai câu quiz và application nhưng thân bài không nói nó là gì, chỉ liệt kê ba việc.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 callout hoặc conceptTable bằng paragraph có heading mệnh đề, vd. 'Kết thúc TLS một chỗ thì chặng phía sau thành câu hỏi riêng', giải thích proxy ngược nhận kết nối thay ứng dụng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "hiện ổ khoá đầy đủ",
+      "loai": "thoi-diem",
+      "vi_sao": "Từ Chrome 117 (2023) Chrome không còn hiện ổ khoá trên thanh địa chỉ mà thay bằng biểu tượng 'tune'; explanation còn nói 'ổ khoá xanh y hệt ngân hàng' trong khi ổ khoá xanh đã bỏ từ 2018. Ý bài vẫn đúng nhưng hình ảnh người học tìm có thể không còn trên trình duyệt phổ biến nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: 'Chrome nay thay ổ khoá bằng biểu tượng điều chỉnh, nhưng ý nghĩa không đổi'; bỏ chữ 'xanh'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Nó không thay tường lửa - hai lớp làm hai việc khác nhau, như bài trước đã nói.",
+      "loai": "su-pham",
+      "vi_sao": "Bài trước là DNS, không nói gì về proxy hay tường lửa; bài tường lửa (Bài 4) cũng không nhắc proxy ngược.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'như bài trước đã nói' hoặc trỏ đúng bài tường lửa và nói lý do: tường lửa lọc theo địa chỉ/cổng, proxy hiểu HTTP.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Hết hạn và sai tên miền chiếm gần hết số lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Bỏ sót thiếu chứng chỉ trung gian (chuỗi không đầy đủ) - một nguyên nhân rất phổ biến khác; và hai phương án 'quá tải' và 'nhà mạng chặn cổng' không gây cảnh báo 'không an toàn' mà gây lỗi kết nối, nên câu 'Ba nguyên nhân kia có thật' không đúng với triệu chứng được hỏi.",
+      "nguon": null,
+      "de_xuat": "Nêu thêm chuỗi trung gian trong explanation và nói hai phương án kia cho lỗi kết nối chứ không cho cảnh báo chứng chỉ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in OK cho api (7 ngày) và kho (sai tên), 'HẾT HẠN' không số ngày - trượt expectedOutput."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng 4 dòng expectedOutput; 55 ngày khớp notAfter Nov 28 2026 trong khối openssl."
+    },
+    {
+      "where": "sections[5] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Cần mạng, không chạy; cú pháp openssl s_client -servername và x509 -ext subjectAltName (OpenSSL ≥1.1.1) đúng; định dạng subject/issuer khớp OpenSSL 1.1.1+/3.x; notBefore→notAfter = 90 ngày cộng ~1 ngày."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "issuer=C = US, O = Let's Encrypt, CN = R11 / notBefore=Aug 30 00:00:00 2026 GMT, notAfter=Nov 28 23:59:59 2026 GMT - tới 2026-11 Let's Encrypt còn cấp từ trung gian R11 và hạn 90 ngày mặc định không, hay đã chuyển sang hệ trung gian mới/hạn ngắn hơn (lộ trình 45 ngày, ballot CA/B SC-081)?",
+    "và sẽ có ổ khoá xanh y hệt ngân hàng - trình duyệt phổ biến năm 2026 còn hiện ổ khoá trên thanh địa chỉ không (Chrome thay bằng biểu tượng tune từ bản 117)?",
+    "Có loại xác minh cả pháp nhân, nhưng trình duyệt hiện nay gần như không hiển thị khác biệt đó nữa. - xác nhận vẫn đúng ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Thông điệp 'ổ khoá chứng minh đúng tên miền, không chứng minh trang tử tế' rõ và có hậu quả, bài tập rà chứng chỉ ba điều kiện có thứ tự kiểm đúng và tình huống gia hạn tự động có báo động rất sát thực tế vận hành.",
+  "giong_van": "Câu gọn, giọng giải thích cho đồng nghiệp; nhưng một heading cho cả bài, phần proxy ngược rời khỏi mạch và hai tham chiếu chặng/bài trước sai."
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "ban-dich-nghe-tron-nhung-sai-nghia-mot-tu",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo chính bài (flow sections[4]: dịch ngược rồi 'đặt cạnh bản gốc'; scenario s2: bản dịch ngược ra 'sau' trong khi gốc ghi 'trước' nên lộ lỗi), tín hiệu lỗi là bản dịch ngược KHÁC bản gốc. Bản tiếng Việt ghi 'sau', dịch ngược trung thành phải ra 'after/sau'; nếu 'trước' quay lại thì bản dịch ngược khớp bản gốc, tức phép thử báo không có lỗi, và câu tiếp 'Chị hỏi người biết ngôn ngữ đó' không còn lý do. Ví dụ đảo ngược đúng tín hiệu bài dạy. Hạ xuống Medium vì flow, scenario, aiLab và quiz[3] đều dạy đúng chiều, chỉ một câu ví dụ minh hoạ sai.",
+    "bang_chung": "realWorldExample: 'Bản dịch ghi thanh toán sau ... bản gốc ghi trước ... thấy chữ trước quay lại'. sections[8].s2: 'Bản dịch ngược ra thanh toán sau khi nhận hàng nhưng bản gốc ghi thanh toán trước'. sections[4] bước 3: 'Nhờ dịch về ngôn ngữ gốc, rồi đặt cạnh bản gốc'."
+  },
+  {
+    "slug": "ban-dich-nghe-tron-nhung-sai-nghia-mot-tu",
+    "where": "quiz[4].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Khi nào dịch ngược là chưa đủ để yên tâm?'. Tiêu chí bài dùng là tính chất ràng buộc/quan trọng của văn bản (callout sections[6]: hợp đồng, điều khoản bồi thường hay cam kết thì hỏi pháp chế), không phải độ dài hay con số. Cụm 'dù nội dung quan trọng' khiến phương án 0 bao cả một điều khoản cam kết ngắn không số, trường hợp mà callout nói dịch ngược không đủ; người hiểu bài có lý do chọn nó. Lời giải 'đoạn ngắn không số thì dịch ngược là đủ' cũng đi ngược callout khi đoạn đó là cam kết. Đáp án khoá vẫn là phương án tốt nhất, nên đây là phương án nhiễu bảo vệ được chứ không phải khoá sai: Medium.",
+    "bang_chung": "quiz[4].options[0]: '... dưới mười câu và không có con số nào ..., dù nội dung quan trọng'. sections[6]: 'Với hợp đồng, điều khoản bồi thường hay cam kết, hãy hỏi bộ phận pháp chế'. explanation: 'đoạn ngắn không số thì dịch ngược là đủ'."
+  },
+  {
+    "slug": "ghi-chu-cong-viec-nhanh-tren-duong-va-gom-lai-cuoi-ngay",
+    "where": "application.message",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài tập bảo dùng 4-5 ghi chú thật, chỉ 'bỏ tên khách nếu công ty chưa duyệt công cụ', tức vẫn đưa vào công cụ chưa duyệt sau khi chỉ xoá tên. Điều này hẹp hơn chính bài ở ba chỗ: keyTakeaways[3] 'Đừng đưa thông tin khách vào công cụ công ty chưa duyệt'; quiz[3] coi 'chỉ xoá tên, để lại số' là sai và lời giải nói 'xoá một phần chưa chắc an toàn'; callout sections[5] ngoài bỏ tên còn bảo dùng ký hiệu và hỏi IT/pháp chế. Ghi chú bán hàng thật rất có thể có số điện thoại, nên người học làm theo bài tập sẽ dán số vào công cụ chưa duyệt. Một phần ý của bài tập (khử định danh) là cách làm hợp lý và callout cũng cho phép bỏ tên khi chưa chắc, nên đây là thiếu sót trong một câu chỉ dẫn chứ không phải lỗi dạy trung tâm: Medium.",
+    "bang_chung": "application.message: 'bỏ tên khách nếu công ty chưa duyệt công cụ'. quiz[3] lời giải: 'xoá một phần chưa chắc an toàn'. sections[5]: 'nếu chưa chắc, bỏ tên, dùng ký hiệu và hỏi bộ phận IT hoặc pháp chế'."
+  }
+]

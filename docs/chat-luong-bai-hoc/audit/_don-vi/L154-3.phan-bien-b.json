@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "wifi-quan-ca-phe-lam-viec-duoc-gi-khong-nen-lam-gi",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là 'điểm phát Wi-Fi từ điện thoại' chỉ xuất hiện trong quiz[4] (câu hỏi, một phương án, lời giải); không khối nào trong sections, lead, summary, keyTakeaways, diagram hay application nhắc tới. Nhưng mức High bị thổi phồng: câu hỏi là câu chuyển giao, suy được từ nguyên lý bài đã dạy (Wi-Fi công cộng rủi ro vì 'người lạ cùng mạng', bảng feynman) - mạng riêng thì ít người lạ dùng chung. Ba phương án nhiễu đều là khẳng định tuyệt đối ('mọi công ty', 'an toàn tuyệt đối', 'mọi mạng đều giống nhau') nên loại được bằng chính tinh thần bài ('không có thứ gì an toàn tuyệt đối', aiLab). Không chấm sai người hiểu bài; chỉ là khái niệm mới chưa được giới thiệu trước khi hỏi.",
+    "bang_chung": "Quét toàn bộ chuỗi trong JSON tìm 'điểm phát'/'điện thoại': chỉ trúng .quiz[4].question, .quiz[4].options[1], .quiz[4].explanation; các lần 'điện thoại' khác đều là 'số điện thoại' (quiz[0], sections[6].right.text). sections[1].rows[0]: 'Người lạ cùng mạng'."
+  },
+  {
+    "slug": "wifi-quan-ca-phe-lam-viec-duoc-gi-khong-nen-lam-gi",
+    "where": "sections[4].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "VPN mã hoá đường truyền giữa máy và máy chủ VPN; nó không ảnh hưởng gì tới thứ hiển thị trên màn hình, nên không chống nhìn trộm. Bài đặt 'VPN do IT cấp' ngang với 'về văn phòng' cho việc nhạy cảm (sections[4].steps[1], explanation mở đầu, scenario s1 và s2 nhánh good: 'gửi ở văn phòng hoặc bằng VPN công ty'), trong khi realWorldExample và scenario bad_send minh hoạ rủi ro chính là nhìn trộm màn hình và kết luận 'chỉ mở trong văn phòng' - tự mâu thuẫn. Bài cũng không câu nào giải thích VPN làm gì (không có 'mã hoá'). Giảm từ High xuống Medium vì cùng flow có bước 3 'ngồi quay lưng vào tường, khóa màn hình' và quiz[1] nêu rõ hai rủi ro riêng (màn hình + mạng chung), nên người học đọc kỹ vẫn có mảnh ghép; nhưng nhánh 'good' của scenario thì trực tiếp cho phép mở bảng lương ở quán qua VPN mà không nhắc màn hình.",
+    "bang_chung": "grep 'mã hoá|mã hóa' trong JSON: 0 kết quả. realWorldExample: 'Không cần tấn công mạng nào, dữ liệu đã lộ qua ánh mắt'. scenario.s2 choice good: 'đi về và gửi ở văn phòng hoặc bằng VPN công ty'. https://en.wikipedia.org/wiki/Shoulder_surfing_(computer_security) - biện pháp chống là 'privacy screens', không phải mã hoá mạng. (Hết hạn mức WebSearch nên không tra thêm nguồn chính thống.)"
+  }
+]

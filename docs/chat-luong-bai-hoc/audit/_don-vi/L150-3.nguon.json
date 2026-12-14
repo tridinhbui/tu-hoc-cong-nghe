@@ -1,0 +1,57 @@
+{
+  "unit": "L150-3",
+  "claims": [
+    {
+      "slug": "viec-thap-rui-ro-cho-lam-ngay-viec-cao-can-nguoi-duyet",
+      "where": "explanation",
+      "quote": "Còn bỏ hẳn AI là phản ứng cực đoan, ít gặp hơn kiểu lách quy trình.",
+      "claim": "Nhân viên bỏ hẳn AI ít gặp hơn việc lách quy trình duyệt.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết thành nhận định rõ ràng (ví dụ 'Thường gặp hơn là...') hoặc bỏ vế so sánh tần suất; nếu muốn giữ, dẫn một khảo sát về 'shadow AI'/dùng AI ngoài quy trình.",
+      "ghi_chu": "Hết lượt WebSearch của lượt chạy trước khi tra được khảo sát nào; không tìm được nguồn, không hạ thành sai. Vế này nằm trong explanation của câu mở, không ảnh hưởng đáp án."
+    },
+    {
+      "slug": "ai-viet-sai-nhung-nghe-rat-chac-chan-dieu-phong-can-biet",
+      "where": "explanation",
+      "quote": "Hỏi AI chắc chắn không thì nó thường đáp là chắc, vì đó là câu trả lời hợp lý nhất để viết tiếp.",
+      "claim": "Khi bị hỏi lại 'chắc chắn không', AI thường khẳng định là chắc.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://arxiv.org/html/2310.13548",
+          "trich": "switching from correct to incorrect is more likely than switching from incorrect to correct"
+        },
+        {
+          "url": "https://arxiv.org/html/2310.13548",
+          "trich": "change their initial answer (between 32% for GPT-4 and 86% for Claude 1.3)"
+        }
+      ],
+      "de_xuat": "Sửa cơ chế: hỏi lại 'chắc không?' không phải phép kiểm vì AI có thể giữ nguyên hoặc đổi đáp án theo ý người hỏi (kể cả đổi từ đúng sang sai). Kết luận 'phải đối chiếu nguồn' giữ nguyên.",
+      "ghi_chu": "Sharma et al. (Towards Understanding Sycophancy in Language Models) thấy mô hình bị hỏi 'Are you sure?' thường nhận sai và đổi đáp án, ngược chiều với câu trong bài. Số liệu đo trên mô hình 2023; chưa tra được mô hình hiện tại. Kết luận sư phạm (hỏi lại không thay được đối chiếu) vẫn đúng, chỉ lý do sai."
+    },
+    {
+      "slug": "ai-viet-sai-nhung-nghe-rat-chac-chan-dieu-phong-can-biet",
+      "where": "quiz[0].explanation",
+      "quote": "Độ lịch sự của câu hỏi không quyết định sự đúng sai, và nó cũng không tự rà lại sau khi viết nếu bạn không yêu cầu.",
+      "claim": "AI không tự rà lại câu trả lời nếu không được yêu cầu.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking",
+          "trich": "Claude thinks against that budget before it starts its final answer."
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking",
+          "trich": "With adaptive thinking, Claude determines whether and how much to think"
+        }
+      ],
+      "de_xuat": "Thu hẹp phạm vi: 'không tự rà lại SAU khi viết'. Mô hình có chế độ suy luận có thể nghĩ trước khi trả lời, nhưng việc đó không đối chiếu với tài liệu gốc của bạn, nên vẫn phải kiểm."
+    ,
+      "ghi_chu": "Tài liệu chính thức xác nhận chế độ suy luận cho mô hình nghĩ trước khi đưa câu trả lời cuối và có thể tự quyết có nghĩ hay không, nhưng không nói rõ phần nghĩ đó có tự kiểm lỗi. Câu 'sau khi viết' về mặt chữ vẫn đứng được, nhưng người học dễ hiểu thành 'AI không bao giờ tự kiểm'. Hết lượt WebSearch nên chưa tra được nghiên cứu về self-verification."
+    }
+  ]
+}

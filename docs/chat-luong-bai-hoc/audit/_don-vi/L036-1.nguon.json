@@ -1,0 +1,21 @@
+{
+  "unit": "L036-1",
+  "claims": [
+    {
+      "slug": "nghe-giai-doan-giua",
+      "where": "sections[3].text (cũng lặp ở keyTakeaways[1] và quiz[1].explanation)",
+      "quote": "Người rời hoàn toàn khỏi việc viết mã thường mất cảm giác về chi phí thật của một quyết định trong khoảng một tới hai năm",
+      "claim": "Ngừng hẳn viết mã thì mất cảm giác về chi phí thật của quyết định kỹ thuật trong khoảng một tới hai năm.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/",
+          "trich": "never more than 2-3 years removed from hands-on work"
+        }
+      ],
+      "de_xuat": "Không tìm thấy nghiên cứu nào đưa ra mốc một tới hai năm; nguồn thực hành được biết đến nhiều nhất (Charity Majors) nói 2-3 năm, và đó là kinh nghiệm chứ không phải số đo. Nên làm mềm câu thành lời kinh nghiệm, ví dụ 'sau vài năm, nhiều người làm nghề ước chừng hai tới ba năm', hoặc bỏ con số, ở cả ba chỗ (sections[3], keyTakeaways[1], quiz[1].explanation) để giữ nhất quán.",
+      "ghi_chu": "Lượt tìm kiếm web của lượt này đã hết hạn mức ngay từ truy vấn đầu, nên chỉ mở được trực tiếp một trang đã biết. Bài của Charity Majors (blog, 2017) nói người quản lý kỹ thuật giỏi nhất không rời việc thực hành quá 2-3 năm; bài viết nói kỹ năng 'đang suy giảm' nhưng không đưa mốc thời gian. Không có nguồn nào cho mốc 1-2 năm, nên đây là ước lượng kinh nghiệm, không phải kết quả nghiên cứu. Không hạ thành 'sai' vì cũng không có nguồn bác bỏ."
+    }
+  ]
+}

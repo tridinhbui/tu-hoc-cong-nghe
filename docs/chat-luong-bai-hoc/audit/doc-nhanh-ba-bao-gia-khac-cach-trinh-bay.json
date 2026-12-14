@@ -1,0 +1,116 @@
+{
+  "slug": "doc-nhanh-ba-bao-gia-khac-cach-trinh-bay",
+  "id": 2140,
+  "unit": "L096-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "A, vì 96.000 đồng nhỏ hơn nhiều so với 4.200 đồng",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu khẳng định một phép so sánh sai hiển nhiên (96.000 lớn hơn 4.200), cùng với \"B, vì 4.200 đồng là con số nhiều chữ số hơn\" (4.200 có ít chữ số hơn 96.000): đây là nhiễu vô nghĩa, bị loại ngay, không phải sai lầm thật (AGENTS.md luật 3–4). Thêm nữa hai nhiễu cùng kết luận \"A\" như đáp án, chỉ khác lý do.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu mang phép tính sai thật, ví dụ \"B rẻ hơn: A là 96.000 / 12 = 8.000 đồng một cái (nhầm quy cách thùng 12)\" hoặc \"Bằng nhau vì 4.200 × 24 ≈ 96.000\" (thực ra 100.800).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "còn bốn phương án nhiễu đều bỏ bước quy đổi",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi chỉ có ba phương án nhiễu, và phương án nhiễu \"A, vì hàng đóng thùng luôn rẻ hơn hàng bán lẻ\" không phải là so 96.000 với 4.200 mà là một khái quát sai.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"ba phương án nhiễu\" và nói riêng vì sao khái quát \"hàng đóng thùng luôn rẻ hơn\" sai.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Ba báo giá cho cùng một mặt hàng nhưng khác định dạng. Cách xử lý đúng là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu quiz đầu hỏi lại đúng câu mở đầu (đưa về bảng chung, cùng đơn vị, cùng thuế), với đáp án gần như chép nguyên; người học đã thấy đáp án ở `explanation` câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Đổi sang một câu áp dụng: cho một bảng đã dựng sẵn có một cột trộn \"giá thùng\" với \"giá cái\" và hỏi ô nào phải sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Đọc bằng mắt thì dễ bỏ sót, nhất là khi đang có mười việc khác cần làm.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ NÊU phải \"cùng thuế\" nhưng không chỉ cách quy giá chưa thuế về giá có thuế (nhân 1 + thuế suất) hay quy giá thùng về giá cái bằng một ví dụ số; phép quy đổi chỉ xuất hiện ở realWorldExample, quiz và practicePrompt. Cơ chế cốt lõi của bài (chuẩn hoá trước khi so) dừng ở mức liệt kê cột.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn hoặc ví dụ số trong thân bài: 250.000/hộp 50 cái chưa thuế → 5.000/cái → 5.000 × 1,1 (hoặc thuế suất thực áp dụng) để so với 5.400 đã gồm thuế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: cùng một món hàng, ba cách kể",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; flow, list, aiLab, scenario, closing nối tiếp không có heading dẫn lập luận, nên đọc riêng heading không ra dàn ý (chuẩn mục 2, luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần khuôn cột (\"Bảng chung là đặt cột trước rồi mới chép\") và phần kiểm (\"Bước không giao được cho AI: đối chiếu bản gốc\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Ba báo giá chỉ so được khi nằm trong một bảng: cùng đơn vị, cùng thuế, cùng điều kiện.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng `summary.keyIdea` (\"Không so được ba báo giá cho tới khi chúng nằm trong một bảng cùng đơn vị và cùng thuế.\") và `keyTakeaways[0]`; closing không thêm góc nhìn mới (chuẩn mục 2, luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm một góc: ví dụ \"bảng chung không chỉ để so giá mà để lộ ra chỗ báo giá im lặng — đó là đầu vào của bài sau\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].label",
+      "quote": "Lưu ý",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có callout \"Sai lầm thường gặp\" dù bài dạy một quy trình; sai lầm chính (so giá thùng với giá cái, giá chưa thuế với đã thuế) chỉ nằm ở `summary.commonMistake` và realWorldExample.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout \"Bẫy thường gặp\" trong thân bài với ví dụ số so nhầm thùng/cái.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1].options[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có mã; tính lại bằng python3: 96.000 / 24 = 4.000."
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "250.000 / 50 = 5.000 (chưa thuế); 5.000 × 1,08 = 5.400, 5.000 × 1,1 = 5.500 — kết luận \"chưa thể kết luận\" là đúng."
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "Số minh hoạ: A 430.000/100 = 4.300 chưa thuế, C 240.000/50 = 4.800; bảng không tự tính nên không có phép tính để sai."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống và aiLab bám sát việc thật (đặt cột trước, ô thiếu ghi \"chưa rõ\"), các phản hồi xấu của AI cho thấy đúng hai kiểu hỏng: so vội và bịa thông tin.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng người hướng dẫn; nhưng chỉ một heading nên đọc lead + heading + closing nghe như mở bài và kết bài chứ chưa thành mạch."
+}

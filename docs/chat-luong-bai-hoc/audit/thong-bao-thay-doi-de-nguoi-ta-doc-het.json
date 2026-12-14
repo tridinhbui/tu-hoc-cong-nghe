@@ -1,0 +1,122 @@
+{
+  "slug": "thong-bao-thay-doi-de-nguoi-ta-doc-het",
+  "id": 2075,
+  "unit": "L089-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Gửi riêng ba người đó, năm người còn lại không cần biết thay đổi",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này bảo vệ được: gửi riêng cho đúng người bị ảnh hưởng là cách làm hợp lý phổ biến, và người không nhận thư sẽ không lo. Lời giải không bác nó (chỉ bác \"toàn bộ nhóm\" và \"một số bạn\"), còn chính aiLab sections[8] dạy điều ngược lại: chọn người đọc là nhóm bán hàng, chê \"Viết cho tất cả mọi người\", và bản mẫu mở bằng \"Chào các bạn nhóm bán hàng\".",
+      "nguon": null,
+      "de_xuat": "Đổi bối cảnh câu hỏi thành một thông báo đã gửi cho cả nhóm (ví dụ thay đổi lịch dùng chung), hoặc thay nhiễu này bằng một sai lầm thật khác, và thêm vào lời giải vì sao (nếu giữ) gửi riêng là chưa đủ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Nên viết ngày theo kiểu số La Mã để cả nhóm nhìn là nhớ ngay",
+      "loai": "quiz",
+      "vi_sao": "Không ai viết ngày bằng số La Mã trong thông báo nội bộ; đây là nhiễu bị loại ngay khi đọc (AGENTS.md luật 3–4), biến câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Nên thêm 'trong thời gian sớm nhất' để mọi người chủ động hơn\" hoặc \"Chỉ cần ghi 'tuần sau' vì ai cũng biết hôm nay là ngày nào\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Để khi bị chê thì có người để đổ lỗi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc khi viết thông báo, và ngắn hơn hẳn ba phương án còn lại (37 ký tự so với khoảng 55–66), dễ loại bằng mắt (luật 3 và 6).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một lý do sai nghe hợp lý, ví dụ \"Vì ghi tên người cụ thể khiến thông báo nghe thân thiện hơn với cả nhóm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Dòng đầu: điều gì đổi, bằng một câu.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; list sections[5] đứng sát comparison sections[6] mà không có đoạn nối (chuẩn mục 2 luật 1), sau flow sections[4] cũng không đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa list và comparison nói hai bản dưới đây khác nhau ở đúng dòng nào của khuôn, và thêm heading mệnh đề cho phần khuôn bốn dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[4]",
+      "quote": "Nếu cần, dòng năm: một câu vì sao, không quá hai câu.",
+      "loai": "su-pham",
+      "vi_sao": "Lý do được coi là tuỳ chọn mà không nói khi nào nó bắt buộc: thay đổi gây tranh cãi, thay đổi làm ai đó mất quyền lợi, hoặc khi người đọc cần hiểu mục đích để tự xử lý trường hợp lẻ. Thiếu giới hạn này, người học có thể gửi thông báo cụt cho một thay đổi nhạy cảm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: khi nào phải có dòng vì sao, và vì sao một câu thật thắng ba đoạn \"đổi mới\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Thông báo tốt là tấm biển đường: đổi gì, khi nào, ai, hỏi ai.",
+      "loai": "bien-tap",
+      "vi_sao": "Bốn điều \"đổi gì, khi nào, ảnh hưởng ai, hỏi ai\" lặp gần nguyên văn ở whyItMatters, explanation, feynman.oneLiner, keyTakeaways[0], summary.formula và closing; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm một ý mới, ví dụ: người đọc không đọc thư của bạn, họ quét tìm ngày và tên mình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Bản đầu có đủ bốn điều",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gọi phương án theo vị trí (\"Bản đầu\", \"Bản hai\", \"Bản ba\", \"Bản bốn\"). practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ gãy nếu thứ tự đổi.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án theo nội dung: \"Bản ghi 'sớm hơn một ngày'\", \"Bản ghi 'toàn bộ các nhóm'\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].label",
+      "quote": "Lưu ý",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn chung chung; nội dung callout thực ra là một bẫy cụ thể (AI bịa con số).",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành \"Bẫy: con số bạn không đưa vào\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "khi-hai-nguoi-trong-nhom-bat-dong",
+      "noi_dung": "Bài này chỉ cấm dán thông tin nhạy cảm của người khác \"vào công cụ chưa được công ty duyệt\" (sections[4].steps[1].detail), còn bài 14 cùng chặng nói tên, tin nhắn riêng và chuyện riêng \"tuyệt đối không dán vào công cụ\". Lệch nhẹ về mức nghiêm ngặt, nên thống nhất một quy tắc."
+    }
+  ],
+  "diem_manh": "Hình ảnh tấm biển đường đóng cho đúng bốn thành phần của thông báo, và câu luyện tập, aiLab, scenario cùng dùng một ví dụ đổi hạn nộp báo cáo nhất quán ngày, nhóm và người hỏi.",
+  "giong_van": "Câu ngắn, cụ thể, ví dụ đúng ngôn ngữ công sở Việt; nhưng bốn điều chính bị nhắc lại ở quá nhiều trường và bài chỉ có một heading."
+}

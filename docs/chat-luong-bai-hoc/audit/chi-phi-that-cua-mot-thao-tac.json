@@ -1,0 +1,140 @@
+{
+  "slug": "chi-phi-that-cua-mot-thao-tac",
+  "id": 145,
+  "unit": "L009-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 1,
+    "T6": 3
+  },
+  "total": 48.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[2].title",
+      "quote": "Mỗi bậc khoảng một nghìn lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định trung tâm của bài sai, và bị chính bảng bên dưới phủ nhận: bộ nhớ đệm → bộ nhớ chính được ghi 'khoảng hai chục lần' (sections[2].concepts[1].def); ổ đĩa thể rắn 'vài chục micro giây' → mạng trong trung tâm dữ liệu 'vài trăm micro giây' là khoảng mười lần. Chỉ bước bộ nhớ chính → SSD (≈100 ns → ≈10-100 µs) mới gần một nghìn lần. Cùng khẳng định lặp ở explanation ('Mỗi bậc chênh nhau khoảng một nghìn lần'), keyTakeaways[0] và summary.formula.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'các bậc chênh nhau từ chục lần tới nghìn lần' và để bảng nêu tỷ lệ của từng bước; điều người học cần nhớ là bước nhảy lớn nhất nằm ở chỗ rời khỏi bộ nhớ.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Khoảng một nghìn lần",
+      "loai": "dap-an",
+      "vi_sao": "Câu quiz khoá vào khẳng định sai ở trên. Theo chính số liệu của bài, hai trong ba khoảng cách liền kề là ~20 lần và ~10 lần, nên nhiễu 'Khoảng mười lần' còn sát hơn đáp án. Người học đọc kỹ bảng sẽ bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu hỏi về bước nhảy giữa bộ nhớ chính và ổ đĩa thể rắn (khi đó một nghìn lần là đúng), hoặc hỏi bước nào lớn nhất.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì mọi bậc đều nhanh lên nhưng khoảng cách tương đối vẫn giữ nguyên",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá không đúng: khoảng cách tương đối đã đổi rất nhiều. Độ trễ DRAM gần như đứng yên ~50-100 ns hai thập kỷ trong khi bộ xử lý nhanh lên (bức tường bộ nhớ, memory wall), và ổ thể rắn thu hẹp khoảng cách với đĩa quay hơn trăm lần - chính sections[2].concepts[2].def viết 'Nhanh hơn đĩa quay rất nhiều'. Nhiễu 'phần cứng mới không cải thiện tốc độ truy cập bộ nhớ' lại đúng một phần với độ trễ DRAM. Thân bài cũng không dạy vì sao thứ tự giữ nguyên; ý này chỉ có một câu ở explanation câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'vì mỗi bậc bị chặn bởi một giới hạn vật lý khác nhau (khoảng cách, môi trường truyền), nên thứ tự giữ dù tỷ lệ đổi', và thêm một paragraph trong thân bài giải thích điều đó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Vì mã nguồn không thể hiện số lần mỗi dòng được chạy",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: chính explanation thừa nhận 'Số lần chạy cũng là một yếu tố thật', và câu hỏi không giới hạn (không 'chủ yếu', 'trong bài này'). Một dòng trong vòng lặp lồng nhau không cho thấy nó chạy bao nhiêu lần là lý do thật khiến đọc mã không thấy chi phí.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một hiểu lầm thật, vd. 'Vì mọi thao tác trên phần cứng hiện đại tốn gần như cùng thời gian', hoặc thêm 'chủ yếu' vào câu hỏi và nói rõ trong explanation.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Biết mạng đắt hơn bộ nhớ một triệu lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo số liệu của chính bài (bộ nhớ chính vài chục nano giây, mạng trong trung tâm dữ liệu vài trăm micro giây), tỷ lệ là cỡ mười nghìn lần; một triệu lần chỉ đúng với lời gọi xuyên lục địa.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'cỡ mười nghìn lần trong cùng trung tâm dữ liệu, cả triệu lần khi xuyên lục địa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bậc thang chi phí",
+      "loai": "su-pham",
+      "vi_sao": "Hai heading là nhãn ('Bậc thang chi phí', 'Hệ quả thực dụng'), và bài không giải thích vì sao mỗi bậc đắt như vậy (khoảng cách vật lý, bus, ngăn xếp mạng, tuần tự hoá) - chỉ nêu con số. Đó là cơ chế giúp người học suy ra bậc của một thao tác chưa có trong bảng.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề (vd. 'Rời khỏi bộ nhớ là cú nhảy lớn nhất') và thêm một paragraph giải thích nguồn gốc vật lý của từng bước nhảy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Đây là chỗ chậm phổ biến nhất trong mọi hệ thống",
+      "loai": "su-pham",
+      "vi_sao": "Mẫu này có tên chuẩn là truy vấn N+1 (N+1 query problem) mà bài không nêu, nên người học không tìm được tài liệu hay công cụ phát hiện; 'trong mọi hệ thống' là khẳng định quá rộng.",
+      "nguon": null,
+      "de_xuat": "Nêu tên 'N+1' ở paragraph sections[4] và bỏ 'trong mọi hệ thống'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "gom=True là gọi một lần cho cả lô",
+      "loai": "quiz",
+      "vi_sao": "Bài tập gần như chép được: đề nói thẳng công thức, gợi ý một nói 'vòng gọi mạng chỉ trả một lần cho cả lô'; sửa là thêm một nhánh if. Quiz không có câu nào đọc mã hay ước lượng chi phí một đoạn mã dù bài nói về 'đọc mã thấy chỗ đắt'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu quiz có mã trong rào: vòng lặp có một truy vấn và một phép tính, hỏi dòng nào chiếm thời gian và cỡ bao nhiêu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.batch.text",
+      "quote": "vì hàng trăm vòng đi về mạng bị thay bằng một vòng",
+      "loai": "bien-tap",
+      "vi_sao": "Kịch bản nói 100 đơn hàng, tức một trăm vòng đi về, không phải hàng trăm.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'một trăm vòng đi về'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: in 402.0 ms cho cả hai dòng, trượt expectedOutput."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 'tung don: 402.0 ms' / 'gom lo: 4.0 ms'."
+    },
+    {
+      "where": "sections[7] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức tuyến tính, hữu hạn trên x 0..500, rtt 0.5..50."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "đọc ổ đĩa thể rắn tính bằng chục micro giây, còn một vòng gọi mạng trong cùng trung tâm dữ liệu tính bằng vài trăm micro giây - kiểm lại với số đo phần cứng/mạng trung tâm dữ liệu 2026 (NVMe, mạng 25-100 Gbit có thể cho RTT vài chục micro giây)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập, biểu đồ và kịch bản cùng bám một mẫu thật (lời gọi mạng trong vòng lặp) và cho thấy bằng số vì sao gom lô thắng.",
+  "giong_van": "Câu ngắn và rõ, nhưng heading là nhãn và khẳng định 'mỗi bậc một nghìn lần' bị lặp ở năm trường dù bảng của chính bài nói khác."
+}

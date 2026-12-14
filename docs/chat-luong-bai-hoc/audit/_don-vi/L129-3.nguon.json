@@ -1,0 +1,19 @@
+{
+  "unit": "L129-3",
+  "claims": [
+    {
+      "slug": "doc-lich-su-chay-luong-va-tim-loi-thuong-gap",
+      "where": "sections[7].text (cùng ý lặp ở quiz[2].explanation: \"Bước gửi thư có thể chạy với người nhận trống hoặc sai địa chỉ.\")",
+      "quote": "Một thư gửi tới ô người nhận trống vẫn có thể được ghi là thành công.",
+      "claim": "Hành động gửi thư trong Power Automate/Zapier/Make vẫn chạy xanh khi trường người nhận rỗng.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://learn.microsoft.com/en-us/connectors/office365/", "trich": "Send an email (V2): To | To | True | email"},
+        {"url": "https://learn.microsoft.com/en-us/connectors/gmail/", "trich": "Send email (V2): To | To | True | email"}
+      ],
+      "de_xuat": "Đổi ví dụ sang trường hợp chắc chắn đúng: thư gửi tới địa chỉ SAI (gõ nhầm, địa chỉ cũ) vẫn được ghi là thành công, vì việc trả thư (bounce) xảy ra sau khi bước gửi đã xong. Trong quiz[2].explanation có thể giữ 'sai địa chỉ' và bỏ 'người nhận trống', hoặc viết 'người nhận trống thường làm bước báo lỗi; người nhận sai địa chỉ thì vẫn xanh'.",
+      "ghi_chu": "Tài liệu chính thức của Microsoft đánh dấu trường To là bắt buộc (Required = True) cho cả Outlook 'Send an email (V2)' và Gmail 'Send email (V2)', nhưng không mô tả hành vi lúc chạy khi giá trị động rỗng. Theo hiểu biết chung (chưa có nguồn tìm thấy): Power Automate thường báo lỗi tham số To rỗng, Zapier dừng bước vì thiếu trường bắt buộc, Make báo lỗi module - tức là nghiêng về SAI với ô trống. Không xác minh được Zapier/Make vì hết ngân sách tìm kiếm của lượt chạy; vì vậy không hạ thành 'sai'. Trường hợp 'sai địa chỉ' thì gần như chắc chắn chạy xanh."
+    }
+  ]
+}

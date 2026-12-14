@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "api-la-gi-va-hop-dong-giua-hai-he-thong",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "closing là một khối trong sections, tức chính thân bài mà người học đọc trước quiz; nó nêu đích danh API nội bộ giữa hai đội và đúng lập luận lời giải dùng. Ngoài ra đáp án đúng ('hai đội triển khai độc lập nên bên này đổi bất ngờ vẫn làm bên kia hỏng') suy thẳng ra được từ nguyên tắc cốt lõi bài dạy nhiều lần: 'Hợp đồng đổi = mã của bạn hỏng' (diagram) và callout 'Mọi thứ bạn đoán về bên trong đều là thứ có thể đổi mà không ai báo'. Vấn đề còn lại chỉ là mức độ: phần dạy cho ý này mỏng (một câu), không phải vắng.",
+    "bang_chung": "lib/lessons-data/api-la-gi-va-hop-dong-giua-hai-he-thong.json: sections[12] type=closing, lines[0] 'Điều này đúng cả với API nội bộ giữa hai đội cùng công ty: trao đổi trực tiếp không chịu được quy mô...'; diagram[3] 'Hợp đồng đổi = mã của bạn hỏng'."
+  },
+  {
+    "slug": "http-phuong-thuc-va-ma-trang-thai",
+    "where": "summary.commonMistake",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "'nhóm 4xx vốn không bao giờ tự khỏi' là khẳng định tuyệt đối và sai: 429 và 408 thuộc nhóm 4 nhưng gửi lại y hệt sau khi chờ thì có thể thành công. Chính bài này dạy điều đó (realWorldExample, quiz[4], và ngay summary.formula '429 → đọc thời gian chờ'), và bài ma-trang-thai-phan-hoi ghi rõ ngoại lệ ('trừ 429 và 408, hai mã nói chờ rồi gọi lại'), nên vi phạm rule 5 (không mâu thuẫn bài khác). Hạ xuống Medium vì đây là nội dung tóm tắt, không chấm điểm sai ai, và cùng bài đã đặt 429 riêng ra ở formula/quiz nên người học vẫn được thấy ngoại lệ; nhưng các chỗ cùng lỗi (keyTakeaways[0], openingOptions[0] là đáp án đúng, sections[5]) khiến bài nhất quán dạy một phép khái quát quá mức.",
+    "bang_chung": "https://www.rfc-editor.org/rfc/rfc6585.html mục 4: 'MAY include a Retry-After header indicating how long to wait before making a new request'. RFC 9110 15.5.9 (408): 'server did not receive a complete request message within the time'. ma-trang-thai-phan-hoi.json keyTakeaways: 'Nhóm 4: người gọi phải đổi yêu cầu - trừ 429 và 408'."
+  },
+  {
+    "slug": "http-phuong-thuc-va-ma-trang-thai",
+    "where": "sections[9].code",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã chạy khối mã: dòng in ra '429 lỗi phía gọi - sửa yêu cầu'. Với 429 việc cần đổi là thời điểm chứ không phải nội dung yêu cầu (RFC 6585: Retry-After báo chờ bao lâu trước khi gửi yêu cầu mới). Khối mã mâu thuẫn với chính summary.formula của bài ('429 → đọc thời gian chờ') và realWorldExample, và đúng là hành vi mà bài ma-trang-thai-phan-hoi dùng làm phương án nhiễu cũng như làm starter lỗi ('408, 429 cũng thành sửa - máy gọi bỏ cuộc ở hai lỗi chỉ cần chờ'). Lỗi có thật; Medium thay vì High vì đây là khối minh hoạ, không phải đáp án chấm điểm.",
+    "bang_chung": "node chạy đúng mã của sections[9].code in: '429 lỗi phía gọi - sửa yêu cầu' (cùng với 400/401/404). ma-trang-thai-phan-hoi.json quiz option: 'Một dòng: 429 dừng, sửa yêu cầu - vì 429 thuộc nhóm 4 như 404' (correct: 1, không phải option này)."
+  },
+  {
+    "slug": "http-phuong-thuc-va-ma-trang-thai",
+    "where": "sections[12].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chuỗi 'PATCH' xuất hiện đúng một lần trong toàn bộ tệp bài học, chính trong câu nhiệm vụ sim này. conceptTable chỉ có GET, POST, PUT, DELETE; không chỗ nào so sánh PUT với PATCH. Câu 'Bài đã phân biệt PUT với PATCH' là sai về nội dung bài. Mức Medium: nhiệm vụ vẫn làm được nhờ định nghĩa PUT 'ghi đè toàn bộ tài nguyên' đã dạy, nhưng người học bị nói là đã học một khái niệm chưa được dạy.",
+    "bang_chung": "grep -o PATCH http-phuong-thuc-va-ma-trang-thai.json | wc -l -> 1 (chỉ ở sections[12].task); sections[2].concepts en = GET, POST, PUT, DELETE."
+  }
+]

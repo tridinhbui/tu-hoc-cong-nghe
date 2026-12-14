@@ -1,0 +1,107 @@
+{
+  "slug": "mini-bang-so-sanh-cong-bang-hai-doi-ban-hang",
+  "id": 2669,
+  "unit": "L148-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Doanh số mỗi người, tỷ lệ chốt đơn và ghi chú điểm chưa công bằng",
+      "loai": "quiz",
+      "vi_sao": "Đáp án được khoá thêm cột 'tỷ lệ chốt đơn' — đúng thứ mà aiLab của chính bài coi là số AI bịa ra khi không được cấp, và khoá danh sách cột là 'doanh số, số người, doanh số mỗi người, kỳ'. Đáp án cũng bỏ số gốc (doanh số tổng), trái với quiz[0].explanation ('bỏ hẳn tổng làm sếp mất số gốc để đối chiếu'). Câu hỏi còn không cho số người hay dữ liệu chốt đơn. Người học làm theo bài có lý do để do dự trước đáp án đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Doanh số tổng, số người, doanh số mỗi người, cùng kỳ và ghi chú điểm chưa công bằng' và thêm số người vào câu hỏi; giữ nhiễu như cũ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Đội Bắc hơn vì 720 > 560",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi 'doanh số mỗi người là bao nhiêu', phương án này không trả lời con số nào nên bị loại ngay khi đọc; nó cũng chỉ dài 24 ký tự giữa các phương án 44–82 ký tự (luật 6 AGENTS.md), biến câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Viết thành một phép tính sai thật, ví dụ 'Đội Bắc 72 triệu, đội Nam 56 triệu (= tổng ÷ 10, chia cho tổng số người hai đội)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Để giữ cho bảng dài đủ một trang trước khi gửi đi cho sếp",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa (không ai nghĩ ghi chú để lấp trang), cùng với 'phần thưởng an ủi' ở options[1]; trong khi đáp án đúng options[3] dài 83 ký tự so với 56–60 của ba nhiễu — chọn phương án dài nhất là trúng.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Để giải thích nguyên nhân vì sao đội kia bán kém hơn' (phỏng đoán nguyên nhân — điều list ở sections[5] cấm), và kéo độ dài các nhiễu lên gần đáp án.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bảng một trang cần bốn thứ: số gốc, mẫu số chung, kỳ chung, và một dòng ghi chú điểm chưa công bằng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một công thức bốn thành phần xuất hiện gần nguyên văn ở whyItMatters, openingOptions[0], sections[3], keyTakeaways[0], summary.formula, closing.lines[0], và quiz[0] hỏi lại đúng câu mở đầu (openingQuestion). Sáu trường không thêm góc nhìn nào cho nhau.",
+      "nguon": null,
+      "de_xuat": "Giữ công thức ở summary.formula; cho closing nói một hệ quả (ví dụ: bảng tốt chuyển câu hỏi 'ai thắng' thành 'thưởng theo cơ sở nào'); đổi quiz[0] thành câu áp dụng trên một bảng cụ thể bị thiếu một thành phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khoảnh khắc: sếp muốn thưởng đội thắng",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; flow, list, aiLab, callout, scenario nối nhau không có mệnh đề dẫn. Đọc riêng heading không ra dàn ý lập luận, và bài không có đoạn nào giải thích vì sao 'mỗi người' vẫn có thể chưa công bằng (bán thời gian, khách sẵn có) — cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho từng bước ('Tổng nghiêng về đội đông người', 'Mẫu số chung vẫn chưa làm phẳng điều kiện', 'Chỗ chưa phẳng thì ghi ra, không giấu') và một đoạn nối giữa flow và list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s1.choices[0].label",
+      "quote": "Gửi bảng tổng doanh số, in đậm đội Bắc vì cao hơn",
+      "loai": "su-pham",
+      "vi_sao": "Cả hai nút rẽ của scenario đều có một lựa chọn sai lộ liễu ngay trong lời (in đậm theo tổng; 'bỏ chi tiết khách lớn'), nên tình huống không buộc người học cân nhắc gì — ví dụ một lựa chọn hợp lý nhưng thiếu, như chia cho người khi một đội có nhiều người bán thời gian.",
+      "nguon": null,
+      "de_xuat": "Thay một lựa chọn sai bằng sai lầm tinh hơn: điền số ngày ước chừng cho đội thiếu dữ liệu, hoặc dùng mẫu số 'người' khi đội Nam có hai người bán thời gian.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Làm xong bảng này bạn đã dùng cả năm bài trước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bảng của bài không dùng 'so cùng kỳ năm trước/mùa vụ' (bài 7) hay 'nhóm đối chứng' (bài 9) — dù lead liệt kê 'dựng nhóm đối chứng'; số ngày làm việc (bài 6) chỉ xuất hiện như ô 'chưa có'. Câu hứa nhiều hơn bài làm.",
+      "nguon": null,
+      "de_xuat": "Nói đúng phạm vi: 'bảng này dùng mẫu số chung và kỳ chung của các bài trước', hoặc thêm vào ví dụ một dòng cho thấy chọn kỳ và số ngày.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "hỏi lại AI có thể được nghe xác nhận lại điều nó vừa viết",
+      "loai": "bien-tap",
+      "vi_sao": "Câu tiếng Việt không tự nhiên (chủ ngữ mơ hồ, 'có thể được nghe xác nhận lại'); tương tự quiz[2].options[3] 'chứ không chỉ hơn về cách làm' khó đọc.",
+      "nguon": null,
+      "de_xuat": "'hỏi lại AI thì thường chỉ nhận được lời xác nhận điều nó vừa viết'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[1].options", "ket_qua": "khop", "ghi_chu": "Tính lại bằng python3: 720/6=120, 560/4=140, 720/4=180, (120+140)/2=130 — các con số trong đáp án và nhiễu khớp phép tính ghi kèm. Bài không có khối code/exercise."},
+    {"where": "sections[6].responses[0].text", "ket_qua": "khop", "ghi_chu": "Phép chia trong phản hồi AI mẫu (120 và 140 triệu mỗi người) khớp số gốc của aiLab."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một ví dụ số nhất quán xuyên suốt (720/6 và 560/4) cùng aiLab cho thấy cụ thể AI bịa số khi prompt không khoá cột và số gốc.",
+  "giong_van": "Câu ngắn, rõ, giọng đời thường; nhưng bài gần như chỉ có một heading và công thức bốn thành phần lặp lại ở sáu trường, nghe như bản tóm tắt hơn là một lời giải thích."
+}

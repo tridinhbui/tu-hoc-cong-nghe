@@ -1,0 +1,127 @@
+{
+  "slug": "do-ty-le-cau-tra-loi-dung-tren-bo-thu",
+  "id": 2373,
+  "unit": "L119-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].steps[3].detail",
+      "quote": "Tăng thì giữ bản mới. Giảm thì quay về bản trước và xem câu nào đổi từ đúng sang sai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu trả lời của trợ lý AI có tính ngẫu nhiên giữa các lần chạy, nên trên bộ 10 câu, chênh lệch 1 câu (7 xuống 6 ở realWorldExample, 8 xuống 7 ở scenario) có thể xuất hiện chỉ do chạy lại cùng một bản dặn. Bài dạy quy tắc giữ/quay lại theo từng câu chênh lệch mà không hề nhắc nhiễu này, nên người học sẽ giữ hoặc bỏ thay đổi dựa trên may rủi. Đây là quá đơn giản hoá dẫn tới quyết định sai.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài: chạy cùng bản dặn hai lần để thấy mức dao động; chênh 1 câu trên 10 chưa phải kết luận, hãy xem câu nào đổi và vì sao (như practicePrompt đã gợi ý), hoặc chạy lại câu đổi trạng thái vài lần.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Điểm tăng bao nhiêu điểm phần trăm?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có chỗ nào dạy đổi số câu đúng ra phần trăm, cũng không phân biệt điểm phần trăm với mức tăng tương đối; mọi khối chỉ đếm 'số câu đúng trên mười'. Câu quiz hỏi đúng khái niệm chưa được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph hoặc caption chart: 5/10 lên 7/10 là tăng 20 điểm phần trăm (50% lên 70%), không phải tăng 40% - hoặc đổi câu quiz sang hỏi về số câu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Phương án 2 bỏ qua việc đổi ra phần trăm",
+      "loai": "quiz",
+      "vi_sao": "'Phương án 2' ý chỉ phương án có giá trị 2, nhưng người đọc dễ hiểu là phương án thứ hai; sau khi thứ tự bị đảo, phương án thứ hai hiện là '40 điểm phần trăm'. Không phải tham chiếu vị trí có chủ ý nhưng đọc lên như vậy.",
+      "nguon": null,
+      "de_xuat": "Viết 'Đáp án 2 điểm phần trăm bỏ qua việc đổi ra phần trăm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì chạy ít câu thì trợ lý chạy chậm hơn chạy nhiều câu",
+      "loai": "quiz",
+      "vi_sao": "Ba nhiễu của câu này (chạy chậm hơn, mười câu tròn số tính chính xác hơn, bản dặn chỉ hiệu lực sau đủ mười câu) không phải sai lầm người học thật sự mắc, bị loại ngay; tương tự quiz[2].options[1] 'màu sắc của giao diện trợ lý' và quiz[4].options[3] 'viết lại mười câu hoàn toàn giống hệt'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, vd. 'Vì câu vừa sai là câu duy nhất bản dặn mới nhắm tới nên chỉ nó có thể đổi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "nếu mỗi lần sửa tăng một ít câu đúng thì sau bao nhiêu lần chạm mức mục tiêu 9 trên 10",
+      "loai": "bien-tap",
+      "vi_sao": "Biểu đồ vẽ một đường tăng đều theo hằng số (ra cả 5,8 câu), trong khi thông điệp chính của bài là lần sửa có thể làm số giảm và cần nhìn từng câu. Hình minh hoạ một giả định bài không dạy thay vì cơ chế bài dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi thành bảng/đồ thị một chuỗi lần sửa thật có lên có xuống (8, 7, 8, 9) hoặc thể hiện dải dao động khi chạy lại cùng bản dặn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao cảm giác 'tốt hơn' không đủ",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading ('Vì sao cảm giác 'tốt hơn' không đủ'); sau nó là chuỗi chart, flow, aiLab, comparison, scenario, list, closing không có mạch lập luận nào được nêu, và list đứng liền closing (hai khối liệt kê).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow ('Mỗi lần chỉ đổi một thứ, nếu không con số không nói được gì') và trước comparison; thêm đoạn nối giữa list và closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Một bảng ba cột biến cảm giác 'có vẻ tốt hơn' thành con số để so.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng whyItMatters ('biến cảm giác thành một con số so sánh được'); ý 'sửa câu này làm hỏng câu khác' cũng lặp ở whyItMatters, explanation, sections[3], quiz[0], comparison và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Cho closing thêm góc nhìn mới, vd. giới hạn của bộ mười câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[2].detail",
+      "quote": "Chỉ đổi một thứ mỗi lần để biết thứ nào gây ra kết quả.",
+      "loai": "su-pham",
+      "vi_sao": "Hai quy tắc then chốt (đổi một thứ mỗi lần, mỗi câu trong cuộc trò chuyện mới) chỉ được nêu trong detail của flow, không giải thích vì sao lịch sử trò chuyện làm sai phép đo; cũng không nói cách chấm câu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích ngữ cảnh cuộc trò chuyện cũ ảnh hưởng câu trả lời và cách chấm câu đúng một phần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính min(10, start + gain*x) trên toàn lưới start 2-8, gain 0,2-2, x 0-8: giá trị từ 2 tới 10, không NaN/Infinity; có giá trị lẻ như 5,8 câu."
+    },
+    {
+      "where": "quiz[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "70% - 50% = 20 điểm phần trăm; 2/5 = 40% tương đối; 7 - 5 = 2. Các chú thích trong phương án đúng."
+    },
+    {
+      "where": "quiz[3] và sections[8].nodes.s2",
+      "ket_qua": "khop",
+      "ghi_chu": "8 + 2 - 4 = 6 và 8 + 2 - 3 = 7 khớp các con số nêu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình cụ thể, làm được ngay (bảng ba cột, chạy cả bộ, quay về bản cũ) và practicePrompt dạy nhìn từng câu đổi trạng thái thay vì chỉ nhìn tổng.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ đời thường; nhưng chỉ một heading nên đọc như chuỗi khối hơn là một lập luận."
+}

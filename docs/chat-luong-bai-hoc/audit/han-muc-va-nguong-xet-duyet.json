@@ -1,0 +1,139 @@
+{
+  "slug": "han-muc-va-nguong-xet-duyet",
+  "id": 1218,
+  "unit": "L051-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Lựa chọn “Vì có tất cả…” đúng và nhẹ hơn.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận một phương án nhiễu là đúng, trong khi câu hỏi \"Vì sao…\" không giới hạn (không có \"quan trọng nhất\"): người hiểu bài chọn phương án đó vẫn bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một sai lầm thật (vd. \"Vì chặn cứng làm hạn mức mất tác dụng giới hạn thiệt hại\") hoặc thêm giới hạn vào câu hỏi; bỏ câu thừa nhận nhiễu đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba điều kiện kia đều siết chặt việc dùng và đều làm nó khó hơn trong lúc gấp",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu \"Tự động hết hiệu lực sau một khoảng thời gian ngắn kể từ khi kích hoạt\" (và \"tình huống sự cố đã định nghĩa trước\") là điều kiện chuẩn của quyền khẩn cấp kiểu break-glass; tự hết hạn không làm việc dùng lúc gấp khó hơn chút nào. Lời giải khẳng định sai về nhiễu đó, và người hiểu bài bảo vệ được nhiễu này.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu tự hết hạn bằng một điều kiện thực sự siết trước (vd. phải có hai người duyệt trước khi dùng), hoặc hỏi \"điều kiện nào KHÔNG được thiếu\" và sửa lời giải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[0]",
+      "quote": "Và luôn đặt kèm một hạn mức theo KHOẢNG THỜI GIAN. Một trần chỉ theo từng lần bị vô hiệu hoàn toàn bằng một vòng lặp",
+      "loai": "su-pham",
+      "vi_sao": "quiz[2] hỏi vì sao cần hạn mức theo khoảng thời gian, nhưng thân bài (các khối trước closing) không dạy khái niệm này; nó chỉ có ở closing, diagram và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Đưa hạn mức theo kỳ vào thân bài: một heading + paragraph giải thích chia nhỏ dưới trần và cách hạn mức theo cửa sổ thời gian chặn nó, có ví dụ số.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "closing.lines[1]",
+      "quote": "Dấu hiệu trần đang sai: đường khẩn cấp bị dùng trong công việc bình thường.",
+      "loai": "su-pham",
+      "vi_sao": "quiz[4] hỏi dấu hiệu hạn mức đặt sai; ý này chỉ xuất hiện ở closing (và keyTakeaways), thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài về đọc nhật ký đường vượt để chỉnh trần, nối với nút \"tot\" của scenario (rà lại các lần vượt cuối tuần).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.thiethai.choices[0].label",
+      "quote": "Cho vượt khi có người thứ hai duyệt, ghi lý do",
+      "loai": "su-pham",
+      "vi_sao": "Đường đúng của scenario và feynman là duyệt bởi người thứ hai TRƯỚC khi chạy, trong khi paragraph, quiz[3] và keyTakeaways dạy \"RÀ SOÁT SAU, không siết trước\". Hai thông điệp mâu thuẫn mà bài không phân biệt (đường vượt có duyệt vs đường khẩn cấp rà sau).",
+      "nguon": null,
+      "de_xuat": "Nói rõ hai đường: vượt trần thường ngày đi qua người duyệt thứ hai; khẩn cấp thì chạy ngay, ghi lại và rà sau. Dùng đúng tên cho từng đường trong quiz và scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Phần lớn thiệt hại lớn từ một thao tác đơn lẻ đều có thể đã nhỏ đi rất nhiều nếu có một con số trần đặt đúng chỗ",
+      "loai": "bien-tap",
+      "vi_sao": "lead chép nguyên văn whyItMatters; realWorldExample lặp lại callout \"Chuyển đường, đừng chặn cứng\"; opening explanation lặp comparison. Một ý xuất hiện ở nhiều trường dưới cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng một tình huống (lần xoá nhầm mười nghìn bản ghi) và cho realWorldExample một ví dụ thật khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Trần suy ra từ đâu",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có hai heading dạng nhãn/câu hỏi và một comparison; cơ chế (vì sao trần theo thiệt hại, cách quy thiệt hại ra con số) chỉ được nêu, không giải thích từng bước.",
+      "nguon": null,
+      "de_xuat": "Heading thành mệnh đề (\"Trần đặt theo thiệt hại chịu được, rồi mới đối chiếu với nhu cầu\") và thêm paragraph đi từng bước quy mức thiệt hại ra số bản ghi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Số bản ghi trung bình của chính đúng một lượt xoá thông thường xuyên nhân với hệ số dự phòng",
+      "loai": "bien-tap",
+      "vi_sao": "Câu vỡ ngữ pháp (\"chính đúng một lượt xoá thông thường xuyên\"), dấu hiệu chèn chữ để cân độ dài; tương tự quiz[1].options[1] \"Vì có tất cả các trường hợp hợp lệ thật sự cần…\" và quiz[3].options[0] \"thẩm quyền tương đối cao nhất\".",
+      "nguon": null,
+      "de_xuat": "Viết lại thành câu tự nhiên, kéo dài bằng sai lầm thật thay vì từ đệm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].task",
+      "quote": "Bài nói mọi thao tác xoá hàng loạt cần một trần để giới hạn thiệt hại khi sai.",
+      "loai": "su-pham",
+      "vi_sao": "Sim SQL luyện WHERE/đếm trước khi xoá, không luyện đặt hay áp hạn mức; liên hệ với bài chỉ là lời dẫn. Sim lại nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Giữ sim nhưng sửa task để người học tính số dòng bị chạm rồi so với một trần cho trước.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Lựa chọn thứ hai là con số quen thuộc nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí ở câu mở đầu (không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ).",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: \"Con số theo nhu cầu thường ngày…\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise; sim SQL dùng mission delete-cancelled, đã xác nhận có trong lib/tools/mission-ids.json."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario đặt trần xoá hàng loạt có con số cụ thể (5.000 vs 12.000 bản ghi) và các nhánh sai cho thấy đúng ba đường vòng bài nói.",
+  "giong_van": "Câu ngắn, rõ, nhưng nhiều câu lặp giữa lead/whyItMatters/realWorldExample và vài phương án quiz vỡ ngữ pháp do chèn chữ cân độ dài."
+}

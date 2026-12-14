@@ -1,0 +1,25 @@
+{
+  "unit": "L151-1",
+  "claims": [
+    {
+      "slug": "dao-tao-mot-buoi-45-phut-de-nguoi-ta-nho-den-thu-nam",
+      "where": "explanation (câu đầu); ý tương tự ở sections[3].paragraph",
+      "quote": "Người lớn nhớ cái họ tự làm trong việc của mình lâu hơn cái họ nghe.",
+      "claim": "Tự làm giúp nhớ tốt hơn chỉ nghe (khẳng định chung về khoa học học tập, áp cho người lớn trong việc của họ).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Enactment_effect",
+          "trich": "verb phrases are more recallable if the denoted action is performed during learning"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4060654/",
+          "trich": "the odds ratio for failing was 1.95 under traditional lecturing"
+        }
+      ],
+      "de_xuat": "Giữ ý, làm mềm thành mức bằng chứng chịu được: 'Người ta thường nhớ cái mình tự tay làm tốt hơn cái chỉ nghe giảng.' Không thêm tỷ lệ phần trăm kiểu 'kim tự tháp học tập' (nhớ 10% khi đọc, 90% khi làm) nếu sau này có ai muốn bổ sung số.",
+      "ghi_chu": "Hướng chính có cơ sở: hiệu ứng thực hiện (enactment / subject-performed task effect, Engelkamp & Krumnacker 1980; Cohen 1981) cho thấy tự làm hành động khi học cho trí nhớ tốt hơn nghe hoặc xem; phân tích gộp Freeman et al. 2014 (PNAS, 225 nghiên cứu) cho thấy học chủ động hơn giảng thuần (+0,47 SD điểm thi, tỷ lệ trượt dưới giảng thuần cao gấp ~1,5). Nhưng hai nguồn này đo trên phòng thí nghiệm và sinh viên STEM, không trực tiếp đo 'người lớn', 'việc của mình' hay độ bền dài hạn; phần 'trong việc của mình' gần với nguyên tắc học tập người lớn (lấy vấn đề làm trung tâm) hơn là một kết quả đo trí nhớ. Bản PNAS gốc (pnas.org) trả 403, đã đọc bản PMC cùng bài. Hết hạn mức tìm kiếm web của lượt chạy nên không tra thêm được nguồn về 'kim tự tháp học tập' hay nghiên cứu riêng trên người lớn đi làm."
+    }
+  ]
+}

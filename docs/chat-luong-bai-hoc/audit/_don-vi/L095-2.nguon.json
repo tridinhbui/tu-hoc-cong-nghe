@@ -1,0 +1,29 @@
+{
+  "unit": "L095-2",
+  "claims": [
+    {
+      "slug": "chuan-bi-ho-so-giay-to-de-gap-ben-tu-van",
+      "where": "practicePrompt (question + options[0], correct: 0, explanation)",
+      "quote": "Khách hỏi \"có cần công chứng không?\". Bạn nên trả lời thế nào? -> \"Đây là câu hỏi cho công chứng viên hoặc luật sư, tôi sẽ giúp bạn chuẩn bị\"",
+      "claim": "Bài không khẳng định có/không cần công chứng; đáp án đúng chuyển câu hỏi cho công chứng viên/luật sư. Kiểm tra nền: Luật Nhà ở 2023 Điều 164 và Luật Đất đai 2024 Điều 27 về công chứng hợp đồng mua bán nhà giữa cá nhân và ngoại lệ còn hiệu lực ở 2026-11.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://hethongphapluat.com/luat-nha-o-2023/dieu-164",
+          "trich": "Khoản 1: mua bán, thuê mua, tặng cho... nhà ở phải công chứng hoặc chứng thực, trừ khoản 2"
+        },
+        {
+          "url": "https://hethongphapluat.com/luat-kinh-doanh-bat-dong-san-2023/khoan-5-dieu-44",
+          "trich": "mà các bên tham gia giao dịch là cá nhân phải công chứng hoặc chứng thực"
+        },
+        {
+          "url": "https://tienphong.vn/bo-cong-chung-bat-dong-san-kiem-soat-rui-ro-bang-cach-nao-post1862269.tpo",
+          "trich": "Dự thảo Luật Đất đai sửa đổi (07/2026) đề xuất bỏ yêu cầu công chứng tại Điều 27"
+        }
+      ],
+      "de_xuat": "Giữ nguyên. Bài đúng khi không đưa kết luận pháp lý: tại 2026-11, mua bán nhà giữa cá nhân vẫn phải công chứng/chứng thực (Luật Nhà ở 2023 Điều 164.1; Luật KDBĐS 2023 Điều 44.5), nhưng có ngoại lệ (Điều 164.2: nhà ở xã hội, nhà thuộc tài sản công, tặng cho nhà tình nghĩa, góp vốn có một bên là tổ chức, thuê/mượn/ở nhờ/ủy quyền quản lý) và Luật Đất đai sửa đổi sắp có hiệu lực có thể thay đổi quy định — đúng là việc của chuyên gia. Không nên thêm câu trả lời 'có/không' cứng vào bài.",
+      "ghi_chu": "Bài không nêu số điều luật nào nên không có gì để sai. Đối với khoản 2 Điều 164: nguồn hethongphapluat.com liệt kê ngoại lệ là nhà ở xã hội, tài sản công, tặng cho nhà tình nghĩa, góp vốn có một bên là tổ chức, thuê/mượn; ngoại lệ 'mua từ doanh nghiệp kinh doanh BĐS' KHÔNG thấy trong Điều 164.2 — nó thuộc Luật KDBĐS 2023 Điều 44 và Luật Đất đai 2024 Điều 27.3.b (tổ chức kinh doanh BĐS: công chứng theo yêu cầu); chi tiết Điều 27.3.b chưa mở được nguyên văn, chỉ thấy qua nguồn thứ cấp. Theo tin trên tienphong.vn (các tiêu đề cuối 11/2026), Luật Đất đai sửa đổi đã được Quốc hội thông qua, hiệu lực 01/07/2027; chưa xác minh bản cuối có giữ việc bỏ công chứng hay không. Dù thế nào, Luật Nhà ở và Luật KDBĐS vẫn yêu cầu công chứng cho giao dịch nhà ở giữa cá nhân tại 2026-11. thuvienphapluat.vn trả 403 khi mở."
+    }
+  ]
+}

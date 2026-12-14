@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "du-an-tro-ly-tra-loi-thu-khach-dau-tien",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Không có mã, không có khẳng định sai hay khoá đáp án sai; aiLab và scenario gắn đúng việc thật, nhưng thân bài chỉ có một heading, cơ chế (vì sao ba thư thử khác nhau lộ ba lỗi khác nhau) chỉ nằm trong lời giải quiz, ý 'một loại thư, một bản dặn, ba thư thử' lặp ở subtitle/lead/feynman/summary/closing. Quiz chủ yếu nhắc lại các bước của bài, vài phương án nhiễu gần vô lý ('khách sẽ tự hiểu là trợ lý chỉ nói cho vui', 'Chỉ nhớ trong đầu')."
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "gioi-han-tan-suat-va-thu-lai",
+    "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 68.75,
+    "critical": false,
+    "ly_do_chinh": "Mã và exercise chạy đúng (starter trượt, solution khớp expectedOutput), cơ chế jitter và mã định danh yêu cầu được giải thích có vì sao; nhưng chính giới hạn tần suất (429, Retry-After) không được dạy trong thân bài, bộ nhớ đệm bị hỏi trong quiz mà chỉ có ở closing, '500 nghĩa là máy chủ đã hỏng khi xử lý' quá đơn giản hoá (500 không bảo đảm chưa ghi), retryAfter trong exercise tính bằng ms trái với header tính bằng giây, ý lặp gần nguyên văn giữa realWorldExample/thân bài/lời giải quiz, không có câu đọc mã và thuật ngữ Anh (rate limit, backoff, jitter, circuit breaker, cache) không xuất hiện."
+  }
+]

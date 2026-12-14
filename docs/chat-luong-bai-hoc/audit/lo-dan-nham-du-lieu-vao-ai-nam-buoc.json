@@ -1,0 +1,119 @@
+{
+  "slug": "lo-dan-nham-du-lieu-vao-ai-nam-buoc",
+  "id": 1856,
+  "unit": "L080-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Xoá cuộc trò chuyện chỉ xoá bản bạn nhìn thấy",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: nhiều nhà cung cấp có quy trình xoá phía máy chủ sau một thời hạn lưu khi người dùng xoá cuộc trò chuyện. Điều đúng là xoá không chứng minh được dữ liệu đã bị thu hồi (vế sau của chính câu này), và bài du-lieu-cua-ban-co-dung-de-huan-luyen-khong nói đúng mức hơn: 'chưa chắc xoá được'.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Xoá cuộc trò chuyện chưa chắc xoá bản lưu phía nhà cung cấp, và không chứng minh được dữ liệu đã bị thu hồi'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI không tự huỷ dữ liệu theo giờ cố định",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: nhiều công cụ có thời hạn lưu cố định (vd. chế độ trò chuyện tạm thời tự xoá sau một số ngày). Lý do đúng để không chờ là thời hạn ấy do nhà cung cấp quyết, không kiểm được, và trong lúc đó dữ liệu vẫn nằm ngoài công ty.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: 'Dù công cụ có thời hạn lưu, bạn không kiểm được nó và dữ liệu vẫn nằm ngoài trong suốt thời hạn đó'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vì công cụ AI luôn gửi thông báo cho chủ tài khoản sau đúng 24 giờ",
+      "loai": "quiz",
+      "vi_sao": "Không phải một sai lầm người học thật sự mắc (AGENTS.md luật 3) và cũng không trả lời câu 'vì sao nên thay đổi thay vì chờ'; bị loại ngay khi đọc, câu hỏi còn ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận thật, vd. 'Vì xoá cuộc trò chuyện đã đủ, đổi mật khẩu chỉ để chắc thêm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì AI sẽ tự phát hiện bạn xoá rồi báo lại công ty",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, không phải sai lầm thật; người học loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận thật, vd. 'Vì báo sớm giúp bạn được miễn trách nhiệm cá nhân'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Nhờ IT thu hồi khoá đó và cấp khoá mới",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 38 ký tự cạnh ba nhiễu 55–62 ký tự, ngoài dải ±20% (luật 6). Trong 5 câu quiz, đáp án đúng là phương án ngắn duy nhất ở 3 câu (quiz[1], quiz[2], quiz[4]) - loại phương án dài nhất rồi chọn ngắn nhất là đủ.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn nhất hoặc rút nhiễu dài nhất ở các câu đó; không cắt thêm đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].right.text",
+      "quote": "Cùng một lỗi nhưng hậu quả nặng hơn.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có một paragraph nào; cơ chế 'vì sao báo sớm rẻ hơn' chỉ có ở một comparison hai câu mỗi bên, còn phần giải thích tương tự (phong bì, đổi ổ khoá) nằm trong feynman bị gập. Vì sao từng giờ có giá (khoá còn dùng được, thời hạn thông báo pháp lý có thể đang chạy) chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau comparison giải thích thời gian phơi nhiễm và việc nhiều quy định đặt hạn báo tính bằng giờ (nhờ pháp chế xác nhận con số trước khi ghi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một nhân viên kế toán dán bảng lương tháng vào công cụ AI cá nhân để nhờ viết công thức.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên câu chuyện của lead (chị Hoa, bảng lương, nhờ viết công thức) và scenario; trường này không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Đổi realWorldExample sang một ca khác (vd. dán khoá API vào AI và phải thu hồi khoá) để minh hoạ bước 'thu hẹp'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].steps[1].detail",
+      "quote": "Ghi ba điều: dán gì (loại dữ liệu, bao nhiêu người hoặc bao nhiêu dòng), lúc nào, vào công cụ nào và tài khoản nào.",
+      "loai": "bien-tap",
+      "vi_sao": "Nói 'ba điều' nhưng liệt kê bốn (dán gì, lúc nào, công cụ, tài khoản); quiz[1].explanation lại gọi là 'Bốn dữ kiện này', còn application nói 'ba dòng mẫu'.",
+      "nguon": null,
+      "de_xuat": "Thống nhất thành bốn điều ở cả ba chỗ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Xoá cuộc trò chuyện chỉ xoá bản bạn nhìn thấy — các công cụ AI phổ biến ở 2026-11 có xoá bản lưu phía máy chủ sau một thời hạn khi người dùng xoá cuộc trò chuyện không?",
+    "AI không tự huỷ dữ liệu theo giờ cố định — các chế độ trò chuyện tạm thời/thời hạn lưu cố định của công cụ phổ biến ở 2026-11 là gì?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-lieu-cua-ban-co-dung-de-huan-luyen-khong",
+      "noi_dung": "Bài kia viết 'Xoá cuộc trò chuyện chưa chắc xoá được dữ liệu ở phía nhà cung cấp' (không chắc), bài này viết 'Xoá cuộc trò chuyện chỉ xoá bản bạn nhìn thấy' (chắc chắn không) - lệch mức độ khẳng định."
+    }
+  ],
+  "diem_manh": "Khối aiLab bắt lỗi trong báo cáo sự cố do AI viết hộ gắn đúng kỹ năng cần dùng ngay sau khi lỡ tay, và scenario rẽ nhánh cho thấy hậu quả cụ thể của nói chắc, tự nhắn 30 người.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng bình tĩnh hợp chủ đề; nhưng thân bài không có đoạn văn nào, chỉ có khối, nên đọc lead + heading + closing nghe giống danh sách bước hơn là một người giải thích."
+}

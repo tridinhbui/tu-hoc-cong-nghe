@@ -1,0 +1,114 @@
+{
+  "slug": "mo-hinh-moi-de-doa",
+  "id": 121,
+  "unit": "L006-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].question",
+      "quote": "Câu hỏi đầu tiên khi lập kế hoạch bảo mật là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu quiz đầu gần như chép lại openingQuestion ('Trước khi bàn về giải pháp bảo mật, câu hỏi đầu tiên nên là gì?') với cùng đáp án; người học vừa được giải thích đáp án ở câu mở đầu nên câu này không đo gì.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng: cho một sản phẩm cụ thể (ví dụ ứng dụng đặt lịch khám) và hỏi rủi ro nào nên làm trước theo khả năng × thiệt hại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Bắt đầu từ việc lừa nhân viên qua thư điện tử",
+      "loai": "quiz",
+      "vi_sao": "Lừa đảo qua thư (phishing) là một trong những đường vào ban đầu hàng đầu trong các báo cáo vi phạm dữ liệu, và phần lớn chiến dịch phishing cũng tự động, cơ hội. Thân bài không nhắc tới phishing, nên người học không có căn cứ để loại phương án này; người hiểu lĩnh vực có thể bảo vệ một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm rõ ràng hơn (ví dụ 'Dùng lỗ hổng zero-day mua trên chợ đen') hoặc nói trong explanation vì sao phishing không phải 'phần lớn' cuộc tấn công.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "điểm = khả năng × thiệt hại giảm dần",
+      "loai": "su-pham",
+      "vi_sao": "Công thức khả năng × thiệt hại chỉ xuất hiện trong đề bài tập và ở flow đặt SAU bài tập; thân bài trước bài tập không dạy cách chấm rủi ro. Cũng không nói giới hạn của phép nhân hai thang thứ bậc (rủi ro hiếm mà thảm hoạ bị xếp thấp: kẻ nhắm riêng 1×5=5 đứng dưới lộ nhật ký 2×3=6).",
+      "nguon": null,
+      "de_xuat": "Mở rộng callout sections[5] (không thêm khối) một câu về chấm khả năng × thiệt hại và một câu về giới hạn: điểm thấp không có nghĩa bỏ qua rủi ro thảm hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[4].detail",
+      "quote": "Bảo vệ đều nhau nghĩa là chỗ quan trọng nhất chỉ có một lớp mỏng.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu gần trùng callout sections[5] ('trải mỏng ra mọi chỗ nghĩa là chỗ quan trọng nhất cũng chỉ được một lớp mỏng'); ý 'máy quét tự động tìm lỗ hổng đã công bố' cũng lặp ở paragraph, realWorldExample, quiz[1].explanation, practicePrompt.explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại bước cuối của flow để thêm góc nhìn mới (ví dụ ghi lại rủi ro chấp nhận có chủ ý và xem lại khi sản phẩm đổi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Mô hình mối đe doạ: ai muốn gì, và bạn mất gì",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ gốc 'threat model / threat modeling' không xuất hiện ở đâu trong bài, trong khi đây là từ người học sẽ gặp trong tài liệu và phỏng vấn; khung phổ biến (bốn câu hỏi của Shostack, STRIDE) cũng không được nhắc dù chỉ một câu.",
+      "nguon": null,
+      "de_xuat": "Thêm '(threat model)' ở lead và một câu nhắc STRIDE như bước tiếp theo khi cần liệt kê đường vào có hệ thống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.ghi-tai-san.text",
+      "quote": "tài sản đáng giá nhất là danh sách bệnh nhân và lịch khám",
+      "loai": "bien-tap",
+      "vi_sao": "Scenario nói dịch vụ đặt lịch có danh sách bệnh nhân, còn flow sections[7] dùng ví dụ ứng dụng đặt lịch của 'cửa hàng' với 'hồ sơ khách hàng'; hai ví dụ cùng bài lệch nhau.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một ví dụ (phòng khám) ở flow và scenario.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Được thực hiện bởi những nhóm có kỹ năng rất cao",
+      "loai": "bien-tap",
+      "vi_sao": "Cấu trúc bị động 'được thực hiện bởi' mà chuẩn mục 6 nêu là không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "'Do những nhóm có kỹ năng rất cao tiến hành'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy python3: in kẻ nhắm riêng (5), lỗ hổng thư viện (5), máy quét (4) - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy python3: in đúng expectedOutput (20, 15, 6). Sửa vặt chỉ đổi khoá sang khả năng cho cùng thứ tự nhưng in 5/3/2, nên vẫn trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Thực tế phần lớn là máy quét chạy liên tục trên toàn Internet, thử những lỗ hổng đã công bố và những mật khẩu mặc định — cần một báo cáo (ví dụ Verizon DBIR) để xác nhận 'phần lớn'.",
+    "chúng tìm thấy trong vài phút sau khi một dịch vụ mới lên mạng — con số 'vài phút' cần nguồn đo (honeypot/scan telemetry)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập Python chấm rủi ro khả năng × thiệt hại trượt-trước-qua-sau đúng cách và scenario cho thấy hậu quả cụ thể của từng cách xếp ưu tiên.",
+  "giong_van": "Câu ngắn, heading là mệnh đề, nhưng thân bài trước bài tập rất mỏng và ý 'máy quét tự động' lặp ở năm trường."
+}

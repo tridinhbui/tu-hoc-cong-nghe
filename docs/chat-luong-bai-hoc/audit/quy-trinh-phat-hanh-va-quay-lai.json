@@ -1,0 +1,132 @@
+{
+  "slug": "quy-trinh-phat-hanh-va-quay-lai",
+  "id": 293,
+  "unit": "L025-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Cách làm chuẩn cho việc xoá một cột là chia thành nhiều bước qua nhiều lần phát hành: thêm cột mới, ghi vào cả hai, chuyển sang đọc cột mới, rồi mới xoá cột cũ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thêm cột mới - ghi cả hai - đọc cột mới là mẫu expand/contract để ĐỔI TÊN/thay một cột (đúng như tiêu đề flow 'Đổi tên một cột...'). Xoá một cột chỉ cần bỏ dùng nó trong mã rồi xoá ở lần sau - đúng như practicePrompt của chính bài và bài di-tru-du-lieu-khi-trien-khai. Bài tự mâu thuẫn; realWorldExample và đoạn sections[5]-[6] cũng gắn bốn bước này với 'một lệnh xoá cột'.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Cách làm chuẩn để đổi tên hay thay một cột...' ở quiz[1].explanation, realWorldExample.description và câu dẫn sections[5]; nói riêng: xoá cột = bỏ dùng trong mã trước, xoá ở lần sau.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "đúng về mặt xác suất nhưng nó không phải lý do chính",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao phát hành thay đổi nhỏ lại an toàn hơn?' không giới hạn ở 'lý do chính', và lời giải tự nhận phương án 'Vì thay đổi nhỏ ít khả năng chứa lỗi hơn...' là đúng - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Lý do CHÍNH...' hoặc viết lại nhiễu thành một sai lầm thật (vd. 'Vì tổng số lỗi giảm khi chia nhỏ').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Sau khi phát hành, việc nên làm ngay là gì?",
+      "loai": "su-pham",
+      "vi_sao": "Việc theo dõi tỷ lệ lỗi và thời gian phản hồi sau phát hành chỉ xuất hiện ở closing; thân bài không dạy. Đoạn sections[9] nói 'hai thói quen nhỏ' nhưng chỉ nêu một.",
+      "nguon": null,
+      "de_xuat": "Đưa thói quen thứ hai (theo dõi vài phút sau phát hành, chỉ số nào, ngưỡng nào thì quay lại) vào sections[9].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Cuối cùng là hai thói quen nhỏ.",
+      "loai": "bien-tap",
+      "vi_sao": "Báo hai thói quen nhưng đoạn chỉ có một; thói quen thứ hai bị đẩy xuống closing.",
+      "nguon": null,
+      "de_xuat": "Viết đủ hai thói quen trong đoạn này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[2]",
+      "quote": "Chuyển sang đọc cột mới, phát hành. Vẫn quay lại được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Danh sách bỏ bước sao dữ liệu cũ sang cột mới (backfill); đọc cột mới ngay sau bước ghi cả hai sẽ thiếu các dòng cũ. Flow có nhắc 'đã được sao sang từ trước' nhưng list thì không.",
+      "nguon": null,
+      "de_xuat": "Thêm bước backfill vào list, hoặc bỏ list vì flow sections[11] đã nói cùng nội dung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "Mã hiện dùng số ngẫu nhiên mỗi lần gọi.",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập phát hành dần theo phần trăm (canary/rollout) nhưng thân bài không dạy khái niệm phát hành dần, cũng không giải thích cách quay lại thật sự diễn ra (triển khai lại bản trước, đổi cờ, blue/green).",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong mục cờ tính năng về bật theo phần trăm và vì sao phải băm theo người dùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Đội phát hành mỗi ngày không phải vì họ ít lỗi hơn, mà vì mỗi lần phát hành của họ nhỏ và quay lại được trong vài phút.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn callout sections[3]; summary.keyIdea chép subtitle; closing chép lời giải quiz[4].",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn thay vì chép câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].text",
+      "quote": "Một thẻ như v1.0.0 là một cái tên trỏ vào đúng một commit và không tự dịch chuyển khi có commit mới.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng, nhưng không nhắc thẻ có chú thích (git tag -a) vốn là dạng thường dùng cho bản phát hành, và thẻ vẫn bị đổi được bằng -f.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về git tag -a và việc không ép đẩy lại thẻ đã công bố.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 96 người, hai dòng kiểm false - trượt như mong muốn."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: 95 người, true, true đúng expectedOutput; con số 95 phụ thuộc bam() nên không qua được bằng sửa vặt."
+    },
+    {
+      "where": "sections[15] list git commands",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "git log --oneline, git tag v1.0.0 <commit>, git tag - cú pháp đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "di-tru-du-lieu-khi-trien-khai",
+      "noi_dung": "Bài kia dạy xoá cột = ngừng dùng/ngừng ghi rồi xoá ở lần triển khai riêng; quiz[1].explanation và realWorldExample bài này gán quy trình thêm cột mới - ghi cả hai - đọc cột mới cho việc xoá cột."
+    }
+  ],
+  "diem_manh": "Đảo trực giác 'phát hành ít cho an toàn' bằng cơ chế thời gian tìm nguyên nhân, và bài tập băm người dùng cho cờ phần trăm là kỹ năng thật.",
+  "giong_van": "Giọng giải thích tự nhiên, heading có ý ('Thứ không quay lại được'), nhưng mục Git gắn thêm ở cuối hơi rời mạch và nhiều câu lặp giữa các trường."
+}

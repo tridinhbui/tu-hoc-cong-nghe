@@ -1,0 +1,137 @@
+{
+  "slug": "kich-ban-va-do-nhay-trong-ke-hoach",
+  "id": 1514,
+  "unit": "L067-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao không nên trình bày quá nhiều kịch bản cùng lúc?",
+      "loai": "quiz",
+      "vi_sao": "Hai câu quiz[3] và quiz[4] hỏi lý do không trình bày nhiều kịch bản, nhưng thân bài (sections) không dạy lý do này: chỉ có một mệnh đề trong nút kết scenario ('hai hay ba kịch bản, không phải mười') và trong keyTakeaways. Cơ chế 'người nghe quay về kịch bản giữa' không xuất hiện ở khối nào trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài (sau comparison) giải thích vì sao ba kịch bản và cơ chế người nghe neo vào kịch bản giữa; hoặc đổi câu hỏi sang khái niệm thân bài đã dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao không nên trình bày quá nhiều kịch bản cùng lúc cho ban lãnh đạo?",
+      "loai": "quiz",
+      "vi_sao": "Trùng gần nguyên văn với quiz[3]; hai câu cùng chấm một ý, và lời giải hai câu đưa hai cơ chế khác nhau ('quay về chỉ nhìn kịch bản giữa' và 'ai cũng chọn cái hợp với niềm tin sẵn có'). Bài có mã mà không có câu đọc mã/dự đoán đầu ra nào.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[4] bằng câu dự đoán đầu ra: với mức bận 70%, tải tăng 20% thì thời gian chờ thành bao nhiêu lần (đáp án 1/(1−0,84) ≈ 6,25 lần; nhiễu 3,33 × 1,2 = 4,0 lần do ngoại suy tuyến tính).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "thời gian chờ tỉ lệ với 1 / (1 - mức bận), tức là 1 / 0,2 = 5 lần thời gian xử lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong mô hình M/M/1, S/(1−ρ) là thời gian lưu trong hệ thống (chờ + xử lý), còn thời gian chờ trong hàng là ρS/(1−ρ): ở 80% là 4 lần, ở 96% là 24 lần, tức tăng 6 lần chứ không phải 5. Bài gọi đại lượng là 'thời gian chờ' và không nêu giả định của mô hình (một máy, đến ngẫu nhiên kiểu Poisson, thời gian xử lý mũ).",
+      "nguon": null,
+      "de_xuat": "Gọi đúng là 'thời gian phản hồi (chờ cộng xử lý)' và thêm một câu nêu giả định của mô hình hàng đợi một máy đơn giản cùng giới hạn của nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.c.text",
+      "quote": "Còn 4% trống nghĩa là hàng đợi dài vô hạn trong thực tế.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với chính phép tính của bài: ở mức bận 96% thời gian phản hồi là 25 lần thời gian xử lý, hữu hạn. Hàng đợi chỉ dài không giới hạn khi mức bận đạt hoặc vượt 100%.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: còn 4% trống nghĩa là thời gian phản hồi gấp 25 lần thời gian xử lý, và chỉ cần một đợt tăng nhỏ nữa là hàng đợi vượt kiểm soát.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].label",
+      "quote": "Kịch bản phải nhất quán bên trong",
+      "loai": "bien-tap",
+      "vi_sao": "Hai callout sections[3] và sections[6] cùng nhãn, cùng ý (chỉ tăng lưu lượng 20%, giữ nguyên cache và số lần gửi lại). Callout thứ hai lại đặt dưới heading về tính phi tuyến của hàng đợi, nên mạch heading bị đứt; comparison độ nhạy/kịch bản cũng nằm lạc dưới heading đó.",
+      "nguon": null,
+      "de_xuat": "Gộp hai callout thành một ở phần đầu; thêm heading riêng cho comparison và cho phần ngưỡng/trình bày dải kết quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "cách trình bày dải kết quả cho ban lãnh đạo",
+      "loai": "su-pham",
+      "vi_sao": "Phụ đề hứa dạy cách trình bày dải kết quả, nhưng thân bài không có khối nào về hình thức trình bày (bảng ba kịch bản, biểu đồ tornado, cách ghi điều kiện kích hoạt). Điểm ngưỡng chỉ được định nghĩa trong conceptTable, không có ví dụ tính một ngưỡng.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn có ví dụ số: bảng ba kịch bản kèm ngưỡng kích hoạt, hoặc một biểu đồ tornado từ kết quả độ nhạy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một bản kế hoạch đưa ra đúng một con số buộc người ra quyết định phải tin hoặc không tin",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng câu với lead ('Một bản kế hoạch đưa ra đúng một con số đặt người ra quyết định vào thế chỉ có thể tin hoặc không tin'); hai trường đứng gần nhau trên trang.",
+      "nguon": null,
+      "de_xuat": "Viết lại một trong hai câu để thêm góc nhìn mới, ví dụ lead mở bằng tình huống cuộc họp 40 máy chủ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Hai khái niệm này là một, chỉ khác tên gọi",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu gần như vô nghĩa, câu hỏi hỏi 'khác nhau ở điểm nào' nên phương án này bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật, ví dụ 'Độ nhạy cho ra dải kết quả, kịch bản cho ra một con số'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 2.4 / 3.0 / 6.0 thay vì 2.5 / 3.6 / 25.0 - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp từng ký tự expectedOutput."
+    },
+    {
+      "where": "en:sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt như bản Việt."
+    },
+    {
+      "where": "en:sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput tiếng Anh."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính bằng node ở ban 40/60/80, x 0/20: không NaN/Infinity; tối đa 25 ở ban=80, x=20."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phần phi tuyến của hàng đợi có phép tính cụ thể, bài tập Python và biểu đồ có thanh kéo cho thấy đúng cơ chế ngoại suy tuyến tính sai ra sao.",
+  "giong_van": "Câu rõ, tự nhiên, có ví dụ kỹ thuật thật; nhưng chỉ hai heading và một callout lặp lại nguyên ý làm bài đọc như ghép khối hơn là một mạch lập luận."
+}

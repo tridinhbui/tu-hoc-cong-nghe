@@ -1,0 +1,107 @@
+{
+  "slug": "giu-bi-mat-cong-thuc-va-ban-ve-khi-dung-ai",
+  "id": 2178,
+  "unit": "L099-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Tắt lịch sử chỉ là một cài đặt hiển thị",
+      "loai": "ky-thuat",
+      "vi_sao": "Không chính xác: ở các công cụ chat phổ biến, tắt lịch sử/huấn luyện thay đổi việc lưu giữ và việc dùng dữ liệu để huấn luyện, không chỉ là hiển thị. Lý do đúng (dữ liệu đã rời máy, điều khoản nhà cung cấp và hợp đồng với khách mới quyết định) không cần câu sai này. Câu mở đầu nói cẩn thận hơn (\"chưa chắc thay đổi cách công ty cung cấp dịch vụ xử lý dữ liệu\"), nên bài tự lệch với chính nó.",
+      "nguon": null,
+      "de_xuat": "\"Tắt lịch sử có thể giảm việc lưu giữ hoặc dùng để huấn luyện, nhưng dữ liệu vẫn đã tới máy chủ bên khác và vẫn có thể vi phạm hợp đồng bảo mật với khách.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao việc \"tắt lịch sử trò chuyện\" chưa đủ để dán tài liệu mật vào một công cụ AI?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không nhắc tới tắt lịch sử, cũng không giải thích dữ liệu đi đâu sau khi dán (máy chủ nhà cung cấp, thời hạn lưu, có dùng huấn luyện không) và vì sao \"công cụ được duyệt\" khác công cụ cá nhân. Ý này chỉ có ở explanation câu mở đầu, summary.commonMistake và trong scenario; cơ chế cốt lõi của bài chỉ được nêu (\"dán vào ô chat là rời khỏi xưởng\").",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading giải thích ba điều: dữ liệu tới máy chủ bên khác, điều khoản bản cá nhân và bản doanh nghiệp khác nhau ở lưu giữ/huấn luyện, và vì vậy câu hỏi là \"công cụ nào được duyệt\" chứ không phải \"cài đặt nào\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cấu trúc và ý tưởng chung, ví dụ một bảng có cột tên chi tiết, vật liệu, dung sai, thì không mật.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với bản vẽ, hình dạng chi tiết, bố trí lỗ, trình tự gia công tự nó có thể là bí mật; thay số bằng A, B không che được những thứ đó, và tổ hợp các thông tin không mật (ngành, số lượng, loại vật liệu) vẫn có thể lộ khách. Bài chỉ nói giới hạn này qua góc hợp đồng ở callout, nên người học dễ hiểu \"che số là đủ\" khi tóm tắt một bản vẽ như câu mở đầu đặt ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giới hạn: che số chỉ đủ khi việc nhờ AI là việc khuôn/cấu trúc; nếu cần AI nhìn hình bản vẽ thì phần hình cũng là mật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì cài đặt lịch sử chỉ có tác dụng với ảnh, không với văn bản",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu bịa, không phải sai lầm người học thật sự mắc; chính explanation thừa nhận \"Các lý do còn lại là những điều không có thật.\" Cùng loại với quiz[0].options[0] \"Tên đường và số nhà của xưởng trên bảng hiệu\" - câu trả lời được bằng lẽ thường.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: \"Vì tắt lịch sử chỉ có hiệu lực từ cuộc trò chuyện sau\", \"Vì cần tắt thêm mục cho phép dùng dữ liệu để huấn luyện\" (sai vì vẫn chưa giải quyết hợp đồng với khách).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Cái gì là mật, cái gì có thể đưa",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ một heading dạng nhãn; paragraph → comparison → flow → callout không có heading nối, nên không đọc ra mạch lập luận (vì sao dán là gửi đi → che thế nào → khi nào che vẫn chưa đủ).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề, vd. \"Dán vào ô chat là gửi cho một công ty khác\", \"Che số giữ cấu trúc, mất giá trị\", \"Khi hợp đồng cấm, che số vẫn chưa đủ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Đưa cấu trúc cho AI, giữ số thật ở lại với bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng feynman.oneLiner (\"Đưa cấu trúc, giữ bí mật: AI làm khuôn, số thật ở lại với bạn.\"), summary.keyIdea và keyTakeaways[1]; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Closing thêm góc nhìn, vd. \"Câu hỏi đầu tiên không phải AI có giỏi không, mà là thứ bạn dán thuộc về ai.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.good.text",
+      "quote": "bạn có bảng đối chiếu để chứng minh khi khách hỏi",
+      "loai": "su-pham",
+      "vi_sao": "Bảng đối chiếu không chứng minh được dữ liệu chưa lọt ra ngoài; nó chính là bản sao bí mật cần giữ. Thứ chứng minh được là bản đã che đã gửi và xác nhận công cụ được duyệt.",
+      "nguon": null,
+      "de_xuat": "\"...và bạn còn giữ bản đã che từng gửi đi để chứng minh khi khách hỏi.\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s1.choices[0].label",
+      "quote": "Dán nguyên bản vẽ vào AI công cụ cá nhân, tắt lịch sử cho yên tâm",
+      "loai": "bien-tap",
+      "vi_sao": "Trật tự từ \"vào AI công cụ cá nhân\" không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "\"Dán nguyên bản vẽ vào công cụ AI cá nhân, tắt lịch sử cho yên tâm\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Tắt lịch sử chỉ là một cài đặt hiển thị — cần tra tài liệu hiện hành (2026-11) của các công cụ chat phổ biến xem tắt lịch sử/huấn luyện thay đổi gì về lưu giữ và huấn luyện, để viết lại câu cho đúng.",
+    "Năm 2023, theo các báo cáo báo chí, nhân viên Samsung dán mã nguồn và nội dung họp nội bộ vào ChatGPT, và công ty sau đó hạn chế việc dùng AI tạo sinh trên thiết bị công ty. — đối chiếu một nguồn báo chí cụ thể (tháng 4–5/2023) để ghi nguồn."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Quy trình che - nhờ - kiểm - thay lại được dựng thành flow có detail từng bước và được luyện ngay bằng aiLab spotError với lỗi AI điền số vào chỗ đã che, rồi nối sang scenario cho thấy hậu quả 0,05 thay 0,02 mm.",
+  "giong_van": "Câu ngắn, ví dụ gần xưởng, tiếng Việt tự nhiên; thân bài chỉ một heading nhãn và ý \"đưa cấu trúc, giữ số thật\" lặp ở bốn trường."
+}

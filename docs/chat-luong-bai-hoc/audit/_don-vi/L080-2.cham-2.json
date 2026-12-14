@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "chinh-sach-dung-ai-mot-trang",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Mẫu chính sách dùng được ngay và nối đúng với bài 1-4, nhưng thân bài gần như chỉ có hai list và một template: lý do của từng mục (vì sao không phạt người tự báo, vì sao cần ngày rà soát) chỉ nằm trong lời giải quiz; 'sáu mục' không khớp giữa list, mẫu, keyTakeaways và summary.formula. Heading là nhãn, và nhiều phương án nhiễu là khẳng định pháp lý bịa ra ('hiệu lực pháp lý trong vòng sáu tháng') chứ không phải sai lầm thật."
+  }
+]

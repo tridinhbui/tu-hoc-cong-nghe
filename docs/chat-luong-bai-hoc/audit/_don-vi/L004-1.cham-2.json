@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "phoi-hop-trien-khai-nhieu-doi",
+    "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 57.5,
+    "critical": false,
+    "ly_do_chinh": "Mã bài tập chạy đúng (starter 3/4, solution khớp), nhưng nút scenario 'hieu-ca-hai' nói 'thứ tự không còn quan trọng' khi chỉ B hiểu cả hai dạng, đúng trạng thái mà starter của chính bài in 'Thứ tự triển khai quan trọng' (High, mâu thuẫn nội bộ); 'luôn là dấu hiệu' nói quá. Thân bài mỏng (một heading, flow xếp 'Tách phần tương thích' sau diễn thử), quiz chủ yếu hỏi nhớ, không có câu đọc mã, bài tập sửa một tập hợp theo gợi ý, keyIdea và closing gần trùng câu."
+  }
+]

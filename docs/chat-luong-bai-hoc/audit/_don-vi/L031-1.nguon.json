@@ -1,0 +1,157 @@
+{
+  "unit": "L031-1",
+  "claims": [
+    {
+      "slug": "chuoi-khoi-la-gi-ve-mat-ky-thuat",
+      "where": "quiz[3].explanation",
+      "quote": "Một hàm băm chạy trong vài micro giây; một vòng đồng thuận qua mạng mất từ vài giây tới vài phút.",
+      "claim": "Một vòng đồng thuận mất từ vài giây tới vài phút",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/", "trich": "divided into slots (12 seconds) and epochs (32 slots)"},
+        {"url": "https://ethereum.org/en/roadmap/single-slot-finality/", "trich": "It takes about 15 minutes for an Ethereum block to finalize."}
+      ],
+      "de_xuat": "Giữ nguyên; có thể thêm một vế: 'chốt hẳn (finality) còn lâu hơn - khoảng 15 phút trên Ethereum, cỡ một giờ cho 6 xác nhận trên Bitcoin'.",
+      "ghi_chu": "Một vòng (một slot Ethereum 12 giây, một khối Bitcoin ~10 phút) khớp 'vài giây tới vài phút'. Nhưng thời gian tới khi giao dịch coi là xong hẳn dài hơn: ethereum.org ghi ~15 phút; Bitcoin 6 xác nhận ~60 phút (con số Bitcoin chưa mở nguồn). Câu không sai, chỉ chưa nói tới finality."
+    },
+    {
+      "slug": "chuoi-khoi-la-gi-ve-mat-ky-thuat",
+      "where": "sections[1].rows[1][2]",
+      "quote": "Hàng nghìn máy giữ cùng một dữ liệu",
+      "claim": "Mạng chuỗi khối công khai có hàng nghìn nút giữ bản sao",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Khớp kiến thức nền (Bitcoin, Ethereum đều có hàng nghìn nút), nhưng không mở được nguồn đếm nút do hết hạn mức tìm kiếm của lượt."
+    },
+    {
+      "slug": "vi-khoa-rieng-tu-va-tu-luu-ky",
+      "where": "sections[5].nodes.mat-tien.text",
+      "quote": "Biết tên ví chỉ cần nhìn địa chỉ công khai, không chứng minh họ là ai.",
+      "claim": "Từ địa chỉ công khai biết được người dùng đang dùng phần mềm ví nào",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://ethereum.org/en/developers/docs/accounts/", "trich": "An account is not a wallet"},
+        {"url": "https://www.ledger.com/message-ledgers-ceo-data-leak", "trich": "approximately 1 million email addresses had been stolen"}
+      ],
+      "de_xuat": "Đổi thành: 'Biết tên ví không chứng minh gì: tên vài ví phổ biến thì ai cũng đoán được, và danh sách khách hàng của nhà làm ví từng bị lộ.'",
+      "ghi_chu": "Địa chỉ Ethereum là 20 byte cuối của Keccak-256 khoá công khai - không mang tên phần mềm ví; cùng một cụm khôi phục nhập vào ví nào cũng ra cùng địa chỉ. Kẻ lừa đảo biết tên ví thường vì đoán ví phổ biến hoặc nhờ dữ liệu khách hàng bị lộ (vụ Ledger 2020: ~1 triệu email, 272.000 bản ghi chi tiết, kèm chiến dịch lừa đảo email/SMS). Bài học chính (biết tên ví không chứng minh danh tính) vẫn đúng; chỉ cơ chế giải thích sai, và nó dạy sai về địa chỉ ví."
+    },
+    {
+      "slug": "vi-khoa-rieng-tu-va-tu-luu-ky",
+      "where": "sections[3].concepts[1].def",
+      "quote": "Chính khoá riêng tư viết dưới dạng mười hai tới hai bốn từ, để người chép tay không chép sai.",
+      "claim": "Cụm khôi phục dài 12 tới 24 từ",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki", "trich": "The allowed size of ENT is 128-256 bits."}
+      ],
+      "de_xuat": "Giữ con số 12-24 từ.",
+      "ghi_chu": "BIP-39: entropy 128-256 bit theo bước 32 bit, tức 12, 15, 18, 21 hoặc 24 từ."
+    },
+    {
+      "slug": "vi-khoa-rieng-tu-va-tu-luu-ky",
+      "where": "quiz[1].explanation; sections[3].concepts[1].def; keyTakeaways[2]",
+      "quote": "Mười hai chữ đó mã hoá chính khoá riêng tư dưới dạng từ ngữ",
+      "claim": "Cụm khôi phục chính là khoá riêng tư viết bằng chữ",
+      "ket_luan": "sai",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki", "trich": "use the PBKDF2 function with a mnemonic sentence ... used as the password"}
+      ],
+      "de_xuat": "Viết: 'Mười hai chữ đó mã hoá hạt giống mà từ đó ví sinh ra mọi khoá riêng tư của bạn' (tương tự ở concepts[1].def và keyTakeaways[2]).",
+      "ghi_chu": "Theo BIP-39, cụm từ được đưa qua PBKDF2 (2048 vòng HMAC-SHA512) để ra seed 512 bit, rồi từ seed mới dẫn xuất ra các khoá riêng tư (theo BIP-32, phần này chưa mở nguồn). Nên cụm từ không phải 'chính khoá riêng tư' mà là gốc sinh ra nhiều khoá. Hệ quả thực hành bài nêu (ai có cụm từ là có toàn quyền) vẫn đúng, nên mức Low. Lưu ý quiz[1] đáp án đúng 'Một cách viết khoá riêng tư sao cho người đọc chép lại được' mang cùng chỗ đơn giản hoá."
+    },
+    {
+      "slug": "vi-khoa-rieng-tu-va-tu-luu-ky",
+      "where": "quiz[3].explanation",
+      "quote": "Địa chỉ được dẫn xuất từ khoá công khai qua hàm băm một chiều.",
+      "claim": "Địa chỉ ví = băm một chiều của khoá công khai",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://ethereum.org/en/developers/docs/accounts/", "trich": "taking the last 20 bytes of the Keccak-256 hash of the public key"}
+      ],
+      "de_xuat": "Giữ nguyên.",
+      "ghi_chu": "Đúng với Ethereum (và Bitcoin P2PKH/P2WPKH). Ngoại lệ chưa mở nguồn: địa chỉ Taproot (P2TR) của Bitcoin chứa trực tiếp khoá công khai đã tinh chỉnh chứ không qua băm - nhưng kết luận 'không suy ngược ra khoá riêng tư' vẫn đúng."
+    },
+    {
+      "slug": "vi-khoa-rieng-tu-va-tu-luu-ky",
+      "where": "sections[6].steps[2].detail",
+      "quote": "Mạng nhận nội dung, chữ ký và khoá công khai của bạn.",
+      "claim": "Giao dịch gửi kèm khoá công khai",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Có thể viết 'Mạng nhận nội dung và chữ ký; từ đó kiểm được bằng khoá công khai của bạn.'",
+      "ghi_chu": "Theo kiến thức nền: Bitcoin gửi khoá công khai trong scriptSig/witness, còn Ethereum không gửi mà khôi phục khoá công khai từ chữ ký ECDSA (v,r,s). Chưa mở được nguồn chính thức để xác nhận do hết hạn mức tìm kiếm."
+    },
+    {
+      "slug": "san-giao-dich-va-rui-ro-doi-tac",
+      "where": "quiz[3].explanation (và sections[3].subtitle)",
+      "quote": "phần lớn thiệt hại lớn trong lĩnh vực này đều là lỗi như vậy, không phải mật mã bị phá.",
+      "claim": "Phần lớn thiệt hại lớn là do lỗi logic hợp đồng",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://www.chainalysis.com/blog/crypto-hacking-stolen-funds-2025/", "trich": "Private key compromises accounted for the largest share of stolen crypto in 2024, at 43.8%."},
+        {"url": "https://www.chainalysis.com/blog/2025-crypto-crime-mid-year-update/", "trich": "leverage advanced social engineering tactics"}
+      ],
+      "de_xuat": "Viết: 'Thiệt hại lớn đến từ lỗi logic trong mã hoặc từ khoá bị lộ, người vận hành bị lừa - hiếm khi từ mật mã bị phá.' Sửa cả sections[3].subtitle 'gốc của phần lớn thiệt hại đã xảy ra' theo cùng hướng.",
+      "ghi_chu": "Vế 'không phải mật mã bị phá' vẫn đúng. Vế 'phần lớn là lỗi logic' từng gần đúng với giai đoạn khai thác DeFi/cầu nối 2021-2022, nhưng năm 2024 lộ khoá riêng tư là nhóm lớn nhất (43,8% theo Chainalysis), và năm 2025 vụ lớn nhất (Bybit, ~1,5 tỷ USD, ~69% số bị đánh cắp từ dịch vụ nửa đầu năm) là tấn công hạ tầng/xã hội chứ không phải lỗi mã hợp đồng. Chainalysis không công bố tỷ trọng riêng cho lỗi mã ở trang đã mở."
+    },
+    {
+      "slug": "san-giao-dich-va-rui-ro-doi-tac",
+      "where": "explanation (và openingOptions[0], keyTakeaways[0], sections[3].concepts[0].def)",
+      "quote": "Không có lệnh triển khai lại đè lên địa chỉ cũ, không có bản vá nóng, và không có nút tắt trừ khi chính bạn đã viết sẵn một nút như vậy vào mã.",
+      "claim": "Hợp đồng thông minh đã triển khai không thể triển khai lại đè lên địa chỉ cũ",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://eips.ethereum.org/EIPS/eip-6780", "trich": "does not delete any data (including storage keys, code, or the account itself)"},
+        {"url": "https://docs.near.org/smart-contracts/release/upgrade", "trich": "Simply re-deploy another contract using your preferred tool"}
+      ],
+      "de_xuat": "Giới hạn phạm vi: 'Trên Ethereum và các chuỗi EVM, không có lệnh triển khai lại đè lên địa chỉ cũ...' và thêm một câu: 'Một số chuỗi khác (Solana, NEAR) cho phép người giữ quyền nâng cấp thay mã ngay tại địa chỉ cũ - khi đó phải kiểm ai giữ quyền đó, giống mẫu proxy.' Đáp án openingOptions[0] 'không sửa được, kể cả bởi người viết ra nó' cũng nên thêm 'trên Ethereum'.",
+      "ghi_chu": "EVM: đúng từ Dencun (2024) - EIP-6780 khiến SELFDESTRUCT ngoài giao dịch tạo không còn xoá mã, nên mẫu 'metamorphic' (CREATE2 + SELFDESTRUCT để đặt mã khác vào cùng địa chỉ) không còn dùng được; trước 2024 câu này không đúng tuyệt đối. Nút tắt kiểu SELFDESTRUCT cũng không còn xoá mã, khớp 'không có nút tắt'. Ngoài EVM thì sai: NEAR ghi rõ triển khai lại lên cùng tài khoản là cách cập nhật chuẩn; Solana dùng loader nâng cấp được với upgrade authority theo mặc định (khẳng định Solana từ kiến thức nền, trang solana.com trả 429 nên chưa mở được). Vì bài trình bày như tính chất chung của hợp đồng thông minh, người học dùng Solana/NEAR sẽ tin nhầm rằng mã không thể đổi. Ghi thêm: slug 'san-giao-dich-va-rui-ro-doi-tac' không khớp nội dung bài (hợp đồng thông minh)."
+    },
+    {
+      "slug": "san-giao-dich-va-rui-ro-doi-tac",
+      "where": "application.message",
+      "quote": "Ứng dụng di động: vài ngày, vì còn chờ duyệt.",
+      "claim": "Vá ứng dụng di động mất vài ngày vì chờ duyệt",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developer.apple.com/distribute/app-review/", "trich": "at least 50% of submissions in less than 24 hours and 90% in less than 48 hours"}
+      ],
+      "de_xuat": "Có thể viết 'một tới vài ngày'.",
+      "ghi_chu": "Duyệt của Apple thường dưới 48 giờ; cộng thời gian dựng, phát hành từng phần và người dùng cập nhật thì 'vài ngày' hợp lý như một ước lượng minh hoạ."
+    },
+    {
+      "slug": "san-giao-dich-va-rui-ro-doi-tac",
+      "where": "quiz[2].explanation",
+      "quote": "Mỗi phép tính đều được đo và tính phí cho người gửi giao dịch.",
+      "claim": "Người gửi giao dịch trả phí gas theo lượng tính toán",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa; tuỳ chọn thêm 'trừ khi có bên tài trợ phí (paymaster)'.",
+      "ghi_chu": "Khớp kiến thức nền về gas trên Ethereum; ngoại lệ là tài trợ phí qua ERC-4337 paymaster hoặc meta-transaction. Chưa mở nguồn do hết hạn mức tìm kiếm."
+    },
+    {
+      "slug": "san-giao-dich-va-rui-ro-doi-tac",
+      "where": "quiz[0].explanation",
+      "quote": "Công cụ kiểm thử và mạng thử nghiệm miễn phí đều có sẵn.",
+      "claim": "Có sẵn công cụ kiểm thử và mạng thử nghiệm miễn phí",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Khớp kiến thức nền (testnet như Sepolia, khung kiểm thử như Foundry/Hardhat); chưa mở nguồn do hết hạn mức tìm kiếm."
+    }
+  ]
+}

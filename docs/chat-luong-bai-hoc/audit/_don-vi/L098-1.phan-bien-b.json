@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "bat-loi-buoc-thieu-trong-sop-do-ai-soan",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi lập luận có thật. Người mới làm đúng từng chữ chỉ 'kẹt' ở bước thiếu THÔNG TIN (như van ở practicePrompt: không biết van nào thì không làm tiếp được). Bước an toàn bị bỏ thì không chặn thao tác: người mới không biết phải khoá nguồn nên cứ đưa tay vào thùng, và lỗ hổng chỉ lộ ra khi có người kinh nghiệm quan sát hoặc khi xảy ra sự cố. Chính nhánh bad_read của scenario trong bài mô tả đúng điều đó: 'một bạn mới đưa tay vào thùng khi chưa khoá nguồn vì SOP không nói'. feynman rows[2] ('làm đúng từng chữ tới bước cần khoá nguồn thì kẹt') và summary.action ('cho một người chưa làm việc đó thử làm đúng từng chữ') đều dạy phương pháp này mà không nêu điều kiện. Bài có giảm nhẹ một phần: scenario s1 ghi 'làm đúng từng chữ tại máy đang tắt', flow steps[1] giao cho 'người vận hành' (người biết máy, đúng như feynman rows[3] 'Người kiểm: người biết máy'), và callout dặn hỏi bộ phận an toàn. Nhưng 'máy đang tắt' không phải là đã khoá nguồn (LOTO). Phần realWorldExample và summary.action, tức chỗ người học sẽ làm theo, không nói rằng lượt làm thử phải diễn ra khi máy đã được người có thẩm quyền cô lập năng lượng và có người biết máy giám sát. Hạ từ High xuống Medium vì đây là tình huống minh hoạ, và thân bài có những chỗ đỡ kể trên, chứ không hướng dẫn trực tiếp làm việc với máy đang có điện.",
+    "bang_chung": "Nội bộ bài: scenario.nodes.bad_read 'một bạn mới đưa tay vào thùng khi chưa khoá nguồn vì SOP không nói'; s1 'tại máy đang tắt' (tắt chứ không phải khoá); practicePrompt cho thấy người mới chỉ kẹt khi thiếu thông tin. Nguồn: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147, phạm vi là bảo trì khi 'unexpected energization' có thể gây thương tích; nhân viên được giao phải được đào tạo nhận biết nguồn năng lượng nguy hiểm, nên người mới chưa qua đào tạo không phải là người tự thực hiện thao tác này."
+  }
+]

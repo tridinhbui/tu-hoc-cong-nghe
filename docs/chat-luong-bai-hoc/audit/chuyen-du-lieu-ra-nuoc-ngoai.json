@@ -1,0 +1,121 @@
+{
+  "slug": "chuyen-du-lieu-ra-nuoc-ngoai",
+  "id": 1447,
+  "unit": "L061-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].caption",
+      "quote": "cộng lại thành hàng nghìn lượt mỗi phút",
+      "loai": "ky-thuat",
+      "vi_sao": "Biểu đồ vẽ lượt gửi MỖI NGÀY = users*x*vendors. Ở giá trị mặc định (10.000 người, 3 bên nhận) và x lớn nhất (20) chỉ ra 600.000 lượt/ngày ≈ 417 lượt/phút; phải kéo cả hai thanh trượt lên tối đa (50.000 × 20 × 6 = 6 triệu/ngày ≈ 4.167/phút) mới tới hàng nghìn mỗi phút. Chú thích và sections[2] ('chúng xảy ra hàng nghìn lần mỗi phút') khẳng định điều biểu đồ mặc định không cho thấy, và trục là /ngày trong khi lời là /phút.",
+      "nguon": null,
+      "de_xuat": "Đổi lời thành 'hàng trăm nghìn lượt mỗi ngày' hoặc đổi trục sang lượt mỗi phút và nêu ở mức nào thì thành hàng nghìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Dùng một dịch vụ đám mây nước ngoài đã là chuyển dữ liệu ra ngoài",
+      "loai": "ky-thuat",
+      "vi_sao": "Điều quyết định là dữ liệu tới/được xử lý ở địa điểm ngoài lãnh thổ (kể cả truy cập từ nước ngoài), không phải quốc tịch công ty. Một dịch vụ của công ty nước ngoài đặt dữ liệu ở vùng tại Việt Nam và không truy cập từ ngoài thì không hiển nhiên là chuyển ra nước ngoài; luật mới cũng có một số trường hợp miễn hồ sơ. Bài đồng nhất 'nhà cung cấp nước ngoài' với 'chuyển ra ngoài lãnh thổ' ở subtitle, explanation, diagram và keyTakeaways mà không báo trước.",
+      "nguon": null,
+      "de_xuat": "Viết 'gửi dữ liệu cá nhân tới máy chủ hoặc nhân sự ở ngoài lãnh thổ' và thêm một câu nói tiêu chí là vị trí xử lý/truy cập, không phải nơi đăng ký công ty.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bài trước hỏi dữ liệu nằm ở đâu. Bài này hỏi nó đi những đâu",
+      "loai": "su-pham",
+      "vi_sao": "Bài tên 'Chuyển dữ liệu ra nước ngoài' trong chặng quy định dữ liệu Việt Nam nhưng không có câu nào nói luật đòi gì: hồ sơ đánh giá tác động chuyển dữ liệu ra nước ngoài gồm gì, nộp cho ai, trong thời hạn nào, văn bản nào điều chỉnh. Quiz[0] hỏi về 'hồ sơ chuyển dữ liệu ra nước ngoài' trong khi thân bài chưa từng mô tả hồ sơ đó. Cơ chế pháp lý chỉ được ngụ ý, nên T2 dừng ở mức nêu.",
+      "nguon": null,
+      "de_xuat": "Đổi conceptTable hoặc thêm vào paragraph sections[2] phần cơ chế: văn bản hiện hành, hồ sơ gồm những gì, nộp cho cơ quan nào, khi nào; có nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Cách rẻ nhất để giữ danh sách bên nhận luôn đúng là gì?",
+      "loai": "quiz",
+      "vi_sao": "Gần trùng practicePrompt ('Bạn muốn danh sách bên nhận dữ liệu không bị lạc hậu. Cách nào bền nhất?') cùng đáp án 'thêm vào mẫu pull request'. Người học bị hỏi cùng một ý hai lần, mất một câu có thể hỏi về hợp đồng/vị trí đặt dữ liệu hay phạm vi.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[4] bằng câu chẩn đoán, ví dụ: một sự kiện phân tích chỉ mang mã thiết bị có phải dữ liệu cá nhân không và vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Chuyển ra ngoài không cần là một cuộc di chuyển",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading ('Chuyển ra ngoài không cần là một cuộc di chuyển'); conceptTable → callout → scenario → chart → closing nối nhau không có đoạn văn hay heading dẫn lập luận. Đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1: biến callout thành paragraph có cụm in đậm mở đoạn, hoặc biến một khối liệt kê thành paragraph mang cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Một báo cáo lỗi tự động thường kèm mã người dùng",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhiều SDK theo dõi lỗi phổ biến mặc định không gửi danh tính người dùng/PII (phải gọi đặt user hoặc bật tuỳ chọn); dữ liệu cá nhân lọt vào chủ yếu qua URL, breadcrumb, biến cục bộ, IP. 'Thường kèm mã người dùng' là khái quát quá tay, dù kết luận 'nằm trong phạm vi' vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Viết 'báo cáo lỗi có thể mang URL, nội dung biểu mẫu, địa chỉ IP và mã người dùng nếu đội gắn vào' .",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Chỉ khi công ty đó ngoài châu Á",
+      "loai": "quiz",
+      "vi_sao": "Gần nhiễu vô nghĩa: không ai nghĩ luật Việt Nam phân biệt theo châu lục, nên câu mở đầu còn ba lựa chọn thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận thật, ví dụ 'Chỉ khi nhà cung cấp lưu dữ liệu lâu hơn một phiên'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[2].en",
+      "quote": "Shadow tools",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ phổ biến là 'shadow IT'; 'shadow tools' là cách gọi tự chế.",
+      "nguon": null,
+      "de_xuat": "Dùng 'Shadow IT'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính tay biểu thức users*x*vendors ở mặc định và cực trị: 600.000/ngày ≈ 417/phút ở mặc định x=20; tối đa 6.000.000/ngày ≈ 4.167/phút. Không NaN ở hai đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Gọi một API của nhà cung cấp nước ngoài và gửi kèm địa chỉ email của người dùng đã là chuyển dữ liệu cá nhân ra ngoài lãnh thổ, kể cả khi bên đó không lưu lại lâu — đối chiếu định nghĩa và các trường hợp miễn hồ sơ trong Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 (hiệu lực 01/01/2026) và nghị định hướng dẫn.",
+    "hồ sơ chuyển dữ liệu ra nước ngoài — tên gọi, thành phần, cơ quan tiếp nhận và thời hạn nộp hiện hành ở 2026-11 là gì (Nghị định 13/2023 từng quy định 60 ngày, nộp A05 Bộ Công an).",
+    "phần lớn nhà cung cấp lớn đều có sẵn phụ lục dạng này để ký — phụ lục DPA của nhà cung cấp quốc tế có đáp ứng 'văn bản ràng buộc' mà luật Việt Nam yêu cầu không."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario thẻ khảo sát do marketing dán vào trang thanh toán dạy đúng thói quen mở tab mạng trước khi tin phụ lục, và ví dụ mười một bên nhận cho thấy cụ thể vì sao danh sách là phần khó.",
+  "giong_van": "Câu ngắn, tự nhiên, ít câu chung chung; nhưng bài mỏng (một heading, một paragraph) và ý 'gọi API đã là chuyển ra ngoài' lặp ở explanation, diagram, paragraph, keyTakeaways và summary."
+}

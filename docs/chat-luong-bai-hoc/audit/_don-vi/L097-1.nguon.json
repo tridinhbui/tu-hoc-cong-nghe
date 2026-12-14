@@ -1,0 +1,35 @@
+{
+  "unit": "L097-1",
+  "claims": [
+    {
+      "slug": "mini-bao-cao-ton-kho-va-de-xuat-dat-hang",
+      "where": "sections[3].text",
+      "quote": "Việc này bạn làm bằng công thức của bảng tính chứ không nhờ AI, vì AI dự đoán chữ chứ không cộng trừ chính xác.",
+      "claim": "AI dự đoán chữ nên không cộng trừ chính xác (nói chung, không điều kiện).",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt", "trich": "ChatGPT writes and runs Python code in a stateful Jupyter notebook environment"},
+        {"url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool", "trich": "allows Claude to execute Python code in a secure, sandboxed environment"},
+        {"url": "https://support.claude.com/en/articles/10008684-enabling-and-using-the-analysis-tool", "trich": "ask it to perform calculations or run code"}
+      ],
+      "de_xuat": "Giữ lời khuyên dùng công thức bảng tính, nhưng sửa lý do thành có điều kiện, ví dụ: 'vì khi tự tính trong câu trả lời, mô hình đoán chữ chứ không cộng trừ chắc chắn đúng; kể cả công cụ có chạy mã, công thức trong bảng mới là thứ bạn kiểm lại được từng ô'.",
+      "ghi_chu": "Về bản chất mô hình ngôn ngữ thì đúng, nhưng ChatGPT (phân tích dữ liệu) và Claude (công cụ chạy mã) ở 2026-11 tự viết và chạy Python để tính trên tệp bảng tính, nên câu tuyệt đối 'không cộng trừ chính xác' đã lỗi thời. Lời khuyên làm theo vẫn không gây sai, nên chỉ ở mức Medium. OpenAI cũng khuyên xem lại mã và kết quả, nên ý 'phải kiểm' vẫn đúng."
+    },
+    {
+      "slug": "dieu-phoi-xe-khi-hai-don-gap-cung-luc",
+      "where": "quiz[0].explanation",
+      "quote": "AI không thấy giao thông thực tế, và nó cũng không tính đúng giờ tới nếu bạn không đưa dữ liệu.",
+      "claim": "AI không thấy giao thông thực tế (không điều kiện).",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://mapsplatform.google.com/resources/blog/introducing-new-routing-features-in-grounding-with-google-maps/", "trich": "account for live traffic conditions to provide up to date durations"},
+        {"url": "https://blog.google/technology/developers/grounding-google-maps-gemini-api/", "trich": "Grounding with Google Maps: Now available in the Gemini API"},
+        {"url": "https://www.androidcentral.com/apps-software/gemini-update-automatically-starts-google-maps-navigation", "trich": "Gemini now opens Google Maps with the route underway"}
+      ],
+      "de_xuat": "Thêm điều kiện cho khớp quiz[1].explanation: 'AI không thấy giao thông thực tế nếu không được nối nguồn thời gian thực (bản đồ, GPS của đội xe), và nó cũng không tính đúng giờ tới nếu bạn không đưa dữ liệu.'",
+      "ghi_chu": "Ở 2026-11, Gemini nối được Google Maps: bản API có định tuyến theo giao thông trực tiếp, còn ứng dụng Gemini trả quãng đường và giờ ước tính qua Maps. Câu tuyệt đối vì vậy đã lỗi thời và mâu thuẫn với quiz[1].explanation trong cùng bài ('nếu không được nối nguồn thời gian thực'). Ý chính về quyết định ưu tiên (hợp đồng, quan hệ khách) vẫn đúng. Một trang sản phẩm Google ghi giao thông thời gian thực ban đầu chỉ có trên Vertex, nên mức độ có sẵn khác nhau tùy bản."
+    }
+  ]
+}

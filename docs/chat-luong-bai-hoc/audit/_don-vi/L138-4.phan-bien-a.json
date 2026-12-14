@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-nhat-ky-hoi-dap-loi-voi-ai",
+    "where": "practicePrompt.options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài định nghĩa nhật ký là bảng ba cột: câu hỏi đã hỏi AI, câu trả lời chính, kết quả thử (sections[3], sections[6], callout sections[8]). options[1] có câu trả lời (cách sửa 'đổi cài đặt A') và kết quả, nhưng hoàn toàn thiếu cột một (câu hỏi đã hỏi AI); ngoài ra 'cài đặt A' và 'thử cách khác' không đủ cụ thể để tra lại ba tuần sau. options[3] có đủ cả ba cột theo đúng nhãn của bài ('Hỏi: ... AI: ... Thử: ... Kết quả: ...'), và 'Kết quả: sai' khớp đúng định nghĩa cột kết quả ở sections[6].steps[3] ('đúng hay sai'), nghĩa là giả thuyết tệp quá lớn bị bác vì tệp chỉ 4 MB. Theo chính thước đo của bài, options[3] đầy đủ hơn rõ, nên người hiểu bài không bảo vệ được options[1] là 'hữu ích nhất'. Phần đúng của lời buộc: explanation loại options[1] bằng lý do 'thiếu phần AI nói tại sao', trong khi sections[6].steps[2] nói cột hai chỉ cần 'nguyên nhân hoặc cách sửa' - lý do nêu sai, lý do thật là thiếu câu hỏi. Đó là lỗi diễn đạt của explanation, không làm đáp án sai. Việc cả hai đều thiếu tên lỗi không phân biệt hai phương án.",
+    "bang_chung": "sections[3]: 'Cột một ghi câu hỏi bạn đã hỏi AI... Cột ba ghi kết quả thử'. sections[6].steps[3].detail: 'Bạn đã thử gì, thấy gì, đúng hay sai.' options[1] không có phần 'Hỏi'; options[3] có Hỏi/AI/Thử/Kết quả. explanation: 'Dòng hai thiếu phần AI nói tại sao' trái với steps[2] 'nguyên nhân hoặc cách sửa AI đã nêu'."
+  }
+]

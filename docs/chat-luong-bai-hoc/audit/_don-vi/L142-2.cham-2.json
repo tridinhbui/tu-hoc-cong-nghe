@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "du-an-nho-bot-tra-loi-ba-cau-hoi-hay-nhat",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Đúng, phép tính 4 × 25k và các phương án nhiễu khớp, đáp án khoá đúng; nhưng thân bài chỉ có một heading và một paragraph, cơ chế bot bịa khi thiếu tài liệu chỉ được nêu (chủ yếu trong lời giải quiz, aiLab và scenario nằm trong phần gập), không nói giới hạn rằng lời dặn 'chỉ dựa vào tài liệu' giảm chứ không loại bỏ việc bịa, và câu trả lời mẫu 'tốt' của aiLab tự thêm 'mỗi ngày' không có trong tài liệu."
+  }
+]

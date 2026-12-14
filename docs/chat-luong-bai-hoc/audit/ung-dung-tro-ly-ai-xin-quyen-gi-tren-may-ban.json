@@ -1,0 +1,125 @@
+{
+  "slug": "ung-dung-tro-ly-ai-xin-quyen-gi-tren-may-ban",
+  "id": 2391,
+  "unit": "L121-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Quyền micro ‘chỉ khi đang dùng ứng dụng’ khác quyền micro ‘luôn luôn’ ở điểm nào?",
+      "loai": "ky-thuat",
+      "vi_sao": "Trên iOS quyền micro chỉ có bật/tắt; trên Android 11 trở lên micro có 'Chỉ cho phép khi dùng ứng dụng / Luôn hỏi / Không cho phép', còn mức 'Luôn cho phép' chỉ có ở quyền vị trí. Ghi âm nền phải bắt đầu khi ứng dụng đang mở và có chỉ báo micro. Câu quiz dạy một cặp mức quyền micro mà người học nhiều khả năng không tìm thấy trên máy mình. Có thể một số giao diện hãng (bản Android cũ) khác, nên để mức nghi ngờ.",
+      "nguon": null,
+      "de_xuat": "Đổi câu sang quyền vị trí (nơi 'luôn luôn' và 'chỉ khi đang dùng' tồn tại thật), hoặc hỏi về mức 'chỉ lần này'/chỉ báo micro trên thanh trạng thái.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.s2.text",
+      "quote": "Ứng dụng hỏi quyền micro và đề nghị ‘luôn luôn’ hoặc ‘chỉ khi đang dùng’.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng gốc với quiz[2]: hộp thoại xin quyền micro trên iOS và Android hiện hành không đưa mức 'luôn luôn'; kịch bản dựng một nhánh lựa chọn và một kết cục xấu (bad2) trên hộp thoại có lẽ không tồn tại.",
+      "nguon": null,
+      "de_xuat": "Chuyển nhánh này sang quyền vị trí, hoặc sang lựa chọn 'Chỉ lần này' và 'Khi dùng ứng dụng'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Nó chỉ muốn lưu thêm ảnh mới, còn ảnh cũ trong máy vẫn an toàn",
+      "loai": "ky-thuat",
+      "vi_sao": "iOS có một quyền riêng 'chỉ thêm ảnh' (ứng dụng ghi vào thư viện mà không đọc được). Với hộp thoại đó, nhiễu này lại đúng; bài không phân biệt hai loại quyền ảnh nên người hiểu máy có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài phân biệt quyền 'thêm ảnh' với quyền 'xem ảnh', và nói rõ câu hỏi đang nói về quyền xem.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Xem lý do xin từng quyền và cho thử từng cái một",
+      "loai": "quiz",
+      "vi_sao": "'cho thử từng cái một' nghĩa là lần lượt cấp từng quyền, trái với chính nguyên tắc của bài (chỉ cấp quyền việc hôm nay cần; 'cho rồi tắt sau thì trong lúc đó ứng dụng đã có thể đọc dữ liệu'). Explanation lại chỉ nói 'hỏi từng quyền xem khớp với tính năng không' — đáp án và lời giải không khớp nhau.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành 'Xem lý do từng quyền, chỉ cho quyền khớp việc cần làm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].nodes.s1.text",
+      "quote": "Bạn định dùng nó để tóm tắt một đoạn ghi âm họp.",
+      "loai": "su-pham",
+      "vi_sao": "Tóm tắt một đoạn ghi âm đã có cần quyền tệp/ảnh-âm thanh, không phải micro; nhưng lựa chọn đúng lại là 'chỉ cho quyền micro vì việc cần ghi âm'. Người học áp nguyên tắc 'một việc, một chìa' đúng thì sẽ chọn khác kịch bản.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bạn định dùng nó để ghi âm và tóm tắt cuộc họp sắp tới'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Dịch một đoạn chữ bạn dán vào thì không cần ảnh hay danh bạ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói giới hạn của mô hình 'quyền = chìa khoá': chữ bạn dán, tệp bạn tải lên vẫn đi tới máy chủ của nhà cung cấp AI dù ứng dụng không có quyền nào. Người học có thể kết luận từ chối quyền là dữ liệu an toàn.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: quyền chỉ kiểm soát ứng dụng tự lấy gì trong máy; thứ bạn chủ động đưa vào thì tuỳ chính sách dữ liệu của dịch vụ (bài khác trong chặng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Một việc, một chìa. Xong việc, thu chìa.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'một việc một chìa' lặp ở subtitle, heading sections[2], feynman, summary.keyIdea, summary.formula, keyTakeaways[1] và closing; realWorldExample (cho micro, hai tuần sau cho chọn vài ảnh) chép lại đúng đường đi của scenario.",
+      "nguon": null,
+      "de_xuat": "Cho closing và realWorldExample một góc mới, vd. một ví dụ thu hồi quyền hoặc quyền vị trí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Khi ứng dụng hỏi quyền, dừng lại đọc lý do.",
+      "loai": "bien-tap",
+      "vi_sao": "Một heading duy nhất cho cả bài; chuỗi scenario → comparison → callout → list → closing không có paragraph nối, list đứng sát closing. list cũng chép lại các bước của flow sections[4].",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph nói điều flow chưa nói, thêm heading dạng mệnh đề cho phần so sánh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Từ chối, vì việc hôm nay không cần danh bạ",
+      "loai": "quiz",
+      "vi_sao": "Mẹo độ dài ngược: đáp án đúng là phương án ngắn nhất ở câu mở đầu, practicePrompt và quiz[1], quiz[3], quiz[4], quiz[5] (6/8 câu); quiz[1] 42 ký tự so với 56–62. Loại phương án ngắn nhất là đoán trúng phần lớn bài.",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm nhiễu ngắn nhất hoặc cho đáp án mang đủ mệnh đề ở vài câu; tham chiếu AGENTS.md luật 2 và 6.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Ứng dụng hỏi quyền micro và đề nghị ‘luôn luôn’ hoặc ‘chỉ khi đang dùng’. — Có hệ điều hành/giao diện hãng phổ biến nào ở 2026 cho quyền micro mức 'luôn luôn' không?",
+    "Có máy tự thu hồi nhưng không phải máy nào cũng có — kiểm hành vi tự thu hồi quyền của ứng dụng lâu không dùng trên Android/iOS hiện hành."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so 'thợ điện chỉ cần chìa phòng cầu dao' và kịch bản ba bước (micro, chỉ khi đang dùng, chọn một vài ảnh) cho người học một thói quen cụ thể dùng được ngay.",
+  "giong_van": "Rõ và tự nhiên, câu ngắn; nhưng mỏng về cơ chế và lặp một khẩu hiệu ở nhiều trường."
+}

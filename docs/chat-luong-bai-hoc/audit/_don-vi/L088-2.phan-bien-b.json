@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "chia-viec-lon-thanh-viec-nho",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Khoá 80 giờ đúng. Nhưng lời giải nói về '0 giờ' (không có trong bốn phương án), không nhắc phương án '30 giờ (= 120 ÷ 4)', và giải thích 40 giờ bằng 'nếu có hai người' trong khi chính phương án ghi '= 4 × 10, quên trừ đi'. Lời giải có vẻ viết cho một bộ phương án cũ. Người chọn 30 giờ không được giải thích lỗi, người chọn 40 giờ đọc một lý do khác với lý do in trên phương án. Câu cuối về 'một người nhận thì dễ trễ' không suy ra được từ phép tính. Hạ xuống Medium vì khoá vẫn đúng và không chấm sai ai.",
+    "bang_chung": "Tính lại: 120 − 1×4×10 = 80 (khoá). 120 − 2×4×10 = 40, 120 − 3×4×10 = 0, 120 ÷ 4 = 30. Các phương án trong lib/lessons-data/chia-viec-lon-thanh-viec-nho.json quiz[2] là 40/80/110/30, không có 0; lời giải không nhắc 30."
+  },
+  {
+    "slug": "chia-viec-lon-thanh-viec-nho",
+    "where": "quiz[1].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án đúng đang ở index 0 trong bản sinh, và ở cả index 0 trong bản viết ở lib/ai-work-lessons/s33-a.ts, nên 'bước đầu' hiện đúng. balanceLessonQuizzes là phép đổi chỗ tất định, gieo theo id bài và số thứ tự câu, không xáo ngẫu nhiên. LessonPageLayout hiển thị các phương án theo đúng thứ tự cố định. Những chỗ có xáo (StageMilestoneExamModal, LessonRecallWidget) chỉ xáo thứ tự câu hỏi, không xáo phương án. Chỉ quiz-shuffle/BossBattleModal xáo phương án, và nơi đó không hiện lời giải. Lời giải còn nêu nguyên văn ba nhiễu nên người đọc vẫn suy ra được câu đúng. Chỉ còn một rủi ro nhỏ về sau: chèn câu hỏi hay đổi id bài thì vị trí có thể đổi.",
+    "bang_chung": "lib/lesson-quiz-balance.js: 'seeded by lesson id and question index, so it is deterministic'; 'Options render in fixed order ... nothing shuffles'. grep shuffleQuestion|shuffleQuiz chỉ thấy BossBattleModal và lib/quiz-shuffle.ts."
+  },
+  {
+    "slug": "mini-du-an-bang-giao-viec-tuan",
+    "where": "quiz[0].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án đúng đang ở index 0 cả trong bản sinh lẫn bản viết (s33-a.ts), và thứ tự tất định, không bị xáo khi hiển thị cùng lời giải. Lời giải liệt kê ngay bốn cột ('việc gì, ai, khi nào, thế nào là xong'). Vì vậy dù vị trí có đổi, người đọc vẫn nhận ra đáp án; 'Bốn cột đầu' cũng đọc được là 'bốn cột cốt lõi'. Cách viết có thể sửa cho gọn hơn, nhưng đây không phải lỗi mức High.",
+    "bang_chung": "lib/lessons-data/mini-du-an-bang-giao-viec-tuan.json quiz[0]: correct 0 = 'Việc, người nhận, hạn và điều kiện xong'; lời giải: 'Bốn cột đầu là tối thiểu ...: việc gì, ai, khi nào, thế nào là xong'."
+  },
+  {
+    "slug": "chuan-bi-cuoc-1-1-dau-tien",
+    "where": "quiz[1].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần nhiễu bị buộc là 'cũng đúng' thì không đứng: xét ngữ pháp, 'Em còn thiếu gì ... không?' là câu có/không (chữ 'gì' ở đây là đại từ phiếm chỉ), đáp được bằng 'dạ không', đúng như lời giải nói. Đáp án khoá 'Tuần qua điều gì làm em mất nhiều sức nhất?' mở hơn hẳn, nên câu này vẫn chỉ có một đáp án đúng. Phần có thật là bài tự mâu thuẫn: đáp án đúng của câu mở đầu ('Có điều gì ... không?') và lựa chọn tốt của scenario ('Tuần qua có chuyện gì ... không?') cùng dạng câu với nhiễu này, trong khi aiLab dặn 'Không hỏi câu có/không'. Tiêu chí của lời giải vì thế loại luôn câu mẫu của bài. Chỗ cần sửa là câu mở đầu và scenario, không phải phương án nhiễu này. Mức Low.",
+    "bang_chung": "lessons-data/chuan-bi-cuoc-1-1-dau-tien.json: openingOptions[0] 'Có điều gì làm em thấy vướng trong tuần qua không?'; scenario s1 choice 'Tuần qua có chuyện gì làm em mất nhiều sức nhất không?'; aiLab: 'Không hỏi câu có/không.'; feynman: 'dạo này có chuyện gì làm bạn mệt nhất?' (không có 'không')."
+  }
+]

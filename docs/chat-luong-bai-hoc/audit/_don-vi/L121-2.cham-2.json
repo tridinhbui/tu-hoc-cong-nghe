@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "du-an-tu-kiem-tra-quyen-va-thong-bao-tren-may-ban",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 2},
+    "total": 61.25,
+    "critical": false,
+    "ly_do_chinh": "Không có lỗi kỹ thuật hay khoá sai (không có mã để chạy), nhưng thân bài chỉ có một paragraph bốn câu và một heading nhãn, trực giác nằm trong feynman bị gập, và các trường tự mâu thuẫn về hình dạng bảng/quy trình (bảng 'ba cột' ở paragraph/keyTakeaways so với '5 cột' ở application/aiLab; list 4 bước so với closing 'Năm bước'; closing dòng 2 câu cụt). Quiz là áp dụng tình huống nhưng nhiều nhiễu gần vô nghĩa (màu biểu tượng, đổi tên ứng dụng, năm thành lập công ty), lặp ý giữa whyItMatters, lead và summary."
+  }
+]

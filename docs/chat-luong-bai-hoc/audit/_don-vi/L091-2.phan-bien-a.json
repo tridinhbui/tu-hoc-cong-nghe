@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "mini-du-an-bang-gia-von-mot-mon",
+    "where": "summary.formula",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài tự định nghĩa hao hụt là phần trăm của lượng mua vào: quiz[1].explanation nói mua 1 kg chỉ dùng được 0,9 kg thì 0,9 kg phải gánh tiền của 1 kg. Theo đúng định nghĩa đó, giá một kg dùng được là 90.000 ÷ 0,9 = 100.000đ, nên 150g gà tốn 15.000đ, không phải 14.850đ. Hệ số × (1 + hao hụt) chỉ là phép xấp xỉ của ÷ (1 − hao hụt), và bài dạy nó như công thức chính xác ở summary, keyTakeaways, aiLab (14.850 / 22.230), và ở dòng spotError được đặt là dòng đúng. Phần bài nói về phép đơn giản hoá (callout) chỉ nói tới chi phí cố định, không nhắc gì tới phép xấp xỉ này. Tôi hạ xuống Medium vì sai số ở 10% chỉ là 1% (150đ). Nhưng gà nguyên con có xương thường hao 30-40%, và ở mức đó công thức tính thấp hơn 9-16%. Dòng spotError còn chấm người học tính đúng 15.000đ là sai khi họ bấm vào dòng đó.",
+    "bang_chung": "python3 verify-run/L091-2-a/c.py: 150×90.000/1000×1,1 = 14.850; 150×90.000/1000/0,9 = 15.000; 0,15×(90.000/0,9) = 15.000. Hệ số 1+w so với 1/(1−w): w=0,1 → 1,1 / 1,1111 (lệch 1,0%); w=0,2 → 1,2 / 1,25 (4,0%); w=0,3 → 1,3 / 1,4286 (9,0%); w=0,4 → 1,4 / 1,6667 (16,0%). Tổng aiLab: 22.230 (×1,1) so với 22.380 (÷0,9)."
+  },
+  {
+    "slug": "mini-du-an-bang-gia-von-mot-mon",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đúng về thực tế: tôi không tìm thấy chữ 'nhạy cảm', 'duyệt', 'bảo mật', 'riêng tư', 'công ty' hay 'chủ quán' ở đâu trong sections. Ý này chỉ có ở application.secondary. Chữ 'công ty duyệt' lạc giọng với một quán nhỏ, và chính lời giải lại khuyên hỏi 'chủ quán'. Câu hỏi này là khuôn mẫu chung: cùng cụm 'chưa được công ty duyệt' có trong 25 tệp lessons-data. Tuy vậy, tôi hạ xuống Low. LessonApplicationCard có hiển thị application.secondary ('Dùng số tròn giả...') trong bài (LessonPageClient.tsx dòng 526-531), và câu này trùng đúng nửa đầu của đáp án đúng. Bài 6 cùng Chặng 34 cũng có callout 'Chuyện riêng tư'. Các phương án sai lại dễ loại bằng lẽ thường. Vì vậy đáp án vẫn có chỗ dựa trong bài, chỉ có vế 'công cụ đã được duyệt' và lý do 'thông tin nhạy cảm' là không được dạy.",
+    "bang_chung": "Đếm trong json.dumps(sections): nhạy cảm 0, duyệt 0, công ty 0, chủ quán 0. application.secondary = 'Dùng số tròn giả nếu chưa muốn nhập số thật vào công cụ AI.' LessonPageClient.tsx:526-531 render LessonApplicationCard với secondary. grep 'chưa được công ty duyệt' lib/lessons-data/*.json ra 25 tệp."
+  }
+]

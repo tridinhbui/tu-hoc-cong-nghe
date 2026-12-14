@@ -1,0 +1,129 @@
+{
+  "slug": "case-bon-mo-hinh-trien-khai",
+  "id": 1024,
+  "unit": "L040-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì thời gian tín hiệu đi trong dây là giới hạn vật lý",
+      "loai": "quiz",
+      "vi_sao": "Giới hạn vật lý của độ trễ (tốc độ ánh sáng trong sợi quang) không được dạy ở thân bài; nó chỉ xuất hiện trong practicePrompt.explanation. Thân bài chỉ nói 'Biên: độ trễ thấp nhất tới người dùng'.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào thân bài: ánh sáng trong sợi quang đi khoảng 200.000 km/s, nên 20 ms khứ hồi giới hạn khoảng cách còn chừng 2.000 km.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì nó cho phép chuyển dần mà không phải quyết định dứt khoát",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: trong thực tế nhiều tổ chức ở trạng thái lai chính vì đang di chuyển dần lên đám mây và còn hệ thống cũ tại chỗ. Câu hỏi 'vì sao lai phổ biến nhất' không giới hạn về một lý do, nên người hiểu thực tế bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Theo bài, vì sao lai hợp với một hệ thống có ràng buộc khác nhau ở từng phần', hoặc thay nhiễu bằng một lý do sai rõ ràng.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.rang-buoc.text",
+      "quote": "Còn lại hai mô hình để so.",
+      "loai": "su-pham",
+      "vi_sao": "Nút này vừa nói tự dựng toàn bộ 'khó đỡ nổi' vì không có người trực đêm, rồi đưa đúng 'Tự dựng toàn bộ tại chỗ' làm một trong hai lựa chọn; trong khi bài tập ngay trước cho thấy hai mô hình còn lại là đám mây và lai, và đám mây rẻ hơn (35,0 so với 40,0). Tình huống không khớp với bài tập và không cho chọn đám mây vùng trong nước.",
+      "nguon": null,
+      "de_xuat": "Cho hai lựa chọn ở nút này là đám mây vùng trong nước và lai, kèm so tổng chi phí; kết thúc tốt là phương án qua ràng buộc và rẻ hơn theo tổng chi phí.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Một hệ thống buộc phải giữ dữ liệu trong nước thì phần lớn lựa chọn bị loại ngay.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: nhiều nhà cung cấp đám mây và biên có vùng trong nước, và chính bài tập cho cả bốn mô hình trong_nuoc = True. Ràng buộc nơi lưu dữ liệu loại vùng chứ không loại mô hình.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'thì mọi vùng ngoài nước và dịch vụ chỉ có ở vùng ngoài nước bị loại ngay'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[3]",
+      "quote": "Biên: độ trễ thấp nhất tới người dùng, trả bằng việc quản lý rất nhiều điểm triển khai nhỏ.",
+      "loai": "su-pham",
+      "vi_sao": "Bốn mô hình, nội dung chính theo tiêu đề, mỗi cái chỉ được một dòng list; không giải thích biên là gì (CDN, edge function), lai nối hai nơi bằng gì, hay vì sao tổng chi phí sở hữu đổi thứ hạng. Cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph cho mỗi đánh đổi chính, nhất là biên và tổng chi phí sở hữu (công vận hành quy ra tiền như bài tập làm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].left.text",
+      "quote": "Ra một thứ hạng rõ ràng và thường sai",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[4]) và comparison (sections[5]) đứng liền nhau không có paragraph nối, vi phạm luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa hai khối nói vì sao bốn đánh đổi trên không quy được về một bảng giá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Công nghệ mà đội hiện tại đã quen dùng và không phải học lại từ đầu",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu chồng lên đáp án khoá, vốn liệt kê 'năng lực đội' như một ràng buộc thật; một người hiểu bài có thể bảo vệ rằng công nghệ đội đã quen chính là năng lực đội.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm không chồng với đáp án, ví dụ chọn theo nhà cung cấp có giảm giá lớn nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bat-dau.text",
+      "quote": "Hai yêu cầu của pháp chế: dữ liệu khách hàng phải nằm trong nước, và đội không có ai trực đêm.",
+      "loai": "bien-tap",
+      "vi_sao": "Không có người trực đêm là ràng buộc năng lực đội, không phải yêu cầu của pháp chế. Thêm vào đó, cùng ý 'so bảng giá trước rồi phát hiện vi phạm' lặp ở lead, summary.commonMistake và quiz[0].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Một yêu cầu của pháp chế (dữ liệu nằm trong nước) và một giới hạn của đội (không có ai trực đêm)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong đợi: giữ cả bốn mô hình, chọn tại chỗ (15) theo phí tháng."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput: còn đám mây và lai, đám mây 35,0 (lai 40,0). Phải sửa cả bộ lọc lẫn hàm chi phí, nên không qua được bằng một sửa vặt."
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại: nửa vòng trái đất khoảng 20.000 km, ánh sáng trong sợi quang khoảng 200.000 km/s, nên khoảng 100 ms một chiều - khẳng định đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Mô hình lai là lựa chọn phổ biến nhất vì ràng buộc hiếm khi đồng nhất. — cần số liệu khảo sát (ví dụ State of the Cloud) để khẳng định 'phổ biến nhất' và để xem lý do chính có phải là ràng buộc khác nhau hay là di chuyển dần"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập buộc người học làm đúng hai bước bài dạy - loại theo ràng buộc cứng rồi mới so tổng chi phí - và cho thấy phương án rẻ nhất theo bảng giá bị loại.",
+  "giong_van": "Câu gọn, tự nhiên, flow có detail giải thích từng bước; nhưng thân bài rất mỏng so với tiêu đề 'chuyên sâu' và cùng một ý lặp ở nhiều trường."
+}

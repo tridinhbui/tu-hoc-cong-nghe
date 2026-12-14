@@ -1,0 +1,129 @@
+{
+  "slug": "chon-dich-vu-quan-ly-san-hay-tu-dung",
+  "id": 326,
+  "unit": "L029-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 3, "T3": 3, "T4": 3, "T5": 3, "T6": 3},
+  "total": 75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Thời gian ban đầu để dựng dịch vụ đó, quy đổi ra chi phí và cộng vào tổng đầu tư",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Nên tính thêm gì trước khi quyết?' không giới hạn (không có 'quan trọng nhất'/'trước tiên'), và chính lời giải tự nhận 'Thời gian dựng ban đầu cũng nên tính'; bài tập ở sections[18] cũng cộng 20 giờ dựng vào chi phí. Người hiểu bài chọn phương án này vẫn bị chấm sai: nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn vào câu hỏi ('Khoản nào thường lớn nhất mà bảng giá không cho thấy?') hoặc thay phương án nhiễu bằng một sai lầm thật, ví dụ chỉ cộng giá máy chủ dự phòng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].right.text",
+      "quote": "Một lớp trung gian trong mã, để đổi nhà cung cấp là sửa một chỗ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: với cơ sở dữ liệu hay hàng đợi, lớp trung gian chỉ gom chỗ gọi; đổi nhà cung cấp vẫn còn di trú dữ liệu, khác biệt ngữ nghĩa (thứ tự, giao đúng một lần, tính năng riêng) và thời gian song song. Ý này lặp ở quiz[2] đáp án đúng và nút 'ok' của scenario, nên người học có thể tin khoá chặt nhà cung cấp được giải hoàn toàn.",
+      "nguon": null,
+      "de_xuat": "Nói rõ lớp trung gian làm rẻ phần mã, còn phần dữ liệu và ngữ nghĩa vẫn là chi phí rời đi; nối sang câu hỏi 'rời đi thì mất bao lâu' ở bài tổng kết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Có một dịch vụ gần như luôn nên giao ra ngoài: cơ sở dữ liệu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối thiếu điều kiện 'với đội nhỏ, không có người chuyên vận hành'; nhiều tổ chức có DBA tự vận hành cơ sở dữ liệu hợp lý. Dịch vụ quản lý sẵn cũng không loại bỏ mất dữ liệu do lỗi ứng dụng hay xoá nhầm, chỉ lo sao lưu và chuyển đổi khi hỏng.",
+      "nguon": null,
+      "de_xuat": "Gắn điều kiện của bài (đội nhỏ, không có người vận hành) và nói rõ phần nào nhà cung cấp lo: sao lưu, khôi phục theo thời điểm, chuyển đổi khi hỏng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].text",
+      "quote": "Dịch vụ quản lý sẵn dọn phần này thay bạn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Không đúng tuyệt đối: dịch vụ quản lý sẵn cũng để lại tài nguyên tính tiền, ví dụ bản chụp thủ công của cơ sở dữ liệu quản lý sẵn vẫn còn và vẫn tính tiền sau khi xoá phiên bản. Cả mục 'Tự dựng thì cũng phải tự dọn' cũng rời mạch: ổ đĩa mồ côi là chuyện của máy ảo, không phải của quyết định quản lý sẵn hay tự dựng, và có vẻ được thêm để gắn sim.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành 'dịch vụ quản lý sẵn bớt phần này, nhưng bản chụp và sao lưu vẫn cần rà' và nối mục với lập luận chính bằng một câu: dọn dẹp là một phần của công vận hành đã nói ở đầu bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Hệ thống ghi nhật ký, vì lượng dữ liệu lớn nên tự vận hành sẽ rất tốn kém",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu có thể bảo vệ được một phần: tự vận hành cụm lưu nhật ký (Elasticsearch...) đúng là tốn công và tiền, và nhiều đội nhỏ giao ra ngoài vì thế. Câu hỏi 'gần như luôn nên' chỉ phân biệt được nhờ tiêu chí hậu quả không cứu được của bài.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi sang tiêu chí ('Tiêu chí nào khiến cơ sở dữ liệu xếp đầu...') hoặc thay nhiễu bằng thành phần mà hậu quả hỏng rõ ràng cứu được.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Chi phí thật của việc tự dựng một dịch vụ nằm ở đâu?",
+      "loai": "quiz",
+      "vi_sao": "Bài có mã Python (exercise tính tháng hoà vốn) nhưng không câu quiz nào đọc mã, dự đoán đầu ra hay tìm lỗi (chuẩn mục 5.1). Một câu kiểu 'mã khởi đầu báo tháng mấy và vì sao sai' là tự nhiên ở đây.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đọc mã ngắn về công thức cộng dồn (công dựng nhân với số tháng, hay bỏ giờ vận hành).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Người ta ước lượng cho phần đầu và trả cho phần sau.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample chép gần nguyên văn callout sections[2]; câu này còn lặp ở quiz[0].explanation và keyTakeaways[0]. 'Câu hỏi không phải cái nào rẻ hơn...' lặp ở subtitle, summary.keyIdea, closing; 'trả một cái giá rất lớn cho một rủi ro thường không xảy ra' lặp ở comparison, quiz[2], scenario.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một trường hợp cụ thể khác (ví dụ một lần nâng phiên bản hàng đợi tốn bao nhiêu giờ) thay vì chép callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[18]",
+      "quote": "Tự dựng rẻ hơn từ tháng nào",
+      "loai": "su-pham",
+      "vi_sao": "Phép tính hoà vốn là phần cơ chế định lượng duy nhất của bài, nhưng nó là khối thực hành thứ ba (sau scenario, sim) nên nằm trong mục gập 'Học sâu hơn'; thân bài người học thấy chỉ có khẳng định 'vận hành mới là chi phí' mà không có con số nào.",
+      "nguon": null,
+      "de_xuat": "Đưa kết quả phép tính (6 giờ: tháng 4; 8 giờ: tháng 7; 12 giờ: không bao giờ) vào một paragraph sau sections[3] để thân bài có con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Cơ sở dữ liệu xếp đầu danh sách nên giao ra ngoài",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không có 'danh sách' nào xếp hạng dịch vụ nên giao ra ngoài; cụm này (cũng ở quiz[3].explanation) tham chiếu một thứ không tồn tại.",
+      "nguon": null,
+      "de_xuat": "Viết 'Cơ sở dữ liệu là thứ đầu tiên nên giao ra ngoài'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "cơ sở dữ liệu, hàng đợi, bộ nhớ đệm, hệ thống ghi nhật ký",
+      "loai": "bien-tap",
+      "vi_sao": "'bộ nhớ đệm', 'hàng đợi tin nhắn', 'lớp trung gian' đứng một mình suốt bài, không kèm cache, message queue, abstraction layer - những từ người học sẽ gặp trong tài liệu nhà cung cấp (chuẩn mục 6).",
+      "nguon": null,
+      "de_xuat": "Kèm thuật ngữ gốc ở lần xuất hiện đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[18] exercise.starter", "ket_qua": "khop", "ghi_chu": "Chạy được và trượt đúng như ý: in 'tháng 1' cho cả ba mức giờ."},
+    {"where": "sections[18] exercise.solution", "ket_qua": "khop", "ghi_chu": "In đúng expectedOutput (tháng 4, tháng 7, không rẻ hơn). Tính tay: 800/210≈3,8; 800/130≈6,2; 630>600 - khớp lời giải."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Hai điều kiện tự dựng phải đúng cùng lúc được dựng thành lập luận rõ, và bài tập hoà vốn có mã khởi đầu sai đúng kiểu sai lầm bài dạy (bỏ công vận hành).",
+  "giong_van": "Tiếng Việt tự nhiên, heading phần lớn là mệnh đề, nhưng cùng vài câu then chốt bị chép lại ở năm sáu trường và thuật ngữ Anh bị bỏ hẳn."
+}

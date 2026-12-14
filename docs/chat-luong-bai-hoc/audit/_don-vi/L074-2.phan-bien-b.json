@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "chot-an-toan-cho-agent",
+    "where": "quiz[4]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đọc sai chỗ hiển thị. Bài không có khối chart/flow nào, nên planLessonBlocks trả hasMainVisual=false, và LessonPageClient dựng sơ đồ lesson.diagram ở MẠCH CHÍNH chứ không trong 'Học sâu hơn'. Sơ đồ đó nêu thẳng 'Giới hạn: số bước, số tiền, phạm vi' (bước 3) ngay sau 'Không rút lại được → người duyệt trước khi chạy' (bước 2). Luận điểm trung tâm của thân bài (comparison, paragraph, exercise) là: việc rủi ro thì code dừng lại chờ người duyệt. Đáp án 'Hạn mức tiền mỗi đơn, vượt thì phải duyệt' chỉ ghép hai ý đã dạy ở mạch chính. Hàng 'Hạn mức' của feynman ('Chi dưới 500 nghìn thì tự quyết') nói đúng cơ chế ngưỡng, và nó vẫn là một phần của bài, chỉ cách một chạm. Các phương án nhiễu (theo ngày trong tuần, cuối tháng mới báo cáo, không giới hạn) đều bị lý lẽ của thân bài loại được: chốt phải đặt TRƯỚC hành động. Phần đúng của lời buộc: cụm 'vượt ngưỡng thì chuyển sang duyệt' không đứng thành một câu riêng trong thân bài mở sẵn. Đó là chỗ có thể dạy kỹ hơn, chưa phải lỗi mức High.",
+    "bang_chung": "lib/lesson-block-budget.ts: VISUAL = {chart, flow}; hasMainVisual = mainVisual >= 0. Các loại section của bài: lead, feynman, heading, comparison, paragraph, callout, exercise, scenario, closing (không có chart/flow) => hasMainVisual=false. components/LessonPageClient.tsx: '{!blockPlan.hasMainVisual && diagramBlock}' => sơ đồ nằm ở mạch chính. lessons-data diagram[2].label = 'Giới hạn: số bước, số tiền, phạm vi'; diagram[1].label = 'Không rút lại được → người duyệt trước khi chạy'."
+  },
+  {
+    "slug": "chot-an-toan-cho-agent",
+    "where": "quiz[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án đúng chỉ khẳng định 'Biết agent đã làm gì, để lần ra chỗ sai khi có sự cố'. Nó không đòi người học biết nhật ký ghi tên công cụ, tham số hay thời điểm, nên việc thân bài không liệt kê các trường đó không làm câu hỏi thiếu căn cứ. Mạch chính có ba chỗ nói về nhật ký. Thứ nhất, sơ đồ (hiển thị ở mạch chính vì bài không có chart/flow) ghi 'Nhật ký: ghi lại mọi lần gọi công cụ', tức là biết agent đã làm gì. Thứ hai, ví dụ thực tế (mở sẵn trên desktop, gập trên điện thoại) kể một sự cố agent xoá nhầm hoá đơn rồi họ thêm 'mọi thao tác đều ghi nhật ký', tức là dùng nhật ký để truy lại sự cố. Thứ ba, callout dùng nhật ký để xem agent có làm đúng đều đặn không. Ba phương án nhiễu (chạy nhanh hơn, mô hình tự học, tính tiền) không khớp ý nào trong bài. Người audit đã bỏ qua sơ đồ và ví dụ thực tế ở mạch chính, nên lời buộc High là thổi phồng.",
+    "bang_chung": "lessons-data diagram[3].label = 'Nhật ký: ghi lại mọi lần gọi công cụ'. realWorldExample.description có câu '...và mọi thao tác đều ghi nhật ký...'. components/LessonPageClient.tsx dựng realWorldExample ở mạch chính, trước 'Học sâu hơn' (trên sm+ mở sẵn). Sơ đồ ở mạch chính vì hasMainVisual=false (lib/lesson-block-budget.ts)."
+  }
+]

@@ -1,0 +1,220 @@
+{
+  "unit": "L031-2",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt đã cạn ngay từ truy vấn đầu tiên (giới hạn chung 200 lượt cho mọi agent); thuvienphapluat.vn trả 403 khi mở trực tiếp. Mọi khẳng định pháp lý Việt Nam vì vậy để chua-xac-minh, kèm hiểu biết nền (chưa mở được nguồn) trong ghi_chu để Phase sau tra lại. Nguồn đã mở thực sự: ic3.gov PSA250226, hai bài blog Chainalysis, docs.soliditylang.org (080-breaking-changes, security-considerations), docs.uma.xyz.",
+  "claims": [
+    {
+      "slug": "khung-phap-ly-tai-san-so-viet-nam",
+      "where": "explanation",
+      "quote": "việc phát hành hay sử dụng chúng để thanh toán bị cấm",
+      "claim": "Phát hành hoặc sử dụng tài sản số để thanh toán bị cấm ở Việt Nam.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Tách rõ: điều cấm là phát hành/cung ứng/sử dụng làm PHƯƠNG TIỆN THANH TOÁN không hợp pháp; nêu căn cứ (Nghị định 52/2024/NĐ-CP, chế tài theo nghị định xử phạt lĩnh vực tiền tệ - ngân hàng). Không viết chung 'phát hành bị cấm' vì Nghị quyết 05/2025/NQ-CP cho phép chào bán, phát hành tài sản mã hoá trong thí điểm.",
+      "ghi_chu": "Không mở được văn bản. Hiểu biết nền cần tra: Nghị định 52/2024/NĐ-CP (thay Nghị định 101/2012) cấm phát hành, cung ứng, sử dụng phương tiện thanh toán không hợp pháp; Nghị quyết 05/2025/NQ-CP (9/2025) cho doanh nghiệp VN chào bán/phát hành tài sản mã hoá có tài sản cơ sở thật, chỉ chào bán cho nhà đầu tư nước ngoài. Câu hiện tại dễ đọc thành 'phát hành' bị cấm tuyệt đối - nhiều khả năng het-han ở vế phát hành."
+    },
+    {
+      "slug": "khung-phap-ly-tai-san-so-viet-nam",
+      "where": "openingOptions[0] / keyTakeaways[0] / sections[3].concepts[0].def",
+      "quote": "Không - tài sản số không được công nhận là phương tiện thanh toán",
+      "claim": "Tài sản số không phải phương tiện thanh toán hợp pháp ở Việt Nam.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ nội dung, thêm tên văn bản căn cứ khi đã tra được.",
+      "ghi_chu": "Theo hiểu biết nền vẫn đúng tới 2026 (cả Luật Công nghiệp công nghệ số 71/2025/QH15 và Nghị quyết 05/2025 không biến tài sản mã hoá thành phương tiện thanh toán), nhưng chưa mở được nguồn chính thống trong lượt này."
+    },
+    {
+      "slug": "khung-phap-ly-tai-san-so-viet-nam",
+      "where": "explanation; sections[2].text",
+      "quote": "làm ví lưu khoá đều là viết phần mềm bình thường",
+      "claim": "Làm ví lưu khoá là viết phần mềm bình thường, không có điều cấm trực tiếp.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Phân biệt ví tự giữ khoá (phần mềm, người dùng giữ khoá) với dịch vụ giữ khoá/lưu ký hộ người dùng; nói rõ lưu ký tài sản mã hoá là dịch vụ trong danh mục của Nghị quyết 05/2025/NQ-CP, chỉ tổ chức được Bộ Tài chính cấp phép mới cung cấp.",
+      "ghi_chu": "Hiểu biết nền chưa mở được nguồn: Nghị quyết 05/2025/NQ-CP liệt kê dịch vụ tài sản mã hoá gồm tổ chức thị trường giao dịch, lưu ký, nền tảng phát hành..., chỉ tổ chức được cấp phép (vốn điều lệ rất lớn) được cung cấp. Nếu đúng, 'ví lưu khoá' theo nghĩa giữ khoá hộ không còn là 'viết phần mềm bình thường' - có thể là Critical khi xác minh xong."
+    },
+    {
+      "slug": "khung-phap-ly-tai-san-so-viet-nam",
+      "where": "quiz[0].explanation (và quiz[0].options[1])",
+      "quote": "Ba việc kia đều là viết phần mềm và không có điều cấm trực tiếp, dù việc giữ khoá hộ người dùng kéo theo nghĩa vụ bảo mật rất nặng",
+      "claim": "Lưu khoá riêng tư của người dùng trên máy chủ công ty không có điều cấm trực tiếp.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu xác nhận lưu ký là dịch vụ cần phép theo Nghị quyết 05/2025, sửa lời giải thích: giữ khoá hộ người dùng là cung cấp dịch vụ lưu ký, cần cấp phép; câu hỏi vẫn giữ được đáp án vì luồng thanh toán là điều cấm rõ nhất.",
+      "ghi_chu": "Cùng vấn đề với khẳng định 'ví lưu khoá'. Lời giải thích hiện viết đúng phần 'giữ khoá hộ' - chính là hoạt động lưu ký."
+    },
+    {
+      "slug": "khung-phap-ly-tai-san-so-viet-nam",
+      "where": "sections[3].concepts[2].def; diagram[3].label; explanation",
+      "quote": "Sở hữu, giao dịch, thuế, và tư cách của bên cung cấp dịch vụ. Đang hình thành",
+      "claim": "Sở hữu, giao dịch, thuế và tư cách bên cung cấp dịch vụ tài sản số chưa có khung pháp lý.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Cập nhật: Luật Công nghiệp công nghệ số 71/2025/QH15 (hiệu lực 1/1/2026) đã định nghĩa tài sản số, tài sản ảo, tài sản mã hoá; Nghị quyết 05/2025/NQ-CP thí điểm thị trường, cấp phép bên cung cấp dịch vụ và tạm áp thuế chuyển nhượng như chứng khoán. Chuyển 'tư cách bên cung cấp dịch vụ' sang vùng 'đã có khung thí điểm', giữ 'đang hình thành' cho phần còn lại.",
+      "ghi_chu": "Theo hiểu biết nền, đây nhiều khả năng het-han ở 2026-11 (ít nhất phần định nghĩa/sở hữu và tư cách bên cung cấp dịch vụ). Chưa mở được Luật 71/2025, Nghị quyết 05/2025 hay văn bản thuế để trích; mức thuế 0,1% trên giá trị chuyển nhượng cần tra trước khi đưa vào bài."
+    },
+    {
+      "slug": "khung-phap-ly-tai-san-so-viet-nam",
+      "where": "quiz[2].explanation",
+      "quote": "Không có khung riêng nghĩa là khi xảy ra chuyện, không có cơ quan chuyên trách nào để khiếu nại",
+      "claim": "Không có cơ quan chuyên trách quản lý lĩnh vực tài sản số.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu xác nhận Bộ Tài chính là cơ quan quản lý thí điểm theo Nghị quyết 05/2025, sửa thành: giao dịch qua bên không được cấp phép thì nằm ngoài cơ chế bảo vệ của khung thí điểm.",
+      "ghi_chu": "Nguyên lý 'khoảng trống quy định không phải khoảng trống rủi ro' vẫn đúng; riêng vế 'không có cơ quan chuyên trách' có thể đã lỗi thời từ 9/2025."
+    },
+    {
+      "slug": "khung-phap-ly-tai-san-so-viet-nam",
+      "where": "subtitle; diagram[2].label; quiz[1]; keyTakeaways[2]; sections[3].concepts[1].def",
+      "quote": "Dữ liệu cá nhân theo Nghị định 13. Áp dụng cho bên xử lý dữ liệu, bất kể bạn lưu trên máy chủ hay trên chuỗi.",
+      "claim": "Văn bản điều chỉnh dữ liệu cá nhân là Nghị định 13/2023/NĐ-CP.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Thay 'Nghị định 13' bằng 'Luật Bảo vệ dữ liệu cá nhân (Luật 91/2025/QH15) và nghị định hướng dẫn' sau khi xác nhận điều khoản hiệu lực; sửa ở cả subtitle, diagram, quiz[1].question, keyTakeaways[2], concepts[1].",
+      "ghi_chu": "Hiểu biết nền chưa mở được nguồn: Luật 91/2025/QH15 có hiệu lực 1/1/2026 và thay thế Nghị định 13/2023; Nghị định 356/2025/NĐ-CP hướng dẫn Luật. Nếu đúng thì mọi chỗ nhắc 'Nghị định 13' là het-han, mức Critical (người học trích sai văn bản pháp lý). Cần tra điều khoản chuyển tiếp/hiệu lực trên vbpl.vn hoặc chinhphu.vn."
+    },
+    {
+      "slug": "khung-phap-ly-tai-san-so-viet-nam",
+      "where": "sections[4].text; quiz[3]; sections[6].steps[3].detail",
+      "quote": "Pháp luật cho phép chủ thể yêu cầu xoá dữ liệu cá nhân của mình",
+      "claim": "Chủ thể dữ liệu có quyền yêu cầu xoá dữ liệu cá nhân.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ; khi đổi căn cứ sang Luật 91/2025 thì dẫn đúng điều về quyền xoá dữ liệu.",
+      "ghi_chu": "Quyền xoá dữ liệu có trong Nghị định 13/2023 và (theo hiểu biết nền) được giữ trong Luật 91/2025; chưa mở được văn bản để trích điều."
+    },
+    {
+      "slug": "khung-phap-ly-tai-san-so-viet-nam",
+      "where": "realWorldExample.description",
+      "quote": "Một sàn giao dịch trong nước cho người dùng nạp tiền đồng rồi mua tài sản số nằm ở một vùng pháp lý",
+      "claim": "Sàn trong nước cho nạp tiền đồng mua tài sản số thuộc một vùng pháp lý riêng (không nêu điều kiện).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nói rõ vùng đó là: chỉ tổ chức được cấp phép theo khung thí điểm mới được vận hành sàn tài sản mã hoá.",
+      "ghi_chu": "Câu không sai về hình thức nhưng bỏ trống đúng chi tiết đã có quy định từ 9/2025 (cấp phép tổ chức thị trường giao dịch tài sản mã hoá)."
+    },
+    {
+      "slug": "lua-dao-trong-tai-san-so",
+      "where": "openingQuestion + openingOptions[0] (đáp án đúng)",
+      "quote": "Lỗi logic trong chính hợp đồng, thường ở thứ tự các bước xử lý",
+      "claim": "Nguyên nhân phổ biến nhất của các vụ mất tài sản lớn trên chuỗi là lỗi logic hợp đồng.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://www.chainalysis.com/blog/crypto-hacking-stolen-funds-2025/", "trich": "Private key compromises accounted for the largest share of stolen crypto in 2024, at 43.8%."},
+        {"url": "https://www.chainalysis.com/blog/2025-crypto-crime-mid-year-update/", "trich": "Bybit ~1,5 tỷ USD, ~69% tiền bị đánh cắp từ dịch vụ 2025; dùng social engineering"}
+      ],
+      "de_xuat": "Đổi câu hỏi mở đầu sang phạm vi hẹp đúng với bài: 'Lỗ hổng phổ biến nhất NẰM TRONG MÃ hợp đồng là gì?' (đáp án lỗi thứ tự/gọi lại), hoặc thừa nhận khoá bị lộ là nguồn thiệt hại lớn nhất theo giá trị và để lỗi logic là nguyên nhân lớn nhất trong mã. Phương án nhiễu 'mật mã bị phá' vẫn giữ được vì nó vẫn sai.",
+      "ghi_chu": "Số liệu 2024-2025 cho thấy khoá riêng tư bị lộ (qua lừa đảo xã hội, máy bị nhiễm mã độc) chứ không phải lỗi logic hợp đồng chiếm phần lớn giá trị bị đánh cắp. Đây là đáp án có chấm điểm."
+    },
+    {
+      "slug": "lua-dao-trong-tai-san-so",
+      "where": "whyItMatters",
+      "quote": "Đọc lại từng vụ thì gần như tất cả là lỗi lập trình bình thường",
+      "claim": "Gần như mọi vụ thiệt hại lớn là lỗi lập trình bình thường.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://www.chainalysis.com/blog/crypto-hacking-stolen-funds-2025/", "trich": "Private key compromises accounted for the largest share of stolen crypto in 2024"},
+        {"url": "https://www.ic3.gov/PSA/2025/PSA250226", "trich": "FBI quy vụ Bybit (~1,5 tỷ USD, 21/2/2025) cho TraderTraitor của Triều Tiên"}
+      ],
+      "de_xuat": "Viết lại: 'gần như không vụ nào là mật mã bị phá: phần lớn giá trị mất đi do khoá bị lộ, còn trong mã thì là lỗi lập trình bình thường'. Có thể dẫn Bybit 2025 làm ví dụ khoá/hạ tầng bị chiếm chứ không phải lỗi hợp đồng.",
+      "ghi_chu": "Vế 'không phải mật mã bị phá' đúng; vế 'gần như tất cả là lỗi lập trình' sai với số liệu. Vụ lớn nhất lịch sử (Bybit) là chiếm quyền ký qua lừa đảo xã hội, không phải lỗi logic hợp đồng."
+    },
+    {
+      "slug": "lua-dao-trong-tai-san-so",
+      "where": "keyTakeaways[0]; subtitle; summary.keyIdea",
+      "quote": "Thiệt hại lớn gần như luôn là lỗi logic, không phải mật mã bị phá",
+      "claim": "Thiệt hại lớn gần như luôn do lỗi logic.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://www.chainalysis.com/blog/crypto-hacking-stolen-funds-2025/", "trich": "Private key compromises accounted for the largest share of stolen crypto in 2024, at 43.8%."}
+      ],
+      "de_xuat": "'Thiệt hại lớn gần như không bao giờ do mật mã bị phá: hoặc khoá bị lộ, hoặc lỗi logic con người viết'. Subtitle cũng nên sửa theo.",
+      "ghi_chu": "Cùng gốc với openingOptions[0]; lớp 'quyền quản trị/khoá bị lộ' bài đã có ở sections[3], chỉ cần nâng nó lên đúng tầm quan trọng."
+    },
+    {
+      "slug": "lua-dao-trong-tai-san-so",
+      "where": "sections[0].text; explanation",
+      "quote": "gần như không vụ nào là mật mã bị phá",
+      "claim": "Các vụ mất tài sản lớn gần như không do mật mã bị phá.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.chainalysis.com/blog/2025-crypto-crime-mid-year-update/", "trich": "Bybit hack \"appeared to leverage advanced social engineering tactics\""}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Phù hợp số liệu: vector chính là khoá bị lộ và lừa đảo xã hội, không phải thuật toán mật mã bị phá."
+    },
+    {
+      "slug": "lua-dao-trong-tai-san-so",
+      "where": "quiz[1].explanation; sections[3].concepts[1].def",
+      "quote": "Các phiên bản ngôn ngữ mới đã tự chặn, nhưng hợp đồng cũ triển khai trước đó thì nằm nguyên",
+      "claim": "Phiên bản Solidity mới tự chặn tràn số.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.soliditylang.org/en/latest/080-breaking-changes.html", "trich": "Arithmetic operations revert on underflow and overflow."}
+      ],
+      "de_xuat": "Có thể nêu mốc Solidity 0.8.0 và ngoại lệ khối unchecked.",
+      "ghi_chu": "Từ 0.8.0 phép tính mặc định có kiểm tra; khối unchecked vẫn cho quay vòng."
+    },
+    {
+      "slug": "lua-dao-trong-tai-san-so",
+      "where": "quiz[4]; quiz[0].explanation; sections[3].concepts[0].def; sections[6]",
+      "quote": "Kiểm tra điều kiện, cập nhật trạng thái, rồi mới gọi ra bên ngoài",
+      "claim": "Mẫu Checks-Effects-Interactions chống gọi lại; việc chuyển tiền tới hợp đồng khác chạy mã của nó.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.soliditylang.org/en/latest/security-considerations.html", "trich": "Interaction with other contracts should be the very last step in any function."}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Tài liệu Solidity còn nói gọi lại xảy ra với mọi lời gọi hàm tới hợp đồng khác, không chỉ chuyển Ether."
+    },
+    {
+      "slug": "stablecoin-neo-vao-cai-gi",
+      "where": "sections[3].concepts[2].def",
+      "quote": "Ai cũng khai được, kèm một khoản đặt cọc và một cửa sổ để người khác phản đối.",
+      "claim": "Optimistic oracle: người đề xuất đặt cọc và có cửa sổ phản đối.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://docs.uma.xyz/protocol-overview/how-does-umas-oracle-work", "trich": "pending for a challenge period during which anyone can dispute the proposal"}
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Khớp mô hình UMA (proposer bond hoàn lại nếu đúng, challenge period)."
+    },
+    {
+      "slug": "stablecoin-neo-vao-cai-gi",
+      "where": "quiz[2]; keyTakeaways[3]; sections[3].concepts[1].def",
+      "quote": "Tổng hợp từ nhiều nguồn độc lập, thường bằng trung vị",
+      "claim": "Mạng oracle thường tổng hợp nhiều nguồn bằng trung vị; cập nhật theo ngưỡng lệch.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Hai trang tài liệu Chainlink thử mở đều 404 và không còn lượt tìm kiếm. Theo hiểu biết nền, Chainlink Data Feeds tổng hợp bằng trung vị và cập nhật theo ngưỡng lệch + heartbeat, nên nhiều khả năng đúng."
+    },
+    {
+      "slug": "stablecoin-neo-vao-cai-gi",
+      "where": "explanation; sections[2].text",
+      "quote": "Vì vậy hợp đồng chỉ đọc được thứ đã nằm sẵn trên chuỗi",
+      "claim": "Hợp đồng không gọi được API ngoài vì yêu cầu tất định của đồng thuận.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "",
+      "ghi_chu": "Nguyên lý kỹ thuật phổ biến, chưa mở nguồn chính thức (ethereum.org) trong lượt này. Ghi chú phụ: slug 'stablecoin-neo-vao-cai-gi' không khớp nội dung (bài về oracle, không nói stablecoin); không chứa khẳng định pháp lý/thuế/thị trường nào dễ hết hạn."
+    }
+  ]
+}

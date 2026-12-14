@@ -1,0 +1,100 @@
+{
+  "slug": "khach-hoi-mon-ngoai-menu-luc-dong",
+  "id": 2082,
+  "unit": "L090-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].left.text",
+      "quote": "«Dạ giờ đông bếp chưa làm kịp món đó. Anh thử phở tái nạm trong menu, ra món nhanh và vị gần giống ạ.»",
+      "loai": "su-pham",
+      "vi_sao": "Câu \"tốt\" khẳng định bếp không kịp mà không hỏi bếp, trong khi diagram, flow và scenario đều dạy bước \"hỏi nhanh bếp: kịp hay không\" trước khi trả lời; với yêu cầu trong lead («phở không hành, thêm nước béo») - một sửa đổi rất nhẹ - từ chối ngay và gợi ý món khác \"vị gần giống\" là chính kiểu khẳng định không căn cứ bài muốn tránh. Câu mở đầu cũng chọn đáp án theo cùng mẫu này.",
+      "nguon": null,
+      "de_xuat": "Hoặc nói rõ đây là câu cho trường hợp quán đã thống nhất trước \"giờ đông không nhận món ngoài menu\", hoặc đổi ví dụ trong lead sang một món thật sự ngoài khả năng bếp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Bản A, vì nó đúng thực tế và có lựa chọn thay thế",
+      "loai": "ky-thuat",
+      "vi_sao": "Bản A gợi ý «món rau xào» cho khách hỏi món chay, nhưng rau xào thường dùng nước mắm, dầu hào hoặc chảo chung - đúng loại khẳng định ngầm mà hai bài trước dạy phải để bếp xác nhận. Gọi bản A là \"đúng thực tế\" mà không có bước hỏi bếp làm mờ chính bài học về lời hứa chưa kiểm.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation: bản A tốt hơn, nhưng trước khi dùng phải hỏi bếp rau xào có dùng nước mắm/dầu hào không; hoặc đổi bản A thành «... anh chị cần món chay em hỏi bếp giúp ạ».",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba điều một câu mẫu tốt có",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, là nhãn; sau nó là list → comparison → flow → callout không heading nào. Đọc riêng heading không ra dàn ý; flow \"nhờ AI soạn câu mẫu\" xuất hiện mà không có câu chuyển.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (vd. \"AI soạn nháp nhanh, nhưng hay chèn lời hứa thay bạn\") và chuyển callout lên cạnh flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].right.label",
+      "quote": "Câu dễ gây rắc rối",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối comparison, không có paragraph nối - vi phạm luật hình dạng 1. Bài không có paragraph nào trong thân, nên phần cơ chế (vì sao nhân viên dễ nói \"được\", vì sao AI hay hứa) chỉ được nêu trong callout một câu.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading giải thích áp lực giờ đông và vì sao câu soạn trước gỡ được áp lực đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Giờ đông cần câu trả lời ngắn, thật, và có lối ra cho khách.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba ý \"thật - ngắn - có lối ra\" lặp ở list, summary.keyIdea, summary.formula, closing («Nói thật, nói gọn, luôn kèm một lối ra cho khách.») và keyTakeaways; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn (vd. câu mẫu là cách chuyển quyết định từ giờ đông sang giờ vắng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.good.text",
+      "quote": "«không huyết, thêm gân» là yêu cầu lặp lại",
+      "loai": "bien-tap",
+      "vi_sao": "Kết thúc tốt gọi đây là yêu cầu lặp lại trong khi kịch bản chỉ cho thấy một lần hỏi.",
+      "nguon": null,
+      "de_xuat": "Đổi thành «đã là lần thứ ba trong tuần».",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Để nhân viên bị nhắc vì đã không làm được món khách hỏi ngoài menu",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, không phải sai lầm người học thật sự mắc; cùng loại với «Cấm nhân viên trả lời...» ở quiz[4]. Quiz nhìn chung chỉ cần lẽ thường về phục vụ để đạt.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. «Để AI tự đưa món đó vào câu mẫu lần sau» (tin AI nhớ được giữa các lần).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario giờ cao điểm có nhánh hỏi bếp rồi trả lời kèm lối ra, cho người học tập đúng hành vi trong bối cảnh thật.",
+  "giong_van": "Giọng gần gũi, câu ngắn, cảnh mở đầu sống động; nhưng thân bài gần như không có đoạn văn, chỉ là chuỗi khối liệt kê dưới một heading."
+}

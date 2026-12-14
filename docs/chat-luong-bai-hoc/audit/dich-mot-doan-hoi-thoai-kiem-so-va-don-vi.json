@@ -1,0 +1,138 @@
+{
+  "slug": "dich-mot-doan-hoi-thoai-kiem-so-va-don-vi",
+  "id": 2351,
+  "unit": "L117-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.question",
+      "quote": "Email gốc viết '12/05, 2.500 units, 1,2 kg mỗi thùng'.",
+      "loai": "dap-an",
+      "vi_sao": "Bản gốc không nói theo quy ước nào. Theo đúng luật bài vừa dạy (tiếng Anh: chấm là thập phân), '2.500 units' là 2,5 nên bản dịch '2,5 đơn vị' lại đúng; đáp án chỉ đúng nếu bản gốc theo quy ước châu Âu (chấm ngăn nghìn, phẩy thập phân) - quy ước bài không hề dạy. Lời giải còn tự mâu thuẫn: '1.2 kg lại đúng quy ước Anh nhưng lệch với cách đọc Việt' trong khi bản gốc viết '1,2', tức bản dịch đã đổi sai '1,2' thành '1.2'; vì vậy nhiễu 'Chỉ cần sửa 1.2 kg' cũng chỉ ra một lỗi thật.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ quy ước nguồn (vd. 'email từ đối tác Đức, viết theo kiểu châu Âu') hoặc đổi bản gốc thành '2,500 units, 1.2 kg'; viết lại lời giải để cả số lượng lẫn khối lượng đều được nói đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Một trăm năm mươi (dấu phẩy thay thế cho chữ số 0)",
+      "loai": "quiz",
+      "vi_sao": "Phép biến đổi ghi kèm không ra con số ghi bên cạnh: thay dấu phẩy trong '1,500' bằng chữ số 0 được 10500, không phải 150. Lời giải còn tự nhận 'hai đáp án còn lại là tự bịa ra cách quy đổi không có thật' - tức hai nhiễu không phải sai lầm người học thật sự mắc (luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có thật, vd. 'Một phẩy năm nghìn (1,5 nghìn, đọc phẩy như thập phân của nghìn)' hoặc 'Một trăm năm mươi (đọc bỏ số 0 cuối)'; bỏ câu 'tự bịa' trong lời giải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Cần kiểm số mũ: tỷ tiếng Việt là 10^9 nhưng một số cách dùng cũ của 'billion' khác",
+      "loai": "su-pham",
+      "vi_sao": "Thang dài (billion = 10^12 trong cách dùng Anh cũ và trong nhiều ngôn ngữ châu Âu, nơi 10^9 là milliard) là kiến thức đáp án dựa vào nhưng thân bài không dạy - thân bài chỉ nhắc 'triệu hay tỷ'. Lời giải cũng không nói 'khác' là khác thế nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3] hoặc comparison: 'billion tiếng Anh hiện nay = tỷ (10^9); nhưng Billion tiếng Đức, billion tiếng Pháp = 10^12, còn milliard mới là tỷ'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Cách chắc nhất là viết đủ chữ số và đơn vị: 5.000.000.000 đồng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi nói về bản tiếng Anh; viết dấu chấm ngăn nghìn trong văn bản tiếng Anh chính là sự lệch quy ước bài này cảnh báo. Người đọc tiếng Anh cần 5,000,000,000 VND (hoặc '5 billion VND').",
+      "nguon": null,
+      "de_xuat": "Đổi thành '5,000,000,000 VND (five billion dong)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Một bản dịch máy giữ nguyên chữ số mà không đổi quy ước dễ đọc thành 1.500.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ trung tâm của bài (lead, câu mở đầu, scenario) không cho thấy cơ chế: giữ nguyên chữ số '1.5' thì không ra '1.500'. Con số chỉ thành '1.500' khi nó được định dạng ba chữ số lẻ kiểu Anh (1.500 = 1,5) rồi bị người Việt đọc là một nghìn năm trăm - bước này không được nói, nên người học không biết vì sao 'một dấu chấm' tạo ra ba số 0.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: 'Công cụ ghi 1.500 theo kiểu Anh (một phẩy năm, thêm hai số 0 lẻ); mắt người Việt đọc thành một nghìn năm trăm.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].segments[3].error",
+      "quote": "Bản gốc ghi tons (tấn).",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong bài về đơn vị, 'ton' không đồng nhất với tấn: ton Mỹ (short ton) ≈ 907 kg, ton Anh (long ton) ≈ 1.016 kg; tấn mét là 'tonne' hoặc 'metric ton'. Dạy 'tons = tấn' bỏ sót đúng loại lệch đơn vị bài đang dạy soi.",
+      "nguon": null,
+      "de_xuat": "Thêm: 'tons có thể là tấn Mỹ ≈ 907 kg; hợp đồng nên ghi metric tons/tonnes'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Nhân số lượng với 0,5 để cân bằng hai cách hiểu của hai bên",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không ai chọn (luật 3/4), cùng 'Bỏ đơn vị và chỉ ghi 100'; lời giải lại gọi nó là 'nhân đôi nửa chừng', không khớp với 'nhân với 0,5'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Giữ 100 tạ vì báo giá tiếng Anh dùng hundredweight', và sửa lời giải cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba chỗ con số hay lệch",
+      "loai": "bien-tap",
+      "vi_sao": "Một heading nhãn duy nhất cho cả bài; list (sections[5]) và comparison (sections[6]) đứng liền không có đoạn nối; paragraph sections[3] chỉ liệt kê ba chỗ lệch ('Đầu tiên... Thứ hai... Thứ ba') mà không giải thích vì sao máy dịch giữ nguyên chữ số.",
+      "nguon": null,
+      "de_xuat": "Chia heading theo từng chỗ lệch thành mệnh đề, thêm đoạn nối giữa list và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s1.choices[1].label",
+      "quote": "Mở bản gốc, xem dấu chấm là thập phân và đơn vị là triệu",
+      "loai": "bien-tap",
+      "vi_sao": "Bản gốc trong tình huống là lời nói 'one point five million dong per unit', không có dấu chấm nào để xem.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Mở bản gốc: one point five million, tức 1,5 triệu'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[0].options",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại bằng python3: 1,5 × 10.000 = 15.000 khớp; '1,500' thay phẩy bằng 0 = 10500, không phải 150."
+    },
+    {
+      "where": "sections[9].nodes.bad_unit.text",
+      "ket_qua": "khop",
+      "ghi_chu": "1,5 triệu / 1,5 nghìn = 1000 = ba bậc, khớp 'lệch ba bậc'."
+    },
+    {
+      "where": "sections[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "1500 / 1,5 = 1000, khớp 'chênh một nghìn lần'."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài nắm đúng ba chỗ lệch đắt tiền (dấu phân cách, bậc đơn vị, thứ tự ngày) và aiLab soát báo giá cho người học tự bắt lỗi 2,500 và tons.",
+  "giong_van": "Rõ, câu ngắn, nhưng heading nhãn và phần thân chỉ liệt kê, các ví dụ 1.500 lặp lại ở lead, câu mở đầu, whyItMatters và scenario."
+}

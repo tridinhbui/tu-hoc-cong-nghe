@@ -1,0 +1,122 @@
+{
+  "slug": "so-su-kien-thuc-chien",
+  "id": 1050,
+  "unit": "L044-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 0, "T2": 1, "T3": 1, "T4": 2, "T5": 2, "T6": 2},
+  "total": 27.5,
+  "critical": true,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "Đọc được bốn cặp vế đó là đọc được phần lớn nhật ký của một dịch vụ nhỏ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cả bài là bài kế toán kép đổi tên danh từ (tiền → kết nối rảnh, vay → kết nối mượn, vốn chủ → dung lượng tự có, doanh thu → lượt phục vụ, chi phí → tiêu hao, phải thu → việc đang chờ trả, doanh thu chưa thực hiện → việc đã nhận chưa trả, chi phí trả trước → bộ đệm thường trú, kết chuyển cuối kỳ ở quiz[4]) rồi dạy như một cách đọc log/đo đạc hệ thống có thật. Không chuẩn ghi log hay observability nào (structured logging, syslog, OpenTelemetry, metrics) ghi sự kiện thành cặp Vào/Ra cân nhau theo năm nhóm đang giữ/nợ/tự có/phục vụ/tiêu hao; nhật ký dịch vụ thật không chứa các cặp vế này. Người học được dạy một kỹ thuật không tồn tại.",
+      "nguon": null,
+      "de_xuat": "Viết lại bài thành một chủ đề công nghệ có thật (vd. bảo toàn tài nguyên trong bể kết nối, đối soát bộ đếm, ledger kép trong hệ thống thanh toán như một mẫu thiết kế có tên) hoặc gỡ bài khỏi track công nghệ.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "tất cả nằm ở bài Ghi log có cấu trúc",
+      "loai": "su-pham",
+      "vi_sao": "Đã đọc toàn văn ghi-log-co-cau-truc: bài đó chỉ dạy log có cấu trúc, mã định danh yêu cầu, mức độ log - không có chữ nào về hai vế, nhóm sổ hay quy tắc tăng giảm. grep 'vế Vào' trong lib/lessons-data chỉ ra đúng bài này. Phần nền mà mọi câu quiz cần (sổ nào tăng thì ghi vế nào) không được dạy ở đâu cả, kể cả flow sections[12] cũng chỉ trỏ về 'quy tắc ở bài Ghi log có cấu trúc'.",
+      "nguon": null,
+      "de_xuat": "Nếu giữ mô hình, phải dạy bảng quy tắc tăng/giảm cho từng nhóm ngay trong thân bài; bỏ câu trỏ sang bài không chứa nội dung đó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Đưa về 0, phần chênh lệch cộng vào dung lượng tự có",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm chốt chu kỳ chỉ có ở keyTakeaways, thân bài không dạy. Và nó ngược với thực hành thật: bộ đếm (counter) trong hệ thống đo như Prometheus là tích luỹ đơn điệu, không đưa về 0 theo chu kỳ - dashboard tính tốc độ từ hiệu hai lần đọc. Nhiễu 'Giữ nguyên giá trị tích luỹ sang chu kỳ sau' vì vậy là cách làm đúng ngoài đời, một người hiểu đo đạc hệ thống bảo vệ được nó. 'Cộng vào dung lượng tự có' không có nghĩa kỹ thuật nào.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu này hoặc thay bằng câu về khái niệm thân bài có dạy (sổ cân mà vẫn sai, đếm hai lần).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Vào: Chỗ trống trong hàng đợi 50; Ra: Việc đã nhận, chưa trả kết quả 50",
+      "loai": "ky-thuat",
+      "vi_sao": "'Việc đã nhận, chưa trả kết quả' được xếp là nợ phải trả (vế Ra tăng), trong khi 'Việc đang chờ trả kết quả' ở câu mở đầu và thân bài được xếp là thứ đang giữ (vế Vào tăng). Hai sổ mô tả cùng một tình huống kỹ thuật - kết quả chưa về tới bên gọi - nhưng thuộc hai nhóm ngược nhau; người học không suy ra được nhóm từ nghĩa, chỉ đoán được nếu đã biết phải thu và doanh thu chưa thực hiện bên kế toán. Sổ 'việc đã nhận chưa trả' cũng không xuất hiện trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Dạy trong thân bài vì sao hai sổ này khác nhóm, hoặc bỏ câu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Bên gọi nhận xong 200 kết quả: Vào kết nối rảnh, Ra việc đang chờ trả",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn vị không nhất quán: 200 'việc/kết quả' biến thành 200 'kết nối rảnh', và ở quiz[2] '100 đơn vị tài nguyên' cũng trừ thẳng vào kết nối rảnh. Kết nối, lượt gọi và đơn vị tài nguyên là ba đại lượng khác nhau; chỉ cân được vì gốc kế toán dùng một đơn vị tiền chung.",
+      "nguon": null,
+      "de_xuat": "Nếu giữ mô hình, dùng một đơn vị chung có thật và nói rõ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].starter",
+      "quote": "v = vao[0]  # TODO: so tổng cả vế, không chỉ dòng đầu",
+      "loai": "ma",
+      "vi_sao": "Starter trượt đúng (lệch 150 oan, 2 sự kiện lệch), solution in khớp expectedOutput. Nhưng chú thích TODO và gợi ý 'Dùng sum()' nói thẳng cách sửa: đổi hai chỉ số thành sum() là qua. Bài tập không chạm vào kỹ năng khó của bài là phân nhóm sổ.",
+      "nguon": null,
+      "de_xuat": "Bỏ TODO nói đáp án; cho bài tập phân loại sổ/vế thay vì cộng tổng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Đây là dạng lỗi đếm hai lần phổ biến nhất trong đo đạc hệ thống",
+      "loai": "nguon",
+      "vi_sao": "Khẳng định 'phổ biến nhất' không có nguồn, và nói về một mô hình ghi sổ không có trong đo đạc hệ thống thật.",
+      "nguon": null,
+      "de_xuat": "Bỏ so sánh nhất hoặc dẫn nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Lấy 200 chỗ trong hàng đợi ra để nhận việc, dùng kết nối rảnh. Hai vế đúng là?",
+      "loai": "quiz",
+      "vi_sao": "Cả năm câu quiz cùng một khuôn 'Hai vế đúng là?' (bốn câu) hoặc định nghĩa thủ tục; bài có exercise Python nhưng không câu nào đọc mã/dự đoán đầu ra, không câu vì sao/khi nào.",
+      "nguon": null,
+      "de_xuat": "Thêm câu đọc đoạn mã kiểm cân và câu chẩn đoán 'sổ cân mà vẫn sai'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba bước cho mọi sự kiện",
+      "loai": "bien-tap",
+      "vi_sao": "Heading dạng nhãn ('Ba bước cho mọi sự kiện', 'Bốn sự kiện mẫu', 'Giờ đầu của một dịch vụ mới'), thân bài là chuỗi list nối nhau qua heading; flow sections[12] lặp lại gần như nguyên ba bước của list sections[3] và diagram.",
+      "nguon": null,
+      "de_xuat": "Heading thành mệnh đề lập luận; gộp ba chỗ lặp ba bước.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[11] exercise.starter", "ket_qua": "lech", "ghi_chu": "In 'Phục vụ 300 lượt, trả một nửa: lệch 150' và 'Số sự kiện lệch: 2' - trượt đúng như thiết kế."},
+    {"where": "sections[11] exercise.solution", "ket_qua": "khop", "ghi_chu": "Khớp expectedOutput từng ký tự (python3 -I)."}
+  ],
+  "cau_can_tra_nguon": [
+    "Đây là dạng lỗi đếm hai lần phổ biến nhất trong đo đạc hệ thống - có nguồn nào cho 'phổ biến nhất' và cho việc hệ thống thật ghi sự kiện thành cặp vế?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "ghi-log-co-cau-truc", "noi_dung": "so-su-kien-thuc-chien nói quy tắc hai vế và quy tắc tăng giảm từng nhóm sổ nằm ở bài Ghi log có cấu trúc; bài đó không dạy nội dung nào như vậy."}
+  ],
+  "diem_manh": "Trong mô hình của nó, các phép ghi đều cân và nhất quán, và ý 'sổ cân mà vẫn sai' cùng kịch bản đếm đôi lượt phục vụ là một bài học chẩn đoán tốt.",
+  "giong_van": "Câu ngắn, rõ, nhưng thuật ngữ tự chế ('dung lượng tự có', 'kết nối mượn', 'vế Vào/Ra') thay cho khái niệm có thật khiến bài đọc như bài kế toán bị dịch sang từ vựng máy chủ."
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "case-ghep-hai-he-thong",
+  "id": 1021,
+  "unit": "L040-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Sản phẩm đang chạy chứa rất nhiều tri thức không nằm trong tài liệu",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm bị hỏi mà thân bài không dạy: không khối nào trong sections giải thích vì sao viết lại đắt (tri thức ẩn trong trường hợp biên đã xử lý); thân bài chỉ có một dòng list 'Viết lại từ đầu chỉ khi hệ thống cũ đã không còn chạy được' và nhánh rewrite của scenario. keyTakeaways[3] cũng khẳng định điều chưa được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph trong thân bài về tri thức nằm trong mã cũ (mỗi lỗi đã vá là một quy tắc không ghi ở đâu) trước khối list.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].steps[1].label",
+      "quote": "Hợp nhất bảng người dùng",
+      "loai": "su-pham",
+      "vi_sao": "Thứ tự trong flow mâu thuẫn với phần còn lại: bảng người dùng được gộp ở bước 2, TRƯỚC bước 'Vận hành rồi mới đo' (chờ sáu tháng, 'chưa gộp thêm phần nào'), trong khi realWorldExample và practicePrompt nói chính sáu tháng chạy thật mới cho thấy bảng người dùng là phần cần gộp.",
+      "nguon": null,
+      "de_xuat": "Hoặc chuyển bước gộp bảng người dùng ra sau bước đo, hoặc nói rõ bảng người dùng là ngoại lệ được gộp sớm vì đăng nhập chung cần nó, và sửa realWorldExample/practicePrompt cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].steps[0].detail",
+      "quote": "còn hai cơ sở dữ liệu bên dưới chưa đụng tới",
+      "loai": "ky-thuat",
+      "vi_sao": "Đăng nhập một lần cho hai tập người dùng riêng cần ánh xạ tài khoản giữa hai bên (và xử lý email trùng) - đúng việc mà bước 2 mới làm. Nói 'chưa đụng tới' cơ sở dữ liệu là đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Nói rõ bước này cần một bảng ánh xạ danh tính tối thiểu và việc xử lý tài khoản trùng, dù chưa gộp hai bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Từng phần, bắt đầu từ phần gây trùng lặp nhiều nhất",
+      "loai": "quiz",
+      "vi_sao": "Đáp án mâu thuẫn với flow của chính bài, vốn bắt đầu từ đăng nhập và bảng người dùng (phần người dùng cảm nhận) chứ không phải phần trùng lặp nhiều nhất; nhiễu 'Bắt đầu từ phần đơn giản nhất để đội quen dần' lại gần với ý 'Hai đội học dần nhau qua một phần nhỏ' ở scenario.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi vào giai đoạn sau khi đã nối lớp người dùng ('Sau sáu tháng, nên gộp sâu hơn theo cách nào?').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Việc viết lại buộc phải dừng phát triển tính năng mới hoàn toàn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: nhánh rewrite của scenario dùng chính hệ quả 'Sản phẩm gần như đứng im' làm cái giá của viết lại; chỉ chữ 'buộc phải ... hoàn toàn' làm nó sai.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một hiểu lầm thật, vd. 'Vì công nghệ mới luôn chậm hơn công nghệ cũ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6]",
+      "quote": "Hoãn quyết định gộp cho tới khi có sáu tháng dữ liệu vận hành thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai khối list liền nhau (sections[5] và [6]) không có đoạn nối; khối thứ hai là quy tắc, không phải 'Ba câu hỏi' như heading nói. Bài chỉ có hai heading, cơ chế chính nằm trong một paragraph.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề và một paragraph giải thích vì sao sáu tháng, vì sao bảng người dùng gần như luôn cần gộp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].left.text",
+      "quote": "hai đội cùng sửa một hệ thống mà cả hai chỉ hiểu một nửa",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp nguyên cụm ở comparison và scenario.nodes.all; realWorldExample và practicePrompt cùng một câu chuyện sáu tháng/bảng người dùng; closing[0] ≈ keyTakeaways[2]; explanation ≈ keyTakeaways[0] ≈ quiz[0].",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để mỗi trường thêm một góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Một lần sáp nhập sản phẩm",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ ẩn danh, không có chi tiết kiểm được; với một bài 'Case chuyên sâu' thì phần case thật chỉ là ba câu.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp có thật được ghi chép, hoặc thêm chi tiết định lượng (số người dùng trùng, số thay đổi phải làm hai lần).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Viết lại nghĩa là gặp lại tất cả chúng - và thường mất nhiều thời gian hơn ước tính ban đầu vài lần — cần nguồn cho mức 'vài lần'"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế 'hai loại rủi ro cùng lúc thì không tách được nguyên nhân' rõ, và scenario cùng flow cho thấy từng bước dừng lại vẫn dùng được.",
+  "giong_van": "Câu ngắn, tự nhiên, thuật ngữ ít; nhưng bài mỏng, ít heading và lặp cùng một câu chuyện ở nhiều trường."
+}

@@ -1,0 +1,135 @@
+{
+  "slug": "bai-tong-ket-quy-trinh-am-thanh-cho-mot-phong",
+  "id": 2359,
+  "unit": "L117-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Báo người tham gia trước khi ghi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bước mang nhãn 'Xin phép' nhưng chi tiết chỉ yêu cầu báo; bài 1 của chặng dạy xin phép kèm 'Ai không đồng ý thì không ghi'. Khối aiLab cũng coi câu 'Bước 1: báo người tham gia trước khi bắt đầu ghi âm.' là đạt, nên tờ hướng dẫn mẫu người học chép về chỉ còn thông báo, mất quyền từ chối.",
+      "nguon": null,
+      "de_xuat": "Viết 'Báo mục đích, nơi lưu, ai được nghe và hỏi có ai phản đối trước khi ghi; có người không đồng ý thì không ghi' ở cả flow lẫn segment Bước 1 của aiLab.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "Từ kiến thức cá nhân thành thói quen chung",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; mười khối còn lại (flow, aiLab, comparison, callout, scenario, list, closing) nối nhau không có mệnh đề dẫn, nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước các cụm: vì sao thứ tự là phần quan trọng nhất, chỗ nào AI hay bịa, vì sao phải thử với người chưa biết gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9]",
+      "quote": "Bước 1 - Viết bảy dòng: xin phép, ghi, phiên âm, soát mẫu, biên bản, lưu, xoá.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối closing, hai khối liệt kê cạnh nhau không có đoạn nối (chuẩn mục 2, luật 1); list cũng lặp gần nguyên application.message và keyTakeaways[0].",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph giữa list và closing, hoặc gộp list vào application và để thân bài nói vì sao mỗi dòng cần 'ai làm, khi nào'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad1.text",
+      "quote": "vì bước 1 ghi lẫn thứ tự",
+      "loai": "su-pham",
+      "vi_sao": "Nút s1 chỉ nói bản nháp 'đã đủ bảy dòng', không hề cho biết bước 1 sai thứ tự; hậu quả ở bad1 đến từ một lỗi người học không được thấy, nên bài học rút ra là may rủi chứ không phải hệ quả của lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Nêu ở s1 rằng chưa ai làm thử bản nháp, và ở bad1 nói đồng nghiệp hiểu sai một dòng mơ hồ mà người viết không nhận ra vì đã quen.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Chọn công cụ đắt nhất, rồi mới nghĩ tới chuyện xin phép",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần mức vô nghĩa, bị loại ngay; cùng kiểu với quiz[2].options[3] 'Nhờ công cụ AI quyết định file nào nên xoá dựa vào độ dài' và quiz[1].options[3] 'Người cuối cùng rời phòng họp'. Cả năm câu quiz hỏi những gì lẽ thường đã trả lời được, không câu nào bắt người học vận dụng một chi tiết của chặng (ví dụ soát mẫu bao nhiêu, bản sao gồm những gì).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Ghi và phiên âm trước, xin phép trong lúc gửi biên bản để người họp duyệt luôn'; thêm một câu hỏi tình huống về danh sách bản sao cần xoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một tờ hướng dẫn một trang là cách biến kiến thức cá nhân thành thói quen của cả phòng.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý lặp ở explanation ('biến cách làm của một người thành thói quen chung'), heading duy nhất, paragraph đầu và feynman.oneLiner ('không phụ thuộc trí nhớ của một người'); closing 'người mới làm theo là chạy' lặp subtitle.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở whyItMatters, cho các vị trí sau thêm góc nhìn mới (vì sao thứ tự hay bị đảo, vì sao người viết không tự thấy chỗ thiếu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[5].label",
+      "quote": "Lưu và xoá",
+      "loai": "bien-tap",
+      "vi_sao": "Bài nhắc 'bảy dòng' nhiều lần (closing, list, application) nhưng flow chính có sáu bước vì gộp lưu và xoá, còn diagram có bốn; người học thấy ba con số khác nhau cho cùng một quy trình.",
+      "nguon": null,
+      "de_xuat": "Tách flow thành bảy bước khớp với keyTakeaways[0].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Thứ tự đúng đầu của quy trình âm thanh cho họp là gì?",
+      "loai": "bien-tap",
+      "vi_sao": "'Thứ tự đúng đầu' là cụm không tự nhiên trong tiếng Việt.",
+      "nguon": null,
+      "de_xuat": "'Hai bước đầu tiên của quy trình âm thanh cho họp nên theo thứ tự nào?'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "hỏi bộ phận pháp chế hoặc kế toán trưởng",
+      "loai": "ky-thuat",
+      "vi_sao": "Kế toán trưởng có thể trả lời thời hạn lưu chứng từ, nhưng không phải người có thẩm quyền về yêu cầu thông báo khi ghi âm hay chia sẻ dữ liệu ra ngoài; ghép chung làm mờ ai trả lời câu nào.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ: thông báo/đồng ý và chia sẻ dữ liệu hỏi pháp chế; thời hạn lưu chứng từ kế toán mới hỏi kế toán trưởng.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong question; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Báo người tham gia trước khi ghi. — Theo luật bảo vệ dữ liệu cá nhân Việt Nam hiện hành (2026-11), ghi âm giọng nói người họp cần sự đồng ý rõ ràng hay chỉ cần thông báo?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "ghi-am-cuoc-hop-nho-xin-phep-truoc",
+      "noi_dung": "Bài 1 dạy xin phép kèm 'Ai không đồng ý thì không ghi hoặc ghi phần khác'; bài tổng kết rút bước này xuống 'Báo người tham gia trước khi ghi' và aiLab coi câu chỉ báo là đạt."
+    }
+  ],
+  "diem_manh": "Khối aiLab soát nháp do AI viết và scenario thử với người chưa biết gì gắn đúng vào việc người học sẽ làm ở phòng mình.",
+  "giong_van": "Câu ngắn, rõ, tự nhiên; nhưng bài gần như không có heading nên đọc như một chuỗi khối hơn là một người đang giải thích."
+}

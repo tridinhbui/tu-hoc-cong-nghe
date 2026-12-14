@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "hop-dong-giua-cac-doi",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi 'khác kiểm thử tích hợp thông thường ở chỗ nào' có hai đáp án bảo vệ được. Phương án nhiễu 'chỉ kiểm phần giao diện chứ không kiểm phần xử lý bên trong' đúng là đặc điểm định nghĩa của contract test theo tài liệu Pact: nó chốt thông điệp ở ranh giới, không kiểm logic nghiệp vụ hay tác dụng phụ của bên cung cấp; còn kiểm thử tích hợp chạy hai hệ thống thật và có kiểm xử lý. Trong bài, 'giao diện' được dùng theo nghĩa interface/API (bài kế: 'Đổi một giao diện dùng khắp nơi'), nên người học không có lý do đọc nó là UI. Lời giải chỉ khẳng định điểm mấu chốt là mô tả chung, không giải thích vì sao phương án 1 sai. Người hiểu đúng bản chất contract test có thể bị chấm sai, ở câu quiz có chấm điểm.",
+    "bang_chung": "https://docs.pact.io/consumer/contract_tests_not_functional_tests - \"A contract test does not check for side effects.\"; \"should not dig into the business logic of the Provider\""
+  },
+  {
+    "slug": "kho-ma-chung-hay-tach",
+    "where": "sections[2].left.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Đổi một giao diện dùng khắp nơi là một lần sửa' đúng theo nghĩa đen ở mức mã nguồn (một commit, một lần rà soát), và đúng hoàn toàn cho thư viện/hàm biên dịch cùng nhau (ví dụ ở explanation: 'đổi tên một hàm dùng ở năm chỗ'). Nhưng bài tự khẳng định kho chung vẫn triển khai độc lập (practicePrompt, quiz[3], nhánh scenario 'ok': 'mỗi đội vẫn tự chọn ngày phát hành riêng'). Khi giao diện là API giữa các dịch vụ triển khai lệch thời điểm, bản cũ và bản mới cùng chạy, nên một lần gộp mã không loại bỏ giai đoạn tương thích ngược. quiz[2].explanation làm lỗi rõ hơn: nó liệt kê 'có giai đoạn hai phiên bản cùng tồn tại' là chi phí của kho tách rồi đối lập 'Với kho chung thì đó là một lần sửa duy nhất', ngụ ý kho chung tránh được giai đoạn song song. Điều này mâu thuẫn với bài liền trước (hop-dong-giua-cac-doi), nơi keyTakeaways và quiz[4] dạy rằng thay đổi phá vỡ tương thích giữa hai đội nội bộ 'vẫn cần giai đoạn chạy song song', và mâu thuẫn với lập luận 'triển khai đồng thời... không có đường lui' (quy tắc 5 trong AGENTS.md). Hạ từ High xuống Medium: câu ở comparison chưa sai về mặt chữ, không có câu quiz nào chấm sai người học vì nó, và giới hạn này chỉ xuất hiện với API giữa dịch vụ chứ không với thư viện dùng chung. Lỗi thật là bài thiếu một câu nói rõ giới hạn đó, và lời giải của quiz[2] phát biểu quá mức.",
+    "bang_chung": "Đối chiếu nội bộ, không có nguồn web (đã hết lượt WebSearch, Medium chặn WebFetch 403): kho-ma-chung-hay-tach quiz[2].explanation 'có giai đoạn hai phiên bản cùng tồn tại. Với kho chung thì đó là một lần sửa duy nhất' so với practicePrompt.explanation 'vẫn triển khai hàng trăm dịch vụ độc lập theo lịch riêng' và hop-dong-giua-cac-doi keyTakeaways[3] 'vẫn cần giai đoạn song song, kể cả giữa hai đội cùng công ty'"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "giu-bao-lau-la-lau-lich-luu-tru-cho-tep-mot-phong",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải đúng là gọi đáp án theo vị trí ('Bốn cột đầu' = bộ cột của phương án 0), nhưng cơ chế người audit nêu thì sai: balanceLessonQuizzes là phép đổi chỗ tất định, slot đích = (lessonId + questionIndex) % 4 = (2714 + 2) % 4 = 0, tức đúng chỉ số correct sẵn có, nên ở trang bài học (LessonPageLayout render theo thứ tự cố định) lời giải khớp. Lỗi có thật qua một đường khác: app/api/stage-exam/route.ts và app/api/solo-boss/questions/route.ts lấy quiz bài học, xáo lại thứ tự phương án một cách ngẫu nhiên rồi trả về cùng explanation nguyên văn. Ở đó khoảng 3/4 số lần 'Bốn cột đầu' trỏ vào bộ cột sai (các cột kỹ thuật, các cột nhãn/vị trí, hoặc các cột dữ liệu cá nhân). Hạ từ High xuống Medium vì đường học chính hiển thị đúng; chỉ các bài thi/ôn tập có xáo trộn bị lệch, và việc chấm điểm vẫn đúng.",
+    "bang_chung": "lessons-data: id=2714, quiz[2].correct=0, options[0]='Loại tệp, mục đích giữ, người phụ trách, mốc xem lại'. lib/lesson-quiz-balance.js targetSlot=(lessonId+questionIndex)%slotCount -> (2714+2)%4=0 = correct, nên không đổi chỗ. app/api/stage-exam/route.ts dòng 184-191: 'const order = shuffle(q.options.map((_, i) => i))' ... 'explanation: q.explanation'. app/api/solo-boss/questions/route.ts dòng 53-60 làm tương tự."
+  },
+  {
+    "slug": "xoa-that-su-ban-sao-trong-thu-muc-email-va-thung-rac",
+    "where": "sections[5].steps[1].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bước 'Xoá phần của bạn' bảo xoá ở email đã gửi rồi chỉ dọn 'thùng rác của máy mình'. Không chỗ nào trong bài (thân bài, bảng feynman, list, keyTakeaways, quiz) nói rằng thư xoá khỏi hộp thư đi vào Thùng rác/Deleted Items của chính hộp thư, hay tệp xoá khỏi ổ đám mây cá nhân đi vào thùng rác của ổ đó; bảng feynman còn đặt 'Sọt rác' = 'Thùng rác của máy' như thể chỉ có một thùng rác. Người học làm đúng flow vẫn để bản đính kèm nằm trong Thùng rác Gmail tới 30 ngày. Bài có giảm nhẹ một phần: mục list ghi 'thùng rác chung của hệ thống' là việc IT, và bước 4 bảo hỏi IT phần còn lại, nên thùng rác ổ chung không hoàn toàn bị bỏ sót. Nhưng thùng rác hộp thư và ổ cá nhân là phần người học tự dọn được, đúng chỗ bài hứa dạy theo tiêu đề. Hạ xuống Medium: đây là thiếu sót có phạm vi hẹp trong một bài vốn đã nhấn mạnh 'xoá một nơi chỉ xoá nơi đó' và có bước hỏi IT, không phải một chỉ dẫn sai gây hại lớn.",
+    "bang_chung": "https://support.google.com/mail/answer/7401 - thư nằm trong Thùng rác; 'After 30 days: The message is permanently deleted.' Bài: sections[1].rows[1] = ['Sọt rác', 'Sọt dưới chân, chưa đổ', 'Thùng rác của máy, chưa dọn']; sections[4] chỉ nhắc 'thùng rác của máy' và 'thùng rác chung của hệ thống'; không có chuỗi nào nhắc thùng rác hộp thư hay thùng rác ổ đám mây."
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "slug": "vi-sao-trinh-duyet-khong-dung-cho",
+  "id": 229,
+  "unit": "L017-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "một chuỗi thao tác bất đồng bộ luôn chạy xong trước một hẹn giờ đặt không mili giây",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng với chuỗi promise đã có kết quả sẵn. Một chuỗi có chờ việc thật (fetch, hẹn giờ khác) thì phần sau chờ đó vào hàng đợi muộn hơn nhiều. Đã chạy: chuỗi async có await một hẹn giờ 5 ms in SAU setTimeout 0. Chữ \"luôn\" dạy một quy tắc sai về thứ tự chạy, đúng chủ đề bài.",
+      "nguon": null,
+      "de_xuat": "Viết \"các phần tiếp nối promise đã sẵn sàng chạy hết trước một hẹn giờ không mili giây đặt cùng lúc\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].concepts[2].def",
+      "quote": "Hàng vi tác vụ được vét sạch trước, rồi mới tới một mục của hàng tác vụ.",
+      "loai": "su-pham",
+      "vi_sao": "quiz[3] hỏi microtask/task nhưng thân bài chỉ có đúng câu này trong conceptTable, không nói cái gì vào hàng nào (promise.then vào vi tác vụ, setTimeout vào tác vụ - chỉ có trong lời giải quiz) và không có mã so thứ tự Promise với setTimeout.",
+      "nguon": null,
+      "de_xuat": "Làm giàu khối code sections[10]: thêm một setTimeout(…, 0) đặt trước Promise.then và ghi đầu ra để thấy vi tác vụ chạy trước; tiêu đề conceptTable \"Ba hệ quả\" sửa thành bốn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].task",
+      "quote": "vì nó đọc kết quả trước khi promise kịp trả về",
+      "loai": "ma",
+      "vi_sao": "Promise.resolve đã có kết quả ngay; lý do thật là hàm trong then chạy sau mã đồng bộ (gợi ý 1 nói đúng điều này). Task củng cố đúng hiểu nhầm \"chưa kịp về\" mà bài đang muốn sửa. Bài tập cũng dùng await, thứ chỉ được dạy ở bài 230.",
+      "nguon": null,
+      "de_xuat": "Viết \"vì hàm trong then chỉ chạy sau khi mã đồng bộ hiện tại xong, dù promise đã có kết quả\"; giới thiệu await một câu trong task.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.secondary",
+      "quote": "Sau đó thử cuộn trang trong lúc vòng lặp đang chạy. Cảm giác đơ đó chính là thứ người dùng gặp khi bạn viết mã chặn luồng chính.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chrome/Firefox cuộn trang trên luồng compositor riêng; trang không có trình nghe wheel/touch chặn thì thường vẫn cuộn được khi luồng chính bận. Người học làm theo có thể thấy trang vẫn cuộn và nghi ngờ cả bài. Bấm nút, chọn chữ, hoạt ảnh JS mới chắc chắn đơ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"thử bấm một nút hoặc chọn chữ\"; thêm một câu rằng trình duyệt hiện đại cuộn được trên luồng riêng nên cuộn không phải phép thử chắc chắn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vòng lặp sự kiện làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Bài có code và exercise về thứ tự chạy nhưng không câu quiz nào đưa mã cho người học đoán thứ tự in; câu dự đoán duy nhất (practicePrompt) viết bằng lời.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0] (câu định nghĩa) thành đoạn mã console.log / setTimeout 0 / Promise.then, hỏi thứ tự in.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Chỉ luồng phụ chuyên dụng mới thật sự chạy trên một luồng khác.",
+      "loai": "quiz",
+      "vi_sao": "Scenario cho kết thúc tốt với \"chia việc thành nhiều lô nhỏ, nhường luồng giữa các lô\", còn quiz[4] có nhiễu \"Chia phép tính thành nhiều hàm nhỏ rồi gọi chúng lần lượt\" mà lời giải không nói vì sao khác (không nhường luồng). Người vừa đi scenario dễ chọn nhiễu này và không hiểu vì sao sai; \"luồng phụ chuyên dụng\" cũng không gọi tên Web Worker dù scenario có.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào lời giải: chia lô chỉ đỡ đơ khi mỗi lô nhường luồng bằng setTimeout, gọi liền trong một vòng lặp thì vẫn chặn; gọi tên Web Worker.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].code",
+      "quote": "4. sau khi hàng đợi trống",
+      "loai": "ky-thuat",
+      "vi_sao": "await không chờ hàng đợi trống; nó xếp phần tiếp nối vào cuối hàng vi tác vụ, nên ở đây chạy sau dòng 3. Nhãn đúng cho ví dụ này nhưng gợi một quy tắc sai.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"4. await xếp phần còn lại vào sau việc 3\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].nodes.once.text",
+      "quote": "Trang không đơ, nhưng khách nhìn một ô trống mười giây",
+      "loai": "bien-tap",
+      "vi_sao": "Phép tính ban đầu mất ba giây; chia lô làm nó thành mười giây là con số không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Dùng \"vài giây\" hoặc nói chia lô làm tổng thời gian dài thêm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy qua AsyncFunction như public/runners/js-runner.js: in 1, 2, 3, 4 đúng thứ tự nhãn."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In \"Có 3 sản phẩm\"."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như dự kiến: \"Có 0 sản phẩm\"."
+    },
+    {
+      "where": "quiz[3].explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử: chuỗi async có await hẹn giờ 5 ms in sau setTimeout 0, trái với \"luôn chạy xong trước\"."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Sau đó thử cuộn trang trong lúc vòng lặp đang chạy. Cảm giác đơ đó chính là thứ người dùng gặp khi bạn viết mã chặn luồng chính. - trình duyệt hiện hành (2026-11) có cuộn được trên luồng compositor khi luồng chính bị chặn không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế được giải thích thành chuỗi nhân quả rõ (một luồng → giao việc ra ngoài → hàng đợi → vòng lặp sự kiện), flow đi từng bước một lời gọi fetch và scenario phân biệt đúng async với song song.",
+  "giong_van": "Câu ngắn, mạch \"Bài toán → Lời giải → Hiểu nhầm\" tự nhiên; \"vi tác vụ\" và \"luồng phụ chuyên dụng\" là thuật ngữ tự dịch, chỉ một chỗ có gốc Anh."
+}

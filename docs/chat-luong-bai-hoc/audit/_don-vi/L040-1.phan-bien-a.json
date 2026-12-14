@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "slo-cam-ket-do-tin-cay",
+    "where": "practicePrompt.options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Toàn bộ ngân sách 99,5%/30 ngày là 3,6 giờ (chính explanation ghi vậy); 5,4 giờ không ra từ phép 'quên trừ'. Phép tính trong ngoặc không sinh con số, vi phạm quy tắc 3. Đáp án được khoá (1,6 giờ) vẫn đúng và đây là practicePrompt (hình thành) nên không phải Critical.",
+    "bang_chung": "0,005*720=3,6; 3,6 ≠ 5,4. 5,4 = 0,0075*720, không ứng với nhầm lẫn nào được ghi."
+  },
+  {
+    "slug": "slo-cam-ket-do-tin-cay",
+    "where": "practicePrompt.options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "0,001*720=0,72 giờ; 0,72-2=-1,28 giờ, tức âm khoảng 1,3 giờ. 'Khoảng 1,5' lệch ~17%, không khớp phép nhầm được ghi; lỗi nhỏ hơn hai phương án kia vì cùng chiều và cùng bậc.",
+    "bang_chung": "0,72-2=-1,28 → ≈ -1,3, không phải -1,5."
+  },
+  {
+    "slug": "slo-cam-ket-do-tin-cay",
+    "where": "practicePrompt.options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nhầm 0,5% thành 5% cho 5%*720=36 giờ, trừ 2 giờ còn 34 giờ (hoặc 36 nếu quên trừ). 28 không ra từ phép nhầm được ghi.",
+    "bang_chung": "0,05*720=36; 36-2=34; 28 không khớp."
+  },
+  {
+    "slug": "slo-cam-ket-do-tin-cay",
+    "where": "sections[8].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài sli-slo-va-sla trong repo dạy SLO là mục tiêu nội bộ, SLA mới là hợp đồng có tiền phạt và SLO phải chặt hơn SLA. Callout gọi trượt SLO là 'vi phạm hợp đồng', lặp lại ở scenario node cam-ket-moi, mâu thuẫn bài lân cận (quy tắc 5). Không làm sai điểm quiz nên Medium.",
+    "bang_chung": "lib/lessons-data/sli-slo-va-sla.json diagram: 'SLO: mục tiêu nội bộ', 'SLA: hợp đồng với khách hàng, có tiền phạt'."
+  },
+  {
+    "slug": "slo-cam-ket-do-tin-cay",
+    "where": "quiz[1].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Tiêu đúng hết ngân sách mỗi kỳ mà không vượt nghĩa là đạt đúng SLO, và theo SRE ngân sách sinh ra để được tiêu; bài ngan-sach-loi còn dạy ngân sách không tiêu hết là dấu hiệu mục tiêu đặt quá thấp. Người hiểu bài bảo vệ được phương án nhiễu này; câu hỏi có hai đáp án biện hộ được. 'Tiêu sạch' nhập nhằng giữa đúng 100% và vượt.",
+    "bang_chung": "lib/lessons-data/ngan-sach-loi.json: 'Ngân sách còn nguyên nghĩa là mục tiêu đặt quá thấp'. Google SRE book ch.3 Embracing Risk (sre.google/sre-book/embracing-risk/): mục tiêu là tiêu ngân sách lỗi để đạt tốc độ tính năng."
+  },
+  {
+    "slug": "slo-cam-ket-do-tin-cay",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Uptime = 1 - phút hỏng/phút kỳ, ngân sách còn = (1-SLO)*kỳ - phút hỏng: cùng một tổng phút hỏng, nên ngân sách âm khi và chỉ khi uptime < SLO, bất kể dồn vào ít hay nhiều lần. Mệnh đề 'dồn vào ít lần nên nhìn không rõ' và explanation 'trung bình vs tích luỹ' dạy lý do sai; thân bài sections[3] còn nói ngược (sự cố lớn mới bị nhớ). Mệnh đề chính 'đã vi phạm cam kết' vẫn đúng nên đáp án khoá không chấm sai người hiểu bài: Medium, không High.",
+    "bang_chung": "SLO 99,95%, 40 phút hỏng/43.200: uptime 99,907% < 99,95%; ngân sách 21,6 - 40 = -18,4 phút. Chia 40 phút thành 10 lần 4 phút cho đúng cùng hai con số."
+  },
+  {
+    "slug": "slo-cam-ket-do-tin-cay",
+    "where": "quiz[4]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Grep cho 'gia cố' trong bài chỉ ra quiz[4] và keyTakeaways[3]; không section nào dạy khái niệm này. Explanation 'khoản chi một lần và một nghĩa vụ định kỳ' là khung tài chính. Phương án 'gia cố tiêu ngân sách lỗi, cam kết tạo thêm ngân sách lỗi' không phải sai lầm người học thật mắc (quy tắc 3).",
+    "bang_chung": "grep 'gia cố' slo-cam-ket-do-tin-cay.json: chỉ 6 chuỗi, tất cả trong quiz[4] và keyTakeaways[3]."
+  },
+  {
+    "slug": "case-doc-bao-cao-su-co",
+    "where": "quiz[4].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi 'Sai lầm hay gặp ... là gì?' không giới hạn. Chính bài coi bỏ qua dòng thời gian là sai: sections[6] 'Ưu tiên các bản tổng kết có dòng thời gian chi tiết theo phút', flow bước 1 'Dựng lại dòng thời gian', scenario chấm 'Đọc dòng thời gian' là đường tốt. Phương án nhiễu cũng là sai lầm đúng theo bài, nên câu có nhiều đáp án biện hộ được.",
+    "bang_chung": "sections[6].items[0], sections[8].steps[0].label, sections[7].nodes.start → layers."
+  },
+  {
+    "slug": "case-doc-bao-cao-su-co",
+    "where": "quiz[4].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Scenario node 'copy' chấm việc chờ sao chép danh sách khắc phục của công ty kia là kết cục xấu ('Danh sách khắc phục của họ nói về hệ thống của họ'). Áp dụng ngay mọi hành động khắc phục của họ là cùng sai lầm ấy, nên phương án nhiễu này cũng đúng theo bài; cùng một lỗi câu hỏi mơ hồ với options[0].",
+    "bang_chung": "sections[7].nodes.copy.ending = 'bad'."
+  },
+  {
+    "slug": "case-doc-bao-cao-su-co",
+    "where": "keyTakeaways[2]",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Medium",
+    "ly_do": "Không có dữ liệu trong bài hay nguồn được trích để chứng minh phát hiện thường dài hơn sửa; cũng không tự chứng minh được điều ngược lại mà không có tập dữ liệu sự cố. Rủi ro có thật: một khái quát không nguồn được dùng làm cơ sở chấm quiz[2] ('phần lớn tổng thời gian sự cố') với explanation 'Trong hầu hết bản tổng kết'. Nên viết mềm lại hoặc gắn với ví dụ cụ thể (40 phút so với 5 phút) thay vì quy luật.",
+    "bang_chung": "Ví dụ duy nhất trong bài là giả định (scenario: phát hiện 02:12→02:50, sửa 02:50→02:55); không có nguồn thống kê nào trong bài."
+  }
+]

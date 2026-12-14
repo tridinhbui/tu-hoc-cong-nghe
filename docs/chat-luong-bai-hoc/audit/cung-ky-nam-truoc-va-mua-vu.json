@@ -1,0 +1,127 @@
+{
+ "slug": "cung-ky-nam-truoc-va-mua-vu",
+ "id": 2666,
+ "unit": "L148-3",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 3,
+  "T3": 3,
+  "T4": 2,
+  "T5": 3,
+  "T6": 3
+ },
+ "total": 71.25,
+ "critical": false,
+ "findings": [
+  {
+   "where": "explanation",
+   "quote": "nên khác biệt còn lại mới nói lên điều gì đó về đội",
+   "loai": "ky-thuat",
+   "vi_sao": "So cùng kỳ chỉ khử được mùa vụ; chênh lệch còn lại vẫn trộn lạm phát/thay đổi giá bán, số ngày bán, mở thêm điểm bán, xu hướng chung của thị trường. Bài không nhắc giá cả hay xu hướng năm, nên người học dễ gán trọn chênh lệch cùng kỳ cho đội.",
+   "nguon": null,
+   "de_xuat": "Thêm vào list hoặc callout một câu: chênh cùng kỳ còn gồm thay đổi giá và xu hướng thị trường; so với mức tăng chung của ngành hoặc tách số lượng bán khỏi giá trước khi khen chê đội.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[2].text",
+   "quote": "Khoảnh khắc: tháng Tết tăng 50%",
+   "loai": "su-pham",
+   "vi_sao": "Cả bài chỉ có một heading, mọi khối từ flow tới scenario nằm dưới một nhãn tình huống; đọc riêng heading không ra dàn ý lập luận (vì sao tháng liền trước sai, cùng kỳ khử gì, khi nào cùng kỳ cũng hỏng).",
+   "nguon": null,
+   "de_xuat": "Thêm heading dạng mệnh đề, vd. 'Mùa vụ có mặt ở cả hai vế nên triệt tiêu' và 'Khi cùng kỳ cũng không đủ: lịch âm và năm bất thường' — đặt sau scenario hoặc trước các khối không phải thực hành.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[5].items[3]",
+   "quote": "Một năm trước chỉ là một mốc: đừng coi nó là chuẩn tuyệt đối.",
+   "loai": "bien-tap",
+   "vi_sao": "Khối list đứng liền khối comparison (hai khối liệt kê liền nhau không đoạn nối, vi phạm luật hình dạng 1), và ý cuối của list bị callout ngay sau lặp lại gần nguyên văn ('Một mốc vẫn chỉ là một mốc').",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph nối list và comparison; bỏ ý cuối của list vì callout đã nói kỹ hơn.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "keyTakeaways[0]",
+   "quote": "Mùa vụ làm mọi tháng cao điểm trông như thành tích.",
+   "loai": "bien-tap",
+   "vi_sao": "Lặp gần nguyên câu của whyItMatters ('mùa cao điểm nào cũng trông như thành tích'), và ý này còn xuất hiện ở lead, comparison, summary.commonMistake, closing.",
+   "nguon": null,
+   "de_xuat": "Viết lại takeaway thêm góc nhìn mới, vd. tháng sau mùa cao điểm cũng 'giảm' oan theo đúng cơ chế đó.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[0].options[3]",
+   "quote": "So sánh hai tháng liền nhau luôn cho kết quả sai trong mọi trường hợp và mọi ngành",
+   "loai": "quiz",
+   "vi_sao": "Phương án nhiễu tuyệt đối hoá ('luôn', 'mọi trường hợp và mọi ngành') nên bị loại ngay khi đọc, gần với nhiễu vô nghĩa của luật 4; nó cũng dài hơn hẳn ba phương án kia.",
+   "nguon": null,
+   "de_xuat": "Thay bằng một sai lầm thật, vd. 'Tháng liền trước có ít ngày bán hơn nên phải quy đổi theo ngày trước khi so'.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].explanation",
+   "quote": "Tháng liền trước và mức trung bình cả năm đều trộn mùa cao với mùa thấp.",
+   "loai": "bien-tap",
+   "vi_sao": "Tháng liền trước không 'trộn' mùa cao với mùa thấp; nó là một mùa khác. Chỉ trung bình cả năm mới trộn.",
+   "nguon": null,
+   "de_xuat": "Tách: 'Tháng liền trước thuộc mùa khác, còn trung bình cả năm trộn mùa cao với mùa thấp.'",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4]",
+   "quote": "Cửa hàng mới mở, chưa có dữ liệu năm ngoái. Nên viết gì trong báo cáo?",
+   "loai": "quiz",
+   "vi_sao": "Tình huống chưa có mốc cùng kỳ chỉ được nói ở keyTakeaways ('Chưa có mốc thì nói chưa có'); thân bài chỉ có một ý gần ('Mốc cùng kỳ chỉ dùng được khi năm ngoái bạn đã bán cùng loại hàng') mà không nói nên làm gì.",
+   "nguon": null,
+   "de_xuat": "Thêm một câu vào callout hoặc list về cách viết báo cáo khi chưa có mốc.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[8].nodes.s2.choices[1].label",
+   "quote": "nhắc Tết rơi lệch ngày",
+   "loai": "su-pham",
+   "vi_sao": "Tình huống không hề nêu Tết năm nay rơi lệch ngày so với năm ngoái, nên lựa chọn đúng chứa một lập luận không có căn cứ trong đề.",
+   "nguon": null,
+   "de_xuat": "Thêm vào s1 hoặc s2 chi tiết Tết năm nay muộn hơn, hoặc bỏ cụm này khỏi lựa chọn.",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [
+  {
+   "where": "quiz[2]",
+   "ket_qua": "khop",
+   "ghi_chu": "Bài không có khối mã. Tính lại bằng python3: (600-620)/620 = -3,2%; 20/620 = 3,2%; (600-400)/400 = 50%."
+  },
+  {
+   "where": "practicePrompt",
+   "ket_qua": "khop",
+   "ghi_chu": "(300-250)/250 = 20%; (300-100)/100 = 200%; 50/100 = 50%; 50/300 = 0,167 ≈ 0,17."
+  },
+  {
+   "where": "realWorldExample.description",
+   "ket_qua": "khop",
+   "ghi_chu": "600/400/620 nhất quán với câu mở đầu, quiz[2] và scenario."
+  }
+ ],
+ "cau_can_tra_nguon": [],
+ "mau_thuan_bai_khac": [],
+ "diem_manh": "Một bộ số 600/400/620 chạy nhất quán từ câu mở đầu, quiz, realWorldExample tới scenario, và phương án nhiễu số mang đúng phép tính sinh ra chúng.",
+ "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng mạch chỉ có một heading và ý 'mùa vụ làm tháng cao điểm trông như thành tích' lặp ở năm sáu trường."
+}

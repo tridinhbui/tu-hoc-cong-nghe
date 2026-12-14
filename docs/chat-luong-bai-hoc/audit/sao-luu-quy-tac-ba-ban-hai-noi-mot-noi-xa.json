@@ -1,0 +1,108 @@
+{
+  "slug": "sao-luu-quy-tac-ba-ban-hai-noi-mot-noi-xa",
+  "id": 2735,
+  "unit": "L155-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 71.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].caption",
+      "quote": "Đường cho thấy số ngày làm việc tối đa bạn phải làm lại nếu máy hỏng ngay trước lần sao lưu tiếp theo.",
+      "loai": "ky-thuat",
+      "vi_sao": "Biểu thức x * d / 7 là số ngày làm việc trung bình theo tỷ lệ, không phải tối đa. Tính lại với tuần 5 ngày làm việc: cách 1 ngày thì tối đa mất 1 ngày (biểu đồ 0,71), cách 3 ngày tối đa 3 (biểu đồ 2,14), cách 30 ngày tối đa 22 (biểu đồ 21,43). Nhãn \"tối đa\" đi ngược với keyTakeaways \"cách nhau bao lâu thì tối đa mất bấy nhiêu\".",
+      "nguon": null,
+      "de_xuat": "Đổi chữ \"tối đa\" thành \"trung bình khoảng\", hoặc đổi trục y thành số ngày có thể mất ở trường hợp xấu nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].steps[1].detail",
+      "quote": "Ổ rời hoặc một thư mục tự đồng bộ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngay sau callout \"Đồng bộ không phải sao lưu\", flow lại cho thư mục tự đồng bộ làm bản sao lưu thứ hai; feynman cũng ghi \"Ổ rời hoặc thư mục đồng bộ\" cho bản dự phòng gần. Người học nhận hai lời khuyên ngược nhau.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ: thư mục đồng bộ chỉ tính là một bản khi công cụ giữ phiên bản cũ; không thì dùng ổ rời.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "dính phần mềm đòi tiền chuộc",
+      "loai": "su-pham",
+      "vi_sao": "Bài nêu phần mềm đòi tiền chuộc là một lý do sao lưu nhưng không dạy điều quyết định với nó: ổ rời cắm thường trực cũng bị mã hoá theo, nên cần một bản ngắt kết nối sau khi chép. Thiếu sai lầm thường gặp quan trọng nhất của đúng mối nguy bài nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout đồng bộ: rút ổ rời ra sau khi chép, vì ổ còn cắm thì bị mã hoá cùng máy.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba bản, hai loại nơi, một nơi xa",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; phần đồng bộ khác sao lưu, khoảng cách sao lưu và việc thử mở lại không có heading nào dẫn, nên dàn ý lập luận không đọc ra được từ heading.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước callout (vd. \"Đồng bộ chép cả lỗi của bạn sang nơi kia\") và trước chart.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "bảy ngày đếm cả hai ngày cuối tuần bạn chưa làm",
+      "loai": "quiz",
+      "vi_sao": "Từ Chủ nhật tới tối thứ Sáu không chứa ngày thứ Bảy nào; sai lầm thật của phương án bảy ngày là nhầm khoảng cách sao lưu (một tuần) với thời gian đã trôi kể từ lần sao lưu, không phải đếm thêm cuối tuần.",
+      "nguon": null,
+      "de_xuat": "Viết \"bảy ngày là lấy cả khoảng cách giữa hai lần sao lưu, trong khi máy hỏng trước lần sau hai ngày\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "một chiếc để ở nơi làm việc",
+      "loai": "bien-tap",
+      "vi_sao": "Phần intro đặt chiếc chìa thứ hai ở nơi làm việc, còn bảng ngay dưới đặt nó \"trong ngăn kéo\" và gọi là bản dự phòng gần.",
+      "nguon": null,
+      "de_xuat": "Cho intro khớp bảng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Tình huống minh hoạ: một kế toán",
+      "loai": "bien-tap",
+      "vi_sao": "Mô tả lặp lại nhãn \"Tình huống minh hoạ\" đã có ở trường company, rồi cuối đoạn lại nói thêm lần nữa là giả định.",
+      "nguon": null,
+      "de_xuat": "Bỏ tiền tố trong description.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] chart.series[0].expr",
+      "ket_qua": "lech",
+      "ghi_chu": "Không có khối code/exercise. Tính lại x*d/7 bằng python3 và so với số ngày làm việc mất tối đa (duyệt mọi ngày bắt đầu, tuần 5 ngày): x=1→0,71 vs 1; x=3→2,14 vs 3; x=7→5 vs 5; x=30→21,43 vs 22. Không NaN/Infinity ở hai đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Thư mục tự đồng bộ giữ hai nơi giống hệt nhau. Nếu bạn xoá nhầm một tệp, hoặc phần mềm xấu mã hoá cả thư mục, sự thay đổi chạy sang nơi kia luôn. — OneDrive, Google Drive, Dropbox hiện (2026-11) đều có thùng rác và lịch sử phiên bản trong một số ngày; nên nói rõ giới hạn đó thay vì để người học nghĩ đồng bộ không cứu được gì."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài giải thích được vì sao 3-2-1 đúng (một sự cố chỉ lấy được một nơi) và vì sao đồng bộ không phải sao lưu, rồi cho người học tự tính số ngày mất trong quiz.",
+  "giong_van": "Mở bằng một tình huống có thật cảm giác, câu rõ và tự nhiên; thiếu heading nên mạch bài dựa vào các khối hơn là vào lời dẫn."
+}

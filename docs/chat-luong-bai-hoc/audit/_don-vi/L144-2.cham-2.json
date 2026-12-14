@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "du-an-nho-don-mot-tep-khach-hang-thanh-bang-dung-duoc",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+    "total": 63.75,
+    "critical": false,
+    "ly_do_chinh": "Không có lỗi Critical. Có ba chỗ lệch nhỏ: quiz[1] nói 'Mỗi lượt giảm hơn một nửa' trong khi 120→60 giảm đúng một nửa; flow và aiLab dặn 'không xoá dòng' nhưng scenario lại xoá 40 dòng; và distractor quiz[2] 'Xoá một dòng vì cùng tên và cùng số điện thoại' trùng với nhánh good của scenario. Phần dạy cơ chế chỉ có một paragraph ba câu và một heading dạng nhãn, list lặp lại flow và phản hồi aiLab, chart mô hình giảm theo tỷ lệ cố định không khớp với cách dọn mỗi lượt một loại lỗi, và vài distractor là người rơm ('Thêm 30 dòng trống', 'máy tính bắt buộc phải có bản ghi')."
+  }
+]

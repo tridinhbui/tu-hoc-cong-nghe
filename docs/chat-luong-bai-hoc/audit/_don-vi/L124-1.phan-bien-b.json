@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "email-hoa-don-tu-luu-vao-thu-muc",
+    "where": "quiz[0].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Chính bài này tự định nghĩa 'điều xảy ra trước' là việc email về, tách riêng khỏi 'cách nhận ra' (người gửi, tệp). Bảng feynman ghi đúng nguyên văn: 'Điều xảy ra trước' = 'Có email mới về hộp thư', gần như trùng nhiễu index 2. Câu hỏi lại dùng đúng cụm '(điều xảy ra trước)' trong ngoặc, nên người hiểu thân bài có cơ sở chọn nhiễu ấy và bị chấm sai. Nhưng bài cũng tự mâu thuẫn theo chiều kia: practicePrompt gọi 'email từ A kèm PDF' là 'sự kiện', và công cụ thật (Power Automate) cho phép đặt bộ lọc ngay trong trigger. Vì vậy đáp án được chọn vẫn bảo vệ được. Lỗi có thật ở chỗ câu có hai đáp án bảo vệ được và mâu thuẫn với định nghĩa của chính bài. Tôi hạ xuống Medium vì đáp án được chọn không sai về thực tế, chỉ là câu hỏi mơ hồ.",
+    "bang_chung": "sections[1].rows[0] = ['Điều xảy ra trước','Có bưu phẩm tới cổng','Có email mới về hộp thư']; sections[3]: 'một điều xảy ra (email về), một cách nhận ra (đúng người gửi, có tệp)... điều xảy ra trước gọi là kích hoạt'; practicePrompt.explanation: 'sự kiện (email từ A kèm PDF)'. https://learn.microsoft.com/en-us/connectors/office365/ : trigger 'When a new email arrives (V3)' có tham số Include Attachments và bộ lọc To/CC."
+  },
+  {
+    "slug": "ke-viec-lap-lai-tuan-truoc-cua-ban",
+    "where": "quiz[2].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là không khối nào trong sections nói tới công dựng hay thời gian hoàn vốn. explanation, keyTakeaways, summary và diagram cũng không có. Chỉ whyItMatters nhắc tới 'giờ dựng'. Tuy vậy câu hỏi tự chứa đủ dữ kiện (240 phút công dựng, 15 lần × 2 phút). Bước đã được dạy là phút tiết kiệm mỗi tuần (= 30). Bước còn lại chỉ là phép chia 240 ÷ 30 = 8, suy ra được bằng lẽ thường. Đáp án và các nhiễu đều tính đúng. Thiếu hụt có thật nhưng nhỏ, không phải High.",
+    "bang_chung": "Đếm trong json.dumps(sections): 'dựng'=0, 'hoàn vốn'=0, 'bù'=0; chỉ whyItMatters chứa 'dựng'. Phép tính: 15×2=30 phút/tuần; 240÷30=8 tuần (khớp key index 3)."
+  },
+  {
+    "slug": "kich-hoat-la-cai-gi-xay-ra-truoc",
+    "where": "sections[7].nodes.both.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Theo nút 'both', nguyên nhân là biểu mẫu bị gửi hai lần, tức bảng có hai dòng lịch hẹn. Luồng nhắc chạy theo giờ (5 giờ chiều) và duyệt các lịch của ngày mai. Lúc đó cột 'đã nhắc' của cả hai dòng đều trống, nên mỗi dòng vẫn sinh một email. Nút 'good' ('khách được nhắc đúng một lần') vì thế không theo sau được từ cách sửa này. Cờ theo dòng chỉ chặn được việc chạy lại trên cùng một dòng, ví dụ khi retry. Đó cũng chính là cách aiLab trong cùng bài dùng nó: 'đánh dấu đơn đã xác nhận' khi công cụ chạy lại. Muốn sửa đúng nguyên nhân thì phải khử trùng theo khoá (khách + giờ hẹn) hoặc chặn ở biểu mẫu. Đây là khối thực hành dạng hình thành, không phải quiz chấm điểm, nên tôi hạ xuống Medium.",
+    "bang_chung": "Mô phỏng: rows=[{khach:X,gio:T,da_nhac:''},{khach:X,gio:T,da_nhac:''}]; vòng lặp 5pm: dòng1 trống→gửi, đánh dấu dòng1; dòng2 trống→gửi ⇒ 2 email. sections[6].segments[3].error: 'cần có cách tránh gửi trùng, ví dụ đánh dấu đơn đã xác nhận' (bối cảnh chạy lại khi lỗi)."
+  }
+]

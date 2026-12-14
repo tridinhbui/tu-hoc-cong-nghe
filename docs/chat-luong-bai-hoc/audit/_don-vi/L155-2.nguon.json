@@ -1,0 +1,36 @@
+{
+  "unit": "L155-2",
+  "claims": [
+    {
+      "slug": "sao-luu-quy-tac-ba-ban-hai-noi-mot-noi-xa",
+      "where": "sections[3] (callout 'Đồng bộ không phải sao lưu').text",
+      "quote": "Thư mục tự đồng bộ giữ hai nơi giống hệt nhau. Nếu bạn xoá nhầm một tệp, hoặc phần mềm xấu mã hoá cả thư mục, sự thay đổi chạy sang nơi kia luôn.",
+      "claim": "Đồng bộ đẩy việc xoá nhầm / mã hoá bởi phần mềm xấu sang nơi kia.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.microsoft.com/en-us/office/restore-deleted-files-or-folders-in-onedrive-949ada80-0026-4db3-a953-c99083e6a84f", "trich": "For personal accounts, you can restore files or folders deleted within the last 30 days."},
+        {"url": "https://support.microsoft.com/en-us/office/restore-your-onedrive-fa231298-759d-41cf-bcd0-25ac53eb8a15", "trich": "restore your entire OneDrive to an earlier date within the last 30 days"},
+        {"url": "https://support.google.com/drive/answer/2405957", "trich": "Files remain in Trash for 30 days, then they're deleted forever."},
+        {"url": "https://support.google.com/drive/answer/2409045", "trich": "A version might be permanently deleted after 30 days or if there are 100 newer versions."},
+        {"url": "https://help.dropbox.com/delete-restore/version-history-overview", "trich": "Dropbox Basic, Plus, and Family customers have 30 days."}
+      ],
+      "de_xuat": "Giữ ý chính, thêm một câu về giới hạn: 'Các kho phổ biến (OneDrive, Google Drive, Dropbox) thường có thùng rác và lịch sử phiên bản, nhưng chỉ trong khoảng 30 ngày ở gói thường; quá hạn đó, hoặc nếu bạn phát hiện muộn, bản cũ mất hẳn.' Câu 'hỏi IT hoặc đọc trợ giúp của công cụ' đã có sẵn nên giữ.",
+      "ghi_chu": "Cơ chế được mô tả đúng: đồng bộ phản chiếu thay đổi, kể cả xoá và mã hoá. Câu này chưa đủ chứ không sai: cả ba dịch vụ đều cho khôi phục trong 30 ngày ở gói thường. Dropbox có 180 hoặc 365 ngày ở gói doanh nghiệp. 'Restore your OneDrive' (cả kho, có nhắc ransomware) cần Microsoft 365 trả phí. Kiểm ngày 2026-11-30 bằng cách mở trực tiếp trang trợ giúp; công cụ WebSearch đã hết lượt."
+    },
+    {
+      "slug": "sao-luu-quy-tac-ba-ban-hai-noi-mot-noi-xa",
+      "where": "keyTakeaways[1]",
+      "quote": "Đồng bộ không phải sao lưu: xoá nhầm là mất ở cả hai nơi.",
+      "claim": "Với thư mục đồng bộ, xoá nhầm thì tệp mất ở cả hai nơi.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.microsoft.com/en-us/office/restore-deleted-files-or-folders-in-onedrive-949ada80-0026-4db3-a953-c99083e6a84f", "trich": "you can restore files or folders deleted within the last 30 days"},
+        {"url": "https://support.google.com/drive/answer/2405957", "trich": "Files remain in Trash for 30 days"}
+      ],
+      "de_xuat": "Đổi thành: 'Đồng bộ không phải sao lưu: xoá nhầm sẽ bị xoá ở cả hai nơi, và thùng rác của kho chỉ giữ lại trong một thời gian ngắn.'",
+      "ghi_chu": "Câu này nói quá: tệp bị xoá ở cả hai nơi, nhưng ở các dịch vụ lớn nó chưa mất ngay mà nằm trong thùng rác 30 ngày. Người học tin câu này có thể bỏ qua việc khôi phục từ thùng rác. Quiz câu 3 ('Không hẳn...') và lời giải của nó vẫn ổn vì đã có chữ rào đón."
+    }
+  ]
+}

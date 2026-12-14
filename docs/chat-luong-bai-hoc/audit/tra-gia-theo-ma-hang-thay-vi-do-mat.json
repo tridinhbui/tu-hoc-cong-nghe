@@ -1,0 +1,97 @@
+{
+  "slug": "tra-gia-theo-ma-hang-thay-vi-do-mat",
+  "id": 2625,
+  "unit": "L144-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 3, "T3": 2, "T4": 3, "T5": 3, "T6": 3},
+  "total": 70,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].text",
+      "quote": "Nếu bạn đọc được bốn câu đó trong công thức thì bạn đã hiểu nó.",
+      "loai": "su-pham",
+      "vi_sao": "Mục tiêu của bài là đọc được công thức AI viết, nhưng cả bài không có một công thức thật nào (VLOOKUP/XLOOKUP/INDEX-MATCH) để đọc; cả phản hồi tốt của aiLab cũng chỉ tả công thức bằng lời. Người học không được thấy bốn đối số nằm ở đâu, nên không kiểm được công thức AI đưa.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code text với =XLOOKUP(A2;Giá!A:A;Giá!C:C) và =VLOOKUP(A2;Giá!A:C;3;FALSE), chú thích từng đối số khớp với bốn câu hỏi; thêm một câu quiz đọc công thức.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Chọn khớp gần đúng cho mã hàng, nên ra giá của hàng khác mà không có lỗi nào báo.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài không nói sai lầm thường gặp nhất dẫn tới khớp gần đúng: VLOOKUP bỏ trống đối số thứ tư thì mặc định là khớp gần đúng (TRUE), còn XLOOKUP mặc định khớp chính xác. Người học 'yêu cầu khớp chính xác' nhưng không biết nhìn chỗ nào trong công thức để thấy nó.",
+      "nguon": null,
+      "de_xuat": "Một câu trong sections[6] hoặc callout: 'VLOOKUP thiếu đối số cuối là khớp gần đúng; luôn thấy FALSE hoặc 0 ở cuối'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].nodes.s2.text",
+      "quote": "Hai dòng khớp, dòng thứ ba ra giá của mã SP-10 trong khi đơn ghi SP-1.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khớp gần đúng trên bảng đã sắp xếp trả về mã lớn nhất ≤ mã cần tìm; 'SP-10' xếp sau 'SP-1' nên không thể được trả về cho SP-1 (đã thử: bảng [SP-0417, SP-0999, SP-10, SP-2] trả SP-0999). Tình huống chỉ xảy ra khi bảng giá chưa sắp xếp — điều bài không dạy, nên cơ chế vì sao khớp gần đúng lấy nhầm hàng chỉ được nêu chứ không giải thích. bad_ignore cũng khái quát quá: mã có thật trong bảng đã sắp xếp vẫn ra đúng giá.",
+      "nguon": null,
+      "de_xuat": "Nêu cơ chế: khớp gần đúng giả định cột mã đã sắp xếp tăng dần và lấy dòng cuối cùng ≤ mã; bảng chưa sắp thì kết quả không đoán được. Sửa ví dụ cho khớp cơ chế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Cách duy nhất để biết là chọn ba dòng có giá bạn tự biết chắc rồi so từng dòng",
+      "loai": "ky-thuat",
+      "vi_sao": "Kiểm ba dòng bắt được lỗi lệch cột (mọi dòng sai) nhưng gần như không bắt được lỗi khớp gần đúng ở vài mã thiếu: với 2 dòng thiếu trong 300, ba dòng ngẫu nhiên chạm trúng chỉ khoảng 2%. 'Cách duy nhất' là nói quá — khớp chính xác rồi đếm #N/A, hoặc trả về thêm cột mã tìm được để so, mới là phép kiểm đủ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'ba dòng bắt lỗi lệch cột; để bắt mã thiếu, dùng khớp chính xác và đếm ô #N/A'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].nodes.bad_trust.text",
+      "quote": "Công thức đã lấy nhầm cột đơn giá cũ ở bảng giá.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai nhánh của cùng một scenario dựa trên hai sự thật khác nhau: nhánh này là lệch cột, nhánh s2 lại cho hai dòng khớp đúng (tức cột đúng) và lỗi là khớp gần đúng.",
+      "nguon": null,
+      "de_xuat": "Cho bad_trust cùng nguyên nhân khớp gần đúng, hoặc nói rõ trong s1 tệp có cả hai lỗi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Kiểm ba dòng bằng mắt trước khi kéo công thức xuống hết.",
+      "loai": "bien-tap",
+      "vi_sao": "'Kiểm ba dòng' lặp ở diagram, flow, callout, list, summary.formula, aiLab, scenario và keyTakeaways; whyItMatters và lead mở cùng một cảnh 'Sáng thứ Hai … 300 dòng'. Lặp ý thay vì thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ở flow và callout; các trường sau thêm ý mới (vì sao ba dòng chưa đủ, đếm #N/A).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Chỉ tổng số đơn, vì công thức dùng nó để chia đều giá cho các hàng trong bảng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (luật 3), cùng loại với 'Mật khẩu tệp và đường dẫn thư mục, để nó mở trực tiếp bảng của bạn' ở quiz[4] — bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: 'Mã cần tìm và cột giá; kiểu khớp để mặc định là được'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[2]", "ket_qua": "khop", "ghi_chu": "300 × 20 = 6.000 giây ÷ 60 = 100 phút; 100 ÷ 60 ≈ 1,7; 300 ÷ 60 = 5 — mọi phép tính trong phương án nhiễu ra đúng con số ghi bên cạnh."},
+    {"where": "sections[4] chart.series", "ket_qua": "khop", "ghi_chu": "x*secs/60 tại x=300, secs=20 ra 100 phút, khớp quiz[2]; cả hai biểu thức hữu hạn ở mọi đầu thanh trượt."},
+    {"where": "sections[12].nodes.s2.text", "ket_qua": "lech", "ghi_chu": "Mô phỏng khớp gần đúng (bisect) trên cột mã đã sắp xếp: SP-1 trả về SP-0999, không thể ra SP-10."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Rút công thức tra cứu về bốn câu hỏi độc lập với hàm (tìm gì, tìm ở đâu, lấy gì về, khớp kiểu nào) và dạy đúng rằng khớp gần đúng sai lặng lẽ còn #N/A là tín hiệu cần tra, không phải để che.",
+  "giong_van": "Heading là mệnh đề nối nhau, câu ngắn và tự nhiên, thuật ngữ hàm giữ nguyên; điểm yếu là lặp 'kiểm ba dòng' khắp các trường và không cho người học thấy một công thức thật."
+}

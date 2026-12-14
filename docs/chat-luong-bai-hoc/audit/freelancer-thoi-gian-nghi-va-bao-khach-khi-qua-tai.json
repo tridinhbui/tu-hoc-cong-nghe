@@ -1,0 +1,117 @@
+{
+  "slug": "freelancer-thoi-gian-nghi-va-bao-khach-khi-qua-tai",
+  "id": 2237,
+  "unit": "L105-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Tính đúng giúp bạn hứa ngày mới mà làm được",
+      "loai": "su-pham",
+      "vi_sao": "Câu hỏi \"Sớm nhất giao sau mấy ngày\" đúng là 2, nhưng lời giải biến con số sớm nhất thành ngày để hứa, và gọi việc cộng thêm một ngày là \"tự cộng\" sai - trái với chính bài: openingOptions[2] và quiz[1].options[3] phạt việc hứa \"ngày mới sớm nhất\", còn bài dạy hứa ngày \"chắc chắn làm được\" sau khi kiểm lịch. Người hiểu bài có thể bảo vệ \"3 ngày\" như ngày nên hứa.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: \"2 ngày là sớm nhất trên giấy; ngày hứa với khách còn phải khớp lịch thật, nên có thể muộn hơn.\" và đổi nhãn nhiễu \"+1\" thành một lỗi tính thật (vd. cộng dồn sai giờ đã làm).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Bước 1: viết lý do thật trong một câu, không thêm chi tiết bịa.",
+      "loai": "bien-tap",
+      "vi_sao": "List \"Bước 1-3\" đứng ngay sau flow 5 bước cùng chủ đề, đánh số lại khác flow (Bước 3 của list là bước 3 \"Kiểm ngày mới\" của flow, Bước 1-2 là chi tiết của bước 2), lặp ý và gây rối thứ tự.",
+      "nguon": null,
+      "de_xuat": "Gộp ba ý vào detail của flow bước 2-3, hoặc đổi list thành đoạn nối nói vì sao ngày phải do bạn điền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "AI soạn tin báo khách với ngày mới là thứ Hai. Lịch của bạn thứ Hai đã kín. Bạn làm gì?",
+      "loai": "bien-tap",
+      "vi_sao": "practicePrompt chép lại đúng tình huống scenario nút s2 (\"ngày mới ghi là thứ Hai. Lịch của bạn thứ Hai kín\") cùng hai lựa chọn; câu mở đầu và quiz[1] cũng hỏi cùng một ý \"tin báo gồm gì\". Người học gặp cùng một quyết định ba lần.",
+      "nguon": null,
+      "de_xuat": "Đổi practicePrompt sang tình huống khác bài chưa hỏi, vd. khách không chọn phương án nào và hỏi lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nhiều freelancer im lặng vì ngại khách phật ý, rồi báo vào phút chót.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ dạy phản ứng khi đã trễ; slug nói \"thoi-gian-nghi\" nhưng không có gì về vì sao quá tải xảy ra (ước lượng giờ lạc quan, nhận việc chồng) hay giữ thời gian đệm/nghỉ để phòng. Cơ chế \"vì sao báo sớm giữ uy tín\" chỉ được nêu, không giải thích từng bước.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau paragraph này: ước lượng thường hụt bao nhiêu, và cách giữ một khoảng đệm trong lịch tuần để lần sau khỏi phải báo lùi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: sợ nói nên nói muộn",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; flow, list, aiLab, callout, scenario nối tiếp không có heading, đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (\"Ngày mới do lịch quyết định, không do AI\") và trước callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "18 ngày (= 6 × 3)",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu 18 ngày cho việc thiếu 6 giờ bị loại ngay, câu tính toán còn ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng lỗi thật, vd. \"4 ngày (= 6 ÷ 3 × 2, tính nhầm cả giờ đã làm)\" hoặc lỗi tính ngày làm việc qua cuối tuần.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[2].text",
+      "quote": "Chào chị Hoa, do một vấn đề kỹ thuật",
+      "loai": "bien-tap",
+      "vi_sao": "Khách là công ty \"Hoa Sen\" nhưng phản hồi AI gọi \"chị Hoa\"; ghi chú chỉ nêu lý do và ngày bịa, bỏ sót lỗi gọi sai tên - đúng loại lỗi người học nên được dạy soát.",
+      "nguon": null,
+      "de_xuat": "Thêm vào ghi chú: \"và gọi nhầm tên công ty thành tên người\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Điều làm mất khách không phải việc trễ mà là báo trễ vào phút chót",
+      "loai": "bien-tap",
+      "vi_sao": "Khẳng định tuyệt đối; trễ nhiều lần vẫn làm mất khách dù báo sớm.",
+      "nguon": null,
+      "de_xuat": "Viết \"thường không phải việc trễ một lần mà là...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 6÷3=2, 6÷6=1, 6÷3+1=3, 6×3=18; đáp án 2 đúng, phép tính trong nhiễu khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab lắp prompt bắt người học để trống ngày mới và tự điền sau khi kiểm lịch, gắn trực tiếp với lỗi AI tự hứa ngày.",
+  "giong_van": "Câu ngắn, giọng nói chuyện, ví dụ hoãn chuyến xe hợp; một heading duy nhất và list lặp flow làm bài giống mục lục."
+}

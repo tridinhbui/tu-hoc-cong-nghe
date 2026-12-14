@@ -1,0 +1,106 @@
+{
+  "slug": "mini-ban-so-sanh-khu-vuc-gui-khach",
+  "id": 2129,
+  "unit": "L094-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Khối 1: giá rao, diện tích và giá mỗi m² của từng khu vực, ghi loại diện tích.",
+      "loai": "su-pham",
+      "vi_sao": "Khối list chép lại đúng bốn khối mà paragraph ngay trước (sections[3]) vừa kể theo cùng thứ tự; hai khối liền nhau nói một ý, không khối nào giải thích vì sao thứ tự đó là thứ tự khách đọc hay vì sao thiếu một khối thì trang bị hiểu lầm.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list thành paragraph nói cơ chế: mỗi khối trả lời câu hỏi nào của khách và thiếu nó thì khách hiểu lầm ra sao (vd. giá rao bị đọc thành giá bán).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một trang, bốn khối",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, và đó là nhãn chứ không phải mệnh đề; đọc riêng heading không ra dàn ý lập luận. Phần trực giác nằm trong feynman (sections[1]) vốn bị gập vào 'Học sâu hơn', nên phần lớn người học đi thẳng từ lead vào danh sách bốn khối.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề dẫn lập luận, ví dụ 'Mỗi khối trả lời trước một câu khách sẽ hỏi'; đưa một câu trực giác (tờ thực đơn) vào lead hoặc paragraph vì feynman bị gập.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Trang một trang không cần đẹp cầu kỳ; nó cần đủ bốn khối theo thứ tự khách sẽ đọc.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là mini-dự án dựng một trang gửi khách nhưng bài không cho thấy một trang mẫu nào: không có bảng số minh hoạ với dòng nguồn/ngày/loại diện tích, không có câu chú thích ước tính hoàn chỉnh. Người học được dặn phải có gì mà không thấy thành phẩm trông ra sao.",
+      "nguon": null,
+      "de_xuat": "Làm giàu trong khối: thêm vào paragraph (hoặc thay list bằng một code language text) một trang mẫu ngắn với hai khu vực, số minh hoạ ghi rõ là minh hoạ, dòng 'giá rao, ghi ngày ...', loại diện tích và câu ước tính khoản vay đủ ba vế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Ai nên quyết định phường nào hợp với khách?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections) không dạy ý 'khách là người quyết định'; ý này chỉ có ở keyTakeaways[3] và một câu trong explanation của câu mở đầu (và ở bài 6 của chặng). Câu hỏi cũng dễ tới mức nhiễu bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào comparison hoặc paragraph: trang cho thấy khác nhau ở đâu, còn trọng số (giá, đi làm, trường học) là của khách; hoặc thay câu này bằng câu chẩn đoán về một trang cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Ngày thu thập, loại giá và dòng nhắc mọi khoản ước tính cần xác nhận với người có chuyên môn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 92 ký tự bên cạnh ba nhiễu 31-50 ký tự, và cả ba nhiễu ('chốt cọc ngay', 'chính xác tuyệt đối', 'danh sách các căn khách nên mua') là phương án bị loại ngay; câu đoán được bằng độ dài. Câu mở đầu cũng có đáp án đúng dài nhất (82 so với 60-73).",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là sai lầm thật của người môi giới, ví dụ 'Ngày thu thập và một câu tóm tắt phường nào rẻ hơn mỗi m²' hoặc 'Danh sách nguồn tin đăng nhưng không ghi ngày', đưa độ dài về cùng dải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Ghi con số thật tròn trịa và đơn giản, không kèm điều kiện gì để khách dễ nhớ và dễ truyền đạt",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu được kéo dài bằng cụm đệm không mang sai lầm ('để khách dễ nhớ và dễ truyền đạt'); cùng kiểu ở quiz[2].options[2] ('để câu rõ ràng và khách dễ hiểu hơn nhiều') và quiz[3].options[1] ('nhìn đều và đẹp mắt'). Độ dài thừa đến từ đệm chứ không từ lập luận sai, và quiz[2].options[2] ('chắc chắn tăng') gần như phương án vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Thay cụm đệm bằng lý lẽ sai mà người học thật hay dùng, ví dụ 'Ghi một con số làm tròn theo lãi ưu đãi năm đầu, vì đó là số ngân hàng quảng cáo'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Ước tính luôn ghi 'ước tính' và có nơi hỏi số chính thức.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng keyTakeaways[1] ('Số liệu ước tính luôn có giả định và nơi hỏi số chính thức.'); summary.keyIdea, keyTakeaways[0] và feynman.oneLiner cũng là cùng một câu 'số từ đâu, ngày nào, đo theo cái gì'. Closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, ví dụ: trang tốt không làm khách tin bạn hơn mà làm khách hỏi đúng câu hơn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[1][1]",
+      "quote": "Chưa gồm thuế phục vụ",
+      "loai": "ky-thuat",
+      "vi_sao": "'Thuế phục vụ' không phải khoản thuế có thật; thực đơn ở Việt Nam ghi 'chưa gồm VAT' hoặc 'chưa gồm phí phục vụ'. Chỉ là phép so sánh nên không làm sai nội dung chính, nhưng lặp lại ở feynman.intro.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Chưa gồm VAT và phí phục vụ' ở cả rows[1][1] và intro.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise và không câu hỏi nào chứa mã; không có gì để chạy."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài ghép đúng và nhất quán các mảnh của bài 6-9 (giá rao, ước tính đủ ba vế, nhân ngược, gạch câu hứa) thành một quy trình gắn sát việc thật của người môi giới, có bước nhờ đồng nghiệp đọc thử.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng nói chuyện với đồng nghiệp; điểm yếu là thân bài gần như toàn danh sách (paragraph rồi list cùng ý, flow, comparison) với một heading nhãn duy nhất."
+}

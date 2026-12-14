@@ -1,0 +1,132 @@
+{
+  "slug": "sap-xep-co-ban-va-vi-sao-cham",
+  "id": 253,
+  "unit": "L020-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Nhóm nhanh hơn thắng vì chúng nhớ: sau khi biết A nhỏ hơn B, chúng không hỏi lại.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nguyên nhân chung mà bài dựng cả phần đầu (callout, heading 'Ba thuật toán, một nguyên nhân chung', diagram[3], keyTakeaways[0], summary.keyIdea, câu mở đầu) sai với sắp xếp chèn. Đã chạy trên 2.000 phần tử ngẫu nhiên: sắp xếp chèn làm 1.009.657 phép so mà số lần hỏi lại một cặp đã hỏi là 0, trong khi chọn và nổi bọt hỏi lại khoảng một triệu lần. Sắp xếp chèn còn giữ phần đã xếp - chính là thông tin đã biết. Nó bậc hai vì mỗi phép dời chỉ sửa đúng một nghịch thế (có tới ~n²/4 nghịch thế), và kể cả khi tìm chỗ chèn bằng tìm nhị phân (n log n phép so) việc dời phần tử vẫn là n².",
+      "nguon": null,
+      "de_xuat": "Viết lại nguyên nhân: chọn và nổi bọt lặp lại phép so; chèn thì không lặp nhưng chỉ đổi chỗ kề nhau nên mỗi bước sửa một nghịch thế; nhóm n log n dùng tính bắc cầu để một phép so quyết định cho nhiều cặp. Sửa đồng bộ diagram[3], keyTakeaways[0], summary.keyIdea, explanation.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Gộp hai tiêu chí thành một khoá duy nhất rồi sắp xếp theo khoá gộp đó",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng và lời giải tự thừa nhận: 'Lựa chọn thứ tư cũng cho kết quả đúng'. Câu hỏi 'Cần gì?' không loại cách này; comparison ở sections[8] còn dạy đây là cách làm với thuật toán không ổn định.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật, ví dụ 'Sắp xếp theo phòng ban trước rồi theo tên bằng thuật toán ổn định' (sai thứ tự hai lần sắp).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Vì sao sắp xếp nổi bọt hầu như không được dùng?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ mô tả nổi bọt trong list; ý 'chậm nhất, không có ưu điểm bù lại' chỉ có ở closing (sections[14]) và ở nút bubble của scenario (khối thực hành thứ hai, nằm trong mục gập). Khái niệm bị hỏi mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph thân bài (sau list, trước khối thực hành) so nổi bọt với chèn: cùng số nghịch thế nhưng mỗi lần là đổi chỗ, và nhiều phép so hơn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Vì mỗi phần tử đều phải được so với gần như mọi phần tử còn lại",
+      "loai": "dap-an",
+      "vi_sao": "Phương án đúng không khớp với chính bài: sắp xếp chèn trên dữ liệu gần đúng thứ tự chỉ so mỗi phần tử vài lần (sections[5], quiz[1]); trung bình mỗi phần tử so với khoảng một nửa phần đã xếp. Explanation cũng không bảo vệ phương án này mà nêu một lý do khác ('không tận dụng được thông tin').",
+      "nguon": null,
+      "de_xuat": "Viết lại phương án theo trường hợp xấu nhất/trung bình và cho explanation bảo vệ đúng câu đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].code",
+      "quote": "console.log(\"Lệch 1 chỗ:\"",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: in 'Đã xếp: 0', 'Lệch 1 chỗ: 500', 'Ngược: 499500'. Nhãn 'Lệch 1 chỗ' sai: phần tử -1 ở chỉ số 500 phải lùi 500 bước, tức một phần tử lệch xa chứ không phải lệch một chỗ; caption 'gần như không tốn gì' không khớp con số 500 = n/2 và không nêu đầu ra.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành 'Một phần tử sai chỗ xa', thêm ca đổi chỗ hai phần tử kề nhau (in 1), và ghi đầu ra vào caption.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Sắp xếp chọn hoạt động thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Bài có code và exercise nhưng không câu quiz nào đọc mã/dự đoán đầu ra; hai câu là 'hoạt động thế nào'/'là gì' (quiz[0], quiz[2]).",
+      "nguon": null,
+      "de_xuat": "Thêm câu đọc mã: vòng while với >= 0 trong rào ``` và hỏi đầu ra trên hai phần tử khoá bằng nhau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Tính ổn định",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn, không phải mệnh đề; đọc ba heading không ra mạch lập luận ở đoạn này.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: 'Sắp nhiều lần thì cần thuật toán ổn định'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[14].lines[0]",
+      "quote": "Sắp xếp nổi bọt là ngoại lệ duy nhất không có chỗ dùng thật - nó tồn tại như một ví dụ dạy học vì rất dễ hiểu.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng quiz[3].explanation và keyTakeaways[3]; whyItMatters và lead cũng gần trùng nhau ('là cách rõ nhất để cảm nhận chênh lệch giữa'); ý sắp xếp chèn trong thư viện chuẩn lặp ở realWorldExample, sections[6], quiz[1].explanation, keyTakeaways[1].",
+      "nguon": null,
+      "de_xuat": "Closing thêm góc nhìn mới (ví dụ dẫn sang ý chia để trị giữ lại thông tin bằng cách nào).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] code",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: 'Đã xếp: 0', 'Lệch 1 chỗ: 500', 'Ngược: 499500'. Caption không ghi đầu ra."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng mong đợi: trượt, in 'KT/Em KT/Dũng KT/Chi SP/Bình SP/An' (đảo ngược trong nhóm)."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng 'KT/Chi KT/Dũng KT/Em SP/An SP/Bình'. Gợi ý 2 ('Đổi >= 0 thành > 0') cho luôn đáp án."
+    },
+    {
+      "where": "sections[3] kiểm chứng",
+      "ket_qua": "khop",
+      "ghi_chu": "Script đếm cặp so lặp lại trên 2.000 phần tử: chèn 1.009.657 phép so, 0 lặp; chọn 1.999.000 phép so, 1.000.574 lặp; nổi bọt 1.999.000, 989.343 lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow sắp xếp chèn trên [5, 2, 4, 1] và bài tập ổn định theo hai tiêu chí cho thấy đúng cơ chế bằng dữ liệu cụ thể, đầu ra phụ thuộc vào việc hiểu tính ổn định.",
+  "giong_van": "Câu tự nhiên, ví dụ nhân viên/phòng ban xuyên suốt; nhưng luận điểm trung tâm sai với sắp xếp chèn và nhiều câu lặp lại giữa closing, keyTakeaways, quiz explanation."
+}

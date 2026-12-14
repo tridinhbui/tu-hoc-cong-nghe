@@ -1,0 +1,135 @@
+{
+  "slug": "chu-quan-doi-mat-phi-giao-hang-tang",
+  "id": 2097,
+  "unit": "L091-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Giá bán − giá vốn − bao bì − 25% (trừ thẳng 25 đồng thay vì phần trăm)",
+      "loai": "dap-an",
+      "vi_sao": "Công thức in trong phương án ghi '− 25%', không phải '− 25 đồng'. Đọc '− 25%' theo nghĩa thông thường là trừ 25% giá bán thì Giá bán − 25%·Giá bán − giá vốn − bao bì đúng bằng đáp án Giá bán × (1 − 0,25) − giá vốn − bao bì. Chú thích trong ngoặc mô tả một phép tính khác với phép tính được viết ra, nên một người hiểu bài có thể bảo vệ phương án này - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Viết phương án đúng phép tính lỗi nó định mô tả, vd. 'Giá bán − giá vốn − bao bì − 25 (trừ 25 đồng thay vì 25% giá bán)', hoặc thay bằng lỗi trừ 25% trên phần lãi: '(Giá bán − giá vốn − bao bì) × (1 − 0,25)'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "12.000 đồng (nhầm phí là giá vốn)",
+      "loai": "dap-an",
+      "vi_sao": "Chú thích 'nhầm phí là giá vốn' không sinh ra 12.000: thay giá vốn bằng phí 15.000 cho 60.000 − 15.000 − 3.000 = 42.000. Lời giải lại mô tả một lỗi khác ('lấy phần phí 15.000 rồi trừ 3.000' = 12.000). Phương án và lời giải nói hai sai lầm khác nhau, và nhãn trong phương án không ra con số bên cạnh (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Đổi chú thích thành '(= 60.000 × 0,25 − 3.000, lấy phần phí làm phần quán giữ)' cho khớp lời giải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Bán nhiều một món lãi mỏng không cứu được lãi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Công thức của bài chỉ trừ phí, giá vốn và bao bì; với món còn lãi dương 2.000 đồng/đơn theo công thức đó, mỗi đơn bán thêm vẫn cộng thêm lãi. Lý do thật khiến món này nguy hiểm - công thức chưa trừ nhân công, ga điện, mặt bằng, nên 2.000 có thể đã là lỗ - không được nói. Cùng chỗ đó, câu mở đầu gọi kết quả là 'tiền lãi thật'. Người học có thể giữ món đã lỗ sau chi phí cố định vì tin con số 18.000 là lãi thật.",
+      "nguon": null,
+      "de_xuat": "Nói rõ công thức là lãi trước nhân công và mặt bằng; sửa takeaway thành 'lãi 2.000 đồng/đơn thường chưa đủ trả công làm món, nên bán nhiều không cứu được' và sửa lời giải quiz[3] theo đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Bước 1: lấy giá bán, giá vốn và bao bì của từng món từ bảng giá vốn của quán.",
+      "loai": "bien-tap",
+      "vi_sao": "Quy trình năm bước được viết thành list 'Bước 1...Bước 5' trong khi đây đúng là chỗ của flow có detail; list đứng liền comparison (sections[6]) không có paragraph nối - hai khối liệt kê liền nhau. Bài chỉ có một heading.",
+      "nguon": null,
+      "de_xuat": "Đổi list thành flow có detail và thêm heading mệnh đề trước nó (vd. 'Tính từng món trước, rồi mới chọn tăng giá hay bỏ món').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Lãi mỗi đơn = giá bán × (1 − phí) − giá vốn − bao bì.",
+      "loai": "bien-tap",
+      "vi_sao": "Công thức lặp nguyên văn ở keyTakeaways[0] và summary.formula; closing[0] lặp ý paragraph sections[3] - lặp ý giữa các trường.",
+      "nguon": null,
+      "de_xuat": "Giữ công thức ở một nơi; ở nơi kia thêm góc nhìn mới, vd. 'mỗi điểm phần trăm phí bằng 600 đồng trên món 60.000'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "mất gần một phần bảy phần lãi",
+      "loai": "ky-thuat",
+      "vi_sao": "3.000 / 21.000 = 1/7 đúng bằng, không phải 'gần'.",
+      "nguon": null,
+      "de_xuat": "Viết 'mất đúng một phần bảy phần lãi (khoảng 14%)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "hỏi người phụ trách, kế toán trưởng",
+      "loai": "bien-tap",
+      "vi_sao": "Quán nhỏ hiếm khi có kế toán trưởng, và điều khoản giá của nền tảng thường được hỏi qua bộ phận hỗ trợ đối tác của nền tảng chứ không phải kế toán; cụm này lặp như khuôn ở cả quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'đọc điều khoản đối tác hoặc hỏi bộ phận hỗ trợ đối tác của nền tảng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "20.000 đồng (50.000 × 0,7 − 15.000, tự bớt giá vốn cho tròn số)",
+      "loai": "quiz",
+      "vi_sao": "Phép tính đúng ra 20.000 nhưng cũng bỏ mất bao bì 2.000 mà chú thích không nói; lỗi 'tự bớt giá vốn cho tròn số' không phải sai lầm người học hay mắc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng lỗi thật, vd. '15.500 đồng (50.000 × 0,75 − 22.000, dùng phí 25% của ví dụ trước)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 60.000×0,8−27.000=21.000; 60.000×0,75−27.000=18.000."
+    },
+    {
+      "where": "quiz[1].options",
+      "ket_qua": "khop",
+      "ghi_chu": "18.000, 21.000, 33.000 khớp; 12.000 = 60.000×0,25−3.000 khớp lời giải nhưng không khớp nhãn 'nhầm phí là giá vốn'."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "13.000, 28.000, 15.000, 20.000 đều ra đúng phép tính ghi kèm."
+    },
+    {
+      "where": "sections[4].series",
+      "ket_qua": "khop",
+      "ghi_chu": "Thử hai biểu thức ở x=10 và 40 với tham số biên (min/max): ra số hữu hạn, không NaN; lãi âm ở giá thấp/giá vốn cao là hợp lý."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Phí nền tảng 20%-25%-30% giá bán mỗi đơn — mức hoa hồng thực tế của GrabFood/ShopeeFood/BeFood ở Việt Nam 2026-11 là bao nhiêu và đã gồm VAT chưa? (bài ghi là số minh hoạ)",
+    "điều khoản của nền tảng (có nơi giới hạn chuyện này...) — các nền tảng giao đồ ăn ở Việt Nam hiện có điều khoản bắt giá trên app bằng giá tại quán không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế 'phí tính trên giá bán chứ không trên lãi' được giải thích bằng số và có chart kéo được tham số cho thấy lãi rơi theo mức phí.",
+  "giong_van": "Giọng thực tế, câu ngắn, số liệu nhất quán; nhưng chỉ một heading, quy trình viết thành list và công thức lặp ở nhiều trường."
+}

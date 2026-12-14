@@ -1,0 +1,116 @@
+{
+  "slug": "mini-du-an-tu-dong-cam-on-khach-moi",
+  "id": 2424,
+  "unit": "L124-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "Cuối tuần đếm số dòng trong bảng và số thư đã gửi. Hai số bằng nhau thì luồng đang đúng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép kiểm trong flow so số dòng trong BẢNG với số thư, trong khi diagram, quiz[4], practicePrompt và summary.formula so số BIỂU MẪU với số thư. Bản trong flow mù với lỗi ở chính bước 'ghi khách vào bảng': biểu mẫu về mà không ghi được dòng thì cũng không có thư, hai số vẫn bằng nhau và người học kết luận luồng đúng trong khi khách bị bỏ sót. aiLab response cũng dạy bản này ('số dòng mới trong bảng bằng số email').",
+      "nguon": null,
+      "de_xuat": "Thống nhất một phép kiểm: số câu trả lời trong biểu mẫu (đếm ở nơi lưu biểu mẫu) so với số thư đã gửi; nói rõ vì sao phải đếm ở đầu vào gốc chứ không ở bước giữa.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[2]",
+      "quote": "Tin luồng vì hai số khớp nhau, không phải vì không thấy lỗi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Hai số khớp là điều kiện cần, không đủ: thư gửi đúng số lượng nhưng tới địa chỉ khách gõ sai, sai tên, hoặc một khách nhận hai thư trong khi khách khác không nhận vẫn cho hai số bằng nhau. Chính nút 'live' của scenario mô tả thư đi tới người lạ - lỗi mà phép đếm không bắt được - rồi lại đổ cho việc 'chưa có cách đếm đối chiếu'.",
+      "nguon": null,
+      "de_xuat": "Nói giới hạn: đếm bắt được bỏ sót, không bắt được gửi nhầm; thêm một kiểm bổ sung (đọc ngẫu nhiên vài thư đã gửi, cột 'đã cảm ơn' theo từng dòng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.live.text",
+      "quote": "Bạn cũng không biết vì chưa có cách đếm đối chiếu.",
+      "loai": "su-pham",
+      "vi_sao": "Kết cục xấu đổ lỗi cho việc chưa thử và chưa đếm, nhưng khách gõ sai email thì cả chạy thử bằng dữ liệu giả lẫn phép đếm ở nhánh 'good' đều không ngăn được; người học rút ra quan hệ nhân quả sai.",
+      "nguon": null,
+      "de_xuat": "Đổi nút 'live' sang lỗi mà chạy thử thật sự bắt được (dòng thiếu email làm luồng dừng giữa chừng, các đơn sau không được xử lý).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Kết quả: thư có tên khách nằm trong mục đã gửi, và cột 'đã cảm ơn' được đánh dấu.",
+      "loai": "su-pham",
+      "vi_sao": "Một bước làm hai việc (gửi thư VÀ cập nhật cột trong bảng), trái với quy tắc bài liền trước dạy ('Nếu tên một bước có chữ và, hãy tách nó làm hai'). Trong công cụ thật, đánh dấu cột là một hành động cập nhật dòng riêng, nên luồng có ba hành động chứ không phải hai.",
+      "nguon": null,
+      "de_xuat": "Tách thành bước riêng 'Đánh dấu đã cảm ơn' và sửa số bước trong tiêu đề/feynman cho khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Vẽ trọn một luồng ba bước từ biểu mẫu đến email cảm ơn",
+      "loai": "bien-tap",
+      "vi_sao": "'Ba bước' không khớp nhau giữa các nơi: feynman có kích hoạt + 2 bước + kiểm, flow có 4 mục, scenario nói 'luồng ba bước', application yêu cầu 'ba bước' hành động. Người học không biết kích hoạt và phép kiểm có tính là bước không.",
+      "nguon": null,
+      "de_xuat": "Chốt một cách đếm (ví dụ: một kích hoạt, hai hành động, một phép kiểm) và dùng đúng nó ở mọi trường.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì luồng chỉ chạy đúng sau khi chạy thử ba lần",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này và 'Để khách biết đây là thư tự động' không phải sai lầm người học thật sự mắc (AGENTS.md luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Để công cụ kiểm tra giúp nội dung thư có lỗi chính tả không' hoặc 'Vì chạy thử với khách thật đầu tiên cũng không sao'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Một luồng nhỏ hoàn chỉnh gồm kích hoạt, vài bước nhỏ và một cách kiểm đo được.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ ba 'kích hoạt - các bước - cách kiểm' lặp gần nguyên văn ở paragraph sections[3], keyTakeaways[1], summary.keyIdea và closing.lines[0].",
+      "nguon": null,
+      "de_xuat": "Giữ ở thân bài; viết lại closing/keyIdea để thêm góc nhìn (ví dụ vì sao cách kiểm phải viết trước khi bật).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Hình dung quầy lễ tân một phòng khám nhỏ",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác nằm trong feynman bị gập vào 'Học sâu hơn'; phần nhìn thấy chỉ có một heading 'Ba phần phải có trên giấy' (nhãn hơn là mệnh đề) và một paragraph, không có mạch lập luận dẫn từ thiết kế tới chạy thử tới đối chiếu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading cho hai bước sau ('Chạy thử bằng dữ liệu giả trước khi có khách thật', 'Tin luồng khi đầu vào và đầu ra khớp') kèm paragraph giải thích vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "hanh-dong-nho-mot-buoc-mot-ket-qua",
+      "noi_dung": "Bài đó dạy mỗi bước một việc và 'Nếu tên một bước có chữ và, hãy tách nó làm hai'; bài này cho bước 'Gửi email cảm ơn' vừa gửi thư vừa đánh dấu cột 'đã cảm ơn'."
+    }
+  ],
+  "diem_manh": "Câu quiz 20 biểu mẫu/17 thư là câu chẩn đoán tốt, và bài nhất quán ở nguyên tắc chạy thử bằng dữ liệu giả gửi về địa chỉ của chính mình.",
+  "giong_van": "Giọng thân thiện, câu ngắn rõ, nhưng bộ ba kích hoạt-bước-kiểm lặp ở nhiều trường và phép kiểm được phát biểu hai kiểu khác nhau."
+}

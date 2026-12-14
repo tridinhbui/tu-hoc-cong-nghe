@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "logo-va-bieu-tuong-nen-tu-lam-hay-thue",
+    "where": "quiz[4].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc toàn bộ sections (lead, feynman, heading, 2 paragraph, flow, comparison, callout, aiLab, scenario, closing): không câu nào nhắc bản nền trong suốt hay bản một màu. Gần nhất chỉ có whyItMatters ('đặt lên nền nào cũng đọc được'), diagram ('Kiểm đọc được ở nhiều nền') và lời giải quiz[3] ('khó in một màu'), tức là có nêu yêu cầu dùng được trên nhiều nền nhưng không nêu cách đáp ứng. keyTakeaways[4] là chỗ duy nhất nói tới, mà trong LessonPageClient.tsx thẻ Feynman chỉ hiện keyTakeaways.slice(0, 3), còn danh sách đầy đủ nằm sau cổng FreeRecallCard trong phần 'Học sâu hơn'. Trong khi đó quiz ở thanh bên làm được bất cứ lúc nào. Lỗi thiếu nội dung dạy là có thật. Hạ xuống Medium vì loại trừ vẫn làm được: hai phương án nhiễu là 'chỉ một bản' và phương án 'kích thước nhỏ cố định' bị phản bác bằng ý vector/vỡ nét mà bài có dạy, nên người học vẫn suy ra được đáp án mà không đoán mò.",
+    "bang_chung": "grep sections của lib/lessons-data/logo-va-bieu-tuong-nen-tu-lam-hay-thue.json: không có 'trong suốt' hay 'một màu'. components/LessonPageClient.tsx:446 dùng keyTakeaways.slice(0, 3), dòng 505-560 đặt danh sách đầy đủ bên trong <FreeRecallCard>."
+  },
+  {
+    "slug": "chu-tren-anh-ai-viet-sai-tieng-viet",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã kiểm thật bảng cmap của phông hệ thống macOS: nhiều phông trang trí phổ biến thiếu glyph tiếng Việt, nên chữ gõ đúng vẫn có thể hiện ra sai (dấu rơi sang phông dự phòng hoặc ra ô trống). Câu 'từng ký tự đúng như bạn gõ' chỉ đúng ở mức dữ liệu ký tự, không đúng ở mức hình chữ hiện ra. Thân bài không có chữ nào về chọn phông hỗ trợ tiếng Việt. Đáp án đúng của câu hỏi vẫn đúng so với ba phương án còn lại, và bài có bước 'Đọc từng dấu trên ảnh cuối' (diagram, flow bước 4, scenario), nên lỗi phông thường sẽ bị phát hiện trước khi gửi. Vì vậy đây là một lỗ hổng thiếu sót, không phải lời dạy sai. Medium chứ không phải High. Không tra được tài liệu web: lượt tìm kiếm đã hết, nên bằng chứng dựa trên phép đo cục bộ.",
+    "bang_chung": "Trình đọc cmap tự viết, chạy trên /System/Library/Fonts/Supplemental: Impact, Comic Sans MS, Herculanum, Apple Chancery thiếu toàn bộ 'ấờơưặẫỗ'; Chalkduster thiếu 'ờơư'; Arial và Brush Script đủ."
+  }
+]

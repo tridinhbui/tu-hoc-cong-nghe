@@ -1,0 +1,30 @@
+{
+  "unit": "L002-2",
+  "claims": [
+    {
+      "slug": "go-loi-co-phuong-phap",
+      "where": "sections[0].text",
+      "quote": "Trong công việc thật, thời gian gỡ lỗi thường nhiều hơn thời gian viết mã mới.",
+      "claim": "Lập trình viên thường dành nhiều thời gian gỡ lỗi hơn viết mã mới.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Làm mềm thành: 'Trong công việc thật, gỡ lỗi và sửa mã có sẵn chiếm một phần rất lớn thời gian - nhiều người thấy còn nhiều hơn viết mã mới.' Hoặc dẫn một khảo sát cụ thể nếu xác minh được (không ghi con số chưa kiểm).",
+      "ghi_chu": "Hạn mức WebSearch của lượt chạy đã hết (giới hạn chung 200 lượt) nên không tra được khảo sát nào. Các con số hay được trích (ví dụ 'khoảng 50% thời gian') nếu đúng thì nói 'ngang', không phải 'nhiều hơn'; không ghi URL vì chưa mở được. Câu là nhận định khái quát ở phần mở bài, không ảnh hưởng đáp án quiz."
+    },
+    {
+      "slug": "module-va-thu-vien",
+      "where": "sections[4].caption (kèm sections[11].steps[2] 'Công cụ ghi tệp khoá')",
+      "quote": "chạy lệnh cài (pip với Python, npm với JavaScript), rồi mới import được.",
+      "claim": "Chạy lệnh cài (pip/npm) thì công cụ ghi tệp khoá; pip có tệp khoá chuẩn.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://pip.pypa.io/en/stable/cli/pip_lock/", "trich": "EXPERIMENTAL - Lock packages and their dependencies from:"},
+        {"url": "https://peps.python.org/pep-0751/", "trich": "Status: Final; Resolution: 31-Mar-2025 (định dạng pylock.toml)"}
+      ],
+      "de_xuat": "Câu ở sections[4] tự nó đúng. Sửa bước 3 của flow (sections[11].steps[2]) để không ngụ ý mọi lệnh cài đều ghi tệp khoá: 'npm install tự ghi package-lock.json; với Python, pip install không ghi tệp khoá - phải chạy thêm lệnh khoá (pip lock, còn thử nghiệm, ra pylock.toml) hoặc dùng công cụ như uv/Poetry.'",
+      "ghi_chu": "Kiểm trên máy: pip 25.2 có 'pip lock' với nhãn EXPERIMENTAL, mặc định ghi pylock.toml; 'pip install --help' không có tuỳ chọn ghi tệp khoá (chỉ có --report JSON). Định dạng pylock.toml (PEP 751) đã Final từ 31-03-2025, nhưng lệnh pip lock vẫn là thử nghiệm. Người học dùng pip install rồi tìm 'tệp khoá' để mở ra xem (application.secondary) sẽ không thấy tệp nào. Không tra được phiên bản pip mới hơn 25.2 do hết hạn mức tìm kiếm."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "doi-chieu-hoa-don-phieu-giao-don-dat-hang",
+  "id": 2156,
+  "unit": "L097-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[0].text",
+      "quote": "Số lượng trên đơn đặt, phiếu giao và hoá đơn hiếm khi trùng khít.",
+      "loai": "su-pham",
+      "vi_sao": "Đối chiếu ba chứng từ (three-way match) trong mua hàng so cả số lượng lẫn đơn giá/thành tiền; bài chỉ dạy cột số lượng, và còn khuyên che giá khi đưa AI, nên người học không biết hoá đơn tính sai đơn giá cũng là một loại lệch cần khoanh.",
+      "nguon": null,
+      "de_xuat": "Thêm cột đơn giá vào bảng ghép và một câu nói rõ đối chiếu ba chiều so số lượng và giá; ví dụ một dòng khớp số lượng nhưng lệch đơn giá so với đơn đặt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "che tên nhà cung cấp nếu dùng AI bên ngoài",
+      "loai": "su-pham",
+      "vi_sao": "Bài này hướng dẫn dán dòng hàng của chứng từ thật vào AI bên ngoài chỉ với điều kiện che tên nhà cung cấp, trong khi bài kế tiếp (khong-dua-chung-tu-that-vao-cong-cu-ai-ben-ngoai) đặt bước tra quy định công ty và hỏi IT/pháp chế trước khi đưa bất kỳ tài liệu thật nào; hai bài liền nhau cho hai mức chặt khác nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm vào bước 'Chuẩn bị ba bảng' và application một vế: chỉ dùng công cụ AI công ty đã duyệt cho chứng từ, chưa rõ thì hỏi IT trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[2]",
+      "quote": "Bước 3 - Tự tính độ lệch bằng công thức bảng tính.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list cuối chép lại gần nguyên văn năm bước của khối flow sections[4], summary.formula và diagram; câu đúng của quiz[0] cũng chép nguyên câu đầu của explanation câu mở đầu, và feynman.oneLiner gần trùng summary.keyIdea. List đứng sát closing, hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ hoặc thay khối list bằng một paragraph nói hệ quả (vì sao thứ tự 'tính bằng bảng tính trước khi khoanh' quan trọng); viết lại oneLiner cho khác keyIdea.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: ba tờ giấy, ba bảng số khác nhau",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; phần flow, aiLab, comparison, callout, scenario nối nhau không có heading dẫn lập luận, đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (vd. 'Ghép theo mặt hàng trước, tính độ lệch sau') và trước callout (vd. 'Lệch là câu hỏi, không phải kết luận').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Hỏi lại quy cách một thùng bằng bao nhiêu cái trước khi kết luận lệch",
+      "loai": "quiz",
+      "vi_sao": "Lệch đơn vị thùng/cái được hỏi thành một câu quiz nhưng thân bài chỉ nhắc lướt 'đóng gói khác quy cách' trong callout; cách xử lý chỉ có ở keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong paragraph sections[3] hoặc một dòng trong bảng aiLab có đơn vị khác nhau và nói phải quy đổi theo quy cách xác nhận với nhà cung cấp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "AI chỉ đọc được khi có đủ ba tệp thì mới mở được",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu không phải sai lầm người học thật sự mắc, bị loại ngay; tương tự quiz[4] có đáp án đúng tự lộ bằng đuôi 'không phải AI', và practicePrompt có 'Không ghi gì, chênh 5 hộp là nhỏ'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, vd. 'So từng cặp đơn–hoá đơn rồi phiếu giao–hoá đơn là đủ, không cần ghép ba cột'; bỏ cụm 'không phải AI' khỏi đáp án quiz[4].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Đơn đặt 100 hộp giấy, phiếu giao ghi 92, hoá đơn tính 100.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng tình huống giấy 100/92/100 nhưng whyItMatters, quiz[1], scenario dùng đơn vị 'thùng', còn ví dụ thực tế dùng 'hộp' - lạ là chính bài đang dạy phải soát đơn vị.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một đơn vị (thùng) cho tình huống giấy A4.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "AI dự đoán chữ chứ không cộng như máy tính",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giản hoá: nhiều công cụ AI hiện chạy mã/bảng tính để tính, nên lý do đúng là 'không thấy được nó đã tính hay đoán', không phải nó không thể cộng.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Bạn không thấy tổng đó được tính hay được viết ra cho hợp lý, nên kiểm lại bằng công thức của mình.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1]",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có khối mã; tính lại 100 − 92 = 8 và 55 − 50 = 5 (practicePrompt) bằng python3, khớp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "khong-dua-chung-tu-that-vao-cong-cu-ai-ben-ngoai",
+      "noi_dung": "Bài này cho dán dòng chứng từ thật vào AI bên ngoài chỉ cần che tên nhà cung cấp; bài kia yêu cầu tra quy định/hỏi IT trước khi đưa bất kỳ tài liệu thật nào."
+    }
+  ],
+  "diem_manh": "Phép so sánh gọi món - nhận món - tính tiền rõ, và bài giữ nhất quán nguyên tắc AI ghép, bảng tính tính, người có thẩm quyền quyết qua aiLab và scenario.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng chỉ một heading và nhiều khối chép lại cùng năm bước nên đọc giống mẫu hơn là lập luận."
+}

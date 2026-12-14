@@ -1,0 +1,138 @@
+{
+  "slug": "du-bao-lan",
+  "id": 1203,
+  "unit": "L047-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].items[1]",
+      "quote": "Dự báo lại phần còn lại của năm với giả định đã cập nhật, không đụng vào phần đã qua",
+      "loai": "ky-thuat",
+      "vi_sao": "Đây là định nghĩa của dự báo lại phần còn lại năm (reforecast / year-to-go). Rolling forecast theo nghĩa chuẩn giữ một chân trời cố định (vd. luôn 12 hoặc 18 tháng tới) và thêm một kỳ mới mỗi khi một kỳ khép lại, nên nó vượt qua ranh giới năm tài chính. Bài dạy hai khái niệm như một, và câu mở đầu 'tám tháng còn lại' cố định cách hiểu sai.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: cập nhật phần còn lại năm là reforecast; rolling forecast còn thêm một tháng mới vào cuối chân trời mỗi tháng. Có thể giữ cách làm nhưng đổi tên hoặc thêm một câu phân biệt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba điều kiện kia đều cần và đều là điều kiện kỹ thuật. Điều kiện đầu là điều kiện về hành vi",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Điều kiện để dự báo lăn hoạt động là gì?' không có chữ 'quan trọng nhất' hay 'hay bị bỏ qua', và lời giải tự nhận ba nhiễu 'đều cần' - nên nhiễu cũng đúng (đặc biệt 'Số liệu thực tế phải có sẵn kịp thời mỗi tháng' là điều kiện bắt buộc). 'Điều kiện đầu' lại trỏ vị trí: phương án đầu là số liệu kịp thời, đáp án ở chỉ số 1.",
+      "nguon": null,
+      "de_xuat": "Hỏi 'Điều kiện nào về hành vi, hay bị bỏ qua nhất...' và gọi tên đáp án thay cho 'Điều kiện đầu'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Hai việc đầu là phép tính nên chúng luôn được làm.",
+      "loai": "quiz",
+      "vi_sao": "Tham chiếu vị trí: trong thứ tự đang hiển thị, phương án đầu là đáp án 'Ghi lại giả định nào đã đổi'; 'hai việc đầu' ý chỉ hai bước đầu của danh sách trong thân bài. Lời giải cũng không bác phương án 'Đối chiếu dự báo mới với dự báo của kỳ trước'.",
+      "nguon": null,
+      "de_xuat": "Gọi tên hai việc (cập nhật số thật, dự báo lại) và thêm một câu về phương án đối chiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Hằng tháng là nhịp phù hợp với phần lớn đội: đủ thường xuyên để bắt được xu hướng, và đủ thưa để không phản ứng theo nhiễu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhiều tổ chức chạy rolling forecast theo quý; bài không nêu điều kiện chọn nhịp (độ biến động, chi phí cập nhật, nhịp quyết định) mà khẳng định hằng tháng là đúng cho phần lớn đội. Phương án mở đầu 'Chờ tới cuối quý' bị coi là sai mà lời giải không bác.",
+      "nguon": null,
+      "de_xuat": "Nêu tiêu chí chọn nhịp và thừa nhận nhịp quý cũng phổ biến; lời giải câu mở đầu nói vì sao chờ cuối quý ở tháng thứ tư là trễ.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].solution",
+      "quote": "tang_moi = (thuc_te[-1] / thuc_te[0]) ** (1 / so_khoang) - 1",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập rút tốc độ tăng 8,2% từ đúng hai khoảng tháng rồi ngoại suy cho phần còn lại, trong khi thân bài vừa dạy rằng phản ứng theo nhiễu ngắn hạn là sai. Không có câu nào nói hai điểm dữ liệu là mẫu quá nhỏ.",
+      "nguon": null,
+      "de_xuat": "Thêm một dòng trong task hoặc explanation: dùng ít nhất 3-6 tháng, hoặc đối chiếu với nguyên nhân (hai khách hàng lớn) trước khi đổi giả định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].steps[1].detail",
+      "quote": "Kế hoạch giả định tăng 3% mỗi tháng, số thật cho thấy gần 8%.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lời giải bài tập ra 8,2% - tức hơn 8%, không phải 'gần 8%'. Ngoài ra 'kế hoạch ghi 109' cho tháng 3 chỉ khớp nếu kế hoạch tính từ gốc 100 ở tháng 0 (100×1,03³≈109), trong khi số thật tháng 1 là 100; với gốc tháng 1 = 100 thì kế hoạch tháng 3 là 106.",
+      "nguon": null,
+      "de_xuat": "Ghi 'khoảng 8%' và nói gốc kế hoạch, hoặc đổi 109 thành 106.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Cách làm",
+      "loai": "su-pham",
+      "vi_sao": "Hai trong ba heading là nhãn ('Cách làm', 'Nhịp cập nhật'); bài tập và flow đứng dưới heading 'Nhịp cập nhật' dù không nói về nhịp.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, tách một heading cho phần làm thử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Kế hoạch là thứ được cập nhật, không phải thứ được bảo vệ.",
+      "loai": "bien-tap",
+      "vi_sao": "closing[0] trùng nguyên văn keyTakeaways[0] và gần trùng lead; ý 'ghi giả định đã đổi là phần duy nhất có giá trị' lặp ở list, paragraph, flow, quiz[1], application.secondary và keyTakeaways[1].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "52 chia 4 ra 13 nghìn mỗi tháng, nhân 12 ra 156 nghìn.",
+      "loai": "su-pham",
+      "vi_sao": "Ngoại suy tuyến tính theo trung bình bốn tháng, trong khi bài tập ngay trên dạy dự báo lại bằng tốc độ tăng; nếu chi phí đang tăng thì 156 nghìn là cận dưới. Không sai với dữ kiện đề cho, nhưng không nói giả định chi đều.",
+      "nguon": null,
+      "de_xuat": "Thêm 'nếu chi đều mỗi tháng' vào câu hỏi hoặc lời giải.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 121/124/128, 3.0% -> 3.0%, tổng 697 - trượt."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In 127/137/148, 3.0% -> 8.2%, tổng 737; khớp expectedOutput."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "52/4×12=156; 120−52=68; 52×2=104 - phép tính trong nhiễu đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế 'con số cam kết thắng mọi mục tiêu không được đo' và 'chênh lệch bị phạt thì dự báo rộng ra' được giải thích có nhân quả, có ví dụ và tình huống.",
+  "giong_van": "Văn gọn, tự nhiên, có chính kiến; heading nửa nhãn nửa mệnh đề và vài câu lặp giữa các trường."
+}

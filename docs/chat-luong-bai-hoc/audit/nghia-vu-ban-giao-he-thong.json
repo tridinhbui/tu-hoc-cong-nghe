@@ -1,0 +1,138 @@
+{
+  "slug": "nghia-vu-ban-giao-he-thong",
+  "id": 1526,
+  "unit": "L068-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Ba loại kia đọc được từ mã và từ cấu hình, tuy tốn công.",
+      "loai": "ky-thuat",
+      "vi_sao": "Hướng dẫn vận hành từng bước (runbook: thứ tự khởi động lại, cách chuyển dự phòng, xoay khoá) không suy ra được từ mã; nó là tài liệu bàn giao cốt lõi. Vì vậy quiz[1].options[2] cũng đúng, và sections[6].left.text \"các bước vận hành. Tốn công nhưng tra ra được\" dạy người học bỏ qua runbook. Bài canh-bao-va-truc-he-thong lại khuyên kèm runbook cho người trực.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"các bước vận hành\" khỏi nhóm đọc-được-từ-mã; đổi nhiễu sang một loại tài liệu thật sự suy ra được (danh sách phụ thuộc và phiên bản).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia đều là vấn đề bảo mật thật.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Rủi ro của việc bàn giao quyền truy cập là gì?\" không giới hạn, nên ba nhiễu mà lời giải tự nhận là rủi ro thật đều là đáp án đúng.",
+      "nguon": null,
+      "de_xuat": "Hỏi cụ thể \"rủi ro về trách nhiệm\" hoặc thay nhiễu bằng nhận định sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[3]",
+      "quote": "Bên giao đã rời tổ chức trước khi quá trình bàn giao được hoàn tất",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu \"Điều gì làm cho một lần bàn giao thất bại?\" không giới hạn; bên giao rời đi giữa chừng, tài liệu lỗi thời, thời gian quá ngắn đều làm bàn giao thất bại, và explanation không bác nhiễu nào.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"điều gì làm bàn giao thất bại kể cả khi tài liệu đầy đủ và đủ thời gian\" hoặc bác từng nhiễu trong explanation.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Lịch sử đầy đủ các sự cố đã xảy ra với hệ thống trong hai năm gần nhất",
+      "loai": "quiz",
+      "vi_sao": "Lịch sử sự cố và các bản phân tích sau sự cố (postmortem) là thứ thường đi kèm khi bàn giao vận hành; câu hỏi \"Điều gì nên đi kèm\" không giới hạn và lời giải không nói vì sao nó không nên đi kèm.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"thứ hay bị giấu nhất\" hoặc thay nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Điều gì nên đi kèm hệ thống trong lúc bàn giao?",
+      "loai": "su-pham",
+      "vi_sao": "Danh sách nợ kỹ thuật kèm mức nghiêm trọng và cách xử lý tạm (đáp án quiz[4] và practicePrompt) chỉ được dạy ở closing; thân bài chỉ nhắc nợ kỹ thuật thoáng qua trong callout.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào thân bài, trước scenario, kèm ví dụ một cách xử lý tạm bị giấu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Cách duy nhất biết bàn giao đã xong là để bên nhận tự xử lý một sự cố thật",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: một hệ thống ổn định có thể nhiều tháng không có sự cố thật; diễn tập sự cố (game day) hoặc lượt trực bóng (shadow on-call) là cách kiểm có chủ đích. Không nói giới hạn của phép thử.",
+      "nguon": null,
+      "de_xuat": "Nói \"phép thử mạnh nhất\" và nêu cách tạo sự cố diễn tập khi chờ sự cố thật không khả thi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Phép thử duy nhất có nghĩa",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không có trường hợp thật, chỉ nhắc lại closing[1] gần nguyên văn.",
+      "nguon": null,
+      "de_xuat": "Dùng một trường hợp bàn giao có thật hoặc ghi rõ là minh hoạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Bàn giao là chỗ trách nhiệm rơi xuống đất mà không ai nhận ra.",
+      "loai": "bien-tap",
+      "vi_sao": "lead = whyItMatters = summary.keyIdea; callout sections[3] chép quiz[0].explanation; closing[0] chép quiz[4].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết lại để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ba điều kiện",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn (\"Ba điều kiện\", \"Tài liệu nào thật sự cần\"); cơ chế vùng xám về quyền chỉ có một paragraph ba câu; diagram là chuỗi câu khẳng định gắn mũi tên chứ không phải quy trình.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề và giải thích từng điều kiện bằng một bước hỏng cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Mô tả đầy đủ kiến trúc cùng với các thành phần của chính hệ thống một cách thật chi tiết",
+      "loai": "bien-tap",
+      "vi_sao": "Từ độn để cân độ dài (\"của chính hệ thống một cách thật chi tiết\") làm câu gượng và đánh dấu nhiễu.",
+      "nguon": null,
+      "de_xuat": "Viết gọn và giữ độ dài bằng nội dung sai lầm thật.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "canh-bao-va-truc-he-thong",
+      "noi_dung": "Bài kia khuyên kèm hướng dẫn xử lý ngắn (runbook) cho người trực; bài này xếp \"các bước vận hành\" vào loại đọc được từ mã, không cần cho bàn giao."
+    }
+  ],
+  "diem_manh": "Khối feynman so ba điều kiện với việc giao một căn nhà đang sửa dở, mỗi hàng có kiểu hỏng cụ thể, và scenario cho thấy đúng hậu quả của việc giữ lại quyền.",
+  "giong_van": "Câu ngắn, tự nhiên, ý dễ nhớ, nhưng heading là nhãn và các câu chủ chốt lặp nguyên văn giữa thân bài, quiz và closing."
+}

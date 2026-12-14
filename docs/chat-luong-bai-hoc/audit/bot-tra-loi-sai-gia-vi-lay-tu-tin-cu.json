@@ -1,0 +1,123 @@
+{
+  "slug": "bot-tra-loi-sai-gia-vi-lay-tu-tin-cu",
+  "id": 2603,
+  "unit": "L142-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].steps[2].detail",
+      "quote": "Bot không có lịch để biết hôm nay đã qua ngày đó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài khẳng định bot không biết hôm nay là ngày nào, rồi lại dạy ghi ngày hết hạn vào tài liệu như cách để bot tự bỏ qua bản cũ (quiz[2].explanation: \"ghi ngày hết hạn cho tài liệu thì bot có căn cứ để bỏ qua\"). Hai câu này không cùng đúng được: không biết hôm nay thì ngày hết hạn không giúp bot loại gì. Ngoài ra nhiều nền tảng bot có đưa ngày hiện tại vào lời dặn hệ thống, nên câu \"không có lịch\" là đơn giản hoá mà không báo trước.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: tuỳ nền tảng, bot có thể biết hoặc không biết ngày hôm nay; cách chắc chắn là chuyển bản cũ ra khỏi kho hoặc ghi chữ \"ĐÃ HẾT HẠN\" ngay trong nội dung, còn ngày hiệu lực chủ yếu giúp bot chọn bản mới nhất và giúp bạn soát.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[1].detail",
+      "quote": "Nếu trong kho có hai bản, bot không tự biết bản nào mới hơn.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là cơ chế trung tâm của bài nhưng chỉ được nêu, không giải thích vì sao: bot tìm đoạn khớp câu hỏi nhất chứ không xếp theo ngày, nên tin khuyến mãi cũ (chứa đúng chữ \"giảm\", \"giá\") thường khớp hơn bảng giá mới. Bài 2605 có giải thích này trong quiz; bài này thì không có ở đâu.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn nối sau flow: bot chọn đoạn theo độ khớp với câu hỏi, không theo ngày, nên bản cũ có chữ khớp hơn sẽ thắng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Có 3 tệp giá: tệp A ngày 1/9 (200k), tệp B ngày 1/10 (220k), tệp C ngày 1/11 (240k). Hôm nay 5/11. Giá bot nên báo là bao nhiêu?",
+      "loai": "quiz",
+      "vi_sao": "Ý \"bản mới nhất thay thế bản cũ\" chỉ được nói ở keyTakeaways và trong khối feynman (nằm trong mục gập); thân bài hiển thị thì nói ngược hướng: bot không tự biết bản nào mới hơn. Câu quiz[4] về xử lý khách chụp màn hình cũng chỉ được dạy trong scenario, là khối thực hành thứ hai nên nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu về \"bản mới nhất thay bản cũ\" và cách xử lý ảnh chụp của khách vào paragraph hoặc callout hiển thị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].segments[0].text",
+      "quote": "Chào chị, áo thun của shop có các size S, M, L ạ.",
+      "loai": "quiz",
+      "vi_sao": "Đề bài chỉ cho \"Bảng giá hiện tại: áo thun 200k, không còn khuyến mãi\" và yêu cầu đánh dấu câu bot \"dựa vào thông tin cũ hoặc tự thêm\". Câu size S, M, L và câu đặt qua Zalo/Messenger cũng không có trong dữ liệu được đưa, nhưng bị chấm là đúng; câu freeship thì bị chấm là lỗi với lý do \"bot lấy từ tin nhắn cũ\" mà người học không có cách biết. Người áp dụng đúng callout của chính bài (con số nằm ở tệp nào?) có thể bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Bổ sung vào task đủ dữ liệu hiện hành (size, kênh đặt hàng, chính sách ship hiện tại), để mỗi câu đánh dấu được bằng đối chiếu chứ không bằng đoán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Bot dùng chữ 'giảm' thay vì 'khuyến mãi'",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi đã nêu sẵn cả ngày hết hạn và ngày hôm nay nên đáp án hiển nhiên; các nhiễu như dùng chữ \"giảm\", trả lời quá nhanh không phải sai lầm người học thật mắc (AGENTS.md luật 3). Tương tự practicePrompt.options[3] \"Tên của bot, vì tên làm bot nhầm lẫn...\" và quiz[0].options[1] \"cài nhầm sang một ngôn ngữ khác\".",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu từ sai lầm thật: sửa lời dặn thay vì sửa kho, xoá tin trong chat mà không xoá tệp nguồn, chỉ thêm bảng giá mới mà để bảng cũ nằm cạnh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Xin lỗi, xác nhận giá đúng, rồi sửa nguồn gây ra lỗi",
+      "loai": "thoi-diem",
+      "vi_sao": "whyItMatters nói khách \"đòi đúng giá bot đã nói\", nhưng bài chỉ dạy một hướng là đưa giá đúng. Việc shop có phải giữ giá do bot của mình báo hay không là câu hỏi pháp lý/chính sách chưa được nhắc; bài 2605 (scenario bad_trust) lại kể việc \"bán đúng giá đã báo\". Không kết luận sai, nhưng nên nêu lựa chọn giữ giá như một quyết định có cân nhắc.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: tuỳ mức chênh và quy định, có shop chọn giữ giá bot đã báo cho khách đó; dù chọn gì vẫn phải sửa nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Bot trả lời theo những gì nó đọc được; dữ liệu cũ thì câu trả lời cũ.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý \"bot không nói dối, nó đọc bản cũ\" lặp ở subtitle, whyItMatters, explanation, feynman.oneLiner, keyTakeaways[0], summary.keyIdea và closing[0]; \"trách bot ngốc\" lặp ở whyItMatters và summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Giữ ý chính ở một hai vị trí; closing nên thêm góc nhìn mới (ví dụ thói quen soát kho mỗi lần đổi giá).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Đọc một đoạn hội thoại để tìm chỗ sai",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; phần hiển thị là lead, một đoạn, aiLab, flow, callout \"Lưu ý\" rồi closing. Heading không tạo được mạch lập luận, và callout mang nhãn chung chung.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho cơ chế (\"Bot chọn đoạn khớp chữ, không chọn đoạn mới nhất\") và cho cách sửa; đổi nhãn callout thành \"Mẹo truy nguồn\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Bot không có lịch để biết hôm nay đã qua ngày đó. — nhiều nền tảng chatbot (bot bán hàng tích hợp AI, GPT tuỳ chỉnh) có đưa ngày hiện tại vào lời dặn hệ thống không, ở 2026-11?",
+    "khách chụp màn hình và đòi đúng giá bot đã nói — ở Việt Nam, shop có nghĩa vụ giữ giá do chatbot của mình báo cho khách không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "gom-bang-gia-chinh-sach-thanh-mot-tai-lieu-sach",
+      "noi_dung": "Bài 2605 quiz[3] nói ngày ghi trên tệp là để con người phân biệt bản, bot không ưu tiên theo ngày; bài này (quiz[2]) dạy ghi ngày hết hạn để bot có căn cứ bỏ qua bản cũ."
+    },
+    {
+      "slug": "gom-bang-gia-chinh-sach-thanh-mot-tai-lieu-sach",
+      "noi_dung": "Bài 2605 scenario bad_trust: \"Bạn phải xin lỗi khách và bán đúng giá đã báo\" (giữ giá bot báo), trong khi bài này dạy xin lỗi và xác nhận giá đúng."
+    }
+  ],
+  "diem_manh": "Phép so sánh nhân viên mới cầm sổ kẹp tờ khuyến mãi cũ rất dễ hiểu, và khối spotError cho người học tự soi từng câu bot nói.",
+  "giong_van": "Câu ngắn, tự nhiên, gần đời sống bán hàng; nhưng một ý được nhắc lại ở gần như mọi trường và thân bài hiển thị quá mỏng."
+}

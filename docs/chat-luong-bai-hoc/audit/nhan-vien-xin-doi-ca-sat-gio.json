@@ -1,0 +1,117 @@
+{
+  "slug": "nhan-vien-xin-doi-ca-sat-gio",
+  "id": 2092,
+  "unit": "L091-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].question",
+      "quote": "Bạn có nên dán nguyên tin đó vào một công cụ AI chưa được công ty duyệt để soạn trả lời?",
+      "loai": "quiz",
+      "vi_sao": "Quyền riêng tư khi đưa tin nhân viên vào công cụ AI không được dạy ở bất kỳ khối nào trong sections (lead, feynman, paragraph, flow, comparison, callout, scenario, list, closing); ý này chỉ có ở keyTakeaways[3]. Người học bị hỏi một khái niệm bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout 'Bẫy' trong thân bài về lược bỏ chuyện riêng trước khi dán vào AI, hoặc thay câu hỏi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.good.text",
+      "quote": "Hạnh được nghỉ, Kiên tự tìm được người đổi.",
+      "loai": "su-pham",
+      "vi_sao": "Bài hứa 'luật ưu tiên rõ' (subtitle, feynman 'xe bên phải đi trước') và nói 'Không cần so hoàn cảnh ai đáng thương hơn', nhưng luật được dạy (báo trước, tự tìm người thay, không dưới mức tối thiểu) không quyết định được ai trong hai người được nghỉ khi quầy chỉ cho một. Kết cục 'tốt' ngầm chọn theo hoàn cảnh (con ốm), đúng tiêu chí quiz[0] và câu mở đầu coi là sai. Người học áp bài vào tình huống thật vẫn không biết chọn ai.",
+      "nguon": null,
+      "de_xuat": "Dạy một tiêu chí ưu tiên công khai (ví dụ: lý do khẩn cấp có kiểm chứng, hoặc ai đã tìm được người thay) và nói rõ trong scenario vì sao Hạnh được chọn theo luật đó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "báo trước ít nhất ba tiếng, tự tìm người thay, quầy không được dưới mức tối thiểu",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu chí 'báo trước ít nhất ba tiếng' không bao giờ được áp vào tình huống chính: tin đến lúc 'Ba giờ chiều' cho ca tối mà giờ bắt đầu ca không được nêu, nên người học không kiểm được hai lời xin có đạt luật không.",
+      "nguon": null,
+      "de_xuat": "Nêu giờ bắt đầu ca tối và cho flow/scenario kiểm điều kiện báo trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Vì luật chung giúp không ai xin đổi ca nữa",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa ngắn nhất (42 ký tự) cạnh các phương án 65–71 ký tự; tương tự quiz[2].options[3] 'Viết thật nhiều lời để bạn ấy thấy được coi trọng'. Vi phạm luật 3–4 và 6.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành sai lầm thật cùng độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[2]",
+      "quote": "Bước 3 - Nhờ AI soạn tin ngắn, cấm hứa thêm điều gì.",
+      "loai": "bien-tap",
+      "vi_sao": "List bốn bước lặp gần nguyên văn flow sections[4], diagram và keyTakeaways, và đứng liền closing (hai khối liệt kê liền nhau).",
+      "nguon": null,
+      "de_xuat": "Bỏ list; dùng một paragraph nói hệ quả hoặc ngoại lệ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Công bằng không phải là đồng ý hết",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài. Cơ chế 'công bằng = cùng trường hợp xử lý cùng cách' được nêu một câu, không giải thích vì sao nó giảm tranh cãi hay khi nào nó không đủ (hai người cùng điều kiện, quầy chỉ cho một).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề và đoạn giải thích giới hạn của luật chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[3][1]",
+      "quote": "Đèn giao thông",
+      "loai": "bien-tap",
+      "vi_sao": "Phép so sánh lệch: đèn giao thông là thứ ra lệnh, không phải 'người giúp việc phụ' như AI soạn tin; hàng này làm hỏng ý 'bạn quyết, AI chỉ giúp'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành thứ phụ trợ thật, ví dụ 'Biển báo nhắc luật' hoặc bỏ hàng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Chuyển tin cho một nhân viên khác gửi để anh khỏi chịu trách nhiệm",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu yếu, ít người học thật chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật như 'Giữ lời hứa nhưng thêm \"nếu có thể\"'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[4]",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có khối mã. python3: 4 − 2 = 2 < 3, 4 − 1 = 3 trong nhiễu đúng số học; khoá đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bẫy 'AI hứa thay bạn' được dạy cụ thể và lặp lại nhất quán qua callout, scenario và practicePrompt.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài mỏng và các bước lặp giữa diagram, flow, list và keyTakeaways."
+}

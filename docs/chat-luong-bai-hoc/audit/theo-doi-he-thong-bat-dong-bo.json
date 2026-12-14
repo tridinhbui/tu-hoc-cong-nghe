@@ -1,0 +1,107 @@
+{
+  "slug": "theo-doi-he-thong-bat-dong-bo",
+  "id": 190,
+  "unit": "L013-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 3, "T5": 2, "T6": 2},
+  "total": 65,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Vì các chỉ số hàng đợi được tính trung bình nên che đi các trường hợp cá biệt",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: chính thân bài (sections[5]) dạy rằng 'Các chỉ số tổng hợp về hàng đợi cần thiết nhưng chúng không trả lời được câu hỏi về một trường hợp' - người hiểu bài bảo vệ được phương án này như một lý do vì sao bảng xanh không có nghĩa mọi việc ổn.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu sang một sai lầm thật không trùng luận điểm của bài, ví dụ 'Vì bảng theo dõi chỉ cập nhật khi có người mở trang' hoặc một nhầm lẫn về tồn đọng (backlog bằng 0 nghĩa là người tiêu thụ đang chạy).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Vì khoảng thời gian xử lý hoàn toàn không tính tới tất cả các lần thử lại khi có lỗi tạm thời",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: thời gian xử lý đo ở người tiêu thụ là theo từng lần thử, nên không gồm các lần thất bại trước và khoảng chờ backoff giữa chúng; đo từ lúc gửi tới lúc xong thì gồm cả hai. Đây là một lý do thật để đo đầu-cuối, và bài không dạy gì về thử lại để người học loại được nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhầm lẫn thật, ví dụ 'Vì thời gian xử lý đã bao gồm thời gian chờ trong hàng đợi nên đo đầu-cuối là đo trùng', hoặc dạy rõ rằng đầu-cuối gồm cả chờ lẫn thử lại rồi đổi đáp án đúng thành 'vì người dùng cảm nhận tổng của chờ và xử lý'.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì thời gian chờ trong hàng đợi thường lớn hơn nhiều so với thời gian xử lý thật",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án đúng dựa trên một khái quát quá mức: ở hệ thống khoẻ, chờ trong hàng đợi thường chỉ vài mili giây; chính sections[11].steps[2].detail nói 'có khi vài mili giây, có khi bốn mươi phút'. Lý do thật để đo đầu-cuối là người dùng cảm nhận tổng (như explanation của câu này nói), không phải chờ 'thường' lớn hơn. keyTakeaways[4] lặp lại khẳng định này.",
+      "nguon": null,
+      "de_xuat": "Đổi đáp án thành 'Vì người dùng cảm nhận tổng của thời gian chờ và xử lý, và phần chờ có thể lớn tuỳ ý' và sửa keyTakeaways[4] tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Nhiều hệ thống có mã định danh đi qua các lượt gọi HTTP rồi dừng lại ở biên hàng đợi.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không nói mã đi trong tin nhắn bằng cách nào (header/metadata của tin, chuẩn traceparent), vì sao nó hay rơi (thư viện tự truyền ngữ cảnh qua HTTP nhưng không qua producer/consumer, xử lý theo lô, fan-out một tin thành nhiều việc), và giới hạn của cách làm. Phần cơ chế duy nhất nằm ở flow.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout hoặc paragraph sections[5]/[8] bằng một đoạn cơ chế: đặt mã vào header tin nhắn, người tiêu thụ đọc ra và gắn vào ngữ cảnh nhật ký, trường hợp một tin sinh nhiều việc; kèm một khối code nhỏ sau khối thực hành cuối nếu cần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].label",
+      "quote": "Mã định danh, và nó phải đi qua hàng đợi",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ Anh phổ biến không xuất hiện: bài không một lần nói correlation ID / trace ID / distributed tracing, trong khi bài liền mạch go-loi-bang-log-va-ma-yeu-cau và nhat-ky-va-dau-vet-he-thong dùng 'mã yêu cầu' kèm correlation/trace; flow lại đổi sang 'mã theo vết'. 'người tiêu thụ' cho consumer cũng đứng một mình không kèm từ gốc.",
+      "nguon": null,
+      "de_xuat": "Lần đầu nêu thì ghi 'mã định danh (correlation ID / trace ID)' và 'người tiêu thụ (consumer)', dùng một tên thống nhất trong toàn bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Chỗ đứt là chỗ khó nối nhất vì thời điểm gửi và thời điểm xử lý cách nhau bất kỳ khoảng nào.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý dày giữa các trường: explanation quiz[0], [1], [2], [4] chép gần nguyên văn callout, paragraph sections[5], comparison và paragraph sections[9]; whyItMatters gần trùng lead; subtitle gần trùng summary.keyIdea; realWorldExample nhắc lại comparison. Lời giải không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Viết lại explanation để nói vì sao từng nhiễu sai; viết lại whyItMatters/realWorldExample sao cho thêm một góc nhìn (ví dụ một sự cố cụ thể).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Ba câu hỏi mà hệ thống bất đồng bộ phải trả lời được là gì?",
+      "loai": "quiz",
+      "vi_sao": "Quiz thiên về nhớ lại câu chữ của bài (câu 1 hỏi đúng danh sách ba câu hỏi, câu 4 hỏi ví dụ chỉ số mà bài đã đưa); bài có khối exercise nhưng không có câu đọc mã/dự đoán đầu ra nào.",
+      "nguon": null,
+      "de_xuat": "Thay một câu nhớ lại bằng câu dự đoán đầu ra từ dữ liệu exercise (ví dụ việc nào quá hạn khi đổi mốc), hoặc câu chẩn đoán: nhật ký người tiêu thụ không có ma_vet - đứt ở bước nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10]",
+      "quote": "Đo từ đầu tới cuối, không chỉ đo phía người tiêu thụ",
+      "loai": "su-pham",
+      "vi_sao": "Exercise không có explanation nói vì sao mã khởi đầu sai (chuẩn mục 5), và bài không có callout 'Sai lầm thường gặp' trong thân bài - sai lầm chính chỉ nằm ở summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Thêm explanation cho exercise; thêm callout sai lầm thường gặp sau khối thực hành cuối (trước closing).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[10] exercise.starter", "ket_qua": "lech", "ghi_chu": "Đúng ý đồ: in tổng 1s/2s/2s và 'quá hạn: không', trượt expectedOutput."},
+    {"where": "sections[10] exercise.solution", "ket_qua": "khop", "ghi_chu": "python3 in đúng expectedOutput: v2 tổng 47s, quá hạn: v2. Phải sửa đúng phép tính xong - gui mới qua."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập đo đầu-cuối có mã khởi đầu đúng hình dạng mà sai giá trị, và flow lần theo ma_vet qua từng chặng cho thấy đúng chỗ luồng đứt.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài mỏng và nhiều câu được chép lại nguyên văn sang lời giải quiz, takeaways và các trường tóm tắt."
+}

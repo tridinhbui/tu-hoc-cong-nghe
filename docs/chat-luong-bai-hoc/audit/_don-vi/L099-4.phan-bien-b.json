@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tap-mau-ai-cho-to-truong-va-qc-capstone",
+    "where": "practicePrompt.options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Phần 'không dạy' là thật: đọc cả bài (lead, feynman, paragraph, list 5 mẫu, flow 5 bước, comparison, callout, aiLab, scenario, application) không chỗ nào nói đưa một báo cáo mẫu đã kiểm vào mẫu; flow chỉ có chỗ trống, việc + giới hạn, cách kiểm, thử và sửa. Nhưng mức High bị thổi phồng: (1) bản thân khẳng định đúng về thực hành — few-shot là kỹ thuật chính thống để giữ khuôn đầu ra; (2) mâu thuẫn với quiz[0] chỉ một phần: nhiễu ở quiz[0] là 'báo cáo cũ của ca khác để AI chép lại' (chép nội dung, chưa kiểm), còn practicePrompt nói 'đã kiểm' và lời giải nói để người mới 'bắt chước' — hai ý khác nhau, dù bài không nói rõ ranh giới (ví dụ chỉ để bắt chước khuôn, không lấy số); (3) đáp án vẫn chọn được không mơ hồ vì nửa đầu 'chỗ trống rõ cho từng loại dữ liệu' được dạy ở flow bước 2 và aiLab, còn ba nhiễu (giới thiệu dài, từ hoa mỹ, lời nhắc chung) đều bị bài hoặc lời giải loại rõ; (4) practicePrompt là câu hình thành, không vào avg_quiz_score. Lỗi thật nhưng nhẹ: nên thêm vào thân bài một câu về ví dụ mẫu có nhãn 'chỉ minh hoạ khuôn, không chép số', hoặc bỏ vế 'ví dụ' khỏi đáp án.",
+    "bang_chung": "lib/lessons-data/tap-mau-ai-cho-to-truong-va-qc-capstone.json: flow.steps = [Chọn việc lặp lại, Viết bối cảnh có chỗ trống, Ghi việc cần làm và giới hạn, Thêm cách kiểm, Thử và sửa] — không bước nào nói ví dụ mẫu; quiz[0].options[0] = 'Một đoạn báo cáo cũ của ca khác để AI chép lại' vs practicePrompt.explanation 'một ví dụ đã kiểm để bắt chước'. Nguồn: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices — 'Examples are one of the most reliable ways to steer Claude’s output format'."
+  }
+]

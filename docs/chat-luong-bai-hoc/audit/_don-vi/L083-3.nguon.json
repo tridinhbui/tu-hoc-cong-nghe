@@ -1,0 +1,38 @@
+{
+  "unit": "L083-3",
+  "claims": [
+    {
+      "slug": "thong-bao-thay-doi-chinh-sach-de-khong-gay-hoang-mang",
+      "where": "realWorldExample.description (cũng ở sections[5].right.text)",
+      "quote": "Công ty đổi cách tính phép: từ cộng một lần đầu năm sang tích luỹ theo tháng, tổng số ngày cả năm không đổi.",
+      "claim": "Đổi phép năm từ cộng một lần đầu năm sang cộng dần theo tháng, tổng số ngày không đổi, phù hợp BLLĐ 2019 Điều 113.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ tình huống (là minh hoạ về cách viết thông báo, không dạy luật). Có thể thêm một câu: chính sách phép vẫn phải bảo đảm tối thiểu theo Bộ luật Lao động; kiểm tra với bộ phận pháp chế trước khi đổi.",
+      "ghi_chu": "Hết ngân sách WebSearch của lượt (giới hạn 200 lượt chia chung); WebFetch thuvienphapluat.vn bị 403. Không có URL nào đã mở được nên không ghi nguồn. Theo hiểu biết sẵn có (chưa đối chiếu được văn bản trong phiên này): Điều 113 khoản 1 cho 12 ngày với người làm đủ 12 tháng, khoản 2 tính theo tỷ lệ tháng cho người chưa đủ 12 tháng, khoản 4 giao NSDLĐ quy định lịch nghỉ sau khi tham khảo ý kiến NLĐ và cho phép thoả thuận nghỉ nhiều lần. Luật không quy định rõ cơ chế 'cộng dần theo tháng' với người đã đủ 12 tháng; đây là vùng xám về mức độ hạn chế quyền nghỉ sớm trong năm, nhưng tình huống giữ nguyên tổng số ngày và chỉ là bối cảnh minh hoạ. Cần tra lại vbpl.vn/thuvienphapluat.vn."
+    },
+    {
+      "slug": "viet-nhan-xet-danh-gia-cuoi-nam-cu-the",
+      "where": "sections[10].text (liên quan: application.message)",
+      "quote": "Dùng tên viết tắt khi soạn với AI nếu công ty chưa duyệt công cụ đó",
+      "claim": "Đổi họ tên thành tên viết tắt là đủ để đưa nhận xét đánh giá vào công cụ AI công ty chưa duyệt.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nên sửa dù chưa đối chiếu được văn bản: 'Chỉ soạn bằng công cụ AI công ty đã duyệt; tên viết tắt không làm nhận xét hết là dữ liệu cá nhân, vì đồng nghiệp vẫn nhận ra người được nói tới qua sự việc.' Câu ở application.message đã nói dùng công cụ công ty cho phép, nên sections[10] đang mâu thuẫn với chính bài.",
+      "ghi_chu": "Không tra được nguồn trong phiên (hết ngân sách WebSearch). Theo hiểu biết sẵn có, chưa xác minh: Luật BVDLCN số 91/2025/QH15 (hiệu lực 1/1/2026) và Nghị định 13/2023 định nghĩa dữ liệu cá nhân là thông tin xác định hoặc GIÚP xác định một người cụ thể. Một nhận xét gắn tên viết tắt cùng sự việc cụ thể trong nhóm nhỏ gần như chắc chắn vẫn giúp xác định người đó, nên vẫn là dữ liệu cá nhân; dữ liệu đánh giá có thể ảnh hưởng tới lương thưởng. Câu trong bài ngầm cho phép dùng công cụ chưa duyệt khi đã viết tắt tên, dễ dạy sai. Nếu xác minh được, khả năng cao là 'sai', mức High."
+    },
+    {
+      "slug": "doc-so-lieu-nghi-viec-va-hoi-dung-cau",
+      "where": "quiz[3].explanation (liên quan: quiz[3].options[1], keyTakeaways[3], sections[6].text)",
+      "quote": "Bỏ họ tên và lương giảm rủi ro lộ dữ liệu cá nhân, mà câu trả lời vẫn tốt.",
+      "claim": "Bảng nghỉ việc đã bỏ họ tên và lương (còn phòng, tháng, thâm niên, lý do) giảm rủi ro lộ dữ liệu cá nhân.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Câu 'giảm rủi ro' về logic là đúng (không nói là hết rủi ro), và sections[6] đã yêu cầu dùng công cụ công ty đã duyệt. Có thể thêm vào explanation hoặc sections[6]: 'Phòng nhỏ cộng tháng nghỉ và thâm niên vẫn có thể chỉ ra đúng một người, nên bảng này vẫn chỉ đưa vào công cụ đã duyệt.'",
+      "ghi_chu": "Không tra được nguồn trong phiên (hết ngân sách WebSearch). Theo hiểu biết sẵn có, chưa xác minh: theo Luật 91/2025/QH15 và Nghị định 13/2023, dữ liệu vẫn là dữ liệu cá nhân nếu còn giúp xác định được người cụ thể. Ghép phòng + tháng + thâm niên + lý do nghỉ trong phòng ít người có thể nhận diện lại, nên bỏ họ tên chỉ là khử nhận dạng một phần. Bài không nói bảng đã hết là dữ liệu cá nhân, và đã kèm yêu cầu dùng công cụ được duyệt, nên nhiều khả năng không sai, chỉ thiếu sắc thái."
+    }
+  ]
+}

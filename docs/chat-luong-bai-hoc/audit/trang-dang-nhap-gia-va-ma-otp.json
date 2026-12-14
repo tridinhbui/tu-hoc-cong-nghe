@@ -1,0 +1,130 @@
+{
+  "slug": "trang-dang-nhap-gia-va-ma-otp",
+  "id": 354,
+  "unit": "L032-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 4,
+    "T3": 4,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 82.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].concepts[2].def",
+      "quote": "Loại có hiện số để khớp thì khó lừa hơn.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bảng có tiêu đề 'trước một trang giả'; khớp số chỉ chống dội thông báo (MFA fatigue), còn với trang giả đứng giữa thì chính bạn đang đăng nhập, số hiện trên trang giả được chuyển tiếp từ trang thật và bạn khớp đúng - nên câu này gợi ý sai rằng khớp số giúp chống trang giả.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: khớp số chống được thông báo bạn không tự gây ra, nhưng không chống được trang giả đứng giữa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Đổi mật khẩu sau đó không tự đẩy họ ra.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối; một số dịch vụ lớn (vd. Google) đăng xuất các phiên khác khi đổi mật khẩu. Bài 6 (bao-mat-tai-khoan-toi-thieu) viết đúng mức hơn: 'Với nhiều dịch vụ'. Lời khuyên đăng xuất mọi thiết bị vẫn đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'thường không tự đẩy họ ra' ở flow, explanation câu mở đầu và practicePrompt.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Nạn nhân đều đã bật xác thực hai lớp",
+      "loai": "nguon",
+      "vi_sao": "Công bố của Microsoft (2022) nói kỹ thuật này vượt được xác thực hai lớp, không nói mọi nạn nhân trong chiến dịch hơn 10.000 tổ chức đều đã bật nó.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Kỹ thuật này vượt qua được cả tài khoản đã bật xác thực hai lớp'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao trang giả vượt qua được mã OTP dù mã chỉ có hiệu lực 30 giây?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python về so khớp tên miền nhưng không câu quiz nào đọc mã/dự đoán đầu ra (chuẩn mục 5.1), dù câu 'endswith nhận nhầm host nào' là câu chẩn đoán tự nhiên.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu có mã trong rào: host nào bị `host.endswith(MIEN)` nhận nhầm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Người tự xưng bộ phận hỗ trợ đề nghị bạn đọc mã OTP vừa nhận để \"hủy yêu cầu đổi mật khẩu\". Bạn làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Kịch bản gọi điện xin mã OTP không được dạy trong sections (chỉ có ở keyTakeaways và hàng feynman nằm trong mục gập); thân bài chỉ nói về trang giả.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph hoặc callout: cùng cơ chế chuyển tiếp, người gọi chính là 'trang giả' bằng giọng nói.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Khi tạo passkey, điện thoại ghi nhớ nó thuộc về đúng tên miền nào.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế passkey chỉ được nêu ('gắn với tên miền'), không giải thích bước trình duyệt/hệ điều hành kiểm tên miền trước khi ký; passkey cũng có thể nằm trên máy tính hay khóa phần cứng, không chỉ điện thoại.",
+      "nguon": null,
+      "de_xuat": "Thêm một bước: trình duyệt đọc tên miền thật của trang và chỉ đưa ra passkey đã lưu cho đúng tên miền đó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Kiểm tra tên miền: sửa một dòng so khớp sai",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải sửa hai dòng (thêm host.lower() và đổi điều kiện), không phải một.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'sửa phép so khớp quá lỏng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].explanation",
+      "quote": "Tên máy chủ không phân biệt hoa thường nên NGAN-HANG-ABC.VN là host hợp lệ",
+      "loai": "su-pham",
+      "vi_sao": "Không nói giới hạn của phép so khớp: tên miền dùng ký tự giống (homograph/punycode) hay dấu chấm cuối vẫn qua được, trong khi đó là kiểu nhái thật.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về giới hạn: so chuỗi không bắt được tên miền dùng ký tự trông giống.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Starter trượt như dự kiến: nhận nhầm evilngan-hang-abc.vn, xngan-hang-abc.vn và loại NGAN-HANG-ABC.VN."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng sáu dòng expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "\"Năm 2022, Microsoft công bố một chiến dịch giả mạo trang đăng nhập nhắm vào hơn 10.000 tổ chức. Nạn nhân đều đã bật xác thực hai lớp\" — nguồn gốc (blog Microsoft 07/2022) có nói mọi nạn nhân đã bật xác thực hai lớp không?",
+    "\"Đổi mật khẩu sau đó không tự đẩy họ ra.\" — Google/Microsoft có đăng xuất các phiên khác khi đổi mật khẩu không (hành vi 2026)?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bao-mat-tai-khoan-toi-thieu",
+      "noi_dung": "Bài 6 viết 'Với nhiều dịch vụ, phiên đăng nhập lạ vẫn còn hiệu lực sau khi đổi mật khẩu' (có điều kiện), bài này khẳng định tuyệt đối 'không tự đẩy họ ra'."
+    }
+  ],
+  "diem_manh": "Cơ chế trang giả đứng giữa được giải từng bước trong flow và nối thẳng tới lý do OTP thua còn passkey thắng, với bài tập so khớp tên miền gắn đúng cơ chế.",
+  "giong_van": "Giọng như người giải thích cho đồng nghiệp, ẩn dụ cửa/chìa khóa rõ; chỉ hai heading nên phần giữa bài dựa vào bảng và scenario."
+}

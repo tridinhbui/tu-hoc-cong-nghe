@@ -1,0 +1,117 @@
+{
+  "slug": "viet-lai-doan-van-trong-tai-lieu-dang-mo",
+  "id": 2260,
+  "unit": "L108-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].responses[1].text",
+      "quote": "Con số 120 và hạn cụ thể đã mất dù bạn đã dặn - vì lời dặn thiếu người đọc và độ dài nên nó chọn độ mơ hồ.",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên mà mọi requires đều tốt, nên người học chọn đúng 'audience' và 'keep' nhưng sai 'style' cũng nhận phản hồi này - bị báo là 'thiếu người đọc và độ dài' dù vừa chọn đúng. Ngoài ra phản hồi dạy một nhân quả sai: dặn đích danh ba ý phải giữ mà vẫn mất cả ba vì thiếu người đọc, mâu thuẫn với feedback của chính phương án 'keep' ('nên bản gọn phải chứa cả ba').",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi cho tổ hợp audience+keep (giữ đủ ý, chỉ khó dò vì không có danh sách đã rút), và viết lại phản hồi keep-only cho khớp: giữ được ba ý nhưng dài/văn hoa vì không có người đọc và độ dài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Trợ lý trong tài liệu đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Khối feynman là phép so sánh trực giác duy nhất của bài (người biên tập ngồi cạnh), nhưng feynman bị đưa vào mục gập 'Học sâu hơn' ở cuối nên phần lớn người học không thấy; thân bài hiển thị nhảy thẳng từ lead sang 'Vấn đề'.",
+      "nguon": null,
+      "de_xuat": "Đưa câu so sánh người biên tập vào paragraph đầu sau heading, giữ feynman làm phần đào sâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Người viết bỏ chữ theo độ quan trọng của ý; trợ lý bỏ chữ theo độ mượt của câu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế cốt lõi của bài chỉ được nêu trong một câu, không giải thích vì sao mô hình thiên về câu mượt (nó không biết ý nào quan trọng với người đọc cụ thể) và không nói giới hạn: mô hình vẫn giữ con số khi được dặn. Khẳng định tuyệt đối dễ thành quá đơn giản hoá.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối: mô hình không biết người đọc cần gì nên dùng độ tự nhiên của câu làm tiêu chí; khi được dặn ý phải giữ thì nó thường giữ, nên dặn + dò là hai lớp bảo vệ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Bước 1: chọn một đoạn, không chọn cả tài liệu.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước chép lại gần nguyên năm bước của flow ngay trên nó (bôi đen đoạn - dặn - dò - nhận), rồi đứng liền với comparison mà không có paragraph nối: hai khối liệt kê liền nhau và lặp ý.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nói hệ quả của flow, rồi một câu nối dẫn sang comparison 'giao gì / giữ gì'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: viết gọn thì mất gì?",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; flow, list, comparison, callout, aiLab, scenario xếp liền nhau không có mệnh đề dẫn, nên đọc heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước flow ('Dặn ba điều trước, dò từng ý sau') và trước comparison ('Trợ lý sửa câu, bạn giữ quyết định').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Khi bạn chưa biết chính xác mình muốn nói gì và mong nó biết thay",
+      "loai": "quiz",
+      "vi_sao": "Lời giải nói 'nếu chính bạn chưa rõ ý thì nó chỉ đoán thay, nên hãy nghĩ ý trước rồi mới nhờ' - tức là trường hợp này cũng không nên giao cho trợ lý; người hiểu bài có thể bảo vệ nhiễu này như một lúc nên tự viết.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm rõ ràng hơn, hoặc nói rõ trong lời giải vì sao 'tự nghĩ ý rồi vẫn nhờ' khác với 'viết tay'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Lỗi chính tả, vì trợ lý viết sai chữ \"vận hành\" trong câu trả lời",
+      "loai": "quiz",
+      "vi_sao": "Vài nhiễu gần như vô nghĩa, bị loại ngay: 'lỗi chính tả' khi chữ không sai, 'được gửi tự động cho đồng nghiệp' (quiz[2]), 'trợ lý chỉ xử lý được đoạn ngắn hơn' (quiz[4]). Câu bốn phương án thành câu hai-ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Chỉ mất nguyên nhân, con số vẫn còn trong câu khác', 'Còn trong lịch sử phiên bản nên không cần lưu riêng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Trợ lý trong trình soạn thảo rút ngắn quãng đường, nhưng không rút ngắn trách nhiệm đọc lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'trợ lý sửa, bạn dò và chịu trách nhiệm' lặp ở subtitle, feynman.oneLiner, keyIdea, keyTakeaways[0] và closing[0] với câu gần như cùng nội dung, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm một góc mới, ví dụ chi phí: ba phút dò rẻ hơn một câu hỏi của sếp trong cuộc họp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong question; đã kiểm logic chọn phản hồi của aiLab trong components/lesson-blocks/AiLabBlock.tsx (responses.find theo requires)."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống cụ thể (120 đơn, hạn 5/10) xuyên suốt từ aiLab tới scenario, và câu mở đầu chỉ đúng rủi ro thật của việc viết gọn: mất ý mà không hiện ra.",
+  "giong_van": "Câu ngắn, tự nhiên, xưng hô gần gũi; nhưng bài chỉ có một heading và nhiều khối xếp liền nên đọc như một chuỗi thẻ hơn là một mạch giải thích."
+}

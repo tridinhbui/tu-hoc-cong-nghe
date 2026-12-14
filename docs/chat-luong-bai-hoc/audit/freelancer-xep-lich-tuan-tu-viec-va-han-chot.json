@@ -1,0 +1,132 @@
+{
+  "slug": "freelancer-xep-lich-tuan-tu-viec-va-han-chot",
+  "id": 2235,
+  "unit": "L105-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 65.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].nodes.s1.text",
+      "quote": "Khách A hạn thứ Sáu tuần sau chưa gấp",
+      "loai": "su-pham",
+      "vi_sao": "Tình huống tự mâu thuẫn: hạn của khách A đã là thứ Sáu tuần sau, nên dời việc của A sang tuần sau không phải là lùi hạn và không cần xin phép. Thế mà s2 viết 'Khách A hỏi vì sao lùi', lựa chọn đúng là xin 'lùi tới thứ Ba tuần sau' - sớm hơn hạn gốc - và nhánh bad_promise 'Hứa vẫn giao thứ Sáu ... Thứ Năm bạn xin lỗi vì chưa xong' chỉ đúng nếu hạn là thứ Sáu tuần này. Người học được dạy một tin nhắn lùi hạn vô lý như cách làm đúng.",
+      "nguon": null,
+      "de_xuat": "Sửa s1 thành 'Khách A hạn thứ Sáu tuần này, chưa gấp bằng B' (hoặc đổi ngày mới trong s2 sang sau thứ Sáu tuần sau) cho cả ba nút khớp nhau.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "nếu mỗi việc thêm 1 giờ thì nên lùi poster A",
+      "loai": "ky-thuat",
+      "vi_sao": "Đã tính lại: 35 giờ + 5 × 1 giờ trao đổi = 40 giờ, đúng bằng 40 giờ có (8 giờ × 5 ngày), không vượt. Chính prompt trong aiLab chỉ yêu cầu nêu việc lùi 'nếu tổng vượt giờ có', và poster A có hạn thứ Sáu, nên lùi nó là trễ hạn. Ghi chú mâu thuẫn với phép cộng mà bài dạy làm tiêu chí.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: 'nếu mỗi việc thêm 1 giờ thì tổng là 40/40, vừa khít, không còn giờ dự phòng; một việc kéo dài là phải lùi, nên báo trước cho khách có hạn muộn nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "Thứ Năm: logo A hoàn tất;",
+      "loai": "ky-thuat",
+      "vi_sao": "Theo chính lịch này logo A nhận 2 giờ thứ Hai + 6 giờ thứ Ba = 8 giờ, tức xong từ thứ Ba; ghi 'hoàn tất' ở thứ Năm gây hiểu nhầm khi người học tự cộng giờ như bài yêu cầu.",
+      "nguon": null,
+      "de_xuat": "Ghi 'Thứ Ba: logo A hoàn tất (hạn thứ Năm)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "AI được dặn xếp lịch thật gọn gàng và đẹp mắt nên tự biết việc nào gấp",
+      "loai": "quiz",
+      "vi_sao": "Mệnh đề 'nên tự biết việc nào gấp' độn vào làm câu thành vô lý; tương tự quiz[2].options[0] ', dù bạn làm nhanh cỡ nào'. Nhiễu bị loại bằng cảm giác câu chữ chứ không bằng hiểu bài.",
+      "nguon": null,
+      "de_xuat": "Viết thành một sai lầm thật: 'Dặn AI ưu tiên việc gấp, để nó tự suy ra hạn từ tên việc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: lịch trông đầy đặn mà vẫn lỡ hẹn",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; chart, flow, list, aiLab, callout, scenario nối nhau không có heading dẫn lập luận. Đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề, vd. 'Tuần có sức chứa, và phép cộng nói trước khi khách nói', 'Không vừa thì lùi việc có hạn muộn nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[1]",
+      "quote": "Việc 2: ước lượng giờ theo lần làm trước của bạn, thêm giờ trao đổi.",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài phụ thuộc vào số giờ ước lượng nhưng cách ước lượng chỉ có một dòng; không nói ước lượng thường lạc quan, không nói giữ giờ dự phòng cho việc phát sinh. Lịch 'vừa khít 40/40' được coi là khả thi.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph về ước lượng lệch và giữ 10-20% giờ trống; nối với application.secondary (đo giờ thật so với ước lượng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Lịch AI xếp có việc thứ Ba mà khách chưa từng nói hạn.",
+      "loai": "bien-tap",
+      "vi_sao": "'việc thứ Ba' đọc được thành 'việc thứ ba' (việc số 3) hoặc 'việc có hạn thứ Ba'; câu hỏi mơ hồ đúng chỗ cần rõ.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Lịch AI xếp ghi một việc có hạn thứ Ba, nhưng khách chưa từng nói hạn đó.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Việc 1: ghi hạn do khách nói, không ghi hạn bạn đoán.",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn 'Việc 1-4' dùng cho các bước, trong khi cả bài dùng 'việc' để chỉ việc của khách; dễ nhầm bước với công việc.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành 'Bước 1-4' hoặc bỏ nhãn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8].responses[0].text",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 5 việc 8+7+5+9+6 = 35; lịch 8/8/8/8/3 = 35, mỗi việc đủ giờ và xong trước hạn; với +1 giờ/việc tổng 40 = sức chứa 40."
+    },
+    {
+      "where": "sections[4].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "max(0, tong - x*(lam+trao)) tính ở mọi biên thanh trượt (tong 20/60, lam 1/12, trao 0/4, x 0/10): không NaN/Infinity; mặc định cho 40,33,26,19,12,5,0 - khớp đoạn sections[5]."
+    },
+    {
+      "where": "quiz[3].options",
+      "ket_qua": "khop",
+      "ghi_chu": "5×(6+1)=35, 6×6=36, 5×6=30, 6+1=7; correct=2 trỏ 35."
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "46-8=38 < 40."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài biến lập lịch thành một phép cộng kiểm được: chart sức chứa có thanh trượt, aiLab có lịch đầy đủ số giờ từng ngày và quiz tính giờ có phương án nhiễu mang phép tính.",
+  "giong_van": "Câu ngắn, ẩn dụ vali dễ hiểu; điểm trừ là tình huống lùi hạn tự mâu thuẫn và vài phương án nhiễu bị độn chữ."
+}

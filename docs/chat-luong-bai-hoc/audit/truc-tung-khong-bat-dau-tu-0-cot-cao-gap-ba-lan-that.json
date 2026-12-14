@@ -1,0 +1,127 @@
+{
+  "slug": "truc-tung-khong-bat-dau-tu-0-cot-cao-gap-ba-lan-that",
+  "id": 2645,
+  "unit": "L146-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 65.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "summary.formula",
+      "quote": "Chênh thật (%) = (số lớn − số nhỏ) ÷ số nhỏ × 100, chứ không đọc từ chiều cao cột.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mức chênh phải tính trên mốc so sánh (kỳ trước), không phải luôn trên số nhỏ. Doanh thu giảm từ 110 xuống 100 thì là giảm 9,1% ((100 − 110) ÷ 110), nhưng công thức của bài cho 10%. Bài lặp công thức này ở keyTakeaways[1], diagram[2], sections[5].steps[2], sections[10].items[2] và application, nên người học sẽ báo sai mọi đợt giảm.",
+      "nguon": null,
+      "de_xuat": "Viết \"(số mới − số cũ) ÷ số cũ\", hoặc (B − A) ÷ A như bài bieu-do-cat-cut-truc-so-khong-bat-dau-tu-0, và thêm một câu về chiều giảm.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Cột thứ hai trông cao gấp ba cột đầu (7 so với 2, làm tròn).",
+      "loai": "quiz",
+      "vi_sao": "Phần nhìn thấy là 7 và 2, tức gấp 3,5 lần, không phải gấp ba; \"làm tròn\" không cho ra 3. Phương án đúng về số học \"250%, vì (7 − 2) ÷ 2\" lại cũng ứng với gấp 3,5, nên đề tự lệch với phương án.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"trông cao gấp hơn ba lần (7 so với 2)\" hoặc chọn mốc 47,5 để ra 7,5 và 2,5.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Chấp nhận được và không cần ghi gì, người xem sẽ tự hiểu",
+      "loai": "quiz",
+      "vi_sao": "Với biểu đồ đường, trục khác 0 có nhãn số rõ ràng là cách làm chuẩn; nhiều hướng dẫn không đòi ghi riêng \"trục không bắt đầu từ 0\". Phương án nhiễu này gần như có thể bảo vệ được, và ranh giới với đáp án chỉ nằm ở chữ \"ghi rõ\" vốn không được định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Viết rõ đáp án là \"chấp nhận được nếu nhãn trục hiển thị rõ\", và đổi nhiễu thành \"Chấp nhận được, kể cả khi ẩn nhãn trục tung cho gọn\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Kéo thanh trượt để xem khi trục bắt đầu ở điểm x, mức chênh nhìn thấy lớn hơn mức chênh thật bao nhiêu.",
+      "loai": "bien-tap",
+      "vi_sao": "Thanh trượt chỉ điều chỉnh a và b; điểm bắt đầu trục là trục hoành của biểu đồ, không phải thanh trượt. Trục hoành cũng dừng ở 85, nên ví dụ chính của bài (trục từ 95, chênh nhìn thấy 200%) không bao giờ hiện ra; ở giá trị mặc định đường chênh nhìn thấy chỉ lên tới 66,7%.",
+      "nguon": null,
+      "de_xuat": "Sửa caption: \"Trục ngang là điểm bắt đầu của trục tung; kéo thanh trượt để đổi giá trị hai cột\". Nếu validator cho phép thì nới x tới 95 (với a tối thiểu lớn hơn 95).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[0]",
+      "quote": "Bước 1 - Nhìn số thấp nhất trên trục tung.",
+      "loai": "bien-tap",
+      "vi_sao": "list ở sections[10] chép lại gần nguyên bốn bước của flow ở sections[5], rồi đứng liền với closing (hai khối liệt kê không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ list, hoặc thay bằng một paragraph về hệ quả (ảnh vẫn ở lại trong slide sau khi bạn nói đúng số).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Cùng số liệu, hai cách vẽ, hai câu chuyện",
+      "loai": "su-pham",
+      "vi_sao": "Đây là heading duy nhất của bài, nên chart, flow, aiLab, comparison, scenario, callout và list đứng chung dưới một ý. Phép so bức tường che chồng sách (trực giác tốt nhất của bài) nằm trong feynman ở sections[1], tức mục gập mà phần lớn người học không mở.",
+      "nguon": null,
+      "de_xuat": "Thêm heading cho \"Tính chênh thật thế nào\" và \"Khi nào được cắt trục\"; đưa hình ảnh bức tường vào paragraph ở sections[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Nếu quyết định có liên quan tới tiền hay hợp đồng, hỏi kế toán trưởng hoặc chuyên gia trước khi đưa biểu đồ vào báo cáo.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chung chung, không liên quan tới việc cắt trục và làm loãng callout.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Xoá hết tóm tắt vì AI không bao giờ đọc được biểu đồ",
+      "loai": "quiz",
+      "vi_sao": "Khẳng định tuyệt đối \"không bao giờ\" nên bị loại ngay khi đọc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, vd. \"Giữ câu nhưng thêm chú thích 'theo hình' sau cụm gấp ba\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "openingOptions / explanation, quiz[0], practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: (110−100)/100=10%; (15−5)/5=200%; 10/210≈4,8%≈5%; (55−50)/50=10%; (7−2)/2=250%; 7/2=3,5 (đề ghi gấp ba)."
+    },
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Duyệt toàn bộ lưới a∈[90,200], b∈[90,250], x∈[0,85]: a−x ≥ 5 nên không chia cho 0; (b−a)/(a−x) đúng là chênh của phần nhìn thấy. Mặc định x=85 cho 66,7%."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bieu-do-cat-cut-truc-so-khong-bat-dau-tu-0",
+      "noi_dung": "Bài kia dạy chênh thật = (B - A) ÷ A (tính trên mốc so sánh); bài này dạy (lớn − nhỏ) ÷ nhỏ, cho kết quả khác khi số giảm."
+    }
+  ],
+  "diem_manh": "Cơ chế được cho thấy chứ không chỉ nêu: phần cột còn nhìn thấy, phép so bức tường, biểu đồ chênh thật và chênh nhìn thấy, và các phương án nhiễu mang đúng phép tính sai (200%, 5%, đo bằng thước).",
+  "giong_van": "Câu ngắn, ví dụ số nhất quán từ đầu đến cuối; trừ điểm vì chỉ có một heading và list cuối chép lại flow."
+}

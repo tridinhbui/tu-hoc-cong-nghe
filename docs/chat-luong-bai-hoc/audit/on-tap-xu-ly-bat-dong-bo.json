@@ -1,0 +1,131 @@
+{
+  "slug": "on-tap-xu-ly-bat-dong-bo",
+  "id": 200,
+  "unit": "L014-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 56.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Đặt mức ngưỡng cảnh báo cho tuổi của tin nhắn cũ nhất trong hàng đợi",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là 'Quyết định nào nên đưa ra TRƯỚC khi cần dùng tới nó?' - một cảnh báo chỉ kêu nếu nó đã được đặt trước khi tồn đọng xảy ra, nên đặt ngưỡng cảnh báo cũng là quyết định phải làm trước. Người hiểu bài bảo vệ được phương án này (bài case-mot-hang-doi-bi-ton-dong kể đúng cái giá của cảnh báo đặt sai từ trước: kêu muộn hai giờ). Số lần thử lại trước khi sang thư chết (options[1]) cũng phải chọn trước lúc triển khai. Lời giải phân biệt bằng 'đổi được bất cứ lúc nào', nhưng câu hỏi không hỏi điều đó.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Quyết định nào khó đổi nhất khi đang có sự cố?' hoặc 'Quyết định nào là thay đổi cấu trúc mã chứ không phải cấu hình?', khớp với tiêu chí lời giải dùng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].rows[1][2]",
+      "quote": "Việc không làm lại được như gửi thư — phải đặt ở cuối luồng",
+      "loai": "ky-thuat",
+      "vi_sao": "Lời khuyên 'đặt ở cuối' là của bù trừ (bước không thu hồi được thì xếp cuối, như bài bu-tru-loi-thay-vi-giao-dich-phan-tan dạy và như chính dòng 'Hành động bù trừ' ngay dưới nói). Với nhận trùng, đặt gửi thư ở cuối không ngăn thư gửi hai lần khi tin được giao lại; bài bat-bien-khi-lap-lai-dieu-kien-bat-buoc dạy cách khác: 'Ghi lại đã gửi trước, rồi mới gửi email'. Ô này gán nhầm cách chữa của cơ chế này sang cơ chế kia, trong đúng bảng dạy 'mỗi cơ chế chặn đúng một kiểu hỏng'.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'Hiệu ứng ra bên ngoài như gửi thư - phải ghi lại đã gửi trước khi gửi, hoặc dùng khoá chống trùng của nhà cung cấp'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Giao dịch ngăn được việc nhận trùng nếu người tiêu thụ đọc và ghi trong cùng phạm vi",
+      "loai": "quiz",
+      "vi_sao": "Mẫu inbox / idempotent consumer làm đúng điều này: trong một giao dịch, đọc bảng 'tin đã xử lý', ghi hiệu ứng và đánh dấu đã xử lý. Người biết mẫu đó có thể bảo vệ phương án; phương án sai chỉ vì nó không nói 'đọc' là đọc dấu chống trùng. Lời giải không giải thích vì sao phương án này sai, chỉ bàn phương án 'Giao dịch chỉ không…'.",
+      "nguon": null,
+      "de_xuat": "Viết rõ sai lầm: 'Giao dịch ngăn được việc nhận trùng vì lần chạy thứ hai sẽ bị cơ sở dữ liệu từ chối', và thêm một câu vào lời giải nói giao dịch chỉ chặn trùng khi bên trong nó có một dấu chống trùng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].segments[4].error",
+      "quote": "Ngưỡng cảnh báo hợp lý dựa vào thời gian cần để tiêu hết tồn đọng, chứ không phải một con số tuyệt đối.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng bài, quiz[3].explanation nói 'cảnh báo nên đặt theo tuổi tin nhắn cũ nhất và tốc độ tăng' (đúng như bài case-mot-hang-doi-bi-ton-dong). Bài ôn tập đưa hai quy tắc cảnh báo khác nhau mà không nối chúng; người học không biết chọn cái nào.",
+      "nguon": null,
+      "de_xuat": "Thống nhất về tuổi tin nhắn cũ nhất và tốc độ tăng, hoặc nói rõ thời gian tiêu hết tồn đọng là một cách tính khác của cùng ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Chặng này có nhiều cơ chế, và chúng chỉ có nghĩa khi bạn nhớ được mỗi cơ chế sinh ra để chặn kiểu hỏng nào.",
+      "loai": "bien-tap",
+      "vi_sao": "Trùng nguyên văn câu đầu của sections[0] lead. Ngoài ra closing gần trùng application.message/secondary và practicePrompt.explanation ('Ba câu này bắt được ba kiểu hỏng tạo ra dữ liệu sai một cách im lặng'); callout sections[6] trùng nguyên văn quiz[4].explanation; diagram chép lại list sections[2]; realWorldExample chép lại comparison sections[4].",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường ở vị trí sau sao cho mỗi trường thêm một góc nhìn; không chép câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Bốn chỗ dễ nhầm",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không có ví dụ thật nào - chỉ tóm lại khối comparison. Bài ôn tập mất cơ hội ghép bốn cơ chế vào một sự cố thật (vd. luồng đặt hàng của bài mot-luong-dat-hang-bat-dong-bo).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sự cố cụ thể đi qua cả bốn kiểu hỏng, mỗi kiểu chỉ ra cơ chế chặn nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Bốn quyết định",
+      "loai": "su-pham",
+      "vi_sao": "Ba heading 'Bốn quyết định', 'Bốn chỗ dễ nhầm', 'Quyết định phải làm sớm' là nhãn, không phải mệnh đề; thân bài không có một paragraph nào, chỉ list - comparison - callout gồm khẳng định không giải thích vì sao (vd. vì sao ưu tiên không giải phóng người tiêu thụ đang bận). Cơ chế chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề lập luận và thêm paragraph nối giữa các khối, mỗi chỗ dễ nhầm một câu 'vì sao'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[1]",
+      "quote": "Ai chịu việc nhận trùng - viết lại thao tác cho bất biến, hoặc khoá chống trùng do BÊN GỌI sinh.",
+      "loai": "bien-tap",
+      "vi_sao": "Toàn bài dùng 'bất biến khi lặp lại', 'khoá chống trùng', 'hộp thư đi', 'hàng đợi thư chết', 'người tiêu thụ' mà không kèm một lần thuật ngữ gốc (idempotent, idempotency key, outbox, dead-letter queue, consumer). Đây là bài ôn, đúng chỗ để ghép tên Việt với tên người học sẽ gặp trong tài liệu và công cụ.",
+      "nguon": null,
+      "de_xuat": "Kèm thuật ngữ Anh ở lần xuất hiện đầu của mỗi cơ chế, ví dụ trong list sections[2] hoặc cột đầu feynman.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Cơ chế nào chặn kiểu hỏng một tin nhắn hỏng chặn cả hàng đợi?",
+      "loai": "quiz",
+      "vi_sao": "Kiểu hỏng 'tin nhắn hỏng chặn cả hàng đợi' và giới hạn số lần thử chỉ xuất hiện ở feynman (nằm trong mục gập) và một câu aiLab; thân bài hiển thị không nhắc. Câu hỏi cũng lủng củng ('kiểu hỏng một tin nhắn hỏng chặn').",
+      "nguon": null,
+      "de_xuat": "Thêm vào comparison hoặc list một dòng về tin nhắn hỏng vĩnh viễn và giới hạn số lần thử; viết lại câu hỏi: 'Một tin nhắn lỗi vĩnh viễn làm cả hàng đợi đứng lại. Cơ chế nào chặn được?'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bat-bien-khi-lap-lai-dieu-kien-bat-buoc",
+      "noi_dung": "Bài kia dạy với gửi thư: 'Ghi lại đã gửi trước, rồi mới gửi email'; bài này (feynman rows[1]) nói cách chữa của nhận trùng với gửi thư là 'phải đặt ở cuối luồng' - lời khuyên vốn của bù trừ."
+    },
+    {
+      "slug": "case-mot-hang-doi-bi-ton-dong",
+      "noi_dung": "Bài kia cho thấy cảnh báo đặt sai từ trước làm kêu muộn hai giờ; quiz[4] bài này coi ngưỡng cảnh báo là thứ không cần quyết định trước. aiLab bài này còn dùng tiêu chí 'thời gian tiêu hết tồn đọng' khác với 'tuổi tin cũ nhất và tốc độ tăng' của bài kia."
+    }
+  ],
+  "diem_manh": "Khối aiLab tìm lỗi trên bản thiết kế luồng thanh toán và bảng feynman 'sinh ra để chặn / vẫn không chặn được' ghép đúng cơ chế với kiểu hỏng, là cách ôn có ích.",
+  "giong_van": "Câu ngắn, rõ, nhưng thân bài toàn khẳng định không có paragraph giải thích, heading là nhãn, cùng vài câu lặp lại ở năm trường, và thuật ngữ Anh gốc không xuất hiện lần nào."
+}

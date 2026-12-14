@@ -1,0 +1,119 @@
+{
+  "slug": "sao-luu-bang-moi-tuan-va-cach-khoi-phuc-ban-cu",
+  "id": 2458,
+  "unit": "L127-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].steps[3].detail",
+      "quote": "Mở bản sao, chọn cột hoặc dòng bị mất, chép sang đúng vị trí trong bảng hiện tại. Không thay cả bảng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Dán nguyên một cột từ bản sao tuần trước theo vị trí chỉ đúng khi thứ tự và số dòng không đổi. Chính bài đặt tình huống 'cả nhóm đã thêm hơn 40 dòng việc mới' (scenario s1): nếu dòng được chèn giữa bảng, bảng được sắp xếp/lọc lại, hoặc có dòng bị xoá sau ngày sao lưu, mọi hạn chót bên dưới gán cho sai việc. 'Đối chiếu ba dòng' không bắt được lệch nằm giữa bảng, và kịch bản nhắc hạn đọc cột đó sẽ gửi nhắc sai hàng loạt — đúng hậu quả bài muốn tránh. Bài trước còn vừa dạy dùng mã định danh thay số thứ tự.",
+      "nguon": null,
+      "de_xuat": "Dạy ghép theo mã định danh (cột Mã việc, dùng XLOOKUP/VLOOKUP từ bản sao) thay vì dán theo vị trí; hoặc ít nhất kiểm số dòng và thứ tự trước khi dán, đối chiếu dòng đầu, giữa và cuối. Viết vào flow.steps[3].detail và aiLab feedback, không cần thêm khối.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "vì bạn khó kiểm được nó giữ được bao lâu và nó không có tên ngày do chính bạn đặt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với Google Sheets, lịch sử phiên bản cho mở trạng thái ngay trước lúc cột bị xoá (có cả sửa đổi từ thứ Sáu tới lúc xoá) và cho đặt tên phiên bản; đây thường là nguồn chính xác hơn bản sao tuần trước. Bài xếp nó thành 'lớp phụ' mà không nói lợi thế này, và lý do đưa ra (không biết giữ bao lâu, không có tên ngày) phần lớn không đúng với Sheets. Lý do thật để vẫn giữ bản sao riêng — tệp bị xoá, mất quyền, ai đó khôi phục cả tệp — không được nêu.",
+      "nguon": null,
+      "de_xuat": "Viết lại paragraph: thử lịch sử phiên bản trước (Tệp > Lịch sử phiên bản, mở bản ngay trước lúc lỗi, chép cột), bản sao hàng tuần là lớp thứ hai cho trường hợp tệp bị xoá hoặc không còn quyền. Sửa quiz[3].explanation tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Thay cả bảng hiện tại bằng bản sao cũ, mất hết việc làm tuần này",
+      "loai": "quiz",
+      "vi_sao": "quiz[1] gần như là bản chép của openingQuestion (cùng tình huống, cùng bốn hướng, cùng lời giải), và phương án nhiễu này tự nói ra hậu quả xấu của chính nó nên bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[1] bằng câu áp dụng mới, ví dụ bảng đã được sắp xếp lại từ sau ngày sao lưu thì chép cột thế nào; bỏ vế 'mất hết việc làm tuần này' khỏi nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Chép xong vẫn có thể lệch hàng.",
+      "loai": "su-pham",
+      "vi_sao": "Lệch hàng là rủi ro chính của thao tác bài dạy nhưng chỉ được nhắc thoáng trong lời giải quiz và feedback aiLab; thân bài không giải thích vì sao lệch và cách tránh.",
+      "nguon": null,
+      "de_xuat": "Gộp vào cách sửa của finding về dán theo vị trí: một câu trong flow giải thích lệch hàng xảy ra khi nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.action",
+      "quote": "Hẹn một khung giờ cố định mỗi tuần để tạo bản sao.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nằm trong chặng kịch bản tự động (bài trước đặt lịch chạy), nhưng sao lưu ở đây hoàn toàn bằng tay qua lời nhắc lịch, không nhắc tới việc dùng chính bộ kích hoạt hằng tuần để tạo bản sao có tên ngày; cũng không nói thao tác tạo bản sao nằm ở đâu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph/flow: có thể cho kịch bản tạo bản sao mỗi thứ Sáu bằng bộ kích hoạt tuần và ghi một dòng vào Nhật ký, nối với bài 17.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: lỗi chỉ lộ ra sau vài ngày",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; các khối flow, aiLab, comparison, callout, scenario, list, closing nối nhau không có mệnh đề dẫn; list (sections[10]) lặp lại flow và đứng liền closing thành hai khối liệt kê.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph về lệch hàng/ghép theo mã, thêm một heading mệnh đề trong phần thay 1 đổi 1.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[0].detail",
+      "quote": "Mỗi chiều thứ Sáu, tạo một bản sao của bảng. Đặt tên theo mẫu Ten-bang_2026-10-05.",
+      "loai": "bien-tap",
+      "vi_sao": "Ngày 2026-10-05 là thứ Hai, nhưng ví dụ gắn với bản sao chiều thứ Sáu; aiLab response cũng viết 'Mỗi chiều thứ Sáu tạo bản sao tên Viec_2026-10-05'.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ thành một ngày thứ Sáu, ví dụ 2026-10-02.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "nhưng phát hiện số điện thoại khác với số hiện tại ở dòng kế bên",
+      "loai": "bien-tap",
+      "vi_sao": "Câu khó hiểu: dòng bị xoá được khôi phục, vậy 'số hiện tại ở dòng kế bên' là của ai? Nếu ý là khách đó đã có dòng khác (trùng) thì cần nói rõ, vì đó lại là một vấn đề khác (dòng trùng).",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'số điện thoại trong bản sao khác với số đồng nghiệp đã ghi vào tin nhắn tuần này'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; chỉ kiểm thứ trong tuần của ngày ví dụ bằng python3 (2026-10-05 là Monday)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "sections[4].text: \"vì bạn khó kiểm được nó giữ được bao lâu\" — lịch sử phiên bản Google Sheets ở 2026-11 giữ phiên bản bao lâu, có gộp phiên bản cũ không, và có cho đặt tên phiên bản không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Nguyên tắc 'chỉ lấy lại đúng phần mất, đừng thay cả bảng' và bước hỏi người phụ trách cho 40 dòng mới là lời khuyên đúng, cụ thể.",
+  "giong_van": "Câu ngắn, giọng tự nhiên, phép so sổ công nợ photo rất dễ hiểu, nhưng bài dùng chung một khuôn khối với hai bài trước và chỉ một heading."
+}

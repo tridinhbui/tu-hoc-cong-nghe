@@ -1,0 +1,100 @@
+{
+  "slug": "xin-ai-giai-thich-loi-truoc-roi-moi-xin-cach-sua",
+  "id": 2566,
+  "unit": "L138-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Có số được lưu như chữ (hay gặp khi dán từ nơi khác). Kiểm: thử nhân ô đó với 1.",
+      "loai": "ky-thuat",
+      "vi_sao": "Excel và Google Sheets tự chuyển chuỗi trông như số khi dùng toán tử + (=\"5\"+1 ra 6), nên số lưu như chữ thường KHÔNG gây #VALUE! với =B2+C2; nó gây #VALUE! chủ yếu khi kèm ký tự lạ như dấu cách không ngắt (NBSP) từ web. Với SUM thì số dạng chữ bị bỏ qua lặng lẽ - tổng sai mà không báo lỗi. Câu trả lời 'mẫu tốt' dạy một nguyên nhân chưa chính xác.",
+      "nguon": null,
+      "de_xuat": "Viết: 'Số dán từ web còn kèm ký tự ẩn (dấu cách không ngắt) nên không chuyển được thành số. Kiểm: =LEN(ô) dài hơn số chữ số nhìn thấy.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai cách hỏi, hai kết quả khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading ('Hai cách hỏi, hai kết quả khác nhau'); feynman (đặt ở vị trí 1) và scenario bị gập vào 'Học sâu hơn', nên phần thân người học thấy chỉ là lead - một heading - paragraph - comparison - aiLab - flow - callout. Heading không tạo được mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (vd. 'Lời giải thích là danh sách giả thuyết, không phải đáp án') và một đoạn giải thích VÌ SAO bản sửa trực tiếp hay che lỗi (AI tối ưu cho việc lỗi biến mất, ví dụ SUM bỏ qua ô chữ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Câu \"sửa giúp tôi\" giao cho AI toàn bộ quyền quyết định",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không giải thích vì sao AI 'sửa' thường là che lỗi (làm biến mất triệu chứng là đích dễ nhất khi không thấy dữ liệu), dù đúng ví dụ đó có trong realWorldExample và scenario.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph nối realWorldExample vào thân: =SUM bỏ qua ô chữ nên #VALUE! biến mất nhưng tổng thiếu - đó là hình dạng điển hình của 'che lỗi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Bạn hiểu lỗi nói gì và kiểm được từng nguyên nhân",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất ở quiz[0], quiz[1], quiz[3] và câu mở đầu (4/7 câu có chấm), đúng kiểu mẹo 'loại phương án ngắn nhất' mà AGENTS.md cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Kéo dài phương án nhiễu ngắn nhất bằng chính sai lầm của nó, không cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "AI sẽ từ chối những yêu cầu có chữ sửa",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; cùng câu có 'Bản sửa luôn dài hơn bản gốc' và 'luôn giống hệt lời giải thích' - ba nhiễu loại được ngay, câu thành một lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Bản sửa chỉ đúng với phiên bản bảng tính của AI, không chạy trên máy bạn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Hiểu lỗi trước khi sửa: giải thích cho bạn các giả thuyết để kiểm",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn với closing.lines[0] 'Hiểu lỗi trước: bạn có giả thuyết để kiểm, không phải một câu trả lời để tin.' và keyTakeaways[0]/feynman.oneLiner.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm góc nhìn mới, vd. lần sau tự đọc được loại lỗi đó.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "AI chưa thấy dữ liệu nên bắt nó chọn chỉ thêm một lần đoán.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'ba giả thuyết, kiểm từng cái, bắt đầu từ cái dễ kiểm nhất' trùng gần hết luận điểm của bài 9 cùng chặng (hoi-ai-cho-nhieu-gia-thuyet-va-cach-thu-tung-cai); hai bài dạy chồng nhau thay vì nối bậc.",
+      "nguon": null,
+      "de_xuat": "Giữ bài này ở 'hiểu lỗi nói gì', để phần xếp thứ tự phép thử cho bài 9.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một tình huống #VALUE! xuyên suốt từ câu mở đầu, aiLab tới scenario, và có câu mẫu dùng lại được ngay.",
+  "giong_van": "Câu ngắn, tự nhiên, xưng 'bạn' như đồng nghiệp; ít heading nên đọc to nghe như ghi chú hơn là một mạch giải thích."
+}

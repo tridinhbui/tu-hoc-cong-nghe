@@ -1,0 +1,133 @@
+{
+  "slug": "khong-dua-chung-tu-that-vao-cong-cu-ai-ben-ngoai",
+  "id": 2157,
+  "unit": "L097-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Bạn lỡ dán nguyên hợp đồng có giá riêng vào một công cụ AI bên ngoài. Việc đúng là gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không có đoạn nào dạy phải làm gì khi đã lỡ dán (báo ai, vì sao 'hãy quên' và xoá cuộc trò chuyện không đủ); ý này chỉ có ở keyTakeaways và một nút kết thúc xấu của scenario (khối thực hành thứ hai, nằm trong mục gập).",
+      "nguon": null,
+      "de_xuat": "Thêm một callout 'Lỡ dán rồi thì sao' trong thân bài, đặt sau comparison (không chèn trước khối thực hành): báo người phụ trách ngay, câu 'hãy quên' và xoá ở giao diện không xoá bản nhà cung cấp đã lưu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Hợp đồng có giá riêng của từng khách",
+      "loai": "quiz",
+      "vi_sao": "Quiz[0] lặp lại gần nguyên câu mở đầu: cùng bốn tài liệu (thông báo nghỉ lễ, mẫu email chưa điền, bài website, giá riêng), chỉ đổi 'bảng giá' thành 'hợp đồng'; người học trả lời lại câu vừa được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng câu phân loại một tài liệu khó hơn, vd. báo giá nhà cung cấp gửi riêng, danh sách số điện thoại tài xế, hay biên bản họp có tên khách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "Nếu có sự cố, phần lộ ra không nhận diện được ai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá chắc: thay tên bằng 'Khách A' vẫn có thể bị nhận diện lại qua ngữ cảnh (mặt hàng, số lượng, ngày, điều khoản đặc thù); chính application lại bảo đọc lại xem còn nhận ra khách nào không.",
+      "nguon": null,
+      "de_xuat": "Viết 'phần lộ ra khó nhận diện hơn nhiều - miễn là bạn đã đọc lại để bỏ cả chi tiết đủ nhận ra khách'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].segments[1].error",
+      "quote": "mỗi công cụ và gói dùng có chính sách lưu dữ liệu riêng",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế bài dựa vào (dữ liệu dán vào đi đâu: lưu bao lâu, có dùng huấn luyện không, có người xem không, khác nhau giữa gói cá nhân và gói doanh nghiệp) chỉ được nêu, không giải thích; người học không biết phải đọc gì trong chính sách.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau heading: ba câu hỏi cần đọc trong điều khoản của công cụ (lưu bao lâu, dùng để huấn luyện không, ai được xem) và vì sao gói doanh nghiệp đã duyệt khác tài khoản cá nhân.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.choices[0].label",
+      "quote": "Tự viết bản tóm tắt từ điều khoản đã đọc, rồi che tên và số để AI chỉ chỉnh câu chữ",
+      "loai": "su-pham",
+      "vi_sao": "IT vừa trả lời chưa duyệt công cụ nào cho tài liệu hợp đồng, nhưng nhánh 'good' vẫn đưa nội dung hợp đồng (đã che) vào công cụ chưa duyệt; quiz[2] lại dạy hỏi IT 'trước khi dán bất kỳ tài liệu thật nào'. Người học không rõ che rồi có thay được việc được duyệt không.",
+      "nguon": null,
+      "de_xuat": "Cho IT trả lời rõ 'được dùng với nội dung đã che, không với bản gốc', hoặc đổi nhánh good thành dùng công cụ nội bộ đã duyệt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[2]",
+      "quote": "Bước 3 - Chỉ chép phần cần hỏi, không dán cả tệp.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list chép lại bốn bước của flow sections[4], diagram và summary.formula; list đứng sát closing, hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng paragraph nói hệ quả của việc bỏ một bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: tiện tay dán cả tệp",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; phần phân loại, che, quy định, xử lý sự cố không có heading mệnh đề dẫn mạch.",
+      "nguon": null,
+      "de_xuat": "Thêm heading trước flow và trước comparison, vd. 'Phần bạn cần hỏi hiếm khi là phần nhạy cảm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Xoá cuộc trò chuyện ở giao diện là coi như chưa từng có chuyện gì xảy ra, dữ liệu mất hẳn",
+      "loai": "quiz",
+      "vi_sao": "Phương án bị kéo dài bằng cụm lặp nghĩa để cân độ dài; cùng câu, 'Im lặng, chưa thấy hậu quả thì chưa cần nói' dễ loại.",
+      "nguon": null,
+      "de_xuat": "Rút gọn và thay bằng một sai lầm thật, vd. 'Xoá cuộc trò chuyện là đủ, vì công cụ chỉ lưu cái đang hiển thị'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "'net 30'",
+      "loai": "su-pham",
+      "vi_sao": "Thuật ngữ 'net 30' được dùng làm ví dụ nhưng không giải thích ở đâu trong bài.",
+      "nguon": null,
+      "de_xuat": "Thêm chú thích ngắn: 'net 30 - thanh toán trong 30 ngày kể từ ngày hoá đơn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối mã hay phép tính; đọc kiểm aiLab spotError: hai câu gắn error đúng là hai câu sai, ba câu còn lại đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "doi-chieu-hoa-don-phieu-giao-don-dat-hang",
+      "noi_dung": "Bài trước cho dán dòng chứng từ thật vào AI bên ngoài chỉ cần che tên nhà cung cấp, không nhắc tra quy định; bài này đặt tra quy định/hỏi IT là bước bắt buộc."
+    }
+  ],
+  "diem_manh": "Ba nhóm công khai - nội bộ - có giá/tên riêng cùng cách che bằng ký hiệu và điền lại ở máy là quy tắc cụ thể, dùng được ngay, và aiLab spotError nhắm đúng hai niềm tin sai phổ biến.",
+  "giong_van": "Câu ngắn, giọng thân thiện, nhưng cấu trúc rập khuôn một heading và lặp các bước ở diagram, flow, list, summary."
+}

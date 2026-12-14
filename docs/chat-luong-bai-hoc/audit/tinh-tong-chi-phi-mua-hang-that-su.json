@@ -1,0 +1,127 @@
+{
+  "slug": "tinh-tong-chi-phi-mua-hang-that-su",
+  "id": 2143,
+  "unit": "L096-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].items[1]",
+      "quote": "Chi phí cố định = phí giao mỗi đơn, phí đặt tối thiểu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Số lượng đặt tối thiểu là một ràng buộc buộc mua thêm hàng, không phải một khoản phí cố định cộng vào tổng; chính bài ở quiz[3] và scenario lại xử lý nó đúng là chi phí hàng tồn dư. Gộp vào 'phí cố định' khiến người học dễ cộng nhầm một 'phí đặt tối thiểu' không tồn tại, hoặc bỏ sót phần tiền mua thừa.",
+      "nguon": null,
+      "de_xuat": "Tách hai ý: phí cố định = phí giao, phí xử lý đơn; số lượng tối thiểu = buộc trả tiền cho số lượng lớn hơn nhu cầu, phần dư tính thành chi phí tồn kho. Sửa tương ứng ở sections[1].rows[1].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Từ số lượng nào B bắt đầu rẻ hơn A?",
+      "loai": "su-pham",
+      "vi_sao": "Câu luyện tập yêu cầu tính điểm hoà giá, nhưng công thức chênh phí cố định / chênh đơn giá chỉ có ở summary.formula; thân bài (sections[3], chart) chỉ gọi tên điểm hoà giá, không tính một lần nào, kể cả với số của chính biểu đồ (1.100 / 4 = 275 cái).",
+      "nguon": null,
+      "de_xuat": "Mở rộng đoạn sections[3] (hoặc caption của chart) bằng một phép tính mẫu: với mặc định của biểu đồ, chênh phí giao 1.100 nghìn, chênh đơn giá 4 nghìn, nên B rẻ hơn từ khoảng 275 cái.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s2.text",
+      "quote": "Với 300 cái, A tổng rẻ hơn B.",
+      "loai": "su-pham",
+      "vi_sao": "Tình huống không cho con số nào nên người học không tự kiểm được kết luận; hơn nữa B bắt đặt tối thiểu 1.000 cái nên phải so tiền của 1.000 cái ở B với 300 cái ở A cộng giá trị dùng được của 700 cái dư - đúng kỹ năng bài muốn dạy mà tình huống bỏ qua.",
+      "nguon": null,
+      "de_xuat": "Đưa số vào s1 (đơn giá, phí giao hai nhà) và để s2 nói rõ phép so: B buộc trả cho 1.000 cái, A chỉ trả cho 300 cái.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: hai con số, hai cách rẻ",
+      "loai": "su-pham",
+      "vi_sao": "Toàn bài chỉ có một heading; chart, list, flow, callout và scenario đứng liền dưới nó, nên đọc riêng các heading không ra được mạch lập luận (vấn đề → điểm hoà giá → tối thiểu và hàng dư → giới hạn của tổng chi phí).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước list/flow, ví dụ 'Điểm hoà giá: chênh phí cố định chia chênh đơn giá' và 'Đặt tối thiểu biến hàng dư thành chi phí'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Kéo thanh số lượng để tìm điểm hoà giá giúp bạn biết điều gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi định nghĩa với ba nhiễu là chủ đề khác hẳn (độ tin cậy, tốc độ giao, chất lượng) nên loại được ngay; ngoài ra biểu đồ không có thanh số lượng - các thanh trượt là đơn giá và phí giao, số lượng là trục x.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu áp dụng: cho hai báo giá, hỏi số lượng hoà giá hoặc hỏi kết luận đổi thế nào khi phí giao B giảm; sửa chữ 'thanh số lượng' cho khớp biểu đồ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Đơn giá trung bình của các nhà nhân với số nhà",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học thật sự mắc (luật 3 AGENTS.md); chính lời giải gọi nó là 'công thức không mô tả khoản chi nào', tức là nhiễu loại được ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Đơn giá nhân số lượng, cộng phí giao chia cho số lượng' (cộng nhầm phí giao theo đơn vị).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Tổng chi phí = đơn giá x số lượng + phí cố định: nhà rẻ nhất phụ thuộc vào số lượng bạn đặt.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn sections[9].lines[0] ('...: nhà nào rẻ hơn phụ thuộc vào số lượng bạn đặt.') và diagram[1]; chuẩn mục 2 luật 3 yêu cầu vị trí sau thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để closing nói thêm một góc khác, ví dụ 'Đơn giá thấp chỉ thắng khi số lượng vượt điểm hoà giá; dưới mức đó phí cố định quyết định'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Chọn nhà này vì có yêu cầu tối thiểu nghĩa là hàng tốt, bán chạy",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, không ai suy chất lượng từ điều kiện tối thiểu; câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Đặt 1.000 cái và chia đơn giá tổng cho 300 cái dùng được' hoặc 'Đặt 300 ở nhà này và trả phí phạt dưới mức tối thiểu mà chưa hỏi phí'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1].options[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "100 x 52.000 + 400.000 = 5.600.000; 100 x 48.000 + 1.500.000 = 6.300.000; tiết kiệm đơn giá 400.000 (python)."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "(1.500-500)/5 = 200; 500/5 = 100; 1.500/5 = 300 - đáp án và phép tính trong nhiễu đúng."
+    },
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Biểu thức tuyến tính x*pa+fa, x*pb+fb hữu hạn ở mọi biên tham số; điểm giao mặc định 275 cái nằm trong khoảng x 50-1000."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Trực giác chợ xa - tiền xăng và biểu đồ kéo được cho thấy đúng cơ chế phí cố định chia theo số lượng, phép tính trong quiz và câu luyện tập đều đúng và nhiễu số có ghi phép tính.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài chỉ một heading nên đọc giống chuỗi khối hơn là một lập luận."
+}

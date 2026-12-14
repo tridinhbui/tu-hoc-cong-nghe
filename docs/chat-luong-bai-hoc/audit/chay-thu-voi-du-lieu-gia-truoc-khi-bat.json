@@ -1,0 +1,100 @@
+{
+  "slug": "chay-thu-voi-du-lieu-gia-truoc-khi-bat",
+  "id": 2432,
+  "unit": "L125-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].responses[0].text",
+      "quote": "(Ba ca: đủ, thiếu tên, lạ. Email dùng example.com nên không gửi tới ai.)",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu trả lời 'tốt' gửi thư thử tới example.com, trong khi flow sections[8] bảo 'dùng email thuộc về bạn' và bước 'Xem email nhận được', quiz[1] khoá 'Hộp thư của chính bạn'. Thư tới example.com không tới đâu nên bạn không đọc được email để thấy lỗi 'Xin chào ,', và nó còn sinh thư trả lại - đúng điều quiz[1].explanation cảnh báo về địa chỉ bịa.",
+      "nguon": null,
+      "de_xuat": "Đổi email mẫu thành địa chỉ của chính người học có hậu tố (ban+thu1@...) hoặc hộp thư thử, và nói rõ example.com chỉ dùng khi không cần đọc thư.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Mới biết 3 ca chạy đúng, còn ca chưa thử thì chưa biết",
+      "loai": "su-pham",
+      "vi_sao": "Giới hạn 'thử chỉ chứng minh ca đã thử' và việc theo dõi sau khi bật không được dạy ở thân bài, chỉ có ở keyTakeaways[3] và lời giải quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[6] hoặc detail bước cuối của flow về giới hạn này.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Nhờ AI soạn dòng thử, nhưng giữ quyền quyết định",
+      "loai": "su-pham",
+      "vi_sao": "Mạch chính rất mỏng: chỉ hai heading và hai paragraph ngắn; phương pháp trung tâm 'một đúng, một thiếu, một kỳ lạ' không có heading hay đoạn giải thích riêng vì sao mỗi loại dòng lộ một kiểu lỗi - lý do chỉ có ở quiz[0].explanation. Không có callout 'Sai lầm thường gặp' trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] hai câu giải thích vai trò từng loại dòng (đường chạy chính, ô trống, giá trị lạ) và một sai lầm thường gặp (chế độ chạy thử của công cụ vẫn gửi thư thật).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Lỗi của công cụ, vì nó luôn được dặn điền tên đủ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu tối nghĩa (ai 'dặn' công cụ?) và cùng với 'Không lỗi, vì khách sẽ tự hiểu' bị loại ngay; câu hỏi thực chất còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Lỗi mẫu email, cần xoá chữ Xin chào cho mọi khách'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "10 là ca đúng mốc, tuy tốt nhưng là ca biên chứ chưa phải ca lạ.",
+      "loai": "su-pham",
+      "vi_sao": "Phân biệt 'ca biên' với 'ca lạ' là tiêu chí chấm của câu, nhưng bài không định nghĩa ca biên; bộ ba của bài chỉ có đúng/thiếu/kỳ lạ.",
+      "nguon": null,
+      "de_xuat": "Nêu một câu trong thân bài rằng ca đúng mốc (bài trước) là ca biên, khác ca lạ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một luồng tự động gửi nhầm email cho 300 khách thật thì không gọi lại được.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên ở lead (\"gửi nhầm 300 email: không gọi lại được\") và closing (\"rẻ hơn một lần gửi nhầm\"); bộ ba dòng thử lặp ở summary.formula, keyTakeaways[1], flow và quiz[0].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (ghi lại ba ca thử để dùng lại khi sửa luồng).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "có dòng 'Xin chào [Tên]' vì ô tên bị trống",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ thực tế tả lỗi là thẻ '[Tên]' còn nguyên, còn scenario, feynman và quiz[2] tả cùng lỗi là 'Xin chào ,'; hai triệu chứng khác nhau cho cùng một nguyên nhân dễ gây khó hiểu.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một triệu chứng, hoặc nói rõ công cụ khác nhau hiện ô trống khác nhau.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bộ ba dòng thử đúng/thiếu/kỳ lạ là quy tắc dùng ngay được, và quiz[3] dạy đúng giới hạn của việc thử.",
+  "giong_van": "Câu ngắn, ẩn dụ diễn tập cứu hoả hợp; nhưng thân bài quá mỏng và hình ảnh 300 email lặp ở ba trường."
+}

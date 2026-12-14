@@ -1,0 +1,50 @@
+{
+  "unit": "L142-3",
+  "claims": [
+    {
+      "slug": "cat-tai-lieu-thanh-doan-ngan-de-bot-tim-dung-cho",
+      "where": "whyItMatters (cũng lặp ở explanation, keyTakeaways[0], sections[3].text)",
+      "quote": "Nhiều bot hỏi-đáp không đọc toàn bộ tài liệu mỗi lần mà chỉ lấy vài đoạn gần câu hỏi nhất.",
+      "claim": "Nhiều bot hỏi-đáp truy xuất vài đoạn thay vì đọc trọn tài liệu.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developers.openai.com/api/docs/guides/retrieval", "trich": "By default, max_chunk_size_tokens is set to 800 and chunk_overlap_tokens is set to 400."},
+        {"url": "https://developers.openai.com/api/docs/guides/tools-file-search", "trich": "retrieve information in a knowledge base ... through semantic and keyword search"},
+        {"url": "https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects", "trich": "RAG automatically activates when your project approaches or exceeds the context window limits."}
+      ],
+      "de_xuat": "Giữ chữ 'nhiều'. Có thể thêm một vế: một số trợ lý đưa trọn tài liệu ngắn vào ngữ cảnh và chỉ chuyển sang lấy đoạn khi tài liệu lớn, nên chia đoạn vẫn có ích khi kho tài liệu lớn dần.",
+      "ghi_chu": "Hết lượt WebSearch nên chỉ mở trực tiếp được vài trang docs chính thức; không đếm được bao nhiêu công cụ cho shop dùng mỗi cách. OpenAI file search chia đoạn 800 token. Claude Projects đưa trọn nội dung khi còn vừa ngữ cảnh và chỉ dùng RAG khi gần vượt giới hạn, nên câu không được viết thành 'mọi bot'. Câu hiện tại đã nói 'nhiều', vẫn đúng."
+    },
+    {
+      "slug": "bot-tra-loi-tu-tai-lieu-cu-ma-khong-bao-cho-ban",
+      "where": "sections[3].text",
+      "quote": "Cách phân biệt là xem nguồn: nhiều công cụ cho xem đoạn tài liệu đã dùng.",
+      "claim": "Nhiều công cụ cho xem đoạn trích và tên tệp đã dùng.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://developers.openai.com/api/docs/guides/tools-file-search", "trich": "file_citation ... file_id ... filename"},
+        {"url": "https://support.google.com/notebooklm/answer/16179559", "trich": "direct quotes, text, and images from your sources as citations"},
+        {"url": "https://www.intercom.com/help/en/articles/7837514-add-your-support-content-for-fin", "trich": "your customers will not see any link references to them in Fin's answers"}
+      ],
+      "de_xuat": "Giữ nguyên. Bài đã có sẵn cách khác khi công cụ không hiện nguồn ('yêu cầu bot ghi rõ tên tệp'). Có thể thêm: có công cụ chỉ hiện nguồn cho người quản trị, khách không thấy.",
+      "ghi_chu": "OpenAI file search trả về trích dẫn kèm tên tệp. NotebookLM/Gemini Notebook trích nguyên văn đoạn nguồn. Intercom Fin không hiện tham chiếu tới tài liệu tải lên cho khách. Trang docs Chatbase mở được không nói về trích nguồn. Câu 'nhiều công cụ' vẫn đứng được, nhưng không đếm được tỉ lệ trên các công cụ cho shop."
+    },
+    {
+      "slug": "bot-tra-loi-tu-tai-lieu-cu-ma-khong-bao-cho-ban",
+      "where": "quiz[3].explanation (đi cùng distractor quiz[3].options[2])",
+      "quote": "Bot không tự cập nhật theo ngày, và xoá lịch sử chat của khách không đổi tài liệu mà bot đọc.",
+      "claim": "Bot không tự đồng bộ lại tài liệu theo lịch.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.google.com/notebooklm/answer/16215270", "trich": "Sources imported from Google Drive are auto-updated and will sync every few minutes."},
+        {"url": "https://chatbase.co/docs/user-guides/chatbot/data-sources.md", "trich": "Auto-resync re-reads them every week so the AI agent stays current."},
+        {"url": "https://www.intercom.com/help/en/articles/7837514-add-your-support-content-for-fin", "trich": "synced with the URL source once a week"}
+      ],
+      "de_xuat": "Viết lại vế đầu cho khỏi tuyệt đối, ví dụ: 'Có công cụ tự đồng bộ lại sau vài phút, có công cụ một tuần mới đọc lại, có công cụ chỉ đổi khi bạn tải tệp mới. Chờ một ngày không cho bạn biết bot đã nạp bản mới chưa.' Distractor 'Chờ một ngày để bot tự cập nhật dữ liệu' vẫn là phương án sai đúng nghĩa (đoán thay vì kiểm), nên giữ nó. Chỉ sửa câu giải thích.",
+      "ghi_chu": "Nói chung câu này sai. Nhiều công cụ có đồng bộ theo lịch: Drive trong NotebookLM vài phút một lần; website trong Chatbase (gói trả phí) và Intercom Fin mỗi tuần; Fin đồng bộ S3 hằng ngày. Tệp tải lên thủ công thì không tự cập nhật (Fin: một lần). Người học vẫn làm đúng việc (hỏi thử, xem nguồn), nên không phải Critical. Nhưng câu giải thích dạy một điều sai về công cụ."
+    }
+  ]
+}

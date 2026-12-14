@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "truyen-thong-ban-tin-noi-bo-hang-thang",
+    "where": "sections[8].segments[4].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: task của khối aiLab (spotError) liệt kê bốn ghi chú gốc, không ghi chú nào nói phòng kinh doanh sẽ báo cáo hay có buổi họp; câu dặn ở sections[7] là 'Chỉ dùng thông tin trong các ghi chú', nên câu này là nội dung AI tự thêm (một cam kết bịa cho phòng kinh doanh). Segment không có trường error, nên người đánh dấu nó nhận nhãn spotFalse 'Đoạn này đúng'. Nhưng mức Critical bị thổi phồng: SpotErrorLab cho phép falseFlags <= 1 (ok = caught === errorIdx.length && falseFlags <= 1), nên người hiểu bài đánh dấu câu này vẫn Đạt; thiệt hại là phản hồi sai đúng vào kỹ năng bài dạy, và chỉ trượt nếu họ nhầm thêm một đoạn khác. Khối hình thành, không nuôi avg_quiz_score. Ghi chú vị trí: trong lib/lessons-data, khối aiLab nằm ở sections[9] (sections[8] là flow, không có segments); nội dung segments[4] khớp nguyên văn.",
+    "bang_chung": "lib/lessons-data/truyen-thong-ban-tin-noi-bo-hang-thang.json sections[9].segments[4] = {\"text\":\"Phòng kinh doanh sẽ báo cáo chi tiết trong buổi họp sau.\"} không có error; task: '(4) Kinh doanh: doanh số tháng đạt \"gần đủ kế hoạch\"'. components/lesson-blocks/AiLabBlock.tsx:192-193 falseFlags đếm segment không có error, ok cho phép falseFlags <= 1; lib/i18n/dictionaries/sections/lesson-block-practice.ts:29 spotFalse: \"Đoạn này đúng\"."
+  }
+]

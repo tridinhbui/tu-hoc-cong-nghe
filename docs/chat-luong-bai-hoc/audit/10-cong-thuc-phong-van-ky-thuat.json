@@ -1,0 +1,122 @@
+{
+  "slug": "10-cong-thuc-phong-van-ky-thuat",
+  "id": 1054,
+  "unit": "L042-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 3, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 60,
+  "critical": true,
+  "findings": [
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Khoảng 2 request/giây (= chia thêm cho hệ số đỉnh thay vì nhân)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi trong phương án không ra con số bên cạnh: 2.000.000 ÷ 86.400 ≈ 23,15; chia cho hệ số đỉnh 4 thay vì nhân ra 5,79; nhân phần trượt cache 10% ra khoảng 0,58, không phải 2. Con số 2 (2,31) thực ra là trung bình × 10%, tức quên nhân hệ số đỉnh - đúng sai lầm mà options[2] tự nhận.",
+      "nguon": null,
+      "de_xuat": "Đổi chú thích thành '(= trung bình × 10%, quên nhân hệ số đỉnh)', hoặc giữ chú thích và sửa con số thành 'Khoảng 0,6 request/giây'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Khoảng 23 request/giây (= trung bình, quên nhân hệ số đỉnh)",
+      "loai": "dap-an",
+      "vi_sao": "23 là RPS trung bình khi bỏ cả hệ số đỉnh lẫn phần trừ cache - hai bước, không phải một; nếu chỉ quên hệ số đỉnh thì ra khoảng 2,3. Lời giải khẳng định 'Ba phương án còn lại đều là kết quả của việc bỏ đúng một bước trong chuỗi', sai với phương án này và với options[3].",
+      "nguon": null,
+      "de_xuat": "Chú thích '(= trung bình, quên cả hệ số đỉnh lẫn cache)' và sửa câu cuối của lời giải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Hệ số tải đỉnh và tỷ lệ trúng cache",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi hỏi 'số node cần triển khai', mà chuỗi của chính bài (sections[3].items[5]) có thêm bước '+ dự phòng (N+1 hoặc nhân đôi) → = số node triển khai'. Đáp án bỏ sót dự phòng, nên dạy ngầm rằng tải đỉnh ÷ thông lượng là số node triển khai.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'số node tối thiểu', hoặc thêm dự phòng vào đáp án và lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "bốn node chỉ là để chịu được lúc một vùng chết",
+      "loai": "ky-thuat",
+      "vi_sao": "Một node đủ tải mà triển khai bốn để chịu mất một vùng không được giải thích (N+1 là hai), trong khi sections[8].items[4] dùng ba node cho cùng mục đích. Hai con số dự phòng khác nhau cho cùng lý do, không nói giả định số vùng.",
+      "nguon": null,
+      "de_xuat": "Nêu giả định (ví dụ hai vùng, mỗi vùng hai node) hoặc thống nhất về một cách tính dự phòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].variables[4].description",
+      "quote": "Số việc đang nằm trong hệ thống bằng tốc độ đến nhân thời gian ở lại.",
+      "loai": "su-pham",
+      "vi_sao": "Bốn trong mười công thức (Little's Law, p99, Uptime, ngân sách lỗi) chỉ được nêu một dòng trong khối formula, không có ví dụ hay chỗ đứng trong chuỗi; quiz[2] hỏi Little's Law mà thân bài chỉ có câu định nghĩa này (ví dụ 100 × 0,5 = 50 chỉ nằm trong lời giải quiz).",
+      "nguon": null,
+      "de_xuat": "Làm giàu description bằng ví dụ số và nói nó nối vào chuỗi ở đâu (số kết nối đồng thời mỗi node).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Little's Law nói lên điều gì?",
+      "loai": "quiz",
+      "vi_sao": "Ba trong năm câu quiz (quiz[0], [1], [2]) hỏi định nghĩa; bài có bài tập Python nhưng không có câu đọc mã hay dự đoán đầu ra nào (chuẩn mục 5.1).",
+      "nguon": null,
+      "de_xuat": "Đổi một câu định nghĩa thành câu dự đoán đầu ra của dòng tai_goc/node trong bài tập với số khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "hai cái này thường triệt tiêu gần hết nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "Với chính số của bài (hệ số đỉnh 3, trúng cache 80–90%), tích là 0,3–0,6, tức bỏ cả hai làm ước lượng lệch gấp 2–3 lần chứ không 'gần đúng'. Khẳng định 'thường' không có điều kiện.",
+      "nguon": null,
+      "de_xuat": "Viết 'có thể bù trừ một phần' và nêu một cặp số cụ thể.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Cùng vai trò mà bội số đảm nhiệm khi so hai doanh nghiệp khác quy mô",
+      "loai": "bien-tap",
+      "vi_sao": "Phép so sánh với bội số định giá doanh nghiệp là dấu vết bài tài chính cũ, người học công nghệ chưa được dạy; nó không giúp giải thích chuẩn hoá theo request.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ví dụ kỹ thuật: hệ thống 10 triệu request tốn 20 triệu so với hệ thống 1 triệu request tốn 5 triệu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "là một dòng chảy, không phải bảy công thức rời",
+      "loai": "bien-tap",
+      "vi_sao": "Tiêu đề và summary nói mười công thức ('không phải mười mảnh rời'), closing nói bảy; tiêu đề viết hoa từng chữ ('10 Công Thức Phỏng Vấn Kỹ Thuật') không tự nhiên trong tiếng Việt; tình huống dùng QPS còn thân bài dùng RPS mà không nói hai từ là một.",
+      "nguon": null,
+      "de_xuat": "Thống nhất số công thức, viết thường tiêu đề, dùng một thuật ngữ RPS hoặc chú thích QPS.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[9] exercise.starter", "ket_qua": "khop", "ghi_chu": "python3: in tải tới gốc 300, 16 node, 32 triệu, 0.12 đồng - trượt đúng như thiết kế."},
+    {"where": "sections[9] exercise.solution", "ket_qua": "khop", "ghi_chu": "python3: in đúng từng dòng expectedOutput (100 / 300 / 60 / 4 / 8 triệu / 0.03 đồng)."},
+    {"where": "practicePrompt.options", "ket_qua": "lech", "ghi_chu": "Tính lại: 2e6/86400 = 23,15; ×4 = 92,6; ×0,1 = 9,26 (đáp án đúng). 23,15/4×0,1 = 0,58 ≠ 2 ghi ở options[3]."},
+    {"where": "sections[8] list", "ket_qua": "khop", "ghi_chu": "Tính lại: 5e6/86400 = 57,9; ×3 = 174; ×0,15 = 26; 6 triệu / 150 triệu request = 0,04 đồng. Ví dụ thật: 1e6/86400 = 11,6; SLO 99,9% của 30 ngày = 43,2 phút; nhiễu quiz[3] 7,2 giờ và 21,6 giờ khớp."}
+  ],
+  "cau_can_tra_nguon": [
+    "Hệ số hai tới năm là thường gặp; sản phẩm theo giờ hành chính có thể tới mười. — có nguồn nào cho dải hệ số đỉnh này?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chuỗi lưu lượng → tải đỉnh → tải tới gốc → số node → chi phí được chạy bằng số ba lần (ví dụ, bài tập Python thất bại-trước-thành-công, biểu đồ cache trống) và tình huống phỏng vấn hỏi đúng câu 'cache trống thì sao'.",
+  "giong_van": "Câu ngắn, rõ, nhiều con số cụ thể; heading là nhãn ('Mười công thức', 'Chạy thử cả chuỗi') chứ chưa thành mạch lập luận, và nửa sau của mười công thức chỉ là danh sách định nghĩa."
+}

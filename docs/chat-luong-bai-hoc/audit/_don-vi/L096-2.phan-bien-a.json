@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "soan-email-dat-hang-ro-rang-mot-lan-la-xong",
+    "where": "practicePrompt.options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mâu thuẫn nội bộ có thật: bài dùng NC-330 làm mẫu đơn 'rõ nhất' (practicePrompt.options[0], sections[5].right.text) trong khi quiz[2], aiLab responses[2] và scenario s1/bad_code/s2 đều dạy NC-330 là mã AI bịa, mã thật là NC-330A. Tuy vậy việc chấm điểm không sai: câu hỏi hỏi câu nào RÕ nhất về cấu trúc (có mã, số lượng, nơi giao, ngày giờ), ba phương án còn lại đều mơ hồ, và explanation có ghi '(Mã và địa điểm minh hoạ.)'. Người học hiểu bài vẫn chọn đúng và được chấm đúng; thiệt hại là ví dụ mẫu gây nhiễu và mâu thuẫn đúng điều bài dạy (đối chiếu mã với báo giá), không phải chấm sai người hiểu bài. Hạ từ High xuống Medium. Sửa: đổi mã mẫu thành NC-330A ở practicePrompt và comparison.",
+    "bang_chung": "lib/lessons-data/soan-email-dat-hang-ro-rang-mot-lan-la-xong.json: practicePrompt.options[0] 'Đặt 200 thùng mã NC-330...'; sections[5].right.text '...mã NC-330...'; sections[8].nodes.bad_code 'Mã NC-330 không có trong danh mục.'; sections[8].nodes.s2 'mã thật là NC-330A'; sections[6].responses[2] 'AI ... tự bịa mã NC-330'; quiz[2].question 'điền sẵn mã \"NC-330\". Bạn chưa từng đưa mã đó'; practicePrompt.explanation '(Mã và địa điểm minh hoạ.)'"
+  },
+  {
+    "slug": "soan-email-dat-hang-ro-rang-mot-lan-la-xong",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu 'Nhà cung cấp không tự chọn ngày rẻ nhất' là khẳng định tuyệt đối không có căn cứ, và lệch với scenario bad_vague của chính bài, nơi nhà cung cấp tự chọn chiều thứ Bảy khi hạn chỉ là 'tuần này'. Nhưng lời buộc thổi phồng phần chấm điểm: nhiễu 'sẽ tự động giao vào ngày rẻ nhất cho họ' không phải đáp án đúng thứ hai. Nó khẳng định chắc chắn một động cơ (chi phí của họ), không nêu rủi ro cho người đặt; đáp án được key ('giao thứ Bảy khi kho của bạn đóng cửa') đúng là rủi ro câu hỏi hỏi và khớp scenario. Key đúng, người hiểu bài không bị chấm sai; chỉ cần sửa câu phủ nhận trong explanation (ví dụ: 'Rủi ro không nằm ở chi phí của nhà cung cấp mà ở việc họ được chọn bất kỳ ngày nào').",
+    "bang_chung": "quiz[3].options[2] 'Nhà cung cấp sẽ tự động giao vào ngày rẻ nhất cho họ'; quiz[3].correct=3 'có thể giao thứ Bảy khi kho của bạn đóng cửa'; sections[8].nodes.bad_vague 'Nhà cung cấp giao vào chiều thứ Bảy khi kho đóng cửa.'; quiz[3].explanation '\"Trong tuần\" cho phép bất kỳ ngày nào'"
+  }
+]

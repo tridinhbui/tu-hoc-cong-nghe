@@ -1,0 +1,127 @@
+{
+  "slug": "mini-du-an-lich-dang-bai-hai-tuan-cho-quan",
+  "id": 2098,
+  "unit": "L091-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].responses[0].text",
+      "quote": "Sáng thứ Bảy quán mở từ 7 giờ.",
+      "loai": "su-pham",
+      "vi_sao": "Đây là đầu ra mẫu 'tốt' khi người học chọn đủ dữ kiện, khuôn và quy tắc 'không thêm con số tôi chưa đưa'. Nhưng giờ mở cửa 7 giờ, 'ly cà phê chiều' và 'yên tĩnh cho bạn ngồi làm việc' đều không có trong dữ kiện đã đưa - tức là bản mẫu tự bịa đúng loại chi tiết bài dạy phải gạch, và trình bày như kết quả đúng. Người học học được rằng bản như vậy là đạt.",
+      "nguon": null,
+      "de_xuat": "Viết lại đầu ra mẫu chỉ dùng dữ kiện trong task (ngày vắng, ngày đông, bún chả 55.000 từ thứ Sáu), hoặc giữ một chi tiết bịa và để phản hồi chỉ ra rằng vẫn phải gạch nó.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì đăng đều một kiểu bài mỗi ngày sẽ bị nền tảng khoá tài khoản ngay",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu (bị khoá tài khoản, khách chỉ đọc thứ Sáu, AI chỉ viết được hai kiểu bài) là điều bịa không ai thật sự tin, và chính lời giải gọi chúng là 'nghe hợp lý nhưng bịa' - không phải sai lầm thật (AGENTS.md luật 3/4). Đáp án là phương án duy nhất không mở đầu bằng 'Vì' và dài nhất, nên đoán được không cần hiểu.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng niềm tin thật, vd. 'Đăng nhiều nhất vào ngày đông vì lúc đó nhiều người xem nhất' hoặc 'Đăng giống nhau mỗi ngày để khách nhớ thương hiệu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Chia việc: bạn quyết, AI soạn",
+      "loai": "su-pham",
+      "vi_sao": "Bài có một heading; phần 'vì sao ngày vắng cần bài giới thiệu món còn ca đông cần thông tin nhanh' - lý do của cả lịch - chỉ được nêu trong list và quiz[3], không được giải thích (vì sao bài đăng ngày vắng kéo khách, nên đăng trước ca đông bao lâu).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề và một paragraph giải thích lý do chia nội dung theo ca, kèm giới hạn (bài đăng không tự kéo khách nếu quán không có lý do ghé).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Mỗi tuần một bài về người làm hoặc cách quán nấu, nếu bạn có ảnh thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối comparison (sections[6]) không có paragraph nối - hai khối liệt kê liền nhau.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nối giữa list và comparison: các loại bài trên chỉ xếp được khi yêu cầu có đủ dữ kiện như bản bên phải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Lịch đăng bài là lịch nhập hàng của nội dung: quyết một lần, duyệt từng bài.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng feynman.oneLiner và subtitle; ý 'đưa món, ca đông, ngày vắng' lặp ở keyTakeaways[0], summary.action, closing[2], application và flow - lặp ý giữa các trường.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing[0] thành góc nhìn mới, vd. vì sao duyệt từng bài vẫn nhanh hơn viết từng tối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "bạn giữ quyền duyệt từng bài: thứ duy nhất không thể giao cho AI",
+      "loai": "ky-thuat",
+      "vi_sao": "Thân bài nói chính bạn còn quyết ngày nào đăng gì và cung cấp dữ kiện ('việc quyết ngày nào đăng gì... chỉ bạn biết'), nên 'thứ duy nhất' mâu thuẫn với sections[3].",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'bạn giữ dữ kiện và quyền duyệt từng bài'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Bản đầu đưa dữ kiện",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí ('Bản đầu', 'Bản hai và ba', 'Bản bốn'); practicePrompt không bị đảo nên hiện đúng, nhưng dễ vỡ.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s1.choices[0].label",
+      "quote": "vì bảng đã có tên người duyệt là bạn",
+      "loai": "bien-tap",
+      "vi_sao": "Bài yêu cầu AI để trống cột người duyệt và callout nói chỉ ghi tên sau khi đối chiếu; lựa chọn này giả định AI đã điền tên bạn, không khớp quy trình bài vừa dạy.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Đăng theo lịch vì bảng đã đủ mười bốn ngày, không cần đọc lại'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Tuần sau dùng lại làm khuôn.",
+      "loai": "bien-tap",
+      "vi_sao": "Lịch dài hai tuần nhưng flow nói 'tuần sau' dùng lại, trong khi quiz[4] và scenario nói 'hai tuần sau'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Hai tuần sau dùng lại làm khuôn.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "soat-bai-quang-ba-co-noi-qua",
+      "noi_dung": "Cùng kịch bản bún chả 55.000 đồng bán từ thứ Sáu; bài kia coi 'Quán mở cửa từ mười giờ sáng' là dữ kiện thật, đầu ra AI mẫu ở bài này ghi 'Sáng thứ Bảy quán mở từ 7 giờ'."
+    }
+  ],
+  "diem_manh": "aiLab lắp prompt ba phần với ba đầu ra khác nhau cho thấy trực tiếp thiếu dữ kiện thì AI bịa ưu đãi và nói đông sai ngày.",
+  "giong_van": "Giọng gần gũi, ví dụ lịch nhập hàng dễ hiểu, nhưng ít heading, list nối comparison không câu chuyển và nhiều ý lặp giữa các trường."
+}

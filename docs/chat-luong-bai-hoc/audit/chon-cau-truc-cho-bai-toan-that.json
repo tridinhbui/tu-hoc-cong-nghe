@@ -1,0 +1,141 @@
+{
+  "slug": "chon-cau-truc-cho-bai-toan-that",
+  "id": 250,
+  "unit": "L019-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].steps[3].detail",
+      "quote": "Lấy top mười từ bảng băm tốn một lượt duyệt qua năm chục nghìn sản phẩm, nhưng chỉ vài lần mỗi giây. Đây là đánh đổi chấp nhận được.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ví dụ mẫu áp sai chính công thức của bài (tổng chi phí = chi phí mỗi thao tác × số lần). Một triệu lượt xem/giờ ≈ 278 lần cộng/giây, mỗi lần O(1); trang chủ vài lần/giây (≈3) × duyệt 50.000 mục ≈ 150.000 lượt thăm/giây. Thao tác 'hiếm' chiếm tổng chi phí gấp khoảng 500 lần thao tác 'nhiều'. Kết luận 'chấp nhận được' có thể vẫn đúng theo con số tuyệt đối, nhưng lý do đưa ra ('chỉ vài lần mỗi giây') dạy ngược với công thức: hiếm về số lần không có nghĩa là rẻ về tổng.",
+      "nguon": null,
+      "de_xuat": "Tính ra hai tổng chi phí bằng số ngay trong detail, nói thẳng rằng lấy top mười mới là phần đắt về tổng, và chỉ chấp nhận vì 150.000 phép so mỗi giây vẫn rẻ tuyệt đối — rồi bước 5 mới có lý do để đo.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.hashnow.text",
+      "quote": "nhưng đến kỳ báo cáo bạn phải lấy hết khoá rồi sắp xếp từ đầu",
+      "loai": "dap-an",
+      "vi_sao": "Kết cục 'bad' chê đúng thiết kế mà kết cục 'good' (nodes.both) khen: 'Bảng băm cho tra cứu, thêm mảng sắp xếp lại chỉ khi in báo cáo' và 'Việc sắp xếp chỉ xảy ra khi in báo cáo, hiếm nên đắt cũng chấp nhận được'. Hai nhánh ra cùng một cấu trúc; một bên bị đánh trượt vì chính cái giá mà bên kia gọi là chấp nhận được. Người học hiểu bài sẽ thấy lời phán mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Nếu muốn phạt việc chọn vội, cho hashnow dẫn tới một hệ quả khác thật sự (ví dụ chưa tính thao tác báo cáo nên phải đổi giao diện về sau), hoặc nhập hashnow vào nhánh list thay vì kết thúc 'bad' bằng lý do trùng với lời giải đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.tree.text",
+      "quote": "Nó chạy được và đủ nhanh ở quy mô này, nhưng không phải lựa chọn rẻ nhất cho thao tác dùng nhiều nhất, và cũng chưa ai đo để biết có cần.",
+      "loai": "su-pham",
+      "vi_sao": "Nhiễu cũng đúng: chính kết cục tự nhận cây 'đủ nhanh ở quy mô này' mà vẫn gắn 'bad'. Mười nghìn lần tra/phút ≈ 167 lần/giây; tra logarit trên vài chục nghìn mã là khoảng 15–17 phép so — không đáng kể. Bài dạy 'kích thước quyết định' và 'mã đơn giản có giá trị hơn'; một cây duy nhất phục vụ cả ba thao tác mà không phải giữ hai cấu trúc đồng bộ là lựa chọn người hiểu bài bảo vệ được. Lý do 'chưa ai đo' cũng áp y hệt cho nhánh 'good'.",
+      "nguon": null,
+      "de_xuat": "Đổi kết cục tree thành chấp nhận được (hoặc 'good' thứ hai) kèm nhận xét về đánh đổi, hoặc nâng tần suất tra lên mức mà logarit thật sự thành chi phí đáng kể.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.arraynow.text",
+      "quote": "giờ là tìm kiếm nhị phân thay vì băm, chậm hơn rõ rệt khi số sản phẩm lớn lên",
+      "loai": "ky-thuat",
+      "vi_sao": "Nêu sai chỗ đắt của mảng đã sắp xếp. Tìm kiếm nhị phân tăng theo logarit, ở 167 lần/giây không 'chậm rõ rệt'; cái giá thật của mảng sắp xếp là chèn phải dời phần tử O(n), mà ở đây chèn chỉ vài lần mỗi giờ. Phán 'tối ưu cho thao tác hiếm nhất' cũng không khớp: mảng sắp xếp vẫn tra nhanh.",
+      "nguon": null,
+      "de_xuat": "Nói đúng đánh đổi: tra logarit (chấp nhận được), chèn O(n) do dời phần tử; nếu vẫn muốn đây là nhánh kém thì lý do phải là con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].concepts[1].def",
+      "quote": "Bảng băm. Tra tức thì, cũng mất thứ tự.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bảng tra nói Set và Hash map 'mất thứ tự', bốn khối sau bài tập (JavaScript) bảo 'tận dụng việc Map giữ thứ tự chèn'. Với Map/Set của JavaScript (và dict của Python ≥ 3.7) thứ tự chèn được bảo đảm. Bài 245 có nói về biến thể giữ thứ tự chèn, nhưng bài này không nối: không chỗ nào nói Map của JS chính là cấu trúc lai bảng băm + thứ tự, tức đúng bộ đôi LRU mà bài đang dạy. Bài tập cũng không có trường explanation nói vì sao mã khởi đầu sai.",
+      "nguon": null,
+      "de_xuat": "Sửa def thành 'không giữ thứ tự sắp xếp'; trong task hoặc một explanation của exercise, nói Map của JS đã ghép bảng băm với thứ tự chèn nên delete-rồi-set là thao tác 'đưa nút về cuối danh sách' của LRU.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].steps[4].detail",
+      "quote": "mới thêm đống cỡ mười để giữ top mười thay vì duyệt cả bảng",
+      "loai": "ky-thuat",
+      "vi_sao": "Giữ top mười bằng đống cỡ mười khi bộ đếm chỉ tăng cần biết sản phẩm đã nằm trong đống chưa và cập nhật khoá tại chỗ (cần thêm một chỉ mục vị trí); đẩy thẳng vào đống mỗi lần cộng sẽ sinh bản trùng hoặc số cũ. Câu một dòng che mất đúng phần khó.",
+      "nguon": null,
+      "de_xuat": "Nói ngắn: đống cỡ mười cộng một bảng 'mã → vị trí trong đống', hoặc chọn cách đơn giản hơn là tính lại top mười theo chu kỳ và lưu kết quả.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz",
+      "quote": "Bộ nhớ đệm gần đây nhất (LRU)",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã (exercise LRU) nhưng năm câu quiz đều là câu 'vì sao' khái niệm; không câu nào đọc mã, dự đoán đầu ra (mã khởi đầu in 'Còn: c,d,e') hay tìm dòng sai — chuẩn mục 5.1.",
+      "nguon": null,
+      "de_xuat": "Thay một câu lặp ý (ví dụ quiz[1] trùng realWorldExample) bằng câu đưa đoạn mã khởi đầu trong rào ``` và hỏi nó in gì; nhiễu là đầu ra của những cách hiểu sai về thứ tự Map.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì các ngôn ngữ hiện đại yêu cầu dùng ít nhất hai cấu trúc trong mỗi mô-đun",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu dựng sẵn, không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); tương tự quiz[2].options[2] 'Vì trình biên dịch tự chọn cấu trúc phù hợp khi phát hiện dữ liệu còn ít'. Loại ngay khi đọc, câu bốn phương án thành ba.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn có thật, ví dụ 'Vì cấu trúc lai luôn nhanh hơn từng cấu trúc thành phần ở mọi thao tác'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Mã tự nói cho bạn biết nó thiếu gì.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý dày giữa các trường: paragraph này gần như chép nguyên vào quiz[3].explanation; 'chèn một lần và đọc một triệu lần' ở explanation mở đầu, callout và quiz[0]; công thức tổng chi phí ở callout, quiz[0].explanation, keyTakeaways[0], summary.formula và scenario both; bộ đôi LRU ở realWorldExample, comparison, quiz[1].explanation, practicePrompt; 'vài trăm phần tử' ở comparison, quiz[2], keyTakeaways[2], application.",
+      "nguon": null,
+      "de_xuat": "Giữ mỗi ý ở một chỗ dạy; các trường sau thêm góc nhìn (ví dụ con số cụ thể, giới hạn) thay vì chép câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Bảng tra nhanh",
+      "loai": "su-pham",
+      "vi_sao": "Heading là nhãn ('Ba bước', 'Bảng tra nhanh'); thân bài là chuỗi list → callout → conceptTable → comparison với đúng một paragraph. Cơ chế 'vì sao tần suất quyết định' chỉ được nêu, chưa có ví dụ số nào trong thân bài trước khối thực hành; ý 'chi phí lý thuyết chỉ cho hình dạng đường cong' lần đầu xuất hiện ở closing rồi được hỏi ở quiz[4] (bài 242–243 đã dạy về bộ đệm nên chỉ mức Medium).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1: heading thành mệnh đề ('Tổng chi phí là chi phí nhân tần suất'), đổi list ba bước hoặc comparison thành paragraph có ví dụ số; đưa ý đo-hơn-lý-thuyết từ closing vào một callout/paragraph trong thân.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].concepts[5].def",
+      "quote": "Mảng. Đọc theo chỉ số tức thì, duyệt rất nhanh nhờ bộ đệm.",
+      "loai": "bien-tap",
+      "vi_sao": "'Bộ đệm' dùng cho hai thứ khác nhau mà không kèm từ gốc: bộ nhớ đệm của CPU (ở đây, quiz[4]) và cache ứng dụng LRU ('Bộ đệm ít dùng gần đây'). Scenario lại tên 'Bộ nhớ đệm cho trang tra cứu sản phẩm' trong khi mô tả là chỉ mục toàn bộ sản phẩm, không phải cache. Chuẩn 6: giữ 'cache' khi phổ biến.",
+      "nguon": null,
+      "de_xuat": "Viết 'bộ nhớ đệm của CPU (CPU cache)' và 'cache LRU'; đổi tên scenario thành chỉ mục tra cứu sản phẩm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[9] exercise.starter", "ket_qua": "lech", "ghi_chu": "In 'Còn: c,d,e' khác expectedOutput 'Còn: d,c,e' — mã khởi đầu trượt như dự định."},
+    {"where": "sections[9] exercise.solution", "ket_qua": "khop", "ghi_chu": "node: in đúng 'Còn: d,c,e'."},
+    {"where": "sections[9] exercise.starter", "ket_qua": "khop", "ghi_chu": "Biến thể chỉ sửa lay (delete rồi set khi đọc), giữ nguyên dat: cũng ra 'Còn: d,c,e' — đó chính là kỹ năng của bài, phần sửa dat (cập nhật khoá đã có) không bị kiểm."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập LRU bằng Map thất bại-trước-thành-công và phụ thuộc đúng vào việc hiểu 'đọc cũng là dùng', còn quy trình liệt kê thao tác – tần suất – chọn – đo nối được chín bài trước bằng nội dung.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài là chuỗi khối liệt kê với heading nhãn và các câu chốt lặp lại gần nguyên văn ở năm sáu trường."
+}

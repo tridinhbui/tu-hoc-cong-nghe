@@ -1,0 +1,100 @@
+{
+  "slug": "hoi-ai-cho-nhieu-gia-thuyet-va-cach-thu-tung-cai",
+  "id": 2568,
+  "unit": "L138-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Khi chưa có bằng chứng nào, phép thử rẻ nhất cho thông tin nhiều nhất trên mỗi phút",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng khi các giả thuyết có khả năng ngang nhau; thông tin trên mỗi phút phụ thuộc cả khả năng đúng. Bài bảo AI 'xếp theo khả năng' rồi lại bảo bỏ thứ tự đó để 'sắp lại theo độ rẻ' (flow bước 2), mà không giải thích hai thứ cân với nhau thế nào - người học không biết vì sao lại xin xếp hạng.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: ưu tiên cái vừa có khả năng vừa rẻ; khi chi phí gần nhau theo khả năng, khi chênh nhiều thì cái rẻ trước - và đó là lý do xin AI xếp hạng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một giả thuyết cần đi kèm một phép thử",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading ('Một giả thuyết cần đi kèm một phép thử'); feynman và scenario bị gập, nên thân bài là heading - một paragraph - aiLab - flow - callout. Không có phần giải thích thế nào là phép thử phân biệt được (mới chỉ là một vế trong quiz[1]).",
+      "nguon": null,
+      "de_xuat": "Thêm heading và đoạn 'Phép thử tốt cho kết quả khác nhau tuỳ giả thuyết đúng hay sai', với ví dụ phép thử không phân biệt được.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Ba giả thuyết kèm phép thử biến một lần đoán thành một kế hoạch.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên văn với closing.lines[0] 'Ba giả thuyết và ba phép thử: một kế hoạch thay cho một lần đoán.' và với whyItMatters ('Một câu trả lời duy nhất từ AI là một lần đoán... là một kế hoạch').",
+      "nguon": null,
+      "de_xuat": "Để closing thêm góc nhìn: bản ghi kết quả thử là thứ mang sang lần hỏi sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Khi xin AI, luôn yêu cầu cả hai: nguyên nhân có thể và việc làm trong vài phút để biết nó đúng hay sai.",
+      "loai": "su-pham",
+      "vi_sao": "Luận điểm chính trùng với bài 7 cùng chặng (xin-ai-giai-thich-loi-truoc-roi-moi-xin-cach-sua), nơi aiLab đã dạy 'Liệt kê tối đa ba nguyên nhân, mỗi nguyên nhân kèm cách kiểm trong một phút' và practicePrompt đã dạy 'bắt đầu từ cái dễ kiểm nhất'. Bài không nối bằng nội dung mà dạy lại.",
+      "nguon": null,
+      "de_xuat": "Mở bài bằng điều bài 7 chưa nói: xếp thứ tự, ghi kết quả, và quay lại AI khi cả ba sai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Yêu cầu nguyên nhân chính xác làm AI luôn từ chối trả lời bạn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật; cùng câu có 'Ba câu trả lời ngắn hơn nên tốn ít chữ hơn' - hai nhiễu loại ngay. quiz[2].options[1] 'Cái có khả năng thấp nhất trước vì ít ai nghĩ tới' cũng yếu tương tự.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Ba giả thuyết bảo đảm một trong số đó là nguyên nhân đúng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Một phép thử rõ ràng không bất thường đã loại giả thuyết đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Chỉ đúng nếu phép thử đủ nhạy; bài không nói phép thử có thể chưa đủ để loại (vd. tệp có trong thư mục nhưng là tệp rỗng).",
+      "nguon": null,
+      "de_xuat": "Thêm 'nếu phép thử đó đủ để phân biệt', khớp với quiz[1].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[1][1]",
+      "quote": "Lắc bình xem còn xăng không",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ hơi gượng (xe máy thường nhìn đồng hồ xăng hoặc mở nắp bình); không ảnh hưởng ý chính.",
+      "nguon": null,
+      "de_xuat": "'Mở nắp bình nhìn mức xăng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario email trống có số liệu cụ thể (38 MB so với 4 MB) cho thấy phép thử rẻ loại và xác nhận giả thuyết thế nào, kèm mẫu câu hỏi dùng lại được.",
+  "giong_van": "Tự nhiên, câu ngắn, ẩn dụ thợ sửa xe dễ hiểu; nhiều câu chốt lặp lại cùng một ý 'kế hoạch thay cho một lần đoán'."
+}

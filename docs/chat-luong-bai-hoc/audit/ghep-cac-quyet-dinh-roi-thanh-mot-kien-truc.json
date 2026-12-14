@@ -1,0 +1,127 @@
+{
+  "slug": "ghep-cac-quyet-dinh-roi-thanh-mot-kien-truc",
+  "id": 1284,
+  "unit": "L053-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Ba nguyên nhân kia đều có thật và đều làm tình hình tệ thêm.",
+      "loai": "quiz",
+      "vi_sao": "Câu mở đầu hỏi 'Vì sao' không giới hạn (không 'gốc', 'chủ yếu'), và lời giải tự nhận ba phương án nhiễu đều là nguyên nhân thật - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'nguyên nhân nào vẫn xảy ra kể cả khi mọi người cùng thời điểm, đủ tài liệu' hoặc thay nhiễu bằng sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Người phụ trách kiến trúc chung",
+      "loai": "quiz",
+      "vi_sao": "Lời giải viết 'Ba phương án kia đều mô tả một vai trò có thể tồn tại hoặc không' - tức ở tổ chức có vai trò đó thì phương án này đúng. Thân bài cũng không dạy ý 'phải có người được giao rõ'; giải pháp bài dạy là danh sách phẳng và mặc định.",
+      "nguon": null,
+      "de_xuat": "Dạy ý giao trách nhiệm trong thân bài, và đổi nhiễu thành sai lầm thật (vd. 'mỗi đội tự lo, tổng sẽ tự cân bằng').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].title",
+      "quote": "Chi phí của một công nghệ thêm vào",
+      "loai": "bien-tap",
+      "vi_sao": "conceptTable → comparison → list đứng liền nhau không có đoạn nối (vi phạm luật hình dạng 1); cả bài chỉ có một heading nên phần chi phí, ngưỡng và cách xử lý không có heading dẫn lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề và đoạn nối giữa ba khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "đó là con đường duy nhất thực sự đi tới đích",
+      "loai": "ky-thuat",
+      "vi_sao": "Tuyệt đối hoá: dự án hợp nhất có ngân sách riêng vẫn thành công (vd. di chuyển theo kiểu strangler có mốc); quiz[4].explanation cũng nói hợp nhất 'tương đương với giữ nguyên'.",
+      "nguon": null,
+      "de_xuat": "Nói 'thường là con đường rẻ và chắc nhất', nêu khi nào hợp nhất có chủ đích đáng làm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Chọn một làm mặc định, và mọi thứ mới đi theo nó trừ khi có lý do rõ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án 68 ký tự, ba nhiễu 35-40 ký tự - mẹo chọn dài nhất, vi phạm luật 6; quiz[0] (31-63) và quiz[1] (34-67) cũng lệch dải.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu đủ mệnh đề sai lầm để vào dải ±20%.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].hints[1]",
+      "quote": "Đổi điều kiện thành so_nguoi <= 1.",
+      "loai": "quiz",
+      "vi_sao": "Gợi ý chép sẵn lời giải; bài tập chỉ là đổi một toán tử (`== 1` cũng qua), nên không đo được kỹ năng nào của bài.",
+      "nguon": null,
+      "de_xuat": "Cho bài tập tính thêm gì đó gắn với bài, vd. đếm số nhóm chức năng có hơn một công nghệ và đề xuất mặc định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Khoản đó không xuất hiện trong quyết định ban đầu vì lúc đó nó bằng không",
+      "loai": "ky-thuat",
+      "vi_sao": "Chi phí nuôi không bằng không lúc quyết định; nó chưa phát sinh và hay bị bỏ qua.",
+      "nguon": null,
+      "de_xuat": "Viết 'vì lúc đó nó chưa phát sinh nên dễ bị bỏ qua'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].caption",
+      "quote": "Số chỗ nối tối đa là n(n-1)/2 nên đường tổng cong lên thay vì thẳng.",
+      "loai": "su-pham",
+      "vi_sao": "Đường cộng chỗ nối dùng mức tối đa (mọi cặp đều nối) như thể là thực tế; tiêu đề 'Mỗi công nghệ thêm vào đắt hơn công nghệ trước nó' dựa vào giả định đó.",
+      "nguon": null,
+      "de_xuat": "Nói rõ đây là trường hợp xấu nhất, số chỗ nối thật nằm giữa n-1 và n(n-1)/2.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 'Rủi ro tập trung: 0' - trượt đúng như mong muốn."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput từng ký tự."
+    },
+    {
+      "where": "sections[8] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "c*x+m*x*(x-1)/2: c=80,m=6 cho 80 ở x=1 và 1356 ở x=12; hữu hạn ở mọi đầu thanh trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Cơ chế tối ưu cục bộ cộng thành tổng thể sai được giải thích rõ, và so sánh 'ngưỡng phù hợp hơn' với 'ngưỡng không giải nổi' là một công cụ quyết định dùng được ngay.",
+  "giong_van": "Giọng đồng nghiệp có kinh nghiệm, câu gọn, nhưng nhiều khẳng định tuyệt đối ('mãi mãi', 'duy nhất') và chỉ một heading nên đọc như chuỗi khối."
+}

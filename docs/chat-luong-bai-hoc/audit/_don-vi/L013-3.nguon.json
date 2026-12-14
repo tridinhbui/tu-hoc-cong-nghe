@@ -1,0 +1,37 @@
+{
+  "unit": "L013-3",
+  "claims": [
+    {
+      "slug": "hang-doi-thu-chet",
+      "where": "sections[2] (callout \"Hàng đợi không biết vì sao bạn không xác nhận\").text",
+      "quote": "nên cả hai đều được giao lại, mãi mãi.",
+      "claim": "Khi không có DLQ, tin nhắn không được xác nhận sẽ được giao lại mãi mãi.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://www.rabbitmq.com/docs/quorum-queues", "trich": "Starting with RabbitMQ 4.0, the delivery limit for quorum queues defaults to 20."},
+        {"url": "https://www.rabbitmq.com/docs/quorum-queues", "trich": "redelivered more times than the limit the message will be dropped (removed)"},
+        {"url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/API_SetQueueAttributes.html", "trich": "MessageRetentionPeriod ... from 60 (1 minute) to 1,209,600 (14 days). Default: 345,600 (4 days)."},
+        {"url": "https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues", "trich": "The default value is 10. ... This behavior can't be disabled"},
+        {"url": "https://docs.cloud.google.com/pubsub/docs/handling-failures", "trich": "retries delivery until the acknowledgment deadline is met or the message expires."},
+        {"url": "https://docs.cloud.google.com/pubsub/docs/subscription-properties", "trich": "Default value = 7 days ... Maximum value = 31 days"}
+      ],
+      "de_xuat": "Bỏ \"mãi mãi\"; viết: \"nên cả hai đều được giao lại - cho tới khi hệ thống tự bỏ nó theo giới hạn mặc định (hết hạn lưu, hoặc vượt số lần giao), thường là lặng lẽ.\" Có thể thêm một callout nêu ví dụ: RabbitMQ 4.x quorum queue bỏ tin sau 20 lần giao nếu không có DLX; SQS xoá khi hết thời gian lưu (mặc định 4 ngày); Pub/Sub thử lại tới khi tin hết hạn (mặc định 7 ngày); Azure Service Bus luôn có DLQ sẵn và chuyển vào đó sau 10 lần.",
+      "ghi_chu": "Không broker phổ biến nào ở 2026-11 giao lại thật sự vô hạn theo mặc định: SQS và Pub/Sub có hạn lưu theo thời gian, RabbitMQ 4.x quorum queue có delivery-limit 20 rồi xoá, Azure Service Bus tự chuyển vào DLQ dựng sẵn sau 10 lần. Chỉ classic queue của RabbitMQ (không có delivery-limit) mới gần với \"mãi mãi\". Hệ quả cho người học đi ngược bài: tin hỏng thường bị MẤT lặng lẽ chứ không lặp vô hạn, và đó lại là lý do mạnh hơn để cần DLQ. Ý chính (nên có DLQ, tin hỏng chặn hàng đợi giữ thứ tự trong lúc được thử lại) vẫn đúng. Bài không nêu tên broker nào."
+    },
+    {
+      "slug": "hang-doi-thu-chet",
+      "where": "openingOptions[1] (distractor; correctOption = 0 \"Nó được thử lại vô hạn, chiếm tài nguyên và có thể chặn các tin nhắn phía sau\")",
+      "quote": "Nó bị xoá tự động sau khi vượt quá số lần thử lại mặc định của hệ thống",
+      "claim": "Không có DLQ, tin nhắn lỗi bị xoá tự động sau khi vượt số lần thử lại mặc định - được dùng làm phương án SAI.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.rabbitmq.com/docs/quorum-queues", "trich": "Starting with RabbitMQ 4.0, the delivery limit for quorum queues defaults to 20."},
+        {"url": "https://www.rabbitmq.com/docs/quorum-queues", "trich": "redelivered more times than the limit the message will be dropped (removed)"}
+      ],
+      "de_xuat": "Câu mở đầu đang chấm sai người dùng RabbitMQ 4.x: phương án 1 đúng nguyên văn với quorum queue không cấu hình DLX, còn đáp án khoá (thử lại vô hạn) không đúng với broker phổ biến nào theo mặc định. Sửa đáp án khoá thành điều đúng với mọi broker, ví dụ: \"Nó bị thử lại nhiều lần rồi hoặc chặn hàng đợi, hoặc bị bỏ lặng lẽ khi chạm giới hạn mặc định - không ai được báo\"; và thay phương án 1 bằng một ngộ nhận thật (vd. \"Hệ thống tự chuyển nó sang một hàng đợi lỗi để bạn xem lại sau\" - ngộ nhận trừ Azure Service Bus, nên ghi rõ \"mọi hệ thống\"). Sửa cả explanation tương ứng. Giữ độ dài các phương án theo quy tắc AGENTS.md.",
+      "ghi_chu": "Khẳng định trong phương án 1 là ĐÚNG với RabbitMQ 4.x quorum queue (delivery-limit mặc định 20, vượt quá thì bị xoá khi không có DLX). Gần đúng với SQS (xoá khi hết thời gian lưu mặc định 4 ngày, theo thời gian chứ không theo số lần). Với Azure Service Bus thì không xoá mà chuyển vào DLQ dựng sẵn sau 10 lần. Vì vậy câu mở đầu có một distractor đúng sự thật và một đáp án khoá sai sự thật (xem khẳng định 1) - mức nghiêm trọng thực của vấn đề nằm ở câu hỏi (đề xuất High), mức Low ở đây chỉ vì ket_luan = dung theo quy ước."
+    }
+  ]
+}

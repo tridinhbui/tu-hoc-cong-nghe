@@ -1,0 +1,126 @@
+{
+  "slug": "chi-phi-thoi-gian-sua-lai-bi-quen-tinh",
+  "id": 2516,
+  "unit": "L133-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "đủ lời với 100 thư mỗi tuần nhưng không đáng với 5 thư",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình của bài là tuyến tính (số yêu cầu × hiệu số), nên dấu của lợi ích không đổi theo khối lượng: 1 phút/thư vẫn là lời ở 5 thư (5 phút/tuần). Câu 'không đáng với 5 thư' ngầm dựa vào một chi phí cố định (dựng prompt, đo, duy trì) mà bài không dạy ở đâu; quiz[2].explanation lại nói số yêu cầu chỉ khuếch đại dấu.",
+      "nguon": null,
+      "de_xuat": "Hoặc nêu rõ chi phí cố định (thời gian dựng prompt mẫu, bấm giờ, duy trì quy trình) và vì sao nó làm khối lượng nhỏ không đáng; hoặc sửa câu thành 'lời ít: 5 phút mỗi tuần'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Giờ tiết kiệm thật mỗi tuần bằng số yêu cầu nhân với hiệu của phút tiết kiệm và phút đọc sửa",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói 'phút AI tiết kiệm' được đo thế nào (thời gian làm tay trừ thời gian gõ prompt và chờ nháp?). Cơ chế chỉ là một phép trừ được nêu, không có bước đo nền (baseline), không bàn biến động giữa các yêu cầu, chi phí lỗi lọt ra ngoài hay chuyển ngữ cảnh. Phần dạy rất mỏng: hai paragraph ngắn.",
+      "nguon": null,
+      "de_xuat": "Viết dài hơn paragraph này (làm giàu trong khối): định nghĩa phút tiết kiệm = thời gian làm tay − (gõ yêu cầu + chờ), vì sao phải đo cả hai đầu, và vì sao trung bình 5 bản có thể lệch.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Thời gian gõ yêu cầu vào khung chat",
+      "loai": "quiz",
+      "vi_sao": "Thời gian viết và chỉnh prompt cũng là chi phí hay bị bỏ quên khi tính lợi ích AI; lời giải gạt nó đi bằng 'ngắn và dễ thấy' trong khi bài không định nghĩa 'phút tiết kiệm' đã trừ khoản này chưa. Người hiểu bài có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một khoản thật sự không phải chi phí của quy trình, hoặc nói rõ trong thân bài rằng 'phút tiết kiệm' đã trừ thời gian gõ yêu cầu.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Cộng thời gian tiết kiệm rồi nhân cho 4 tuần bỏ quên khoản đọc và sửa, nên con số phóng đại gấp bốn lần.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu trước so theo tuần (60 vs 240 phút), câu này so theo tháng (960 vs 240 phút); cùng là 'gấp bốn' nhưng người đọc phải tự đổi đơn vị, và số 4 trong '4 tuần' dễ lẫn với '4 phút'.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ: 'nhân 4 tuần ra 960 phút mỗi tháng, trong khi thật chỉ 240 phút mỗi tháng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Lợi ích của AI là phần còn lại sau khi trừ thời gian người đọc và sửa.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu lặp ở summary.keyIdea, closing.lines[0] ('Lợi ích thật là phần còn lại sau khi trừ thời gian đọc và sửa.'), feynman.oneLiner và keyTakeaways[0]; sections[7] list cũng chép lại keyTakeaways[2] và [3].",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (ví dụ: khoản sửa là nơi cải thiện prompt có lời nhất), và đổi list thành paragraph nói vì sao tính hiệu số trước khi nhân.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[0].expr",
+      "quote": "x * (saved - fix) / 60",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ là đường thẳng qua gốc; dấu của nó do thanh trượt quyết định chứ không do số yêu cầu, nên trục x 'số yêu cầu' không cho thấy 'khi nào' đi xuống dưới 0 như caption nói — chỉ cho thấy độ dốc.",
+      "nguon": null,
+      "de_xuat": "Sửa caption: 'đường dưới 0 ngay khi phút sửa lớn hơn phút tiết kiệm, bất kể số yêu cầu; số yêu cầu chỉ phóng to lời hoặc lỗ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Giao AI việc cần số chính xác",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu ngắn và không phải sai lầm người học hay mắc khi thấy sửa lâu hơn tiết kiệm; dễ loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một phản ứng thật, ví dụ 'Bỏ hẳn AI cho mọi loại việc trong nhóm này' hoặc 'Đổi sang công cụ AI khác trước khi xem lỗi sửa là gì'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: (4−3)×60=60; 4×60=240; 4×60×4=960 so với 240/tháng → gấp 4."
+    },
+    {
+      "where": "quiz[1].options",
+      "ket_qua": "khop",
+      "ghi_chu": "180, 120, 60, 240 đều khớp phép tính ghi kèm."
+    },
+    {
+      "where": "practicePrompt.options",
+      "ket_qua": "khop",
+      "ghi_chu": "(5−5)×50=0; 5×50=250."
+    },
+    {
+      "where": "sections[10].nodes",
+      "ket_qua": "khop",
+      "ghi_chu": "5×80=400 phút ≈ 6,7 giờ; (5−4)×80=80 phút = 1 giờ 20; sau sửa 3×80=240."
+    },
+    {
+      "where": "sections[4].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Đánh giá ở hai đầu thanh trượt, không NaN/Infinity."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mọi phép tính trong quiz, câu mở đầu, aiLab và scenario đều đúng, và aiLab bắt lỗi báo cáo AI tự bịa số là bài tập gắn sát việc thật.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ đời thường dễ hiểu; nhưng ý chính 'lợi ích là phần còn lại sau khi trừ' lặp gần nguyên văn ở bốn trường."
+}

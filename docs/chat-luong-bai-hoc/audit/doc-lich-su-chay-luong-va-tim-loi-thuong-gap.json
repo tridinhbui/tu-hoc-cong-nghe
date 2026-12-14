@@ -1,0 +1,119 @@
+{
+  "slug": "doc-lich-su-chay-luong-va-tim-loi-thuong-gap",
+  "id": 2476,
+  "unit": "L129-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].text",
+      "quote": "Một thư gửi tới ô người nhận trống vẫn có thể được ghi là thành công.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ví dụ trung tâm cho ý \"Thành công chưa chắc đúng\" (và là đáp án của quiz[2]) có lẽ sai với phần lớn công cụ: hành động gửi thư của Outlook/Gmail trong Power Automate, Zapier, Make thường báo lỗi khi trường người nhận rỗng, tức lần chạy sẽ là Thất bại chứ không phải Thành công. Ý chung đúng, nhưng ví dụ có thể dạy người học tìm sai chỗ.",
+      "nguon": null,
+      "de_xuat": "Đổi ví dụ sang trường hợp chắc chắn chạy xanh mà việc vẫn hỏng: gửi tới địa chỉ sai/gõ nhầm (thư bị trả về sau đó), nhánh điều kiện bị bỏ qua nên không bước gửi nào chạy, hoặc thư vào hộp spam; sửa quiz[2] và lời giải tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].caption",
+      "quote": "lỗi bắt đầu từ một mức rồi tăng dần mỗi tuần",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ mô phỏng lỗi tăng tuyến tính; ở giá trị mặc định tỉ lệ chỉ trôi từ 97,5% xuống 92% trong 12 tuần (đã tính lại). Trong khi đó quiz[3] dạy điều ngược lại: tụt 98% → 70% là một bước nhảy do có thứ gì đó đổi. Hình minh hoạ không cho thấy đúng cơ chế mà bài kiểm tra.",
+      "nguon": null,
+      "de_xuat": "Đổi mô hình thành bước nhảy: tỉ lệ ổn định rồi tụt tại một tuần thay đổi (tham số 'tuần có thay đổi', 'tỉ lệ lỗi sau thay đổi'), caption nói đọc biểu đồ để tìm ngày bắt đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Có thay đổi gần đây; cần tìm lỗi bắt đầu từ ngày nào",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy việc đọc tỉ lệ thành công để tìm ngày lỗi bắt đầu rồi đối chiếu với thay đổi; ý này chỉ có ngầm trong realWorldExample và keyTakeaways[3]. Người học đoán được nhưng không được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3] hoặc caption biểu đồ: tỉ lệ tụt đột ngột thì tìm lần chạy lỗi đầu tiên theo ngày và hỏi điều gì đổi hôm đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Số lần chạy trong ngày, nếu dưới mười thì hệ thống chặn thư",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu không phải sai lầm người học thật sự mắc (AGENTS.md luật 3): cùng loại có \"Tên tệp quá ngắn nên luồng bỏ qua vì chưa đủ chữ\" (quiz[1]), \"Bước kích hoạt, vì thư chỉ gửi khi kích hoạt chạy hai lần\" (quiz[2]), \"Đổi tên luồng để hệ thống coi như luồng mới\" (quiz[4]). Loại ngay khi đọc, câu hỏi còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật: đọc bước đỏ cuối cùng thay vì đầu tiên, tin trạng thái Thành công, đổ lỗi cho kết nối khi thông điệp nói dữ liệu trống, thử lại khi lỗi là quyền.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Luồng hôm qua báo thất bại. Việc đầu tiên khi đọc lịch sử chạy là gì?",
+      "loai": "quiz",
+      "vi_sao": "Gần trùng câu mở đầu (cùng tình huống, cùng đáp án \"bước đầu tiên bị đánh dấu lỗi\", cùng nhiễu chạy lại/bước cuối), nên một trong năm câu quiz không kiểm thêm điều gì.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0] thành câu đọc một lịch sử chạy cụ thể (ba bước: bước 2 đỏ \"giá trị rỗng\", bước 3 và 4 'bị bỏ qua') và hỏi nguyên nhân nằm ở đâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn thứ đọc được trong một lần chạy",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; các khối sau (flow, comparison, chart, callout, aiLab, scenario) đứng liền không có heading dẫn lập luận, nên đọc riêng heading không ra dàn ý. Vì sao bước lỗi đầu tiên là nguyên nhân chỉ được nêu một câu trong flow.",
+      "nguon": null,
+      "de_xuat": "Thêm 2–3 heading dạng mệnh đề, ví dụ \"Bước đỏ đầu tiên là nguyên nhân, các bước sau là hậu quả\", \"Thông điệp lỗi cho biết thuộc nhóm dữ liệu hay quyền\", \"Xanh chưa chắc là xong\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Mở lần chạy lỗi, tìm bước lỗi đầu tiên, đọc thông điệp, rồi mới sửa.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở closing, keyTakeaways[0] (\"Mở lần chạy lỗi, tìm bước lỗi đầu tiên, đọc thông điệp.\"), summary.formula, diagram và explanation câu mở đầu; closing không thêm góc nhìn nào (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thành hệ quả: ví dụ \"Lịch sử chạy không sửa được gì, nhưng nó biến câu 'sao không chạy' thành tên một bước và một câu thông điệp.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Ba tuần liền thư mục không có tệp mới.",
+      "loai": "bien-tap",
+      "vi_sao": "Tự mâu thuẫn nhẹ: ba tuần không có tệp nhưng lỗi bắt đầu \"kể từ thứ Hai hai tuần trước\"; và thư mục bị chuyển chỗ lại cho thông điệp \"không có quyền ghi\", trong khi aiLab của chính bài gắn thư mục bị chuyển với \"không tìm thấy thư mục\".",
+      "nguon": null,
+      "de_xuat": "Thống nhất mốc thời gian (hai tuần) và hoặc đổi thông điệp thành \"không tìm thấy thư mục\", hoặc nói rõ thư mục được chuyển sang nơi tài khoản luồng không có quyền.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính bằng node ở hai đầu mọi thanh trượt: không NaN/Infinity, max(0,…) chặn giá trị âm; mặc định 97,5% → 92% qua 12 tuần."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Một thư gửi tới ô người nhận trống vẫn có thể được ghi là thành công. — Hành động gửi thư (Outlook/Gmail) trong Power Automate, Zapier, Make có báo lỗi khi trường người nhận rỗng không, hay vẫn chạy xanh?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống thật và aiLab soát câu AI bịa từ thông điệp lỗi gắn đúng kỹ năng đọc lịch sử chạy.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng chỉ một heading nên bài đọc như chuỗi khối hơn là một mạch lập luận."
+}

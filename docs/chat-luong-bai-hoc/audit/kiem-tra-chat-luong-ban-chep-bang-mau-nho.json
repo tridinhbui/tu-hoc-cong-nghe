@@ -1,0 +1,118 @@
+{
+  "slug": "kiem-tra-chat-luong-ban-chep-bang-mau-nho",
+  "id": 2358,
+  "unit": "L117-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 2
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Khoảng 12 lỗi (= 4 lỗi × 60 phút ÷ 20, chia cho số đoạn thay vì phút)",
+      "loai": "quiz",
+      "vi_sao": "Phép tính 4 × 60 ÷ 20 = 12 đúng, nhưng nhãn sai lầm không sinh ra nó: ở đề này số đoạn = 5 = số phút, nên 'chia cho số đoạn thay vì phút' vẫn ra 48, không ra 12. Con số 20 không có nguồn, và chính explanation thừa nhận 'chia nhầm cho 20 không có cơ sở' - tức nhiễu không phải sai lầm người học mắc (luật 3).",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật có số đi kèm, vd. 'Khoảng 9,6 lỗi (= 4 ÷ 25 × 60, chia cho 25 trang thay vì 5 phút)' hoặc 'Khoảng 0,8 lỗi (= 4 ÷ 5, quên nhân 60 phút)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].caption",
+      "quote": "Kéo thanh trượt 'Lỗi đếm được trong mẫu' và xem ước lượng số lỗi cả buổi thay đổi theo số phút bạn đã kiểm. Mẫu càng dài thì ước lượng càng ổn định",
+      "loai": "ky-thuat",
+      "vi_sao": "Biểu đồ giữ số lỗi cố định trong khi số phút kiểm tăng, nên đường chỉ là 60·errs/x đi xuống (errs = 10: 600 lỗi ở 1 phút, 20 lỗi ở 30 phút - đã tính lại). Nó không cho thấy 'ổn định' nào cả, và dễ đọc thành 'kiểm càng lâu thì càng ít lỗi'; trên thực tế kiểm thêm phút thì đếm thêm lỗi. Hình không minh hoạ đúng cơ chế mà caption nói.",
+      "nguon": null,
+      "de_xuat": "Đổi trục: x = số lỗi đếm được, cố định số phút mẫu bằng một thanh trượt (5, 10, 15 phút); hoặc bỏ câu 'càng ổn định' và nói rõ đường chỉ là công thức ước lượng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.good.text",
+      "quote": "Bạn kiểm tay 18 con số, sửa 3 chỗ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy ngoại suy tuyến tính (lỗi ÷ phút mẫu × tổng phút) nhưng không giải thích giới hạn của nó: lỗi dồn cục ở đoạn nói chồng (chính scenario: 4/6 lỗi ở đoạn đó), và 5 mẫu 1 phút cho ước lượng rất dao động. Theo công thức của bài, 6 lỗi trong 5 phút ở buổi 90 phút ra khoảng 108 lỗi, vậy mà nhánh đúng kiểm tay chỉ sửa 3 chỗ - không ai giải thích vì sao ước lượng lệch xa thế. 'Ước lượng thô' được nêu ba lần nhưng không lần nào nói vì sao thô.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn sau flow: lỗi không rải đều nên mẫu cần rải khắp buổi và tách riêng đoạn nói chồng; 5 phút chỉ đủ phân biệt 'ít lỗi' với 'nhiều lỗi', không đủ cho một con số; và cho nhánh good một câu đối chiếu ước lượng với kết quả kiểm tay.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[2]",
+      "quote": "Bước 3 - Chia cho số phút, nhân tổng số phút để ước lượng.",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading ('Vì sao không tin con số quảng cáo'); phần còn lại là chuỗi chart → flow → aiLab → comparison → callout → scenario → list không nối. List bốn bước lặp lại flow sections[5], diagram và summary.formula.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần cách lấy mẫu và phần đọc kết quả; bỏ list hoặc thay bằng đoạn nói giới hạn của ước lượng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[4]",
+      "quote": "Mỗi loại buổi họp đo một lần, không áp kết quả buổi này cho buổi khác.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai vế kéo ngược nhau: 'mỗi loại đo một lần' gợi ý dùng lại kết quả cho cả loại, còn vế sau cấm áp kết quả buổi này cho buổi khác; quiz[3].explanation lại nói 'buổi nào khác điều kiện thì đo lại'.",
+      "nguon": null,
+      "de_xuat": "Viết 'Đo lại khi điều kiện buổi họp đổi (số người, phòng, mic); kết quả buổi này không áp cho buổi khác điều kiện'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.text",
+      "quote": "Kết quả: 5 đoạn, 6 lỗi có hậu quả, trong đó 4 lỗi ở đoạn người nói chồng nhau.",
+      "loai": "bien-tap",
+      "vi_sao": "Không nói mỗi đoạn dài bao nhiêu, trong khi nhánh bad2 lập luận '6 lỗi nằm trong 5 phút'; người học phải tự đoán đoạn dài 1 phút.",
+      "nguon": null,
+      "de_xuat": "Viết '5 đoạn 1 phút, 6 lỗi có hậu quả...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Ngẫu nhiên là quy định bắt buộc của mọi công cụ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu tự loại, không phải nhầm lẫn thật (luật 3); câu còn lại ba nhiễu nên thực chất là câu ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. 'Đoạn ngẫu nhiên tránh được việc phải nghe đoạn người nói chồng nhau'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[4].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 4/5×60 = 48; 4×60÷20 = 12; 4×60 = 240 - các con số khớp nhãn; riêng nhãn 'chia cho số đoạn' cho 4×60÷5 = 48, không phải 12."
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "3/6×60 = 30, khớp 'khoảng 30 lỗi cả buổi'."
+    },
+    {
+      "where": "sections[4].series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "errs / x * 60 với x 1..30, errs 0..10: hữu hạn ở cả hai đầu (0; 600 và 20), không NaN."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Công cụ nào cũng có con số về độ chính xác, thường đo trên âm thanh rõ và ít người nói. — khẳng định chung về cách nhà cung cấp công cụ chép lời đo độ chính xác; nên dẫn một nguồn hoặc viết dè dặt hơn."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép ẩn dụ nếm canh sau khi khuấy đều bắt đúng ý đại diện của mẫu ngẫu nhiên, và bài có phép tính ngoại suy cụ thể kèm câu quiz tính toán có nhiễu mang số học.",
+  "giong_van": "Tiếng Việt tự nhiên, câu ngắn; nhưng bài gần như chỉ có một heading và nhắc 'ước lượng thô' nhiều lần mà không giải thích vì sao thô."
+}

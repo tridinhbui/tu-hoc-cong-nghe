@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "khach-doi-gia-vi-thay-noi-khac-re-hon",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Đúng, quiz khoá đúng và nhiễu là sai lầm thật, nhưng thân bài không có paragraph nào và chỉ một heading: cơ chế (vì sao so đúng thứ, vì sao giảm phải có điều kiện như đặt trực tiếp) chỉ được nêu trong flow/list, không bàn trường hợp nơi kia thật sự rẻ hơn cho cùng thứ, và không có prompt/bản nháp AI mẫu. Tình huống 700k/850k, bữa sáng, huỷ miễn phí lặp ở realWorldExample, scenario, practicePrompt; whyItMatters gần trùng lead; câu 'AI không kiểm được một trang giá bên ngoài' quá đơn giản với công cụ có duyệt web."
+  }
+]

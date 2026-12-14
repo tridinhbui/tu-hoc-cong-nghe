@@ -1,0 +1,114 @@
+{
+  "slug": "nen-tang-dung-chung-cai-ban-khong-kiem-soat",
+  "id": 364,
+  "unit": "L033-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì cần chuẩn bị bản cập nhật ứng dụng để phát hành đúng ngày hệ điều hành mới ra mắt chính thức",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: chính flow của bài (bước \"Phát hành trước bản chính thức\") dạy đúng việc chuẩn bị bản cập nhật để sẵn sàng khi bản chính thức tới; người hiểu bài bảo vệ được phương án này, và lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một lý do sai thật (vd. để hoãn cập nhật ứng dụng tới khi hệ điều hành ra bản chính thức), hoặc lời giải nói vì sao biết lịch thôi chưa đủ nếu không chạy bản thử.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Có đường lui: tính năng vẫn dùng được ở mức thấp hơn khi không có quyền đó",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm đường lui (giảm cấp tính năng khi mất quyền) là đáp án của quiz và practicePrompt, nhưng thân bài không dạy: scenario và flow chỉ nói đổi sang quyền hẹp hơn; \"đường lui\" chỉ xuất hiện ở keyTakeaways, summary và application. So sánh \"tách mô đun vs đường lui\" cũng chỉ có ở keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph/callout trong thân bài giải thích đường lui và vì sao nó khác tách mô đun.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Khi một thay đổi từ nền tảng làm hỏng tính năng, việc đầu tiên nên làm là gì?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy việc xử lý sau khi tính năng đã hỏng (báo cho người dùng, kênh liên hệ ngoài kho); bài chỉ dạy phòng trước bằng bản thử. Câu \"trước tiên\" mà khái niệm chưa được dạy thì người học chỉ đoán.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn trong thân bài về phản ứng khi đã hỏng, hoặc đổi câu hỏi sang nội dung bài dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[2].label",
+      "quote": "Tính năng hỏng trên máy đã cập nhật, im lặng",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giản hoá không báo trước: trên Android phần lớn thay đổi hành vi về quyền chỉ áp khi ứng dụng nâng targetSdkVersion, và chính hạn chót target API hằng năm của Google Play mới là \"lịch của người khác\" buộc bạn đổi; bài không nhắc cơ chế này nên người học hiểu sai thời điểm hỏng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nêu hai đường thay đổi tới: thay đổi áp cho mọi ứng dụng và thay đổi chỉ áp khi nâng target SDK (kèm hạn của kho).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Giới hạn số tính năng phụ thuộc vào dịch vụ đó ở mức thấp nhất",
+      "loai": "quiz",
+      "vi_sao": "Giảm phụ thuộc là một biện pháp chuẩn bị hợp lý; lời giải chỉ bác phương án chạy song song, không nói vì sao phương án này sai.",
+      "nguon": null,
+      "de_xuat": "Lời giải nói rõ vì sao (câu hỏi giả định ứng dụng đã dựa hoàn toàn vào dịch vụ), hoặc thay nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hướng đi thì ổn định, thời điểm thì không",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ một heading cho cả bài; conceptTable, callout, scenario, flow đứng liền nhau. Bài nêu hướng siết quyền nhưng không giải thích vì sao nền tảng siết (quyền riêng tư, pin, lạm dụng) hay cơ chế cụ thể, nên T2 dừng ở nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề và paragraph giải thích động cơ và cơ chế siết, kèm một ví dụ thật có tên (vd. quyền truy cập bộ nhớ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "và nó là khác biệt giữa sửa lúc rảnh với sửa lúc người dùng đang gửi thư",
+      "loai": "bien-tap",
+      "vi_sao": "Ý \"sửa lúc rảnh / sửa gấp khi người dùng gửi thư\" lặp ở callout, scenario (cho, hep, hy-vong), flow; ý \"một việc chứ không phải một lần hồi hộp\" lặp giữa paragraph và flow; whyItMatters gần trùng summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một chỗ, các chỗ khác thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].label",
+      "quote": "Bản thử trước là khoảng thời gian miễn phí",
+      "loai": "bien-tap",
+      "vi_sao": "\"Bản thử\" dịch beta/developer preview; thuật ngữ gốc phổ biến không được kèm, người học khó tra tài liệu nền tảng.",
+      "nguon": null,
+      "de_xuat": "Ghi \"bản beta (developer preview)\" ở lần đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Cả hai nền tảng đều phát hành bản thử cho nhà phát triển nhiều tháng trước bản chính thức — kiểm lịch beta iOS và Android preview hiện hành (2026).",
+    "một số cách nhận diện người dùng giữa các ứng dụng đã bị chặn — kiểm trạng thái ATT (iOS) và Advertising ID/Privacy Sandbox trên Android ở 2026-11."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario và flow biến lời khuyên \"chạy bản thử sớm\" thành quy trình cụ thể có hệ quả rõ cho từng lựa chọn.",
+  "giong_van": "Giọng điềm tĩnh, tự nhiên, nhưng bài chủ yếu là lời khuyên với một heading duy nhất và nhiều ý lặp giữa các khối."
+}

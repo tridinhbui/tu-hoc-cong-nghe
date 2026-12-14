@@ -1,0 +1,142 @@
+{
+  "slug": "doc-ma-ai-viet-tung-buoc-va-noi-lai-bang-loi-cua-minh",
+  "id": 2745,
+  "unit": "L156-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[10].nodes.bad_skip.text",
+      "quote": "Một giỏ rỗng làm màn hình khách hiện ô trống thay vì chữ 'giỏ trống'.",
+      "loai": "ky-thuat",
+      "vi_sao": "Lựa chọn dẫn tới kết cục này chỉ là bỏ qua việc HIỂU dòng '||', mã giữ nguyên; mà với mã ấy giỏ rỗng vẫn in 'giỏ trống' (đã chạy: tomTatGio([]) trả \"giỏ trống\"). Kết cục dạy một quan hệ nhân quả sai - không hiểu một dòng làm dòng đó chạy sai. Bản Anh (en:sections[10].nodes.bad_skip.text) có cùng lỗi.",
+      "nguon": null,
+      "de_xuat": "Viết lại kết cục xấu theo hệ quả thật: tuần sau bạn nhờ AI đổi định dạng, bản mới làm mất '||' mà bạn không nhận ra vì chưa từng hiểu dòng đó, nên giỏ rỗng hiện ô trống.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Ba động tác nào thường gặp khi đọc mã AI viết cho dữ liệu dạng danh sách?",
+      "loai": "quiz",
+      "vi_sao": "Bài dạy kỹ năng đọc mã nhưng không câu quiz nào chứa mã; cả practicePrompt cũng mô tả hàm bằng lời. Năm câu hỏi đều về thái độ/định nghĩa.",
+      "nguon": null,
+      "de_xuat": "Đổi ít nhất một câu thành câu đọc mã có rào ``` (ví dụ tomTatGio với một giỏ mới, hỏi in ra gì).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "phần lớn mã AI viết cho bạn chỉ làm ba việc quen thuộc, lọc, đổi và nối",
+      "loai": "ky-thuat",
+      "vi_sao": "Khái quát quá mức: mã AI viết còn gọi API, đọc ghi tệp, giữ trạng thái, rẽ nhánh; lọc-đổi-nối chỉ là khuôn của mã xử lý danh sách, như keyTakeaways[0] đã giới hạn đúng.",
+      "nguon": null,
+      "de_xuat": "Thu hẹp: 'phần lớn mã xử lý danh sách AI viết cho bạn đi theo ba bước...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].hints[1]",
+      "quote": "Chuỗi rỗng thì || thay bằng vế sau.",
+      "loai": "su-pham",
+      "vi_sao": "Hai trong bốn lần đoán của bài tập (giỏ rỗng, giỏ chỉ có món số lượng 0) và cả scenario dựa vào việc join trên mảng rỗng cho chuỗi rỗng và '||' lấy vế sau; thân bài không dạy điều này, nó chỉ có trong gợi ý và scenario bị gập. Tên filter/map/join cũng không được nối với ba bước ở thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm một callout sau khối thực hành cuối hoặc làm giàu sections[6].text: chỉ ra ba dòng filter/map/join và dòng '||' tương ứng với lọc/đổi/nối/giỏ trống.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì AI sẽ phạt người dùng nếu nhận mã mà không đọc trước",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa (AGENTS.md luật 4); cùng câu còn 'luôn sai ở những chỗ mà người dùng không đọc', và quiz[0] có 'Mở, đóng và lưu lại tệp' - không phải sai lầm thật của người học.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Vì mã đã chạy đúng một ví dụ thì chắc đúng mọi ca' hoặc 'Vì AI giải thích được là đủ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].starter",
+      "quote": "const doan = [\"\", \"\", \"\", \"\"];",
+      "loai": "su-pham",
+      "vi_sao": "Đổi dòng này thành const doan = lanGoi.map(tomTatGio); là qua cả bốn lần mà không đọc gì (đã chạy). Người học nhắm tới ít biết JavaScript nên rủi ro thấp, nhưng hàm cần đoán nằm ngay trong tệp người học sửa.",
+      "nguon": null,
+      "de_xuat": "Chấp nhận như hạn chế của chấm theo đầu ra, hoặc ghi trong task rằng chỉ được điền chuỗi chữ; cân nhắc giấu hàm vào phần chấm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Dấu hiệu bạn chưa hiểu",
+      "loai": "su-pham",
+      "vi_sao": "Heading duy nhất của bài; flow → heading → list → comparison → callout liền nhau không có paragraph nào; trực giác công thức nấu ăn nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối comparison bằng paragraph đi qua tomTatGio từng dòng trên một giỏ cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "là cách duy nhất cho bạn bằng chứng về sự hiểu của chính mình",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài và quiz[2] coi việc đoán đúng đầu ra rồi chạy kiểm là bằng chứng; 'cách duy nhất' gán cho việc nói lại là quá lời và lệch với chính flow của bài.",
+      "nguon": null,
+      "de_xuat": "Viết: 'nói lại rồi đoán đầu ra mới và chạy kiểm mới cho bạn bằng chứng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Bốn lần 'sai' - trượt như mong muốn."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Bốn lần 'đúng', khớp expectedOutput (node)."
+    },
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Thử mẹo: thay doan bằng lanGoi.map(tomTatGio) thì in đủ bốn 'đúng' mà không đoán."
+    },
+    {
+      "where": "sections[10] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Chạy tomTatGio([]) ra \"giỏ trống\", trái với kết cục bad_skip."
+    },
+    {
+      "where": "en:sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Trượt như mong muốn."
+    },
+    {
+      "where": "en:sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Khớp expectedOutput bản Anh."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập đoán đầu ra cho bốn giỏ, gồm hai giỏ biên dẫn tới 'giỏ trống', đúng là kỹ năng đọc mã bài dạy, và aiLab bắt lỗi trong lời giải thích của AI rất hợp chủ đề.",
+  "giong_van": "Giọng thân thiện, câu ngắn và tự nhiên, nhưng bài toàn khối liệt kê và lặp ý 'nói lại bằng lời mình' ở hầu hết các trường."
+}

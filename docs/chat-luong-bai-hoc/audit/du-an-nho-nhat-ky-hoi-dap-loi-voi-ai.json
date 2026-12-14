@@ -1,0 +1,117 @@
+{
+  "slug": "du-an-nho-nhat-ky-hoi-dap-loi-voi-ai",
+  "id": 2569,
+  "unit": "L138-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "\"AI gợi ý đổi cài đặt A, đã làm, lỗi vẫn còn, nên loại giả thuyết này đi, thử cách khác.\"",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi nói 'Bạn vừa thử cách AI gợi ý và nó không có tác dụng'; phương án này ghi đúng lời gợi ý của AI, việc đã làm, kết quả và kết luận loại giả thuyết - khớp sát tình huống hơn cả đáp án. Lời giải loại nó vì 'thiếu phần AI nói tại sao', nhưng chính sections[6].steps[2].detail của bài định nghĩa cột này là 'nguyên nhân hoặc cách sửa AI đã nêu', nên một cách sửa là đủ. Người hiểu bài bảo vệ được phương án này: nhiễu cũng đúng. Đáp án options[3] cũng thiếu tên lỗi và ghi 'Kết quả: sai' mơ hồ.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu để nó thật sự thiếu một cột mà bài coi là bắt buộc, ví dụ bỏ hẳn kết quả thử ('AI gợi ý đổi cài đặt A, sẽ thử sau'), hoặc sửa lời giải cho khớp định nghĩa cột hai; đồng thời làm rõ đáp án ('Kết quả: tệp chỉ 4 MB, loại giả thuyết').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[2].text",
+      "quote": "(Dữ liệu đầu vào quá mơ hồ, nên AI tự bịa \"tường lửa\" và \"2 phút\" để điền cho đủ ba cột.)",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên có mọi phần trong requires là 'good', không thì lấy phản hồi cuối. Phản hồi cuối này hiện cả khi người học đã chọn ràng buộc 'Chỉ dùng thông tin tôi đưa; chỗ nào thiếu thì ghi \"chưa ghi\"' - mô phỏng cho thấy AI vẫn bịa, tức là dạy rằng ràng buộc vô tác dụng. Tương tự responses[1] (requires chỉ 'raw') hiện cả khi khuôn dạng đã chọn đúng, nhưng lại nói 'không theo khuôn ba cột'. Khoảng 3-4 trong 8 tổ hợp lựa chọn nhận phản hồi trái với chính lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi cho các tổ hợp còn thiếu (raw xấu + rule tốt -> bảng có ô 'chưa ghi'; raw + format tốt, rule xấu -> bảng ba cột có thêm chi tiết bịa), đặt trước phản hồi mặc định.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Nhật ký được chia sẻ phải sạch thông tin nhạy cảm như lời nhắc ở bài trước.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài này không có khối nào nói về che thông tin nhạy cảm; ý chỉ xuất hiện ở keyTakeaways[4] và lời giải quiz. Ý được dạy ở bài 6 và nhắc ở bài 7, 9 của chặng, nên không phải tiền đề lạ, nhưng keyTakeaways nhận nó là điều bài này dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[9].text (callout khuôn một dòng): trước khi dán nhật ký cho người khác, che email, mật khẩu, tên khách như ở bài 6.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Thiếu kết quả thì nhật ký vẫn đủ dùng vì AI luôn đúng",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu vô nghĩa (luật 4 AGENTS.md: 'luôn đúng'); cùng câu có 'Dòng đó quá ngắn nên phần mềm ghi chú sẽ không lưu'. Quiz[3] có 'Thêm lời chào dài để đồng nghiệp biết bạn lịch sự', quiz[1] có 'Độ dài câu trả lời mà AI viết ra cho bạn'. Cộng với việc đáp án là phương án dài nhất ở 3/5 câu quiz (q1, q2, q3), quiz đoán được mà không cần học.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Không sao, vì lời AI đã ghi lại là đủ để làm lại lần sau', 'Nên ghi thêm toàn bộ câu trả lời của AI cho chắc'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Tên lỗi | Ngày | Câu hỏi | Câu trả lời chính của AI | Kết quả thử | Có tác dụng không.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài gọi là 'bảng ba cột' khắp nơi (tiêu đề heading, quiz[0], keyTakeaways[0], application), nhưng sections[3] thêm cột tên lỗi (bốn cột), flow thêm ngày, summary.formula có năm phần, và khuôn chép này có sáu ô. Người học không rõ cuối cùng bảng có mấy cột.",
+      "nguon": null,
+      "de_xuat": "Chốt một cách nói: 'ba cột lõi cộng tên lỗi và ngày', và giữ khuôn chép, formula, paragraph nhất quán với nó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bảng ba cột",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và nó là nhãn, không phải mệnh đề; thân bài chỉ có một paragraph tả các cột, không giải thích vì sao nhật ký hiệu quả (loại giả thuyết đã thử, thấy lỗi tái phát thành mẫu). Cơ chế 'thấy mẫu qua nhiều dòng' chỉ có ở realWorldExample và nút kết scenario - scenario và feynman nằm trong mục gập. Không có callout sai lầm thường gặp trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề ('Cột kết quả thử là cột biến lời đoán thành sự thật'); làm giàu sections[3].text thêm đoạn **Vì sao nó cứu thời gian** và **Nhiều dòng thì thấy mẫu**; đổi sections[4] comparison thành ví dụ có sai lầm thường gặp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Nhật ký là trí nhớ của bạn về lỗi, và là tài liệu bạn đưa cho người hỗ trợ khi cần.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea ('Nhật ký là trí nhớ của bạn về lỗi: tốn hai phút, tiết kiệm cả giờ ở lần sau') và vế cuối của whyItMatters ('đồng thời là thứ bạn đưa cho người hỗ trợ khi cần'); whyItMatters và keyIdea cũng lặp 'hai phút... cả giờ'. closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thành góc nhìn mới, ví dụ: hai dòng cùng tên lỗi là tín hiệu cần giải pháp lâu dài chứ không phải sửa lần thứ ba.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[0][2]",
+      "quote": "Câu hỏi và cách bạn đã hỏi AI",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh ghép 'Đã làm gì' (cho ít muối) với cột câu hỏi, trong khi bài định nghĩa 'bạn đã làm gì và thấy gì' là cột kết quả thử; hành động trong sổ nấu ăn tương ứng với phép thử, không phải câu hỏi. Cặp 'cho ít muối -> chua quá' cũng không có quan hệ nhân quả hiển nhiên.",
+      "nguon": null,
+      "de_xuat": "Ghép 'Đã làm gì' với 'Cách đã thử theo lời AI', và đổi ví dụ nấu ăn sang cặp nhân quả rõ ('nhiều muối -> mặn quá -> lần sau bớt muối').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Dòng đầu chỉ ghi cảm xúc, không cho biết gì để tra lại. Dòng hai thiếu phần AI nói tại sao. Dòng ba",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí. practicePrompt không bị đảo nên hiện vẫn đúng vị trí, nhưng dễ vỡ nếu thứ tự đổi.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án theo nội dung ('Dòng \"không ra gì, tốn hai tiếng\"...').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise hay mã trong question; chỉ đọc aiLab và scenario, đối chiếu logic chọn phản hồi trong components/lesson-blocks/AiLabBlock.tsx dòng 82."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ 'email trống' xuyên suốt từ comparison, aiLab tới scenario, và nút kết scenario cho thấy đúng giá trị thật của nhật ký: hai dòng cùng lỗi lộ ra nhu cầu giải pháp lâu dài.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng phần nhìn thấy chủ yếu là mô tả cột; heading duy nhất là nhãn và ý 'trí nhớ về lỗi / hai phút cứu cả giờ' lặp ở whyItMatters, summary và closing."
+}

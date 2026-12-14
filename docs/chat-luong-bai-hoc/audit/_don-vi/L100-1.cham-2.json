@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "phong-kham-doc-ra-tin-nhan-benh-nhan-kho-hieu",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng, khoá đáp án và nhiễu hợp lý, scenario/aiLab sát việc lễ tân; nhưng thân bài chỉ một heading và một paragraph, không giải thích vì sao AI tự chen phỏng đoán hay vì sao diễn đạt lại làm đổi nghĩa (chỉ có trong lời giải quiz), feynman bị gập xuống 'Học sâu hơn'. Quy trình dán tin người bệnh vào AI mà thân bài không cảnh báo ẩn danh (chỉ ở application.secondary; bài 16-17 của chặng mới dạy) - High, thiếu điều kiện."
+  }
+]

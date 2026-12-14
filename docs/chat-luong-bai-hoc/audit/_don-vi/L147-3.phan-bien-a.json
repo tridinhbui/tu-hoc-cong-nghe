@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "ai-viet-nhan-xet-duoi-bieu-do-doi-chieu-tung-con-so",
+    "where": "quiz[4].question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections[2]/[3] chỉ liệt kê ba kiểu lỗi, nhưng ý 'từ phóng đại cũng là một kiểu sai' được dạy tường minh ở keyTakeaways[3], khối này hiển thị đầy đủ trong thân trang bài (LessonPageClient.tsx, khối 'Key Takeaways' sau FreeRecallCard; 3 ý đầu còn hiện trong thẻ Feynman). Flow sections[4].steps[1] cũng dạy 'mỗi từ chỉ xu hướng ... đều là một khẳng định cần dò'. Câu hỏi còn suy ra được: đề nói 'đúng số', nên loại ngay phương án 'con số sai'; 'thiếu đơn vị' và 'thêm nguyên nhân' trái với bài. Khuyết điểm thật chỉ là heading 'Ba kiểu lỗi' không nhất quán với ý thứ tư ở keyTakeaways - mức Low, không phải High.",
+    "bang_chung": "keyTakeaways[3] = 'Từ phóng đại ('vọt', 'sụp') cũng là một kiểu sai.'; sections[4].steps[1].detail = 'Mỗi con số, mỗi từ chỉ xu hướng và mỗi chữ 'vì' đều là một khẳng định cần dò.'; components/LessonPageClient.tsx dòng 542-553 render toàn bộ lesson.keyTakeaways trong thân bài."
+  },
+  {
+    "slug": "giao-dashboard-cho-dong-nghiep-ghi-nguon-ngay-cap-nhat-va-gioi-han",
+    "where": "quiz[3].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đã đọc toàn bộ sections, diagram, keyTakeaways, summary.formula, aiLab: ghi chú bài dạy gồm nguồn, ngày chốt, giới hạn, đầu mối; không chỗ nào dạy ghi 'cách tính'/định nghĩa chỉ số. Quiz[3] và explanation của nó đưa 'cách tính' vào như một phần của ghi chú. whyItMatters nêu 'hai người hiểu khác nhau về cùng một ô chỉ số' và chỉ được xử lý một phần qua dòng 'Giới hạn: chưa gồm gì'. Tuy vậy lỗi bị thổi phồng: vế 'Tên nguồn' được dạy rõ (flow 'Ghi nguồn ... người nhận biết hỏi ai khi số lệch'), ba phương án còn lại đều là thứ bài bác bỏ hoặc không liên quan, nên người đã học vẫn chọn đúng; không có đáp án sai khoá và không mâu thuẫn với bài. Đây là khoảng hở nội dung nhỏ, Low.",
+    "bang_chung": "summary.formula = 'Nguồn + ngày cập nhật + giới hạn + người để hỏi = dashboard giao được.' (không có cách tính); quiz[3].explanation = 'việc đầu tiên là so nguồn và cách tính'; sections[4].steps[0].detail nhắc 'Người nhận biết hỏi ai khi số lệch.'"
+  }
+]

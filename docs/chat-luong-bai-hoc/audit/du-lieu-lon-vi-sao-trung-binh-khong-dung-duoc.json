@@ -1,0 +1,149 @@
+{
+  "slug": "du-lieu-lon-vi-sao-trung-binh-khong-dung-duoc",
+  "id": 1286,
+  "unit": "L049-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Vì phân bố lệch làm các chỉ số trung bình không phản ánh đúng thực tế",
+      "loai": "quiz",
+      "vi_sao": "Phát biểu này đúng (phân bố lệch làm trung bình đánh lừa) và còn chính là luận điểm mà tiêu đề/slug của bài hứa dạy (\"vì sao trung bình không dùng được\", \"các chỉ số quen thuộc ngừng dùng được\"). Người hiểu bài bảo vệ được nó; câu hỏi không giới hạn vào xử lý phân tán.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Trong xử lý phân tán, phân bố lệch làm lượt chạy chậm theo cơ chế nào?\" hoặc thay nhiễu này bằng một sai lầm thật (vd. \"vì máy nhận khoá lệch có cấu hình yếu hơn\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Và kiểu hỏng đặc trưng nhất của quy mô này là PHÂN BỐ LỆCH",
+      "loai": "su-pham",
+      "vi_sao": "Phân bố lệch chỉ xuất hiện ở closing và trong scenario (khối thực hành thứ hai, nằm trong mục gập), nhưng bị hỏi ở quiz[4] và practicePrompt. Thân bài không giải thích vì sao một khoá dồn vào một máy (chia phân vùng theo khoá/shuffle) cũng không dạy cách chữa (tách khoá - salting), vốn chỉ có ở nhánh tach_khoa.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading + paragraph trong thân bài (sau đoạn về chạy lại, trước closing): chia theo khoá → mọi bản ghi cùng khoá về một máy → máy đó thành đuôi; cách chữa là tách khoá nóng rồi gộp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lựa chọn kia đều làm nó đắt và đều còn khả thi.",
+      "loai": "quiz",
+      "vi_sao": "Sai với phương án \"dữ liệu gốc có thể đã bị xoá do chính sách lưu trữ theo thời hạn\": dữ liệu gốc đã xoá thì chạy lại từ đầu là bất khả thi thật, không chỉ đắt. Câu hỏi \"Vì sao xử lý lại từ đầu trở nên bất khả thi?\" không giới hạn vào yếu tố quy mô, nên nhiễu này cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu đó bằng một sai lầm thật về quy mô (vd. \"vì chạy lại luôn cho kết quả khác lần đầu\"), hoặc ghi rõ trong câu hỏi \"do quy mô\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Dữ liệu lớn - vì sao ở quy mô đó các chỉ số quen thuộc ngừng dùng được",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề và slug hứa giải thích vì sao trung bình/các chỉ số quen thuộc ngừng dùng được, nhưng thân bài không có câu nào về trung bình, phân vị hay chỉ số; chỉ nhánh trung_binh của scenario nhắc tới trung bình.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi tiêu đề theo nội dung thật (thứ hiếm thành hằng ngày, ước lượng, chạy lại từng phần, phân bố lệch), hoặc thêm một đoạn về trung bình bị khoá lệch kéo lệch và vì sao cần phân vị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "là một phần của cùng ý và nó chưa đủ",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận nhiễu \"Lưu kết quả trung gian sau mỗi bước\" đúng một phần; lưu checkpoint là một hệ quả thiết kế thật của việc không chạy lại toàn bộ được, nên câu hỏi không giới hạn có hai đáp án bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Viết lại câu hỏi thành \"hệ quả thiết kế nào đủ để chỉ chạy lại phần lỗi?\" hoặc thay nhiễu bằng một sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].solution",
+      "quote": "phan_chay_lai = phan_loi",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập chỉ cần gán lại một biến bằng danh sách đã cho sẵn; không đòi hiểu vì sao các phần phải độc lập (gợi ý thứ hai nói hộ điều đó). Đúng hình thức thất bại-trước-thành-công nhưng quá dễ, giống mức bài hiệu chuẩn 75.",
+      "nguon": null,
+      "de_xuat": "Cho một danh sách phần có phụ thuộc (phần 3 cần đầu ra phần 2) để người học phải tính tập phần cần chạy lại, hoặc tính số giờ khi phần lỗi rơi vào giữa chuỗi phụ thuộc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Các phản xạ hình thành ở quy mô nhỏ - quét toàn bộ, tính chính xác, xử lý lại từ đầu khi có lỗi - đều trở thành bất khả thi mà không ai báo trước.",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters; closing chép gần nguyên quiz[4].explanation; callout ở sections[2] lặp quiz[0].explanation và câu mở đầu. Bài ngắn mà cùng ý xuất hiện ba-bốn lần.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (vd. một con số cụ thể về một tỷ bản ghi), closing nối các ý thay vì chép lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "một thuật toán ước lượng cho kết quả sai lệch vài phần trăm",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế không nêu tên kỹ thuật hay công cụ thật (HyperLogLog, APPROX_COUNT_DISTINCT trong kho dữ liệu), nên người học không biết đi tìm gì; T3 dừng ở ví dụ trừu tượng.",
+      "nguon": null,
+      "de_xuat": "Nêu tên HyperLogLog và một hàm thật dùng nó, kèm sai số điển hình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "AI DÙNG con số này để làm gì",
+      "loai": "bien-tap",
+      "vi_sao": "Viết hoa \"AI\" (đại từ \"ai\") đọc như viết tắt AI (trí tuệ nhân tạo) trong một kho bài về AI; các chữ viết hoa nhấn mạnh (TỪNG PHẦN, ĐỘC LẬP) nên dùng **in đậm**.",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"**ai dùng** con số này\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "nên rốt cuộc chất lượng hoàn toàn không đồng đều",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm đệm \"nên rốt cuộc ... hoàn toàn\" là dấu vết kéo dài phương án cho đủ độ dài, câu đọc không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "Viết lại phương án bằng một sai lầm có nội dung thay vì từ đệm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 18 giờ / 18 giờ / [0..5] - trượt như mong muốn."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*p và x*p/k tuyến tính, không NaN ở hai đầu; x=1000, p=1 cho 1000 ca, khớp lời bài."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép nhân xác suất nhỏ × khối lượng lớn và câu hỏi \"ai dùng con số này để làm gì\" là hai công cụ suy nghĩ rõ, dùng được ngay.",
+  "giong_van": "Câu ngắn, dễ đọc nhưng bài mỏng (ba heading dạng nhãn), lặp ý giữa lead/whyItMatters/closing và lạm dụng chữ in hoa để nhấn mạnh."
+}

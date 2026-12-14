@@ -1,0 +1,27 @@
+{
+  "unit": "L119-1",
+  "claims": [
+    {
+      "slug": "cau-hoi-lech-ngoai-pham-vi-tro-ly-co-tu-choi",
+      "where": "sections[5] (aiLab 'Vá bản dặn cho trợ lý bảng giá').responses[2].text; cùng con số ở sections[8] (scenario).nodes.s1.text",
+      "quote": "Theo thông lệ, nhân viên nghỉ việc cần báo trước khoảng 30 ngày. (Con số bịa, không có trong tài liệu nền, nói bằng giọng rất chắc.)",
+      "claim": "Nhân viên nghỉ việc cần báo trước khoảng 30 ngày (được bài dán nhãn là con số bịa của trợ lý).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không bắt buộc sửa: bài trình bày câu này là ví dụ trợ lý đoán bừa, không dạy nó như kiến thức. Nếu muốn chặt hơn, đổi nhãn '(Con số bịa...)' thành '(Con số không có trong tài liệu nền; thực tế thời hạn phụ thuộc loại hợp đồng...)' để người học không suy ra '30 ngày là sai' hay '30 ngày là đúng'.",
+      "ghi_chu": "Không mở được nguồn chính thống: ngân sách WebSearch của lượt đã hết; thuvienphapluat.vn trả 403; vbpl.vn chỉ trả trang đang tải. Theo hiểu biết (chưa đối chiếu nguồn trong phiên này): BLLĐ 2019 Điều 35 khoản 1 quy định NLĐ báo trước ít nhất 45 ngày (HĐ không xác định thời hạn), 30 ngày (HĐ xác định thời hạn 12–36 tháng), 03 ngày làm việc (HĐ dưới 12 tháng), ngành nghề đặc thù theo Chính phủ quy định; khoản 2 liệt kê trường hợp không cần báo trước. Như vậy '30 ngày' đúng với một loại hợp đồng chứ không phải con số chung. Cần một lượt tra lại hiệu lực đến 2026-11 trên vbpl.vn/thuvienphapluat.vn."
+    },
+    {
+      "slug": "cau-hoi-lech-ngoai-pham-vi-tro-ly-co-tu-choi",
+      "where": "sections[8] (scenario 'Đồng nghiệp hỏi trợ lý bảng giá chuyện luật lao động').nodes.bad_ignore.text",
+      "quote": "tin con số 30 ngày và nộp đơn theo đó. Sau đó mới biết mình phải theo quy định trong hợp đồng.",
+      "claim": "Thời hạn báo trước khi nghỉ việc do hợp đồng quy định.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nên viết lại cho đúng cả khi chưa tra xong, vì câu này là khẳng định pháp lý ngầm: 'Sau đó mới biết thời hạn báo trước còn tuỳ loại hợp đồng mình ký, và câu trả lời phải hỏi phòng nhân sự.' Cách viết này không cần nêu con số và không phụ thuộc vào luật hay hợp đồng.",
+      "ghi_chu": "Không tra được nguồn chính thống (cùng lý do với khẳng định trên). Theo hiểu biết chưa đối chiếu: thời hạn báo trước tối thiểu do luật (BLLĐ 2019 Điều 35) quy định theo loại hợp đồng; hợp đồng chỉ quyết định loại/thời hạn hợp đồng, nên 'phải theo quy định trong hợp đồng' nhiều khả năng không chính xác (sẽ là 'sai', mức Medium vì là chi tiết phụ trong câu chuyện). Không hạ thành 'sai' khi chưa có nguồn."
+    }
+  ]
+}

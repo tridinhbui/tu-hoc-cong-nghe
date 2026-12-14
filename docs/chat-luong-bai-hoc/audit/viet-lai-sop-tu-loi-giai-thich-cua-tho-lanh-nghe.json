@@ -1,0 +1,93 @@
+{
+  "slug": "viet-lai-sop-tu-loi-giai-thich-cua-tho-lanh-nghe",
+  "id": 2160,
+  "unit": "L098-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Bước an toàn: 1. Tắt máy và khoá nguồn.",
+      "loai": "su-pham",
+      "vi_sao": "Phản hồi 'tốt' của aiLab cho thấy AI dựng được bước khoá nguồn và bước lau con lăn khi chỉ dùng bản ghi lời anh Hùng, trong khi scenario (sections[8].nodes.s2) và realWorldExample nói chính hai bước này bị thiếu vì thợ quên kể. Cùng một bản ghi, hai khối nói ngược nhau về việc nó có chứa hai bước đó không, làm mờ luận điểm chính của bài (AI không lấp được bước thợ quên kể).",
+      "nguon": null,
+      "de_xuat": "Trong phản hồi tốt, thay bước khoá nguồn và lau con lăn bằng chỗ trống dạng [cần hỏi anh Hùng: trước khi mở nắp anh làm gì?], để khớp với scenario và cho thấy prompt tốt làm lộ chỗ thiếu chứ không tự lấp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Người làm lâu năm không nhớ từng bước, họ nhớ bằng cơ thể.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi của bài (kiến thức thủ tục đã tự động hoá nên người giỏi bỏ sót khi kể) chỉ được nêu trong một đoạn ba câu; bài có duy nhất một heading và một paragraph, phần còn lại là flow, comparison, list. Không giải thích vì sao cách hỏi 'trước khi đưa tay vào máy anh làm gì' (hỏi theo tình huống) moi được bước phản xạ tốt hơn câu 'anh làm thế nào'.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3]: thêm một đoạn in đậm về cách hỏi theo mốc thao tác/đứng cạnh máy quan sát, và vì sao nó lộ bước phản xạ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Xin người giỏi kể một thao tác, ghi nguyên lời.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list bốn bước chép lại flow sections[4], summary.formula và diagram; đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối). Ý 'bước bị quên là bước phản xạ' lặp ở feynman, paragraph, callout, quiz[4], keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành callout 'Sai lầm thường gặp' (ví dụ tin bản nháp vì gọn, hoặc để AI điền thông số), thêm góc nhìn mới thay vì nhắc lại flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Hãy nghĩ tới việc chép công thức nấu ăn từ một bà nội trợ giỏi.",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính của bài nằm trong khối feynman, vốn hiển thị trong mục gập 'Học sâu hơn', nên phần lớn người học không thấy phép so sánh này.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh công thức nấu ăn vào lead hoặc paragraph sections[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[1].text",
+      "quote": "và gộp bước an toàn vào cho có",
+      "loai": "bien-tap",
+      "vi_sao": "Bản nháp minh hoạ trong phản hồi này không có bước an toàn nào, nên chú thích 'gộp bước an toàn vào cho có' không khớp với chính văn bản nó chú thích.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'và bỏ hẳn bước an toàn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "siết tới khi con lăn không xoay bằng tay",
+      "loai": "ky-thuat",
+      "vi_sao": "Không rõ bộ phận nào được siết; nếu con lăn dẫn màng không xoay được thì màng không chạy. Tiêu chí siết đưa ra như kết quả tốt có thể đọc ra thành chỉ dẫn sai.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ bộ phận (ví dụ trục giữ cuộn/khoá lõi) và tiêu chí kiểm bằng tay phù hợp.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì AI luôn viết sai chính tả các thuật ngữ của nghề",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu dạng tuyệt đối ('luôn') dễ loại ngay; cùng câu, 'Vì thợ có quyền ký duyệt mọi văn bản' cũng yếu, nên câu gần thành hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì AI có thể đổi thứ tự bước, còn nội dung thì đã đúng theo lời kể'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống xưởng cụ thể, prompt lab dạy đúng kỹ thuật 'để [cần hỏi] thay vì tự điền', và quiz về con số 45 N·m bịa bám sát rủi ro thật.",
+  "giong_van": "Câu ngắn, tự nhiên, gần người đi làm; nhưng bài theo khuôn lead-feynman-một heading-flow-comparison-list nên đọc heading không ra mạch lập luận."
+}

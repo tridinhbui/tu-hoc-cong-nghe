@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "bang-theo-doi-tien-do-mot-nhin-la-hieu",
+    "where": "quiz[4]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc dựa trên một tiền đề sai: chủ đề không gửi họ tên, lương, số nhạy cảm cho AI không phải chỉ được dạy ở Chặng 44. Chặng 29, Bài 1 'Dữ liệu nào không được dán vào AI' (id 1850) dạy đúng nội dung này, trước Chặng 32 nơi có bài này (id 2050, 'Chặng 32, Bài 11'). Chặng 30, Bài 7 (id 2006) và Chặng 31, Bài 19 (id 2038) cũng dạy che thông tin trước khi dán. Trong chính bài, application.message nêu rõ '(bỏ họ tên và số nhạy cảm)'. Câu hỏi còn trả lời được bằng nguyên tắc lọc dữ liệu chỉ lấy phần cần dùng, và lời giải giải thích đủ lý do. Thiếu sót còn lại duy nhất là sections không có khối nào nhắc lại ý này, đáng ghi ở mức Low chứ không phải High.",
+    "bang_chung": "lib/lessons-data/du-lieu-nao-khong-duoc-dan-vao-ai.json: title 'Chặng 29, Bài 1: Dữ liệu nào không được dán vào AI', lead nêu việc dán bảng lương có họ tên vào ChatGPT. id: bài này 2050, che-thong-tin-nhay-cam-truoc-khi-dua-vao-cong-cu 2296, che-ten-va-thong-tin-ca-nhan-truoc-khi-dan-cv 2006."
+  },
+  {
+    "slug": "dang-ky-rui-ro-ngan-dung-tri-tuong-tuong",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật. Trong bản soạn lib/ai-work-lessons/s32-c.ts, đáp án đúng nằm ở chỉ số 0, nên lời giải viết 'Rủi ro đầu'. Trong tệp dựng lib/lessons-data, balanceLessonQuizzes đã chuyển đáp án sang chỉ số 1 (correct: 1), còn options[0] là 'Có thể xảy ra chậm trễ trong quá trình chuyển kho', tức một rủi ro chung chung. Lời giải tham chiếu theo vị trí nên chỉ nhầm sang phương án sai. Tuy vậy, câu tiếp theo mô tả rõ đặc điểm của đáp án đúng (ai, ngày nào, chưa có văn bản), không khớp với options[0]. Người học chú ý vẫn suy ra được, nên hạ xuống Medium. Cách sửa là gọi đáp án theo nội dung, không theo vị trí.",
+    "bang_chung": "s32-c.ts dòng 537: options[0] = 'Nhà cung cấp kệ mới hứa miệng ngày giao 15/10, chưa có văn bản'. Tệp dựng: options[0] = 'Có thể xảy ra chậm trễ trong quá trình chuyển kho', options[1] = đáp án đúng, correct = 1."
+  },
+  {
+    "slug": "dang-ky-rui-ro-ngan-dung-tri-tuong-tuong",
+    "where": "sections[7].segments[5].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng một phần. Đoạn Rủi ro 6 không có người theo dõi, và 'anh Khoa vắng mặt' là lúc rủi ro đã xảy ra chứ không phải dấu hiệu báo trước có mốc. Đoạn này yếu hơn chính ví dụ mẫu của bài ở sections[6], vốn có mốc 'nghỉ phép 8-12/10'. Rủi ro 1 và 3 cũng thiếu 'việc làm nếu xảy ra'. Nhưng tiêu chí của bài lab không phải 'đủ bốn phần'. Nhiệm vụ ghi 'Đánh dấu những đoạn AI tự thêm hoặc không dùng được', và gợi ý giao diện ghi 'Bấm vào đoạn bạn nghi là bịa hoặc sai'. Rủi ro 6 khớp đúng dữ kiện người dùng đưa (chỉ anh Khoa biết cấu hình máy quét), cụ thể và có việc làm kèm hạn (trước thứ Sáu), nên không bịa, không sai, vẫn dùng được. Bài lab cho qua khi nhầm tối đa một đoạn (falseFlags <= 1). Rủi ro thật chỉ là phản hồi 'Đoạn này đúng' với một bản nháp còn thiếu phần, nên mức High là thổi phồng.",
+    "bang_chung": "AiLabBlock.tsx dòng 193: ok = caught === errorIdx.length && falseFlags <= 1. lesson-block-practice.ts: spotHint 'Bấm vào đoạn bạn nghi là bịa hoặc sai', spotFalse 'Đoạn này đúng'. sections[6].right: 'anh nghỉ phép 8-12/10 ... trước ngày 7/10'."
+  },
+  {
+    "slug": "nhan-ra-tre-tien-do-som-tu-du-lieu",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu 'Nó không truy cập lịch công ty' quá tuyệt đối. Tài liệu chính thức của Microsoft (cập nhật 2026-11-17) ghi rằng Microsoft 365 Copilot (Premium) tự lấy dữ liệu tổ chức qua Microsoft Graph và Work IQ, gồm cả lịch và cuộc họp. Bản Copilot Chat (Basic) thì không có Graph. Vì vậy câu này đúng với chatbot độc lập nhưng sai với trợ lý doanh nghiệp đã được cấp quyền. Đáp án vẫn đúng: phương án nhiễu 'AI tự tra lịch ... để có đủ ngày tháng' vẫn sai vì lịch họp không chứa ngày mở, ngày đóng của từng việc. Lỗi chỉ nằm ở lý do trong lời giải, không ảnh hưởng chấm điểm, nên là Low. Nên viết lại thành câu có điều kiện.",
+    "bang_chung": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview: 'Microsoft 365 Copilot (Premium) uses both web and organizational data via Microsoft Graph' và Graph mang 'information from a user's emails, files, meetings, calendars'. Bản Basic: 'don't have access to Microsoft Graph'."
+  }
+]

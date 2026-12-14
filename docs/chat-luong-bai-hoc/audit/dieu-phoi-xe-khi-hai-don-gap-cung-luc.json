@@ -1,0 +1,124 @@
+{
+  "slug": "dieu-phoi-xe-khi-hai-don-gap-cung-luc",
+  "id": 2152,
+  "unit": "L097-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.bad_trust.text",
+      "quote": "Tính lại thì chuyến chung tới A lúc 11 giờ 20, trễ hạn cứng.",
+      "loai": "su-pham",
+      "vi_sao": "Tình huống bảo người học 'tự tính lại' nhưng không cho thời gian lái hay số điểm dừng nào, nên 11 giờ 20 và 12 giờ 40 (s3) không tái hiện được. 'Giao A trước rồi B' và 'giao hai nơi trong một chuyến' cũng không phân biệt được: chuyến chung đi A trước thì tới A sớm như phương án một.",
+      "nguon": null,
+      "de_xuat": "Cho số ở s1 (vd. lái tới A 45 phút, A→B 40 phút, dỡ 20 bao 30 phút, quay về bốc lại) và nói rõ chuyến chung đi B trước hay A trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Thời gian tuyến = lái + số điểm dừng × thời gian mỗi điểm",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình đơn giản hoá không báo giới hạn: thời gian lái giữ nguyên khi thêm điểm dừng (chart sections[4] cũng vậy), và phương án chia hai chuyến cần cộng thời gian quay về kho và bốc hàng, cộng tải trọng xe - những thứ quyết định phương án chia chuyến mà bài khuyến khích.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph hoặc caption: công thức bỏ qua quãng lái giữa các điểm, thời gian quay về và tải trọng; chuyến hai phải cộng chúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "270 phút (= 60 × 3 + 15 × 6, nhân nhầm cả hai)",
+      "loai": "quiz",
+      "vi_sao": "Phép tính đúng 270 nhưng '15 × 6' không đến từ dữ liệu nào (không có số 6), nên đây không phải một sai lầm người học thật sự mắc (AGENTS.md luật 3); lời giải chỉ giải thích nửa đầu.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu có nguồn gốc, vd. '225 phút (= (60 + 15) × 3, nhân cả thời gian lái theo số điểm dừng)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Phương án nào có nhiều biểu tượng cho dễ nhìn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, loại ngay; cùng dạng với quiz[1].options[0] 'Để AI có nhiều chữ hơn mà viết phần trả lời cho dài'. Hai câu thành câu ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Phương án AI gắn nhãn công bằng nhất, vì chia đều thiệt hại cho hai khách'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "Liệt kê phương án chia tuyến, nêu ưu nhược từng cách, soạn tin báo cho khách bị lùi, đặt câu hỏi bạn chưa nghĩ tới.",
+      "loai": "bien-tap",
+      "vi_sao": "Chuỗi khối liệt kê: list sections[5] đứng liền comparison sections[6] không có paragraph nối (chuẩn mục 2 luật 1); comparison lặp lại ý 'AI liệt kê, bạn chọn' đã có ở feynman, explanation, keyTakeaways[0], summary.keyIdea, closing.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 comparison thành paragraph giải thích vì sao AI không biết hạn cứng/mềm và quan hệ khách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ràng buộc quyết định, không phải cảm giác",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất cho cả bài; phần còn lại là chart → list 'Bước 1…Bước 5' → comparison → scenario, không heading nào dẫn lập luận; trực giác nằm trong feynman (mục gập).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước scenario hoặc đổi list thành paragraph có cụm in đậm cho từng bước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "AI liệt kê phương án; bạn chọn và tính lại.",
+      "loai": "bien-tap",
+      "vi_sao": "closing gần trùng keyTakeaways[0] 'AI liệt kê phương án và hậu quả; bạn chọn ưu tiên.' và subtitle; không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết closing nêu hệ quả, vd. hạn cứng/mềm ghi sẵn cạnh tên khách thì lần sau quyết trong một phút.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Nhắn khách là việc bạn làm sau khi quyết.",
+      "loai": "quiz",
+      "vi_sao": "Mâu thuẫn nhẹ với đáp án đúng của chính câu này (hỏi khách trước khi chọn); lý do bác phương án 'Dặn AI tự nhắn khách' nên là AI không được tự hứa giờ thay bạn.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Để AI tự nhắn là giao lời hứa cho thứ không chịu trách nhiệm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2]",
+      "ket_qua": "khop",
+      "ghi_chu": "Bài không có mã; tính lại bằng python3: 60+3×15=105, 60+15=75, 60+45+30=135, 60×3+15×6=270 khớp phương án."
+    },
+    {
+      "where": "sections[4]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Biểu thức driveA + x * unload và driveB + x * unload hữu hạn trên toàn miền tham số (đã tính các đầu mút)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "AI không thấy giao thông thực tế — ở 2026-11 các trợ lý AI phổ biến có tích hợp bản đồ/giao thông thời gian thực không; nếu có, câu cần thêm điều kiện 'nếu không được nối nguồn' như quiz[1].explanation."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân biệt hạn cứng/hạn mềm rõ và có chart kéo được cho thấy số điểm dừng đẩy thời gian tuyến thế nào.",
+  "giong_van": "Câu ngắn, dễ hiểu; nhưng ý 'AI liệt kê, bạn chọn' lặp ở bảy chỗ và thân bài chỉ một heading."
+}

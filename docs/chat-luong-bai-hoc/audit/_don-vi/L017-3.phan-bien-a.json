@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "nhung-cai-bay-cua-javascript",
+    "where": "sections[10].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Starter in đúng 'Tổng: 135.2', không có đuôi thập phân dài. Câu 'in tổng với đuôi thập phân dài' trong task và gợi ý 2 đều sai với dữ liệu này. Phần toFixed không được chấm: một lời giải chỉ sửa sort mà bỏ toFixed vẫn in đúng expectedOutput. Hạ xuống Medium vì bài tập vẫn chấm đúng (starter trượt do sort) và không đánh trượt người học nào làm đúng. Lỗi là một nửa bài tập không có tác dụng và mô tả một hiện tượng người học sẽ không thấy.",
+    "bang_chung": "node starter -> 'Top 3: 9.5, 8.1, 7.3' / 'Tổng: 135.2'. Cộng dồn: 9.5, 19.5, 27.6, 127.6, 134.9, 135, 135.2 - mọi tổng trung gian đều gọn. Tổng không toFixed vẫn bằng 'Tổng: 135.2' trong expectedOutput."
+  },
+  {
+    "slug": "loi-va-ngoai-le-trong-javascript",
+    "where": "quiz[2].options[2]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Trong bài 228, 'bất đồng bộ' luôn có nghĩa là hàm gọi lại: sections[8] viết 'còn hàm gọi lại chạy vài mili giây sau', explanation của câu này cũng nói 'hàm gọi lại'. Bài còn tách riêng cú pháp async/await: sections[9] nói cú pháp ở bài sau 'cho phép dùng khối bắt lỗi bình thường'. Vậy bài không dạy mô hình này cho async function. Với hàm gọi lại, đáp án đúng, và ba phương án còn lại đều sai rõ. Hành vi người audit mô tả (async function ném lỗi trước await thành promise bị từ chối) là có thật, nhưng đó không phải điều câu hỏi đang hỏi. Chỉ còn một chỗ chữ nghĩa mơ hồ: bài 229 dùng 'hàm bất đồng bộ' theo nghĩa async function, nên viết 'hàm gọi lại bất đồng bộ' sẽ rõ hơn.",
+    "bang_chung": "node: async f() ném lỗi trước await, gọi trong try không await -> 'try body finished' rồi 'unhandledRejection'. Đúng như người audit nói, nhưng bài 228 sections[8]/[9] và explanation đều đóng khung vào hàm gọi lại."
+  },
+  {
+    "slug": "loi-va-ngoai-le-trong-javascript",
+    "where": "quiz[3].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án nói đúng mục đích của bộ bắt lỗi toàn cục, ở mức khái niệm. Bài không nói chỉ một sự kiện 'error' là đủ. Trong thực tế 'bộ bắt lỗi toàn cục' gồm cả hai trình nghe, error và unhandledrejection; các dịch vụ thu thập lỗi mà sections[6] nhắc tới gắn cả hai. Lỗi bất đồng bộ mà bài này cảnh báo là lỗi trong hàm gọi lại kiểu setTimeout, và loại đó vẫn tới được sự kiện error của window. Có một thiếu sót nhỏ: bài không nêu tên API nào, nên summary.action có thể làm người học chỉ gắn window.onerror. Đó là khoảng trống ở summary, không phải đáp án quiz sai, và mức High là thổi phồng.",
+    "bang_chung": "MDN 'unhandledrejection' event: sự kiện riêng cho promise bị từ chối mà không có handler, tách khỏi sự kiện error. Theo hiểu biết của tôi, GlobalHandlers của Sentry gắn cả hai. Không mở URL nào trong phiên này."
+  },
+  {
+    "slug": "vi-sao-trinh-duyet-khong-dung-cho",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án được chấm đúng (vét sạch hàng vi tác vụ trước) thì đúng. Nhưng explanation khái quát quá mức với chữ 'luôn': chỉ một chuỗi promise toàn vi tác vụ, không chờ I/O hay hẹn giờ thật, mới xong trước setTimeout 0. Chuỗi có await một việc thật thì phần sau await vào hàng đợi muộn hơn. Đây đúng là chủ đề của bài, và chính bài dùng fetch làm ví dụ (sections[12]). Đặt Medium chứ không High vì nó nằm trong explanation, không làm sai việc chấm điểm.",
+    "bang_chung": "node: setTimeout(0) + async có await một hẹn giờ 5ms + chuỗi Promise.then thuần. Thứ tự in: 'pure microtask chain', 'setTimeout 0', 'chain after await 5ms timer'."
+  }
+]

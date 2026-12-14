@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "chi-so-hieu-nang-phan-anh-trai-nghiem",
+    "where": "openingOptions[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đúng về nội dung: câu hỏi chỉ hỏi 'Nguyên nhân nào khả dĩ?' và không nói 80 ms là một lần đo hay là số trung bình; nếu là trung bình thì đuôi chậm (p95/p99) là một lý do thật khiến một số người dùng thấy chậm. Chính explanation cũng thừa nhận 'Đo trung bình cũng là một vấn đề thật'. Phương án 0 là đáp án tốt nhất, khớp với thân bài, còn phương án 3 vẫn là một nguyên nhân khả dĩ đúng. Tuy vậy mức High là quá cao: OpeningQuestionBlock không tính điểm (không ghi score, XP hay tiến độ) mà chỉ hiện explanation, nên câu này không làm sai lệch số liệu nào. Explanation đã có sẵn câu giải thích vì sao phương án đó chưa phải ý chính.",
+    "bang_chung": "components/OpeningQuestionBlock.tsx không có score/record/fetch, chỉ nhận question/options/correct/explanation. Explanation: 'Đo trung bình cũng là một vấn đề thật, nhưng nó là vấn đề của bài về phân vị'. Câu hỏi: 'Máy chủ trả lời trong 80 mili giây ... Nguyên nhân nào khả dĩ?' và không nói đó là trung bình hay một lần đo."
+  },
+  {
+    "slug": "ho-so-hieu-nang",
+    "where": "sections[2].right.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu 'Gần như luôn là chờ đợi' khái quát quá mức và quy tắc này được lặp lại ở diagram ('Ít lần, mỗi lần đắt → xem nó đang chờ gì'), ở feynman và ở exercise (so_lan <= 10000 thì 'giam cho doi'). Tôi chạy cProfile: một hàm thuần CPU (sorted trên 300k phần tử) được gọi 3 lần chiếm 91% thời gian mà không chờ gì cả; hàm cha xu_ly gọi 3 lần chiếm ~100% cumtime nhưng tottime chỉ 0,005 s. Theo quy tắc của bài, người học sẽ kết luận cả hai 'đang chờ', tức là chẩn đoán sai. Bài cũng không phân biệt tottime với cumtime, mà các hàm vào ở đầu cây gọi luôn có ít lần gọi và tỷ trọng tích luỹ lớn. Dù vậy, chữ 'gần như' và câu 'khả năng cao nhất là nó đang chờ' trong explanation mở đầu làm nhẹ đi phần nào, và với ngữ cảnh backend web thì I/O đúng là nguyên nhân thường gặp. Đây là lỗi đơn giản hoá gây hiểu sai chứ không phải một phát biểu sai hoàn toàn, nên Medium hợp lý hơn High.",
+    "bang_chung": "python3 prof.py (cProfile, sort cumulative): 'ncalls 3 tottime 0.000 cumtime 0.085 sap_xep' và '3 0.085 ... builtins.sorted' trên tổng 0.093 s (~91%); 'xu_ly 3 tottime 0.005 cumtime 0.093'. Không có I/O nào trong mã."
+  },
+  {
+    "slug": "ho-so-hieu-nang",
+    "where": "quiz[0].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi là 'gợi ý điều gì?', hỏi về chẩn đoán chứ không hỏi một biện pháp cụ thể. Bộ nhớ đệm chỉ có ích khi lời gọi lặp lại với cùng đối số, mà câu hỏi không cho thông tin đó. Với hàm rẻ (0,004 ms/lần như trong exercise) và đối số khác nhau, cache làm chậm đi. Phương án 3 là chẩn đoán tổng quát mà bài dạy trực tiếp ('Câu hỏi đúng là vì sao nó được gọi nhiều tới vậy'), và cache lại thuộc loại 'tối ưu bên trong/quanh hàm' mà phương án 3 đặt đối lập. Người hiểu bài sẽ chọn phương án 3 là đáp án tốt nhất; phương án 0 là một nhiễu hợp lệ (nhảy thẳng tới biện pháp dựa trên một giả định không có trong đề).",
+    "bang_chung": "python3 prof.py: 'khong cache 8.5 ms, lru_cache (doi so khac nhau) 16.3 ms, hits=0', tức cache làm hàm rẻ chậm gần gấp đôi khi đối số không lặp lại."
+  },
+  {
+    "slug": "ho-so-hieu-nang",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Trong bài này, hồ sơ hiệu năng là công cụ chia thời gian theo từng hàm (lead: 'công cụ chia con số ấy thành từng phần'; 'cần đo thời gian trôi qua'), và thân bài không nhắc tới bộ nhớ lần nào. Hồ sơ thời gian như cProfile không ghi mức dùng bộ nhớ: muốn đo bộ nhớ phải dùng tracemalloc hoặc memory profiler riêng. Vì vậy 'Đo mức sử dụng bộ nhớ' cũng là một phép đo mà hồ sơ (theo định nghĩa của bài) không thay được, nghĩa là câu hỏi có hai đáp án đúng. Câu này có chấm điểm, nên người học hiểu đúng mà chọn phương án 0 sẽ bị chấm sai. Các nhiễu còn lại thì hợp lệ: số lần gọi và thời gian của lời gọi truy vấn đều có trong hồ sơ.",
+    "bang_chung": "Đầu ra cProfile trong prof.py chỉ có các cột ncalls/tottime/percall/cumtime, không có cột bộ nhớ. Tài liệu Python: https://docs.python.org/3/library/profile.html, trích 'a set of statistics that describes how often and for how long'."
+  }
+]

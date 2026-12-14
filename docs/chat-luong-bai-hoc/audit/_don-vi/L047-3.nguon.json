@@ -1,0 +1,33 @@
+{
+  "unit": "L047-3",
+  "claims": [
+    {
+      "slug": "cau-truc-so-huu-ha-tang",
+      "where": "sections[2].items[2]",
+      "quote": "Dung lượng co giãn tức thời: đắt nhất, có ngay. Dùng cho đỉnh hiếm, và chấp nhận rằng đôi khi nó không có",
+      "claim": "Tầng thứ ba vừa đắt hơn trả theo nhu cầu vừa có thể không có.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://aws.amazon.com/ec2/pricing/", "trich": "Savings Plans reduce your bill by up to 72% compared to On-Demand prices"},
+        {"url": "https://aws.amazon.com/ec2/pricing/", "trich": "Spot Instances ... discount of up to 90%"}
+      ],
+      "de_xuat": "Nếu bài nói về đám mây: đổi tầng ba thành dung lượng thu hồi được (Spot/preemptible), rẻ nhất nhưng có thể bị thu hồi, dùng cho việc chịu được gián đoạn. Nếu bài cố ý nói mô hình lai (máy riêng/colo + bùng nổ lên đám mây), ghi rõ ngữ cảnh đó để không lẫn với bảng giá đám mây.",
+      "ghi_chu": "Trên trang giá EC2, On-Demand là mốc giá chuẩn. Cam kết (Savings Plans) rẻ hơn, Spot rẻ nhất. Không có lựa chọn mua nào vừa đắt hơn On-Demand vừa có thể không có. Tầng 'đôi khi không có' trong thực tế là Spot, và nó rẻ nhất chứ không đắt nhất. Trang giá không nhắc chuyện Spot bị thu hồi; điều này đúng theo hiểu biết chung nhưng chưa được trích nguồn. Hết hạn mức tìm kiếm nên chưa đối chiếu được GCP/Azure; nhận định dựa trên trang giá AWS đã mở. Bài viết chung, không nêu tên đám mây, nên ở mức Medium chứ không phải Critical."
+    },
+    {
+      "slug": "tong-ket-ky-su-truong-van-hanh",
+      "where": "quiz[3].options[3]",
+      "quote": "Lập một nhóm liên bộ phận gặp nhau định kỳ để rà soát chi phí và độ tin cậy",
+      "claim": "Phương án nhiễu: nhóm liên bộ phận không phải cách hiệu quả nhất để lập vai trò chi phí/độ tin cậy.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://www.finops.org/framework/principles/", "trich": "Finance, technology, product, and leaders work together"},
+        {"url": "https://www.finops.org/framework/principles/", "trich": "Coordination from executives to engineers, and across all Personas"}
+      ],
+      "de_xuat": "Viết lại phương án nhiễu này thành một sai lầm thật (ví dụ một nhóm chỉ đọc báo cáo, không có quyền quyết định ngân sách), hoặc sửa lời giải thích để phân biệt 'nhóm liên bộ phận chỉ rà soát' với 'người có ghế khi con số được quyết'. Hiện phương án nhiễu trùng với thực hành mà FinOps Foundation khuyến nghị.",
+      "ghi_chu": "Nguyên tắc 'Teams need to collaborate' của FinOps Foundation đề cao hợp tác liên bộ phận. Một nguyên tắc riêng nói FinOps nên được 'enabled centrally'. Trang không nói nhóm liên bộ phận họp định kỳ là cách lập vai trò được khuyến nghị duy nhất. Dù vậy, việc chấm phương án này là sai đi ngược khung FinOps, nên người học hiểu FinOps có thể bị chấm sai (vi phạm quy tắc 3: phương án nhiễu phải là sai lầm thật). Đáp án đúng ở chỉ số 1 vẫn hợp lý. Hết hạn mức tìm kiếm nên chỉ dựa trên trang principles đã mở."
+    }
+  ]
+}

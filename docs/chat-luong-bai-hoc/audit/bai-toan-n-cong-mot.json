@@ -1,0 +1,127 @@
+{
+  "slug": "bai-toan-n-cong-mot",
+  "id": 149,
+  "unit": "L009-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 55.0,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Đó là một trăm truy vấn nữa, chạy nối tiếp, mỗi cái mất nửa mili giây - và người dùng chờ ba giây.",
+      "loai": "ky-thuat",
+      "vi_sao": "Phép tính sai: 100 truy vấn x 0,5 ms = 50 ms (101 truy vấn ≈ 50,5 ms), không phải ba giây - chênh 60 lần. Chính flow sections[8].steps[2] của bài viết 'Cộng lại còn khoảng 50 ms', nên bài tự mâu thuẫn. Con số ba giây còn ở subtitle và diagram.",
+      "nguon": null,
+      "de_xuat": "Hoặc giữ ba giây và tăng số lượng/độ trễ cho khớp (vd. 1.000 bài viết x 3 ms mỗi vòng đi về), hoặc giữ 100 x 0,5 ms và nói thẳng 50 ms là đã gấp 25 lần trang chỉ cần 2 truy vấn. Sửa cả subtitle 'tổng vẫn mất ba giây' và diagram[3] 'N vòng đi về nối tiếp = vài giây'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Nhân nó với bốn trăm lần nối tiếp thì ra vài giây, dù mỗi lần chỉ nửa mili giây.",
+      "loai": "ky-thuat",
+      "vi_sao": "400 x 0,5 ms = 200 ms, không phải vài giây. realWorldExample cũng dựa trên phép tính này ('hơn bốn trăm, mỗi cái nửa mili giây' cho một trang ba giây). Lời giải quiz dạy sai đúng con số làm nên lập luận của bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'ra khoảng 200 mili giây chỉ để chờ' hoặc đổi độ trễ mỗi lần cho khớp với vài giây.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Ở việc đọc lại cấu hình mỗi khi có một hàm được gọi tới",
+      "loai": "quiz",
+      "vi_sao": "Lời giải của chính câu này nói khuôn mẫu 'lặp lại y hệt với lời gọi dịch vụ, đọc tệp, hay gọi tới bộ nhớ đệm ngoài'. Đọc lại cấu hình (thường là đọc tệp hoặc gọi kho cấu hình) mỗi lần gọi hàm là đúng một thao tác đắt lặp trong vòng - người hiểu bài bảo vệ được phương án này, nên nó là nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một thao tác thật sự trong bộ nhớ, ví dụ 'Ở việc đọc một biến cấu hình đã nạp sẵn mỗi khi có hàm được gọi'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì nó vẫn tạo ra N kết nối và chỉ giấu đi cấu trúc sai",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá: ứng dụng thật dùng connection pool nên chạy song song không tạo N kết nối mới - nó chiếm hết pool và xếp hàng, hoặc đổ N truy vấn đồng thời lên cơ sở dữ liệu. List sections[5] và lời giải còn nói 'bốn trăm kết nối đồng thời' trong khi ví dụ thân bài là một trăm bài viết.",
+      "nguon": null,
+      "de_xuat": "Viết 'vẫn gửi N truy vấn, chỉ là đồng thời: chiếm hết pool kết nối và dồn tải lên cơ sở dữ liệu', và thống nhất một con số N trong cả bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Bảng chi phí ở bài trước đã cho biết một vòng đi về mạng đắt hơn phần xử lý bên trong nhiều bậc.",
+      "loai": "su-pham",
+      "vi_sao": "Bài trước (148, kế hoạch thực thi) không có bảng chi phí nào; bảng độ lớn nằm ở bài 145 (chi-phi-that-cua-mot-thao-tac), cách bốn bài.",
+      "nguon": null,
+      "de_xuat": "Viết 'Bảng chi phí ở bài về độ lớn của thao tác' như tong-on-chang-hieu-nang đã viết.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Đây là chỗ chậm phổ biến nhất trong các ứng dụng có lớp ánh xạ dữ liệu",
+      "loai": "bien-tap",
+      "vi_sao": "'Lớp ánh xạ dữ liệu' là cách gọi ORM, nhưng chữ ORM không xuất hiện ở đâu; 'lấy kèm/nạp kèm' là eager loading và cơ chế gây lỗi (lazy loading: truy cập bai.tac_gia ngầm phát một truy vấn) không được gọi tên. Người học sẽ không tìm được tài liệu của thư viện mình dùng.",
+      "nguon": null,
+      "de_xuat": "Kèm từ gốc: 'lớp ánh xạ dữ liệu (ORM)', 'nạp lười (lazy loading)', 'nạp kèm (eager loading)', và một ví dụ tên hàm thật như select_related/joinedload/include.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Chỉ việc gộp mới cắt được số vòng đi về từ N cộng một xuống hai.",
+      "loai": "quiz",
+      "vi_sao": "Đáp án được khoá là 'Lấy toàn bộ dữ liệu liên quan trong một truy vấn duy nhất', nhưng lời giải nói xuống hai truy vấn. Hai cách sửa (JOIN cho 1 truy vấn; IN (...) cho 2) bị trộn trong một câu.",
+      "nguon": null,
+      "de_xuat": "Viết phương án thành 'Lấy dữ liệu liên quan trong một lần cho cả danh sách, thay vì từng phần tử'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao bài toán N cộng một khó phát hiện?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối mã (exercise) nhưng không câu quiz nào cho đọc một đoạn mã và đếm số truy vấn - đúng kỹ năng bài dạy ('hãy đếm chứ đừng đo').",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng đoạn mã vòng lặp gọi ORM trong rào ``` và hỏi nó phát bao nhiêu truy vấn với N bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng năm tên nhưng 'Số truy vấn: 6' - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[7] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In khớp từng ký tự expectedOutput, 'Số truy vấn: 2'. Phải gọi lay_tac_gia một lần ngoài vòng lặp mới qua (ngoài cách in cứng số)."
+    },
+    {
+      "where": "sections[2].text",
+      "ket_qua": "lech",
+      "ghi_chu": "Tính lại: 100 x 0,5 ms = 50 ms; 400 x 0,5 ms = 200 ms. Không ra ba giây."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập in tên đúng ở cả hai phiên bản và chỉ lệch ở dòng đếm truy vấn - đúng cách lỗi này lộ ra ngoài đời.",
+  "giong_van": "Rõ, mạch nối tốt với bài trước và bài sau, nhưng con số trung tâm (ba giây) sai và ORM bị dịch thành 'lớp ánh xạ dữ liệu' không kèm từ gốc."
+}

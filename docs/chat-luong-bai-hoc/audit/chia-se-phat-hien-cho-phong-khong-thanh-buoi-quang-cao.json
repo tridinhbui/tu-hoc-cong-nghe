@@ -1,0 +1,78 @@
+{
+  "slug": "chia-se-phat-hien-cho-phong-khong-thanh-buoi-quang-cao",
+  "id": 2418,
+  "unit": "L123-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Để buổi chia sẻ có đủ mười lăm phút theo quy định",
+      "loai": "quiz",
+      "vi_sao": "Cả ba nhiễu của câu là rơm: cùng với 'Vì hạn chế luôn nhiều hơn lợi ích trong mọi công cụ' và 'Để người nghe nghĩ công cụ không đáng thử', không ai hiểu nhầm theo hướng đó; câu 'vì sao' duy nhất về hạn chế thành câu một phương án (AGENTS.md luật 3-4).",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu là lý do sai mà người trình bày hay tin, ví dụ 'Để người nghe thấy bạn khách quan và tin phần kết quả hơn' hoặc 'Để đổ trách nhiệm cho hãng nếu sau này có lỗi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Việc, kết quả, hạn chế, bước tiếp theo",
+      "loai": "quiz",
+      "vi_sao": "Đáp án chép nguyên văn subtitle và lặp ở diagram, summary.formula, closing[0]; lại là phương án ngắn duy nhất (38 ký tự so với 52-64). Câu này chỉ kiểm nhận mặt chữ.",
+      "nguon": null,
+      "de_xuat": "Hỏi áp dụng: đưa một dàn ý thật đã xáo thứ tự và hỏi phần nào đặt sai, hoặc hỏi vì sao hạn chế đứng trước bước tiếp theo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn phần trong mười lăm phút",
+      "loai": "su-pham",
+      "vi_sao": "Một heading duy nhất, dạng nhãn. Câu then chốt của bài - buổi quảng cáo làm đồng nghiệp 'học được cách phòng thủ' - chỉ được khẳng định ở whyItMatters, không giải thích cơ chế (vì sao lời khen làm người nghe hoài nghi, vì sao hạn chế làm tăng độ tin của phần kết quả). Không có callout sai lầm thường gặp trong thân bài trước khối thực hành.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề như 'Lời khen làm người nghe phòng thủ, hạn chế làm họ tin' kèm paragraph giải thích; callout 'Bẫy: giấu lỗi để buổi nói tích cực hơn' đặt sau khối thực hành để không dịch chỉ số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Việc, kết quả có số, hạn chế, bước tiếp theo có người và hạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ bốn 'việc, kết quả, hạn chế, bước tiếp theo' xuất hiện ở subtitle, whyItMatters, diagram, paragraph, summary.formula, closing[0] và quiz[0]; openingOptions[0] trùng nguyên văn nhãn lựa chọn đầu của scenario, và practicePrompt hỏi lại đúng câu mở đầu (video hãng).",
+      "nguon": null,
+      "de_xuat": "Giữ bộ bốn ở một chỗ, viết lại closing và summary để thêm góc nhìn; thay practicePrompt bằng tình huống khác (ví dụ một slide đã viết sẵn cần bắt lỗi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Không cho xem tính năng nào bạn chưa tự dùng cho việc thật.",
+      "loai": "bien-tap",
+      "vi_sao": "list đứng liền comparison sections[6] không có paragraph nối (chuẩn mục 2, luật 1).",
+      "nguon": null,
+      "de_xuat": "Chèn một câu nối nói list là quy tắc còn comparison cho thấy hai buổi nói khác nhau ở kết quả thế nào.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phân bổ thời gian 2+5+3+5 phút cộng đúng 15 và scenario cho thấy hậu quả cụ thể của việc giấu lỗi sai tên riêng.",
+  "giong_van": "Giọng thân thiện, câu ngắn, ẩn dụ quán ăn dễ hiểu, nhưng ý chính lặp tới bảy lần và bài thiếu heading lập luận."
+}

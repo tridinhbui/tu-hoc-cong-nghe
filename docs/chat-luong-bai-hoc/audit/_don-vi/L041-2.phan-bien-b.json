@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "phan-loai-rui-ro-ky-thuat",
+    "where": "sections[8].nodes.b.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Critical",
+    "ly_do": "Cùng một sự cố (đối tác đổi định dạng ngày) được bài xếp là giao diện ở exercise, flow và realWorldExample, nhưng scenario lại dẫn tới ending good qua lựa chọn 'phụ thuộc'. Nút s không có lựa chọn 'giao diện'; công cụ ở nút d (hợp đồng dữ liệu, kiểm ở biên) là công cụ của nhóm giao diện theo list sections[2]. Khối thực hành thưởng đúng kiểu xếp nhầm mà bài cảnh báo ở sections[3].",
+    "bang_chung": "exercise expectedOutput: 'Đối tác đổi ngày từ chuỗi sang số -> giao diện'; flow sections[7] bước 4: 'Gọi đúng tên: rủi ro giao diện'; scenario nút b: 'Không còn, nên đây là rủi ro phụ thuộc'; sections[2]: giao diện -> 'Công cụ là hợp đồng dữ liệu và kiểm tra ở biên'."
+  },
+  {
+    "slug": "phan-loai-rui-ro-ky-thuat",
+    "where": "sections[8].nodes.s.choices[1].label",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài có nêu tiêu chí tách hai nhóm: exercise dùng dấu hiệu 'hai bên hiểu khác nhau về dữ liệu trao đổi' (hieu_khac) để chọn giữa phụ thuộc và giao diện ở nhánh bên ngoài, và hint 2 nói rõ điều đó. Lý do trong nhãn ('nguồn gây lỗi nằm ngoài đội') đúng là chỉ thu hẹp được về phụ thuộc HOẶC giao diện theo callout sections[4], nhưng đó là cùng một lỗi với mục sections[8].nodes.b.text, không phải lỗi riêng do thiếu tiêu chí.",
+    "bang_chung": "exercise hint 2: 'hieu_khac ở nhánh bên ngoài'; solution: return 'giao diện' if hieu_khac else 'phụ thuộc'."
+  },
+  {
+    "slug": "phan-loai-rui-ro-ky-thuat",
+    "where": "quiz[3].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đáp án được chấm khớp nguyên văn với list sections[2], nên người hiểu bài vẫn chọn đúng. Nhưng câu hỏi không có chữ 'nhất', và lời giải tự thừa nhận ba cách kia 'đều có ích'. 'Giảm số lượng thư viện bên ngoài' là một biện pháp giảm rủi ro phụ thuộc có thật, và lời giải nói nó 'không lặp lại được một cách đáng tin' mà không giải thích. 'Tăng độ phủ kiểm thử' KHÔNG trùng với 'chạy kiểm thử với bản mới trước khi nâng' (đó là kiểm thử bản mới, không phải tăng độ phủ), và nút e của scenario bác bỏ nó, nên phần lời buộc này sai. Câu hỏi mơ hồ, nhưng ở mức Medium chứ không phải High.",
+    "bang_chung": "Không tìm được nguồn web: lượt tìm đã hết. Bằng chứng nội bộ: quiz[3].explanation 'Ba cách kia đều có ích'; sections[2] 'Công cụ là ghim phiên bản và có phương án dự phòng'."
+  },
+  {
+    "slug": "phan-loai-rui-ro-ky-thuat",
+    "where": "quiz[4].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi 'vì sao ... đáng hơn' có lý do duy nhất mà bài dạy nguyên văn ở comparison sections[5] ('Đổi được xác suất, nên nó là việc duy nhất làm số sự cố giảm'). Ba phương án kia là lợi ích phụ mà bài không dạy và không lấy làm căn cứ cho chữ 'đáng'. Người hiểu bài không bị dẫn sang chúng. Thừa nhận chúng là lợi ích có thật là cách giải thích trung thực, không phải bằng chứng cho thấy câu có hai đáp án.",
+    "bang_chung": "sections[5].right.text: 'Đổi được xác suất, nên nó là việc duy nhất làm số sự cố giảm.'"
+  },
+  {
+    "slug": "wealth-management",
+    "where": "sections[11].nodes.s.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép suy sai: năm trên tám đội bị bắt buộc không cho ra 100%. Cùng cấu hình 8/5/3 trong exercise sections[9] ra 75% (6/8), và nút b của chính scenario nói một trong ba đội tự chọn đã rút, nên tối đa chỉ 7/8 = 88%. Con số mâu thuẫn trong cùng một bài. Lỗi có thật nhưng không làm sai khoá lựa chọn nào trong scenario, nên Medium.",
+    "bang_chung": "5/8 = 62,5%; exercise: 6/8 = 75% ('Tỷ lệ đang dùng: 75%'); nút b: 1 trong 3 đội tự chọn rút => ≤ 7/8 = 87,5% ≠ 100%."
+  },
+  {
+    "slug": "wealth-management",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "'Vì nó không phản ánh mức độ sâu' và 'một đội dùng phần rất nhỏ vẫn được tính' là những nhược điểm có thật, trả lời đúng câu 'vì sao là thước đo kém' (lại gần trùng nhau), và lời giải thừa nhận điều đó. Đáp án được chấm là lý do bài nhấn mạnh (opening explanation), nên người hiểu bài vẫn chọn đúng. Nhưng câu hỏi không giới hạn ở 'lý do cốt lõi', nên các phương án nhiễu là phát biểu đúng.",
+    "bang_chung": "quiz[0].explanation: 'Ba nhược điểm kia đều làm con số kém chính xác'."
+  },
+  {
+    "slug": "wealth-management",
+    "where": "quiz[1].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Callout sections[7] nói lối ra rõ ràng giúp đội nền tảng 'nhận về áp lực phải tốt', tức nền tảng bị bắt buộc (không có lối ra) mất áp lực đó. Comparison sections[8] nói nền tảng được áp thì 'không ai chăm'. Như vậy 'Động lực cải tiến' bị lấy đi là suy luận có căn cứ từ chính bài. Đáp án được chấm khớp nguyên văn sections[4] nên vẫn là lựa chọn tốt nhất, vì vậy Medium.",
+    "bang_chung": "sections[7]: 'vừa nhận về áp lực phải tốt'; sections[8].right: 'Mọi đội đều dùng và không ai chăm.'"
+  },
+  {
+    "slug": "wealth-management",
+    "where": "quiz[3].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "'Các đội sẽ thử nghiệm nhiều hơn khi biết mình không bị ràng buộc lâu dài' là diễn đạt khác của cơ chế giảm rủi ro bị khoá, và gần như nguyên văn câu kết good của scenario ('vì thoát dễ nên đội khác dám thử'). Người hiểu bài bảo vệ được phương án này như một câu trả lời đúng.",
+    "bang_chung": "sections[11].nodes.d.text: 'vì thoát dễ nên đội khác dám thử'; sections[6]: 'thoát dễ là điều kiện để người ta dám vào'."
+  },
+  {
+    "slug": "wealth-management",
+    "where": "quiz[4].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "'Nhu cầu lặp lại ở nhiều đội' là điều kiện để một nền tảng ra đời, không phải câu trả lời cho việc nên nhận phần NÀO của công việc. Bài trả lời câu sau nguyên văn: 'Nhận nuôi phần khó nhất, không phần dễ nhất', và lấy ví dụ chứng chỉ, quyền truy cập ở flow bước 4. Lời giải có nêu vì sao phần chung không đủ: nó không trả nổi cái giá của việc đổi. Lẫn điều kiện cần với phần nên nhận là một ngộ nhận hợp lệ theo rule 3. Điểm yếu nhỏ là 'chung' và 'khó' không loại trừ nhau.",
+    "bang_chung": "sections[6]: 'Nhận nuôi phần khó nhất, không phần dễ nhất - đội khác chỉ đổi khi được đỡ phần đau'; quiz[4].explanation: 'không đủ để trả cho cái giá của việc đổi'."
+  }
+]

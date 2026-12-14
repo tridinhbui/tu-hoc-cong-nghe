@@ -1,0 +1,130 @@
+{
+  "slug": "tham-so-bo-loc-va-phan-trang-api",
+  "id": 273,
+  "unit": "L023-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 67.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì lọc trong mã sẽ làm ứng dụng của bạn tốn thêm thời gian xử lý trên bộ vi xử lý",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: lọc mười nghìn bản ghi trong mã đúng là tốn thêm CPU, và chính sections[2].right nói lấy hết rồi lọc 'tốn bộ nhớ' cùng tinh thần. Câu hỏi 'Vì sao… tốt hơn' không giới hạn 'lý do chính', và explanation không bác phương án này. Phương án 'nhiều API tính phí theo số bản ghi' cũng đúng với một số API dữ liệu.",
+      "nguon": null,
+      "de_xuat": "Sửa câu hỏi thành 'lý do quyết định' và viết lại nhiễu thành sai lầm thật, vd. 'Vì máy chủ lọc bằng cùng logic nên kết quả luôn giống hệt và không cần kiểm', rồi để explanation nói vì sao CPU phía mình là phần nhỏ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].text",
+      "quote": "Dùng trường thời điểm sửa đổi hoặc con trỏ thay đổi để chỉ lấy phần đã đổi kể từ lần trước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thiếu giới hạn quan trọng: đồng bộ theo trường thời điểm sửa đổi không thấy bản ghi bị xoá, và dễ sót bản ghi có cùng mốc thời gian ở ranh giới hai lần chạy. Người học làm theo sẽ có bản sao giữ mãi dữ liệu đã xoá.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: theo updated_at thì cần thêm cơ chế xoá mềm hoặc luồng thay đổi, và lấy từ mốc cũ trừ đi một khoảng chồng lấn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Một: lọc ở đúng phía",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có một URL hay phản hồi thật nào: không thấy tham số lọc trông ra sao (?updated_since=…), không thấy con trỏ và dấu hiệu còn dữ liệu (next_cursor, has_more) mà bài bảo 'luôn kiểm tra'. Bài tên 'Tham số' mà tham số chỉ xuất hiện trong sim.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code ngắn (json/bash) cho thấy một phản hồi có next_cursor/has_more và lượt gọi tiếp theo, đặt sau khối bài tập hoặc thay một paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Đây lại là bài học đổi bậc quan trọng hơn tối ưu vặt, lần này ở chỗ ranh giới giữa hai hệ thống.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép nguyên văn câu của practicePrompt.explanation và nhắc 'chia luồng song song hay đổi giờ chạy' - hai thứ thân bài chưa từng nói, chỉ có trong câu luyện tập.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới nối ba kỹ thuật (lọc giảm bề rộng, phân trang giảm mỗi lượt, đồng bộ tăng dần giảm theo thời gian).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].title",
+      "quote": "Phân trang bằng offset đọc bao nhiêu hàng",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ minh hoạ chi phí OFFSET phía cơ sở dữ liệu, trong khi luận điểm của bài về API là đọc trùng/sót khi dữ liệu chèn vào. Biểu đồ không sai nhưng không phục vụ cơ chế bài nhấn mạnh.",
+      "nguon": null,
+      "de_xuat": "Giữ biểu đồ nhưng caption nói rõ đây là lý do thứ hai (chi phí) bên cạnh lý do chính (dịch vị trí).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "thường nhỏ hơn hàng trăm lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Con số không có điều kiện; tỷ lệ thay đổi trên tổng dữ liệu tuỳ hệ thống rất nhiều.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'thường nhỏ hơn nhiều lần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Chặng cơ sở dữ liệu đã nói vì sao bỏ qua rồi lấy tiếp thì chậm dần.",
+      "loai": "bien-tap",
+      "vi_sao": "Thuật ngữ bị dịch đứng một mình: 'bỏ qua rồi lấy tiếp' (OFFSET), 'con trỏ' (cursor), 'đồng bộ tăng dần' (incremental sync), 'chỉ mục' (index) không kèm từ gốc trong thân bài; quiz[1].explanation lại dùng OFFSET.",
+      "nguon": null,
+      "de_xuat": "Lần đầu ghi kèm từ gốc: con trỏ (cursor), OFFSET, đồng bộ tăng dần (incremental sync).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].left.text",
+      "quote": "Đây là mặc định đúng bất cứ khi nào API cung cấp tham số bạn cần.",
+      "loai": "bien-tap",
+      "vi_sao": "Heading 'Một/Hai/Ba' là nhãn đánh số, và ý 'chậm dần theo dữ liệu của bên kia' lặp ở whyItMatters, explanation, sections[2], quiz[0].explanation, keyTakeaways[0], summary.keyIdea.",
+      "nguon": null,
+      "de_xuat": "Viết heading thành mệnh đề (vd. 'Số trang trỏ sai chỗ khi dữ liệu chèn vào'), bớt lặp ở các trường phụ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "node: 'Con trỏ: 9,8,7,10,9,8' - trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: 'Offset: 9,8,7,7,6,5' / 'Con trỏ: 9,8,7,6,5,4' khớp expectedOutput."
+    },
+    {
+      "where": "sections[11] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "x*co+co và co: hữu hạn ở cả hai đầu thanh trượt, đúng mô hình đọc-rồi-bỏ của OFFSET."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Vì nhiều API tính phí theo số bản ghi trả về nên lọc trước sẽ giảm được chi phí — có phải 'nhiều API' tính phí như vậy không (nếu đúng thì đây là nhiễu cũng đúng)?",
+    "nhiều API lặng lẽ cắt bớt kết quả thay vì báo lỗi khi bạn xin quá nhiều — đúng với API phổ biến nào (vd. kẹp per_page về mức tối đa)?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập con trỏ cho thấy tận mắt offset đọc trùng bản ghi 7 khi có bản ghi mới chèn vào, đúng cơ chế bài muốn dạy.",
+  "giong_van": "Gọn và rõ, nhưng heading là nhãn đánh số, closing chép câu luyện tập và thuật ngữ cursor/OFFSET bị dịch đứng một mình."
+}

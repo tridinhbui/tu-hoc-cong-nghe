@@ -1,0 +1,122 @@
+{
+  "slug": "wifi-cham-do-modem-do-nha-mang-hay-do-may-ban",
+  "id": 2725,
+  "unit": "L154-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "phần chung còn lại là modem và đường của nhà mạng",
+      "loai": "ky-thuat",
+      "vi_sao": "Cắm dây vẫn đi qua bộ phát/bộ định tuyến (ở nhiều nhà và văn phòng nhỏ tại Việt Nam, modem nhà mạng và bộ phát Wi-Fi là cùng một hộp), nên phép thử không loại được nó; và một thiết bị trong nhà đang tải nặng cũng làm mọi thiết bị chậm - đúng điều bài 7 dạy. Flow sections[4].steps[2].detail lặp cùng kết luận. Người học có thể gọi nhà mạng khi thủ phạm là bộ định tuyến hoặc đồng nghiệp đang tải tệp lớn.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: trước khi báo nhà mạng, xem có ai đang tải nặng và thử khởi động lại modem/bộ phát (nếu được phép); nói rõ modem và bộ phát có thể là một thiết bị.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Thiết bị khác + đứng gần hoặc cắm dây + hỏi chỗ khác = khoanh được vùng lỗi.",
+      "loai": "su-pham",
+      "vi_sao": "'Ba phép thử' được định nghĩa khác nhau ở mỗi trường: flow tên 'Ba phép thử theo thứ tự' có bốn bước, bước 3 là 'Thử nhiều nơi và nhiều thiết bị'; keyTakeaways[3] gọi phép thử 3 là 'ghi giờ và báo nhà mạng' (một hành động, không phải phép thử); summary.formula gọi là 'hỏi chỗ khác'; realWorldExample lại là điện thoại, đứng gần, cắm dây. Người học không nhớ được ba phép thử là gì.",
+      "nguon": null,
+      "de_xuat": "Chốt một bộ ba phép thử và dùng đúng tên đó ở flow, keyTakeaways, summary và realWorldExample.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Báo IT rằng sóng Wi-Fi yếu ở chỗ ngồi cuối phòng và xin đổi chỗ hoặc dời bộ phát",
+      "loai": "quiz",
+      "vi_sao": "Đáp án dài 80 ký tự trong khi ba nhiễu dài 35–49 ký tự và đều là câu cụt không có lý do: chọn phương án dài nhất là trúng (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết dài nhiễu bằng chính lập luận sai của nó, ví dụ 'Gọi nhà mạng vì điện thoại cũng giật, chứng tỏ đường truyền vào văn phòng có vấn đề'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Một câu chung là mạng hôm nay tệ lắm, kèm vài dấu chấm than",
+      "loai": "quiz",
+      "vi_sao": "Nhiều nhiễu không ai chọn: 'kèm vài dấu chấm than', 'Gọi IT ngay khi hình vừa đứng một giây', 'Gỡ hết phần mềm trên máy', 'Tắt bộ phát suốt ngày để nó nghỉ'. Quiz thành hai lựa chọn thật mỗi câu.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Kết quả speed test trên điện thoại, vì nó đo đúng tốc độ máy tính đang nhận' (nhầm thiết bị).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao phải khoanh vùng trước khi gọi ai",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; ẩn dụ đường ống nước (trực giác chính của bài) nằm trong khối feynman bị gập ở 'Học sâu hơn'; lý do sóng Wi-Fi yếu (tường, khoảng cách, nhiều thiết bị) chỉ xuất hiện trong quiz[1].explanation chứ không có trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho từng phép thử và một đoạn ngắn trong thân bài về vì sao sóng yếu đi qua tường và khoảng cách.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Điện thoại của bạn, cùng mạng Wi-Fi, vẫn lướt mạng bình thường",
+      "loai": "ky-thuat",
+      "vi_sao": "So lướt web trên điện thoại với họp video trên máy tính là so hai tải khác nhau; lướt web cần ít băng thông hơn nhiều nên phép so sánh yếu. Flow lại dạy đúng là 'Mở cùng video hay cuộc họp trên điện thoại'.",
+      "nguon": null,
+      "de_xuat": "Đổi câu mở đầu thành 'mở cùng cuộc họp trên điện thoại vẫn mượt'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Kết quả hai máy khác nhau là chuyện bình thường vì cấu hình khác nhau.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này dùng để bác nhiễu nhưng lại làm yếu chính phép thử bài dạy: nếu khác nhau là bình thường thì so hai máy chẳng nói được gì.",
+      "nguon": null,
+      "de_xuat": "Viết 'Hai máy có thể chênh nhau một chút; chênh lệch lớn kiểu một mượt một giật mới là manh mối'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s2.text",
+      "quote": "Trên điện thoại hình vẫn hơi giật, nhưng khi cắm dây vào máy tính thì mượt.",
+      "loai": "ky-thuat",
+      "vi_sao": "Kết quả này chỉ cho biết khúc Wi-Fi là khúc yếu, chưa phân biệt được sóng yếu ở chỗ ngồi với bộ phát quá tải; nhánh good và practicePrompt vẫn kết luận 'chỗ ngồi cuối phòng sóng yếu' mà chưa thử đứng gần bộ phát.",
+      "nguon": null,
+      "de_xuat": "Thêm một bước thử đứng gần bộ phát trước khi kết luận về chỗ ngồi, hoặc viết kết luận ở dạng 'khúc Wi-Fi'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code, exercise hay mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bang-thong-va-so-nguoi-dung-chung-mot-duong-mang",
+      "noi_dung": "Bài 7 dạy rằng nhiều người tải nặng cùng lúc làm mọi người chậm; quiz[2] và flow bài này kết luận mọi thiết bị đều chậm kể cả cắm dây thì 'phần chung còn lại là modem và nhà mạng', bỏ qua chính khả năng đó."
+    }
+  ],
+  "diem_manh": "Lối loại trừ theo từng khúc của đường mạng được dạy qua flow, scenario và aiLab soát lỗi chẩn đoán, gắn với việc báo IT có bằng chứng.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng chỉ một heading và tên 'ba phép thử' trôi giữa các trường."
+}

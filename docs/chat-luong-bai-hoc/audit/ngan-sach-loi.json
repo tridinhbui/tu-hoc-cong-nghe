@@ -1,0 +1,171 @@
+{
+  "slug": "ngan-sach-loi",
+  "id": 163,
+  "unit": "L011-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 51.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[8].items[1]",
+      "quote": "Đừng nâng mục tiêu để có thêm ngân sách.",
+      "loai": "ky-thuat",
+      "vi_sao": "Ngược số học: ngân sách = 100% − mục tiêu, nên nâng mục tiêu (99,9% → 99,99%) làm ngân sách NHỎ đi (43,2 → 4,32 phút/tháng). Muốn có thêm ngân sách phải HẠ mục tiêu. Bài dạy một 'sai lầm thường gặp' không thể xảy ra, và chính caption của chart nói 'Kéo mục tiêu lên 99,99% để thấy ngân sách thu hẹp mạnh'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Đừng hạ mục tiêu giữa kỳ để có thêm ngân sách' ở mọi chỗ.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Nâng mục tiêu để có thêm ngân sách, tức biến ràng buộc thành tuỳ chỉnh.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi chiều: nâng mục tiêu thu hẹp ngân sách. Đây là dòng 'sai lầm thường gặp' hiển thị ở phần tóm tắt.",
+      "nguon": null,
+      "de_xuat": "Đổi 'Nâng' thành 'Hạ'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Nâng mục tiêu để có thêm ngân sách là cách phá vỡ toàn bộ ý tưởng",
+      "loai": "ky-thuat",
+      "vi_sao": "Lời giải quiz có chấm điểm lặp lại quan hệ ngược; phương án nhiễu tương ứng 'Tăng mục tiêu độ tin cậy lên để có thêm ngân sách cho phần còn lại của kỳ' là một thao tác không cho ra kết quả nó nói, nên vừa sai về cơ chế vừa thành nhiễu vô nghĩa với người hiểu phép trừ.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu và lời giải theo 'Hạ mục tiêu độ tin cậy xuống ...'.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "Nâng mục tiêu độ tin cậy tạm thời để có đủ ngân sách cho lần phát hành này",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng quan hệ ngược: nâng mục tiêu làm ngân sách ít hơn, không 'đủ' hơn.",
+      "nguon": null,
+      "de_xuat": "Đổi 'Nâng' thành 'Hạ'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.state.choices[2].label",
+      "quote": "Nâng mục tiêu lên chút để có thêm phút lỗi mà phát hành",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng quan hệ ngược trong tình huống; nút raise kế tiếp còn nói 'Ngân sách có thêm vài phút trên giấy', điều mà nâng mục tiêu không làm được.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Hạ mục tiêu xuống chút' và sửa nút raise tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Giữ nguyên quy tắc bằng mọi giá cũng sai vì nó bỏ qua bối cảnh kinh doanh",
+      "loai": "quiz",
+      "vi_sao": "Mâu thuẫn trong bài: quiz[2] khoá 'Dừng phát hành tính năng mới' là đúng và coi 'Báo cáo cho cấp quản lý và chờ quyết định' là sai; tình huống sections[11] thưởng nhánh tạm dừng tính năng dù giám đốc sản phẩm phản đối. Ở đây cùng tình huống (cạn ngân sách, tính năng đã hứa) lại khoá 'đưa lên người chịu trách nhiệm sản phẩm' và coi 'Hoãn tính năng theo đúng quy tắc' là sai - người làm theo phần còn lại của bài bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Chọn một lập trường và viết thống nhất: hoặc quy tắc tự động dừng và chỉ ngoại lệ mới cần người có thẩm quyền ký (nêu trong thân bài), hoặc đổi quiz[2] và tình huống cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Tuỳ vào số lượng yêu cầu trong tháng đó chứ không tính theo thời gian được",
+      "loai": "quiz",
+      "vi_sao": "Vế đầu chính là điều quiz[4] và bài tập dạy (ngân sách tính theo tỷ lệ yêu cầu, ví dụ 10.000 yêu cầu); chỉ vế 'không tính theo thời gian được' làm nó sai. Người học đã đọc bài dễ thấy câu mở đầu mâu thuẫn với phần sau.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm khác, hoặc nói rõ trong explanation rằng ngân sách có hai cách đo và câu hỏi đang tính theo thời gian.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options",
+      "quote": "Chỉ tiêu về số lỗi tối đa mà đội được phép để lọt ra môi trường thật",
+      "loai": "quiz",
+      "vi_sao": "Gần đồng nghĩa với đáp án khoá ('Lượng lỗi bạn ĐƯỢC PHÉP có'); khác biệt chỉ nằm ở chỗ 'lỗi' là bug lọt ra hay yêu cầu thất bại - điều thân bài không phân biệt.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài: ngân sách lỗi đếm yêu cầu/phút thất bại, không đếm số bug; hoặc viết lại nhiễu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Hai chi tiết",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ nêu: bài không giải thích tốc độ tiêu (burn rate), cửa sổ trượt, hay giới hạn của cách tính theo yêu cầu (dịch vụ ít lưu lượng); heading dạng nhãn ('Hai chi tiết', 'Quy tắc, thoả thuận trước').",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph về tốc độ tiêu ngân sách và khi nào cách tính theo yêu cầu kém; đổi heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Ngân sách còn nguyên nghĩa là mục tiêu đặt quá thấp so với khả năng thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'ngân sách còn nguyên sau sáu tháng' lặp ở realWorldExample, quiz[3] (cả câu hỏi và lời giải), keyTakeaways và closing; explanation câu mở đầu lặp callout; quiz[1].explanation chép paragraph sections[6]. Ở đây còn khẳng định chắc chắn, trong khi closing nói 'hoặc'.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một trường, các trường khác thêm góc nhìn (ví dụ cách dùng phần dư để thử nghiệm có kiểm soát).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].caption",
+      "quote": "tháng 30 ngày là 43.200 phút",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ tính ngân sách theo phút trong khi thân bài và quiz[4] dặn tính theo tỷ lệ yêu cầu; không câu nào nối hai cách.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong caption: tính theo phút để dễ hình dung, hệ thống thật nên tính theo yêu cầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.state.text",
+      "quote": "Mục tiêu độ sẵn sàng tháng này khoảng 43 phút lỗi cho phép",
+      "loai": "bien-tap",
+      "vi_sao": "Gộp mục tiêu với ngân sách: mục tiêu là 99,9%, 43 phút là ngân sách.",
+      "nguon": null,
+      "de_xuat": "Viết 'Mục tiêu 99,9% cho ngân sách khoảng 43 phút lỗi mỗi tháng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: starter tính ngân sách 9.990.000 và quyết định 'tiếp tục phát hành', nên trượt."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng expectedOutput; round() xử lý 9999.9999999994."
+    },
+    {
+      "where": "sections[10] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính tay hai đầu thanh trượt: slo 99,99, dung 5, x 30 cho 4,32 − 150 = −145,68, hữu hạn; slo 99 cho 432 phút."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập ngân sách theo yêu cầu có đầu ra phụ thuộc vào việc hiểu phép trừ, và biểu đồ kéo mục tiêu cho thấy đúng cơ chế ngân sách co lại.",
+  "giong_van": "Giọng gọn, có nhấn chữ hoa đúng chỗ, nhưng heading là nhãn và cùng một câu lặp ở năm sáu trường."
+}

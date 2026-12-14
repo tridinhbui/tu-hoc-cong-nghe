@@ -1,0 +1,124 @@
+{
+  "slug": "bieu-mau-cho-nhap-sai-ngay-thang-va-so-dien-thoai",
+  "id": 2546,
+  "unit": "L136-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Độ dài số điện thoại",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 21 ký tự, ba phương án nhiễu 50-60 ký tự: đáp án là phương án duy nhất ngắn nhất và lại không viết thành một luật như ba phương án kia, nên người học loại trừ được bằng hình dạng (AGENTS.md luật 2, 6).",
+      "nguon": null,
+      "de_xuat": "Viết thành luật đầy đủ cùng độ dài: \"Số phải có đủ 10 chữ số sau khi bỏ khoảng trắng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Không được là ngày đã qua",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất (25 ký tự so với 47-60); cùng lúc \"Phải nhập dưới dạng chữ, chẳng hạn \"mùng mười tháng ba\"\" là nhiễu không ai thật sự đề xuất (luật 3).",
+      "nguon": null,
+      "de_xuat": "Giữ đáp án, thay nhiễu nhập bằng chữ bằng một sai lầm thật (vd. \"Phải sau ngày lập yêu cầu ít nhất 7 ngày\") và rút các nhiễu khác về cùng dải độ dài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].parts[0].options[1].text",
+      "quote": "Số điện thoại phải đủ 10 chữ số, chỉ gồm số.",
+      "loai": "ky-thuat",
+      "vi_sao": "Luật \"đúng 10 số\" chỉ đúng với di động trong nước; số cố định Việt Nam từ 2017 có mã vùng 3 chữ số (vd. 024 + 8 số = 11 chữ số) nên bị chặn oan. Chỉ bài tập ghi \"luật rút gọn\", còn aiLab, quiz[1] và keyTakeaways dạy 10 số như luật chung.",
+      "nguon": null,
+      "de_xuat": "Nói rõ \"số di động\" ở aiLab và quiz[1], hoặc thêm một câu trong thân bài: số cố định 11 chữ số, biểu mẫu nhận khách doanh nghiệp cần luật nới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].parts[1].options[0].text",
+      "quote": "Đúng: 15/12/2026 và 0912345678.",
+      "loai": "thoi-diem",
+      "vi_sao": "Ví dụ \"ngày đúng\" là ngày cố định; sau 15/12/2026 nó vi phạm chính luật \"không ở quá khứ\" mà prompt đang dạy, và phản hồi aiLab \"Ngày không hợp lệ, ví dụ 15/12/2026\" sẽ gợi một ngày đã qua.",
+      "nguon": null,
+      "de_xuat": "Dùng ví dụ tương đối (\"một ngày trong tuần tới\") hoặc năm xa hơn, và kiểm lại phản hồi aiLab đi cùng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Luật kiểm tra nào chặn được ngày",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise JavaScript nhưng không câu quiz nào đọc mã hay dự đoán đầu ra của hàm kiemTra (chuẩn mục 5.1); quiz chỉ hỏi chọn luật.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu đọc mã: đưa đoạn regex /^\\d{2}\\/\\d{2}\\/\\d{4}$/ và hỏi nó cho qua giá trị nào trong bốn (\"31/04/2026\", \"1/2/2026\", ...).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Chặn lỗi ở cửa vào rẻ hơn rất nhiều so với sửa dữ liệu sai ở cửa ra.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên câu với whyItMatters (\"Ngăn chỗ vào rẻ hơn rất nhiều so với sửa ở chỗ ra\"); closing[0] cũng gần trùng feynman.oneLiner (\"Luật kiểm tra là người bảo vệ ở cổng: chặn ...\"). Chuẩn mục 2 luật 3.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea thêm góc nhìn mới, vd. phân biệt kiểm hình dạng và kiểm ý nghĩa; closing nói hệ quả thay vì lặp ẩn dụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Thử tay: viết luật kiểm tra cho ngày và số điện thoại",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading cho cả thân bài; phần cơ chế (vì sao khuôn đúng chưa đủ, năm nhuận, thứ tự ba cửa) chỉ xuất hiện trong exercise.explanation - khối thực hành thứ ba, nằm trong mục gập \"Học sâu hơn\", nên heading này trỏ tới nội dung phần lớn người học không thấy.",
+      "nguon": null,
+      "de_xuat": "Đưa cơ chế \"hình dạng vs ý nghĩa\" (31/04 khớp khuôn nhưng không có thật) vào một paragraph dưới heading đầu, và đổi heading thành mệnh đề lập luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Vì kiểm tra sau luôn tốn nhiều tiền hơn một lần gọi AI",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu của câu mở đầu (\"tất cả người gửi đều cố tình nhập sai\", \"tốn nhiều tiền hơn một lần gọi AI\") không phải sai lầm người học thật sự mắc, loại được ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, vd. \"Vì bảng tính sẽ tự sửa ngày sai khi lọc dữ liệu\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: in sai ở 7/12 dòng (090000033 OK, 0900-000-abc OK, ô trống \"sai dinh dang\", 29/02/2023, 31/04, 15/13, 29/02/1900 đều OK) - trượt đúng như mong đợi."
+    },
+    {
+      "where": "sections[9] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy bằng node: đầu ra trùng từng ký tự với expectedOutput (12 dòng)."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Số điện thoại phải đủ 10 chữ số, chỉ gồm số. — số cố định Việt Nam hiện là 11 chữ số (mã vùng 3 số từ 2017); cần xác nhận luật 10 số chỉ áp cho di động."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập JavaScript có mười hai đầu vào chọn đúng chỗ biên (29/02/1900, 31/04, tháng 13, chuỗi chỉ khoảng trắng) và mã khởi đầu trượt vì chỉ kiểm hình dạng - đúng ý bài.",
+  "giong_van": "Câu ngắn, tự nhiên, ẩn dụ bảo vệ ở cổng dễ hiểu, nhưng thân bài là chuỗi list → flow → aiLab với chỉ hai heading nên đọc như hướng dẫn thao tác hơn là lập luận."
+}

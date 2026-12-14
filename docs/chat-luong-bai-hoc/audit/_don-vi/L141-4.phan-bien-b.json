@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "du-an-tong-ket-mot-lan-ra-mat-tron-ven-co-ke-hoach-lui",
+    "where": "sections[7].nodes.bad_noplan.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Chỗ thiếu có thật: tôi đã đọc cả bài (paragraph sections[4], scenario, flow bước 4, quiz[2], keyTakeaways, summary). Không chỗ nào nói rằng quay lại bản cũ chỉ dừng lỗi chứ không sửa những bản ghi đã lưu sai, và cũng không nối kế hoạch lùi với bản sao lưu. Nhưng mức High là thổi phồng. Câu nằm ở 'where' (nhánh bad_noplan) không sai: nó dạy đúng điều bài muốn dạy, là thiếu người có quyền quyết định thì lỗi kéo dài. Bài không khẳng định rằng quay lại thì dữ liệu được khôi phục. Nhánh good gọi đây là 'lỗi nhỏ' và ghi 'nhóm sửa buổi tối', nên không loại trừ việc sửa dữ liệu. Với người mới, quay lại sớm vẫn là bước đầu đúng vì nó chặn thiệt hại lan thêm. Cấu trúc dữ liệu bị đổi là chuyện ngoài phạm vi một bài cho người không chuyên. Chỉ cần thêm một câu vào paragraph kế hoạch lùi, kiểu: 'quay lại bản cũ không sửa dữ liệu đã lưu sai trong lúc lỗi; kiểm tra và khôi phục từ sao lưu nếu cần'.",
+    "bang_chung": "Đã đọc toàn bộ lib/lessons-data/du-an-tong-ket-mot-lan-ra-mat-tron-ven-co-ke-hoach-lui.json. sections[4]: 'ai có quyền quyết định quay lại, quay lại bằng cách nào, và khi nào'. quiz[2].explanation: 'trả sản phẩm về trạng thái chạy được'. Không có câu nào về dữ liệu của khoảng lỗi. Phiên này không có nguồn web cho phần lập luận về rollback; đây là kiến thức nghề phổ biến."
+  },
+  {
+    "slug": "du-an-tong-ket-mot-lan-ra-mat-tron-ven-co-ke-hoach-lui",
+    "where": "sections[3].items[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Blog chính thức của Chromium xác nhận Chrome đã thay biểu tượng ổ khoá trên thanh địa chỉ bằng biểu tượng 'tune' từ Chrome 117. Vì vậy người học dùng Chrome, trình duyệt phổ biến nhất, sẽ không thấy ổ khoá ngay cả khi HTTPS chạy đúng. Họ có thể tưởng HTTPS hỏng, hoặc không có cách kiểm tra nào dùng được. Vế 'không cảnh báo' vẫn đúng. Tôi hạ xuống Medium thay vì High vì ba lẽ. Một nửa tiêu chí vẫn đúng. Hậu quả chỉ là người học bối rối khi tự kiểm, chứ không làm điểm quiz sai: quiz không hỏi về ổ khoá. Và Safari, Firefox có thể vẫn hiện ổ khoá: trang hỗ trợ Mozilla không tải được, lượt tìm kiếm đã hết, nên phiên này chưa xác minh được hai trình duyệt đó. Đề xuất viết tiêu chí không dựa vào biểu tượng: địa chỉ bắt đầu bằng https:// và không có cảnh báo 'Not secure'.",
+    "bang_chung": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html (nội dung lấy qua feed RSS của blog vì trang HTML không hiện thân bài): \"replacing the lock icon in Chrome's address bar with a new “tune” icon\"; \"scheduled to launch in Chrome 117\". Nguyên văn trong bài: sections[3].items[1] = 'HTTPS: trình duyệt hiện ổ khoá, không cảnh báo.'"
+  }
+]

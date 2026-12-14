@@ -1,0 +1,129 @@
+{
+  "slug": "case-dat-truoc-hay-tra-theo-dung",
+  "id": 1022,
+  "unit": "L040-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[9].caption",
+      "quote": "Đường ngang ở mức 38 máy là mức cam kết hợp lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy 'cam kết = mức tải thấp nhất' như quy tắc tối ưu mà không nói đó là mức an toàn chứ không phải mức rẻ nhất. Cơ chế thật là điểm hoà vốn: một máy đáng cam kết khi nó được dùng ít nhất (giá đặt trước / giá theo dùng) = 60% số tháng. Tính lại trên đúng dữ liệu bài tập: cam kết 41 máy tốn 429,2, rẻ hơn 437,6 ở mức 38 (41 máy được dùng 9/12 tháng ≥ 7,2). Người học áp quy tắc này sẽ cam kết thiếu một cách có hệ thống.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau formula giải thích điểm hoà vốn (tỷ lệ thời gian dùng ≥ giá đặt trước / giá theo dùng), và sửa caption: 38 là mức chắc chắn dùng hết; mức rẻ nhất trên dữ liệu này là 41, cao hơn mức đó thì máy thứ 42 chỉ được dùng 7/12 tháng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Bị ràng buộc vào một cấu hình máy chủ cụ thể suốt kỳ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: Standard Reserved Instances của AWS và commitment theo tài nguyên của GCP thật sự ràng buộc vào họ máy/vùng suốt kỳ. Người hiểu thực tế có thể bảo vệ phương án này như một chi phí ẩn; đáp án khoá chỉ thắng vì nó tổng quát hơn.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành một sai lầm rõ ràng hơn, hoặc nói trong explanation rằng ràng buộc cấu hình là một dạng của mất quyền đổi ý và có hình thức cam kết (Savings Plans) không ràng buộc cấu hình.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Cam kết thấp hơn mức bạn nghĩ, rồi tăng dần ở kỳ sau khi đã có dữ liệu.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai khối list đứng liền nhau (sections[6] liệt kê sai lầm, sections[7] liệt kê cách làm) không có paragraph hay heading nối, vi phạm luật hình dạng 1; người đọc không biết list thứ hai là lời giải cho list thứ nhất.",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph ngắn giữa hai list, hoặc thêm heading dạng mệnh đề như 'Cam kết ít rồi tăng dần rẻ hơn cam kết thừa'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.commonMistake",
+      "quote": "Cam kết theo mức tải hiện tại, gồm cả phần đỉnh chỉ tồn tại vài tháng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên câu với sections[6].items[0]; application.message cũng chép lại câu 'kẻ một đường ngang ở mức thấp nhất' của sections[2]. Sáu trường nhắc cùng một ý bằng cùng câu chữ.",
+      "nguon": null,
+      "de_xuat": "Viết lại summary.commonMistake và application theo góc khác, ví dụ hệ quả bằng số của việc cam kết theo đỉnh (648 so với 620 trong bài tập).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "cam_ket = max(tai)",
+      "loai": "quiz",
+      "vi_sao": "Bài tập qua được bằng đổi đúng một từ max thành min; quiz không có câu nào đọc mã hay dự đoán đầu ra dù bài có khối mã (chuẩn mục 5.1). Phần đánh giá chủ yếu hỏi lại định nghĩa trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Cho bài tập tìm mức cam kết rẻ nhất bằng vòng lặp qua các mức (lộ ra điểm hoà vốn 41), và thêm một câu quiz hỏi đoạn mã khởi đầu in ra tiết kiệm bao nhiêu (-28,0).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[1]",
+      "quote": "Mức giảm giá có đủ lớn để bù rủi ro của việc cam kết dài hạn không",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu này là một câu hỏi hợp lý mà chính bài cũng cân (giá rẻ đổi lấy mất quyền đổi ý); câu hỏi 'cân trước tiên' làm nó gần như đúng, chỉ thua về thứ tự.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một sai lầm rõ hơn, ví dụ cam kết theo mức tải tháng gần nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Phần dư được chuyển thành tín dụng dùng cho các dịch vụ khác",
+      "loai": "quiz",
+      "vi_sao": "Với Compute Savings Plans của AWS, cam kết theo số tiền mỗi giờ được tự áp sang Fargate/Lambda và họ máy khác, nên khi chuyển kiến trúc phần cam kết có thể vẫn được dùng. Bài nói theo đơn vị máy nên đáp án khoá vẫn đúng, nhưng nhiễu này không sai tuyệt đối với mọi hình thức cam kết.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong đề là cam kết theo số máy cố định, hoặc thêm một câu trong explanation về khác biệt giữa cam kết theo máy và theo số tiền.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Ba chỗ hay quyết sai",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có hai heading, và heading này là nhãn chứ không phải mệnh đề; đọc riêng các heading không ra được dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho đoạn so sánh và cho phần bài tập/biểu đồ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Trượt như mong đợi: cam kết 90 máy, có cam kết 648,0, tiết kiệm -28,0 (-5%)."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "In đúng expectedOutput (38 máy, 620,0, 437,6, 182,4 (29%)). Quét các mức 36-49: tối ưu là 41 máy với 429,2."
+    },
+    {
+      "where": "realWorldExample.description",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Tính lại: cam kết 30 máy + 60 máy theo dùng 3 tháng = 396 đơn vị, rẻ hơn theo dùng toàn bộ 540 và cam kết toàn bộ 648 - khẳng định đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nhà cung cấp hạ tầng nào cũng có cùng một lời đề nghị: cam kết dùng một hoặc ba năm, đổi lại giảm giá sâu. — kiểm các hình thức cam kết hiện hành (Reserved Instances, Savings Plans, Committed Use Discounts, Azure Reservations) ở 2026-11 vẫn có kỳ hạn 1 và 3 năm"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập, biểu đồ và tình huống dùng chung một bộ số nên người học thấy được tải nền, tải đỉnh và cái giá của việc cam kết theo đỉnh bằng con số.",
+  "giong_van": "Câu ngắn, tự nhiên, ít thuật ngữ tự chế; nhưng thân bài mỏng, hai list liền nhau và nhiều câu lặp nguyên văn giữa summary, application và thân bài."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "do-loi-ich-that-sau-ba-thang-gio-tiet-kiem-va-gio-sua-lai",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thứ tự trong ví dụ: biên bản, email, báo cáo tuần, thông báo; việc lỗ được nêu đích danh là 'thông báo' (việc thứ tư), nên 'ba việc đầu' = hai việc có lợi + việc hoà vốn. Hoà vốn nghĩa là giờ mới bằng giờ cũ (ròng = 0). keyTakeaways[3] và quiz[2] (đáp án khoá index 0) cùng giải thích của quiz[2] đều nói 'bằng hoặc vượt giờ cũ' thì loại/không có lợi. Thân bài không có chỗ nào ngoại lệ cho việc hoà vốn (chỉ có bước 4 'giữ, đổi cách hoặc bỏ' chung chung). Vậy ví dụ mâu thuẫn với quy tắc được chấm điểm. Hạ xuống Medium: đáp án quiz[2] vẫn nhất quán với keyTakeaways và giải thích, không chấm sai người học; lỗi nằm ở ví dụ minh hoạ, sửa bằng một chữ ('hai việc đầu' hoặc nói rõ đổi cách ở việc hoà vốn).",
+    "bang_chung": "realWorldExample: 'hai việc cho lợi ích rõ, một việc hoà vốn và một việc (thông báo...) lại mất thêm giờ. Phòng chỉ tiếp tục dùng AI ở ba việc đầu.' | keyTakeaways[3]: 'Việc có giờ mới bằng hoặc vượt giờ cũ thì không nên tiếp tục dùng AI cho nó.' | quiz[2] correct=0: 'Khi giờ kiểm và sửa cộng giờ nháp lớn hơn hoặc bằng giờ làm cũ'; explanation: 'nếu giờ mới bằng hoặc vượt giờ cũ thì không có lợi'."
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "quan-ly-khoa-ma-hoa",
+    "where": "sections[7].nodes.tach-kich-ban.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đúng về bản chất: nút 'o-on' dựng tình huống kẻ tấn công 'vào được máy chủ' rồi giải mã, và nhánh đúng đáp lại bằng kho khoá chuyên dụng, ngầm hứa rằng chiếm máy chủ ứng dụng sẽ không còn đọc được dữ liệu. Thực tế ứng dụng vẫn giữ quyền giải mã nên kẻ chiếm ứng dụng vẫn giải mã được (chỉ không xuất được khoá, và để lại dấu vết). Bài không nêu giới hạn này ở đâu, kể cả sơ đồ. Tuy vậy nguyên tắc chính của bài (tách kịch bản mất, bản sao lưu thất lạc) vẫn đúng và nhánh sao lưu thì KMS giải quyết thật, nên là thiếu sót cần bổ sung một câu chứ không phải sai lõi: hạ xuống Medium.",
+    "bang_chung": "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html - \"it may not be possible to fully protect the keys from an attacker who has fully compromised the application\""
+  },
+  {
+    "slug": "tiem-lenh",
+    "where": "sections[2].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài xếp câu lệnh gửi mô hình ngôn ngữ vào cùng họ (sections[2], realWorldExample) rồi kết rằng cách chữa tận gốc là không trộn dữ liệu vào câu lệnh, còn giới hạn quyền 'chỉ giảm thiệt hại'. Với LLM không có cơ chế tham số tương đương; NCSC và OWASP coi giới hạn quyền/duyệt bởi người là phòng thủ chính và nói chưa có cách ngăn tuyệt đối. Khẳng định 'cùng hình dạng' thì đúng, phần sai là cách chữa được khái quát sang LLM. LLM chỉ được nhắc lướt một mệnh đề, nên Medium thay vì High.",
+    "bang_chung": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection - \"there's a good chance prompt injection will never be properly mitigated in the same way\"; https://genai.owasp.org/llmrisk/llm01-prompt-injection/ - \"it is unclear if there are fool-proof methods of prevention\""
+  },
+  {
+    "slug": "kich-ban-chen-vao-trang",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đã đọc toàn bộ sections (lead, paragraph, conceptTable, callout, exercise, flow, scenario, closing): không khối nào nhắc chính sách nguồn nội dung. Nó chỉ có ở keyTakeaways[3] và lời giải quiz[2]. Nhưng keyTakeaways được hiển thị trên trang bài (components/LessonPageClient.tsx dòng 542-548 in toàn bộ) và nói đúng điều quiz hỏi ('lớp thứ hai, không thay được mã hoá đúng cách'), nên đáp án suy ra được; thiếu là phần cơ chế 'giới hạn kịch bản nào được chạy'. Lỗi có thật nhưng nhẹ.",
+    "bang_chung": "grep sections của lib/lessons-data/kich-ban-chen-vao-trang.json: không có 'nguồn nội dung'; keyTakeaways[3] = 'Chính sách nguồn nội dung là lớp thứ hai, không thay được mã hoá đúng cách.'"
+  },
+  {
+    "slug": "kich-ban-chen-vao-trang",
+    "where": "quiz[1].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "options[3] là mệnh đề đúng sự thật (trình duyệt không báo cho máy chủ mã nào đang chạy) và lặp gần nguyên ý whyItMatters 'xảy ra trong trình duyệt của họ nên nhật ký máy chủ không thấy gì', nên người đọc kỹ bài có cơ sở chọn nó. Đáp án đúng (phiên hợp lệ của nạn nhân) vẫn là câu tốt hơn, nên không phải khoá sai, nhưng có một nhiễu bảo vệ được. Phần lời buộc về options[0] thì yếu: bài dạy rằng yêu cầu do kịch bản gửi đi qua máy chủ và trông bình thường, nên options[0] sai trong khung bài. Medium.",
+    "bang_chung": "whyItMatters: 'nó xảy ra trong trình duyệt của họ nên nhật ký máy chủ không thấy gì' so với options[3]: 'trình duyệt không hề gửi thông tin về mã đang chạy ở trong trang'"
+  },
+  {
+    "slug": "kich-ban-chen-vao-trang",
+    "where": "sections[4].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "'Mặc định mã hoá đúng ngữ cảnh' quá khẳng định. Vue không chặn javascript: trong :href; React trước 19 chỉ cảnh báo; dữ liệu do máy chủ nhúng vào <script> nội tuyến cần một bộ mã hoá riêng mà khung không tự làm. Nút scenario 'context' còn nói khung làm việc đó mặc định cho cả ngữ cảnh JavaScript. Nhẹ đi phần nào vì nhãn callout nói 'phần lớn', còn conceptTable dặn tránh chèn vào đường dẫn/kịch bản và dùng danh sách cho phép, nên Medium.",
+    "bang_chung": "https://vuejs.org/guide/best-practices/security.html - \"potential security issue if the URL has not been 'sanitized'\" (javascript:); https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html - \"React 19 blocks javascript: URLs ... does not replace application-specific URL validation\""
+  },
+  {
+    "slug": "kich-ban-chen-vao-trang",
+    "where": "sections[4].text (callout); lặp lại ở sections[6].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng lỗi với mục trước (trùng lời buộc). Đã kiểm chứng: tài liệu bảo mật Vue nói :href với địa chỉ chưa làm sạch có thể chạy mã qua javascript:, còn OWASP ghi React 19 mới chặn và vẫn cần tự kiểm tra URL (chỉ cho phép http/https). Phần ngữ cảnh <script> thì OWASP cũng nói dữ liệu máy chủ nhúng vào script nội tuyến cần bộ mã hoá riêng cho cả chuỗi JavaScript lẫn thẻ script. Vậy người dùng Vue gắn địa chỉ người dùng nhập vào href là hở mà không hề 'cố tình đi vòng'. Sửa bằng cách thu hẹp câu về văn bản và thuộc tính, rồi thêm ý tự kiểm tra href/src.",
+    "bang_chung": "https://vuejs.org/guide/best-practices/security.html - \"Vue cannot help you guarantee that they lead to safe destinations\"; https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html - \"Allow-list http and HTTPS URLs only\""
+  }
+]

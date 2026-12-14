@@ -1,0 +1,116 @@
+{
+  "slug": "tieu-de-giat-gan-va-cau-noi-tang-ai-tang-nang-suat-gap-may-lan",
+  "id": 2402,
+  "unit": "L122-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "đó là con số duy nhất bạn nên tin",
+      "loai": "ky-thuat",
+      "vi_sao": "Một lần tự đo trên một tài liệu (scenario: 30 phút, một báo cáo) được dạy như con số đáng tin duy nhất mà không nói giới hạn: lần dùng đầu chậm vì làm quen, một tài liệu không đại diện cho mọi báo cáo, và người tự đo cũng có thiên kiến. Quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: đo trên vài việc điển hình, tính cả thời gian đọc lại và làm quen, và coi kết quả là ước lượng chứ không phải con số chắc.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Ba chỗ hay gặp: mốc so sánh không nói rõ, tài liệu thử là bản mẫu đẹp, và kết quả tính cả thời gian chạy của máy mà bỏ thời gian bạn đọc lại.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu thành một câu liệt kê, không giải thích vì sao nhà bán chọn mẫu đẹp hay vì sao bỏ thời gian đọc lại làm phóng đại con số; bài cũng không dạy quy đổi 'nhanh gấp ba' sang thời gian (60 phút → 20 phút) trong khi scenario đòi người học so 60 → 45 với lời hứa.",
+      "nguon": null,
+      "de_xuat": "Tách đoạn thành ba bước có ví dụ số: một bài đo cụ thể, cách mỗi điều kiện làm con số đẹp lên, và phép quy đổi 'gấp N lần' sang phút tiết kiệm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Quảng cáo ghi 'giảm 50% thời gian làm báo cáo'. Thiếu thông tin nào khiến con số khó tin nhất?",
+      "loai": "quiz",
+      "vi_sao": "Câu quiz đầu hỏi lại gần nguyên câu mở đầu ('Giảm một nửa thời gian làm báo cáo', đáp án 'so với cái gì, đo bằng cách nào'), nên không đo thêm điều gì.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu áp dụng mới, ví dụ cho một quảng cáo có đủ mốc nhưng đo trên tài liệu mẫu và hỏi điều kiện nào còn thiếu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Điều kiện bị giấu thường nằm ở đâu",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; flow, comparison, aiLab và scenario nối nhau không có heading nào, nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước comparison (ví dụ 'Bằng chứng khác lời hứa ở chỗ bạn kiểm được') và trước scenario.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Hỏi so với gì, đo thế nào, trên việc nào, và tự đo lại trên việc của bạn: đó là cách biến quảng cáo thành bằng chứng.",
+      "loai": "bien-tap",
+      "vi_sao": "Bộ ba 'so với gì, đo thế nào, trên việc nào' lặp ở openingOptions, explanation, diagram, flow, keyTakeaways[0], application và closing gần như cùng câu chữ; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm một góc nhìn (ví dụ: quảng cáo không cần nói dối để đánh lừa, chỉ cần im lặng về điều kiện).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Câu 'chỉ cần một cú bấm' là tốt nhất nên hiểu như thế nào?",
+      "loai": "bien-tap",
+      "vi_sao": "Câu hỏi lủng củng ('là tốt nhất nên hiểu'); ngoài ra ý 'phải chuẩn bị dữ liệu' trong đáp án không được dạy ở thân bài, chỉ có ý đọc lại kết quả.",
+      "nguon": null,
+      "de_xuat": "Viết 'Nên hiểu câu \"chỉ cần một cú bấm\" thế nào?' và thêm nửa câu về chuẩn bị dữ liệu vào sections[3].",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Nhanh gấp 10 lần chỉ đúng cho công ty lớn, còn công ty nhỏ thì nhanh gấp 5",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu là một con số bịa không ứng với sai lầm người học thật sự mắc, nên bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật, ví dụ 'Gấp 10 lần thì dù có phóng đại, thực tế chắc vẫn được gấp 3-4'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7].nodes.s2.text",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 60 - 45 = 15 phút (khớp 'khoảng 15 phút'); gấp ba sẽ là 60 → 20 phút, nên 'ít hơn quảng cáo' đúng."
+    },
+    {
+      "where": "sections[5].right.text",
+      "ket_qua": "khop",
+      "ghi_chu": "90 → 60 phút là giảm 33%; khối chỉ dùng làm mẫu bằng chứng, không gắn với lời hứa 'một nửa' nên không mâu thuẫn."
+    },
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có khối code/exercise; JSON hợp lệ."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Comparison 'lời hứa' đặt cạnh 'bằng chứng' với số liệu cụ thể và scenario báo sếp con số thật cho người học một khuôn mẫu dùng được ngay.",
+  "giong_van": "Câu ngắn, rõ, tiếng Việt tự nhiên; một câu hỏi quiz lủng củng và bộ ba câu hỏi lặp ở bảy trường."
+}

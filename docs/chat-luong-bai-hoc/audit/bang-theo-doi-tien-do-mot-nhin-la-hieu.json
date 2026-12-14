@@ -1,0 +1,122 @@
+{
+  "slug": "bang-theo-doi-tien-do-mot-nhin-la-hieu",
+  "id": 2050,
+  "unit": "L087-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 2
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4]",
+      "quote": "Tên việc, trạng thái, ngày hạn; bỏ họ tên và số liệu nhạy cảm",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi về việc nên gửi phần nào của bảng cho AI (bỏ họ tên, lương, chi phí vì rủi ro dữ liệu) nhưng không khối nào trong sections dạy chuyện này; chỉ có một ngoặc đơn \"(bỏ họ tên và số nhạy cảm)\" ở application.message, và bài dạy che thông tin nhạy cảm (che-thong-tin-nhay-cam-truoc-khi-dua-vao-cong-cu) nằm ở Chặng 44, sau bài này.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout \"Cẩn thận khi gộp\" hoặc vào list ở sections[6]: chỉ gửi tên việc, trạng thái, hạn; bỏ họ tên và số tiền vì chúng không giúp gộp mà tăng rủi ro khi dán vào công cụ ngoài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].items[2]",
+      "quote": "vàng khi trễ 1-3 ngày nhưng có cách xử lý; xanh còn lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Tiêu chí ví dụ không phủ hết các trường hợp: một việc trễ 2 ngày, chưa chặn ai nhưng KHÔNG có cách xử lý không đỏ (≤3 ngày, không chặn), không vàng (không có cách xử lý), nên rơi vào \"xanh còn lại\" - đúng loại việc cần cảnh báo lại được tô xanh. Bộ tiêu chí là thứ bài bảo người học chép về dùng.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành: đỏ khi trễ hơn 3 ngày, hoặc chặn việc khác, hoặc trễ mà chưa có cách xử lý; vàng khi trễ 1-3 ngày và đã có cách xử lý; xanh khi đúng hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.s2.choices[0].label",
+      "quote": "đổi hạng mục đó thành đỏ theo tiêu chí",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu chí màu viết cho từng việc (trễ bao nhiêu ngày, có chặn không), nhưng bảng tô màu cho hạng mục gộp nhiều việc. Bài không nói hạng mục lấy màu thế nào khi các việc con khác màu (ví dụ lấy màu xấu nhất), trong khi kịch bản dựa đúng vào quy tắc đó.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào list ở sections[6]: hạng mục mang màu của việc con tệ nhất, để một việc đỏ không bị bảy việc xanh che đi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Mỗi lần gộp, hãy đếm: số dòng gốc phải bằng tổng số dòng nằm trong các hạng mục.",
+      "loai": "su-pham",
+      "vi_sao": "Đếm tổng chỉ bắt được dòng bị rơi, không bắt được việc bị \"dồn hai việc khác nhau vào một dòng\" mà chính callout vừa nêu: việc bị gộp nhầm vẫn được đếm. Kịch bản s2 trộn hai lỗi (\"thiếu 2 dòng gốc\" và việc trễ 6 ngày \"bị dồn vào hạng mục xanh\") như thể phép đếm tìm ra cả hai.",
+      "nguon": null,
+      "de_xuat": "Tách hai bước kiểm: đếm để bắt dòng rơi; đối chiếu màu của từng việc con với màu hạng mục để bắt gộp nhầm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].title",
+      "quote": "Tiến độ kế hoạch và thực tế theo tuần",
+      "loai": "su-pham",
+      "vi_sao": "Biểu đồ kế hoạch-thực tế đứng dưới heading \"Vì sao 60 dòng không ai đọc\" nhưng không minh hoạ gì về độ dài bảng, gộp hạng mục hay tiêu chí màu - cơ chế của bài này; nó là nội dung của bài sau (nhận ra trễ sớm). Hình không phục vụ ý bài đang dạy.",
+      "nguon": null,
+      "de_xuat": "Thay bằng flow \"60 dòng → 10 hạng mục → màu theo tiêu chí → dòng đỏ kèm quyết định\" có detail từng bước, hoặc chuyển chart này sang bài sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].left.text",
+      "quote": "Đầy đủ, khó đọc. Không dòng nào nổi lên.",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[6]) và comparison (sections[7]) là hai khối liệt kê đứng liền nhau không có paragraph nối, vi phạm luật hình dạng 1.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa hai khối nói vì sao chia việc như vậy làm bảng ngắn lại mà không mất thông tin.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Màu không tiêu chí chỉ là cảm giác của người tô",
+      "loai": "su-pham",
+      "vi_sao": "Lý do cốt lõi của tiêu chí màu (cùng tình trạng ra cùng màu, ai tô cũng như nhau) chỉ xuất hiện trong lời giải quiz; thân bài chỉ nói \"quyết tiêu chí\" mà không giải thích vì sao, và ý \"ngưỡng thống nhất trước\" nằm trong feynman bị gập.",
+      "nguon": null,
+      "de_xuat": "Đưa một đoạn ngắn vào thân bài sau list: màu theo cảm giác dao động theo tâm trạng người tô, nên sếp không so được tuần này với tuần trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "Ba việc AI làm giúp bạn, ba việc bạn giữ",
+      "loai": "bien-tap",
+      "vi_sao": "Heading hứa \"ba việc AI làm\" nhưng list chỉ có một gạch đầu dòng cho AI; cả bài chỉ có hai heading nên đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, ví dụ \"AI gộp và gợi ý, bạn giữ tiêu chí và quyết định\", và thêm một heading cho phần kiểm sau khi gộp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính hai biểu thức tại rate min 5, max 20, mặc định 10 với x 0..8: không NaN/Infinity; Kế hoạch 0→100, Thực tế mặc định 0→80."
+    },
+    {
+      "where": "sections[9] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Duyệt đồ thị: mọi nút tới được từ s1, ba kết thúc, không vòng lặp."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Câu mở đầu và quiz bám sát một tình huống văn phòng thật, phương án nhiễu là những sai lầm người làm báo cáo hay mắc.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, nhưng thân bài mỏng (hai heading) và phần lý do nằm nhiều trong lời giải quiz hơn trong bài."
+}

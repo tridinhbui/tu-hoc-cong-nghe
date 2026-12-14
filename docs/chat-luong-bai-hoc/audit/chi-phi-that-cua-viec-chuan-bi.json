@@ -1,0 +1,146 @@
+{
+  "slug": "chi-phi-that-cua-viec-chuan-bi",
+  "id": 1745,
+  "unit": "L072-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 1, "T6": 2},
+  "total": 52.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì kết quả kiểm hầu như luôn tốt nên nó dần bị coi là một thủ tục hình thức",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (sections[2]) nêu đúng điều này là một trong ba đặc điểm đẩy việc kiểm xuống cuối hàng: \"kết quả gần như luôn là mọi thứ ổn. Ba đặc điểm ấy đưa nó xuống cuối hàng\", và aiLab cũng nói vậy. Nhiễu cũng đúng theo chính bài; lời giải còn bảo ba nhiễu \"làm việc kiểm khó hơn\", không khớp với phương án này.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một sai lầm thật, vd. \"Vì kiểm định kỳ tốn nhiều tiền hạ tầng hơn chi phí dựng\", và sửa lời giải cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba biện pháp không được kiểm có giá trị kỳ vọng thấp hơn một biện pháp được kiểm đều, dù trên giấy chúng phủ ba rủi ro thay vì một.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định vô điều kiện này sai theo chính công thức của bài. Với ví dụ của bài (biện pháp không kiểm chạy đúng 50%), ba biện pháp phủ ba rủi ro cùng cỡ 10 tỷ cho 3 × 10 × 0,5 = 15 tỷ, hơn 10 tỷ của một biện pháp chạy đúng 100%; theo biểu đồ của bài (10%/tháng) sau 6 tháng mỗi biện pháp còn 5,31 tỷ, ba biện pháp vẫn là 15,9 tỷ. Kết luận chỉ đúng khi xác suất chạy đúng dưới khoảng một phần ba. Cùng khẳng định nằm ở keyTakeaways[3] và application.secondary (\"chọn cái thứ nhất\").",
+      "nguon": null,
+      "de_xuat": "Nói điều kiện: \"một biện pháp được kiểm đều thường đáng hơn ba biện pháp không ai kiểm, vì xác suất chạy đúng của biện pháp không kiểm sau một thời gian thường thấp hơn nhiều so với ta tưởng - hãy nhân ra trước khi chọn\", và đưa phép so ấy vào thân bài.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Tự động hoá và đặt lịch, để nó không cần ai quyết định làm hay không",
+      "loai": "su-pham",
+      "vi_sao": "Tự động hoá việc kiểm - đáp án được khoá - không được dạy ở khối nào trong sections; nó chỉ có ở summary.action, practicePrompt và lời giải. Lời giải còn khẳng định đây là \"cách duy nhất\", trong khi diễn tập chuyển vùng dự phòng thường không tự động hoá hết được.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph hoặc callout có sẵn một câu: phép kiểm cần chạy theo lịch tự động để không phụ thuộc quyết định trong tuần bận; bỏ \"cách duy nhất\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Ba thứ kia đều đã có trong mọi đề xuất chuẩn.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Cần đưa thêm gì ngoài chi phí dựng?\" không giới hạn vào thứ hay bị quên; lời giải tự nhận ba nhiễu (chi phí vận hành, thiệt hại tránh được, so phương án thay thế) đều cần có - nhiễu cũng đúng. \"Chi phí vận hành và duy trì hạ tầng ... trong các năm tiếp theo\" còn gần trùng với \"khoản đều đặn\" của đáp án.",
+      "nguon": null,
+      "de_xuat": "Hỏi \"Khoản nào thường VẮNG trong đề xuất mà quyết định biện pháp có chạy vào ngày cần?\" và thay nhiễu chi phí vận hành bằng một khoản sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Cơ chế này giống hệt cơ chế đã nói ở bài một, chỉ khác là ở đây nó ăn mòn chính thứ được dựng ra để phòng bài một.",
+      "loai": "su-pham",
+      "vi_sao": "Bài 1 của chặng là \"Đặt định mức tài nguyên - giá của một cam kết dài hạn\" (dinh-muc-tai-nguyen-va-gia-cua-mot-cam-ket), nói về chiết khấu cam kết; nó không có cơ chế \"bị đẩy xuống cuối hàng\" và không phải rủi ro để \"phòng\". Tham chiếu sai, người học không nối được.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu này hoặc nối với bài thật có cơ chế tương tự (bài 4: lớp bảo vệ âm thầm làm hành vi trôi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].equation",
+      "quote": "Thiệt hại chặn được × Xác suất nó hoạt động đúng vào ngày cần",
+      "loai": "ky-thuat",
+      "vi_sao": "Gọi là \"Giá trị thật\" nhưng công thức bỏ xác suất sự kiện xảy ra và chi phí của biện pháp, nên không dùng được để so các biện pháp cho những rủi ro khác nhau - đúng việc quiz[4] làm khi gạt phương án \"rủi ro có tần suất cao nhất\". Không có câu nào báo đây là mô hình rút gọn.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ đây là thiệt hại chặn được TÍNH KHI sự cố xảy ra, hoặc thêm vế xác suất sự kiện; nói giới hạn trong explanation của formula.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Đưa nó vào kế hoạch quý với người phụ trách và thời hạn cụ thể được ghi rõ",
+      "loai": "quiz",
+      "vi_sao": "Có người phụ trách và thời hạn là cách giữ việc kiểm thật sự hiệu quả, và aiLab của bài coi \"không có lịch cố định\" là lỗi; nhiễu \"Gộp việc kiểm vào quy trình phát hành\" cũng tự động, không cần ai quyết định. Lời giải chỉ bác chung chung, nên hai nhiễu bảo vệ được.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Nhắc đội trong buổi họp đầu quý\" hoặc \"Chỉ kiểm khi có sự cố gần đó\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Các biện pháp dành cho những rủi ro có tần suất cao nhất trong danh mục hiện có",
+      "loai": "quiz",
+      "vi_sao": "Ưu tiên theo tần suất (và mức tác động) là cách xếp ưu tiên hợp lệ; lời giải không bác phương án này, chỉ bác \"nhiều biện pháp\".",
+      "nguon": null,
+      "de_xuat": "Thay bằng một sai lầm thật hoặc thêm câu bác vào lời giải.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Chuyển đổi dự phòng chưa từng chạy",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ \"thực tế\" là giai thoại không tên, không ghi là minh hoạ; có nhiều trường hợp công khai cùng hình dạng (sao lưu chưa từng khôi phục thử) có thể dẫn nguồn.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ là tình huống minh hoạ, hoặc thay bằng một postmortem công khai có nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Việc kiểm bị cắt đầu tiên vì nó không có ai đang chờ kết quả",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading (\"Khoản không ai đòi\") cho cả nội dung; cùng một ý \"không ai chờ, bị cắt khi bận, hỏng vào ngày cần\" lặp ở whyItMatters, explanation, diagram, sections[2], quiz[0], keyTakeaways và summary.commonMistake.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề trước formula và callout (vd. \"Giá trị thật có một vế không ai ghi\", \"Kiểm rằng nó tồn tại không phải là kiểm\") và viết lại các trường sau để thêm góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "và nó thường là vế nhỏ nhất",
+      "loai": "bien-tap",
+      "vi_sao": "So một xác suất với một số tiền là \"vế nhỏ nhất\" không có nghĩa.",
+      "nguon": null,
+      "de_xuat": "\"và nó thường thấp hơn nhiều so với người đề xuất ngầm giả định\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[3] formula.example", "ket_qua": "khop", "ghi_chu": "10 tỷ × 0,5 = 5 tỷ, đúng."},
+    {"where": "sections[6] chart.series", "ket_qua": "khop", "ghi_chu": "Tính bằng lib/lesson-blocks/expr.js: mặc định tháng 0/3/6/12 = 10/7,29/5,31/2,82 tỷ; không NaN/Infinity ở biên tham số."},
+    {"where": "quiz[4].explanation", "ket_qua": "lech", "ghi_chu": "Tính lại: 3 × 10 tỷ × 0,5 = 15 tỷ > 10 tỷ × 1; khẳng định chỉ đúng khi xác suất chạy đúng < 1/3."}
+  ],
+  "cau_can_tra_nguon": [
+    "Vế xác suất hoạt động đúng hầu như không bao giờ xuất hiện trong đề xuất nào — có khảo sát/nguồn nào ủng hộ khẳng định thực nghiệm này không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "trung-binh-vo-dung-voi-su-kien-hiem", "noi_dung": "Bài 2 của chặng dạy \"Trên ngưỡng không phục hồi được, phép so chi phí với lợi ích ngừng áp dụng\" và cảnh báo quyết định theo kỳ vọng; bài này lại chọn giữa một biện pháp kiểm đều và ba biện pháp không kiểm bằng \"giá trị kỳ vọng\", không nhắc tới mức tệ nhất."},
+    {"slug": "dinh-muc-tai-nguyen-va-gia-cua-mot-cam-ket", "noi_dung": "sections[2] tham chiếu \"cơ chế đã nói ở bài một\", nhưng bài 1 của chặng nói về chiết khấu cam kết dài hạn, không có cơ chế đó."}
+  ],
+  "diem_manh": "Ý \"kiểm rằng nó tồn tại không phải là kiểm\" được dạy sắc và có aiLab soi lỗi trên một báo cáo sao lưu rất giống việc thật.",
+  "giong_van": "Câu ngắn, rõ, giọng đồng nghiệp, nhưng chỉ một heading và một ý được nhắc lại ở gần như mọi trường."
+}

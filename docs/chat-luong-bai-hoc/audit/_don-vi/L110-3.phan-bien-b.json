@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "kiem-so-lieu-trong-cau-tra-loi-voi-bang-goc",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Lỗi có thật: 1 tỷ = 1.000 triệu nên 3,2 tỷ / 3,2 triệu = 1.000 lần, không phải ba nghìn. Cùng bài, practicePrompt.explanation viết đúng '120 nghìn và 120 triệu cách nhau 1.000 lần', nên bài tự mâu thuẫn ngay trong kỹ năng nó dạy (kiểm đơn vị). Hạ từ Critical xuống High: đáp án được khoá (index 3) vẫn đúng, không chấm sai người học; lỗi nằm ở lời giải người học đọc sau khi trả lời.",
+    "bang_chung": "python3: 3.2e9/3.2e6 = 1000.0. quiz[0].explanation: '3,2 tỷ và 3,2 triệu khác nhau ba nghìn lần'; practicePrompt.explanation: '120 nghìn và 120 triệu cách nhau 1.000 lần'."
+  },
+  {
+    "slug": "tai-lieu-scan-anh-chup-va-pdf-xau-doc-duoc-den-dau",
+    "where": "keyTakeaways[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đọc cả bài: không chỗ nào phân biệt PDF sinh từ phần mềm với bản scan đã có lớp chữ OCR. sections[6] đặt 'File PDF có chữ chọn được' đối lập với 'Ảnh chụp hoặc bản scan' và giải thích 'Chữ đã là văn bản, ít bước đoán hơn'; quiz[1] lấy lý do 'vì chữ đã là văn bản, còn B phải nhận dạng từ ảnh'; diagram[0] bảo tải bản scan rồi 'kiểm xem chữ có chọn được không' mà không nói kết quả có nghĩa gì. Với PDF scan có lớp OCR, chữ chọn được chính là kết quả nhận dạng và mang đúng lỗi 3/8, phẩy/chấm mà bài cảnh báo, nên lý do bài đưa ra sai cho loại này. Chỉ sections[4] (flow) có ý gần đúng: 'Có file PDF gốc thì dùng file đó'. Hạ xuống Medium: các câu đều có rào ('ít rủi ro hơn', 'thường'), đáp án quiz[1] vẫn là phương án tốt nhất trong bốn, và bài vẫn bảo nhìn lại ảnh gốc ở con số quan trọng. Lỗi là thiếu một sắc thái, không phải dạy sai hẳn.",
+    "bang_chung": "https://ocrmypdf.readthedocs.io/en/latest/introduction.html: 'adds text \"layers\" to images in PDFs, making scanned image PDFs searchable'; 'Poor quality scans can result in subpar OCR quality.'"
+  }
+]

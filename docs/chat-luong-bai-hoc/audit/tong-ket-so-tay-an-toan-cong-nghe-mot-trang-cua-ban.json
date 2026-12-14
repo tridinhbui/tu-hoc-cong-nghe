@@ -1,0 +1,106 @@
+{
+  "slug": "tong-ket-so-tay-an-toan-cong-nghe-mot-trang-cua-ban",
+  "id": 2739,
+  "unit": "L155-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Tài khoản: những tài khoản quan trọng nhất và nơi cất mật khẩu, không ghi mật khẩu.",
+      "loai": "su-pham",
+      "vi_sao": "Sáu mục không có chỗ ghi nơi cất mã dự phòng của xác thực hai lớp, trong khi bài 13 của chặng (xac-thuc-hai-lop-vi-sao-biet-mat-khau-van-chua-du) dạy rằng mất điện thoại mà không có mã dự phòng có thể bị khoá ngoài tài khoản nhiều ngày - và realWorldExample của chính bài này là mất điện thoại. Sổ tay tổng kết bỏ sót đúng thứ cần nhất trong tình huống nó minh hoạ; flow chỉ nói 'không ghi... mã khôi phục' mà không nói ghi nơi cất chúng.",
+      "nguon": null,
+      "de_xuat": "Thêm vào mục Tài khoản: 'nơi cất mã dự phòng của xác thực hai lớp (không ghi chính mã)', và nhắc lại trong flow bước 'Bỏ thông tin nhạy cảm'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Nơi tìm được cả khi máy hỏng, ví dụ bản in hoặc trên điện thoại",
+      "loai": "ky-thuat",
+      "vi_sao": "Chữ 'hoặc' cho phép cất sổ tay chỉ trên điện thoại, trong khi realWorldExample là mất điện thoại khi đi công tác - lúc đó bản trên điện thoại cũng mất. Lý lẽ 'không chỉ nằm trên chiếc máy có thể hỏng' áp dụng y hệt cho điện thoại; bài sao lưu cùng chặng dạy không để mọi bản ở một chỗ. Lặp lại ở sections[5].steps[4].detail và application.secondary.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'ít nhất hai nơi, ví dụ một bản in trong túi và một bản trên điện thoại', sửa tương ứng ở flow và application.secondary.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].responses[1]",
+      "quote": "(AI lan sang những việc một trang sổ tay cá nhân không cần.)",
+      "loai": "su-pham",
+      "vi_sao": "AiLabBlock chọn phản hồi đầu tiên mà mọi requires đều tốt, nên phản hồi này hiện cho mọi tổ hợp có 'input' tốt - kể cả khi người học chọn 'Viết lại cả sổ tay', mà feedback của lựa chọn đó nói AI sẽ bịa thông tin. Ngược lại, chọn 'input' kém (dán cả mật khẩu) cùng task và limit tốt rơi vào phản hồi mặc định giải thích 'vì bạn đã nhờ nó viết hộ thay vì rà chỗ thiếu' - chẩn đoán sai lựa chọn người học đã làm. Phản hồi không dạy đúng hệ quả của từng phần.",
+      "nguon": null,
+      "de_xuat": "Thêm phản hồi requires [input, task] (đúng việc nhưng lan man vì thiếu giới hạn) và [input, limit]; viết lại phản hồi mặc định để không gán lỗi 'nhờ viết hộ' cho mọi prompt kém.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].nodes.s2.choices[0].label",
+      "quote": "Gửi cho người gọi điện tự xưng là IT cả mã và mật khẩu cho nhanh",
+      "loai": "su-pham",
+      "vi_sao": "Cảnh s2 không hề có ai gọi tới - nó chỉ nói 'IT cần xác minh bạn là ai' - nên 'người gọi điện tự xưng là IT' xuất hiện từ hư không trong lựa chọn. Bài học về lừa đảo giả danh IT (gọi lại theo số đã lưu) bị nén vào nhãn lựa chọn và kết thúc, thân bài không dạy; 'mã' cũng mơ hồ (mã trên màn hình? mã xác thực?).",
+      "nguon": null,
+      "de_xuat": "Viết vào s2: 'Điện thoại bạn reo, một người tự xưng IT nói đã thấy sự cố và xin mã xác minh vừa gửi tới máy bạn.' rồi mới đưa hai lựa chọn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Sáu mục đủ cho một trang",
+      "loai": "su-pham",
+      "vi_sao": "Đây là heading duy nhất của bài; thân bài nhìn thấy được chỉ là một list sáu mục rồi tới khối thực hành. Không có đoạn nào giải thích vì sao mỗi mục có mặt (vì sao ghi 'ai quản lý máy', vì sao ghi 'lần sao lưu gần nhất'), còn phép so sánh thẻ tủ lạnh và dòng 'Điều không ghi' nằm trong feynman bị gập ở 'Học sâu hơn'. Bài là liệt kê, cơ chế 'vì sao một trang ngắn giúp lúc hoảng' chỉ được nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề ('Mỗi mục trả lời một câu bạn sẽ hỏi lúc sự cố') và một paragraph nối mỗi mục với bài của chặng đã dạy nó; đưa ý 'Điều không ghi' ra thân bài.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Bạn nhờ AI rà trang sổ tay xem thiếu mục nào. Điều nào hợp lý nhất?",
+      "loai": "quiz",
+      "vi_sao": "Gần như trùng câu practicePrompt ('Chú nên đưa gì cho AI?') và trùng phần 'input' của aiLab: cùng một đáp án (đưa cấu trúc, bỏ thông tin nhạy cảm) được hỏi ba lần, trong khi bài không có câu nào hỏi chẩn đoán/áp dụng cho các mục Sao lưu, Mạng hay Máy.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[3] bằng một câu áp dụng khác, ví dụ: đọc một trang sổ tay mẫu và chỉ ra mục nào sẽ vô dụng khi mất điện thoại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "biến bốn tuần học rời rạc thành thứ dùng được lúc cần",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters, lead, summary.keyIdea, keyTakeaways và closing lặp cùng ý ('bốn tuần học rời rạc', 'AI chỉ ra chỗ thiếu', 'một trang, cất nơi tìm được') gần như nguyên câu; closing[0] chép lại keyTakeaways[0] và [2] mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Để closing thêm một góc mới, ví dụ hẹn lịch xem lại sổ tay khi đổi máy/đổi việc, và bỏ câu 'bốn tuần học rời rạc' ở một trong hai trường đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Có, nhưng viết bằng chữ nhỏ để người khác khó đọc",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần vô nghĩa, bị loại ngay; tương tự quiz[2].options[3] 'Vì IT chỉ nhận yêu cầu trong mười phút đầu của mỗi sự cố' và openingOptions[3]. Ngoài ra quiz[2] có ba nhiễu mở đầu bằng 'Vì' còn đáp án đúng thì không - một dấu hiệu hình thức.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Có, nếu sổ tay chỉ lưu trong máy có mật khẩu đăng nhập'; viết đáp án quiz[2] cùng dạng 'Vì ...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code/exercise hay mã trong question; đã đọc cấu trúc aiLab (đối chiếu luật chọn phản hồi trong components/lesson-blocks/AiLabBlock.tsx) và scenario (mọi nhánh tới ending, có ending good, không vòng lặp)."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Gom được nội dung bốn phần của chặng vào một sản phẩm cụ thể, với ranh giới riêng tư rõ (ghi nơi cất, không ghi mật khẩu; đưa AI cấu trúc, không đưa dữ liệu) được luyện qua aiLab và scenario.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví von thẻ dán tủ lạnh dễ hiểu; nhưng thân bài chỉ có một heading nhãn và một list, ý chính lặp nguyên câu qua năm trường."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "ai-doan-nguyen-nhan-sai-nhung-noi-rat-tu-tin",
+    "where": "sections[7].nodes.s2.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Giả thuyết của AI là 'tường lửa công ty chặn kết nối'. Đồng nghiệp cùng công ty, bật tường lửa bình thường, cũng lỗi y hệt: đó đúng là kết quả giả thuyết dự đoán, nên phép thử không phân biệt được đúng/sai. 'Chạy được công cụ khác' cũng không loại gì, vì tường lửa có thể chỉ chặn một địa chỉ. Vậy mà nhánh good thưởng việc 'loại giả thuyết tường lửa', còn bad2 gọi đó là 'giả thuyết đã có bằng chứng ngược'. Điều này mâu thuẫn trực tiếp với chính bước 3 của khối flow sections[6]: phép thử phải cho 'kết quả sẽ khác nhau tuỳ giả thuyết đúng hay sai'. Phép thử phân biệt được sẽ là chạy cùng công cụ ngoài mạng công ty hoặc trên máy không có tường lửa đó. Bài dạy đúng kỹ năng lõi bằng một ví dụ mẫu làm sai kỹ năng ấy, nên giữ mức High.",
+    "bang_chung": "lib/lessons-data/ai-doan-nguyen-nhan-sai-nhung-noi-rat-tu-tin.json: s1 'Lỗi do tường lửa công ty chặn kết nối'; s2 'Đồng nghiệp ... cũng gặp lỗi y hệt, dù máy của họ bật tường lửa'; good 'Ghi lại, loại giả thuyết tường lửa'; bad2 'giả thuyết đã có bằng chứng ngược'; sections[6] flow step 3 'kết quả sẽ khác nhau tuỳ giả thuyết đúng hay sai'."
+  },
+  {
+    "slug": "ai-doan-nguyen-nhan-sai-nhung-noi-rat-tu-tin",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Trong lessons-data, correct = 3 (câu máy chủ quá tải là phương án cuối), nên ba phương án kia nằm TRƯỚC nó và 'Ba câu sau' chỉ sai vị trí. Ngay cả ở thứ tự gốc (lib/ai-work-lessons/s58-b.ts, correct = 1) cụm này cũng đã không khớp, vì index 0 là một câu trích đứng trước đáp án. Ý định rõ ràng là 'ba câu còn lại'. Tuy vậy, câu thứ hai của lời giải gọi đáp án theo nội dung ('Câu về máy chủ quá tải lúc 9 giờ'), nên người học vẫn hiểu đúng. Tác hại chỉ là câu chữ gây khựng: lỗi có thật nhưng nhẹ, không phải High.",
+    "bang_chung": "lessons-data quiz[0]: options[3] = 'Nguyên nhân là do máy chủ quá tải lúc 9 giờ sáng.', correct: 3; s58-b.ts dòng 676-680: options[1] là câu đó, correct: 1."
+  }
+]

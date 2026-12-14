@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "doi-ten-mon-dich-sang-tieng-anh",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã thử bác bỏ bằng cách đọc câu theo nghĩa 'không phải trứng sống khuấy lẫn vào cà phê' (tức nói về hình thức món chứ không nói về độ chín). Đọc theo nghĩa nào thì câu vẫn phủ nhận vế 'trứng sống'. Practice prompt của chính bài cũng đọc theo nghĩa đó: lời giải gọi việc khách 'sợ mùi trứng sống' là đoán sai. Theo Wikipedia, cách làm là đánh lòng đỏ rồi chỉ hâm nhẹ cách thuỷ, không đun để khỏi vón. Lòng đỏ bắt đầu đông ở khoảng 65-70°C, còn USDA khuyên nấu món trứng tới 71°C (160°F). Lớp kem không vón tức là chưa tới mức chín theo chuẩn an toàn thực phẩm, nên ý ngầm 'khách không cần lo trứng sống' là sai. Tôi hạ mức xuống Medium vì bài không bảo người học ghi 'đã nấu chín' lên menu, và chú thích bài đề xuất ('whipped egg yolk cream') vẫn đúng sự thật. Sai ở đây là hàm ý trấn an trong một bài lấy chủ đề chính là không làm khách hiểu nhầm nguyên liệu.",
+    "bang_chung": "https://en.wikipedia.org/wiki/Egg_coffee: lòng đỏ đánh với sữa đặc, đường, «then gently heated via a water bath», không đun để tránh vón; bài này không dùng chữ 'cooked'. Phép suy: lòng đỏ đông ~65-70°C < 71°C (ngưỡng USDA cho món trứng), nên lớp kem không vón thì chưa chín theo chuẩn an toàn. Chưa tìm thêm được nguồn khác vì đã hết lượt tìm kiếm web."
+  },
+  {
+    "slug": "doi-ten-mon-dich-sang-tieng-anh",
+    "where": "practicePrompt.options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án được khoá vẫn là phương án tốt nhất trong bốn phương án: ba phương án còn lại sai rõ ('không vấn đề gì', 'coffee omelette', bỏ món). Chú thích 'whipped egg yolk cream' cũng đúng sự thật. Lỗi nằm ở tiền đề: phương án và lời giải ('họ có thể sợ mùi trứng sống') coi nỗi lo trứng sống là một hiểu nhầm cần xoá, trong khi lòng đỏ chỉ được hâm nhẹ, chưa chín. Câu hỏi không bị khoá sai đáp án, người học không bị chấm sai. Thiệt hại chỉ là củng cố hàm ý đã nêu ở sections[3], nên tôi hạ xuống Low. Lời buộc 'giấu thông tin' bị thổi phồng: chú thích có nêu rõ thành phần lòng đỏ trứng.",
+    "bang_chung": "lessons-data/doi-ten-mon-dich-sang-tieng-anh.json practicePrompt: correct=0, explanation «họ có thể sợ mùi trứng sống hoặc không biết lớp kem đánh bông». Wikipedia Egg_coffee: yolks «gently heated via a water bath»."
+  },
+  {
+    "slug": "mini-du-an-menu-mot-trang",
+    "where": "quiz[1].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án này không phải 'liệt kê những chất bếp đã xác nhận'. Nó là 'liệt kê ĐẦY ĐỦ MỌI chất gây dị ứng ... CHO KHÁCH YÊN TÂM', tức một lời bảo đảm danh sách là trọn vẹn. Bài 2083 bác đúng kiểu lời này: phương án nhãn «allergy-friendly» 'cho khách yên tâm' bị chấm sai vì là 'lời cam kết chưa được kiểm'. Bài 2083 dạy ghi chất đã biết KÈM câu dẫn khách hỏi nhân viên («Contains fish sauce. Ask staff about allergies»), khớp với đáp án được khoá ('Nhắc khách hỏi nhân viên, không tự cam kết món không chứa gì'), nên hai bài không mâu thuẫn. Câu đầu của lời giải ('Bạn không đảm bảo được bếp tránh nhiễm chéo, nên đừng cam kết bằng chữ') đã nói đúng lý do thật mà người audit cho là bị bỏ sót. Chỗ yếu còn lại có thật nhưng nhỏ: câu bác thứ hai ('đòi hỏi kiểm từng nguyên liệu phụ và dễ sót') nghe như chê việc này tốn công hơn là chỉ ra nó sai. Nên viết lại câu đó, nhưng câu hỏi vẫn không khoá sai và không mâu thuẫn với bài 2083.",
+    "bang_chung": "mini-du-an-menu-mot-trang.json sections[6]: «chỉ ghi «hỏi nhân viên» hoặc những gì bếp xác nhận». doi-ten-mon-dich-sang-tieng-anh.json (id 2083) aiLab: «allergy-friendly» cho khách yên tâm -> «lời cam kết chưa được kiểm». Lời giải quiz[1]: «Bạn không đảm bảo được bếp tránh nhiễm chéo, nên đừng cam kết bằng chữ»."
+  },
+  {
+    "slug": "doi-ten-mon-dich-sang-tieng-anh",
+    "where": "sections[3].text (liên quan: practicePrompt.options[0], practicePrompt.explanation)",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Mục này trùng mục 1, nên giữ cùng kết luận. Lòng đỏ chỉ được hâm nhẹ cách thuỷ, không nấu tới mức chín, nên câu phủ nhận 'trứng sống' và lời giải trấn an khách là sai về an toàn thực phẩm. Phần người audit thừa nhận bài nói đúng (đây là lớp kem phủ lên trên, không phải trứng khuấy lẫn vào cà phê) cũng là ý chính bài muốn dạy. Tôi chưa mở được nguồn tarasmulticulturaltable/kvalifood/Michelin mà người audit dẫn, nên không dựa vào chúng. Kết luận chỉ dựa trên Wikipedia cộng ngưỡng nhiệt độ. Mức Medium thay vì High, vì bài không hướng dẫn ghi 'đã nấu chín' lên menu.",
+    "bang_chung": "https://en.wikipedia.org/wiki/Egg_coffee: «then gently heated via a water bath»; không đun trực tiếp vì sẽ vón. Lòng đỏ đông ~65-70°C, thấp hơn ngưỡng 71°C của USDA."
+  }
+]

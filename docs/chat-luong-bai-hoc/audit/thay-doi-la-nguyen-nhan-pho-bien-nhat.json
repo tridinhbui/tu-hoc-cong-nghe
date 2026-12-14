@@ -1,0 +1,135 @@
+{
+  "slug": "thay-doi-la-nguyen-nhan-pho-bien-nhat",
+  "id": 177,
+  "unit": "L012-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ ba và thứ tư đều đúng nhưng chúng là hai trường hợp cụ thể nằm trong danh sách của lựa chọn đầu.",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải tự nhận hai phương án nhiễu đều đúng trong khi câu hỏi ('Nên tìm ở đâu?') không giới hạn - nhiễu cũng đúng. Hơn nữa khẳng định sai một nửa: 'mức tải, lưu lượng người dùng tăng' không nằm trong danh sách của phương án đúng (chứng chỉ, dữ liệu, nhà cung cấp), và cũng không có trong phân loại năm loại thay đổi của bài.",
+      "nguon": null,
+      "de_xuat": "Thay hai phương án đó bằng sai lầm thật (vd. 'Ở bản phát hành mã gần nhất, dù đã ba ngày'), hoặc đưa lưu lượng vào phân loại thay đổi của bài; gọi phương án theo nội dung thay vì 'thứ ba/thứ tư/đầu'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba lựa chọn kia đều là hệ quả có thật nhưng chúng gián tiếp hơn.",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận ba phương án nhiễu là hệ quả có thật cho câu hỏi 'Vì sao giảm số lần thay đổi KHÔNG phải cách giảm sự cố?' - không có chữ 'chủ yếu/trực tiếp nhất' nào giới hạn, nên người hiểu bài bảo vệ được chúng (vd. đội ít phát hành thì quy trình phát hành hỏng khi cần dùng gấp là điều DORA ghi nhận). Nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm giới hạn 'lý do trực tiếp nhất' vào câu hỏi, hoặc thay nhiễu bằng sai lầm thật (vd. 'Vì thay đổi ít thì kiểm thử ít nên lỗi nhiều hơn').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].steps[4].detail",
+      "quote": "danh sách trống nghĩa là có thay đổi chưa được ghi lại",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá khẳng định: 'Một hệ thống không tự nhiên hỏng' và 'danh sách trống nghĩa là có thay đổi chưa được ghi lại' bỏ qua hỏng phần cứng (ổ đĩa, máy chết), tăng tải đột biến, rò rỉ bộ nhớ tích tụ theo thời gian chạy, và lỗi tiềm ẩn bị kích hoạt bởi đầu vào hiếm - không thứ nào nằm trong năm loại thay đổi của bài. Người học có thể mất thời gian đi tìm một 'thay đổi' không tồn tại.",
+      "nguon": null,
+      "de_xuat": "Nói giới hạn: 'vừa có gì đổi' là câu hỏi đầu tiên vì nó thường đúng nhất, không phải duy nhất; thêm tải và hỏng phần cứng vào danh sách, hoặc nói rõ đó là ngoại lệ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Ba biện pháp đó giảm cả xác suất lẫn HẬU QUẢ, còn kiểm thử và rà soát chỉ giảm xác suất",
+      "loai": "su-pham",
+      "vi_sao": "'Ba biện pháp đó' không có tiền ngữ trong closing; đối chiếu kiểm thử/rà soát với 'làm thay đổi an toàn hơn' - nội dung quiz[4] dùng để phân biệt phương án - chỉ có ở closing và lời giải quiz, thân bài chỉ liệt kê 'nhỏ hơn, quay lại được, có cờ tính năng' mà không giải thích cái nào giảm hậu quả thế nào.",
+      "nguon": null,
+      "de_xuat": "Chuyển ý kiểm thử/rà soát giảm xác suất còn thay đổi nhỏ/quay lại được/cờ tính năng giảm hậu quả vào sections[8] và giải thích từng cái; closing nhắc lại bằng góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Mã: bản phát hành gần nhất. Đây là loại ai cũng nghĩ tới.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai khối liệt kê liền nhau (list sections[4] rồi comparison sections[5]) không có đoạn nối; comparison còn nói 'Bốn loại còn lại - những thứ không ai gọi là thay đổi', trong khi cấu hình là thay đổi có chủ đích (quiz[0] chính bài xếp cấu hình vào thay đổi CÓ CHỦ ĐÍCH).",
+      "nguon": null,
+      "de_xuat": "Chèn một paragraph giữa hai khối; sửa comparison thành 'Ba loại không do đội thực hiện (dữ liệu, nhà cung cấp, thời gian) - và cấu hình, loại đội làm nhưng ít khi ghi lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một hệ thống không tự nhiên hỏng. Nếu nó chạy ổn suốt hai năm với cùng mã và cùng cấu hình thì cái vừa đổi là ứng viên số một",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp nguyên văn với explanation câu mở đầu; ý 'rút ngắn điều tra hơn bất kỳ công cụ nào' lặp ở whyItMatters, lead, summary.keyIdea, keyTakeaways[2]. Heading là nhãn ('Câu hỏi đó', 'Thay đổi gồm những gì', 'Hệ quả về cách giảm sự cố').",
+      "nguon": null,
+      "de_xuat": "Viết lại các trường sau để thêm góc nhìn; heading thành mệnh đề.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[2]",
+      "quote": "Dữ liệu: một bảng vượt ngưỡng khiến truy vấn đổi kế hoạch thực thi.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế đổi kế hoạch thực thi chỉ được nêu, không giải thích (bộ tối ưu dựa vào thống kê bảng, vượt ngưỡng thì chọn quét toàn bảng/đổi kiểu join); quiz[1] hỏi đúng ý này. Thuật ngữ 'kế hoạch thực thi' (query plan), 'cờ tính năng' (feature flag), 'điểm truy cập' (endpoint) không kèm từ gốc.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu giải thích cơ chế và ghi từ gốc lần đầu xuất hiện.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].nodes.changes.text",
+      "quote": "chứng chỉ của dịch vụ xác thực sắp hết hạn",
+      "loai": "bien-tap",
+      "vi_sao": "Tình huống nói chứng chỉ 'sắp hết hạn' rồi nút 'vendor' và 'cert' nói nó đã hết hạn lúc 8 giờ 58 - thông tin không nhất quán, và người chơi được chấm 'bad' vì không đoán ra điều tình huống mô tả sai.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'chứng chỉ của dịch vụ xác thực có ngày hết hạn là hôm nay'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "Hệ thống chạy ổn hai năm và hỏng hôm nay. Nên tìm nguyên nhân ở đâu trước?",
+      "loai": "quiz",
+      "vi_sao": "explanation viết 'nó nằm trong lựa chọn đầu' (tham chiếu vị trí ở câu mở đầu - không bị đảo nên vẫn đúng) và tự thừa nhận phương án 'chỉ số tài nguyên khi dữ liệu lớn dần' là tập con của đáp án; bài có exercise JavaScript nhưng không câu quiz nào đọc mã.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án theo nội dung; thay một câu quiz định nghĩa (quiz[0]) bằng câu dự đoán đầu ra của bộ lọc trong exercise.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[9].starter",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: chỉ in 'Ứng viên: 0' (bản mã 300 phút > 120) - trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[9].solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Chạy node: in đúng bốn dòng từ gần tới xa và 'Ứng viên: 4', khớp expectedOutput. Sửa duy nhất là bỏ điều kiện loai === 'mã' - dễ nhưng đúng kỹ năng bài dạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Thay đổi là nguyên nhân phổ biến nhất của sự cố - bài không đưa số liệu; nên dẫn nguồn (vd. ước lượng khoảng 70% sự cố do thay đổi hệ thống đang chạy trong sách Site Reliability Engineering của Google) sau khi tra lại"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mở rộng khái niệm thay đổi ra ngoài lịch sử kho mã (chứng chỉ, dữ liệu, nhà cung cấp) và gắn nó với bài tập lọc dòng thời gian cùng tình huống chứng chỉ hết hạn rất sát việc trực sự cố thật.",
+  "giong_van": "Tự nhiên, câu ngắn, nhưng heading là nhãn, khẳng định tuyệt đối 'không tự nhiên hỏng' lặp nhiều lần và closing tham chiếu một ý không có trong chính nó."
+}

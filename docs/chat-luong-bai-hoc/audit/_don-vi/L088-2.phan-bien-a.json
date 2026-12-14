@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "chia-viec-lon-thanh-viec-nho",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Khoá 80 giờ đúng. Nhưng lời giải viết cho một bộ phương án khác: nói về '0 giờ nếu có ba người' trong khi không có phương án 0 giờ, và không nhắc phương án '30 giờ (= 120 ÷ 4)', nên người chọn 30 không được giải thích lỗi của mình. '40 giờ là kết quả nếu có hai người' đúng về số học nhưng khác với chú thích của chính phương án ('= 4 × 10, quên trừ đi'), nên người chọn 40 đọc thấy một lỗi khác với lỗi họ mắc. Hạ xuống Medium: điểm vẫn chấm đúng, phần sai chỉ nằm ở phản hồi sau khi trả lời. Câu cuối ('vì sao chỉ một người nhận thì việc dễ trễ') dẫn sang quiz[3] và biểu đồ thêm người, không phải lỗi riêng.",
+    "bang_chung": "Tính lại: 120 − 4×10×1 = 80; 120 − 4×10×2 = 40; 120 − 4×10×3 = 0; 120 ÷ 4 = 30; 120 − 10 = 110. Các phương án trong lessons-data là [40, 80, 110, 30]: không có 0, và 30 không được nhắc trong explanation. Nguồn: lib/ai-work-lessons/s33-a.ts dòng 906-913."
+  },
+  {
+    "slug": "chia-viec-lon-thanh-viec-nho",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lời buộc đúng. Trong bài học, các phương án hiện theo thứ tự cố định do balancer đặt: (2063+1)%4 = 0, nên đáp án đúng đang ở vị trí đầu. Nhưng cùng câu hỏi này còn được dùng lại ở ba route xáo thứ tự phương án mà vẫn hiện explanation: stage-exam, knowledge-challenge và solo-boss. Ở đó, 'bước đầu' có thể trỏ vào một phương án nhiễu. Hạ xuống Low: câu sau của lời giải nêu đích danh ba phương án sai, và đáp án đúng được nhận ra qua 'người, số lượng, mốc thời gian', nên người học vẫn suy ra được. Việc chấm điểm không bị ảnh hưởng.",
+    "bang_chung": "app/api/stage-exam/route.ts:184 'const order = shuffle(q.options.map((_, i) => i));' và dòng 191 'explanation: q.explanation'; tương tự app/api/knowledge-challenge/route.ts:203,256 và app/api/solo-boss/questions/route.ts:53,60. lib/lesson-quiz-balance.js targetSlot = (lessonId + questionIndex) % slotCount, cho ra 0."
+  },
+  {
+    "slug": "mini-du-an-bang-giao-viec-tuan",
+    "where": "quiz[0].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Có tham chiếu theo vị trí ('đầu'). Đáp án đúng đang ở index 0 vì (2064+0)%4 = 0, nhưng stage-exam, knowledge-challenge và solo-boss xáo phương án mà vẫn hiện lời giải này. Mức nhẹ: chỉ phương án đúng có bốn cột (Việc, người nhận, hạn, điều kiện xong), ba phương án còn lại mỗi cái có ba cột, và lời giải liệt kê ngay 'việc gì, ai, khi nào, thế nào là xong'. Vì vậy cụm 'Bốn cột' đã đủ xác định đáp án, chữ 'đầu' chỉ là phần thừa.",
+    "bang_chung": "Đếm cột: 'Việc, người nhận, hạn và điều kiện xong' có 4 cột; 'Việc, tên sếp duyệt và mức yêu thích' có 3; 'Việc, ghi chú tự do và lời nhắn nhóm' có 3; 'Việc, số giờ dự tính và điểm đánh giá' có 3. Các route xáo phương án: app/api/stage-exam/route.ts:184, knowledge-challenge/route.ts:203, solo-boss/questions/route.ts:53."
+  },
+  {
+    "slug": "chuan-bi-cuoc-1-1-dau-tien",
+    "where": "quiz[1].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Nhiễu này nhất quán với điều bài dạy rõ ràng. Phản hồi xấu trong aiLab gắn nhãn 'Toàn câu có/không' cho câu 'Bạn có cần hỗ trợ gì không?', câu này gần như trùng dạng với 'Em còn thiếu gì ... không?', và cả hai đều đáp được bằng 'dạ không'. Phương án 'Tuần qua điều gì làm em mất nhiều sức nhất?' không có đuôi 'không?', nên rõ ràng là câu mở tốt nhất; khoá không mơ hồ với người hiểu bài. Đáp án mở đầu trả lời một câu hỏi khác (cách nào dễ khiến Vy nói thật nhất), không phải 'câu nào là câu hỏi mở', nên không mâu thuẫn. Bài 2066 dùng 'Em thấy có gì cản không?' ở bước 'Mời họ nói' và không gọi nó là câu hỏi mở, nên phần đó của lời buộc nói quá. Phần có thật là bài này tự lệch ở chỗ khác: phản hồi tốt trong aiLab xếp 'Có điều gì anh làm khiến em khó làm việc không?' vào nhóm 'Câu hỏi mở gợi ý', và lựa chọn tốt của scenario cũng có đuôi '...không?'. Lỗi đó nằm ở aiLab/scenario, không ở quiz[1].options[3].",
+    "bang_chung": "lessons-data/chuan-bi-cuoc-1-1-dau-tien.json, aiLab responses[2]: '2. Bạn có gặp khó khăn nào không? 3. Bạn có cần hỗ trợ gì không? (Toàn câu có/không...)'. responses[0]: '4. Có điều gì anh làm khiến em khó làm việc không?' trong nhóm 'Câu hỏi mở gợi ý'. phan-hoi-thang-ma-khong-gay.json realWorldExample: 'Em thấy có gì cản không?' nằm trong bước 'Mời họ nói'."
+  }
+]

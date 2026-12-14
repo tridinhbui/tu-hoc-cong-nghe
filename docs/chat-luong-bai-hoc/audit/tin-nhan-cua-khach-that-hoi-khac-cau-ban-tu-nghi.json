@@ -1,0 +1,122 @@
+{
+  "slug": "tin-nhan-cua-khach-that-hoi-khac-cau-ban-tu-nghi",
+  "id": 2616,
+  "unit": "L143-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Chỉ 8 tin nhắn thật là rất ít. Điều nào là cách dùng đúng của chúng?",
+      "loai": "quiz",
+      "vi_sao": "Ý '8 tin chưa đủ để đo tỷ lệ đúng, chỉ đủ để thấy dạng mới' cùng hai ý trong lời giải ('Quyết định mở bot cần bộ thử rộng hơn', 'Tin nhắn thật cũng không phải tài liệu') không có ở khối nào trong sections; chỉ xuất hiện ở keyTakeaways[4]. Khái niệm bị hỏi mà thân bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3] (hoặc callout sections[10]) bằng một câu nói vì sao 8 tin chỉ cho thấy dạng chứ không đo được tỷ lệ, và tin nhắn thật là câu thử chứ không phải nguồn đáp án.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].title",
+      "quote": "Soát bản nhật ký: bot đã trả lời 4 tin nhắn cụt như thế nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Tiêu đề và task ('Bạn đưa 4 tin nhắn cụt của khách cho bot') nói 4 tin, nhưng khối có 5 segments, mỗi segment một tin khách. Đếm lại: 'con noi 5l con k', 'gia', 'mau trang co k', 'ship q1', 'mai co nhan dc k'.",
+      "nguon": null,
+      "de_xuat": "Đổi '4 tin' thành '5 tin' ở cả title và task.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].task",
+      "quote": "Đánh dấu câu trả lời bot bịa hoặc vượt quyền.",
+      "loai": "su-pham",
+      "vi_sao": "Khối thực hành chính (khối thực hành đầu, không bị gập) luyện bắt lỗi bịa/vượt quyền - kỹ năng của bài trước - chứ không luyện kỹ năng của bài này: nhận ra dạng tin nhắn thật (cụt, không dấu, hai ý, ảnh) và đưa nguyên văn vào bộ thử.",
+      "nguon": null,
+      "de_xuat": "Đổi nội dung aiLab (thay trong khối, không đổi loại) sang: cho 8 tin thật, đánh dấu tin nào thuộc dạng chưa có trong bộ thử, hoặc tin nào bot trả lời thiếu ý vì tin hai ý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Mỗi dạng là một loại lỗi tiềm ẩn của bot, nên mỗi dạng cần có ít nhất một tin trong bộ thử.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu, không giải thích: bài không nói vì sao câu cụt/viết tắt ('k', 'bn', 'ib', 'q9') hay câu không dấu làm bot hụt (khó khớp với tài liệu có dấu, viết tắt mơ hồ, tin hai ý dễ bị trả lời một ý). Người học biết phải thử, không biết vì sao lỗi xảy ra.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph này thành 2-3 đoạn có cụm in đậm, mỗi dạng một câu 'vì sao bot hụt' kèm ví dụ trả lời hụt thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Chọn 3 tin khác câu bạn tự nghĩ nhất và thêm vào bộ câu thử của bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Không nhất quán với phần thân: scenario và quiz[3] dạy thêm cả 8 tin nguyên văn, flow dạy 'Mỗi dạng thêm ít nhất một tin'; application lại chỉ chọn 3.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một quy tắc, ví dụ 'thêm ít nhất một tin cho mỗi dạng, ưu tiên các tin khác câu bạn tự nghĩ nhất'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Bộ thử phải mang dáng vẻ tin nhắn thật, nếu không bot chỉ đậu trong phòng thi.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'bộ thử sạch → kết quả đẹp nhưng không nói gì về ngoài đời / đậu phòng thi' lặp ở whyItMatters, explanation, keyTakeaways[0], summary.keyIdea, feynman.oneLiner và closing[0].",
+      "nguon": null,
+      "de_xuat": "Viết lại keyIdea và closing để thêm góc nhìn (ví dụ: mỗi tin khách hỏi lại là một câu thử miễn phí).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Chỉ chạy 8 tin thật một lần rồi bỏ",
+      "loai": "quiz",
+      "vi_sao": "Phương án 34 ký tự bên cạnh 63 và 58 ký tự - lệch khỏi dải ±20% của luật 6 AGENTS.md, và là phương án ngắn hẳn nên dễ loại.",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm bằng chính sai lầm: 'Chạy 8 tin thật một lần để biết bot hụt ở đâu, rồi bỏ khỏi bộ thử'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[3]",
+      "quote": "vì khách chỉ hỏi một ý",
+      "loai": "quiz",
+      "vi_sao": "Mệnh đề cuối mâu thuẫn trực tiếp với câu hỏi (khách hỏi 'gia + ship'), nên phương án tự loại mình; nó cũng dài nhất (92 ký tự) vì phần đệm này.",
+      "nguon": null,
+      "de_xuat": "Bỏ mệnh đề 'vì khách chỉ hỏi một ý'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; đã đếm segments của aiLab và kiểm độ dài phương án bằng python3."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cham-diem-bot-bang-bang-dung-sai-thieu-nguy-hiem",
+      "noi_dung": "Bài trước (2615) dạy bộ 25 câu thử 'có cả câu khó và câu cụt', còn bài này đặt tiền đề bộ 25 câu cũ 'toàn câu đầy đủ' - lệch nhẹ, nên nói rõ câu cụt tự nghĩ khác câu cụt khách thật nhắn."
+    }
+  ],
+  "diem_manh": "Ví dụ tin nhắn rất thật ('còn k shop', 'ib gia + ship q9') và quiz đều là tình huống áp dụng, nhiễu là sai lầm thật của người làm bộ thử.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng nói với chủ shop; heading là mệnh đề nhưng chỉ có hai heading và ý chính lặp ở nhiều trường."
+}

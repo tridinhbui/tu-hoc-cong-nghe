@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "luong-phe-duyet-don-xin-nghi-mot-cap",
+    "where": "sections[8].nodes.s1.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lựa chọn 'hai ngày làm việc' đúng trong chính kịch bản s1 (phòng 12 người, quản lý trả lời 1-2 ngày làm việc), nên vị trí này không sai. Nhưng lỗ hổng mà lời buộc chỉ ra là có thật ở mức cả bài: lead và openingQuestion lấy ca nộp chiều thứ Sáu để nghỉ thứ Hai, và cách bài đưa ra (hạn hai ngày làm việc, nhắc khi quá hạn; realWorldExample cũng dùng hai ngày làm việc) chỉ nhắc vào chiều thứ Ba, tức sau ngày nghỉ. Bài không chỉ ra hạn chờ phải kết thúc trước ngày bắt đầu nghỉ. Hạ từ High xuống Medium vì bài có giảm nhẹ phần nào: list[2] ghi 'đơn gấp có thể có mốc ngắn hơn' và quiz[4] nhắc 'loại đơn gấp hay không'. Thêm nữa, không câu quiz nào bị gắn sai đáp án vì chuyện này. Đây là chỗ bài chưa giải được chính tình huống mở đầu, không phải một đáp án sai.",
+    "bang_chung": "Mô phỏng Python: nộp thứ Sáu 27/11/2026 lúc 16:00, cộng 2 ngày làm việc (bỏ thứ Bảy, Chủ nhật) ra 2026-12-01 16:00, Tuesday. Thứ Hai 30/11 đã qua. Trong bài chỉ có list[2] 'đơn gấp có thể có mốc ngắn hơn'; không có câu nào nối hạn chờ với ngày bắt đầu nghỉ."
+  },
+  {
+    "slug": "luong-phe-duyet-don-xin-nghi-mot-cap",
+    "where": "quiz[3].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài không dạy tin xác nhận gửi ngay lúc nộp đơn. Tôi dò các cụm 'xác nhận', 'ngay sau khi nộp' và 'tin báo': chúng chỉ có ở chính quiz[3], ở explanation của nó và ở keyTakeaways[3]. Trong thân bài, item 'Nộp đơn' của list chỉ ghi 'luồng ghi lại ngày giờ nộp'. Bảng feynman chỉ có tin báo lúc quá hạn và lúc có kết quả. Diagram chỉ báo người nộp ở bước cuối. Kịch bản chỉ 'báo anh Hùng là đơn đang chờ' khi đã quá hạn. Hạ xuống Low vì hai lẽ. Một, keyTakeaways vẫn hiện cho người học xem. Hai, người hiểu bài vẫn suy ra được đáp án từ những ý thân bài có dạy (đơn không thất lạc, có mốc thời hạn, người nộp không phải đi hỏi), và ba phương án sai đều rõ ràng yếu hơn. Đáp án gắn đúng, chỉ là thân bài dạy thiếu.",
+    "bang_chung": "Dò regex 'xác nhận|ngay sau khi nộp|tin báo' trên lessons-data/luong-phe-duyet-don-xin-nghi-mot-cap.json chỉ khớp ở quiz[3] (câu hỏi, phương án 4, explanation) và keyTakeaways[3]. List[0] chỉ ghi 'luồng ghi lại ngày giờ nộp'."
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "unit": "L043-1",
+  "claims": [
+    {
+      "slug": "rui-ro-vat-ly-va-dia-ly-ha-tang",
+      "where": "sections[9].steps[0].detail",
+      "quote": "Mở hợp đồng hoặc bảng điều khiển của nhà cung cấp, ghi địa điểm cụ thể của từng nơi đang chạy hệ thống, không dừng ở tên vùng.",
+      "claim": "Hợp đồng hoặc bảng điều khiển của nhà cung cấp cho biết địa điểm cụ thể của từng nơi chạy hệ thống (từng vùng khả dụng).",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://docs.cloud.google.com/compute/docs/regions-zones", "trich": "Zones and regions are logical abstractions of underlying physical resources."},
+        {"url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview", "trich": "Physical zones are mapped to logical zones in your Azure subscription"},
+        {"url": "https://aws.amazon.com/compliance/data-center/data-centers/", "trich": "AWS carefully chooses our data center locations to mitigate environmental risk"}
+      ],
+      "de_xuat": "Nói rõ: với AWS/GCP/Azure, bảng điều khiển chỉ cho tên vùng, mã AZ (AWS AZ ID, Azure ánh xạ zone logic-vật lý qua `az account list-locations`) và với GCP là thành phố; địa chỉ cơ sở không được công bố. Bước này làm được với colocation/trung tâm dữ liệu trong nước (hợp đồng ghi địa chỉ). Với đám mây lớn, thay bằng: đọc tài liệu cam kết khoảng cách/nguồn điện của nhà cung cấp và hỏi qua báo cáo tuân thủ (SOC 2) hoặc đội hỗ trợ.",
+      "ghi_chu": "GCP chỉ ghi thành phố/bang cho mỗi region (vd Council Bluffs, Iowa), không ghi địa chỉ hay số toà nhà; Azure cho ánh xạ zone logic->vật lý, không cho địa điểm; trang data center của AWS không nêu việc công bố địa điểm. Không tìm được câu chính thức AWS nói rõ 'không công bố địa chỉ' (hết lượt tìm kiếm), nhưng không nguồn nào cho thấy khách hàng nhận được địa điểm cơ sở cụ thể. Đúng nếu nhà cung cấp là colo/DC trong nước."
+    },
+    {
+      "slug": "rui-ro-vat-ly-va-dia-ly-ha-tang",
+      "where": "explanation (cũng lặp ở quiz[0], phương án 'Sự cố lưới điện khu vực' là distractor)",
+      "quote": "Chúng không cô lập được một trận lụt diện rộng, một sự cố lưới điện khu vực, hay việc tuyến cáp chính vào thành phố bị đứt.",
+      "claim": "Các AZ trong một region không được thiết kế tách nguồn điện/lưới điện, nên một sự cố lưới điện khu vực hay lụt sẽ đánh trúng cả ba.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/availability-zones.html", "trich": "designed to be supplied by different power substations"},
+        {"url": "https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/availability-zones.html", "trich": "meaningfully distant from each other, up to 60 miles (about 100 km)"},
+        {"url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview", "trich": "typically separated by several kilometers, and usually are within 100 kilometers"},
+        {"url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview", "trich": "Availability zones don't protect against a full-region outage."}
+      ],
+      "de_xuat": "Viết lại có điều kiện: nhà cung cấp lớn cam kết AZ dùng trạm biến áp khác nhau, cách nhau tới ~100 km (AWS) / vài km đến 100 km (Azure) và được thiết kế tránh chung số phận về điện lưới, lụt, cáp quang; nhưng AZ không bảo vệ trước sự cố cả region (mất điện toàn lưới quốc gia/vùng, thảm hoạ diện rộng). Vì thế câu hỏi đúng là 'cam kết ấy có áp cho nhà cung cấp/region của mình không' chứ không khẳng định AZ chung lưới điện. Cân nhắc sửa quiz[0] cho khớp.",
+      "ghi_chu": "AWS nêu rõ AZ được thiết kế tránh ảnh hưởng đồng thời từ 'utility power... floods', có nguồn điện độc lập và trạm biến áp khác nhau, và tuyến cáp metro dự phòng. Azure: mỗi zone có điện, làm mát, mạng độc lập; giảm khả năng thời tiết ảnh hưởng nhiều zone. GCP chỉ nói zone giảm rủi ro sự cố tương quan về điện. Khẳng định của bài đúng với nhà cung cấp nhỏ/AZ cùng campus và với sự cố lưới quy mô cả vùng/quốc gia, nhưng nói tuyệt đối thì mâu thuẫn tài liệu chính thức của AWS/Azure."
+    }
+  ]
+}

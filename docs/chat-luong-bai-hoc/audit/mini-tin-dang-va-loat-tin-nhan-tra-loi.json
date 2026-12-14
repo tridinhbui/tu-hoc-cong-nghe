@@ -1,0 +1,110 @@
+{
+  "slug": "mini-tin-dang-va-loat-tin-nhan-tra-loi",
+  "id": 2124,
+  "unit": "L094-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Khuôn yêu cầu đã dùng, với ghi chú riêng của từng căn để trống",
+      "loai": "quiz",
+      "vi_sao": "Việc lưu khuôn yêu cầu (prompt) để dùng lại cho căn sau không được dạy ở bất kỳ khối nào trong thân bài: bốn tệp ở sections[3] là ghi chú, tin đăng, ba mẫu trả lời và bảng đối chiếu - không có khuôn yêu cầu. Ý này chỉ xuất hiện ở keyTakeaways[4]. Thân bài còn ngụ ý ngược lại ('Căn sau chỉ thay ghi chú'), gần với nhiễu 'Toàn bộ bộ cũ, rồi chỉ đổi tên đường và giá'.",
+      "nguon": null,
+      "de_xuat": "Thêm 'khuôn yêu cầu' thành một tệp trong danh sách bốn tệp (hoặc một câu trong flow) và nói vì sao khuôn để trống an toàn hơn sửa bộ cũ.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "AI không giữ lại cách làm giữa các phiên nếu bạn không lưu.",
+      "loai": "thoi-diem",
+      "vi_sao": "Phát biểu tuyệt đối về tính năng: nhiều trợ lý AI phổ biến có bộ nhớ giữa các phiên hoặc dự án lưu hướng dẫn. Nhiễu vẫn sai (không nên trông vào bộ nhớ của công cụ cho quy trình nghề), nhưng lý do nêu có thể không còn đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi lý do: bộ nhớ của công cụ không kiểm soát được và không nhìn thấy được, nên khuôn phải nằm trong thư mục của bạn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Tệp 3: ba mẫu trả lời - hỏi giá, xin bớt, xin xem nhà.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài nói là ghép bốn bài đầu, nhưng bài 4 (tra-loi-khach-hoi-gia-luc-nua-dem) chốt ba mẫu là 'hỏi giá, xin bớt, hỏi giá cuối'. Người học làm theo bài 4 sẽ có bộ mẫu khác bộ bài 5 yêu cầu mà không được nói vì sao đổi.",
+      "nguon": null,
+      "de_xuat": "Thống nhất ba mẫu giữa hai bài, hoặc nói rõ bài 5 thay 'hỏi giá cuối' bằng 'xin xem nhà' và vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Thứ tự: hỏi chủ nhà, dựng tin, soát, soạn mẫu trả lời, soát cả bộ.",
+      "loai": "bien-tap",
+      "vi_sao": "Thứ tự các bước không nhất quán giữa các trường: keyTakeaways có hai lượt soát; diagram và flow (sections[4]) chỉ có một lượt soát cuối; openingOptions[0] (đáp án) dừng ở 'soạn mẫu trả lời', không có lượt soát cả bộ; whyItMatters liệt kê 'dựng tin, hỏi chủ nhà' theo thứ tự ngược. Bài dạy về một quy trình mà quy trình được kể bốn cách.",
+      "nguon": null,
+      "de_xuat": "Chốt một thứ tự duy nhất và dùng nó ở mọi trường.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn tệp cho mỗi căn",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, và là nhãn chứ không phải mệnh đề. Thân bài là list, flow, aiLab, callout, comparison nối nhau mà không có paragraph nào giải thích vì sao một nguồn sự thật chung ngăn được lỗi lệch số; cơ chế chỉ được nêu trong comparison hai câu.",
+      "nguon": null,
+      "de_xuat": "Thêm một heading dạng mệnh đề (ví dụ 'Lệch số sinh ra khi mỗi văn bản có nguồn riêng') và một paragraph giải thích cơ chế trước flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Ba câu về khu vực xung quanh mà khách hầu như không hỏi tới",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu tự chứa lời bác của nó ('mà khách hầu như không hỏi tới'); cùng với 'Ba câu bạn thích viết nhất' và quiz[2].options[3] 'Ghi hai số song song để khách tự chọn', đây là phương án bị loại ngay khi đọc, không phải sai lầm thật.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu có lý, ví dụ 'Ba câu khó nhất để chuẩn bị trước những tình huống dễ lỡ lời'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Một ghi chú xác nhận là nguồn chung cho tin đăng, mẫu trả lời và bảng đối chiếu.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý với summary.keyIdea, keyTakeaways[1], quiz[0] và comparison; closing[1] lặp callout ('Nếu không điền được nguồn thì chi tiết đó chưa nên đăng'). whyItMatters và lead cũng mở cùng một câu 'Bốn bài trước dạy từng mảnh'.",
+      "nguon": null,
+      "de_xuat": "Viết closing thành góc nhìn mới, ví dụ thời gian tiết kiệm ở căn thứ hai khi đã có khuôn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.s1.choices[1].label",
+      "quote": "Đối chiếu ghi chú, sửa mẫu cho khớp tin đăng",
+      "loai": "bien-tap",
+      "vi_sao": "quiz[2] dạy sửa cả hai theo ghi chú xác nhận, không theo văn bản nào; nhãn lựa chọn 'đúng' trong scenario lại nói sửa cho khớp tin đăng, dễ đọc thành tin đăng là chuẩn.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Đối chiếu ghi chú, sửa mẫu theo đúng ghi chú xác nhận'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "toàn bài", "ket_qua": "chi-doc", "ghi_chu": "Bài không có khối code, exercise, chart hay mã trong câu hỏi; không có gì để chạy."}
+  ],
+  "cau_can_tra_nguon": [
+    "AI không giữ lại cách làm giữa các phiên nếu bạn không lưu. — các trợ lý AI phổ biến ở 2026-11 có bộ nhớ hoặc dự án lưu hướng dẫn giữa các phiên không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "tra-loi-khach-hoi-gia-luc-nua-dem", "noi_dung": "Bài 4 chốt ba mẫu trả lời 'hỏi giá, xin bớt, hỏi giá cuối'; bài này (tự nhận ghép bốn bài đầu) dùng 'hỏi giá, xin bớt, xin xem nhà'."}
+  ],
+  "diem_manh": "Scenario lệch 'máy lạnh phòng ngủ chính' và 'toàn bộ máy lạnh' là ví dụ lỗi thật, cụ thể, đúng loại lỗi bảng đối chiếu sinh ra để bắt.",
+  "giong_van": "Câu ngắn và tự nhiên, nhưng thân bài là chuỗi khối liệt kê gần như không có đoạn văn, nên đọc lead + heading + closing nghe như mục lục."
+}

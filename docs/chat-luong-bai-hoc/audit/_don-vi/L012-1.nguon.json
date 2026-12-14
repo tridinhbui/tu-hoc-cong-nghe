@@ -1,0 +1,16 @@
+{
+  "unit": "L012-1",
+  "claims": [
+    {
+      "slug": "kiem-thu-tai-va-ke-hoach-dung-luong",
+      "where": "sections[5].text (lặp lại ở realWorldExample.description, diagram[1].label, keyTakeaways[1], sections[10].steps[3].detail, quiz[1].options[3])",
+      "quote": "Trong phần lớn hệ thống thật, thứ cạn trước là số kết nối cơ sở dữ liệu, chiều dài hàng đợi, hoặc số luồng xử lý - hiếm khi là bộ vi xử lý.",
+      "claim": "Trong phần lớn hệ thống thật, tài nguyên cạn trước là kết nối CSDL / hàng đợi / luồng, hiếm khi là CPU.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không tìm được nguồn khảo sát định lượng cho khái quát 'phần lớn hệ thống thật'. Nên thu hẹp phạm vi thành nhận định kinh nghiệm, ví dụ: 'Trong nhiều hệ thống web, thứ cạn trước thường là số kết nối cơ sở dữ liệu, hàng đợi hoặc số luồng chứ không phải bộ vi xử lý - nên đừng mặc định đó là CPU.' Giữ nguyên ý chính (đo để tìm phần cạn trước thay vì đoán), bỏ chữ 'phần lớn'/'hiếm khi' ở diagram[1].label và realWorldExample.company.",
+      "ghi_chu": "Ngân sách WebSearch của lượt chạy đã hết (giới hạn 200 lượt dùng chung) nên không thực hiện được tìm kiếm nào; không mở được nguồn nào để xác nhận hay bác bỏ. Về mặt chuyên môn, ý 'nút thắt thường không phải CPU, cần đo từng tài nguyên' phù hợp với các phương pháp phổ biến (USE method, định luật Little), nhưng đó là phương pháp, không phải khảo sát tần suất. Bài tập sections[9] dùng số giả định nên không bị ảnh hưởng. Cần chạy lại xác minh khi có ngân sách tìm kiếm."
+    }
+  ]
+}

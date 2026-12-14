@@ -1,0 +1,111 @@
+{
+  "slug": "theo-doi-san-pham-song-hay-chet-bang-thong-bao-don-gian",
+  "id": 2595,
+  "unit": "L141-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Khoảng 5 phút",
+      "loai": "quiz",
+      "vi_sao": "Bài tự khuyên \"báo sau hai hay ba lần thất bại liền\" (sections[4], flow, quiz[2], keyTakeaways), nên người làm theo bài sẽ biết sau 10-15 phút; câu hỏi lại khoá 5 phút mà không nói \"báo ngay ở lần thất bại đầu\". Đáp án 13 ký tự cạnh ba nhiễu 50-62 ký tự còn là mẹo độ dài rõ nhất trong bài.",
+      "nguon": null,
+      "de_xuat": "Nêu điều kiện trong câu hỏi (\"báo ngay ở lần thất bại đầu tiên\"), hoặc hỏi đúng thiết lập bài dạy: \"mỗi 5 phút, báo sau 3 lần liền\" → khoảng 15 phút; viết đáp án kèm phép tính.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Đặt phép kiểm tra riêng cho từng địa chỉ",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất hoặc đồng ngắn nhất ở 4/5 câu quiz (quiz[0] 44, quiz[1] 13, quiz[2] 45, quiz[4] 40 ký tự): loại phương án ngắn nhất là đoán trúng.",
+      "nguon": null,
+      "de_xuat": "Kéo dài nhiễu ngắn nhất ở các câu khác hoặc đổi đáp án đúng có kèm điều kiện thật (quiz[4]: \"...ưu tiên địa chỉ khách dùng nhiều nhất\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Để công cụ kiểm tra tốn ít tiền điện hơn cho nhà cung cấp",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu \"tiền điện\" và \"ngủ thêm\" không phải sai lầm người học thật sự mắc (AGENTS.md luật 3), nên câu thực chất còn hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: \"Để đợi trang tự hồi phục, vì phần lớn sự cố tự hết sau vài phút\", \"Để giảm số lần máy kiểm tra gọi vào trang, tránh làm trang chậm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].steps[0].detail",
+      "quote": "Cứ vài phút máy mở địa chỉ trang và xem nó trả lời bình thường không.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không giải thích \"trả lời bình thường\" nghĩa là gì và không nói giới hạn: trang có thể mở được mà biểu mẫu đặt lịch vẫn hỏng, hoặc trả về trang lỗi vẫn hiển thị; ý này chỉ chạm tới trong lời giải quiz[4]. Thiếu \"khi nào không đủ\" (T2 mức 4).",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] hoặc callout một câu: phép kiểm chỉ thấy trang có trả lời, không thấy chức năng; với trang quan trọng hãy kiểm thêm một chữ phải có trên trang hoặc đường dẫn kiểm tra riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].responses[0].text",
+      "quote": "Trang chủ | 5 phút | 3 lần thất bại liền | Chị Mai",
+      "loai": "su-pham",
+      "vi_sao": "Câu trả lời \"tốt\" của AI mà người học được dẫn tới có hai dòng chỉ một người nhận, trái với chính keyTakeaways \"Mỗi tin báo phải có tên một người trực và một người dự phòng.\"",
+      "nguon": null,
+      "de_xuat": "Thêm người dự phòng cho hai dòng Trang chủ và Biểu mẫu liên hệ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Theo dõi là người gác cổng: kiểm đều, im lặng khi ổn, gọi đúng người khi có chuyện.",
+      "loai": "bien-tap",
+      "vi_sao": "closing gần trùng feynman.oneLiner \"Theo dõi là người gác cổng: đi vòng đều đặn, im lặng khi ổn, gọi đúng người khi cửa mở.\" (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn, vd. báo nhầm nhiều còn nguy hiểm hơn không báo vì nó dạy mọi người phớt lờ tin.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một phép kiểm tra gồm bốn lựa chọn",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; scenario đứng trước flow giải thích chuỗi từ lúc sập tới lúc xử lý, nên người học thực hành vai người trực trước khi thấy chuỗi đó.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow/callout (vd. \"Tin báo chỉ là nửa đầu: người trực làm gì tiếp\") và đổi nội dung để flow đi trước scenario mà không chèn khối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Dùng một phép kiểm tra duy nhất và bỏ qua địa chỉ còn lại",
+      "loai": "quiz",
+      "vi_sao": "Gần trùng nghĩa với quiz[4].options[1] \"Chỉ kiểm tra trang chính, vì trang phụ chắc cũng ổn\"; hai nhiễu cùng một sai lầm.",
+      "nguon": null,
+      "de_xuat": "Thay một nhiễu bằng sai lầm khác, vd. \"Kiểm trang chủ là đủ vì trang đặt lịch nằm trên cùng máy chủ\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Lý do \"báo sau vài lần liền\" được giải thích đến tận hệ quả (báo nhầm khiến người ta phớt lờ tin), và câu luyện tập 40 tin báo giả áp đúng ý đó.",
+  "giong_van": "Câu ngắn, rõ, giữ thuật ngữ uptime check có giải nghĩa; giọng tự nhiên nhưng mạch chỉ có một heading và closing lặp ví von."
+}

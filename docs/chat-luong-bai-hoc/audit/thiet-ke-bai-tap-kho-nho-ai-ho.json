@@ -1,0 +1,111 @@
+{
+  "slug": "thiet-ke-bai-tap-kho-nho-ai-ho",
+  "id": 2037,
+  "unit": "L085-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Mỗi lớp riêng đã đủ làm khó, ba lớp cùng nhau thì việc nhờ máy làm hộ mất lợi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mức về giới hạn của AI: chỉ cần em gõ vài chi tiết riêng, mô hình viết được một câu chuyện ngôi thứ nhất cụ thể, và cũng sinh được bản nháp, ghi chú giả. Chính bài tự mâu thuẫn: nút bad_skip của scenario nói \"vài em nhờ AI viết luôn câu chuyện. Không có cách nào để bạn phân biệt\" khi bỏ phần nói. quiz[0].explanation cũng nói AI \"chỉ bịa được một câu chuyện chung chung\". Giáo viên tin rằng một lớp là đủ sẽ bỏ lớp trình bày - đúng cách làm hỏng mà scenario cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Sửa thành: ý riêng và quá trình làm việc nhờ hộ tốn công hơn nhưng vẫn giả được; lớp kiểm chứng thật là lúc em phải giải thích trực tiếp. Sửa quiz[0].explanation tương ứng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.s3.choices[0].label",
+      "quote": "Cho mỗi em nói 2 phút và trả lời một câu hỏi của bạn",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói giới hạn chi phí: lớp 30-40 em, mỗi em 2 phút cộng một câu hỏi là 90-120 phút, hơn hai tiết 45 phút. Không có cách làm thay (nói theo nhóm, hỏi ngẫu nhiên vài em, hỏi nhanh lúc trả bài), nên giáo viên làm theo sẽ vướng ngay lần đầu.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về chi phí thời gian và hai cách giảm: hỏi ngẫu nhiên một phần lớp mỗi bài, hoặc trình bày theo nhóm nhỏ trong khi lớp làm việc khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba lớp làm cho đề khó nhờ máy",
+      "loai": "bien-tap",
+      "vi_sao": "Thân bài chỉ có một heading; comparison, callout, flow, scenario, aiLab, list, closing nối nhau không có heading-mệnh đề nào, nên đọc riêng heading không ra dàn ý (vì sao đề chung thất bại, vì sao quá trình khó giả, chỗ nào cần cẩn thận với chuyện riêng).",
+      "nguon": null,
+      "de_xuat": "Tách thành 3-4 heading-mệnh đề, mỗi lớp một heading với một đoạn nói vì sao lớp đó hoạt động và khi nào nó không đủ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[2]",
+      "quote": "Bước 3 - Đòi nháp hoặc ghi chú cùng bài.",
+      "loai": "su-pham",
+      "vi_sao": "List lặp lại các bước của flow (sections[6]) và diagram, rồi đứng sát closing - hai khối liệt kê liền nhau không có đoạn nối.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng một paragraph nêu một sai lầm thường gặp khi đổi đề (vd. đề \"ý riêng\" nhưng vẫn chấm theo đáp án mẫu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Tìm một thói quen ở nhà em liên quan tới điện, giải thích nó tác động thế nào và trình bày 2 phút",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 97 ký tự, ba nhiễu 59-64 ký tự, và là phương án duy nhất có cả ba lớp bài vừa dạy: chọn dài nhất là đúng (AGENTS.md luật 6).",
+      "nguon": null,
+      "de_xuat": "Viết một nhiễu dài tương đương nhưng thiếu đúng một lớp then chốt, vd. gắn với đời sống nhưng không có trình bày, nộp bài viết 800 chữ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Máy dò AI luôn báo 100% cho đúng những bài như vậy",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu dạng \"luôn ... 100%\" mà AGENTS.md luật 4 xếp vào loại vô nghĩa, loại ngay; cùng câu còn \"luôn có nhiều lỗi chính tả hơn\" và \"chắc chắn dài hơn mọi bài\" - ba nhiễu đều có từ tuyệt đối, chỉ đáp án đúng không có.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, vd. \"Bài có văn phong trơn tru hơn hẳn các bài em từng nộp\" - dấu hiệu người ta hay dựa vào nhưng không chứng minh gì.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].right.text",
+      "quote": "Chọn một câu thơ làm em nhớ tới người thân đã đi xa",
+      "loai": "su-pham",
+      "vi_sao": "Đề mẫu \"đạt\" lại đòi kể về người thân đã đi xa - đúng loại chuyện riêng nhạy cảm mà callout ngay sau và scenario (bad_force) dặn phải cho em chọn ví dụ khác. Đề mẫu không kèm lựa chọn thay thế.",
+      "nguon": null,
+      "de_xuat": "Thêm phương án thay thế vào chính đề mẫu, hoặc đổi sang chuyện ít nhạy cảm (một người em quen, một bộ phim).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Đề đầu buộc em lấy ví dụ từ đời sống riêng",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí. practicePrompt không bị đảo nên hiện vẫn đúng, nhưng là thói quen dễ gãy khi tệp bị sửa.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Đề về thói quen dùng điện ở nhà buộc em...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Feynman so sánh \"nấu món ngon\" với \"nấu từ tủ lạnh nhà em\" và scenario có ba ngã rẽ hỏng có hệ quả cụ thể, gồm cả trường hợp em ngại kể chuyện gia đình.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ môn Văn và Địa sát lớp học; nhưng một heading cho cả bài và list lặp flow khiến phần thân đọc như liệt kê."
+}

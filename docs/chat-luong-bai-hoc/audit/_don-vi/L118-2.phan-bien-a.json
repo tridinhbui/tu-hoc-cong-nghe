@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "tai-lieu-nen-la-gi-va-khong-nen-dua-gi",
+    "where": "quiz[0].options[1]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án khoá không sai và không phải 'bộ lọc không được dạy': tiêu chí 'còn hiệu lực + đã duyệt + nhiều người cần tra' xuất hiện nguyên văn ở explanation câu mở đầu, diagram[1], keyTakeaways[0] và summary.formula - đều là nội dung bài người học đọc. Trong thân bài, tiêu chí tần suất cũng có mặt gián tiếp ở bước chọn đầu vào: sections[9].steps[0] 'Ghi ra 10-20 tài liệu phòng hay dùng' và application 'liệt kê 10 tài liệu được dùng nhiều nhất'. Câu hỏi hỏi 'tiêu chí để được đưa vào', và ba distractor (dung lượng nhỏ, thư mục nhiều người mở, trình bày đẹp) đều sai rõ, nên người hiểu bài chọn đúng phương án 1 mà không mơ hồ. Tiêu chí quyền riêng tư không bị bỏ khỏi bài: nó là 'Loại' trong diagram[2], là '- thông tin riêng' trong formula, và được quiz[4] hỏi riêng (đáp án 'Nếu đồng nghiệp đọc được cả file này thì có sao không?'). Phần có thật chỉ là độ lệch cách trình bày: thân bài gọi 'bộ lọc ba câu' gồm câu quyền riêng tư, còn diagram/keyTakeaways/formula đặt 'nhiều người cần tra' vào vế lọc và tách quyền riêng tư thành bước loại; summary.action lại nhắc 'bộ lọc ba câu hỏi' ngay sau formula. Đây là chỗ nên làm cho nhất quán (Low), không phải lỗi chấm điểm mức High.",
+    "bang_chung": "Đọc lib/lessons-data/tai-lieu-nen-la-gi-va-khong-nen-dua-gi.json: keyTakeaways[0] = 'Bộ nền chỉ gồm tài liệu còn hiệu lực, đã được duyệt và nhiều người cần tra.'; diagram[1].label = 'Lọc: còn hiệu lực, đã duyệt, nhiều người cần tra'; summary.formula = '... + nhiều người cần tra - thông tin riêng.'; sections[9].steps[0].detail chứa 'tài liệu phòng hay dùng'; quiz[4].correct=1 -> 'Nếu đồng nghiệp đọc được cả file này thì có sao không?'; sections[3] liệt kê ba câu: còn hiệu lực / đã duyệt / cả phòng đọc được có sao không. Thư mục verify-run/L118-2-a không tồn tại; mục này không có phép tính hay mã để chạy."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "unit": "L085-4",
+  "claims": [
+    {
+      "slug": "capstone-mot-hoc-ky-day-hoc-co-ai-co-nguyen-tac",
+      "where": "sections[5].text (cùng thuật ngữ ở sections[8].responses[0].text: 'nhận xét hạnh kiểm')",
+      "quote": "Điểm cuối cùng, kết luận một em có gian lận hay không, đánh giá hạnh kiểm và mọi quyết định có hậu quả với em thuộc về giáo viên.",
+      "claim": "Ở THCS năm 2026, thuật ngữ chính thức cho việc đánh giá phẩm chất học sinh là 'hạnh kiểm'.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu xác minh được: thay 'đánh giá hạnh kiểm' bằng 'đánh giá kết quả rèn luyện' ở sections[5].text và 'nhận xét hạnh kiểm' bằng 'nhận xét kết quả rèn luyện' ở sections[8].responses[0].text. Ý chính của câu (quyết định có hậu quả thuộc về giáo viên) không đổi.",
+      "ghi_chu": "Không mở được nguồn chính thống: hết ngân sách WebSearch của lượt; thuvienphapluat.vn trả 403, moet.gov.vn trả 404, vbpl.vn chỉ hiện 'Đang tải dữ liệu...'. Theo hiểu biết sẵn có (chưa đối chiếu nguồn): Thông tư 22/2021/TT-BGDĐT thay 'hạnh kiểm' bằng 'kết quả rèn luyện' (mức Tốt/Khá/Đạt/Chưa đạt), áp dụng dần từ lớp 6 năm học 2021-2022 tới lớp 9 năm học 2024-2025, nên năm 2026 toàn bộ THCS dùng 'kết quả rèn luyện'. Nếu điều đó đúng thì đây là 'het-han' mức Medium (thuật ngữ lỗi thời, không làm người học làm sai việc gì). Cần mở văn bản trên vbpl.vn hoặc thuvienphapluat.vn để chốt."
+    }
+  ]
+}

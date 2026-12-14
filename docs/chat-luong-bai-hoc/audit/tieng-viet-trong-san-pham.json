@@ -1,0 +1,154 @@
+{
+  "slug": "tieng-viet-trong-san-pham",
+  "id": 1457,
+  "unit": "L062-3",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì ký tự tiếng Việt chiếm nhiều byte hơn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu này cũng đúng: đếm theo byte (strlen của PHP, LENGTH() của MySQL, len() của Go) là nguyên nhân thật và phổ biến khiến độ dài chuỗi tiếng Việt bị tính sai - 'Hương' là 5 ký tự nhưng 7 byte UTF-8. Lời giải chỉ gạt đi bằng 'ai cũng biết và xử lý được', không phải lập luận. Bài van-ban-unicode-va-ma-hoa dạy chính điều này là nguyên nhân ('Ô nhập ghi giới hạn hai trăm ký tự nhưng đếm bằng byte nên cắt tên có dấu sớm hơn'), nên câu này mâu thuẫn với bài kia (AGENTS.md luật 5).",
+      "nguon": null,
+      "de_xuat": "Viết lại phương án nhiễu thành một sai lầm thật nhưng sai, ví dụ 'Vì String.length của JavaScript đếm byte UTF-8' (nó đếm đơn vị UTF-16), hoặc giới hạn câu hỏi vào hàm đếm ký tự ('Vì sao length đếm ký tự vẫn ra số khác nhau cho cùng một tên?').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Thứ tự mặc định sắp theo mã ký tự chứ không theo quy tắc của ngôn ngữ nào",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: đúng với Array.prototype.sort của JavaScript hay sorted() của Python, nhưng thứ tự mặc định của cơ sở dữ liệu đi theo collation (PostgreSQL lấy theo locale của database, MySQL 8 mặc định utf8mb4_0900_ai_ci theo UCA), không theo mã ký tự. Vì vậy phương án nhiễu 'Không xác định vì thứ tự phụ thuộc vào cấu hình của hệ quản trị dữ liệu' bảo vệ được trong ngữ cảnh 'danh sách tên' - thường nằm trong cơ sở dữ liệu. Câu hỏi không nói 'trong JavaScript'.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi vào ngôn ngữ lập trình ('Gọi names.sort() trong JavaScript cho kết quả thế nào?'), và thân bài thêm một câu: sort mặc định của ngôn ngữ so mã ký tự, còn cơ sở dữ liệu so theo collation đã cấu hình.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[3]",
+      "quote": "Chuỗi dài vượt quá giới hạn để kiểm tra cách hệ thống xử lý khi bị cắt",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: câu hỏi 'Kiểm thử cho phần xử lý tiếng Việt nên có gì?' không giới hạn ('quan trọng nhất', 'trước tiên'), và chính bài coi độ dài là một trong bốn chỗ hỏng - cắt chuỗi NFD ở giới hạn có thể tách dấu khỏi chữ, nên kiểm thử cắt chuỗi là việc nên có. Tên người và địa danh thật (options[2]) cũng là dữ liệu kiểm thử hợp lý. Lời giải chuyển sang 'lỗi phổ biến nhất', điều câu hỏi không hỏi.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Bài kiểm nào bắt được lỗi hai tài khoản trùng tên?' hoặc thêm 'quan trọng nhất', rồi viết lại phương án cắt chuỗi thành một sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[2]",
+      "quote": "Vì có ký tự trắng ẩn nằm giữa các chữ",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: câu hỏi là 'Vì sao hai chuỗi ... trông giống hệt nhau có thể không bằng nhau?', và ký tự độ rộng 0 (U+200B) hay khoảng trắng không ngắt (U+00A0) là nguyên nhân thật của đúng hiện tượng đó. Phương án 'bảng mã cũ, một dùng mới' cũng gần với cách bộ gõ Việt gọi tên hai dạng ('Bảng mã: Unicode dựng sẵn / Unicode tổ hợp'). Đáp án đúng còn là phương án dài nhất rõ rệt (70 ký tự so với ~40).",
+      "nguon": null,
+      "de_xuat": "Thêm ràng buộc vào câu hỏi ('dù không có ký tự nào thừa') hoặc thay phương án bằng một hiểu lầm sai thật, ví dụ 'Vì phép so sánh chuỗi phân biệt hoa thường'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "cùng một chữ có thể là một ký tự hoặc hai ba ký tự tuỳ cách biểu diễn",
+      "loai": "su-pham",
+      "vi_sao": "Khái niệm bị hỏi mà thân bài không dạy: chuyện độ dài chỉ có một câu trong sections[3] ('Đếm ký tự cho ra số khác nhau với cùng một câu.'); cơ chế (dạng tổ hợp làm một chữ thành 2-3 điểm mã, length đếm điểm mã/đơn vị UTF-16) chỉ xuất hiện trong lời giải quiz, sau khi người học đã trả lời. Sắp xếp (quiz[1]) cũng chỉ được nêu một câu, không có Intl.Collator/localeCompare hay collation nào được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài (sau khối exercise, không phải trước) một đoạn và một khối code ngắn: 'Hương'.length so với 'Hu\\u031Bo\\u031Bng'.length (5 và 7), và [..].sort() so với sort(new Intl.Collator('vi').compare).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[4].detail",
+      "quote": "Muốn phân biệt Hưng với Hương thì sau đó mới xếp thứ tự ưu tiên khớp có dấu lên trước.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bỏ dấu không làm Hưng và Hương trùng nhau ('hung' khác 'huong'), và chính gợi ý của bài tập nói '\"Hưng\" không chứa \"huong\" dù bỏ dấu'. Ví dụ đúng của va chạm sau khi bỏ dấu là Hương/Hướng/Hưởng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Muốn phân biệt Hương với Hướng hay Hưởng (cùng ra \"huong\")...'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "ba trong bốn có chung một cách chữa là chuẩn hoá về một dạng duy nhất ngay tại cửa vào của hệ thống",
+      "loai": "ky-thuat",
+      "vi_sao": "Tìm kiếm không dấu không được chữa bằng 'chuẩn hoá về một dạng duy nhất' (NFC) mà bằng một phép khác là bỏ dấu (folding), như chính flow và exercise làm. Câu này gộp hai thao tác dưới một tên, và tên NFC/NFD không xuất hiện trong thân bài ngoài lời gọi normalize(\"NFD\") ở bài tập.",
+      "nguon": null,
+      "de_xuat": "Tách rõ: chuẩn hoá NFC chữa so sánh và độ dài; bỏ dấu vào một cột riêng chữa tìm kiếm; collation chữa sắp xếp. Gọi tên NFC/NFD một lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Đặt ở mỗi chỗ so sánh nghe an toàn và nó đảm bảo sẽ có chỗ bị bỏ sót",
+      "loai": "quiz",
+      "vi_sao": "Lời giải chỉ bác phương án 'mỗi chỗ so sánh', không nói vì sao 'Ở tầng cơ sở dữ liệu' sai - trong khi chuẩn hoá ở tầng lưu (trigger, ràng buộc IS NFC NORMALIZED) là cách làm có thật; điểm thiếu của nó là chuỗi truy vấn đi vào phép so sánh không qua tầng đó.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào lời giải: chuẩn hoá ở cơ sở dữ liệu giữ được dữ liệu lưu, nhưng từ khoá tìm kiếm và dữ liệu so sánh trước khi lưu vẫn ở dạng thô.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.loi.choices[1].label",
+      "quote": "So sánh dãy byte của hai chuỗi trông giống nhau",
+      "loai": "su-pham",
+      "vi_sao": "Triệu chứng của tình huống là người dùng gõ 'huong' không dấu và không ra 'Hương' - hai chuỗi không trông giống nhau, nguyên nhân là thiếu bỏ dấu chứ không phải khác dạng byte. Nhánh 'đúng' chẩn đoán một lỗi khác với lỗi được mô tả.",
+      "nguon": null,
+      "de_xuat": "Đổi triệu chứng thành 'gõ đúng \"Hương\" mà vẫn không ra' cho nhánh byte, hoặc đổi nhánh tốt thành 'so khoá tìm kiếm với một bản không dấu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "mọi thứ phía sau làm việc trên dữ liệu đã sạch",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý giữa các trường: 'chuẩn hoá ở cửa vào, không phải ở mỗi chỗ so sánh' xuất hiện ở explanation, diagram, callout, quiz[0], scenario, keyTakeaways, summary và application; cụm 'mọi thứ phía sau làm việc trên dữ liệu đã sạch' lặp gần nguyên văn ở callout, quiz[0].explanation và scenario. whyItMatters và lead mở bằng cùng một câu ('Phần lớn ... được viết với giả định về tiếng Anh').",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở callout; viết lại whyItMatters/lead/closing để mỗi trường thêm một góc nhìn (vd. chi phí sửa dữ liệu bẩn đã lưu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn chỗ hỏng, một nguyên nhân chung",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, nên đọc riêng heading không ra dàn ý; subtitle hứa 'bốn chỗ thư viện mặc định làm sai' nhưng chỉ so sánh và tìm kiếm được phát triển, sắp xếp và độ dài mỗi thứ một câu. Bài cũng không có câu đọc mã/dự đoán đầu ra dù có khối mã.",
+      "nguon": null,
+      "de_xuat": "Mỗi chỗ hỏng một heading dạng mệnh đề; thêm một câu quiz dự đoán đầu ra (vd. 'Hương' === 'Hu\\u031Bo\\u031Bng' và length của hai chuỗi).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[0].detail",
+      "quote": "Máy bàn phím, tệp xuất từ bảng tính và bản dán từ web đều có thể mang dạng riêng.",
+      "loai": "bien-tap",
+      "vi_sao": "'Máy bàn phím' không phải cụm tự nhiên; ý là bộ gõ (Unikey, bàn phím điện thoại) với lựa chọn bảng mã dựng sẵn/tổ hợp.",
+      "nguon": null,
+      "de_xuat": "'Bộ gõ trên máy tính, bàn phím điện thoại, tệp xuất từ bảng tính...'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[5] exercise.starter", "ket_qua": "khop", "ghi_chu": "Chạy bằng node: in 'Khớp: 0/5', khác expectedOutput - trượt đúng như mong đợi."},
+    {"where": "sections[5] exercise.solution", "ket_qua": "khop", "ghi_chu": "Chạy bằng node: in đúng từng ký tự expectedOutput (3 dòng khớp + 'Khớp: 3/5'). Bỏ bước đổi đ thành d thì in '- đang huong' và trượt, nên bài tập phụ thuộc vào cả bốn bước; chuỗi thứ tư đúng là dạng tổ hợp (7 điểm mã, bằng 'Hương' sau NFC)."},
+    {"where": "quiz[1] sort probe", "ket_qua": "khop", "ghi_chu": "Kiểm thêm: Array.sort() mặc định xếp 'Ánh','Ân','Én','Đức' sau mọi chữ không dấu; Intl.Collator('vi') xếp đúng - khớp với khẳng định cho JS, nhưng không cho collation của cơ sở dữ liệu."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "van-ban-unicode-va-ma-hoa", "noi_dung": "Bài kia nêu đếm theo byte là nguyên nhân cắt sai tên có dấu ('Ô nhập ghi giới hạn hai trăm ký tự nhưng đếm bằng byte nên cắt tên có dấu sớm hơn'); bài này để 'Vì ký tự tiếng Việt chiếm nhiều byte hơn' làm phương án sai ở quiz[3]."}
+  ],
+  "diem_manh": "Bài tập fold thất bại-trước-thành-công và phụ thuộc thật vào cả bốn bước (chữ thường, NFD, bỏ dấu, đ→d), có chuỗi tổ hợp thật và một tên gần đúng (Hưng) phải bị loại.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng giải thích cho đồng nghiệp; nhưng chỉ một heading, ý 'chuẩn hoá ở cửa vào' lặp ở gần như mọi trường, và hai trong bốn chỗ hỏng mà subtitle hứa chỉ được nêu một câu."
+}

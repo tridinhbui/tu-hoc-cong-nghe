@@ -1,0 +1,16 @@
+{
+  "unit": "L086-1",
+  "claims": [
+    {
+      "slug": "mot-trang-pham-vi-truoc-khi-bat-dau",
+      "where": "whyItMatters (câu 1)",
+      "quote": "Phần lớn dự án trượt không phải vì làm dở mà vì mỗi người tưởng mình đang làm cùng một thứ.",
+      "claim": "Đa số (phần lớn) dự án thất bại vì hiểu lệch phạm vi/yêu cầu chứ không phải vì thực thi kém.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bỏ lượng từ định lượng 'Phần lớn' hoặc hạ xuống mức không cần số liệu, ví dụ: 'Rất nhiều dự án trượt không phải vì làm dở mà vì mỗi người tưởng mình đang làm cùng một thứ.' Nếu muốn giữ con số, chỉ đưa vào khi có nguồn đã mở được (ví dụ báo cáo PMI Pulse of the Profession) và ghi đúng tỷ lệ của nguồn.",
+      "ghi_chu": "Không xác minh được trong lượt này: hạn mức WebSearch của lượt đã hết ngay ở truy vấn đầu, và trang PMI thử mở trực tiếp trả về HTTP 403. Theo hiểu biết sẵn có (chưa mở lại được nguồn để trích): các khảo sát PMI Pulse of the Profession thường nêu 'thu thập yêu cầu không chính xác' là một nguyên nhân hàng đầu, ở mức khoảng một phần ba số dự án thất bại, không phải đa số; các nguyên nhân khác như thay đổi ưu tiên tổ chức hay thay đổi mục tiêu cũng được nêu ở mức tương đương. Nếu đúng như vậy thì 'phần lớn' là phóng đại, nhưng vì chưa có nguồn mở được nên không hạ thành 'sai'. Câu là phần dẫn nhập động lực, không phải kiến thức người học làm theo, nên rủi ro thấp."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "slug": "ir-cong-bo-thong-tin-va-thoi-diem",
+  "id": 1712,
+  "unit": "L070-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 48.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[11].steps[0].detail",
+      "quote": "Đồng hồ công bố bắt đầu chạy NGAY ở đây, kể cả khi chưa ai trong công ty biết gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Luận điểm trung tâm của bài (đồng hồ chạy từ lúc nào) được dạy theo hai cách không tương thích. flow, paragraph sections[7], keyTakeaways[1] và đáp án quiz[1] ('Từ khi sự kiện phát sinh') nói đồng hồ chạy từ lúc sự cố xảy ra kể cả khi chưa ai biết; nhưng practicePrompt.explanation viết 'Đồng hồ bắt đầu chạy từ lúc đội BIẾT, không từ lúc đội sẵn sàng', và realWorldExample - ví dụ pháp lý duy nhất của bài - viết 'đồng hồ chạy từ lúc tổ chức biết sự cố'. Với GDPR (Điều 33(1): 72 giờ 'after having become aware of it') thì cách sau mới đúng. Lời giải của practicePrompt mâu thuẫn với chính phương án được khoá ('đồng hồ chạy từ khi sự kiện phát sinh').",
+      "nguon": "GDPR Điều 33(1)",
+      "de_xuat": "Chọn một định nghĩa và dùng nhất quán: đồng hồ chạy từ lúc TỔ CHỨC biết (bất kỳ ai trong tổ chức, kể cả đội trực), không từ lúc người công bố biết hay lãnh đạo họp xong. Sửa sections[11].steps[0], sections[7], sections[4].items[0], keyTakeaways[1], summary.commonMistake, quiz[1].options[1], practicePrompt.options[0] theo đó.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Từ khi sự kiện phát sinh, không phải từ khi họp xong",
+      "loai": "dap-an",
+      "vi_sao": "Đáp án được khoá trái với ví dụ thực tế của chính bài (GDPR: tính từ lúc tổ chức biết) và với practicePrompt.explanation. Người học đọc realWorldExample rồi trả lời 'từ lúc tổ chức biết' không có phương án nào để chọn, còn phương án đúng theo khoá là cách đếm mà luật dẫn chứng không dùng.",
+      "nguon": "GDPR Điều 33(1)",
+      "de_xuat": "Đổi đáp án thành 'Từ khi tổ chức biết sự cố, không phải từ khi họp xong' và giữ các nhiễu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "GDPR ở châu Âu và Nghị định 13/2023 ở Việt Nam đều đặt thời hạn 72 giờ để thông báo sự cố lộ lọt dữ liệu cá nhân.",
+      "loai": "thoi-diem",
+      "vi_sao": "Luật Bảo vệ dữ liệu cá nhân 2025 dự kiến có hiệu lực từ 1/1/2026 và có thể đã thay Nghị định 13/2023 làm căn cứ chính ở thời điểm 2026-11. Ngoài ra Nghị định 13 (Điều 23) theo trí nhớ của tôi tính 72 giờ 'sau khi xảy ra hành vi vi phạm', khác với mốc 'từ lúc tổ chức biết' mà câu tiếp theo gán cho cả hai văn bản.",
+      "nguon": null,
+      "de_xuat": "Tra văn bản đang hiệu lực, ghi đúng tên/số hiệu và mốc tính 72 giờ của từng văn bản; nếu hai văn bản đếm khác nhau thì nói rõ.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Một thay đổi có lợi cho người dùng, như nâng giới hạn gọi API lên gấp đôi, có phải thông báo không?",
+      "loai": "quiz",
+      "vi_sao": "Ý 'tính trọng yếu không phân biệt tin tốt hay xấu' không có trong thân bài (sections); nó chỉ nằm ở explanation câu mở đầu, keyTakeaways và summary. Thêm nữa, theo chính thước đo của bài ('có phải đổi việc họ đang làm không') thì nâng giới hạn không buộc ai đổi gì, nên lý lẽ 'cũng khiến người ta thiết kế lại hệ thống' cần được dạy chứ không chỉ khẳng định trong lời giải.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph 'Nhận ra tính trọng yếu' một câu với ví dụ tin tốt vẫn làm người tích hợp đổi việc (vd. bỏ cơ chế giới hạn tốc độ phía họ).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Đồng hồ chạy từ khi sự kiện phát sinh, không từ khi đội DevRel được thông báo.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói về 'thời hạn công bố' và 'thời hạn đã trôi mất bốn ngày' nhưng không bao giờ nói thời hạn đó là bao lâu hay ai đặt ra với một thay đổi API (ngoài luật dữ liệu cá nhân, không có thời hạn pháp định). Người học có thể nghĩ có một thời hạn luật định cho mọi sự cố API.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: với lộ lọt dữ liệu cá nhân thời hạn do luật đặt; với sự cố/thay đổi API, thời hạn do cam kết của chính công ty (SLA, chính sách thông báo thay đổi) - và nêu một mức ví dụ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].left.label",
+      "quote": "Khi người dùng lên tiếng mà đội chưa nói gì",
+      "loai": "bien-tap",
+      "vi_sao": "comparison.left lặp đúng nhãn và gần đúng nội dung của callout sections[5]; người học đọc cùng một ý hai lần cách nhau ba khối.",
+      "nguon": null,
+      "de_xuat": "Gộp vào callout sections[5] và để comparison so hai thứ khác nhau thật (vd. 'không bình luận' và 'trấn an sai').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Đồng hồ chạy từ lúc nào",
+      "loai": "su-pham",
+      "vi_sao": "Heading 'Đồng hồ chạy từ lúc nào' lặp đề tài của heading 'Đếm đúng mốc bắt đầu' ngay trước; list sections[4] và paragraph sections[7] nói cùng một điều hai lần. Dàn ý heading không thành chuỗi lập luận.",
+      "nguon": null,
+      "de_xuat": "Gộp hai mục; đổi heading thành mệnh đề (vd. 'Bốn ngày mất đi trước khi người công bố biết').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Rất ít thiệt hại đến từ việc nói sai; gần hết đến từ việc nói muộn.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu xuất hiện ở whyItMatters, lead, callout sections[8] và application.secondary - bốn lần.",
+      "nguon": null,
+      "de_xuat": "Giữ ở lead; các vị trí sau thêm góc nhìn khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Người đang tích hợp có phải đổi việc họ đang làm khi biết tin không",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 68 ký tự bên ba nhiễu 35-48 ký tự; quiz[4] cũng vậy ('Vì khoảng trống thông tin...' bên 'Vì khách hàng sẽ huỷ ngay'). Vi phạm luật 6 AGENTS.md, đoán được bằng chọn phương án dài nhất.",
+      "nguon": null,
+      "de_xuat": "Kéo dài các nhiễu bằng sai lầm thật (vd. 'Sự cố có kéo dài quá 10 phút hoặc ảnh hưởng quá 1% tài khoản không').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Đây là chỗ trễ hạn nhiều nhất, và luôn với một lý do nghe rất hợp lý từ bên trong",
+      "loai": "quiz",
+      "vi_sao": "Lời giải không giải thích vì sao đáp án đúng, chỉ bàn về lý do trễ hạn (đợi bản vá).",
+      "nguon": null,
+      "de_xuat": "Nói vì sao mỗi mốc nội bộ (họp xong, pháp chế duyệt, có bản vá) không phải mốc đếm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[0].explanation",
+      "quote": "Equally, leadership's own sense of importance is not the test",
+      "loai": "ban-dich",
+      "vi_sao": "Lời giải quiz bản EN dài hơn bản Việt và thêm ý không có trong bản Việt (quiz[0], [1], [2], [3], [4]); nội dung EN không còn khớp bản Việt hiện tại. Khoá đáp án EN khớp vị trí. Bản EN mang theo nguyên mâu thuẫn về mốc đồng hồ.",
+      "nguon": null,
+      "de_xuat": "Đồng bộ lại sau khi sửa bản Việt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "GDPR ở châu Âu và Nghị định 13/2023 ở Việt Nam đều đặt thời hạn 72 giờ để thông báo sự cố lộ lọt dữ liệu cá nhân. — Nghị định 13/2023 còn là căn cứ hiện hành ở 2026-11 không, hay đã bị Luật Bảo vệ dữ liệu cá nhân 2025 thay thế; thời hạn trong văn bản hiện hành là bao nhiêu?",
+    "đồng hồ chạy từ lúc tổ chức biết sự cố, không phải từ lúc lãnh đạo họp xong về nó — mốc 72 giờ của văn bản Việt Nam tính từ lúc biết hay từ lúc xảy ra vi phạm?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống webhook đổi trường amount từ số sang chuỗi chạy xuyên suốt paragraph, scenario và flow, cho thấy cụ thể bốn ngày mất đi qua từng tầng nội bộ.",
+  "giong_van": "Câu rõ và có ví dụ cụ thể, nhưng lặp nhiều: hai heading cùng đề tài, callout và comparison cùng nhãn, một câu khẩu hiệu xuất hiện bốn lần."
+}

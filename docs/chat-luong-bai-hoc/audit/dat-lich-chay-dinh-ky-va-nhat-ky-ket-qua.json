@@ -1,0 +1,121 @@
+{
+  "slug": "dat-lich-chay-dinh-ky-va-nhat-ky-ket-qua",
+  "id": 2456,
+  "unit": "L127-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Tin rằng lịch đã đặt là đủ thì bạn chỉ biết khi có người than phiền.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bộ kích hoạt theo giờ của Apps Script có cài đặt email báo lỗi (failure notification, mặc định gửi tóm tắt hằng ngày) và trang Lần thực thi (Executions) ghi mọi lần chạy kèm trạng thái. Bài nói như thể không có kênh nào báo lỗi; sections[3] còn viết \"Trong cả hai trường hợp không có gì trên màn hình báo cho bạn\". Người học sẽ không biết tìm tới hai công cụ có sẵn này khi chẩn đoán.",
+      "nguon": null,
+      "de_xuat": "Nêu email báo lỗi và trang Lần thực thi như lớp có sẵn, rồi nói rõ vì sao vẫn cần tab nhật ký: email chỉ báo khi kịch bản ném lỗi, không báo kịch bản chạy xong nhưng làm sai (đọc nhầm cột), và không cho thấy số liệu từng lần chạy trong bảng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Không có dòng nghĩa là không có lần chạy.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nhật ký do chính kịch bản ghi, nên khi bộ kích hoạt vẫn chạy nhưng kịch bản hỏng trước bước ghi (đúng tình huống lỗi quyền truy cập ở sections[9].nodes.s2 và realWorldExample) thì cũng không có dòng. Khoảng trống nghĩa là 'không có lần chạy tới được bước ghi nhật ký', không phải 'không có lần chạy'. keyTakeaways[4] lặp lại cùng khẳng định.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'không có lần chạy nào tới được bước ghi nhật ký' và chỉ người học mở trang Lần thực thi để phân biệt lịch không chạy với lịch chạy nhưng hỏng sớm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "lịch chạy đã dừng vì kịch bản gặp lỗi quyền truy cập sau khi đổi thư mục",
+      "loai": "ky-thuat",
+      "vi_sao": "Thông thường bộ kích hoạt vẫn tiếp tục kích hoạt theo lịch và từng lần chạy thất bại, chứ không 'dừng'; trừ trường hợp cần cấp quyền lại. Cách diễn đạt khiến người học tìm lỗi ở lịch thay vì ở lần thực thi.",
+      "nguon": null,
+      "de_xuat": "Viết 'mỗi lần chạy đều hỏng vì lỗi quyền truy cập' hoặc tra tài liệu về trường hợp bộ kích hoạt bị vô hiệu hoá rồi nêu đúng điều kiện.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Thêm dòng mới phía dưới, thỉnh thoảng cất bản cũ sang tab khác",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không nói gì về việc nhật ký phình to hay cách cất bớt dòng cũ; đáp án đúng chứa một thao tác chỉ xuất hiện trong quiz.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout hoặc paragraph về việc cất nhật ký cũ (ví dụ mỗi quý chuyển sang tab Nhật ký_lưu) mà không xoá.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Nhờ AI viết đoạn mã ghi thêm một dòng vào tab này mỗi khi kịch bản chạy, đọc kỹ và tự giải thích từng dòng bằng lời của bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Bài yêu cầu người học đọc và giải thích mã ghi nhật ký nhưng không có khối code nào cho thấy đoạn mã ấy trông thế nào (appendRow, try/catch ghi lỗi). Phần cơ chế cụ thể nhất của bài chỉ nằm trong lời mô tả của aiLab.",
+      "nguon": null,
+      "de_xuat": "Thay khối list sections[10] (lặp lại flow) bằng một khối code ngắn có chú thích: try { … sheet.appendRow([new Date(), 'nhac-han', soDong, 'OK']) } catch (e) { appendRow([…, 'LỖI: ' + e.message]) }, caption nói vì sao ghi cả nhánh lỗi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: kịch bản chạy mà bạn không thấy",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; flow, aiLab, comparison, callout, scenario, list nối nhau không có mệnh đề dẫn. Đọc heading không ra được dàn ý lập luận. Thêm nữa list (sections[10]) và closing là hai khối liệt kê đứng liền nhau.",
+      "nguon": null,
+      "de_xuat": "Đổi một heading nhãn thành mệnh đề và thay list cuối bằng paragraph nối (hoặc khối code ở trên) để phá chuỗi liệt kê.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Để Google tính tiền theo số lần kịch bản đã chạy mỗi ngày",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; tương tự quiz[3].options[0] 'Xoá dòng cũ của hôm qua và ghi đè lên để bảng luôn gọn'. Câu hỏi dễ loại trừ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhầm lẫn thật, ví dụ 'Để thay cho email báo lỗi của Google, vốn không gửi khi kịch bản lỗi' hoặc 'Chỉ cần khi kịch bản gửi thư ra ngoài'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một tab nhật ký ghi mỗi lần chạy một dòng trả lại cho bạn khả năng nhìn thấy mà không phải ngồi canh.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý 'lịch chạy làm mất khả năng nhìn thấy, nhật ký trả lại' lặp ở whyItMatters, lead, summary.keyIdea, feynman.oneLiner và closing mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở whyItMatters; viết lại closing/keyIdea thành một góc nhìn mới (ví dụ khoảng trống cũng là dữ liệu).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "explanation: \"Tin rằng lịch đã đặt là đủ thì bạn chỉ biết khi có người than phiền.\" — Apps Script ở 2026-11 còn email báo lỗi bộ kích hoạt (mặc định hằng ngày) và trang Executions không?",
+    "realWorldExample: \"lịch chạy đã dừng vì kịch bản gặp lỗi quyền truy cập\" — bộ kích hoạt theo giờ có bị tự vô hiệu hoá khi lần chạy lỗi quyền, hay vẫn kích hoạt và từng lần thất bại?",
+    "quiz[2].explanation: \"Lịch chạy theo giờ thường chạy trong một khoảng quanh giờ đã chọn chứ không chính xác từng phút\" — bộ kích hoạt ngày vẫn chạy ngẫu nhiên trong khung một giờ đã chọn?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tình huống sáng thứ Ba nhật ký trống và phép so người bảo vệ ký sổ gắn rất sát việc thật của người đi làm.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng cùng một ý được nói lại ở năm vị trí và bài chỉ có một heading nên đọc như chuỗi khối."
+}

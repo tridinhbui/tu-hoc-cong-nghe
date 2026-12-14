@@ -1,0 +1,129 @@
+{
+  "slug": "sql-co-ban-cho-ky-su-he-thong",
+  "id": 1436,
+  "unit": "L060-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 1,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 48.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1]",
+      "quote": "INNER JOIN và LEFT JOIN khác nhau ra sao?",
+      "loai": "quiz",
+      "vi_sao": "Thân bài không dạy JOIN: không có câu nào phân biệt INNER/LEFT, không có ví dụ ghép bảng; JOIN chỉ xuất hiện như một từ trong formula.equation và nhãn flow 'FROM và JOIN lấy tập nguồn'. Vậy mà quiz[1] và practicePrompt (một phần sáu số câu) kiểm đúng điều đó, và summary gọi nó là sai lầm thường gặp.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn + khối code SQL nhỏ (3 dịch vụ, 4 lượt gọi) chạy được bằng sqlite3, cho thấy INNER JOIN mất dịch vụ không có lượt gọi còn LEFT JOIN giữ lại với COUNT(c.id) = 0. Lưu ý vị trí: thêm sau khối sim (sections[4]) để không dời chỉ số khối thực hành.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "bảng tổng hợp thiếu 13 dịch vụ và mọi tỷ trọng đều sai",
+      "loai": "ky-thuat",
+      "vi_sao": "Trong chính tình huống của câu (13 dịch vụ chưa có lượt gọi), bỏ các dịch vụ 0 lượt gọi không làm đổi tổng lượt gọi, nên tỷ trọng lượt gọi của 187 dịch vụ còn lại vẫn đúng. Cái sai là danh sách thiếu dịch vụ và mọi trung bình 'theo dịch vụ'. Lý do được dạy sai khiến người học đánh giá sai mức độ hậu quả.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'bảng thiếu 13 dịch vụ, nên mọi chỉ số tính trên số dịch vụ (trung bình mỗi dịch vụ, tỷ lệ dịch vụ có lỗi) đều sai'; hoặc dùng chiều ngược lại (lượt gọi của dịch vụ chưa khai báo bị mất) nếu muốn nói tổng sai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "\"type\": \"formula\"",
+      "loai": "su-pham",
+      "vi_sao": "Bài SQL không có một khối code SQL nào, không có heading nào; người học không thấy một truy vấn hoàn chỉnh và kết quả của nó ngoài khối sim. realWorldExample nói 'một truy vấn khoảng mười dòng lệnh' mà không đưa truy vấn.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code language sql cho truy vấn ở formula.example (WHERE + GROUP BY + HAVING) kèm caption nêu đầu ra; thêm heading mệnh đề (vd. 'Truy vấn chạy theo thứ tự khác thứ tự bạn viết').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "FROM và JOIN trước, rồi WHERE, rồi GROUP BY, rồi HAVING, cuối cùng mới SELECT và ORDER BY",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài 91 ký tự, ba nhiễu 19-34 ký tự ('WHERE luôn chạy đầu tiên') - mẹo chọn phương án dài nhất trả lời đúng; vi phạm luật 6 AGENTS.md. Câu mở đầu cũng có nhiễu ngắn 'Nối hai bảng lại với nhau' bên cạnh đáp án 75 ký tự.",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu đầy đủ chuỗi sai, vd. 'FROM, rồi SELECT, rồi WHERE, rồi GROUP BY và HAVING, cuối cùng ORDER BY'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "không thể dùng tên cột đặt ở SELECT trong mệnh đề WHERE",
+      "loai": "ky-thuat",
+      "vi_sao": "Đúng với SQL chuẩn, PostgreSQL, SQL Server, MySQL; nhưng SQLite chấp nhận bí danh trong WHERE (đã chạy: SELECT err*10 AS e10 FROM calls WHERE e10 > 0 trả kết quả). Câu tuyệt đối không nêu ngoại lệ.",
+      "nguon": null,
+      "de_xuat": "Thêm 'trong phần lớn hệ quản trị (SQLite là ngoại lệ dễ gây nhầm)'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "Đổi sang LEFT JOIN để thấy 13 dịch vụ chưa có lượt gọi",
+      "loai": "ky-thuat",
+      "vi_sao": "Đổi sang LEFT JOIN mà vẫn COUNT(*) thì 13 dịch vụ hiện ra với 1 lượt thay vì 0 (đã chạy sqlite3: LEFT JOIN + COUNT(*) cho dịch vụ c = 1, COUNT(c.id) = 0); và WHERE đặt trên bảng phải biến LEFT JOIN thành INNER. Hai bẫy này là sai lầm thường gặp ngay sau khi đổi JOIN, bài không nêu.",
+      "nguon": null,
+      "de_xuat": "Thêm callout 'Bẫy' trong thân bài về COUNT(cột bảng phải) và điều kiện bảng phải đặt trong ON.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Bốn câu lệnh đầu tiên đã giải quyết phần lớn nhu cầu",
+      "loai": "bien-tap",
+      "vi_sao": "SELECT, WHERE, GROUP BY, JOIN là mệnh đề (clause) của một câu lệnh SELECT, không phải bốn câu lệnh; keyTakeaways gọi đúng là 'mệnh đề'. explanation cũng gọi GROUP BY là 'câu lệnh mà người vận hành hệ thống dùng nhiều nhất'.",
+      "nguon": null,
+      "de_xuat": "Thống nhất 'mệnh đề'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Sắp xếp toàn bộ kết quả trả về theo thứ tự tăng dần hoặc là giảm dần xuống",
+      "loai": "bien-tap",
+      "vi_sao": "Câu độn chữ cho đủ độ dài ('hoặc là giảm dần xuống') nghe không tự nhiên.",
+      "nguon": null,
+      "de_xuat": "'Sắp xếp kết quả theo một cột, tăng hoặc giảm dần'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "practicePrompt INNER/LEFT JOIN",
+      "ket_qua": "khop",
+      "ghi_chu": "Dựng bảng thử trong sqlite3: INNER JOIN làm mất dịch vụ không có lượt gọi; LEFT JOIN giữ lại, COUNT(*)=1 còn COUNT(c.id)=0."
+    },
+    {
+      "where": "quiz[4].explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "sqlite3 chấp nhận bí danh SELECT trong WHERE; khẳng định đúng với SQL chuẩn/PostgreSQL, không đúng tuyệt đối."
+    },
+    {
+      "where": "sections[4] sim having-avg",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission 'having-avg' có trong lib/tools/sql/missions.ts và mission-ids.json; đáp án mẫu dùng HAVING AVG(price) > 5000000 khớp task."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Đây là câu lệnh mà người vận hành hệ thống dùng nhiều nhất - có căn cứ nào cho 'nhiều nhất' không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow thứ tự thực thi giải thích được vì sao điều kiện về tổng chỉ đặt ở HAVING, kèm số dòng giảm dần qua từng bước.",
+  "giong_van": "Câu ngắn, rõ, thuật ngữ SQL giữ nguyên; nhưng không có heading nào và thiếu mã SQL làm bài đọc như phần tóm tắt."
+}

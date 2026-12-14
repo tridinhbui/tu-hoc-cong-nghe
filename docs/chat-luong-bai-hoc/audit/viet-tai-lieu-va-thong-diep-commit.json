@@ -1,0 +1,139 @@
+{
+  "slug": "viet-tai-lieu-va-thong-diep-commit",
+  "id": 1270,
+  "unit": "L057-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 2, "T4": 2, "T5": 2, "T6": 3},
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Lựa chọn “Vì phần cái gì nhanh…” cũng đúng và là một lý do thật",
+      "loai": "dap-an",
+      "vi_sao": "Lời giải tự nhận một phương án nhiễu cũng đúng, trong khi câu hỏi \"Vì sao phần vì sao lại có giá trị hơn phần cái gì?\" không giới hạn (không có \"chủ yếu\"/\"quan trọng nhất\"). Người chọn options[0] có hiểu bài vẫn bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại options[0] thành một sai lầm thật (vd. \"Vì phần vì sao không bao giờ cần cập nhật nên viết một lần là xong\"), hoặc thêm \"chủ yếu\" vào câu hỏi và để lời giải nói vì sao lý do kia yếu hơn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "nhưng lý do đầu mạnh hơn",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí (\"lý do đầu\"); thứ tự phương án quiz bị balanceLessonQuizzes đảo, trong tệp dựng đáp án đang ở chỉ số 2, nên \"đầu\" trỏ sai.",
+      "nguon": null,
+      "de_xuat": "Gọi đáp án bằng nội dung: \"nhưng lý do 'phần cái gì thì đọc mã cũng suy ra được' mạnh hơn\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Mã số công việc cũng nên có nhưng nó là liên kết chứ không phải nội dung",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi \"Thông điệp commit nên ghi gì?\" không giới hạn, và lời giải tự nhận phương án nhiễu \"Tên tính năng hoặc mã số công việc\" cũng nên có. Một người hiểu bài bảo vệ được phương án đó.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Phần nào của thông điệp commit không ai khác viết được thay bạn?\" hoặc thay nhiễu bằng một sai lầm thật (vd. \"Chỉ cần ghi 'sửa lỗi' vì chi tiết đã có trong bản diff\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì nó thường mô tả chi tiết cài đặt vốn thay đổi thường xuyên hơn phần giao diện",
+      "loai": "dap-an",
+      "vi_sao": "Nhiễu cũng đúng: chính bài này nói AI viết phần \"cái gì và thế nào ... các bước cài đặt\", và bài tai-lieu-va-ban-giao-hieu-biet dạy rằng tài liệu mô tả lại điều mã đã nói lỗi thời trong vài tuần. Người hiểu bài bảo vệ được phương án này; lời giải không bác nó.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một nhiễu sai thật, hoặc để lời giải giải thích vì sao lý do khối lượng (viết nhiều hơn mức bảo trì nổi) mới là cái riêng của tài liệu do AI sinh.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Thông điệp commit ghi VÌ SAO - bản khác biệt đã nói rõ những dòng nào đổi.",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá không báo trước: quy ước của Git (git commit --help, mục DISCUSSION) là mở thông điệp bằng một dòng tiêu đề ngắn tóm tắt thay đổi (cái gì), dòng này được dùng làm tiêu đề trong git log --oneline, format-patch; phần thân mới nói vì sao. Bài không nhắc dòng tiêu đề, nên người học có thể viết commit chỉ có lý do mà thiếu tóm tắt.",
+      "nguon": "git commit --help, mục DISCUSSION (bản cài cục bộ)",
+      "de_xuat": "Thêm một đoạn và một ví dụ commit: dòng tiêu đề tóm tắt thay đổi, dòng trống, thân nói vì sao và phương án đã bác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Một thông điệp mô tả đã đổi những dòng nào là vô dụng vì bản khác biệt đã nói điều đó.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề bài có \"thông điệp commit\" nhưng phần này chỉ có một đoạn ba câu, không có một thông điệp commit mẫu nào (tốt hay xấu), không có cách AI tham gia viết commit. T3 thiếu ví dụ thật.",
+      "nguon": null,
+      "de_xuat": "Thêm cặp ví dụ trước/sau (\"Sửa hàm tinh_phi\" so với tiêu đề + thân nói lý do) và cách nhờ AI viết dòng tiêu đề từ diff rồi tự viết thân.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một thông điệp mô tả đã đổi những dòng nào là thông điệp vô dụng, vì bản khác biệt đã nói điều đó rồi.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample không phải ví dụ thật (không công ty, không tình huống) và gần như chép nguyên sections[8]. Cùng kiểu lặp: whyItMatters và lead gần trùng câu; \"tài liệu sai còn tệ hơn không có tài liệu ... vì người ta tin nó\" xuất hiện ở sections[10], quiz[3].explanation và feynman.oneLiner; feynman.rows lặp lại khối comparison.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống cụ thể (một commit cũ mà thân thông điệp cứu được người sửa sau), và viết lại các trường sau để thêm góc nhìn chứ không chép câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Ranh giới giữa hai nửa",
+      "loai": "su-pham",
+      "vi_sao": "Các heading (\"Ranh giới giữa hai nửa\", \"Cách chia việc\", \"Thông điệp commit\", \"Một mặt trái\") là nhãn, không phải mệnh đề; đọc riêng không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Viết thành mệnh đề, vd. \"Mã giữ được cái gì, không giữ được vì sao\", \"Chia việc theo ranh giới thông tin\", \"Commit: tiêu đề nói cái gì, thân nói vì sao\", \"Viết rẻ đi, bảo trì thì không\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì nó hạ chi phí trả ngay của một việc mà lợi ích nằm ở tương lai",
+      "loai": "quiz",
+      "vi_sao": "Cơ chế \"lợi ích nằm ở tương lai\" của thiên kiến hiện tại không được dạy trong thân bài, chỉ được gọi tên qua \"bài về thiên kiến hiện tại\". Thêm nữa options[3] (\"viết nhanh hơn ... tiết kiệm thời gian\") là cùng một ý ở mức nông, lời giải chỉ nói \"chứ không phải chỉ là làm nhanh hơn\" - đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài giải thích cơ chế: chi phí trả ngay, lợi ích rải ra tương lai nên bị hoãn; và đổi options[3] thành một sai lầm khác hẳn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "phần đó thường gần đúng và sửa nhanh hơn viết mới",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định không có cơ sở và ngược tinh thần bài (AI chỉ đoán được lý do). Lời giải cũng không bác phương án \"Yêu cầu nó nêu nguồn cho từng phần lý do\" - sai vì mô hình sẽ bịa nguồn cho lý do không có trong mã, một điểm đáng dạy.",
+      "nguon": null,
+      "de_xuat": "Bỏ \"thường gần đúng\"; nói: chỉ giữ lý do mà người biết xác nhận, còn lại xoá hoặc đánh dấu chưa xác nhận; thêm một câu bác phương án đòi nêu nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "bản khác biệt",
+      "loai": "bien-tap",
+      "vi_sao": "\"bản khác biệt\" là dịch tự chế của \"diff\", thuật ngữ phổ biến nên giữ nguyên; xuất hiện ở nhiều trường (sections[8], quiz[2], keyTakeaways[3], realWorldExample).",
+      "nguon": null,
+      "de_xuat": "Dùng \"diff\" (hoặc \"diff - phần khác biệt\" ở lần đầu).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {"slug": "tai-lieu-va-ban-giao-hieu-biet", "noi_dung": "Bài kia dạy tài liệu mô tả lại điều mã đã nói (chi tiết cài đặt) lỗi thời trong vài tuần; quiz[3] của bài này coi chính lý do đó là phương án sai."}
+  ],
+  "diem_manh": "Ranh giới 'cái gì nằm trong mã, vì sao thì không' được nêu sắc, và khối aiLab bắt người học tìm lý do bịa trong tài liệu do AI viết là bài tập sát việc thật.",
+  "giong_van": "Câu ngắn, rõ, giọng nói chuyện; nhưng heading là nhãn, nhiều câu lặp nguyên văn giữa sáu trường, và 'bản khác biệt' thay cho 'diff'."
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "kiem-soat-noi-bo-va-danh-gia-rui-ro-lam-dung",
+  "id": 1254,
+  "unit": "L051-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lựa chọn kia đều là chi phí thật của loại kiểm soát này.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi 'Vì sao không nên dùng ngăn trước cho mọi thao tác rủi ro?' không giới hạn ('lớn nhất'), nên khi lời giải tự nhận ba nhiễu đều là chi phí thật thì ba nhiễu cũng là câu trả lời đúng - người hiểu bài bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Thêm 'chi phí lớn nhất' vào câu hỏi, hoặc thay các nhiễu bằng hiểu lầm thật (vd. 'Vì ngăn trước không chặn được người có ý đồ xấu').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Vì sao tách nhiệm vụ lại là biện pháp hiệu quả?",
+      "loai": "quiz",
+      "vi_sao": "Tách nhiệm vụ (separation of duties) chỉ xuất hiện ở closing - không có trong thân bài, list, scenario hay feynman. Quiz chấm điểm một khái niệm bài không dạy.",
+      "nguon": null,
+      "de_xuat": "Đưa tách nhiệm vụ vào thân bài (paragraph sau sections[7]) với cơ chế 'hai người độc lập cùng sai' và giới hạn khi không độc lập; closing chỉ nhắc lại.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Ngăn ngay trước nhưng ngược lại chỉ áp dụng cho những trường hợp vượt một ngưỡng nhất định",
+      "loai": "quiz",
+      "vi_sao": "Đề không nói thao tác có đảo ngược được không, trong khi chính scenario (ket_chi_ghi) dạy rằng với thao tác không đảo ngược thì 'Phát hiện sau không cứu được'. Ngăn trước theo ngưỡng là biện pháp chuẩn (vd. chuyển tiền lớn cần duyệt) và lời giải tự gọi nó là 'câu trả lời tốt thứ hai' - nhiễu cũng đúng. Câu chữ phương án còn bị chèn 'ngay', 'nhưng ngược lại' vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Nói rõ trong đề thao tác đảo ngược được (có khôi phục nhanh), và viết lại phương án thứ ba thành câu tự nhiên.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "lead",
+      "quote": "Phần lớn thiệt hại nội bộ không đến từ ý đồ xấu mà từ một người có quá nhiều quyền làm một thao tác sai trong lúc vội.",
+      "loai": "bien-tap",
+      "vi_sao": "lead trùng nguyên văn whyItMatters. Câu 'chặn một thao tác chạy nghìn lần mỗi ngày để phòng một trường hợp mỗi năm là đánh đổi rất tệ' lặp ở sections[5], quiz[2].explanation và scenario; realWorldExample chép lại comparison/callout.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để mở bằng tình huống; các trường sau thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Ba lựa chọn kia đều là mục đích thật và đều là mục đích phụ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khung 'mục đích chính là giới hạn sai sót của người tốt' được dạy như đồng thuận, trong khi kiểm soát nội bộ chuẩn (COSO) đặt chống gian lận, độ tin cậy báo cáo và tuân thủ là mục tiêu ngang hàng. Đây là quan điểm thiết kế hợp lý nhưng cần nói là quan điểm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu nói đây là lựa chọn thiết kế, và giới hạn của nó (với gian lận có chủ đích vẫn cần tách nhiệm vụ).",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "PHÁT HIỆN SAU: tìm ra nó đã xảy ra. Rẻ hơn nhiều và cần một người thật sự nhìn.",
+      "loai": "su-pham",
+      "vi_sao": "Heading 'Ba loại, và cách phối hợp' hứa cách phối hợp nhưng chỉ có một list ba dòng; cả bài chỉ có một paragraph. Phần 'đánh giá rủi ro lạm dụng' trong tiêu đề chỉ có một đoạn, không có kỹ thuật cụ thể (quyền tối thiểu, break-glass, nhật ký kiểm toán, ngưỡng hai người duyệt). Cơ chế được nêu chứ không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giải thích cách chọn loại kiểm soát theo tần suất × khả năng đảo ngược, và một ví dụ đánh giá cụ thể.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Vì nó phân tán quyền truy cập lực nên rốt cuộc giảm được động cơ lạm dụng của chính từng người",
+      "loai": "bien-tap",
+      "vi_sao": "Câu bị chèn chữ để kéo dài: 'quyền truy cập lực' vô nghĩa, 'của chính', 'ở ngay trong hệ thống' cũng xuất hiện ở quiz[1].options[1], quiz[3].options[2], openingOptions[2] ('và đồng thời tiêu chuẩn'). Tiếng Việt không tự nhiên, lộ phương án nhiễu.",
+      "nguon": null,
+      "de_xuat": "Viết lại các phương án nhiễu bằng sai lầm thật thay vì chèn từ đệm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ ba là câu trả lời tốt thứ hai",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên chỉ là Low, nhưng nên gọi bằng nội dung.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'Ngăn trước theo ngưỡng là câu trả lời tốt thứ hai'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Phần lớn thiệt hại nội bộ không đến từ ý đồ xấu mà từ một người có quá nhiều quyền làm một thao tác sai trong lúc vội. — các khảo sát insider threat cho thấy sơ suất chiếm đa số SỐ VỤ, nhưng 'phần lớn thiệt hại' (theo chi phí) có đúng không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario xoá nhầm bảng sản xuất dẫn người học qua đúng chuỗi quyết định bài dạy, và bảng feynman toà chung cư ánh xạ rõ ba loại kiểm soát cùng chi phí của từng loại.",
+  "giong_van": "Câu ngắn và có lập luận ở comparison/callout, nhưng thân bài mỏng, lặp nguyên câu giữa các trường, và nhiều phương án nhiễu bị chèn từ đệm nghe như dịch máy."
+}

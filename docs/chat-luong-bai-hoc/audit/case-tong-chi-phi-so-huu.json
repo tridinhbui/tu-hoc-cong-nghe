@@ -1,0 +1,132 @@
+{
+  "slug": "case-tong-chi-phi-so-huu",
+  "id": 1008,
+  "unit": "L039-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 72.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[2].text",
+      "quote": "Bỏ phần thứ hai thì phương án tự dựng luôn thắng; bỏ phần thứ ba thì nó luôn thua.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định 'luôn' sai ngay với số của chính bài: chart sections[9] cho thấy tự dựng rẻ hơn khi giờ vận hành ít (vd. 40 + 10 giờ = 50 < 94 dù không trừ phần dùng lại), còn nhánh 'don-gian' của scenario bỏ phần dùng lại mà ra hoà 70 = 70 chứ không thua. Người học dễ kết luận phần dùng lại luôn quyết định.",
+      "nguon": null,
+      "de_xuat": "Viết 'Bỏ phần thứ hai thì bảng so nghiêng về tự dựng; bỏ phần thứ ba thì nó bị tính đắt hơn thực tế'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Chia đều cho số năm dự kiến sử dụng để làm phẳng chi phí",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: khấu hao một khoản một lần (chi phí chuyển đổi) đều theo số năm sử dụng là cách chuẩn để đưa nó vào tổng chi phí sở hữu theo tháng, và chính sections[7] dặn 'tính cho ba năm'. Thân bài không dạy phải 'đưa vào ngay' thay vì phân bổ; công thức ở sections[3] thậm chí không có vế chi phí chuyển đổi.",
+      "nguon": null,
+      "de_xuat": "Đổi nhiễu thành sai lầm thật (vd. 'Chỉ tính khi đã quyết định đổi phương án') và thêm vế chi phí chuyển đổi vào công thức hoặc paragraph.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.question",
+      "quote": "Phương án A rẻ hơn 4 triệu/tháng nhưng cần 3 ngày công vận hành.",
+      "loai": "quiz",
+      "vi_sao": "Không nói phương án B cần bao nhiêu ngày công; nếu B cũng cần 1-2 ngày thì phần chênh công người nhỏ hơn 4 triệu và đáp án đảo. Đáp án khoá ngầm giả định B bằng không.",
+      "nguon": null,
+      "de_xuat": "Viết 'cần thêm 3 ngày công vận hành so với B'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].equation",
+      "quote": "Tổng chi phí sở hữu = Giá thuê + (Giờ vận hành × Đơn giá giờ) − Phần dùng lại được",
+      "loai": "su-pham",
+      "vi_sao": "Công thức chỉ có ba vế, trong khi sections[6] và keyTakeaways[3] nói chi phí chuyển đổi và chi phí học cũng là khoản phải tính; người học không biết đặt chúng vào đâu. Bài tập và scenario cũng bỏ qua chúng.",
+      "nguon": null,
+      "de_xuat": "Thêm vế 'chi phí một lần phân bổ theo kỳ (chuyển đổi, học)' hoặc nói rõ công thức là bản theo tháng, chưa gồm khoản một lần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].items[0]",
+      "quote": "Ước lượng thô còn hơn bỏ trống - một con số sai vẫn đưa được công người vào bảng so sánh.",
+      "loai": "bien-tap",
+      "vi_sao": "Hai khối list (sections[6], sections[7]) liền nhau không đoạn nối và không heading riêng cho nhóm mẹo; ý 'ước lượng thô vẫn tốt hơn bỏ trống' lặp với variables[1].description của formula.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph nối hoặc heading 'Ước lượng thô vẫn đổi được thứ hạng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Nó được tính theo cấu hình tối đa chứ không theo mức dùng thật",
+      "loai": "quiz",
+      "vi_sao": "Với máy thuê cấp sẵn, trả theo cấu hình đặt chứ không theo mức dùng là đúng và cũng là một lý do giá thuê đánh lừa; nhiễu đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một sai lầm rõ ràng hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "phần lớn chi phí thật của một hệ thống là thời gian người ta bỏ ra để giữ nó chạy",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'giá thuê là phần duy nhất nhìn thấy' lặp ở lead, explanation, formula.variables[0], quiz[0], keyTakeaways[0], closing[0]. Bài cũng thiếu whyItMatters và không có callout 'Sai lầm thường gặp' trong thân bài.",
+      "nguon": null,
+      "de_xuat": "Rút bớt lặp, thêm whyItMatters và một callout bẫy (vd. tính giờ công bằng 0 vì 'đội có sẵn').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Tổng chi phí sở hữu",
+      "loai": "bien-tap",
+      "vi_sao": "Không nêu thuật ngữ gốc TCO / total cost of ownership, và 'dịch vụ quản lý sẵn' không kèm 'managed service' - người học không tra cứu tiếp được.",
+      "nguon": null,
+      "de_xuat": "Thêm '(TCO - total cost of ownership)' và 'managed service' ở lần đầu xuất hiện.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 -I: 98 / 94 / Rẻ nhất: Quản lý sẵn đúng expectedOutput."
+    },
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In 40 / 90 / Rẻ nhất: Tự dựng - trượt đúng thiết kế."
+    },
+    {
+      "where": "sections[9] chart.series",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Hai đường tuyến tính, cắt nhau ở x = 62/dongia + 4 (66 giờ khi đơn giá 1); không NaN."
+    },
+    {
+      "where": "sections[10] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "60 × 0,5 = 30; 40 + 30 − 20 = 50; 40 + 30 = 70 đều đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Công thức, bài tập, chart và scenario dùng cùng một cơ chế và cho thấy công vận hành đảo thứ hạng bằng số tính lại được.",
+  "giong_van": "Giọng tự nhiên, câu ngắn, có lập luận vì sao; vài câu 'luôn' tuyệt đối và ý giá thuê lặp ở nhiều trường."
+}

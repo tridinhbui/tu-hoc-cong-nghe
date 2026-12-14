@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "dan-mot-lan-dung-mai-cho-viec-lap-lai",
+    "where": "quiz[4].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Để chọn đúng phương án keyed ('Đó là bình thường, nên bản dặn phải đủ rõ và bạn vẫn soát kết quả') người học không cần biết cơ chế xác suất: thân bài đã dạy đúng ý đó. keyTakeaways[4] nói 'Kết quả vẫn có thể lệch nên bạn luôn đọc soát trước khi gửi', và callout sections[7] nói trợ lý 'vẫn có thể sai hoặc bịa chi tiết'. Ba distractor (đổi công cụ là hết, thêm dòng tới khi giống hệt, AI đang thử bạn) đều loại được bằng những gì bài dạy. Lý do theo xác suất nằm trong explanation, đúng chỗ mà quy tắc 1 của AGENTS.md đặt phần lập luận. Người audit đọc sai về '(bài 4)': trong lời giải nó gắn vào mệnh đề 'thêm dòng liên tục còn làm bản dặn rối', không gắn vào cơ chế xác suất. Chỗ còn lại chỉ là một ghi chú nhỏ: bài chưa nói thẳng rằng cùng một bản dặn có thể cho ra câu chữ khác nhau.",
+    "bang_chung": "Đã đọc lib/lessons-data/dan-mot-lan-dung-mai-cho-viec-lap-lai.json. keyTakeaways[4] = 'Kết quả vẫn có thể lệch nên bạn luôn đọc soát trước khi gửi.' sections[7].text = 'Nó vẫn có thể sai hoặc bịa chi tiết, nên bạn đọc soát trước khi gửi'. quiz[4].explanation: 'Thêm dòng liên tục còn làm bản dặn rối (bài 4).'"
+  },
+  {
+    "slug": "cau-dan-co-dinh-ba-phan-vai-viec-giong",
+    "where": "sections[4].responses[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật (chú ý: khối aiLab thực tế nằm ở sections[5] chứ không phải sections[4]). Khi chạy logic chọn phản hồi của AiLabBlock trên cả 8 tổ hợp, có 3 trong 7 tổ hợp chưa đạt nhận được lời giải thích trái với chính lựa chọn của người học. Tổ hợp vai sai + việc đúng + giọng đúng nhận responses[1], trong đó ghi 'vì phần việc không cấm', trong khi phương án việc tốt ghi rõ 'không hứa hoàn tiền hay ngày giao cụ thể'. Hai tổ hợp vai đúng hoặc sai + việc đúng + giọng sai nhận responses[2] với câu '(chưa hỏi lại mã đơn)', trong khi phương án việc tốt có 'hỏi lại nếu thiếu mã đơn'. Hạ xuống Medium vì danh sách feedback từng phần hiện ngay bên dưới vẫn đánh dấu đúng phần nào cần sửa, và chỉ khi cả ba phần đều good mới được tính đạt. Người học không bị chấm sai, chỉ đọc một lời thuyết minh tự mâu thuẫn trong bản nháp mô phỏng.",
+    "bang_chung": "components/lesson-blocks/AiLabBlock.tsx: responses.find((r) => (r.requires ?? []).every((id) => isGood(snap, id))) ?? responses[last]; feedback từng phần render qua parts.map(... o.feedback). Đầu ra của sim.py: {'vai':'bad','viec':'good','giong':'good'} -> responses[1]; {'vai':'bad','viec':'good','giong':'bad'} -> responses[2]; {'vai':'good','viec':'good','giong':'bad'} -> responses[2]."
+  },
+  {
+    "slug": "mau-tra-loi-tot-de-tro-ly-bat-chuoc",
+    "where": "sections[4].responses[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật (khối aiLab nằm ở sections[5]). Tổ hợp che đúng + ghi chú đúng + số mẫu sai nhận responses[1] với câu 'trợ lý chưa có chỗ trống để điền', trong khi người học đã chọn thay bằng {ten}, {gio_hen}. Hai tổ hợp che sai + ghi chú đúng cũng nhận responses[1], nghĩa là thư không có tên và giờ, trái với feedback của chính phương án dán nguyên ('trợ lý có thể chép lại đúng giờ hẹn đó'). Tổ hợp che đúng + ghi chú sai (dù số mẫu đúng hay sai) nhận responses[2] 'Trợ lý chép tên và giờ thật của mẫu' dù mẫu đã được che. Như vậy 3/7 tổ hợp chưa đạt nhận thuyết minh sai với lựa chọn của mình. Lời buộc về ngộ nhận cũng có cơ sở một phần: phương án ghi chú tốt nói 'nội dung lấy từ thông tin khách đưa', còn responses[1] lại quy việc thiếu tên và giờ cho mẫu thiếu chỗ trống. Hạ xuống Medium vì feedback từng phần vẫn đúng và điều kiện đạt (cả ba phần good) không bị ảnh hưởng.",
+    "bang_chung": "Đầu ra của sim.py: {'che':'good','ghichu':'good','so':'bad'} -> responses[1]; {'che':'bad','ghichu':'good','so':*} -> responses[1]; {'che':'good','ghichu':'bad','so':'good'} -> responses[2]. parts[0].options[1].text = 'Thay tên và giờ hẹn bằng {ten}, {gio_hen} trước khi dán.'"
+  }
+]

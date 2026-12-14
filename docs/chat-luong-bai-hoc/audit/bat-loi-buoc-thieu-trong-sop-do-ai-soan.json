@@ -1,0 +1,104 @@
+{
+  "slug": "bat-loi-buoc-thieu-trong-sop-do-ai-soan",
+  "id": 2162,
+  "unit": "L098-1",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 60,
+  "critical": false,
+  "findings": [
+    {
+      "where": "realWorldExample.description",
+      "quote": "chỉ khi một người mới được yêu cầu làm đúng từng chữ trên giấy thì lỗ hổng mới lộ ra",
+      "loai": "ky-thuat",
+      "vi_sao": "Một người mới làm đúng từng chữ không biết phải khoá nguồn, nên họ sẽ không 'kẹt' mà đưa tay vào thùng chưa khoá - lỗ hổng an toàn chỉ 'lộ ra' bằng tai nạn. Feynman (sections[1].rows[2]) và summary.action ('cho một người chưa làm việc đó thử làm đúng từng chữ') dạy cùng phương pháp. Bước an toàn bị thiếu chỉ bắt được khi người có kinh nghiệm đối chiếu (như flow sections[4].steps[1] nói), và lượt làm thử của người mới phải diễn ra khi máy đã được người có thẩm quyền khoá nguồn, có người giám sát. Bài không nói điều kiện này, dẫn tới cách làm nguy hiểm.",
+      "nguon": null,
+      "de_xuat": "Sửa realWorldExample, feynman.rows[2] và summary.action: người vận hành lâu năm đối chiếu để bắt bước an toàn; người mới làm thử chỉ sau đó, máy đã khoá nguồn bởi người có trách nhiệm và có người giám sát đứng cạnh.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "AI viết theo cách thường thấy trong văn bản, không theo máy cụ thể",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế được dạy tự mâu thuẫn: khoá nguồn trước khi vệ sinh máy là nội dung rất thường thấy trong văn bản SOP, nên 'viết theo cách thường thấy' lẽ ra làm AI thêm bước này chứ không bỏ. Lý do thiếu bước ở bài trước (thợ không kể) hợp lý hơn; ở đây người học được dạy một nguyên nhân dễ hiểu sai về cách mô hình bỏ sót.",
+      "nguon": null,
+      "de_xuat": "Giải thích rằng AI có thể bỏ hoặc ghi chung chung các bước đặc thù của máy (vị trí cầu dao, xả áp đúng van), và không đảm bảo có bước an toàn; đổi ví dụ sang bước đặc thù thay vì khoá nguồn chung.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Nhờ chính AI kiểm thì nó sẽ xác nhận bản nó vừa viết là đủ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối; quiz[4].explanation của chính bài thừa nhận 'AI có thể cho gợi ý chỗ có vẻ thiếu'. Hai trường nói khác nhau về cùng một điểm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'dễ xác nhận bản nó vừa viết là đủ, và dù có gợi ý thì nó vẫn không thấy máy'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Làm theo thói quen của mình cho nhanh, rồi so lại xem có khớp với giấy hay không",
+      "loai": "quiz",
+      "vi_sao": "Người vận hành làm như thường lệ rồi so với giấy là một cách đối chiếu hợp lý để tìm bước giấy thiếu, gần với flow sections[4].steps[1] ('Việc nào họ thấy cần làm mà giấy không có thì đánh dấu'). Lý do sai chỉ nằm ở chữ 'rồi so lại' (dựa vào trí nhớ), đủ mỏng để người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Làm rõ cái sai, ví dụ 'Làm theo thói quen cho xong, cuối buổi mới nhớ lại xem giấy có khớp không'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nhưng AI hai loại lỗi mà mắt thường khó thấy",
+      "loai": "bien-tap",
+      "vi_sao": "Thiếu động từ ('AI mắc hai loại lỗi'). Đây là paragraph duy nhất của bài, cũng là chỗ duy nhất nêu cơ chế; bài có một heading.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'AI mắc hai loại lỗi'; làm giàu đoạn này với vì sao bản sạch đẹp làm giảm cảnh giác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.good.text",
+      "quote": "họ báo mức nước phù hợp với gioăng",
+      "loai": "bien-tap",
+      "vi_sao": "Vấn đề là nhiệt độ và thời gian xả, không phải mức nước.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'nhiệt độ nước phù hợp với gioăng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_read.text",
+      "quote": "may mà có người bật máy chậm nên không ai bị thương",
+      "loai": "bien-tap",
+      "vi_sao": "Câu khó hiểu: không rõ có người bật máy hay không; hậu quả của nhánh xấu bị mờ.",
+      "nguon": null,
+      "de_xuat": "Viết rõ: 'đồng nghiệp suýt bấm chạy máy, may dừng kịp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Nhờ AI soạn SOP, chỉ đưa thông tin bạn chắc chắn.",
+      "loai": "bien-tap",
+      "vi_sao": "List lặp flow sections[4] và summary.formula, đứng liền closing (hai khối liệt kê liền nhau); cùng khuôn sections với hai bài trước trong chặng.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 list thành callout 'Sai lầm thường gặp' (ví dụ thêm bước an toàn vào cuối, hoặc để người mới làm thử khi máy chưa khoá).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài tập spotError cho người học tự bắt cả hai loại lỗi (bước an toàn thiếu và con số 85 độ/12 phút/ISO bịa), và nguyên tắc 'bước an toàn đứng trước việc nó bảo vệ' được dạy rõ.",
+  "giong_van": "Ngắn gọn, dễ đọc, nhưng có vài câu lỗi ngữ pháp/câu chữ và chỉ một heading nên mạch lập luận nằm trong flow chứ không ở thân bài."
+}

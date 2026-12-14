@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "tong-ket-dua-san-pham-ra-ngoai",
+    "where": "sections[9].expectedOutput",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã chạy: expectedOutput chỉ chứa nhánh KHÔNG PHÁT HÀNH, nên các quy tắc sai vẫn qua - coi mọi mục 'nên' cũng là chặn (dat === muc.length), lật điều kiện (dat < muc.length/2), thậm chí in cứng 'KHÔNG PHÁT HÀNH'. Nhánh 'PHÁT HÀNH, còn nợ N mục nên' không bao giờ được chấm, nên bài không phân biệt được chặn với nên, mà đó chính là điểm bài dạy. Lỗi có thật. Hạ xuống Medium vì starter gốc vẫn trượt (in 'PHÁT HÀNH'), người học phải sửa gì đó mới qua; bài tập chấm quá lỏng chứ không chấm sai người hiểu bài.",
+    "bang_chung": "node chạy trên lib/lessons-data/tong-ket-dua-san-pham-ra-ngoai.json: solution=true, starter=false, 'dat === muc.length'=true, 'dat < muc.length / 2'=true, in cứng 'KHÔNG PHÁT HÀNH'=true (true = khớp expectedOutput)"
+  },
+  {
+    "slug": "tong-ket-dua-san-pham-ra-ngoai",
+    "where": "quiz[2].options[3]",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Medium",
+    "ly_do": "Việc 'ai trong đội cũng xử lý được, không phụ thuộc một người' là lý do viết runbook mà người làm nghề thường nêu, và explanation không bác bỏ nó. Nhưng tôi không tra được nguồn chính thống trong lượt này vì hết hạn mức tìm kiếm web. Cũng có lý lẽ bênh đáp án: bài đặt quy trình sự cố trong khung một người làm (sections[8], quiz[3]: việc của đội lớn không đáng làm khi một mình), và đáp án đúng bám câu 'viết lúc bình tĩnh' của bài. Phương án [2] (viết ra thì lộ lỗ hổng) chỉ là lợi ích phụ, yếu hơn. Nghiêng về có mơ hồ thật nhưng chưa chứng minh được.",
+    "bang_chung": "sections[8].left.text và quiz[2].explanation không nhắc tới đội hay việc phụ thuộc một người; quiz[3].explanation: 'những việc chỉ có ý nghĩa khi đội đủ lớn'. Tìm kiếm web không chạy được (hết hạn mức)."
+  },
+  {
+    "slug": "tong-ket-dua-san-pham-ra-ngoai",
+    "where": "quiz[0].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi hỏi vì sao sao lưu PHẢI được khôi phục thử, tức là lý do bắt buộc, và cả bài dạy đúng một lý do: chưa thử thì không biết bản sao lưu có dùng được không (callout sections[6], scenario danh_dau, đáp án [2]). Rút ngắn thời gian khôi phục thật chỉ là lợi ích phụ: bước 'Bấm giờ' trong sections[10] chỉ ghi lại thời gian, không phải mục đích của việc thử. Phương án [0] khái quát quá đà ('các quy định yêu cầu doanh nghiệp'), không phải lý do bài dạy. Người hiểu bài sẽ chọn [2] mà không phân vân. Chỉ còn một điểm yếu nhỏ: phương án [3] là một điều đúng chứ không phải một hiểu lầm thật, trái quy tắc 3.",
+    "bang_chung": "sections[6].text: 'Một bản sao lưu chưa được khôi phục thử thì chưa phải là một bản sao lưu'; sections[10].steps[2].detail: 'Tệp rỗng hay thiếu bảng lộ ra ngay ở bước này'"
+  }
+]

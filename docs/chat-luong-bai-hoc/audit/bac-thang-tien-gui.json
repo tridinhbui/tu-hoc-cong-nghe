@@ -1,0 +1,143 @@
+{
+  "slug": "bac-thang-tien-gui",
+  "id": 313,
+  "unit": "L028-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 56.25,
+  "critical": true,
+  "findings": [
+    {
+      "where": "sections[4].text",
+      "quote": "Kết nối treo có thể do nhóm bảo mật, do tường lửa trên máy, hoặc do dịch vụ chỉ nghe trong máy. Ba nguyên nhân, cùng một biểu hiện.",
+      "loai": "ky-thuat",
+      "vi_sao": "Sai về TCP: khi nhóm bảo mật và tường lửa đã mở mà dịch vụ chỉ nghe ở 127.0.0.1, gói SYN tới được máy nhưng không có socket nào nghe trên địa chỉ đó, nhân trả RST và bên gọi nhận 'Connection refused' ngay lập tức - không treo. Chỉ hai tầng lọc vứt gói (DROP) mới gây treo. Bài 312 (cong-va-dich-vu-dang-lang-nghe) dạy đúng điều này ('Không ai nghe: bị từ chối ... hoặc đang nghe ở địa chỉ khác'), và quiz[2].explanation của chính bài này còn nhắc 'phân biệt treo với bị từ chối ở bài trước'. Khẳng định sai lặp ở sections[7].steps[0].detail và dẫn người học bỏ qua đúng manh mối chẩn đoán rẻ nhất.",
+      "nguon": null,
+      "de_xuat": "Viết lại: hai tầng lọc (nhóm bảo mật, tường lửa trên máy) vứt gói nên biểu hiện là treo; dịch vụ nghe sai địa chỉ thì bị từ chối ngay - và chính sự khác biệt đó cho biết nên kiểm tầng nào trước. Sửa tương ứng flow.steps[0].detail và conceptTable.concepts[2].def.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[0].detail",
+      "quote": "Từ đây có ba chỗ có thể chặn, và triệu chứng nhìn từ ngoài đều giống nhau: kết nối treo.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng lỗi với callout: chỗ chặn thứ ba (địa chỉ lắng nghe) cho triệu chứng 'bị từ chối', không phải treo. Ghi riêng vì đây là khối hình chính của bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: hai cửa đầu vứt gói nên kết nối treo; cửa thứ ba trả lời từ chối ngay.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Nó chỉ áp dụng cho các máy chủ nằm trong cùng một vùng địa lý",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu đúng một phần: security group của AWS (và NSG của Azure) gắn với một VPC/vùng, nên chỉ áp được cho máy trong vùng đó. Người hiểu đám mây có thể bảo vệ câu này, dù nó không phải khác biệt bài muốn hỏi.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận rõ sai, ví dụ 'Nó lọc sau khi gói tin đã tới máy, nên nhật ký tường lửa trên máy vẫn ghi lại gói bị chặn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[1]",
+      "quote": "Bài sau: SSH, và vì sao khoá lại thay thế được mật khẩu.",
+      "loai": "su-pham",
+      "vi_sao": "Bài kế tiếp trong chặng là Bài 5 DNS (dns-tu-ten-mien-toi-dia-chi-ip); SSH là Bài 7. Lead của bài DNS lại viết 'Hai bài trước nói về cổng và về ai được đi qua', nên câu nối này sai thứ tự.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bài sau: DNS - trước khi có kết nối nào, phải biết đi tới đâu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].caption",
+      "quote": "Tường lửa: chặn mặc định, mở từng cửa",
+      "loai": "ma",
+      "vi_sao": "Khối bash bảy lệnh không cho thấy đầu ra nào (kể cả `ufw status numbered` - lệnh chính để đọc thứ tự luật), và caption chỉ tả lại mã thay vì nói vì sao (vd. vì sao `default allow outgoing` vẫn cho phản hồi đi vào: tường lửa có trạng thái).",
+      "nguon": null,
+      "de_xuat": "Thêm đầu ra mẫu của `ufw status numbered` và caption nói thứ tự luật là thứ tự xét, cùng lý do lượt trả lời không cần luật riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].hints[0]",
+      "quote": "find lấy luật khớp ĐẦU TIÊN; thứ tự luật là một phần của cấu hình.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế 'khớp luật đầu tiên' và 'tường lửa có trạng thái' là cốt lõi của cách tường lửa xét gói nhưng thân bài không dạy; nó chỉ xuất hiện trong task và gợi ý của bài tập.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[2].text thêm một đoạn **Thứ tự luật.** giải thích khớp-đầu-tiên và vì sao luật chặn hẹp phải đứng trước luật cho rộng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[1].detail",
+      "quote": "Lọc trước khi tới máy. Bị chặn ở đây thì máy chủ không thấy gì, kể cả trong nhật ký của chính nó.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba bước flow chép gần nguyên văn ba dòng conceptTable (sections[3]), và bước cuối chép lại thứ tự kiểm của callout; cùng một ý hiện ba lần liền nhau.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 conceptTable bằng paragraph giải thích cơ chế (DROP vs từ chối, thứ tự luật), để flow giữ phần trình tự.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Phương án cuối nghe hẹp nhưng dải của nhà cung cấp gồm cả máy của mọi khách hàng khác",
+      "loai": "quiz",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện còn đúng, nhưng dễ vỡ nếu thứ tự đổi.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: 'Mở cho dải của cả nhà cung cấp nghe hẹp nhưng…'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "slug",
+      "quote": "bac-thang-tien-gui",
+      "loai": "bien-tap",
+      "vi_sao": "Slug 'bậc thang tiền gửi' là di sản của bài tài chính cũ, không liên quan tới tường lửa; hiện trên URL bài.",
+      "nguon": null,
+      "de_xuat": "Ghi tồn đọng: đổi slug cần redirect và migration tiến độ, không làm trong đợt nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in 'cho' cho cả 5 dòng, trượt expectedOutput như mong đợi."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng từng dòng expectedOutput. Sửa riêng mặc định chặn mà giữ startsWith vẫn trượt (203.0.113.9:22 ra cho), nên phải hiểu cả khớp-đầu-tiên lẫn so mạng."
+    },
+    {
+      "where": "sections[5] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Lệnh ufw cần root và đổi tường lửa máy, không chạy; cú pháp `default deny incoming`, `allow 80,443/tcp`, `allow from 10.0.0.0/24 to any port 5432` đúng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "cong-va-dich-vu-dang-lang-nghe",
+      "noi_dung": "Bài 312 dạy dịch vụ không nghe/nghe sai địa chỉ thì 'bị từ chối' ngay, còn treo là do tường lửa vứt gói; bài này nói cả ba nguyên nhân (kể cả dịch vụ chỉ nghe 127.0.0.1) cho cùng biểu hiện treo."
+    }
+  ],
+  "diem_manh": "Lập luận 'chọn mặc định sao cho sai sót lộ ra thay vì im lặng' được giải thích bằng hậu quả, kèm bài tập khớp-luật-đầu-tiên trượt-trước-qua-sau phụ thuộc thật vào việc hiểu.",
+  "giong_van": "Câu ngắn, tự nhiên, giữ thuật ngữ Anh trong conceptTable; nhưng chỉ có một heading và ba khối liền nhau lặp cùng nội dung ba tầng lọc."
+}

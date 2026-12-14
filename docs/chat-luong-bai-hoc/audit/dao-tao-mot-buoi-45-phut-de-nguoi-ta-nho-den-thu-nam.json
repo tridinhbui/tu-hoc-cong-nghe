@@ -1,0 +1,113 @@
+{
+  "slug": "dao-tao-mot-buoi-45-phut-de-nguoi-ta-nho-den-thu-nam",
+  "id": 2692,
+  "unit": "L151-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[2].label",
+      "quote": "17-37 phút: bài tay",
+      "loai": "bien-tap",
+      "vi_sao": "Flow cho bài tay 20 phút, nhưng explanation của câu mở đầu viết 'Một bài tay 15 phút trên tài liệu thật' và application ghi '(3) một bài tay 15 phút'; người học lập kế hoạch theo bài sẽ nhận hai con số khác nhau.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số (20 phút theo flow, hoặc chỉnh flow 17-32 và nới phần mang về).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[3].detail",
+      "quote": "nhận thẻ ba câu hỏi “trước khi dán”, rồi kết thúc đúng giờ.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dùng 'thẻ ba câu hỏi trước khi dán' như đã biết (flow, quiz[4], application.secondary) nhưng không nêu ba câu đó; chúng chỉ được dạy ở Chặng 65 Bài 3 (hoi-truoc-khi-dan-ba-cau-cho-moi-tai-lieu-co-ten-nguoi), sau bài này. Tiền đề chưa dạy.",
+      "nguon": null,
+      "de_xuat": "Nêu ba câu ngay trong bài (cần gì, ai bị nhắc tới, công cụ có được phép không) hoặc đổi thành 'thẻ nhắc một trang của phòng' từ bài quy tắc một trang.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[2]",
+      "quote": "Bài tay dùng tài liệu thật đã làm sạch, hoặc bản mẫu giống tới mức không phân biệt được.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn trong bài: flow bước 3 nói bài tay chính là làm sạch tài liệu của mình ('làm sạch theo cách vừa thấy'), còn list và quiz[1].question nói tài liệu 'đã làm sạch'; list chấp nhận bản mẫu, trong khi quiz[1] chấm rằng nên dùng tài liệu của người học chứ không dùng tài liệu mẫu.",
+      "nguon": null,
+      "de_xuat": "Chốt một thiết kế: bài tay = làm sạch một tài liệu thật trên máy mình, bản mẫu là phương án dự phòng; sửa câu hỏi quiz[1] bỏ '(đã làm sạch)'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Thông tin chỉ nghe thường tan nhanh; thứ người ta tự làm trong việc của mình thì ở lại lâu hơn.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế ghi nhớ — trục của cả bài — chỉ được nêu, không giải thích vì sao (tự làm buộc nhớ lại và áp vào đúng bối cảnh sẽ gặp), cũng không nói giới hạn: phòng đông, buổi trực tuyến, hay làm gì sau thứ Năm để thói quen không tắt.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn giải thích vì sao bài tay trên việc thật chuyển thành hành vi, và một callout về giới hạn/cách nhắc lại sau buổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Bài tay trước, rồi mới giải thích vì sao phải làm vậy",
+      "loai": "quiz",
+      "vi_sao": "Cho làm trước rồi mới giảng (try-first, productive failure) là một thiết kế dạy có cơ sở; lời giải bác nó bằng 'người học đoán mò' mà không nêu lý do riêng của bối cảnh này (làm thử với tài liệu thật trước khi biết cách làm sạch có thể làm lộ dữ liệu). Người hiểu sư phạm có thể bảo vệ phương án này.",
+      "nguon": null,
+      "de_xuat": "Thêm vào lời giải lý do đặc thù: với tài liệu có dữ liệu thật, làm trước khi thấy cách đúng là rủi ro lộ dữ liệu ngay trong buổi học.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Kể lịch sử của AI từ những năm đầu tới nay để tạo bối cảnh",
+      "loai": "quiz",
+      "vi_sao": "Nhiều nhiễu là phương án rơm ít ai chọn: 'Kể lịch sử của AI…', 'để kết thúc vui' (quiz[2].options[0]), 'Học thuộc toàn bộ quy tắc trong tối nay vì mai sẽ có kiểm tra' (quiz[4].options[3]) — bị loại ngay, câu bốn phương án thành câu hai ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật của người hướng dẫn: mở bằng chính sách công ty, demo tính năng mới của công cụ, chia nhóm thảo luận không có tài liệu thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: người ta quên khi chỉ nghe",
+      "loai": "bien-tap",
+      "vi_sao": "Một heading duy nhất cho cả bài; flow phân bổ thời gian, list nguyên tắc, callout và scenario không có mệnh đề dẫn.",
+      "nguon": null,
+      "de_xuat": "Thêm heading cho flow (ví dụ 'Phần lớn thời gian thuộc về bài tay') và cho list.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Ví dụ hỏng, ví dụ tốt, bài tay, một việc mang về.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing chép lại summary.formula, subtitle và keyTakeaways, không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết closing nói điều bài thêm vào: thiết kế buổi học, không phải sự chăm chú của người học, quyết định thứ Năm.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Người lớn nhớ cái họ tự làm trong việc của mình lâu hơn cái họ nghe. — khẳng định về khoa học học tập, cần một nguồn nghiên cứu nếu giữ ở dạng khẳng định chung"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Flow chia 45 phút theo phút cụ thể và scenario (người học không muốn chiếu tài liệu nhạy cảm) cho người hướng dẫn một kế hoạch dùng được ngay.",
+  "giong_van": "Câu ngắn, rõ, giọng đồng nghiệp; nhưng bài mỏng (10 phút, một heading) và các trường tổng kết lặp cùng một chuỗi bốn phần."
+}

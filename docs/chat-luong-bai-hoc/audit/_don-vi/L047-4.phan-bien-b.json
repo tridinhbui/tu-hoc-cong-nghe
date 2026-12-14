@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "hoach-dinh-dung-luong-la-gi",
+    "where": "sections[7].task",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thiếu sót có thật: cả bài (exercise, feynman 'Còn khoảng 20 ngày', quiz[4] 'sẽ hết chỗ') lấy 100% làm mốc hạn, không chỗ nào nói trần dùng được an toàn nằm dưới 100% (độ trễ hàng đợi tăng phi tuyến gần bão hoà), cũng không nói ngoại suy tuyến tính là đơn giản hoá; 'số minh hoạ' chỉ nói về con số, không về mô hình. Nhưng lời buộc bị thổi phồng: bài dạy đúng ý chính (tài nguyên chật nhất, không lấy trung bình); quiz[0] đã nói hạn để có thời gian 'đặt hàng, thử nghiệm và triển khai' nên người học không bị dạy hành động đúng ngày chạm 100%; với hồ kết nối, 100% đúng nghĩa là cạn; và 'đà tăng thường là kép' không phải quy luật chung - tuyến tính là xấp xỉ đầu tiên chấp nhận được. Đây là một chú thích còn thiếu, không phải một khẳng định sai, nên Medium chứ không phải High.",
+    "bang_chung": "Mô hình hàng đợi M/M/1, thời gian phản hồi tỉ lệ 1/(1-ρ): ρ=0,5 -> 2,0x; 0,8 -> 5,0x; 0,9 -> 10,0x; 0,95 -> 20,0x; 0,99 -> 100,0x (đã chạy python3). Đọc toàn bộ sections: không có từ 'ngưỡng', 'dư địa', 'headroom' hay cảnh báo mô hình tuyến tính. Không tra được nguồn web (hết hạn mức WebSearch)."
+  },
+  {
+    "slug": "hoach-dinh-dung-luong-la-gi",
+    "where": "quiz[2].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải tự nhận 'Ba lựa chọn kia đều đúng', trong khi câu hỏi 'Vì sao đội sở hữu dịch vụ nên làm việc này?' không có từ giới hạn kiểu 'chủ yếu' hay 'không thay thế được'. Theo chính lời giải, phương án A (hiểu kiến trúc) và C (chịu trách nhiệm khi quá tải) là câu trả lời đúng mà vẫn bị chấm sai, trái với quy tắc 3 của repo (mỗi phương án nhiễu phải là một lỗi mà người học thật sự mắc). Mức Medium chứ không High: thân bài nêu đích danh D ('chỉ đội đó mới biết tính năng nào sắp ra mắt') và còn nói bộ phận tập trung cũng tổng hợp được số liệu (làm yếu B), nên người đã đọc bài phần lớn vẫn chọn D. Lỗi nằm ở chỗ câu hỏi đa nghĩa, chứ không phải đáp án được đánh dấu bị sai.",
+    "bang_chung": "lib/lessons-data/hoach-dinh-dung-luong-la-gi.json quiz[2]: correct=3; explanation mở đầu bằng 'Ba lựa chọn kia đều đúng và đều là lý do phụ.' Thân bài sections[5]: 'chỉ đội đó mới biết tính năng nào sắp ra mắt sẽ đổi hình dạng tải'."
+  },
+  {
+    "slug": "hoach-dinh-dung-luong-la-gi",
+    "where": "quiz[4].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải tự nhận ba phương án kia 'đều là những phần của kết quả', còn câu hỏi 'nên trông thế nào' không hỏi phần nào là cốt lõi. Lý do phân biệt mà lời giải đưa ra ('đều không tự tạo ra hành động') yếu với phương án C 'đề xuất số lượng máy chủ cần bổ sung trong quý tiếp theo', vì đề xuất mua sắm vốn là một đầu ra hành động được của hoạch định dung lượng. Người có kinh nghiệm thực tế chọn C là có lý mà vẫn bị chấm sai. Bị thổi phồng một phần: bài nói thẳng 'Kết quả cuối cùng phải là một NGÀY CỤ THỂ, không phải một báo cáo' và scenario đánh dấu 'báo cáo đẹp' là kết cục xấu, nên A và D đã bị thân bài loại bỏ. Phần mơ hồ thật chỉ còn ở C, nên Medium.",
+    "bang_chung": "quiz[4]: correct=1; explanation: 'Ba lựa chọn kia đều là những phần của kết quả và đều không tự tạo ra hành động.' sections[9].lines[1]: 'Kết quả cuối cùng phải là một NGÀY CỤ THỂ, không phải một báo cáo.'"
+  }
+]

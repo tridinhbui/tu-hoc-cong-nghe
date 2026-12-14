@@ -1,0 +1,49 @@
+{
+  "unit": "L100-1",
+  "claims": [
+    {
+      "slug": "phong-kham-nhac-lich-hen-de-thuong",
+      "where": "quiz[1].explanation",
+      "quote": "Nhà mạng không chặn tin theo nội dung như vậy",
+      "claim": "Nhà mạng Việt Nam không chặn tin nhắn (nhắc lịch) vì có nội dung y tế.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Decree-91-2020-ND-CP-fighting-spam-messages-spam-emails-and-spam-calls-451726.aspx", "trich": "Nghị định 91/2020/NĐ-CP về chống tin nhắn rác, thư điện tử rác, cuộc gọi rác"},
+        {"url": "https://viettimes.vn/se-chan-tin-rac-theo-tieu-chi-thong-minh-thay-vi-chan-theo-tu-khoa-post61614.html", "trich": "chặn tin rác theo tiêu chí thông minh thay vì chặn theo từ khóa"}
+      ],
+      "de_xuat": "Làm mềm câu: 'Nhà mạng không chặn tin nhắc lịch chỉ vì có từ ngữ y tế' thay cho khẳng định tuyệt đối 'không chặn theo nội dung'.",
+      "ghi_chu": "Không tìm thấy quy định hay chính sách nào chặn tin theo nội dung y tế, nên phương án nhiễu vẫn sai và đáp án đúng vẫn đúng. Tuy vậy nhà mạng có lọc tin rác dựa cả trên từ khóa nội dung (báo chí mô tả Viettel chuyển dần sang lọc nhiều tiêu chí), nên câu 'không chặn theo nội dung' nếu đọc rộng là quá tuyệt đối. Không có văn bản chính thức về bộ lọc của nhà mạng để khẳng định đúng/sai."
+    },
+    {
+      "slug": "phong-kham-nhac-lich-hen-de-thuong",
+      "where": "sections[6].text (callout 'Rủi ro: tên bệnh cũng là thông tin riêng tư')",
+      "quote": "Nếu phòng khám có quy định về giữ kín thông tin người bệnh, hỏi quản lý trước khi dùng AI",
+      "claim": "Việc giữ kín thông tin người bệnh được trình bày như tuỳ quy định riêng của phòng khám.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://pbgdpl.cantho.gov.vn/files/files/to-gap-phap-luat/M%E1%BB%99t%20s%E1%BB%91%20quy%20%C4%91%E1%BB%8Bnh%20c%E1%BB%A7a%20Lu%E1%BA%ADt%20Kh%C3%A1m%20b%E1%BB%87nh%2C%20ch%E1%BB%AFa%20b%E1%BB%87nh%202023.pdf", "trich": "Quyền được tôn trọng danh dự, bảo vệ sức khỏe và tôn trọng bí mật riêng tư"},
+        {"url": "https://luatvietnam.vn/tin-van-ban-moi/thong-tin-ve-suc-khoe-la-du-lieu-ca-nhan-nhay-cam-186-106394-article.html", "trich": "Tình trạng sức khỏe (Điều 4 Nghị định 356/2025/NĐ-CP, hiệu lực 01/01/2026)"},
+        {"url": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Luat-Bao-ve-du-lieu-ca-nhan-2025-91-2025-QH15-625628.aspx", "trich": "Luật Bảo vệ dữ liệu cá nhân 2025 số 91/2025/QH15"}
+      ],
+      "de_xuat": "Bỏ điều kiện 'Nếu phòng khám có quy định'. Viết: 'Thông tin khám chữa bệnh là bí mật của người bệnh theo luật và là dữ liệu cá nhân nhạy cảm, nên không dán tên kèm lý do khám vào dịch vụ AI; hỏi quản lý về quy định cụ thể của phòng khám.'",
+      "ghi_chu": "Luật Khám bệnh, chữa bệnh 2023 (15/2023/QH15, hiệu lực 01/01/2024) quy định quyền người bệnh được tôn trọng bí mật riêng tư; Luật BVDLCN 91/2025/QH15 và Nghị định 356/2025/NĐ-CP (hiệu lực 01/01/2026) xếp tình trạng sức khỏe là dữ liệu cá nhân nhạy cảm. Nghĩa vụ tồn tại theo luật, không phụ thuộc phòng khám có nội quy hay không. Luật không nhắc riêng 'tin nhắn' hay 'dịch vụ AI'; việc dán dữ liệu vào dịch vụ bên ngoài là một hình thức xử lý/chuyển dữ liệu nên thuộc phạm vi điều chỉnh - đây là suy luận, chưa có văn bản hướng dẫn nêu đích danh AI. Không mở được toàn văn trên thuvienphapluat (403), nên chưa trích được số điều chính xác về nghĩa vụ giữ bí mật của người hành nghề. Phần còn lại của bài (mẫu có chỗ trống, không dán tên/lý do khám) đã an toàn; lỗi là cách đóng khung có điều kiện."
+    },
+    {
+      "slug": "phong-kham-tra-loi-hoi-gio-mo-cua",
+      "where": "quiz[1].explanation",
+      "quote": "AI không tự mở website của bạn nếu không được đưa vào",
+      "claim": "Trợ lý AI phổ biến không tự tìm/đọc web nếu người dùng không đưa đường dẫn.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt", "trich": "ChatGPT may search the web automatically when your question would benefit"},
+        {"url": "https://support.microsoft.com/en-us/Microsoft-365-Copilot/how-web-search-works-in-microsoft-365-copilot-chat-and-agents", "trich": "Copilot may fetch information from the Bing search service"},
+        {"url": "https://ai.google.dev/gemini-api/docs/google-search", "trich": "the model analyzes the prompt and determines if a Google Search can improve the answer"}
+      ],
+      "de_xuat": "Đổi lý do: 'Kể cả khi AI tự tìm trên web, thứ nó tìm được chưa chắc là website của phòng khám bạn hay thông tin còn đúng; mọi chi tiết không có trong ghi chú phải xoá hoặc hỏi lại quản lý.' Giữ nguyên đáp án đúng.",
+      "ghi_chu": "Đáp án đúng (chi tiết AI tự thêm, cần xoá hoặc hỏi lại) vẫn đúng. Nhưng lý do loại phương án 'AI đã đọc website' là sai thực tế 2026: ChatGPT (theo Help Center OpenAI) và Copilot (theo Microsoft Support) có thể tự tìm web khi thấy hữu ích; Gemini API mô tả mô hình tự quyết định có tìm Google hay không. Chưa xác minh được hành vi mặc định của ứng dụng Gemini cho người dùng cuối và Zalo AI. Rủi ro: người học tin rằng câu trả lời chỉ đến từ ghi chú của mình và không cảnh giác với thông tin web cũ/sai lẫn vào."
+    }
+  ]
+}

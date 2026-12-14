@@ -1,0 +1,55 @@
+{
+  "unit": "L044-2",
+  "claims": [
+    {
+      "slug": "xoay-vong-log-va-chi-phi-luu-tru",
+      "where": "sections[4].items[3] (lặp ở keyTakeaways[2], diagram[2].label, quiz[1].options[0])",
+      "quote": "Số liệu tổng hợp: giữ lâu nhất. Nó rẻ hơn log hàng nghìn lần.",
+      "claim": "Số liệu tổng hợp rẻ hơn log hàng nghìn lần",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://prometheus.io/docs/prometheus/latest/storage/", "trich": "Prometheus stores an average of only 1-2 bytes per sample."}
+      ],
+      "de_xuat": "Bỏ hệ số cố định hoặc nói rõ là ước lượng phụ thuộc lưu lượng log và số chuỗi metric, ví dụ: 'thường rẻ hơn log nhiều bậc độ lớn'.",
+      "ghi_chu": "Hướng đúng (metric nén ~1-2 byte/mẫu theo tài liệu Prometheus, log thường hàng trăm byte/dòng), nhưng không tìm được nguồn đo nào cho hệ số 'hàng nghìn lần'; tỷ lệ thực phụ thuộc số dòng log/giây so với số chuỗi metric. Ngân sách WebSearch của lượt đã hết, chỉ tra được bằng WebFetch tài liệu chính thức."
+    },
+    {
+      "slug": "xoay-vong-log-va-chi-phi-luu-tru",
+      "where": "quiz[1].explanation",
+      "quote": "giữ số liệu tổng hợp một năm rẻ hơn giữ log một tuần ở phần lớn hệ thống.",
+      "claim": "Giữ số liệu tổng hợp một năm rẻ hơn giữ log một tuần ở phần lớn hệ thống",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bỏ 'ở phần lớn hệ thống' (khẳng định thống kê không có nguồn); viết 'thường rẻ hơn', hoặc đưa một phép tính minh hoạ có ghi rõ là số giả định.",
+      "ghi_chu": "Hợp lý về bậc độ lớn nhưng là khẳng định định lượng về 'phần lớn hệ thống' mà không có khảo sát/đo đạc nào được tìm thấy."
+    },
+    {
+      "slug": "xoay-vong-log-va-chi-phi-luu-tru",
+      "where": "keyTakeaways[4] (cùng ý ở sections[6].right.text và quiz[2].explanation, hai chỗ này dùng 'có thể')",
+      "quote": "Lưu trữ lạnh có bẫy: mất hàng giờ mới lấy ra, nên vô dụng lúc đang có sự cố.",
+      "claim": "Lưu trữ lạnh mất hàng giờ mới lấy ra",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://aws.amazon.com/s3/storage-classes/", "trich": "Data retrieval in milliseconds with the same performance as S3 Standard."},
+        {"url": "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview", "trich": "Data in the archive tier can take up to 15 hours to rehydrate"},
+        {"url": "https://docs.cloud.google.com/storage/docs/storage-classes", "trich": "your data is available within milliseconds, not hours or days."}
+      ],
+      "de_xuat": "Viết lại: 'Các lớp lưu trữ ngoại tuyến (archive) như S3 Glacier Flexible Retrieval/Deep Archive hay Azure Archive có thể mất hàng giờ mới lấy ra; các lớp lạnh đọc tức thì (S3 Glacier Instant Retrieval, Azure Cool/Cold, GCS Coldline/Archive) thì không, nhưng phí đọc cao.'",
+      "ghi_chu": "Chỉ đúng với lớp archive ngoại tuyến: S3 Glacier Flexible Retrieval (phút đến 5-12 giờ), Deep Archive (12-48 giờ), Azure Archive (tới 15 giờ). Sai khi khái quát cho mọi lưu trữ lạnh: S3 Glacier Instant Retrieval đọc mili giây, Azure Cool/Cold là tier trực tuyến độ trễ mili giây, GCS Archive cũng mili giây. Hai chỗ dùng 'có thể mất hàng giờ' chấp nhận được hơn nhưng nên nêu rõ lớp nào."
+    },
+    {
+      "slug": "chot-ky-so-lieu-va-du-lieu-den-muon",
+      "where": "quiz[0].explanation",
+      "quote": "Đây là một con số đo được chứ không phải một lựa chọn tuỳ ý, và phần lớn đội chưa bao giờ đo nó.",
+      "claim": "Phần lớn đội chưa bao giờ đo độ trễ của dữ liệu đến muộn",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bỏ vế 'phần lớn đội chưa bao giờ đo nó' hoặc đổi thành 'nhiều đội đặt cửa sổ theo cảm tính thay vì đo'. Vế đầu (cửa sổ chờ dữ liệu muộn nên dựa trên phân bố độ trễ đo được) là nguyên tắc hợp lý, không cần nguồn.",
+      "ghi_chu": "Không tìm được khảo sát nào về tỷ lệ đội đo phân bố độ trễ dữ liệu đến muộn; đây là khẳng định thống kê không có cơ sở. Ngân sách WebSearch đã hết trong lượt này."
+    }
+  ]
+}

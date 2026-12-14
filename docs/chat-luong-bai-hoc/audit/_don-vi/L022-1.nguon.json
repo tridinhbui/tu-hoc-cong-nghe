@@ -1,0 +1,25 @@
+{
+  "unit": "L022-1",
+  "claims": [
+    {
+      "slug": "dong-lenh-bon-lenh-dau-tien",
+      "where": "quiz[1].explanation (cùng ý ở keyTakeaways[2], summary.commonMistake, sections[6].concepts[2].def; bối cảnh sections[4].text: 'Windows: mở PowerShell từ menu Start')",
+      "quote": "cd không tham số đưa bạn về thư mục nhà, tương đương cd ~.",
+      "claim": "cd không tham số trong PowerShell 7 (pwsh) về thư mục nhà; Windows PowerShell 5.1 thì không",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/set-location?view=powershell-7.5",
+          "trich": "If no path is provided, Set-Location defaults to the current user's home directory."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/powershell/scripting/whats-new/differences-from-windows-powershell",
+          "trich": "Also, cd and cd -- change to $HOME."
+        }
+      ],
+      "de_xuat": "Khẳng định của người audit đúng, nhưng nó lộ ra một vấn đề trong bài: bài bảo người dùng Windows 'mở PowerShell từ menu Start' (mặc định trên Windows 10/11 là Windows PowerShell 5.1), rồi khẳng định 'bốn lệnh hoạt động ở cả ba' và quiz[1] key 'Về thẳng thư mục người dùng'. Trên 5.1, cd trống không đổi thư mục, nên người học Windows làm thử sẽ thấy đúng phương án nhiễu 'Ở nguyên chỗ cũ'. Nên thêm một câu ở sections[4]/concepts: trên Windows PowerShell 5.1 hãy gõ cd ~ (chạy được ở mọi shell), cd trống chỉ về nhà trên macOS/Linux và PowerShell 7; hoặc diễn đạt quiz/keyTakeaways theo cd ~.",
+      "ghi_chu": "Trang 'Differences between Windows PowerShell 5.1 and PowerShell 7.x' liệt kê 'cd và cd -- về $HOME' như một thay đổi so với 5.1, tức 5.1 không làm vậy. Lưu ý: trang Set-Location bản 5.1 (view=powershell-5.1) lại chép cùng câu 'defaults to the current user's home directory' ở tham số -Path, mâu thuẫn với trang Differences; trang Differences cụ thể hơn và khớp hành vi đã biết, nên dùng nó làm căn cứ, nhưng cần ghi nhận tài liệu Microsoft không nhất quán. Hết hạn mức WebSearch trong lượt này; hai nguồn trên được mở trực tiếp bằng WebFetch trên learn.microsoft.com."
+    }
+  ]
+}

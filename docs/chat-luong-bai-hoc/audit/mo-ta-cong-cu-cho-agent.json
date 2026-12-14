@@ -1,0 +1,89 @@
+{
+  "slug": "mo-ta-cong-cu-cho-agent",
+  "id": 1781,
+  "unit": "L074-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].text",
+      "quote": "dưới dạng dữ liệu có cấu trúc (thường là JSON)",
+      "loai": "su-pham",
+      "vi_sao": "Bài dạy viết bản mô tả công cụ mà không cho thấy một bản định nghĩa thật nào (name, description, schema tham số với type/required/format). Người học không nối được bốn phần trong list với trường thật trong tài liệu nhà cung cấp; bài không có khối code nào.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code language json: định nghĩa tra_thoi_tiet với name, description (làm gì + khi nào dùng), schema có city/date kiểu string, date format YYYY-MM-DD, required; caption chỉ ra mỗi phần ứng với dòng nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "gui_email(den='lan@example.com'",
+      "loai": "su-pham",
+      "vi_sao": "Yêu cầu chỉ là 'báo chị Lan', không có công cụ tra danh bạ, vậy mà phản hồi 'tốt' cho agent điền sẵn địa chỉ - tức agent đoán, trái với bài 1 ('Agent không đoán') và với practicePrompt ('chỉ những người người dùng đã nêu'). Phản hồi xấu lại chê 'địa chỉ nó đoán'.",
+      "nguon": null,
+      "de_xuat": "Cho yêu cầu mang địa chỉ ('báo chị Lan, lan@example.com, ...') hoặc thêm công cụ tra_email_khach vào kịch bản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].question",
+      "quote": "Một công cụ \"xu_ly_don\" làm cả tra cứu lẫn hoàn tiền. Nên sửa thế nào?",
+      "loai": "quiz",
+      "vi_sao": "Nguyên tắc 'mỗi công cụ một việc' chỉ có ở realWorldExample và hàng 'Cảnh báo' của feynman (nằm trong mục gập); list bốn phần và thân bài không dạy việc tách công cụ.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài: hai việc khác mức rủi ro thì tách thành hai công cụ, vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn phần của một bản mô tả",
+      "loai": "su-pham",
+      "vi_sao": "Một heading-nhãn, sau đó list rồi một đoạn. Cơ chế chọn công cụ (mô tả nằm trong ngữ cảnh, mô hình sinh lời gọi dựa trên chữ, hai mô tả gần giống thì mô hình chọn nhầm) chỉ được nêu, không giải thích từng bước; feynman nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề kiểu 'Mô hình chọn công cụ bằng cách đọc chữ, nên chữ mơ hồ là lựa chọn mơ hồ' và viết lại sections[4] thành đoạn giải thích cơ chế (không thêm khối trước aiLab).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Agent không nhìn thấy mã của công cụ - nó chỉ đọc bản mô tả bạn viết.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý 'agent chỉ đọc mô tả, không đọc mã' lặp ở whyItMatters, lead, feynman.oneLiner, keyTakeaways[0], summary.keyIdea, closing[0] và quiz[0] mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Giữ ở một hai trường; để closing/keyIdea nói hệ quả (sửa lỗi agent bắt đầu từ đọc lại mô tả).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Tên người đã viết ra công cụ và ngày viết",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu (tác giả/ngày viết, số lần đã gọi) không phải sai lầm người học thật sự mắc, loại ngay khi đọc.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Cách công cụ cài đặt bên trong, để agent hiểu nó chạy thế nào', 'Ví dụ đầu ra đầy đủ mọi trường hợp'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ xu_ly_don hoàn tiền nhầm và aiLab gui_email cho thấy rõ lỗi mô tả biến thành hành động sai không rút lại được.",
+  "giong_van": "Rõ, câu ngắn, ví von hộp đồ nghề dễ nhớ, nhưng ý 'agent chỉ đọc mô tả' lặp ở bảy chỗ và thân bài chỉ có một heading."
+}

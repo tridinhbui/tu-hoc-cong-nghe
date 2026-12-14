@@ -1,0 +1,116 @@
+{
+  "slug": "chia-se-tro-ly-cho-nhom-ai-duoc-sua-ai-chi-dung",
+  "id": 2374,
+  "unit": "L119-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Họ không tự sửa bản dặn.",
+      "loai": "su-pham",
+      "vi_sao": "Bài có tiêu đề 'ai được sửa, ai chỉ dùng' nhưng chỉ dựa vào quy ước xã hội; không nói tới việc gỡ quyền sửa trong chính công cụ chia sẻ trợ lý (quyền dùng so với quyền sửa). Ở cả opening và practicePrompt, người học chỉ được dạy 'chỉ định một người chủ' trong khi ba người kia vẫn còn quyền sửa trên công cụ.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn: khi chia sẻ, chỉ người chủ giữ quyền sửa, những người khác chỉ được quyền dùng; quy ước đề xuất qua người chủ là lớp thứ hai.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Hôm sau trợ lý trả lời khác hẳn và không ai biết ai đã đổi gì.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài mặc nhiên coi mọi thay đổi hành vi là do ai đó sửa bản dặn; trong scenario cả ba người nói 'tôi không đổi gì' và bài không nêu khả năng khác (tài liệu nền đổi, nhà cung cấp cập nhật mô hình, câu trả lời dao động giữa các lần chạy). Sổ thay đổi giúp loại trừ nguyên nhân sửa bản dặn - đó là lý lẽ tốt hơn mà bài bỏ lỡ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: sổ thay đổi và bộ thử còn giúp phân biệt 'có người sửa' với 'mô hình/tài liệu đã đổi'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.action",
+      "quote": "lập sổ thay đổi với bốn cột",
+      "loai": "bien-tap",
+      "vi_sao": "Sổ bốn cột (ngày, người đề xuất, nội dung đổi, lý do) không có cột số câu đúng, trong khi bài vừa rồi dạy bảng có cột số câu đúng và bài này yêu cầu chạy lại bộ thử trước khi báo phòng. Hai bài liền nhau dạy hai cuốn sổ khác nhau mà không nối.",
+      "nguon": null,
+      "de_xuat": "Thêm cột 'số câu đúng sau sửa' hoặc nói rõ sổ này đi cùng bảng chấm của bài trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Chỉ báo khi số câu đúng không giảm. Nếu giảm thì quay về bản cũ.",
+      "loai": "ky-thuat",
+      "vi_sao": "Như bài trước, quy tắc so một câu chênh lệch trên 10 câu bỏ qua dao động giữa các lần chạy của mô hình; một thay đổi đúng vẫn có thể bị gỡ vì nhiễu.",
+      "nguon": null,
+      "de_xuat": "Nói ngắn: giảm 1 câu thì xem câu nào đổi và chạy lại câu đó trước khi quay về.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Khi ba người cùng sửa",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading, dạng nhãn tình huống; flow, aiLab, comparison, callout, scenario, list, closing đi liền không có heading dẫn lập luận, list liền closing.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow và trước callout, ví dụ 'Mọi thay đổi đi qua một cửa thì lần theo được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Mỗi thay đổi ghi vào sổ: ngày, người đề xuất, nội dung, lý do.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng sections[9].items[1], sections[4].steps[3].detail, quiz[1] đáp án, aiLab response và summary.formula; list bốn bước cuối bài gần như chép lại keyTakeaways và diagram.",
+      "nguon": null,
+      "de_xuat": "Bỏ list cuối hoặc cho nó thêm góc nhìn mới (ai thay người chủ khi vắng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Người chủ không cần giỏi công nghệ nhất.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không nói giới hạn của mô hình một người chủ: người chủ nghỉ phép hay rời phòng thì không ai sửa được và đề xuất ùn lại; cần người dự phòng.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu về người chủ dự phòng và nơi giữ bản dặn cũ để người khác tiếp quản.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Sao chép bản dặn sang một cuộc trò chuyện khác cho chắc ăn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật mắc; tương tự quiz[1].options[2] 'lời khen về chất lượng của thay đổi'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, vd. 'Hỏi thử đúng câu đồng nghiệp đã báo lỗi, đúng thì báo phòng'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "do-ty-le-cau-tra-loi-dung-tren-bo-thu",
+      "noi_dung": "Bài kia dạy bảng ghi 'ngày, thay đổi, số câu đúng'; bài này dạy sổ 'ngày, người đề xuất, nội dung đổi, lý do' không có số câu đúng, dù cùng yêu cầu chạy lại bộ thử - không mâu thuẫn đáp án nhưng hai cuốn sổ không được nối."
+    }
+  ],
+  "diem_manh": "Quy trình đề xuất - duyệt - ghi sổ - chạy bộ thử rõ ràng, và các câu quiz đều là tình huống áp dụng (hai đề xuất mâu thuẫn, 'chỉ thêm một chữ').",
+  "giong_van": "Giọng gần gũi, ví dụ bếp chung hợp; câu gọn nhưng ý lặp nhiều giữa các trường và chỉ một heading."
+}

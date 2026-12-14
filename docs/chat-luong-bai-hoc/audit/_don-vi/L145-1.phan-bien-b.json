@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "bang-tong-hop-pivot-tra-loi-cau-doanh-thu-theo-thang-theo-nhom",
+    "where": "realWorldExample.description",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời khuyên 'dán thêm dòng mới và bấm làm mới' bỏ qua điều kiện nguồn là Table/cột mở; với vùng cố định thì dòng dán bên dưới không vào pivot. Chính bài kế tiếp (sections[4]) nói ngược lại, và callout sections[9] cùng scenario bad1/s2 của bài này cảnh báo đúng lỗi 'vùng chọn dừng sớm'. Lỗi có thật nhưng nằm ở tình huống minh hoạ, không ở câu hỏi chấm điểm, và bài khác dạy đúng cách kiểm, nên hạ xuống Medium.",
+    "bang_chung": "Mâu thuẫn trong kho: bài pivot-dem-tren-du-lieu-thieu-o-trong-dem-thieu-dong sections[4]: 'khi bạn dán thêm dòng mới vào cuối bảng, vùng dữ liệu của bảng tổng hợp đôi khi vẫn dừng ở dòng cũ'. Bài này sections[1] feynman cũng ghi 'Thêm dòng mới rồi làm mới bảng'. Không lấy được nguồn web (hết lượt WebSearch, URL đoán của Microsoft trả 404); cơ chế vùng nguồn cố định của Excel là kiến thức chuẩn, chưa trích được."
+  },
+  {
+    "slug": "pivot-dem-tren-du-lieu-thieu-o-trong-dem-thieu-dong",
+    "where": "keyTakeaways[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu này được nêu như quy luật chung. Trong Excel và Google Sheets mặc định, dòng trống ở trường hàng hiện thành mục '(blank)'/hàng không tên và vẫn được tính, nên cộng các ô vẫn ra 5.000. Tổng chỉ thiếu khi mục trống bị lọc, khi công cụ bỏ khoá rỗng (pandas), hoặc khi giá trị là phép đếm trên chính cột trống, tức đúng quiz[3]. Chính bài cũng tự rào: realWorldExample ghi 'xếp chúng vào một hàng trống hoặc bỏ đi tuỳ cách dựng', quiz[1] ghi 'hoặc bị loại, hoặc nằm ở hàng không tên'. Như vậy câu then chốt mâu thuẫn với chính bài. Cách xử lý (điền 'Chưa rõ', so tổng) vẫn đúng, nhưng cơ chế dạy cho người học là sai với công cụ phổ biến nhất.",
+    "bang_chung": "Đã chạy pandas: df kv=['HN','HCM',None,None,'HN'] → pivot_table(index='kv',aggfunc='count') ra HCM 1, HN 2; tổng 3/5, hai dòng rỗng biến mất. Vậy pandas mới khớp lời bài, còn Excel thì hiện '(blank)'. Mâu thuẫn trong bài: realWorldExample.description 'xếp chúng vào một hàng trống hoặc bỏ đi tuỳ cách dựng'. Không lấy được tài liệu Microsoft (hết lượt tìm kiếm)."
+  },
+  {
+    "slug": "pivot-dem-tren-du-lieu-thieu-o-trong-dem-thieu-dong",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cùng một lỗi với keyTakeaways[0], ở đây là 'làm dòng đó biến mất khỏi bảng mà không báo gì', nói không kèm điều kiện. Với Excel/Sheets mặc định, dòng trống ở trường hàng hiện ở mục '(blank)' chứ không biến mất. Đây là bản lặp của cùng một sai sót nên chỉ để Medium, tránh đếm hai lần. Phương án đúng của câu mở đầu ('có dòng bị bỏ khỏi vùng chọn hoặc dòng trống ở cột dùng để gom') vẫn chấp nhận được, vì vế vùng chọn luôn đúng.",
+    "bang_chung": "Như mục trên: pandas bỏ khoá NaN (đã chạy, 3/5 dòng). Mâu thuẫn trong bài: quiz[1].explanation 'đơn hoặc bị loại, hoặc nằm ở hàng không tên'."
+  },
+  {
+    "slug": "pivot-dem-tren-du-lieu-thieu-o-trong-dem-thieu-dong",
+    "where": "quiz[3].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài (sections) không nói phép 'đếm' của trường giá trị bỏ qua ô trống, cũng không phân biệt đếm theo cột với đếm dòng; ý này chỉ có trong lời giải quiz. Câu chữ 'một tên cột bằng chữ' cũng vụng. Tuy vậy đáp án được key là đúng thật (đếm của pivot đếm ô có giá trị), và người học suy ra được từ keyTakeaways[0] ('chỉ đếm dòng... có giá trị'). Vì vậy đây là lỗ hổng dạy và diễn đạt, không phải sai kiến thức hay key sai. High là thổi phồng.",
+    "bang_chung": "Đã đọc đủ 9 sections: lead, feynman, heading, paragraph, flow, aiLab, callout, scenario, closing; không đoạn nào nói về phép đếm của trường giá trị. Ý gần nhất là keyTakeaways[0]."
+  },
+  {
+    "slug": "gop-12-bang-thang-thanh-mot-bang-de-tong-hop",
+    "where": "quiz[3].options[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "'50 dòng ghi chú cuối mỗi tab' đọc tự nhiên là 50 dòng × 3 tab = 150, ra 2.950 chứ không phải 2.850; chỉ khớp nếu hiểu 50 là tổng của cả ba tab. Câu hỏi cũng không hề nhắc tới dòng ghi chú. Phép tính trong phương án nhiễu không sinh ra con số đi kèm (trái quy tắc 3), nhưng không ảnh hưởng key (đáp án 2.800 đúng). Mức Low.",
+    "bang_chung": "python3: 800+950+1050 = 2800; 2800+50 = 2850; 2800+50*3 = 2950."
+  }
+]

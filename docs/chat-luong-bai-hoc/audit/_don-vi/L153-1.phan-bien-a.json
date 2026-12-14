@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "lam-mo-du-lieu-truoc-khi-dua-vao-ai-cong-thuc-lam-tay",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trong trang bài học, lessons-data đã qua cân bằng và correct=0, nên 'câu đầu' đúng ở đó. Nhưng quiz bài học còn được đưa qua hai đường hiển thị xáo lại thứ tự phương án mà vẫn giữ nguyên explanation: /api/knowledge-challenge (kiểm tra) và /api/stage-exam. Ở đó 'câu đầu' có thể trỏ vào 'Khách Nam ở quận 7...' là phương án sai. Lỗi có thật; hạ xuống Medium vì phần còn lại của lời giải mô tả từng phương án sai theo nội dung, người học vẫn suy ra được, và không làm sai điểm.",
+    "bang_chung": "lessons-data quiz[1].correct=0; app/api/stage-exam/route.ts:183-191 'Reshuffle the options too' rồi trả explanation: q.explanation; app/api/knowledge-challenge/route.ts:203,256 const order = shuffle(q.options.map(...)) và explanation: q.explanation ?? ''."
+  },
+  {
+    "slug": "lam-mo-du-lieu-truoc-khi-dua-vao-ai-cong-thuc-lam-tay",
+    "where": "quiz[4].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Duyệt toàn bộ chuỗi trong bài: các khối thân bài (lead, feynman, paragraph, flow, list, callout, aiLab, scenario, closing) đều chỉ xử lý một email/hợp đồng; không khối nào nói về bảng nhiều dòng, dòng mẫu hay nhờ AI viết công thức. Ý này chỉ có ở keyTakeaways[3] ('Cần biết cấu trúc thì chỉ đưa vài dòng mẫu') và trong chính quiz[4]. Tiêu đề 'công thức làm tay' nghĩa là quy trình làm tay, không phải công thức bảng tính. Lời buộc đúng; hạ xuống Medium vì keyTakeaways có nêu ý chính và ba phương án sai loại được bằng nguyên tắc đã dạy (nhãn chung, không đưa dữ liệu nhận diện).",
+    "bang_chung": "Quét mọi chuỗi trong JSON với từ 'mẫu','bảng','công thức','dòng','200': chỉ khớp ở quiz[4], keyTakeaways[3], realWorldExample (bảng nhãn), summary.action (bảng nhãn), application.secondary; không khớp ở sections[*]."
+  },
+  {
+    "slug": "nhom-nho-bao-cao-thong-ke-khi-mot-o-chi-co-hai-nguoi",
+    "where": "sections[4].series[0].expr",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã chạy biểu thức bằng lib/lesson-blocks/expr.js. Ở giá trị mặc định known=1, ô 2 người, biểu đồ cho 50%, trong khi paragraph sections[3], feynman, quiz[1] và aiLab spotError đều dạy rằng biết 1 người thì tính ra chính xác người kia (100%). Hình dạng cũng sai: suy luận chính xác là vách đứng (chắc chắn khi x - known <= 1, không suy ra được từng người khi còn từ 2 người chưa biết), còn công thức vẽ đường giảm đều k/x. Caption có ghi 'minh hoạ' và nêu rõ công thức, nên không phải che giấu, nhưng mô hình vẫn mâu thuẫn ngay với tình huống tiêu đề bài. Hạ xuống Medium vì đây là khối hình minh hoạ không chấm điểm, thông điệp định tính 'nhóm càng nhỏ càng dễ lộ' vẫn giữ được, và cơ chế đúng được dạy lại ở paragraph, quiz và aiLab.",
+    "bang_chung": "node chart.mjs: known=1 x=2: chart=50.0/exact=100; known=2 x=3: chart=66.7/exact=100; known=3 x=4: chart=75.0/exact=100; known=1 x=3: chart=33.3/exact=0."
+  }
+]

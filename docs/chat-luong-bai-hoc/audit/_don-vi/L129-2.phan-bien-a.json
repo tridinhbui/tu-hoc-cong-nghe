@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "bang-excel-la-dieu-kien-de-luong-doc-duoc-dong",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi nói rõ 'dòng trống ở giữa bảng', và cả bài lấy tiền đề luồng đọc một bảng Excel đã định dạng (Excel Online: 'List rows present in a table'). Ranh giới của một bảng đã định dạng là vùng ref được lưu tường minh trong tệp, không phải nội dung các ô, nên một dòng trống nằm trong vùng ref vẫn là một dòng của bảng. Đọc theo vùng của bảng sẽ trả ra cả dòng trống, rồi đọc tiếp các dòng phía sau. Vì vậy phương án được chấm đúng ('chỉ đọc phần phía trên dòng trống') sai so với chính ngữ cảnh bài dạy. Chỗ dòng trống thật sự cắt dữ liệu là lúc tạo bảng: Ctrl+T tự đoán vùng liền kề và dừng ở dòng trống. Ý này đúng như người audit nói. Lý do hạ xuống Medium: chữ 'nhiều cách đọc' và 'có thể' có rào đón, vì một số cách đọc theo vùng liền kề (CurrentRegion, tự đoán vùng) có dừng ở dòng trống. Lời khuyên thực hành 'không để dòng trống' vẫn đúng. Nhưng một câu có chấm điểm vẫn đang dạy sai cơ chế, và cùng lỗi đó lặp lại ở list và aiLab trong thân bài. Lời buộc 'phương án nhiễu Luồng đọc hết... đúng một nửa' là thứ yếu: phương án đó vẫn sai vì vế 'tự điền dữ liệu', nên không có hai đáp án đúng.",
+    "bang_chung": "Tôi tạo một xlsx bằng openpyxl, gồm bảng 'BaoCao' với ref=A1:C5, dòng 3 để trống. Đọc lại thì được 'table ref: A1:C5', 'rows in table range: 4', dữ liệu là [['01/11','A',10],[None,None,None],['02/11','B',20],['03/11','C',30]]: dòng trống nằm trong bảng và các dòng sau vẫn còn. Script ở /private/tmp/claude-501/-Users-buidinhtri--claude-spares-spare-ljtzvn/40aa7131-faf5-4f63-a922-9549eb010b43/scratchpad/verify-run/L129-2-a/t.py. Trang tài liệu connector https://learn.microsoft.com/en-us/connectors/excelonlinebusiness/ cho thấy Create table nhận 'Table range ... using A1 notation', tức bảng được xác định theo vùng. Trong mục known issues của trang này không có dòng nào nói List rows dừng ở dòng trống. Tôi chưa chạy được connector thật, và ngân sách tìm web đã hết nên chưa trích được nguồn mô tả trực tiếp việc trả về dòng rỗng."
+  },
+  {
+    "slug": "mini-du-an-bao-cao-tuan-excel-gui-email-tu-dong",
+    "where": "quiz[4].question",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là sections của bài không dạy gì về xử lý lỗi của luồng. Ý 'thử lại rồi báo người' chỉ xuất hiện ở keyTakeaways. Bài 'doc-lich-su-chay-luong-va-tim-loi-thuong-gap' và bài 'dat-canh-bao-khi-luong-hong-va-nguoi-thay-the' đều nằm ở s53-d, tức là sau bài này. Lý do hạ từ High xuống Low: đáp án được chấm đúng là đáp án hợp lý. Ba phương án nhiễu (im lặng bỏ qua, gửi số cũ, ép đóng tệp người khác) đều loại được bằng chính nguyên tắc của bài là không để sếp nhận số sai hoặc thiếu mà mình không hay. keyTakeaways cũng hiển thị trong bài. Không có người học nào hiểu bài mà bị chấm sai. Đây là chỗ thân bài không phủ hết câu hỏi, không phải lỗi nội dung.",
+    "bang_chung": "Trong json.dumps(sections) của bài, các từ 'thử lại', 'lỗi', 'khoá', 'khóa', 'đang mở', 'hỏng' đều xuất hiện 0 lần. keyTakeaways[4] là 'Có kế hoạch khi luồng lỗi: thử lại, rồi báo người.' Các slug của s53-d: thu-luong-bang-du-lieu-mau..., doc-lich-su-chay-luong-va-tim-loi-thuong-gap, dat-canh-bao-khi-luong-hong-va-nguoi-thay-the. Trong s53-a và s53-b, grep 'thử lại' chỉ ra các lần thử lại bằng dữ liệu giả, không có lần nào nói về thử lại khi luồng lỗi."
+  }
+]

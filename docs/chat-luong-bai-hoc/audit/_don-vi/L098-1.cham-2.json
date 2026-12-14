@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "bat-loi-buoc-thieu-trong-sop-do-ai-soan",
+    "scores": {"T1": 4, "T2": 3, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 77.5,
+    "critical": false,
+    "ly_do_chinh": "Nội dung đúng, khoá đáp án đều khớp lời giải, không có mã để chạy; aiLab và scenario bám một ví dụ máy trộn xuyên suốt. Trừ điểm vì cả bài chỉ có một heading, quy trình đọc-làm-soi số-bổ sung lặp ở flow, list, diagram, summary, keyTakeaways; vài nhiễu quiz yếu ('AI bị cấm sửa', 'luôn dừng khi đủ tám bước'), application lại bảo 'Đọc từng bước và đánh dấu' trái với thông điệp chính, và paragraph thiếu động từ ('Nhưng AI hai loại lỗi')."
+  }
+]

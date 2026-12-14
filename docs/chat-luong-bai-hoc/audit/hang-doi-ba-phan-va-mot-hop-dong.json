@@ -1,0 +1,127 @@
+{
+  "slug": "hang-doi-ba-phan-va-mot-hop-dong",
+  "id": 182,
+  "unit": "L013-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].text",
+      "quote": "Không có lựa chọn thứ ba",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định không có điều kiện. Nó đúng khi người tiêu thụ ghi ra ngoài hàng đợi (gọi API, ghi cơ sở dữ liệu khác), nhưng bài 184 ngay sau dạy \"đúng một lần\" là mức thứ ba có thật trong phạm vi hệ thống hàng đợi. Người học đi từ bài này sang bài sau gặp \"không có lựa chọn thứ ba\" rồi \"ba mức\".",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: \"Khi việc xử lý ghi ra ngoài hàng đợi thì không có lựa chọn thứ ba\" - và nói ngắn rằng \"đúng một lần\" mà sản phẩm quảng cáo chỉ đúng bên trong nó (bài sau).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Mỗi việc bị giao lại trước khi xong, nên hệ thống xử lý mọi thứ ít nhất hai lần",
+      "loai": "ky-thuat",
+      "vi_sao": "Bốn phút là trung bình, nên những việc xong dưới ba phút không bị giao lại; \"mọi thứ\" là phóng đại. Ngược lại, bản được giao lại cũng chạy khoảng bốn phút nên có thể bị giao lại tiếp nhiều vòng (tới khi chạm giới hạn số lần nhận, nếu có cấu hình thư chết) - hậu quả có thể nặng hơn \"hai lần\".",
+      "nguon": null,
+      "de_xuat": "Viết \"phần lớn việc bị giao lại trước khi xong và chạy hai lần trở lên\"; lời giải thêm một câu về vòng giao lại lặp lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Ba phần thì ai cũng biết",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề và lead hứa \"ba phần\", nhưng thân bài không gọi tên hay giải thích ba phần (nhà sản xuất, hàng đợi, người tiêu thụ); chúng chỉ xuất hiện ở diagram[0]. Người mới vào chặng không có chỗ học vai trò của từng phần.",
+      "nguon": null,
+      "de_xuat": "Làm giàu callout sections[2] bằng một câu nêu ba phần và việc của từng phần trước khi nói hợp đồng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao hàng đợi không xoá tin nhắn ngay khi giao?",
+      "loai": "quiz",
+      "vi_sao": "Bài có khối exercise Python mô phỏng thứ tự ack/làm, nhưng không câu quiz nào đọc mã hay dự đoán đầu ra (chuẩn mục 5.1). Năm câu đều là câu khái niệm.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: cho đoạn chay() với thu_tu = [\"lam\", \"ack\"] và hỏi m3 xuất hiện mấy lần trong xong.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "bạn có hai bản cùng chạy, và cả hai đều tưởng mình là bản duy nhất",
+      "loai": "bien-tap",
+      "vi_sao": "Câu này lặp ở sections[6], quiz[2].explanation và keyTakeaways[2]; \"Không có lựa chọn thứ ba\" lặp ở realWorldExample, sections[4] và quiz[1].explanation; \"hậu quả chỉ lộ ra ở dữ liệu trùng lặp\" lặp ở sections[7], practicePrompt.explanation và application.secondary.",
+      "nguon": null,
+      "de_xuat": "Giữ mỗi ý một lần trong thân bài; các trường sau thêm góc nhìn (chẳng hạn cách đo phân vị p99 thời gian xử lý).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Xác nhận trước hay sau khi làm",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật mà nhắc lại khối comparison sections[3] gần nguyên văn. Bài mất chỗ duy nhất để gắn khái niệm vào một hệ thống thật (ví dụ thời gian ẩn tin của một dịch vụ hàng đợi phổ biến).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một tình huống cụ thể: một tác vụ gửi email/xử lý ảnh với thời gian chờ xác nhận mặc định ngắn hơn p99 thời gian xử lý.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hợp đồng",
+      "loai": "su-pham",
+      "vi_sao": "Heading \"Hợp đồng\", \"Một cấu hình dễ đặt sai\", \"Hai điều đáng làm ngay từ đầu\" là nhãn; đọc riêng không ra mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Ví dụ: \"Hàng đợi giao nhưng chưa xoá - và đó là cả hợp đồng\", \"Thời gian chờ xác nhận ngắn hơn việc thật thì mọi việc chạy hai lần\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[13].lines[0]",
+      "quote": "Mục thứ hai hay bị bỏ",
+      "loai": "bien-tap",
+      "vi_sao": "Closing gọi một mục trong list sections[9] bằng vị trí, cách nó bốn khối; người đọc tới closing không biết \"mục thứ hai\" là phiên bản trong tin nhắn.",
+      "nguon": null,
+      "de_xuat": "Gọi tên: \"Phiên bản trong tin nhắn hay bị bỏ vì...\"",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý: starter in 'xác nhận sau: xong=m1,m2 mất=m3' nên trượt expectedOutput."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "python3 in đúng hai dòng expectedOutput. Sửa vặt (đặt ['lam','ack'] cho cả hai chế độ) không qua - chế độ xác nhận trước cũng ra trùng."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "bao-dam-giao-nhan-ba-muc",
+      "noi_dung": "Bài 182 nói 'Không có lựa chọn thứ ba' (chỉ mất hoặc trùng) không điều kiện; bài 184 dạy ba mức, trong đó 'đúng một lần' có thật trong phạm vi hệ thống hàng đợi."
+    }
+  ],
+  "diem_manh": "Hợp đồng giao-nhưng-chưa-xoá được nối thẳng tới hai kiểu hỏng và tới thời gian chờ xác nhận, với bài tập Python mô phỏng đúng cả hai kiểu và kịch bản email trùng sát thực tế.",
+  "giong_van": "Giọng gọn và có lập luận, nhưng heading là nhãn và ba câu then chốt lặp ở ba trường mỗi câu."
+}

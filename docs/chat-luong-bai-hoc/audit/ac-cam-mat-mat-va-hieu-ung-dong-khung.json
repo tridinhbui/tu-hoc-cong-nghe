@@ -1,0 +1,136 @@
+{
+  "slug": "ac-cam-mat-mat-va-hieu-ung-dong-khung",
+  "id": 1241,
+  "unit": "L055-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Ba lý do kia đều có thật và đều được đưa ra thành lời trong các buổi thảo luận",
+      "loai": "dap-an",
+      "vi_sao": "Câu mở đầu hỏi \"Vì sao đội thường giữ một hệ thống cũ...\" không giới hạn (\"chủ yếu\", \"ít được nói ra nhất\"), và chính lời giải xác nhận ba phương án nhiễu (chi phí chuyển đổi, năng suất giảm lúc đầu, rủi ro khó ước lượng) đều là lý do thật. Người hiểu bài bảo vệ được cả bốn phương án.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Lý do nào thường KHÔNG được nói ra trong buổi họp nhưng vẫn kéo quyết định về phía giữ hệ thống cũ?\", hoặc viết lại nhiễu thành những lý giải sai thật (vd. \"vì hệ thống cũ luôn ít lỗi hơn hệ thống mới\").",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[0]",
+      "quote": "Mời người ngoài đội đánh giá cho khách quan",
+      "loai": "dap-an",
+      "vi_sao": "Người ngoài không sở hữu hệ thống hiện tại nên không cảm nhận việc bỏ nó là \"mất\" - đây chính là một cách xoá điểm tham chiếu (câu \"nếu hội đồng thay CEO mới, người đó sẽ làm gì\" là dạng kinh điển). Câu hỏi \"Cách nào giảm được ảnh hưởng...\" không giới hạn, và lời giải tự nhận \"Ba cách kia đều hữu ích\".",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một cách KHÔNG chạm tới điểm tham chiếu, vd. \"Nhắc cả đội cố gắng khách quan hơn trước khi biểu quyết\", hoặc đổi câu hỏi thành \"Cách nào tác động trực tiếp lên điểm tham chiếu?\".",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].text",
+      "quote": "vị trí mặc định chính là thứ tạo ra toàn bộ sự bất đối xứng",
+      "loai": "ky-thuat",
+      "vi_sao": "Gộp hai thứ khác nhau: điểm tham chiếu quyết định cái gì được tính là \"mất\", còn độ bất đối xứng mất/được là tính chất của hàm giá trị (ác cảm mất mát). Thiên kiến giữ nguyên trạng cũng có nguyên nhân khác ngoài ác cảm mất mát (chi phí chuyển đổi thật, ngại hối tiếc). \"toàn bộ\" là quá đơn giản hoá không báo trước; quiz[1].explanation lặp lại cùng ý (\"điểm tham chiếu chính là thứ tạo ra sự bất đối xứng\").",
+      "nguon": null,
+      "de_xuat": "Viết: \"vị trí mặc định quyết định phương án nào bị nhìn là mất mát, và sự bất đối xứng làm phần mất đó nặng gấp nhiều lần\" - bỏ chữ \"toàn bộ\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Vì chín mươi phần trăm thành công và mười phần trăm thất bại kích hoạt hai hệ quy chiếu",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không nêu ví dụ 90%/10% nào, vậy mà đáp án và nhiễu (\"cách trình bày thứ hai\") nói như thể có. Cơ chế \"con người chấp nhận rủi ro khác nhau ở vùng được và vùng mất\" (hiệu ứng phản chiếu) chỉ có trong explanation; thân bài chỉ có một dòng liệt kê \"Cùng một xác suất, hai cách diễn đạt đặt người nghe ở hai vùng khác nhau\". \"hệ quy chiếu\" cũng lệch thuật ngữ với \"điểm tham chiếu\" của thân bài.",
+      "nguon": null,
+      "de_xuat": "Đưa ví dụ vào câu hỏi (\"ca mổ có 90% sống sót\" và \"10% tử vong\"), dạy hiệu ứng phản chiếu bằng một paragraph trong thân bài, dùng thống nhất \"điểm tham chiếu\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Mất một thứ đang hoạt động gây khó chịu mạnh hơn nhiều so với niềm vui khi nhận được một cải thiện cùng độ lớn.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi chỉ được NÊU: không có nguồn gốc (Kahneman & Tversky, lý thuyết triển vọng), không có độ lớn ước lượng, không nói vì sao, không nói giới hạn (độ lớn còn tranh luận, phụ thuộc mức cược). Thân bài chỉ có hai heading, một list bốn ý mỗi ý là một khẳng định riêng (chi phí chìm, đóng khung xác suất) không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giải thích hàm giá trị quanh điểm tham chiếu, ví dụ số (mất 100 cần được khoảng 150–250 mới thấy bù), và một câu giới hạn; tách chi phí chìm thành đoạn riêng có lập luận.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Hai đề xuất giống hệt nhau về con số nhận được hai câu trả lời khác nhau tuỳ cách trình bày.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần như trùng nguyên văn whyItMatters. Câu hỏi \"nếu hôm nay bắt đầu từ đầu, ta chọn gì\" lặp ở sections[5], scenario, feynman, quiz[1], practicePrompt, summary.action và application.message; explanation của câu mở đầu chép lại sections[2] và diagram.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (vd. mở bằng ví dụ năm giờ mỗi tuần), cắt bớt các trường nhắc lại cùng một câu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "cùng con số, và được duyệt trong buổi họp đó",
+      "loai": "su-pham",
+      "vi_sao": "Hai cách trình bày không chỉ đổi khung được/mất mà còn đổi đơn vị (40→10 phút mỗi lần phát hành so với năm giờ công mỗi tuần), nên không phải \"cùng con số\" theo nghĩa đen và không cô lập được hiệu ứng đóng khung. Ví dụ không có nguồn, và kể việc đóng khung theo hướng mất mát như một thành công trong khi scenario cùng bài cho chính nước đi đó kết thúc \"bad\".",
+      "nguon": null,
+      "de_xuat": "Giữ cùng đơn vị ở hai cách nói (\"tiết kiệm năm giờ mỗi tuần\" / \"đang mất năm giờ mỗi tuần\"), ghi rõ là ví dụ minh hoạ, và nối với cảnh báo ở callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Biết nó tồn tại là cách duy nhất nhận ra khi mình đang bị nó thuyết phục",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với chính quiz[4], nơi bài dạy một phép thử cụ thể (đảo cách diễn đạt) để nhận ra đóng khung. \"cách duy nhất\" là khẳng định quá mạnh.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Biết nó tồn tại là điều kiện để dùng phép thử đảo chiều diễn đạt\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].intro",
+      "quote": "Số tiền như nhau",
+      "loai": "ky-thuat",
+      "vi_sao": "Giảm 5% khi trả tiền mặt (95 so với 100) và phụ phí 5% khi trả thẻ (100 so với 105) cho cùng khoảng chênh 5 nhưng không cùng số tiền phải trả; nói \"số tiền như nhau\" thiếu chính xác.",
+      "nguon": null,
+      "de_xuat": "Viết \"Khoảng chênh như nhau\" hoặc nêu cụ thể cùng hai mức giá 95 và 100.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Người trình bày dùng nhiều số liệu",
+      "loai": "quiz",
+      "vi_sao": "Phương án 34 ký tự đứng cạnh ba phương án 63–74 ký tự (luật 6, ±20%); quiz[0] đáp án đúng là phương án ngắn nhất duy nhất (44 so với 63–72).",
+      "nguon": null,
+      "de_xuat": "Viết nhiễu thành một sai lầm có lập luận, vd. \"Người trình bày dùng nhiều số liệu tuyệt đối thay vì tỷ lệ phần trăm để gây ấn tượng\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Mất một thứ đang hoạt động gây khó chịu mạnh hơn nhiều so với niềm vui khi nhận được một cải thiện cùng độ lớn — độ lớn ác cảm mất mát (thường dẫn ~2 lần) và tranh luận gần đây về tính phổ quát của nó cần nguồn",
+    "cũng là lý do chúng thường được thông qua muộn hơn mức hợp lý vài năm — khẳng định thực nghiệm không có nguồn"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Kịch bản buổi họp có nhánh tốt/xấu đúng cơ chế và nhấn mạnh rằng đóng khung thuyết phục như nhau cả khi đề xuất sai, một cảnh báo hiếm thấy.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài mỏng (hai heading, một list khẳng định) và cùng một câu hỏi 'bắt đầu từ đầu' lặp ở bảy trường."
+}

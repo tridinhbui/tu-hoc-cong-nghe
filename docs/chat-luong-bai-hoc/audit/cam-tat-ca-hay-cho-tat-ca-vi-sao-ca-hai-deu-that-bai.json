@@ -1,0 +1,122 @@
+{
+ "slug": "cam-tat-ca-hay-cho-tat-ca-vi-sao-ca-hai-deu-that-bai",
+ "id": 2682,
+ "unit": "L150-1",
+ "doc_toan_van": true,
+ "scores": {
+  "T1": 3,
+  "T2": 2,
+  "T3": 3,
+  "T4": 2,
+  "T5": 2,
+  "T6": 3
+ },
+ "total": 63.75,
+ "critical": false,
+ "findings": [
+  {
+   "where": "sections[6].steps[2].detail",
+   "quote": "Làm ngay (không chạm dữ liệu riêng), hỏi trước (có chạm), không bao giờ (dữ liệu khách, lương, hợp đồng chưa ký).",
+   "loai": "su-pham",
+   "vi_sao": "Ba nhóm là nội dung chính của \"lối giữa\" nhưng ranh giới mâu thuẫn ngay trong bài: flow xếp dữ liệu khách vào \"không bao giờ\", còn nhánh tốt của scenario (sections[9].nodes.s3) đưa đúng \"việc có tên khách\" vào \"hỏi trước\" kèm che tên. Bài không nói \"có chạm\" khác \"dữ liệu khách\" ở đâu, nên người học áp hai chỗ ra hai kết quả ngược nhau khi soạn quy tắc.",
+   "nguon": null,
+   "de_xuat": "Nói rõ tiêu chí: dữ liệu khách nguyên dạng là \"không bao giờ\"; việc chạm dữ liệu khách nhưng che được trước khi gửi là \"hỏi trước\" - và sửa flow cho khớp scenario.",
+   "muc_do": "High",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "realWorldExample.description",
+   "quote": "chị không có tài khoản được công ty cấu hình",
+   "loai": "su-pham",
+   "vi_sao": "Đòn bẩy thực tế nhất của lối giữa - cấp một công cụ/tài khoản được công ty duyệt để có chỗ dùng hợp lệ - chỉ được ám chỉ trong ví dụ, không có trong thân bài; bài cũng không nói giới hạn: khi nào cấm một loại công cụ là đúng (dữ liệu bị luật hạn chế), nên \"cả hai đều thất bại\" bị trình bày như tuyệt đối.",
+   "nguon": null,
+   "de_xuat": "Thêm một paragraph sau flow: lối giữa cần một chỗ dùng được duyệt, và lệnh cấm có chỗ đứng với nhóm \"không bao giờ\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[4].options[2]",
+   "quote": "Số yêu cầu xin hỏi tăng lên và số lần dùng lén giảm đi",
+   "loai": "quiz",
+   "vi_sao": "Bài không dạy cách đo \"số lần dùng lén\" - thứ theo định nghĩa không ai thấy. Phương pháp (phiếu ẩn danh của bài 1 chặng này) không được nhắc, nên đáp án đúng là một chỉ số người học không biết lấy ở đâu.",
+   "nguon": null,
+   "de_xuat": "Thêm vào bước \"Hẹn đo lại\" (sections[6].steps[4]): đo lại bằng cùng phiếu ẩn danh ba câu của bài 1.",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[3].options[0]",
+   "quote": "Mọi công cụ AI hiện nay đều an toàn tuyệt đối nên sếp không cần lo",
+   "loai": "quiz",
+   "vi_sao": "Phương án nhiễu vô nghĩa kiểu \"an toàn tuyệt đối\", \"số công cụ mới ra trên khắp thế giới\", \"AI chạy chậm hơn khi ai cũng dùng\" bị loại ngay, nên nhiều câu chỉ còn hai lựa chọn thật (AGENTS.md luật 4).",
+   "nguon": null,
+   "de_xuat": "Thay bằng sai lầm thật, vd. \"để mỗi nhân viên tự ký cam kết chịu trách nhiệm khi dùng AI\".",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[7].right.text",
+   "quote": "Nhưng không có quy tắc nên không ai biết việc gì đã đi ra ngoài, và không ai có trách nhiệm xử lý khi có chuyện.",
+   "loai": "bien-tap",
+   "vi_sao": "Comparison chép lại hai paragraph sections[3] và sections[5]; cùng hai ý còn lặp ở diagram, summary.formula, keyTakeaways[0-1], feynman và flow. list sections[10] lặp flow sections[6] rồi đứng liền closing.",
+   "nguon": null,
+   "de_xuat": "Bỏ comparison hoặc đổi thành so sánh lối giữa với hai cực; bỏ list sections[10].",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "sections[4].text",
+   "quote": "Vì sao cho tất cả cũng hỏng",
+   "loai": "su-pham",
+   "vi_sao": "Hai heading đầu là mệnh đề tốt, nhưng phần chính - lối giữa và cách trình bày với sếp - không có heading nào; feynman (sections[1]) nằm trong mục gập.",
+   "nguon": null,
+   "de_xuat": "Thêm heading cho lối giữa (vd. \"Lối giữa: chia việc theo dữ liệu nó chạm, mỗi nhóm có người chịu\").",
+   "muc_do": "Medium",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "quiz[1].explanation",
+   "quote": "vì đa số công cụ nhân viên tự dùng là tài khoản cá nhân",
+   "loai": "nguon",
+   "vi_sao": "Khẳng định định lượng không nguồn, dùng để bác một phương án nhiễu.",
+   "nguon": null,
+   "de_xuat": "Bỏ \"đa số\" hoặc nói \"thường là tài khoản cá nhân, công ty không trả\".",
+   "muc_do": "Low",
+   "tin_cay": "nghi-ngo",
+   "can_them_khoi_truoc_thuc_hanh": false
+  },
+  {
+   "where": "practicePrompt.options[0]",
+   "quote": "Cho làm ngay một nhóm việc không chạm dữ liệu riêng, cấm hẳn nhóm còn lại",
+   "loai": "su-pham",
+   "vi_sao": "Đáp án chỉ có hai nhóm (làm ngay / cấm), bỏ nhóm \"hỏi trước\" mà cả bài dạy; nên nói rõ đây là bước đầu có hẹn mở dần.",
+   "nguon": null,
+   "de_xuat": "Thêm \"... và hẹn ba tuần xem lại để mở nhóm hỏi trước\".",
+   "muc_do": "Low",
+   "tin_cay": "da-xac-minh",
+   "can_them_khoi_truoc_thuc_hanh": false
+  }
+ ],
+ "ma_da_chay": [],
+ "cau_can_tra_nguon": [
+  "\"vì đa số công cụ nhân viên tự dùng là tài khoản cá nhân\" (quiz[1].explanation) - có khảo sát nào về việc nhân viên tự mang công cụ AI (shadow AI) để dẫn?"
+ ],
+ "mau_thuan_bai_khac": [
+  {
+   "slug": "ba-cach-chuyen-thong-tin-cong-ty-ra-ngoai-qua-cong-cu-ai",
+   "noi_dung": "Bài kia dạy dán điều khoản hợp đồng sau khi thay tên khách là cách đúng; bài này xếp \"hợp đồng chưa ký\" vào nhóm \"không bao giờ\"."
+  },
+  {
+   "slug": "nhan-vien-tu-dung-ai-khong-ai-biet-buc-tranh-thuc-te",
+   "noi_dung": "Bài kia cho dùng danh sách khách sau khi che tên và số điện thoại; bài này xếp \"dữ liệu khách\" vào \"không bao giờ\"."
+  }
+ ],
+ "diem_manh": "Hai heading \"vì sao\" giải thích được nguyên nhân thất bại của mỗi cực, và scenario trình bày với sếp cho thấy cách nói theo nỗi lo của người nghe.",
+ "giong_van": "Tự nhiên, câu ngắn, giọng đồng nghiệp; ý lặp nhiều giữa comparison, list, diagram và keyTakeaways."
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "doi-ten-mon-dich-sang-tieng-anh",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phần bài nói đúng: lớp trứng phủ lên trên, không pha lẫn vào cà phê. Nhưng câu «không phải cà phê pha trứng sống» có thể đọc là lòng đỏ không sống. Thực tế lòng đỏ đánh bông với sữa đặc chỉ được làm ấm nhẹ trong nồi cách thuỷ, không được nấu chín, nên với khách mang thai hay kiêng trứng sống thì nỗi lo ấy có cơ sở. Trong một bài lấy việc khai đúng nguyên liệu làm trọng tâm, đây là lỗi thật. Tôi hạ xuống Medium vì câu này có mục đích chính là phân biệt kem phủ với cà phê pha trứng, chứ không định khẳng định về an toàn thực phẩm. Mức High bị thổi phồng.",
+    "bang_chung": "https://en.wikipedia.org/wiki/Egg_coffee : yolks «gently heated via a water bath» (làm ấm nhẹ, không nói là nấu chín). Hết lượt WebSearch nên không kiểm thêm được hai nguồn người audit dẫn."
+  },
+  {
+    "slug": "doi-ten-mon-dich-sang-tieng-anh",
+    "where": "practicePrompt.options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đáp án đúng ngầm coi nỗi lo trứng sống là hiểu nhầm. Lời giải còn nói khách «có thể sợ mùi trứng sống». Phần này có vấn đề thật, cùng gốc với sections[3]. Nhưng chú thích được đề xuất, «whipped egg yolk cream», mô tả đúng món và nêu rõ có lòng đỏ, nên khách kiêng trứng vẫn tự quyết được. Ba phương án nhiễu đều sai rõ, nên câu hỏi vẫn chỉ có một đáp án. Lời buộc rằng chú thích «giấu đúng thông tin khách cần» là quá mức. Đây là chỗ nên thêm «raw/lightly warmed», chưa phải lỗi chấm điểm.",
+    "bang_chung": "Đọc lib/lessons-data/doi-ten-mon-dich-sang-tieng-anh.json: correct 0; các phương án 1–3 là «Không vấn đề gì», «coffee omelette» và «Bỏ món», đều sai rõ."
+  },
+  {
+    "slug": "mini-du-an-menu-mot-trang",
+    "where": "quiz[1].options[0]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Phương án nhiễu này không phải «liệt kê những gì bếp xác nhận». Nó là «liệt kê ĐẦY ĐỦ MỌI chất gây dị ứng ... cho khách yên tâm», tức một lời cam kết về độ trọn vẹn, đúng thứ đáp án B («không tự cam kết món không chứa gì») và keyTakeaways («không cam kết») bác. Đáp án B không cấm ghi nguyên liệu đã xác nhận, nên không mâu thuẫn với bài 2083 («contains fish sauce; ask staff about allergies» chính là ghi nguyên liệu cộng nhắc hỏi nhân viên). Người hiểu bài vẫn chọn được B duy nhất. Lời buộc chỉ đúng ở một điểm: lời giải bác A bằng lý do yếu («dễ sót») mà không nói ra hàm ý cam kết. Đó là chỗ nên làm sắc thêm, mức Low.",
+    "bang_chung": "Đọc lib/lessons-data/mini-du-an-menu-mot-trang.json: list «chỉ ghi «hỏi nhân viên» hoặc những gì bếp xác nhận»; keyTakeaways «Dòng dị ứng nhắc khách hỏi nhân viên, không cam kết.»"
+  },
+  {
+    "slug": "doi-ten-mon-dich-sang-tieng-anh",
+    "where": "sections[3].text (liên quan: practicePrompt.options[0], practicePrompt.explanation)",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Trùng với mục 1. Nguồn chính thống xác nhận lòng đỏ chỉ được làm ấm nhẹ, không nấu chín, nên câu «không phải ... trứng sống» và lời giải coi nỗi lo trứng sống là hiểu nhầm đều đi ngược thực tế. Người audit thừa nhận phần đúng (kem phủ, không pha lẫn), và đề xuất sửa hợp lý: ghi «lớp kem lòng đỏ đánh bông, thường là lòng đỏ sống/chỉ làm ấm». Tôi hạ xuống Medium vì không đáp án nào bị chấm sai và chú thích đề xuất vẫn nêu có lòng đỏ.",
+    "bang_chung": "https://en.wikipedia.org/wiki/Egg_coffee : «gently heated via a water bath, as direct boiling would cause the eggs to curdle»"
+  }
+]

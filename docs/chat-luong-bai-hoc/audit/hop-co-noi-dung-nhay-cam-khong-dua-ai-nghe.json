@@ -1,0 +1,102 @@
+{
+  "slug": "hop-co-noi-dung-nhay-cam-khong-dua-ai-nghe",
+  "id": 2348,
+  "unit": "L116-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Hỏi IT hoặc pháp chế, và trong lúc chờ chỉ dùng dữ liệu đã che",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi đặt bối cảnh công ty chưa có quy định, tức chưa có công cụ nào được duyệt. Đáp án cho phép trong lúc chờ vẫn đưa dữ liệu đã che vào công cụ, trái với chính bài: diagram[3] \"Chỉ khi được phép mới đưa phần còn lại cho AI\", flow sections[4].steps[4] \"Phần còn lại mới đưa cho công cụ được duyệt\", và quiz[1] đặt điều kiện \"nếu công cụ đã được duyệt\". Người học hiểu bài theo diagram và flow sẽ thấy đáp án được khoá đang dạy ngược quy tắc.",
+      "nguon": null,
+      "de_xuat": "Sửa đáp án thành \"Hỏi IT hoặc pháp chế, và trong lúc chờ chưa đưa bản chép vào công cụ nào\" (giữ độ dài), sửa lời giải tương ứng; hoặc nếu muốn cho phép, thêm vào thân bài điều kiện rõ khi nào dữ liệu đã che được dùng trước khi có chính sách.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Nói rõ và xin phép mọi người, kể cả khách, trước khi bấm ghi",
+      "loai": "quiz",
+      "vi_sao": "Thân bài (lead tới closing) không nhắc việc xin phép người bị ghi âm; ý này chỉ có ở keyTakeaways[3]. Nó được dạy ở Chặng 47 Bài 1 (ghi-am-cuoc-hop-nho-xin-phep-truoc), nên đây là câu ôn bài trước chứ không phải hoàn toàn chưa dạy - nhưng bài này không nối tới. Thêm vào đó nhiễu \"Không cần gì vì người ngoài chỉ nghe\" chỉ 36 ký tự so với ~62, bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong thân bài (flow bước đầu hoặc callout) nhắc lại xin phép từ bài 1 của chặng; kéo dài nhiễu ngắn bằng một sai lầm thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "nội dung cần che (khách, số tiền, tên người)",
+      "loai": "ky-thuat",
+      "vi_sao": "Phân loại khách hàng lớn không nhất quán: paragraph xếp \"khách\" vào nhóm cần che (đưa được sau khi che), feynman sections[1].rows[1] xếp \"khách hàng lớn\" vào \"Không đem ra ngoài\", keyTakeaways[1] gộp \"che hoặc không đưa\". Quiz[1] lại dạy che tên khách rồi đưa. Người học không biết thông tin khách hàng lớn thuộc nhóm nào.",
+      "nguon": null,
+      "de_xuat": "Chọn một cách xếp và dùng nhất quán ở paragraph, feynman, keyTakeaways và quiz[0], quiz[1].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "phần nhạy cảm đã đi ra ngoài phòng họp theo cách bạn khó lấy lại",
+      "loai": "su-pham",
+      "vi_sao": "Bài không giải thích dữ liệu đi đâu sau khi đưa cho công cụ (máy chủ nhà cung cấp, thời gian lưu, có thể dùng để huấn luyện, người duyệt nội dung, nhật ký) - nên \"khó lấy lại\" và \"xoá sau không lấy lại được\" chỉ được nêu, không được giải thích. Thiếu cơ chế, người học không tự phân định được khi gặp công cụ mới.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph ngắn: ba nơi dữ liệu có thể nằm lại sau khi gửi, và vì sao gói doanh nghiệp được duyệt khác gói miễn phí (hợp đồng xử lý dữ liệu, tắt huấn luyện).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Tắt ghi âm hoặc ghi tay ở các mục đó.",
+      "loai": "su-pham",
+      "vi_sao": "Bài coi \"ghi âm\" và \"đưa cho AI\" là hai bước tách nhau, trong khi nhiều phần mềm họp có trợ lý AI ghi chép tự động hoặc bot ghi chép tham gia cuộc họp - khi đó dữ liệu đi tới AI ngay lúc nói, tắt nút ghi âm của mình không đủ. Đây là tình huống người học gặp thường nhất.",
+      "nguon": null,
+      "de_xuat": "Thêm vào bước này: kiểm tra cả tính năng ghi chép AI của phần mềm họp và bot ghi chép của người dự, tắt chúng trước phần nhạy cảm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba nhóm nội dung trong một buổi họp",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading và heading là nhãn, không phải mệnh đề. Khối feynman (trực giác tiệm photo) ở sections[1] nằm trong mục gập \"Học sâu hơn\", scenario cũng gập. Khối list sections[9] chép lại flow sections[4] rồi đứng liền closing (luật hình dạng 1).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề (vd. \"Xoá sau không gỡ được dữ liệu đã gửi\", \"Chưa có quy định không có nghĩa là được phép\"), bỏ list trùng flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].label",
+      "quote": "Hỏi ai thì hỏi",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn callout nghe như câu cửa miệng và mơ hồ; nội dung bên dưới là \"hỏi ai khi không chắc\".",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Không chắc thì hỏi ai\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Người bị ghi âm có quyền biết. — đối chiếu yêu cầu đồng ý khi ghi âm/xử lý giọng nói theo Luật Bảo vệ dữ liệu cá nhân và Nghị định 13/2023/NĐ-CP hiện hành tại 2026-11"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài phân ba nhóm nội dung rõ ràng và scenario có nhánh \"thay tên bằng chữ cái vẫn đoán ra người\" dạy đúng giới hạn của việc che dữ liệu.",
+  "giong_van": "Câu ngắn, giọng thận trọng, có tuyên bố không thay cho tư vấn luật; heading duy nhất là nhãn nên bài thiếu mạch lập luận."
+}

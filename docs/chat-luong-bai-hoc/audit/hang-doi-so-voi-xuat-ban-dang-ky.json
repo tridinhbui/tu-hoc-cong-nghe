@@ -1,0 +1,131 @@
+{
+  "slug": "hang-doi-so-voi-xuat-ban-dang-ky",
+  "id": 183,
+  "unit": "L013-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 61.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Khi có một việc cụ thể cần được làm đúng một lần bởi một người xử lý",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án được khoá (và practicePrompt.options[0] \"cần được làm đúng một lần\") gán cho hàng đợi bảo đảm \"đúng một lần\" - mâu thuẫn trực tiếp với bài 182 (xác nhận sau thì việc có thể chạy HAI LẦN, phần lớn hệ thống chọn vậy) và bài 184 (\"Đúng một lần là thứ ai cũng muốn và gần như không hệ thống nào cho được\"). Ý đúng là \"một người làm chứ không phải mọi người\", không phải \"đúng một lần\".",
+      "nguon": null,
+      "de_xuat": "Đổi thành \"Khi có một việc cụ thể chỉ cần một người xử lý, không phải mọi bên cùng làm\" ở cả quiz[0].options[3] và practicePrompt.options[0].",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Lựa chọn “Khó gỡ lỗi vì…” cũng là vấn đề thật nhưng nó giải được bằng dấu vết.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Cái giá của việc không ai biết ai đang nghe là gì?\" không giới hạn, và lời giải tự nhận nhiễu \"Khó gỡ lỗi vì không biết một sự kiện đã đi qua những dịch vụ nào\" là vấn đề thật - nó còn là hệ quả trực tiếp của chính việc không biết ai đang nghe. Phương án nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu bằng một cái giá sai (ví dụ \"Sự kiện bị mất khi không có người nghe nào\") hoặc đổi câu hỏi thành \"cái giá bài này nhấn mạnh khi ĐỔI cấu trúc sự kiện\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Chỉ chứa tham chiếu thì cũng dùng được",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Sự kiện nên chứa gì?\" không giới hạn và lời giải thừa nhận nhiễu \"Tham chiếu tới bản ghi gốc để người nghe tự truy vấn dữ liệu mới nhất\" dùng được. Đây là mẫu thiết kế có tên và được dùng rộng rãi (event notification, chỉ mang mã bản ghi) - một người hiểu bài bảo vệ được nó.",
+      "nguon": null,
+      "de_xuat": "Thay nhiễu đó bằng một lựa chọn sai thật, ví dụ \"Lệnh cho từng bên đăng ký kèm dữ liệu riêng của bên đó\", hoặc dạy trong thân bài vì sao bài chọn mang dữ liệu đủ dùng thay vì tham chiếu.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[2]",
+      "quote": "Vì thì quá khứ cho biết sự kiện đã được xử lý xong bởi người gửi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu đúng một phần: thì quá khứ đúng là báo hành động ở phía người gửi đã hoàn tất (đơn đã được tạo). Ranh giới giữa nó và đáp án \"sự thật đã xảy ra\" mỏng, người hiểu bài có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một hiểu sai rõ hơn, ví dụ \"Vì thì quá khứ báo cho người nghe rằng họ đã xử lý xong sự kiện\".",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].right.text",
+      "quote": "Một CHUYỆN ĐÃ XẢY RA, gửi tới mọi bên quan tâm.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không giải thích cơ chế: mỗi bên đăng ký có một luồng/bản sao riêng, và bên trong một bên (nhiều phiên bản của dịch vụ gửi thư) các phiên bản lại chia nhau như hàng đợi. Thiếu ý này, hàng feynman \"ba dịch vụ cùng gửi một thư\" và câu \"thường được dựng trên cùng một công cụ\" khó hiểu, và người học dễ nghĩ ba phiên bản của dịch vụ thư sẽ gửi ba thư.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[5] hoặc [7] bằng một đoạn: mỗi đăng ký có hàng riêng; các phiên bản trong một đăng ký chia nhau tin như người tiêu thụ cạnh tranh.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Sau đó thêm dịch vụ tích điểm, rồi dịch vụ phân tích - và không lần nào phải sửa phần tạo đơn hàng. Đó là toàn bộ giá trị của mô hình này.",
+      "loai": "bien-tap",
+      "vi_sao": "realWorldExample chép gần nguyên văn callout sections[4]; \"độ phức tạp trả trước cho một nhu cầu chưa tồn tại\" lặp ở practicePrompt.explanation và closing; \"mặt trái trực tiếp\" lặp ở sections[5] và quiz[2].explanation.",
+      "nguon": null,
+      "de_xuat": "Viết realWorldExample bằng một tình huống khác (ví dụ đổi tên một trường sự kiện làm vỡ dịch vụ phân tích không ai nhớ đang nghe).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].title",
+      "quote": "Giao việc hay thông báo cả toà nhà",
+      "loai": "su-pham",
+      "vi_sao": "Khối hình duy nhất là feynman, nằm trong mục gập \"Học sâu hơn\"; phần lớn người học chỉ thấy comparison sections[2]. Phép so sánh phiếu việc/loa sảnh là trực giác tốt nhất của bài nhưng nằm ở chỗ ít người đọc.",
+      "nguon": null,
+      "de_xuat": "Đưa câu trực giác \"phiếu việc bỏ vào hòm, một người lấy - loa thông báo ở sảnh\" vào lead hoặc comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ ba là kiến trúc đúng khi đã có nhiều bên quan tâm",
+      "loai": "bien-tap",
+      "vi_sao": "Gọi phương án theo vị trí; practicePrompt không bị đảo nên hiện vẫn đúng (options[2] là \"Cả hai\"), nhưng sẽ lệch nếu ai sắp lại.",
+      "nguon": null,
+      "de_xuat": "Gọi bằng nội dung: \"Dựng cả hai lớp là kiến trúc đúng khi...\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "chuyển từ hàng đợi sang xuất bản về sau không khó",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định không được giải thích; chuyển mô hình thường cần sửa phía gửi (đổi từ gửi lệnh sang phát sự kiện) và đổi tên tin nhắn - đúng việc bài khuyên tránh.",
+      "nguon": null,
+      "de_xuat": "Nói điều kiện: \"không khó nếu tin nhắn ngay từ đầu đã là sự thật ở thì quá khứ\".",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "hang-doi-ba-phan-va-mot-hop-dong",
+      "noi_dung": "Bài 182 dạy xác nhận sau khi làm thì việc có thể chạy hai lần; bài 183 khoá đáp án 'việc cần được làm đúng một lần' cho hàng đợi."
+    },
+    {
+      "slug": "bao-dam-giao-nhan-ba-muc",
+      "noi_dung": "Bài 184: 'Đúng một lần là thứ ai cũng muốn và gần như không hệ thống nào cho được' - trái với cách bài 183 gắn 'đúng một lần' cho hàng đợi."
+    }
+  ],
+  "diem_manh": "Phân biệt theo ngữ nghĩa (việc cần làm hay chuyện đã xảy ra) được nói gọn và có bài soát lỗi AI với ba lỗi thiết kế sự kiện rất sát thực tế.",
+  "giong_van": "Câu ngắn, rõ, heading bắt đầu thành mệnh đề, nhưng realWorldExample chép lại callout và ý chốt lặp giữa practicePrompt và closing."
+}

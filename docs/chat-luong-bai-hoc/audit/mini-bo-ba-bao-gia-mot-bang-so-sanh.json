@@ -1,0 +1,111 @@
+{
+  "slug": "mini-bo-ba-bao-gia-mot-bang-so-sanh",
+  "id": 2145,
+  "unit": "L096-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 70.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Cùng cơ sở thuế: mọi giá đều đã gồm hoặc đều chưa gồm.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nhấn 'cùng cơ sở thuế' nhưng không lần nào chỉ cách quy đổi (nhân với 1 + thuế suất); bảng mẫu trong aiLab responses[0] để nguyên A, B chưa thuế cạnh C đã gồm thuế, và quiz[2] tính tổng 6.100.000 của B là con số chưa thuế. Người học biết phải cùng cơ sở mà không biết làm, trong khi so B 58.000 chưa thuế với C 65.000 đã thuế là chỗ dễ kết luận sai nhất của chính ví dụ.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào đoạn hoặc list: 'B 58.000 chưa thuế, nhân (1 + thuế suất GTGT trên báo giá) rồi mới so với C 65.000 đã gồm'; nêu rằng thuế suất lấy từ báo giá/hoá đơn, không tự đoán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn bước, và ai làm bước nào",
+      "loai": "bien-tap",
+      "vi_sao": "Heading và đoạn sau nói bốn bước ('Bước ba và bước bốn thuộc về bạn'), nhưng flow ngay dưới có năm bước (thêm 'Hỏi lại chỗ còn hở'), nên 'bước bốn' trong đoạn văn trỏ vào bước khác với bước bốn trong flow.",
+      "nguon": null,
+      "de_xuat": "Thống nhất số bước: hoặc đổi heading và đoạn thành năm bước, hoặc gộp 'Hỏi lại chỗ còn hở' vào bước kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Chọn vài ô ở mỗi nhà, rồi đặt từng ô cạnh file báo giá gốc để đối chiếu",
+      "loai": "ky-thuat",
+      "vi_sao": "Bảng chỉ có 3 nhà x 6 cột = 18 ô; đối chiếu hết mất vài phút, và các ô quyết định (đơn giá, thuế, phí giao) là đúng những ô AI hay đọc sai. Khuyên lấy mẫu 'vài ô' trong 10 phút là đơn giản hoá có thể để lọt một con số quyết định.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: bảng nhỏ thì đối chiếu hết các ô quyết định (giá, thuế, phí giao); lấy mẫu chỉ khi bảng lớn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Ba báo giá đến dưới ba dạng khác nhau. Trước khi so sánh, bạn làm gì?",
+      "loai": "quiz",
+      "vi_sao": "Lặp gần nguyên openingQuestion (cùng tình huống, cùng đáp án 'cùng khung cột, cùng đơn vị', cùng các nhiễu chọn giá thấp/nhờ AI/gửi sếp), nên câu quiz chỉ kiểm trí nhớ câu mở đầu.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0] thành câu áp dụng: cho ba giá theo ream, thùng 5 ream và đã/chưa thuế, hỏi giá quy về một ream chưa thuế.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Chọn báo giá có đơn giá thấp nhất trước, rồi mới đối chiếu với hai nhà còn lại một cách kỹ lưỡng",
+      "loai": "quiz",
+      "vi_sao": "98 ký tự cạnh đáp án 48 ký tự và hai nhiễu khoảng 50 ký tự: lệch dải độ dài ±20% (luật 6 AGENTS.md).",
+      "nguon": null,
+      "de_xuat": "Rút nhiễu này về cùng dải, ví dụ 'Chọn nhà đơn giá thấp nhất rồi mới đối chiếu hai nhà kia'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.bad_fill.text",
+      "quote": "Sếp duyệt nhà C dựa trên bảng có vẻ đủ.",
+      "loai": "bien-tap",
+      "vi_sao": "Với số trong bảng mẫu aiLab, điền phí giao của C bằng mức của B (300.000) thì C vẫn đắt hơn B (khoảng 6,82-6,83 triệu so với 6,59-6,71 triệu cho 100 ream ở thuế 8-10%), nên việc bảng bị lấp số đoán dẫn sếp chọn C không theo được từ chính dữ liệu bài.",
+      "nguon": null,
+      "de_xuat": "Hoặc cho C một đơn giá đã thuế thấp hơn B để việc lấp số đoán thật sự đảo kết luận, hoặc đổi kết cục thành sai lệch hồ sơ thay vì đổi lựa chọn.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[0][2]",
+      "quote": "Quy hết về giá một ream",
+      "loai": "bien-tap",
+      "vi_sao": "Tiếng Việt văn phòng gọi đơn vị này là 'ram' giấy; 'ream' dùng xuyên suốt mà không kèm từ quen thuộc.",
+      "nguon": null,
+      "de_xuat": "Lần đầu viết 'ram (ream, 500 tờ)', sau đó dùng một cách thống nhất.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[2].options",
+      "ket_qua": "khop",
+      "ghi_chu": "58.000 x 100 + 300.000 = 6.100.000; 5.800.000 + 300 = 5.800.300; 5.800.000 + 600.000 = 6.400.000 (python)."
+    },
+    {
+      "where": "sections[6].responses[0]",
+      "ket_qua": "khop",
+      "ghi_chu": "Quy về cùng cơ sở thuế 8%/10%: B 6.588.000/6.710.000, A 6.696.000/6.820.000; C với phí giao 300.000 là 6.824.000/6.830.000 - B rẻ nhất, khớp kết luận đề xuất B."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đi trọn một vòng việc thật, từ ba file lộn xộn tới đề xuất có chỗ chưa chắc, với quiz tính tổng có nhiễu ghi phép tính và scenario nối tiếp đúng tình huống mở đầu.",
+  "giong_van": "Giọng gọn, giống đồng nghiệp hướng dẫn; heading có lập luận, chỉ lệch số bước giữa heading và flow."
+}

@@ -1,0 +1,49 @@
+{
+  "unit": "L103-2",
+  "claims": [
+    {
+      "slug": "kiem-chung-du-an-nho-bang-soat-su-that-truoc-khi-dang",
+      "where": "quiz[2].explanation",
+      "quote": "AI không giữ bảng của bạn giữa các lần dùng nếu bạn không đưa lại.",
+      "claim": "Công cụ AI không ghi nhớ gì giữa các lần dùng.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context", "trich": "Memory is on by default for Free, Pro, Max, and Ultra plans."},
+        {"url": "https://openai.com/index/memory-and-new-controls-for-chatgpt/", "trich": "ChatGPT now references recent conversations (cập nhật 2025-06-03, cả người dùng Free)"},
+        {"url": "https://support.google.com/gemini/answer/16413516", "trich": "Gemini có cài đặt Personal context để tham chiếu các cuộc trò chuyện cũ"}
+      ],
+      "de_xuat": "Sửa thành: 'và đừng trông vào bộ nhớ của AI để giữ bảng — kể cả khi bật ghi nhớ, nó chỉ nhớ đại ý, không giữ nguyên bảng nguồn và người xác nhận; bảng phải nằm cùng bài.'",
+      "ghi_chu": "Ở 2026-11, ChatGPT, Claude và Gemini đều có ghi nhớ giữa các cuộc trò chuyện. Với tài khoản cá nhân nó thường bật sẵn: Claude ghi rõ là mặc định bật cho Free/Pro/Max/Ultra; với ChatGPT ngoài châu Âu và Gemini thì chỉ có tin tức năm 2025 nói vậy. Gói Team/Enterprise do quản trị viên quyết định. Ý của câu hỏi (lưu bảng để truy vết) vẫn đúng; chỉ có lý do tuyệt đối 'AI không giữ' là đã lỗi thời."
+    },
+    {
+      "slug": "kiem-chung-du-an-nho-bang-soat-su-that-truoc-khi-dang",
+      "where": "practicePrompt.explanation",
+      "quote": "AI không có nguồn công ty nên không xác nhận được.",
+      "claim": "AI không thể truy cập nguồn tài liệu công ty, nên không xác nhận được.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://techcrunch.com/2025/06/04/chatgpt-introduces-meeting-recording-and-connectors-for-google-drive-box-and-more", "trich": "connectors for Google Drive, Box, SharePoint, OneDrive (tin 2025-06)"},
+        {"url": "https://venturebeat.com/ai/openai-launches-company-knowledge-in-chatgpt-letting-you-access-your-firms", "trich": "Company knowledge cho ChatGPT Business, Enterprise, Edu"}
+      ],
+      "de_xuat": "Đổi lý do sang trách nhiệm: 'AI có thể tìm tài liệu, kể cả khi nối vào Drive hay SharePoint, nhưng không chịu trách nhiệm cho con số; cột xác nhận phải là một người có thẩm quyền.'",
+      "ghi_chu": "Các công cụ AI phổ biến có thể nối vào kho tài liệu công ty (Drive, SharePoint, company knowledge), nên lý do 'không có nguồn' không còn luôn đúng. Kết luận của bài, không ghi tên AI vào cột xác nhận, vẫn đúng, nhưng phải dựa trên lý do trách nhiệm. Nguồn về connector là tin tức (TechCrunch, VentureBeat), chưa mở được trang help chính thức của OpenAI; connector của Claude chưa tra."
+    },
+    {
+      "slug": "da-kenh-mot-tin-ba-kenh-khong-sao-chep",
+      "where": "quiz[2].explanation",
+      "quote": "AI không nhớ giữa các cuộc trò chuyện.",
+      "claim": "AI không nhớ giữa các cuộc trò chuyện.",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context", "trich": "Memory is on by default for Free, Pro, Max, and Ultra plans."},
+        {"url": "https://openai.com/index/memory-and-new-controls-for-chatgpt/", "trich": "rolling out to free users ... references recent conversations"},
+        {"url": "https://support.google.com/gemini/answer/16413516", "trich": "Save info and reference past chats in Gemini Apps"}
+      ],
+      "de_xuat": "Sửa thành: 'Lệch ngày là lỗi ở bản nháp từng kênh, không phải AI nhớ nhầm sang lần sau; dù AI có bật ghi nhớ, cách chữa vẫn là soát cùng một bảng thông tin gốc cho cả ba kênh.'",
+      "ghi_chu": "ChatGPT, Claude và Gemini đều có ghi nhớ và tham chiếu chat cũ. Theo trang hỗ trợ của Claude, ghi nhớ mặc định bật cho tài khoản cá nhân, còn Team/Enterprise do quản trị viên quyết định. Với ChatGPT Free, OpenAI có ghi nhớ từ 2025-06 và theo tin tức thì mặc định bật ngoài EEA/UK. Tìm kiếm chat cũ của Claude chỉ có ở gói trả phí. Phương án nhiễu vẫn sai, nhưng câu giải thích đang nêu một sự thật không còn đúng."
+    }
+  ]
+}

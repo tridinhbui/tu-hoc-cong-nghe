@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "tham-so-tra-ve-va-pham-vi",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 3, "T5": 2, "T6": 3},
+    "total": 67.5,
+    "critical": false,
+    "ly_do_chinh": "Bài tập chạy đúng (starter trượt, solution khớp) và mô hình bản sao/chỗ trỏ dự đoán đúng hành vi. Nhưng bài không phân biệt sửa tại chỗ với gán lại, không nói giới hạn của mô hình (Python không sao chép số; 'phần lớn ngôn ngữ trả về rỗng' và 'dùng trong phép tính gây lỗi' sai với JS/ngôn ngữ kiểu tĩnh), quiz[3] hỏi tham số mặc định mà thân bài không dạy, quiz[4] có phương án nhiễu D có thể đúng (ref/& ở C#/C++), và không có câu đọc mã nào."
+  }
+]

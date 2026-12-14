@@ -1,0 +1,121 @@
+{
+  "slug": "bieu-do-cat-cut-truc-so-khong-bat-dau-tu-0",
+  "id": 2677,
+  "unit": "L149-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Nếu hai giá trị thật là 50 và 56, cột B chỉ hơn cột A khoảng 12%, trong khi hình cho thấy gần gấp ba.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với trục bắt đầu từ 48, hai cột vẽ ra cao 2 và 8 nên hình cho thấy gấp 4 chứ không phải gần gấp ba (đã tính: (56-48)/(50-48) = 4). Chính quiz[0], feynman và comparison của bài đều nói gấp 4. Câu mở đầu ghi \"A cao bằng một phần ba B\", ứng với B = 54 chứ không phải 56. Lời giải của câu đầu tiên người học gặp dạy sai đúng phép tính bài đang dạy.",
+      "nguon": null,
+      "de_xuat": "Hoặc đổi ví dụ thành 50 và 54 (hình gấp 3, chênh thật 8%), hoặc giữ 50 và 56 và sửa câu hỏi thành \"A cao bằng một phần tư B\", lời giải thành \"hình cho thấy gấp bốn\".",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.b.text",
+      "quote": "Đồng nghiệp cho biết trục bắt đầu từ 48 và hai cột là 50 và 56.",
+      "loai": "ky-thuat",
+      "vi_sao": "Nút a của cùng tình huống ghi \"một cột cao gấp ba cột kia\" và nút bad2 ghi người xem nhớ \"gấp ba\", nhưng 50 và 56 trên trục từ 48 cho hình gấp 4. Cùng lỗi 3 so với 4 như câu mở đầu, lặp lại trong khối thực hành.",
+      "nguon": null,
+      "de_xuat": "Đổi \"gấp ba\" ở nút a và bad2 thành \"gấp bốn\" (hoặc đổi số thành 50 và 54 cho thống nhất với câu mở đầu đã sửa).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Khi cột chỉ là mốc để so, không dùng chiều cao để so sánh độ lớn",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ dạy ngoại lệ cho biểu đồ đường (callout sections[8]); không chỗ nào dạy một trường hợp biểu đồ cột được cắt trục, và keyTakeaways[0] của chính bài viết \"Biểu đồ cột phải bắt đầu từ 0\". Đáp án mơ hồ (cột mà không dùng chiều cao để so thì dùng để làm gì) và lời giải tự chuyển sang biểu đồ đường. Người học nhớ đúng keyTakeaways sẽ cho rằng không có đáp án nào đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"Khi nào trục không bắt đầu từ 0 là chấp nhận được?\" với đáp án \"Biểu đồ đường theo dõi biến động, và có ghi rõ trục bắt đầu từ đâu\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Gấp 1,2 lần (vì 56 - 50 = 6 rồi chia cho 5 là 1,2)",
+      "loai": "quiz",
+      "vi_sao": "Phép chia cho 5 không đến từ đâu trong đề, nên đây không phải sai lầm người học thật sự mắc; phương án \"Gấp 56 lần (vì lấy giá trị cột B chia cho đơn vị của trục)\" cũng vậy.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ \"Gấp 1,16 lần (= 58 : 50, lấy đỉnh trục thay cho cột B)\" hoặc \"Gấp 3 lần (= 6 : 2, lấy chênh chia phần nhìn thấy của A)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[2]",
+      "quote": "Trông gấp 2 lần (220 : 110); chênh thật 20% theo tỷ lệ đó",
+      "loai": "quiz",
+      "vi_sao": "Con số 110 không sinh ra từ bất kỳ phép tính sai hợp lý nào trên 200, 220 và 190, nên phương án bị loại ngay; \"Trông bằng nhau vì hai cột cùng nằm trên một trục chung\" gần như vô nghĩa.",
+      "nguon": null,
+      "de_xuat": "Dùng sai lầm thật, ví dụ \"Trông gấp 1,1 lần (= 220 : 200); chênh thật 10%\" đi kèm một biến thể chia nhầm mốc \"(30 : 20 = 1,5)\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].nodes.bad1.text",
+      "quote": "nhận ra chênh lệch chỉ vài phần trăm",
+      "loai": "bien-tap",
+      "vi_sao": "Với 50 và 56 chênh thật là 12%, không phải \"vài phần trăm\"; cũng lặp ở subtitle \"chênh thật chỉ vài phần trăm\".",
+      "nguon": null,
+      "de_xuat": "Ghi đúng \"chỉ 12%\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Đọc trục trước khi đọc hình",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài chỉ có một heading; chart, flow, comparison, callout, aiLab, scenario nối nhau không có mệnh đề dẫn, nên không nối được \"vì sao chiều cao phóng đại\" với \"khi nào được cắt\".",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước chart (\"Mốc càng gần giá trị, hình càng phóng đại\") và trước callout ngoại lệ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "explanation",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: (56-48)/(50-48) = 4.0, không phải gần 3; A = B/3 với mốc 48 và A = 50 cho B = 54."
+    },
+    {
+      "where": "quiz[0], quiz[1], sections[1], realWorldExample, practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "python3: 50/56 mốc 48 hình 4, chênh 12%; 150/156 cắt 148 ra 4; 47/50 mốc 46 ra 1/4 và 6%; 200/220 mốc 190 ra 3 và 10%."
+    },
+    {
+      "where": "sections[5] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "(b - x)/(50 - x) với x 0..48 bước 4, b 51..60: không NaN/Infinity, từ 1,02 tới 6,0."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tao-bieu-do-tu-bang-so-va-doc-cho-dung",
+      "noi_dung": "Bài kia viết \"Với biểu đồ cột, luôn bắt đầu từ 0\", trong khi quiz[2] của bài này khoá một trường hợp biểu đồ cột cắt trục là chấp nhận được."
+    }
+  ],
+  "diem_manh": "Biểu đồ có thanh trượt cho thấy đúng cơ chế: tỷ lệ nhìn thấy (b - mốc)/(a - mốc) tăng vọt khi mốc tiến gần giá trị, và mọi câu tính toán khoá đúng.",
+  "giong_van": "Câu ngắn, ví dụ số cụ thể và nhất quán ở hầu hết khối, nhưng con số gấp ba và gấp bốn lẫn lộn giữa câu mở đầu, tình huống và phần còn lại."
+}

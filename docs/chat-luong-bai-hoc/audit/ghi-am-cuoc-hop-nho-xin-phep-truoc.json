@@ -1,0 +1,118 @@
+{
+  "slug": "ghi-am-cuoc-hop-nho-xin-phep-truoc",
+  "id": 2340,
+  "unit": "L116-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Khi biết mình đang bị ghi, họ nói cẩn thận hơn, nên biết trước ai nghe lại là chuyện lợi cho chính cuộc họp.",
+      "loai": "bien-tap",
+      "vi_sao": "Đoạn cơ chế duy nhất của bài có bước suy luận hụt: tiền đề 'biết bị ghi thì nói cẩn thận hơn' là một CHI PHÍ (mất ý nháp - đúng điều scenario bad_secret mô tả), còn kết luận lại là 'lợi cho cuộc họp'. Mắt xích thiếu là: biết rõ ai nghe lại thì người ta bớt sợ và nói thoải mái hơn so với chỉ biết 'đang bị ghi'.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành hai bước: (1) bản ghi giữ nguyên câu nói nháp nên người ta e dè; (2) nói rõ file đi đâu, ai nghe, khi nào xoá thì nỗi e dè giảm, nên câu xin phép đầy đủ giữ lại được các ý nháp mà biên bản cần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Nói ba phần: để làm gì, lưu ở đâu, ai được nghe, và hạn xoá.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài đếm 'ba phần' nhưng liệt kê bốn ở đây, ở summary.formula, quiz[0] và practicePrompt; trong khi feynman.oneLiner, explanation, scenario s1 và closing chỉ nêu ba (bỏ hạn xoá), keyTakeaways[1] vá bằng '(cộng hạn xoá)'. Người học không biết hạn xoá có thuộc câu xin phép hay không - mà quiz[4] chấm đúng điều đó.",
+      "nguon": null,
+      "de_xuat": "Chốt một con số: 'bốn điều' (mục đích, nơi lưu, ai nghe, hạn xoá) ở mọi trường, hoặc nói rõ hạn xoá là một phần của 'lưu ở đâu'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Chất lượng âm thanh không phụ thuộc chuyện lén hay công khai.",
+      "loai": "quiz",
+      "vi_sao": "Khẳng định tuyệt đối không đúng trong thực tế: ghi lén thường phải giấu máy trong túi hay dưới tập giấy, và bài 3 cùng chặng (am-thanh-tot-hon-truoc-khi-nho-ai-nghe, quiz[1].explanation) dạy chính điều đó làm tiếng bị bóp nghẹt. Phương án nhiễu tương ứng vì vậy không hẳn sai, chỉ là không phải lý do chính.",
+      "nguon": null,
+      "de_xuat": "Bỏ câu tuyệt đối; viết 'kể cả khi âm thanh ổn, lý do không nằm ở kỹ thuật' và thay nhiễu bằng một ngộ nhận thật, ví dụ 'Vì chỉ cần người chủ trì đồng ý là đủ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[3]",
+      "quote": "Vì người chủ trì luôn phát hiện ra và xử lý kỷ luật người ghi",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu có chữ 'luôn' bị loại ngay khi đọc; cùng câu còn nhiễu 'chất lượng âm thanh kém hơn' và quiz[0].options[1] 'Chỉ cần nói là ghi âm để cho nhanh' - các nhiễu này không phải sai lầm người học thật sự mắc (AGENTS.md luật 3), biến câu bốn phương án thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng ngộ nhận thật: 'Vì ghi lén chỉ sai khi có khách bên ngoài dự', 'Vì đã thông báo trong lịch họp là đủ đồng ý'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vì sao giọng nói cần cẩn thận hơn chữ",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài hiển thị chỉ có một heading và một đoạn văn; phần còn lại là flow, comparison, callout. Trực giác của bài (ví dụ chụp ảnh đồng nghiệp) nằm trong khối feynman ở sections[1], khối này vào mục gập 'Học sâu hơn' nên phần lớn người học không thấy. Không có mạch heading nào dẫn từ 'vì sao' tới 'khi người ta từ chối' tới 'sau buổi họp'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading-mệnh đề cho từng chặng lập luận (vì sao phải trước nút ghi / đồng ý chỉ thật khi từ chối được / lời hứa về hạn xoá là một phần của đồng ý) và đưa ví dụ chụp ảnh lên đoạn paragraph đầu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Ba câu hỏi trước nút ghi: để làm gì, lưu ở đâu, ai được nghe.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một bộ ba 'để làm gì, lưu ở đâu, ai được nghe' lặp gần nguyên văn ở subtitle, explanation, diagram, feynman.oneLiner, summary.formula, keyTakeaways[1] và closing - closing không thêm góc nhìn nào (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Để closing nói điều mới, ví dụ 'Đồng ý chỉ có giá trị khi người ta có thể nói không - và lời hứa xoá file là phần bạn phải tự giữ'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].task",
+      "quote": "Bạn nhờ AI soạn một câu xin phép ngắn để đọc đầu buổi họp nhóm 8 người.",
+      "loai": "su-pham",
+      "vi_sao": "Bài thuộc chặng 'nhờ AI nghe' nhưng không nói tới trường hợp phổ biến nhất hiện nay: trợ lý ghi chú AI tự vào cuộc họp trực tuyến và tự ghi/chép lời, hoặc người dự có khách hàng bên ngoài. Câu hỏi xin phép, ai được nghe và nơi lưu (máy chủ của nhà cung cấp công cụ) đặt ra khác đi ở đó, và chỉ được nhắc một lần trong quiz[4].explanation.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn trong thân bài: khi công cụ AI ghi chép tự tham gia họp trực tuyến, 'lưu ở đâu' gồm cả máy chủ của công cụ, và người ngoài công ty cần được báo riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã. Đã lần đồ thị scenario: s1 -> bad_secret | s2 -> good | bad_push; mọi nút có đường tới kết thúc, không vòng lặp."
+    },
+    {
+      "where": "sections[5]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "aiLab prompt: mỗi part có đúng một phương án good; response đầy đủ yêu cầu cả ba part."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Ghi lén dù mục đích tốt vẫn làm mất lòng tin và có thể vi phạm quy định của công ty. — Cần tra: luật bảo vệ dữ liệu cá nhân của Việt Nam đang hiệu lực ở 2026-11 có coi giọng nói trong bản ghi là dữ liệu cá nhân cần sự đồng ý không; nếu có, bài nên nói 'quy định pháp luật' chứ không chỉ 'quy định của công ty'."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "am-thanh-tot-hon-truoc-khi-nho-ai-nghe",
+      "noi_dung": "quiz[2].explanation ở đây nói chất lượng âm thanh không phụ thuộc chuyện lén hay công khai, trong khi bài kia dạy để điện thoại trong túi áo làm tiếng bị bóp nghẹt - đúng cách người ta giấu máy khi ghi lén."
+    }
+  ],
+  "diem_manh": "Câu xin phép được dạy thành một kịch bản nói được ngay (aiLab lắp từng phần, realWorldExample có lời thoại cụ thể), và quyền từ chối được giải thích đúng: đồng ý chỉ có giá trị khi có thể nói không.",
+  "giong_van": "Câu ngắn, tự nhiên, xưng hô gần gũi; nhưng bộ ba 'làm gì - lưu đâu - ai nghe' lặp ở gần mọi trường và thân bài thiếu heading dẫn lập luận."
+}

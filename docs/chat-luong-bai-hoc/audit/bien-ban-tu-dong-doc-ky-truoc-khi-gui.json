@@ -1,0 +1,113 @@
+{
+  "slug": "bien-ban-tu-dong-doc-ky-truoc-khi-gui",
+  "id": 2345,
+  "unit": "L116-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Sửa theo bản chép, vì bản chép nằm sát lời nói thật",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài coi bản chép là nguồn sự thật về người nhận việc, nhưng nhãn người nói trong bản chép tự động cũng có thể sai, và bài 4 cùng chặng dạy chính rằng bản chép hay nghe sai tên riêng. Không nói giới hạn này, người học có thể 'sửa' một biên bản đúng theo một bản chép sai.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] một câu: khi tên người là chỗ tranh chấp, nghe lại đoạn ghi âm (như câu mở đầu đã gợi) hoặc hỏi người liên quan; bản chép là bằng chứng gần nhất chứ không phải bằng chứng tuyệt đối.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Bạn nhờ AI kiểm lại chính biên bản nó vừa viết và nó báo \"không phát hiện lỗi\". Kết luận nào hợp lý?",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không dạy về việc nhờ AI tự kiểm; ý gần nhất chỉ nằm ở explanation của câu mở đầu ('Nhờ AI viết lại không thêm bằng chứng nào mới'). Lời giải còn giả định 'không có bản chép để so', điều câu hỏi không nói.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3] hoặc callout sections[6] về vì sao AI tự kiểm không thay được đối chiếu; sửa thân câu cho rõ AI không được đưa bản chép khi kiểm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].items[0]",
+      "quote": "Bước 1 - Gạch dưới mọi dòng có tên người, con số và hạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list cuối chép lại bốn bước của flow sections[4] (steps 1-4), rồi đứng liền closing — hai khối liệt kê liền nhau không có đoạn nối (chuẩn mục 2, luật 1).",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list thành callout 'Sai lầm thường gặp' (ví dụ sửa theo trí nhớ thay vì bản chép, hoặc giữ hạn AI điền vì 'nghe hợp lý').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "hay gán việc cho người nói nhiều nhất",
+      "loai": "su-pham",
+      "vi_sao": "Ba kiểu lỗi được liệt kê nhưng không giải thích vì sao xảy ra (mô hình tóm tắt viết lại cho trọn câu, nhãn người nói bị lẫn), và 'gán việc cho người nói nhiều nhất' là khẳng định không có cơ sở được nêu. Đây là chỗ duy nhất của bài nói cơ chế.",
+      "nguon": null,
+      "de_xuat": "Tách paragraph thành 2-3 đoạn, mỗi đoạn một kiểu lỗi kèm vì sao nó xảy ra và một câu bản chép mẫu; bỏ hoặc nói rõ là quan sát thường gặp cho khẳng định 'người nói nhiều nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingQuestion",
+      "quote": "AI gửi bạn biên bản có dòng: \"Anh Nam làm báo cáo doanh thu, hạn thứ Sáu.\"",
+      "loai": "su-pham",
+      "vi_sao": "Bài 6 lặp lại gần như toàn bộ bài 5 của chặng (du-an-nho-bien-ban-mot-cuoc-hop-15-phut): cùng ví dụ 'anh Nam làm báo cáo, hạn thứ Sáu' (quiz[1] bài 5), cùng flow nháp → đối chiếu → đánh dấu chưa rõ → gửi, cùng nhánh xấu 'gửi luôn'. Ý mới (hạn bị điền thêm, lời nhờ xác nhận) chiếm phần nhỏ, nên độ khó không tăng giữa hai bài.",
+      "nguon": null,
+      "de_xuat": "Để bài 6 tập trung vào phần bài 5 chưa có: ba dấu hiệu AI tự điền (callout) và vòng xác nhận sau khi gửi; đổi ví dụ mở đầu sang một ca hạn bị bịa thay vì nhầm người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Dòng có câu chào hỏi và cảm ơn, vì giọng văn cần đúng ý người nói",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa với câu hỏi 'cần đối chiếu trước tiên', bị loại ngay; tương tự quiz[4].options[2] 'Mọi người chỉ cần đọc lướt vì biên bản đã được AI kiểm tra kỹ lưỡng'.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật: 'Dòng tóm tắt quyết định chung, vì đó là phần cả nhóm đọc đầu tiên'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Biên bản AI là bản nháp: việc, người và hạn phải khớp với bản chép trước khi gửi.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'biên bản AI là bản nháp, đối chiếu tên/số/hạn với bản chép' lặp ở whyItMatters, lead, feynman.oneLiner, summary.keyIdea, summary.formula, closing[0], keyTakeaways[0,1].",
+      "nguon": null,
+      "de_xuat": "Cho closing một góc nhìn mới, ví dụ người gửi là người chịu trách nhiệm (đã có trong feynman nhưng bị gập).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise và không có mã trong câu hỏi; đã đọc toàn bộ aiLab/scenario/flow, không có gì để chạy."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Nó hay nhầm hai người có tên giống nhau, hay gán việc cho người nói nhiều nhất, và hay điền một cái hạn cho câu có vẻ còn thiếu. — có quan sát/nguồn nào cho kiểu lỗi 'gán việc cho người nói nhiều nhất' của công cụ biên bản tự động không"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tieng-viet-giong-vung-mien-ten-rieng-hay-bi-sai",
+      "noi_dung": "Bài kia dạy bản chép tự động hay nghe sai tên riêng; bài này coi bản chép là nguồn đúng để sửa tên người nhận việc ('Sửa theo bản chép, vì bản chép nằm sát lời nói thật') mà không nhắc giới hạn đó. Căng thẳng chứ không mâu thuẫn trực tiếp."
+    }
+  ],
+  "diem_manh": "Câu hỏi 'xem thử rồi báo' thành 'cam kết xong thứ Sáu' và callout ba dấu hiệu AI tự điền dạy đúng một kiểu lỗi khó thấy và cách nhận ra nó.",
+  "giong_van": "Câu ngắn, tự nhiên, ví dụ chép bài hộ gần gũi; một heading duy nhất và list cuối chép lại flow làm bài lặp, thiếu mạch lập luận."
+}

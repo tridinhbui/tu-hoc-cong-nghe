@@ -1,0 +1,122 @@
+{
+  "slug": "cau-hinh-sai-tro-tenmien-ve-noi-khac",
+  "id": 2586,
+  "unit": "L140-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Lỗi hiện ra thường gợi chặng hỏng.",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề hứa \"đọc lỗi khi trang không mở được\" và diagram nói \"hỏng ở chặng nào thì lỗi hiện khác nhau\", nhưng không chỗ nào trong bài nói lỗi nào ứng với chặng nào (không phân giải được tên miền / không kết nối được / trang mặc định hoặc 404 của nơi đặt / trang đỗ của nhà đăng ký). Người học được dặn ghi lại thông điệp lỗi mà không được dạy đọc nó.",
+      "nguon": null,
+      "de_xuat": "Làm giàu chính detail này (hoặc paragraph sections[3]) bằng ba-bốn cặp \"thông điệp trình duyệt hiện ra → chặng nghi ngờ\", ví dụ \"không tìm thấy địa chỉ máy chủ\" → chặng 1–2; trang mặc định của nơi đặt → chặng 4; trang của nhà đăng ký → hết hạn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "Sau khi sửa, cần chờ một lúc.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế vì sao phải chờ (các máy phân giải và chính máy người dùng ghi nhớ bản ghi cũ trong một thời hạn định sẵn) chỉ được nêu thoáng qua ở chữ \"trí nhớ tạm\" và ở quiz[2].explanation; thân bài không giải thích, và không nói cách làm đúng khi chuyển chỗ là hạ thời hạn ghi nhớ (TTL) trước vài ngày - điều bài dns-tu-ten-mien-toi-dia-chi-ip dạy. Cụm \"lan ra\" là cách nói phổ biến nhưng làm người học tưởng thay đổi được đẩy đi, trong khi thật ra là bản cũ hết hạn dần.",
+      "nguon": null,
+      "de_xuat": "Thêm vào detail một-hai câu: mỗi bản ghi kèm một thời hạn ghi nhớ; nơi nào đã nhớ bản cũ sẽ dùng nó tới khi hết hạn, nên \"chờ lan ra\" thực chất là chờ bản cũ hết hạn; lần sau chuyển chỗ thì nhờ người quản lý hạ thời hạn này trước.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].task",
+      "quote": "tra vi-du.vn bằng dig hoặc nslookup",
+      "loai": "su-pham",
+      "vi_sao": "Khối sim yêu cầu dùng dig/nslookup và đọc ra IP, nhưng bài (độ khó \"Dễ\", người học không chuyên) chưa từng nhắc tới dig, nslookup, terminal hay khái niệm IP; feynman chỉ nói \"Địa chỉ máy chủ nơi đặt trang\". Tiền đề chưa dạy xuất hiện ở khối thực hành.",
+      "nguon": null,
+      "de_xuat": "Làm giàu task: một câu giải thích dig/nslookup là cách hỏi thẳng danh bạ tên miền xem nó đang trả về địa chỉ nào, và địa chỉ đó (IP) chính là thứ cần so với thông tin nơi đặt.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Thiết bị của từng người dùng xem có cần cài lại hệ điều hành không",
+      "loai": "quiz",
+      "vi_sao": "Nhiều phương án nhiễu là phương án rơm không ai hiểu bài chọn (cài lại hệ điều hành, \"Nhà cung cấp tên miền đang cố tình chặn việc thay đổi của bạn\", \"Trình duyệt của đồng nghiệp cần được cài lại\"), nên câu hỏi thực chất có hai phương án. Thiếu nhiễu là sai lầm thật như nghi trang hết hạn chứng chỉ HTTPS, nghi nơi đặt chưa khai tên miền khi triệu chứng chỉ ra bản ghi, hay xoá bộ nhớ trình duyệt rồi kết luận đã sửa xong.",
+      "nguon": null,
+      "de_xuat": "Thay ít nhất một nhiễu mỗi câu bằng một chẩn đoán sai mà người học thật sẽ đưa ra (chặng khác trong flow, áp sai triệu chứng).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Bản ghi DNS của tên miền giống thứ gì nhất trong đời thường?",
+      "loai": "quiz",
+      "vi_sao": "Câu chỉ kiểm phép so sánh trong feynman, tức là câu định nghĩa; trong khi bài không có câu nào cho người học đọc một thông điệp lỗi hay một bản ghi cụ thể rồi chẩn đoán chặng - đúng kỹ năng mà tiêu đề hứa.",
+      "nguon": null,
+      "de_xuat": "Đổi câu này thành câu chẩn đoán: cho một triệu chứng/thông điệp cụ thể (ví dụ nửa số người thấy bản cũ, nửa thấy lỗi như realWorldExample) và hỏi chặng nào hỏng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: hỏng ở chặng nào cũng chỉ thấy 'không mở được'",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và một paragraph; phần còn lại là feynman, flow, comparison, list, scenario nối nhau mà không có đoạn văn giải thích. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối list sections[9] (đang lặp flow) thành paragraph mang phần cơ chế ghi nhớ tạm và đọc lỗi, mỗi đoạn mở bằng cụm in đậm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[1]",
+      "quote": "Bước 2 - Kiểm tên miền còn hạn và bản ghi trỏ đúng địa chỉ nơi đặt.",
+      "loai": "bien-tap",
+      "vi_sao": "Danh sách bốn bước lặp lại flow sections[4] và nội dung scenario; cùng ý \"trang vẫn sống mà không ai tới được\" còn xuất hiện ở subtitle, feynman.rows, feynman.oneLiner và summary.keyIdea gần như cùng câu.",
+      "nguon": null,
+      "de_xuat": "Viết lại list (hoặc thay bằng paragraph) để thêm góc nhìn mới; viết lại summary.keyIdea khác oneLiner.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[2].label",
+      "quote": "Nơi đặt trang nhận yêu cầu và tìm đúng trang",
+      "loai": "bien-tap",
+      "vi_sao": "\"Nơi đặt (trang)\" là cách dịch tự chế cho hosting, dùng xuyên bài mà không lần nào kèm từ gốc; người học sẽ gặp chữ hosting ở mọi nhà cung cấp.",
+      "nguon": null,
+      "de_xuat": "Lần đầu xuất hiện ghi \"nơi đặt trang (hosting)\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[10] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã python/javascript/sql/bash. Đã đọc nhiệm vụ dns-lookup trong lib/tools/terminal/missions.ts và extras.ts: vi-du.vn trả 203.0.113.10, nhiệm vụ kiểm có lệnh dig/nslookup/host tới vi-du.vn và một tệp chứa IP đó; khớp với task (không kiểm tên tệp ip-may-chu.txt)."
+    },
+    {
+      "where": "sections[6] aiLab",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "spotError: 2 đoạn có error, đúng các câu bịa; 203.0.113.45 thuộc dải tài liệu TEST-NET-3, dùng hợp lý."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Phép so danh bạ và phép thử \"mở bằng địa chỉ nơi đặt\" cho người không chuyên một cách khoanh vùng lỗi rõ ràng, và realWorldExample (hai bản ghi, một gõ nhầm) khớp đúng triệu chứng nửa người thấy bản cũ nửa thấy lỗi.",
+  "giong_van": "Câu ngắn, tự nhiên, xưng hô gần gũi; nhưng bài đọc như danh sách khối nối nhau, chỉ một heading và một đoạn văn."
+}

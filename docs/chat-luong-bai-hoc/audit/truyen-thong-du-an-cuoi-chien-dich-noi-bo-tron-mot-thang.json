@@ -1,0 +1,119 @@
+{
+  "slug": "truyen-thong-du-an-cuoi-chien-dich-noi-bo-tron-mot-thang",
+  "id": 2219,
+  "unit": "L103-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[3]",
+      "quote": "Mục tiêu một dòng và nguồn lực thật của nhóm",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng là phương án ngắn nhất duy nhất ở 4/5 câu quiz: quiz[0] 44 ký tự so với 58–62, quiz[2] 46 so với 58–62, quiz[3] 51 so với 53–65, quiz[4] 51 so với 53–66. Chiến lược 'chọn phương án ngắn nhất' đạt 80% mà không cần hiểu bài; độ lệch này đúng là chiều 'ngắn nhất' mà AGENTS.md cảnh báo.",
+      "nguon": null,
+      "de_xuat": "Rút gọn nhiễu dài nhất hoặc làm dài một nhiễu ngắn sao cho đáp án đúng không còn là ngắn nhất ở ít nhất hai trong bốn câu; không cắt đáp án đúng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Gửi, mở, bấm cho từng bản tin; ghi rõ số này cho biết gì và điều nào chỉ là giả thuyết.",
+      "loai": "su-pham",
+      "vi_sao": "Bước 1 của cùng flow nói mục tiêu là '80% nhóm biết bước đặt hàng mới' và 'Mục tiêu phải kiểm được', nhưng ba con số gửi/mở/bấm không đo được ai đã biết quy trình. Kế hoạch mẫu có mục tiêu không kiểm được bằng chính cách đo nó đề ra; bài không nói cách nối mục tiêu với phép đo (ví dụ một câu hỏi kiểm nhanh, hoặc đếm đơn đặt sai quy trình).",
+      "nguon": null,
+      "de_xuat": "Thêm vào detail một câu: ba con số cho biết tin có tới người đọc không; để kiểm mục tiêu 'biết bước đặt hàng mới' cần một chỉ số gắn với hành vi, như số đơn đặt đúng quy trình mới hoặc một câu hỏi nhanh cho vài người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].segments[6].error",
+      "quote": "Kế hoạch chỉ nên ghi cách đo và mục tiêu, không hứa con số kết quả.",
+      "loai": "su-pham",
+      "vi_sao": "Bài vừa dạy mục tiêu dạng con số kết quả ('80% nhóm biết bước đặt hàng mới'), rồi lời giải aiLab bảo không hứa con số kết quả. Người học khó phân biệt 80% là được còn 95% là lỗi; điểm khác thật là 'chắc chắn' (cam kết) chứ không phải có con số.",
+      "nguon": null,
+      "de_xuat": "Viết lại: lỗi nằm ở chữ 'chắc chắn' - mục tiêu là điều bạn nhắm và sẽ đo, còn câu này là lời hứa kết quả không có căn cứ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "AI không nhớ giữa các cuộc trò chuyện.",
+      "loai": "thoi-diem",
+      "vi_sao": "Khẳng định tuyệt đối không còn đúng với nhiều trợ lý AI phổ biến có tính năng bộ nhớ giữa các cuộc trò chuyện (ví dụ ChatGPT Memory). Ý đúng của câu hỏi (bảng soát không phải để AI nhớ) không cần khẳng định này.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: 'Bảng soát là để bạn kiểm, không phải để AI nhớ - kể cả công cụ có bộ nhớ cũng không xác nhận được nguồn.'",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: mảnh nào cũng đúng nhưng chưa thành một kế hoạch",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; mọi phần sau (aiLab, comparison, callout duyệt quyền, scenario, list bước) đứng không tiêu đề nên đọc riêng heading không ra dàn ý. Trực giác bữa tiệc nằm trong khối feynman, vốn bị gập vào 'Học sâu hơn', nên phần lớn người học bắt đầu thẳng từ heading này.",
+      "nguon": null,
+      "de_xuat": "Đổi một khối lặp ý (comparison lặp lại whyItMatters) thành paragraph có cụm in đậm nêu luận điểm; đưa một câu trực giác bữa tiệc vào lead.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].items[0]",
+      "quote": "Bước 1 - Viết mục tiêu một dòng và số giờ thật mỗi tuần.",
+      "loai": "bien-tap",
+      "vi_sao": "list đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối, vi phạm luật hình dạng 1); list bốn bước cũng lặp lại flow ở sections[4] và summary.formula.",
+      "nguon": null,
+      "de_xuat": "Thay list bằng paragraph nói cái gì hay hỏng khi ghép (ví dụ lịch không theo mục tiêu) hoặc chèn một đoạn nối trước closing.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Nhờ AI viết cả kế hoạch một lượt thì nó sẽ xếp đầy đủ mà thêm nhiều thứ bạn không có",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý (AI viết một lượt tự thêm ngân sách, số liệu) xuất hiện ở whyItMatters, explanation, sections[6].right, summary.commonMistake, practicePrompt, quiz[3], quiz[4] và scenario; quiz[3], quiz[4] và practicePrompt gần như hỏi cùng một tình huống. Bài không giải thích vì sao AI thêm những thứ đó (thiếu ràng buộc thì mô hình điền nội dung nghe hợp lý).",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một chỗ, thêm cơ chế vào paragraph; đổi một câu quiz trùng thành câu áp dụng khác (ví dụ chọn chỉ số đo cho mục tiêu).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1]",
+      "quote": "Ghi con số, nguồn, người xác nhận và ngày trước khi đăng",
+      "loai": "quiz",
+      "vi_sao": "Các cột của bảng soát sự thật (nguồn, người xác nhận, ngày) không được nêu ở thân bài này; bài chỉ nhắc 'dòng trong bảng soát sự thật'. Kiến thức nằm ở bài 11 của chặng nên đây là ôn, nhưng thân bài dự án cuối không tự nhắc lại.",
+      "nguon": null,
+      "de_xuat": "Ghi ngắn các cột bảng soát trong detail của bước 'Lịch bốn tuần có đệm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "người nhờ vả như AI chỉ giúp nghĩ món",
+      "loai": "bien-tap",
+      "vi_sao": "'Người nhờ vả' là người đi nhờ, nghĩa ngược với ý (AI là người được nhờ giúp).",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'người phụ giúp như AI chỉ giúp nghĩ món'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[2]", "ket_qua": "khop", "ghi_chu": "Bài không có khối mã. Tính lại câu số: (3 − 1) ÷ 1 = 2 (khoá đúng); các nhiễu 3 ÷ 1 = 3, 1 ÷ 1 = 1, 3 + 1 = 4 đúng với phép tính ghi kèm."}
+  ],
+  "cau_can_tra_nguon": [
+    "AI không nhớ giữa các cuộc trò chuyện. — các trợ lý AI phổ biến (ChatGPT, Claude, Gemini) ở 2026-11 có tính năng bộ nhớ giữa các cuộc trò chuyện được bật mặc định hay không"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối aiLab spotError dựng đúng kiểu lỗi thật của kế hoạch AI viết (ngân sách tự thêm, khảo sát ngành không nguồn, cam kết kết quả) và nhất quán với các bài lịch, đo, soát trước đó trong chặng.",
+  "giong_van": "Câu ngắn, tự nhiên, nghe như đồng nghiệp hướng dẫn; nhưng bài chỉ có một heading và cùng một ý lặp ở bảy tám trường, nên đọc như danh sách kiểm hơn là một mạch lập luận."
+}

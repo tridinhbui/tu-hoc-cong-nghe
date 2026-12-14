@@ -1,0 +1,141 @@
+{
+  "slug": "viet-tai-lieu-thiet-ke-mot-trang",
+  "id": 1481,
+  "unit": "L064-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].explanation",
+      "quote": "là lợi ích thực dụng và nó đúng",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nhận phương án nhiễu \"Vì người đọc thường nghĩ tới những phương án đó và cần được trả lời trước\" là đúng, trong khi câu hỏi \"Vì sao nêu phương án đã bỏ lại tăng sức thuyết phục?\" không giới hạn (không có \"chủ yếu\"/\"mạnh nhất\"): người hiểu bài chọn phương án đó vẫn bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại phương án nhiễu thành một lý do sai thật (vd. \"Vì nó cho thấy phương án được chọn không có nhược điểm\"), hoặc đổi câu hỏi thành \"lý do mạnh nhất\" và giải thích vì sao vế khó làm giả mạnh hơn.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "đúng và nó là lợi ích SAU khi được duyệt",
+      "loai": "quiz",
+      "vi_sao": "Lời giải xác nhận phương án nhiễu \"Vì nó giúp đội biết khi nào cần dừng phương án đang triển khai\" là đúng; câu hỏi \"Vì sao tài liệu cần nêu điều kiện chứng minh mình sai?\" không giới hạn vào lợi ích trước khi duyệt, nên đây là nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành \"…giúp gì cho người đọc lúc quyết định duyệt?\" hoặc thay phương án nhiễu bằng một sai lầm thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Phần nào thường nên bị cắt đầu tiên khi tài liệu quá dài?",
+      "loai": "quiz",
+      "vi_sao": "Ý \"cắt chi tiết triển khai trước\" chỉ xuất hiện ở closing (cuối bài, sau mọi khối thực hành); thân bài không có heading/đoạn nào dạy phần nào đổi được quyết định và phần nào không.",
+      "nguon": null,
+      "de_xuat": "Đưa ý này vào thân bài (dưới heading \"Giới hạn một trang\") bằng một paragraph nêu tiêu chí \"đoạn này có đổi được quyết định không\" kèm ví dụ chi tiết triển khai.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.cat.choices[2].label",
+      "quote": "Chuyển phụ lục ra đường dẫn, giữ cả hai phần kia",
+      "loai": "su-pham",
+      "vi_sao": "Kết thúc \"good\" của scenario thưởng cho việc dời phụ lục kết quả đo ra ngoài trang, trong khi practicePrompt chấm sai \"Chuyển các phần chi tiết sang phụ lục và giữ phần chính một trang\" và closing nói \"đừng chuyển phần thừa xuống phụ lục\". Người học nhận hai thông điệp ngược nhau về cùng một thao tác.",
+      "nguon": null,
+      "de_xuat": "Hoặc nói rõ sự phân biệt (bằng chứng cho người kiểm sâu thì để đường dẫn được, còn phần thừa thì phải bỏ) ở cả ba chỗ, hoặc đổi lựa chọn tốt của scenario thành \"bỏ phụ lục, giữ hai phần kia\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một phương án tốt trình bày dở bị bác nhiều hơn một phương án tầm thường trình bày rõ, và khoảng cách đó nằm hoàn toàn ở cấu trúc.",
+      "loai": "bien-tap",
+      "vi_sao": "whyItMatters và lead là cùng một câu nguyên văn; summary.keyIdea cũng chép nguyên subtitle. Luật \"mỗi ý xuất hiện một lần\".",
+      "nguon": null,
+      "de_xuat": "Viết lại lead thành trực giác mở bài (vd. người đọc chỉ có ba mươi giây), giữ whyItMatters là lý do nghề nghiệp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một trang không phải để tiết kiệm thời gian người đọc mà để buộc người viết chọn.",
+      "loai": "su-pham",
+      "vi_sao": "realWorldExample không phải ví dụ thật (company = \"Giới hạn một trang làm gì\") và gần như chép lại callout ở sections[4]; bài không có một tài liệu thiết kế mẫu nào để người học thấy kết luận-trước trông thế nào.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một trang tài liệu mẫu ngắn (khối code language text) có dòng kết luận, phương án đã bỏ, điều kiện sai; hoặc một thực hành thật đã công bố được trích đúng nguồn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].left.text",
+      "quote": "Bối cảnh → vấn đề → các phương án → kết luận.",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài không có khối paragraph nào: chỉ comparison, callout, list, scenario, feynman, closing. Các cơ chế (vì sao người đọc cần kết luận trước, vì sao phương án đã bỏ khó làm giả) chỉ được nêu, không giải thích từng bước.",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph nối sau comparison và sau list để giải thích cơ chế và giới hạn (khi nào kết luận-trước không hợp, vd. khi người đọc chưa thừa nhận có vấn đề).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Giới hạn một trang",
+      "loai": "bien-tap",
+      "vi_sao": "Heading là nhãn chứ không phải mệnh đề; đọc riêng các heading (\"Người đọc đi ngược người viết\" → \"Giới hạn một trang\" → \"Hai phần làm tài liệu kiểm chứng được\") chưa thành mạch lập luận.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. \"Giới hạn một trang là để người viết phải chọn\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Lựa chọn thứ hai giữ nguyên cấu trúc",
+      "loai": "bien-tap",
+      "vi_sao": "Lời giải gọi phương án theo vị trí (\"Lựa chọn thứ hai\", \"Lựa chọn thứ ba\"); practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ khi sửa thứ tự. Lời giải cũng không nói vì sao bỏ bối cảnh là sai.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Người đọc quyết định trong ba mươi giây đầu là đọc tiếp hay lướt xuống cuối.",
+      "loai": "nguon",
+      "vi_sao": "Con số ba mươi giây được nêu như sự thật mà không có nguồn hay chú thích là ước lượng.",
+      "nguon": null,
+      "de_xuat": "Nói rõ là quy ước/ước lượng, hoặc bỏ con số.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "(không có khối mã)",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có code, exercise hay mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Người đọc quyết định trong ba mươi giây đầu là đọc tiếp hay lướt xuống cuối. — có nghiên cứu/nguồn nào cho con số 30 giây không?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ý trung tâm (trình tự đọc ngược trình tự nghĩ) rõ, scenario và feynman (chỉ đường tới quán ăn) gắn đúng ý đó.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng lạm dụng chữ IN HOA để nhấn và nhiều câu khẳng định tuyệt đối (\"phụ lục không ai đọc\", \"nằm hoàn toàn ở cấu trúc\") thay cho giải thích."
+}

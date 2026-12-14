@@ -1,0 +1,281 @@
+{
+  "unit": "L033-1",
+  "claims": [
+    {
+      "slug": "kiem-truoc-khi-nop-len-kho-ung-dung",
+      "where": "explanation (cau cuoi) + openingQuestion/openingOptions[0]",
+      "quote": "Lỗi kỹ thuật và vấn đề nội dung cũng gây từ chối, nhưng chúng ít gặp hơn nhiều so với nhóm thiếu hồ sơ",
+      "claim": "Nhóm thiếu hồ sơ là lý do từ chối phổ biến nhất; lỗi kỹ thuật và nội dung ít gặp hơn nhiều.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://www.apple.com/legal/more-resources/docs/2024-App-Store-Transparency-Report.pdf",
+          "trich": "App submissions rejected 1,931,400; Performance: 1,235,471; Legal: 445,696; Safety: 116,105"
+        },
+        {
+          "url": "https://developer.apple.com/distribute/app-review/",
+          "trich": "Crashes and bugs ... Incomplete information ... Privacy policy issues"
+        }
+      ],
+      "de_xuat": "Bỏ vế 'lỗi kỹ thuật ít gặp hơn nhiều'. Báo cáo Apple 2024 gộp lỗi chạy/crash và thiếu tài khoản thử chung nhóm Performance (2.x, ~64% lượt từ chối), nên không tách được hai thứ. Có thể viết: 'nhóm Performance và Legal (quyền riêng tư) chiếm phần lớn; nội dung (Safety) chỉ ~6%'.",
+      "ghi_chu": "Phần 'vấn đề nội dung ít gặp' có số liệu ủng hộ (Safety 116.105/1.931.400 ≈ 6%). Phần 'lỗi kỹ thuật ít gặp hơn nhiều' thì không có số liệu nào ủng hộ: Performance (gồm cả 2.1 crash/bug lẫn thiếu tài khoản thử) là nhóm lớn nhất, và trang App Review của Apple xếp 'Crashes and bugs' đầu tiên trong các lỗi thường gặp. Không có nguồn nào tách được 'thiếu hồ sơ' khỏi 'lỗi kỹ thuật'."
+    },
+    {
+      "slug": "kiem-truoc-khi-nop-len-kho-ung-dung",
+      "where": "whyItMatters + quiz[0].explanation",
+      "quote": "Một lần bị từ chối duyệt thường mất vài ngày tới một tuần",
+      "claim": "Mỗi vòng duyệt/từ chối tốn vài ngày tới một tuần.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://developer.apple.com/distribute/app-review/",
+          "trich": "reviewing at least 50% of submissions in less than 24 hours and 90% in less than 48 hours"
+        },
+        {
+          "url": "https://support.google.com/googleplay/android-developer/answer/9859751",
+          "trich": "review times of up to seven days or longer in exceptional cases"
+        }
+      ],
+      "de_xuat": "Viết: 'Apple thường duyệt trong 1-2 ngày; Google Play có thể tới bảy ngày hoặc lâu hơn với tài khoản mới hay khi bị duyệt mở rộng. Cộng cả thời gian sửa thì mỗi vòng từ chối thường tốn vài ngày.' Giữ lời khuyên nộp sớm.",
+      "ghi_chu": "Với Apple thì câu này phóng đại: 90% hồ sơ được duyệt dưới 48 giờ. Với Google thì 'tới bảy ngày' chỉ xảy ra trong trường hợp ngoại lệ hoặc với một số tài khoản. Nếu tính cả thời gian sửa và nộp lại thì mỗi vòng vẫn mất 'vài ngày', nên đây là sai về độ lớn chứ không sai hướng."
+    },
+    {
+      "slug": "kiem-truoc-khi-nop-len-kho-ung-dung",
+      "where": "diagram[3].label + summary.action",
+      "quote": "Nộp sớm hơn ngày ra mắt ít nhất một tuần",
+      "claim": "Nộp bản đầu sớm hơn ngày ra mắt một tuần là đủ dự phòng.",
+      "ket_luan": "sai",
+      "muc_do": "High",
+      "nguon": [
+        {
+          "url": "https://support.google.com/googleplay/android-developer/answer/14151465",
+          "trich": "a minimum of 12 testers who have been opted in continuously for at least 14 days"
+        }
+      ],
+      "de_xuat": "Thêm lưu ý: tài khoản Google Play cá nhân tạo sau 13/11/2023 phải chạy kiểm thử kín với ít nhất 12 người thử liên tục 14 ngày, sau đó mới được xin quyền phát hành chính thức. Ứng dụng đầu tiên trên Google Play vì vậy cần ít nhất khoảng ba tuần, chứ không phải một tuần.",
+      "ghi_chu": "Quy định kiểm thử kín 12 người thử trong 14 ngày vẫn còn hiệu lực theo trang trợ giúp Play Console. Bài học không nhắc tới nó, nên người học có tài khoản cá nhân mới làm theo 'một tuần' sẽ lỡ ngày ra mắt trên Android. Ngữ cảnh của bài là ứng dụng đầu tiên, đúng nhóm chịu quy định này."
+    },
+    {
+      "slug": "kiem-truoc-khi-nop-len-kho-ung-dung",
+      "where": "quiz[4].options[0] + explanation; sections[4].concepts[3].def",
+      "quote": "Đây là quy định đã có ở cả hai kho",
+      "claim": "Cả App Store và Google Play bắt buộc có cách xoá tài khoản trong ứng dụng nếu ứng dụng cho tạo tài khoản.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developer.apple.com/app-store/review/guidelines/",
+          "trich": "If your app supports account creation, you must also offer account deletion within the app"
+        },
+        {
+          "url": "https://support.google.com/googleplay/android-developer/answer/13327111",
+          "trich": "provide users with an in-app path to delete their app accounts"
+        }
+      ],
+      "de_xuat": "Bổ sung: Google Play còn bắt buộc một đường dẫn web để yêu cầu xoá tài khoản (cho người đã gỡ ứng dụng). Đường trong ứng dụng có thể chỉ là một liên kết tới trang web đó.",
+      "ghi_chu": "Apple 5.1.1(v) còn hiệu lực. Google yêu cầu cả đường trong ứng dụng lẫn đường dẫn web. Vế 'một trong những lý do từ chối phổ biến' chưa có số liệu."
+    },
+    {
+      "slug": "kiem-truoc-khi-nop-len-kho-ung-dung",
+      "where": "sections[4].concepts[1].def; quiz[2].options[2]",
+      "quote": "Vừa bắt buộc khi duyệt, vừa làm tỷ lệ người dùng đồng ý cấp quyền cao hơn hẳn.",
+      "claim": "Giải thích từng quyền là yêu cầu bắt buộc khi duyệt ở cả hai kho.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://developer.apple.com/app-store/review/guidelines/",
+          "trich": "Ensure your purpose strings clearly and completely describe your use of the data."
+        },
+        {
+          "url": "https://support.google.com/googleplay/android-developer/answer/9888170",
+          "trich": "Submit a declaration form in your Play Console for QUERY_ALL_PACKAGES and any other high-risk permissions"
+        }
+      ],
+      "de_xuat": "Viết: 'Apple bắt buộc purpose string cho mọi tài nguyên được bảo vệ; Google Play chỉ bắt khai báo cho quyền nhạy cảm/rủi ro cao (SMS, nhật ký cuộc gọi, vị trí nền, ảnh/video...), còn quyền thường thì giải thích lúc xin là khuyến nghị.'",
+      "ghi_chu": "Với Apple thì đúng. Với Google thì quá rộng: phần khai báo bắt buộc gắn với các quyền cụ thể có rủi ro cao. Vế 'tỷ lệ đồng ý cao hơn hẳn' chưa tìm được nguồn số liệu."
+    },
+    {
+      "slug": "kiem-truoc-khi-nop-len-kho-ung-dung",
+      "where": "quiz[1].options[1] + explanation; sections[4].concepts[2].def",
+      "quote": "Một tài khoản thử còn hoạt động để đội duyệt đăng nhập vào xem",
+      "claim": "Ứng dụng có đăng nhập phải cung cấp tài khoản thử còn hoạt động cho đội duyệt.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developer.apple.com/app-store/review/guidelines/",
+          "trich": "include demo account info (and turn on your back-end service!) if your app includes a login"
+        }
+      ],
+      "de_xuat": "Có thể nói thêm: Apple chấp nhận chế độ demo dựng sẵn thay tài khoản thử nếu được duyệt trước.",
+      "ghi_chu": "Guideline 2.1(a). Google cũng yêu cầu thông tin đăng nhập cho đội duyệt (chưa mở trang riêng của Google để trích)."
+    },
+    {
+      "slug": "kiem-truoc-khi-nop-len-kho-ung-dung",
+      "where": "sections[4].concepts[0].def",
+      "quote": "Một đường dẫn còn sống, mô tả đúng dữ liệu ứng dụng thật sự thu. Trang trống bị từ chối như không có.",
+      "claim": "Cần đường dẫn chính sách quyền riêng tư hoạt động, mô tả đúng dữ liệu thu.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developer.apple.com/distribute/app-review/",
+          "trich": "Include a link to user support ... and a link to your privacy policy. Both are required"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Apple cũng liệt kê 'Broken links' là lý do từ chối thường gặp."
+    },
+    {
+      "slug": "dieu-khoan-kho-ung-dung-va-chuyen-bi-go",
+      "where": "explanation; quiz[1].options[2]; keyTakeaways[1]; sections[3].concepts[0].def",
+      "quote": "Thường phải chủ động đăng ký chứ không được áp dụng tự động",
+      "claim": "Cả hai kho có mức phí giảm cho nhà phát triển dưới một ngưỡng doanh thu, và phải tự đăng ký.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developer.apple.com/app-store/small-business-program/",
+          "trich": "reduced commission rate of 15% on paid apps and Apple In-App Purchases"
+        },
+        {
+          "url": "https://support.google.com/googleplay/android-developer/answer/10632485",
+          "trich": "To officially enroll for the 15% service fee tier, you must"
+        }
+      ],
+      "de_xuat": "Nếu muốn nêu con số: cả hai kho tính 15% trên 1 triệu USD đầu mỗi năm. Apple phải đăng ký vào Small Business Program. Google phải tạo Account Group khai báo đủ các tài khoản liên kết rồi chấp nhận điều khoản. Thuê bao trên Google tính 15% bất kể doanh thu.",
+      "ghi_chu": "Hai kho đều cần chủ động đăng ký (2026-11). Ngưỡng của Apple tính trên proceeds của năm dương lịch trước. Của Google tính trên doanh thu 1 triệu USD đầu mỗi năm."
+    },
+    {
+      "slug": "dieu-khoan-kho-ung-dung-va-chuyen-bi-go",
+      "where": "quiz[2].options[3] (đáp án đúng) + quiz[2].options[2]",
+      "quote": "Người dùng mới không tải được nữa, còn người đã cài thì thường vẫn dùng được",
+      "claim": "Ứng dụng bị gỡ: người mới không tải được, người đã cài vẫn dùng được; thuê bao đang chạy không tự bị huỷ và hoàn tiền.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.google.com/googleplay/android-developer/answer/9859350",
+          "trich": "existing users can still use your app and receive app updates"
+        },
+        {
+          "url": "https://support.google.com/googleplay/android-developer/answer/9842754",
+          "trich": "it won't be available on Google Play until a compliant update is submitted"
+        }
+      ],
+      "de_xuat": "Giữ đáp án. Nếu cần chính xác: thêm vế 'thuê bao đang chạy có thể tiếp tục gia hạn hoặc bị xử lý theo chính sách từng kho, hãy kiểm tra'.",
+      "ghi_chu": "Vế người đã cài vẫn dùng được có nguồn Google, nhưng trang đó nói về gỡ chủ động (unpublish), không phải bị gỡ vì vi phạm. Không tìm được trang chính thức nào của Apple hay Google nói thuê bao đang chạy xử lý ra sao khi ứng dụng bị gỡ vì vi phạm: các trang trợ giúp Apple liên quan trả về 404. Không hạ thành sai."
+    },
+    {
+      "slug": "dieu-khoan-kho-ung-dung-va-chuyen-bi-go",
+      "where": "diagram[1].label → diagram[3].label",
+      "quote": "Kho trừ phí nền tảng trước ... Thuế và phí chuyển tiền trừ tiếp sau đó",
+      "claim": "Thứ tự: kho trừ phí nền tảng trước, thuế trừ sau.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://support.google.com/googleplay/android-developer/answer/138000",
+          "trich": "calculate the service fee off the net price of the product"
+        },
+        {
+          "url": "https://support.google.com/googleplay/android-developer/answer/138000",
+          "trich": "Google or its payment processor partners will charge and remit a 5% VAT"
+        }
+      ],
+      "de_xuat": "Sửa sơ đồ: (1) người dùng trả giá đã gồm thuế; (2) kho tách và nộp thuế GTGT mà kho thu hộ; (3) phí nền tảng tính trên giá chưa thuế; (4) phần còn lại về tài khoản; (5) thuế thu nhập của bạn và phí chuyển tiền.",
+      "ghi_chu": "Ở Việt Nam, với nhà phát triển là cá nhân/hộ kinh doanh, Google thu và nộp hộ 5% GTGT. Phí dịch vụ tính trên giá sau khi đã trừ thuế, và Google còn thu 5% GTGT trên chính khoản phí dịch vụ. Vì vậy thuế mà kho thu hộ đứng TRƯỚC phí nền tảng chứ không phải sau. Biểu đồ sections[6] nhân các tỷ lệ với nhau và đã ghi rõ là minh hoạ, nên chấp nhận được."
+    },
+    {
+      "slug": "dieu-khoan-kho-ung-dung-va-chuyen-bi-go",
+      "where": "sections[3].concepts[1].def",
+      "quote": "Tuỳ nơi người mua và nơi bạn nhận tiền. Phải hỏi rõ trước khi dựng mô hình doanh thu.",
+      "claim": "Thuế phụ thuộc nơi người mua và nơi nhà phát triển.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://support.google.com/googleplay/android-developer/answer/138000",
+          "trich": "If you're located outside of Vietnam, Google is responsible for determining, charging, and remitting a 10% VAT"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Nhà phát triển ngoài Việt Nam bán cho người mua ở Việt Nam chịu 10% GTGT do Google nộp hộ. Nhà phát triển là cá nhân ở Việt Nam chịu 5%. Trang không nhắc tới thuế TNCN."
+    },
+    {
+      "slug": "dieu-khoan-kho-ung-dung-va-chuyen-bi-go",
+      "where": "quiz[3].options[0]; keyTakeaways[2]",
+      "quote": "Chấp nhận hoặc rời đi, vì đây không phải hợp đồng thương lượng được",
+      "claim": "Điều khoản nền tảng không thương lượng được; thay đổi thì chấp nhận hoặc rời đi.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/",
+          "trich": "Apple reserves the right to change, suspend, deprecate, deny, limit, or disable access"
+        }
+      ],
+      "de_xuat": "",
+      "ghi_chu": "Đây là cách mô tả chung, đúng về bản chất với hợp đồng mẫu. Không đọc được Mục 4 của DPLA, nơi quy định cách áp dụng thay đổi. Ở EU, DMA cho phép chọn điều khoản thay thế, nhưng chi tiết đó nằm ngoài phạm vi bài."
+    },
+    {
+      "slug": "chi-phi-that-de-ra-mat-ung-dung",
+      "where": "explanation (cau cuoi); openingOptions[1]",
+      "quote": "Phí tài khoản nhà phát triển thì có thật và cũng lặp lại",
+      "claim": "Phí tài khoản nhà phát triển ở hai kho là khoản lặp lại hằng năm.",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {
+          "url": "https://developer.apple.com/programs/whats-included/",
+          "trich": "99 USD per membership year"
+        },
+        {
+          "url": "https://support.google.com/googleplay/android-developer/answer/6112435",
+          "trich": "There is a US$25 one-time registration fee."
+        }
+      ],
+      "de_xuat": "Viết: 'Phí tài khoản có thật nhưng nhỏ và biết trước: Apple 99 USD mỗi năm, Google Play 25 USD trả một lần.' Phương án nhiễu openingOptions[1] có thể giữ, vì chính nó là ngộ nhận về Google.",
+      "ghi_chu": "Mức 99 USD/năm (Apple) và 25 USD một lần (Google) vẫn đúng ở 2026-11. Lời giải thích của bài thừa nhận phí 'lặp lại' cho cả hai kho, nhưng điều đó chỉ đúng với Apple."
+    },
+    {
+      "slug": "chi-phi-that-de-ra-mat-ung-dung",
+      "where": "quiz[1].options[3] + explanation; keyTakeaways[2]; sections[3].concepts[3].def",
+      "quote": "Ở Việt Nam phần lớn người dùng dùng máy Android tầm trung trở xuống",
+      "claim": "Phần lớn người dùng Việt Nam dùng Android tầm trung trở xuống.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://gs.statcounter.com/os-market-share/mobile/viet-nam",
+          "trich": "Android 61.71%, iOS 38.27% (October 2026)"
+        }
+      ],
+      "de_xuat": "Viết dè dặt hơn: 'Android chiếm khoảng sáu phần mười thị phần ở Việt Nam, và nhiều máy trong số đó là máy phổ thông'. Có thể thêm: iPhone cũng chiếm gần bốn phần mười, nên nên thử thêm một iPhone đời cũ.",
+      "ghi_chu": "StatCounter đo theo lưu lượng web chứ không đo số máy sở hữu. Android chiếm đa số (~62%), nhưng chưa có nguồn chia theo phân khúc giá. Với iOS ở ~38%, câu 'phần lớn người dùng dùng Android tầm trung trở xuống' khó đứng vững nếu không có số liệu phân khúc. Không hạ thành sai."
+    },
+    {
+      "slug": "chi-phi-that-de-ra-mat-ung-dung",
+      "where": "explanation; sections[3].concepts[0].def; openingOptions[0]",
+      "quote": "mỗi năm hệ điều hành ra phiên bản mới, một số hành vi đổi, một số cách làm cũ bị ngừng hỗ trợ",
+      "claim": "Mỗi năm phải cập nhật ứng dụng theo yêu cầu hệ điều hành/kho.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://developer.android.com/google/play/requirements/target-sdk",
+          "trich": "Starting August 31 2026: New apps and app updates must target Android 16 (API level 36)"
+        },
+        {
+          "url": "https://developer.apple.com/news/upcoming-requirements/",
+          "trich": "must be built with Xcode 26 or later using an SDK for iOS 26"
+        }
+      ],
+      "de_xuat": "Có thể nêu ví dụ cụ thể: Google Play nâng targetSdk hằng năm (từ 31/8/2026 phải nhắm API 36; ứng dụng cũ nhắm API 34 trở xuống bị ẩn với người dùng mới trên máy đời mới). Apple yêu cầu Xcode 26 / SDK iOS 26 từ 28/4/2026.",
+      "ghi_chu": "Yêu cầu thật từ kho, không chỉ là 'hành vi đổi'. Việc không cập nhật dẫn tới mất người dùng mới chứ không chỉ 'dần hỏng'."
+    }
+  ]
+}

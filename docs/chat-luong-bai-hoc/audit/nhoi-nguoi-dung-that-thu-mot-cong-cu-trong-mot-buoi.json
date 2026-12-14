@@ -1,0 +1,111 @@
+{
+  "slug": "nhoi-nguoi-dung-that-thu-mot-cong-cu-trong-mot-buoi",
+  "id": 2555,
+  "unit": "L137-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Khoảng ba đến năm người, mỗi người thử riêng",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi về số người thử, nhưng thân bài (flow, list, comparison, scenario) không nói gì về số người; con số chỉ xuất hiện ở keyTakeaways, còn lý do (chỗ kẹt lớn lặp lại từ người thứ hai, thứ ba) chỉ có trong explanation của chính câu đó.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] hoặc một bước flow một câu: ba đến năm người, mỗi người riêng, vì chỗ kẹt lớn lặp lại nhanh; người đầu tiên có thể chỉ là tật riêng.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[2].detail",
+      "quote": "câu họ nói thành tiếng như \"chắc là ô này\"",
+      "loai": "su-pham",
+      "vi_sao": "Bài bảo ghi câu người thử nói thành tiếng nhưng không dạy bước nhờ họ nghĩ thành tiếng (think-aloud) khi giao việc; không được nhắc thì phần lớn người thử im lặng, và nguồn dữ liệu chính của buổi thử biến mất.",
+      "nguon": null,
+      "de_xuat": "Ở bước 'Đưa công cụ, im lặng' thêm: 'Nhờ họ vừa làm vừa nói ra điều đang nghĩ (think-aloud), và nói rõ bạn đang thử công cụ chứ không thử họ.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].text",
+      "quote": "Khó nhất của buổi thử là nhịn.",
+      "loai": "su-pham",
+      "vi_sao": "Lời khuyên 'nhịn' được nêu tuyệt đối, không có giới hạn: khi người thử kẹt hẳn nhiều phút hoặc bối rối thì nên can thiệp, ghi lại là một chỗ kẹt rồi cho họ đi tiếp. Thiếu điều kiện này người học dễ để buổi thử bế tắc.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: kẹt quá vài phút thì ghi 'kẹt hẳn ở bước X', gợi ý tối thiểu để họ đi tiếp, và tính đó là chỗ kẹt nặng nhất.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Chọn một người chưa từng thấy công cụ, tốt nhất là người sẽ dùng thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Flow sections[4], list sections[5] và comparison sections[6] đứng liền nhau, list và comparison là hai khối liệt kê sát nhau không có paragraph nối, và list nhắc lại gần nguyên ý của flow. Cả bài chỉ có một heading, nên đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc gộp vào flow; thêm một paragraph giữa flow và comparison và một heading mệnh đề, ví dụ 'Một lời gợi ý xoá mất bằng chứng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Kiến thức đó làm bạn không còn nhìn thấy chỗ khó.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cốt lõi (curse of knowledge: người làm tự điền khoảng trống bằng kiến thức ngầm nên không nhận ra nhãn mơ hồ) chỉ được nêu một câu, không giải thích vì sao, khi nào nó mạnh nhất, hay giới hạn của buổi thử nhỏ (không đo được tốc độ hay mức hài lòng).",
+      "nguon": null,
+      "de_xuat": "Mở rộng paragraph: nêu tên khái niệm, một ví dụ nhãn nút, và giới hạn của thử với ba đến năm người.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.good.text",
+      "quote": "Bạn có đúng ba chỗ kẹt: ô Trạng thái, cột cuối, nút Lưu.",
+      "loai": "bien-tap",
+      "vi_sao": "Nút Lưu không xuất hiện ở bất kỳ nút nào trước đó của scenario; người học không biết chỗ kẹt thứ ba từ đâu ra.",
+      "nguon": null,
+      "de_xuat": "Thêm một chi tiết về nút Lưu ở s2, hoặc đổi kết thúc thành hai chỗ kẹt đã thấy.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Nhờ một đồng nghiệp thử công cụ mà bạn không được chỉ dẫn",
+      "loai": "bien-tap",
+      "vi_sao": "Mệnh đề 'mà bạn không được chỉ dẫn' sai chủ ngữ: người không được chỉ dẫn là đồng nghiệp, không phải bạn.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Nhờ một đồng nghiệp thử công cụ mà không chỉ dẫn gì'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "openingOptions[0]",
+      "quote": "Im lặng, ghi lại chỗ chị kẹt và chị định bấm gì",
+      "loai": "bien-tap",
+      "vi_sao": "Câu mở đầu dạy im lặng tuyệt đối, còn list sections[5] và scenario lại dạy đáp 'anh cứ làm như bình thường' khi bị hỏi; hai lời khuyên không trái nhau nhưng không được nối.",
+      "nguon": null,
+      "de_xuat": "Trong explanation câu mở đầu, thêm câu đáp trung tính được phép nói khi bị hỏi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Scenario với chị Hà đi từng nhánh đúng những cám dỗ thật (chỉ luôn, giải thích, đổ lỗi) và ví dụ ô 'Mã đơn vị' cho thấy kiến thức ngầm rất cụ thể.",
+  "giong_van": "Giọng tự nhiên, gần đồng nghiệp, nhưng chỉ một heading và ba khối liệt kê liền nhau làm thân bài giống danh sách việc."
+}

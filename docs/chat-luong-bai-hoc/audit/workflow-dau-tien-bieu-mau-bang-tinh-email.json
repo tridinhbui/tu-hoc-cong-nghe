@@ -1,0 +1,120 @@
+{
+  "slug": "workflow-dau-tien-bieu-mau-bang-tinh-email",
+  "id": 1832,
+  "unit": "L078-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 75.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].steps[2].detail",
+      "quote": "n8n (loại 'có dòng mới') hoặc trình kích hoạt 'khi gửi biểu mẫu' của Apps Script chạy ngay sau vài giây, không chờ ai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trình kích hoạt Google Sheets của n8n (sự kiện thêm dòng) hoạt động bằng cách hỏi định kỳ theo lịch Poll Times (mặc định mỗi phút), tức là chính kiểu 'chạy theo giờ, quét bảng tìm dòng mới' mà quiz[0] và keyTakeaways[1] dạy là kém hơn kích hoạt theo sự kiện. Bài đặt n8n và Apps Script ngang nhau là 'theo sự kiện, vài giây' mà không báo khác biệt này.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: trigger Sheets của n8n hỏi định kỳ (thường mỗi phút); muốn đúng nghĩa theo sự kiện trong n8n thì dùng Form Trigger của n8n hoặc webhook gọi từ Apps Script.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7]",
+      "quote": "const nguoiNhan = \"tuvan@example.com\"; // hộp thư nhóm, không phải cá nhân",
+      "loai": "su-pham",
+      "vi_sao": "Khối mã Apps Script không cho thấy đầu ra (email người nhận thấy trông thế nào) và caption chỉ nói mã làm gì; người học phải tin thay vì thấy (chuẩn mục 4.2).",
+      "nguon": null,
+      "de_xuat": "Thêm vào caption ví dụ email sinh ra với một câu trả lời mẫu (tiêu đề 'Đăng ký tư vấn mới: Lan' và ba dòng nội dung).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "tới 3 giờ chiều mới được gọi - lúc họ đã tìm chỗ khác",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu chuyện (người trực kiểm tra hai lần mỗi ngày, khách 9 giờ được gọi lúc 3 giờ chiều, đã tìm chỗ khác) lặp ở sections[2], realWorldExample, nút bat_dau của scenario và sections[11].steps[5].detail.",
+      "nguon": null,
+      "de_xuat": "Giữ câu chuyện ở sections[2]; để realWorldExample đưa một số đo sau khi chạy (thời gian gọi lại trung bình) thay vì kể lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].steps[3].detail",
+      "quote": "Có họ tên, số điện thoại, nhu cầu chưa? Thiếu cột thì dừng và báo, không gửi một email nửa vời.",
+      "loai": "ky-thuat",
+      "vi_sao": "Trộn 'thiếu cột' với 'thiếu câu trả lời': với namedValues, câu hỏi không bắt buộc mà khách bỏ trống vẫn có khoá với giá trị chuỗi rỗng, nên kiểm tra kiểu !e.namedValues[c] của bài tập không bắt được trường hợp này; khoá chỉ vắng khi tên cột đổi.",
+      "nguon": null,
+      "de_xuat": "Nói rõ hai trường hợp, hoặc cho bài tập kiểm cả giá trị rỗng (!e.namedValues[c] || !e.namedValues[c][0]).",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Bước kích hoạt: chọn loại \"có dòng mới trong Google Sheets\", hoặc dùng biểu mẫu có sẵn của n8n thay cho Google Form.",
+      "loai": "su-pham",
+      "vi_sao": "Các bước n8n chỉ mô tả ở mức ý, không nêu tên node người học sẽ tìm (Google Sheets Trigger, Gmail), trong khi cách 2 có mã đầy đủ - hai cách không ngang nhau về độ làm được.",
+      "nguon": null,
+      "de_xuat": "Nêu tên node và sự kiện như trong giao diện n8n, kèm một biểu thức tham chiếu trường mẫu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì chạy theo giờ sẽ xoá các dòng đã đọc ở những lần trước",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải nhầm lẫn thật, dễ loại; trong khi nhầm lẫn thật đáng hỏi là 'chạy theo giờ có thể gửi lại dòng cũ hoặc bỏ sót dòng' thì không có.",
+      "nguon": null,
+      "de_xuat": "Thay bằng 'Vì chạy theo giờ không đọc được dữ liệu của Form, chỉ đọc được sheet' hoặc một nhầm lẫn về gửi trùng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Cách 1: dựng bằng n8n",
+      "loai": "bien-tap",
+      "vi_sao": "Heading 'Cách 1', 'Cách 2' là nhãn; lựa chọn giữa hai cách chỉ được nói ở comparison phía sau, nên đọc heading không ra khi nào chọn cách nào.",
+      "nguon": null,
+      "de_xuat": "Đổi thành mệnh đề, vd. 'Workflow đi qua nhiều ứng dụng: dựng bằng n8n' và 'Mọi thứ đã ở Google: vài dòng Apps Script'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "node chạy không lỗi cú pháp (chỉ định nghĩa hàm); MailApp/SpreadsheetApp cần môi trường Apps Script. Đối chiếu API: e.namedValues của trigger khi gửi biểu mẫu gắn bảng tính, MailApp.sendEmail(recipient, subject, body) đúng chữ ký."
+    },
+    {
+      "where": "sections[10] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "node: in 'undefined' cho số điện thoại ở cả hai dòng, trượt như thiết kế."
+    },
+    {
+      "where": "sections[10] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: đầu ra khớp từng ký tự expectedOutput."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "n8n (loại 'có dòng mới') ... chạy ngay sau vài giây — tra tài liệu node Google Sheets Trigger của n8n ở 2026-11: có còn là polling theo Poll Times không",
+    "Apps Script có sẵn trong bảng tính (mục Tiện ích mở rộng) — tra tên menu hiện tại của Google Sheets bản tiếng Việt",
+    "có hạn mức gửi email mỗi ngày — tra hạn mức MailApp hiện hành cho tài khoản thường và Workspace"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Đoạn Apps Script thật, dùng được ngay, nối thẳng với câu quiz[4] dự đoán lỗi khi đổi tên câu hỏi và bài tập kiểm cột thiếu - một mạch đọc mã, dự đoán, sửa.",
+  "giong_van": "Rõ, câu ngắn, giữ thuật ngữ n8n/node/trigger tự nhiên; câu chuyện khách chờ tới 3 giờ chiều lặp ở bốn chỗ."
+}

@@ -1,0 +1,33 @@
+{
+  "unit": "L086-3",
+  "claims": [
+    {
+      "slug": "bat-loi-bien-ban-hop-ai-tom-tat",
+      "where": "quiz[2].question + quiz[2].explanation (correct: 1)",
+      "quote": "Loại lỗi nào AI hay mắc nhất khi tóm tắt biên bản họp? ... Vì thế lỗi hay gặp là gắn người và hạn cho việc chưa ai nhận.",
+      "claim": "Gắn người và hạn cho việc chưa ai nhận là lỗi AI hay mắc nhất khi tóm tắt biên bản họp.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://aclanthology.org/2023.acl-long.798",
+          "trich": "nearly 90% of candidate summaries contain omission errors (QMSum, TweetSumm)"
+        },
+        {
+          "url": "https://arxiv.org/html/2411.18444v1",
+          "trich": "dataset of 200 meeting summaries annotated for nine error types"
+        },
+        {
+          "url": "https://arxiv.org/html/2404.11124v1",
+          "trich": "extrinsic hallucinations, introducing events not present in the original meeting"
+        },
+        {
+          "url": "https://community.zoom.com/t5/Zoom-AI-Companion/AI-Companion-and-hallucinations/m-p/230099",
+          "trich": "action item assigned to a person who had not attended (user report)"
+        }
+      ],
+      "de_xuat": "Bỏ chữ 'nhất' trong câu hỏi, hỏi theo hướng 'lỗi nào khó phát hiện/nguy hiểm nhất trong bốn lỗi dưới đây' hoặc 'lỗi nào hay gặp mà khó thấy'. Có thể thêm một câu trong explanation nhắc rằng bỏ sót từng phần nội dung cũng rất phổ biến, nên cần đối chiếu cả hai.",
+      "ghi_chu": "Không tìm được nghiên cứu nào xếp hạng tần suất 'gán người/hạn bịa' so với 'bỏ sót'. Tài liệu học thuật (Kirstein et al. 2024; Zou et al., ACL 2023) coi bỏ sót và hallucination là hai nhóm lỗi trung tâm; Zou et al. đo bỏ sót ở ~70-90% bản tóm tắt hội thoại, tức bỏ sót (một phần) có lẽ phổ biến hơn. Việc AI bịa người phụ trách/hạn chót có thật nhưng chỉ có bằng chứng giai thoại (diễn đàn Zoom, blog QA). Trong phạm vi bốn phương án của câu hỏi (phương án bỏ sót là 'bỏ HẾT việc'), đáp án được gắn vẫn là hợp lý nhất, nên không phải mis-key; vấn đề là chữ 'hay mắc nhất' khẳng định quá mức so với bằng chứng."
+    }
+  ]
+}

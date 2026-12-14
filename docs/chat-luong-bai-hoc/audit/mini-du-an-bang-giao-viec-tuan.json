@@ -1,0 +1,117 @@
+{
+  "slug": "mini-du-an-bang-giao-viec-tuan",
+  "id": 2064,
+  "unit": "L088-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Bốn cột đầu là tối thiểu để bảng dùng được",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi đáp án theo vị trí ('Bốn cột đầu' = bốn cột ở phương án đầu); thứ tự phương án quiz do balanceLessonQuizzes đặt lúc dựng và có nơi xáo lại, nên vị trí không đảm bảo.",
+      "nguon": null,
+      "de_xuat": "Viết 'Bốn cột việc, người nhận, hạn, điều kiện xong là tối thiểu…'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].responses[0].text",
+      "quote": "Việc chưa có chủ: 'Gửi báo giá khách C'. Số việc: H 3, N 4, T 1.",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài toán có 8 việc, nhưng phản hồi mẫu 'tốt' đếm H 3 + N 4 + T 1 = 8 việc có chủ cộng thêm một việc chưa có chủ = 9 (tính lại bằng python3). Bài không chỉ ra đây là lỗi đếm của AI, nên mẫu tốt tự mâu thuẫn; scenario sau đó lại nói Thu có 2 việc.",
+      "nguon": null,
+      "de_xuat": "Sửa thành H 3, N 4, T 0 hoặc tổng khớp 8, và thống nhất với 'Thu (2 việc)' trong scenario; hoặc biến lỗi đếm thành điểm dạy 'tự đếm lại' của flow bước 3.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[1]",
+      "quote": "Chặng tiếp theo: phản hồi và trò chuyện 1-1.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài kế tiếp (chuan-bi-cuoc-1-1-dau-tien) là Bài 6 của cùng Chặng 33, không phải chặng tiếp theo.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'Bài sau: chuẩn bị cuộc 1-1 đầu tiên'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Gom mọi việc đang có: tin nhắn, email, việc sếp nhờ, việc lặp lại mỗi tuần.",
+      "loai": "su-pham",
+      "vi_sao": "comparison (sections[4]) và list (sections[5]) đứng liền nhau không có paragraph nối (luật hình dạng 1); list rồi flow (sections[6]) lặp lại gần như cùng bốn bước gom–ghi–soát–gửi.",
+      "nguon": null,
+      "de_xuat": "Gộp list vào flow, hoặc thêm một paragraph nói list là khuôn bảng còn flow là cách làm với AI.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Tại sao cần một bảng chung",
+      "loai": "su-pham",
+      "vi_sao": "Bài mini-dự án chỉ có một heading; toàn bộ phần thực hành (flow, aiLab, callout, scenario) không có heading dẫn, nên không đọc ra được các bước dự án.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng chặng: dựng bảng, soát tải, kiểm hiểu chung.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Một bảng giao việc tốt là một tấm bảng trực nhật của nhóm.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp lại oneLiner của feynman 'Bảng giao việc là tấm bảng trực nhật của nhóm'; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết closing nói điều bảng làm được mà tin nhắn riêng không làm được (lộ việc trùng, việc mồ côi khi còn kịp).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Một bảng chung cho cả nhóm thấy toàn cảnh, và cho bạn thấy chỗ hỏng khi còn kịp sửa.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: vì sao 'nói lại' bắt được hiểu lệch mà 'hiểu hết chưa' không bắt được chỉ có trong lời giải quiz[3], thân bài không giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm đoạn ngắn về vì sao người nhận nói lại bằng lời của họ làm lộ chỗ hiểu khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Việc, tên sếp duyệt và mức yêu thích của từng người",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học thật sự mắc (luật 3); bị loại ngay nên câu thành ít phương án hơn.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. 'Việc, người nhận và hạn là đủ; điều kiện xong ghi trong tin nhắn'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7].responses[0].text",
+      "ket_qua": "lech",
+      "ghi_chu": "Đếm lại: 3+4+1 việc có chủ + 1 việc chưa có chủ = 9, đề bài nói 8 việc."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ghép đúng các mảnh của bốn bài trước thành một sản phẩm dùng được ngay sáng thứ Hai, có scenario bắt lỗi hiểu lệch mốc thời gian.",
+  "giong_van": "Rõ và gọn, nhưng thiếu heading và lặp ý giữa list, flow, oneLiner và closing."
+}

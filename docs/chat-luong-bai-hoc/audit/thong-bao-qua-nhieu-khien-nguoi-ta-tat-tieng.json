@@ -1,0 +1,117 @@
+{
+  "slug": "thong-bao-qua-nhieu-khien-nguoi-ta-tat-tieng",
+  "id": 2468,
+  "unit": "L128-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 1,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].question",
+      "quote": "Thông báo nào nên gửi riêng ngay thay vì gộp vào bản tóm tắt?",
+      "loai": "quiz",
+      "vi_sao": "Tiêu chí phân loại khẩn/thường là quyết định trung tâm của bài, nhưng thân bài không nêu tiêu chí nào: sections[3] chỉ nói \"nhiều việc thường\", diagram chỉ có \"Luồng phân loại: khẩn hay thường\". Tiêu chí \"hạn gần và hậu quả thật\" chỉ xuất hiện trong lời giải của chính câu này.",
+      "nguon": null,
+      "de_xuat": "Ghi tiêu chí vào sections[3].items[0] hoặc caption của chart (không cần khối mới): khẩn là việc có hạn trong vài giờ và trễ thì gây thiệt hại thật; còn lại vào bản tóm tắt.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Ba cách giảm thông báo",
+      "loai": "su-pham",
+      "vi_sao": "Phần thân hiển thị không có một paragraph nào: cơ chế chỉ là ba gạch đầu dòng. Bài không giải thích vì sao người ta tắt tiếng (mọi tin cùng một mức nên tin khẩn mất tín hiệu), bản tóm tắt được dựng thế nào (luồng chạy theo giờ, gom các mục chưa xử lý), hay khi nào gộp không hợp. Đúng mô tả mức \"chỉ liệt kê\" của rubric T2.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph sau list giải thích cơ chế và giới hạn; vì aiLab sections[5] là khối thực hành đầu tiên, việc này cần thêm khối trước khối thực hành (hoặc thay chart bằng paragraph + chart gộp).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": true
+    },
+    {
+      "where": "sections[3].items[1]",
+      "quote": "Hạn chế: mỗi người một thông báo khẩn tối đa trong một khoảng thời gian, tránh bắn liên tiếp.",
+      "loai": "ky-thuat",
+      "vi_sao": "Giới hạn số tin khẩn mâu thuẫn ngầm với nguyên tắc \"khẩn: gửi riêng ngay\" của chính bài, và bài không nói tin khẩn thứ hai trong khoảng đó đi đâu (gộp vào tin trước, chờ, hay bị bỏ). Áp đúng như viết, một việc khẩn thật có thể bị giữ lại.",
+      "nguon": null,
+      "de_xuat": "Nói rõ: hạn chế là gộp các tin khẩn đến gần nhau thành một tin, không phải bỏ hay hoãn chúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].nodes.bad_hourly.text",
+      "quote": "vì nhịp làm phiền gần như không đổi",
+      "loai": "ky-thuat",
+      "vi_sao": "Chính câu trước nói tám bản mỗi ngày thay vì sáu mươi tin, tức giảm khoảng 7,5 lần; nói \"nhịp làm phiền gần như không đổi\" tự mâu thuẫn với con số của nó. Lý do đúng là vẫn bị cắt ngang mỗi giờ trong khi phần lớn việc chờ được tới sáng.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: tám lần bị cắt ngang mỗi ngày cho những việc chờ được tới sáng, nên mọi người vẫn tắt tiếng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[1]",
+      "quote": "Theo thứ tự thời gian tới, việc cũ nhất ở dưới cùng",
+      "loai": "quiz",
+      "vi_sao": "\"Thời gian tới\" đọc được là \"thời gian sắp tới\" (gần với đáp án theo hạn); thêm vào đó, việc sắp theo hạn gần nhất chỉ được nêu trong một segment của aiLab và keyTakeaways, thân bài không giải thích vì sao.",
+      "nguon": null,
+      "de_xuat": "Viết \"Theo thứ tự đơn được nộp, đơn nộp sớm nhất ở dưới cùng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Việc khẩn gửi riêng, việc thường gộp lại.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng keyTakeaways[1] \"Việc khẩn gửi riêng; việc thường gộp vào một bản tóm tắt.\" và diagram; closing không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn, vd. mỗi tin không cần thiết làm giảm giá trị của tin khẩn tiếp theo.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[1].expr",
+      "quote": "min(x, urgent) + 1",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình luôn cộng một bản tóm tắt kể cả khi không có sự kiện (x = 0 cho 1), nên với x nhỏ hơn hoặc bằng số tin khẩn đường \"gộp\" cao hơn đường \"mỗi sự kiện một tin\"; caption không nói giả định này.",
+      "nguon": null,
+      "de_xuat": "Ghi vào caption rằng mô hình giả định luôn gửi một bản tóm tắt mỗi ngày.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[0]",
+      "quote": "Gộp: nhiều việc thường thành một bản tóm tắt vào giờ cố định.",
+      "loai": "bien-tap",
+      "vi_sao": "Bài không kèm thuật ngữ Anh mà công cụ dùng (digest, rate limit/throttling, alert fatigue), nên người học khó tìm đúng tuỳ chọn trong công cụ thật.",
+      "nguon": null,
+      "de_xuat": "Ghi kèm \"(digest)\" và \"(rate limit)\" lần đầu xuất hiện.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4].series[1].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính min(x, urgent) + 1 tại x = 0 và x = 60 với urgent từ 0 tới 10: luôn hữu hạn (1 tới 11), không NaN/Infinity."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chart có tham số số tin khẩn cho thấy trực quan đường gộp gần như phẳng trong khi đường mỗi sự kiện một tin tăng tuyến tính, và aiLab bắt đúng kiểu AI bịa khảo sát và trích dẫn công ty lớn.",
+  "giong_van": "Câu ngắn và rõ, nhưng phần thân hiển thị chỉ là một heading nhãn và một list ba ý, không có đoạn văn nào nối lập luận."
+}

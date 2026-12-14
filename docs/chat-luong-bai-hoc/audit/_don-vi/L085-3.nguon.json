@@ -1,0 +1,32 @@
+{
+  "unit": "L085-3",
+  "claims": [
+    {
+      "slug": "bao-ve-du-lieu-hoc-sinh-truoc-khi-hoi-ai",
+      "where": "quiz[3].explanation",
+      "quote": "Các em chưa đủ tuổi tự quyết, còn công ty AI không chịu trách nhiệm trước phụ huynh của trường.",
+      "claim": "Học sinh chưa đủ tuổi tự quyết về việc xử lý dữ liệu cá nhân của mình (đối chiếu NĐ 13/2023/NĐ-CP và Luật BVDLCN 2025 về sự đồng ý của trẻ từ 7 tuổi và cha mẹ).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Khi xác minh được, cân nhắc nói rõ: với trẻ từ đủ 7 tuổi, cần cả sự đồng ý của trẻ lẫn cha mẹ/người giám hộ (không chỉ cha mẹ), và giáo viên không tự quyết thay. Câu hiện tại không sai về hướng, chỉ chưa nêu đủ ai phải được hỏi.",
+      "ghi_chu": "Không mở được nguồn chính thống: hạn mức WebSearch của lượt đã hết; thuvienphapluat.vn trả 403, chinhphu.vn trả 504. Theo hiểu biết trước đó (chưa kiểm chứng trong phiên): Điều 20 NĐ 13/2023 yêu cầu đồng ý của trẻ từ đủ 7 tuổi và cha mẹ/người giám hộ; Luật BVDLCN số 91/2025/QH15 có hiệu lực 01/01/2026 giữ nguyên tắc tương tự. Cần xác minh lại trước khi sửa bài."
+    },
+    {
+      "slug": "bao-ve-du-lieu-hoc-sinh-truoc-khi-hoi-ai",
+      "where": "quiz[2].explanation",
+      "quote": "Việc tắt lịch sử thay đổi cách công cụ lưu, nhưng dữ liệu vẫn được gửi tới máy chủ bên ngoài để xử lý.",
+      "claim": "Tắt lịch sử/trò chuyện tạm không ngăn dữ liệu được gửi tới và lưu tạm ở máy chủ nhà cung cấp.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {
+          "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
+          "trich": "OpenAI may keep a copy of a temporary chat for up to 30 days"
+        }
+      ],
+      "de_xuat": "Giữ nguyên. Nếu muốn nêu con số: với ChatGPT, Temporary Chat vẫn có thể được OpenAI giữ bản sao tới 30 ngày vì mục đích an toàn. Không cần thêm số vào bài vì hành vi các công cụ thay đổi theo thời gian.",
+      "ghi_chu": "Chỉ xác minh được ChatGPT (trang trợ giúp chính thức). Chưa xác minh các công cụ khác do hết hạn mức tìm kiếm."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "mini-project-bang-tien-do-va-rui-ro-mot-trang",
+    "where": "practicePrompt.options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép tính ghi trong phương án nhiễu tự sai: (26 + 9) ÷ 40 = 87,5%, không phải 85%. Chính explanation cũng nói 'cộng vào thì ra 87,5%, không phải 85%', nên đây là lỗi soạn bài được vá bằng một câu giải thích chứ không phải một sai lầm thật của người học (luật 3). Nhưng đáp án được key là 65% (= 26 ÷ 40), vẫn đúng, nên không người học nào bị chấm sai. Mức Critical là thổi phồng; lỗi có thật, mức Medium.",
+    "bang_chung": "python3: (26+9)/40 = 0.875; 26/40 = 0.65. correct = 0 -> '65% (= 26 ÷ 40)'. Explanation: 'cộng vào thì ra 87,5%, không phải 85%'."
+  },
+  {
+    "slug": "email-gui-nhieu-ben-moi-ben-mot-nhu-cau",
+    "where": "sections[9].nodes.bad_date.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Nút s2 ghi bản kế toán là 'bàn giao 17/10' và bản khách là '12/10'. Hai ngày này cách nhau 5 ngày, và tiêu đề của chính scenario là 'tin trễ 5 ngày', trong khi bad_date lại viết 'ba ngày lệch'. Vậy bài tự mâu thuẫn, đúng ở kỹ năng đối chiếu ngày mà bài đang dạy. Đây chỉ là chữ trong một kết thúc xấu của scenario, không ảnh hưởng điểm hay đường đi, nên tôi hạ xuống Medium thay vì High.",
+    "bang_chung": "python3: date(2026,10,17) - date(2026,10,12) = 5 ngày. title: 'Chiều thứ Năm, tin trễ 5 ngày'; s2: 'Bản kế toán ghi bàn giao 17/10, bản khách ghi 12/10'."
+  }
+]

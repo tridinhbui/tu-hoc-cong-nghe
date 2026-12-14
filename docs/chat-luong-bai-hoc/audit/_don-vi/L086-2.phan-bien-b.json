@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-project-ke-hoach-mot-trang-cho-du-an-nho",
+    "where": "sections[5].responses[0].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Đã thử bác bỏ theo hai hướng và cả hai đều không đứng. (1) Có thể cãi rằng aiLab không nói ước lượng thô là 6 ngày, nên 11 ngày không nhất thiết sai. Nhưng chính responses[1] của cùng khối (chỉ có phạm vi, chưa hiệu chỉnh) ghi 'Ước lượng: 6 ngày', còn scenario s2 và quiz[2] đều chốt 6 × 1,5 = 9. Vậy bản 'tốt' đã hiệu chỉnh phải ra 9 ngày, không phải 11; muốn ra 11 thì ước lượng thô phải là 7,33 ngày, con số không xuất hiện ở đâu trong bài. (2) Có thể cãi rằng luật 'dưới hai ngày' áp cho ước lượng sau hiệu chỉnh nên không áp được. Nhưng flow bước 2 tách việc dưới hai ngày TRƯỚC, rồi mới nhân hệ số. Chia ngược cho 1,5 thì hai việc phân loại vẫn là 2 và 3,33 ngày thô, tức không việc nào dưới hai ngày. Luật này cũng được dạy nhiều lần trong bài chia-viec-lon-thanh-viec-nho-co-nguoi-nhan. Thêm một mâu thuẫn phụ: mốc 'ngày 10 xong 300 tệp' cộng thêm 2 ngày rà là ngày 11–12, vượt hạn hai tuần (10 ngày làm việc). Mức High là hợp lý vì đây là đáp án mẫu được trình bày là đúng, và nó sai đúng ở hai kỹ năng bài đang ghép lại. Không nâng lên Critical vì aiLab không chấm điểm.",
+    "bang_chung": "1+3+5+2 = 11 ngày; 6×1,5 = 9 ≠ 11; 11÷1,5 = 7,33 ≠ 6 (responses[1] ghi 6). Ước lượng thô từng việc: 1÷1,5=0,67; 3÷1,5=2; 5÷1,5=3,33; 2÷1,5=1,33, nên hai việc không dưới hai ngày. sections[4].steps[1].detail: 'Nhờ AI tách việc dưới hai ngày, ước lượng từng việc rồi nhân với hệ số'. sections[8]: 'Bước 2 - Việc dưới hai ngày, ước lượng nhân hệ số cũ.'"
+  }
+]

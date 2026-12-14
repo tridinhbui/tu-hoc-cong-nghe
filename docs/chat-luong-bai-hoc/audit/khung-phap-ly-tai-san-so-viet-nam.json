@@ -1,0 +1,132 @@
+{
+  "slug": "khung-phap-ly-tai-san-so-viet-nam",
+  "id": 344,
+  "unit": "L031-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 1,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 48.75,
+  "critical": true,
+  "findings": [
+    {
+      "where": "subtitle",
+      "quote": "dữ liệu người dùng thì theo Nghị định 13",
+      "loai": "thoi-diem",
+      "vi_sao": "Từ 01/01/2026, Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực và Nghị định 356/2025/NĐ-CP hướng dẫn luật này thay thế Nghị định 13/2023/NĐ-CP. Bài dạy Nghị định 13 như khung hiện hành ở subtitle, diagram[2], keyTakeaways[2], sections[3].concepts[1].def và quiz[1].question - người học được chấm điểm trên một văn bản đã hết hiệu lực.",
+      "nguon": "https://english.luatvietnam.vn/legal-updates/new-features-of-decree-356-2025-compared-with-decree-13-2023-on-personal-data-protection-892-106712-article.html",
+      "de_xuat": "Thay mọi chỗ bằng Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15) và Nghị định 356/2025/NĐ-CP; nội dung về nghĩa vụ gắn với bên xử lý và quyền yêu cầu xoá vẫn giữ được, chỉ đổi căn cứ.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[2].def",
+      "quote": "Sở hữu, giao dịch, thuế, và tư cách của bên cung cấp dịch vụ. Đang hình thành",
+      "loai": "thoi-diem",
+      "vi_sao": "Ở 2026-11 các mục này không còn chỉ 'đang hình thành': Luật Công nghiệp công nghệ số 71/2025/QH15 (hiệu lực 01/01/2026) định nghĩa tài sản số, gồm tài sản ảo và tài sản mã hoá; Nghị quyết 05/2025/NQ-CP (hiệu lực 09/9/2025) mở thị trường thí điểm 5 năm với tổ chức cung cấp dịch vụ được cấp phép, giao dịch thanh toán bằng đồng Việt Nam, thuế áp như chứng khoán. Bài không nhắc văn bản nào trong số đó.",
+      "nguon": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Resolution-05-2025-NQ-CP-pilot-implementation-of-crypto-asset-market-676472.aspx",
+      "de_xuat": "Thêm một đoạn nêu hai văn bản này và hệ quả cho người viết phần mềm: vận hành sàn/dịch vụ tài sản mã hoá là hoạt động cần cấp phép; giữ khung 'ba vùng' nhưng cập nhật vùng thứ ba.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Ba việc kia đều là viết phần mềm và không có điều cấm trực tiếp, dù việc giữ khoá hộ người dùng kéo theo nghĩa vụ bảo mật rất nặng.",
+      "loai": "thoi-diem",
+      "vi_sao": "Giữ khoá hộ người dùng là lưu ký tài sản mã hoá - dưới khung thí điểm của Nghị quyết 05/2025/NQ-CP, cung cấp dịch vụ tài sản mã hoá được giới hạn cho tổ chức được cấp phép. Lời giải (và câu 'làm ví lưu khoá đều là viết phần mềm bình thường' ở explanation) có thể dẫn người học dựng ví giữ hộ mà tưởng không có ranh giới pháp lý. Chưa đối chiếu được điều khoản lưu ký cụ thể.",
+      "nguon": null,
+      "de_xuat": "Tách ví tự lưu ký (phần mềm) khỏi ví giữ hộ (dịch vụ có thể cần giấy phép); sửa lời giải câu này cho khớp sau khi tra điều khoản.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].steps[1].detail",
+      "quote": "Từ dấu vân tay không suy ngược ra họ tên.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chứng nhận chứa họ tên và số căn cước 12 chữ số - dữ liệu ít entropy, nên mã băm không có salt dò ngược được bằng cách thử, và ai giữ một bản chứng nhận vẫn đối chiếu được với mã băm trên chuỗi. Mã băm của dữ liệu cá nhân nhìn chung vẫn là dữ liệu đã giả danh hoá, chưa phải ẩn danh. Câu 'mã băm còn lại trên chuỗi không còn nghĩa với ai' (scenario xoa-ok, flow bước cuối) vì thế dẫn tới thiết kế sai.",
+      "nguon": null,
+      "de_xuat": "Dạy cam kết có salt ngẫu nhiên: lưu salt cùng bản gốc ngoài chuỗi, xoá cả hai khi có yêu cầu xoá; nói rõ đây là giảm rủi ro chứ không phải ẩn danh tuyệt đối.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Không có bản vá kỹ thuật nào hoà giải hai điều đó, nên cách duy nhất là đừng đặt dữ liệu cá nhân lên chuỗi ngay từ đầu.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu tuyệt đối này đứng cạnh việc chính bài đề xuất một giải pháp kỹ thuật (băm, giữ bản gốc ngoài chuỗi) và gắn kết xấu cho phương án mã hoá, trong khi mã hoá rồi huỷ khoá (crypto-shredding) là kỹ thuật được dùng thật cho đúng bài toán này. Người học nhận hai thông điệp lệch nhau.",
+      "nguon": null,
+      "de_xuat": "Viết lại: không thể xoá thứ đã lên chuỗi, nên thiết kế để thứ lên chuỗi tự mất nghĩa khi xoá bản ngoài chuỗi (salt hoặc khoá bị huỷ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Một sàn giao dịch trong nước cho người dùng nạp tiền đồng rồi mua tài sản số nằm ở một vùng pháp lý",
+      "loai": "su-pham",
+      "vi_sao": "'một vùng pháp lý' không nói vùng nào; ở 2026-11 đó chính là hoạt động chỉ tổ chức được cấp phép theo khung thí điểm mới được làm. Ví dụ không tên, không văn bản, không giúp người học quyết định gì.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ vùng: sàn trong nước phải được cấp phép theo khung thí điểm; luồng nhận tài sản số thay tiền hàng là luồng thanh toán bị cấm.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Chưa có quy định KHÔNG đồng nghĩa với được bảo vệ - nó nghĩa là ít cơ chế xử lý hơn",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý xuất hiện ở explanation, keyTakeaways[3], summary.commonMistake và quiz[2] gần như cùng câu; đồng thời ý này dựa trên tiền đề 'chưa có quy định' đã cũ.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở một chỗ, các trường khác thêm góc nhìn mới (vd. quy định đổi sau khi đã dựng xong).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Hai câu hỏi rất khác nhau",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; conceptTable, callout, scenario, flow nối nhau không có mệnh đề dẫn, đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho phần dữ liệu cá nhân ('Quyền được xoá gặp sổ không xoá được') và phần khung đang thay đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].concepts[0].en",
+      "quote": "Settled",
+      "loai": "bien-tap",
+      "vi_sao": "Các nhãn tiếng Anh 'Settled / Regulated / Emerging' là nhãn tự đặt, không phải thuật ngữ pháp lý phổ biến, đặt vào cột 'en' như thể là từ gốc.",
+      "nguon": null,
+      "de_xuat": "Bỏ cột en hoặc dùng mô tả, không trình bày như thuật ngữ.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "pháp luật Việt Nam không công nhận tài sản số là phương tiện thanh toán hợp pháp, và việc phát hành hay sử dụng chúng để thanh toán bị cấm — điều cấm thanh toán hiện nằm ở văn bản nào (Nghị định 52/2024? Nghị định xử phạt về tài sản mã hoá 2026?), và 'phát hành' còn bị cấm không khi Nghị quyết 05/2025/NQ-CP cho chào bán, phát hành tài sản mã hoá trong thí điểm?",
+    "làm ví lưu khoá đều là viết phần mềm bình thường — lưu ký tài sản mã hoá có thuộc dịch vụ chỉ tổ chức được cấp phép theo Nghị quyết 05/2025/NQ-CP mới được cung cấp không?",
+    "Sở hữu, giao dịch, thuế, và tư cách của bên cung cấp dịch vụ. Đang hình thành — đối chiếu Luật Công nghiệp công nghệ số 71/2025/QH15, Nghị quyết 05/2025/NQ-CP và chính sách thuế hiện hành ở 2026-11.",
+    "Dữ liệu cá nhân theo Nghị định 13. — xác nhận điều khoản hiệu lực của Luật 91/2025/QH15 và Nghị định 356/2025/NĐ-CP để trích đúng khi sửa."
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "du-lieu-ca-nhan-va-toi-thieu-hoa",
+      "noi_dung": "Bài kia viết Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026 và Nghị định 13 là khung 'trước đó'; bài này vẫn dạy Nghị định 13 là khung áp dụng."
+    }
+  ],
+  "diem_manh": "Khung 'hai câu hỏi' (viết phần mềm khác cho thanh toán) và xung đột quyền xoá với sổ không xoá được được dạy cụ thể qua scenario và flow.",
+  "giong_van": "Rõ, câu ngắn, giọng tư vấn thực tế; một heading duy nhất và vài ý lặp nguyên câu giữa explanation, keyTakeaways và summary."
+}

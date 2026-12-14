@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "capstone-bo-ho-so-dung-ai-co-trach-nhiem-cho-mot-phong",
+    "where": "sections[8].nodes.s2.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi thử bác bỏ theo hai hướng: (1) biết đâu nhật ký trong chính bài capstone có thêm cột dữ liệu; (2) các nhánh của scenario là những thế giới khác nhau, nên việc nhánh bad_guess lộ ra danh sách khách không bác được nhánh good. Hướng (1) thất bại: chính bài capstone (sections[5], phần trả lời của aiLab) tóm nhật ký là 'ghi việc, công cụ, người duyệt'. Bài 16 thì dạy rõ là chỉ ghi ba cột và còn dặn KHÔNG ghi nội dung hay dữ liệu vào nhật ký. Nên theo thiết kế của chặng, nhật ký không thể trả lời câu sếp hỏi 'dữ liệu nào đã vào'. Một dòng 'soạn thư nháp' không loại trừ được việc đã dán dữ liệu khách. Hướng (2) chỉ gỡ được chỗ mâu thuẫn trong cốt truyện. Nó không gỡ được lỗi sư phạm: nhánh 'đúng' thưởng cho việc suy ra 'chưa có dữ liệu khách' từ một nguồn không ghi dữ liệu. Nhánh này còn trái với quiz câu 6 của chính bài, nơi cách đúng cho đúng tình huống công cụ thứ tư là 'Hỏi người đã dùng'. Lời buộc đúng về bản chất. Tôi hạ xuống Medium vì: đây là một scenario luyện tập chứ không phải câu quiz chấm điểm; vế còn lại của phương án đúng (đề nghị xin duyệt hoặc ngừng) vẫn đúng; và phép so 'dựa vào bản ghi' với 'đoán dù chưa kiểm' vẫn dạy được một phần ý đúng.",
+    "bang_chung": "lessons-data/capstone-...json sections[5].responses[0]: '4. Nhật ký: ghi việc, công cụ, người duyệt.' | nhat-ky-dung-ai-ghi-ngan-de-truy-lai-khong-de-canh-sat.json sections[7] callout: 'Nhật ký ghi tên việc, không ghi nội dung' và sections[9]: 'Tạo bảng ba cột: Việc gì, Công cụ nào, Ai duyệt' | capstone quiz[5] correct=0: 'Hỏi người đã dùng, rồi đề nghị thêm vào danh sách hoặc ngừng dùng' | scenario s2: sếp hỏi 'dữ liệu nào đã vào?' và nhánh good đáp 'chưa có dữ liệu khách' 'theo nhật ký'."
+  }
+]

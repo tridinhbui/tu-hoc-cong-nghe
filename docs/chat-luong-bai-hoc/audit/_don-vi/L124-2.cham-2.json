@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "mini-du-an-tu-dong-cam-on-khach-moi",
+    "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+    "total": 66.25,
+    "critical": false,
+    "ly_do_chinh": "Đúng và gắn việc thật (không có mã để chạy), nhưng phép kiểm 'số biểu mẫu = số email' được dạy là đủ để tin luồng đúng mà không nêu giới hạn (gửi nhầm địa chỉ hợp lệ, trùng bù thiếu vẫn khớp số - chính nút 'live' của scenario là ca đếm không bắt được); thân bài chỉ một heading, cơ chế chỉ nêu, phần lớn ý lặp giữa lead/closing/keyTakeaways/summary."
+  }
+]

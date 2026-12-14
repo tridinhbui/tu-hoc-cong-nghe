@@ -1,0 +1,140 @@
+{
+  "slug": "chi-so-phi-chuc-nang-la-gi",
+  "id": 1229,
+  "unit": "L042-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 62.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[5].text",
+      "quote": "họ là những người dùng nhiều nhất, vì họ có nhiều dữ liệu nhất",
+      "loai": "ky-thuat",
+      "vi_sao": "Quá đơn giản hoá dạy như quy luật: độ trễ đuôi còn đến từ hàng đợi, dọn rác bộ nhớ (GC), cache lạnh, tranh chấp tài nguyên dùng chung, mạng yếu - không chỉ người dùng nặng. Người học sẽ chẩn đoán sai đuôi chậm.",
+      "nguon": null,
+      "de_xuat": "Viết 'thường gồm cả những người dùng nặng nhất' và nêu vài nguyên nhân khác của đuôi.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Vì trung bình che nhóm người dùng có nhiều dữ liệu nhất",
+      "loai": "quiz",
+      "vi_sao": "Đáp án được khoá là phiên bản thu hẹp, một phần sai, của lý do thật (phân bố độ trễ lệch đuôi nên trung bình không mô tả trải nghiệm của ai và che phần đuôi bất kể đuôi là ai). Lời giải 'Đuôi chậm hầu như luôn là người dùng nặng' khẳng định quá mức.",
+      "nguon": null,
+      "de_xuat": "Khoá vào 'Vì trung bình che phần đuôi chờ lâu, dù nó chiếm một phần mười người dùng'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Ba khả năng kia đều là lỗi chức năng và bộ kiểm thử có thể bắt được.",
+      "loai": "quiz",
+      "vi_sao": "Lập luận sai: đặc tả mô tả sai nhu cầu và giao diện khó hiểu đều không phải thứ bộ kiểm thử bắt được (kiểm thử kiểm theo đặc tả). Đứng riêng, hai nhiễu này cũng là nguyên nhân hợp lý của tỷ lệ bỏ giữa chừng tăng gấp ba - nhiễu cũng đúng.",
+      "nguon": null,
+      "de_xuat": "Thêm bối cảnh vào câu hỏi (kiểm thử chạy trên máy lập trình viên, giao diện không đổi) và sửa lời giải.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].starter",
+      "quote": "do_tre = [300] * 18 + [2000, 2000]",
+      "loai": "ma",
+      "vi_sao": "Với dữ liệu này p95 trùng giá trị lớn nhất, nên 'p95 = max(do_tre)' cũng in đúng expectedOutput mà không cần hiểu hạng phân vị.",
+      "nguon": null,
+      "de_xuat": "Dùng dữ liệu mà p95 khác max (ví dụ thêm một lượt 5000 ms ở đuôi, n=40).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].items[0]",
+      "quote": "Hiệu quả tài nguyên: một đơn vị việc làm được tốn bao nhiêu tiền hạ tầng và bao nhiêu điện",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài giới thiệu yêu cầu phi chức năng mà ba nhóm 'đáng theo dõi nhất' bỏ hẳn bảo mật và độ tin cậy/khả dụng - hai nhóm lớn trong mọi bộ phân loại chuẩn (ví dụ ISO/IEC 25010).",
+      "nguon": null,
+      "de_xuat": "Nói rõ đây là ba nhóm bài chọn, và nhắc bảo mật, khả dụng là nhóm riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[1]",
+      "quote": "Một yêu cầu phi chức năng không có số và không có ngưỡng thì không tồn tại.",
+      "loai": "bien-tap",
+      "vi_sao": "closing lặp keyTakeaways[0] và [2] gần nguyên văn; ý 'đặc tả thiếu chứ không phải tính năng đạt' xuất hiện ở explanation câu mở đầu và quiz[4].",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn mới.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Vì sao độ trễ nên đo bằng phân vị thay vì trung bình?",
+      "loai": "quiz",
+      "vi_sao": "Bài có exercise Python nhưng không câu quiz nào đọc mã/dự đoán đầu ra (ví dụ p95 của một danh sách cho sẵn).",
+      "nguon": null,
+      "de_xuat": "Thêm câu dự đoán p95 cho một danh sách 20 phần tử.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:sections[11].lines[0]",
+      "quote": "Works correctly and works at all are two different questions",
+      "loai": "ban-dich",
+      "vi_sao": "'works at all' nghĩa là 'chạy được chút nào' - tính năng tám giây vẫn 'works at all'; bản dịch đảo nghĩa ý 'dùng được'. Lặp ở en:keyTakeaways[0] và en:explanation.",
+      "nguon": null,
+      "de_xuat": "Dịch là 'Working correctly and being usable are two different questions'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Không ai viết phiếu công việc tên là hệ thống phải khôi phục được trong mười lăm phút",
+      "loai": "bien-tap",
+      "vi_sao": "'phiếu công việc' là thuật ngữ tự dịch cho ticket, không kèm từ gốc ở lần đầu; quiz[0] cũng dùng 'đệm' cho cache.",
+      "nguon": null,
+      "de_xuat": "Viết 'phiếu công việc (ticket)' ở lần đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[8] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "In p95 470 ms, 'Đạt' - trượt như mong đợi."
+    },
+    {
+      "where": "sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "470 / 2000 / Trượt, khớp; hạng (95*20+99)//100 = 19."
+    },
+    {
+      "where": "en:sections[8] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "Bản EN in Mean/p95/Fail, khớp expectedOutput EN; starter EN trượt."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Sau khi phát hành, tỷ lệ người dùng bỏ giữa chừng ở màn hình ấy tăng gấp ba. - tình huống kể như thật, không có nguồn; cần xác nhận hoặc ghi là minh hoạ."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ 90% chờ 300 ms / 10% chờ 7 giây cùng bài tập p95 cho người học thấy tận mắt trung bình che đuôi như thế nào.",
+  "giong_van": "Câu ngắn, rõ, ví von quán ăn hợp; chỉ có hai heading và vài thuật ngữ tự dịch không kèm từ gốc."
+}

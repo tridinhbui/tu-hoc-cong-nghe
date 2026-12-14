@@ -1,0 +1,129 @@
+{
+  "slug": "soat-bai-quang-ba-co-noi-qua",
+  "id": 2096,
+  "unit": "L091-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "ai đọc cũng biết đó là lời khen cho vui",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu này tự làm nhẹ đúng điều bài muốn gạch: nếu ai cũng coi 'nhất' là lời khen cho vui thì không có lý do phải gạch. Rủi ro thật lớn hơn: Luật Quảng cáo 2012 (Điều 8) cấm dùng 'nhất', 'số một', 'tốt nhất' khi không có tài liệu hợp pháp chứng minh, nên đây không chỉ là chuyện khách hỏi lại.",
+      "nguon": null,
+      "de_xuat": "Bỏ vế 'lời khen cho vui'; thêm một câu trong thân bài (callout hoặc paragraph sau heading) nói rằng từ 'nhất/số một' không có căn cứ là loại quảng cáo bị cấm, không chỉ bị khách bắt bẻ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2]",
+      "quote": "Vì sao AI hay viết lố",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; mọi thứ sau đó (flow, list, comparison, callout, aiLab, scenario) nằm dưới một nhãn duy nhất, nên đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước flow (vd. 'Một câu hỏi lọc được bốn loại câu lố') và trước comparison (vd. 'Thay lời khen bằng việc quán làm vẫn hấp dẫn').",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5]",
+      "quote": "Gạch: mọi con số 'bao nhiêu % khách' không có nguồn.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list đứng liền khối comparison (sections[6]) không có paragraph nối - hai khối liệt kê liền nhau (chuẩn mục 2 luật 1); list cũng lặp lại gần nguyên các hàng của bảng feynman và các bước flow.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph giữa list và comparison nói vì sao bản bên phải vẫn bán được hàng, hoặc gộp list vào flow.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Câu nào khách hỏi 'căn cứ đâu?' mà bạn không trả lời được thì gạch.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một câu 'căn cứ đâu? ... thì gạch' xuất hiện gần nguyên văn ở explanation, feynman.oneLiner, keyTakeaways[0], summary.formula và closing[0] - lặp ý giữa sáu trường (chuẩn mục 2 luật 3).",
+      "nguon": null,
+      "de_xuat": "Viết lại closing[0] thành một góc nhìn mới, vd. hệ quả: câu lố hại nhất không phải câu sai rõ mà câu nằm giữa hai câu thật.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[1]",
+      "quote": "Món được yêu thích nhất quán tháng qua",
+      "loai": "quiz",
+      "vi_sao": "Lời giải bác phương án này bằng lý do 'cần số liệu bán hàng' - tức là quán có sổ bán hàng thì câu này kiểm được, gần với định nghĩa 'dữ kiện giữ lại được' của chính bài. Lý do chắc hơn có sẵn trong bài: bún chả là món mới bán từ thứ Sáu nên không thể 'được yêu thích nhất tháng qua', và 'yêu thích' khác 'bán chạy'.",
+      "nguon": null,
+      "de_xuat": "Sửa lời giải: nêu món mới chưa có tháng nào để so, và 'yêu thích' là cảm nhận chứ không phải số bán.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "Quán không có số liệu như vậy, đây là con số AI bịa",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi không cho biết quán có theo dõi khách quay lại hay không (dữ kiện này chỉ nằm trong aiLab), nên đáp án dựa vào giả định người học phải tự đoán.",
+      "nguon": null,
+      "de_xuat": "Thêm vào câu hỏi 'quán chưa từng đếm khách quay lại'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7]",
+      "quote": "bộ phận pháp chế, kế toán trưởng của quán",
+      "loai": "bien-tap",
+      "vi_sao": "Quán bún chả nhỏ hiếm khi có bộ phận pháp chế hay kế toán trưởng, và kế toán trưởng không phải người xác nhận được khẳng định sức khoẻ hay dị ứng; câu nghe như chép khuôn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'hỏi bếp về nguyên liệu, hỏi chuyên gia dinh dưỡng nếu muốn nói về sức khoẻ'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Bản đầu chỉ nói việc quán làm",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí ('Bản đầu', 'Bản hai'...). practicePrompt không bị đảo nên hiện vẫn đúng, nhưng dễ vỡ nếu ai sắp lại phương án.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án bằng nội dung ('Bản nướng than, công thức riêng...').",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Nghĩ tới việc khách chỉ vào tờ menu",
+      "loai": "su-pham",
+      "vi_sao": "Khối feynman chứa bảng phân loại bốn kiểu câu - phần cơ chế chính của bài - nhưng feynman hiển thị trong mục gập 'Học sâu hơn' ở cuối, nên phần lớn người học không thấy bảng này.",
+      "nguon": null,
+      "de_xuat": "Đưa bảng phân loại vào thân bài dưới dạng conceptTable sau paragraph đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "Bài không nêu điều luật, nhưng callout 'quy định pháp lý' ngụ ý có - cần tra: Luật Quảng cáo (bản sửa đổi 2025 có hiệu lực 2026) còn giữ quy định cấm dùng 'nhất', 'số một' khi không có tài liệu chứng minh, và quy định về quảng cáo thực phẩm có công dụng sức khoẻ, không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "mini-du-an-lich-dang-bai-hai-tuan-cho-quan",
+      "noi_dung": "Cùng kịch bản bún chả 55.000 đồng bán từ thứ Sáu: bài này cho giờ mở cửa 'từ mười giờ sáng' là dữ kiện kiểm được, bài kia đưa bản AI mẫu 'tốt' ghi 'Sáng thứ Bảy quán mở từ 7 giờ'."
+    }
+  ],
+  "diem_manh": "Phép thử 'căn cứ đâu?' gọn, áp được ngay, và aiLab spotError cùng scenario cô chủ quán là tình huống thật người học sẽ gặp.",
+  "giong_van": "Câu ngắn, giọng nói chuyện tự nhiên với chủ quán, nhưng cùng một câu 'căn cứ đâu?' lặp ở quá nhiều trường và chỉ có một heading."
+}

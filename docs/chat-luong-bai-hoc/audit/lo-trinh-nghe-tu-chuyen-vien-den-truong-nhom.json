@@ -1,0 +1,128 @@
+{
+  "slug": "lo-trinh-nghe-tu-chuyen-vien-den-truong-nhom",
+  "id": 1484,
+  "unit": "L064-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].question",
+      "quote": "Vì sao hồ sơ nghề nghiệp nên thể hiện được quan điểm chứ không chỉ liệt kê kỹ năng?",
+      "loai": "su-pham",
+      "vi_sao": "Phụ đề hứa dạy \"cách xây hồ sơ nghề nghiệp\" và quiz hỏi vì sao hồ sơ nên thể hiện quan điểm, nhưng không khối nào trong sections nói về hồ sơ; ý này chỉ có ở application và keyTakeaways. Người học trả lời câu này bằng suy đoán chứ không bằng điều thân bài đã dạy.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối comparison hoặc làm giàu callout để dạy luận điểm hồ sơ: kỹ năng liệt kê là điều kiện cần ai cũng có, nhật ký quyết định có theo dõi hệ quả mới là bằng chứng phán đoán; hoặc chèn sau khối thực hành cuối.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Ba bài trước là kỹ năng cụ thể. Bài này lùi lại nhìn toàn cảnh",
+      "loai": "su-pham",
+      "vi_sao": "Bài không có heading nào và không có paragraph nào: lead → conceptTable → callout → comparison → scenario → flow → closing. Khối comparison chuyên sâu/quản lý đứng rời, không đoạn nào nối nó với bậc thang ba tiêu chí (ví dụ hướng chuyên sâu cấp cao cũng là bậc quyết định). Cơ chế vì sao tiêu chí đổi theo cấp (phạm vi tăng, việc mơ hồ hơn, đòn bẩy lên nhiều người) chỉ được nêu chứ không giải thích.",
+      "nguon": null,
+      "de_xuat": "Dùng heading mệnh đề và đổi comparison thành paragraph nối hai hướng nghề với ba bậc; giải thích vì sao tổ chức chuyển tiêu chí từ thực thi sang phán đoán khi phạm vi việc lớn dần.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "Bước chuyển khó nhất trong nghề kỹ sư là gì?",
+      "loai": "quiz",
+      "vi_sao": "Câu này hỏi lại gần nguyên câu mở đầu (\"Khác biệt lớn nhất giữa công việc của một kỹ sư và người ra quyết định\") với cùng đáp án \"Từ tạo ra lời giải sang chịu trách nhiệm\". Ngoài ra \"khó nhất\" là nhận định chủ quan: nhiễu \"Từ vị trí kỹ sư sang vị trí quản lý một nhóm kỹ thuật\" là quan điểm phổ biến trong ngành mà người hiểu bài vẫn có thể bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Thay bằng câu tình huống/chẩn đoán (ví dụ một kỹ sư xin thêm một vòng thử nghiệm khi hạn chót đã tới — đây là hành vi của bậc nào), và đổi nhiễu quản lý thành một sai lầm rõ ràng hơn.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Vì các kỹ năng kỹ thuật đều có thể kiểm tra trực tiếp trong vòng phỏng vấn",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tiếng Việt kết bằng \"phần không kiểm tra được bằng bài thi\", tức tự thừa nhận kỹ năng kỹ thuật kiểm tra được — gần với tiền đề của nhiễu này. Lời giải không nói vì sao nhiễu sai, nên ranh giới với đáp án mờ.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation một câu nói vì sao lý do này không đủ (phỏng vấn đo kỹ thuật nhưng không tạo ra được bằng chứng phán đoán qua thời gian), như bản EN đã làm.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Kỹ năng quan trọng nhất ở hai năm đầu nghề là gì?",
+      "loai": "quiz",
+      "vi_sao": "Ba trong năm câu (quiz[0], quiz[1], quiz[4]) là nhớ lại khung ba bậc của bài, không phải áp dụng; ở quiz[2], quiz[3], quiz[4] đáp án đúng là phương án dài nhất duy nhất (90/82, 81/74, 69/68 ký tự) — 3/5, trên mức may rủi. Lời giải quiz[3] không nói vì sao thu nhập hay mức cạnh tranh là tiêu chí sai.",
+      "nguon": null,
+      "de_xuat": "Đổi quiz[0]/quiz[1] thành câu tình huống (đọc một nhận xét đánh giá rồi xác định bậc); kéo dài nhiễu ở quiz[2]–[4] bằng chính sai lầm, không cắt đáp án; bổ sung lời giải cho nhiễu như bản EN.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].concepts[0].def",
+      "quote": "Không được phép sai số.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối và trái với thực tế nghề (lỗi ở cấp đầu là bình thường; điều được kỳ vọng là độ tin cậy và học từ lỗi). Cùng khối gói mốc \"Hai đến ba năm đầu\" như quy luật chung mà không báo trước rằng thang cấp bậc khác nhau giữa các công ty.",
+      "nguon": null,
+      "de_xuat": "Viết lại thành \"Lỗi lọt ra ngoài là thứ bị trừ điểm nhiều nhất\" và thêm một câu rằng mốc năm chỉ là trung bình, mỗi tổ chức có thang riêng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.company",
+      "quote": "Bước hụt ở năm thứ ba",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ thực tế là một \"mô thức lặp lại trong ngành\" chung chung, không có tình huống hay tổ chức cụ thể, và lặp lại đúng nội dung của conceptTable, practicePrompt và scenario. Ý \"tiêu chí đã đổi\" xuất hiện ở whyItMatters, lead, callout, realWorldExample, keyTakeaways và summary.commonMistake gần như cùng câu.",
+      "nguon": null,
+      "de_xuat": "Dùng một ví dụ cụ thể có chi tiết (một bản nhận xét đánh giá thật được dịch thành việc làm, hoặc một bản career ladder công khai), và viết lại các trường sau để mỗi trường thêm một góc nhìn.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].concepts[2].en",
+      "quote": "Ownership",
+      "loai": "bien-tap",
+      "vi_sao": "Nhãn tiếng Việt là \"Quyết định\" nhưng thuật ngữ Anh đi kèm là \"Ownership\" (sở hữu/chịu trách nhiệm), không phải \"Decision\"; slug \"tu-chuyen-vien-den-truong-nhom\" cũng không khớp tiêu đề \"từ kỹ sư đến người ra quyết định\".",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn Việt thành \"Chịu trách nhiệm quyết định\" để khớp \"Ownership\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "en:quiz[0].explanation",
+      "quote": "Client relationships and architectural decisions are real skills, but they are graded later",
+      "loai": "ban-dich",
+      "vi_sao": "Lời giải EN của quiz[0]–quiz[3] có thêm câu giải thích vì sao nhiễu sai mà bản Việt không có; nội dung hai bản lệch nhau. Khoá đáp án EN đúng ở mọi câu (đã đối chiếu từng vị trí correct).",
+      "nguon": null,
+      "de_xuat": "Đưa các câu giải thích nhiễu của bản EN về bản Việt để hai bản khớp và bản Việt cũng dạy qua lời giải.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "lib/lessons-data/lo-trinh-nghe-tu-chuyen-vien-den-truong-nhom.json",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise hay mã trong câu hỏi; chỉ kiểm JSON hợp lệ bằng python3 -m json.tool và đo độ dài phương án."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Khối scenario và flow biến nhận xét mơ hồ \"cần chủ động hơn\" thành các bước làm được, có nhánh sai hợp lý và kết thúc tốt gắn đúng tiêu chí của bậc phán đoán.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng người đi trước nói với đồng nghiệp; nhưng bài không có heading nên đọc như một chuỗi khối chứ không như một lập luận, và ý \"tiêu chí đã đổi\" bị nhắc lại ở gần như mọi trường."
+}

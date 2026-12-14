@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "luc-nao-khong-nen-rut-dien-thoai-ra-hoi-ai",
+    "where": "quiz[3].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Câu hỏi là 'nên làm gì TRƯỚC KHI hỏi AI' về tài liệu có giá của khách. 'Hỏi IT xem công cụ nào được dùng' không mâu thuẫn với đáp án khoá (index 2) mà chính là cách để biết công cụ nào 'đã được duyệt' - hai phương án bổ sung cho nhau, không loại trừ. Chính bài này ở sections[8] dạy 'Bước 3 - Biết rõ công cụ nào công ty cho phép dùng với dữ liệu khách'. Bài 14 cùng chặng (dien-thoai-ca-nhan-va-tai-khoan-cong-ty-tach-nhu-the-nao) khoá đúng đúng hành động này: quiz[2] 'Hỏi phòng công nghệ thông tin hoặc quản lý và ghi lại câu trả lời' (correct: 3) và openingOptions[0] 'Hỏi công ty có cho dùng ứng dụng này không...' (correctOption: 0). Lời giải của quiz[3] chỉ bác hai phương án 'xoá tên' và 'dán toàn bộ', không nói một chữ nào vì sao hỏi IT là sai. Người hiểu bài chọn B bị chấm sai - vi phạm quy tắc 5 của AGENTS.md (không mâu thuẫn đáp án đúng của bài khác). Không thể bác bỏ: cách đọc duy nhất làm B sai là 'hỏi IT chưa đủ, vẫn có thể dán', nhưng đáp án C cũng chỉ là một lời cấm và không loại trừ việc hỏi IT. Không cần nguồn ngoài; mâu thuẫn nằm trong chính repo.",
+    "bang_chung": "lib/lessons-data/luc-nao-khong-nen-rut-dien-thoai-ra-hoi-ai.json quiz[3].correct=2; sections[8].items[2]='Bước 3 - Biết rõ công cụ nào công ty cho phép dùng với dữ liệu khách.'; lib/lessons-data/dien-thoai-ca-nhan-va-tai-khoan-cong-ty-tach-nhu-the-nao.json quiz[2] 'Công ty chưa có quy định về ứng dụng AI. Bạn nên làm gì trước khi dùng nó cho chứng từ?' correct=3 -> 'Hỏi phòng công nghệ thông tin hoặc quản lý và ghi lại câu trả lời'; explanation quiz[3] chỉ bàn 'bỏ tên' và 'có lưu hay không', không nhắc IT."
+  }
+]

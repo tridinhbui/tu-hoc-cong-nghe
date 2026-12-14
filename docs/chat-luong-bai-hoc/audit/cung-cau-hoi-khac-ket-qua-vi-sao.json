@@ -1,0 +1,124 @@
+{
+  "slug": "cung-cau-hoi-khac-ket-qua-vi-sao",
+  "id": 2242,
+  "unit": "L106-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 2
+  },
+  "total": 68.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[8].task",
+      "quote": "Công cụ tóm tắt lần thứ tư ra bản dưới đây.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba khối kể ba phiên bản khác nhau của cùng câu chuyện chị Thu: realWorldExample nói lần thứ tư ghi 14 ngày; aiLab nói bản lần thứ tư là bản ghi 12 ngày kèm câu cộng dồn 5 ngày; scenario s2 lại nói câu \"cộng dồn\" nằm ở bản đầu. Người học theo dõi mạch sẽ bị rối đúng ở chỗ bài muốn rèn đối chiếu chi tiết.",
+      "nguon": null,
+      "de_xuat": "Thống nhất: bản thứ tư ghi 14 ngày; câu cộng dồn nằm ở một bản cụ thể và cả ba khối gọi đúng bản đó.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[2]",
+      "quote": "Hỏi thêm cho nhiều bản hơn, không cho thêm bằng chứng.",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn với chính phương pháp của bài: hai lần hỏi lệch nhau (12 và 14 ngày) chính là bằng chứng mô hình đang không chắc, và bài dùng nó làm tín hiệu để mở tài liệu gốc. Điều đúng là trùng nhau không chứng minh đúng, còn lệch nhau là cảnh báo có giá trị; quiz[4].explanation lặp lại khẳng định quá mạnh này.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Hỏi thêm không làm câu trả lời đúng hơn; các lần lệch nhau báo chỗ cần kiểm, các lần trùng nhau chưa chứng minh gì.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nó chọn có phần ngẫu nhiên trong số đó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cơ chế chỉ giải thích vì sao câu chữ khác, không nối sang luận điểm chính của bài: con số cũng là chữ được chọn theo cùng cách, nên khi mô hình không chắc, xác suất chia cho 12 và 14 và số liệu đổi giữa các lần. Thiếu bước này, câu \"đó là chỗ công cụ đang đoán\" chỉ được nêu chứ không được giải thích.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph: khi mô hình \"biết\" chắc, gần như mọi lần chọn cùng một số; khi không chắc, xác suất chia đều và số đổi — vì vậy số lệch là dấu hiệu đoán, còn số trùng chưa chắc đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Nó cũng không học từ lần hỏi trước để nhớ ý bạn theo nghĩa nâng cấp bản thân.",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu mở đầu nói \"Hỏi lại lần hai\" mà không nói cuộc trò chuyện mới. Trong cùng cuộc trò chuyện, lần hỏi sau đọc được câu trả lời trước và thường cố ý diễn đạt khác; nhiều công cụ còn có bộ nhớ dài hạn. Đây là một nguồn khác biệt thật mà bài bỏ qua, khiến nhiễu \"lần hai đã học được ý bạn\" đúng một phần.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ \"hỏi lại ở cuộc trò chuyện mới\" trong câu hỏi, và thêm một câu trong thân bài về ảnh hưởng của lịch sử trò chuyện/bộ nhớ.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Không phải mỗi lần một phiên bản",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiều ứng dụng AI tiêu dùng hiện tự định tuyến yêu cầu sang các mô hình khác nhau (chế độ tự động) và cập nhật mô hình mà không báo, nên \"khác phiên bản\" là một nguồn biến thiên có thật; lời giải phủ nhận tuyệt đối. Phương án nhiễu vẫn sai ở chữ \"mỗi lần chạy\", nhưng lời giải nên giới hạn lại.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Phiên bản mô hình có thể đổi theo thời gian, nhưng hai lần hỏi cách nhau vài phút khác nhau chủ yếu vì cách chọn chữ.\"",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].explanation",
+      "quote": "Hai bản cùng đúng dữ kiện đều dùng được.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi chỉ nói hai bản cùng ghi 30/10, chưa nói đã đối chiếu nguồn; lời giải gọi là \"đúng dữ kiện\", mâu thuẫn với callout của bài (\"công cụ có thể lặp lại cùng một điều đoán nhiều lần\") và kết thúc bad_vote.",
+      "nguon": null,
+      "de_xuat": "Viết: \"Hai bản nhất quán thì chọn bản hợp giọng, rồi vẫn đối chiếu 30/10 với nguồn trước khi gửi.\"",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].series[0].expr",
+      "quote": "1 + (x - 1) * fresh / 100",
+      "loai": "su-pham",
+      "vi_sao": "Chart là một đường thẳng do chính giả định tạo ra; nó không cho thấy cơ chế bài dạy (phân bố xác suất của chữ tiếp theo, vì sao số có thể đổi). Khối hình duy nhất người học thấy ngoài flow, còn feynman nằm trong mục gập.",
+      "nguon": null,
+      "de_xuat": "Thay bằng hình cho thấy xác suất chữ tiếp theo, vd. \"12\" 80% / \"14\" 15% / khác 5%, và kéo thanh trượt độ chắc chắn để thấy tần suất số đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].intro",
+      "quote": "Nhờ một đầu bếp nấu cùng món canh hai lần",
+      "loai": "su-pham",
+      "vi_sao": "Trực giác chính nằm trong feynman nên bị gập vào \"Học sâu hơn\"; subtitle lại nói \"hai đầu bếp\" trong khi feynman nói một đầu bếp nấu hai lần — hai hình ảnh khác nhau cho hai ý khác nhau (khác công cụ và khác lần chạy).",
+      "nguon": null,
+      "de_xuat": "Đưa hình ảnh \"một đầu bếp nấu hai lần\" vào lead và sửa subtitle cho khớp.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart.series[0].expr",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính tay tại x=1 và x=10 với fresh=10 và 100: 1; 1,9; 1; 10 — không NaN/Infinity ở hai đầu thanh trượt. Bài không có khối code/exercise."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Công cụ đang tự cập nhật liên tục nên mỗi lần chạy là một phiên bản khác — ở 2026-11 các ứng dụng AI phổ biến có tự định tuyến giữa các mô hình theo từng yêu cầu không, tức \"khác phiên bản\" có là nguồn biến thiên thật không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "thu-mot-viec-tren-hai-cong-cu",
+      "noi_dung": "Bài kia coi một lần chạy mỗi công cụ là đủ để quy khác biệt cho công cụ; bài này dạy cùng công cụ cũng ra kết quả khác mỗi lần."
+    }
+  ],
+  "diem_manh": "Ranh giới \"khác câu chữ thì bình thường, khác con số thì mở tài liệu gốc\" rõ, có aiLab spotError và scenario bỏ phiếu sai rất thực tế.",
+  "giong_van": "Câu ngắn, giọng gần gũi, ví dụ đời thường; các khối kể lệch nhau về cùng một câu chuyện làm mạch bị rối."
+}

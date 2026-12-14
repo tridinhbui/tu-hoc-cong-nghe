@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "danh-sach-cong-cu-duoc-duyet-ghi-nhung-gi-moi-dong",
+    "where": "sections[6].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu bị trích không sai: giá và phiên bản đúng là đổi liên tục. Lỗi nằm ở chỗ bài thiếu một ý. Toàn bài (sections, feynman, comparison, quiz, keyTakeaways, summary, realWorldExample) không nhắc lần nào tới gói hay loại tài khoản (cá nhân hay công ty). Trong khi đó chính các bài cùng chặng dạy rằng điều khoản dữ liệu phụ thuộc vào gói và tài khoản: bài 'ba-cach-chuyen...' có câu quiz về việc đổi sang tài khoản cá nhân là công ty mất khả năng quản; bài 'hoi-nha-cung-cap...' đòi câu trả lời phải 'nói rõ áp dụng cho gói nào'. Vì danh sách chỉ định danh theo công cụ, nó để hở đúng trường hợp đồng nghiệp dùng tài khoản cá nhân của một công cụ đã duyệt theo gói công ty. Lệnh 'đừng ghi phiên bản' còn dễ bị hiểu thành bỏ luôn tên gói. Tôi hạ xuống Medium vì đây là thiếu sót chứ không phải khẳng định sai. Bài cũng không có câu nào nói ngược lại các bài khác, và quiz chấm điểm không bị ảnh hưởng.",
+    "bang_chung": "Đã quét lessons-data/danh-sach-cong-cu-duoc-duyet-ghi-nhung-gi-moi-dong.json bằng regex 'tài khoản cá nhân|gói nào|gói doanh nghiệp|tài khoản công ty|gói': không có kết quả nào. ba-cach-chuyen-thong-tin-cong-ty-ra-ngoai-qua-cong-cu-ai.json có câu hỏi 'Tôi dùng tài khoản cá nhân thay vì tài khoản công ty thì có sao không?'. hoi-nha-cung-cap-gi-ve-du-lieu-ban-dua-vao.json có đoạn 'nói rõ áp dụng cho gói nào'."
+  },
+  {
+    "slug": "danh-sach-cong-cu-duoc-duyet-ghi-nhung-gi-moi-dong",
+    "where": "sections[7].parts[2].options[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phương án good ở phần task (parts[1]) cố định đúng 4 cột: việc, dữ liệu, người chịu trách nhiệm, ngày xem lại. Phương án good ở phần format thêm điều kiện 'không quá 4 cột', nên không còn chỗ cho cột tên công cụ. Phản hồi mẫu responses[0] đúng là một bảng 4 cột không có tên công cụ, và dòng ví dụ của nó không cho biết là công cụ nào. Điều này trái với diagram của chính bài (nút đầu tiên là 'Tên công cụ') và với explanation ('Tên công cụ không nói được...', tức tên vẫn cần nhưng chưa đủ). Có thể cãi rằng tên công cụ là nhãn của dòng chứ không phải một thông tin, nhưng trong bảng markdown mà AI trả về thì nhãn ấy phải nằm trong một cột, và bảng mẫu không có cột đó. Câu 'nếu không kèm tên công cụ thật' trong task chỉ cấm đưa tên thật vào prompt, không biện minh cho việc bỏ cột. Tôi hạ xuống Medium vì khối này chỉ là thực hành hình thành, không chấm điểm quiz, và người học thật nhiều khả năng sẽ tự thêm cột tên.",
+    "bang_chung": "Đã đọc trực tiếp các trường. responses[0].text = '| Dùng cho việc gì | Loại dữ liệu được vào | Người chịu trách nhiệm | Ngày xem lại |'. diagram[0].label = 'Tên công cụ'. parts[1] good: 'Soạn khung bảng 4 cột: dùng cho việc gì, loại dữ liệu được vào, người chịu trách nhiệm, ngày xem lại'."
+  }
+]

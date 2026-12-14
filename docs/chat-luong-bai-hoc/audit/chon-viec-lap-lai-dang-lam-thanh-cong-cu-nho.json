@@ -1,0 +1,142 @@
+{
+  "slug": "chon-viec-lap-lai-dang-lam-thanh-cong-cu-nho",
+  "id": 2540,
+  "unit": "L136-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].question",
+      "quote": "Công cụ mất 6 giờ để làm xong và tiết kiệm 72 phút mỗi tuần. Sau mấy tuần thì hoà vốn thời gian?",
+      "loai": "quiz",
+      "vi_sao": "Khái niệm hoà vốn (chi phí làm công cụ chia cho phần tiết kiệm mỗi tuần) không xuất hiện ở bất kỳ khối nào của thân bài; \"hoà vốn\" chỉ có trong chính câu quiz này. Thân bài chỉ dạy công thức tiết kiệm mỗi tuần, không nhắc tới công bỏ ra để làm công cụ.",
+      "nguon": null,
+      "de_xuat": "Bổ sung vào paragraph sections[3] (hoặc summary.formula) một câu: chi phí làm công cụ tính bằng giờ, số tuần hoà vốn = công làm ÷ phần tiết kiệm mỗi tuần, kèm ví dụ số.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Sau hai tuần ghi chép, chị thấy việc này chiếm hơn một giờ mỗi ngày",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu trước nói chị gõ báo giá \"mỗi ngày làm việc, mỗi lần khoảng 12 phút\" - một lần mỗi ngày là 12 phút/ngày, tức khoảng 60 phút/tuần (đúng con số 60 phút/tuần trong scenario). \"Hơn một giờ mỗi ngày\" sai gấp năm lần, ngay trong bài dạy cách đếm số phút.",
+      "nguon": null,
+      "de_xuat": "Sửa thành \"khoảng một giờ mỗi tuần\", hoặc nói rõ chị làm 5-6 lần mỗi ngày nếu muốn giữ \"mỗi ngày\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "không ai hoà vốn trong chưa đầy một ngày",
+      "loai": "ky-thuat",
+      "vi_sao": "0,2 tuần là 1,4 ngày, không phải \"chưa đầy một ngày\". Lý do bác bỏ phương án nhiễu đúng hướng nhưng con số dùng để bác bỏ lại sai.",
+      "nguon": null,
+      "de_xuat": "Viết \"vì không ai hoà vốn công 6 giờ chỉ sau hơn một ngày khi mỗi tuần chỉ tiết kiệm 72 phút\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[2]",
+      "quote": "AI từ chối mọi việc có hơn hai bước xử lý liên tiếp",
+      "loai": "quiz",
+      "vi_sao": "Ba phương án nhiễu của câu này (\"Công cụ nhỏ chỉ dùng cho việc tiền bạc\", \"AI từ chối mọi việc...\", \"...luôn mất ít thời gian\") là khẳng định tuyệt đối không ai thật sự tin, loại ngay khi đọc - câu bốn phương án thành câu một phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, vd. \"Việc thay đổi mỗi lần thì tốn ít phút nên không đáng đo\", \"Chỉ cần đưa AI vài ví dụ là nó tự rút ra luật chung\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Chờ công ty có quy trình chính thức",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi là \"nên đo gì?\", phương án này không phải một thứ để đo nên bị loại vì lệch ngữ pháp, lại ngắn nhất (35 ký tự so với 49-59).",
+      "nguon": null,
+      "de_xuat": "Thay bằng một đại lượng đo được nhưng sai, vd. \"Số bước của việc, vì việc nhiều bước nhất là việc đáng làm nhất\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Tiết kiệm mỗi tuần = (phút trước − phút sau) × số lần mỗi tuần.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế ra quyết định dừng ở phần lợi; bài không nói tới công làm, công sửa khi luật đổi, hay giới hạn của phép tính (việc hiếm nhưng tốn nhiều phút, rủi ro sai). Tiêu chí \"sai một lần thì hậu quả lớn cỡ nào\" chỉ được nêu trong list, không giải thích cách cân với số phút.",
+      "nguon": null,
+      "de_xuat": "Mở rộng paragraph sections[3] thành hai đoạn: lợi mỗi tuần so với công làm (hoà vốn), và vì sao rủi ro sai ưu tiên hơn số phút khi chọn việc đầu tiên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7]",
+      "quote": "Nên làm thành công cụ",
+      "loai": "bien-tap",
+      "vi_sao": "list (sections[6]) và comparison (sections[7]) là hai khối liệt kê đứng liền nhau không có đoạn nối, trái luật hình dạng 1; bài chỉ có hai heading, heading thứ hai \"Ba câu hỏi để chọn việc\" là nhãn chứ không phải mệnh đề.",
+      "nguon": null,
+      "de_xuat": "Gộp comparison vào một paragraph áp ba câu hỏi lên từng ví dụ, hoặc đổi heading thành mệnh đề (\"Việc đáng làm lặp nhiều, luật cố định và sai thì sửa rẻ\").",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].lines[0]",
+      "quote": "Chọn việc bằng số: số lần lặp và số phút mỗi lần.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn keyTakeaways[0] \"Chọn việc theo con số: số lần lặp và số phút mỗi lần.\" - closing không thêm góc nhìn nào.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing thành hệ quả, vd. \"Việc gây bực nhất hiếm khi là việc tốn nhiều giờ nhất - con số mới chọn đúng\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[1].options",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại: 6×15=90, 6×(15−3)=72, 15−3=12, 6×3=18 - khớp chú thích từng phương án."
+    },
+    {
+      "where": "quiz[4].options",
+      "ket_qua": "khop",
+      "ghi_chu": "360÷72=5, 360÷12=30, 72÷360=0,2 - khớp; nhưng 0,2 tuần = 1,4 ngày, lời giải nói \"chưa đầy một ngày\"."
+    },
+    {
+      "where": "realWorldExample.description",
+      "ket_qua": "lech",
+      "ghi_chu": "1 lần/ngày × 12 phút = 12 phút/ngày = 60 phút/tuần, không phải \"hơn một giờ mỗi ngày\"."
+    },
+    {
+      "where": "sections[10].nodes.good.text",
+      "ket_qua": "khop",
+      "ghi_chu": "5 lần × (12−3) = 45 phút/tuần, khớp \"gần 45 phút\"."
+    },
+    {
+      "where": "sections[4] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "expr x*before và x*after hữu hạn ở mọi biên thanh trượt (x 1..20, before 2..60, after 0..20)."
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "ket_qua": "khop",
+      "ghi_chu": "50 phút × 12 tháng = 600 phút = 10 giờ/năm."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Bài neo việc chọn công cụ vào hai con số đo được và có hai câu quiz tính toán mà mỗi phương án nhiễu mang đúng phép tính sai sinh ra nó.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, ví dụ đời thường; nhưng mạch chỉ có hai heading, khối liệt kê đứng liền nhau và closing lặp keyTakeaways."
+}

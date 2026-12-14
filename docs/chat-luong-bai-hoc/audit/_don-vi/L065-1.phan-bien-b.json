@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "dataframe-bang-du-lieu-trong-code",
+    "where": "sections[4].solution",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đúng là có mâu thuẫn giữa lời và mã. whyItMatters gọi vòng lặp duyệt từng dòng là lỗi điển hình, summary.keyIdea nói 'chỉ dùng vòng lặp khi thật sự không còn cách khác', summary.action bảo 'lần tới khi định viết vòng lặp duyệt từng dòng, hãy dừng lại'. Vậy mà khối code duy nhất của bài (sections[4]) có cả starter lẫn solution đều là `for d in don_hang:` trên list dict, và hint thứ hai còn hướng dẫn 'Trong vòng lặp, bỏ qua dòng... bằng continue'. Đọc cả 8 section thì không có một dòng pandas hay phép toán theo cột nào; chữ DataFrame chỉ xuất hiện trong văn của scenario. Ràng buộc kỹ thuật không giải thích được điều này: public/runners/python-runner.js gọi loadPackagesFromImports, nên pandas tải được trong trình duyệt, và máy CI cũng import được pandas. Hạ xuống Medium vì bài tập vẫn dạy đúng một ý có thật của bài, là lọc dòng trước rồi mới gom nhóm (khớp tiêu đề và flow). Người học không học sai khái niệm nào, chỉ không được luyện chính cái tư duy mà bài coi là trọng tâm, và bị cho luyện đúng thói quen bài bảo bỏ.",
+    "bang_chung": "Chạy solution thì in 'Hà Nội 150\\nĐà Nẵng 120', khớp expectedOutput. Solution chứa 'for d in don_hang:' cùng 'if d[\"trang_thai\"] != \"paid\": continue'. grep 'pandas|df[' trên lib/lessons-data/dataframe-bang-du-lieu-trong-code.json: 0 kết quả. summary.keyIdea: 'chỉ dùng vòng lặp khi thật sự không còn cách khác'."
+  },
+  {
+    "slug": "lam-sach-du-lieu-va-cai-gia-cua-du-lieu-ban",
+    "where": "quiz[1].options[3]",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Câu hỏi nằm trong mạch nội dung về dòng trùng của bài. conceptTable ghi 'Câu hỏi: trùng trong dữ liệu gốc, hay do phép ghép nhân bản ra?', tức điều cần kiểm tra trước khi xoá là có nên xoá hay không. Đáp án được khoá (index 2) là đáp án tốt nhất duy nhất khớp với thân bài. Bản thân quiz[3] lại bác lời buộc: bài dạy ghi các bước làm sạch thành mã thay vì sửa trực tiếp dữ liệu gốc, mà trong quy trình đó lệnh xoá trùng không đụng vào tệp gốc, nên 'đã sao lưu chưa' không phải điều kiện cần kiểm tra trước khi xoá trùng. Đó là thói quen quản lý tệp chung, không riêng gì thao tác này. Lời giải tiếng Anh cũng nói rõ sao lưu 'does not answer the question of whether these rows were ever supposed to exist', tức là đã chủ động bác nhiễu này chứ không thừa nhận nó đúng. Còn lại một chút mơ hồ về cách diễn đạt (câu 'cần kiểm tra điều gì' khá mở), nên ghi Low nếu muốn siết câu hỏi, chứ không phải lỗi nhiễu đúng mức High.",
+    "bang_chung": "Lời giải bản EN của quiz[1]: 'a backup is sensible housekeeping but it does not answer the question'. conceptTable 'Trùng': 'trùng trong dữ liệu gốc, hay do phép ghép nhân bản ra?'. Đáp án đúng của quiz[3]: 'mỗi bước làm sạch là một quyết định có thể sai, và cần xem lại được'."
+  }
+]

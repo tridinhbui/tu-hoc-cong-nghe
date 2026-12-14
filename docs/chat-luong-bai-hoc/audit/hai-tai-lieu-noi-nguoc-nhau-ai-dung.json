@@ -1,0 +1,119 @@
+{
+  "slug": "hai-tai-lieu-noi-nguoc-nhau-ai-dung",
+  "id": 2291,
+  "unit": "L111-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "explanation",
+      "quote": "Trợ lý so hai văn bản rất tốt",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài dạy công cụ so hai bản 'rất tốt', 'làm nhanh', 'thấy ngay chỗ khác', và mọi bước kiểm chỉ kiểm những điểm công cụ đã liệt kê. Rủi ro lớn nhất khi nhờ mô hình ngôn ngữ so phiên bản là bỏ sót thay đổi (danh sách năm điểm có thể thiếu điểm thứ sáu), không chỉ thêm hay hiểu nhầm; bài không nhắc tới. Người học làm đúng quy trình vẫn thông báo một danh sách thay đổi thiếu như thể đầy đủ. Cũng không nhắc công cụ so sánh tất định (tính năng so sánh tài liệu của trình soạn thảo) vốn không bỏ sót.",
+      "nguon": null,
+      "de_xuat": "Thêm vào paragraph sections[3] và hàng 'Rủi ro' của feynman: công cụ có thể bỏ sót thay đổi; muốn chắc danh sách đủ thì dùng tính năng so sánh tài liệu của trình soạn thảo, hoặc hỏi theo từng mục của quy chế.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_guess.text",
+      "quote": "Bảng giá tháng 9 hoá ra là bản nháp chưa duyệt.",
+      "loai": "su-pham",
+      "vi_sao": "Cùng một scenario, nhánh xấu nói file tháng 9 là bản nháp chưa duyệt, còn nhánh tốt nói người phụ trách xác nhận 'bản tháng 9 đã duyệt từ đầu tháng'. Người học đi cả hai nhánh thấy sự thật đổi theo lựa chọn của mình, và hệ quả xấu trông như bịa ra để phạt.",
+      "nguon": null,
+      "de_xuat": "Giữ một sự thật chung: hoặc tháng 9 là nháp (nhánh tốt phát hiện điều đó), hoặc nhánh xấu nói 'đúng là bản tháng 9, nhưng bạn không có căn cứ khi khách hỏi lại'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "title",
+      "quote": "Hai tài liệu nói ngược nhau: ai đúng",
+      "loai": "su-pham",
+      "vi_sao": "Tiêu đề và câu 'Bài sau: hai tài liệu nói ngược nhau thì tin bên nào?' ở bài trước hứa xử lý hai nguồn mâu thuẫn, nhưng toàn bài chỉ dạy hai phiên bản của cùng một văn bản, nơi đáp án luôn là 'tìm bản có hiệu lực'. Trường hợp hai nguồn khác nhau (hai phòng, hai nhà cung cấp) nói ngược nhau - không có bản nào 'có hiệu lực' - không được dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một đoạn ngắn phân biệt 'hai phiên bản' với 'hai nguồn', hoặc đổi tiêu đề cho khớp nội dung (so bản cũ và bản mới).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].rows[2][2]",
+      "quote": "Hiểu nhầm diễn đạt lại thành thay đổi, hoặc thêm chi tiết",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế lỗi chỉ được nêu, không giải thích vì sao công cụ thêm chi tiết như con số 50.000 đồng ở câu luyện tập (mô hình sinh câu trôi chảy, điền chỗ trống bằng điều nghe hợp lý). Khối feynman lại nằm trong mục gập, nên thân bài nhìn thấy không có dòng nào về rủi ro này trước bài tập spotError.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào paragraph sections[3]: công cụ viết câu nghe hợp lý, nên chỗ văn bản mơ hồ ('theo mức công ty quy định') dễ bị điền một con số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Bản nào có nhiều chữ hơn vì chắc chắn chi tiết hơn",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu 'bản nhiều chữ hơn' và 'người đầu tiên mở file' không phải sai lầm thật, loại ngay; nhiễu thật duy nhất là 'trợ lý quyết định'. Câu thành gần hai phương án (AGENTS.md luật 3, 4).",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu thật: 'Bản có ngày sửa file gần nhất trên ổ chung' hoặc 'Người gửi email kèm bản mới nhất'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Hai việc khác hẳn nhau",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có một heading; phần còn lại là flow, comparison, callout liền nhau. Đọc heading không ra dàn ý, và khối flow-comparison-callout lặp cùng ý 'công cụ chỉ chỗ khác, người quyết định bản chuẩn'.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho từng bước lập luận, ví dụ 'Hiệu lực nằm ngoài file' và 'Mỗi điểm khác là một nhận định phải kiểm riêng'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].lines[0]",
+      "quote": "Công cụ chỉ chỗ khác; người có thẩm quyền chốt bản chuẩn.",
+      "loai": "bien-tap",
+      "vi_sao": "Closing trùng ý gần nguyên văn với summary.keyIdea, feynman.oneLiner và keyTakeaways[1]; không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Viết closing nói hệ quả: một dòng ghi 'áp dụng bản nào, theo thông báo nào' tiết kiệm việc cho người sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Tìm từ khoá 'làm bù' trong cả hai bản",
+      "loai": "quiz",
+      "vi_sao": "Lời giải tự nói quy định có thể chỉ đổi tên thành 'bù công' - đúng trường hợp tìm từ khoá 'làm bù' bỏ sót. Đáp án đúng nhưng chưa đủ, lời giải nên nói thêm phải đọc mục liên quan.",
+      "nguon": null,
+      "de_xuat": "Sửa phương án thành 'Tìm 'làm bù' và đọc mục tương ứng ở cả hai bản'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[7]",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã; đã đối chiếu năm dòng spotError với đề: hai dòng gắn lỗi (chuyển phép, ngày hiệu lực) đúng là không có trong đề, ba dòng còn lại khớp đề."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Trợ lý so hai văn bản rất tốt - cần nguồn về tỷ lệ bỏ sót thay đổi khi nhờ trợ lý đọc tài liệu so hai phiên bản dài, so với tính năng so sánh tài liệu tất định."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Tách rõ hai việc - tìm chỗ khác nằm trong file, quyết định hiệu lực nằm ngoài file - và aiLab spotError với chi tiết bịa (chuyển phép, ngày hiệu lực) luyện đúng kỹ năng soát.",
+  "giong_van": "Giọng gọn, đời thường, ẩn dụ chiếc đèn soi dễ nhớ; nhưng mạch mỏng với một heading và ý chính lặp gần nguyên văn ở bốn trường."
+}

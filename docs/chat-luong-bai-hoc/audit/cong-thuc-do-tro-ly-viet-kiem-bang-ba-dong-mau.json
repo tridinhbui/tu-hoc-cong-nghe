@@ -1,0 +1,144 @@
+{
+  "slug": "cong-thuc-do-tro-ly-viet-kiem-bang-ba-dong-mau",
+  "id": 2266,
+  "unit": "L108-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Cách rẻ nhất để bắt cả ba là tự tính một dòng bình thường, một dòng biên và một dòng bất thường.",
+      "loai": "ky-thuat",
+      "vi_sao": "Tính tay ba dòng chỉ kiểm công thức theo dòng (thành tiền). Lỗi \"cộng cả dòng tiêu đề hoặc dòng tổng\" và \"bỏ sót dòng\" (whyItMatters) nằm ở vùng của công thức tổng, không ở dòng nào: SUM có vùng dính dòng tổng sẽ gấp đôi, vùng dừng ở dòng 150 sẽ thiếu, mà ba dòng mẫu vẫn khớp hết. sections[6].left.text còn khẳng định thẳng \"Bắt được lấy nhầm cột, cộng thừa tiêu đề, dòng biên\". Người học làm đúng quy trình vẫn có thể gửi một tổng sai.",
+      "nguon": null,
+      "de_xuat": "Tách hai phép kiểm: ba dòng mẫu cho công thức từng dòng; với ô tổng thì mở công thức xem vùng có chạy từ dòng dữ liệu đầu tới dòng cuối, không dính tiêu đề/dòng tổng, và đếm số dòng trong vùng so với số dòng dữ liệu. Sửa câu trong comparison cho khớp.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].question",
+      "quote": "Công thức nào thể hiện đúng: thành tiền = đơn giá × số lượng, rồi tổng cả cột?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi đòi đọc cú pháp B2*C2 và SUM của một vùng, nhưng thân bài không có một công thức nào, không nhắc SUM hay địa chỉ ô; bài 6 của chặng (hoi-bang-tinh-bang-tieng-viet-thuong) cũng không dạy SUM. Khái niệm bị hỏi mà không dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm vào thân bài một đoạn ngắn (paragraph hoặc code text) cho thấy công thức thành tiền D2 = B2*C2 và ô tổng =SUM(D2:D201), rồi chỉ chỗ thường sai của từng cái; hoặc đổi câu hỏi sang tình huống bài có dạy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[4].detail",
+      "quote": "Chỉ khi cả ba khớp mới kéo công thức xuống toàn cột.",
+      "loai": "su-pham",
+      "vi_sao": "Mâu thuẫn với chính tình huống của bài: câu mở đầu và scenario đều là công thức đã điền sẵn cho 200 dòng, và bước 1 yêu cầu chọn dòng số nhỏ nhất/lớn nhất/ô trống - những dòng chỉ tìm được khi công thức đã có ở cả cột. Diagram lặp lại cùng thứ tự \"kéo xuống sau\".",
+      "nguon": null,
+      "de_xuat": "Viết lại bước cuối thành \"sửa gốc công thức rồi kiểm lại ba dòng\", bỏ ý kéo xuống sau cùng; sửa diagram[3] tương ứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[0].detail",
+      "quote": "Một dòng bình thường, một dòng có số nhỏ nhất hoặc bằng 0, một dòng có ô trống hoặc giá trị lớn nhất.",
+      "loai": "su-pham",
+      "vi_sao": "Ba loại dòng được định nghĩa khác nhau ở các chỗ: ở đây \"giá trị lớn nhất\" thuộc dòng bất thường, còn quiz[1].explanation xếp \"số 0 hoặc lớn nhất\" vào dòng biên và \"ô trống\" vào bất thường; đáp án quiz[1] lại là \"một dòng số nhỏ nhất\". Người học không có một định nghĩa ổn định cho quy tắc cốt lõi của bài.",
+      "nguon": null,
+      "de_xuat": "Chốt một định nghĩa (biên = nhỏ nhất/0/lớn nhất; bất thường = ô trống, chữ trong cột số) và dùng đúng nó ở flow, quiz[1], application.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Vấn đề: số ra đầy đủ nên mắt không thấy chỗ sai",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; phần còn lại là chuỗi khối flow → aiLab → comparison → callout → scenario → list → closing không có mệnh đề dẫn. Đọc riêng heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm 2-3 heading mệnh đề, vd. \"Ba dòng khác loại bắt được lỗi theo dòng\", \"Ô tổng cần một phép kiểm khác\", \"Vì sao hỏi lại trợ lý không phải phép kiểm\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].items[0]",
+      "quote": "Bước 1 - Chọn ba dòng: thường, biên, bất thường.",
+      "loai": "bien-tap",
+      "vi_sao": "Khối list lặp lại gần nguyên văn flow ở sections[4], diagram và summary.formula, và đứng liền closing (hai khối liệt kê liền nhau không có đoạn nối).",
+      "nguon": null,
+      "de_xuat": "Bỏ list hoặc thay bằng một paragraph nêu giới hạn của phép kiểm ba dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Vì ba là số dòng tối thiểu mà bảng tính cho phép bạn so sánh",
+      "loai": "quiz",
+      "vi_sao": "Không phải sai lầm người học thật sự mắc (AGENTS.md luật 3); bị loại ngay khi đọc, câu hỏi còn ba phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng một ngộ nhận thật, vd. \"Vì ba dòng đầu đã đủ đại diện nếu dữ liệu nhập cùng một người\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "Dòng số lượng bằng 0 ra kết quả lỗi, lộ ra công thức chưa xử lý trường hợp đó.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đơn giá × 0 × (1 - giảm giá) ra 0, không ra lỗi; chỉ lỗi khi công thức chia cho số lượng. Bài không nói công thức có phép chia nên ví dụ khó hiểu với người mới.",
+      "nguon": null,
+      "de_xuat": "Nêu rõ lý do lỗi (vd. công thức tính giá trung bình chia cho số lượng) hoặc đổi sang dòng có ô trống/chữ.",
+      "muc_do": "Low",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[0]",
+      "quote": "Công thức sai ở dòng thứ ba; kiểm ô đó có bị nhập thừa số 0 không",
+      "loai": "dap-an",
+      "vi_sao": "Phương án gộp hai chẩn đoán khác nhau: \"công thức sai\" và \"dữ liệu nhập thừa số 0\". Nếu bạn tính tay từ chính số gốc 50.000 × 10 thì dữ liệu không thừa số 0; lời giải tự nói \"dữ liệu ... hoặc công thức lấy nhầm\".",
+      "nguon": null,
+      "de_xuat": "Viết \"Dòng thứ ba lệch; mở ô đó xem công thức lấy đúng ô số lượng/đơn giá chưa\".",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Công thức ra số chỉ là lời khẳng định; ba dòng tính tay mới là bằng chứng.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng summary.keyIdea, keyTakeaways[0] và whyItMatters; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Cho closing nói điều bài chưa nói, vd. phép kiểm này còn cho bạn hiểu công thức mình đang gửi đi.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].segments",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại bằng python3: 50.000×4/6/10 = 200.000/300.000/500.000; 200.000+350.000+500.000 = 1.050.000; tổng đúng 1.000.000 - các câu \"error\" đúng."
+    },
+    {
+      "where": "practicePrompt",
+      "ket_qua": "khop",
+      "ghi_chu": "Không có khối code/exercise; phép tính 50.000×10 = 500.000 và 5.000.000 gấp mười lần đã kiểm."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "aiLab spotError dùng số thật (350.000, 1.050.000) bắt người học tự tính lại thay vì tin lời trợ lý, đúng kỹ năng bài dạy.",
+  "giong_van": "Câu ngắn, rõ, tự nhiên; nhưng bài chỉ có một heading và nhiều câu lặp giữa whyItMatters, keyIdea, closing, keyTakeaways và list cuối."
+}

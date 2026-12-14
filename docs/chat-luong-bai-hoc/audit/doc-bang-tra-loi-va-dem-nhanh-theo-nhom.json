@@ -1,0 +1,158 @@
+{
+  "slug": "doc-bang-tra-loi-va-dem-nhanh-theo-nhom",
+  "id": 2442,
+  "unit": "L126-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Công thức đếm đúng chuỗi chữ, nên một ô thừa dấu cách hay khác chữ hoa thường bị bỏ sót",
+      "loai": "ky-thuat",
+      "vi_sao": "COUNTIF/COUNTIFS trong Excel và Google Sheets không phân biệt hoa thường ('sáng thứ bảy' vẫn được đếm vào 'Sáng thứ Bảy'), bảng tổng hợp của Excel cũng gộp không phân biệt hoa thường. Người học gặp số lệch sẽ đi tìm lỗi hoa thường không tồn tại thay vì dấu cách, dấu, viết tắt.",
+      "nguon": null,
+      "de_xuat": "Bỏ 'khác chữ hoa thường'; thay bằng 'thừa dấu cách, khác dấu hoặc viết tắt'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[3]",
+      "quote": "Ô thừa dấu cách hoặc khác chữ hoa thường là lý do phổ biến khiến đếm lệch.",
+      "loai": "ky-thuat",
+      "vi_sao": "Cùng khẳng định sai với hàm đếm có điều kiện, đặt ở vị trí ghi nhớ; mâu thuẫn bài tra-cuu-tra-ve-loi-hoac-ket-qua-sai-vi-ma-hang-la-khac.",
+      "nguon": null,
+      "de_xuat": "Sửa thành 'Ô thừa dấu cách, khác dấu hoặc viết tắt là lý do phổ biến khiến đếm lệch.'",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].nodes.bad_nocheck.text",
+      "quote": "'Sáng thứ Bảy' phải là 47 vì hai ô thừa dấu cách bị công thức bỏ sót",
+      "loai": "dap-an",
+      "vi_sao": "Cảnh s1 cho bốn số 45, 38, 22, 15 có tổng đúng 120 bằng số dòng (s2 xác nhận khớp). Nếu công thức bỏ sót hai ô thì tổng phải là 118; nếu đúng là 47 thì các nhóm cộng ra 122 > 120 dòng. Kết cục của nhánh sai mâu thuẫn chính con số của cảnh, và đi ngược điều bài dạy là phép cộng bắt được dòng bị sót.",
+      "nguon": null,
+      "de_xuat": "Đổi số ở s1 thành 45, 38, 22, 13 (tổng 118) cho nhánh này, hoặc đổi nguyên nhân thành hai dòng bị gán nhầm nhóm (tổng vẫn 120).",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Câu cuối sai ở chỗ tổng chỉ bằng số dòng khi công thức không sót hay đếm trùng",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí ('Câu cuối'); thứ tự phương án quiz do balanceLessonQuizzes đặt lúc dựng và còn bị xáo ở nơi hiển thị khác, nên vị trí không bảo đảm.",
+      "nguon": null,
+      "de_xuat": "Gọi theo nội dung: \"Phương án 'không cần cộng' sai ở chỗ...\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].steps[3].detail",
+      "quote": "Lọc nhóm ít dòng nhất, đếm bằng mắt và so với công thức. Khớp thì cách đếm đáng tin.",
+      "loai": "ky-thuat",
+      "vi_sao": "Đếm tay nhóm 15 dòng chỉ kiểm nhóm đó; ô thừa dấu cách ở nhóm khác (đúng lỗi 'Sáng thứ Bảy' trong cảnh bad_nocheck) hay hai dòng gán nhầm giữa hai nhóm lớn (bad_total) vẫn lọt. Nhánh 'good' của scenario dựa trên phép kiểm không bắt được lỗi bài vừa nêu.",
+      "nguon": null,
+      "de_xuat": "Nói giới hạn: phép cộng bắt dòng sót/trùng, đếm tay chỉ kiểm nhóm đã đếm; với nhóm lớn, lọc giá trị lạ (thừa dấu cách) trong cột.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Bạn giao cho AI việc gợi ý cách đếm: nên dùng công thức nào, bảng tổng hợp ra sao.",
+      "loai": "su-pham",
+      "vi_sao": "Bài không bao giờ cho thấy công thức đếm có điều kiện (COUNTIF) hay bảng tổng hợp trông thế nào, cũng không có đầu ra; người học không tự làm được bước 'áp công thức vào bảng thật' và không đánh giá được gợi ý của AI.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code language text với =COUNTIF(C2:C121; \"Sáng thứ Bảy\") và kết quả 45, kèm caption nói vì sao ô thừa dấu cách không khớp.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].text",
+      "quote": "Thử tay: đếm theo nhóm sau khi chuẩn hoá",
+      "loai": "su-pham",
+      "vi_sao": "Bài thuộc track cá nhân, độ khó 'Dễ', dạy bảng tính, nhưng bài tập là JavaScript với normalize('NFD'), regex và object: tiền đề chưa dạy, và cách chuẩn hoá này không phải thứ người học sẽ làm trong bảng tính (TRIM/LOWER). Bài tập lại nằm trong phần gập.",
+      "nguon": null,
+      "de_xuat": "Giữ bài tập nhưng thêm một câu nối: đây là việc AI hoặc TRIM làm sau lưng; hoặc nói rõ trong task rằng người học chỉ cần sửa một hàm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[11].starter",
+      "quote": "const vietTat = { hn: \"ha noi\", dn: \"da nang\", hcm: \"ho chi minh\" };",
+      "loai": "su-pham",
+      "vi_sao": "Bài tập tự đổi 'HN' và 'DN' sang tên đầy đủ, trong khi bài trước dạy viết tắt có thể hai nghĩa và phải hỏi lại người điền; 'DN' còn là viết tắt phổ biến của Đồng Nai.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong task: bảng viết tắt này do bạn lập sau khi đã hỏi lại, không phải đoán.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Nếu tổng lớn hơn số dòng, có dòng bị đếm vào hai nhóm.",
+      "loai": "ky-thuat",
+      "vi_sao": "Với câu chọn một, mỗi ô chỉ có một giá trị nên COUNTIF theo tên nhóm không đếm một dòng hai lần; bài không nói trường hợp nào gây ra (điều kiện có ký tự đại diện, nhóm chồng nhau, câu hộp kiểm nhiều lựa chọn, đếm cả dòng tiêu đề). practicePrompt.explanation dựa vào đúng cơ chế không được dạy này.",
+      "nguon": null,
+      "de_xuat": "Nêu một nguyên nhân cụ thể, vd. câu hỏi chọn nhiều mục hoặc điều kiện '*Sáng*' khớp cả hai buổi sáng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "AI cố ý bớt hai dòng để bảng trông cân đối hơn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật (luật 3), cùng quiz[3].options[2] 'Bảng tính làm tròn số xuống'; câu chẩn đoán tốt nhất của bài thành câu hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nguyên nhân thật khác, vd. 'Vùng công thức chỉ tới dòng 100 nên các dòng mới không được đếm'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in đúng 'da nang: 3 / ha noi: 4 / ho chi minh: 3 / hue: 1 / tong: 11'."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Đúng ý đồ: starter chạy được, in 10 nhóm thô, tong: 11; không khớp expectedOutput."
+    },
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử sửa vặt chỉ trim + toLowerCase + tra viết tắt (bỏ qua bỏ dấu): vẫn sai (hà nội, đà nẵng tách nhóm), nên bài tập đòi đúng kỹ năng bỏ dấu."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "tra-cuu-tra-ve-loi-hoac-ket-qua-sai-vi-ma-hang-la-khac",
+      "noi_dung": "Bài kia dạy các hàm tra cứu phổ biến thường không phân biệt hoa thường; bài này dạy khác chữ hoa thường làm công thức đếm bỏ sót."
+    },
+    {
+      "slug": "cau-hoi-lua-chon-de-bang-khong-lan-lon",
+      "noi_dung": "Bài kia dạy 'HN' chưa rõ nghĩa, phải hỏi lại; bài tập ở đây tự đổi 'HN', 'DN' bằng bảng viết tắt."
+    }
+  ],
+  "diem_manh": "Hai phép kiểm (cộng nhóm so số dòng, đếm tay một nhóm) được dạy rõ, và lời giải bài tập chỉ ra đúng chỗ phép cộng không bắt được lỗi tách nhóm.",
+  "giong_van": "Câu ngắn, giọng gần gũi; nhưng bài dạy công thức mà không cho thấy công thức nào, và chuyển đột ngột sang JavaScript."
+}

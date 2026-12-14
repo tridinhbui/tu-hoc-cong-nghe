@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "capstone-bo-ho-so-dung-ai-co-trach-nhiem-cho-mot-phong",
+    "where": "sections[8].nodes.s2.choices[0].label",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời buộc đứng vững sau khi đọc cả hai bài. Nhật ký mà Chặng 64 dạy (Bài 16) chỉ có ba dòng: việc gì, công cụ nào, ai duyệt. Bài ấy còn dặn rõ chỉ ghi tên việc, không ghi nội dung, không dán tên khách. Vì vậy nhật ký không trả lời được câu 'dữ liệu nào đã vào', và việc một dòng không nhắc tới dữ liệu khách không chứng minh là chưa có dữ liệu khách. Nhánh 'good' dạy người học khẳng định điều đó 'theo nhật ký'. Trong khi đó, cùng nút s2, nhánh bad_guess cho thấy thực tế một nhân viên đã dán danh sách khách vào công cụ. Nghĩa là câu trả lời được chấm đúng vẫn là một lời khẳng định chưa kiểm, chỉ khoác thêm vẻ có căn cứ, mâu thuẫn với chính bài học 'đừng đoán' của tình huống. Cách đáp đúng phải là: nhật ký cho biết việc và công cụ, còn dữ liệu đã vào thì cần hỏi người dùng hoặc kiểm, rồi đề nghị xin duyệt hoặc ngừng. Tôi hạ từ High xuống Medium: đây là khối thực hành mang tính hình thành, không nuôi điểm quiz, và kết luận cuối (xin duyệt hoặc ngừng) vẫn đúng. Lỗi nằm ở chỗ cách lập luận được khen thưởng mâu thuẫn với chính bài trước của chặng và với nhánh bên cạnh.",
+    "bang_chung": "lib/lessons-data/nhat-ky-dung-ai-ghi-ngan-de-truy-lai-khong-de-canh-sat.json sections[9]: 'Tạo bảng ba cột: Việc gì, Công cụ nào, Ai duyệt'; sections[7]: 'Nhật ký ghi tên việc, không ghi nội dung'. Capstone sections[8].nodes.s2.text: sếp hỏi 'dữ liệu nào đã vào?'; nodes.bad_guess.text: 'một nhân viên từng dán danh sách khách vào công cụ đó'."
+  }
+]

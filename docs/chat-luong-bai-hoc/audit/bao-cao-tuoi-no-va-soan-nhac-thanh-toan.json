@@ -1,0 +1,121 @@
+{
+  "slug": "bao-cao-tuoi-no-va-soan-nhac-thanh-toan",
+  "id": 1829,
+  "unit": "L077-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Quá hạn 30 ngày, nhóm 1-30 vì tính từ 1/9",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi hỏi hoá đơn 'nằm ở nhóm nào', và phương án nhiễu này cũng trả lời nhóm 1-30 - đúng nhóm của đáp án khoá. Người chỉ cần biết nhóm có hai phương án đúng nhóm; câu không phân biệt được việc hiểu nhóm tuổi nợ. Thêm nữa, theo công thức chính bài dạy (ngày báo cáo trừ ngày mốc), 30/9 trừ 1/9 là 29 ngày, không phải 30 (đã tính lại); con số 30 chỉ ra nếu đếm cả hai đầu.",
+      "nguon": null,
+      "de_xuat": "Cho phương án nhiễu rơi vào nhóm khác, ví dụ đổi ngày báo cáo hoặc ngày mốc sao cho tính sai mốc ra trên 30 ngày (nhóm 31-60), và ghi đúng phép tính: '(= 30/9 − 1/9 ...)'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "xoá nợ là quyết định của kế toán trưởng, không phải vì đã quá hạn",
+      "loai": "ky-thuat",
+      "vi_sao": "Mâu thuẫn ngay trong bài: feynman nói 'xoá nợ là quyết định của người có thẩm quyền'. Theo hiểu biết của tôi, xử lý xoá nợ phải thu khó đòi ở Việt Nam đòi hỏi hồ sơ và hội đồng xử lý, quyết định bởi người đứng đầu doanh nghiệp/HĐQT chứ không phải kế toán trưởng một mình - chưa tra văn bản hiện hành.",
+      "nguon": null,
+      "de_xuat": "Viết 'xoá nợ là quyết định của người có thẩm quyền theo quy chế công ty, có đủ hồ sơ', thống nhất với khối feynman.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_confirm.text",
+      "quote": "khoản 36.500.000 thực ra thanh toán cho hoá đơn khác của cùng khách",
+      "loai": "su-pham",
+      "vi_sao": "Nhánh đúng (sections[9].nodes.s2.choices[0]) chỉ 'Đối chiếu với hoá đơn HD-2291' rồi ghi nhận; nhưng nhánh sai cho biết cùng khoản tiền đó thực ra trả cho hoá đơn khác. Khoản tiền không ghi số hoá đơn thì đối chiếu với riêng HD-2291 không phát hiện được điều này - bài học thật (đối chiếu mọi hoá đơn mở của khách, hỏi khách xác nhận hoá đơn) không được nói ra, và hai nhánh mô tả hai thế giới khác nhau.",
+      "nguon": null,
+      "de_xuat": "Sửa nhãn nhánh đúng thành 'Đối chiếu với các hoá đơn còn mở của K-045 và hỏi khách khoản này trả cho hoá đơn nào' và giữ nguyên số node/ending.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Tính tuổi nợ bằng một cột",
+      "loai": "su-pham",
+      "vi_sao": "Đây là heading duy nhất của bài. Phần sau (đọc biểu đồ, giọng nhắc theo nhóm, soạn prompt, dữ liệu nhạy cảm, khách nói đã chuyển khoản) không có heading nào, nên đọc riêng các heading không ra dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước sections[5] và sections[6], ví dụ 'Nhóm khác nhau vì lý do quá hạn khác nhau', không chèn khối trước khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "subtitle",
+      "quote": "Xếp công nợ phải thu theo tuổi nợ bằng bảng tính",
+      "loai": "su-pham",
+      "vi_sao": "Bài hứa làm bằng bảng tính nhưng không cho một công thức nào (cột số ngày quá hạn, công thức xếp nhóm, kẹp giá trị âm về trong hạn, tổng theo nhóm). Người học phải tự nghĩ cách làm cột - phần ứng dụng gắn với bảng tính dừng ở mô tả.",
+      "nguon": null,
+      "de_xuat": "Thêm vào sections[3] một khối code language text với công thức cột số ngày quá hạn và công thức xếp nhóm, ghi kết quả mẫu cho 2-3 dòng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4]",
+      "quote": "Kiểm sao kê xem khoản đó đã về chưa rồi mới trả lời khách",
+      "loai": "quiz",
+      "vi_sao": "Cách xử lý khi khách nói đã chuyển khoản chỉ được dạy trong khối scenario sections[9] - khối thực hành thứ hai, nằm trong mục gập 'Học sâu hơn' mà phần lớn người học không mở; thân bài chỉ có một câu gián tiếp trong bản nháp aiLab.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào callout sections[8] hoặc paragraph sections[5]: lời khách nói đã trả chỉ là thông tin, sao kê mới là bằng chứng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "whyItMatters",
+      "quote": "Một con số tổng công nợ phải thu không cho biết khoản nào đáng lo.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ý 'tổng không đủ, phải xếp theo tuổi nợ' lặp ở whyItMatters, lead, explanation câu mở đầu, quiz[1], keyTakeaways[0] và summary.keyIdea; realWorldExample lặp lại đúng số liệu của chart và nội dung của comparison thay vì thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Giữ ý ở whyItMatters và lead; cho realWorldExample một tình tiết khác (ví dụ một khách lớn trả đều bỗng trượt sang 61-90) và cho keyTakeaways[0] nêu hệ quả hành động.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].left.text",
+      "quote": "kèm số hoá đơn và số tài khoản công ty đã dùng trước đó",
+      "loai": "su-pham",
+      "vi_sao": "Thân bài nói tin nhắc nên kèm số tài khoản công ty, còn quiz[2].explanation nói 'Số tài khoản và thông tin cá nhân không cần cho việc soạn nháp và không nên đưa vào'. Không sai hẳn (có thể tự chèn sau), nhưng bài không nói rõ, người học dễ thấy hai chỗ ngược nhau.",
+      "nguon": null,
+      "de_xuat": "Ở quiz[2].explanation nói rõ: số tài khoản công ty tự chèn vào bản cuối sau khi AI soạn nháp, không cần đưa cho AI.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].nodes.bad_delete.text",
+      "quote": "còn báo cáo tuổi nợ tháng trước bị sai",
+      "loai": "bien-tap",
+      "vi_sao": "Công nợ bị xoá trong tháng này thì báo cáo tuổi nợ của kỳ này (hoặc kỳ đang lập) sai, không phải tháng trước.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'báo cáo tuổi nợ cuối tháng bị sai'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[4].data", "ket_qua": "khop", "ghi_chu": "Bài không có khối code/exercise. Đã cộng lại bằng python: 640+210+95+48+37 = 1030, khớp tổng 1.030 triệu; 640/1030 = 62% nên 'hơn một nửa còn trong hạn' đúng."},
+    {"where": "quiz[0]", "ket_qua": "khop", "ghi_chu": "date(30/9) - date(10/9) = 20 ngày, khớp đáp án; date(30/9) - date(1/9) = 29 ngày, không phải 30 như phương án nhiễu ghi."},
+    {"where": "sections[7].task", "ket_qua": "khop", "ghi_chu": "Hạn 18/9, quá 12 ngày tính tới 30/9 - khớp ngày báo cáo của quiz[0]."}
+  ],
+  "cau_can_tra_nguon": [
+    "xoá nợ là quyết định của kế toán trưởng, không phải vì đã quá hạn — tra quy định hiện hành (Thông tư 48/2019/TT-BTC hoặc văn bản thay thế) về thẩm quyền và hồ sơ xử lý xoá nợ phải thu khó đòi."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Số liệu nhất quán xuyên bài (biểu đồ, ví dụ thực tế, câu luyện tập 75 ngày/48 triệu, ngày 18/9 + 12 = 30/9) và aiLab cho thấy rõ AI bịa số khi thiếu dữ kiện.",
+  "giong_van": "Câu ngắn, tiếng Việt tự nhiên, giọng nghiệp vụ thực tế; nhưng thân bài mỏng, chỉ một heading nên phần sau đọc như chuỗi khối hơn là mạch lập luận."
+}

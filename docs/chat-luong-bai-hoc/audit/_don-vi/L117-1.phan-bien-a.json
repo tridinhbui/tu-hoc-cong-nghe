@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "dich-truc-tiep-cuoc-goi-voi-doi-tac-nuoc-ngoai",
+    "where": "sections[4].steps[2].detail",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Bài mô tả dịch ngược chỉ có một chiều ở mọi chỗ: bước flow, mục list ('dịch ngược câu của mình'), lời giải quiz ('dịch sang ngôn ngữ của người kia và xem nghĩa có lệch không'), keyTakeaways và application. Không chỗ nào bảo dịch kết quả trở lại tiếng Việt rồi so với câu gốc, nên người không đọc được ngôn ngữ đích không có gì để so. Bài cùng chủ đề ban-dich-nghe-tron-nhung-sai-nghia-mot-tu dạy đúng là dịch hai chiều trong phiên mới. Hạ xuống Medium vì đây không phải lớp bảo vệ chính: bước 'nhắc lại bằng lời' rồi 'người kia xác nhận' vẫn đúng và vẫn chặn được lỗi.",
+    "bang_chung": "Dò chuỗi 'ịch ngược' trong lessons-data/dich-truc-tiep-...json: quiz explanation 'dịch sang ngôn ngữ của người kia và xem nghĩa có lệch không'; ban-dich-nghe-tron-...json: 'Dịch ngược bằng một phiên trò chuyện mới (không cho AI thấy bản gốc) rồi so với gốc'."
+  },
+  {
+    "slug": "dich-mot-doan-hoi-thoai-kiem-so-va-don-vi",
+    "where": "practicePrompt.question",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bản gốc tự cho thấy nó theo quy ước nào: '2.500 units' (đếm đơn vị, phải là số nguyên) đi cùng '1,2 kg' chỉ hợp lý khi chấm ngăn nghìn và phẩy là thập phân. Theo quy ước Anh, '1,2' không phải cách viết hợp lệ. Đó chính là quy ước tiếng Việt mà bài dạy ở sections[3] ('tiếng Việt viết 1.500 cho một nghìn năm trăm và 1,5 cho một rưỡi'), nên nói 'quy ước bài không hề dạy' là sai. Lời giải không tự mâu thuẫn: nó ghi nhận '1.2 kg' lệch với cách đọc Việt, tức đúng là bản dịch đã đổi sai. Nhiễu 'Chỉ cần sửa 1.2 kg' vẫn sai vì chữ 'chỉ', bởi 2,5 cũng sai. Phần còn lại có thật nhưng nhẹ: đáp án đúng không nhắc tới kg trong khi lời giải bảo 'soi cả ba', và câu 'Email gốc' lại có chữ tiếng Việt 'mỗi thùng'.",
+    "bang_chung": "Bản gốc: '2.500 units' và '1,2 kg'. Đọc theo quy ước Anh thì ra 2,5 đơn vị và '1,2' không hợp lệ. Đọc theo quy ước VN/châu Âu thì ra 2500 đơn vị và 1,2 kg, nhất quán."
+  },
+  {
+    "slug": "dich-mot-doan-hoi-thoai-kiem-so-va-don-vi",
+    "where": "quiz[0].options[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép biến đổi ghi trong ngoặc không ra con số đứng bên cạnh. Thay dấu phẩy trong '1,500' bằng chữ số 0 thì ra 10500, không phải 150. Muốn ra 150 thì phải bỏ một chữ số 0, và cách đó cũng không phải sai lầm phổ biến. Lời giải còn tự thừa nhận hai nhiễu là 'tự bịa ra cách quy đổi không có thật', trái luật 3. Nhiễu kia (1,5 × 10.000 = 15000) tính ra đúng số. Hạ xuống Medium vì đáp án vẫn được khoá đúng ('Một nghìn năm trăm').",
+    "bang_chung": "'1,500' thay ',' bằng '0' thì ra '10500', khác 150. Kiểm thêm 1.5*10000 = 15000, nhiễu này đúng số."
+  },
+  {
+    "slug": "dich-mot-doan-hoi-thoai-kiem-so-va-don-vi",
+    "where": "quiz[4].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Đúng là thân bài không dạy thang dài (billion = 10^12). sections[3] và sections[5] chỉ nói 'triệu, tỷ mà nhầm một bậc'. Lời giải cũng không nói 'khác' là khác thế nào, mà chuyển sang lý do 'nhiều số không dễ nhầm'. Tuy vậy, nội dung đáp án đúng về sự thật, và các nhiễu loại được bằng kiến thức trong bài ('luôn cùng nghĩa ở mọi nơi', đổi sang million thì sai nghìn lần). Vì vậy đây là lỗ hổng sư phạm nhỏ, không phải lỗi High.",
+    "bang_chung": "Đã đọc sections[0..10]: không có chữ 'billion', '10^12' hay 'milliard'. Lời giải: 'Ngày nay billion thường là mười mũ chín, khớp với tỷ' mà không nêu nghĩa cũ."
+  },
+  {
+    "slug": "giong-doc-tao-bang-ai-cho-ban-tin-noi-bo",
+    "where": "quiz[2].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Phép tính trong ngoặc ra 45.000, không phải 450, nên nhiễu không mang đúng phép tính sinh ra nó (luật 3). Lời giải còn né bằng câu 'nhân ra số vô lý'. Mức Critical bị thổi phồng: đáp án khoá đúng (300 ÷ 150 = 2 phút, khớp biểu đồ x / wpm * 60), người học không bị chấm sai. Đây là nhiễu có chú thích sai số học.",
+    "bang_chung": "python3: 300*150 = 45000; 300/150 = 2.0; 150/300 = 0.5"
+  },
+  {
+    "slug": "giong-doc-tao-bang-ai-cho-ban-tin-noi-bo",
+    "where": "quiz[3].explanation",
+    "verdict": "chua-du-bang-chung",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tôi không mở được nguồn chính thống để kiểm: lượt WebSearch đã hết hạn mức và EUR-Lex trả về trang rỗng. Theo hiểu biết của tôi (chưa kiểm lại): Điều 50 Đạo luật AI EU áp từ 2/8/2026. Nghĩa vụ đánh dấu âm thanh tổng hợp đặt lên nhà cung cấp hệ thống, còn nghĩa vụ công bố đặt lên bên dùng cho deepfake (nội dung giống người thật). Một giọng AI chung cho bản tin nội bộ không rõ có thuộc diện đó. Luật Công nghiệp công nghệ số 71/2025/QH15 (hiệu lực 1/1/2026) có thể có điều khoản về dấu hiệu nhận dạng sản phẩm do AI tạo, nhưng chưa xác minh được phạm vi. Vì vậy khẳng định tuyệt đối 'không có quy định chung nào' là đáng ngờ, nhưng nhiễu 'luật bắt buộc MỌI bản tin nội bộ' cũng không chắc đã đúng. Đáp án khoá (minh bạch với người nghe) vẫn đúng. Nên làm mềm lời giải thành 'tuỳ quy định nơi bạn làm, hỏi pháp chế' thay vì phủ định tuyệt đối.",
+    "bang_chung": "Không có trích dẫn: WebSearch báo 'web search budget is used up'; WebFetch https://eur-lex.europa.eu/eli/reg/2024/1689/oj trả nội dung rỗng."
+  }
+]

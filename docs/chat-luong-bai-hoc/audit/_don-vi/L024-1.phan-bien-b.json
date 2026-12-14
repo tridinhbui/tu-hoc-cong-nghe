@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "co-so-du-lieu-la-gi",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Khẳng định 'không tình huống nào sửa được bằng cách viết mã cho khéo hơn' sai về kỹ thuật và mâu thuẫn trực tiếp với callout sections[5] của chính bài ('Viết lại được, nhưng sẽ tệ hơn'). Mất điện giữa lúc ghi có cách chữa chuẩn (ghi tệp tạm, fsync, rename nguyên tử); ghi đồng thời chữa được bằng khoá tệp; lọc phức tạp thì tự dựng chỉ mục được. Lập luận đúng là 'tự viết được nhưng tốn và dễ sai'. Explanation của câu mở đầu lặp lại cùng khẳng định. Lỗi có thật nhưng là phóng đại trong khung lập luận, ý chính của bài (nên dùng CSDL) vẫn đúng, nên Medium thay vì High.",
+    "bang_chung": "https://docs.python.org/3/library/os.html#os.replace : 'If successful, the renaming will be an atomic operation (this is a POSIX requirement).' Và sections[5] của bài: 'Viết lại được, nhưng sẽ tệ hơn và tốn nhiều tháng.'"
+  },
+  {
+    "slug": "co-so-du-lieu-la-gi",
+    "where": "sections[4].items[2]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "'không có cách nào lách' sai: tệp lớn hơn RAM vẫn xử lý được bằng đọc tuần tự theo dòng/khối, seek, mmap. Bằng chứng nội tại: SQLite (sections[8]) chính là mã ghi vào đúng một tệp và đọc tệp lớn hơn bộ nhớ, còn callout sections[5] liệt kê 'đọc theo phần' như thứ bạn sẽ tự viết. quiz[2].explanation ('mọi cách viết mã cho khéo cũng không đổi được điều đó') lặp lại khẳng định sai. Điều đúng chỉ là mẫu 'đọc hết lên bộ nhớ' hỏng, không phải tệp hỏng.",
+    "bang_chung": "Nội tại bài: sections[5] 'khoá ghi, nhật ký phục hồi, đọc theo phần, và bộ lọc có chỉ mục. Viết lại được'; sections[8] 'SQLite là một thư viện ... ghi vào đúng một tệp'."
+  },
+  {
+    "slug": "co-so-du-lieu-la-gi",
+    "where": "sections[9].starter",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Đã chạy: chuyển 'doc_2 = tep[\"so_du\"]' xuống sau dòng ghi đầu tiên là in 'Số dư: 1150', khớp expectedOutput mà không dùng sqlite3. Lời giải chạy hai UPDATE tuần tự trên một kết nối, không có đồng thời nào, nên không chứng minh 'cơ sở dữ liệu tự tuần tự hoá'; đầu ra không phụ thuộc vào việc dùng CSDL, trái quy tắc 'make the output depend on the work' của AGENTS.md. Đây là bài tập hình thành (không làm sai điểm quiz) nên Medium.",
+    "bang_chung": "python3: tep={'so_du':1000}; doc_1=tep['so_du']; tep['so_du']=doc_1+100; doc_2=tep['so_du']; tep['so_du']=doc_2+50; print -> 'Số dư: 1150'"
+  },
+  {
+    "slug": "khoa-chinh-khoa-ngoai-va-quan-he",
+    "where": "quiz[3].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Câu hỏi 'Vì sao cột chứa danh sách ngăn cách bằng dấu phẩy là cách sai?' không giới hạn 'lý do chính'. Va chạm ký tự phân cách là nhược điểm thật và được nêu phổ biến (chương Jaywalking trong SQL Antipatterns của Bill Karwin bàn cả chọn ký tự phân cách lẫn giới hạn độ dài danh sách, tức cả options[3] lẫn options[1]). Người hiểu bài có thể bảo vệ options[3]. Giảm nhẹ: bài nói về 'danh sách mã', mà mã thường không chứa dấu phẩy, và đáp án khoá rõ ràng đầy đủ hơn. Tôi không tra lại được nguồn trực tuyến cho Karwin trong lượt này (hết lượt tìm kiếm), nên trích dẫn đó dựa trên hiểu biết chung.",
+    "bang_chung": "python3: 'Hà Nội, Việt Nam,Đà Nẵng'.split(',') -> ['Hà Nội', ' Việt Nam', 'Đà Nẵng'], 3 phần tử thay vì 2 giá trị dự định."
+  }
+]

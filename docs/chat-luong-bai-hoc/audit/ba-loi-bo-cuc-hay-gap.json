@@ -1,0 +1,122 @@
+{
+  "slug": "ba-loi-bo-cuc-hay-gap",
+  "id": 212,
+  "unit": "L016-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 3,
+    "T3": 2,
+    "T4": 3,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 58.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[2].options[1]",
+      "quote": "Khi phần tử nằm trong một vùng chứa có kiểu bố cục là flexbox hoặc lưới",
+      "loai": "dap-an",
+      "vi_sao": "Câu hỏi 'chỉ có tác dụng khi nào', đáp án khoá là 'đã đặt kiểu định vị khác tĩnh', nhưng phần tử con của flex/grid nhận z-index mà không cần position - chính explanation thừa nhận 'Ngoại lệ là phần tử con của flexbox và lưới'. Phương án nhiễu này cũng là một điều kiện đúng; người hiểu bài bảo vệ được nó, và chữ 'chỉ' làm đáp án khoá sai theo nghĩa đen.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành 'Vì sao z-index: 9999 trên một div bình thường (không phải con của flex/grid) không có tác dụng?', hoặc thay phương án nhiễu bằng một sai lầm thật (ví dụ 'Khi giá trị lớn hơn của mọi phần tử trên trang').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "Phần tử con không bao giờ vượt lên trên anh em của cha nó, dù giá trị đặt lớn tới đâu",
+      "loai": "ky-thuat",
+      "vi_sao": "Đáp án khoá phát biểu tuyệt đối và sai trong trường hợp chung: con chỉ bị khoá vào vị trí của ngữ cảnh cha. Nếu ngữ cảnh của cha nằm trên anh em của cha (cha z-index 3, anh em z-index 2) thì con vẫn ở trên anh em đó. Điều đúng là z-index của con chỉ so được trong ngữ cảnh cha; thứ tự với bên ngoài do cha quyết định. Feynman (toà B 'cao hơn') nói đúng điều kiện này, đáp án thì không.",
+      "nguon": null,
+      "de_xuat": "Sửa phương án thành 'Thứ tự của con so với phần tử bên ngoài do ngữ cảnh của cha quyết định, giá trị của con lớn tới đâu cũng vậy'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].left.text",
+      "quote": "Thuộc tính thứ tự chồng lớp chỉ hoạt động khi phần tử đã rời khỏi kiểu định vị tĩnh mặc định.",
+      "loai": "ky-thuat",
+      "vi_sao": "Thân bài và keyTakeaways[3] nêu quy tắc tuyệt đối; ngoại lệ con của flex/grid (phổ biến trong bố cục hiện đại mà bài 207, 208 dạy) chỉ có trong lời giải quiz[2]. Quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Thêm mệnh đề 'hoặc là con trực tiếp của flex/grid' vào comparison và keyTakeaways[3].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "Thêm tạm một đường viền cho mọi phần tử để nhìn thấy cái nào vượt ra ngoài",
+      "loai": "ky-thuat",
+      "vi_sao": "Với cách tính kích thước mặc định (content-box) mà chính exercise của bài mô phỏng, viền cộng thêm vào chiều rộng: thêm 1px viền cho ảnh 375px làm nó thành 377px và tự tạo ra tràn ngang giả. Mẹo chuẩn là outline, vì outline không chiếm chỗ trong bố cục. Bài không nhắc điều này, application cũng dặn 'Thêm tạm một quy tắc viền'.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'thêm tạm outline cho mọi phần tử (outline không làm phần tử rộng thêm như viền)', và nói một câu vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].items[1]",
+      "quote": "Một dòng chữ dài không ngắt được, thường là địa chỉ mạng hoặc mã dài.",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói cách sửa 'rất ngắn' nhưng chỉ đưa cách sửa cho ảnh; hai thủ phạm còn lại (chữ dài không ngắt, phần trăm cộng đệm) không có cách sửa nào - không overflow-wrap, không nối với box-sizing: border-box mà bài 206 đã dạy.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu sửa cho mỗi thủ phạm: overflow-wrap: anywhere cho chữ dài; box-sizing: border-box (bài 206) cho phần trăm cộng đệm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Phản xạ thường thấy là đặt thuộc tính ẩn tràn cho toàn trang.",
+      "loai": "bien-tap",
+      "vi_sao": "Tên thuộc tính CSS bị dịch tự chế trong toàn thân bài: 'thuộc tính ẩn tràn' (overflow: hidden), 'thuộc tính nổi' (float), 'thứ tự chồng lớp' (z-index), 'chiều rộng tối đa' (max-width), 'kiểu định vị tĩnh' (position: static). Tên gốc chỉ lộ ở feynman và scenario (nằm trong 'Học sâu hơn'); người học không tra hay gõ được thuộc tính nào từ phần chính.",
+      "nguon": null,
+      "de_xuat": "Giữ tên thuộc tính gốc trong ngoặc ở lần đầu: 'thuộc tính nổi (float)', 'z-index', 'max-width: 100%'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].text",
+      "quote": "Suốt nhiều năm người ta xử lý bằng đủ loại mẹo dọn dẹp.",
+      "loai": "su-pham",
+      "vi_sao": "Bài về ba lỗi CSS có cách sửa ngắn mà không có một dòng CSS nào: không img { max-width: 100%; height: auto }, không display: flex thay float, không ví dụ cha có opacity nhốt hộp thoại. Exercise là phép cộng JS mô phỏng mô hình hộp, có ích nhưng không cho thấy CSS sửa lỗi.",
+      "nguon": null,
+      "de_xuat": "Thêm một khối code css ngắn cho mỗi lỗi (3-4 dòng), caption nói triệu chứng biến mất vì sao.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Nó giấu được triệu chứng, nhưng phần nội dung bị đẩy ra ngoài vẫn không ai xem được",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'ẩn tràn giấu triệu chứng, mất cơ hội phát hiện' lặp gần nguyên văn ở explanation câu mở đầu, callout, scenario nút 'hide' và keyTakeaways[0]; ví dụ 'chín nghìn - anh em của cha có giá trị hai' lặp ở comparison, quiz[3].explanation và feynman.",
+      "nguon": null,
+      "de_xuat": "Giữ ở callout; các vị trí khác thêm góc nhìn mới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Chạy bằng node: in the-gia: 340px vua - không khớp expectedOutput, tức starter trượt đúng như thiết kế."
+    },
+    {
+      "where": "sections[11] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node in đúng 4 dòng expectedOutput (352/375/376 TRAN/342). Muốn qua phải cộng 2*dem + 2*vien; sửa vặt kiểu đổi > thành >= làm anh thành TRAN nên không qua."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Mỗi lỗi đi từ triệu chứng tới nguyên nhân cụ thể, và feynman toà nhà giải thích ngữ cảnh chồng lớp đúng cơ chế; exercise trượt-trước-qua-sau phụ thuộc vào hiểu mô hình hộp.",
+  "giong_van": "Câu ngắn, rõ, giọng người giải thích, nhưng tên thuộc tính CSS bị Việt hoá xuyên suốt và vài ý lặp ở bốn vị trí."
+}

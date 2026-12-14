@@ -1,0 +1,151 @@
+{
+  "unit": "L030-3",
+  "ghi_chu_chung": "Ngân sách WebSearch của lượt chạy đã hết (giới hạn dùng chung 200 lượt) trước khi tra được truy vấn nào. Mở trực tiếp: thuvienphapluat.vn bị chặn 403; vbpl.vn chỉ tải giao diện; PDF trên datafiles.chinhphu.vn là bản quét ảnh không đọc được. Chỉ xác nhận được qua vanban.chinhphu.vn rằng Luật 45/2019/QH14 (Bộ luật Lao động) ban hành 20-11-2019, hiệu lực 01-01-2021. Nội dung từng điều luật nêu trong ghi_chu là hiểu biết của người xác minh, CHƯA đối chiếu với toàn văn, nên các kết luận để chua-xac-minh. Cần một lượt tra lại có ngân sách tìm kiếm.",
+  "claims": [
+    {
+      "slug": "cam-ket-dao-tao-va-rang-buoc",
+      "where": "explanation; keyTakeaways[0]; practicePrompt.question",
+      "quote": "số tiền phải hoàn thường không rõ ràng khi ký",
+      "claim": "Khi ký cam kết đào tạo, số tiền phải hoàn thường không được ghi rõ; bài gợi ý người học tự hỏi con số tối đa.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=198540", "trich": "Luật 45/2019/QH14, Bộ Luật Lao động, hiệu lực 01-01-2021"}
+      ],
+      "de_xuat": "Sau khi đối chiếu toàn văn Điều 62 BLLĐ 2019: thêm một câu rằng khi công ty trả tiền đào tạo thì luật bắt buộc lập hợp đồng đào tạo bằng văn bản, ghi rõ chi phí đào tạo, thời hạn cam kết làm việc và trách nhiệm hoàn trả. Như vậy 'không nêu con số cụ thể' (practicePrompt) là thiếu nội dung luật đòi, chứ không chỉ là chuyện thương lượng.",
+      "ghi_chu": "Theo hiểu biết của người xác minh (chưa mở được toàn văn): Điều 62 BLLĐ 2019 bắt buộc ký hợp đồng đào tạo khi NLĐ được đào tạo bằng kinh phí của NSDLĐ. Hợp đồng phải có chi phí đào tạo, thời hạn cam kết làm việc và trách nhiệm hoàn trả. Chi phí đào tạo là các khoản có chứng từ hợp lệ: người dạy, tài liệu, trường lớp, máy móc, vật liệu thực hành, hỗ trợ người học, cùng tiền lương và BHXH/BHYT/BHTN trong thời gian học (đào tạo ở nước ngoài thì có thêm đi lại, sinh hoạt). Nếu đúng như vậy, danh sách khoản trong bài (học phí, đi lại, lương) là đúng. Nhưng câu 'thường không rõ ràng khi ký' cần nói thêm rằng luật đòi ghi rõ. BLLĐ 2019 còn hiệu lực ở 2026-11 theo trang Chính phủ; chưa kiểm được sửa đổi sau 2024."
+    },
+    {
+      "slug": "cam-ket-dao-tao-va-rang-buoc",
+      "where": "sections[7].nodes.ky-phan-con-lai.text",
+      "quote": "cấm làm cho đối thủ trong 12 tháng ở toàn bộ ngành, nên bạn không thể nhận hầu hết lời mời tốt",
+      "claim": "Một điều khoản không cạnh tranh 12 tháng, phạm vi toàn ngành, thật sự ngăn bạn nhận phần lớn lời mời.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Giữ ý 'đọc phạm vi và thời hạn', nhưng sửa kết cục để không ngầm khẳng định điều khoản chắc chắn có hiệu lực, ví dụ: 'bạn phải tốn công tìm hiểu nó có ràng buộc thật không, và nhiều nơi tuyển ngại nhận người đang vướng tranh chấp'. Nếu muốn nêu luật, dẫn khoản 2 Điều 21 BLLĐ 2019 và Thông tư 10/2020/TT-BLĐTBXH sau khi đã đối chiếu toàn văn.",
+      "ghi_chu": "Theo hiểu biết của người xác minh: BLLĐ 2019 (khoản 2 Điều 21) và Thông tư 10/2020/TT-BLĐTBXH chỉ cho thỏa thuận bằng văn bản về bảo vệ bí mật kinh doanh, bí mật công nghệ (nội dung, thời hạn, quyền lợi, bồi thường) với NLĐ làm việc liên quan trực tiếp tới bí mật đó. Không có điều nào quy định thẳng về không cạnh tranh sau nghỉ việc. Hiệu lực thi hành ở VN đang tranh cãi: một số bản án tuyên vô hiệu vì hạn chế quyền làm việc, một số công nhận khi gắn với bí mật kinh doanh và có bù đắp. Câu trong bài là kết cục của kịch bản, không phải phát biểu luật, nên rủi ro thấp. Tuy vậy, nó ngầm cho rằng điều khoản rộng như thế sẽ được thi hành. quiz[1] đặt 'không có giá trị thực thi trong phần mềm' làm phương án sai, và đáp án đúng ('xem phạm vi và thời hạn') vẫn an toàn."
+    },
+    {
+      "slug": "cam-ket-dao-tao-va-rang-buoc",
+      "where": "practicePrompt.explanation",
+      "quote": "Cả hai đề nghị này đều phổ biến và thường được chấp nhận",
+      "claim": "Đề nghị ghi rõ mức hoàn tối đa và xin hoàn giảm dần là phổ biến và thường được công ty ở VN chấp nhận.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Hạ thành 'đều là đề nghị hợp lý, nhiều nơi chấp nhận được' hoặc bỏ 'thường được chấp nhận'. Không có số liệu nào đỡ cho tần suất này.",
+      "ghi_chu": "Không tra được khảo sát nào về tỷ lệ chấp nhận. Nếu Điều 62 đúng như ghi chú ở trên (bắt buộc ghi chi phí đào tạo), thì đề nghị thứ nhất là đòi điều luật đã yêu cầu, có thể nói mạnh hơn. Đề nghị thứ hai (giảm dần) chưa có nguồn."
+    },
+    {
+      "slug": "cam-ket-dao-tao-va-rang-buoc",
+      "where": "quiz[3].options[1] (phương án sai)",
+      "quote": "Nó được tính vào thu nhập chịu thuế nên phần thực nhận thấp hơn con số được công bố",
+      "claim": "Phương án bị chấm sai: thưởng ký hợp đồng là thu nhập chịu thuế TNCN nên thực nhận thấp hơn con số công bố.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Nếu xác nhận được rằng thưởng ký hợp đồng là thu nhập chịu thuế từ tiền lương, tiền công: phương án sai này đang đúng về mặt sự thật, nên người học hiểu thuế dễ bị chấm sai. Khi đó viết lại thành một nhầm lẫn thật, ví dụ 'Nó được miễn thuế vì là khoản thưởng một lần, nên thực nhận bằng con số công bố'.",
+      "ghi_chu": "Theo hiểu biết của người xác minh: các khoản thưởng bằng tiền gắn với việc làm được tính là thu nhập từ tiền lương, tiền công và chịu thuế TNCN (Luật Thuế TNCN; Thông tư 111/2013/TT-BTC). Chưa mở được văn bản để xác nhận. Nếu đúng thì đây là lỗi kiểu 'phương án sai mà lại đúng', Medium/High về chất lượng quiz. Câu hỏi có hỏi 'đặc điểm' nên đáp án đúng vẫn bảo vệ được, nhưng phương án này không phải một nhầm lẫn."
+    },
+    {
+      "slug": "cam-ket-dao-tao-va-rang-buoc",
+      "where": "explanation; sections[5].task; sections[6]",
+      "quote": "nó có thể gồm học phí, chi phí đi lại, và cả lương trả trong thời gian đào tạo",
+      "claim": "Chi phí đào tạo phải hoàn có thể gồm học phí, đi lại và lương trong thời gian đào tạo.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa nếu toàn văn Điều 62 khoản 3 khớp với ghi chú.",
+      "ghi_chu": "Theo hiểu biết của người xác minh, danh sách này khớp với định nghĩa chi phí đào tạo ở khoản 3 Điều 62 BLLĐ 2019, gồm cả tiền lương và các khoản bảo hiểm trong thời gian học. Bài tập tính hoàn giảm dần (30.000.000 đồng / 12 tháng) đã ghi là minh hoạ, không phải mức luật định."
+    },
+    {
+      "slug": "esop-va-vesting",
+      "where": "sections[0].text",
+      "quote": "Phần thù lao không phải tiền mặt xuất hiện ngày càng nhiều trong các lời mời ở Việt Nam.",
+      "claim": "Xu hướng: ngày càng nhiều lời mời ở VN có phần thù lao không phải tiền mặt (ESOP).",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không có số liệu thì viết lại thành phát biểu không cần số liệu, ví dụ 'Một số lời mời ở công ty khởi nghiệp và công ty công nghệ tại Việt Nam có thêm phần cổ phần thưởng'.",
+      "ghi_chu": "Không tra được báo cáo thị trường (TopDev, ITviec, Navigos...) về tỷ lệ lời mời IT ở VN có ESOP tới 2026-11. 'Ngày càng nhiều' là khẳng định xu hướng, cần số liệu."
+    },
+    {
+      "slug": "esop-va-vesting",
+      "where": "explanation; diagram; practicePrompt.explanation",
+      "quote": "thường trong ba tới bốn năm, và rất phổ biến là có một mốc chặn ở năm đầu",
+      "claim": "Vesting thường kéo dài 3–4 năm với mốc chặn 1 năm, sau đó trao theo tháng hoặc quý.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Đây là cấu trúc chuẩn rộng rãi trong ngành khởi nghiệp (4 năm, mốc chặn 1 năm, trao theo tháng). Người xác minh khá chắc là đúng nhưng không mở được nguồn trong lượt này."
+    },
+    {
+      "slug": "esop-va-vesting",
+      "where": "quiz[1].explanation; sections[3].concepts[3]",
+      "quote": "công ty bán lại, niêm yết, hoặc mở đợt mua lại cổ phần của nhân viên",
+      "claim": "Cổ phần công ty chưa niêm yết chỉ thành tiền qua sự kiện thanh khoản: bán công ty, niêm yết, hoặc mua lại.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa.",
+      "ghi_chu": "Đúng về khái niệm. Bài không nêu thuế TNCN khi nhận hoặc chuyển nhượng cổ phần ESOP ở VN. Đó là thiếu sót có thể bổ sung, không phải khẳng định sai."
+    },
+    {
+      "slug": "esop-va-vesting",
+      "where": "quiz[2].options[0] (phương án sai)",
+      "quote": "Vì các công ty có nghĩa vụ công bố tỷ lệ này cho người lao động theo quy định hiện hành",
+      "claim": "Phương án sai: công ty có nghĩa vụ pháp lý công bố tỷ lệ cổ phần cho NLĐ.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không cần sửa nếu xác nhận không có quy định như vậy cho công ty chưa niêm yết.",
+      "ghi_chu": "Người xác minh không biết quy định nào buộc công ty chưa niêm yết ở VN công bố tỷ lệ ESOP cho người nhận, nên phương án này hợp lý khi để là sai. Chưa kiểm bằng nguồn."
+    },
+    {
+      "slug": "doc-tin-tuyen-dung",
+      "where": "quiz[2].explanation; quiz[2].options[0]",
+      "quote": "Suy diễn từ việc thiếu thông tin này gần như luôn sai vì phần lớn tin ở Việt Nam đều không ghi.",
+      "claim": "Phần lớn tin tuyển dụng ở VN không ghi khoảng lương.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Bỏ 'phần lớn' và 'gần như luôn sai', viết thành 'nhiều tin ở Việt Nam chỉ ghi Thỏa thuận hoặc Cạnh tranh, nên việc thiếu khoảng lương tự nó không nói lên nhiều'. Đáp án đúng của quiz[2] đọc thành 'là chuyện thường gặp ở Việt Nam'.",
+      "ghi_chu": "Không tra được số liệu về tỷ lệ tin IT trên TopCV hoặc ITviec có ghi khoảng lương tới 2026-11. Theo quan sát chung, các nền tảng này có trường lương nhưng nhiều tin để 'Thỏa thuận', còn một số nền tảng ẩn lương với người chưa đăng nhập. 'Phần lớn' chưa có nguồn, và chữ 'gần như luôn sai' quá mạnh."
+    },
+    {
+      "slug": "doc-tin-tuyen-dung",
+      "where": "practicePrompt.explanation",
+      "quote": "Bảy trên mười là tỷ lệ tốt hơn phần lớn hồ sơ mà vị trí đó nhận được.",
+      "claim": "Hồ sơ đáp ứng 7/10 yêu cầu tốt hơn phần lớn hồ sơ một vị trí nhận được.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Viết lại thành phát biểu không cần số liệu, ví dụ 'Bảy trên mười, với phần lớn nhóm cốt lõi, đã là một hồ sơ đáng nộp; người tuyển hiếm khi nhận được hồ sơ đủ mọi dòng'.",
+      "ghi_chu": "Không có số liệu công khai đáng tin về mức đáp ứng yêu cầu trung bình của hồ sơ nộp vào. Con số hay được trích (người ta chỉ nộp khi đáp ứng 100% hoặc 60%) lấy từ một báo cáo nội bộ, đã bị chất vấn, và không đo điều bài nói."
+    },
+    {
+      "slug": "doc-tin-tuyen-dung",
+      "where": "explanation",
+      "quote": "Rất ít vị trí nhận được ứng viên đủ mọi gạch đầu dòng, và người tuyển biết điều đó.",
+      "claim": "Hiếm có ứng viên đáp ứng đủ mọi yêu cầu trong tin.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Chấp nhận được như nhận định nghề nghiệp. Nếu muốn chặt hơn, dùng 'thường' thay vì khẳng định tần suất.",
+      "ghi_chu": "Nhận định thực hành phổ biến trong tuyển dụng, không có số liệu đo được. Câu không ràng buộc người học làm gì sai."
+    },
+    {
+      "slug": "doc-tin-tuyen-dung",
+      "where": "sections[4].text; sections[6].steps[4].detail",
+      "quote": "Chi phí của một hồ sơ bị loại gần như bằng không",
+      "claim": "Nộp rồi bị loại gần như không tốn gì.",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [],
+      "de_xuat": "Không bắt buộc sửa. Có thể thêm ngoại lệ: một số công ty ghi nhận lần nộp trước, hoặc giới hạn số lần nộp lại trong một khoảng thời gian.",
+      "ghi_chu": "Đây là lập luận, không phải số liệu. Có ngoại lệ thực tế (thời gian chờ trước khi được nộp lại vào cùng một công ty), nhưng không làm người học hành động sai."
+    }
+  ]
+}

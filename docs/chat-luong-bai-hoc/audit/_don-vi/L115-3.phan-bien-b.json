@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "hinh-nguoi-that-khuon-mat-va-su-dong-y",
+    "where": "summary.keyIdea",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi mâu thuẫn có thật ở phần dạy, nhưng mức High bị thổi phồng. Bài 2336 dạy một luật tuyệt đối: keyIdea ghi 'không bao giờ tạo giả', comparison.right ghi 'Không làm, dù có ghi chú AI' và liệt kê cả 'Tạo giọng'. Paragraph nói 'Có việc không xin phép cũng không làm' và đặt tiêu chí là người đó 'có thật sự làm và biết việc đó hay không'. Đồng ý chỉ cho 'biết' chứ không cho 'làm', nên bài loại trừ cả trường hợp đã có đồng ý. Bài kế tiếp 2337, cùng Chặng 46, lại dạy ngược lại. Quiz[4] của 2337 khoá 'Xin phép đồng nghiệp đó và ghi rõ là giọng tổng hợp', và list của nó ghi 'xin phép người đó trước rồi mới ghi giọng tổng hợp'. Bài 2355 thì khoá 'Khi chính người đó đồng ý cụ thể...'. Người học vì thế nhận hai luật khác nhau trong ba bài, trái tinh thần luật 5. Lý do hạ xuống Medium: không đáp án đã khoá nào của 2336 mâu thuẫn trực tiếp với đáp án của 2355 hay 2337. Quiz[1] của 2336 (giám đốc khen sản phẩm) không nêu có đồng ý, và không có phương án 'xin phép giám đốc', nên đáp án 'Không làm' vẫn bảo vệ được. Còn scenario 'bad_fake' là mặt người giả, không phải người thật. Mâu thuẫn nằm ở câu chữ khái quát (keyIdea, comparison, closing[1], keyTakeaways[2]), không nằm ở điểm số. Cách sửa: thêm vế ngoại lệ, ví dụ 'không tạo giả khi chưa có chính người đó đồng ý cho đúng mục đích'.",
+    "bang_chung": "2336 comparison.right: 'Không làm, dù có ghi chú AI' / 'Tạo giọng, hình hay lời của người thật'. 2337 quiz[4] khoá: 'Xin phép đồng nghiệp đó và ghi rõ là giọng tổng hợp'. 2355 quiz[2] khoá: 'Khi chính người đó đồng ý cụ thể'. Đọc từ lib/lessons-data/*.json. WebSearch đã hết lượt nên không tra được nguồn ngoài; kết luận dựa trên đối chiếu nội bộ."
+  }
+]

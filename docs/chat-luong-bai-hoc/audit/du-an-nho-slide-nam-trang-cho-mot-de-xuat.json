@@ -1,0 +1,96 @@
+{
+  "slug": "du-an-nho-slide-nam-trang-cho-mot-de-xuat",
+  "id": 2329,
+  "unit": "L114-4",
+  "doc_toan_van": true,
+  "scores": {"T1": 3, "T2": 2, "T3": 3, "T4": 2, "T5": 2, "T6": 3},
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].items[2]",
+      "quote": "Slide 3 - Chi phí: từng khoản và tổng, lấy từ báo giá thật.",
+      "loai": "su-pham",
+      "vi_sao": "Ví dụ xuyên suốt là một công cụ quản lý lịch cho cả nhóm - loại thường tính phí thuê bao theo người/tháng - nhưng bài coi chi phí là tổng một lần của ba báo giá và chốt 'Duyệt 25 triệu'. Không chỗ nào nhắc phân biệt chi phí một lần với chi phí định kỳ hay kỳ hạn của con số, nên người học có thể xin duyệt một con số chỉ đúng cho tháng/năm đầu.",
+      "nguon": null,
+      "de_xuat": "Thêm vào mô tả slide chi phí (hoặc một paragraph sau list) yêu cầu ghi kỳ hạn của từng khoản: một lần hay hằng tháng/năm, và tổng cho bao lâu.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections",
+      "quote": "Năm trang, năm câu hỏi của sếp",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading và không có khối paragraph nào; phần dạy là một list năm dòng và một flow bốn bước. Vì sao mỗi slide cần có, vì sao AI hay bịa hoặc nói giảm chi phí và rủi ro, cách viết 'cách giảm' rủi ro mà list nhắc tới - đều chỉ được nêu, không được giải thích. Đọc riêng heading không ra dàn ý lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề cho phần soát số và phần rủi ro, mỗi heading kèm một paragraph giải thích cơ chế (AI lấp chỗ trống bằng số có vẻ hợp lý; rủi ro bị nói giảm vì yêu cầu ngầm là 'thuyết phục'). Đặt sau aiLab để không đổi chỉ số khối thực hành.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].question",
+      "quote": "Bộ năm slide xin duyệt một đề xuất nên gồm những phần nào?",
+      "loai": "quiz",
+      "vi_sao": "Câu quiz đầu hỏi lại đúng câu mở đầu với cùng bốn phương án (chỉ rút gọn chữ) và cùng lời giải; nó chấm trí nhớ của câu vừa trả lời chứ không chấm áp dụng. Thêm vào đó quiz[3], practicePrompt và scenario đều kiểm cùng một phép cộng 12 + 8 + 5, nên năm câu quiz thực ra kiểm ít hơn năm ý.",
+      "nguon": null,
+      "de_xuat": "Thay quiz[0] bằng câu chẩn đoán, ví dụ đưa một bộ năm slide có lỗi (slide giải pháp nêu ba phương án không khuyến nghị, hoặc slide cuối không có hạn) và hỏi slide nào cần sửa.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[0].text",
+      "quote": "Sếp có năm phút và bạn cần một quyết định. Dự án nhỏ này gộp những gì đã học ở các bài trước",
+      "loai": "bien-tap",
+      "vi_sao": "Lead gần như chép lại whyItMatters ('Sếp có năm phút...', 'Dự án này gộp những gì bạn đã học'); keyTakeaways[0], sections[3], openingOptions[0] và quiz[0] cũng là cùng một câu liệt kê năm phần. Vi phạm luật 'mỗi ý xuất hiện một lần'.",
+      "nguon": null,
+      "de_xuat": "Viết lại lead để thêm góc nhìn (vd. vì sao năm trang chứ không mười), và đổi keyTakeaways[0] thành hệ quả thay vì liệt kê lại.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Báo giá bạn đang có, ghi rõ nguồn",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng 34 ký tự là phương án ngắn nhất rõ rệt, ba nhiễu 60-66 ký tự - ngoài dải ±20% của luật 6; hai nhiễu (giá thị trường AI biết, giá đề xuất tương tự AI nhớ) cùng là một sai lầm 'để AI đoán', nên câu gần như còn hai lựa chọn.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một nhiễu bằng sai lầm khác hẳn (vd. lấy giá niêm yết trên trang web nhà cung cấp mà không có báo giá cho số người dùng của nhóm) và đưa các phương án về cùng dải độ dài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[0]",
+      "quote": "Giới thiệu phòng, lịch sử, đội ngũ, cảm ơn",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu 'Giới thiệu phòng...' và 'Tiêu đề, mục lục...' dễ loại ngay vì không chứa chữ nào về chi phí hay quyết định; quiz[0] và quiz[2] (phương án 'Lời cảm ơn và mong sếp xem xét khi có thời gian') gần với nhiễu vô nghĩa hơn là sai lầm người học thật sự mắc.",
+      "nguon": null,
+      "de_xuat": "Dùng nhiễu là cấu trúc hợp lý nhưng thiếu một phần (vd. vấn đề, giải pháp, lợi ích, kế hoạch, cảm ơn - thiếu rủi ro và việc cần quyết).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1]",
+      "quote": "Bộ slide xin duyệt đơn giản hơn bạn nghĩ",
+      "loai": "su-pham",
+      "vi_sao": "Phép so sánh với đơn xin nghỉ phép là phần trực giác tốt nhất của bài nhưng nằm trong khối feynman, bị gập vào mục 'Học sâu hơn' nên phần lớn người học không thấy; phần thân hiển thị đi thẳng từ lead vào list.",
+      "nguon": null,
+      "de_xuat": "Đưa một câu của phép so sánh vào lead hoặc một paragraph sau heading đầu.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "quiz[3].options", "ket_qua": "khop", "ghi_chu": "Tính lại: 12+8+5=25, 12+8=20, 12×8×5=480, 12+5=17 - khớp nhãn từng phương án. Bài không có khối code/exercise nào."},
+    {"where": "sections[5] aiLab.responses[0].text", "ket_qua": "chi-doc", "ghi_chu": "12 + 8 + 5 = 25 khớp; slide 5 'Xin duyệt 25 triệu' khớp quiz[2] và scenario."}
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một ví dụ xuyên suốt (ba khoản 12, 8, 5 triệu và rủi ro bị nói giảm) được dùng nhất quán trong aiLab, scenario, practicePrompt và quiz, với số học đều đúng.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng nói với đồng nghiệp; nhưng bài thiếu hẳn paragraph nên đọc lead + heading + closing nghe giống danh mục hơn là một lập luận."
+}

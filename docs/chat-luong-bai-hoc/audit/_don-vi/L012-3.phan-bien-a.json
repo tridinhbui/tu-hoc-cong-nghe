@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "ba-loai-tin-hieu-so-lieu-nhat-ky-dau-vet",
+    "where": "sections[6].left.text",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Bài không nói gắn mã làm nhãn số liệu. Lời buộc khẳng định mã theo yêu cầu 'không thể nằm trong số liệu', nhưng chuẩn OpenTelemetry/OpenMetrics đưa trace_id vào số liệu qua exemplar, tức là đúng cơ chế nối số liệu với dấu vết. Câu 'xuất hiện trong cả ba loại tín hiệu' vì vậy đứng được. Chỗ thiếu là bài không nói mã chỉ có mặt trong số liệu ở dạng vài mẫu, không phải nhãn. Đó là chỗ đơn giản hoá chưa chặt, nhưng bài không dạy sai.",
+    "bang_chung": "https://opentelemetry.io/docs/specs/otel/metrics/data-model/ - Exemplar gồm \"(optional) The trace associated with a recording (trace_id, span_id)\". Bài sections[2] vẫn nói số liệu là con số tổng hợp, nên không mâu thuẫn với exemplar."
+  },
+  {
+    "slug": "ba-loai-tin-hieu-so-lieu-nhat-ky-dau-vet",
+    "where": "quiz[4].explanation",
+    "verdict": "bac-bo",
+    "muc_do_dung": "Low",
+    "ly_do": "Đồng bộ đồng hồ chỉ cần trong cách nối dự phòng là nối theo dấu thời gian, đúng thứ mà sections[6] gọi là 'nối bằng tay', tốn và dễ sai. Có mã định danh chung thì việc nối không còn phụ thuộc vào đồng hồ. Vì vậy đồng hồ không phải thứ 'làm cho ba loại dùng được cùng nhau', và người hiểu bài sẽ chọn mã định danh. Câu 'cũng cần nhưng là điều kiện phụ' viết lỏng nên có thể sửa. Dù vậy, phương án đồng hồ không phải nhiễu đúng ngang hàng với đáp án.",
+    "bang_chung": "sections[6].left: 'Không có nó thì bạn có ba kho rời rạc phải nối bằng tay theo dấu thời gian'. Bài tự đặt đồng hồ/dấu thời gian là phương án thay thế kém hơn."
+  },
+  {
+    "slug": "ba-loai-tin-hieu-so-lieu-nhat-ky-dau-vet",
+    "where": "quiz[2].options[3]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Cách lấy mẫu mà bài mô tả là 'lấy NGẪU NHIÊN một phần trăm', tức lấy mẫu theo tỷ lệ cố định. Việc tỷ lệ cố định không hợp với lưu lượng biến động là hạn chế có thật của chính cách đó: lúc thấp điểm có quá ít dấu vết, lúc cao điểm thì quá nhiều và tốn. Đây là lý do ngành dùng lấy mẫu thích ứng hoặc có giới hạn tốc độ. Lời giải không nói vì sao phương án này sai. Đáp án khoá (bỏ sót yêu cầu chậm) vẫn là câu trả lời tốt nhất theo bài, nên tôi hạ mức từ High xuống Medium: người học không bị đánh trượt oan một cách hiển nhiên, nhưng nhiễu này đúng một phần.",
+    "bang_chung": "sections[6].right: 'Lấy NGẪU NHIÊN một phần trăm' (tỷ lệ cố định). Tôi không mở được nguồn ngoài để trích về lấy mẫu thích ứng; đây là lập luận kỹ thuật, không phải trích dẫn."
+  },
+  {
+    "slug": "case-mot-su-co-that",
+    "where": "sections[3].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Về số học đây là điều bất khả. 5% yêu cầu mất 8.000 ms thì riêng phần đó đã góp 400 ms vào trung bình, nên trung bình không thể là 200 ms. Biểu thức biểu đồ của chính bài (sections[11]) cho 495 ms ở mức 5%. Muốn trung bình 200 ms với b=100 và d=8000 thì đuôi chỉ được khoảng 1,27%. Có thể bào chữa rằng trung bình đo phía máy chủ còn đuôi đo phía người dùng, nhưng câu văn viết như cùng một dữ liệu sau khi 'đổi sang phân vị', và chỗ chậm (gọi nhà cung cấp thẻ) nằm phía máy chủ nên máy chủ vẫn thấy. Tôi đánh High thay vì Critical: thông điệp 'trung bình che đuôi' vẫn đúng về hướng, và quiz không chấm trên con số này. Nhưng con số trung tâm của ca thì sai.",
+    "bang_chung": "0,05 × 8000 = 400 ms > 200 ms. Chạy biểu thức b*(1-x/100)+d*x/100 với b=100, d=8000: x=0 -> 100, x=5 -> 495, x=10 -> 890. Đuôi cần để có trung bình 200: (200-100)/(8000-100) = 1,27%."
+  },
+  {
+    "slug": "case-mot-su-co-that",
+    "where": "sections[10].nodes.phan-vi.text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "High",
+    "ly_do": "Cùng lỗi số học như mục trên, nhưng ở đây còn kèm lời giải thích sai tường minh: 'vì phần đuôi quá nhỏ để kéo nó lên'. Thực tế phần đuôi 5% × 8 s kéo trung bình lên ít nhất 400 ms, tức gấp đôi, và biểu đồ ngay bên dưới hiện 495 ms. Câu này dạy người học một trực giác định lượng sai. Điểm phụ là phân vị 95 khi đúng 5% chậm nằm ngay ranh giới, tuỳ định nghĩa nội suy. Tôi giữ mức High thay vì Critical vì đây là nút trung gian của scenario, không phải câu có chấm điểm.",
+    "bang_chung": "Trung bình tối thiểu = 0,05 × 8000 = 400 ms (kể cả khi 95% còn lại mất 0 ms); với b=100 ms là 495 ms."
+  },
+  {
+    "slug": "tong-on-do-tin-cay",
+    "where": "sections[9].segments[1].text",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Tỷ lệ thành công là một tỷ số, không thể đo 'theo phân vị'. Phân vị chỉ áp cho phân bố độ trễ. flow sections[10].steps[0] của chính bài viết đúng: 'Tỷ lệ đơn đặt hàng thành công và độ trễ phân vị 99'. Đoạn này không có trường error, nên người bấm vào nó vì phát hiện ra lỗi sẽ bị chấm sai. Tôi hạ xuống Medium vì đây là bài tập hình thành (aiLab), và câu này nhại đúng câu thần chú của bài nên đa số người học sẽ không bấm.",
+    "bang_chung": "segments[1]: 'Đo tỷ lệ yêu cầu thành công từ phía người dùng, theo phân vị'. So với sections[10].steps[0].detail: 'Tỷ lệ đơn đặt hàng thành công và độ trễ phân vị 99'."
+  },
+  {
+    "slug": "tong-on-do-tin-cay",
+    "where": "quiz[2].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Thoả thuận trước ba vai và tiêu chí cảnh báo đúng là giúp phản ứng nhanh hơn, nên phương án này là một lý do có thật và trả lời thẳng câu hỏi 'Vì sao'. Đáp án khoá tổng quát hơn, vì nó bao cả ngân sách lỗi, thứ mà lý do 'rút ngắn thời gian phản ứng' không giải thích được. Nhờ vậy câu vẫn có một đáp án tốt nhất, nhưng nhiễu đúng một phần và lời giải không nói vì sao nó sai. Mức Medium chứ không High.",
+    "bang_chung": "Lời giải quiz[2]: 'Ngân sách lỗi, ba vai xử lý sự cố và tiêu chí cảnh báo' - ngân sách lỗi không liên quan tới thời gian phản ứng, nên option[0] chỉ đúng cho một phần."
+  },
+  {
+    "slug": "tong-on-do-tin-cay",
+    "where": "explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lời giải gọi cả ba phương án còn lại là 'kỹ thuật đúng trong chặng', trong đó có câu 'Hệ thống càng nhiều lớp dự phòng thì càng ít khả năng xảy ra sự cố nghiêm trọng'. Bài du-phong-bao-nhieu-la-du của cùng chặng được viết riêng để bác chính quan niệm đó. Quiz cuối của case-mot-su-co-that cũng xếp 'Thêm một lớp dự phòng nữa' là lựa chọn kém. Lời giải mở đầu vì vậy đang xác nhận một quan niệm sai mà chặng đã dạy ngược lại. Tôi đánh Medium vì câu mở đầu chỉ mang tính hình thành và đáp án khoá vẫn đúng.",
+    "bang_chung": "du-phong-bao-nhieu-la-du sections[0]: 'Thêm dự phòng nghe như luôn tốt. Bài này về lý do nó không phải'; keyTakeaways[0]: 'Mỗi lớp dự phòng thêm vào cũng là một thứ nữa có thể hỏng.'"
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "slug": "du-an-nho-dua-mot-trang-tinh-len-mang-thu-nghiem",
+  "id": 2584,
+  "unit": "L140-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].nodes.s2.text",
+      "quote": "Trên 4G, bạn cũng không mở được. Vậy trang chỉ mở được trong mạng công ty, chưa công khai.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chẩn đoán sai cơ chế: trang chưa bật công khai không phải 'chỉ mở được trong mạng công ty'; nó chỉ mở được cho người đang đăng nhập tài khoản quản lý (phiên đăng nhập/cookie, hoặc bản đệm trình duyệt). Đồng nghiệp ngồi cùng mạng công ty cũng không mở được. Bài gán nguyên nhân cho mạng thay vì quyền truy cập, nên người học sẽ kết luận sai: thử bằng điện thoại vẫn đăng nhập cùng tài khoản thì trang mở được dù chưa công khai.",
+      "nguon": null,
+      "de_xuat": "Nói rõ hai nguyên nhân khác nhau: (1) quyền — bạn thấy vì đang đăng nhập; (2) mạng — trang nội bộ. Kiểm tra đúng là mở bằng cửa sổ ẩn danh/thiết bị chưa đăng nhập, ở mạng khác.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Mở trên trình duyệt khác cùng máy vẫn cùng mạng nên không cho thông tin mới.",
+      "loai": "dap-an",
+      "vi_sao": "Khẳng định sai: trình duyệt khác (hoặc cửa sổ ẩn danh) bỏ phiên đăng nhập và bản đệm, chính là thứ thường làm chủ trang thấy được trang chưa công khai. Nó cho thông tin mới; chỉ là chưa kiểm tra yếu tố mạng. Phương án 4G vẫn có thể là tốt nhất, nhưng lời giải bác nhiễu bằng lý do sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại: 'trình duyệt khác bỏ được phiên đăng nhập nhưng vẫn cùng mạng; 4G trên một máy chưa đăng nhập kiểm cả hai.'",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].explanation",
+      "quote": "Mở được từ mạng ngoài nghĩa là không có khoá ở cửa.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định quá mạnh: nếu điện thoại đang đăng nhập cùng tài khoản (Google, Microsoft của công ty) thì mở được từ 4G vẫn không chứng minh trang công khai. Cùng gốc với lỗi mạng/quyền ở scenario.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện 'từ một thiết bị không đăng nhập tài khoản của bạn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].steps[1].detail",
+      "quote": "Tải tệp trang chính lên chỗ chứa. Kiểm xem tên tệp chính xác như yêu cầu.",
+      "loai": "su-pham",
+      "vi_sao": "Bài dự án 'đưa một trang tĩnh lên' nhưng không cho thấy trang tĩnh là tệp gì (index.html), không nêu tên tệp chính 'như yêu cầu' là gì, không nêu một dịch vụ cụ thể nào. Người học làm thật ngoài mô phỏng sẽ không biết bắt đầu từ đâu.",
+      "nguon": null,
+      "de_xuat": "Thêm khối code html 5 dòng của index.html và nói rõ 'tên tệp chính thường là index.html'; ghi tên một hai loại dịch vụ (chỗ chứa tệp có chế độ website, nền tảng trang tĩnh).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Những chỗ vấp thường gặp là quên tệp trang chính, quên bật chế độ công khai, hoặc thấy mở được trên máy mình mà người ngoài không mở được.",
+      "loai": "su-pham",
+      "vi_sao": "Chỉ liệt kê chỗ vấp, không giải thích vì sao 'mở được trên máy mình' xảy ra; đây là cơ chế trung tâm của bài nhưng không được dạy (và bị dạy sai ở scenario).",
+      "nguon": null,
+      "de_xuat": "Thêm paragraph giải thích: máy bạn đang đăng nhập/đã đệm, người lạ thì không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[8].lines[0]",
+      "quote": "Làm một lần trang thử từ đầu tới cuối, rồi ghi lại và gỡ sạch.",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn summary.keyIdea ('Làm một lần trang thử từ đầu tới cuối, rồi gỡ sạch.'); diagram, keyTakeaways, summary.formula và flow cùng lặp năm bước.",
+      "nguon": null,
+      "de_xuat": "Viết closing thêm góc nhìn, ví dụ vì sao ghi cách gỡ quan trọng hơn chính việc đưa lên.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Đồng nghiệp nào đã mở thử trang trước bạn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm thật; quiz chủ yếu hỏi lại các bước trong flow, không có câu chẩn đoán (ví dụ: mở được trên máy mình nhưng ẩn danh thì không — nguyên nhân?).",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật và thêm một câu chẩn đoán đăng nhập/mạng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].explanation",
+      "quote": "Tốc độ, giới hạn của nhà cung cấp hay việc địa chỉ không liên quan.",
+      "loai": "bien-tap",
+      "vi_sao": "Cụm 'hay việc địa chỉ' cụt, câu không trọn nghĩa.",
+      "nguon": null,
+      "de_xuat": "Sửa: 'hay chuyện trang có địa chỉ riêng đều không liên quan.'",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5] sim",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Mission 'static-website' có trong lib/tools/mission-ids.json và lib/tools/cloud/missions.ts (uploaded → hosting → public), khớp ba bước flow."
+    },
+    {
+      "where": "toàn bài",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Không có khối code/exercise hay mã trong câu hỏi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Có sim thật (static-website) và scenario đi đúng vòng làm–kiểm từ ngoài–ghi lại–gỡ, nhấn đúng thói quen dọn dẹp mà người mới hay quên.",
+  "giong_van": "Câu ngắn, dễ đọc, nhưng thân bài chỉ một heading, năm bước lặp ở sáu trường và lời giải thích gán nhầm nguyên nhân cho mạng thay vì quyền truy cập."
+}

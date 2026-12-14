@@ -1,0 +1,44 @@
+{
+  "unit": "L144-2",
+  "claims": [
+    {
+      "slug": "so-luong-bi-luu-thanh-chu-tim-o-tinh-tong-sai",
+      "where": "quiz[2].question + quiz[2].explanation (cũng realWorldExample.description, keyTakeaways[3], sections[3].text)",
+      "quote": "Dấu cách cuối là ký tự chữ nên cả ô thành chuỗi chữ, và phép cộng chỉ lấy ô số thật.",
+      "claim": "Một dấu cách thường ở cuối khiến ô bị lưu thành chữ; hay Excel/Google Sheets tự cắt dấu cách thường khi gõ/dán và chỉ CHAR(160) mới giữ ô ở dạng chữ?",
+      "ket_luan": "chua-xac-minh",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://support.microsoft.com/en-us/office/trim-function-410388fa-c5df-49c6-b16c-9e5630b479f9", "trich": "By itself, the TRIM function does not remove this nonbreaking space character."}
+      ],
+      "de_xuat": "Nếu xác minh được hành vi tự cắt dấu cách khi nhập: đổi ví dụ thành ô có dấu cách không ngắt (CHAR(160), hay gặp khi dán từ email/web) hoặc ô được nhập/nhập khẩu dưới dạng văn bản, thay vì một dấu cách thường gõ tay.",
+      "ghi_chu": "Hết lượt tìm kiếm web trong lượt này nên không tra được tài liệu chính thức về việc Excel/Sheets tự cắt dấu cách đầu/cuối khi gõ hoặc dán. Trang TRIM của Microsoft chỉ xác nhận CHAR(160) khác dấu cách thường (32) và TRIM không xoá được nó. Theo hiểu biết của người xác minh (chưa có nguồn), Excel và Sheets thường nhận ' 1250000 ' gõ tay là số, nên tiền đề 'một dấu cách cuối làm ô thành chữ' có thể chỉ đúng với dữ liệu nhập/dán dạng văn bản hoặc khi có CHAR(160). Không hạ thành sai."
+    },
+    {
+      "slug": "so-luong-bi-luu-thanh-chu-tim-o-tinh-tong-sai",
+      "where": "quiz[2].explanation",
+      "quote": "Dấu chấm ngăn hàng nghìn thuộc định dạng hiển thị",
+      "claim": "Dấu chấm ngăn hàng nghìn chỉ là định dạng hiển thị; ở bảng đặt vùng en-US, chuỗi '1.250.000' có bị lưu thành chữ không?",
+      "ket_luan": "sai",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://support.microsoft.com/en-us/office/change-the-character-used-to-separate-thousands-or-decimals-c093b545-71cb-4903-b205-aebb9837bd1e", "trich": "By default, Microsoft Excel uses the system separators that are defined in the regional settings"}
+      ],
+      "de_xuat": "Thêm điều kiện vùng: 'Ở bảng đặt vùng Việt Nam, dấu chấm ngăn hàng nghìn chỉ là cách hiển thị; ở vùng en-US dấu chấm là dấu thập phân nên \"1.250.000\" tự nó đã thành chữ.' Có thể thêm ý này vào phần dạy như một nguyên nhân thứ hai (dấu phẩy/chấm sai vùng), vốn đã được nhắc ở explanation của bài.",
+      "ghi_chu": "Ký tự ngăn hàng nghìn/thập phân lấy theo thiết lập vùng. Với en-US, '.' là dấu thập phân, nên chuỗi có hai dấu chấm không phân tích được thành số và bị giữ ở dạng chữ, dù không có dấu cách. Câu trong explanation viết như quy tắc chung nên sai ngoài vùng vi-VN. Đáp án đúng (index 1) vẫn đứng được ở vùng Việt Nam; lỗi nằm ở lời giải. Kết luận về hành vi phân tích chuỗi ở en-US dựa trên suy luận từ nguồn về dấu ngăn theo vùng, chưa có trang chính thức nói đích danh trường hợp này."
+    },
+    {
+      "slug": "so-luong-bi-luu-thanh-chu-tim-o-tinh-tong-sai",
+      "where": "quiz[3].explanation",
+      "quote": "AI tạo sinh không cộng như máy tính, nó dự đoán chữ nghe hợp lý, nên tổng có thể lệch.",
+      "claim": "AI tạo sinh không cộng như máy tính mà dự đoán chữ — còn đúng với các trợ lý chat chạy mã ở 2026-11 không?",
+      "ket_luan": "het-han",
+      "muc_do": "Medium",
+      "nguon": [
+        {"url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool", "trich": "Claude can analyze data, create visualizations, perform complex calculations"}
+      ],
+      "de_xuat": "Sửa thành: 'Nếu AI trả lời thẳng mà không chạy mã, nó dự đoán chữ nghe hợp lý chứ không cộng như máy tính, nên tổng có thể lệch. Kể cả khi nó chạy mã, dữ liệu dán vào khung chat có thể bị đọc sai ô hoặc tự sửa mà không báo.' Giữ lời khuyên lấy số cuối cùng từ bảng tính.",
+      "ghi_chu": "Câu đúng với mô hình trả lời bằng văn bản thuần, nhưng nhiều trợ lý chat hiện chạy mã Python trong sandbox để phân tích dữ liệu và tính toán, khi đó phép cộng là chính xác. Viết như một sự thật tuyệt đối về 'AI tạo sinh' là đã lỗi thời. Rủi ro mà đáp án đúng nêu (tính sai hoặc bỏ dòng mà không báo) vẫn có thật, nên key của câu hỏi không cần đổi."
+    }
+  ]
+}

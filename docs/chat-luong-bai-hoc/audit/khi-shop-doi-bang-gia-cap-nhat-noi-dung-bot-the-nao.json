@@ -1,0 +1,122 @@
+{
+  "slug": "khi-shop-doi-bang-gia-cap-nhat-noi-dung-bot-the-nao",
+  "id": 2617,
+  "unit": "L143-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 57.5,
+  "critical": true,
+  "findings": [
+    {
+      "where": "quiz[3].options[3]",
+      "quote": "36.000đ (12 × 3)",
+      "loai": "dap-an",
+      "vi_sao": "Phép tính ghi cạnh phương án không ra con số ghi bên cạnh: 12 × 3 = 36 (lượt khách-ngày), không phải 36.000đ. Quên nhân mức chênh thì không có đơn vị đồng nào cả. Lời giải lặp lại sai: '36.000đ thiếu mức chênh'. Đã tính lại bằng python3.",
+      "nguon": null,
+      "de_xuat": "Đổi thành một sai lầm có phép tính đúng, ví dụ '20.000đ (chỉ tính mức chênh của một khách, quên nhân số khách và số ngày)' hoặc '36 (= 12 × 3, quên nhân mức chênh 20.000đ)', và sửa câu tương ứng trong explanation.",
+      "muc_do": "Critical",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.formula",
+      "quote": "Sửa tài liệu gốc → chạy lại bộ câu thử về giá → ghi ngày, người đổi và đổi gì.",
+      "loai": "su-pham",
+      "vi_sao": "Bản 'ba bước' ở summary.formula, keyTakeaways[1], comparison.right và closing[0] bỏ mất bước 'đưa bản mới cho bot thay bản cũ' - đúng bước mà câu mở đầu dùng làm ví dụ thất bại ('chỉ sửa tệp giá trên máy'). diagram và list sections[6] thì có bước này, nên bài tự mâu thuẫn về số bước.",
+      "nguon": null,
+      "de_xuat": "Thống nhất quy trình: hoặc gộp 'sửa và thay tài liệu bot đọc' thành bước 1 ở mọi trường, hoặc ghi bốn bước như diagram.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "tiệm đã mất khoảng 720.000đ giá trị chênh lệch cần đính chính với khách",
+      "loai": "ky-thuat",
+      "vi_sao": "720.000đ là tổng chênh lệch được báo, không phải khoản tiệm 'mất': chỉ thành thiệt hại khi khách mua theo giá cũ thấp hơn, và chỉ với số khách thực sự mua. Chart và quiz[3] gọi đúng là 'tổng chênh lệch'.",
+      "nguon": null,
+      "de_xuat": "Viết 'tổng chênh lệch đã báo sai lên tới 720.000đ; nếu khách chốt đơn theo giá cũ, đó là tiền tiệm phải bù hoặc phải đính chính'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "bot không có cách nào tự biết cái nào mới hơn",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối: nếu tài liệu có ghi ngày hiệu lực, bot vẫn có thể dựa vào đó; điều đúng là bot thường không phân xử được một cách đáng tin. Không làm đổi đáp án nhưng dạy một quy luật cứng hơn thực tế.",
+      "nguon": null,
+      "de_xuat": "Viết 'bot thường không phân biệt được cái nào mới hơn, nhất là khi tài liệu không ghi ngày hiệu lực'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[1]",
+      "quote": "Vì luật yêu cầu phải chạy thử mỗi lần đổi bảng giá của shop",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc; lời giải phải tự bác bằng 'Không có quy định nào như vậy ở đây'. Gần như bị loại ngay.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Vì bot cần chạy thử vài lần mới chuyển hẳn sang dùng tài liệu mới'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bot không tự biết shop đổi giá",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; toàn bộ phần sau (chart, quy trình, một nơi cho mỗi con số, so sánh, thực hành) không có heading nào dẫn lập luận, đọc riêng heading không ra dàn ý.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 một khối lặp ý (comparison sections[8] lặp lại list ba bước) thành paragraph có cụm in đậm nêu luận điểm, hoặc biến đoạn sau chart thành tiêu đề phụ in đậm.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Nó trả lời theo tài liệu đã đưa cho nó, nên giá cũ trong tài liệu sẽ được nói lại với mọi khách",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế chỉ được nêu: bài không giải thích vì sao sửa tệp trên máy chưa đủ (bot đọc bản đã tải lên/đồng bộ, không đọc tệp trên máy bạn) và vì sao nhắn trong khung chat không đổi được tài liệu (chỉ ảnh hưởng cuộc chat đó). Ý thứ hai chỉ xuất hiện trong scenario, nằm ở mục gập.",
+      "nguon": null,
+      "de_xuat": "Làm giàu paragraph sections[3] bằng hai câu: bot đọc bản nào, và vì sao lời dặn trong một cuộc chat không tới khách khác.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[1]",
+      "quote": "Quy trình ba bước: sửa tài liệu gốc, chạy lại bộ câu thử, ghi ngày đổi.",
+      "loai": "bien-tap",
+      "vi_sao": "Ba bước lặp gần nguyên văn ở diagram, list, comparison, keyTakeaways, summary.formula và closing - sáu lần cùng một câu.",
+      "nguon": null,
+      "de_xuat": "Giữ quy trình ở list; ở closing và keyTakeaways viết góc nhìn khác (ví dụ: 'một nơi cho mỗi con số' làm bước 1 ngắn lại).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "quiz[3]",
+      "ket_qua": "lech",
+      "ghi_chu": "python3: 12*20000*3=720000, 12*20000=240000, 20000*3=60000 khớp; 12*3=36 không phải 36.000đ."
+    },
+    {
+      "where": "sections[4] chart",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "expr 'x * khach * lech' hữu hạn ở mọi đầu thanh trượt (x 0-30, khach 1-40, lech 5-100); 3 × 12 × 20 = 720 nghìn khớp paragraph sections[5]."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Nguyên tắc 'một nơi cho mỗi con số' và scenario tệp khuyến mãi bị quên cho thấy đúng lỗi vận hành thật khi đổi giá.",
+  "giong_van": "Câu ngắn, giọng nói chuyện với chủ shop; chỉ một heading và quy trình ba bước lặp ở sáu trường nên đọc như danh sách nhắc việc."
+}

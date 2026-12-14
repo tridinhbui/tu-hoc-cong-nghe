@@ -1,0 +1,152 @@
+{
+  "slug": "ra-soat-tien-gui-hang-nam",
+  "id": 319,
+  "unit": "L028-4",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Tác vụ đó có đang chạy đúng múi giờ hay không",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu cũng đúng: câu hỏi không giới hạn ('câu hỏi cần trả lời là gì?') và chính lời giải nhận 'Ba câu kia đều có ích'; Bài 9 của chặng (dat-tien-o-dau-cho-tung-muc-dich) dạy lệch múi giờ là một lỗi cron thật, nên người hiểu bài bảo vệ được phương án này.",
+      "nguon": null,
+      "de_xuat": "Giới hạn câu hỏi (vd. 'Câu hỏi nào bắt được tác vụ đã ngừng chạy mà không báo?') hoặc thay nhiễu múi giờ bằng một sai lầm thật nhưng sai trong bối cảnh này (vd. 'Lệnh crontab -l còn liệt kê tác vụ hay không').",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].title",
+      "quote": "Bốn bước, mỗi bước một câu hỏi",
+      "loai": "bien-tap",
+      "vi_sao": "Bảng hứa bốn bước và phụ đề nói 'Trả lời được bốn câu này', nhưng concepts chỉ có ba hàng (Bề mặt tấn công, Lối vào, Việc chạy ngầm); bước 'Sức khoẻ - đĩa, bản vá, chứng chỉ' của diagram bị thiếu.",
+      "nguon": null,
+      "de_xuat": "Thêm hàng thứ tư 'Sức khoẻ chung' (đĩa, bản vá, hạn chứng chỉ) vào concepts — làm giàu trong khối, không dịch chỉ số.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].code",
+      "quote": "$ sudo apt update && apt list --upgradable     # bản vá còn chờ",
+      "loai": "su-pham",
+      "vi_sao": "Khối lệnh mở bằng bản vá và ổ đĩa rồi mới tới cổng, ngược với luận điểm chính 'Từ ngoài vào trong' của paragraph, diagram và flow (sức khoẻ để cuối). Người học chép khối này sẽ chạy sai thứ tự bài vừa bảo vệ.",
+      "nguon": null,
+      "de_xuat": "Sắp lại lệnh theo đúng thứ tự flow: ss → ufw → lối vào → sao lưu/tác vụ → apt/df, mỗi nhóm một chú thích.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].code",
+      "quote": "$ sudo ss -tlnp                                  # cửa đang mở",
+      "loai": "ky-thuat",
+      "vi_sao": "-t chỉ liệt kê socket TCP; dịch vụ UDP đang lắng nghe (DNS, WireGuard, SNMP...) không hiện ra, trong khi bài gọi đây là danh sách 'cửa đang mở' và đặt nó làm bước rủi ro nhất. Quá đơn giản hoá không báo trước.",
+      "nguon": null,
+      "de_xuat": "Dùng sudo ss -tulnp hoặc nói rõ trong caption/flow rằng -t chỉ là TCP.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].task",
+      "quote": "bỏ qua dòng thành công",
+      "loai": "ma",
+      "vi_sao": "Đã chạy: sửa starter chỉ bằng cách neo IP sau chữ 'from' và thêm sort (không lọc dòng 'Accepted') vẫn in đúng expectedOutput, vì 10.0.0.5 chỉ có 1 thất bại + 1 thành công = 2 < 3. Một trong hai lỗi đề bài nêu không được đầu ra kiểm.",
+      "nguon": null,
+      "de_xuat": "Thêm vào log một IP có 2 lần thất bại và 1 dòng Accepted, để không lọc dòng thành công thì IP đó vượt ngưỡng và lộ ra.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].steps[2].detail",
+      "quote": "Xem last -n 5 và các dòng Failed password trong auth.log.",
+      "loai": "su-pham",
+      "vi_sao": "Bước nói câu hỏi thật là 'tài khoản và khoá nào còn được phép vào', nhưng lệnh đưa ra không trả lời câu đó (không có getent passwd, ~/.ssh/authorized_keys). Tương tự steps[3] chỉ có ls -lt /backup chứ không có cách xem lần chạy thành công gần nhất của tác vụ định kỳ, và không lệnh nào kiểm hạn chứng chỉ dù diagram và quiz[3] đều có.",
+      "nguon": null,
+      "de_xuat": "Trong detail của từng bước, nêu lệnh trả lời đúng câu hỏi: liệt kê authorized_keys của từng tài khoản; journalctl/log của tác vụ hoặc systemctl list-timers; certbot certificates hoặc openssl x509 -enddate.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].text",
+      "quote": "Một cổng mở không ai nhớ, một tác vụ định kỳ đã chết, và một chứng chỉ sắp hết hạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp gần nguyên ý realWorldExample.description ('một cổng mở từ lần thử nghiệm nào đó không ai nhớ, một tác vụ định kỳ đã chết...'); câu 'phần bỏ dở cũng là phần ít rủi ro nhất' cũng lặp giữa sections[2] và sections[7].steps[4], và 'câu hỏi duy nhất bắt được kiểu hỏng im lặng' lặp ở conceptTable, flow, quiz[1] và keyTakeaways.",
+      "nguon": null,
+      "de_xuat": "Cho realWorldExample một trường hợp cụ thể (máy nào, cổng nào, hậu quả nếu bỏ qua) thay vì chép lại callout.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[2]",
+      "quote": "Vì hệ điều hành chỉ cho phép xem danh sách cổng vào lúc đầu mỗi phiên đăng nhập của bạn",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu không phải sai lầm người học thật sự mắc (loại ngay khi đọc); cả năm câu quiz đều hỏi 'nên kiểm gì', không câu nào đọc lệnh/đọc đầu ra dù bài có khối bash và exercise phân tích auth.log.",
+      "nguon": null,
+      "de_xuat": "Thay một câu bằng câu đọc đầu ra ss -tlnp (dòng nào nghe 0.0.0.0 cần xử lý) hoặc đọc dòng auth.log 'invalid user' để chọn đúng IP.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Từ ngoài vào trong",
+      "loai": "su-pham",
+      "vi_sao": "Cả bài chỉ có một heading; conceptTable, callout, code, exercise, flow, sim nối tiếp nhau không có mệnh đề dẫn, và khối lệnh đứng trước flow giải thích nó, nên mạch lập luận không đọc ra được từ heading.",
+      "nguon": null,
+      "de_xuat": "Thay 1 đổi 1 khối conceptTable hoặc callout bằng paragraph có cụm in đậm theo từng bước; đặt phần cơ chế (vì sao mỗi thứ trôi) vào paragraph.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "khop",
+      "ghi_chu": "node: không in gì (không IP nào đạt 3 do tu[10] đọc sai 'admin'/'oracle' và đếm dòng Accepted) — starter trượt như yêu cầu."
+    },
+    {
+      "where": "sections[6] exercise.solution",
+      "ket_qua": "khop",
+      "ghi_chu": "node: in '203.0.113.50 4 lần\\n198.51.100.7 3 lần', trùng expectedOutput."
+    },
+    {
+      "where": "sections[6] exercise.starter",
+      "ket_qua": "lech",
+      "ghi_chu": "Thử sửa tối thiểu: neo 'from' + sort, KHÔNG lọc dòng Accepted — vẫn in đúng expectedOutput, nên yêu cầu bỏ qua dòng thành công không được kiểm."
+    },
+    {
+      "where": "sections[5] code",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "bash -n qua; ss/ufw/apt không có trên máy audit nên chỉ đọc. ls -lt | head -3 in dòng 'total' trước nên chỉ thấy hai tệp mới nhất (đã thử) — vẫn đủ cho mục đích."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "sudo grep \"Failed password\" /var/log/auth.log | tail -5 — bản Ubuntu LTS hiện hành (2026-11) còn ghi /var/log/auth.log mặc định qua rsyslog không? (Debian 12+ mặc định không có rsyslog, phải dùng journalctl.)",
+    "last -n 5 — trên Ubuntu/Debian mới (wtmp chuyển sang wtmpdb) lệnh last còn có sẵn mặc định và cho đúng kết quả không?",
+    "in những IP từ 3 lần trở lên - cách fail2ban quyết định chặn — fail2ban mặc định maxretry = 5 trong findtime 10 phút; ngưỡng 3 có được trình bày như mặc định không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "dat-tien-o-dau-cho-tung-muc-dich",
+      "noi_dung": "Bài 9 dạy 'Cron dùng múi giờ của máy chủ' là nguyên nhân lỗi thật; ở bài này 'có đang chạy đúng múi giờ' là phương án sai của quiz[1]."
+    }
+  ],
+  "diem_manh": "Thứ tự rà soát từ ngoài vào trong có lý do rõ (bị cắt ngang thì phần bỏ dở ít rủi ro nhất), và bài tập phân tích auth.log bắt đúng cái bẫy vị trí trường khi có 'invalid user'.",
+  "giong_van": "Câu ngắn, tự nhiên, giọng người làm vận hành nói với đồng nghiệp; nhưng prose mỏng và một số câu chốt lặp lại ở ba bốn trường."
+}

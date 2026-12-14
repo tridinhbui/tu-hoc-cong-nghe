@@ -1,0 +1,111 @@
+{
+  "slug": "so-sanh-hai-khu-vuc-bang-so-lieu-that",
+  "id": 2125,
+  "unit": "L094-2",
+  "doc_toan_van": true,
+  "scores": {"T1": 2, "T2": 3, "T3": 3, "T4": 2, "T5": 3, "T6": 3},
+  "total": 65,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[6].responses[0].text",
+      "quote": "Mẫu nhỏ: 12 căn mỗi phường. Mọi ô đều lấy từ sổ ghi của bạn.",
+      "loai": "su-pham",
+      "vi_sao": "Câu trả lời 'tốt' của aiLab chứa giá trung bình mỗi m² (62 và 55 triệu/m²) và khoảng diện tích - các con số do AI tự tính, không có sẵn trong sổ - rồi tự nhận 'mọi ô đều lấy từ sổ'. Điều này mâu thuẫn với chính phần 'Chỉ trình bày lại số đã đưa, không thêm số nào khác' mà người học vừa chọn, với quiz[2] (số AI tính mà sổ chưa có thì tự bấm lại) và với bài 8 cùng chặng (AI chia hay lẫn, phải bấm lại phép chia). Mẫu 'đúng' dạy người học chấp nhận số AI tính là số từ sổ.",
+      "nguon": null,
+      "de_xuat": "Hoặc cho người học tự tính trung bình và đưa vào sổ trước, hoặc để câu trả lời ghi rõ 'trung bình do AI tính từ 12 dòng, cần bấm lại' và bỏ câu 'Mọi ô đều lấy từ sổ ghi của bạn'.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[6].parts[0].options[2].feedback",
+      "quote": "AI không tự đi đo giúp bạn; nó sẽ trả lời như thể đã tra, còn con số thì không ai kiểm được.",
+      "loai": "thoi-diem",
+      "vi_sao": "Nhiều trợ lý AI phổ biến có tìm kiếm web và thật sự tra trang tin đăng, kèm đường dẫn nguồn. Khẳng định 'nó sẽ trả lời như thể đã tra' là quá đơn giản hoá không báo trước; whyItMatters cũng nói tuyệt đối 'số liệu là thứ nó đoán'. Người học dùng công cụ có tìm kiếm sẽ thấy bài sai và có thể bỏ luôn nguyên tắc đúng phía sau (số từ web vẫn là giá rao gom từ nguồn không rõ, cần tự kiểm).",
+      "nguon": null,
+      "de_xuat": "Viết lại: kể cả khi công cụ có tìm kiếm web, số nó gom từ nhiều tin không có ngày, không cùng loại diện tích và bạn không kiểm được từng dòng; sổ của bạn thì kiểm được.",
+      "muc_do": "High",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[2]",
+      "quote": "Giá rao, diện tích và ngày ghi của căn đó",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu hỏi là 'so sánh công bằng' theo giá mỗi m², nhưng bài không nói tới loại diện tích (thông thủy hay tim tường, đất hay sàn), trong khi bài 8 cùng chặng dạy đây là chỗ hay lẫn nhất. So giá/m² giữa hai phường mà trộn hai cách đo thì bảng sai mà vẫn trông có nguồn.",
+      "nguon": null,
+      "de_xuat": "Thêm 'loại diện tích' vào list sections[4] và vào đáp án hoặc lời giải quiz[1].",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].items[0]",
+      "quote": "Giá rao của từng căn (gọi đúng là giá rao, không phải giá bán).",
+      "loai": "su-pham",
+      "vi_sao": "list đứng sát comparison (sections[5]) mà không có paragraph nối, và list không có câu dẫn nói đây là những gì cần ghi; cả bài chỉ có một heading. Vi phạm luật hình dạng 1 và 2.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước list (ví dụ 'Bốn thứ phải có trong sổ để so được') và một câu nối giữa list và comparison.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[10].lines[0]",
+      "quote": "Số liệu của bạn, ngày của bạn, kiểm của bạn.",
+      "loai": "bien-tap",
+      "vi_sao": "Ý 'bạn ghi số, AI xếp bảng, bạn kiểm' lặp ở whyItMatters, diagram, feynman.oneLiner, heading, summary.keyIdea, keyTakeaways[0] và closing; closing không thêm góc nhìn mới.",
+      "nguon": null,
+      "de_xuat": "Dùng closing cho hệ quả khác, ví dụ khách tin bạn vì chỉ được từng dòng, như tình huống ở realWorldExample.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].options[0]",
+      "quote": "Xoá cả bảng và nhờ AI làm lại đến khi ra đúng con số mong muốn",
+      "loai": "quiz",
+      "vi_sao": "Hai nhiễu của câu này ('đến khi ra đúng con số mong muốn', 'chắc chắn chính xác hơn người') tự lộ là sai qua cách viết, nên câu áp dụng duy nhất về kiểm số rút về chọn giữa hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng nhiễu thật, ví dụ 'Hỏi lại AI xem 8% tính thế nào và giữ nếu nó giải thích được'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "application.message",
+      "quote": "Tự ghi giá rao, diện tích và ngày ghi của 5 căn mỗi nơi",
+      "loai": "bien-tap",
+      "vi_sao": "Cỡ mẫu khác nhau giữa các trường mà không giải thích: câu mở đầu và aiLab dùng 12 căn, summary.action 6 căn, application 5 căn (hoặc 3). Không sai, nhưng bài không nói bao nhiêu căn thì đủ để so thô.",
+      "nguon": null,
+      "de_xuat": "Thống nhất một con số cho bài tập và nói một câu về mẫu nhỏ ở thân bài.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Dòng đó tốn 10 giây và trả lời trước câu hỏi khó nhất của khách.",
+      "loai": "bien-tap",
+      "vi_sao": "Câu chung chung, không nói câu hỏi khó nhất là gì ('con số này lấy ở đâu, còn mới không').",
+      "nguon": null,
+      "de_xuat": "Nêu thẳng câu hỏi mà dòng đó trả lời.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {"where": "sections[8] chart.data", "ket_qua": "chi-doc", "ghi_chu": "Không có mã python/js. Biểu đồ cột dữ liệu tĩnh, ghi rõ là minh hoạ; nhóm 50-70 m² (62/55) khớp với số trong câu trả lời aiLab sections[6]."}
+  ],
+  "cau_can_tra_nguon": [
+    "AI không tự đi đo giúp bạn; nó sẽ trả lời như thể đã tra, còn con số thì không ai kiểm được. — các trợ lý AI phổ biến ở 2026-11 có tìm kiếm web và trích nguồn tin đăng bất động sản không?",
+    "Nếu bạn nhờ AI kể về hai phường, nó sẽ trả lời trôi chảy nhưng số liệu là thứ nó đoán. — còn đúng với công cụ có tìm kiếm web không?"
+  ],
+  "mau_thuan_bai_khac": [
+    {"slug": "kiem-tra-con-so-ai-tinh-gia-moi-met-vuong", "noi_dung": "Bài 8 dạy AI hay chia lẫn giá mỗi m² và phải bấm lại phép chia, cùng ghi rõ loại diện tích; câu trả lời 'tốt' của aiLab bài này đưa giá trung bình/m² do AI tính và nói 'mọi ô đều lấy từ sổ', không nhắc loại diện tích."}
+  ],
+  "diem_manh": "Scenario 'phường nào tốt hơn' dạy đúng ranh giới: bảng trả lời khác nhau ở đâu, còn tốt hơn phụ thuộc điều khách ưu tiên, kèm hệ quả cụ thể của việc làm tròn số cho phường mình muốn bán.",
+  "giong_van": "Giọng tự nhiên, ẩn dụ trợ lý chưa từng đi xem phường dễ hiểu; nhưng chỉ một heading và list-comparison liền nhau làm thân bài rời."
+}

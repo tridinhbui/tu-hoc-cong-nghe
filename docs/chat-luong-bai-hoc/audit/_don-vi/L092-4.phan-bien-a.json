@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "mini-du-an-so-tay-cau-mau-da-ngon-ngu",
+    "where": "sections[5].responses[1]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi ánh xạ có thật: responses[1] chỉ requires [\"source\"], nên mọi tổ hợp source tốt mà chưa đủ ba phần đều rơi vào câu trả lời 'AI thêm ưu đãi'. Với rule tốt + check kém, người học đã ra lệnh 'không thêm ý' mà AI vẫn thêm đúng cái lời mời mà phương án rule kém yêu cầu, tức hệ quả của rule kém bị gán cho tổ hợp rule tốt. Ngược lại rule kém + check tốt cũng ra cùng câu đó, dù dịch ngược + người đọc lẽ ra bắt được phần thêm. Khối là khối thực hành đầu tiên (sections 0-4 là lead, feynman, heading, paragraph, flow). Hạ từ High xuống Medium: thẻ phản hồi từng phần vẫn hiển thị đúng 'Kiểm' là cần sửa kèm feedback 'trôi chảy không phải bằng chứng', câu trả lời không nói thẳng lỗi do yêu cầu dịch, và cổng onPass vẫn đúng (chỉ qua khi cả ba tốt). Sai là ở lời AI mô phỏng không khớp nhân quả, không phải ở chấm điểm.",
+    "bang_chung": "Mô phỏng bằng đúng logic AiLabBlock.tsx dòng 82 (responses.find(r => (r.requires ?? []).every(isGood)) ?? last): {source:T,rule:F,check:F}->1; {source:T,rule:T,check:F}->1; {source:T,rule:F,check:T}->1; {source:T,rule:T,check:T}->0; mọi tổ hợp source:F ->2. Văn bản responses[1]: 'AI thêm ưu đãi mà cơ sở không có.' trùng ý phương án rule kém 'thêm lời mời khách dùng bữa'."
+  }
+]

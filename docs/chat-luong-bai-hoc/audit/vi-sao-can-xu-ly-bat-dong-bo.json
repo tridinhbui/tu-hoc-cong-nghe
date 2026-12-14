@@ -1,0 +1,122 @@
+{
+  "slug": "vi-sao-can-xu-ly-bat-dong-bo",
+  "id": 181,
+  "unit": "L013-1",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 2
+  },
+  "total": 55.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[11].caption",
+      "quote": "Đường trên là khi mọi phụ thuộc nằm trên đường xử lý chính.",
+      "loai": "ky-thuat",
+      "vi_sao": "Chú thích đảo ngược hai đường. Với p < 1, chuỗi \"Tất cả trên đường chính\" = 100*(p/100)^x luôn ≤ chuỗi \"Chỉ phụ thuộc bắt buộc\" = 100*(p/100)^min(x,k) (tính lại: p=99,9%, k=2, x=10 cho 99,00% so với 99,80%). Đường của \"tất cả trên đường chính\" là đường DƯỚI. Người đọc chú thích sẽ hiểu ngược đúng kết luận của bài: rằng giữ mọi phụ thuộc trên đường chính cho độ tin cậy cao hơn.",
+      "nguon": null,
+      "de_xuat": "Đổi thành: \"Đường dưới là khi mọi phụ thuộc nằm trên đường xử lý chính. Đường trên là khi chỉ giữ lại số phụ thuộc bắt buộc...\"",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[2]",
+      "quote": "Vì người dùng sẽ gửi lại yêu cầu nếu không thấy phản hồi trong thời gian ngắn",
+      "loai": "quiz",
+      "vi_sao": "Phương án nhiễu cũng đúng: chính lời giải nói nó là \"hệ quả trực tiếp\" của đáp án, thân bài (sections[9]) dạy \"phản ứng tự nhiên là gửi lại, tạo ra bản ghi trùng\", và keyTakeaways[3] ghi nguyên lý do này: \"Phải cho người dùng thấy trạng thái, nếu không họ gửi lại và tạo bản ghi trùng.\" Người học thuộc keyTakeaways chọn phương án này và bị chấm sai.",
+      "nguon": null,
+      "de_xuat": "Viết lại nhiễu thành một lý do sai thật (ví dụ \"Vì hiển thị trạng thái làm việc nền chạy nhanh hơn\"), hoặc sửa keyTakeaways[3] để lý do là \"không phân biệt được đang chờ với đã hỏng\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].explanation",
+      "quote": "Ba lựa chọn kia đều là ràng buộc kỹ thuật giải quyết được.",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Vì sao không nên chuyển mọi thứ sang chạy nền?\" không giới hạn, và lời giải tự nhận ba nhiễu là ràng buộc có thật. Đặc biệt \"thứ tự thực hiện các việc chạy nền không được đảm bảo\" là một lý do chính đáng đến mức chặng này dành riêng một bài cho nó (thu-tu-tin-nhan, id 185). Ngay kịch bản của bài (nút \"all\") cho thấy lý do lớn nhất là trừ tồn kho chạy nền gây bán trùng - không phải phương án được khoá.",
+      "nguon": null,
+      "de_xuat": "Đổi câu hỏi thành dạng có giới hạn (\"lý do bài này nhấn mạnh\", \"rủi ro nào không tự lộ ra\"), hoặc thay nhiễu về thứ tự bằng một lý do sai thật.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[2].explanation",
+      "quote": "Ba lựa chọn kia đều là chi phí thật nhưng chúng đo được và trả được",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi \"Cái giá lớn nhất\" và lời giải tự nhận ba nhiễu đều là chi phí thật - đúng hình dạng \"nhiễu cũng đúng\" mà chuẩn chấm High. Thêm vào đó, nhiễu \"Kết quả trả về cho người dùng chậm hơn so với xử lý trực tiếp\" được lời giải gọi là chi phí thật, trong khi thân bài nói người dùng nhận phản hồi NGAY - hai câu kéo người học theo hai hướng.",
+      "nguon": null,
+      "de_xuat": "Giữ \"lớn nhất\" nhưng thay ít nhất hai nhiễu bằng chi phí sai hoặc phóng đại (ví dụ \"Mất dữ liệu nhiều hơn vì việc nền không lưu lại được\"), và bỏ câu \"Ba lựa chọn kia đều là chi phí thật\".",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].right.text",
+      "quote": "Mỗi phụ thuộc trên đường xử lý chính nhân vào trần của bạn - đưa nó ra khỏi đó là cách nâng trần mà không cần ai nâng cam kết.",
+      "loai": "su-pham",
+      "vi_sao": "\"Phép nhân độ tin cậy\", \"trần\" và \"nâng cam kết\" là khái niệm của chặng trước; bài này chỉ nêu, không giải thích vì sao độ khả dụng nhân với nhau (giả định độc lập, 0,999^n). quiz[1] hỏi đúng khái niệm này. Biểu đồ ở sections[11] minh hoạ nhưng nó nằm sau kịch bản.",
+      "nguon": null,
+      "de_xuat": "Làm giàu sections[4].right.text bằng một câu số: \"ba phụ thuộc 99,9% trên đường chính cho trần 0,999³ ≈ 99,7%; đưa hai cái ra chạy nền thì trần là 99,9%\".",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[1].text",
+      "quote": "Tiêu chí",
+      "loai": "su-pham",
+      "vi_sao": "Bốn heading \"Tiêu chí\", \"Hai lợi ích\", \"Và cái giá\", \"Một việc phải làm kèm\" là nhãn, đọc riêng không ra lập luận. Thân bài cũng không có đoạn nào nói cơ chế: việc \"đi ra\" như thế nào (ghi vào đâu, ai làm sau), nên phần \"vì sao nó tách được độ tin cậy\" chỉ được khẳng định.",
+      "nguon": null,
+      "de_xuat": "Đổi heading thành mệnh đề, ví dụ \"Hỏi người dùng có cần kết quả, đừng hỏi việc tốn bao lâu\"; thêm vào sections[6] hoặc [7] một câu cơ chế: yêu cầu ghi một bản ghi việc rồi trả lời, một tiến trình khác đọc và làm sau.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một việc mất năm mươi mili giây mà họ không quan tâm thì chuyển đi vẫn có lợi",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng ví dụ năm mươi mili giây / năm giây lặp gần nguyên văn ở callout, explanation của câu mở đầu và quiz[0].explanation; \"Hệ thống khó theo dõi và khó gỡ lỗi hơn hẳn\" lặp ở diagram[3], sections[6], quiz[2].options[3] và keyTakeaways[2].",
+      "nguon": null,
+      "de_xuat": "Giữ ví dụ ở callout; viết lại hai chỗ sau bằng ví dụ khác (chẳng hạn kiểm tồn kho 200 ms ở practicePrompt).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[12].lines[0]",
+      "quote": "Chặn nút gửi lại không phải cách chữa; nó chữa triệu chứng.",
+      "loai": "su-pham",
+      "vi_sao": "Closing chốt một ý mà thân bài không dạy: sections[9] không nhắc tới chặn nút gửi lại; ý này chỉ có ở quiz[3].explanation. Người học đọc closing gặp một phản đề chưa từng được nêu.",
+      "nguon": null,
+      "de_xuat": "Đưa câu về chặn nút gửi lại vào sections[9].text, và để closing thêm một góc nhìn mới.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[11] chart.series",
+      "ket_qua": "khop",
+      "ghi_chu": "Tính lại 100*(p/100)^x và 100*(p/100)^min(x,k) tại biên p=99/99,99, k=1/4, x=0..10: không NaN/Infinity; chuỗi 'Tất cả trên đường chính' luôn thấp hơn hoặc bằng - ngược với chú thích."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "thu-tu-tin-nhan",
+      "noi_dung": "quiz[4].explanation coi việc thứ tự không được đảm bảo là ràng buộc giải quyết được, không phải lý do để không chạy nền; bài 185 dành riêng một bài cho vấn đề này."
+    }
+  ],
+  "diem_manh": "Tiêu chí chọn việc chạy nền theo nhu cầu người dùng thay vì thời gian được nói sắc và có kịch bản đặt hàng bốn bước minh hoạ đúng cả hai kiểu chọn sai.",
+  "giong_van": "Câu ngắn, giọng tự nhiên, nhưng heading là nhãn và nhiều câu lặp gần nguyên văn giữa callout, quiz và keyTakeaways."
+}

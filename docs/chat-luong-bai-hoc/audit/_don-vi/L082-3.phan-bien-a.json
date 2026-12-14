@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "soan-bo-cau-hoi-phong-van-theo-tinh-huong",
+    "where": "quiz[1].explanation",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Low",
+    "ly_do": "Lỗi có thật nhưng là lỗi tiềm ẩn, không phải lỗi người học đang gặp. Lời giải gọi phương án bằng vị trí ('Câu đầu', 'câu cuối') thay vì bằng nội dung; repo coi đây là mẫu cấm (OPTION_POSITION_RE trong scripts/audit-lesson-content.mjs, ngân sách 0, có 46 ca thật từng bị balance làm sai). Câu này lọt cổng vì phương án chính là các câu hỏi nên dùng chữ 'câu' thay cho 'phương án/lựa chọn'. Hiện tại hiển thị đúng: id 2007, câu thứ 1, đích (2007+1)%4=0 trùng correct=0 nên balance không đổi chỗ; lesson page không xáo đáp án lúc hiển thị (chỉ BossBattleModal gọi shuffleQuiz, và nó không dùng quiz bài học hay hiện explanation; LessonRecallWidget/StageMilestoneExamModal chỉ xáo thứ tự câu, không xáo đáp án). Chỉ cần chèn/bớt một câu trước nó (đổi chỉ số) là balance dời đáp án đúng sang ô 3 và 'câu đầu' trỏ vào câu 'gắn bó bao nhiêu năm'. Không ai bị chấm sai lúc này, nên High là thổi phồng; Low (có thể coi Medium vì vi phạm một cổng repo đặt ở 0).",
+    "bang_chung": "Mô phỏng balanceLessonQuizzes (scratchpad verify-run/L082-3-a/sim.mjs): id=2007 idx=1 -> correct=0, thứ tự giữ nguyên; id=2007 idx=0 -> [gắn bó..., người như thế nào, thích làm nhóm, SCENARIO] correct=3 (câu đầu thành câu sai, câu cuối thành đáp án đúng); id=2008 idx=1 -> correct=1. targetSlot = (lessonId + questionIndex) % slotCount. OPTION_POSITION_RE.test(explanation) = false, nên cổng hiện có không bắt được."
+  }
+]

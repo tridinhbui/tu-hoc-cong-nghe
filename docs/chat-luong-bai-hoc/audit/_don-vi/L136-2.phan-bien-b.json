@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "du-an-nho-cong-cu-tinh-tien-cong-thu-cong",
+    "where": "quiz[1].options[0]",
+    "verdict": "xac-nhan",
+    "muc_do_dung": "Medium",
+    "ly_do": "Lỗi có thật: chú thích '(= 7 + 12.000, cộng thay vì nhân)' cho ra 12.007, không phải 19.000; 19.000 chỉ ra được nếu coi số lượng 7 là 7.000. Nên phương án nhiễu ghi một phép tính sai và gán sai nhãn cho lỗi 'cộng thay vì nhân' (vi phạm quy tắc 3: phương án nhiễu phải mang đúng phép tính sinh ra nó). Tuy vậy câu được khoá đúng (correct=1, '84.000 (= 7 × 12.000), công cụ khớp'), lời giải đúng, và phương án này vẫn sai dù chú thích có đúng hay không, nên không ai bị chấm sai. Mức Critical là thổi phồng; hạ xuống Medium vì bài dạy kỹ năng tự tính tay để kiểm, và lời giải gọi đây là 'lỗi phổ biến' trong khi con số không khớp với lỗi đó.",
+    "bang_chung": "python3: 7+12000 = 12007; 7000+12000 = 19000; 7*12000 = 84000. lib/lessons-data/du-an-nho-cong-cu-tinh-tien-cong-thu-cong.json quiz[1]: correct=1, explanation '7 × 12.000 = 84.000, công cụ khớp với tính tay'."
+  }
+]

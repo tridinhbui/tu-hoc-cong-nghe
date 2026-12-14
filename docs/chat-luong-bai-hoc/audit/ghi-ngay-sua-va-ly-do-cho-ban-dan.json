@@ -1,0 +1,117 @@
+{
+  "slug": "ghi-ngay-sua-va-ly-do-cho-ban-dan",
+  "id": 2376,
+  "unit": "L119-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 66.25,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[4].options[0]",
+      "quote": "và bạn ghi lại việc xoá",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng đòi hỏi 'ghi lại việc xoá', nhưng thân bài (sections) không dạy rằng xoá một dòng cũng phải vào sổ; ý này chỉ xuất hiện ở keyTakeaways, tức sau phần học. Cảnh gần nhất là scenario ghi 'đã xem lại 30/11, giữ' - giữ chứ không xoá.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3] hoặc sections[5]: xoá một dòng cũng là một lần sửa, ghi ngày và lý do xoá (lý do gốc đã hết).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "diagram[3].label",
+      "quote": "Cần lùi lại thì tra sổ tìm đúng bản",
+      "loai": "su-pham",
+      "vi_sao": "Muốn 'lùi đúng bản' thì phải còn văn bản cũ; bài chỉ dạy sổ ba cột (ngày, sửa gì, vì sao) mà không nói giữ bản dặn trước khi sửa hay dùng lịch sử phiên bản (version history) của công cụ soạn thảo. Với lần sửa viết lại cả đoạn, dòng sổ 'sửa gì' không đủ để khôi phục.",
+      "nguon": null,
+      "de_xuat": "Nói rõ cơ chế lùi: hoặc dòng sổ chép nguyên câu cũ và câu mới, hoặc dựa vào lịch sử phiên bản của tài liệu; sổ bổ sung phần 'vì sao' mà lịch sử phiên bản không có.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Phần lý do quan trọng nhất, vì nó cho biết dòng đó còn cần hay đã hết việc.",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế cả bài chỉ dừng ở một câu nêu. Không giải thích vì sao lịch sử phiên bản sẵn có của công cụ (chỉ ghi 'cái gì') chưa đủ, cũng không nói sổ này tương đương changelog / commit message mà ngành phần mềm đã dùng. T2 ở mức nêu chứ chưa dựng lập luận.",
+      "nguon": null,
+      "de_xuat": "Thêm một paragraph so sánh: lịch sử phiên bản trả lời 'đổi gì, khi nào', chỉ sổ trả lời 'vì sao' - và chính 'vì sao' quyết định được xoá hay không.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Một dòng sổ chỉ cần ba thứ",
+      "loai": "bien-tap",
+      "vi_sao": "Cả bài chỉ có một heading; flow, list, aiLab, callout, scenario đi liền dưới nó. Đọc riêng các heading không ra được dàn ý lập luận (chuẩn mục 2 luật 2).",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề cho các phần: vì sao lý do quyết định xoá/giữ; một lỗi một chỗ sửa; lùi lại thế nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "explanation",
+      "quote": "Một dòng trong bản dặn thường là vết sẹo của một lỗi đã từng xảy ra",
+      "loai": "bien-tap",
+      "vi_sao": "Gần trùng nguyên văn keyTakeaways[0] 'Một dòng trong bản dặn thường là vết sẹo của một lỗi đã xảy ra.'; cùng một ví dụ 'hứa 2 ngày, kho không cam kết' lặp ở openingQuestion, realWorldExample, paragraph, practicePrompt, aiLab, scenario.",
+      "nguon": null,
+      "de_xuat": "Viết lại keyTakeaways[0] để thêm góc nhìn (vd. vết sẹo chỉ đọc được khi có sổ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].question",
+      "quote": "Bạn sửa ba chỗ khác nhau trong bản dặn trong cùng một buổi chiều.",
+      "loai": "su-pham",
+      "vi_sao": "Callout sections[7] dạy 'Một lỗi, một chỗ sửa, một dòng sổ' và flow bước 2 'không đổi nhiều chỗ một lúc', trong khi câu hỏi coi sửa ba chỗ một buổi là bình thường và chỉ hỏi cách ghi. Hai thông điệp không mâu thuẫn hẳn nhưng không được nối.",
+      "nguon": null,
+      "de_xuat": "Thêm vào explanation: tốt nhất sửa và thử từng chỗ; nếu đã sửa ba chỗ thì ít nhất ghi ba dòng.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Dòng đầu có đủ ngày, nội dung và lý do cụ thể",
+      "loai": "quiz",
+      "vi_sao": "Lời giải gọi phương án theo vị trí ('Dòng đầu', 'dòng thứ ba', 'dòng cuối'); practicePrompt không bị đảo nên vẫn đúng, nhưng dễ vỡ nếu sau này đảo.",
+      "nguon": null,
+      "de_xuat": "Gọi phương án theo nội dung.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.options[1]",
+      "quote": "12/10 - Sửa bản dặn",
+      "loai": "quiz",
+      "vi_sao": "19 ký tự cạnh đáp án gần 100 ký tự - lệch dải độ dài (AGENTS.md luật 6), loại được ngay.",
+      "nguon": null,
+      "de_xuat": "Viết dài thêm, vd. '12/10 - Sửa câu về giao hàng cho rõ hơn' (có nội dung mơ hồ, thiếu lý do).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có khối code/exercise; đã chạy validateInteractiveBlock cho flow, aiLab, scenario: không lỗi."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Ví dụ 'không hứa ngày giao' xuyên suốt và scenario cho thấy hậu quả cụ thể của việc xoá một dòng không rõ lý do.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thuật ngữ gốc (system prompt, changelog, version history) không xuất hiện và một ví dụ bị lặp ở sáu trường."
+}

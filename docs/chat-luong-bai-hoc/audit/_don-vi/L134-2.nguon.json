@@ -1,0 +1,47 @@
+{
+  "unit": "L134-2",
+  "claims": [
+    {
+      "slug": "xem-truoc-trang-lan-dau-trong-trinh-duyet",
+      "where": "explanation (cũng lặp ở quiz[0].explanation, quiz[3].options[2])",
+      "quote": "Nhờ AI tự chấm điểm thì nó có xu hướng khen bản nó vừa làm.",
+      "claim": "Mô hình ngôn ngữ có xu hướng đánh giá cao chính sản phẩm của nó (self-preference).",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://www.arxiv.org/abs/2404.13076", "trich": "LLM Evaluators Recognize and Favor Their Own Generations (NeurIPS 2024)"},
+        {"url": "https://arxiv.org/abs/2504.03846v3", "trich": "stronger models exhibit greater self-preference"}
+      ],
+      "de_xuat": "Giữ nguyên mức 'có xu hướng'; không nâng thành 'luôn khen'.",
+      "ghi_chu": "Nguồn là nghiên cứu 2024–2025, chưa tìm được nguồn đo riêng trên các mô hình 11/2026. Chen et al. 2025 cho thấy một phần thiên vị khớp với chất lượng thật, phần có hại nằm ở chỗ mô hình sai mà vẫn tự khen. Như vậy diễn đạt 'có xu hướng' là đúng mức. Hết lượt tìm kiếm nên chưa tra được nguồn chính thức của nhà cung cấp về sycophancy."
+    },
+    {
+      "slug": "du-an-nho-ban-nhap-giay-cua-trang",
+      "where": "whyItMatters (cũng ở sections[4].steps[3].detail)",
+      "quote": "Chụp lại là bạn có đề bài cho bài sau.",
+      "claim": "Bản miễn phí của công cụ AI phổ biến cho tải ảnh lên và đọc được ảnh.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://help.openai.com/en/articles/8555545-file-uploads-faq", "trich": "image uploads are available on Free and paid ChatGPT plans"},
+        {"url": "https://help.openai.com/en/articles/8555545-file-uploads-faq", "trich": "Free users are limited to 3 file uploads per day."}
+      ],
+      "de_xuat": "Có thể thêm một câu: bản miễn phí giới hạn số ảnh mỗi ngày (ChatGPT Free: 3 tệp/ngày), nên chụp một ảnh rõ thay vì nhiều ảnh thử.",
+      "ghi_chu": "ChatGPT Free cho tải ảnh lên nhưng giới hạn 3 tệp mỗi ngày, mỗi ảnh tối đa 20 MB. Chưa kiểm được hạn mức hiện tại của Gemini và Claude bản miễn phí. Bài sau (dua-ban-phac-cho-ai-de-dung-phan-dau) chủ yếu dán chữ từ tờ phác, nên giới hạn ảnh không chặn người học."
+    },
+    {
+      "slug": "dua-ban-phac-cho-ai-de-dung-phan-dau",
+      "where": "sections[5].steps[2].detail",
+      "quote": "AI trả về một trang chỉ có phần đầu. Bạn mở trang lên xem trong trình duyệt.",
+      "claim": "Công cụ AI phổ biến trả về trang web mà người học xem được, qua khung xem trước hoặc bằng cách mở tệp trong trình duyệt.",
+      "ket_luan": "dung",
+      "muc_do": "Low",
+      "nguon": [
+        {"url": "https://simonwillison.net/2025/Jan/25/openai-canvas-gets-a-huge-upgrade/", "trich": "Canvas trong ChatGPT có hiển thị HTML/React từ 01/2025"},
+        {"url": "https://techcrunch.com/2025/03/18/google-brings-a-canvas-feature-to-gemini-plus-audio-overview/", "trich": "Gemini Canvas miễn phí, có xem trước HTML trên bản web"}
+      ],
+      "de_xuat": "Nói rõ hai đường: xem ở khung xem trước của công cụ (Canvas/Artifact), hoặc chép mã vào tệp .html rồi mở bằng trình duyệt nếu công cụ chỉ trả mã.",
+      "ghi_chu": "Câu này đúng ở mức chung. Có công cụ hiển thị trang ngay (ChatGPT Canvas, Gemini Canvas trên web), có công cụ chỉ trả mã, khi đó người học phải tự lưu tệp .html. Gemini chỉ xem trước trên bản web. Trang trợ giúp Canvas của OpenAI trả 404 nên chưa trích được trực tiếp; nguồn là bài báo và blog năm 2025, chưa xác nhận hiện trạng 11/2026."
+    }
+  ]
+}

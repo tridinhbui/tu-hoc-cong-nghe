@@ -1,0 +1,103 @@
+{
+  "slug": "ung-dung-gia-va-tep-dinh-kem-doc-hai",
+  "id": 353,
+  "unit": "L032-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 3,
+    "T3": 4,
+    "T4": 3,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 80.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[7].text",
+      "quote": "vì thế Word, Excel chặn nó theo mặc định",
+      "loai": "thoi-diem",
+      "vi_sao": "Từ 2022 Microsoft 365 chặn hẳn macro trong tệp tải từ internet/đính kèm (Mark of the Web) bằng dải đỏ 'Security Risk', không còn nút Enable Content; bài, quiz[2] và scenario vẫn mô tả Enable Content là cổng duy nhất, nên người học gặp dải đỏ có thể không nhận ra cùng một kịch bản, và kẻ gian nay chuyển sang tệp nén/ISO để lách.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: bản Office mới chặn hẳn macro từ tệp tải về; nếu tài liệu hướng dẫn bỏ chặn (Unblock trong Properties) hay mở từ tệp nén thì đó là cùng kịch bản.",
+      "muc_do": "Medium",
+      "tin_cay": "nghi-ngo",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[7].text",
+      "quote": "Đuôi .docm, .xlsm cũng cho biết tệp có chứa macro trước khi bạn mở.",
+      "loai": "ky-thuat",
+      "vi_sao": "Định dạng cũ .doc, .xls (phổ biến nhất trong thư rác độc hại) cũng chứa được macro mà không có chữ 'm' ở đuôi; câu này dễ khiến người học coi .doc là an toàn.",
+      "nguon": null,
+      "de_xuat": "Thêm: '... nhưng .doc, .xls đời cũ cũng chứa được macro mà đuôi không báo trước'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Xem tên nhà phát triển, hoặc mở kho từ trang web chính thức của dịch vụ",
+      "loai": "quiz",
+      "vi_sao": "Thân bài chỉ nói 'Kho ứng dụng chính thức không hoàn hảo'; việc ứng dụng nhái lọt vào kho và cách kiểm tên nhà phát triển không được dạy trong sections, chỉ xuất hiện ở lời giải.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu vào sections[3]: ứng dụng nhái vẫn lọt kho một thời gian; kiểm tên nhà phát triển hoặc đi từ trang web chính thức tới trang ứng dụng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[9].label",
+      "quote": "Cập nhật là lớp bảo vệ bạn không cần nghĩ tới",
+      "loai": "su-pham",
+      "vi_sao": "Bài chỉ có hai heading; bảng bốn quyền nguy hiểm và ý cập nhật hệ điều hành (được hỏi ở quiz[4]) không có heading dẫn, còn feynman nằm trong mục gập nên mạch 'quyền nào nguy hiểm vì sao' phụ thuộc vào một bảng.",
+      "nguon": null,
+      "de_xuat": "Thêm heading dạng mệnh đề trước conceptTable (vd. 'Bốn quyền biến ứng dụng thành người điều khiển máy') và đưa ý cập nhật thành đoạn có heading.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[3].text",
+      "quote": "Vì vậy điện thoại phải hỏi bạn có cho phép cài từ nguồn không xác định không",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô tả này chỉ đúng với Android; trên iPhone kịch bản tương đương là cài hồ sơ cấu hình/MDM, bài không nói phạm vi.",
+      "nguon": null,
+      "de_xuat": "Ghi rõ 'trên Android' và một câu về hồ sơ cấu hình trên iPhone.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "practicePrompt.explanation",
+      "quote": "Phần mềm diệt virus không nhận ra một ứng dụng mới viết hôm qua.",
+      "loai": "ky-thuat",
+      "vi_sao": "Khẳng định tuyệt đối; phần mềm diệt virus có phát hiện theo hành vi, chỉ là không bảo đảm.",
+      "nguon": null,
+      "de_xuat": "Đổi thành 'thường không nhận ra'.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "\"Cài cái này để tiếp tục\" là bước kịch bản cần - gặp nó là đủ để dừng",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'cài cái này để tiếp tục' lặp ở explanation, practicePrompt, keyTakeaways và closing gần như cùng câu chữ.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn mới thay vì nhắc lại câu then chốt.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [],
+  "cau_can_tra_nguon": [
+    "\"vì thế Word, Excel chặn nó theo mặc định ... ghi một dòng hướng dẫn bấm Enable Content\" — với Microsoft 365 tháng 11/2026, tệp đính kèm/tải từ internet có còn hiện nút Enable Content không, hay bị chặn hẳn bởi Mark of the Web?",
+    "\"Một kịch bản được cảnh báo nhiều lần ở Việt Nam: người gọi tự xưng cán bộ, hướng dẫn tải một ứng dụng mang tên và biểu tượng giống ứng dụng dịch vụ công\" — cần một nguồn cảnh báo chính thức (Bộ Công an/Cục ATTT)."
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Một nguyên tắc duy nhất ('chính bạn phải cài hoặc bật') nối được cả ứng dụng giả, quyền Trợ năng và macro, kèm ví dụ thật ở Việt Nam và việc làm ngay cụ thể.",
+  "giong_van": "Câu ngắn, tự nhiên, heading là mệnh đề; điểm trừ là ít heading và câu then chốt lặp ở nhiều trường."
+}

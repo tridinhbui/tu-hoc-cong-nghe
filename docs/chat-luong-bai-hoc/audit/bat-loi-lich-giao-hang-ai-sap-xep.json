@@ -1,0 +1,111 @@
+{
+  "slug": "bat-loi-lich-giao-hang-ai-sap-xep",
+  "id": 2153,
+  "unit": "L097-2",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 3,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 2,
+    "T6": 3
+  },
+  "total": 63.75,
+  "critical": false,
+  "findings": [
+    {
+      "where": "sections[3].text",
+      "quote": "Lỗi thường không nằm ở phép cộng mà ở điều kiện bị bỏ sót",
+      "loai": "ky-thuat",
+      "vi_sao": "Bài quy mọi lỗi lịch AI về điều kiện bị bỏ sót; nhưng mô hình ngôn ngữ cũng vi phạm cả điều kiện đã được đưa vào và hay ghép sai thứ với ngày (chính bài 16 cùng chặng có tình huống AI ghi 'thứ Hai 14/9' khi thứ Hai là 15/9). Người học chỉ rà theo danh sách điều kiện sẽ bỏ sót loại lỗi này, và quiz[0] còn khẳng định thứ tự ngày trong tuần là điều AI nắm được.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu: kể cả khi đã đưa điều kiện, AI vẫn có thể vi phạm chúng hoặc ghép sai thứ–ngày, nên danh sách rà có thêm dòng 'thứ khớp ngày, không trùng giờ, đủ đơn'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Bốn nhóm lỗi hay gặp trong lịch AI xếp",
+      "loai": "su-pham",
+      "vi_sao": "Cả thân bài chỉ có một heading; cơ chế vì sao AI không thấy điều kiện (nó chỉ biết dữ liệu được đưa vào) và vì sao ghi chú 'đã tối ưu' không phải bằng chứng chỉ được nêu trong một câu, không được dẫn thành chuỗi lập luận.",
+      "nguon": null,
+      "de_xuat": "Tách thân bài thành 2-3 heading dạng mệnh đề, ví dụ 'AI chỉ tối ưu trên dữ liệu nó thấy' → 'Ghi chú tự khen không phải phép kiểm' → 'Rà theo danh sách'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[1].options[3]",
+      "quote": "Không phải lỗi, tài xế có thể tự vào kho mở cửa",
+      "loai": "quiz",
+      "vi_sao": "Nhiễu gần như vô nghĩa, bị loại ngay; cùng câu có 'Lỗi do AI cố tình xếp chuyến cho đủ tuần' cũng yếu, nên câu hỏi thực chất còn hai phương án.",
+      "nguon": null,
+      "de_xuat": "Thay bằng sai lầm thật, ví dụ 'Lỗi trùng giờ: AI xếp hai chuyến cùng lúc cho một xe'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Lập danh sách điều kiện thật, rồi đối chiếu từng dòng của lịch",
+      "loai": "quiz",
+      "vi_sao": "Đáp án đúng dài nhất rõ rệt ở quiz[1], quiz[3], câu mở đầu (75 so với 48-55 ký tự) và practicePrompt (56 so với ≤44): mẹo chọn phương án dài nhất trúng 4/7 câu của bài.",
+      "nguon": null,
+      "de_xuat": "Kéo dài một phương án nhiễu bằng chính sai lầm của nó thay vì cắt đáp án đúng.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[4].question",
+      "quote": "AI xếp một chuyến cho ngày lễ nghỉ của khách. Bạn phát hiện lúc nào là lợi nhất?",
+      "loai": "quiz",
+      "vi_sao": "Câu hỏi có đáp án hiển nhiên (phát hiện sớm thì rẻ), không kiểm được kỹ năng rà; cùng với quiz[2] (so 10 giờ với khung 6-9 giờ) quiz chủ yếu hỏi điều không cần học bài.",
+      "nguon": null,
+      "de_xuat": "Đổi thành câu cho một bảng lịch ba dòng và hỏi dòng nào vi phạm điều kiện nào.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "realWorldExample.description",
+      "quote": "một chuyến 10 giờ sáng qua đường nội thành đang cấm xe tải giờ đó",
+      "loai": "bien-tap",
+      "vi_sao": "Ví dụ nói 10 giờ sáng nội thành đang cấm, trong khi quiz[2] và aiLab coi 10 giờ nội thành là hợp lệ (khung 6-9 giờ). Hai bối cảnh khác nhau nhưng không nói ra, người học dễ thấy mâu thuẫn.",
+      "nguon": null,
+      "de_xuat": "Đổi giờ trong ví dụ thành 7 giờ 30 hoặc nói rõ tuyến đó có khung cấm khác.",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "summary.keyIdea",
+      "quote": "Lịch đẹp chưa phải lịch đúng; đúng nghĩa là khớp điều kiện thật.",
+      "loai": "bien-tap",
+      "vi_sao": "Cùng một ý 'lịch đẹp nhưng AI không biết điều kiện' lặp ở whyItMatters, lead, explanation, keyIdea, keyTakeaways[0] và closing mà không thêm góc nhìn.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing và keyTakeaways để thêm góc nhìn mới (chi phí sửa theo thời điểm phát hiện, hoặc giới hạn của việc đưa điều kiện cho AI).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[5].segments",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "Bài không có mã. Đã đối chiếu tay từng dòng lịch với ba điều kiện: đúng ba dòng có error là vi phạm, ba dòng còn lại hợp lệ."
+    }
+  ],
+  "cau_can_tra_nguon": [],
+  "mau_thuan_bai_khac": [
+    {
+      "slug": "mini-bo-thu-xu-ly-mot-don-giao-tre",
+      "noi_dung": "Bài kia minh hoạ AI ghép sai thứ với ngày ('thứ Hai 14/9'), trong khi quiz[0] bài này coi thứ tự ngày trong tuần là điều AI nắm được và thân bài nói lỗi không nằm ở phép tính."
+    }
+  ],
+  "diem_manh": "Khối aiLab spotError cho ba điều kiện cụ thể và sáu dòng lịch, mỗi lỗi gắn đúng một điều kiện nên người học luyện đúng thao tác đối chiếu.",
+  "giong_van": "Câu ngắn, tự nhiên, nhưng thân bài mỏng (một heading) và ý chính lặp ở nhiều trường."
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "chinh-sach-moi-ra-tro-ly-van-tra-loi-cu",
+  "id": 2377,
+  "unit": "L119-3",
+  "doc_toan_van": true,
+  "scores": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 3,
+    "T4": 2,
+    "T5": 3,
+    "T6": 3
+  },
+  "total": 60.0,
+  "critical": false,
+  "findings": [
+    {
+      "where": "quiz[3].options[0]",
+      "quote": "Bản dặn yêu cầu trợ lý nêu ngày cập nhật của tài liệu trong mỗi câu trả lời",
+      "loai": "ky-thuat",
+      "vi_sao": "Mô hình chỉ biết ngày cập nhật nếu ngày đó nằm trong chữ của tài liệu (hoặc công cụ tự đưa siêu dữ liệu vào). Bài không hề dặn ghi ngày vào trong nội dung tài liệu; các chỗ nói tới ngày (feynman 'ghi ngày cập nhật', list 'ghi tên cạnh ngày cập nhật', application 'Cạnh mỗi tài liệu ghi ngày') đều là sổ theo dõi bên ngoài. Làm đúng như bài dạy, trợ lý có thể bịa một ngày nghe hợp lý - tức một tín hiệu 'đã cập nhật' giả, tệ hơn không có.",
+      "nguon": null,
+      "de_xuat": "Thêm điều kiện: ghi dòng 'Cập nhật ngày …' ở đầu chính tài liệu nền, rồi dặn trợ lý trích đúng dòng đó và nói 'không rõ' nếu không thấy.",
+      "muc_do": "High",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[4].xLabel",
+      "quote": "Số ngày kể từ lần cập nhật tài liệu nền cuối",
+      "loai": "ky-thuat",
+      "vi_sao": "Câu trả lời lỗi thời bắt đầu tính từ ngày chính sách đổi, không phải từ lần cập nhật tài liệu cuối. Tài liệu cập nhật 30 ngày trước mà chính sách mới đổi hôm qua thì chỉ có một ngày trả lời sai; nhãn trục dạy sai đại lượng.",
+      "nguon": null,
+      "de_xuat": "Đổi nhãn thành 'Số ngày kể từ khi chính sách đổi mà tài liệu chưa được thay'.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "quiz[0].options[1]",
+      "quote": "Thay file chính sách trong kho nền bằng bản mới",
+      "loai": "su-pham",
+      "vi_sao": "Bài nói 'thay' nhưng không nói bước gỡ bản cũ: tải bản mới lên mà để bản cũ trong kho tạo đúng 'hai nguồn mâu thuẫn' mà callout cảnh báo; bài cũng không nhắc một số công cụ cần thời gian lập chỉ mục lại. Bài 8 của chặng (hai-ban-quy-dinh-cu-moi-tro-ly-tin-ban-nao) dạy ý này nhưng bài này không nối tới.",
+      "nguon": null,
+      "de_xuat": "Thêm một câu trong list: 'thay' nghĩa là gỡ bản cũ khỏi kho rồi mới tải bản mới, đặt tên file có ngày hiệu lực như bài 8.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[2].text",
+      "quote": "Mỗi ngày chờ là thêm câu trả lời sai",
+      "loai": "bien-tap",
+      "vi_sao": "Bài chỉ có một heading; list bốn việc (rà định kỳ, rà theo sự kiện, người phụ trách, báo người dùng) - phần lõi của bài - không có heading và không có đoạn giải thích vì sao mỗi việc cần.",
+      "nguon": null,
+      "de_xuat": "Thêm heading mệnh đề trước list và một paragraph nối chart với list (chart cho thấy chi phí tăng theo ngày → vì vậy cần rà theo sự kiện, không chỉ định kỳ).",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "sections[5].items[0]",
+      "quote": "Rà định kỳ: ví dụ mỗi thứ Hai, mở từng tài liệu nền và hỏi \"còn đúng không\".",
+      "loai": "su-pham",
+      "vi_sao": "Cơ chế 'rà' chỉ được nêu, không nói rà đối chiếu với cái gì (nguồn chính sách gốc, người phụ trách) hay rà bằng cách hỏi trợ lý bộ câu thử. 'hỏi còn đúng không' là câu chung chung.",
+      "nguon": null,
+      "de_xuat": "Nói cụ thể: so ngày hiệu lực trong tài liệu với danh sách thông báo chính sách tuần đó, rồi hỏi trợ lý một câu về mỗi điểm đổi.",
+      "muc_do": "Medium",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    },
+    {
+      "where": "keyTakeaways[0]",
+      "quote": "Trợ lý trả lời theo kho nền; chính sách đổi mà kho nền không đổi thì nó vẫn nói cái cũ.",
+      "loai": "bien-tap",
+      "vi_sao": "Lặp ý với explanation, summary.keyIdea, quiz[0].explanation, quiz[1].explanation và closing[0] gần như cùng câu; ví dụ 7→14 ngày lặp ở bảy trường.",
+      "nguon": null,
+      "de_xuat": "Viết lại closing để thêm góc nhìn (vd. chi phí là hàm của số ngày chờ).",
+      "muc_do": "Low",
+      "tin_cay": "da-xac-minh",
+      "can_them_khoi_truoc_thuc_hanh": false
+    }
+  ],
+  "ma_da_chay": [
+    {
+      "where": "sections[4] chart",
+      "ket_qua": "khop",
+      "ghi_chu": "Đánh giá expr x*perDay*share/100 với giá trị mặc định: 0..90 trên x=0..30, không NaN; validateInteractiveBlock không lỗi. Caption ghi đúng là số liệu minh hoạ."
+    },
+    {
+      "where": "sections[7] scenario",
+      "ket_qua": "chi-doc",
+      "ghi_chu": "validateInteractiveBlock: không dead end, không vòng."
+    }
+  ],
+  "cau_can_tra_nguon": [
+    "Bản dặn yêu cầu trợ lý nêu ngày cập nhật của tài liệu trong mỗi câu trả lời - công cụ tạo trợ lý phổ biến (GPTs, Projects, Gems, NotebookLM) ở 2026-11 có đưa ngày cập nhật file vào ngữ cảnh mô hình không, hay chỉ có nội dung chữ?"
+  ],
+  "mau_thuan_bai_khac": [],
+  "diem_manh": "Chart có tham số cho người học thấy chi phí của việc chậm thay tài liệu tăng tuyến tính theo ngày, và scenario cho thấy cả ba lỗi: hai nguồn, báo trước khi kiểm, nhớ bằng đầu.",
+  "giong_van": "Rõ và gần gũi, nhưng mỏng: một heading, cơ chế 'trợ lý chỉ biết cái được đưa' được nhắc nhiều lần thay vì đào sâu."
+}
